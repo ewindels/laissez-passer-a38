@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -85,7 +84,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Conseil et contrôle de l’État Mission 7 -->
 
 ### MISSION
 
@@ -96,7 +94,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 11
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l’État Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -133,7 +130,6 @@ Certains indicateurs sont affectés par cette situation de fin de mandature, not
 En application des articles 14 et 15 de la déclaration des droits de l’homme et du citoyen, « les citoyens ont le droit de constater, par eux-mêmes ou par leurs représentants, la nécessité de la contribution publique, de la consentir librement, d’en suivre l’emploi, et d’en déterminer la quotité, l’assiette, le recouvrement et la durée » et « la société a le droit de demander compte à tout agent public de son administration ». L’article 47-2 issu de la loi constitutionnelle du 23 juillet 2008 dispose que « La Cour des comptes assiste le Parlement dans le contrôle de l’action du Gouvernement. Elle assiste le Parlement et le Gouvernement dans le contrôle de l’exécution des lois de finances et de l’application des lois de financement de la sécurité sociale ainsi que dans l’évaluation des politiques publiques. Par ses rapports publics, elle contribue à l’information des citoyens ». Il précise que « Les comptes des administrations publiques sont réguliers et sincères. Ils donnent une image fidèle du résultat de leur gestion, de leur patrimoine et de leur situation financière. » Sur ces bases, il appartient aux juridictions financières de créer, entre autres, les conditions d’un débat public plus riche autour du thème des finances de l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Conseil et contrôle de l’État 9 -->
 
 ### BILAN DES RÉFORMES
 
@@ -162,14 +158,12 @@ Enfin, le rattachement de la Cour nationale du droit d’asile, prévu par la lo
 La mobilisation des moyens affectés au programme 164 « Cour des comptes et autres juridictions financières » dans le cadre de la programmation pluriannuelle pour la période 2009-2011 a été globalement conforme aux prévisions. Elle s’est inscrite, dans l’attente de l’examen par le Parlement du projet portant réforme des juridictions financières, dans la perspective de la poursuite de l’approfondissement des missions exercées par la Cour et les chambres régionales et territoriales des comptes, dans leur configuration actuelle, et de l’amélioration de leurs conditions de réalisation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l’État Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 En premier lieu, les moyens humains affectés au programme ont permis, à périmètre constant, de poursuivre, sur la période, le développement des missions nouvelles de la Cour, au premier rang desquelles la certification des comptes de l’État et des organismes de sécurité sociale, tout en adaptant progressivement l’organisation interne aux conséquences de la réforme des procédures juridictionnelles qui se traduit par un allongement de la durée moyenne d’exécution des contrôles d’organismes. La politique de qualification des personnels non magistrats qui concourent à l’exercice des compétences juridictionnelles de la Cour et des chambres régionales et territoriales des comptes a été prolongée et la part des moyens affectés à l’exercice des fonctions supports est demeurée stable sur la période.
 
 En second lieu, les ressources affectées au programme ont été consacrées à la poursuite de l’amélioration des outils de travail et des moyens de soutien afin de favoriser, à organisation constante, la productivité de la Cour et des juridictions, qu’il s’agisse du recours à des prestations techniques extérieures ou du développement des moyens informatiques. La politique d’achat des juridictions financières sur les postes non spécifiques est aujourd’hui systématiquement inscrite dans le cadre du processus de mutualisation des achats courants de l’État. Enfin, les ressources consacrées à l’investissement ont permis l’achèvement des travaux de la tour dite « Chicago » et ont été, par ailleurs, mobilisées pour la poursuite du processus de remise aux normes fonctionnelles du cadre bâti de la Cour et des juridictions.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Conseil et contrôle de l’État 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -206,7 +200,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -250,7 +243,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Conseil et contrôle de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -305,14 +297,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 165
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives Programme n° 165 17 -->
 
 ### PROGRAMME 165
 
@@ -330,7 +320,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil d’État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -343,7 +332,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 L’objectif fixé par la loi d’orientation et de programmation pour la justice du 9 septembre 2002, de ramener les délais de jugement dans les trois niveaux de juridiction à 1 an, a pu être atteint grâce, notamment, à la mobilisation de tous les magistrats et personnels, dont le remarquable effort de productivité consenti a facilité l’absorption du contentieux, qui a progressé entre 2002 à 2009, de 53% dans les tribunaux administratifs et de 77% dans les cours administratives d’appel. Cependant, ces résultats globalement satisfaisants méritent d’être nuancés. En effet, ils recouvrent des situations très contrastées selon les juridictions : 15 tribunaux administratifs et 3 cours administratives d’appel conservent un délai prévisible moyen de jugement supérieur à 1 an. Par ailleurs, bien qu’étant en nette amélioration par rapport à l’année 2008, le délai moyen constaté pour les affaires ordinaires demeure largement supérieur à 1 an, aussi bien devant le Conseil d’État, où il s’établit à plus de 1 an et 6 mois, que devant les cours administratives d’appel et les tribunaux administratifs, où il s’élève respectivement à 1 an 3 mois et 22 jours et à 2 ans 2 mois et 27 jours. En outre, même si la part des affaires en stock enregistrées depuis plus de deux ans baisse sensiblement dans les trois niveaux de juridiction, elle demeure toujours beaucoup trop élevée dans les tribunaux administratifs, où elle représente plus de 21% des affaires en instance. Les bons résultats enregistrés demeurent donc fragiles, car tout laisse à penser que les juridictions administratives seront confrontées dans les prochains mois à de nouveaux défis, en raison notamment de la montée en puissance de contentieux récents tels que celui du droit au logement opposable (DALO) ou du revenu de solidarité active (RSA), des effets du dispositif nouveau relatif aux questions prioritaires de constitutionnalité, ou du dynamisme de contentieux traditionnels dans un contexte annoncé de reprise économique. La modernisation de la gestion des ressources humaines (mise en place de l’évaluation, primes au mérite…), ainsi que l’organisation de conférences de gestion avec chaque juridiction afin de leur fixer les objectifs à atteindre et les moyens alloués en personnels et en crédits, ont été déterminants dans la mobilisation précitée des magistrats et des personnels de la juridiction administrative. La réorganisation des services du secrétariat général du Conseil d’État, intervenue le 1er octobre 2008 en créant des directions fonctionnelles, a permis de poursuivre et d’amplifier cette démarche de gestion par objectifs. Par ailleurs, l’accent mis sur la rationalisation des activités du juge administratif (réformes de procédure, amélioration de l’organisation du travail, optimisation de sa participation aux commissions administratives, développement de l’aide à la décision, recours aux nouvelles technologies de l’information), ainsi que les efforts conduits en matière de prévention du contentieux ont contribué à accélérer le traitement du contentieux et à maîtriser la croissance du nombre d’affaires nouvelles enregistrées. En conséquence, le nombre d’affaires réglées par magistrat a été supérieur aux objectifs assignés aux juridictions administratives pour 2009. Ainsi, dans les cours administratives d’appel le nombre d’affaires réglées par magistrat a été de 115, pour un objectif de 114, et dans les tribunaux administratifs la réalisation a été de 276, pour un objectif de 270, alors même que certaines des affaires dont les juridictions sont saisies sont de plus en plus complexes. Dans le domaine de l’activité consultative, les objectifs de maîtrise des délais d’examen des textes soumis aux sections administratives ont été atteints grâce à l’implication particulière de tous les membres et agents affectés à ces sections et à la création de la section de l’administration (décret du 6 mars 2008) qui ont permis de faire face à l’augmentation du nombre de textes soumis au Conseil d’État. Les dispositions issues de la révision constitutionnelle de 2008, qui ont notablement renforcé le champ de compétence du Conseil d’État, sont susceptibles d’induire une augmentation de son activité. A ce stade elles ne devraient pas fragiliser la pérennité des bons résultats obtenus dans le domaine consultatif. Enfin, l’année 2009 a été marquée par deux événements majeurs : la création d’un nouveau tribunal administratif localisé à Montreuil et le rattachement au programme de la Cour nationale du droit d’asile (CNDA). La création d’un nouveau tribunal administratif en Seine-Saint-Denis, qui permettra, d’une part, de faire face à la progression du contentieux issu de ce seul département (près de 80 % depuis 2002) et, d’autre part, de rééquilibrer l’activité des tribunaux administratifs de Cergy-Pontoise et de Versailles en redéfinissant le ressort de ces deux juridictions, devrait contribuer très significativement, avec le renforcement des tribunaux administratifs de Paris et de Melun, au redressement de la situation particulièrement difficile rencontrée par les tribunaux administratifs de la région parisienne. Ce nouveau tribunal administratif a accueilli magistrats et agents de greffe le 1er septembre 2009, et a commencé à enregistrer des affaires et tenir des audiences en novembre 2009. Depuis son rattachement au programme en date du 1er janvier 2009, la CNDA a bénéficié d’importantes actions de modernisation, dont notamment l’arrivée de dix magistrats permanents, qui  assurent depuis le 1er septembre 2009 la présidence de formations de jugement, et la réorganisation de son fonctionnement avec l’introduction d’une réforme importante du déroulement de ses audiences. Les résultats de cette juridiction ne sont donc pas significatifs et méritent d’être analysés dans la durée, l’année 2009 ayant été une période de transition durant laquelle les réformes impulsées par le Conseil d’État se sont mises en place progressivement. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 165 Conseil d’État et autres juridictions administratives 19 -->
 
 ### OBJECTIF 1 Réduire les délais de jugement
 
@@ -370,7 +358,6 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d’Etat
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d’État et autres juridictions administratives Programme n° 165 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -403,7 +390,6 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives CRÉDITS DU PROGRAMME Programme n° 165 21 -->
 
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -432,7 +418,6 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d’État et autres juridictions administratives Programme n° 165 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -479,7 +464,6 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives CRÉDITS DU PROGRAMME Programme n° 165 23 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -501,7 +485,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d’État et autres juridictions administratives Programme n° 165 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p024-t236 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -538,7 +521,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives CRÉDITS DU PROGRAMME Programme n° 165 25 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -614,7 +596,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d’État et autres juridictions administratives Programme n° 165 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p026-t494 pages=26 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -633,7 +614,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 165 Conseil d’État et autres juridictions administratives 27 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -669,7 +649,6 @@ Action n°06 (19,79%)
 Action n°07 (5,77%)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d’État et autres juridictions administratives Programme n° 165 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -698,7 +677,6 @@ Le programme comprend 52 juridictions : le Conseil d’État, 8 cours administra
 Le programme ne comprend qu’un budget opérationnel de programme, lui-même subdivisé, en 98 unités opérationnelles, à raison d’une unité opérationnelle par juridiction, par service gestionnaire du Conseil d’État et par préfet responsable de la paye des agents de greffe. Le budget opérationnel de programme de la justice administrative est administré par le secrétaire général du Conseil d’État, qui délègue à chaque président de juridiction, ordonnateur secondaire, un budget de fonctionnement, accompagné de moyens en personnels, informatique et immobilier, en contrepartie d’objectifs à atteindre qui sont préalablement définis lors d’un dialogue de gestion. Le secrétaire général dispose dans cette tâche de l’ensemble des services de gestion du Conseil d’État.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 165 Conseil d’État et autres juridictions administratives 29 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -717,7 +695,6 @@ ACTION n° 06 : Soutien
 ACTION n° 07 : Cour nationale du droit d’asile
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -753,7 +730,6 @@ Commentaires techniques
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 31 -->
 
 Commentaires techniques
 
@@ -805,14 +781,12 @@ Les données sont issues de l’infocentre des juridictions administratives.
 Mode de calcul : Temps moyen écoulé, pour les dossiers de cassation (hors pourvois contre des décisions rendues en matière de référé) réglés au cours de l’année, entre l’enregistrement de la requête et la notification du jugement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les délais de jugement constatés en 2009, ainsi que l’état du stock, sont globalement satisfaisants, mais les efforts engagés méritent d’être poursuivis. En 2009, la section du contentieux du Conseil d’État a poursuivi ses efforts pour assainir son stock, une attention particulière ayant été portée sur les dossiers enregistrés depuis plus de trois ans. On constate en effet que, devant le Conseil d’État, la proportion d’affaires en stock enregistrées depuis plus de deux ans s’est maintenue à un niveau inférieur à 8 %, et que, par ailleurs, la part des affaires enregistrées depuis plus de trois ans est passée de 1,3 % à 0,6 %. Le jugement d’un grand nombre d’affaires anciennes entraînant mécaniquement une augmentation de la durée des instances jugées au cours de l’année, le délai de jugement n’a pu être réduit sensiblement. Ainsi, devant le Conseil d’État, le délai prévisible moyen de jugement des affaires en stock reste inférieur à 10 mois, et le délai moyen constaté pour les affaires ordinaires est sensiblement le même que celui de l’année 2008. Pour sa part, le délai moyen de l’instance pour les affaires en cassation devant le Conseil d’État est sensiblement identique à celui de l’année 2008. Du fait du jugement d’affaires anciennes, ce délai n’a pu être réduit à 13 mois. Dans les cours administratives d’appel, le délai moyen de jugement s’est établi, fin 2009, à 1 an et 8 jours. Ce délai est inférieur de 22 jours à l’objectif fixé dans le cadre du PAP 2009. Le délai moyen de jugement des affaires ordinaires s’est amélioré de 1 mois et 23 jours, mais la situation reste contrastée en fonction des matières. En effet, le délai moyen de jugement s’élève toujours à 1 an, 7 mois et 2 jours pour le contentieux fiscal, à 1 an, 8 mois et 14 jours pour le contentieux des marchés et contrats et celui des travaux publics. Le mouvement d’assainissement du stock s’est poursuivi : le nombre d’affaires en instance dont l’ancienneté est supérieure à deux ans a diminué de 18,7 % en 2009. Dans les tribunaux administratifs, la croissance soutenue du nombre d’affaires jugées a permis, d’une part, de réduire considérablement le nombre d’affaires en instance et, d’autre part, d’améliorer le délai prévisible moyen de jugement des affaires en stock qui diminue par rapport à 2008, pour s’établir à 11 mois et 25 jours. Pour ce qui concerne le délai moyen constaté pour les affaires ordinaires, même si l’objectif fixé dans le PAP 2009 n’a pas pu être atteint, il est inférieur de 18 jours à la réalisation 2008.  Cependant, comme dans les cours, ce délai dépasse largement 1 an dans certaines matières (1 an, 6 mois et 11 jours pour les affaires d’urbanisme et d’aménagement ; 1an, 8 mois et 12 jours pour les affaires de fonctionnaires et d’agents publiques ; 2 ans, 3 mois et 10 jours pour les affaires fiscales). En 2009, le stock d’affaires diminue de plus de 7 % par rapport à 2008, mais les affaires dont l’ancienneté est supérieure à deux ans représentent toujours 21,5 % du stock total. La combinaison de plusieurs facteurs explique l’augmentation du délai prévisible moyen de jugement du stock devant la Cour nationale du droit d’asile en 2009. En effet, les changements très importants intervenus tout au long de l’année 2009 pour moderniser et rationaliser l’organisation et le fonctionnement de la CNDA ont coïncidé avec, d’une part, un retournement de tendance de la demande d’asile qui est repartie en forte hausse, ce qui s’est traduit par une progression importante des requêtes adressées à la Cour (+16 % en 2009) et, d’autre part, l’extension du bénéfice de l’aide juridictionnelle, qui a allongé la durée des audiences et contribué à augmenter le nombre des renvois. Les résultats enregistrés en 2009 en termes de délais de jugement et de nombre de décisions prononcées, ne remettent donc pas en cause l’objectif d’une réduction du délai de jugement à 6 mois, assigné à la CNDA. L’ensemble des mesures mises en œuvre en 2009 devrait d’ailleurs se traduire par une augmentation de la capacité de jugement de la CNDA dès 2010.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 33 -->
 
 ### OBJECTIF n° 2 : Maintenir la qualité des décisions juridictionnelles
 
@@ -848,7 +822,6 @@ Le taux d’annulation par le Conseil d’État des décisions de la Cour nation
 Malgré une légère augmentation du taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs et des arrêts des cours administratives d’appel celui-ci reste faible. Quant à la forte augmentation du taux d’annulation des décisions de la Cour nationale du droit d’asile par le Conseil d’Etat celle-ci n’est pas réellement significative eu égard au faible nombre de décisions rendues (265 en 2009).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### OBJECTIF n° 3 : Améliorer l’efficience des juridictions
 
@@ -889,7 +862,6 @@ Source des données : Les données sont issues de l’infocentre des juridiction
 Les indicateurs d’efficience mettent, eux aussi, en évidence les bons résultats de la juridiction administrative. Au Conseil d’Etat, les efforts consentis pour assainir le stock ont conduit à une légère baisse, en volume, du nombre d’affaires traitées et à une diminution mécanique de la productivité des membres du Conseil d’Etat par rapport à l’année 2008. Ainsi, le nombre d’affaires traitées par membre du Conseil d’Etat est légèrement inférieur à l’objectif fixé pour 2009, sans toutefois remettre en cause l’atteinte de la cible pour 2011.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 35 -->
 
 La productivité des magistrats des cours administratives d’appel, légèrement supérieure aux objectifs fixés, progresse de près de 6% par rapport à 2008. Celle des magistrats des tribunaux administratifs se stabilise en 2009 après avoir fortement progressé (+ 5%) en 2008, mais dépasse toutefois les objectifs fixés dans le PAP 2009. Au Conseil d’Etat, la légère baisse du nombre d’affaires réglées entraîne, mécaniquement, une diminution de la productivité des agents de greffe, sans que la cible fixée soit remise en cause. La productivité des agents de greffe des cours administratives d’appel progresse et dépasse les objectifs assignés conformément aux prévisions du PAP 2009. Celle des agents de greffe des tribunaux administratifs est légèrement en deçà des objectifs fixés, mais progresse par rapport à l’année précédente. OBJECTIF n° 4 : Assurer l’efficacité du travail consultatif
 
@@ -915,7 +887,6 @@ Mode de calcul : Nombre de textes examinés par les sections administratives du 
 La maîtrise des délais d’examen des textes soumis aux sections administratives constitue une préoccupation constante du Conseil d’Etat et du Gouvernement. Le Conseil d’Etat doit bénéficier d’un délai suffisant pour apporter une réelle expertise juridique sur les textes qui lui sont soumis. Dans le même temps, l’intervention du Conseil d’Etat ne doit pas ralentir de manière excessive le processus d’élaboration des textes législatifs et réglementaires. Il apparaît ainsi nécessaire que l’examen des textes par le Conseil d’Etat intervienne dans un délai maximal de deux mois. Ce délai ne devrait être dépassé que pour les textes qui présentent des difficultés particulières, comme par exemple les codes ou certains projets de loi présentant des difficultés juridiques importantes. Les objectifs ainsi fixés sont largement dépassés, tant en ce qui concerne les lois et ordonnances, que les décrets. Outre les efforts importants consentis par les sections administratives, cette bonne performance trouve une partie de son explication dans la création, par le décret du 6 mars 2008, de la section de l’administration.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -966,7 +937,6 @@ Précisions méthodologiques
 L’évolution de 335 ETPT entre 2008 et 2009 est due au transfert entrant des personnels de la CNDA, ainsi qu’au comblement de vacances et au nouveau schéma d’emploi. Il est à noter que l'outil interministériel de décompte des emplois (ODE) comptabilise pour l'ensemble du programme 3 143 ETPT en 2009, alors que les ETPT réellement consommés s'élèvent à 3 262. Cet écart s'explique essentiellement par une sous-évaluation dans l'outil ODE des ETPT d'agents non titulaires non indicés. En effet, cet outil retraduit en ETPT la consommation de crédits liés aux contrats d'agents non titulaires, à partir du coût moyen indiciaire des titulaires du programme. Ce coût moyen étant supérieur au coût réel des non titulaires, l'outil minimise de 94 la consommation réelle des ETPT de cette population. Par ailleurs, la population des non titulaires étant très peu stable, la durée de présence d'un assistant de justice (AJ) pouvant être estimée à 6 mois et celle d'un vacataire à 3 mois, la gestion de ces populations oblige à traiter un nombre de prises en charge important durant l'année. Si l'on estime que chaque prise en charge génère une déperdition de 1 mois de consommation d'ETPT dans INDIA ODE, le nombre de mois non comptabilisés dans cet outil a pu être évalué à environ 25 ETPT en 2009.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t188 pages=37 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -1009,7 +979,6 @@ Le GVT positif (ou effet de carrière) constaté en 2009 est de 2,8 % pour l’e
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1067,7 +1036,6 @@ La légère augmentation du ratio par rapport à l’exercice précédent (+ 0,1
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 Les agents de greffe sont gérés conjointement par le Conseil d’État et le ministère de l'intérieur et figurent à ce titre dans la colonne des effectifs "partiellement gérés".
 
@@ -1115,7 +1083,6 @@ Les agents de greffe sont gérés conjointement par le Conseil d’État et le m
 Les crédits de titre 2 ont été fixés à 244 449 384 € en LFI 2009. Ils ont été abondés par 22 867 € de fonds de concours. La dotation du CAS pensions a été diminuée de 1 623 851 € en cours de gestion afin de prendre en compte la baisse de consommation induite par la diminution du taux intervenue en décembre 2009. Par ailleurs, la LFR 2009 a procédé à l’annulation de 1 300 000 €. Les crédits de titre 2 disponibles sur le programme se sont établis en 2009 à 241 548 400  €. La consommation globale des crédits de titre 2 s’élève à 239 040 414 €, soit près de 98% des crédits votés en LFI, et 99 % des crédits ouverts. Le disponible constaté en fin de gestion est lié à l’existence d’ETPT non consommés. L’impact en 2009 des hausses du point fonction publique intervenues respectivement le 1er juillet 2009 (+ 0,5 %) et le 1er octobre 2009 (+ 0,3 %) est de 0,46 M€. L’extension en année pleine des augmentations du point fonction publique de 2008 s’est élevée à 0,43 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret ° 2009-539 du 6 juin 2009, a représenté un coût de 0,1 M€.
 
@@ -1164,14 +1131,12 @@ La dotation initialement inscrite en LFI 2009 au titre du CAS pensions a été r
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 ### DÉPENSES HORS PERSONNEL
 
 Les crédits du hors titre 2 en LFI 2009, ont été fixés à 65 680 720 € en AE et 59 875 965 € en CP. Ils ont été abondés par des reports à hauteur de 5 148 761 € en AE et 1 460 245 € en CP et des fonds de concours pour un montant de 633 243 € en AE et CP. Des annulations de crédits à hauteur de 794 157 € en AE et 508 111 € en CP sont intervenues en cours de gestion. Au total, le programme disposait en 2009, tous mouvements compris, de 70 668 567 € en AE et 61 461 342 € en CP. Sur l’ensemble des crédits de titre 3 et 5 du programme, les taux de consommation des crédits ouverts sont de 87,5 % sur les AE et de 94,5 % sur les CP. Ce niveau de consommation est légèrement inférieur à celui, proche de 100% pour les CP, constaté traditionnellement sur ces dotations les années précédentes. En effet, la gestion 2009 a été marquée par deux événements importants, qui ont bouleversé considérablement le déroulement de l’exercice budgétaire : le rattachement de la Cour nationale du droit d’asile, à compter du 1er janvier 2009, et la création du tribunal administratif de Montreuil qui a ouvert ses portes le 1er septembre 2009. L’ouverture de ce tribunal s’est accompagnée de la délocalisation de deux services techniques du Conseil d’Etat, la direction des systèmes d’information et le centre de formation de la juridiction administrative, qui sont désormais installés à Montreuil, dans le  même immeuble que la nouvelle juridiction. La mise en œuvre de ces projets extrêmement lourds, dans des délais très courts, a obligé le Conseil d’Etat, qui dispose de services de gestion relativement modestes, à décaler sa programmation immobilière et informatique. C’est ce décalage de la programmation initiale, sans lequel ces opérations prioritaires inscrites en loi de finances pour 2009 n’auraient pu être menées à bien dans les délais impartis, qui explique la relative sous consommation des crédits de fonctionnement et d’investissement au cours de l’exercice 2009. Comme les années précédentes, une partie de ces CP non consommés correspond également à des engagements juridiques non ordonnancés avant la fin de l’exercice comptable, qui font l’objet d’un report sur l’exercice 2010.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p042-t180 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1206,7 +1171,6 @@ Les crédits du hors titre 2 en LFI 2009, ont été fixés à 65 680 720 € en 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1243,7 +1207,6 @@ En 2009, 531 ETP travaillés ont été affectés à cette fonction. Ces ETPT son
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La consommation constatée en 2009 sur cette action est supérieure à celle initialement prévue du fait, d’une part, de l’affectation de reports de crédits destinés à couvrir le montant des charges 2008 des cours administratives d’appel et, d’autre part, du rattachement de fonds de concours.
 
@@ -1297,7 +1260,6 @@ Les dépenses d’investissement affectées à la fonction juridictionnelle des 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 <!-- tableau id=p045-t172 pages=45 -->
 - **Titre** : ACTION n° 03 : Fonction juridictionnelle : Tribunaux administratifs
@@ -1338,7 +1300,6 @@ Les dépenses de fonctionnement de l’action 3 sont supérieures en 2009 aux pr
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### DÉPENSES LIEES A L’IMMOBILIER
 
@@ -1386,7 +1347,6 @@ Les dépenses d’investissement affectées à la fonction juridictionnelle des 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 <!-- tableau id=p047-t147 pages=47 -->
 - **Titre** : ACTION n° 04 : Fonction consultative
@@ -1424,7 +1384,6 @@ En 2009, 137 ETP travaillés ont été affectés à cette fonction, soit 37 memb
 En 2009, 587 ETP travaillés ont été affectés à cette action, soit 248 agents et 12 membres du Conseil d’État, 22 magistrats et 305 agents de greffe.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1453,7 +1412,6 @@ Les dépenses de frais de justice en matière administrative sont constituées d
 Les frais de justice sont étroitement liés à l’activité contentieuse des juridictions administratives, la part la plus importante de la dépense étant, de surcroît, exposée en fin de procédure. L’activité constatée en 2009 en données brutes étant la suivante : 220 875 affaires enregistrées ; 235 748 affaires en stock ; 236 248 affaires réglées. Sur la base d’un nombre de dossiers retraité afin de prendre en compte 80 % des sorties et 20 % des entrées, le coût moyen global en frais de justice d’un dossier de contentieux est de 32,28 €. La politique de maîtrise des dépenses de frais de justice engagée depuis plusieurs années a permis de réaliser des économies substantielles en matière d’affranchissement en 2006 et 2007. Toutefois, cette dépense a connu une augmentation sensible (+10%) en 2008, avec la hausse du contentieux et l’augmentation des tarifs postaux. En 2009, les juridictions administratives, fortement sensibilisées à cet enjeu, ont développé certaines initiatives, comme le portage avec les administrations de leur ressort, permettant ainsi de réaliser de nouvelles économies sur les frais d’affranchissement. D’autres économies pourraient résulter de la mise en place, dans la juridiction administrative, des télé-procédures, qui permettront, lorsque les parties ou leur mandataire le souhaiteront, d’échanger les mémoires, les actes de procédure voire les jugements, par voie dématérialisée, en faisant l’économie des frais d’affranchissement. Ces télé-procédures sont actuellement en cours d’expérimentation dans certaines juridictions.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 49 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -1497,7 +1455,6 @@ Les dépenses d’informatique (5 169 786 € en AE et 5 373 808 € en CP) sont
 Les dépenses d’investissement affectées à l’action soutien regroupent les dépenses engagées dans le cadre d’opérations immobilières concernant le Palais Royal, les dépenses communes aux trois niveaux de juridiction et à la Cour nationale du droit d’asile relatives aux acquisitions de biens d’équipement (véhicules, mobiliers) ainsi que les dépenses d’investissement informatique.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p050-t118 pages=50 -->
 | Nature de l’investissement | AE 2009 | CP 2009 |
@@ -1552,7 +1509,6 @@ En 2009, 223 ETP travaillés ont été affectés à cette action, soit 1 ETP tra
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 51 -->
 
 La consommation constatée en 2009 sur cette action est supérieure à celle initialement prévue. D’une part, les travaux réalisés dans les locaux de la Cour nationale du droit d’asile ont été imputés sur le titre 3 en gestion alors qu’ils l’avaient été sur le titre 5 dans le PAP. D’autre part, les frais d’interprétariat inscrits sur l’action soutien dans le PAP ont été imputés directement sur l’action de la Cour nationale du droit d’asile en gestion.
 
@@ -1590,7 +1546,6 @@ La consommation constatée en 2009 sur cette action est supérieure à celle ini
 Les dépenses relatives aux travaux de la Cour nationale du droit d’asile inscrites en titre 5 dans le PAP ont été imputées en titre 3 en gestion, conformément à la règle selon laquelle les travaux réalisés dans des locaux loués constituent des charges de fonctionnement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1686,7 +1641,6 @@ Cour nationale du droit d’asile
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 53 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1726,7 +1680,6 @@ L’action soutien du programme « Conseil d’État et autres juridictions admi
 Les écarts entre la prévision établie dans le cadre de la LFI 2009 et la dépense complète sont dus, pour l’essentiel, à une exécution des dépenses directes de personnel inférieure à la prévision, ainsi qu’au décalage de certaines opérations d’investissement. Par ailleurs, l’écart entre les ETPT réalisés et les ETPT prévus par action (cf. ci-dessus), a entraîné un déversement moins important de l’action « soutien » vers les actions de politique publique, à l’exception des actions « fonction juridictionnelle du Conseil d’Etat» et « fonction consultative »
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p054-t143 pages=54 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -1770,7 +1723,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 55 -->
 
 Ventilation des coûts de pilotage, de soutien et/ou de polyvalence
 
@@ -1793,7 +1745,6 @@ Les coûts directs du programme comprennent des charges de personnel et de fonct
 # PROGRAMME 126
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 Conseil économique, social et environnemental Programme n° 126 57 -->
 
 ### PROGRAMME 126
 
@@ -1810,7 +1761,6 @@ Les coûts directs du programme comprennent des charges de personnel et de fonct
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1827,7 +1777,6 @@ L’année 2009 a vu tout d’abord la prolongation du mandat des 233 membres du
 Afin d’entretenir les 16 000 m² du Palais d’Iéna, le Conseil a, en 2009, prélevé 0,7 M€ sur les titres 2 et 3 pour pouvoir effectuer les travaux d’étanchéité des toitures qui n’avaient pas été entrepris depuis plus de vingt ans. La mesure de fongibilité asymétrique qui a permis d’effectuer ces travaux, ne pourra pas être à nouveau mise en œuvre les années prochaines. Le gel et l’annulation de crédits de plus de 0,2 M€ a pesé sur le financement de la Caisse de retraite dont la pérennité est menacée sauf réabondement budgétaire comme ce fut à plusieurs reprises le cas dans le passé du fait de l’augmentation progressive des ayants droits depuis 1958.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 126 Conseil économique, social et environnemental 59 -->
 
 Pistes d'orientations futures Le projet de loi organique déposé par le gouvernement en août 2009 devrait déboucher sur une réforme profonde du fonctionnement et de la composition du CESE à compter du 1er octobre 2010 ; le CESE réfléchit aux mesures à prendre en interne pour pouvoir traiter les nouveaux thèmes environnementaux et améliorer sa réactivité pour répondre aux saisines urgentes. Il devra, de plus, traiter les pétitions citoyennes prévues par la loi organique, et assurer l’intégration des « hautes personnalités » (prévues dans l’article 9 du projet) dans le travail des sections et délégations. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1852,7 +1801,6 @@ Pistes d'orientations futures Le projet de loi organique déposé par le gouvern
 ### INDICATEUR 2.4 Echanges d’expériences avec les institutions étrangères
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1895,7 +1843,6 @@ Pistes d'orientations futures Le projet de loi organique déposé par le gouvern
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 Conseil économique, social et environnemental CRÉDITS DU PROGRAMME Programme n° 126 61 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1930,7 +1877,6 @@ Pistes d'orientations futures Le projet de loi organique déposé par le gouvern
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p062-t236 pages=62 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1955,7 +1901,6 @@ Pistes d'orientations futures Le projet de loi organique déposé par le gouvern
 Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ventilation entre catégories de dépenses n'a pas pu être effectuée.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 Conseil économique, social et environnemental CRÉDITS DU PROGRAMME Programme n° 126 63 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1978,7 +1923,6 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2002,7 +1946,6 @@ Action n°02 (40,70%)
 Action n°03 (5,81%)
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 126 Conseil économique, social et environnemental 65 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2019,7 +1962,6 @@ ACTION n° 02 : Fonctionnement de l’institution
 ACTION n° 03 : Communication et international
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2073,7 +2015,6 @@ Commentaires techniques
 Sources des données : CESE.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 126 Conseil économique, social et environnemental 67 -->
 
 Les travaux préparatoires à la loi organique ont occasionné des contacts très soutenus entre le CESE et le Parlement, d’où la croissance du nombre des auditions devant le Parlement.
 
@@ -2122,7 +2063,6 @@ Commentaires techniques
 Sources des données : CESE. Les taux de présence en section sont stables et ceux en plénière en très légère croissance, sans toutefois atteindre l’objectif fixé dans le  PAP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 2.3 : Fonctionnement
 
@@ -2154,7 +2094,6 @@ Commentaires techniques
 Sources des données : CESE.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2205,7 +2144,6 @@ Les dépenses de personnel du Conseil économique, social et environnemental, co
 Indemnités des membres : Depuis le 1er juillet 2009, les 233 membres du CESE perçoivent une rémunération mensuelle brute de 1 823,61 € (rémunération proprement dite et qui correspond au tiers de l’indemnité parlementaire fixée par le décret n° 58-1210 du 13 décembre 1958 portant loi organique relative à l’indemnité des membres du Parlement), complétée de l’indemnité de résidence (3%) soit 54,71 € et d’une indemnité représentative de frais, égale à la somme de ces deux premiers éléments, soit 1 878,32 €, soit un total de 3 756,64 €. Les cotisations à la caisse de retraites des anciens membres dues par les conseillers en activité s’élèvent à 589,79 € pour une durée de mandat inférieure à cinq ans et 294,90 € pour une durée égale ou supérieure à cinq ans. Compte tenu de la CSG et de la CRDS, le montant net mensuel perçu est de 2 875,33 € pour une durée de mandat inférieure à cinq ans et 3 170,22 € pour une durée égale ou supérieure à cinq ans. Les Présidents des 18 groupes composant le CESE perçoivent par ailleurs, en application de l’article 3-2éme alinéa, une indemnité égale à deux fois l’indemnité représentative de frais, au titre des frais de fonctionnement du groupe (3 756,64 €). Par ailleurs, les 72 membres de sections renouvelables par moitié tous les deux ans et désignés par décret perçoivent une indemnité brute mensuelle de 939,16 €, soit un net après CSG et CRDS de 866,28 €. Au total, l’exécution 2009 s’est traduite par une dépense de 12,22 M€. Le financement budgétaire de la caisse de retraite des anciens membres : Instituée par la loi n° 57-761 du 10 juillet 1957, son maintien a été confirmé par l’article 8 du décret n° 59-601 du 5 mai 1959. Pour ce qui concerne son financement, l’article 2 de son règlement précise, qu’il est assuré :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - par une retenue obligatoirement opérée chaque mois sur l’indemnité des membres du Conseil. Pour les conseillers ayant moins de 5 ans d’ancienneté celle-ci est égale à 15,70 % du total de l’indemnité brute (indemnité de base + indemnité de résidence + indemnité représentative de frais), pour les conseillers de plus de 5 ans d’ancienneté elle est de 7,85 % du total de l’indemnité brute. Le montant global de la retenue obligatoire a été de 1,2 M€ en 2009 ;
 
@@ -2237,7 +2175,6 @@ Indemnités des membres : Depuis le 1er juillet 2009, les 233 membres du CESE pe
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 71 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2289,7 +2226,6 @@ Indemnités des membres : Depuis le 1er juillet 2009, les 233 membres du CESE pe
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### MESURES GÉNÉRALES
 
@@ -2338,7 +2274,6 @@ Les hausses de la valeur du point fonction publique au 1er juillet 2009 (+ 0,5 %
 Les dépenses de fonctionnement : Les crédits de fonctionnement proprement dits ont été consommés à hauteur de 5,5 M€, soit une baisse importante par rapport à l’année 2008, cette baisse étant quasiment totalement due à la diminution des missions et voyages. Les dépenses informatiques se sont élevées à 0,4 M€ hors coût de formation informatique. Les membres du Conseil économique et social disposent, pour l’ensemble de leurs déplacements par chemin de fer ou avion sur tout le territoire métropolitain, d’un crédit annuel. S’agissant des membres du Conseil résidant en métropole, ces crédits n’ont pas été revalorisés depuis 1997. Pour les membres représentant des collectivités territoriales d’outre-mer et pour les représentants des Français de l’étranger, cette allocation correspond à 8 allers-retours par an entre leur domicile et Paris. En ce qui concerne les 72 membres de sections, ils sont remboursés en fonction de leur présence aux réunions de sections. Les crédits consommés en 2009 pour les déplacements des membres, sur crédits voyages, se sont élevés à 1,8 M€. Les investissements : Les crédits ont été consommés pour 1,77 M€. Ils ont concerné :
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 73 -->
 
 - un programme pluriannuel de mise en sûreté du Palais d’Iéna, notamment la création d’un PC de sécurité, ainsi que l’aménagement d’éléments de sécurité à l’entrée Rotonde du Palais d’Iéna ;
 
@@ -2349,7 +2284,6 @@ Les dépenses de fonctionnement : Les crédits de fonctionnement proprement dits
 - le commencement des études et travaux pour la rénovation du câblage informatique.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p074-t180 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2384,7 +2318,6 @@ Les dépenses de fonctionnement : Les crédits de fonctionnement proprement dits
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2440,7 +2373,6 @@ Les dépenses de fonctionnement : Les crédits de fonctionnement proprement dits
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -2455,7 +2387,6 @@ Les dépenses de fonctionnement : Les crédits de fonctionnement proprement dits
 # PROGRAMME 164
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières Programme n° 164 79 -->
 
 ### PROGRAMME 164
 
@@ -2473,7 +2404,6 @@ Les dépenses de fonctionnement : Les crédits de fonctionnement proprement dits
 <!-- /sommaire -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2490,7 +2420,6 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 - pour ce qui concerne l’activité de contrôle des comptes publics : La certification des comptes de l’Etat et du régime général de Sécurité sociale est une avancée majeure qui a déjà permis une amélioration notable de la comptabilité de l’Etat et de celle des organismes de sécurité sociale et qui contribue à l’amélioration de la fiabilité et de l’exactitude des comptes publics comme de la performance de la gestion publique. En termes d’organisation interne, cet exercice de certification est conduit, avec l’aide des experts dont le recrutement avait été autorisé en lois de finances et par des magistrats de la Cour pour lesquels cela représente une charge de travail nouvelle et importante sans pour autant que ne soit perdu de vue l’objectif de l’amélioration constante de la performance visée pour les activités juridictionnelles. La baisse de la performance dans ce domaine, constatée en 2009, apparaît conjoncturelle et s’explique par l’adaptation progressive de l’organisation interne en application de la réforme des procédures juridictionnelles qui se traduit par un allongement de la durée moyenne d’exécution des contrôles d’organismes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 164 Cour des comptes et autres juridictions financières 81 -->
 
 - pour ce qui concerne l’activité de contrôle de la performance de la gestion publique : En 2009, les réalisations sont conformes aux prévisions établies à la mi-2009 pour la Cour et les chambres régionales et territoriales des comptes. Les variations constatées par rapport à l’année sont principalement liées au caractère cyclique de l’activité de contrôle des organismes appartenant à la catégorie des comptes significatifs ainsi qu’à leur durée qui peut impacter deux exercices et ainsi faire évoluer de façon conséquente l’indicateur.
 
@@ -2514,7 +2443,6 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2561,7 +2489,6 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières CRÉDITS DU PROGRAMME Programme n° 164 83 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2600,7 +2527,6 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2619,7 +2545,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières CRÉDITS DU PROGRAMME Programme n° 164 85 -->
 
 <!-- tableau id=p085-t236 pages=85 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2656,7 +2581,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2702,7 +2626,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières CRÉDITS DU PROGRAMME Programme n° 164 87 -->
 
 <!-- tableau id=p087-t137 pages=87 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2721,7 +2644,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2748,7 +2670,6 @@ Action n°03 (5,53%)
 Action n°04 (26,21%)
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 164 Cour des comptes et autres juridictions financières 89 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2771,7 +2692,6 @@ ACTION n° 03 : Conseil et expertise
 ACTION n° 04 : Soutien aux activités des juridictions financières
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2801,7 +2721,6 @@ Cour et CRTC : le taux est constitué par le rapport entre le total des produits
 Le contrôle de la régularité est essentiel pour garantir la qualité du service comptable rendu par l’Etat et « l’image fidèle » que les comptes publics doivent donner de la gestion publique. La poursuite de cet objectif prend dorénavant une double forme qui améliore considérablement le service rendu par les juridictions financières. L’activité juridictionnelle se poursuit, permettant de juger les comptes publics et de sanctionner les éventuelles irrégularités. En 2009, la proportion de masse financière jugée ou certifiée a été conforme aux prévisions établies à la mi-2009 pour l’Etat et les collectivités locales. S’agissant des collectivités locales, la réalisation atteinte par les chambres régionales des comptes se situe dans la fourchette fixée, sans toutefois atteindre le niveau de performance de 2008. Cette hausse s’expliquait alors notamment par la mise en œuvre en 2008 du contrôle de certains grands comptes initialement prévu en 2007. Pour l’Etat, la fourchette assignée a également été respectée, mais le niveau de réalisation de l’indicateur est en baisse par rapport à 2008. Cette évolution s’explique principalement par une activité portant sur des organismes de taille moins importante et par la mise en œuvre de la réforme des procédures juridictionnelles, au titre de laquelle l’année 2009 marque une période de latence, se traduisant par une durée d’exécution de certains contrôles d’organismes plus longue que prévue initialement. Enfin, il faut relever que la mission de certification des comptes de l’Etat et de la sécurité sociale, qui n’entre pas dans cet indicateur mais pèse néanmoins sur les ressources de la Cour, a été assurée à 100% en 2009.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 91 -->
 
 ### OBJECTIF n° 2 : Contribuer à la performance de la gestion publique
 
@@ -2849,7 +2768,6 @@ L’indicateur est constitué par le rapport : somme des insertions ayant donné
 Contribuer à la performance de la gestion publique se traduit par le contrôle de la qualité de la gestion publique et par l’examen des gestions. Le champ et la nature des contrôles concernés par cet objectif sont distincts de celui des contrôles concernés par l’objectif 1 : l’objectif 2 recouvre des contrôles de régularité de la gestion et inclut une appréciation de la performance, en termes d’efficience et d’efficacité. Le champ de compétence (hors compétence facultative des juridictions financières) inclut un nombre considérable d’entités publiques ou privées qui oblige les juridictions financières à fixer un premier objectif général consistant à couvrir de manière adéquate et crédible leur domaine de compétence. L’objectif de couverture du champ de compétence appelle des critères et des indicateurs souples. Une dimension cyclique doit être prise en compte, dans l’examen ou le contrôle de la gestion, pour un certain nombre de contrôles qui ont un caractère incontournable, comme les grands comptes dans les CRTC. La Cour est quant à elle soumise dans certains domaines à l’obligation de publier de manière périodique les résultats d’un certain nombre de ses travaux (rapports publics). En outre, la Cour et les CRTC peuvent moduler leur intervention, entre contrôles simplifiés et contrôles approfondis. Un objectif en termes de pourcentage devrait dès lors être adossé à une norme de contrôle.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Par ailleurs, la mesure de l’appréciation de la qualité de la gestion publique passe aussi par des travaux communs des juridictions financières pour appréhender les résultats de grandes politiques publiques qui sont de plus en plus interministérielles et partenariales (État-Collectivités territoriales). Pour l’indicateur 2.1., la cible a été respectée et les réalisations de la Cour ont été conformes aux prévisions établies à la mi-2009 qui anticipaient la baisse constatée par rapport à 2008 (20% contre 24,1%). Les résultats constatés  pour les CRTC sont également conformes à la cible et en léger recul par rapport à ceux de 2008 (15% contre 16,8%). Ceci est dû en parti, comme pour l’objectif n°1, au fait que certains contrôles d’organismes de grande taille ont connu une durée d’exécution plus longue que prévue initialement. Par ailleurs, les CRTC sont associées de façon croissante aux enquêtes communes avec la Cour, en particulier pour les évaluations de politiques publiques incluant un volet déconcentré conduites à la demande du Parlement dans le cadre de l’article 58-2 ; ce qui réduit à la marge leurs capacités de contrôle. Les résultats de l’indicateur 2.2, relatif au suivi des effets des travaux insérés dans leurs rapports par les juridictions financières, mis en place dans le PAP 2008, se sont établis à un niveau proche de la réalisation 2007. Cette évolution limitée, après un résultat 2008 très supérieur à l’objectif fixé, s’explique par l’accent mis sur le suivi des référés dans le rapport public pour l’année 2009. Or, les référés n’entrent pas dans le décompte des insertions, ce qui se traduit mécaniquement par une baisse de l’indicateur sans que pour autant la politique de suivi ne se soit dégradée. OBJECTIF n° 3 : S’assurer que l’information des responsables nationaux et locaux ainsi que des citoyens sur la gestion et le fonctionnement des organismes publics est de qualité
 
@@ -2896,7 +2814,6 @@ Mode de calcul :
 Pour les CRTC : proportion des expertises et émissions d’avis des contrôles budgétaires réalisés dans les délais.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 93 -->
 
 Pour la Cour : proportion des travaux réalisés au titre de l’article 58-2 de la LOLF et L. 132-3-1 du CJF dans les délais légaux ou réglementaires impartis ns : non significatif
 
@@ -2923,14 +2840,12 @@ Mode de calcul :
 L’indicateur est constitué par le rapport : masse salariale de la fonction soutien / masse salariale globale des juridictions financières.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
 En 2009, le poids de la masse salariale de la fonction soutien dans la masse salariale totale du programme s’est établi à 13,8%, ce qui la situe au niveau constaté en 2008 et proche de celui de 2007. Ces résultats confirment la maîtrise du poids relatif de la masse salariale de la fonction soutien, bien que la prévision tendant à ramener cet indicateur à un niveau proche de la cible initialement fixée (12,5%), n’ait pas pu être atteinte en 2009. Cette évolution limitée doit cependant être examinée à l’aune des différentes mesures, votées en lois de finances, traduisant l’autonomie de gestion acquise par la Cour depuis 2006, notamment la création des corps communs administratifs. Enfin, les difficultés d’imputation des travaux des agents des juridictions financières sur plusieurs actions ; ce sur un volume de personnels limité, contribuent à gonfler artificiellement cet indicateur. Une réflexion sur ce point est engagée et devrait déboucher en 2011 sur une ventilation plus fine et plus conforme à la réalité des travaux des personnels rattachés à titre principal à l’action 4.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2974,7 +2889,6 @@ Précisions méthodologiques
 Le chiffrage de la consommation moyenne du plafond d’emplois, figurant dans INDIA ODE, est égal à 1 782 ETPT. Ce résultat comptabilise tout flux d’ETPT à partir de sa date de prise en charge financière et non de sa prise en charge administrative. Les chiffrages d’ETPT communiqués dans le RAP 2009, 1 800 ETPT, résultent d’un suivi rapproché de la gestion mise en œuvre par les services de la Cour des comptes. Ainsi, 1 800 ETPT ont été effectivement consommés pendant l’exercice 2009 pour un plafond de 1 841 ETPT.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p096-t113 pages=96 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -3008,7 +2922,6 @@ Le chiffrage de la consommation moyenne du plafond d’emplois, figurant dans IN
 - les recrutements prévus sont réalisés mais légèrement décalés dans le temps d’où une sous-consommation en ETP en moyenne annuelle. Par ailleurs, en ce qui concerne les personnels de catégorie C, l’écart entre la consommation réalisée en 2009 et le plafond d’emplois s’explique principalement par un ralentissement des recrutements pour tenir compte de la politique de requalification d’emplois mise en œuvre au sein des juridictions. Par rapport aux prévisions contenues dans le PAP 2009, les flux d’entrées-sorties se déclinent comme suit : SORTIES REALISEES EN 2009 - En ce qui concerne la catégorie A+, 94 départs avaient été prévus au PAP 2009 (soit 16 retraites, 42 départs définitifs et 36 départs temporaires) et 95 ont été réalisés en 2009 dont 20 départs en retraite contre 28 départs en retraite en 2007 et 31 départs en retraite 2008. Pour les autres catégories, le nombre de départs est également proche de la prévision.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 Les flux de sorties des personnels administratifs et techniques ont été proches de la prévision : au PAP 2009 étaient prévues 82 sorties des personnels de catégories A B et C (8 départs en retraite, 72 départs définitifs et 2 départs temporaires). Les sorties effectivement réalisées ont été de 86 pour les personnels A, B et C. S’agissant des départs en retraite de l’année 2009 des catégories A, B et C, ils sont supérieurs à ce qui avait été envisagé (6 départs prévus au PAP 2009, 25 réalisés). Les dates de départs en retraite sont difficiles à anticiper dans la mesure où elles relèvent de comportements individuels et de stratégies personnelles évolutives qu’il n’est pas aisé de comptabiliser sous forme de statistiques générales, compte tenu du faible effectif statistique en cause. Par ailleurs, la prévision des départs en 2009 s’appuyait sur un départ à l’âge de 65 ans alors que les personnels administratifs anticipent leurs départs. ENTREES REALISEES EN 2009 - En ce qui concerne les personnels de catégories A+ titulaires et non titulaires, les flux d’entrées sont très proches de ce qui avait été estimé au PAP 2009 (93 entrées prévues, 94 réalisées), Compte tenu des 95 sorties réalisées en 2009, le solde est  de -1 pour les A+. Tout en progressant par rapport aux années antérieures, les réintégrations de magistrats ont été moins importantes que prévues (31 retours de magistrats Cour et CRC prévus, 18 retours réalisés). Les recrutements parmi les A+ ont notamment concerné en 2009 :
 
@@ -3029,7 +2942,6 @@ Les flux de sorties des personnels administratifs et techniques ont été proche
 - 6 nominations au tour extérieur de conseiller maître (ce chiffre ne concerne que le nombre de recrutements nouveaux pour les juridictions et n’inclut pas les tours extérieurs concernant des fonctionnaires déjà affectés et rémunérés dans les juridictions). Soit un total de 94 recrutements de personnels de catégorie A+ en 2009. En ce qui concerne les personnels titulaires et non titulaires de catégorie A, B et C, les recrutements ont été conformes aux prévisions du PAP 2009, soit 103 arrivées de catégorie A, B et C. En l’absence de concours de recrutement direct de personnels administratifs, tous les recrutements de personnels de catégories A, B ou C sont intervenus par le biais d’accueils en détachement et de promotions internes : 39 A, 38 B et 26 C, soit un total de 103 arrivées réalisées en 2009.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3075,7 +2987,6 @@ Au regard des spécificités des juridictions financières, le tableau ci-dessus
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 Répartition des ETPT par action en 2009
 
@@ -3114,7 +3025,6 @@ Action 4 : Soutien aux activités des juridictions financières
 La poursuite des efforts de recrutements a permis d’augmenter la consommation d’emplois sur l’année par rapport à 2008. Il subsiste un écart entre la prévision et la réalisation des ETPT par action qui résulte de la persistance des vacances d’emplois de magistrats et d’experts. En effet, tout en progressant par rapport aux années antérieures, tous les postes d’experts ou de magistrats prévus pour l’action « contrôle externe et indépendant des comptes publics » n’ont ainsi pu être pourvus en 2009. Le coût des salaires toutes charges comprises (hors prestations sociales et allocations facultatives) est de 161,12 M€ en 2009. Le « contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique » constitue la mission majeure des juridictions financières avec 47% des emplois et 56% de la masse salariale. L'action « conseil et expertise » représente un peu plus de 5% des emplois et 6% de la masse salariale. Le « contrôle externe et indépendant des comptes publics » représente 27% des emplois et 24% de la masse salariale, tandis que les moyens en personnel alloués à la fonction de soutien représentent 21% des emplois et un peu moins de 14% de la masse salariale. Il convient de souligner que cette proportion inclut aussi des personnels administratifs concourant aux activités de contrôle (assistants de vérification) qui ne peuvent pas être affectés de façon univoque à une action. Par ailleurs, la charge des personnels administratifs accueillis en détachement dans les nouveaux corps des juridictions financières à compter de septembre 2007 a été imputée par convention sur l’action 4 « soutien aux activités des juridictions financières » dès lors qu’ils concourent à plusieurs actions du programme. Ces ETPT et les crédits associés sont, en revanche, répartis sur les actions correspondantes dans le cadre de la comptabilité analytique des coûts.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p100-t236 pages=100 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -3159,7 +3069,6 @@ La rubrique « administrant et gérant » intègre les agents chargés de la pai
 La valorisation financière du schéma d’emploi et du GVT négatif tient compte des flux 2009 des entrants et des sortants et des coûts moyens constatés.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 101 -->
 
 <!-- tableau id=p101-t113 pages=101 -->
 | Catégorie d’emploi | Coûts d’entrée (1) réalisation | Coûts de sortie (1) réalisation |
@@ -3198,7 +3107,6 @@ Globalement, l’incidence financière du GVT est de l’ordre de 2,3 M€, soit
 - pour les agents de la catégorie A : 3,07 %, - pour les agents de la catégorie B : 2,29 %,
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - pour les agents de la catégorie C : 2,55 %.
 
@@ -3235,7 +3143,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 En 2009, les crédits consacrés aux prestations sociales et allocations diverses ont représenté 0,75 M€, dont 0,34 M€ au titre des remboursements forfaitaires de transports et 0,16 M€ au titre des congés de longue durée. 14 agents (Cour et CRC) sont en congé de longue durée à la date du 31 décembre 2009 (stock). 31 agents (Cour et CRC) ont eu un accident de service, de travail ou de maladies professionnelles au cours de l’année 2009.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 103 -->
 
 ### DÉPENSES HORS PERSONNEL
 
@@ -3248,7 +3155,6 @@ Le montant des crédits hors titre 2 inscrits en loi de finances initiale s’é
 - de l’inscription des reports pour 0,66 M€, - du report des fonds de concours perçus au titre de la rémunération des « commissariats aux comptes » pour un montant de 5 M€, - d’annulations pour 0,31 M€ au titre du financement de besoins imprévus décidés au titre de la solidarité gouvernementale, - de la perception à hauteur de 1,76 M€ de fonds de concours et attributions de produits. Le montant des fonds de concours et attributions de produits encaissées en 2009, soit 1,76 M€, est légèrement supérieur à celui prévu en LFI, soit 1,63 M€. Les principales recettes concernent le versement effectué par les organisations internationales pour lesquelles la Cour des comptes assure un mandat de commissariat aux comptes. Les crédits attribués au titre de la réserve parlementaire (soit 0,4 M€) ont permis notamment d’améliorer les conditions d’accès aux personnes à mobilité réduite et de conduire des opérations d’aménagement axées sur la sécurité des agents. La réserve de précaution a été levée dans son intégralité le 19 janvier 2009. Enfin, aucun mouvement de fongibilité asymétrique n’a été opéré au cours de la gestion 2009. Sur les 42,76 M€ d’AE ouvertes en 2009, le montant des engagements juridiques s’est établi à 30,23 M€. Le solde, soit 12,53 M€, qui a fait l’objet d’un report sur la gestion 2010, porte sur la « bascule » des autorisations d’engagement liées à la poursuite d’opérations immobilières (poursuite de la création d’espaces de réunion et opérations immobilières intéressant les chambres régionales des comptes) et sur le stock des fonds de concours « Commissariat aux comptes » non consommés en 2009. Sur les 44,19 M€ de CP ouverts en 2009, le montant des crédits consommés s’élève à 37,38 M€, laissant apparaître un montant disponible de 6,81 M€. Ce montant l’objet d’un report sur la gestion 2010. Le taux de consommation des crédits ouverts, soit 84,59%, en légère diminution par rapport à l’exercice antérieur, soit 87,95 %, s’explique par le glissement de certaines opérations immobilières. L’exécution des dépenses hors personnel est assurée sur les 27 BOP constituant le programme « Cour des comptes et autres juridictions financières ». S’agissant des dépenses relevant du titre 3, le montant des AE consommées s’élève à
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 26,83 M€  et celui des CP consommés à  26,48 M€. Sur le titre 5, ces montants s’élèvent respectivement à 3,38 M€ et à 10,88 M€. A ces dépenses viennent s’ajouter celles imputées sur le titre 6. Tous titres confondus, la consommation de crédits de paiement hors titre 2 se répartit principalement entre le poste « dépenses immobilières » (58%), le poste « équipement et fonctionnement courant des services » (32%) et, enfin, le poste « informatique et télécommunications » (10%)
 
@@ -3285,7 +3191,6 @@ Informatique et télécom
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 105 -->
 
 <!-- tableau id=p105-t113 pages=105 -->
 |  | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
@@ -3311,14 +3216,12 @@ Informatique et télécom
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les ratios ont été établis en prenant en compte les dépenses suivantes :
 
 -l’acquisition de logiciels bureautique, - l’acquisition de matériels informatiques (pc, imprimantes), - les supports bureautiques (infogérance), les fournitures informatiques, - la maintenance des logiciels antivirus sur PC et serveurs bureautiques, - les formations informatiques, L’évolution constatée entre 2009 et 2008 s’explique par l’impact sur 2008 de la migration vers le nouveau système de messagerie électronique des juridictions financières. L’année 2009 correspond au tendanciel normal de fonctionnement en bureautique. Aucun investissement hors micro ordinateur n’a été effectué lors de l’année 2009. Le nombre de postes bureautique (soit 2 013 postes) intègre l’ensemble des postes fixes et portables dédiés aux agents pour l’exercice de leurs missions. Il prend en compte, notamment, les portables mis à la disposition des agents à l’occasion de leurs déplacements, principalement dans le cadre des missions de certification, les postes de travail dédiés à la formation (salles de formation), à l’accès à la documentation en ligne  Il ne prend pas en compte ceux constituant un stock de sécurité constitué en vue du télétravail pendant la période prévisionnelle de la pandémie de la grippe A (de l’ordre d’une centaine).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 107 -->
 
 <!-- tableau id=p107-t184 pages=107 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3360,7 +3263,6 @@ Les ratios ont été établis en prenant en compte les dépenses suivantes :
 L’évolution par rapport à l’exercice précédent, soit une diminution de plus de 7 millions d’euros du montant des engagements juridiques non couverts par des paiements, s’explique principalement par les paiement effectués en 2009 au titre de l’opération immobilière « rénovation de la tour Chicago ».
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3399,7 +3301,6 @@ Les dépenses de fonctionnement réalisées sur cette action correspondent aux m
 La répartition par catégorie des 842 ETPT rémunérés sur l’action « contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique » est la suivante : 452 agents de catégorie A+, 147 agents de catégorie A, 145 agents de catégorie B et 98 agents de catégorie C.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 109 -->
 
 Le coût moyen annuel par ETPT pour cette action s’élève à 107 035 € charges patronales et prestations sociales incluses et à 73 470 € hors charges patronales et prestations sociales. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3444,7 +3345,6 @@ La répartition par catégorie des 95 ETPT rémunérés sur l’action « consei
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les dépenses de fonctionnement réalisées sur cette action concernent essentiellement les commissariats aux comptes de l’ONU et de certaines organisations internationales. Elles correspondent, d’une part, au coût de fonctionnement des services de la Cour localisés à New York et Genève et, d’autre part, aux frais de déplacement (transports et missions) des magistrats de la Cour des comptes et des CRTC qui ont participé à ces commissariats ainsi que quelques prestations de services spécifiques liées à cette activité. ACTION n° 04 : Soutien aux activités des juridictions financières
 
@@ -3482,7 +3382,6 @@ La répartition par catégorie des 377 ETPT rémunérés sur l’action « souti
 Toutes les dépenses de fonctionnement indivises de la Cour des comptes et des autres juridictions financières sont exécutées sur cette action, à l’exception des dépenses liées aux marchés conclus dans le cadre de la certification des comptes de l’Etat et de la sécurité sociale qui sont imputées sur l’action n°1. Elles correspondent essentiellement aux moyens de fonctionnement de l’administration (moyens généraux, communication, documentation, informatique).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 111 -->
 
 Parmi les dépenses exposées sur l’action 4, le poste « dépenses immobilières » s’est établi à 12,10 M€, soit 50 % des dépenses du titre 3. Sur ce montant, la dépense relative aux loyers a représenté 7,72 M€  (y compris les loyers budgétaires et le relogement des services pendant la rénovation de la Tour « Chicago », ex Tour des Archives du Palais Cambon). Le solde s’est réparti entre les dépenses exposées au titre des fluides (1,1 M€), du nettoyage (1,17 M€) de l’entretien courant (1,51 M€) et du gardiennage (0,65 M€). Les dépenses informatiques sont essentiellement des dépenses de fonctionnement qui concernent :
 
@@ -3511,7 +3410,6 @@ L’ensemble des dépenses d’investissement indivises de la Cour des comptes e
 Les dépenses d’investissement informatiques sont essentiellement liées au renouvellement des micro-ordinateurs, des imprimantes et à la mise en œuvre de la technologie dite de « virtualisation » de l’infrastructure des serveurs pour 0,57 M€, auquel s’ajoute l’acquisition de logiciels liées à cette technologie pour 0,1 M€ ainsi que le changement d’un autocommutateur à la CRC Ile de France pour 0,05 M€). S’agissant des dépenses d’équipement, elles concernent essentiellement l’acquisition de mobiliers (0,49 M€) dont 0,38 M€ au titre du relogement des agents dans la Tour « Chicago », le renouvellement d’une partie du parc automobile et l’acquisition de matériels. Concernant les opérations immobilières, le montant des travaux réalisés dans le cadre de la Tour « Chicago » s’élève à 8,4 M€ ; les autres dépenses concernent principalement la poursuite d’opérations intéressant les chambres régionales et territoriales des comptes (mise en conformité de la sécurité, rénovation et ravalement) au titre d’obligations réglementaires.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p112-t150 pages=112 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3524,7 +3422,6 @@ Les dépenses d’investissement informatiques sont essentiellement liées au re
 Cette dépense, correspond à la prise en charge financière des cotisations aux organisations internationales d’institutions supérieures de contrôle.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 113 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3601,7 +3498,6 @@ Soutien aux activités des juridictions financières
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLR 2009 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -3638,7 +3534,6 @@ En effet, les 1 800 ETPT réalisés en 2009 se répartissent comme suit :
 La comparaison entre les dépenses directes effectives des actions de politique publique et les prévisions établies dans le cadre de la LFI 2009 fait apparaître un poids de l’ « action soutien » un peu plus élevé, pour un montant de l’ordre de 1,2 M€, en raison principalement des difficultés d’imputation des rémunérations des agents du programme sur plusieurs actions. La répartition des ETPT entre les actions de politique publique est légèrement différente de celle prévue dans la LFI 2009, mais demeure cohérente. Les écarts entre les dépenses complètes effectives des actions de politique publique et les prévisions peuvent être expliqués essentiellement par la sous-consommation de la masse salariale notamment due aux vacances constatées. La dépense complète de l’action 1 prévue en 2009 était de 67,57 M€, la réalisation est de 60,57 M€. La dépense complète de l’action 2 prévue en 2009 était de 122,79 M€, la réalisation est de 124,19 M€. La dépense complète de l’action 3 prévue en 2009 était de 19,85 M€, la réalisation est de 14,48 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2009 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 115 -->
 
 <!-- tableau id=p115-t143 pages=115 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -3671,7 +3566,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLR 2009 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 

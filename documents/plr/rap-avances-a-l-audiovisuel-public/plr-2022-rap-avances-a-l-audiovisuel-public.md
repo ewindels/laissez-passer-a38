@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -137,7 +136,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances à l'audiovisuel public
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -162,7 +160,6 @@ La mission que constitue le volet « dépenses » du présent compte de concou
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Avances à l'audiovisuel public Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -205,7 +202,6 @@ La mission que constitue le volet « dépenses » du présent compte de concou
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission Équilibre du compte et recettes PLR 2022 -->
 
 ## Équilibre du compte et recettes
 
@@ -243,7 +239,6 @@ La mission que constitue le volet « dépenses » du présent compte de concou
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Avances à l'audiovisuel public Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -297,7 +292,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -331,7 +325,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Avances à l'audiovisuel public Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -375,7 +368,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 841 : France Télévisions
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -418,7 +410,6 @@ Sur le plan de la gestion, l’exercice 2022 a été marqué par :
 - une masse salariale maîtrisée et un nombre d’ETP à nouveau en baisse (-99 vs. 2021).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Bilan stratégique France Télévisions Programme n° 841 17 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -443,7 +434,6 @@ Sur le plan de la gestion, l’exercice 2022 a été marqué par :
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -499,7 +489,6 @@ Le chiffre annuel correspond à la moyenne des moyennes des différentes offres 
 Source des données   : Harris et IFOP.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Télévisions Programme n° 841 19 -->
 
 Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
 
@@ -550,7 +539,6 @@ Mode de calcu l : dépenses réglementaires consacrées à la production d’œ
 Source des données  : France Télévisions.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p020-t134 pages=20 -->
 - **Titre** : Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
@@ -588,7 +576,6 @@ Les fictions françaises diffusées en première partie de soirée sur France 2 
 Les fictions traitant de thématiques sociétales restent particulièrement appréciées du public, en se distinguant notamment sur les dimensions d’impact (ce programme « m’a fait vivre des moments forts », « m’a donné envie d’en parler autour de moi » …), d’originalité (« c’est un programme différent et original », « la thématique n’est pas souvent traitée à la télévision »…) et d’éducation (« j’ai appris des choses », « ce programme m’a fait réfléchir »…).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Télévisions Programme n° 841 21 -->
 
 La fiction Mise à nu sur le harcèlement en ligne obtient la meilleure note pour le genre en 2022 parmi les programmes de France Télévisions (8,8/10). Elle enregistre 91 % de réponses positives sur la dimension d’impact, 92 % sur les qualités éducatives (soit les meilleures notes pour une fiction française sur ces deux dimensions en 2022, toutes chaînes confondues) et 97 % sur l’originalité, parmi les plus hauts niveaux en 2022.
 
@@ -619,7 +606,6 @@ Après deux années fortement impactées par l’actualité liée à la crise sa
 - le média global (tv, radio, numérique) franceinfo est suivi par 27 millions d’utilisateurs chaque semaine (+7 % en un an).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – S'adresser au public le plus large dans un environnement numérique
 
@@ -684,7 +670,6 @@ Le comptage d’une vidéo vue obéit à deux conditions :
 La technologie eStat’Streaming est la mesure de référence pour les acteurs TV présents sur le digital  : elle nourrit également la nouvelle mesure TV qui inclut les écrans digitaux. L’intérêt de l’indicateur de vidéos vues réside surtout au niveau éditorial, cela permet d’identifier les contenus forts au sein des différentes offres.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Télévisions Programme n° 841 23 -->
 
 Nombre d’utilisateurs mensuels des offres numériques de France Télévisions (hors information)
 
@@ -730,7 +715,6 @@ Après deux années bouleversées par la crise sanitaire, les Français retrouve
 En parallèle, les services payants de vidéo à la demande (SVOD)[1] se sont installés dans les usages. 29,5 millions d’individus de six ans et plus déclarent utiliser actuellement au moins une plateforme SVOD (+1,7 million d’utilisateurs par rapport à 2021), avec un usage multiplateformes qui s’amplifie. Chaque jour, ces plateformes réunissent en moyenne 8,9 millions d’utilisateurs âgés de 15 ans et plus (contre 8,6 millions en 2021 et 8 millions en 2020). Netflix reste net leader, mais c’est désormais Prime Vidéo qui recrute le plus d’abonnés avec un positionnement généraliste (dont des droits d’évènements sportifs) et Disney+ assoit son statut de troisième plateforme en France.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2022 -->
 
 La consommation globale de vidéo s’appuie également sur les réseaux sociaux et les plateformes vidéo gratuites. YouTube est en tête des plateformes vidéo avec chaque jour près de 19,8 millions de vidéonautes de 15 ans et plus[2], en hausse de 4 % par rapport à 2021, et l’application Tiktok[3] – plébiscitée par les jeunes – affiche une progression très importante en un an (+2,2M en moyenne quotidienne) avec 7,4 millions d’utilisateurs 15 ans et plus quotidiens.
 
@@ -765,7 +749,6 @@ Dans le détail, les audiences numériques affichent cependant des niveaux toujo
 - l’offre numérique franceinfo voit sa fréquentation progresser avec 3,3 millions de visiteurs uniques en moyenne par jour (3 millions en 2021 ; 3,6 millions en 2020 ; 2,7 millions en 2019), dont 900 000 pour les sites régionaux ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Télévisions Programme n° 841 25 -->
 
 - après trois ans d’exploitation, Okoo enregistre 18,4 millions de vidéos vues par mois en moyenne, en progression de plus de 15 % par rapport à 2021. L’offre jeunesse cumule plus de 500 millions de vues sur l’année 2022, soit 1,4 million de vidéos consommées chaque jour.
 
@@ -826,7 +809,6 @@ Contrats aidés (alternants, contrats de professionnalisation) : nombre de jour
 [^3]: [3] Source : Médiamétrie – Mesure Internet Global (janvier-décembre 2022)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2022 -->
 
 Stagiaires : pas de calcul d’ ETP, même s’ils génèrent des jours payés
 
@@ -887,7 +869,6 @@ La réalisation 2022 correspond à l’arrêté des comptes 2022 sous réserve d
 Source des données  : France Télévisions.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Télévisions Programme n° 841 27 -->
 
 #### INDICATEUR
 
@@ -920,7 +901,6 @@ Les efforts ont été poursuivis en 2022, parallèlement à la mise en œuvre de
 La masse salariale 2022 (hors indemnités de départ en retraite et de licenciements, suppléments de cachets et intéressement) s’élève à 871,7 M€ contre 884 M€ au budget, l’écart favorable de 12,3 M€ s’expliquant, malgré la mesure générale liée à l’inflation, notamment par un effet volume (moins d’ ETP) et une provision pour congés en économie (grâce à une politique de plafonnement de l’alimentation du CET ainsi que des départs de l’entreprise en cours d’année).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Ressources propres
 
@@ -945,7 +925,6 @@ Dans ce contexte, France Télévisions a préservé en 2022 une exploitation éq
 L’index se situe au même niveau qu’en 2021, à savoir 99 %, traduisant les efforts résolus du groupe en faveur de l’égalité salariale.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales France Télévisions Programme n° 841 29 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -980,7 +959,6 @@ L’index se situe au même niveau qu’en 2021, à savoir 99 %, traduisant les
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1021,7 +999,6 @@ L’index se situe au même niveau qu’en 2021, à savoir 99 %, traduisant les
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales France Télévisions Programme n° 841 31 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1043,7 +1020,6 @@ L’index se situe au même niveau qu’en 2021, à savoir 99 %, traduisant les
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1073,7 +1049,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Il est à noter que les six entités de l’audiovisuel public sont exonérées du paiement de la taxe sur les salaires du fait de l’assujettissement de la contribution à l’audiovisuel public à la taxe sur la valeur ajoutée (taux réduit de 2,1 %). Le montant de cette taxe serait d’environ 100 M€ pour l’ensemble du secteur (estimation réalisée sur la base des rémunérations brutes versées en 2021).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Justification au premier euro France Télévisions Programme n° 841 33 -->
 
 ## Justification au premier euro
 
@@ -1114,7 +1089,6 @@ Le budget 2022 repose sur une diminution des effectifs par rapport au budget 202
 2 – L’exécution 2022 se traduit par un résultat d’exploitation (avant transformation et Salto) à l’équilibre pour la septième année consécutive  : les objectifs ont été atteints dans un contexte où le conflit en Ukraine et l’inflation ont impacté défavorablement l’activité et l’économie de l’entreprise.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 Justification au premier euro PLR 2022 -->
 
 Les faits marquants 2022 de France Télévisions sont les suivants :
 
@@ -1151,7 +1125,6 @@ Après prise en compte des commissions de régie et ayants-droit (312,1 M€), 
 Le total des charges d’exploitation (2 554,5 M€) est supérieur de 12,2 M€ par rapport à 2021 et de 9,8 M€ par rapport au budget initial 2022.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Justification au premier euro France Télévisions Programme n° 841 35 -->
 
 Le coût de grille (2 081,8 M€) affiche une hausse de 6,6 M€ (+0,3 %) par rapport à 2021 et de 11,7 M€ (+0,6 %) par rapport au budget. Cette légère hausse s’explique en partie par la couverture de la guerre en Ukraine et les effets de l’inflation sur les charges. Par genre, les évolutions par rapport au budget sont les suivantes :
 
@@ -1172,7 +1145,6 @@ Les coûts supports (327,1 M€) sont en hausse de 2,8 M€ par rapport aux pr
 Par rapport au budget, les autres dépenses (145,6 M€) sont inférieures de 1 M€ : les subventions Cinéma (18,8 M€) sont en ligne avec les prévisions budgétaires. Les variations de provisions et autres charges (29,5 M€), sont équivalentes à celles prévues dans le budget initial (effet conjugué d’un dépassement sur les litiges d’exploitation, d’un niveau de provisions non prévu au budget et d’une PIDR inférieure au budget liée à un reclassement de son coût au niveau du résultat financier et de moindres départs en retraite avec la fin de la RCC). Les frais généraux (97,3 M€) sont en recul de 1 M€ par rapport au budget, notamment en raison d’un effet volume favorable sur les ETP qui compensent partiellement les surcoûts sur l’énergie et les dépenses.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 Justification au premier euro PLR 2022 -->
 
 Les autres éléments liés à l’exploitation hors transformation et Salto sont les suivants :
 
@@ -1205,7 +1177,6 @@ La masse salariale 2022 (hors départs et litiges, suppléments de cachets et fo
 Le groupe termine l’exercice 2022 avec une trésorerie positive de 122,4 M€, dont 5,5 M€ correspondant à l’intégration proportionnelle du niveau de trésorerie de Salto. Elle résulte d’une augmentation du besoin en fonds de roulement en 2022 et du versement du « plan de relance ». A contrario, la réduction du passif social est plus importante qu’anticipée (départs RCC et augmentation du crédit de TVA résultant de l’évolution des concours publics). Enfin, l’augmentation de capital réalisée en 2022 est supérieure au budget.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Justification au premier euro France Télévisions Programme n° 841 37 -->
 
 <!-- tableau id=p037-t642 pages=37 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1218,7 +1189,6 @@ Le groupe termine l’exercice 2022 avec une trésorerie positive de 122,4 M€
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 France Télévisions Programme n° 841 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p038-t164 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1252,7 +1222,6 @@ Le groupe termine l’exercice 2022 avec une trésorerie positive de 122,4 M€
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Justification au premier euro France Télévisions Programme n° 841 39 -->
 
 ### Justification par action
 
@@ -1282,7 +1251,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 842 : ARTE France
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1307,7 +1275,6 @@ En 2022, les résultats atteints par la société confirment la réussite de sa 
 La dotation publique allouée à ARTE France en 2022 s’élève à 272,9 M€ HT, hors compensation des effets fiscaux de la suppression de la CAP, soit une baisse de 5,3 M€ par rapport aux dotations effectivement perçues en 2021 (cette baisse s’explique principalement qu’une contribution exceptionnelle de 5 M€ avait été attribuée à ARTE France en 2021 dans le cadre de France relance). La maîtrise des charges en cours d’exercice a permis à ARTE France d’atteindre, sur toute l’année, un niveau d’investissement direct dans les programmes de 148,8 M€, soit un montant supérieur de 0,91 M€ aux prévisions initiales.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 842 ARTE France 43 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1328,7 +1295,6 @@ La dotation publique allouée à ARTE France en 2022 s’élève à 272,9 M€ 
 ##### INDICATEUR 3.2 : Index égalité femmes-hommes
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1383,7 +1349,6 @@ Les programmes inédits sont ceux diffusés pour la première fois à la télév
 N.B. : le suivi du volume horaire de programmes inédits n’a pas été reconduit dans le COM 2020-2022.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 842 ARTE France 45 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1420,7 +1385,6 @@ ARTE France est parvenue à préserver autant que possible en 2022 les efforts e
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -1468,7 +1432,6 @@ Sources des données : ARTE France.
 Frais généraux : ils correspondent aux dépenses des services communs et des dépenses d’administration générale. Sources des données  : ARTE France.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 842 ARTE France 47 -->
 
 <!-- tableau id=p047-t140 pages=47 -->
 - **Titre** : Indicateur de suivi : Effectif d’Arte France (en équivalents temps plein)
@@ -1511,7 +1474,6 @@ Les charges de personnel d’ARTE France s’établissent à 20,8 M€ en 2022,
 L’engagement d’ARTE pour promouvoir l’égalité professionnelle et pour valoriser la place des femmes dans la société se traduit aussi bien au sein de l’entreprise que dans sa programmation. L’index d’égalité femmes-hommes progresse d’un point en 2022 par rapport à 2021 pour atteindre 99 sur 100.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1546,7 +1508,6 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et pour va
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 842 ARTE France 49 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1587,7 +1548,6 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et pour va
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1609,7 +1569,6 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et pour va
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 842 ARTE France 51 -->
 
 ## Justification au premier euro
 
@@ -1646,7 +1605,6 @@ ARTE, chaîne culturelle européenne, a stabilisé en 2022 ses résultats d’au
 - Par ailleurs, l’ancrage européen de la chaîne culturelle ARTE se matérialise par la forte progression de l’audience numérique captée hors de France et d’Allemagne, qui atteint en 2022 en moyenne 45,1 millions de vidéos vues chaque mois, soit +45 % comparativement à la moyenne de l’année 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE France Programme n° 842 Justification au premier euro PLR 2022 -->
 
 ##### II - Les comptes 2022
 
@@ -1665,7 +1623,6 @@ Ces économies ont permis de reconstituer en fin d’année une partie du report
 Le tableau budgétaire et les comptes sociaux 2022 seront définitivement approuvés par l’Assemblée générale des actionnaires en juin 2023. Ils sont fournis ci-dessous dans leur version provisoire.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 842 ARTE France 53 -->
 
 <!-- tableau id=p053-t164 pages=53 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1678,7 +1635,6 @@ Le tableau budgétaire et les comptes sociaux 2022 seront définitivement approu
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 ARTE France Programme n° 842 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p054-t164 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1712,7 +1668,6 @@ Le tableau budgétaire et les comptes sociaux 2022 seront définitivement approu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 842 ARTE France 55 -->
 
 ### Justification par action
 
@@ -1742,7 +1697,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 843 : Radio France
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1773,7 +1727,6 @@ Ce contrat a été prolongé d’un an à travers un avenant pour l’année 202
 La société a par ailleurs bénéficié en 2022 d’une dotation de fonctionnement de 566,3  M€ HT, soit une dotation en baisse de -3 M€ par rapport à la LFI 2021 dans le cadre de la contribution des entreprises de l’audiovisuel public au redressement des finances publiques. Comme en 2021, Radio France a bénéficié d’une subvention d’investissement de 10 M€ en 2022, dédiés au chantier de réhabilitation de la maison de la radio. Elle a par ailleurs bénéficié d’une dotation exceptionnelle de 5 M€ dans le cadre du plan de relance.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 843 Radio France 59 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1802,7 +1755,6 @@ La société a par ailleurs bénéficié en 2022 d’une dotation de fonctionnem
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1849,7 +1801,6 @@ Les données prises en compte incluent l’ensemble des concerts donnés par les
 Ces données concernent deux saisons successives (saison n de janvier à juin et saison n+1 de septembre à décembre). Sources des données  : Radio France, Données issues du logiciel de billetterie.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 843 Radio France 61 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1872,7 +1823,6 @@ Les indicateurs fixés pour 2022 afin d’évaluer la richesse et la qualité de
 Ces résultats illustrent le statut de média public de référence et d’acteur majeur de la musique et de la culture de Radio France, et témoignent de la diversité de son offre radiophonique musicale et culturelle.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – S'adresser au public le plus large dans un environnement numérique
 
@@ -1922,7 +1872,6 @@ Visites : Cet indicateur permet de rendre compte du nombre de visites mensuelle
 Sources : Office de Justification de la Diffusion (OJD) pour les visites, Médiamétrie pour les podcasts et AT Internet pour les écoutes à la demande (dit AOD) pour les moyennes mensuelles en millions.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 843 Radio France 63 -->
 
 #### INDICATEUR
 
@@ -1967,7 +1916,6 @@ En 2022, France Musique a été écoutée en moyenne par un million d’auditeur
 La fréquentation tous supports numériques enregistre une nouvelle fois une très forte progression en 2022, avec des records atteints par toutes les stations (269 millions de visites mensuelles contre 264,2 millions en 2021).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 Objectifs et indicateurs de performance PLR 2022 -->
 
 De même, les écoutes mensuelles à la demande, hors vidéos franceinfo, atteignent 165 millions en 2022, contre 139 millions en 2021.
 
@@ -2014,7 +1962,6 @@ Les charges de personnel comprennent les rémunérations et charges, indemnités
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 843 Radio France 65 -->
 
 Précisions méthodologiques
 
@@ -2083,7 +2030,6 @@ Mode de calcu l :
 Cet indicateur est défini par la loi du 5 septembre 2018 et comporte cinq paramètres  : l’écart de rémunération entre les femmes et les hommes à poste égal et âge comparable, le nombre de femmes parmi les dix plus hautes rémunérations, le pourcentage de salariées ayant bénéficié d’une augmentation dans l’année de leur retour de congés maternité, l’écart de taux de promotions entre les femmes et les hommes ainsi que l’écart de taux d’augmentations individuelles de salaire.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2120,7 +2066,6 @@ Radio France est particulièrement attentive au respect de l’égalité entre l
 Ce score n’est toutefois pas représentatif de l’ensemble des efforts entrepris par p Radio France pour progresser dans ce domaine. En effet Radio France fait mieux que la moyenne TV et Radio sur les expertes dont le taux au global est de 45 % alors qu’il atteint 48 % pour Radio France, ou encore s’agissant du temps de parole des femmes à l’antenne qui atteint 41 % pour Radio France, contre 36 % au global.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 843 Radio France 67 -->
 
 ##### Analyse globale des résultats et de la performance de l’objectif n° 3
 
@@ -2129,7 +2074,6 @@ La prévision 2022 (avec un résultat net déficitaire à -1,7 M€) est marqu�
 Les charges de personnel supérieures du fait du niveau élevé des indemnités transactionnelles (inaptitudes) et d’une prévision d’exécution du budget CDD proche de celle de 2021. L’ajustement de la provision de fin de RCC vient compenser une partie de ces effets.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -2164,7 +2108,6 @@ Les charges de personnel supérieures du fait du niveau élevé des indemnités 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 843 Radio France 69 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2205,7 +2148,6 @@ Les charges de personnel supérieures du fait du niveau élevé des indemnités 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2227,7 +2169,6 @@ Les charges de personnel supérieures du fait du niveau élevé des indemnités 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 843 Radio France 71 -->
 
 ## Justification au premier euro
 
@@ -2271,7 +2212,6 @@ Les achats et charges externes s’établissent à 186,5 M€ dans la PFA, en a
 - la hausse des charges liées aux partenariats (de 15,8 M€ en 2021 à 16 M€ dans la PFA soit +0,2 M€). Pour mémoire, ces charges sont financées par des produits d’un montant équivalent.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 Justification au premier euro PLR 2022 -->
 
 Les charges de personnel s’élèvent à 401,8 M€ dans la PFA, en augmentation par rapport aux comptes 2021 (+5,1 M€) et par rapport au budget initial 2022 (+5,5 M€). Dans le détail :
 
@@ -2314,7 +2254,6 @@ Les investissements correspondant aux acquisitions d’immobilisations prévues 
 - une partie de la dotation en capital d’un montant de 15,6 M€ en 2022
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 843 Radio France 73 -->
 
 Les principales données financières issues de la prévision de fin d’année 2022 sont présentées ci-après :
 
@@ -2329,7 +2268,6 @@ Les principales données financières issues de la prévision de fin d’année 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p074-t164 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2363,7 +2301,6 @@ Les principales données financières issues de la prévision de fin d’année 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 843 Radio France 75 -->
 
 ### Justification par action
 
@@ -2393,7 +2330,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 844 : France Médias Monde
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2434,7 +2370,6 @@ En 2022, France Médias Monde a enregistré une augmentation de ses audiences TV
 En outre, la société a poursuivi ses développements stratégiques à travers notamment le renforcement de son offre de contenus en langues africaines, la poursuite de sa transformation numérique ainsi que le développement de ses coopérations avec les groupes de l’audiovisuel public nationaux.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Bilan stratégique France Médias Monde Programme n° 844 79 -->
 
 En 2022, l’entreprise a perçu une dotation publique de 254,2 M€ HT, en baisse de 0,4 M€ par rapport à 2021 dans le cadre de la contribution de FMM aux efforts de redressement des finances publiques. L’entreprise clôt l’exercice avec un résultat opérationnel déficitaire de -1,3 M€ et un résultat net à l’équilibre.
 
@@ -2465,7 +2400,6 @@ En 2022, l’entreprise a perçu une dotation publique de 254,2 M€ HT, en bai
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2521,7 +2455,6 @@ L’indicateur correspond à la moyenne des pourcentages d’opinions favorables
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord  » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 81 -->
 
 RF I
 
@@ -2562,7 +2495,6 @@ Ainsi, les dépenses de programmes enregistrent une augmentation de 4,4 M€, p
 Pour mémoire, l’évolution d’une année sur l’autre des dépenses de programmes, dont la composante essentielle est la masse salariale, les médias de FMM produisant la quasi-totalité de leur contenus en interne , traduit notamment le glissement de la masse salariale résultant de la négociation annuelle obligatoire (NAO). En 2022, les dépenses de programmes sont également impactées par l’effet en année pleine de la mise en œuvre en 2021 du plan de départs volontaires (suppression de 21 postes dans certaines rédactions).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Analyse des résultats de l’indicateur 1.2
 
@@ -2607,7 +2539,6 @@ Source des données pour l’empreinte numérique
 L’empreinte numérique prend en compte : les visiteurs uniques sur les environnements propres (fixes ou mobiles) de FMM, la couverture YouTube (nombre de personnes atteintes chaque semaine par au moins un contenu de FMM), la couverture Facebook (nombre de personnes atteintes chaque semaine par au moins un des contenus FMM), la couverture estimée pour les contenus de FMM sur Twitter, les visiteurs uniques des contenus de FMM diffusés par les partenaires de syndication (MSN…).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 83 -->
 
 <!-- tableau id=p083-t146 pages=83 -->
 - **Titre** : Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
@@ -2653,7 +2584,6 @@ Sources des données :
 - pour le Maghreb Kantar TNS – Africascope Maghreb– Bases : Population 15 ans et plus / Cadres et dirigeants.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -2786,7 +2716,6 @@ Amérique latine / Caraïbes
 16,6
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 85 -->
 
 <!-- tableau id=p085-t114 pages=85 -->
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation |
@@ -2835,7 +2764,6 @@ Tout comme pour la mesure de la consommation des contenus délinéarisés tous e
 Sources Des Données  : Piano Analytics
 
 <!-- p. 86 -->
-<!-- entete-page: 86 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2870,7 +2798,6 @@ En Amérique du Nord, l’audience hebdomadaire de France 24 s’établit à 3,9
 En Amérique Latine, la chaîne retrouve son niveau de 2020 pour s’établir à 4,1 millions de téléspectateurs après une chute constatée en 2021.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 87 -->
 
 AUDIENCES DE RFI
 
@@ -2907,7 +2834,6 @@ S’agissant de la fréquentation de ses seuls environnements propres, FMM enreg
 - RFI progresse de +16 % par rapport à 2021 avec 24,6 millions de visites mensuelles. Les contenus de RFI génèrent par ailleurs 4,3 millions de lancements mensuels sur ces derniers (+7 % par rapport à 2021) ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2022 -->
 
 - France 24 se stabilise à 23,2 millions de visites par mois sur ses environnements propriétaires (audiences similaires à celles de 2021) et cumule 3,2 millions de contenus délinéarisés consommés mensuellement sur ces derniers (+32 % par rapport à 2021) ;
 
@@ -2966,7 +2892,6 @@ Précisions méthodologiques  :
 - par cohérence avec la méthodologie retenue dans le COM 2020-2022, les individus absents pour cause de longue maladie sont réintégrés au décompte des effectifs en CDI sur l’ensemble de la période. Ils étaient précédemment retraités afin de tenir compte de l’effet de la prise en charge partielle de leurs salaires par la Sécurité sociale (indemnités journalières de la Sécurité Sociale – IJSS) ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 89 -->
 
 - depuis 2017, les correspondants salariés employés par FMM sont exclus du volume global d’ ETP non permanents compte tenu de l’hétérogénéité de cette population de correspondants qui opèrent soit à la pige, soit en prestation extérieure.
 
@@ -3029,7 +2954,6 @@ Source des données :  France Médias Monde.
 Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et comporte cinq paramètres : l’écart de rémunération entre les femmes et les hommes à poste égal et âge comparable, le nombre de femmes parmi les dix plus hautes rémunérations, le pourcentage de salariées ayant bénéficié d’une augmentation dans l’année de leur retour de congés maternité, l’écart de taux de promotions entre les femmes et les hommes ainsi que l’écart de taux d’augmentations individuelles de salaire.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3058,7 +2982,6 @@ Analyse des résultats de l’indicateur 3.3
 La société réalise en 2022 un résultat opérationnel négatif de -1,3 M€ et un résultat net à l’équilibre. Ces résultats s’inscrivent en nette amélioration par rapport au budget 2022 approuvé par le conseil d’administration de FMM du 16 décembre 2021 qui prévoyait des objectifs de résultat opérationnel et de résultat net de -2,6  M€ et -2,5 M€ respectivement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 91 -->
 
 Pour mémoire, la prévision d’un résultat opérationnel de -0,7 M€ pour 2022 figurant dans le tableau ci-dessus correspond à la cible fixée dans le COM initial 2020 – 2022 qui ne prenait pas en compte l’intégralité des effets de la crise sanitaire (notamment le décalage de 2021 à 2022 de certains projets et opérations exceptionnelles).
 
@@ -3069,7 +2992,6 @@ Analyse des résultats de l’indicateur 3.4
 L’index égalité femmes-hommes présente un total de 99 points en 2022, au même niveau qu’en 2021.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 France Médias Monde Programme n° 844 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -3104,7 +3026,6 @@ L’index égalité femmes-hommes présente un total de 99 points en 2022, au m�
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales France Médias Monde Programme n° 844 93 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3145,7 +3066,6 @@ L’index égalité femmes-hommes présente un total de 99 points en 2022, au m�
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 France Médias Monde Programme n° 844 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3167,7 +3087,6 @@ L’index égalité femmes-hommes présente un total de 99 points en 2022, au m�
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Justification au premier euro France Médias Monde Programme n° 844 95 -->
 
 ## Justification au premier euro
 
@@ -3206,7 +3125,6 @@ Face à ces censures et ses coupures, le groupe mise sur des stratégies de cont
 La rédaction de RFI en ukrainien est basée à Bucarest (adossée à la filiale de FMM, RFI România) et est composée de 17 journalistes ukrainiens également russophones. L’équipe de RFI en ukrainien dispose par ailleurs de tous les outils mis à disposition des autres rédactions de FMM, y compris d’une technologie issue de l’IA permettant la transcription et le sous-titrage semi-automatisé en ukrainien des vidéos de France 24.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 France Médias Monde Programme n° 844 Justification au premier euro PLR 2022 -->
 
 Cette équipe est également amenée à renforcer la rédaction russophone de RFI en travaillant en lien étroit avec la rédaction en russe de Paris.
 
@@ -3231,7 +3149,6 @@ France Médias Monde a également poursuivi le développement de deux offres 100
 - La poursuite d’une politique de gestion rigoureuse et la prise en compte de l’urgence climatique : FMM poursuit sa politique de gestion rigoureuse avec l’application des recommandations de la Cour des comptes et le renforcement des obligations règlementaires (déploiement du dispositif anticorruption de la loi Sapin 2, renforcement de la RGPD, renforcement de la structure achats, etc.). Elle attache également une attention renforcée à l’urgence climatique sur ses antennes (traitement des enjeux de transition écologique et du dérèglement climatique) et dans sa politique interne (mise en place progressive d’une organisation permettant à ces enjeux d’infuser à tous les niveaux, plan de sobriété énergétique) avec également le démarrage de formations internes des journalistes à ces enjeux et la signature de la « Charte pour un journalisme à la hauteur de l’urgence écologique »..
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Justification au premier euro France Médias Monde Programme n° 844 97 -->
 
 ##### LES COMPTES EN 2022
 
@@ -3240,7 +3157,6 @@ Sur le plan financier, l’année 2022 s’inscrit dans le cadre de la poursuite
 Dans ce contexte, la société réalise en 2022 un résultat net à l’équilibre, en nette amélioration par rapport à la perte prévisionnelle de – 2,5 M€. D’une manière générale, les bonnes performances publicitaires réalisées sur les environnements numériques, les économies ponctuelles supplémentaires et l’amélioration du résultat financier ont permis de financer les surcoûts induits par la couverture du conflit ukrainien et les effets de l’inflation sur les contrats et achats ainsi que le versement d’une prime exceptionnelle aux salariés de FMM.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 France Médias Monde Programme n° 844 Justification au premier euro PLR 2022 -->
 
 Ce résultat net s’inscrit en baisse de 2,0 M€ par rapport au résultat excédentaire dégagé en 2021 par FMM (2,0 M€), année marquée par une baisse d’activité liée à la crise sanitaire qui avait impacté favorablement les comptes de l’entreprise.
 
@@ -3267,7 +3183,6 @@ Ces évolutions favorables permettent de financer :
 - La réévaluation de certaines provisions à caractère social (provision congés payés/CET/récupération et provision pour indemnités de départ en retraite) et l’augmentation des litiges sociaux pour un montant total de 2,2 M€.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Justification au premier euro France Médias Monde Programme n° 844 99 -->
 
 Au global, la somme de ces différents facteurs se traduit en 2022 par un résultat net à l’équilibre, en amélioration de 2,5 M€ par rapport au budget. Il convient néanmoins de préciser que ce résultat prend en compte un certain nombre de facteurs favorables reposant d’abord sur des éléments ponctuels alors que les facteurs de hausse ont une origine plus structurelle (renforcement du service planning de France 24 dans le cadre de la réorganisation en cours et intégrations prudhommales, réévaluation variation provision pour congés/CET, etc.) ou exogènes liés notamment à l’inflation (hausse des prix de l’énergie, réévaluation du dollar par rapport à l’euro, etc.). Ces facteurs sont néanmoins bien en cohérence avec les hypothèses budgétaires prises en compte dans le budget 2023.
 
@@ -3306,7 +3221,6 @@ Ces ressources et économies ont permis de financer les nouvelles charges suivan
 - La réévaluation de certaines provisions à caractère social (provision CP/CET/récupération et provision pour indemnités de départ en retraite) et l’augmentation des litiges sociaux : 2,3 M€.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 France Médias Monde Programme n° 844 Justification au premier euro PLR 2022 -->
 
 - Les évolutions hors exploitation (impact positif de 1,0 M€)
 
@@ -3335,7 +3249,6 @@ Afin de pouvoir suivre les évolutions de produits et de charges sur la période
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Justification au premier euro France Médias Monde Programme n° 844 101 -->
 
 <!-- tableau id=p101-t164 pages=101 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3369,7 +3282,6 @@ Afin de pouvoir suivre les évolutions de produits et de charges sur la période
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 102 -->
-<!-- entete-page: 102 France Médias Monde Programme n° 844 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3399,7 +3311,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 845 : Institut national de l'audiovisuel
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3444,7 +3355,6 @@ Depuis 2015, l’INA mène une stratégie de renouveau éditorial et d’adaptat
 La dotation publique allouée à l’INA en 2022 atteint 88,5 M€ HT, dont 88,3 M€ dédiés à l’exploitation en augmentation de 442 k€ par rapport à l’exercice précédent (87,9 M€ en 2021) et de 483 k€ par rapport au BI 2022. Cette hausse résulte de la neutralisation par l’État des effets fiscaux induits par la suppression de la contribution à l’audiovisuel public (CAP) courant 2022. Sur l’exercice 2022, l’impact de la baisse du taux de déductibilité de TVA a en effet été évaluée à 0,5 M€ sur les charges de l’Institut. Pour l’exercice 2022, le produit des activités de l’INA s’établit à 42,3  M€, en augmentation de 2,1 M€ par rapport à 2021. L’établissement connaît par ailleurs en 2022 une hausse de ses charges d’exploitation de 3,6 M€. Son résultat d’exploitation atteint -1,5 M€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Institut national de l'audiovisuel Bilan stratégique Programme n° 845 105 -->
 
 Note : Sont présentées ci-après les données prévisionnelles d’arrêté des comptes 2022. La clôture des comptes de l’INA n’étant pas définitive à la date de rédaction du présent document, les chiffres présentés ci-dessous n’ont pas encore été certifiés par les commissaires aux comptes, ni approuvés par les instances de gouvernance de l’établissement.
 
@@ -3469,7 +3379,6 @@ Note : Sont présentées ci-après les données prévisionnelles d’arrêté d
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3524,7 +3433,6 @@ Source des données  :
 - pour les vidéos des plateformes externes : les reporting fournis par chacune de ces plateformes.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 107 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3565,7 +3473,6 @@ Au 31 décembre 2022, le taux de numérisation des archives s’élève à 100,4
 Outre ces activités, la numérisation de fonds encore inédits s’est poursuivie en 2022 pour atteindre près de 9 000 heures.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLR 2022 -->
 
 Analyse du résultat de l’indicateur 1.2
 
@@ -3612,7 +3519,6 @@ Constituer et transmettre les savoirs et les compétences
 L’INA poursuit le développement de ses offres de formation initiale et continue avec l’objectif de favoriser l’insertion professionnelle, notamment en adaptant son catalogue aux évolutions des usages à l’innovation et aux besoins des professionnels du secteur de l’audiovisuel et des médias numériques, ainsi qu’aux acteurs du secteur « hors média », en veillant à s’adapter au contexte issu de la réforme de la formation professionnelle (loi sur la formation professionnelle et l’apprentissage du 6 septembre 2018 pour la liberté de choisir son avenir professionnel).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 109 -->
 
 Analyse du résultat de l’objectif n° 2
 
@@ -3669,7 +3575,6 @@ Note : la cible pour l’année 2023 a été reprise dans l’avenant portant a
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -3725,7 +3630,6 @@ Cet objectif est triple : maîtriser l’évolution des charges ; maintenir l�
 L’Institut s’est engagé à poursuivre l’effort de maîtrise de sa masse salariale réalisé au cours de l’exécution des quatre premiers COM et à respecter l’objectif de masse salariale fixé dans son COM5 pour 2022 (66,9 M€). Ces charges constituent en effet le poste principal parmi les dépenses de l’INA. L’objectif est de limiter le poids des charges salariales dans la structure des dépenses, sans que cette évolution ne soit obtenue au détriment de la maîtrise des autres charges d’exploitation ou du développement des activités et ressources propres de l’Institut. Ce volet est complété par le suivi des effectifs permanents et non permanents exprimés en équivalents temps plein (ETP) (indicateur de suivi 3.1.1).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 111 -->
 
 - Frais généraux rapportés aux charges d’exploitation
 
@@ -3758,7 +3662,6 @@ L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit �
 L’indicateur 3.3 montre que l’Institut a pu améliorer son résultat à l’index égalité femmes-hommes en 2022 (score de 99/100 contre 98/100 en 2021).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l'audiovisuel Programme n° 845 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -3793,7 +3696,6 @@ L’indicateur 3.3 montre que l’Institut a pu améliorer son résultat à l’
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Institut national de l'audiovisuel Programme n° 845 113 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3834,7 +3736,6 @@ L’indicateur 3.3 montre que l’Institut a pu améliorer son résultat à l’
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l'audiovisuel Programme n° 845 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3856,7 +3757,6 @@ L’indicateur 3.3 montre que l’Institut a pu améliorer son résultat à l’
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 115 -->
 
 ## Justification au premier euro
 
@@ -3895,7 +3795,6 @@ Les nouvelles offres numériques lancées par l’Institut en 2020 ont continué
 Cette année, des actions structurantes pour la plateforme madelen ont été entreprises comme le repositionnement éditorial de l’offre, avec une programmation plus populaire, issue du fonds INA et des acquisitions de fonds tels que la série « Chapeau Melon et bottes de cuir », des cartes blanches, des trailers et des vidéos de recommandations pour guider les utilisateurs. Par ailleurs ces évolutions ont été soutenues par le lancement d’un chantier d’hyperdistribution sur les écrans de télévision, par des actions marketing et communication, d’une nouvelle charte graphique plus vive, des campagnes tout au long de l’année et une multiplication des leviers marketing.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLR 2022 -->
 
 De nouvelles offres et formats ont fait leur apparition : à l’occasion de l’élection présidentielle, l’INA a créé une émission 100 % digitale (« émission ADN »), éditée sur ses propres canaux de diffusion, distribuée sur la plateforme ina.fr et sur les réseaux sociaux.
 
@@ -3928,7 +3827,6 @@ L’INA a par ailleurs poursuivi sa collaboration avec la chaîne LCP qui diffus
 En 2022, dans un contexte qui a vu les équipe de la direction Data & Technologies prendre possession de nouveaux locaux, les activités de la direction ont été entièrement mises au service du projet d’entreprise et des objectifs du COM5, et leur missions ont été menées à bien : poursuite du Plan de sauvegarde et de numérisation (PSN), de la refonte du SI de gestion des collections, traitement des fonds du dépôt légal, collecte de nouveaux fonds et plan de développement de l’accès aux collections.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 117 -->
 
 ###### Numérisation des archives
 
@@ -3957,7 +3855,6 @@ Afin de renforcer la sécurisation et l’innovation en termes de gestion et de 
 Fin 2022, l’INA collecte, au titre du dépôt légal, 100 chaînes de télévision (remplacement de la chaîne Canal + Décalé par la chaîne Canal + Sport 360, fin de la captation de la chaîne Russia Today en raison de son interdiction par la Commission européenne d’émettre en France) ainsi que 82 chaînes de radio, sans changement depuis 2020. A ces chaînes de télévision et de radio s’ajoutent 16 601 sites web, 16 303 comptes de réseaux sociaux et 3 164 mots-dièse, 11 134 comptes de 20 plateformes de publication et 15 500 collections de podcasts. Au total, ce sont plus de 1,5 million d’heures de programmes linéaires (TV, radio et web) qui sont venues compléter les collections du dépôt légal.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLR 2022 -->
 
 S’agissant de l’organisation interne de la direction Data & Technologies, soulignons pour 2022 :
 
@@ -3986,7 +3883,6 @@ L’INA a lancé près de 30 formations nouvelles en 2022. Par exemple, dans le 
 L’INA a également renforcé son offre sur les grands événements sportifs pour permettre aux intermittents de disposer des compétences incontournables et aux entreprises d’appréhender sereinement ces rendez-vous.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 119 -->
 
 ###### Formation initiale (INAsup)
 
@@ -4023,7 +3919,6 @@ Les charges d’intermittence (constatées en charges d’exploitation et non en
 Les charges liées aux amortissements, provisions et à la variation de la production immobilisée atteignent 20,3 M€ (dont 23,8 M€ sur la dotation des amortissements), en régression de 1,3 M€ par rapport à 2021. En effet, l’évolution des dotations nettes aux amortissements sur investissements (2,2 M€) ainsi que le recul des livraisons des productions audiovisuelles (0,7 M€) est compensée, en partie, par une diminution de la variation nette positive des provisions clients (0,4 M€), une baisse des provisions des indemnités de départs à la retraite (IFC 0,4 M€) et un plus haut niveau d’activité des travaux de restauration d’archives (+0,4 M€).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLR 2022 -->
 
 Pour l’année 2022, la masse salariale (hors charges d’intermittence) s’établit à 66,9 M€, en hausse de 0,6 M€ par rapport à 2021 et un niveau conforme aux prévisions du budget initial 2022. Cette stabilité confirme la bonne maîtrise de la masse salariale et les mesures prises en matière d’analyse des besoins opérationnels.
 
@@ -4046,7 +3941,6 @@ Compte de résultat 2022 (arrêté prévisionnel des comptes) :
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 121 -->
 
 <!-- tableau id=p121-t164 pages=121 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4080,7 +3974,6 @@ Compte de résultat 2022 (arrêté prévisionnel des comptes) :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -4110,7 +4003,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 847 : TV5 Monde
 
 <!-- p. 124 -->
-<!-- entete-page: 124 TV5 Monde Programme n° 847 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4145,7 +4037,6 @@ En 2022, l’action de TV5 Monde s’est inscrite dans le cadre de son plan stra
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 125 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4186,7 +4077,6 @@ Dans un contexte d’augmentation du total des charges d’exploitation de l’e
 Cette augmentation du coût des grilles de programmes est liée à (i) la hausse des dépenses de programmes (lancement d’une nouvelle émission dédiée aux enjeux environnementaux, augmentation des dépenses de sous-titrage, versements de l’entreprise aux sociétés de gestion de droits d’auteur et augmentation des productions d’information multilatérale) ainsi que (ii) la hausse des dépenses techniques de fabrication (amortissement en année pleine du dispositif technique de post-production, renouvellement du dispositif technique de diffusion initié en 2022 et effets de l’inflation sur les prestations techniques récurrentes et contrats de maintenance). Cette augmentation est partiellement compensée par une économie sur les achats de programmes et le nouvel apport financier du Gouvernement monégasque.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Développer la présence française et francophone dans le paysage audiovisuel mondial
 
@@ -4237,7 +4127,6 @@ Afrique du Nord et Moyen Orient – Kantar Africascope Maghreb ; Ipsos Lebanon 
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque TV5 Monde, ne serait-ce que de nom, par le nombre total de personnes interrogées. En Afrique francophone, 98  % des cadres et dirigeants interrogés, et 86 % des 15 ans et plus, déclarent connaître TV5MONDE, ce qui la classe 2e chaîne internationale sur les deux critères.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 127 -->
 
 #### INDICATEUR
 
@@ -4277,7 +4166,6 @@ En Europe, l’audience cumulée hebdomadaire atteint 4,9 millions de téléspec
 En Afrique du Nord et au Moyen Orient, l’audience cumulée hebdomadaire atteint 3,9 millions de téléspectateurs en moyenne, un niveau stable par rapport à 2021. L’audience s’élève à 1,8 million au Maroc, premier marché régional de
 
 <!-- p. 128 -->
-<!-- entete-page: 128 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLR 2022 -->
 
 TV5 Monde. L’audience au Liban a été actualisée en 2022 et la nouvelle étude donne un peu plus de 300  000 téléspectateurs de 15 ans et plus par semaine, un résultat en nette augmentation par rapport à la précédente mesure.
 
@@ -4314,7 +4202,6 @@ Au sein de cette mesure, la plateforme TV5MONDEplus enregistre une forte croissa
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 129 -->
 
 Commentaires techniques
 
@@ -4374,7 +4261,6 @@ Note : les données sont issues d’une reprévision.
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -4417,7 +4303,6 @@ L’indicateur de suivi « part des ressources propres élargies », qui intè
 Les charges de personnel prévisionnelles s’établissent à 36,1 M€ à fin 2022 en augmentation de 2,4 M€ par rapport à 2021. Cette hausse reflète les glissements annuels de la masse salariale plus importants que les années précédentes pour compenser l’inflation et l’évolution des salaires d’embauche sur les quelques derniers recrutements réalisés sur des métiers en tension.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 131 -->
 
 Cette estimation, tirée de la reprévision budgétaire présentée au Conseil d’Administration d’octobre 2022, sera vraisemblablement réévaluée à la baisse à l’arrêté des comptes (certains recrutements ne seront pas finalisés au cours de l’exercice 2022 ; la couverture du conflit ukrainien aura baissé en intensité).
 
@@ -4436,7 +4321,6 @@ En 2022, les frais généraux prévisionnels de TV5 Monde s’établissent à 13
 L’index d’égalité femmes-hommes présente un total de 99 points sur un maximum de 100 points atteignables, et est stable par rapport à 2021.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 TV5 Monde Programme n° 847 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -4471,7 +4355,6 @@ L’index d’égalité femmes-hommes présente un total de 99 points sur un max
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 847 TV5 Monde 133 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4512,7 +4395,6 @@ L’index d’égalité femmes-hommes présente un total de 99 points sur un max
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 TV5 Monde Programme n° 847 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4534,7 +4416,6 @@ L’index d’égalité femmes-hommes présente un total de 99 points sur un max
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 847 TV5 Monde 135 -->
 
 ## Justification au premier euro
 
@@ -4569,7 +4450,6 @@ Les chaînes ont diffusé 2737 heures de programmes labellisés « chaîne de l
 Cette nouvelle priorité stratégique est déjà bien identifiée par les publics de la chaîne. Ainsi, fin 2021, dans le cadre de l’étude d’audience TV Africascope (Kantar) 77 % des téléspectateurs africains considéraient que TV5Monde explique bien les enjeux liés à la protection de l’environnement et 76 % que la chaîne sensibilise bien les plus jeunes à la préservation de la planète.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 TV5 Monde Programme n° 847 Justification au premier euro PLR 2022 -->
 
 ##### LES COMPTES EN 2022
 
@@ -4592,7 +4472,6 @@ Le coût des grilles de programmes (78,3 M€ en 2022) est en hausse de plus de
 Les dépenses techniques de fabrication augmentent de 1,5 M€ par rapport à 2021 en raison de l’amortissement en année pleine du dispositif technique de post-production renouvelé en 2021, des prestations d’assistance technique et de suivi de projet pour accompagner la première phase du renouvellement du dispositif technique de diffusion initiée en 2022 et des effets de l’inflation sur les prestations techniques récurrentes et les contrats de maintenance.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 847 TV5 Monde 137 -->
 
 Les frais de distribution, de marketing et de promotion de la chaîne augmentent de 2,2  M€ par rapport à 2021, principalement en raison de la prise de capacités satellitaires supplémentaires (diffusion en Afrique via le satellite Éthiosat, diffusion en Europe en SD via le satellite HB13 en raison de l’arrêt de la diffusion locale en Russie et extension de la diffusion de la chaîne jeunesse Tivi5 au Maghreb et au Moyen-Orient), et de la progression des coûts de distribution OTT et internet.
 
@@ -4615,7 +4494,6 @@ Les comptes sociaux de la SAS TV5MONDE dégagent quant à eux un résultat net c
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 TV5 Monde Programme n° 847 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p138-t164 pages=138 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4649,7 +4527,6 @@ Les comptes sociaux de la SAS TV5MONDE dégagent quant à eux un résultat net c
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 847 TV5 Monde 139 -->
 
 ### Justification par action
 

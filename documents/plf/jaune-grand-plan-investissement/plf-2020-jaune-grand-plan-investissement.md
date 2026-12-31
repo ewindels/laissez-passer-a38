@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -85,26 +84,22 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Grand plan d’investissement INTRODUCTION GÉNÉRALE PLF 2020 -->
 
 # INTRODUCTION GÉNÉRALE
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2020 Grand plan d’investissement INTRODUCTION GÉNÉRALE 7 -->
 
 La présente annexe budgétaire est prise en application de l’article 31 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022. Elle rend donc compte du détail des mesures financées par le Grand plan d’investissement, pour l’ensemble des administrations publiques. Pour mémoire, l’article 31 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 dispose que : « Le Gouvernement présente au Parlement, en annexe au projet de loi de finances de l'année, un rapport relatif au « Grand plan d'investissement », jusqu'à la consommation de l'ensemble des crédits inscrits pour ces investissements, et qui comprend :
 
 -la récapitulation des crédits consacrés au plan, par mission, programme et action, au cours des trois précédents exercices, de la prévision d'exécution pour l'exercice en cours et de la prévision pour les trois années à venir, en distinguant les crédits redéployés des crédits nouveaux ainsi que les moyens de financement, suivant qu'il s'agit de crédits budgétaires ou d'instruments financiers ; - un bilan détaillé des mesures financées au titre de ce plan pour l'ensemble des administrations publiques ; - une présentation exhaustive et par année des modifications apportées à la répartition initiale des crédits ; - une présentation, pour les trois exercices précédents, en cours et à venir, des conséquences sur les finances publiques des investissements financés par les crédits relevant du plan, en particulier leurs conséquences sur le montant des dépenses publiques, des recettes publiques, du déficit public et de la dette publique, en précisant les administrations publiques concernées ; - les résultats attendus et obtenus, mesurés au moyen d'indicateurs précis dont le choix est justifié ; - une présentation des dispositifs de sélection des projets et programmes financés dans le cadre de ce plan ainsi que des méthodes d'évaluation retenues pour mesurer les résultats obtenus. Ce rapport est déposé sur le bureau des assemblées parlementaires et distribué au moins cinq jours francs avant l'examen par l'Assemblée nationale, en première lecture, des crédits de la première des missions concernées. »
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Grand plan d’investissement PRINCIPES GÉNÉRAUX ET GOUVERNANCE PLF 2020 -->
 
 # PREMIÈRE PARTIE
 
 ## Principes généraux du Grand plan d’investissement et gouvernance
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRINCIPES GÉNÉRAUX ET GOUVERNANCE Grand plan d’investissement 9 -->
 
 ## 1. Le Grand plan d’investissement poursuit quatre finalités
 
@@ -132,7 +127,6 @@ Le premier axe du GPI est consacré à l’accélération écologique. La crédi
 Les compétences sont la clef de l’emploi et de la compétitivité de demain. La contribution du Grand plan d’investissement à cet effort collectif, qui concerne tous les actifs et toutes les entreprises, est avant tout de rendre l’accès à l’emploi à un million de chômeurs peu qualifiés et à un million de jeunes décrocheurs en les formant. Il s’agit de formations longues et qualifiantes, assorties d’un accompagnement personnalisé. La ministre du Travail porte la partie principale de ce plan, qui vise à rehausser le niveau de qualification en édifiant une société de compétences : le plan d’investissement dans les compétences (PIC). Doté de 14 Md€ sur la période 2018-2022, ce plan doit permettre de former et accompagner 2 millions de jeunes et demandeurs d’emploi peu ou pas qualifiés, tout en accélérant par l’investissement la transformation du système de formation professionnelle continue.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Grand plan d’investissement PRINCIPES GÉNÉRAUX ET GOUVERNANCE PLF 2020 -->
 
 Ce plan est accompagné d’actions visant à :
 
@@ -147,7 +141,6 @@ L’objectif du Gouvernement est de faire de la France une économie de la conna
 La transition numérique est un défi majeur pour la sphère publique. Des technologies innovantes sont désormais disponibles pour l’État comme pour les autres producteurs de services : informatique en plateforme, données massives, utilisation de l’intelligence artificielle. Ces nouvelles technologies génèrent des opportunités à matérialiser, pour réinventer l’action publique, pour inventer un État plus efficient, et pour offrir des services plus personnalisés aux citoyens. L’accent est mis, grâce au GPI, sur l’accompagnement du changement dans la sphère publique et sur le virage numérique du système de santé. La fonds de transformation de l’action publique finance des projets de réforme et de transformation de l’État et de ses opérateurs dans une logique pluriannuelle, ainsi que des expérimentations à fort potentiel d’amélioration des services publics, valorisant les initiatives audacieuses, dont l’objectif est souvent de dématérialiser des démarches administratives pour transformer la façon d’envisager les services au public. Il s’agit également d’investir dans l’accompagnement des réformes, notamment via la formation des agents publics, ou encore avec le fonds d’accompagnement interministériel RH. Le GPI se déploie depuis le mois de janvier 2018. Les 27 initiatives sont en cours de mise en œuvre, pilotées par un ministère chef de file avec l’appui du SGPI. Chaque comité de pilotage se réunit environ deux fois par an pour suivre l’avancement du plan, vérifier sa compatibilité avec les lignes d’action définies, et suivre les indicateurs d’avancement et d’impact. Le GPI combine des interventions de nature budgétaire, faisant l’objet de crédits dans le cadre des lois de finances ou des lois de financement de la sécurité sociale, et d’interventions de nature financière mobilisant notamment la Caisse des dépôts et consignations (CDC) ou Bpifrance.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRINCIPES GÉNÉRAUX ET GOUVERNANCE Grand plan d’investissement 11 -->
 
 ## 2. La gouvernance du Grand plan d’investissement
 
@@ -158,7 +151,6 @@ Un ministre chef de file est chargé de piloter chaque initiative du GPI. Il est
 Cas particulier des procédures du Programme d’investissements d’avenir (PIA) Composante du GPI, le PIA, qui en finance la majorité du volet innovation, est régi par les dispositions de l’article 8 de la loi de finances rectificative du 9 mars 2010 et les conventions subséquentes entre l’État et les opérateurs. Le contenu des actions doit être cohérent avec les priorités politiques des ministres, qui définissent, dans une vision d’investisseur de long terme, les orientations stratégiques, avec le concours du SGPI, sous l’autorité du Premier ministre. Dès lors, pour les actions du PIA, les comités de pilotage institués par les conventions correspondantes, présidés par les ministres chefs de file (ou leurs représentants), remplissent le rôle du COPIL. Dans le cas où l’initiative intègre parmi d’autres une action du PIA, le COPIL de l’initiative peut faire des propositions au comité de pilotage institué par la convention du PIA.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Grand plan d’investissement PRINCIPES GÉNÉRAUX ET GOUVERNANCE PLF 2020 -->
 
 Cas particulier des organes de gouvernance interministériels déjà en place S’agissant des initiatives concernant les investissements hospitaliers et l’immobilier public, le comité interministériel de performance et de modernisation de l’offre de soins (COPERMO) et la conférence nationale de l’immobilier public (CNIP) remplissent le rôle du COPIL ; le fonctionnement de ces comités est toutefois adapté. S’agissant de la gestion déconcentrée de la dotation de soutien à l’investissement local (DSIL), pour les actions qui concourent aux finalités du GPI, dans le cadre des orientations définies au niveau national, les préfets assurent ce rôle de pilotage. Dispositions spécifiques pour les initiatives menées à l’aide d’un opérateur L’opérateur assiste aux réunions du COPIL. Le ministère porteur des crédits est chargé de traduire les lignes d’action de l’initiative dans une convention entre l’État et l’opérateur. Cette convention fixe également les obligations de reporting de l’opérateur. L’opérateur prend les décisions d’investissement conformément à cette convention.
 
@@ -205,14 +197,12 @@ Conformément aux orientations de la circulaire du 3 janvier 2018 relative à la
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRINCIPES GÉNÉRAUX ET GOUVERNANCE Grand plan d’investissement 13 -->
 
 ##### * * *
 
 Le GPI s’est donné les moyens d’une gouvernance exigeante orientée vers la performance. Ainsi, ses crédits sont sanctuarisés, ils sont dès que possible attribués via des procédures sélectives, leur utilisation est validée lors de comités de pilotage interministériels, comprenant des personnalités extérieures à l’État. En outre, le GPI renforce la responsabilité des ministères participant à sa mise en œuvre, et les engage à investir dans des actions concrètes et génératrices de retombées socio-économiques mesurables à un horizon proche. En s’inspirant du modèle éprouvé par le Programme d’investissements d’avenir, le GPI doit permettre de diffuser la culture de la transformation dans l’ensemble des domaines d’investissements publics. Cette gouvernance se traduit également par la cible fixée à l’origine d’une réallocation annuelle des crédits, sur la base d’une mesure de l’impact observé et attendu des actions engagées afin de tenir compte de la performance effective des initiatives.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Grand plan d’investissement PRINCIPES GÉNÉRAUX ET GOUVERNANCE PLF 2020 -->
 
 ## 3. Le Fonds pour l’innovation et l’industrie
 
@@ -257,7 +247,6 @@ Les interventions du Fonds sont construites dans une approche globale et intermi
 Dans le cadre du fonctionnement du Fonds, chaque action donnera lieu à une convention spécifique, signée entre l’EPIC Bpifrance et l’opérateur en charge de la mise en œuvre.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 PRINCIPES GÉNÉRAUX ET GOUVERNANCE Grand plan d’investissement 15 -->
 
 Au total, la mise en place du FII permet d’apporter de nouveaux financements à l’innovation de rupture, avec de nouvelles modalités d’intervention :
 
@@ -278,26 +267,22 @@ Au total, la mise en place du FII permet d’apporter de nouveaux financements �
 Le placement sur un compte au Trésor permet d’assurer un rendement certain sans risque garantissant une forte prévisibilité des revenus.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Grand plan d’investissement BILAN 2018 ET RÉALLOCATION 2019 PLF 2020 -->
 
 # DEUXIÈME PARTIE
 
 ## Bilan de la première année de déploiement, et exercice de réallocation
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 BILAN 2018 ET RÉALLOCATION 2019 Grand plan d’investissement 17 -->
 
 ## 1. L’année 2018 a permis de lancer le déploiement du GPI, dont les premiers résultats sont d’ores-et-déjà concrets et visibles
 
 Engagé à compter du 1er janvier 2018, le Grand plan d’investissement a permis le lancement d’ambitieux programmes d’investissements sur chacune de ses quatre priorités. 1) Le GPI permet tout d’abord de mobiliser des investissements pour la transition écologique afin de placer l’économie française sur la trajectoire qui permettra d’atteindre l’objectif de la neutralité carbone en 2050. Ainsi, le GPI prévoit notamment de consacrer 9 Md€ entre 2018 et 2022 à la rénovation énergétique des bâtiments, avec pour objectifs de diviser par deux le nombre de « passoires thermiques » occupées par des ménages modestes, propriétaires ou locataires du parc social et de réduire l’empreinte énergétique des bâtiments publics de l’État et des collectivités territoriales. Cet effort inédit s’est concrétisé en 2018 par la mise en place de ces initiatives et la mobilisation de 1,51 Md€ de crédits. À titre d’exemple, la rénovation thermique des logements des particuliers s’est fortement accélérée en 2018 (62 000 rénovations thermiques engagées par l’Agence nationale de l’habitat, soit +20 % par rapport à 2017), Également dans le domaine de la transition écologique, les initiatives en faveur de la mobilité durable et des énergies renouvelables ont été fortement accélérées en 2018 grâce au GPI. La prime à la conversion (dont l’objectif initial de 100 000 primes dès la première année de mise en œuvre a été dépassé avec près de 300 000 demandes déposées au cours de l’année 2018), et le fonds chaleur de l’Agence de l’environnement et de la maîtrise de l’énergie (Ademe) ont bénéficié d’une forte impulsion. Pour ce qui concerne l’enveloppe réservée au GPI dans la dotation de soutien à l’investissement local (DSIL), l’animation et les modes de sélection par les préfets ont permis en 2018 de faire émerger rapidement des projets locaux aux retombées environnementales mesurables (transports, rénovation thermique), avec un effet de levier significatif sur l’investissement des collectivités locales. Les niveaux d’investissement sont conformes aux prévisions, avec 206 M€ dépensés au cours de l’année 2018. Autre exemple, le lancement d’une société d’investissements dotée de 400 M€, Ademe Investissement, accompagnera la phase critique de lancement sur le marché (première commerciale) d’innovations prometteuses qui contribueront au développement d’infrastructures dans le domaine de la transition écologique. 2) Mettre chacun en capacité, à tous les âges de la vie, de développer ses compétences et de choisir son avenir, c’est construire l’emploi et la compétitivité de demain, mais aussi l’autonomie et la sécurité professionnelle de nos citoyens. Le GPI, mis en œuvre par un haut-commissariat dédié et rattaché au ministère du travail, permet de former et de rendre l’accès à l’emploi à ceux qui en sont aujourd’hui le plus éloignés (jeunes, demandeurs d’emploi peu qualifiés), via le plan d’investissement dans les compétences (PIC) qui a d’ores et déjà permis de financer plus de 200 000 actions de formation et 100 000 accompagnements vers l’emploi en 2018, de signer la quasi-totalité des pactes pluriannuels pour les compétences avec les conseils régionaux et de soutenir le renouveau des actions d’accompagnement des publics défavorisés et le déploiement de nouveaux outils numériques d’évaluation des compétences transversales, portant l’engagement des moyens disponibles en 2018 à plus de 90 %. 3) Dans le domaine de l’innovation, le GPI accompagne, au travers des investissements d’avenir, l’excellence de la recherche française, notamment grâce aux programmes prioritaires de recherche, qui mobilisent 400 M€ pour répondre aux grands défis de notre temps : par exemple, le plan « AI for Humanity » annoncé en mars 2018 par le Président de la République et doté de 127 M€, ou la lutte contre le changement climatique, avec l’appel à projets « Make our planet great again » qui a permis d’accueillir 43 chercheurs de renommée internationale. Pour consolider l’avance française dans le secteur de la santé, en associant secteurs académique, hospitalier et entreprises, le PIA soutient des équipes de recherche d’exception, notamment en finançant l’institut hospitalo-universitaires Foresight (50 M€) dans le domaine de l’ophtalmologie et des neurosciences de la vision. Le PIA 3 participe également à la poursuite de la transformation du système d’enseignement supérieur et de recherche, à travers plusieurs appels à projets soutenant l’excellence académique : par exemple, 34 projets seront financés pendant dix ans à hauteur de 325 M€ pour transformer le 1er cycle universitaire (action « Nouveaux cursus à l’université »).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Grand plan d’investissement BILAN 2018 ET RÉALLOCATION 2019 PLF 2020 -->
 
 Le financement du décollage des start-up innovantes et de l’accompagnement de la croissance des PME et des futures ETI nécessite que soient comblées les failles de marchés dans certains secteurs (santé, deep tech, transition écologique et énergétique). Par son intervention en co-financement en subvention, en avance remboursable ou en fonds propres, le GPI permet de créer un environnement favorable à l’émergence de champions nationaux et de belles pépites et de développer l’écosystème de financement de l’innovation. Le GPI soutient ainsi le plan Deep tech du Gouvernement avec l’annonce récente des 18 premières structures labellisées « apporteurs d’affaires » du fonds French Tech Seed, doté de 400 M€ pour financer les innovations issues des laboratoires, ou encore le Concours d’innovation, qui a permis de sélectionner en 2018 une centaine de lauréats. Le GPI finance également le plan Industrie du futur, qui favorise la transition numérique des PME et ETI françaises, avec 10 000 accompagnements d’ici 2022 (80 M€) et la mise en place de plateformes numériques dans les 16 filières du Conseil national de l’industrie. Au total au sein du GPI, 600 M€ seront consacrés au soutien de projets collaboratifs de R&D, qui allient développement industriel et recherche publique, et plus de 300 M€ à l’accompagnement et la transformation des filières, par la mutualisation d’unités industrielles de production, de moyens techniques ou d’outils collaboratifs. Le GPI est également mobilisé pour le financement du projet européen sur les Batteries électriques, annoncé par le Président de la République le 13 février 2019, et pour la mise en œuvre les annonces du Président de la République en septembre 2019, en faveur du développement et de la croissance des entreprises technologiques françaises, faisant suite aux recommandations du rapport de Philippe Tibi. Au titre de l’accompagnement des territoires, le programme « Territoires d’innovation », doté de 150 M€ de subvention et de 300 M€ de fonds propres, va financer 24 territoires dont les projets relèvent notamment des priorités du Gouvernement en faveur des territoires d’industrie, de cœurs de ville ou du soutien à une agriculture durable et compétitive. Le Premier ministre a en effet annoncé, le 13 septembre, la liste des 24 lauréats de l’appel à projets de cette action, qui portent une stratégie ambitieuse de transformation de territoires, de leurs acteurs publics et privés, et de leur population afin de répondre concrètement et, dans un souci de développement économique, aux enjeux des transitions énergétique et écologique, numérique, démographique et sociale. 4) Enfin, le GPI finance également la modernisation de l’État et des services au public. Le Fonds de transformation pour l’action publique (FTAP) a ainsi pour objectifs d’améliorer le service public rendu aux usagers, le quotidien des agents qui le produisent et l’efficience de la dépense publique. Ce fonds a permis en 2018 la sélection de 33 projets, pour un total de près de 200 M€, en deux appels à projets. En ajoutant les projets lauréats des deux appels à projets conduits en 2019, ce sont ainsi 350 M€ qui ont d’ores et déjà été alloués à 63 projets lauréats pour des projets de transformation innovants et permettant une baisse durable de la dépense publique, tels que, par exemple, le projet de dématérialisation du traitement des demandes d’autorisation d’urbanisme traitées par l’État, en particulier les permis de construire, pour simplifier les démarches des usagers. Par ailleurs, le GPI suit de manière transversale le montant cumulé des actions du GPI qui bénéficient directement, d’une part à l’outre-mer, et d’autre part aux collectivités, avec des objectifs respectifs, sur cinq ans, d’un milliard d’euros et de dix milliards d’euros. En 2018 le montant accessible aux collectivités territoriales au titre du GPI s’élevait à 1 463 millions d’euros, principalement au titre des initiatives 1 « Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social », 2 « Réduire l’empreinte énergétique des bâtiments publics », 11 et 12 « Former et accompagner vers l’emploi 1 million de chômeurs et 1 million de jeunes décrocheurs », et 19 « Soutenir le déploiement du très haut débit ». En considérant le rythme de montée en puissance du GPI au cours du quinquennat, ce niveau d’investissement est en ligne avec l’objectif de dix milliards d’euros sur cinq ans. En outre, la première année de déploiement du GPI (2018) a donné lieu à 170 M€ environ de dépenses outre-mer, dont les principales sont les suivantes : plan d’investissement dans les compétences, et plus en particulier les parcours de formation (82 M€), déploiement du réseau Très haut débit, action « Nouveaux cursus à l’université » du PIA (université de Nouvelle-Calédonie et de La Réunion notamment), soutien à la transformation du modèle agricole ou encore rénovation du réseau routier national. Ce premier résultat est encourageant et il est en ligne avec l’objectif d’atteindre un milliard en cumulé en 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 BILAN 2018 ET RÉALLOCATION 2019 Grand plan d’investissement 19 -->
 
 <!-- tableau id=p019-t125 pages=19 -->
 | Priorités | Enveloppe quinquennale à fin 2018 | Enveloppe 2018 | Réalisé 2018 | Enveloppe 2019 |
@@ -317,19 +302,16 @@ Le financement du décollage des start-up innovantes et de l’accompagnement de
 La gouvernance exigeante du GPI se traduit notamment par la cible d’une réallocation annuelle de ses crédits, sur la base d’une mesure de l’impact observé et attendu des actions engagées afin de tenir compte de la performance effective des initiatives. Afin de ne pas inciter uniquement à des mouvements financiers, mais à un réel questionnement de la performance socio-économique des initiatives, les « réallocations » peuvent être de plusieurs ordres : augmentation ou réduction des enveloppes financières mais aussi modification de la gouvernance ou des lignes directrices des initiatives ou retrait de la labélisation « GPI » pour les initiatives qui ne respectent pas les principes fondamentaux et l’ambition du GPI. Dans ce dernier cas, les bénéfices du plan, en matière notamment de sanctuarisation budgétaire ou de visibilité et de communication publique, sont perdus. Un premier exercice de réallocation a été mené au printemps 2019, pour permettre, sur la base des évaluations préliminaires des initiatives du GPI, d’entériner des redéploiements de crédits au sein du GPI, ainsi que des modifications de gouvernance. Plusieurs mesures ont ainsi d’ores et déjà été décidées : 1. Le fonds pour la transformation de l’action publique (FTAP), dont l’évaluation préliminaire est très positive, mais dont le déploiement est moins rapide qu’initialement anticipé, a fait l’objet d’une réallocation de 20 M€ vers l’initiative 26 (agriculture), notamment pour financer le fonds de prêts pour la méthanisation (prêts sans garantie pour les projets de méthanisation pour faciliter l’investissement initial), dont le financement n’était pas assuré jusque-là. 2. Certaines initiatives du PIA vont faire l’objet de redéploiements dans le cadre de la loi de finances rectificative de fin d’année, avec notamment une mobilisation du PIA pour le financement de certains projets spatiaux du CNES, dans le développement satellitaire, les preuves de concept, ou les lanceurs civils, ou encore le financement du réacteur Jules Horowitz, à la suite du redimensionnement du projet ASTRID par le CEA. Le projet européen sur les Batteries électriques, annoncé par le Président de la République le 13 février 2019, conduira également à une mobilisation du PIA. 3. À la suite du conseil de défense écologique, les enveloppes de prêts de la Caisse des dépôts et Consignations pour financer la transition écologique ont été renforcées (+1 Md€ sur l’éco-prêt aux logements sociaux, 3 Md€ de prêts pour la mobilité durable et les bâtiments éducatifs). 4. L’initiative 21 « Objectif 100 % des services publics numérisés », va voir son périmètre revu, en intégrant les 50 projets informatiques les plus emblématiques et en se concentrant sur les démarches dématérialisables iconiques.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Grand plan d’investissement BILAN 2018 ET RÉALLOCATION 2019 PLF 2020 -->
 
 Au total, ces premières modifications d’enveloppes traduisent l’exigence de réallocation des crédits du GPI. Pour amplifier la dynamique de réallocation l’an prochain, en se fondant sur une évaluation de la performance socio-économique des initiatives du GPI, et afin d’accroître encore davantage, grâce au GPI, l’efficacité de l’investissement public, il pourra être pertinent de développer le processus d’évaluation et de réallocation, non plus seulement à partir de l’exercice d’auto-évaluation par les responsables d’initiatives qu’il est proposé de maintenir, mais également, pour certaines initiatives identifiées, avec l’éclairage de missions d’évaluation externes. Chaque année, quelques initiatives du GPI pourront ainsi faire l’objet d’un dispositif renforcé d’évaluation annuel des dépenses. Compte tenu de la diversité des instruments d’intervention du GPI, ces évaluations porteront sur les dépenses des administrations publiques centrales ou de sécurité sociale ou les dépenses de la Caisse des dépôts et de Bpifrance, et sur tous les outils de financement du GPI (budget général de l’État, taxes affectées, Ondam, fonds propres etc.). Ces évaluations annuelles viendront compléter les évaluations déjà existantes ou à venir comme, par exemple, s’agissant du PIA, l’évaluation conduite par le comité de surveillance, et qui sera remise au Premier ministre dans les semaines à venir. L’État investit depuis longtemps, mais trop souvent de façon diffuse et éparse. Le GPI permet d’avoir une approche globale et lisible et de transformer la fonction d’investisseur de l’État. Le GPI est une réponse pour améliorer la qualité de la dépense publique, en évitant à l’État de faire des économies au détriment des investissements d’avenir, mais aussi en évaluant plus rigoureusement l’efficacité des investissements pour l’avenir.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 # TROISIÈME PARTIE
 
 ## Inventaire des crédits du Grand plan d’investissement pour l’année 2020
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 23 -->
 
 <!-- tableau id=p023-t152 pages=23 lignes=AE|CP -->
 - **Titre** : 1. Mission « Cohésion des territoires »
@@ -371,7 +353,6 @@ En 2020, le montant des financements GPI mobilisés par l'Agence est en hausse d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 ## 2. Mission « Gestion du patrimoine immobilier de l'État »
 
@@ -408,7 +389,6 @@ Dans ce cadre, les actions de dépenses n°11 et 14 du compte contribuant à la 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 25 -->
 
 Cette action participera à hauteur de 49 % de son montant à la mise en œuvre du grand plan d'investissement. Ce pourcentage est une évaluation statistique issue d'une enquête annuelle réalisée auprès des responsables de budget opération de programme. L'action 11 contribue à accélérer la transition écologique et à investir dans le parc immobilier public afin d'y dépenser moins demain, puisque les travaux de restructuration lourde du parc peuvent en partie permettre de  privilégier des équipements permettant de réduire les consommations énergétiques de tous types. Concernant les cessions, elles peuvent permettre à l'État de se libérer de ses biens les moins performants.
 
@@ -435,7 +415,6 @@ Cette action participera très marginalement à la mise en œuvre du grand plan 
 Cette action participera à hauteur de 21 % de son montant dans la mise en œuvre du grand plan d'investissement. Portant généralement sur des travaux moins structurants que ceux de l'action 11, elle contribue donc moins aux objectifs du GPI. Mais certaines des typologies de travaux qu'elle porte peuvent néanmoins concourir à une amélioration conséquente de la performance énergétique du parc (notamment les remplacements de systèmes type CVC, les travaux d'isolation, ou portant sur les huisseries).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 ## 3. Mission « Relations avec les collectivités territoriales »
 
@@ -474,7 +453,6 @@ Le montant de CP prévu pour 2020, renseigné de façon prévisionnelle dans le 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 27 -->
 
 ## 4. Mission « Écologie, développement et mobilité durables »
 
@@ -516,7 +494,6 @@ Le GPI vise comme premier objectif à accélérer la transition écologique. L�
 La gouvernance stratégique de ces trois volets s’organise autour de trois comités de pilotage présidés par la Ministre de la transition écologique et solidaire, regroupant les ministères et opérateurs portant les différentes actions constituant le grand plan, et des personnalités qualifiées extérieures à l’administration. Ces comités s’attachent à évaluer périodiquement (tous les semestres) le bon avancement des actions et leur impact transformant.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 Dans le cadre du GPI Transition écologique, la mission Écologie, développement et mobilité durables a d’ores et déjà contribué, en 18 mois depuis début 2018 (données au 30 juin 2019), à l’atteinte des résultats suivants :
 
@@ -559,7 +536,6 @@ Par ailleurs, le CITE sera progressivement transformé en prime distribuée par 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 29 -->
 
 Le secteur des transports est responsable du tiers des émissions de gaz à effet de serre et de polluants atmosphériques (oxydes d'azote, particules,…).
 
@@ -602,7 +578,6 @@ En application du plan climat et pour notamment accompagner les territoires dans
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 Le GPI soutient la régénération et la modernisation du réseau routier en finançant un effort de 150 millions d’euros supplémentaires investis en 2020, soit un montant équivalent à l'effort pour 2019. Ce financement sera versé par l’AFITF au programme 203 « Infrastructures et services de transport » par voie de fonds de concours.
 
@@ -630,7 +605,6 @@ Ces investissements sont financés principalement par des ressources du gestionn
 Au 30 juin, les investissements pour le GPI prévus par SNCF Réseau (365 M€) n'ont pas encore été initiés. A ce stade, les prévisions de réalisation du grand plan d’investissement ne sont néanmoins pas remises en cause. En effet, le second semestre de l’année, avec notamment la période estivale, fait toujours l’objet d’un niveau de travaux supérieurs à celui du premier semestre.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 31 -->
 
 ## 5. Mission « Transition énergétique »
 
@@ -652,7 +626,6 @@ La loi relative à la transition énergétique pour la croissance verte vise à 
 L’augmentation des dépenses du compte d’affectation spéciale « Transition énergétique » contribuera à l’atteinte de ces objectifs à hauteur de 368 M€ en 2020 au titre du grand plan d’investissement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 ## 6. Mission « Travail et emploi »
 
@@ -688,7 +661,6 @@ Ainsi, l’année 2020 doit constituer, dans la continuité de 2019, l’année 
 -Axe 1 : Mieux voir pour mieux orienter : le PIC finance des travaux de prospective et la création d’outils d’analyse des besoins en compétences notamment par le biais d’appels à projet auprès des branches professionnelles. - Axe 2 : Repérer les publics : le PIC finance la mise en place d’actions de repérage des jeunes décrocheurs qui ne bénéficient actuellement pas de l’accompagnement du service public de l’emploi. - Axe 3 : Financer les parcours de formation, notamment prévus dans les Pactes pluriannuels d’investissement dans les compétences, qui seront conclus pour une durée de 4 ans (2019-2022) avec les conseils régionaux. Ces contrats, qui prennent la suite des conventions dites « d’amorçage » de 2018, s’appuieront sur des diagnostics des besoins territoriaux en compétences et en formation. Ils auront vocation à financer des parcours personnalisés, jalonnés de plusieurs formations et d’actions d’accompagnement. - Axe 4 : Expérimenter et transformer en profondeur, par le financement d’expérimentations, les modalités de formation et d’accompagnement pour les publics ciblés par le PIC.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 33 -->
 
 -Axe 5 : Développer et assurer l’interconnexion entre les systèmes d’information de la formation professionnelle
 
@@ -721,7 +693,6 @@ L’action n°3 est exclusivement dédiée aux dépenses du plan d’investissem
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 Le programme 103 contribue au Grand plan d'investissement (GPI) par le biais du Plan d'investissement dans les compétences (PIC) qui en constitue la déclinaison sur le champ de l'emploi et de la formation professionnelle.
 
@@ -762,7 +733,6 @@ L'action n°09 contribue à hauteur de 2,5 M€ en AE et CP aux dépenses du PIC
 -L’outil dématérialisé OuiForm d’orientation vers la formation développé par Pôle emploi en collaboration avec la région Grand-Est (financement de l’assistance à maîtrise d’ouvrage)
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 35 -->
 
 <!-- tableau id=p035-t143 pages=35 -->
 - **Titre** : L’action 155-11, « Communication », du programme 155 porte les crédits suivants au titre du Grand plan d’investissement.
@@ -802,7 +772,6 @@ L’action 155-15, « Personnels mettant en œuvre les politiques d'accompagneme
 Dans le cadre du plan d'investissement dans les compétences (PIC), 1 155 990 € sont destinés au recrutement temporaire de 15 emplois (dont 2 statisticiens) financés sur la durée du plan.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 ## 7. Mission « Investissements d'avenir »
 
@@ -832,7 +801,6 @@ La répartition des enveloppes du PIA 3 au sein des différentes initiatives du 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 37 -->
 
 ## 8. Mission « Recherche et enseignement supérieur »
 
@@ -867,7 +835,6 @@ Cette stratégie est mise en œuvre avec les industriels du secteur aéronautiqu
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 ## 9. Mission « Économie »
 
@@ -903,7 +870,6 @@ Aucun crédit n’a été décaissé au 30 juin 2019 à partir du programme 343 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 39 -->
 
 ## 10. Mission « Agriculture, alimentation, forêt et affaires rurales »
 
@@ -943,7 +909,6 @@ Le volet agricole du GPI s’articule autour de 3 axes structurants pour répond
 -le soutien à l'investissement pour les dessertes forestières est complété depuis 2018 par une nouvelle aide à l'amélioration des peuplements forestiers.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 ##### L'Axe 2 « Amélioration de la compétitivité de l’aval agricole et forestier » :
 
@@ -978,7 +943,6 @@ Le tableau ci-après récapitule les financements portés par le programme 149 q
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 41 -->
 
 ### 10.1.Programme « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture » (149)
 
@@ -1013,7 +977,6 @@ Ce dispositif est complété par la mise en place des nouveaux instruments finan
 -le fonds de prêts aval agricole : le soutien à la montée en gamme de l’aval agricole s’appuie sur l'ensemble des outils de Bpifrance qui bénéficient déjà au secteur agroalimentaire ; en 2020, un nouveau fonds de prêt sans garantie spécifiquement dédié aux PME et ETI du secteur agroalimentaire viendra compléter cette palette d'outils transversaux. Cette offre devrait reposer sur des prêts sans garantie dédiés aux entreprises agroalimentaires, modulables de 3 à 10 ans, pour des montants compris entre 100 k€ et 1 M€, avec différé d'amortissement du capital jusqu'à 2 ans.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 <!-- tableau id=p042-t143 pages=42 -->
 - **Titre** : L’action 149-24, « Gestion équilibrée et durable des territoires », du programme 149 porte les crédits suivants au titre du Grand plan d’investissement.
@@ -1042,7 +1005,6 @@ Dans son axe d'amélioration de la compétitivité de l'aval forestier, le volet
 En juillet 2019, le MAA a conclu une convention avec Bpifrance relative au déploiement du programme Accélérateur PME-ETI Bois. Ce programme a pour objectif d'amplifier le développement d'entreprises de la filière bois. Chaque bénéficiaire disposera d'un suivi personnalisé composé d'actions de conseils, de la formation et de la mise en relation.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 43 -->
 
 ## 11. Mission « Développement agricole et rural »
 
@@ -1080,7 +1042,6 @@ Les appels à projets suivants sont mobilisés pour répondre aux enjeux de cett
 -l’appel à projets du programme « expérimentation » vise à renforcer l’efficacité économique des filières tout en contribuant à la transition agro-écologique de l’agriculture française. Il comprend des actions d’expérimentations conduites dans l’ensemble des filières. Il est opéré par FranceAgriMer ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 -l’appel à projets pour la constitution de Réseaux Mixtes Technologiques vise à mettre en réseau les acteurs de la recherche académique, de la recherche appliquée, du développement et de la formation afin de favoriser l’émergence de consortium à même de répondre aux appels à projets en lien avec leur thématique. Il est opéré par la DGER.
 
@@ -1098,7 +1059,6 @@ Les appels à projets dédiés du CASDAR pourraient représenter 120 M€ de sou
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 45 -->
 
 ## 12. Mission « Action et transformations publiques »
 
@@ -1136,7 +1096,6 @@ L’ensemble des crédits du Fonds d'accompagnement interministériel "Ressource
 Enfin, le Fonds pour l’accélération du financement des startups d'État (FAST) vise à financer le développement de produits et services numériques innovants permettant de résoudre des problèmes de politique publique. A ce titre, il entre pleinement dans les priorités portées par le Grand plan d'investissement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 ### 12.1.Programme « Rénovation des cités administratives et autres sites domaniaux multi-occupants » (348)
 
@@ -1181,7 +1140,6 @@ Enfin, le Fonds pour l’accélération du financement des startups d'État (FAS
 En 2020, 20 M€ de crédits de paiement seront réalloués du FTAP au bénéfice de l'initiative 26 « Stimuler la transformation des filières agricoles et agroalimentaires » dans le cadre des procédures de réallocation proposées par le SGPI, chargé de la coordination et du suivi de la mise en œuvre du GPI, sur la base de la consolidation des propositions remontées par les ministères
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 47 -->
 
 ### 12.3.Programme « Fonds d’accompagnement interministériel Ressources humaines » (351)
 
@@ -1208,7 +1166,6 @@ L'exécution au 30 juin 2019 est nulle car aucune dépense n'est directement eff
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 ## 13. Mission « Justice »
 
@@ -1247,7 +1204,6 @@ D’ici fin 2019 près de 900 sites auront vu leur débit réseau augmenter d’
 Au titre de l’axe 2, relatif aux évolutions applicatives, le projet Portalis, pour la justice civile, permettra la refonte des outils métiers des juridictions et la généralisation des échanges électroniques avec les auxiliaires de justice et les justiciables. S’agissant de la justice pénale, un important programme « procédure pénale numérique » est lancé avec le ministère de l’intérieur pour permettre à terme une dématérialisation de bout en bout de la chaîne pénale. Dans le domaine pénitentiaire, le projet de numérique en détention facilitera certains actes de la vie courante tant pour les détenus que pour leurs proches (cantine, parloir...) et la plateforme du travail d’intérêt général (TIG) permettra de développer le recours à cette peine alternative à la détention. La refonte de l’application du casier judiciaire (ASTREA), la dématérialisation de l’aide juridictionnelle (SIAJ), l’archivage et la signature électronique constituent également des projets prioritaires du ministère. Enfin, les applications devront être adaptées aux évolutions procédurales et organisationnelles inscrites dans le projet de loi de programmation 2018-2022 et de réforme pour la justice.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 INVENTAIRE DES CRÉDITS 2020 Grand plan d’investissement 49 -->
 
 Des étapes importantes ont été franchies en 2019 :
 
@@ -1270,7 +1226,6 @@ Les 14 propositions détaillées dans le rapport produit par le groupe de travai
 Depuis 2019, le programme de transformation de la chaîne de soutien s’inscrit dans un ensemble cohérent de réformes majeures, notamment le renforcement du Centre de Services Informatiques (CSI), mais prévoit également sur le second semestre 2019 et sur les années 2020-2021 une accélération sur certains chantiers clés, tel le modèle organisationnel cible de la chaîne de soutien ou le positionnement du CSI comme clef de voûte de la future organisation au niveau central. Une direction de projet dédiée sera effective d'ici la fin 2019, associant les trois directions à réseau (DSJ, DAP et DPJJ) et le service des systèmes d’information et de communication du secrétariat général, chef de file.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2020 PLF 2020 -->
 
 ## 14. Mission « Gestion des finances publiques et des ressources humaines »
 

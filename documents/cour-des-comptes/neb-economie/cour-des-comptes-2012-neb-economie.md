@@ -62,7 +62,6 @@ errata: []
 #### 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -77,7 +76,6 @@ errata: []
 ## Programme 305 – Stratégie économique et fiscale
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ECONOMIE 3 -->
 
 #### Sommaire
 
@@ -105,7 +103,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -130,7 +127,6 @@ Cette situation résulte de l’abondement exceptionnel dont a bénéficié le p
 En dehors de ces deux mesures exceptionnelles, l’exécution des crédits de la mission est conforme à la prévision en LFI 2012.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ECONOMIE 5 -->
 
 ##### 3. Un schéma d’emploi globalement respecté et une gestion de la masse salariale qui reste tendue
 
@@ -149,7 +145,6 @@ Les dépenses de fonctionnement du programme 305, liées à la rémunération de
 Hors « plan automobile », les dépenses d’intervention de la mission reculent également entre 2011 et 2012, tant en programmation (   - 4 % en AE et - 13 % en CP) qu’en exécution (- 13 % en AE et - 12,5 % en CP). La quasi-totalité des dispositifs d’intervention est concernée, y compris l’aide au départ des commerçants et des artisans qui constitue la seule dépense de guichet de la mission. Cet effort de réduction, engagé dès 2010 et qui se poursuit en 2013, est réalisé à périmètre constant.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Enfin, des mesures législatives votées en 2011 ont contribué à la baisse du coût total des dépenses fiscales de la mission en 2012 (-8,5 % en PLF, -12,7 % en exécution1) : la suppression du régime du bénéfice mondial ou consolidé pour l’impôt sur les sociétés permet d’économiser 583 M€, le relèvement du taux de TVA de 5,5 à 7 % applicable à partir du 1er janvier 2012 pour la restauration, l’hôtellerie et les campings 400 M€.
 
@@ -168,7 +163,6 @@ L’exécution des crédits de la mission a été marquée par deux évènements
 [^1]: 1 Selon les estimations du PLF 2013 pour l’année 2012.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ECONOMIE 7 -->
 
 Compte tenu des risques de substitution entre le budget général et les programmes d’investissement d’avenir, les modalités de redéploiement de ces crédits devraient être davantage encadrées.
 
@@ -197,14 +191,12 @@ La Cour formule sept principales recommandations au titre de l’exercice 2012 :
 - Recommandation n°5 : améliorer les procédures de gestion des attributions de produits et des fonds de concours qui conduisent à des reports élevés, en tenant compte des risques de diminution de ces ressources ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - Recommandation n° 6 : renforcer le pilotage de la masse salariale du programme 220, notamment par une plus grande maîtrise des recrutements, par une fiabilisation des prévisions de départs à la retraite et par la mise en place d’outils pour le suivi de la mise en œuvre du nouveau cadre d’emplois des enquêteurs vacataires ;
 
 - Recommandation n°7 : mieux piloter les évolutions touchant les effectifs et prévoir la mise en œuvre d’un schéma d’emplois à la direction de la législation fiscale pour le programme 305.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ECONOMIE 9 -->
 
 # Introduction et présentation de la mission
 
@@ -217,7 +209,6 @@ Le périmètre de ce programme fait l’objet de trois modifications importantes
 [^2]: 2 Trois directions générales (de la compétitivité, de l’industrie et des services ; du trésor ; de la concurrence, de la consommation et de la répression des fraudes), la délégation générale à l’emploi et à la formation professionnelle, le réseau déconcentré constitué par les directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE), trois autorités administratives indépendantes (l’Autorité de la concurrence, la Commission de régulation de l’énergie et l’Autorité de régulation des communications électroniques et des postes) et le Conseil général de l’industrie, de l’énergie et des technologies (CGIET) concourent à la réalisation des objectifs du programme 134. 3 Outre le ministre de l’économie et des finances, la ministre du commerce extérieur, le ministre du redressement productif et la ministre de l’artisanat, du commerce et du tourisme. Une charte est en cours de finalisation pour définir les modalités de concertation entre ces ministres, notamment pour les mouvements en cours de gestion.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Parallèlement à l’intégration des crédits du programme 223 dédiés au tourisme (cf. infra), la LFI 2013 prévoit le transfert de l’aide au transport de presse (-143 M€) au programme 180- Presse du ministère de la culture et de la communication et celui des emplois (262 ETP) et des moyens de fonctionnement et de personnel de la DGEFP (-23,1 M€) au programme 155- Conception, gestion et évaluation des politiques de l’emploi et du travail du ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social. L’objectif est de regrouper dans un seul ministère les crédits correspondant à la mise en œuvre d’une même politique publique.
 
@@ -230,7 +221,6 @@ A compter de la LFI 2013, ses crédits sont transférés au programme 134, leque
 [^4]: 4 Ce document recense 24 programmes contribuant à cette politique, pour un montant total d’1,9 Md€ d’AE et de 2 Md€ de CP, en diminution de 15 % en AE et de 10 % en CP par rapport à l’exécution 2010, et 19 dépenses fiscales principales pour un coût estimé de 4,6 Md€. Le programme 223 ne représente que 2 % de ces CP et 30 % du coût de ces dépenses fiscales en LFI 2012.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ECONOMIE 11 -->
 
 Le programme 305-Stratégie économique et fiscale, créé en LFI 2008, a vocation à aider l’exécutif à concevoir et à mettre en œuvre les politiques économiques et financières du pays. Ces actions sont mises en œuvre par la direction générale du Trésor (DG Trésor) et par la direction de la législation fiscale (DLF).
 
@@ -241,7 +231,6 @@ Par ailleurs, le responsable du programme, le directeur général du Trésor, n�
 Enfin, ce programme est concerné par un changement de périmètre en 2012, avec la fin du transfert à Ubifrance des missions non régaliennes du réseau de la DG Trésor à l’étranger (-2,63 M€ en T2, et -0,29 M€ en HT2 en 2012 à destination du programme 134) et le rattachement de la mission d’appui aux partenariats public-privé à la DG Trésor (1,61 M€ en titre 2).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t223 pages=12 -->
 - **Titre** : I  -  Les dépenses de l’exercice et la gestion des crédits
@@ -286,7 +275,6 @@ Enfin, ce programme est concerné par un changement de périmètre en 2012, avec
 [^5]: 5 Il s’agit des crédits ouverts, sachant que dans certains cas ces crédits ont pu être gelés jusqu’en fin de gestion et donc non utilisables par des responsables de programme.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ECONOMIE 13 -->
 
 <!-- tableau id=p013-t215 pages=13 -->
 - **Titre** : A - Une exécution des crédits de la mission presque conforme à la LFI et en diminution par rapport à 2011
@@ -311,7 +299,6 @@ Enfin, ce programme est concerné par un changement de périmètre en 2012, avec
 L’exécution 2012 se caractérise par une augmentation sensible des crédits de la mission en cours d’année (+ 18 % en AE et en CP) pour une consommation finalement proche de la LFI (+ 1,6 % en AE et + 1,9 % en CP) et en légère diminution par rapport à 2011 (-0,3 % en AE et -1,1 % en CP). Au final, seuls 85,7 % des AE et 86,1 % des CP disponibles de la mission ont été consommés.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Cette sous-consommation s’explique principalement par le programme 134. Ce programme a bénéficié d’une augmentation de 34,5 % de ses AE et CP par rapport à la LFI (+ 60 % sur le HT2) et n’en a consommé que 76 %. Le solde correspond aux crédits relatifs à la création de la BPI, dont le projet a été retardé au cours de l’année 2012.
 
@@ -328,7 +315,6 @@ Pour les programmes 134 et 223, la baisse des crédits LFI s’est traduite par 
 La revalorisation des crédits des programmes 220 et 305 tient compte de la sous-budgétisation en titre 2 constatée en 2011. 4 M€ avaient en effet été ouverts pour chacun des programmes par décret d’avance en novembre 2011. La masse salariale est ainsi revalorisée de 1,9 % pour le programme 220 et de 1,8 % pour le programme 305.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ECONOMIE 15 -->
 
 Cette augmentation des crédits s’explique également, pour le programme 220, par la mise en œuvre du recensement dans les collectivités d’outre-mer (+ 17,8 % des crédits d’intervention) et, pour le programme 305, par les nouveaux contrats d’objectifs et de performance (COP) conclus entre l’Etat, la Banque de France et les instituts d’émission d’outre-mer. Ces contrats fixent le principe d’un objectif triennal de rémunération, sur la base du coût complet des prestations assurées par ces organismes. Après un quasi-doublement en LFI 2011 des crédits afférents, en raison de l’introduction de la méthode de calcul au coût complet, l’enveloppe ouverte en LFI 2012 (327,88 M€) est cohérente avec le montant de l’exécution des crédits en 2011 (328,14 M€).
 
@@ -343,7 +329,6 @@ Trois autres BOP (DGEFP, INSEE et DG-Trésor Réseau) ont fait l’objet d’une
 Hors financement de la BPI, le faible écart entre les crédits ouverts en LFI et l’exécution confirme l’amélioration de la programmation des crédits pour l’ensemble des programmes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### C - Une gestion des crédits marquée par deux évènements exceptionnels : la création de la BPI et le « plan automobile »
 
@@ -358,7 +343,6 @@ Ainsi, la mise en réserve relève, pour les programmes de la mission et à l’
 [^6]: 6 L’utilisation de la réserve de précaution par programme est présentée en annexe 1.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ECONOMIE 17 -->
 
 ##### 2. Les mouvements de crédits en gestion sont concentrés sur le programme 134
 
@@ -371,7 +355,6 @@ Ces deux mouvements (ouverture de crédits en LFR et rétablissements de crédit
 [^7]: 7 Ces crédits, initialement dédiés au financement d’actions dans le cadre des programmes d’investissement d’avenir (PIA), avaient préalablement fait l’objet d’un rétablissement de crédits sur les programmes 190 et 823, au regard de la proximité de leur objet avec le contenu de ces programmes. 8 0,9 M€ de crédits ont été également annulés par la LFR du 16 août 2012 au titre de la contribution du programme au financement des premières mesures prises par le Gouvernement, notamment pour la rentrée scolaire 2012 9 Pour mémoire, un rétablissement de crédits n’est pas un mouvement de crédits, mais une procédure comptable d’annulation d’une dépense sur un programme donné qui reconstitue le disponible, en AE et en CP, à hauteur des remboursements obtenus. 10 Le schéma de financement de la BPI figure en annexe 2.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Sur cette enveloppe d’un milliard d’euros, 650 M€ proviennent d’actions PIA rattachées à la mission Economie. L’action « plateformes mutualisées d’innovation des pôles de compétitivité» a été particulièrement mobilisée puisque ses crédits ont été réduits à hauteur de 75 % (50 M€ fin 2012 contre 200 M€ délégués en 2010).
 
@@ -388,7 +371,6 @@ Par ailleurs, le recours à cette procédure présente plusieurs difficultés :
 [^11]: 11 « Peuvent donner lieu à rétablissement de crédits dans des conditions fixées par arrêté du ministre chargé des finances : 1° Les recettes provenant de la restitution au Trésor de sommes payées indûment ou à titre provisoire sur crédits budgétaires ; 2° Les recettes provenant de cessions entre services de l'Etat ayant donné lieu à paiement sur crédits budgétaires. » 12 Réponse à la contradiction du 29 mars 2013.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ECONOMIE 19 -->
 
 -D’une part, en intervenant sur un programme (en l’espèce, le programme 134) qui n’a pas dépensé initialement ces crédits, il a pour effet d’atténuer les dépenses de ce programme et de nuire ainsi à la sincérité de son exécution budgétaire, en ne reflétant pas la totalité de la dépense. Lors de la contradiction, le secrétariat général des ministères économique et financier a toutefois indiqué que l’ensemble de ces mouvements de crédits ainsi que la totalité de l’exécution de la dépense seront retracés dans le rapport annuel de performance (RAP) de l’exercice 2012.
 
@@ -401,7 +383,6 @@ Ces difficultés sont accrues par l’absence d’encadrement de la procédure d
 [^13]: 13 Arrêté du 2 juin 1986 relatif aux modalités de comptabilisation des recettes et des dépenses de l’Etat, pris sur le fondement du décret n°86-451 du 14 mars 1986 pris en application de l’article 16 de l’ordonnance n°59-2 du 2 janvier 1959 portant loi organique relative aux lois de finances en ce qui concerne la comptabilisation des recettes et des dépenses de l’Etat et du décret n°62-1587 du 29 décembre 1962 portant règlement général sur la comptabilité publique. 14 Il est à noter qu’en application de l’article 7 de cet arrêté, « sauf disposition spéciale expresse, un rétablissement de crédits ne peut intervenir qu’au titre de la gestion qui a supporté la dépense (…). Toutefois, le rétablissement de crédits sur chapitre doté d’autorisation de programme peut intervenir au cours de la gestion de la constatation de la recette. »
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ni la direction du budget ni le contrôleur budgétaire et comptable ministériel n’ont apporté de justification sur ce point lors de la contradiction. Cette absence de texte est d’autant plus regrettable qu’à ce jour l’emploi du recours au rétablissement de crédits n’est soumise à aucune procédure ni limitation particulières.
 
@@ -412,7 +393,6 @@ Le programme 223 a bénéficié d’une ouverture d’AE/CP au titre de la rése
 Le programme 220 a bénéficié de 28,8 M€ de ressources complémentaires par rapport à la LFI, en légère augmentation par rapport aux années précédentes (15,2 M€ d’attributions de produits, 1,5 M€ de fonds de concours, 5 M€ de rétablissements de crédits et un report de 13,8 M€ en AE et 7,8 M€ en CP). Seule la moitié des attributions de produits et fonds de concours a été consommée, ce qui a pour effet de reporter 7,88 M€ en CP sur 2013. Ce niveau de report est nettement supérieur à celui constaté en 2010 (2,1 M€) et en 2011 (4,8 M€).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ECONOMIE 21 -->
 
 Dans sa réponse à la Cour lors de la contradiction, l’INSEE précise que le recouvrement tardif de ces fonds en fin d’année n’explique pas à lui seul l’écart constaté. Le niveau plus élevé en 2012 des rétablissements de crédits contribue mécaniquement à cet écart car il diminue le besoin de recours à ces produits pour financer la dépense et en conséquence contribue à augmenter les attributions de produits et fonds de concours libres d’emplois en fin de gestion. L’amélioration de cette situation passe par le renforcement du suivi par l’INSEE, en lien avec la DB et la DGFIP, de l’exécution des titres de recettes émis pour le recouvrement de ces crédits.
 
@@ -431,7 +411,6 @@ Cette réallocation des crédits, initialement destinés à la BPI15 et qui aura
 [^15]: 15 Ces crédits résultent à hauteur de 70 M€ du rétablissement de crédits décidé en février 2012 et à hauteur de 100 M€ des crédits ouverts par la LFR du 14 mars 2012.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les commissions économiques et des finances du Parlement avaient préalablement été informées par courrier du Commissaire général à l’investissement le 1er octobre 2012 et saisies de ces actes contractuels par courrier du 27 novembre 2012, ainsi que le prévoit l’article 8-II-B de la LFR du 9 mars 2010 ayant créé les programmes d’investissement d’avenir.
 
@@ -446,7 +425,6 @@ Enfin, le rapport relatif à la mise en œuvre et au suivi des investissements d
 [^16]: 16 Etablissement d’une nouvelle convention pour l’aide à la réindustrialisation et modification par avenant de celle sur le financement des entreprises innovantes. 17 Courrier du Commissaire général à l’investissement du 1er octobre 18 « A l’issue du comité de pilotage de juillet 2012, l’enveloppe ARI a été virtuellement consommée. L’exercice 2012-2013 sera donc principalement consacré à la mise en œuvre des aides accordées et au suivi de l’implémentation des projets soutenus. Une dotation complémentaire de 120 M€ a été décidée par le
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ECONOMIE 23 -->
 
 Compte tenu des risques de dérive, il convient de renforcer la motivation de ces redéploiements, au regard des critères fixés par les conventions d’avenir, dans les documents budgétaires et contractuels afférents.
 
@@ -465,7 +443,6 @@ En l’espèce, l’absence de vote du Parlement pose question au regard du fait
 Gouvernement dans le cadre du plan de soutien à l’industrie automobile présenté en juillet 2012. La mise en œuvre de cette décision permettra de poursuivre l’action de l’ARI et de continuer à financer des projets exemplaires d’investissement productifs. » Ce paragraphe est repris à l’identique pour décrire l’abondement de l’action « filières » à hauteur de 50 M€. 19 Ce plan prévoit la mobilisation de 600 M€ de financements pour répondre aux besoins d’investissement et de liquidité à court terme de la filière automobile (dont 170 M€ en provenance du programme 134) ainsi qu’une réorientation de 350 M€ de PIA pour les priorités de la filière en matière de recherche et développement. 260 M€ sont également mobilisés au titre du Fonds de modernisation des équipementiers automobiles.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 voté en 2010, tout en réservant les crédits supplémentaires au financement des besoins de la seule filière automobile.
 
@@ -480,7 +457,6 @@ Ainsi, cette opération témoigne de la tentation existante, dans un contexte bu
 [^20]: 20 Cf. convention avec OSEO pour l’action « aide à la réindustrialisation ». 21 L’exposé des motifs de la LFR 2010-237 du 9 mars 2010 indique ainsi : « Par ces nouveaux investissements, le Gouvernement a pour objectif : - d’accélérer le rythme d’innovation de la France, afin de remédier à la chute de la croissance de la productivité constatée au cours des dernières années ; - de faire de l’enseignement supérieur un moteur essentiel de la croissance, dans un environnement de concurrence internationale pour lequel la qualité de la formation de la main d’œuvre constituera un avantage stratégique indispensable ; - de renforcer l’effort en matière de recherche et de développement et de mieux valoriser la recherche fondamentale ; - de placer la France parmi les pays les plus avancés en matière de croissance verte et de préserver ainsi la durabilité de notre modèle de croissance.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ECONOMIE 25 -->
 
 Compte tenu de ce qui précède, des masses financières en jeu22 et de la durée d’exécution des investissements d’avenir d’une part, et de ce qui a été indiqué précédemment sur les rétablissements de crédits d’autre part, il est essentiel de mieux encadrer à l’avenir les redéploiements de crédits :
 
@@ -499,7 +475,6 @@ Pour le programme 220, les AE non consommées en fin d’exercice s’élèvent 
 [^22]: 22 Environ 7 Md€ de crédits d’investissements d’avenir ne sont aujourd’hui pas encore engagés sur les 35 Md€ prévus.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -520,7 +495,6 @@ La suppression d’emplois va au-delà du schéma d’emplois (           - 92 E
 Cette évolution s’inscrit dans le cadre du programme « Ambition 2015 » qui prévoit la rationalisation des fonctions support et un regroupement des travaux statistiques.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ECONOMIE 27 -->
 
 Cette situation est également la conséquence du retard dans le déménagement des services à Metz. Le projet triennal 2011-2013 prévoyait un effectif global de 620 agents à Metz fin 2013, composé pour moitié de nouvelles recrues. Fin 2012, ce centre ne comprenait que 150 agents, dont 51 recrutés en 2012.
 
@@ -533,7 +507,6 @@ Le plafond d’emplois du programme 305 s’élève à 1 938 ETPT, en diminution
 En outre, le nombre de départs à la retraite constatés (39 ETP) est bien plus élevé que celui prévu en PLF (19 ETP). Il en résulte que le taux de non-remplacement des départs à la retraite constaté (100 %) est moins élevé que celui prévu (142 %). Pour autant, le schéma d’emplois de la DG Trésor va bien au-delà de la règle commune « du 1 sur 2 ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Enfin, le programme 305 continue de se caractériser par une absence de pilotage des effectifs de la DLF. A chaque budgétisation, la DGFIP transmet au responsable du programme 305 un volume d’ETPT à inscrire sur le programme, indépendamment du nombre d’entrées et de sorties réellement anticipées. De plus, ce volume d’ETPT n’intègre pas d’économies au titre du schéma d’emplois (volume stable depuis la LFI 2011 à 192 ETPT). La DLF doit, comme toute administration de l’Etat, élaborer et mettre en œuvre un schéma d’emplois, prenant en compte l’évolution de ses effectifs et de ses besoins en compétences.
 
@@ -550,7 +523,6 @@ Toutefois le dépassement s’est révélé plus limité que prévu (4,9 M€, s
 La stabilité de la masse salariale de ce programme entre 2011 et 2012 est le résultat de deux évolutions opposées : l’augmentation de la contribution au CAS pensions de 4 % (3,77 M€) et la diminution de la masse salariale hors CAS pensions de -1 % (4,37 M€). Cette diminution résulte d’un GVT positif en baisse de 16 % et d’une enveloppe de mesures catégorielles également en recul de 23 % entre 2011 et 2012.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ECONOMIE 29 -->
 
 La dotation en titre 2 du programme 220 (374,3 M€ en LFI) est en augmentation de 1,9 % par rapport à 2011. Ce plafond est respecté en exécution (369,7 M€). Sa masse salariale s’est avérée surévaluée de 4 M€ en raison du bénéfice d’un report de crédits non consommés en 2011 (1,8 M€), d’un nombre de recrutements à Metz moins important que prévu et du report de la mise en œuvre de la réforme des enquêteurs vacataires. Cette situation a permis le transfert en fin de gestion de 2,1 M€ vers le programme 195 – Régimes de retraite des mines, de la SEITA et divers, en vue du financement du CAS Pensions.
 
@@ -563,7 +535,6 @@ Ce plafond est respecté en exécution (145,76 M€) alors même que la dépense
 La DLF bénéficie d’un solde de crédits non consommés de 1,34 M€ (1,65 M€ en 2011) sur une masse salariale de 15 M€. Cette situation laisse à penser que ce BOP, géré de fait par la DGFIP, fait l’objet d’une surbudgétisation en LFI pour faire face à d’éventuelles augmentations d’effectifs ou à des versements de primes rendus nécessaires en cours d’année, sans besoin d’avoir recours à un décret de virement en provenance de la direction.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Cette pratique témoigne à nouveau de la nécessité de mettre en place un pilotage renforcé des effectifs et de la masse salariale de la DLF qui doit permettre d’éviter une surbudgétisation du T2 de cette direction.
 
@@ -582,7 +553,6 @@ Les dépenses de fonctionnement du programme 220 ont été réduites en LFI de 7
 [^23]: 23 Directive 95/57/CE du 23 novembre 1995 concernant la collecte d’informations statistiques dans le domaine du tourisme
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ECONOMIE 31 -->
 
 55,55 M€ en CP, soit un niveau proche de la prévision si on ajoute aux crédits ouverts en LFI les ressources propres du programme évaluées dans cette même loi de finances à 17 M€ (+ 2,7 % en AE et – 5 % en CP).
 
@@ -599,7 +569,6 @@ En dehors de ces rémunérations, les dépenses de fonctionnement reculent de 17
 Les dépenses d’intervention représentent environ un cinquième des crédits de la mission en LFI 2012 (409 M€ en AE et 421 M€ en CP), en diminution de 14 % en AE et 13 % en CP par rapport à la LFI 2011. Elles s’élèvent en exécution à 556,8 M€ en AE et 581,6 M€ en CP. Toutefois, hors financement du plan automobile, le niveau d’exécution se situe à 386,85 M€ en AE et 411,53 M€ en CP, soit une consommation inférieure à la prévision et en diminution de 13 % en AE et de 12,5 % en CP par rapport à 2011. Ces dépenses, de nature essentiellement discrétionnaires, sont concentrées sur le programme 134. Plus de 80 % de ces dépenses correspondent à des transferts aux entreprises.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Pour le programme 134, les dépenses d’intervention en AE et en CP ont diminué de 7,6 % en LFI 2012 par rapport à 2011. Hors financement du plan automobile, elles s’élèvent en exécution à 357,78 M€ en AE et à 376,04 M€ en CP, soit une réduction d’environ 13 % par rapport à 2011 et de 17 % par rapport à 2010.
 
@@ -616,7 +585,6 @@ En outre, malgré la diminution des crédits ouverts en LFI 2012 (-3 M€), il n
 [^24]: 24 L’effort de réduction pour le FISAC, seule dépense de guichet du programme, est de 39 % (-7,2 M€) sur la période 2010-2012 et celui portant sur les dépenses discrétionnaires est de 13 % (-57,9 M€) sur la même période. 25 Hors crédits d’intervention dédiés au tourisme, initialement rattachés au programme 223 et subvention à la Poste pour le transport de la presse, transférée à partir de 2013 au programme 180.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ECONOMIE 33 -->
 
 Dans ce contexte difficile, une mission d’évaluation du FISAC par le CGEFI a été lancée en septembre 2012. Une des pistes consiste à mettre en place des appels à projets pour mieux prioriser à l’avenir les dépenses. La question du financement des dossiers en instance n’a pas encore été arbitrée. Dans sa réponse à la contradiction, le CBCM précise que, sur le plan juridique, les dépenses du FISAC ne sont pas des dépenses de guichet et que l’instruction favorable des dossiers instruits n’implique pas qu’une subvention doive être versée.
 
@@ -629,7 +597,6 @@ La réduction des crédits se poursuit avec – 42 % de CP (5 M€) en LFI 2013.
 Les dépenses d’intervention du programme 220 (dotation forfaitaire versée aux communes pour le recensement de la population) sont en augmentation de 17,9 % en AE et en CP en LFI et de 11,6 % en AE et en CP en exécution par rapport à 2011. Cette variation s’explique par les recensements effectués dans les COM, qui interviennent tous les cinq ans. En 2012, ils ont concerné la Polynésie française et Mayotte pour un coût de 2,8 M€. L’augmentation de la dotation forfaitaire aux communes de métropole et des Dom est en revanche limitée (de l’ordre de 0,1 M€ chaque année).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les dépenses d’intervention du programme 305 (contribution à des organismes de recherche européens26) sont faibles, mais stables en LFI entre 2011 et 2012. En exécution, ces dépenses progressent même de 2,23 M€ en CP du fait d’un report massif de crédits lié à un retard dans le traitement des dossiers.
 
@@ -644,7 +611,6 @@ Les dépenses d’investissement représentent une infime partie des crédits de
 [^26]: 26 L’association Bruegel, l’Institut Louis Bachelier et l’Institut Européen de régulation financière.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ECONOMIE 35 -->
 
 ### E - Des efforts entrepris en matière de réduction du coût des dépenses fiscales
 
@@ -661,7 +627,6 @@ Le coût total de ces dépenses est estimé à 7,8 Md€ pour 2013, en diminutio
 [^27]: 27 Article 3 de la deuxième loi de finances rectificatives pour 2011. 28 Quatrième loi de finances rectificative pour 2011. 29 L’application d’un taux réduit d’impôt sur les sociétés de 19 % pour les plus-values de cession d’immeubles à usage professionnel (bureaux et locaux commerciaux) au profit d’une société immobilière spécialisée, d’une société soumise à l’impôt sur les sociétés dans les conditions de droit commun ou d’un organisme de logement social, sous réserve que le cessionnaire s’engage à transformer ces immeubles en local d’habitation dans un délai de 3 ans ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les quatre dépenses fiscales rattachées au programme 305 (22 M€ en PLF2012) ne présentent pas de lien réel avec les objectifs de celui-ci en termes de stratégie économique et fiscale et ne font l’objet d’aucune évaluation de leur efficacité. Il conviendrait de les rattacher à une autre mission, dans le périmètre du ministère en charge des affaires sociales. Dans sa réponse à la Cour lors de la contradiction, la direction du budget indique que cette demande sera examinée en liaison avec la direction de la législation fiscale lors des conférences fiscales du PLF 2014.
 
@@ -676,7 +641,6 @@ Le programme 223 ne dispose que d’un opérateur, Atout France, groupement d’
 [^30]: 30 L’abattement forfaitaire sur certains revenus distribués de sociétés françaises ou étrangères pour l’impôt sur le revenu (- 370 M€) et l’imposition au taux réduit de 19 %, pour l’impôt sur les sociétés, de certaines plus-values sur cessions d’immeubles, de droits réels immobiliers ou de titres SPI (société à prépondérance immobilière) à une SIIC (société d’investissement immobilier côtée), SPPICAV (société à prépondérance immobilière à capital variable) ou leurs filiales, ainsi qu’à une SCPI (société civile de placement immobilier) réalisée avant le 31 décembre 2011 ou, sous certaines conditions, à une société de crédit-bail pour les plus-values réalisées entre le 1er janvier et le 31 décembre 2011 (- 350 M€).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ECONOMIE 37 -->
 
 ##### 2. L’effort de réduction de la dépense publique est engagé
 
@@ -695,7 +659,6 @@ b) La réduction des effectifs
 Sur le programme 134, le plafond d’emplois des opérateurs a été stabilisé en LFI (3 112 en 2012 contre 3 118 en 2011), après une baisse de 13,7 % entre 2010 et 2011. Comme en 2011, ce plafond d’emploi n’est pas saturé en exécution (2 996,5 en 2012 contre 3005 en 2011). Le nombre d’emplois hors plafond augmente en revanche de 4 % en exécution entre 2011 et 2012 (475,4 contre 457), alors qu’il était stable en LFI (476). L’application de l’objectif de réduction de 1,5 % des effectifs a conduit à une économie de 57 ETP et de 1,42 M€ pour le programme par rapport à 2011. Seuls le FNPCA et le LNE sont exonérés de l’application de cet objectif : le premier parce que l’effectif minimal actuel (5 ETP) apparaît difficilement compressible, le second (301 ETP) au motif que les deux tiers de ses effectifs relèvent d’activités marchandes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Sur le programme 223, le plafond d’emploi d’Atout-France a été réduit de -1,5 % en LFI entre 2011 et 2012 (330 ETP, soit -5 ETP). Toutefois, cette réduction n’a pas affecté l’opérateur qui continue de recruter en gestion (+ 6 ETP, soit 325 ETP au 30 novembre 2012), sans saturer son nouveau plafond d’emploi. Le nombre d’agents mis à disposition par la DGCIS a également été réduit d’environ 10 % (- 5 ETP) entre 2011 et 2012.
 
@@ -712,7 +675,6 @@ Les subventions versées sont nettes de la réserve. En 2012, un taux de mise en
 [^31]: 31 A périmètre constant, c’est-à-dire hors subvention versée à l’AFNOR en 2010. 32 Pour l’EPARECA, la subvention est versée à partir des crédits du FISAC. Cette situation est historiquement liée au financement de l’établissement et du fonds par une même taxe (taxe d’aide au commerce et à l’artisanat, devenue taxe sur les surfaces commerciales avec la loi n°2008-776 du 4 août 2008 de modernisation de l’économie) et à la complémentarité de leurs missions. Pour l’APCE, sa dotation figure pour des raisons historiques dans une enveloppe globale de crédits d’intervention en faveur des PME. Son montant est arbitré chaque année par le ministre dans le cadre de la programmation des crédits d’intervention et non fixé dans le PLF.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ECONOMIE 39 -->
 
 Ces crédits mis en réserve sont mutualisés au sein du programme. En fin d’année, 1,9 M€ de crédits dégelés ont bénéficié aux opérateurs : 1,5 M€ ont compensé la sous-budgétisation des transferts de crédits en base au titre de la dévolution de 2010 pour UBIFRANCE et 0,4 M€ ont neutralisé l’effet de change pour l’AFII.
 
@@ -727,7 +689,6 @@ A l’inverse, l’INPI (170,2 M€ en 2012) n’est pas concerné au motif d’
 A l’exception du FNPCA, les opérateurs de la mission ont signé avec l’Etat des contrats d’objectifs et de performance en 2012 ou ceux-ci sont en cours de négociation pour prendre la suite des contrats d’objectifs et de moyens (ANSP, LNE, EPARECA, APCE, Atout-France). Ces contrats détaillent les missions des opérateurs et leur fixent des objectifs et des indicateurs de performance.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Seuls UBIFRANCE et Atout-France font l’objet d’un indicateur de performance dans leur programme de rattachement33. Bien que l’AFII relève à titre principal du programme 134, son indicateur de performance34 est rattaché au programme 112 – Impulsion et coordination de la politique d’aménagement du territoire35. La reprise dans les PAP/RAP d’un indicateur sur la performance de l’INPI en matière de gestion des titres de propriété intellectuelle ou sur celle de l’ANFr, ainsi que l’envisage la direction du budget36, pourrait également être envisagée.
 
@@ -738,7 +699,6 @@ Atout France transmet tous les mois un tableau sur la consommation de ses effect
 Depuis 2012, les informations budgétaires ayant trait à ces opérateurs sont intégrées dans l’outil SIOPE développé par la direction du budget. Ce système a vocation à terme à regrouper les informations nécessaires au pilotage stratégique des opérateurs de manière à disposer d’un outil de dialogue partagé entre les tutelles et à être le seul vecteur d’alimentation des volets opérateurs des documents budgétaires afin d’en 33 Le premier mesure l’efficience du dispositif du développement international des entreprises françaises (nombre d’entreprises accompagnées et de volontaires accueillis / nombre d’agents de l’établissement), le second la part du partenariat dans le budget de l’établissement. Ces deux indicateurs figurent également dans les COP qui les lient à l’Etat. 34 Nombre de projets d’investissements internationaux aboutis par une contribution significative de l’AFII rapporté aux ETP de l’AFII 35 Cette situation se justifie, selon la Direction générale du Trésor qui assure la tutelle de l’opérateur, par le fait que « les investissements étrangers ont pour objectif fort l’aménagement et le développement des territoires français, au travers de la création d’emplois et de projets porteurs d’innovation et de richesse ». 36 Réponse de la direction du budget du 29 mars 2013. 37 Réponse au questionnaire sur le programme 134.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ECONOMIE 41 -->
 
 faciliter la production. Il comprend notamment des informations relatives aux emplois et aux ressources, aux ratios financiers, aux effectifs et à la gouvernance.
 
@@ -755,7 +715,6 @@ En outre, la contradiction a pointé l’interprétation large de l’article 17
 Ces éléments doivent conduire à mieux encadrer à l’avenir les redéploiements de crédits, notamment en renforçant la motivation de ces opérations au regard des critères prévus par les conventions d’investissements d’avenir et en privilégiant  le reversement des crédits non utilisés sur le budget général en vue de leur ouverture par la suite en loi de finances, de manière à garantir le vote du Parlement, et non sa simple information, sur ces redéploiements.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### B - Une démarche de performance à améliorer
 
@@ -772,7 +731,6 @@ Le second indicateur intervient de manière indirecte dans la mise en œuvre de 
 La rationalisation de la cartographie des objectifs et des indicateurs du programme 134 engagée à la suite de l’audit du CIAP en 2011 mériterait d’être poursuivie. L’action n°2 concentre deux objectifs sur cinq et quatre indicateurs sur dix alors qu’elle ne représente que 13,5 % des CP du programme ; à l’inverse les actions n°3 et n°4 ne sont pas couvertes par le dispositif de performance alors qu’elles en représentent chacune environ 20 % des CP.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ECONOMIE 43 -->
 
 L’objectif de simplification de l’environnement administratif des entreprises (action n°2) est pertinent au regard de l’objet du programme, mais l’indicateur retenu ne permet pas d’évaluer l’efficacité des actions conduites par la DGCIS, le rang de classement international de la France en matière de réglementation favorisant la création et le développement des entreprises étant également fonction des évolutions dans les autres pays. Pour apprécier la performance de cette direction, il pourrait être envisagé de construire un indicateur sur ses actions collectives en faveur des entreprises (60 M€ de CP en 2012), notamment au titre des pôles de compétitivité (action n°3).
 
@@ -789,7 +747,6 @@ Enfin, le DPT « Politique du tourisme » comprend trois axes, six objectifs et 
 [^38]: 38 Améliorer l’offre touristique et contribuer à l’accès d’un public élargi aux vacances ; renforcer la valorisation touristique du patrimoine de la France et de sa culture ; développer un tourisme respectueux de l’environnement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En particulier, les indicateurs ciblés sur un opérateur (« nombre annuel de visiteurs d’Universcience, » « taux de satisfaction des visiteurs d’Universcience ») ou une région (« surface des prairies dans la zone du marais poitevin ») pourraient être retirés de ce document.
 
@@ -804,7 +761,6 @@ L’indicateur relatif aux délais de transposition des directives européennes 
 [^39]: 39 La Commission sur « la mesure de la performance économique et du progrès social», créée en 2008 à l’initiative du gouvernement français, a pour objectif d’identifier les limites du PIB comme indicateur de performance économique et de progrès social, d’examiner quel supplément d’information est nécessaire pour produire une image plus pertinente, de discuter quelle en serait la présentation la plus appropriée et de vérifier la faisabilité des instruments de mesure proposés.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ECONOMIE 45 -->
 
 Enfin, l’indicateur de délai de codification du Code Général des Impôts ne répond que partiellement à l’objectif d’accessibilité et de clarté de la norme fiscale. Ce dernier sous-objectif de clarté n’est à l’évidence pas atteint : on constate notamment une multiplicité de renvois dans les articles du code qui nuit à sa lisibilité. Il conviendrait de créer un indicateur plus adapté.
 
@@ -825,7 +781,6 @@ Pour le programme 305, la plupart des résultats ont été atteints en 2012, à 
 [^40]: 40 Analyse établie à partir du projet de RAP 2012. 41 Chiffres issus du projet de RAP 2012.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ##### 3. L’articulation entre budgétisation et performance est indirecte
 
@@ -838,7 +793,6 @@ Il fait également observer que « dans l’ensemble, les programmes atteignent 
 L’enjeu est autre : il s’agit de contraindre l’administration à atteindre la même cible avec des moyens en réduction. Pour le programme 220, l’indicateur concernant le recensement de la population ayant atteint sa cible depuis plusieurs années (99,96 % à 100 % de réussite entre 2009 et 2011), l’INSEE a ainsi réduit, pour l’enquête de 2012 dont la préparation commence dès le printemps 2011, de près de 10 % le nombre d’agents superviseurs mobilisés sur cette opération.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ECONOMIE 47 -->
 
 ### C - Une exécution conforme aux plafonds du triennal et une soutenabilité affectée par la rigidité des dépenses à périmètre constant
 
@@ -853,7 +807,6 @@ La soutenabilité des dépenses d’intervention du programme dépend également
 Pour le programme 220, l’exécution a respecté les plafonds arrêtés par le budget triennal. Les AE affectées non engagées sont en forte diminution, passant de 8,9 M€ en 2011 à 0,9 M€ en 2012.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Trois risques pèsent à court terme sur la soutenabilité des dépenses de ce programme : d’une part, l’intégration des enquêteurs dans leur nouveau cadre d’emploi et pour laquelle la dotation complémentaire de 5,3 M€ en T2 et de 2,9 M€ en hors T2 (frais de déplacement) devra être respectée en exécution, d’autre part la montée en charge du centre de Metz dont l’impact budgétaire, notamment en T2, reste difficile à anticiper et enfin l’éventualité d’une plus grande gratuité des produits commercialisés par l’INSEE qui pourrait réduire le niveau des ressources propres du programme (25 % du financement du budget en 2012).
 
@@ -874,7 +827,6 @@ Le fonds a également fait l’objet d’un audit du CGEFI à l’automne 2012 a
 Le traitement des dossiers en instance (830 dossiers fin 2012, représentant un coût de 44 M€) doit également faire l’objet d’un arbitrage.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ECONOMIE 49 -->
 
 Recommandation n°5 : Accélérer la modification du statut d’emploi des enquêteurs vacataires afin qu’ils soient décomptés dans le plafond d’emplois du programme 220.
 
@@ -901,7 +853,6 @@ Le retard pris dans les travaux de la Gare impériale et dans les recrutements p
 Recommandation n°7 : Revoir les dépenses fiscales de la mission du point de vue de leur rattachement et de l'évaluation de leur efficacité.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le rattachement des dépenses fiscales n’a pas évolué depuis l’an dernier, tant pour les programmes 134 et 223 que pour le programme 305. En 2013, le taux de TVA réduit sur la restauration et les crédits relatifs à la politique du tourisme dépendront d’un même programme, mais cette modification fait suite à la fusion du programme 223 - Tourisme dans le programme 134 – auquel la mesure fiscale est rattachée depuis sa création en 2009.
 
@@ -928,7 +879,6 @@ Améliorer les procédures de gestion des attributions de produits et des fonds 
 Renforcer le pilotage de la masse salariale du programme 220, notamment par une plus grande maîtrise des recrutements, par une fiabilisation des prévisions de départs à la retraite et par la mise en place d’outils pour le suivi de la mise en œuvre du nouveau cadre d’emplois des enquêteurs vacataires) ;
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ECONOMIE 51 -->
 
 Mieux piloter les évolutions touchant les effectifs et prévoir la mise en œuvre d’un schéma d’emplois à la direction de la législation fiscale (DLF) pour le programme 305.
 

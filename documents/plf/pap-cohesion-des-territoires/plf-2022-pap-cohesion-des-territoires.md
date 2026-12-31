@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -207,7 +206,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## COHÉSION DES TERRITOIRES
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Cohésion des territoires Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -234,7 +232,6 @@ La sécurisation et l’amélioration de l’accès au logement constituent un e
 Concernant les aides personnelles au logement, les caisses d’allocation familiales et la mutualité sociale agricole se sont mobilisées en 2021 pour accompagner au mieux de nombreux ménages touchés par la crise sanitaire. La réforme de la base ressources servant au calcul des aides au logement est entrée en vigueur en janvier 2021. Les aides au logement sont ainsi calculées « en temps réel » sur la base des revenus les plus récents des allocataires, en lieu et place des données fiscales ayant deux ans d’ancienneté. Cette réforme permet à l’État de verser le juste droit aux Français, et de soutenir ceux qui en ont le plus besoin pour se loger : c’est notamment le cas des ménages qui ont connu une baisse de revenus en période de crise (chômage, activité partielle, etc.). Des mesures d’accompagnement de la réforme ont été mises en œuvre, avec en particulier un système avantageux pour la prise en compte des revenus des étudiants, des alternants et des stagiaires.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Cohésion des territoires Mission 11 -->
 
 Par ailleurs, l’accent reste mis sur la sécurisation des rapports locatifs avec la poursuite du développement du dispositif de caution « VISALE » piloté par Action Logement, notamment à destination des jeunes de moins de 30 ans et des salariés modestes.
 
@@ -269,7 +266,6 @@ La stratégie de l’État s'appuie sur trois axes principaux d'intervention :
 Ces programmes partenariaux portent sur le soutien au développement des villes moyennes (Action Cœur de ville), aux petites centralités (Petites villes de demain), au développement industriel de nos territoires (Territoires d’industrie), à l’enrichissement de l’offre et de la qualité des services de proximité (France Services), à l’inclusion par le numérique et au développement de ses usages sur tout le territoire (fabriques de territoire), à l’appui au développement des territoires ruraux et à l’amélioration de la vie quotidienne de leurs habitants (Agenda rural).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Cohésion des territoires Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 \2. Affirmer et développer l’appui apporté aux collectivités pour la réalisation de leurs projets grâce à l’action l’Agence nationale de la cohésion des territoires (ANCT).
 
@@ -292,7 +288,6 @@ Le plan de mobilisation nationale en faveur des habitants des quartiers se décl
 Lors du Comité interministériel des villes (CIV) du 29 janvier 2021 à Grigny, le Premier ministre a réaffirmé l’ambition du Gouvernement en faveur des quartiers prioritaires. Alors que la crise a durement frappé les QPV et leurs habitants, le CIV a permis de mobiliser 3,3 Md€ supplémentaires, dont 1,1 Md€ au titre du plan France Relance, et acté plusieurs engagements forts sur les champs de la sécurité, du logement, de l’éducation, de l’insertion et de la cohésion sociale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Cohésion des territoires Mission 13 -->
 
 En 2022, les moyens financiers qui sont affectés au programme 147 en faveur des QPV continueront d’être amplifiés, en lien avec ces annonces du CIV : lancement de nouvelles cités éducatives pour atteindre l’objectif fixé par le Premier ministre d’une labellisation de 200 cités dans les QPV, les cités éducatives existantes ayant démontré leur capacité à fédérer tous les acteurs autour de la réussite des enfants ; financement des « bataillons de la prévention », dispositif qui regroupe la création de 300 nouveaux postes d’éducateurs de prévention spécialisée et le recrutement de 300 postes d’adultes-relais formés à la médiation sociale; abondement de 2 Md€ du NPNRU.
 
@@ -325,7 +320,6 @@ Le Plan de relance économique fait une place importante à la rénovation éner
 En outre, le soutien aux territoires s’appuiera largement sur l’accélération de l’inclusion numérique et du Plan France Très Haut Débit, mais aussi sur le financement d'actions de développement local, en lien avec les collectivités, tant en investissement qu'en ingénierie. Ces actions seront mises en œuvre notamment à travers la nouvelle génération de CPER et CPIER 2021/2027 et les CRTE et par le biais de l'Agence nationale de la cohésion des territoires (ANCT) dans une logique de proximité afin d'appréhender au mieux les besoins de chaque territoire, notamment les territoires ruraux avec l’agenda rural et les territoires de de montagne avec le plan « Avenir Montagnes ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Cohésion des territoires Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -355,7 +349,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Cohésion des territoires Mission 15 -->
 
 ### OBJECTIF 2 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues et pour les demandeurs aux ressources les plus faibles (P135)
 
@@ -400,7 +393,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Cohésion des territoires Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIF 4 : Lutter contre les concentrations de pauvreté et favoriser l'accès et le retour à l'emploi des habitants des QPV (P147)
 
@@ -428,7 +420,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -466,7 +457,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -483,7 +473,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -529,7 +518,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p020-t328 pages=20-21 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -573,10 +561,8 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -615,7 +601,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Cohésion des territoires Mission 23 -->
 
 <!-- tableau id=p023-t114 pages=23 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -662,7 +647,6 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -687,7 +671,6 @@ Les axes stratégiques poursuivis en 2022 sont les suivants :
 Les efforts en faveur d’un meilleur accès au logement des ménages sans domicile, qu’ils soient hébergés ou sans-abri, se poursuivent. Entre 2018 et 2020, au moins 235 000 personnes hébergées ou sans-abri ont accédé au logement social ou à une solution de logement adapté (intermédiation locative, pension de famille). Les résultats en matière d’accès au logement social, pilotés de près au niveau territorial et au niveau national, sont en amélioration continue depuis 2017 (6,19 % des attributions totales de logements sociaux aux ménages sans domicile sur le premier semestre 2021, contre 3,96 % en 2017). Ces augmentations sont la traduction d’une action coordonnée et renforcée des acteurs de la veille sociale, de l’hébergement et du logement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION STRATÉGIQUE Programme n° 177 vulnérables 27 -->
 
 Entre janvier 2018 et juin 2021, 27 400 places d’intermédiation locative ont été créées. L’objectif quinquennal (2018-2022), réévalué à la hausse à 43 000 places (contre 40 000 initialement), devrait être atteint. L’amélioration qualitative de l’offre est sensible puisque 25 % des places créées en 2020 et 2021 (35 % hors Île-de-France) le sont en mandat de gestion, contre 15 % avant le plan quinquennal.
 
@@ -706,7 +689,6 @@ Parmi les ressources à disposition du SIAO, le SI-SIAO fait l’objet d’un in
 En plus du SI-SIAO, les autres outils de pilotage du parc d’hébergement financé par l’État font l’objet d’un chantier de simplification et de réforme, notamment pour le modèle de tarification des CHRS. Il s’agit de faire émerger un modèle de tarification plus juste – avec une meilleure prise en compte des coûts significatifs et des besoins des publics –, plus simple, plus souple, et qui valorise la réussite des projets d’établissement. Un large processus de concertation a été initié. La démarche de contractualisation est aussi un levier pour faire évoluer l’offre. En effet, la loi Elan a facilité la transformation de places d’hébergement d’urgence subventionnées en places de CHRS, sous condition de signature d’un contrat pluriannuel d’objectif et de moyens (CPOM). Du fait du retard pris en 2020 pendant la crise sanitaire, des travaux sont en cours pour décaler l’échéance de signature de ces contrats.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 De manière à renforcer les synergies entre l’État et les collectivités territoriales en matière de lutte contre le sans-abrisme, un deuxième appel à manifestation d’intérêt a permis de sélectionner de nouveaux territoires de mise en œuvre accélérée du Logement d’abord. Ce sont aujourd’hui 45 territoires qui bénéficient d’un soutien financier et technique pour rechercher de nouvelles solutions et amplifier l’accompagnement et l’accès au logement des personnes sans domicile.
 
@@ -727,7 +709,6 @@ Dans le cadre du plan France Relance, 80 M€ sont dédiés en 2021 et 2022 à 
 Le pilotage du programme ainsi que l’élaboration, la mise en œuvre et l’animation interministérielle et partenariale de la politique de lutte contre le sans-abrisme, sont confiés à compter du 1er avril 2021 à la Délégation interministérielle à l’hébergement et à l’accès au logement (Dihal). Elle travaille en étroite coordination avec la direction générale de la cohésion sociale (DGCS), la délégation interministérielle à la prévention et la lutte contre la pauvreté (DIPLP), la direction de l’habitat, de l’urbanisme et des paysages (DHUP), la direction générale des étrangers en France (DGEF), et la délégation interministérielle à l’accueil et à l’intégration des réfugiés (DIAIR).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION STRATÉGIQUE Programme n° 177 vulnérables 29 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -742,7 +723,6 @@ Le pilotage du programme ainsi que l’élaboration, la mise en œuvre et l’an
 ### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -791,7 +771,6 @@ Source des données:
 L’animation nationale et territoriale de l’objectif a été intensifiée fin 2020 et en 2021 pour prévenir et atténuer les effets de la crise sanitaire. Les actions entreprises permettent d’augmenter le volume de relogements de ménages sans domicile. Dans le même temps il est constaté une contraction du volume total d’attributions de logements sociaux depuis plusieurs années (baisse de la rotation dans le parc). Une augmentation est donc attendue en 2022 sur l’indicateur (augmentation du numérateur, baisse du dénominateur).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 31 -->
 
 ### INDICATEUR mission 1.2 – Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement
 
@@ -845,7 +824,6 @@ Le volume du parc d’hébergement étant globalement stable en 2022 par rapport
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -874,7 +852,6 @@ Source des données : les données seront issues d’une enquête de la DIHAL.
 La prévision 2021 a été actualisée sur la base d'une estimation de l'état d'avancement des contractualisations. Pour 2022, l’article 125 de la loi du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique, dite loi ELAN, prévoit que les CHRS concluent un CPOM au plus tard le 1er janvier 2023.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -903,7 +880,6 @@ La prévision 2021 a été actualisée sur la base d'une estimation de l'état d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -943,7 +919,6 @@ La prévision 2021 a été actualisée sur la base d'une estimation de l'état d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 35 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -987,10 +962,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1027,7 +1000,6 @@ L’aide sociale recouvre les prestations auxquelles ont droit les personnes qui
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1060,7 +1032,6 @@ L’aide sociale recouvre les prestations auxquelles ont droit les personnes qui
 Les crédits de paiement prévus pour couvrir les engagements au-delà de 2022 sont les crédits de paiement relatifs au marché national pour l'hébergement d'urgence avec accompagnement social (HUAS) qui sera reconduit en 2022 pour 5 ans.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1097,7 +1068,6 @@ Le dispositif ALT2 a fortement crû dans les années récentes, au rythme du dé
 L’allocation de logement temporaire 2 (« ALT2 ») est versée aux gestionnaires selon une part modulable, déterminée en fonction du niveau d’occupation de l’aire d’accueil afin de renforcer l’incitation financière des gestionnaires à développer l’attractivité des aires. L’ALT 2 a fait l’objet d’une réforme entrée en vigueur au 1er janvier 2018, réforme qui vise à ajuster les paramètres de calcul du dispositif afin de le rendre plus efficient. La valorisation de l’occupation effective des places des aires d’accueil a été renforcée en 2018 et s’est poursuivie en 2019 en application de l’arrêté du 9 mars 2018 modifiant le montant mensuel de l’aide forfaitaire prévue à l’article L. 851-1 du code de la sécurité sociale.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cette aide est composée d’une part fixe et d’une part variable soit un forfait de 132,45€ par mois pour une place occupée. L’enveloppe estimée pour couvrir le montant des dépenses à la charge de l’État selon ces nouvelles modalités s’élève ainsi à 15,2 M€.
 
@@ -1118,7 +1088,6 @@ Au niveau national, des crédits sont réservés aux actions des associations qu
 Au niveau déconcentré, les crédits sont versés à des associations pour prévenir les situations de rupture sociale, notamment des jeunes, dans le cadre d’actions socio-éducatives et d’accès aux loisirs, de permanences de médiation juridique et sociale. Elles contribuent également à l’élaboration de schémas départementaux d’accueil des gens du voyage.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 41 -->
 
 ### ACTION 98,5 %
 
@@ -1160,7 +1129,6 @@ Au 1er juin 2021, suite à une enquête ad hoc auprès des services, le parc d�
 - 46 471 places en CHRS ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - 78 726 places en hébergement hors CHRS ;
 
@@ -1195,7 +1163,6 @@ Le renforcement du pilotage de l’État suppose également d’avoir une connai
 La fixation de « tarifs plafonds » pour les centres d’hébergement et de réinsertion sociale (CHRS) établis à partir des groupes homogènes d’activité et de missions (GHAM) identifiés dans l’ENC a pris effet pour la campagne tarifaire 2018 des CHRS. La convergence s’effectuera progressivement jusqu’en 2022 ; une pause dans cette convergence a toutefois été décidée pour l’année 2020, afin de prendre en compte les difficultés économiques liées à la crise Covid-19. La généralisation de la contractualisation pluriannuelle avec les établissements tarifés au travers des contrats pluriannuels d’objectifs et de moyens (CPOM) rendus obligatoires dans le cadre de l’article 125 de loi « évolution du logement et aménagement numérique » (ELAN) doit contribuer également à rationaliser l’offre et à maîtriser les dépenses tout en favorisant la transformation de l’offre et son adaptation aux besoins au plan local.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 43 -->
 
 <!-- tableau id=p043-t150 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1236,7 +1203,6 @@ Les crédits sont répartis entre le financement :
 Le nombre de places d’hébergement en centres d’hébergement hors CHRS est en forte hausse depuis 2015 : +157  % entre le 1er janvier 2016 et le 1er juin 2021, soit +48 189 places. Dans le même temps, on constate un quasi doublement des capacités en hébergement hôtelier avec 35 713 places ouvertes entre le 1er janvier 2016 et le 1er juin 2021.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Malgré l’effort financier réalisé et la hausse substantielle des capacités d’accueil, les dispositifs d’hébergement d’urgence continuent d’être fortement sollicités. Dans de nombreux départements, en particulier les plus urbanisés, le dispositif d’hébergement généraliste doit faire face à des flux migratoires difficilement maîtrisables et très sensibles à la conjoncture. La prise en charge de familles avec des enfants en bas âge rend nécessaire une certaine adaptation du parc. L’augmentation des publics à situations administratives complexes (demande de titre de séjour en cours, déboutés de la demande d’asile ou de titre de séjour) explique le recours aux places d’hôtel, leur situation ne permettant pas de les orienter vers le logement adapté.
 
@@ -1251,7 +1217,6 @@ Par ailleurs, dans le cadre de la Stratégie nationale de prévention et de lutt
 Cette enveloppe au titre de l’hébergement porte également les projets d’accompagnement de personnes en situation de grande marginalité. Il s’agit d’expérimenter des approches d’accompagnement et d’hébergement innovantes pour répondre aux attentes et aux besoins de personnes pour qui les dispositifs existants ne sont pas ou plus adaptés. Les quarante projets mis en œuvre s’adressent à des personnes majeures, particulièrement vulnérables du fait d’un long passé de rue ou de cumul de problématiques de santé notamment de santé mentale et/ou des addictions ; une attention particulière est portée aux jeunes de 18 à 25 ans en errance et aux personnes refusant d’aller vers l’offre existante d’hébergement ou de logement accompagné. L’expérimentation conduite s’appuie sur les principes de respect du choix des personnes et la réduction des risques. Elle propose un accompagnement pluridisciplinaire visant l’accès aux droits, à la santé, à l’emploi et au logement. L’action à l’égard des personnes accompagnées repose sur le principe de l’autonomie et de la recherche des meilleures conditions pour restaurer la capacité à agir de chacune d’entre elles. Les lieux d’implantation des projets garantissent une bonne accessibilité, la sécurité et l’intimité des personnes, la possibilité d’accueillir des animaux, ainsi qu’un bon niveau de qualité des prestations d’hébergement et de restauration. La dotation prévisionnelle pour 2022 est estimée à 15 M€ pour soutenir ces projets (1 000 places).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 45 -->
 
 Enfin, l’enveloppe porte les crédits nécessaires au financement des Tiers lieux alimentaires pour les ménages hébergés à l’hôtel. Dans le cadre de la Stratégie nationale de prévention et de lutte contre la pauvreté et du plan France Relance, 68 projets de création de tiers-lieux fixes ou mobiles ont été créés en 2021. Ils offrent aux personnes hébergées à l’hôtel la possibilité de cuisiner leur repas. Ces alternatives aux démarches distributives ont pour but de favoriser le développement du pouvoir d’agir, l’estime de soi et la création de liens sociaux. Une attention particulière est portée aux familles avec enfant(s) et aux femmes isolées.
 
@@ -1282,7 +1247,6 @@ Les crédits financent le fonctionnement de différentes formes de logement adap
 Pour répondre à la diversité des besoins, les mesures de développement des structures de logement adapté sur l’ensemble du territoire se poursuivront et seront renforcées dans le cadre du plan " logement d’abord". Des moyens substantiels sont ainsi engagés sur le quinquennat en cohérence avec les créations de nouvelles places d’intermédiation locative et de maison relais.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Les pensions de famille et résidences accueil : 167,6 M€ (AE=CP)
 
@@ -1307,7 +1271,6 @@ L’aide à la gestion locative sociale est une aide de l’État aux gestionnai
 Cette enveloppe, stable par rapport à 2021, permettra la poursuite des actions de transformation de FJT et de FTM, afin de favoriser les sorties des dispositifs d’hébergement jusqu’au logement ordinaire. Ce dispositif a fait l’objet d’une circulaire (circulaire n° DGCS/DIHAL/DHUP/2013/219 du 30 mai 2013 relative au soutien et au développement de l’offre de logement accompagné par un renforcement de l’Aide à la Gestion Locative Sociale (AGLS) des résidences sociales) qui a permis de donner de la visibilité à ce dispositif en reprécisant les missions financées par l’AGLS, de clarifier les modalités d’attribution et de revaloriser les barèmes.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 47 -->
 
 Au niveau national, au 31 décembre 2020, il existe 1 568 résidences sociales qui offrent 139 830 places, auxquelles s’ajoutent 39 118 places en foyers (foyers de travailleurs migrants et foyers de jeunes travailleurs) qui ont vocation à moyen terme à être transformés en résidences sociales.
 
@@ -1330,7 +1293,6 @@ Cette enveloppe porte le soutien aux 45 « Territoires de mise en œuvre accél�
 Par ailleurs, elle porte le dispositif d’appartement de coordination thérapeutique « Un Chez-soi d’abord » qui permet de proposer un accès direct au logement à des personnes sans-abri qui souffrent de troubles psychiques sévères, d’addictions et de problèmes de santé somatique, et des difficultés majeures d'insertion. L’accompagnement apporté est pluridisciplinaire (social, santé, logement…) et intensif ; il s’appuie sur les principes de l'aller-vers, du développement du pouvoir d’agir, de la réduction des risques et du rétablissement en santé mentale. L’usage de l’intermédiation locative et la mise en œuvre d’une gestion locative adaptée permettent l'accès et la sécurisation du maintien dans le logement. Une recherche menée sur les quatre sites pilotes entre 2011 et 2016 a permis de montrer un taux de maintien dans le logement à 85 %, une amélioration de la qualité de vie pour les personnes et une rationalisation des finances publiques. La dotation permettra le financement de 18 sites généralistes de 100 places, ouverts à pleine capacité ou en cours de montée en charge, ainsi que 14 sites « Villes moyennes  » de 55 places et 2 sites dédiés aux jeunes de 50 places chacun. Ces dispositifs sont cofinancés à 50  % par l’assurance maladie (PLFSS – ONDAM spécifique).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 0,3 %
 
@@ -1370,7 +1332,6 @@ Un montant de 3,2 M€ est consacré au financement d’actions d’animation, 
 Ces crédits permettront en particulier de poursuivre le déploiement des outils informatiques performants pour conduire la réforme du secteur AHI, notamment le SI-SIAO (système d’information des services intégrés d’accueil et d’orientation) et le SI-ENC (système d’information de l’étude nationale des coûts) afin d’améliorer le pilotage et la régulation du dispositif aux différents niveaux territoriaux.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 49 -->
 
 ### Les crédits dédiés aux associations têtes de réseaux
 
@@ -1391,7 +1352,6 @@ Une dotation de 0,4 M€ permet d’accompagner la démarche, coordonnée par l
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide à l'accès au logement Programme n° 109 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1424,7 +1384,6 @@ L’actualisation des ressources prises en compte pour calculer les APL permet d
 Cette réforme structurelle permet, dans un contexte de crise sanitaire et économique, d’assurer une aide la plus adéquate possible aux bénéficiaires, et de prendre en compte les changements de situation avec une plus grande réactivité.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Aide à l'accès au logement Programme n° 109 53 -->
 
 En outre, une mesure de soutien aux contrats de professionnalisation a été mise en place en 2021, leur permettant de bénéficier d’un abattement social sur leurs ressources par parallélisme avec la situation des apprentis.
 
@@ -1445,7 +1404,6 @@ Par ailleurs, conformément à l’objectif de lutte contre la non décence et d
 L’enjeu est donc de maintenir ces bons résultats tout en développant le recours à ce dispositif, son emploi restant extrêmement hétérogène entre les différents départements. La procédure de détection de la non-décence implique un important travail de coordination au sein des pôles départementaux de lutte contre l’habitat indigne (PDLHI) et nécessite un portage politique local pour obtenir des résultats.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide à l'accès au logement Programme n° 109 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### L’État veille à la bonne articulation de ses actions avec celles des collectivités locales et des autres acteurs du secteur, et participe au financement des agences et associations d’information sur le logement.
 
@@ -1460,7 +1418,6 @@ L’État apporte également son soutien au fonctionnement des associations qui,
 ### INDICATEUR 1.1 Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide à l'accès au logement Programme n° 109 55 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1502,7 +1459,6 @@ Mode de calcul  : Le taux d’effort net (TEN) représente la part du revenu de
 Numérateur :   somme du loyer et des charges forfaitaires ou de la mensualité d’emprunt minorées de l’aide au logement
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aide à l'accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Dénominateur :   revenu hors aides au logement
 
@@ -1541,7 +1497,6 @@ Les valeurs définies pour 2022 et la cible prennent en compte, outre les mesure
 En complément de leur action de solvabilisation des ménages, les aides personnelles au logement sont un levier d’action sur l’entretien et l’amélioration de la qualité du parc de logements. Ainsi un dispositif de conservation des aides est mis en place (progressivement depuis 2015) en cas de constatation de la non-décence d’un logement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1570,7 +1525,6 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1609,7 +1563,6 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 59 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1646,7 +1599,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -1659,7 +1611,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1677,7 +1628,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1704,7 +1654,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1742,7 +1691,6 @@ L’aide personnalisée au logement (APL), créée par la loi n° 77-1 du 3 janv
 - dans le secteur locatif : logements ou logements-foyers conventionnés, financés par des prêts locatifs à usage social (PLUS), des prêts locatifs aidés d'intégration (PLAI), des prêts locatifs sociaux (PLS), des prêts d'accession à la propriété (PAP) ou des prêts conventionnés (PC) locatifs, les logements conventionnés à l'occasion de l'attribution de subventions à l'amélioration (prime à l'amélioration des logements à usage locatif et à occupation sociale (PALULOS) ou subventions de l'Agence nationale de l'habitat) ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d'habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La loi de finances pour 2018 a acté la mise en extinction des APL accession. Ainsi, les prêts signés après le 1er janvier 2018 ne sont plus éligibles. Une dérogation a néanmoins été prévue jusqu’au 1er janvier 2020 pour l’aide personnalisée au logement, dans le cas de l’achat d’un logement dans l’ancien, en zone 3. La loi de finances pour 2019 a ouvert une seconde dérogation, couvrant la même période, pour les projets d’accession en outre-mer ayant par ailleurs bénéficié d’un soutien de l’État. Dans le cadre de la loi de finances pour 2020, et au regard des problématiques spécifiques de lutte contre l’habitat insalubre en Outre-mer, le Gouvernement a créé un nouveau dispositif d’aide à l’accession et de sortie de l'insalubrité, permettant d’assurer l’équilibre financier des opérations de construction et amélioration de l’habitat.
 
@@ -1787,7 +1735,6 @@ Tableau 2 : bénéficiaires 2020 des aides personnelles au logement
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 65 -->
 
 <!-- tableau id=p065-t150 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1858,7 +1805,6 @@ La prévision actualisée des prestations d’APL, d’ALS et d’ALF à verser 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ainsi, afin d’assurer l’équilibre du FNAL, la contribution de l’État au fonds s’élèvera pour 2022 à 13 070  M€, en hausse de 643 M€ par rapport au montant de la LFI 2021.
 
@@ -1880,7 +1826,6 @@ Les missions confiées conjointement depuis 1975 par les pouvoirs publics (État
 L’activité principale du réseau ANIL/ADIL consiste à fournir des informations dans le domaine du logement et de l’habitat : droits et devoirs du locataire, conditions d’accès aux aides personnelles au logement, possibilités d’accession sociale à la propriété, conditions et procédures pour le bénéfice du prêt à taux zéro (PTZ), rénovation énergétique et travaux de rénovation etc. L’information délivrée est neutre, objective, personnalisée et gratuite. Le caractère d’intérêt général de l’activité d’information de l’ANIL et des ADIL relève des articles L.366-1 et R.366-5 et suivants du code de la construction et de l’habitation, qui confèrent à ces organismes une assise juridique (clauses types des statuts précisant les conditions de neutralité exigées pour leur mission, procédure d’agrément ministériel).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 67 -->
 
 En 2020, les ADIL ont assuré 875 000 consultations, dont environ un tiers sur place. La demande de conseils relatifs à la location (47,8 %) est, comme les années précédentes, la principale demande. La part des consultations en matière de rénovation énergétique représente 20 % des consultations du réseau ; cette thématique avait connu, entre 2018 et 2019, une forte progression (+ 9 points). Les consultations concernant l’accès et le maintien dans le logement représentent quant à elles 8 % des consultations (+ 1 point) et celles relatives à l’habitat indigne ou la non-décence du logement représentent 4,2 %.
 
@@ -1926,7 +1871,6 @@ La subvention que perçoit chaque ADIL comprend une somme forfaitaire et une par
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1965,7 +1909,6 @@ Les moyens du Fonds national des aides à la pierre (FNAP) seront fortement mobi
 - la mobilisation par Action Logement de 450 M€ en subventions et 250 M€ en prêts supplémentaires, qui faciliteront l'équilibre des opérations en PLAI et en PLUS sur l'ensemble du territoire ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat PRÉSENTATION STRATÉGIQUE Programme n° 135 71 -->
 
 - une hausse de l’enveloppe de titres participatifs souscrits par la Banque des Territoires.
 
@@ -1992,7 +1935,6 @@ Par ailleurs, la mise en œuvre du plan d’investissement volontaire conclu ent
 L'accroissement de l'offre nécessite également une diversification de celle-ci, afin notamment de fluidifier les parcours résidentiels. Pour atteindre cet objectif, le Gouvernement souhaite accompagner une augmentation de l'offre de logements intermédiaires en favorisant notamment le retour des investisseurs institutionnels. Plusieurs fonds se sont déjà constitués notamment celui lancé par l'État et géré par CDC Habitat sous le nom de Société pour le Logement Intermédiaire (SLI) qui s'ajouteront notamment aux productions propres de la filiale de la CDC et des fonds ouverts aux investisseurs institutionnels et gérés par CDC Habitat, ainsi qu’à la production de la société In’Li au sein du groupe Action Logement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Depuis 2014, ce sont plus de 55 130 logements locatifs intermédiaires qui ont été agréés, dont 45 % sur les années 2019 et 2020. En 2020, 13 376 logements ont été agréés (+13 % par rapport à 2019). Afin de poursuivre et d'amplifier son développement, et dans un objectif de simplification du processus de montage des opérations, l'article 50 de la loi de finances pour 2021 a supprimé l'agrément préalable des opérations. Le présent projet de loi de finances transformera l'exonération de TFPB actuellement prévue en une créance d'impôt sur les sociétés, afin d’inciter les collectivités territoriales à accueillir davantage de logement intermédiaire sans modifier l’équilibre économique des opérations.
 
@@ -2023,7 +1965,6 @@ Le diagnostic de performance énergétique (DPE), thermomètre de la performance
 La politique de rénovation énergétique est également portée, dans le parc privé, par l’Anah avec le programme Habiter Mieux et la prime de transition énergétique "MaPrimeRénov’". Cette aide financière contemporaine aux travaux fusionnant le CITE et l’aide "Habiter Mieux Agilité" est distribuée depuis début 2020. Depuis le début de l'année 2021, grâce au soutien financier exceptionnel de France Relance, "MaPrimeRénov'" a été étendue à l'ensemble des propriétaires occupants, puis, depuis le 1er juillet 2021, aux propriétaires bailleurs, avec, dans les deux cas, un barème adapté à leurs ressources. A fin août, 479 000 dossiers ont été déposés pour bénéficier de cette aide en 2021.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat PRÉSENTATION STRATÉGIQUE Programme n° 135 73 -->
 
 Habiter Mieux Sérénité permet aux ménages modestes de bénéficier d'une aide pour leurs projets de rénovation globale, à la condition d'un gain énergétique minimal de 35 %. MaPrimeRénov' permet également, dans le cadre exceptionnel du plan de relance, de financer des opérations de rénovation globale pour les ménages à revenus intermédiaires et supérieurs, à la condition d'un gain énergétique minimal de 55 %.
 
@@ -2054,7 +1995,6 @@ Le plan national de mobilisation en faveur des copropriétés dégradées intitu
 ### Dans le cadre de ce plan, 14 sites (128 copropriétés représentant près de 23 330 logements) font l’objet d’un suivi national, au vu des besoins d’une intervention massive et complexe visant des actions de démolition et/ou
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 restructuration lourde de grands ensembles en copropriété (Mulhouse, Toulouse, Montpellier, Nîmes, Marseille, Evry, Aulnay/Sevran, Villepinte, Grigny, Clichy-sous-Bois, Mantes-la-Jolie, Epinay /Seine, Vaulx-en-Velin, Grenoble, Saint Etienne-du-Rouvray). Les opérations sont entrées en phase opérationnelle sur l'ensemble de ces sites au cours de l’année 2019.
 
@@ -2081,7 +2021,6 @@ L’État continuera également, à travers les règles d’urbanisme et les pol
 - d’assurer la prise en compte et la conciliation des objectifs de production de logements et de préservation des ressources dans les documents de planification et d'urbanisme, notamment en matière de lutte contre l’artificialisation des sols ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat PRÉSENTATION STRATÉGIQUE Programme n° 135 75 -->
 
 - de promouvoir des documents d'urbanisme volontaristes s’inscrivant dans une approche intégrée des territoires et économe en ressources (énergie, eau, espace, etc.) ;
 
@@ -2114,7 +2053,6 @@ Outre l’Anah et le FNAP évoqués précédemment, deux autres opérateurs publ
 - la Caisse de garantie du logement locatif social (CGLLS) garantit les prêts de la CDC consentis aux organismes constructeurs de logements locatifs sociaux lorsque les collectivités n’accordent pas cette garantie. Elle attribue également des concours financiers aux organismes HLM pour prévenir leurs difficultés financières et pour les aider à assurer leur redressement ou leur réorganisation. Elle contribue en outre au financement de différents opérateurs du secteur (ANRU, FNAP, etc.) et gère le fonds national d’accompagnement vers et dans le logement (FNAVDL) qui finance des actions d’accompagnement social et de gestion locative adaptée. La CGLLS intervient notamment pour gérer le mécanisme de lissage des effets de la réduction de loyer de solidarité (RLS) entre les bailleurs, et joue un rôle majeur pour accompagner la réorganisation du secteur prévue par la loi ELAN ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - l’Agence nationale de contrôle du logement social (ANCOLS), chargée de contrôler et d’évaluer l’ensemble des acteurs d’Action Logement et du logement locatif social. L’agence assure la gestion des suites des contrôles qui peuvent mener à la mise en demeure des organismes contrôlés, voire à l’application d’astreintes en cas d’absence de réponse de l’organisme contrôlé. L’ANCOLS est chargée de proposer au ministre en charge du logement les éventuelles sanctions.
 
@@ -2141,7 +2079,6 @@ Outre l’Anah et le FNAP évoqués précédemment, deux autres opérateurs publ
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 77 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2178,7 +2115,6 @@ Enfin, les résultats positifs obtenus par l’accroissement de l’offre de log
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -2241,7 +2177,6 @@ Les zones A et B1 auxquelles l’indicateur fait référence correspondent aux z
 À noter que la mise à jour du zonage peut influer sur l’amélioration, ou la dégradation, des indicateurs de financement du logement social.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 79 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2288,7 +2223,6 @@ Le nombre de décisions favorables au titre du DALO émises par les commissions 
 La poursuite de la mobilisation des contingents réservés de l’État et des autres réservataires en faveur des publics reconnus DALO, la mise en œuvre de la réforme des attributions prévue dans le cadre de la loi Égalité et Citoyenneté ainsi que la généralisation de la cotation de la demande et de la gestion en flux prévues par la loi ELAN devraient permettre d’augmenter le nombre de relogements et donc le nombre de personnes n’étant plus à reloger ce qui devrait améliorer la réalisation de l’objectif en 2022.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.4 – Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain
 
@@ -2343,7 +2277,6 @@ La loi Égalité Citoyenneté, modifiée par la loi ELAN, impose un objectif min
 Compte tenu des résultats observés en 2019, la valeur cible de 25 % ne pourra être atteinte qu'à moyen terme, et il convient de se fixer des objectifs progressifs.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 81 -->
 
 ### OBJECTIF
 
@@ -2366,7 +2299,6 @@ Face à ce constat, le Gouvernement propose, au travers du projet de loi 3DS (di
 - assurer la pérennité du dispositif au-delà de l’échéance de 2025 en redéfinissant le rythme de rattrapage applicable aux communes concernées (taux de rattrapage de 33 % qui augmente à mesure que la commune se rapproche de son taux légal) en vue de l’atteinte de leurs obligations de logements locatifs sociaux ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - permettre des mises en œuvre différenciées tenant compte des dynamiques et situations locales via la conclusion de contrat de mixité sociale ;
 
@@ -2406,7 +2338,6 @@ Les prévisions du tableau intègrent les effets de ce décret, ainsi que la mis
 S’agissant du parc privé, la politique de l’habitat est principalement orientée vers la lutte contre l’habitat indigne, la lutte contre la précarité énergétique, ainsi que vers la prévention et le traitement des copropriétés dégradées ou fragiles. En s’attachant à traiter les situations de logement les plus complexes et difficiles, elle contribue très directement à la mise en œuvre des objectifs nationaux en matière d’efficacité énergétique et environnementale tout en améliorant les conditions de vie des ménages.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 83 -->
 
 La loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi « SRU ») a défini la notion de logement décent et fait de la lutte contre l’habitat indigne un objectif fort de la politique du logement. La loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et de la lutte contre les exclusions a précisé la définition juridique de l'habitat indigne et renforcé les dispositifs d'action de l'Anah. La lutte contre l‘habitat indigne est mise en œuvre grâce à l'articulation de procédures coercitives et d'actions incitatives : traitement de l’habitat insalubre ou dangereux et du risque de saturnisme infantile, mise en sécurité des équipements communs, amélioration de l'habitat très dégradé, lutte contre le surpeuplement accentué et les hôtels meublés vétustes que leurs services effectifs et leurs conditions d’occupation rendent indignes, réalisation de travaux d'office, actions foncières, etc.
 
@@ -2423,7 +2354,6 @@ La transformation du CITE en prime unique « MaPrimeRénov’ » engagée en 202
 Le montant de l’aide est majoritairement forfaitaire et continue de s’adapter aux revenus des bénéficiaires et aux gains énergétiques permis par les travaux.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 3.1 – Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
@@ -2480,7 +2410,6 @@ S’agissant de la lutte contre la précarité énergétique, le gain énergéti
 Depuis plusieurs exercices, il est constaté que le gain moyen généré par les travaux de rénovation thermique se situe autour de 40 % (42 % en 2018 et 2019), et que plus de 40 % des dossiers présentaient un gain supérieur (43 % en 2018, 42 % en 2019). Le renforcement des exigences en matière de performance énergétique pour les propriétaires occupant depuis le 1er janvier 2021 devrait permettre d’atteindre au moins un gain moyen de 45 % d’ores et déjà constaté dans les dossiers engagés depuis le début de l’année. ll convient de noter que les logements financés dans le cadre de l’aide « Habiter Mieux Agilité » ou de MaPrimeRénov’ depuis 2020 ne sont pas pris en compte dans le calcul de cet indicateur puisqu'ils ne sont pas subventionnés sur la base d'un critère de gain énergétique.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 85 -->
 
 Les interventions de l’Anah se font très majoritairement en habitat individuel. Jusqu’à présent, les aides aux syndicats de copropriétaires permettaient principalement de réaliser des travaux de lutte contre l’habitat indigne notamment en OPAH-copropriété dégradée et en plan de sauvegarde. L'aide de l’Anah en faveur de la rénovation énergétique des copropriétés fragiles mise en œuvre à partir de 2017 permet d’accroître la part des aides aux syndicats dans l’activité de l’Anah.  A partir de 2021, la mise en place de MPR copropriétés élargit le dispositif d’aides à la rénovation énergétique à l’ensemble des copropriétés dans le cadre exceptionnel de la relance. En parallèle, la montée en puissance du Plan Initiatives copropriétés a conduit à porter les objectifs sur les copropriétés en difficulté à 35 500. La stabilité du pourcentage marque une augmentation quantitative du nombre de logements aidés en copropriétés.
 
@@ -2503,7 +2432,6 @@ Tout d’abord, dans la lignée des réglementations thermiques précédentes, e
 [^1]: [1] Citepa, Juillet 2021. Inventaire Des Émissions De Polluants Atmosphériques Et De Gaz À Effet De Serre En France – Format Secten
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Ensuite, elle vise à diminuer l’impact sur le climat des bâtiments neufs, en prenant en compte l’ensemble des émissions du bâtiment sur son cycle de vie, dès la construction. À travers ces exigences, c’est une transformation profonde de la manière de construire qui s’engage et qui mobilisera l’ensemble de la filière du bâtiment pendant les mois et années à venir.
 
@@ -2550,7 +2478,6 @@ Les politiques concernées par cet indicateur produisent leurs effets sur un lon
 [^1]: [1] Chiffre actualisé au vu des dernières données diffusées au mois d’août 2020 par le Service de la Donnée et des Etudes Statistiques du Commissariat Général au Développement Durable.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 87 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2581,7 +2508,6 @@ Dans le respect des compétences des collectivités territoriales, l’État vei
 La maîtrise du développement urbain repose en premier lieu sur les documents de planification territoriaux. En particulier, l’élaboration des schémas de cohérence territoriale (SCoT) à la bonne échelle territoriale traduit le dynamisme des politiques locales relatives à l’aménagement et au développement durable, et l’engagement soutenu des services de l’État dans ce sens. Elle est un enjeu particulièrement important pour l’État.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Cette maîtrise du développement urbain repose également sur la planification opérationnelle à travers l’élaboration de plans locaux d’urbanisme intercommunaux (PLUi). Ce document d’urbanisme, renforcé par la loi ALUR du 24 mars 2014, est le niveau de planification le plus adapté pour élaborer un projet de territoire, susciter et encadrer les aménagements et constructions. Le PLUi permet la complémentarité plutôt que la concurrence et est à ce titre le premier outil de lutte contre la consommation excessive d'espace. Il donne aux collectivités concernées les moyens de s’appuyer sur une ingénierie de qualité et permet des économies dans son élaboration et sa gestion. Il prend mieux en compte les besoins en logements et permet d'y apporter des réponses plus adaptées et opérationnelles.
 
@@ -2631,7 +2557,6 @@ Numérateur :  population appartenant aux communes couvertes par un plan local 
 Dénominateur :  population de la France.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 89 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2678,7 +2603,6 @@ Numérateur : Montant des dépenses de travaux de proto-aménagement réalisés 
 Dénominateur :  Montant total des charges de l’année.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2722,7 +2646,6 @@ A noter également : l’effort de construction établi à l’échelle de la c
 Ce sous-indicateur permet de comparer le résultat des communes dotées d’un EPA à la cible visée au niveau national ramenée à 1000 habitants  : soit 500 000 logements rapportés à la population nationale, qui correspondant à 7,7 logements pour 1000 habitants. Pour les EPA franciliens, la cible visée correspond à l’objectif de production de logements en Île-de-France soit, un objectif de 70  000 logements / an qui correspond à 5,9 logements pour 1000 habitants.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 91 -->
 
 Sous-indicateur « Ratio entre le nombre de logements créés pour 1 000 habitants au sein des pôles d’intérêt national et le nombre de logements créés pour 1 000 habitants sur l’ensemble du territoire »
 
@@ -2743,7 +2666,6 @@ La cible 2023 est maintenue à l’atteinte d’un niveau de production supérie
 Concernant le second sous-indicateur, la valeur-cible recherchée doit être supérieure à 1 pour s’assurer que l’EPA contribue positivement à l’effort de production de logements soit directement soit en dynamisant le territoire alentour par son projet. La prévision pour 2021 est bien en dessous. Du fait des municipales, de nombreux projets en habitats collectifs ont été freinés ou reportés alors que le rythme de sortie des logements individuels reste important. Les EPA réalisent essentiellement des opérations en secteurs urbains denses avec des logements collectifs, ils ont donc été impactés. La prévision à 2021 est revue à la baisse pour passer de 1,2 à 0.92. Toutefois le niveau des dépenses d'aménagement des EPA a été maintenu et les prospects auprès des promoteurs immobiliers permettent d'envisager un retour à la normale en 2022/2023.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2782,7 +2704,6 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 93 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2815,7 +2736,6 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p094-t226 pages=94 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2835,7 +2755,6 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 95 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2908,7 +2827,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 101 -->
 
 <!-- tableau id=p101-t538 pages=101 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -2922,7 +2840,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p102-t150 pages=102 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -2949,7 +2866,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 103 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2984,7 +2900,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3008,7 +2923,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 105 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -3042,7 +2956,6 @@ Totaux 1 065 277 932 445 151 765 461 933 950 897 008 940
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3072,7 +2985,6 @@ Il est précisé que ces aides financières en faveur du développement et de l�
 Les crédits d’aides à la pierre financent principalement des subventions destinées aux opérations de développement de l'offre, c'est-à-dire de construction et d’acquisition / amélioration de logements sociaux, financées pour partie à l’aide de prêts locatifs aidés d’intégration (PLAI), de prêts locatifs à usage social (PLUS) ou de prêts locatifs à usage social construction-démolition (PLUS-CD) accordés par le fonds d’épargne géré par la Caisse des dépôts et consignations. Ces crédits permettent également le financement l’offre de logements très sociaux avec accompagnements « PLAI (prêts locatifs aidés d’intégration) adaptés » et des opérations d'intermédiation locative en communes carencées SRU via le produit de la majoration SRU, ce qui doit notamment permettre d’accompagner le déploiement du plan « Logement d’abord ».
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 107 -->
 
 L’objectif de production de ces logements locatifs sociaux est fondé sur les propositions issues des concertations locales organisées par les préfets dans tous les territoires entre les partenaires de la chaîne de production et les acteurs du logement social. Cet objectif global et décomposé par typologie de produits tient compte des obligations de production triennale découlant de l’article 55 de la loi SRU renforcé par les lois du 18 janvier 2013 et du 27 janvier 2017. Le conseil d'administration du FNAP déterminera ainsi au cours du dernier trimestre 2021 les modalités de fixation des objectifs de production de logements locatifs sociaux pour 2022 et leur décomposition, selon la catégorie de financement (PLAI, PLUS, PLS). Ces objectifs déclineront la feuille de route de la production de 250  000 logements locatifs sociaux agréés pour 2021 et 2022, dont 90 000 PLAI-A, annoncé par la ministre du Logement début 2021.
 
@@ -3105,7 +3017,6 @@ La loi n° 2000-614 du 5 juillet 2000 relative à l’accueil et à l'habitat de
 Dans le cadre de la révision des schémas départementaux, l’État continue d’apporter son soutien aux collectivités qui n’étaient pas inscrites dans les précédents schémas (communes passant le seuil de 5000 habitants) afin de réaliser des aires permanentes d’accueil destinées aux gens du voyage. Il peut également financer l’aménagement de terrains dits « familiaux » locatifs aménagés par les collectivités territoriales et destinés à accueillir les gens du voyage ancrés sur un territoire.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En complément de ce dispositif, l’État participe également au financement des dépenses de fonctionnement de ces aires permanentes d’accueil (aide au logement temporaire) dont les crédits figurent à présent au sein du programme 177 « Prévention de l’exclusion et insertion des personnes vulnérables » de la présente mission.
 
@@ -3144,7 +3055,6 @@ Compte tenu du caractère très majoritairement fiscal et extra budgétaire des 
 Le « prêt à taux zéro » (PTZ) constitue le principal dispositif d’intervention de l’État en la matière. Il s’agit d’un prêt sans intérêt destiné à soutenir les ménages primo-accédants sous plafonds de ressources dans leur projet d’accession à un logement neuf, ancien lors de la vente du parc social à ses occupants ou ancien avec réalisation de travaux d’amélioration. Les établissements bancaires qui le distribuent bénéficient d’un crédit d’impôt sur les sociétés.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 109 -->
 
 Il est notamment complété par les dispositifs suivants :
 
@@ -3177,7 +3087,6 @@ Une répartition analytique des coûts de fonctionnement de la SGFGAS est réali
 La dotation prévue en 2022 pour ces commissions de gestion de la SGFGAS rattachées au programme 135 s’élève à 4,1 M€. Une rationalisation des missions de gestion et de contrôle de la SGFGAS a été entreprise afin que celle-ci remplisse les missions qui lui sont assignées, tout en maîtrisant ses coûts de fonctionnement.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 2,9 %
 
@@ -3219,7 +3128,6 @@ Les crédits prévus en 2021 financeront les diagnostics et les contrôles aprè
 Les diagnostics préalables et contrôles après travaux réalisés au titre de la lutte contre le risque plomb représentent la majorité de ces dépenses. Le coût unitaire moyen de ces diagnostics est de 500 € par logement.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 111 -->
 
 ### Les travaux d’office en cas de carence du propriétaire : 3 M€ en AE et CP
 
@@ -3269,7 +3177,6 @@ Cette action regroupe les crédits budgétaires relatifs à la politique de qual
 - la subvention versée à l'Anah pour la rénovation énergétique des logements des ménages à revenus modestes.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p112-t173 pages=112 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3311,7 +3218,6 @@ Dans le domaine de l’urbanisme, les principaux frais de contentieux concernent
 La politique de qualité de la construction s’inscrit dans un cadre interministériel, sous l’autorité du ministère de la transition écologique, en lien notamment avec le ministère des Solidarités et de la Santé, le secrétariat d’État en charge des personnes handicapées, le ministère de l’Intérieur, le ministère des Outre-mer et le ministère de l’Économie, des Finances et de la Relance. La finalité de la politique de qualité de la construction est de faire progresser la qualité du bâti et de contribuer à la relance de la construction, en tenant compte de la multiplicité et de la diversité des acteurs concernés, ainsi que des enjeux économiques et de maîtrise des coûts de la construction, tout en relevant le défi du développement durable et en particulier celui de la réduction des émissions de gaz à effet de serre.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 113 -->
 
 La définition, la mise en œuvre et l'évaluation de la politique technique de la construction nécessitent chaque année de réaliser ou de soutenir la réalisation, par les professionnels du secteur, d’études, de recherches, d’expérimentations et d’évaluation.
 
@@ -3338,7 +3244,6 @@ Les objectifs de l’Anah, son fonctionnement et ses ressources sont détaillés
 Si les partenaires publics disposent d’une connaissance fine du parc locatif social et du secteur des acquisitions immobilières, ce n’est aujourd’hui pas encore le cas pour le secteur locatif privé qui représente près du quart des résidences principales.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La mise en place progressive d’observatoires des loyers à l’échelle locale présente donc un intérêt majeur pour l’État, les collectivités locales, les acteurs du logement en général et les habitants. D’une part, il s’agit de réduire l’asymétrie d’information entre locataires et bailleurs sur les marchés locatifs privés. D’autre part, la connaissance des niveaux des loyers offre de nombreuses opportunités pour améliorer les dispositifs de politiques publiques en matière d’habitat, qu’il s’agisse de la définition des zonages sur lesquelles s’appuient diverses mesures publiques en faveur du logement, notamment d’attribution des aides, des interventions directes sur le niveau des loyers (plafonds réglementés, loyers de conventionnement Anah ou dispositif de régulation des prix à la location) ou encore de la mise en œuvre des politiques locales, telles que déclinées dans les PLH.
 
@@ -3374,7 +3279,6 @@ Cette action regroupe les crédits budgétaires qui concourent globalement à la
 L’action regroupe également les dotations relatives au haut comité pour le logement des personnes défavorisées (HCLPD) et, en partie, à la délégation interministérielle pour l’hébergement et l’accès au logement (DIHAL) des personnes sans abri ou mal logées.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 115 -->
 
 <!-- tableau id=p115-t160 pages=115 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3421,7 +3325,6 @@ Les nouvelles actions programmées doivent permettre aux agents d’adapter leur
 Par ailleurs, les formations à distance se développent, sur les thématiques courantes, et plus particulièrement les formations à l’usage des systèmes d’information.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Commissions de médiation pour la mise en œuvre du droit au logement opposable : 9 M€ en AE et CP
 
@@ -3454,7 +3357,6 @@ Le Géoportail de l’Urbanisme (GPU) poursuivra ses évolutions fonctionnelles 
 L'objectif est d'apporter les données nécessaires au suivi de l'impact des politiques publiques de la lutte contre l'artificialisation. Il repose sur les flux de données de consommation d'espaces naturels agricoles et forestiers issues des fichiers fonciers, et sur une base de données d'occupation des sols à grande échelle (OCSGE) qui permet une mesure infra-parcellaire de l'artificialisation. En 2022 commencera le déploiement de l'OCSGE.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 117 -->
 
 ### Start-ups d’État (0,9 M€ en AE et en CP)
 
@@ -3480,7 +3382,6 @@ Les crédits de cette action participent à l’intervention directe de l’Éta
 Cette action comprend aussi les crédits consacrés, depuis 2021, au financement des établissements publics fonciers, des établissements publics fonciers et d’aménagement de la Guyane et de Mayotte et des agences des cinquante pas géométriques en Guadeloupe et en Martinique, en compensation de l’impact des réformes de la taxe d’habitation sur les résidences principales et de la baisse des impôts de production (cotisation foncière des entreprises industrielles) sur la part de la taxe spéciale d’équipement (TSE) dont bénéficient ces établissements en application des articles 1607 bis, 1607 ter, 1609 B à 1609 D du code général des impôts.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p118-t150 pages=118 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3513,7 +3414,6 @@ Pour accompagner les collectivités compétentes dans l’élaboration de PLU in
 La loi ELAN a habilité le gouvernement à légiférer par voie d’ordonnance, en vue de procéder à la modernisation des SCOT, en lien avec des mesures de rationalisation de la hiérarchie des normes et compte-tenu du développement des PLUi et de l’adoption prochaine des SRADDET. Une concertation nationale a été lancée en 2019 et a abouti à la publication des ordonnances n° 2020-744 du 17 juin 2020 relative à la modernisation des schémas de cohérence territoriale et n° 2020-745 du 17 juin 2020 relative à la rationalisation de la hiérarchie des normes applicable aux documents d’urbanisme. La DGALN accompagne depuis 2020-2021 la mise en œuvre de l’ordonnance sur la modernisation des SCoT par la mise à jour du guide de modernisation des SCoT et, grâce à des interventions à différents niveaux, auprès des collectivités et des services de l’État.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 119 -->
 
 Démarches « ateliers des territoires »    :  2 M€ en AE et CP
 
@@ -3542,7 +3442,6 @@ La crise sanitaire a amené les chercheurs à s'interroger sur la ville autremen
 Le PUCA pilote et finance également la plate-forme d'observation des projets et stratégies urbaines (POPSU), qui met en dialogue l'expertise des acteurs locaux et les savoirs des milieux de la recherche pour mieux comprendre les enjeux et les évolutions de l'espace urbanisé.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, depuis 1998, le PUCA organise et développe pour la France le Concours EUROPAN, concours d’idées d’architecture et d’urbanisme suivi de réalisations de dimension européenne qui rassemble en France plus de 400 compétiteurs tous les deux ans.
 
@@ -3565,7 +3464,6 @@ En outre, une enveloppe de 15 M€ en AE et 11 M€ en CP sera affectée au fi
 Les établissements publics fonciers de l’État et les établissements publics fonciers et d’aménagement interviennent, en appui aux collectivités, dans la mise en œuvre de leurs stratégies foncières, prioritairement au bénéfice de la construction de logements et du développement économique. Ces établissements interviennent également fortement dans le cadre de la revitalisation des cœurs de ville, pour la requalification des friches et la lutte contre l’habitat indigne. Les EPF locaux, créés à l’initiative des collectivités et qui interviennent sur des périmètres plus limités, ont des missions très similaires. Les agences pour la mise en valeur de la zone des cinquante pas géométriques aux Antilles exercent principalement des missions de régularisation foncière.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 121 -->
 
 La taxe spéciale d’équipement (TSE) constitue une ressource essentielle pour tous ces établissements publics, destinée à permettre le financement de leurs interventions et notamment de leurs acquisitions foncières.
 
@@ -3608,7 +3506,6 @@ S’agissant de la cohésion sociale, il s’agit des trois actions suivantes :
 Le Plan de relance mobilise des moyens conséquents pour financer des réhabilitations lourdes ou rénovations énergétique du parc locatif social. Cette enveloppe est constituée par transfert depuis le programme 362 de la mission Relance et exécutée sur le programme 135.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3645,7 +3542,6 @@ Le Plan de relance mobilise des moyens conséquents pour financer des réhabilit
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 123 -->
 
 <!-- tableau id=p123-t140 pages=123 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3667,7 +3563,6 @@ Le Plan de relance mobilise des moyens conséquents pour financer des réhabilit
 Le schéma d'emploi positif des opérateurs du programme 135 bénéficie entièrement à l'Anah, dans le cadre de la montée en charge progressive de son rôle d'animation du service public de la performance énergétique de l'habitat, tel que prévu par la loi Climat et Résilience.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -3704,7 +3599,6 @@ L’Agence attribue aussi des subventions d’ingénierie aux collectivités ter
 L’Agence apporte également, dans le cadre de programmes nationaux, des réponses aux enjeux de déqualification d’un nombre important de centres-villes, de villes petites et moyennes, où l’habitat est historiquement dense et contraint, parfois inadapté aux besoins actuels des ménages, et qui peuvent connaître des processus de dévitalisation économique et commerciale. L’Anah mobilise ainsi ses dispositifs dans le cadre du programme «  Action Cœur de
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 125 -->
 
 Ville » depuis 2018 et « Petites Villes de Demain », annoncé par le Gouvernement en 2021 pour accompagner les territoires ruraux.
 
@@ -3741,7 +3635,6 @@ En 2022, l’Agence verra ses missions évoluer avec un rôle d'animation du ser
 Plus généralement, et même si le budget 2022 de l’Anah n’est pas encore élaboré à la date de présentation du projet de loi de finances, le programme d’intervention de l’Anah devrait s’articuler autour des actions suivantes, qui ont un caractère prévisionnel. Il convient par ailleurs de rappeler qu’il existe un décalage entre le moment où les subventions sont accordées (dossier de demande préalable aux travaux) et le moment où elles sont effectivement payées puis soldées (sur facture, après réalisation des travaux).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2022 -->
 
 #### Rénovation énergétique de l’habitat privé et lutte contre la précarité énergétique
 
@@ -3770,7 +3663,6 @@ L’Agence a maintenu un effort constant ces dernières années en faveur de ce
 L’objectif de financement des travaux d’adaptation des logements aux besoins d’autonomie des personnes âgées ou en situation de handicap est fixé à 20 000 logements en 2021.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 127 -->
 
 #### Humanisation des centres d’hébergement
 
@@ -3810,7 +3702,6 @@ Les crédits attribués à l’Anah dans le cadre du plan de relance sont mobili
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2022 -->
 
 En plus de la subvention de 170 M€ du programme 135 en 2021 et 2022 pour ses actions historiques et de la subvention flêchée MaPrimerénov' du programme 174, l'Anah bénéficie en 2021 et 2022 de financements du plan de relance issus du programme 362.
 
@@ -3848,7 +3739,6 @@ Créée par la loi du 13 décembre 2000 relative à la solidarité et au renouve
 Ces deux missions sont complémentaires, puisque les aides ainsi accordées contribuent également à éviter les sinistres et, en conséquence, à limiter les appels en garantie.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 129 -->
 
 De plus, dans le cadre de la réforme du secteur du logement social prévue par la loi « ELAN », une commission de réorganisation et de péréquation a été mise en place au sein de la CGLLS mi-2019, afin d’accompagner financièrement les regroupements et réorganisations des organismes de logement social.
 
@@ -3879,7 +3769,6 @@ En outre, elle gère le fonds national d’accompagnement vers et dans le logeme
 La CGLLS est administrée par un conseil de 12 administrateurs, dont six représentent l’État, cinq les acteurs du logement social et une personnalité qualifiée. Son président est élu parmi les représentants de l’Union sociale pour l’habitat pour une durée de trois ans. Michel MENARD assume cette fonction depuis le 18 juin 2019.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2022 -->
 
 La CGLLS dispose d’autres instances décisionnaires qui se réunissent régulièrement :
 
@@ -3925,7 +3814,6 @@ En sa qualité de garant de certains prêts sur Fonds d’Épargne de la CDC, la
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 131 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3965,7 +3853,6 @@ Le financement de l’ANCOLS est assuré par :
 L’article L.342-2 du code de la construction et de l’habitation (CCH) confère à l’ANCOLS la mission de contrôler et d’évaluer l’ensemble des acteurs du logement social et ainsi que des organismes agréés aux fins de collecter ou bénéficiant de la participation des employeurs à l'effort de construction (PEEC), notamment le groupe Action logement. Ainsi, l’ANCOLS a pour mission de contrôler le respect des dispositions législatives et réglementaires applicables aux organismes contrôlés, l'emploi conforme à leur objet des subventions, prêts ou avantages consentis par l'État ou par ses établissements publics et par les collectivités territoriales ou leurs établissements publics à ces organismes, le respect, par les organismes HLM, de la décision du 20 décembre 2011 de la Commission européenne, relative au contrôle des aides d'État sous forme de compensations de service public octroyées pour la gestion de services d'intérêt économique général.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2022 -->
 
 Elle établit un rapport public annuel adressé au ministre chargé du logement dans lequel sont exposées les principales conclusions de ses contrôles.
 
@@ -3998,7 +3885,6 @@ Son rôle est le suivant
 Il se réunit environ quatre fois par an.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 133 -->
 
 En deuxième lieu, le comité du contrôle et des suites (CCS).
 
@@ -4051,7 +3937,6 @@ Au titre du pilotage de l’agence, les principaux enjeux sont les suivants :
 - la définition et la mise en œuvre d’une GPEC permettant de recruter et de former les collaborateurs, de capitaliser les compétences et de limiter les durées de vacances de postes.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2022 -->
 
 <!-- tableau id=p134-t150 pages=134 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4094,7 +3979,6 @@ Le Fonds national des aides à la pierre (FNAP) est un établissement public à 
 Sa création répond à la volonté d’associer les bailleurs sociaux et les collectivités territoriales à la gouvernance des aides à la pierre. Elle vise également à assurer un financement pérenne et visible du logement social et à accroître la mutualisation entre les bailleurs sociaux. Doté d’une gouvernance tripartite et collégiale avec l’État, les collectivités territoriales et les bailleurs, le FNAP constitue ainsi l’outil privilégié du financement du logement social, à travers une méthodologie partenariale, afin de veiller à une bonne répartition des aides à la pierre, au plus près des besoins des territoires.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 135 -->
 
 Outre le financement des aides à la pierre (y compris le financement de la réalisation de logements très sociaux -PLAI adaptés- et de la mise en œuvre de dispositifs d’intermédiation locative), il peut également financer des activités annexes aux aides à la pierre (actions d’ingénierie ayant pour objectif de promouvoir l’accès au logement des personnes et familles défavorisées) ou encore des actions d’accompagnement visant à moderniser le secteur du logement locatif social.
 
@@ -4141,7 +4025,6 @@ La mise en œuvre précoce dans l’année 2021 d’un budget rectificatif n°1 
 Même si le budget initial de l’établissement n’est pas élaboré à la date de rédaction du présent projet annuel de performances, le niveau des ressources affectées au FNAP pour 2022 devrait répondre aux objectifs ambitieux fixés en matière de construction de logements à loyers abordables fixés dans le Protocole en faveur de la relance de la production de logements sociaux en 2021 et 2022 en date du 19 mars 2021.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2022 -->
 
 Ainsi, en 2022 comme en 2021, le FNAP subventionnera 45 000 PLAI. Par ailleurs, plus de la moitié des objectifs globaux de production de logements locatifs sociaux sur les deux prochaines années (250 000 LLS sur cette période de deux ans) seront compris dans cette programmation 2022 notifiée aux territoires.
 
@@ -4175,7 +4058,6 @@ Le FNAP a été mobilisé en 2021 dans le cadre du Plan de relance via l’attri
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4202,7 +4084,6 @@ Aujourd’hui, la politique d’aménagement est prioritairement orientée vers 
 Le programme « Petites Villes de demain » est l’une des mesures phares du plan d’action en faveur des territoires ruraux présenté par le Premier ministre le 20 septembre 2019. Ciblant les communes de moins de 20  000 habitants qui exercent des fonctions de centralité et présentent des signes de fragilité, le programme, déployé à compter de 2021, vise à donner aux élus locaux les moyens de concrétiser leur projet de territoire à travers un accompagnement renforcé, et notamment via le financement du recrutement d’un chef de projet assurant la coordination de la conception du projet de territoire des 1 600 collectivités lauréates.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION STRATÉGIQUE Programme n° 112 139 -->
 
 Pour assurer un soutien en ingénierie des territoires ruraux, le Gouvernement a également mis en place le volontariat territorial en administration, dispositif permettant à de jeunes diplômés de niveau bac +2 minimum d’effectuer une mission de 12 à 18 mois au service du développement des projets de territoires ruraux.
 
@@ -4223,7 +4104,6 @@ En regroupant plusieurs acteurs (Commissariat général à l’égalité des ter
 ### L’ANCT déploie les grands programmes nationaux d’intervention, d'aménagement numérique et mobile, de revitalisation des centres-villes ou encore d'accès aux services, afin de soutenir les projets portés par les collectivités.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### Elle intervient également en appui spécifique aux territoires en transition économique, écologique ou démographique, en particulier à travers la mobilisation d’une ingénierie au service des projets des collectivités.
 
@@ -4248,7 +4128,6 @@ Par ailleurs, le ministère de la Cohésion des territoires et des Relations ave
 Ces pactes visent à mieux coordonner l’action des pouvoirs publics (État, collectivités, opérateurs publics, Banque des territoires de la Caisse des dépôts), mais aussi des acteurs économiques et sociaux autour de la mise en œuvre de projets stratégiques partagés à même d’enclencher et de soutenir une dynamique de rebond. Ils agrègent des financements de type DSIL (dotation de soutien à l’investissement local), DETR (dotation d’équipement des territoires ruraux) et FNADT (fonds national d’aménagement et de développement du territoire), et ceux provenant d’autres ministères, offrant ainsi plus de cohérence, de force et de lisibilité à l’action de l’État dans ces territoires. Ces pactes, conclus notamment dans la Creuse, les Ardennes ou la Sambre-Avesnois-Thiérache, bénéficieront de crédits complémentaires en 2022.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION STRATÉGIQUE Programme n° 112 141 -->
 
 Le Gouvernement a enfin proposé en 2021 aux collectivités infrarégionales un nouveau type de contrat : le contrat de relance et de transition écologique (CRTE). Signé pour six ans, ce contrat intégrateur vise à accompagner les projets de tous les territoires (rural, urbain, ultra marin) en regroupant les dispositifs d’accompagnement de l’État à destination des collectivités territoriales, considérablement renforcés par les crédits du plan France Relance dont il incarne la déclinaison territoriale. Le CRTE est la traduction de l’ambition d’un projet de territoire en faveur de la transition écologique et de la cohésion territoriale tout en assurant la territorialisation du plan de relance.
 
@@ -4271,7 +4150,6 @@ Enfin, l’État poursuit son action en faveur des territoires concernés par le
 ### INDICATEUR 3.1 Soutenir efficacement les collectivités en demande d’ingénierie pour accélérer leurs projets spécifiques
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4314,7 +4192,6 @@ L’élaboration de zonages spécifiques constitue un amortisseur économique po
 L’année 2020 a été très particulière du fait du contexte sanitaire et de la crise économique actuelle. Les dynamiques du taux de création et son écart entre territoires aidés et moyenne nationale sont fonctions du cycle économique. En phase de croissance, la démographie des entreprises du commerce et des services est plus dynamique et avantage les territoires denses, ce qui est l’inverse en phase plus difficile du cycle économique. L’écart mesuré de créations d’entreprises s’est ainsi légèrement réduit en 2020, à -2,1, tout en restant défavorable aux territoires aidés du fait de la structure sectorielle de ces territoires (dynamisme du transport et de l’entreposage notamment). En 2021 et 2022, un rétablissement au moins partiel de l’activité économique est prévu.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 143 -->
 
 Sur les six premiers mois de 2021, le nombre de créations d’entreprises a fortement augmenté (au moins 30 % de plus) par rapport à la même période de l’année précédente, mais aussi dans une moindre mesure par rapport à 2019. Du fait d’une situation sanitaire légèrement plus prévisible en 2021 qu’en 2020, et en se basant sur la dynamique de création actuelle, il est anticipé d’ici à la fin de 2021 une valeur de l’indice à -2,5, comme avant la crise sanitaire, et de -2,4 en 2022.
 
@@ -4356,7 +4233,6 @@ Modalité de calcul :
 Ce indicateur est fondé sur l’accessibilité des structures France Services depuis le domicile de chaque usager du service public et sur l’approfondissement des démarches administratives proposées dans l’offre de service socle du programme.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Annoncé le 25 avril 2019 par le Président de la République, le déploiement de ce réseau de services publics polyvalents vise à permettre aux usagers de procéder aux principales démarches administratives du quotidien dans un lieu unique, à moins de 30 minutes de leur domicile. Les espaces France Services constituent un complément de services de proximité dans les territoires où les opérateurs, au premier rang desquels se trouvent les opérateurs nationaux, n’assurent plus une présence physique suffisante.
 
@@ -4396,7 +4272,6 @@ Second sous-indicateur : Evolution annuelle du nombre d’engagements d’anné
 Cet premier indicateur permet de mesurer l’effet levier du fonds national d’aménagement et de développement du territoire (FNADT) pour les projets portés par les acteurs locaux dans les dispositifs contractuels. La mesure de l’effet levier du FNADT est établie à l’échelle du programme. L’effet levier est d’autant plus important que la part des crédits FNADT dans le plan de financement est réduite.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 145 -->
 
 Cet indicateur vise à illustrer la diversité des projets soutenus grâce à la souplesse d’utilisation du FNADT (soutien en investissement, en fonctionnement et en ingénierie). Il permet notamment d’analyser l’utilisation du FNADT pour des opérations pour lesquelles il n’existe pas d’autre source de financement généralisée. Il témoigne également de l’intérêt même des dispositifs contractuels, à savoir la coordination des différents financeurs pour une même opération (État, opérateurs, collectivités territoriales, associations, etc.).
 
@@ -4436,7 +4311,6 @@ Source des données :    ANCT
 Créée par la loi n° 2019-753 du 22 juillet 2019, l’Agence nationale de la cohésion des territoires (ANCT) a pour principale mission d’accompagner et de faciliter la mise en œuvre des projets de territoire des collectivités territoriales, notamment au moyen d’une offre d’ingénierie adaptée (revitalisation des centres-villes ; redynamisation du tissu industriel ; renforcement de l’accès à l’emploi, aux soins et aux services au public ; attractivité économique ; couverture numérique du territoire, etc.).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Afin de mesurer l’efficacité de la mise en œuvre de l’offre d’ingénierie sur mesure de l’Agence, deux indicateurs sont mis en place :
 
@@ -4453,7 +4327,6 @@ Les prévisions 2021 ont été renseignées sur la base des données statistique
 Les prévisions 2022 et 2023 ont également été déterminées en fonction des prévisions pour 2021, des impacts de la mise en œuvre des contrats de relance et de transition écologique (CRTE) et, enfin, de la politique dynamique conduite par l’Agence en faveur des collectivités territoriales.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 147 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4484,7 +4357,6 @@ Les prévisions 2022 et 2023 ont également été déterminées en fonction des 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4526,7 +4398,6 @@ Les prévisions 2022 et 2023 ont également été déterminées en fonction des 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 149 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4568,7 +4439,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 151 -->
 
 <!-- tableau id=p151-t538 pages=151-152 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -4589,7 +4459,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p152-t654 pages=152-153 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -4610,10 +4479,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 153 -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4652,7 +4519,6 @@ Le programme 112 fait l’objet d’une mesure de transfert en PLF 2022. Cette m
 - à destination du programme 148 « Fonction publique » : -15 465 € en AE et CP au titre de l’adhésion de l’Agence nationale de la cohésion des territoires à l’action sociale interministérielle. Ces crédits ont été déduits de la subvention pour charge de service public (SCSP) de l’ANCT.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 155 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4693,7 +4559,6 @@ La génération de CPER 2015-2020 n’appelle plus de nouveaux engagements à co
 Les crédits du programme 112 dédiés à cette période de programmation ne concernent donc que les crédits de paiement permettant de couvrir les engagements contractés jusqu’en 2020. À ce titre, il est estimé qu’après 2022 le besoin en crédits de paiement pour assurer le solde intégral des engagements s’élèvera à 50,5  M€. Dès 2022, une enveloppe de 49,2 M€ est réservée au paiement de ces restes à payer.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### CPER 2021-2027 :
 
@@ -4724,7 +4589,6 @@ Concernant la génération des contrats de convergence et de transformation (CCT
 Par ailleurs, la ventilation des crédits par territoire n’a qu’une valeur indicative et ne constitue pas une pré-programmation des crédits. Celle-ci interviendra en fin d’année, après la tenue de dialogues de gestion entre le responsable de programme (RPROG) et chaque responsable de budget opérationnel de programme (RBOP) en outre-mer, et après prise en compte de la réserve de précaution à appliquer aux crédits du programme dans le cadre du PLF 2022.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 157 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4772,7 +4636,6 @@ La couverture des engagements 2022 nécessite un montant de 137,6 M€ en CP d�
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La consommation prévisionnelle en 2022 des CP sur les engagements antérieurs à 2022 s’élève à 102 444 513 € et relève principalement des dispositifs d’intervention portés par le programme 112, pour lesquels des engagements pluriannuels fermes sont contractés.
 
@@ -4797,7 +4660,6 @@ Cette évaluation n’intègre donc pas l’estimation d’un taux de chute moye
 En revanche, les subventions pour le financement des structures France Services et le versement de subventions pour charge de service public à l’Agence nationale de la cohésion des territoires et à Business France font l’objet d’une consommation égale en AE et CP.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 159 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4843,7 +4705,6 @@ Les CPER 2021-2027 ont pour objectif d’accompagner les territoires dans les tr
 50,5 M€ en AE sont prévus en 2022 pour financer les projets contractualisés dans les CPER 2021-2027, ainsi que 16 M€ pour les CPIER 2021-2027.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En CP, les montants prévus en 2022 se répartissent ainsi : 26,6 M € pour le paiement des opérations engagées au cours de l’exercice 2022 sur les CPER et CPIER 2021-2027, soit un taux de couverture de 20 % des engagements de l’année, et 57,9 M€ pour le paiement des engagements budgétaires pris au cours des exercices antérieurs à 2021 au titre des précédentes générations de contrats.
 
@@ -4888,7 +4749,6 @@ Aux termes de la loi du 28 février 2017 de programmation relative à l’égali
 Rebaptisés plans de convergence et de transformation, ces plans sont déclinés en contrats de convergence et de transformation (CCT), dont la première génération porte sur la période 2019-2022. Signés le 8 juillet 2019, ces contrats se substituent aux contrats de plan État-régions (CPER 2015-2020) des 5 DROM. Ils intègrent des projets issus des Assises des outre-mer et retenus dans le Livre Bleu des outre-mer.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 161 -->
 
 Conformément au mandat de négociation, les projets qui sont soutenus dans le volet cohésion des territoires relèvent des orientations suivantes :
 
@@ -4936,7 +4796,6 @@ Les dépenses financées au titre de l’action 12 du programme 112 portent sur 
 - 10 M€ en AE et 5 M€ en CP pour les nouveaux programmes pilotés par l’ANCT, notamment la mise en œuvre de l'Agenda rural.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Amélioration de l’accès à un socle essentiel de services à la population – Espaces France Services – 36 345 000 € en AE et CP
 
@@ -4961,7 +4820,6 @@ De plus, la mesure n°147 de l’Agenda rural prévoit l’embauche de volontair
 Mis en place dans le cadre du redéploiement des implantations territoriales des armées, ce plan finance les contrats de redynamisation des sites de défense (CRSD) et les plans locaux de redynamisation (PLR). Les CRSD correspondent à des sites concernés par une perte importante d’emplois, qui connaissent une grande fragilité économique et démographique. Les PLR s’adressent à l’ensemble d’un département, tout en suivant une démarche analogue à celle des CRSD, et concernent des situations de pertes d’emplois moins importantes que celles constatées sur les territoires des CRSD. La plupart des contrats se sont achevés en 2021. Les besoins pour 2022 portent désormais sur le financement du CRSD n°2 de Châteaudun, signé fin 2019 et étant entré dans sa phase opérationnelle en 2021.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 163 -->
 
 Les CP prévus correspondent, pour 4 339 270 €, aux contrats de restructuration des sites de défense relatifs à la loi de programmation 2009-2014 et 2015-2020 et pour 245 000 € au second CRSD de Châteaudun.
 
@@ -5005,7 +4863,6 @@ L’Agence nationale de la cohésion des territoires a été créée par la loi 
 Cette agence, mise en place le 1er janvier 2020, reprend une partie des missions du Commissariat général à l’égalité des territoires (CGET), les missions de l’Établissement public national d’aménagement et de restructuration des espaces commerciaux (EPARECA) et les missions de l’Agence du numérique (pour ses volets déploiement du très haut débit via le plan France Très Haut Débit et couverture mobile et usages du numérique via la Société numérique).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les ressources de l’Agence ont été stabilisées pour 2022 : 61 M€ en AE et en CP sont prévus au titre de sa subvention pour charges de service public (SCSP), montant identique à celui de la LFI 2021. Au sein de cette SCSP, une enveloppe de 20 M€ de crédits d’ingénierie est destinée à appuyer des projets sur mesures portés par les territoires.
 
@@ -5042,7 +4899,6 @@ Le dispositif de la prime d’aménagement du territoire (PAT) est un dispositif
 Depuis 2020 ce dispositif ne porte donc plus que des CP qui permettront de verser aux entreprises, sous la forme de paiement intermédiaire ou de liquidation finale, les sommes correspondant à l’avancement des dossiers de PAT attribuées antérieurement à 2020.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 165 -->
 
 ### Contrats de ruralité – 8 309 862 € en CP
 
@@ -5057,7 +4913,6 @@ Le pacte État-métropoles, mis en œuvre en 2017 ne s’exécute plus qu’en C
 Les CP 2021 serviront à couvrir les restes à payer des engagements pris en 2017.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5104,7 +4959,6 @@ S’agissant de l’ANCT, l’écart entre 2021 et 2022 s’explique par un tran
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 167 -->
 
 <!-- tableau id=p167-t178 pages=167 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5124,7 +4978,6 @@ S’agissant de l’ANCT, l’écart entre 2021 et 2022 s’explique par un tran
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -5155,7 +5008,6 @@ Il s’agit là d’une mission essentielle de l’agence qui répond au souhait
 La mise en œuvre de l’action de l’État en matière d’aménagement et de cohésion sociale s’appuie également sur le déploiement de programmes nationaux territorialisés, dont le pilotage est assuré par l’ANCT. Outre ses programmes classiques (France services, Action cœur de ville, Territoires d’industrie, cités éducatives, programmes de réussite éducative etc.) l'ANCT pilote plusieurs programmes nouveaux. Quatre parmi eux méritent d’être soulignés :
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 169 -->
 
 - Petites villes de demain : il s’agit du premier programme en propre de l’ANCT, à destination des villes de moins de 20 000 habitants. Ce programme, annoncé par le Premier ministre en septembre 2019, vise à révéler le potentiel des petites villes et des campagnes environnantes, en apportant un appui sur-mesure aux collectivités qui portent les projets, pour conforter le dynamisme de ces territoires. Doté d’une enveloppe globale estimée à 2 milliards d’euros tous partenaires confondus (valorisation ou crédits dédiés), ce programme bénéficie de la contribution financière du programme 112 via la SCSP de l’ANCT et le FNADT. Piloté par les délégués territoriaux de l’ANCT, le choix des projets par le comité des financeurs se fait à l’échelon régional par un pilotage préfet de région.
 
@@ -5174,7 +5026,6 @@ L’EPARECA, établissement public industriel et commercial, opérateur de l’�
 La loi n° 2019-753 du 22 juillet 2019 a élargi le périmètre dans lequel l’ANCT peut intervenir en y incluant les secteurs d’intervention définis dans le cadre des opérations de revitalisation de territoire (ORT) et toutes les zones prioritaires d’aménagement du territoire définies à l’article 42 de la loi n° 95-115 du 4 février 1995 d’orientation pour l’aménagement et le développement du territoire.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2022 -->
 
 Dans le cadre de la relance, l’ANCT assure la gestion du fonds de restructuration des locaux d’activité, doté de 60 M€ pour la période 2021-2022. Son objet est de soutenir l’activité des petits commerçants et artisans particulièrement affectés par la crise, en accélérant la politique de revitalisation commerciale des centres-villes, notamment par la restructuration de 6 000 commerces de proximité dans les cinq prochaines années.
 
@@ -5201,7 +5052,6 @@ Concernant le plan France Relance, l’ANCT se mobilisera pour participer à l�
 L’ANCT soutiendra également l’investissement industriel à travers le programme « Territoires d’industrie ». En septembre 2020, dans le cadre de France Relance, le gouvernement a inscrit dans le cadre de la gouvernance du programme la mise en place du volet territorial du plan de relance pour l’industrie opéré par Bpifrance. Plus de 1000 projets sont soutenus à fin juillet 2021, représentant 4 Mds€ d’investissements industriels totaux, accélérés par 450 M€ de subventions du Fonds d’accélération des investissements industriels dans les territoires.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 171 -->
 
 Dans le cadre de l’appui en ingénierie de l’ANCT, 40 M€ du plan de relance sont consacrés à la mise en œuvre du « Programme ponts », piloté par le CEREMA et visant à accompagner les collectivités vers une meilleure connaissance et un meilleur entretien de leurs ouvrages d’art.
 
@@ -5258,7 +5108,6 @@ La prise en compte de ces éléments porte donc les ETPT de l’ANCT en 2022 à 
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique de la ville Programme n° 147 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5285,7 +5134,6 @@ La mobilisation de tous les acteurs, y compris les entreprises, a été amplifi�
 Le plan de mobilisation nationale en faveur des habitants des quartiers se décline depuis 2019 dans tous les champs de l’action publique, notamment, au titre du programme 147, à travers l’amplification du nouveau programme de rénovation urbaine (NPNRU) doté de 10 Md€ pour 480 projets, le lancement des 80 cités éducatives, le financement de 44 associations pour essaimer des actions innovantes à travers l’appel à manifestation d’intérêt «  Tremplin Asso », le déploiement de 1 000 nouveaux postes d’adultes relais et de 760 nouveaux postes FONJEP ou encore le développement d’une plate-forme destinée à faciliter l’accès aux stages de 3e.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Politique de la ville Programme n° 147 175 -->
 
 Ces mesures ont permis de s’appuyer sur des acteurs et des dispositifs réactifs pour répondre aux enjeux éducatifs, de santé, d’emploi et de lien social dans les quartiers au moment de la crise sanitaire de la Covid-19 en 2020 et 2021, notamment par le déploiement de crédits exceptionnels pour lutter contre la fracture numérique, et au travers du programme « Vacances Apprenantes » décliné dans « Quartiers d’Eté » et « Quartiers d’automne », dont les actions ont touché près d’un jeune sur trois dans les quartiers, et au travers de l’opération « Quartiers solidaires » qui a permis de soutenir les associations de proximité essentielles au maintien du lien social.
 
@@ -5308,7 +5156,6 @@ Plusieurs dispositifs fiscaux sont tournés vers ces quartiers :
 - Le taux réduit de TVA pour l’accession sociale à la propriété, qui renforce la mixité sociale des quartiers, de façon complémentaire avec les opérations de rénovation urbaine, s’applique depuis 2015 à l’ensemble des nouveaux quartiers prioritaires de la politique de la ville et à une bande de 300 mètres alentours, ainsi qu’aux opérations du NPNRU depuis 2016.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique de la ville Programme n° 147 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### L’entrée dans la phase opérationnelle du Nouveau programme national de renouvellement urbain (NPNRU)
 
@@ -5351,7 +5198,6 @@ INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activit�
 ### INDICATEUR 4.2 Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 177 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5391,7 +5237,6 @@ Depuis 2015, un soutien spécifique à l’activité commerciale de proximité d
 L’année 2020 présente une baisse de l’écart toutes catégories confondues entre territoires entrepreneurs et unités urbaines correspondantes (évolution de -33,7 à -29,1) et une stabilité de l’écart spécifique aux commerces (-3,3). Toutefois, ce constat en termes d’écart ne doit pas masquer une augmentation sous-jacente des densités d’établissements, que ce soit dans les territoires entrepreneurs ou dans les unités urbaines avoisinantes, traduisant une dynamique positive ; cette situation concerne plus particulièrement le secteur du transport.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La cible retenue pour 2023 consiste en une réduction de l'écart de la densité d’établissements exerçant une activité d’industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes à -25 établissements/1 000 habitants, et à -2,7/1 000 habitants en ce qui concerne l'activité commerciale.
 
@@ -5436,7 +5281,6 @@ En 2015, sont entrées simultanément en vigueur la réforme de la géographie d
 La réalisation 2020 relative au taux de réussite au diplôme national du brevet présente une évolution positive. De 2019 à 2020, la différence de taux de réussite au brevet des collèges des élèves scolarisés en collège REP +, par rapport aux élèves scolarisés hors QPV, est passée de -13,2 points à -8,0 points soit une diminution de l’écart de 5,2 points. Il est à noter qu’à la session 2020 le diplôme national du brevet (DNB) a été décerné uniquement en prenant en compte les notes obtenues au contrôle continu en raison du Covid-19 et des restrictions sanitaires imposées pour limiter la propagation du virus. Au niveau global, le taux de réussite à l’examen avait progressé de quatre points à 90,5  %. Ainsi, la comparaison des résultats de la session 2020 du DNB avec ceux des sessions antérieures doit être réalisée avec prudence.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 179 -->
 
 Un des objectifs de la loi Refondation pour l’école est de réduire à moins de 10 % les écarts de réussite scolaire entre les écoles et établissements en éducation prioritaire et les autres.
 
@@ -5476,7 +5320,6 @@ L’indicateur 3.1 a vocation à mesurer l’évolution de la situation sociale 
 Il correspond au rapport entre le revenu moyen des résidents des quartiers et celui des unités urbaines environnantes (indicateur de ségrégation socio-spatiale). En dehors de toute ségrégation, le revenu fiscal moyen des quartiers serait voisin de celui des agglomérations qui les abritent, et le rapport proche de 100 %. En cas de forte ségrégation, le rapport s’éloigne de 100 % et se rapproche de 0.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations, de 45,7 % en réalisation 2020 (calculé par l’INSEE à partir de données fiscales 2018), est relativement stable par rapport à la réalisation 2019. La réforme de la politique de la ville engagée en 2014 doit permettre de concentrer les actions de l’État et des collectivités de façon plus ciblée sur ces quartiers, et de résorber les écarts de développement socio-économiques entre ceux-ci et leurs unités urbaines environnantes.
 
@@ -5516,7 +5359,6 @@ L’indicateur 4.1 rend compte du taux de couverture des démolitions au titre d
 Contrairement au Programme national de rénovation urbaine (PNRU), qui fixait un objectif d’une reconstruction par démolition, hormis dans certains cas particuliers de l’habitat détendu, dont les critères étaient définis par le conseil d’administration de l’ANRU, le NPNRU doit répondre aux objectifs plus souples fixés par l’article 9-1 de la loi n° 2003-710 du 1er août 2003, qui précise : « ce programme doit garantir une reconstitution de l'offre de logements locatifs sociaux démolis compatible avec les besoins structurels en logements locatifs sociaux fixés par les programmes locaux de l'habitat ».
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 181 -->
 
 Le décalage entre la réalisation 2020 et la cible 2021 s’explique notamment par le fait que :
 
@@ -5551,7 +5393,6 @@ Le règlement général de l’agence pour le NPNRU indique que « la requalifi
 Les opérations de requalification rapidement engagées par les maitres d’ouvrage recouvrent des opérations déjà initiées et qui n'intégraient pas encore les nouvelles exigences de l’ANRU ainsi que les nouvelles modalités de financement apparues avec le NPNRU. Au vu des ambitions affichées dans les projets contractualisés, le taux d’opération visant le « BBC rénovation 2009 » devrait rapidement augmenter.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5582,7 +5423,6 @@ Les opérations de requalification rapidement engagées par les maitres d’ouvr
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 183 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5611,7 +5451,6 @@ Les opérations de requalification rapidement engagées par les maitres d’ouvr
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p184-t226 pages=184 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5635,7 +5474,6 @@ Les opérations de requalification rapidement engagées par les maitres d’ouvr
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 185 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5664,7 +5502,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p186-t150 pages=186-187 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -5685,7 +5522,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 187 -->
 
 <!-- tableau id=p187-t305 pages=187-188 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
@@ -5706,10 +5542,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 189 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5741,7 +5575,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5790,7 +5623,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 191 -->
 
 La masse salariale portée par le programme correspond au remboursement des rémunérations des délégués du préfet.
 
@@ -5844,7 +5676,6 @@ Les délégués du préfet bénéficient également d’une prime spécifique de
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5875,7 +5706,6 @@ Les délégués du préfet bénéficient également d’une prime spécifique de
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 193 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5911,7 +5741,6 @@ En 2022, les contrats de ville continueront de disposer d’un budget constant p
 Le financement du dispositif des adultes relais, créés pour répondre aux enjeux de médiation sociale et d’insertion dans les quartiers, est pérennisé en 2022 pour permettre la poursuite du déploiement des postes dans les quartiers.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p194-t173 pages=194 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5947,7 +5776,6 @@ Une enveloppe nouvelle de 47,45 M€ est destinée à financer deux dispositifs
 - 16 M€ destinés au financement des éducateurs spécialisés dans le cadre des « bataillons de la prévention ».
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 195 -->
 
 ### 1. Pilier « Cohésion sociale » : 298,96 M€
 
@@ -5978,7 +5806,6 @@ Après la mise en place de 80 cités à la rentrée 2019, qui concernaient 500.0
 10 M€ sont programmés en faveur du volet santé des contrats de ville pour le soutien à l’accès aux soins et à la prévention en santé publique dans les quartiers prioritaires. Ces crédits contribuent au financement du volet santé du pilier « cohésion sociale » du contrat de ville, qui a pour objectif d’assurer un investissement supplémentaire en matière de santé dans les quartiers prioritaires.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les objectifs poursuivis consistent à réduire les inégalités sociales et territoriales de santé, en agissant à la fois sur l’accès à l’éducation à la santé, à la prévention et à l’offre de soins, mais également de décliner dans les quartiers prioritaires les politiques sociales et sanitaires portées par l’État, ses opérateurs et partenaires, dont les collectivités territoriales.
 
@@ -6005,7 +5832,6 @@ Outre le financement d’actions locales, les actions financées en matière cul
 La mobilisation renforcée des bibliothèques et des médiathèques est également prévue, y compris dans la dimension civique et citoyenne de leurs activités. La politique d’éducation artistique et culturelle, en lien avec les ministères de l’Éducation nationale et de la Culture, continue également d’être renforcée, notamment hors temps scolaire.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 197 -->
 
 ### 1.5 Lien social, participation citoyenne : 87,3 M€
 
@@ -6036,7 +5862,6 @@ Un soutien particulier aux acteurs de terrain est apporté depuis 2019 par le pr
 Les associations de proximité implantées en QPV sont également confortées grâce à des partenariats sous forme de conventions pluriannuelles d’objectifs (CPO) sécurisant leurs financements.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 1.6 La prévention et la lutte contre les discriminations : 6,1 M€
 
@@ -6069,7 +5894,6 @@ Les crédits du programme 147 peuvent également être mobilisés, dans le cadre
 Le lancement en 2020 des cités de l’emploi, déployées dans une vingtaine de départements avec une dotation annuelle de 100 000 euros pour financer de l’ingénierie et des actions, permet, à l’instar des cités éducatives, de mettre en réseau et rapprocher les acteurs de l’emploi, pour rendre plus efficaces, au niveau local, les politiques visant à favoriser l’emploi dans les QPV. Aux 24 premières cités de l’emploi créées en 2020 se sont ajoutées 60 nouvelles cités labellisées en 2021, qui continuent à se déployer en 2022.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 199 -->
 
 D’autres dispositifs majeurs portés par le programme 103 « Accès et retour à l’emploi » ou par le plan d’investissement dans les compétences (PIC) peuvent faire l’objet d’un accompagnement local notamment par des financements du programme 147.
 
@@ -6098,7 +5922,6 @@ Les dispositifs mis en œuvre au titre de ce pilier des contrats de ville ont po
 Les actions financées concernent notamment le soutien à l’ingénierie et à la formation, dans le cadre de la gestion urbaine de proximité (GUP), mais aussi le soutien aux initiatives des habitants, en rapport avec l’amélioration de leur cadre de vie. Il s’agit par ce biais de les associer et de les faire participer, en tant qu’occupants des lieux, aux actions d’amélioration et de préservation de la qualité des logements, des parties communes ou visibles, ainsi que des espaces et équipements publics (auto-réhabilitation des logements, sensibilisation à la propreté ou à la consommation énergétique, aménagements des espaces communs ou des abords, jardins partagés, médiation, appui aux gardiens d’immeubles, etc.) reconnaissant ainsi toute leur place aux côtés des collectivités locales, des bailleurs sociaux et des différents intervenants sur les quartiers.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La réalisation de projets urbains dans les quartiers prioritaires, dans le cadre ou non du nouveau programme national de renouvellement urbain (NPNRU), nécessite également l’association et l’accompagnement des habitants, aux actions et comportements nécessaires pour améliorer et préserver la qualité des logements, des parties communes ou visibles, ainsi que des espaces et équipements publics. A ce titre, les démarches d’auto-réhabilitation accompagnée peuvent notamment concourir à l’amélioration des logements d’un quartier, à la participation des habitants aux politiques publiques, à la qualification professionnelle des parties prenantes ainsi qu’à l’amélioration du lien social. Le développement de telles démarches dans les QPV permet d’intervenir en complément des projets de réhabilitation à la charge des bailleurs sociaux, et contribuent au projet de gestion du quartier.
 
@@ -6121,7 +5944,6 @@ Lors du comité de suivi du Comité interministériel des Villes du 29 janvier 2
 L’efficacité de la mise en œuvre de la politique de la ville, nécessite de se doter d’équipes de projet chargées de la direction et de l’animation du projet de territoire (directeurs et chefs de projet, chargés de mission thématiques, agents de développement, etc.).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 201 -->
 
 L’État, au titre du programme 147, apporte son soutien au financement des postes dédiés à la mise en œuvre des contrats de ville, dans des fonctions de direction, de coordination, à condition que les missions soient clairement identifiées, élaborées en commun par les signataires du contrat, et que le co-pilotage technique avec les services de l’État soit effectif et reconnu. Le plafond de la subvention accordée ne peut être supérieur à 50 % de la rémunération de l’équipe projet. Ce taux plafond est porté à 60 % lorsque l’équipe de projet est constituée dans le cadre d’un groupement d'intérêt public (GIP). Ces financements représentent 7 M€.
 
@@ -6152,7 +5974,6 @@ Le dispositif « adultes-relais » favorise le lien social par des actions de 
 Les adultes-relais interviennent en complément des actions traditionnelles, notamment en matière d’aide sociale, d’éducation, de prévention, d’ouverture de droits et permettent à chacun des professionnels de se recentrer sur leur champ d’intervention. Les postes d’adultes-relais sont réservés à des personnes sans emploi ou bénéficiant d’un contrat d’accompagnement dans l’emploi ou d’un contrat d’avenir, ayant au moins 26 ans, et résidant en quartier prioritaire de la politique de la ville.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dans le cadre de « Quartiers d’été », lancé à l’été 2020, 1 514 nouveaux postes d’adultes relais ont été créés pour répondre aux enjeux de médiation sociale et d’insertion dans l’emploi pour remédier aux conséquences de la crise sanitaire et du confinement. Le nombre de poste d’adultes-relais s’élève donc désormais à 6 514, 1 000 postes ayant été créés en 2019 dans le cadre de la mobilisation nationale. Comme annoncé lors du Comité interministériel des villes, 300 adultes relais formés à la médiation sociale seront affectés au déploiement des bataillons de la prévention.
 
@@ -6194,7 +6015,6 @@ L’Établissement pour l'insertion dans l’emploi (EPIDE) est un dispositif d�
 L’EPIDE prend la forme d’un internat qui répond aux besoins de formation et d’enseignement de base au bénéfice de jeunes de 18 à 25 ans sans qualification, sans diplôme, sans emploi ou en voie de marginalisation. Les jeunes accueillis par l’EPIDE se distinguent du public des autres dispositifs par leur très grande vulnérabilité (lacunes dans les savoirs de base, grandes difficultés matérielles, situations personnelles compliquées voire troubles psychosociaux).
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 203 -->
 
 L’objectif est de conduire ces jeunes  par un accompagnement très intensif et en liaison avec les entreprises partenaires du dispositif, vers l’emploi durable.
 
@@ -6230,7 +6050,6 @@ Il a été remplacé par le dispositif « zone franche urbaine-territoires entre
 L’action 03 porte la masse salariale des délégués des préfets (cf supra partie Emplois et dépenses de personnel). Il s’agit de compenser les structures d'origine des agents occupant les fonctions de délégués du préfet de leurs mises à disposition. Par ailleurs, ces crédits comportent le versement de la prime spécifique de fonctions, encadrée par le décret n° 2016-1972 du 28 décembre 2016. Son montant est de 3 700 € brut par an et peut être modulé par le préfet de plus ou moins 40 % (soit un montant variant de 2 220 € à 5 180 € pour une année pleine).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p204-t213 pages=204 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6275,7 +6094,6 @@ L’agence est principalement chargée de mettre en œuvre deux programmes :
 - le NPNRU, institué par la loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 205 -->
 
 Suite au doublement de l’enveloppe du NPNRU à 10 Md€ d’équivalent-subvention, le financement de ce programme se décompose comme suit :
 
@@ -6310,7 +6128,6 @@ Concernant les autres programmes confiés à l’ANRU, le budget 2020 de l’ANR
 En 2022, 15 M€ sont prévus sur le programme 147 pour financer le NPNRU.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -6347,7 +6164,6 @@ Le programme 147 prévoit :
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6374,7 +6190,6 @@ L'action 09 « plan littoral 21 » traduit la mobilisation de l’État en fav
 L'action 10 « fonds interministériel pour la transformation de la Guyane  » porte la majorité des mesures inscrites, au titre de la participation de l’État, dans le contrat de convergence et de transformation (CCT) de la Guyane signé le 8 juillet 2019 avec le président de la collectivité territoriale de Guyane, en vue de réduire les écarts de développement avec l’Hexagone. Les 5 volets du contrat couvrent la cohésion des territoires, la mobilité multimodale, les territoires résilients, les territoires d’innovation et de rayonnement ainsi que la cohésion sociale et l’employabilité.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Interventions territoriales de l'État Programme n° 162 209 -->
 
 L'action 11 « reconquête de la qualité des cours d'eau en Pays de la Loire », inscrite au contrat d'avenir des Pays de la Loire signé le 8 février 2019 par le Premier ministre et la présidente du conseil régional, permet à l’État de poursuivre et intensifier son action pour répondre aux enjeux écologiques, économiques, d'aménagement du territoire et de santé publique liés à la qualité des eaux ligériennes très dégradées. Elle vise à mobiliser les maîtres d'ouvrage pour lancer des programmes d'action efficaces, accompagner la transition agro-écologique des exploitations agricoles et renforcer la connaissance des facteurs de dégradation des cours d'eau et des leviers d'actions.
 
@@ -6396,7 +6211,6 @@ L’action 12 « service d’incendie et de secours de Wallis-et-Futuna » por
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6439,7 +6253,6 @@ Dans le cadre de la mise en œuvre du « plan de lutte contre les algues vertes 
 L’atteinte de cet objectif passe par une évolution de l’agriculture vers des systèmes de production à très basses fuites d’azote. Les outils mobilisés sont : l’accompagnement des agriculteurs pour l’élaboration d’un projet individuel d’évolution par de l’animation collective et du conseil individuel, développement des systèmes herbagers, aides aux investissements structurants, aménagement du paysage, etc. La cible 2023 traduit la poursuite de l'amélioration souhaitée en vue d’atteindre les objectifs différenciés fixés par les projets de territoire dans chacune des huit baies « algues vertes ».
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 211 -->
 
 Les nitrates transitant par le sol et par les nappes souterraines avant de rejoindre les cours d’eau et le littoral, il faut entre cinq et quinze ans pour que la réduction des fuites d’azote à la source produise des effets complets sur les flux de nitrates vers le littoral. C’est un point essentiel à prendre en compte pour toute évaluation des actions réalisées dans le cadre du PLAV, qui doivent être conduites dans la durée. Cette inertie des milieux a été soulignée par la Cour des comptes dans son récent rapport d’évaluation du PLAV et la nécessité d’une action dans la durée, a minima jusqu’en 2027, horizon du SDAGE.
 
@@ -6474,7 +6287,6 @@ La délégation de service public relative au réseau d’initiative publique co
 Les travaux ont été ralentis par la crise sanitaire entraînant l’arrêt des chantiers pendant plusieurs semaines en 2020. Le déploiement de la fibre optique jusqu’à l’abonné devrait être finalisé en 2024.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -6519,7 +6331,6 @@ Ce recentrage des contrôles explique la révision des cibles à compter de 2018
 Les valeurs cibles ont été définies de manière différenciée selon le type d’aliment considéré. Ceci s’explique par les différences de sensibilité de ces denrées à la contamination des sols et des eaux par la chlordécone. Les plans de surveillance sont centrés sur les denrées les plus susceptibles d’être contaminées (légumes racines et cives  ; espèces côtières pour la production halieutique) afin d’exclure les produits et espèces que l’on sait ne pas accumuler la molécule de chlordécone (agrumes, tomates, bananes, etc.).
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 213 -->
 
 Les cibles 2022 ont été maintenues pour les denrées végétales et ajustées pour les denrées animales et halieutiques.
 
@@ -6559,7 +6370,6 @@ Mode de calcul : Cumul des valeurs de chacun des sous-indicateurs depuis 2020, 
 Les mesures mises en œuvre dans le cadre de l’action 10 – fonds interministériel pour la transformation de la Guyane visent à résorber les écarts de développement en matière économique, sociale, sanitaire, de protection et de valorisation environnementale constatés avec l’Hexagone. L’amélioration des équipements pour répondre aux besoins des guyanais est appréciée sur 2 thématiques – éducation et culture – à l’aide de sous indicateurs qui permettront de mesurer l’impact de l’action sur la population en terme de nombre de bénéficiaires.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6570,7 +6380,6 @@ En 2021, 2113 élèves devraient bénéficier de nouveaux équipements.
 Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs ont déjà ouvert leurs portes au public : Totem la canopée des sciences (08/11/2020, objectif 2200 visites/an), la régie de quartier des Ames claires (22/12/2020, objectif 3000 visites/an), Guyane Art Factory (16/03/2021, objectif 2500 visites/an) et CIAP Saint Laurent du Maroni (08/06/2021, objectif 4000 visites/an). 3 autres projets sont en cours : Contain’Art au lycée de Mana (objectif 2500 visites/an), inter’actions CAF- Trois Sauts (objectif 3000 visites/an) et inter’actions CAF-Cayodé (objectif 1500 visites/an).
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 215 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6607,7 +6416,6 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6642,7 +6450,6 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 217 -->
 
 <!-- tableau id=p217-t226 pages=217 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6662,7 +6469,6 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6690,7 +6496,6 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs
 Les modifications apportées visent à prendre en compte l’ajustement de périmètre de l’action 04 – plans d’investissement pour la Corse pour laquelle 3 axes sont ajoutés afin d’intégrer, à compter de 2022, les mesures du plan de transformation et d’investissement pour la Corse (PTIC) dont les financements, issus du plan de relance, interviendront en gestion.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 219 -->
 
 <!-- tableau id=p219-t178 pages=219 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -6711,7 +6516,6 @@ Les modifications apportées visent à prendre en compte l’ajustement de péri
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6728,7 +6532,6 @@ Les modifications apportées visent à prendre en compte l’ajustement de péri
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 221 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6778,12 +6581,10 @@ L’estimation des engagements non couverts par des crédits de paiement au 31 d
 S’agissant du volet « transport » du PEI Corse, financé par des crédits de l’Agence de financement des infrastructures de transport de France (AFITF), rattachés par voie de fonds de concours à l’action 04 du programme 162, 142,15  M€ de restes à payer qui devraient être constatés au 31 décembre 2021 seront couverts par l’AFITF d’ici le terme du PEI.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 S’agissant des volets du contrat de convergence et de transformation de la Guyane, financés par des crédits rattachés par voie de fonds de concours à l’action 10 du programme 162, 140,15 M€ de restes à payer qui devraient être constatés au 31 décembre 2021 seront couverts par l’AFITF (137,13 M€), l’agence de la transition écologique (ADEME – 1,42 M€) et l’office français de la biodiversité (OFB – 1,6 M€).
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 223 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6817,7 +6618,6 @@ L’action eau et agriculture en Bretagne est articulée autour des 4 axes suiva
 -Axe 5 : lutter contre la prolifération des algues vertes.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p224-t150 pages=224 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6863,7 +6663,6 @@ Cet axe relève d’une démarche destinée à renforcer la connaissance des mil
 S’agissant de la connaissance des milieux, il s’agit d’assurer le suivi des objectifs de bon état écologique des masses d’eau et la recherche par analyses des contaminants indésirables. Ces actions sont portées par l'agence régionale de santé (ARS).
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 225 -->
 
 S’agissant du renforcement de l’action réglementaire de l’État, cet axe permet aux services de l’État de veiller au respect et à la mise en œuvre du cadre légal : instruction des procédures administratives et contrôle in situ, en particulier pour satisfaire aux objectifs de ciblage renforcé des contrôles dans les bassins versants concernés par l’ex-contentieux nitrates et le « plan algues vertes ».
 
@@ -6890,7 +6689,6 @@ Deux évaluations du PLAV ont donné lieu à des rapports publics en 2021 : le 
 Le projet de réponse des services de l’État, prenant également en compte les recommandations formulées par la Cour des comptes, a fait l'objet d'une présentation globale lors d'un comité régional nitrates le 22 juillet 2021 et sera soumis à une phase de concertation dès septembre pour une mise en œuvre début 2022.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 47,5 %
 
@@ -6933,7 +6731,6 @@ Les crédits ouverts sont des crédits d’intervention versés aux collectivit�
 Les crédits d’intervention destinés à cet axe seront principalement consacrés à l'approvisionnement en eau, à la lutte contre les inondations et au déploiement du haut débit. Il s’agit principalement, de poursuivre le développement des réseaux d'eau brute agricole et d’étendre le réseau « fibre optique jusqu'au domicile ».
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 227 -->
 
 ### AXE 2 : renforcer les infrastructures de mise en valeur du territoire insulaire (PEI)
 
@@ -6982,7 +6779,6 @@ Outre le PITE, plusieurs organismes interviennent dans la mise en œuvre du PEI 
 - le Fonds d'amortissement des charges d'électrification (FACÉ) pour la remise à niveau des réseaux d’électrification rurale.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 8,9 %
 
@@ -7022,7 +6818,6 @@ Axe 4 : Répondre aux enjeux socio-économiques.
 Le plan IV est déployé dans le cadre d’un axe 5 : mesures du plan chlordécone IV.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 229 -->
 
 <!-- tableau id=p229-t150 pages=229 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7065,7 +6860,6 @@ Après l’installation des instances de gouvernance et le lancement d’un prem
 La tenue d’un nouveau colloque scientifique international est prévue au cours du dernier trimestre 2022 afin de partager les connaissances acquises par les différentes équipes ayant réalisé des recherches et études à la fois sur les impacts environnementaux et sanitaires de la chlordécone.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Stratégie « santé-environnement-alimentation » (2 450 000 € en AE et 2 353 766 € en CP) Cette stratégie est composée de trois volets.
 
@@ -7096,7 +6890,6 @@ En lien avec les actions d’accompagnement des agriculteurs prévus à la strat
 Un dispositif spécifique d’accueil et d’accompagnement des exploitants et travailleurs agricoles dans leurs démarches de déclaration de maladies professionnelles va être mis en place. Il doit permettre d’informer et faciliter les bénéficiaires potentiels des possibilités de mobilisation du fonds d’indemnisation des victimes de pesticides insuffisamment sollicité depuis sa création.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 231 -->
 
 - Stratégie « socio-économique » (750 000 € en AE et 730 000 € en CP) L’objectif de cette stratégie est d’accompagner les professionnels de la pêche et de l’agriculture impactés par la pollution vers des systèmes résilients grâce à l’adaptation des équipements, des productions et des pratiques.
 
@@ -7130,7 +6923,6 @@ A ce jour, en Occitanie, le plan littoral 21 est articulé autour des 3 axes sui
 -Axe 3 : pour un littoral symbole d’attractivité, d’accueil et de cohésion.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p232-t150 pages=232 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7169,7 +6961,6 @@ La filière halieutique est orientée autour de la pêche, de façon contrastée
 Une nouvelle vague de l’appel à projets Avenir Littoral sera lancée en 2022 pour développer des solutions innovantes de gestion des flux en matière de transport (routier, fret, fluvial, maritime) et de fréquentation des territoires, accompagner le développement de la filière agro-alimentaire et la création d’accélérateurs d’entreprises à vocation maritime, promouvoir une économie collaborative et favoriser l’implantation de nouvelles activités économiques. Ces appels à projets, cofinancés avec le conseil régional depuis 2019, constituent un outil désormais reconnu de développement du littoral. Ils financeront la recherche halieutique, le développement du numérique, l’accompagnement de la filière aquaculture, la recherche collaborative et les stratégies d’innovation. Ces financements entreront dans le cadre particulier de la nécessaire adaptation de l’économie littorale aux enjeux dans ces domaines au regard de la crise Covid notamment.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 233 -->
 
 Le soutien aux sports nautiques et de glisse dans le cadre de l’appel à projets du plan d’équipement des fédérations sportives se poursuit. Le projet « D’Archimède à Icare » consiste à créer, à la Grande-Motte, une structure de référence spécialisée dans la technologie des « bateaux volants », ou bateaux « à foils ». Ce laboratoire de recherche et développement sera également un lieu de formation et d’entraînement. Il s'agit, en 2022, de financer la poursuite de ce projet.
 
@@ -7190,7 +6981,6 @@ La programmation des projets concernant les ports de plaisance sera poursuivie. 
 L’action s’attachera à poursuivre l’aménagement durable du territoire avec des opérations déjà amorcées sur les terrains du conservatoire du littoral. Un soutien sera apporté aux opérations grand site de Fontseranes et de la Camargue Gardoise qui ont la double caractéristique de mettre en valeur un patrimoine ancien à valeur historique dans des zones où le caractère naturel doit être préservé.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 24,6 %
 
@@ -7230,7 +7020,6 @@ L’action 10 « fonds interministériel pour la transformation de la Guyane » 
 L’action 10 « fonds interministériel pour la transformation de la Guyane » porte plusieurs opérations relevant du plan de relance, intégrées au contrat de convergence et de transformation (CCT) de la Guyane et financées par les crédits issus du fonds de concours de l’agence de financement des infrastructures de transport de France (AFITF), pour un montant total de 31,84 M€.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 235 -->
 
 Au titre du volet développement du réseau routier national du CCT, il s’agit de l’aménagement de la RN2 entre le carrefour de Balata et le palais régional omnisport Georges Théolade (9 M€), de la rectification des virages à proximité du pont sur la Comté (7,84 M€) et de l’aménagement des pistes entre Maripasoula et Papaïchton (9 M€).
 
@@ -7275,7 +7064,6 @@ Il s'agit d'actions d'ingénierie et d'inter-territorialité avec notamment la m
 Des développements d'infrastructures et d'usages numériques, culturels, sanitaires et sportifs sont prévus. Un large volet est également dédié aux réhabilitations et extensions de collèges et lycées. L’appel à projets annuel relatif à la transition numérique est par ailleurs reconduit afin que plusieurs associations mettent en œuvre leurs programmes de soutien à l’économie sociale et solidaire (ESS).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### AXE 2 : mobilité multimodale
 
@@ -7326,7 +7114,6 @@ Le CCT prévoyait deux grandes actions, l’organisation d’une conférence int
 - communication et pédagogie pour diffuser la réglementation et accompagner les acteurs.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 237 -->
 
 ### AXE 4 : territoires d'innovation et de rayonnement
 
@@ -7364,7 +7151,6 @@ Objectif stratégique 3 : développement des filières à enjeu, déploiement de
 Le contrat d’avenir des Pays de la Loire, signé le 8 février 2019 par le Premier ministre et la présidente du conseil régional, fixe les priorités communes et acte plusieurs engagements de l’État pour soutenir le développement économique et territorial de la région, en particulier en matière de mobilités, de transition écologique et numérique des territoires ainsi que dans le domaine de l’économie de la connaissance. Il comporte ainsi un axe dédié à la mise en œuvre de la transition écologique au sein duquel le projet n°1 – reconquérir la qualité des cours d’eau en Pays de la Loire est porté par une action du PITE et mobilise également des crédits d’opérateurs de l’État et d’établissements publics.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L'action 11 « Reconquête de la qualité des cours d’eau en Pays de la Loire » permettra à l’État, en partenariat avec le conseil régional qui prend la compétence d'animation dans le domaine de l'eau, de poursuivre et intensifier son action pour répondre aux enjeux écologiques, économiques, d'aménagement du territoire et de santé publique liés à la qualité des eaux ligériennes très dégradées.
 
@@ -7412,7 +7198,6 @@ En 2020 et 2021, les territoires pouvant bénéficier de MAEC, en appui des cré
 - zones de fortes productions spécialisées concernées par un fort recours aux produits phytopharmaceutiques.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 239 -->
 
 La couverture du territoire est ainsi passée de 30 à 80 %.
 
@@ -7443,7 +7228,6 @@ Les principaux projets d’études à venir vont s'articuler autour des actions 
 Le montant total estimé de ces programmes d’études est compris entre 1,6 et 2,3 Millions d’euros. L’agence de l’eau Loire-Bretagne est sollicitée pour contribuer à cette enveloppe.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 2,6 %
 
@@ -7484,7 +7268,6 @@ Les crédits seront versés, par voie de subvention, à l’établissement publi
 Ils sont destinés au paiement des 30 agents (1 M€) et aux frais de fonctionnement des 2 centres de secours (formations, équipements opérationnels, etc.)
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 241 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 

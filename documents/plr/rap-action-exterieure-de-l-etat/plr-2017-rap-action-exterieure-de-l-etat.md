@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action extérieure de l'État
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -146,7 +143,6 @@ Trois objectifs sont assignés au programme 105 : « renforcer la sécurité int
 - en assurant le fonctionnement du réseau diplomatique et consulaire, indispensable pour relayer les décisions prises par les plus hautes autorités de l’État en matière de politique extérieure. Ce réseau évolue constamment pour s’adapter à un monde en pleine transformation et répondre à des défis toujours plus nombreux.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 9 -->
 
 - en participant à l’action de l’État en matière de sécurité de nos compatriotes : outre la dimension régalienne de l’action diplomatique pour la protection de nos intérêts, le programme 105 contribue à la coopération en matière de sécurité et de défense avec nos partenaires (formation, appui logistique dans le domaine de la lutte contre le terrorisme et les trafics, missions d’expertise). Il soutient également la sécurité des communautés françaises à l’étranger.
 
@@ -181,7 +177,6 @@ Le programme 185 a pour mission de promouvoir l’influence culturelle français
 Tous ces domaines d’activité s’inscrivent dans le cadre de la politique d’influence de la France. Le programme est essentiellement mis en œuvre par des opérateurs de l’État (72 % des crédits hors titre 2) : l’Agence pour l’enseignement français à l’étranger (AEFE, dont les crédits représentent plus de la moitié du programme), d’une part, ainsi que les opérateurs créés par la loi sur l’action extérieure de l’État du 27 juillet 2010, d’autre part (Institut français, Campus France, Expertise France et Atout France en matière de tourisme).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 Le programme s’appuie également sur des partenariats mobilisant des cofinancements et sur ses propres structures : 154 services de coopération et d’action culturelle, 124 établissements à autonomie financière (EAF) du réseau culturel français dont 98 instituts français et 26 instituts français de recherche à l’étranger, 383 alliances françaises recevant une dotation du ministère ou bénéficiant de personnels expatriés rémunérés par le ministère. Les performances de ce réseau ont permis de maintenir un niveau d’activité compatible avec les missions d’influence qui lui sont confiées, en particulier grâce à un autofinancement (hors personnels MEAE) supérieur aux deux tiers. Une mutualisation accrue des moyens et des programmations, de nouveaux modes de gouvernance et une gestion financière permettant de déléguer plus précocement les crédits afin de limiter les reports ont également contribué à ces résultats, au terme d’une réforme entamée en 2009.
 
@@ -204,7 +199,6 @@ Les principaux faits marquants de la gestion 2017 sont les suivants :
 - dans le contexte d'une annulation de 135 M€ et de sanctuarisation des crédits liés à la sécurité, le ministère s'est attaché à reprogrammer sa gestion de façon à gérer le report de charge 2016 et à limiter les dégels. Cette reprogrammation a concerné notamment les dépenses immobilières et les dépenses du protocole. Un change favorable a permis de réduire le besoin de dégel pour le règlement des CIOMP et des redéploiements sur les crédits de fonctionnement du programme.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 11 -->
 
 En 2017, la consommation sur les trois actions du programme 151 s’est établie à 136,6 M€ en AE et en CP, soit respectivement 97,8 % des AE et 97,1 % des CP disponibles. La gestion a été marquée par plusieurs mesures de régulation :
 
@@ -239,7 +233,6 @@ La consommation des crédits s’est quant à elle élevée à 1 128,4 M€, don
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ### OBJECTIF MAA.1 (P185.2) : Renforcer le développement international
 
@@ -256,7 +249,6 @@ La consommation des crédits s’est quant à elle élevée à 1 128,4 M€, don
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -295,7 +287,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -351,7 +342,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -413,10 +403,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 ANALYSE DES COÛTS Action extérieure de l'État Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -437,7 +425,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 Les dépenses complètes de la mission « Action extérieure de l’État » sont inférieures de 3 % aux dépenses directes. Cette différence s'explique par le déversement extérieur des dépenses de soutien des actions support du programme 105 vers le programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action extérieure de l'État Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ### Programme 105 « Action de la France en Europe et dans le monde »
 
@@ -454,7 +441,6 @@ Le déversement des dépenses de soutien vers le programme 185 conduit égalemen
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 ANALYSE DES COÛTS Action extérieure de l'État Mission 19 -->
 
 <!-- tableau id=p019-t126 pages=19 -->
 - **Titre** : ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
@@ -503,7 +489,6 @@ Le déversement des dépenses de soutien vers le programme 185 conduit égalemen
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action extérieure de l'État Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -528,7 +513,6 @@ Les écarts les plus notables entre les coûts directs et les dépenses directes
 Les dotations pour provisions les plus significatives pour la mission concernent le programme 105 et s’élèvent à 879 M€. Cette hausse importante des provisions est notamment due à l’augmentation des provisions pour les opérations de maintien de la paix (OMP) en raison d’un changement de méthode de calcul. La provision pour les contributions internationales (est en revanche relativement stable. Des reprises sur provisions substantielles concernent également les contributions internationales à hauteur de 429 M€ sur le programme 105.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 105 -->
 
 # Action de la France en Europe et dans le monde
 
@@ -544,7 +528,6 @@ Les dotations pour provisions les plus significatives pour la mission concernent
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -561,7 +544,6 @@ Afin de mettre fin durablement à la menace terroriste, la France a œuvré acti
 La préservation de l’accord sur le nucléaire iranien (JCPOA) a été et continue d’être un axe prioritaire de notre action, dans le contexte d’incertitudes liées aux décisions du Président des États-Unis d’Amérique, Donald TRUMP. La France a également engagé des travaux, en lien avec ses partenaires allemand et britannique (et italien, sur les questions régionales), pour répondre aux préoccupations communes avec le Président américain sur le programme balistique de l’Iran et la politique d’influence menée par Téhéran dans la région. Dans le domaine économique, les entreprises françaises ont été parmi les premières à revenir en Iran à la suite de la levée des sanctions. La France continuera à veiller à la préservation de ses intérêts économiques.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde RAPPORT ANNUEL DE PERFORMANCES Programme n° 105 23 -->
 
 En tant que membre permanent et État doté de l'arme nucléaire, la France a un rôle important à jouer sur le dossier nord-coréen. Elle est ainsi restée pleinement engagée dans la phase actuelle de pression accrue sur le régime nord-coréen (notamment à travers l’adoption de sanctions européennes), tout en encourageant la Chine à davantage de fermeté et en maintenant des relations étroites avec la Corée du Sud et le Japon.
 
@@ -578,7 +560,6 @@ S’agissant de l’OTAN, le sommet qui s’est tenu le 25 mai 2017 a permis de 
 2) La mise en place d’une Europe qui protège a été et continuera à être au cœur de nos priorités. La France a ainsi poursuivi son soutien aux initiatives en matière de défense européenne, pour permettre des progrès dans les domaines institutionnels, financiers et capacitaires : lancement de la coopération structurée permanente ; mise sur pied du fonds européen de défense ; mise en place de l’initiative européenne d’intervention, qui vise à créer une culture stratégique et opérationnelle commune entre la France et les autres armées européennes. La France a par ailleurs veillé au développement d’une approche globale de la gestion des crises, tenant compte de la valeur ajoutée de l’UE.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 S’agissant des migrations et des réfugiés, la France s’est mobilisée afin de lutter contre la migration irrégulière et le crime organisé, développer une approche positive et inclusive de la migration régulière et parvenir à un meilleur partage des responsabilités dans l’accueil des réfugiés. Elle prévoit d’accueillir 10 000 réfugiés en provenance de Turquie, de Jordanie, du Liban, du Niger et du Tchad d’ici 2019.
 
@@ -609,7 +590,6 @@ S’agissant des migrations et des réfugiés, la France s’est mobilisée afin
 ### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -660,7 +640,6 @@ Mode de calcul :
 - sous-indicateur 1.2.2 : « Nombre de consultations de la rubrique ‘Conseils aux voyageurs’» = Nombre de consultations de la rubrique ‘Conseils aux voyageurs’.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -701,7 +680,6 @@ Mode de calcul :
 - soutien à la coopération régionale dans les Caraïbes pour renforcer les capacités d’alerte précoce et de réponse en cas de catastrophe naturelle, en lien avec les collectivités françaises d’Amérique : lancement en décembre 2017 avec le Mexique d’une initiative conjointe pour la résilience dans les Caraïbes, soutien à un élargissement à la zone Caraïbe de l’initiative CREWS (Climate Risk and Early Warning Systems), lancée à la COP21 par la France et qui vise à aider les pays les moins avancés (PMA) et les petits États insulaires en développement (PEID), à augmenter leur capacité d’alertes précoces, proposition de la France de conclure avec la Communauté des Caraïbes (CARICOM) un projet d’accord relatif à la coopération technique et à l’assistance mutuelle en matière de sécurité civile ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
 - soutien à la mise en place de la Mission des Nations unies pour l’appui à la justice en Haïti (MINUJUSTH) et le renforcement de la police nationale haïtienne : durant son mandat de 2004 à 2017, la Mission des Nations Unies pour la stabilité en Haïti (MINUSTAH) s’est consacrée au renforcement de la police nationale haïtienne (PNH), à la réforme du système judiciaire haïtien et à l’organisation des élections. La MINUJUSTH lui a succédé en 2017. La France soutient cette mission dont les objectifs sont centrés sur le renforcement de l’État de droit, au travers de sa participation à la MINUJUSTH et dans le cadre de programmes de formation destinés aux agents haïtiens (PNH et ministère de la Justice).
 
@@ -730,7 +708,6 @@ Mode de calcul :
 - action diplomatique en vue de contraindre la Corée du Nord à renoncer à ses programmes nucléaire et balistique, en œuvrant en faveur du renforcement de la politique maximale de pression diplomatique et économique sur Pyongyang, notamment dans le cadre de l’ONU et de l’UE.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### Les questions stratégiques et de sécurité
 
@@ -761,7 +738,6 @@ Après une légère diminution du nombre de stagiaires à haut potentiel formés
 Les 196 fiches de « Conseils aux voyageurs » éditées par le Centre de crise et de soutien doivent être contrôlées tous les deux mois par des relecteurs extérieurs à leur chaîne de publication. Cette tâche est confiée à la cellule de veille 24/7 du ministère. Le pourcentage de fiches relues tous les deux mois est un indicateur associé au système de management de la qualité des conseils aux voyageurs, certifié ISO 9001. En 2017, 100 % des fiches ont été relues sur 5 bimestres et 99,5 % des fiches sur un bimestre.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 29 -->
 
 ### Sous-indicateur 1.2.2 « Nombre de consultations de la rubrique "Conseils aux voyageurs" »
 
@@ -806,7 +782,6 @@ L’indicateur n° 2,1, qui est relatif à l’optimisation de l’effort franç
 Dans un contexte de forte pression américaine, le budget des OMP pour la période allant du 1 erjuillet 2017 au 30 juin 2018 s’est en effet établi à 7,3 milliards de dollars, contre 7,8 milliards pour la période précédente. Deux opérations sur trois ont ainsi vu leur budget décroître, dont deux à raison de leur clôture (ONUCI le 30 juin 2017, MINUSTAH le 15 octobre 2017) et une à raison de son entrée en voie de fermeture (MINUL dont le mandat s’achève le 30 mars 2018). Aux côtés de ses partenaires de l’Union européenne, la France s’est montrée attentive à ce que les réductions opérées préservent l’intégrité des mandats décidés par le Conseil de sécurité et les capacités opérationnelles des missions prioritaires pour la France.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 #### AXE 2 : LES PRINCIPALES REFORMES APPORTEES AU FONCTIONNEMENT ET A L’ARCHITECTURE DES ORGANISATIONS INTERNATIONALES
 
@@ -831,7 +806,6 @@ Dans un contexte de forte pression américaine, le budget des OMP pour la pério
 - Enfin, les négociations sur le retrait du Royaume-Uni de l’Union européenne, formellement engagées en juin, ont été un sujet de forte mobilisation.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 31 -->
 
 ### OBJECTIF N° 3
 
@@ -885,7 +859,6 @@ Le sous indicateur 3.2.2. « Ratio d’efficience bureautique » représente le 
 * Le périmètre du numérateur a changé à partir de 2016 pour inclure les dépenses de télécommunications individuelles (cf. circulaire 2PERF-15-3021).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### INDICATEUR 3.3 transversal Efficience de la gestion immobilière
 
@@ -937,7 +910,6 @@ En ce qui concerne les projets informatiques, les coûts et durées pris en comp
 En ce qui concerne les projets immobiliers, la date d’initialisation d’un projet (c’est-à-dire l’acte déclencheur du calcul des indicateurs sur l’opération, et la date à laquelle sont évaluées le délai et le coût initial d’une opération) est la date de finalisation des études de programmation. Seuls les projets dont le montant initial est supérieur ou égal à 5 M€ sont considérés. Pour le RAP 2017, il est convenu que la date d’initialisation d’une opération (i.e. l’acte déclencheur du calcul des indicateurs sur l’opération et la date à laquelle sont évalués le délai et le coût initial d’une opération) est la date de démarrage des études de maîtrise d’œuvre (mois de notification du marché de maîtrise d’œuvre). Ce choix de date d’initialisation n’est pas neutre en termes de délais pour une opération immobilière : il peut exister, entre la finalisation de la programmation et le lancement des études de conception, des délais de validation (essentiellement budgétaires et politiques).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 33 -->
 
 ### INDICATEUR 3.5 transversal Efficience de la fonction achat
 
@@ -976,7 +948,6 @@ Enfin, le MEAE a signé courant décembre 2017 une nouvelle convention avec le F
 En 2017, le ratio gérant-géré s’établit à 2,26 %, soit un niveau en très légère amélioration par rapport aux années antérieures (2,30 % pour 2015, 2,28 % pour 2016), étant rappelé qu’il y a eu baisse des effectifs gérés au cours des trois dernières années (19 134 pour 2015, 13 781 pour 2016, 13 694 pour 2017). Ce résultat est meilleur que celui envisagé lors de la prévision initiale (2,29 %). La prévision actualisée des effectifs a été révisée, pour aboutir à un chiffre légèrement plus élevé que celui de la prévision initiale. Le nombre de gérants est en très légère baisse. Le ratio s’inscrit dans la continuité des réalisations des années antérieures et témoigne des efforts engagés par le ministère pour rationaliser la gestion de ses effectifs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 #### 3.2.2 Ratio d’efficience bureautique
 
@@ -1015,7 +986,6 @@ En 2017, le MEAE participe à trois grands projets informatiques parmi les 50 pr
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 35 -->
 
 Les principaux dépassements de coûts concernent le projet Diplomatie V2, lancé à l’été 2017. Malgré ce lancement, la version 1 du portail doit toujours être utilisée pour certaines fonctionnalités, induisant des coûts supplémentaires. La poursuite du projet, qui devait initialement se terminer en 2017, a pour objectifs la stabilisation technique du portail afin d’atteindre les niveaux de disponibilité et de fiabilité attendus, la fermeture de Diplomatie V1 et la réduction des irritants portant sur l’incompréhension ou l’absence de fonctionnalités. Les deux autres projets en cours en 2017sont SAPHIR ET CROCUS. Le projet SAPHIR (Système d’Archivage Pour l’Histoire, l’Information et la Recherche) a pour but de mettre en œuvre un système d’archivage électronique et permet de répondre aux besoins de conservation au format électronique et sur le long terme de la totalité de la production dématérialisée du MEAE. Le projet CROCUS, successeur de « Corège » concerne le déploiement d’un nouveau logiciel de gestion budgétaire et comptable à l’étranger.
 
@@ -1052,7 +1022,6 @@ Les dépassements en coût et en délai des opérations en phase « travaux » s
 - A Nairobi (Kenya), l’urgence et le contexte sécuritaire ont à la fois accéléré le planning prévisionnel de l’opération et amené à renforcer les mesures de sécurisation du site (coûts induits supplémentaires de l’ordre de 2,3 M€ pour le seul lot sécurité).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 - A Accra (Ghana), l’appel d’offres relatif au marché de travaux a été infructueux en raison de réponses inadaptées au budget prévisionnel. La réalisation d’étude d’exécution et le lancement d’un nouvel appel d’offres explique le retard pris sur le projet.
 
@@ -1089,7 +1058,6 @@ Le MEAE s’efforce de promouvoir les politiques publiques en faveur du progrès
 Ce bilan fait apparaître une augmentation du recours aux clauses sociales et environnementales dans les marchés passés en 2017.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1144,7 +1112,6 @@ Ce bilan fait apparaître une augmentation du recours aux clauses sociales et en
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1191,7 +1158,6 @@ Ce bilan fait apparaître une augmentation du recours aux clauses sociales et en
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1234,7 +1200,6 @@ Ce bilan fait apparaître une augmentation du recours aux clauses sociales et en
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1281,7 +1246,6 @@ Ce bilan fait apparaître une augmentation du recours aux clauses sociales et en
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 41 -->
 
 <!-- tableau id=p041-t138 pages=41 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -1334,7 +1298,6 @@ Ce bilan fait apparaître une augmentation du recours aux clauses sociales et en
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p042-t138 pages=42 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1353,7 +1316,6 @@ Ce bilan fait apparaître une augmentation du recours aux clauses sociales et en
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1400,7 +1362,6 @@ Les crédits hors titre 2 inscrits en PLF 2017 ont été minorés, par amendemen
 - majoration de 152 500 € en AE et en CP correspondant aux ouvertures de crédits au titre de la réserve parlementaire (Assemblée nationale et Sénat).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1441,7 +1402,6 @@ Les transferts entrants se sont élevés à 1,7M€, soit :
 Un virement de crédits a été réalisé en fin de gestion pour un montant de 1,1 M€ de crédits CAS Pensions du programme 209 vers le programme 105 afin de compenser une insuffisance de crédits CAS pension sur ce dernier.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 45 -->
 
 Le programme a, par ailleurs, fait l'objet d'ouverture de crédits à hauteur de 11,5 M€ par décret d'avance, pour couvrir la perte au change-prix des rémunérations des personnes expatriées, enregistrée entre la période de préparation du PLF en 2016 (basée sur l'exécution 2015) et la gestion 2017, ainsi que la perte au change des rémunérations des agents de droit local.
 
@@ -1474,7 +1434,6 @@ Le montant de la réserve a ainsi été porté à 153,7 M€ et 163,7 M€. 17 %
 En fin de gestion, un dégel de la réserve de précaution est intervenu à hauteur de 2 054 432 €, dont 1 600 000€ de crédits HCAS et 454 432€ de crédits CAS Pensions.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p046-t183 pages=46 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -1514,7 +1473,6 @@ La consommation d’ETPT s’établit en 2017 à 13 628 ETPT toutes catégories 
 La baisse de la consommation enregistrée entre 2016 et 2017, qui s'établit à -163 ETPT pour l'ensemble du Ministère, est inférieure à la baisse du plafond d'emplois ministériel (-186 ETPT).Ce décalage se traduit par un resserrement de la marge sous plafond, qui s’établit fin 2017 à 206 ETPT contre 229 l’année précédente.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 47 -->
 
 Par catégorie LOLF, l’exécution 2017 s’établit comme suit :
 
@@ -1572,7 +1530,6 @@ La consommation exprimée en ETPT, qui reflète une moyenne annuelle, est foncti
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 En gestion 2017, toutes catégories d’emplois confondues, le schéma d’emplois a été respecté à 1 ETP près (arrondi inférieur).
 
@@ -1611,7 +1568,6 @@ La répartition par corps des effectifs titulaires du MEAE (soit environ le tier
 AMB/Ambassadeur de France, MP/ministre plénipotentiaire, EF/emploi fonctionnel, CAE/conseiller des affaires étrangères, SAE/secrétaire des affaires étrangères, ASIC/attaché des systèmes d’information et de communication, SCH/secrétaire de chancellerie, SESIC/secrétaire des systèmes d’information et de communication, ADJCH/adjoint administratif de chancellerie, ADJTEC/adjoint technique de chancellerie
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 49 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1667,7 +1623,6 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 La dépense au titre des allocations pour perte d’emploi se sont élevées sur le programme 105 à 0,587 M€, au profit de 36 bénéficiaires en moyenne mensuelle.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p050-t154 pages=50 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1719,7 +1674,6 @@ Les mesures générales appliquées en 2017 (augmentation du point d'indice nota
 Les revalorisations successives de 0,6% de la valeur du point d'indice le 1er juillet 2016 et le 1er février 2017 se sont traduites par une dépense supplémentaire 1,59 M€ sur le programme 105.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 51 -->
 
 En 2017, le GVT positif (ou effet de carrière) s’est traduit par une augmentation de la masse salariale du programme 105 de 3,99 M€ tandis que le GVT négatif (ou effet de noria) a représenté une économie de -1,56 M€, soit un solde de 2,42 M€. Au niveau ministériel, les montants constatés en fin de gestion sont les suivants : 7,32 M€ (GVT positif), -2,89 M€ (GVT négatif), soit un solde de 4,43 M€.
 
@@ -1754,7 +1708,6 @@ La comparaison entre prévision et réalisation doit tenir compte du profil de r
 Pour les agents expatriés relevant des trois catégories d’emplois G2, G3 et G4, ces coûts intègrent les indemnités de résidence à l’étranger qui sont revues chaque trimestre, selon les évolutions monétaires de change et de prix de chaque pays, afin de maintenir constant le pouvoir d’achat des agents expatriés (en cas d’appréciation de l’euro, les indemnités sont diminuées pour neutraliser les effets d’aubaine, en cas de dépréciation, les indemnités sont augmentées pour compenser la perte de pouvoir d’achat). Par conséquent, les coûts sont susceptibles de varier d’une année sur l’autre de manière significative. Ainsi, en 2017, la hausse des coûts d'entrée et de sortie des G2 s'explique, d'une part, par les effets défavorables de change et de prix, d'autre part, dans le cadre de la politique de MAEDI XXI, au redéploiement progressif des agents dans les pays émergents du G20 où les indemnités de résidence à l'étranger sont plus élevées. Pour les contractuels G3, cette hausse s'explique à la fois par les effets de change et de prix et par le recrutement d'agents contractuels aux profils de rémunérations plus élevés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Pour la catégorie d'emploi G4 des militaires, outre les effets de change et de prix, l'augmentation des coûts se justifie également par un changement dans la méthodologie de calcul. La fiabilisation et l'harmonisation des fichiers de paie militaires, entreprises depuis deux ans, ont en effet permis de se baser sur les flux entrants et sortants réels des quatre armes. Les coûts entrants et sortants ainsi obtenus sont davantage cohérents avec la masse salariale que représente cette catégorie et au redéploiement des militaires des postes diplomatiques et consulaires de la zone Europe vers les zones sensibles de l'arc de crise où les indemnités de résidence à l'étranger sont fortes.
 
@@ -1789,7 +1742,6 @@ Concernant la catégorie G5, la différence entre les coûts entrants sortant s�
 En 2017, sur l’enveloppe de 2,4M€ (hors mesures d’application du protocole « Parcours Professionnels Carrières et rémunérations ») dédiée aux mesures catégorielles initialement prévue pour l’ensemble des programmes, 99,31% des crédits ont été consommés. Le détail de l’emploi de ces crédits pour le programme 105 par type de mesure est donné par le tableau ci-dessus.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 53 -->
 
 Comme les années précédentes, une part importante de l'enveloppe a été consacrée à la revalorisation des salaires des agents de droit local. En 2017, il a par ailleurs été procédé à la revalorisation des primes des agents appartenant à certains corps spécifiques devant être revalorisés à l’occasion du passage au RIFSEEP (infirmiers, conservateurs du patrimoine, assistants de service social) pour un coût total de 59 057 €. Les « autres mesures » indemnitaires correspondent à l’actualisation de la cartographie des primes des agents titulaires en administration centrale ainsi qu’aux reclassements individuels des ADL compte tenu des fonctions exercées.
 
@@ -1818,7 +1770,6 @@ Les dépenses de mutuelle et associations correspondent aux subventions versées
 Les dépenses de prévention (0,16 M€) concernent la prise en charge des frais médicaux induits par les départs et retours de poste des agents (consultations, analyses médicales) mais également les moyens matériels de la médecine de prévention, dont l'activité s’est traduite par 2913 consultations  (visites de départ en poste, recrutement, titularisation, visite quinquennale ou surveillance médicale spécifique).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### GRANDS PROJETS INFORMATIQUES
 
@@ -1863,7 +1814,6 @@ Le programme VITAM livrera plusieurs versions de la solution logicielle (Bêta, 
 Les données numériques déjà produites au MEAE qui seront incorporées dans VITAM sont la correspondance diplomatique, les bases de données documentaires, les données des applications consulaires (état civil, registre mondial), les supports particuliers (documents numérisés, image, texte et son) ainsi que les données de l’intranet ministériel.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 55 -->
 
 <!-- tableau id=p055-t117 pages=55 -->
 | Année de lancement du projet | 2015 |
@@ -1921,7 +1871,6 @@ Le projet est destiné à répondre à l'obligation légale d'archivage. Il s'in
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p056-t126 pages=56 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1966,7 +1915,6 @@ Les durées ci-dessus sont exprimées par rapport au lancement de la version bê
 Le projet Crocus a pour objectif de moderniser la gestion et la comptabilité des postes diplomatiques et consulaires, en s’appuyant sur des solutions innovantes simplifiant et fiabilisant l’action des gestionnaires comptables à l'étranger. Il proposera notamment un modèle organisationnel adaptable aux multiples configurations, du plus grand poste au plus petit poste à présence diplomatique (PPD) à l’étranger, un volet programmation, une comptabilité patrimoniale ainsi qu'une comptabilité d’analyse des coûts.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 57 -->
 
 <!-- tableau id=p057-t152 pages=57 -->
 | Année de lancement du projet | 2016 |
@@ -2013,7 +1961,6 @@ Le projet Crocus a pour objectif de moderniser la gestion et la comptabilité de
 Les gains sont estimés en prévision d'une part, de la diminution des dépenses en régie liée à la mise en place de moyens modernes de paiement comme la « carte achat » et d'autre part de la réduction des frais de transport de 5,5 tonnes de pièces comptables acheminées à l’administration centrale par avion, transporteur express et camion. Est estimé un gain total par année de 2,8 M€ à compter de 2021 réparti entre la DSFiPE et le MEAE.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p058-t161 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2049,7 +1996,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 59 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2060,7 +2006,6 @@ L'essentiel des restes à payer fin 2017 porte sur l'opération de partenariat p
 Les restes à payer concernent également d'autres engagements pluriannuels tels que des baux fermes de location et des contrats de maintenance à l’étranger, le règlement de contrats d’investissement relatifs à des logements sociaux, des opérations informatiques ou d’investissement immobilier, des travaux de sécurisation de postes diplomatiques et consulaires.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2105,7 +2050,6 @@ Après retraitement, les dépenses de fonctionnement de l’action 1 s’élève
 En cohérence avec les actions inscrites dans le plan de sécurité, 3,83 M€ en AE et 3,62 M€ en CP ont permis de financer les réseaux de communication (entretien, renouvellement de matériels dont l'achat de 670 radios portatives déployées dans les postes), la mise à disposition de matériel médical dans les postes (1 735 kits médicaux « individuel » et 287 kits médicaux « emprise ») et l’achat d’équipements divers pour la préparation aux crises (couvertures de survie, matériels de sécurité, formation des agents aux crises).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 61 -->
 
 Gestion des crises 0,24 M€ en AE et 0,23 M€ en CP ont financé la logistique mise en œuvre lors d’une crise (activation d’une cellule de crise, accueil aéroportuaire d’otages, etc) et les missions de soutien.
 
@@ -2152,7 +2096,6 @@ Consommation AE :  4,77 M€ Consommation CP :  7,22 M€
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Visites d’État, de chefs d’État ou de travail
 
@@ -2187,7 +2130,6 @@ La consommation des crédits au titre des missions liées à des voyages officie
 Il s’agit de frais liés à des conférences de hauts fonctionnaires organisées généralement au Centre de conférences ministériel du MEAE, afin de limiter les coûts. L’année 2017 a vu  une augmentation des conférences intermédiaires de haut niveau, ou de niveau ministériel  avec un format élargi :  conférence ministérielle « Processus de Paix au Proche-Orient » en janvier, conférence « Protégeons les enfants de la guerre » en février, conférence « Protégeons le patrimoine culturel » en mars, négociations sur la Libye à la Celle-Saint-Cloud en juillet, etc.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 63 -->
 
 ### COMMUNICATION
 
@@ -2225,7 +2167,6 @@ Programme d'invitation de journalistes étrangers : ce programme, qui poursuit s
 Le montant des dépenses d'intervention est de 2 473 464 € en AE et 2 443 286 € en CP, après retraitement des imputations budgétaires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### CENTRE DE CRISE
 
@@ -2286,7 +2227,6 @@ Pour permettre l’accueil de 66 personnalités d’avenir, 0,59 M€ ont été 
 Commission nationale pour l'élimination des mines antipersonnel (CNEMA) La subvention versée à la CNEMA s'est élevé à 0,06 M€ en AE et en CP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 65 -->
 
 ### COMMUNICATION
 
@@ -2330,7 +2270,6 @@ Ces dépenses sont relatives aux actions d’information et de communication sur
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ACTION EUROPÉENNE HORS CONTRIBUTIONS
 
@@ -2365,7 +2304,6 @@ La contribution de la France au Conseil de l’Europe représente 89 % des dépe
 Les paiements relatifs aux autres contributions ont été effectués conformément aux montants prévus en LFI.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 67 -->
 
 <!-- tableau id=p067-t181 pages=67 -->
 - **Titre** : ACTION N° 04 Contributions internationales
@@ -2426,7 +2364,6 @@ L’exécution des OMP en 2017 a évolué sous l’effet de plusieurs facteurs p
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Contributions internationales payables en euros Consommation : 164,88 M€ en AE et 159,54 M€ en CP
 
@@ -2470,7 +2407,6 @@ Les appels à contributions ont été exécutés en totalité. Le taux d’exéc
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 69 -->
 
 Contributions internationales payables en devises Consommation (AE et CP) : 210,66 M€
 
@@ -2505,7 +2441,6 @@ Contributions internationales payables en devises Consommation (AE et CP) : 210,
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p070-t185 pages=70 -->
 - **Titre** : ACTION N° 05 Coopération de sécurité et de défense
@@ -2551,7 +2486,6 @@ Toutes les dépenses de fonctionnement sont réalisées, soit depuis l’adminis
 Dans le cadre de la coopération de sécurité et de défense à Cuba, un véhicule a été acquis afin d’assurer le bon déroulement du projet.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 71 -->
 
 <!-- tableau id=p071-t150 pages=71 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2591,7 +2525,6 @@ Les dépenses d'intervention ont été orientées prioritairement en 2017 vers l
 - les activités de formation, initiales ou continues, pour les cadres des pays partenaires de toutes les catégories dans les domaines de la défense, de la sécurité intérieure et de la protection civile. Elles sont assurées en France où à l’étranger dans le réseau des 17 écoles nationales à vocation régionales (ENVR) ou internationales (EIVR) en Afrique. Les montants engagés dans ce domaine ont atteint 16,8 M€ en 2017 en incluant le montant du décret de transfert, soit une augmentation de 12 % par rapport à 2016 ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - les missions d’expertise et de conseil consistent à envoyer des experts à l’étranger pour des missions d’évaluation des dispositifs de sécurité intérieure et de défense, de conseil de haut niveau, d’instruction des unités d’intervention et des formateurs des pays partenaires. Les montants engagés dans ce domaine ont atteint 4,5 M€ en 2017, soit, par rapport à 2016, une augmentation de 150 % permise par l’augmentation des crédits en LFI liés au plan de sécurité ;
 
@@ -2642,7 +2575,6 @@ Les montants des dépenses de fonctionnement, après retraitement, s'élèvent �
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 73 -->
 
 ### Frais de missions des services
 
@@ -2675,7 +2607,6 @@ Fonctionnement des services parisiens ures de bureau, papier et habillement prof
 Les commandes du centre de conférences ministériel (CCM) ont concerné pour l'essentiel les prestations suivantes : multi-services (aménagement des salles, prestations exceptionnelles de ménage et de maintenance : 0,28 M€) ; réceptions (personnel intérimaire et restauration : 0,16 M€) ; fournitures et aménagements d'espaces événementiels
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 (0,1 M€); renouvellement de matériel audiovisuel (0,56 M€ engagé fin 2016 et liquidé début 2017 grâce à des ressources complémentaires).
 
@@ -2726,7 +2657,6 @@ Ces dépenses sont justifiées dans la partie « action sociale » - hors titre 
 Divers dont mise à disposition et frais de justice 0,43 M€ en AE et 0,45 M€ en CP ont notamment financé le remboursement de mises à disposition, des frais de justice liés au contentieux en matière de ressources humaines en France ainsi que des dépenses liées à l’audit réalisé en vue de l’obtention du label « Égalité professionnelle entre les hommes et les femmes » auprès de l’AFNOR. Par ailleurs, des aménagements de poste de travail (fauteuils ergonomiques, écrans adaptés, etc.) et des formations spécifiques ont été financés à hauteur de 0,13 M€ en AE et 0,14 M€ en CP. Le caractère aléatoire de ces dépenses explique l’écart entre la LFI et l’exécution.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 75 -->
 
 Accompagnement des volontaires internationaux, contractuels et experts 0,66 M€ en AE et en CP ont financé le marché d’assurance mis en place pour la protection sociale des volontaires internationaux. Le reliquat a financé 25 projets de formation en faveur d'agents contractuels en fin de mission et la mise place d'un logiciel de e-recrutement facilitant les recherches de candidats par compétences.
 
@@ -2761,7 +2691,6 @@ Les crédits alloués sur l’activité ont permis de couvrir l’ensemble des b
 Les dépenses locatives ont dépassé en 2017 de 21 % la dotation des AE prévue en LFI. La consommation des AE obtenues en report sur la tranche fonctionnelle dédiée au financement des taxes annuelles du site des archives diplomatiques à La Courneuve explique ce dépassement du montant LFI. Les principales dépenses ont concerné le renouvellement du bail pluriannuel (3 ans) pour les locaux de la valise diplomatique à Châtillon, les taxes foncières, de bureau et de stationnement pour les différents sites contrôlés ou loués par le ministère, la redevance pour le restaurant administratif du Quai d’Orsay, le loyer pour les locaux de la représentation permanente auprès de l’Unesco et les charges communes du site des Invalides occupé conjointement avec le ministère des outre-mer.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Énergies et fluides à Paris
 
@@ -2784,7 +2713,6 @@ En 2017, le ministère a réglé 35,06 M€ de loyers budgétaires pour dix empr
 Le loyer du bâtiment des archives de la Courneuve s’inscrit dans le cadre d'une opération de partenariat public / privé (engagement de 141,7 M€ passé fin 2008). Ce loyer est versé conformément à une autorisation d'occupation temporaire du domaine public qui aboutira au bout de 30 ans au transfert de la propriété à l’État. Cet engagement est liquidé à raison de 4,95 M€ environ de CP chaque année.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 77 -->
 
 ### SÉCURITÉ FRANCE
 
@@ -2827,7 +2755,6 @@ Les opérations  d’investissements pour la sécurité des bâtiments et des ag
 Cette activité concerne le marché de prestations de gardiennage spécialisé en sécurité incendie pour les quatre sites parisiens (Convention, Quai d’Orsay, Châtillon, La Courneuve) pour un montant de 1,9 M€, pour le site nantais (0,2 M€) et pour des prestations ponctuelles de gardiennage (Nuit des Idées, Journées du patrimoine). L’activité a bénéficié d’un redéploiement de crédits au sein du programme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### INFORMATIQUE
 
@@ -2861,7 +2788,6 @@ La consommation de l'axe « services d'infrastructure » s'établit à 14,24 M�
 La consommation de l'axe « services applicatifs » s'établit à 6,99 M€ en AE et 7,05 M€ en CP. Le projet « Crocus », logiciel de gestion et de comptabilité à l’étranger, a obtenu l’avis conforme de la direction des systèmes d’informations de l’État (DINSIC). L’année 2017 aura été particulièrement marquée par des difficultés à renforcer l’équipe en ressources internes et externes. La consommation budgétaire a donc été moins importante que prévu, 1 M€ au lieu des 1,6 M€ attendus. Au cours de l’année 2017, le programme « Vitam » (« Valeurs Immatérielles Transférées aux Archives pour Mémoire ») a livré quatre versions successives de sa solution, en version bêta. Le logiciel permet déjà aux archivistes de réaliser l’ensemble des opérations de base : verser, rechercher, consulter et accéder aux pièces d’archives. Le budget a également été respecté, soit 0,8 M€ en AE et CP. « Diplomatie v2 » a été déployé au MEAE et à l’interministériel suivant le calendrier prévu. Toutefois, la version 1 du portail doit encore être utilisée pour certaines fonctionnalités (0,54 M€).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 79 -->
 
 La consommation de l'axe « services mutualisés » s'établit à 3,04 M€ en AE et 2,92 M€ en CP. Les crédits ont été principalement alloués à la montée en puissance d'un atelier de génie logiciel compatible avec la priorité donnée au numérique. De plus, le ministère s’est doté d’outils de « Business Intelligence Agile » et de data-visualisation. Au-delà de l’immense gisement ministériel stocké en base de données, l’objectif consiste à analyser et à mettre en valeur les données disponibles afin d’améliorer la qualité de service et d’initier des programmes d’intelligence artificielle.
 
@@ -2901,7 +2827,6 @@ Dix véhicules ont été achetés en 2017 par l’intermédiaire d’un marché 
 Des redéploiements de crédits, des transferts provenant de la direction des systèmes d'information et de la direction de la sécurité diplomatique ainsi que des engagements d'AE sur des tranches fonctionnelles ont financé des travaux de câblage au Quai d’Orsay, des travaux de rénovation menés dans l’aile des gardes au Quai d’Orsay et la réalisation de diagnostics sur l'amiante.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### INFORMATIQUE
 
@@ -2942,7 +2867,6 @@ Les dépenses indiquées ci-dessus correspondent principalement à des aides pon
 Les montants de consommation corrigés s'élèvent  à 260 975 211 € en AE et 256 803 696 € en CP.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 81 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2987,7 +2911,6 @@ Les montants votés en LFI ont été complétés par des ressources issues des f
 - attribution de produits 01-2-3-00001 « produits des recettes au titre de la location d'immeubles diplomatiques et consulaires à l'étranger ». En 2017, le fonctionnement des ambassades a bénéficié de 0,49 M€ qui ont été affectés à la prise en charge de dépenses d'entretien immobilier.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les moyens des missions diplomatiques peuvent également être augmentés des recettes obtenues au titre de la valorisation du patrimoine immatériel de l’État, notamment la mise à disposition des résidences, qui donne lieu à l'ouverture de crédits au titre de l'attribution de produits 01-2-3-447 créée à cet effet. En 2017, 0,77 M€ ont été consommés au titre de l'ADP 447 pour des dépenses relevant du périmètre fonctionnement des ambassades. Au cours de la gestion 2017, la fluctuation du prix du pétrole et la situation de change favorable de l’euro ont permis des redéploiements sur les enveloppes allouées au fonctionnement des ambassades et de la centrale.
 
@@ -3024,7 +2947,6 @@ Cette dépense a été contenue et s’établit à un niveau proche de l’anné
 Cette ligne finance le déploiement des outils de mobilité (tablettes et téléphones portables sécurisés) et la nécessité de sécuriser et de renforcer les liaisons internet des postes nécessaires au bon fonctionnement d'applications en ligne (Diplomatie, France Visa) utilisant la dématérialisation des documents.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 83 -->
 
 ### IMMOBILIER A L’ÉTRANGER
 
@@ -3064,7 +2986,6 @@ En 2017, 2008 mouvements d'agents ont été financés. Les frais de mutation se 
 - la prise en charge d’un forfait de fret pour les volontaires internationaux (dans la limite de 150 kg) : 0,61 M€
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les principaux facteurs affectant cette consommation sont le nombre d’agents mutés, la composition de leur famille, les pays d’affectation et l’évolution des coûts de transport.
 
@@ -3099,7 +3020,6 @@ Les dépenses de fonctionnement en sécurité passive des postes concernent le r
 Les crédits affectés sur cette ligne financent essentiellement les missions de longue durée de gardes de sécurité « Police et Gendarmerie » affectés en mission de renfort dans les postes diplomatiques et consulaires particulièrement exposés. À ces missions de renfort s’ajoutent des missions d’audit et des missions ponctuelles mises en place dans les postes pour les chefs de sécurité opérationnelle et les correspondants « Sûreté ». La consommation des crédits se répartit pour 74 % au titre des indemnités journalières et autres frais et, pour 26 %, au titre de prestation voyages. Ces missions de renfort temporaire dans les postes sont indispensables pour ajuster les dispositifs de sécurité face à une crise.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 85 -->
 
 ### Frais de déménagements des gendarmes
 
@@ -3144,7 +3064,6 @@ La dotation pour l’entretien lourd à l’étranger, en augmentation de 5 M€
 La consommation de l'activité, qui s’est élevée à 10,45 M€ en AE et 9,80 M€ en CP (contre 5,82 M€ en AE et 5,78 M€ en CP en 2016), a permis de mener à bien près de 340 opérations au cours de l’exercice pour des montants variant de quelques centaines d’euros à 0,66 M€ pour des travaux de rénovation à l’ambassade de France à Lisbonne. Les interventions comprennent des opérations de mises en conformité du bâti et des réseaux, de rénovations techniques et travaux d’étanchéité, de rénovation et renforcement des enceintes et clôtures, de réfection des voiries, de réfection ou réaménagement des espaces d’accueil, de réception, de logement ou de travail, ainsi que de maintenance ou remplacement des équipements techniques lourds.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 La réalisation des opérations à l’étranger est soumise à de multiples difficultés, d’autorisations et d’approvisionnement, qui peuvent entraîner des retards s’imposant au ministère. Des travaux ont donc été reportés à 2018 malgré une reprogrammation dynamique mise en œuvre quand il devenait apparent que le calendrier d’une opération ne pourrait pas être respecté pour un achèvement dans l’année comptable (plus de 50 nouvelles opérations programmées en cours d’année en substitution d’opérations de la programmation initiale qui étaient bloquées).
 
@@ -3227,7 +3146,6 @@ Les dépenses d’investissement sont relatives à l’entretien et au remplacem
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2017 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 87 -->
 
 Achat de véhicules blindés Ces dépenses sont réparties ainsi :
 
@@ -3236,7 +3154,6 @@ Achat de véhicules blindés Ces dépenses sont réparties ainsi :
 - achat de véhicules neufs auprès de l’UGAP et hors marché (trois véhicules acquis en procédure d’urgence pour la Libye) : 17 véhicules ont fait l’objet de quatre commandes au cours de la gestion 2017 pour un montant total de 3,32 M€ en AE et 4,09 M€ en CP.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p088-t138 pages=88 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3260,7 +3177,6 @@ Les dépenses indiquées ci-dessus relèvent d’activités pour lesquelles le t
 Les dépenses indiquées ci-dessus relèvent d’activités pour lesquelles le titre 3 est majoritaire. Elles concernent principalement des dépôts de cautions relatifs à des baux immobiliers ou des locations de matériels.
 
 <!-- p. 89 -->
-<!-- entete-page: PROGRAMME 185 -->
 
 # Diplomatie culturelle et d'influence
 
@@ -3277,7 +3193,6 @@ Les dépenses indiquées ci-dessus relèvent d’activités pour lesquelles le t
 <!-- /sommaire -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3308,7 +3223,6 @@ Ce réseau de qualité, unique à l'échelle internationale, est un atout préci
 La promotion de la langue française dans le monde constitue un axe majeur tout autant qu'une politique transversale de la diplomatie culturelle et d’influence de la France. Mise en œuvre en particulier par le réseau culturel français à l’étranger, composé de 98 instituts français et leurs 132 annexes, et de plus de 800 Alliances françaises dont 388 conventionnées avec le MEAE (c'est à dire bénéficiant d’un soutien financier ou de mises à disposition de personnel), la politique de promotion de la langue française dans le monde permet la formation, hors réseau des établissements scolaires français, d'environ un million d’apprenants de français.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 91 -->
 
 L'action des établissements scolaires français à l'étranger et du réseau culturel est aujourd'hui complétée par une politique dynamique en faveur du développement des sections bilingues francophones dans les systèmes scolaires étrangers. L’essor du LabelFrancÉducation et la structuration d'un véritable réseau complémentaire de celui des établissements français se sont ainsi confirmés en 2017. Alors que fin 2013, le réseau LabelFrancÉducation comprenait 32 établissements dans 9 pays, il compte depuis juillet 2017 209 établissements dans 44 pays. Le travail mené avec les postes diplomatiques de la zone Afrique du Nord/Moyen-Orient, qui présente le plus grand contingent d’établissements labellisés, continue de porter ses fruits. L’extension en Amérique du Sud et en Europe se confirme. La dernière campagne se caractérise aussi par une implantation dans des pays émergents comme la Chine et l’Inde. Dans la continuité du forum mondial des établissements LabelFrancÉducation de 2016, le MEAE a organisé, en partenariat avec l’AEFE, le centre international d’études pédagogiques (CIEP), l’Institut français, TV5MONDE, le premier forum régional des établissements LabelFrancÉducation au Caire en avril 2017 pour les établissements de la région Afrique du Nord et Moyen-Orient.
 
@@ -3323,7 +3237,6 @@ La promotion du français dans la vie économique internationale se poursuit. Ou
 Les grands objectifs de notre politique sont le soutien à l’internationalisation de notre enseignement supérieur pour accroître son attractivité et attirer un nombre croissant d'étudiants de qualité qui seront les cadres de leur pays demain, et d'assurer l'excellence de la recherche française en facilitant les coopérations internationales. Cette politique sert les intérêts de notre économie et contribue à notre influence et à la réalisation de nos objectifs en matière d'aide au développement.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 La France a reculé en 2016 à la 4eplace mondiale en termes d'accueil des étudiants internationaux, derrière les États-Unis, le Royaume-Uni, l’Australie et devant l'Allemagne et la Russie. Des efforts sont donc déployés par nos postes, en partenariat avec l'agence Campus France et les établissements supérieurs français, pour accroître notre attractivité. Ils ont permis, en 2017, l'augmentation du nombre d'étudiants étrangers accueillis en France de 4,6 % (323 900 étudiants étrangers présents en France), dans un contexte de très forte concurrence internationale. Pour ce faire :
 
@@ -3344,7 +3257,6 @@ De façon notable, la subvention à l'université franco-allemande (UFA) a été
 Dans le domaine scientifique, le ministère a poursuivi les programmes de prise en charge de la mobilité de chercheurs, en particulier les partenariats Hubert Curien (PHC). Leur objectif est d’amorcer des coopérations pérennes, susceptibles d’obtenir d’autres financements français, européens ou internationaux. Le MEAE s’est attaché à consolider le continuum université-recherche-innovation-entreprise, par exemple avec l’élargissement de ces programmes de mobilité aux stages cofinancés de recherche en entreprise (Canada, Allemagne). Le financement des instruments de partenariat, essentiellement des aides à la mobilité internationale d’étudiants et de chercheurs, a été maintenu. Les programmes thématiques régionaux en Amérique latine et en Méditerranée ont permis de créer de nouveaux partenariats de long terme entre organismes français de recherche et d’enseignement supérieur et leurs homologues étrangers. Des programmes régionaux de coopération de recherche sont aussi en cours de création en Europe afin d'encourager la participation d'équipes françaises au programme cadre européen pour la recherche et l'innovation (PCRI), en complément des PHC déjà existants. Ces efforts contribuent à maintenir la place de la France au cœur des réseaux qui sont en pointe sur les sciences du vivant, les sciences et technologies de l’information et de la communication, les nanotechnologies et les sciences de la terre et de l’environnement, en associant systématiquement entreprises et pôles de compétitivité.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 93 -->
 
 - La préservation du patrimoine et la lutte contre le trafic illicite des biens culturels
 
@@ -3363,7 +3275,6 @@ Dans un contexte mondialisé très concurrentiel, l’action du MEAE en faveur d
 Le MEAE assure, par ailleurs, le suivi des coopérations culturelles bilatérales et favorise la signature d’accords renforçant la mobilité, les échanges et les coproductions artistiques. Il suit également en lien avec l’Institut français et les postes concernés le développement de projets culturels à portée politique. Le « Louvre Abou Dhabi », dont l’ouverture en 2017 a été accompagnée d’un programme culturel franco-émirien d’envergure, ou encore l'invitation d'honneur de la France à la foire du livre de Francfort en ont été les exemples les plus marquants en 2017. Le ministère participe en outre au développement d’une stratégie culturelle au niveau européen en développant des projets culturels avec le réseau européen « European union national institutes for culture » (EUNIC) dont il assure actuellement la vice-présidence avant d'en prendre la présidence en juin 2018.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 Opérateur pivot de la politique culturelle extérieure de la France placé sous la tutelle du MEAE et du ministère de la culture, l’Institut français (IF) intègre dans sa programmation annuelle les priorités de la stratégie culturelle et d’influence définies par le gouvernement. L'IF est chargé de soutenir le réseau en répondant notamment à trois enjeux stratégiques : promouvoir une image innovante de la France en contribuant à une meilleure connaissance à l'international des industries culturelles et des créateurs français ; contribuer à la promotion de la langue, des savoirs et de la pensée française dans le monde ; aider à l’attractivité des talents et des projets innovants, et à l'exportation de nos productions culturelles et notre expertise en assurant notamment la présence française lors d'événements de renommée internationale. Dans ce cadre, l’Institut apporte son appui à un certain nombre de grands événements organisés par le réseau culturel à l’étranger tels que par exemple le festival « Bonjour India » en Inde, le tandem Paris-Madrid ou les rencontres de Bamako dans le domaine de la photographie contemporaine.
 
@@ -3378,7 +3289,6 @@ Enfin, l’Institut français a poursuivi sa politique à destination des profes
 Le programme 185 finance des tickets d'entrée dans des plates-formes thématiques qui servent de levier pour faire valoir les positions françaises, comme des actions de présentation de l’approche française lors des débats sur ces sujets dans les enceintes internationales et auprès des pays partenaires (participation à des forums, campagnes de mobilisation sur les problématiques environnementales, formations, etc.). Ces actions permettent de diffuser les orientations stratégiques françaises en matière d'aide publique au développement (APD) ainsi que les projets et les programmes opérationnels de ce champ, en lien avec les acteurs de la société civile et les organisations internationales pertinentes.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 95 -->
 
 - La diplomatie d'influence s'appuie également sur le réseau de coopération et les opérateurs
 
@@ -3401,7 +3311,6 @@ Le directeur général, M. Christophe LECOURTIER, a proposé avant la fin 2017 c
 En termes de contenu, la réforme du dispositif de soutien à l’export vise un rapprochement de la réalité des territoires et des besoins des entreprises, en le rendant plus simple, plus accessible, notamment aux PME/ETI, et plus efficace, en regroupant l’ensemble des acteurs au sein d’une « Team France export ». Pour cela, un guichet unique en région est conçu, lequel donne aux régions un rôle central en matière d’appui à l’export et adossé à la nouvelle compétence générale en matière de développement économique ressortant de la loi NOTRe.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 Les régions ont vocation à assurer le co-pilotage de la réforme aux côtés de l’État et pourront s’appuyer sur l’opérateur Business France et les chambres de commerce pour proposer une expertise et des ressources aux entreprises. Par conséquent, il n’est pas prescrit de modèle unique et chaque région est à même de bâtir le dispositif qu’elle juge le plus pertinent sur son territoire, en liaison avec Business France, dont la vocation est d’assurer la cohérence du dispositif d’un bout à l’autre de la chaîne de l’export afin de garantir le même standard d’exigence et de qualité, quel que soit le point d’entrée territorial de l’entreprise. Le guichet unique de l’export est bâti avec la vocation d’être adapté dans chaque région à partir de 2018. Il vise à regrouper tous les acteurs de l’export - chambres de commerce et d’industrie, Business France, agences régionales de développement, sociétés d’accompagnement et de commerce international, mais aussi acteurs du financement export, autour de Bpifrance et des opérateurs privés - dans une logique de mobilisation coordonnée en fonction des besoins des entreprises. Le guichet unique de l’export repose ainsi sur (i) une plate-forme de solutions, (ii) une connaissance partagée des marchés et (iii) un dispositif simplifié à l’étranger.
 
@@ -3414,7 +3323,6 @@ Sur le plan de l’attractivité du territoire, les actions de notoriété ont �
 Enfin, le ministère, sur la base des orientations décidées en comités interministériels présidés par le Premier ministre, pilote la mise en œuvre de la politique en matière de promotion du tourisme. À ses côtés, l’opérateur Atout France promeut la qualité de l'offre touristique dans les hébergements, la restauration, l'accueil des touristes et les prestations annexes. Au total, environ 3 500 actions de promotion de la destination France ont été menées dans 70 pays en 2017. Dans une démarche partenariale, Atout France a également mis en place des clusters de promotion - au nombre de dix en 2017 - permettant de regrouper des adhérents du GIE dans le cadre d'une approche collective concernant une destination, une filière de produits ou une cible de clientèle, à travers la mise en place de plans d'actions. Les segments touristiques abordés sont les suivants : tourisme d’affaires, tourisme de ville, tourisme littoral, tourisme d’outre-mer, tourisme de pleine nature, œnotourisme, tourisme de patrimoine et culture, tourisme de spiritualité, tourisme de bien-être, tourisme de naturisme. A la demande de l’État, Atout France s’est également engagé dans les candidatures et l’accompagnement de grands événements, favorisant l’attractivité de la destination, organisés en France et à l’étranger tels que le Tour de France, JO2024, Ryder Cup 2018, Goût de/Good France, Best of France, etc.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 97 -->
 
 En outre, en 2017, Atout France a poursuivi la mise en œuvre le plan de relance de la destination pour lequel le gouvernement lui a alloué un fonds d’urgence de 10 M€ entre 2016 et 2017. D’un montant global de 19 M€ grâce aux partenariats générés avec les collectivités et les entreprises, ce plan s’est concentré en priorité sur les marchés les plus porteurs (Europe, États Unis, Chine, Japon) et sur des actions marketing digitales visant à toucher directement les visiteurs. Ces nombreuses actions supplémentaires ont contribué à ce que la destination France renoue avec la croissance, la fréquentation étrangère de 2017 (près de 89 M de touristes étrangers) dépassant le niveau d’avant crise.
 
@@ -3435,7 +3343,6 @@ En outre, en 2017, Atout France a poursuivi la mise en œuvre le plan de relance
 ### INDICATEUR 3.1 Dynamisation des ressources externes
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3472,7 +3379,6 @@ Sous-indicateur 1.1.3 « Nombre d’heures-élèves de cours de langue des étab
 Sources des données : MEAE/DGM/Services de coopération et d’action culturelle  - enquête annuelle Ce sous-indicateur complète le sous-indicateur « Nombre d’élèves inscrits aux cours de langue dans les établissements culturels français » en permettant de mettre en parallèle le nombre d’heures de cours dispensées à celui des inscriptions. La levée de l’indicateur est effectuée via une collecte d’indicateurs auprès des postes du réseau de coopération et d’action culturelle à l’étranger. Afin de maintenir le même périmètre de comparaison, les valeurs manquantes sont remplacées par la dernière valeur connue. On note une nette amélioration des remontées en matière de fiabilité au fil des années. Périmètre : Établissements à autonomie financière pluridisciplinaires (EAF) et Alliances françaises « conventionnées » (AF).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 99 -->
 
 Sous-indicateur 1.1.4 « Nombre de candidats aux certifications et tests de langue française »
 
@@ -3509,7 +3415,6 @@ Le LabelFrancÉducation répond à la nécessité de :
 - diversifier et compléter notre présence éducative déjà forte due à notre réseau scolaire d’enseignement français homologué.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Le LabelFrancÉducation est attribué par le MEAE après avis d’une commission interministérielle annuelle qui réunit le MEAE, le ministère de l'éducation nationale, l’Agence pour l’enseignement français à l’étranger (AEFE), la mission laïque française (MLF) et l’Institut français.
 
@@ -3540,7 +3445,6 @@ A l’inverse, la zone Asie, en recul en 2016, est parvenue à redresser la cour
 Les certifications et diplômes de français conçus et gérés administrativement par le centre international d’études pédagogiques (CIEP) et la chambre de commerce et d’industrie Paris Île-de-France (CCIPidF) contribuent à la promotion et à la valorisation de l’expertise française en matière d’enseignement et d’apprentissage du français. Ils s’intègrent à la stratégie de coopération linguistique et éducative des postes. Les certifications accompagnent l’essor d’un enseignement bilingue de qualité, à travers le LabelFrancÉducation notamment, la mobilité étudiante, l’offre de formation au français professionnel et la professionnalisation des enseignants de et en français.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 101 -->
 
 Produits haut de gamme répondant aux standards internationaux de l’enseignement des langues, les certifications de langue française permettent de renforcer l’attractivité des centres de langue des Instituts français et des Alliances françaises et participent ainsi à l’amélioration de leurs résultats en terme d’autofinancement.
 
@@ -3572,7 +3476,6 @@ En 2017, la version espagnole de l’application a été lancée. Les utilisateu
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Commentaires techniques
 
@@ -3611,7 +3514,6 @@ Sous-indicateur 2.2.2 « Pourcentage de bacheliers étrangers issus de l’ensei
 Sources des données : MEAE/DGESIP Les élèves de terminale des lycées français de l’étranger participent à la procédure d’admission dans l’enseignement supérieur français sur le portail national « Parcoursup » (ex-APB, admission post baccalauréat). Celui-ci repose sur un traitement informatisé des candidatures et permet une analyse fine de l'information et un suivi des candidatures durant toute la campagne (de janvier à septembre). Pour mémoire, la réponse des candidats (acceptation définitive) sur APB est déclarative, les candidats procèdent ensuite à leur inscription auprès de l’établissement choisi. Les données remontées ci-dessus sont tirées de la campagne APB 2017 et de l’enquête orientation réalisée par le service orientation et enseignement supérieur de l’AEFE.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 103 -->
 
 Sous-indicateur 2.2.3 « Nombre d’étudiants étrangers inscrits en Master et Doctorat de l’enseignement supérieur français » Sources des données : MEAE et enquête « Système d’information sur le suivi de l’étudiant » (SISE) de la direction de l’évaluation, de la prospective et de la performance du ministère de l'éducation nationale (DEPP/MEN).
 
@@ -3646,7 +3548,6 @@ Le rapport sur l’internationalisation de l’économie française en 2017 a é
 Sous-indicateur 2.2.2 « Pourcentage de bacheliers étrangers issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire » Le portail APB (admission post baccalauréat) intégrait en 2017 plus de 13 000 formations accessibles après le baccalauréat. Le nombre de bacheliers du réseau s’élevait à 16 385 en 2017, dont 9 804 étrangers. Parmi ces bacheliers, 11 755 ont participé à APB (soit un taux de 69 %). Il ressort de la campagne d’admission 2017 que 4 025 bacheliers étrangers ont accepté une proposition d’admission sur APB. Il convient d’additionner à ces indicateurs les données d’admissions aux formations hors APB qui conservent un recrutement particulier et demeurent très attractives pour les élèves du réseau. Il s’agit notamment de Sciences Po Paris, des instituts d’études politiques en région, de l’université Paris Dauphine et de la plupart des écoles de commerce après bac. L’Agence pour l'enseignement français à l'étranger (AEFE) dénombre 360 bacheliers étrangers scolarisés dans ces formations à la rentrée 2017. Au total, le taux d’attractivité de l’enseignement supérieur français auprès des bacheliers étrangers s’élève à 45 % en 2017, soit 4 358 élèves étrangers. On constate ainsi une reprise de l’attractivité de l’enseignement supérieur de la France.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### Sous-indicateur 2.2.3 « Nombre d’étudiants étrangers inscrits en Master et Doctorat de l’enseignement supérieur français »
 
@@ -3657,7 +3558,6 @@ La France est aujourd’hui la 4e destination mondiale des étudiants internatio
 Les événements de 2015 et de 2016 ont fortement pesé sur la fréquentation touristique étrangère en France. Un recul de fréquentation de 2 millions de touristes a été observé en 2016 pour l’ensemble du territoire national. L’État a mis en place un plan de relance ambitieux en 2017 : forces de l’ordre supplémentaires, fonds d’urgence exceptionnel de 10 millions d’euros pour la promotion du tourisme, mobilisation du réseau diplomatique, etc. Ces mesures ont permis plus qu’un simple rattrapage par rapport à 2015 et 2016. La cible de 90,2 millions de touristes pourrait cependant ne pas être atteinte mais la prévision révisée devrait en revanche être dépassée. Il est également  à souligner que les recettes touristiques ont été supérieures aux prévisions et cibles.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 105 -->
 
 ### OBJECTIF N° 3
 
@@ -3699,7 +3599,6 @@ Sous indicateur 3.1.3 « Taux d’autofinancement des établissements à autonom
 Source des données : données MEAE/états comptables consolidés des EAF pluridisciplinaires Périmètre : suite à la fusion SCAC-EAF, les établissements culturels sont désormais des établissements à autonomie financière pluridisciplinaires (EAF). La liste de l’arrêté de 1999 est mise à jour chaque année. Les IFRE (Instituts français de recherche à l’étranger) et les Alliances françaises ne sont pas dans le périmètre de cet indicateur.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Mode de calcul : Numérateur : total des produits (classe 7 du compte de résultat consolidé) hors dotations de fonctionnement et d’intervention versées par le MEAE. Dénominateur : total des charges (classe 6 du compte de résultat consolidé).
 
@@ -3730,7 +3629,6 @@ Mais cette évolution repose également sur des raisons conjoncturelles (dévalu
 Une partie des activités d’influence des établissements culturels n’ayant pas vocation à être autofinancée et cette amélioration du taux d’autofinancement en 2017 reposant en partie sur des raisons conjoncturelles, il convient par précaution de conserver pour 2018 le tendanciel de 69 %.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 107 -->
 
 ### Sous-indicateur 3.1.4 « Part du partenariat dans le budget d’Atout France »
 
@@ -3741,7 +3639,6 @@ Grâce à ce soutien très significatif, Atout France a pu générer 9 M€ de p
 La part de partenariats dans l’activité 2017 d’Atout France est par conséquent particulièrement élevée, à 61 % (en forte augmentation par rapport au réalisé en 2016, 52 % et 2015, 48,5 %), ce qui témoigne du nombre très important d’opérations menées par le GIE en 2017, et du volume de recettes générées dans le cadre de la relance de la destination France.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3774,7 +3671,6 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
 <!-- tableau id=p109-t256 pages=109 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -3803,7 +3699,6 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3854,7 +3749,6 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 111 -->
 
 <!-- tableau id=p111-t237 pages=111 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3895,7 +3789,6 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3938,7 +3831,6 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 113 -->
 
 <!-- tableau id=p113-t138 pages=113 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -3986,7 +3878,6 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4039,7 +3930,6 @@ Entre 2016 et 2017, le programme a connu une baisse des crédits HT2 d’environ
 [^845]: 845 402
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
 Le passage du PLF 2017 à la LFI 2017 tient compte des amendements parlementaires ouvrant 2 663 038 € au titre du dispositif de la réserve parlementaire (crédits hors T2 en AE et en CP). Ainsi, le montant des crédits LFI 2017 HT2 du programme 185 s’élève à 639 856 400 € en AE et en CP.
 
@@ -4088,7 +3978,6 @@ Par ailleurs, le programme a reçu deux virements :
 - du programme 105, à hauteur de 160 000 €, pour la construction d’une antenne de l’Institut français à Ho Chi Minh Ville ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - du programme 151, à hauteur de 5 300 000 €, pour financer la contribution du MEAE au fonds ALIPH (5 M€) et amorcer le programme de bourses issu de l’initiative « Make Our Planet Great Again » (MOPGA) pour un montant de 0,3 M€.
 
@@ -4128,7 +4017,6 @@ Une fongibilité asymétrique du titre 2 vers le hors titre 2 a eu lieu en 2017 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 117 -->
 
 <!-- tableau id=p117-t126 pages=117 -->
 - **Unité** : (en ETPT)
@@ -4177,7 +4065,6 @@ La consommation d’ETPT 2017 (790 ETPT) tient compte du transfert en gestion de
 Il n’est pas possible de répartir de façon prévisionnelle les personnels relevant de la catégorie G3 « CDD et volontaires internationaux » et ceux de la catégorie G4 « militaires » entre administration centrale et services à l’étranger. Ils sont donc inscrits par défaut dans la rubrique « Autres » en LFI.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p118-t136 pages=118 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -4246,7 +4133,6 @@ La dépense au titre des allocations pour perte d’emploi se sont élevées sur
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 119 -->
 
 Le socle de l’exécution 2016 hors CAS pensions a fait l’objet des retraitements suivants :
 
@@ -4277,7 +4163,6 @@ La ligne « Autres » regroupe les autres facteurs explicatifs de variation de l
 Par ailleurs, la moindre dépense découlant de la mise en oeuvre de l'indemnité dégressive, qui s'est substituée à l'indemnité exceptionnelle aux termes du décret n°2015-492 du 29 avril 2015, s'élève à -1,61 M€ pour le ministère et -0,1 M€ pour le programme 185.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p120-t136 pages=120 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4308,7 +4193,6 @@ S’agissant des catégories d’emplois G2 et G4 on observe des coûts d’entr
 Concernant la catégorie G5, la différence entre les coûts entrants sortant s’explique par la requalification des fonctions occupés par les ADL,
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 121 -->
 
 <!-- tableau id=p121-t135 pages=121 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4346,7 +4230,6 @@ OASIS est un moteur de recherche, développé par le MEAE, pour aider les gestio
 Les bourses du gouvernement français structurées par le réseau de coopération et d’action culturelle, puis mises en œuvre par l'opérateur Campus France, sont programmées et consommées sur les actions 02, 03 et 04 du programme 185, pour un montant total de 42,35 M€ (y compris les bourses Eiffel et stagiaires Français Langue étrangère).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 A ces crédits, s’ajoutent :
 
@@ -4411,7 +4294,6 @@ Amérique
 Les principales disciplines étudiées par les boursiers du gouvernement français sont l’ingénierie et l’informatique (24,3 %), les sciences dures (20,2 %), suivies par les langues et la formation des enseignants (17,4 %) , les sciences humaines et sociales (15,4 %), le droit et l’administration publique (13,9 %), et enfin le management (8,8 %).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 123 -->
 
 ## Répartition des boursiers par discipline (hors AEFE)
 
@@ -4482,7 +4364,6 @@ Une première simplification du dispositif en 2016 a permis d’en améliorer l�
 1Calcul en considérant tout mois commencé comme entier
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 La recherche de partenariats avec le secteur privé s’est poursuivie en 2017, notamment à travers le dispositif « Quai d’Orsay/Entreprises ». Ce programme regroupe l’ensemble des bourses cofinancées par des entreprises, le ministère ou les postes diplomatiques. Le partenariat avec Total a permis l’accueil de 43 boursiers en 2017 (19 Angolais, 16 Yéménites, 3 Nigérians, 2 Irakiens, 2 Indonésiens, 1 Émirati), qui poursuivent des études en France, financés par des bourses longues de 5 à 6 ans pour 22 d’entre eux (2 à 4 ans d’études financées pour les autres). A l’issue de leurs études, une embauche peut leur être proposée dans les filiales locales de l’entreprise.
 
@@ -4515,7 +4396,6 @@ A ce montant s’ajoutent des crédits versés par les postes à des programmes 
 A la suite des décisions prises dans le cadre du comité 2017 des subventions, 41 dossiers de subventions ont été instruits en administration centrale (dont un dossier concernant des délégations aux postes à présence diplomatique) sur le programme 185 pour un montant de 6 738 863,50 € en AE et en CP.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 125 -->
 
 Le montant des subventions accordées varie de 1 000 € à 442 500 €. Le coût moyen s’élève à 151 634 €. Peuvent être cités parmi les bénéficiaires :
 
@@ -4562,7 +4442,6 @@ Par ailleurs, 1,7 M€ ont été attribués au titre des allocations archéologi
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p126-t161 pages=126 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4598,7 +4477,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 127 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4607,7 +4485,6 @@ En 2017, 602 M€ de crédits de paiement qui ont été consommés, dont 5,7 M�
 Le solde des engagements ouverts non couverts par des paiements au 31 décembre 2017 s’élève à 457 168 € (et non 522 375 € comme indiqué dans le tableau ci-dessus ; la différence s'explique par une anomalie existant dans la restitution de référence de l'échéancier de paiement qui ne comptabilise pas les pièces de versement d’avance et de récupération d’avance créées sur les gestions 2011 à 2015), dont la totalité correspond à des crédits de paiement 2017 au titre des restes à payer et charges à payer (pour des dépenses ou des marchés mis en œuvre tardivement).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4658,7 +4535,6 @@ Le montant LFI indiqué inclut les réserves parlementaires votées sur cette ac
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 129 -->
 
 <!-- tableau id=p129-t140 pages=129 -->
 - **Titre** : Animation du réseau
@@ -4708,7 +4584,6 @@ Les crédits relatifs à l’appui logistique (anciennement appelé « Soutien �
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p130-t152 pages=130 -->
 - **Titre** : Après retraitement des erreurs d’imputation entre titres et activités, la consommation s’établit comme suit :
@@ -4770,7 +4645,6 @@ La différence entre le montant prévu en LFI et le montant de consommation corr
 La dépense imputée par erreur sur cette rubrique correspond à une dépense d’appui logistique.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 131 -->
 
 <!-- tableau id=p131-t162 pages=131 -->
 - **Titre** : ACTION N° 02 Coopération culturelle et promotion du français
@@ -4826,7 +4700,6 @@ Le détail figure dans la partie « Opérateurs ».
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p132-t152 pages=132 -->
 - **Titre** : Après retraitement des erreurs d’imputation entre titres et activités, la consommation s’établit comme suit :
@@ -4876,7 +4749,6 @@ Transferts aux collectivités territoriales
 La consommation de 10 070 € sur cette catégorie correspond à des dépenses relevant de l'activité « Autres crédits d'interventions des postes » de la même action.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 133 -->
 
 Transferts aux autres collectivités
 
@@ -4935,7 +4807,6 @@ Le réseau des alliances françaises contribue largement à l’action culturell
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 La sur-consommation de cette ligne par rapport à la LFI s’explique essentiellement par la priorité accordée par les SCAC aux dépenses en matière  de coopération culturelle et linguistique par rapport à la prévision initiale. Par ailleurs, la suppression de l’activité « Autres crédits d’intervention » sur l’action 3 a conduit les postes et les directions d’administration centrale à imputer les dépenses relevant des objectifs de développement durable (anciennement « Enjeux globaux ») majoritairement sur l’action 2. En outre, le ministère de la culture a transféré 0,336 M€ au MEAE pour les travaux de reconstruction de l’église de Sainte-Marie du Suffrage à L’Aquila. Sur ces crédits, le ministère verse des subventions ou des contributions à des associations ou organismes, opérant dans les domaines culturel, audiovisuel et linguistique :
 
@@ -4968,7 +4839,6 @@ Après retraitement des erreurs d’imputation, le montant d’exécution retenu
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 135 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5026,7 +4896,6 @@ Cette rubrique correspond aux crédits versés à Campus France au titre des bou
 Cette rubrique correspond aux crédits versés à Campus France au titre des échange d’expertise mises en œuvre par les SCAC et par l’administration centrale. Les échanges d’expertise et échanges scientifiques mis en œuvre directement par les postes figurent également dans cette rubrique. Transferts aux entreprises
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 La dépense imputée par erreur sur cette rubrique (1 770 €) correspond à une dotation aux EAF.
 
@@ -5084,7 +4953,6 @@ Après rectification des imputations budgétaires, le montant d’exécution ret
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 137 -->
 
 <!-- tableau id=p137-t140 pages=137 -->
 - **Titre** : Dotation de fonctionnement aux IFRE
@@ -5147,7 +5015,6 @@ En outre une dépense de 0,62 M€ relevant de la rubrique « Bourses » a été
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Cette rubrique correspond aux crédits versés à Campus France au titre des bourses du gouvernement français (dont les bourses Eiffel) mises en œuvre par les SCAC et par l’administration centrale, ainsi qu’aux bourses Excellence Major gérées par l’AEFE (3,5 M€). Par ailleurs, les SCAC participent au financement de programmes de bourses parmi lesquels peuvent être cités les programmes Brafitec au Brésil (0,21 M€), ou les bourses Fullbright (0,43 M€). En ce qui concerne les projets nouveaux, peut être également cité à titre d’exemple le soutien, à l’initiative du SCAC de N’Djamena, au développement d’un cycle Master en ingénierie électrique et mécanique par le biais de distribution de bourses de doctorat délivrées à l’issue du Master et de mise en œuvre d’accords inter universitaires avec des universités françaises partenaires du projet.
 
@@ -5175,7 +5042,6 @@ En 2017, le MEAE a financé la mise en œuvre de nombreux instruments de partena
 Ces actions de coopération permettent aux équipes de chercheurs de s'inscrire dans un cadre international, leur ouvrant la voie à des programmes plus substantiels au plan financier : en France, ceux de de l'Agence nationale de la recherche (ANR) ou des établissements de recherche ; au niveau européen, le programme-cadre H2020. Ces programmes sont particulièrement appréciés de nos pays partenaires qui les cofinancent le plus souvent, sur la base d'arrangements administratifs intergouvernementaux. Ces crédits sont mis en œuvre par Campus France. Il faut y ajouter les programmes scientifiques et de recherche industrielle soutenus localement par les SCAC des ambassades, en particulier le centre franco-indien pour la promotion de la recherche avancée en Inde (CEFIPRA), qui a bénéficié d'une subvention d'un montant de 1,55 M€ en 2016, ou encore le comité français d’évaluation de la coopération universitaire et scientifique avec le Brésil (COFECUB) soutenu à hauteur de  650 K€. On peut enfin ajouter le programme de coopération scientifique franco-colombien ECOS Nord (150 projets cofinancés jusqu’à présent, principalement avec l’Agence colombienne), pour lequel le comité bilatéral a financé 7 projets en 2017 pour un montant de 260 K€.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 139 -->
 
 ### Transfert aux entreprises
 
@@ -5236,7 +5102,6 @@ En outre, les crédits de coopération universitaire contribuent aux activités 
 - le comité international de coordination pour la sauvegarde et le développement du site d’Angkor (28 000 €), à côté de la coopération menée via un FSPI (fonds de solidarité pour les projets innovants, les sociétés civiles, la francophonie et le développement humain) mis en œuvre sur le programme 209 ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - l’institut des Amériques (70 000 €) qui, en tant que partenaire de la fondation UE-LAC, contribue à renforcer l'espace euro-latino-américain de l'enseignement supérieur et de la recherche et à mettre en valeur les dispositifs de coopération et l'expertise française en Amérique latine.
 
@@ -5274,7 +5139,6 @@ La sur-consommation de crédits sur cette rubrique provient notamment de la cont
 Entièrement consacrée à l’appui à la présence française scolaire dans le monde, l'action 5 assure le financement public de l’Agence pour l’enseignement français à l’étranger (AEFE), opérateur-pivot du réseau scolaire français à l'étranger.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 141 -->
 
 Hors réserve de précaution, la SCSP initiale sur l’exercice 2017 s’élevait à 387 476 372 €, crédits relatifs à la sécurisation des établissements inclus. Elle a été ramenée à 354 476 372 € suite aux annulations intervenues en juillet (décret d’avance du 20 juillet 2017), ce qui explique la sous-exécution sur cette action. Des précisions sur les conséquences de cette baisse sont décrites dans la partie « Opérateurs » de ce document.
 
@@ -5306,7 +5170,6 @@ Une dépense d’un montant de 0,7 M€ relevant de l’action 2 a été imputé
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p142-t175 pages=142 -->
 - **Titre** : ACTION N° 07 Diplomatie économique et développement du tourisme
@@ -5363,7 +5226,6 @@ Dans le cadre de l’action 7 consacrée notamment à la promotion du tourisme, 
 L’écart entre les AE et les CP s’explique par le report de 5 M€ de CP de l’exercice 2016 correspondant au versement du solde du plan d'urgence tourisme lancé en 2016 pour un montant total de 10 M€. Le montant de la SCSP, réserve de précaution déduite, est de 31 105 896 €.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 143 -->
 
 En 2017, pour la seule promotion touristique, l’opérateur a réalisé près de 3 500 actions de marketing et communication dans le monde destinées au grand public (campagnes de communications, éditions, événementiel, salons), aux professionnels (opérations commerciales, formations, etc.), et aux prescripteurs du tourisme d’affaires. Des actions spécifiques ont également ciblé la presse et les nouveaux réseaux d’influenceurs.
 
@@ -5409,7 +5271,6 @@ Ces crédits concernent principalement des dépenses d’intervention dans le do
 Une dépense de 100 000 € correspondant à des autres crédits d’intervention de l’action 7 a été imputée par erreur sur cette rubrique (cf. supra).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 ## OPÉRATEURS
 
@@ -5442,7 +5303,6 @@ Une dépense de 100 000 € correspondant à des autres crédits d’interventio
 (1) La réalisation 2016 reprend la présentation du RAP 2016. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2017 fait référence aux plafonds votés en Loi de finances initiale 2017 ou, le cas échéant, en Loi de finances rectificative 2017.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2017 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 145 -->
 
 <!-- tableau id=p145-t138 pages=145 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5465,7 +5325,6 @@ Prévision Réalisation
 Schéma d’emplois 2017 en ETP -9
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5486,7 +5345,6 @@ En 2017, l’AEFE a reçu une dotation spécifique de 14,7 M€ (avant mise en r
 L’année 2017 a été marquée par une annulation, en juillet, de la subvention pour charge de service public de l’AEFE à hauteur de 33 M€. Elle a conduit l’AEFE à adopter plusieurs mesures pour assurer la fin de gestion (anticipation de la facturation aux établissements sur 2018, report en 2018 des remboursements et versements dus aux établissements au titre de 2017). Des mesures structurelles ont été également annoncées lors du conseil d’administration de novembre 2017 visant à améliorer l'autonomie financière de l'AEFE et à rationaliser les coûts de fonctionnement de la structure.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2017 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 147 -->
 
 <!-- tableau id=p147-t157 pages=147 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5537,7 +5395,6 @@ La dotation du MEAE à l’Agence s'élève à 457,9 M€ en 2017 et comprend :
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p148-t130 pages=148 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5566,7 +5423,6 @@ Les dépenses de fonctionnement sont les plus impactées par la prise en compte 
 Pour les dépenses d'intervention, un ajustement a été effectué en cours d'exercice afin de tenir compte de la réalité de la dépense en matière de bourses scolaires et du gel de la dotation du programme 151.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2017 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 149 -->
 
 S'agissant des produits, l'écart entre la prévision et la réalisation sur les subventions de l'État s'explique par l'annulation de 33 M€ par décret en juillet 2017. Les autres produits sont conformes en exécution au budget initial avec doubles flux.
 
@@ -5626,7 +5482,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 85 714 65 275
 A l'instar du compte de résultat, les autorisations budgétaires de l'opérateur s’inscrivent dans le cadre de l’évolution de l’architecture financière et comptable de l’Agence souhaitée par le ministère de l'action et des comptes publics. Si les budgets initiaux 2017 et 2018 sont présentés hors doubles flux, le budget de l'AEFE est toutefois exécuté avec doubles flux durant une période transitoire couvrant toute l'année 2017.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 Le solde budgétaire 2017 est négatif (- 65,3 M€), aussi bien dans les services centraux (-30,6 M€) que dans les EGD (-34,7 M€). L'écart par rapport à la prévision initiale (-20,4 M€) s'explique principalement par de moindres dépenses pour les opérations immobilières (consommation d'environ 65 % des CP), les calendriers d’exécution des constructions, des rénovations et aménagements ayant été reportés pour partie. La progression des restes à payer entre le budget initial (8 M€) et l'exécution (43 M€) s'explique par les difficultés de remontées de fonds non programmées dans le budget initial, et par la temporalité de la programmation immobilière.
 
@@ -5666,7 +5521,6 @@ Le solde budgétaire 2017 est négatif (- 65,3 M€), aussi bien dans les servic
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2017 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 151 -->
 
 <!-- tableau id=p151-t124 pages=151 -->
 - **Unité** : (en ETPT)
@@ -5710,7 +5564,6 @@ Afin de s'adapter à de nouvelles missions, le GIE a conduit plusieurs chantiers
 - enfin, l'agence a engagé une véritable réflexion immobilière à partir de 2017, par la réalisation d’une étude, dans une perspective de rationalisation et d’optimisation de ses locaux et de son réseau.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p152-t144 pages=152 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5765,7 +5618,6 @@ L'écart entre les réalisations du GIE (43 881 K€) et le montant des subventi
 (1) soumis à certification du commissaire aux comptes
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2017 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 153 -->
 
 L'exécution 2017 présente un léger bénéfice pour Atout France de 953 K€ lié au montant exceptionnel des partenariats et la poursuite des efforts de gestion avec notamment une diminution des frais de personnel et de fonctionnement de 5 % par rapport au budget initial 2017.
 
@@ -5812,7 +5664,6 @@ Avertissement
 En 2017, le nombre d'ETPT s'élève à 331 (337 en 2016). Comme en 2016, la poursuite de l'effort de mutualisation de certaines fonctions par zone géographique a conduit au non remplacement de quelques personnels sortants afin de permettre une allocation de postes aux marchés cibles. 29 ETPT sont mis à disposition d'Atout France par la direction générale des entreprises. Ils sont comptabilisés dans les effectifs rémunérés par l'État par d'autres programmes.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 ### CAMPUS FRANCE
 
@@ -5863,7 +5714,6 @@ L’opérateur a poursuivi les adaptations internes entamées lors des années p
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2017 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 155 -->
 
 Le montant total des transferts du MEAE liés aux bourses et échanges d'expertise et scientifiques s'élève à 63,12 millions d'euros, soit 54,55 millions d'euros sur le programme 185 et 8,56 millions d'euros sur le programme 209.
 
@@ -5896,7 +5746,6 @@ L'écart entre les montants de la LFI 2017 et ceux de l'exécution s'explique en
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p156-t130 pages=156 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5959,7 +5808,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2017 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 157 -->
 
 <!-- tableau id=p157-t138 pages=157 -->
 - **Unité** : (en milliers d’euros)
@@ -6008,7 +5856,6 @@ Les recettes perçues par l’opérateur au titre de l’exercice 2017 sont trè
 Le solde budgétaire présente ainsi un excédent de 307 K€ au titre de l’exercice 2017, tandis que le budget prévisionnel prévoyait un solde budgétaire déficitaire de 1 407 K€. Cette inversion résulte essentiellement d’un niveau de consommation des CP inférieur de 7 % à la prévision établie au budget initial. Les encaissements réalisés sur cet exercice sont quant à eux très proches des prévisions du budget voté, avec un taux de réalisation de 99 %.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p158-t150 pages=158 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6064,7 +5911,6 @@ Campus France a pour activité principale la gestion de bourses pour différents
 (1) La réalisation 2016 reprend la présentation du RAP 2016. (2) La prévision 2017 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2017 ou, le cas échéant, en Loi de finances rectificatives 2017.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2017 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 159 -->
 
 En loi de finances initiale pour l’année 2017, l’autorisation d’emplois de Campus France s’élevait à 254 ETPT, dont 229 ETPT sous plafond et 25 ETPT hors plafond. L’exécution au 31 décembre 2017 s’établit à 218 ETPT dont 212 ETPT sous plafond et 6 hors plafond, cela représente une baisse de 4 ETPT par rapport à l’exécution de 2016. Les diminutions en termes d'ETPT et de masse salariale s'expliquent principalement du fait de deux facteurs : l'effet NORIA et le report d'embauches hors plafonds pour certains programmes européens qui ont pris du retard.
 
@@ -6103,7 +5949,6 @@ Le montant des transferts de 69 K€ correspond à des versements destinés à f
 - un transfert de 10 K€ pour le festival « Viva Villa ».
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -6165,7 +6010,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2017 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 161 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -6210,7 +6054,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 3 751 3 088
 Le solde budgétaire 2017 de l'Institut français est déficitaire de 3,1 M€. Il est le résultat d’une sous-consommation du budget 2016. Pour rappel, l’Institut français avait clôturé l’année 2016 avec une solde budgétaire excédentaire de 3 M€ et un résultant comptable de 10 M€ (problème technique du logiciel empêchant la mise en paiement de certains engagements juridiques et restes à payer dus au réseau culturel non décaissés). De ce fait, des dépenses engagées en 2016 ont donné lieu à décaissement en 2017.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p162-t150 pages=162 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6262,7 +6105,6 @@ Le solde budgétaire 2017 de l'Institut français est déficitaire de 3,1 M€. 
 L'exécution du plafond d'emplois est de 140 ETPT. Le plafond d'emplois est donc intégralement consommé. Cela s'explique par la tenue d'événements spécifiques en 2017 (exemple : foire du livre à Francfort) qui a nécessité des moyens humains supplémentaires au sein de l'Institut français.
 
 <!-- p. 163 -->
-<!-- entete-page: PROGRAMME 151 -->
 
 # Français à l'étranger et affaires consulaires
 
@@ -6278,7 +6120,6 @@ L'exécution du plafond d'emplois est de 140 ETPT. Le plafond d'emplois est donc
 <!-- /sommaire -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Français à l'étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6305,7 +6146,6 @@ La dotation du programme 151 en LFI 2017 était de 387 M€ en AE et en CP. La p
 Les crédits ouverts en 2017 ont permis, en premier lieu, l'attribution de bourses à des élèves français scolarisés dans le réseau AEFE (près des trois-quarts des crédits HT2 du programme 151). L'octroi d'allocations à certaines catégories de la population française à l’étranger demeure le second poste de dépense du programme (11 % des crédits HT2 du programme 151). La part du programme allouée aux élections était en forte hausse, compte tenu des échéances électorales en 2017.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Français à l'étranger et affaires consulaires Programme n° 151 165 -->
 
 La gestion a été marquée par plusieurs gels et annulations :
 
@@ -6338,7 +6178,6 @@ Les aménagements du réseau se sont enfin poursuivis, avec notamment la fermetu
 ### INDICATEUR 1.2 Nombre de documents délivrés par ETPT
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6369,7 +6208,6 @@ Passeports et CNIS (cartes nationales d’identité sécurisées) : Les délais 
 État civil : Le délai de transcription des actes dans le réseau est une moyenne, pondérée par les quantités traitées, des délais de transcription constatés dans les postes pilotes du contrôle de gestion. Les délais en poste sont calculés entre la date de dépôt de la demande auprès du consulat ou de la section consulaire et la date de mise à disposition des documents au demandeur. Depuis novembre 2010, les transcriptions d’actes d’état civil relevant des postes du Maghreb sont assurées par le service central d’état civil de Nantes (ainsi le SCEC traite plus d’un quart des transcriptions d’état civil qui relèvent du MEAE). Ces délais restent néanmoins calculés sur la même base que les années précédentes (postes du Maghreb exclus). Le délai d’exploitation (délivrance de copies et d’extraits d’actes) est mesuré entre la réception de la demande et l’envoi des documents, soit directement au demandeur, soit au poste consulaire compétent. Il est calculé en administration centrale dans la mesure où la majeure partie de l’exploitation des actes d’état civil destinée aux français de l’étranger y est effectuée, et que les utilisateurs n’ont pas obligation de faire transiter leur demande par les postes consulaires : ils peuvent s’adresser directement au SCEC. Les demandes dématérialisées constituent plus de 85 % des demandes d’exploitation transmises au SCEC, c’est pourquoi le périmètre de l’indicateur a été centré sur ces seules demandes.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 167 -->
 
 Visas : Le « délai moyen de délivrance des visas de court séjour » correspond à la moyenne des délais de délivrance des visas de court séjour qui ne nécessitent pas de consultation préalable (administration centrale, ministère de l’intérieur ou partenaires Schengen) établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande et la date d’édition de la vignette visa. Les délais de traitement des demandes de visas qui aboutissent à un refus ne sont pas pris en compte dans cette moyenne ; en effet, à ce jour, aucun outil ne permet de mesurer le délai écoulé entre le dépôt d’une demande de visa et la notification de refus au demandeur. L’externalisation de l’ensemble du processus de délivrance des visas par des prestataires se poursuit, depuis la prise de rendez-vous jusqu’à la biométrie, à l’exclusion des tâches régaliennes, toujours effectuées en consulat. Un plan d’action conjoint (ministère de l’Europe et des affaires étrangères/ministère de l’intérieur) a été élaboré afin d’équilibrer les objectifs de contrôle sécuritaire et migratoire et les enjeux de notre politique d’attractivité visant notamment à renforcer notre compétitivité.
 
@@ -6411,7 +6249,6 @@ L’indicateur 1.2 permet la mesure d’une productivité moyenne mensuelle.
 Avec 231 932 demandes de passeports traitées en 2017, la demande de passeports est stable comparé à 2016 où 231 352 demandes avaient été enregistrées. Le délai de délivrance est également relativement stable avec 11,7 jours en 2017, 11,5 jours en 2016, 2015 et 2014. Le délai de délivrance peut se décomposer de la façon suivante : 4,7 jours pour le délai de fabrication (comprenant outre la fabrication au sens strict, l’instruction et la validation) et 7 jours pour le délai d’acheminement des titres. Cette stabilisation du délai est à lier aux efforts d’optimisation de l’organisation des services et aux gains de productivité qui en ont découlé. Il est important de noter que ce délai semble difficilement compressible compte tenu des délais d’acheminement qui est effectué soit par la valise diplomatique soit par acheminement direct aux postes consulaires depuis l'imprimerie nationale.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### CNIS
 
@@ -6440,7 +6277,6 @@ Le nombre de documents délivrés par ETPT en exploitation d'actes est de 1 422.
 S’agissant de l’activité des services visas des postes consulaires, l’indicateur est constant après plusieurs années d'augmentation. Il s'établit ainsi à 397 visas délivrés en 2017 par ETPT. La constance de l'indicateur entre 2015 et 2017 montre que le réseau consulaire est bien adapté au flux d'activité.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 169 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6483,7 +6319,6 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6518,7 +6353,6 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 171 -->
 
 <!-- tableau id=p171-t237 pages=171 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6554,7 +6388,6 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6601,7 +6434,6 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 173 -->
 
 <!-- tableau id=p173-t150 pages=173 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -6645,7 +6477,6 @@ S’agissant de l’activité des services visas des postes consulaires, l’ind
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6696,7 +6527,6 @@ Les mouvements réglementaires suivants sont intervenus en cours de gestion :
 Par ailleurs, un virement de 5,3 M€ en AE et en CP à partir du programme 151 a été réalisé au bénéfice du programme 185, en fin de gestion. Il a permis d’honorer le paiement de la part du ministère dans la contribution interministérielle de 5 M€ à l’Alliance internationale pour la protection du patrimoine dans les zones de conflit, et de lancer le programme « Make our planet great again » (MOPGA), annoncé par le président de la République le 1erjuin 2017 (0,3 M€).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 175 -->
 
 ### Crédits ouverts au titre des dépenses de personnel (titre 2)
 
@@ -6741,7 +6571,6 @@ Les reports généraux ont fait l'objet d'un gel à hauteur de 32 958 € en AE 
 Dans le cadre du schéma de fin de gestion, la réserve de précaution a été dégelée à hauteur de 2 255 774 € en AE et 3 360 803 € en CP  afin d'effectuer le virement  vers le programme 185 pour financer les mesures MOGPA et ALIPH.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p176-t157 pages=176 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -6799,7 +6628,6 @@ Dans le cadre du schéma de fin de gestion, la réserve de précaution a été d
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 177 -->
 
 Il n’est pas possible de répartir de façon prévisionnelle les personnels relevant de la catégorie G3 « CDD et volontaires internationaux » et ceux de la catégorie G4 « militaires » entre administration centrale et services à l’étranger. Ils sont donc inscrits par défaut dans la rubrique « Autres » en LFI.
 
@@ -6869,7 +6697,6 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Le socle de l’exécution 2016 hors CAS pensions a fait l’objet d'un retraitement des dépenses non reco nductibles constatées en 2016 à hauteur de -1,30 M€ dont -0,17 M€ sur le programme 151. Elles portent notamment sur la garantie individuelle du pouvoir d’achat (GIPA) et le rachat de jours sur les comptes épargne-temps (CET).
 
@@ -6894,7 +6721,6 @@ La ligne « Autres » regroupe les autres facteurs explicatifs de variation de l
 - la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de -0,32 M€ pour l’ensemble des programmes du périmètre ministériel et de -0,11 M€ au titre du programme 151.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 179 -->
 
 Par ailleurs, la moindre dépense découlant de la mise en oeuvre de l'indemnité dégressive, qui s'est substituée à l'indemnité exceptionnelle aux termes du décret n°2015-492 du 29 avril 2015, s'élève à -1,61 M€ pour le ministère et -0,36 M€ pour le programme 151.
 
@@ -6923,7 +6749,6 @@ Pour la catégorie d'emploi G4 des militaires, outre les effets de change et de 
 Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS pensions), il convient de préciser que les régimes sur lesquels reposent les charges patronales hors CAS évoluent sensiblement selon les législations et organismes locaux. Les coûts d'entrée sont en augmentation par rapport à 2016 en raison du recrutement d'agents de droit local sur des postes davantage qualifiés et à la transformation de postes de G2 en postes G5.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p180-t135 pages=180 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -6958,7 +6783,6 @@ Comme les années précédentes, une part importante de l'enveloppe a été cons
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 181 -->
 
 <!-- tableau id=p181-t161 pages=181 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6994,7 +6818,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7025,7 +6848,6 @@ Hors charges à payer, le montant total des restes à payer s’élève à 1,05 
 Enfin, des engagements pluriannuels liés à l'organisation des élections (vote électronique) seront couverts en 2018 à hauteur de 123 K€ et après 2018 à hauteur de 194 K€.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 183 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7071,7 +6893,6 @@ Le reste des dépenses (6 %) correspond aux dépenses de fonctionnement (0,13 M�
 La différence entre la programmation et le versement effectivement réalisés s’explique par la diminution des indemnités allouées suite à la non-participation de certains élus aux conseils consulaires, et par l’absence de présentation systématique des attestations d’assurance requises.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### POLE FONCTIONNEMENT DES SERVICES
 
@@ -7104,7 +6925,6 @@ L’acheminement depuis l’imprimerie nationale des passeports biométriques ve
 Les passeports sont acheminés par Chronopost, soit au service de la valise diplomatique en vue de leur transport vers les postes, soit directement aux 34 postes dont les volumes de délivrance sont importants, en vue d’optimiser les délais de livraison et d’améliorer la qualité du service rendu aux usagers. L’augmentation constatée du nombre de passeports demandés par les usagers établis à l’étranger et l’élargissement, à l’étude, du périmètre des postes concernés par l’acheminement direct entraîneront à l’avenir une hausse du coût de l’acheminement des passeports.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 185 -->
 
 Achat de documents
 
@@ -7137,7 +6957,6 @@ Dotation en LFI : 2,58 M€ Consommation AE : 2,22 M€ Consommation CP : 2,23 M
 En 2017, les montants des crédits disponibles, après réserve de précaution, sur les enveloppes « Frais de représentation » et « Tournées consulaires » s’établissaient respectivement à 1,6 M€ et 0,77 M€.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les chefs de postes consulaires sont amenés à recevoir des représentants des autorités locales, leurs homologues du corps consulaire et des compatriotes. Des crédits sont donc nécessaires également dans les postes consulaires qui suppléent en grande partie l’activité de représentation des ambassades, en particulier dans les pays à réseau.
 
@@ -7166,7 +6985,6 @@ Dotation en LFI : 1,34 M€ Consommation AE : 1,25 M€ Consommation CP : 1,25 M
 Le réseau se compose actuellement de 512 agences consulaires qui exercent un rôle d’influence et/ou une activité consulaire en faveur des Français, résidents ou de passage, en difficulté. La réorganisation du réseau consulaire s’est poursuivie en 2017 afin d’assurer la continuité du service apporté aux communautés françaises et/ou aux Français de passage.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 187 -->
 
 En complément des droits de chancellerie que les consuls honoraires sont autorisés à conserver pour la délivrance de certains documents administratifs ou lors de la remise de titres, les subventions qui leur sont allouées couvrent, partiellement, leurs frais de fonctionnement (communications téléphoniques, affranchissement du courrier, abonnement internet, acquisition de matériel et fournitures de bureau, éventuels frais de déplacements).
 
@@ -7191,7 +7009,6 @@ Les autorités ministérielles ont décidé de ne pas recourir au vote électron
 D’autre part, les dépenses ont également concerné l’utilisation du module de gestion des résultats (0,1 M€), module prévu dans le marché global du vote électronique et pouvant être utilisé indépendamment du vote par internet. Ce dernier a été activé pour les deux élections présidentielle et législatives. Il convient également de prendre en compte l'hébergement de la solution de vote, faisant l’objet d’un engagement pluriannuel, ainsi que l’assistance à la maîtrise d’ouvrage.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Dans le domaine de l’état-civil, la dépense est répartie entre les opérations de maintien en conditions opérationnelles du système existant (0,25 M€), qui a vu une montée en charge des échanges de « Communication électronique de données d'état-civil » (COMEDEC), et les évolutions réglementaires sur l’application SAGA pour la prise en charge des PACS avec partenaires étrangers anciennement gérés par le Tribunal de Grande Instance de Paris (0,18 M€).
 
@@ -7224,7 +7041,6 @@ A l’étranger, les crédits ont permis aux postes diplomatiques et consulaires
 - l’organisation des bureaux de vote a représenté prés de 90 % des crédits (achat de matériel, location, aménagement, assurances, gardiennage et sécurité). En raison du grand nombre de bureaux de vote, tous n’ont pas pu être installés dans des locaux diplomatiques et consulaires. Les postes ont par conséquent dû procéder à des locations de locaux souvent fort coûteuses. De plus, en raison du contexte de menaces dans certains pays, la sécurité et le gardiennage ont dû être renforcés ;
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 189 -->
 
 - des tournées consulaires qui ont essentiellement eu pour objectif de recueillir les procurations des électeurs, tâche indispensable notamment en raison de l’éloignement de certains électeurs des bureaux de vote ;
 
@@ -7262,7 +7078,6 @@ Le nombre de rapatriements effectués en 2017 est relativement stable par rappor
 D’autre part, 153 compatriotes ont été rapatriés sur critère d’indigence. A ce titre, France Horizon (anciennement le comité d’entraide aux Français rapatriés – CEFR) a accueilli 69 personnes et 63 compatriotes ont été accueillis en France par leur famille. Deux mineurs isolés ont également été rapatriés en France en vue de rejoindre leurs parents ou d’être confiés aux services d’aide sociale à l’enfance. Enfin, 19 bacheliers français boursiers de l’AEFE ont pu bénéficier d’un rapatriement pour études supérieures en France.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Le coût moyen d’un rapatriement est de 2 550 € en 2017, soit une hausse de 28 % par rapport à 2016. Cette hausse s’explique par le caractère fluctuant des tarifs aériens, de l’éloignement géographique de nos compatriotes et de l’urgence variable dans laquelle se trouvent nos ressortissants, laissant une marge de manœuvre et une flexibilité plus ou moins importantes dans le choix des dates de vols retour. Par ailleurs, sur le plan sanitaire, les infrastructures médicales locales ne permettant pas systématiquement la réalisation d’actes hospitaliers complexes dans des conditions sanitaires satisfaisantes, le rapatriement peut demeurer le seul dispositif permettant une prise en charge médicale adaptée. La recherche systématique de financements annexes (familles, solidarité de la communauté française, sociétés d’entraide) permet de limiter ces dépenses, en vue de préserver les deniers publics et de ne les mobiliser que pour des cas d’extrême urgence.
 
@@ -7291,7 +7106,6 @@ La loi de modernisation sociale du 17 janvier 2002 – article L.766-2-3 – a i
 Conformément à l’article 140 de la LFI pour 2011, l’État prend en charge une partie du coût des cotisations des Français de cette catégorie. En conséquence, le premier alinéa de l’article L.766-9 du code de la sécurité sociale prévoit que le budget de l’action sanitaire et sociale est financé par la Caisse des Français de l’étranger et par un concours de l’État.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 191 -->
 
 En 2017, 382 K€ ont été inscrits en loi de finances au titre de la 3e catégorie aidée de la CFE, soit 351 K€ après application de la réserve de précaution (8 %). Toutefois, après un redéploiement de crédits au sein du programme 151, ce sont finalement 401 K€ qui ont été délégués à la CFE au titre de subvention en 2017.
 
@@ -7312,7 +7126,6 @@ S’agissant de l’enveloppe globale des postes : Du fait de la baisse du nombr
 S’agissant de l’activité par type d’allocation : Malgré la baisse du nombre d’allocataires, les montants consacrés aux allocations de solidarité et aux allocations adultes handicapés sont en légère hausse par rapport à ceux de 2016, du fait d’une augmentation de nombreux taux de base en 2017 (pour rappel : 105 hausses, 85 maintiens et 13 baisses). Ces augmentations des taux de base s’expliquent par l’évolution a la hausse du calcul change/prix, qui combine le taux d’inflation et l’évolution du taux de chancellerie.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les crédits consommés pour l’aide aux enfants handicapés sont en hausse (+6 %) suivant en cela la hausse du nombre de bénéficiaires.
 
@@ -7329,7 +7142,6 @@ En 2017, 275 643 € ont été attribués à nos compatriotes résidant dans ces
 En ce qui concerne les aides ponctuelles : L’enveloppe d’aides ponctuelles a été fixée à 651 655 €. Dans les faits, ce sont 679 603 € qui ont été réellement consommés par les postes, soit une baisse de près de 9 % par rapport au montant consommé en 2016. Si le montant versé au titre des secours occasionnels (aides octroyées aux français régulièrement inscrits au registre) enregistre une baisse de 10 %, le montant versé en aides exceptionnelles (aides octroyées aux français non-inscrits, aux français de passage et aux détenus) a augmenté de 15 %.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 193 -->
 
 ### Organismes locaux d’entraide et de solidarité à l’étranger (OLES)
 
@@ -7356,7 +7168,6 @@ Dotation LFI 2016 : 0,53 M€ Consommation AE : 0,51 M€ Consommation CP : 0,51
 Attribués par les parlementaires, ces crédits ont donné lieu au versement de 12 subventions à des organismes basés en France et à 88 subventions versées à des organismes basés à l'étranger.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p194-t162 pages=194 -->
 - **Titre** : ACTION N° 02 Accès des élèves français au réseau AEFE
@@ -7400,7 +7211,6 @@ Conformément aux règles de comptabilisation de la dépense de bourses, l’AEF
 - une partie (40 %) de l’année scolaire 2017/2018 du rythme nord au profit de 23 583 bénéficiaires.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 195 -->
 
 Soit un coût effectif de 100,7 M€ pour l'année 2017, financé en partie par le résultat excédentaire (la « soulte ») constaté dans les comptes 2014 de l'AEFE.
 

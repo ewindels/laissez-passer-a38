@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -111,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Publications officielles et information administrative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -134,7 +132,6 @@ Dans le domaine de l’information administrative, la DILA a mis en ligne une no
 La démarche d’inscription en ligne sur les listes électorales (DILE) a été entièrement repensée par les équipes de la DILA en partenariat avec le ministère de l’intérieur et l’INSEE, dans l’optique des élections présidentielles 2022. La démarche a été rendue plus robuste afin d’absorber les pics de charges avant la clôture des inscriptions et de respecter des exigences de sécurité informatique élevées. Entre janvier et juin 2022, 2,3 millions demandes d’inscription ont ainsi été effectuées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Publications officielles et information administrative Bilan de la programmation pluriannuelle Mission 9 -->
 
 Le site vie-publique.fr, rénové en 2019, continue son évolution et a reçu près de 31 millions de visiteurs en 2022 pour une cible estimée à 23 millions en LFI. La marque « La Documentation française » fait l’objet d’une nouvelle stratégie afin de rationaliser l’offre et améliorer la complémentarité entre les productions papier et numériques des contenus diffusés sur le site vie-publique.
 
@@ -181,7 +178,6 @@ Source des données : le nombre de visites est mesuré mensuellement avec l’a
 Mode de calcul  : pour les visites sur le site, il s’agit du total annuel. Pour le nombre d’abonnés au sommaire, c’est le résultat au 31 décembre de chaque année. Le décompte du nombre d’abonnés au sommaire électronique quotidien du JORF est issu du système de statistique mensuelle automatisée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### Indicateur 1.3 : Transparence du débat public
 
@@ -217,7 +213,6 @@ Cette nouvelle version du site apporte des évolutions au service de la simplici
 Un travail de simplification et de personnalisation de l’ensemble des contenus a été entrepris. Les fiches les plus consultées sont désormais accessibles dans un langage plus simple à comprendre en systématisant la personnalisation de l’information (via des questions préalables posées à l’usager). Les informations sur les démarches sont présentées par étapes numérotées et l’accès vers les démarches a été mis en valeur. L’orientation vers un contact de proximité (lieu physique) ou téléphonique apparaît plus clairement afin d’apporter l’aide dont peut avoir besoin l’usager.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Publications officielles et information administrative Bilan de la programmation pluriannuelle Mission 11 -->
 
 Par ailleurs, le site service-public.fr a bénéficié d’un bon référencement (80 % des visites du site sont issues de Google. En 2022, ces visites ont progressé d’environ 18 % par rapport à 2021) et d’une couverture éditoriale plus large (3 504 fiches d’information, 1 955 formulaires administratifs, 960 téléservices et démarches en ligne référencés, 157 simulateurs et 351 lettres type).
 
@@ -238,7 +233,6 @@ La tendance croissante des cibles de fréquentation, notamment avec une réalisa
 Des tutoriels « cas d’usage » en vidéo ont été diffusés sur la chaîne « Youtube » de Légifrance afin d’enrichir les outils pédagogiques de prise en main de l’utilisation du site à destination du plus grand nombre d’usagers.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Pour répondre au mieux aux attentes des utilisateurs, outre la consultation du panel utilisateurs, une enquête en ligne a été proposée du 5 au 23 décembre dernier. Près de 15 000 réponses ont été reçues et vont être étudiées pour définir les évolutions prioritairement attendues.
 
@@ -269,7 +263,6 @@ Le travail sur le référencement du site qui s’est poursuivi tout au long de 
 Afin de faire évoluer le site, le rendre plus accessible auprès de tout public, les équipes de vie-publique ont poursuivi les études de contenu (exercices et retours usagers) et les études qualitatives sur des échantillons de citoyens (jeunes, professionnels de l’action publique, journalistes, avocats, d’autres qui ne connaissent pas le site, etc.) dans le but d’améliorer l’ergonomie, le contenu et la navigation.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Publications officielles et information administrative Bilan de la programmation pluriannuelle Mission 13 -->
 
 Le nombre de visites sur le catalogue en ligne en 2022 est de 629 158 contre 558 342 en 2021, soit +12,7 %. Grâce à la mise en ligne en mars 2022 de la nouvelle page d’accueil consacrée aux éditions de la marque «  La Documentation française », son moteur de recherche dédié ainsi qu’à la création de nombreuses pages thématiques consacrées à la valorisation des publications, la cible des 570 000 visites sur le catalogue en ligne est largement dépassée.
 
@@ -282,7 +275,6 @@ De plus, le parcours usager des abonnements aux revues a été redéfini et simp
 A noter que la lettre de La Documentation française reste un outil important pour informer les lecteurs des nouvelles publications. En complément des quatre numéros trimestriels, deux newsletters Hors-série ont été conçues pour la première fois cette année. La première portait sur les élections et la seconde sur la rentrée scolaire et universitaire. La newsletter DF dispose désormais de 40 800 abonnés (+13 % par rapport à 2021). La mise en avant des nouveautés des ouvrages et revues dans les blocs promotionnels des newsletters des sites vie-publique.fr et service-public.fr ainsi que de la bibliothèque des rapports publics, constitue également une source importante d’apport de trafic.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission Présentation budgétaire PLR 2022 -->
 
 <!-- tableau id=p014-t182 pages=14 -->
 - **Titre** : Présentation budgétaire
@@ -296,7 +288,6 @@ A noter que la lettre de La Documentation française reste un outil important po
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Publications officielles et information administrative Constatation des recettes Mission 15 -->
 
 <!-- tableau id=p015-t177 pages=15 -->
 - **Titre** : Constatation des recettes
@@ -348,7 +339,6 @@ A noter que la lettre de La Documentation française reste un outil important po
 En 2022, le montant des recettes budgétaires encaissées s’élève à 193,7 M€, supérieur de 29,7 M€ à la prévision inscrite dans la loi de finances initiale (LFI) pour 2022 (164 M€). Ce montant présente néanmoins une baisse de 5 % (soit -10,5 M€) par rapport à l’exécution 2021 qui se situait à un niveau exceptionnellement élevé (204,1  M€) et se rapproche de celui atteint en 2019. Il traduit l’impact négatif de l’abandon, à partir du 1 er janvier 2022, de la facturation complémentaire des annonces publiées au Journal officiel de l’Union européenne (JOUE). Sans cet effet lié à l’évolution tarifaire, les recettes auraient atteint un niveau comparable à celui de 2021.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission Constatation des recettes PLR 2022 -->
 
 ###### Les recettes d’annonces légales
 
@@ -377,7 +367,6 @@ Enfin, programmé en LFI pour 2022 à hauteur de 6 M€, le montant des encaiss
 Principalement constituée par l’encaissement des recettes issues de la vente d’ouvrages ou revues ainsi que des travaux, études et autres prestations de services pour compte de tiers, les recettes hors annonces enregistrent, au 31 décembre 2022, un repli de 26 % par rapport au 31 décembre 2021 (5,8 M€) et s’établissent à 4,3 M€. Cette variation est toutefois à retraiter des encaissements au titre des démarches en ligne, qui font l’objet depuis fin 2022 de rétablissements de crédit, et proviennent pour l’essentiel de recettes exceptionnelles en 2021. Les recettes d’édition et d’impression proprement dites ne diminuent que de 0,15 M€ (-4 %).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Publications officielles et information administrative Constatation des recettes Mission 17 -->
 
 L’exécution des recettes hors annonces est par ailleurs conforme à la prévision de 4,2  M€ présentée en LFI pour 2022. Ce montant prévisionnel reposait sur l’hypothèse d’un maintien de l’activité sans évolution notable.
 
@@ -392,7 +381,6 @@ Estimées à hauteur de 1,5 M€ en LFI pour 2022, les recettes encaissées au 
 Enfin, prévus en LFI pour 2022 à hauteur de 0,5 M€, les encaissements des autres produits (recettes de fonctionnement divers), qui portent sur des remboursements variés (mise à disposition, régie de restauration…) ainsi que les droits d’auteur et de reproduction, se chiffrent à 0,8 M€. La baisse constatée par rapport à 2021 (-0,6 M€) s’explique essentiellement par des remboursements perçus en 2021 et qui n’ont pas été renouvelés (hébergement informatique, charges de fonctionnement du site de Metz, mise à disposition de personnel…) ainsi que par l’encaissement, en 2021, de montants significatifs issus de la vente de vieux papiers et vieilles matières (plaques offset et blanchets) au titre des années 2019 et 2020 (0,2 M€). Aucune vente n’a été réalisée depuis.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -425,7 +413,6 @@ Enfin, prévus en LFI pour 2022 à hauteur de 0,5 M€, les encaissements des a
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Publications officielles et information administrative Récapitulation des crédits et des emplois Mission 19 -->
 
 ##### RÉCAPITULATION DES EMPLOIS
 
@@ -448,7 +435,6 @@ Enfin, prévus en LFI pour 2022 à hauteur de 0,5 M€, les encaissements des a
 # PROGRAMME 623 : Édition et diffusion
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -489,7 +475,6 @@ Le site legifrance.gouv.fr, assure l’accès de tous aux textes juridiques. Ent
 S’agissant de la transparence économique, les nouvelles versions des sites BODACC.fr et BOAMP.fr ont été mises en production respectivement le 7 juin et le 5 juillet 2022. Les évolutions réalisées visent à rationaliser la mise à disposition des données économiques et à faciliter l’accès grâce aux interfaces de programmation applicative, tout en assurant la protection des données des entreprises et des particuliers.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Édition et diffusion Programme n° 623 23 -->
 
 La DILA a développé le nouveau site entreprendre.service-public.fr (ouverture au public du service le 8 février 2022) qui s’inscrit dans le cadre de la simplification des services en ligne dédiés aux professionnels. La DILA a été désignée par le cabinet du Premier ministre pour réaliser ce site de référence pour l’information administrative et l’orientation des entreprises. Le site permet ainsi aux entrepreneurs de trouver des informations concrètes, par grande étape de vie de l’entreprise : je crée, je reprends, je gère, je développe, je clos, je transmets une entreprise, et par thématique, ainsi que d’accéder à des démarches en ligne, à des simulateurs ou des services en ligne. Le site entreprendre.service-public.fr, conçu avec le système de design de l’État, offre une nouvelle ergonomie et de nouvelles fonctionnalités. Il reprend l’une des composantes du succès de service-public.fr « Particuliers » : un accompagnement de l’internaute avec un système de personnalisation de l’information. L’internaute répond à quelques questions pour indiquer sa situation et le site affiche uniquement les informations qui le concernent.
 
@@ -512,7 +497,6 @@ Enfin, l’imprimerie, qui a subi fortement la hausse des prix des matières (et
 ##### INDICATEUR 1.3 : Améliorer la productivité et réduire l'impact environnemental
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -562,7 +546,6 @@ Commentaires : les rectificatifs imputables à la DILA sont à mettre en relatio
 La cible actualisée 2022 au PAP 2023 est de 10 rectificatifs. La cible actualisée 2023 inscrite au PAP 2023 est également de 10 rectificatifs.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Édition et diffusion Programme n° 623 25 -->
 
 #### INDICATEUR
 
@@ -599,7 +582,6 @@ A l’occasion de la mise en service de la nouvelle version du site internet en 
 Depuis la nouvelle version du site, il est maintenant possible de créer un compte avec une simple adresse électronique et un mot de passe ou de se connecter par « FranceConnect ». Le service d’alerte permet d’enregistrer les recherches récurrentes sur un espace personnel et de recevoir une notification à chaque nouvelle publication d’une annonce répondant aux critères prédéfinis.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### 1.2 Optimiser et sécuriser la production du Journal officiel
 
@@ -620,7 +602,6 @@ Au total, la gâche papier est de 45,2 tonnes, soit un taux de gâche de 5,7 % 
 Le bon résultat 2022 s’explique essentiellement par une très bonne performance des machines feuilles avec une économie de 8,8 tonnes à la suite d’une remise à niveau technique d’une machine par le constructeur ainsi que des actions de maintenance préventive et curative qui sont réalisées régulièrement afin de fiabiliser et de conserver les machines de production dans un état optimal.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Édition et diffusion Programme n° 623 27 -->
 
 ## Présentation des crédits
 
@@ -659,7 +640,6 @@ Le bon résultat 2022 s’explique essentiellement par une très bonne performan
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -699,7 +679,6 @@ Le bon résultat 2022 s’explique essentiellement par une très bonne performan
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Édition et diffusion Programme n° 623 29 -->
 
 ## Justification au premier euro
 
@@ -748,7 +727,6 @@ Ce coût intègre :
 - 12,0 M€ de coût de fonctionnement du SI sur deux ans (renseignés à la demande de la DINUM), soit un coût d’environ 5,9 M€ par an, très proche du coût actuel de fonctionnement de la chaîne applicative permettant la production quotidienne du Journal officiel (coût là encore qui aurait perduré qu’il y ait ou non le programme NOPN).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2022 -->
 
 Dans le tableau de coût détaillé supra, il n’a été ainsi rendu compte exhaustivement que des coûts directs d’investissement qui représentent le véritable surcoût qu’entraîne le programme. Les coûts indirects (coût des personnels) et de fonctionnement du SI seraient équivalents pour le maintien de l’actuelle chaîne régalienne avec ou sans le programme NOPN.
 
@@ -783,14 +761,12 @@ La réduction partielle de la charge de travail des agents de l’administration
 Seules ont été retenues les réductions de charge de travail pour les agents de l’administration (excluant les économies et gains pour l’État non chiffrables et ceux pour les acteurs économiques). Ces gains ont été estimés une fois l’ensemble des outils déployés et utilisés, soit au plus tôt à horizon 2026. Ils sont intégrés de manière progressive afin de tenir compte de différents délais (mise en production, adhésion par les utilisateurs, réorganisation…).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Édition et diffusion Programme n° 623 31 -->
 
 L’effet cumulé des espérances de gains directs et indirects, excluant les gains non chiffrables (gains dépendant de l’adhésion d’autres institutions, effets de l’amélioration de l’accessibilité du droit sur l’activité économique et donc les recettes fiscales) est évalué, selon l’annexe fournie lors de la MAREVA, à 17 ETP (répartis au SGG, à la DILA, dans les ministères et toute autre administration) à l’issue de la mise en production du nouvel SI, soit en 2026, et atteindra 48 ETP à horizon 2029.
 
 Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de la charge de travail au sein de l’administration, le gain réel en termes d’ ETP sera difficile à contrôler.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p032-t164 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -824,7 +800,6 @@ Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de l
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Édition et diffusion Programme n° 623 33 -->
 
 ### Justification par action
 
@@ -865,7 +840,6 @@ A compter de 2022, elle est scindée en deux sous-actions, l’une relative à l
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2022 -->
 
 Programmés en loi de finances initiale (LFI) pour 2022 à hauteur de 33 210 923 € en AE et 28 853 027 € en CP, les crédits de l’action 1 ont été exécutés pour un montant total de 29 559 260 € en AE et 31 500 290 € en CP et se décomposent de la manière suivante :
 
@@ -894,7 +868,6 @@ Les crédits relatifs aux applications informatiques métiers de diffusion léga
 En 2022, les coûts d’hébergement applicatif du domaine de l’information légale se chiffrent à 1  756 922 € en AE et 2 005 364 € en CP contre une prévision initiale s’élevant à 2 286 384 € en AE et 1 595 854 € en CP. Le dépassement en CP est lié à la facturation et au paiement du dernier trimestre 2022, pour lequel la prévision de CP avait été prévue en 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Édition et diffusion Programme n° 623 35 -->
 
 ###### 4) Études générales, audits et domaine échange
 
@@ -923,7 +896,6 @@ Exécutées à hauteur de 1 444 198 € en AE et 1 926 243 € en CP contr
 - les télécommunications individuelles dont les frais liés à la téléphonie fixe, mobile, audiovisuelle sous forme matérielle, d’abonnement ou de facturation individuelle, exécutées à hauteur de 150 385 € en AE et 172 061 € en CP contre une prévision de 70 000 € en AE et en CP. Cette sur-exécution s’explique par une sous-estimation des dépenses de support et maintenance informatique notamment liée à l’obsolescence des briques de téléphonie ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2022 -->
 
 - les solutions d’impression correspondant aux services d’impressions individuels ou partagés mis à disposition des utilisateurs, exécutées à hauteur -22 201 € du fait des REJB et 56 616 € en CP contre une prévision de 26 200 € en AE et 58 700 € en CP.
 
@@ -952,7 +924,6 @@ Les investissements dédiés à la production régalienne et rattachés à la so
 - les développements des « Nouveaux Outils de Production Normative » (NOPN) , lancés en 2021, ont été poursuivis en 2022 pour un coût de 2 152 067 € en AE et 1 716 741 € en CP. Une affectation complémentaire de 5 000 000 € en AE a été réalisée sur la tranche fonctionnelle portant le budget total du projet NOPN à 10 M€. Après la modernisation du site Légifrance destinée à améliorer l’accès des citoyens aux textes normatifs, la transformation numérique de la chaîne régalienne se poursuit avec ce projet qui vise à dématérialiser et fluidifier la production des textes normatifs de bout en bout, depuis leur rédaction dans les ministères jusqu’à leur publication au Journal officiel. Ce projet d’envergure, pluriannuel, s’articule avec des évolutions sur l’ensemble des briques concernées (SOLON, STILA, BDJ) ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Édition et diffusion Programme n° 623 37 -->
 
 - les évolutions continues du site Légifrance dont les travaux, exécutés à hauteur de 967 075 € en AE et 766 168 € en CP en 2022 contre une prévision au PAP 2022 de 1 000 000 € en AE et CP en 2022 ont permis de proposer de nouvelles fonctionnalités aux utilisateurs. En complément de ces évolutions visant à favoriser et faciliter les usages du site, des mises en production se font régulièrement pour prendre en compte les retours des utilisateurs et pour répondre notamment aux critères des référentiels généraux de sécurité et d’accessibilité numérique ;
 
@@ -973,7 +944,6 @@ Les investissements portés par la sous-action 2 « Infrastructure et sécurité
 - la mise en œuvre de la plateforme d’administration sécurisée initialement prévue à hauteur de 600 000 € en AE et 400 000 € en CP a été reportée et n’a donné lieu à aucune exécution au titre de l’année 2022 ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2022 -->
 
 - le projet EXADATA portant sur l’acquisition d’une nouvelle infrastructure pouvant générer une économie sur la maintenance des bases de données juridiques, initialement prévu pour un montant de 1 450 000 € en AE au PAP 2022 a été reporté et n’a donné lieu à aucune exécution au titre de l’année 2022 ;
 
@@ -1021,7 +991,6 @@ L’écart en AE s’explique par les REJB de projets antérieurs finalisés pou
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Édition et diffusion Programme n° 623 39 -->
 
 <!-- tableau id=p039-t191 pages=39 -->
 - **Titre** : ACTION 02 – Information administrative et vie publique
@@ -1060,7 +1029,6 @@ L’action 2 « information administrative et vie publique » du programme 623
 Initialement programmés en loi de finances initiale (LFI) pour 2022 à hauteur de 17  901 317 € en AE et 16 089 077 € en CP, les crédits de l’action 2 ont été exécutés pour un montant total de 12 676 897 € en AE et 13 020 624 € en CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2022 -->
 
 Elle comprend, depuis 2022, deux sous-actions  :
 
@@ -1091,7 +1059,6 @@ Les dépenses de titre 3 relevant de cette activité budgétaire financent les b
 Les crédits de fonctionnement dédiés au financement du système de transmission des démarches en ligne depuis le site « service-public.fr » vers les administrations et collectivités territoriales qui doivent les traiter ont été consommés à hauteur de 1 189 352 € en AE et 1 328 858 € en CP contre une dotation 2022 prévue au PAP d’un montant de 786 000 € en AE et 876 208 € en CP. L’écart à la prévision s’explique par une erreur de ventilation des dépenses liées aux outils de renseignement administratif entre les activités de domaine échange et de services mutualisés. Cet élément justifie également la sous-exécution constatée sur l’activité de services mutualisés. Les coûts relatifs au projet de plateforme omnicanale ont ainsi été rattachés au domaine échange alors qu’ils avaient été programmés en services mutualisés au PAP 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Édition et diffusion Programme n° 623 41 -->
 
 ###### 3) Services mutualisés
 
@@ -1122,7 +1089,6 @@ L’exécution totale des crédits composant la sous-action 2 « édition publiq
 Les dépenses de l’imprimerie s’élèvent à 3 433 153 € en AE et 3 148 496 € en CP contre une prévision de 2 886 580 € en AE et 3 001 134 €.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2022 -->
 
 Ces dépenses portent sur les activités budgétaires suivantes :
 
@@ -1155,7 +1121,6 @@ Les autres dépenses, prévues pour un montant de 140 868 € en AE et 185 73
 Les opérations d’investissement de l’action 2 du programme 623 comprennent les dépenses informatiques concourant à la modernisation de l’administration numérique et au renforcement de la transparence de la vie et du débat publics. Elles visent également à améliorer des outils de production du département de l’imprimerie. La réalisation de ces investissements, programmés en LFI à hauteur de 7 947 669 € en AE et 6 578 669 € en CP, s’élève à 3 485 312 € en AE et 4 069 054 € en CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Édition et diffusion Programme n° 623 43 -->
 
 Sur l’exercice 2022, les crédits dédiés aux dépenses de titre 5 de la sous-action 1 « Information administrative »   ont été consommés à hauteur de 2 582 243 € en AE et 3 361 542 € en CP contre une prévision initiale au PAP de 7 747 669 € en AE et 6 138 669 € en CP. Ces crédits ont notamment permis le financement des projets informatiques suivants :
 
@@ -1188,7 +1153,6 @@ En 2022, 903 069 € en AE et 707 512 € en CP ont été consacrés au fina
 - des travaux relatifs aux démarches en lignes pour 51 619 € en AE et 27 591 € en CP exécutés à tort sur la sous-action 2.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Édition et diffusion Programme n° 623 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p044-t140 pages=44 -->
 - **Titre** : Le tableau ci-dessous retrace l’intégralité des opérations d’investissement :
@@ -1225,7 +1189,6 @@ En 2022, 903 069 € en AE et 707 512 € en CP ont été consacrés au fina
 # PROGRAMME 624 : Pilotage et ressources humaines
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1250,7 +1213,6 @@ La participation de la DILA aux caisses de retraite complémentaire concerne les
 Les dépenses de soutien hors titre 2 s’élèvent à 7,7 M€ en 2022 pour une prévision de 8,7 M€. Inscrits au plan stratégique, les objectifs de rationalisation des moyens sont poursuivis pour garantir une maîtrise des dépenses de fonctionnement courant. Les dépenses de fonctionnement s’établissent ainsi à 6,1  M€ et diminuent de 0,3 M€ par rapport à 2021 notamment en raison de la réduction des dépenses de pilotage et de gestion de l’immobilier et de la logistique. Les crédits d’investissements (titre 5) dédiés notamment aux travaux structurants du site de Desaix se chiffrent à 1,6 M€. Ces travaux s’inscrivent dans le cadre du schéma directeur immobilier et visent à la modernisation du site pour rationaliser l’occupation des espaces, assurer la mise aux normes des bâtiments, augmenter les performances énergétiques et améliorer la qualité de vie au travail des agents.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Pilotage et ressources humaines Bilan stratégique Programme n° 624 47 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1267,7 +1229,6 @@ Les dépenses de soutien hors titre 2 s’élèvent à 7,7 M€ en 2022 pour un
 ##### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1316,7 +1277,6 @@ Mode de calcul : au numérateur, les effectifs gérants et au dénominateur les
 Commentaires : le ratio interministériel d’efficience de la gestion des ressources humaines rapporte les effectifs gérants (en ETPT), consacrant la majeure partie de leur temps à la gestion des RH (pilotage, recrutements, administration, formation, paye, conditions de travail…), aux effectifs gérés, soit la moyenne du nombre de fiches de paie établies, y compris les personnels temporaires.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Pilotage et ressources humaines Programme n° 624 49 -->
 
 #### INDICATEUR
 
@@ -1357,7 +1317,6 @@ Des astreintes techniques et fonctionnelles à distance peuvent impliquer l’ut
 A noter que depuis février 2021, une politique d’attribution du matériel informatique est entrée en application. Cette politique, annexée au schéma directeur des systèmes d’information de la DILA, détermine la configuration et les caractéristiques des postes informatiques des utilisateurs pour chacun des profils types définis. Ainsi, elle prévoit d’affecter à chaque agent le matériel adapté à ses besoins pour exercer son activité sur site ou à distance, en intégrant la nécessaire continuité d’activité de la DILA en cas de situations particulières (pandémie, canicule, grèves de transport, etc.) tout en visant l’efficience en matière budgétaire.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### 1.2 Ratio d’efficience de la gestion des ressources humaines
 
@@ -1388,7 +1347,6 @@ Par ailleurs, des travaux immobiliers de mise en accessibilité pour les personn
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Pilotage et ressources humaines Programme n° 624 51 -->
 
 Commentaires techniques
 
@@ -1409,7 +1367,6 @@ Le schéma directeur immobilier pluriannuel de la DILA, validé par la direction
 Pour le site de Metz, une nouvelle convention d’utilisation a été signée en septembre 2022 et a été l’occasion d’adapter les surfaces de bureaux aux besoins du centre d’appels interministériel. L’ensemble de ces actions a eu un impact positif sur l’évolution de l’indicateur d’efficience de la gestion immobilière.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1454,7 +1411,6 @@ Pour le site de Metz, une nouvelle convention d’utilisation a été signée en
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Pilotage et ressources humaines Programme n° 624 53 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1486,7 +1442,6 @@ Pour le site de Metz, une nouvelle convention d’utilisation a été signée en
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1534,7 +1489,6 @@ Pour le site de Metz, une nouvelle convention d’utilisation a été signée en
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Pilotage et ressources humaines Programme n° 624 55 -->
 
 Les flux enregistrés en ETP (133,1 sorties et 126,3 entrées) retracent l’ensemble des mouvements intervenus au cours de l’année, y compris ceux des personnels contractuels de courte durée et saisonniers, qui représentent la majeure partie des mouvements.
 
@@ -1582,7 +1536,6 @@ Le taux d’utilisation du plafond d’emplois ouvert en 2022 (534 ETPT) est de
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1627,7 +1580,6 @@ Les prestations sociales et allocations diverses, d’un montant de 19,3 M€, 
 Le montant global de la dépense est minoré de 0,6 M€ au titre du rétablissement des indemnités journalières par les caisses de sécurité sociale.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Pilotage et ressources humaines Programme n° 624 57 -->
 
 <!-- tableau id=p057-t149 pages=57 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1680,7 +1632,6 @@ Les autres variations évoluent à la hausse en raison notamment de l’augmenta
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p058-t161 pages=58 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1724,7 +1675,6 @@ Enfin, un paiement au profit de l’association « culture et loisirs » des s
 Le total des versements aux associations est de 81 200 € en AE et 83 450 € en CP pour une prévision de 136 750 € en AE et CP en LFI 2022.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Pilotage et ressources humaines Programme n° 624 59 -->
 
 ###### Prévention/secours
 
@@ -1737,7 +1687,6 @@ La DILA n’a pas contribué au fonds pour l’insertion des personnes handicap�
 Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emploi relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA représentent un montant de 4 505 € en AE et en CP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p060-t164 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1771,7 +1720,6 @@ Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emplo
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Pilotage et ressources humaines Programme n° 624 61 -->
 
 ### Justification par action
 
@@ -1810,7 +1758,6 @@ Les dépenses de pilotage, gestion de la logistique et de l’immobilier ont ét
 - les coûts d’occupation d’un montant de 1 714 376 € en AE et en CP qui permettent de notamment de couvrir les charges associées à l’occupation de locaux au sein du Centre de Gouvernement situés au 20 avenue de
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2022 -->
 
 Ségur à Paris (1,4 M€) ainsi que les impôts et taxes (taxe sur les bureaux, taxe de balayage…) des locaux du site du 26 rue Desaix (0,3 M€). Ces dépenses ont été initialement chiffrées à 1 909 175 € en AE et en CP, l’écart étant lié à la réduction de la surface occupée par la DILA sur le site de Ségur qui a généré une économie ;
 
@@ -1845,7 +1792,6 @@ Elles sont constituées :
 - des dépenses de formation et gestion des ressources humaines exécutées à hauteur de 785 301 € en AE et 664 200 € en CP pour une prévision en LFI de 778 890 € en AE et 839 590 € en CP. Ces dépenses portent principalement sur la mise en œuvre de formations métiers et managériales à destination des agents de la DILA ainsi que sur les versements effectués aux organismes d’apprentissage et les gratifications versées aux stagiaires ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Pilotage et ressources humaines Programme n° 624 63 -->
 
 - des dépenses d’action sociale et santé pour 130 150 € en AE et 140 188 € en CP pour une prévision en LFI de 276 650 € en AE et CP. Elles regroupent la subvention versée à la commission de gestion des œuvres sociales (CGOS) destinée aux salariés de droit privé de la DILA, les subventions versées aux associations, le versement au fonds pour l’insertion des personnes handicapées dans la fonction publique, l’organisation de l’arbre de Noël des enfants des agents de la DILA, les bons de rentrée scolaire, les dépenses de santé, les frais de gestion de Pôle emploi et autres prestations ;
 
@@ -1868,7 +1814,6 @@ Les dépenses d’activités générales et audit , portent essentiellement sur 
 Les dépenses liées aux autres activités de pilotage couvrent notamment le paiement des factures d’abonnement de lignes ADSL, de lignes fixes analogiques et les dépenses liées à l’utilisation de la carte achat (BNP Paribas), moyen de paiement à autorisation systématique pour des besoins récurrents à faible enjeu, à destination des agents publics, dans la limite des segments d’achat définis en amont. Ces dépenses ont été exécutées à hauteur de 21 742 € en AE et 31 196 € en CP contre une prévision de 90 000 € en AE et 100 000 € en CP au PAP 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2022 -->
 
 ##### OPÉRATIONS EN CAPITAL
 
@@ -1900,7 +1845,6 @@ Les crédits d’investissement inscrits sur le programme 624 portent sur les op
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Pilotage et ressources humaines Programme n° 624 65 -->
 
 <!-- tableau id=p065-t161 pages=65 -->
 - **Titre** : ACTION 03 – Dépenses de personnel
@@ -1943,7 +1887,6 @@ Les crédits d’investissement inscrits sur le programme 624 portent sur les op
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLR 2022 -->
 
 L’ action 4 « Convention État – Société anonyme de composition et d’impression des journaux officiels »   du programme 624 retrace les crédits budgétaires relatifs aux dépenses de sous-traitance de la Société anonyme de composition et d’impression des Journaux officiels (SACIJO), prestataire historique de la DILA concernant le secteur de l’imprimerie. La DILA, unique client et financeur de la SACIJO, assure le paiement des factures qui permettent de couvrir :
 

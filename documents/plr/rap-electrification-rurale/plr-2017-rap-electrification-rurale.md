@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement des aides aux collectivités pour l'électrification rurale
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -116,7 +113,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelop
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 Financement des aides aux collectivités pour l'électrification rurale ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -141,7 +137,6 @@ b) les frais liés à la gestion de ces aides.
 Un décalage a été constaté en 2017, et davantage encore que les années précédentes, dans la consommation des autorisations d’engagement du programme « Électrification rurale », qui s’explique par la possibilité pour les autorités organisatrices de la distribution d’énergie de transmettre leurs dossiers de subventions jusqu’à la fin de l’année de gestion en cours. Le programme « Opérations de maîtrise de la demande d’électricité dans les zones non interconnectées » a donné lieu à une très faible consommation de crédits, qui tient principalement à l’absence de projets significatifs présentés en outre-mer.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -164,7 +159,6 @@ En effet, les principaux contributeurs au CAS FACE sont soumis au régime normal
 L’écart entre les recettes perçues en 2017 et le niveau estimé en LFI (+1,5 M€) s’explique également par la régularisation d’erreurs sur le calcul de contributions des années antérieures, issues de déclarations erronées d’assiette.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -188,7 +182,6 @@ L’écart entre les recettes perçues en 2017 et le niveau estimé en LFI (+1,5
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -215,7 +208,6 @@ L’écart entre les recettes perçues en 2017 et le niveau estimé en LFI (+1,5
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -230,7 +222,6 @@ L’écart entre les recettes perçues en 2017 et le niveau estimé en LFI (+1,5
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 793 -->
 
 # Électrification rurale
 
@@ -246,7 +237,6 @@ L’écart entre les recettes perçues en 2017 et le niveau estimé en LFI (+1,5
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -261,7 +251,6 @@ Les enveloppes provisionnelles de cofinancement accordées, dans le respect des 
 Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides à l’électrification rurale qui ont été précisées par l’arrêté du 27 mars 2013.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Électrification rurale Programme n° 793 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -278,7 +267,6 @@ Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides 
 ### INDICATEUR 2.2 Coût moyen du km de fil nu pris en charge par les aides du CAS FACE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -326,7 +314,6 @@ Les résultats des coûts moyens du km de fil posé en aérien et en souterrain 
 Le nombre de départs mal alimentés diminue régulièrement au fil des inventaires. D’autres paramètres peuvent toutefois influer sur le nombre retenu à l’issue d’un inventaire (dynamisme démographique, variation de périmètre de la zone électrification rurale).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 19 -->
 
 ### OBJECTIF N° 2
 
@@ -373,7 +360,6 @@ Le niveau des fils nus baisse régulièrement au fil des inventaires. L’object
 Le coût moyen est sujet à une forte variabilité selon que son remplacement est effectué par une mise en souterrain (plus coûteuse) ou par la pose de câble aérien torsadé. La complexité des opérations ainsi que les difficultés du terrain peuvent aussi un avoir un impact sur le coût.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -408,7 +394,6 @@ Le coût moyen est sujet à une forte variabilité selon que son remplacement es
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 21 -->
 
 <!-- tableau id=p021-t256 pages=21 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -439,7 +424,6 @@ Le coût moyen est sujet à une forte variabilité selon que son remplacement es
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -494,7 +478,6 @@ Le coût moyen est sujet à une forte variabilité selon que son remplacement es
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -532,7 +515,6 @@ Le coût moyen est sujet à une forte variabilité selon que son remplacement es
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -579,7 +561,6 @@ Les crédits du programme « Électrification rurale » sont répartis par type 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -615,7 +596,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -624,7 +604,6 @@ L’année 2017 est marquée par un léger ralentissement des CP consommés sur 
 Le montant des programmations transmises tardivement par les autorités organisatrices bénéficiaires des aides n’ayant pu donner lieu à un engagement sur l’exercice a connu une forte hausse par rapport à 2015 et 2016, ce qui explique le niveau important d’AE non consommées en 2017. Ces dossiers donneront toutefois lieu à un engagement sur 2018.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -655,7 +634,6 @@ Il est rappelé que, pour cette action comme pour les autres, une enveloppe de s
 L’écart en AE entre l’exécution 2017 et LFI s’explique par le montant, particulièrement élevé en 2017, des programmations de travaux transmises tardivement par les AODE et dont l’engagement est de facto reporté sur 2018 (24 M€ contre 8 M€ en 2016). Par ailleurs des droits à subvention notifiés en début d’année n’ont pas été consommés pour un montant de 5 M€ en AE.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p028-t162 pages=28 -->
 - **Titre** : ACTION N° 04 Extension des réseaux
@@ -693,7 +671,6 @@ S’agissant de la sur-exécution en CP, l’écart par rapport à la prévision
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 29 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -737,7 +714,6 @@ Cette action vise à la résorption des départs mal alimentés du réseau basse
 S’agissant de la sous-exécution en AE, ce décalage s’explique par le montant, particulièrement élevé en 2017, des programmations de travaux transmises tardivement par les AODE et dont l’engagement est de facto reporté sur 2018 (6,3 M€ contre 0,4 M€ en 2016).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p030-t162 pages=30 -->
 - **Titre** : ACTION N° 07 Sécurisation des fils nus de faible section
@@ -785,7 +761,6 @@ S’agissant de la sous-exécution en AE, ce décalage s’explique par le monta
 Les frais de fonctionnement du CAS concernent les frais logistiques et de fonctionnement de la mission du financement de l’électrification rurale chargée du secrétariat du Conseil à l’électrification rurale ainsi que de la gestion quotidienne des opérations du CAS : préparation et suivi de la répartition des aides, contrôle de l’éligibilité de la dépense, suivi des relations et des objectifs avec les autorités organisatrices de la distribution concernées, suivi des dépenses et des pièces justificatives ainsi que toutes les opérations de contrôle sur pièces et sur place. Ces frais de fonctionnement sont en totalité imputés sur le programme 793, bien que concernant également le programme 794. L’exercice 2017 a été marqué par la dénonciation à la fin de l’année des conventions individuelles de mise à disposition des agents EDF affectés à la mission du financement de l’électrification rurale, conformément aux recommandations de la Cour des comptes. Le remboursement des mises à disposition, arriérés compris, s’est élevé à 1 036 596 € en CP sur l’ensemble de l’exercice.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 31 -->
 
 <!-- tableau id=p031-t292 pages=31 -->
 - **Titre** : ACTION N° 09 Déclaration d'utilité publique (Très haute tension)
@@ -812,7 +787,6 @@ Cette action a pour objet d’aider à l’enfouissement de réseaux basse tensi
 Les demandes d’aides au titre de cette action doivent être présentées par l’autorité organisatrice de la distribution d’électricité concernée, qui précise le projet de ligne et les travaux envisagés. La décision d’attribution d’une aide ne peut intervenir que si la déclaration d’utilité publique a fait l'objet d’une publication au Journal officiel. De plus, les aides ne sont versées que si la demande d’aide est accompagnée d’une attestation établie par le directeur régional de l’environnement, de l’aménagement et du logement et certifiant qu’après autorisation d’exécution, délivrance du permis de construire, accords amiables des propriétaires et/ou mise en servitude légale par décision préfectorale, les travaux de construction des lignes THT ont effectivement commencé. L’avis du gestionnaire de réseaux concerné doit être sollicité ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au 9e alinéa du I de l’article L.2224-31 du code général des collectivités territoriales est également sollicité.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p032-t162 pages=32 -->
 - **Titre** : ACTION N° 10 Intempéries
@@ -841,7 +815,6 @@ L’aide porte sur le surcoût relatif au renforcement ou à l'enfouissement des
 La consommation d’AE est supérieure à la prévision en LFI car des droits à subventions non utilisés de l’année de programmation 2016 ont donné lieu à des reports de crédits qui ont été reprogrammés en 2017 au profit des opérations exceptionnelles, et par nature imprévisibles, que constituent les travaux de renforcement et de sécurisation des réseaux suite à la survenue d’intempéries.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 794 -->
 
 # Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries
 
@@ -857,7 +830,6 @@ La consommation d’AE est supérieure à la prévision en LFI car des droits à
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2017 -->
 
 Programme n° 794 RAPPORT ANNUEL DE PERFORMANCES
 
@@ -882,7 +854,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 ### INDICATEUR 1.2 Sites isolés ayant bénéficié d'une desserte en électricité en outre-mer
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 35 -->
 
 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 794
 
@@ -921,7 +892,6 @@ Le mode de calcul repose sur un suivi fin et par projet des aides accordées : c
 Le nombre de dossiers est inférieur à la prévision, que ce soit en métropole ou en outre-mer. Cela s’explique principalement par le nombre réduit de demandes formulées par les AODE. Pour le calcul du coût moyen du financement d’un site isolé en métropole, les montants moyens sont élevés en 2017 mais les spécificités propres à chaque site (en particulier l’éloignement, les contraintes d’accessibilité et la puissance de l’installation) ont eu un impact important sur les coûts. En outre parmi les sites financés en 2017 figure une installation hydroélectrique de puissance importante dont les coûts sont bien supérieurs à ceux d’une installation photovoltaïque. Abstraction faite de cette opération exceptionnelle, le coût moyen des opérations en métropole ressort à environ 38 000 €. Pour les sites isolés en outre-mer, le faible nombre de dossiers présentés en 2017 (2) n’est pas représentatif des coûts moyens. En outre ces deux dossiers, de forte puissance, concernent le cirque de Mafate à la Réunion où les conditions d’accessibilité particulièrement difficiles, uniquement par hélicoptère, renchérissent considérablement les coûts des installations.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2017 -->
 
 Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -970,7 +940,6 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 37 -->
 
 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 
@@ -1007,7 +976,6 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2017 -->
 
 Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1045,7 +1013,6 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 39 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 794
 
@@ -1084,7 +1051,6 @@ JUSTIFICATION AU PREMIER EURO Programme n° 794
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2017 -->
 
 Programme n° 794 JUSTIFICATION AU PREMIER EURO
 
@@ -1122,7 +1088,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 41 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 794
 
@@ -1155,7 +1120,6 @@ L’aide est attribuée après comparaison entre la solution filaire qui serait 
 La sous-exécution constatée en 2017 est liée au faible nombre de projets présentés par les AODE.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2017 -->
 
 Programme n° 794 JUSTIFICATION AU PREMIER EURO
 
@@ -1197,7 +1161,6 @@ La sous-exécution constatée en 2017 est liée au faible nombre de projets pré
 Cette action a pour objet d’aider à la réalisation d’opérations de maîtrise de la demande en énergie, susceptibles, dans de bonnes conditions économiques, d’éviter ou de différer durablement le renforcement du réseau public de distribution.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 43 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 794
 

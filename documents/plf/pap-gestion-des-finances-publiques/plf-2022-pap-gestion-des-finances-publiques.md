@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -153,7 +152,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## GESTION DES FINANCES PUBLIQUES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion des finances publiques Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -182,7 +180,6 @@ Il regroupe les effectifs et les crédits du secrétariat général des ministè
 En 2022, afin d’unifier les moyens d’action du ministère de la transformation et de la fonction publiques (MTFP), les crédits (masse salariale, fonctionnement, investissement) ainsi que les emplois de la direction générale de l’administration et de la fonction publique (DGAFP), de la direction interministérielle de la transformation publique (DITP), du centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH) seront affectés directement par transferts au ministère de la transformation et de la fonction publique. Jusqu’en loi de finances initiale 2021, ils étaient portés par le programme 218 au sein du MEFR.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Gestion des finances publiques Mission 9 -->
 
 ### PRINCIPALES RÉFORMES
 
@@ -211,7 +208,6 @@ De même, la douane poursuit la mise en œuvre du projet de valorisation des don
 Par ailleurs, l’entrée en vigueur, le 1er juillet 2021 du paquet TVA e-commerce oblige désormais l’ensemble des opérateurs de fret express et postal à déposer une déclaration en douane électronique pour chacun des colis importés et prévoit une taxation systématique à la TVA. La DGDDI a ainsi bâti une nouvelle frontière numérique, incluant un système d’information dédié, capable d’analyser ces millions de données relatives aux colis importés, à la fois pour vérifier leur correcte taxation et pour identifier ceux qui sont susceptibles de contenir des marchandises dangereuses ou illicites (trafics de stupéfiants, tabac de contrebande, contrefaçons, etc.). Ainsi, à compter de 2022, un indicateur reprenant les infractions douanières relevées en fret express ou fret postal est inscrit au PAP.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion des finances publiques Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### 2/ La rationalisation des missions et de l’organisation
 
@@ -242,7 +238,6 @@ La réforme de l’action sociale ministérielle se poursuivra en 2022 avec pour
 Dans le domaine immobilier, l’effort de rationalisation de l’utilisation des bâtiments sera poursuivi, notamment par la densification et la modernisation des espaces de travail. De plus, le développement durable continuera de faire l’objet d’un suivi dédié notamment dans le prolongement de la circulaire du premier ministre du 25 février 2020 relative aux engagements de l’État pour des services publics écoresponsables.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Gestion des finances publiques Mission 11 -->
 
 ### Le développement d’une administration de proximité pour les usagers
 
@@ -273,7 +268,6 @@ A cet effet, elle a engagé au cours des dernières années diverses réformes a
 - les progrès enregistrés en termes de simplification et dématérialisation permettent eux aussi d’améliorer l’efficacité des services tout en maîtrisant les coûts.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion des finances publiques Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 De même, la direction générale des finances publiques (DGFiP) contribuera au rétablissement des finances publiques à travers des efforts humains et budgétaires. En charge du recouvrement de la fiscalité directe locale ainsi que de celle des particuliers et des professionnels, elle répond à l’exigence d’efficience en réduisant le coût de collecte des impôts. Cette baisse est obtenue grâce aux bénéfices tirés de la dématérialisation - et de l’allègement des tâches répétitives qui peut en découler -, et des mesures de simplification, ainsi qu’en optimisant son organisation, ses structures et ses processus métiers.
 
@@ -322,7 +316,6 @@ Enfin, le ratio ainsi calculé est multiplié par 100 pour obtenir un coût de c
 Pour la composante coût de collecte des recettes douanières, la prévision 2021 est actualisée à 45 centimes et la prévision pour 2022 s’établit à 49 centimes. Le transfert d'une partie des missions fiscales de la DGDDI, qui s'échelonnera sur plusieurs années, aura une incidence sur l'évolution du coût de collecte de la DGDDI et pourra justifier une réévaluation de la cible 2023 (40 centimes) l’année prochaine.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Gestion des finances publiques Mission 13 -->
 
 Pour la composante coût de collecte des recettes fiscales, la prévision actualisée 2021 s'établit à 71  centimes, la prévision 2022 à 67 centimes et la prévision 2023 à 64 centimes (pour une cible 2023 fixée à 71 centimes dans le PAP 2021). Cette trajectoire tient compte de l'impact de la crise sanitaire Covid-19 sur l'économie et donc sur la prévision de recettes fiscales corrélée à celle du PIB sur la période 2021-2023.
 
@@ -357,7 +350,6 @@ la qualité des prévisions présentées dans le projet de loi de finances, et c
 Le recouvrement des recettes publiques s’appuie notamment sur le développement du civisme fiscal, lequel s'exprime par l'accomplissement volontaire par les contribuables de leurs démarches et obligations fiscales. Il constitue un enjeu stratégique pour la DGFiP. Il concerne en premier lieu le civisme déclaratif, mais aussi le civisme de paiement, garant du niveau et de la régularité des rentrées fiscales. L'indicateur « Taux de déclaration et de recouvrement spontanés (civisme) » (2.1) traduit la mise en œuvre de cet objectif.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion des finances publiques Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Indicateur 2.1 : Taux de déclaration et de recouvrement spontanés (civisme) (P156)
 
@@ -426,7 +418,6 @@ Dans le contexte de la mise en œuvre du prélèvement à la source au 1er janvi
 Son périmètre est constitué des impôts locaux, de l'impôt sur la fortune immobilière et des rôles supplémentaires d'impôt de solidarité sur la fortune.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Gestion des finances publiques Mission 15 -->
 
 Exprimé en taux, il comprend :
 
@@ -477,7 +468,6 @@ La persistance des difficultés dans de nombreux secteurs d’activité et les i
 La trajectoire est stabilisée à 99,4 %. Elle correspond au niveau de recouvrement de l'IR-PS constaté avant mise en œuvre du « PAS », l’objectif étant de conserver avec le PAS ce très bon résultat. L’atteinte de cet objectif pourra être mesurée pour la première fois fin 2021 s’agissant des revenus de 2019 après l’émission des avis d’impôt à l’été 2020 et une année complète de recouvrement forcé.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion des finances publiques Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 - Sous-indicateur : « Taux brut de recouvrement des impôts des particuliers non prélevés à la source (hors CF) »
 
@@ -508,7 +498,6 @@ Pour ces mêmes raisons, la trajectoire pour 2022-2023 est stabilisée à 97 %.
 Ce niveau de cible a néanmoins vocation à prendre en compte dans les années à venir les réflexions de la DGFiP dans le domaine de l’unification des missions du recouvrement, dans lequel les produits locaux pourraient entrer à terme si des gains d’efficience peuvent être démontrés.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Gestion des finances publiques Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -549,7 +538,6 @@ Ce niveau de cible a néanmoins vocation à prendre en compte dans les années �
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion des finances publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -583,7 +571,6 @@ Ce niveau de cible a néanmoins vocation à prendre en compte dans les années �
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Gestion des finances publiques Mission 19 -->
 
 <!-- tableau id=p019-t170 pages=19 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -615,7 +602,6 @@ Ce niveau de cible a néanmoins vocation à prendre en compte dans les années �
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Gestion des finances publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -651,7 +637,6 @@ Ce niveau de cible a néanmoins vocation à prendre en compte dans les années �
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Gestion des finances publiques Mission 21 -->
 
 <!-- tableau id=p021-t170 pages=21 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -695,7 +680,6 @@ Ce niveau de cible a néanmoins vocation à prendre en compte dans les années �
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -724,7 +708,6 @@ La mise en œuvre de la déclaration automatique – nouveau mode de déclaratio
 La DGFiP continuera de participer pleinement au chantier piloté par la mission interministérielle France Recouvrement de mise en place du portail commun du recouvrement fiscal et social partagé entre les trois administrations concernées, ACOSS, DGDDI, et DGFiP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION STRATÉGIQUE Programme n° 156 25 -->
 
 D’autre part, la démarche d'unification du recouvrement fiscal autour de la DGFiP sera poursuivie. Elle garantira un recouvrement plus efficient, avec une consolidation de la notion d'interlocuteur fiscal unique pour les entreprises.
 
@@ -757,7 +740,6 @@ L’organisation de la dépense en mode facturier sera également développée a
 Pour simplifier la production des états comptables, améliorer la lisibilité de l’information financière, fiabiliser les données comptables, et constituer un meilleur outil de gestion pour les exécutifs locaux, un compte financier unique (CFU) pour les collectivités territoriales sera mis en place. Compte tenu du contexte sanitaire, l’article 137 de la loi de finances pour 2021 a acté le décalage d’un an de son expérimentation, qui débutera donc à partir du CFU 2021 établi début 2022 (vague 1) avec près de 80 collectivités territoriales et groupements engagés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Dans un environnement économique où la régularité de la dépense publique et la maîtrise des délais de paiement demeurent centraux tant pour l’État, ses établissements publics et les collectivités territoriales que pour leurs fournisseurs, notamment les petites et moyennes entreprises, l’efficacité de la chaîne financière doit aller de pair avec la célérité dans le paiement des dépenses publiques. Le niveau élevé de performance atteint dans ces deux domaines sera maintenu pour 2022. En 2020, le « Délai global de paiement des dépenses de l’État » et le « Délai de paiement par les comptables des dépenses du secteur local » dépassent leurs objectifs (respectivement 15,17 jours pour une cible à 20 jours et 5,99 jours pour une cible à 7 jours) et demeurent sensiblement en deçà des délais maximum fixés par la réglementation.
 
@@ -784,7 +766,6 @@ La DGFiP s'engage à augmenter de 25 % en 2022 par rapport à 2019 (+30 % à l
 Par ailleurs, dans le cadre de la relocalisation de services de la DGFiP dans des villes petites et moyennes de 2500 emplois situés dans les grandes métropoles, autre volet en cours de la démarche, 21 services ont été installés dans 19 communes le 1er septembre 2021, correspondant à un redéploiement de près de 500 emplois.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION STRATÉGIQUE Programme n° 156 27 -->
 
 La relation de confiance :
 
@@ -817,7 +798,6 @@ La contribution de la DGFiP au rétablissement des finances publiques est import
 À titre d’exemple, depuis le printemps 2021, des assistants digitaux (AD) sont déployés progressivement au sein du réseau « amendes » de la DGFiP. Ces nouveaux outils assurent de manière automatique le traitement des virements bancaires reçus sur le compte banque de France des postes comptables concernés. Dès la mise en œuvre de leurs premières fonctionnalités, plus de 50 % des relevés Banque de France ont été automatiquement traités, avec des pics pouvant aller jusqu'à 80 % certains jours. Les services amendes de la DGFiP vont ainsi être progressivement déchargés de tâches chronophages et répétitives, leur permettant ainsi de pouvoir se concentrer sur des missions à plus forte valeur ajoutée et d’engager davantage d'actions en recouvrement, pour améliorer in fine les résultats de la mission.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 La DGFiP doit conduire des réformes majeures dans les années qui viennent au titre de la transformation de l’action publique. Elle s'adapte ou concourt aux suppressions d'emplois, tout en se fixant des objectifs de performance ambitieux, notamment en matière de qualité de service délivrée à ses usagers.
 
@@ -852,7 +832,6 @@ OBJECTIF 1 Améliorer l'efficacité de la lutte contre la fraude fiscale et du t
 ### INDICATEUR 3.1 Taux d'intervention et d'évolution de la productivité
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -877,7 +856,6 @@ Cet objectif et les indicateurs associés visent à mesurer l’efficacité des 
 La lutte contre la fraude fiscale vise à appréhender l’ensemble des manquements à la loi fiscale qui portent atteinte tant à la concurrence entre les acteurs économiques qu’aux recettes publiques. L’action de la DGFiP recouvre la détection et la sanction des comportements révélant une attitude de fraude caractérisée de la part de contribuables qui s’affranchissent délibérément du respect de leurs obligations en la matière, mais aussi la transmission d’un certain nombre de ces affaires à l’autorité judiciaire. Les comportements de fraude s’adaptent en permanence à leur environnement et des fraudes plus complexes, plus sophistiquées se sont développées. Dans ce contexte, le développement de la programmation du contrôle par intelligence artificielle (IA) et «  data mining » vise à accroître, par un meilleur ciblage, le nombre de fraudes détectées, redressées et recouvrées. Le contrôle des opérations internationales est également un axe essentiel du contrôle fiscal. L'efficacité de la lutte contre la fraude nécessite aussi de renforcer la qualité et la professionnalisation de la chaîne du contrôle fiscal. Elle vise à dynamiser, par le renforcement des synergies entre tous les acteurs, le recouvrement offensif des créances qui constitue une finalité essentielle des procédures de contrôle fiscal. La traduction financière effective des rappels d’impôt mis à la charge des contribuables est en effet une des clés permettant de donner à l’action de l’administration une dimension réellement dissuasive. L’indicateur « Efficacité de la lutte contre la fraude fiscale » (1.1) traduit la mise en œuvre de cet objectif sous ces différents angles.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le traitement des dépenses publiques s'appuie sur l'optimisation des circuits de la dépense liée à la commande publique. La DGFiP poursuit la réorganisation des structures en charge de cette mission, en prolongeant l'expérimentation des rapprochements entre les services facturiers de la sphère de l'État et les centres de services partagés. Les centres de gestion financière nés de ces rapprochements s’inscrivent dans une démarche plus large que le seul cycle de la dépense. Ils permettront d'apporter une meilleure qualité de service à la fois aux services prescripteurs et aux fournisseurs de l’État, de fluidifier la chaîne de la dépense et d'accroître son efficacité. L'indicateur « Traitement des dépenses publiques » (1.2) permet de mesurer le déploiement de ces nouveaux services à travers le sous-indicateur « Nombre de centres de gestion financière mis en place » (1.2.1).
 
@@ -917,7 +895,6 @@ Il est centré sur les seules directions spécialisées du contrôle fiscal (DiR
 - Sous-indicateur : “Taux net de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal (CFE et CSP) prises en charge en N-1”
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 31 -->
 
 Il comprend, au dénominateur, le montant des créances nettes issues du contrôle fiscal externe (CFE) ou sur pièces (CSP) au titre d’une année (en principal, soit droits et pénalités d'assiette : intérêts de retard, amendes et majorations, mais hors pénalités de recouvrement) et, au numérateur, les encaissements effectifs sur lesdites créances, total arrêté au 31 décembre de la première année suivant celle de la prise en charge.
 
@@ -968,7 +945,6 @@ Toutefois, la crise sanitaire exceptionnelle rencontrée depuis 2020 pourrait av
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1026,7 +1002,6 @@ Cet écart résulte :
 En PLF 2021, sur 475 dépenses fiscales, 143 ont été chiffrées avec une fiabilité "très bonne" (soit 19 de plus qu’en PLF 2020), 91 avec une fiabilité "bonne", 142 avec une fiabilité "ordre de grandeur", 65 n'ont pas été chiffrées et 34 ne produisaient pas encore d’incidence budgétaire au titre de l’année 2019. En montant, les dépenses fiscales dont le coût est estimé en PLF 2021 avec une fiabilité bonne ou très bonne représentent 81 % du coût total des dépenses fiscales chiffrées.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 33 -->
 
 Ce résultat est le fruit du travail interministériel de fiabilisation du chiffrage des dépenses fiscales, tant en exécution qu'en prévision, réalisé chaque année à l'occasion de la publication du tome II des voies et moyens annexé au PLF. Ainsi, au-delà de la mise à jour des données utiles aux chiffrages des dépenses fiscales, les nouvelles données disponibles sont recherchées pour améliorer l’estimation des dépenses fiscales chiffrées en ordre de grandeur ou pour évaluer celles qui n'ont pu l'être par le passé. Des révisions méthodologiques sont également opérées à chaque loi de finances dans le souci constant d'apporter l'information la plus fiable au Parlement.
 
@@ -1067,7 +1042,6 @@ L’objectif de 75 % des instructions fiscales publiées au BOFiP dans un déla
 Administration au service du citoyen, la DGFiP s’organise pour répondre aux besoins de ses divers publics ainsi que partenaires. Elle met en place un nouveau réseau de proximité qui va significativement accroître sa présence sur le territoire afin de mieux répondre à leurs attentes, s'engage dans une relation de confiance avec eux et sur la qualité qu'elle leur délivre, et enfin déploie une offre de service dématérialisée à leur profit.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 En matière de proximité du service public, la DGFiP souhaite offrir dans les zones où le besoin de présence de l’État est particulièrement fort un service public répondant mieux à cette demande. Il s'agira notamment d'augmenter sensiblement le nombre d’accueils de proximité de la DGFiP à destination de ses usagers particuliers quelle qu’en soit la forme : déploiement du réseau France Services, permanences dans les locaux des collectivités locales, dispositifs mobiles, avec une attention particulière accordée à l’accompagnement numérique. L'avancée de ce déploiement est mesurée par le sous-indicateur « Pourcentage d'augmentation du nombre de communes avec un accueil de proximité DGFiP » (2.1.1).
 
@@ -1082,7 +1056,6 @@ Les évaluations réalisées par la Direction de l'Immobilier de l'État (DIE), 
 En tant que teneur des comptes publics, la DGFiP se situe au cœur des opérations qui affectent l’activité et le patrimoine de l’État, ainsi que des collectivités et des établissements publics locaux et hospitaliers. La qualité des comptes, obligation désormais constitutionnelle, est mesurée dans le secteur public local par le nouvel « Indicateur de pilotage comptable (IPC) » (2.2.1) issu des travaux menés par le Comité de fiabilité des comptes locaux, instance pilotée par la DGFiP et associant la Cour des comptes et les représentants des associations d’élus.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 35 -->
 
 En matière de délais de paiement des dépenses publiques, la réaffirmation du délai maximum de paiement pour les marchés publics à 30 jours, rappelé par le décret n° 2013-269 du 29 mars 2013, a conforté la politique de la DGFiP visant à réduire ses propres délais d’instruction et à sensibiliser l’ensemble des acteurs concernés par l’amélioration du circuit de la chaîne de la dépense. Les enjeux économiques pour les fournisseurs de l’État et des collectivités locales sont majeurs, en particulier pour les PME.
 
@@ -1110,7 +1083,6 @@ Au service de ses usagers, la DGFiP veille à l’amélioration constante de son
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1163,7 +1135,6 @@ La mesure du taux de réponses englobe les services des impôts des particuliers
 [^2]: 2 - « messagerie » (prévision 2021 = 78,5 % ; prévision 2022 = 79,5 % ; prévision 2023 = 80 %)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 37 -->
 
 La messagerie sécurisée E-Contacts demeure le mode de contact d'avenir. Les boîtes aux lettres fonctionnelles n'ont pas pour leur part vocation à être pérennisées.
 
@@ -1218,7 +1189,6 @@ La trajectoire définie dans le PAP 2021 est confirmée : la prévision est mai
 La trajectoire est stabilisée à un haut niveau de performance (> 80 %) sur la durée du nouveau triennal.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Sous-indicateur : “Indice de satisfaction des collectivités territoriales concernant les prestations des CDL”
 
@@ -1263,7 +1233,6 @@ Alors que l'expérimentation de la certification des comptes a vocation, à term
 Le remplacement de l’indice de qualité des comptes locaux (IQCL) par ce nouvel indicateur (IPC) s’inscrit dans cette démarche d’élargissement de la qualité comptable à l’ensemble des collectivités. Il s’agit également d’en simplifier le calcul et d’améliorer son pilotage infra-annuel. Le périmètre de l’indicateur est par ailleurs élargi à l’ensemble des services publics industriels et commerciaux, mais aussi aux établissements sociaux et médico-sociaux. Enfin, sa restitution est améliorée puisqu’elle est issue directement de l’infocentre DELPHES et le résultat sera accessible directement par l’ordonnateur.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 39 -->
 
 La mesure de la qualité des comptes s’exprime à travers 33 points de contrôles significatifs de respect de la réglementation budgétaire et comptable répartis sur sept thématiques (immobilisations, provisions et dépréciations, fonds propres et subventions, stocks, trésorerie, comptes de tiers, produits et charges).
 
@@ -1317,7 +1286,6 @@ La trajectoire est stabilisée à 20 jours. Elle correspond aux engagements du g
 La mise en place du contrôle hiérarchisé de la dépense, des paiements à juste date fixée d’un accord commun entre le comptable et les services ordonnateurs, le déploiement du mode de gestion des factures par des services spécialisés dits services facturiers (points uniques de traitement des factures d’un ou plusieurs ordonnateurs tant au niveau central que déconcentré), la poursuite de l'expérimentation des CGF, et à terme leur généralisation, le déploiement de la facturation électronique ou encore la mise en place du service fait présumé et la comptabilisation automatique de certaines demandes de paiement sont des leviers efficaces pour améliorer les délais propres au comptable, mais aussi aider l’ordonnateur à réduire les siens.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Sous-indicateur : “Délai de paiement par les comptables des dépenses du secteur local”
 
@@ -1355,7 +1323,6 @@ La dématérialisation est considérée comme totale dès lors que plus de 90 %
 L'indicateur couvre l'ensemble des encaissements opérés dans la sphère DGFiP (sphère fiscale, secteur public local, déposants de fonds au Trésor…). Il rapporte le montant des paiements effectués par un moyen de paiement dématérialisé (prélèvement, virement et carte bancaire) au montant total des encaissements réalisés par paiements dématérialisés et non-dématérialisés (effets de commerce, chèque et numéraire).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 41 -->
 
 Source des données : DGFiP
 
@@ -1386,7 +1353,6 @@ Plusieurs évolutions tendent à favoriser le recours aux paiements dématérial
 Compte tenu de l’ensemble de ces leviers d’actions, une progression constante de l’indicateur est attendue chaque année, avec une cible de 98 % en 2023.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -1435,7 +1401,6 @@ Remarques :
 - une revue des éléments de charge pris en compte dans le périmètre de l’indicateur sera menée pour le prochain triennal budgétaire.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 43 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1464,7 +1429,6 @@ L'estimation de l'évolution de la productivité est fondée sur la hausse de la
 Ainsi, la prévision 2022 et la cible 2023 s’établissent à 4,9 %.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1505,7 +1469,6 @@ Ainsi, la prévision 2022 et la cible 2023 s’établissent à 4,9 %.
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 45 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1544,7 +1507,6 @@ Ainsi, la prévision 2022 et la cible 2023 s’établissent à 4,9 %.
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p046-t226 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1566,7 +1528,6 @@ Ainsi, la prévision 2022 et la cible 2023 s’établissent à 4,9 %.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 47 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1593,7 +1554,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1637,7 +1597,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 49 -->
 
 <!-- tableau id=p049-t233 pages=49 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1682,7 +1641,6 @@ Le plafond d’emplois a été construit sur :
 - la suppression de – 794,18 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, aux -1 506 suppressions en ETP au titre de 2022 ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - l’extension année pleine des suppressions figurant dans le PAP 2021, soit -1800 ETP. L’effet année courante 2021 de ces suppressions étant estimé à - 1155 ETPT, l’extension année pleine s’établit en prévision à - 645 ETPT. Compte tenu du calendrier budgétaire et des modalités de détermination du plafond d’emplois, il ne tient pas compte de l’éventuelle évolution du schéma d’emplois en cours d’exécution sur 2021 ;
 
@@ -1733,7 +1691,6 @@ Pour l’année 2022, l’évolution des effectifs est retracée (à périmètre
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 51 -->
 
 Toutes catégories confondues, 6314 départs sont prévus, dont 4100 au titre des départs à la retraite et 516 au titre des autres départs définitifs. Ceux-ci correspondent aux radiations des cadres, décès, départs à l’extérieur du ministère d’agents appartenant à une autre administration, collectivité ou établissement public accueillis au sein du programme, ainsi qu’aux démissions de fonctionnaires et d’agents contractuels et aux fins de contrat.
 
@@ -1785,7 +1742,6 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois de juill
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Depuis 2021, les effectifs d'administration centrale intègrent la Direction de la Législation Fiscale (DLF) dont les effectifs (198 ETPT) et les crédits afférents ont été transférés du programme 305 vers le programme 156.
 
@@ -1825,7 +1781,6 @@ Le programme comprend 96 369 ETPT:
 - L’action n° 07 “ Gestion financière du secteur public local hors fiscalité ” comporte 18 737 ETPT qui correspondent à 19,44 % de l’ensemble des ETPT du programme.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 53 -->
 
 - L’action n° 08 “ Gestion des fonds déposés ” comporte 775 ETPT qui correspondent à 0,80 % de l’ensemble des ETPT du programme.
 
@@ -1873,7 +1828,6 @@ Les effectifs gérés sont exprimés en effectifs physiques.
 - Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d'emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins en emplois et en compétences et prévision des évolutions quantitatives et qualitatives des métiers, valorisation et maintien des compétences rares, constitution d’un répertoire des métiers, anticipation des recrutements et des formations, accompagnement des projets et parcours professionnels des agents, constitution de viviers de compétences, animation de bourses aux emplois, appui méthodologique aux services dans le domaine de RH, etc.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Périmètre retenu pour les effectifs gérés :
 
@@ -1934,7 +1888,6 @@ En revanche ne sont pas comptabilisés :
 Le montant prévu pour l’allocation au retour à l’emploi (ARE) est de 3,5 M€ pour 846 bénéficiaires.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 55 -->
 
 <!-- tableau id=p055-t141 pages=55 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1982,7 +1935,6 @@ Les personnels du programme connaissent une évolution de leur rémunération li
 La ligne "Autres" de la rubrique "Rebasage de dépenses au profil atypique - hors GIPA" regroupe notamment les crédits relatifs aux rappels sur exercices antérieurs (5 M€), au financement du dispositif de rupture conventionnelle pour un montant de 7 M€, ainsi qu’à des primes prévues dans le cadre du COM afin d’accompagner les agents mobilisés par la gestion et les transformations en cours (18 M€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La ligne "Prestations sociales et allocations diverses - catégorie 23" de la rubrique "Autres variations des dépenses de personnel" comporte le financement de 18 224 655€ au titre de la protection sociale complémentaire.
 
@@ -2033,7 +1985,6 @@ L'enveloppe de 2,6 M€ permet le financement de mesures catégorielles (hors C
 - l'extension du dispositif prime d’accueil déjà en vigueur à la DGFIP aux agents qui rejoignent les Maisons France Services.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 57 -->
 
 ### ACTION SOCIALE - HORS TITRE 2
 
@@ -2061,7 +2012,6 @@ La réalisation 2020 à 891€ de coût bureautique par poste s’explique par u
 Ces achats importants, comprenant des livraisons et installations concentrées sur le second semestre 2020, ont généré un surnombre temporaire de postes par agent, ayant vocation à se réduire en 2021. Pour 2022 la hausse à 750€ du coût prévisionnel s'explique par une projection de hausse du coût de la téléphonie en raison de la bascule en cours à la téléphonie sur IP (TOiP).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2111,7 +2061,6 @@ En 2022 et 2023, il apportera :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 59 -->
 
 <!-- tableau id=p059-t143 pages=59 -->
 - **Titre** : Évolution du coût et de la durée
@@ -2161,7 +2110,6 @@ Parallèlement, ce projet vise également à fluidifier les relations des agents
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L'évolution du coût du projet est liée à une extension de son périmètre (comprenant désormais à la fois les applications Topad, Géographie revisitée et visio). Cette révision a généré une charge supplémentaire sur l'ensemble des phases du projet, générant des coûts additionnels ainsi qu'une extension du périmètre de l'assistance externe.
 
@@ -2210,7 +2158,6 @@ La modification du coût complet et du planning prévisionnel de déploiement du
 A terme, le passage à une architecture informatique à l’état de l’art permettra de réduire les coûts de maintenance de l'applicatif.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 61 -->
 
 ### PILOTAGE ET ANALYSE DU CONTROLE - PILAT
 
@@ -2261,7 +2208,6 @@ La durée et le coût du projet se trouvent augmentés en raison de la crise san
 Par ailleurs, une stratégie d’accompagnement et de déploiement est en cours d’élaboration et sera chiffrée lors d’une prochaine actualisation.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ROCSP - RECOUVREMENT OPTIMISÉ DES CRÉANCES DE LA SPHÈRE PUBLIQUE
 
@@ -2303,7 +2249,6 @@ Les gains, attendus dès la première phase, portent sur :
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 63 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2338,7 +2283,6 @@ Le montant des restes à payer au 31 décembre 2021 concerne des dépenses ne pe
 - de rénovation qui permettent d’optimiser les implantations immobilières et de réduire les coûts de fonctionnement pour la DGFiP ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - de sécurisation renforcée des bâtiments, notamment pour les postes les plus sensibles ;
 
@@ -2349,7 +2293,6 @@ Le montant des restes à payer au 31 décembre 2021 concerne des dépenses ne pe
 - en outre, l'évolution depuis la gestion 2019 des règles de gestion comptable et budgétaire des baux qui nécessite d'engager la totalité des AE dès la prise à bail, impacte également le solde des engagements non couverts par des paiements.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2385,7 +2328,6 @@ L’activité de contrôle s’inscrit dans une stratégie nationale articulé a
 - le renforcement du civisme fiscal. La nouvelle relation de confiance s’appuie sur la mise en œuvre de la loi « pour un État au service d’une société de confiance » (ESSOC) de 2018. Plusieurs dispositifs s’inscrivent dans cette action de prévention. On peut noter l’offre de partenariat fiscal pour les entreprises de taille intermédiaire (ETI) et les grandes entreprises, assuré par le « Service partenaire des entreprises » (SPE) au sein de la DGE.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Poursuivant le même objectif, le bureau « Prévention et résolution des différends internationaux » de la DGFiP a ouvert en mars 2019 un guichet international de conseil.
 
@@ -2430,7 +2372,6 @@ Avec 1 369 ETPT et compte tenu de leur structure par catégorie, l’action n°�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 67 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -2474,7 +2415,6 @@ Pour améliorer la qualité du service aux usagers et accompagner les petites en
 Certaines tâches d’expertise nécessitant à la fois une plus grande technicité et une organisation du travail adaptée sont assurées par des pôles de compétence spécialisés. Le recouvrement des créances les plus difficiles, portant sur les impôts des particuliers et des professionnels, est assuré par des pôles de recouvrement spécialisés.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La DGFiP continue de mener des travaux de simplification des démarches des professionnels, en collaboration avec les représentants des usagers et d’enrichissement de son offre de services en ligne.
 
@@ -2505,7 +2445,6 @@ Les emplois affectés à l’action n° 02 “Fiscalité des PME” corresponden
 L’action n° 02 mobilise 18 167ETPT qui correspondent à 20,16 % du total des crédits de titre 2 du programme.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 69 -->
 
 <!-- tableau id=p069-t150 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2561,7 +2500,6 @@ Ces dépenses relèvent essentiellement des domaines d’activités suivants:
 - l’activité « service applicatif fiscalité : assiette et taxation des professionnels », dont relève la maintenance des applications de la sphère professionnelle. Les crédits affectés financeront notamment les chantiers liés à la prise en compte des nouveautés en matière de TVA, en particulier la mise en place du guichet unique (projet
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 OSS). Le projet ADELIE (compte fiscal des professionnels) est également financé au titre de cette activité tout comme les projets ISCFE-IFER (contribution foncière des entreprises) et IRIA-PRO (Intégration et recette inter applicative des projets du domaine professionnel);
 
@@ -2601,7 +2539,6 @@ L’action est mise en œuvre en s’appuyant sur le réseau de la DGFiP et sur 
 Le droit à l’erreur est désormais totalement intégré dans la doctrine interne de la DGFiP. En outre, l’accueil sur rendez-vous est proposé dans tous les services des impôts des particuliers et devient un mode de contact de plus en plus utilisé par les usagers. Des rendez-vous téléphoniques sont également proposés. La couverture de l’ensemble du territoire par les plateformes d’appels à distance, désormais achevée, produit à présent sa pleine mesure. S’agissant, enfin, du canal internet, les questions-réponses sont massivement utilisées par les usagers  ; en outre, un « chatbot » a été mis en place en page d’accueil de la messagerie sécurisée afin de guider les usagers et leur permettre de trouver directement la réponse à leur question, dans de nombreux cas.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 71 -->
 
 La direction des impôts des non-résidents (DINR) est l'interlocuteur de référence des contribuables situés sur des territoires hors de la souveraineté nationale. Elle leur offre un panel de services élargi, avec par exemple la possibilité de payer tous les impôts, y compris locaux.
 
@@ -2628,7 +2565,6 @@ Enfin, l’activité de contrôle des particuliers, tout comme celle de contrôl
 - le renforcement de la relation à l’usager, par le traitement plus rapide des litiges et la recherche de la meilleure acceptation des contrôles en offrant une plus grande sécurité juridique.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - l'importance du recouvrement. Dans la droite ligne de la mission France Recouvrement qui poursuit le développement des synergies entre les sphères fiscales et sociales, la DGFiP promeut l’automatisation et la dématérialisation accrue du recouvrement.
 
@@ -2678,7 +2614,6 @@ Avec 30 616 ETPT et compte tenu de leur structure par catégorie, l’action n°
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 73 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -2716,7 +2651,6 @@ DÉPENSES D’INVESTISSEMENT
 Les crédits d’investissement affectés à cette action s’élèvent globalement à 5,91 M€ en AE et 5,68 M€ en CP et sont dédiés à des dépenses informatiques de centrale d'acquisition de matériel de type serveurs, de logiciels ou d'achat de prestations.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 9,6 %
 
@@ -2754,7 +2688,6 @@ Les principaux axes d’amélioration mis en œuvre par la DGFiP sont :
 - le renforcement du contrôle interne pour fiabiliser les comptes ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 75 -->
 
 - l’enrichissement de l’information financière ;
 
@@ -2795,7 +2728,6 @@ S’y ajoutent également les personnels des services de contrôle budgétaire e
 Les emplois affectés à l’action n° 05 "Gestion financière de l’État hors fiscalité” s’élèvent à 10 595 ETPT et mobilisent 10,70 % du total des crédits de titre 2 du programme.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2850,7 +2782,6 @@ Les dépenses portées par la DGFiP pour CHORUS sont liées aux travaux d’inte
 Relèvent également de l’action 5 les dépenses liées aux projets CIR (compte individuel de retraite), DEMETER2C (remplacement de DDR3 et SCR3), et les travaux de réécriture de l’application PAY (projet PAYSAGE).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 77 -->
 
 4- Les frais de justice engagés par les directions locales des finances publiques pour l’exercice des poursuites en matière de recouvrement des amendes et des produits divers s’élèvent à 0,21 M€ en AE et en CP.
 
@@ -2890,7 +2821,6 @@ Dans le cadre de la stratégie de numérisation de la DGFiP, un objectif majeur 
 La réforme de la gestion des pensions a été menée à son terme prévu fin 2020, avec la bascule des derniers ministères et organismes employeurs dans le nouveau processus de départ à la retraite des fonctionnaires, qui fait du SRE l’interlocuteur direct et unique du futur pensionné en matière de retraite. L’usager est dorénavant accompagné sur ses droits à retraite tout au long de sa carrière par le SRE, grâce aux services en ligne de l’ENSAP et un parcours usagers certifié par l’AFNOR.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le SRE a également développé une offre de services à destination des employeurs, afin de maintenir un haut niveau de qualité des CIR. Il les accompagne ainsi en proposant informations, formations et assistance tout au long de l’année sur les plans réglementaire et informatique.
 
@@ -2923,7 +2853,6 @@ Ils correspondent aux effectifs du service des retraites de l’État (SRE), à 
 L’action n° 06 mobilise 995 ETPT et 1,01 % du total des crédits de titre 2 du programme.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2977,7 +2906,6 @@ Les crédits susceptibles d’être rattachés à cette action par voie d’attr
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’action nº 07 « Gestion financière du secteur public local hors fiscalité » correspond à la tenue des comptes des collectivités locales et établissements publics locaux, au paiement de leurs dépenses et au recouvrement de leurs recettes, ainsi qu’aux missions de conseil budgétaire, fiscal et financier assurées à leur bénéfice par les services de la DGFiP.
 
@@ -3014,7 +2942,6 @@ Les principaux axes d’amélioration mis en œuvre par la DGFiP sont :
 - la mise en œuvre de la facturation électronique qui vise à simplifier et accélérer les processus de gestion des entreprises et des entités publiques.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 81 -->
 
 <!-- tableau id=p081-t156 pages=81 -->
 - **Titre** : EFFECTIFS
@@ -3069,7 +2996,6 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 1- Les dépenses de fonctionnement de la direction spécialisée des Finances publiques pour l’Assistance publique - Hôpitaux de Paris (DSFP AP-HP) et des pôles inter-régionaux d’apurement administratif (PIAA) à hauteur de 1,47 M€ en AE et 2,30 M€ en CP.
 
@@ -3107,7 +3033,6 @@ Les crédits d’investissement affectés à cette action (1,60 M€ en AE et 0
 L’action n°08 « Gestion de fonds déposés » correspond aux services bancaires rendus non seulement aux organismes publics, correspondants du Trésor (établissements publics nationaux ou locaux, organismes de la sphère État, régies des collectivités territoriales et organismes chargés de la gestion des investissements d’avenir) qui ont pour obligation de déposer leurs fonds auprès de l’État, mais aussi à la clientèle de la Caisse des dépôts et consignations (CDC), pour laquelle la DGFiP agit en qualité de préposé.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 83 -->
 
 En tant que banque des organismes qui ont l'obligation de dépôt de fond au Trésor (DFT), la DGFiP leur fournit toute une gamme de services financiers et de prestations bancaires, conformes aux standards de la place bancaire (gestion monétique, outils de paiement en ligne, etc.). La DGFiP poursuit leur montée en gamme en modernisant les outils de tenue des comptes bancaires de sa clientèle.
 
@@ -3152,7 +3077,6 @@ L’action n°08 mobilise 775 ETPT et 0,76 % du total des crédits de titre 2 d
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -3196,7 +3120,6 @@ Répondant à l'exigence d'efficience, la poursuite de l'adaptation des structur
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 85 -->
 
 Les effectifs affectés à l’action « Soutien » comprennent : les personnels affectés sur des fonctions transversales et de support (RH, formation, gestion du budget, contrôle de gestion, …) en directions régionales et départementales des finances publiques, recettes des finances, directions nationales et spécialisées et au sein de l’administration centrale. Il s’agit de l’ensemble des activités de la DGFiP permettant aux autres acteurs du programme de réaliser leurs missions.
 
@@ -3238,7 +3161,6 @@ La réorganisation territoriale se concrétise également par la mise en œuvre 
 Ces opérations impliquent le financement préalable de travaux d’aménagement dans les sites destinés à accueillir les personnels à reloger, entraînant par la suite possiblement la libération des locations ou des biens à céder.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Par ailleurs, la mise en œuvre de l’axe stratégique du COM « Améliorer l’accessibilité, la qualité des services publics et la relation de proximité avec les usagers » nécessitera la reconfiguration dans les années à venir des accueils des services conservés dans le cadre du NRP.
 
@@ -3277,7 +3199,6 @@ A ce titre, les projets du NRP et de la démétropolisation impacteront égaleme
 Ce poste est décliné en briques « informatique des services centraux » destinées à des projets transverses et par conséquent non rattachables à une action particulière de politique publique, « frais de réseau » , « télécommunications », « impression et reprographie », « formation » et « loyers non budgétaires »
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 87 -->
 
 a- Les crédits budgétés pour l'informatique des services centraux s'élèvent à 94 M€ en AE et 121,12 M€ en CP. Ils sont destinés au financement :
 
@@ -3328,7 +3249,6 @@ Les dépenses du titre 5 (à hauteur de 27,60 M€ en AE et 38,39 M€ en CP) 
 - du maintien en condition technique du SI : il s’agit des dépenses qui devraient être faites chaque année pour les travaux d’entretien technique réguliers des applications afin d’éviter que la dette technique ne dégrade la continuité de fonctionnement, le coût et l’évolutivité du parc applicatif de la DGFiP.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 2- Aux dépenses d’investissement immobilier à hauteur de 12,10 M€ en AE et 18,10 M€ en CP, et visent principalement à accompagner les évolutions du réseau de la DGFiP et celles prévues en 2022 sur le programme 156 viendront en complément des financements du compte d’affectation spéciale immobilier.
 
@@ -3368,7 +3288,6 @@ La DLF est en outre chargée de la rédaction des textes d’application de la l
 - des services territoriaux de la DGFiP, qu’elle assiste dans l’interprétation de dispositions juridiques complexes afin de garantir une application uniforme du droit.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 89 -->
 
 3) La DLF contribue enfin à l’élaboration de la norme fiscale au niveau international :
 
@@ -3423,7 +3342,6 @@ Les crédits de fonctionnement de l’action n° 10 « Élaboration de la légis
 Ces dépenses comprennent, pour 0,15 M€ en AE et en CP, les dépenses métier de la DLF relevant du programme 156, telles que les dépenses de frais de déplacement.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -3454,7 +3372,6 @@ Aussi, au titre de ces activités, 0,45 M€ en AE et en CP sont budgétés en 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3493,7 +3410,6 @@ Le programme rassemble des acteurs qui agissent sur l’ensemble des leviers de 
 Dans une logique d’amélioration continue de la qualité des informations transmises au Parlement, aux ministères et à la Cour des comptes, la direction du budget rehausse son niveau d’ambition quant à l’enquête de satisfaction relative à la qualité des objectifs, des indicateurs et de la justification au premier euro (JPE) des programmes du budget de l'État.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières PRÉSENTATION STRATÉGIQUE Programme n° 218 93 -->
 
 La publication prochaine d’une seconde édition enrichie du Rapport sur l’impact environnemental du budget de l’État (« budget vert ») dans le cadre du projet de loi de finances 2022 permettra d’approfondir l’évaluation de la compatibilité du budget de l’État avec les engagements internationaux de la France ainsi que les objectifs environnementaux fixés par le Gouvernement.
 
@@ -3536,7 +3452,6 @@ Au niveau ministériel, par ailleurs, la réforme de l’action sociale se pours
 Le secrétariat général coordonne  la mise en œuvre de la dématérialisation des démarches en ligne du ministère. Il a mis en place un Fonds de transformation ministériel (FTM) dédié à l’accompagnement financier des projets de modernisation et d’innovation numérique des directions. Ce fonds contribue à la dynamique ministérielle d’innovation et de transformation de l’action publique en ciblant plus particulièrement les projets relatifs à l’accompagnement des évolutions stratégiques des services, aux modalités de travail innovantes, à la dématérialisation des procédures et aux initiatives de start-ups d’État. Ces deux dernières années, l’accent a notamment été mis sur le renforcement des équipements favorisant le nomadisme informatique et la modernisation des installations audiovisuelles en salle de réunion, de manière à faciliter de nouvelles modalités de travail alliant présentiel et participation à distance. Les services numériques offerts aux agents, notamment en administration centrale, continueront cette année encore d’être adaptés pour permettre d’étendre davantage le nomadisme et le télétravail.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### c) L’amélioration de l’efficacité des fonctions support
 
@@ -3573,7 +3488,6 @@ Enfin, dans le domaine immobilier, l’effort de rationalisation de l’utilisat
 ### INDICATEUR 3.5 Efficience de la gestion immobilière
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 95 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3614,7 +3528,6 @@ Les outils destinés à informer le Parlement, les ministères et la Cour des co
 Ces nouveaux outils, l’amélioration poursuivie de la qualité de la documentation budgétaire, ainsi que l’élargissement du panel de l’enquête annuelle aux responsables de la fonction financière ministérielle et à la Cour des comptes, dont les premiers résultats ont été très positifs, justifient le rehaussement de la cible 2023 de 90  % à 95 %. La prévision actualisée pour 2021 et la prévision pour 2022 correspondent au taux de satisfaction atteint pour l’exercice 2020, soit 95 %.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.2 – Taux de satisfaction des commanditaires/clients
 
@@ -3665,7 +3578,6 @@ Afin de garantir l’objectivité des résultats, la réalisation des enquêtes 
 Les prévisions actualisées pour 2021 (6,4) et pour 2022 (6,5) anticipent une évolution prudente et progressive de l’indicateur dont la cible en 2023 est maintenue à 6,6. En effet, après la tendance favorable mesurée en 2020 (6,5), l’année 2021 est caractérisée par le déploiement de versions ou de solutions nouvelles de certaines des briques applicatives gérées ou administrées par l’AIFE dont la bonne prise en main ou la bonne réception par les partenaires et utilisateurs peut toujours comporter une part d’incertitudes, qu’une phase d’appropriation doit permettre de conforter. Ainsi, en 2021, doivent être assurés :
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 97 -->
 
 - le déploiement de 3 nouvelles versions de la solution de gestion des déplacements temporaires Chorus DT (février, juillet, novembre) ;
 
@@ -3702,7 +3614,6 @@ Précisions méthodologiques
 Source des données : les données sont issues du secrétariat général pour les données relatives à la prestation « restauration », de l’Association pour le logement du personnel des administrations financières (ALPAF) pour la mise en œuvre de la prestation «  aide au logement », et de l’Association éducation plein air finances (EPAF) pour la mise en œuvre de la prestation « vacances enfants ». Ces deux associations, qui disposent d’un droit exclusif, sont liées au ministère de l'économie et des finances par une convention d’objectifs et de moyens.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Mode de calcul des sous-indicateurs  :
 
@@ -3733,7 +3644,6 @@ Ces indicateurs, qui restent pertinents, feront l’objet d’une réflexion en 
 Les leviers d’action identifiés pour contribuer à la maîtrise des coûts des fonctions support reposent sur quatre axes principaux : la globalisation et la standardisation des achats, la professionnalisation des fonctions support (notamment de la fonction de gestion des ressources humaines), l’efficience en matière bureautique et l’efficience de la gestion immobilière.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 99 -->
 
 ### La globalisation et la standardisation des achats
 
@@ -3780,7 +3690,6 @@ A compter de 2016, les règles appliquées pour la mesure des économies achats 
 Concernant les économies prises en compte à partir de 2017, la méthode a été ajustée ainsi : sur décision de la DAE, pour certains de ces achats non récurrents correspondant à des achats de projets de travaux bien identifiés de taille exceptionnelle (volume financier supérieur à 500 millions  € ) et dont la durée est supérieure à 3 ans et dont le montant des économies achat sur la durée totale du marché est supérieur à 20 millions  €, le total des économies achat sur la durée du marché est divisé par le nombre d’années du marché, le montant annuel d’économies achat ainsi défini sera pris en compte pour chaque année qui compose le marché.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Afin d’évaluer la performance achat globale nette sur la totalité des projets traités par les acheteurs, le principe de la prise en compte des modifications (ex-avenants) conclues pendant la vie des marchés et de leur impact sur la performance achat est acté pour les marchés notifiés à compter de 2017.
 
@@ -3836,7 +3745,6 @@ le ratio d’efficience de la gestion des ressources humaines, indicateur interm
 - au numérateur : le nombre de « gérants » consacrant la majeure partie de leur temps de travail à la gestion du personnel (unité de compte : ETP) dans les domaines suivants : gestion administrative, formation, suivi des conditions de travail et pilotage des ressources humaines. Sont exclus les effectifs en charge de la liquidation de la paye et des pensions (fonctions assurées pour le compte de l’ensemble des administrations) et les effectifs gérant les ayants droit des agents ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 101 -->
 
 - au dénominateur : le nombre d’agents gérés (unité de compte : effectifs physiques), c'est-à-dire les effectifs compris dans le plafond d’autorisation d’emplois du ministère de l'économie, des finances et de la relance. L’évolution des effectifs physiques est calculée en fonction du taux d’évolution du plafond d’emplois autorisés entre 2019 et 2020 par rapport à l’année 2019 soit une diminution de 1,75 %.
 
@@ -3888,7 +3796,6 @@ La crise sanitaire et les objectifs fixés dans le cadre du 5ème comité interm
 Les postes nomades étant plus chers à l'achat et offrant une durée d'amortissement moindre que les postes fixes, cela se traduit par un ratio d'efficience bureautique durablement augmenté.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Les bilans post-crise permettront d'affiner les valeurs prévisibles pour les années suivantes, en intégrant également le cas échéant les nouvelles stratégies d’achat sur le segment « poste de travail » (la révision de la stratégie interministérielle est en cours en cette année 2021 sous l’égide de la DAE).
 
@@ -3935,7 +3842,6 @@ Par ailleurs, les dépenses d’entretien courant, de maintenance préventive et
 Enfin, les dépenses d’entretien lourd, imputées sur le CAS « Gestion du patrimoine immobilier de l’État », devraient demeurer importantes car, malgré des besoins avérés, la réalisation de projets immobiliers a été différée dans un contexte budgétaire particulièrement contraint.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 103 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3968,7 +3874,6 @@ Enfin, les dépenses d’entretien lourd, imputées sur le CAS « Gestion du pa
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3999,7 +3904,6 @@ Enfin, les dépenses d’entretien lourd, imputées sur le CAS « Gestion du pa
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 105 -->
 
 <!-- tableau id=p105-t226 pages=105 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4022,7 +3926,6 @@ Enfin, les dépenses d’entretien lourd, imputées sur le CAS « Gestion du pa
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4054,7 +3957,6 @@ Dans ce cadre :
 - les crédits hors titre 2 du CISIRH sont transférés vers le programme 148 « Fonction publique », dont le responsable est la DGAFP, et ceux de la DITP vers le programme 349 « Fonds pour la transformation de l’action publique » dont le responsable est la DITP.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 107 -->
 
 <!-- tableau id=p107-t136 pages=107 -->
 - **Titre** : MODIFICATIONS DE MAQUETTE
@@ -4093,7 +3995,6 @@ Dans ce cadre :
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p108-t136 pages=108 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4139,7 +4040,6 @@ Les transferts de crédits hors titre 2 correspondent aux transferts suivants :
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 109 -->
 
 Pour 2022, le plafond d’emplois du programme s’élève à 4 964 ETPT, dont 15,7 % d'agents de catégorie A+, 43,4 % de catégorie A, 29,1 % de catégorie B et 11,8 % de catégorie C.
 
@@ -4188,7 +4088,6 @@ Le schéma d’emplois se traduit par une hausse de +81 ETP.
 Pour l’année 2022, l’évolution des effectifs est retracée dans les tableaux ci-après.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Hypothèses de sorties
 
@@ -4237,7 +4136,6 @@ Les dates moyennes d'entrées sont estimées comme intervenant au mois de juin p
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 111 -->
 
 <!-- tableau id=p111-t128 pages=111 -->
 - **Unité** : (en ETP)
@@ -4301,7 +4199,6 @@ Le recensement correspond au nombre d’apprentis relevant du T2 du ministère p
 Les indicateurs de gestion des ressources humaines sont présentés dans la partie « Objectifs et indicateurs de performance » de ce PAP (indicateur 3.3).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p112-t136 pages=112 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4361,7 +4258,6 @@ Il est prévu le versement de 1,5 M€ au titre de l’allocation de retour à 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 113 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique – hors GIPA » à hauteur de -3,6 M€ comprend :
 
@@ -4407,7 +4303,6 @@ Les coûts liés aux rémunérations d’activité s’entendent hors charges pa
 L’évolution des coûts comparée au PLF 2021 s’explique par la mise en cohérence de ces coûts avec les données constatées du RAP 2020.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p114-t136 pages=114 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4452,7 +4347,6 @@ Périmètre  : les chiffres mentionnés concernent le périmètre des immeubles
 (1-2) Surfaces : les surfaces SUB (surface utile brute) et SUN (surface utile nette) sont calculées conformément aux notes de la direction de l'immobilier de l’État concernant les définitions des surfaces, mesurages d’occupation et ratios.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 115 -->
 
 (5) L’entretien courant est de la responsabilité de l’administration occupante. Il recouvre principalement l’exploitation-maintenance (préventive et corrective) relevant de l’occupant ainsi que le matériel technique et les travaux courants, hors travaux d’aménagement des espaces, pour l’ensemble des bâtiments domaniaux et locatifs gérés par l’administration centrale du ministère de l’économie, des finances et de la relance.
 
@@ -4461,7 +4355,6 @@ Périmètre  : les chiffres mentionnés concernent le périmètre des immeubles
 (8) Le périmètre du ratio entretien lourd / SUB s’applique au parc domanial stricto sensu, et diffère de celui retenu pour l’indicateur immobilier du volet performance de ce programme, qui s’applique à l’ensemble du parc.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4506,7 +4399,6 @@ Les efforts de concentration des centres d’hébergement engagés au MEFR depui
 En particulier, le centre totalement rénové et agrandi d’OSNY dans le cadre du PIA, complètement saturé fin 2018, a démontré l’intérêt économique de concentrer l’hébergement d’une partie de la production informatique d’autres départements ministériels (Justice, Culture et Education Nationale, Cour des Comptes) en plus de toutes les directions
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 117 -->
 
 MEFR hors DGFiP. Ces résultats ont conduit le Secrétariat général du ministère, en coordination avec la DGDDI, à proposer de répliquer une opération similaire de rénovation et d’extension du 4e datacentre cible situé à Toulouse.
 
@@ -4551,7 +4443,6 @@ Le projet SIRANO concerne la rénovation du système d’information décisionne
 L’allongement du projet et l’augmentation de son coût résultent de difficultés techniques d’intégration des différentes « briques » du nouveau Système d’Information (SI), de la complexité plus forte que prévue à reprendre les données du SI existant, et de plusieurs résultats de prototypage non concluants ayant entraîné des délais de réalisation supplémentaires.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ces difficultés ont conduit à une réorientation stratégique du projet en avril 2019, qui donne ses premiers résultats depuis le printemps 2020 :
 
@@ -4603,7 +4494,6 @@ A terme, il devrait permettre de rendre interopérables les profils d’acheteur
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 119 -->
 
 <!-- tableau id=p119-t130 pages=119 -->
 - **Titre** : Évolution du coût et de la durée
@@ -4631,7 +4521,6 @@ Le projet TNCP génère des gains sur la performance des achats et des gains ETP
 - une mutualisation des développements des outils et services (interopérabilité).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4668,7 +4557,6 @@ Ce montant tient compte :
 Les engagements non couverts à fin 2021 relèvent à près de 60 % de dépenses immobilières et logistiques et près de 30 % de dépenses informatiques.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 121 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4716,7 +4604,6 @@ L’action n° 02 a pour finalité de contribuer à une gestion rigoureuse et ef
 Cette action est mise en œuvre par l’inspection générale des finances (IGF), le service du contrôle général économique et financier (CGEFI),  la commission interministérielle de coordination des contrôles (CICC), la commission de certification des comptes des organismes payeurs des dépenses financées par les Fonds européens agricoles (CCCOP), le conseil de normalisation des comptes publics (CNoCP), l’autorité nationale des jeux (ANJ) et l’observatoire des jeux. Elle intègre également les moyens de TRACFIN et de la direction des affaires juridiques, ainsi que du service commun des laboratoires (SCL) et de l’agence française anticorruption (AFA).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le remboursement des agents mis à disposition des organismes extérieurs à l’administration, dont l’activité relève du programme, est également retracé sur cette action.
 
@@ -4755,7 +4642,6 @@ Pour renforcer sa performance dans ses différents domaines d’intervention, la
 La loi n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique a notamment confié à l’AFA le soin de contrôler la qualité et l'efficacité des procédures mises en œuvre au sein des administrations de l'État, des collectivités territoriales, de leurs établissements publics et sociétés d'économie mixte, et des associations et fondations reconnues d'utilité publique pour prévenir et détecter les faits de corruption, de trafic d'influence, de concussion, de prise illégale d'intérêt, de détournement de fonds publics et de favoritisme.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 123 -->
 
 Les 350 000 € alloués à l’Agence française anticorruption (AFA) au titre du PLF 2022 sont destinés à couvrir les dépenses d’expertise diligentées par l’AFA, la loi prévoyant expressément la possibilité pour l’Agence de recourir à des experts et personnes ou autorités qualifiées pour mener à bien ses missions de conseil et de contrôle.
 
@@ -4806,7 +4692,6 @@ Ces dépenses concernent le fonctionnement récurrent du système d’informatio
 - la maintenance logicielle des applications métier développées spécifiquement pour les besoins du service.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p124-t147 pages=124 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4853,7 +4738,6 @@ Les dépenses relatives au contentieux correspondent :
 L’évaluation de la dépense est particulièrement difficile en matière de frais de justice, la DAJ ne pouvant apprécier, pour une année donnée, le nombre de contentieux à naître, leur typologie, leur complexité, leur rythme et leur durée. Pour 2022, il est toutefois possible d'anticiper le maintien à un niveau élevé des dépenses, en raison de la multiplication des instances  judiciaires et administratives, en particulier celles en rapport avec les attentats terroristes des dernières années, les agressions des forces de l’ordre et des surveillants pénitentiaires,   les indemnités pour détention provisoire et de l’ouverture de nouveaux contentieux impliquant des frais unitaires très élevés (concession minière).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 125 -->
 
 ### SERVICE COMMUN DES LABORATOIRES : 7,00 M€ EN AE ET 7,62 M€ EN CP
 
@@ -4900,7 +4784,6 @@ Les dépenses de fonctionnement du service commun des laboratoires concernent :
 Les dépenses d’investissement (1,35 M€ en AE et 1,27 M€ en CP) permettent au service commun des laboratoires de financer l'acquisition et le renouvellement de matériels scientifiques répondant aux exigences accrues en lien avec l'évolution réglementaire nationale et européenne, notamment en matière de protection des consommateurs (sécurité et loyauté alimentaire) et des entreprises (lutte contre la contrefaçon, régimes économiques), de respect de normes environnementales (réglementation européenne REACH) et de lutte contre la fraude (stupéfiants, nouvelles substances psychoactives, produits du tabac).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES DIVERSES : 1,25 M€ EN AE ET EN CP
 
@@ -4954,7 +4837,6 @@ Ces crédits sont destinés à assurer le remboursement d'agents mis à disposit
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 127 -->
 
 Cette action a pour objet d’apporter aux services centraux du ministère de l'économie, des finances et de la relance le support et l’appui de services mutualisés qui permettent des économies d’échelle et s’inscrivent dans une logique de professionnalisation accrue (centres de prestations mutualisés, contrats de service).
 
@@ -4985,7 +4867,6 @@ La sous-direction informatique du service de l’environnement professionnel du 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -5028,7 +4909,6 @@ Les dépenses d’infrastructure sont impactées par le marché d’assistance �
 La maintenance des applications est en légère augmentation par rapport aux années précédentes du fait d’un besoin et d’une exigence accrue de maintien en conditions de sécurité des applications. Elle porte sur des montées de version plus régulières et plus systématiques du socle logiciel et technique.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 129 -->
 
 <!-- tableau id=p129-t140 pages=129 -->
 - **Titre** : 2- Les projets informatiques déjà engagés et poursuivis en 2022 : 3,50 M€ en AE et 3,59 M€ en CP
@@ -5081,7 +4961,6 @@ Les mesures nouvelles sont :
 - Une enveloppe pour les nouveaux projets applicatifs lancés en 2022 au bénéfice des directions de l’administration centrale.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p130-t147 pages=130 -->
 - **Titre** : L’IMMOBILIER ET LA LOGISTIQUE DES SERVICES CENTRAUX : 77,94 M€ EN AE ET 116,95 M€ EN CP
@@ -5129,7 +5008,6 @@ Les crédits consacrés au fonctionnement immobilier couvrent le financement des
 Ces dépenses correspondent à la mise en œuvre de prestations très diversifiées destinées à assurer le fonctionnement des services centraux et des cabinets ministériels.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 131 -->
 
 Elles se répartissent en dépenses de transport, déplacements, distribution du courrier, impression, reprographie, fournitures de bureau, traduction et interprétariat, frais de réception et représentation, gestion des salles de réunion, abonnement, documentation, archives et études.
 
@@ -5162,7 +5040,6 @@ Les dépenses de formation stricto sensu sont estimées à 2,91 M€ en AE et 3
 Les dépenses de fonctionnement de l’institut sont estimées à 0,31 M€ en AE et 0,30 M€ en CP.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### SERVICE DE LA COMMUNICATION (SIRCOM) : 5,50 M€ EN AE ET EN CP
 
@@ -5201,7 +5078,6 @@ DÉPENSES D’INTERVENTION
 Les dépenses d’intervention sont liées à la participation financière du ministère de l'économie, des finances et de la relance au fonctionnement des fédérations syndicales pour 0,296 M€ en AE et CP.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 133 -->
 
 FONDS DE CONCOURS
 
@@ -5245,7 +5121,6 @@ Le programme 218 supporte enfin diverses dépenses de fonctionnement, notamment 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p134-t150 pages=134 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5296,7 +5171,6 @@ Les crédits alloués à la Direction du Budget au titre des dépenses de foncti
 - la maintenance évolutive des outils métiers interministériels (POEMS et INDIA Rému).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 135 -->
 
 ### AGENCE POUR L’INFORMATIQUE FINANCIÈRE DE L’ÉTAT (AIFE) : 82,49 M€ EN AE ET 74,34 M€ EN CP
 
@@ -5341,7 +5215,6 @@ Les crédits d’investissement demandés pour 2022 sont destinés à financer 
 - les chantiers de dématérialisation avec, d’une part, la mise en œuvre d’une nouvelle architecture de la solution Chorus Pro permettant d’en assurer la stabilité et la résilience au regard de la croissance des volumes de factures échangées (54,6 millions en 2020 et, au 1er semestre 2021, 34,1 millions) et, d’autre part, la poursuite des évolutions fonctionnelles et applicatives selon la trajectoire arrêtée par l’instance de pilotage mutualisée ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - les évolutions techniques, applicatives et fonctionnelles, y compris réglementaires et ministérielles, de Chorus cœur et de Chorus formulaire, pour un montant inférieur à celui des années précédentes en raison des travaux de réversibilité et d’initialisation prévus en 2022 au titre du renouvellement de l’accord-cadre de maintenance applicative et technique du SI Chorus ;
 
@@ -5387,7 +5260,6 @@ La dotation attribuée à ce service permettra de financer :
 - des projets de systèmes d’information interministériels dans le domaine de l’achat public (3,6 M€ en AE et 1,9 M€ en CP) : outre l’amélioration continue des applications existantes, notamment APPACH (dont le déploiement a été conduit ces deux dernières années), la construction du Système d’Information des Achats de l’État se poursuit avec différents projets à l’œuvre sur 2021-2025, tels que l’approvisionnement électronique, une marketplace achat, la mise en place d’un guidage métier vers le bon canal d’achat, un module de collaboration prescripteur-acheteur et un outil d’analyse des dépenses. La dotation envisagée inclut notamment l’assistance à maîtrise d’ouvrage et à maîtrise d’œuvre nécessaire à la conduite de ces projets;
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 137 -->
 
 - les études nécessaires et les actions de formation, de communication et d’animation interministérielles pour évaluer, piloter ou conduire les actions d’achat susceptibles de générer des économies (1 M€ en AE et CP).
 
@@ -5435,7 +5307,6 @@ La dotation attribuée à ce service permettra de financer :
 Cette action regroupe aussi les crédits du Fonds de transformation ministériel pour financer des projets innovants des directions et services du ministère de l'économie, des finances, et de la relance. Elle porte aussi les crédits de deux services du Secrétariat général du ministère : la délégation "Synthèse, coordination, innovation" , créée en 2018, qui est notamment chargée de coordonner les travaux relatifs aux plans de transformation ministériels sur le périmètre du ministère de l'économie, des finances et de la relance, et la délégation aux systèmes d’information (DSI) qui veille à la coordination et à la convergence des systèmes numériques du ministère et impulse et met en œuvre une gouvernance ministérielle des systèmes numériques.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p138-t147 pages=138 -->
 - **Titre** : FONDS DE TRANSFORMATION MINISTÉRIEL : 15,00 M€ EN AE ET EN CP
@@ -5479,7 +5350,6 @@ Les crédits alloués à la DSI visent à poursuivre les dépenses d'investissem
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 139 -->
 
 La DSCI, créée en 2018, a notamment vocation :
 
@@ -5533,7 +5403,6 @@ La dotation de 250 K€ permettra à la DSCI d'accompagner la dynamique d’inno
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cette action regroupe les moyens affectés aux politiques ministérielles d’action sociale, de santé et de sécurité au travail, mises en œuvre au sein du ministère de l’économie, des finances et de la relance.
 
@@ -5568,7 +5437,6 @@ Les moyens accordés en 2022 à l’action sociale sont répartis de la façon s
 - 5,65 M€ consacrés à l’aide à la parentalité, contribuant notamment à soutenir, avec de nouvelles prestations, les politiques de promotion de l’égalité professionnelle au sein du ministère de l’économie, des finances et de la relance. Cette intervention prend notamment la forme de réservation de places en crèche auprès de structures externes, Dans ce cadre les caisses d’allocations familiales (CAF) contribuent, sous certaines conditions, au financement de ces réservations par l’intermédiaire d’un fonds de concours intitulé « Aides financières des caisses d'allocations familiales au développement de l'accueil des jeunes enfants des agents de l'État en structure de garde collective » sur le programme 218. Ce dispositif a vocation à alimenter les ressources en matière d’action sociale à hauteur de 0,5 M€ par an environ ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 141 -->
 
 - 4,90 M€ correspondant aux mesures décidées en conseils départementaux de l’action sociale (CDAS), instances locales de dialogue social, pour organiser des manifestations de convivialité (ex. : l’arbre de Noël) et renforcer l’entraide au niveau local;
 
@@ -5613,7 +5481,6 @@ Les crédits relatifs aux « opérations financières » concernent le financeme
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5658,7 +5525,6 @@ Afin d’accélérer et de faciliter les opérations commerciales à l’interna
 Les travaux relatifs à la plateforme numérique "France SESAME" (système d'échanges simplifiés pour les autorisations des marchandises), portés par la DGDDI en collaboration avec la DGAL et la DGCCRF, permettront également d'améliorer la qualité de service pour les opérateurs.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 Facilitation et sécurisation des échanges PRÉSENTATION STRATÉGIQUE Programme n° 302 145 -->
 
 ### 3 – Faire de la douane une administration moderne et innovante
 
@@ -5691,7 +5557,6 @@ Plus largement, la DGDDI ambitionne d’acquérir des capacités d’ingestion e
 ### INDICATEUR 3.1 Faire de la donnée un outil central de la douane
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5718,7 +5583,6 @@ La mission de la DGDDI en matière de lutte contre la fraude consiste à protég
 L'indicateur illustre la forte mobilisation des services de la DGDDI tant en matière de protection de la propriété intellectuelle (sous-indicateur relatif aux saisies de contrefaçons) que de sécurité des produits importés (sous-indicateur relatif aux contentieux portant sur le non-respect des normes, qu'elles soient sanitaires, phytosanitaires, techniques ou de santé).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 147 -->
 
 ### INDICATEUR 1.1 – Amplifier la lutte contre les trafics et la criminalité organisée
 
@@ -5771,7 +5635,6 @@ La DGDDI concentre l'essentiel de son action sur les fraudes les plus significat
 Le sous-indicateur relatif au "Nombre de contentieux à enjeu en matière de lutte contre la fraude" concerne exclusivement les constatations supérieures à un seuil de déclenchement en matière d'armes, de tabac et de cigarettes, de contrefaçons, de fraude financière (manquement à l'obligation déclarative de capitaux, blanchiment douanier et soupçon de blanchiment de droit commun), de protection du patrimoine naturel et des espèces menacées, et enfin de stupéfiants. Sur ce dernier secteur, le seuil de déclenchement a sensiblement évolué afin de le rendre plus discriminant et représentatif de l'ensemble de l'activité LCF de la DGDDI. Il est désormais fixé en poids et non plus en valeur, et de manière différenciée selon la nature du produit. Cette évolution permet d'adapter le seuil en fonction des enjeux propres à chaque type de stupéfiants.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Du fait de cette évolution, plus sélective, les cibles ont évolué à la baisse. Par exemple, la cible initiale du PAP 2021 était fixée à 10500 constatations. Cette cible actualisée est aujourd'hui fixée à 9000. Sur cette même base de calcul rénovée, les objectifs pour 2022 et 2023 ont été fixés respectivement à 9100 et 9200 .
 
@@ -5814,7 +5677,6 @@ Mode de calcul :
 - Le sous indicateur « Nombre de contentieux à enjeu en matière de contrefaçons » totalise le nombre de dossiers significatifs réalisés dans ce secteur (saisies ou procédure de destruction simplifiée de plus de 150 articles).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 149 -->
 
 *Nombre de constatations réalisées par les services douaniers sur des flux de fret express et postal
 
@@ -5849,7 +5711,6 @@ L’accompagnement des entreprises à l’international demeure une priorité de
 La mise en œuvre de cet accompagnement par l'ensemble du réseau douanier dédié à l’action économique doit concourir à l’amélioration de la satisfaction des usagers et des opérateurs du commerce international.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.1 – Accompagner les entreprises en sécurisant leurs opérations douanières
 
@@ -5900,7 +5761,6 @@ Mode de calcul : L'indicateur s’appuie sur une enquête annuelle réalisée au
 L'amélioration significative du taux de satisfaction des opérateurs du commerce international entre 2018 et 2019 avait conduit à maintenir une prévision ambitieuse pour l'année 2021, fixée à 93 %. Les résultats 2020 se sont cependant situés en deçà des cibles, minés par la crise sanitaire. Ils demeurent toutefois de très bon niveau à 89.5  % de satisfaction, concrétisant ainsi les efforts et l'énergie déployés par les différents services de la DGDDI afin de soutenir les entreprises durant cette période particulièrement difficile. De ce fait, la cible initiale de 93 % pour l'année 2021 a été maintenue, de même que celle de 2023 à 93.5 %, soulignant ainsi l'ambition de la DGDDI de se positionner comme un partenaire incontournable de la vie économique et de nos entreprises à l'international.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 151 -->
 
 ### OBJECTIF
 
@@ -5950,14 +5810,12 @@ L'indicateur "Part des contrôles réalisés à l'aide de la cellule datamining 
 La cible 2022 a été fixée en se basant notamment sur les résultats 2020 qui étaient de 30 %. Avec une cible affichée à 35 % pour 2022, la DGDDI affiche son ambition de faire progresser ce chiffre et ainsi démontrer toute la pertinence d'une telle approche du ciblage.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 L'indicateur "Nombre de cas d'usage menés dans le cadre du projet "valorisation des données" déployés" dénombre l'ensemble des cas d'usage mis en œuvre depuis le lancement du projet "valorisation des données", chaque cas d'usage ayant pour objectif de répondre à une problématique donnée de manière rapide et fiable, par le traitement des nombreuses données que traite la DGDDI au travers des nombreuses missions qui lui sont confiées.
 
 Cet indicateur, nouveau au PAP, ne dispose pas de cible pour 2021. Le nombre indiqué représentant la somme de tous les cas d'usage déployés depuis le début du projet, la cible pour 2022 prend en compte l'existant ainsi que les projets devant aboutir d'ici fin 2022.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Facilitation et sécurisation des échanges Programme n° 302 153 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5992,7 +5850,6 @@ Cet indicateur, nouveau au PAP, ne dispose pas de cible pour 2021. Le nombre ind
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6025,7 +5882,6 @@ Cet indicateur, nouveau au PAP, ne dispose pas de cible pour 2021. Le nombre ind
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Facilitation et sécurisation des échanges Programme n° 302 155 -->
 
 <!-- tableau id=p155-t226 pages=155 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6049,7 +5905,6 @@ Cet indicateur, nouveau au PAP, ne dispose pas de cible pour 2021. Le nombre ind
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6076,7 +5931,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 157 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6112,7 +5966,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p158-t136 pages=158 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -6154,7 +6007,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 159 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -6201,7 +6053,6 @@ Le plafond d'emplois a été construit sur les hypothèses suivantes :
 Le schéma d’emplois se traduit par une augmentation de +33 ETP. Il traduit notamment les mesures liées à la modernisation du traitement des flux de marchandises en frontière physique et numérique.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Pour l’année 2022, l’évolution des effectifs est retracée ci-après :
 
@@ -6247,7 +6098,6 @@ Les services régionaux correspondent aux agents en fonction au sein des directi
 La rubrique "autres" réunit les services à compétence nationale de la DGDDI qui sont : la direction nationale des gardes-côtes de la douane (DNGCD) créée au 1er juillet 2019, la direction nationale du renseignement et des enquêtes douanières (DNRED), la direction nationale du recrutement et de la formation professionnelle (DNRFP) qui comprend les écoles de formation sur les sites de la Rochelle et de Tourcoing, le centre informatique douanier (CID) et la direction nationale des statistiques et du commerce extérieur (DNSCE), ainsi que le service d'enquêtes judiciaires des finances (SEJF), l'unité opérationnelle du "Passenger Name Record" PNR et le service d'analyse de risque et de ciblage (SARC).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 161 -->
 
 <!-- tableau id=p161-t136 pages=161 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -6303,7 +6153,6 @@ Amorcée en 2018 dans le cadre de la démarche Ambition DG, la réorganisation d
 - recentrer la sous-direction des ressources humaines et du dialogue social sur le pilotage (développement du volet prospectif avec une cellule GPEC) et sur la conduite et l’accompagnement du changement (renforcement du dialogue social et approfondissement des démarches "bien-être au travail" et "qualité de vie au travail", avec la création d’un bureau Qualité de vie au travail et action sociale) ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - permettre la prise en charge par le CSRH d’une part plus importante de la gestion administrative (actes administratifs) avec le plein déploiement de SIRHIUS et grâce au renforcement des effectifs du CSRH ;
 
@@ -6358,7 +6207,6 @@ A adapter selon les programmes :
 - les détachés sortants ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 163 -->
 
 - les agents en position normale d’activité « PNA » sortants ;
 
@@ -6426,7 +6274,6 @@ Le montant prévu pour l'allocation d'aide au retour à l'emploi (ARE) s'élève
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La ligne "autres" des dépenses débasées du socle 2021, comprend : le montant de la baisse conjoncturelle de dépenses (-1,75 M€),  l'indemnité d'éloignement (-0,20 M€), le forfait GVT (0,62 M€) ainsi que des retenues pour service non fait (0,20 M€).
 
@@ -6458,7 +6305,6 @@ Il est prévu de verser au titre de l'indemnité dite de garantie de pouvoir d'a
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 165 -->
 
 <!-- tableau id=p165-t136 pages=165 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -6486,7 +6332,6 @@ L'enveloppe de 1,35 M€ permet le financement des mesures catégorielles (hors
 L'action sociale ministérielle (aide aux familles, logement, restauration, secours...) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la justification au premier euro du programme 218 "conduite et pilotage des politiques économiques et financières".
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6517,7 +6362,6 @@ Le solde prévisionnel des engagements non couverts au 31 décembre 2021 est év
 \> des dépenses immobilières (62,5 M€) : dont 20,6 M€ pour la couverture pluri-annuelle des loyers, 1,2 M€ pour les engagements liés aux marchés de fluides (le renouvellement des marchés ayant été assurés et engagés antérieurement), 24,5 M€ au titre d'entretien des locaux et 16,2 M€ sur des opérations immobilières.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 167 -->
 
 \> des investissements en matériel de surveillance (7 M€) : à ce stade le volume de RAP devrait être significativement moins important que le précédent exercice puisque les livraisons des vedettes de surveillances pour Kourou, Saint-Martin et Dunkerque devraient intervenir avant la fin 2021. D'autres dépenses d'équipements moindre devraient également faire l'objet de restes à payer, mais dans des proportions similaires aux précédents exercices.
 
@@ -6526,7 +6370,6 @@ Le solde prévisionnel des engagements non couverts au 31 décembre 2021 est év
 \> des autres dépenses (20,3 M€) : la contrainte budgétaire du programme étant marquée sur les crédits de paiement, il n'est pas exclu qu'une partie des engagements ne puissent faire l'objet de paiement sur l'exercice, au-delà du volume frictionnel de gestion constaté à chaque exercice.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6575,7 +6418,6 @@ Les effectifs correspondant à cette action sont ceux des brigades de surveillan
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 169 -->
 
 ### DÉPENSES DE FONCTIONNEMENT : 15,6 M€ EN AE ET 17,5 M€ CP
 
@@ -6615,7 +6457,6 @@ En matière de sûreté, la DGDDI audite et supervise les opérateurs privés ch
 En mer, la DGDDI exploite un dispositif aéronaval qui concourt à la lutte contre la fraude douanière et la contrebande dans le cadre de missions de surveillance générale et de contrôle des navires, et aux autres missions de l'action de l'État en mer, principalement des activités de police des pêches, de détection de pollutions du milieu marin, de sauvetage et d'assistance en mer. Elle est associée au dispositif de sûreté maritime et de lutte contre le terrorisme maritime et participe aux opérations de contrôle de l'immigration menées sous l'égide de l'agence européenne FRONTEX.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p170-t133 pages=170 -->
 - **Titre** : Effectifs
@@ -6664,7 +6505,6 @@ Elles se divisent de la manière suivante :
 - Dispositif aérien : 2,2 M€ en AE et 2,8 M€ en CP financeront notamment, les coûts de traitement de l’obsolescence des avions Beecraft.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 171 -->
 
 ### ACTION 15,0 %
 
@@ -6714,7 +6554,6 @@ L'action s'inscrit dans un mouvement encouragé au niveau de l'Organisation mond
 Ces montants correspondent aux dépenses pour assurer les abonnements et le Maintien en Condition Opérationnelle des applications en service dédiées telles que ICS, ICS2, Soprano, RMS, SI Brexit, Delta H7, Delta X Import, Delta X Export, Delta T.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D’INVESTISSEMENT : 11 M€ EN AE ET 13 M€ EN CP
 
@@ -6735,7 +6574,6 @@ Le projet France Sesame (Point de Contact Unique Portuaire) a pour ambition de f
 Les travaux entamés depuis 2019 pour la refonte technique du système d’information SOPRANO, qui supporte le processus dématérialisé de demandes d’autorisations douanières et fiscales octroyées aux opérateurs, se poursuivront en 2022.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 173 -->
 
 ### ACTION 7,8 %
 
@@ -6785,7 +6623,6 @@ Les mesures prévues par la LFI 2020, selon un calendrier échelonné de 2021 à
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES DE FONCTIONNEMENT : 0,5 M€ EN AE ET 0,7 M€ CP
 
@@ -6817,7 +6654,6 @@ Le nombre de bénéficiaires du dispositif s’élève à 3 857 à la fin du sec
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 175 -->
 
 Cette action vient en support des actions "métier" du programme et regroupe les services dont les activités de soutien permettent l'exercice des missions opérationnelles. Le périmètre de l'action correspond aux fonctions d'état-major et de pilotage des services (commandement et secrétariat général des directions territoriales, services de l'administration centrale), à la gestion des ressources humaines (y compris la formation professionnelle) et des moyens budgétaires, informatiques et immobiliers.
 
@@ -6867,7 +6703,6 @@ Par ailleurs, des dépenses d’entretien à la charge du propriétaire sont pr�
 Ces crédits permettront de mener différentes opérations d’entretien lourd sur des bâtiments domaniaux occupés par les services douaniers.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Informatique : 23,6 M€ en AE et 22 M€ en CP
 
@@ -6920,7 +6755,6 @@ Ces crédits seront consacrés à la poursuite ou au lancement des opérations s
 - extension des salles informatiques de la direction nationale de la statistique et du commerce extérieur (DNSCE). Initié en 2020, le projet se poursuit en 2022 avec la passation des différents marchés. Les travaux débuteront en 2023, la livraison étant prévue pour 2024. Il vise à accroître les capacités ministérielles et interministérielles pour répondre aux besoins croissant de stockage de données ou de traitement par intelligence artificielle. Soutenu par la direction interministérielle du numérique (DINUM), il permettra de réduire le nombre de sites informatiques ministériels. Il sera cofinancé par les crédits du fonds pour la transformation de l’action publique (FTAP).
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 177 -->
 
 - mise en place des points de contrôle unique (PCU) au Havre et à Marseille. L’objectif de ces points de contrôle unique est de simplifier et de rationaliser les processus applicables aux marchandises soumises à contrôle à travers la logique de guichet unique afin de contribuer à la compétitivité et à l’efficacité des ports français.
 
@@ -6959,7 +6793,6 @@ La refonte du site intranet douanier est lancée en 2021 et devrait s’achever 
 - L’expérience utilisateur : Une architecture de l’information repensée, des parcours adaptés à la situation et au métier de l’agent, des contenus pertinents et fiables ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - La mobilité et l’accessibilité : Une consultation en mobilité, un accès adapté aux agents en situation de handicap ;
 
@@ -6991,7 +6824,6 @@ Il s’agit des subventions versées aux organisations internationales (Organisa
 Cette action regroupe l'ensemble des dépenses d'intervention pour le soutien et la transformation du réseau des débitants de tabac.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 179 -->
 
 ### CONTRIBUTION AU PLAN DE RELANCE
 

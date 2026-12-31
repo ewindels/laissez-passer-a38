@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -144,7 +143,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Solidarité et intégration 9 -->
 
 ##### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -200,12 +198,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité et intégration Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Solidarité et intégration 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -293,10 +289,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité et intégration Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Solidarité et intégration 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -380,14 +374,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité et intégration Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 177
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 17 -->
 
 ##### PROGRAMME 177
 
@@ -406,7 +398,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -419,7 +410,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Ce bilan stratégique est présenté selon qu’il concerne : Les actions 1 à 3 pilotées par la Direction générale de l’action sociale (DGAS) L’action 4 pilotée par la Mission interministérielle aux rapatriés (MIR) L’action 5 pilotée par la Délégation interministérielle à l’innovation à l’expérimentation sociale et à l’économie sociale (DIIESES) a) Actions 1 à 3 du programme  (Prévention de l’exclusion, actions en faveur des plus vulnérables, conduite et animation de la politique de lutte contre l’exclusion). Contexte et faits saillants Les difficultés spécifiques auxquelles sont confrontées les personnes bénéficiaires des dispositifs de prévention et de lutte contre l’exclusion ont guidé le choix des objectifs de performance retenus dans le PAP 2007. Ceux-ci concernent tant la prévention de la pauvreté et de l’exclusion, que la création de conditions favorables à la sortie de l’assistance. Ils portent aussi sur les réponses à l’urgence ou le soutien à la professionnalisation des intervenants, notamment du secteur social. Par ailleurs, il vise au renforcement du partenariat avec les acteurs chargés de l’aide directe auprès des personnes vulnérables. La mise en œuvre de la loi du 18 janvier 2005 de programmation pour la cohésion sociale ainsi que les travaux relatifs à la lutte contre l’exclusion intervenus en 2006 (cinq conférences territoriales et une conférence nationale de prévention et de lutte contre l’exclusion, comité interministériel de lutte contre l’exclusion 2006 et plan national d’action pour l’inclusion sociale  2006/2008) ont contribué à faire évoluer les indicateurs de performance du programme 177 en 2007. De plus, l’année 2007 a été marquée par le renforcement des dispositifs d’hébergement et de logement adaptés suite au vote, le 5 mars 2007, de la loi instituant le droit au logement opposable (DALO) et la mise en place en janvier 2007 du Plan d’action renforcé pour les sans abri (PARSA) qui comprend notamment le développement de l’hébergement de stabilisation et l’accroissement du nombre de maison-relais. Poids financier respectif Pour les actions 1 à 3, l’analyse de la gestion 2007 montre que la totalité des AE (autorisations d’engagement) a été consommée et 99,40% des CP (crédits de paiement). On observe toutefois sur les 3 actions des écarts entre les crédits ouverts et consommés. A titre d’exemple, on constate une surconsommation d’AE et de CP (163,15%) sur la sous-action « Résidence sociales – AGLS » et une légère sous-consommation des crédits relatifs aux Maison-relais (72,38% en AE et CP), suite à des opérations de fongibilité locale à l’intérieur de la brique correspondante de l’action 2. En ce qui concerne le dispositif Maison-relais l’écart entre les crédits ouverts et consommés est justifié par les délais nécessaires entre le montage des projets et l’ouverture effective, notamment lié à la mobilisation des opérateurs locaux et du foncier. La répartition des crédits de paiements consommés au titre de 2007 montre que l’action 2 représente près de 81,70% du programme (contre 80% en 2006), tandis que les actions de prévention, d’animation, d’évaluation des politiques de lutte contre l’exclusion et de formation des professionnels en travail social représentent 6,34% des crédits consommés. Les autres actions comptent pour 11,98% des crédits dont la quasi totalité au bénéfice de l’action 4 « rapatriés » (11,35%). Contexte d’analyse Depuis 2007, les objectifs et les indicateurs transversaux du document de politique transversale (DPT) « Inclusion sociale » ont été repris dans le programme 177 en tant que programme référent, rendant compte de toute l’étendue des politiques d’inclusion sociale. A noter que sur 14 indicateurs et sous-indicateurs (hors indicateurs et sous-indicateurs du DPT et des actions 4 et 5), seuls 5 ne sont pas renseignés en 2007 (13 ne l’étaient pas en 2006). En ce qui concerne les objectifs des actions 1 à 3, la grande majorité des valeurs cibles 2007 a été renseignée grâce aux travaux développés à cet effet et plus particulièrement grâce au déploiement de systèmes d’information dédiés à la préparation du RAP 2007 sur le programme 177, tant pour le volet performance que pour le volet JPE. Il s’agit, notamment, de la mise en place d’enquêtes dématérialisées et de l’exploitation de données physico-financières issues de l’application de gestion locale du budget (module qualitatif et quantitatif GLB). En ce qui concerne la prévention, l’année 2007 s’est caractérisée par un renforcement des dispositifs visant à favoriser l’accès aux droits des publics les plus défavorisés. L’état actuel des systèmes d’information ne permet pas de rendre compte scientifiquement du taux de satisfaction des indicateurs de l’objectif n°7 (Renforcer l’accès aux droits des publics les plus défavorisés par un meilleur accès aux dispositifs d’accueil et d’information), mais néanmoins, le pilotage du dispositif PARADS a été poursuivi et renforcé (ex : journée nationale technique). Une réforme de la procédure de domiciliation qui constitue le premier pas de l’accès aux droits des personnes sans domicile stable a été inscrite dans la loi du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures relatives à la cohésion sociale (réforme DALO). L’analyse des résultats de l’objectif n°8 (accroître l’insertion des personnes les plus défavorisées relevant d’un dispositif d’accompagnement social adapté : insertion sociale, insertion professionnelle, sortie vers le logement) montre une atteinte globale des cibles avec néanmoins un renforcement relatif des réponses sociales quant à l’insertion des personnes en difficulté dans le cadre de l’appui social individualisé. Il est à noter que l’indicateur n°8.3 (Part des personnes hébergées grâce à l’ALT1 dont le séjour est inférieur à 6 mois) est rattaché à l’objectif « Améliorer la qualité et l’efficience de l’offre de services pour les personnes les plus vulnérables » (n°9) dans le PAP 2008. En ce qui concerne l’objectif n°9 (Améliorer la qualité et l’efficience de l’offre de services pour les personnes les plus vulnérables), l’analyse des résultats est encore partielle (sauf pour le dispositif Maison-relais) à défaut de systèmes d’information robustes en développement, et en raison de la profonde refonte du secteur de l’hébergement/logement en 2007 (loi DALO, PARSA, mission du député Etienne Pinte). L’objectif n°10 (Promouvoir la prise en compte de la lutte contre l’exclusion par les différents acteurs concernés, développer l’évaluation des politiques mises en œuvre et favoriser le partenariat associatif) est central pour le pilotage du programme et l’amélioration de la gouvernance de l’inclusion sociale à tous les niveaux d’intervention, du niveau européen aux territoires locaux.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables RAPPORT ANNUEL DE PERFORMANCES Programme n° 177 19 -->
 
 Les objectifs et indicateurs transversaux du DPT Inclusion sociale seront, le cas échéant, ajustés ou modifiés en 2009 à partir des résultats des travaux conduits par la DGAS sur la mise en place d'un tableau de bord d'objectifs de réduction de la pauvreté (groupe DGAS/ Comité permanent du Comité interministériel de lutte contre l’exclusion).
 
@@ -428,7 +418,6 @@ Les objectifs et indicateurs transversaux du DPT Inclusion sociale seront, le ca
 L’action 4, visant à mettre fin aux difficultés de certains rapatriés, à laquelle ont été alloués 16% des crédits ouverts en LFI au titre du programme 177 est pilotée par la mission interministérielle aux rapatriés et mise en œuvre, avec le concours des services préfectoraux, de l’ONAC et de l’ANIFOM. Les mesures composant cette action s’appuient sur le décret du 4 juin 1999 (désendettement des rapatriés réinstallés dans des professions non salariées)  et sur la loi du 23 février 2005 portant reconnaissance de la Nation et contribution nationale en faveur des Français rapatriés : allocation de reconnaissance aux anciens membres des forces supplétives (art 6), aides à l’acquisition ou l’amélioration au logement  (art 7 ), aides à l’insertion des enfants (art 10 ), restitution (art 12) des prélèvements opérés sur les indemnisations en vertu de la loi du 15 juillet 1970 . S’agissant du désendettement, l’objectif assigné pour 2007 à la commission nationale de l’examen intégral des dossiers des personnes reconnues éligibles a été pratiquement  atteint. La poursuite, en 2007, de la mise en œuvre des dispositions de la loi de février 2005 –allocation de reconnaissance, remboursement des prélèvements sur indemnisation - s’est fidèlement conformée aux prescriptions de calendrier fixées par les décrets d’application ; la mobilisation des services déconcentrés de l’Etat en faveur de l’insertion professionnelle des enfants d’anciens supplétifs a produit- compte tenu des particularismes qui affectent les bassins d’emploi concernés-  des résultats conformes aux objectifs affichés  (c.f. indicateur 13-2).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 Les mois à venir seront donc essentiellement consacrés à la consolidation des résultats obtenus, au renforcement des actions en faveur de la réinsertion des enfants, et à la concrétisation des décisions à caractère financier (aides de l’Etat aux plans d’apurements approuvés, remboursement des prélèvements sur indemnisation, allocations aux orphelins).
 
@@ -461,7 +450,6 @@ Directement partie prenante dans les objectifs de cohésion sociale du programme
 - INDICATEUR 6.1 : Nombre de logements sortis de l’indignité
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables RAPPORT ANNUEL DE PERFORMANCES Programme n° 177 21 -->
 
 ##### OBJECTIF 7 : Renforcer l’accès aux droits des publics les plus défavorisés par un meilleur accès aux dispositifs d’accueil et d’information
 
@@ -500,7 +488,6 @@ intervenant auprès des publics défavorisés, incluant des indicateurs d’éva
 - INDICATEUR 14.1 : Taux de satisfaction des acteurs de l’économie sociale sur les missions de la DIIESES (Délégation interministérielle à l’innovation, à l’expérimentation sociale et à l’économie sociale)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -551,7 +538,6 @@ intervenant auprès des publics défavorisés, incluant des indicateurs d’éva
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables CRÉDITS DU PROGRAMME Programme n° 177 23 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -594,7 +580,6 @@ intervenant auprès des publics défavorisés, incluant des indicateurs d’éva
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -614,7 +599,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables CRÉDITS DU PROGRAMME Programme n° 177 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -648,7 +632,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -751,10 +734,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables CRÉDITS DU PROGRAMME Programme n° 177 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p028-t137 pages=28 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -773,7 +754,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables CRÉDITS DU PROGRAMME Programme n° 177 29 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -810,7 +790,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p030-t131 pages=30-31 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (9)
@@ -865,10 +844,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables CRÉDITS DU PROGRAMME Programme n° 177 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -898,7 +875,6 @@ Action n°04 (11,48%)
 Action n°05 (0,75%)
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 33 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -913,7 +889,6 @@ Depuis une dizaine d’années, l’élaboration et la mise en œuvre des politi
 Le pilotage du programme et l’animation interministérielle et interpartenariale des politiques de lutte contre l’exclusion sont confiés à la direction générale de l’action sociale (DGAS). Elle les exerce, notamment, à travers le secrétariat du comité interministériel de lutte contre l’exclusion (CILE) et du conseil national des politiques de lutte contre la pauvreté et l’exclusion sociale (CNLE). La DGAS est responsable du DPT “ inclusion sociale ”.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### Modalités de gestion du programme
 
@@ -930,7 +905,6 @@ ACTION n° 04 : Rapatriés
 ACTION n° 05 : Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -963,7 +937,6 @@ Commentaires techniques : La dernière valeur disponible est celle de l’année
 Les délais de collecte et d’analyse de données qui proviennent d’enquêtes nationales n’ont pas permis la communication d’éléments d’analyse dans les délais d’élaboration du rapport annuel de performance 2007. Toutefois, il peut être observé qu’entre 1997 et 2002, l’intensité de la pauvreté a plutôt diminué (baisse de plus de 5% en 5 ans). Depuis 2002, elle augmente. La hausse a été de plus de 10% entre 2002 et 2005.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### OBJECTIF n° 2 : Diminuer la pauvreté des enfants
 
@@ -997,7 +970,6 @@ Compte-tenu de la non disponibilité des données en 2007 il n’est pas possibl
 Commentaires techniques : Il s'agit de la part des CDI dans l'emploi salarié des jeunes actifs occupés (au sens du BIT) âgés de 25 ans révolus au 31 décembre et non pas à la date de l'enquête. Les  données 2005 et 2006 ont été révisées en fonction des données démographiques 2006. Les résultats ne prennent pas en compte les 2% de jeunes non salariés (1 % d'indépendants, 0.5 % d'employeurs et 0.5 % d'aides familiaux). La valeur 2007 ne sera pas disponible avant mai 2008 et pourrait figurer dans le PAP 2009 et non dans le RAP 2007. De plus, cet indicateur fait l’objet d’un réexamen en 2008, dans la perspective de la détermination du volet performance du PAP 2009, et suite aux travaux engagés en 2007 sur la fixation d’objectifs chiffrés de la pauvreté dont le principe a été retenu lors du Comité interministériel de lutte contre l’exclusion du 12 mai 2006. Source des données : INSEE, enquête emploi en continu (EEC) – périodicité annuelle
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 37 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1034,7 +1006,6 @@ Compte-tenu de la non disponibilité des données en 2007 il n’est pas possibl
 Commentaires techniques : * Les données récentes sont issues de l’enquête SPS 2006 et ne seront disponibles qu’en 2008. Les prochaines données de l’enquête SPS 2008 seront disponibles en 2010. C’est la raison pour laquelle la dernière valeur connue (2006) est donnée pour 2007. De plus, cet indicateur fait l’objet d’un réexamen en 2008, dans la perspective de la détermination du volet performance du PAP 2009, et suite aux travaux engagés en 2007 sur la fixation d’objectifs chiffrés de la pauvreté dont le principe a été retenu lors du Comité interministériel de lutte contre l’exclusion du 12 mai 2006. Sources des données : Enquête Santé Protection Sociale (SPS) – tous les 2 ans (2004 – 2006 – 2008)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1057,7 +1028,6 @@ Commentaires techniques : L’indicateur vise à mesurer l’impact des mesures 
 La lutte contre l'habitat indigne fait l'objet d'un programme national d'action lancé en 2001, coordonné par un pôle interministériel. L'ordonnance du 15 décembre 2005 a rendu plus opérationnelles les différentes mesures prises dans le cadre du Plan de cohésion sociale. Le Comité interministériel de lutte contre l'exclusion de 2006 a décidé d'accélérer et de simplifier les procédures d'éradication de l'habitat indigne, d'accentuer les efforts de communication vers les usagers et de proposer des formations aux professionnels. En outre, il a été créé un fonds d'aide au relogement d'urgence (FARU) destiné aux communes qui interviennent en matière de relogement d'occupants d'immeubles ayant fait l'objet d'une évacuation pour insalubrité.  Enfin, diverses dispositions ont été prises (circulaire du ministre de la Justice du 4 octobre incitant à accentuer la répression pénale des délits concernant l'habitat indigne ; circulaire de la ministre du Logement et de la Ville du 14 novembre 2007 visant à développer la mise en œuvre de travaux d'office) accentuant la pression sur les propriétaires de logements indignes.  L'indicateur vise à mesurer l'impact des mesures prises à l'occasion du CILE 2006 visant à rendre plus effectives les mesures d'éradication de l'habitat indigne. En 2007, le nombre de logements sortis d’indignité est proche de la prévision du PAP 2007, actualisé mi 2007.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 39 -->
 
 ##### OBJECTIF n° 7 : Renforcer l’accès aux droits des publics les plus défavorisés par un meilleur accès aux dispositifs d’accueil et d’information
 
@@ -1088,7 +1058,6 @@ Commentaires techniques : Les systèmes d’information actuels permettent de me
 L’année 2007 s’est caractérisée par un renforcement des dispositifs visant à favoriser l’accès aux droits des publics en difficulté.  Ainsi, pour disposer d’éléments d’appréciation du service rendu par les PARADS, guichet unique d’accès aux droits sociaux, et mieux associer au développement de ce dispositif les acteurs locaux et les usagers, une journée d’échanges a été organisée par la DGAS le 23 octobre 2007.  Cette journée a permis de dégager les meilleurs pratiques susceptibles d’être modélisées.  Si l’état actuel des systèmes d’information ne permet pas de rendre compte scientifiquement du taux de satisfaction des usagers des PARADS, cette journée a permis d’entendre les avis de personnes en situation d’exclusion qui ont bénéficié des services de ces structures. Dans ce cadre, elles ont pu apprécier leur plus-value pour les aider à résoudre leur situation d’une façon globale et éviter des situations de non-recours en améliorant l’effectivité de leur accès aux droits sociaux. Par ailleurs, la loi du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures relatives à la cohésion sociale, prévoit une réforme de la procédure de domiciliation qui constitue le premier pas vers l’accès aux droits des personnes sans domicile stable. Une circulaire DGAS du 25 février 2008 a été adressée aux Préfets de département pour faciliter la compréhension de la nouvelle réglementation et définir les orientations du pilotage territorial de la domiciliation, qui est l’un des enjeux de la réforme. La remontée d’information sur les activités de domiciliation est définie dans cette circulaire qui prévoit la transmission chaque année d’un rapport succinct au préfet. Les données sollicitées dans ce cadre devraient permettre à terme de disposer des informations nécessaires au calcul de l’indicateur relatif à la domiciliation et de mesurer ainsi l’atteinte de l’objectif. Enfin, il convient de noter que l’activité de domiciliation des CHRS a pu être mesurée dès 2007, dans le cadre du pilotage du dispositif par la DGAS. Ce sont 78,22% des centres qui déclarent pratiquer cette activité. OBJECTIF n° 8 : Accroître l’insertion des personnes les plus défavorisées relevant d’un dispositif d’accompagnement social adapté : insertion sociale, insertion professionnelle, sortie vers le logement
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 8.1 : Part de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé (Accompagnement social individualisé (ASI) et accompagnement social dans les structures d’insertion par l’activité économique (SIAE)) accédant à une insertion professionnelle ou sociale
 
@@ -1121,7 +1090,6 @@ Commentaires techniques : L’indicateur a été révisé à la baisse mi-2007, 
 Commentaires techniques : Sous-indicateur 1 : la prévision 2007, telle que révisée mi-2007 dans le PAP 2008, est supérieure à la valeur initiale du PAP 2007 pour tenir compte des effets du Plan d’action renforcé en faveur des sans abri (PARSA). Sous-indicateur 2 : la prévision 2007, telle que révisée mi-2007 dans le PAP 2008, est inférieure à la valeur initiale du PAP 2007. Cette dernière valeur initiale avait été en effet calculée à partir du résultat 2005 (15%) portant sur l’ensemble du public accueilli dont une partie, ou n’est pas directement employable (25% sont des enfants, 30% relèvent d’autres structures sociales, médico-sociales ou sanitaires) ou présente un très faible niveau de qualification. Le résultat 2007 est proche de la prévision actualisée du PAP 2007 et confirme une meilleure insertion professionnelle des personnes accompagnées en CHRS.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 41 -->
 
 ##### INDICATEUR 8.3 : Part des personnes hébergées grâce à l’ALT1 (Allocation logement temporaire) dont le séjour est inférieur à six mois
 
@@ -1150,7 +1118,6 @@ L’analyse des résultats montre une atteinte globale des cibles. En dépit mê
 Commentaires techniques : L’observatoire national du numéro d’urgence 115, mis en place par la FNARS (Fédération Nationale des Associations de Réinsertion Sociale), doit permettre la collecte des données de 30 « sites sentinelles » qui représentent 75% de l’activité totale des 115. L’année 2007 a été consacrée dans le cadre d’un Comité scientifique à la définition de la fiche de collecte de données, à l’identification de l’outil informatique national et à la réflexion sur son interface avec les « sites sentinelles ». En 2007, une enquête flash, réalisée pour la nuit du 19 décembre 2007 par les « sites sentinelles », montre que 70,23% des demandes d’hébergement formulées auprès du 115 ont donné lieu à un hébergement. Si les résultats de cette enquête sont éclairants, ils ne peuvent servir à une estimation annuelle pour renseigner la valeur cible du RAP 2007 , les données d’une seule nuit étant insuffisantes pour réaliser une extrapolation. De plus les informations de base recueillies ne permettent pas de disposer d’un résultat distinguant dans les réponses d’hébergement celles correspondant à une prise en charge adaptée. En 2008, la saisine en continu par les « sites sentinelles » est prévue à compter de mai, ce qui permettra de disposer de données d’activités pour environ la moitié de l’année. Compte-tenu de la saisonnalité de l’activité des 115, ces données seront utiles au pilotage du dispositif mais il ne pourra toujours pas être procédé à un redressement France entière pour renseigner la valeur de l’indicateur du RAP 2008.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 9.2 : Taux de répartition territoriale des maisons-relais au regard des publics cibles relevant du dispositif
 
@@ -1190,7 +1157,6 @@ Commentaires techniques : La cible 2007 est atteinte puisque le dispositif « nu
 Commentaires techniques : A partir des données recueillies dans le SUI, les valeurs 2005 et 2006 de l’indicateur ont pu être calculées pour les CHRS d’insertion (CHRSI) et d’urgence (CHRSU). En 2005, on constate par rapport à 2004 une réduction des écarts de coûts moyens régionaux entre les valeurs extrêmes de l’ordre de 16,9 % pour les CHRSI et de 11,30 % pour les CHRSU. Pour les CHRSI, cette réduction d’écart est liée notamment à une remise à niveau ciblée sur la région Bourgogne dont le coût moyen régional était le plus bas au niveau national. Pour les CHRSU, la remise à niveau a porté sur la région PACA. En 2006, on constate par rapport à 2005 une réduction des écarts de coûts moyens régionaux entre les valeurs extrêmes de l’ordre de 3 % pour les CHRSI. Pour les CHRSU, l’écart s’est maintenu entre les valeurs extrêmes, Cette résorption des écarts s’explique par le fait que  l’exercice 2006 a été marqué par une remise à niveau générale des CHRS suite à la mission IGAS-IGF sur les difficultés de financement des CHRS. Cette remise à niveau de 6 M a été modulé suivant le coût moyen régional constaté en 2004, selon des taux directeurs compris entre 2 % et 5 % ce qui s’est traduit par une résorption plus limitée des écarts.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 43 -->
 
 La non disponibilité des données 2007 en mars 2008 ne permet pas de procéder à une analyse des résultats. En effet, les données nécessaires au calcul de l’indicateur proviennent du système unique d’information des CHRS composé, notamment, de tableaux de bord qui intègrent des données physico-financières, des indicateurs d’allocation de ressources et des indicateurs de performance. Ces tableaux de bord sont renseignés sur la base du compte administratif de clôture de l’établissement conformément à l’arrêté du 30 janvier 2004 fixant le cadre normalisé de présentation du compte administratif prévu à l’article R.314-49 du code de l’action sociale et des familles. Il est prévu que ce dernier est transmis à l’autorité de tarification avant le 30 avril de l’année qui suit celle de l’exercice. Les données sont ensuite retraitées par la DGAS. Pour contourner cette difficulté, la DGAS s’est engagée dans une série de travaux qui devraient permettre à terme de disposer des données utiles au calcul de l’indicateur. Il s’agit, notamment, de la mise en place d’outils de collecte de données (ex : enquête « coût/capacité »), de données d’activité sollicitées dans l’enquête annuelle RAP, de l’exploitation des données physico-financières dans l’interface de suivi du budget « GLB » et de l’élaboration d’un référentiel des coûts pour lequel une première mission a été diligentée dans le cadre de la RGPP, qui devra le cas échéant être complétée par une mission d’appui. ANALYSE DES RÉSULTATS
 
@@ -1209,7 +1175,6 @@ Si elle a modifié le cadre de référence de l’analyse de résultat gênant a
 Commentaires techniques : L’ensemble des mesures prises dans le cadre du CILE 2006 sont abouties (61%) ou en cours de l’être (39%). Elles font l’objet d’un suivi dans un tableau de bord trimestriel et d’un bilan annuel réalisé par la DGAS dans le cadre de l’animation du Comité permanent du CILE. 99% des mesures du Plan national d’action pour l’inclusion sociale ont été réalisées en 2007. C’est pourquoi la réalisation de la cible 2007 est supérieure à la prévision initiale (+10%).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 10.2 : Proportion de conventions partenariales signées avec des associations nationales intervenant auprès des publics défavorisés, incluant des indicateurs d’évaluation, sur le nombre total de conventions signées
 
@@ -1238,7 +1203,6 @@ Le dispositif mis en place à la DGAS pour le pilotage de l’interministériali
 Commentaires techniques : La part de la certification en travail social (champ DRASS) délivrée à l’issue d’une VAE (validation des acquis de l’expérience) est le rapport en %, entre le « nombre de diplômes de travail social délivrés par les DRASS, centres d’examens, par VAE » (numérateur) et le « nombre total de diplômes de travail social délivrés par les DRASS, centres d’examens, quelle que soit la voie d’accès -VAE ou formation- (dénominateur).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 45 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1259,7 +1223,6 @@ Commentaires techniques : 3.145 dossiers ont été déposés dont 718 ont été 
 Le plan de désendettement des rapatriés réinstallés dans une profession non salariée prévue a quasiment atteint  sa cible de 100% (98,6%) conformément aux engagements qui avaient été pris à l’égard des personnes concernées. L’année 2008 verra dans ces conditions l’atteinte complète de l’objectif.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### OBJECTIF n° 13 : Matérialiser la mise en oeuvre des mesures de reconnaissance de la Nation à l’égard des harkis, de leurs enfants et des membres des formations supplétives au titre de la loi du 23 février 2005
 
@@ -1296,7 +1259,6 @@ Commentaires techniques : L’indicateur retenu a pour finalité de mesurer l’
 Pour l’allocation de reconnaissance il est observé un taux cumulé de bénéficiaires de l’allocation de reconnaissance qui atteint sa cible à 100%, compte tenu d’un suivi rigoureux par tranche d’âges des populations éligibles. Il n’est, toutefois, pas exclu, que l’assouplissement des règles d’accès induites par l’arrêt du Conseil d’Etat du 6 avril 2007 génère encore quelques demandes sur 2008. Pour les actions en faveur du retour à l’emploi des enfants de harkis, le niveau de réalisation traduit la forte implication des services déconcentrés de l’Etat (préfectures, DDTEFP), mais également celle des personnes concernées qui se sont inscrites en nombre dans le dispositif . Ainsi, sur plus de 5100 personnes recensées depuis 2003 comme potentiellement éligibles, 3800 ont manifesté leur souhait de bénéficier d’un accompagnement renforcé et 2700 d’entre elles ont pu trouver une solution à la fin 2007 .
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 47 -->
 
 ##### OBJECTIF n° 14 : Accroître la veille sur l’innovation et la capacité d’expérimentation sociale aux fins de renforcer la cohésion sociale en s’appuyant sur le développement du secteur de l’économie sociale
 
@@ -1315,7 +1277,6 @@ Commentaire  : L’indicateur retenu devait être renseigné à partir des résu
 L’absence d’enquête de satisfaction (cf. commentaire ci-avant) prive cette analyse de son principal fondement. L’indicateur a été abandonné dans le PAP 2008. Néanmoins, la part élevé des acteurs de l’économie sociale (plus de 80%) dans les porteurs des projets soutenus par la DIIESES aux termes de l’appel à projets diligenté en 2007 manifeste la forte capacité d’innovation de ce secteur dont le dynamisme est par ailleurs objectivé par les données sur le développement de l’économie sociale, présentées par l’INSEE dans le cadre d’observatoires régionaux mis en place avec la collaboration des CRESS et de la DIIESES.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1344,7 +1305,6 @@ L’absence d’enquête de satisfaction (cf. commentaire ci-avant) prive cette 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 49 -->
 
 ##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1409,7 +1369,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -1449,7 +1408,6 @@ sur 2008
 - d’une allocation simple d’aide sociale à domicile dont le montant maximal est égal au montant de l’allocation de solidarité aux personnes âgées soit 621,27 euros par mois au 1er janvier 2007 pour une personne seule, qui est versée à des personnes sans droit à pension de retraite par défaut de cotisation durant leur vie professionnelle. Le montant moyen mensuel des allocations payées en 2007 est de 508,68 euros pour un nombre réduit de bénéficiaires (216) mais le nombre d’allocataires connaît une hausse significative (+ 28) ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 51 -->
 
 - d’aides sociales générales (hébergement en établissement, aide ménagère, frais de repas) pour les personnes âgées sans domicile fixe, à la charge de l’Etat (article L. 121-7 du code de l’action sociale et des familles). Concernant les personnes handicapées, les dispositifs sont constitués :
 
@@ -1475,7 +1433,6 @@ L’évolution des effectifs au cours des quatre dernières années montre une d
 Source des données : INDIA - GLB - Orchidée  - Enquête annuelle DGAS 2) Les Pôles d'Accueil en Réseau pour l'Accès aux Droits Sociaux (PARADS) Pour mémoire en 2007, 1 000 000 € étaient inscrits en LFI (AE=CP). En 2007, les crédits consommés s’élèvent à 847 600 € en CP. Les crédits consommés en CP s’élèvent à 847 600 €, soit un écart de 152 400 € avec la LFI. Pour autant, le nombre de PARADS qui ont bénéficié d’une aide au démarrage en 2007 est de 23, soit la programmation prévue en 2007. L’écart entre l’exécuté et les crédits ouverts s’explique par l’attribution d’un montant différencié d’aide au démarrage selon le type de PARADS : services rendus au public ou élaboration d’outils à destination des professionnels. Dans certains cas, les services déconcentrés ont également attribué une aide plus réduite que le montant de référence (50 000 €) et fait jouer la fongibilité au profit d’autres dispositifs. Pour mémoire, au 31 décembre 2007, 57 PARADS sont ouverts : 14 ouverts en 2005, 20 ouverts en 2006 et  23 ouverts en 2007. Source des données : INDIA - GLB - Enquête annuelle DGAS
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ###### 3) Les dispositifs en faveur des jeunes
 
@@ -1489,7 +1446,6 @@ Pour mémoire en 2007, 14 554 330 M€ étaient inscrits en LFI (AE=CP) En 2007,
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 53 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1516,19 +1472,16 @@ Pour mémoire en 2007, 14 554 330 M€ étaient inscrits en LFI (AE=CP) En 2007,
 Les interventions financées par cette action sont les suivantes : L'exécution 2007 a été marquée par des abondements de crédits importants en gestion sur l’action 2 du programme 177 suite au Plan d'action renforcé en faveur des sans abri (PARSA) décidé par le gouvernement le 8 janvier 2007 : 70 M€ par décret d’avance, 14 M€ par décret de virement et 50 M€ par mouvement interne. Ces crédits ont permis de financer l’évolution du parc d’hébergement et de logement adapté, tant en ce qui concerne l’hébergement d’urgence (extension des horaires d’ouverture, création de places de stabilisation et l'ouverture à l'année de places hivernales), que l’hébergement d’insertion et le dispositif Maison-relais. La pression sur le parc (et les crédits) d’hébergement d’urgence a été accrue par le transfert sur le programme 177 d’une partie non négligeable de la prise en charge de personnes déboutées du droit d’asile ou réfugiées, précédemment accueillies dans les CADA ou centres d’hébergement d’urgence dédiés, et par le principe de « non remise à la rue » posé par l’article 4 de la loi du 5 mars 2007 relative au droit au logement opposable. Ainsi et pour les seuls CADA, le nombre de déboutés accueillis a-t-il baissé de 1433 de fin 2005 à fin 2007, et le nombre de réfugiés de 945. Globalement  le parc généraliste est passé de 56 908 places à 66 206 places (en intégrant les maisons relais) entre septembre 2006 et décembre 2007, soit + 9 298 places. Le nombre de places de stabilisation est de 7 093 places qui se décomposent en 4 298 places hors statut CHRS et 2 795 places de stabilisation sous statut CHRS (financement DGF). Au 31 décembre 2007, le parc de places CHRS s'est accru fortement, passant de 31 465 places au 31 décembre 2006 à 37 220 places fin 2007, soit + 18 %, intégrant notamment la création de 100 places dans les DOM au titre du plan de rattrapage. C'est le résultat de la création de 600 nouvelles places de CHRS programmée sur le budget 2007 et de la transformation de places d'urgence en places de CHRS ainsi que de la transformation de places d'hébergement d'urgence en places de stabilisation sous statut CHRS. Le parc de places de CHRS se décompose de la façon suivante : 29 918 places d'hébergement d'insertion 4 507 places d'hébergement d'urgence en CHRS 2 795 places de stabilisation en CHRS En dépit des nombreuses transformations de places d'urgence, le parc de places en centres d'hébergement d'urgence généraliste n'a pas diminué en proportion, notamment en raison d’un report de publics demandeurs d’asile et de l’intervention de l’article 4 de la loi DALO. Il était de 13 138 places en septembre 2006 ; il est de 10 267 places au 31 décembre 2007. De même, le parc de places d'hôtels mobilisé qui était de 9 393 places en septembre 2006 est de 9 802 au 31 décembre 2007,  soit une hausse de 409 places d'hôtels. L’essentiel des places d’hôtel sont installées en Ile-de-France (7 408 places) et dans les grandes régions : Rhône-Alpes (751 places) et Nord-Pas-de-Calais (455 places). Enfin, le nombre de places en maisons-relais augmente passant de 3 192 en septembre 2006 à 4 619 en décembre 2007, soit 1 427 places supplémentaires. L’écart de réalisation s’explique par la durée de réalisation des opérations qui est la même que pour le logement ordinaire dès lors qu’on procède à des créations ex nihilo et non à des « labellisations » de structures pré-existantes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ###### 1) La veille sociale
 
 Pour mémoire en 2007, 41 057 099 € étaient inscrits en LFI (AE=CP). En 2007, les crédits consommés s’élèvent à 58 458 673 € en CP. La veille sociale se situe en exécution, à l’instar des années précédentes, très sensiblement au-dessus du niveau budgété : 58 458 673 € contre 41 057 099 € en LFI 2007. Cet écart s'explique de la façon suivante : une partie des crédits complémentaires obtenus en cours d'année au titre de l'hébergement d'urgence a été consacrée au dispositif de veille sociale dont le fonctionnement est étroitement imbriqué à l'hébergement d'urgence. La veille sociale regroupe les services de premier accueil en direction des sans abri : les équipes mobiles ou samu sociaux, les services d'accueil et d'orientation, les services d'écoute téléphonique 115 et les accueils de jour. Les équipes mobiles ou samu sociaux vont au-devant des sans abri. Selon une actualisation 2007 de l'enquête "veille sociale" réalisée en 2005 par la Direction générale de l'action sociale, il existe désormais 134 équipes mobiles et samu sociaux. Ces équipes, dont certaines ne fonctionnent que l'hiver et reposent souvent essentiellement sur l'activité de bénévoles, sont de nature très hétérogène. Elles constituent pour l'Etat une dépense de 12,6 M€. En moyenne le coût d'une équipe mobile en direction des sans abri s'élève pour l'Etat à 94 029 €. Les services d'accueil et d'orientation ont pour mission d'assurer un accueil physique des personnes sans abri et de les orienter vers les centres d'hébergement. Ces services ont représenté une dépense pour l'Etat de 8,3 M€. 103 SAO ont été recensés en 2007. En moyenne le coût d'un SAO est pour l'Etat de 80 582 €. Les écoutants 115 assurent un service 24/24 dans l'ensemble des départements. Le coût  pour l'Etat en 2007 est de 15,8 M€. Un dispositif 115 départemental représente en moyenne un coût pour l'Etat de 158 000 €. Les accueils de jour offrent aux sans abri des services tels que bagagerie, douche, boîte aux lettres, petite restauration, vestiaire, laverie,…. On recense 288 accueils de jour professionnalisés, c'est-à-dire disposant au moins d'un temps de travail salarié. 80 départements disposent d'au moins un accueil de jour mais les 20 départements les plus peuplés en comptent au moins trois chacun. Le coût pour l'Etat est de 21,7 M€. C'est un dispositif financé à 50% par les collectivités locales, alors que les samu sociaux, les SAO et les 115 sont, eux, très majoritairement financés par l'Etat. Le coût d'un accueil de jour a été pour l'Etat en 2007 de 75 347 €. Source des données : INDIA – Enquête DGAS sur la veille sociale (actualisation 2007) 2) L’hébergement d’urgence Pour mémoire en 2007, 136 500 000 € étaient inscrits en LFI (AE=CP). En 2007, les crédits consommés s’élèvent à 197 291 566 € en CP. En 2006 l’exécution s’était élevée à 184 778 217 €. Le montant des crédits consommés en 2007 est supérieur à la LFI 2007 suite à l’abondement de crédits lié au PARSA, visant à conforter et faire évoluer le parc d'hébergement d'urgence pérenne (cf. propos introductifs de l’action 2, ci-dessus). Au final l'exécution 2007 est de 197 291 566 €. Ce montant se décompose comme suit : 136 742 490 € pour les centres d’hébergement d’urgence stricto sensu, 53 205 924 € pour les nuitées d’hôtel et 7 343 152 € pour l’accompagnement social lié à l’urgence. Le coût moyen théorique d'une place d'hébergement d'urgence pérenne est pour l'Etat de 10 400 € suite à la mesure d’extension des horaires décidée dans le cadre du PARSA , et le coût théorique d’une place de stabilisation est de
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 55 -->
 
 13 800 € pour l’année 2007. L’étalement de l’ouverture de ces différentes places (et notamment l’ouverture en fin d’année) ne permet pas de calculer un coût moyen significatif pour l’année 2007. Par ailleurs ont été financées au titre du Plan hivernal 6773 places d'hébergement d'urgence sur une période de cinq mois. 9802 places d'hôtel ont aussi été financées pour un coût de 53 205 924 M€. La place d'hôtel financée à l'année représente en moyenne une dépense pour l'Etat de 5428 €. 7,3 M€ ont été consacrés à l'accompagnement social dans l'hébergement ne disposant pas de personnel social (hôtels, ALT..). Source des données : INDIA – Enquête SOLEN – Enquête DGAS (tableau de bord des capacités d’hébergement/logement au 31 décembre 2007) 3) Les centres d’hébergement et de réinsertion sociale Pour mémoire en 2007, 492 500 000 € étaient inscrits en LFI (AE=CP). En 2007, les crédits consommés s’élèvent à 552 361 876 € en CP. Les crédits de paiement  consommés en 2007 selon le relevé INDIA s’établissent à 552 361 876 €. Cet écart s’explique par la mise en œuvre du PARSA qui a prévu une importante transformation du parc d’hébergement (cf. propos introductifs de l’action 2, ci-dessus). Le coût théorique d’une place de CHRS était en 2007 de 15 227 €. L’étalement de l’ouverture et de la transformation de ces différentes places (et notamment l’ouverture en fin d’année) ne permet pas de calculer un coût moyen significatif pour l’année 2007. Source des données : INDIA – Enquête SOLEN – Enquête DGAS (tableau de bord des capacités d’hébergement/logement au 31 décembre 2007) 4) L’aide aux organismes qui logent temporairement des personnes défavorisées (ALT) Pour mémoire en 2007, 41 000 000 € étaient inscrits en LFI (AE=CP) En 2007, les crédits consommés s’élèvent à 41 136 341 €, en CP En 2007, les dépenses à charge de l'Etat pour l'ALT s'élèvent à 45 390 417 €. Cette dépense se décompose en 36 936 283 € pour l'ALT1 et 8 454 134 € pour l'ALT2. 23 522  logements ont été mobilisés sur tout ou partie de l'année. La dépense par logement est déterminée par le barème forfaitaire fixé par l'arrêté annuel interministériel et varie selon les catégories de logements et les zones géographiques. 11 112 emplacements de caravane ont bénéficié de l'ALT2 au barème mensuel de 132,45 € par place, soit 67,55 € pour l'Etat (barème forfaitaire fixé par arrêté). Source des données : INDIA – service statistiques de la CNAF 5) L’aide alimentaire Pour mémoire en 2007, 5 619 806 € étaient inscrits en LFI (AE=CP) En 2007, les crédits consommés s’élèvent à 15 912 281 €, en CP Les crédits ouverts en 2007 s’élèvent à 14 399 806 € compte-tenu de l’abondement de 10 000 000 € en fin d’année en LFR. Ces crédits LFR correspondent à un abondement par le budget de l’Etat des moyens mis à disposition par l’Union européenne au titre du programme européen d’aide aux plus démunis (PEAD). Le montant des crédits consommés est supérieur aux crédits ouverts suite à des opérations de fongibilité effectuées en cours de gestion par les services déconcentrés (+292 475 €) pour faire face aux besoins.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les crédits déconcentrés consommés en CP au titre des services déconcentrés, soit 5 912 281 €, sont mobilisés pour compléter les denrées et financer des dépenses indispensables de conditionnement et de distribution et comprennent :
 
@@ -1543,7 +1496,6 @@ Les crédits déconcentrés consommés en CP au titre des services déconcentré
 - à participer, à hauteur de 200 000 €, à la mise en œuvre du plan triennal d’amélioration de l’aide alimentaire décidé lors de la réunion du Comité interministériel de lutte contre les exclusions du 12 mai 2006. Il s’agit d’une part, de soutenir à hauteur de 50 000 € le partenariat engagé entre l’association nationale de l’industrie alimentaire et les pouvoirs publics dans le cadre du programme alimentation et insertion (PAI) : formations destinées aux salariés et bénévoles travaillant dans le champ de l’aide alimentaire, réalisation d’outils pédagogiques, d’affiches, de calendriers portant des recettes, pour mettre en valeur l’aspect qualitatif et sanitaire de l’alimentation. Il s’agit d’autre part, de financer la réalisation de l’étude de faisabilité de la collecte, du tri et de la mise à disposition des associations en charge de l’aide alimentaire des produits invendus sur le marché international de Rungis, dans la limite d’une enveloppe de 50 000 €. Il s’agit enfin de financer la mise en œuvre du développement de la collecte, du tri et de la mise à disposition des produits de la mer entrepris par la fédération des « Paniers de la mer », suite à l’étude de faisabilité réalisée en 2006. Source de données : INDIA – Enquête DGAS 6) Les secours d’urgence et autres actions en faveur des personnes vulnérables Pour mémoire en 2007, 1 097 018 € étaient inscrits en LFI (AE=CP) En 2007, les crédits consommés s’élèvent à 282 720 177 € en CP. Il s’agit de crédits principalement destinés à payer la prime de Noël obtenue en LFR (280 000 000 €) aux bénéficiaires du RMI et d’actions non susceptibles d’être individualisées (2 720 177 €). Source des données : INDIA 7) L'action sociale en faveur des personnes prostituées ou en situation de risque Pour mémoire en 2007, 2 807 752 € étaient inscrits en LFI (AE=CP). En 2007, les crédits consommés s’élèvent à 2 240 410 € en CP. La consommation effective est de 2 240 410 €, en diminution de 567 342 €, qui s'explique pour partie par le passage sous statut CHRS de structures d'aide aux personnes prostituées pour un montant un peu plus important que prévu en LFI et par la fongibilité des crédits reportés sur d'autres sous-actions. Source des données : INDIA
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 57 -->
 
 8) Les dispositifs développant des modes de logement adaptés : les maisons-relais et  l’aide à la gestion locative sociale (AGLS) Pour information, en loi de finances 2007, 27 000 000 € ont été inscrits pour l’action  « AGLS et maisons-relais », répartis de la manière suivante :
 
@@ -1566,7 +1518,6 @@ Maisons relais : 16 380 450 € - L’exécution en AGLS est comme chaque année
 Autres actions      780 892 € Soit  29 809 104€ Ces crédits ont permis de financer en 2007 principalement l’ASI et l’ASI/IAE soit 26 519 450 €, ainsi que l’adaptation à la vie active hors CHRS  et des actions d’ingénierie et de formation nécessaires à la mise en œuvre et à la qualité sociale des projets. Les premiers indicateurs d’activité pour 2007 sont les suivants : 58 759 personnes ont été prises en charge par 934 opérateurs au titre de l’ASI et de l’accompagnement social renforcé dans les SIAE en 2007. Les résultats à la sortie font apparaître un taux de sortie en insertion professionnelle (hors formation) à  31,88% et  de 49,45% en amélioration de l’insertion sociale (accès aux droits, logement, santé…). Les éléments complémentaires de bilan d’utilisation des crédits, concernant les cofinancements, la durée et les modalités de prise en charge, les différentes catégories de publics concernés, les prescripteurs ainsi que les professionnels mettant en œuvre l’ASI seront connus et communiqués fin mai 2008. Le coût moyen d’une mesure ASI de 6 mois, au regard du nombre de mois-mesures ASI financés au titre de l’année 2007 (165 778) et de la consommation des crédits ASI (24 200 185 €), s’élève à 876 €. Ce coût, supérieur au coût moyen de référence (800€), reste très inférieur au coût des mesures ANPE (1100€)  et indique la nécessité d’une réévaluation du barème de la mesure ASI.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Le taux de réalisation des mesures (éléments opérateurs) s’élève à 92%, ce qui est très satisfaisant compte tenu du système d’entrées-sorties permanentes du dispositif ; les crédits correspondant aux mois-mesures non réalisés étant inscrits en fonds dédiés et les mois-mesures 2007 non réalisés en 2007 reportés en 2008 (pour un montant d’environ 1 936 000 €). Source des données : INDIA – Enquête SOLEN 10) Réserves parlementaires Pour mémoire  en 2007, 1 243 500 € étaient inscrits en LFI (AE=CP) En 2007, les crédits consommés s’élèvent à 1 003 550 € en CP. Il s’agit de crédits dédiés principalement aux actions financées dans le cadre de la réserve parlementaire de l’action 2 sur le BOP central. *Source des données : INDIA - tableau de bord de suivi des crédits du BOP central ACTION n° 03 : Conduite et animation de la politique de lutte contre l’exclusion
 
@@ -1601,7 +1552,6 @@ Le taux de réalisation des mesures (éléments opérateurs) s’élève à 92%,
 Les dépenses d’intervention concernent 1) Le soutien financier aux associations nationales intervenant dans le champ social (hors FONJEP) Pour  mémoire, en 2007 8 789 387 € étaient inscrits en LFI (AE=CP). En 2007,  les crédits consommés s’élèvent à  10 168 414 €  en CP. Le montant des crédits consommés est supérieur à la LFI suite à un mouvement interne de crédits en cours de gestion.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 59 -->
 
 La DGAS conduit diverses actions en faveur du développement du lien social et de l’engagement citoyen au travers de ses relations avec les associations nationales du champ de l’action sociale. Elle accompagne plus particulièrement les activités d’organismes têtes de réseau qui peuvent ainsi renforcer leur maillage territorial et intervenir dans un cadre de maintien ou de la restauration du lien social. L’appui aux structures favorise ainsi des activités et services d’utilité sociale créateurs d’emploi. Les actions soutenues à travers cet appui aux réseaux améliorent la socialisation des personnes et des groupes (quartiers, zones rurales) par la promotion du bénévolat et de la vie associative. En outre, ces crédits permettent le soutien aux associations nationales intervenant dans la lutte contre l’exclusion, notamment les têtes de réseaux. Ces crédits du BOP central ont permis en 2007, de subventionner 70 associations, dont 40 conventions pluriannuelles d’objectifs ont été conclues dans ce cadre avec des têtes de réseau, et 3  organismes pour des "Etudes". Source des données : INDIA - tableau de bord de suivi des crédits du BOP central 2) Le soutien financier au fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) Pour mémoire en 2007, 12 473 890 € étaient inscrits en LFI (AE=CP). En 2007, les crédits consommés s’élèvent à 12 003 470 € en CP. Les crédits consommés en 2007, soit 12 003 470 €, ont permis de financer au même niveau que les années antérieures 1 690 postes à hauteur de 7 381€ par poste, mais sur 11,5 mois. 1334 associations ont bénéficié de ces postes en 2007. Source des données : tableau de bord de suivi des crédits du BOP central - données du FONJEP au 31 décembre 2007 3) L’ingénierie, l’animation et l’expérimentation d'outils (participation des usagers, élaboration d’outils et fédérations locales de centres sociaux) Pour  mémoire, en 2007 1 826 857 € étaient inscrits en LFI (AE=CP). En 2007,  les crédits consommés s’élèvent à 824 325 €  en CP.
 
@@ -1610,7 +1560,6 @@ La DGAS conduit diverses actions en faveur du développement du lien social et d
 Pour  mémoire, en 2007, 1 400 000 € étaient inscrits en LFI (AE=CP). En 2007,  les crédits consommés s’élèvent à  405 598  €  en CP. Le plan de cohésion sociale, outil de la mise en œuvre des politiques d’action sociale dans les territoires, a nécessité le financement de travaux d’ingénierie sociale ou d’évaluation avec l’appui éventuel de consultants. Ces crédits ont permis l’élaboration et la mise en œuvre de chartes territoriales de cohésion sociale dans le cadre du programme 18 du plan de cohésion sociale,  proposé  depuis 2005. Au 31 décembre  2007, 27 chartes étaient signées dont 15 chartes portent sur les trois piliers du plan de cohésion sociale (emploi, logement et égalité des chances). 21 chartes supplémentaires étaient en cours de réalisation dont certaines ont fait l’objet d’un financement en 2007. Sur le plan financier, 12 chartes ont bénéficié d’un financement au titre de l’ingénierie en 2007. Selon les types de territoire, la nature du dossier, l’implication des partenaires et la recherche des opérateurs, le financement est compris entre 10 000 € et 50 000 €. Dans un contexte institutionnel en évolution, l’approche par territoire (à développer pour mieux articuler les différents segments des champs social, médico-social et/ou santé)  s’appuiera sur cette démarche pour faciliter l’élaboration du volet social de l’ensemble des projets de territoires. Par ailleurs, ces crédits sont destinés à l’élaboration d’outils dont des expérimentations locales en matière d’évaluation participative ou des actions s’appuyant sur la participation des usagers. Parmi les actions financées, on peut citer la réalisation de forums locaux croisant les points de vue des professionnels et des usagers (comme en Champagne Ardennes). Source des données : INDIA – GLB – enquête DGAS
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ###### B) Les Fédérations locales des centres sociaux
 
@@ -1637,7 +1586,6 @@ Pour mémoire en 2007, 214 000 € étaient inscrits en LFI (AE =CP). En 2007, l
 - des crédits du BOP central à hauteur de 313 223 € (réserves parlementaires pour 213 500 € , frais de justice du programme pour 1 132 €, soutien à l’Observatoire National Santé Mentale et Précarité pour 80 000 € et 18 591 € pour des journées techniques nationales)
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 61 -->
 
 - et diverses dépenses des services déconcentrés à hauteur de 470 230 €. Source de données : INDIA - tableau de bord de suivi des crédits du BOP central ACTION n° 04 : Rapatriés
 
@@ -1684,7 +1632,6 @@ Sur les 718 dossiers reconnus éligibles, 356 plans d’apurement avaient reçu 
 - le reliquat utilisé, soit 15% sont principalement allés à l’aide spécifique aux conjoints survivants d’anciens membres des formations supplétives.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Remboursement des prélèvements de l’article 46 : 35,404 M€ . 8967 décisions de remboursement ont été prises par l’ANIFOM en 2007 et ont donné lieu à un paiement sur l’exercice . 2174 autres décisions favorables intervenues au 31 décembre  2007 recevront  leur conclusion financière sur l’exercice 2008 . Le solde des crédits ouverts, soit 0,801 M€ a été consacré à diverses dépenses : aides à la constitution de retraites (0,414 M€),  secours  et aides diverses à des personnes en difficulté, et subventions aux associations représentatives de rapatriés(0,387 M€). ACTION n° 05 : Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale
 
@@ -1718,17 +1665,14 @@ Les dépenses de fonctionnement ont mobilisé 529 368 € en AE et 465 776 € e
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 63 -->
 
 Le montant des autorisations d’engagement consommées par la délégation interministérielle à l’innovation, à l’expérimentation sociale et à l’économie sociale pour la mise en œuvre de l’action 5 du programme 177 s’est élevé en 2007 à 11 131 381 € , tandis que celui des crédits de paiement s’est établi à 9 306 140 € . Les dépenses d’intervention ont représenté l’essentiel des dépenses de l’action 5 du programme 177 (95%), l’importance de ce poste étant encore conforté par les redéploiements en gestion nécessités par la mobilisation du FIES en appui aux expérimentations du RSA. De manière générale, les dispositifs mis en place intègrent dans leur exécution plusieurs catégories de dépenses. Appui aux acteurs de l’économie sociale, animation du réseau : Cette première sous-action a mobilisé 2 254 655 € en AE et 2 236 735 € en CP. 986 346 € en AE = CP ont été consacrés au soutien d’organismes nationaux et locaux de l’économie sociale et solidaire. Les subventions accordées aux têtes de réseaux et aux organisations nationales de l’économie sociale l’ont été dans le cadre de projets de développement de l’économie sociale et la mise en œuvre d’études thématiques des structures sur l’innovation, l’entrepreneuriat sociale, l’utilité sociale, l’Europe. Les crédits restants ont été consommés par l’échelon déconcentré, principalement au titre du soutien des Chambres régionales de l’économie sociale (870 739 € en CP) dans le cadre de la poursuite ou du renouvellement des conventions pluriannuelles d’objectifs signées entre les préfets de région et les Chambres régionales pour l'économie sociale. En effet, 2007 était pour la plupart des CRES une année de renouvellement de conventionnement ; pour la première fois, le cycle antérieur de conventionnement a fait l’objet d’une évaluation élaborée conjointement par des représentants des CRES et les correspondants régionaux de la DIIESES. Il faut enfin indiquer que certains projets soutenus au titre de l’appel à projets déconcentré ont pu être enregistrés en comptabilité au titre du soutien à l’économie sociale, lorsque les porteurs de projets en étaient issus. Ce point a fait l’objet d’un rappel aux gestionnaires. Subventions du fonds d’innovation et d’expérimentation : Le FIES a été mobilisé à hauteur de 8 347 378 € en AE et 6 603 627 € en CP. Ce fonds récemment créé a ainsi permis le déploiement d’expérimentations sociales sur l’ensemble du territoire, d’ampleur très variable. La plus importante d’entre elle est constituée par l’expérimentation du revenu de solidarité active (RSA) destinée à préfigurer la réforme des minima sociaux confiée au haut-commissaire aux solidarités actives contre la pauvreté, dans les conditions précisées par les dispositions de la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA). L’expérimentation du revenu de solidarité active : L’expérimentation, au travers du RSA, d’un dispositif dérogatoire au droit commun sur la base des articles 37-2 et 92 de la constitution constitue une première. Sa mise en œuvre effective dès 2007 dans 10 départements a été permise par la candidature puis l’habilitation de 16 premiers départements à expérimenter le RSA par décrets du 28 septembre et du 31 octobre 2007 (34 sont habilités en 2008). L’entrée en vigueur des dispositifs expérimentaux a été accompagnée par la signature de conventions entre l’Etat et les conseils généraux confirmant la participation financière de l’Etat à leurs côtés, dans les conditions prévues par la loi TEPA. Par ailleurs, des conventions ont également été signées entre l’Etat et le partenaire choisi localement pour mettre en œuvre l’expérimentation du RSA en faveur des allocataires de l’API (CAF le plus souvent, conseils généraux parfois..) dans les départements déterminés par arrêtés symétriques des 2 novembre et 27 décembre. Au total, ces conventions auront mobilisé 4 393 606 € en AE et 2 006 697 € en CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’appel à projets « plan de cohésion sociale » : 2 189 490 € (AE=CP) ont été consacrés au financement de projets innovants présentés dans le cadre d’un appel à projet lancé début 2007 sur les thématiques de la cohésion sociale : 40 projets soutenus portent sur la thématique de l’égalité des chances – en faveur notamment des personnes handicapées et de leur intégration, de l’égalité homme/femme, du développement de la citoyenneté dans les quartiers ; 40 projets soutenus représentent des actions relevant de la thématique de l’emploi, auquel l’accès et le développement sont soutenus sous de multiples formes (insertion, lutte contre l’illettrisme, accompagnement à la création d’entreprises, promotion de formes d’activité coopératives…) ; 19 projets permettent des actions en faveur du logement (essentiellement expérimentations d’éco- ou auto-construction). De plus, 643 158 € en CP ont été consacrés à la poursuite des financements de projets sélectionnés en 2006 dans le cadre de l’appel sur l’innovation dans les services à la personne et pour la mise en place d’études d’évaluation conduite dans les départements de la phase test 2006 (Alsace, Bretagne, Ile-de-France et Rhône-Alpes). Autre soutien à l’expérimentation sociale et l’innovation Le FIES aura également permis la signature de convention d’expérimentation sociale avec diverses associations en matière de pratiques innovantes dans la lutte contre la pauvreté pour un total de 1 391 400 € en AE=CP. 232 882 € en AE et CP auront été consommés dans le cadre d’un appel à projet conduit conjointement avec la DGAS et la CNSA dans le cadre de la mise en œuvre d’une politique de soutien des aidants familiaux. Les crédits du FIES ont enfin permis la poursuite du développement des études et expérimentations sur le micro-financement, conduites dans le cadre du partenariat France - OIT (140 000 € en AE et CP).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables OPÉRATEURS Programme n° 177 65 -->
 
 ## OPÉRATEURS
 
@@ -1770,7 +1714,6 @@ L’appel à projets « plan de cohésion sociale » : 2 189 490 € (AE=CP) ont
 La subvention pour charges de service public d’un montant de 1679 620 € (AE = CP) concerne l’Institut de Formation aux Carrières Administratives, Sanitaires et Sociales (IFCASS) de Dieppe. Constitué sous forme de GIP, cet institut a dispensé en 2007 une formation en vue de préparer aux différents concours des trois fonctions publiques et aux carrières du domaine sanitaire et social (208 stagiaires accueillis, dont 25 en filière administrative, 141 en filière paramédicale et 42 en filière travail social). Cette formation est destinée en priorité aux jeunes originaires d’outre-mer. L’IFCASS développe également des activités de formation à destination des jeunes de l’agglomération dieppoise (sur les 208 stagiaires accueillis, 168 sont originaires des DOM, 40 de Haute Normandie). L’IFCASS a un taux de réussite aux examens d’entrée dans les établissements de formation de 77% (154 candidats admis sur 201 présentés). En 2007, l’IFCASS a également ouvert une unité de formation (UF) du diplôme d’État d’auxiliaire de vie sociale avec une promotion de 17 personnes. Le montant accordé en 2007 à l’IFCASS correspond à la reconduction de la subvention allouée en 2006, abondée d’un montant de 70 657 € au titre de la participation de l’opérateur au Cas pensions (relèvement du taux en 2007).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables ANALYSE DES COÛTS Programme n° 177 67 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1842,7 +1785,6 @@ Action en faveur de l’innovation, de l’expérimentation et de l’économie 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1887,14 +1829,12 @@ Conduite et soutien des politiques sanitaires et sociales (Mission
 Le programme bénéficie de la ventilation des dépenses du programme “ Conduite et soutien des politiques sanitaires et sociales ” selon les clés explicitées dans ce programme. Les dépenses de personnel, pour des raisons explicitées dans la présentation de ce programme, sont réparties analytiquement entre les différents programmes de politique publique en fonction des organigrammes réels des services centraux et déconcentrés. A l’intérieur du présent programme, ces dépenses sont réparties, sauf affectation directe, au prorata de dépense exécutée imputée aux actions du programme à l’exception de l’action « Rapatriés ». Cette clé a été modifiée dans le cadre du PLF 2007, pour retenir une répartition en fonction des effectifs, en application d’une recommandation du comité interministériel d’audit des programmes. La dépense de personnel de la mission interministérielle aux rapatriés est imputée sur l’action « Rapatriés ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 Prévention de l’exclusion et insertion des personnes vulnérables ANALYSE DES COÛTS Programme n° 177 69 -->
 
 ##### ANALYSE DES RÉSULTATS
 
 La ventilation résulte de déversements  du programme 124 (crédits et ETPT pour statistiques, études/recherches, ETPT de gestion des politiques sociales et enfin crédits de soutien de l’administration sanitaire et sociale) et repose sur des clés de répartition définies par le responsable de ce programme.  Cette ventilation externe profite principalement et logiquement à l’action 2 « Actions en faveur des plus vulnérables » tant en niveau des dépenses que de par la nature des dispositifs concernés qui requièrent des moyens de pilotage importants c’est à dire des ETPT dédiés. Cette action se caractérise en effet principalement, outre des fonctions de pilotage et de support, par des fonctions de production et d’opération mobilisant dans les services déconcentrés une majorité d’ETPT dédiés : d’une part, à la production de services financiers (par exemple aide alimentaire et secours d’urgence, prime de noël) ; et ,d’autre part, à la production de services à la personne (veille sociale, hébergement d’urgence, CHRS, aide au logement temporaire, action sociale en faveur des personnes prostituées, maisons relais etc...). C’est ainsi que 56 % des crédits du programme 124 déversés en analyse des coûts au programme 177 profitent à cette action 2, tandis que 12,8 %, 29%, 0,9% et 1,1% de ces crédits sont affectés respectivement aux actions 1, 3, 4 et 5.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1929,7 +1869,6 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 # PROGRAMME 104
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 Accueil des étrangers et intégration Programme n° 104 73 -->
 
 ##### PROGRAMME 104
 
@@ -1950,7 +1889,6 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accueil des étrangers et intégration Programme n° 104 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1963,7 +1901,6 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 L'année 2007 a été une année de fortes évolutions dans l'environnement social et politique du programme "accueil des étrangers et intégration". Tout d'abord, les modifications législatives et réglementaires importantes intervenues en 2006 ont eu un impact important sur le programme et l'amélioration de son pilotage en 2007. Sur la prise en charge sociale des demandeurs d'asile, la réforme des centres d'accueils pour demandeurs d'asile (CADA) et celle de l’allocation d’insertion, devenue allocation temporaire d’attente (ATA), sont pleinement entrées en vigueur en 2007. Le nombre de bénéficiaires de l’ATA fin 2007 est estimé à 13 460. La loi du 24 juillet 2006 relative à l’immigration et à l’intégration a renforcé le contrat d'accueil et d'intégration (CAI) et a élargi le champ de ses bénéficiaires. Afin de conforter les actions engagées depuis 2003, un diplôme initial en langue française (DILF) a été créé en fin d'année 2006. Les premières passations du DILF dans le cadre du CAI ont eu lieu en mai 2007. Au total, sur les huit derniers mois de 2007, 3 202 personnes se sont présentées à l’examen et 2 949 ont obtenu le diplôme. Pour mettre en œuvre la politique publique d'intégration et mieux la conjuguer avec la politique de la ville, un nouvel établissement public, l'Agence nationale pour la cohésion sociale et l'égalité des chances (ACSE), a été créé par la loi n° 2006-396 du 31 mars 2006 sur l'égalité des chances. Installé le 19 octobre 2006, il a trouvé son plein déploiement en 2007. Parallèlement, la responsabilité de la mise en œuvre du contrat d'accueil et d'intégration a été totalement transférée à l'Agence nationale de l'accueil des étrangers et des migrations (ANAEM), notamment au travers de la gestion des marchés de formation linguistique pour établir un lieu unique de prise en charge de l'accueil des étrangers primo-arrivant. Enfin, la loi du 24 juillet 2006 renforce les exigences pour l’acquisition de la nationalité française qui constitue l’aboutissement d’un parcours d’intégration. Elle instaure également l'organisation d'une cérémonie pour solenniser l’accueil dans la citoyenneté française. L'année 2007 a également connu des évolutions dans le volume des populations prises en charge et leur impact sur les dispositifs mis en place. Elle a été marquée par une confirmation de la baisse de la demande d'asile adressée à notre pays mais dans des proportions moindres qu'en 2006 (- 10,5%) : 29 158 primo demandes d’asile déposées en 2007 contre 30 731 en 2006. La France n’est plus le premier pays de l’Union européenne pour le nombre de demandes d’asile et se situe dorénavant en deuxième position derrière la Suède. Le développement des capacités d’hébergement pérenne des demandeurs d’asile, engagé depuis plusieurs années et conforté par la loi n° 2005-35 du 18 janvier 2005 de programmation pour la cohésion sociale, s'est poursuivi en 2007 : 1 000 places de centres d'accueil de demandeurs d'asile (CADA) supplémentaires ont ainsi été financées à compter du 1er août 2007, pour arriver à 20 410 places au 31 décembre 2007. Pour ce qui concerne la participation du programme à la régulation des migrations, l'augmentation du nombre de places en centres de rétention administrative s'est accompagnée d'une augmentation corrélative de l'action d'assistance juridique aux personnes retenues et des capacités sanitaires nécessaire en centres de rétention. Le dispositif d'aide au retour dans le pays d'origine mis en place par le ministère et l'ANAEM a été conforté.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 104 Accueil des étrangers et intégration 75 -->
 
 Compte tenu d'un important niveau de fonds de roulement de l’opérateur Agence nationale de l'accueil des étrangers et des migrations (ANAEM), la subvention prévue en loi de finances initiale pour 2007 ne lui a pas été versée et a pu être utilisée pour financer la prise en charge sociale des demandeurs d'asile ; par ailleurs la subvention prévue à l’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSE) a pu être minorée de près de 5,5 M€ par rapport au plafond initial en vue de financer d’autres besoins. En outre, le programme 104 a fait l'objet d'annulations de crédits à hauteur de 33 M€ afin de gager des ouvertures sur d'autres programmes dans le cadre de la LFR pour 2007. Enfin, la mesure de la performance du programme montre que la plupart des objectifs du programme ont été remplis. Concernant l'objectif 1 du programme relatif à l'amélioration des délais de réponse aux recours hiérarchiques, il est de plus à noter que les services qui en sont en charge au titre du programme ont obtenu en 2007 une certification qualité ISO 9001. L'amélioration de la prise en charge sociale des demandeurs d'asile a, quant à elle, bénéficié de plusieurs facteurs : l'effort important de l'Etat pour augmenter le nombre de places de CADA, la baisse du nombre de demandeurs d'asile mais aussi les efforts des services de l'Etat et de leurs opérateurs au plan local pour diminuer la présence dans ces établissements des personnes qui n'en relèvent plus (réfugiés, déboutés et réexamens). Enfin, concernant les objectifs relatifs à l'intégration, en 2007, le taux de signatures du CAI n'est plus mesuré, n'étant plus pertinent dès lors que cette signature a été rendue obligatoire par la loi du 26 juillet 2006. Il a été remplacé par le taux d'étrangers non francophones qui obtiennent le DILF à l'issue de la formation linguistique prescrite dans le cadre du CAI dont les premiers résultats sont encore modestes. Les premières données de 2007 serviront de base à la mesure de la performance pour les exercices suivants. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1992,7 +1929,6 @@ Compte tenu d'un important niveau de fonds de roulement de l’opérateur Agence
 - INDICATEUR 5.1 : Nombre de réclamations en cours de traitement par an par un ETP d’agent traitant.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accueil des étrangers et intégration Programme n° 104 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2039,7 +1975,6 @@ Compte tenu d'un important niveau de fonds de roulement de l’opérateur Agence
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 104 Accueil des étrangers et intégration 77 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2078,7 +2013,6 @@ Compte tenu d'un important niveau de fonds de roulement de l’opérateur Agence
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accueil des étrangers et intégration Programme n° 104 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2097,7 +2031,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 104 Accueil des étrangers et intégration 79 -->
 
 <!-- tableau id=p079-t237 pages=79 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2137,7 +2070,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accueil des étrangers et intégration Programme n° 104 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2188,7 +2120,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 104 Accueil des étrangers et intégration 81 -->
 
 <!-- tableau id=p081-t150 pages=81 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2199,7 +2130,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accueil des étrangers et intégration Programme n° 104 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -2223,7 +2153,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 104 Accueil des étrangers et intégration 83 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2250,7 +2179,6 @@ Action n°03 (28,96%)
 Action n°05 (2,70%)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accueil des étrangers et intégration Programme n° 104 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -2271,7 +2199,6 @@ Le programme 104 "Accueil des étrangers et intégration", inscrit dans la missi
 - d’autres acteurs publics : l’Agence nationale de l’accueil des étrangers et des migrations (ANAEM) ; l’Agence nationale pour la cohésion sociale et l'égalité des chances (ACSE) ; l’Agence nationale pour l’emploi (ANPE) ; l'Etablissement public de la porte Dorée - Cité nationale de l'histoire de l'immigration; le groupement d'intérêt public
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 104 Accueil des étrangers et intégration 85 -->
 
 “Échanges et productions radiophoniques” ; les établissements de santé ; l'institut national des études démographiques (INED) ; l’entreprise publique "ADOMA" ;
 
@@ -2286,7 +2213,6 @@ ACTION n° 03 : Intégration
 ACTION n° 05 : Haute autorité de lutte contre les discriminations et pour l’égalité
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accueil des étrangers et intégration Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2307,7 +2233,6 @@ Commentaires techniques : Le nombre annuel de réponses aux recours par agent in
 Pour la régulation des migrations, le ministère de l’emploi, de la cohésion sociale et du logement est chargé de la décision ministérielle suite aux recours hiérarchiques sur les décisions préfectorales relatives aux autorisations de travail de travailleurs étrangers et aux regroupements familiaux. Ces résultats représentent un nombre annuel significatif de dossiers concernant directement les usagers. Indicateur 1.1 : On constate une augmentation de ces recours en matière de regroupement familial (921) par rapport à 2006 (797). La baisse constatée en 2006 était en partie la conséquence des dispositions de la circulaire du 17 janvier 2006 relative au regroupement familial confiant au ministère de l’Intérieur le traitement des recours hiérarchiques en matière de regroupement familial sur place. En matière d’autorisations de travail, 1197 dossiers ont été reçus en 2007. Les efforts accomplis en termes d’organisation du travail, ont contribué à abaisser le délai moyen de traitement des dossiers tant dans le secteur du regroupement familial (20 jours) que de celui des autorisations de travail (19 jours). Ce délai atteignait 30 jours en 2006. Ainsi, l’adaptation aux normes de la norme ISO 9001 menée au cours de l’année 2006, a permis au bureau compétent d’obtenir une certification qualité ISO 9001 en 2007.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 104 Accueil des étrangers et intégration 87 -->
 
 ##### OBJECTIF n° 2 : Améliorer la prise en charge sociale des demandeurs d’asile.
 
@@ -2350,7 +2275,6 @@ Commentaires techniques : Le nombre de personnes hébergées dans un dispositif 
 - du nombre de places d’urgence nationales (respectivement 3 035, 3 295, 1 500 et 1 500 en 2003, 2004, 2005 et 2006). Les réalisations des années 2004 et 2005 ont été recalculées en fonction de ce mode de calcul. Il faut noter que les places d’urgence financées par le programme 104 peuvent continuer d'héberger temporairement, outre des demandeurs d’asile stricto sensu, d'anciens demandeurs d'asile (réfugiés, déboutés) en attente d'un autre hébergement dans des proportions qu’il est difficile de connaître précisément, ainsi que des demandeurs d'asile non éligibles à un hébergement en CADA (procédure "Dublin", procédure prioritaire). Ainsi, le mode de calcul retenu pour cet indicateur minore probablement la proportion de demandeurs d’asile hébergés en CADA sur la totalité des personnes en cours de procédure hébergées dans un dispositif pour demandeurs d’asile financé par l’Etat : Les réalisations 2004 et 2005 ainsi que les prévisions 2006 (PAP 2006 et PAP 2007) avaient été établies en considérant que le pourcentage de demandeurs d’asile occupant des places d’urgences était proche de celui des demandeurs d’asile occupant des places de CADA, ce qui s'infirme progressivement du fait des efforts des services territoriaux de l'Etat pour améliorer le taux d'hébergement des demandeurs d'asile en CADA. Pour ce qui concerne les réalisations, les chiffres présentés ci-dessus retiennent ce nouveau mode de calcul. Bien que l'objectif cible n'ait pas été réalisé, on constate une progression des résultats de 10% chaque année. Sources des données : OFPRA, CNDA, ANAEM et DRASS - Production annuelle.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accueil des étrangers et intégration Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 2.3 : Evolution du pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile en cours de procédure.
 
@@ -2367,7 +2291,6 @@ Commentaires techniques : L’appréciation de cet indicateur se fonde sur l’a
 La demande d’asile a connu, jusqu'à ces dernières années, une croissance particulièrement soutenue. En 2007, on constate une confirmation de la baisse de la demande d'asile mais dans des proportions moindres qu'en 2006 (-10,5%), année durant laquelle le nombre de demandeurs d’asile primo arrivants avait baissé de plus de 38%. Le développement des capacités d’hébergement pérenne des demandeurs d’asile (cf. § Indicateur 2.1), prévu sur plusieurs années par la loi n° 2005-35 du 18 janvier 2005 de programmation pour la cohésion sociale, aboutit à un quasi doublement des places entre 2002 et 2007 : il y a 20 410 places de CADA au 31 décembre 2007. Pour autant, l'estimation de la capacité d’accueil nécessaire dépend aussi de la réalisation des autres objectifs du Gouvernement, en ce qui concerne notamment la réduction des délais d'instruction de la demande d’asile ou l'organisation de la sortie de CADA des déboutés et des réfugiés qui ne devraient plus y être hébergés. De ce fait, l’amélioration de la fluidité du dispositif demeure encore insuffisante, la durée moyenne de séjour restant de 17 mois pour une durée moyenne d'instruction de 13,5 mois. Indicateur 2.1 : Le taux d'hébergement a augmenté de 4 points par rapport à l’année précédente ; il s’établit à 50,8 % et dépasse la valeur attendue pour 2007. En effet, la combinaison de l’augmentation des capacités d’accueil et l'optimisation de leur utilisation d’une part et de la stabilisation du flux de la demande d’asile d’autre part explique l’évolution positive de l’indicateur. Indicateur 2.2 : L’augmentation des capacités d’accueil et l’amélioration de la fluidité de leur occupation expliquent que l’indicateur, en augmentation de 10 points par rapport à l’année 2006, s’établisse à 67,7 %, tout en restant en deçà des prévisions. Il convient notamment de souligner que l’impact des 1 000 nouvelles places de CADA ouvertes en 2007 ne pourra être pleinement mesuré qu’en 2008, l’ouverture de ces places ayant été progressive au cours du second semestre 2007.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 104 Accueil des étrangers et intégration 89 -->
 
 Cet indicateur devient un sous-indicateur, au sein de l’indicateur « Pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure », dans le volet performance du PAP 2008 du programme 303 « Immigration et asile ». Indicateur 2.3 : Le pourcentage des places de CADA occupées au 31 décembre 2007 par des demandeurs d’asile en cours de procédure est en constante augmentation. La réalisation 2007 dépasse la prévision de 4 points. L’amélioration de ce taux est le résultat d’un travail important à tous les niveaux en matière de pilotage et d’amélioration de la fluidité du dispositif, notamment en ce qui concerne la sortie des réfugiés et des déboutés. En outre, les réformes de l'ATA et des CADA ont contribué à l'atteinte de ces résultats. OBJECTIF n° 3 : Améliorer les conditions d’accueil et d’intégration des primo-arrivants.
 
@@ -2396,7 +2319,6 @@ Commentaires techniques : Sources des données : ANAEM. Notes : (1) : du 1/1 au 
 Commentaires techniques : Les données relatives aux "attestations ministérielles de compétence linguistiques" fournies jusqu'en 2006 par les organismes de formation compétents ne sont que des données partielles. En effet il s’agissait alors du développement puis de la généralisation à tout le territoire d’une expérimentation commencée en 2003. En 2007, la certification élémentaire a été remplacée par le diplôme initial en langue française (DILF). A partir de 2008, il faut donc entendre comme libellé de l'indicateur "Taux d'étrangers non francophones signataires du CAI qui obtienne le DILF à l'issue de la formation prescrite dans le cadre du CAI" : Sur 101 217 signataires du CAI en 2007, 25 669 ont été orientés en formation linguistique (24,5 %), contre 23 972 en 2006 (25,1 %).  La première session du DILF a eu lieu en mai 2007. 3 682 personnes se sont inscrites pour passer le DILF ; 3202 se sont présentées et 2 949 ont été admises, soit 66,5 % de réussite par rapport aux inscriptions et 76,5 % de réussite pour les personnes qui se sont présentées à l'examen. Le DILF a donc été obtenu par 11,35% des personnes auxquelles une formation linguistique a été prescrite.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accueil des étrangers et intégration Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2427,12 +2349,10 @@ Indicateur 4.1 : La sous-direction des naturalisations de la DPM a augmenté tr�
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 104 Accueil des étrangers et intégration 91 -->
 
 Commentaires techniques : La HALDE, dans la continuité de la série initiale, a calculé le nombre de réclamations traitées par agent sur les effectifs totaux de la HALDE soit 71,4 ETPT pour 2007, Un calcul fait à partir des seul agents de la direction juridique de la Haute autorité, qui traitent les dossiers de réclamations, soit 37,5 ETPT pour l’année 2007, amène le nombre de réclamation traitées en 2007 à 160 par agent traitant. Source des données : HALDE - Production annuelle.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accueil des étrangers et intégration Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2463,12 +2383,10 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Commentaire général : L'année budgétaire 2007 pour le programme "accueil des étrangers et intégration" a été caractérisée par des redéploiements, infra programme au profit de la prise en charge des demandeurs d'asile dont le besoin de financement s’est avéré plus élevé que prévu, et d'autre part entre programmes relevant du périmètre des ministères sociaux. Elle est marquée par l'absence d'ouverture de crédits en gestion (DA ou LFR). Ecarts PLF-LFI : Lors du vote de la loi de finances initiale, le projet de financement du programme 104 a fait l'objet d'un prélèvement de 2 936.499 € au titre de la minoration des crédits pour gager le financement de la mesure en faveur des retraites des anciens combattants ressortissant de pays anciennement sous administration française. Ces crédits ont été prélevés sur les dotations prévues pour l'action "intégration". Amendements parlementaires : Neuf associations ont été bénéficiaires de subventions exceptionnelles pour un montant total inscrit à hauteur de 302 500 € en LFI 2007 et des montants unitaires s'étageant entre 2 000 € et 200 000 €. Les activités financées par ces subventions relevaient de l'action 3 "Intégration" du programme. Ces subventions ont été intégralement versées au cours de l'exercice 2007.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 104 Accueil des étrangers et intégration 93 -->
 
 Fonds de concours : La prévision de rattachement 2007 était de 4 844 000 €. Le rattachement réalisé porte finalement sur un montant qui se répartit de la façon suivante : Les crédits de fonds de concours versés par l'Union européenne en 2007 au titre du FER ont été d'un montant de 6 730 870 €. Ils sont constitués de 5 054 411 € au titre du 1er versement du programme 2007 et 1 676 459 € à titre de solde des programmes 2004 et 2005. Ce dernier montant, parvenu tardivement en gestion, n'a pas pu être utilisé et fait l'objet d'une demande de report de l'exercice 2007 sur l'exercice 2008. Par ailleurs, la HALDE devait bénéficier de fonds de concours pour l'Année européenne de l'égalité des chances pour tous d'un montant de 670 693 €. 499 200 € ont effectivement été rattachés à ce titre en juin 2007. La HALDE a également été bénéficiaire d'un montant de 171 493 € de crédits de fonds de concours européen dont le rattachement tardif a conduit la Haute autorité à en demander le report sur l'exercice 2008. Fongibilité au sein du programme : Le responsable de programme a utilisé en 2007 la faculté de fongibilité au sein du programme notamment pour couvrir des besoins de financement. Il y a d'abord eu un redéploiement de 0,6M€ à partir de la sous-action "rémunération des étrangers stagiaires de la formation professionnelle" en faveur de l'action d'information et d'exercice des droits des personnes retenues en CRA pour garantir une enveloppe suffisante pour la passation du marche public afférent. Mais, surtout, la baisse du nombre de demandeurs d’asile en cours d’année et l’existence d’un fonds de roulement élevé à l'ANAEM ont permis d'autofinancer au sein du programme, sans demande d'abondement budgétaire, ni levée de la réserve de précaution, des redéploiements importants de crédits au profit de la prise en charge sociale des demandeurs d’asile (hébergement d’urgence pour environ 27 M€ et l'allocation temporaire d'attente pour environ 9 M€). Les crédits ont été prélevés notamment sur la ligne aide au retour volontaire (action 01) et sur la subvention à l'ANAEM (action 03). Par ailleurs, la fongibilité asymétrique au sein du programme 104 a porté sur 1,64 M€ des crédits de personnel de la Haute autorité de lutte contre les discriminations et pour l'égalité, soit 38 % des crédits du titre 2. Ces crédits ont été utilisés principalement pour une campagne de communication décidée par la Haute autorité et qui s'est déroulée début 2007. Mouvements vers d'autres programmes  : Le premier événement intervenu au cours des premier mois de la gestion 2007 a été l'annulation de 11,08 M€ d'AE et de 10,04 M€ de CP par décret d'avance du 6 avril 2007 (n° 2007-524) pour gager des ouvertures au titre du PARSA sur le programme 177. L'annulation s'est imputée sur les crédits mis en réserve de précaution qui est ainsi passée d'un montant de 20,01 M€ à un montant de 8,93 M€ en AE et d'un montant de 19,95 M€ à un montant de 9,91 M€ en CP. Les crédits de personnel de la HALDE ont par ailleurs dû concourir à hauteur de 3 236 euros à un transfert au programme 148 "Fonction publique" (décret de transfert n° 2007-517 du 5 avril 2007). En fin d'exercice, il a été annulé 21 926 962 € en AE et 22 908 531 € en CP lors de la loi de finances rectificative. Au total, les annulations de crédits en 2007 ont porté à hauteur de 20 M€ sur les crédits mis en réserve pour régulation lors de la programmation budgétaire initiale (AE : 20 011 025 € ;  CP : 19 948 275 €) et de 13 M€ sur le montant des subventions destinées à l'opérateur ANAEM.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accueil des étrangers et intégration Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p094-t143 pages=94 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -2510,7 +2428,6 @@ Pour le programme 104 "accueil des étrangers et intégration", les seules dépe
 - d’autre part, par l’étalement des recrutements, générant ainsi une moindre consommation de son titre 2 : Les 7 nouveaux postes en ETPT obtenus en 2007 au titre de la poursuite de la montée en charge ont été couverts par des recrutements qui ont démarré au mois d’avril pour se terminer au mois de juillet 2007. La HALDE a pu, de ce fait, faire jouer la fongibilité asymétrique à hauteur de 1,640 M€ permettant notamment le financement d'une importante campagne de communication et d'affichage dans les transports sur la lutte contre les discriminations fin 2007 et de réaliser des tests afin d’évaluer l’évolution de la notoriété de la HALDE ainsi que l’évolution des pratiques discriminatoires.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 104 Accueil des étrangers et intégration 95 -->
 
 ##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -2575,7 +2492,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accueil des étrangers et intégration Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -2604,7 +2520,6 @@ sur 2008
 Pour l'ensemble des actions du programme, la justification porte sur les sous-actions pour lesquelles la réalisation est significativement différente de l'inscription en loi de finances initiale. A : Réinsertion et co-développement : Dans le cadre de la politique de contrôle de l’immigration, le Gouvernement a mis en place à partir de 2005 un dispositif incitatif d’aide au retour volontaire dont peuvent bénéficier les étrangers en situation irrégulière et notamment les familles des déboutés du droit d'asile. Cette aide, gérée par l'agence nationale de l'accueil des étrangers et des migrations (ANAEM), comprend notamment les frais de voyage et d’acheminement jusqu'au pays de destination et une aide financière significative, versée en plusieurs fractions, au moment du départ puis dans le pays de retour. Les résultats obtenus sont positifs puisque 2 040 personnes sont reparties dans leur pays d’origine dans le cadre de ce dispositif en 2007, et un total de 4 949 personnes ont bénéficié en 2007 d’un des 4 dispositifs de retour volontaire géré par l’ANAEM. La consommation de crédits correspondante a été de 7,98 M€  (soit une moyenne de 3.915 € par personne reconduite), dont 4,32 M€ d'aides financières aux personnes et 3,66 M€ de dépenses de transports. Il s'agit de dépenses directes, hors frais de personnels et de gestion par l'agence. Le financement a été réalisé sur les fonds propres de l’ANAEM comme il est expliqué ci-dessous. Pour mémoire, le montant inscrit en LFI 2006 était de 5 000 000 € (AE = CP). Une enveloppe de 5 M€ (AE=CP) a été reconduite à ce titre en LFI pour 2007, en complément des crédits habituellement déployés par l'ANAEM pour les aides au retour. Ces crédits 2007 n'ont pas été délégués à l'opérateur ANAEM du fait de l'importance de son fonds de roulement et ont été redéployés pour financer la prise en charge sociale des demandeurs d'asile. La sous-action porte cependant une dépense de 912 111 euros correspondant à des remboursements du Fonds européen pour les réfugiés au titre de 2006. B : Assistance sanitaire et sociale aux étrangers en situation particulière : Les personnes retenues en centre de rétention administrative (CRA) doivent bénéficier de prestations d’information, de soutien et d’aide pour préparer les conditions matérielles de leur départ, fournies par l'ANAEM, d'une couverture sanitaire gratuite sur place et de prestations permettant l'exercice effectif de leurs droits. Ces dernières prestations sont actuellement assurées par l'association nationale Comité inter-mouvements auprès des évacués (CIMADE).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 104 Accueil des étrangers et intégration 97 -->
 
 Le volontarisme du gouvernement dans la politique de reconduite à la frontière des étrangers en situation irrégulière a amené le ministère de l'intérieur et de l'aménagement du territoire à développer fortement la capacité d’accueil des centres de rétention administrative : fin 2005, le nombre de places était de 1 299 contre 1 099 fin 2004. Fin 2006, le nombre de places était de 1 655. Fin 2007, le nombre de places était de 1 839 (1 695 en métropole et 144 dans les DOM). Pour la couverture des interventions sanitaires en CRA (dispositif déconcentré), il a été constaté une dépense de 5,5 M€ en AE et 4,95 M€ en CP (source : India Lolf) pour 6,5 M€ inscrits en LFI. En raison des contraintes pesant sur le programme et des redéploiements qui en ont découlé, le responsable du programme a mis à la disposition des responsables de BOP déconcentrés un montant de crédits sensiblement inférieur à celui qui avait été budgété initialement. Pour les prestations permettant l'exercice des droits aux personnes retenues, il a été dépensé 3,28 M€ en CP (pour 3,2 M€ inscrits en LFI). Le montant de CP mobilisé en 2007 au titre du marché passé avec la Cimade pour l'information et l'aide à l'exercice des droits est de  3 166 609 €, proche donc (98,96 %) du montant inscrit au PAP. D’autres imputations au titre des services déconcentrés sont comptabilisées à hauteur de 112 075 € en CP.
 
@@ -2639,7 +2554,6 @@ Le volontarisme du gouvernement dans la politique de reconduite à la frontière
 Etant donné l'objet des dispositifs financés à l'action 2, entièrement consacrés à des interventions comme le prévoyait le projet annuel de performance, l'inscription en exécution de crédits de fonctionnement résulte, selon l'opinion du responsable de programme, d'erreurs dans l'imputation de la dépense par les unités opérationnelles déconcentrées intervenant dans la mise en œuvre de ces dispositifs. Ce montant a donc été inclus dans l'analyse des résultats relatifs aux dépenses d'interventions.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accueil des étrangers et intégration Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p098-t150 pages=98 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2656,7 +2570,6 @@ Etant donné l'objet des dispositifs financés à l'action 2, entièrement consa
 Au titre des ses obligations liées à la convention de Genève, la France assure la prise en charge sociale des demandeurs d'asile pendant la durée de l'instruction de leur demande par l'OFPRA ou la Cour nationale du droit d’asile. L’Etat finance donc, au titre de l’aide sociale, un dispositif national d’accueil des demandeurs d’asile composé de centres d’accueil pour demandeurs d’asile (CADA), complété par un dispositif d’hébergement d’urgence pour faire face à la nécessité d’héberger les demandeurs d’asile ne pouvant être accueillis en CADA ou n'en relevant pas (procédure Dublin, procédure prioritaire). Ces derniers représentent plus de 30 % des dossiers. Depuis 2003, les crédits inscrits pour héberger les demandeurs d'asile, d'une part, ont permis un effort très important de création de places de CADA mais, d'autre part, ont été insuffisants pour répondre à l'accroissement de la demande d'asile jusqu'en 2005, et ce malgré le retournement de tendance observé depuis 2006. Enfin, dans cette action, il peut y avoir des écarts importants entre les prévisions de répartition des crédits inscrites en LFI et les affectations constatées en dépenses. Ces écarts tiennent principalement à ce que l'essentiel des crédits alloués au titre de la prise en charge sociale des demandeurs d'asile sont délégués aux services déconcentrés du ministère qui, au titre de leur responsabilité sur le BOP du programme 104, ont la latitude de faire également jouer la fongibilité au sein de ce BOP. Il en résulte certaines différences entre les montants de crédits inscrits par sous action en LFI et les réalisations constatées. A1 : Dispositif pérenne : les centres d'accueil de demandeurs d'asile : Les crédits délégués sur le programme ont permis la création en 2007 de 1 000 places nouvelles de centres d'accueil de demandeurs d'asile financées sur les 5 derniers mois de l’année. Fin 2007, le nombre de places ouvertes de CADA (hors centres de transit et centre d'accueil et d'orientation pour mineurs) était donc de 20 410 après réalisation de 1 000 places au titre du plan de cohésion sociale. Ces 20 410 places seront financées en année pleine à partir de 2008. Pour mémoire, le montant inscrit en LFI 2007 était de 187 718 063 € en AE et de 186 658 92 € en CP ; le montant consommé a été de 183 315 293 € en CP (source : India-Lolf). Le responsable de programme a en effet redéployé au sein du programme l'équivalent de la mise en réserve de précaution pour couvrir une dépense obligatoire. Le montant de dépenses constaté pour le financement des CADA est cependant légèrement inférieur aux crédits inscrits en LFI. La différence tient principalement à la date plus tardive que prévu de création des nouvelles places de CADA et a été redéployée, au plan local, pour financer l'hébergement d'urgence des demandeurs d'asile. A2 : Dispositifs d'accueil, d'hébergement d'urgence et d'accompagnement social : Outre un dispositif d’urgence national destiné prioritairement à l'hébergement hors site de demandeurs d’asile de la région parisienne (qui représentent plus de 40 % des demandeurs), mis en place par convention avec ADOMA, qui compte 1 500 places et dont le coût s'établit à environ 9,5 M€, l'essentiel de la prise en charge en urgence des demandeurs d'asile est géré par les services déconcentrés de l'Etat (BOP et UO déconcentrés). Ces services sont amenés à compléter le dispositif des CADA par des dépenses d’hébergement d’urgence en hôtel ou en structures collectives d’hébergement, auxquelles il faut ajouter divers secours d’urgence (alimentation, vêtements…) dont la part représente environ 13 % des crédits. Les fonctions d'accueil, d'orientation et de prise en charge des demandeurs d'asile sont par ailleurs confiées à des plates-formes associatives locales pour être au plus près du terrain.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 104 Accueil des étrangers et intégration 99 -->
 
 Pour mémoire, le montant inscrit en LFI 2007 au titre de ces dispositifs était de 46,57 M€ en AE et 46,44 M€ en CP. Le montant total consommé a été de 73,3 M€ en CP (source : India-Lolf), dont respectivement 57,16 M€ sur l'hébergement d'urgence et 16,15 M€ pour les plates-formes d'accueil et l'accompagnement social. La différence de répartition des crédits entre la prévision en loi de finances et la réalisation pour ces deux domaines tient aux choix locaux de prise en charge, l'opérateur de la plate-forme pouvant être également chargé par les services de l'Etat de financer des hébergements d'urgence vers lesquels il dirige les demandeurs d'asile qui n'ont pas trouvé de place en CADA. Afin de répondre aux besoins d'hébergement d'urgence des demandeurs d'asile relevant des services déconcentrés, ces postes budgétaires ont dû être abondés plusieurs fois en gestion par le responsable de programme pour un total de près de près de 27 M€ par le jeu de la fongibilité interne. En 2007, les crédits d’urgence prévus en LFI et obtenus en cours d’année par redéploiement de crédits on permis de financer 1.500 places d’urgence nationale et 6.560 places d’urgence déconcentrée. (estimation sur la base d'un prix moyen journalier de 17,45 € : 8 060 places  X 17.45 € X 365 jours = 51M€). A ce montant, il faut ajouter 13% correspondant au cout de l’accompagnement des personnes hébergées dans ces structures d’urgence, soit un montant total de 57 M€. Le dispositif d’accueil, d’hébergement et d’accompagnement social ne se limite pas au financement de places d’hébergement d’urgence. Ainsi en 2007, plus de 16 millions d’euros sont consacrés au financement de plates-formes et structures de premier accueil, assurant d’autres types de prestations que l’hébergement, comme l’accompagnement social ou administratif, B : Allocation d’Insertion et allocation temporaire d’attente : Conformément à la directive européenne 2003/9/CE du Conseil du 27 janvier 2003 relative aux normes minimales d'accueil des demandeurs d’asile dans les États membres, l’allocation temporaire d’attente (ATA) créée en 2006 par l’article L351-9 du code du travail, venant se substituer à l’allocation d’insertion, est versée aux demandeurs d’asile pendant toute la durée de la procédure d’instruction de leur demande, y compris en cas de recours devant la Cour nationale du droit d’asile. Sa mise en en place a été finalisée par le décret n° 2006-1380 du 13 novembre 2006. Pour mémoire, le montant inscrit en LFI 2007 était de 38 000 000 € (AE = CP). La consommation de crédits au titre de l'allocation temporaire d'attente payée par l'UNEDIC en 2007 a été de 45,21 M€ en AE et 47, 15 M€ en CP. La différence entre AE et CP consommés est due au fait que cette ligne a fait l’objet d’un report de crédits de paiement au titre de 2006 sur la gestion 2007. Il y a eu 12.471 bénéficiaires de l'ATA en 2007. 12.471 bénéficiaires en année pleine X 12 mois X 315,24€ (indemnité moyenne en 2007) = 47 M€.
 
@@ -2673,7 +2586,6 @@ Pour mémoire, le montant inscrit en LFI 2007 au titre de ces dispositifs était
 La présente analyse inclut 2,80 M€ imputés par erreur en dépenses de fonctionnement par les unités opérationnelles déconcentrées compte tenu de l'objet des dispositifs financés sur les crédits de l'action 02.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accueil des étrangers et intégration Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p100-t147 pages=100 -->
 - **Titre** : ACTION n° 03 : Intégration
@@ -2719,7 +2631,6 @@ Il était prévu en loi de finances initiale pour 2007 pour charges de service p
 Pour mémoire, le montant inscrit en LFI 2007 était de 12 088 118 €  en AE et de 12 034 135 en CP ; le montant consommé a été de 11 607 349 € en CP (source : India-Lolf). Pour répondre aux obligations découlant de la Convention de Genève et en application de l’article L.112-2 du code de l’action sociale et des familles, la France s’est dotée d’un dispositif spécifique d’hébergement pour l’accueil des réfugiés, comportant notamment 28 centres provisoires d'hébergement (CPH) disposant de 1 083  places dont la mission principale est de préparer l'insertion dans la société française des réfugiés admis en France. Le nombre de place de CPH est resté stable, comme prévu en LFI,  mais le dispositif est complété par la mise en place en 2007 de l'expérimentation d'un autre dispositif d'intégration en faveur des réfugiés dans le cadre d'une mesure nouvelle  2007 : l'aide à l'intégration dans l'emploi et dans le logement.  Les coûts des CPH 2007 s'établissent comme suit : 1028 places x 30,93 € / jour X 365 jours = 11 607 349 €. B : Subvention a l’Agence nationale de l'accueil des étrangers et des migrations (ANAEM) :
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 104 Accueil des étrangers et intégration 101 -->
 
 Pour mémoire, le montant inscrit en LFI 2007 était de 26 608 685 € (AE=CP). Compte tenu de l'importance du fonds de roulement de l'opérateur, la subvention n'a pas été versée mais a été redéployée comme précédemment expliqué. La principale activité de l'ANAEM au titre de l'intégration a été l'accompagnement des migrants primo-arrivants dans le cadre du contrat d'accueil et d'intégration. Au 31 décembre 2007, 101 770 personnes ont été accueillies, et 101 217 ont signé le CAI, soit un taux d'adhésion de 99,5%. 46,75% des signataires résident en Ile de France. Hors Ile de France, les principaux départements d'accueil sont : les Bouches du Rhône (3 883) ; le Rhône (3 720) ; le Nord (3 643). Sur plus de 150 nationalités représentées, 43,1% des signataires sont originaires du Maghreb. 54,% des signataires sont des femmes (54 574). Les membres de familles de français représentent 48,4% des signataires (48 992 personnes) : Sur 101 217 signataires du CAI en 2007, 25 669 ont été orientés en formation linguistique (24,5 %), contre 23 972 en 2006 (25,1 %). 3682 personnes se sont inscrites pour passer le DILF, 3202 se sont présentées et 2949 ont été admises, soit 66,5 % de réussite par rapport aux inscriptions et 76,5 % de réussite pour les personnes qui se sont présentées à l'examen. Le DILF a donc été obtenu par 11,35% des personnes auxquelles une formation linguistique a été prescrite. La première session du DILF a eu lieu en mai 2007. C : Subvention à l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé) :
 
@@ -2732,7 +2643,6 @@ Pour mémoire, le montant inscrit en LFI 2007 était de 106 804 000 € (AE = CP
 - Un programme de transformation des foyers de travailleurs migrants en résidences sociales, pour 57 foyers réhabilités ou en cours de réhabilitation, et d’accompagnement des résidents de ces foyers par la solvabilisation de 4.750 résidents, par le soutien aux gestionnaires et la formation de leurs salariés (19,8 M€ ).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accueil des étrangers et intégration Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### D : Rémunération des étrangers stagiaires de la formation professionnelle :
 
@@ -2761,7 +2671,6 @@ Pour mémoire, le montant inscrit en LFI 2007 était de 5 313 224 € en AE et 5
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 104 Accueil des étrangers et intégration 103 -->
 
 ##### EFFECTIFS
 
@@ -2795,7 +2704,6 @@ Une partie importante des dépenses de fonctionnement est destinée aux missions
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accueil des étrangers et intégration Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p104-t150 pages=104 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2814,7 +2722,6 @@ Les dépenses d'intervention de la HALDE ont été principalement dédiées à l
 - 339 685 € au titre des différents engagements de la HALDE dans les domaines des médiations, communications et études.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2007 Accueil des étrangers et intégration OPÉRATEURS Programme n° 104 105 -->
 
 ## OPÉRATEURS
 
@@ -2855,12 +2762,10 @@ Les dépenses d'intervention de la HALDE ont été principalement dédiées à l
 Les opérateurs relevant du programme 104 "Accueil des étrangers et intégration" sont en 2007 l'Agence nationale pour l'accueil des étrangers et l'intégration (ANAEM) et l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accueil des étrangers et intégration Programme n° 104 OPÉRATEURS PLR 2007 -->
 
 Compte tenu de l’importance de son fonds de roulement en 2007 et de besoins importants pour financer les dépenses inéluctables d'hébergement d'urgence des demandeurs d'asile, l’Etat n’a pas versé à l’ANAEM en 2007, la subvention de  46,68 M€ inscrite en LFI pour 2007. En 2008, les effets de la loi du 20 novembre 2007 et les reports de charge au titre des marchés de CAI ont justifié l'inscription d'une subvention de 44,6 M€ en loi de finances initiale. Ce non versement a permis de redéployer les crédits afférents vers l'hébergement d'urgence des demandeurs d'asile ainsi que vers d'autres programmes sans amputer les capacités d’intervention et le fonctionnement courant des opérateurs.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2007 Accueil des étrangers et intégration OPÉRATEURS Programme n° 104 107 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2899,7 +2804,6 @@ Précisions méthodologiques :
 LFI 2007 : montants prévus avant application de la mise en réserve de précaution
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accueil des étrangers et intégration Programme n° 104 OPÉRATEURS PLR 2007 -->
 
 ##### RESSOURCES DE L’OPÉRATEUR
 
@@ -2963,7 +2867,6 @@ Pas de ventilation par destination. Les dépenses de fonctionnement intègrent l
 La subvention pour charges de service public inscrite en loi de finances pour 2007 au profit de l'ANAEM et les subventions destinées aux missions relatives à l'intégration et aux aides au retour dans le pays d'origine s'élevaient à 51,6 M€, avant mise en réserve. Eu égard au niveau de ses ressources propres, augmentées par la loi de finances initiale pour 2007, et à un fonds de roulement important de l'opérateur, ces subventions n'ont pas été versées mais ont été redéployées, par le mécanisme de la fongibilité interne, vers la prise en charge sociale des demandeurs d'asile non hébergés en CADA. L'absence de versement de la subvention d'État a été partiellement compensée par des rentrées plus importantes que prévues sur la contribution spéciale, par le versement de subventions européennes (l'ANAEM a perçu  1 615 241  € du fonds européen pour les réfugiés) et par les produits financiers. Sur les dépenses, en 2007, les dépenses (hors investissement) se sont élevées à 112,980 M€, conduisant à un déficit de fonctionnement de 18,724 M€ et à un prélèvement sur le fonds de roulement de 8,312 M€. Les dépenses payées sont moins importantes que celles prévues au budget primitif (- 42,8 M€), en raison essentiellement d'une mise en œuvre progressive des formations CAI. En ce qui concerne ses emplois, pour une prévision de 926 ETPT au PAP 2007, le nombre de salariés de l'ANAEM constaté fin 2007 était de 882 ETPT. L'écart entre les prévisions 2007 et les réalisations s'expliquent notamment par la mise en œuvre progressive du maillage territorial des implantations de l'agence. AGENCE NATIONALE POUR LA COHÉSION SOCIALE ET L’ÉGALITÉ DES CHANCES
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2007 Accueil des étrangers et intégration OPÉRATEURS Programme n° 104 109 -->
 
 La loi n° 2006-396 du 31 mars 2006 pour l’égalité des chances a créé l'Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé). ; le décret n° 2006-945 du 28 juillet 2006 en fixe l’organisation administrative et financière. Elle succède au FASILD dont elle reprend les missions et les moyens. Cette agence contribue à des actions en faveur des personnes rencontrant des difficultés d'insertion sociale ou professionnelle. D’une part, elle met en œuvre sur le territoire national des actions visant à l'intégration des populations immigrées et issues de l'immigration résidant en France. Elle concourt à la lutte contre les discriminations. Elle contribue également à la lutte contre l'illettrisme et à la mise en œuvre du service civil volontaire. Elle participe, d'autre part, aux opérations en faveur des habitants des quartiers prioritaires de la politique de la ville. Dans le cadre de ces actions, elle promeut l'accessibilité au savoir et à la culture. Enfin, la loi n° 2007-297 du 5 mars 2007 relative à la prévention de la délinquance lui a confié la gestion de Fonds interministériel de prévention de la délinquance (FIPD). Nature des liens avec l’opérateur : L' ACSE est placée sous la double tutelle du ministre chargé de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire pour ce qui concerne l’intégration et la lutte contre les discriminations, et du ministre chargé du logement et de la ville pour ce qui concerne la politique de la ville et le service civil volontaire ; les orientations relatives aux FIPD sont fixées par le Comité Interministériel pour la prévention de la délinquance (CIPD). Son activité relève ainsi de deux programmes principaux, les programmes 104 "intégration et accès à la nationalité française" et 147 "Equité sociale et territoriale et soutien". La partie de son activité relative à l'intégration des populations immigrées ou issues de l'immigration, à la lutte contre les discriminations et l'illettrisme est rattachée au programme 104, action 3 “ Intégration”.
 
@@ -2980,7 +2883,6 @@ La loi n° 2006-396 du 31 mars 2006 pour l’égalité des chances a créé l'Ag
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accueil des étrangers et intégration Programme n° 104 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p110-t165 pages=110 -->
 - **Titre** : RESSOURCES DE L’OPÉRATEUR
@@ -3024,12 +2926,10 @@ Commentaires techniques :
 En ce qui concerne les emplois de l'ACSE, pour un effectif théorique de 323 ETPT inscrit au programme 147 en 2007, l'agence a rémunéré 320,83 ETPT. L’Acsé a obtenu, en 2007, pour sa mise en place, 32 emplois budgétaires dont 12 emplois transférés en gestion de la DIV.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2007 Accueil des étrangers et intégration OPÉRATEURS Programme n° 104 111 -->
 
 Compte tenu de la mise en place de l’Acsé, les recrutements programmés sur 2007 se sont échelonnés dans le courant de l’année ne permettant pas à l’établissement d’atteindre en 2007 l’ETPT prévu sur ces emplois rémunérés. L’établissement a en effet dû mener des réorganisations et des redéploiements afin de prévoir la montée en charge de nouvelles missions (FIPD, SCV,…) qui ont engendré des mobilités internes et ont par conséquent décalé les recrutements.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accueil des étrangers et intégration Programme n° 104 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3104,7 +3004,6 @@ POLITIQUES DE L ’EMPLOI  ET DU TRAVAIL
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 104 Accueil des étrangers et intégration 113 -->
 
 ##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -3147,12 +3046,10 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Le programme 104 a bénéficié de déversements en provenance du programme 124 "conduite et soutien des politiques sanitaires et sociales" et du programme 155  "conception, gestion et évaluation des politiques de l'emploi et du travail" pour l'action 1 et du seul programme 124  pour les actions 2 et 3. L'action 5 qui porte l'ensemble des moyens de la haute autorité de lutte contre les discriminations et pour l'égalité" n'est pas concernée par ces déversements.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accueil des étrangers et intégration Programme n° 104 ANALYSE DES COÛTS PLR 2007 -->
 
 Les dépenses déversés du programme 155 traduisent les activités des services déconcentrés du travail de l'emploi et de la formation professionnelle à la mise en œuvre des politiques relatives aux migrations de travail. L'exécution 2007 (7,05 M€) est proche de la prévision (6,91 M€). Le déversement effectué par le responsable du programme 124 (statistiques, études/recherches, ETPT de gestion des politiques sociales en administration centrale et services déconcentrés, dépenses de soutien de l’administration sanitaire et sociale) est inférieur de 5 % à la prévision. Au total, la ventilation externe des dépenses de pilotage et de soutien représente 11,02% des dépenses du programme, décomposée en 9,48 % (43,366 M€) venant du programme 124 et 1,54 % (7,052 M€) venant du programme 155.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 104 Accueil des étrangers et intégration 115 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3187,7 +3084,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 # PROGRAMME 106
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2007 Actions en faveur des familles vulnérables Programme n° 106 117 -->
 
 ##### PROGRAMME 106
 
@@ -3208,7 +3104,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Actions en faveur des familles vulnérables Programme n° 106 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3233,7 +3128,6 @@ La mise en œuvre des trois actions de ce programme s’inscrit le plus souvent 
 Les actions de ce programme se sont déroulées, en 2007, dans un contexte en pleine évolution. En effet plusieurs textes majeurs sont intervenus au cours de cette année :
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 106 Actions en faveur des familles vulnérables 119 -->
 
 La Loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) du 22 août 2007 qui a renforcé le dispositif d’insertion des bénéficiaires de l’API, avec l’expérimentation en matière de revenu de solidarité active (RSA) La loi n°2007-293 du 5 mars 2007 relative à la protection de l’enfance, dont les dispositions principales visent à améliorer la prévention, le signalement de situations à risques et la prise en charge des enfants concernés. La loi n° 2007-308 du 5 mars 2007 portant réforme de la protection juridique des majeurs, avec pour principale préoccupation du Gouvernement et de l’ensemble des partenaires le renforcement des libertés individuelles des majeurs protégés et l’adaptation des mesures de protection à la situation des personnes. Enfin le lancement du Plan de développement de la bientraitance et du renforcement de la lutte contre la maltraitance en mars 2007 vient compléter un paysage fortement orienté vers les réformes de fond et d’avenir. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3262,7 +3156,6 @@ La Loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) du 22 
 - INDICATEUR 5.1 : Taux de sortie des mesures de tutelles et curatelles d’Etat - INDICATEUR 5.2 : Part des services tutélaires pour lesquels le ratio : moyens alloués/mesures gérées est supérieur à la moyenne de plus de 20%.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Actions en faveur des familles vulnérables Programme n° 106 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3305,7 +3198,6 @@ La Loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) du 22 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2007 Actions en faveur des familles vulnérables CRÉDITS DU PROGRAMME Programme n° 106 121 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3340,7 +3232,6 @@ La Loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) du 22 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Actions en faveur des familles vulnérables Programme n° 106 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3358,7 +3249,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2007 Actions en faveur des familles vulnérables CRÉDITS DU PROGRAMME Programme n° 106 123 -->
 
 <!-- tableau id=p123-t237 pages=123 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3381,7 +3271,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Actions en faveur des familles vulnérables Programme n° 106 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3426,7 +3315,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2007 Actions en faveur des familles vulnérables CRÉDITS DU PROGRAMME Programme n° 106 125 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3496,15 +3384,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Actions en faveur des familles vulnérables Programme n° 106 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2007 Actions en faveur des familles vulnérables CRÉDITS DU PROGRAMME Programme n° 106 125 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Actions en faveur des familles vulnérables Programme n° 106 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p126-t677 pages=126-127 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
@@ -3546,10 +3431,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2007 Actions en faveur des familles vulnérables CRÉDITS DU PROGRAMME Programme n° 106 127 -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Actions en faveur des familles vulnérables Programme n° 106 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### EVALUATION DES DÉPENSES FISCALES À FORTS ENJEUX
 
@@ -3564,12 +3447,10 @@ Objectif visé L’attribution de cette demi-part supplémentaire4 a été insti
 [^4]: 4 N°110102 « prévue aux a, b et e du I de l’article 195 du CGI ».
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2007 Actions en faveur des familles vulnérables CRÉDITS DU PROGRAMME Programme n° 106 129 -->
 
 Appréciation de la pertinence et du degré d’atteinte de l’objectif Indépendamment de son origine historique, l’esprit de la mesure part du principe que dès lors qu’une personne est isolée, elle est vulnérable. Or en pratique on peut faire observer qu’elle profite aux seules personnes imposables et qu’elle n’atteint donc pas les personnes seules dont les revenus sont les plus faibles, d’où l’idée de réorienter cette dépense, sous une forme fiscale ou budgétaire à déterminer, pour cibler les personnes non imposables ou relevant de la première tranche d’imposition Toutefois, des éléments d’appréciation font défaut aujourd’hui pour faire des propositions d’évolution (notamment législative) pertinente. Toutefois, on peut faire observer qu’elle profite aux seules personnes imposables, d’où l’idée d’en recentrer le bénéfice sous la forme d’un crédit d’impôt aux personnes non imposables ou relevant de la première tranche d’imposition. Toutefois, des éléments d’appréciation font défaut aujourd’hui pour faire des propositions d’évolution (notamment législative) pertinentes et non pénalisantes pour les personne au « bord » du niveau de pauvreté relative tel qu’il est calculé en France*. Les éléments d’appréciation nécessaires portent par exemple sur la démographie et l’âge des personnes concernées, sur la dispersion et le seuil de revenu à partir duquel le bénéfice cesse. Ces éléments sont absolument nécessaires pour proposer en connaissance de cause toute réforme permettant un recentrage précis de cette dépense fiscale au profit des personnes les plus exposées à la menace de pauvreté, isolées mais aussi en couple. Il est proposé de faire procéder (sur la base notamment des éléments et données fournis par l’INSEE relatifs au seuil de pauvreté) à une étude sur les modalités de recentrage de cette dépense fiscale sur les personnes, isolées ou en couple, prioritaires du point de vue de leur exposition à la menace de pauvreté. * Nota : selon l’INSEE, en 2005, pour une personne seule, le seuil de pauvreté était de 681 euros (seuil de 50% du niveau de vie médian) ou de 817 euros (seuil 60% du niveau de vie médian). Pour un couple avec deux enfants de plus de 14 ans, le seuil était de 1703 euros (seuil 50%) ou de 2043 euros (seuil 60%). En France, 3,73 millions de personnes (6,4% de la population) vivaient en dessous du seuil de pauvreté relatif de 50% et 7,13 millions de personnes (12,3% de la population) vivaient sous le seuil de pauvreté de 60%.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Actions en faveur des familles vulnérables Programme n° 106 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3593,7 +3474,6 @@ Action n°02 (81,11%)
 Action n°03 (16,94%)
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 106 Actions en faveur des familles vulnérables 131 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -3606,7 +3486,6 @@ ACTION n° 02 : Soutien en faveur des familles monoparentales
 ACTION n° 03 : Protection des enfants et des familles
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3627,7 +3506,6 @@ Commentaires techniques : Source des données : ministère de la santé et des s
 L’insuffisance de résultat par rapport à la cible 2007 à savoir 74% contre 90% prévu recouvre des réalités différentes selon les départements : 26 départements affichent un résultat inférieur à deux actions, 26 autres comportent deux actions tandis que 49 présentent plus de deux actions.  Les difficultés résultent, d‘une part, du caractère partenarial du dispositif impliquant la mobilisation des collectivités locales et des organismes de sécurité social notamment et, d’autre part, une animation suffisante permettant de susciter plus d’actions en direction des familles  dans les départements déficitaires. Par ailleurs, la situation géographique de ces derniers est aussi un facteur explicatif du résultat. En 2008, plusieurs initiatives vont être prises par voie d’instruction (rappel de l’obligation de mailler le territoire en actions de cette nature et développent du co pilotage avec les partenaires). Des interventions et déplacements de l’administration centrale dans les départements les plus déficitaires sont prévus.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 106 Actions en faveur des familles vulnérables 133 -->
 
 ##### OBJECTIF n° 2 : Garantir un minimum de ressources aux familles monoparentales en situation précaire et favoriser leur retour à l’emploi
 
@@ -3667,7 +3545,6 @@ Commentaires techniques : Source des données relatives aux allocataires avec in
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Commentaires techniques :
 
@@ -3692,7 +3569,6 @@ Commentaires techniques : Ces données sont disponibles depuis mars 2008 en rais
 Le niveau d’atteinte de la cible se situe à 19% contre 30% prévu dans le PAP 2007.  Plusieurs facteurs expliquent ce résultat : une montée en charge de l’activité de l’AFA très progressive. un contexte international défavorable (beaucoup de pays se sont fermés ou ont imposé des critères de plus en plus drastiques comme la Chine par exemple, d’autres souhaitent restreindre le nombre d’enfants comme la Lettonie.  En 2007, l’Ethiopie est en tête avec 417 visas accordés pour l’adoption, suivie d’Haïti (403) et la Russie (402).  Une autre explication (positive celle-là) tient au fait que de plus en plus de pays  ratifient la convention de La Haye de 1993.  Or, pendant la réforme de leur législation, ces Etats se ferment à l’adoption internationale.  Par exemple, Madagascar, pays qui compte beaucoup d’orphelinats, a décidé en 2005 de ratifier la Convention.  Pendant dix huit mois, l’île a donc suspendu les adoptions dans l’attente de nombreux textes.  Enfin, et à titre d’exemple, il y a eu en Chine plus d’enfants adoptés par des familles chinoises que par des étrangers.  Tous ces facteurs se sont conjugués pour conduire à une baisse de 20% du nombre d’enfants étrangers adoptés en France. OBJECTIF n° 4 : Mieux repérer et mieux prendre en charge des situations de risque pour les enfants relevant de la protection de l’enfance et les personnes accueillie dans les établissements sociaux et médico-sociaux
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 106 Actions en faveur des familles vulnérables 135 -->
 
 ##### INDICATEUR 4.1 : Taux d’appels traités par le Service national d’accueil téléphonique de l’enfance maltraitée.
 
@@ -3731,7 +3607,6 @@ Cet indicateur a été abandonné après accord en conférence  de performance d
 Commentaires techniques : Plan de documentation ou d’amélioration de l’indicateur : Des précisions méthodologiques doivent être données sur deux points. D’abord, la remontée des données élémentaires de calcul est une difficulté aujourd’hui pour deux raisons essentielles qui tiennent à l’interopérabilité complexe des systèmes d’information et à leur appropriation insuffisante par les services déconcentrés.  En effet trois systèmes d’information interopérables doivent être appropriés par les services: le SI PLAINTE qui est le point d’entrée de l’ensemble de plaintes concernant les établissements de la sphère sanitaire et sociale, le SI SIGNAL qui enregistre et recense les signalements de maltraitance, et enfin le SI VIGIE qui enregistre et gère les suites d’inspections (injonctions et recommandations).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Ensuite, sur l’apparente faiblesse de la cible retenue, il  faut préciser que ne sont pris en compte au titre de cet indicateur que les inspections sur place ayant donné lieu à un rapport rendu ou non, étant souligné que néanmoins tout signalement de maltraitance fait l’objet d’une initiative systématique de la part des services déconcentrés : prise de contact dans tous les cas, demande d’enquête, déplacement éventuel  sans que soit nécessairement établi un rapport d’inspection.  L’enquête systématique et dématérialisée auprès des DDASS et réalisée en vue de la préparation du RAP 2007 a révélé dans certains départements un défaut de saisie dans le SI PRISME rendant inexploitables les données issues de cette enquête. Il en résulte une perte d’information sur des contrôles effectivement réalisés dans l’esprit et la lettre du présent indicateur.  Dès lors, est d’ores et déjà engagée avec les contrôleurs de gestion régionaux, une action de clarification du périmètre de cet indicateur et de sensibilisation (sur le caractère absolument obligatoire de la saisie dans PRISME) ainsi que des actions de formation et d’appropriation des systèmes d’information précités par les services déconcentrés. On attend de ces initiatives une meilleure qualité de la saisie dés 2008.  Ce constat a conduit à une révision à la baisse des cibles 2007 et 2008, expliquant le décrochage entre la prévision et la réalisation 2007 et la cible 2008 (21%).  En revanche compte tenu du plan d’action prévu en 2008 la cible 2009 a été fixée à 30%, ce qui serait un très bon résultat, eu égard en particulier à des effectifs limités. Source des données : Direction générale de l’action sociale (système d’information PRISME, volet SIGNAL/signalements qui comporte également des données sur les inspections diligentées dans ce cadre. La mise en place du volet VIGIE/inspections en fin de premier trimestre 2008 permettra à partir de 2009 une mise en cohérence entre les deux séries de données (SIGNAL et VIGIE). L’indicateur prend en compte les inspections diligentées sur site dans les deux mois suite à des signalements de maltraitance, rapportées au nombre de signalements de maltraitance. ANALYSE DES RÉSULTATS
 
@@ -3750,7 +3625,6 @@ Les résultats de cet objectif sont affectés par des contraintes techniques et 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 106 Actions en faveur des familles vulnérables 137 -->
 
 Commentaires techniques : Précisions méthodologiques : l’évolution attendue à terme est un accroissement du taux de sortie des mesures. Or, s’agissant du taux de sortie rapporté au stock, la tendance est à la baisse entre 2005 et 2007. En effet, bien que le nombre de sorties augmente, il reste inférieur au nombre de mesures nouvelles. Cette tendance devrait se poursuivre jusqu’à la mise en œuvre de la réforme, prévue au 1er janvier 2009. La valeur cible 2009 portera sur l’ensemble des mesures (et pas seulement sur les tutelles et curatelles d’Etat) avec la mise en œuvre de la réforme. Source des données : informations collectées par les DDASS auprès des organismes de tutelle. Ces informations concernent uniquement les tutelles et curatelles d’Etat. Avec la réforme, un système d’information sera créé en lien avec le ministère de la justice pour avoir des données concernant l’ensemble des mesures de protection bénéficiant d’un financement public. Explications sur la construction des sous-indicateurs : ils sont annuels et sont à renseigner à partir des données relatives au nombre prévisionnel de sorties et d’entrées du dispositif de protection judiciaire en N et des personnes sous mesure de protection au 1er janvier de N.
 
@@ -3769,7 +3643,6 @@ Commentaires techniques : Pour le calcul du ratio, les mesures de protection jud
 Le taux de sortie des mesures de tutelle et curatelle est légèrement inférieur à la cible (9,77% contre 10,4%).  Les valeurs des deux autres sous-indicateurs voisinent avec les valeurs cibles.  Les prévisions initiales reposaient sur une anticipation par les juges de la mise en œuvre de la réforme.  Cette anticipation se caractérise par une diminution plus sensible du nombre de mesures de tutelle et curatelle d’État prononcées et d’un accroissement des sorties.  Or, il a été constaté dans les remontées des DASS (enquête exhaustive dématérialisée) que les magistrats anticipent effectivement la réforme mais surtout les TPSA doublées (tutelles aux prestations sociales « adultes »).  En effet, dans le dispositif actuel, les juges ont la possibilité de prononcer une mesure de tutelle aux prestations sociales et une mesure de tutelle ou curatelle, ces mesures sont appelées TPSA doublées.  Or, la loi du 5 mars 2007 qui entrera en vigueur le 1er janvier 2009, ne prévoit plus cette possibilité de doublon.  Les juges anticipent donc la réforme, d’une part, en révisant un nombre important de ces mesures doublées et, d’autre part, en ne prononçant plus ce type de mesure.  Il en résulte deux conséquences sur le nombre des mesures de tutelle et curatelle d’État : d’abord une augmentation des mesures de curatelle renforcée plus importante que prévue.  Cet effet joue à la fois lors de l’examen d’une demande d’ouverture d’une mesure (les juges prononcent le plus souvent une mesure de curatelle renforcée) mais également lors de la révision des mesures de TPSA doublées (les juges choisissent de prononcer soit une mainlevée soit une curatelle renforcée), ensuite une diminution moins importante des sorties car les juges se consacrent surtout à la révision des mesures de TPSA doublées.  Par ailleurs, l’expérimentation de la dotation globale de financement a permis l’amélioration de l’allocation des ressources aux services mandataires notamment grâce à la mise en place d’indicateurs tenant compte de la lourdeur relative de prise en charge des mesures.  L’évolution à la hausse de l’indicateur moyens alloués/mesures de protection judiciaire gérées montre une meilleure prise en compte de la charge de travail des services.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3794,7 +3667,6 @@ Le taux de sortie des mesures de tutelle et curatelle est légèrement inférieu
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 139 -->
 
 ##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -3859,7 +3731,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -3898,7 +3769,6 @@ Ces montants correspondent à des erreurs d’imputation.
 Cette action recouvre le financement, d’une part, de subventions aux associations intervenant au niveau national en faveur de la famille et de l’enfance, et d’autre part, des actions menées au niveau local par les services déconcentrés. Pour les premières elles ont représenté 2 270 190 € et pour les secondes à 24 007 387 € (en CP) Les crédits nationaux sont destinés aux subventions aux associations intervenant dans le domaine couvert par l’action. Pour plus de la moitié d’entre eux, ils sont mobilisés au bénéfice des fédérations nationales intervenant en matière de conseil conjugal et familial ainsi que de médiation familiale. Les autres crédits nationaux se répartissent entre les actions en faveur de la petite enfance et les actions en faveur de la jeunesse. En 2007, 31 subventions ont été accordées, dont 10 dans le cadre de conventions pluriannuelles d’objectifs (CPO) et 21 subventions annuelles. Les crédits déconcentrés sont constitués à hauteur de près de 90% des dispositifs relatifs à la médiation familiale, au conseil conjugal et au soutien à la parentalité. A titre d’illustration, au titre de la parentalité, 6024 actions ont été réalisées en 2006 (seules données disponibles aujourd’hui) dans le cadre des Réseaux d’Ecoute, d’Appui et d’Accompagnement des Parents (REAAP), dispositif opérationnel sur l’ensemble du territoire (métropole et DOM) permettant à 679 289 parents d’être accompagnés par l’échange et le dialogue dans l’exercice de leur rôle parental. Par ailleurs, depuis la conférence de la famille de 2003, environ 500 « Point Info Famille » ont été labellisés en métropole et en outre-mer.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 141 -->
 
 L’accompagnement à la scolarité associe de nombreux acteurs aux plans national et local et a pour but d’apporter un soutien à la scolarité des enfants qui ne bénéficient pas de cet appui dans leur milieu familial pour des raisons d’ordre social ou culturel, grâce à un outil : le contrat local d’accompagnement scolaire. Cet accompagnement est extra scolaire. Près de 6 000  actions ont été réalisées en 2005, dans le cadre des contrats locaux d'accompagnement à la scolarité (CLAS) qui couvrent l'ensemble des territoires et ont bénéficié à environ 170 000 enfants. Les projets financés ont été portés par 2 245 opérateurs  et mis en œuvre par 21 930  intervenants dont plus de la moitié sont bénévoles. Enfin, pour mieux accompagner les jeunes en mal être, sur la période 2005-2007 39 projets de maison des adolescents ont été validés et ont bénéficié d’une aide au démarrage à hauteur de 6,6 M€. Ainsi en 2007, ce sont 21 projets qui ont été validés et qui ont bénéficié d’une aide au démarrage à hauteur de 2,6 M€. ACTION n° 02 : Soutien en faveur des familles monoparentales
 
@@ -3926,7 +3796,6 @@ Cette action est exclusivement constituée du financement de l'Allocation Parent
 - l'API courte : perçue par les parents qui élèvent seuls un ou plusieurs enfants de plus de 3 ans, dont bénéficient principalement des parents séparés, veufs ou divorcés depuis moins d'un an. La politique de gestion de ce dispositif repose sur trois axes majeurs : 1- L’impact sur le nombre de bénéficiaires de l’API des mesures visant à favoriser la reprise d’activité des allocataires : a) Les titulaires de l’API font partie du public bénéficiaire des mesures arrêtées par le Gouvernement visant à favoriser le retour à l’emploi des bénéficiaires de minima sociaux. Afin d'inciter les allocataires à reprendre une activité, le dispositif d'intéressement valant pour le RMI a été ouvert à l'API en 1998 puis étendu en 2001, permettant ainsi aux allocataires de cumuler leur allocation avec des revenus d'activité en totalité (sur deux trimestres) ou en partie (abattement de 50 % sur la moyenne mensuelle des revenus d'activité pour les trois trimestres suivants). Depuis, la loi du 23 mars 2006 pour le retour à l’emploi et sur les droits et devoirs des bénéficiaires de minima sociaux a mis en place un nouveau mécanisme d’intéressement, plus lisible et plus incitatif, pour les bénéficiaires de l’API, mais également du RMI et de l’ASS, lorsque l’activité exercée excède 78 heures par mois. Durant les trois premiers mois de reprise d’activité, les bénéficiaires de l’API pourront désormais cumuler intégralement leur allocation et leur salaire et bénéficier, durant les neuf mois suivants, d’une prime mensuelle forfaitaire de 225 €. Le nombre d’allocataires de l’API bénéficiant d’une aide au retour à l’emploi s’élève à 22.250 au 31/12/2007, soit 10,2% des bénéficiaires. On observe une progression par rapport à 2006, année pour laquelle ce taux était de 9,6%. Par ailleurs, pour réduire certains frais liés à la reprise d’activité (transport, habillement, garde d’enfant…), la loi du 23 mars 2006 a instauré une prime de retour à l’emploi de 1.000 € en faveur de l’ensemble des bénéficiaires de minima sociaux. Environ 7.000 allocataires ont pu bénéficier de cette prime durant l’année 2007. Cette mesure est prise en charge budgétairement par la mission Travail et emploi. Enfin, il convient de préciser que l’expérimentation du revenu de solidarité active, élargie au bénéfice d’allocataires de l’API dans le cadre de la loi TEPA du 21 août 2007, a fait l’objet d’un début de mise en œuvre sur un nombre limité de départements en 2007 et n’a pas impacté les résultats du présent programme. b) L’ensemble des mesures contenues dans le plan de cohésion sociale continue à produire ses effets en 2007 sur le stock de bénéficiaires. La montée en charge des contrats aidés et la loi pour le retour à l’emploi ont eu un impact progressif sur la dépense. Toutefois, la montée en charge des contrats d’avenir n’a pas été aussi marquée en 2007 qu’en 2006 : en effet, alors que de 2005 à 2006 le nombre de contrats d’avenir était passé de 423 à 4.514, il s’élève à 5.768 au 31 décembre 2007. A la même date, le nombre de CI-RMA était de 724 (contre 439 un an plus tôt). L’aide forfaitaire attribuée aux employeurs (441 € en 2007) a été prise en charge par l’action n°2 et son versement a fait l’objet d’une convention avec le Centre national pour l'aménagement des structures des exploitations agricoles (CNASEA). 2- L’impact sur le nombre de bénéficiaires de l’API des mesures visant à favoriser l’accompagnement des familles monoparentales. Deux plans d’action ont été arrêtés à cet effet, comprenant les mesures suivantes : a) L’aide à la garde des enfants allocataires de l’API a été améliorée grâce à plusieurs mesures: Dans le cadre de la loi du 23 mars 2006 relative au retour à l’emploi des bénéficiaires de minima sociaux, avec la mise en œuvre d’un dispositif facilitant l’accès aux crèches des enfants de bénéficiaires de minima sociaux. Il doit permettre de lever les obstacles pratiques liés à la reprise d’activité des bénéficiaires de l’API ayant à leur charge un enfant de moins de 3 ans. Ce dispositif est entré en vigueur le 1er février 2007 (décret n° 2006-1753 du 23 décembre 2006 relatif à l'accueil des jeunes enfants des bénéficiaires de certaines prestations sociales). Ce dispositif n’a pas encore fait l’objet d’un bilan. Par ailleurs une convention d’objectif et de gestion 2005-2008 de la CNAF prévoit la poursuite du développement du nombre de places d’accueil collectif et la prise en charge spécifique des allocataires de l’API. Des réformes fiscales ont été enfin mises en place en faveur de la garde des enfants (notamment l’augmentation du crédit d’impôt pour frais de garde d’enfants de moins de 6 ans à 50% des dépenses engagées dans la limite de 2.300 € de dépenses par enfant à charge) sont venues encourager le recours à un mode de garde payant en réduisant le taux d’effort des parents les plus modestes. b) L’accompagnement des familles vulnérables organisé par les caisses d’allocations familiales : La convention d’objectif et de gestion (COG) 2005-2008 conclue entre l'État et la Caisse nationale des allocations familiales (CNAF) a inscrit en tant que priorité du champ de l'action sociale le "renforcement de l'accompagnement des familles vulnérables" (art. 11-3).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 143 -->
 
 Il est ainsi prévu, pour les bénéficiaires de l’allocation de parent isolé (API), que les CAF :
 
@@ -3941,7 +3810,6 @@ Il est ainsi prévu, pour les bénéficiaires de l’allocation de parent isolé
 - De nombreuses CAF ont connu de graves difficultés compte tenu de la complexité de l’instruction des droits à l’ASF et du lourd travail représenté par l’explication de la réforme aux allocataires. Afin de lever les difficultés rencontrées par les CAF, une réunion spécifique sur la subsidiarité a été organisée en octobre, où il a été convenu notamment de faciliter l’ouverture des droits à l’ASF en l’intégrant à la procédure de demande d’API. Au total, l’économie réalisée en 2007 peut être estimée entre 34 et 50 millions d’euros. Les chiffres des derniers mois de l’année montrent cependant une accélération de la montée en charge de cette réforme.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 b) L’alignement du forfait logement de l’API sur celui du RMI : Le forfait-logement constitue, pour la prise en compte des ressources du demandeur de l’API, un mode d’évaluation forfaitaire de l’avantage en nature que représente le fait de disposer d’un logement à titre gratuit ou du revenu de transfert procuré par le versement d’une aide au logement. Afin d’harmoniser la réglementation applicable aux différents minima sociaux, il a été décidé de mettre fin au dispositif en vigueur pour l’API et de lui substituer le forfait-logement existant pour le RMI. Cette mesure a engendré en 2007 l’économie attendue à savoir  10 M€ en année pleine.
 
@@ -3968,7 +3836,6 @@ Les dépenses constatées par la CNAF, la CCMSA et le CNASEA au titre de 2007 en
 - le nombre de personnes dont le programme 106 a la charge (allocataires de l’API et de la prime forfaitaire servie aux allocataires de l’API qui reprennent un emploi, créée en 2006) a progressé de + 4,4 % en moyenne annuelle (contre une hypothèse de + 3 % retenue lors des conférences budgétaires) compte tenu d’une augmentation plus forte que prévue du nombre de naissances et de familles monoparentales. En loi de finances rectificative, une ouverture de crédits sur le programme 106 à hauteur de 199 M€ a été intégralement affectée à l’API.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 145 -->
 
 <!-- tableau id=p145-t147 pages=145 -->
 - **Titre** : ACTION n° 03 : Protection des enfants et des familles
@@ -4006,7 +3873,6 @@ Pour l’action 3, la consommation des crédits de paiement s'élève au total �
 -à hauteur de  221,55 M€ pour les dépenses de tutelle et de curatelle auxquelles il faut ajouter 0,251 M€, conséquence d’une mauvaise imputation sur les « actions nationales » - à hauteur de 2,03 M€ pour le GIPED « SNATED et ONED » (retracé en dépenses de fonctionnement)  et de 2,9 M€ pour le GIP « Agence française de l’adoption » ; - à hauteur de 0,71 M€ pour les actions nationales: à raison de 0,65 M€ pour le financement de subventions dans le cadre de Conventions pluriannuelles d’objectifs  (0,37 M€) ou à titre annuel (0,28 M€); à raison de 0,06 M€ en vue du financement des organisations régionales de concertation sur l'adoption (ORCA) , spécialisées dans la préparation d'adoptions d'enfants , grands ou handicapés - à hauteur de 0,40 M€  pour les frais de justice et les réserves parlementaires . Le GIP « Agence française de l’adoption » a été subventionné pour un montant de 2 900 000 €.  La mise en place en cours d’année 2006 de la structure et son déploiement progressif ont eu pour conséquence une sous consommation des crédits de fonctionnement perçus en 2006. Par conséquent, un ajustement de la subvention de fonctionnement pour 2007 a été opéré au regard du fonds de roulement du GIP constaté au 31 décembre 2006. Le détail de l’activité de ce GIP figure dans la partie « Opérateurs » du rapport annuel de performance.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les crédits consommés en 2007 pour le financement des mesures de tutelle et curatelle d’État s’élèvent à 221,55 M€. Ce montant a permis de financer l’intégralité des dettes 2006 (7 M€) et la quasi-totalité des besoins 2007, estimés à 226,27 M€, répartis comme suit : - 132 M€ pour le financement des services sous dotation globale (ces services ont reçu l’intégralité de ce financement) ; - 93,5 M€ pour les services financés sous forme du mois-mesure, - 0,50 M€ de prime vie chère DOM et 0,34 M€ de provision contentieux. La détermination des crédits affectés au financement des mesures de tutelle et de curatelle d’État prend en compte : Le nombre de mesures de tutelle et curatelle au 31/12/2007 s’élève à 231 989, soit une progression de 9,24 % par rapport à l’exercice 2006.  Ceci est la conséquence d’une anticipation par les juges de la mise en œuvre de la réforme prévue pour 2009, puisque de manière concomitante à cette augmentation, il est observé une baisse des tutelles aux prestations sociales adultes (TPSA) doublées d’une mesure de tutelle ou de curatelle d’État. Ces mesures en doublon vont disparaître avec la réforme et étaient souvent prononcées uniquement pour des raisons financières (les associations bénéficiaient au titre des TPSA d’un financement 1,5 fois supérieur à celui alloué pour les tutelles et curatelles d’État). La baisse des mesures doublées se reporte donc sur les tutelles et les curatelles d'État. La revalorisation annuelle de la rémunération applicable aux mesures de tutelle résulte d’un arrêté interministériel qui a fixé ce taux à 1% pour 2007. L’expérimentation du financement des services tutélaires par dotation globale de financement (DGF) La mise en place concomitante de la DGF et des indicateurs permet d’avoir une connaissance plus approfondie des déterminants de la dépense des services tutélaires. Trois indicateurs sont particulièrement représentatifs :
 
@@ -4023,7 +3889,6 @@ Les crédits consommés en 2007 pour le financement des mesures de tutelle et cu
 L’évolution de l’indicateur “poids moyen de la mesure majeur protégé ” montre que les mesures gérées par les services tutélaires sont moins lourdes même si cette évolution est très faible. La variation à la hausse de l’indicateur “valeur du point service ” témoigne de l’augmentation du coût unitaire de gestion des mesures entre 2005 et 2007. La baisse du nombre de points par ETP montre que le passage en DGF a permis, grâce à une réallocation des ressources entre les services, d’améliorer (très légèrement) la qualité (temps) de prise en charge.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2007 Actions en faveur des familles vulnérables OPÉRATEURS Programme n° 106 147 -->
 
 ## OPÉRATEURS
 
@@ -4064,7 +3929,6 @@ L’évolution de l’indicateur “poids moyen de la mesure majeur protégé �
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Actions en faveur des familles vulnérables Programme n° 106 OPÉRATEURS PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4079,7 +3943,6 @@ Le résultat de l'exercice 2007 fait apparaître un excédent de 50 462 euros. L
 L’AFA a présenté en 2007 un résultat bénéficiaire de 265 716,03 €..  Cette sous-consommation se justifie au regard des modalités de développement de l’agence dont certains déploiements prévus sur 2007 n’ont pu aboutir (implantation de l’AFA en Russie notamment) et l’étalement du recrutement du personnel en fonction des besoins réels. Le montant de la subvention allouée à l’AFA en 2007 s’est élevé à 2,9 M€. Les effectifs s’élèvent, au 31 décembre 2007, à 34 agents correspondant à 30,36 ETPT. L’agence a procédé au recrutement de 8 agents en cours d’année en vue notamment de renforcer le pôle information et requête suite à la décision du conseil d’administration d’instituer des listes d’attente des demandes d’adoption pour le Vietnam et le Cambodge conformément à la demande d’associations de parents adoptifs. Par ailleurs, 6 correspondants locaux de l’AFA dans des pays d’origine étaient en fonction au 31 décembre 2007. Au 31 décembre 2007, l’AFA était opérationnelle dans 25 pays dont 23 parties à la convention de La Haye du 29 mai 1993 sur la protection des enfants et la coopération en matière d’adoption internationale. Elle a accompagné sur l’année la réalisation de 609 adoptions tandis qu’elle a assuré la gestion sur l’année de 5530 dossiers de demande d’adoption. En outre, en décembre 2007, 148 projets d’adoption étaient en cours de finalisation et ont abouti début 2008.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2007 Actions en faveur des familles vulnérables ANALYSE DES COÛTS Programme n° 106 149 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4135,7 +3998,6 @@ Protection des enfants et des familles
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Actions en faveur des familles vulnérables Programme n° 106 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -4175,7 +4037,6 @@ Le programme bénéficie de la ventilation des dépenses du programme “ condui
 La ventilation résulte de déversements du programme 124 (dépenses et ETPT pour statistiques, études/recherches, ETPT de gestion des politiques sociales et enfin dépenses de soutien de l’administration sanitaire et sociale) et repose sur des clés de répartition définies par le responsable de ce programme. Cette ventilation externe profite principalement et logiquement à l’action 1 «Accompagnement des familles dans leur rôle de parents   » et action 3 « Protection des enfants et des familles » tant en niveau de dépenses que de par la nature des dispositifs concernés qui requièrent des moyens de pilotage importants c’est à dire des ETPT dédiés dans les services déconcentrés.  Ces actions 1 et 3 se caractérisent en effet principalement, outre des fonctions de pilotage et de support, par des fonctions de production et d’opération (d’animation, de coordination et de contrôle dans les établissements) mobilisant une majorité d’ETPT pour la production de services à la personne (Actions de soutien à la parentalité pour l’action 1 et protection des enfants et des familles pour l’action 2). Elles concentrent respectivement 40 % et 55% des dépenses du programme 124 transférés au programme 106. L’action 2 se caractérise par une fonction de production de transfert de service financier sous la forme de versement par les CAF de l’API (1,1 milliard d’euros) et ne mobilise pas d’ETPT dans les services déconcentrés ce qui explique la faiblesse de coûts de fonctions « support » sur cette action 2. Le programme 112 «Politique des territoires» du Ministère de l’intérieur et de l’aménagement du territoire, qui a bénéficié d’un transfert en gestion au titre de la contribution de l’Etat au financement des pôles d’excellence ne donne pas lieu, par ailleurs, à un déversement en analyse des coûts vers le programme 106, vu le montant marginal concerné (158 104€).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Actions en faveur des familles vulnérables Programme n° 106 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4201,7 +4062,6 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 # PROGRAMME 157
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2007 Handicap et dépendance Programme n° 157 155 -->
 
 ##### PROGRAMME 157
 
@@ -4222,7 +4082,6 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4235,7 +4094,6 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 Le programme 157 Handicap et Dépendance recouvre le champ des actions destinées à permettre aux personnes handicapées et aux personnes âgées dépendantes d’exercer un véritable choix de vie. Les crédits inscrits en loi de finances ne reflètent cependant pas complètement l’ensemble de ces actions, compte tenu des interventions de nombreux financeurs en raison des spécificités et de la recherche d’une certaine proximité. Les réformes résultant des lois du 30 juin 2004 et  du 11 février 2005, entrées en vigueur au cours de l’année 2006, se sont progressivement mises en place et montées en charge, modifiant en profondeur les règles d’évaluation et le contexte institutionnel dans lequel s’inscrivent les politiques en direction des personnes âgées et handicapées. En effet, le droit à compensation des conséquences du handicap a été reconnu par la loi pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées du 11 février 2005.  Les très nombreux décrets d’application pris pour son application ont concrétisé l’exercice de ce droit. Sur le plan institutionnel, la création de la Caisse nationale de solidarité pour l’autonomie, par la loi du 30 juin 2004 complétée et précisée quant au fonctionnement et aux missions par la loi du 11 février, constitue un atout pour la mobilisation de nouveaux crédits et une dynamisation des acteurs locaux ainsi que des partenaires associatifs. Au plan local, l’originalité de la création des maisons départementales des personnes handicapées, créées sous forme de groupements d’intérêt public associant l’Etat, le département et les organismes de protection sociale avait aussi pour objectif d’amplifier les missions d’accueil et d’information des personnes handicapées et de faciliter leurs démarches, souvent considérées comme un « parcours du combattant » pour effectuer une demande d’allocation ou d’orientation vers un établissement spécialisé. La participation des représentants des associations au sein de la commission exécutive de la maison départementale comme de la commission des droits et de l’autonomie respecte aussi le principe reconnu par la loi de la participation et de la citoyenneté des personnes handicapées et de l’examen de leurs besoins de façon personnalisée. Les textes d’application permettant dès le 1er janvier 2006 la constitution des maisons départementales des personnes handicapées et l’allocation de la prestation de compensation ont été publiés en décembre 2005, ceux modifiant le dispositif de l’allocation pour adultes handicapés étaient entrés en vigueur le 1er juillet 2005. D’autres textes, arrêtés ou décrets ont pu être pris fin 2005 ou dans les toutes premières semaines de 2006. Il s’agissait d’un véritable bouleversement entraînant des conséquences sur les personnels, les moyens mobiliers et nécessitant une réorganisation logistique de la part des services de l’État comme de ceux des départements. La constitution des maisons départementales des personnes handicapées (MDPH) mise en place au cours de 2006 s’est progressivement affermie. Des crédits exceptionnels de l’État avaient été attribués pour aider à accélérer le démarrage des maisons départementales et à tenir compte des difficultés qu’elles pouvaient rencontrer du fait du stock de dossiers en instance. Au cours de 2007, des aides ont été également octroyées pour consolider ce démarrage. Les crédits issus de fonds de concours de la Caisse nationale de solidarité pour l’autonomie que l’Etat s’était vu affecter en 2005, en application de l’article 100 de la loi du 11 février 2005, ont abondé les crédits votés en loi de finances initiale. Ils avaient permis d’anticiper sur l’application de la prestation de compensation pour les personnes les plus lourdement handicapées et de développer un programme de travaux d’investissements destinés à restructurer des établissement médico-sociaux ou à les aider à faire des travaux de remise aux normes de sécurité. Les précautions et mesures de prévention prises pour lutter contre les conséquences de la canicule ou de très fortes chaleurs ont également pu bénéficier de crédits permettant des financements de pièces rafraîchies dans les établissements pour personnes âgées et de matériels de climatisation pour les établissements pour personnes handicapées. Un nouveau fonds de concours a été mobilisé en 2007 pour financer des groupements d’entraide mutuelle pour personnes handicapées psychiques prévus par la loi du 11 février 2005.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 157 Handicap et dépendance 157 -->
 
 Le financement des dépenses d’allocations aux adultes handicapés (AAH) a nécessité des redéploiements internes de crédits et un abondement en loi de finances rectificative. S’agissant de la politique d’attribution de l’AAH, deux priorités ont été poursuivies en 2007 : favoriser l’accès à l’emploi des bénéficiaires de l’AAH et harmoniser les pratiques d’attribution de l’allocation sur l’ensemble du territoire.  La réalisation de ces objectifs s’est notamment appuyée sur le plan d’action adopté à la suite du rapport d’audit de modernisation relatif à l’AAH d’avril 2006. Le programme annuel de performance établi pour 2007 tenait compte des réformes introduites par la loi du  11 février 2005 mais qui n’étaient pas encore entrées en vigueur et des conséquences qui s’en suivraient avant d’imposer des cibles ambitieuses dont la mesure eût été difficile à obtenir. Certains indicateurs ne peuvent encore être renseignés que de façon partielle, les sources  statistiques étant difficiles à constituer par les MDPH. En outre, plusieurs changements ont été opérés dans le PAP 2008, ces modifications ou suppressions répondant aux ajustements et adaptations nécessités par le constat d’une moindre pertinence que celle qui avait été envisagée au moment de la conception, ainsi qu’aux difficultés pour  constituer les bases nécessaires à la collecte des données utiles. Le détail de chaque indicateur est précisé dans les pages suivantes.  Des renseignements parfois partiels sont néanmoins fournis chaque fois que cela est possible. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4264,7 +4122,6 @@ Le financement des dépenses d’allocations aux adultes handicapés (AAH) a né
 - INDICATEUR 6.1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4319,7 +4176,6 @@ Le financement des dépenses d’allocations aux adultes handicapés (AAH) a né
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 157 Handicap et dépendance 159 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4366,7 +4222,6 @@ Le financement des dépenses d’allocations aux adultes handicapés (AAH) a né
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4387,7 +4242,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 157 Handicap et dépendance 161 -->
 
 <!-- tableau id=p161-t237 pages=161 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4424,7 +4278,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4468,7 +4321,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 157 Handicap et dépendance 163 -->
 
 <!-- tableau id=p163-t137 pages=163 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -4487,7 +4339,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -4577,15 +4428,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p166-t439 pages=166 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
@@ -4617,7 +4465,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 157 Handicap et dépendance 167 -->
 
 <!-- tableau id=p167-t131 pages=167-168 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (9)
@@ -4673,10 +4520,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 157 Handicap et dépendance 169 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4709,7 +4554,6 @@ Action n°05 (0,58%)
 Action n°06 (0,08%)
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Handicap et dépendance Programme n° 157 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -4728,7 +4572,6 @@ ACTION n° 05 : Personnes âgées
 ACTION n° 06 : Pilotage du programme
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 171 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4759,7 +4602,6 @@ Commentaires techniques : Le délai moyen de traitement des demandes est calcul�
 Commentaires techniques : Si cet indicateur est particulièrement pertinent, il existe aujourd’hui une impossibilité technique à le renseigner ni même de « l’approcher » car il renvoie au contrôle d’effectivité des décisions des MDPH qui ne figure pas dans les logiciels actuellement utilisés : ITAC pour les adultes ou OPALES pour les enfants.  Comme cela avait déjà été suggéré pour le PAP 2008, plus que la recherche d’un délai moyen pour l’ensemble des décisions, il est important de distinguer les décisions : à caractère financier, AAH, AEEH dont les données sont susceptibles d’être fournies par la CNAF avec un avenant à la convention actuelle, ACTP et PCH  dont le versement est assuré par les départements ; les décisions d’orientation en établissements ou services médico-sociaux. C’est d’ailleurs sur ce dernier point que les difficultés sont les plus grandes, tant à mettre en œuvre la décision qu’à en avoir la connaissance. On peut considérer que les délais de mise en œuvre des paiements sont relativement courts, les notifications des décisions à caractère financier étant faites immédiatement après la décision en CDAPH et les financeurs, CAF ou départements, disposant d’une logistique habituelle. Pour 2008 et  les années suivantes, la collecte des données élémentaires paraît donc possible par interrogation de la CNAF dans le cadre d’une extension de la convention qui la lie à la DGAS.  Il paraît également possible  de recueillir les données nécessaires auprès des départements à condition que les systèmes informatiques permettent les connexions acceptées par les départements.  En ce qui concerne les orientations vers des établissements et services,  les informations sont, en application du décret n° 2007-159 du 6 février 2007, obligatoirement fournies aux MDPH par les établissements qui reçoivent une personne handicapée orientée. Le recueil et l’exploitation de ces données nécessitent toutefois la mise en place des systèmes d’information des MDPH, dans des délais qui seront cependant variables selon les départements.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 1.3 : Taux de réformation des décisions d’attribution d’AAH par les tribunaux
 
@@ -4782,7 +4624,6 @@ Commentaire et analyse. Il s’agit pour cet indicateur de mesurer le taux de r�
 L’analyse des résultats fait apparaître une amélioration réelle de la réalisation sur le délai moyen de traitement des dossiers (3,7 mois au lieu d’une prévision de 6 mois) , de même qu’une réalisation 2007 très améliorée par rapport à la prévision s’agissant du taux de réformation des décisions d’attribution d’AAH par les tribunaux 28% (réalisé) contre 50% (prévu). Toutefois, ce double résultat positif doit faire l’objet d’une attention particulière en 2008 car l’amélioration de ces scores est susceptible de se heurter pour le premier à une évolution nécessaire des systèmes d’information des MDPH qui va affecter la remontée des informations en 2008, pour le second à une réduction du nombre de recours aux seules décisions résiduelles irrévocables compte tenu des mesures d’amélioration des décisions des MDPH inscrites dans le plan d’action prévu en 2008.  S’agissant de l’indicateur portant sur le délai moyen de réalisation des mesures devant l’impossibilité de le renseigner en l’état, il est proposé au titre du projet annuel de performance 2009 de le recentrer sur des données susceptibles d’être recueillies grâce aux système d’information de la CNAF pour les décisions à caractère financier, des MDPH pour les décisions d’orientation, avec toutefois pour ces dernières la nécessité de systèmes d’information en cours de développement et de livraison dans des délais variables selon les départements.  Compte tenu de ce contexte, la CNSA ne pourra produire que des données partielles au titre du RAP 2008, avec toutefois un « retour à la normal » en 2009 après l’installation dans tous les départements des nouveaux systèmes d’information qui équiperont les MDPH.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 173 -->
 
 ##### OBJECTIF n° 2 : Offrir aux personnes handicapées les mêmes chances dans l’emploi
 
@@ -4814,7 +4655,6 @@ Commentaires techniques : Cet indicateur qui comporte plusieurs données concern
 Le premier indicateur a été supprimé pour l’année 2007 et l’appréciation faite d’un résultat porte sur le nouvel indicateur 2008 « Part de la rémunération directe versée aux travailleurs handicapés en ESAT par rapport au SMIC ». Cet indicateur fait l’objet d’une première estimation (13,6%), qui permettra d’avoir des résultats à comparer sur plusieurs années. Il est aussi  destiné à préparer le renseignement du RAP 2008. Les résultats constatés sont inférieurs à la cible prévue en 2008 mais meilleurs que ce qui étaient généralement relevé au cours d’études antérieures (12,5%) portant sur les années 1998 et 2000.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Sur le second indicateur, les deux sous-indicateurs ont été reconsidérés.  Néanmoins nous pouvons faire état pour la première année de chiffres sur deux réalités essentielles pour les travailleurs handicapés : le rapport entre ceux qui sont mis à disposition et l’effectif total de travailleurs handicapés (4%), ce qui témoigne d’un phénomène marginal ; le rapport entre les travailleurs handicapés mis à disposition (à titre individuel ou collectif, et conservant toujours leur statut de travailleur d’ESAT) ou sortant en milieu ordinaire et le nombre d’entrées dans les ESAT en 2007 (63%), ce qui sera un sous-indicateur intéressant à suivre désormais puisqu’il rend compte de la dynamique d’insertion ou de relation avec le milieu ordinaire de travail.  En tout état de cause, dans les deux cas l’amélioration des scores ne pourra être que marginale de même que très dépendante de la situation économique en général, et en particulier sur les segments d’emploi des ESAT. Une distinction qui était souhaitée de faire ressortir les conventions d’appui et de soutien pour les travailleurs handicapés partant vers le milieu ordinaire n’a pu être distinguée en 2007, l’entrée en vigueur des dispositifs étant trop récente et peu visible. OBJECTIF n° 3 : Accompagner le retour vers l’emploi pour développer la part du revenu du travail dans les ressources des allocataires de l’allocation adultes handicapés (AAH)
 
@@ -4833,7 +4673,6 @@ Sur le second indicateur, les deux sous-indicateurs ont été reconsidérés.  N
 Commentaire et analyse de résultat: Commentaire technique. L’indicateur permet de mesurer l’impact des politiques d’incitation à l’emploi en faveur des personnes handicapées. Plus cet indicateur est élevé, plus il témoigne d’une insertion professionnelle des allocataires. Cependant, une baisse de l’indicateur ne sera pas systématiquement à interpréter négativement : ainsi une telle baisse pourrait résulter d’une intégration professionnelle réussie (accompagnée d’un niveau de rémunération supérieur au plafond de ressources ouvrant droit à l’AAH) et se traduisant par une sortie du dispositif de l’AAH. Les données recueillies portent sur les allocataires payés par la CNAF (95,5 % des allocataires) sur la France entière (fichier FILEAS). La source CNASEA permet par ailleurs de comptabiliser les bénéficiaires d'un contrat aidé, issus de l'AAH, qui voient l'intégralité de leur allocation AAH versée à l'employeur, et qui donc perdent leur statut d'allocataire payé. Analyse de résultat de l’indicateur La proportion du stock d’allocataires de l’AAH percevant une rémunération d’activité a crû en 2007 de 1,2 point, légèrement en deçà de la prévision inscrite dans le PAP 2007. Cette augmentation a été particulièrement marquée au sein de la catégorie des allocataires percevant l’AAH au titre de l’article L. 821-2 : la proportion d’allocataires percevant une rémunération d’activité a augmenté de 1,6 point. Quant à la proportion d’allocataires de l’AAH au titre de l’article L.821-1 percevant une rémunération d’activité, elle a crû en 2007 de 1,1 point. Ces résultats sont à mettre en lien avec la progression du nombre de contrats aidés conclus avec des bénéficiaires de l’AAH : alors que moins de 1 900 contrats aidés étaient dénombrés fin 2006 (0,2% de l’ensemble des bénéficiaires de l’AAH), ce chiffre s’élève à plus de 4 600 contrats au 31/12/2007. En particulier, il convient de noter que la part des allocataires au titre de l’article L. 821-2 qui bénéficient de contrats aidés est plus importante que la part de ces allocataires dans l’ensemble des contrats. La progression du nombre d’allocataires en activité révèle pour partie l’effet des dispositions de : la loi du 11 février 2005 qui a notamment créé un dispositif de cumul qui assure un gain financier aux bénéficiaires de l’AAH qui accèdent à l’emploi. Ce dispositif prend la suite d’une période de cumul intégral entre AAH et revenus d’activité dont la durée est aujourd’hui comprise entre 13 et 24 mois ; la loi du 26 juillet 2005 et les décrets du 20 mars et du 22 juin 2006 qui ont ouvert aux allocataires de l’AAH l’accès aux contrats d’avenir et aux contrats insertion – revenu minimum d’activité (CI-RMA). La direction générale de l’action sociale a poursuivi en 2007 son action en faveur de l’accès à l’emploi des bénéficiaires de l’AAH, notamment dans le cadre des préconisations de l’audit de modernisation relatif à l’AAH conduit en 2006 (un plan d’action a été adopté à ce titre) : outre une expérimentation dans cinq départements pour tester la mise en place d’un entretien d’employabilité en amont de l’attribution de l’AAH, le plan d’action prévoit un ensemble de mesures pour mobiliser davantage le service public de l’emploi (SPE) au profit des bénéficiaires de l’AAH (actions pilotées par la Délégation générale à l’emploi et à la formation professionnelle).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 175 -->
 
 ##### OBJECTIF n° 4 : Favoriser la mise en oeuvre du projet de vie
 
@@ -4882,7 +4721,6 @@ Commentaires techniques : Cet indicateur a été abandonné pour le PAP 2008. Lu
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4905,7 +4743,6 @@ Commentaires techniques : Il s'agit d'un indicateur provisoire 2007 en attendant
 Le premier résultat tangible est de pouvoir disposer du coût pour l’Etat à la place rénovée au titre des CPER 2000/2006.  Ceux-ci sont sensiblement en deçà de notre prévision empirique initiale, étant précisé qu’il s’agit de coûts de participation lissés sur la période 2000/2006 qui rend dirimante toute comparaison avec les coûts dégagés sur le nouveau CPER.  Si la fiabilité de la méthode d’évaluation doit encore être améliorée, la précision du périmètre circonscrit aux seules opérations CPER dans le PAP 2008 constitue un progrès évident de lisibilité pour les services déconcentrés.  En début de plan 2007/2013 l’appréciation de coûts à la place devra être relativisée compte tenu d’un nombre de places rénovées limité en début de contrats de projet 2007-2013.  Par ailleurs, l’application informatique PRESAGE devrait permettre un meilleur suivi des crédits de cette nature dès lors que les agents des services déconcentrés auront été formés à son utilisation et que son appropriation sera effective.  Le recours à une enquête ponctuelle comme cela a été réalisé cette année avec une saisie rétrospective étant toujours source d’approximation.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 177 -->
 
 ##### OBJECTIF n° 6 : Lutter contre les situations de maltraitance des personnes âgées
 
@@ -4924,7 +4761,6 @@ Commentaires techniques : En 2007 les leviers utilisés pour améliorer le taux 
 En 2007 on constate un taux sur les données disponibles à 74%, donc supérieur à la cible fixée de 65%.  C’est un taux particulièrement satisfaisant compte tenu de l’observation de durées d’appels plus longues et compte tenu d’une augmentation de la fréquence des situations humainement « complexes ».  La DGAS ne disposera de données de portée nationale qu’après la généralisation du dispositif d’accueil téléphonique à l’ensemble du territoire et la mise en place de systèmes d’information ad hoc.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4955,7 +4791,6 @@ En 2007 on constate un taux sur les données disponibles à 74%, donc supérieur
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 179 -->
 
 ##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -5020,7 +4855,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -5058,7 +4892,6 @@ Ces montants correspondent à des erreurs d’imputation.
 Les crédits de l’action 1 concernent la participation de l’Etat au fonctionnement des maisons départementales des personnes handicapées (MDPH) et les crédits de subventions attribuées au titre de réserves parlementaires, soit 19,95 M€ en CP de consommation pour ces deux postes de dépenses. Pour les MDPH, le montant des dotations 2007 était équivalent à celle des années précédentes. Les crédits de la LFI ( 13,82 M€) ont été abondés en cours d’année par des reports de crédits provenant de fonds de concours issus de la Caisse nationale de solidarité pour l’autonomie, qui ont été attribués aux MDPH connaissant des difficultés dues à des départs de personnels mis à disposition.  La répartition de ces crédits exceptionnels s’est faite sur la base des résultats d’une enquête diligentée auprès des services déconcentrés. Au total, 19,15 M€ ont été transférés à ces GIP. Indépendamment des crédits du programme 124 (8,425 M€ délégués par la DAGPB) en vue d’un versement  aux MDPH au titre du financement des postes de personnels mis à disposition partis en retraite.  La DGAS a financé pour sa part à hauteur de 5 M€ la contribution correspondant aux engagements de l’Etat pris lors de la constitution des GIP et a en outre apporté une contribution exceptionnelle en 2007 pour compenser  les postes pour lesquels certains agents ont usé de  leur droit au renoncement de leur mise à disposition. Pour les subventions au titre de réserves parlementaires, un montant de 0,84 M€ était prévu. Les crédits effectivement distribués se sont élevés à 0,80 M€, certaines associations n’ayant pu constituer les dossiers de demandes.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 181 -->
 
 <!-- tableau id=p181-t147 pages=181 -->
 - **Titre** : ACTION n° 02 : Incitation à l’activité professionnelle
@@ -5094,7 +4927,6 @@ Ces montants correspondent à des erreurs d’imputation par les services décon
 Cette action recouvre les crédits d’intervention répartis entre, d’une part, le financement des Etablissements et services d’aide par le travail (ESAT) et, d’autre part, l'aide au poste versée à ces mêmes ESAT au titre de la rémunération garantie des travailleurs handicapés (GRTH).  Le montant total de cette action inscrit en LFI était de 2 272,3 M€, se répartissant en 1 293,8 M€ pour le fonctionnement des ESAT et 978,5 M€ pour l’aide au poste.  Au cours de 2007, les crédits ont dû être abondés par des redéploiements internes. Les Établissements et services d’aide par le travail (ESAT) Les crédits consommés d’un montant de 1 289,3 M€ en CP ont permis de financer un nombre total de 112.811 places dont 2 500 nouvelles places en 2007 financées à quart d’année. La différence de 4,5 M€ entre le montant LFI et le montant consommé tient à une opération de fongibilité vers l’aide au poste. Le coût annuel moyen d’une place est d’un montant de 11 622 € et les crédits consacrés aux dépenses des personnels qui encadrent ces structures représentent 76,3 % de la dotation inscrite en loi de finances. Il traduit notamment  l'impact d'un GVT de 0,8%. L'aide au poste : En 2007, la rémunération directe servie par les ESAT est en moyenne égale à 13,6% du SMIC, le minimum étant fixé à 5 %. Cette rémunération est en augmentation par rapport aux estimations précédentes qui fixaient la part à 12%. En 2007, le montant de crédits alloué en loi de finances de 978,5 M€ a permis de financer l'aide au poste pour 112 811 places dont 2 500 places nouvelles financées à quart d’année.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L'entrée en vigueur de la réforme de la GRTH en 2007, les financements divers (affiliations à des organismes de prévoyance des ESAT, participations aux cotisations pour la formation des travailleurs handicapés) et l’augmentation du SMIC supérieure aux prévisions, ont entraîné des dépenses d’un montant de 1 005,78 M€ en CP (y compris frais de gestion du titre III) pour un montant en AE de 991,91 M€. Le dispositif a bénéficié d’un report de crédits de paiement de 13,865 M€ et de redéploiement de crédits provenant notamment des crédits d’ESAT. ACTION n° 03 : Ressources d’existence
 
@@ -5134,7 +4966,6 @@ Les dépenses d’intervention de cette action sont consacrées au financement d
 -favoriser l’accès à l’emploi des bénéficiaires de l’AAH ; - harmoniser les pratiques d’attribution de l’allocation sur l’ensemble du territoire.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 183 -->
 
 Dans le cadre du présent rapport de performance, sont exposées ci-après les actions engagées au titre de ces objectifs prioritaires et dont les effets sont susceptibles d’impacter les déterminants de la dépense d’AAH :
 
@@ -5147,7 +4978,6 @@ La Direction générale de l’action sociale s’est efforcée de mettre en œu
 -définir une politique de formation concertée avec les conseils régionaux ; - mener des actions de sensibilisation auprès des entreprises qui n’emploient pas de travailleurs handicapés ; - définir les objectifs et les moyens de la nouvelle agence qui sera issue de la fusion Anpe-Assedic vis-à-vis de l’emploi des personnes handicapées ; - adapter l’offre de service des Cap emploi en la coordonnant avec celle de la nouvelle agence. 2) Harmoniser les pratiques d’attribution de l’AAH - travail sur l’élaboration d’un référentiel permettant de préciser l’application de l’une des conditions d’accès à l’AAH au titre de l’article L. 821-2 La loi de finances pour l’année 2006 a substitué la notion de « restriction substantielle et durable pour l’accès à l’emploi, compte tenu du handicap » à celle d’ « impossibilité de se procurer un emploi, compte tenu du handicap ».
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Afin de préciser les conditions d’application de cette disposition, la DGAS a réuni à deux reprises un groupe de travail chargé de participer à l’élaboration d’un référentiel. Ce groupe de travail était notamment constitué de plusieurs représentants des MDPH. Le projet de décret correspondant est en cours de finalisation.
 
@@ -5172,7 +5002,6 @@ En 2007, le nombre moyen de bénéficiaires de l’AAH s’élevait à environ 8
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 185 -->
 
 <!-- tableau id=p185-t147 pages=185 -->
 - **Titre** : ACTION n° 04 : Compensation des conséquences du handicap
@@ -5223,7 +5052,6 @@ Le montant de 3 603 € en CP correspond à des frais de location de salle pour 
 Des crédits issus de fonds de concours ont permis de financer des actions du Fonds interministériel pour l’accessibilité des personnes handicapées aux bâtiments anciens ouverts au public et qui appartiennent à l’Etat (FIAH).  A cet effet, en 2007, 17,44 M€ ont été transférés à d’autres ministères, dont 5,17 M€ pour 69 opérations en préfectures et sous-préfectures ; 28 opérations ont été achevées sur 2007, 37 opérations s'achèveront en 2008 et 4 en 2009.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### Les forfaits pour services d'auxiliaire de vie
 
@@ -5238,7 +5066,6 @@ La loi de finances 2007 a inscrit  13,84 M€ de crédits pour financer la contr
 La ressource disponible est issue d’un fonds de concours en provenance de la CNSA (prévu par la loi de financement de la sécurité sociale pour 2006). Les crédits consommés en 2007  se sont élevés à 19,9 M€. Le montant de la subvention est de 75 000 € en moyenne par GEM, permettant ainsi le financement de 302 GEM créés fin 2007. Un  bilan, établi en septembre 2007 et portant sur 242 GEM fait apparaître que le dispositif est bien adapté aux objectifs poursuivis. Selon les associations nationales impliquées, les GEM ont créé un nouveau mode de participation des personnes handicapées psychiques dans la cité et donné vie à cette population auprès des élus, de la police, des travailleurs sociaux, des MDPH…qui méconnaissaient ce type de handicap et la variété de réponses pouvant être apportées aux personnes souffrant de troubles psychiques.  L’ouverture des GEM vers l’extérieur permet ainsi à l’ensemble des acteurs locaux et sociaux de prendre conscience des capacités mais aussi des besoins de ces personnes pour pouvoir participer pleinement à la vie de la cité. Les 242 GEM comptent 6.652 adhérents et enregistrent une fréquentation totale de plus de 14.500 personnes.  En moyenne, un GEM accueille 62 personnes et compte 42 adhérents.  Le minimum est de 4 adhérents et de 15 personnes accueillies. Le maximum est de 238 adhérents et 500 personnes accueillies. 16 GEM comptent moins de 10 adhérents et 9 accueillent moins de 20 personnes. Les GEM emploient 502 personnes, ce qui représente 339 ETP. En moyenne un GEM emploie 2,27 personnes soit 1,6 ETP. En outre, des crédits de subventions attribuées au titre de réserves parlementaires ont été inscrits sur l’action 4 pour un montant de 36 000 € qui ont été entièrement consommés. Les dépenses pour subventions d'investissement concernant les établissements pour personnes handicapées se sont inscrites essentiellement dans le cadre des contrats de projet Etat/Région (CPER) 2007-2013 et 200-2006 (fin du XIIème plan) qui a été prolongé d’un an.  Elles se sont élevées à 11,6 M€ d’AE (dont 6,9 M€ au titre du CPER 2007/2013) et 11,4 M€ de CP, correspondant pour 11 M€ à la couverture d’AE engagées les années précédentes. Quelques crédits ont été également mobilisés pour la réalisation d’opérations hors CPER.  Pour ces actions, les crédits « Etat » ont été abondés par fonds de concours en provenance de la Caisse Nationale de Solidarité pour l’Autonomie rattachés en 2005 et 2006.  L’intégralité n’ayant pas été consommée en 2007 13,9 M€ d’AE et 24,8 M€ de CP ont été reportés sur 2008.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 187 -->
 
 <!-- tableau id=p187-t147 pages=187 -->
 - **Titre** : ACTION n° 05 : Personnes âgées
@@ -5274,7 +5101,6 @@ Le montant de 0,40 M€ prévu pour les subventions nationales a permis d’allo
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5312,7 +5138,6 @@ Ces 20 centres ont bénéficié d’un transfert pour un montant total de 2,07 M
 Une somme globale de 0,666 M€ a été versée à 13 structures  Les Centres d’Information sur la Surdité ont une vocation générale d’information sur les problèmes liés à la surdité et constituent un appui aux usagers comme aux services.  Un montant forfaitaire de 30 490 €  a été attribué en 2007 à chacun des 13 centres d’information. Des crédits de subventions attribuées au titre de réserves parlementaires ont été inscrits sur l’action 6 pour un montant de 46 000 € et ont été entièrement consommés.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 157 Handicap et dépendance 189 -->
 
 ## OPÉRATEURS
 
@@ -5354,14 +5179,12 @@ Les crédits destinés aux opérateurs de l'État correspondent aux subventions 
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Handicap et dépendance Programme n° 157 OPÉRATEURS PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
 En ce qui concerne l'exécution 2007, les crédits de paiement des instituts de jeunes sourds et aveugles (17,4 M€) ont été supérieurs de 3,3 M€ aux prévisions LFI (cf. JP€ de l'action 4). Des redéploiements ont été opérés par fongibilité entre les actions du programme. Par ailleurs des erreurs d'imputations sont constatées qui correspondent à 6,9 M€ de dépenses rattachées par erreur aux « subventions pour charges de service public » (dont les frais de gestion du FSI). Les effectifs ont été tenus dans la limite du plafond d'emploi.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 157 Handicap et dépendance 191 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5420,7 +5243,6 @@ Pilotage du programme
 Pilotage du programme
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Handicap et dépendance Programme n° 157 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p192-t168 pages=192 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5455,7 +5277,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 157 Handicap et dépendance 193 -->
 
 <!-- tableau id=p193-t143 pages=193 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5483,7 +5304,6 @@ Le programme bénéficie de la ventilation des dépenses du programme “ condui
 Le programme 157 comporte deux  types de ventilations externes vers des programmes de plusieurs ministères et en provenance du programme 124 (conduite et soutien des politiques sanitaires et sociales). La ventilation externe provenant du programme 124 (conduite et soutien des politiques sanitaires et sociales) qui repose sur des clés de répartition définies par le responsable de ce programme ne consiste pas en transferts de crédits sur le programme 157, mais on peut virtuellement répartir les crédits correspondant aux actions conduites dans le cadre du programme 157. Il s’agit donc, d’une part  de crédits et ETPT statistiques et études recherches, d’ ETPT de gestion des politiques sociales, et enfin de crédits de soutien de l’administration sanitaire et sociale. Cette ventilation s’inscrit en priorité vers l’action 1 « Évaluation et orientation personnalisée des personnes handicapées » à hauteur de 95,5 M€, principalement au titre de la mise à disposition de personnels vers les MDPH sous forme soit d’ETPT, soit de crédits correspondants à la fongibilité asymétrique (8 M€ de masse salariale transférées en subvention de fonctionnement). Le coût de ces mises à disposition s’élève à 58 M€  (61% de la ventilation externe sur cette action et 47% de la ventilation externe totale provenant du programme 124).  Les autres ventilations externes ont été réparties  essentiellement sur les actions 5 et 6 : «  Pilotage du programme » et «Personnes âgées » et représentent respectivement 18% et 25% de la ventilation externe totale. La ventilation vers des programmes de plusieurs ministères s’élève à 18,6M€ principalement au titre du Fonds Interministériel d'Accessibilité des Immeubles de l’Etat aux Handicapés (FIAH) au profit de programmes du Ministère de l’intérieur et de l’aménagement du territoire à raison de : 1,1M€ (P 112), 5,2M€ (P 108), et enfin 12,3 M€  alimentant les programmes suivants (recensés ici au titre d’un montant d’au moins 300 000€) : P156, P217, P175, P150, P214, P107, P166. Il convient de préciser que pour les programmes 150 (recherche et enseignement supérieur) et 214 (enseignement scolaire) les responsables de programme ont fait savoir que compte tenu de la date tardive de ces transferts, les crédits correspondants ne seront consommés qu’au titre de l’exercice 2008. Dès lors ils feront l’objet d’une analyse dans la CAC 2008.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Handicap et dépendance Programme n° 157 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5524,7 +5344,6 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 # PROGRAMME 183
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2007 Protection maladie Programme n° 183 197 -->
 
 ##### PROGRAMME 183
 
@@ -5545,7 +5364,6 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 <!-- /sommaire -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Protection maladie Programme n° 183 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5562,7 +5380,6 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 - INDICATEUR 1.1 : Indice de satisfaction des bénéficiaires de la CMUc - INDICATEUR 1.2 : Pourcentage d’organismes complémentaires participant au dispositif CMUc
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 183 Protection maladie 199 -->
 
 ##### OBJECTIF 2 : Renforcer le contrôle du dispositif de la CMUc et améliorer la gestion du risque
 
@@ -5577,7 +5394,6 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 - INDICATEUR 4.1 : Pourcentage des offres présentées dans un délai maximum de 4 mois pour les pathologies malignes - INDICATEUR 4.2 : Pourcentage des offres payées dans un délai inférieur à 1 mois
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Protection maladie Programme n° 183 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5620,7 +5436,6 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 183 Protection maladie 201 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5655,7 +5470,6 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Protection maladie Programme n° 183 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5673,7 +5487,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 183 Protection maladie 203 -->
 
 <!-- tableau id=p203-t237 pages=203 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5693,7 +5506,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Protection maladie Programme n° 183 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5722,7 +5534,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 183 Protection maladie 205 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES6
 
@@ -5769,15 +5580,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Protection maladie Programme n° 183 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 183 Protection maladie 205 -->
 
 [^6]: 6 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Protection maladie Programme n° 183 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### EVALUATION DES DÉPENSES FISCALES À FORTS ENJEUX
 
@@ -5786,7 +5594,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Objectif visé Cette dépense fiscale correspond à l'exonération de la taxe sur les conventions d’assurance pour les contrats d’assurance maladie complémentaire, créée afin de favoriser le recours à la couverture maladie complémentaire. L’absence de couverture complémentaire santé constitue en effet le principal facteur de renoncement aux soins (cf. IRDES, Enquête Santé Protection sociale 2006). Cette exonération est soumise au respect de certaines conditions contractuelles, qui ont évolué au fil des années et qui poursuivent un double objectif de solidarité et de responsabilisation. L’article 995 du code général des impôts précise que « Sont exonérés de la taxe spéciale sur les conventions d'assurances : (…) 15° Les contrats d'assurance maladie relatifs à des opérations individuelles et collectives à adhésion facultative à la condition que l'organisme ne recueille pas d'informations médicales auprès de l'assuré au titre de ce contrat ou des personnes souhaitant bénéficier de cette couverture, que les cotisations ou les primes ne soient pas fixées en fonction de l'état de santé de l'assuré, que ces garanties respectent les conditions mentionnées à l'article L. 871-1 du même code ; » La loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie, en son article 57, subordonne le bénéfice d’exonérations fiscales ou sociales sur les contrats d’assurance complémentaire de santé au respect d’interdictions et d’obligations de prise en charge, définies par le décret n° 2005-1226 du 29 septembre 2005 modifiant le code de la sécurité sociale –articles R. 871-1 et R. 871-2 – : les organismes complémentaires ne doivent notamment pas prendre en charge la participation forfaitaire de 1€ des assurés par acte ou consultation médicale, ni la franchise annuelle laissée à la charge de l’assuré, ni la majoration de la part financée par les assurés pour les consultations ou actes « hors parcours de soin » ; les organismes complémentaires doivent en revanche prendre en charge une part des tarifs opposables afin de laisser à la charge de l’assuré une part minimale des tarifs. Ces contrats ainsi définis sont appelés « solidaires et responsables ». Coût pour les finances publiques et nombre de bénéficiaires Evolution du montant de l’exonération Chiffres DLF en M€ 2005 : 1 500 2006 : 1 600
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 183 Protection maladie 207 -->
 
 2007 : 1 700 Cette dépense n’est pas chiffrée avant 2005. D'après l'enquête Santé Protection sociale 2006 de l'IRDES, dont les résultats viennent d'être publiés, 93% de la population française déclare disposer d'une complémentaire santé (y.c. bénéficiaires de la CMUc). Ce chiffre est stable par rapport à celui de l’enquête SPS 2004. Les bénéficiaires de la CMUc représentent environ 7,5% de la population française. Concernant les contrats complémentaires solidaires et responsables, les données quantitatives disponibles ne sont pas exhaustives. Néanmoins l'enquête de la Direction de la recherche des études, de l’évaluation et des statistiques pour l’année 2006 portant sur les « contrats individuels modaux », contrats les plus souscrits, montre que 99% de ces contrats (en termes de personnes couvertes) sont déclarés « solidaires et responsables ». Appréciation de la pertinence et du degré d’atteinte de l’objectif Cette exonération a contribué à maintenir un niveau de couverture complémentaire parmi les plus élevés des pays industrialisés, limitant ainsi le renoncement aux soins pour des raisons financières. Au regard de la proportion des contrats solidaires et responsables dans la totalité des contrats souscrits, les objectifs de solidarité et de responsabilisation peuvent être considérés atteints. Efficience de l’exonération L’exonération est totale afin de garantir l’accessibilité au plus grand nombre de contrats remplissant des critères de qualité en évitant de peser sur les tarifs. Les avantages à l’aune desquels l’efficience du dispositif doit être évaluée sont multiples et parfois difficilement quantifiables : non discrimination, responsabilisation des assurés, accessibilité des contrats complémentaires. Comparaison coûts-avantages entre dépense fiscale et dépense budgétaire L’exonération de taxe sur les conventions d’assurance des contrats d’assurance maladie complémentaires a pour objectif de favoriser l’accès à la couverture maladie complémentaire pour tous les assurés. Sans cette exonération, il conviendrait de renforcer et d’élargir les aides et dispositifs permettant de garantir le recours à des assurances complémentaires ou à des mutuelles des assurés selon leur niveau de ressources.
 
@@ -5797,12 +5604,10 @@ Objectif visé La mesure consiste à exonérer les indemnités journalières de 
 - le salarié ne perçoit que les IJAT/MP, - le salarié bénéficie dans le cadre d'une convention collective ou d'un accord d'entreprise, du maintien partiel ou total de son salaire par son employeur et dans ce cas, seul le complément de salaire versé est imposable.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Protection maladie Programme n° 183 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 Incapacité permanente de travail En cas d’incapacité permanente partielle ou totale, une rente est servie à la victime si ce taux atteint un pourcentage égal ou supérieur à 10 %. Son montant correspond à une fraction du salaire brut perçu au cours des douze derniers mois précédant l’arrêt de travail et résulte du produit entre ce salaire et le « taux utile ». Le « taux utile » est calculé à partir du pourcentage d’IP attribué à la victime de la manière suivante : la tranche d’IP = ou < à 50 % est prise en compte pour moitié ; la tranche d’IP > à 50 % est multipliée par 1,5. La rente ne peut pas être calculée sur un salaire < à 16 736,09 € au 1er janvier 2008. En outre, le salaire de base est pris en compte intégralement s’il est < à 2 fois le minimum soit 33 472,18 € ; le salaire est pris en compte pour 1/3 seulement en ce qui concerne la fraction comprise entre cette somme et 8 fois le salaire minimum, soit 133 888,72 € ; il n’est plus pris en compte au-delà de cette somme. La rente AT/MP qui est viagère, n’est pas imposable, ni soumise à la CSG ou à la CRDS. Elle est cumulable avec les revenus d’activité, la pension d’invalidité ou de retraite. Appréciation de la pertinence et du degré d’atteinte de l’objectif D’une façon générale, les prestations ayant un caractère indemnitaire sont exonérées d’impôt sur le revenu. Tel est bien le cas en particulier des rentes versées au titre de la branche AT/MP. Toutefois, ce caractère indemnitaire est moins évident en ce qui concerne les indemnités journalières qui s’apparentent plus à un revenu de remplacement comme les IJ maladie. Les IJ ATMP sont d’ailleurs déjà considérées comme telles puisqu’elles entrent par exemple dans la base ressource de la branche famille. En outre, c’est parce qu’elles sont représentatives d’une perte de rémunération et non de dommages et intérêts qu’elles sont soumises à la contribution sociale généralisée et à la contribution au remboursement de la dette sociale comme les autres revenus de remplacement. L’exonération des IJ AT/MP ne concerne que les travailleurs affiliés au régime général ou à un régime spécial de sécurité sociale, ce qui exclut les travailleurs indépendants et les agents des trois fonctions publiques qui, en cas d’accident du travail, ne perçoivent pas d’indemnités journalières mais continuent de percevoir leur traitement. La dépense fiscale afférente à l’exonération de ces revenus est estimée à 900 millions d’euros en 2006, 800 millions en 2007 et 850 millions en 2008.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 183 Protection maladie 209 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5826,7 +5631,6 @@ Action n°02 (60,69%)
 Action n°03 (11,93%)
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Protection maladie Programme n° 183 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -5845,7 +5649,6 @@ ACTION n° 02 : Aide médicale de l’Etat
 ACTION n° 03 : Fonds d’indemnisation des victimes de l’amiante
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 211 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5878,7 +5681,6 @@ Commentaires techniques : Cet indicateur reflète l’engagement volontaire des 
 S’agissant de l’indicateur 1.1 de satisfaction des bénéficiaires, on observe une très légère baisse sur la plupart des indices de satisfaction. Le niveau de satisfaction est plus faible en ce qui concerne les réclamations, l’accueil téléphonique et l’information diffusée. Un effort sur l’explicitation du dispositif auprès du public semble devoir être fourni non seulement aux bénéficiaires mais aussi aux demandeurs qui ont vu leur demande rejetée. Concernant le renoncement aux soins, les données fournies par l’IRDES indiquent une légère amélioration de la satisfaction sanitaire pour les bénéficiaires de la CMUc conjuguée à une légère détérioration pour les personnes disposant d’une couverture complémentaire privée (le non renoncement passant de 91,06 % à 90,61 %). L’enquête de santé perçue 2006 réalisée par le CETAF affiche un indicateur de 6,6 sur 10 (6,52 en 2000) contre 7,3 sur 10 sur la population hors CMUc. Il fait apparaître une diminution régulière du taux de non recours au médecin depuis 2000.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 L’écart sur les indices de santé perçue avec la population générale reste important et stable dans le temps. La perception négative de la santé de la part des bénéficiaires de la CMUc montre que les efforts pour éviter la stigmatisation doivent être poursuivis, notamment en matière de refus de soins. C’est le sens des initiatives impulsées par le ministère de la santé, de la jeunesse, des sports et de la vie associative : élargissement des possibilités de saisine des ordres professionnels, comités de suivi réguliers, mise en place d’un conciliateur par la CNAMTS notamment. Toutefois, la mesure de l’écart de recours aux professionnels de santé ne constitue pas en soi un indice des refus de soins, le non recours pouvant s’expliquer par d’autres motifs, tels que l’état de santé des personnes ou l’attitude de prévention pour éviter une aggravation de l’état de santé. S’agissant de l’indicateur 1.2, relatif au pourcentage des organismes de protection complémentaire participant à la CMU-c, on observe une stabilité du taux d’organismes participant en 2007, alors qu’une augmentation très forte est prévue pour 2008 avec un taux de 64 %, au-delà du niveau de la cible qui avait été retenue. Un autre indicateur sera donc proposé à partir de 2009.
 
@@ -5909,7 +5711,6 @@ Commentaires techniques : Le contrôle des ressources est mesuré en fonction de
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 213 -->
 
 Commentaires techniques : L’écart de dépense totale mesure l’écart entre la dépense moyenne remboursable de soins de ville et d’hôpital hors consultations externes des bénéficiaires du régime général hors ALD et des bénéficiaires de la CMUc hors ALD. Compte tenu des transmissions tardives des données hospitalières, cet écart ne peut être connu que pour l’année antérieure ; les données 2007 ne sont donc pas disponibles (ND). L’écart de dépense des seuls soins de ville est également fondé sur la dépense remboursable et concerne les 9 premiers mois de l’année, la comparaison s’effectuant également sur la population hors ALD. L’écart de la part complémentaire mesure l’écart de dépense d’un bénéficiaire de la CMUc entre l’année antérieure (n – 1) et l’année n. Les prévisions du PAP 2007 ont été fondées sur des prévisions erronées. La cible 2008 mentionnée dans le PAP 2008 a été rectifiée : écart de dépense totale hors ALD = 60 %, écart de dépense en soins de ville hors ALD = 25 % et évolution de la part complémentaire = 5 %. ANALYSE DES RÉSULTATS
 
@@ -5928,7 +5729,6 @@ Le contrôle du bon usage de la carte VITALE ne fait pas apparaître un taux imp
 Commentaires techniques : Le délai d’instruction correspond au calcul du délai qui s’écoule entre la date de réception du dossier complet par l’organisme gestionnaire et la date de la délivrance d’une attestation de droits. Le résultat mentionné pour 2005 n’avait pas été pondéré par le volume d’attestations de droits délivrées. Jusqu’à 2006, les résultats de l’indicateur sont issus d’enquêtes de la CNAMTS. Un dispositif de reporting est effectif depuis le second semestre 2007. Depuis juillet 2007, des informations chiffrées sont collectées mensuellement par le département Contrôle de Gestion Réseaux de la CNAMTS. Du fait de cette mise en œuvre en cours d’année, l’année 2007 ne comprend que trois trimestres. Les résultats définitifs 2006 et 2007 reposent sur un nombre de notifications d’attestations de droit respectivement de 136 489 et 73 348. Le remplacement des enquêtes déclaratives par un suivi pérenne a sensibilisé le réseau à la nécessité d’une fiabilisation des remontées d’informations. Plusieurs organismes ont été conduits à restructurer leur organisation à cette fin. L’indicateur évolue à la hausse de 2006 à 2007, passant de 18 à 21 jours.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 3.2 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés
 
@@ -5945,7 +5745,6 @@ Commentaires techniques : Le système d’information mis en œuvre par la CNAMT
 L’évolution à la hausse du délai s’explique par l’adaptation que plusieurs organismes importants ont fait subir à leur organisation afin de satisfaire aux recommandations du groupe de travail « harmonisation des process de traitement de l’AME » que la CNAMTS a mené en 2007 avec les principales CPAM concernées. Les résultats de deux organismes de première importance, représentant 22 % des bénéficiaires, Bobigny et Marseille, sont passés respectivement de 2006 à 2007, de 22 à 74 et de 3 à 23 jours calendaires. Le temps de traitement par dossier a augmenté dans ces deux caisses à la suite d’une modification de la procédure d’immatriculation dans un cas et d’une centralisation des procédures de traitement et de contrôle des dossiers dans l’autre. La CNAMTS a mis en œuvre en 2007 une procédure de contrôle systématique approfondi des moyens d’existence des étrangers demandant l’aide médicale de l’État et indiquant être sans aucune ressource dans leur dossier de demande. Pour ces dossiers de demande déclarant des ressources à zéro, la règle de gestion appliquée par les CPAM et CGSS retient le principe d’une convocation au guichet en vue d’un entretien spécifique sur les moyens d’existence du demandeur, afin d’établir une estimation chiffrée de ses ressources. Les résultats de ces contrôles conduisent dans certains cas à modifier jusqu’à 100 % des déclarations initiales de ressources à zéro. À partir de 2008, cette règle de gestion est généralisée à l’ensemble des CPAM et CGSS et donne lieu à la mesure : 1/ d’un taux de dossiers sur lequel s’appliquent les contrôles par entretiens individuels et 2/ d’un taux de divergences décelées suite aux contrôle. Les caisses réalisent ces mesures depuis février 2008 et la CNAMTS s’est engagée à fournir des résultats nationaux pour l’année 2008. Dans cette attente et en l’absence, à ce stade, d’autres informations relatives au contrôle des dossiers des bénéficiaires, les taux indiqués dans le tableau ci-dessus sont des taux de refus de demandes d’AME que la CNAMTS a également élaborés en 2007 à partir du fichier des dossiers ayant fait l’objet d’une décision de refus mis en place dans le cadre du groupe de travail pour l’harmonisation de la gestion de l’aide médicale par les CPAM et les CGSS. L’augmentation du taux de refus entre 2006 et 2007 résulte de la mise en œuvre de ces nouvelles procédures harmonisées d’instruction. À partir de 2008, sera fourni un taux de contrôle, conformément aux indications ci-dessus.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 215 -->
 
 ##### OBJECTIF n° 4 : Réduire les délais de présentation et de paiement des offres d’indemnisation du FIVA
 
@@ -5976,7 +5775,6 @@ Commentaires techniques : Les chiffres indiqués sont donnés par le système au
 Pour le premier indicateur : Le FIVA n’a pas pu atteindre les prévisions de réalisation de cet objectif en 2007 en raison principalement de deux phénomènes. En effet, 2007 a été marqué par l’augmentation particulièrement sensible du nombre des demandes d’indemnisation reçues au cours de l’année (+20,6%) et par la progression encore supérieure (+112%) des contentieux indemnitaires. Cette dernière activité est particulièrement consommatrice de temps car l’instruction des contentieux indemnitaires lorsque le demandeur conteste une offre d’indemnisation et le suivi des décisions de justice entraînent le plus souvent la révision intégrale des calculs. Malgré ces circonstances, on note une progression globale de 2% du nombre d’offres présentées durant l’année et la présentation d’une offre sur deux concernant des maladies graves dans le délai de quatre mois. Le renforcement des effectifs pour 2008 et l’externalisation de la gestion des contentieux, qui doit intervenir dans le courant de l‘année, devraient permettre l’atteinte de l’objectif de cet indicateur pour cette année. Pour le deuxième indicateur : Le faible taux de réalisation de l’objectif s’explique par la croissance du nombre d’offres à traiter suite à l’augmentation du nombre de demandes reçues et du contentieux indemnitaire duquel découle quasi systématiquement des versements de compléments d’indemnisation. Toutefois, il faut noter que  le délai moyen de paiement des offres concernant des maladies graves s’établit à 1 mois et une semaine, tandis qu’il s’élève à 1 mois et trois semaines pour les maladies bénignes. Par ailleurs, les limites structurelles de cet indicateur ayant été soulignées (absence de distinction d’une part, entre offres payées  aux victimes de maladies graves et offres payées aux victimes de maladies bénignes et d’autre part, entre offres payées aux victimes et celles payées aux ayants droit), le PLF 2008 prévoit de lui substituer deux sous- indicateurs (nombres d’offres payées aux victimes de maladies graves et nombres d’offres payées aux victimes de maladies bénignes dans un délai inférieur à un mois). Cette modification des indicateurs alliée au renforcement des effectifs (deux CDD, l’un placé à l’ordonnancement pour préparer les paiements et l’autre à l’agence comptable) devraient permettre d’atteindre les objectifs fixés pour 2008.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 217 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6001,7 +5799,6 @@ Pour le premier indicateur : Le FIVA n’a pas pu atteindre les prévisions de r
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p218-t170 pages=218 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6031,7 +5828,6 @@ Pour le premier indicateur : Le FIVA n’a pas pu atteindre les prévisions de r
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 219 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -6071,7 +5867,6 @@ Les crédits d’intervention correspondent à la subvention d’équilibre vers
 - et ses prévisions de recettes propres brutes (2). Le dispositif d’aide à l’acquisition d’une complémentaire santé (ACS) étant financé par une dotation de l’assurance maladie, son coût est neutre pour l’équilibre du fonds. A titre informatif, ce coût aura été d’environ 62 M€ pour 2007. (1) Le montant total des dépenses brutes du fonds hors ACS a été de 1.648 M€ en 2007, dont 1 M€ de dépenses de fonctionnement administratif - montant stable d’une année sur l’autre.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’écart positif de 22 M€ entre le montant de dépenses effectives du fonds CMU liées à la gestion de la CMUc en 2007 (1 647 M€), et celui qui figure dans le PAP 2007 (1 625 M€) s’explique par la légère hausse du nombre de bénéficiaires par rapport aux prévisions  - soit 4,86 millions contre 4,78 retenus dans le PAP 2007. (2) Le montant total des recettes propres brutes du fonds s’est pour sa part élevé à 1 684 M€, hors dotation de l’assurance maladie. Ce montant se décompose comme suit :
 
@@ -6101,7 +5896,6 @@ L’écart positif de 22 M€ entre le montant de dépenses effectives du fonds 
 Les crédits de l’action “ Aide médicale de l’État ” (AME) recouvrent presque exclusivement des dépenses de transferts indirects aux ménages (titre 6). Certaines années, quelques centaines ou milliers d’euros de dépenses de fonctionnement (titre 3) peuvent être exceptionnellement nécessaires, en cours de gestion, en cas de contentieux liés à l’AME.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 221 -->
 
 <!-- tableau id=p221-t163 pages=221 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6126,7 +5920,6 @@ Pour 2007, les crédits prévus au titre de l’action AME se sont élevés en l
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6156,7 +5949,6 @@ Le Fonds d’indemnisation des victimes de l’amiante (FIVA) est alimenté par 
 - une dotation aux provisions d’indemnisation a été réalisée à hauteur de 31,9 M€. L'excédent de l'exercice est de 43 M€. Les 1000 € de « Transferts aux autres collectivités » résultent d’une réserve parlementaire votée par l’Assemblée nationale : subvention à l’association ADFTLRVA-ANDEVA.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 183 Protection maladie 223 -->
 
 ## OPÉRATEURS
 
@@ -6196,7 +5988,6 @@ Le Fonds d’indemnisation des victimes de l’amiante (FIVA) est alimenté par 
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Protection maladie Programme n° 183 OPÉRATEURS PLR 2007 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -6224,7 +6015,6 @@ OBJECTIF 2 : Renforcer le contrôle du dispositif de la CMUc et améliorer la ge
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 183 Protection maladie 225 -->
 
 <!-- tableau id=p225-t140 pages=225 -->
 - **Titre** : RESSOURCES DE L’OPÉRATEUR
@@ -6275,7 +6065,6 @@ Dépenses de transfert non retracées dans le tableau des dépenses : 1.709 mill
 Les charges de fonctionnement de l’opérateur représentent 0,07% des charges totales de l’opérateur, constituées essentiellement de dépenses d’intervention.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Protection maladie Programme n° 183 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6325,7 +6114,6 @@ Fonds d’indemnisation des victimes de l’amiante
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 183 Protection maladie 227 -->
 
 ##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -6356,7 +6144,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Protection maladie Programme n° 183 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6385,7 +6172,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 L’interprétation du tableau ci-dessus doit être faite avec précaution : a) L’écart à l’exécution 2006 des coûts complets 2007 pour l’action 01 «  accès à la protection maladie complémentaire » de -217 M€ s’explique principalement par la diminution de la dotation d’équilibre versée au fonds CMU-C par l’État qui est passée de 324 M€ en 2006 à 108 M€ en 2007. En contrepartie la part des droits tabac versée au fonds CMU-C est passée de 1,88% en 2006 à 4,34% en 2007 soit respectivement d’un montant de 217 M€ à 411 M€. Les dépenses du fonds CMUC ont quant à elles augmenté de 22 M€ en 2007. b) Le tableau type ci-dessus n’est pas parfaitement adapté au cadre comptable retenu pour l’aide médicale d’État (action n°2). En effet, contrairement aux modalités retenues pour d’autres dispositifs, les crédits budgétaires de l’année N sont comptablement affectés en priorité au paiement des charges de l’année N, non à celui des charges à payer constatées l’année précédente. C’est pourquoi, pour ce dispositif, il conviendrait normalement d’ajouter aux dépenses directes (240 343 978€, correspondant aux crédits de paiement consommés en 2007) les charges à payer constatées en 2007 (266 908 600€, correspondant, d’une part, au solde entre les dépenses constatées au titre des trois premiers trimestres de 2007 et les crédits consommés au cours de cette période et, d’autre part, aux dépenses constatées au titre du dernier trimestre 2007), mais sans retrancher les charges à payer de l’année 2006 (372 M€ dont les modalités de calcul sont identiques à celles exposées ci-dessus). Il faut en outre rappeler que la somme de 372 M€ a été réglée à la fin du mois d’octobre
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 183 Protection maladie 229 -->
 
 2007 dans le cadre de l’opération d’apurement des dettes de l’État vis-à-vis du régime général de la sécurité sociale portant sur un montant total de 920 M€. Ainsi calculé, le coût complet s’établirait en 2007 à 510 177 583 €, soit, à méthode homogène sur les deux exercices, un écart entre 2006 et 2007 de -25 111 026 € et non de -397 913 418€ comme indiqué dans le tableau.
 
@@ -6394,7 +6180,6 @@ L’interprétation du tableau ci-dessus doit être faite avec précaution : a) 
 # PROGRAMME 137
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2007 Égalité entre les hommes et les femmes Programme n° 137 231 -->
 
 ##### PROGRAMME 137
 
@@ -6414,7 +6199,6 @@ L’interprétation du tableau ci-dessus doit être faite avec précaution : a) 
 <!-- /sommaire -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Égalité entre les hommes et les femmes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6427,7 +6211,6 @@ L’interprétation du tableau ci-dessus doit être faite avec précaution : a) 
 La politique  d’égalité entre les femmes et les hommes conduite en 2007 par le Service des droits des femmes et de l’égalité (SDFE), politique transversale, a donné la priorité à l’animation interministérielle afin que les politiques sectorielles prennent en compte la situation respective des femmes et des hommes pour faire coïncider égalité de droit et égalité de fait. Elle a également poursuivi le développement des partenariats avec les autres acteurs qui contribuent également à l’atteinte des objectifs du projet annuel de performance (entreprises, partenaires sociaux, collectivités territoriales, associations). Les moyens structurels du SDFE, et tout particulièrement ses 202 ETPT, ont été affectés à cette fonction d’animation, conformément aux instructions données aux Préfets pour l’élaboration des stratégies régionales qui répondent aux priorités gouvernementales, notamment dans les champs de l’égalité professionnelle et de la lutte contre les violences faites aux femmes. En matière d’égalité professionnelle, la politique volontariste du gouvernement a conduit le SDFE à se mobiliser fortement pour atteindre voire améliorer certains objectifs du PAP, notamment les cibles prévues pour 2011. Ainsi, dès 2007, la plupart des indicateurs sont en progression, qu’il s’agisse de l’orientation des filles vers les filières scientifiques et technologiques porteuses d’emplois de qualité, du développement de la mixité avec une progression sensible dans les secteurs masculins en tension, de la négociation collective, bien qu’encore faible dans les accords de branches et d’entreprises, ou de la création d’entreprises par les femmes. Le Service, dans son rôle d’animation, a notamment participé à la préparation de la conférence sur l’égalité salariale du 26 novembre 2007 et aux groupes de travail créés dans ce cadre pour analyser les inégalités salariales et tout particulièrement les causes structurelles de ces inégalités. L’augmentation des moyens d’intervention consacrés au Prix de la vocation scientifique et technique ainsi que le financement de 77 contrats de mixité contre les 40 prévus dans le PAP ont fait l’objet de redéploiement des autres crédits d’intervention. En ce qui concerne l’accès aux droits, il convient notamment de souligner la progression, en matière de lutte contre les violences, du nombre d’appels traités par rapport au nombre d’appels reçus, avec la mise en service le 14 mars 2007 du numéro téléphonique unique anonyme, facilement identifiable et au coût d’un appel local, confié à la Fédération nationale solidarité femmes (FNSF), le 3919. Le travail d’animation du SDFE s’est également inscrit dans le renforcement des actions menées pour prévenir et lutter contre les violences (hommes auteurs, enfants témoins) et surtout dans la préparation du second plan annoncé le 21 novembre 2007 avec, autour de 12 objectifs, la définition de 35 mesures, parmi lesquelles la poursuite de l’étude sur l’impact économique des violences au sein du couple. Il a également participé à plusieurs autres actions dans le domaine de la santé (campagne contraception) ou en direction des femmes immigrées ou issues de l’immigration avec la publication du guide de l’égalité entre les femmes et les hommes issus de l’immigration. Les moyens financiers nécessaires à la mise en service du numéro unique 3919 ou aux autres actions prioritaires ont été dégagés par redéploiement à partir des crédits d’intervention et, comme pour l’égalité professionnelle, par une réduction des moyens affectés aux subventions aux associations en préservant les moyens consacrés aux associations partenaires du SDFE qui bénéficient de conventions pluriannuelles d’objectifs.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 137 Égalité entre les hommes et les femmes 233 -->
 
 L’activité interministérielle du Service a également porté sur le renouvellement et la préparation d’accords-cadres ou de conventions interministérielles. Le Service est également intervenu sur les autres axes de la politique d’égalité entre les femmes et les hommes par l’organisation, avec la Délégation interministérielle à la famille (DIF), d’un groupe de travail sur les modes de garde à horaires atypiques qui a analysé les moyens de permettre à ces services nouveaux de s’inscrire dans la durée tout en conservant un caractère innovant et en privilégiant une organisation souple et adaptable aux besoins des familles, y compris les familles monoparentales, et au contexte local dans lequel ils s’inscrivent. Il convient enfin de souligner la forte activité interne et d’animation interministérielle pour la présentation du rapport de la France à la commission sur l’élimination de toutes les formes de discriminations à l’égard des femmes (Cedaw) à Genève début 2008 ainsi que l’implication européenne constante, notamment dans le cadre du « Gender mainstreaming» et du « Gender budgeting » au titre duquel l’expérience de la France, qui est partie de l’élaboration du jaune budgétaire pour aboutir au DPT en passant par la Charte de l’égalité, est très suivie par l’ensemble de ses partenaires Européens. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6448,7 +6231,6 @@ L’activité interministérielle du Service a également porté sur le renouvel
 - INDICATEUR 4.1 : Taux de réponse des permanences téléphoniques nationales - INDICATEUR 4.2 : Pourcentage de centres dont le coût par personne accueillie est supérieur de 60% au coût moyen des centres
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Égalité entre les hommes et les femmes Programme n° 137 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6499,7 +6281,6 @@ L’activité interministérielle du Service a également porté sur le renouvel
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 137 Égalité entre les hommes et les femmes 235 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6542,7 +6323,6 @@ L’activité interministérielle du Service a également porté sur le renouvel
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Égalité entre les hommes et les femmes Programme n° 137 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6562,7 +6342,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 137 Égalité entre les hommes et les femmes 237 -->
 
 <!-- tableau id=p237-t237 pages=237 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6602,7 +6381,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Égalité entre les hommes et les femmes Programme n° 137 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6651,7 +6429,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 137 Égalité entre les hommes et les femmes 239 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -6692,15 +6469,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Égalité entre les hommes et les femmes Programme n° 137 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 137 Égalité entre les hommes et les femmes 239 -->
 
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 137 Égalité entre les hommes et les femmes 241 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -6730,7 +6504,6 @@ Action n°04 (0,87%)
 Action n°05 (37,37%)
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Égalité entre les hommes et les femmes Programme n° 137 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -6757,7 +6530,6 @@ Le pilotage du programme est assuré par le Service des droits des femmes et de 
 Le programme permet de financer, d’une part des démarches de sensibilisation à l’égalité auprès des responsables des actions publiques et de la société civile, et d’autre part, des interventions en faveur du public féminin. Ces démarches et interventions sont assurées essentiellement par des associations proches des publics concernés. Ce programme finance également les dépenses de personnel du Service des droits des femmes et de l’égalité, au niveau central et au niveau déconcentré ainsi que les dépenses de fonctionnement de son réseau déconcentré.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 137 Égalité entre les hommes et les femmes 243 -->
 
 ##### Structure du programme
 
@@ -6776,7 +6548,6 @@ ACTION n° 04 : Articulation des temps de vie
 ACTION n° 05 : Soutien du programme égalité entre les hommes et les femmes
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Égalité entre les hommes et les femmes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6820,7 +6591,6 @@ Commentaires techniques : * Le suivi de cet indicateur portant sur une période 
 Commentaires techniques : Dans la suite de la conférence nationale sur l'égalité professionnelle et salariale entre les hommes et les femmes du 26 novembre 2007, un groupe de travail étudie les moyens de faire évoluer les contrats d’égalité professionnelle et les contrats pour la mixité des emplois dans l’objectif de les fusionner pour n’en faire qu’un seul.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 137 Égalité entre les hommes et les femmes 245 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -6843,7 +6613,6 @@ Commentaires techniques : ° Sources : Les données concernant la part des fille
 Conformément aux commentaires techniques, la comparaison porte en conséquence sur les années scolaires 2005/2006 et 2006/2007 (sachant que les données de 2005/2006 qui apparaissent dans le PAP 2008 sont notées " 2005 réalisation " correspondant en fait aux données Education nationale de 2005/2006). Cette comparaison entre ces deux années scolaires de référence fait apparaître une légère augmentation de la part des filles en terminale S passant de 45,5% à 46,2% et en terminale STI passant de 8,6 % à 8,9%. Pour l'année scolaire 2006/2007, on constate que l'augmentation de la part des filles élèves de terminales S dépasse les prévisions qui étaient fixées, soit 46,2% de filles en terminale S pour une prévision de 45,9%. La part des filles en terminale STI, quant à elle, correspond à la prévision (8,9%). Concernant l'indicateur associé, il est constaté une augmentation du nombre de candidates au PVST, passant ainsi de 2193 candidatures en 2006 à  2263 en 2007 soit une augmentation de 3,2%. Cependant, cette progression notable (3,2% sur 2006/2007 contre 0,5% sur 2005/2006), ne permet pas encore d'atteindre les prévisions fixées dans le PAP : 2450 candidatures. Afin d'améliorer cet indicateur associé, il est prévu l'intensification d'un partenariat interministériel tant au plan national qu'au plan local par une mobilisation de tous les acteurs afin d'accroître la part des filles dans les filières scientifiques et techniques et atteindre 2450 candidatures en 2008. OBJECTIF n° 3 : Contribuer à augmenter la part des femmes parmi les créateurs ou repreneurs d’entreprise
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Égalité entre les hommes et les femmes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 3.1 : Part des femmes dans les créations et reprises d’entreprises
 
@@ -6860,7 +6629,6 @@ Commentaires techniques : La notion de création d’entreprise retenue par l’
 L’enquête SINE (Système d’Information sur les Nouvelles Entreprises), qui vise à étudier de façon permanente et régulière les caractéristiques et la vie des nouvelles entreprises, est réalisée tous les quatre ans. La dernière enquête a été effectuée en 2006. Les premiers résultats, parus en janvier 2008, indiquent que les femmes représentent 29% des créateurs d’entreprise. Cette proportion a augmenté puisqu’en 2002, les femmes représentaient 27% des créateurs au regard de la nouvelle définition. Cet objectif et l'indicateur associé ont été supprimés dans le PAP 2008 en raison de données disponibles uniquement tous les quatre ans.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 137 Égalité entre les hommes et les femmes 247 -->
 
 ##### OBJECTIF n° 4 : Améliorer la qualité de service des permanences téléphoniques nationales d’aide aux personnes victimes de violence et l’efficience des Centres d’information sur les droits des femmes (CIDF)
 
@@ -6896,7 +6664,6 @@ Commentaires techniques : Les données nécessaires à la construction de l’in
 La difficulté à atteindre le taux prévu pour le service d'écoute de la FNSF s'explique par la mise en place du numéro unique 3919 qui a conduit à une augmentation sensible du nombre d'appels reçus. Le nombre d’appels traités en 2007, estimé à 17 541, progresse de 33,9 % par rapport à 2006 (13 095) du fait  de la mise en place du numéro unique 3919 à partir du 14 mars 2007 et des moyens complémentaires qui lui ont été alloués. S’agissant de « SOS VIOLS FEMMES INFORMATIONS », l'augmentation du taux de réponse s'explique pour l'essentiel par une diminution globale du nombre d'appels acheminés mais également par une augmentation du nombre d'appels acheminés sur les plages horaires d'écoute. Les appelant-tes ont désormais davantage connaissance des jours d’ouverture et de permanence du CFCV.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6944,7 +6711,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 249 -->
 
 ##### ÉVOLUTION DES EMPLOIS
 
@@ -6971,7 +6737,6 @@ En 2007, la consommation en moyenne annuelle s’est élevée à 193 ETPT. L’e
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### ÉLÉMENTS SALARIAUX
 
@@ -7000,7 +6765,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 En 2007, les crédits consommés au titre des prestations et des allocations ont représenté 82 139 euros. Elles comprennent : Les allocations d’aide au retour à l’emploi en faveur des agents non titulaires de l’État dont la dépense s’est élevée à 41 283,46 euros ; Les congés de longue durée pour un agent soit 7 686 euros ; L’indemnité compensatrice de transport domicile-travail soit 23 626 euros ; Les dépenses d’accident du travail et maladie professionnelle pour 1 197 euros ; L’allocation de soutien familiale pour 2 340 euros ; L’allocation familiale et avantage familial aux pensionnés pour 5 299 euros ; L’aide au logement individualisée pour 585 euros ; La prestation culturelle, sportive et loisirs pour 122 euros.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 251 -->
 
 ##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -7065,7 +6829,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -7109,7 +6872,6 @@ Cette action a été impactée par une annulation de crédits de 34 160 euros en
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 253 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7144,7 +6906,6 @@ Les transferts aux entreprises se font dans le cadre de deux types de contrats p
 Les transferts aux collectivités territoriales de 35 348 euros correspondent aux financements d’actions en faveur de l’insertion sociale et professionnelle des femmes éloignées de l’emploi et d’actions de sensibilisation et de formation des acteurs menées par des établissements publics locaux d’enseignements tels que les GRETA et les lycées.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -7184,7 +6945,6 @@ Par ailleurs, le Centre National d’Information des Droits des Femmes et des Fa
 Les 2 000 euros en AE  d’appels en garantie résultent d’une erreur d’imputation. Cette action a été impactée par des mouvements de fongibilité et par des annulations de crédits à hauteur de 434 160 euros en AE et de 585 331 euros en CP. Toutes catégories de crédits confondues, la consommation des CP en 2007 se justifie de la manière suivante : S’agissant de l’information sur les droits, au niveau national, le principal partenaire du service des droits des femmes et de l’égalité est le Centre National d’Information sur les Droits des Femmes et des Familles (CNIDFF), association tête de réseau des 113 centres d’information sur les droits des femmes et des familles (CIDFF), qui a été financé à hauteur 970 364 euros pour son fonctionnement.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 255 -->
 
 La Fédération nationale solidarité femmes est chargée de l’écoute des femmes victimes de violences et tête de réseau de la plupart des lieux d’accueil, d’écoute et d’orientation. Elle a été financée à hauteur de 820 000 euros dont 160 000 euros pour le numéro téléphonique unique « violence conjugale info » 39 19 mis en place en mars 2007. Le collectif féministe contre le viol a été financé à hauteur de 300 000 euros, l’association européenne contre les violences faites aux femmes au travail a reçu 241 479 euros. Le mouvement français pour le planning familial qui a notamment pour mission l’information des femmes sur les moyens de contraception et de contrôle des naissances, accompagne également dans leurs démarches des femmes victimes de violence. Il a été financé à hauteur de 213 000 euros et 10 000 euros concernant le plan violence. Au niveau local, les actions conduites par les 113 CIDFF qui ont pour mission notamment l’accueil et le conseil juridique aux femmes et dont certains sont également installés en zones urbaines sensibles ou auxquels sont le cas échéant associés des bureaux juridiques internationaux, ont été financées à hauteur de 4 219 508 euros dont 3 627 987 euros destinés uniquement à l’information des femmes. En 2007, les financements ont concerné également 174 lieux d’accueil, d’écoute et d’orientation des femmes victimes de violences. Ces structures ont été financées à hauteur de 1 292 307 euros. 2 157 101 euros pour 519 associations dont 308 640 euros pour 31 associations nationales, soit un montant moyen de 4 123 euros, ont été consacrés à l’information en matière de contraception, à la lutte contre les mariages forcés, l’esclavage moderne, les mutilations sexuelles et le développement des actions en direction des hommes auteurs de violence.
 
@@ -7226,7 +6986,6 @@ La Fédération nationale solidarité femmes est chargée de l’écoute des fem
 Cette action a bénéficié de fongibilité de crédits appliquée sur les actions 1 et 3.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Toutes catégories de dépenses confondues, la consommation en 2007 se justifie de la manière suivante : Au niveau national, 2 associations ont été subventionnées au titre de l’articulation des temps de vie, pour un montant de 17 000 euros soit un coût moyen de 8 500 euros. Au niveau local, 220 849 euros ont permis de financer 108 associations pour un coût moyen de 2 045 euros par association. Il s’agit de projets innovants de garde des jeunes enfants ainsi que d’actions qui visent à renforcer la pratique sportive des femmes à travers des actions de communication valorisant les performances des femmes dans le sport et de soutien à des initiatives locales d’adaptation de l’offre sportive aux femmes.
 
@@ -7260,7 +7019,6 @@ Toutes catégories de dépenses confondues, la consommation en 2007 se justifie 
 Le titre 3 a bénéficié d’une fongibilité asymétrique de 31 615 euros pour permettre le financement d’une convention de mise à disposition contre remboursement d’un agent. Le réseau déconcentré des droits des femmes et de l’égalité comprend 104 implantations (dont 71 dans des préfectures, parfois à titre gratuit mais de plus en plus souvent avec une participation aux frais induits). 201 918 euros ont ainsi été consacrés aux locaux des délégations régionales et des chargées de mission départementales (loyer, entretien, nettoyage, gardiennage, eau, EDF, gaz et chauffage). 10 régions sont concernées par la prise en charge de loyers facturés par des bailleurs privés ou par des préfectures. Dans le réseau déconcentré, outre les 154 agents rémunérés sur le programme, 24 sont mis à disposition et 5 sont des collaborateurs extérieurs. Pour ces 183 agents : 238 318 euros ont été dédiés aux frais de déplacements et de réceptions. 219 755 euros ont été consacrés au paiement des études, des abonnements, de la documentation, des honoraires et des impôts, des frais postaux, des frais de téléphone et d’internet ainsi que des travaux d’impression et des logiciels. 301 620 euros ont été dépensés pour les fournitures de bureau, informatique, papèterie, pour le matériel informatique, le mobilier et petit équipement ainsi que l’entretien du matériel de bureau, du matériel informatique et du mobilier.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 257 -->
 
 <!-- tableau id=p257-t150 pages=257 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7273,7 +7031,6 @@ Le titre 3 a bénéficié d’une fongibilité asymétrique de 31 615 euros pour
 Les 4 400 euros en AE de transferts aux autres collectivités correspondent à une erreur d’imputation.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Égalité entre les hommes et les femmes Programme n° 137 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7341,7 +7098,6 @@ Soutien du programme égalité entre les hommes et les femmes
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2007 Égalité entre les hommes et les femmes ANALYSE DES COÛTS Programme n° 137 259 -->
 
 ##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -7385,7 +7141,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 En LFI 2007, le programme 137 bénéficiait uniquement d’un déversement « ETPT » de la DREES, à hauteur de 551 604 euros. Au 31 décembre 2007, le Service des droits des femmes et de l’égalité a reçu 775 765 euros de la part de la DREES qui correspondent à des déversements « ETPT » et « directs ».
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Égalité entre les hommes et les femmes Programme n° 137 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -7430,7 +7185,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 # PROGRAMME 124
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 263 -->
 
 ##### PROGRAMME 124
 
@@ -7451,7 +7205,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7468,7 +7221,6 @@ Le bilan stratégique de l’année 2007 concernant les fonctions d’appui à l
 - la gestion économique et budgétaire des emplois marquée par une réduction des emplois d’une part, la poursuite de la croissance des missions de l’administration sanitaire et sociale d’autre part, exigeant de la part de la DRH une saturation au plus proche des plafonds d’emplois et de masse salariale (atteinte en 2007) et une gestion très active des entrées et sorties et de reconfiguration profonde de leur processus dont rend compte l’indicateur 7.1. La polarisation de la GRH sur ces deux sujets rend difficile par contre toute une politique de gestion des compétences et de développement managérial, problème commun à l’ensemble de la fonction publique. L’on notera toutefois une politique très dynamique en faveur des travailleurs handicapés dont le taux d’emploi est égal à 6,3%. 3 - La maîtrise des volumes et des prix des crédits de fonctionnement courant s’est confirmée en 2007 avec une diminution en valeur de ces crédits de 6 à 8 % selon qu’il s’agit de l’administration centrale ou des services déconcentrés. Cet effort considérable (et renouvelé depuis quelques années) est nécessaire compte tenu de la pression qu’exerce sur les frais de fonctionnement courant la progression des loyers centraux et déconcentrés. Cette problématique est détaillée dans les indicateurs 8.1 et 8.2.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales RAPPORT ANNUEL DE PERFORMANCES Programme n° 124 265 -->
 
 L’administration sanitaire et sociale a poursuivi par ailleurs le très considérable chantier de la rénovation de son siège central de Ségur-Fontenoy marqué en 2007 par la préparation du marché de reconstruction des plateaux de bureaux. La nécessité de faire évoluer fortement la politique immobilière notamment en termes de localisation des services et de densification des sites impose naturellement une conduite technique, financière et sociale de la nouvelle politique immobilière de l’Etat renouvelée. 4 - En termes de systèmes d’information, l’année 2007 a été marquée par un travail de fond de détermination d’un schéma directeur des systèmes d’information fixant une cible fonctionnelle et applicative à 5 ans et définissant la gouvernance nécessaire à la conduite de 35 projets à cette échéance. 5 - Une forte attention a été apportée à l’insertion des politiques sanitaires et sociales dans la perspective européenne et internationale. Ainsi qu’on le verra dans le présent RAP. 6 - Un effort particulier a été réalisé pour mettre à disposition de l’ensemble des parties prenantes des politiques sanitaires et sociales les connaissances et les informations utiles à la compréhension des enjeux, à l’élaboration, à la mise en œuvre, au suivi et à l’évaluation de ces politiques. Le présent RAP rend compte dans ses indicateurs 2.1 et 5.1 des efforts distincts et complémentaires menés en termes d’études et de statistiques d’une part, de communication d’autre part. Les résultats enregistrés ont néanmoins été inférieurs à ceux escomptés en matière de valorisation des études et recherches compte tenu de l’environnement politique spécifique de l’année 2007. 7 - Le présent RAP rend compte dans ses indicateurs 4.1 et 4.2 de la difficulté de l’administration sanitaire et sociale à assumer sa production normative et de transposition. Celle-ci produit 30% des textes normatifs de l’Etat et les domaines qu’elle régule sont bien souvent inédits et très investis par la société civile qu’il s’agit d’impliquer dans la compréhension et l’acceptation des règles nouvelles. L’administration sanitaire et sociale s’est enfin fortement impliquée dans la révision générale tant des politiques publiques (elle pilote en effet 55% des dépenses publiques) que de son appareil productif notamment autour de la réflexion sur la constitution des agences régionales de santé. La réforme de l’administration sanitaire et sociale sera le fil rouge de son action dans les années 2008 et suivantes. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7489,7 +7241,6 @@ L’administration sanitaire et sociale a poursuivi par ailleurs le très consid
 - INDICATEUR 4.1 : Dépassement moyen du délai de transposition des directives - INDICATEUR 4.2 : Délai moyen d’application des lois et ordonnances
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ##### OBJECTIF 5 : Améliorer pour toutes les parties prenantes la mise à disposition des connaissances utiles à la compréhension des enjeux, à l’élaboration, au suivi et à l’évaluation des politiques sanitaires et sociales
 
@@ -7508,7 +7259,6 @@ L’administration sanitaire et sociale a poursuivi par ailleurs le très consid
 - INDICATEUR 8.1 : Dépenses de fonctionnement - INDICATEUR 8.2 : Coût d’exploitation et d’entretien - maintenance au m²
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7559,7 +7309,6 @@ L’administration sanitaire et sociale a poursuivi par ailleurs le très consid
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales CRÉDITS DU PROGRAMME Programme n° 124 269 -->
 
 <!-- tableau id=p269-t254 pages=269 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -7606,7 +7355,6 @@ L’administration sanitaire et sociale a poursuivi par ailleurs le très consid
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7652,7 +7400,6 @@ L’administration sanitaire et sociale a poursuivi par ailleurs le très consid
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales CRÉDITS DU PROGRAMME Programme n° 124 271 -->
 
 <!-- tableau id=p271-t254 pages=271 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -7696,7 +7443,6 @@ L’administration sanitaire et sociale a poursuivi par ailleurs le très consid
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -7717,7 +7463,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales CRÉDITS DU PROGRAMME Programme n° 124 273 -->
 
 <!-- tableau id=p273-t237 pages=273 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7750,7 +7495,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p274-t237 pages=274 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7763,7 +7507,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales CRÉDITS DU PROGRAMME Programme n° 124 275 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7873,7 +7616,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales CRÉDITS DU PROGRAMME Programme n° 124 277 -->
 
 <!-- tableau id=p277-t278 pages=277 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -7892,7 +7634,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7925,7 +7666,6 @@ Action n°05 (3,53%)
 Action n°06 (35,58%)
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 279 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -7944,7 +7684,6 @@ ACTION n° 05 : Pilotage de la sécurité sociale
 ACTION n° 06 : Soutien de l’administration sanitaire et sociale
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7977,7 +7716,6 @@ S’agissant du sous-indicateur « Prévention de la légionellose dans les éta
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 281 -->
 
 Commentaires techniques : Mesure systématique incluse dans le cahier des charges des campagnes. ANALYSE DES RÉSULTATS
 
@@ -8010,7 +7748,6 @@ Commentaires techniques : L’effet de levier est le rapport entre :
 - la subvention du ministère de la santé tenant compte de l‘apport du fonds de roulement. La valorisation des traitements des agents placés mis à disposition n’est pas intégrée au dénominateur.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -8060,7 +7797,6 @@ Commentaires techniques : Cet indicateur mesure l’écart qui sépare la date d
 Parmi les 8 directives, 4 enregistrent un retard moyen de 30 mois. Ce retard s’explique tant par la complexité scientifique et juridique des textes que par la procédure de transposition retenue qui a nécessité une loi portant diverses dispositions d’adaptation au droit communautaire dans le domaine du médicament (DDAC) (loi n° 2007-248 du 26/2/2007) comportant elle-même plusieurs habilitations à transposer par ordonnance (ord. n° 2007-613 du 26/4/2007) renvoyant à de multiples décrets, arrêtés et décisions diverses. Les 4 autres ont un retard compris entre 6 et 20 mois. Il n’est pas tenu compte dans cet indicateur, des directives effectivement transposées en 2007, qu’elles soient  pilotées par les ministères en charge de la santé  et des affaires sociales (8 transpositions) ou par d’autres tout en comportant des actes de transposition de ces ministères (19 transpositions).
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 283 -->
 
 ##### 2 – Délai d’application des lois et ordonnances
 
@@ -8079,7 +7815,6 @@ Rares étant les lois dont l’ensemble des décrets d’application est publié
 Commentaires techniques : Source de données : Indicateur calculé par la DREES à partir du nombre de retombées médias comptabilisées par l’Argus de la presse. Une nouvelle formulation de l’indicateur (taux d’atteinte d’une cible de notoriété), plus lisible et plus transparente fixant explicitement la valeur de l’objectif à atteindre, a été proposée pour 2008.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -8110,7 +7845,6 @@ Commentaires techniques : L’indicateur permet de mesurer la performance du pil
 Commentaires techniques : Cet indicateur est basé sur les indicateurs renseignés dans les programmes de qualité et d’efficience annexés au PLFSS.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 285 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -8141,7 +7875,6 @@ Commentaires techniques : Cet indicateur est l’écart entre la date moyenne de
 Commentaires techniques : Contrairement à ce qui a été indiqué au RAP 2006, l’enquête commune aux 8 écoles de formation de la fonction publique n’a pas été annualisée et demeure triennale. En conséquence, il n’a pas été possible de valoriser l’indicateur au titre de 2007, mais il le sera en 2009. Par ailleurs , la transformation de l’ENSP en EHESP va conduire à la mi 2008 à la signature d’une convention d’objectifs et de moyens entre l’Etat et le nouveau grand établissement. Toute une démarche de performance sera intégrée dans cette convention guidée par les critères d’évaluation tirés de l’agence de l’évaluation de la recherche et de l’enseignement supérieur (AERES) et les critères d’accréditation fixés au niveau international par le Council on Education for Public Health. ANALYSE DES RÉSULTATS
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 S’agissant  du délai moyen de pourvoiement des emplois, l'écart entre la date moyenne des entrées (16/07/07) et la date moyenne des sorties(06/07/07) est de 10 jours alors qu’en 2006, il était de 26 jours. Cette évolution s'explique notamment par la reconfiguration profonde des processus et des calendriers de CAP en 2007 qui a contribué à limiter le décalage entre la date des entrées et celle des sorties. En cohérence, 40% des entrées en 2007 ont été réalisées durant le 1er semestre contre 36% en 2006 et 43% des sorties se sont réalisées au cours du 1er semestre contre 51% en 2006, ce qui a également contribué à réduire le délai. En conclusion, les sorties se sont effectuées un peu plus tard qu'en moyenne alors que les entrées se sont réalisées un peu plus tôt en partie grâce à l'anticipation volontaire des dates de CAP. OBJECTIF n° 8 : Délivrer au plus juste coût les ressources nécessaires à la mise en oeuvre des politiques sanitaires et sociales
 
@@ -8172,7 +7905,6 @@ Commentaires techniques : Les dépenses de fonctionnement concernent les frais d
 Commentaires techniques : Les coûts d’exploitation concernent les dépenses exposées pour l’usage de l’immeuble : fluides, gardiennage, nettoyage, charges locatives et impôts. Les coûts d’entretien – maintenance sont les dépenses exposées pour maintenir les immeubles et locaux dans un état garantissant le bon fonctionnement dans des conditions de sécurité et de confort satisfaisantes. Elles concernent les interventions régulières qu’elles soient préventives ou correctives et les dépenses de conduite des installations. Elles n’intègrent pas les dépenses lourdes de remise à niveau d’un immeuble obsolète qui constituent des dépenses d’immobilisation. Les surfaces prises en compte sont les surfaces utiles brut, conformément aux règles fixées dans le cadre de l’élaboration des schémas pluriannuels de stratégie immobilière. L’indicateur est issu du système d’information India et des tableaux de bord internes.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 Conduite et soutien des politiques sanitaires et sociales 287 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -8201,7 +7933,6 @@ Administration centrale : Les objectifs 2007 ont été atteints et dépassés po
 L’écart entre la prévision et l’exécution est supérieur de 1,34 M€. L’analyse de la consommation des dépenses montre des augmentations sur l’ensemble des postes à l’exception des fluides, en baisse de -200 000 € soit – 8 %. Trois postes de dépenses sont en nette progression par rapport à 2006 : les charges (+400 000 € soit + 10 %), l’entretien des bâtiments ( + 1M€ soit 18 %) et les impôts (+ 60 000 € soit 14 %). Cet écart a nécessité la maîtrise d’autant plus vive des dépenses de fonctionnement analysées au paragraphe précédent.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8254,7 +7985,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 289 -->
 
 ##### DÉPENSES HORS PERSONNEL
 
@@ -8278,7 +8008,6 @@ Certains écarts sont relevés par rapport aux dépenses prévues par le PLF 200
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p290-t113 pages=290 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -8300,7 +8029,6 @@ Le programme “ conduite et soutien des politiques sanitaires et sociales ” c
 - les modifications de structures en administration centrale qui ont perturbé en partie les plans de recrutements (réorganisation de la DGS et réduction de l’effectif des cabinets après le changement de gouvernement), ont entraîné une sous consommation de 8 ETPT. Au sujet de la répartition des effectifs consommés par catégories d’emplois, la comparaison avec la LFI 2007 a davantage de sens en structure (%) qu’en nombre puisque l’écart entre l’ETPT consommé toutes catégories confondues et l’effectif prévu du LFI tient pour l’essentiel au 186 ETPT transféré vers les MDPH. Hormis ce transfert, la diminution des effectifs a porté essentiellement sur la catégorie C et en particulier sur les contrats occasionnels. Une campagne de recrutement sans concours effectuée fin 2007 a accentué cette évolution et a permis de déprécariser une partie significative des agents concernés. Globalement, la catégorie C en 2007 a représenté 38% de la consommation d’ETPT, elle a diminué de 1% par rapport à 2006 et se situe à –0,8% de la consommation prévue d’ETPT de catégorie C. Cette diminution de 1% se traduit en sens inverse par une augmentation de 0,5% de la proportion d’ETPT de catégorie A et de 0,5% de la proportion d’ETPT de catégorie B. Par rapport à la prévision, l’augmentation de la catégorie A est conforme à la prévision. L’évolution enregistrée se différencie de la prévision au PLF 2007 par une augmentation sensible de la catégorie B et une diminution plus forte que prévue de la catégorie C. Le ministère a accentué sa politique de renforcement de l’encadrement et d’adaptation de sa structure des emplois à ses besoins. Il a augmenté notamment les entrées d’élèves à l’ENSP et renforcé l’effectif des catégories B qui assurent essentiellement des fonctions d’appui à l’encadrement. L’écart entre prévision et réalisation sur la catégorie A technique tient au transfert du personnel médical notamment vers les MDPH. Il n’est pas significatif d’une diminution des besoins en catégorie A technique. Par ailleurs, un transfert sortant de 15 ETPT correspondant au remboursement de prestations d'ingénieurs des travaux publics contribuant au programme 171 « offre de soins et qualité du système de soins » (rôle d'expertise, de conseil et de suivi des investissements des établissements de santé et médico-sociaux) et un transfert entrant de 10 ETPT correspondant au remboursement de prestations d'agents des corps techniques du ministère dans le domaine de l'écologie.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 291 -->
 
 LES FLUX D’ENTRÉES ET DE SORTIES PAR CATÉGORIES EN 2007 (HORS PERSONNELS OCCASIONNELS ET SAISONNIERS)
 
@@ -8344,7 +8072,6 @@ Le délai moyen entre les dates des entrées par rapport aux dates des sorties a
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’effectif du programme se répartit entre les actions : Etat major de l’administration sanitaire et sociale,  statistiques, études et recherche, pilotage de la sécurité sociale, soutien de l’administration sanitaire et sociale, gestion des politiques sociales et gestion des politiques sanitaires. Ces deux dernières concentrent plus des deux tiers de l’effectif du programme et se subdivisent en sous-actions miroirs des programmes de politique. La comparaison de l’effectif réel constaté avec la prévision du PLF2007 est entachée d’approximation pour certaines actions ou sous actions. C’est le cas lorsque l’action a un effectif faible, ou que son périmètre peut donner lieu à interprétation différente ou encore lorsque l’ETPT d’une action est formé de fractions d’ETPT d’agents polyvalents qui contribuent à plusieurs programmes. Or l’effectif des services déconcentrés est faible (près de 100 agents en moyenne par structure), la proportion d’agents polyvalents est très forte, et chacun d’eux contribue à plusieurs programmes de politique ; c’est une des raisons d’être du programme support regroupant l’ensemble des effectifs. Les écarts peuvent refléter l’amélioration apportée aux instruments de mesure depuis l’entrée en vigueur de la LOLF. La proportion d’emplois de catégorie C est particulièrement importante dans l’action gestion des politiques sociales ; en effet la catégorie C représente 43% de son effectif alors qu’elle ne représente que 30% de l’effectif de l’action gestion des politiques sanitaires. La diminution importante des effectifs de catégorie C de l’ensemble du programme a donc entraîné une baisse plus importante des effectifs au sein de l’action gestion des politiques sociale. Le transfert de 186 emplois vers les MDPH explique la diminution plus importante que prévu de l’effectif de la sous-action gestion du programme handicap et dépendance. La diminution sensible de l’effectif de l’action Etat-major de l’administration sociale traduit la contraction de la consommation d’ETPT des cabinets des ministères sociaux intervenue dans la période de reconstitution des cabinets après le changement de gouvernement courant 2007 et l’évolution à la baisse des effectifs correspondants. Les crises sanitaires dans les DOM ont nécessité un renforcement des effectifs contribuant à la veille et à la sécurité sanitaire. Des efforts ont été consentis pour augmenter le plafond des BOP des DOM situés aux avants postes des épidémies.
 
@@ -8363,7 +8090,6 @@ Coût moyen indiciaire et indemnitaire yc charges sociales (hors CAS pensions et
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 293 -->
 
 ###### MESURES GENERALES
 
@@ -8386,7 +8112,6 @@ En 2007, le montant de la contribution employeur au compte d’affectation spéc
 L’administration sanitaire et sociale poursuit sur la durée (1998 – 2012) la réhabilitation totale de son siège de Ségur – Fontenoy. Cette réhabilitation a été rendue nécessaire par la vétusté des implantations et des installations techniques (la construction du site s’est échelonnée entre 1930 et 1970) et l’insécurité et l’incohérence technique et architecturale qui en découlent. L’objectif du projet est donc de remettre le site aux standards de fonctionnement modernes et aux normes de sécurité, de lui redonner sa cohérence et de le valoriser financièrement. La valeur initiale, estimée par le service des Domaines (150 M€) sera en effet presque quadruplée par les travaux engagés (175M€) : une étude du Conseil de l’immobilier de l’Etat (CIE) estime la valeur vénale après restructuration entre 500 et 600 M€. Les travaux sont organisés suivant un schéma directeur architectural et technique adopté en 1998 et donne la visibilité du projet à toutes ses parties prenantes ; la maîtrise d’ouvrage est assurée par le ministère, assistée par divers cabinets. Chaque étape donne lieu à un projet spécifique, en cohérence avec le schéma directeur, avec une maîtrise d’œuvre désignée après appel d’offres. Depuis 1998 ont été réhabilités les équipements collectifs de l’immeuble : nouveau centre de ressources documentaires multimédia, salle de conférences, nouveau hall d’entrée et pavillon central redistribuant les circulations internes, création de salles de réunions et de salles d’archives, nouvelles installations sanitaires et techniques, de production d’énergie chaude et froide et de sureté,  mise en sécurité des colonnes sèches de l’immeuble. Le programme des années 2007 à 2012 inclut, outre la fin des installations techniques, la création d’un nouveau centre informatique et la rénovation totale des 45 000 m2 des plateaux de bureau et des façades sur 8 étages. Il s’agit là en 4 tranches annuelles, de reconstruire totalement ces plateaux pour leur assurer en respectant les normes de sécurité, une meilleure fonctionnalité et une plus grande flexibilité. Le maître d’œuvre de cette deuxième grande étape a été désigné en avril 2005 après concours (le cabinet Braun) et les travaux de déconstruction / désamiantage de la 1ère tranche ont été réalisés en 2007. Cette opération est particulièrement lourde (travaux sur site occupé avec leurs nuisances, imposant de nombreux resserrements et déménagements – soit internes à Ségur-Fontenoy, soit vers le site de repli loué à Montparnasse) et longue (plus de 10 ans). Cette réhabilitation totale fait toutefois apparaitre un coût moindre qu’une acquisition de m2 neufs qui aurait conduit à un investissement nettement supérieur. L’échéancier indicatif de l’opération est le suivant :
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p294-t335 pages=294 -->
 |  | Coût global de l’opération | Affecté et dépensé au 31/12/2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
@@ -8398,7 +8123,6 @@ L’administration sanitaire et sociale poursuit sur la durée (1998 – 2012) l
 Ces dépenses sont dorénavant financées sur le Compte d’affectation spécial (CAS) « gestion du patrimoine immobilier de l’Etat » suite à la vente de l’immeuble d’Astorg à Paris, intervenue en décembre 2006, pour un montant de 101,2 M€ dont 85% revient au Ministère.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 295 -->
 
 <!-- tableau id=p295-t174 pages=295 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8429,7 +8153,6 @@ Sur les 1.053.966.917 € de CP consommés en 2007 :
 - 1.045.333.648 € correspond à des engagements réalisés en 2007.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -8458,7 +8181,6 @@ Sur les 1.053.966.917 € de CP consommés en 2007 :
 Les principaux postes de dépense de fonctionnement ont concerné la communication (1) , la coopération internationale (2) et le programme civil de défense (3). Par ailleurs ce poste a également comporté des dépenses de fonctionnement de l’Inspection générale des affaires sociales (IGAS). 1. Les crédits de communication : A. Généralités : exécution 2007 : La délégation à l’information et à la communication (DICOM), structure support en charge des missions d’information et de communication interne et externe, a vu son budget augmenté par redéploiement interne au programme de 4,69 M€ afin d’assurer les dépenses liées aux campagnes nationales d’information (prévision initiale : 3,1 M€ ; dépense totale en fin de gestion 2007 : 6,5 M€ ) et pour le reste des dépenses de socle (organisation d’évènements et mission de la presse) et une dépense liée à l’organisation du 2ème colloque sur les conventions d’objectifs et de gestion réunissant l’ensemble des organismes de sécurité sociale, réalisée à la demande de la direction de la sécurité sociale et dont le préfinancement a été pris en charge par le programme 124 au travers du BOP de la DICOM à hauteur de 0,36 M€. En fin de gestion 2007, la consommation : d’autorisations d’engagement (AE) s’élevait à 13 369 927 €, soit 98% de la dotation ; de crédits de paiement (CP) s’élevait à 12 766 496 €, soit 94% de la dotation.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 297 -->
 
 B. Comparaison entre la prévision initiale 2007 au titre de la JP€ et sa réalisation : Cette comparaison donne les résultats suivants :
 
@@ -8483,7 +8205,6 @@ Les actions figurant dans ce tableau sont celles figurant au titre de la JP€ d
 Les crédits de fonctionnement consommés, d’un montant de 775.749 €, ont couvert, dans le cadre de l'activité européenne et internationale des ministères sociaux, deux types de dépenses : A. Les dépenses de fonctionnement des quinze conseillers aux affaires sociales auprès des ambassades de France à l’étranger, qui se sont élevées à 642.367 € (soit un peu plus de 80% des crédits de fonctionnement consommés). Bien que les crédits alloués aux conseillers pour les affaires sociales aient été revus à la baisse en 2007, la dotation initialement réservée pour couvrir leurs frais de fonctionnement a dû être significativement abondée (près de 80 000 €) compte tenu de la prise en charge des indemnités de déménagement et des frais d’installation des huit conseillers qui ont été nommés au cours de l’année 2007. B. Les frais d'organisation de rencontres européennes et internationales (réunions, séminaires, conférences, accueil de délégations étrangères), constitués pour l’essentiel de frais de location et d’équipement de salles, de frais de traduction et d’interprétariat (dont les prestations d’interprétariat au service des ministres) ainsi que de restauration, qui se sont élevés à 133.382 €. 3. Programme civil de défense :
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 1.093.819 € en AE et 543.618 € en CP ont été consommés au titre de la maintenance de relais de télécommunication ainsi que de l’acquisition de tentes pour les S.A.M.U. Sur cette nature de dépense comme sur les dépenses d’investissement et d’intervention, le décalage observé entre la consommation des CP par rapport à celle des AE s’explique par le fait que plusieurs commandes ont été passées en fin d’année mais n’ont pas pu être livrées ni mises en paiement sur l’exercice 2007.
 
@@ -8528,7 +8249,6 @@ Les crédits d'intervention consommés, d’un montant de 3.648.595 € en AE et
 - d’une part, aux termes de l'accord-cadre du 5 novembre 2003 entre la France et l'Organisation mondiale de la santé (OMS), à hauteur de 483.000 €;
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 299 -->
 
 - et d’autre part, dans le cadre du relevé de conclusions de la Commission de coopération entre la France et le Bureau international du travail, signé en juin 2006 pour une période de 4 ans (2006-2009), à hauteur de 2.924.595 €. Le tableau suivant récapitule les crédits dépensés par programme (AE = CP) :
 
@@ -8562,7 +8282,6 @@ Par rapport aux prévisions 2007, la France n’a pas pu contribuer au fonctionn
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8588,7 +8307,6 @@ Comme expliqué précédemment, les montants engagés en dépense de fonctionnem
 Les dépenses de fonctionnement (montant engagé) dédiées au financement d’opérations d’études et de statistiques se sont établies à 7,13 M€ : 3,57 M€ ont été consacrés à la réalisation du programme 2007 d’études et de statistiques de la DREES, 2,28 M€ ont été consommés pour financer de nouvelles études sectorielles menées par les différentes directions du ministère et enfin 1,28 M€ ont été utilisés par les services déconcentrés. Des travaux ont notamment été conduits pour préparer et/ou évaluer les politiques sanitaires et sociales mises en œuvre telles que la Tarification à l’activité (T2A), la couverture santé des populations les plus fragiles et notamment des bénéficiaires de l’aide médicale de l’État (AME), la mise en place de la Validation des Acquis de l’Expérience dans le champ des professions sanitaires et sociales (VAE), la réforme de l’assurance maladie avec  une enquête sur l'activité des spécialistes libéraux et les trajectoires de leurs patients, la loi du 11 février 2005 relative aux personnes handicapées avec l’enquête sur les demandeurs de l’Allocation aux Adultes Handicapés (AAH). L'éclairage de phénomènes sociaux tels que les trajectoires et l'insertion des nouveaux migrants, la prise en charge des soins palliatifs ou encore le recours à l’IVG ont fait également l'objet d’opérations d’études ou de statistiques en 2007 La valorisation et la diffusion des études et recherches réalisées est restée très soutenue ; 71 « études et résultats » ont été publiés en 2007 de même que deux ouvrages portant, l’un sur la prise en charge de la santé mentale et l’autre sur l’état des lieux du RMI. Dans les services déconcentrés,  la mise en œuvre des programmes régionaux de santé publique a été soutenue, de même que le développement des travaux des comités régionaux de l’Observatoire de la démographie des professions de santé.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 301 -->
 
 ##### B. DEPENSES D’INFORMATIQUE
 
@@ -8627,7 +8345,6 @@ En 2007, à la demande des services comptables du ministère, les opérations de
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8680,7 +8397,6 @@ Les montants consommés correspondent à des transferts vers les GIP Maisons dé
 - sur le titre 6 de l’action 6 pour 1.252.803 € (voir infra). Au total, les crédits consommés en faveur des MDPH sont donc de 8.425.667 € en CP.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 303 -->
 
 <!-- tableau id=p303-t147 pages=303 -->
 - **Titre** : ACTION n° 04 : Gestion des politiques sanitaires
@@ -8731,7 +8447,6 @@ Les crédits dépensés en matière de fonctionnement ont regroupé l'ensemble d
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p304-t198 pages=304 -->
 - **Titre** : Ces dépenses correspondent au financement de la part de l'Etat au fonctionnement du GIP IDS (GIP Institut des Données de Santé). ACTION n° 06 : Soutien de l’administration sanitaire et sociale
@@ -8763,7 +8478,6 @@ Les crédits consommés à hauteur de 60,37 M€ couvrent l’ensemble des dépe
 - par une sensibilisation des agents à la maîtrise des dépenses de fonctionnement, ce qui a contribué en administration centrale, à une baisse respectivement de 30 % des achats de carburant dus aux effets de réduction et de modernisation du parc automobile, de 20% les dépenses de consommables informatiques et de 19 % la consommation de papier. Cette dernière baisse peut notamment s’expliquer par l’initialisation d’une démarche volontariste de développement durable. S’agissant des services déconcentrés, l’effort de renouvellement du parc automobile consenti en 2006 (dans un contexte global de diminution des coûts) s’est traduit en 2007 par une diminution conséquente des dépenses d’achat et d’entretien des véhicules (-27 %), et dans une moindre mesure des frais de carburant (-13 %). La maîtrise des volumes et des prix a été poursuivie et accentuée sur l’ensemble des postes, notamment grâce au développement des mutualisations régionales et de la politique d’achat (informatique, télécommunications) mais aussi de la dématérialisation (affranchissement, documentation). Par ailleurs, d’autres dépenses diverses de fonctionnement ont été effectuées pour un montant de 4,4 M€.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 305 -->
 
 ##### AUTRES DEPENSES DE FONCTIONNEMENT
 
@@ -8795,7 +8509,6 @@ Par ailleurs, il n’y a pas eu de dépenses d’investissement immobilier sur c
 - des dépenses de loyers réels inférieures aux prévisions en service déconcentré et supérieures à celles-ci en administration centrale. En service déconcentré, cette consommation légèrement inférieure aux prévisions s’explique par le retard pris par certaines opérations immobilières (Essonne, Corse). En administration centrale, cette sur consommation s’explique notamment en raison de l’augmentation issue de la révision annuelle des baux, indexés sur l’indice du cout de la construction.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 S’agissant des cessions, ont été cédées 2 propriétés de l’administration sanitaire et sociale, relevant uniquement des services déconcentrés, pour un montant total de 0,3 M€.
 
@@ -8836,7 +8549,6 @@ La subvention globale à l’école nationale de la santé publique (ENSP) s’e
 - des activités internationales en matière de formations en santé publique. Le compte financier définitif de l’école pour 2007 s’élève à 51,09 M€ en terme de fonctionnement et à 2,03 M€ en terme d’investissement, l’école étant engagée dans une réhabilitation immobilière lourde dans le cadre d’un plan pluriannuel d’investissement voté par le conseil d’administration. Ce plan est fondamentalement financé par des crédits réservés à cet effet sur le fonds de roulement de l’établissement. L’État assure globalement les charges de fonctionnement permanentes et la masse salariale des personnels titulaires hors élèves. La masse salariale des élèves fonctionnaires et non fonctionnaires est supportée par les dotations des services déconcentrés de l'État et les contributions hospitalières. En 2007, la subvention a couvert ainsi pour 60% des charges de personnel et pour 40% des charges de fonctionnement.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 307 -->
 
 <!-- tableau id=p307-t150 pages=307 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -8870,7 +8582,6 @@ Les dépenses d’intervention de cette action correspondent :
 - Indemnisation des jurys : Ce niveau d’activité détermine une autre dotation correspondant aux dépenses d’indemnisation des membres de jurys à raison de 47, 71euros par candidature soit un financement de 1 349 391 euros initialement prévu dans l’avenant. Le montant transféré au CNASEA a été de 1.349.391 et la dépense réelle du CNASEA en 2007 s’élève à 619 583 euros pour 14 462 candidats. Le décalage avec la prévision s'explique, dans le cadre de la montée en charge du CNASEA, par le délai entre la recevabilité et passage devant un jury. Les crédits non utilisés pour l’indemnisation des jurys ont été employés par le CNASEA, à la reprise en gestion des 25 000 dossiers instruits en DRASS jusqu’en octobre 2006. Cette opération a été rendue possible au titre de la fongibilité des crédits selon les dispositions de l’article 1 de l’avenant à la convention du 8 juin 2006.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Informatisation et téléphonie : Le poste budgétaire correspondant à l’informatisation s’élève pour 2007 à 525 000 euros et a permis la production de six versions du logiciel de gestion ODESSA dont deux destinées aux DRASS pour organiser au plan matériel les sessions de jurys. Enfin le coût du numéro d' appel national AZUR est de 19 000 euros (financement par fongibilité en cas de surcoût). Il correspond au remboursement partiel à l’opérateur des appels téléphoniques des candidats qui supportent également une partie du coût de la communication. 2. Dépenses de transferts en faveur du CNOM et du CNOCD : Ce dispositif est piloté par la direction de l'hospitalisation et de l'organisation des soins. Les crédits ont permis :
 
@@ -8893,7 +8604,6 @@ Les dépenses d’intervention de cette action correspondent :
 Les crédits engagés sur ce titre correspondent à des erreurs d’imputation.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales OPÉRATEURS Programme n° 124 309 -->
 
 ## OPÉRATEURS
 
@@ -8938,7 +8648,6 @@ Précisions méthodologiques : Les ETPT constatés au 31/12/07 sur les opérateu
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OPÉRATEURS PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -8947,7 +8656,6 @@ Les crédits de subvention pour charges de service public consommés en CP corre
 -pour 7.275.000 € à la subvention au GIP Ensemble pour une solidarité thérapeutique en réseau (ESTHER) ; - pour 11.723.530 € à la subvention à l’Ecole nationale de la santé publique (ENSP), devenue l’Ecole des hautes études de santé publique (EHESP). Comme indiqué dans la partie Justification au premier euro, les crédits engagés sur le titre 7 pour 1.919.732 € correspondent à des erreurs d’imputation.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales OPÉRATEURS Programme n° 124 311 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -8979,7 +8687,6 @@ Créé en 2002, renouvelé en 2005 pour 3 ans puis en 2008 pour un an, le GIP ES
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 OPÉRATEURS PLR 2007 -->
 
 ##### DÉPENSES DE L’OPÉRATEUR
 
@@ -9016,7 +8723,6 @@ Créé en 2002, renouvelé en 2005 pour 3 ans puis en 2008 pour un an, le GIP ES
 L’effet de levier de la subvention du GIP ESTHER auprès des partenaires (hôpitaux, ONG et autres partenaires nationaux et internationaux) est un des indicateurs retenus à la fois dans le cadre de l’action 1 du programme 124 conduite et soutien des politiques sanitaires et sociales, mais aussi dans le cadre du document de politique transversale de solidarité avec les pays en développement, et bien entendu, pour évaluer la performance d’ESTHER dans le cadre du contrat d’objectifs et de moyens. Cet indicateur témoigne de la pertinence de la subvention versée au GIP, en ce qu’il mesure l’attractivité des actions, méthodes et objectifs du GIP pour la société française et internationale. Concernant cet effet de levier, le GIP est parvenu à dépasser son objectif en obtenant 4,24 M € (au lieu de 1,9 M € en 2005 et 3,14 en 2006). Ces « contributions autres » sont constituées de la contribution des hôpitaux français du réseau ESTHER, des ambassades de France dans les 17 pays partenaires d’ESTHER, d’organisations internationales, d’associations et de fondations, d’entreprises privées et de collectivités territoriales et d’un renforcement de la mobilisation du réseau européen d’ESTHER. Par ailleurs, le contrat d’objectifs et de moyens a défini des indicateurs visant à mesurer, d’une part, l’impact de l’action du GIP sur l’accroissement du nombre de personnes porteuses du virus du sida traitées et ayant l’assurance d’une qualité de soins offerts pour une prise en charge globale, et d’autre part, le nombre de personnes formées pour assurer ces soins complets. L’efficacité de la gestion du GIP est mesurée à travers le suivi du rapport entre le volume de la subvention et le volume des frais de fonctionnement du GIP. Fin 2007, 78 000 personnes (contre 49 000  personnes fin 2006 et 30 000 en fin 2005)  bénéficient d’un traitement anti-rétroviral de qualité grâce à l’intervention du GIP ESTHER. Les frais de service commun (ou frais de fonctionnement) du GIP ESTHER en 2006 apparaissent dans sa comptabilité analytique à 888 379 euros (sans inclure les 97 040€ d’investissement). Rapportés au montant total des dépenses mandatées en 2007, cela fait un taux de 7,6%, en baisse par rapport à l’année précédente ; Enfin, l’extension de l’activité du GIP ESTHER se mesure aussi à travers le nombre de pays partenaires qui est passé en 2007 à 17 (au lieu de 10 dans la période 2002-2005). Le nombre de sites de prise en charge soutenus par ESTHER s’élève à 176 (sites de référence et sites décentralisés) en fin 2007 contre 123 en fin 2006 et 96 en fin 2005. Un ambitieux programme d’évaluation de l’initiative ESTHER dans les 10 premiers pays concernés par l’action du GIP (Mali, Sénégal, Burkina Faso, Bénin, Côte d’Ivoire, Cameroun, Gabon, Maroc, Vietnam et Cambodge) a été lancé en
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales OPÉRATEURS Programme n° 124 313 -->
 
 2006 sous le pilotage d’un comité de l’évaluation créé en 2005. Cette évaluation, conduite par 4 équipes indépendantes (une allemande, une luxembourgeoise, une ivoirienne et une française) s’est achevée en début 2008. Tous les acteurs impliqués ont été interrogés. Les équipes d’évaluation se sont rendues sur place à deux reprises pendant 2 semaines. Dix rapports de près de 200 pages sont disponibles. La synthèse de cette évaluation montre un bilan globalement positif et fait des recommandations pour améliorer encore l’efficacité de l’initiative ESTHER et lui permettre de mieux répondre à la demande importante qui émane du terrain. Par ailleurs un audit de gestion et d’organisation a été réalisé en février-mars 2008. Il qualifie ESTHER de « succès sur le terrain » malgré un contexte marqué par de multiples paradoxes. Les auditeurs font des recommandations pour permettre au GIP ESTHER de mieux faire face à la croissance forte de son activité depuis sa création en 2002. Le nouveau directeur du GIP ESTHER pourra s’appuyer sur cette évaluation et cet audit pour proposer en 2008 un nouveau contrat d’objectifs et de moyens.
 
@@ -9025,7 +8731,6 @@ L’effet de levier de la subvention du GIP ESTHER auprès des partenaires (hôp
 La subvention accordée par le ministère de la santé au GIP ESTHER a été légèrement inférieure aux prévisions de la LFI 2007 car le ministre a souhaité prélever 225 000 euros sur la subvention du GIP pour financer l’organisation de la conférence internationale de mars 2007 sur l’assurance maladie dans les pays en développement. L’activité du GIP a connu une très forte croissance en 2007 : les mandatements de conventions pour soutenir les projets dans les 17 pays ont augmenté de 87% alors que les autres dépenses n’ont augmenté que de 14,5%. Le fonds de roulement constitué en 2006 a été réduit de 2,3 millions d’euros mais il reste substantiel, ce qui a conduit le ministère de la santé à réduire, an titre de 2008, de 50% sa subvention  inscrite en LFI 2007.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9148,7 +8853,6 @@ VEILLE ET SÉCURITÉ SANITAIRES
 VEILLE ET SÉCURITÉ SANITAIRES
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales ANALYSE DES COÛTS Programme n° 124 315 -->
 
 <!-- tableau id=p315-t168 pages=315 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -9187,7 +8891,6 @@ Le déversement des dépenses et des coûts de l’action « soutien de l’admi
 L’écart à la prévision, après ventilation interne se décompose en (-14,2 M€) sur les crédits de titre 2 et (-9,6 M€) sur les crédits autres que titre 2. l’analyse de cet écart est présenté dans la partie ‘justification au premier euro », et renvoi fondamentalement à un déport de 2007 vers 2008 des marchés d’études, d’informatique et d’équipement de défense civile.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p316-t143 pages=316 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -9225,7 +8928,6 @@ Le programme « Conduite et soutien des politiques sanitaires et sociales » est
 La dépense ventilée vers les autres programmes du ministère est inférieure de 24,9 M€ aux crédits prévus initialement dans le projet annuel de performance. L’analyse des écarts est présentée dans la partie « justification au premier euro » et renvoi comme précédemment fondamentalement à un déport de 2007 vers 2008 des marchés d’études, d’informatique et l’équipement de défense civile.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2007 Conduite et soutien des politiques sanitaires et sociales ANALYSE DES COÛTS Programme n° 124 317 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -9269,7 +8971,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 L’identification des coûts complets par action a été réalisée sur la base des restitutions issues de la comptabilité générale. Ils comprennent des charges décaissées (personnel, fonctionnement, subventions, intervention) et des charges non décaissées calculées en fin d’exercice (charges à payer, charges constatées d’avance, provision pour charges et stock). Les charges à payer (hors immobilisations) et les dotations aux provisions pour charges rattachées à l’exercice 2007, ainsi que les charges constatées d’avance (à rattacher à l’exercice 2007), ont été recensées par programme et action et ont été validées par le département comptable ministériel.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### REGLE DE DEVERSEMENT
 

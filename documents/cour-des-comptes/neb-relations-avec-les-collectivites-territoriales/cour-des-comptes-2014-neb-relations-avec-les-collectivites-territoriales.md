@@ -63,7 +63,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 3 -->
 
 ## Synthèse
 
@@ -80,7 +79,6 @@ La forte hausse des autorisations d’engagement (AE), notamment une ouverture d
 [^1]: 1 En 2014, les transferts financiers de l’Etat (fiscalité comprise) s’élevaient à 103,3 Md€ en loi de finances initiale, dont 31,3 Md€ de fiscalité transférée et 56,8 Md€ au titre des concours financiers. 2 Après retraitement du transfert entrant de 61,2 M€ en gestion et du transfert sortant de 10,5 M€ en construction.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Appréciation d’ensemble
 
@@ -97,7 +95,6 @@ Recommandation 3 : Regrouper les crédits de fonctionnement et d’investissemen
 [^3]: 3 Loi n°2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 5 -->
 
 ## Sommaire
 
@@ -123,7 +120,6 @@ Recommandation 3 : Regrouper les crédits de fonctionnement et d’investissemen
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -138,7 +134,6 @@ Les autres crédits de la mission (6 %) servent à financer une partie des dépe
 [^4]: 4 DGD et dotations outre-mer, données sur la base de l’exécution 2014, en CP.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 7 -->
 
 Le périmètre de la mission a été légèrement modifié par la loi de finances initiale pour 2014. La dotation spéciale de construction et d’équipement des établissements scolaires de Mayotte a été transférée du programme 122 vers le programme 123 - Conditions de vie outre-mer de la mission Outre-mer (10,5 M€ en 2013). Par ailleurs, la mission n’a pas intégré, dès la loi de finances initiale pour 2014, le versement aux régions de la compensation pour l’année 2014 des charges résultant de la création d’une « redevance quai », versée par les régions à RFF en application du décret du 20 janvier 2012, dit décret « Gares »5, pour un montant de 61,2 M€. Les crédits ont été transférés en gestion 2014, en provenance du programme 203 - Infrastructures et services de transports de la mission Ecologie, développement et mobilité durables6, puis dans le cadre de la loi de finances pour 2015.
 
@@ -172,7 +167,6 @@ A droit constant et à pratique inchangée, des économies ne semblent pas possi
 [^5]: 5 Décret n°2012-70 du 20 janvier 2012 relatif aux gares de voyageurs et autres infrastructures de services du réseau ferroviaire. 6 Décret n°2014-293 du 4 mars 2014 portant transfert de crédits.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Programmation et exécution des crédits en CP
 
@@ -210,7 +204,6 @@ La direction générale des collectivités locales a, toutefois, procédé à un
 La programmation de différents dispositifs d’aide aux collectivités territoriales, indépendamment des dotations liées à la décentralisation ou aux outre-mer, semble encore excessive puisque l’exécution est inférieure à la prévision de début d’année et souvent aux crédits ouverts en loi de 7 L’écart s’explique par le fait que la restitution du « cœur de Chorus » intègre, au titre de 2014, l’ensemble des minorations d’AE qui portent sur tous les millésimes d’AE encore ouvertes à la différence de l’infocentre Chorus.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 9 -->
 
 finances. Des crédits ont ainsi été annulés par les deux lois de finances rectificatives de 2014 pour 26,0 M€ en AE et 51,3 M€ en CP.
 
@@ -242,7 +235,6 @@ Le document de répartition initiale des crédits et des emplois pour 2014 du pr
 [^8]: 8 CBCM du ministère de l’intérieur, avis sur les programmes de la mission RCT, 20 janvier 2013. 9 Au niveau du programme. 24,3 M€ financés par reports de crédits et 7,1 M€ en crédits supplémentaires ouverts en gestion dont 4,9 M€ pour les calamités publiques et 2,2 M€ pour les travaux divers d’intérêt local.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les prévisions pour l’indemnisation des collectivités territoriales au titre des calamités publiques sont, par nature, difficiles à établir dans le cadre du projet de loi de finances, le responsable de programme ne connaissant pas à l’avance le montant exact des indemnisations qui dépendent du contrôle de plusieurs corps d’inspections10 et des arbitrages interministériels. Néanmoins, ces dépenses sont certaines. Or, aucune AE n’a été programmée en loi de finances initiale pour 2014 et seulement 12 M€ de CP. Ce montant est en forte baisse par rapport à 2013 (21,9 M€). Des crédits ont été reportés de 2013 sur 2014 (35,9 M€ en AE et 11,3 M€ en CP) et des mouvements de fongibilité ont été effectués (5,8 M€ en AE et 7,9 M€ en CP) afin de financer les besoins. L’exécution s’est établie à 41,2 M€ en AE et 26,2 M€ en CP. En gestion, le programme 122 a bénéficié de crédits provenant des autres programmes de la mission, mais relevant d’un autre ministère. Le programme 119 pallie la faible budgétisation, en loi de finances initiale, de l’indemnisation des collectivités au titre des calamités publiques.
 
@@ -251,7 +243,6 @@ En 2015, aucune AE n’est programmée tandis que 24 M€ de CP sont inscrits en
 [^10]: 10 Conseil général de l’agriculture, de l’alimentation et des espaces ruraux, conseil général de l’environnement et du développement durable, inspection générale de l’administration et inspection générale des finances.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 11 -->
 
 #### 2 - L’articulation AE-CP
 
@@ -260,7 +251,6 @@ Les crédits correspondant aux différentes dotations globales de décentralisat
 Les autres subventions d’équipement, telles que la DETR et la DDU au sein du programme 119, permettent une gestion différenciée des AE et des CP. Elle s’effectue en fonction des demandes faites par les préfets, ordonnateurs secondaires. Ceci conduit à un décalage systématique entre l’engagement des AE et la consommation des CP, les dépenses étant mandatées au fur et à mesure de l’avancement des projets. La direction générale des collectivités locales partage désormais des échéanciers de paiement avec la direction du budget et le service du contrôle budgétaire et comptable ministériel, afin de rendre plus conforme aux besoins le montant des crédits ouverts en loi de finances initiale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 S’agissant des dépenses d’investissement propres à la direction générale des collectivités locales, elles sont, à compter de la loi de finances initiale pour 2015, pour un montant d’AE différent de celui des CP, conformément aux recommandations de la Cour.
 
@@ -277,7 +267,6 @@ Il préfère néanmoins faire porter le gel sur des crédits qui, par obligation
 Les dépenses discrétionnaires portent sur l’investissement des collectivités territoriales. Or, si le responsable de programme gèle une partie des crédits de la DGE  sur le programme 120, il ne le fait pas sur le programme 119 alors que l’annulation de 5,6 M€ et de 31 M€ en CP, respectivement sur la DETR et la DDU, lors de la première loi de finances rectificative pour 2014, n’a pas eu de conséquences directes sur les subventions concernées. Pour le programme 119, le gel devrait en 11 Circulaire DF-1BE-13-3311 du 22 novembre 2013 du ministre délégué chargé du budget.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 13 -->
 
 effet être positionné sur les crédits de ces deux dotations qui répondent à une « logique d’enveloppe » dont l’utilisation est discrétionnaire. La direction générale des collectivités locales met en avant le calendrier de notification des enveloppes départementales par les préfets pour ne pas imputer la réserve de précaution sur les crédits de la DETR. Depuis 201112, l’article L. 2334-36 du code général des collectivités territoriales (CGCT)13 dispose que les enveloppes départementales doivent être notifiées par le préfet au cours du premier trimestre de l’année N.
 
@@ -288,7 +277,6 @@ La situation est identique pour le programme 122 où « les crédits mis en rés
 La réserve de précaution du programme 122 a fait l’objet d’un dégel partiel de 7,3 M€ en CP le 17 novembre 2014 par le tamponné n°25 de la direction du budget pour couvrir les besoins en CP liés au dispositif « calamités publiques » à la suite des intempéries ayant eu lieu dans les Hautes-Pyrénées, ramenant la réserve de précaution à un montant de 19,5 M€ en CP. Par le tamponné n°29 du 24 novembre 2014, seul un montant de 3,2 M€ en AE a été dégelé, 22,8 M€ restant gelés dont 12 Article 179 de la loi n°2010-1657 du 29 décembre 2010 de finances pour 2011. 13 « Ces subventions doivent être notifiées en totalité au cours du premier trimestre de l'année civile. » 14 CBCM du ministère de l’intérieur, avis sur les programmes de la mission RCT, 20 janvier 2013.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 11,4 M€ ont été annulés en loi de finances rectificative 2014 et 11,0 M€ seront demandés en report de 2014 sur 2015 pour l’aide aux communes pour les restructurations de la défense. En CP, sur les 19,5 M€ de réserve de précaution, 18,4 M€ ont été dégelés. Sur les 1,1 M€ non dégelés, 0,6 M€ ont été rendus libres pour permettre une délégation de CP pour les intempéries ayant touché le Var.
 
@@ -309,7 +297,6 @@ Dans le cadre de la loi de finances rectificative du 8 août 2014, 7,58 M€ en 
 [^15]: 15 Décret n°2014-293 du 4 mars 2014 portant transfert de crédits.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 15 -->
 
 In fine, les crédits qui ont été ouverts par la seconde loi de finances rectificative au profit de la DGD des départements (1,26 M€) et de la DGD des régions (1,32 M€) n’ont pas été consommés en 2014. Ils ont été reportés de 2014 sur 2015. Ces ouvertures de crédits n’étaient donc pas nécessaires.
 
@@ -324,7 +311,6 @@ Ces annulations ont eu une double conséquence : une augmentation du report de c
 Il ressort de ces différents mouvements de crédits un report de charges sur 2015. Sur la DGE des départements, le montant demandé par les préfectures pour couvrir les dépenses du troisième trimestre 2014 s’est élevé à 33,15 M€ en AE et en CP et n’a pu être couvert qu’à hauteur de 20,6 M€, compte tenu notamment de l’annulation de 7,58 M€ de crédits sur le programme 120. Ce paiement sera réalisé, avec celui du quatrième trimestre 2014, en 2015. S’agissant du programme 122, à cause de l’annulation en loi de finances rectificative de 4,5 M€ en CP, 2,6 M€ de 16 Arrêtés des 26 et 27 mars 2014 portant reports de crédits sur 2014. 17 Arrêtés des 26 et 27 mars 2015 portant report de crédits sur 2015. 18 Article 58 de la loi n°2014-1654 du 29 décembre 2014 de finances pour 2015.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 demandes de crédits n’ont pu être honorées pour les collectivités au titre des calamités publiques, dont 2,2 M€ concernant les intempéries de juin 2013 dans le département des Hautes-Pyrénées. Le responsable de programme n’a pas obtenu de crédits supplémentaires dans le cadre du décret d’avance de fin d’année comme il l’avait demandé, afin de réduire son report de charges.
 
@@ -337,7 +323,6 @@ Le plafond de crédits de la mission Relations avec les collectivités territori
 L’exécution de 2014 s’est établie à 2,74 Md€ en CP, soit un montant supérieur à la loi de finances initiale et au plafond prévu dans le budget triennal 2013-2015. Cependant, le périmètre n’est pas comparable compte tenu des transferts entrants et sortants. En outre, l’exécution prend en compte des ressources supplémentaires, comme les reports de crédits, les fonds de concours et les attributions de produit, qui n’étaient pas intégrées dans le montant des crédits inscrits dans la loi de programmation des finances publiques. En la retraitant, l’exécution s’est élevée à 2,66 Md€.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 17 -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -352,7 +337,6 @@ Les dépenses de fonctionnement courant de la direction générale des collectiv
 [^19]: 19 Loi n°79-15 du 3 janvier 1979 instituant une dotation globale de fonctionnement versée par l’Etat aux collectivités locales et à certains de leurs groupements et aménageant le régime des impôts directs locaux pour 1979.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### B - Des dépenses d’intervention pour la plupart
 
@@ -369,7 +353,6 @@ Contrairement à 2013, aucun crédit n’a été ouvert en loi de finances initi
 Enfin, les subventions pour travaux divers d’intérêt local, au sein du programme 122 constituent également des dépenses d’intervention. La consommation des AE et des CP, entre 2013 et 2014, est en diminution de, respectivement, 14,4 % et 18,6 %, ce qui confirme la tendance observée ces dernières années. Elle devrait se poursuivre en 2015, conformément aux recommandations de la Cour formulées dans le cadre d’un référé publié, début 2015, sur ces dépenses20.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 19 -->
 
 ##### Programmation et exécution de certaines aides exceptionnelles aux
 
@@ -401,7 +384,6 @@ La direction générale des collectivités locales bénéficie de deux applicati
 L’application « Colbert départemental » permet de couvrir la quasi-totalité des  préfectures. Ses dernières évolutions ont pris en compte des rectifications afférentes au fonds national de péréquation des ressources intercommunales et communales (FPIC) au travers des libellés d’attribution (reversements et prélèvements) et des états, optimisé la 20 Cour des comptes, référé n°71261 au ministre des finances et des comptes publics et au ministre de l’intérieur, sur les subventions pour travaux divers d’intérêt local, 27 novembre 2014.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 gestion des fiches DGF récapitulatives conformément aux souhaits des préfectures, afin de faciliter leur envoi aux collectivités locales, et mis en place une aide en ligne. Par ailleurs, les préfectures peuvent désormais consulter les dates d’envoi des flux (CRE Colbert), via l’interface Colbert/Chorus. L’application doit encore évoluer afin de tenir compte de la nouvelle carte territoriale, de la création de la métropole lyonnaise et, éventuellement, de la future réforme de la DGF.
 
@@ -418,7 +400,6 @@ Une seule dépense fiscale est rattachée à un des programmes de la mission, le
 [^21]: 21 Un contrôle de la Cour est en cours sur le contrôle de légalité et le contrôle budgétaire par les préfectures.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 21 -->
 
 Le comité d’évaluation des dépenses fiscales et des niches sociales avait, en 2011, noté l’inefficacité totale de cette mesure, en lui attribuant un score égal à zéro au titre d’une « absence d’atteinte de l’objectif principal poursuivi et d’effet direct recherché ».
 
@@ -439,7 +420,6 @@ Le premier porte sur le soutien de l’Etat à l’investissement des collectivi
 Il serait souhaitable que l’Etat se donne les moyens de mettre en place une évaluation ex post de l’efficacité, au regard de l’effet de levier des subventions attribuées par l’Etat, et de l’utilité des investissements réalisés par les collectivités territoriales.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les deux autres indicateurs de la mission, relatifs aux prélèvements sur recettes et non aux crédits budgétaires, se rapportent à l’objectif d’assurer la péréquation des ressources entre collectivités. Ils portent sur les volumes financiers consacrés à la péréquation et témoignent d’une progression continue de la logique de péréquation dans la répartition des concours financiers de l’Etat, non seulement du fait du renforcement des dotations de péréquation « verticale » au sein de la dotation globale de fonctionnement (DGF), mais aussi avec le développement des fonds de péréquation « horizontale » portant sur les ressources de chaque catégorie de collectivités.
 
@@ -448,7 +428,6 @@ Le premier indicateur, qui concerne la péréquation verticale, est conçu en di
 Le deuxième indicateur porte sur la péréquation horizontale pour les communes, les départements et les régions. Le premier sous-indicateur rapporte le montant de péréquation communale au pourcentage de la somme des potentiels financiers agrégés. Le deuxième sous-indicateur correspond au rapport entre le montant versé au titre du fonds national de péréquation de la cotisation sur la valeur ajoutée des entreprises (CVAE) perçue par les départements, le fonds de solidarité des départements et le fonds national de péréquation sur les droits de mutation à titre onéreux, et la somme des potentiels financiers des départements. Le dernier sous-indicateur, relatif à la péréquation horizontale régionale, a été mis en place à la suite de la création en 2013 d’un fonds national de péréquation des ressources des régions et de la collectivité territoriale de Corse. Il est calculé par rapport aux ressources qui ont succédé à la taxe professionnelle versée aux régions qui constituent l’assiette du fonds. Pour ces trois sous-indicateurs, la progression de la péréquation est substantielle, dépassant même, pour deux d’entre eux, les cibles définies pour 2014. Néanmoins, le taux de péréquation horizontale reste marginal car il s’établit à 1,11 % pour les communes, 2,20 % pour les départements et 1,40 % pour les régions.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 23 -->
 
 La mesure de l’impact de la péréquation ne devrait pas se limiter à connaître son montant annuel total rapporté à la masse de la DGF, le volume des recettes ou  celui des potentiels financiers. Il devrait aussi mesurer l’impact de la péréquation sur la résorption des écarts de richesse. En outre, il conviendrait de prendre en compte pour les calculs, non pas les différentes notifications adressées aux collectivités, mais le montant effectivement enregistré dans les comptabilités locales au titre de la péréquation verticale, de la péréquation horizontale et de la DGF, à partir des comptes d’imputation qui identifient ces différentes composantes. Ceci permettrait de corriger les éventuels indus, erreurs de versement ou retards dans les rattachements au niveau local.
 
@@ -461,7 +440,6 @@ Les restes à payer au 31 décembre 2014 s’élevaient à 1,34 Md€ pour le pr
 Par ailleurs, la dynamique de certains postes de dépenses et la prise en compte de dépenses non prévues en lois de finances initiales pourraient remettre en cause, en partie, l’équilibre budgétaire de la mission Relations avec les collectivités territoriales. En effet, les dépenses de la DETR et de la DDU, devenue dotation de la politique de la ville (DPV) à compter de 2015, devraient augmenter ces prochaines années, compte tenu de la hausse des AE en lois de finances. Ainsi, la DDU a bénéficié de deux augmentations de 25 M€ chacune, entre 2012 et 2013 puis entre 2013 et 2014 et la DETR de 200 M€ entre 2014 et 2015, par amendement gouvernemental lors des débats parlementaires relatifs aux projets de loi de finances. La hausse des AE de la DETR entraîne logiquement une augmentation des besoins de CP dès 2015 (29,4 M€)22. Ces accroissements d’AE visent à soutenir des projets d’investissement de communes et d’intercommunalités. Par conséquent, le Gouvernement a réduit de 3,7 Md€ le montant de la DGF versée en 201523 aux collectivités territoriales, tout en augmentant par ailleurs certains postes de dépenses. En outre, la hausse de 200 M€ d’AE au profit de la DETR, décidée lors des débats parlementaires sur le projet de loi de finances pour 2015, a conduit à augmenter le plafond de la mission dans le cadre du budget triennal 2015-2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Enfin, les conséquences de ces reports de charges sont d’autant plus préoccupantes que, par ailleurs, de nouvelles dépenses pourraient intervenir, à la suite des attentats survenus, en région parisienne, les 7, 8 et 9 janvier 2015. Le ministère de l’intérieur s’est en effet engagé à aider les communes et les établissements publics de coopération intercommunale à financer le renforcement de la protection des policiers municipaux, notamment en gilets pare-balles. Un financement de 2 M€ environ pourrait intervenir via le fonds interministériel de prévention de la délinquance pour l’acquisition de 8 000 gilets. La mission Relations avec les collectivités territoriales pourrait également y contribuer. En outre, pour favoriser la généralisation des expériences d’interopérabilité des réseaux de radiocommunication des forces de sécurité nationale et des polices municipales », l’Etat « subventionnera les communes et EPCI à hauteur de 30 % pour l’acquisition des postes de radio, permettant à la fois une meilleure efficacité opérationnelle et une sécurité accrue des policiers municipaux par le déclenchement d’alertes générales en cas d’agression  »24. Ce financement pourrait être effectué par le biais de la mission Relations avec les collectivités territoriales.
 
@@ -476,7 +454,6 @@ Au titre de 2013, la Cour a formulé les recommandations suivantes :
 [^22]: 22 Amendement présenté par le Gouvernement n°II-287, 2 décembre 2014. 23 Dans le cadre du plan d’économies du Gouvernement de 50 Md€ entre 2015 et 2017. 24 Communiqué de presse du ministre de l’intérieur du 26 janvier 2015.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 25 -->
 
 -pour les dotations d’investissement et les aides exceptionnelles aux collectivités territoriales, budgéter et programmer plus finement les autorisations d’engagement et les crédits de paiement.
 
@@ -495,7 +472,6 @@ La deuxième recommandation porte sur les reports de crédits. En effet, le mont
 Les trois autres recommandations n’ont pas été suivies. Aucune étude n’a été effectuée sur la pertinence de la dépense fiscale ni sur le positionnement des crédits de fonctionnement et d’investissement de la direction générale des collectivités locales.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### B - Les recommandations formulées au titre de la
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Politique des territoires
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -126,7 +123,6 @@ Le Commissariat général à l’égalité des territoires (CGET) a été créé
 - Un partenariat nécessaire entre les collectivités et l’État. La politique d’égalité des territoires doit être élaborée en concertation avec les élus, les responsables des collectivités territoriales et les acteurs locaux. Cette méthode est d’autant plus nécessaire qu’il n’est plus envisageable de mener une politique descendante sur des territoires où les compétences sont de plus en plus partagées. En lien avec les collectivités et leurs représentants, le CGET est également résolu à accroître la participation des citoyens à l'élaboration et au suivi de la politique publique d’égalité des territoires. Ce souhait passe notamment par le développement des initiatives citoyennes.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Politique des territoires Mission 9 -->
 
 Trois axes prioritaires concourent à la mise en œuvre de la politique d’égalité des territoires dans le cadre du programme 112 :
 
@@ -151,7 +147,6 @@ L’attention portée aux problématiques de dimension interrégionale demeure l
 Le CGET, en tant que membre du comité de pilotage national de « Soutien à la dynamique des pôles territoriaux de coopération économique (PTCE) », participe à leur dynamisation et leur émergence, dans une perspective de développement durable, solidaire et équilibré des territoires. Un PTCE est un « groupement d’acteurs sur un territoire (initiatives, entreprises et réseaux de l’économie sociale et solidaire, associés à des TPE, PME, collectivités locales, centre de recherche et organisme de formation) qui met en œuvre une stratégie commune et continue de coopération et de mutualisation au service des projets économiques innovants de développement local durable ». Véritable lieu de synergie, de partage, et de collaboration économique et sociale, les PTCE ont pour objectif de dynamiser l’activité et le développement économique d’un territoire en s’appuyant, notamment, sur la coopération entre acteurs et sur l’innovation sociale. La mise en place en 2014 d’un appel à projets destiné à soutenir les PTCE, existants ou en émergence, à hauteur de 3 M€  (dont 2 M€ pour le CGET), témoigne de la volonté de l’État d’accompagner les projets innovants conduisant d’une part à plus de justice sociale et d’autre part à un développement équilibré des territoires.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ### 2. Renforcer l’attractivité économique et la compétitivité des territoires
 
@@ -180,7 +175,6 @@ Organisé en réseau et animé par le CGET, l’Observatoire des territoires con
 Il s’agit d’assurer une fonction d’étude, d’observation, d’évaluation et de prospective sur les principales problématiques d’aménagement du territoire, afin de fournir les matériaux d’analyse préparatoires aux décisions des acteurs publics en matière d’aménagement du territoire.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Politique des territoires Mission 11 -->
 
 ### II- Le programme 162 « Interventions territoriales de l’État » (PITE)
 
@@ -199,7 +193,6 @@ La programmation 2013-2015 permet de répondre aux objectifs propres à chaque a
 - en Martinique et en Guadeloupe, l’État s’engage dans la lutte contre les impacts environnementaux, sanitaires, agricoles, économiques et sociaux de la contamination des sols et des eaux par la chlordécone , pesticide anciennement utilisé pour lutter contre le charançon de la banane. La mise en place du plan Chlordécone III, validée définitivement en juillet 2014, est effectivement garantie par la programmation 2013-2015. Ce plan III est construit en partenariat avec les collectivités locales et intègre une logique à plus long terme de développement durable des territoires.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -234,7 +227,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Politique des territoires Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -262,7 +254,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -304,7 +295,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 112 -->
 
 # Impulsion et coordination de la politique d'aménagement du territoire
 
@@ -328,7 +318,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -357,7 +346,6 @@ Dans le cadre de son action interministérielle, le CGET contribue à la défini
 Les institutions communautaires, en particulier la commission européenne, sont des interlocuteurs réguliers du CGET, notamment dans la définition et le suivi des politiques européennes de cohésion économique et sociale pour lesquelles le CGET a un rôle interministériel majeur.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 17 -->
 
 L’agence française pour les investissements internationaux (AFII) qui a fusionné, en décembre 2014, avec UbiFrance (la nouvelle structure se nomme « Business France »), a contribué à renforcer l’attractivité économique de la France auprès des investisseurs étrangers tout en leur offrant un interlocuteur unique. L’AFII est un opérateur de l’État dont le CGET assure la tutelle avec le ministère de l’économie et des finances. Elle est à ce titre rattachée au programme 112. La mise en œuvre de ses actions s’appuie également sur des partenaires territoriaux (agences régionales de développement).
 
@@ -376,7 +364,6 @@ En dernier lieu, les « Assises des ruralités », organisées par la ministre d
 - soutenir les initiatives porteuses d'avenir et d'opportunités via, notamment, une mise en réseau des territoires.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 - Éviter la fracture numérique et favoriser le déploiement des réseaux La mise en œuvre d’une politique d’aménagement numérique nationale est indispensable pour lutter contre le risque « d’exclusion numérique » d’une partie de la population. Pour cela, le CGET contribue à la mise en œuvre d’actions publiques et d’investissements en faveur du développement de la société numérique. Il participe, par son expertise, à la mise en œuvre du nouveau Plan France Très Haut Débit et à la réalisation de l’objectif fixé par le président de la République de « couvrir l’intégralité du pays en très haut débit d’ici 2022, essentiellement en FttH (fibre jusqu’à l’abonné) mais en mobilisant également d’autres technologies plus rapides à déployer ». Par ailleurs, le CGET pilote depuis 2003 le programme national de résorption des zones blanches. Il veille aujourd’hui au bon déploiement des réseaux de téléphonie de 4e génération (4G) et engage une réflexion sur l’émergence et le développement des usages et des services numériques.
 
@@ -391,7 +378,6 @@ L’année 2014 a marqué le démarrage de la programmation des programmes europ
 - La prise en compte des spécificités des territoires sensibles et du développement équilibré et durable des territoires L’attention portée aux problématiques de dimension interrégionale demeure l’une des priorités stratégiques du programme qu’il s’agisse de la montagne, du littoral ou des grands fleuves. Par ailleurs, des indicateurs territoriaux de développement durable ont été mis en ligne par l’observatoire des territoires pour améliorer l’information en la matière. Ils rendent compte des spécificités territoriales en déclinant les thématiques et indicateurs de la stratégie nationale de développement durable. La politique de la montagne permet de favoriser à travers les contrats de projets interrégionaux État-Régions (CPIER) le développement, l’aménagement et la protection des massifs montagneux. Le CGET prépare et assure le suivi des programmes spécifiques mis en œuvre dans chaque massif. Il anime et coordonne, en lien avec le ministère des affaires étrangères, le projet de création d’une macro-région alpine (conférence de Grenoble du 18 octobre 2013). Le CGET contribue également à la définition de la stratégie nationale pour la mer et le littoral et assure le secrétariat des travaux du conseil national de la montagne, conformément à l’article 10 du décret n°85-994 du 20 septembre 1985 relatif à la composition et au fonctionnement du conseil national de la montagne.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 19 -->
 
 - Favoriser l’émergence des pôles territoriaux de coopération économique
 
@@ -416,7 +402,6 @@ Fin 2014, UbiFrance et l’AFII ont fusionné au sein d’une nouvelle entité, 
 Le CGET est chargé de coordonner et de piloter, avec le ministère de la défense, la politique d’accompagnement territorial du redéploiement des armées en vue de faciliter l’émergence de nouvelles dynamiques de développement pour les territoires concernés. Le but est de récréer un volume d’emploi et d’activité économique comparable à celui supprimé sur le territoire concerné par des mesures de redynamisation territoriale, des mesures d’aides aux entreprises, des mesures de relocalisation d’emplois publics.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Le CGET s’appuie dans la mise en œuvre de cette action sur les préfets de région et de département pour les contrats, en relation avec le ministère de l’intérieur pour la mise en œuvre du fonds d’accompagnement des communes et avec les services des Domaines pour les opérations de cession et d’acquisition de terrains par les collectivités locales. L’appui de l’AFII a été sollicité pour favoriser l’émergence d’investissements étrangers sur ces territoires. En fin d’année 2014, 24 contrats de redynamisation de sites de défense (CRSD) et 30 plans locaux de redynamisation (PLR) ont été signés sur 25 CRSD et 33 PLR prévus sur la totalité du dispositif. Le CGET dispose également d’outils d’analyse de la fragilité des territoires ; il assure, en propre ou en coordination, le suivi de nombreux dispositifs d’accompagnement, et joue, grâce à ses contacts réguliers avec les acteurs locaux, un rôle d’alerte territoriale.
 
@@ -429,7 +414,6 @@ Organisé en réseau et animé par le CGET, l’observatoire des territoires con
 - Le programme de prospective et d’études du CGET La prospective et les études constituent deux fonctions importantes au sein du CGET. La première lui permet d’explorer des champs nouveaux et de mieux anticiper les enjeux futurs de l’action publique en fédérant les acteurs autour de visions partagées. La seconde répond à l’objectif d’approfondir le socle de connaissances sur les déterminants et évolutions des inégalités de toute nature – économiques, sociales, environnementales, d’éducation, liées au genre, etc. – trouvant leur origine ou se manifestant au niveau territorial, afin de permettre au CGET de concevoir des réponses adaptées. 2014 a constitué une année de transition avec l’élaboration, au cours du second semestre, d’un programme d’études à l’échelle des trois administrations fusionnant dans le cadre du CGET (délégation interministérielle à l’aménagement du territoire et à l’attractivité régionale (DATAR), secrétariat général du comité interministériel des villes (SG-CIV) et agence nationale pour la cohésion sociale et l’égalité des chances (ACSé). En matière de prospective, l’année 2014 a été marquée par un fort investissement en faveur de l’appropriation de « Territoires 2040 » (démarche lancée en 2009 par la DATAR) par les collectivités locales et acteurs territoriaux, à travers notamment la continuation de l’itinérance de l’exposition « La France de 2040 », complétée de 4 nouvelles planches de cartographie et de data-visualisation (consacrées à la mise en capacité des territoires, l’affirmation des usages sociaux dans les politiques d’aménagement, la participation des territoires français à la fabrique du Monde et à la valorisation des biens communs écologiques, fonciers ou numériques). Par ailleurs, au titre d’un partenariat avec le ministère de l’éducation nationale et l’institut français de l'éducation, les matériaux de « Territoires 2040 » sont en cours d’exploitation pour constituer des sources pédagogiques et donner lieu à des expérimentations dans les classes de collèges et lycées dans plusieurs académies. Parallèlement, de nouveaux travaux de prospective ont été entrepris avec le lancement de groupes d’expertise selon une approche plus thématique, qu’il s’agisse des transitions numériques à l’œuvre dans les territoires, des bidonvilles et de l’évolution de leur place dans le tissu urbain à l’international et en outre-mer, d’une enquête prospective sur la justice spatiale et son acceptabilité sociale ou de l’approfondissement et de la valorisation d’une recherche sur la ville ordinaire.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 21 -->
 
 En termes d’études, l’année 2014 a été marquée par le lancement ou la finalisation de plusieurs travaux nationaux, portant notamment sur l’adaptation des territoires au changement climatique, la relocalisation d’activités industrielles en France (en partenariat avec la direction générale des entreprises, pôle interministériel de prospective et d’anticipation des mutations économiques (PIPAME)), l’innovation en territoires de faible densité, l’évaluation sur les grappes d’entreprises, l’impact des jardins partagés sur le développement social ou l’égalité des chances à l’école. Parmi les études interrégionales ou régionales lancées en 2014 ou en cours de finalisation, pilotées par les préfets de région et faisant l’objet d’un accompagnement ou d’un suivi par le CGET, on peut citer le positionnement de l’aire urbaine de Marseille dans les réseaux mondiaux d’entreprises multinationales, l’impact des nanotechnologies pour le Grand-est, la culture dans les dynamiques territoriales du Grand-sud-est, les liens entre les agglomérations de Bourgogne et de Franche-Comté, l’accès des jeunes aux études supérieures et à l’emploi en Guadeloupe et Martinique, la vulnérabilité des ménages liée à la mobilité ainsi que des thèmes d’études partagés par plusieurs régions comme la silver économie ou encore l’emploi public. 4. Rationaliser et optimiser les moyens de fonctionnement - Poursuite des mutualisations des fonctions supports SPM Le CGET, en tant que service placé sous l’autorité du Premier ministre, s’est engagée pleinement auprès des autres services du Premier ministre dans l’élaboration et la mise en œuvre d’un plan ministériel de modernisation et de simplification (PMMS). Ce plan, traduisant les décisions prises par le Gouvernement en matière de modernisation de l’action publique, prévoit notamment l’approfondissement des démarches de mutualisation des fonctions supports déjà lancées lors des années précédentes. L’objectif de la démarche est d’améliorer l’efficacité des services tout en réduisant les coûts grâce à des économies d’échelles. Ainsi, certaines fonctions de ressources humaines, de gestion financière, d’achat public, de logistique et de ressources documentaires ont déjà été ou seront progressivement mutualisées. Cette démarche permet au CGET de contribuer au redressement des comptes publics en optimisant les ressources financières allouées pour son fonctionnement.
 
@@ -438,7 +422,6 @@ En termes d’études, l’année 2014 a été marquée par le lancement ou la f
 Auparavant réparties sur trois sites, toutes les équipes du CGET occupent depuis le 1 er décembre 2014 les mêmes locaux situés au 5 rue Pleyel à Saint-Denis. Ce regroupement permettra de réaliser des économies d’échelles importantes. Par ailleurs, l’efficacité du travail quotidien des équipes du CGET et la synergie inter-services sont optimisées depuis l’implantation commune.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 <!-- tableau id=p022-t182 pages=22 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -458,7 +441,6 @@ Auparavant réparties sur trois sites, toutes les équipes du CGET occupent depu
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -496,7 +478,6 @@ Commentaires techniques
 Source des données : Application « PAT » Certification par les services instructeurs (préfectures de région) et les commissaires aux comptes.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Explications sur la construction : Premier sous-indicateur : le montant total des investissements réalisés par les entreprises bénéficiaires de la PAT (numérateur) rapporté au montant total des engagements de crédits effectués par le CGET (dénominateur). Second sous-indicateur : les investissements effectivement réalisés à la fin du programme (numérateur) rapporté aux investissements prévus  dans les conventions d’attribution de la PAT (dénominateur). Lecture et pertinence : Le montant moyen et le taux de réalisation des investissements par les entreprises primées permettent de mettre en exergue l’effet de levier de la PAT sur les investissements réalisés et de mesurer la sélectivité des dossiers primés par la Commission interministérielle d’aide à la localisation des activités (CIALA). Les montants des investissements réalisés dans le cadre du programme peuvent être, pour certains dossiers, très supérieurs aux montants programmés, ce qui explique une cible supérieure ou égale à 100 %.
 
@@ -531,7 +512,6 @@ Ce premier objectif correspond aux actions mises en œuvre par le CGET pour accr
 Le premier indicateur a vocation à mesurer le degré de réalisation des engagements des entreprises primées en matière de création et de maintien d’emplois. La réalisation 2014 est de 64 %. Le taux de 2014 est ainsi supérieur à la prévision inscrite en PAP 2014 (58 %). Cet écart, par rapport à la prévision 2014, résulte principalement d’une sur-création d’emplois par rapport aux objectifs sur plusieurs dossiers de PAT. À titre d’exemple, voici une liste non exhaustive des dossiers ayant dépassé leur objectif : Renault Trucks (objectif de 120 emplois créés ; réalisation 150),
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 25 -->
 
 Armatis Centre (objectif de 150 créés ; réalisation 165), Borgwarner (objectif de 186 emplois créés ; réalisation 200) et Ensival Moret France (objectif de 63 emplois créés ; réalisation 90).
 
@@ -558,7 +538,6 @@ Source des données : Présage Explications sur la construction : Numérateur : 
 L’indicateur est mesuré pendant la durée du dispositif local (3-5 ans). Les préfectures assurent la collecte des données par l’intermédiaire des maîtres d’ouvrage ou par les entreprises puis les saisissent dans le logiciel PRESAGE pour chacune des actions des dispositifs locaux. Lecture et pertinence : Les rapports de l’infocentre de PRESAGE permettent une présentation des données totalisées au niveau national mais aussi par CRSD, par PLR, par région et par type d’actions. Cependant, le recueil des informations par voie déclarative peut être sujet à interprétation dans l’utilisation des notions d’emplois directs, indirects, induits et maintenus.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 2.2 Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale
 
@@ -595,7 +574,6 @@ Le dispositif de performance du programme 112 a été refondu pour l’élaborat
 Cet objectif vise à mesurer les effets des politiques mises en œuvre par le CGET pour la redynamisation des territoires confrontés à des difficultés économiques ou géographiques. La création et le maintien d’emplois dans les zones fragilisées sont essentiels pour la réalisation de cet objectif, un effet de levier étant attendu des actions menées dans ces territoires.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 27 -->
 
 La réalisation 2014 de l’indicateur 2.1 est supérieure de 5 points (75 %) à la réalisation 2013 (70 %). En effet, l’année 2014 a été l’année de la clôture définitive des cinq premiers CRSD (signés en 2009) pour lesquels les trois ans initiaux avaient été prolongés de deux ans pour permettre la réalisation des objectifs fixés. Ces derniers ont été atteints. Les 49 autres CRSD et PLR signés poursuivent leur mise en œuvre vers une réalisation conforme de leurs objectifs contractuels.
 
@@ -626,7 +604,6 @@ L’indicateur proposé permet de mesurer, à partir des outils centraux du site
 Le dispositif de performance du programme 112 a été refondu pour l’élaboration du projet annuel de performances pour 2015. À cette occasion, l’indicateur 3.1 présent en 2014 a été supprimé ; c’est pourquoi la colonne « Prévision actualisée PAP 2015 » ne contient aucune donnée.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -637,7 +614,6 @@ L’indicateur mesure la fréquentation du site de l’observatoire des territoi
 L'année 2014 a mobilisé l’équipe de l’observatoire sur la réalisation de son 4 erapport triennal, ce qui peut expliquer une légère baisse de fréquentation due à une actualité moins dense sur le site de l’observatoire. L’introduction de données de flux (navettes domicile-travail et domicile-étude) sur l’outil de cartographie interactive ainsi que la préparation de nouveaux dossiers thématiques (sur les intercommunalités et la petite enfance) et la sortie de la version tablette ne manqueront pas de relancer l’attractivité du site dès 2015.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -680,7 +656,6 @@ L'année 2014 a mobilisé l’équipe de l’observatoire sur la réalisation de
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -715,7 +690,6 @@ L'année 2014 a mobilisé l’équipe de l’observatoire sur la réalisation de
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -755,7 +729,6 @@ L'année 2014 a mobilisé l’équipe de l’observatoire sur la réalisation de
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -806,7 +779,6 @@ L'année 2014 a mobilisé l’équipe de l’observatoire sur la réalisation de
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 33 -->
 
 <!-- tableau id=p033-t232 pages=33 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -827,7 +799,6 @@ L'année 2014 a mobilisé l’équipe de l’observatoire sur la réalisation de
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -863,15 +834,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p036-t618 pages=36-37 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -886,15 +854,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 37 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 37 -->
 
 <!-- tableau id=p037-t379 pages=37 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -907,7 +872,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -956,7 +920,6 @@ Cet amendement a été motivé par les justifications suivantes :
 - un montant total de 10 899 001 € en AE et CP a abondé le programme 112 pour traduire sur le plan budgétaire la décision du Gouvernement de créer le commissariat général à l’égalité des territoires. Dans ce cadre, les emplois (58 ETPT), les crédits de personnel (4 567 321 €) et les crédits de fonctionnement courant (1 831 680 €) du secrétariat général du comité interministériel des villes (SG-CIV) ont été transférés depuis le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative », à partir duquel le secrétariat général des ministères en charge des affaires sociales portait les fonctions support dédiées au SG-CIV. Ce transfert a représenté le coût en année pleine du SG-CIV. Par ailleurs, les emplois (51 ETPT) et les crédits de personnel (4 500 000 €) dédiés à la prise en charge, à compter du 1er juin 2014, des agents en provenance de l’agence nationale pour la cohésion sociale et l’égalité des chances (ACSé) affectés au CGET à compter de cette même date, ont été transférés au programme 112, à partir des moyens de l’opérateur relevant en PLF 2014 de sa subvention pour charges de service public inscrite sur le programme 147 « Politique de la ville » ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 39 -->
 
 - une hausse de 15 000 000 € en AE et CP a traduit le lancement par le Gouvernement d’un appel à manifestation d’intérêt spécifique à destination des centres-bourgs afin, d’une part, de recréer, maintenir ou développer une centralité nécessaire aux territoires ruraux et périurbains, et d’autre part de limiter l’extension d’urbanisation à la périphérie des bourgs et des villes environnantes. Ce programme concerne notamment des territoires ruraux en dévitalisation et des territoires périurbains, qui sont en déficit de services de base à la population et aux entreprises, et en déficit d’ingénierie territoriale ;
 
@@ -987,7 +950,6 @@ Ces reports généraux concernent :
 - des montants de 608 000 € en AE et 230 012 € se rapportent, en AE, à deux dossiers de subventions FNADT, dont le traitement administratif tardif en toute fin d’année 2013 avait empêché l’engagement comptable dans Chorus, malgré les démarches adéquates réalisées par les services instructeurs. En CP, les montants correspondent au solde des crédits 2013 disponibles, hors pôles d’excellence rurale, et ont servi à abonder en 2014 les dotations FNADT déconcentrées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### 2) Transferts entrants de crédits
 
@@ -1024,7 +986,6 @@ Les annulations en LFR du 8 août 2014 ont porté sur :
 - le dispositif des pôles d’excellence rurale pour 7 440 000 € en AE : les AE attribuées en LFI 2014 sur ce dispositif sont devenues sans objet, puisque l’intégralité des engagements à réaliser par l’ASP ont été couverts par les délégations de crédits effectuées à l’opérateur en 2013 et années antérieures ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 41 -->
 
 - le dispositif d’amélioration de l’accessibilité des services au public pour 2 579 980 € en AE : le rythme d’avancement du dispositif a permis de dégager une souplesse en cours de gestion, portant notamment sur la réalisation des diagnostics territoriaux préalables à la réalisation des schémas départementaux d’accessibilité des services au public. Le lancement de ceux-ci, au sein de chaque département, s’est en effet heurté à une montée en charge plus lente, en raison des modifications apportées en année 2014 aux acteurs en charge de la mise en œuvre de ces schémas, puisque l’article 25 du projet de loi portant nouvelle organisation territoriale de la République a substitué la compétence des établissements publics de coopération intercommunale à celle des conseils départementaux ;
 
@@ -1062,7 +1023,6 @@ Les dégels retracés pour un montant de 12 420 749 € en AE et CP hors titre 2
 La loi de finances rectificative du 30 décembre 2014 a annulé en hors titre 2 14 850 346 € en AE, 20 262 721 € en CP et 81 696 € sur le titre 2. Le reliquat de réserve du titre 2 a été annulé par le décret d’annulation de crédits de titre 2 de janvier 2015.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Enfin, le mécanisme de la fongibilité asymétrique a été mis en œuvre sur le programme 112 en 2014. Les crédits de titre 2 transférés en LFI 2014 pour couvrir la masse salariale des agents précédemment affectés à l’ACSé intégraient toutes les dépenses imputées, au sein de l’opérateur, sur les comptes dédiés aux dépenses de personnel. Au sein de ceux-ci ont donc figuré les dépenses liées à la part patronale des titres restaurants distribués à ces agents, physiquement encore implantés dans les locaux de l’établissement. Sur la base d’une convention entre l’ACSé et le CGET, il a été décidé que cette part patronale devait, à compter du 1 er juin 2014 et pour les agents ex-ACSé affectés au CGET, relever du programme 112, par remboursement à l’établissement. Néanmoins, cette dépense à rembourser relève du titre 3 selon les règles d’imputation comptable applicables à l’État. Une mesure de fongibilité asymétrique technique a donc été mise en œuvre pour un montant de 67 985 € en AE et CP.
 
@@ -1113,7 +1073,6 @@ Le montant des dépenses figurant dans la colonne « Réalisation 2014 » du tab
 - les dépenses hors PSOP, pour un montant total de 4 330 €, dont 3 679 € en catégorie 22 (remboursement de cotisations patronales versées à la CNRACL) et 651 € en catégorie 23 (frais médicaux notamment).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 43 -->
 
 <!-- tableau id=p043-t138 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -1170,7 +1129,6 @@ Au cours de la période, 47 agents ont été recrutés dont 32 agents en primo r
 - 31 agents contractuels (primo recrutement).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1229,7 +1187,6 @@ L’exécution du plafond d’emplois est de 205 ETPT, soit un écart de 37 ETPT
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 45 -->
 
 Le montant de la rubrique « Autres variations de dépenses de personnel » s’élève à 422 197 €. Il intègre les éléments suivants :
 
@@ -1270,7 +1227,6 @@ Concernant les coûts de sortie, seule la prévision des agents de catégorie B 
 Le montant de l’indemnité de garantie individuelle de pouvoir d’achat (GIPA) s’élève pour 2014 à 5 699 € et concerne 11 agents. Le montant des mesures bas salaires est de 5 082 € et concerne le reclassement de 31 agents.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p046-t135 pages=46 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -1328,7 +1284,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 Les crédits hors titre 2 exécutés en 2014 au titre de l’action sociale du CGET se rapportent à la restauration collective (75 337 €) et aux dépenses en faveur des enfants du personnel du CGET dans le cadre de l’arbre de Noël (frais d’abonnements à des revues pour 2 268 €). S’agissant de la restauration collective, ces dépenses concernent, d’une part, les frais engendrés par les repas des agents ex DATAR dans le restaurant administratif du ministère de l’intérieur dans le 8e arrondissement de Paris, d’autre part les dépenses de restauration prises en charge sur le nouveau site d’implantation du CGET à Saint-Denis, celles-ci ayant été reprises sur le seul périmètre de l’ex SG-CIV entre le 1er juillet et le 30 novembre 2014, puis étendues à l’ensemble des agents du CGET à compter de l’emménagement définitif du commissariat dans le bâtiment à compter du 1 er décembre 2014.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 47 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1370,7 +1325,6 @@ Le niveau d’engagement en 2014 permet la réalisation de plus de 86  % du mont
 Le montant inscrit au titre des subventions pour charges de service public dans le tableau de subvention aux opérateurs ci-dessus (6 409 K€ en AE et CP) diffère du montant figurant dans Chorus pour la catégorie 32 (6 644 K€ en AE et 7 423 K€ en CP) en raison d’erreurs d’imputation en cours d’année, détaillées dans le cadre de la justification des crédits action par action.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p048-t161 pages=48 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1406,7 +1360,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 49 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1450,7 +1403,6 @@ Les principaux postes de dépenses concernés par des restes à payer au 31 déc
 - Pôles d’excellence rurale : 84 M€. Ce reste à payer couvre un engagement juridique unique, constitutif d’une convention avec l’Agence de services et de paiement, qui a vocation à être liquidé au fur et à mesure des crédits de paiement délégués à l’opérateur, pour les versements effectifs aux porteurs de projets.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1491,7 +1443,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 Les crédits affichés s’élèvent à 7 349 549 € en AE et 7 248 370 € en CP. Ces montants intègrent des retraits d’engagements réalisés en 2014 sur les années antérieures pour un montant de 22 951 € (à ajouter). A cela s’ajoutent 580 509 € en AE et 465 565 € en CP consommés sur les BOP régionaux et exécutés par erreur sur les dépenses de fonctionnement de l’action 01 (à minorer). La consommation réelle des crédits de fonctionnement de l’action 01 est donc de 6 791 991 € en AE et 6 782 805 € en CP.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 51 -->
 
 ### Commentaires relatifs aux dépenses
 
@@ -1526,7 +1477,6 @@ Le dispositif de la prime d'aménagement du territoire a été marqué par la mi
 Pour 2014, 85 primes ont été notifiées dont 77 ont concerné des activités dans l'industrie et les services. Elles ont porté sur un objectif de création ou de maintien de près 7 500 emplois pour des investissements programmés par les entreprises de 1,29 Md€. Les primes ont concerné 19 régions métropolitaines, 18 ayant été attribuées à des entreprises implantées en Nord-Pas-de-Calais, 10 en Provence-Alpes-Côtes-d'Azur, 9 en Bretagne ou encore 6 pour chacune des régions Bourgogne, Midi-Pyrénées ou Rhône-Alpes. La prime moyenne notifiée s'élève à 0,4 M€, néanmoins ce montant présente certaines disparités puisque 7 primes ont été supérieures ou égales à 1 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 S’agissant des décaissements sur les engagements pris en 2014, les entreprises ont levé plus marginalement l’option du versement d’une avance dès la notification de la prime. Ainsi, 2,25 M€ ont été versés en 2014 pour 13 primes attribuées au cours de ce même exercice. Par ailleurs, 40 autres entreprises ont sollicité le versement d'une avance en 2014 au titre d'une prime attribuée antérieurement à cet exercice soit 8,54 M€. Un versement intermédiaire a été assuré au profit de 9 entreprises pour un montant de 2,39 M€. Enfin, 26 dossiers ont été soldés en 2014 en complément des versements qui ont pu intervenir sur les précédentes années. Ces dossiers ont mobilisé 9,69 M€ en 2014 et ont représenté, à l'issue du programme primé, près de 4 860 emplois créés ou maintenus et 784 M€ d'investissements dans les territoires. Pour ces dossiers, il est à noter que les objectifs initiaux fixés par les conventions de primes ont été dépassés (4 625 emplois et 689 M€ d'investissements envisagés).
 
@@ -1553,7 +1503,6 @@ Ces crédits se rattachent aux décisions prises par les comités interministér
 - pôles de compétitivité : 2,12 M€ en AE et 2,14 M€ en CP. Ces pôles ou « clusters » ont vocation à créer de la croissance et de l’emploi en s'appuyant sur l'innovation. Les principaux pôles bénéficiaires ont été Novalog en Haute-Normandie, Advancity en Île-de-France, Céréales Vallée en Auvergne, Pôle de l'eau en Lorraine ou Pôle mer en Bretagne ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 53 -->
 
 - contrats de sites : 5,69 M€ en CP uniquement dont un peu plus de la moitié a été mobilisée en Champagne-Ardennes par l'extension notamment de zones d'activités ou industrielles ;
 
@@ -1591,7 +1540,6 @@ Ainsi, un complément de 12 075 023 € en AE doit être ajouté à la consommat
 En conséquence des ajustements précisés ci-dessus, la consommation réellement imputable à l’action 02 s’élève à 113 346 607 € en AE et 150 957 214 € en CP pour 2014.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1636,7 +1584,6 @@ Les crédits consommés au titre de l’exécution des contrats régionaux et in
 - l'accroissement de l'accessibilité aux services publics : 14,7 M€ en AE et 10,19 M€ en CP. Ces crédits portent notamment sur les relais de services publics (RSP), dont le financement a fait l'objet d'une contractualisation dans les CPER 2007-2013. À cet effet, 10 000 € par relais sont attribués afin de pourvoir à une partie des coûts de fonctionnement de la structure. Par ailleurs, ces crédits intègrent des dépenses relatives à des services publics locaux (pôles de santé libéraux et ambulatoires, maisons de santé, maisons médicales intercommunales, médiathèques, pôles sportifs, etc.) ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 55 -->
 
 - développement des agglomérations et des métropoles : 19,68 M€ en AE et 24,96 M€ en CP. Les engagements pris en 2014 ont notamment bénéficié aux aires urbaines de Saint-Étienne (2 M€), Angoulême (1,45 M€), la Plaine (1,53 M€), Arras (1,3 M€), Vichy (1 M€), Laval (1 M€), Limoges (1 M€) ;
 
@@ -1663,7 +1610,6 @@ En outre, le financement des pôles territoriaux de coopération économique (PT
 Dans un objectif d’appui aux territoires défavorisés, le soutien à la revitalisation des centres-bourgs a généré une consommation de 4,16 M€ en AE uniquement. Les crédits du programme 112 s'adressent au financement de l’ingénierie du projet de revitalisation, en complément d'autres ressources publiques, notamment en faveur de la réhabilitation de l’habitat ancien. Les modalités de sélection de l’appel à manifestation d’intérêt ont abouti à l'annonce effective de la cinquantaine de lauréats au cours du mois de novembre 2014, pour un montant total de presque 14 M€. Au regard du calendrier avancé dans l'année, l'ensemble des dossiers n'a pas pu être engagé sur l'exercice 2014 (ils le seront en 2015). La couverture de ces nouveaux engagements devrait s'opérer sur une période de trois ans, conformément aux conventions signées avec chaque lauréat. Les objectifs généraux de ce soutien consistent à conforter les centres-bourgs dans leur rôle de pôles de centralité dynamiques et animés, dans les campagnes ou les zones péri-urbaines, afin de maintenir et améliorer les conditions locales de cohésion sociale et de développement économique.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le dispositif des pôles d'excellence rurale de 2ème génération a par ailleurs conduit à une exécution de 20,5 M€ en CP uniquement. Ces paiements s'effectuent au regard des engagements des années antérieures, grâce auxquels les subventions d’investissement ont été allouées aux maîtres d’ouvrage concernés par les 263 projets sélectionnés à la suite des appels à projets de 2010 et 2011. Les CP sont délégués à l’agence de services et de paiement qui assure la portabilité juridique et financière des projets auprès des bénéficiaires finaux des subventions attribuées. Au 31 décembre 2014, le reste à payer sur ces engagements antérieurs s'élève à 84 M€.
 
@@ -1691,7 +1637,6 @@ Le montant des crédits de hors titre 2 de l’action 04, inscrits au PAP pour 2
 Les crédits votés en LFI ont évolué sous l’effet d’un amendement de deuxième délibération voté par l’Assemblée nationale lors de l’examen du projet de loi de finances. Il a conduit à une augmentation des crédits de l’action 04 de 1 831 680 € en AE et CP portant la LFI à 15 631 680  € en AE et CP. Cette augmentation correspondant au transfert sur le programme 112 des moyens de fonctionnement courant dédiés précédemment au SG-CIV, dans l’objectif de mutualiser sur le programme 112 l’ensemble des crédits de soutien du CGET. Enfin, une prévision de rattachement de fonds de concours s'ajoute aux crédits énumérés pour 10 000 € en AE et CP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 57 -->
 
 ### Commentaires techniques relatifs à la réalisation
 
@@ -1730,7 +1675,6 @@ Les dépenses de fonctionnement courant, hors frais strictement liés au démén
 - frais de copieurs et d’impressions externalisées : 0,09 M€ en AE et 0,11 M€ en CP ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - frais de déplacements temporaires des agents du CGET (titres de transport et frais de missions) : 0,19 M€ en AE et 0,21 M€ en CP ;
 
@@ -1781,7 +1725,6 @@ Les dépenses exécutées en 2014 ont concerné :
 - les dépenses de loyer, charges locatives et fiscalité afférentes à l’implantation de Saint-Denis : 9,32 M€ en AE et 0,96 M€ en CP ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 59 -->
 
 - les dépenses de nettoyage et de menus travaux engagées pour l’installation dans le nouveau bâtiment du CGET : 0,29 M€ en AE et 0,01 M€ en CP ;
 
@@ -1812,7 +1755,6 @@ Les crédits d’assistance technique liés au programme Europ’act 2007-2013 s
 - l’appui à la mise en œuvre de la concertation nationale sur l’accord de partenariat 2014-2020 et appui à la rédaction du document : 0,08 M€ en CP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1849,14 +1791,12 @@ D’une part, certaines études sont pilotées par les secrétariats généraux 
 D’autre part, les dépenses d’intervention de l’action 04 concernent, pour 3,31 M€ en AE et 3,17 M€ en CP, les crédits exécutés au titre de l’assistance technique, apportée pour la mise en œuvre des programmes opérationnels communautaires, et du financement de la part française de certains programmes opérationnels de coopération transfrontalière ou transnationale. Ces dépenses ont notamment couvert :
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 61 -->
 
 - les versements à l’agence de services et de paiement (ASP) pour 2,73 M€ en AE et CP, correspondant aux crédits versés en contrepartie nationale du programme d’assistance technique Europ’act 2007-2013 (1,96 M€ en AE et CP), au financement du développement du nouveau système d’information « Synergie » de gestion et suivi des fonds européens (0,2 M€ en AE et CP), à la contrepartie nationale du programme européen Réseau rural (0,47 M€ en AE et CP), et au financement des dépenses réalisées pour l’instrumentation et le suivi des CPER 2007-2013 dans l’outil Présage (0,1 M€ en AE et CP) ;
 
 - les versements des contreparties dues par l’État aux programmes interrégionaux de coopération territoriale européenne et transnationale (0,48 M€ en AE et 0,42 M€ en CP), dont le programme Interreg IVC (échange d’informations et partage d’expériences entre l’ensemble des acteurs européens concernés par les programmes opérationnels) pour 0,23 M€ en AE et CP, le programme Urbact II (programme d’échanges pour un développement urbain durable et de coopération entre villes européennes) pour 0,03 M€ en AE et CP, le programme Espace alpin (développement des territoires et de la coopération sur le massif des Alpes) pour 0,08 M€ en AE et CP, et le programme MED (compétitivité, cohésion territoriale et protection de l’environnement entre États européens du pourtour méditerranéen) pour 0,13 M€ en AE et 0,06 M€ en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2014 -->
 
 ## OPÉRATEURS
 
@@ -1891,7 +1831,6 @@ Les crédits d’assistance technique délégués à l’ASP ont concerné en 20
 - le financement versé pour l’instrumentation et le suivi des CPER 2007-2013 dans l’outil Présage (coûts de développement, d’hébergement, de tierce maintenance applicative, de formation des utilisateurs, etc.) : 0,1 M€ en AE et CP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 63 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1929,7 +1868,6 @@ La présentation détaillée des financements de l’État et des emplois de l�
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014. (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur (134 / Développement des entreprises et du tourisme).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1978,7 +1916,6 @@ P147 Politique de la ville
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire ANALYSE DES COÛTS Programme n° 112 65 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -2030,7 +1967,6 @@ En 2014, l’action 04 du programme 112 est composée de 2 sous actions :
 - sous action 02 : Soutien. Seuls les crédits relevant de la sous action 02 font l’objet d’une ventilation. Ces crédits sont constitués de la masse salariale et des dépenses de fonctionnement gérés par le Commissariat général à l'égalité des territoires (CGET) et concourant à soutenir son activité dans la mise en œuvre des politiques publiques dont il a la responsabilité.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 ANALYSE DES COÛTS PLR 2014 -->
 
 La création du CGET par décret 31 mars 2014 a conduit à la fusion de trois entités pour lesquelles le programme 112 a été désigné comme réceptacle des dépenses mutualisées (masse salariale et fonctionnement). Ainsi, l'action 04-02 du programme 112 est désormais l'action support du programme 147 « Politique de la ville ». Cette modification organisationnelle a imposé le retraitement de la LFI par rapport à la comptabilité d'analyse des coûts déterminée en PAP 2014 pour notamment prendre en compte les transferts de crédits opérés au bénéfice du programme 112 (programme support originel de la Délégation interministérielle à l'aménagement du territoire et à l'attractivité régionale) depuis d'autres programmes (programme 124 à partir duquel les fonctions support du Secrétariat général du comité interministériel des villes étaient financées et programme 147 où les fonctions support de l'Agence nationale pour la cohésion sociale et l'égalité des chances émargeaient). Les différents mouvements en LFI sont retracés dans la partie du PAP relative au passage du PLF à la LFI. Ventilation interne
 
@@ -2057,7 +1993,6 @@ S’agissant de l’action 01, l’exécution complète s’établit à 80,9 M�
 S’agissant de l’action 02, l’exécution complète s’établit à 158,3 M€. La consommation a été corrigée de 0,5 M€ portant l’écart à la prévision 2014 à 11 M€. Cet écart provient :
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 Impulsion et coordination de la politique d'aménagement du territoire ANALYSE DES COÛTS Programme n° 112 67 -->
 
 - de la consommation supérieure des crédits directs de 11,5 M€. Ce point est développé dans la partie relative à la justification au premier euro (JPE) ;
 
@@ -2091,14 +2026,12 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 Les coûts directs sont constitués, pour le programme 112, des charges (hors immobilisation), des charges à payer nettes (charges à payer 2014 – charges à payer 2013), des dotations aux amortissements ainsi que des provisions pour charges nettes (provisions 2013 – reprises sur provisions).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 ANALYSE DES COÛTS PLR 2014 -->
 
 En tant qu’action support du programme, l’action 04 recueille l’ensemble des dotations aux amortissements (0,1 M€) ou des dotations aux provisions 2014 (1,2 M€) ainsi que les reprises de 6,9 M€. Les dotations pour provisions recouvrent particulièrement les provisions au titre des comptes épargne-temps. Les charges à payer rattachées à l’exercice 2014 s’élèvent à 6,8 M€. Elles se répartissent entre les dépenses de fonctionnement et les dispositifs portés par le CGET en central (1,3 M€ soit 20 % des charges à payer 2014) et les crédits portés en région (5,5 M€ soit 80 %). Les charges à payer concernent donc en majorité les dispositifs d'intervention du programme 112 pour lesquels une charge a été connue avec certitude à la clôture de l’exercice  2014 mais dont les pièces comptables correspondantes n'ont été reçues qu'en 2015. Les charges à payer 2013 (14,9 M €), qui ont eu un impact en comptabilité générale en 2013 mais pas comptabilité budgétaire en 2014, doivent à l’inverse être retranchées.
 
 Les dépenses d’investissement, si elles ont un impact budgétaire, ne traduisent pas, sur un plan comptable, une consommation de ressources mais un changement de la nature de l’actif (comptabilisation en classe 2). Aucune dépense d’investissement n’a été comptabilisée en 2014 sur le programme 112.
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 162 -->
 
 # Interventions territoriales de l'État
 
@@ -2116,7 +2049,6 @@ Les dépenses d’investissement, si elles ont un impact budgétaire, ne traduis
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Interventions territoriales de l'État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2131,7 +2063,6 @@ Le programme des interventions territoriales de l’État (PITE) est composé de
 - L’action 06 « Plan d’action gouvernemental pour le Marais poitevin » entend préserver le patrimoine naturel en combinant la mise en œuvre d’un site « Natura 2000 » et d’une opération « Grand site de France », la reconquête du label de parc naturel régional (PNR) et le respect de la directive cadre sur l’eau. L’obtention en 2010 du label « Grand site de France » constitue l’une des réussites de ce plan. L’année 2014 a été marquée par la reconquête du label de parc naturel régional – PNR – annoncée au mois de mai, mais également par la consolidation de l’objectif de développement d’une agriculture respectueuse de l’environnement tout en améliorant la gestion hydraulique du marais.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Interventions territoriales de l'État Programme n° 162 71 -->
 
 - L’action 08 « Plan chlordécone en Martinique et en Guadeloupe » vise à répondre aux risques liés à la contamination des sols par ce pesticide. L’année 2014 a permis de valider définitivement la poursuite de l’action avec l’élaboration etla finalisation d’un plan chlordécone III qui se poursuivra jusqu’en 2020. Ce dernier est construit en partenariat avec les collectivités territoriales et intègre une logique à plus long terme de développement durable des territoires. Par ailleurs, la consolidation de la gouvernance du programme se poursuit avec la tenue du Comité national de suivi, mais également de réunions de dialogue de gestion systématiques regroupant d’une part l’ensemble des ministères parties prenantes aux actions du PITE, et d’autre part les services des préfectures de région chargés de leur mise en œuvre.
 
@@ -2156,7 +2087,6 @@ Le programme des interventions territoriales de l’État (PITE) est composé de
 ### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2211,7 +2141,6 @@ Xi  est la valeur observée en année n.
 Indicateur supprimé au PAP 2015
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 73 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2226,7 +2155,6 @@ L’indicateur porte sur la qualité des eaux de surface sur l’ensemble de la 
 Cet indicateur s’attache spécifiquement à rendre compte de la mise en œuvre du plan de lutte contre les algues vertes sur le territoire identifié par le schéma départemental d’aménagement et de gestion des eaux du bassin Loire-Bretagne (SDAGE). Cet indicateur 1.2 a été modifié, dès l’élaboration du PAP 2014, dans un souci de plus grande lisibilité, l’objectif étant de disposer du niveau d’atteinte des objectifs sur l’ensemble des baies algues vertes (initialement pour chacune des huit baies). Son objectif est de mesurer l’atteinte de l’objectif de baisse de la concentration en nitrates dans les cours d’eau fixé par chaque projet de territoire relatif à chacune des baies « algues vertes ». L’année 2013 a été, selon les cas, la première ou la deuxième année de mise en œuvre d’actions concrètes sur le terrain, avec la réalisation des diagnostics dans les exploitations et la signature des chartes individuelles, au travers desquelles les exploitants s’engagent sur des pratiques visant la réduction des fuites azotées. Les bons résultats 2014 viennent conforter l'intérêt et l'efficacité de la mise en œuvre du plan algues vertes.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Assurer une remise à niveau des équipements structurants de la Corse
 
@@ -2261,7 +2189,6 @@ Le suivi de la performance du programme exceptionnel d’investissements (PEI) e
 - Ajaccio Sanguinaires (60 000 eq/hab) - Olmeto littoral (7 500 eq/hab) - Serra di Ferro (6 500 eq/hab) - Bastelicaccia (2 000 eq/hab) et du raccord de Bastia Nord à Bastia Sud (40 000 eq/hab).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 75 -->
 
 ### OBJECTIF N° 3 Préserver la biodiversité, les habitats et le caractère de zone humide du Marais Poitevin
 
@@ -2293,7 +2220,6 @@ Sous-indicateur 2 : Source des données : Directions départementales des territ
 L'action 06 « Plan d'action gouvernemental sur le Marais poitevin » entend préserver le patrimoine naturel du marais en combinant différentes actions et notamment la mise en œuvre du document d’objectifs (DOCOB) du site « Natura 2000 ». L’engagement financier de l’État au travers du programme « Interventions territoriales de l’État » a permis l’obtention du label « Grand site de France » pour ce territoire. L’indicateur retenu porte sur la surface des prairies dans le secteur du Marais poitevin, enjeu principal du « plan Marais poitevin » concerné par la directive européenne au titre de la protection des oiseaux.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### Indicateur 3.1.1
 
@@ -2316,7 +2242,6 @@ L’indicateur « Protection des prairies par le biais d’une contractualisatio
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 77 -->
 
 Commentaires techniques
 
@@ -2337,7 +2262,6 @@ A l’inverse, les plans de surveillance, pris en compte ici, concernent l’ens
 L’objectif principal de cette action consiste à réduire l’exposition des populations de Martinique et de Guadeloupe à la chlordécone. L’atteinte de cet objectif peut être évaluée grâce à l’indicateur relatif au taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance des denrées consommées ou mises sur le marché d’origine végétale, animale, et issues de la production halieutique. Bien que l’ensemble des actions du plan chlordécone concourent à réduire l’exposition des populations, les leviers mobilisés concernent plus directement les mesures de soutien, de structuration et d’encadrement des filières de production locale pour parer à la contamination des denrées produites et mises sur le marché. D’une manière générale, les valeurs de l’indicateur 4.1 sont caractérisées par une forte variabilité interannuelle, liée à un échantillon relativement restreint et à l’impact important que peuvent avoir certaines non-conformités identifiées ponctuellement. Aussi, cet indicateur doit être analysé en termes de tendance, sur plusieurs années. Les données présentées sont relatives à l’ensemble des résultats cumulés de Guadeloupe et de Martinique. Concernant les analyses réalisées sur les végétaux, le taux de non-conformité est en légère baisse par rapport à 2013 (0,5 % en 2014 contre 0,6 % en 2013). Concernant les denrées animales d’origine terrestre, les analyses réalisées confirment les améliorations constantes depuis 2011 avec un taux de non conformité nul pour 2014. Toutefois, le taux de carcasses contaminées mais néanmoins conformes, notamment en Martinique, demeure préoccupant et nécessite le maintien d’un accompagnement des agriculteurs. Enfin, concernant les productions halieutiques, les résultats des analyses de non-conformité réalisées dans le cadre des plans de surveillance ont fortement baissé (4 % en 2014 contre 18,7 % en 2013). Toutefois, les résultats des analyses des plans de contrôle, réalisées sur les espèces à risques, révèle des taux de non-conformité qui restent importants et devront donner lieu à une réflexion en 2015 sur la mise en œuvre des mesures de restrictions dans les zones de pêche.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2384,7 +2308,6 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 79 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2423,7 +2346,6 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p080-t237 pages=80 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2458,7 +2380,6 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 81 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2495,7 +2416,6 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2544,7 +2464,6 @@ Les reports de crédits ouverts par voie de fonds de concours et restés sans em
 Hors fonds de concours, les reports de crédits restés sans emploi fin 2013, à savoir 5 793 040 € en AE et 5 773 988 € en CP, concernent les actions 02, 04 et 08 du programme.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 83 -->
 
 Le programme a également été affecté par une annulation de crédits en cours de gestion 2014, pour un montant de 2 577 981 € en AE et 2 662 049 € en CP dans le cadre de la loi de finances rectificatives n°2014-1655 du 30 décembre 2014.
 
@@ -2599,12 +2518,10 @@ La réserve du programme s'est construite de la manière suivante :
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Après correction des erreurs d’imputation, les crédits transférés à l’établissement public du Marais poitevin s’élèvent à 2 278 230 € en AE et 1 864 784 € en CP, et les crédits transférés aux agences régionales de santé à 550 000 € en AE et 776 000 € en CP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 85 -->
 
 <!-- tableau id=p085-t161 pages=85 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2640,7 +2557,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2677,7 +2593,6 @@ Le montant de consommation d’AE s’élève à 35,3 M€, montant légèrement
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 87 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2714,7 +2629,6 @@ Exécution 2014 : 814 812 € en AE et 801 155 € en CP Ces crédits ont permis
 - Maintien de la pression des contrôles dans les territoires « algues vertes », avec le quart des installations classées contrôlées et environ 15 % des élevages hors ICPE, soit plus de 1 000 contrôles ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - Augmentation des contrôles sur les bassins versants concernés par la disposition 3B1 du schéma départemental de gestion de l’eau relative à l’eutrophisation des plans d’eau ;
 
@@ -2735,7 +2649,6 @@ Exécution 2014 : 35 000 € en AE et 28 278 € en CP Etude et suivi santé env
 Exécution 2014 : 292 751 € en AE et CP Analyse des reliquats d’azote Le plan prévoit la mise en place de campagnes annuelles d’analyses de reliquats d’azote dans les parcelles des exploitants agricoles de l’ensemble des baies « algues vertes » (baie de Saint-Brieuc, de Lieue-de-Grève, de Douarnenez, de Concarneau, de Locquirec, de Guisseny et de la Fresnaye). Les analyses des échantillons prélevés lors de la campagne 2014 sont en cours d’achèvement. Action de communication Les crédits de communication n’ont pas été mobilisés en 2014 dans la mesure où l’année a été consacrée à la mise en œuvre opérationnelle des projets de territoire. En outre, les faibles échouages de l’été n’ont pas nécessité d’action de communication spécifique.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 89 -->
 
 <!-- tableau id=p089-t150 pages=89 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2776,7 +2689,6 @@ Exécution 2014 : 718 525 € en AE et 2 675 386 € en CP Recherche-développem
 - Etude de l’INRA sur la modélisation de trois scénarios d’évolution de la qualité de l’eau pour chaque baie « algues vertes ». Encouragement aux initiatives et aux associations Un engagement pluriannuel et contractuel par tranche annuelle de 90 000 € en AE et CP au bénéfice de l’association « Eaux et rivières en Bretagne » permet l’organisation d’événements et d’animations pour sensibiliser ou former différents publics aux enjeux eau-agriculture en Bretagne. Par ailleurs, une subvention de 20 000 € a été versée à l’association « Nature et culture » pour la rédaction et la production d’un ouvrage à vocation pédagogique sur l’évolution des pratiques agricoles ayant pour objectif de mieux préserver la qualité de l’eau.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Ces crédits ont également permis de financer la mise en place de diagnostics phytosanitaires dans près de 150 exploitations. Cette action engagée en avril 2015 se poursuivra jusqu’à la fin de l’année 2015. Enfin, deux conventions ont été engagées en 2014, avec deux structures coopératives, dans le cadre de l’appel à projets « agroécologie eau ». Mesures agro-environnementales (MAE) dans les bassins versants Les crédits du PITE sont contractualisés pour la mise en œuvre de MAE sur l’enjeu « qualité de l’eau ». Cette contractualisation s’est poursuivie de manière transitoire en 2014, dans l’attente de l’approbation du nouveau programme de développement rural (PDR) de la région Bretagne. AXE 4 : Mettre en œuvre le plan d’urgence « nitrates » sur les neuf bassins versants ayant fait l’objet du contentieux européen au titre de la qualité de l’eau brute Exécution 2014 : 26 297 € en CP Cet axe n’entraine désormais de paiements que pour les opérations de fermeture des points de captage. Le coût global des travaux nécessaires à la fermeture des quatre captages (engagement de la France dans le cadre du contentieux) s’est élevé à près de 30 M€ dont plus de 13 M€ financés dans le cadre du PITE. Les coûts les plus élevés concernent le captage de l’Horn dans le Finistère. Les travaux d’adaptation de l’usine de traitement de l’eau ont été soldés en 2012. Enfin, les travaux et indemnisations d’exploitants agricoles dans le périmètre de protection de la nouvelle prise d’eau sont en cours d’achèvement et ont été couverts à hauteur de 26 297 € en CP en 2014.
 
@@ -2793,7 +2705,6 @@ Exécution 2014 : 6 120 384 € en AE et 5 660 887 € en CP Le plan algues vert
 - mise en œuvre des réformes proposées. Les diagnostics sont réalisés par des structures de conseil avec lesquelles des conventions cadres ont été signées au préalable.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 91 -->
 
 Aide à la coordination générale et à l’animation collective En complément des diagnostics individuels, des actions d’animation collective sont assurées par les porteurs de projets de territoire, les structures animatrices des bassins versants ou par des structures spécialisées dans certains domaines. Il s’agit de diffuser les connaissances sur les bonnes pratiques agronomiques en fonction des modes d’exploitation. Cette animation collective recouvre également les thématiques du foncier et de la valorisation des produits. Aide à la réalisation d’études Cette mesure permet de subventionner des études concernant de nouvelles perspectives d’exploitations, l’amélioration des connaissances en lien avec les fuites d’azote ou encore la valorisation des produits issus de ces territoires. Aide à l’acquisition de connaissances Des projets sont financés dans ce cadre afin, par exemple, de tester des pratiques culturales permettant la diminution des fuites d’azote.
 
@@ -2831,7 +2742,6 @@ Les dépenses de fonctionnement imputées sur l’action 04 résultent d’une e
 Les dépenses d’investissement imputées sur l’action 04 résultent d’une erreur d’imputation et sont reclassées ci-dessous en dépenses d’intervention.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p092-t150 pages=92 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2852,7 +2762,6 @@ Les crédits consacrés au programme exceptionnel d’investissements en faveur 
 - résorber le déficit en services collectifs. Il convient de noter que la répartition prévisionnelle des crédits par axe, dans le cadre du projet annuel de performances, peut être ajustée en cours d’exercice. En effet, les opérations sont programmées en fonction de l’arrivée à maturité des projets. Le montant global des opérations prévu pour chaque axe et pour chaque mesure est toutefois fixé par les conventions d’application du PEI et constitue une référence pour l’affectation des crédits sur toute la durée du PEI.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 93 -->
 
 Le détail des réalisations de l’année 2014 se répartit comme suit :
 
@@ -2884,7 +2793,6 @@ Les principales opérations engagées en 2014 sur cet axe ont concerné : L’ea
 - Alimentation en eau brute du plateau de Cauria (Office d'équipement hydraulique de Corse) : 1 124 420 € - Travaux de sécurisation du barrage d'Alesani (Office d'équipement hydraulique de Corse) : 478 301 € - Recalibrage du ruisseau de Guadello : 425 902 € - Réfection totale du réseau de distribution d’eau potable de la commune d’Ucciani : 160 734 €.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 AXE 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire Exécution 2014 : 5 961 454 € en AE et 27 682 064 € en CP
 
@@ -2909,7 +2817,6 @@ Les principales opérations engagées en 2014 sur cet axe ont concerné : -Le gr
 - Le groupement d'intérêt public pour la reconstitution des titres de propriété en Corse : 1 385 820 € - La déviation de Propriano sur la R.N 196 (Collectivité territoriale de Corse) : 1 415 793 € - La mise à 2x2 voies entre Borgo et Vescovato (Collectivité territoriale de Corse) : 1 338 404 € - La mise à 2x2 voies entre Borgo et Vescovato (chaussées) : 2 034 155 € - Les travaux d'aménagement et de mise en sécurité entre Pk 102.800 et 116.400 entre Ghisoni et Vivario par le (Département de la Haute-Corse) : 1 639 396 € - Aménagement et mise en sécurité Pk 33.420 à Pk 49.050 entre Centuri et Macinaggio (Département de la Haute-Corse) : 723 660 € - Aménagement entre les Pk 116.020 et Pk 135.185 Cervione - Valle d'Alesani (RD 71) (Département de la Haute-Corse) : 1 714 051 € - La reconstruction du pont du Liamone (Département de la Corse-du-Sud) : 2 164 171 € - RD 420 - Calibrage et rectification de tracé entre le PR32.400 et le PR 35.130. Mise en sécurité et réfection de la voirie jusqu'au col de Saint Eustache (Département de la Corse-du-Sud) : 968 895 € - RD 420 - Aménagement de la traversée de Petreto - PR 38.215 à PR 40.455 (Département de la Corse-du-Sud) : 1 028 143 € - La réhabilitation du môle des Capucins et du môle des trois Marie (Collectivité territoriale de Corse) : 857 337 €.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 95 -->
 
 ### AXE 3 : Résorber le déficit en services collectifs
 
@@ -2948,7 +2855,6 @@ Les principaux paiements intervenus en 2014 sur cet axe ont concerné :
 Après correction des erreurs d’imputation et des retraits d’engagements antérieurs, la consommation sur cette action s’élève à 4 409 462 € en AE et 4 035 559 € en CP.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3000,7 +2906,6 @@ Exécution 2014 : 1 075 000 € en AE et 1 996 539 € en CP Dans le cadre de ce
 - améliore l’état quantitatif des masses d’eau en assurant si besoin la maîtrise d’ouvrage de certains aménagements tels que les retenues de substitution.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 97 -->
 
 Au total, 1 M€ en AE et 1 687 824 € en CP ont été versé à l’EPMP au titre de cet axe. Celui-ci a financé, en 2014, 12 dossiers présentés par 6 porteurs de projets différents pour un montant programmé de 1 241 498 €. En marge des nouvelles mesures mises en œuvre par l’EPMP pour la gestion de l‘eau, d’autres travaux ont été entrepris sur cet axe en 2014, notamment la création de retenues dans le bassin Roulière (75 000 € en AE) mais également des travaux de restauration des portes de la mer, de rénovation du canal du Marans, d’entretien et de rénovation des canaux du Marais poitevin (308 715 € en CP).
 
@@ -3019,7 +2924,6 @@ Exécution 2014 : 1 951 624 € en AE et 735 730 € en CP Pour tous les sites �
 Exécution 2014 : 478 145 € en AE et 368 167 € en CP
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Une nouvelle convention de 2 ans a été signée fin 2012 entre l’Etat, le parc interrégional du Marais poitevin et les collectivités (Conseil général et Conseil régional) pour accompagner financièrement la mise en œuvre de l’opération « Grand Site de France » (OGS). Le programme 162 a été mobilisé dans ce cadre en 2014. L’OGS a pour objectif de permettre la finalisation de la reconquête paysagère du site classé du Marais poitevin reconnu Grand site de France. Les opérations financées visent à renforcer le lien à l’eau des villages du marais, en réhabilitant les ports, les quais et les cales à bateaux. Ces opérations structurent le paysage rural tout en favorisant la batellerie (plus de 400 emplois saisonniers et 50 permanents directs). Par ailleurs, l’année 2014 a été marquée par la signature du décret n°2014-505 du 20 mai 2014 portant classement du parc naturel régional (PNR) du Marais poitevin. Cette labellisation répond aux objectifs du plan gouvernemental permettant à l’Etat et aux collectivités territoriales d’inscrire le développement durable de ce territoire dans un projet commun de charte. A ce titre, une dotation de 100 000 € en AE et CP a été versée au Parc interrégional du Marais poitevin dans le cadre du fonctionnement du PNR.
 
@@ -3051,7 +2955,6 @@ Après correction des erreurs d’imputation, les dépenses de fonctionnement s�
 Exécution 2014 : 698 650 € en AE et 297 204 € en CP Faciliter une stratégie de développement durable dans un environnement contaminé par la chlordécone (376 909 € en AE et 51 822 € en CP) Ces crédits ont permis de poursuivre la démarche de concertation entre l’Etat et les acteurs locaux en Martinique en vue d’étudier la faisabilité de la mise en œuvre de la charte élaborée en 2012 et 2013. Ils ont également permis de démarrer ce travail d’élaboration d’un diagnostic partagé par tous en Guadeloupe, et qui devrait aboutir à la rédaction d’une charte de développement durable.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 99 -->
 
 Améliorer la cartographie (301 741 € en AE et 170 022 € en CP) Ces crédits ont permis de lancer une procédure d’amélioration de la cartographie existante, en favorisant la représentation à la parcelle et en s'appuyant sur des campagnes de mesures complémentaires, dans un objectif de mise à disposition de ces cartes à la population. Assurer l’information de la population (20 000 € en AE et 18 329 € en CP) Cette action a pour objectif de faire connaître le plan et ses actions à la population et d’en assurer une meilleure compréhension du grand public.
 
@@ -3091,7 +2994,6 @@ Après correction des erreurs d’imputation, les dépenses d’intervention s�
 Exécution 2014 : 944 227 € en AE et 765 859 € en CP Les crédits d’intervention de l’axe 1 ont permis de poursuivre l’information et l’accompagnement des auto-consommateurs de denrées végétales et animales afin de réduire les risques d’exposition à la chlordécone. Ce travail d’accompagnement et d’information a concerné à la fois les utilisateurs de denrées issues des jardins familiaux, mais également les consommateurs de denrées issues de la pêche et de la chasse.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 AXE 2 : Favoriser une approche de prévention du risque sanitaire et de protection des populations Exécution 2014 : 422 183 € en CP
 

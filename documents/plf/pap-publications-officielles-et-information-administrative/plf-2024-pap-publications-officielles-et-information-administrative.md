@@ -112,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Publications officielles et information administrative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -137,7 +136,6 @@ Pour 2024, le projet de budget de la DILA diminue de plus 1 M€ HCAS par rappo
 Depuis 2021, le secrétariat général du Gouvernement et la DILA sont engagés dans un vaste programme de modernisation de la chaîne de production des normes françaises (lois, décrets, arrêtés…), de leur rédaction au sein des ministères jusqu’à leur publication au Journal Officiel. Ce programme combine rénovation des outils existants, création de nouvelles applications, évolution des métiers et simplification des pratiques de rédaction en lien avec l’ensemble des acteurs concernés (Conseil d’État, Assemblée nationale, Sénat...). Ce programme, nommé NOPN pour « nouveaux outils de production normative », embarque l’intégralité des applications régaliennes. Compte tenu de l’avancée des projets applicatifs, organisationnels et juridiques, le montant global est révisé à 15 M€ pour faire face à des besoins supplémentaires qui n’avaient pas été identifiés initialement ainsi qu’à l’augmentation du coût des prestations.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Publications officielles et information administrative Présentation stratégique de la mission Mission 9 -->
 
 La DILA poursuit la modernisation de sa mission de renseignement administratif multicanal afin d’améliorer de manière continue la qualité du service rendu. Les évolutions du site service-public.fr (SP) - une nouvelle version ayant été déployée en 2022 – et du site entreprendre.service-public.fr – créé en 2022 - sont programmées. Dans un souci de développer des services en ligne pour les usagers, de nouvelles démarches seront proposées. L’activité de renseignement par messagerie sur le site SP sera refondue afin d’améliorer la relation usagers. Le niveau 1 (traitement des messages appelant des réponses simples), externalisé, sera étendu afin de permettre aux agents de la DILA qui interviennent en niveau 2, de se consacrer aux questions les plus complexes.
 
@@ -154,7 +152,6 @@ Compte tenu de ces éléments, le BAPOIA présente un solde budgétaire positif 
 Les objectifs et indicateurs de performance de la mission n’ont pas évolué par rapport au PLF pour 2023.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -195,7 +192,6 @@ Service-public.fr, le site officiel de l’administration française, vise à fa
 ##### Le site continue d’évoluer à la hausse en 2023 mais désormais dans une moindre mesure avec une progression plus proche des 4 % (tendance à fin juin). Les perspectives pour 2023, 2024 et 2025 tiennent compte de cette
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Publications officielles et information administrative Présentation stratégique de la mission Mission 11 -->
 
 évolution même si des actions vont être menées pour diversifier les sources de trafic et mieux faire connaître la marque pour créer des habitudes de navigation plus fortes.
 
@@ -218,7 +214,6 @@ Pour continuer à augmenter l’audience du site, les quatre axes identifiés ci
 4 – l’offre régulière de nouveaux services, tels que des parcours guidés, de nouveaux simulateurs de calcul, la mise en relation possible avec un agent du « 3939 Allô service public », de nouvelles démarches en ligne (service d’interrogation des fourrières, prise de rendez-vous dans les commissariats, etc.) et un meilleur accompagnement des usagers sur les démarches : travail sur l’accessibilité et les FAQ ; ajouts de blocs « qui peut m’aider » ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission Présentation stratégique de la mission PLF 2024 -->
 
 personnalisation des messages automatiques en donnant des infos sur le service instructeur et les étapes suivantes ; information en temps réel sur les dysfonctionnements des démarches opérées par la DILA.
 
@@ -237,7 +232,6 @@ L’intégration progressive des différentes améliorations du site service-pub
 En complément du baromètre de satisfaction annuel, un système de notation sur chaque fiche permet d’évaluer en continu la satisfaction des usagers sur la clarté de l’information administrative pour cibler au mieux les améliorations éditoriales.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Publications officielles et information administrative Présentation stratégique de la mission Mission 13 -->
 
 ##### Indicateur 1.2 : Diffusion de la norme juridique
 
@@ -287,7 +281,6 @@ Il est prévu de créer des liens depuis Légifrance vers service-public d’ici
 Les travaux d’optimisation de Légifrance et la veille du bon maintien du référencement du site dans les moteurs de recherche devraient permettre de confirmer une croissance de l’audience.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission Présentation stratégique de la mission PLF 2024 -->
 
 Pour répondre au mieux aux attentes des utilisateurs, la consultation d’un panel d’utilisateurs et une enquête en ligne permettent d’évaluer le niveau de satisfaction des usagers et de définir les priorités sur les évolutions fonctionnelles du site.
 
@@ -325,7 +318,6 @@ Depuis le lancement de sa version rénovée en novembre 2019, le site a vu son a
 L’année 2021 a vu l’audience du site progresser de +28 %, grâce notamment aux élections départementales et régionales, à l’actualité sur la crise sanitaire et à l’élection présidentielle de 2022 qui a été traitée dès septembre 2021. En 2022, l’audience a poursuivi sa progression (+23 %), portée notamment par l’élection présidentielle et les élections législatives. Ces évolutions ont été possibles grâce à un travail très important sur le référencement, récompensé par trois prix.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Publications officielles et information administrative Présentation stratégique de la mission Mission 15 -->
 
 2023 étant une année sans élection directe, le nombre de visites marque un recul de 10 % à fin juin par rapport à la même période en 2022. Les sujets de l’actualité politique, notamment la réforme des retraites, ont certes permis de limiter cette baisse, mais les cibles d’audience nécessitent d’être revues à la baisse. En effet, l’année 2023 sera une année de stabilisation et de mise à niveau des outils techniques du site.
 
@@ -346,7 +338,6 @@ La promotion croisée La Documentation française / Vie publique avec l’intég
 Cependant, la fréquentation des pages consacrées aux publications de la marque La Documentation française est corrélée à celle du site ; c’est pourquoi les cibles de fréquentation sont également revues à la baisse.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission Présentation budgétaire PLF 2024 -->
 
 ## Présentation budgétaire
 
@@ -382,7 +373,6 @@ Cependant, la fréquentation des pages consacrées aux publications de la marque
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Publications officielles et information administrative Évaluation des recettes Mission 17 -->
 
 <!-- tableau id=p017-t183 pages=17 -->
 - **Titre** : Évaluation des recettes d'activité
@@ -429,7 +419,6 @@ Les recettes budgétaires du budget annexe « des publications officielles et i
 Au 31 juillet 2023, le montant total des recettes encaissées du BAPOIA s’établit à hauteur de 102 M€ et présente une baisse de 6 % (soit – 6,8 M€) par rapport au niveau observé au 31 juillet 2022 (108,8 M€). Cette baisse est principalement liée aux difficultés rencontrées pour la publication des annonces légales au BODACC depuis le 1er janvier 2023 par le Guichet unique des formalités d’entreprises (GUFE), qui a vocation à devenir l’interlocuteur unique et obligatoire, aux termes de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises (loi PACTE), de toutes les entreprises qui souhaitent accomplir des formalités juridiques légales.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission Évaluation des recettes PLF 2024 -->
 
 ##### Les recettes d’annonces légales
 
@@ -456,7 +445,6 @@ La prévision d’évolution du montant des recettes d’annonces légales publi
 Avec un montant global s’élevant à hauteur de 163,9 M€, la prévision des recettes d’annonces inscrite au PLF 2024 est stable par rapport à la prévision établie en LFI 2023. Elle demeure toutefois très prudente et tient compte de la difficulté à anticiper l’évolution des encaissements du BODACC et du niveau de l’inflation qui reste relativement élevé malgré le ralentissement constaté par l’Institut national de la statistique et des études économiques (Insee) et fait peser de nombreuses incertitudes sur le comportement des annonceurs publics.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Publications officielles et information administrative Évaluation des recettes Mission 19 -->
 
 ##### Les recettes hors annonces
 
@@ -483,7 +471,6 @@ Les recettes hors annonces sont estimées à 3,4 M€ en 2024. Cette évaluatio
 En conclusion, le niveau prévisionnel des recettes budgétaires retenu pour 2024 s’élève à 167,3 M€, stable par rapport à la prévision établie en 2023. En 2025, elle est réévaluée à 169,2 M€ (+1 %) sous l’effet de la hausse des encaissements au BOAMP liée au cycle électoral.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Publications officielles et information administrative Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -511,7 +498,6 @@ En conclusion, le niveau prévisionnel des recettes budgétaires retenu pour 202
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Publications officielles et information administrative Mission 21 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -571,7 +557,6 @@ En conclusion, le niveau prévisionnel des recettes budgétaires retenu pour 202
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -608,7 +593,6 @@ La trajectoire 2024-2026 du programme 623 évolue à la baisse de 3,2 M€ en C
 Lancé en 2021 par le secrétariat général du Gouvernement (SGG) et la DILA, le programme relatif aux « nouveaux outils de production normative » (NOPN) constitue le projet prioritaire de ce plan stratégique. Ce projet complexe combine une rénovation des outils existants et la création de nouvelles applications innovantes comprenant une solution d’aide à la consolidation par l’intelligence artificielle (THEIA). Ainsi l’application SOLON (système d’organisation en ligne des opérations normatives), déployée depuis plus de 15 ans et utilisée par l’ensemble des acteurs (ministères, Parlement, Conseil d’État), fait l’objet d’importantes évolutions pour devenir le cœur de la future chaîne applicative. L’éditeur légistique, EDILE, outil innovant qui doit simplifier la vie des rédacteurs en réduisant les opérations de pure forme pour leur permettre de se consacrer exclusivement au travail de fond est quant à lui en cours de développement et sera expérimenté auprès de quelques directions pilotes d’ici la fin de l’année 2023. Enfin, les bases de données juridiques (BDJ) qui alimentent notamment le site Légifrance posent, en raison de leur ancienneté, des problèmes de sécurité et d’évolution. Leur remplacement, inéluctable, bénéficiera à tous : aux usagers (citoyens, professionnels) comme aux utilisateurs des données (autres administrations, legal tech…).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Édition et diffusion Programme n° 623 25 -->
 
 Le coût de ce programme, est désormais estimé à 15 M€, soit 5 M€ d’AE nouvelles en 2024. La complexité et le caractère innovant de ce programme ainsi que de nouvelles montées de version techniques sur la période ont conduit à revoir son périmètre et son estimation financière.
 
@@ -631,7 +615,6 @@ Enfin, conformément aux orientations du plan stratégique, la rotative a été 
 Soucieuse de réduire l’impact environnemental de ses activités de production, la DILA met en œuvre des actions concrètes. Administration fortement numérique, elle développe une réflexion sur l’écoconception qui s’inscrit dans le cadre de la loi du 15 novembre 2021 visant à réduire l’empreinte environnementale du numérique en
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 Présentation stratégique PLF 2024 -->
 
 France et travaille notamment à la formation de ses agents à l’écoconception, l’optimisation des parcours utilisateurs sur les sites internet et le développement de la lutte contre l’obsolescence programmée des matériels informatiques et d’impression.
 
@@ -648,7 +631,6 @@ Les objectifs et indicateurs de performance du programme 623 n’ont pas évolu�
 ##### INDICATEUR 1.3 : Améliorer la productivité et réduire l'impact environnemental
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Édition et diffusion Programme n° 623 27 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -671,7 +653,6 @@ En termes de continuité d’activité, des actions ont été engagées pour sé
 Pour favoriser l’accès aux données (le Journal officiel étant totalement numérique depuis le 1er janvier 2016), l’intégralité des textes est accessible sur le site legifrance.gouv.fr. Ce site propose, outre le téléchargement du Journal officiel électronique authentifié et l’accès unitaire aux textes qui le composent, l’abonnement à un sommaire interactif, transmis par mail à chaque parution avec l’ensemble des références des textes de la parution du JO du jour. Un site de secours permet de sécuriser la publication du Journal officiel et l’accès aux codes en cas d’incident majeur sur Légifrance.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### Indicateur 1.3 : « Améliorer la productivité et réduire l’impact environnemental »
 
@@ -717,7 +698,6 @@ La cible actualisée 2023 du nombre de visites sur le site est de 3,5 millions e
 Après une période de stabilisation du nombre de visites autour de 3 millions par an, la crise sanitaire et le recueil du consentement imposé par le RGPD ont eu un impact négatif sur la fréquentation du site en 2021 et sur le premier semestre 2022. En effet, l’obligation imposée par la CNIL de laisser à chaque utilisateur la possibilité de refuser ou d’accepter les cookies depuis le mois d’avril 2021 a eu un impact sur la comptabilisation des visites du site BOAMP.fr. Seuls les visiteurs ayant validé les cookies ont été recensés par l’outil de suivi des statistiques. Cependant, une nouvelle version du site a été mise en service le 5 juillet 2022, qui permet désormais de comptabiliser toutes les visites.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Édition et diffusion Programme n° 623 29 -->
 
 La modernisation du site BOAMP.fr a permis d’améliorer l’ergonomie et de faciliter la réutilisation des données économiques grâce aux interfaces de programmation applicative (API). De la simple recherche à l’analyse, les nouvelles fonctionnalités ont été pensées pour simplifier chaque utilisation, tout en assurant la protection des données des entreprises. Le site modernisé intègre de nouveaux critères de recherche pour accéder directement aux marchés de fournitures, services ou travaux. Des filtres offrent la possibilité d’affiner les recherches.
 
@@ -758,7 +738,6 @@ Précisions méthodologiques
 Source des données : le nombre de rectificatifs publiés au Journal officiel imputables à la DILA est recensé en interne par l’équipe de la rédaction du JO.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 Objectifs et indicateurs de performance PLF 2024 -->
 
 Mode de calcul : le nombre de rectificatifs publiés au Journal officiel imputables à la DILA fait l’objet d’un décompte manuel journalier au sein de la DILA.
 
@@ -785,7 +764,6 @@ Par ailleurs, une attention particulière restera portée au niveau de l’équi
 Pour favoriser l’appropriation de ces actions qualité par les agents, les indicateurs internes de suivi de traitement (informations sur les intervenants, indicateurs sur la « sensibilité » des textes…) et le bilan qualité leur sont présentés au cours de réunions semestrielles.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Édition et diffusion Programme n° 623 31 -->
 
 #### INDICATEUR
 
@@ -822,7 +800,6 @@ Sur les prochaines années, une attention particulière sera apportée pour réd
 Afin de réduire l’impact environnemental lié à l’utilisation du papier, une filière de recyclage est en place et la DILA est labellisée « Imprim’Vert » pour le recyclage de ses déchets industriels et « PEFC » pour la traçabilité des fibres utilisées (recyclées ou vierges). Les fibres de papier sont ainsi recyclées entre cinq et huit fois.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -855,7 +832,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Édition et diffusion Programme n° 623 33 -->
 
 <!-- tableau id=p033-t227 pages=33 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -896,7 +872,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -913,7 +888,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Édition et diffusion Programme n° 623 35 -->
 
 ### Dépenses pluriannuelles
 
@@ -968,7 +942,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 Lancé en janvier 2021 par le secrétariat général du Gouvernement (SGG) et la direction de l’information légale et administrative (DILA), le programme « nouveaux outils de production normative » (NOPN) vise à la transformation numérique de la chaîne de production des normes françaises, en combinant la modernisation des outils, l’évolution des métiers et la simplification des pratiques de rédaction en lien avec l’ensemble des acteurs concernés (ministères, Conseil d’État, Assemblée nationale, Sénat…).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2024 -->
 
 Les gains recherchés sont de :
 
@@ -999,7 +972,6 @@ Outre l’évolution des applications existantes, le programme prévoit notammen
 - L’amélioration des capacités de pilotage et de suivi statistique de l’activité normative.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Édition et diffusion Programme n° 623 37 -->
 
 Le programme s’inscrit dans les dernières exigences en matière de sécurité des systèmes d’information, de protection des données personnelles, d’ouverture des données ainsi que des codes sources.
 
@@ -1036,7 +1008,6 @@ L’étude de rentabilité de la MAREVA fait état de gains sur les coûts de fo
 Ainsi les investissements directs dans le cadre du programme remplaceront des coûts récurrents permettant le fonctionnement de la chaîne, ces deux postes de dépenses étant de nature à se compenser largement. En conséquence, au-delà de cet aspect compensatoire, il n’a pas été prévu de gain lié aux seules évolutions SI (application et infrastructure).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2024 -->
 
 ##### Gains sur la charge de travail
 
@@ -1053,7 +1024,6 @@ L’effet cumulé des espérances de gains directs et indirects, excluant les ga
 Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de la charge de travail au sein de l’administration, le gain réel en termes d’ ETP sera difficile à contrôler.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Édition et diffusion Programme n° 623 39 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1090,7 +1060,6 @@ En fonctionnement, la majorité des engagements pluriannuels concernent le domai
 Concernant les investissements, l’échéancier tient compte de l’évolution du projet relatif aux « Nouveaux outils de production normative » (NOPN). Un complément de 5 M€ est prévu en 2024 pour couvrir des besoins supplémentaires. L’échéancier de CP de ce projet s’étale jusque 2027 avec une prévision de paiements à hauteur de 3,6 M€ en 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1141,7 +1110,6 @@ Ils portent principalement sur la maintenance et les coûts de support :
 - des bases de données juridiques ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Édition et diffusion Programme n° 623 41 -->
 
 - des application SOLON (système d’organisation en ligne des opérations normatives), STILA (solution de traitement de l’information légale et administrative), SIGNALE (système interministériel de gestion des amendements législatifs) qui permet le suivi des amendements pendant les débats parlementaires ;
 
@@ -1176,7 +1144,6 @@ Les crédits afférents aux projets d’investissement rattachés à l’activit
 - les évolutions de l’application de dépôt d’annonces E-balo, de dépôt des comptes des associations, de dépôt des comptes de syndicats et de successions budgétées à hauteur de 250 000 € en AE et CP ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2024 -->
 
 - dans le domaine de la transparence économique et financière, des travaux d’évolution du BOAMP sont prévus pour 150 000 € en AE et CP. Après la refonte des sites économiques en 2022, dont le site internet boamp.fr, c’est un autre pan de la chaîne des marchés publics qui est en cours de modernisation avec le remplacement de l’application BoampWeb qui constitue le back office de Boamp.fr par une nouvelle application « PIAMP » pour Plateforme d’intégration des avis de marchés publics. Ces travaux doivent assurer la continuité de la diffusion des avis de marchés publics dans le contexte du passage à de nouveaux formulaires européens, prévue à ce stade en octobre 2023, et garantir le maintien des recettes de la DILA, le BOAMP avec 70,2 millions d’euros de chiffre d’affaires en 2022 représentant 36 % des recettes totales du budget annexe ;
 
@@ -1217,7 +1184,6 @@ Les dépenses relatives aux services de transport de données, estimées à 340�
 Les crédits dévolus aux coûts des services de sécurité informatique sont prévus à hauteur de 631 000 € en AE et CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Édition et diffusion Programme n° 623 43 -->
 
 ###### 5°) Postes de travail
 
@@ -1258,7 +1224,6 @@ Les crédits alloués aux dépenses de sécurité opérationnelle s’élèvent 
 - de développement de logiciels (achat de logiciels de sécurité, audits et tests).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2024 -->
 
 ##### Justification des crédits d’investissement
 
@@ -1301,7 +1266,6 @@ L’action 2 « information administrative et vie publique » du programme 623
 Depuis 2022, elle est scindée en deux sous-actions, l’une relative à l’information administrative, l’autre portant sur l’édition publique, les publications et l’imprimerie. Afin d’assurer une bonne lisibilité des crédits alloués aux missions de la DILA, les crédits sont justifiés par sous-action, titre et activité budgétaire.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Édition et diffusion Programme n° 623 45 -->
 
 <!-- tableau id=p045-t175 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1341,7 +1305,6 @@ Estimées au total à 1 238 000 € en AE et en CP, ces dépenses regroupent 
 - la gestion des courriels qui porte sur le financement du service de renseignement des usagers par messagerie sur le site « service-public.fr » et le traitement des courriels pour une prévision de 500 000 € en AE et en CP. Cette dépense augmente par rapport au PLF 2023 en raison de l’évolution du dispositif qui se justifie par le nombre croissant de messages à traiter, conséquence de la fréquentation en hausse du site. Dans le cadre du renouvellement du marché, le niveau 1 de réponse, externalisé, sera étendu aux messages de renseignement administratif pour les professionnels et aux messages relevant du support technique des démarches opérées par la DILA sur « service-public.fr ». Cet élargissement permettra une meilleure gestion de la relation usagers avec un plus grand nombre de questions traitées directement par le prestataire et la possibilité pour les agents de la DILA, qui assure le niveau 2 de réponse, de prendre en charge les messages les plus complexes.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2024 -->
 
 - le service de renseignement par téléphone pour un coût de 243 200 € en AE et en CP afin de couvrir les dépenses informatiques externalisées dédiées au renseignement par téléphone (hébergement, gouvernance, communication) ;
 
@@ -1374,7 +1337,6 @@ L’ensemble de ces crédits permettra de développer de nouveaux services et fo
 Les crédits de la sous-action 2 « édition publique, publications et imprimerie » s’élèvent à 6 278 017 € en AE et 5 668 016 € en CP et se répartissent entre les dépenses de fonctionnement (titre 3) à hauteur de 4 228 017 € en AE et 4 318 016 € en CP et les dépenses d’investissement à hauteur de 2 050 000 € en AE et 1 350 000 € en CP. Ils financent l’accès des citoyens à la vie publique et au débat public au travers des travaux d’édition en compte propre et en compte de tiers, pour des contenus au format numérique ou papier, les contenus numériques du site « vie-publique.fr » ou encore les travaux d’imprimerie.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Édition et diffusion Programme n° 623 47 -->
 
 ##### Justification des crédits de fonctionnement
 
@@ -1419,7 +1381,6 @@ Le montant global des crédits d’investissement imputés sur la sous-action 2 
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1452,7 +1413,6 @@ Enfin, conformément à la circulaire de la Première ministre en date du 10 mar
 S’agissant des crédits hors titre 2, la trajectoire révisée est marquée par le lancement d’importants travaux – 10,1 M€ de CP sur la période dont 4,6 M€ en 2025 - réalisés dans le cadre du schéma directeur immobilier élaboré en 2021 et mis en œuvre depuis 2022. Des travaux lourds seront engagés en 2024 pour rénover le dernier étage de la DILA qui abrite notamment les locaux sociaux et de restauration (env. 2000 m²) à hauteur de 5,4 M€. De plus, plusieurs actions concourant à l’amélioration de la performance énergétique et à la réduction des consommations d’énergies ont été initiées au second semestre 2022 et se poursuivront jusqu’en 2026. Ces travaux portent sur des opérations variées telles que le changement de menuiseries extérieures lors de phases de rénovation des locaux, le changement des appareils d’éclairage sur l’ensemble du site et leur gestion à travers le remplacement des anciens luminaires par des technologies LED ou l’optimisation de la gestion des points lumineux (régulation par détection de présence et de luminosité dans les circulations et les sanitaires). Pour terminer, la DILA s’est engagée en 2023 dans un programme de modernisation de ses installations, à hauteur de 1,2 M€, visant à établir un plan de comptage des consommations électriques, de chauffage et de climatisation. Ce projet permettra de distinguer les consommations en fonction des activités, d’installer des points de mesure de température, de réguler le chauffage par aile et par niveau de bâtiment et de transmettre l’ensemble des données au système de gestion technique des bâtiments qui sera modernisé, synthétisera les informations et permettra de disposer d’une gestion centralisée des installations. L’ensemble de ces projets s’inscrivent dans le cadre du décret dit « tertiaire » du 23 juillet 2019 relatif aux obligations d’actions de réduction de la consommation d’énergie finale dans des bâtiments à usage tertiaire et du décret dit « BACS » du 20 juillet 2020 relatif au système d’automatisation et de contrôle des bâtiments non résidentiels et à la régulation automatique de la chaleur. Ces actions relèvent également de préconisations issues du bilan carbone 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Pilotage et ressources humaines Programme n° 624 51 -->
 
 La DILA poursuit son objectif de rationalisation des espaces et les investissements lourds programmés permettront de faire des économies sur les crédits de fonctionnement. En effet, ils permettront le rapatriement, dans les locaux de Desaix, d’un service hébergé au Centre de gouvernement situé avenue de Ségur pour lequel la DILA paie un loyer et des charges. La restitution des locaux devrait générer une économie de l’ordre de 0,6 M€ à partir de 2026.
 
@@ -1469,7 +1429,6 @@ Les indicateurs et objectifs de ce programme concernent l’optimisation des fon
 ##### INDICATEUR 1.1 : Efficience de la gestion immobilière
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1506,7 +1465,6 @@ En 2022, c’est le département des affaires financières qui a rejoint le site
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Pilotage et ressources humaines Programme n° 624 53 -->
 
 Précisions méthodologiques
 
@@ -1527,7 +1485,6 @@ La DILA prévoit également de rénover à l’horizon 2025 le 6e étage du bât
 Ces travaux s’étaleront sur plusieurs années et devraient permettre à horizon 2026 de restituer à la DSAF tous les locaux encore loués actuellement sur le site de « Ségur ». L’impact sur le ratio de la gestion immobilière se fera ressentir positivement à terme sans se réduire de manière importante en raison de la baisse régulière des effectifs de la DILA.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1564,7 +1521,6 @@ Ces travaux s’étaleront sur plusieurs années et devraient permettre à horiz
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Pilotage et ressources humaines Programme n° 624 55 -->
 
 <!-- tableau id=p055-t227 pages=55 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1615,7 +1571,6 @@ Ces travaux s’étaleront sur plusieurs années et devraient permettre à horiz
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1656,7 +1611,6 @@ Le plafond d’emplois pour 2024 de la direction de l’information légale et a
 - du schéma d’emplois 2024 de -15 ETPT.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Pilotage et ressources humaines Programme n° 624 57 -->
 
 <!-- tableau id=p057-t151 pages=57 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1710,7 +1664,6 @@ Une estimation précise du nombre de départs annuels via ce dispositif est alé
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p058-t164 pages=58 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1757,7 +1710,6 @@ Une estimation précise du nombre de départs annuels via ce dispositif est alé
 Les prestations sociales et allocations diverses prévues en 2024 portent sur la participation au financement de la caisse de pensions et le régime complémentaire des cadres pour 14 562 915 €. Les autres prestations sociales et allocations diverses se chiffrent à 7 143 092 €.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Pilotage et ressources humaines Programme n° 624 59 -->
 
 <!-- tableau id=p059-t151 pages=59 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1819,7 +1771,6 @@ La ligne « Autres variations » s’élève à 1 351 616 € répartie com
 50 % au 1er septembre 2023 (effet report 2024).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2024 -->
 
 ###### Glissement, vieillesse-technicité
 
@@ -1862,7 +1813,6 @@ La mise en œuvre des mesures interministérielles et le calendrier afférent se
 - 1er janvier 2024 : injection de 5 points pour tous les agents de droit public.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Pilotage et ressources humaines Programme n° 624 61 -->
 
 <!-- tableau id=p061-t136 pages=61 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1909,7 +1859,6 @@ Certaines dépenses de santé (visites médicales, soins…) sont prises en char
 Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emploi relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA sont estimés à 3 000 € en AE et en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1946,14 +1895,12 @@ Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emplo
 Le programme 624 regroupe les activités dites « supports » de la DILA, les dépenses de personnel et le coût des prestations assurées par la SACI-JO (action 4 du programme). Ce programme présente peu d’engagements pluriannuels, la grande majorité des AE sont soldées dans l’année. Les dépenses relatives à la SACI-JO sont en effet engagées et payées dans l’année. Ainsi, 83 % des AE nouvelles devraient être couvertes par des paiements en 2024.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Pilotage et ressources humaines Programme n° 624 63 -->
 
 Ce taux de couverture de CP diminue par rapport aux années précédentes (91 % en 2023) en raison de la mise en œuvre de grands projets de travaux immobiliers destinés notamment à la rénovation énergétique des bâtiments et à la mise aux normes sécurité incendie. En effet, une tranche fonctionnelle d’un montant de 5,4 M€ sera ouverte pour couvrir les besoins en AE du projet de rénovation des locaux des 5e et 6e étages du bâtiment des ateliers. Les paiements sont estimés à 2 M€ en 2024. De plus la mise en œuvre des dispositions du décret du 23 juillet 2019 relatif aux obligations d’actions de réduction de la consommation d’énergie finale dans des bâtiments à usage tertiaire est programmée sur deux années avec près de 1 M€ en AE et 0,4 M€ de CP en 2024.
 
 Enfin, les CP 2024 demandés pour couvrir des AE antérieures à 2024 serviront principalement aux paiements des engagements pluriannuels sur marchés relatifs à certaines prestations de gestion du parc ainsi que les conventions d’apprentissage.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1997,7 +1944,6 @@ Les crédits destinés au financement des coûts d’occupation sont en diminu
 - d’assurer le remboursement, dans le cadre de la convention signée avec la Direction des services administratifs et financiers (DSAF), du loyer et des charges locatives afférentes pour l’occupation de surfaces de bureaux au sein du Centre de Gouvernement situé au 20 avenue de Ségur évalué à 1 133 600 € en AE et en CP ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Pilotage et ressources humaines Programme n° 624 65 -->
 
 - de payer les dépenses de gestion immobilière du site de l’arsenal de Metz confiée à l’agence de l’immobilier de l’État (AGILE) à hauteur de 151 200 € en AE et en CP ;
 
@@ -2030,7 +1976,6 @@ Les crédits budgétés pour les dépenses dédiées à l’entretien lourd pou
 Les frais de réceptions évalués à 26 000 € en AE et en CP sont destinés à financer les prestations de traiteur (plats cuisinés, buffets…), l’achat des boissons et de produits d’épicerie.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2024 -->
 
 ##### 2) Les dépenses de pilotage et de gestion des ressources humaines
 
@@ -2067,7 +2012,6 @@ Les dépenses relatives aux activités juridiques et expertises sont estimées
 Le montant total des dépenses relatives aux « études générales » est estimé à 36 000 € en AE et en CP. Elles portent essentiellement sur le recours aux prestations d’assistance à maîtrise d’ouvrage (AMO) en cas de besoin et aux prestations intellectuelles (études notamment).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Pilotage et ressources humaines Programme n° 624 67 -->
 
 ##### 6) Autres activités de pilotage
 
@@ -2109,7 +2053,6 @@ Ces travaux structurants sont prévus pour un montant global de 7 296 400 �
 Cette action n’a plus vocation à être utilisée en 2023.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2024 -->
 
 #### ACTION (59,6 %)
 
@@ -2162,7 +2105,6 @@ La DILA, unique client et financeur de la SACIJO, assure le paiement des facture
 Les dépenses de l’action 4 du programme 624 sont budgétées en AE = CP.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Pilotage et ressources humaines Programme n° 624 69 -->
 
 La programmation 2024 s’élève à 30 000 000 € en AE et en CP et se décompose comme suit :
 

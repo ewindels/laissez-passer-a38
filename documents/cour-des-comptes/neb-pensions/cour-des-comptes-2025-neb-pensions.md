@@ -87,7 +87,6 @@ Les déterminants des recettes et dépenses du CAS Pensions sont peu nombreux. A
 Les dépenses du CAS ont été de 69,34 Md€ sur l’exercice 2025, en progression de 1,45 Md€ (2,1 %) par rapport à l’année précédente. Elles ont été inférieures de 3 M€ aux crédits ouverts en loi de finances initiale (LFI) pour 2025 et inférieures de 1 080 M€ par rapport à la totalité des crédits disponibles après le report de 1 077 M€ de crédits non consommés en 2024, qui n’a pas   été consommé.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Cette augmentation des dépenses est nettement inférieure à celle constatée en 2024 (5,6 %). Elle procède principalement du régime des pensions civiles et militaires de retraite (programme 741) et s’explique quasi intégralement par la revalorisation des pensions de 2,2 % entrée en vigueur le 1er janvier 2025. La pension brute moyenne mensuelle versée est de 2 365 € pour l’ensemble des pensions et de 2 322 € pour les nouvelles pensions.
 
@@ -150,7 +149,6 @@ Le programme 743 – Pensions militaires d’invalidité et des victimes de guer
 [^3]: 3 Ces pensions concernent les seuls fonctionnaires titulaires. Les agents contractuels relèvent pour leur retraite de base du régime général de la sécurité sociale et de l’Ircantec ou l’Agirc-Arrco pour leur retraite complémentaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t136 pages=12 -->
 - **Titre** : Tableau n° 1 : crédits ouverts en LFI et disponibles en 2025 (M€)
@@ -224,7 +222,6 @@ INTRODUCTION 13
 Source : Cour des comptes
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : évolution du solde cumulé (M€)
 
@@ -278,7 +275,6 @@ Ce déficit s’explique par des recettes inférieures de 76 M€ à l’estimat
 Le CAS Pensions présente une forte rigidité. Les dépenses sont des dépenses de guichet contraintes, essentiellement déterminées par trois facteurs : le niveau des nouvelles pensions par rapport aux pensions non renouvelées ; le niveau des nouvelles pensions par rapport aux pensions en stock (qui peut provenir de politiques de rémunération antérieure ou d’évolution dans la structure de l’emploi) ; la revalorisation annuelle des retraites en fonction de l’inflation constatée l’année précédente. Les recettes quant à elles sont essentiellement déterminées par l’évolution de la masse salariale, par le taux de cotisation salariale (très stable d’une année sur l’autre) et par un taux de contribution employeur fixé par décret, dont le niveau vise à équilibrer le compte. Les déterminants de l’évolution financière du compte sont donc peu nombreux, d’autant que le taux de cotisation salariale a convergé avec celui en vigueur dans le secteur privé durant la décennie 2010.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les dépenses ont progressé de 2,1 % par rapport à 2025 en euros courants, après une croissance de +5,6 % en 2024. La revalorisation de 2,2 % des pensions de retraite au 1er janvier 2025 est donc le déterminant principal de l’évolution des dépenses.
 
@@ -345,7 +341,6 @@ Les raisons de ces évolutions en recettes et en dépenses sont détaillées dan
 Principal programme du CAS Pensions, le programme 741 recueille la majorité des dépenses de pensions des fonctionnaires civils et militaires de l’État, ainsi que les recettes servant à les financer. Ce programme se caractérise par un ratio démographique (ratio entre les cotisants et les pensionnés) peu favorable, nettement inférieur à celui du régime général.
 
 <!-- p. 17 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 17 -->
 
 Comme pour tout régime de retraite par répartition, ces grands équilibres démographiques constituent un déterminant puissant de l’équilibre du compte.
 
@@ -386,7 +381,6 @@ Cette dégradation du ratio est plus marquée encore si l’on ne considère pas
 [^4]: 4 Conseil d’orientation des retraites, Compléments du rapport annuel 2024 : projections détaillées par régime, 4 juillet 2024.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Ce ratio démographique n’évolue toutefois pas de la même manière entre fonctionnaires civils et militaires. Alors qu’entre 2015 et 2024 il se dégrade de 17 % pour les fonctionnaires civils, il s’améliore au contraire de 10 % pour les militaires. Fin 2024, le régime comptait 1,95 millions de cotisant pour 2,53 millions de pensionnés, soit un déficit de plus de 580 000 personnes.
 
@@ -435,14 +429,12 @@ Ces recettes prévues étaient en augmentation de 2,34 Md€ (4 %) par rapport �
 Les contributions employeurs étaient anticipées à hauteur de 55,1 Md€, dont 36,38 Md€ pour les fonctionnaires civils employés par l’État, 11,25 Md€ pour les militaires employés par l’État et 6,7 Md€ pour les fonctionnaires civils d’État employés par des établissements publics ou des collectivités territoriales. La nature de ces contributions employeur a fait l’objet d’importants débats depuis 2024 qui sont retracés au point Chapitre II I -. Les recettes prévues en LFI étaient en augmentation de 2,2 Md€ (4 %) par rapport à la LFI 2024 et représentaient l’essentiel de la hausse des recettes attendues.
 
 <!-- p. 19 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 19 -->
 
 Les contributions employeurs sont calculées sur la base du traitement indiciaire et acquittées par les institutions employant des fonctionnaires5. Ces employeurs sont essentiellement l’État pour ses fonctionnaires civils et militaires, mais également les entreprises ou établissements publics et les collectivités territoriales pour les fonctionnaires d’État qui y sont détachés, ainsi que les sociétés La Poste et Orange qui emploient encore des fonctionnaires d’État appartenant à des corps mis en extinction. Les taux de contribution employeur sont fixés par décret. Le taux de contribution pour les employeurs publics de militaires est inchangé depuis 2013 et s’élève à 126,07 %. Le taux de contribution pour les employeurs publics de fonctionnaires d’État civils connaît en revanche une évolution rapide : de 74,28 % depuis 2014, il a été réhaussé à 78,28 % pour l’année 2025 puis à 82,28 % pour 2026. Afin d’éviter des effets défavorables à la mobilité entre les différents versants de la fonction publique, pour les fonctionnaires d’État civils et militaires placés ou renouvelés depuis le 1er janvier 2020 en situation de détachement au sein de la fonction publique territoriale ou hospitalière, le taux de contribution employeur dont doit s’acquitter l’employeur est celui de la CNRACL6. Le taux de contribution employeur pour les militaires détachés au sein de la fonction publique territoriale ou hospitalière est le taux de contribution employeur d’un fonctionnaire civil de l’État7. Enfin, pour les fonctionnaires qu’elles emploient encore, La Poste et Orange doivent s’acquitter de contributions basées sur un « taux d’équité concurrentiel » défini annuellement. Fixé pour 2024 à 51,50 % pour Orange et 18,05 % pour La Poste, ces taux n’ont pas été fixés pour 2025 (voir le point 4 - ci-dessous).
 
 [^5]: 5 Les agents contractuels employés par des employeurs publics relèvent pour leur retraite de base du régime général de la sécurité sociale, et de l’Ircantec ou l’Agirc-Arrco pour leur retraite complémentaire. 6 Décret n° 2019-1180 du 15 novembre 2019 fixant le taux de contribution pour pension due ou remboursée au titre des fonctionnaires de l'Etat détachés ou mis à disposition auprès des employeurs territoriaux et hospitaliers. 7 Décret n°2012-1507 du 27 décembre 2012 portant fixation du taux de la contribution employeur due pour la couverture des charges de pension des fonctionnaires de l'Etat, des militaires et des magistrats ainsi que du taux de la contribution employeur versée au titre du financement des allocations temporaires d'invalidité des fonctionnaires de l'Etat et des magistrats
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t136 pages=20 -->
 - **Titre** : Tableau n° 3 : principaux taux de contribution employeur pour les fonctionnaires d’État
@@ -472,7 +464,6 @@ Les cotisations relatives aux allocations temporaires d’invalidité (ATI) éta
 [^8]: 8 La stricte comparaison des assiettes sur lesquelles sont assises les cotisations est un exercice complexe. Contrairement au salarié du régime général, les cotisations relatives aux fonctionnaires ne sont pas assises sur l’intégralité de la rémunération, mais sur le traitement indiciaire uniquement, en excluant les primes qui peuvent représenter une fraction importante de la rémunération. Inversement, le calcul des droits pour la retraite de base des salariés affiliés au régime général prend en compte un salaire plafonné au plafond de la sécurité sociale (4 005 € par mois pour l’année 2026).
 
 <!-- p. 21 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 21 -->
 
 D’autres recettes étaient attendues en LFI à hauteur de 55 M€. Elles étaient constituées majoritairement d’indus (24 M€) et de validations de services auxiliaires (14 M€), ces dernières étant assimilées à des contributions employeur et cotisations salariales.
 
@@ -514,7 +505,6 @@ La fiabilité de la prévision en LFI est de grande qualité et appelle peu de r
 Ainsi, les contributions employeurs perçues inférieures de 180 M€ à la LFI ne représentent que 0,3 % des recettes prévues en LFI. La quasi-totalité de cet écart est due à la non perception de la contribution employeur de La Poste (212 M€), les autres écarts se compensant en grande partie (la contribution de l’État pour les fonctionnaires civils est inférieure de 153 M€ à la LFI mais les contributions des collectivités territoriales et des établissements publics est supérieure de 106 M€, tout comme la contribution de l’État pour les militaires, supérieure de 72 M€). L’écart sur les cotisations salariales n’est que de 24 M€ (0,3 %). Hormis la contribution de La Poste, ces écarts s’expliquent principalement par des modalités d’exécution des schémas d’emploi (part du recours aux contractuels, répartition entre les catégories A, B et C) par les ministères employeurs qui diffèrent de la prévision réalisée en LFI. Du fait de leur poids, ce sont particulièrement les différences constatées au sein des ministères de l’éducation nationale et des armées qui sont déterminantes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 3 - Un ajustement des recettes en LFG entaché d’une erreur de calcul
 
@@ -525,7 +515,6 @@ L’essentiel de cette réduction des recettes attendues (-501 M€) portait sur
 Surtout, alors que les contributions des employeurs publics hors La Poste auraient été surévaluées de 24 M€ seulement par rapport à la LFI, les ajustements opérés en LFG ont conduit à sous-évaluer ces recettes de 291 M€. L’administration indique avoir fait une erreur de calcul conduisant à cette sous-évaluation.
 
 <!-- p. 23 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 23 -->
 
 <!-- tableau id=p023-t136 pages=23 -->
 - **Titre** : Tableau n° 5 : recettes du programme 741 (M€)
@@ -552,7 +541,6 @@ L’arrêt des versements de La Poste, décidé par l’entreprise en septembre 
 Le principe de la contribution de La Poste au CAS Pensions au titre du financement des retraites de ses fonctionnaires est fixé par l’article 30 de la loi n° 90-568 du 2 juillet 1990 relative à l'organisation du service public de la poste et à France Télécom. Le décret n° 2021-1210 du 20 septembre 2021 modifiant le décret n° 2007-3 du 1er janvier 2007 en précise les modalités d’application. Celui-ci dispose en particulier en son article 3 que : « le taux de la contribution employeur libératoire applicable à La Poste au titre d'une année déterminée, hors taux complémentaire d'ajustement mentionné à l'article 1er, est notifié à La Poste par le ministre chargé du budget au plus tard le 25 janvier de la même année. ». Pour autant, l’article 4 de ce même décret dispose que le versement de la contribution libératoire est effectué mensuellement et spontanément de la part de La Poste, et que « les versements effectués aux mois de janvier et février sont calculés sur la base du taux en vigueur au titre de l'année précédente, la régularisation en fonction du nouveau taux applicable intervenant lors du versement effectué au mois de mars. » A la lecture de ce décret, toujours en vigueur, La Poste aurait donc dû s’acquitter spontanément a minima des mois de janvier et février 2025. Pour les mois suivants, et en l’absence de fixation de taux par la ministre en charge du budget, la société Orange SA, pour laquelle le taux de contribution 2025 au CAS Pensions n’a pas non plus été fixé, s’est acquittée de sa contribution en 2025 sur la base du taux notifié en 2024. La Poste estime, quant à elle, que dès lors que « les sommes d’ores et déjà versées entre 2006 et 2024 au titre du TEC […] excèdent le montant nécessaire pour satisfaire une situation d’équité concurrentielle entre La Poste et ses concurrents jusqu’à l’horizon de 2049 », le décret de 2007 n’avait plus à s’appliquer, « faute d’objet ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 L’autorisation donnée à La Poste d’arrêter de verser sa contribution par la direction du budget s’appuie sur ces éléments. D’une part, l’analyse de la direction du budget converge avec celle de La Poste pour conclure que cette dernière a, par ses versements antérieurs, déjà compensé les charges relatives aux retraites de ses fonctionnaires afin de revenir à une situation d’équité concurrentielle, et ce de manière anticipée par rapport à la fin du dispositif prévue en 2049. D’autre part, la direction du budget s’appuie sur l’analyse précitée de la direction des affaires juridiques des ministères économiques et financiers qui considère que « l’esprit et l’objectif de la loi ayant institué le dispositif semblent impliquer un arrêt des versements de la contribution libératoire annuelle en raison des trop-versés antérieurs. Le décret, en tant qu’il ne prévoit pas une telle possibilité, paraît méconnaître la loi. Par conséquent, ce décret ne semble plus pouvoir recevoir application, la cessation des versements pouvant intervenir sur le seul fondement des dispositions légales. ».
 
@@ -563,7 +551,6 @@ Alors même que la note de la direction des affaires juridiques recommandait la 
 Par ailleurs, la directrice du budget donnait son accord à la suspension des versements, « sans préjudice des résultats des démarches à mener auprès de la Commission européenne ». Il conviendrait donc que le ministère des comptes publics adopte une position cohérente, en abrogeant ou en modifiant le décret précité et en s’assurant avec les services de la Commission européenne que cet arrêt des versements de la contribution de La Poste au CAS Pensions est conforme au régime des aides d’État.
 
 <!-- p. 25 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 25 -->
 
 La direction du budget indique que « la modification du décret est bien en cours, mais nécessite encore des travaux techniques inter-administratifs » et que « les échanges avec la Commission européenne sont quant à aux déjà engagés depuis plusieurs mois ».
 
@@ -584,7 +571,6 @@ Le programme 741 concentre l’essentiel des dépenses relatives aux pensions ve
 Cette conformité quasi-parfaite de l’exécution par rapport aux crédits votés en LFI laisse inconsommé le report de crédits de 972 M€ (cf. Chapitre III I -).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : Tableau n° 6 : dépenses du programme 741 (M€)
@@ -615,7 +601,6 @@ Les effets financiers des entrées (liquidation de la retraite) et sorties (déc
 Source : SRE
 
 <!-- p. 27 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 27 -->
 
 Concernant les effets volume (solde des entrées et sortie de pensions), les écarts sont minimes par rapport aux prévisions. Les dépenses de pension civiles hors retraite progressive ont été supérieures de 32 M€ (+0,06 %) par rapport à la prévision, du fait d’une surmortalité durant le mois de janvier causée par la grippe, compensée en partie durant le reste de l’année. A l’inverse, le nombre d’entrées en pension des militaires a été moindre que prévue, conduisant à une dépense inférieure de 27 M€ (-0,24 %) à celle anticipée en LFI. Si les dépenses afférentes à la retraite progressive ont été supérieures aux crédits votés en LFI (69 M€ contre 50 M€ votés), ceci s’explique par la nouveauté du dispositif dont les conditions d’accès ont été élargies en septembre 2025.
 
@@ -644,7 +629,6 @@ Par rapport à l’année 2024, l’âge moyen de départ en retraite progresse 
 [^9]: 9 Ces cas recouvrent les départs anticipés pour les parents d’au moins trois enfants et les parents ayant un enfant atteint d’une infirmité.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : âge moyen de départ en retraite des fonctionnaires civils
 
@@ -665,7 +649,6 @@ Si cette moyenne recouvre d’importantes disparités suivant les motifs de dép
 [^10]: 10 Article L. 16 du code des pensions civiles et militaires de retraite, par renvois successifs aux articles L. 161-23-1 et L. 161-25 du code de la sécurité sociale. L’inflation de l’année précédente est déterminée par l’évolution de l’indice des prix à la consommation hors tabac entre les mois de novembre n-2 et novembre n-1. 11 Articles L27 à L30 ter, L34 et L50 du code des pensions civiles et militaires de retraites.
 
 <!-- p. 29 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 29 -->
 
 ###### Graphique n° 11 : évolution du montant moyen des pensions en stock et des nouvelles pensions (pensions de droit direct, brut mensuel)
 
@@ -702,7 +685,6 @@ Cet écart est lié avant tout aux retraites des fonctionnaires ayant occupé un
 A l’inverse, les retraites des militaires pour invalidité connaissent une progression différente : alors que les nouvelles retraites pour ce motif étaient inférieures de 13 % au stock en 2020, elles sont désormais supérieures de 15 %. Plusieurs facteurs peuvent expliquer ce décrochage : l’allongement de la durée de cotisation, la progression du nombre de carrières courtes (du fait de carrières alternant des postes relevant du régime des fonctionnaires d’État et des postes relevant d’autres régimes) et la modération de la politique de rémunération passant par un gel du point d’indice.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : évolution de l’écart entre le montant brut mensuel moyen des nouvelles retraites et des pensions en stock – fonctionnaires civils sédentaires, militaires hors invalidité (2020-2025)
 
@@ -737,7 +719,6 @@ Le régime de retraite des ouvriers industriels de l’État se caractérise par
 [^12]: 12 À la date de rédaction de ce document, le nombre de cotisants est inconnu, ne permettant donc pas déterminer le déséquilibre démographique pour 2025.
 
 <!-- p. 31 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 31 -->
 
 ###### Graphique n° 13 : cotisants, retraités et ratio démographique du régime des ouvriers des établissements industriels de l’État
 
@@ -802,7 +783,6 @@ Les cotisations salariales et patronales ne représentent que 14 % des recettes 
 Les cotisations salariales et patronales ne représentant que 14 % des recettes du régime, l’État verse des subventions d’équilibre au FSPOEIE et au fonds RATOCEM. La contribution au FSPOEIE est financée par huit programmes du budget général et un programme du budget annexe Contrôles et exploitations aériens. La contribution au RATOCEM est financée par le ministère des armées. La LFI pour 2025 prévoyait des subventions à hauteur de 1 715 M€, en progression de 23 M€ (1 %) par rapport au réalisé 2024.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Enfin, le régime bénéficie d’une recette au titre de la compensation inter-régimes des déséquilibres démographiques. Cette dernière était anticipée en LFI à hauteur de 108 M€, un niveau supérieur de 12,7 M€ (13%) par rapport au réalisé 2024.
 
@@ -830,7 +810,6 @@ La contribution de l’État au RATOCEM est inférieure de 2,9 M€ à ce qui é
 Les cotisations salariales et patronales sont inférieures de 1,4 M€ à ce qui était anticipé en LFI. L’écart provient pour 1 M€ des cotisations patronales et pour 0,4 M€ des cotisations salariales. A la date de rédaction de la présente note d’exécution budgétaire, faute de données concernant le nombre de cotisants, il n’est pas possible de distinguer ce qui relève de la dynamique démographique de ce qui relève de l’évolution des rémunérations dans cet écart.
 
 <!-- p. 33 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 33 -->
 
 #### C - Les dépenses du programme 742
 
@@ -869,7 +848,6 @@ Les principaux écarts entre la réalisation et la prévision concernent les pre
 La sous exécution des prestations vieillesse et invalidité provient d’un double effet. D’une part, la revalorisation des pensions d’invalidité au 1er avril 2025 a été moins importante qu’anticipé en LFI (1,7 % contre 1,8 % prévu), ce qui occasionne une sous-exécution de 2,5 M€. D’autre part, le nombre de pensionnés a progressé moins rapidement qu’anticipé, générant une sous-exécution de 1 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La sous exécution concernant l’action 5 RATOCEM provient pour sa part également d’un nombre inférieur de bénéficiaires du dispositif par rapport à ce qui était anticipé, et dans une moindre mesure, par une baisse des frais de gestion du RATOCEM.
 
@@ -890,7 +868,6 @@ Les recettes s’élèvent en 2025 à 1 262 M€, supérieures de 12,1 M€ (soi
 Afin de couvrir des dépenses un peu plus élevées que prévues en LFI (cf. infra), les recettes ont été ajustées en loi de fin de gestion via un versement plus important en provenance du programme 169 - Reconnaissance et réparation en faveur du monde combattant ainsi que par une révision en cours d’exercice des indus. L’ajustement a été réalisé avec précision : les recettes exécutées du programme sont supérieures de moins de 600 000 € aux dépenses.
 
 <!-- p. 35 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : Tableau n° 10 : recettes du programme 743 (M€)
@@ -923,7 +900,6 @@ La LFI prévoyait un montant de dépenses de 1 250 M€. L’intégralité des c
 Les dépenses du programme sont en légère sur-exécution (11,5 M€, soit 1 %) par rapport à la LFI. Le report des crédits non consommés (15,8 M€) ainsi qu’un virement de crédit à hauteur de 9,3 M€ permettent toutefois que les dépenses restent inférieures de 13,6 M€ par rapport aux crédits ouverts.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : Tableau n° 11 : dépenses du programme 743 (crédits de paiement, M€)
@@ -961,7 +937,6 @@ Au 31 décembre 2025, le CAS affichait un solde cumulé de 2,6 Md€, en diminut
 [^13]: 13 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : évolution du solde annuel du CAS Pensions (M€)
 
@@ -1022,7 +997,6 @@ A cet égard, les projections de solde du CAS présentes dans le dernier PLF son
 [^15]: 15 « Afin de maintenir un solde cumulé positif du CAS Pensions dans un contexte de détérioration rapide de son solde cumulé, et ainsi garantir le respect de l’article 21 de la LOLF, le taux de contribution employeur au titre des fonctionnaires civils augmentera à nouveau de 4 points au 1er janvier 2026 (après +4 points en 2025). Le taux de contribution employeur au titre des personnels civils atteindra ainsi 82,28 % (hors contribution ATI) à partir de 2026. Par convention, les prévisions pluriannuelles 2027 et 2028 reposent sur une hypothèse de stabilité des taux de contribution employeur à leur niveau prévu en 2026. Dans les faits, toutefois, toute réduction du solde cumulé du CAS Pensions à un niveau ne respectant pas l’obligation organique équilibre du compte pour l’année n+1 rendrait nécessaire une hausse des taux de contribution employeur en PLF pour l’année n+1 à un niveau permettant d’assurer le respect de cette obligation » Projet annuel de performance CAS Pensions annexé au projet de loi de finances pour 2026, page 12.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Quelles que soient les difficultés d’établir des projections dans un cadre législatif qui peut évoluer, la Cour considère que l’horizon temporel de trois ans actuellement proposé est insuffisant. Aucun document budgétaire ne propose une vision consolidée de l’impact sur le solde des différents facteurs. Le Jaune budgétaire qui seul isole les effets de la dernière réforme des retraites – depuis suspendue – mentionne lui-même que les résultats présentés ne sont pas directement conciliables avec les projections budgétaires et comptables réelles du compte qui recouvrent un champ beaucoup plus large (intégrant des recettes et des dépenses supplémentaires : dépenses d’affiliations rétroactives, de compensation démographique ; recettes de soultes, de transfert avec la CNRACL et de compensation démographique).
 
@@ -1059,7 +1033,6 @@ En mai 2024, la Cour a souligné les limites afférentes au système de compensa
 [^18]: 18 Cour des comptes, Analyse de l’exécution budgétaire 2023, compte d’affectation spéciale « Pensions », avril 2024. 19 La présence de fonctionnaires d’État au sein d’opérateurs de ce dernier, d’anciennes entreprises publiques comme Orange ou La Poste ou dans d’autres versants de la fonction publique conduit toutefois à de véritables flux financiers de ces tiers vers le budget de l’État. En 2025, les cotisations salariales et contributions employeurs issues d’une personne morale distincte de l’État représentaient 7,26 Mds€, soit 10,8 % des recettes du CAS Pensions.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Des critiques plus radicales, s’appuyant en partie sur ce premier constat de la Cour, convergent autour de l’idée que la contribution employeur de l’État, dont le niveau est déterminé pour équilibrer le solde du CAS Pensions, ne recouvre pas le même périmètre que d’autres contributions employeurs, en particulier celle du régime général, qu’elle excède largement puisqu’elle lui est plus de cinq fois supérieure. La contribution employeur de l’État recouvrirait en fait plusieurs contributions de natures différentes qui mériteraient à la fois d’être distinguées et dont les modalités de calcul devraient être fiabilisées : compensation de déséquilibre démographique entre régimes, conséquences de choix politiques (évolution des statuts de La Poste et Orange), particularités des fonctions exercées justifiant des carrières courtes (militaires et catégories dites « actives »), éventuels avantages ou désavantages génériques accordés aux fonctionnaires par rapport à d’autres régimes de retraite, etc. Les auteurs de ces différents travaux21 considèrent que, de par leur nature, certaines de ces contributions devraient relever de la solidarité nationale et donc se traduire par des subventions d’équilibre plutôt que d’être intégrées à la contribution employeur de l’État. Cette mise en évidence de subventions d’équilibre permettrait de mettre en évidence un « déficit caché » du système de retraites dans son ensemble, ne se limitant pas au seul régime des fonctionnaires d’État.
 
@@ -1082,7 +1055,6 @@ D’autre part, le retraitement insuffisamment précis de composantes n’ayant 
 Tenant compte de ces différents travaux, le Gouvernement a fait évoluer la documentation budgétaire : le Jaune annexé au projet de loi de finances a intégré un premier exercice prenant comme référence le taux de contribution du secteur privé (16,58 %) et considérant que le reste des recettes relève de subventions pour compenser indistinctement des spécificités du régime des fonctionnaires d’État (carrières courtes, éventuels avantages spécifiques) et son déséquilibre démographique. Les 52,4 Md€ de contributions employeurs (hors ATI) des fonctionnaires civils et militaires présentées dans le CAS Pensions pour l’exercice 2024 seraient retraitées entre d’une part 11 Md€ de contributions recalculées, et d’autre part, 41,5 Md€ de subventions d’équilibre.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : Tableau n° 12 :  taux de contribution employeur et subventions implicites
@@ -1145,7 +1117,6 @@ Chaque année, les crédits non consommés sont intégralement reportés sur l�
 Alors que le montant des crédits non consommés et reportés sur l’exercice suivant avait augmenté de 14 % entre 2021 et 2023, il est en baisse de 22 % en 2024 par rapport à l’exercice précédent.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Tableau n° 14 : évolution des reports de crédits non consommés (M€)
 
@@ -1223,7 +1194,6 @@ Le deuxième indicateur, portant sur le coût de gestion pour 100 € de pension
 [^23]: 23 Voir notamment le référé du Premier président de la Cour des comptes, Mutualisation des systèmes d’information du service des retraites de l’État et de la Caisse des dépôts et consignations, mars 2023.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t149 pages=48 -->
 - **Titre** : Tableau n° 16 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versées
@@ -1297,7 +1267,6 @@ Le troisième indicateur du programme 741 mesure l’écart relatif entre la pr�
 [^25]: 25 Cour des comptes, Analyse de l’exécution budgétaire 2022, Compte d’affectation spéciale Pensions, avril 2023. 26 Cour des comptes, Analyse de l’exécution budgétaire 2023, Compte d’affectation spéciale Pensions, avril 2024. 27 Un ministère a ainsi déclaré en 2025 une augmentation de 20 % des effectifs consacrés aux retraites.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 - l’écart global entre la prévision et l’exécution ;
 
@@ -1371,7 +1340,6 @@ Le coût de gestion pour 100 € de pensions versées en 2024 est stable par rap
 Le programme est assorti d’un indicateur portant sur le taux de recouvrement par la Caisse des dépôts et consignations des indus et trop-versés, qui s’établit à 95 % pour 2025, conformément à la cible.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : Tableau n° 20 : taux de récupération des indus et trop-versés
@@ -1414,7 +1382,6 @@ La Cour formule la recommandation suivante :
 Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB .......................................... 54 Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024 ... 55
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1434,6 +1401,5 @@ ANNEXES 55
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 [^29]: 29 À titre d’illustration, une réorganisation interne au ministère des armées l’a conduit en 2021 à déclarer une augmentation de 20 % des effectifs consacrés aux retraites (+35 ETP sur 360). 30 En 2014, un changement méthodologique interne à la DGFiP visant à mieux répartir les coûts transverses, et notamment le support informatique du réseau territorial, avait conduit à augmenter facialement de 1 € le coût de gestion unitaire (+7,2 %). 31 Dans le cadre d’une mission IGAS-IGF, des travaux ont été reconduits en 2022 sur ce sujet, sans parvenir à obtenir des résultats robustes, en raison de coûts globaux insuffisamment identifiables ou ventilables aux activités spécifiques relevant du programme 741.

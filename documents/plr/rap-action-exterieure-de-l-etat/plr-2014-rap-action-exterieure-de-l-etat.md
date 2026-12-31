@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action extérieure de l'État
 
@@ -112,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -161,7 +158,6 @@ Sous l’autorité du directeur général des affaires politiques et de sécurit
 - au fonctionnement de l’administration centrale du ministère, ainsi qu’à la coopération de sécurité et de défense et au Centre de crise et de soutien (CDCS).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 9 -->
 
 En 2014, fidèle à la défense de ses intérêts et de ses valeurs et respectueuse de ses engagements internationaux, la France est restée particulièrement engagée dans le règlement des crises internationales, le renforcement de l’Union européenne et la réforme du système de gouvernance internationale.
 
@@ -202,7 +198,6 @@ Le programme s’appuie sur des partenariats mobilisant des cofinancements et su
 Le programme s’appuie également sur ses principaux opérateurs : l’agence pour l’enseignement français à l’étranger, d’une part, ainsi que les opérateurs créés par la loi sur l’action extérieure de l’État du 27 juillet 2010, d’autre part (Institut français, Campus France,France Expertise internationale).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ### BILAN DE L'EXÉCUTION 2014 POUR LA MISSION
 
@@ -227,7 +222,6 @@ Pour le programme 185 la dépense s’est élevée à 613,8 M€ en AE et 614,3 
 Avec la fin de l’expérimentation de rattachement direct du réseau culturel à l’Institut français (au 31 décembre 2013), le MAEDI a parachevé en 2014 la réforme du réseau culturel à l’étranger autour d’un périmètre de compétences commun à tous les pays : la culture, la langue française et l’attractivité. Les instituts français à l’étranger constituent maintenant un réseau de 100 établissements pluridisciplinaires et 27 établissements spécialisés de recherche, travaillant en partenariat avec les opérateurs du ministère à Paris, l’Institut français dans le secteur culturel et Campus France dans le secteur universitaire.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 11 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -274,14 +268,12 @@ Afin de diffuser la vision analytique des dépenses au sein des services et d’
 Une première étude a, ainsi, porté sur le coût de la formation linguistique dispensée au sein du ministère pour déterminer le coût de la prestation offerte aux agents du MAEDI, et identifier le taux de couverture des dépenses, pour les cours facturés à des participants extérieurs (agents d’autres ministères en partance pour l’étranger). Cette analyse a permis de démontrer que les coûts de la formation linguistique étaient maîtrisés et couverts en grande partie par les recettes. Si une hausse du prix de revient facturé aux autres administrations reste souhaitable (répercussion de la légère augmentation des frais de fonctionnement), elle doit néanmoins rester limitée, pour ne pas réduire le nombre de participants.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 Une autre étude a également été menée afin d'évaluer le coût que représenterait le transfert de compétences des trésoreries des ambassades de France (TAF) au MAEDI.
 
 Enfin, une étude sur le coût des visas a été initiée en 2014 et sera affinée en 2015. Elle doit permettre d’identifier le coût complet de la production d’un visa.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -320,7 +312,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -366,7 +357,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -425,10 +415,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 105 -->
 
 # Action de la France en Europe et dans le monde
 
@@ -447,7 +435,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -474,7 +461,6 @@ Au Sahel, l’opération Barkhane – qui couvre cinq pays – a pris le relais 
 Au Nigéria, Boko Haram a multiplié les actions terroristes et a étendu son champ d’action aux pays voisins. Le sommet des chefs d’État de la région organisé à Paris en mai dernier par le Président de la République a permis de lancer les bases d’une coopération régionale pour lutter efficacement contre Boko Haram avec à terme la création d’une force régionale bénéficiant du soutien de la communauté internationale.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde RAPPORT ANNUEL DE PERFORMANCES Programme n° 105 19 -->
 
 En RCA, l’intervention française, avec l’opération Sangaris, a permis d’éviter des massacres à grande échelle. Avec l’appui des pays de la région, des autorités de transition ont été mises en place pour préparer la réconciliation nationale et l’organisation d’élections en 2015. La France s’est également mobilisée pour que les Nations Unies, avec la MINUSCA, et l’Union européenne, avec EUFOR RCA, participent également à la stabilisation de la RCA aux côtés des forces françaises.
 
@@ -499,7 +485,6 @@ D’abord, au Conseil de sécurité à travers l’élargissement dans les deux 
 Enfin, la France a poursuivi ses efforts afin de refonder l’action des Nations Unies en matière économique, sociale et environnementale et de rendre le système des Nations Unies plus efficace et plus économe. Ce chantier est déterminant dans la perspective de la définition des objectifs du développement durable et de l’organisation de la COP 21 en 2015.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -532,7 +517,6 @@ Enfin, la France a poursuivi ses efforts afin de refonder l’action des Nations
 ### INDICATEUR 4.5 Efficience de la fonction achat
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -572,7 +556,6 @@ Bilan 2014 : Au terme du renouvellement des institutions en 2014, l’influence 
 La présence française dans l’encadrement supérieur de toutes les institutions est, elle aussi, significative. Au sein de la Commission, le contingent français de directeurs généraux et de directeurs généraux adjoints est toujours le deuxième, derrière l’Allemagne (10 dont 3 DG et 1 SGA) (malgré le départ en retraite de deux de nos DG). La France est, par ailleurs, l’État le mieux représenté parmi les directeurs à égalité avec l’Allemagne avec 29 agents contre 20 pour l’Espagne. Par ailleurs, on dénombre 4 Français au sein de l’encadrement supérieur (1 DG et 3 directeurs) du secrétariat général du Conseil. Au Parlement européen, la présence dans l’encadrement supérieur est statistiquement assurée avec 11 directeurs sur 28. En outre, un poste de DG, celui de jurisconsulte, est occupé par un Français.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Sur le plan qualitatif, notre présence se caractérise par une forte spécialisation dans deux domaines d‘importance majeure. D’une part, la France est ainsi très présente dans les fonctions juridiques des trois institutions, ce qui constitue un réel atout au regard de l’importance des questions de droit au sein de l’Union, non seulement du fait de la place majeure de la jurisprudence de la CJUE dans l’ordre juridique communautaire mais également du fait du rôle important qu’occupent les enjeux juridiques dans les négociations. Il s’agit donc d’un élément significatif d’influence, a fortiori si l’on y ajoute que le français est la langue de délibéré de la CJUE. D’autre part, nos ressortissants sont fortement représentés dans le domaine de l’action extérieure. Nous occupons ainsi une place de choix au sein du Service européen pour l’action extérieure (SEAE) depuis son lancement en 2010 et nos 286 ressortissants représentent 12,2 % du total des agents. Notre pays est le mieux représenté au sein de la catégorie AD avec 12,6 % des agents (118 dont 39 diplomates nationaux). En outre, A. Le Roy occupe le poste de secrétaire général exécutif depuis début 2015.
 
@@ -597,7 +580,6 @@ Bilan 2014 : D’un point de vue général, la politique de la France en matièr
 La dynamique positive de 2013 avec la Turquie a faibli (développements intérieurs). Les difficultés avec Chypre (suspension des négociations inter-chypriotes) ont repoussé la perspective d’une reprise des travaux sur les chapitres 23 et 24 avec Ankara. Les négociations avec le Monténégro ont progressé et 7 chapitres ont été ouverts en décembre 2014. En ce qui concerne les autres pays des Balkans, l’Albanie s’est vu octroyer le statut de candidat à l’adhésion à l’Union européenne en juin 2014. En revanche, le Conseil n’a pas suivi la recommandation de la Commission d’ouvrir (pour la 6e fois consécutive) les négociations d’adhésion avec l’ancienne République yougoslave de Macédoine (ARYM), en raison du manque de progrès de cette dernière dans ses réformes internes comme des relations avec son voisinage. En ce qui concerne le Kosovo, les négociations entre l’UE et Pristina dans la perspective de la conclusion d’un accord de stabilisation et d'association (ASA) se sont poursuivies et pourraient aboutir en 2015. Concernant la Bosnie-Herzégovine, une approche renouvelée de l’UE a été adoptée lors du conseil affaires étrangères (CAE) de décembre 2014 afin de modifier le séquençage des conditionnalités imposées à la Bosnie et relancer la dynamique du rapprochement européen du pays.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 23 -->
 
 - Relations de l’UE avec les voisins
 
@@ -626,7 +608,6 @@ Bilan 2014 : Les travaux sur la mise en œuvre de l’Acte pour le marché uniqu
 S’agissant de l’Acte pour le marché unique II (adopté en octobre 2012), une attention particulière a été accordée au « quatrième paquet ferroviaire », présenté en janvier 2013 par la Commission européenne. Ce paquet, qui porte principalement sur l’ouverture à la concurrence des marchés nationaux du transport de voyageurs, continue à être examiné par les colégislateurs.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### 1.4. « Stratégie EUROPE 2020 »
 
@@ -647,7 +628,6 @@ L’Union de liberté, de sécurité et de justice est une des cinq priorités d
 Ce même Conseil européen a également défini les futures orientations stratégiques dans le domaine de la liberté, de la sécurité et de la justice (programme dit « post-Stockholm »). Conformément à nos vœux, le Conseil européen a mis l’accent sur la dimension externe des politiques internes, la coopération avec les pays tiers (notamment en matière migratoire) dans le cadre de l’approche globale des migrations et de la mobilité, la lutte contre le terrorisme et la radicalisation, la lutte contre l’immigration irrégulière. Les conclusions mentionnent également, comme nous le souhaitions, le parquet européen et l’adoption du paquet législatif relatif à la protection des données d’ici 2015. Nous avons par ailleurs obtenu une référence à l'adoption d’un PNR européen (transmission de données relatives aux passagers aériens), comme moyen de lutte contre le terrorisme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 25 -->
 
 Suite aux tragédies survenues à Lampedusa, la question de la coopération avec les Etats tiers est revenue au premier plan de l’agenda européen. Dans ce cadre, deux Partenariats pour la mobilité (PPM), cadre politique organisant la coopération opérationnelle sur les sujets migratoires entre l’UE, ses États membres signataires, et des pays tiers partenaires, ont été signés avec la Tunisie et la Jordanie, respectivement en mars et octobre 2014. En outre, un projet de déclaration conjointe de PPM a été présenté au mois de décembre 2014 à la Biélorussie. Par ailleurs, un projet d’Agenda commun pour les migrations et la mobilité avec le Nigéria, initié en 2014, a été adopté par le COREPER en septembre 2014. En novembre 2014,un nouveau processus de dialogue migratoire avec les pays de la Corne de l’Afrique, le Processus de Khartoum a été lancé, tandis que, s’agissant du processus de Rabat, un programme traitant spécifiquement des questions de lutte contre l’immigration irrégulière et de développement a été adopté pour les quatre années à venir.
 
@@ -664,7 +644,6 @@ Bilan 2014 : Les relations avec la Russie ont été marquées en 2014 par la cri
 Les relations de l’UE avec l’Asie ont été marquées en 2014 par le sommet UE-Japon, la visite du président chinois à Bruxelles (la première visite d’un Chef d’État chinois auprès des institutions européennes), la réunion ministérielle UE-ASEAN et le sommet de l’ASEM de Milan. L’UE continue de développer le volet politique de ses relations avec ses principaux partenaires asiatiques (Chine, Corée, Japon, ASEAN notamment). Ceux-ci font part d’un intérêt croissant pour échanger avec l’UE sur des enjeux tels que le dérèglement climatique, la sécurité en Afrique, la cybersécurité ou la piraterie. Au-delà du dialogue, l’UE incite ses partenaires asiatiques à contribuer avec elle à la paix et à la stabilité dans le monde, notamment via des coopérations concrètes avec des missions de PSDC. Les relations de l’UE avec les Amériques ont été marquées en 2014 par les sommets UE-Brésil, UE-Canada et États-Unis, qui ont permis de progresser dans la coopération sur les sujets d’intérêt commun. La relation UE-Canada a été marquée par un renouveau substantiel, avec la conclusion concomitante d’un accord de libre-échange (cf. ci-dessous) et d’un accord de partenariat stratégique, conclu en septembre 2014 et qui ouvre la voie à une coopération étendue et approfondie dans de nombreux domaines aux plans politique, économique, social, culturel, scientifique. La Colombie a également signé un accord de participation aux opérations de gestion de crise de l’UE, tandis qu’a été lancée, le 30 juillet 2014, une stratégie pour la sécurité citoyenne en Amérique centrale et dans les Caraïbes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Sur le plan commercial, les négociations relatives au PCTI (accord de libre-échange transatlantique), se sont poursuivies avec un souffle politique insufflé par la nouvelle Commissaire au Commerce lors de sa prise de fonctions en novembre 2014, tout comme celles de l’ALE UE-Japon et de l’ALE UE-Vietnam. Les négociations avec Singapour ont été conclues, établissant un modèle d’accord pour les négociations avec les autres partenaires de l’ASEAN. Un accord de libre-échange UE-Canada ambitieux et équilibré a été finalisé, avec des résultats positifs pour la France. S’agissant du Mercosur, les Européens ont avancé dans la préparation de leur offre en vue d’un éventuel échange, qui pourra intervenir lorsque les pays du Mercosur auront surmonté leurs dissensions internes.
 
@@ -693,7 +672,6 @@ Des négociations plurilatérales sur les biens environnementaux (EGA : Environn
 Les négociations régionales et bilatérales avec les grands partenaires commerciaux de l’UE se sont poursuivies (cf. relations de l’UE avec ses grands partenaires), avec des objectifs ambitieux et un accent porté systématiquement sur la réciprocité et l’équilibre. Ainsi, l’accord de libre-échange UE-Canada finalisé fin 2014 entérine notamment une ouverture large des marchés publics canadiens aux entreprises européennes, y compris au niveau subfédéral, ainsi qu’une protection effective des indications géographiques européennes sur le territoire canadien.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
 ### OBJECTIF N° 2 Renforcer la sécurité internationale et la sécurité des Français
 
@@ -738,7 +716,6 @@ Sous-indicateur 2  « Nombre de consultations de la rubrique « Conseils aux voy
 Sous-indicateur 3 « Proportion de postes diplomatiques et consulaires dotés d’un plan de sécurité actualisé » = Nombre de plans actualisés / nombre total de plans de sécurité.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -770,7 +747,6 @@ Objectif et perspectives : L’objectif et pourcentage de 80 % n’est pas susce
 Bilan 2014 : Le pourcentage de relecture des FCV laisse transparaître en 2014, comme pour les années précédentes, un pourcentage important de mises à jour des fiches « conseils aux voyageurs » par bimestre.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 29 -->
 
 #### 2.2.2 Nombre de consultations de la rubrique « Conseils aux voyageurs »
 
@@ -797,7 +773,6 @@ Bilan 2014 : Marquée par la signature de l’accord-cadre d’Addis-Abeba, la r
 Sur le plan sécuritaire, les groupes armés liés à l’étranger ont fait l’objet d’une attention prioritaire. Avec ses principaux partenaires, la France a plaidé pour une action résolue contre les FDLR (rebelles rwandais hostiles au régime de Kigali) et les ADF-Nalu (rébellion ougandaise islamiste). Elle a appuyé cette action en poursuivant son effort de formation des officiers congolais et son plaidoyer pour un maintien de la paix robuste et dynamique, incluant des actions offensives, dans le cadre du renouvellement du mandat de la MONUSCO par le Conseil de sécurité (résolution 2147, portée par la France). Si le processus de désarmement volontaire des FDLR n’a pas été concluant, l’intervention conjointe de l’armée congolaise et de la MONUSCO contre les ADF-Nalu a permis de contenir une flambée de violence particulièrement meurtrière en fin d’année.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Enfin, la France a continué de prendre toute sa part à la réflexion conduite dans le cadre du Groupe international de contact sur les Grands Lacs, à la fois sur les enjeux de court terme et sur les remèdes à apporter aux causes profondes de l’instabilité dans la région des Grands Lacs, en vue de favoriser son développement économique et social.
 
@@ -816,7 +791,6 @@ En dépit de ce contexte sécuritaire très délicat, les autorités tchadiennes
 Finalité : Favoriser le retour de la paix au Darfour et la stabilité régionale. Contribuer à la relance des discussions Nord/Sud sur le règlement des différends à la suite de l'indépendance du Soudan du Sud. Renforcer les capacités de gouvernance du Soudan du Sud et notre coopération afin de stabiliser le processus de développement et éviter toute instabilité qui aurait des répercussions au niveau régional. Encourager le Soudan et le Soudan du Sud à dialoguer et à appliquer les termes de l’accord d’Addis-Abeba. Bilan 2014 : La France a soutenu la perspective d’un dialogue national associant la totalité des acteurs politiques soudanais en vue d’un règlement d’ensemble des conflits. Le gouvernement, l’opposition et la rébellion ont signé un accord en ce sens à Addis-Abeba le 4 septembre 2014 mais il n’a pas été mis en œuvre du fait des autorités gouvernementales. Les conflits au Darfour et au Sud Kordofan se sont intensifiés. La France a appuyé les efforts de médiation de l’Autorité intergouvernementale pour le développement (IGAD) pour résoudre la crise sud-soudanaise. Cette médiation n’est pas parvenue à faire taire les armes, ni à mettre en place un gouvernement d’union nationale. La dégradation de la situation humanitaire et les violations massives des droits de l’Homme se sont poursuivies. La France a soutenu, en juillet 2014, l’adoption de sanctions individuelles par l’Union européenne à l’encontre de deux individus faisant obstacle au processus de paix.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 31 -->
 
 ### Madagascar
 
@@ -831,7 +805,6 @@ Finalité : En notre qualité de principal partenaire historique et voisin géog
 L’année 2014 a surtout été marquée par la visite du Président de la République à La Réunion, à Mayotte et à Moroni pour le IV Sommet de la Commission de l’océan Indien en août, première visite d’un chef d’État français aux Comores depuis 24 ans. Cette visite a confirmé la volonté de la France de trouver, avec le soutien de l’Union européenne, des réponses collectives et solidaires aux défis communs aux pays du Sud-Ouest de l’océan Indien, ainsi que son soutien au développement des Comores (projet de parc marin, aide financière et annulation de dette, programmation conjointe européenne).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### 1.2. Zone Amérique et Caraïbes
 
@@ -862,7 +835,6 @@ En vue de renforcer l’efficacité de l’action de la communauté internationa
 La France a apporté une contribution forte dans le cadre du processus d’élaboration de la stratégie pour l’action de l’UE en Afghanistan (2014-2016), qui a été adoptée par le Conseil des Affaires étrangères le 23 juin 2014.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 33 -->
 
 Au plan bilatéral, la mise en œuvre du traité d’amitié et de coopération s’est poursuivie. L’effort de coopération de la France, se concentre dans les domaines-clés pour le développement de l’Afghanistan : l’agriculture, la santé (l’Institut Médical Français pour l’Enfant de Kaboul, IMFE) et les infrastructures (avec l’achèvement de l’électrification de la vallée de la Kapisa).
 
@@ -887,7 +859,6 @@ Syrie : La France poursuit son soutien à l’opposition syrienne démocratique 
 - Face aux violations de la souveraineté du pays, à la multiplication des attentats et à la pression croissante de groupes jihadistes, la France aide l’armée libanaise à assurer ses missions de défense du territoire et de lutte anti-terroriste, à travers le DONAS (3 Mds$)°, dont la convention a été signée le 4 novembre 2014.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 - S’agissant de la crise des réfugiés syriens, la France a versé plus de 5 M€ d’aide humanitaire au Liban en 2014, auxquels s’ajoutent 10 M€ d’aide au développement dans les régions les plus touchées par les répercussions de la crise syrienne : 7 M€ ont notamment été versés en septembre 2014 au fonds fiduciaire de la Banque Mondiale mis en place à cet effet.
 
@@ -906,7 +877,6 @@ Finalité : Contribuer à la stabilisation de la Libye et à la lutte contre la 
 Finalité : Accompagner le processus de stabilisation et de reconstruction ainsi que le retour à la démocratie et à l’État de droit en renforçant notre relation bilatérale. Appuyer l’implantation des entreprises françaises. Soutenir le retour à la pleine souveraineté au niveau international. Bilan 2014 : Le rythme des contacts bilatéraux, qui s’était ralenti, s’est fortement intensifié depuis l’été 2014, alors que l’unité et l’intégrité de l’Irak sont apparues gravement menacées. La France s’est immédiatement mobilisée et le ministre des affaires étrangères s’est rendu dès le 10 août à Erbil pour superviser les premières livraisons d’aide humanitaire françaises. La France a également décidé de livrer des armes au Kurdistan irakien à partir du 13 août et le Président de la République, accompagné du ministre des affaires étrangères et du ministre de la Défense s’est rendu le 12 septembre à Bagdad et à Erbil pour témoigner du plein soutien de la France à l’Irak dans sa lutte contre Daech mais également dans la voie de la réconciliation et du redressement de l’Irak. Ce déplacement à haute portée symbolique, le premier d’un chef d’État après l’investiture de M. Abadi, a permis de préparer la Conférence internationale sur la paix et la sécurité en Irak, qui s’est tenue le 15 septembre à Paris,et a apporté le soutien résolu des vingt-neuf pays et organisations participants aux autorités irakiennes dans la voie du rassemblement et dans le combat contre le terrorisme. Mobilisée sur le plan diplomatique, la France l’est aussi militairement pour dégrader les capacités offensives de Daech. Le Président de la République française a décidé de lancer le 19 septembre 2014 l’opération Chammal afin d'apporter un soutien aérien pour réduire et affaiblir Daech, en réponse à la demande expresse du gouvernement irakien et dans le respect de la souveraineté de l’Irak. Outre notre aide humanitaire livrée à l’Irak en 2014, de près de 100 tonnes, la France s’est également engagée à soutenir les forces irakiennes et kurdes qui combattent Daech au sol et a confirmé sa participation au programme américain de formation Advise&Assit qui prend place en 2015. Notre soutien global et résolu est apprécié des autorités irakiennes et kurdes. Le premier ministre irakien, Haïder al-Abadi, a réservé sa première et seule visite en Europe, à l’occasion de la réunion de la coalition à Bruxelles, le 3 décembre, à la France et a été reçu par le Président de la République. Dans le cadre de la COP21, le ministre irakien de l’Environnement s’est déplacé en France et a été reçu par l’envoyé spécial du Président de la République pour la protection de la planète, Nicolas Hulot, le 21 novembre 2014.La France a également poursuivi ses activités de coopération et d’action culturelle, en dépit de conditions de sécurité dégradées, en maintenant ouverts les instituts culturels français de Bagdad, seul institut culturel occidental toujours en activité dans la capitale irakienne, et d’Erbil. Dans un contexte qui demeure difficile à appréhender, la France a continué à apporter son soutien aux entreprises françaises en facilitant les relations avec l’État central et en assurant la promotion du secteur privé français, dans la perspective d’une reconstruction en Irak d’ores et déjà estimée à plus de 600Mds$.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 35 -->
 
 ### Iran
 
@@ -923,7 +893,6 @@ Elle a dans le même temps accru son dialogue bilatéral avec les autorités ira
 - Mettre en œuvre et suivre les décisions nationales en matière d’engagement de nos forces en opérations extérieures, dans le cadre de l’OTAN, en particulier le désengagement en Afghanistan ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 - Assurer le suivi et contribuer à l’évaluation de la réintégration de la France aux structures militaires intégrées de l’OTAN et de la mise en œuvre de la réforme des structures militaires, de la gouvernance financière, du siège et des agences de l’OTAN lancée au Sommet de Lisbonne de novembre 2010 ;
 
@@ -958,7 +927,6 @@ Elle a dans le même temps accru son dialogue bilatéral avec les autorités ira
 - participer au renforcement, à l'universalisation et à la mise en œuvre des conventions (Convention sur l’Interdiction des Armes Chimiques, Convention sur l’Interdiction des Armes Biologiques) et du protocole de Genève de 1925, participer à la mise en œuvre des actions communes adoptées dans le cadre de l'UE.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
 Bilan 2014 : La France a œuvré pour que le démantèlement du programme chimique syrien soit mené à son terme et a assisté l’OIAC dans cette tâche. Elle a également maintenu sa vigilance pour prévenir la poursuite des allégations d’emploi d’armes chimiques en Syrie et soutenu la mission d’enquête de l’OIAC. La France a intensifié ses activités visant à renforcer la lutte contre la prolifération dans le domaine biologique, en renforçant le contrôle des exportations de biens à double usage et en poursuivant la promotion du concept de « revue par les pairs », mesure volontaire de transparence et de confiance permettant des échanges sur la mise en œuvre nationale dans le cadre de la CIAB.
 
@@ -981,7 +949,6 @@ Bilan 2014 : La France a contribué à la mobilisation des différentes enceinte
 Bilan 2014 : Depuis le 4 juin 2014, les autorisations d’exportation de matériels de guerre sont délivrées sous la forme d’une licence unique. Cette réforme a pour objectif de simplifier la procédure à deux niveaux, précédemment en vigueur, avec notamment la réduction du nombre d’actes administratifs et la diminution des délais d’instruction, tout en maintenant le même niveau de vigilance.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La France a participé pleinement aux efforts d’universalisation du Traité sur le commerce des armes (TCA), qui est entré en vigueur le 24 décembre 2014, après que 50 États, dont la France, l’ont ratifié. Elle a conduit des démarches dans plus d’une centaine de pays afin de les encourager à signer et ratifier le traité. Elle a également contribué à des missions de sensibilisation et de formation au contrôle des transferts d’armements conventionnels, notamment auprès de pays d’Afrique du Nord.
 
@@ -1033,7 +1000,6 @@ Sous-indicateur 1 : Pourcentage de résolutions adoptées par le Conseil de séc
 Sous-indicateur 2 : Pourcentage d’élections remportées par la France ou des français sur le nombre d’élections pour lesquelles la France ou des français étaient candidat.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 39 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1054,7 +1020,6 @@ Objectif : L’objectif reste que la France soit en mesure d'être à l'origine 
 Objectif : L'objectif de ce sous-indicateur est de maintenir l'influence de la France en termes de capacité à remporter des élections dans le cadre d'enceintes multilatérales, ces résultats étant acquis au moyen d'une véritable action de diplomatie d'influence. Bilan 2014 : En 2014, la France a présenté sa candidature à trois scrutins onusiens et soutenu huit candidats français en lice dans différentes organisations internationales et au sein d’organes associés. La France a vu son mandat renouvelé dans l’ensemble des assemblées où elle représentait sa candidature. Six des huit candidats soutenu par le Département ont été élus. Seuls deux candidats sur les huit en lice ont échoué. Il faut souligner la campagne très active organisée par le ministère pour soutenir la candidature de Marc Perrin de Brichambaut à un poste de juge à la Cour pénale internationale (CPI) et sa large victoire. On a pu noter une certaine dilution des voix européennes dans certaines enceintes internationales. Néanmoins, le résultat de la campagne des élections 2014 dans l’ensemble des enceintes internationales est, pour la France, très positif dans la mesure où il affiche un taux de réussite de 81 %.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### AXE 1 : LES PRINCIPALES NEGOCIATIONS DANS LES ENCEINTES INTERNATIONALES DES NATIONS-UNIES
 
@@ -1081,7 +1046,6 @@ Bilan 2014 : Au niveau du Conseil de sécurité des Nations Unies, la France s�
 Finalité : Protéger le patrimoine constitué par les biens culturels par l’application universelle de la Convention de l’UNESCO de 1970 concernant les mesures à prendre pour interdire et empêcher l’importation, l’exportation et le transfert de propriété illicites des biens culturels, éviter que le dispositif d’entraide judiciaire existant ne soit dilué par l’adoption des nouveaux instruments internationaux.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 41 -->
 
 Bilan 2014 : L’Assemblée générale des États parties à la Convention de 1970 a adopté les nouvelles directives opérationnelles élaborées par le Comité subsidiaire mis en place en 2013. La France est à l’initiative de plusieurs actions de sensibilisation à la lutte contre l’exportation et l’importation illégales de biens culturels concernant les pays en crise. Elle est également à l’initiative de la résolution sur la protection du patrimoine irakien adoptée à l’occasion de la 195e session du Conseil exécutif de l’Unesco. A l’ONU, elle a œuvré pour l’adoption de résolutions visant à condamner le trafic illicite de biens culturels en Irak et en Syrie, comme source de financement du terrorisme. Elle contribue par ailleurs à la formation de professionnels du patrimoine, des douanes et de la police à travers l’organisation de séminaires dédiés à l’étranger.
 
@@ -1104,7 +1068,6 @@ Finalité : Soutenir l’action de coordination d’ONU Femmes, soutenir les dif
 Bilan 2014 : La France s’est mobilisée lors de la 58 e session de la commission de la femme en mars 2014 pour que soit reconnue la place des femmes dans les Objectifs du développement durable. La France s’est ensuite fortement impliquée dans le processus d'élaboration de l'agenda post-2015. Cet engagement s’est poursuivi dans les négociations intergouvernementales à l’Assemblée générale des Nations unies. Le principe de la création d’un Groupe de travail ministériel francophone sur l’égalité femmes-hommes dans le programme de développement post-2015 a été acté lors de la réunion ministérielle francophone réunie en marge de la Commission de la condition de la femme des Nations Unies (10 mars 2014). La France a participé à de nombreuses manifestations sur ces problématiques et ratifié le 4 juillet 2014 la Convention du Conseil de l’Europe sur la prévention et la lutte contre la violence à l’égard des femmes et la violence domestique qui est entrée en vigueur le 1 er août 2014.  Des séminaires internationaux de haut niveau ont été organisés par le MAEDI sur les violences de genre en milieu scolaire (octobre 2014), sur les violences faites aux femmes (novembre 2014) et sur le bilan des 20 ans de Pékin (décembre 2014). Le MAEDI a procédé en 2014 à l’évaluation du premier plan national d’action de la France sur la mise en œuvre de l’agenda « Femmes, paix et sécurité ». Il a coordonné l’élaboration du deuxième plan national d’action 2015-2018.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### AXE 2 : LES PRINCIPALES REFORMES APPORTEES AU FONCTIONNEMENT ET A L’ARCHITECTURE DES ORGANISATIONS INTERNATIONALES
 
@@ -1139,7 +1102,6 @@ Finalité : Promouvoir au sein des institutions internationales de nouveaux mode
 Bilan 2014 : Dans le cadre des négociations en cours dans la sphère économique, sociale et environnementale des Nations unies (objectifs du développement durable, financement du développement, changement climatique, réforme de la gouvernance), la France a promu la nécessité d’accompagner la refondation des objectifs des Nations unies en la matière par une rationalisation de son organisation et de son fonctionnement à partir de 2015. Cette idée a trouvé un écho particulier dans le cadre des négociations sur les objectifs de développement durable, et s’est traduite par diverses initiatives onusiennes visant à formuler des propositions pour l’amélioration de l’efficacité et de la soutenabilité du système de développement des Nations unies, et le financement des activités opérationnelles de développement, très tributaires des contributions volontaires qui sont les plus menacées en période de crise. Dans la perspective du 70e anniversaire des Nations unies, la France a plaidé pour la poursuite et l’approfondissement de la réforme des Nations unies initiée en 2005 à l’occasion du sommet du Millénaire.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 43 -->
 
 ### OBJECTIF N° 4 Assurer un service diplomatique efficient et de qualité
 
@@ -1187,7 +1149,6 @@ Le sous-indicateur 4.3.1. « Ratio d’efficience de la fonction ressources huma
 - un dénominateur comprenant l’effectif total du ministère. La gestion administrative des agents du ministère des Affaires étrangères et du Développement international est centralisée et s’opère par corps et par catégorie du plafond d’emploi ministériel. Tous les postes de travail des gestionnaires sont imputés sur le programme 105 et les effectifs gérés se répartissent entre tous les programmes. Le ratio s’applique à l’ensemble du plafond d’emploi ministériel.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le périmètre des effectifs gestionnaires est limité à la direction des ressources humaines, en administration centrale. A l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des personnels de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du temps de travail. Les effectifs consacrés au pilotage et à la politique des compétences relèvent de la sous-direction de la politique des ressources humaines. Les effectifs consacrés aux conditions de travail regroupent les agents de la délégation pour la politique sociale. Les effectifs organisant la formation appartiennent à la sous-direction de la formation et des concours (comprenant notamment l’Institut de formation aux affaires administratives et consulaires, ainsi que l’Institut diplomatique et consulaire). Les autres agents de la DRH sont rassemblés dans les effectifs « administrants et gérants ».
 
@@ -1237,7 +1198,6 @@ Pour le ratio SUB/SHON, c’est la surface utile brute (SUB) totale du patrimoin
 *Pour le ratio SUB/SHON, la prévision actualisée 2014 n’a pas été calculée dans le PAP 2015 car ce ratio a été remplacé par le ratio SUN/SUB, conformément à l’annexe V de la circulaire 2PERF-14-3001 du 1er avril 2014.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 45 -->
 
 Pour le ratio SUN/Poste de travail, la part d’administration centrale de l’échantillon a été redéfinie pour écarter les surfaces dédiées aux archives, au dépôt, à la technique, à l'imprimerie, à l'hébergement, à l'action sociale, à la restauration et est désormais limitée aux sites administratifs selon le détail suivant :
 
@@ -1295,7 +1255,6 @@ Les gains relatifs aux actions d’achat sont calculés suivant la méthode inte
 Gains relatif aux actions d’achat = montant de référence sur la durée des marchés – nouveaux montants estimés sur la durée des marchés. Gains ramenés sur une base annuelle.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1328,7 +1287,6 @@ La tendance à la hausse du ratio d’efficience bureautique entre 2012 et 2014 
 D’autre part, afin de s’adapter aux nouveaux besoins de mobilité et de connectivité des diplomates dans le monde, la direction des systèmes d’information a développé son offre de postes mobiles, dont le coût plus important est lié au niveau de service attendu tant au plan de la sécurité que de la haute disponibilité. Enfin, les paiements relatifs à la migration vers Windows 7, évolution rendue impérative pour des questions de sécurité, se sont échelonnés sur le triennal 2012-2014, la dépense ayant été engagée dans sa totalité fin 2011.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 47 -->
 
 ### 4.3 EFFICIENCE DE LA GESTION IMMOBILIERE
 
@@ -1363,7 +1321,6 @@ Le périmètre de l’indicateur d’entretien lourd/SUB porte uniquement sur le
 Le mode de calcul actuel explique la faiblesse du ratio entretien lourd/SUB, qui s’établit à 1,61€ / m2 de SUB en 2014, dans la lignée des réalisations précédentes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### 4.4 RESPECT DES COUTS ET DELAIS DES GRANS PROJETS D'INVESTISSEMENT
 
@@ -1415,7 +1372,6 @@ du projet
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 49 -->
 
 <!-- tableau id=p049-t116 pages=49 -->
 | Projet | Initialisation › OPERATIONS | Durée initiale › OPERATIONS | Durée révisée › EN PHASE TRAVAUX | Écart durée › EN PHASE TRAVAUX | Coût initial du projet | Coût révisé du projet | Dépassement de coût |
@@ -1448,7 +1404,6 @@ Les dépassements en coût (5 projets) et en délais (4 projets) des opérations
 - Le projet global d’aménagement du siège général de l’OTAN à Bruxelles (piloté par l’OTAN) a connu un décalage de coût, induit par le contexte sécuritaire du site. Ce dépassement a eu pour conséquence un chiffrage revu à la hausse par les entreprises consultées pour l’aménagement du plateau de la Représentation Permanente Française à l’OTAN (piloté par le MAEDI). L’augmentation du coût est également due aux prescriptions spécifiques portant sur les systèmes d’information, compte tenu des réseaux informatiques MINDEF et MAEDI « hors normes » pour ce projet.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Les dépassements en coût constatés pour les projets en phase « conception » (1 projet) sont généralement induits par des modifications du cahier des charges (programme) et du contexte général de l’opération au cours de ces études :
 
@@ -1471,7 +1426,6 @@ Des actions à caractère environnemental ont été entreprises, avec notamment 
 La mise en place d’un accord cadre relatif à l’assistance aux projets web a permis de faire application des dispositions de l’article 14 du code des marchés publics en prévoyant, dans son lot 3 «  développement et maintien en conditions opérationnelles des applications web », une clause obligatoire d’insertion par l’activité économique de personnes éloignées de l’emploi.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1526,7 +1480,6 @@ La mise en place d’un accord cadre relatif à l’assistance aux projets web a
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1573,7 +1526,6 @@ La mise en place d’un accord cadre relatif à l’assistance aux projets web a
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 53 -->
 
 <!-- tableau id=p053-t237 pages=53 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1616,7 +1568,6 @@ La mise en place d’un accord cadre relatif à l’assistance aux projets web a
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1665,7 +1616,6 @@ La mise en place d’un accord cadre relatif à l’assistance aux projets web a
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 55 -->
 
 <!-- tableau id=p055-t150 pages=55 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -1716,7 +1666,6 @@ La mise en place d’un accord cadre relatif à l’assistance aux projets web a
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p056-t138 pages=56 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1727,7 +1676,6 @@ La mise en place d’un accord cadre relatif à l’assistance aux projets web a
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1782,7 +1730,6 @@ Sur les crédits hors dépenses de personnel (HT2), plusieurs mouvements réglem
 [^1]: 1 190 000
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le programme a également fait l’objet de décrets de transfert pour un montant cumulé de 1,8 M€ en AE et 2 M€ en CP (T2 inclus), qui se décompose de la façon suivante :
 
@@ -1823,7 +1770,6 @@ Le décret d’annulation en date du 19 janvier 2015 a annulé la réserve léga
 Un mouvement de fongibilité asymétrique de 1,19 M€ a été effectué au sein du programme 105 au profit du titre 3 afin de permettre notamment le remboursement des frais de bouche des gendarmes. Par ailleurs, la LFR de fin d’année a annulé -10,2 M€ correspondant à l'annulation de la réserve légale hors CAS pensions de tous les programmes du MAEDI (-4,7 M€) ainsi que le gain au change constaté pour les agents de droit local minoré de la perte au change-prix des rémunérations des personnels expatriés, enregistrée entre la période de préparation du PLF 2014 en 2013 et la gestion 2014 (-5,5 M€). Au total, ces annulations de crédits étaient réparties de la façon suivante : -5,1 M€ pour le P105, -2,2 M€ pour le P151, -0,8 M€ pour le P185 et -2,1 M€ pour le P209.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 59 -->
 
 Au total, les crédits ouverts, après mouvements et LFR, se sont établis à 1 085,9 M€.
 
@@ -1862,7 +1808,6 @@ En début de gestion 2014, les crédits de la LFI ont été gelés à hauteur de
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p060-t114 pages=60 -->
 | Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
@@ -1909,7 +1854,6 @@ Difficilement retraçable dans Chorus compte tenu de la structure particulière 
 La consommation d’ETPT s’établit en 2014 à 14 108 ETPT toutes catégories d’emplois et tous programmes confondus, soit 97,26 % du plafond autorisé d’emplois qui était fixé à 14 505 ETPT, contre 96,70 % en 2013. Le plafond d’emplois des deux missions du ministère (« Action extérieure de l’État » et « Aide publique au développement ») a été diminué de 290 ETPT entre 2013 et 2014, hors transferts, par application du schéma d’emplois fixé à -190 ETPT et d’une correction technique de -100 ETPT. En gestion, on constate une évolution inférieure traduisant les mesures de régulation prises sur les effectifs en 2014 : la consommation en ETPT sur l’année est ainsi passée de 14 306 ETPT en 2013 à 14 108 ETPT en 2014, soit une baisse de 198 ETPT. Cependant, du fait de la mesure de périmètre portant sur 3 ETPT transférés au lycée franco-australien de Canberra, le schéma d’emplois réalisé en 2014 s’établit à 195 ETPT.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 61 -->
 
 - En catégorie G1, la consommation se situe à 2 987 ETPT, soit 97,65 % du plafond ;
 
@@ -1962,7 +1906,6 @@ Les écarts constatés par catégorie s’expliquent de la façon suivante :
 - dans la catégorie G3, le schéma d’emplois exécuté (-77 ETP contre -63 ETP) rend compte d’une sous-consommation d’emplois due essentiellement à des relèves, sur des emplois d’expert technique international (ETI), qui n’ont pu se réaliser comme prévu avant le 31 décembre en raison de procédures de recrutement très longues et complexes (agrément des gouvernements étrangers, préavis des candidats retenus, délai d’obtention du visa, etc.) ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - dans la catégorie G4, le solde de +5 ETP contre -10 ETP fixé au schéma d’emplois (écart de 15) prend en compte la réintégration en 2014 des 11 postes de coopérants militaires qui avaient été gelés en 2013 dans le cadre d’une mesure prise en gestion au regard des tensions sur la masse salariale, ainsi que de 4 postes de coopérants militaires qui n’avaient pu être redéployés en 2013 vers d’autres pays, à la suite du rapatriement à l’automne 2013 des coopérants basés en Centrafrique ;
 
@@ -2011,7 +1954,6 @@ PROGRAMME 105 Consommation d'ETPT La consommation du programme 105 s’établit 
 La consommation des crédits du titre 2 s’est établie à 100 % des crédits ouverts (LFI ajustée des ouvertures et annulations) en raison du décret d'annulation intervenu le 19 janvier 2015.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 63 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2060,7 +2002,6 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 Le ratio global gérants/gérés, qui s’établit à 2,28 %, fait l’objet d’une méthodologie commune à tous les ministères. La gestion administrative des agents du ministère des Affaires étrangères et du développement international est très centralisée, et s’opère par corps et par catégorie du plafond d’emplois ministériel. Tous les postes de travail des gestionnaires sont imputés sur le programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi, les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emploi ministériel. 1/ Le périmètre des effectifs gestionnaires est limité à la direction des ressources humaines, en administration centrale. A l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des personnels de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du temps de travail.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les effectifs consacrés au pilotage et à la politique des compétences relèvent de la sous-direction de la politique des ressources humaines. Les effectifs consacrés aux conditions de travail regroupent les agents de la délégation pour la politique sociale. Les effectifs organisant la formation appartiennent à la sous-direction de la formation et des concours (comprenant notamment l’Institut de formation aux affaires administratives et consulaires, ainsi que l’Institut diplomatique et consulaire). Les autres agents de la DRH sont rassemblés dans les effectifs « administrants et gérants ».
 
@@ -2101,7 +2042,6 @@ Le socle de l’exécution 2013 hors CAS pensions du programme 105 a fait l’ob
 L’impact du schéma d’emplois en masse salariale a permis de réaliser -4,18 M€ d’économies. Ce montant tient compte des suppressions réalisées en 2014 mais également de l’extension en année pleine (EAP) des suppressions effectuées en 2013. Sur l’ensemble des programmes du périmètre ministériel, l’impact du schéma d’emplois s'élève à - 12,42 M€ pour une prévision en PAP 2014 de -9,8 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 65 -->
 
 Les mesures catégorielles ont représenté un coût de 3,2 M€ pour le ministère et de 1,79 M€ pour le programme 105, à mettre en regard d'une dotation ministérielle à hauteur de 3,5 M€. Cet écart résulte notamment de l'absence de mise en oeuvre en 2014 de la deuxième phase de revalorisation de la rémunération servie à certains volontaires internationaux.
 
@@ -2134,7 +2074,6 @@ La comparaison entre prévision et réalisation doit en outre tenir compte de l'
 Pour les agents expatriés relevant des trois catégories d’emplois G2, G3 et G4, ces coûts intègrent les indemnités de résidence à l’étranger qui sont revues chaque trimestre, selon les évolutions monétaires de change et de prix de chaque pays, afin de maintenir constant le pouvoir d’achat des agents expatriés (en cas d’appréciation de l’euro, les indemnités sont diminuées pour neutraliser les effets d’aubaine, en cas de dépréciation, les indemnités sont augmentées pour compenser la perte de pouvoir d’achat). Par conséquent, les coûts sont susceptibles de varier d’une année sur l’autre de manière significative.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS pensions), il convient de préciser que les régimes sur lesquels reposent les charges patronales hors CAS évoluent sensiblement selon les législations et organismes locaux.
 
@@ -2178,7 +2117,6 @@ Les mesures en faveur des bas salaires ont totalisé 2,86 M€ pour le ministèr
 Les crédits prévus au titre des mesures catégorielles en LFI 2014 s’élevaient au niveau ministériel à 3,5 M€. Au terme de la gestion 2014, 3,2 M€ ont été consommés, la mesure de revalorisation des indemnités mensuelles pour les volontaires internationaux n’ayant pu être menée à bien avant la fin de l’année comme prévu initialement.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 67 -->
 
 La ventilation de l’enveloppe dédiée aux différentes mesures mises en œuvre est la suivante pour le programme 105 :
 
@@ -2226,7 +2164,6 @@ Nota bene : les bénéficiaires indiqués dans le tableau supra sont des effecti
 De manière liminaire, il convient de préciser que les données relatives au nombre de bénéficiaires du RAP 2014 ne peuvent être comparées à celles du RAP 2013 suite à une modification du mode de calcul, notamment concernant les allocations pour perte d’emploi. Les données du RAP 2013 correspondaient au nombre total de dossiers traités dans l'année alors que les données du RAP 2014 correspondent effectivement au nombre de bénéficiaires stricto sensu.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les dépenses au titre des prestations sociales s’élèvent à 8,52 M€ en 2014 pour l'ensemble des programmes du périmètre ministériel. Elles s'établissent à 5,05 M€ pour le programme 105, soit une augmentation de 14,59 % par rapport à 2013. Cette hausse est en particulier due à l'évolution du périmètre des dépenses de prestations facultatives. En effet, les prestations facultatives (prestations culturelles sportives et de loisirs telles que les chèques vacances, aides aux mères et aux familles, secours) sont désormais imputées en titre 2 (dépenses de personnel).
 
@@ -2255,7 +2192,6 @@ Les dépenses de protection sociale sont liées au marché d’assurance mis en 
 Les dépenses de Mutuelle et association correspondent aux subventions versées en 2014 à la Mutuelle des Affaires étrangères (10 400 adhérents en 2014) et à diverses associations à caractère social (2 700 adhérents en 2014). Les dépenses de prévention concernent la prise en charge des frais médicaux induits par les départs en poste (consultations, analyses médicales) mais également les moyens matériels de la médecine de prévention, dont l’activité ordinaire se traduit par environ 3 100 consultations par an, dont plus de la moitié sont relatives aux visites de départ en poste, les autres concernant notamment le recrutement, la titularisation, la visite quinquennale ou une surveillance médicale spéciale. Les autres types de dépenses concernent principalement les frais liés à la réservation de 22 berceaux en crèche (374 774 €), mais également la prise en charge des arbres de Noël parisiens et nantais auxquels ont participé 2200 invités (agents et enfants), la prise en charge des frais de transports de 25 stagiaires, ainsi que  les 400 consultations effectuées par les divers intervenants sociaux (57 440 €).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 69 -->
 
 <!-- tableau id=p069-t161 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2291,7 +2227,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2306,7 +2241,6 @@ En 2014, 1 139,81 M€ de CP ont été consommés :
 - les engagements 2014 non couverts par des paiements en 2014, qui représentent 7,97 M€, sont constitués pour l’essentiel des restes à payer (5,34 M€) et des charges à payer (2,26 M€).
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2360,7 +2294,6 @@ Les dépenses du centre de crise s'élèvent à 2,2 M€ en AE et 2,55 M€ en C
 - à la gestion de crises dans les postes à l'étranger : 0,08 M€ en AE et CP, principalement utilisés dans le cadre de la lutte contre le virus Ebola.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ETAT-MAJOR
 
@@ -2405,7 +2338,6 @@ PROTOCOLE
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 73 -->
 
 ### Visites d’État, de chefs d’État ou de travail
 
@@ -2428,7 +2360,6 @@ La dotation initiale de 6,96 M€ en LFI était composée de 2,46 M€ pour couv
 Comme l’année précédente, les crédits prévus en LFI (0,14 M€) ont été insuffisants pour couvrir les dépenses consacrées aux distinctions honorifiques, soit 0,30 M€ en AE et 0,39 M€ en CP. En effet, la hausse des demandes de décorations concernant les vétérans de la 2e guerre mondiale constatée depuis 2012 se poursuit.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Frais d’interprétation et de traduction
 
@@ -2462,7 +2393,6 @@ La consommation sur cette ligne (0,45 M€ en AE et 0,44 M€ en CP) est en augm
 Autres actions de communication et multimédia telles que la production et l’enregistrement d’images, la participation à des manifestations grand public, l’élaboration d’outils de communication et la réalisation de supports d’information sur la France et les postes à l’étranger : Les dépenses (0,49 M€) sont inférieures au budget inscrit en LFI ainsi qu’à celles réalisées en 2013 en raison du report, voire de l’annulation, de plusieurs projets.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 75 -->
 
 Programme d’invitation de journalistes étrangers qui permet de relayer les positions de la France auprès de la presse étrangère et contribue à la promotion de la France dans le monde Sur le montant total consommé en 2014 (0,56 M€ en AE et en CP), la somme de 0,46 M€ a été réglée à Campus France, chargé de financer les séjours en France de journalistes invités (hébergements, restauration, location de véhicules, traductions…).
 
@@ -2507,7 +2437,6 @@ Crédits d’intervention destinés au Cabinet du ministre : 0,81 M€ en AE et 
 - la défense des droits de l’Homme (0,10 M€ soit 18 % des crédits).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le volume financier absorbé par les aides et secours s’élève à 18 500 €. Par ailleurs, à la demande du service du Protocole, 0,22 M€ ont été consacrés au financement d’associations pour des actions menées dans le cadre du sommet de la francophonie à Dakar. Crédits d’intervention du Centre d’analyse, de prévision et de stratégie : 1,13 M€ en AE et CP. La part consacrée aux subventions s‘est élevée à 0,47 M€ en AE et CP. Les principaux instituts soutenus sont l’Institut français des relations internationales (IFRI), l’Asia-Centre, la Fondation pour la recherche stratégique (FRS) et l’Institut de relations internationales et stratégiques (IRIS). Les crédits consacrés au Programme d’Invitation des Personnalités d’Avenir en administration centrale ont été de 0,60 M€ en AE et CP. De plus, 0,06 M€ a été transféré vers les postes à l’étranger pour la prise en charge notamment des billets d’avion et des cours de français au profit des personnalités d’avenir.
 
@@ -2545,7 +2474,6 @@ Les montants de consommation restitués par Farandole font apparaître des monta
 Les montants de consommation font apparaître des montants imputés par erreur au titre des dépenses de fonctionnement de l'action 2 à hauteur de 0,05 M€ en AE et en CP. Les montants corrigés s'élèvent donc à 0,01 M€ en AE et en CP.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 77 -->
 
 Information et de communication du Cabinet du ministre délégué chargé des Affaires européennes : 9 153 euros en AE et CP.
 
@@ -2579,7 +2507,6 @@ Contributions européennes: 38,5 M€ en AE et en CP. Les appels reçus en 2014 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p078-t162 pages=78 -->
 - **Titre** : ACTION N° 04 Contributions internationales
@@ -2618,7 +2545,6 @@ Les contributions internationales et les opérations de maintien de la paix ont 
 Consommation : 349,5 M€ (AE=CP) L’exécution des OMP, inférieure à la dotation de la LFI, s’explique par le calendrier exceptionnel du budget adopté en 2014-2015. En effet le budget annuel des OMP est adopté pour une période qui s’étend de juillet à juin de l’année suivante. En juillet 2014, en raison de leur poids financier et de la difficulté à prévoir leur évolution à long terme, les budgets de cinq OMP (MINUL, ONUCI, MINUAD, MINUSCA et MINUSS) n’ont été adoptés exceptionnellement que pour un semestre alors que la prévision budgétaire était établie pour une année entière dans le projet de loi de finances 2014. De plus, le budget du deuxième semestre de ces OMP n’a été adopté qu’en décembre 2014 et les appels de fonds ne sont parvenus au ministère qu’en janvier 2015. Par ailleurs, d’autres contributions aux OMP pour la période du 1er juillet 2014 au 30 juin 2015 n’ont pu être liquidées avant le 31 décembre 2014, en raison du renouvellement ultérieur des mandats. En conséquence, la réserve de précaution 2014 ainsi que des crédits non consommés fin 2014 ont été reportés pour engagement et paiement en 2015, à hauteur de 117 M€ pour couvrir l’essentiel de ces restes à payer. Les opérations de maintien de la paix ont par ailleurs connu en 2014 les évolutions suivantes :
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 79 -->
 
 - une revue à la baisse des mandats de certaines opérations : MINUSTAH (Haïti), ONUCI (Côte-d’Ivoire) MINUL (Libéria) ;
 
@@ -2653,7 +2579,6 @@ Consommation : 349,5 M€ (AE=CP) L’exécution des OMP, inférieure à la dota
 Consommation (AE=CP) : 169,75 M€ Le montant exécuté est supérieur à la LFI 2014 (168,23 M€) de 1,5 M€ seulement, dû principalement à une contribution exceptionnelle à l’OCSE pour répondre à la crise en Ukraine (création d’une mission spéciale d’observation – MSOU). Cette exécution conforme à la LFI est le fruit de la politique active menée par le MAEDI au sein des enceintes de négociation des organisations internationales en faveur d’une politique de rigueur budgétaire, via la poursuite de la « croissance nominale zéro » des budgets des organisations. Les contributions payées en euros ont représenté 22 % de l’ensemble des crédits consommés. Les appels reçus en 2014 ont été payés en totalité.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p080-t140 pages=80 -->
 - **Titre** : La contribution française aux budgets des principales organisations s’établit comme suit pour 2014 :
@@ -2697,7 +2622,6 @@ Consommation (AE=CP) : 197,88 M€ Le montant exécuté est inférieur à la LFI
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 81 -->
 
 <!-- tableau id=p081-t162 pages=81 -->
 - **Titre** : ACTION N° 05 Coopération de sécurité et de défense
@@ -2736,7 +2660,6 @@ Après correction des erreurs d’imputations affectant l’action 5, le montant
 Le montant de consommation ne prend pas en compte des dépenses imputées par erreur pour l'essentiel sur le titre 3 de l'action 5 qui représente 0,49 M€ en AE et 0,48 M€ en CP. Les consommations s’élèvent donc à 18,75 M€ en AE et 18,56 M€ en CP, auquel s’ajoute un décret de transfert 4,66 M€ en AE et CP effectué au profit du ministère de la Défense dans le cadre du remboursement des frais de formation de stagiaires étrangers. La formation des élites et des cadres militaires a généré des dépenses pour un montant de 15,85 M€ en AE et 16,08 M€ en CP. Ce budget a été consacré aux projets liés à la participation de la France à la formation militaire et de sécurité intérieure à l’étranger. Axe prioritaire d’intervention de la DCSD, l’offre de formation a été sensiblement augmentée au sein du réseau des Écoles nationales à vocation régionale (+23 %) par rapport à 2013, à budget constant. L’ingénierie de sécurité et de défense représente une consommation de 7,55 M€ en AE et 7,14 M€ en CP. Le montant en AE intègre les dépenses liées au projet « European Union Police Services Training » (EUPST) qui bénéficie d’un fonds de concours de l’Union Européenne à concurrence de 0,4 M€. La dotation destinée à l’ingénierie permet d’améliorer les conditions nécessaires à la gestion des projets relatifs à l’expertise auprès des armées, au renforcement de l’État de droit et de sécurité intérieure, à l’appui au commandement et au renforcement des capacités opérationnelles.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p082-t304 pages=82 -->
 - **Titre** : ACTION N° 06 Soutien
@@ -2784,7 +2707,6 @@ Les montants ne prennent pas en compte des dépenses de fonctionnement de l'acti
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 83 -->
 
 ### Frais de missions des services
 
@@ -2807,7 +2729,6 @@ Les crédits consacrés aux frais de justice s’établissaient en LFI 2014 à 0
 Les dépenses de fonctionnement courant pour les services d’administration centrale ont excédé le montant alloué en LFI de 0,57 M€ en CP. Il s’agit pour la quasi-totalité de la prise en charge provisoire par l’activité des prestations d’accueil sur les sites du ministère, fournies depuis fin 2013 par l’UGAP alors qu’elles étaient auparavant inclues dans un marché multiservices destiné plus généralement à la maintenance des sites. L’activité a également supporté en 2014 les dépenses de location et d’entretien des copieurs de reprographie professionnelle du ministère (0,13 M€ annuels) et reçu un transfert en gestion des crédits correspondants depuis le budget de fonctionnement des systèmes d'information. La consommation d’AE en revanche a été contenue dans la dotation de l’activité. Cet important décalage entre les commandes et les paiements s’explique au premier rang par l’engagement en octobre 2013 pour 12 mois de la nouvelle convention UGAP de prestations d’accueil. L’engagement 2014-2015 a, quant à lui, été rattaché à l’activité de sécurité en conséquence du transfert de la gestion de ces prestations au service de la sécurité diplomatique, ce afin de permettre une meilleure synergie avec les services de gardes de sécurité. L’écart entre les consommations d’AE et de CP a également été creusé par la livraison en 2014 de commandes de mobilier passées en 2013 et d’opérations de déménagement, alors que les commandes effectuées en 2014 ont été de moindre volume.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Fonctionnement des services nantais
 
@@ -2826,7 +2747,6 @@ Les dépenses réalisées au titre de la Valise diplomatique s’élèvent à 6,
 En 2014, la rémunération de l’agence de voyage s’élève à 0,39 M€ et 0,012 M€ au titre des frais de l’expert-comptable qui est chargé de l’assistance au contrôle de l’exécution financière du marché. Le marché voyagiste prévoit une rémunération de l’agence proportionnelle à la réalisation d’économies sur l’achat de billetterie. Une remise de 0,09 M€ a été obtenue à ce titre. La fongibilité des crédits a permis le financement à hauteur de 0,06 M€ des travaux d'implémentation et de formation de conduite du changement nécessaires à la mise en œuvre de la convention UGAP qui est entrée en vigueur le 1er janvier 2015.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 85 -->
 
 ### Achats en France et dépenses exceptionnelles
 
@@ -2874,7 +2794,6 @@ Les dépenses d'action sociale du ministère se décomposent principalement de l
 - restauration : 1,34 M€ d’AE et 1,25 M€ de CP ont été consommés en 2014, dont 1 M€ de CP pour le prestataire de restauration collective des sites parisiens ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - protection sociale des volontaires internationaux : 0,55 M€ en AE et en CP ont été consommés dans le cadre du marché d’assurance mis en place pour la protection sociale des volontaires internationaux ;
 
@@ -2912,7 +2831,6 @@ Cette ligne correspond au remboursement des mises à disposition de personnels, 
 Les crédits dédiés à l’entretien et la maintenance sont consommés en majorité par un marché pluriannuel dit « multiservices ». En 2014, les paiements sur ce marché ont représenté 73 % des crédits alloués à l’activité en LFI. Le marché multiservices comprend une part forfaitaire qui concerne les dépenses récurrentes relatives aux déménagements courants, à l’entretien des espaces verts, au nettoyage des locaux, à l’évacuation des déchets et au pilotage de l’ensemble de ces prestations. Ce forfait représente à lui seul une dépense de 3,3 M€ en 2014. Sont également financées par l’activité les prestations sur commandes pour des travaux ponctuels qui ne sont pas rattachables au programme 309 « Entretien des bâtiments de l’Etat », soit qu’ils ne soient pas éligibles (entretien de l’occupant), soit que la dotation sur le programme 309 ne permet pas leur réalisation : petits travaux de peinture, sols, plomberie, travaux de cloisonnement, opérations diverses de maintenance préventive et curative ainsi que des besoins ponctuels en nettoyage. Ces commandes sont passées sur le marché multiservices ou auprès d’autres entreprises pour les prestations non prévues au marché.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 87 -->
 
 ### Entretien et maintenance Nantes
 
@@ -2939,7 +2857,6 @@ Les principaux projets de décoration financés en 2014 ont concerné, à l’é
 Le ministère a réglé en 2014 des loyers budgétaires pour 10 emprises, d’un coût variant de 15, 98 M€ pour le plus élevé, (site de la rue de la Convention à Paris) à 0,18 M€ (locaux d’archives diplomatiques et administratives de Nantes).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’activité a bénéficié d’un redéploiement interne à hauteur de 2,35 M€. Cet ajustement en gestion par rapport aux prévisions de la LFI est lié à la difficulté de prévoir avec précision les dépenses pour une année n avant le mois de novembre de l'année n-1, date à laquelle est publié le taux d'indexation par le Service France Domaine.
 
@@ -2987,7 +2904,6 @@ Pour la sécurité passive de l’administration centrale, 1,11 M€ d'AE et 1,3
 Les prestations de sécurité humaine liées à la sécurité incendie s'inscrivent dans le cadre de la convention annuelle passée avec l'UGAP. La dotation de l'activité n'a pas permis de couvrir toutes les dépenses, elle a donc fait l'objet d'un redéploiement de crédits financé par des crédits de sécurité.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 89 -->
 
 ### INFORMATIQUE
 
@@ -3018,7 +2934,6 @@ Projets (fonctionnement et investissement) 3,09 M€ et 3,30 M€, respectivemen
 Les dépenses en matière de maintenance corrective et évolutive des 200 applications du ministère s’élèvent à 3,67 M€ en AE et 3,89 M€ en CP. En 2013, ces dépenses ont représenté 4,06 M€ en AE et 4,14 M€ en CP. Cette baisse très significative s’explique par l’arrêt de l’application SCHUMAN qui traitait du télégramme diplomatique. Toutefois, le vieillissement du parc applicatif et le départ des programmeurs qui maintenaient en interne ces applications nécessite de recourir à encore plus d’externalisation. Les coûts de cette activité restent donc encore très élevés au regard du budget consacré aux nouveaux projets.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Bureautique
 
@@ -3043,7 +2958,6 @@ Les crédits alloués ont permis de financer la gouvernance et l’urbanisation 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 91 -->
 
 Les montants restitués par farandole ne prennent pas en compte des dépenses d'investissement imputées par erreur sur d'autres actions du programme ou sur les dépenses de fonctionnement de l'action 7 à hauteur de 0,17 M€ en AE et 0,35 M€ en CP. Le montant corrigé des dépenses d'investissement est de 18,85 M€ en AE et 19,58 M€ en CP.
 
@@ -3084,7 +2998,6 @@ Le service de la sécurité diplomatique a mené en collaboration avec 130 poste
 - Bujumbura : 1,31 M€ en AE et 0,295 M€ en CP ; -Dakar : 2,05 M€ en AE et 1,63 M€ en CP) ; -Nouakchott : 1,599 M€ AE/CP ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 -Beyrouth : 1,44 M€ en AE et 1,43 M€ en CP ; -Niamey : 0,293 M€ en AE et 0,110 M€ en CP ; -Téhéran : 0,247 M€ en AE et CP ; -Moscou : 0,986 M€ en AE et CP ; -Karachi : 0,337 M€ en AE et CP ; -Sanaa : 0,741 M€ AE et 0,145 M€ en CP ; -Islamabad : 1,217 M€ en AE et 0,746 M€ en CP ; -Ouagadougou : 0,179 M€ en AE et 2,048 M€ en CP ; -Tripoli : 0,968 M€ en CP.
 
@@ -3127,7 +3040,6 @@ Les montants de consommation restitués par Farandole font apparaître des monta
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 93 -->
 
 Les montants restitués par farandole ne prennent pas en compte des erreurs d'imputation à hauteur de 0,05 M€ en AE et -0,13 M€ en CP. Le montant corrigé des dépenses de fonctionnement est de 214,67 M€ en AE et 212,22 M€ en CP.
 
@@ -3160,7 +3072,6 @@ La consommation est supérieure à la dotation LFI du fait de perception de ress
 - Attribution de produits 01-2-3-00001 « Produits des recettes au titre de la location d'immeubles diplomatiques et consulaires à l'étranger ». Cette ADP est gérée par la Direction des immeubles et de la logistique (DIL) qui transfère au bureau des moyens des postes à l’étranger (MPE) 70 % des crédits ouverts sur cette ADP. En 2014, le ministère a bénéficié de 0,85 M€ en AE et de 0,84 M€ en CP. 0,3 M€ de crédits ont été délégués aux postes et fléchés pour la prise en charge de dépenses d'entretien immobilier. Ces crédits ont été entièrement consommés. Il convient également de noter que les moyens des postes peuvent être augmentés des recettes obtenues au titre de la valorisation du patrimoine immatériel de l’État, notamment la location des résidences qui donnent lieu à l'ouverture de crédits au titre de l'attribution de produits 01-2-3-447 créée à cet effet. Cette attribution de produits est gérée au titre de l'immobilier à l'étranger. Les crédits ouverts au titre de l'ADP et envoyés dans les postes peuvent être utilisés pour des dépenses qui relèvent du périmètre « fonctionnement des ambassades ». En 2014, 501 193 € en AE et 483 832 € en CP ont été consommés au titre de l'ADP 01-2-3-00447 pour des dépenses relevant du périmètre MPE. Le montant des rétablissements de crédits s'élève à 4,03 M€. Il s'agit, pour l'essentiel, des remboursements de TVA payée par les postes et reversée par les autorités locales. Fonctionnement courant : La dotation LFI 2014 était fixée à 48,59 M€. Cette somme a été réduite de 19,5 M€ afin de doter deux nouvelles activités créées en 2014 pour suivre l'évolution des consommations d'énergie, dotée de 14 M€ et de téléphonie, dotée de 5,5 M€. Cette activité affiche une consommation de 31,27 M€ en AE et de 30,43 M€ en CP. Une consommation qui excède les crédits ouverts en LFI en raison des rétablissements de crédits obtenus plus un montant de 2,28 M€ et l'utilisation de crédits ouverts au titre de l'attribution de produits 01-2-3-00447 pour un montant de près de 0,18 M€. 33 % de ces crédits sont destinés au paiement des dépenses contractuelles. Le redéploiement des gardes de sécurité des pays européens vers les zones plus sensibles, qui a débuté en 2014 et se poursuit jusqu'en 2016, s'accompagne d'une remise à niveau des dispositifs de sécurité passive et des procédures de sûreté de nos postes et nécessite l'installation de matériels de sécurité passive avec des contrats de maintenance. Par ailleurs, les hausses salariales appliquées dans les pays sont répercutées sur le montant des prestations entraînant une augmentation du coût des contrats.. Si des gains sont réalisés sur les crédits de T2 de la masse salariale, l'externalisation des prestations entraîne une augmentation des dépenses de fonctionnement de T3, qui doit être compensée par une réduction des dépenses compressibles.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Frais de représentation de l'UNESCO
 
@@ -3175,7 +3086,6 @@ Pour l'exercice 2014, la consommation s'élève à 9,29 M€ pour une dotation e
 La dotation LFI 2014 était de 12,11 M€ pour une consommation totale de 11,65 M€. 9,01 M€ ont été consommés par les postes pour la prise en charge des frais de voyages statutaires et de missions. Les voyages statutaires (congés, ruptures, concours) représentent 76 % de la consommation des postes pour un montant de 6,96 M€. Les missions en France représentent 10 % des dépenses de voyages et missions payées par les postes, et les missions hors circonscription 7,2 %. Les formations en France avec une dépense de 0,54 M€ représentent 5,8 % des dépenses de voyages et missions des postes. Des marges ont été dégagées par les postes en achetant les billets par anticipation dès lors que les dates de voyage peuvent être connues à l'avance, ou sur internet sans passer par une agence de voyage. À noter que 2,64 M€, en plus des 9,01 M€ cités précédemment, de dépenses ont été imputées sur cette activité et concernent la prise en charge, par l'administration centrale, des voyages de mutations des agents expatriés ainsi que les voyages de congés des ayants-droit restés en France qui bénéficient d'un droit à voyage en fonction du temps de séjour applicable à l'agent résidant à l'étranger. Ces crédits relèvent de l'opération budgétaire « Indemnités de changement de résidence ».
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 95 -->
 
 ### Formation linguistique
 
@@ -3211,7 +3121,6 @@ Cette activité a été créée en 2014 avec une programmation de 5 M€ dont le
 La dotation fixée en LFI 2014 à 3,62 M€ est très inférieure aux besoins des postes pour assurer un entretien minimum de nos emprises. Les dépenses exécutées sur cette ligne s'élèvent à 6,13 M€ en AE et 6,08 M€ en CP. Les postes ont utilisé les marges dégagées sur les autres lignes ainsi que les rétablissements de crédits obtenus pour réaliser le petit entretien immobilier. Les moyens des postes peuvent être augmentés par les crédits ouverts au titre de l'ADP 01-2-3-00447  « Valorisation du patrimoine immatériel à l'étranger », ainsi que ceux du fonds de concours 01-2-3-001 « Produit des recettes perçues au titre de la location d'immeubles diplomatiques et consulaires à l'étranger3. Ces ressources complémentaires permettent de réaliser des dépenses d'entretien et de maintenance de nos emprises indispensables à leur valorisation. Pour 2014, 0,30 M€ de crédits fléchés sur le fonds de concours 01-2-3-001 ont été délégués aux postes et consommés pour des dépenses spécifiques de petits travaux d'entretien immobilier. Au titre de l'ADP 01-2-3-00447, 0,15 M€ ont été consommés en 2014 sur cette activité.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Locations à l'étranger
 
@@ -3240,7 +3149,6 @@ La rubrique couvre la prise en charge des frais liés aux mutations des agents, 
 - 14,6 M€ concernent la prise en charge de l'Indemnité de changement de résidence. Trois facteurs principaux affectent cette ligne: le nombre d’agents mutés, la composition de leur famille et le pays d’affectation. Le nombre de mouvements enregistré en 2014 est de 2 133 au titre des personnels rémunérés par les MAEDI (toutes catégories). Le coût moyen de l’ICR versé est de 6 844 euros (en intégrant la revalorisation des éléments de calcul de l’ICR – manutention, conditionnement et transport fixé à 1 % pour l’exercice 2014). Ce coût moyen découle du fait que certains agents ne demandent pas le solde des 20 % de l’ICR auquel ils auraient droit. On observe en 2014 que seuls 42,2 % des agents de catégorie C, 15,3 % des agents de catégorie B et 42,5 % des agents de catégorie A demandent le solde d’ICR de 20 %. Toute modification de pourcentage de demande de versement du solde est de nature à augmenter le coût moyen de l’ICR.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 97 -->
 
 ### SECURITE A L'ETRANGER
 
@@ -3277,7 +3185,6 @@ La sécurité passive des postes a bénéficié d'une dotation LFI de 20,58 M€
 La consommation des crédits se répartit à hauteur de 3,84 M€ au titre des indemnités journalières de mission et 0,93 M€ au titre des frais de transport et une facturation de 0,09 M€ au profit des services spécialisés. Ces missions de renfort temporaire dans les postes sont indispensables pour ajuster les dispositifs de sécurité face à une crise. L’année 2014 a connu une baisse significative du nombre des missions de gendarmes et de policiers dans les postes. Le retrait de nos effectifs en 2014 des emprises diplomatiques de Bamako, Niamey, Dakar et Nouakchott suite à la crise Malienne de 2013 et des événements de la Place Tahrir au Caire, ainsi que la fermeture de notre poste à Tripoli se sont traduits par une consommation de 4,86 M€ en 2014 contre 5,13 M€ en 2013. Par ailleurs, en 2014, le versement au profit du ministère de l’Intérieur des frais de bouche des gendarmes en mission de renfort temporaire dans le réseau diplomatique et consulaire à l’étranger s’est effectué pour partie (0,52 M€) sur la base des indemnités repas fixées par pays et pour partie par la prise en charge dans certains pays d’une prestation de restauration (0,23 M€). Ce dispositif de fourniture des repas a été mis en œuvre en 2014 et se substitue, dans certains postes, au versement des indemnités journalières de mission auxquelles les missionnaires peuvent prétendre. Ce dispositif a été mis progressivement en place en 2014 dans les pays où le contexte s'y prête (Bagdad, Alger, Bamako, Bangui, Islamabad, Tunis). La consommation des crédits s'établit à 0,23 M€en AE et en CP en 2014. Toutefois, ce chiffre ne prend pas en compte la nourriture des gendarmes en mission de renfort de sécurité auprès de notre ambassade en Libye jusqu'à sa fermeture en juillet 2014, dont le coût était compris dans les frais d'hébergement puisque l'ensemble du personnel diplomatique était installé et logé à l'hôtel suite à l'attentat perpétré contre notre ambassade en 2013 jusqu'à sa fermeture en juillet 2014.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Frais de déménagements des gendarmes
 
@@ -3314,7 +3221,6 @@ Les dépenses d'intervention indiquées ci-dessus correspondent à des erreurs d
 Les dépenses d'intervention indiquées ci-dessus correspondent à des erreurs d'imputation.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 99 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3375,7 +3281,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -3428,7 +3333,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 101 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -3449,7 +3353,6 @@ Les dépenses du programme 105 contribuent à hauteur de 225 M€ au fonctionnem
 Au total, l’écart entre la LFI et les dépenses complètes exécutées est de – 8 %. Cela s'explique, majoritairement, par la baisse des dépenses au titre des contributions internationales. L’exécution de la politique des actions de soutien du ministère a également été contenue et a diminué de -6 % sur l'action réseau diplomatique.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -3473,7 +3376,6 @@ Les écarts entre les coûts directs et les dépenses directes en 2014 s'élève
 La variation importante de l’écart entre dépenses directes/coûts directs entre 2013 et 2014 s’explique principalement par la prise en compte dans les coûts directs à partir de 2014 des reprises de provisions compte 785*, notamment celles relatives aux charges d’intervention versées à des organisations relevant des Nations Unies. En effet celles-ci s’élèvent en 2014 à -411M€ (contre -969M€ non pris en compte dans les coûts directs 2013).
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 185 -->
 
 # Diplomatie culturelle et d'influence
 
@@ -3495,7 +3397,6 @@ La variation importante de l’écart entre dépenses directes/coûts directs en
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3528,7 +3429,6 @@ L’année 2014 a été marquée notamment par :
 - l’élaboration et la signature de la convention triennale entre le ministère et la Fondation Alliance française, avec pour objectif le développement des synergies entre le réseau des alliances et l’ensemble du dispositif culturel à l’étranger, ainsi que le renforcement des liens entre la Fondation et l’ensemble des opérateurs qui concourent à la promotion de la culture et de la langue française dans le monde, notamment l’Institut français ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 105 -->
 
 - le maintien d’un niveau particulièrement élevé de cofinancements, c’est-à-dire d’actions financées par des tiers avec l’appui du réseau de coopération et d’action culturelle, atteignant 194 M€. A périmètre constant, ce montant est équivalent à celui de 2013. Ce résultat est ainsi le fruit du travail permanent mené par les agents, la plupart des projets menés par le réseau de coopération et d’action culturelle faisant aujourd’hui l’objet de cofinancements des partenaires.
 
@@ -3553,7 +3453,6 @@ La DEEI a par ailleurs déployé un réseau de 9 volontaires internationaux en a
 Le ministre des Affaires étrangères et du Développement international, Laurent Fabius, et la ministre de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche, Najat Vallaud-Belkacem, ont réaffirmé, lors d’une réunion qui s’est tenue au Quai d’Orsay le 20 novembre 2014, l’importance de l’enseignement français à l’étranger pour notre diplomatie globale, s’accordant sur les trois objectifs suivants : (i) assurer un développement maîtrisé du réseau des établissements français homologués, avec une meilleure allocation des moyens en fonction des priorités diplomatiques françaises ; (ii) répondre à la demande croissante d’éducation française dans le monde ; (iii) renforcer la cohérence et la visibilité des dispositifs complémentaires au réseau homologué, qui s’adressent à des publics spécifiques dans des contextes scolaires et non scolaires et forment un ensemble qui sera valorisé et accompagné par les pouvoirs publics et nos ambassades. Un premier exercice sera conduit sur le réseau en Europe ; une mission a été confiée à M. François Perret, ancien doyen de l’Inspection générale de l’Éducation nationale, qui rendra ses conclusions en juillet 2015.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Les ministres sont également convenus de l’importance d’explorer, en lien avec le secteur privé et d’autres partenaires institutionnels, la structuration d’une offre française d’enseignement dans le domaine de la formation professionnelle et technologique, hors réseau homologué.
 
@@ -3574,7 +3473,6 @@ En novembre 2014, à la demande du MAEDI, Campus France a lancé la plateforme n
 - La promotion de l’influence culturelle et intellectuelle de la France est notamment confiée à l’Institut français, opérateur pivot de la politique culturelle extérieure de la France. L’Institut vise à développer les échanges dans les domaines culturel et artistique ainsi que dans celui de la promotion des savoirs et du débat d’idées. Il a également pour mission de promouvoir l’enseignement à l’étranger de la langue française. Il contribue, par ailleurs, à l’information du réseau culturel français, des institutions et des professionnels étrangers sur l’offre culturelle française et à la formation professionnelle des personnels du réseau culturel français à l’étranger.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 107 -->
 
 L’Institut français intègre dans sa programmation annuelle les priorités de la stratégie culturelle et d’influence définies par le Ministre, notamment la promotion à l’exportation des industries culturelles et créatives et une meilleure articulation des actions culturelles avec la promotion du tourisme en France.
 
@@ -3593,7 +3491,6 @@ Enfin, l’action de ce ministère en 2014 a permis à la France de continuer à
 - La promotion et la préservation des biens publics mondiaux (environnement, santé, éducation, stabilité financière et économique, sécurité alimentaire, diffusion de la connaissance, égalité hommes/femmes). Les orientations stratégiques en matière d’aide publique au développement (APD) ainsi que les projets et les programmes opérationnels qui couvrent ce champ sont portés par le programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement ». Les actions de présentation de l’approche française lors des débats sur ces sujets dans les enceintes internationales et auprès des pays partenaires (participation à des forums, campagnes de mobilisation sur les problématiques environnementales, formations, etc.) sont inscrites au programme 185.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3614,7 +3511,6 @@ Enfin, l’action de ce ministère en 2014 a permis à la France de continuer à
 ### INDICATEUR 2.3 Coût moyen par élève pour l'État (AEFE)
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3664,7 +3560,6 @@ Sous-indicateur 1.2.1 « Nombre d’établissements Label FrancÉducation »
 Sources des données : MAEDI/Direction générale de la mondialisation, du développement et des partenariats (DGM)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le sous-indicateur fait référence au nombre d’établissements étrangers ayant reçu le « LabelFrancÉducation ». Celui-ci est accordé aux établissements privés ou publics travaillant sur programme national et présentant des sections bilingues francophones de haut niveau répondant à des critères sélectifs. La liste des établissements labellisés fait l’objet après chaque nouvelle campagne d’un arrêté ministériel. Les nouvelles conditions d’attribution ont été présentées dans le décret n °2014-1483 du 10 décembre 2014.
 
@@ -3726,7 +3621,6 @@ Sources des données : MAEDI/Admission Postbac.
 Les élèves de terminale des lycées français de l’étranger suivent les procédures de préinscription dans l’enseignement supérieur français sur le portail national « Admission-Postbac » (APB). Celui-ci repose sur un traitement informatisé des candidatures et permet une analyse fine de l'information et un suivi des candidatures durant toute la campagne (de janvier à septembre 2015). Le portail APB intègre cette année plus de 11000 formations accessibles après le baccalauréat. Toutefois, certaines formations très attractives pour les élèves de notre réseau à l’étranger ne sont pas intégrées au portail et conservent un recrutement particulier. Il s’agit notamment de Sciences Po Paris, des Instituts d’études politiques en régions, de l’université de Paris Dauphine et de la plupart des Ecoles de Commerce après bac. Les admissions dans ces établissements se situent hors du périmètre Admission-Postbac et ne sont donc pas comptabilisées dans cet indicateur. La réponse des candidats (acceptation définitive) sur APB est déclarative, les candidats procèdent ensuite à leur inscription auprès de l’établissement choisi.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 111 -->
 
 Sous-indicateur 1.3.2 « Nombre d’étudiants étrangers inscrits en Master et Doctorat de l’enseignement supérieur français »
 
@@ -3759,7 +3653,6 @@ Le réseau de coopération et d’action culturelle du MAEDI contribue à la pro
 L’action culturelle extérieure de la France est une composante essentielle de notre politique étrangère. A travers le dialogue des cultures et le soutien à la diversité culturelle, elle promeut nos intérêts et contribue à la paix, à l’émergence d’une mondialisation raisonnée et au développement du multilatéralisme.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Dans ce contexte, le MAEDI s’est donné pour objectifs le renforcement de l’influence de la France dans le monde, l’accompagnement du développement culturel des pays envers lesquels nous avons un devoir de solidarité, l’encouragement du dialogue culturel et la promotion de la diversité culturelle. Pour les atteindre, le ministère s’appuie sur son réseau de coopération dans le monde, ses opérateurs (Institut français, AEFE, Campus France) et ses relations privilégiées avec des partenaires, comme la Fondation Alliance Française, mais aussi les décideurs, les artistes et les futures élites (étudiants, leaders d’opinion, opérateurs culturels, jeunes entrepreneurs).
 
@@ -3778,7 +3671,6 @@ Les saisons culturelles, véritable marque de fabrique de l'ingénierie culturel
 L’année 2014 a également été marquée par la réouverture de la Villa Kujoyama, seule résidence française d’artistes en Asie, inaugurée officiellement – après rénovation – le 4 octobre en présence du ministre. Cette rénovation du bâtiment et la refonte des programmes ont été rendues possibles grâce au mécénat de Pierre Bergé (500 000 €) et de la Fondation Bettencourt-Schueller (près de 800 000 €). Une double direction franco-japonaise assure désormais la mise en œuvre des nouvelles missions de la Villa Kujoyama, dont le programme sera orienté vers le rayonnement international des pensionnaires, en partenariat avec les institutions japonaises ainsi que les établissements de notre réseau culturel au Japon. Pour la première fois, la Villa s’ouvrira aux artistes issus des métiers d’art ainsi qu’aux créateurs japonais. Cette réouverture constitue un enjeu majeur pour la coopération artistique française au Japon.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 113 -->
 
 Tout au long de l’année sont organisées des manifestations ponctuelles en partenariat avec l’opérateur Institut Français, les alliances françaises et des partenaires publics ou privés. Elles couvrent des domaines variés, comme le design (« exposition Tableaux Tables au Maroc), la danse (Boris Charmatz à Berlin ), le théâtre (Wajdi Mouawad au Mexique), le cinéma (« Les plages » d’Agnès Varda en Chine ou la rétrospective Robert Bresson aux USA et en Australie), les arts plastiques (expositions monographique d’Eric Baudelaire en Norvège), la littérature (Nuits de la philosophie en Allemagne et au Maroc), la promotion du français (« FrancoMusiques », « Génération française ») ou encore la musique, à travers le soutien de la création française à l’export et l’aide à la professionnalisation du secteur de la musique dans les pays en développement (« Afrique et Caraïbes en création »).
 
@@ -3801,7 +3693,6 @@ APPRENTISSAGE DU FRANÇAIS (Indicateur 1.2 : Nombre d’inscrits dans les cursus
 Dans la quasi-totalité des pays avec lesquels la France entretient des relations diplomatiques, le MAEDI apporte son soutien à la diffusion de la langue française.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La politique en faveur de la langue française est guidée par des priorités stratégiques et géolinguistiques définies dans le plan d’actions pour la francophonie présenté en Conseil des ministres le 17 octobre 2012 : pays de l’espace francophone (notamment Afrique subsaharienne et Maghreb), pays situés hors de la zone francophone avec une attention particulière à l’Europe et aux pays du G20 (pays développés et émergents, en particulier en Amérique latine où la prégnance de la culture française est traditionnellement la plus forte) et lieux de référence de l’espace mondial, principalement la diplomatie, l’économie, les médias et Internet.
 
@@ -3828,7 +3719,6 @@ Internationalement reconnues, les certifications constituent un instrument impor
 Elles sont également appréciées des autorités éducatives étrangères à la recherche de moyens de reconnaissance pour les apprenants de leurs pays et constituent, à ce titre, des outils de politique linguistique reconnus. Ainsi, le Mexique progresse régulièrement en nombre de candidats depuis cinq ans grâce à l’implication des autorités éducatives locales qui ont permis sa reconnaissance officielle dans le pays en 2010.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
 Le nombre des inscrits aux diplômes et tests de français en 2014 s’élève à 489 899 stable par rapport à l’année 2013. De même, le nombre d’élèves des sections bilingues se présentant aux certifications devrait augmenter grâce au « LabelFrancÉducation » dont un des critères d’attribution est l’obligation pour l’établissement demandeur d’inscrire les élèves de sa section bilingue au DELF/DALF ou aux certifications de français professionnel.
 
@@ -3851,7 +3741,6 @@ Par des contacts institutionnels continus, le SORES s’attache à favoriser la 
 La volonté d’attirer les meilleurs étudiants dans nos établissements d’enseignement supérieur et de recherche représente une constante de notre politique afin de stimuler nos capacités de recherche et d’innovation et développer nos réseaux d’influence. Nos actions de coopération visent également à valoriser les formations permettant une insertion des jeunes sur le marché de l’emploi ou soutenant nos intérêts économiques.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La France est la troisième ou la quatrième destination des étudiants internationaux selon les années. En 2013-2014, 295 084 étudiants étrangers étaient inscrits dans les établissements français d’enseignement supérieur contre 289 274 en 2012-2013, soit une progression de +2 %. Plus de trois quarts d’entre eux (77 % soit 227 688) étaient inscrits dans un établissement d’enseignement supérieur sous tutelle du ministère de l’Éducation Nationale, de l’enseignement supérieur et de la recherche (MENESR), dont 128 972 en master ou en doctorat (sous-indicateur 1.3.2). Le nombre d’étudiants étrangers inscrits en master et en doctorat est ainsi en hausse de 1,2 %, après une baisse de 1,7 % en 2012 par rapport à 2011. Notre politique de bourses est orientée en priorité vers les étudiants de master et de doctorat, susceptibles d’occuper dans un futur proche des fonctions de responsabilité dans le monde politique, économique et culturel de leur pays.
 
@@ -3866,7 +3755,6 @@ Le dispositif d’information et d’accueil des étudiants intéressés par des
 - La possibilité de constituer un dossier de candidature dématérialisé dans l’enseignement supérieur français via la « procédure CEF » pilotée par le MAEDI existe dans les espaces Campus France de 32 pays. Ce dispositif accroît la capacité des ambassades à proposer un parcours de qualité aux étudiants étrangers et à faciliter leurs démarches d’inscription dans l’enseignement supérieur français.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 117 -->
 
 L’octroi de bourses d’études et de stages, ciblés sur les niveaux master et doctorat, et dont une partie est désormais cofinancée par les gouvernements étrangers ou des partenaires- dispositif Quai d’Orsay-Entreprises, permet d’apporter un soutien direct à la mobilité entrante.
 
@@ -3931,7 +3819,6 @@ Ressources propres = évaluation des frais de scolarité perçus au cours de l'a
 Les frais de scolarité sont perçus en monnaie locale et convertis en euros à la date du 1er octobre de l’année N. Les frais de première inscription ne sont pas comptabilisés dans le calcul des ressources propres car les règles de leur gestion diffèrent d'un établissement à l'autre (possibilité de remboursement à l'issue de la scolarité, etc.).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Subvention de fonctionnement = dotation versée par le MAE au cours de l'année N sur les deux programmes finançant l’AEFE (185 et 151). Elle comprend le financement des bourses scolaires aux élèves français et celui des bourses spécifiques (bourses d'excellence, bourses hors réseau). Les montants estimés des bourses scolaires versées aux établissements uniquement homologués sont déduits.
 
@@ -3990,7 +3877,6 @@ Sous-indicateur 2.2.3 : « Campus France » Le projet de contrat d’objectifs e
 Ce contrat fixe à l’opérateur ses objectifs stratégiques pour le budget triennal 2013-2015.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 119 -->
 
 ### INDICATEUR 2.3 Coût moyen par élève pour l'État (AEFE)
 
@@ -4040,7 +3926,6 @@ Plusieurs facteurs expliquent cette évolution :
 - Certains programmes emblématiques, notamment en matière de bourses cofinancées sont entrés dans une phase de stabilisation, se maintenant toutefois à un niveau très élevé. C’est par exemple le cas au Brésil où les programmes de bourses financées par le gouvernement brésilien (Sciences sans frontières, BRAFITEC, COFECUB,…) enregistrent en 2014 un fléchissement d’environ 7 M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 *Comme pour les années précédentes, les observations suivantes se confirment en 2014 :
 
@@ -4069,7 +3954,6 @@ Part des ressources propres dans les ressources des établissements d'enseigneme
 L’autofinancement des établissements culturels à l’étranger En 2014, le taux d’autofinancement des établissements à autonomie financière pluridisciplinaires (sous-indicateur 2.1.3) est estimé à 67 % sur 98 pays, contre 66,4 % en 2013.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 121 -->
 
 La réintégration en 2014 des douze établissements expérimentateurs du rattachement à l’Institut français de Paris dans le périmètre de ce sous-indicateur est à l’origine de cette progression par rapport à 2013. En effet, à périmètre constant, le réseau des établissements culturels à l’étranger enregistre un taux d’autofinancement parfaitement stable.
 
@@ -4094,7 +3978,6 @@ Pour ce qui concerne les sous-indicateurs 2.3.1 « Coût moyen par élève pour 
 - Objectif 4 : l’amélioration de l’efficience dans la gestion administrative et financière des programmes de mobilité et d’attractivité. La performance 2014 a été estimée à 82 % si l’on considère le périmètre du contrat d’objectifs et de moyens (COM) entré dans sa phase de plein régime cette année. Le recul par rapport à 2013 provient d’un retard d’avancement des activités pour lesquelles les réalisations n’ont pu être enregistrées qu’en début 2015.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4149,7 +4032,6 @@ Pour ce qui concerne les sous-indicateurs 2.3.1 « Coût moyen par élève pour 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 123 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4196,7 +4078,6 @@ Pour ce qui concerne les sous-indicateurs 2.3.1 « Coût moyen par élève pour 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p124-t237 pages=124 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4236,7 +4117,6 @@ Pour ce qui concerne les sous-indicateurs 2.3.1 « Coût moyen par élève pour 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 125 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4282,7 +4162,6 @@ Pour ce qui concerne les sous-indicateurs 2.3.1 « Coût moyen par élève pour 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p126-t138 pages=126 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -4321,7 +4200,6 @@ Pour ce qui concerne les sous-indicateurs 2.3.1 « Coût moyen par élève pour 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 127 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4366,7 +4244,6 @@ La consommation des crédits du Titre 2 s’est établie à 100 % des crédits o
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le passage du PLF 2014 à la LFI 2014 tient compte d'un amendement gouvernemental qui a réduit d’1 000 000 € les crédits du programme (annulation sur la rubrique « Autres moyens bilatéraux d'influence ») ainsi que des amendements parlementaires ouvrant 1 814 500 € au titre des réserves parlementaires. Ainsi, le montant des crédits LFI 2014 du programme 185 s'élève à 725 530 123 €.
 
@@ -4402,7 +4279,6 @@ Les attributions de produits du compte n°2-3-002 « Produits des recettes perç
 La réserve légale de précaution initiale (hors titre 2) représentait 20 137 539 € en AE = CP.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 129 -->
 
 Les LFR d’août (loi n°2014-891 du 8 août 2014) et décembre 2014 (loi n°2014-1655 du 29 décembre 2014) ont annulé la totalité des crédits mis en réserve, soit 20 137 539 € ainsi qu’un total de 6 871 289 € de crédits surgelés en fin de gestion pour garantir le respect de la cible ministérielle et du montant arbitré de reports.
 
@@ -4448,7 +4324,6 @@ Consommation d’ETPT La consommation du programme 185 s’établit au total à 
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p130-t150 pages=130 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4495,7 +4370,6 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 Nota : cf. JPE du programme 105.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 131 -->
 
 <!-- tableau id=p131-t138 pages=131 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4542,7 +4416,6 @@ La ligne « Autres variations des dépenses de personnel » regroupe les autres 
 - la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de -0,18 M€ au titre du programme 185.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p132-t136 pages=132 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4585,7 +4458,6 @@ Les mesures bas salaires, destinées à revaloriser principalement les rémunér
 Les mesures en faveur des bas salaires ont totalisé 2,86 M€ pour le ministère, dont 0,05 M€ imputés sur le programme 185. Elles bénéficient essentiellement aux agents de droit local compte tenu de la norme d’évolution des rémunérations maintenue à 3,5 % et concernent également les personnels titulaires pour lesquels le traitement minimum fait l’objet d’un relèvement (indemnité différentielle).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 133 -->
 
 <!-- tableau id=p133-t135 pages=133 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -4631,7 +4503,6 @@ En 2014, le GVT positif (ou effet de carrière) s’est traduit par une augmenta
 Le montant de la contribution du programme 185 au CAS Pensions s’établit à 10 441 093 €, soit 7,24 % de la contribution de la mission « Action extérieure de l’État » qui s’élève à 144 077 505 €.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnes titulaires et non titulaires du ministère s’établit à 0,22 M€.
 
@@ -4676,7 +4547,6 @@ Les bourses du gouvernement français, mises en œuvre par l’établissement Ca
 - 6,9 M€ de bourses locales mises en œuvre directement par les postes au titre des cofinancements de programmes de bourses d’attractivité et de recherche soutenus par le ministère, tels que les programmes Brafagri et Brafitec au Brésil, les programmes Caixa et Masters en Espagne ou les bourses Chateaubriand aux États-Unis ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 135 -->
 
 - 0,5 M€ au titre de programmes de bourses mis en œuvre dans le cadre de partenariats universitaires sous forme de subventions qui ont été comptabilisés sur la rubrique « Autres moyens bilatéraux d’influence » (université franco-allemande, commission Fulbright) ;
 
@@ -4701,7 +4571,6 @@ Sur le programme 185, les montants moyens des prestations se situent à hauteur 
 En ce qui concerne les programmes d’excellence gérés par l’administration centrale, un total de 1 356 étudiants issus de 92 pays a bénéficié d’une bourse Eiffel (volets Master et Doctorat) en 2014. Aux premiers rangs des bénéficiaires figurent la Chine (26,6 %), le Brésil (14,3 %), le Vietnam (9,9 %) et la Russie (6,6 %). Le programme d’excellence Eiffel s’élève à 13,3 M€.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La recherche de partenariats avec le secteur privé est un volet déterminant de la politique d’attractivité menée par le ministère. A ce titre, le dispositif « Quai d'Orsay / Entreprises », créé en 2006, illustre la volonté de fédérer des programmes de bourses cofinancées par des entreprises et le ministère, que ces programmes soient initiés et suivis depuis Paris ou des postes diplomatiques.
 
@@ -4722,7 +4591,6 @@ Par ailleurs, afin de développer sa politique d’attractivité en direction de
 - le soutien aux formations supérieures délocalisées (ex : collèges universitaires français en Russie, université française en Arménie), en particulier dans le domaine des sciences de l’ingénieur et des technologies (ex : Institut franco-chinois de l’énergie nucléaire, École centrale Pékin, Institut franco-chinois d’aéronautique) et l’Institut de technologie franco-sud-africain ;
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 137 -->
 
 - la co-localisation de formations d’excellence (ex : filières francophones en droit et commerce d’Egypte, l’INSA Euro-méditerranéen de Fès au Maroc).
 
@@ -4759,7 +4627,6 @@ Le montant des  subventions versées en 2014 sur le programme 185 varie de 1 000
 Par ailleurs, 2,3  M€ ont été attribués au titre des allocations archéologiques par la commission des fouilles du MAEDI
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p138-t152 pages=138 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -4783,7 +4650,6 @@ Par ailleurs, 2,3  M€ ont été attribués au titre des allocations archéolog
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 139 -->
 
 <!-- tableau id=p139-t161 pages=139 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4819,14 +4685,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Ces restes à payer concernent notamment des dépenses mises en œuvre tardivement en matière de communication (organisation de séminaires) et d’évaluation (notification tardive d’un marché).
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 141 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4872,7 +4736,6 @@ Cette rubrique regroupe les dépenses de fonctionnement des services de coopéra
 La consommation de cette ligne ne tient pas compte de dépenses imputées sur cette même action  sur la rubrique « transfert aux autres collectivités » pour un montant de 880 758 € en AE=CP.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le montant des dotations de fonctionnement versé en 2014 aux EAF culturels pluridisciplinaires de 95 pays s’élève à 37 115 277 €. La dotation moyenne est de 0,4 M€. Cette moyenne recouvre une grande diversité de montants versés aux établissements (ex. 0,03 M€ au Ghana, 2 M€ à l’Allemagne et au Maroc). Ces écarts reflètent les différences de taille, de ressources propres et de capacité des établissements à mobiliser des financements externes et sont corrélés au contexte économique et politique local.
 
@@ -4922,7 +4785,6 @@ Ces dépenses d’investissement correspondent à des dépenses informatiques qu
 Les dépenses indûment imputées sur cette ligne concernent diverses dépenses pour un montant total de 5 695 € et correspondent à la rubrique JPE « animation du réseau » de la même action.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 143 -->
 
 ### Transferts aux entreprises
 
@@ -4977,7 +4839,6 @@ Par ailleurs, ont été imputées indûment sur cette ligne :
 Ces crédits sont destinés à la mise en œuvre des actions de coopération par les postes ou par les services centraux, sans qu’il soit fait appel à un tiers. Ils correspondent notamment à des dépenses de publications, d’achats de livres, de travaux d’impression, d’achats d’études, d’organisation de manifestations culturelles, de colloques ou de séminaires, d’honoraires d’interprète, etc.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le niveau élevé de consommation de cette rubrique résulte de :
 
@@ -5021,7 +4882,6 @@ La subvention pour charges de service public versée à l’Institut français e
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 145 -->
 
 Cette rubrique correspond aux crédits versés à Campus France au titre de la gestion des bourses du gouvernement français mises en œuvre par les SCAC et par l’administration centrale. Les bourses locales mises en œuvre directement par les postes figurent également dans cette rubrique, ainsi que les crédits destinés aux stagiaires Français Langues Étrangères (FLE) qui sont des étudiants français désirant compléter leur formation de master en FLE. Ainsi, 4 116 753 € ont effectivement été consommés au titre des bourses dans le domaine de la culture et du français. Le détail figure dans la partie « éléments transversaux ».
 
@@ -5071,7 +4931,6 @@ A cette consommation s’ajoutent 4 188 863 € correspondant à l’imputation 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Après correction de 176 949 € imputés par erreur dans la rubrique soutien, le montant des subventions versées aux Alliances françaises locales s’élève à 5 692 664 € en AE et 5 675 841€ en CP. Aussi, la consommation des crédits destinés aux subventions versées aux Alliances françaises locales est globalement conforme aux prévisions de la LFI. Le réseau des alliances françaises contribue largement à l’action culturelle extérieure de la France. Ainsi, en sus de la subvention à la Fondation Alliance française de Paris et aux délégations générales de l’Alliance française (voir action 1), les subventions aux alliances françaises locales ont été versées selon la répartition géographique suivante :
 
@@ -5107,7 +4966,6 @@ Cette consommation comprend 1 131 238 € mis en œuvre sur cette rubrique au ti
 - les actions de coopération dans le domaine de la diversité linguistique et du français se traduisent par le versement de subventions aux associations francophones telles que la Fédération internationale des professeurs de français (0,2 M€). Le ministère apporte également son soutien à certains organismes et associations tels que l'Alliance Israélite Universelle au titre de l’appui aux réseaux scolaires de l’enseignement français à l’étranger (0,14 M€), l’Office franco-allemand pour la jeunesse (0,23 M€) ou les lycées Esteqlal et Malalai en Afghanistan (0,45 M€).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 147 -->
 
 <!-- tableau id=p147-t162 pages=147 -->
 - **Titre** : ACTION N° 03 Enjeux globaux
@@ -5163,7 +5021,6 @@ Après correction d'erreurs d'imputation (171 355 € correspondant à des « Au
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Cette rubrique correspond aux crédits versés à Campus France au titre des bourses du gouvernement français mises en œuvre par les SCAC et par l’administration centrale ainsi qu'aux bourses mises en œuvre localement par les postes. Le détail figure dans la partie « Coûts synthétiques transversaux ». Échanges d’expertises :
 
@@ -5205,7 +5062,6 @@ La consommation des dotations pour opérations aux EAF s’élève à 284 157 �
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 149 -->
 
 Après correction des erreurs d’imputation, la consommation des crédits sur la rubrique « Autres moyens bilatéraux d’influence » (hors réserves parlementaire) s’élève à 4 357 415 € en AE et 4 310 021 € en CP et correspond globalement au montant prévu en LFI.
 
@@ -5253,7 +5109,6 @@ Ainsi, les crédits inscrits sur cette ligne de dépenses sont mis essentielleme
 Ces crédits permettent d’appuyer les actions de coopération conduites directement par les postes ou par les services centraux, sans qu’il soit fait appel à un tiers. Elles correspondent notamment à des dépenses de publications, d’achats de livres, de travaux d’impression, d’achats d’études, d’organisation de colloques ou de séminaires, d’honoraires d’interprète, etc.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 1 228 490 € correspondant à des dotations pour opérations aux EAF ont été comptabilisés sur cette rubrique. Après correction, la consommation des crédits de soutien s’élève à 1 097 395 € en AE et 1 098 904 € en CP. Dotations de fonctionnement des IFRE
 
@@ -5302,7 +5157,6 @@ Le détail figure dans la partie « Opérateurs ».
 Cette rubrique correspond aux crédits versés à Campus France au titre des bourses du gouvernement français (dont les bourses Eiffel) mises en œuvre par les SCAC et par l’administration centrale, ainsi qu’aux bourses Excellence Major gérées par l’AEFE (3,5 M€). Par ailleurs, les SCAC participent au financement de programmes de bourses parmi lesquels peuvent être cités les programmes Brafagri et Brafitec au Brésil (0,23 M€), les programmes Caixa et Masters en Espagne (0,1 M€) ou les bourses Chateaubriand aux États-Unis (0,2 M€).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 151 -->
 
 Après réimputation de 562 062€ en provenance de la rubrique « Transferts aux entreprises » et de 6 296 554 € en provenance de la ligne « Transferts aux autres collectivités », le montant des bourses d’attractivité s’élève à 44 736 294 € en AE et 44 735 746 € en CP.
 
@@ -5340,7 +5194,6 @@ Les dépenses imputées sur cette rubrique (928 171 € en AE et 873 055 € en 
 - des autres moyens bilatéraux d’influence pour un montant de 366 119 € en AE et 311 003 € en CP.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Transferts aux autres collectivités
 
@@ -5383,7 +5236,6 @@ Les « autres moyens bilatéraux d’influence » sont essentiellement mis en œ
 De nombreux programmes de coopération universitaire contribuent à la mobilité, parmi lesquels on peut citer les subventions versées : à l’Université des sciences et des technologies de Hanoi (0,4 M€), coopération emblématique de la France pour développer en Asie une université aux standards internationaux ; à l’Université française en Arménie (0,16 M€), qui délivre des doubles diplômes en réponse à la demande du marché de l’emploi arménien en droit, gestion, marketing et finances ; aux Collèges universitaires de Russie (0,12 M€) qui représentent aujourd’hui les principaux vecteurs de la diffusion de la pensée française à Moscou et à Saint-Pétersbourg ; et à l’Institut de technologie du Cambodge (0,1 M€) dont la vocation est de former les cadres techniques (ingénieurs et techniciens supérieurs) nécessaires à la reconstruction et au développement du pays.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 153 -->
 
 Nos ambassades apportent par ailleurs un soutien à la structuration de filières de formation des établissements et institutions d’enseignement supérieur étrangers : filières francophones en Égypte et Université française d’Égypte (0,13 M€) ; Institut supérieur de technologie franco-sud-africain (0,1 M€).
 
@@ -5419,7 +5271,6 @@ L’AEFE gère 74 d’entre eux (établissements dits « en gestion directe ») 
 L’Agence poursuit une mission de service public au bénéfice de 124 000 élèves français résidants à l’étranger et d’influence en scolarisant 206 000 élèves étrangers. L’attractivité du réseau d’enseignement français se traduit, en 2014, par une augmentation de ses effectifs de 3,1 % (+ 9 953 élèves) et par un taux de 96 % de réussite au baccalauréat, dont plus de la moitié avec mention, 24,3 % avec une mention bien et 20,5 % avec une mention très bien. Il a ainsi contribué aux priorités d’influence et de rayonnement de la langue et de la culture françaises, en s’associant à la formation d’une partie des futures élites des pays étrangers. L’AEFE mène également une politique immobilière en fonction des besoins des établissements, notamment de mise aux normes de sécurité. Jusqu’en 2010, ce programme était intégralement financé par l’Agence, soit sur ses fonds propres ou ceux des établissements, soit en ayant recours à l’emprunt. Le développement, l’organisation et le mode de fonctionnement du réseau des établissements français à l’étranger sont une préoccupation constante. Dans cette optique, la première réunion interministérielle sur l’enseignement français à l’étranger s’est tenue le  20 novembre 2014, et a été présidé par le ministre des affaires étrangères et du développement international avec la ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche. Il s’agit d’une étape importante dans la mise en place du plan d’action en faveur de l’enseignement qui a permis de fixer une feuille de route pour l’ensemble des acteurs de l’enseignement français à l’étranger, et plus particulièrement à l’opérateur public, l’AEFE.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’Agence s’est impliquée, à la demande du ministère, dans l’effort de diversification de la présence éducative de la France à l’étranger, puisqu’elle est l’opérateur et le gestionnaire du label d’excellence « FrancEducation », créé en 2012 par le ministère. Ce label a pour objectif de valoriser les établissements étrangers qui proposent à leurs élèves des sections bilingues francophones de grande qualité. Il a été attribué par le ministère à 56 établissements depuis mars 2012 dans 17 pays.
 
@@ -5438,7 +5289,6 @@ Un montant de 5 686€ en AE correspondant à une subvention en matière de coop
 Après correction, la consommation de cette ligne correspond à des réserves parlementaires qui ont été versées à l’Agence pour un montant total de 654 600€ en AE et en CP.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 155 -->
 
 <!-- tableau id=p155-t162 pages=155 -->
 - **Titre** : ACTION N° 06 Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence"
@@ -5462,7 +5312,6 @@ Après correction, la consommation de cette ligne correspond à des réserves pa
 Ce montant correspond à une mission d'experts mise en œuvre par le SCAC du Panama qui a été mal imputée et qui relève de la rubrique « Autres moyens bilatéraux d’influence » de l'action 4 (voir supra).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2014 -->
 
 ## OPÉRATEURS
 
@@ -5498,7 +5347,6 @@ Ce montant correspond à une mission d'experts mise en œuvre par le SCAC du Pan
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2014 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 157 -->
 
 <!-- tableau id=p157-t168 pages=157 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
@@ -5525,7 +5373,6 @@ Ce montant correspond à une mission d'experts mise en œuvre par le SCAC du Pan
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5552,7 +5399,6 @@ L’AEFE conduit actuellement une démarche globale de simplification, de sécur
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2014 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 159 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -5603,7 +5449,6 @@ Enveloppe d'intervention L'écart s'explique par le changement de méthode de co
 Recettes Les produits du budget agrégé de l'agence (services centraux et EGD) sont en hausse de 19 M€ par rapport au BI 2014. Cette hausse globale s'explique par plusieurs facteurs : une diminution de 11 M€ de l'enveloppe ressources de l’État, une hausse de 25 M€ de l'enveloppe ressources propres ainsi qu'une hausse de 5 M€ de la ligne « Autres subventions ».
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2014 -->
 
 La subvention pour charges de service public 2014 correspond à la dotation inscrite en LFI diminuée de la réserve légale de précaution (5 M€) et de la participation à l'agence à l'effort de redressement des comptes publics de 2 M€. Concernant le programme 151, les transferts correspondent à la dotation inscrite en LFI diminuée de la réserve légale (8,3 M€) et de 4 M€ lié à un abattement technique au titre des effets favorables de change. Concernant les ressources propres, la hausse de 25 M€ s'explique par une hausse des recettes à hauteur de 14 M€ pour les services centraux et de 11 M€ pour les EGD.
 
@@ -5652,7 +5497,6 @@ La réalisation 2014 se décline de la manière suivante:154 ETP affectés au si
 Concernant le hors plafond, la réalisation 2014 se décline de la manière suivante : 6 ETP pour les postes d'expatriés, 389 ETP pour les postes de résidents et 4 090 pour les recrutés locaux.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2014 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 161 -->
 
 ### CAMPUS FRANCE - Agence de promotion des formations et des échanges éducatifs et scientifiques (EGIDE + Campus France)
 
@@ -5677,7 +5521,6 @@ L’exercice 2014 constitue le deuxième exercice de pleine activité de l’EPI
 L’EPIC Campus France a perçu, au titre de l’exercice 2014, une subvention pour charges de service public d’un montant de 3,98 M€ sur les crédits du programme 185. L’écart entre la LFI et l’exécution 2014 tient à l’application de la réserve légale de précaution au montant LFI (143 k€ dont 63 k€ pris en charge sur le programme 185).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2014 -->
 
 La subvention pour charges de service public versée par le MESR sur les crédits du programme 150 à l’EPIC Campus France est de 1,84 M€ en 2014. L’écart entre la LFI 2014 et la réalisation 2014 résulte de l’application de la réserve légale de précaution.
 
@@ -5728,7 +5571,6 @@ Enfin, le montant des SCSP est légèrement supérieur du fait d'une estimation 
 L'écart constaté en matière d'investissements s'explique à la fois par une révision à la baisse du programme des travaux prévus au siège de l'établissement ainsi que par le report de certains investissements de 2014 sur 2015 (travaux & investissements incorporels informatiques). La diminution de la capacité d’autofinancement dégagée sur
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2014 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 163 -->
 
 2014 s'explique principalement par l'hypothèse d’assujettissement partiel à l'impôt sur les sociétés faite dans le cadre du compte financier 2014 (confère ci-dessus).
 
@@ -5773,7 +5615,6 @@ Le budget exécuté 2014 de l’Institut français se monte à 46,5 M€ avec un
 En matière de gouvernance, le MAEDI et le ministère chargé de la culture (MCC) ont adressé le 23 novembre 2011 une lettre de mission au Président exécutif de l’EPIC. Ces missions sont déclinées annuellement dans une lettre d’objectifs. Suite au départ de M. Xavier Darcos, M. Antonin Baudry a été nommé président du conseil d'administration de l'établissement public Institut français, par décret en date du 29 janvier 2015.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2014 -->
 
 L’institut français conduit actuellement une démarche globale de simplification, de sécurisation et de modernisation des processus opérationnels de gestion, notamment en perspective de la mise en œuvre de la gestion budgétaire et comptable publique (GBCP) au 1erjanvier 2016. De plus, l’établissement s’inscrit durablement, depuis 2012 dans le processus de contrôle interne comptable. Il a ainsi présenté en 2014, son plan annuel de CIC avec les différents outils mis à jour.
 
@@ -5803,7 +5644,6 @@ Il est à noter que le montant de la subvention pour charges de service public i
 L’écart entre le montant inscrit en LFI (30 575 570 €) et l’exécution 2014 résulte d’une part du calcul de la réserve légale de précaution à 7 % (1 501 710 €) et d’autre part d’une exonération partielle de la réserve légale (500 K€).
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2014 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 165 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -5856,7 +5696,6 @@ Ressources de l’État : -849 k€ Les ressources de l’État apparaissent en 
 Autres ressources : +7,616 M€ Les autres ressources sont constituées des ventes de produits, des dons et legs, des fonds de concours, des autres produits de gestions courantes, des produits financiers et exceptionnels ainsi que des reprises de provisions. La variation s'explique principalement par les reprises de provisions (+7,665 M€) qui n’apparaissent pas en BI.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2014 -->
 
 ### TABLEAU DE FINANCEMENT : ANALYSE DES ÉCARTS
 
@@ -5897,7 +5736,6 @@ Les charges non décaissables ont été déduites de l'enveloppe « Personnel »
 Le nombre d’ETP inscrit en LFI 2014 ne tient pas compte de l’annonce de la fin de l’expérimentation. Par conséquent, le nombre d’emplois de l’Institut français sur le programme 185, qui était initialement de 180 ETP a été réduit de 38 ETP et s’élève à 142 ETP après retraitement. La sous-exécution en ETPT en 2014 s'explique principalement par des variations entre les dates de sorties de certains salariés et les dates d'entrées de leurs remplaçants.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2014 Diplomatie culturelle et d'influence ANALYSE DES COÛTS Programme n° 185 167 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5948,7 +5786,6 @@ RESSOURCES HUMAINES
 P309 Entretien des bâtiments de l’Etat
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Diplomatie culturelle et d'influence Programme n° 185 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p168-t159 pages=168 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -6001,7 +5838,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2014 Diplomatie culturelle et d'influence ANALYSE DES COÛTS Programme n° 185 169 -->
 
 <!-- tableau id=p169-t181 pages=169 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -6041,7 +5877,6 @@ Pour mémoire : quelques erreurs d'imputation comptables viennent résiduellemen
 La ventilation des coûts indirects des actions transversales et de soutien des programmes du ministère représente 40,4 M€ en termes de gestion et de fonctionnement, ce qui est conforme à la prévision. La variation entre la LFI et les dépenses complètes exécutées est de -4,3 %. Ce résultat s’explique par des moindres dépenses d'intervention.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Diplomatie culturelle et d'influence Programme n° 185 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -6063,7 +5898,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 L'écart, entre les coûts directs et les dépenses directes en 2014, s'explique par la reprise des provisions à hauteur des paiements réalisés en 2014 concernant la formation des élites. L'écart, entre les coûts directs et les dépenses directes, en 2013 s'expliquait par les dotations pour provision à hauteur de 19 M€ concernant la formation des élites et la participation du ministère au titre de l'exposition universelle de Milan.
 
 <!-- p. 171 -->
-<!-- entete-page: PROGRAMME 151 -->
 
 # Français à l'étranger et affaires consulaires
 
@@ -6082,7 +5916,6 @@ L'écart, entre les coûts directs et les dépenses directes en 2014, s'explique
 <!-- /sommaire -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Français à l'étranger et affaires consulaires Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6121,7 +5954,6 @@ Les crédits alloués en 2014 au programme 151 s’élevaient à 376 M€ en LFI
 Plus généralement, le programme 151 a poursuivi en 2014 son effort de rationalisation du réseau consulaire et de modernisation de l’administration.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Français à l'étranger et affaires consulaires Programme n° 151 173 -->
 
 Les aménagements du réseau ont consisté en divers types de mesures :
 
@@ -6150,7 +5982,6 @@ Cette politique est mise en œuvre dans un contexte marqué par l’accroissemen
 ### INDICATEUR 1.3 Nombre de documents délivrés par ETPT
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6185,7 +6016,6 @@ Le délai d’exploitation (délivrance de copies et d’extraits d’actes) est
 Visas : Le « Délai moyen de délivrance des visas de court séjour » correspond à une moyenne, pondérée par les quantités traitées, des délais de délivrance des visas de court séjour sans consultation établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande et la date d’édition de la vignette visa. Les délais de traitement des visas refusés ne sont pas pris en compte dans cette moyenne ; en effet, à ce jour, aucun outil ne permet de mesurer le délai écoulé entre le dépôt d’une demande de visa et la notification de refus au demandeur.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 175 -->
 
 ### INDICATEUR 1.2 Coût par type de document
 
@@ -6219,7 +6049,6 @@ Administration des Français : Instruction des passeports, CNIS et visas (résea
 État civil : Dans le PAP 2013, l’indicateur concernant le coût d’établissement est calculé au SCEC et concerne uniquement l’établissement d’actes d’état civil consécutif à l’obtention de la nationalité française (activité entièrement effectuée au SCEC qui représente 105.000 en 2011 et 77.100 en 2012 et plus de 79.000 en 2013). Il a été modifié dans le PAP 2014. Il est désormais calculé au SCEC sur la base des actes établis par les bureaux de rédaction et des actes transcrits par le Bureau de Transcription pour le Maghreb (BTM) afin de refléter au mieux l’activité d’établissement d’actes d’état civil du SCEC. Ce qui représente pour l’année 2014 plus de 107.000 actes (77.922 actes traités par les bureaux de rédaction et 28.000 actes traités par le BTM). L’indicateur relatif à l’exploitation des actes établis est toujours calculé au Service Central de l’État Civil à Nantes (copies et extraits d’actes, appositions de mentions, livrets de famille,…).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Visas : Instruction d’une demande de visa (réseau) : cet indicateur (en charges de personnel uniquement) correspond à la moyenne pondérée des coûts observés dans les postes pilotes du contrôle de gestion. Il n’intègre pas les coûts d’administration centrale. Rappelons encore que le coût du visa présenté n’intègre ni les charges induites par le passage à la biométrie ni celles versées par le programme 105 en comptabilité d’analyse des coûts (gaz, immobilier, mobilier, électricité, fournitures etc...).
 
@@ -6259,7 +6088,6 @@ L’indicateur «actes d’état civil: exploitation» mesure la productivité m
 Avec 272.257 demandes de passeports traités en 2014, soit plus de 13 % d’augmentation par rapport à 2013, le délai de délivrance est relativement stable avec 11,5 jours en 2014 (contre 11,8 en 2013 et 12 en 2012). Le délai de délivrance peut se décomposer de la façon suivante : 5 jours pour le délai de fabrication (comprenant outre la fabrication au sens strict, l’instruction et la validation) et 6,5 jours pour le délai d’acheminement des titres. Cette légère diminution du délai, s’accompagnant d’un accroissement de la demande et d’une contraction des effectifs dévolus à l’administration des Français de l’étranger, est à lier aux efforts d’optimisation de l’organisation des services et aux gains de productivité qui en ont découlé. Ce délai devrait connaître une stabilisation à l’horizon 2015, compte tenu de l’achèvement de la réforme de l’acheminement direct.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 177 -->
 
 #### CNIS
 
@@ -6286,7 +6114,6 @@ Les coûts unitaires d’instruction des passeports et des CNIS dans le réseau 
 L'indicateur concernant le coût d'établissement est calculé au SCEC et jusqu’en 2013 concernait uniquement l'établissement d'actes d'état civil consécutifs à l'obtention de la nationalité française.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 L’indicateur a été modifié dans le PAP 2014. Il est à présent calculé sur la base des actes établis par les bureaux de rédaction et des actes transcrits par le Bureau de transcription pour le Maghreb (BTM) afin de refléter au mieux l’activité d’établissement du SCEC. Ce nouvel indicateur synthétique du coût du traitement d’un acte s’établit en 2014 à 56 € (55 € en 2013),
 
@@ -6305,7 +6132,6 @@ Administration des Français Concernant l’administration des Français dans le
 Visas S’agissant de l’activité des services visas des postes consulaires, l’indicateur connaît une légère remontée, puisqu’en 2014 on évaluait à 346 le nombre de demandes traitées chaque mois par ETPT, soit vers le haut de la fourchette prévisionnelle. Ce résultat, conforme au PAP 2014, illustre une meilleure prise en compte de la diversité du réseau consulaire, et témoigne de la continuité du niveau particulièrement élevé de performance en matière de délivrance des visas, activité dont la forte croissance se confirme d’année en année.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 179 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6348,7 +6174,6 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6383,7 +6208,6 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 181 -->
 
 <!-- tableau id=p181-t237 pages=181 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6422,7 +6246,6 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6472,7 +6295,6 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 183 -->
 
 <!-- tableau id=p183-t220 pages=183 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -6509,7 +6331,6 @@ Visas S’agissant de l’activité des services visas des postes consulaires, l
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6558,7 +6379,6 @@ La LFR du 29 décembre 2014, a permis l’annulation de 11 907 781 € en AE et 
 Une demande de report de 713 763 € en CP et 692 972 € en AE a été faite pour 2015.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 185 -->
 
 Deux transferts de crédits en provenance du ministère de l’Intérieur ont été effectués en 2014 :
 
@@ -6601,7 +6421,6 @@ Le programme 151 bénéficie de trois fonds de concours :
 En début de gestion 2014, les crédits LFI hors titre 2 ont été gelés à hauteur de -7 % afin de constituer la réserve de précaution initiale. Celle-ci s’élevait à 10,94 M€ en AE et CP. Cette première mise en réserve a été répercutée sur toutes les enveloppes d’activités du programme 151 sans exception. La loi de finances rectificative n°2014-891 a annulé 9,0 M€ en AE et en CP (tandis qu’un surgel de 4,0 M€ en AE et en CP a été décidé au cours de moi de mai de façon à sécuriser ces annulations). La loi de finances rectificative de fin d’année a annulé 5,9 M€ en CP et en AE.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La réserve de titre 2 a quant à elle été intégralement annulée en loi de finances rectificative de fin d’année et suite au décret d’annulation paru début janvier 2015.
 
@@ -6645,7 +6464,6 @@ Consommation d’ETPT La consommation du programme 151 s’établit au total à 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 187 -->
 
 <!-- tableau id=p187-t150 pages=187 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -6693,7 +6511,6 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 Nota : cf. JPE du programme 105 "Action de la France en Europe et dans le monde".
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p188-t138 pages=188 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -6740,7 +6557,6 @@ La ligne « Autres variations des dépenses de personnel » regroupe les autres 
 - la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de -0,01 M€ au titre du programme 151. –
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 189 -->
 
 <!-- tableau id=p189-t136 pages=189 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -6779,7 +6595,6 @@ Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS p
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les variations des coûts moyens par rapport à 2013 s’expliquent principalement par les évolutions liées au change-prix impactant les indemnités de résidence à l’étranger servies aux fonctionnaires titulaires, aux personnels contractuels et militaires affectés à l’étranger (catégorie 21).
 
@@ -6819,7 +6634,6 @@ La ventilation de l’enveloppe dédiée aux différentes mesures catégorielles
 En 2014, le GVT positif (ou effet de carrière) s’est traduit par une augmentation de la masse salariale du programme 151 de 1,16 M€ soit un taux de 0,62 % tandis que le GVT négatif (ou effet de noria) a représenté une économie de -1,06 M€, soit un solde de 0,10 M€.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 191 -->
 
 <!-- tableau id=p191-t138 pages=191 -->
 - **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
@@ -6865,7 +6679,6 @@ La rubrique « Autres » correspond essentiellement à des dépenses réalisées
 Les dépenses d’action sociale hors titre 2 sont présentées dans la JPE du programme 105 « Action de la France en Europe et dans le monde ».
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p192-t152 pages=192 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -6882,7 +6695,6 @@ Les dépenses d’action sociale hors titre 2 sont présentées dans la JPE du p
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 193 -->
 
 <!-- tableau id=p193-t161 pages=193 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6918,7 +6730,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6957,7 +6768,6 @@ En 2014, la réforme de la représentation des Français à l’étranger a ét�
 Dotation en LFI 2014 : 0,33 M€ Consommation AE :    0,21 M€ Consommation CP :    0,21 M€ En 2014, les crédits ouverts sur les différentes lignes « Fonctionnement courant de la DFAE » s’établissaient à 330.000 € en AE et CP soit 325.600 €.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 195 -->
 
 Les activités concernées sont les suivantes :
 
@@ -6972,7 +6782,6 @@ Dotation en LFI 2014 : 1,25 M€ Consommation AE :     1,17 M€ Consommation CP
 Dotation LFI 2014 : 1,09 M€ Consommation AE : Achats :           0,89 M€                 Acheminement : 0,42 M€ Consommation CP : Achats :          0,89 M€                 Acheminement : 0,35 M€ Cette rubrique regroupe les activités d’achats de documents consulaires, sécurisés ou non, et d’acheminement des passeports biométriques dans les postes à la charge du MAEDI. En ce qui concerne la première activité, la majorité des documents sont commandés auprès de l’Imprimerie nationale (il s’agit notamment des passeports d’urgence, des livrets de famille, des imprimés de demande de CNIS, de certains feuillets d’état civil) pour un montant en baisse en 2014 par rapport à 2013 en raison de l’envoi dans les postes de certains documents déjà achetés et stockés par l’Imprimerie nationale. D’autres documents (autres types de feuillets d’état civil, carnets de santé, fournitures pour les demandes de CNIS…) sont commandés auprès de divers prestataires. La consommation en AE est supérieure à la consommation en CP sur l’activité « acheminement » en raison d’une facture non payée car parvenue tardivement. Le montant correspondant fait l'objet d’une demande de report de crédits de paiement sur 2015.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Adoption internationale
 
@@ -6991,7 +6800,6 @@ Dotation LFI 2014 : 0,03 M€ Consommation AE : 0,02 M€ Consommation CP : 0,03
 Dotation LFI 2014 : 0,15 M€ Consommation AE : 0,09 M€ Consommation CP : 0,08 M€ En 2014, une reconfiguration de la Maison des Français de l’étranger en cellule de communication pour l’ensemble des services de la DFAE a été engagée. Les missions d’information, de conseil et d’orientation sur l’expatriation qui étaient celles de la MFE sont conservées mais s’inscrivent dans le cadre global de la communication de la DFAE vers l’ensemble de ses usagers : Français à l’étranger, candidats à l’expatriation, familles de Français en difficulté à l’étranger, usagers du service central d’état civil. Cette reconfiguration, qui privilégie le recours aux réseaux sociaux et l’utilisation des ressources internes du Ministère (DCP) a permis de réaliser des économies substantielles. En effet, le recours à des publicités payantes sur des supports imprimés a été restreint au profit de communications relayées sur les réseaux sociaux et d’interventions informatives reprises dans les médias traditionnels. Par ailleurs, les marchés couvrant les ateliers proposés au public ont été maintenus mais la forme de ces ateliers a évolué vers des entretiens téléphoniques individualisés afin de réduire les coûts et toucher un plus large public en province et à l’étranger. Enfin, la participation des services de la DFAE aux salons consacrés à la mobilité internationale a été recentrée sur les manifestations d’envergure ciblant un public véritablement porteur d’un projet d’expatriation.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 197 -->
 
 ### Frais de tournées et de représentation consulaires
 
@@ -7006,7 +6814,6 @@ Dotation LFI 2014 : 0,57 M€ Consommation AE : 0,57 M€ Consommation CP : 0,57
 Dotation LFI 2014 : 1,21 M€ Consommation AE : 1,19 M€ Consommation CP : 1,19 M€ En marge de nos représentations diplomatiques et consulaires, 509 agences consulaires apportent, à ce jour, une aide précieuse aux Français résidant ou de passage à l’étranger. Certaines de ces agences ont pris le relais de consulats de carrière qui ont été fermés (Tamatave, Freetown, Calgary en 2014) dans le cadre de la restructuration du réseau consulaire. La plupart d’entre elles exercent une véritable activité en matière d’assistance et d’administration en faveur de nos compatriotes. Les droits de chancellerie que les consuls honoraires sont autorisés à conserver pour la délivrance de certains documents administratifs ne couvrent pas les dépenses courantes qu’ils engagent pour le fonctionnement des agences (communications téléphoniques, affranchissement du courrier, abonnement internet, acquisition de matériel et fournitures de bureau, éventuels frais de déplacements).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### TELE-ADMINISTRATION ET ACCUEIL
 
@@ -7021,7 +6828,6 @@ Dotation en LFI 2014 : 2 M€ Consommation AE :    3,47 M€ Consommation CP :  
 Dotation en LFI 2014 : 4 M€ Consommation AE : 1,03 M€ (dont 0,77M€ pour le vote électronique) Consommation CP : 1,13 M€ (dont 0,87M€  pour le vote électronique) La réforme de la représentation des Français de l’étranger a abouti à l’élection en mai 2014 de 443 conseillers consulaires dans 129 circonscriptions à l’étranger (le poste consulaire de Kiev n’a pas organisé d’élections faute de candidat). À cet effet, 481 bureaux de vote et un bureau de vote électronique ont été ouverts pour les 1,2 millions d’électeurs inscrits sur la liste électorale consulaire. En juin 2014, a été organisé un scrutin indirect pour l’élection des 90 membres de l’Assemblée des Français de l’étranger. L’envoi des courriers d’information par voie postale uniquement aux électeurs ne disposant pas d’une adresse électronique (environ un tiers) a permis de réduire les dépenses du poste « envois aux électeurs » (188 949 euros contre un budget prévisionnel de 1,1 M€).  Concernant le poste de dépense « vote électronique », le coût fixe était environ de 0,9 M€ et le coût variable (envoi des identifiants par voie postale aux électeurs) de 0,44 M€. Cette dernière dépense a fait l’objet d’une erreur d’imputation et a été comptabilisée sur la ligne budgétaire dédiée aux élections européennes dont le niveau de consommation en CP devrait donc être de 3,06 M€ (contre 1,57 M€ en CP pour la ligne élections AFE).
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 199 -->
 
 <!-- tableau id=p199-t150 pages=199 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7052,7 +6858,6 @@ Dans trois cas où le pronostic vital d’un compatriote était engagé à court
 Il convient de souligner la nature extrêmement variable de ces postes de dépense.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Subventions aux organismes d’aide
 
@@ -7087,7 +6892,6 @@ Les crédits délégués aux postes en 2014 ont permis aux conseils consulaires 
 - de placer 3.003 Français en emploi et 270 en stages pour un coût moyen de 186 € par placement,
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 201 -->
 
 - de dispenser une formation professionnelle ou de remise à niveau à 148 Français (le plus souvent au profit de jeunes et de personnes défavorisées), se trouvant à Madagascar et en Afrique (Alger, Bamako, Dakar, Tunis) et cherchant à s’insérer sur le marché de l’emploi local ou en France,
 
@@ -7104,7 +6908,6 @@ Dotation : 16,23 M€ Consommation AE : 14,10 M€ Consommation CP : 14,10 M€
 En mars 2014, la Commission permanente pour la protection sociale à l’étranger a initialement accordé 14,53 M€ de crédits d’aide sociale aux postes, sur une dotation de 15,09 M€ après application de la réserve de précaution aux crédits inscrits en LFI (16,23 M€). Un total de 14,23 M€ a été effectivement délégué aux postes pour l’aide sociale. La différence constitue la part de crédits notifiés mais non réclamés par les postes et donc non délégués. En exécution, 14,10 M€ ont été dépensés durant l’année 2014 (soit un taux de consommation de 96,70 % des crédits notifiés et de 98,7 % des crédits délégués). Par type d’aide, les dépenses 2014 ont été ventilées de la façon suivante :
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 S’agissant du nombre de bénéficiaires de prestations mensuelles
 
@@ -7117,7 +6920,6 @@ Les montants des allocations de solidarité sont en baisse de 5,7 % par rapport 
 La rigueur appliquée par la DFAE sur les dossiers de demandes de SMSE et d’ADD a été compensée partiellement par la délégation de crédits supplémentaires sur l’enveloppe d’aides ponctuelles (secours occasionnels et aides exceptionnelles). Ceci explique la hausse importante du nombre (19,6 %) et du montant (32,9 %) de secours occasionnels accordés à nos compatriotes régulièrement inscrits au registre et ne pouvant bénéficier d’un autre type d’aide sociale.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 203 -->
 
 En 2014, on constate, en revanche, une forte baisse des dépenses au titre des aides exceptionnelles (Français non-inscrits ou de passage, détenus) bien que le nombre de bénéficiaires soit légèrement plus élevé (325 contre 319 en 2013). En 2013, 72 490 € avaient été dépensés contre 51 451 € seulement en 2014 (soit une baisse de 29,0 %). En effet, l’an passé, de nombreuses aides avaient été accordées aux réfugiés de Syrie transitant soit par la Turquie, soit par le Liban. Le Département rappelle régulièrement aux postes qu’il convient d’utiliser toutes les alternatives à l’aide publique (avances remboursables, aide des familles, de la communauté française ou des associations locales) avant de recourir à l’enveloppe d’aides ponctuelles.
 
@@ -7134,7 +6936,6 @@ Dotation en LFI 2014 : 0,27 M€ Consommation AE : 0,18 M€ Consommation CP : 0
 Dotation en LFI 2014 : 0,89 M€ Consommation AE : 0,82 M€ Consommation CP : 0,82 M€ Attribués par les parlementaires, ces crédits ont permis, en 2014, de financer sur le programme 151 seize projets et/ou associations en France pour un total de 0,11 M€, ainsi que plus de 140 associations et projets à travers le monde à hauteur de 0,7 M€.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p204-t162 pages=204 -->
 - **Titre** : ACTION N° 02 Accès des élèves français au réseau AEFE
@@ -7169,7 +6970,6 @@ Dotation en LFI 2014 : 0,89 M€ Consommation AE : 0,82 M€ Consommation CP : 0
 Dotation en LFI 2014 : 118,8 M€ Consommation AE : 106,48 M€ Consommation CP : 106,48 M€ 2014 : première année budgétaire entièrement réalisée dans le cadre du nouveau dispositif d’aide à la scolarité Le nouveau dispositif d’aide à la scolarité est entré en vigueur à la rentrée de septembre 2013 dans les pays du rythme nord et en février 2014 dans les pays du rythme sud. L’exercice budgétaire de 2014 est donc le premier à avoir été entièrement réalisé selon les règles et le barème du nouveau dispositif. En 2014, 118,8 M€ ont été ouverts en LFI au titre de l’aide à la scolarité. Après application de la réserve de précaution (7 %), la dotation disponible s’élevait à 110,48 M€. Compte tenu d’une situation favorable des taux de change (appréciation de l’euro par rapport aux autres devises d’appel des frais de scolarité, notamment le dollar) constatés en 2013 et en 2014, 4 M€ ont été annulés de manière purement conjoncturelle (restitution du gain aux changes), n’a en rien affecté le montant des crédits de campagnes de bourses scolaires ni empêché que tous les besoins légitimes constatés soient satisfaits. Ainsi, en 2014, 106,48 M€ ont été alloués au financement de l’aide à la scolarité.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 205 -->
 
 Principaux résultats en matière d’aide à la scolarité en 2014 Au total, en 2014, 25 830 bourses scolaires ont été attribuées pour 31 500 demandes déposées. L’exercice 2014 s’est réalisé dans un contexte favorable. Pour la deuxième année consécutive, l’AEFE a constaté un effet-change positif lors des mandatements effectués auprès des établissements. De plus, les campagnes de bourses 2014/2015 du rythme nord et 2014 du rythme sud ont enregistré une baisse du nombre de demandes (-2,8 %). Enfin, le nombre de boursiers a certes augmenté (+0,7 %), mais de manière limitée. Dans un contexte de baisse de la demande, cette évolution s’explique par l’amélioration du taux de recevabilité des dossiers. L’entrée en vigueur du nouveau dispositif d’aide à la scolarité a eu pour effet de contenir l’évolution de la dépense en matière d’aide à la scolarité. Ainsi, le montant des campagnes de bourses a augmenté de manière mesurée (+0,8 %). Cela s’est également traduit par une évolution beaucoup moins forte du coût moyen par boursier dans le rythme sud (+3,7 %, contre +10,7 % l’année précédente dans le rythme sud) et même à sa stabilisation au niveau de 2012/2013 dans le rythme nord (soit 3 735 €). Ces différents facteurs ont permis de respecter la dotation budgétaire allouée au financement de l’aide à la scolarité, laquelle a permis de financer :
 
@@ -7203,7 +7003,6 @@ Les crédits budgétaires alloués à l’action 3 du programme 151 relèvent un
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les dépenses de fonctionnement ont notamment couvert les frais relatifs à des contrôles effectués par des postes dans le cadre de la lutte contre la fraude documentaire et des travaux légers de rénovation de services de visas. Les dépenses liées aux frais de voyages et missions (stages sur la fraude documentaire) ont été exécutées pour la première fois en 2014 à partir de crédits issus du fonds FFE.
 
@@ -7227,7 +7026,6 @@ Des dépenses de titre 5 (investissement) ont été effectuées dans cinq postes
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2014 Français à l'étranger et affaires consulaires ANALYSE DES COÛTS Programme n° 151 207 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7284,7 +7082,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Français à l'étranger et affaires consulaires Programme n° 151 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -7331,7 +7128,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2014 Français à l'étranger et affaires consulaires ANALYSE DES COÛTS Programme n° 151 209 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 

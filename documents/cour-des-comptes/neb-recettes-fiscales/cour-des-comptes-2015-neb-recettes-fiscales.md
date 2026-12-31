@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ### Les recettes fiscales de l’État
 
@@ -72,7 +71,6 @@ Autres recettes fiscales
 Source : direction du budget
 
 <!-- p. 3 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 3 -->
 
 ### Synthèse
 
@@ -89,7 +87,6 @@ Au-delà de leur évolution spontanée, les recettes fiscales ont augmenté en 2
 [^1]: 1 Il s’agit d’un surcoût par rapport à la mesure de réduction forfaitaire intervenue en 2014.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Par rapport à la prévision figurant dans la LFI pour 2015, le rendement des recettes fiscales en exécution a été supérieur de 1,0 Md€. Si l’évolution spontanée a été conforme à la prévision initiale, l’exécution des recettes fiscales de l’année 2014 a été supérieure de près de 2 Md€ à ce qui était attendu en LFI 2015, le rendement des mesures étant pour sa part inférieur de près de 1 Md€ à la prévision initiale.
 
@@ -100,7 +97,6 @@ L’écart sur le rendement des mesures résulte de plusieurs effets : le coût 
 Si le rendement des recettes fiscales de l’État en 2015 a été supérieur de 1,0 Md€ à la prévision initiale, malgré la montée en charge du CICE, c’est donc en partie en raison de facteurs exceptionnels (l’exécution 2014 supérieure de 1,9 Md€, le moindre coût des contentieux communautaires, des encaissements élevés résultant des contrôles fiscaux, un versement exceptionnel en IS).
 
 <!-- p. 5 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 5 -->
 
 L’analyse par impôt (partie 3) permet de mettre en évidence quelques autres faits marquants de l’année 2015 : l’impact limité de la baisse de l’inflation sur la TVA ; le rendement particulièrement élevé des droits de succession en 2015.
 
@@ -119,7 +115,6 @@ De telles informations ont été fournies à la Cour dans le cadre de cette inst
 L’administration s’oppose à cette recommandation. Elle considère, d’une part, que les documents relatifs à la prévision et à l’exécution des recettes n’ont pas vocation à inclure uniquement des dispositions contenues dans des lois de finances, mais également des mesures prises par voie règlementaire et que, d’autre part, il convient de traiter les évènements exceptionnels hors de l’évolution spontanée. Ces arguments lui paraissant recevables, la Cour ne reconduit pas la recommandation.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 \3. Établir et rendre public un document de référence précisant les méthodes et le processus de prévision des recettes pour les principaux impôts (recommandation reconduite).
 
@@ -138,7 +133,6 @@ L’administration estime que les documents budgétaires fournissent d’ores et
 \3. Réaliser et publier, dans l’annexe Voies et moyens du projet de loi de finances, des analyses approfondies des écarts entre prévision et exécution de recettes fiscales (recommandation reconduite).
 
 <!-- p. 7 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 7 -->
 
 # Sommaire
 
@@ -163,7 +157,6 @@ L’administration estime que les documents budgétaires fournissent d’ores et
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -180,7 +173,6 @@ L’analyse par impôts (partie 3) détaille ces différents effets pour chacun 
 [^2]: 2 Cette note analyse les recettes fiscales comptabilisées en recettes du budget général de l’État. En revanche, elle n’examine pas la fraction des recettes fiscales qui est affectée à d’autres administrations publiques (sécurité sociale, collectivités locales). Les éventuelles modifications apportées à la répartition des recettes fiscales entre les administrations publiques sont mentionnées, lorsqu’elles concernent l’État, dans les mesures de transfert. Ces dernières concernent principalement la TVA et la TICPE.
 
 <!-- p. 9 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 9 -->
 
 ## 1 Une augmentation de 5,8 Md€ par rapport à 2014 due en grande partie à l’évolution spontanée
 
@@ -249,7 +241,6 @@ Note : l’écart entre les recettes fiscales brutes et nettes correspond aux re
 L’évolution des recettes fiscales nettes au cours d’une année s’analyse selon deux composantes : l’évolution spontanée (à législation constante), qui dépend largement des évolutions de l’activité économique, et les mesures de hausse ou de baisse des impôts, parmi lesquelles sont distinguées les mesures antérieures à la LFI de l’année, les mesures nouvelles au sens strict (de la LFI et des LFR de l’année), enfin les mesures de périmètre et de transfert de ressources entre administrations publiques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’augmentation de 5,8 Md€ des recettes fiscales entre 2014 et 2015 résulte pour l’essentiel de leur évolution spontanée (à législation constante) qui a été de +4,7 Md€.  Les différentes mesures intervenant en 2015 ont eu un impact net limité, de +1,1 Md€, essentiellement sous l’effet de mesures antérieures à la LFI 2015 (+1,3 Md€).
 
@@ -270,7 +261,6 @@ L’augmentation de 5,8 Md€ des recettes fiscales entre 2014 et 2015 résulte 
 Source : direction du budget – Cour des comptes
 
 <!-- p. 11 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 11 -->
 
 #### 1.1 Une évolution spontanée de nouveau positive après trois années de valeurs négatives
 
@@ -295,7 +285,6 @@ L’élasticité des recettes fiscales au PIB, définie comme le rapport du taux
 [^3]: 3 À l’exception de l’année 2015, les données rétrospectives présentées ici, qu’il s’agisse de l’évolution spontanée, de l’élasticité ou de la croissance économique, sont pour une année donnée n celles qui figurent dans le PLF de l’année n+2 (dans le rapport économique, social et financier). Cette convention s’impose pour l’élasticité puisque la valeur du PLF n+2 est la dernière publiée. En cohérence, les taux de croissance spontanée des recettes fiscales et de croissance économique sont repris de la même source, même si la croissance économique fait l’objet de révisions ultérieures dans les comptes nationaux. Pour l’année 2015, les chiffres cités sont, sauf exception, ceux communiqués par la direction du budget.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t220 pages=12 -->
 - **Titre** : Tableau n° 1 : Élasticité des recettes fiscales sur la période 2001-2015
@@ -318,7 +307,6 @@ Si la croissance spontanée des recettes fiscales a connu une augmentation signi
 [^4]: 4 INSEE, Informations rapides - Principaux indicateurs, n° 127, mai 2016. Ce taux de croissance en valeur est la somme du taux de croissance en volume (1,3 %) et du taux de croissance du prix du PIB, également appelé « déflateur du PIB » (0,6 %). L’augmentation du prix du PIB est sensiblement supérieure à l’augmentation des prix à la consommation (0,0 %). Ce décalage s’explique notamment par la baisse du prix du pétrole, qui se répercute directement dans les prix à la consommation mais pas dans le prix du PIB. 5 La valeur anormalement basse de l’élasticité en 2013 reste néanmoins à ce stade sans explication.
 
 <!-- p. 13 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 13 -->
 
 \2014. Selon l’administration, ce gain provient en grande partie de contrôles relatifs à l’impôt sur les sociétés réalisés par la Direction des vérifications nationales et internationales (DVNI), certains dossiers ayant donné lieu en 2015 à des paiements pour des montants très importants.
 
@@ -333,7 +321,6 @@ Les différentes mesures intervenues en 2015 ont eu un effet positif sur les rec
 [^6]: 6 Voir la note d’analyse de l’exécution budgétaire des recettes non fiscales. 7 Les recettes résultant des contrôles fiscaux incluent également celles en provenance du Service de traitement des déclarations rectificatives (STDR), mais elles n’entrent pas dans le calcul de l’évolution spontanée puisqu’elles sont rattachées aux mesures nouvelles (infra).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### 1.2.1 Les mesures touchant à la législation
 
@@ -354,7 +341,6 @@ La mesure ayant l’impact le plus important en 2015 est le crédit d’impôt p
 8 Les mesures « antérieures à la LFI » recensent les conséquences en 2015 de modifications de la fiscalité adoptées dans des textes antérieurs à 2015. Il peut s’agir de mesures déjà en vigueur en 2014 dont la montée en charge se poursuit en 2015, comme par exemple le CICE dont le coût budgétaire augmente en 2015 par rapport à 2014 : c’est l’augmentation du coût entre les deux années qui est décomptée dans les « mesures antérieures ». Il peut également s’agir de mesures qui étaient en vigueur en 2014 et qui ne le sont plus en 2015 : par exemple, la réduction forfaitaire d’impôt sur le revenu au bénéfice des ménages imposables modestes s’appliquait uniquement à l’impôt payé en 2014 ; la non-reconduction de cette mesure en 2015 se traduit, toutes choses égales par ailleurs, par une augmentation du rendement de l’impôt de 1,3 Md€, décomptée en mesure antérieure. Cette réduction forfaitaire d’impôt a été remplacée en LFI 2015 par une nouvelle mesure de réduction de l’impôt au bénéfice des ménages imposables modestes, décomptée pour sa part dans les mesures nouvelles. 9 La note d’analyse de l’exécution budgétaire des dépenses fiscales en 2015 présente un montant légèrement supérieur, de 12,5 Md€. Les dépenses fiscales sont en effet examinées à partir de l’annexe Voies et moyens (tome II) du PLF 2016 qui présente une évaluation exhaustive de ces mesures, cette évaluation étant réalisée en cours d’année 2015. Les montants présentés ici ressortent d’évaluations réalisées en début d’année 2016, qui diffèrent donc légèrement de ceux présentés dans le PLF 2016.
 
 <!-- p. 15 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 15 -->
 
 <!-- tableau id=p015-t180 pages=15 -->
 - **Titre** : Tableau n° 3 : Coût du CICE en 2014 et 2015 (Md€)
@@ -375,7 +361,6 @@ S’agissant de l’impôt sur les sociétés, les mesures hors CICE ont eu un i
 [^10]: 10 Ce versement n’est pas compté dans le rendement des contrôles fiscaux. 11 EDF a engagé un recours contre la décision de la Commission. La recette encaissée par l’État n’est donc pas définitive. 12 Le 22 juillet 2015, la Commission européenne a adopté une nouvelle décision qualifiant d’ « aide d’État incompatible avec les règles de l’Union européenne » le traitement fiscal des provisions créées entre 1987 et 1996 pour le renouvellement des ouvrages du Réseau d’Alimentation Générale (RAG) d’EDF. EDF a pris acte de cette décision et s’est engagé à procéder au remboursement des sommes exigées, à savoir le montant d’IS supplémentaire que la société aurait dû payer si les provisions en question n’avaient pas été déductibles de l’IS.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 En ce qui concerne la TVA, l’effet des mesures est de +1,2 Md€ en 2015. Il résulte principalement des hausses de taux intervenues en 2014  qui produisent quelques effets reports en 2015 (+0,9 Md€)13. Par ailleurs, le rendement de la TVA bénéficie de la hausse de la TICPE (+0,3 Md€) puisqu’elle s’applique au prix des produits énergétiques incluant la TICPE. Cette dernière a été augmentée à plusieurs reprises, notamment dans la LFI 2014 (introduction d’une composante carbone) et dans la LFI 2015 (hausse de 2 centimes par litre sur le gazole), pour un gain total en 2015 de 2,0 Md€.
 
@@ -386,7 +371,6 @@ Enfin, le rendement du Service de traitement des déclarations rectificatives14 
 [^13]: 13 L’enregistrement de la TVA dans les recettes budgétaires se fait avec un mois de retard par rapport aux transactions. La hausse de la TVA au 1er janvier 2014 a donc produit une augmentation des recettes de TVA seulement à partir du mois de février 2014. Les encaissements de TVA du mois de janvier 2015 sont donc supérieurs à ceux du mois de janvier 2014. Par ailleurs, la TVA payée en début d’année 2014 sur certains travaux de rénovation engagés fin 2013 est restée fixée au taux de 7 % et non pas 10 %. Cet effet, qui a diminué la hausse de TVA en 2014, a disparu en 2015. 14 Le Service de traitement des déclarations rectificatives (STDR), rattaché à la direction nationale des vérifications de situations fiscales (DNVSF), a été mis en place en 2013 afin de traiter les dossiers des contribuables détenant des avoirs non déclarés à l'étranger et souhaitant régulariser leur situation. Les contribuables doivent s'acquitter du paiement intégral des impositions éludées et non prescrites dans les conditions de droit commun ainsi que des pénalités et amendes correspondantes.
 
 <!-- p. 17 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 17 -->
 
 <!-- tableau id=p017-t192 pages=17 -->
 - **Titre** : Tableau n° 4 : Rendement du STDR en 2014 et 2015 (droits et pénalités, Md€)
@@ -412,7 +396,6 @@ D’importants transferts de recettes sont intervenus en 2015. En ce qui concern
 [^15]: 15 Voir notamment les rapports de la Commission des comptes de la sécurité sociale de juin et septembre 2015. 16 La compensation des effets du Pacte sur la sécurité sociale a été opérée par plusieurs mesures : reprise par l’État du financement de l’aide personnalisée au logement (APL), affectation de recettes nouvelles (notamment le prélèvement de solidarité sur les revenus du capital). L’ensemble des compensations excédant le coût du Pacte pour la sécurité sociale, la fraction de TVA qui lui est affectée a été réduite. 17 Le montant de 646 M€ affecté à la sécurité sociale a été établi d’après l’état semestriel des relations entre l’État et la sécurité sociale au 30 juin 2015, publié dans l’annexe 6 du PLFSS 2016. Ce bilan faisait état d’une dette nette de l’Etat vis-à-vis de la sécurité sociale d’un montant de 104 M€ au 30 juin 2015. Ce solde résultait de l’écart entre 646 M€ de dette brute de l’État et 542 M€ de créances. La dette de l’État constituée sur chaque dispositif au titre des exercices 2014 et antérieurs a ainsi été annulée. La créance de l’Etat constituée sur chaque dispositif au titre de ces mêmes exercices n’a, pour sa part, pas été modifiée.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les transferts de TICPE représentent à l’inverse une perte pour l’État, de 1,5 Md€. Il s’agit essentiellement d’un transfert de 1,1 Md€ au bénéfice de l’AFITF18 ainsi que d’un transfert de 0,5 Md€ au profit des régions au titre du financement de la formation professionnelle et de l’apprentissage.
 
@@ -435,7 +418,6 @@ Les mesures contribuent à accroître les recettes fiscales en 2015 de 1,1 Md€
 [^18]: 18 À partir de 2015, le financement de l’AFITF par l’État n’est plus assuré par une subvention sur crédits budgétaires par mais une affectation de TICPE. Voir la note d’analyse de l’exécution budgétaire de la mission Écologie, développement et mobilité durables.
 
 <!-- p. 19 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 19 -->
 
 Selon la loi de finances initiale pour 2015, les recettes fiscales de l’État devaient atteindre 279,09 Md€. En exécution, elles s’élèvent à 280,13 Md€, soit 1,04 Md€ de plus que la prévision initiale et 1,37 Md€ par rapport à la LFR19.
 
@@ -456,7 +438,6 @@ Selon la loi de finances initiale pour 2015, les recettes fiscales de l’État 
 [^19]: 19 Cet écart à la loi de finances rectificative de fin d’année concerne essentiellement les « autres recettes fiscales ». Il est commenté dans la dernière partie consacrée à l’analyse par impôts.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Décomposition de l’écart entre la prévision de recettes fiscales de la LFI 2015 et l’exécution (Md€)
 
@@ -495,7 +476,6 @@ En exécution, les recettes fiscales en 2014 se sont élevées à 274,3 Md€, s
 - une plus-value de 0,7 Md€ sur la TVA en raison du dynamisme de la recette en fin d’année.
 
 <!-- p. 21 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 21 -->
 
 #### 2.2 Une évolution spontanée en ligne avec la prévision initiale
 
@@ -516,7 +496,6 @@ La prévision de recettes fiscales de la LFI 2015 reposait sur une hypothèse d�
 En cours d’année, peu de révisions ont été apportées à la prévision d’évolution spontanée des recettes fiscales, et en exécution les résultats sont très proches des prévisions.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t192 pages=22 -->
 - **Titre** : Tableau n° 8 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2015
@@ -536,7 +515,6 @@ En exécution, le taux de croissance spontanée des recettes fiscales est donc �
 [^20]: 20 INSEE, Informations rapides - Principaux indicateurs, n° 127, mai 2016.
 
 <!-- p. 23 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 23 -->
 
 <!-- tableau id=p023-t192 pages=23 -->
 - **Titre** : Tableau n° 9 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, sur les années 2012 à 2015
@@ -564,7 +542,6 @@ Les principales sources de cet écart sont les suivantes :
 [^21]: 21 Les recettes d’IS sur avis de mise en recouvrement, qui incluent les encaissements résultant de contrôles fiscaux, sont passées de 2,1 Md€ en 2014 à 3,6 Md€ en 2015.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - le coût du CICE a été supérieur de 2,0 Md€ à ce qui était prévu dans la LFI 2015 (12,0 Md€ au lieu de 10,0 Md€). Ce surcoût (classé dans les mesures antérieures) se répartit en 0,2 Md€ sur l’IR et 1,8 Md€ sur l’IS. Deux raisons principales expliquent cette révision à la hausse22 : d’une part, les entreprises ont eu à partir de 2015 la possibilité d’imputer leur créance de CICE sur les acomptes d’IS, sans attendre le paiement du solde d’IS en 2016 (pour un surcoût d’environ 1 Md€) ; d’autre part, la montée en charge du CICE a été plus rapide que prévu en raison de plusieurs effets23 : l’accroissement des montants déclarés par les entreprises, l’accélération du rythme de déclaration par les entreprises et une cadence plus soutenue du traitement des déclarations par les services de l’administration fiscale ;
 
@@ -577,7 +554,6 @@ Les principales sources de cet écart sont les suivantes :
 [^22]: 22 Voir la note d’analyse de l’exécution budgétaire des dépenses fiscales 23 France Stratégie, Comité de suivi du crédit d'impôt pour la compétitivité et l'emploi, Rapport de septembre 2015. 24 Cet encaissement est classé dans les mesures nouvelles, bien qu’il ne soit pas la conséquence d’une décision législative ou réglementaire, pour ne pas affecter le calcul de l’évolution spontanée de l’impôt sur les sociétés. 25 Dans la loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques
 
 <!-- p. 25 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 25 -->
 
 <!-- tableau id=p025-t180 pages=25 -->
 - **Titre** : Tableau n° 10 : Coût des contentieux OPCVM et précompte mobilier
@@ -606,7 +582,6 @@ Les mesures concernant la TICPE ont augmenté son rendement de 2 Md€ (+1,2 Md�
 [^26]: 26 Augmentation de la TICPE au 1er avril 2015 de 2 centimes par litre pour l’essence et de 2,4 centimes par litre pour le gazole.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Enfin, s’agissant du STDR, le rendement en exécution est supérieur de 0,1 Md€ à la prévision de la LFI pour 201527 (+0,3 Md€ sur l’IR, -0,2 Md€ sur les autres recettes fiscales).
 
@@ -623,7 +598,6 @@ Le rendement des recettes fiscales en 2015 a été supérieur de 1,0 Md€ à la
 [^27]: 27 En cours d’année 2015, de nouveaux centres de gestion ont été mis en place pour accélérer le traitement des dossiers.
 
 <!-- p. 27 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 27 -->
 
 ## 3 L’analyse par impôt
 
@@ -656,7 +630,6 @@ Le rendement de l’impôt sur le revenu devait augmenter de 0,7 Md€ en 2015 s
 En exécution, l’impôt sur le revenu est supérieur de 0,38 Md€ à ce qui était prévu initialement. Le rendement de l’impôt en 2014 s’est avéré supérieur de 0,93 Md€ à la prévision retenue dans la LFI. L’évolution spontanée est en revanche inférieure de 0,45 Md€ à la prévision initiale. Si certains revenus ont été dynamiques en 2015 (notamment les plus-values mobilières au barème, les salaires, les retraites et les dividendes), les bénéfices industriels et commerciaux et les intérêts ont été en repli. Par ailleurs, les recettes du prélèvement forfaitaire obligatoire ont baissé par rapport à 2014. De même, si le taux de recouvrement sur exercice courant s’est amélioré par rapport à 2014, le taux de recouvrement sur l’exercice précédent a diminué et l’assiette des plus-values immobilières s’est dégradée.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 L’impact des mesures est très proche de la prévision initiale. Le CICE a coûté 0,2 Md€ de plus que prévu, mais les recettes en provenance du STDR ont été supérieures de 0,3 Md€ à ce qui était attendu. Au sein des mesures nouvelles, la réduction de l’impôt sur le revenu pour les ménages imposables modestes a coûté 0,1 Md€ de plus que prévu ; il en est de même pour le crédit d’impôt en faveur de la transition énergétique.
 
@@ -675,7 +648,6 @@ Enfin, en 2013 et 2014, un prélèvement sur l’impôt sur le revenu avait ét�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 29 -->
 
 <!-- tableau id=p029-t192 pages=29 -->
 - **Titre** : Tableau n° 14 : Décomposition de l’évolution de l’impôt sur les sociétés en 2015, en prévision et en exécution (Md€)
@@ -702,7 +674,6 @@ L’évolution spontanée est très proche de la prévision (+0,14 Md€), cette
 Les mesures ont en revanche pesé plus que prévu sur le rendement de l’IS. C’est principalement dû au CICE dont la montée en charge en 2015 a été plus rapide qu’anticipé (son coût a augmenté de 5 Md€ au lieu de 3,2 Md€ prévu en LFI). S’est ajoutée en cours d’année, pour un coût de 0,4 Md€, une mesure de majoration de l’amortissement de 40 % sur certains équipements, applicable aux investissements réalisés entre le 15 avril 2015 et le 14 avril 2016 adoptée dans la loi du 6 août
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 2015 pour la croissance, l’activité et l’égalité des chances économiques. En sens inverse, une recette exceptionnelle de 1,4 Md€ a été enregistrée en 2015 correspondant à un versement d’IS au titre d’années antérieures de la part d’EDF à la suite d’une décision de la Commission européenne.
 
@@ -735,7 +706,6 @@ Selon la LFI 2015, la TICPE devait augmenter de 0,68 Md€, sous l’effet d’u
 En exécution, le rendement de la TICPE est très proche de la prévision initiale. L’écart de -0,2 Md€ est la somme d’un écart sur l’exécution 2014 et sur l’évolution spontanée. Les différentes mesures ont eu les effets attendus.
 
 <!-- p. 31 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 31 -->
 
 #### 3.4 TVA
 
@@ -766,7 +736,6 @@ Selon la LFI 2015, le rendement de la TVA devait augmenter fortement en 2015, de
 [^28]: 28 Ces effets reports sont liés au retard d’un mois de l’encaissement de la TVA (la hausse des taux au 1er janvier 2014 a produit ses effets sur les recettes de l’État à compter du mois de février 2014), et du maintien du taux de 7 % pour certains travaux engagés fin 2013 mais payés en 2014.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En exécution, le rendement de la TVA est inférieur de 0,84 Md€ à la prévision initiale. Plusieurs corrections interviennent par rapport à la LFI. D’une part, le rendement de la TVA en 2014 s’est avéré supérieur de 0,68 Md€ à ce qui était attendu. En sens inverse, l’évolution spontanée de la TVA a été inférieure de 0,66 Md€ à la prévision de la LFI.
 
@@ -781,7 +750,6 @@ Si les deux écarts précédents (hausse de l’exécution 2014 et baisse de l�
 [^29]: 29 En l’état actuel de l’analyse, les emplois taxables à la TVA auraient augmenté de +0,8 %, alors que la prévision initiale était de 1,4 %. Il reste une part d’inexpliqué de 0,5 % pour comprendre la croissance spontanée de 1,3 % des recettes de TVA au sens de la comptabilité nationale.
 
 <!-- p. 33 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 33 -->
 
 #### 3.5 Les autres recettes fiscales
 
@@ -816,7 +784,6 @@ L’évolution spontanée est supérieure de 1 Md€ à la prévision initiale. 
 Par ailleurs, un gain de 1,2 Md€ est constaté sur les mesures. Il s’explique principalement par les contentieux communautaires, dont le coût a été inférieur de 1,4 Md€ à ce qui était prévu. Par ailleurs, la réforme des crédits de paiement pour les successions a eu un rendement de 1 Md€, soit le double de ce qui était attendu. En sens inverse, les aménagements des taxes sur les produits énergétiques (TICFE, TICGN) ont eu un rendement inférieur de 0,3 Md€ à la prévision, et le rendement du STDR sur les autres recettes fiscales (ISF, donations, successions) n’a pas augmenté en 2015 alors qu’un gain de 0,2 Md€ était attendu.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ## 4 Les recommandations de la Cour
 
@@ -835,7 +802,6 @@ De telles informations ont été fournies à la Cour dans le cadre de cette inst
 [^30]: 30 Cette question est également soulevée dans la note d’analyse de la mission Remboursements et dégrèvements.
 
 <!-- p. 35 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 35 -->
 
 - enfin, une même mesure de dégrèvement ou d’exonération peut comporter à la fois des remboursements d’impôts locaux et d’impôts d’État, ce qui justifie un traitement similaire.
 
@@ -856,7 +822,6 @@ Les arguments de l’administration apparaissent recevables, se limiter aux mesu
 La Cour ne reconduit pas cette recommandation. 31 On peut penser aux dégrèvements conjoints de taxe d’habitation et de contribution à l’audiovisuel public.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 \3. Établir et rendre public un document de référence précisant les méthodes et le processus de prévision des recettes pour les principaux impôts (recommandation reconduite).
 
@@ -871,7 +836,6 @@ L’administration estime les documents budgétaires fournissent donc d’ores e
 La Cour reconduit donc sa recommandation.
 
 <!-- p. 37 -->
-<!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 37 -->
 
 #### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2015
 

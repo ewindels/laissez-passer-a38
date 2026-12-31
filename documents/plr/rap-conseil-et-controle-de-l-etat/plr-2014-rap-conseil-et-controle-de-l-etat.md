@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Conseil et contrôle de l'État
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -140,7 +137,6 @@ Le Conseil économique, social et environnemental est la troisième assemblée c
 - contribuer à l’information des citoyens. La mandature en cours 2010- 2015 doit contribuer à développer les missions consultatives de l’assemblée et le dialogue avec les citoyens en prenant pleinement en compte la révision constitutionnelle intervenue en 2008. Cette ambition a conduit le CESE à investir le champ environnemental, à conserver des relations étroites avec le Gouvernement, tout en développant des liens renforcés avec le Sénat et l’Assemblée nationale. Le CESE s’est ainsi attaché à promouvoir les auditions parlementaires et à faire « vivre » les avis votés en plénière grâce à ces auditions mais aussi aux autres interventions des rapporteurs dans le débat public. Le CESE s’est également efforcé de promouvoir la coopération avec les CESER dans le respect de leur autonomie, avec le CES européen et les conseils des autres pays européens et avec l’Union des Conseils économiques et sociaux et institutions similaires francophones. Par ailleurs, soucieux de relever le défi de la modernisation de l’action publique, le CESE maîtrise ses dépenses de fonctionnement tout en donnant la priorité à sa fonction consultative et aux actions de communication correspondantes.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 9 -->
 
 En outre, le CESE s’est efforcé de développer des actions de valorisation du Palais d’Iéna, ce qui permet à la fois de contribuer au financement du régime de retraites des conseillers et de mettre en œuvre un plan pluriannuel d’investissement pour la conservation du bâtiment Perret, la modernisation des installations et l’amélioration des conditions de travail au sein du Palais.
 
@@ -161,7 +157,6 @@ Le programme 164 « Cour des comptes et autres juridictions financières » regr
 Créé par la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, le Haut Conseil des finances publiques (HCFP) est un organisme indépendant du Gouvernement et du Parlement. Placé auprès de la Cour des comptes et distinct de cette dernière, il est présidé par le Premier président de la Cour des comptes et comprend dix membres : quatre magistrats de la Cour des comptes désignés par son Premier président, quatre membres nommés par les présidents des assemblées parlementaires et par les présidents des commissions des finances de ces assemblées, un membre nommé par le président du Conseil économique, social et environnemental et le directeur général de l’institut national de la statistique et des études économiques (INSEE).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 La loi organique du 17 décembre 2012 transpose en droit français les stipulations du traité européen sur la stabilité, la coordination et la gouvernance, ratifié par la France en 2012. Ainsi, le Haut Conseil des finances publiques est chargé d’une mission spécifique qui contribue à la bonne gouvernance des finances publiques :
 
@@ -184,7 +179,6 @@ La mise en œuvre d’un plan d’action au bénéfice de la Cour nationale du d
 L’année 2014 a été marquée par la concrétisation et le début de mise en œuvre des réformes relatives à la gestion des ressources humaines et par le lancement de deux réformes importantes : le rapprochement de la comptabilité du CESE et de la comptabilité de l’État ; la pérennisation du régime des retraites des Conseillers.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 11 -->
 
 L’arrêté du Président en date du 5 février 2014 approuvant le référentiel de gestion des ressources humaines applicable aux agents du CESE, fait suite à une année de négociations avec les organisations syndicales et reprend les termes de l’accord validé par quatre organisations sur six, sur la gestion du temps de travail, la gestion prévisionnelle des emplois et des compétences, la refonte du régime indemnitaire et la politique sociale. Les règles ainsi posées sont conformes à celles applicables à l’ensemble de la fonction publique de l’État mais respectent la spécificité de l’Assemblée, préservent les avantages acquis et introduisent plus de transparence et d’équité. Cette réforme s’est soldée par un surcoût de 33.000€ à rapporter aux 12,6 millions constituant la masse salariale.
 
@@ -218,7 +212,6 @@ La poursuite de la mise en œuvre des évolutions législatives inscrites dans l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ### OBJECTIF : Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
 
@@ -250,7 +243,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 Le CESE remplit ses missions constitutionnelles à travers la production d'avis et d'études en réponse à des saisines gouvernementales ou parlementaires, des pétitions citoyennes ou sur auto saisine. Les avis font l’objet d’un examen et d’un vote en assemblée plénière qui rassemble les 233 conseillers ; ils peuvent être précédés d’un rapport lorsque le sujet justifie une mise en commun et un débat préalable sur les constats et les pistes de préconisations au sein de la section en l’absence de travaux de synthèse d’ores et déjà disponibles. Sont également votées en plénière, en principe au terme d’un débat d’actualité, les résolutions proposées par le bureau en vue d’appeler l’attention des pouvoirs publics sur des questions relevant de son champ de compétences et portées dans le débat public ; le CESE a renoué en 2014 avec ce mode d’interpellation tombé en désuétude depuis les années 50, en votant deux résolutions l’une sur les enjeux ultramarins et l’autre sur les enjeux climatiques. Les études sont élaborées par les sections et délégations et transmises au bureau pour adoption ; elles sont ensuite présentées en plénière et largement diffusées.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 13 -->
 
 ### PROGRAMME 164 « COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIERES »
 
@@ -263,7 +255,6 @@ La procédure ainsi que les outils de suivi de la mise en œuvre, par les organi
 - pour les ministères, une coordination assurée par leurs secrétaires généraux qui constituent les correspondants de la Cour pour le suivi de toutes les recommandations définitives adressées aux ministères de leur ressort.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -307,7 +298,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -360,7 +350,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -418,10 +407,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 17 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 165 -->
 
 # Conseil d'État et autres juridictions administratives
 
@@ -440,7 +427,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -449,7 +435,6 @@ Jean-Marc SAUVÉ Vice-président du Conseil d'État Responsable du programme n°
 Le programme, dont le responsable est le vice-président du Conseil d’État, ne comprend qu’un budget opérationnel de programme (BOP), subdivisé en unités opérationnelles, à raison d’une unité opérationnelle (UO) par juridiction (tribunal administratif, cour administrative d’appel ou Cour nationale du droit d’asile) et par service gestionnaire du Conseil d’État responsable de la paye. Le budget opérationnel de programme de la justice administrative est administré par la secrétaire générale du Conseil d’État, qui délègue à chaque président de juridiction, ordonnateur secondaire, un budget de fonctionnement, accompagné de moyens en personnels, informatique et immobilier, en contrepartie d’objectifs à atteindre qui sont préalablement définis lors d’un dialogue de gestion. La secrétaire générale dispose dans cette tâche de l’ensemble des services de gestion du Conseil d’État. En 2014, le programme comprend 51 juridictions non spécialisées : le Conseil d’État, 8 cours administratives d’appel et 42 tribunaux administratifs, dont 31 sont situés en métropole et 11 en Outre-mer. Ces juridictions ont été saisies (en données brutes) de 256 165 affaires en 2014 (12 487 pour le Conseil d’État, 29 945 pour les cours administratives d’appel et 213 733 pour les tribunaux administratifs) et elles ont rendu 234 683 décisions (12 806 pour le Conseil d’État, 30 005 pour les cours administratives d’appel et 191 872 pour les tribunaux administratifs). En outre, la Cour nationale du droit d’asile, rattachée pour sa gestion au secrétariat général du Conseil d’État depuis le 1er janvier 2009, a été saisie de 37 356 recours et a rendu 39 162 décisions. Devant le Conseil d’État, le délai prévisible moyen de jugement des affaires en stock (6 mois et 2 jours) et le délai moyen de l’instance pour les affaires ordinaires, hors ordonnances et contentieux dont le jugement est enserré dans des délais particuliers (1 an, 1 mois et 26 jours), ont été réduits de plus d’un mois par rapport à 2013. Cette réduction des délais a eu pour effet une diminution significative du stock des affaires en instance (6 199 en 2014 contre 6 320 en 2013). En 2014, 62 % des dossiers jugés avaient moins d’un an et 27 % entre 1 et 2 ans. Devant les cours administratives d'appel et les tribunaux administratifs, le délai prévisible moyen, passé en dessous de la barre d’un an dans les deux niveaux de juridiction depuis 2011, a encore diminué de 11 jours en appel pour s’établir à 11 mois et 1 jour. Il a été stabilisé en première instance à 10 mois et 1 jour malgré la progression exceptionnellement élevée des entrées en 2014. Le délai moyen constaté pour les affaires ordinaires (hors ordonnances et contentieux dont le jugement est enserré dans des délais particuliers), a été réduit en 2014 de près d’un mois en première instance et de 10 jours en appel. Il s’établit à 1 an, 9 mois et 4 jours dans les tribunaux administratifs et à 1 an 2 mois et 1 jour dans les cours administratives d’appel.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives RAPPORT ANNUEL DE PERFORMANCES Programme n° 165 21 -->
 
 Cependant, en dépit de ces bons résultats, la situation des juridictions administratives demeure préoccupante, en raison de la poursuite de la montée en puissance des contentieux de masse qui s’est confirmée en 2014 : les contentieux sociaux, qui regroupent l’ensemble des litiges relatifs à l’aide sociale, au revenu de solidarité active (RSA), au logement et aux droits des travailleurs sans emploi, le contentieux fiscal et celui de la fonction publique, qui représentent globalement plus de 35 % des entrées des tribunaux administratifs, ont progressé de plus de 20 %. Au global, les affaires enregistrées dans les juridictions de première instance ont augmenté en 2014 de près de 18 % en données brutes et de plus de 11 % en données nettes. Cette forte progression des entrées s’est traduite par une baisse significative du taux de couverture (ratio des affaires traitées sur les affaires enregistrées) de ce niveau de juridiction, qui s’est établi à 96,3 % en moyenne nationale. Même si la dégradation de ce taux n’a pas eu d’incidence sur les délais de jugement, ni sur les stocks anciens, qui ont continué de se réduire, elle a entraîné mécaniquement une augmentation des affaires en instance de près de 5 % en données nettes. Tout laisse donc à penser que les juridictions administratives, notamment les tribunaux, seront confrontées dans les prochaines années à de nouveaux défis en raison du dynamisme des contentieux.
 
@@ -460,14 +445,12 @@ Le dispositif de question prioritaire de constitutionnalité (QPC), entré en vi
 Outre ces 38 transmissions provenant des tribunaux administratifs et des cours administratives d’appel, le Conseil d’État a été saisi, en 2014, de 6 QPC par d’autres juridictions et de 177 QPC directement. Sur ce total de 221 QPC, il en a examiné 211 et transmis 43 au Conseil constitutionnel, soit un taux de transmission de 20,4 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Au titre de la prévention du contentieux, le Conseil d’État poursuit son action de sensibilisation, dans la continuité de ses recommandations visant à développer, à réformer, ou à introduire, lorsque cela s’avère pertinent, des procédures de règlement alternatif des litiges (par exemple les « recours administratifs préalables obligatoires » et le développement de la médiation). Par ailleurs, la généralisation à la totalité des juridictions d’une démarche de gestion par objectifs, sur une période pluriannuelle, expérimentée avec succès dans le cadre de conférences de gestion annuelles et de projets de juridiction définis sur trois ans, concourt à une meilleure utilisation des moyens alloués.
 
 Enfin, le Conseil d’État veille au maintien de la qualité de son activité consultative. Face à un volume de normes qui a doublé en 15 ans, alors que le nombre de membres du Conseil d’État est demeuré inchangé, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ces mesures ont permis aux sections administratives de dépasser, dès 2012, les objectifs-cibles pour 2015 (95 % des lois et ordonnances et 80% des décrets examinés en moins de deux mois), alors même que la complexité et le volume des textes soumis à l’examen du Conseil d’État se sont accrus.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives RAPPORT ANNUEL DE PERFORMANCES Programme n° 165 23 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -496,7 +479,6 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'Etat
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -543,7 +525,6 @@ S’agissant de la Cour nationale du droit d’asile, ce délai prévisible moye
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 25 -->
 
 Commentaires techniques
 
@@ -611,7 +592,6 @@ Mode de calcul :
 Temps moyen écoulé, pour les dossiers de cassation (hors pourvois contre des décisions rendues en matière de référé) réglés au cours de l’année, entre l’enregistrement de la requête et la notification du jugement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -620,7 +600,6 @@ Devant le Conseil d’État : 1.1 Le délai prévisible moyen de jugement des af
 Devant les tribunaux administratifs et cours administratives d’appel : 1.1 Dans les tribunaux administratifs le délai prévisible moyen remonte légèrement, pour s’établir à 10 mois 1 jour. Ce résultat est la conséquence directe de l’augmentation exceptionnellement forte des requêtes enregistrées durant l’année 2014, qui s’est établie à 11,3% en données nettes et à 18% en données brutes. Dans les cours administratives d’appel, ce délai diminue de 11 jours, pour s’établir à 11 mois et 1 jour. Pour les deux niveaux de juridiction ces résultats sont conformes aux prévisions actualisées lors de l’élaboration du PAP 2015. 1.2 Le délai moyen constaté pour les affaires ordinaires, indicateur le plus sensible pour les justiciables, a été encore réduit de 28 jours en première instance et de 10 jours en appel. L’objectif fixé lors de l’élaboration du PAP 2014 est atteint dans les 2 niveaux de juridiction. 1.3. Dans les tribunaux administratifs, l’objectif de ramener les dossiers en instance depuis plus de 2 ans à 10 % en 2014 n’a pas pu être atteint dans un contexte de progression exceptionnellement élevée du contentieux. Ce stock connaît toutefois une baisse moyenne, de 4,3 %, dans l’ensemble des tribunaux en 2014. Dans les cours administratives d'appel, les affaires de plus de 2 ans, qui ont diminué de 37 % durant l’année 2014, ne représentent plus désormais que 2,7 % du stock total. L’objectif fixé pour l’année 2015 de ramener la part de ce stock à 5 % des affaires en instance est donc atteint, et même dépassé, pour ce niveau de juridiction.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 27 -->
 
 Devant la Cour nationale du droit d’asile 1.1 Le délai prévisible moyen de jugement est inférieur à la prévision. Celle-ci avait été réactualisée lors de l’élaboration du PAP 2014 pour tenir compte du déstockage annoncé par l’OFPRA, lequel n’a finalement pas eu lieu en 2014. Dans ce contexte, l’augmentation du nombre de décisions rendues par la Cour (+1,6 %), qui a permis d’atteindre un taux de couverture des entrées par les sorties de près de 104,8 %, s’est traduite par une diminution du délai de jugement plus importante que prévu. Cependant, l’augmentation du stock des dossiers en instance devant l’OFPRA durant les années 2013-2014, et le renforcement de la capacité de prise de décision de l’office intervenu en fin 2014, laissent à penser que le nombre de recours devant la CNDA devrait connaître une forte progression en 2015. 1.2 La politique de réduction des stocks anciens, engagée depuis plusieurs années à la CNDA et qui s’est traduite par une réduction de l’âge moyen du stock, qui s’élevait à 5 mois et 2 jours au 31 décembre 2014, explique la baisse sensible du délai moyen constaté de jugement. Ces bons résultats ont été obtenus en dépit d’une mission foraine réalisée en 2014 dans les départements d’outre-mer, qui a conduit à juger des dossiers sensiblement plus anciens que ceux de la métropole. La mise en place, depuis mars 2014, de la vidéo-audience a permis à la Cour de traiter les dossiers de requérants domiciliés en Guyane dans des délais de jugement identiques à ceux des dossiers de métropole. 1.3 Le taux de dossiers ayant plus d’1 an d’ancienneté est inférieur à la prévision réalisée lors de l’élaboration du PAP 2014. Cette évolution est le résultat mécanique d’une diminution du stock global et de la baisse du taux de renvoi lié à la mise en place d’audiences à enrôlement rapide permettant de limiter le délai de réenrôlement des dossiers renvoyés. En nombre, le stock des dossiers de plus d’un an, qui s’élève à 1 590 au 31 décembre 2014 (2 812 au 31 décembre 2013), est en baisse de 43,5 %.
 
@@ -652,7 +631,6 @@ Mode de calcul :
 Le taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs correspond à la part des décisions des cours administratives d’appel, rendues sur des recours contre les décisions des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le taux d’annulation par le Conseil d’État des arrêts des cours administratives d’appel correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les arrêts et ordonnances des cours administratives d’appel, donnant une satisfaction partielle ou totale au requérant.
 
@@ -692,7 +670,6 @@ Nombre d’affaires réglées par les cours administratives d’appel au cours d
 Nombre d’affaires réglées par les tribunaux administratifs au cours de l’année (en données nettes des séries) divisé par l’effectif réel moyen des magistrats des tribunaux administratifs.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 Nombre d’affaires réglées devant la Cour nationale du droit d’asile au cours de l’année, divisé par le nombre moyen de rapporteurs à la Cour nationale du droit d’asile exprimé en ETPT.
 
@@ -732,7 +709,6 @@ Pour ce qui concerne les agents de greffe, l’utilisation de données brutes da
 Devant le Conseil d’État : Le nombre d’affaires réglées par membre du Conseil d’État a nettement progressé par rapport à 2013 ce qui s’explique en partie par le jugement d’un contentieux d’une ampleur particulière issu de la publication au Journal officiel, à partir du 20 février 2014, de décrets relatifs au découpage cantonal soit 2 626 affaires toutes jugées en 2014. Si la prévision de 96 affaires réglées par membre n’a pas été réalisée, il faut préciser que l’effectif des rapporteurs a été bien plus important que prévu. Le nombre d’affaires réglées par agent est directement corrélé à l’activité de la section, celui-ci a nettement progressé par rapport à 2013 soit 12 625 affaires réglées en 2014 contre 10 019 en 2013 (+ 26 %) ce qui s’explique notamment par l’enregistrement de 2 626 affaires relatives au découpage cantonal toutes jugées en 2014. Devant les tribunaux administratifs et cours administratives d’appel : Dans les cours administratives d’appel et les tribunaux administratifs, le nombre de dossiers traités par magistrat, qui était en diminution depuis 2011, a augmenté en 2014 de près de 2% en première instance et de 4% en appel. Les résultats ainsi obtenus sont conformes aux prévisions actualisées lors de l’élaboration du PAP 2015. Concernant le nombre de dossiers traités par agents de greffe, son niveau est directement corrélé à l’activité des juridictions.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Devant la Cour nationale du droit d’asile : Pour les rapporteurs, la réalisation en 2014 est en baisse par rapport aux résultats observés les années précédentes. Cette diminution de la productivité s’explique par :
 
@@ -770,12 +746,10 @@ Nombre de textes examinés par les sections administratives du Conseil d’État
 L’activité de l’ensemble des formations consultatives a atteint, en 2014, un niveau particulièrement élevé, dépassant ceux relevés les deux années antérieures. Le nombre total d’affaires enregistrées (1 160) est nettement supérieur à ceux constatés en 2013 (967) et en 2012 (1 106). En effet, si le nombre de projets de loi examinés en 2014 est comparable à celui observé en 2013, 96 contre 102, en revanche le nombre de décrets réglementaires a fortement cru (756 au lieu de 556). L’activité réglementaire a été importante notamment dans le domaine de la formation professionnelle, des collectivités territoriales, du droit des étrangers, de la justice et de la sécurité. De plus, cette année, les textes relatifs au droit électoral, avec notamment les décrets portant sur les découpages cantonaux ont occupé une part substantielle des délibérations de la section de l’intérieur.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 31 -->
 
 Une mention particulière doit être faite au quasi doublement du nombre d’ordonnances soumises par le gouvernement à l’avis du Conseil d’État en 2014 : 54 contre 23 en 2013, 29 en 2012 ; et 48 pour l’année 2011. Ces chiffres démontrent la capacité du Conseil d’État à faire face à la montée en charge d’une législation déléguée à laquelle il semble désormais résolument recouru pour des textes relevant de domaines spécifiques : transposition de directives, codification, mesures de simplification, extension et adaptation outre-mer… Par ailleurs, l’urgence, l’ampleur et la complexité des textes examinés ont également contribué à élever l’activité des sections administratives à un niveau soutenu par le nombre et la durée des séances des formations consultatives tout au long de l’année 2014. La complexité des projets de textes examinés en assemblée générale ne s’est pas traduite, pour autant, par un allongement du délai moyen relevé entre l’enregistrement des textes et leur examen, puisque 90 % des textes dont elle a été saisie ont été examinés en moins de deux mois comme en 2012 et 2013. Depuis 2012, l’assemblée générale statue, en moyenne, en moins de 30 jours sur les projets de texte qui lui sont présentés par le gouvernement (28 jours en 2013 et 24 jours en 2012), contre une moyenne de plus de 40 jours les années précédentes (43 jours en 2010 et 42 jours en 2011). Cette forte mobilisation témoigne de l’effort d’adaptation des formations administratives aux situations d’urgence signalées par le gouvernement pour l’examen des projets de textes qui leur sont soumis. En commission permanente, 50 % des textes ont été examinés en moins de 15 jours. Les sections administratives ont traité en moins de deux mois 90 % des projets de loi, d’ordonnance et de décret dont elles ont été saisies. Enfin, après l’examen des textes par l’assemblée générale ou par la commission permanente, la transmission au gouvernement des minutes et notes du Conseil d’État intervient toujours dans un délai toujours très bref (un à trois jours).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -808,7 +782,6 @@ Une mention particulière doit être faite au quasi doublement du nombre d’ord
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 33 -->
 
 <!-- tableau id=p033-t256 pages=33 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -837,7 +810,6 @@ Une mention particulière doit être faite au quasi doublement du nombre d’ord
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -888,7 +860,6 @@ Une mention particulière doit être faite au quasi doublement du nombre d’ord
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -926,7 +897,6 @@ Une mention particulière doit être faite au quasi doublement du nombre d’ord
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -985,7 +955,6 @@ Une mention particulière doit être faite au quasi doublement du nombre d’ord
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 37 -->
 
 <!-- tableau id=p037-t328 pages=37 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1004,7 +973,6 @@ Une mention particulière doit être faite au quasi doublement du nombre d’ord
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1053,7 +1021,6 @@ Une série d’amendements parlementaires, constitués d'annulations de crédits
 En LFI 2014, le budget du programme 165 « Conseil d’État et autres juridictions administratives » a donc été fixé, hors fonds de concours et attributions de produits, à 386,53 M€ en AE et 375,08 M€ en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1089,7 +1056,6 @@ Le Conseil d’État a utilisé la globalisation des crédits et la fongibilité
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p040-t114 pages=40 -->
 | Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
@@ -1135,7 +1101,6 @@ La consommation 2014 du plafond d'autorisation d'emploi arrêtée à 3714 ETPT e
 Le schéma d'emplois s'est établi à +31 ETP au 31 décembre 2014, soit une sous-exécution de -4 ETP par rapport au schéma d'emplois inscrit en PAP 2014 (+35 ETP). Celle-ci s'explique par des départs non programmés qui sont intervenus en fin de gestion sans pouvoir être remplacés avant le 31 décembre 2014.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1188,7 +1153,6 @@ Les emplois répartis en « Administration centrale » correspondent aux membres
 Les agents de greffe (hors assistants de justice) sont gérés conjointement par le Conseil d’État et le ministère de l'intérieur, et figurent à ce titre dans la colonne des effectifs partiellement gérés. Ainsi, une part importante des activités de gestion des ressources humaines est réalisée pour le compte du ministère de l'intérieur.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois intégralement
 
@@ -1257,7 +1221,6 @@ La ligne « Autres » inclut les remboursements 2014 de mises à disposition (-1
 (*) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 ### MESURES GÉNÉRALES
 
@@ -1303,7 +1266,6 @@ Le montant de la cotisation employeur à la Caisse nationale d'allocations famil
 Le montant de la cotisation employeur au Fonds national d'aide au logement a été de 0,62 M€
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1344,7 +1306,6 @@ Le programme « Conseil d’État et autres juridictions administratives » ne c
 La ligne « autres » correspond aux dépenses d'action médicale et sociale (télétravail, convention pour l'aide à la mobilité, matériel pour médecin de prévention, produits pharmaceutiques et vaccins, prothèses et matériels pour agents handicapés, honoraires médecins, chèques cadeaux Noël, bourses d'études, frais de fonctionnement Fondation d'Aguesseau).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1385,7 +1346,6 @@ Les opérations immobilières sont réalisées dans le cadre d’une programmati
 Le renouvellement des licences bureautiques s'est fait sur la base d'une augmentation du périmètre fonctionnel. Le remplacement des serveurs des juridictions, commandé en 2014, sera en grande partie financé sur des crédits de paiements 2015.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1421,7 +1381,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1432,7 +1391,6 @@ Le montant des engagements non soldés au 31 décembre 2014 s’élève à 111,5
 - en investissement : aux marchés pluriannuels passés dans le cadre des opérations immobilières relatives au Palais Royal et aux bâtiments occupés par les juridictions administratives et aux projets de modernisation informatique, soit 8,9 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1462,7 +1420,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 49 -->
 
 <!-- tableau id=p049-t126 pages=49 -->
 - **Titre** : EFFECTIFS
@@ -1504,7 +1461,6 @@ L’écart, en crédits, entre prévision et réalisation résulte essentielleme
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p050-t164 pages=50 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1542,7 +1498,6 @@ Les magistrats sont assistés par des agents de greffe qui assurent notamment la
 En 2014, 1769 ETPT ont été affectés à cette action, soit 811 magistrats administratifs et 958 agents de greffe et assistants de justice. En crédits, l’écart entre prévision et réalisation est relativement faible (-1,08 %).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 51 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1578,7 +1533,6 @@ L’action consultative du Conseil d’État relève de cinq sections administra
 Les textes les plus importants, notamment la plupart des projets de loi et des projets d’ordonnance (ainsi que les propositions de loi), sont soumis à l’Assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente. Les cours administratives d’appel et les tribunaux administratifs sont également investis d’une fonction consultative. Ils peuvent, en effet, être saisis de demandes d’avis par les préfets.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p052-t126 pages=52 -->
 - **Titre** : EFFECTIFS
@@ -1618,7 +1572,6 @@ En 2014, 141 ETPT ont été affectés à cette action, soit 32 membres et 16 age
 L'écart entre prévision et consommation s'explique essentiellement par une légère sous-consommation d'ETPT d'agents du Conseil d’État.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 53 -->
 
 <!-- tableau id=p053-t162 pages=53 -->
 - **Titre** : ACTION N° 06 Soutien
@@ -1650,7 +1603,6 @@ Les présidents des cours administratives d’appel et des tribunaux administrat
 Le greffier en chef et le secrétaire du président de chaque juridiction sont affectés à la fonction soutien à hauteur de ½ ETPT. Les agents chargés du budget, les correspondants informatiques, les documentalistes, les personnels d'accueil, les agents chargés de la maintenance et les chauffeurs de l'ensemble des juridictions administratives participent également à l'action soutien. Au total, ce sont 274 ETPT d'agents de greffe qui sont affectés à l'action soutien.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1690,7 +1642,6 @@ En 2014, ces dépenses représentent 40,13 M€ en AE et 46,16 M€ en CP. Les p
 Le niveau de consommation des dépenses de fonctionnement constaté en 2014 en CP est légèrement supérieur à la prévision. Cette différence résulte pour une grande part des mouvements de fongibilité des crédits d’investissement vers les crédits de fonctionnement, selon que les opérations de travaux initialement programmées se déroulent in fine sur des bâtiments dont l’État est propriétaire (travaux lourd) ou locataire (travaux d’entretien courant). En matière de dépenses informatiques, cette fongibilité est également opérée, selon l’obligation d’immobiliser ou non les achats de licences et de matériels.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 55 -->
 
 <!-- tableau id=p055-t150 pages=55 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1731,7 +1682,6 @@ Les dépenses d’intervention inscrites en LFI correspondent aux crédits voté
 Cette action retrace l’activité de la Cour nationale du droit d’asile. Elle regroupe l’ensemble des crédits de rémunération des personnels affectés à la Cour, les crédits hors dépenses de personnel étant désormais imputés sur l’action 6.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La CNDA est une juridiction administrative unique, à caractère national, qui juge en premier et dernier ressort les décisions d’une seule autorité administrative : l’Office français de protection des réfugiés et apatrides (OFPRA). Elle a compétence exclusive – c’est aussi son activité exclusive - pour juger les actes de cette administration, sous le contrôle de cassation du Conseil d’État.
 
@@ -1762,7 +1712,6 @@ En 2014, 341 ETPT ont été affectés à cette action, dont 1 membre du Conseil 
 Les dépenses hors titre 2 constatées sur cette action résultent d'une erreur d'imputation.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 57 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1981,7 +1930,6 @@ P309 Entretien des bâtiments de l’État
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil d'État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -2031,7 +1979,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 Conseil d'État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 59 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -2071,7 +2018,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil d'État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLR 2014 -->
 
 En 2014, pour le programme 165, on observe que les coûts directs sont légèrement inférieurs aux dépenses directes (-4,5 M€). Pour passer de la comptabilité budgétaire (dépenses directes) à la comptabilité générale (coûts directs), il convient de prendre en compte les éléments suivants :
 
@@ -2100,7 +2046,6 @@ Cette disposition de la norme 6 a été supprimée pour la clôture des comptes 
 La variation de l’écart entre dépenses directes et coûts directs entre 2013 et 2014 peut donc s’expliquer par ce changement de norme comptable.
 
 <!-- p. 61 -->
-<!-- entete-page: PROGRAMME 126 -->
 
 # Conseil économique, social et environnemental
 
@@ -2118,7 +2063,6 @@ La variation de l’écart entre dépenses directes et coûts directs entre 2013
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2165,7 +2109,6 @@ Ces avis s’ajoutent à ceux adoptés sur autosaisine toujours dans le champ du
 - « L’apport économique des politiques de diversité à la performance de l’entreprise : le cas des jeunes diplômés d’origine étrangère » étude adoptée le 23 septembre 2014 ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 Conseil économique, social et environnemental RAPPORT ANNUEL DE PERFORMANCES Programme n° 126 63 -->
 
 - « La protection maternelle et infantile » avis adopté le 14 octobre 2014 ;
 
@@ -2198,7 +2141,6 @@ Le CESE ouvre régulièrement ses portes pour des visites guidées (présentatio
 Le CESE consolide sa politique d’accueil des événements au Palais d’Iéna. En 2014, il a accueilli 212 événements dont 159 colloques. Les événements accueillis sont de nature variée, allant de l’accueil des publics professionnels et institutionnels (colloques, assemblées générales, remises de prix…) au grand public (tables rondes, expositions d’œuvres d’art, vente aux enchères…). Pour mémoire, le Palais d’Iéna a accueilli 29 000 personnes en 2011, 42 250 en 2012, 50 460 en 2013, et 72 000 en 2014.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2219,7 +2161,6 @@ Le CESE consolide sa politique d’accueil des événements au Palais d’Iéna.
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique, social et environnemental Programme n° 126 65 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2263,7 +2204,6 @@ Commentaires techniques
 Sources de données: le prestataire qui effectue la revue de presse pour le compte du CESE est Google Analytics.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2312,7 +2252,6 @@ Commentaires techniques
 Les dépenses de fonctionnement stricto sensu correspondent aux crédits du titre 3. Le deuxième sous-indicateur vise à mesurer l’apport des recettes de valorisation par rapport au budget du Conseil. Sources de données : CESE
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique, social et environnemental Programme n° 126 67 -->
 
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
@@ -2346,7 +2285,6 @@ On constate une diminution des dépenses de fonctionnement en raison de la baiss
 En ce qui concerne le bilan carbone des déplacements des membres, la baisse de 14 % (entre la prévision actualisée et la réalisation 2014) est due à la diminution du nombre d'allers et retours effectués par les conseillers originaires des Dom-Com et, en ce qui concerne la France métropolitaine, le fait que les conseillers privilégient maintenant le déplacement ferroviaire à l'aérien. La baisse significative de 46 % de la consommation de gaz constatée en 2014 provient de la politique d'énergie mise en place par le CESE visant à réduire les consommations et à rénover les installations primaires de chauffage (vannes, pompes et régulateurs).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2387,7 +2325,6 @@ En ce qui concerne le bilan carbone des déplacements des membres, la baisse de 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 69 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2420,7 +2357,6 @@ En ce qui concerne le bilan carbone des déplacements des membres, la baisse de 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p070-t237 pages=70 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2458,7 +2394,6 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 71 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2498,7 +2433,6 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2528,7 +2462,6 @@ Le programme a pour finalité l’exercice par le CESE des missions consultative
 Elle correspond à l’action « représentation des activités économiques et sociales » ; selon les articles 69 et 70 de la Constitution, le CESE peut être saisi par le Gouvernement de toute question à caractère économique, social et environnemental ; il donne son avis sur les projets de loi, d’ordonnance ou de décrets, ainsi que sur les propositions de loi qui lui sont soumises. Le gouvernement doit en outre consulter le CESE sur les projets de loi de programmation définissant les orientations pluriannuelles des finances publiques. En 2014, le CESE a adopté 6 avis sur saisine gouvernementale, sur un total de 18 avis, 7 études et pour la première fois depuis les années 50, deux résolutions. Le CESE peut être également saisi par le Parlement de toute question à caractère économique, social et environnemental ; à cette fin, les liens avec les deux assemblées parlementaires et tout particulièrement les commissions et délégations, sont encore à développer. À l’issue d’un retour d’expérience sur la pétition citoyenne relative au projet de loi ouvrant le mariage aux couples de même sexe et sur la décision d’irrecevabilité prise par le bureau en février 2013, le CESE s’est attaché à clarifier sur son site internet les conditions et la procédure applicable au droit de pétition. Dans le prolongement du jugement du Tribunal administratif de Paris du 30 juin 2014 et de l’appel formé par la partie adverse devant la Cour administrative d’appel, le CESE appelle de ses vœux une clarification du droit applicable afin de faciliter l’exercice du droit de pétition par les citoyens dans le respect de l’équilibre des pouvoirs fixé par la Constitution. Enfin, dans le cadre de sa fonction consultative, le CESE est désormais appelé à contribuer à l’évaluation des politiques publiques. Cette implication a justifié la création de la délégation à la prospective et à l’évaluation des politiques publiques, laquelle a été chargée par le bureau de préparer un avis sur les modalités concrètes de mise en œuvre de cette évaluation par le CESE. Le dernier règlement intérieur approuvé par décret du 7 janvier 2013, prévoit que le CESE peut également organiser des débats d’actualité autour des membres du Gouvernement, d’acteurs ou d’experts dans les champs de compétence du CESE. Cette disposition a été mise en œuvre à plusieurs reprises au cours de l’année écoulée et a d’ailleurs précédé le vote de 2 résolutions, l’une intitulée « Pour une Europe ultramarine », l’autre intitulée « L’impératif d’une ambition pour le climat » afin d’interpeller les pouvoirs publics et les institutions européennes sur les enjeux d’engagements fermes et tenus par l’ensemble des États dans le contexte de la préparation de la COP21 à Paris.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 73 -->
 
 ### La valorisation du Palais d’Iéna
 
@@ -2563,7 +2496,6 @@ En titre 2, l’évolution entre les crédits inscrits au PLF 2014 et ceux ouver
 La loi de finances rectificative du 29 décembre 2014 a annulé 0,165 M€ de crédits de titre 2 ; de plus un décret d'avance a annulé à hauteur de 0,185 M€ des crédits de titre 3.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -2618,7 +2550,6 @@ A l’issue de l’exercice 2014, les dépenses du Conseil, constatées à haute
 - 1,9 M€ au titre de la consommation des recettes de valorisation du Palais d’Iéna.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 75 -->
 
 Indemnités des membres
 
@@ -2678,7 +2609,6 @@ Les crédits budgétaires ont été consommés pour 7,76 M€, la cotisation « 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2732,7 +2662,6 @@ La ligne « Débasage de dépenses au profil atypique » intègre les recettes 2
 La ligne « Rebasage de dépenses au profil atypique » intègre les recettes 2014 de valorisation du palais d’Iéna (+1,9 M€).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 77 -->
 
 La ligne « Autres variations des dépenses de personnel » (-0,1 M€) intègre notamment l’impact de l’amendement relatif à la baisse du taux des cotisations employeur (baisse de 0,15 point du taux des cotisations d’allocation familiale de la branche « famille »).
 
@@ -2791,7 +2720,6 @@ La contribution au CAS « Pensions » s’est élevée en 2014 à 2 500 640 €.
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -2835,7 +2763,6 @@ Certains agents bénéficiant de la restauration n’entrent pas dans le plafond
 Les données de surface du Palais d'Iéna sont en évolution en 2015 suite à l'établissement de mesures et de plans certifiés par un géomètre-expert en 2014 dans le cadre du programme pluriannuel de rénovation immobilière engagé sur la période 2014-2018. Le coût de l'entretien lourd du CESE provient essentiellement du programme pluriannuel.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 79 -->
 
 <!-- tableau id=p079-t150 pages=79 -->
 - **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
@@ -2863,7 +2790,6 @@ S’agissant des dépenses d’investissement, les crédits ont été consommés
 - les premiers travaux concernant la restauration des bétons « Perret ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p080-t161 pages=80 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2898,7 +2824,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 81 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2949,7 +2874,6 @@ L'intégralité des dépenses de hors titre 2 du programme a été imputée sur 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2979,7 +2903,6 @@ L'intégralité des dépenses de titre 2 du programme a été imputée sur cette
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PROGRAMME 164 -->
 
 # Cour des comptes et autres juridictions financières
 
@@ -2998,7 +2921,6 @@ L'intégralité des dépenses de titre 2 du programme a été imputée sur cette
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3029,14 +2951,12 @@ Les principales évolutions intervenues en 2014, qui est le premier exercice com
 - parallèlement, le chantier de mise en place de normes professionnelles de contrôle, s’appuyant sur les normes internationales produites par l’organisation internationale des institutions supérieures de contrôle des finances publiques (INTOSAI), a été poursuivi. Ces normes, formalisation de « bonnes pratiques » publiées et opposables, ont fait l’objet d’un arrêté du Premier président en date du 15 décembre 2014, et ont été mises en ligne sur le site internet de la Cour. Elles exposent et déclinent les principes et procédures permettant de garantir un déroulement efficace et efficient des différentes missions de la Cour et des chambres régionales et territoriales des comptes.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières RAPPORT ANNUEL DE PERFORMANCES Programme n° 164 85 -->
 
 Le centre d’appui métier (CAM), créé afin de doter les juridictions financières d’un pôle consacré aux outils, méthodes, bonnes pratiques et aux systèmes d’information spécifiques aux activités de contrôle, pilote et accompagne ces évolutions. Son rôle consiste en particuliers à définir et à mettre à disposition les services et les outils dont ont besoin les équipes de contrôle, d'anticiper et accompagner l'évolution des méthodes de travail, de contribuer au développement des échanges des bonnes pratiques professionnelles et à la capitalisation des expertises, d'aider au recueil et à l'exploitation des données notamment financières et économiques et d'assurer la maîtrise d'ouvrage déléguée des projets de système d'information.
 
 Afin de mieux refléter la réalité de l’ensemble des activités de la Cour des comptes et des juridictions financières l’architecture ainsi que les objectifs et une grande partie des indicateurs de performance du programme 164 « Cour des comptes et autres juridictions financières » ont été refondus en 2013. Cette nouvelle présentation permet de disposer d’une vision complète et actualisée de l’action des juridictions financières, conformément aux attentes des commissions des deux assemblées exprimées par leurs rapporteurs. Concernant les objectifs et indicateurs, certaines valeurs prévisionnelles ont été actualisées mi-2014 pour tenir compte des tendances observées depuis la préparation du projet annuel de performances 2014.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3073,7 +2993,6 @@ Afin de mieux refléter la réalité de l’ensemble des activités de la Cour d
 ### INDICATEUR 6.1 Efficience de la gestion des ressources humaines
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 87 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3119,7 +3038,6 @@ Source des données : Cour des comptes. Mode de calcul : Le taux est constitué 
 Pour la Cour des comptes La proportion de la masse financière jugée par la Cour, soit 22 % en 2014, est conforme à l'objectif fixé et en amélioration par rapport à 2013. Ce taux résulte du choix de la Cour de donner la priorité aux comptes présentant des enjeux financiers importants. Ceci se manifeste dans le montant des recettes des organismes dont les comptes sont jugés, qui s'élève à près de 1,6 milliard d'euros en 2014 (il était de l'ordre de 1,3 milliard en 2013).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La réalisation de 2012, avec un taux de 52 %, était conjoncturel et s'expliquait notamment par le contrôle des comptes de la Caisse des dépôts et consignations.
 
@@ -3159,7 +3077,6 @@ Source des données : Cour et chambres régionales et territoriales des comptes.
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 89 -->
 
 Commentaires techniques
 
@@ -3190,7 +3107,6 @@ Pour les chambres régionales et territoriales des comptes Le délai moyen des t
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -3229,7 +3145,6 @@ Toutes ces enquêtes font en effet l’objet d’une audition, dont la date dép
 -les demandes ponctuelles sur des rapports parfois plus anciens dans le cadre de l’examen des projets ou propositions de lois.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 91 -->
 
 ### OBJECTIF N° 4 Informer les citoyens
 
@@ -3273,7 +3188,6 @@ Source des données : Cour des comptes Mode de calcul : Nombre de visiteurs uniq
 Pour la Cour des comptes Les nouvelles modalités de calcul de l’indicateur (PAP 2014), plus conformes à la présence médiatique réelle des juridictions financières et de leurs travaux, ne permettent pas une comparaison par rapport à la version antérieure de cet indicateur. Le nombre total de retombées presse 2014, légèrement inférieur à celui de 2013 (-2,2 %), mais supérieur à la prévision 2014 (+2 %), se situe donc globalement en phase avec les attentes. Ce résultat tient compte d’une diminution du nombre de rapports publiés par la Cour en 2014 par rapport à 2013 (63 contre 69, soit -8,7 %). Dans le cadre de son nouveau marché lancé en fin d’année 2014, la Cour dispose d’une veille plus affinée, grâce à un panel plus exhaustif de titres de presse couverts. Le présent indicateur ne sera donc totalement stabilisé qu’au terme d’une année complète d'exercice avec le nouveau prestataire.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Pour les chambres régionales et territoriales des comptes Ce sous-indicateur relatif aux CRTC a été créé en 2014. Il montre que les retombées médiatiques de leurs activités ont dépassé les prévisions. Cette évolution témoigne des efforts de communication des juridictions financières pour mieux faire connaître leurs travaux et d’une attention plus vigilante des organes de presse locaux pour répondre à une attente générale plus forte de leur lectorat s’agissant de l'information relative au bon usage des deniers publics.
 
@@ -3306,7 +3220,6 @@ Pour la Cour des comptes Le délai moyen de jugement par la Cour de 12 mois en 2
 Pour les chambres régionales et territoriales des comptes Le délai moyen de jugement pour les CRTC est de 8,8 mois en 2014, légèrement inférieur à la cible prévue (9 mois) et en nette amélioration par rapport à 2013 (10 mois) comme pour la Cour. Cette amélioration est due pour une part à la suppression de la lecture publique dans certaines CRTC qui engendrait des contraintes de calendrier pouvant peser sur ce délai .
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 93 -->
 
 Pour la Cour de discipline budgétaire et financière Le délai moyen de jugement par la CDBF est de 49 mois en 2014. Le dépassement de la cible fixée (36 mois), s’explique par des difficultés rencontrées dans deux dossiers (Centre Hospitalier Universitaire de Caen et organisme collecteur du 1 % logement) pour lesquelles les délais d'instructions et de transmission du réquisitoire (complexité technique du dossier) ont été particulièrement longs.
 
@@ -3341,7 +3254,6 @@ Au dénominateur, ne sont comptabilisés que les effectifs inclus dans le plafon
 Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs constatées pour d’autres programmes comparables.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3374,7 +3286,6 @@ Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs co
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 95 -->
 
 <!-- tableau id=p095-t256 pages=95 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -3403,7 +3314,6 @@ Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs co
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3454,7 +3364,6 @@ Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs co
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 97 -->
 
 <!-- tableau id=p097-t237 pages=97 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3491,7 +3400,6 @@ Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs co
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3549,7 +3457,6 @@ Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs co
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 99 -->
 
 <!-- tableau id=p099-t316 pages=99 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -3568,7 +3475,6 @@ Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs co
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3613,7 +3519,6 @@ Malgré cela, le ratio est maintenu dans un étiage en ligne avec les valeurs co
 L’évolution entre les crédits inscrits au PLF 2014 et ceux ouverts en LFI 2014 (soit +0,15 M€) s’explique par l'amendement adopté le 13décembre 2013 (amendement n°506) par l’Assemblée Nationale. Cet amendement majore de 0,25 M€ les crédits hors titre 2 au titre de la réserve parlementaire d'une part, et d'autre part, minore de 0,1 M€ les crédits de titre 2 afin de prendre en compte la diminution de 0,15 points du taux de cotisations familiales à la charge de l'employeur.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 101 -->
 
 Les crédits de la réserve parlementaire, qui devaient initialement être mobilisés pour le financement de deux projets inscrits dans le schéma stratégique des systèmes d'information (le réseau social d'entreprise et l'harmonisation des intranets des chambres régionales et territoriales des comptes), ainsi que pour l'acquisition de mobiliers, ont été annulés en seconde loi de finances rectificatives pour 2014 suite à la demande de la Cour des comptes de les remettre à la disposition du Parlement. Au regard des efforts de rationalisation entrepris depuis plusieurs années par la Juridiction, dans le contexte des finances publiques, la mobilisation de ces crédits n'apparaissait en effet pas nécessaire.
 
@@ -3655,7 +3560,6 @@ Pour ce qui concerne les recettes encaissées en 2014 par voie d'attributions de
 - des produits de cession de biens mobiliers par la Cour des comptes et les chambres régionales et territoriales des comptes, au titre du décret n° 2006-1004 du 10 août 2006 portant attributions de produits des cessions de biens mobiliers provenant des services de l’État.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -3700,7 +3604,6 @@ La consommation 2014 du plafond d’autorisation d’emplois arrêtée à 1 749 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 103 -->
 
 <!-- tableau id=p103-t150 pages=103 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -3736,7 +3639,6 @@ La répartition des emplois consommés (1 749 ETPT) par catégorie de personnels
 - 279 ETPT de catégorie C, dont 21 agents contractuels parmi lesquels 20 agents vacataires. Soit 1 646 ETPT pour les agents titulaires et 103 ETPT pour les agents contractuels (dont la quasi-totalité est en contrat à durée déterminée). S’agissant de la catégorie A+, en moyenne annuelle, l'écart (+4 ETPT) par rapport à 2013 reflète une stabilité globale des effectifs de magistrats et de rapporteurs ainsi qu'une augmentation de la population des experts (principalement en certification des comptes) sous contrat.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Concernant les autres catégories de personnels (A, B et C), leur stabilité globale (-1 ETPT) par rapport à l'exercice précédent recouvre des évolutions contrastées (+51 A, -12 B et -40 C ETPT) avec la diminution de la part des emplois dans les fonctions de soutien au profit de celle des emplois dans les fonctions de contrôle, suite à la réforme territoriale citée supra qui a permis de requalifier les profils des recrutements réalisés dans les fonctions de contrôle, en particulier dans les CRTC.
 
@@ -3755,7 +3657,6 @@ Le nombre total des entrées effectives se monte à 236 (ETP) pour 179 initialem
 1Le coût moyen ici évoqué résulte du rapport entre la dépense réalisée en 2014 par catégorie de personnels (hors CAS pensions et hors prime de restructuration) et la consommation d’ETPT par catégorie d’emplois.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 105 -->
 
 Le détail des entrées est le suivant :
 
@@ -3811,7 +3712,6 @@ Les effectifs de la Cour des comptes sont positionnés sur la ligne « Administr
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p106-t132 pages=106 -->
 - **Titre** : Ventilation par actions des ETPT rémunérés
@@ -3831,7 +3731,6 @@ Les effectifs de la Cour des comptes sont positionnés sur la ligne « Administr
 (1) Hors dépenses de la catégorie 23 (prestations) et hors indemnités d’accompagnement des restructurations. (2) Hors dépenses de la catégorie 23, hors indemnités d’accompagnement des restructurations et hors charges et contributions employeur.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 107 -->
 
 Hors dépenses de la catégorie 23 et hors indemnités d’accompagnement des restructurations, le coût chargé des rémunérations en 2014 est de 177,56 M€ et le coût non chargé s’élève à 116,93 M€. La répartition par action du coût chargé des rémunérations en 2013 est la suivante :
 
@@ -3889,7 +3788,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » comprend, 
 (*) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Parmi les personnels de la catégorie A+ :
 
@@ -3922,7 +3820,6 @@ Sur les quatre mesures catégorielles qui avaient été initialement programmée
 Le GVT positif de l’ensemble des personnels des juridictions financières s’élève à 2,38 %. Le GVT positif peut connaître des évolutions significatives d’une année sur l’autre au regard notamment du nombre d’emplois restreint du programme et de la forte proportion des recrutements par la voie du détachement.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 109 -->
 
 <!-- tableau id=p109-t138 pages=109 -->
 - **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
@@ -3976,7 +3873,6 @@ En 2014, les crédits consacrés aux prestations sociales et allocations diverse
 La restauration (0,88M€) est le principal poste de dépenses au titre de l'action sociale. La variation de la dépense d'un exercice à l'autre s'explique par le rythme, lui-même variable, de rattachement des recettes correspondant à la participation des agents bénéficiaires.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Concernant les dépenses relatives au logement, l’exécution tient compte des conditions financières rénovées de la convention que les juridictions financières ont conclue avec le ministère des finances, notamment pour le versement d’aides pour l’accès au logement.
 
@@ -4018,7 +3914,6 @@ Les surfaces indiquées sont issues de la base de données CHORUS RE-FX établie
 Au cours des prochaines années et compte tenu de la nouvelle carte territoriale qui s’articulera avec le schéma directeur de redéploiement des systèmes d’archivage des liasses, la surface totale occupée par les juridictions financières devrait enregistrer une nouvelle diminution.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 111 -->
 
 #### Sur l’occupation :
 
@@ -4046,7 +3941,6 @@ Sur le programme 309 (inscrit en ligne 10), la consommation est exclusivement li
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le nombre de postes de travail est resté stable en 2014. Le coût bureautique par poste est en baisse de 2,5 % par rapport à l’exercice 2013 en raison de la rationalisation de la politique d'achat (recours à l'UGAP et aux marchés mutualisés au niveau interministériel).
 
@@ -4055,7 +3949,6 @@ Le nombre de postes de travail est resté stable en 2014. Le coût bureautique p
 Le montant total des CP hors titre 2 consommés en 2014 sur le programme 164 s’élève à 28,16 M€, dont 13,23 M€ sur le poste immobilier, 4,68 M€ sur le poste informatique et télécommunications, 7,96 M€ sur le fonctionnement courant et 2,29 M€ sur le poste ressources humaines.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 113 -->
 
 <!-- tableau id=p113-t161 pages=113 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4091,7 +3984,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4100,7 +3992,6 @@ Le montant total des engagements non couverts par des paiements au 31/12/2014 es
 Les restes à payer qui seront couverts après 2015 concernent principalement des baux.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4139,7 +4030,6 @@ L’examen des comptes publics concerne 329 ETPT dont :
 Les crédits de fonctionnement exécutés sur cette action (soit 1,35 M€) regroupent les dépenses sur les marchés d’expertise liés à la certification des comptes de l’État et du régime général de la sécurité sociale (0,85 M€), en légère hausse par rapport à 2013, ainsi que les dépenses réalisées dans le cadre des activités à caractère international de la Cour des comptes (commissariat aux comptes d’organisations internationales, expertise apportée à des États étrangers pour renforcer leurs institutions de contrôle, revues par les Pairs, participation aux événements organisés par l'INTOSAI et l'EURORAI). Parmi ces dépenses, le coût des prestations de commissariat aux comptes d’organisations internationales (0,08 M€) a été financé sur les recettes perçues au titre des attributions de produits et le coût des opérations de jumelage (0,16 M€), destinées à renforcer, sous l’égide de l’Union européenne, les institutions supérieures de contrôle de la Tunisie et du Maroc, a été financé sur les recettes, reportées sur l’exercice 2014, perçues au titre des fonds de concours dédiés. Les autres dépenses de fonctionnement du programme sont intégralement imputées sur l’action n° 27.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p116-t162 pages=116 -->
 - **Titre** : ACTION N° 22 Contrôle des finances publiques
@@ -4193,7 +4083,6 @@ Le contrôle des gestions publiques concerne 520 ETPT dont :
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 117 -->
 
 ### EFFECTIFS
 
@@ -4256,7 +4145,6 @@ La mise en jeu de la responsabilité des comptables publics et des gestionnaires
 Le coût moyen annuel, par ETPT, s’élève à 73 936 € hors charges et à 112 012 € charges incluses.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p118-t162 pages=118 -->
 - **Titre** : ACTION N° 27 Pilotage et soutien des juridictions financières
@@ -4313,7 +4201,6 @@ Le montant de la dépense dédiée au fonctionnement des juridictions financièr
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 119 -->
 
 Les dépenses immobilières, qui s’élèvent à 13,15 M€ en 2014, soit la moitié des dépenses de titre 3 de l’action n° 27, sont en diminution de 0,75 M€ (-5,4 %) par rapport à l’exécution 2013. L'exercice 2013, contrairement à 2014, avait notamment été impacté par le programme de travaux d'adaptation et d'aménagement des locaux des sièges des CRC regroupées suite à la réforme territoriale réalisée dans le cadre du décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des chambres régionales des comptes. Par ailleurs, les loyers budgétaires et les baux représentent 7,17 M€, en ligne avec la prévision initiale 2014 (soit 7 M€), auxquels s'ajoutent les charges d'occupation telles que les taxes et les charges de copropriété qui s'élèvent à 0,58 M€. En outre, 1,04 M€ ont été consacrés aux fluides, 0,98 M€ au nettoyage des locaux, 0,61 M€ au gardiennage et 2,77 M€ à l’entretien courant, à la maintenance des équipements, à l’aménagement et à la mise aux normes des bâtiments. La dépense relative au gardiennage est stable et les coûts relatifs aux fluides et au nettoyage des locaux sont en baisse par rapport à 2013 (respectivement -0,16 M€ et -0,12 M€), notamment en raison des effets de la réorganisation des juridictions financières (réduction du nombre de sièges de CRC). Les dépenses d’informatique et télécommunications (4,60 M€) reflètent notamment la poursuite de la mise en œuvre du schéma stratégique des systèmes d’information (SSSI). Ce chantier répond à la nécessité de rénover profondément les outils et les méthodes de contrôle et d’évaluation, dans le cadre de la dématérialisation (de la transmission des comptes notamment) et de l’adaptation des systèmes d’information aux nouveaux modes d’organisation du travail dans les juridictions financières. Les principaux postes de dépenses sont : - la tierce maintenance des applications pour 1,82 M€, dont 0,34 M€ au titre de la maintenance, pour 2 ans, de la nouvelle application « ARGOS », entrée en service en mars 2014 dans le cadre du SSSI  ; - la maintenance et le renouvellement des matériels (réseau, logiciels, serveurs, stockage des données, sécurité, site internet, consommables, postes de travail,…) pour un coût de 2,13 M€, dont 0,51 M€ consacrés à l'application « ARGOS » précitée ; - la maintenance des télécommunications, l’achat et les consommations téléphoniques fixes et mobiles (0,65 M€). Conformes à la prévision initiale 2014 (6,32 M€), les dépenses de fonctionnement courant (soit 6,36 M€) sont par ailleurs en baisse de 7,6 % (-0,52 M€) par rapport à 2013, notamment sous l’effet de l'approfondissement de la politique de mutualisation des achats. Le coût des frais de déplacements des personnels de contrôle (2,22 M€), qui représente plus d'un tiers des dépenses de fonctionnement courant, demeure stable par rapport à 2013, tout comme la communication (0,47M€). Le solde correspond à divers achats et prestations tels que la documentation (papier et multimédias) en appui aux missions de contrôle (0,7 M€), les frais postaux (0,23 M€), la gestion des archives, la maintenance de matériels techniques, les travaux d’impression ainsi que les fournitures courantes, le mobilier et le petit équipement. Le poste « Ressources humaines » (soit 2,29 M€), qui regroupe l'action sociale (1,13 M€), la formation des personnels des juridictions financières (0,91 M€) ainsi que le remboursement des rémunérations de personnels mis à disposition au sein des juridictions financières et la gratification des stagiaires (0,25 M€), est conforme à la prévision initiale 2014 (soit 2,34 M€). L'augmentation constatée par rapport à l'exercice 2013 était prévue au regard du renforcement du programme de formation des personnels de contrôle.
 
@@ -4327,7 +4214,6 @@ Les dépenses immobilières, qui s’élèvent à 13,15 M€ en 2014, soit la mo
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’ensemble des dépenses d’investissement de la Cour des comptes et des autres juridictions financières sont exécutées sur cette action. Le montant des investissements s’élève à 0,38 M€. La dépense se répartit comme suit (en M€) :
 
@@ -4353,7 +4239,6 @@ Au titre des travaux immobiliers, la dépense (0,08 M€) correspond à un reliq
 L’unique dépense d’intervention du programme 164, d’un montant de 0,04 M€, correspond aux cotisations d’adhésion versées aux organisations internationales d’institutions supérieures de contrôle.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 121 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4411,7 +4296,6 @@ P309 Entretien des bâtiments de l’Etat
 [^27]: 27 – Pilotage et soutien des juridictions financières
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -4461,7 +4345,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 123 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -4504,7 +4387,6 @@ Après déversement interne et externe, la dépense complète réalisée par act
 - 5,91 M€ sur l’action n° 26 pour une prévision LFI de 6,28 M€. Par rapport à l’exécution 2013, la légère progression des dépenses complètes exécutées en 2014 (+0,49 M€, soit +0,2 %) s’explique pour l'essentiel, d'une part, par l’augmentation de 2,62 M€ de la dépense sur le titre 2 notamment au regard de l'évolution de la structure des emplois et, d'autre part, par une moindre dépense de -2,18 M€ sur le hors titre 2 (sur l'immobilier, l'informatique et télécommunications et le fonctionnement courant) alors que le déversement en provenance du programme 309 est stable.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -4536,7 +4418,6 @@ Les événements patrimoniaux sans impact immédiat en caisse, ne sont retracés
 L’écart entre dépenses directes et coûts directs a fortement diminué entre 2013 et 2014, puisqu’il se situait à plus de 26 M€ sur l’exercice précédent. L’origine de cette variation se trouve dans les écritures enregistrées en 2013 en comptabilité générale au compte 682000000  « Variation de valeur négative du parc immobilier » pour un montant total de 25,6 millions. La norme comptable 6 sur les immobilisations corporelles prévoyait que si des dépenses étaient immobilisées au cours de l’exercice et qu’à la date de clôture des comptes, la valeur de marché (évaluée par les services France domaine de la DGFiP) était inférieure à la valeur comptable, la différence devait être comptabilisée en charge (sur le compte 6820000000), comme une dépréciation. Cette disposition de la norme 6 ayant été supprimée pour la clôture des comptes 2014, la variation de l’écart entre dépenses directes et coûts directs entre 2013 et 2014 s’explique par ce changement de norme comptable.
 
 <!-- p. 125 -->
-<!-- entete-page: PROGRAMME 340 -->
 
 # Haut Conseil des finances publiques
 
@@ -4554,7 +4435,6 @@ L’écart entre dépenses directes et coûts directs a fortement diminué entre
 <!-- /sommaire -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Haut Conseil des finances publiques Programme n° 340 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4575,7 +4455,6 @@ Créé par une disposition de la loi organique n°2012-1403 du 17 décembre 2012
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Haut Conseil des finances publiques Programme n° 340 127 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4600,7 +4479,6 @@ Source des données : Haut Conseil des finances publiques. Mode de calcul : prop
 Au cours de l’année 2014, le Haut Conseil des finances publiques (HCFP) a rendu six avis : un avis relatif aux prévisions macroéconomiques associées au projet de programme de stabilité pour les années 2014 à 2017, un avis relatif au solde structurel des administrations publiques présenté dans le projet de loi de règlement de 2013, un avis relatif au projet de loi de programmation des finances publiques pour les années 2014 à 2019, un avis sur les projets de lois de finances et de financement de la sécurité sociale pour 2015 et deux avis sur des projets de lois de finances rectificatives pour 2014. En dépit des délais très contraints laissés au HCFP pour prendre connaissance et analyser les éléments des saisines, tous ces avis ont été transmis au Secrétariat Général du Gouvernement dans les délais prévus par la loi organique du 17 décembre 2012. L’objectif est donc pleinement atteint.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4635,7 +4513,6 @@ Au cours de l’année 2014, le Haut Conseil des finances publiques (HCFP) a ren
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 129 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4660,7 +4537,6 @@ Au cours de l’année 2014, le Haut Conseil des finances publiques (HCFP) a ren
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p130-t237 pages=130 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4682,7 +4558,6 @@ Au cours de l’année 2014, le Haut Conseil des finances publiques (HCFP) a ren
 (*) y.c. FDC et ADP
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 131 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4711,7 +4586,6 @@ Au cours de l’année 2014, le Haut Conseil des finances publiques (HCFP) a ren
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4756,7 +4630,6 @@ Soit un total de 0,43 M€ de crédits annulés.
 Le programme 340 n'a pas été impacté par la réserve de précaution. Par ailleurs, il n'a pas été recouru à la fongibilité asymétrique.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 133 -->
 
 <!-- tableau id=p133-t148 pages=133 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -4812,7 +4685,6 @@ La sortie correspond au départ le 20 octobre 2014 d'un des deux rapporteurs gé
 Aucune entrée n'a été constatée en 2014. Un nouveau rapporteur général adjoint devrait être désigné mi-2015.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4866,7 +4738,6 @@ Aucune entrée n'a été constatée en 2014. Un nouveau rapporteur général adj
 La ligne « Débasage de dépenses au profil atypique » correspond à l'extension en année pleine de la dépense constatée sur l'exercice 2013. En effet, la dépense 2013 correspond à la période du 1 er mars au 30 septembre, le Haut Conseil des finances publiques ayant été installé le 1 er mars 2013 et la facturation interne du dernier trimestre 2013 ayant été facturée au programme 340 début 2014.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 135 -->
 
 <!-- tableau id=p135-t136 pages=135 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4916,7 +4787,6 @@ Le montant de la dépense réalisée au titre de la contribution employeur au co
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 « Cour des comptes et autres juridictions financières » : il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p136-t161 pages=136 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4952,14 +4822,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 137 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Il n'y a pas d'engagements non couverts par des paiements au 31 décembre 2014.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 

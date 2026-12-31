@@ -92,7 +92,6 @@ La nette diminution des crédits en faveur de l’audiovisuel (─ 197 M€) et 
 Par ailleurs, le regroupement de l’ensemble des crédits destinés au soutien au transport postal de la presse au sein du programme 180 - Presse en 2013 constituait une évolution positive conforme aux recommandations de la Cour. La Cour regrette que ces crédits soient, depuis 2014, inscrits dans la mission Economie et recommande de les rapatrier dans la mission Médias, livre et industries culturelles.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 5 -->
 
 ##### Avis de la Cour sur la gestion budgétaire de la mission après contradiction écrite avec les ministères concernés
 
@@ -121,7 +120,6 @@ Recommandation n°1 : rapatrier les crédits dédiés au soutien du transport po
 Recommandation n°4 : poursuivre l’application de la norme d’évolution de la dépense à l’ensemble des crédits consacrés à l’audiovisuel public selon des modalités qui intègrent les effets du mécanisme d’indexation de la contribution à l’audiovisuel public.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -140,7 +138,6 @@ Sur l’ensemble de la mission, les autorisations d’engagement (en LFI) se son
 Cette mission fonctionne, pour partie, en miroir du compte de concours financiers Avances à l’audiovisuel public qui regroupe les ressources publiques destinées aux organismes de l’audiovisuel public financés par la contribution à l’audiovisuel public (CAP). En effet, les crédits de l’action 1 « France Télévisions » du programme 313 - Contribution à l’audiovisuel et à la diversité radiophonique- et ceux du programme 115 - Action audiovisuelle extérieure constituent un financement complémentaire au profit de France Télévisions et de la société France Médias Monde (FMM), anciennement société Audiovisuel extérieur de la France (AEF).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 7 -->
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -161,14 +158,12 @@ Deux programmes de la mission enregistrent une baisse de leurs dotations :
 Le programme 334 – Livre et industries culturelles  – enregistre une légère hausse de ses autorisations d’engagement (+ 0,3 % soit 0,7 M€) et une baisse de ses crédits de paiement (- 2,7 %, soit 7,5 M€).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le programme 180 – Presse enregistre une forte hausse de ses autorisations d’engagement (+ 33,3 %, soit 128,6 M€) et de ses crédits de paiement (+ 31,8 %, soit 124,1 M€) sous l’effet du regroupement des crédits dédiés au transport postal de la presse sur ce seul programme. À périmètre constant (comprenant 143 M€ de crédits transférés du programme 134 de la mission Économie vers le programme 180), le programme connaît une baisse de 4,4 % de ses autorisations de programme et de 5,1 % de ses crédits de paiement.
 
 Les crédits disponibles en AE et en CP au titre de la mission ont été légèrement inférieurs aux dotations accordées en LFI (respectivement - 0,1 % et - 1 %), principalement en raison des annulations opérées par la loi de finances rectificative du 29 décembre 2013.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 9 -->
 
 <!-- tableau id=p009-t191 pages=9 -->
 - **Titre** : Tableau n°1 :  Synthèse de l’exécution des crédits de la mission en AE
@@ -226,7 +221,6 @@ En 2013, la mission a fait l’objet d’une modification de périmètre impacta
 La Cour avait recommandé à plusieurs reprises de regrouper les crédits dédiés à l’aide au transport postal de la presse au sein d’un même programme pour en assurer une meilleure lisibilité. Le projet de loi de finances pour 2013 a prévu le transfert des crédits d’aide au transport postal de la presse inscrits au programme 134 – Développement des entreprises et du tourisme vers le programme 180 - Presse. Toutefois, dès l’année suivante, le mouvement inverse a été opéré : la loi de finances pour 2014 réaffecte la totalité des moyens dédiés au soutien du transport postal de la presse du programme 180 au programme 134 de la mission Économie au motif que « l’aide au transport postal de la presse constitue une aide à La Poste dans l’accomplissement de sa mission de service public du transport postal de la presse, au même titre que ses autres missions de service public ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Conformément à sa position régulièrement affirmée en faveur du regroupement de ces crédits sur un même programme, la Cour ne peut que regretter le retour en arrière opéré en 2014, conduisant à inscrire à nouveau les crédits d’aide au transport postal de la presse dans la mission Economie. En effet, comme la Cour l’a souligné dans sa communication à la commission des finances du Sénat sur les aides de l’État à la presse écrite d’août 2013, l’aide au transport postal est indissociable de l’aide au portage et constitue, à ce titre, une aide à la presse et non une aide à la Poste. L’inscription de ces crédits dans la mission Economie n’est donc pas de nature à assurer la bonne information du Parlement et va à l’encontre de la pédagogie nécessaire vis-à-vis des éditeurs de presse quant aux évolutions nécessaires du dispositif général de soutien public institué à leur bénéfice. La Cour recommande donc de rapatrier les crédits dédiés au soutien du transport postal de la presse au sein du programme Presse.
 
@@ -237,7 +231,6 @@ D’autres évolutions, sans incidence financière, ont modifié la structure de
 Au sein du programme 180 – Presse, l’action 1 « Abonnements de l’État à l'AFP » s’intitule désormais « Relations financières avec l'AFP » et deux nouvelles sous-actions sont créées «  Abonnements de l’État à l’AFP » et « Compensation des missions d’intérêt général de l’AFP ». Cette nouvelle nomenclature clarifie la relation financière entre l'État et l'AFP, comme demandée par la Commission européenne. Elle distingue ce qui relève des abonnements de l’État de ce que recouvre la compensation financière des missions d’intérêt général de l’Agence France-Presse conformément à l’article 13 du statut de l’agence modifié par la loi n° 2012-387 du 22 mars 2012, relative à la simplification du droit et à l’allègement des démarches administratives.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 11 -->
 
 Le programme 334 – Livre et industries culturelles compte, parmi ses opérateurs, la Cinémathèque française. Or, en 2012, la subvention pour charges de service public allouée à cet opérateur a été transférée vers le budget du Centre national du cinéma et de l'image animée (CNC), opérateur qui relève de la mission Culture. Dans sa dernière note d’exécution budgétaire, la Cour, tout en dénonçant cette débudgétisation, recommandait « de sortir de l’incohérence actuelle soit en rattachant le CNC à la mission Médias, livre et industries culturelles (l'évolution très rapide des techniques comme l'imbrication croissante du cinéma et de l'audiovisuel plaideraient pour concrétiser ce rattachement) soit en rattachant la Cinémathèque française à la mission Culture du fait de sa vocation essentiellement patrimoniale ». L’architecture du programme est modifiée en 2014, le ministère de la culture et de la communication ayant choisi de rattacher fonctionnellement la Cinémathèque française au programme 234 – Transmission des savoirs et démocratisation de la culture de la mission Culture.
 
@@ -250,7 +243,6 @@ Enfin, dans le cadre de la réforme de l’audiovisuel extérieur, France Télé
 La budgétisation d’une partie importante des dépenses de la mission Médias, livre et industries culturelles s’inscrit dans le cadre de procédures d’octroi de subventions (aides à la presse), d’accords avec les professionnels (soutien à la diversité radiophonique) ou préfigurés par les contrats d’objectifs et de moyens signés avec l’État (AFP, France Télévisions) qui sont des éléments de rigidité dans la justification des crédits au premier euro.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 S’agissant du programme 180 – Presse, les éléments suivants sont en effet facteurs de rigidité :
 
@@ -269,7 +261,6 @@ Le programme 334 – Livre et industries culturelles comprend des dépenses de n
 − dans les dépenses d'intervention en faveur du livre et de la lecture les deux principaux postes au niveau central sont liés à des obligations juridiques et soumis à des facteurs exogènes (rémunération des auteurs au titre du prêt de leurs œuvres en bibliothèque et prise en charge partielle du transport des livres à destination des collectivités d’outre-mer) ;
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 13 -->
 
 − enfin, des dépenses d'opérations financières sont affectées aux dotations en fonds propres allouées aux opérateurs rattachés au programme et calculées en fonction de leur plan pluriannuel d'investissement (PPI).
 
@@ -280,7 +271,6 @@ Ainsi, le montant de crédits à attribuer à chaque entreprise de l’audiovisu
 Les crédits de l’action 1 du programme 313 inscrits en LFI s’élèvent à 255,9 M€ (AE/CP). Ils complètent la dotation versée via le programme 841 - France Télévisions de la mission Avances à l’audiovisuel public, portant ainsi le montant global de la dotation attribuée à France Télévisions en LFI 2013 à 2 501,8 M€ pour des recettes totales évaluées à 2 823 M€. Ils sont déterminés en fonction du montant de crédits attribués à France Télévisions sur les recettes de la contribution à l’audiovisuel public (CAP), eux-mêmes déterminés en fonction des montants alloués aux autres organismes de l’audiovisuel public. Ce mécanisme présente l’avantage théorique de permettre à l’État de mieux contrôler la dotation globale de ces organismes que lorsque ceux-ci étaient uniquement financés par la voie du compte de concours financier. Cependant, au cours des dernières années, cette possibilité n’a pas conduit l’État à appliquer aux organismes de l’audiovisuel public une norme de dépenses conforme à celle qui s’est appliquée au budget général de l’État.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’agissant de l’action 3 « Soutien à l’expression radiophonique locale », les dépenses sont évaluées en tenant compte du nombre de radios associatives autorisées par le Conseil supérieur de l’audiovisuel. L’augmentation constante depuis 2005 du nombre de bénéficiaires se traduit par une tendance à l’augmentation du montant global des subventions accordées. Cependant, l’application d’un mécanisme d’enveloppe fermée a permis de respecter l’enveloppe de crédits votés en LFI, en faisant de la subvention sélective la variable d’ajustement.
 
@@ -295,7 +285,6 @@ S’agissant du programme 180 – Presse, le CBCM a émis un avis favorable avec
 [^1]: 1 La fusion de RFI, France 24 et Monte Carlo Doualiya (MCD, radio arabophone filiale de RFI), au sein de la société AEF a été entérinée par l'assemblée générale extraordinaire d'AEF du 13 février 2012. TV5 Monde restait détenu par AEF à 49 % avant que France Télévisions ne se substitue à la société chargée de l’audiovisuel extérieur, devenue France Médias Monde en 2013. 2 Les abonnements de l’État à l’AFP, l’aide au transport postal de la presse, l’exonération de charges patronales pour les vendeurs-colporteurs et porteurs de presse et l’aide à la modernisation sociale de la presse quotidienne d'information politique et générale
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 15 -->
 
 S’agissant des trois autres programmes de la mission, le CBCM a rendu un avis favorable sur les projets de programmation.
 
@@ -320,7 +309,6 @@ Un gel supplémentaire en gestion pour un montant de 42 M€ (AE/CP), représent
 Contrairement à 2012 où seuls les programmes 334 – Livre et industries culturelles et 313 - Contribution à l’audiovisuel et à la diversité radiophonique avaient été concernés, tous les programmes de la mission ont été mis à contribution dans le cadre du « surgel budgétaire ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La mission a supporté une mise en réserve (gel et « surgel ») de ses crédits votés en LFI, de 8,9 %. La réserve a été levée à hauteur de 74,4 % en AE (80 M€ sur 107,5 M€) et de 74,5 % en CP (80,4 M€ sur 107,9 M€).
 
@@ -337,7 +325,6 @@ Le programme 115 – Action audiovisuelle extérieure a bénéficié la de la le
 Les crédits du programme 334 – Livre et industries culturelles mis en réserve ont été « dégelés » à hauteur respectivement de 5,1 M€ en AE et de 5,5 M€ en CP au bénéfice notamment de la BnF (3,3 M€ en AE = CP) et du projet Richelieu. Toutefois, 600 000 € ont été annulés sur les crédits du programme afin de permettre la levée intégrale de la réserve de précaution du fonds de soutien à l'expression radiophonique (FSER) du programme 313 - Contribution à l'audiovisuel et à la diversité radiophonique. Techniquement, ce montant a été prélevé sur les crédits initialement dégelés : le dégel "net" réparti en gestion au profit du programme 334 aura donc été, en définitive, de 4,5 M€ en AE et de 4,9 M€ en CP.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 17 -->
 
 Au niveau de la mission, 25,6 % des AE et 25,5 % des CP mis en réserve ont donc été annulés.
 
@@ -368,7 +355,6 @@ Ces reports ont couvert les engagements pris à la fin de l’année 2012 au tit
 [^3]: 3 Il convient de rappeler que la presse bénéficie de tarifs postaux préférentiels pour son acheminement et sa distribution par La Poste. A l’issue de plusieurs mois de négociation, un protocole d’accord a été signé le 23 juillet 2008 sur l’acheminement des abonnements de presse par voie postale. Mais en raison du changement radical du contexte économique, le président de la République a annoncé, lors de la clôture des états généraux de la presse, le 23 janvier 2009, le report d’un an des hausses tarifaires prévues, l’État prenant en charge le manque à gagner pour La Poste.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Sur ce programme, les reports de crédit  de 2013 sur 2014 sont très inférieurs aux reports de crédits de 2012 sur 2013 (9,6 M€ en AE et 4,8 M€ en CP). Ils devraient couvrir notamment :
 
@@ -393,7 +379,6 @@ b. Les fonds de concours
 Un fonds de concours a été ouvert en 2011 pour recevoir la contribution exceptionnelle de 12 M€ de la BnF, issue du contentieux dit « volets » relatif au financement des travaux de réaménagement du quadrilatère Richelieu. 4 Selon le décret n°2013-933 du 17 octobre 2013 instituant une aide exceptionnelle au bénéfice de certains diffuseurs de presse indépendants.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 19 -->
 
 Au 31décembre 2012, il restait un montant de 3,2 M€ en AE, affecté et non engagé. Ces AE ont été reportées et entièrement consommées en 2013.
 
@@ -419,7 +404,6 @@ Tous les programmes de la mission ont été concernés par des annulations de cr
 -11,1 M€ (AE = CP) sur le programme 180 – presse (soit 2,2 % des crédits votés en LFI), dont 1,5 M€ au titre du dispositif relatif à la réduction du tarif SNCF pour le transport de presse ; - 8,6 M€ (AE = CP) sur le programme 334 – livre et industries culturelles (soit 3,3 % des AE et 3,3 % des CP votés en LFI) dont 1 M€, bloqué en cours de gestion, a contribué à gager le dégel anticipé de la réserve de précaution sur les crédits du spectacle vivant du programme 131 – Création de la mission Culture. Ce montant a été prélevé sur la subvention à verser à la HADOPI (7 M€, contre 8 M€ prévus en LFI) qui a pallié cette baisse par un prélèvement sur son fonds de roulement ; - 7,1 M€ (AE = CP) sur le programme 313 – contribution à l’audiovisuel et à la diversité radiophonique (soit 2,5 % des crédits votés en LFI). Cette annulation a porté exclusivement sur les crédits budgétaires attribués à France Télévisions (action 1) et a été compensée par l’ouverture de crédits supplémentaires sur le programme 841 de la mission Avances à l’audiovisuel public. - 0,7 M€ (AE = CP) sur le programme 115 – Action audiovisuelle extérieure au titre de la neutralisation de l’effet d’aubaine provoqué par le crédit d’impôt compétitivité emploi (CICE).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Enfin, une opération a contourné le principe d’annualité budgétaire. En effet, fin 2013, une aide aux quotidiens nationaux d’information politique et générale à faible ressources publicitaires du programme 180  – Presse, d’un montant de 1,9 M€, a été versée par anticipation, à l’éditeur Libération.
 
@@ -438,7 +422,6 @@ L’AFP bénéficie entre 2012 et 2013 d’une augmentation brute de sa subventi
 En 2013, l’Agence a bénéficié de la hausse de 1,8 % sur le montant découlant l’année précédente du COM, soit 119,6 M€, mais non de la reconduction de la compensation exceptionnelle de la hausse de la TVA en 2012.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 21 -->
 
 <!-- tableau id=p021-t203 pages=21 -->
 - **Titre** : Tableau n°5 : Évolution de la dotation versée à l’AFP entre 2009 et 2013 (en M€)
@@ -463,7 +446,6 @@ Les dépenses d’intervention représentent 72 % des crédits de la mission Mé
 Le volume des crédits d’intervention du programme 180 a été multiplié par deux entre 2008 et 2010 à la suite des états généraux de la presse et des mesures annoncées par le Président de la République le 23 janvier 2009 (200 M€ d’aides pendant trois ans). La baisse, amorcée en 2011, se poursuit en 2012 et en 2013 (à périmètre constant, hors crédits dédiés au transport postal de la presse précédemment inscrits au programme 134 de la mission Économie). Toutefois, les crédits consommés en 2013 restent très supérieurs aux crédits consommés en
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 2008 (+ 84,5 M€, soit + 51,3 %), comme le montrent le tableau et le graphique ci-dessous.
 
@@ -487,7 +469,6 @@ La réforme devrait également conduire à renforcer l’évaluation de l’effi
 Les crédits d'intervention du programme 334 sont, pour une large part, mobilisés pour des opérations inscrites dans la durée, qu'il s'agisse de subventions liées à des obligations législatives ou réglementaires (droit de prêt, Centrale de l'édition, HADOPI) ou du soutien à des projets portés par des associations. En 2013, les dépenses d’intervention du programme se sont élevées à 39,8 M€ et ont baissé de plus de 11 % en crédits de paiement par rapport à 2012 (-5 M€ dont 1 M€ pour HADOPI).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 23 -->
 
 - Programme 313 - Contribution à l’audiovisuel et à la diversité radiophonique
 
@@ -516,7 +497,6 @@ Ainsi, en 2013, la dotation globale pour France Télévisions s’élève à 2 5
 En 2013, les dépenses d’investissement se sont élevées à 9,4 M€ en AE et à 13,6 M€ en CP. Les seules dépenses d’investissement de la mission Médias, livre et industries culturelles concernent l’opération de rénovation et d’aménagement du quadrilatère Richelieu associant la Bibliothèque nationale de France (BnF), l’Institut national d’histoire de l’art (INHA) et l’Ecole nationale des Chartes (ENC). Le projet bénéficie d’un financement interministériel : du ministère de la culture et de la communication pour 80 % du coût de l’opération (comprenant la contribution de 12 M€ de la BnF) et du ministère de l’enseignement supérieur et de la recherche pour le solde (au titre de la cotutelle qu’il exerce sur l’INHA).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La chronique des autorisations d'engagement (AE) et des crédits de paiement (CP) nécessaires chaque année pour le financement de cette opération est déterminée dans le cadre de la convention de mandat pluriannuelle passée avec l'Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), auquel a été déléguée la maîtrise d'ouvrage du chantier.
 
@@ -535,7 +515,6 @@ Si le projet a été examiné par la Commission interministérielle des projets 
 [^5]: 5 Indice national du bâtiment tous corps d’état confondus
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 25 -->
 
 Recommandation n°2 : s'assurer de la maîtrise des coûts de l’opération de rénovation et d’aménagement du quadrilatère Richelieu.
 
@@ -568,7 +547,6 @@ S’agissant de la BnF et de la Bpi, les subventions pour charges de service pub
 [^6]: 6 La taxe sur les services de reprographie et d’impression et la taxe sur l’édition.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t203 pages=26 -->
 - **Titre** : Tableau n°8 : Évolution des subventions pour charge de service public (en M€) versées à la BnF et à la Bpi sur 5 ans.
@@ -603,7 +581,6 @@ Deux dépenses fiscales concernent le programme 313 - Contribution à l’audiov
 Le rapport du comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 a établi que deux dépenses fiscales étaient inefficaces (score de 0) : « la déduction spéciale prévue en faveur des entreprises de presse » et « la réduction d’impôt pour souscription au capital des sociétés de presse ».
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 27 -->
 
 ## II - Régularité, performance, soutenabilité budgétaires
 
@@ -626,7 +603,6 @@ L’objectif affiché dans le programme 180 est de contenir la diminution de la 
 Le deuxième indicateur est difficile à apprécier dans la mesure où deux éléments ont substantiellement affecté l’indicateur : d’une part, deux titres importants dont le portage était faible ont disparu, d’autre part, les méthodes de calcul des exemplaires portés ont changé en 2013. La prévision pour 2013 est ainsi passée de 70,1 % à 78,3 %. Cependant, les données traduisent une légère augmentation du portage de la presse d’information politique et générale en 2012 « après quatre années de soutien massif au développement de ce mode de diffusion ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le troisième indicateur se rapporte à l’objectif visant à développer la présence française et francophone dans le paysage audiovisuel mondial. Il est associé à l’indicateur d’audience réelle de France 24, de RFI et de TV5 monde dans plusieurs régions du monde. Cet indicateur rassemble une vingtaine de données difficiles à appréhender. Il ne permet pas de porter une appréciation globale sur la performance de l’AEF en termes d’audience. La Cour recommande donc de faire évoluer cet indicateur pour le rendre plus lisible.
 
@@ -653,7 +629,6 @@ Ainsi, France Télévisions enregistre une baisse de 1 % de la consommation des 
 La société chargée de l’audiovisuel extérieur (Audiovisuel Extérieur de la France devenue France Médias France) enregistre une baisse de la consommation de ses crédits entre 2012 et 2013 (− 4,8 %).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 29 -->
 
 <!-- tableau id=p029-t203 pages=29 -->
 - **Titre** : Tableau n°10 : Évolution des crédits publics alloués à France Médias Monde anciennement Audiovisuel Extérieur de la France (en M€ HT)
@@ -670,7 +645,6 @@ La société chargée de l’audiovisuel extérieur (Audiovisuel Extérieur de l
 En 2013, s’agissant de l’audiovisuel public en général, les crédits effectivement consommés par les sociétés de l’audiovisuel public regroupant les crédits inscrits à la mission Avances à l’audiovisuel public (3 448 M€ TTC soit 3 376,8 M€ HT) et les crédits destinés à France Télévisions, France Médias Monde, TV5 monde et le CIRT inscrits à la mission Médias, livre et industries culturelles (397 M€) représentent 3 773,8 M€ HT et sont en baisse de 43,5 M€, soit – 1,1 % par rapport à 2012 (+ 154 M€ HT pour la mission Avances à l’audiovisuel public et – 197,5 M€ pour la mission du budget général).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t203 pages=30 -->
 - **Titre** : Tableau n°11 : Évolution de l’exécution des dotations allouées à l’audiovisuel public entre 2012 et 2013
@@ -704,7 +678,6 @@ La Cour recommande donc de poursuivre l’application de la norme d’évolution
 Recommandation n°4 : poursuivre l’application de la norme d’évolution de la dépense à l’ensemble des crédits consacrés à l’audiovisuel public selon des modalités qui intègrent les effets du mécanisme d’indexation de la Contribution à l’audiovisuel public.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 31 -->
 
 L’application de la norme d’évolution de la dépense à l’audiovisuel devrait s’accompagner d’un bilan de la réglementation relative à la publicité sur France Télévisions issue de la réforme de 2009. En effet, l’augmentation des ressources publiques allouées à France Télévisions entre 2008 et 2013 a été supérieure au manque à gagner lié à la nouvelle réglementation sur la publicité, comme cela ressort du tableau n°9 ci-dessous.
 
@@ -731,7 +704,6 @@ Enfin, il est à noter qu’au 31 décembre 2013, les restes à payer sont estim
 - 0,2 M€ au titre d'opérations diverses (marchés engagés en fin d'année et paiement d’une subvention d’investissement en deux versements intervenant sur deux exercices).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ## III - Les recommandations de la Cour
 
@@ -760,7 +732,6 @@ La quatrième recommandation n’a pas été appliquée.
 Enfin, la cinquième recommandation a été appliquée, de fait, mais la DGMIC n’y est pas favorable dans son principe. Elle juge que les crédits budgétaires versés à France Télévisions ne peuvent pas être utilisés comme un moyen de régulation budgétaire mais doivent être définis en fonction du coût des missions de service public.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 33 -->
 
 ### B - Récapitulatif des recommandations formulées au titre de la gestion 2013
 

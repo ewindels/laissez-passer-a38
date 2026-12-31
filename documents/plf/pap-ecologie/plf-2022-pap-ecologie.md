@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -279,7 +278,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Écologie développement et mobilité durables Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -308,7 +306,6 @@ Un ensemble de mesures sont prises pour accélérer le développement des énerg
 L’une des actions phare et prioritaire portée par le ministère de la transition écologique est la rénovation thermique des bâtiments, qui englobe à la fois des enjeux environnementaux et sociaux de réduction des gaz à effet de serre (GES) et la lutte contre la précarité énergétique. Pour atteindre ces objectifs, le MTE a piloté la réforme du crédit d’impôt transition énergétique, transformé en prime. Cette prime, initialement dédiée aux ménages modestes depuis 2020, a été étendue en 2021 dans le cadre de la relance. Des actions d’information et d’accompagnement ont été menées afin de leur permettre de s’approprier et de bénéficier de cette mesure.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Écologie développement et mobilité durables Mission 11 -->
 
 En outre, s’agissant des bâtiments tertiaires, le décret adopté en juillet 2019 fixe des obligations de réduction des consommations énergétiques progressives à compter de 2030. La réduction de la consommation d’énergie du parc public bâti s’inscrit, naturellement, dans ces objectifs de réduction de la consommation énergétique.
 
@@ -339,7 +336,6 @@ L’année 2022 sera plus particulièrement marquée par la poursuite de la rela
 La France en tant que deuxième puissance maritime mondiale doit être exemplaire. La création du ministère de la mer est un signal fort. Ses attributions sont définies dans le décret n° 2020-789 du 15 juillet 2020, qui met l’accent sur trois priorités : la protection de l’environnement et notamment de la biodiversité, le développement économique et la régulation sociale de l’emploi maritime, et le rayonnement, en définissant et en mettant en œuvre notamment une stratégie géographique d’influence de la France sur les océans. Aussi déploie-t-elle une politique intégrée de la mer et du littoral pour préserver les écosystèmes, créer de nouveaux emplois, notamment dans les filières des énergies marines et dans le développement durable de la pêche et de l’agriculture mais également pour bien coordonner les différents usages de l’espace maritime.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Écologie développement et mobilité durables Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 Ainsi, le ministère :
 
@@ -378,7 +374,6 @@ Les enjeux de protection des milieux et de la ressource en eau sont croissants e
 - l’accompagnement de la territorialisation des politiques de biodiversité, notamment avec la montée en puissance de l’Office français pour la biodiversité, créé le 1er janvier 2020, en synergie avec les autres opérateurs dans les territoires notamment les agences de l’eau et le conservatoire du littoral, ainsi que les collectivités.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Écologie développement et mobilité durables Mission 13 -->
 
 En lien avec les impératifs rappelés ci-dessus, la question de la santé liée à l’environnement constitue une priorité du Gouvernement. Une attention particulière sera ainsi accordée à la mise en œuvre de la réglementation des produits chimiques, avec la question des perturbateurs endocriniens (mise en œuvre de la stratégie nationale sur les perturbateurs endocriniens), des nano-matériaux et plus généralement de la mise en œuvre des réglementations « REACH » et « biocides », ainsi que celle relative aux gaz fluorés. Aux côtés des autres administrations compétentes (agriculture, santé), le ministère se mobilise pour la réduction de l’usage des pesticides et la sortie du glyphosate.
 
@@ -409,7 +404,6 @@ Par ailleurs, le développement d'activités vertes chez les grands acteurs indu
 Enfin, la démarche de budgétisation environnementale, consiste à évaluer l’incidence environnementale du budget de l’État, en cohérence avec les engagements pris au titre de l’Accord de Paris. Elle est à nouveau appliquée pour le PLF 2022, avec une méthodologie améliorée.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Écologie développement et mobilité durables Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Mettre en cohérence l’organisation du pôle ministériel avec ses missions
 
@@ -450,7 +444,6 @@ Dans ce contexte, des séminaires thématiques ont été organisés avec les ser
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Écologie développement et mobilité durables Mission 15 -->
 
 ### CONTRIBUTION AU PLAN DE RELANCE
 
@@ -488,7 +481,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Écologie développement et mobilité durables Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIF 3 : Réduire les Émissions de gaz à effet de serre (P174)
 
@@ -503,7 +495,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -556,7 +547,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -576,7 +566,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -655,7 +644,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 21 -->
 
 <!-- tableau id=p021-t311 pages=21-22 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -732,10 +720,8 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 23 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -788,7 +774,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p024-t337 pages=24-25 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -839,7 +824,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 25 -->
 
 <!-- p. 27 -->
 
@@ -852,7 +836,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Infrastructures et services de transports Programme n° 203 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -885,7 +868,6 @@ Ces effectifs sont inscrits à l'action 8 du programme 217 « Conduite et pilot
 - Les entreprises publiques de transport : RATP notamment ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Infrastructures et services de transports Programme n° 203 29 -->
 
 - L’Agence de financement des infrastructures de transport de France (AFITF) ;
 
@@ -916,7 +898,6 @@ Concernant le réseau routier national non concédé, la priorité à l’entret
 La viabilité du réseau constitue une deuxième priorité, qui se traduit par les actions d’exploitation des DIR, organisées selon un modèle industriel, et par l’amélioration des aménagements de sécurité, notamment dans les tunnels routiers, tout particulièrement en Île-de-France. Enfin, la troisième priorité est l'optimisation de l'usage du réseau par la mise en œuvre de mesures de partage de la voirie dans les grandes zones urbaines avec le développement de voies réservées aux transports collectifs des mesures de régulation du trafic et d'information des usagers.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### Optimiser les systèmes de transport et les réseaux existants
 
@@ -943,7 +924,6 @@ S’agissant du réseau routier national non concédé, le volet routier des con
 - Répondre aux besoins de la transition écologique en recherchant la mise aux normes environnementales des routes existantes s’agissant des opérations de protection de la ressource en eau et de lutte contre les nuisances phoniques.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Infrastructures et services de transports Programme n° 203 31 -->
 
 S’agissant du réseau routier national concédé, des opérations financées par les sociétés autoroutières, au titre de l’entretien normal ou d’une contractualisation spécifique avec l’État au travers des contrats de plan ou du plan de relance autoroutier de 2015, afin d’améliorer la capacité du réseau, doivent être mises en service en 2022.
 
@@ -964,7 +944,6 @@ L’État soutient le développement de services de mobilité inclusifs, propres
 ### Le numérique reste un outil au service de la transition écologique pour optimiser les flux et l’organisation des transports de personnes et de marchandises vers les modes les moins émetteurs, tout en maîtrisant les effets rebonds
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Infrastructures et services de transports Programme n° 203 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 induits par son usage (consommation d’énergie et de métaux accrue par exemple). L’ouverture large des données de transport ainsi que la précision du cadre s’appliquant aux services numériques multimodaux prévues par la LOM rendront possible le développement de nombreux services numériques innovants en termes d’information et de billettique.
 
@@ -987,7 +966,6 @@ Le plan vélo et mobilités actives se poursuit activement avec pour objectif de
 Le ministère de la transition écologique porte la régulation économique, sociale et environnementale du secteur des transports routiers à travers son activité normative et ses missions de contrôle. Il accompagne également les acteurs du secteur pour répondre aux objectifs d’une mobilité durable et adaptée aux besoins de la population. Dans le secteur du transport routier, il s’agit à la fois de veiller à une concurrence loyale et équilibrée, d’assurer un dialogue social constructif, de contribuer à la compétitivité du pavillon français et d’accompagner l’évolution du secteur dans sa transition énergétique.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Infrastructures et services de transports Programme n° 203 33 -->
 
 L’année 2022 verra les travaux de mise en œuvre du nouveau programme d’engagements volontaires pour l'environnement (EVE 2), mis en place par la DGITM, la DGEC et l’ADEME et, avec les organisations professionnelles du secteur du transport routier qui a été adopté en 2021. Il promeut la poursuite d’une démarche intégrée visant à développer la cohérence et la synergie des différents dispositifs d’engagements volontaires des acteurs de la chaîne logistique et du transport.
 
@@ -1028,7 +1006,6 @@ Dans ce contexte, les activités de contrôle du secteur des transports routiers
 ### INDICATEUR 4.5 Pourcentage de trains en grand retard (>30 minutes)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1076,7 +1053,6 @@ Champ : opérations de développement du réseau routier national non concédé 
 Sources des données : système d’informations financières DGITM (direction générale des infrastructures, des transports et de la mer).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 35 -->
 
 Le calcul de ce sous-indicateur repose sur le montant de l’investissement et sur le bénéfice socio-économique actualisé (1).
 
@@ -1129,7 +1105,6 @@ La cible à horizon 2023 est fixée au niveau de celle de 2020 comme devant êtr
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 (1) Montant de l’investissement estimé au stade de l’évaluation socio-économique.
 
@@ -1181,7 +1156,6 @@ La cible à horizon 2023 est maintenue à la valeur fixée pour la cible 2020 (>
 (2) Le coût d’investissement, différent du coût total de l’opération, est calculé à partir du coût total de l’opération et de la durée estimée des travaux. Il correspond aux dépenses actualisées liées à la construction de l’infrastructure hors taxe. Il tient compte des taux d’actualisation socio-économique tutélaires en vigueur. Le calcul socio-économique des projets est mené en conformité avec l’instruction gouvernementale en vigueur à la date de réalisation de l’étude socioéconomique.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 37 -->
 
 Suite à la mise en place du plan de relance consécutif à la crise sanitaire liée à la Covid-19, un certain nombre d’opérations ont pu bénéficier d’une accélération de leur calendrier de réalisation dans le cadre des CPER. Ainsi 4 opérations supplémentaires ont été ajoutées en 2021. La prévision 2021 sera donc actualisée à 2,1 (nouvelle valeur médiane sur 7 opérations).
 
@@ -1214,7 +1188,6 @@ Cet indicateur comprend quatre sous-indicateurs concernant l’État des structu
 2.2.3. État des voies du réseau ferré national : ce sous-indicateur caractérise l’État moyen des voies du réseau ferré national, pour la partie qui supporte l’essentiel du trafic, hors autres composants de l’infrastructure (signalisation, ouvrages d’art, caténaires, etc.).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 2.2.4. Taux de disponibilité du réseau principal : ce sous-indicateur mesure l’écart entre le nombre de jours de chômages annoncés et le nombre de jours d’arrêts réels sur ce réseau. Il reflète les efforts de maîtrise des délais d’interruption du réseau fluvial principal par VNF.
 
@@ -1264,7 +1237,6 @@ S’agissant du coût du GOPEQ 2021 de 1 733 k€, la prévision a été actuali
 Quant à la prévision 2022, proche de 1700 K€, elle s’appuie sur une estimation plus fine des impacts sur les marchés des « suites rapides » au regard de la production à réaliser.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 39 -->
 
 #### 2.1.2 Coût kilométrique moyen des opérations d’entretien
 
@@ -1325,7 +1297,6 @@ Une classe est déterminée pour chaque section de 200m du réseau.
 Afin de traduire l’indicateur de qualité de service (pour les usagers), l’indicateur du PAP, présente les linéaires des classes D à I pour déterminer le linéaire de chaussées nécessitant un entretien de surface et de structure. Ce linéaire est ensuite rapporté à la totalité du linéaire toute classe confondue.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Cet indicateur s’analyse en complétant l’information avec un autre sous-indicateur présentant le linéaire de chaussées nécessitant un entretien structurel (G à I) qui traduit l'aspect patrimonial et les besoins d'investissement des chaussées du réseau routier national non concédé.
 
@@ -1384,7 +1355,6 @@ Les arrêts de navigation sont saisis sur la base « Avis à la batellerie ».
 La prévision de l’indicateur 2021 et la cible 2023 sont identiques à la prévision précédente dans l’attente des données de la campagne 2020 nécessaires au calcul de l’indicateur 2021. Les prévisions 2021 tiennent compte de la cinétique de dégradation 2019 et 2018. La prévision 2022 est stable par rapport à 2021.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 41 -->
 
 Les projections à horizon 2023, prévoient désormais que 52% des linéaires de chaussées du réseau routier national non concédé nécessiteront un entretien de surface et de structure (classes d'entretien D à I) dont 22% nécessiteront un entretien structurel (classes d'entretien G à I). La loi d'orientation des mobilités (LOM) promulguée le 24 décembre 2019 prévoit une augmentation du budget d’entretien du réseau routier national non concédé.
 
@@ -1421,7 +1391,6 @@ Ces objectifs ambitieux s’inscrivent dans un contexte de mise en œuvre du con
 Le suivi des modes complémentaires ou alternatifs à la route, de la part de marché des grands ports maritimes et du contrôle des transports terrestres permet de mesurer les effets de la politique d’équilibre entre les différents modes de transport tout en assurant le suivi du respect de la réglementation européenne des transports routiers.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Trois indicateurs sont utilisés pour mesurer l’atteinte de cet objectif :
 
@@ -1471,7 +1440,6 @@ Pour l’évaluation de la part modale du vélo dans les trajets domicile-travai
 - pour l’année 2021, le recensement n’a pas eu lieu en raison de la crise sanitaire, la donnée de réalisation ne sera donc pas disponible.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 43 -->
 
 À compter de 2020, le Bilan des transports de l’année N étant publié pendant l’automne de l’année N+1, le rythme de recueil et d’élaboration des données statistiques conduit à la production de chiffres provisoires à la date de publication du rapport annuel de performance de l’année N (RAP N) et du projet annuel de performances de l’année suivante (PAP N+2). Les chiffres définitifs (consolidés) sont fournis et commentés dans le rapport annuel de performance de l’année suivante (RAP N+1).
 
@@ -1508,7 +1476,6 @@ En 2020, fortement impacté par la crise sanitaire, le transport intérieur (en 
 Pour l’année 2021, dans l’optique d’un retour progressif à la normale dans la deuxième moitié de l’année, la part modale pourrait atteindre une valeur intermédiaire de 16,6 % en 2021, pour retrouver son niveau d’avant-crise en 2022 soit 17,8 %.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 #### 3.1.2 et 3.1.3 Parts modales du transport ferroviaire et du transport fluvial dans le transport intérieur terrestre de marchandises
 
@@ -1558,7 +1525,6 @@ Méthodologie
 - Les parts de marchés sont exprimées en pourcentage concrétisant les parts de tonnage de marchandises embarquées, débarquées ou transbordées annuellement dans chacun des grands ports maritimes métropolitains français par rapport aux 32 ports européens pris pour référence (ports européens auxquels s’ajoutent 7 ports français (Dunkerque, HAROPA (fusionnant les ports du Havre et de Rouen), Bordeaux, La Rochelle, Saint Nazaire et Marseille)).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 45 -->
 
 - La réalisation de l’année N est susceptible d’évoluer jusqu’à la fin de l’année N+1 et parfois au-delà.
 
@@ -1600,7 +1566,6 @@ Source des données : Bases de données GRECO (gérées par la DGITM) sur la ba
 Ce sous-indicateur vise les entreprises françaises de transport routier de marchandises en véhicules lourds (plus de 3,5 t). Le contrôle en entreprise permet de vérifier l’ensemble de l’activité des entreprises, au regard du respect de l’ensemble des réglementations applicables au transport routier de marchandises (réglementation sociale, organisation du travail, situation financière et fiscale…). Ces contrôles peuvent être effectués en partenariat interministériel, notamment avec le ministère chargé du travail, avec lequel le ministère chargé des transports a signé un protocole, définissant notamment l’organisation et les objectifs de ce travail en commun.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le sous-indicateur est le rapport du nombre d’entreprises françaises de transport routier de marchandises pour compte d’autrui possédant une licence communautaire destinée à l’utilisation des véhicules lourds (plus de 3,5 t) contrôlées par les CTT (contrôleurs des transports terrestres) des DREAL sur le nombre total des entreprises inscrites au registre de transport de marchandises (entreprises mixtes comprises) présentes au premier janvier de l’année considérée dans le registre des entreprises de transport de marchandises, de voyageurs et des commissionnaires tenus par les DREAL.
 
@@ -1633,7 +1598,6 @@ Les véhicules lourds sont par ailleurs équipés, depuis 2019, de tachygraphes 
 De plus, un outil de lecture à distance de ces nouveaux tachygraphes sera prochainement mis en test pour un déploiement national d’ici début 2022. Cet outil participera également à l’amélioration du ciblage des véhicules à contrôler.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 47 -->
 
 La cible 2023 reste toutefois maintenue à 19% en dépit des impacts potentiels de la crise sanitaire sur les contrôles car l’amélioration du ciblage des entreprises et des véhicules à contrôler ainsi que les contrôles sur les quais de chargement / déchargement doivent permettre de soutenir cet objectif.
 
@@ -1678,7 +1642,6 @@ L’offre réalisée, exprimée en trains-kilomètres, est déterminée :
 - pour l’exercice 2022, à partir d’une première projection effectuée par SNCF Voyageurs dans le cadre des travaux d’élaboration de la nouvelle convention d’exploitation.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1697,7 +1660,6 @@ Enfin, pour mémoire, la cible fixée pour l’année 2023 dans le cadre du PAP 
 [1] Depuis l’élaboration de la cible 2023 dans le cadre du PAP 2021, des améliorations de l’offre TET ont toutefois été actées. Une liaison TET de nuit entre Paris et Nice a ainsi été redéployée en mai 2021 et une liaison TET de nuit entre Paris et Tarbes sera par ailleurs mise en service à la mi-décembre 2021 (service annuel 2022). Des évolutions d’offre seront également mises en œuvre sur les lignes TET de jour Nantes-Bordeaux et Nantes-Lyon.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 49 -->
 
 ### INDICATEUR 4.2 – Taux de remplissage
 
@@ -1746,7 +1708,6 @@ Enfin, pour rappel, un objectif de remplissage de 49 % a été retenu pour la c
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1792,7 +1753,6 @@ PARIS - BRIANÇON 59,5%
 Pour rappel, un objectif de régularité au terminus à 5 minutes de 80%, considéré comme ambitieux au regard des résultats observés ces dernières années, a été fixé pour l’année 2023 dans le cadre du PAP 2021. Cet objectif repose sur une hypothèse d’amélioration globale de la régularité des lignes de plus de 1%/an entre 2019 et 2023. Celle-ci a été estimée à dire d’expert en fonction d'hypothèses d'amélioration progressive de la régularité prise pour chaque ligne TET, avec des objectifs plus ambitieux sur les lignes d'aménagement du territoire où le matériel roulant a été intégralement renouvelé en 2018 et 2019. Pour rappel, les causes d’irrégularité liées à l’exploitant représentent seulement un tiers des causes d’irrégularité actuelles.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 51 -->
 
 En cohérence avec la méthode retenue pour fixer la cible 2023, un objectif de régularité au terminus à 5 minutes de 78 % est donc fixé pour l’année 2022.
 
@@ -1841,7 +1801,6 @@ A titre indicatif, le pourcentage de trains supprimés pour chacune des lignes d
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : Pourcentage de trains supprimés de janvier à avril 2021
@@ -1889,7 +1848,6 @@ La prévision 2022 correspond enfin à une prévision à dire d’expert en fonc
 La prévision 2021 pour cet indicateur est établie à 8,4 %, soit en baisse par rapport au résultat de l’année 2020 (10,2%) du fait principalement du moindre impact de la crise sanitaire liée à l’épidémie de la covid-19 attendu en 2021 par rapport à 2020. La mise en place de mesures visant à garantir la sécurité sanitaire des voyageurs et du personnel à bord, ont eu pour conséquence de retarder le départ des trains en gare, et donc l’accumulation de minutes de retard tout au long du parcours pour s’adapter aux autres circulations ferroviaires. De plus, de nombreuses limitations temporaires de vitesse ont été mises en place par le gestionnaire d’infrastructure après la première période de confinement, notamment sur la Transversale Sud, ce qui a occasionné de nombreux retards. La baisse du plan de transport et donc l’immobilisation du matériel roulant sur la première partie de l’année 2021 a été, en comparaison, moins importante. Les limitations temporaires de vitesse imposées par le gestionnaire d’infrastructure ont été également moins nombreuses, notamment sur la ligne TET Bordeaux-Marseille. Si l’amélioration de la situation sanitaire se confirme sur la deuxième partie de l’année 2021, une diminution du taux de grands retards est attendue pour 2021 (8,4%) par rapport à 2020 (10,2%). Il est toutefois en légère hausse par rapport à 2019, en raisonnant à périmètre conventionné comparable (la valeur de l’indicateur pour l’année 2019 est en effet de 8,0% à iso-périmètre conventionné, c’est-à-dire, en ne prenant pas en compte dans le calcul de l’indicateur les lignes TET reprises par la Région Normandie au 1er janvier 2020) du fait des effets persistants de la crise sanitaire en 2021, notamment avec la période de confinement du mois d’avril 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 53 -->
 
 La prévision 2021 est par ailleurs en hausse par rapport à la prévision 2021 effectuée à l’occasion du PAP 2021 (7,7%), à l’été 2020, du fait du prolongement de la crise sanitaire depuis le début de l’année 2021 et de ses impacts sur la part de trains en grands retard qui n’était pas projeté initialement.
 
@@ -1919,7 +1877,6 @@ Pour rappel, il a été fait l’hypothèse pour la mise au point de la cible 20
 Enfin, en cohérence avec cet objectif cible, un objectif de 7,7 % de trains en grand retard est fixé pour 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1966,7 +1923,6 @@ Enfin, en cohérence avec cet objectif cible, un objectif de 7,7 % de trains en 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 55 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2009,7 +1965,6 @@ Enfin, en cohérence avec cet objectif cible, un objectif de 7,7 % de trains en 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p056-t226 pages=56 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2029,7 +1984,6 @@ Enfin, en cohérence avec cet objectif cible, un objectif de 7,7 % de trains en 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 57 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2078,10 +2032,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 59 -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2094,7 +2046,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2133,7 +2084,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p062-t136 pages=62 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -2148,7 +2098,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 33 k€ en AE/CP sont transférés du P203 au programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements » pour la poursuite du transfert du domaine public fluvial jusqu’alors géré par Voies navigables de France (VNF) au bénéfice de l'établissement public local Interdépartemental de Dordogne (Epidor). Cette compensation financière correspond au transfert d’un ETPT et doit être versée à Epidor sur la base de l'article 6 de la loi n° 2012-77 du 24 janvier 2012 relative à Voies navigables de France. Cet article prévoit l'application de la loi LRL n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales (notamment l’article 104) aux transferts de services de VNF.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 63 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2181,7 +2130,6 @@ a) Les coûts d’investissement (coûts de conception et de construction de la 
 i. en période de construction, par les collectivités territoriales qui versent l’intégralité de leur part (coûts+indexation) et par l’État pour le montant correspondant à la seule indexation de la part d’investissement lui revenant ; Il est à noter que les versements effectués en période de construction par l’État comprennent, outre la seule indexation des coûts d’investissement lui revenant, les parts des coûts d’investissement du conseil départemental des Bouches-du-Rhône (22,5% de l’investissement) et de la communauté urbaine Marseille Provence Métropole (22,5% de l’investissement) dont l’État fait l’avance au titre d’une convention de fonds de concours.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ii. à compter de la mise à disposition des ouvrages : uniquement par l’État pour la part des coûts d’investissement lui revenant, via une redevance spécifique versée semestriellement au moyen de fonds de concours de l’AFITF jusqu’à la fin du contrat.
 
@@ -2221,7 +2169,6 @@ Les dépenses pour 2020 et les années antérieures ont été différentes des p
 En application de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, l’État a transféré aux départements près de 18 000 km de routes nationales d’intérêt local. Ce transfert (près des deux tiers du réseau routier national non concédé) a conduit à une réorganisation en profondeur des services routiers de l’État selon une logique d’itinéraires, avec la création de onze directions interdépartementales des routes (DIR).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 65 -->
 
 Cette restructuration du réseau routier national et les conséquences sur son exploitation ont nécessité de construire une soixantaine de centres d’entretien et d’intervention (CEI) afin de répondre aux objectifs suivants :
 
@@ -2264,7 +2211,6 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p066-t128 pages=66 lignes=AE|CP -->
 - **Unité** : (en millions d'euros)
@@ -2311,7 +2257,6 @@ Le montant prévisionnel total des redevances 2021-2023 à payer s’établit à
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 67 -->
 
 <!-- tableau id=p067-t130 pages=67 -->
 - **Titre** : Génération CPER 2021-2027
@@ -2347,7 +2292,6 @@ Le présent projet annuel de performances permet néanmoins de bien identifier l
 Après les processus de revoyure réalisé de 2016 à 2017 et l'impact du plan de relance, les montants État inscrits aux contrats de plan pour le volet mobilité multimodale (CPER et CPIER Vallée de la Seine et Plan Rhône), avenants inclus, s’élèvent, tous modes confondus, à 7,94 Md€ auxquels s’ajoutent 277,9 M€ de crédits VNF au titre des aménagements fluviaux (CPER et CPIER), dans le seul périmètre du programme 203, hors tourisme fluvial.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La répartition selon les modes est la suivante :
 
@@ -2370,7 +2314,6 @@ Il convient de noter que les ressources dédiées aux modes alternatifs à la ro
 Fin 2020, pour l’ensemble des contrats État-Région et des CPIER Vallée de la Seine, le taux national d’exécution en autorisation d’engagement (AE) est de 62 %. Par mode, le taux d’avancement du volet ferroviaire est de 65 % et celui du volet routier de 60 %, ceux des volets portuaire et transports collectifs en Île-de-France s’établissant respectivement à 69 % et 60 %.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 69 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2406,7 +2349,6 @@ Fin 2020, pour l’ensemble des contrats État-Région et des CPIER Vallée de l
 Le montant des restes à payer annuels du programme 203 évalué à 5,2 Md€ fin 2021, soit de l’ordre de 80 % du programme annuel 2022 en comptant la prévision de fonds de concours du PAP, semble important en valeur mais ce montant élevé est normal dans la mesure où le programme 203 finance un nombre important d’opérations d’investissement dans les infrastructures dont les paiements s’échelonnent sur plusieurs exercices.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2440,7 +2382,6 @@ Les opérations de développement du réseau relèvent quant à elles de modalit
 La réalisation d’opérations sous forme concédée s’effectue, d’une manière générale, au moyen de contrats de concession conclus à l’issue d’une procédure de mise en concurrence. Ces opérations peuvent nécessiter le versement de subventions de la part de l’État et des collectivités locales pour en assurer l’équilibre financier.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 71 -->
 
 ### CONTRIBUTION AU PLAN DE RELANCE
 
@@ -2481,7 +2422,6 @@ Rappel du périmètre :
 Le coût initial est celui de l’avant-projet lorsqu’il n’y a pas de DUP ou celui qui est indiqué dans la déclaration de DUP. Lorsqu’il existe un avant-projet détaillé modificatif, l’estimation de ce dernier est utilisée dans le calcul de l’indicateur.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le coût final est celui de l’opération à la mise en service, intégrant une estimation des dépenses ultérieures. Le coût exact, issu des clôtures comptables ultérieures, n’est pas pris en compte dans le calcul de l’indicateur.
 
@@ -2559,7 +2499,6 @@ Afin de respecter une homogénéité avec les chiffres communiqués dans le vole
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 73 -->
 
 ### ACTION 7,0 %
 
@@ -2583,7 +2522,6 @@ Cinq volets peuvent être identifiés dans la mise en œuvre de la politique d�
 Le réseau routier national non concédé est composé de chaussées, d’ouvrages d’art et d’équipements ayant nécessité d’importants investissements et représentant un patrimoine dont la valeur est estimée à 135 milliards d’euros. Ce patrimoine doit être préservé par des opérations d’entretien préventif et de renouvellement lorsque la durée de vie théorique d’un de ses constituants est en passe d’être atteinte. Les principaux inducteurs impactant les besoins de préservation du patrimoine sont l’âge, le niveau de trafic, le niveau de trafic de poids lourds et la rigueur des conditions climatiques hivernales.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### La sécurité des usagers et le respect des réglementations
 
@@ -2634,7 +2572,6 @@ Pour mener à bien ces politiques, les services routiers doivent disposer :
 - de moyens financiers de fonctionnement.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 75 -->
 
 Pour mémoire, sur le réseau concédé, les sociétés concessionnaires sont responsables, en application des contrats de concession et des contrats d’entreprises pluriannuels, de l’entretien et de l’exploitation du réseau dont ils ont la charge.
 
@@ -2675,7 +2612,6 @@ Entretien préventif : l'ensemble des interventions réalisées avant que les d�
 Ouvrages d’art : ce poste comprend notamment la maintenance, l’inspection, le nettoyage, les réparations et les dépenses de fonctionnement des ouvrages. Les travaux entrepris ces dernières années ont permis de stabiliser le taux d’ouvrages dont la structure est gravement altérée (ouvrages classés 3U), et de diminuer le taux des ouvrages en bon
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 État apparent mais dont les désordres qui les affectent peuvent évoluer à court terme vers des pathologies structurelles (ouvrages classés 2E) nécessitant un entretien spécialisé urgent. La dotation prévue vise à réduire le nombre d’ouvrages classés 3 et 3U, tout en poursuivant les efforts sur les ouvrages classés 2E afin de prévenir leur dégradation.
 
@@ -2720,7 +2656,6 @@ L’action 04 finance les dépenses de fonctionnement des DIR dont celles liées
 Outre les dépenses de fonctionnement courant des services, ce poste de dépense des moyens comprend les dépenses relatives à l’immobilier technique des services. L’entretien et l’exploitation du RRN non concédé s’appuie en effet sur plus de 214 centres d’entretien et d’exploitation.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 77 -->
 
 Le contrat de partenariat pour les CEI conclu en 2009 concerne à présent l’exploitation et la maintenance sur 30 ans de 62 de ces centres.
 
@@ -2781,7 +2716,6 @@ Entretien et réhabilitation du patrimoine :
 - RN12 – Normandie et Île-de-France
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - RN20 en Occitanie
 
@@ -2858,7 +2792,6 @@ Les investissements ont vocation à optimiser les conditions de circulation, à 
 - l’achèvement de la régulation dynamique des vitesses sur l’A63 aux abords de la métropole bordelaise ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 79 -->
 
 - les mesures prévues aux schémas directeurs d’agglomération et de gestion du trafic pour Rennes et Nantes, telles que des voies réservées, de l’amélioration de la lisibilité de parc relais, de la régulation d’accès, le développement d’outils de partage avec les collectivités, etc.
 
@@ -2904,7 +2837,6 @@ Les collectivités territoriales, maîtres d’ouvrage ou partenaires selon les 
 Dans le domaine ferroviaire, le Gouvernement a engagé une réforme sans précédent dans le cadre du nouveau pacte ferroviaire adopté par la loi n°2018-515 du 27 juin 2018. Elle vise notamment à renforcer le modèle économique de la SNCF tout en investissant davantage afin d’accélérer le renouvellement du réseau pour que les trains circulent sur un réseau plus performant.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ce haut niveau d’investissement s’inscrit dans une démarche globale d’amélioration de la productivité d'ici 2026. Ce haut niveau d’investissement se concentrera sur le réseau structurant, accueillant 90 % des circulations et 75 % des circulations TER, au bénéfice des usagers du réseau.
 
@@ -2939,7 +2871,6 @@ Les premiers paragraphes de cette section présentent les crédits votés en loi
 Au total, 2,56 Md€ en AE et en CP sont prévus en 2022.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 81 -->
 
 Outre ces concours de l’État pour la gestion de l’infrastructure, SNCF-Réseau dispose d’autres ressources, et en premier lieu le produit des péages perçus sur l’utilisation des infrastructures en service, mais également le produit des cessions immobilières et les financements apportés par le biais de l’AFITF – notamment dans le cadre du plan de relance – au titre de la mise aux normes du réseau.
 
@@ -2966,7 +2897,6 @@ Les concours de l'État à destination du gestionnaire d’infrastructure se ré
 - 133 M€ (TTC) pour le financement de la compensation fret visant à couvrir la différence entre le coût imputable à la circulation de trains de fret et les montants des redevances facturées par le gestionnaire d’infrastructure aux opérateurs afin de s’assurer de la couverture du coût marginal du fret pour SNCF Réseau conformément au cadre européen.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Ligne ferroviaire Perpignan-Figueras
 
@@ -3019,7 +2949,6 @@ Bourgogne – Franche-Comté
 - régénération de la ligne Lure-Epinal
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 83 -->
 
 Bretagne
 
@@ -3084,7 +3013,6 @@ Par ailleurs, la réforme ferroviaire menée par le Gouvernement confirme le rev
 A cette enveloppe s’ajoute l’engagement exceptionnel en faveur du secteur ferroviaire prévu dans le cadre du plan de relance. Celle-ci permettra d’améliorer la qualité du réseau ferroviaire par exemple via la régénération du réseau structurant et des petites lignes (en co-financement notamment avec les régions dans le cadre des contrats de plan État-région), mais aussi de redévelopper l’offre des trains de nuit.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 6,5 %
 
@@ -3124,7 +3052,6 @@ Plus précisément, VNF contribue au développement du transport fluvial en pré
 En application des orientations de la loi d’orientation des mobilités déclinées dans le contrat d’objectifs et de performance entre VNF et l’État signé en avril 2021, VNF poursuivra un programme ambitieux de régénération et de modernisation des infrastructures visant à améliorer la fiabilité, la qualité et la sécurité du réseau. Les priorités porteront sur la sécurisation et la téléconduite des itinéraires à grand gabarit.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 85 -->
 
 ### FONDS DE CONCOURS
 
@@ -3166,7 +3093,6 @@ Les priorités d’investissement portent sur le développement des infrastructu
 Par ailleurs, l’engagement des ports français en faveur de la transition énergétique se décline en différentes actions à l’image du déploiement d’énergies alternatives comme l’électricité à quai ou la distribution de gaz naturel liquéfié (GNL). Les ports portent également des projets d’économie circulaire comme le GPM de Marseille qui a développé une plateforme d’écologie industrielle et d’économie circulaire, le projet PIICTO. En termes de production d’énergies renouvelables, les GPM de Bordeaux, Rouen et la Rochelle développent la solarisation de leurs bâtis portuaires qui offre des opportunités de production importantes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le volet portuaire du plan France Relance soutient les projets relatifs à l’accélération du déploiement de l’offre d’alimentation électrique des navires à quai, le développement des infrastructures de report modal vers les modes massifiés, la performance énergétique des ports et la préservation de la biodiversité dans les zones portuaires.
 
@@ -3195,7 +3121,6 @@ Le rôle de l’État en matière de politique maritime est aussi de faire appli
 L’État a également en charge la politique de sûreté de l’exploitation portuaire, depuis l’adoption du code ISPS (International Ship and Port Security code) de l’OMI (Organisation maritime internationale), du règlement européen 725/2004 relatif à l’amélioration de la sûreté des navires et des installations portuaires et de la directive 2005/65 relative à l’amélioration de la sûreté des ports qui étend aux ports les règles applicables aux installations portuaires.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 87 -->
 
 ### Modernisation et adaptation de l’activité des professionnels du transport fluvial
 
@@ -3231,7 +3156,6 @@ Ce budget comprend notamment les besoins d’investissement pour l’achat de ma
 0,15 M€ en AE et en CP sont prévus au titre de l’informatique portuaire (sous-action 43-03). Ces dépenses correspondent à des mesures de continuité informatique pour l’application de directives européennes (statistiques communautaires, suivi des navires à risques, suivi des déchets des navires et contrôles par l’État du port). Il s’agit de maintenir, d’adapter et renouveler les applications correspondantes.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -3262,7 +3186,6 @@ Sur cette enveloppe de 1,73 M€, il est également prévu des mesures pour acco
 5 M€ en AE et en CP sont prévues au titre du versement solidaire au fonds collecteur Manutention géré par l’assureur retenu pour la gestion des dispositifs de l’annexe 3 de la Convention collective nationale unifiée, actés dans le cadre de la réforme portuaire.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 89 -->
 
 ### FONDS DE CONCOURS
 
@@ -3302,7 +3225,6 @@ Les cofinancements de l’AFITF en faveur des TCSP de province sont délivrés �
 En Île-de-France, la saturation des réseaux de transports collectifs nécessite de poursuivre les investissements à un niveau soutenu. Le métro automatique du Grand Paris Express est réalisé et entièrement financé par la Société du Grand Paris qui bénéficie de taxes affectées. Les autres projets de TCSP ou ferroviaires régionaux sont réalisés sous la maîtrise d’ouvrage d’Île-de-France Mobilités, de la RATP ou de SNCF Réseau s’il s’agit de leurs réseaux.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Un plan de mobilisation pour les transports collectifs a été établi afin de répondre aux enjeux de modernisation, de développement et de désengorgement de ces réseaux et mobilise des financements très importants. Ceux-ci sont principalement supportés par la Région, l’État et les autres collectivités locales dans le cadre du CPER 2015-2020 signé le 9 juillet 2015 et prolongé pour son volet mobilité jusqu’à 2022 suite à son avenant du 4 mars 2021. La sous-action 44-01 finance ces opérations du CPER.
 
@@ -3327,7 +3249,6 @@ La sous-action n°44-06 retrace le financement des dépenses liées à l’explo
 Il est prévu en 2022 un financement plan de relance de l’action 44 du P203 par voie de fonds de concours de l’AFITF. Les montants prévus à ce stade sont de 205 M€ d’AE (reportées de 2021) et 89 M€ de CP, reports prévisionnels de 2021 vers 2022 inclus. Ils sont intégrés au montant total de prévision de fonds de concours 2022 de l'action 44 évoqué supra.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 91 -->
 
 <!-- tableau id=p091-t162 pages=91 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3370,7 +3291,6 @@ Les dépenses du déficit d’exploitation des trains d’équilibre du territoi
 - les dépenses liées à l'exercice par l'État de ses responsabilités d'autorité organisatrice des TET : enquêtes sur la qualité de service, frais d'Études et de missions de conseil juridique, financier ou technique (activité n°03).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les dépenses prévues en 2022 pour le financement des TET sont les suivantes :
 
@@ -3415,7 +3335,6 @@ La participation de l’État aux dépenses d'infrastructures de transport colle
 Le plan France Relance 2020-2022 complétera ces financements en faveur de projets inscrits au CPER à hauteur de 205 M€ d’AE (reportées de 2021) et 89 M€ de CP qui sont prévus par l’AFITF reports prévisionnels de 2021 vers 2022 inclus.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 93 -->
 
 ### ACTION 4,7 %
 
@@ -3447,7 +3366,6 @@ Ayant fait la preuve de son attractivité et de son efficacité en matière de r
 L’ouverture de l’axe Atlantique aux services d’autoroute ferroviaire est traité en étroite relation avec les autorités espagnoles avec lesquelles les contacts et le travail, organisé par une feuille de route commune validée par les secrétaires d’État des deux pays, se poursuivent. Des appels à manifestation d’intérêt auprès des constructeurs de matériels roulants et des opérateurs de services ont notamment été réalisés. Ils ont notamment permis une confirmation dans ce cadre bi-national, par un opérateur, de l’engagement de mise en place à court terme d’un service sur cet axe.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### CONTRIBUTION AU PLAN DE RELANCE
 
@@ -3493,7 +3411,6 @@ Cette action ne comporte pas de crédits de personnels. Elle regroupe :
 - les dépenses de logistique de la direction générale des infrastructures, des transports et de la mer (à l'exception des dépenses de la direction des affaires maritimes, relevant du programme n°205 « Affaires maritimes »). Sont notamment couvertes les dépenses d’informatique spécifiques (applications dites « métiers »), de documentation et d’impression, de formation professionnelle, les frais de mission et de représentation, le remboursement des mises à disposition de personnels
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 95 -->
 
 - les subventions pour charges de service public (SCSP) versés à l'Établissement public de sécurité ferroviaire (EPSF) et à l'Autorité de régulation des transports (ART)
 
@@ -3533,7 +3450,6 @@ Une partie des moyens de cette action est orientée vers le « transport intell
 Enfin, sur les 9,5 M€ une enveloppe d’environ 1 M€ en AE et en CP est consacrée à des Études transport et mobilité locales portées par les directions régionales de l’environnement, de l’aménagement et du logement, notamment celles qui présentent un caractère innovant et réplicable au niveau de leur approche ou de leur méthodologie, en cohérence avec les orientations ministérielles et portant sur des problématiques communes à plusieurs régions.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Fonctionnement de l’administration et des services (47-02)
 
@@ -3573,7 +3489,6 @@ La prévision d’attributions de produits venant abonder les moyens de l’acti
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 97 -->
 
 L’action « Transport routier » correspond à des missions des services de l’État visant à définir, à appliquer et à contrôler les réglementations des secteurs du transport routier, notamment afin d’assurer un fonctionnement concurrentiel équitable des secteurs de transport et d'en assurer la sécurité.
 
@@ -3594,7 +3509,6 @@ Le contrôle du respect de l’ensemble des règles dont relève le secteur des 
 L’État veille ainsi aux conditions d’emploi, de formation et de travail des salariés, au développement du dialogue social, à la sécurité et au respect des règles de concurrence, de sécurité routière, de lutte contre la pollution. Il assure la mise en œuvre des sanctions prises à l’encontre des entreprises en infraction.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p098-t174 pages=98 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3637,7 +3551,6 @@ En 2022, 0,55 M€ en AE et CP sont prévus pour permettre une mise à niveau de
 - le développement des stations de mesure des charges (pesage des véhicules contrôlés).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 99 -->
 
 En 2022, ces crédits viseront plus particulièrement l’amélioration et le renforcement de l’équipement des agents de contrôle avec :
 
@@ -3683,7 +3596,6 @@ L’action « Sécurité ferroviaire » correspond à la définition et au suivi
 La sécurité des passagers et des biens dans les transports terrestres concerne les équipements et matériels de transports (véhicules, mais aussi systèmes de transmission et d’alerte), les infrastructures et les ouvrages (tunnels ferroviaires, passages à niveau…). Elle nécessite ainsi des réglementations et des prescriptions techniques particulières pour le transport des marchandises dangereuses, afin d’en limiter les effets sur la santé et l’intégrité des personnes, mais aussi d’éviter les dommages à l’environnement, comme la pollution.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En matière de sécurité des transports guidés (métro, tramways), des remontées mécaniques et ferroviaires, des réglementations spécifiques ont également été édictées. En particulier, l’arrêté du 18 mars 1991 relatif au classement, à la réglementation et à l’équipement des passages à niveau a été modifié le 19 avril 2017. Cette modification permet de mieux définir les délais de fermeture et le type d’équipement pour chaque passage à niveau.
 
@@ -3727,7 +3639,6 @@ Cet effort s’inscrit dans une politique de long terme de suppression et d’am
 Cette action est consacrée au transport aérien et se décline en deux volets  : les infrastructures aéroportuaires et le soutien à certaines liaisons aériennes aux fins d’aménagement du territoire (LAT).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 101 -->
 
 <!-- tableau id=p101-t160 pages=101 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3776,7 +3687,6 @@ Ces dépenses comprennent notamment les frais et indemnités liées à certains 
 L’État participe, en métropole et outre-mer, au financement de l’exploitation de liaisons d’aménagement du territoire (LAT) déficitaires mais considérées comme indispensables au désenclavement et à l’aménagement du territoire.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Il intervient dans le cadre de conventions pluriannuelles (de 3 à 4 ans en métropole et de 5 ans pour Saint-Pierre-et-Miquelon et les lignes intérieures de la Guyane) de délégation de service public (DSP) qui ont pour objectif de compenser le déficit d’exploitation des liaisons concernées en contrepartie du respect d’un niveau de service fixé par des obligations de service public (OSP).
 
@@ -3806,7 +3716,6 @@ En AE, il est prévu le renouvellement des conventions de délégation de servic
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 103 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3846,7 +3755,6 @@ S'agissant des subventions pour charges de service public (SCSP), 13,2 M€ sont
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p104-t140 pages=104 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3870,7 +3778,6 @@ Le schéma d’emplois des opérateurs du programme 203 est de +20 ETP, dont +5
 Par ailleurs, une mesure de périmètre de -1 ETPT correspond au transfert de personnel à l’établissement public EPIDOR dans le cadre de la décentralisation de la gestion domaniale d’un tronçon de la Dordogne.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Infrastructures et services de transports OPÉRATEURS Programme n° 203 105 -->
 
 ## OPÉRATEURS
 
@@ -3912,7 +3819,6 @@ Sans objet
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2022 -->
 
 La SCSP de l'EPSF est stable en 2022 pour un montant de 13,2 M€.
 
@@ -3952,7 +3858,6 @@ L'écart en matière de transferts entre le tableau de financement de l'État a
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 Infrastructures et services de transports OPÉRATEURS Programme n° 203 107 -->
 
 ### AFITF - AGENCE DE FINANCEMENT DES INFRASTRUCTURES DE TRANSPORT DE FRANCE
 
@@ -3994,7 +3899,6 @@ Pour 2022, les perspectives s’inscrivent dans la poursuite de la mise en œuvr
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4039,7 +3943,6 @@ L’activité de l’année 2021 est dominée, en volume, par la poursuite des t
 La Société du Grand Paris est organisée en huit directions, dont les directeurs forment, avec les trois membres du directoire, son comité exécutif.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Infrastructures et services de transports OPÉRATEURS Programme n° 203 109 -->
 
 Ces huit directions sont les suivantes :
 
@@ -4097,7 +4000,6 @@ La SGP est financée par endettement et par fiscalité affectée mise en place p
 La SGP a reçu 1,23 M€ de subventions (financement fléché de l’État) au titre de l'année 2021, via la caisse des dépôts et consignations dans le cadre des programmes d'investissement d'avenir.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4135,7 +4037,6 @@ Créé par la loi du 24 janvier 2012, VNF est un établissement public administr
 Conformément à l’article 148 de la loi n°2019-1428 du 24 décembre 2019 d’orientation des mobilités (LOM), l’État a conclu et signé le 30 avril 2021 avec l’établissement un contrat d'objectifs et de performance (COP) d'une durée de dix ans, actualisé tous les trois ans et comprenant une trajectoire financière. Aux moyens d’investissements accrus dont dispose VNF dans le cadre de ce contrat, s’ajoutent les moyens dévolus par le plan de relance à hauteur de 175 M€ pour l’accélération de la régénération et de la modernisation des infrastructures fluviales sur les années 2021 à 2023.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 Infrastructures et services de transports OPÉRATEURS Programme n° 203 111 -->
 
 ### Perspectives 2022
 
@@ -4191,7 +4092,6 @@ Le schéma d’emplois est de -30 ETP et tient compte des besoins de recrutement
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DE LA MER
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Affaires maritimes Programme n° 205 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4240,7 +4140,6 @@ Dans un secteur particulièrement ouvert mais aussi réglementé sur le plan int
 Le programme 205 contribue ainsi à la politique maritime intégrée (PMI), et s’appuie pour cela sur les directions interrégionales de la mer (DIRM) et directions de la mer (DM), services des affaires maritimes et direction des territoires, de l’alimentation et de la mer en outre-mer, ainsi que sur les directions départementales des territoires et de la mer (DDTM). Ces différentes directions participent notamment à la mise en œuvre de la stratégie nationale de la mer et du littoral et jouent un rôle majeur dans l'exercice de la planification spatiale maritime.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Affaires maritimes Programme n° 205 115 -->
 
 Afin d’apporter des solutions aux défis sociétaux en offrant un meilleur service aux usagers de la mer, la direction des affaires maritimes a entrepris un chantier de modernisation « Affaires maritimes 2022 » (AM 2022) qui implique toutes les composantes de son action. Le plan de modernisation des affaires maritimes porte des efforts importants du ministère en matière d’investissements sur des technologies d’avenir, de signalisation maritime, de modernisation des systèmes de navigation, de télécommunication et d’informations, de renouvellement des moyens des services ainsi que de dématérialisation des procédures.
 
@@ -4255,7 +4154,6 @@ Dans ce contexte général, les principaux efforts du programme portent sur les 
 3) Le programme consacre une part significative de ses ressources budgétaires au soutien économique de la filière maritime, notamment par des exonérations de charges patronales visant à renforcer l’attractivité du pavillon français et communautaire dans un contexte de concurrence internationale exacerbée, tout en maintenant l’employabilité et la protection des marins français. Le champ de ces exonérations a été étendu par la loi «économie bleue» du 20 juin 2016. La simplification des procédures administratives, qui vise à améliorer la compétitivité des entreprises maritimes ainsi que l’efficience des services, est également un axe important du programme. L’administration des affaires maritimes se réforme structurellement en misant notamment sur les technologies numériques, avec la généralisation progressive de la dématérialisation des procédures. Enfin, ce soutien a été renforcé au cours de la crise sanitaire par la mise en place d’un dispositif de soutien exceptionnel pour 2021 à destination du secteur de transport de passagers.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Affaires maritimes Programme n° 205 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 4) La préservation de l’environnement marin est enfin un axe majeur de développement. En matière de lutte contre les pollutions marines accidentelles (marées noires), le programme maintient les moyens du plan POLMAR-Terre (acquisition et entretien du matériel, organisation d’exercices dans les départements littoraux) tout en travaillant à la modernisation de l’organisation. Les systèmes des CROSS permettent en outre une meilleure identification des navires pollueurs responsables. Le dispositif de contrôle et de surveillance (DCS) des affaires maritimes participe à la mise en œuvre de 40 des 45 missions de l’action de l’État en mer (AEM) et dispose pour cela d’unités littorales, de vedettes régionales et de patrouilleurs hauturiers. Dans ce cadre, il est particulièrement impliqué dans la police de l’environnement marin, notamment pour la recherche et la constatation des pollutions marines et la surveillance des espaces protégés en mer, le contrôle des activités maritimes ayant un impact sur l’environnement marin mais aussi dans la police des pêches maritimes. Il réalise ainsi la majorité des contrôles des pêches maritimes effectués dans les eaux françaises et au débarquement. Par son action le DCS participe de manière déterminante à une gestion durable des stocks halieutiques et au développement durable du secteur de la pêche. Enfin, de nombreux domaines de réglementation et d’inspection des navires visent directement ou indirectement à protéger l’environnement: contrôle des Émissions atmosphériques, contrôle du traitement des eaux de ballast, sécurité constructive des navires afin de limiter les accidents qui ont un impact fort sur l’environnement. Une attention particulière est portée aux innovations permettant de rendre les navires plus propres. Des travaux sont en cours pour améliorer le ciblage des contrôles à réaliser.
 
@@ -4284,7 +4182,6 @@ INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime e
 ### INDICATEUR 3.2 Contrôles menés par le dispositif de contrôle et de surveillance des affaires maritimes (DCS) dans le cadre de la politique commune des pêches
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 117 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4323,7 +4220,6 @@ Les personnes mises hors de danger (saines et sauves) sont les personnes retrouv
 Cet indicateur est soumis à des variations aléatoires dues à l’intervention d’événements maritimes majeurs pouvant occasionner un grand nombre de victimes.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4375,7 +4271,6 @@ Précisions méthodologiques
 Source des données  : DAM à partir des données du système d’informations décisionnel GINA (enregistrement des visites de sécurité des navires sous pavillon français) et base de données européenne THETIS EU.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 119 -->
 
 \1. Niveau de sécurité de la flotte domestique: taux de prescription sur contrôles majeurs. Ce taux est mesuré par le ratio du nombre de contrôles majeurs ayant abouti à une prescription sur le nombre total de contrôles majeurs, déterminé pour l'ensemble des visites de sécurité effectuées sur la période indiquée (source GINA). Cet indicateur permet de mesurer une conformité des navires français non délégués (inspectés CSN) dans les domaines clés de la sécurité des navires. Un contrôle majeur relève de la vérification de critères techniques ou documentaires, dont l'appréciation est directement corrélée à un niveau de sécurité recherché en fonction de la spécificité de l'activité du navire.
 
@@ -4408,7 +4303,6 @@ S’agissant de l’enseignement maritime, les marins du commerce, de la plaisan
 L’enseignement maritime répond pleinement à sa vocation d’enseignement professionnel en favorisant la bonne insertion des élèves sur le marché général de l’emploi. La formation maritime permet aux jeunes de trouver un emploi embarqué ou à terre. L’enseignement professionnel maritime s’est réformé dès la rentrée scolaire 2019-2020 avec la création d’une seconde professionnelle commune à l’ensemble des filières et l’expérimentation d’un baccalauréat polyvalent dans les lycées d’Etel et de Fécamp. L’objectif de cette réforme est de garantir une meilleure employabilité aux élèves et de renforcer la lisibilité de l’offre de formation. Construite en concertation avec l’ensemble des acteurs de la formation maritime, la réforme s’inscrit dans la transformation plus large des lycées professionnels engagée par le ministère chargé de l’éducation nationale.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La promotion d’une formation maritime de qualité est ainsi au cœur de la dynamique en faveur de l’emploi maritime mais aussi des efforts en faveur de la sécurité maritime et de l'environnement marin. Il s’agit :
 
@@ -4462,7 +4356,6 @@ Les diplômés qui ne sont plus recensés en tant que marins sous pavillon fran�
 Le taux de réponse à ces enquêtes est très faible : 20,2% pour les diplômés de 2016 non marins enquêtés par messagerie en 2019 et 39,7% des diplômés 2016 non marins enquêtés par téléphone en 2019.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 121 -->
 
 Chaque taux d'activité des diplômés de l'enseignement maritime supérieur d'une part, et secondaire d'autre part, agrège le taux d'insertion professionnelle des diplômés identifiés comme marins sous pavillon français et celui des diplômés faisant l'objet de l'enquête qui ne sont donc plus sous pavillon français.
 
@@ -4510,7 +4403,6 @@ De surcroît, même si certains armateurs peuvent rencontrer de sérieuses diffi
 Le nombre de navires pourrait baisser mais il s'agira plutôt de petites unités.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Compte tenu de ces éléments, le statu quo, voire une légère progression pour la jauge semble plus raisonnable.
 
@@ -4548,7 +4440,6 @@ Mode de calcul : ratio entre le nombre d’infractions constatées à la pêche
 Les données prises en compte au titre de cet indicateur concernent les contrôles des navires de pêches professionnels (en mer et au débarquement), des navires de plaisance (pour la pêche en mer), des halles à marées, criées et autres établissements de commercialisation (dont notamment des restaurants) des transporteurs, des sites de débarquement officiels (listes des ports publiés au journal officiel dans lesquels doivent impérativement être débarquées les captures de telle ou telle espèce) ou potentiels (mise en vente illégale hors système déclaratif d’espèces à forte valeur commerciale), et enfin des pêcheurs à pied professionnels.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 123 -->
 
 Les données relatives aux contrôles effectués sur la pêche de loisir (à pied et sous-marine) ne sont pas comptabilisées. Ces contrôles sont en effet difficilement comparables à ceux portant sur la filière professionnelle notamment en termes de volume réalisé et de charge de travail induite, et leur intégration pourrait conduire à une interprÉtation erronée de l’activité globale de contrôle en matière de police des pêches.
 
@@ -4584,7 +4475,6 @@ Une inspection au débarquement correspond à un contrôle d’un navire à quai
 Le taux de 90% est considéré comme un objectif atteint dans la politique de qualité de contrôle interne à la DPMA.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4617,7 +4507,6 @@ Le taux de 90% est considéré comme un objectif atteint dans la politique de qu
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 125 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4648,7 +4537,6 @@ Le taux de 90% est considéré comme un objectif atteint dans la politique de qu
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p126-t226 pages=126 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4670,7 +4558,6 @@ Le taux de 90% est considéré comme un objectif atteint dans la politique de qu
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 127 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4700,7 +4587,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p128-t150 pages=128 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -4713,7 +4599,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 129 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4754,7 +4639,6 @@ Les transferts concernent les évolutions suivantes :
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4787,7 +4671,6 @@ Les transferts concernent les évolutions suivantes :
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 131 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4821,7 +4704,6 @@ Totaux 197 913 004 9 176 651 4 166 146 4 166 146
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4855,7 +4737,6 @@ Enfin, le bureau enquête accident (BEA–mer) réalise les enquêtes techniq
 Le Memorandum d’entente de Paris et la directive européenne 2009/16/CE sur le contrôle des navires au titre de l’État du port prévoient l’obligation pour chaque État membre d’effectuer un nombre déterminé d’inspection des navires battant pavillon étranger faisant escale dans les ports de cet État. Le système d’information européen THETIS procède à un ciblage en temps réel des navires à inspecter selon des critères prédéfinis. Le respect de la réalisation de ces obligations est vérifié annuellement par l’Agence européenne de sécurité maritime (AESM), qui rend compte des résultats chiffrés à la Commission européenne.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 133 -->
 
 Le contrôle des navires étrangers, au titre de l’État du port, consiste, pour les inspecteurs de la sécurité des navires, à vérifier la conformité aux différentes conventions internationales couvrant les domaines de la sécurité (SOLAS, Load-Line), la qualification des équipages (STCW), la prévention des pollutions marines (MARPOL) et les normes sociales (MLC 2006). Ces contrôles sont effectués selon des modalités communes à l’ensemble des États signataires du Memorandum d’entente, et exigent des compétences et des qualifications spécifiques de la part des inspecteurs.
 
@@ -4876,7 +4757,6 @@ Le projet du système français d'alerte précoce pour la surveillance de la 
 Les collectivités territoriales et les ports versent au programme des fonds de concours correspondant à leur contribution à l’entretien de la signalisation maritime réalisée par les services des phares et balises. Des conventions de financements conjoints des aides à la navigation maritimes (ANM) peuvent être contractualisées avec ces mêmes tiers.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p134-t173 pages=134 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4922,7 +4802,6 @@ Le MCO concerne également l’entretien des infrastructures techniques des CRO
 En ce qui concerne l’extension des systèmes de télécommunication et d’information, le système modulaire SeaMIS d’assistance à la conduite des missions de recherche et sauvetage en mer constitue une priorité de l’action. Cette opération, initiée en décembre 2016, est désormais menée dans le cadre du plan de modernisation de l’administration des affaires maritimes. La phase de maintien en condition opérationnelle et de maintenance évolutive est effective depuis 2020 et se poursuit jusqu’en 2023. Ce système fait appel aux techniques d'intelligence artificielle.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 135 -->
 
 S’agissant du réseau de radiocommunication VHF, l’exécution du marché de renouvellement des équipements radio et AIS est à poursuivre, pour répondre aux exigences de disponibilité du système mondial de détresse et de sécurité en mer.
 
@@ -4959,7 +4838,6 @@ L’Armement des Phares et Balises (APB) assure l’ensemble des opérations de
 Les dépenses de fonctionnement des services locaux des Phares et Balises de métropole et d’outre-mer concentrent 6,76 M€ en AE et 7 M€ en CP. Ces crédits concernent le fonctionnement et le maintien en conditions opérationnelles des 6 100 établissements de signalisation maritime. Ils prévoient l’achat de matériaux de génie civil pour les réparations courantes, l’entretien des ateliers techniques et des bâtiments, l’acquisition des moyens de fonctionnement et d’équipement des agents (véhicules techniques, équipements de protection individuels des personnels, etc.). Ils couvrent également la formation des agents.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le financement des opérations lourdes de rénovation des édifices vétustes, de travaux de génie civil et de remplacement de pièces de structures est prévu. Il s’agit également, dans certains cas précis et limités, d’opérations patrimoniales sur les phares et maisons feux visant à accompagner leur préservation, leur transfert et leur reconversion, avec une stratégie de valorisation visant à favoriser le partage et la conservation des ouvrages historiques (grands phares du littoral).
 
@@ -4998,7 +4876,6 @@ Ces crédits sont dédiés à une convention passée avec le CEREMA ainsi qu'au 
 La société nationale de sauvetage en mer (SNSM), association reconnue d’utilité publique, est un partenaire indispensable de l’État pour la réalisation de la mission de secours en mer. La SNSM s’appuie sur l’activité de 89 salariés et 8630 bénévoles. L’association dispose d’une flotte composée de près de 200 embarcations principales, réparties en 40 canots tous temps (CTT), 31 vedettes de 1ère classe (V1), 72 vedettes de 2e classe (V2), 3 vedettes de 3e classe (V3), 20 vedettes légères, plus d’une centaine d’embarcations semi-rigides. Des pneumatiques et des jets-skis viennent compléter le dispositif décrit.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 137 -->
 
 Le programme « Cap 2030 » de renouvellement et de rationalisation de la flotte a été lancé et les premières vedettes de la nouvelle gamme doivent sortir du chantier de construction à l’automne 2021.
 
@@ -5026,7 +4903,6 @@ Le programme porte également une action sociale et médicale en faveur des ma
 Il s’agit également du fonctionnement du service de santé des gens de mer, qui assure la médecine de santé au travail des marins et qui a la responsabilité de délivrer les certificats d’aptitude pour embarquer. Enfin, l’action vise le soutien aux associations d’accueil des marins dans les ports, ou qui agissent pour aider les marins sans emploi, dans le cadre des dispositions prévues par la convention du travail maritime de l’organisation internationale du travail. Les moyens consacrés à ce soutien constituent désormais uniquement un complément au financement principal issu d’une partie des taxes portuaires, à la suite de la réforme intervenue en la matière.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p138-t164 pages=138 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5066,7 +4942,6 @@ Le financement des aides aux élèves boursiers des LPM (0,94 M€ en AE et e
 Enfin, des crédits (0,13 M€ en AE et en CP) sont prévus pour d'autres entités telles que : l'Unité des concours et examens maritimes (UCEM), Bourcefranc et le Service social maritime.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 139 -->
 
 ### Formation continue des marins : 0,23 M€ en AE et en CP
 
@@ -5091,7 +4966,6 @@ Pour les armateurs, ces applications représentent un vecteur de réforme du p
 Le service de santé des gens de mer (SSGM) a la responsabilité de délivrer les certificats d’aptitude pour embarquer. Il assure la médecine de santé au travail des marins. Les crédits permettent le fonctionnement du SSGM, organisé en 44 points de consultations sur le littoral métropolitain et des Outre-mer, chaque équipe couvrant un secteur plus ou moins étendu en fonction du nombre de marins et des distances à parcourir. Ces crédits servent également à l’achat de tests et de matériels médicaux. Des crédits sont prévus pour la maintenance du système d’information médical du SSGM. En 2022, le SSGM poursuivra également son investissement en matière d'équipements techniques de pointe destinés à contrôler la vision des gens de mer.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dépenses d'intervention (0,12 M€ en AE et en CP)
 
@@ -5129,7 +5003,6 @@ Par ailleurs, l’action concerne également le remboursement par l’État à l
 Enfin, en raison d’un besoin réel de marins français – reconnus pour leurs compétences – sur divers types de navires exploités à l’international au sein de secteurs soumis à une tension importante (porte-conteneurs, gaziers, off-shore, etc.), le Fontenoy du maritime a permis de fixer l’objectif de création de 500 emplois d’ici fin 2022 et 5 000 à l’horizon 2030.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 141 -->
 
 <!-- tableau id=p141-t160 pages=141 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5180,7 +5053,6 @@ Dispositif de soutien à l’emploi maritime (16,6 M€ en AE et en CP) : consi
 L’action civile de l’État en mer (AEM) revêt des formes diverses : police, réglementation des pêches, sécurité maritime, sauvegarde des personnes et des biens, missions techniques. Les 45 missions assignées à l’AEM sont prises en charge, à des degrés divers, par une dizaine de ministères. Le ministère chargé de la mer participe à plus de 40 missions, et en coordonne une quinzaine.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dans ce cadre, les services relevant de la direction des affaires maritimes mettent en œuvre les politiques relatives :
 
@@ -5203,7 +5075,6 @@ La modernisation du dispositif est au programme du projet AM2022 et a abouti en 
 Quant à la navigation de plaisance maritime et fluviale et aux loisirs nautiques, le ministère met en place des outils de connaissance du secteur et adapte la réglementation pour le développement de cette filière. L’enjeu économique de la filière nautique est important dans son ensemble et pour certains territoires : sur le plan de la construction, la France est le premier constructeur de bateaux de plaisance en Europe et le second au niveau mondial. Pour l’activité de la plaisance tant privée que professionnelle, la filière représente une activité cruciale pour les régions littorales (PACA avec le yachting, côte atlantique etc.) compte tenu de l’étendu de notre littoral et il s’agit d’une activité non exportable. Un important travail de dématérialisation des procédures est entrepris pour simplifier les démarches administratives des usagers dans la gestion de leur bateau. Le référentiel des règles et mesures de sécurité des activités de plaisance et de nautisme évolue régulièrement afin de le simplifier en l’adaptant à la technique, aux pratiques et en responsabilisant les pratiquants. La communication est également un enjeu majeur des politiques publiques dans ce secteur : la filière des activités nautiques est hétérogène et représente un public important (de l’ordre de 5 millions de plaisanciers réguliers et plus de 15 millions de pratiquants réguliers ou occasionnels du nautisme).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 143 -->
 
 Concernant la connaissance du secteur, le ministère développe des bases d'informations, permettant la constitution de données précises. Ainsi, il a créé un observatoire des ports de plaisance français maritimes et eaux intérieures qui réalise régulièrement des Études sur l’activité de ces ports. Ces Études permettent d’éclairer les décideurs et les pouvoirs publics sur les évolutions du secteur.
 
@@ -5238,7 +5109,6 @@ Par ailleurs, des moyens sont consacrés aux services en charge des cultures ma
 Les crédits dédiés aux cultures marines représentent 0,23 M€ en AE et 0,2 M€ en CP.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Crédits d’investissement (0,75 M€ en AE et 2,62 M€ en CP)
 
@@ -5283,7 +5153,6 @@ Crédits de fonctionnement (11,44 M€ en AE et 11,37 M€ en CP)
 La Stratégie nationale pour la mer et le littoral (SNML), publiée en février 2017, représente un plan d’action stratégique à décliner opérationnellement dans chaque façade de métropole ou bassin d’outre-mer. Les documents stratégiques de façades (DSF) représentent le vecteur opérationnel de la SNML avec des objectifs revus tous les six ans. Ils sont également des instruments de la mise en œuvre de la directive planification de l’espace marin transposée en droit français. Ces documents, au nombre de huit, ont donné lieu jusqu'à présent à une phase de concertation importante avec les différents usagers de la mer, et sont soumis à une évaluation environnementale préalable (confiées à des bureaux d’Études spécialisées). Ils sont actuellement en cours de finalisation. Par ailleurs, des crédits continueront à être mobilisés pour le financement de l’appel à projets dédié au Sentier du Littoral , dont la mise en œuvre a été confiée au Cerema.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 145 -->
 
 L'année 2022 devrait permettre la mise en œuvre des DSF dans plusieurs domaines, via notamment les actions du fonds d'intervention maritime (FIM) sur:
 
@@ -5322,7 +5191,6 @@ Les crédits permettront de financer l'accompagnement d'une politique publique E
 Les crédits permettront d’établir une cartographie du secteur via des Études dédiées, d’identifier et de réunir les acteurs du secteur à l’échelle des façades maritimes avant de lancer des appels à projets sur des segments spécifiques.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Crédits d'investissements (6,35 M€ en AE et en CP)
 
@@ -5368,7 +5236,6 @@ Le budget de fonctionnement support de l’administration centrale comprend les 
 - Dépenses mutualisées : l’administration centrale prend également à sa charge, pour l’ensemble du programme, les crédits des frais de changement de résidence des agents mutés sur un poste relevant des services des affaires maritimes, au départ de la métropole ou de l’outre-mer, ainsi que les congés bonifiés et frais liés au dialogue social. Le budget relatif aux liens du Réseau Interministériel de l’État (RIE) pour l’ensemble des services de métropole et d’outre-mer est également centralisé en raison du mode de gestion de cette prestation.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 147 -->
 
 Dépenses de fonctionnement des entités rattachées au programme (1,02 M€ en AE et en CP)
 
@@ -5385,7 +5252,6 @@ Dépenses d'investissement (1,48 M€ en AE et en CP)
 Pour 2022, de nombreux investissements informatiques seront portés par cette action, en parallèle des actions menées dans le cadre du plan de relance sur la rénovation et la modernisation des systèmes d'information. D'autres opérations d'investissements sont portées par les services déconcentrés.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5422,7 +5288,6 @@ Les crédits alloués à l'ASP concernent essentiellement les subventions accord
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 149 -->
 
 <!-- tableau id=p149-t140 pages=149 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5441,7 +5306,6 @@ Les crédits alloués à l'ASP concernent essentiellement les subventions accord
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Affaires maritimes Programme n° 205 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -5482,7 +5346,6 @@ A l’issue du Fontenoy du maritime, l’ENSM a pour ambition de :
 - Inscrire l’excellence, l’évolution, la solidarité, les réseaux et l’ouverture sociale comme moteur de cette ambition.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Affaires maritimes Programme n° 205 151 -->
 
 Les objectifs poursuivis sont :
 
@@ -5543,7 +5406,6 @@ En 2022, le schéma d'emploi de l'ENSM est nul.
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5574,7 +5436,6 @@ Les enjeux de protection des milieux sont croissants et répondent à une attent
 La politique de gestion et de protection de l’eau s'appuie sur les dispositifs de la directive-cadre sur l’eau (DCE), qui fixe des objectifs de protection et de restauration de la qualité de l’eau et des milieux aquatiques. Les leviers mobilisés pour atteindre ces objectifs et auxquels le programme 113 apporte son soutien sont :
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Paysages eau et biodiversité Programme n° 113 155 -->
 
 ### 1. La planification, qui repose sur les schémas directeurs d’aménagement et de gestion des eaux (SDAGE)
 
@@ -5605,7 +5466,6 @@ La politique en faveur de la biodiversité requiert le développement de connais
 - Le ministère a fixé à ses principaux opérateurs (Muséum national d’histoire naturelle - MNHN -, OFB) un objectif de 100 millions de données d’observations d’espèces d’ici 2022 contre 75 millions actuellement. La constitution de ce patrimoine numérique dépend de la capacité du ministère à fédérer les acteurs dépositaires d’informations naturalistes. Le programme 113 finance ainsi la mobilisation, l'animation et la valorisation du tissu associatif, qui repose notamment sur la participation citoyenne et le bénévolat. Le soutien à l'acquisition de données est mené conjointement avec l’OFB ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - Un programme de cartographie nationale des habitats naturels à l'horizon 2025 mettra à disposition une carte d'alerte des enjeux de biodiversité afin d'anticiper les impacts des projets d'aménagement sur la consommation d'espaces naturels à enjeux ;
 
@@ -5634,7 +5494,6 @@ La Stratégie nationale des aires protégées (SNAP) 2030 a été publiée le 12
 Concernant les 11 parcs nationaux, établissements publics de l'État, le programme 113 finance le renforcement de la gestion de ces établissements et la poursuite de leur déploiement sur les 5 millions d’hectares terrestres et marins, en métropole et en outre-mer, que couvre leur périmètre. Le Parc national de Forêts, créé en 2019 à la suite des engagements du Grenelle de l'environnement et du Plan biodiversité, bénéficiera d'un soutien particulier. Les parcs nationaux, dont les cœurs sont considérés comme des zones de protection "forte", constituent des sites stratégiques de conservation qui contribuent directement à la SNAP.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Paysages eau et biodiversité Programme n° 113 157 -->
 
 Le programme 113 apporte par ailleurs son soutien aux Parcs naturels régionaux (PNR), des syndicats mixtes d’aménagement et de gestion, afin de favoriser leur extension de leur périmètre, qui couvre aujourd’hui 16% du territoire national et représente ainsi la première infrastructure écologique. Les PNR traduisent l’engagement de plus de 4 500 communes à devenir des territoires d’excellence porteurs de l’ensemble des politiques relatives à la biodiversité et à la transition écologique.
 
@@ -5659,7 +5518,6 @@ L’État s’est particulièrement engagé depuis le Plan biodiversité à sout
 La France est signataire de la Convention internationale de Ramsar de 1971 pour la préservation des zones humides. Elle est engagée à ce titre dans la préservation de ces écosystèmes menacés mais essentiels pour la biodiversité, la ressource en eau, la sécurité (lutte contre les inondations et les submersions marines), l’atténuation et l’adaptation au changement climatique (captation de carbone). Ils constituent en ce sens des solutions fondées sur la nature. Le programme 113 soutient :
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - La constitution d'un réseau de zones humides d'importance internationale ou « sites Ramsar » (52 sites en métropole et outre-mer fin 2021, couvrant plus de 3,6 millions d'hectares), qui concourent à la SNA¨P et permettent de mobiliser les territoires autour des enjeux des milieux humides ;
 
@@ -5696,7 +5554,6 @@ Dans le cadre du Plan biodiversité et du Plan national d'adaptation au changeme
 Suite à  la publication en 2019 des recommandations d’une mission d’inspection sur le financement de la recomposition spatiale des territoires littoraux et d’une mission parlementaire, de nouveaux outils ont été créés dans le cadre de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Paysages eau et biodiversité Programme n° 113 159 -->
 
 Il est également prévu de poursuivre la modernisation de la gestion du DPM naturel en favorisant la dématérialisation des demandes d’occupation ainsi que l’appui et la valorisation d’actions exemplaires en matière de solutions fondées sur la nature. L’Agence de financement des infrastructures de transport de France (AFITF) finance également ces politiques qui croisent les enjeux liés au climat, à la biodiversité et à l'attractivité des territoires littoraux.
 
@@ -5729,7 +5586,6 @@ Le programme 113 du MTE contribue directement à la lutte contre les pollutions 
 Le programme 113 finance directement une partie des actions relatives au développement du réseau d’aires marines protégées. Ces financements portent sur le réseau Natura 2000 en mer (220 sites) et les réserves naturelles. C’est dans ce contexte que le programme 113 a soutenu la création de la RNN de l’archipel des Glorieuses, située dans les
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Terres australes et antarctiques françaises (TAAF). Dans le cadre de la SNAP, il est prévu de renforcer la gestion et la protection au sein du réseau d’aires marines protégées de métropole et d’outre-mer.
 
@@ -5766,7 +5622,6 @@ Les priorités du programme 113 pour l’année 2022 porteront sur :
 - L'accompagnement du transfert de la police de la publicité extérieure aux collectivités territoriales dans le cadre des dispositions de la loi "climat et résilience".
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Paysages eau et biodiversité Programme n° 113 161 -->
 
 ### V. LA POLITIQUE NATIONALE DES RESSOURCES ET DES USAGES DU SOUS-SOL
 
@@ -5789,7 +5644,6 @@ Les principaux acteurs de cette politique sont la direction de l’eau et de la 
 ### INDICATEUR 2.3 Retour à la conformité en police de l'eau et de la nature
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5818,7 +5672,6 @@ Les sous-indicateurs relatifs au bon État des masses d'eau sont en cours de ré
 - "Nombre de schémas d'aménagement et de gestion des eaux (SAGE) mis en œuvre" : ce sous-indicateur portant sur la mise en œuvre des SAGE mesure la mise en place de démarches de gestion intégrée de la ressource en eau au niveau local. Cet indicateur sera renseigné sur la base d'une étude évaluative de la politique des SAGE pilotée par le Conseil général de l'environnement et du développement durable (CGEDD) et confiée à un prestataire externe, qui a débuté ses travaux à l’été 2020 pour une durée de 2 ans. En fonction de ses préconisations, une stratégie territorialisée pourrait être proposée. Dans ce cadre, l’indicateur pourra être adapté fin 2022 pour une application en 2023.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages eau et biodiversité Programme n° 113 163 -->
 
 - "Bon État sur le paramètre ammonium" : l'indicateur ne permettant plus refléter l'évolution de la situation puisque arrivé à son plateau, il est prévu son remplacement par un indicateur qui puisse suivre les progrès de la politique menée en matière d’assainissement. Il est proposé la mise en place en 2023 d’un indicateur sur la gestion des systèmes d’assainissement par temps de pluie.
 
@@ -5853,7 +5706,6 @@ Pour maintenir ou restaurer le bon État des eaux, atteindre les objectifs des d
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -5896,7 +5748,6 @@ Les SDAGE applicables sur la période 2016-2021 fixent comme objectif d’attein
 - Le paramètre "Ammonium" présente un taux de bon État important proche de 100%, qui traduit notamment les efforts réalisés durant les vingt dernières années pour améliorer la qualité des rejets de l’assainissement. L’indicateur est maintenu à un niveau élevé afin de consolider et pérenniser les acquis obtenus grâce à ces investissements ;
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages eau et biodiversité Programme n° 113 165 -->
 
 - Le sous-indicateur "Nombre de SAGE mis en œuvre" doit s'analyser en tenant compte de la longueur de la procédure de concertation et d’appropriation des enjeux de préservation du territoire par les acteurs locaux. La phase de validation et de consultation de divers organismes dont le comité de bassin et les collectivités territoriales, ainsi que la procédure d'enquête publique, a une durée moyenne d’une année. Les SAGE, outils de planification de la gestion de l’eau au niveau des sous-bassins, créés par la loi n°92-3 du 3 janvier 1992 sur l'eau, ont connu un réel développement depuis une dizaine d’années. L’objectif n’est pas actuellement de couvrir l’intégralité des bassins versants, car il importe que les SAGE soient avant tout de vrais outils de mise en œuvre de la DCE afin d’atteindre le bon État des eaux, et qu’ils soient réalisés là où ils font défaut. La cible 2022 fixée à 163 SAGE dépend du nombre de SAGE en cours d’élaboration d’une part et du délai nécessaire à leur finalisation d’autre part. Le nombre de SAGE supplémentaires pouvant être adoptés par an est évalué à 5. Toutefois, consciente que cette cible quantitative est réductrice, la direction de l’eau et de la biodiversité (DEB) du MTE a engagé une étude d’évaluation de la politique des SAGE. A l’issue de cette étude, l’indicateur pourra être révisé de manière plus qualitative.
 
@@ -5935,7 +5786,6 @@ Sous-indicateur  : "Évolution de l'abondance des oiseaux communs, catégorie d
 L’indicateur apporte des données objectives sur la présence des oiseaux dans certains milieux spécifiés. Il est issu d’un mode de collecte directe sur le terrain et de la base Suivi Temporel des Oiseaux Communs (STOC), tenue par le Muséum national d'histoire naturelle (MNHN). L’année 1989 est utilisée comme référence de l'indice (abondance fixée à 100). L’indicateur fait référence à une liste d’oiseaux classés par catégories et habitats. Au total, 75 espèces sont utilisées pour construire les indicateurs. Si une espèce est plus abondante dans un habitat que ce que prédirait une répartition homogène dans les trois habitats, elle est dite « spécialiste » de cet habitat. Si une espèce ne présente pas de biais de répartition entre les habitats, elle est dite généraliste. Environ un millier d’observateurs répartis à travers la France métropolitaine mettent en œuvre un protocole de terrain standardisé pour caractériser l’avifaune.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 En cohérence avec les indicateurs de la stratégie nationale pour la biodiversité 2011-2020, il a été décidé de ne retenir que la population des oiseaux communs spécialistes de certains milieux, dans la mesure où ils représentent davantage les enjeux liés à la conservation de la diversité des milieux. Ainsi depuis 2013 l’indicateur a été restreint sur certaines catégories d’oiseaux de milieux forestiers et agricoles afin de refléter davantage les espèces menacées et donc la menace sur la diversité biologique.
 
@@ -5983,7 +5833,6 @@ L’indicateur est ainsi amené à évoluer soit par la création de nouvelles a
 Il est à préciser que les données 2019 et 2020 sont en cours de mise à jour dans le cadre du suivi de la stratégie nationale pour les aires protégées.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages eau et biodiversité Programme n° 113 167 -->
 
 Sous-indicateur : « pourcentage du territoire national couvert par une aire protégée »
 
@@ -6042,7 +5891,6 @@ Rapport de manquement administratif (RMA) : préalable à la mise en demeure, le
 L’indicateur mesure le retour rapide à la conformité constaté par les services de police de l’eau et de la nature. Le retour à la conformité est défini ici comme une constatation opérée sur le terrain ou au bureau par les agents en charge du contrôle à l'origine de suites administratives. Cette action met un terme à la procédure administrative, indépendamment des suites pénales éventuelles.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Cet indicateur permet de mesurer l’efficacité des services de police de l’eau et de la nature qui, par leur action, mettent fin à une situation de non-conformité par rapport à la réglementation.
 
@@ -6051,7 +5899,6 @@ Il est à préciser que, pour une même thématique de contrôle, le délai de r
 Cet indicateur ne concerne que les activités des services déconcentrés de l’État (services de DDT(M) et services de DREAL/DEAL/DRIEE/DGTM).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 169 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6080,7 +5927,6 @@ Cet indicateur ne concerne que les activités des services déconcentrés de l�
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6107,7 +5953,6 @@ Cet indicateur ne concerne que les activités des services déconcentrés de l�
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 171 -->
 
 <!-- tableau id=p171-t226 pages=171 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6130,7 +5975,6 @@ Cet indicateur ne concerne que les activités des services déconcentrés de l�
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6159,7 +6003,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 173 -->
 
 <!-- tableau id=p173-t150 pages=173 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -6184,7 +6027,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6228,7 +6070,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Un transfert de crédits est effectué sur le programme 113 pour 2022 (-699 €) au profit du programme 148, afin de financer l'adhésion du parc national de Forêt à diverses prestations de l'action sociale interministérielle.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 175 -->
 
 Deux transferts de crédits entrants depuis les crédits de masse salariale du programme 217 du MTE sont réalisés pour 2022 pour un montant total de 1,8 M€ :
 
@@ -6237,7 +6078,6 @@ Deux transferts de crédits entrants depuis les crédits de masse salariale du p
 - Transfert des effectifs dédiés à la gestion des corps techniciens de l'environnement (TE) et des assistants techniques de l'environnement (ATE) désormais déléguée à l'OFB (0,25 M€ et 5 ETPT). Ces crédits seront intégrés à la subvention pour charges de service public allouée par le programme 113 à l'OFB (action 7).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6279,7 +6119,6 @@ A compter de la contractualisation des contrats de convergence et de transformat
 Les CPER 2021-2027 ne sont pas encore mis en œuvre car leur contractualisation n'est pas encore achevée.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 177 -->
 
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -6307,7 +6146,6 @@ Ces crédits contractualisés s'inscrivent dans le cadre de l'objectif n°3 "rec
 Le montant total contractualisé par l'OFB dans le cadre des CCT s'élève ainsi à 71,2 M€. Le montant des crédits exécutés au cours de l’exercice 2020 sur les CCT par l'OFB est de 18,8 M€ en AE et de 5,1 M€ en CP. Lors du renseignement du RAP 2020, des données d'exécution 2020 concernant des crédits de l'OFB à Saint-Martin ont été indiquées par erreur, aucune enveloppe de CCT n'ayant été prise en compte sur ce territoire par l'OFB. Les AE et CP ne doivent donc pas être intégrés dans les consommations annuelles indiquées relatives aux 78,8 M€ de crédits CCT contractualisés par l'établissement. La prévision d’exécution 2021 pour l'OFB s’élève à 14,7 M€ en AE et 4,3 M€ en CP.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6348,14 +6186,12 @@ La prévision du montant des engagements antérieurs non couverts par des paieme
 - De la connaissance et de la préservation de la biodiversité (20%). Ces restes à payer sont constitués à parts quasi égales :
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 179 -->
 
 - des engagements des marchés passés dans le cadre de l’organisation du congrès de l’Union internationale pour la conservation de la nature (UICN) (11% du total). Ils seront payés à l’issue du congrès qui s'est déroulé du 3 au 11 septembre 2021 ;
 
 - de la trame verte et bleue (9 % du total), pour laquelle des opérations pluriannuelles et d’ambitieux programmes de préservation conduits avec de nombreux acteurs (établissements publics, associations, collectivités territoriales) génèrent des restes à payer importants. À ceux-ci s’ajoutent les programmes d’investissement des opérateurs du programme, notamment les parcs nationaux, relatifs principalement à la construction de sièges, la restauration ou la création de lieux d’accueil, d’initiation et d’éducation du public, connaissant des décalages entre les engagements et les paiements.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6395,7 +6231,6 @@ L’objectif est d’inciter les acteurs concernés par la conservation des site
 La connaissance du paysage, traduite notamment dans les observatoires photographiques du paysage et les atlas de paysages (93 % du territoire national est couvert par 81 atlas), est un outil important d’aide aux décisions d'aménagement. Elle doit permettre de traduire les objectifs paysagers dans les politiques sectorielles à travers des démarches de plans de paysages. La politique du paysage du Gouvernement répond à deux objectifs majeurs : d'une part, garantir la qualité et la diversité des paysages à l’échelle nationale ; d'autre part, faire du paysage un outil au service des territoires en matière d’aménagement de l’espace.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 181 -->
 
 Directement inspirée de la Convention européenne du paysage, cette politique vise à reconquérir la diversité et la qualité des paysages, tout en favorisant la concertation locale. Il s’agit plus précisément de :
 
@@ -6430,7 +6265,6 @@ La politique des sites résulte d’une législation mise en place par la loi du
 Outre le développement de ces politiques sur la durée, la période 2018-2020 a été marquée par la mise en place d’un système d’information géographique nommé "SITE" portant sur les sites et territoires d’exception (sites classés, sites inscrits, Grand Sites de France et biens inscrits sur la liste du Patrimoine mondial). Cet outil s’inscrit dans une démarche de transformation numérique visant à favoriser une meilleure ouverture de ces données pour le citoyen tout comme pour le décideur public. Il est en relation avec l’organisation du chantier de transition numérique arrêté en Comité interministériel de la transformation publique (CITP) du 1er février 2018 et portant notamment sur les demandes d’autorisation d’urbanisme. Son coût annuel est d'environ 100 000 €. Ce chantier important devrait se poursuivre jusqu’en 2022.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La politique des sites mène conjointement préservation et valorisation des sites remarquables.
 
@@ -6455,7 +6289,6 @@ Les éléments de bilan de démarche OGS sont les suivants :
 - Chaque année, en moyenne 2 ou 3 nouveaux projets d’OGS sont engagés et un ou deux labels GSF attribués, ce qui laisse prévoir qu’à l’horizon 2022 leur nombre avoisinera 63 OGS et plus de 22 GSF.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 183 -->
 
 #### 3. Le classement au Patrimoine mondial - 0,18 M€ en AE et CP
 
@@ -6493,7 +6326,6 @@ L’action 2 regroupe les crédits consacrés au règlement des contentieux ains
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### 1. Soutien - 0,61 M€ en AE et CP
 
@@ -6535,7 +6367,6 @@ Les contentieux européens ne sont pas budgétisés sur le programme 113 en rais
 L'action 7 concourt à la lutte contre la perte de biodiversité et à la reconquête de la qualité des espaces sensibles ; à l’atteinte du bon État des eaux souterraines et de surface, y compris littorales ; et à la sécurité des approvisionnements en matières premières non-énergétiques.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 185 -->
 
 Au titre de la politique de préservation de la biodiversité, cette action vise la conservation et la gestion du patrimoine naturel. Il s’agit de mettre en œuvre de façon cohérente tous les outils disponibles pour inverser, sur terre comme en mer, l’érosion de la biodiversité. Trois objectifs sont poursuivis :
 
@@ -6562,7 +6393,6 @@ Au titre de la politique de l’eau, l’action 7 recherche le bon État écolog
 - Les usages de l’eau sont encadrés par la surveillance de l’équilibre quantitatif des ressources en eau et par la police de l’eau. Les politiques de l’eau et de la biodiversité disposent d’un outil commun avec la mise en place d’un pilotage unifié des polices de l’eau et de la nature sous l’autorité des préfets de département, grâce au rapprochement des services de l’État et des établissements publics dont les missions comprennent la recherche et la constatation des infractions (OFB, parcs nationaux, ONF). S'y ajoutent la simplification de la nomenclature des activités et ouvrages et des procédures d’autorisations ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - La gouvernance dans le domaine de l’eau s’appuie sur l’organisation par bassin, validée par la directive- cadre sur l’eau (DCE) et complétée par la loi n°2006-1772 sur l’eau et les milieux aquatiques du 30 décembre 2006 (loi "LEMA"). Les schémas directeurs d’aménagement et de gestion des eaux (SDAGE) fixent, par bassin hydrographique, les orientations fondamentales d’une gestion équilibrée. Les schémas d’aménagement et de gestion des eaux (SAGE) fixent au niveau des unités hydrographiques les objectifs généraux d’utilisation, de mise en valeur et de protection des ressources en eau et des milieux associés.
 
@@ -6611,7 +6441,6 @@ Des fonds de concours (10 M€ en AE=CP) sont attendus en provenance de l’AFIT
 La France attache une grande importance à la préservation du littoral et des milieux marins compte tenu de la surface de son espace maritime (deuxième espace maritime sous juridiction au monde avec 10,8 millions de km² soit 20 fois le territoire métropolitain) et de la richesse de premier plan de la biodiversité dans ces espaces. Pour mémoire, l’océan absorbe 30 % des gaz à effet de serre et produit 50 % de l’oxygène mondial. Son bon fonctionnement est donc essentiel.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 187 -->
 
 Au-delà des aspects strictement environnementaux, de nombreuses activités humaines dépendent du bon État des milieux marins (pêche, tourisme, etc.) tout comme la santé humaine.
 
@@ -6638,7 +6467,6 @@ a) La mise en œuvre de la DCSMM
 La directive-cadre 2008/56/CE du 17 juin 2008 fixe un objectif d’atteinte ou de maintien du bon État écologique des eaux marines. Sa transposition en droit français résulte de la loi n°2010-788 du 12 juillet 2010 portant engagement national pour l’environnement, codifiée aux articles L. 219-7 à L. 219-18 du code de l’environnement. Cette politique nouvelle constitue le pilier environnemental de la politique maritime intégrée de l’UE. Elle s'appuie sur des dispositifs locaux, nationaux et communautaires. La stratégie vise à les fédérer et à en accroître l’efficacité, en cohérence avec les autres directives européennes telles que la DCE, la DHFF, la DO et la directive-cadre "planification de l’espace maritime" transposée en 2016, ainsi qu’avec les engagements de la France au niveau international (COP 21 et COP 22 sur le climat, conventions internationales de protection d’espèces marines, Convention relative à la lutte contre les pollutions marines accidentelles, conventions de mer régionale pour l’Atlantique nord et la Méditerranée).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Après plusieurs années de travaux réglementaires et scientifiques, la période 2020-2022 marque la finalisation de l’élaboration des documents du 2ème cycle de mise en œuvre de la DCSMM et une accélération nette de la mise en œuvre opérationnelle de la surveillance et des mesures de la directive pour en achever le 1er cycle. Ces actions impliquent en particulier :
 
@@ -6663,7 +6491,6 @@ La France a par ailleurs élaboré la SNGITC en 2012 afin d'anticiper l’évolu
 L’État accompagne également les acteurs locaux dans des opérations de gestion du trait de côte. Ces opérations, coûteuses tant pour les collectivités territoriales que pour l’État, bénéficient de l’appui financier de l’AFITF, placée sous la tutelle du ministre chargé des transports, qui apporte son concours à ces objectifs conformément à l’article 1 du décret n°2004-1317 du 26 novembre 2004, qui lui assigne "pour mission de concourir, dans le respect des objectifs du développement durable et selon les orientations du Gouvernement, au financement (…) d’ouvrages de défense contre la mer (…)". L’AFITF intervient pour des travaux de protection du littoral privilégiant des techniques dites "souples" ; pour la mise en œuvre d’un système de protection du littoral intégrant la préservation du fonctionnement des écosystèmes littoraux, en particulier la gestion des milieux dunaires, des cordons dunaires, des milieux aquatiques ou des zones humides ; et pour des Études et opérations relatives à la gestion durable du trait de côte (outils de connaissance hydro-sédimentologiques, stratégies locales de gestion du trait de côte, observatoires du trait de côte, plans de gestion des sédiments).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 189 -->
 
 Le financement via les crédits budgétaires du programme 113 concerne pour l’essentiel des opérations incontournables d’entretien, de réparation, de mise en sécurité, de délimitation pour lesquels des risques de contentieux importants sont identifiés. L’AFITF mobilisera en 2022 une enveloppe financière de 5 M€ (AE=CP) sous forme de fonds de concours.
 
@@ -6682,7 +6509,6 @@ Le réseau Natura 2000 est le levier principal de la politique de l'UE pour la c
 Les AMP couvrent 44,7 % des eaux métropolitaines (où se trouvent 4 % des eaux sous juridiction française), tandis qu’en outre-mer cette proportion est d’environ 22,5 %. La SNAP 2030, publiée début 2021, intègre notamment l'objectif de porter à 30 % la part du territoire couvert par des aires marines et terrestres protégées, dont un tiers d’aires protégées en protection dite "forte" dès 2022 (soit 10 % du territoire). Lors du congrès mondial de l’UICN de septembre 2021, le Président de la République a confirmé ces objectifs et a posé le jalon intermédiaire de 5% de zones de protection forte en Méditerranée d'ici 2028. Cet objectif ambitieux devra s’accompagner de gouvernance adaptée et de moyens de contrôles de l’État afin d’être opérationnel.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Après avoir consommé la totalité de l’enveloppe dévolue à la protection de la biodiversité marine dans le FEAMP actuel, le MTE participe aux négociations en cours sur le Fonds européen pour les affaires maritimes, la pêche et l’aquaculture (FEAMPA) pour la période 2021/2027 afin d’accroître la part dévolue à la biodiversité, et notamment aux AMP. Les projets FEAMPA relatifs à Natura 2000 en mer pourront ainsi bénéficier de 4,5 M€ de subvention FEAMPA (contre 3,7 M€ pour la période 2014-2020). Cela signifie que les contreparties nationales seront plus importantes, et ce d’autant plus que le taux de cofinancement FEAMPA sur les mesures biodiversité baisse par rapport à la période actuelle (70% contre 75% auparavant).
 
@@ -6705,7 +6531,6 @@ Les actions de préservation des espèces marines reposent sur les plans nationa
 - La mise en œuvre est déconcentrée dans les directions régionales (DREAL/DEAL d’outre-mer), où il est attendu le développement de l’ensemble des actions en recherchant à mutualiser les actions et en veillant à intégrer les PNA dans les autres politiques publiques : programmation des opérations de préservation des espèces, financement de l’animation des PNA pilotés par la région, développement des actions de déclinaisons des autres PNA, développement des partenariats financiers (notamment avec les collectivités territoriales) ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 191 -->
 
 - La dotation est établie sur une base forfaitaire à partir de la liste des PNA en cours de mise en œuvre. Elle est fonction de l’ampleur géographique du plan concerné, ainsi que des enjeux liés notamment à la richesse spécifique de la région (données Inventaire national du patrimoine naturel ).
 
@@ -6736,7 +6561,6 @@ Le financement POLMAR (POLlution MARitime) de crise est assuré par le programme
 - De financer l’expertise et la mise à jour des plans POLMAR et des annexes techniques (atlas) ainsi que la réalisation d’Études menées dans les départements d’outre-mer sur les causes de certaines pollutions accidentelles. Les atlas de sensibilité POLMAR sont des inventaires des sites sensibles du littoral et ont pour finalité de définir les zones d’action prioritaire dans le cadre de l’organisation de la lutte contre une pollution marine majeure et de permettre ainsi aux autorités en charge de la préparation à la lutte d’opérer des choix stratégiques en période de crise. Les DREAL et les DREAL de zone de défense peuvent être pilotes de la réalisation de ces documents qui s’insèrent dans les plans ORSEC Polmar-terre.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Certaines des actions dans ce domaine renvoient aux obligations internationales de la France aux termes des conventions relatives à la lutte contre les pollutions marines accidentelles, notamment la Convention internationale pour la prévention de la pollution par les navires - MARPOL.
 
@@ -6767,7 +6591,6 @@ Les dépenses afférentes à l’exercice régalien de la police de l’eau et d
 Les risques de contentieux associés à des sanctions financières sont réels dans le domaine de l’eau, tant sur les moyens que sur les résultats. Fin 2017, la Commission européenne a adressé à la France une mise en demeure du fait de ses manquements aux obligations de la directive relative au traitement des eaux résiduaires urbaines (DERU) concernant 364 agglomérations d’assainissement. Cette mise en demeure a été suivie le 14 mai 2020 d’un avis motivé portant sur 169 de ces agglomérations d’assainissement et, en juin 2021, la Commission européenne a annoncé sa décision de saisir la Cour de justice de l’Union européenne. Les actions de police sont un des leviers majeurs pour amener les collectivités à rendre conformes leurs systèmes d’assainissement et ainsi éviter une condamnation de la France.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 193 -->
 
 Par ailleurs, les services de la police de l’eau mettent en œuvre depuis 2017 la nouvelle procédure de l’autorisation environnementale qui pérennise l’expérimentation "autorisation unique au titre de la loi sur l’eau". Le programme finance également le développement des outils d’appui aux procédures de police de l’eau et de la nature qui sont aussi des moyens de pilotage de la mise en œuvre sur le terrain des missions de police et de rapportage des activités correspondantes. La politique de transformation de l’administration publique à l’horizon 2022 conduit en outre à dématérialiser les pratiques actuelles de traitement des dossiers en police de l’eau en format papier.
 
@@ -6792,7 +6615,6 @@ Il reste 7 indicateurs à développer prioritairement pour être en conformité 
 - Pour les eaux de transition de la façade Méditerranéenne : poissons.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les laboratoires d’hydrobiologie et leurs missions seront transférés au 1 er septembre 2022 des DREAL à l’OFB. Cette décision du gouvernement fait suite à des réflexions ayant débuté en 2018 au sujet de l’évolution de l’organisation des laboratoires d’hydrobiologie des DREAL. Le transfert aura lieu au 1 er septembre 2022 avec toutefois une période transitoire jusqu’au 31 décembre 2022. Pendant cette période transitoire :
 
@@ -6819,7 +6641,6 @@ L’État demeure responsable de la plus grande partie du DPF, constitué d’en
 L’entretien du DPF a pour objectif de contribuer, via l’hydromorphologie et la continuité écologique, au bon État des eaux, à la préservation de la biodiversité, ainsi qu’à l’objectif de création de trames bleues. À cet égard, les services en DDT(M) sont mobilisés pour pérenniser le pilotage des opérations sur le DPF à l’échelle des bassins, permettant d’assurer une cohérence entre les opérations d’entretien et de gestion du DPF portées par le programme 113, et les opérations de prévention des inondations et de protection des lieux habités portées par le programme 181(prévention des risques). Les services déconcentrés sont en charge d’établir les plans de gestion à l’échelle des unités hydrauliques (prévus par l’article R. 215-4 du code de l’environnement), prenant la forme de diagnostics et d’actions d’entretien des cours d’eau, de la réduction des conséquences dommageables liés aux inondations (détérioration des berges, constitution d’embâcles), et du rattrapage du retard d’entretien pour faciliter le transfert de propriété. Enfin, les services départementaux sont également amenés à se rapprocher des DREAL de bassin pour préparer le transfert des cours d’eau interrégionaux.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 195 -->
 
 En complément, en application des règles européennes (DCE, règlement instituant des mesures de reconstitution du stock d’anguilles européennes) et française (loi "LEMA" de 2006, Grenelle de l’environnement), l’État a engagé un vaste Plan national d’action pour la restauration de la continuité écologique des cours d’eau. En pratique, rétablir la continuité écologique consiste à gérer, entretenir, aménager, et dans certains cas effacer les obstacles (donc les ouvrages) identifiés pour assurer une bonne circulation des espèces piscicoles cibles et un transport suffisant des sédiments. Afin de concilier au mieux les différents enjeux soulevés par la mise en œuvre de la politique localement, un plan pour une politique apaisée de la continuité écologique a été adopté en 2018, suivi d’une instruction aux préfets d’avril 2019 qui prévoit notamment une priorisation des ouvrages à traiter.
 
@@ -6840,7 +6661,6 @@ Les actions en faveur des milieux aquatiques et humides se traduisent par :
 - Des travaux destinés à structurer et renforcer les données relatives aux milieux, avec depuis 2020 un chantier sur le développement d'une cartographie des milieux humides. La méthodologie est en cours de définition avec l’université de Rennes et le MNHN, et le déploiement de cette cartographie et de l'ensemble des bases de données se fera sur plusieurs années. Ce vaste chantier facilitera la préservation des milieux humides et permettra de suivre l’efficacité des politiques publiques.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’enveloppe ouverte en 2022 en faveur des zones humides et aquatiques tient compte d'une dotation s'inscrivant dans le cadre de l’axe 1 du Plan biodiversité consacré à la reconquête de la biodiversité dans les territoires. En matière de préservation des milieux humides et aquatiques, cette mesure (action 5) a pour objectif de déployer les solutions fondées sur la nature pour des territoires résilients.
 
@@ -6863,7 +6683,6 @@ Par ailleurs, une enveloppe est prévue pour le financement des moyens de transp
 Les crédits mobilisés visent à soutenir la mise en œuvre de la démarche TVB, les espaces naturels protégés et les dispositifs associés.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 197 -->
 
 a) Trame verte et bleue et schémas régionaux de cohérence écologique (SRCE)
 
@@ -6892,7 +6711,6 @@ Les PNR sont au nombre de 58 au 31 août 2021 et couvrent 9,6 millions d’hecta
 Les PNR sont créés à l’initiative des conseils régionaux, avec un classement octroyé par l’État sur la base de critères rigoureux. Ce classement est octroyé pour 15 ans, durée à l’issue de laquelle le PNR doit présenter son bilan et demander un renouvellement. En matière de biodiversité, les PNR assurent la gestion de nombreux espaces naturels, notamment des RNN, des réserves de biosphère MAB (Man and Biosphere) et des sites Natura 2000. Ces organismes de gestion, dotés d’une ingénierie précieuse en milieu rural, mettent en œuvre un ensemble de politiques de l’État dépassant le strict cadre environnemental. Les PNR contribuent ainsi à plusieurs autres politiques : l’aménagement du territoire, le développement économique, social, culturel, la qualité de la vie, l’accueil et l’éducation et l’information du public.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le MTE contribue au budget des syndicats mixtes de gestion des PNR, via une subvention annuelle de fonctionnement représentant environ 5 % de leur budget. Cette contribution a un effet levier vis-à-vis des autres financements. La subvention moyenne annuelle par PNR est de l’ordre de 120 000 € (100 000 € pour le soutien à l’ingénierie et 20 000 € pour l’appui aux Études). Elle permet d’assurer, malgré l’augmentation de la taille du réseau, une relative stabilité des montants attribués à chacun d’entre eux.
 
@@ -6913,7 +6731,6 @@ Il existe 23 CEN qui gèrent un réseau cohérent et fonctionnel de 3 700 sites 
 Le financement du MTE contribue au fonctionnement des CEN, y compris la subvention allouée à la Fédération des conservatoires d’espaces naturels (FCEN), servant à la prise en charge d’une partie de leur fonctionnement (à hauteur d’une personne à plein temps) ainsi que de leurs programmes d’acquisition, d’équipement, de restauration et de mise en valeur des espaces naturels. Les financements apportés par le programme sont gérés par les services déconcentrés du MTE à l’exception de la subvention pour la FCEN qui relève de l’administration centrale. Il s’agit d’un effet de levier remarquable puisque ces associations lèvent environ 90% de fonds pour 10% de fonds provenant de l'État. Par ailleurs, des crédits complémentaires peuvent être attribués aux CEN dans le cadre des actions menées au titre de la gestion des sites Natura 2000 ou de la mise en œuvre des PNA de protection des espèces.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 199 -->
 
 - Forêt
 
@@ -6950,7 +6767,6 @@ Les 1689 sites du réseau Natura 2000 terrestre comportent :
 - 132 espèces d’oiseaux identifiées à l’annexe I de la DO (67 % des espèces annexe I).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 a) Elaboration et animation des sites Natura 2000
 
@@ -6979,7 +6795,6 @@ L’État soutient les porteurs de projets au travers d’une assistance à la r
 Par ailleurs, l’OFB est fondé à soutenir des actions dans le cadre de projets LIFE, en particulier à soutenir voire coordonner des projets dits "intégrés" ie. des projets mettant en œuvre sur un territoire étendu un plan ou une stratégie liés à l’environnement ou au climat exigés par une réglementation environnementale ou climatique spécifique de l’UE.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 201 -->
 
 ### 5. Connaissance et préservation de la biodiversité - 45,39 M€ en AE et 45,37 M€ en CP :
 
@@ -7016,7 +6831,6 @@ Ce programme de surveillance de la biodiversité terrestre doit faire l’objet 
 L’actualisation des inventaires reste pilotée au niveau national par le ministère, qui s’appuie au niveau régional sur les DREAL et les Conseils scientifiques régionaux du patrimoine naturel (CSRPN), et par l'UMS PatriNat pour la coordination scientifique nationale. Compte tenu de l’importance des opérations d’inventaires à conduire qui concernent à la fois l’actualisation d’inventaires existants et la réalisation d’inventaires nouveaux sur des espèces spécifiques, il est nécessaire de soutenir un réseau naturaliste qui s’appuie sur des associations. La réalisation des actions d’inventaires des espèces de la faune et de la flore sauvages par le réseau associatif (Ligue de protection des oiseaux, Société française d’herpétologie, etc.), assure un complément de valeur scientifique notable aux actions des services de l’État ou des collectivités locales à un coût économique réduit. Atout pour la connaissance de la biodiversité, ce réseau historique est le premier producteur de données sur la faune. Les dotations publiques contribuent au soutien à son organisation et à la coordination des travaux des bénévoles.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Parmi les partenaires financés dans le cadre de ce champ d’action, il convient de rappeler le rôle joué par les 11 Conservatoires botaniques nationaux (CBN). Le réseau des CBN a reçu, après agrément des structures par l’État, des missions de connaissance, de conservation et de sensibilisation du public concernant la flore sauvage et les habitats naturels et semi-naturels par l’article L.414-10 du code de l’environnement. Leur contribution à la connaissance de la flore est fondamentale pour le système d’information sur la biodiversité (SIB) mis en place en 2020.
 
@@ -7045,7 +6859,6 @@ Les directions régionales (DREAL-DEAL) coordonnent la mise en œuvre des PNA, v
 En application de la loi "biodiversité" de 2016 et du Plan biodiversité de 2018, cette politique est progressivement réorientée vers les espèces endémiques les plus en danger, suivant les critères de la liste rouge de l'UICN. Cette réorientation cible la flore d’une part et l’outre-mer d’autre part. Sur 11 nouveaux PNA dont l’élaboration a débuté depuis 2020, 9 concernent la flore et 2 la faune, et 7 concernent l’outre-mer et 3 la métropole. En parallèle, de nombreux PNA, portant pour la plupart sur des espèces de faune, sont en cours de renouvellement.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 203 -->
 
 - La lutte contre les espèces exotiques envahissantes (EEE)
 
@@ -7080,7 +6893,6 @@ La sous-action relative aux opérateurs comprend les subventions pour charges de
 - A l'Établissement public du marais poitevin (EPMP) pour 0,50 M€.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -7140,7 +6952,6 @@ La sous-action relative aux opérateurs comprend les subventions pour charges de
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 205 -->
 
 Les crédits versés aux opérateurs depuis le budget général représentent une faible partie du financement global des opérateurs du programme 113. Les ressources fiscales affectées constituent l’essentiel du financement des opérateurs que ce soit (les chiffres sont présentés en encaissements budgétaires) :
 
@@ -7169,7 +6980,6 @@ Les prévisions de dépenses de transferts du programme 113 aux opérateurs pour
 - Du Conservatoire botanique national (CBN) de Porquerolles pour 0,7 M€ en AE et CP, inclus dans la catégorie des parcs nationaux.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant de l’enveloppe des dotations en fonds propres pour l’année 2022 allouée aux parcs nationaux (4,49 M€ en AE et 4,49 M€ en CP) demeure constant par rapport à la LFI 2021.
 
@@ -7212,7 +7022,6 @@ Le plafond d'emplois des opérateurs évolue de 5 086 ETPT en LFI 2021 à 5 131 
 Le plafond d'emplois des agences de l'eau, ainsi que ceux du CELRL et de l'EPMP demeurent stables par rapport à la LFI 2021 (schémas d'emploi nuls). Celui des parcs nationaux augmente quant à lui de 40 ETPT entre la LFI 2021 et le PLF 2022, du fait de l'impact du schéma d'emplois en ETPT (+20 ETPT) et de la prise en compte d'un transfert interne depuis l'ANDRA (+20 ETPT) afin de régulariser en loi de finances un ajustement en gestion 2021 dans le cadre de l’adoption de la SNAP 2030. Le plafond d'emplois de l'OFB augmente de 5 ETPT du fait du transfert des 5 ETPT mentionné précédemment. Le schéma d’emploi global des opérateurs du programme 113 au PLF 2022 s'établit donc à + 20 ETP, correspondant au schéma d'emplois des parcs nationaux.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 207 -->
 
 Concernant les prévisions d'emplois hors-plafond, celles-ci s’élèvent pour 2022 à 257 ETPT hors volontaires de services civiques (soit une hausse de 8% par rapport à 2021), et 353 ETPT en incluant les volontaires de service civique. Dans le détail, les emplois hors-plafond des opérateurs rattachés au programme 113 comprennent :
 
@@ -7227,7 +7036,6 @@ Concernant les prévisions d'emplois hors-plafond, celles-ci s’élèvent pour 
 A noter en outre 71 ETPT d'engagés de services civiques non inclus dans les emplois hors plafond et une prévision de 53 ETPT d'agents mis à disposition des opérateurs.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -7254,7 +7062,6 @@ La version en vigueur de l’article 46 de la loi de finances pour 2021 fixe un 
 Ces évolutions renforcent le rôle des agences de l’eau comme unique opérateur percevant des taxes dans le champ de l’eau et de la biodiversité, en cohérence avec les conclusions du rapport IGF-CGEDD d'avril 2018 sur les opérateurs de l'eau et la biodiversité.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 209 -->
 
 Les 11e programmes pluriannuels d'intervention des agences de l’eau portant sur la période 2019-2024 ont été adoptés à l’automne 2018 par les conseils d’administration, après avis conformes des comités de bassin. Ces programmes ont été élaborés dans les bassins conformément au cadrage budgétaire fixé par la loi de finances pour 2018, c'est-à-dire un plafond annuel de recettes de 2,105 Md€, à un niveau intermédiaire entre celui des 9 e et 10e  programmes pluriannuels) et sur la base de deux lettres de cadrage adressés par le ministre chargé de l'environnement aux présidents de comités de bassin (novembre 2017 et juillet 2018).
 
@@ -7287,7 +7094,6 @@ Les agences de l’eau sont des établissements publics engagés dans une démar
 Le projet le plus abouti est celui d’une direction des systèmes d’information (DSI) unique aux six agences, dont l’expérimentation a été lancée en septembre 2020, et qui fournira à terme un SI unique aux agences, au service de leurs politiques et de leur rapportage.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2022 -->
 
 <!-- tableau id=p210-t150 pages=210 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7334,7 +7140,6 @@ Le plafond d’emplois des agences de l'eau au PLF 2022 est fixé à 1 497  ETP
 Les prévisions d’emplois hors plafond des agences de l’eau s'établissent à hauteur de 15 ETPT pour 2022. Ces emplois sont constitués d'apprentis pour 14 ETPT et d'emplois sous convention de recherche pour 1 ETPT.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 211 -->
 
 ### CELRL - CONSERVATOIRE DE L'ESPACE LITTORAL ET DES RIVAGES LACUSTRES
 
@@ -7349,7 +7154,6 @@ Au 31 décembre 2020, le domaine protégé du Conservatoire du littoral compos�
 Cet opérateur de l’État est rattaché à l'action 7 « Gestion des milieux et biodiversité » du programme 113 « Paysage, eau et biodiversité » et, dans ce cadre, contribue à la sauvegarde et à la gestion durable de l’espace littoral et des milieux naturels associés. Responsable du bon État de son patrimoine, le Conservatoire du littoral travaille d'une part à la restauration des sites et à leur valorisation et d'autre part à l’amélioration constante de la gestion de ses sites en relation étroite avec les collectivités territoriales partenaires et les gardes du littoral. Il poursuit ainsi son travail de vulgarisation des plans de gestion avec la publication de brochures à l’attention des élus, usagers, gestionnaires, gardes du littoral qui s’investissent sur les sites. L’objectif est que chacun puisse aisément s’approprier et partager les grandes orientations définies pour la gestion des sites. Ses obligations de propriétaire impliquent pour le Conservatoire d’engager la réalisation de travaux de restauration du patrimoine naturel, culturel et bâti et de travaux d’aménagement des sites principalement destinés à améliorer l’accueil ou à faciliter certains usages, tout en assurant la préservation des espaces naturels. Une enveloppe de 19,1 millions d’euros d’investissement sur les sites est prévue en 2021 notamment dans un objectif de renaturation des sites. Le Conservatoire du littoral met également en œuvre des opérations exemplaires de gestion souple du trait de côte en faveur de l’adaptation des territoires littoraux au changement climatique, dans le cadre du projet Adapto initié en 2017 et qui bénéficie sur la période 2018-2021 d’un soutien financier de l’Union européenne au titre du Life « changement climatique » (une demande de prolongation à 2022 de ce projet Life a été sollicité auprès de l’Union européenne du fait de la crise sanitaire en 2020). Il contribue ainsi au plan national d’adaptation au changement climatique (PNACC 2) adopté par le Gouvernement en décembre 2018.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2022 -->
 
 Pour la période 2021-2023, le CELRL bénéficie d’une enveloppe prévisionnelle de 25 millions d’euros allouée dans le cadre du plan France relance lui permettant d’accroître et d’accélérer sur cette période la mise en œuvre de 75 projets bénéficiant à la résilience de la biodiversité, ainsi qu’à la valorisation environnementale, économique, sociale et culturelle du littoral et des rivages lacustres face aux effets du changement climatique. Le Conservatoire a inscrit 20 M€ d’autorisations d’engagement dans son budget initial pour 2021. Au 31 juillet 2021, le CELRL a engagé 6 M€ d’AE et 1,2 M€ en CP sur les crédits du plan de relance. Le caractère partenarial des projets portés par le Conservatoire permet aux crédits du plan France relance mobilisés de faire jouer à plein leur effet levier. Ainsi sur la période, pour la mise en œuvre des 75 projets identifiés, 56% des crédits seront issus du plan France relance et 44% d’autres co-financeurs (collectivités notamment mais aussi fonds européens). Dès 2021, 33 départements ou collectivités seront concernés par au moins un projet cofinancé par le plan France relance (dont 6 en outre-mer).
 
@@ -7381,7 +7185,6 @@ Des crédits de fonds de concours AFITF seront probablement versés au CELRL par
 Le programme 162 "interventions territoriales de l'État" financera l'établissement à hauteur de 0,15 M€ de CP en 2022 au titre de l'action dédié au plan de lutte contre la prolifération des algues vertes en Bretagne.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 213 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7420,7 +7223,6 @@ Cet établissement a deux missions principales :
 - La préservation de la biodiversité : le site Natura 2000, la mise en place de servitudes imposant des pratiques aux gestionnaires de terrains, la préemption ou l’acquisition de biens fonciers font à ce titre partie de ses attributions tout comme son dispositif permettant une meilleure prise en compte des enjeux de biodiversité dans la mise en œuvre des politiques de l’eau (Études sur les interactions qui existent entre gestion de l’eau et biodiversité sur le territoire du marais).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2022 -->
 
 Ainsi l’EPMP assure :
 
@@ -7466,7 +7268,6 @@ L’établissement ne perçoit plus depuis 2021 de crédits de transferts du pro
 Par ailleurs l'établissement perçoit une contribution annuelle à son fonctionnement de l'Agence de l'eau Loire-Bretagne, qui complète les recettes globalisées de l'établissement, d'un montant minimal de 0,5 M€.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 215 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7508,7 +7309,6 @@ Le conseil d’administration (CA) est composé de 43 membres répartis en cinq 
 Les travaux sur le futur contrat d’objectifs et de performance de l’OFB (COP) ont été initiés par ses tutelles dans un objectif d’approbation à la fin d’année 2021. Les COP des deux anciens établissements servent de cadre pour l’exercice des missions actuelles de l’établissement.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2022 -->
 
 Dès janvier 2022, l’établissement prendra en charge une nouvelle mission, celle de la gestion des corps des agents techniques de l’environnement et des techniciens de l’environnement, nombre d’entre eux étant en fonction dans l’établissement mais dans d’autres tels que les parcs nationaux.
 
@@ -7551,7 +7351,6 @@ Le schéma d'emplois applicable à l'OFB est nul pour 2021. Les ETP cibles de l'
 Les prévisions d'emplois hors plafond de l'établissement pour 2022 s'élèvent à 170 ETPT hors volontaires de services civiques, et 227 ETPT en incluant les volontaires de service civique, dont 60 contrats aidés, 57 ETPT de volontaires de services civiques (inclus dans la ligne des contrats aidés), 15 apprentis et 95 ETPT d'emplois sur conventions après appels à projets et appels d'offres (Life intégré Artisan, Life intégré Marha, Life WolfAlps, Life SNaP BTP "Biodiversité intégrée dans les Territoires et les Politiques", Life Oxyura, Life Barge par exemple), ou sur conventions de recherche. Il s’agit d’un chiffre en augmentation pour pouvoir faire face aux engagements déjà pris sur 2022 et aux projets connus à ce stade. Il est à noter également une prévision de 42 ETPT d'engagés de services civiques, non intégrés dans le total des emplois hors plafond.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2022 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 217 -->
 
 En 2022 l'OFB prévoit également d'accueillir 24 ETPT mises à disposition (hors transfert des laboratoires d'hydrobiologie), dont 1 MAD du MTE, 3 MAD du MAA, 2 MAD d'agences de l'eau, 6 MAD d'EPIC, 1 MAD d'EPST et 11 MAD de collectivités territoriales.
 
@@ -7580,7 +7379,6 @@ D’autres programmes ont également été poursuivis pour le suivi des espèces
 Les parcs nationaux pilotent et participent d’importants programmes de recherche : Études sur le changement climatique en montagne (programme Sentinelles des Alpes avec les parcs des Ecrins, du Mercantour et de la Vanoise), analyse de certaines populations d’espèces (programme GEOLAB au parc de la Vanoise sur le chardon bleu, suivi du Loup au parc du Mercantour, suivi des populations de cervidés au parc de Forêts, suivi du calotriton dans le cadre du programme ISOLAPOP au parc des Pyrénées), suivi de certains milieux (évaluation du programme de restauration des forêts sèches du projet LIFE+ COREXERU au parc de la Réunion).
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2022 -->
 
 ### 2. Protection et restauration du patrimoine, naturel, culturel et paysager
 
@@ -7601,7 +7399,6 @@ Les parcs nationaux poursuivent leur contribution aux politiques de planificatio
 Dans ce contexte, ils sont partie prenante dans l’élaboration et enrichissement des documents d’urbanisme. A ce titre, les parcs nationaux interviennent en amont du processus d'élaboration des plans locaux d'urbanisme (PLU). Les conseils techniques, juridiques et les expertises sont réalisés en coordination avec les partenaires et les institutions compétents dans ces domaines : direction départementale des territoires (DDT), unité territoriale de l'architecture et du patrimoine (UDAP), conseil en architecture, urbanisme et environnement (CAUE), etc. Variables en quantité d'une année sur l'autre, ces actions sont le résultat d'un partenariat actif avec le territoire, selon la conjoncture et les cycles institutionnels. Au parc national des Ecrins en 2020, 20 PLU (1 avis) ont fait l'objet d'un accompagnement.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 219 -->
 
 La politique architecturale des parcs nationaux a pour objectif de maintenir et de préserver la haute qualité architecturale du patrimoine bâti local et les savoir-faire traditionnels dans la zone cœur, tout en intégrant l'évolution des besoins contemporains. Elle privilégie la restauration des constructions anciennes et des éléments bâtis du paysage, et l'utilisation des matériaux locaux. C’est dans cette perspective que les parcs nationaux accompagnent les collectivités locales en mettant à disposition une ingénierie technique et financière : projets d'aménagement et de valorisation d'espaces et d’équipements (places de village, sites d’accueil en espaces naturels, enfouissement des réseaux) et actions de restauration du patrimoine bâti vernaculaire (fort intérêt pour la qualité des paysages ruraux et la vie des territoires). L'accompagnement par les parcs nationaux peut également se traduire par des missions d'appui ponctuel à maîtrise d'ouvrage auprès des communes ou autres porteurs de projets.
 
@@ -7618,7 +7415,6 @@ Les cœurs de parcs accueillent plus de 7 millions de visiteurs par an dans des
 A noter que la crise due à la COVID 19 a fortement impacté la fréquentation touristique ainsi que le programme d’animations et d’évènements prévu chaque année par les parcs nationaux. De nombreux évènements ont été annulés et adaptés pour respecter les conditions sanitaires (animations en milieu extérieur notamment). L’été 2020 a ainsi représenté une saison particulière caractérisée par un afflux massif de public en manque de grands espaces et avide de ne plus être soumis à des règles restrictives. La faible connaissance de certains milieux contraignants (milieux montagnards et méditerranéens) par un nouveau public, a fortiori dans un espace réglementé, a généré des difficultés que les agents de terrain ont eu à gérer en limitant autant que possible les conflits d’usage et les atteintes aux milieux naturels.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2022 -->
 
 La structuration et l'entretien d’un réseau d’équipements d’accueil du public de qualité répondant aux attentes des visiteurs et conformes aux normes de sécurité a permis l'entretien (et la restauration si besoin) d'un réseau important de sentiers (entretien annuel des sentiers) et de maisons de parc (aménagement de la maison du parc des secteur Nord et Ouest au parc national de la Réunion, finalisation de la réhabilitation de la maison de parc à St Etienne-de-Tinée au parc du Mercantour).
 
@@ -7643,7 +7439,6 @@ Les directeurs d’établissements publics de parcs sont nommés par la ministre
 Le conseil d’administration réunit des représentants de l’État, des collectivités territoriales, des acteurs socio-professionnels du territoire et des personnalités à compétence nationale. Depuis le 1er juillet 2020, les membres du conseil d’administration sont nommés par le préfet du département dans lequel l'établissement public du parc national a son siège. Le conseil d’administration est présidé par un membre en son sein, élu président par les autres membres du conseil d’administration. La plupart des présidents de parcs nationaux sont des élus locaux (communes, collectivités territoriales).
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2022 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 221 -->
 
 La charte de parc national constitue le document cadre pour la mise en œuvre des 3 principales missions du parc à savoir :
 
@@ -7680,7 +7475,6 @@ Parmi les nombreuses actions on peut par exemple citer :
 - Programme de protection, de restauration et de mobilisation citoyenne en faveur de la biodiversité : Par le biais d’appels à projets, de programmes d’Études et inventaires ou de travaux de restauration écologique réalisés en propre ou en faisant appel à leurs partenaires dans les territoires (collectivités, bureaux d’Études, associations d’insertion, etc.), le plan permet de soutenir les parcs nationaux dans des opérations de protection des patrimoines naturels et paysagers.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2022 -->
 
 <!-- tableau id=p222-t150 pages=222 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7724,7 +7518,6 @@ Les subventions annuelles (fonctionnement et agrément national) allouées au Co
 Le plafond d’emplois des 11 parcs nationaux au PLF 2022 est fixé à 843 ETPT, contre 803 ETPT en LFI 2021. Il inclut les emplois du conservatoire botanique méditerranéen portés par le Parc national de Port-Cros. La hausse de 40 ETPT du plafond d'emplois entre 2021 et 2022 inclut d'une part la valorisation en ETPT du schéma d'emplois en ETP évoqué ci-dessous, à hauteur de 20 ETPT, et d'autre part d'un transfert interne à la mission EDMD permettant de pérenniser un redéploiement de 20 ETPT effectué en gestion 2021 (l'impact en ETP étant intervenu en 2021).
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 223 -->
 
 Le schéma d'emplois applicable aux 11 parcs nationaux s'élève pour 2022 à + 20 ETP. Ce schéma d'emplois intègre la montée en puissance des effectifs du nouveau parc national de Forêts en 2020, qui sera doté de 10 ETP/ETPT supplémentaires.
 
@@ -7745,7 +7538,6 @@ Les parcs nationaux prévoient également 5 ETPT mis à disposition dont 1 ETPT 
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Expertise information géographique et météorologie Programme n° 159 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7772,7 +7564,6 @@ Le Cerema programme chaque année son activité en associant un écosystème lar
 Au 1er janvier 2021, une organisation modernisée est mise en place, issue de son projet de transformation "Cerem'Avenir". Dans ce contexte, le premier contrat d'objectifs et de performance (COP) entre l'État et l'établissement est en cours de finalisation au deuxième semestre 2021. Cette même année, le Cerema poursuit la mise en place de sa nouvelle organisation et adopte son nouveau projet stratégique 2021-2023 lors du conseil d’administration du 15 avril 2021. Le projet d’établissement "Cerem’avenir" et le projet stratégique 2021-2023 sont venus nourrir le projet de COP.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie PRÉSENTATION STRATÉGIQUE Programme n° 159 227 -->
 
 Dans le cadre de sa nouvelle stratégie 2021-2023, le Cerema s’est fixé comme priorité d’accompagner les territoires dans leur adaptation au changement climatique. Dans le cadre du projet de loi relatif à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale, les modalités d'un renforcement du rôle du Cerema au profit des collectivités territoriales et de leurs groupements sont étudiées.
 
@@ -7803,7 +7594,6 @@ Dans le cadre de l’usage accru de données géolocalisées, l’IGN déploie u
 Le contrat d'objectifs et de performance 2020-2024 élaboré entre l'IGN et les co-tutelles (ministère de la transition écologique et ministère de l'agriculture et de l'alimentation) a été signé fin 2020. Il prévoit la mise à jour des données socle, la conduite annuelle de l’inventaire forestier national, les productions de données souveraines au profit du ministère des armées ainsi que celles de données thématiques, notamment pour le ministère chargé de l’agriculture.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Expertise information géographique et météorologie Programme n° 159 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Dans le contexte de la transition écologique et numérique, l’IGN déploie des technologies permettant d’accroître et de croiser les sources de données et d’automatiser les traitements dans un but de cartographie continue et souveraine du territoire. L’IGN s’est engagé dans la production de données Lidar haute densité sur l’ensemble du territoire (hors Guyane). Ces données constitueront un levier de modernisation pour de nombreuses politiques publiques (prévention des risques, forêt, agriculture, urbanisme…). L’IGN investit par ailleurs dans les méthodes d’intelligence artificielle, notamment dans le domaine du suivi de l’artificialisation des sols pour le ministère de la transition écologique.
 
@@ -7836,7 +7626,6 @@ Par ailleurs, Météo-France poursuit l’important projet de transformation de 
 Enfin, pour ce qui concerne le calcul intensif, l’année 2022 sera marquée par la mise en opération de chaînes de prévision numérique du temps généralisant l’usage des prévisions probabilistes. La mise en opération de ces prévisions d’ensemble à très hautes résolutions est rendue possible par l’acquisition des nouveaux supercalculateurs qui permettent à l’établissement de disposer d’une puissance de calcul multipliée par 5,5 depuis 2021. Météo-France exploitera pleinement ces nouveaux supercalculateurs et préparera également le renouvellement de ses moyens de calculs intensifs et de stockage associé à moyen terme.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie PRÉSENTATION STRATÉGIQUE Programme n° 159 229 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -7859,7 +7648,6 @@ Enfin, pour ce qui concerne le calcul intensif, l’année 2022 sera marquée pa
 ### INDICATEUR 4.1 Contribuer à l’information publique relative à l’environnement et au développement durable
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7888,7 +7676,6 @@ L’indicateur 1.2 : mesure de la part des ressources propres dans le budget to
 L’action de recherche et de développement de l’IGN est un facteur clef de succès pour l’institut dans un contexte marqué par la rapidité, l’ampleur et le caractère déterminant des innovations technologiques.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 231 -->
 
 En confortant la position centrale de l’IGN dans la formation en géomatique, en France et à l’international, l’objectif est de placer, via la formation, l’information géographique au service de l’ensemble de la société et à la pointe des connaissances, pour répondre tant aux besoins croissants du monde professionnel, des secteurs publics et privés qu’à la demande sociétale.
 
@@ -7911,7 +7698,6 @@ D’autre part, Météo-France valorise ses capacités opérationnelles, ses com
 L’indicateur 1.2 vient traduire les efforts menés par Météo-France pour répondre aux attentes des divers acteurs économiques (adapter les produits, développer des offres – notamment commerciales - compétitives et innovantes) en tenant compte de l’explosion des nouveaux supports de communication (Internet, mobile, autre) qui transforment la structure du marché de l’information. L'indicateur retenu traduit l’adéquation de l’offre de l’établissement aux besoins des acteurs économiques.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.1 – Production et diffusion des connaissances scientifiques et techniques
 
@@ -7972,7 +7758,6 @@ Numérateur : seules sont retenues les publications dans des revues scientifiqu
 Dénominateur : les chercheurs pris en compte sont ceux qui font l’objet d’une évaluation de type recherche, présents au sein de Météo-France et dans le laboratoire en cotutelle Météo-France-CNRS.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 233 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8003,7 +7788,6 @@ En 2020, le niveau élevé de l’indicateur résulte de la généralisation du 
 Le nombre de publications est interdépendant de l’activité de recherche, elle-même déterminée par la puissance de calcul disponible pour les travaux de recherche (puissance totale de l’infrastructure de calcul et utilisation de celle-ci pour les activités opérationnelles).
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La bascule de la production opérationnelle sur le nouveau supercalculateur a permis d’optimiser les moyens de calcul intensif dédiés à la recherche en 2021. Une augmentation et une stabilisation de la valeur de l’indicateur sont donc prévues à compter de 2022 à hauteur de 1,8 publications par chercheur de Météo-France et par an. Cette valeur cible représente un équilibre entre la production scientifique brute et les importants travaux de transfert à l’opérationnel nécessaires à l’atteinte des objectifs fixés dans les contrats d’objectifs et de performance (COP) successifs.
 
@@ -8066,7 +7850,6 @@ Les données sont issues du compte financier de l’établissement et de son ex�
 - Dénominateur : il est constitué par l’ensemble des recettes de l’établissement, y compris la subvention pour charge de service public (SCSP) et les ressources fiscales sur l’année considérée.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 235 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8097,7 +7880,6 @@ Cet indicateur reflète la capacité de l’établissement à développer, diver
 Le ralentissement général de l'activité économique induit par la crise sanitaire a eu un impact notable sur l'activité commerciale de Météo-France, et en particulier sur le montant des recettes publicitaires. Par ailleurs, la baisse des effectifs de l’opérateur ne permet pas d’envisager dans les prochaines années un développement important de nouveaux services à destination des secteurs générant des ressources propres, puisque les agents de l’établissement sont mobilisés pour assurer prioritairement les missions de service public. Le principe d'une stabilité de l'indicateur est donc retenu ici, même s’il s'agit là d'un objectif ambitieux compte-tenu du contexte économique.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Il convient de rappeler en outre que l’indicateur est dépendant du montant des recettes prises en compte au niveau du dénominateur. Ainsi, le réajustement du niveau de la subvention versée à Météo-France au titre du programme 193 ("Recherche spatiale"), qui constitue la part principale de la contribution de la France à l'organisation européenne EUMETSAT, explique le léger ressaut prévu en 2021, la nouvelle prévision s'établissant désormais à 11%.
 
@@ -8130,7 +7912,6 @@ Source des données :
 Outils statistiques liés à l’infrastructure d’hébergement des données de l’IGN, comptabilisant précisément les données géographiques consultées ou téléchargées.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 237 -->
 
 Mode de calcul :
 
@@ -8187,7 +7968,6 @@ Enfin, avec l’arrivée de la Géoplateforme prenant le relais de l’infrastru
 La réalisation de cet objectif mobilise largement l’ensemble des moyens et des compétences que Météo-France consacre non seulement aux prestations opérationnelles, mais également à la recherche, au développement et à l’innovation. Cela nécessite l’intégration des compétences et des métiers de la météorologie (observation, climatologie, prévision proprement dite, conseil d’aide à la décision, etc.), avec une contribution de l’expertise humaine qui est indispensable à l’interprÉtation des résultats des modèles numériques et à la prise en compte des particularités géographiques et climatologiques locales.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Plusieurs activités menées dans le cadre du programme contribuent directement à cet objectif, notamment l’amélioration des capacités d’observation et de calcul ainsi que le développement des modèles de prévision numérique et des systèmes de production qui permettent aux prévisionnistes de formaliser et de partager leur expertise. Les actions de modernisation du management et de gestion des ressources, comme la démarche qualité, la formation et la mise en place d’une gestion prévisionnelle des emplois et des compétences y contribuent également.
 
@@ -8235,7 +8015,6 @@ Sous-indicateur 3.1.2  :
 Cet indicateur exprimé en pourcentage mesure la concordance entre les mesures réalisées par des stations automatiques au sol et la prévision numérique à échelle fine Arome de courte échéance (forcée par Arpège) à proximité de ces stations. Il tient compte de l’occurrence de quatre types de conditions météorologiques (rafales d’au moins 40 km/h, cumul de pluie sur 6h d’au moins 0,5mm, 2mm, et 5mm) et sur quatre échéances de prévision (6h, 12h, 18h, 24h).
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 239 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8262,7 +8041,6 @@ En 2023, et en cohérence avec le prochain COP 2022-2026 de l’établissement, 
 Pour les raisons décrites ci-dessus, il est possible que la réalisation de ces sous-indicateurs s'écarte de la prévision définie pour 2021 et 2022.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -8301,7 +8079,6 @@ Site de l’information environnementale : www.notre-environnement.gouv.fr et, j
 Agenda 2030 / objectifs de développement durable (ODD) : www.agenda-2030.fr/
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 241 -->
 
 Mode de calcul  :
 
@@ -8318,7 +8095,6 @@ L’année 2021 est marquée par l’ouverture du site notre-environnement, le n
 Une enquête auprès des utilisateurs interviendra à l’automne 2021 pour le site web notre-environnement. Elle contribuera à fixer les priorités d’évolution du site.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Expertise information géographique et météorologie Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8349,7 +8125,6 @@ Une enquête auprès des utilisateurs interviendra à l’automne 2021 pour le s
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Expertise information géographique et météorologie Programme n° 159 243 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8378,7 +8153,6 @@ Une enquête auprès des utilisateurs interviendra à l’automne 2021 pour le s
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Expertise information géographique et météorologie Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p244-t226 pages=244 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8394,7 +8168,6 @@ Une enquête auprès des utilisateurs interviendra à l’automne 2021 pour le s
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 245 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8436,14 +8209,12 @@ Une enquête auprès des utilisateurs interviendra à l’automne 2021 pour le s
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Pour l'année 2022, le Cerema transmet à la direction générale des infrastructures, des transports et de la mer (DGITM) 1 ETP concernant les missions d'affectataire des fréquences des ports et de la navigation maritime et fluviale. Ce transfert d'ETP s'accompagne en crédits de la masse salariale pour 93 984 €.
 
 Quant à l'IGN, il a été convenu avec le ministère de l'agriculture et de l'alimentation (MAA) que dans le cadre de l'augmentation des besoins de l'IGN pour le registre parcellaire graphique (RPG) que 74 ETPT soient transférés en 2021 à l'IGN qui doit les rendre progressivement : 14 ETPT en 2022, 24 ETPT en 2023 et 36 ETPT en 2024.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 247 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -8489,7 +8260,6 @@ Le dossier article 3 du programme Géoplateforme a reçu un avis favorable de la
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p248-t143 pages=248 -->
 - **Titre** : Évolution du coût et de la durée
@@ -8545,7 +8315,6 @@ La Géoplateforme se construit de manière progressive et incrémentale, de 2021
 - à partir de 2022, la mise en place de premières fonctionnalités avec les partenaires.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 249 -->
 
 Les étapes majeures suivantes ont été franchies ces dernières semaines :
 
@@ -8594,7 +8363,6 @@ Le Géoportail est accessible via le site de consultation https://www.geoportail
 L'année 2021 est la dernière année de mise en œuvre du projet Géoportail, la poursuite des enjeux se continuant désormais dans le cadre du projet Géoplateforme. En conséquence, aucune actualisation n'a été faite, et les prochains mois seront dédiés à l'éléboration d'un bilan.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’évolution affichée de la durée totale en mois (63,4 %) n’est qu’en partie représentative du décalage réel de planning du projet Géoportail. Lors de l’actualisation de la fiche de suivi budgétaire en janvier 2019 dans le cadre du Panorama des grands projets SI de l’État, une correction a été effectuée afin de calculer l’évolution de la durée totale du projet en mois par rapport au début du projet Géoportail (juin 2015) et non plus par rapport à la date de validation du projet (juin 2016). Cette évolution est calculée par rapport au projet initial.
 
@@ -8631,7 +8399,6 @@ L’opération de migration sera suivie dans le cadre du projet Géoplateforme q
 La mise en œuvre des recommandations de la Dinum s’est traduite par plusieurs actions côté IGN notamment au niveau du pilotage du projet et par le lancement d’un plan de sécurisation avec la société Thales Services.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 251 -->
 
 Ce plan vise, d’une part, à réduire les incidents au niveau applicatif et, d’autre part, à améliorer les processus d’exploitation en cas de survenance d’un incident. Le plan de sécurisation concernant OSHIMAE sera lancé lorsque la cible d’hébergement sera connue.
 
@@ -8667,7 +8434,6 @@ Ce projet est suivi au titre du panorama des grands projets de l’État. Les co
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le CGDD n'a pas contractualisé pour la génération des CPER 2021-2027.
 
@@ -8684,7 +8450,6 @@ Le CGDD n'a pas contractualisé pour la génération des CPER 2021-2027.
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 253 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -8728,7 +8493,6 @@ Le montant total des restes à payer fin 2020 de 10 774 569 € se déclinent ai
 La totalité des restes-à-payer au programme en 2022 sera donc constituée d'engagements sur l'action 10, correspondant à l'action du CGDD et des DREAL au titre des crédits qu'elles reçoivent du programme 159.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8762,7 +8526,6 @@ En liaison avec le ministère chargé de la recherche et les autres ministères 
 Le CGDD assure le pilotage du réseau scientifique et technique (RST) qui rassemble une trentaine d’organismes. Il exerce la tutelle de quatre établissements : Météo-France, l’IGN, l’université Gustave Eiffel et le Cerema.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 255 -->
 
 Le CGDD a mis en place, au sein du Service de la Recherche et de l'Innovation, un laboratoire de la transition écologique "Ecolab" qui innove par la politique de la donnée et soutient le développement de technologies innovantes au bénéfice de la transition écologique. Le CGDD est administrateur ministériel des données. Il est chargé, dans le cadre de la supervision générale des données, et en lien avec le secrétariat général, d’élaborer et d’animer la stratégie du ministère en matière de donnée.
 
@@ -8798,7 +8561,6 @@ En matière de dépenses d’intervention, le CGDD soutient les associations qui
 Les dépenses de fonctionnement en matière statistique recouvrent pour l’essentiel des frais d’acquisitions de données, et plus ponctuellement le financement d’Études. Les collectes de données prennent diverses formes  : enquêtes que le service statistique (SDES) conduit sur les champs d’intérêt du ministère de façon régulière (enquêtes trimestrielles ou annuelles sur le prix des terrains et du bâti, sur la commercialisation des logements neufs, sur le transport routier de marchandises, sur les consommations d’énergie du résidentiel et tertiaire, par exemple) ou ponctuelles (enquêtes sur les travaux de rénovation énergétique, sur le sentiment d’exposition aux risques) ; production et mise à jour de répertoires ou de systèmes d’information statistiques à partir de données de nature administratives (base des permis de construire, répertoire du parc locatif social (RPLS), par exemple) ; prestations relatives à la production d’indicateurs environnementaux (sur la forêt, les Émissions dans l’air, les traits de côtes, la mer et le littoral, par exemple)  ; achats de données externes (baromètre d’opinion sur l’environnement, par exemple).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les dépenses d’intervention recouvrent notamment le financement de la contribution du MTE au groupement d’intérêt scientifique Sol (GIS SOL) qui est le programme d'acquisition de données sur la qualité et la nature de l'ensemble des sols français et de leur évolution.
 
@@ -8829,7 +8591,6 @@ Les dépenses d’intervention financent le soutien aux associations membres du 
 Le CGDD s’est doté d’une stratégie éditoriale, qui contribue à l’information publique environnementale. Cette dimension de l’action du CGDD porte sur ses différents champs de compétences et est coordonnée avec les autres acteurs publics pour le positionner au carrefour de l’information environnementale. Le site web www.notre-environnement.gouv.fr récemment lancé contribue à l’objectif de diffusion de la connaissance vers tous les citoyens.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 257 -->
 
 ### ACTION 40,1 %
 
@@ -8875,7 +8636,6 @@ La SCSP contribue ainsi au financement des activités de l’établissement, don
 Le Cerema assure des activités de conseil, d’appui méthodologique et d’assistance aux maîtres d’ouvrage, de normalisation et certification, de diffusion des savoirs et des connaissances, de recherche et d’innovation, de capitalisation des savoirs et des savoir-faire et de diffusion des savoirs et des connaissances.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dans le cadre de sa transformation, le Cerema confirme sa vocation d’expert public de référence par :
 
@@ -8931,7 +8691,6 @@ Les crédits de l'IGN sont répartis dans la sous-action 12.1 "Production de l'i
 La part de la subvention dédiée à la sous-action 12.1 contribue aux activités exercées par l’IGN dans le cadre de sa mission de service public en matière de production (réseaux géodésiques et de nivellement, photographies aériennes, mesures laser, images satellitaires, relevés terrain et données Lidar HD), d’élaboration et d’entretien des référentiels (bases de données numériques structurées et fonds cartographiques) et de diffusion de l’information géographique et cartographique en France (impression, mise en œuvre de la Géoplateforme). Ces crédits sont également destinés à équilibrer le coût des missions de service public correspondant à l’élaboration et la mise à jour de l’inventaire des ressources forestières.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 259 -->
 
 L’IGN fait ainsi figure d’opérateur de référence au service des politiques publiques. Les domaines d’intervention au titre de l’action 12.1 sont larges et couvrent en tout ou partie :
 
@@ -8960,7 +8719,6 @@ L’IGN s’est donné comme objectif de renforcer sa capacité à rendre les av
 Pour atteindre l’objectif d’accroître l’efficience en matière d’entretien des données géographiques souveraines, depuis 2020 le schéma directeur de recherche et technologies (SDRT) de l’IGN est focalisé plus fortement sur les technologies de localisation, de collecte, de traitement de masse et de visualisation des données géographiques, les méthodes automatiques de production, d'intégration ou de contrôle, et les dispositifs collaboratifs.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 38,5 %
 
@@ -9006,7 +8764,6 @@ Dans le domaine de la météorologie, où des progrès en matière de prévision
 - le développement d’une prévision probabiliste à même de mieux caractériser les incertitudes des phénomènes.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 261 -->
 
 <!-- tableau id=p261-t160 pages=261 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9043,7 +8800,6 @@ Ainsi, pour répondre aux enjeux météo-climatiques et aux attentes sociétales
 2) Mieux représenter notre environnement avec, d’une part, des systèmes de modélisation intégrés et partagés entre prévision et climat, et d’autre part, une prévision fine sur les sites à enjeux (aéroport, ville, montage...). Cet objectif nécessite de mieux comprendre notre système Terre et les interactions entre ses différentes composantes (atmosphère, surface continentale, océan, cryosphère…) ;
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 3) Anticiper les architectures de calcul de demain en adaptant et préparant les outils de modélisation aux exigences des futures évolutions technologiques en matière de calcul intensif. Dans cet optique, le cœur des modèles devra être refondé dans le cadre d’une coopération européenne ;
 
@@ -9052,7 +8808,6 @@ Ainsi, pour répondre aux enjeux météo-climatiques et aux attentes sociétales
 5) Renforcer la dynamique de coopérations nationales et internationales, dans une logique de complémentarité optimisée, en convergence avec le Centre européen de prévisions météorologiques à moyen terme (CEPMMT).
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 263 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -9093,7 +8848,6 @@ Le programme 159 finance les trois opérateurs qui lui sont rattachés ainsi que
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p264-t140 pages=264 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -9131,12 +8885,10 @@ Il convient de noter que la volumétrie relative aux apprentis évolue faiblemen
 Météo-France a demandé un « étalement » du schéma d’emplois initialement prévu pour 2022 dans le contrat pluriannuel que l’opérateur a signé avec les ministères de la transition écologique et des comptes publics, la crise sanitaire ayant généré des retards dans le déroulement de certains projets techniques initiés dans le cadre du programme « Action publique 2022 » et dans la mise en place des réorganisations associées. Le décalage est notamment significatif pour ce qui concerne l’automatisation de la base de prévision et remet en cause le calendrier initial de suppression de certains postes de prévisionnistes. L’effort de réduction des effectifs initialement prévu sur l’exercice 2022 (-95 ETP) est donc désormais réparti comme suit : -60 ETP en 2022 et -35 ETP en 2023.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 265 -->
 
 S’agissant des emplois « hors plafond », on évalue à 105 ETPT les besoins pour 2022 (+15 ETPT par rapport à 2021). Cela est rendu nécessaire par la volonté de l'établissement de participer à de grands projets collaboratifs de recherche européens (Jumeau numérique de la terre DestinE, programme Copernicus) et nationaux (PEPR) et de répondre aux demandes de la sphère publique (DGPR, DGEC, ADEME...).
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -9163,7 +8915,6 @@ La mission d’observation et de prévision météorologiques est la mission pri
 La mission de recherche dans le domaine météorologique est également une composante primordiale de l'activité de Météo-France. Elle nourrit tous les progrès opérationnels tant en matière de météorologie (progression dans la qualité et la fiabilité des modèles de prévision déterministes à maille de plus en plus fine, développement d'une prévision probabiliste à même de mieux caractériser les incertitudes autour des phénomènes météorologiques) que de climat. Sur ce dernier plan, il convient de rappeler le rôle essentiel joué par l'établissement dans la compréhension du réchauffement climatique et dans la lutte contre l’effet de serre. Météo-France contribue par ailleurs à affirmer la présence de la France sur ces questions au niveau international, notamment par sa participation aux travaux du Groupe d'experts Intergouvernemental sur l'Évolution du Climat (GIEC).
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie OPÉRATEURS Programme n° 159 267 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -9200,7 +8951,6 @@ L’année 2022 sera marquée par l’entrée en vigueur du COP 2022-2026 de l�
 Enfin, pour ce qui concerne le calcul intensif, l’année 2022 sera marquée par la mise en opération de chaînes de prévision numérique du temps généralisant l’usage des prévisions probabilistes. La mise en opération de ces prévisions d’ensemble à très hautes résolutions est rendue possible par l’acquisition des nouveaux supercalculateurs qui permettent à l’établissement de disposer d’une puissance de calcul multipliée par 5,5 depuis 2021. Météo-France exploitera pleinement ces nouveaux supercalculateurs et préparera également le renouvellement de ses moyens de calculs intensifs et de stockage associé à moyen terme.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2022 -->
 
 ### Participation de l’opérateur au plan de relance
 
@@ -9250,7 +9000,6 @@ En complément de la SCSP, Météo-France reçoit du budget général les financ
 - un financement du programme 113 de 60 k€ pour la lutte contre les sargasses en Outre-mer ;
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie OPÉRATEURS Programme n° 159 269 -->
 
 - des financements complémentaires provenant principalement du secteur public (notamment la contribution de la Direction générale de la prévention des risques, au titre du programme 181, pour l’entretien et la rénovation du réseau d’observation hydrométéorologique et la prévision des crues).
 
@@ -9292,7 +9041,6 @@ Météo-France a demandé un « étalement » du schéma d’emplois initialem
 - 2023 : -35 ETP
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2022 -->
 
 S’agissant des emplois « hors plafond », on évalue à 105 ETPT les besoins pour 2022 (+15 ETPT par rapport à 2021). Cela est nécessaire en particulier pour permettre à l'établissement de tenir sa place dans les grands projets collaboratifs de recherche européens (Jumeau numérique de la terre DestinE, programme Copernicus) et nationaux (PEPR) ainsi que pour répondre aux demandes de la sphère publique (DGPR, DGEC, ADEME...).
 
@@ -9317,7 +9065,6 @@ L’ensemble des projets intègrent la politique d’ouverture des données, qui
 Les projets Lidar HD et Géoplateforme bénéficient d’un accompagnement au titre du plan de relance et du fonds de transformation de l’action publique, tout comme le suivi de l’artificialisation des sols via le MTE.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie OPÉRATEURS Programme n° 159 271 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -9348,7 +9095,6 @@ Les acquisitions et les productions de données LIDAR HD (plusieurs pétaoctets)
 Par ailleurs, l’établissement ambitionne de mieux fédérer des communautés d’utilisateurs et de producteurs de données géolocalisées et de services. Enfin, pour réussir ces objectifs, l’IGN se lance dans une démarche de recrutement pour répondre à ses besoins en compétences et poursuivre l’adaptation de ses métiers et de ses modalités de mobilisation des savoir-faire.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2022 -->
 
 ### Participation de l’opérateur au plan de relance
 
@@ -9388,7 +9134,6 @@ La subvention pour charges de service public (SCSP) qui sera versée par le prog
 [^6]: [6] Bd Parcellaire Et De Parcellaire Express, Des Thèmes Adresse Et Hydrographie De La Bd Topo Et De Données À Petite Échelle Telles Qu’admin Express Et Route 500. La Commission De La Politique De Tarification Du 7 Février 2020 S’est En Outre Prononcée En Faveur De L’ouverture De La Bd Ortho À Partir Du 1er Janvier 2021.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie OPÉRATEURS Programme n° 159 273 -->
 
 Il est par ailleurs prévu un transfert de 1,9 M€ à partir du programme 113 au titre de la gestion des risques naturels et de la connaissance de l'évolution de la biodiversité.
 
@@ -9427,7 +9172,6 @@ Pour 2022, le plafond d’emplois est fixé à 1447 ETPT compte tenu notamment d
 - promouvoir et faciliter des modes de gestion des territoires qui intègrent l’ensemble des facteurs environnementaux, économiques et sociaux ;
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2022 -->
 
 - accompagner les acteurs publics et privés dans la transition vers une économie sobre en ressources et décarbonée, respectueuse de l’environnement et équitable ;
 
@@ -9456,7 +9200,6 @@ En 2022, le Cerema continuera de renforcer son activité au bénéfice des colle
 Le Cerema pilote « Le programme national ponts » dans le cadre de l’appui en ingénierie proposé par l’ANCT. Ce programme est financé dans le cadre de France Relance à hauteur de 40 M€, sur les années 2021-2023. Coordonné au niveau national et porté localement grâce au maillage territorial du Cerema, ce programme a débuté en janvier
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2022 Expertise information géographique et météorologie OPÉRATEURS Programme n° 159 275 -->
 
 \2021. Les communes volontaires bénéficient localement d’une visite de recensement de leurs ponts par un bureau d’Études privé missionné par le Cerema et reçoivent un carnet de santé de chacun de leurs ouvrages. Une éva luation plus précise des ouvrages identifiés comme sensibles est également conduite. Grâce à ce programme, le Cerema mettra à disposition une vision nationale du patrimoine d’ouvrages d’art des petites collectivités. Le Cerema accompagne également l’innovation par l’organisation de l’appel à projets « ponts connectés », également financé par France relance ; ces innovations permettront une gestion optimisée et moins onéreuses des patrimoines des collectivités.
 
@@ -9488,7 +9231,6 @@ Le montant de transfert de 750 k€ en provenance du P113 relève de la prévisi
 L'écart relatif à l'année 2021 entre le montant des transferts du tableau de financement de l'État et les tableaux du BI 2021 s'explique par l'intégration en BI de financements associés à des prestations effectuées par le Cerema pour le compte de l'État, dont les montants n'étaient pas arrêtés au stade du PLF 2021.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9522,7 +9264,6 @@ En PLF 2022, le plafond d’emplois est fixé à 2 495 ETPT, avec un schéma d�
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Prévention des risques Programme n° 181 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -9563,7 +9304,6 @@ Le programme porte le financement de l’Agence de l’environnement et de la ma
 L’accroissement des exigences communautaires et la multiplicité des conventions internationales imposent d’honorer des engagements, tant qualitatifs que quantitatifs, afin d’atteindre un niveau élevé de protection des populations, des biens et des milieux écologiques. Tel est le cas par exemple de la mise en œuvre du règlement REACH (réglementation des produits chimiques) ainsi que des réglementations sur les produits biocides et les produits phytosanitaires.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Prévention des risques Programme n° 181 279 -->
 
 Le caractère transversal de ce programme requiert la participation d’autres missions (« Agriculture, alimentation, forêt et affaires rurales », « Outre-mer ») et l’intervention de partenaires variés et de nombreux opérateurs de l’État afin de répondre à l’attente des citoyens.
 
@@ -9592,7 +9332,6 @@ Dans le domaine santé-environnement, les actions relevant du Plan National Sant
 Pour ce qui concerne la gestion des risques liés aux biotechnologies, l’année 2022 sera marquée par la mise en œuvre des nouvelles modalités pour produire les avis et recommandations relatifs aux biotechnologies à la suite de l’arrêt du fonctionnement du Haut conseil en biotechnologie (HCB) et à la reprise de ses missions par le Conseil consultatif national d’éthique (CCNE), le Conseil Économique Social et Environnemental (CESE) et l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Prévention des risques Programme n° 181 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### La sûreté nucléaire et la radioprotection (action n° 09)
 
@@ -9625,7 +9364,6 @@ Dans le domaine du risque inondations, les événements de ces dernières année
 Par ailleurs, l’accompagnement des collectivités par les services de l’État dans la mise en œuvre de la compétence gestion des milieux aquatiques et la prévention des inondations (GEMAPI) reste une priorité forte, notamment pour la déclaration des systèmes d’endiguement.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Prévention des risques Programme n° 181 281 -->
 
 Concernant l’Outre-mer, territoires particulièrement exposés au risque sismique, l’efficacité du Plan Séisme Antilles (PSA) a été renforcée, notamment via un accroissement des aides du fonds de prévention les risques naturels majeurs (FPRNM) depuis 2019. Une troisième phase du PSA est entrée en vigueur en 2021.
 
@@ -9650,7 +9388,6 @@ L’ADEME est un acteur essentiel de la transition écologique et énergétique.
 L’INERIS, EPIC placé sous la tutelle unique du ministère chargé de l'environnement, est le seul opérateur de l’État qui a pour mission la maîtrise des risques industriels et environnementaux, hors nucléaire et radioprotection. Son modèle, fondé sur une forte synergie entre recherche (20 % du budget), appui aux politiques publiques (50 % du budget) et services aux entreprises et certification (30 % du budget), lui permet de faire progresser la réglementation mais aussi les pratiques en forte interaction avec la réalité du terrain. Ce modèle est conforté par des règles déontologiques strictes et une démarche d’ouverture à la société.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Prévention des risques Programme n° 181 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 L’INERIS intervient au profit des pouvoirs publics, dans la durée mais également en appui aux situations d’urgence, sur un périmètre large et intégré couvrant risques accidentels et malveillance, risques post-accidentels et risques chroniques dans l’ensemble des milieux (air, eau, sol, sous-sol). Il bénéficie d’installations expérimentales à grande échelle souvent uniques en France couplées à une forte expertise en modélisation numérique.
 
@@ -9677,7 +9414,6 @@ L’INERIS a pour ambition d’être l’expert public national de référence, 
 ### INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 283 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9718,7 +9454,6 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 - les actions de communication pour la diffusion de bonnes pratiques ou l’information des entreprises et des populations.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La notion de « sécurité industrielle » est directement corrélée aux risques technologiques dus aux matériels et installations réglementés. À travers les réglementations afférentes, le MTE dispose des moyens d’action pour prévenir et limiter l’exposition à ces risques afin d’assurer un haut niveau de protection des personnes, des biens et de l’environnement.
 
@@ -9761,7 +9496,6 @@ Cet indicateur permet de suivre l’intensité des contrôles en matière d’in
 Dans le cadre des orientations stratégiques de l’inspection des installations classées, une augmentation du nombre de visites est prévue via plusieurs leviers : poursuite des simplifications, transformation numérique, adaptation des postures et des organisations. L’objectif fixé est d’aboutir d’ici 2022 à 50% d’augmentation par rapport à la réalisation 2018, soit 21 contrôles par ETPT, contre 14,1 réalisés en 2018. La prévision 2021 actualisée reste à 19  mais la période de confinement complique l’atteinte de l’objectif, en raison des mesures de gel partiel des procédures et de la non disponibilité de certains agents.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 285 -->
 
 ### OBJECTIF
 
@@ -9810,7 +9544,6 @@ Pour le calcul de la cible du nouvel indicateur retenu pour la période démarra
 Tous les projets ne font cependant pas l’objet d’un soutien de l’ADEME, et c’est pourquoi il a été prévu un taux de contribution de l’ADEME à cette réduction annuelle de 80% soit 1,2 Mt/an.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Du fait de la structure de l’indicateur, des variations annuelles significatives des résultats sont attendues et feront l’objet de commentaires dans les rapports annuels et projets annuels de performance.
 
@@ -9847,7 +9580,6 @@ Précisions méthodologiques
 L'indicateur 3.1, dont la création s’inscrit dans le cadre de la budgétisation du Fonds de prévention des risques naturels majeurs (FPRNM) sur le programme 181, traduit l’implication des collectivités pour la mise en œuvre locale des politiques de prévention des inondations et leur capacité de portage de programmes d’actions de prévention des inondations (PAPI) sur les territoires à risques importants d’inondation (TRI) identifiés dans le cadre de la directive inondation.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 287 -->
 
 L’efficience de l’indicateur est mesurée en fonction des deux étapes majeures qui structurent la démarche d’un PAPI  : le programme d’Études préalables (PEP) et/ou le programme de travaux labellisés.
 
@@ -9894,7 +9626,6 @@ Mode de calcul :
 Source des données : SCHAPI.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -9942,7 +9673,6 @@ Précisions méthodologiques
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 289 -->
 
 Les demandes sont prises en compte par les divisions territoriales de l’ASN compétentes en fonction de l’installation ou de l’activité concernée et enregistrées dans le système d’information de l’ASN. Quelle que soit la catégorie de la décision, tout dossier d’instruction individuelle porté par les services de l’ASN est à ce stade comptabilisé de manière uniforme sans tenir compte de la durée des délais ou de la complexité de la demande.
 
@@ -9971,7 +9701,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 - Les quatrièmes visites décennales des réacteurs électronucléaires de 900 Mwe sont en cours et demandent un investissement conséquent de l’ASN, en particulier de la part de ses agents en divisions.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Alors que la phase générique des quatrièmes réexamens périodiques des réacteurs de 900 MWe (RP4 900) se termine, l’ASN se prépare à l’instruction de la phase générique du quatrième réexamen périodique des réacteurs de 1300 MWe. Les enseignements seront pris du RP4 900 pour optimiser le champ et temps d’instruction.
 
@@ -9986,7 +9715,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 - Les opérations de reprise et de conditionnement de déchets anciens sur les sites de La Hague, Cadarache et de Saclay demeurent des instructions complexes requérant une mobilisation sur la durée des services de l’ASN.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 291 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -10023,7 +9751,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -10058,7 +9785,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 293 -->
 
 <!-- tableau id=p293-t226 pages=293 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -10084,7 +9810,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -10114,7 +9839,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 295 -->
 
 <!-- tableau id=p295-t150 pages=295 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -10147,7 +9871,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10184,7 +9907,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 297 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -10217,7 +9939,6 @@ S’agissant des emplois inclus dans le plafond d’emplois de l’ASN, la struc
 - 6,7 % d’agents de catégorie C.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p298-t150 pages=298 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -10267,7 +9988,6 @@ Compétentes sur une ou plusieurs régions administratives, les onze divisions t
 Par ailleurs, l’ASN dispose de personnels mis à disposition auprès d’organismes internationaux en charge du contrôle de la sûreté nucléaire et de la radioprotection (États-Unis et Royaume-Uni).
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 299 -->
 
 <!-- tableau id=p299-t174 pages=299 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -10309,7 +10029,6 @@ Il en est de même pour le suivi de la paie et de l’ensemble des actes associ�
 L’ASN contribue, en lien avec les établissements concernés, à la gestion des salariés mis à disposition, lesquels ne sont pas intégrés dans son plafond d’emplois.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p300-t136 pages=300 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -10375,7 +10094,6 @@ Les prestations sociales et allocations diverses sont rehaussées de 80 820€ p
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 301 -->
 
 Le tableau ci-dessus décompose la masse salariale de l’ASN selon les principaux facteurs d’évolution. La rubrique «Rebasage de dépenses au profil atypique hors GIPA» correspond au montant prévisionnel de la fongibilité technique asymétrique nécessaire pour permettre le remboursement (titre 3) des personnels mis à disposition auprès de l’ASN. Ce montant, budgétisé sur le titre 2 à hauteur de 8 M€, fait l’objet en cours de gestion d’un mouvement de fongibilité afin de procéder sur le titre 3 au remboursement des organismes qui assurent la paie des personnels concernés.
 
@@ -10404,7 +10122,6 @@ Le GVT positif représente 1,12 % de la masse salariale (hors-CAS) et le GVT n
 L’estimation des coûts entrée/sortie repose sur l’actualisation des coûts constatés au cours de l’exercice 2020. Les coûts moyens des agents de catégories B et C ne sont pas significatifs en raison du faible nombre de mouvements concernés.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p302-t136 pages=302 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -10433,7 +10150,6 @@ Par ailleurs, pour assurer la restauration collective de l’ensemble de ses per
 Enfin, l’ASN alloue une subvention à l’association qui regroupe l’ensemble de ses personnels pour leur permettre de mettre en œuvre notamment des actions de solidarité.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 303 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -10474,7 +10190,6 @@ Extra-budgétaires jusqu'en 2020, les crédits du Fonds de prévention des risqu
 La mobilisation des crédits de l'action 14 FPRNM se poursuivra dans le cadre des CPER de la génération 2021-2027. L'objectif du gouvernement est une signature des contrats pour la fin de l'année 2021. Les prévisions  sont donc estimatives à ce stade.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En ce qui concerne les CPER 2015-2020 de l'ADEME, les engagements 2021 qui s'élèvent à 144  M€, aboutissent à un taux d'exécution prévisionnel de 99 % à la fin de l'exercice avec un total cumulé de 738 M€ d'engagements. Près de 35 % de ces montants concernent le fonds chaleur, environ 25 % le fonds économie circulaire et 22 % le programme bâtiment. En matière de crédits de paiement, le taux d'exécution prévisionnel à fin 2021 est estimé à 60 % avec des engagements à couvrir jusqu'en 2024.
 
@@ -10508,7 +10223,6 @@ Sur le périmètre du FPRNM, les prévisions d'exécution des contrats de conver
 Dans le cadre des contrats de convergence et de transformation 2019-2022, les engagements 2021 de l'ADEME sont estimés à 13,5 M€ et aboutissent à un taux d'exécution prévisionnel de 78 %, déduction faite des AE initialement contractualisées dans le CCT Guyane et fléchées vers le PITE Guyane. À fin 2021, le montant prévisionnel engagé est attendu à hauteur de 43 M€. Près de 65 % des engagements concernent le fonds Économie circulaire, suivi des approches territoriales (environ 17 % des AE). En matière de crédits de paiement, le taux d'exécution prévisionnel à fin 2021 est estimé à 33 % avec des engagements à couvrir jusqu'en 2026.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 305 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -10537,7 +10251,6 @@ L'échéancier du PAP 2022 comptabilise les crédits du Fonds de prévention des
 Parmi les engagements antérieurs à 2022, sont comptabilisées pour le FPRNM 140,3 M€ d'autorisations d'engagement dites "complémentaires" à la programmation initiale du PLF 2021, qui ont été ouvertes en LFI 2021 par voie d'amendement, et 436,8 M€ d'AE dites "techniques", qui correspondent aux engagements antérieurs à la budgétisation du Fonds et non soldés au 31/12/2020. Dans l'attente du bilan de l'exécution de cette première année de budgétisation, les clés de répartition appliquées ici sont estimatives.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Par ailleurs, l'apurement des engagements antérieurs à 2022 intègre les dépenses liées au bail du siège de l'ASN. Le loyer de l'ASN était auparavant pris en charge par le programme 218 des ministères économiques et financiers, après le transfert en gestion de crédits du programme 181. Depuis le renouvellement du bail, signé et engagé en 2021 pour une durée ferme de 9 ans, le loyer est pris en charge par le programme 181.
 
@@ -10546,7 +10259,6 @@ Les CP 2022 hors fonds de concours sont en majorité programmés sur les nouvell
 Pour ce qui concerne les crédits de fonds de concours, il est prévu d'apurer une partie des nouvelles AE en 2022 et le solde  au-delà de cet exercice. Ce décalage entre les AE et les CP concerne plus particulièrement le FDC Plan Loire grandeur nature (PLGN), dont l'exécution s'inscrit dans un cadre pluriannuel.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 307 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10584,7 +10296,6 @@ Outre les engagements internationaux et communautaires qu’elle décline, cette
 - l’engagement de réformer la production des avis et recommandations dans le cadre de la gestion des risques liés aux biotechnologies, dans le cadre d’une nouvelle organisation applicable au 1er janvier 2022.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La mise en œuvre de cette action mobilise la direction générale de la prévention des risques et les services déconcentrés : DREAL/DRIEAT/DEAL, DD(CS)PP, DDT(M) et les préfectures. Les établissements publics sous tutelle ou cotutelle du MTE qui interviennent dans le cadre de cette action sont l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses), le Bureau de recherches géologiques et minières (BRGM), l’Institut français de recherche pour l’exploitation de la mer (IFREMER), l’Institut National de l'environnement industriel et des risques (INERIS), l’Institut de la radioprotection et de la sûreté nucléaire (IRSN), le Centre scientifique et technique du bâtiment (CSTB).
 
@@ -10626,7 +10337,6 @@ En application de l’article L. 541-10-2-1 du code de l’environnement, l’ar
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 309 -->
 
 <!-- tableau id=p309-t133 pages=309 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
@@ -10673,7 +10383,6 @@ Les financements nécessités par la mise en œuvre des réglementations sur les
 Le budget comporte les actions dédiées à la mise en œuvre récurrente des réglementations sur les produits chimiques et l’impact des produits et déchets. Par ailleurs, il est indispensable de poursuivre et d’accroître l’expertise des effets sur la santé et l’environnement de l’emploi des substances chimiques, en application des réglementations sur les substances chimiques (REACH) et biocides. Le grand nombre d’entreprises concernées, notamment des PME, appelle un travail continu d’information et de soutien aux entreprises.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Un soutien sera apporté aux Études, par exemple dans le cadre du Plan national recherche Environnement Santé Travail (PNR-EST) afin de progresser sur la connaissance de l’impact des substances chimiques sur l’environnement et la santé humaine ainsi que leur mécanisme d’action.
 
@@ -10706,7 +10415,6 @@ Sur un plan administratif, l’application de gestion et d’instruction par int
 Les crédits sont consacrés aux actions d’animation et de pilotage de l’inspection des installations classées à l’échelon national ou local : formations métier des inspecteurs, poursuite du développement et de la maintenance du système d’information des installations classées, mise à disposition d’informations, actions de communication (colloques, édition de documents d’information…) ou Études sur la maîtrise des risques ou les pollutions des sols.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 311 -->
 
 Ces crédits contribuent au maintien et à la modernisation des conditions d’action de l’inspection. Le déploiement de l’autorisation environnementale applicable depuis le 1er mars 2017 rend d’autant plus nécessaires les efforts de formation contenus dans le programme stratégique de l’inspection, dont un élément central est que l’inspection doit être un point d’entrée unique dans cette procédure vis-à-vis des autres services de l’État.
 
@@ -10749,7 +10457,6 @@ Les actions portent sur :
 - les actions d’accompagnement pour le renforcement de la sécurité des travaux effectués à proximité des réseaux à risques, en particulier la gestion et l'amélioration de la plateforme d’examen par QCM pour le contrôle des compétences des intervenants à proximité des réseaux ;
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - l’amélioration continue de l’application informatique OISO dans le domaine des équipements sous pression, des canalisations et de la sécurité du gaz, et la mise en œuvre des formations à son utilisation ;
 
@@ -10786,7 +10493,6 @@ Par ailleurs, il s’agit également de financer la maintenance et l’évolutio
 Le BRGM intervient également dans le domaine « santé environnement et économie circulaire » et mobilise à ce titre ses ressources afin de couvrir par exemple, les actions relatives à la cartographie des affleurements d’amiante. En outre, l’expertise du BRGM est incontournable en matière de prévention et de recyclage des déchets, afin d’optimiser la gestion des centres de stockage des déchets, que ce soit pour adapter les exigences portant sur les conditions d’exploitation de certains centres ou pour préciser les attendus techniques de la surveillance environnementale des centres en post exploitation. Cette expertise s’inscrit également dans le cadre du déploiement de l’économie circulaire avec des travaux attendus sur la gestion et l’utilisation des terres excavées non polluées et sur la modélisation des impacts environnementaux liés à la réutilisation de matériaux alternatifs issus du BTP.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 313 -->
 
 <!-- tableau id=p313-t201 pages=313 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -10833,7 +10539,6 @@ La loi du 30 juillet 2003 prévoit la mise en œuvre sur le site industriel au
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Risques technologiques
 
@@ -10876,7 +10581,6 @@ Les associations du domaine «bruit et agents physiques» accompagnent des initi
 Des subventions aux organismes tels que l’association IMPEL (Implementation and Enforcement of Environmental Law) et l’AFNOR permettent de contribuer à leurs travaux notamment dans le domaine de la normalisation en matière d’installations classées et de formalisation du retour d’expérience. Les crédits prévus pour le Centre interprofessionnel technique d’Études de la pollution atmosphérique (CITEPA) contribuent au rapportage européen au titre de la gestion électronique du registre des Émissions polluantes (GEREP).
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 315 -->
 
 - Subvention aux associations dans le domaine des risques technologiques :
 
@@ -10908,7 +10612,6 @@ L’ASN exerce sa mission de contrôle en utilisant, de façon complémentaire e
 L’ASN prend en compte les observations des “parties prenantes” (citoyens, exploitants, experts) dans le cadre de son processus de décision.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Tant en France qu’au plan international, l’ASN, conduit une stratégie pour renforcer la sûreté nucléaire et la radioprotection.
 
@@ -10961,7 +10664,6 @@ La prévision de recettes est de 300 000 € et concerne :
 - l'attribution de produits ASN : 23-2-2-063 - rémunération de prestations fournies par l’Autorité de sûreté nucléaire, à hauteur de 100 000 € au titre de la convention particulière de coopération entre la Nouvelle Calédonie et l’ASN et de la convention particulière de coopération entre la Polynésie française et l’ASN.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 317 -->
 
 <!-- tableau id=p317-t173 pages=317 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11000,7 +10702,6 @@ Depuis 2012, l’ensemble des services centraux franciliens de l’ASN est regro
 Par ailleurs, l’ASN poursuit sa politique d’optimisation de ses moyens afin de pouvoir continuer à assurer ses missions au regard des ressources allouées. Cette politique d’optimisation concerne tous les postes de dépenses : marchés, investissements ayant pour incidence de réduire les coûts récurrents, réexamen de ses procédures…
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p318-t159 pages=318 -->
 - **Titre** : Les moyens prévus au titre du PLF 2022 permettent à l’ASN de prendre en charge les dépenses recensées dans le tableau ci-dessous.
@@ -11036,7 +10737,6 @@ Le système d’information de l’ASN a été profondément transformé ces der
 Les crédits destinés à prendre en charge ce domaine d’action fondamental pour son fonctionnement permettront notamment le financement et le développement des outils informatiques nécessaires aux métiers de l’ASN, en particulier le système d’information et ses applications périphériques et le pilotage des prestations externes nécessaires au fonctionnement quotidien de l’ASN (infrastructures réseau, système d’information, infogérance, messagerie et moyens de communications). Différents projets structurants sont conduits dans ce secteur, il s’agit notamment des travaux relatifs au plan de continuité informatique, à la transformation numérique et au déploiement d’un nouveau système de gestion documentaire (SI de l’ASN).
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 319 -->
 
 ### Expertises de sûreté et de radioprotection
 
@@ -11067,7 +10767,6 @@ Les crédits de fonctionnement opérationnel de l’ASN permettent le financemen
 En outre, en gestion, une partie des crédits du fonctionnement opérationnel de l’ASN (environ 1M€) font notamment l’objet d’un transfert vers le programme 218 « Conduite et pilotage des politiques économique et financière » des ministères économiques et financiers. En effet, ces services assurent dans le cadre d’une convention de prestations de services certaines prestations notamment en matière de fonctionnement courant (frais de missions et de représentation, frais de traduction).
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Par ailleurs, l'ASN a signé des conventions particulières avec les associations qui mettent en œuvre les prestations d'action sociale pour les agents du MEFR afin de permettre à ses agents de bénéficier des mêmes prestations.
 
@@ -11107,7 +10806,6 @@ La politique de prévention des risques naturels et hydrauliques comprend plusie
 - la poursuite de la réalisation ou révision des Plans de Prévention des Risques Naturels (PPRN).
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 321 -->
 
 Elles se structurent par des plans d’actions gouvernementaux ou territoriaux portés par les collectivités territoriales avec un accompagnement financier de l’État et par priorités nationales :
 
@@ -11148,7 +10846,6 @@ En fonction de l’avancement des travaux, il est prévu un rattachement de 159 
 - l'attribution de produits 23-2-2-00204 - Prestations fournies à des tiers dans le domaine de la prévention des risques
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant de cette recette prévu à hauteur de 500 000 €, s’inscrit plus particulièrement dans le cadre de la convention liant l’Établissement Public Loire et l’État pour la gestion des barrages de Villerest et Naussac, dont le renouvellement a été conclu le 22 février 2021 pour une durée de 5 ans.
 
@@ -11210,7 +10907,6 @@ Des crédits sont également programmés pour :
 - la valorisation des données et connaissances des observatoires volcaniques et sismologiques en Outre-Mer ;
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 323 -->
 
 ### PRÉVENTION DES RISQUES HYDRAULIQUES
 
@@ -11260,7 +10956,6 @@ Les crédits prévus permettent de financer l’entretien et la surveillance des
 - l’appui technique au SCHAPI sur des démarches nationales innovantes dans les domaines de la prévision des crues et de l’hydrométrie sur le réseau réglementaire, en vue de l’amélioration des outils et des méthodes ;
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - l’appui technique national mis en place par le MTE/DGPR d’une part au profit des services régionaux (DREAL) pour leur mission de contrôle de la sécurité des ouvrages hydrauliques et d’autre part au développement de méthodes et d’outils d’évaluation du risque engendré par ces ouvrages ;
 
@@ -11303,7 +10998,6 @@ Les dépenses prévues permettent la poursuite des actions engagées pour l'amé
 Les dépenses prévues répondent aux besoins d’expertises et d’Études dans le cadre de la mise à jour  des plans de gestion des risques d’inondation (PGRI) qui incombent à l’État tous les 6 ans en application des dispositions prévues par L.566-3 du code de l’environnement.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 325 -->
 
 DÉPENSES POUR IMMOBILISATIONS INCORPORELLES
 
@@ -11369,7 +11063,6 @@ Les crédits prévus sont dédiés au financement de plusieurs conventions en co
 - la coopération avec l’établissement, dans les domaines de la prévision des crues, des risques côtiers, de l’impact du changement climatique sur les hydro-systèmes et autres sujets d’intérêt commun.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Accompagnement second cycle de la directive inondation :
 
@@ -11403,7 +11096,6 @@ Par ailleurs, l’État s’attache avec la mise en place de plans de préventio
 Le territoire français a été couvert par environ 5 000 concessions minières, très anciennes pour certaines, ce qui ne permet pas de disposer de toutes les informations nécessaires sur l’étendue précise des activités d’extraction. L’action de l’État consiste donc à identifier les sites à risque, à évaluer et cartographier les risques, les porter à la connaissance des communes concernées et à mettre en œuvre les dispositions nécessaires de sa compétence, comme des plans de prévention des risques miniers, permettant un développement de l’urbanisme compatible avec ces risques ou, lorsque les risques le nécessitent, des mesures d’expropriation.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 327 -->
 
 Cette action consiste aussi, pour la mise en sécurité des anciens sites miniers, à mettre en place les crédits nécessaires pour établir des diagnostics, proposer des méthodes de traitement et, le cas échéant, réaliser ces travaux de mise en sécurité.
 
@@ -11451,7 +11143,6 @@ Depuis 2006, le BRGM est chargé, au travers d’un département dédié, le dé
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Dépenses de fonctionnement courant
 
@@ -11490,7 +11181,6 @@ Il s’agit d’assurer le financement des Études réalisées par le GIP GEODER
 Le détail de l’action de GEODERIS figure dans la partie « opérateurs ».
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 329 -->
 
 ### DPSM - fonctionnement
 
@@ -11525,7 +11215,6 @@ Plus d’une trentaine de concessions (comprenant notamment celles d’Orano) so
 En 2021, le DPSM emploie 91 ETPT, chiffre qui pourrait légèrement augmenter en 2022 (93 ETPT) pour permettre la prise en charge de la surveillance et des installations hydrauliques de sécurité qui lui seront transférées. La baisse « naturelle », avec le départ en retraite des anciens agents de Charbonnages de France mis à disposition du DPSM par l’Agence nationale pour la garantie des droits des mineurs (ANGDM), est ainsi compensée par le recrutement de nouveaux agents du BRGM et permet d’accompagner les évolutions d’activité du DPSM. Sa progressivité permet d’assurer la poursuite de compagnonnage et du transfert du savoir-faire, initiée depuis plusieurs années et indispensable pour la gestion des risques résiduels lorsque les compétences des anciens mineurs de Charbonnages de France auront disparu.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p330-t133 pages=330 -->
 - **Titre** : DÉPENSES D'INVESTISSEMENT
@@ -11561,7 +11250,6 @@ Par ailleurs, l’article L. 421-17 du code des assurances prévoit la pré-inde
 Les crédits nécessaires à ces indemnisations sont par nature estimatifs puisqu’ils dépendent de la survenue d’un dommage minier. Ils ne sont mobilisés que dans la limite de l’éligibilité des demandes. À partir de l’historique du coût des indemnisations réalisées au cours des dernières années (indemnisations en Lorraine notamment) et de certains dommages survenus, les besoins en indemnisations demeureront au cours des prochaines années. Les estimations du coût du seul sinistre de Lochwiller, ville où un forage géothermique défectueux a causé des mouvements de terrain d’ampleur, sont de 8 à 10 M€ (dont plus de 5 déjà pré-indemnisés par le FGAO).
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 331 -->
 
 L’introduction de la définition du dommage miniers ainsi que l’élargissement de la définition des intérêts protégés dans le cadre de la réforme du code minier ont été votés le 20 juillet 2021 dans le cadre de la loi portant lutte contre le dérèglement climatique et le renforcement de la résilience face à ses effets. Cette mesure prévue par la loi "Climat et résilience" et par l'ordonnance associée, pourra avoir à terme un impact sur le montant des indemnisations.
 
@@ -11603,7 +11291,6 @@ Par ailleurs, l’ADEME est un opérateur clé du plan « France Relance ». A
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 2,8 %
 
@@ -11645,7 +11332,6 @@ L’exercice 2022 est la deuxième année de mise en œuvre du 5ème contrat d�
 - caractériser les dangers des substances et leurs impacts sur l’homme et la biodiversité via l’air, l’eau et les sols.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 333 -->
 
 <!-- tableau id=p333-t133 pages=333 -->
 - **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
@@ -11691,7 +11377,6 @@ Les crédits de paiement correspondants permettront de couvrir ces nouveaux enga
 Ces AE et CP ventilés par destination selon les 5 sous-actions du FPRNM se répartissent par catégorie budgétaire selon l’estimation de ventilation ci-après.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p334-t133 pages=334 -->
 | Intitulés des sous-actions | Mesures FPRNM correspondantes (prévisions en euros d’engagements pour des dossiers nouveaux, à titre indicatif) | Prévisions de dépenses (AE) |
@@ -11741,7 +11426,6 @@ Ces AE et CP ventilés par destination selon les 5 sous-actions du FPRNM se ré
 Les crédits prévus concernent l’ensemble de la démarche relative à l’élaboration et la révision des PPRN (acquisitions de données, Études…), les actions d’information préventive à la charge de l’État, le développement de la culture du risque et la mise à jour des cartes des surfaces inondables prévues par l’article L.566-6 du code de l’environnement dans le cadre de la directive européenne inondation.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 335 -->
 
 ### Opérations de prévention du risque sismique pour les immeubles domaniaux utiles à la gestion de crise
 
@@ -11789,7 +11473,6 @@ La programmation pour les opérations réalisées par l’État repose sur l’a
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 TRANSFERTS AUX MÉNAGES
 
@@ -11832,7 +11515,6 @@ Les crédits sont dédiés aux acquisitions amiables, expropriations, mesures an
 Une part importante des crédits sera mobilisée pour la poursuite des délocalisations de biens dans les Alpes-Maritimes suite à la tempête Alex de l’automne 2020.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 337 -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -11841,7 +11523,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 Les crédits sont consacrés au financement des opérations de confortement parasismiques des services départementaux d’incendies et de secours (SDIS) et bâtiments rattachés ainsi qu’aux logements sociaux aux Antilles. Ces opérations s’inscrivent dans le cadre du Plan Séisme Antilles.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -11883,7 +11564,6 @@ Les financements apportés par ce programme aux opérateurs sont décrits dans l
 - INRAE : appui à la prévision opérationnelle des crues et capitalisation des connaissances dans le domaine des inondations ;
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 339 -->
 
 - BRGM : outre les missions du Département de prévention et de sécurité minière impliquant la gestion des installations hydrauliques de sécurité dans le cadre de l’après-mine (voir la justification au premier euro de l'action 11), interventions dans le domaine des mouvements de terrain, effondrements des cavités souterraines, séismes, volcanisme, maintenance d’outils informatiques, affleurements d’amiante, etc. Le BRGM assure en outre la maîtrise d’œuvre du site https://www.georisques.gouv.fr, plateforme permettant de mieux connaître les risques sur le territoire et de fournir une information fiable aux acquéreurs d’un bien immobilier et aux locataires sous forme d’un État des risques englobant l’ensemble des risques naturels, technologiques ou miniers ainsi que les pollutions et nuisances sonores ;
 
@@ -11926,7 +11606,6 @@ Les financements apportés par ce programme aux opérateurs sont décrits dans l
 Le schéma d’emplois pour l'année 2022, prévoit la création de 9 postes au sein de l'ADEME, notamment pour renforcer les moyens dédiés au suivi des filières « à responsabilité élargie des producteurs » (REP). Une évolution du nombre d’emplois hors plafond est également prévue en 2022, notamment au titre de l’augmentation de l’accueil d’alternants au sein de l’agence et de la prolongation de certains contrats doctorants en conséquence de la période de confinement en 2020.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -11959,7 +11638,6 @@ Les orientations stratégiques de l'ADEME sont déclinées dans un contrat d'obj
 Le financement de l’ADEME par l’État sera constitué en 2022 de dotations budgétaires sur le programme 181 « prévention des risques », à hauteur de 598,6 M€, dans la continuité des projections établies pour permettre à l’ADEME de répondre à ses missions sur la transition écologique et de poursuivre la réalisation des objectifs fixés, après une augmentation significative en 2018 par rapport au financement public par affectation d’une fraction de TGAP.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Prévention des risques Programme n° 181 341 -->
 
 Ces niveaux de financement permettent de rendre compatible le paiement des reste-à-payer issus des engagements antérieurs de l’ADEME compte tenu du caractère souvent pluriannuel des projets et de garantir sur l’année un niveau élevé d’intervention de l’agence au travers de ses différents dispositifs d’intervention.
 
@@ -11999,7 +11677,6 @@ Pour ces différentes raisons, les recettes inscrites dans le compte de résulta
 Enfin, l’évolution de la trésorerie de l’agence présentée dans le tableau du Jaune budgétaire «  Opérateurs de l’État » inclut la trésorerie liée à la gestion des programmes d'investissements d'avenir (PIA). Hors programmes d'investissements d'avenir, la trésorerie de l'agence s'élevait à 233,6 M€ au 31 décembre 2020 (rapport de gestion 2020) et est prévue à 68,1 M€ au 31 décembre 2021 (budget initial 2021).
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2022 -->
 
 L’ADEME structure ses actions en programmes, dont les six principaux concentrent la majorité des crédits, en autorisation d’engagements, du budget incitatif de l’agence financé par l’État.
 
@@ -12032,7 +11709,6 @@ Le programme « Économie circulaire et déchets », qui s’inscrit notamment 
 - Le développement de l'éco-conception, le soutien à la réparation et au réemploi, à l’affichage environnemental, à l’allongement de la durée de vie des produits, etc. ;
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Prévention des risques Programme n° 181 343 -->
 
 - Le développement d’actions d’accompagnement et de structuration allant de la recherche à la sensibilisation du grand public et des entreprises, en passant par le renforcement des dispositifs d’observation ;
 
@@ -12069,7 +11745,6 @@ La majorité des projets financés sont sélectionnés suite à des appels à pr
 - De la nécessité de prolonger certains contrats doctoraux du fait de l’impact de l’épidémie de COVID-19 et conformément aux instructions du ministère de la recherche ;
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2022 -->
 
 - Des appels à projets de recherche compétitifs pour lesquels la sélection est intervenue en 2021 ou se fera au 1er semestre 2022 ;
 
@@ -12102,7 +11777,6 @@ S’agissant de la qualité de l’air extérieur, l’ADEME priorise son action
 Concernant la mobilité, l’ADEME inscrit sa stratégie en cohérence avec les orientations de la stratégie nationale de développement de la mobilité propre (SDMP) et la loi d’orientation des mobilités. L’agence développe son expertise et son action en appui des politiques publiques pour comprendre et agir sur la demande de transport et les comportements, favoriser les modes de transport les plus économes et favorables à l’environnement, et améliorer l’existant (technologie, flux de marchandises et de personnes…) pour limiter son impact sur l’environnement.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Prévention des risques Programme n° 181 345 -->
 
 ### - Programme « Hydrogène »
 
@@ -12137,7 +11811,6 @@ Les actions de l’ADEME en faveur de l’amélioration des performances environ
 Les actions de l’ADEME dans le cadre du plan de relance sont complétées par la mobilisation de ce fonds, dont les crédits sont gérés en compte de tiers, d’une part sur la chaleur bas carbone (évoquée ci-avant) et d’autre part sur le volet efficacité énergétique et décarbonation des procédés  : au 30 mars 2021, 24 lauréats ont été annoncés (dont 18 dès décembre 2020). Ces projets représentent un investissement total de 484 M€ à l’échelle nationale et bénéficieront d’un total de 102 M€ d’aide à l’investissement. La mise en œuvre de ces projets permettra une réduction des Émissions de gaz à effet de serre de 471 ktCO2/an, soit une baisse de 12 % en moyenne des Émissions des sites concernés. Une nouvelle clôture est programmée pour octobre 2021 qui permettra également de continuer l’accompagnement de nouveaux projets en 2022.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2022 -->
 
 - Les autres programmes sur dotations de l’État concernent la mise à disposition de l’expertise et les actions à l’international.
 
@@ -12176,7 +11849,6 @@ Le schéma d’emplois pour l'année 2022, prévoit la création de 9 postes au 
 Les emplois hors plafond progressent de 16 ETPT justifiés par le maintien à un niveau élevé des postes financés sur ressources externes (50, soit + 3 par rapport à 2021, dont près de 40 liés au portage des ressources SARE et LIFE), par la confirmation du rôle de l’agence en matière de formation professionnelle avec l’ambition d’accueillir 40 alternants (contre 35 en 2021) et par les effets induits de la période de confinement 2020 qui autorise une prolongation des contrats doctorants d’une durée maximale de 6 mois (153, soit + 8 par rapport à 2021).
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Prévention des risques Programme n° 181 347 -->
 
 ### GEODERIS
 
@@ -12228,7 +11900,6 @@ La baisse des missions « historiques » (risque d’effondrement, Études d’a
 L'écart entre la SCSP inscrite en LFI 2021 et le BI 2021 s'explique notamment par la mise en réserve.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -12285,7 +11956,6 @@ Les modalités de pilotage se fondent sur :
 Enfin, un comité indépendant veille au respect de la charte de déontologie qui encadre l’indépendance des avis de l’ lNERIS. Il rend compte directement au conseil d’administration.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Prévention des risques Programme n° 181 349 -->
 
 ### Perspectives 2022
 
@@ -12333,7 +12003,6 @@ Au titre des actions internes ;
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2022 -->
 
 ### P 181 « Prévention des risques »
 
@@ -12356,7 +12025,6 @@ Via une subvention annuelle de programme 174, l’Ineris assure la coordination 
 L’Ineris mène des programmes de recherche appliquée qu’il finance via la subvention annuelle du programme 190 pour ses trois thématiques d’intervention ainsi que sur des risques émergents. Cette recherche s’appuie sur des installations expérimentales souvent uniques en France, sur une culture affirmée de l’expérimentation et de la modélisation numérique, et vise l’excellence. Elle permet de ressourcer et alimenter son expertise actuelle et future.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Prévention des risques Programme n° 181 351 -->
 
 Les écarts au titre de l'année 2021 entre le tableau de financement de l'État et le budget initial de l'établissement s'expliquent par une ventilation différente entre SCSP et transferts dans le budget initial, ainsi que par la mise en réserve.
 
@@ -12392,7 +12060,6 @@ Concernant les emplois hors plafond leur niveau s'établit à 48 ETPT en PLF 20
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Énergie climat et après-mines Programme n° 174 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -12429,7 +12096,6 @@ Au titre de la transition énergétique, le programme 174 finance les évolution
 Le programme 174 porte également la prime de transition énergétique « MaPrimeRénov’ », distribuée par l’Agence nationale de l’habitat (ANAH). Créée par la loi de finances pour 2020, cette prime participe au financement de travaux de rénovation énergétique réalisés par des propriétaires occupants du parc privé, en remplacement du crédit d’impôt transition énergétique (CITE). Le montant de la prime est fixé de manière forfaitaire par type de dépense éligible en fonction des revenus du ménage ; son versement est contemporain de la dépense. Le budget MaPrimeRénov’ bénéficie en 2021 et en 2022 de crédits issus de l’enveloppe du Plan de relance consacrée à la rénovation énergétique des logements privés. Ces crédits ont notamment permis d’ouvrir de manière exceptionnelle le dispositif à de nouveaux bénéficiaires (syndicats de copropriétaires, propriétaires occupants appartenant aux deux derniers déciles de revenus, propriétaires bailleurs), de créer une aide aux travaux de rénovation globale, d’introduire des bonifications de forfaits (pour les travaux permettant à un logement de sortir du statut de passoire thermique ou d’atteindre le niveau BBC). Les crédits afférents sont détaillés dans le projet annuel de performances de la mission "Relance".
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Énergie climat et après-mines Programme n° 174 355 -->
 
 ### Le programme porte par ailleurs les principales dépenses relatives aux priorités stratégiques suivantes de la loi n o
 
@@ -12460,7 +12126,6 @@ Par ailleurs, la cinquième période de mise en œuvre du dispositif des certifi
 Le renforcement de la politique d’amélioration de la qualité de l’air sera aussi poursuivi avec notamment la mise à jour du plan national de réduction des Émissions de polluants atmosphériques (PRÉPA), adopté le 10 mai 2017, qui vise divers secteurs d’activité (industrie, transport, résidentiel et agriculture). En réponse à la décision du Conseil d’État du 10 juillet 2020 condamnant l’État pour non-exécution de sa décision du 12 juillet 2017, les préfets poursuivront leurs actions pour accélérer la mise en œuvre des feuilles de route en faveur de la qualité de l’air, évaluer les actions mises en œuvre en terme de réduction des concentrations de polluants dans l’air, lancer ou accélérer la révision des plans de protection de l’atmosphère selon les cas et accompagner la mise en place par les collectivités des zones à faibles Émissions mobilité (ZFE-m). Un plan d’actions sera élaboré pour réduire les Émissions de particules PM10 à la suite de la saisine de la Cour de justice de l’Union européenne par la Commission. Le plan d’actions visant à réduire les Émissions du chauffage au bois domestique, publié le 23 juillet 2021, sera mis en œuvre.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Énergie climat et après-mines Programme n° 174 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Les travaux de rapportage liés aux obligations européennes et internationales de la France (Convention cadre des Nations-Unies sur les changements climatiques - CCNUCC, Protocole de Kyoto, Commission européenne) ainsi que les Études d’évaluation des politiques de lutte contre le changement climatique se poursuivront également pour appuyer et consolider la position française dans le cadre de la coordination européenne relative à la mise en œuvre de l’accord de Paris, ratifié par la France le 15 juin 2016. Diverses actions spécifiques (Études d’impacts socio-économiques, organisation d’ateliers, etc.) seront également menées afin d’appuyer les positions défendues par la France dans le cadre des négociations autour du relèvement de l’ambition climatique de l’Union européenne à horizon 2030, notamment sur la mise en place d’un prix-plancher du carbone ou d’un mécanisme d’inclusion du carbone aux frontières de l’UE, mais également afin de préparer la loi de programmation sur l’énergie et le climat qui devra être adoptée d’ici le 1er juillet 2023.
 
@@ -12481,7 +12146,6 @@ Des opérateurs interviennent également dans la mise en œuvre du programme 174
 - l’Agence de l'environnement et de la maîtrise de l'énergie (ADEME), dont la présentation est rattachée au PAP du programme 181, qui finance la subvention pour charges de service public de l’établissement.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Énergie climat et après-mines Programme n° 174 357 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -12502,7 +12166,6 @@ Des opérateurs interviennent également dans la mise en œuvre du programme 174
 ### INDICATEUR 4.1 Taux d'usage du chèque énergie
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12543,7 +12206,6 @@ Les chiffres portés dans le tableau s'entendent par rapport à l’ancien cycle
 L’actualisation régulière de la politique française d’aide à l’acquisition de véhicules propres a contribué à une baisse moyenne des Émissions de CO2 des véhicules propres de l’ordre de 4 g/km par année entre 2008 et 2019.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie climat et après-mines Programme n° 174 359 -->
 
 Alors que la tendance était plutôt à la stagnation voire à la remontée légère des Émissions moyennes de CO 2 des voitures particulières en France sur les dernières années, la dynamique s’est modifiée en 2020 avec une baisse de l’ordre de 19 gCO2/km pour cette seule année. Cette baisse doit être considérée à la lumière :
 
@@ -12581,7 +12243,6 @@ Le développement de la chaleur d’origine renouvelable et de récupération, n
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -12612,7 +12273,6 @@ Dans le détail, il est proposé de maintenir l’objectif de coût unitaire de 
 Il est proposé une augmentation de la cible de coût unitaire pour la biomasse « autres secteurs » durant 2021 puis 2022 pour revenir à une situation antérieure à la crise sanitaire en 2023. En effet, l’absence d’impact additionnel de la contribution climat-énergie (CCE) en 2021-2022 et le fait que les projets les moins coûteux ont déjà été réalisés ne permettent pas d’envisager une baisse. De plus, cet indicateur englobe le coût des réseaux de chaleur associés aux chaufferies biomasse, ce qui explique la différence de facteur 2 avec l’indicateur biomasse industrie. On constate depuis mi 2021, une augmentation importante du coût de pose des réseaux de chaleur en raison de la crise sanitaire. Il est donc proposé une hausse étalée sur 2 ans soit jusqu’en 2023.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie climat et après-mines Programme n° 174 361 -->
 
 Concernant la cible de coût unitaire pour le solaire thermique, il est proposé de maintenir la cible au regard des actions menées pour repositionner la filière sur le solaire « grandes surfaces ».
 
@@ -12639,7 +12299,6 @@ Dans le cadre en vigueur, les installations les plus émettrices de gaz à effet
 Ces engagements sont exprimés en Émissions, mais la prise en compte des Émissions par habitant facilite les comparaisons internationales.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR mission 3.1 – Émissions de gaz à effet de serre par habitant
 
@@ -12693,7 +12352,6 @@ Mode de calcul :
 Ci-dessus : Émissions de gaz à effet de serre par habitant incluant le bilan net des puits et sources d’Émissions induites par les changements d’usage des terres (en tonnes équivalent de CO2 par habitant (tCO2eq/hab)).
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie climat et après-mines Programme n° 174 363 -->
 
 Pour les Émissions « Réalisation 2020 », ce sont les chiffres de l’inventaire provisoire dit « Proxy 2020 » du Citepa de juillet 2021 qui ont été utilisés. Pour les nombres 2021 et pour la cible 2022, ce sont les projections des Émissions réalisées dans le cadre de la mise à jour de la SNBC ainsi que le nombre pour la population française en 2021 de l’INSEE qui ont été utilisés.
 
@@ -12730,7 +12388,6 @@ Source des données  : Agence de services et de paiement (ASP), Direction gén�
 Mode de calcul  : Ratio entre le nombre de chèque utilisés (données fournies par l’ASP, en charge du traitement des dossiers de demande d’aide) et le nombre de bénéficiaire du chèque énergie (liste des bénéficiaires établie par la DGFiP).
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -12751,7 +12408,6 @@ La campagne 2021 se caractérise ainsi par :
 Ce taux est ainsi majoré d’environ sept points pour 2021 et 2022, par rapport à la réalisation de 2020. La cible pour 2023 a été fixée à 88 % dans le projet annuel de performances pour 2021.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 365 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12786,7 +12442,6 @@ Ce taux est ainsi majoré d’environ sept points pour 2021 et 2022, par rapport
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -12819,7 +12474,6 @@ Ce taux est ainsi majoré d’environ sept points pour 2021 et 2022, par rapport
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 367 -->
 
 <!-- tableau id=p367-t226 pages=367 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -12838,7 +12492,6 @@ Ce taux est ainsi majoré d’environ sept points pour 2021 et 2022, par rapport
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -12893,7 +12546,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 371 -->
 
 <!-- tableau id=p371-t638 pages=371-372 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -12908,7 +12560,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p372-t305 pages=372 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -12934,7 +12585,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 373 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -12955,7 +12605,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -12989,7 +12638,6 @@ A ce stade des négociations des CPER 2021-2027, le montant prévu dans les mand
 Par ailleurs, une enveloppe de 10,5 M€ est en voie de contractualisation pour le CPER Île-de-France afin d’accompagner les travaux d'AirParif (en fonctionnement et investissement). En contrepartie, la région devra veiller à capter les contributions d'autres collectivités locales (département, métropole, ville de Paris) et à recueillir leurs propositions pour amplifier l'action contre la pollution atmosphérique. Ces montants seront affinés après la signature des contrats de plan État-régions d’ici la fin 2021.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 375 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -13020,7 +12668,6 @@ Les restes à payer au 31 décembre 2021 sont estimés à 340,9 M€. Ils prenne
 - et des retraits d’engagements à effectuer d’ici la fin de l’année 2021 pour un montant total de 198 M€, qui se décomposent de la manière suivante: 90,2 M€ sur l'enveloppe spéciale de transition énergétique, 36,8 M€ de l’enveloppe prévue pour le protocole transactionnel relatif à l’indemnisation de la fermeture de la centrale nucléaire de Fessenheim et 71 M€ estimés sur la campagne du chèque énergie 2019.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -13069,7 +12716,6 @@ Les moyens de la politique de l’énergie s’appuient sur la DGEC ainsi que su
 Les dépenses de fonctionnement de l’action « Politique de l’énergie » regroupent des dépenses de fonctionnement autres que de personnel (sécurisation des barrages, frais de débats public, contentieux et Études liées aux projets éoliens en mer) et une subvention pour charges de service public (ANDRA). Les dépenses d’intervention correspondent quant à elles principalement à des transferts aux autres collectivités (coopération internationale, CLIS de Bure, Fonds interconnexions, Médiateur de l'énergie), à l'exception des dépenses de revitalisation des territoires (transferts aux collectivités territoriales).
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 377 -->
 
 ### L’Agence nationale pour la gestion des déchets radioactifs (ANDRA) : 2,63 M€ en AE et en CP
 
@@ -13106,7 +12752,6 @@ L’article R. 142-31 du code de l’énergie prévoit que les frais de fonctio
 Cette ligne finance les Études de la DGEC dans le domaine de l’énergie. A compter de 2021, elle englobe également les Études techniques, juridiques et financières relatives à l’identification, la caractérisation et l'attribution des zones propices au développement des énergies renouvelables, et principalement de l’éolien en mer, ainsi que les Études préparatoires mises à disposition dans le cadre des débats publics et le coût de ces débats.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Par ailleurs, les éventuels contentieux résultant des procédures d’appels d’offres mises en œuvre dans le cadre du soutien aux énergies renouvelables relèvent également de cette ligne de dépense.
 
@@ -13149,7 +12794,6 @@ A l'image de ce qui a été engagé pour Fessenheim, le fonds charbon permet de 
 Cette mesure nouvelle est la traduction d'une autre disposition de l’article 12 de la loi n° 2019-1147 relative à l’énergie et au climat du 8 novembre 2019, qui a habilité le Gouvernement à prendre une ordonnance relative à l'accompagnement social des salariés dont l'emploi est supprimé.
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 379 -->
 
 Cet accompagnement s'adresse à trois types de publics : les salariés des centrales à charbon dont les employeurs mettent en œuvre un plan de sauvegarde de l’emploi assortis de congés de reclassement, les salariés des ports chargés de la manutention du charbon et enfin, dans une moindre mesure, les salariés de l’ensemble de la chaîne de sous-traitance. En ce qui concerne les deux premières catégories de salariés citées, l’État met en place un dispositif d’accompagnement spécifique au travers notamment du financement d’un congé ad hoc, d’une durée maximale de 30 mois, permettant de donner aux salariés concernés le temps nécessaire pour retrouver un emploi, sans obérer leurs droits aux allocations chômage et de bénéficier d’une cellule d’accompagnement au retour à l’emploi. Pour les salariés des sous-traitants, l’État financera une cellule d’accompagnement par anticipation à la perte d’emploi.
 
@@ -13191,7 +12835,6 @@ Le montant de la prime est fixé de manière forfaitaire par type de dépense é
 La loi du 17 août 2015 relative à la transition énergétique pour la croissance verte a instauré le chèque énergie. Il s’agit d’un titre spécial de paiement permettant aux ménages dont le revenu fiscal de référence est, compte tenu de la composition du ménage, inférieur à un plafond, d’acquitter notamment tout ou partie du montant des dépenses d’énergie relatives à leur logement.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le chèque énergie remplace depuis le 1er janvier 2018 les tarifs sociaux de l’électricité et du gaz (TPN et TSS). Sa gestion est confiée à l’Agence de Services et de Paiement (ASP), en application de l’article L. 124-1 du code de l’énergie.
 
@@ -13239,7 +12882,6 @@ La gestion des deux dispositifs est confiée à l'Agence de services et de paiem
 Les dépenses de cette action sont essentiellement des dépenses d’intervention (transferts aux ménages).
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 381 -->
 
 ### Prime à la conversion : 128 M€ en AE et en CP
 
@@ -13268,7 +12910,6 @@ Le bonus vélo a été également élargi aux vélos cargos acquis par des parti
 Des crédits à hauteur de 378 M€ sont prévus en 2022 sur le programme 174 pour financer le bonus écologique. Ils sont complétés par des moyens additionnels dans le cadre du plan de relance, précisés dans le projet annuel de performances de la mission dédiée.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 8,4 %
 
@@ -13306,7 +12947,6 @@ L’action finance enfin le paiement des contentieux dits sociaux de Charbonnage
 Les dépenses de l’action « Gestion économique et sociale de l’après-mines » regroupent la subvention pour charges de service public versée à l’ANGDM et une majorité de dépenses correspondant à des transferts aux ménages (prestations versées par l’ANGDM, par la CANSSM et par la Caisse nationale des industries électriques et gazières ainsi que le coût des contentieux), à l'exception de la ligne relative aux Mines de potasse d'Alsace (transferts aux entreprises).
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 383 -->
 
 ### PRESTATIONS SERVIES PAR L’ANGDM (12,2 M€ EN AE ET EN CP DE SUBVENTION POUR CHARGES DE SERVICE PUBLIC ET 250,5 M€ EN AE ET EN CP DE DÉPENSES D’INTERVENTION)
 
@@ -13341,7 +12981,6 @@ La mortalité des années 2020 et 2021, en raison de la pandémie de COVID-19, n
 Les dépenses d'intervention de l'Agence intègrent en 2022 2,7 M€ de crédits supplémentaires pour l'indemnisation des mineurs licenciés en 1948 et 1952 conformément à la décision n°2020-856 du Conseil constitutionnel relative au dispositif d'indemnisation des mineurs licenciés pour fait de grève en 1948 et 1952.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Concernant son budget de fonctionnement du programme 174, l’agence s’est engagée dans une politique de maîtrise de ses dépenses en recherchant des pistes d’économies. Elle poursuit ses efforts en la matière au travers du regroupement de ses implantations (passage de 46 sites en 2014, après intégration des sites liés aux dépenses d’action sanitaire et sociale, à 20 en 2019), de la renégociation de contrats ou de la passation de nouveaux marchés (téléphonie, impression, nettoyage, etc.), de la professionnalisation de la politique d’achat (audit de la fonction achat pour améliorer l’efficacité et la régularité des marchés et création d’un poste de responsable des marchés publics et des achats) et de la mise en place d’un contrôle de gestion et d’une organisation plus efficiente.
 
@@ -13366,7 +13005,6 @@ Chaque année, la CNIEG règle pour le compte de l'État les pensions fondées s
 En application du décret n°2004-1286 du 26 novembre 2004 autorisant le transfert à l’État par l'Entreprise minière et chimique de sa participation dans la société MDPA, ces dernières ont été directement rattachées à l’État, à compter du 1er janvier 2005. Jusqu’à fin 2008, les fonds alloués aux MDPA ont permis de financer les différents aspects (notamment environnementaux) de la gestion de l’après-mine dans le bassin potassique. Par décision du 9 décembre 2008, l’assemblée générale extraordinaire des actionnaires des MDPA a décidé de procéder, sur demande des administrations, à la dissolution de la société anonyme. La société MDPA est entrée en liquidation amiable à compter du 1er janvier 2009.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 385 -->
 
 Depuis cette date, les fonds alloués aux MDPA permettent de couvrir le coût de la structure de liquidation (charges de personnel et autres dépenses de fonctionnement), ainsi que le coût des travaux d’entretien des installations et bâtiments de surface d'une part, des installations souterraines d'autre part. Depuis 2013, le montant de ces fonds prend également en compte les dépenses supplémentaires liées à la réalisation programmée des travaux de fermeture définitive du site de stockage de Stocamine. Dans le domaine environnemental, les travaux de réhabilitation (en particulier traitement des terrils dissous) sont terminés, hors Stocamine. Les opérations de cession immobilière ont été achevées en 2014.
 
@@ -13391,7 +13029,6 @@ Cette étude réalisée par le groupement Antéa Group - Tractebel a évalué la
 - la réalisation, dans les temps, du confinement et des travaux annexes prévus par l’arrêté préfectoral demeure incontournable pour protéger la nappe d’Alsace sur le long terme
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’étude démontre que les conditions au déstockage complémentaire posées par la mission parlementaire de 2018 ne sont pas réunies. Les avantages potentiels d’un déstockage complémentaire des déchets encore accessibles sont très limités en regard des risques pour les travailleurs, et pour l’environnement pour le transport et le restockage.
 
@@ -13429,7 +13066,6 @@ Les objectifs de l’action sont organisés autour de cinq axes stratégiques af
 Concernant la sécurité et l’émission des véhicules, l’action recouvre l’élaboration des textes réglementaires relatifs aux véhicules et à leur immatriculation, l’encadrement des opérateurs du contrôle technique périodique et la fonction d’autorité compétente pour la délivrance des réceptions communautaires ou nationales des véhicules et de leurs équipements.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 387 -->
 
 La mise en œuvre de l’action mobilise la direction générale de l’énergie et du climat, en particulier le service Climat et efficacité énergétique, les DREAL, des établissements publics et opérateurs (CEREMA, ADEME et INERIS notamment) et les préfectures.
 
@@ -13470,7 +13106,6 @@ En matière d’adaptation aux effets du changement climatique, il s'agit en pre
 Cette ligne contribue au financement de la participation de la France aux travaux du sixième cycle du Groupe d'experts intergouvernemental sur l'évolution du climat (GIEC).
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Contrôle des certificats d’économie d’énergie (7,1 M€ en AE et en CP)
 
@@ -13499,7 +13134,6 @@ D’autres actions relatives à la qualité de l’air sont également financée
 - développement d’outils informatiques favorisant la mise à disposition des informations sur la qualité de l’air au niveau national, comme l’Inventaire national spatialisé des Émissions de polluants dans l’air (INS).. L’INS alimente notamment l’outil national Prev'Air, qui fournit des prévisions de qualité de l’air à l’échelle nationale et des simulations d’impact d’actions de réduction des Émissions sur la qualité de l’air. Les directives européennes sollicitent d’ailleurs l’utilisation de la modélisation comme technique complémentaire des mesures de la qualité de l’air. Des résultats d’inventaires d’Émissions et de modélisation de la qualité de l’air sont demandés chaque année.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 389 -->
 
 Les données de base de l’INS sont publiques.
 
@@ -13534,7 +13168,6 @@ Créé en 1991, le LCSQA est un groupement d'intérêt scientifique constitué d
 Le programme de travail annuel du LCSQA est fixé en cohérence avec les priorités du plan national de surveillance de la qualité de l’air et conformément au contrat de performance établi avec la DGEC.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 A ce titre, le LCSQA assure notamment les missions suivantes :
 
@@ -13569,7 +13202,6 @@ Cette ligne budgétaire permet également de financer les missions de la fédér
 Compte-tenu de la crise sanitaire, le modèle de financement tri-partite des AASQA (État, collectivités, entreprises) a été fragilisé, de nombreux dons de TGAP n'ayant pas pu être versés du fait des difficultés rencontrées par les entreprises dont l'apport représente 50% des ressources des associations. De plus, des besoins supplémentaires, en particulier d'investissement apparaissent, pour répondre à de nouveaux objectifs (surveillance de nouveaux polluants, par exemple). Les crédits exceptionnels de 2021 ont permis d’investir pour compléter la surveillance. Ces nouveaux appareils installés génèrent des frais de fonctionnement nouveaux qui seront financés en 2022 grâce un relèvement de la subvention  par rapport à celle qui était versée aux AASQA avant la crise sanitaire. Ces crédits supplémentaires permettront également de renforcer les AASQA situés en Corse et dans les DOM ainsi que quelques AASQA en métropole.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 391 -->
 
 ### ÉTUDES ET ESSAIS VÉHICULES : 0,58 M€ EN AE ET EN CP
 
@@ -13600,7 +13232,6 @@ A l’occasion de la nouvelle procédure de marché lancée en 2018 pour la pér
 En 2022, la France réalisera 200 prélèvements de supercarburant E5, 200 de SP95-E10 et 200 de gazole B7 en métropole dans des stations-services, également répartis en hiver et en été, ainsi qu’une quarantaine dans les DOM (20 SP95 et 20 de gazole), sans saisonnalité. Principalement en métropole, 80 prélèvements de superéthanol E85 et 10 prélèvements de gazole B10 seront réalisés en fonction de l’évolution des ventes. Près de 200 prélèvements sur les produits (carburants et combustibles) qui ne sont pas distribués en stations-service seront réalisés dans des dépôts en métropole et dans les DOM. Dans les dépôts de métropole délivrant du B10, les esters méthyliques d'acides gras (EMAG) dédiés au B10 seront prélevés, dans la limite de 8 prélèvements. De même 12 prélèvements de B100 seront réalisés en dépôt. Le choix des stations-service et des dépôts contrôlés est effectué par la DGEC, par tirage au sort chaque trimestre.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le coût moyen de prélèvement de carburants ou combustibles est de 210 € HT en métropole et 563 € HT dans les DOM. Le coût moyen des analyses effectuées pour un échantillon prélevé s’élève à 420 € HT pour les combustibles, à 464 € HT pour les essences et à 536 € HT pour le gazole.
 
@@ -13648,7 +13279,6 @@ Des efforts très importants de diminution des coûts ont été engagés notamme
 Ce budget couvre les besoins de formation métiers de la DGEC, tant pour les agents en administration centrale que pour les services déconcentrés qui interviennent sur tous les champs de compétences de la DGEC. Ces formations sont réalisées par des prestataires externes sur les thématiques suivantes : pétrole, gaz, nucléaire, énergie, climat, réseaux électriques et énergies marines.
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 393 -->
 
 Un marché de formation continue des agents du réseau des DREAL en charge des activités véhicules a également été passé avec l’École des Mines d’Alès, reconductible chaque année jusqu’en 2024.
 
@@ -13675,7 +13305,6 @@ Ce montant couvre notamment :
 L'action « Soutien » porte également potentiellement des dépenses substantielles liées à la liquidation d’astreintes dans le cadre de différents contentieux, notamment dans le domaine minier (hydrocarbures).
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -13714,7 +13343,6 @@ Pour l'INERIS, les transferts correspondent au financement d'Études sur la surv
 Les éléments relatifs à l'ANGDM, à l'ANDRA et au CITEPA sont détaillés dans la partie opérateur du PAP du programme 174.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 395 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -13755,7 +13383,6 @@ Le plafond d’emplois de l’ANDRA s’élève à 260 ETPT en PLF 2022, le sch�
 Le plafond d’emplois du CITEPA s’élève à 16 ETPT en PLF 2022 et le schéma d’emplois est nul.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -13792,7 +13419,6 @@ L’ANDRA intervient dans la mise en œuvre de l’action n°01 « Politique de
 L’ANDRA est placée sous la tutelle des ministères chargés de l'énergie, de l’environnement et de la recherche. Elle est liée à l’État par un contrat d’objectifs sur la période 2017-2021 qui définit des orientations et fixe des objectifs pour chacune de ses différentes missions, dans le cadre défini par les dispositions du chapitre II « Dispositions particulières à la gestion durable des matières et des déchets radioactifs » du titre IV « Déchets » du Livre V « Prévention des pollutions, des risques et des nuisances » de la partie législative du code de l’environnement.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2022 Énergie climat et après-mines OPÉRATEURS Programme n° 174 397 -->
 
 Ce contrat arrivant à son terme en 2021, le travail en vue de l’élaboration d’un nouveau contrat couvrant la période 2022-2026 a commencé dès le printemps 2021. La méthode d’élaboration de ce nouveau contrat s’appuie sur le retour d’expérience de l’exercice antérieur. Comme pour le contrat précédent, les priorités stratégiques qui seront assignées à l’établissement seront, pour l’essentiel, transverses à l’organisation managériale de l’ANDRA et conçues pour disposer d’une lisibilité au-delà de la période quinquennale du contrat. Elles seront issues d’une démarche de construction collective menée avec l’encadrement de l’agence et partagée en interne avec l’ensemble du personnel ainsi qu’enrichie d’une écoute des parties prenantes externes : producteurs, évaluateurs, partenaires,
 
@@ -13813,7 +13439,6 @@ Enfin, l’ANDRA poursuivra sa contribution aux projets européens de R&D, dont 
 L’ANDRA participera en tant qu’expert à l’instruction des dossiers déposés dans le cadre de l’appel à projets « solutions innovantes pour la gestion des matières et déchets radioactifs et la recherche d’alternatives au stockage géologique profond » opéré par Bpifrance et porté par les crédits du quatrième Programme d’Investissements d’Avenir (PIA).
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLF 2022 -->
 
 <!-- tableau id=p398-t150 pages=398 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13854,7 +13479,6 @@ Pour 2022, la subvention pour charge de service public de l’ANDRA est fixée �
 L'ANDRA fait l'objet d'un schéma d'emplois de -3 ETP en 2022. Son plaond d'emplois est également diminué de -20 ETPT dans le cadre d'un transfert d'effectifs au bénéfice des parcs nationaux, opérateur du programme 113.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2022 Énergie climat et après-mines OPÉRATEURS Programme n° 174 399 -->
 
 ### ANGDM - AGENCE NATIONALE POUR LA GARANTIE DES DROITS DES MINEURS
 
@@ -13881,7 +13505,6 @@ Pour l’exercice 2022, la subvention pour charges de service public s’établi
 Les dépenses d’investissement, partiellement couvertes par la subvention pour charge de service public, sont évaluées à 0,9 M€.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLF 2022 -->
 
 ### Participation de l’opérateur au plan de relance
 
@@ -13926,7 +13549,6 @@ Le schéma d’emplois de l’ANGDM est de -3 ETP pour 2022, ramenant le plafond
 Créé en 1961, le Centre interprofessionnel technique d’Études de la pollution atmosphérique (CITEPA) est une association à but non lucratif (loi 1901), organisme de référence au niveau national en matière de pollution atmosphérique. Le CITEPA identifie, analyse et diffuse des informations sur la pollution atmosphérique, Émissions de polluants et de gaz à effet de serre (GES), en France et à l’international. Le CITEPA s'attache à produire des données descriptives, chiffrées, neutres et objectives. Le CITEPA est ainsi une charnière entre l’État, ses administrations et le secteur privé, et qui rassemble plus de 85 adhérents (industriels, fédérations et syndicats professionnels, producteurs et distributeurs d'énergie, constructeurs automobiles, éco-industries, bureaux d'Études, organismes de recherche, associations de mesures de la qualité de l'air (AASQA) et laboratoires de mesure). Son statut associatif confère au CITEPA un cadre juridique non lucratif.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2022 Énergie climat et après-mines OPÉRATEURS Programme n° 174 401 -->
 
 Le CITEPA remplit, à la demande du ministère chargé de l’environnement, la fonction de centre national de référence des Émissions dans l'air en application de l'arrêté du 24 août 2011 relatif au système national d'inventaires d'Émissions et de bilans dans l'atmosphère (SNIEBA) pour mettre en œuvre certaines dispositions issues du code de l’environnement notamment au chapitre IX Effet de serre du titre II Air et atmosphère du livre II Milieux physiques de la partie législative du code de l’environnement. À ce titre, le CITEPA détermine régulièrement les quantités de polluants et de gaz à effet de serre rejetées dans l'atmosphère provenant de différentes sources prolongeant et confirmant ainsi une compétence et une expérience acquises depuis le milieu des années 1960. Il a notamment développé dans les années 1980 et 1990 une méthodologie de réalisation de ces inventaires (CORINAIR), reconnue et utilisée au niveau de l’Europe entière. L’activité du CITEPA en matière d’inventaires d’Émissions revêt un intérêt particulièrement important dans la mesure où elle constitue l'un des éléments indispensables au regard des engagements souscrits par la France (Kyoto, Göteborg, directives européennes sur les plafonds d’Émissions de polluants, grandes installations de combustion, etc.). La production des inventaires d'Émissions, la réalisation d’activités associées (audits des Nations Unies, audits des Parties tierces, cohérence avec les autres instruments de la politique environnementale telles que projections, mécanismes de marché quotas CO2, projets domestiques, etc.), sont des actions essentielles pour que la France respecte ses diverses obligations.
 
@@ -13947,7 +13569,6 @@ L’année 2022 sera marquée par le lancement d’une nouvelle Convention Pluri
 Le CITEPA ne porte pas d'actions du plan de relance.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLF 2022 -->
 
 <!-- tableau id=p402-t150 pages=402 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13996,7 +13617,6 @@ Le schéma d'emplois retenu en PLF 2022 est nul.
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Service public de l'énergie Programme n° 345 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -14027,7 +13647,6 @@ Depuis 2021, le périmètre du programme 345 regroupe l’ensemble des dépenses
 - enfin, le financement du chèque énergie, qui a remplacé depuis le 1er janvier 2018 sur l’ensemble du territoire les anciens tarifs sociaux de l’énergie, a été transféré en 2020 sur le programme 174 « Énergie, climat et après-mines ». Cependant, le programme 345 continue de financer les compensations de charges de service public de l’énergie, évaluées par la Commission de régulation de l’énergie, des entreprises des secteurs de l’électricité et du gaz concernant la protection des consommateurs en situation de précarité énergétique.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Service public de l'énergie Programme n° 345 405 -->
 
 Le programme 345 assure ainsi depuis 2021 le financement de cinq grandes missions de service public de l’énergie :
 
@@ -14054,7 +13673,6 @@ La péréquation tarifaire permet aux consommateurs des zones non interconnecté
 La cogénération au gaz naturel, qui consiste en la production simultanée d’électricité et de chaleur, fait l'objet en France de dispositifs de soutien depuis la fin des années 1990. Les installations présentent ainsi de meilleurs rendements énergétiques que les centrales électriques classiques (environ 80-90 % contre 50-55 % pour les centrales à cycle combiné au gaz (CCG), 35-40 % pour les centrales au charbon et 30-35 % pour les centrales au fioul) et contribuent de ce fait à l’amélioration de l’efficacité énergétique et à la réduction de la consommation d’énergie primaire. Cependant, afin de répondre à l’urgence climatique, il est nécessaire de limiter au maximum l’utilisation de combustibles fossiles, dont le gaz naturel fait partie. Ainsi, la programmation pluriannuelle de l’énergie, adoptée en avril 2020, prévoit la fin du soutien à cette filière, en cohérence avec l’objectif de neutralité climatique que la France s’est fixée à l’horizon 2050. Il n'est donc plus conclu de nouveaux contrats de soutien à cette technologie.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Service public de l'énergie Programme n° 345 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Le soutien du développement des effacements de consommation vise à disposer de moyens de flexibilité efficaces et respectueux de l’environnement pour répondre notamment à la pointe de consommation constatée en hiver, en évitant la construction de moyens de pointe émetteurs de CO 2. En outre, ils contribuent à la transition énergétique et accompagnent le développement des énergies renouvelables en apportant une réponse structurelle à l’enjeu croissant de l’intermittence de la production électrique en France et en Europe. Enfin, ils peuvent permettre des économies d’énergie qui se traduisent par des baisses de factures, notamment pour les ménages.
 
@@ -14074,7 +13692,6 @@ Enfin, les dispositions sociales pour les consommateurs mettent en œuvre des pr
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Service public de l'énergie Programme n° 345 407 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -14117,7 +13734,6 @@ Pour compléter l’information fournie par l’indicateur 1.1, le tableau ci-de
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Service public de l'énergie Programme n° 345 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Les prévisions 2021 et 2022 de la puissance installée des parcs éolien terrestre, photovoltaïque et éolien en mer se fondent sur les données internes de la direction générale de l’énergie et du climat utilisées pour l’élaboration et le suivi des programmations pluriannuelles de l’énergie (PPE).
 
@@ -14152,7 +13768,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 [^1]: [1] En raison de leur faible coût marginal de production, les énergies renouvelables électriques sont en effet appelées prioritairement sur le marché de l’électricité par rapport aux énergies thermiques et nucléaire.
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 409 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -14190,7 +13805,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Service public de l'énergie Programme n° 345 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p410-t136 pages=410 -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -14224,7 +13838,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 411 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -14258,7 +13871,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Service public de l'énergie Programme n° 345 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p412-t136 pages=412 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -14290,7 +13902,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 413 -->
 
 <!-- tableau id=p413-t226 pages=413 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -14303,7 +13914,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -14341,7 +13951,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 415 -->
 
 ### Crédits inscrits sur le programme 345 pour l’année 2022
 
@@ -14366,7 +13975,6 @@ Au titre de 2022, le soutien aux énergies renouvelables électriques en métrop
 La production prévisionnelle des énergies renouvelables électriques soutenues en métropole s’élève à 70,5 TWh en 2022, contre 65,1 TWh en 2021 et une production constatée de 64,5 TWh en 2020. Les installations de cogénération devraient quant à elles produire 5,5 TWh en 2022, soit une baisse par rapport à celle prévue en 2021 (6,4 TWh) et celle constatée en 2020 (7,2 TWh). Enfin, les prévisions d’injection de biométhane sur l’année 2022 s’élèvent à 8,5 TWh, contre 4,8 TWh prévus pour l’année 2021 et 2,2 TWh injectés au cours de l’année 2020.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p416-t152 pages=416 -->
 - **Titre** : Les volumes d’énergie soutenus et les coûts moyens de soutien sont détaillés par technologie dans le tableau ci-dessous.
@@ -14401,7 +14009,6 @@ Engagements passés pris au 31 décembre 2020
 Dans son troisième rapport annuel, publié début septembre 20212, le comité évalue le coût total des engagements pris par l’État entre le début des années 2000 et fin 2020 en matière de soutien aux énergies renouvelables et à la cogénération au gaz naturel en métropole continentale, et financés au titre des charges de service public de l’énergie, entre 153 et 172 Md€, en fonction des scénarios retenus pour l’évolution du prix de marché de l’électricité. Sur ces montants, le soutien à la production d’électricité (énergies renouvelables et cogénération au gaz naturel) représente entre 142 et 159 Md€ d’engagements à fin 2020, soit près de 92 % du total, principalement au titre des filières suivantes : le photovoltaïque pré-moratoire (environ 40 Md€), l’éolien terrestre (entre 32 et 39 Md€), l’éolien en mer (entre 23 et 27 Md€) et le photovoltaïque post-moratoire (entre 20 et 24 Md€). Le soutien à la production de biométhane représente de son côté 11 à 13 Md€ d’engagements à fin 2020, soit environ 8 % du total. Ce montant est en forte progression par rapport aux engagements à fin 2019, la perspective d’une révision des conditions de soutien du biométhane ayant favorisé une très forte accélération des signatures de contrats en 2019 et- 2020, avant la publication du nouvel arrêté tarifaire le 24 novembre 2020.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 417 -->
 
 Sur ces montants, le comité estime que les engagements pris au cours de la seule année 2020 s’élèvent à entre 7,4 et 10,3 Md€, dont 3,9 à 6,4 Md€ pour le soutien à la production d’électricité et 3,5 à 3,9 Md€ pour le soutien à la production de biométhane.
 
@@ -14434,7 +14041,6 @@ Les restes à payer au titre des engagements pris avant fin 2020 se traduisent p
 - décroîtront moins fortement entre 2033 et 2037, année après laquelle les charges annuelles diminueront sous l’effet de l’arrivée à échéance des contrat de l’éolien en mer, qui en régime permanent, auront représenté de l’ordre de 1,4 Md€ par an.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Source : rapport du Comité de gestion des charges de service public de l’énergie sur l’exercice 2020 (p.35) Chronique prospective à horizon 2047 des charges correspondantes aux restes à payer pour les engagements pris jusqu’à fin 2020 pour les deux scénarios de prix de marché (56 €/MWh et de 42 €/MWh en 2028) (élaboré sur la base de données CRE et MTE/DGEC)
 
@@ -14462,7 +14068,6 @@ Ces engagements sont en léger retrait par rapport à l’année 2020, principal
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 419 -->
 
 Pour rappel, les engagements dépendent à la fois du volume soutenu et du niveau de rémunération offert par le soutien, et peuvent donc être négatifs lorsque ce dernier est inférieur aux perspectives prévisionnelles de prix de marché de l’énergie. À titre d’illustration, l’hypothèse retenue d’un tarif d’achat de 44 €/MWh pour le parc éolien en mer au large de la Normandie (AO4) qui doit être attribué en 2022, au niveau du prix du lauréat du parc de Dunkerque (AO3), conduit à des engagements prévisionnels légèrement négatifs (- 0,1 Md€) dans le scénario bas (prix de marché de 56 €/MWh en 2028) et positifs (1,4 Md€) dans le scénario haut (prix de marché de 42 €/MWh en 2028).
 
@@ -14495,7 +14100,6 @@ Aucune évolution de la maquette du programme 345 n’est prévue en 2022.
 [^3]: [3] https://www.ecologie.gouv.fr/sites/default/files/Avis-CGCSPE-PPE2019.pdf
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -14529,7 +14133,6 @@ Aucune évolution de la maquette du programme 345 n’est prévue en 2022.
 Depuis le 1er janvier 2021, le programme 345 ne porte que des dépenses qui s’exécutent en autorisations d’engagement et crédits de paiement égaux. Les restes à payer éventuels ont été transférés sur le programme 174 dans le cadre de l’évolution de la maquette en 2021.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 421 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -14563,7 +14166,6 @@ Ces crédits se répartissent entre les principales filières suivantes, qui fon
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Sous-action
 
@@ -14596,7 +14198,6 @@ Sur la base des évaluations de la Commission de régulation de l’énergie, co
 La puissance du parc solaire photovoltaïque atteint 10,9 GW, fin décembre 2020. La programmation pluriannuelle de l’énergie fixe un objectif de 20,1 GW en 2023 et une fourchette comprise entre 35,1 et 44 GW en 2028.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 423 -->
 
 En 2022, la programmation pluriannuelle de l’énergie prévoit l’attribution d’appels d’offres à hauteur 1850 MW pour le photovoltaïque au sol, 900 MW pour le photovoltaïque sur bâtiment, 140 MW pour le photovoltaïque innovant et 150 MW pour les installations photovoltaïque en autoconsommation. Un volume de 750 MW par arrêté tarifaire pour les projets photovoltaïques de moins de 500 kW est également attendu.
 
@@ -14623,7 +14224,6 @@ Pour l’hydroélectricité, un appel d’offres de 35 MW a été ouvert en 2020
 Selon la délibération de la Commission de régulation de l’énergie du 15 juillet 2021, au périmètre des charges supportées par EDF,  « le parc hydraulique soutenu représentera une puissance installée de 2 GW fin 2022 (+ 24 MW par rapport à 2020, soit + 1 %). La production reste stable à 6,1 TWh. En revanche, la puissance installée soutenue est en baisse par rapport à 2021 (- 12 MW), l’arrivée à échéance de contrats anciens n’étant pas compensée par la prise d’effet des nouveaux contrats. La filière incinération d’ordures ménagères décroît continûment (- 43 MW entre 2020 et 2022, pour une puissance de 192 MW fin 2022) en raison de l’arrivée à échéance des contrats et de l’absence de mécanisme de soutien pour porter de nouvelles installations. L’énergie produite soutenue suit la même tendance et s’élève à 1,4 TWh en 2022. Les autres filières (gaz de mines, géothermie, etc.) sont plus marginales et représentent une production de 718 GWh en 2022. La filière géothermie se développe sous complément de rémunération et devrait représenter fin 2022 une puissance de 32 MW et produire 229 GWh. »
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Sur la base des évaluations de la Commission de régulation de l’énergie, corrigées des perspectives les plus récentes de prix de marché de l’énergie, des crédits à hauteur de 194,2 M€ sont inscrits sur la sous-action « Autres énergies » en 2022.
 
@@ -14661,7 +14261,6 @@ Au 31 décembre 2020, 214 installations produisent du biométhane valorisé par 
 La programmation pluriannuelle de l’énergie fixe un objectif de 6 TWh PCS/an en 2023 et une fourchette comprise entre 14 et 22 TWh PCS/an en 2028.
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 425 -->
 
 En 2022, la programmation pluriannuelle de l’énergie prévoit la contractualisation de 800 GWh PCS/an de capacité de production en guichet ouvert dans le cadre du dispositif d’obligation d’achat à un tarif réglementé. Elle prévoit également l’organisation de deux appels d’offres pour la contractualisation cumulée de 700 GWh PCS/an de capacité de production.
 
@@ -14691,7 +14290,6 @@ Les crédits de l’action 11 « Soutien dans les zones non interconnectées au
 [^1]: [1] Les volumes d'énergie sont exprimés en pouvoir calorifique supérieur (PCS).
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Il en résulte pour les opérateurs historiques, EDF Systèmes énergétiques insulaires (EDF SEI), Electricité de Mayotte (EDM) et Eau et Electricité de Wallis-et-Futuna (EEWF), des surcoûts qui font l’objet d’une compensation par l’État.
 
@@ -14724,7 +14322,6 @@ Ces programmations visent à atteindre deux objectifs ambitieux fixés par la lo
 L’accompagnement de la transition énergétique des zones non interconnectées prend principalement la forme de contrats d’obligation d’achat ou de contrats de gré à gré pour le développement des énergies renouvelables et d’actions de maîtrise de la demande d’énergie (MDE).
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 427 -->
 
 Plus précisément, la sous-action « Soutien à la transition énergétique dans les ZNI » couvre :
 
@@ -14770,7 +14367,6 @@ La cogénération désigne le processus de production simultanée de chaleur et 
 Cette action assure la compensation des coûts supportés par les acheteurs obligés (EDF, entreprises locales de distribution) dans le cadre de la mise en œuvre des dispositifs de soutien à la cogénération au gaz naturel, tels que les contrats d’obligation d’achat ou de complément de rémunération. Ce soutien concerne les installations de moins de 12 MW, le dispositif transitoire de rémunération de la disponibilité des capacités de production des installations de plus de 12 MW prévu par la loi n° 2013-619 du 16 juillet 2013 ayant pris fin au 31 décembre 2016.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Conformément à la nouvelle programmation pluriannuelle de l’énergie publiée en avril 2020, le dispositif de soutien à la cogénération a été abrogé le 21 août 2020. Les contrats en cours ne seront pas impactés et les surcoûts qui en résultent continueront à être compensés.
 
@@ -14818,7 +14414,6 @@ Cette dépense correspond au financement des appels d’offres prévus par l’a
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 429 -->
 
 ### Sous-action
 
@@ -14858,7 +14453,6 @@ Les opérateurs peuvent bénéficier de la prise en charge d’une partie de leu
 Les charges prévisionnelles au titre de 2022 évaluées par la Commission de régulation de l’énergie pour les contributions aux fonds de solidarité logement s’élèvent à 24,1 M€.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Sous-action
 
@@ -14896,7 +14490,6 @@ Ce montant compense trois dispositifs sociaux :
 Cette action assure le financement de frais divers associés aux missions de service public de l’énergie. Ces frais, détaillés ci-dessous, représentent des dépenses totales évaluées à 117,4 M€ en 2022.
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 431 -->
 
 <!-- tableau id=p431-t150 pages=431 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14927,7 +14520,6 @@ Enfin, la sous-action couvre, pour une part marginale, les défauts de recouvrem
 Le montant total de cette sous-action représente 117,0 M€ en 2022.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Sous-action
 
@@ -14960,7 +14552,6 @@ Ces nouvelles dispositions n'engendrent en principe pas de dépenses nouvelles p
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -14991,7 +14582,6 @@ Cette revue des missions s’accompagne de gestes forts en direction du personne
 Le programme porte également le financement des activités « transverses » de fonctionnement et d’investissement nécessaires à la mise en œuvre des politiques du pôle ministériel (action 7), les moyens de fonctionnement des directions régionales et départementales étant désormais intégrés au programme 354 « Administration territoriale de l’État ». Ce budget est principalement marqué en 2022, par la priorisation de l’adaptation numérique du pôle ministériel, en conséquence de la crise sanitaire, avec une stratégie forte d’accélération de la modernisation de l’environnement de travail numérique (équipement des agents en moyens mobiles et sécurisés, dimensionnement des réseaux, accessibilité à distance des applicatifs et outils numériques), tout en assurant la mise en œuvre de la doctrine cloud de l’État et des actions suivies par le Gouvernement comme la dématérialisation des procédures, la sobriété numérique et l’ouverture des données publiques.
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION STRATÉGIQUE mobilité durables Programme n° 217 435 -->
 
 En matière de performance, le programme poursuit les priorités suivantes :
 
@@ -15020,7 +14610,6 @@ En matière de performance, le programme poursuit les priorités suivantes :
 ### INDICATEUR 2.2 Taux d'emploi des travailleurs handicapés au sein du pôle ministériel
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -15055,7 +14644,6 @@ Ces actions de sensibilisation et de mobilisation des agents portent sur :
 - l’incitation à réduire l’empreinte numérique avec un accompagnement des agents.
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 437 -->
 
 Concernant le fonctionnement des services, les actions de long cours déjà entamées les années précédentes seront poursuivies et renforcées :
 
@@ -15122,7 +14710,6 @@ Au dénominateur :  valeur minimale entre le nombre d’effectifs physiques comp
 - Nombre de postes de travail : les structures recensent en fin d’année le nombre d’ordinateurs fixes et portables en service, qui constitue par convention le nombre de postes de travail (physiques). Plus précisément, pour tenir compte des éventuelles évolutions entre deux années, le nombre de postes bureautiques est la moyenne des nombres de postes bureautiques au 31/12/N-1 et au 31/12/N. À noter que, par convention, un poste physique partiellement affecté à autre chose que de la bureautique est pris en compte. Les postes physiques en location sont inclus, de même que les postes affectés à des vacataires. Enfin, les postes qui ne sont pas affectés à l’usage individuel (équipement des salles de formation, des prestataires ou autres intervenants extérieurs, ou bien encore pour des positions d’accueil ou des positions techniques de supervision et de contrôle) sont également pris en compte.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Nota bene :
 
@@ -15180,7 +14767,6 @@ Source des données  :
 - les données relatives aux surfaces et aux postes de travail sont extraites de tableaux de suivi sous tableur bureautique renseignés par les services.
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 439 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -15237,7 +14823,6 @@ Les données nécessaires au calcul de l’indicateur sont extraites de l’appl
 Les objectifs ne sont pas encore fixés par la direction des achats de l'État (DAE). Ils seront communiqués ultérieurement.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Prévision révisée 2022 (PLF 2022) :
 
@@ -15286,7 +14871,6 @@ Source des données  :
 - au dénominateur : les données sont issues d’ODE (Observatoire des rémunérations) pour le décompte des emplois réalisés au périmètre ministériel de gestion (en ETPT), et enrichis à partir de SALSA pour divers sous-ensembles.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 441 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -15341,7 +14925,6 @@ Il est proposé de maintenir la même performance qu’en 2020. En effet, l’an
 Il est proposé de maintenir les mêmes performances pour les années 2022 et 2023 à savoir 8,37 %. Il est en effet prévisible que les recrutements continuent d’être perturbés par la crise sanitaire.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -15370,7 +14953,6 @@ Il est proposé de maintenir les mêmes performances pour les années 2022 et 20
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 443 -->
 
 <!-- tableau id=p443-t136 pages=443 -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -15395,7 +14977,6 @@ Il est proposé de maintenir les mêmes performances pour les années 2022 et 20
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -15420,7 +15001,6 @@ Il est proposé de maintenir les mêmes performances pour les années 2022 et 20
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 445 -->
 
 <!-- tableau id=p445-t136 pages=445 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -15443,7 +15023,6 @@ Il est proposé de maintenir les mêmes performances pour les années 2022 et 20
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p446-t226 pages=446 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -15465,7 +15044,6 @@ Il est proposé de maintenir les mêmes performances pour les années 2022 et 20
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 447 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -15502,7 +15080,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -15531,7 +15108,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 449 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -15581,7 +15157,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -15626,7 +15201,6 @@ Dans le détail, le plafond d’emplois du programme 217 est construit comme sui
 Le schéma d'emplois arrêté en LFI 2021 à - 780 ETP produit un effet en 2022 estimé à -  206 ETPT après prise en compte des hypothèses de flux et des dates moyennes d'entrée et de sortie.
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 451 -->
 
 #### 2- Effet année courante (EAC) du schéma d'emplois 2022 :
 
@@ -15663,7 +15237,6 @@ Le schéma d'emplois 2022 est fixé à - 226 ETP. Après prise en compte des hyp
 - le transfert de crédits d'action sociale depuis l'action 7 à destination du programme 354 "Administration générale et territoriale de l'État" correspond à la restauration collective des agents du pôle ministériel en poste dans les directions départementales interministérielles et à l'action sociale des agents transférés dans le cadre de la mise en place des secrétariats généraux communs.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### 4- Effet des mesures antérieures de décentralisation sur le PAE ministériel :
 
@@ -15712,7 +15285,6 @@ En 2022, il est prévu 2 811 entrées dont 1 686 recrutements externes ou «
 937 entrées sont prévues pour la catégorie C à la date moyenne du 07/07/2022,
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 453 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -15752,7 +15324,6 @@ Les services départementaux  comprennent : les effectifs des directions dépa
 Les opérateurs comprennent : les doctorants de l’École nationale des travaux publics de l’État (ENTPE) et de l’École nationale des ponts et chaussées (ENPC).
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les autres services ou entités comprennent : les effectifs des cabinets ministériels ;les effectifs de certaines écoles, soit les élèves et personnels supportés par le budget général pour l’École nationale des techniciens de l’équipement (ENTE) et uniquement les élèves pour l'ENPC et l'ENTPE ; la Commission nationale de débat public (CNDP) ; l'Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) ; la Commission de régulation de l’énergie (CRE) ; les effectifs ministériels des services de l’État en collectivités d'outre-mer, les services techniques centraux et services particuliers (Armement phares et balises, École nationale de sécurité et d’administration de la mer (ENSAM), etc.) ainsi que des services à compétence nationale (Centre ministériel de valorisation des ressources humaines (CMVRH), etc.) ; inspecteurs des missions d’inspection générale territoriales ; les effectifs mis à disposition des collectivités territoriales (action 22).
 
@@ -15789,7 +15360,6 @@ Le ministère a prévu de recruter 470 apprentis pour l’année scolaire 2021-2
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance » .
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 455 -->
 
 <!-- tableau id=p455-t136 pages=455 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -15855,7 +15425,6 @@ Les prestations sociales et allocations diverses comprennent un montant de 7,2 M
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les mesures du rendez-vous salarial 2020 impactent le socle d’exécution 2021 retraité. Ces mesures concernent la mise en place d'un référentiel de rémunération des médecins du travail, la convergence indemnitaire au sein de la filière sociale et la convergence indemnitaire entre les services déconcentrés en Île-de-France et l'administration centrale.
 
@@ -15872,7 +15441,6 @@ La rubrique « prestations sociales » comprend un montant de 7,2 M€ du remb
 FONDS DE CONCOURS : En application de l'article 10-III de la loi n° 2009-1291 du 26 octobre 2009 relative au transfert aux départements des parcs de l'équipement et à l'évolution de la situation des ouvriers des parcs et ateliers, les collectivités territoriales remboursent à l'État les charges de personnel des ouvriers des parcs et ateliers (OPA) mis à leur disposition dans le cadre de ce transfert. Ces sommes sont remboursées sous forme de fonds de concours et rattachées aux crédits de personnel du programme 217. Pour 2022, le montant de ces fonds de concours a vocation à diminuer en raison du dispositif permettant aux OPA d’intégrer la fonction publique territoriale dont les effets sont intervenus depuis le 1er janvier 2015. A compter du 1er janvier 2022, moins de 230 OPA resteront mis à disposition des collectivités territoriales. Ils feront l’objet d’un remboursement de leur masse salariale à hauteur de 9,35 M€.
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 457 -->
 
 <!-- tableau id=p457-t176 pages=457 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -15926,7 +15494,6 @@ L'enveloppe catégorielle prise en compte dans le plafond de crédits du minist�
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les dépenses d’action sociale sont détaillées au sein de l’action 7 « Pilotage, support, audit et évaluations » du programme.
 
@@ -15941,7 +15508,6 @@ L'indicateur relatif au ratio d'efficience de la fonction immobilière est prés
 L'indicateur relatif au ratio d'efficience de la fonction bureautique est présenté dans la partie objectifs et indicateurs de performance.
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 459 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -15982,7 +15548,6 @@ La signature des contrats a été réalisée le 30 septembre 2014, avec la soci�
 Le coût global du contrat sur l’ensemble de la période est de 352,42 M€.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p460-t141 pages=460 lignes=AE|CP -->
 - **Unité** : (en millions d'euros)
@@ -16020,7 +15585,6 @@ Le coût global du contrat sur l’ensemble de la période est de 352,42 M€.
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 461 -->
 
 La majeure partie des restes à payer relève des engagements établis sur près de vingt ans au titre du bail emphytéotique pour la rénovation de l’Arche, signé en septembre 2014, et de la conclusion d’un crédit-bail pour l’achat de la Tour Séquoia, en juin 2015. Le montant des engagements non couverts diminue donc chaque année. Cette diminution est accentuée en 2021 par la déduction des montants prévus dans le cadre du "débouclage" du crédit-bail pour l’achat de la Tour Séquoia (16,9 M€) et par le dédit actualisé du bail emphytéotique administratif de la Grande Arche (13, 7M€)
 
@@ -16029,7 +15593,6 @@ L'évaluation des restes à payer à couvrir au 31/12/2021 s'élève à 634,4 M�
 L’échéancier ci-dessus précise le rythme de mobilisation des CP nécessaires à la couverture de ces engagements.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -16081,7 +15644,6 @@ Les effectifs de l’administration centrale regroupent principalement les perso
 Les effectifs des services déconcentrés regroupent principalement les agents en poste dans les secrétariats généraux des directions régionales de l'environnement, de l'aménagement et du logement (DREAL), les effectifs présents dans les secrétariats généraux des directions départementales interministérielles étant transférés au ministère de l'intérieur.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 463 -->
 
 <!-- tableau id=p463-t160 pages=463 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16135,7 +15697,6 @@ Cette sous-action permet également d’assurer les frais liés la défense des 
 Enfin, le poste « Autres contentieux » couvre quatre domaines : le remboursement au Fonds d'indemnisation des victimes de l'amiante des indemnisations versées aux agents des ministères ou à leurs ayant-droits; le contentieux de la fonction publique ; certains contentieux de l'ingénierie publique et les frais de justice mis à la charge de l’État par les juridictions administratives (article L. 761-1 du code de justice administrative) et les intérêts assortissant les condamnations (articles 1153 et 1154 du code civil).
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### SOUS-ACTION 2 « FONCTIONNEMENT DE L'ADMINISTRATION CENTRALE ET DES SERVICES RATTACHÉS » (18 239 735 € en AE et 18 070 341 € en CP)
 
@@ -16179,7 +15740,6 @@ Cette sous-action revêt une double finalité :
 - piloter la politique patrimoniale et immobilière des ministères, en partenariat avec la direction de l’immobilier de l’État (DIE).
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 465 -->
 
 \2. Fournir aux services des conditions de travail satisfaisantes dans des implantations immobilières rationalisées, en les faisant bénéficier de l’ensemble des services d’utilité collective nécessaires à leur activité dans un environnement de travail conforme aux niveaux de service attendus en optimisant les surfaces allouées en application des objectifs fixés par la politique immobilière de l’État.
 
@@ -16220,7 +15780,6 @@ Les projets de transformation numérique doivent être centrés sur les utilisat
 La priorité est donnée à la dématérialisation et à la simplification des procédures administratives conformément à l’objectif gouvernemental de dématérialisation de l’ensemble des démarches à l’horizon 2022.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le déclenchement des plans de continuité d’activité ministériels dû à la crise sanitaire de la Covid-19 a fortement augmenté la dotation de cette sous-action en 2021. Des investissements complémentaires sont nécessaires pour mieux équiper les agents permettant le travail à distance et pour améliorer la disponibilité des services de télécommunications. Les charges d’administration des parcs d’ordinateurs et de téléphone portables sont également plus importantes. Pour 2022, le service du numérique (SNUM) bénéficiera d'une augmentation de 10 M€ en AE=CP.
 
@@ -16282,7 +15841,6 @@ Le tableau suivant présente le détail des dépenses à la maille fine de l’a
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 467 -->
 
 L'activité « domaine d’échanges » regroupe des produits et services au cœur de la transformation numérique comme la messagerie, le travail collaboratif. Avec le développement du travail à distance, un renouvellement substantiel des outils est nécessaire pour mettre en place un environnement numérique adapté aux enjeux des années à venir.
 
@@ -16307,7 +15865,6 @@ Ils s'inscrivent par ailleurs dans le cadre des actions interministérielles de 
 Cette sous-action permet le financement des politiques de ressources humaines, dans un contexte de réformes lourdes, concernant non seulement la formation initiale et continue, le recrutement et l’affectation des agents, le conseil aux services et aux agents, la gestion des cadres dirigeants et des personnels d’encadrement, la gestion des carrières, la gestion des filières, l’organisation du travail, l’accompagnement des agents concernés par les restructurations de service, le dialogue social mais également l’action sociale et la prévention des risques professionnels. Elle contribue aux objectifs fixés en matière de responsabilité sociale du ministère de la transition écologique (MTE), du ministère de la cohésion des territoires et des relations avec les collectivités territoriales (MCTRCT) et du ministère de la mer (MMer), notamment dans l’emploi des travailleurs handicapés.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le tableau suivant présente le détail des dépenses à la maille de l’activité :
 
@@ -16355,7 +15912,6 @@ Les prestations d'action sociale et comités locaux d'action sociale (CLAS) reg
 - aux logements des agents ;
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 469 -->
 
 - aux crédits d’initiative locale (CIL), qui permettent la réalisation d’actions de nature collective, s’adressantà l’ensemble des bénéficiaires de l’action sociale sans condition de ressources. Ces crédits déployés par les CLAS sont un facteur important de développement du lien social au sein des différentes communautés de travail. Ils financent notamment les actions d'information menées par les CLAS en faveur des agents actifs, des retraités, et de leurs ayants-droit, sur des thèmes tels que les relations familiales, la santé (hors santé au travail et prévention des risques psychosociaux), le handicap (hors actions financées par le FIPHFP), la préparation à la retraite (hors information à caractère réglementaire) ou sur les loisirs ;
 
@@ -16390,7 +15946,6 @@ Dans le domaine des relations multilatérales, les crédits de fonctionnement se
 Les crédits demandés sont destinés à gérer les relations bilatérales avec tous les pays (hors UE/EEE/AELE, Royaume-Uni et pays candidats à l'adhésion), à assurer l'accueil de délégations étrangères en France et à améliorer la connaissance de l'environnement international du pôle ministériel.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dans le domaine communautaire, il s'agit de financer :
 
@@ -16451,7 +16006,6 @@ Le tableau suivant présente le détail des dépenses à la maille fine de l’a
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 471 -->
 
 ### SOUS-ACTION 7 « FONCTIONNEMENT COURANT DU CGEDD » ( 697 101 € en AE et en CP)
 
@@ -16507,7 +16061,6 @@ Ces personnels sont répartis de façon analytique selon les différentes action
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 0,0 %
 
@@ -16558,7 +16111,6 @@ En 2022, les 2 668 ETPT (897 A, 1064 B et 707 C) œuvrant à la mise en œuvre d
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 473 -->
 
 ### ACTION 9,3 %
 
@@ -16613,7 +16165,6 @@ Ils sont, pour la grande majorité d’entre eux, affectés au sein des services
 L’action comprend également les personnels qui, en administration centrale contribuent à l’élaboration et à la mise en œuvre de ces politiques.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Pour 2022, les personnels œuvrant pour les politiques du programme représentent un total de 9 205 ETPT ( 2 547 A, 4 845 B et 1 813 C).
 
@@ -16672,7 +16223,6 @@ Pour 2022, les personnels œuvrant pour les politiques du programme représenten
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 475 -->
 
 ### ACTION 0,4 %
 
@@ -16708,7 +16258,6 @@ L' « effet décentralisation » sur le plafond autorisé d’emplois (PAE), c'e
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 2,1 %
 
@@ -16759,7 +16308,6 @@ Par ailleurs, la CNDP gère une liste nationale de garants de la concertation (a
 Lorsqu’elle désigne un garant, la CNDP en assure l’indemnisation et le défraiement.
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 477 -->
 
 La CNDP mène une activité de conseil auprès des maîtres d’ouvrage et des autorités publiques sur toute question relative à la participation du public tout au long de l'élaboration d'un plan, programme ou projet. Elle peut émettre tous avis et recommandations à caractère général ou méthodologique de nature à favoriser et développer la participation du public.
 
@@ -16803,7 +16351,6 @@ L’Autorité de contrôle des nuisances aéroportuaires (ACNUSA) a été créé
 L’ACNUSA comprend un président et 9 membres. Leur mandat est de six ans, non révocable, non renouvelable. Son président est ordonnateur des dépenses.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’Autorité est dotée d’un pouvoir de sanction à l’encontre des personnes morales et/ou physiques ne respectant pas les règles de protection environnementales sur et autour des aéroports. Les poursuites sont engagées par les agents de l’État assermentés à cet effet (police de l’environnement).
 
@@ -16838,7 +16385,6 @@ La communication - documentation est un poste important, programmé à hauteur d
 Les dépenses pour contentieux (frais de justice et assistance juridique) restent élevées après la censure par le Conseil constitutionnel de certaines dispositions du code des transports relatives à la procédure de sanctions applicables devant l’ACNUSA. Il est donc nécessaire pour l’Autorité de recourir à un cabinet d’avocats aux Conseils pour traiter une partie des dossiers devant le tribunal administratif et, en tout État de cause, pour tout pourvoi en appel devant la cour administrative d’appel et les recours devant le Conseil d'État. La dotation prévue pour 2022 est de 90 000 € en AE et en CP.
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 479 -->
 
 ### ACTION 0,7 %
 
@@ -16884,7 +16430,6 @@ Pour 2022, le plafond d’autorisations d’emplois s’élève à 155 ETPT (145
 Le budget de la CRE s’élève à 4 168 545 € en AE et 6 729 215 € en CP, hors dépenses de personnel.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 1. Dépenses spécifiques liées à l’activité de la CRE (2 478 000 € en AE et 1 963 000 € en CP)
 
@@ -16925,7 +16470,6 @@ Les dépenses informatiques de la CRE représenteront en 2022 soit environ 15 % 
 La détention par la CRE de données financières sensibles et la communication dématérialisée de données d’investissements à venir nécessitent la mise en place de procédures de contrôle interne et de moyens informatiques adaptés. Elles comprennent aussi le renouvellement partiel du parc bureautique et des serveurs, l’achat de logiciels, le renouvellement des équipements actifs de réseau, et des Études de sécurisation des réseaux et des données. La CRE conserve comme priorité le développement des compétences informatiques en interne afin de garantir la maîtrise de la qualité et de la sécurité des systèmes. Seule la maintenance des matériels d’exploitation est externalisée ainsi que des prestations ponctuelles d’assistance.
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 481 -->
 
 ### ACTION 1,7 %
 
@@ -16953,7 +16497,6 @@ Les effectifs du Commissariat général au développement durable correspondent 
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -16987,7 +16530,6 @@ Les effectifs du Commissariat général au développement durable correspondent 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 483 -->
 
 <!-- tableau id=p483-t140 pages=483 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -17012,7 +16554,6 @@ Les opérateurs rattachés au programme 217 connaissent un schéma d'emploi nul 
 Les emplois hors plafond, financés par des ressources propres, concernent des CDD.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -17061,7 +16602,6 @@ Les perspectives 2022 portent sur la consolidation de la stratégie d’alliance
 L’ENPC affirmera encore son rôle exemplaire dans la formation aux thématiques liées à la transition écologique et énergétique, en formation initiale, mais aussi continue.
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la OPÉRATEURS mobilité durables Programme n° 217 485 -->
 
 Le positionnement et le rôle de l'ENPC dans le réseau de recherche du ministère de la transition écologique sera consolidé.
 
@@ -17097,7 +16637,6 @@ Au titre du financement des missions de l’école liées à la recherche (docto
 L’écart entre le montant de SCSP inscrit dans le tableau de financement de l’État au titre de la LFI 2021 et le montant figurant dans les comptes de l'opérateur s'explique par le calendrier d'élaboration du budget initial, antérieur à l'adoption de la LFI et par la prise en compte prévisionnelle en BI de la mise en réserve initiale appliquée à l'opérateur.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -17146,7 +16685,6 @@ Directrice générale :  Cécile Delolme
 Présidente du Conseil d’administration :  Élisabeth Crépon
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage des politiques de l'écologie du développement et de la OPÉRATEURS mobilité durables Programme n° 217 487 -->
 
 #### Conseil d’administration (35 membres) :
 
@@ -17188,7 +16726,6 @@ En PLF 2022, le montant de la SCSP de l’ENTPE s’établit à 19 451 k€ en 
 L’écart entre le montant de SCSP inscrit dans le tableau de financement de l'État au titre de la LFI 2021 et le montant figurant dans les comptes de l’opérateur s’explique par le calendrier d'adoption du budget initial, antérieur à l’adoption de la LFI et par la mise en réserve initiale sur les crédits de l'opérateur, prise en compte de manière prévisionnelle dans le BI.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -17225,7 +16762,6 @@ Les emplois hors plafond, financés par des ressources propres, concernent des C
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -17242,7 +16778,6 @@ Les crédits du programme correspondent aux charges d'intérêt résultant de la
 Le responsable du programme est le directeur général du Trésor, à laquelle est rattachée l'Agence France Trésor (AFT), service à compétence nationale chargé de la gestion des emprunts et de la trésorerie de l’État. L'AFT assure la mise en paiement des échéances de la dette reprise de SNCF Réseau. Les crédits de ce programme sont évaluatifs, comme pour la charge sur la dette d’État, car une partie des emprunts est à taux variables ou indexée sur l’inflation. La charge budgétaire sur ces emprunts dépend de l’évolution des taux d’intérêt ou de l’inflation, qui ne sont pas sous le contrôle de l’administration.
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2022 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 355 491 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -17267,7 +16802,6 @@ Le responsable du programme est le directeur général du Trésor, à laquelle e
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -17290,7 +16824,6 @@ Le responsable du programme est le directeur général du Trésor, à laquelle e
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2022 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 355 493 -->
 
 <!-- tableau id=p493-t226 pages=493 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -17303,7 +16836,6 @@ Le responsable du programme est le directeur général du Trésor, à laquelle e
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -17325,7 +16857,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 À fin de simplification, les emprunts en devises de SNCF Réseau et leurs couvertures contre le risque de change, au moyen de contrats à terme d'échange de devises contre euros, sont synthétisés en engagements en euros. Les flux de paiement sur ces derniers sont identiques aux flux de paiement nets résultant de la somme des emprunts en devises et de leur couverture.
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2022 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 355 495 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -17361,7 +16892,6 @@ Totaux 836 000 100 0 0 0
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -17400,7 +16930,6 @@ Après amortissement de 1,7 Md€ de principal en 2020 et de 1,3 Md€ en 2021, 
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2022 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 355 497 -->
 
 ### Ventilation par année d'échéance du principal de la dette de SNCF Réseau reprise par l'État (encours début 2022)
 

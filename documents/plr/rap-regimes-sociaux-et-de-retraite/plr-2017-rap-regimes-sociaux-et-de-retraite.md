@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Régimes sociaux et de retraite
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -152,7 +149,6 @@ Source des données : CPRP-SNCF, CRP-RATP, ENIM & Caisse des dépôts (CANSSM) M
 Le coût moyen des primo-liquidations au sein des quatre principales caisses de la mission a baissé de 3,3 % par rapport à 2016 pour moitié du fait de l’évolution de la pondération de l’indicateur (poids relativement plus important des primo-liquidations dans les caisses les plus « performantes ») et pour moitié du fait de l’évolution des coûts unitaires proprement dit. La cible est atteinte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Régimes sociaux et de retraite Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -181,7 +177,6 @@ Le coût moyen des primo-liquidations au sein des quatre principales caisses de 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -218,7 +213,6 @@ Le coût moyen des primo-liquidations au sein des quatre principales caisses de 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Régimes sociaux et de retraite Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -248,7 +242,6 @@ Le coût moyen des primo-liquidations au sein des quatre principales caisses de 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 198 -->
 
 # Régimes sociaux et de retraite des transports terrestres
 
@@ -264,7 +257,6 @@ Le coût moyen des primo-liquidations au sein des quatre principales caisses de 
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -297,7 +289,6 @@ Par ailleurs, le taux de cotisation employeur dit « T2 », qui vise à financer
 En troisième lieu, la majorité de la dette de l’État vis-à-vis du dispositif du CFA a été résorbée, passant de 10 877 281 à 4 466 759 euros.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 Régimes sociaux et de retraite des transports terrestres RAPPORT ANNUEL DE PERFORMANCES Programme n° 198 15 -->
 
 Enfin, en dernier lieu, des besoins complémentaires de la CPRPSNCF, dus à une augmentation des charges de pensions et à une diminution des cotisations, et de l’organisme Klésia, gestionnaire du dispositif CFA, ont nécessité des redéploiements et des ouvertures de crédits en fin d'année. Ces besoins ont pu être couverts par la sous-consommation des autres sous-actions du programme 198, notamment les chemins de fer africains et la caisse autonome de retraites complémentaires et de prévoyance du transport (CARCEPT), par un transfert de 3,9 M€ du programme 195 vers le programme 198, et par une ouverture de 21,8 M€ par la loi n° 2017-1775 du 28 décembre 2017 de finances rectificative.
 
@@ -324,7 +315,6 @@ Enfin, en dernier lieu, des besoins complémentaires de la CPRPSNCF, dus à une 
 ### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -364,7 +354,6 @@ Les contreparties d’embauche ne constituent pas le but premier du dispositif d
 Les accords du 11 mars 2014 portant aménagement du dispositif du congé de fin d’activité du transport de marchandises ont modifié les conditions en introduisant l’obligation du remplacement d’un salarié par un salarié cotisant au dispositif CFA dans le cadre des contreparties d’embauche. Les entreprises ont trois mois pour effectuer les contreparties d’embauche.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 17 -->
 
 La nette augmentation des embauches effectuées par contrepartie en 2017 est à rapprocher de la forte hausse des départs en CFA principalement imputable au FONGECFA (de 1659 en 2016 à 2 371 en 2017, soit une variation d’environ +43%).
 
@@ -418,7 +407,6 @@ Commentaires techniques
 Source des données :  CPRPSNCF Mode de calcul du taux de récupération des indus : nombre d’indus récupérés / nombre d’indus générés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -461,7 +449,6 @@ Commentaires techniques
 Source des données : CRPRATP Mode de calcul : rapport entre les frais de personnel, d’exploitation, d’informatique et de communication propres à la caisse et le volume des prestations servies (charges de pensions et de compensation).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 19 -->
 
 ### INDICATEUR 3.2 Coût unitaire d'une primo liquidation de pensions retraite
 
@@ -509,7 +496,6 @@ Entre 2016 et 2017, les frais du personnel affecté aux activités de production
 Lors de la préparation du PAP 2017, la cible 2017 (taux de 96%) était une projection technique qui correspondait au maintien de la prévision 2016 figurant dans la précédente COG. La COG 2017-2020 parue entre-temps a fixé un taux minimum de récupération de 70 %, supérieur au réalisé 2016, pour l’année 2017. La réalisation s’est élevée à 71 %.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -552,7 +538,6 @@ Lors de la préparation du PAP 2017, la cible 2017 (taux de 96%) était une proj
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 21 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -587,7 +572,6 @@ Lors de la préparation du PAP 2017, la cible 2017 (taux de 96%) était une proj
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -605,7 +589,6 @@ Lors de la préparation du PAP 2017, la cible 2017 (taux de 96%) était une proj
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -634,7 +617,6 @@ Lors de la préparation du PAP 2017, la cible 2017 (taux de 96%) était une proj
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -677,7 +659,6 @@ L’atterrissage de la fin de gestion 2017 pour le programme 198 a nécessité u
 - Loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017 : 21 833 184 € en AE et CP, en complément du décret de transfert susmentionné, ont été ouverts sur le programme 198 afin d’assurer les dernières dépenses obligatoires de l’année 2017 inhérentes au programme 198.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
 <!-- tableau id=p025-t150 pages=25 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -694,7 +675,6 @@ L’atterrissage de la fin de gestion 2017 pour le programme 198 a nécessité u
 Le dégel de l’intégralité de la réserve de précaution (récurrent sur le programme 198 qui concerne des dépenses obligatoires pour couvrir les charges de pensions dans les différents régimes) placée sur les crédits ouverts la LFI 2017 a été nécessaire dans le cadre de la fin de gestion du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p026-t161 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -730,7 +710,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -772,7 +751,6 @@ La diminution des  recettes provient de la diminution des cotisations due essent
 Le montant de la subvention d'équilibre qui équilibre le compte de résultat prévisionnel de la caisse de prévoyance et de retraite du personnel de la SNCF est présenté dans le tableau du compte de résultat prévisionnel ci-dessous, Les charges de pensions et les produits de cotisations sont les principaux éléments de ce compte de résultat.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p028-t119 pages=28 -->
 | Charges en M€ | LFI 2017 | Exécution 2017 | Exécution – LFI | Produits en M€ | LFI 2017 | Exécution 2017 | Exécution – LFI |
@@ -817,7 +795,6 @@ Les crédits inscrits sur cette action financent la dotation d’équilibre vers
 Le montant de la subvention d’équilibre versée par l’État à la caisse de retraites du personnel de la RATP, de 680,6 M€ en 2017, est présenté dans le compte de résultat prévisionnel de la caisse figurant ci-dessous. Les charges de pensions et les produits de cotisations sont les éléments principaux de ce compte de résultat.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 En exécution, la diminution de la masse des pensions a été plus importante que la diminution des cotisations et les produits se sont révélés supérieurs aux charges, de sorte que la subvention versée a pu se limiter au montant de la LFI 2017.
 
@@ -865,7 +842,6 @@ Cette action regroupe deux dispositifs d’aide au départ à la retraite spéci
 Une moindre consommation d’environ 1,8 M€ pour les régimes d’outre-mer et les compléments de pension des conducteurs routiers.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p030-t119 pages=30 -->
 |  | LFI | Exécution | Exécution – LFI |
@@ -906,7 +882,6 @@ Concernant le congé de fin d’activité (CFA), il n’existe aucune base démo
 La dynamique du dispositif et l'augmentation des besoins de financement peuvent s'expliquer par des comportements individuels dans un contexte de difficultés économiques, par la variation des clés de répartition État/partenaires sociaux prévues par l'accord du 30 mai 2011 et par la prise en charge des « carrières longues » dont les effets n’ont pu être anticipés correctement. Ce dernier phénomène est responsable de la majeure partie du dépassement du budget initial.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
 
 Afin de maîtriser l’évolution des coûts relatifs au CFA marchandises, le Conseil d’Administration du FONGECFA a, le 3 décembre 2013, porté le taux de cotisation de 2 % à 2,8 % à compter du 1 er janvier 2014. Cette mesure s’est accompagnée de nouvelles modifications des conditions d’accès au dispositif. Ainsi, les accords du 11 mars 2014 portant aménagement du dispositif du congé de fin d’activité du transport de marchandises :
 
@@ -925,7 +900,6 @@ Cependant, il est toujours difficile de prévoir les comportements individuels d
 À noter toutefois qu’une partie de la dotation CFA a été consacrée au remboursement de la dette de l’État vis-à-vis du dispositif. En effet, un versement de 3 117 215 €issu des crédits ouverts par la LFR 2017 a permis de solder la dette de l’État vis-à-vis du FONGECFA. Un second versement de 3 293 307 € a permis, pour sa part, de liquider une première partie de la dette de l’État vis-à-vis de l’AGECFA. Le solde restant s’établit à 4 466 759 € au 31 décembre 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 197 -->
 
 # Régimes de retraite et de sécurité sociale des marins
 
@@ -942,7 +916,6 @@ Cependant, il est toujours difficile de prévoir les comportements individuels d
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -970,7 +943,6 @@ Le budget de l’Enim en 2017 s’est élevé à 1,59 milliards d’euros, dont 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite et de sécurité sociale des marins Programme n° 197 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1011,7 +983,6 @@ Source des données : Enim
 Mode de calcul : cet indicateur représente la totalité des coûts de soutien de l’action pension de retraite divisée par la totalité des dépenses de pensions (pensions légales vieillesse, compte 65614). La méthode de calcul des coûts de gestion est basée sur celle de l’indicateur CG100 du catalogue des indicateurs cibles communs des organismes de sécurité sociale. Le périmètre pris en compte à ce titre est celui des frais directs et indirects de personnel et de fonctionnement,
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### INDICATEUR 1.3 Taux de recouvrement « global »
 
@@ -1043,7 +1014,6 @@ Pour l’indicateur 1.2, le montant des prestations servies présente une diminu
 Pour l’indicateur 1.3, le taux de réalisation à 3 mois est meilleur que la prévision ne le laissait entrevoir et en progression par rapport à l’année 2016.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1078,7 +1048,6 @@ Pour l’indicateur 1.3, le taux de réalisation à 3 mois est meilleur que la p
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1105,7 +1074,6 @@ Pour l’indicateur 1.3, le taux de réalisation à 3 mois est meilleur que la p
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1126,7 +1094,6 @@ Pour l’indicateur 1.3, le taux de réalisation à 3 mois est meilleur que la p
 (*) y.c. FDC et ADP
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1147,7 +1114,6 @@ Pour l’indicateur 1.3, le taux de réalisation à 3 mois est meilleur que la p
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1188,7 +1154,6 @@ Lors de l’examen du projet de loi de finances pour 2017, l’amendement n° II
 La LFI 2017 a donc été promulguée avec un montant de dépense de 828 068 119 € sur le programme 197.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1222,7 +1187,6 @@ La mise en réserve du programme a été entièrement levée par le tamponné n�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 43 -->
 
 <!-- tableau id=p043-t161 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1258,7 +1222,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1292,7 +1255,6 @@ Lors de l’examen du projet de loi de finances, un amendement (cf. supra) de -1
 La subvention pour charges de service public (SCSP) versée par le programme pour l’Enim a été en 2017 de 10,78 M€, et a permis de couvrir les dépenses de gestion de la branche vieillesse à hauteur de 10,34 M€, dépenses en baisse de -6 % par rapport à 2016 (11,05 M€).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 45 -->
 
 La tendance des dépenses de gestion de l’Enim s’inscrit pleinement dans les objectifs de la nouvelle COG qui prévoyait de contraindre les dépenses de fonctionnement dès 2017 :
 
@@ -1322,7 +1284,6 @@ Le déficit constaté de la branche vieillesse après intervention de la solidar
 En regard, le déficit de la branche a été en 2017 de 2,5 M€ (24 M€ en 2016 en raison du prélèvement sur le fonds de roulement, 7 M€ en 2015, 42 M€ en 2014).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2017 -->
 
 ## OPÉRATEURS
 
@@ -1362,7 +1323,6 @@ En regard, le déficit de la branche a été en 2017 de 2,5 M€ (24 M€ en 201
 (1) La réalisation 2016 reprend la présentation du RAP 2016. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2017 fait référence aux plafonds votés en Loi de finances initiale 2017 ou, le cas échéant, en Loi de finances rectificative 2017.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 47 -->
 
 <!-- tableau id=p047-t138 pages=47 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1395,7 +1355,6 @@ L’exécution est de 326 ETPT. Le schéma d’emploi a été respecté et la so
 L’objectif pour l’exercice 2018 est de 319 ETPT.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2017 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1430,7 +1389,6 @@ En 2017, le programme 197 a réalisé un transfert de 817 300 396 € au titre d
 Les programmes 103 (compensation par l’État des exonérations de charges sociales au titre des contrats d’apprentissage) et 138 (compensation par l’État des exonérations de charges sociales au titre des contrats outre-mer) compensent l’absence de recettes pour l’Enim, mais ces transferts transitent désormais par l’ACOSS et il n’y a pas de lien financier direct entre l’État et l’Enim. En conséquence, dans le tableau de compte de résultat figurant ci-dessous, les transferts provenant des programmes de l’État 103 et 138 ne sont pas intégrées dans la section des subventions de l’État.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 49 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -1479,7 +1437,6 @@ Les tableaux de compte de résultat et de financement abrégé incluent les char
 - Produits calculés (31,07 M€) : il s'agit de reprises sur provisions de l’une ou l’autre branche.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p050-t140 pages=50 -->
 - **Titre** : Détail des produits du compte de résultat de l’Enim
@@ -1529,7 +1486,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 51 -->
 
 <!-- tableau id=p051-t125 pages=51 -->
 - **Unité** : (en milliers d’euros)
@@ -1588,7 +1544,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 926 30 224
 Les écarts importants entre le compte financier en droits constatés et les tableaux en encaissements/décaissements (par conséquent budgétaires) proviennent non seulement des charges calculées comme mentionné supra mais également d’opérations ne donnant pas lieu à encaissement ou décaissement pour la branche prévoyance du fait des opérations réalisées par la Caisse centralisatrice des paiements pour le compte des régimes d’assurance maladie. Ces opérations sont imputées sur le compte courant de l’Enim détenu à la CNAMTS et sont déduites du paiement fait chaque mois au titre de la dotation d’équilibre par la CNAMTS à l’Enim.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p052-t200 pages=52 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1611,7 +1566,6 @@ Les écarts importants entre le compte financier en droits constatés et les tab
 La politique de recrutement de l’établissement a dû tenir compte de la mise en place tardive de la nouvelle COG. Cette situation s’est traduite par une sous-consommation du plafond d’emplois plus importante afin d’atteindre les objectifs de la nouvelle COG : 319 ETPT en 2018, entre 301 et 307 en 2019, entre 278 et 295 à horizon 2020, en fonction de la réalisation de la Déclaration Sociale Nominative en 2019 (-6 ETPT) et du transfert du recouvrement en 2020 (-11 ETPT).
 
 <!-- p. 53 -->
-<!-- entete-page: PROGRAMME 195 -->
 
 # Régimes de retraite des mines, de la SEITA et divers
 
@@ -1627,7 +1581,6 @@ La politique de recrutement de l’établissement a dû tenir compte de la mise 
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1659,7 +1612,6 @@ L’analyse des résultats de ces indicateurs démontre l’atteinte des objecti
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines, de la SEITA et divers Programme n° 195 55 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1705,7 +1657,6 @@ Source des données : Caisse des dépôts
 Mode de calcul : cet indicateur rapporte le montant de la rémunération de la Caisse des dépôts par la CANSSM au montant des prestations légales versées par la Caisse des dépôts aux anciens mineurs. Ce ratio ne prend pas en compte les prestations légales versées par la Caisse des dépôts aux agents statutaires de la CANSSM, qui font l’objet d’une rémunération forfaitaire.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### INDICATEUR 1.3 Rapport entre la rémunération versée par l'Etat et la masse des prestations servies (régime SEITA)
 
@@ -1730,7 +1681,6 @@ Mode de calcul : cet indicateur rapporte la rémunération de l’APC qui corres
 Le coût moyen d’une primo-liquidation continue d’augmenter pour le régime de la SEITA (APC), +1,1 % en 2017, tandis qu’il se stabilise s’agissant du régime des Mines (Caisse des dépôts),+0 % en 2017 [pour le régime des Mines et la Caisse dépôts, les dernières données disponibles datent de septembre 2017 et demeurent donc prévisionnelles]. S’agissant de l’action de gestion le plus complexe du processus « retraite » qui mobilise un volant de moyens incompressibles (frais fixes), une tendance haussière du coût de la primo-liquidation est appelée à se confirmer à l’avenir. L’augmentation constatée ces dernières années demeure toutefois modérée. S’agissant des frais de gestion, la part qu’ils représentent par rapport à la masse de prestations servies est stable pour la SEITA (APC) et en hausse de 4 % pour le régime des Mines (Caisse des dépôts), après toutefois une forte baisse (- 13 %) entre 2015 et 2016. En valeur absolue, les frais de gestion continuent à baisser (- 0,3 M€) notamment du fait de la mise en œuvre de la Convention d’objectifs et de gestion (COG) pour la période 2016-2019 entre la CDC et l’État pour la gestion du régime de retraite des Mines. Les cibles sont atteintes.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines, de la SEITA et divers Programme n° 195 57 -->
 
 ### OBJECTIF N° 2
 
@@ -1762,7 +1712,6 @@ Pour ce qui concerne la SEITA, la provision est constituée selon la méthode su
 Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs coûts de gestion, une sensibilisation sur le sujet du recouvrement des indus a permis d’améliorer le taux de recouvrement et le suivi des dossiers susceptibles de déboucher sur un recouvrement. Ces éléments ont permis aux deux régimes d’améliorer leur taux de recouvrement. Le niveau atteint (98 % et 93 %) est désormais plus difficile à dépasser, l’investissement nécessaire pour y arriver étant susceptible de dépasser le gain attendu, particulièrement dans le cas de régimes en forte décroissance démographique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1794,7 +1743,6 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines, de la SEITA et divers Programme n° 195 59 -->
 
 <!-- tableau id=p059-t256 pages=59 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -1822,7 +1770,6 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1863,7 +1810,6 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines, de la SEITA et divers Programme n° 195 61 -->
 
 <!-- tableau id=p061-t237 pages=61 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1882,7 +1828,6 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 (*) y.c. FDC et ADP
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1903,7 +1848,6 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 63 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1947,7 +1891,6 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 Lors de la deuxième lecture du PLF 2017 à l’Assemblée nationale, l’amendement n° 541 présenté par le Gouvernement le 16 décembre 2016 a majoré les crédits de la mission « Régimes sociaux et de retraite » et du programme 195 de 55 000 000 € en AE et en CP, afin de financer le dispositif retraite complémentaire obligatoire (RCO) des non-salariés agricoles (NSA), menacé par un déficit de trésorerie dès 2017.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 En 2014, le plan de revalorisation des retraites agricoles avait prévu qu’à compter de 2017, les chefs d'exploitation agricole qui justifient d'une carrière complète bénéficieront d'un montant total des pensions de base et complémentaire au moins égal à 75 % du SMIC. Ce plan faisait suite aux engagements du Président de la République et de l'ensemble du Gouvernement d'améliorer le pouvoir d'achat des retraités agricoles.
 
@@ -1974,7 +1917,6 @@ Le décret n° 2017-1555 du 10 novembre 2017 portant transfert de crédits (NOR 
 Par ailleurs, sur la base de l'article 15 de la loi n° 2001-692 du 1er août 2001 portant loi organique relative aux lois de finances, le ministre le Ministre de l'action et des comptes publics, par son arrêté du 22 mars 2018 portant report de crédits(NOR : CPAB1802045A), a reporté un montant de 221 867 € en AE et en CP de 2017 vers 2018, correspondant au reliquat de crédits du programme 195.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 65 -->
 
 <!-- tableau id=p065-t150 pages=65 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1995,7 +1937,6 @@ Un surgel de 20 000 000 € a été opéré par le tamponné du 24 avril 2017 da
 La mise en réserve a finalement été entièrement levée par le tamponné du 13 novembre 2017, afin de permettre la mise en œuvre des prestations du mois de décembre dans le régime des Mines.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p066-t161 pages=66 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2031,7 +1972,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2017 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2075,7 +2015,6 @@ Parmi les principaux facteurs explicatifs, on retiendra essentiellement que :
 Les autres écarts observés (-0,45 M€) sont peu significatifs ou correspondent à des opérations comptables (par exemple les provisions et reprises sur provisions techniques).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p068-t162 pages=68 -->
 - **Titre** : ACTION N° 02 Régime de retraite de la SEITA
@@ -2101,7 +2040,6 @@ La subvention au régime de retraite de la SEITA a été inférieure de -1,04 M�
 Au 31 décembre 2017, le régime comptait 8 373 pensionnés dont 5 460 de droits directs, 1 588 de droits dérivés et 1 326 d’invalidité.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2017 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 69 -->
 
 <!-- tableau id=p069-t181 pages=69 -->
 - **Titre** : ACTION N° 04 Caisse des retraites des régies ferroviaires d'outre-mer
@@ -2125,7 +2063,6 @@ Au 31 décembre 2017, le régime comptait 8 373 pensionnés dont 5 460 de droits
 La subvention de l’État pour 2017 au régime de retraite des régies ferroviaires d’outre-mer (CRRFOM), régime fermé et en extinction, qui ne réunissait plus que 100 bénéficiaires au 31 décembre 2017, a été inférieure de 116 108 € aux prévisions de la LFI. Au regard du nombre d’affiliés en décroissance continue, la précision de la prévision (rapportée aux masses servies) est appelé à se dégrader à l’avenir.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p070-t181 pages=70 -->
 - **Titre** : ACTION N° 07 Versements liés à la liquidation de l'ORTF
@@ -2152,7 +2089,6 @@ Au quatrième trimestre 2017, le régime fermé et en extinction de l’ORTF ne 
 Les écarts d’imputation entre la prévision LFI et la consommation finale (transferts aux ménages / aux autres collectivités) correspondent au traitement comptable du versement du programme 195 vers l’action n° 7 du programme 743  (CAS Pensions) finançant les rentes d’accident du travail.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 71 -->
 
 <!-- tableau id=p071-t181 pages=71 -->
 - **Titre** : ACTION N° 11 Régime de retraite complémentaire des exploitants agricoles (RCO)

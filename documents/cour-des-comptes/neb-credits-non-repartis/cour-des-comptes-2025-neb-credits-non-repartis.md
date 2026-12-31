@@ -101,7 +101,6 @@ La mission Crédits non répartis constitue ainsi une réserve transversale, uti
 [^1]: 1 Article 7 I. - 2° de la LOLF: (…) une dotation pour mesures générales en matière de rémunérations dont la répartition par programme ne peut être déterminée avec précision au moment du vote des crédits. 2 Article 7 I 1° : (…) une dotation pour dépenses accidentelles, destinée à faire face à des calamités, et pour dépenses imprévisibles. 3 Article 11 : En tant que de besoin, les crédits ouverts sur la dotation pour dépenses accidentelles et imprévisibles sont répartis par programme, par décret pris sur le rapport du ministre chargé des finances. Lorsque ce décret occasionne une répartition de crédits excédant 100 millions d'euros, le ministre chargé des finances informe, trois jours au moins avant sa publication, les présidents et rapporteurs généraux des commissions de l'Assemblée nationale et du Sénat chargées des finances du montant et du motif de cette répartition ainsi que des programmes concernés. Les crédits ouverts sur la dotation pour mesures générales en matière de rémunérations sont, par arrêté du ministre chargé des finances, répartis par programme. Cet arrêté ne peut majorer que des crédits ouverts sur le titre des dépenses de personnel.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Mission Crédits non répartis
 
@@ -154,7 +153,6 @@ AE CP
 Source : Cour des comptes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les crédits votés en LFI sont en baisse par rapport à ceux de 2024. La diminution est de 285,5 M€ en AE et CP et touche les deux programmes de la mission, à hauteur de 185,5 M€ sur le programme 551 et de 100 M€ sur le programme 552. Les crédits ouverts par le décret du 30 décembre 2024 portant répartition des crédits relatifs aux services votés sont égaux à ceux ouverts en LFI 2024. L’augmentation modérée entre le PLF et la LFI 2025 s’explique par une augmentation de 30 M€ du programme 551.
 
@@ -219,7 +217,6 @@ Le Parlement n’a pas bénéficié de ces informations pour le débat budgétai
 Les précédentes notes d’exécution budgétaires de la mission ont déjà relevé les incertitudes qui expliquent les difficultés de programmation de la dotation pour mesures générales en matière de rémunération. Toutefois, elles ne doivent pas conduire à une absence totale d’explications sur le niveau de la dotation. En conséquence, et comme les années précédentes, la Cour des comptes recommande d’améliorer l’information parlementaire sur ce que recouvre cette dotation dans les éléments figurant à l’annexe du PLF. Il importe, en particulier, d’y faire figurer la liste des mesures salariales connues au moment de la préparation des documents budgétaires en décrivant précisément ces mesures, les objectifs poursuivis et surtout en estimant, pour chacune d’entre elles, leur ordre de grandeur budgétaire.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### II - Programme 552- Dépenses accidentelles et imprévisibles :
 
@@ -288,7 +285,6 @@ La décision de maintenir une différence de 300 M€ entre AE et CP se poursuit
 En 2016 puis en 2017, la Cour avait recommandé de réduire le niveau des AE pour les prises à bail à un montant proche du maximum exécuté au cours des cinq derniers exercices, afin de responsabiliser les gestionnaires dans leur programmation immobilière. La direction du budget a toujours souhaité garder, sur ce point, une marge prudentielle comparable à la dépense imprévue de 2011, le schéma retenu n’affectant pas l’équilibre financier global du budget de l’État en CP. En 2018, la Cour a pris acte de la position de la direction du budget en l’assortissant de conditions en termes de gestion des crédits. En 2024, cette dotation a été utilisée à hauteur de 170 M€ pour la signature d’un bail de 12 ans au profit du ministère de l’éducation nationale et des sports, de la jeunesse et de la vie associative5. Cette faculté n’a pas été utilisée en 2025
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 [^5]: 5 Cour des comptes, analyse de l’exécution budgétaire 2024- Mission Crédits non répartis
 
@@ -303,7 +299,6 @@ L’année 2025 se caractérise par un faible niveau de consommation des crédit
 ###### Graphique n° 5 : consommation des crédits de la mission - Crédits non répartis en 2025 (en M€)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -375,7 +370,6 @@ Le virement de 11 M€ vers le programme 206 - Sécurité et qualité sanitaire 
 [^66]: 66 Document prévisionnel de gestion des emplois et des crédits de personnel
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 15,17 M€ dont 8,28 M€ sur les crédits hors CAS Pensions […]. Plusieurs facteurs intervenaient, telle qu’une budgétisation au plus juste ou le retard dans le reclassement des vétérinaires inspecteurs contractuels dans le nouveau référentiel, pour un impact estimé à 7 M€. » Le déficit s’est aggravé en cours d’année pour atteindre 10,2 M€ sur les crédits hors CAS, situation encore signalée par le CBCM lors du CRG27. Cette situation de sous-budgétisation, connue bien en amont, n’aurait pas dû conduire à l’utilisation du programme 551, qui n’a pas vocation à pallier les sous-budgétisations.
 
@@ -427,7 +421,6 @@ Enfin, une autre demande de transfert depuis la DDAI a été formulée en octobr
 [^10]: 10 Rapport relatif au décret n°2025-951 du 8 septembre 2025 portant ouverture et annulation de crédits. 11 Agence nationale de la sécurité des systèmes d’information (ANSSI), service de vigilance et de protection contre les ingérences étrangères (VIGINUM), opérateur des systèmes d’information interministériels (OSIIC), groupement interministériel de contrôle (GIC) 12 Décret n°2025-374 du 25 avril 2025 portant annulation de crédits)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - Des virements qui illustrent le besoin d’une meilleure budgétisation des fonds spéciaux
 
@@ -481,7 +474,6 @@ Source : Cour des comptes
 Dans le PLF 2026 et la loi de finances adoptée le 2 février 2026, le montant de la mission Crédits non répartis s’élève à 775 M€ en AE et 475 M€ en CP, soit respectivement des augmentations de 48 % et 111 % par rapport à la LFI 2025. Cette augmentation repose sur une hausse des crédits du programme 551 - Provision relative aux rémunérations publiques de 250 % (350 M€ en AE et CP). L’administration explique ce niveau élevé par le contexte budgétaire incertain et la nécessité de compenser d’éventuelles mesures affectant la masse salariale. Le PAP 2026 ne donne cependant aucune explication supplémentaire à cette justification générique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Concernant le programme 552 - Dotation pour dépenses imprévisibles, le niveau des crédits est stable entre 2025 et la prévision 2026, en cohérence avec la démarche d’un retour à un niveau pré-crises. La différence de 300 M€ entre AE et CP, désormais une constante du programme, est maintenue.
 
@@ -534,7 +526,6 @@ Cette présentation, qui a pour objectif de mettre en évidence d’éventuels r
 Annexe n° 1. suivi des recommandations formulées au titre de l’exercice 2024 .................... 28
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t161 pages=28 -->
 - **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exercice 2024

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -99,7 +98,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -122,7 +120,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 La seconde section correspond aux « Prêts pour le développement économique et social » (ligne de recettes n° 06 et programme n° 862), qui retracent le versement et le remboursement de prêts consentis aux entreprises rencontrant des difficultés ponctuelles de financement, ainsi qu’aux « Prêts à la filière automobile » (programme n° 863), qui retracent à la fois les prêts aux constructeurs automobiles (action n° 01) et les prêts pour le soutien à l’innovation de la filière automobile (action n° 02).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -162,7 +159,6 @@ La seconde section correspond aux « Prêts pour le développement économique e
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -180,7 +176,6 @@ La seconde section correspond aux « Prêts pour le développement économique e
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -207,7 +202,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -230,7 +224,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -252,7 +245,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 861
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 Prêts et avances à des particuliers ou à des associations Programme n° 861 15 -->
 
 ### PROGRAMME 861
 
@@ -269,7 +261,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -288,7 +279,6 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -329,7 +319,6 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -364,7 +353,6 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -382,7 +370,6 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -409,7 +396,6 @@ Action n°03 (0,00%)
 Action n°04 (92,32%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 861 Prêts et avances à des particuliers ou à des associations 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -428,7 +414,6 @@ ACTION n° 03 : Avances aux associations participant à des tâches d’intérê
 ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances à des particuliers ou à des associations Programme n° 861 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -457,7 +442,6 @@ Afin de permettre aux agents de l’État affectés à l’étranger de prendre 
 Le nombre des dossiers soumis à la formalité du passage en commission était de dix-huit en 2009. Le nombre de dossiers non soumis à la formalité du passage en commission était de neuf en 2009.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -482,7 +466,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p024-t180 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -517,7 +500,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -551,7 +533,6 @@ Ces avances portent intérêt et sont remboursables par mensualités dans un dé
 Aucune demande d’avance n’a été formulée par les fonctionnaires de l’État en 2009.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p026-t173 pages=26 -->
 - **Titre** : ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
@@ -581,7 +562,6 @@ Tous les dossiers de demandes sont traités et gérés directement par les trés
 En 2009, 50 agents ont fait une demande d’avance pour l’amélioration de leur habitat.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 27 -->
 
 <!-- tableau id=p027-t173 pages=27 -->
 - **Titre** : ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
@@ -617,7 +597,6 @@ En 2009, 27 agents ont bénéficié du dispositif.
 # PROGRAMME 862
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 Prêts pour le développement économique et social Programme n° 862 29 -->
 
 ### PROGRAMME 862
 
@@ -634,7 +613,6 @@ En 2009, 27 agents ont bénéficié du dispositif.
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -655,7 +633,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 Prêts pour le développement économique et social CRÉDITS DU PROGRAMME Programme n° 862 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -690,7 +667,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -717,7 +693,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 Prêts pour le développement économique et social CRÉDITS DU PROGRAMME Programme n° 862 33 -->
 
 <!-- tableau id=p033-t236 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -734,7 +709,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -763,7 +737,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 862 Prêts pour le développement économique et social 35 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -777,7 +750,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -788,7 +760,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 ACTION n° 01 : Prêts pour le développement économique et social
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -827,7 +798,6 @@ En dépit d’un contexte économique et financier très dégradé en 2009, l’
 Aucun prêt accordé en 2006 n’a fait l’objet d’incident de paiement jusqu’en 2009. Pour les années récentes la pérennité des entreprises à 3 ans est en moyenne de l’ordre de 80 %, ce qui est un bon résultat dans la mesure où les entreprises soutenues par les prêts sont fragiles et nécessitent souvent de lourdes restructurations.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -848,7 +818,6 @@ Aucun prêt accordé en 2006 n’a fait l’objet d’incident de paiement jusqu
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 39 -->
 
 <!-- tableau id=p039-t180 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -883,7 +852,6 @@ Aucun prêt accordé en 2006 n’a fait l’objet d’incident de paiement jusqu
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -919,7 +887,6 @@ Les dépenses ont, par nature, un caractère largement aléatoire et imprévisib
 # PROGRAMME 863
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 Prêts à la filière automobile Programme n° 863 43 -->
 
 ### PROGRAMME 863
 
@@ -934,7 +901,6 @@ Les dépenses ont, par nature, un caractère largement aléatoire et imprévisib
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -959,7 +925,6 @@ Les crédits inscrits sur ce programme sont répartis en deux actions : la premi
 ### INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 863 Prêts à la filière automobile 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -994,7 +959,6 @@ Les crédits inscrits sur ce programme sont répartis en deux actions : la premi
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la filière automobile Programme n° 863 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p046-t236 pages=46 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1012,7 +976,6 @@ Les crédits inscrits sur ce programme sont répartis en deux actions : la premi
 (*) y.c. FDC et ADP
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 863 Prêts à la filière automobile 47 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1041,7 +1004,6 @@ Les crédits inscrits sur ce programme sont répartis en deux actions : la premi
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à la filière automobile Programme n° 863 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1062,7 +1024,6 @@ Action n°01 (100,00%)
 Action n°02 (0,00%)
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 863 Prêts à la filière automobile 49 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1085,7 +1046,6 @@ ACTION n° 01 : Prêts aux constructeurs automobiles
 ACTION n° 02 : Prêts pour le soutien à l’innovation de la filière automobile
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à la filière automobile Programme n° 863 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1116,7 +1076,6 @@ S'agissant de l'action n° 2 du programme 863, les éléments sont les suivants 
 Pour concrétiser les décisions du Pacte Automobile annoncé par le Président de la République, un appel à projets a été lancé en juin 2009 afin de recueillir des propositions de programmes d'industrialisation de véhicules électriques, hybrides ou de leurs composants (batteries, moteurs électriques,…). Un projet a été déposé formellement par Renault, concernant l'industrialisation à Flins et à Maubeuge de ses premiers modèles de véhicules électriques, la Zoé (à Flins) et la Kangoo Electrique (à Maubeuge). Pour ce programme d'investissements corporels d'un montant total de 304 M€, Renault sollicitait 100 M€. Les négociations avec Renault n'ont pas permis la conclusion du contrat sur l'exercice 2010, la signature intervenant le 17 février 2010. Le montant du prêt apporté par l'État est de 100 M€, correspondant à un "effet de levier" de 2 (rapport financement privé/montant du prêt).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 51 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1137,7 +1096,6 @@ Pour concrétiser les décisions du Pacte Automobile annoncé par le Président 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p052-t180 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1172,7 +1130,6 @@ Pour concrétiser les décisions du Pacte Automobile annoncé par le Président 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 53 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -49,7 +49,6 @@ Assemblée nationale : 1re lecture : 235, 273, 345, 264 rect., 266 rect., 274 à
 Sénat : 1re lecture : 107, 108 à 114 et T.A. 26 (2017-2018). Commission mixte paritaire : 168 et 169 (2017-2018). Nouvelle lecture : 172, 176 et T.A. 32 (2017-2018). .............................................................................................................................................
 
 <!-- p. 3 -->
-<!-- entete-page: – 3 – -->
 
 ## Article liminaire
 
@@ -85,7 +84,6 @@ I. – IMPÔTS ET RESSOURCES AUTORISÉS
 I. – La perception des ressources de l’État et des impositions de toute nature affectées à des personnes morales autres que l’État est autorisée pendant l’année 2018 conformément aux lois et règlements et aux dispositions de la présente loi.
 
 <!-- p. 4 -->
-<!-- entete-page: – 4 – -->
 
 II. – Sous réserve de dispositions contraires, la présente loi s’applique :
 
@@ -122,7 +120,6 @@ b) Le 2 est ainsi modifié :
 - à la fin de la première phrase du deuxième alinéa, le montant : « 3 566 € » est remplacé par le montant : « 3 602 € » ;
 
 <!-- p. 5 -->
-<!-- entete-page: – 5 – -->
 
 - à la fin du troisième alinéa, le montant : « 903 € » est remplacé par le montant : « 912 € » ;
 
@@ -157,7 +154,6 @@ b) Dans sa rédaction résultant du a du présent 2°, la référence : « , de 
 a) À la fin, les mots : « au montant de l’abattement fixé au I de l’article 1414 A. » sont remplacés par le mot : « à : » ;
 
 <!-- p. 6 -->
-<!-- entete-page: – 6 – -->
 
 b) Sont ajoutés six alinéas ainsi rédigés :
 
@@ -186,7 +182,6 @@ b) Au premier alinéa, dans sa rédaction résultant du a du présent 5°, la r�
 « Art. 1414 C. – I. – 1. Les contribuables autres que ceux mentionnés au I, au 1° du I bis et au IV de l’article 1414, dont le montant des revenus, au sens du IV de l’article 1417, n’excède pas la limite prévue au 2 du II bis du même article 1417, bénéficient d’un dégrèvement d’office de la taxe d’habitation afférente à leur habitation principale.
 
 <!-- p. 7 -->
-<!-- entete-page: – 7 – -->
 
 « 2. Pour les contribuables dont le montant des revenus, au sens du IV de l’article 1417, n’excède pas la limite prévue au 1 du II bis du même article 1417, le montant de ce dégrèvement est égal à 30 % de la cotisation de taxe d’habitation de l’année d’imposition, déterminée en retenant le taux global d’imposition et les taux ou le montant, lorsqu’ils sont fixés en valeur absolue, des abattements appliqués pour les impositions dues au titre de 2017, après application du dégrèvement prévu à l’article 1414 A.
 
@@ -207,7 +202,6 @@ b) Au premier alinéa, dans sa rédaction résultant du a du présent 5°, la r�
 « Ce taux global est majoré, le cas échéant, des augmentations de taux postérieures à 2017 pour la part qui résulte strictement des procédures de lissage, d’harmonisation, de convergence prévues en cas de création de communes nouvelles, de fusion d’établissements publics de coopération intercommunale à fiscalité propre ou de rattachement d’une commune à un tel établissement ;
 
 <!-- p. 8 -->
-<!-- entete-page: – 8 – -->
 
 « 3° Lorsque, en application des II quater et II quinquies de l’article 1411, des articles 1638 et 1638-0 bis, les abattements en vigueur en 2017 ont été réduits, il est fait application de ceux de l’année d’imposition, dans la limite de la réduction prévue à ces articles ;
 
@@ -230,7 +224,6 @@ b) Après le II, il est inséré un II bis ainsi rédigé :
 « 2. Le 3 du I de l’article 1414 C s’applique aux contribuables dont le montant des revenus de l’année précédant celle au titre de laquelle l’imposition est établie n’excède pas la somme de 28 000 € pour la première part de quotient familial, majorée de 8 500 € pour chacune des deux demi-parts suivantes et de 6 000 € pour chaque demi-part supplémentaire à compter de la troisième, retenues pour le calcul de l’impôt sur le revenu afférent auxdits revenus. » ;
 
 <!-- p. 9 -->
-<!-- entete-page: – 9 – -->
 
 c) Aux premier et second alinéas du III, la référence : « et II » est remplacée par les références : « , II et II bis » ;
 
@@ -265,7 +258,6 @@ III. – 1. Le 1°, le a des 2° et 5°, le 6°, les b et c du 8° et le b du 10
 IV. – Le Gouvernement remet chaque année au Parlement, au plus tard le 1er octobre, un rapport sur la mise en application progressive du dégrèvement de la taxe d’habitation sur la résidence principale prévu au présent article ainsi que sur les possibilités de substitution d’une autre ressource fiscale. Ce rapport évalue notamment l’application de la compensation totale par l’État du dégrèvement de la taxe d’habitation pour les communes et établit un bilan de l’autonomie financière des collectivités territoriales.
 
 <!-- p. 10 -->
-<!-- entete-page: – 10 – -->
 
 ## Article 6
 
@@ -282,7 +274,6 @@ II. – La fraction du dégrèvement prévu à l’article 1414 D du code géné
 Les établissements mentionnés aux I et II de l’article L. 313-12 du même code inscrivent sur la facture de chaque résident le montant de la taxe d’habitation à laquelle ces établissements sont assujettis au titre des locaux d’hébergement et le montant de dégrèvement dont ils bénéficient en application de l’article 1414 D du code général des impôts.
 
 <!-- p. 11 -->
-<!-- entete-page: – 11 – -->
 
 ## Article 7
 
@@ -307,7 +298,6 @@ b) Le second alinéa est remplacé par deux alinéas ainsi rédigés :
 « Lorsque la distribution de services de télévision est comprise dans une offre, composée ou non de plusieurs autres offres, qui comprend l’accès à un réseau de communications électroniques au sens du 2° de l’article L. 32 du code des postes et des communications électroniques ou à un équipement terminal au sens du 10° du même article L. 32, le taux réduit est applicable au supplément de prix payé par le client par rapport à une offre identique, mais ne comprenant pas tout ou partie de ces services de télévision, commercialisée dans des conditions comparables. Le cas échéant, cette assiette est majorée de celle établie pour l’application du taux réduit à cette autre offre.
 
 <!-- p. 12 -->
-<!-- entete-page: – 12 – -->
 
 « À défaut d’une telle autre offre, le taux réduit est applicable aux sommes payées, par client, pour l’acquisition des droits de distribution des services de télévision, dans la limite, le cas échéant, du prix auquel les services de télévision afférents aux mêmes droits sont commercialisés par ailleurs par le fournisseur. » ;
 
@@ -322,7 +312,6 @@ b)  Sont ajoutés deux alinéas ainsi rédigés :
 « À défaut d’une telle autre offre, le taux réduit est applicable aux sommes payées, par client, pour l’acquisition de ces prestations, nettes des frais de mise à disposition du public acquittés par les éditeurs de presse au fournisseur de service, dans la limite, le cas échéant, du prix auquel ces prestations sont commercialisées par ailleurs par le fournisseur. »
 
 <!-- p. 13 -->
-<!-- entete-page: – 13 – -->
 
 II. – Le 1° du I est applicable aux prestations de service pour lesquelles l’exigibilité et le fait générateur de la taxe sur la valeur ajoutée interviennent à compter du 1er mars 2018.
 
@@ -349,7 +338,6 @@ Le 2° du A de l’article 278-0 bis du code général des impôts est complét�
 « Pour les appareillages, équipements et matériels mentionnés aux c et f du présent 2°, la taxe sur la valeur ajoutée au taux réduit de 5,5 % s’applique également aux opérations définies à l’article 1709 du code civil ; ».
 
 <!-- p. 14 -->
-<!-- entete-page: – 14 – -->
 
 ## Article 12
 
@@ -380,7 +368,6 @@ d) Le 2 du III et le IV sont abrogés ;
 « 2° 10 % pour les livraisons mentionnées aux 1, 2, 3, 6, 7, 7 bis et 10 du I dudit article 278 sexies et les livraisons à soi-même d’immeubles dont l’acquisition aurait bénéficié de ce taux. » ;
 
 <!-- p. 15 -->
-<!-- entete-page: – 15 – -->
 
 5° Après les mots : « 5,5 % en application », la fin de l’article 278 sexies A est ainsi rédigée : « de l’article 278-0 bis A ou de 10 % en application de l’article 279-0 bis et dans la mesure où ces travaux portent sur les locaux mentionnés aux 2 à 8 du I de l’article 278 sexies. » ;
 
@@ -411,7 +398,6 @@ b) Au III, les mots : « aux taux prévus au 2 du III et au IV de l’article 27
 « 8° Les systèmes de répartition des frais d’eau et de chauffage. »
 
 <!-- p. 16 -->
-<!-- entete-page: – 16 – -->
 
 II. –A. – Les 1° à 6° du I s’appliquent aux opérations dont le fait générateur intervient à compter du 1er janvier 2018. Toutefois, il ne s’applique pas aux encaissements pour lesquels la taxe sur la valeur ajoutée est exigible avant cette date.
 
@@ -440,7 +426,6 @@ I. – Le I bis du chapitre Ier du titre II de la deuxième partie du livre Ier 
 « I bis. – Lorsqu’une entreprise, quels que soient son régime d’imposition des bénéfices, le lieu d’établissement, la composition du capital et le régime d’imposition des bénéfices des entreprises qui la détiennent, remplit les conditions de détention fixées au I de l’article 223 A pour être membre d’un groupe, le chiffre d’affaires à retenir pour l’application du I du présent article s’entend de la somme de son chiffre d’affaires et des chiffres d’affaires des entreprises qui remplissent les mêmes conditions pour être membres du même groupe.
 
 <!-- p. 17 -->
-<!-- entete-page: – 17 – -->
 
 « Le premier alinéa du présent I bis s’applique, y compris lorsque les entreprises mentionnées à ce même premier alinéa ne sont pas membres d’un groupe mentionné aux articles 223 A ou 223 A bis.
 
@@ -473,7 +458,6 @@ I. – Le chapitre Ier du titre X du code des douanes est ainsi modifié :
 1° Le tableau du second alinéa du 1° du tableau B du 1 de l’article 265 est ainsi rédigé :
 
 <!-- p. 18 -->
-<!-- entete-page: – 18 – -->
 
 <!-- tableau id=p018-t092 pages=18-19 -->
 - **Titre** : «
@@ -526,10 +510,8 @@ I. – Le chapitre Ier du titre X du code des douanes est ainsi modifié :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: – 19 – -->
 
 <!-- p. 20 -->
-<!-- entete-page: – 20 – -->
 
 <!-- tableau id=p020-t080 pages=20 -->
 | Désignation des produits (numéros du tarif des douanes) | Indice d’identification | Unité de perception | Tarif (en euros) › 2018 | Tarif (en euros) › 2019 | Tarif (en euros) › 2020 | Tarif (en euros) › 2021 | Tarif (en euros) › 2021 | Tarif (en euros) › À compter de 2022 |
@@ -557,7 +539,6 @@ I. – Le chapitre Ier du titre X du code des douanes est ainsi modifié :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: – 21 – -->
 
 <!-- tableau id=p021-t080 pages=21 -->
 | Désignation des produits (numéros du tarif des douanes) | Indice d’identification | Unité de perception | Tarif (en euros) › 2018 | Tarif (en euros) › 2019 | Tarif (en euros) › 2020 | Tarif (en euros) › 2021 | Tarif (en euros) › À compter de 2022 |
@@ -586,7 +567,6 @@ I. – Le chapitre Ier du titre X du code des douanes est ainsi modifié :
 «
 
 <!-- p. 22 -->
-<!-- entete-page: – 22 – -->
 
 <!-- tableau id=p022-t121 pages=22 -->
 - **Titre** : 3° Le tableau du deuxième alinéa du 6 de l’article 266 quinquies B est ainsi rédigé :
@@ -629,7 +609,6 @@ b) Après le 3°, il est inséré un 4° ainsi rédigé :
 « 4° 0,910 € par centaine de kilogrammes nets de gaz de pétrole liquéfié. »
 
 <!-- p. 23 -->
-<!-- entete-page: – 23 – -->
 
 ## Article 17
 
@@ -664,7 +643,6 @@ II. – L’article 266 quindecies du code des douanes est ainsi modifié :
 1° Au I, après la seconde occurrence du mot : « tableau », sont insérés les mots : « , ainsi que tous les carburants équivalents, au sens du 3 de l’article 2 de la directive 2003/96/CE du Conseil du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l’électricité, au gazole de l’indice 22 et autorisés conformément au 1 de l’article 265 ter, » ;
 
 <!-- p. 24 -->
-<!-- entete-page: – 24 – -->
 
 2° Le III est ainsi modifié :
 
@@ -695,7 +673,6 @@ I. – Le livre Ier du code général des impôts est ainsi modifié :
 a) Le 1 est ainsi modifié :
 
 <!-- p. 25 -->
-<!-- entete-page: – 25 – -->
 
 - le premier alinéa est remplacé par trois alinéas ainsi rédigés :
 
@@ -724,7 +701,6 @@ b) Le 2 est ainsi modifié :
 - les b et f sont abrogés ;
 
 <!-- p. 26 -->
-<!-- entete-page: – 26 – -->
 
 c) Le 4 est ainsi modifié :
 
@@ -759,7 +735,6 @@ d) Le b du 6 est abrogé ;
 a) Le II est ainsi modifié :
 
 <!-- p. 27 -->
-<!-- entete-page: – 27 – -->
 
 - à la fin du 1°, les mots : « les limites mentionnées au 1° du I de l’article 293 B » sont remplacés par les mots : « le seuil prévu au 1° du 1 du même article 50-0 » ;
 
@@ -782,7 +757,6 @@ III. – A. – 1. Les 1° à 4° du I et le II s’appliquent à compter de l�
 \2. Pour les travailleurs indépendants relevant du régime prévu à l’article L. 133-6-8 du code de la sécurité sociale, les dispositions du I s’appliquent aux cotisations dues au titre des périodes courant à compter du 1er janvier 2018.
 
 <!-- p. 28 -->
-<!-- entete-page: – 28 – -->
 
 B. – L’option prévue au I de l’article 151-0 du code général des impôts pour les revenus de l’année 2018 peut être exercée, dans les conditions prévues au IV du même article, avant le 1er avril 2018.
 
@@ -813,7 +787,6 @@ b) Après le même premier alinéa, il est inséré un alinéa ainsi rédigé :
 « Les revenus tirés de l’exercice des activités mentionnées au premier alinéa ne peuvent pas donner lieu aux déductions pour investissement et pour aléas prévues respectivement aux articles 72 D et 72 D bis, ni bénéficier de l’abattement prévu à l’article 73 B et du dispositif d’étalement prévu à l’article 75-0 A. Les déficits provenant de l’exercice desdites activités ne peuvent pas être imputés sur le revenu global mentionné au I de l’article 156. » ;
 
 <!-- p. 29 -->
-<!-- entete-page: – 29 – -->
 
 c) La première phrase du second alinéa est ainsi modifiée :
 
@@ -850,7 +823,6 @@ b) Après le c, il est inséré un d ainsi rédigé :
 c) L’avant-dernier alinéa est ainsi modifié :
 
 <!-- p. 30 -->
-<!-- entete-page: – 30 – -->
 
 - à la première phrase, après la première occurrence du mot : « locaux », sont insérés les mots : « à usage de bureaux ou à usage commercial ou industriel ou les terrains à bâtir doivent être situés dans des communes situées dans des zones géographiques se caractérisant par un déséquilibre particulièrement important entre l’offre et la demande de logements. Les locaux » ;
 
@@ -879,7 +851,6 @@ II. – Le III de l’article 1764 du code général des impôts est ainsi modif
 III. – À la fin du III de l’article 10 de la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, l’année : « 2017 » est remplacée par les mots : « 2020, ainsi qu’aux promesses unilatérales ou synallagmatiques de vente conclues entre le 1er janvier 2018 et le 31 décembre 2020 inclus, à condition que la cession soit réalisée au plus tard le 31 décembre 2022 ».
 
 <!-- p. 31 -->
-<!-- entete-page: – 31 – -->
 
 IV. – Les I et II s’appliquent aux cessions réalisées entre le 1er janvier 2018 et le 31 décembre 2020 inclus et aux promesses unilatérales ou synallagmatiques de vente conclues entre le 1er janvier 2018 et le 31 décembre 2020 inclus, à condition que la cession soit réalisée au plus tard le 31 décembre 2022.
 
@@ -900,7 +871,6 @@ I. – Les communes auxquelles n’est pas applicable l’article 7 de la loi n�
 II. – Le Gouvernement remet au Parlement, avant le 1er juin 2018, un rapport sur la mise en œuvre de la sortie progressive des effets du dispositif des zones de revitalisation rurale pour les communes concernées, notamment par des expérimentations et politiques contractuelles avec l’ensemble des collectivités territoriales compétentes. Ce rapport étudie la pertinence qu’il y a eu à substituer aux critères existants le revenu médian de chaque commune concernée.
 
 <!-- p. 32 -->
-<!-- entete-page: – 32 – -->
 
 III. – Le 1° du A du II de l’article 1465 A du code général des impôts est complété par les mots : « ou sa population connaît depuis les quatre dernières décennies un déclin de 30 % ou plus à condition qu’il se trouve dans un arrondissement composé majoritairement de communes classées en zone de revitalisation rurale et dont la population est supérieure à 70 % de l’arrondissement ».
 
@@ -925,7 +895,6 @@ a) Le 1 du I  est ainsi modifié :
 b) Le 2 du même I est complété par un c ainsi rédigé :
 
 <!-- p. 33 -->
-<!-- entete-page: – 33 – -->
 
 « c) Aux revenus mentionnés aux articles 163 quinquies B à 163 quinquies C bis exonérés d’impôt sur le revenu dans les conditions prévues aux articles 163 quinquies B à 163 quinquies C bis. » ;
 
@@ -950,7 +919,6 @@ b) Au dernier alinéa, après le mot : « autre », sont insérés les mots : «
 « Pour la détermination des gains nets de cession de bons ou contrats mentionnés au I de l’article 125-0 A, le prix d’acquisition est déterminé en tenant compte des primes versées par le cédant sur le bon ou le contrat cédé et qui n’ont pas fait l’objet d’un remboursement en capital à la date de la cession. Le quatrième alinéa du même I ne s’applique pas à ces gains. » ;
 
 <!-- p. 34 -->
-<!-- entete-page: – 34 – -->
 
 8° Au premier alinéa de l’article 124 D, la référence : « 1° bis du III bis de l’article 125 A » est remplacée par la référence : « premier alinéa de l’article 124 B » ;
 
@@ -975,7 +943,6 @@ b) Le II est ainsi modifié :
 - le premier alinéa du 1° est supprimé et les 1° bis et 2° sont abrogés ;
 
 <!-- p. 35 -->
-<!-- entete-page: – 35 – -->
 
 - sont ajoutés six alinéas ainsi rédigés :
 
@@ -1002,7 +969,6 @@ c) Le  II bis est ainsi modifié :
 - sont ajoutés deux alinéas ainsi rédigés :
 
 <!-- p. 36 -->
-<!-- entete-page: – 36 – -->
 
 « Les prélèvements mentionnés au premier alinéa du présent II bis libèrent les revenus auxquels ils s’appliquent de l’impôt sur le revenu ou sur les bénéfices.
 
@@ -1027,7 +993,6 @@ b) Le I bis est abrogé ;
 c) Après le premier alinéa du III, il est inséré un alinéa ainsi rédigé :
 
 <!-- p. 37 -->
-<!-- entete-page: – 37 – -->
 
 « Le premier alinéa du présent III s’applique quels que soient la qualité du bénéficiaire desdits revenus et produits et le lieu de son domicile fiscal ou de son siège social. » ;
 
@@ -1058,7 +1023,6 @@ f) Le V est ainsi rédigé :
 a) Au I, les mots : « sont assujetties au prélèvement prévu audit I, aux taux fixés au III bis de ce même article » sont remplacés par les mots : « ou de produits et gains mentionnés au 2 du II de l’article 125-0 A sont assujetties au prélèvement prévu au I de l’article 125 A, aux taux fixés, selon les cas, au III bis du même article 125 A ou au 2 du II de l’article 125-0 A » ;
 
 <!-- p. 38 -->
-<!-- entete-page: – 38 – -->
 
 b) La première phrase du premier alinéa du II est ainsi modifiée :
 
@@ -1087,7 +1051,6 @@ a) Le 2° du I est ainsi modifié :
 - au b, le mot : « exception » est remplacé par le mot : « exclusion » et la référence : « au e du 3° du 3 du I » est remplacée par la référence : « au c du 3° du II » ;
 
 <!-- p. 39 -->
-<!-- entete-page: – 39 – -->
 
 - au c, les références : « au premier alinéa du d et au e du 3° du 3 du I » sont remplacées par les références : « au premier alinéa du b et au c du 3° du II » ;
 
@@ -1108,7 +1071,6 @@ a) Le I est ainsi modifié :
 - à l’avant-dernier alinéa, les mots : « est réduit des abattements mentionnés au 1 du même article 150-0 D ou à l’article 150-0 D ter » sont remplacés par les mots : « est, le cas échéant, réduit des abattements mentionnés aux 1 ter ou 1 quater du même article 150-0 D ou à l’article 150-0 D ter dans les conditions prévues par ces mêmes articles dans leur rédaction en vigueur à la date de perception ou de réalisation desdites distributions ou plus-values » ;
 
 <!-- p. 40 -->
-<!-- entete-page: – 40 – -->
 
 - avant le dernier alinéa, il est inséré un alinéa ainsi rédigé :
 
@@ -1141,7 +1103,6 @@ b) Le 1 ter est ainsi modifié :
 c) Le 1 quater est ainsi rédigé :
 
 <!-- p. 41 -->
-<!-- entete-page: – 41 – -->
 
 « 1 quater. Par dérogation au 1 ter, les gains nets résultant de la cession à titre onéreux ou retirés du rachat d’actions ou de parts de sociétés ou de droits démembrés portant sur ces actions ou parts, mentionnés à l’article 150-0 A, sont réduits d’un abattement au taux mentionné au A lorsque les conditions prévues au B sont remplies.
 
@@ -1168,7 +1129,6 @@ c) Le 1 quater est ainsi rédigé :
 « d) Elle est passible de l’impôt sur les bénéfices ou d’un impôt équivalent ;
 
 <!-- p. 42 -->
-<!-- entete-page: – 42 – -->
 
 « e) Elle a son siège social dans un État membre de l’Union européenne ou dans un autre État partie à l’accord sur l’Espace économique européen ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales ;
 
@@ -1191,7 +1151,6 @@ d) Le 1 quinquies est ainsi modifié :
 - au 7°, les mots : « au titre desquelles l’avantage salarial défini au I de l’article 80 quaterdecies du présent code est imposé dans la catégorie des traitements et salaires selon les modalités prévues au 3 de l’article 200 A » sont supprimés ;
 
 <!-- p. 43 -->
-<!-- entete-page: – 43 – -->
 
 - au dix-septième alinéa, après les mots : « alinéa du », est insérée la référence : « A du » ;
 
@@ -1214,7 +1173,6 @@ f) Le 11 est ainsi rédigé :
 « L’abattement fixe prévu au premier alinéa du présent 1 s’applique à l’ensemble des gains afférents à des actions, parts, ou droits démembrés portant sur ces actions ou parts, émises par une même société et, si cette société est issue d’une scission intervenue au cours des deux années précédant la cession à titre onéreux ou le rachat, par les autres sociétés issues de cette même scission.
 
 <!-- p. 44 -->
-<!-- entete-page: – 44 – -->
 
 « 2. Le complément de prix prévu au 2 du I de l’article 150-0 A, afférent à la cession de titres ou de droits mentionnés au 1 du présent I, est réduit de l’abattement fixe prévu au même 1, à hauteur de la fraction non utilisée lors de cette cession.
 
@@ -1237,7 +1195,6 @@ f) Le 11 est ainsi rédigé :
 « b) Avoir détenu directement ou par l’intermédiaire d’une société qui relève des articles 8 à 8 ter ou par l’intermédiaire de son conjoint ou partenaire lié par un pacte civil de solidarité ou de leurs ascendants ou descendants ou de leurs frères et sœurs, de manière continue pendant les cinq années précédant la cession, au moins 25 % des droits de vote ou des droits dans les bénéfices sociaux de la société dont les titres ou droits sont cédés ;
 
 <!-- p. 45 -->
-<!-- entete-page: – 45 – -->
 
 « c) Cesser toute fonction dans la société dont les titres ou droits sont cédés et faire valoir ses droits à la retraite dans les deux années suivant ou précédant la cession ;
 
@@ -1262,7 +1219,6 @@ f) Le 11 est ainsi rédigé :
 « 2° Aux gains nets de cession d’actions de sociétés d’investissement mentionnées aux 1° bis et 3° septies de l’article 208 et de sociétés unipersonnelles d’investissement à risque pendant la période au cours de laquelle elles bénéficient de l’exonération d’impôt sur les sociétés prévue à l’article 208 D, ainsi que des sociétés de même nature établies hors de France et soumises à un régime fiscal équivalent ;
 
 <!-- p. 46 -->
-<!-- entete-page: – 46 – -->
 
 « 3° Aux gains nets de cession d’actions des sociétés de placement à prépondérance immobilière à capital variable régies par les articles L. 214-62 à L. 214-70 du code monétaire et financier et des sociétés de même nature établies hors de France et soumises à un régime fiscal équivalent ;
 
@@ -1289,7 +1245,6 @@ a) Au premier alinéa du 1, la référence : « 6 » est remplacée par la réf�
 b) Le 3 est ainsi modifié :
 
 <!-- p. 47 -->
-<!-- entete-page: – 47 – -->
 
 - le premier alinéa du 1° est ainsi rédigé :
 
@@ -1310,7 +1265,6 @@ b) Le 3 est ainsi modifié :
 « d) Les fonds de placement immobilier mentionnés à l’article 239 nonies ainsi que les organismes comparables, constitués sur le fondement d’un droit étranger et établis dans un autre État membre de l’Union européenne ou dans un autre État partie à l’accord sur l’Espace économique européen ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales. » ;
 
 <!-- p. 48 -->
-<!-- entete-page: – 48 – -->
 
 c) L’avant-dernier alinéa du 6 est supprimé ;
 
@@ -1339,7 +1293,6 @@ b) À la première phrase du second alinéa, les mots : « , le taux est porté 
 22° Le 1 du II de l’article 163 quinquies C est ainsi modifié :
 
 <!-- p. 49 -->
-<!-- entete-page: – 49 – -->
 
 a) À la première phrase du premier alinéa, la référence : « au 2 de l’article 200 A » est remplacée par les références : « aux 1 ou 2 de l’article 200 A » et le taux : « 30 % » est remplacé par le taux : « 12,8 % » ;
 
@@ -1368,7 +1321,6 @@ b) Le 1 du II bis est ainsi modifié :
 - au second alinéa, le mot : « premier » est remplacé, deux fois, par le mot : « deuxième » ;
 
 <!-- p. 50 -->
-<!-- entete-page: – 50 – -->
 
 c) À la première phrase du cinquième alinéa du 1 du V, le taux : « 30 % » est remplacé par le taux : « 12,8 % » et sont ajoutés les mots : « , retenues pour leur montant brut sans qu’il soit fait application, le cas échéant, des abattements mentionnés aux 2 bis et 3 du I » ;
 
@@ -1397,7 +1349,6 @@ a) Après le premier alinéa, il est inséré un 1° ainsi rédigé :
 « 1° Pour les bénéficiaires personnes morales ou organismes, quelle que soit leur forme : » ;
 
 <!-- p. 51 -->
-<!-- entete-page: – 51 – -->
 
 b) Au troisième alinéa, les mots : « la Communauté » sont remplacés par les mots : « l’Union » ;
 
@@ -1426,7 +1377,6 @@ a) Le 1 est ainsi rétabli :
 « 1° Les revenus de capitaux mobiliers mentionnés au VII de la 1ère sous-section de la section II du présent chapitre, à l’exception des revenus expressément exonérés de l’impôt en vertu des articles 125-0 A, 155 B, 157 et 163 quinquies B à 163 quinquies C bis, des produits des bons ou contrats de capitalisation ou placements de même nature mentionnés au 6° de l’article 120 et au 1° du I de l’article 125-0 A, attachés à des primes versées jusqu’au 26 septembre 2017, ainsi que des revenus qui sont pris en compte pour la détermination du bénéfice imposable d’une entreprise industrielle, commerciale, artisanale ou agricole, ou d’une profession non commerciale. Sont également soumis à l’imposition forfaitaire les produits mentionnés au 5 de l’article 13 qui se rattachent à la catégorie des revenus de capitaux mobiliers.
 
 <!-- p. 52 -->
-<!-- entete-page: – 52 – -->
 
 « Pour le calcul de l’impôt dû, les revenus mentionnés au premier alinéa du présent 1° sont retenus pour leur montant brut, sous réserve, le cas échéant, de l’application des articles 124 C, 125-00 A et 125-0 A.
 
@@ -1441,7 +1391,6 @@ a) Le 1 est ainsi rétabli :
 « a) Pour le montant total desdits produits, lorsque le montant des primes versées sur le bon ou contrat ou placement auquel se rattachent ces produits ainsi que sur les autres bons ou contrats ou placements dont est titulaire le bénéficiaire desdits produits et qui, au 31 décembre de l’année qui précède le fait générateur d’imposition des produits concernés, n’ont pas déjà fait l’objet d’un remboursement en capital, n’excède pas le seuil de 150 000 €. Pour l’application du présent alinéa, en cas de démembrement de propriété du bon ou contrat, les primes versées sur ce bon ou contrat ne sont prises en compte que pour la détermination du seuil applicable à l’usufruitier ;
 
 <!-- p. 53 -->
-<!-- entete-page: – 53 – -->
 
 « b) Lorsque le montant des primes tel que déterminé au a du présent 2° excède le seuil de 150 000 €, pour la seule fraction de ces produits déterminée en multipliant le montant total desdits produits par le rapport existant entre :
 
@@ -1464,7 +1413,6 @@ c) Le 2 ter est ainsi rédigé :
 « 1° Le taux applicable aux plus-values résultant d’opérations d’apport réalisées entre le 14 novembre et le 31 décembre 2012 est déterminé conformément au A du IV de l’article 10 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 ;
 
 <!-- p. 54 -->
-<!-- entete-page: – 54 – -->
 
 « 2° Le taux applicable aux plus-values résultant d’opérations d’apport réalisées entre le 1er janvier 2013 et le 31 décembre 2017 est égal au rapport entre les deux termes suivants :
 
@@ -1483,7 +1431,6 @@ c) Le 2 ter est ainsi rédigé :
 « 1° Le numérateur, constitué par le résultat de la différence entre, d’une part, le montant de la contribution qui aurait résulté, au titre de l’année de l’apport, de l’application de l’article 223 sexies au revenu fiscal de référence défini à ce même article, majoré du montant de l’ensemble des plus-values mentionnées au premier alinéa du présent b réalisées au titre de la même année, et, d’autre part, le montant de la contribution due le cas échéant dans les conditions dudit article 223 sexies ;
 
 <!-- p. 55 -->
-<!-- entete-page: – 55 – -->
 
 « 2° Le dénominateur, constitué par l’ensemble des plus-values mentionnées au premier alinéa du présent b retenues au 1° du présent b. » ;
 
@@ -1512,7 +1459,6 @@ a) Le premier alinéa est ainsi modifié :
 - la dernière phrase est supprimée ;
 
 <!-- p. 56 -->
-<!-- entete-page: – 56 – -->
 
 b) Au début du deuxième alinéa, est insérée une phrase ainsi rédigée : « Le prélèvement mentionné au premier alinéa est fixé au taux prévu au deuxième alinéa du I de l’article 219 lorsqu’il est dû par une personne morale ou un organisme quelle qu’en soit la forme et au taux de 12,8 % lorsqu’il est dû par une personne physique. » ;
 
@@ -1539,7 +1485,6 @@ b) Au c, les références : «  au II de l’article 125-0 A, aux I bis, II, III
 38° L’article 1678 quater, dans sa rédaction résultant de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016, est ainsi modifié :
 
 <!-- p. 57 -->
-<!-- entete-page: – 57 – -->
 
 a) À la première phrase du premier alinéa du I, les mots : « le prélèvement d’office sur les bons et titres anonymes mentionné à l’article 990 A, » sont supprimés et les mots : « le prélèvement sur les produits attachés aux bons ou contrats de capitalisation ainsi qu’aux placements de même nature mentionné au II de l’article 125-0 A » sont remplacés par les mots : « les prélèvements sur les produits attachés aux bons ou contrats de capitalisation ainsi qu’aux placements de même nature mentionnés aux 1 ou 2 du II de l’article 125-0 A » ;
 
@@ -1568,7 +1513,6 @@ a) Le I est ainsi modifié :
 - au b du 2°, la référence : « au premier alinéa du 1° de l’article 885 O bis » est remplacée par les références : « aux deuxième à quatrième alinéas du a du 2° du II de l’article 150-0 D ter » et la référence : « second alinéa de ce même 1° » est remplacée par la référence : « dernier alinéa de ce même a » ;
 
 <!-- p. 58 -->
-<!-- entete-page: – 58 – -->
 
 b) Le III est ainsi modifié :
 
@@ -1599,7 +1543,6 @@ e) Le C du même IV est ainsi modifié :
 - au 3, les références : « des articles 787 B et 885 I bis » sont remplacées par la référence : « de l’article 787 B » ;
 
 <!-- p. 59 -->
-<!-- entete-page: – 59 – -->
 
 4° Au second alinéa de l’article L. 561-14-2, les mots : « à l’article L. 561-5 établis en raison des opérations sur les bons, titres et contrats mentionnés à l’article 990 A du code général des impôts et » sont supprimés et, à la fin, les mots : « de ce code » sont remplacés par les mots : « du code général des impôts » ;
 
@@ -1630,7 +1573,6 @@ a) Au premier alinéa du I, les références : « au II de l’article 125-0 A, 
 b) Au 1° du II, après le mot : « habitation, », sont insérés les mots : « ouverts jusqu’au 31 décembre 2017, ».
 
 <!-- p. 60 -->
-<!-- entete-page: – 60 – -->
 
 V. – À la troisième phrase du troisième alinéa de l’article L. 16 du livre des procédures fiscales, après le mot : « impôts », sont insérés les mots : « dans sa rédaction antérieure à la loi n°     du      de finances pour 2018 ».
 
@@ -1653,7 +1595,6 @@ G. – Le présent article s’applique :
 1° À l’avantage salarial mentionné au I de l’article 80 quaterdecies du code général des impôts afférent aux actions gratuites dont l’attribution a été autorisée par une décision de l’assemblée générale extraordinaire postérieure à la publication de la présente loi.
 
 <!-- p. 61 -->
-<!-- entete-page: – 61 – -->
 
 Toutefois, l’abattement fixe mentionné à l’article 150-0 D ter du code général des impôts, dans sa rédaction résultant de la présente loi, s’applique à l’avantage salarial mentionné au I de l’article 80 quaterdecies du même code afférent aux actions gratuites dont l’attribution a été autorisée par une décision de l’assemblée générale extraordinaire prise entre le 8 août 2015 et la date de la publication de la présente loi. Cet abattement s’applique en priorité sur le gain mentionné au V du même article 80 quaterdecies puis, pour le surplus éventuel, sur l’avantage salarial précité.
 
@@ -1670,7 +1611,6 @@ VII. – Un comité de suivi placé auprès du Premier ministre est chargé de v
 À la fin du premier alinéa du 1 du I de l’article 39 quindecies du code général des impôts, le taux : « 16 % » est remplacé par le taux : « 12,8 % ».
 
 <!-- p. 62 -->
-<!-- entete-page: – 62 – -->
 
 ## Article 30
 
@@ -1701,7 +1641,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « 2° Les personnes physiques n’ayant pas leur domicile fiscal en France, à raison des biens et droits immobiliers mentionnés au 1° de l’article 965 situés en France et des parts ou actions de sociétés ou organismes mentionnés au 2° du même article 965, à hauteur de la fraction de leur valeur représentative de ces mêmes biens et droits immobiliers.
 
 <!-- p. 63 -->
-<!-- entete-page: – 63 – -->
 
 « Sauf dans les cas prévus aux a et b du 4 de l’article 6, les couples mariés font l’objet d’une imposition commune.
 
@@ -1726,7 +1665,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « Ne sont pas prises en compte, pour la détermination de la fraction mentionnée au premier alinéa du présent 2°, les parts ou actions de sociétés ou d’organismes qui ont pour activité une activité industrielle, commerciale, artisanale, agricole ou libérale détenues, directement ou indirectement, par la société ou l’organisme mentionné au même premier alinéa, lorsque le redevable détient indirectement et, le cas échéant, directement, seul ou conjointement avec les personnes mentionnées au 1°, moins de 10 % du capital et des droits de vote de ces sociétés ou organismes.
 
 <!-- p. 64 -->
-<!-- entete-page: – 64 – -->
 
 « Par exception aux troisième et quatrième alinéas du présent 2°, sont pris en compte pour la détermination de la fraction mentionnée au premier alinéa du présent 2°, sous réserve des exclusions prévues aux a et b du présent 2°, les biens et droits immobiliers détenus directement par les sociétés ou organismes que le redevable, seul ou conjointement avec les personnes mentionnées au 1° du présent article, contrôle au sens du 2° du III de l’article 150-0 B ter, ou dont le redevable ou l’une des personnes mentionnées au 1° du présent article se réserve la jouissance en fait ou en droit.
 
@@ -1741,7 +1679,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « Le premier alinéa du présent 3° ne s’applique pas si le redevable contrôle, au sens du 2° du III de l’article 150-0 B ter, la société ou l’organisme qui détient directement les biens ou droits immobiliers imposables ou si l’une des personnes mentionnée au 1° du présent article se réserve, en fait ou en droit, la jouissance des biens ou droits immobiliers que le redevable détient indirectement ou si le redevable détient directement ou indirectement, seul ou conjointement avec les personnes mentionnées au même 1°, plus de 10 % du capital ou des droits de vote de la société ou de l’organisme qui détient directement les biens ou droits immobiliers imposables.
 
 <!-- p. 65 -->
-<!-- entete-page: – 65 – -->
 
 « Art. 966. – I. – Pour l’application de l’article 965, n’est pas considérée comme une activité industrielle, commerciale, artisanale, agricole ou libérale l’exercice par une société ou un organisme d’une activité de gestion de son propre patrimoine immobilier.
 
@@ -1758,7 +1695,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « 1° La constitution de l’usufruit résulte de l’application de l’article 757 du code civil, de l’article 767 du même code dans sa rédaction antérieure à la loi n° 2001-1135 du 3 décembre 2001 relative aux droits du conjoint survivant et des enfants adultérins et modernisant diverses dispositions de droit successoral, de l’article 1094 dudit code dans sa rédaction antérieure à la loi n° 2006-728 du 23 juin 2006 portant réforme des successions et des libéralités ou de l’article 1098 du même code. Les biens dont la propriété est démembrée en application d’autres dispositions, notamment de l’article 1094-1 du même code, ne peuvent faire l’objet de cette imposition répartie ;
 
 <!-- p. 66 -->
-<!-- entete-page: – 66 – -->
 
 « 2° Le démembrement de propriété résulte de la vente d’un bien dont le vendeur s’est réservé l’usufruit, le droit d’usage ou d’habitation et que l’acquéreur n’est pas l’une des personnes mentionnées à l’article 751 du présent code ;
 
@@ -1775,7 +1711,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « Art. 971. – I. – Les droits afférents à un contrat de crédit-bail conclu dans les conditions prévues au 2 de l’article L. 313-7 du code monétaire et financier sont compris, pour la valeur des actifs mentionnés à l’article 965 qui font l’objet du contrat appréciée au 1er janvier de l’année d’imposition, sous déduction du montant des loyers et du montant de l’option d’achat restant à courir jusqu’à l’expiration du bail, dans le patrimoine du preneur, qu’il soit le redevable mentionné au 1° du même article 965 ou une société ou un organisme mentionné au 2° dudit article 965.
 
 <!-- p. 67 -->
-<!-- entete-page: – 67 – -->
 
 « II. – Les droits afférents à un contrat de location-accession régi par la loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière pour la valeur des actifs mentionnés à l’article 965 qui font l’objet du contrat appréciée au 1er janvier de l’année d’imposition, sous déduction des redevances et du montant de l’option d’achat restant à courir jusqu’au terme du délai prévu pour la levée d’option, sont également compris dans le patrimoine de l’accédant.
 
@@ -1788,7 +1723,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « 2° De fonds d’investissement à vocation générale mentionnés à l’article L. 214-24-24 du même code, de fonds de capital investissement mentionnés à l’article L. 214-27 dudit code, de fonds de fonds alternatifs mentionnés à l’article L. 214-139 du même code, de fonds professionnels à vocation générale mentionnés à l’article L. 214-143 du même code, de fonds déclarés mentionnés à l’article L. 214-152 du même code et de fonds d’épargne salariale mentionnés à l’article L. 214-163 du même code, à l’exception des fonds relevant de l’une de ces catégories qui réservent la souscription ou l’acquisition de leurs parts ou actions en application de l’article L. 214-26-1 du même code ;
 
 <!-- p. 68 -->
-<!-- entete-page: – 68 – -->
 
 « 3° De sociétés d’investissement à capital fixe mentionnées à l’article L. 214-127 du même code et d’organismes de financement mentionnés à l’article L. 214-166-1 du même code.
 
@@ -1811,7 +1745,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « 2° Auprès d’une personne mentionnée au 1° de l’article 965, pour l’acquisition d’un bien ou droit immobilier imposable ou pour des dépenses mentionnées aux 2° et 3° du I de l’article 974 afférentes à ces mêmes actifs, à proportion de la participation que détient cette personne dans la société ou l’organisme, seule ou conjointement avec les autres personnes mentionnées au 1° de l’article 965 ;
 
 <!-- p. 69 -->
-<!-- entete-page: – 69 – -->
 
 « 3° Auprès d’une personne mentionnée au 2° du III de l’article 974, pour l’acquisition d’un bien ou droit immobilier imposable ou pour des dépenses mentionnées aux 2° et 3° du I du même article 974 afférentes à ces mêmes actifs, à proportion de la participation que détient cette personne dans la société ou l’organisme, seule ou conjointement avec les autres personnes mentionnées au 1° de l’article 965 ;
 
@@ -1832,7 +1765,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « 2° Afférentes à des dépenses de réparation et d’entretien effectivement supportées par le propriétaire ou supportées pour le compte du locataire par le propriétaire dont celui-ci n’a pu obtenir le remboursement, au 31 décembre de l’année du départ du locataire ;
 
 <!-- p. 70 -->
-<!-- entete-page: – 70 – -->
 
 « 3° Afférentes à des dépenses d’amélioration, de construction, de reconstruction ou d’agrandissement ;
 
@@ -1851,7 +1783,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « 2° Contractés directement, ou indirectement par l’intermédiaire d’une ou de plusieurs sociétés ou organismes interposés, auprès d’un ascendant, descendant autre que celui mentionné au 1°, frère ou sœur de l’une des personnes physiques mentionnées au même 1°, sauf si le redevable justifie du caractère normal des conditions du prêt, notamment du respect du terme des échéances, du montant et du caractère effectif des remboursements ;
 
 <!-- p. 71 -->
-<!-- entete-page: – 71 – -->
 
 « 3° Contractés par l’une des personnes mentionnées au 1° auprès d’une société ou organisme que, seule ou conjointement avec son conjoint, son partenaire lié par un pacte civil de solidarité ou son concubin notoire mentionnés à l’article 964, leurs ascendants ou descendants ou leurs frères et sœurs, elle contrôle au sens du 2° du III de l’article 150-0 B ter, directement ou par l’intermédiaire d’une ou de plusieurs sociétés ou organismes interposés, sauf si le redevable justifie du caractère normal des conditions du prêt, notamment du respect du terme des échéances, du montant et du caractère effectif des remboursements.
 
@@ -1870,7 +1801,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « II. – Sont également exonérés les biens ou droits immobiliers mentionnés au 1° de l’article 965 et les parts ou actions mentionnées au 2° du même article 965 représentatives de ces mêmes biens ou droits, lorsque ces biens et droits immobiliers sont affectés à l’activité industrielle, commerciale, artisanale, agricole ou libérale d’une société de personnes soumise à l’impôt sur le revenu mentionnée aux articles 8 et 8 ter dans laquelle les personnes mentionnées au premier alinéa du I du présent article exercent leur activité principale.
 
 <!-- p. 72 -->
-<!-- entete-page: – 72 – -->
 
 « Les biens ou droits mentionnés au premier alinéa du présent II affectés à l’activité industrielle, commerciale, artisanale, agricole ou libérale de plusieurs sociétés de personnes dans lesquelles le redevable remplit les conditions prévues au même premier alinéa sont également exonérés lorsque les sociétés ont des activités soit similaires, soit connexes et complémentaires. Toutefois, pour l’application du présent alinéa, la condition d’activité principale s’apprécie au regard de l’ensemble des sociétés précitées.
 
@@ -1883,7 +1813,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « 2° Détienne 25 % au moins des droits de vote attachés aux titres émis par la société, directement ou par l’intermédiaire de son conjoint, de leurs ascendants ou descendants ou de leurs frères et sœurs.
 
 <!-- p. 73 -->
-<!-- entete-page: – 73 – -->
 
 « Les titres détenus dans les mêmes conditions dans une société possédant une participation dans la société dans laquelle le redevable exerce ses fonctions sont pris en compte à proportion de cette participation.
 
@@ -1902,7 +1831,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « IV. – 1. Sont également exonérés les biens ou droits immobiliers mentionnés au 1° de l’article 965 et les parts ou actions mentionnées au 2° du même article 965 représentatives de ces mêmes biens ou droits, lorsque ces biens et droits immobiliers sont affectés à l’activité industrielle, commerciale, artisanale, agricole ou libérale de plusieurs sociétés soumises, de droit ou sur option, à l’impôt sur les sociétés lorsque chaque participation, prise isolément, satisfait aux conditions prévues au III. Toutefois, la condition de rémunération prévue à la seconde phrase du second alinéa du 1° du 1 du même III est respectée si la somme des rémunérations perçues au titre des fonctions énumérées au premier alinéa du même 1° dans les sociétés dont le redevable possède des parts ou actions représente plus de la moitié des revenus mentionnés à la même phrase.
 
 <!-- p. 74 -->
-<!-- entete-page: – 74 – -->
 
 « Lorsque les sociétés mentionnées au premier alinéa du présent 1 ont des activités soit similaires, soit connexes et complémentaires, la condition de rémunération normale s’apprécie au regard des fonctions exercées dans l’ensemble des sociétés dont les parts ou actions répondent aux conditions du III.
 
@@ -1919,7 +1847,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « VI. – Les biens ou droits immobiliers affectés à des sociétés mentionnées aux II à IV qui n’en ont pas la propriété sont exonérés à hauteur de la participation du redevable dans les sociétés auxquelles ils sont affectés.
 
 <!-- p. 75 -->
-<!-- entete-page: – 75 – -->
 
 « Art. 976. – I. – Les propriétés en nature de bois et forêts sont exonérées à concurrence des trois quarts de leur valeur imposable si les conditions prévues au 2° du 2 de l’article 793 sont satisfaites.
 
@@ -1934,7 +1861,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « À défaut de remplir les deux dernières conditions du premier alinéa du présent IV, ces mêmes biens sont, sous réserve que les baux à long terme ou les baux cessibles consentis par le groupement répondent aux conditions prévues au second alinéa du III, exonérés à concurrence des trois quarts de leur valeur si la valeur totale des parts détenues n’excède pas 101 897 € et pour moitié au delà de cette limite.
 
 <!-- p. 76 -->
-<!-- entete-page: – 76 – -->
 
 « V. – Les biens ruraux et les parts de groupements fonciers agricoles et de groupements agricoles fonciers représentatives de ces mêmes biens, donnés à bail dans les conditions prévues au premier alinéa du III à une société à objet principalement agricole contrôlée à plus de 50 % par les personnes mentionnées au même premier alinéa, sont exonérés à concurrence de la participation détenue dans la société locataire par celles des personnes précitées qui y exercent leur activité professionnelle principale.
 
@@ -1962,7 +1888,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « 2. Pour les redevables dont le patrimoine imposable a une valeur nette  taxable égale ou supérieure à 1 300 000 € et inférieure à 1 400 000 €, le montant de l’impôt calculé selon le tarif prévu au tableau du 1 est réduit d’une somme égale à 17 500 € - 1,25 % P, où P est la valeur nette taxable du patrimoine.
 
 <!-- p. 77 -->
-<!-- entete-page: – 77 – -->
 
 « Art. 978. – I. – Le redevable peut imputer sur l’impôt sur la fortune immobilière, dans la limite de 50 000 €, 75 % du montant des dons en numéraire et dons en pleine propriété de titres de sociétés admis aux négociations sur un marché réglementé français ou étranger effectués au profit :
 
@@ -1987,7 +1912,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « 10° Des associations reconnues d’utilité publique de financement et d’accompagnement de la création et de la reprise d’entreprises dont la liste est fixée par arrêté conjoint des ministres chargés de l’économie et du budget.
 
 <!-- p. 78 -->
-<!-- entete-page: – 78 – -->
 
 « Ouvrent également droit à la réduction d’impôt les dons et versements effectués au profit d’organismes agréés dans les conditions prévues à l’article 1649 nonies dont le siège est situé dans un État membre de l’Union européenne ou dans un autre État partie à l’accord sur l’Espace économique européen ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales. L’agrément est accordé aux organismes poursuivant des objectifs et présentant des caractéristiques similaires à ceux des organismes dont le siège est situé en France entrant dans le champ d’application du présent I.
 
@@ -2002,7 +1926,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « IV. – Le bénéfice de l’avantage fiscal prévu au I est subordonné au respect du règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis et à la condition que le redevable présente, à la demande de l’administration fiscale, des pièces justificatives attestant le total du montant et la date des versements ainsi que l’identité des bénéficiaires.
 
 <!-- p. 79 -->
-<!-- entete-page: – 79 – -->
 
 « V. – Un décret fixe les obligations déclaratives incombant aux redevables et aux personnes mentionnées au I.
 
@@ -2019,7 +1942,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « Art. 980. – Le montant des impôts dont les caractéristiques sont similaires à celles de l’impôt sur la fortune immobilière acquitté, le cas échéant, hors de France est imputable sur l’impôt exigible en France. Cette imputation est limitée à l’impôt sur la fortune immobilière acquitté au titre des biens et droits immobiliers situés hors de France ou sur la valeur des parts et actions définies au 2° de l’article 965 représentative de ces mêmes biens.
 
 <!-- p. 80 -->
-<!-- entete-page: – 80 – -->
 
 « Section VII
 
@@ -2046,7 +1968,6 @@ I. – A. – Après le chapitre II du titre IV de la première partie du livre 
 « Toutefois, l’obligation de désigner un représentant fiscal ne s’applique ni aux personnes qui ont leur domicile fiscal dans un autre État membre de l’Union européenne ou dans un autre État partie à l’accord sur l’Espace économique européen ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales ainsi qu’une convention d’assistance mutuelle en matière de recouvrement de l’impôt, ni aux personnes mentionnées au 2 du même article 4 B qui exercent leurs fonctions ou sont chargées de mission dans l’un de ces États. »
 
 <!-- p. 81 -->
-<!-- entete-page: – 81 – -->
 
 B. – Le code général des impôts est ainsi modifié :
 
@@ -2069,7 +1990,6 @@ B. – Le code général des impôts est ainsi modifié :
 9° L’article 199 terdecies–0 A est ainsi modifié :
 
 <!-- p. 82 -->
-<!-- entete-page: – 82 – -->
 
 a) Les 1° et 2° et le premier alinéa du 3° du I sont complétés par les mots : « , dans sa rédaction en vigueur au 31 décembre 2017 » ;
 
@@ -2100,7 +2020,6 @@ b) À la fin du premier alinéa du III, les mots : « ou à la réduction d’im
 18° Le I de l’article 990 I est ainsi modifié :
 
 <!-- p. 83 -->
-<!-- entete-page: – 83 – -->
 
 a) À la première phrase du premier alinéa, les références : « aux articles 154 bis, 885 J » sont remplacées par la référence : « à l’article 154 bis » ;
 
@@ -2125,7 +2044,6 @@ b) Le III est ainsi modifié :
 - au b, les mots : « de solidarité sur la fortune » sont remplacés par les mots : « sur la fortune immobilière » et les mots : « biens, droits et produits capitalisés » sont remplacés par les mots : « actifs mentionnés à l’article 965 » ;
 
 <!-- p. 84 -->
-<!-- entete-page: – 84 – -->
 
 - au septième alinéa et à la première phrase de l’avant-dernier alinéa, les mots : « biens, droits et produits capitalisés » sont remplacés par les mots : « actifs mentionnés à l’article 965 » ;
 
@@ -2158,7 +2076,6 @@ a) Le 2 est ainsi modifié :
 b) Au 3, la référence : « 885 W » est remplacée par la référence : « 982 » ;
 
 <!-- p. 85 -->
-<!-- entete-page: – 85 – -->
 
 26° Au premier alinéa du I de l’article 1716 bis, après le mot : « gratuit », sont insérés les mots : « , l’impôt sur la fortune immobilière » ;
 
@@ -2189,7 +2106,6 @@ b) Le c du 2 est abrogé ;
 II. – Le livre des procédures fiscales est ainsi modifié :
 
 <!-- p. 86 -->
-<!-- entete-page: – 86 – -->
 
 1° À la fin de la première phrase du premier alinéa de l’article L. 11 A, les mots : « de solidarité sur la fortune » sont remplacés par les mots : « sur la fortune immobilière » ;
 
@@ -2214,7 +2130,6 @@ b) Au dernier alinéa, les mots : « aux demandes mentionnées aux a et b » son
 7° À l’article L. 102 E, la référence : « 885-0 V bis A » est remplacée par la référence : « 978 » ;
 
 <!-- p. 87 -->
-<!-- entete-page: – 87 – -->
 
 8° Au premier alinéa de l’article L. 107 B, les mots : « de solidarité sur la fortune » sont remplacés par les mots : « sur la fortune immobilière » ;
 
@@ -2243,7 +2158,6 @@ III. – Au premier alinéa du V de l’article L. 4122-8 du code de la défense
 IV. – Le titre Ier du livre II du code monétaire et financier est ainsi modifié :
 
 <!-- p. 88 -->
-<!-- entete-page: – 88 – -->
 
 1° Au IV de l’article L. 212-3, les mots : « de solidarité sur la fortune » sont remplacés par les mots : « sur la fortune immobilière » ;
 
@@ -2272,7 +2186,6 @@ B. – 1. Le B du I et les II à VIII s’appliquent au titre de l’impôt sur 
 C. – Par dérogation au B du présent IX, le 34° du B du I est applicable à compter du 1er janvier 2018. Par exception, les dons et versements ouvrant droit aux avantages fiscaux prévus aux articles 885-0 V bis, 885-0 V bis A et 885-0 V bis B du code général des impôts, dans leur rédaction en vigueur au 31 décembre 2017, effectués entre la date limite de dépôt des déclarations mentionnées à l’article 885 W du même code, dans sa rédaction en vigueur au 31 décembre 2017, au titre de l’impôt de solidarité sur la fortune dû au titre de l’année 2017, et le 31 décembre 2017, sont imputables, dans les conditions prévues aux articles 885-0 V bis, 885-0 V bis A et 885-0 V bis B précités dans leur rédaction en vigueur au 31 décembre 2017, sur l’impôt sur la fortune immobilière dû au titre de l’année 2018.
 
 <!-- p. 89 -->
-<!-- entete-page: – 89 – -->
 
 D. – Les certificats fournis et les engagements pris pour bénéficier de l’exonération des propriétés en nature de bois et forêts et des parts de groupements forestiers au titre de l’impôt de solidarité sur la fortune demeurent valables au titre de l’impôt sur la fortune immobilière, pour le temps restant à courir.
 
@@ -2291,7 +2204,6 @@ Le deuxième alinéa de l’article L. 132-23 du code des assurances est ainsi m
 2° Au début de la dernière phrase, le mot : « Toutefois » est remplacé par les mots : « Par ailleurs ».
 
 <!-- p. 90 -->
-<!-- entete-page: – 90 – -->
 
 ## Article 33
 
@@ -2322,7 +2234,6 @@ b) Après le même premier alinéa, sont insérés deux alinéas ainsi rédigés
 « – au Conservatoire de l’espace littoral et des rivages lacustres ;
 
 <!-- p. 91 -->
-<!-- entete-page: – 91 – -->
 
 « – aux organismes mentionnés à l’article L. 742-9 du code de la sécurité intérieure selon des modalités de répartition définies par décret. » ;
 
@@ -2353,7 +2264,6 @@ I. – La section III du chapitre II du titre IV de la première partie du livre
 « Sont considérés comme véhicules de tourisme les voitures particulières au sens du 1 du C de l’annexe II à la directive 2007/46/CE du Parlement européen et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules, ainsi que les véhicules à usages multiples qui, tout en étant classés en catégorie N1 au sens de la même annexe II, sont destinés au transport de voyageurs et de leurs bagages ou de leurs biens.
 
 <!-- p. 92 -->
-<!-- entete-page: – 92 – -->
 
 « 2. Le montant du prélèvement est égal à 500 € par cheval-vapeur à partir du trente-sixième, sans que le montant total de ce prélèvement puisse excéder 8 000 €.
 
@@ -2380,7 +2290,6 @@ L’article 1010 bis du code général des impôts est ainsi modifié :
 « Le 2° ne s’applique qu’à un seul véhicule par bénéficiaire. » ;
 
 <!-- p. 93 -->
-<!-- entete-page: – 93 – -->
 
 2° Les II et III sont ainsi rédigés :
 
@@ -2418,7 +2327,6 @@ III. – Les I et II s’appliquent aux montants distribués dont la mise en pai
 Le 1 du IX de l’article 209 du code général des impôts est complété par une phrase ainsi rédigée : « Est assimilée à une société établie en France au sens du présent 1 toute société ayant son siège dans un État membre de l’Union européenne ou dans un autre État partie à l’accord sur l’Espace économique européen ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales. »
 
 <!-- p. 94 -->
-<!-- entete-page: – 94 – -->
 
 ## Article 39
 
@@ -2451,7 +2359,6 @@ c) Le 2° est ainsi rédigé :
 « 2° Et le produit net de la taxe sur la valeur ajoutée encaissé en 2017. » ;
 
 <!-- p. 95 -->
-<!-- entete-page: – 95 – -->
 
 2° Les deux derniers alinéas sont supprimés ;
 
@@ -2484,7 +2391,6 @@ C. – Le septième alinéa du II de l’article 21 de la loi de finances pour 1
 D. – 1. Le huitième alinéa du A du IV de l’article 29 de la loi n° 2006-396 du 31 mars 2006 pour l’égalité des chances et le septième alinéa du A du III de l’article 27 de la loi n° 2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine sont complétés par une phrase ainsi rédigée : « À compter de 2018, les taux d’évolution fixés depuis 2009 et jusqu’à 2017 sont appliqués à la même compensation. »
 
 <!-- p. 96 -->
-<!-- entete-page: – 96 – -->
 
 \2. Le cinquième alinéa du III de l’article 7 de la loi n° 96-987 du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville est complété par une phrase ainsi rédigée : « À compter de 2018, les taux d’évolution fixés depuis 2009 et jusqu’à 2017 sont appliqués aux mêmes compensations. »
 
@@ -2503,7 +2409,6 @@ H. – Le dernier alinéa du B de l’article 4 de la loi n° 96-987 du 14 novem
 « À compter de 2018, les taux d’évolution fixés depuis 2016 et jusqu’à 2017 sont appliqués à la même compensation. »
 
 <!-- p. 97 -->
-<!-- entete-page: – 97 – -->
 
 J. – Le troisième alinéa du 2.1.2 et du III du 5.3.2 de l’article 2 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 est complété par une phrase ainsi rédigée : « À compter de 2018, les taux d’évolution fixés depuis 2009 et jusqu’à 2017 sont appliqués aux mêmes compensations. »
 
@@ -2520,7 +2425,6 @@ M. – Le II de l’article 154 de la loi n° 2004-809 du 13 août 2004 relative
 « M. – À compter de 2018, le taux d’évolution résultant de la mise en œuvre du II de l’article 36 de la loi n° 2007-1822 du 24 décembre 2007 précitée et les taux d’évolution fixés par le D au titre de 2009, par le E au titre de 2010, par le F au titre de 2011, par le G au titre de 2012, par le H au titre de 2013, par le İ au titre de 2014, par le J au titre de 2015, par le K au titre de 2016 et par le L au titre de 2017 sont appliqués aux compensations calculées en application des A, B et C du présent II. »
 
 <!-- p. 98 -->
-<!-- entete-page: – 98 – -->
 
 N. – Le deuxième alinéa du I de l’article 1648 A du code général des impôts est complété par une phrase ainsi rédigée : « Au titre de 2018, le montant de cette dotation, auquel est appliqué le taux d’évolution prévu pour 2017 au V de l’article 33 de la loi n° 2016-1917 du 29 décembre 2016 précitée, est minoré par application du taux prévu pour 2018 au VII de l’article 41 de la loi n°      du      de finances pour 2018. »
 
@@ -2543,7 +2447,6 @@ IV. – Le taux d’évolution en 2018 de la dotation de compensation mentionné
 V. – Le taux d’évolution en 2018 de la dotation de compensation mentionnée au XVIII du 8 de l’article 77 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 est celui qui, appliqué au montant total à verser au titre de l’année 2017 pour cette dotation, aboutit à un montant total pour 2018 de 436 027 598 €.
 
 <!-- p. 99 -->
-<!-- entete-page: – 99 – -->
 
 VI. – Le taux d’évolution en 2018 de la dotation de compensation mentionnée au XIX du 8 de l’article 77 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 est celui qui, appliqué au montant total à verser au titre de l’année 2017 pour cette dotation, aboutit à un montant total pour 2018 de 93 655 180 €.
 
@@ -2560,7 +2463,6 @@ XI. – A. – Pour l’application du X du présent article, le montant de la m
 Si, pour un de ces établissements, la minoration ainsi calculée excède le montant de la dotation perçue en 2017 au titre du 1.1 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, la différence est répartie entre les autres établissements selon les mêmes modalités.
 
 <!-- p. 100 -->
-<!-- entete-page: – 100 – -->
 
 B. – Pour l’application du X du présent article, le montant de la minoration supportée par les communes est réparti entre elles au prorata des recettes réelles de fonctionnement de leur budget principal, minorées des atténuations de produits, des recettes exceptionnelles et du produit des mises à disposition de personnel facturées dans le cadre de mutualisation de services entre l’établissement public de coopération intercommunale à fiscalité propre et ses communes membres, telles que constatées au 1er janvier 2018 dans les derniers comptes de gestion disponibles.
 
@@ -2583,7 +2485,6 @@ I. – L’article 39 de la loi n° 2011-1977 du 28 décembre 2011 de finances p
 « f) De l’ordonnance n° 2013-1208 du 24 décembre 2013 relative à l’adaptation du code de la santé publique à Mayotte portant application de l’article L. 4383-4 du code de la santé publique fixant la compétence des régions pour l’attribution des bourses aux étudiants inscrits dans les instituts de formation autorisés en application de l’article L. 4383-3 du même code ;
 
 <!-- p. 101 -->
-<!-- entete-page: – 101 – -->
 
 « g) De l’ordonnance n° 2013-1208 du 24 décembre 2013 précitée portant application de l’article L. 4383-5 du code de la santé publique fixant la compétence des régions en matière de fonctionnement et d’équipement des écoles et instituts mentionnés à l’article L. 4383-3 du même code, revalorisant, à compter de la rentrée universitaire 2017, le montant des indemnités de stage pour la formation au diplôme d’État d’infirmier. » ;
 
@@ -2604,7 +2505,6 @@ b) Au 1°, le montant : « 0,068 € » est remplacé par le montant : « 0,109 
 c) Au 2°, le montant : « 0,048 € » est remplacé par le montant : « 0,077 € ».
 
 <!-- p. 102 -->
-<!-- entete-page: – 102 – -->
 
 II. – Le I de l’article 29 de la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015 est ainsi modifié :
 
@@ -2631,7 +2531,6 @@ III. – Le I de l’article 38 de la loi n° 2015-1785 du 29 décembre 2015 de 
 5° Le tableau du neuvième alinéa est ainsi rédigé :
 
 <!-- p. 103 -->
-<!-- entete-page: – 103 – -->
 
 «
 
@@ -2666,7 +2565,6 @@ III. – Le I de l’article 38 de la loi n° 2015-1785 du 29 décembre 2015 de 
 V. – Le tableau du dernier alinéa du I de l’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi rédigé :
 
 <!-- p. 104 -->
-<!-- entete-page: – 104 – -->
 
 <!-- tableau id=p104-t092 pages=104 -->
 | Région | Gazole | Supercarburant sans plomb |
@@ -2695,7 +2593,6 @@ V. – Le tableau du dernier alinéa du I de l’article 40 de la loi n° 2005-1
 Pour 2018, les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales sont évalués à 40 346 562 000 €, qui se répartissent comme suit :
 
 <!-- p. 105 -->
-<!-- entete-page: – 105 – -->
 
 <!-- tableau id=p105-t102 pages=105 -->
 - **Unité** : (En euros)
@@ -2728,7 +2625,6 @@ Pour 2018, les prélèvements opérés sur les recettes de l’État au profit d
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: – 106 – -->
 
 ## B. – Impositions et autres ressources affectées à des tiers
 
@@ -2765,7 +2661,6 @@ A. – Le tableau du second alinéa du I est ainsi modifié :
 13° À la trente-neuvième ligne de la dernière colonne, le montant : « 40 900 » est remplacé par le montant : « 25 000 » ;
 
 <!-- p. 107 -->
-<!-- entete-page: – 107 – -->
 
 14° À la quarante-cinquième ligne de la dernière colonne, le montant : « 376 117 » est remplacé par le montant : « 226 117 » ;
 
@@ -2796,7 +2691,6 @@ Centre technique de l’industrie des papiers, cartons et celluloses 3 100 » ;
 24° Après la soixante-sixième ligne, est insérée une ligne ainsi rédigée :
 
 <!-- p. 108 -->
-<!-- entete-page: – 108 – -->
 
 « II de l’article L. 561-3 du code de l’environnement
 
@@ -2836,7 +2730,6 @@ II. – Le code général des impôts est ainsi modifié :
 1° Le 2 du III de l’article 1600 est ainsi modifié :
 
 <!-- p. 109 -->
-<!-- entete-page: – 109 – -->
 
 a) À la fin de la dernière phrase du a, le montant : « 25 millions d’euros » est remplacé par le montant « 45 millions d’euros » ;
 
@@ -2867,7 +2760,6 @@ IV. – Le code de l’environnement est ainsi modifié :
 2° La première phrase du premier alinéa du II de l’article L. 561-3 est complétée par les mots : « , dans la limite du plafond prévu au I de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 ».
 
 <!-- p. 110 -->
-<!-- entete-page: – 110 – -->
 
 V. – L’article L. 6331-50 du code du travail, dans sa rédaction résultant de l’article 41 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, est ainsi rédigé :
 
@@ -2884,7 +2776,6 @@ V. – L’article L. 6331-50 du code du travail, dans sa rédaction résultant 
 « Les sommes excédant les plafonds mentionnés aux deuxième et cinquième alinéas du présent article sont reversées au budget général de l’État avant le 31 décembre de chaque année. »
 
 <!-- p. 111 -->
-<!-- entete-page: – 111 – -->
 
 VI. – A. – Par dérogation au tableau du I de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, le plafond mentionné au III bis du même article 46 est fixé, en 2018, à 2 280 millions d’euros. »
 
@@ -2907,7 +2798,6 @@ II. – Au premier alinéa de l’article L. 541-10-10 du code de l’environnem
 Le VII du İ de l’article 71 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 30 décembre 2003) est complété par quatre alinéas ainsi rédigés :
 
 <!-- p. 112 -->
-<!-- entete-page: – 112 – -->
 
 « À partir du 1er janvier 2018, les taux peuvent être révisés chaque année par décret dans les limites suivantes :
 
@@ -2940,7 +2830,6 @@ L’article 65 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 201
 « d) Les contributions versées par l’État au titre de sa participation aux coûts d’exploitation des services ferroviaires de transport de voyageurs conventionnés par les régions à compter de 2017 et antérieurement conventionnés par l’État. » ;
 
 <!-- p. 113 -->
-<!-- entete-page: – 113 – -->
 
 2° À la fin du IV, le montant : « 42 millions d’euros » est remplacé par le montant : « 141,2 millions d’euros ».
 
@@ -2975,7 +2864,6 @@ b) Il est ajouté un i ainsi rédigé :
 II. – À l’article L. 311-10-2 du code de l’énergie, les mots : « pour réaliser les études techniques de qualification des sites d’implantation sur lesquels portent les procédures de mise en concurrence ou celles relatives à l’organisation matérielle des consultations du public en lien avec la mise en œuvre de ces procédures, notamment s’agissant du choix des sites d’implantation, » sont remplacés par les mots : « relatives à la préparation et à la mise en œuvre des procédures de mise en concurrence mentionnées à l’article L. 311-10, notamment celles relatives à la réalisation d’études techniques, juridiques et financières, et les dépenses relatives à l’organisation des consultations du public en lien avec la mise en œuvre de ces procédures, ».
 
 <!-- p. 114 -->
-<!-- entete-page: – 114 – -->
 
 III. – L’avant-dernier alinéa de l’article L. 314-14-1 du code de l’énergie est supprimé.
 
@@ -3060,7 +2948,6 @@ Le III de l’article 1011 bis du code général des impôts est ainsi modifié 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: – 116 – -->
 
 » ;
 
@@ -3094,7 +2981,6 @@ Le VI de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances
 2° Au 3, les mots : « 2017 sont inférieurs à 3 202,8 » sont remplacés par les mots : « 2018 sont inférieurs à 3 214,7 ».
 
 <!-- p. 117 -->
-<!-- entete-page: – 117 – -->
 
 ## Article 54
 
@@ -3123,7 +3009,6 @@ II. – Le code de la sécurité sociale est ainsi modifié :
 3° Au 3° du IV de l’article L. 241-2, le taux : « 7,03 % » est remplacé par le taux : « 0,34 % » ;
 
 <!-- p. 118 -->
-<!-- entete-page: – 118 – -->
 
 4° L’intitulé de la section 9 du chapitre Ier du titre 8 du livre III est ainsi rédigé : « Personnes écrouées et retenues dans un centre socio-médico-judiciaire de sûreté » ;
 
@@ -3148,7 +3033,6 @@ II. – Le code de la sécurité sociale est ainsi modifié :
 7° Les articles L. 381-30-2, L. 381-30-3 et L. 381-30-5 sont abrogés.
 
 <!-- p. 119 -->
-<!-- entete-page: – 119 – -->
 
 III. – L’article 4 de la loi n° 94-43 du 18 janvier 1994 relative à la santé publique et à la protection sociale est abrogé.
 
@@ -3169,7 +3053,6 @@ TITRE II
 I. – Pour 2018, les ressources affectées au budget, évaluées dans l’état A annexé à la présente loi, les plafonds des charges et l’équilibre général qui en résulte sont fixés aux montants suivants :
 
 <!-- p. 120 -->
-<!-- entete-page: – 120 – -->
 
 <!-- tableau id=p120-t102 pages=120 -->
 - **Unité** : (En millions d’euros *)
@@ -3213,7 +3096,6 @@ II. – Pour 2018 :
 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
 
 <!-- p. 121 -->
-<!-- entete-page: – 121 – -->
 
 <!-- tableau id=p121-t099 pages=121 -->
 - **Unité** : (En milliards d’euros)
@@ -3252,7 +3134,6 @@ c) À des conversions facultatives et à des opérations de pension sur titres d
 d) À des opérations de dépôts de liquidités auprès de la Caisse de la dette publique, auprès de la Société de prise de participation de l’État, auprès du Fonds européen de stabilité financière, auprès du Mécanisme européen de stabilité, auprès des institutions et agences financières de l’Union européenne, sur le marché interbancaire de la zone euro et auprès des États de la même zone ;
 
 <!-- p. 122 -->
-<!-- entete-page: – 122 – -->
 
 e) À des souscriptions de titres de créances négociables émis par des établissements publics administratifs, à des rachats, à des échanges d’emprunts, à des échanges de devises ou de taux d’intérêt et à l’achat ou à la vente d’options, de contrats à terme sur titres d’État ou d’autres instruments financiers à terme ;
 
@@ -3265,7 +3146,6 @@ IV. – Pour 2018, les éventuels surplus mentionnés au 10° du I de l’articl
 Il y a constatation de tels surplus si, pour l’année 2018, le produit des impositions de toute nature établies au profit de l’État net des remboursements et dégrèvements d’impôts, révisé dans la dernière loi de finances rectificative pour l’année 2018 ou, à défaut, dans le projet de loi de finances pour 2019, est, à législation constante, supérieur à l’évaluation figurant dans l’état A mentionné au I du présent article.
 
 <!-- p. 123 -->
-<!-- entete-page: – 123 – -->
 
 SECONDE PARTIE
 
@@ -3290,7 +3170,6 @@ Il est ouvert aux ministres, pour 2018, au titre des budgets annexes, des autori
 Il est ouvert aux ministres, pour 2018, au titre des comptes d’affectation spéciale et des comptes de concours financiers, des autorisations d’engagement et des crédits de paiement s’élevant, respectivement, aux montants de 206 556 358 699 € et de 204 973 828 058 €, conformément à la répartition par compte donnée à l’état D annexé à la présente loi.
 
 <!-- p. 124 -->
-<!-- entete-page: – 124 – -->
 
 II. – AUTORISATIONS DE DÉCOUVERT
 
@@ -3338,7 +3217,6 @@ TITRE II
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: – 125 – -->
 
 ## Article 63
 
@@ -3432,7 +3310,6 @@ TITRE II
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: – 128 – -->
 
 ## Article 64
 
@@ -3448,7 +3325,6 @@ I. – Pour 2018, le plafond des autorisations d’emplois des agents de droit l
 II. – Ce plafond s’applique exclusivement aux agents de droit local recrutés à durée indéterminée.
 
 <!-- p. 129 -->
-<!-- entete-page: – 129 – -->
 
 ## Article 65
 
@@ -3478,7 +3354,6 @@ TITRE III
 Les reports de 2017 sur 2018 susceptibles d’être effectués à partir des programmes mentionnés dans le tableau figurant ci-dessous ne pourront excéder le montant des crédits ouverts sur ces mêmes programmes par la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 130 -->
-<!-- entete-page: – 130 – -->
 
 <!-- tableau id=p130-t092 pages=130-131 -->
 | Intitulé du programme 2017 | Intitulé de la mission de rattachement 2017 | Intitulé du programme 2018 | Intitulé de la mission de rattachement 2018 |
@@ -3501,7 +3376,6 @@ Les reports de 2017 sur 2018 susceptibles d’être effectués à partir des pro
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: – 131 – -->
 
 TITRE IV
 
@@ -3524,7 +3398,6 @@ I. – L’article 154 quinquies du code général des impôts est ainsi modifi�
 « La contribution est déductible, dans les conditions et pour la part définies au premier alinéa du présent II, à hauteur du rapport entre le montant du revenu soumis à l’impôt sur le revenu et le montant de ce même revenu soumis à la contribution pour :
 
 <!-- p. 132 -->
-<!-- entete-page: – 132 – -->
 
 « a) Les gains mentionnés à l’article 150-0 A qui bénéficient de l’abattement prévu au 1 quater de l’article 150-0 D ou de l’abattement fixe prévu au 1 du I de l’article 150-0 D ter ;
 
@@ -3547,7 +3420,6 @@ I. – La première partie du livre Ier du code général des impôts est ainsi 
 a) À la première phrase du premier alinéa du A et à la fin du 1° et aux 2°, 3° et 4° du B du I, l’année : « 2017 » est remplacée par l’année : « 2021 » ;
 
 <!-- p. 133 -->
-<!-- entete-page: – 133 – -->
 
 b) Le premier alinéa du IV est complété par les mots : « et aux logements situés dans des communes dont le territoire est couvert par un contrat de redynamisation de site de défense » ;
 
@@ -3570,7 +3442,6 @@ Toutefois, le même c ne s’applique pas aux acquisitions de logements ayant fa
 IV. – Le Gouvernement remet au Parlement avant le 1er septembre 2018 un rapport d’évaluation des zones géographiques établies pour déterminer l’éligibilité au dispositif prévu à l’article 199 novovicies du code général des impôts, notamment afin d’apprécier la pertinence des critères retenus pour le classement des communes au regard des besoins des territoires concernés.
 
 <!-- p. 134 -->
-<!-- entete-page: – 134 – -->
 
 V. – Le Gouvernement remet au Parlement avant le 1er septembre 2019 un rapport d’évaluation du dispositif prévu à l’article 199 novovicies du code général des impôts. Ce rapport analyse notamment le respect des conditions de loyer et de ressources des locataires par les contribuables bénéficiant du dispositif.
 
@@ -3599,7 +3470,6 @@ I. – L’article 199 undecies A du code général des impôts est ainsi modifi
 1° Le 1 est ainsi modifié :
 
 <!-- p. 135 -->
-<!-- entete-page: – 135 – -->
 
 a) Les mots : « dans les départements d’outre-mer » sont remplacés par les mots : « en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion » ;
 
@@ -3622,7 +3492,6 @@ II. – Le I s’applique aux travaux achevés à compter du 1er janvier 2018.
 La troisième phrase du premier alinéa du I de l’article 199 undecies B du code général des impôts est ainsi rédigée : « Ce seuil de chiffre d’affaires est ramené à 15 millions d’euros et à 10 millions d’euros pour les investissements que l’entreprise réalise au cours des exercices ouverts à compter, respectivement, du 1er janvier 2019 et du 1er janvier 2020. »
 
 <!-- p. 136 -->
-<!-- entete-page: – 136 – -->
 
 ## Article 73
 
@@ -3645,7 +3514,6 @@ I. – L’article 199 terdecies-0 A du code général des impôts est ainsi mod
 « Par dérogation au deuxième alinéa du présent VII, le montant des frais et commissions directs et indirects imputés au titre d’un même versement peut, dans des circonstances exceptionnelles, excéder ce plafond lorsque le dépassement correspond en totalité à des frais engagés pour faire face à une situation non prévisible indépendante de la volonté des personnes mentionnées au même deuxième alinéa et dans l’intérêt des investisseurs ou porteurs de parts.
 
 <!-- p. 137 -->
-<!-- entete-page: – 137 – -->
 
 « Sans préjudice des sanctions que l’Autorité des marchés financiers peut prononcer, tout manquement à ces interdictions est passible d’une amende dont le montant ne peut excéder dix fois les frais indûment perçus. »
 
@@ -3672,7 +3540,6 @@ a) Après la référence : « 199 unvicies », sont insérés les mots : « ou l
 b) Le taux : « 8 % » est remplacé par les mots : « respectivement à 8 % ou à 12 % » ;
 
 <!-- p. 138 -->
-<!-- entete-page: – 138 – -->
 
 c) Est ajoutée une phrase ainsi rédigée : « Ces deux amendes peuvent se cumuler. »
 
@@ -3705,7 +3572,6 @@ A. – L’article 200 quater est ainsi modifié :
 a) Au premier alinéa du b, après le mot : « dépenses », sont insérés les mots : « mentionnées au premier alinéa du 1° et aux 3° et 4° du présent b » et l’année : « 2017 » est remplacée par les mots : « 2018, ainsi qu’à celles mentionnées au premier alinéa du 2° du présent b, payées entre le 1er janvier 2005 et le 31 décembre 2017 » ;
 
 <!-- p. 139 -->
-<!-- entete-page: – 139 – -->
 
 b) Le 1° du même b est ainsi modifié :
 
@@ -3736,7 +3602,6 @@ g) Est ajouté un l ainsi rédigé :
 « l) Aux dépenses payées entre le 1er janvier et le 31 décembre 2018, au titre de la réalisation, en dehors des cas où la réglementation le rend obligatoire, d’un audit énergétique comprenant des propositions de travaux dont au moins une permet d’atteindre un très haut niveau de performance énergétique défini par arrêté conjoint des ministres chargés de l’énergie, du logement et du budget. Pour un même logement, un seul audit énergétique ouvre droit au crédit d’impôt. » ;
 
 <!-- p. 140 -->
-<!-- entete-page: – 140 – -->
 
 2° Le 2 est ainsi modifié :
 
@@ -3767,7 +3632,6 @@ a) Le a est ainsi modifié :
 b) Le b est ainsi modifié :
 
 <!-- p. 141 -->
-<!-- entete-page: – 141 – -->
 
 - le premier alinéa est complété par les mots : « ou de l’auditeur qui a réalisé l’audit énergétique » ;
 
@@ -3796,7 +3660,6 @@ B. – Toutefois, l’article 200 quater du code général des impôts :
 2° Dans sa rédaction applicable aux dépenses mentionnées au second alinéa des 1° et 2° du b du 1 dudit article 200 quater payées du 1er janvier au 30 juin 2018, s’applique également aux dépenses de même nature payées du 1er juillet au 31 décembre 2018 pour lesquelles le contribuable justifie de l’acceptation d’un devis et du versement d’un acompte entre le 1er janvier et le 30 juin 2018.
 
 <!-- p. 142 -->
-<!-- entete-page: – 142 – -->
 
 ## Article 80
 
@@ -3827,7 +3690,6 @@ I. – L’article 200 quater A du code général des impôts est ainsi modifié
 « c. Pour les dépenses mentionnées au 2° du a, le crédit d’impôt s’applique à condition que le contribuable ou un membre de son foyer fiscal :
 
 <!-- p. 143 -->
-<!-- entete-page: – 143 – -->
 
 « 1° Remplisse, au titre d’une invalidité, l’une des conditions fixées aux c ou d du 1 de l’article 195 ;
 
@@ -3856,7 +3718,6 @@ I. – Le I de l’article 244 quater X du code général des impôts est ainsi 
 2° Le 4 est complété par les mots : « ou cyclonique ».
 
 <!-- p. 144 -->
-<!-- entete-page: – 144 – -->
 
 II. – Le I est applicable à compter de l’imposition des revenus de l’année 2018.
 
@@ -3883,7 +3744,6 @@ a) Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé :
 « Lorsque le logement est neuf, les prêts sont octroyés sous condition de localisation de ce logement dans les communes classées dans une zone géographique se caractérisant par un déséquilibre important entre l’offre et la demande de logements entraînant des difficultés d’accès au logement dans le parc résidentiel existant et dans des communes dont le territoire est couvert par un contrat de redynamisation de site de défense. » ;
 
 <!-- p. 145 -->
-<!-- entete-page: – 145 – -->
 
 b) Au quatrième alinéa, le mot : « troisième » est remplacé par le mot : « quatrième » et la référence : « au deuxième alinéa » est remplacée par les références : « aux deuxième et troisième alinéas » ;
 
@@ -3910,7 +3770,6 @@ II. – À la fin du V de l’article 90 de la loi n° 2010-1657 du 29 décembre
 III. – Le Gouvernement remet au Parlement un rapport d’évaluation des zones géographiques établies pour l’attribution du dispositif prévu aux articles L. 31-10-1 à L. 31-10-12 du code de la construction et de l’habitation avant le 1er septembre 2018, notamment afin d’apprécier la pertinence des critères retenus pour le classement des communes au regard des besoins des territoires concernés.
 
 <!-- p. 146 -->
-<!-- entete-page: – 146 – -->
 
 IV. – Le Gouvernement remet au Parlement avant le 1er septembre 2019 un rapport d’évaluation du dispositif prévu aux articles L. 31-10-1 à L. 31-10-12 du code de la construction et de l’habitation et à l’article 244 quater V du code général des impôts.
 
@@ -3937,7 +3796,6 @@ B. – Le second alinéa du 2 du I de l’article 39 quindecies est ainsi modifi
 C. – À la fin du premier alinéa du II de l’article 182 B, les mots : « à 33 1/3 % » sont remplacés par les mots : « au taux prévu au deuxième alinéa du I de l’article 219 » ;
 
 <!-- p. 147 -->
-<!-- entete-page: – 147 – -->
 
 D. – Au début du dernier alinéa du 1 de l’article 187, le taux : « 30 % » est remplacé par les mots : « celui prévu au deuxième alinéa du I de l’article 219  » ;
 
@@ -3968,7 +3826,6 @@ G. – À la première phrase du premier alinéa de l’article 244 bis, les mot
 II. – L’article 11 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 est ainsi modifié :
 
 <!-- p. 148 -->
-<!-- entete-page: – 148 – -->
 
 1° Au début du 2 du II, les mots : « Les a et d du 1° et le b du 3° du I s’appliquent » sont remplacés par les mots : « Le b du 3° du I s’applique » ;
 
@@ -3997,7 +3854,6 @@ II. – Le III de l’article 89 de la loi n° 2015-1785 du 29 décembre 2015 de
 « Au titre des transferts de compétences prévus à l’article 15 de la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République, une attribution de compensation financière est versée par la métropole de Lyon à la région Auvergne-Rhône-Alpes à compter du 1er janvier 2018. Cette attribution de compensation est égale au coût net des charges transférées calculé selon les modalités définies au V de l’article 133 de la même loi. »
 
 <!-- p. 149 -->
-<!-- entete-page: – 149 – -->
 
 III. – Le I s’applique à la cotisation sur la valeur ajoutée des entreprises :
 
@@ -4030,7 +3886,6 @@ V. – A. – Le 1° du I s’applique aux rémunérations versées à compter d
 B. – Le 2° du I et les II à IV s’appliquent aux rémunérations versées à compter du 1er janvier 2019.
 
 <!-- p. 150 -->
-<!-- entete-page: – 150 – -->
 
 ## Article 87
 
@@ -4061,7 +3916,6 @@ I. – À la première phrase du 2 bis de l’article 231 du code général des 
 II. – Le I s’applique à la taxe sur les salaires due à raison des rémunérations versées à compter du 1er janvier 2018.
 
 <!-- p. 151 -->
-<!-- entete-page: – 151 – -->
 
 ## Article 91
 
@@ -4094,7 +3948,6 @@ a) Le 1 est ainsi modifié :
 b) Le 2 est complété par une phrase ainsi rédigée : « Les sommes rapportées au bénéfice imposable en application du 6 ne sont pas prises en compte par le calcul de la limite prévue à la deuxième phrase du présent 2. » ;
 
 <!-- p. 152 -->
-<!-- entete-page: – 152 – -->
 
 c) Le 4 est ainsi rédigé :
 
@@ -4123,7 +3976,6 @@ I. – Le deuxième alinéa de l’article 75-0 B du code général des impôts 
 II. – L’article 75-0 B du code général des impôts, dans sa rédaction résultant de la présente loi, s’applique à l’imposition des résultats des exercices ouverts à compter du 1er janvier 2018. Les durées modifiées par le I sont applicables aux options en cours, ainsi qu’aux renonciations faites depuis au moins trois ans.
 
 <!-- p. 153 -->
-<!-- entete-page: – 153 – -->
 
 ## Article 93
 
@@ -4154,7 +4006,6 @@ Après le mot : « consacrés », la fin du III bis de l’article 244 quater B 
 I. – L’article 244 quater L du code général des impôts est ainsi modifié :
 
 <!-- p. 154 -->
-<!-- entete-page: – 154 – -->
 
 1° Au I, l’année : « 2017 » est remplacée par l’année : « 2020 » ;
 
@@ -4179,7 +4030,6 @@ I. – La deuxième partie du livre Ier du code général des impôts est ainsi 
 2° Le sixième alinéa de l’article 1601, dans sa rédaction résultant de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, est complété par une phrase ainsi rédigée : « Les redevables de la cotisation foncière des entreprises qui bénéficient de l’exonération de cotisation minimum en application du troisième alinéa du 1 du I de l’article 1647 D du présent code sont exonérés de cette taxe. Le bénéfice de cette exonération est subordonné au respect du règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis. » ;
 
 <!-- p. 155 -->
-<!-- entete-page: – 155 – -->
 
 3° Après le tableau du deuxième alinéa de l’article 1601-0 A, il est inséré un alinéa ainsi rédigé :
 
@@ -4194,7 +4044,6 @@ II. – Il est institué un prélèvement sur les recettes de l’État destiné
 La compensation de l’exonération de cotisation foncière des entreprises minimum est égale, chaque année et pour chaque commune ou établissement public de coopération intercommunale à fiscalité propre, au produit obtenu en multipliant la perte de bases résultant de l’exonération par le taux de cotisation foncière des entreprises appliqué en 2018 dans la commune ou l’établissement public de coopération intercommunale. Pour les communes qui, au 1er janvier 2018, étaient membres d’un établissement public de coopération intercommunale sans fiscalité propre, le taux voté par la commune au titre de cette année est majoré du taux appliqué au profit de l’établissement public de coopération intercommunale pour 2018.
 
 <!-- p. 156 -->
-<!-- entete-page: – 156 – -->
 
 Lorsque, à la suite d’une création, d’un changement de régime fiscal ou d’une fusion, un établissement public de coopération intercommunale fait application à compter du 1er janvier 2019 du régime prévu à l’article 1609 nonies C du code général des impôts ou du I de l’article 1609 quinquies C du même code, la compensation est égale au produit du montant des bases faisant l’objet de l’exonération prévue au troisième alinéa du 1 du I de l’article 1647 D dudit code par le taux moyen pondéré des communes membres de l’établissement public de coopération intercommunale constaté pour 2018, éventuellement majoré dans les conditions fixées au deuxième alinéa du présent II.
 
@@ -4223,7 +4072,6 @@ Le code général des collectivités territoriales est ainsi modifié :
 « L’indemnité de fonction versée aux maires des communes de 100 000 habitants et plus peut être majorée de 40 % du barème prévu au deuxième alinéa, à condition que ne soit pas dépassé le montant total des indemnités maximales susceptibles d’être allouées aux membres du conseil municipal hors prise en compte de ladite majoration. » ;
 
 <!-- p. 157 -->
-<!-- entete-page: – 157 – -->
 
 2° Le premier alinéa de l’article L. 3123-17 est complété par une phrase ainsi rédigée : « Elle peut être majorée de 40 %, à condition que ne soit pas dépassé le montant total des indemnités maximales susceptibles d’être allouées aux membres du conseil départemental hors prise en compte de ladite majoration. » ;
 
@@ -4238,7 +4086,6 @@ Le code général des collectivités territoriales est ainsi modifié :
 7° Le premier alinéa de l’article L. 7227-20, est complété par une phrase ainsi rédigée : « Elle peut être majorée de 40 %, à condition que ne soit pas dépassé le montant total des indemnités maximales susceptibles d’être allouées aux membres de l’assemblée de Martinique hors prise en compte de ladite majoration. » ;
 
 <!-- p. 158 -->
-<!-- entete-page: – 158 – -->
 
 8° Le premier alinéa de l’article L. 7227-21 est complété par une phrase ainsi rédigée : « Elle peut être majorée de 40 %, à condition que ne soit pas dépassé le montant total des indemnités maximales susceptibles d’être allouées aux membres du conseil exécutif de Martinique hors prise en compte de ladite majoration. »
 
@@ -4267,7 +4114,6 @@ II. – À la première phrase du troisième alinéa des articles L. 2335-3, L. 
 I. – Après l’article 1388 quinquies B du code général des impôts, il est inséré un article 1388 quinquies C ainsi rédigé :
 
 <!-- p. 159 -->
-<!-- entete-page: – 159 – -->
 
 « Art. 1388 quinquies C. – Sur délibération de la collectivité territoriale ou de l’établissement public de coopération intercommunale à fiscalité propre, prise dans les conditions prévues au I de l’article 1639 A bis, la base d’imposition à la taxe foncière sur les propriétés bâties des magasins et boutiques au sens de l’article 1498 dont la surface principale est inférieure à 400 mètres carrés et qui ne sont pas intégrés à un ensemble commercial peut faire l’objet d’un abattement pouvant varier de 1 % à 15 %.
 
@@ -4288,7 +4134,6 @@ I. – Après l’article 1499 du code général des impôts, il est inséré un
 « La valeur locative des biens mentionnés au premier alinéa est déterminée en application de l’article 1498. »
 
 <!-- p. 160 -->
-<!-- entete-page: – 160 – -->
 
 II. – Le Gouvernement remet au Parlement, avant le 1er juillet 2018, un rapport présentant, au niveau national, par département et par établissement public de coopération intercommunale à fiscalité propre, les modalités d’évaluation des immobilisations industrielles et, pour les trois dernières années, les requalifications réalisées ainsi que les réclamations administratives et les demandes contentieuses dirigées contre ces requalifications et les montants sur lesquels elles portent. Ce rapport précise en outre les conséquences des requalifications en immobilisation industrielle de certains locaux, notamment les entrepôts de stockage et de services logistiques et les locaux artisanaux, ainsi que les effets qu’aurait un dispositif excluant ces locaux d’une telle qualification sur les recettes des collectivités territoriales. Ce rapport présente enfin des propositions de sécurisation de la qualification d’immobilisation industrielle.
 
@@ -4303,7 +4148,6 @@ L’article L. 133-17 du code du tourisme est complété par un alinéa ainsi r�
 « Par exception aux 2° et 3° du présent article et à condition qu’un dossier de demande de classement formulée au sens de l’article L. 133-13 du présent code ait été déposé au plus tard le 31 décembre 2017 et déclaré complet par la préfecture au plus tard le 30 avril 2018 ou que la commune soit engagée dans une démarche de classement en station classée de tourisme dans les conditions prévues au I des articles L. 5214-16 ou L. 5216-5 du code général des collectivités territoriales et ait déposé, au plus tard le 31 décembre 2017, un dossier de classement de son office de tourisme dans la catégorie requise pour remplir les critères de classement de la commune en station classée de tourisme, les classements antérieurs continuent de produire leurs effets jusqu’à la décision d’approbation ou de refus de la demande de classement. Si la décision de refus survient après la délibération prévue à l’article L. 2333-26 du même code, par laquelle peut être instituée la taxe de séjour ou la taxe de séjour forfaitaire, la taxe est perçue jusqu’à la fin de la période de la perception fixée par la délibération. »
 
 <!-- p. 161 -->
-<!-- entete-page: – 161 – -->
 
 ## Article 105
 
@@ -4330,7 +4174,6 @@ II. – Le chapitre Ier sexies du titre II du livre des procédures fiscales, da
 2° L’article L. 80 O est ainsi modifié :
 
 <!-- p. 162 -->
-<!-- entete-page: – 162 – -->
 
 a) Au premier alinéa, les mots : « de comptabilité ou de gestion » sont supprimés ;
 
@@ -4359,7 +4202,6 @@ b) Après le neuvième alinéa, il est inséré un alinéa ainsi rédigé :
 III. – Le 1° du I du présent article entre en vigueur le 1er janvier 2019.
 
 <!-- p. 163 -->
-<!-- entete-page: – 163 – -->
 
 ## Article 107
 
@@ -4386,7 +4228,6 @@ I. – Le II de l’article L. 13 AA du livre des procédures fiscales est ainsi
 « h) Une description générale de la stratégie du groupe en matière de mise au point, de propriété et d’exploitation des actifs incorporels. Cette description comporte notamment la localisation des principales installations de recherche et développement et celle de la direction des activités de recherche et développement ;
 
 <!-- p. 164 -->
-<!-- entete-page: – 164 – -->
 
 « i) Une liste des actifs incorporels ou des catégories d’actifs incorporels qui sont importants pour l’établissement des prix de transfert ainsi que des entités qui en sont légalement propriétaires ;
 
@@ -4411,7 +4252,6 @@ I. – Le II de l’article L. 13 AA du livre des procédures fiscales est ainsi
 « b) Une description des activités effectuées et de la stratégie d’entreprise mise en œuvre en indiquant notamment si l’entreprise a été impliquée dans ou affectée par des réorganisations d’entreprises ou des transferts d’actifs incorporels pendant l’exercice ou l’exercice précédent et en expliquant les aspects de ces transactions qui affectent l’entreprise ;
 
 <!-- p. 165 -->
-<!-- entete-page: – 165 – -->
 
 « c) Une description des transactions importantes avec des entreprises associées et des conditions dans lesquelles elles sont réalisées. Cette description porte notamment sur les achats de services de fabrication, les acquisitions de biens, la fourniture de services, les prêts, les garanties financières et garanties de bonne exécution, la concession de licences portant des actifs incorporels ;
 
@@ -4434,7 +4274,6 @@ I. – Le II de l’article L. 13 AA du livre des procédures fiscales est ainsi
 « l) Une liste et une description des transactions comparables sur le marché libre et des indicateurs financiers relatifs à des entreprises indépendantes utilisés dans le cadre de l’analyse des prix de transfert, y compris une description de la méthode de recherche de données comparables avec l’indication de la source de ces informations ;
 
 <!-- p. 166 -->
-<!-- entete-page: – 166 – -->
 
 « m) Une description des éventuels ajustements effectués en indiquant si ces ajustements ont été apportés aux résultats de la partie testée, aux transactions comparables sur le marché libre ou aux deux ;
 
@@ -4461,7 +4300,6 @@ IV. – Le I s’applique aux exercices ouverts à compter du 1er janvier 2018.
 I. – Le A du I de la section I du chapitre IV du titre II de la première partie du livre des procédures fiscales est ainsi modifié :
 
 <!-- p. 167 -->
-<!-- entete-page: – 167 – -->
 
 1° Le deuxième alinéa de l’article L. 169 est ainsi modifié :
 
@@ -4494,7 +4332,6 @@ II. – La section I du chapitre II du titre II de la première partie du livre 
 « Art. L. 88. – Pour l’application de la directive 2011/16/UE du Conseil du 15 février 2011 relative à la coopération administrative dans le domaine fiscal et abrogeant la directive 77/799/CEE, les personnes mentionnées à l’article L. 561-2 du code monétaire et financier sont tenues de communiquer à l’administration fiscale, sur sa demande, les documents et informations qu’elles détiennent dans le cadre de leurs obligations de vigilance définies aux articles L. 561-4-1 à L. 561-14-2 du même code. »
 
 <!-- p. 168 -->
-<!-- entete-page: – 168 – -->
 
 III. – Les I et II entrent en vigueur le 1er janvier 2018.
 
@@ -4519,7 +4356,6 @@ I. – La cinquième partie du code du travail, dans sa rédaction résultant de
 II. – Le 2° ter de l’article 83 du code général des impôts est abrogé.
 
 <!-- p. 169 -->
-<!-- entete-page: – 169 – -->
 
 III. – La loi n° 82-939 du 4 novembre 1982 relative à la contribution exceptionnelle de solidarité en faveur des travailleurs privés d’emploi est abrogée.
 
@@ -4538,7 +4374,6 @@ Un décret, pris après avis du Conseil commun de la fonction publique et du Con
 Les dispositions réglementaires procédant au report de douze mois des mesures statutaires, indiciaires et indemnitaires visant à la modernisation, à compter du 1er janvier 2018, des parcours professionnels, des carrières et des rémunérations des fonctionnaires civils, des militaires, des magistrats et des fonctionnaires mentionnés à l’article 2 de la loi n° 53-39 du 3 février 1953 relative au développement des crédits affectés aux dépenses de fonctionnement des services civils pour l’exercice 1953 (Présidence du Conseil), peuvent rétroagir au 1er janvier 2018, après consultation du Conseil commun de la fonction publique pour ce qui concerne les décrets relatifs aux fonctionnaires civils.
 
 <!-- p. 170 -->
-<!-- entete-page: – 170 – -->
 
 ## Article 115
 
@@ -4559,7 +4394,6 @@ II. – Le I du présent article ne s’applique pas :
 À compter de 2019, une fraction égale à 2 % du produit de la taxe sur la valeur ajoutée brute budgétaire, déduction faite des remboursements et restitutions effectués pour l’année concernée par les comptables assignataires, est affectée à l’Agence centrale des organismes de sécurité sociale au titre de ses missions mentionnées au 7° de l’article L. 225-1-1 du code de la sécurité sociale.
 
 <!-- p. 171 -->
-<!-- entete-page: – 171 – -->
 
 II. – AUTRES MESURES
 
@@ -4590,7 +4424,6 @@ La première phrase du dernier alinéa du IV de l’article 33 de la loi n° 201
 1° Les mots : « des années 2017 à 2021 » sont remplacés par les mots : « de l’année 2017 » ;
 
 <!-- p. 172 -->
-<!-- entete-page: – 172 – -->
 
 2° Les mots : « sur une durée de cinq ans de 2017 à 2021 » sont supprimés ;
 
@@ -4613,7 +4446,6 @@ Aide publique au développement
 Au premier alinéa du III de l’article 68 de la loi de finances rectificative pour 1990 (n° 90-1169 du 29 décembre 1990), le montant : « 2,040 milliards d’euros » est remplacé par le montant : « 2,070 milliards d’euros ».
 
 <!-- p. 173 -->
-<!-- entete-page: – 173 – -->
 
 Anciens combattants, mémoire et liens avec la Nation
 
@@ -4638,7 +4470,6 @@ II. – Au premier alinéa du I de l’article 133 de la loi n° 2015-1785 du 29
 2° Des ayants cause des militaires mentionnés au 1° ou décédés avant l’entrée en vigueur de la loi de finances rectificative pour 1962 (n° 62-873 du 31 juillet 1962).
 
 <!-- p. 174 -->
-<!-- entete-page: – 174 – -->
 
 Cohésion des territoires
 
@@ -4663,7 +4494,6 @@ I. – Le code de la construction et de l’habitation est ainsi modifié :
 « Pour les locataires ne bénéficiant pas de l’aide personnalisée au logement mentionnée à l’article L. 351-1, la demande prévue à l’article L. 441-9 permet au bailleur de déterminer si le locataire bénéficie de la réduction de loyer de solidarité.
 
 <!-- p. 175 -->
-<!-- entete-page: – 175 – -->
 
 « Le montant mensuel de la réduction de loyer de solidarité est fixé chaque année par arrêté conjoint des ministres chargés du logement et du budget, dans la limite des montants fixés de la manière suivante pour l’année 2018 :
 
@@ -4689,7 +4519,6 @@ I. – Le code de la construction et de l’habitation est ainsi modifié :
 « Les plafonds de ressources mensuelles ouvrant droit à la réduction de loyer de solidarité sont fixés par arrêté conjoint des ministres chargés du logement et du budget, dans la limite des montants fixés de la manière suivante pour l’année 2018 :
 
 <!-- p. 176 -->
-<!-- entete-page: – 176 – -->
 
 <!-- tableau id=p176-t104 pages=176 -->
 - **Titre** : « (En euros)
@@ -4724,7 +4553,6 @@ I. – Le code de la construction et de l’habitation est ainsi modifié :
 « Dans le cadre de la mise en œuvre des réductions du loyer de solidarité prévues à l’article L. 442-2-1, elle accorde des concours financiers au soutien des organismes d’habitations à loyer modéré prévus à l’article L. 411-2 et aux sociétés d’économie mixte prévues à l’article L. 481-1 afin d’accompagner les fusions et les regroupements de ces organismes. » ;
 
 <!-- p. 177 -->
-<!-- entete-page: – 177 – -->
 
 7° À l’article L. 452-2-1, le mot : « quatrième » est remplacé par le mot : « cinquième » ;
 
@@ -4751,7 +4579,6 @@ d) Il est ajouté un II ainsi rédigé :
 « 1° Une majoration est appliquée à la cotisation versée par les organismes d’habitations à loyer modéré et par les sociétés d’économie mixte agréées en application de l’article L. 481-1. Cette majoration est calculée en appliquant un taux, qui prend en compte l’impact prévisionnel des réductions prévues à l’article L. 442-2-1, à la part de l’assiette correspondant aux loyers des logements mentionnés au même article L. 442-2-1, hors supplément de loyer de solidarité ;
 
 <!-- p. 178 -->
-<!-- entete-page: – 178 – -->
 
 « 2° La cotisation des organismes d’habitations à loyer modéré et des sociétés d’économie mixte agréées en application de l’article L. 481-1 est réduite d’un montant égal au montant des réductions de loyer de solidarité prévues à l’article L. 442-2-1 appliquées au cours de la période de référence multiplié par un coefficient de variation du montant de la réduction de loyer de solidarité prévu l’année de la contribution.
 
@@ -4772,7 +4599,6 @@ II. – Le code de la sécurité sociale est ainsi modifié :
 III. – A. – La réduction de loyer de solidarité prévue à l’article L. 442-2-1 du code de la construction et de l’habitation est applicable aux contrats en cours.
 
 <!-- p. 179 -->
-<!-- entete-page: – 179 – -->
 
 B. – L’indexation au 1er octobre des paramètres du barème de l’aide personnalisée au logement, de l’allocation de logement familiale et de l’allocation de logement sociale prévue, respectivement, au septième alinéa de l’article L. 351-3 du code de la construction et de l’habitation, au deuxième alinéa de l’article L. 542-5 du code de la sécurité sociale et au troisième alinéa de l’article L. 831-4 du même code, n’est pas appliquée en 2018.
 
@@ -4791,7 +4617,6 @@ Le Gouvernement présente un rapport au Parlement avant le 1er juillet 2018 conc
 Il évalue également l’opportunité et la faisabilité technique de l’introduction d’un plafonnement de loyer au mètre carré dans le calcul de l’aide, notamment au regard de sa compatibilité avec la dégressivité des aides au delà de certains plafonds de loyers déjà mise en place.
 
 <!-- p. 180 -->
-<!-- entete-page: – 180 – -->
 
 ## Article 128
 
@@ -4808,7 +4633,6 @@ III. – Les établissements mentionnés soit au deuxième alinéa de l’articl
 I. – L’article L. 351-2-1 du code de la construction et de l’habitation est complété par un alinéa ainsi rédigé :
 
 <!-- p. 181 -->
-<!-- entete-page: – 181 – -->
 
 « Les particuliers rattachés au foyer fiscal de leurs parents, lorsque ces derniers sont assujettis à l’impôt sur la fortune immobilière en application de l’article 964 du code général des impôts, ne sont pas éligibles à l’aide personnalisée au logement. Cette condition d’éligibilité est appréciée pour chacun des membres du ménage. »
 
@@ -4835,7 +4659,6 @@ I. – Le livre IV du code de la construction et de l’habitation est ainsi mod
 « Art. L. 443-14-1. – I. – Il est institué une taxe sur les plus-values réalisées à l’occasion des cessions de logements situés en France métropolitaine opérées au cours du dernier exercice clos par les organismes d’habitations à loyer modéré et par les sociétés d’économie mixte agréées en application de l’article L. 481-1.
 
 <!-- p. 182 -->
-<!-- entete-page: – 182 – -->
 
 « Cette taxe est assise sur la somme des plus-values réalisées lors des cessions de logements situés en France métropolitaine intervenant dans le cadre de la présente section, à l’exception des cessions intervenant dans le cadre des cinquième et septième alinéas de l’article L. 443-11. Le produit de cette taxe est versé à la Caisse de garantie du logement locatif social. Les articles L. 452-5 et L. 452-6 sont applicables à cette taxe.
 
@@ -4858,7 +4681,6 @@ I. – Le livre IV du code de la construction et de l’habitation est ainsi mod
 « c) Des dépenses issues de travaux supportées par le cédant et réalisées par une entreprise.
 
 <!-- p. 183 -->
-<!-- entete-page: – 183 – -->
 
 « III. – Le montant de la taxe est calculé en appliquant à l’assiette un taux, qui ne peut excéder 10 %, fixé par arrêté des ministres chargés du logement, de la ville, de l’économie et des finances, après avis de l’Union sociale pour l’habitat regroupant les fédérations d’organismes d’habitations à loyer modéré, de la fédération des entreprises publiques locales et des représentants des organismes bénéficiant de l’agrément prévu à l’article L. 365-2 du présent code. » ;
 
@@ -4883,7 +4705,6 @@ Le I de l’article L. 2252-2 du code général des collectivités territoriales
 À la fin du premier alinéa de l’article 9-2 de la loi n° 2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine, le montant : « 6 milliards d’euros » est remplacé par les mots : « 10 milliards d’euros, dont 1 milliard d’euros provient de subventions de l’État ».
 
 <!-- p. 184 -->
-<!-- entete-page: – 184 – -->
 
 Défense
 
@@ -4912,7 +4733,6 @@ b) À la fin de la dernière phrase, le mot : « article » est remplacé par la
 « Un décret en Conseil d’État fixe les conditions d’application du présent III, notamment les conditions d’âge et de cessation d’activité ainsi que les modalités d’affiliation au régime de sécurité sociale, les conditions de cessation du régime prévu au présent III et l’âge auquel l’allocation est alors remplacée par la pension à laquelle les intéressés peuvent prétendre.
 
 <!-- p. 185 -->
-<!-- entete-page: – 185 – -->
 
 « IV. – Les fonctionnaires et les agents contractuels de droit public exerçant ou ayant exercé certaines fonctions dans des établissements ou parties d’établissement de construction ou de réparation navales du ministère chargé de la défense ou du ministère chargé de la mer pendant les périodes au cours desquelles y étaient traités l’amiante ou des matériaux contenant de l’amiante peuvent demander à bénéficier d’une cessation anticipée d’activité et percevoir à ce titre une allocation spécifique.
 
@@ -4933,7 +4753,6 @@ III. – L’article 96 de la loi de finances rectificative pour 2003 (n° 2003-
 IV. – L’allocation spécifique de cessation anticipée d’activité attribuée au titre de l’amiante par le ministère des armées aux fonctionnaires placés en disponibilité ou en position hors cadres et aux ouvriers de l’État, en fonction dans l’entreprise mentionnée à l’article 78 de la loi de finances rectificative pour 2001 (n° 2001-1276 du 28 décembre 2001) et recrutés par celle-ci avant l’entrée en vigueur de la présente loi, est calculée sur la base du montant moyen des rémunérations brutes des douze derniers mois d’activité résultant d’une reconstitution de carrière au titre de la période d’emploi en qualité de salarié de l’entreprise.
 
 <!-- p. 186 -->
-<!-- entete-page: – 186 – -->
 
 Le montant moyen ainsi défini doit également être pris en compte pour la détermination des droits à pension de retraite de ces agents.
 
@@ -4954,7 +4773,6 @@ Cet arrêté détermine également les modalités de versement de cette contribu
 II. – L’article 124 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 est abrogé.
 
 <!-- p. 187 -->
-<!-- entete-page: – 187 – -->
 
 III. – Les deuxième et troisième phrases du V de l’article L. 213-9-2 du code de l’environnement sont supprimées.
 
@@ -4975,7 +4793,6 @@ II. – Le I de l’article L. 561-3 du code de l’environnement est ainsi modi
 « c) Les conventions relatives aux programmes d’actions de prévention contre les inondations d’intention et aux programmes d’actions de prévention contre les inondations définissent les objectifs en termes de nombre d’habitations et d’entreprises de moins de vingt salariés devant faire l’objet d’études de diagnostic de vulnérabilité ainsi que, dans le cas des conventions de programmes d’actions de prévention contre les inondations, les objectifs en termes de nombre d’habitations et d’entreprises de moins de vingt salariés devant faire l’objet de travaux.
 
 <!-- p. 188 -->
-<!-- entete-page: – 188 – -->
 
 « Une liste des types de travaux de réduction de la vulnérabilité aux inondations des biens à usage d’habitation et des biens utilisés dans le cadre d’activités professionnelles relevant de personnes physiques ou morales employant moins de vingt salariés éligibles au fond est fixé par arrêté des ministres chargés des finances et des risques naturels. » ;
 
@@ -4998,7 +4815,6 @@ Chaque année, un arrêté du ministre chargé de l’écologie fixe le montant 
 La section 3 du chapitre unique du titre II du livre VI du code monétaire et financier est ainsi modifiée :
 
 <!-- p. 189 -->
-<!-- entete-page: – 189 – -->
 
 1° Au d du 3° du II de l’article L. 621-5-3, les mots : « un taux fixé » sont remplacés par les mots : « des taux fixés » et le mot : « peut » est remplacé par le mot : « peuvent » ;
 
@@ -5027,7 +4843,6 @@ L’article 71 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 3
 « 2° À l’occasion de l’importation du papier, du carton et des pâtes chimiques de bois à dissoudre, par la personne désignée comme destinataire réel des biens sur la déclaration en douane ou, solidairement, par le déclarant en douane qui agit dans le cadre d’un mandat de représentation indirecte, défini à l’article 5 du règlement (UE) n° 952/2013 du Parlement européen et du Conseil du 9 octobre 2013 établissant le code des douanes de l’Union.
 
 <!-- p. 190 -->
-<!-- entete-page: – 190 – -->
 
 « Les produits des industries de la fabrication du papier, du carton et de la pâte de cellulose soumis à cette taxe sont recensés par arrêté du ministre chargé de l’industrie, en référence à la nomenclature de produits française en vigueur.
 
@@ -5052,7 +4867,6 @@ L’article 71 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 3
 « 2° Pour les papiers et cartons que l’entreprise fabrique et incorpore dans des ensembles non soumis à la présente taxe et destinés à la vente, la taxe est assise sur la valeur de ces papiers et cartons. Il appartient au fabricant de déterminer la valeur vénale des produits incorporés en la justifiant par tous documents probants ;
 
 <!-- p. 191 -->
-<!-- entete-page: – 191 – -->
 
 « 3° Pour la pâte de cellulose, n’entrent pas dans l’assiette les pâtes de cellulose transformées au sein de la même entreprise, ainsi que les ventes effectuées auprès d’entreprises françaises contrôlées à 100 % par l’entreprise assujettie ou contrôlant à 100 % l’entreprise assujettie. Sont également exclues de l’assiette les ventes effectuées entre deux filiales françaises contrôlées à 100 % par la même entreprise.
 
@@ -5083,7 +4897,6 @@ L’article 71 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 3
 « Les redevables adressent au Centre technique du papier, au plus tard le 25 du mois suivant l’expiration de chaque semestre, la déclaration du chiffre d’affaires imposable qu’ils ont réalisé au titre du semestre écoulé. Le présent alinéa s’applique aux opérations dont le fait générateur intervient à compter du 1er janvier 2018.
 
 <!-- p. 192 -->
-<!-- entete-page: – 192 – -->
 
 « Cette déclaration est conforme à un modèle établi par arrêté du ministre chargé de l’industrie.
 
@@ -5110,7 +4923,6 @@ I. – Au premier alinéa du I de l’article 120 de la loi n° 2008-1443 du 30 
 II. – La section 1 du chapitre Ier du titre II du livre II du code monétaire et financier est ainsi modifiée :
 
 <!-- p. 193 -->
-<!-- entete-page: – 193 – -->
 
 1° L’article L. 221-5 est ainsi modifié :
 
@@ -5135,7 +4947,6 @@ III. – À titre de mesure transitoire et à compter du 1er avril 2018, le fond
 IV. – Lorsque les établissements distribuant le livret A et le livret de développement durable et solidaire optent pour la centralisation intégrale des ressources qu’ils collectent après la date du 13 octobre 2017, le montant des dépôts qu’ils ont choisi de ne pas conserver leur est restitué en totalité à compter du 1er avril 2018.
 
 <!-- p. 194 -->
-<!-- entete-page: – 194 – -->
 
 ## Article 141
 
@@ -5156,7 +4967,6 @@ I. – Le VIII de l’article 41 de la loi de finances pour 1984 (n° 83-1179 du
 II. – L’article 6 de la loi n° 49-1098 du 2 août 1949 portant révision de certaines rentes viagères constituées par les compagnies d’assurances, par la caisse nationale des retraites pour la vieillesse ou par des particuliers moyennant l’aliénation de capitaux en espèces est ainsi modifié :
 
 <!-- p. 195 -->
-<!-- entete-page: – 195 – -->
 
 1° Après le mot : « rentes », la fin du premier alinéa est supprimée ;
 
@@ -5175,7 +4985,6 @@ Avant le 1er septembre 2018, le Gouvernement remet au Parlement un rapport analy
 La garantie de l’État est accordée à la Banque de France au titre des prêts que celle-ci consent à partir de 2018 au compte « Facilité pour la réduction de la pauvreté et pour la croissance » du Fonds monétaire international. Cette garantie porte sur le principal et les intérêts, dans la limite d’un montant cumulé en principal de 2 milliards de droits de tirage spéciaux. Cette garantie couvre le non-respect de l’échéancier de remboursement de chaque tirage par le gestionnaire du compte.
 
 <!-- p. 196 -->
-<!-- entete-page: – 196 – -->
 
 Gestion des finances publiques et des ressources humaines
 
@@ -5204,7 +5013,6 @@ Le deuxième alinéa de l’article L. 744-9 du code de l’entrée et du séjou
 2° Après la première phrase, est insérée une phrase ainsi rédigée : « Pour les personnes qui obtiennent la qualité de réfugié prévue à l’article L. 711-1 ou le bénéfice de la protection subsidiaire prévue à l’article
 
 <!-- p. 197 -->
-<!-- entete-page: – 197 – -->
 
 L. 712-1, le bénéfice de l’allocation prend fin au terme du mois qui suit celui de la notification de la décision. »
 
@@ -5231,7 +5039,6 @@ I. – La section 1 du chapitre Ier du titre II du livre VIII du code de commerc
 2° L’article L. 821-6-1 est ainsi rédigé :
 
 <!-- p. 198 -->
-<!-- entete-page: – 198 – -->
 
 « Art. L. 821-6-1. – I. – Les commissaires aux comptes inscrits sur la liste mentionnée au I de l’article L. 822-1 sont assujettis à une cotisation assise sur le montant total des honoraires qu’ils ont facturés au cours de l’année civile précédente aux personnes ou entités dont ils certifient les comptes. Le taux de cette cotisation, déterminé par décret, est compris entre 0,5 % et 0,7 %.
 
@@ -5248,7 +5055,6 @@ I. – La section 1 du chapitre Ier du titre II du livre VIII du code de commerc
 « Elles sont acquittées dans des conditions fixées par décret en Conseil d’État. Le délai de paiement est de trente jours à compter de la date d’exigibilité des cotisations. Le montant est majoré du taux d’intérêt légal mensualisé par mois de retard à compter du trente et unième jour suivant la date d’exigibilité, tout mois entamé étant compté en entier.
 
 <!-- p. 199 -->
-<!-- entete-page: – 199 – -->
 
 « Lorsqu’un redevable ne donne pas les renseignements demandés nécessaires à la détermination de l’assiette des cotisations et de leur mise en recouvrement, le montant des cotisations est majoré de 10 %.
 
@@ -5269,7 +5075,6 @@ Outre-mer
 Le Gouvernement remet au Parlement, dans un délai de trois mois à compter de la promulgation de la présente loi, un rapport d’information sur le coût et les économies qu’induirait un soutien renforcé à l’enseignement des langues et cultures d’Outre-mer pour ceux qui en font la demande et à la mise en valeur de la diversité des patrimoines culturels et linguistiques.
 
 <!-- p. 200 -->
-<!-- entete-page: – 200 – -->
 
 ## Article 151
 
@@ -5296,7 +5101,6 @@ I. – Le code général de la propriété des personnes publiques est ainsi mod
 « Ils sont compétents pour délivrer sur ces biens des titres constitutifs de droits réels à un tiers et pour en fixer les conditions financières.
 
 <!-- p. 201 -->
-<!-- entete-page: – 201 – -->
 
 « Cette délivrance est soumise à l’autorisation préalable de l’autorité administrative lorsqu’elle concerne des biens immobiliers mis à leur disposition par l’État et nécessaires à la continuité du service public. » ;
 
@@ -5325,7 +5129,6 @@ II. – Le livre VII du code de l’éducation est ainsi modifié :
 1° Les deuxième et troisième phrases de l’avant-dernier alinéa de l’article L. 711-1 sont remplacées par une phrase ainsi rédigée : « Ils peuvent à cette fin, ainsi que pour contribuer à la gestion et à la valorisation de leur patrimoine immobilier, créer des services d’activités industrielles et commerciales, dans les conditions prévues à l’article L. 123-5, ou, dans des conditions fixées par décret en Conseil d’État, prendre des participations, participer à des groupements et créer des filiales. » ;
 
 <!-- p. 202 -->
-<!-- entete-page: – 202 – -->
 
 2° La dernière phrase de l’article L. 719-14 et les trois derniers alinéas de l’article L. 762-2 sont supprimés.
 
@@ -5350,7 +5153,6 @@ Après le premier alinéa de l’article L. 1615-1 du code général des collect
 Le chapitre IV du titre III du livre III de la deuxième partie du code général des collectivités territoriales est ainsi modifié :
 
 <!-- p. 203 -->
-<!-- entete-page: – 203 – -->
 
 1° Le dernier alinéa de l’article L. 2334-35 est complété par une phrase ainsi rédigée : « En 2018, le montant de l’enveloppe calculée selon les critères définis aux 1° et 2° du présent article ne peut excéder, pour chaque département, 110 % du montant de l’enveloppe versée au département l’année précédente. » ;
 
@@ -5379,7 +5181,6 @@ Le chapitre IV du titre III du livre III de la deuxième partie du code généra
 « Elle est également destinée à financer la réalisation d’opérations visant au développement des territoires ruraux inscrites dans un contrat signé entre, d’une part, le représentant de l’État et, d’autre part, l’établissement public de coopération intercommunale à fiscalité propre ou le pôle d’équilibre territorial et rural mentionné à l’article L. 5741-1. Ces opérations peuvent concerner des actions destinées à favoriser l’accessibilité des services et des soins, à développer l’attractivité, à stimuler l’activité des bourgs-centres, à développer le numérique et la téléphonie mobile et à renforcer la mobilité, la transition écologique et la cohésion sociale.
 
 <!-- p. 204 -->
-<!-- entete-page: – 204 – -->
 
 « B. – La dotation de soutien à l’investissement local est répartie à 65 % en fonction de la population des régions et du Département de Mayotte, appréciée au 1er janvier 2017 et telle que définie à l’article L. 4332-4-1 pour les régions et à l’article L. 3334-2 pour le Département de Mayotte, et à 35 % en fonction de la population des communes situées dans une unité urbaine de moins de 50 000 habitants appréciée au 1er janvier 2017. Pour les communes, la population à prendre en compte est celle définie à l’article L. 2334-2 et les unités urbaines sont celles qui figurent sur la liste publiée par l’Institut national de la statistique et des études économiques.
 
@@ -5394,7 +5195,6 @@ Le chapitre IV du titre III du livre III de la deuxième partie du code généra
 « D. – Les attributions sont inscrites à la section d’investissement du budget des bénéficiaires. Par dérogation, lorsque la subvention s’inscrit dans le cadre d’un contrat signé avec le représentant de l’État, les crédits attribués au titre de cette dotation peuvent financer des dépenses de fonctionnement de modernisation et d’études préalables, et être inscrits en section de fonctionnement de leur budget, dans la limite de 10 % du montant total attribué au bénéficiaire de la dotation. Dans ce cas, la subvention n’est pas reconductible.
 
 <!-- p. 205 -->
-<!-- entete-page: – 205 – -->
 
 « E. – Le refus d’attribution de subventions au titre de cette dotation ne peut être fondé sur le cumul, le cas échéant, de cette dotation avec d’autres dotations ou subventions, dans le respect des règles d’attribution de ces dernières et de l’article L. 1111-10, sur le faible nombre d’habitants des collectivités territoriales et de leurs groupements mentionnés au premier alinéa du présent article ou sur le faible montant de l’opération envisagée. »
 
@@ -5419,7 +5219,6 @@ a) Le II est complété par un alinéa ainsi rédigé :
 « Au cours des trois premières années suivant leur création, les communes nouvelles dont l’arrêté de création a été pris entre le 2 janvier 2017 et le 1er janvier 2019 en application de délibérations concordantes des conseils municipaux regroupant une population inférieure ou égale à 150 000 habitants perçoivent une attribution au titre de la dotation forfaitaire prévue au même article L. 2334-7 au moins égale à la somme des dotations perçues par chacune des anciennes communes l’année précédant la création de la commune nouvelle. » ;
 
 <!-- p. 206 -->
-<!-- entete-page: – 206 – -->
 
 b) Le II bis est complété par un alinéa ainsi rédigé :
 
@@ -5442,7 +5241,6 @@ b) Le troisième alinéa est ainsi modifié :
 - à la première phrase, après les mots : « de cohésion sociale et », sont insérés les mots : « des trois fractions » ;
 
 <!-- p. 207 -->
-<!-- entete-page: – 207 – -->
 
 - la seconde phrase est supprimée ;
 
@@ -5467,7 +5265,6 @@ b) Après le treizième alinéa, il est inséré un alinéa ainsi rédigé :
 « En 2018, les montants mis en répartition au titre de la dotation de solidarité urbaine et de cohésion sociale et de la dotation de solidarité rurale augmentent au moins, respectivement, de 110 millions d’euros et de 90 millions d’euros par rapport aux montants mis en répartition en 2017.
 
 <!-- p. 208 -->
-<!-- entete-page: – 208 – -->
 
 Cette augmentation est financée par les minorations prévues à l’article L. 2334-7-1. » ;
 
@@ -5492,7 +5289,6 @@ c) À la deuxième phrase du même second alinéa, l’année : « 2017 » est r
 12° Au dernier alinéa de l’article L. 3334-4, l’année : « 2017 » est remplacée par l’année : « 2018 », le montant : « 20 millions d’euros » est remplacé par le montant : « 10 millions d’euros » et le montant : « 10 millions d’euros » est remplacé par le montant : « 5 millions d’euros » ;
 
 <!-- p. 209 -->
-<!-- entete-page: – 209 – -->
 
 13° L’article L. 3663-9 est ainsi modifié :
 
@@ -5515,7 +5311,6 @@ I. – Le code général des collectivités territoriales est ainsi modifié :
 1° Après le mot : « pondéré », la fin de la première phrase du dernier alinéa du I de l’article L. 2336-2 est ainsi rédigée : « , en 2018, par le rapport entre les bases brutes par habitant de cotisation foncière des entreprises des communautés d’agglomération et la somme des bases brutes par habitant de cotisation foncière des entreprises des syndicats d’agglomération nouvelle existant au 1er janvier 2015 et de ceux d’entre eux qui se sont transformés en communautés d’agglomération avant le 1er janvier 2015, sous réserve que ce rapport soit inférieur à 1, puis par un coefficient égal à 60 % en 2019, à 70 % en 2020, à 80 % en 2021 et à 90 % en 2022. » ;
 
 <!-- p. 210 -->
-<!-- entete-page: – 210 – -->
 
 2° Après le mot : « pondérés », la fin de la première phrase de l’avant-dernier alinéa du II de l’article L. 5211-30 est ainsi rédigée : « , en 2018, par le rapport entre les bases brutes par habitant de cotisation foncière des entreprises des communautés d’agglomération et la somme des bases brutes par habitant de cotisation foncière des entreprises des syndicats d’agglomération nouvelle existant au 1er janvier 2015 et de ceux d’entre eux qui se sont transformés en communautés d’agglomération avant le 1er janvier 2015, sous réserve que ce rapport soit inférieur à 1, puis par un coefficient égal à 60 % en 2019, à 70 % en 2020, à 80 % en 2021 et à 90 % en 2022. »
 
@@ -5536,7 +5331,6 @@ I. – Le code général des collectivités territoriales est ainsi modifié :
 1° La dernière phrase du 1 du II de l’article L. 2336-1 est ainsi rédigée : « À compter de 2018, les ressources du fonds sont fixées à 1 milliard d’euros. » ;
 
 <!-- p. 211 -->
-<!-- entete-page: – 211 – -->
 
 2° Au 3° du I de l’article L. 2336-3, le taux : « 13 % » est remplacé par le taux : « 13,5 % » ;
 
@@ -5561,7 +5355,6 @@ b) La seconde phrase du même 2° est supprimée ;
 c) Le 2° du C est complété par un alinéa ainsi rédigé :
 
 <!-- p. 212 -->
-<!-- entete-page: – 212 – -->
 
 « En 2018, le produit de cotisation sur la valeur ajoutée des entreprises perçu par le département au cours de la pénultième année correspond au produit de cotisation sur la valeur ajoutée des entreprises perçu par le département en 2016 minoré de la différence entre le produit de la cotisation sur la valeur ajoutée des entreprises effectivement perçu par le département en 2016 et le produit qui aurait été perçu en 2016 en application du taux mentionné au 6° du I de l’article 1586 du code général des impôts ; »
 
@@ -5584,7 +5377,6 @@ Le 1° du I de l’article L. 2334-40 du code général des collectivités terri
 « 1° La commune était éligible à la dotation de solidarité urbaine et de cohésion sociale prévue à l’article L. 2334-15 l’année précédente et était classée, en ce qui concerne les communes de 10 000 habitants et plus, parmi les deux cent cinquante premières en application du 1° de l’article L. 2334-16 ; ».
 
 <!-- p. 213 -->
-<!-- entete-page: – 213 – -->
 
 ## Article 165
 
@@ -5613,7 +5405,6 @@ Le 3° du II de l’article 104 de la loi n° 2007-1824 du 25 décembre 2007 de 
 « Au titre de l’année 2018, la collectivité de Saint-Barthélemy est exonérée du paiement de la dotation globale de compensation ; ».
 
 <!-- p. 214 -->
-<!-- entete-page: – 214 – -->
 
 ## Article 167
 
@@ -5632,7 +5423,6 @@ IV. – À compter de 2018, pour l’application de l’article L. 3334-10 du m�
 Le second alinéa de l’article L. 2335-16 du code général des collectivités territoriales est ainsi rédigé :
 
 <!-- p. 215 -->
-<!-- entete-page: – 215 – -->
 
 « À compter de 2018, cette dotation forfaitaire s’élève à 8 580 € par an et par station en fonctionnement dans la commune au 1er janvier de l’année en cours. Une majoration de 3 550 € par an est attribuée aux communes pour chaque station ayant enregistré plus de 1 875 demandes de passeports et de cartes nationales d’identité au cours de l’année précédente. »
 
@@ -5659,7 +5449,6 @@ Après l’article L. 122-4-2 du code de la voirie routière, il est inséré un
 « II. – Les modalités d’application du présent article sont fixées par décret en Conseil d’État. »
 
 <!-- p. 216 -->
-<!-- entete-page: – 216 – -->
 
 Solidarité, insertion et égalité des chances
 
@@ -5688,7 +5477,6 @@ Le I de l’article 128 de la loi n° 2005-1720 du 30 décembre 2005 de finances
 « – aux amendes prévues aux articles 225-12-1 et 611-1 du code pénal. »
 
 <!-- p. 217 -->
-<!-- entete-page: – 217 – -->
 
 Sport, jeunesse et vie associative
 
@@ -5713,7 +5501,6 @@ Contrôle de la circulation et du stationnement routiers
 Au premier alinéa de l’article 3 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010, le nombre : « sept » est remplacé par le nombre : « huit ».
 
 <!-- p. 218 -->
-<!-- entete-page: – 218 – -->
 
 Participations financières de l’État
 

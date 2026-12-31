@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement des aides aux collectivités pour l'électrification rurale
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -130,7 +127,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelop
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 Financement des aides aux collectivités pour l'électrification rurale BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -153,7 +149,6 @@ La procédure de réforme des textes en vue de leur publication est en cours.
 Par ailleurs, le projet de dématérialisation des procédures à travers une plate-forme de gestion des subventions accessible aux AODE se poursuit avec une mise en œuvre prévue dans les mois à venir. Elle permettra aux AODE de déposer sur un portail dédié leur programmation de travaux ainsi que leurs demandes de paiement et de suivre les étapes d’instruction de leurs dossiers. Elle contribuera également à améliorer le suivi réalisé par la Direction générale de l'énergie et du climat des subventions octroyées et de l'avancement des travaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -186,7 +181,6 @@ Le niveau de consommation des CP à hauteur de 380 M€ est supérieur de 10 % �
 S’agissant du programme spécial couvrant les opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou d’installations de proximité dans les zones non interconnectées, la faible consommation par rapport au prévisionnel est principalement liée au retard de calendrier pris dans le montage administratif et financier des dossiers et par conséquent dans la réalisation des travaux relatifs au programme d’électrification du cirque de Mafate sur l'île de la Réunion. Ce projet d’envergure représente à lui seul une enveloppe totale prévisionnelle de 16 M€ de subventions, pour un montant total des travaux prévus de 20M€. L’origine de la sous-exécution sur ce programme observée est par ailleurs liée au faible volume de projets présentés.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 Financement des aides aux collectivités pour l'électrification rurale ÉQUILIBRE DU COMPTE ET RECETTES Mission 11 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -209,7 +203,6 @@ En effet, les principaux contributeurs au CAS FACE sont soumis au régime normal
 L’écart entre les recettes perçues en 2019 et le montant prévu en LFI (+17,9 M€) a pour objet de combler le déficit de recettes lié à l’ouverture d’AE techniques lors de la création du CAS FACE en 2012 sans CP associés transférés au CAS. Ainsi un écart positif entre recettes et dépenses devrait contribuer à résorber à terme le déficit cumulé du CAS, en assurant la couverture de l’ensemble des engagements réalisés sur le CAS.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -243,7 +236,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -281,7 +273,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -308,7 +299,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 793 -->
 
 # Électrification rurale
 
@@ -324,7 +314,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -357,7 +346,6 @@ Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides 
 ### INDICATEUR 2.2 Coût moyen du km de fil nu pris en charge par les aides du CAS FACE
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -405,7 +393,6 @@ Les résultats des coûts moyens du km de fil posé en aérien et en souterrain 
 Le nombre de départs mal alimentés diminue régulièrement au fil des inventaires. D’autres paramètres peuvent toutefois influer d’un inventaire à l’autre, en fonction notamment du dynamisme démographique et des variations de périmètre de la zone électrification rurale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -458,7 +445,6 @@ En effet, le coût moyen des travaux est plus de deux fois moins élevé en aér
 La complexité des opérations ainsi que les difficultés du terrain peuvent aussi un avoir un impact sur le coût.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 19 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -492,7 +478,6 @@ La complexité des opérations ainsi que les difficultés du terrain peuvent aus
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p020-t164 pages=20 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -523,7 +508,6 @@ La complexité des opérations ainsi que les difficultés du terrain peuvent aus
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 21 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -577,7 +561,6 @@ La complexité des opérations ainsi que les difficultés du terrain peuvent aus
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -616,7 +599,6 @@ La complexité des opérations ainsi que les difficultés du terrain peuvent aus
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -661,7 +643,6 @@ S’agissant des AE, l’exécution 2019 représente 96,6 % des crédits ouverts
 S’agissant des CP, les montants consommés en 2019 sont supérieurs de 9,1 % à ceux de 2018 et plus élevés que le seul montant des crédits ouverts en LFI 2019. La démarche de sensibilisation faite de manière récurrente auprès des AODE est également un facteur d’explication. Les reports de crédits, d’un montant de 298,8 M€, ont été consommés partiellement, en raison des modalités de paiement qui prévoient que les opérations sont financées sur un intervalle de trois ans à partir de l’année de programmation, pouvant être étendu à quatre ans sur décision du ministre chargé de l’énergie.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p024-t164 pages=24 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -674,7 +655,6 @@ S’agissant des CP, les montants consommés en 2019 sont supérieurs de 9,1 % �
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 25 -->
 
 <!-- tableau id=p025-t157 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -708,7 +688,6 @@ S’agissant des CP, les montants consommés en 2019 sont supérieurs de 9,1 % �
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -745,7 +724,6 @@ L’exécution en CP supérieure à l’enveloppe de crédits ouverts en LFI s�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 27 -->
 
 ### Action 04
 
@@ -789,7 +767,6 @@ L’exécution en CP supérieure à l’enveloppe de crédits ouverts en LFI s�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 40 344 007,81 €.
 
@@ -830,7 +807,6 @@ L’écart de 1,7 M€ en AE (après traitement des retraits d’engagement) ent
 L’exécution en CP supérieure à l’enveloppe de crédits ouverts en LFI s’explique par la consommation des reports de crédits 2018 issus des demandes de subventions non traitées en fin d’année 2018 et des demandes de paiement supérieures au prévisionnel comportant des aléas liés à l’avancement des travaux de chacune des opérations. La démarche de sensibilisation faite de manière récurrente auprès des AODE est également un facteur d’explication
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 29 -->
 
 <!-- tableau id=p029-t145 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -874,7 +850,6 @@ L’exécution en CP supérieure à l’enveloppe de crédits ouverts en LFI s�
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 08
 
@@ -919,7 +894,6 @@ Enfin, les frais de mission liés au contrôle s’élèvent à 7 678,32 € e
 Les demandes d’aides au titre de cette action doivent être présentées par l’autorité organisatrice de la distribution d’électricité concernée, qui précise le projet de ligne très haute tension et les travaux envisagés. La décision d’attribution d’une aide ne peut intervenir que si la déclaration d’utilité publique a fait l'objet d’une publication au Journal officiel. De plus, les aides ne sont versées que si la demande d’aide est accompagnée d’une attestation établie par le directeur régional de l’environnement, de l’aménagement et du logement et certifiant qu’après autorisation d’exécution, délivrance du permis de construire, accords amiables des propriétaires et/ou mise en servitude légale par décision préfectorale, les travaux de construction des lignes très haute tension ont effectivement commencé. L’avis du gestionnaire de réseaux concerné doit être sollicité ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au 9èalinéa du I de l’article L.2224-31 du code général des collectivités territoriales est également sollicité.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 31 -->
 
 Le service de gestion du CAS FACE n’a enregistré aucune demande au titre de ce sous-programme en 2019, mais a procédé au versement de subventions d’opérations validées antérieurement.
 
@@ -963,14 +937,12 @@ Les demandes d’aides doivent faire l’objet d’un dossier établi par l’au
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La consommation d’AE de 9,176 M€ est bien supérieure à la prévision en LFI du fait du montant de 9,176 M€ affecté en cours d’année, pris sur les autorisations d’engagements non affectées lors de la répartition des crédits par sous-programmes au Conseil à l’électrification rurale de janvier 2019. Ce montant correspond aux subventions accordées pour la seconde tranche de travaux sur le réseau électrique des iles de Saint-Martin et Saint-Barthélemy, suite aux dégâts très importants causés par l‘ouragan Irma.
 
 L’exécution en CP de 8,9 M€ est également supérieure à l’enveloppe de crédits ouverts en LFI du fait de la consommation élevée de crédits de paiement de plusieurs dossiers financés au titre de ce sous-programme dont 5 M€ liés à la première tranche de travaux à Saint-Martin et Saint-Barthélemy, financés en 2018.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 794 -->
 
 # Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées
 
@@ -986,7 +958,6 @@ L’exécution en CP de 8,9 M€ est également supérieure à l’enveloppe de 
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1013,7 +984,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 ### INDICATEUR 1.2 Sites isolés ayant bénéficié d'une desserte en électricité en outre-mer
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité de production OBJECTIFS ET INDICATEURS DE PERFORMANCE dans les zones non interconnectées Programme n° 794 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1054,7 +1024,6 @@ Le coût moyen dépend de la nature et de l’ampleur du projet proposé.
 S’agissant de l’indicateur 1.2, le nombre de dossiers engagés en 2019 est de 20 dont 19 dédiés à l’électrification du cirque de Mafate à La Réunion, dont le projet se poursuit avec un montant d’investissement de l’ordre de 20 M€ de travaux HT. Du retard a été pris par rapport au calendrier prévisionnel de montage administratif et financier des dossiers et de la réalisation des travaux. En 2019, un total de 42 nouveaux dossiers de Mafate déposés par le SIDELEC, maître d’ouvrage local, a fait l’objet d’accords de principe par le comité restreint pour 2,7 M€ de subventions mais les engagements correspondants n’ont pu être réalisés en 2019 en raison de l’incomplétude des dossiers administratifs, ce qui explique l’écart de réalisation des indicateurs par rapport à la prévision du PAP 2019.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1101,7 +1070,6 @@ S’agissant de l’indicateur 1.2, le nombre de dossiers engagés en 2019 est d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 37 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1140,7 +1108,6 @@ S’agissant de l’indicateur 1.2, le nombre de dossiers engagés en 2019 est d
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1177,7 +1144,6 @@ S’agissant de l’indicateur 1.2, le nombre de dossiers engagés en 2019 est d
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1216,7 +1182,6 @@ S’agissant de l’indicateur 1.2, le nombre de dossiers engagés en 2019 est d
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p040-t157 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1250,7 +1215,6 @@ S’agissant de l’indicateur 1.2, le nombre de dossiers engagés en 2019 est d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1291,7 +1255,6 @@ La sous-exécution constatée en 2019 est liée au faible nombre de projets pré
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 03
 
@@ -1328,7 +1291,6 @@ En effet, les modalités de paiement prévoient que les opérations sont financ�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 43 -->
 
 ### Action 04
 
@@ -1369,7 +1331,6 @@ Concernant les CP, la sous-exécution en CP est également constatée en 2019 li
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 05
 

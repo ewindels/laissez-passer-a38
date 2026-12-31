@@ -135,7 +135,6 @@ Malgré des postes de dépenses dynamiques et rigides, l’exécution de la miss
 En ce qui concerne le programme 209, cet exercice a notamment bénéficié cette année encore d’une marge de manœuvre, conjoncturelle, liée à la baisse de la contribution au Fonds européen de développement (FED) ainsi que d’économies dues au report de la signature de contrats de 1 Liée à une augmentation substantielle des autorisations d’engagement (AE) à des fins de régularisation (reconstitution des fonds concessionnels des banques multilatérales de développement pour le programme 110).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 5 -->
 
 désendettement (C2D) avec la Côte d’Ivoire et avec la Guinée. Par ailleurs, 3,4 M€, non utilisés pour le sommet de Kinshasa, ont été annulés.
 
@@ -160,7 +159,6 @@ Ce manque de coordination entre programmes, soulève de fait une interrogation e
 [^2]: 2 Recommandation n°3 du rapport public thématique de la Cour des comptes sur l’APD de juin 2012 : proposer au Parlement une hiérarchisation des objectifs de l’aide en opérant une meilleure distinction entre objectifs et moyens.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’intégration du programme 301, dans le PLF 2013, au programme 209 semble donc découler d’une certaine logique d’action. La Cour souhaite que l’effort budgétaire tienne compte de la réalité des résultats dont l’évaluation demeure complexe et quasi-inexistante (les indicateurs sont des indicateurs d’activité). L’intérêt du programme 301 étant, selon ses responsables, d’introduire le souhait d’une maîtrise de l’immigration dans les négociations relatives à la mise en œuvre d’une aide au développement, la Cour souligne l’importance d’une articulation de ces interventions avec les diverses actions conduites par ailleurs, afin d’optimiser les interventions sur le terrain et non de multiplier les acteurs, les budgets et les projets de façon artificielle.
 
@@ -177,7 +175,6 @@ L’intégration du programme 301, dans le PLF 2013, au programme 209 semble don
 [^3]: 3 Sous la forme du concept de codéveloppement, devenu pour la France, le développement solidaire, qui caractérise le lien entre migration et développement.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 7 -->
 
 - Recommandation n°2 : inscrire les crédits du programme 110 dans un cadrage pluriannuel.
 
@@ -210,7 +207,6 @@ Le programme 110 – Aide économique et financière au développement a égalem
 Mis en œuvre par le directeur général du Trésor, il présente une structure relativement simple puisqu’il ne dispose pas de crédits de titre 2 et que les fonctions « support » sont assurées par d’autres programmes. Il est structuré en trois actions, qui présentent un poids budgétaire inégal : l’aide économique et financière multilatérale regroupe les contributions de la France aux institutions multilatérales d’aide au développement, banques et fonds sectoriels (action 1) ; l’aide économique et financière bilatérale finance principalement les interventions d’aide bilatérales de l’AFD (action 2) ; le traitement de la dette des pays pauvres recouvre les annulations de dettes décidées dans le cadre du club de Paris et impliquant une indemnisation des opérateurs (action 3).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 9 -->
 
 Le programme 301 - Développement solidaire et migrations participait à la politique française d’aide publique au développement et visait à « favoriser le développement en s’appuyant sur les migrations, dans le cadre de relations partenariales fondées sur la recherche de l’intérêt mutuel entre pays d’accueil et pays d’origine des migrations, en particulier en Afrique subsaharienne. Ce programme, qui disparaît en 2013, avait vocation à soutenir deux types de projets :
 
@@ -223,7 +219,6 @@ Il était mis en œuvre par le Secrétariat général à l’immigration et à l
 La mission Aide publique au développement ne regroupe qu’une partie de l’effort français en matière d’APD. En effet, au total, 26 programmes et 15 missions contribuent à la politique transversale en faveur du développement pour un montant total de 9 705 M€ (prévisions d’APD 2012-2015 DPT 2013, comprenant les taxes de solidarité sur les billets d’avion et sur les transactions financières ; les contributions des autres acteurs publics). Les crédits de la mission représentent, en 2012, environ 28 % de l’effort global au sens de l’OCDE (contre 48 % en 2011 et 37 % en 2010). Cette évolution doit être rapportée à la croissance exceptionnelle en AE de la mission en 2011.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’organisation de la mission reste complexe du fait d’un pilotage interministériel toujours limité. Le CICID, qui ne s’est toujours pas réuni depuis 20094,devrait toutefois se réunir avant l’été 2013.
 
@@ -244,7 +239,6 @@ Le programme 301 a été supprimé dans la LFI 2013 et fusionné avec le program
 [^4]: 4 Recommandation n°5 du RPT sur l’APD de juin 2012 : proposer au Parlement une hiérarchisation des objectifs de l’aide en opérant une meilleure distinction entre objectifs et moyens.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 11 -->
 
 Tableau n° 1 : Les masses budgétaires des programmes HT2 et T2:
 
@@ -276,7 +270,6 @@ Il est toujours difficile d’avoir une visibilité globale sur la mission Aide 
 L’exécution 2012 n’a été fluide qu’en partie du fait d’effets d’aubaine. La rigidité des dépenses d’intervention obligatoires, aggravée pour les programmes 209 et 110, par les nombreux mouvements budgétaires, complique le pilotage de la gestion. Or, le pilotage « politique » se traduit essentiellement dans la programmation, par le choix des instruments financiers retenus (nature de la coopération, C2D, FSP…). Les difficultés de gestion financière, et notamment le décalage entre CP et AE, conduisent rapidement à invalider ces priorités.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La définition d’une politique de développement cohérente se heurte également au cloisonnement entre programmes voire entre instruments – aucun lien (de complémentarité, ou d’optimisation) ne semble établi entre les destinations sectorielles ou géographiques des financements multilatéraux et ceux bilatéraux des deux principaux programmes de la mission.
 
@@ -287,7 +280,6 @@ La Cour relève la disparition en 2013 du programme 301. Elle s’était interro
 [^5]: 5 Recommandation n°13 du RPT de la Cour des comptes sur l’APD de juin 2012 : redéfinir les indicateurs de performance budgétaire en favorisant la convergence entre programmes et la mesure de leur efficacité.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 13 -->
 
 ## I - EXECUTION, PROGRAMMATION ET GESTION BUDGETAIRES
 
@@ -318,7 +310,6 @@ La Cour relève la disparition en 2013 du programme 301. Elle s’était interro
 Un écart d’exécution est constaté entre les restitutions CHORUS et les données de consommation d’AE transmises par le SGII : les premières font apparaître une consommation de 4,3 M€ (et non 19 M€). Cet écart résulte de manipulations techniques d’AE réalisées pour permettre le transfert des dossiers vers le MAE suite à la disparition du programme.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La moyenne de consommation de la mission s’élève à 79 % en AE et 72 % en CP au regard des crédits ouverts (96 % en CP pour les programmes 110 et 209). Cette moyenne s’explique essentiellement par le faible taux de consommation du programme 301 qui se consomme essentiellement sur le dernier tiers, en fonction des appels à projet.
 
@@ -339,7 +330,6 @@ Sur le programme 110 : Les reports de 2011 sur 2012 sont de 25,4 M€ en CP, soi
 [^6]: 6 En 2011, certaines dépenses du programme 110 relevant en 2010 du titre 6 ont été reclassées en titre 7. En exécution, le titre 7 représentait ainsi 1,97 Md€ en AE et 642,9 M€ en CP. Il s’agit des dépenses de participation du compte 26 « Immobilisations financières » (organismes internationaux auxquels la France contribue et au sein desquels elle dispose de parts et de droits de vote).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 15 -->
 
 b) Les écarts entre les crédits disponibles et les crédits consommés :
 
@@ -364,7 +354,6 @@ concerné7 :
 [^7]: 7 Cf. : présentation détaillée dans la NEB consacrée au programme 110
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 2 - Exécution par titre et par action
 
@@ -399,7 +388,6 @@ Source MAE.
 NB : chiffres retraités d’erreurs d’imputation déjà repérées (notamment rémunération de l’AFD).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 17 -->
 
 <!-- tableau id=p017-t191 pages=17 -->
 | P 110 (euros) | AE | CP |
@@ -425,7 +413,6 @@ NB : chiffres retraités d’erreurs d’imputation déjà repérées (notamment
 Comme en 2011, la sous-action 3.2 « Fonds multilatéraux de soutien aux pays très endettés » ne comprend aucun crédit en AE comme en CP ; aucune explication ne figure dans le PAP 2012 ou 2013 sur le contenu de cette sous-action. Selon la direction générale du Trésor, cette sous-action correspond aux actions du Fonds multilatéral pour les pays pauvres très endettés (« Debt Relief Trust Fund » ou DRTF), et est rattachée à l’Association internationale pour le développement (AID) de la Banque mondiale. Son principal objectif est de soutenir les efforts d’allégements de dette fournis par les créanciers multilatéraux ou régionaux éligibles dans le cadre de l’initiative PPTE. La direction envisage l’apparition de crédits sur cette sous-action au cours de l’année 2013, via l’annulation de dettes récentes (pour 2 M€ à la Palestine).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t191 pages=18 -->
 | P 301 | AE | CP |
@@ -459,7 +446,6 @@ Malgré l’absence de changement de périmètre, il est difficile d’apprécie
 En revanche, la Cour constate une baisse de consommation de CP entre 2012 et 2011, de -8 %. Pour le programme 209, ce décalage entre 8 Après la reconstitution en 2011 de la contribution de la France à l’AID (Association internationale de développement) et au FAD (Fonds africain de développement) pour 1,6 Md€ pour 2011-2013.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 19 -->
 
 CP et AE – qui porte essentiellement sur les FSP et les dons-projets – fragilisent les instruments financiers, et confirment leur difficulté de pilotage, pour le premiers liés à leur longue durée (5 ans) et pour les seconds, liés au pilotage de l’AFD.
 
@@ -488,7 +474,6 @@ Pour le programme 209 :
 - enfin, certains financements plus ponctuels davantage liés à la conjoncture ou aux appels à financement.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour le programme 110, la procédure de programmation des crédits, est induite par différents critères :
 
@@ -505,7 +490,6 @@ Pour le programme 209, les ressources allouées aux contributions internationale
 Pour le programme 110 : en janvier 2012, le contrôle budgétaire et comptable ministériel (CBCM) du ministère des finances a émis une réserve concernant la soutenabilité du programme 110. Dans son avis sur les documents prévisionnels de gestion du 4 janvier 2012, le CBCM constatait ainsi que « afin de rester dans les limites des ressources disponibles après application de la réserve de précaution, les prévisions de dépenses font porter la totalité de la réserve sur des dépenses inéluctables, soit 39 M€ en AE et 71,5 M€ en CP. Au regard des ressources disponibles, la soutenabilité des dépenses projetées repose essentiellement sur l’obtention intégrale des reports qui seront demandés pour 83,9 M€ en AE et 35,1 M€ en CP et, à défaut, sur la levée partielle de la réserve de précaution ».
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 21 -->
 
 Conformément à la demande réalisée par le CBCM en 2011, et à la recommandation de la Cour à l’issue de l’exercice 2011, la direction générale du Trésor a fourni des prévisions d’exécution trimestrielles (détaillées par titre, par sous-action et par ligne). Le CBCM n’a plus émis de réserve sur la soutenabilité du programme lors des comptes rendus de gestion suivants.
 
@@ -522,7 +506,6 @@ Les mouvements suivants ont porté sur les crédits disponibles :
 [^9]: 9 Le montant total de la différence entre la comptabilité de l’Etat et celle de l’AFD concernant les autorisations d’engagement non couvertes par des CP au titre des dons projets de l’AFD s’élevait à 928,7 M€. En 2011, l’ouverture de 887 M€ d’AE en LFR a constitué une première étape de mise en conformité la comptabilité de l’Etat avec celle de l’AFD. Le processus a été complété en 2012 par le recyclage de 40 066 253 € (AE du FSP aux dons projets) et l’affectation aux dons projets de 1 582 796 € d’AE du FSP obtenus en report. Le recyclage a augmenté la consommation sans prélever de crédits ouverts en loi de finances 2013.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 L’ouverture d’AE techniques par la LFR de 2011 et le recyclage des AE effectué en 2012 n’ont pas fait l’objet d’une notification à l’AFD car ils correspondent à une correction technique concernant des projets en cours et ne conduisent pas au lancement de nouveaux projets. Cependant, cette situation de décalage et d’irrégularité, liée à l’absence de coordination entre le lancement des projets de l’AFD et celle de suivi de l’exécution budgétaire par le ministère (notamment la traçabilité sur les projets des AE et CP délégués) ne doit pas se répéter. La Cour souhaite que ce point soit reprécisé dans le contrat d’objectifs et de moyens.
 
@@ -541,7 +524,6 @@ Pour le programme 301 :
 -différents mouvements ont affecté les crédits ouverts en LFI : la LFR du 14 mars a annulé la réserve de 1,50 M€ ; un surgel de juillet s’est traduit par une annulation de 0,80 M€ dans le cadre de l’augmentation de la réserve initiale du budget de l’Etat de 1,5 Md€ ; la LFR du 16 août a annulé 0,90 M€ de crédits supplémentaires ; la LFR de décembre a annulé 4 M€ de crédits supplémentaires.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 23 -->
 
 ### C - LA GESTION DES CREDITS
 
@@ -570,7 +552,6 @@ Trois lois de finances sont intervenues en 2012 :
 - la LFR n°2012-958 du 16 août 2012 a ouvert 20 000 € en AE=CP au titre d’une réserve parlementaire et a annulé
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 80 000€ en AE=CP des crédits ouverts et 2,8 M€ en AE=CP sur la réserve légale de précaution ;
 
@@ -593,7 +574,6 @@ L’annulation des bonifications d’intérêt du FMI au titre de la FEC ne pose
 La prépondérance des crédits d’intervention de la mission n’offre que peu d’opportunités de faire jouer une fongibilité qui s’effectuerait entre le titre 3 et le titre 6. Les enveloppes des instruments mis en œuvre par les services d’action et de coopération culturelle sont globalement conformes aux répartitions fixées en programmation. Les postes peuvent toutefois procéder à la fongibilité entre les lignes du programme 209 ou celles du programme 110 pour répondre aux aléas du contexte local (changement de partenaire, changements institutionnels, etc.).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 25 -->
 
 Pour le programme 209 : les crédits dédiés à la gouvernance restent affectés à ce secteur principal. Ils peuvent marginalement être redéployés entre les différents instruments de mise en œuvre (bourses, soutien, échanges d’expertise, subventions, etc.).
 
@@ -616,7 +596,6 @@ Avec le programme 110, le financement des dépenses non prévues ne résulte pas
 - l’institut des finances de Côte d’Ivoire, pour 1 M€ d’AE et 0,5 M€ de CP ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - la mise en place du secrétariat du Fonds vert pour le climat, pour 0,25 M€ en AE et en CP ;
 
@@ -649,7 +628,6 @@ Le programme 209 représente moins d’un tiers des rémunérations du MAE et 16
 Depuis l’introduction de la LOLF, le MAE connaît un déséquilibre récurent de ces dotations de titre 2 par programme. La surdotation du programme 209 a permis, ces dernières années, d’effectuer de façon systématique des virements de crédits vers les autres programmes en fin de gestion (8,7 M€ en 2012, 4,5 M€ en 2011, 7 M€ en 2010, 7,4 M€ en 2009). A l’inverse, il a fallu réabonder les programmes 105 (32 M€ hors LFR en 2012), 151 (11 M€ en 2012) et 185 (1,2 M€ en 2012).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 27 -->
 
 Pour corriger cette distorsion entre la répartition des crédits prévus en LFI et la réalité de l’exécution, le ministère signale que le PLF 2013, intègre un rebasage des crédits par programme reposant sur l’exécution 2011 et la prévision 2012. « Ainsi, la ventilation des crédits de titre 2 entre la LFI 2012 et le PLF 2013 (CAS compris) a fait l’objet de la répartition suivante : -12,3 M€ sur le programme 209, +32,5 M€ et +12 M€ respectivement pour les programmes 105 et 151. Ces chiffres tiennent compte des facteurs d’évolution de la masse salariale spécifiques à 2013, notamment le schéma d’emplois. » La Cour prend acte de cet engagement dont elle vérifiera l’effectivité.
 
@@ -681,7 +659,6 @@ En exécution, le plafond d’emplois connaît une baisse de 6 %. Le ministère 
 ‐ les transferts à hauteur de –93, dont 80 au titre des transferts SCAC/EAF et SCAC/IF et 8 à l’AFD.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### B - LES DEPENSES DE FONCTIONNEMENT
 
@@ -713,7 +690,6 @@ La Cour constate que la norme de réduction de 10 % n’a pas été appliquée a
 Cette question ne concernait que le programme 301.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 29 -->
 
 Créés respectivement en 2006 (loi du 24 juillet 2006 relative à l’immigration et l’intégration) et en 2007 (loi du 20 novembre 2007 relative à la maîtrise de l'immigration, à l'intégration et à l'asile), le compte épargne codéveloppement (CEC) et le livret d’épargne codéveloppement (LEC) bénéficiaient d’un avantage fiscal. Ce prélèvement libératoire à taux réduit sur les produits de placements à revenus fixes abandonnés dans le cadre d’un mécanisme d’épargne solidaire visait à orienter l’épargne vers les pays en développement.
 
@@ -736,7 +712,6 @@ Pour le MAE, les postes principaux de dépenses en 2012 comme en 2011 sont les s
 [^10]: 10 Cf. annexe 1 : dépenses d’intervention du programme 209 pour les dépenses supérieures à 20 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - la programmation du programme 209 a été fondée sur le maintien des dépenses bilatérales discrétionnaires par rapport à 2011 à structure constante (gouvernance, aide budgétaire post-conflit et sortie de crise, fonds de coopération Pacifique, volontariat international, coopération décentralisée, fonds d’urgence humanitaire et aide alimentaire) ;
 
@@ -755,7 +730,6 @@ Les dépenses d’intervention du programme 110 correspondent à des conventions
 [^11]: 11 La DGT souligne cependant la grande rigidité des dépenses du programme 110, qui rendrait difficile, à dotation budgétaire constante, le financement de ces dépenses supplémentaires par le programme.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 31 -->
 
 Elles ne sont donc ni des dépenses de guichet, ni des dépenses discrétionnaires une année donnée. Le programme 110 n’est donc pas impacté par le cadrage pluriannuel prévoyant une réduction à terme des dépenses discrétionnaires.
 
@@ -783,7 +757,6 @@ Le programme 301 s’organise en trois actions, aides multilatérales, aides à 
 A ce jour, quinze accords ont été signés, dont huit ont été ratifiés : (ceux conclus avec le Sénégal, le Gabon, la République du Congo, le Bénin, la Tunisie, Maurice, le Cap Vert et le Burkina Faso). Deux n’ont pas nécessité d’approbation parlementaire, celui conclu avec la Russie ainsi que l’arrangement administratif signé avec le Brésil. Enfin cinq sont en cours de ratification, (Cameroun, Macédoine, Monténégro, Serbie, Liban).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### 2 - Evolution de l’exécution des dépenses d’intervention 2011 et 2012
 
@@ -817,7 +790,6 @@ b) Dépenses du programme 209
 (*) données correspondant au périmètre antérieur au changement de maquette des P 185 et 209 intervenu en 2011.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 33 -->
 
 Le RAP ne présente pas de répartition de la ventilation des crédits selon les principaux pays bénéficiaires de l’aide au développement émargeant au programme 209. Selon le ministère des affaires étrangères, ceux-ci devraient être pour 2013 le Cameroun (48,4 M€), la Côte d’Ivoire (39 M€), Jérusalem et les Territoires palestiniens (36,9 M€), le Mali occupant la 5ème position (25,9 M€) et le Togo la douzième position (15,9 M€12.
 
@@ -844,7 +816,6 @@ La trajectoire des dépenses d’intervention entre 2011 et 2012 s’explique gl
 [^12]: 12 Source MAE – tendance 2013. 13 Cf. en annexe le tableau des dépenses d’intervention en catégorie : guichet, discrétionnaire, dotations réglementaires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - selon le ministère, les dépenses de guichet correspondent aux bourses allouées dans le secteur de la gouvernance14. L’évolution des dépenses de guichet résulte du changement de maquette budgétaire qui a regroupé sur le P185 la totalité des crédits dédiés aux bourses, à l’exception des bourses dans le secteur de la gouvernance, maintenues sur le programme 209. Dans les faits, la transition, dans la gestion de l’opérateur, des dossiers d’un programme à l’autre s’est effectuée de manière progressive expliquant ainsi la diminution entre 2011 et 2012.
 
@@ -867,7 +838,6 @@ La forte baisse des dépenses d’intervention constatée entre 2010 et 2011 s�
 [^14]: 14 La Cour constate que les bourses sont traitées par le ministère comme des dépenses de guichet. Or, elles ne reposent pas sur des dispositifs réglementaires ouvrant des droits à des tiers, mais devraient être considérées comme des dépenses discrétionnaires pouvant être pilotées dans le cadre d’une enveloppe budgétaire.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 35 -->
 
 ### E - LES OPERATEURS RATTACHES A LA MISSION
 
@@ -892,7 +862,6 @@ Il était prévu un financement de 50 M€ sur cinq ans pour le GIP ENA (mis en 
 [^15]: 15 Le montant de subvention versé en 2012 a été calculé de manière à permettre au GIP de faire face à ses engagements juridiques 2012 et 2013. Dès la création du GIP il avait été prévu des versements importants en début d'exercice (2010-2011) et une utilisation de la trésorerie les dernières années (2013-2014) avec des subventions réduites.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le GIP ESTHER a perçu une subvention de 3,74 M€ en AE=CP.
 
@@ -917,7 +886,6 @@ Le principe de non remplacement d’un départ à la retraite sur deux est appli
 Le GIP ENA ne comptant que 2 ETP sous plafond, l’application de cette norme lui est impossible en 2012. Le GIP devant disparaitre en 2014 les 2 ETP seront supprimés.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 37 -->
 
 ## III - REGULARITE, PERFORMANCE, SOUTENABILITE
 
@@ -948,7 +916,6 @@ La réserve de précaution résiduelle initiale s’élevait à 111 696 522 € 
 La réserve légale de précaution a été appliquée à hauteur de 6 % à la totalité des crédits à l’exception des subventions du GIP ESTHER et du GIP ENA dont la mise en réserve a été portée à 0,5 % pour la partie de la subvention pour charge de service public correspondant à des dépenses de personnels.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La réserve légale de précaution constituée des crédits gelés (réserve de 6 %) et surgelés (tamponné n°1) et après annulations par les lois n°2012-354 du 14 mars 2012 et n°2012-958 du 16 août 2012 de finances rectificatives pour 2012 s’élève à 302,05 M€ en AE et 303,4 M€ en CP.
 
@@ -969,7 +936,6 @@ Pour le programme 301 : la réserve initiale de 1,50 M€ a été portée en tot
 Les difficultés d’évaluation des résultats des dépenses d’intervention des programmes de la mission Aide publique au développement renvoient aux difficultés plus générales d’évaluation des dispositifs d’aide au développement, dont elles constituent un volet majeur. La Cour constate que la démarche de performance n’a que peu de traduction budgétaire : la budgétisation des crédits répond davantage à des critères politiques, diplomatiques et techniques.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 39 -->
 
 Pour le programme 209, le ministère des affaires étrangères rappelle que la position de la France dépend également de ses contributions aux organisations internationales et de sa contribution aux projets de développement – la notion de position ne faisant pas par elle-même l’objet d’une évaluation. Il est difficile de concevoir une autre redistribution de ces contributions et subventions qui relèvent d’engagements politiques, en revanche, certaines marges de manœuvre peuvent être recherchées par la négociation d’une réduction des plafonds de contribution.
 
@@ -988,7 +954,6 @@ La Cour souligne cependant les points suivants :
 L’indicateur 2.1 – montant d'aide au développement apportée par l'AFD sous forme de prêt par euro de subvention de l'Etat avait été critiqué dans la NEB relative à l’exercice 2011. En effet, la NEB 2011 indiquait que l’orientation à la hausse de cet indicateur depuis plusieurs années entrait en contradiction avec les priorités géographiques de l’APD française, car cet indicateur dépend du niveau de concessionnalité des prêts, l’effet de levier augmentant avec le taux consenti. Dès lors, l’augmentation des engagements de l’AFD dans les géographies émergentes, où l’effet de levier moyen est élevé, pose des problèmes de cohérence avec l’impératif de sélectivité de l’aide en direction de l’Afrique subsaharienne et des pays les moins avancés. Cet indicateur est inchangé dans la nouvelle maquette.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Concernant l’indicateur 2.2, la part des études FASEP ayant donné lieu à la réalisation du projet avec participation d’au moins une entreprise française, on remarque qu’il n’existe une cible que pour 2012, et que cette cible se situe au niveau de 2011, à un niveau légèrement inférieur à celui de 2010.
 
@@ -1001,7 +966,6 @@ Pour le programme 301, suite aux fortes attentes de la Cour exprimées dans la N
 La Cour note que l’appréciation donnée par le SGII d’un premier bilan des accords « plus qu’encourageant, voire réellement positif » est nuancée par l’admission, en ce qui concerne la lutte contre l’immigration irrégulière et les réadmissions, de résultats encore mitigés selon les Etats concernés (Cameroun, Congo, Bénin, Cap-Vert…). Aucun élément chiffré ou objectif n’accompagnant ces affirmations, il est difficile de considérer l’évaluation des résultats, certes complexe et difficile, comme satisfaisante.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 41 -->
 
 ### C - SOUTENABILITE
 
@@ -1038,7 +1002,6 @@ Les informations, qui figurent dans le PAP, pourraient être substantiellement e
 ###### Montant des charges à payer :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Selon les termes de la direction générale du Trésor, « si l’on considère que les charges à payer correspondent à des dépenses pour lesquelles le service fait a été certifié avant la clôture des opérations d’inventaire, aucune charge à payer n’a été recensée à la fin de l’exercice budgétaire du programme 110 ».
 
@@ -1065,7 +1028,6 @@ Ces dépenses sont inférieures aux prévisions du budget triennal 2011-2013, en
 La soutenabilité budgétaire du programme 110 vis-à-vis du triennal 2011-2013 paraît assurée en AE, avec une exécution 205,5 Md€ inférieure au budget triennal en 2011, et des dépenses exécutées de 11,5 Md€ supérieures au budget en 2012. En revanche, la soutenabilité en CP paraît moins assurée, les dépenses exécutées ayant été davantage supérieures au triennal en 2011 (avec un écart de 51,3 Md€) qu’elles ne lui ont été inférieures en 2012 (de 35,3 Md€).
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 43 -->
 
 Le programme 301 s’inscrit dans la trajectoire triennale.
 
@@ -1098,7 +1060,6 @@ S’agissant des effets dits de « périmètre », l’apparition régulière de
 S’agissant des effets structurels, le glissement vieillesse-technicité appliqué à la masse salariale (en moyenne 70 à 80 % des budgets) impose une aggravation progressive des coûts même à périmètre constant. A cet égard, l’augmentation des engagements financiers liés aux pensions et à l’assurance maladie après cessation d’activité et des dispositions statutaires conduisent également à une réévaluation automatique des salaires en fonction de l’inflation constatée.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 S’agissant des méthodologies employées pour la construction des budgets, les processus favorisent l’expansion des budgets, dans une logique de « services votés », aux dépens d’une revue périodique des besoins.
 
@@ -1113,7 +1074,6 @@ Cette évaluation s’attache à apprécier la gestion et l’efficacité organi
 \4.  Réintégrer dans la norme de dépenses les contributions aux banques multilatérales de développement.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 45 -->
 
 ###### Réponse de la DGT :
 
@@ -1134,7 +1094,6 @@ Sur ce point de doctrine, la Cour ne relève aucun point d’argumentation nouve
 « Le tableau de suivi des accords retrace les points ci-après :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - organisation de la migration légale ;
 
@@ -1171,7 +1130,6 @@ Pour chacun des pays faisant l’objet d’un suivi des actions de développemen
 Les projets de développement interviennent dans les secteurs pour lesquels les destinataires sont bénéficiaires essentiellement d’actions en faveur de l'éducation, de la santé, de l'aménagement agricole ou de l'appui à la création d'entreprises.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLE AIDE PUBLIQUE AU 47 -->
 
 En ce qui concerne les financements mis en œuvre par les opérateurs tels que l'AFD et l'OFII, ceux-ci établissent des documents stratégiques qui identifient les bénéficiaires de leur intervention ».
 
@@ -1192,7 +1150,6 @@ L'évaluation de la performance du programme, au regard des actions réalisées,
 ‐ les AE déjà ouvertes ou à ouvrir en raison d’engagements politiques pris ou probables ; ‐ les CP restant à ouvrir ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ‐ l’endettement de l’AFD ou d’autres opérateurs associé à ces CP ; ‐ les risques associés à ces engagements et à l’endettement (risques de change, de taux, etc.). 2. Inscrire les crédits du programme 110 dans un cadrage pluriannuel.
 

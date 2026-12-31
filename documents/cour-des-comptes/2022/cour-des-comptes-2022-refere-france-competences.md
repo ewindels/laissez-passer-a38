@@ -48,7 +48,6 @@ Ce contrôle s’est déroulé parallèlement à une enquête des juridictions f
 [^1]: 1 Loi n° 2018-771 du 5 septembre 2018 2 Le fonds paritaire de sécurisation des parcours professionnels (FPSPP), le conseil national de l’emploi, de la formation et de l’orientation professionnelles (Cnefop), la commission nationale de la certification professionnelle (CNCP) et le conseil paritaire interprofessionnel national pour l’emploi et la formation professionnelle (Copanef).
 
 <!-- p. 2 -->
-<!-- entete-page: Cour des comptes – Référé n°S2022-0729 2 / 6 -->
 
 En vue de leur publication, ces observations définitives sont adressées parallèlement, pour réponse, sous la forme d’une lettre de la présidente de la cinquième chambre, aux autorités administratives concernées : le président du conseil d’administration et le directeur général de France compétences, le délégué général à l’emploi et à la formation professionnelle et la directrice du budget.
 
@@ -73,7 +72,6 @@ Compte tenu de la place centrale de France compétences dans le financement et l
 [^3]: 3 Ces niveaux de prise en charge varient selon les diplômes et, parfois, les établissements. Ils déterminent le montant versé au CFA par l’opérateur de compétences auquel se rattache l’entreprise d’accueil de l’apprenti pour financer la formation de celui-ci. Les opérateurs de compétences perçoivent à cet effet des dotations de la part de France compétences.
 
 <!-- p. 3 -->
-<!-- entete-page: Cour des comptes – Référé n°S2022-0729 3 / 6 -->
 
 Enfin, la gouvernance de l’établissement nécessite une attention particulière. Si le conseil d’administration et les commissions internes, qui comprennent des représentants de l’État, des partenaires sociaux et des régions, sont le lieu d’une riche activité, les administrateurs disposent de fait d’un pouvoir limité pour agir sur la situation financière de l’établissement et pour contribuer à la réflexion sur les enjeux stratégiques de la formation professionnelle et de l’alternance. Un point d’équilibre reste à trouver par l’État entre ce qui devrait relever respectivement du conseil d’administration de France compétences et du dialogue entre le Gouvernement et les partenaires sociaux.
 
@@ -94,7 +92,6 @@ Dans le même temps, la crise sanitaire a réduit d’un montant estimé à 1,3 
 Ainsi, malgré des subventions exceptionnelles versées par l’État pour 2,75 Md€ en 2021, les recettes n’ont pas été suffisantes pour financer des dépenses en forte hausse ; selon l’estimation de mars 2022, le déficit de France compétences pour 2021 atteindrait 3,2 Md€. Le budget pour 2022 a été voté avec un déséquilibre prévisionnel de 3,8 Md€ alors que les hypothèses qui le sous-tendent paraissent aujourd’hui bien en-dessous de la réalité concernant notamment la poursuite du développement de l’apprentissage. Le déficit pourrait approcher 5,9 Md€ en 2022.
 
 <!-- p. 4 -->
-<!-- entete-page: Cour des comptes – Référé n°S2022-0729 4 / 6 -->
 
 Face à une telle situation, France compétences ne dispose pas seul des moyens propres à atteindre l’équilibre financier. Certains de ses outils de régulation sont insuffisants voire inopérants ; d’autres ont été mis en œuvre tardivement ou ne produiront d’effets que progressivement. Ainsi les marges de réallocation de moyens entre les différents dispositifs financés par France compétences sont sans commune mesure avec les besoins de financement de l’apprentissage.
 
@@ -115,7 +112,6 @@ Cette baisse ne permettra toutefois pas, à elle seule, d’équilibrer le finan
 [^4]: 4 Dans le cadre de la réforme, les régions conservent un rôle complémentaire à celui des opérateurs de compétences en matière de financement de l’apprentissage, à partir d’enveloppes fixes que leur alloue France compétences. 5 À partir des données comptables adressées par les CFA à France compétences à l’été 2021.
 
 <!-- p. 5 -->
-<!-- entete-page: Cour des comptes – Référé n°S2022-0729 5 / 6 -->
 
 Plusieurs pistes, susceptibles d’être combinées, sont envisageables, comme la suppression des exonérations de taxe d’apprentissage dont bénéficient certains employeurs6, le recours à des contributions conventionnelles définies par accord collectif de branche, la mise à contribution de certains employeurs d’apprentis. Une augmentation de la contribution des entreprises, comme une subvention annuelle de l’État à France compétences, écartées jusqu’à présent, pourraient aussi être envisagées dès lors qu’elles seraient justifiées par un effort national massif en faveur du développement de l’apprentissage.
 
@@ -134,7 +130,6 @@ Recommandation n° 1 : (ministère du travail, de l’emploi et de l’insertion
 [^6]: 6 Représentant 600 M€ en 2018. 7 dans le cadre de l’analyse chaque année de l’exécution budgétaire des crédits de la mission Travail et emploi (la sous-consommation des crédits du PIC sur le programme 103 a atteint 1,152 Md€ en crédits de paiement en 2021) et dans un référé sur la conception et la mise en œuvre du PIC adressé le 2 avril 2021 à la ministre du travail, de l’emploi et de l’insertion.
 
 <!-- p. 6 -->
-<!-- entete-page: Cour des comptes – Référé n°S2022-0729 6 / 6 -->
 
 Recommandation n° 2 : (ministère du travail, de l’emploi et de l’insertion) : recentrer les financements au titre du compte personnel de formation sur les formations les plus qualifiantes pour répondre à l’objectif initial du dispositif ;
 

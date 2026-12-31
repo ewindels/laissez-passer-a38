@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Travail et emploi
 
@@ -45,7 +44,6 @@ errata: []
 ###### Graphique n° 1 : Mission Travail et emploi - exécution 2019 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 3 -->
 
 ## Synthèse
 
@@ -58,7 +56,6 @@ Les crédits ouverts en loi de finances initiale ont été sous-évalués de 11 
 1 Institution nationale publique créée par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, France compétences s’est substituée au Fonds paritaire de sécurisation des parcours professionnels (FPSPP) le 1er janvier 2019. 2 Cf. articles L. 6123-5 et R. 6123-24 du code du travail.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Si la subvention pour charges de service public versée à Pôle emploi a été intégrée pour la première année dans la base de calcul de la réserve de précaution, le degré de rigidité des dépenses de guichet de la mission Travail et emploi a nécessité d’élargir le mécanisme d’auto-assurance aux dotations du plan d’investissement dans les compétences (PIC), qui avaient été sanctuarisées en 2018. Ce changement de mode de gestion n’a pas posé de difficulté en cours de gestion compte tenu du rythme de décaissement des dépenses afférentes à ce plan exceptionnel en faveur de la formation des demandeurs d’emploi. Toutefois, il conviendra à l’avenir de s’assurer que la réserve est appliquée avec discernement selon le degré d’incompressibilité des dispositifs au sein du PIC et que l’exécution budgétaire est retracée de manière satisfaisante, notamment pour justifier le bon emploi des fonds de concours versés.
 
@@ -79,7 +76,6 @@ La programmation des parcours emploi compétences (PEC) a été une des principa
 formation professionnelle des adultes (Afpa), qui a conduit à verser 133 M€ de subventions exceptionnelles en complément de la subvention pour charges de service public (110 M€ en AE et CP dans la LFI) dans l’attente de la mise en œuvre du plan de restructuration de l’opérateur ;
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 5 -->
 
 ###### les besoins complémentaires de financement des compensations
 
@@ -92,7 +88,6 @@ Le coût des dépenses fiscales a augmenté de 14 %, à la suite de la création
 3 Aide à la création et à la reprise d’entreprise (précédemment aide aux chômeurs créateurs et repreneurs d’entreprises, dont le périmètre d’éligibilité a été élargi à tout créateur ou repreneur d’entreprise depuis le 1er janvier 2019).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -109,7 +104,6 @@ Cette recommandation fait l’objet d’un refus de mise en œuvre. La DB et la 
 Cette recommandation est en cours de mise en œuvre. Un système de blocage trimestriel des prescriptions de parcours emploi compétences (PEC) une fois les contingents programmés atteints a été mis en œuvre dans le système d’information de Pôle emploi. Il a été activé à plusieurs reprises et dans plusieurs régions en 2019. Des travaux sont en cours pour développer d’ici septembre 2020 le même dispositif dans le système d’information des missions locales.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 7 -->
 
 ###### 3. Gérer en compte de tiers les crédits du FEM dont le bénéficiaire final n’est pas l’État.
 
@@ -130,7 +124,6 @@ Cette recommandation n’a pas été mise en œuvre. La DGEFP indique qu’elle 
 ###### 7. Clarifier les objectifs poursuivis par les dépenses fiscales rattachées à la mission et les assortir d’indicateurs de performance.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Cette recommandation n’a pas été mise en œuvre.
 
@@ -145,7 +138,6 @@ Cette recommandation a été mise en œuvre de manière incomplète. Le taux de 
 4 « Part des embauches en CDI par rapport aux jeunes embauchés » et « Taux de satisfaction des entreprises ayant embauché au moins un salarié titulaire d’un titre professionnel du ministère en charge de l’emploi »
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 9 -->
 
 ###### Les recommandations formulées au titre de la gestion 2019
 
@@ -166,7 +158,6 @@ Recommandation n°3 (DGEFP) : Notifier chaque année aux opérateurs chargés de
 Recommandation n°7 (DGEFP) : Revoir la maquette de performance du programme 103 afin que l’ensemble des indicateurs puissent être renseignés au moins sur la base d’estimations provisoires (recommandation maintenue).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Recommandation n°8 (DLF, DB et responsables de programme) : Clarifier les objectifs poursuivis par les dépenses fiscales rattachées à la mission et les assortir d’indicateurs de performance (recommandation maintenue).
 
@@ -181,7 +172,6 @@ La disparition du compte d’affectation spéciale « financement national du d�
 ###### Recommandation n°1 (DGEFP, DB) : Reverser aux régions en 2020 l’intégralité du solde de trésorerie cumulé sur le CAS FNDMA.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 11 -->
 
 ## Sommaire
 
@@ -200,7 +190,6 @@ La disparition du compte d’affectation spéciale « financement national du d�
 3.1 Financement des politiques publiques portées par la mission Travail et emploi .................................................................. 74 3.2 Les dépenses fiscales ............................................................ 79 3.3 Les opérateurs et les taxes affectées ..................................... 82 3.4 Les programmes d’investissements d’avenir ........................ 89 3.5 Le plan d’investissement dans les compétences ................... 91 3.6 L’évolution de la dépense totale sur moyenne période ........ 99
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 13 -->
 
 ## Introduction
 
@@ -217,7 +206,6 @@ La disparition du compte d’affectation spéciale « financement national du d�
 ###### Treize dépenses fiscales sont rattachées à ce programme pour un coût total estimé à 7 849 M€ en 2019. Elles concernent principalement le secteur des services d’aide à la personne ainsi que l’apprentissage.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Le délégué général à l’emploi et à la formation professionnelle (DGEFP) est le responsable des programmes 102 et 103, qui portent près de 94 % des crédits de la mission.
 
@@ -238,7 +226,6 @@ Six dépenses fiscales sont rattachées à ce programme, pour un coût estimé �
 La note d’analyse de l’exécution des crédits de la mission Travail et emploi figure parmi les notes prioritaires au titre de l’exercice 2019. Elle comprend un développement spécifique sur le financement des politiques publiques portées par la mission.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 15 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -257,7 +244,6 @@ Les dépenses exécutées en 2019 sur la mission s’élèvent à 14 664 M€ en
 5 Rapport sur la situation et les perspectives des finances publiques, Cour des comptes, juin 2019 6 Le fonds de solidarité assurait le financement de l’ASS via une recette affectée (la contribution exceptionnelle de solidarité, elle-même supprimée le 1er janvier 2018, en compensation de la hausse de la contribution sociale généralisée) et une subvention d’équilibre par l’État via le programme 102, voir Le fonds de solidarité : un opérateur de l’État à supprimer, rapport public annuel, février 2016 7 Depuis le 1er janvier 2019, l'ACCRE (aide aux demandeurs d’emploi créant ou reprenant une entreprise) est devenue l'Acre (aide aux créateurs et repreneurs d’entreprise) et est étendue à tous les créateurs et repreneurs d'entreprise.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 -l’aide à l’embauche TPE-PME, compte tenu du rythme de décaissement élevé observé en début d’exercice ; - les emplois francs, en cas de ressaut des taux de recours ; - l’aide unique à l’apprentissage, mise en place en 2019 et sur laquelle il n’y a « aucun recul ».
 
@@ -272,7 +258,6 @@ Les crédits ouverts en loi de finances initiale ont été sous-évalués de 11 
 8 Cf. articles L. 6123-5 et R. 6123-24 du code du travail. 9 Les AE ont été ouvertes par un arrêté du 10 septembre 2019 et les CP par un arrêté du 28 octobre 2019.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 17 -->
 
 ###### présente de nombreux inconvénients en gestion, au-delà du problème soulevé par la régularité de ce fonds de concours.
 
@@ -285,7 +270,6 @@ Les crédits ouverts en loi de finances initiale ont été sous-évalués de 11 
 Dans le détail, l’évolution des crédits ouverts d’une année sur l’autre s’explique par des mesures de périmètre et de transfert (- 802 M€), l’évolution tendancielle de la dépenses (- 2 272 M€), des mesures nouvelles (+ 249 M€) et des économies nettes (- 85 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t189 pages=18 -->
 - **Titre** : Tableau n° 1 : La programmation initiale des crédits (CP en M€)
@@ -337,7 +321,6 @@ Dans le détail, l’évolution des crédits ouverts d’une année sur l’autr
 ###### un transfert sortant de 124 M€ du programme 102 vers le programme 230 - Vie de l’élève de la mission Enseignement scolaire. Il s’agit du transfert des crédits finançant les parcours emploi compétences (PEC) destinés à l’accompagnement des élèves en situation de handicap (environ 45 000 contrats en 2018) dans un objectif de « cohérence plus forte avec la réalité du pilotage du dispositif »10 ;
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 19 -->
 
 ###### une mesure de périmètre sortante de 193 M€ sur le programme 102
 
@@ -360,7 +343,6 @@ Par ailleurs, un nouvel effet périmètre est attendu sur cette ligne de dépens
 10 Programme annuel de performance 2019 de la mission Travail et emploi, p.4.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 1.1.1.2 L’évolution tendancielle de la dépense
 
@@ -391,7 +373,6 @@ Recommandation n°2 (DGEFP et DB) : Expliciter dans le projet de loi de finances
 ###### Les mesures nouvelles portent quasi exclusivement sur le programme 103 principalement au titre de l’extension du dispositif Acre (200 M€) et la montée en charge des emplois francs (40 M€).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 21 -->
 
 ###### La principale mesure d’économie concerne la subvention pour charges de service public versée à Pôle emploi (- 85 M€).
 
@@ -408,7 +389,6 @@ Sur le programme 102, seuls les crédits finançant les contrats aidés (CUI-CIE
 ###### Le périmètre de gestion différenciée en AE/CP sur le programme 103, plus large, englobe les conventions d’amorçage et les pactes régionaux d’investissement dans les compétences (PRIC), l’aide TPE jeune apprenti, l’aide unique à l’apprentissage, l’aide à l’embauche dans les PME, les emplois francs et le contrat de génération, soit 20 % des crédits du programme (1 022 M€ sur 5 110 M€ en LFI).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Depuis plusieurs années, la Cour souligne que des dispositifs ayant un impact budgétaire au-delà de l’année civile ne font pas l’objet d’une gestion différenciée, tels que les allocations jeunes. Néanmoins, il n’y a pas de réflexion en cours sur un changement de modalité de gestion pour l’allocation Garantie Jeunes et le parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea).
 
@@ -425,7 +405,6 @@ Recommandation n°3 (DGEFP) : Notifier chaque année aux opérateurs chargés de
 Le programme 102 a disposé de marges de manœuvre importantes en raison de la sous-exécution des contrats aidés (- 75 M€), des autres allocations hors ASS (- 42 M€), des dispositifs en faveur des travailleurs handicapés (- 25 M€), et de l’annulation de la réserve de Pôle emploi (- 11 M€). Les reports de crédits (119 M€), le rattachement du fonds de concours (75 M€) et ces marges de manœuvre ont permis de couvrir les
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 23 -->
 
 ###### besoins supplémentaires sur les mesures jeunes (+ 116 M€) et d’opérer un virement de 105 M€ en AE/CP vers le programme 103. Finalement, 89 % des CP mis en réserve initialement ont été annulés en LFR (100 M€).
 
@@ -444,14 +423,12 @@ d’exonérations de cotisations sociales (452 M€ en AE/CP), couverts par le v
 ###### Les dépenses complémentaires au titre de l’aide embauche TPE-PME (90 M€ de CP) ont été financées par redéploiement de crédits au sein du programme 103.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : De la LFI à l’exécution (CP, en M €)
 
 Source : Cour des comptes d’après les documents budgétaires
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 25 -->
 
 <!-- tableau id=p025-t209 pages=25 -->
 - **Titre** : Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
@@ -493,7 +470,6 @@ Source : Cour des comptes d’après les documents budgétaires
 ###### des allocations de solidarité (73 M€ en AE et CP), compte tenu des prévisions de dépenses de Pôle emploi sur 2019 ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### du volet allocation de la Garantie jeunes (34 M€ en AE et 45 M€ en CP), en raison de la règle d’automaticité des reports sur les lignes du PIC ;
 
@@ -520,7 +496,6 @@ handicapées dans la fonction publique (FIPH-FP) à titre de remboursement d’u
 ###### Un rattachement de fonds de concours de 75 M€ est intervenu sur le programme 102, correspondant à un cofinancement par le Fonds social européen (FSE) au titre de l’Initiative pour l’emploi des jeunes (IEJ) de l’allocation Garantie jeunes, pour un montant sensiblement plus élevé que prévu dans le projet annuel de performances (54 M€)11.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 27 -->
 
 Sur le programme 103, les montants perçus (1 531 M€) correspondent essentiellement à un fonds de concours de France compétences afin de participer au financement du plan d’investissement dans les compétences (PIC). La Cour réitère sa critique sur la régularité de ce fonds de concours, dans la mesure où le versement de France compétences à l’État est prévu par l’article L. 6123-5 du code du travail et que son montant est fixé chaque année par un décret en Conseil d’État. Par ailleurs, le versement de France compétences est financé par la contribution au titre de la formation professionnelle assise sur la masse salariale brute des entreprises12. Or, le Conseil constitutionnel, dans sa décision n°2005-528 du 15 décembre 2005, a précisé qu’un prélèvement qui revêt « un caractère obligatoire […] ne [figure] pas parmi les recettes qui [peuvent] abonder un fonds de concours ».
 
@@ -531,7 +506,6 @@ Sur le programme 103, les montants perçus (1 531 M€) correspondent essentiell
 11 Il était prévu pour 2019 de recevoir le paiement du bilan n°3 au titre des entrées réalisées entre le 30 mai 2016 et le 1er juillet 2017, pour un montant prévisionnel de 54 M€. C’est ce montant qui a été retenu en LFI. Le montant exact versé après contrôle de service a été de 53 M€. Cependant un montant additionnel a également été versé en raison de la revalorisation du coût standard unitaire financé par le fonds de concours, passé de 3 600 € à 6 400 € conformément au règlement délégué 2017/2416. Cette revalorisation a eu pour effet de majorer le bilan n°2 perçu en 2018 de 22 M€ s’ajoutant au bilan n°3 pour un montant total de 75 M €. 12 Cf. article L.6131-2 du code du travail. 13 Mis en place en 2007, le FEM a vocation, jusqu’au 31 décembre 2020, à financer des actions actives de reclassement (aide à la recherche d’un emploi, orientation professionnelle, formation, etc.) en faveur des salariés qui perdent leur emploi en raison de l’évolution du commerce mondial ou de la crise économique et financière de 2008. Cinq demandes d’entreprises ont été acceptées dans le cadre de la programmation 2014-2020, pour un montant de 35 M€, concernant 9 388 salariés
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Recommandation n°4 (DGEFP, DB et CBCM) : Gérer en compte de tiers les crédits du FEM dont le bénéficiaire final n’est pas l’État et rendre compte de façon plus transparente, dans les documents budgétaires, des mouvements réalisés sur le fonds de concours utilisé pour les crédits du FEM, qui ont fait l’objet d’une avance de l’État aux entreprises.
 
@@ -556,7 +530,6 @@ Recommandation n°4 (DGEFP, DB et CBCM) : Gérer en compte de tiers les crédits
 147 - Politique de la ville de la mission Cohésion des territoires afin d’assurer le remboursement, par le ministère chargé de la ville, des agents mis à disposition par le ministère du travail pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 29 -->
 
 ##### 1.2.2 Les outils d’auto-assurance
 
@@ -571,7 +544,6 @@ Dans un premier temps, les montants mis en réserve ont été calculés sur la b
 Finalement, alors que les crédits du PIC dérogeaient aux règles de gestion en 2018 (pas de mise en réserve de crédits, report automatique des crédits en fin d’exercice) compte tenu du mode de financement de cet effort spécifique en faveur de la formation des jeunes et des demandeurs d’emploi de longue durée (i.e. rattachement d’un fonds de concours de 250 M€ du fonds paritaire de sécurisation des parcours professionnels et perspective de rattachement d’un fonds de concours de 1,5 Md€ de France compétences en 2019), deux-tiers de la réserve de précaution constituée au titre de l’exercice 2019 reposent sur les crédits budgétaires du PIC, hors fonds de concours.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t210 pages=30 -->
 - **Titre** : Tableau n°1 : Modalités de constitution de la réserve de précaution 2019
@@ -600,7 +572,6 @@ L’élargissement de la réserve de précaution aux crédits du Grand plan d’
 14 Circulaire n°1BE-18-3758 du 19 décembre 2018 de la direction du budget relative au lancement de la gestion budgétaire 2019 et à la mise en place de la réserve de précaution 15 Circulaire n°5990/SG du 3 janvier 2018 du Premier ministre relative à la mise en œuvre du Grand plan d’investissement
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 31 -->
 
 <!-- tableau id=p031-t145 pages=31 -->
 |  |
@@ -646,7 +617,6 @@ Sur le programme 103, seule une enveloppe de 33 M€ d’AE a été annulée en 
 Si la réserve constituée sur les dotations du PIC a bien été dégelée, une fraction des crédits disponibles a en revanche été redéployée en cours d’exercice pour couvrir les besoins de financement des compensations d’exonération de cotisations sociales.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t206 pages=32 -->
 - **Titre** : Tableau n° 3 : Utilisation détaillée des crédits disponibles au titre du PIC sur le programme 103
@@ -682,7 +652,6 @@ Pour la deuxième année consécutive, aucun décret d’avance ou d’annulatio
 ###### le fonds d’inclusion dans l’emploi (contrats aidés et insertion par l’activité économique) à hauteur de - 71 M€ en AE et - 58 M€ en CP: annulations sur les contrats aidés (- 88 M€ en AE et - 75 M€ en CP), et 17 M€ (AE et CP) d’ouverture sur l’insertion par l’activité économique ;
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 33 -->
 
 ###### les crédits du PIC en faveur des jeunes (- 6 M€ en AE et - 17 M€ en CP), avec en particulier une ouverture de crédits de 58 M€ pour le volet accompagnement de la Garantie jeunes et un montant total d’annulation de 75 M€, principalement sur le volet allocation de la Garantie jeunes ;
 
@@ -711,7 +680,6 @@ Pour le programme 111, la LFR a annulé 8,1 M€ en AE et 9,4 M€ en CP, soit l
 Les montants exécutés en 2019 sur la mission Travail et emploi s’établissent à 14 664 M€ en AE et 14 193 M€ en CP, soit respectivement 96 % des crédits ouverts en AE et 97 % en CP. Compte tenu du rattachement du fonds de concours de France compétences en cours
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### d’exercice (1 532 M€ en AE et CP), ces montants sont nettement supérieurs aux crédits inscrits en LFI : + 9 % en AE et + 14 % en CP.
 
@@ -726,7 +694,6 @@ Les montants exécutés en 2019 sur la mission Travail et emploi s’établissen
 − - 73 M€ sur les parcours emploi compétences (CUI-CAE), soit - 17 %  : diminution en LFR des montants disponibles pour ce dispositif, due à la réduction du volume programmé de CUI-CAE par les régions de métropole et d’outre-mer, qui a servi à abonder la programmation de volumes d’aides au poste dans le champ de l’insertion par l’activité économique (IAE), à permettre de nouveaux CUI-CIE et à soutenir des initiatives territoriales (fongibilité prévue par la circulaire du 31 janvier 2019 relative au fonds d’inclusion dans l’emploi en faveur des personnes les plus éloignées du marché du travail ); − + 5,6 M€ sur les CUI-CIE (enveloppe LFI multipliée par 3) : les montants inscrits en LFI étaient destinés à financer le stock de CUI-CIE signés en 2017 et 2018. Or, la circulaire FIE du 31 janvier 2019 a autorisé, à titre dérogatoire, la prescription de CIE financés par l’État dans les DOM, par fongibilité des PEC. En outre, une enveloppe de 144 CUI-CIE a été autorisée pour les Hauts-de-France dans le cadre de l’expérimentation du « contrat de travail accompagné » sur le territoire d’Avesnes-sur-Helpe. Ainsi, en 2019, 2 597 nouveaux CUI-CIE ont été signés en Outre-Mer et dans les Hauts-de-France. En conséquence, la loi de finances rectificative a autorisé une augmentation de 13 M€ du montant des AE et de 8,53 M€ du montant des CP disponibles. − -  6,7 M€ sur les emplois d’avenir ; − Redistribution des enveloppes des aides au poste au sein de l’IAE (+ 2,4 M€) : - 5,3 M€ pour les associations intermédiaires, - 4,8 M€ pour les ateliers et chantiers d’insertion, + 9,1 M€ pour les entreprises d’insertion et + 3,4 M€ pour les entreprises de travail temporaire d’insertion ; − + 8,3 M€ pour le fonds départemental d’insertion (FDI): Le montant d’AE disponible en LFI était de 17 M€, pour un montant d’AE en exécution à 47 M€. Le dépassement est justifié par l’imputation des dépenses des expérimentations IAE sur la ligne budgétaire du FDI pour un montant de 24,3 M€ (Sève, Tapaj et Convergence). Un montant supplémentaire de 5,8 M€ a également été obtenu en LFR. − + 7,0 M€ pour les initiatives territoriales du FIE : il n’y avait pas de crédits ouverts pour ce dispositif en LFI. L’exécution 2019 s’élève à 7,21 M€ en AE et 7,0 M€ en CP. Cette exécution a été permise par l’obtention en LFR d’un montant disponible sur ce dispositif à hauteur de 8,1 M€ en AE/CP. Les crédits sont obtenus par fongibilité, autorisée par la circulaire FIE du 31 janvier 2019, des volumes de CUI-CAE vers les initiatives territoriales.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 35 -->
 
 ###### des dispositifs en faveur des travailleurs handicapés (- 25 M€), soit - 6,3 %.
 
@@ -743,7 +710,6 @@ En parallèle, les mesures jeunes18 représentent une surconsommation de 116 M�
 16 Dont la ligne PIC-R2F. 17 Ligne budgétaire correspondant au financement de Pôle emploi, de l’ASP, de l’Epide, et des maisons de l’emploi. 18 Hors ligne PIC-R2F. 19 231 projets, principalement portés par les missions locales, ont été sélectionnés au cours des trois vagues de sélection organisées par les Direccte. D’autres vagues de sélection seront organisées en 2020. 59 M€ ont déjà été engagés sur les 100 M€ prévus pour cet appel à projets.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### CP) ainsi que l’ouverture de nouveaux centres Épide (18 M€ en AE uniquement en 2019) ;
 
@@ -778,7 +744,6 @@ Au-delà de la sous-budgétisation des lignes du PIC (1 756 M€ en AE et 1 798 
 ###### - 190 M€ d’AE et – 28 M€ de CP au titre du dispositif des emplois francs ;
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 37 -->
 
 - - 33 M€ en AE et en CP au titre de l’activité partielle.
 
@@ -801,7 +766,6 @@ On note en outre que le financement de l’action renouvellement des conseillers
 La direction générale du travail (DGT) estime nécessaire de progresser sur la qualité des prévisions budgétaires concernant ces deux dernières actions : « ces projets ont un caractère cyclique avec un risque budgétaire très sensible sur le programme selon les années. Ils peuvent être fortement impactés par des décisions politiques, en matière de règles de représentativité et de leurs conséquences sur la répartition des 14 512 sièges prud’homaux, et ne doivent pas connaître de sous- budgétisation compte tenu des enjeux majeurs portés par le Ministère du travail. La direction générale du travail a mis en place un dialogue de gestion régulier et formalisé avec l’ensemble des acteurs concernés, permettant un pilotage précis des dépenses ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 1.2.4.4 Sur le programme 155
 
@@ -814,7 +778,6 @@ Le graphique ci-dessous présente l’évolution des crédits exécutés en AE e
 Le montant budgétaire de la mission, constituée en 2009 de 83 % de crédits d’intervention, est fortement lié aux décisions politiques concernant la politique de l’emploi, de la formation professionnelle et de l’apprentissage. Ainsi, les autorisations d’engagement ont augmenté entre 2015 et 2016 (lancement du plan d’urgence pour l’emploi : « plan 500 000 » et aide à l’embauche TPE – surcoût par rapport à la LFI 2016 de 3 913 M€ en AE et 854 M€ en CP sur le programme 103, surcoût en exécution de 875 M€ en CP sur le programme 102 dû aux contrats aidés), avant de diminuer jusqu’en 2018 (diminution progressive des dispositifs du plan d’urgence pour l’emploi à partir de mi-2017, recentrage des contrats aidés sur les parcours emplois compétences). Elles augmentent à nouveau fortement en 2019 sous l’effet de la montée en charge du plan d’investissement dans les compétences (PIC). L’évolution des crédits de paiements suit celle des AE avec un décalage : ils augmentent de 2015 à 2017, avant de diminuer jusqu’en 2019.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 39 -->
 
 ###### Graphique n° 5 : Exécution 2015-2019 (Mds €)
 
@@ -825,7 +788,6 @@ Source : Cour des comptes d’après données budgétaires
 Source : Cour des comptes d’après données budgétaires
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : LFI et exécution 2015-2019 (CP, Mds €)
 
@@ -850,7 +812,6 @@ contrats aidés (- 304 M€), de l’allocation de solidarité spécifique (- 30
 ###### La LFI 2019 est la deuxième année d’exécution de la loi de programmation des finances publiques (LPFP) pour 2018 à 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 41 -->
 
 L’analyse du respect de la norme de dépenses nécessite préalablement de tenir compte des mesures de périmètre et de transferts qui ont concerné la mission Travail et emploi en 2019, soit - 802 M€. La norme de dépense, ainsi retraitée, s’élève à 12 Md€.
 
@@ -880,7 +841,6 @@ L’élargissement du périmètre d’éligibilité et l’amélioration des con
 20 ordonnance n° 2020-346 du 27 mars 2020 portant mesures d'urgence en matière d'activité partielle et décret n° 2020-325 du 25 mars 2020 relatif à l'activité partielle
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### 1.4.1 La soutenabilité à court terme
 
@@ -923,7 +883,6 @@ L’élargissement du périmètre d’éligibilité et l’amélioration des con
 ###### Les restes à payer sur le périmètre de la mission s’élèvent à 6 050 M€ (+ 8 % par rapport à 2018) :
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 43 -->
 
 ###### 1 439 M€ sur le programme 102 (- 30 %) correspondant à l’extinction du stock d’emplois aidés (643 M€ sur les emplois d’avenir, 584 M€ sur les CUI-CAE et 110 M€ sur les CUI-CIE) ;
 
@@ -952,7 +911,6 @@ Les difficultés rencontrées au cours de l’instruction pour obtenir le détai
 21 Engagement de 104 M€ en 2018 pour la période 2018-2020.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### Recommandation n°5 (DGEFP) : Fiabiliser la gestion pluriannuelle différenciée en AE et CP pour les programmes 102 et 103.
 
@@ -971,7 +929,6 @@ complémentaires de financement des compensations d’exonérations de charges s
 22 Seuls les demandeurs d’emploi étaient éligibles au dispositif auparavant.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 45 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -990,7 +947,6 @@ Source : Cour des comptes d’après données budgétaires
 ###### une diminution de 5,7 % des CP consommés, du fait du rebasage des compensations d’exonérations de cotisations sociales (IAE, contrats d’apprentissage et de professionnalisation), d’économies de constatation (contrats aidés, activité partielle, allocations de solidarité spécifique…)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### et de l’extinction de certains dispositifs (contrat génération, aide à l’embauche PME).
 
@@ -1047,7 +1003,6 @@ Source : Cour des comptes d’après données budgétaires
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 47 -->
 
 ### 2.1 Programme 102
 
@@ -1070,7 +1025,6 @@ Ce poste recouvre principalement le régime de solidarité d’indemnisation du 
 ###### L’année 2019 correspond à la deuxième année de budgétisation totale des allocations du régime de solidarité au sein du programme à la suite de la suppression du fonds de solidarité au 31 décembre 2017.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La principale évolution entre 2018 et 2019 est la budgétisation totale du financement de la R2F au sein du programme. En 2018, le FPSPP, supprimé par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, avait contribué à hauteur de 84 M€ au financement de la R2F23. Cette budgétisation totale a conduit à financer la R2F par deux actions du programme 102 : l’action 1 sur laquelle elle était historiquement financée (160 M€ en LFI 2019) et l’action 3 du PIC (42 M€ en LFI 2019). Selon le ministère, le portage par le PIC est justifié par le surcoût de la dépense R2F du fait de l’augmentation des entrées en formation liée au déploiement du PIC.
 
@@ -1085,7 +1039,6 @@ L’essentiel de la sous-exécution du poste allocations est due à la R2F, qui 
 23 Pour l’année 2018, la contribution des partenaires sociaux, à travers les financements du FPSPP, a été fixée à 84 M€ dans l’avenant n°8 à la convention État-FPSPP-Pôle emploi du 17 juin 2011, signé le 5 juillet 2018 24 Des points de situation réunissant la DGEFP, Pôle emploi, la DB, le CBCM et le CGEFI de Pôle emploi sont organisés au cours de l’année (avril, septembre et décembre) afin de mettre à jour les prévisions de dépenses de l’ASS. En outre, un outil commun à la DB et à la DGEFP a été mis au point pour intégrer dans la prévision de la dépense réelle les frais de gestion et la récupération des indus et des impayés.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 49 -->
 
 ###### 2.1.1.2 Les compensations des exonérations de charges sociales
 
@@ -1104,7 +1057,6 @@ Cette baisse s’explique en partie par le transfert de 124 M€ vers la mission
 − La mise en réserve a été nettement majorée : 10,4 % de l’enveloppe (dont 13,5 % de l’enveloppe destinée aux PEC) a été mise en réserve afin d’exonérer de cette mesure les dépenses de guichet, ainsi que l’IAE et les entreprises adaptées, ce qui a réduit l’enveloppe théorique de nouveaux contrats à 90 000 ; − Une fongibilité des crédits a été mise en œuvre pour financer les CUI-CIE dans les DOM, l’IAE et les initiatives territoriales, dans le cadre du FIE à l’échelle régionale, ce qui a représenté une baisse de 11 000 nouveaux contrats soit une enveloppe de 79 000 ; − Le nombre de nouveaux contrats s’établit à 80 000. Alors que le nombre de prescriptions a été trop important trop tôt dans l’année, il a été nécessaire d’interrompre les prescriptions plus tôt que
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### prévu dans l’année. Au final, l’enveloppe prévue en LFI a été respectée.
 
@@ -1144,7 +1096,6 @@ On note également une sur-exécution des CUI-CIE dans les DOM (+ 5,6 M€ en CP
 Le développement du secteur de l’insertion par l’activité économique est un des axes de la stratégie nationale de prévention et de lutte contre la pauvreté. Le président de la République avait annoncé le 13 septembre 2018 une augmentation de 25 % du nombre d’aides pour le secteur d’ici 2020. Le PLF 2019 prévoyait ainsi le financement de 5 000 aides au poste supplémentaires, soit 76 000 aides pour l’année 2019.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 51 -->
 
 En outre, depuis janvier 2018, le financement des contrats aidés, transformés en parcours emploi compétences, et de l’insertion par l’activité économique (aides au poste et fonds départemental d’insertion), est globalisé au sein du FIE avec une fongibilité possible en faveur de l’IAE.
 
@@ -1159,7 +1110,6 @@ Le tableau en annexe présente l’évolution du financement de l’IAE de 2014 
 25 L’exécution 2018 importante par rapport au nombre d’ETP conventionnés des EI s’explique par le remboursement, effectué au cours de l’année 2018, de la créance de 36,9 M€ que détenait l’ASP sur l’État au titre du financement des EI par le FSE. Les paiements en faveur des EI avancés par l’ASP n’avaient en effet été que partiellement remboursés par le Programme 102 en raison d’une perception de crédits européens plus faible que prévue.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Une nouvelle forme de structure d’insertion par l’activité économique : l’entreprise d’insertion par le travail indépendant (EITI)
 
@@ -1182,7 +1132,6 @@ Un fonds d’expérimentation a été mis en place, financé par l’État, les 
 Sur les dix territoires d’expérimentation, les bénéficiaires sont embauchés par des « entreprises à but d’emploi », qui bénéficient d’une aide au poste. La loi précise que, pour les cinq premières années, l’État apporte les moyens nécessaires à l’expérimentation, via une « contribution
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 53 -->
 
 ###### au développement de l’emploi » encadrée entre 53 % et 101 % du SMIC. Cette aide au poste peut être complétée par des organismes volontaires, comme les départements, dans une limite de 113 % du SMIC.
 
@@ -1203,7 +1152,6 @@ En novembre 2019, deux premiers rapports intermédiaires d’évaluation ont ét
 − d’une aide au poste égale à 80% du SMIC, pour chaque personne handicapée recrutée ; − d’une subvention spécifique dont l’objectif était de favoriser le fonctionnement et le développement de la structure, priorité étant donnée au suivi social, à l’accompagnement et à la formation spécifique des salariés.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Le réforme du secteur poursuivait plusieurs objectifs : ancrer les entreprises adaptées dans une logique d’entreprise, moins dépendante des subventions publiques, et offrant plus de mixité avec d’autres profils ; valoriser leur savoir-faire en matière d’accompagnement ; promouvoir une logique de parcours des bénéficiaires fondé sur le triptyque « emploi-formation-accompagnement » et permettant des passerelles vers les employeurs publics et privés.
 
@@ -1222,7 +1170,6 @@ Dans le cadre de l’engagement national « Cap vers l’entreprise inclusive 20
 26 Montant de l’aide au poste finançant l’embauche en CDI de salariés dans les entreprises adaptées en 2019 : 15 400 € pour les moins de 50 ans inclus, 15 600 € pour les travailleurs de 50 à 55 ans inclus, 15 800 € pour les plus de 55 ans.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 55 -->
 
 ###### caractère prioritaire de ce dispositif, les crédits ont été exonérés de mise en réserve.
 
@@ -1241,7 +1188,6 @@ L’année 2019 est marquée par la montée en puissance de la Garantie jeunes, 
 C’est également une année de transition dans le cadre de la mise en œuvre de la réforme des modalités de financement des missions locales prévue par l’instruction du 16 mai 2019 relative à la stratégie pluriannuelle de performance des missions locales pour la période 2019-2022. Celle-ci
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### prévoit une globalisation du financement des missions locales (subvention de fonctionnement et volet accompagnement de la Garantie jeunes).
 
@@ -1262,7 +1208,6 @@ Le nombre d’entrées en Garantie jeunes atteint 97 838 au 31 décembre 2019, s
 27 « Afin de solder le précédent système appliqué à la Garantie jeunes et accompagner la transition vers la globalisation, un versement exceptionnel et non reconductible sera effectué au dernier trimestre 2019. Il constituera « un solde de tout compte » au titre de la Garantie jeunes, visant à mettre fin au système spécifique de financement construit depuis l’origine selon le principe d’une cohorte dont le parcours se déroule à cheval sur deux ans. » 28 Crédits alloués aux missions locales, à l’accompagnement de la Garantie jeunes, aux écoles de la deuxième chance et aux allocations (Garantie jeunes, PACEA, hors R2F).
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 57 -->
 
 ###### subvention exceptionnelle pour les missions locales et à une nouvelle ligne de dépense : PIC-programme nationaux-accompagnement.
 
@@ -1303,7 +1248,6 @@ Le nombre d’entrées en Garantie jeunes atteint 97 838 au 31 décembre 2019, s
 Entre le PAP 2018 et le PAP 2020, la maquette des indicateurs de performance a peu évolué : seul l’indicateur « temps consacré au suivi et à l’accompagnement personnalisé des demandeurs d’emploi » été supprimé « parce qu’il est un indicateur de moyen – au sens où il reflète principalement le nombre d’agents Pôle emploi rapporté au nombre de demandeurs d’emploi - et non de résultat – entendu au sens de la
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### performance de l’accompagnement des personnes ». En outre, il ne figure plus dans la convention tripartite 2019-2022.
 
@@ -1318,7 +1262,6 @@ Entre le PAP 2018 et le PAP 2020, la maquette des indicateurs de performance a p
 − concernant le nombre de retours à l’emploi : La convention tripartite État-Unédic-Pôle emploi 2019-2022 prévoit la construction d’un nouvel indicateur du nombre de retours à l’emploi durable au cours de la période 2020-2022, sur la base des informations nouvellement rendues disponibles par la mise en place de la déclaration sociale nominative. À cette fin, un groupe de travail conjoint rassemblant notamment la Dares et Pôle emploi sera mis en place. Il doit présenter ses conclusions lors du comité de suivi de la convention de juillet 2020 ; − concernant le taux d’accès à l’emploi durable six mois après la fin d’une formation prescrite par Pôle emploi : l’objectif n’est qu’à 28,3 % en 2020 alors que les prévisions actualisées pour 2019 sont nettement supérieures (33,7 % dans le PAP 2020). La DGEFP explique que les cibles n’ont pas été modifiées dans l’attente de la signature de la convention tripartite de Pôle emploi et des premiers travaux du groupe de travail chargé de définir les cibles.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 59 -->
 
 ###### Les années 2019 et 2020 sont donc des années de transition : les indicateurs relatifs à Pôle emploi et leurs cibles pourraient être adaptés à la suite des premiers travaux du comité technique tripartite de Pôle emploi.
 
@@ -1327,7 +1270,6 @@ Entre le PAP 2018 et le PAP 2020, la maquette des indicateurs de performance a p
 ###### Les dépenses d’intervention sur le programme 103 s’élèvent en 2019 à 7 816 M€ en AE et 6 719 M€ en CP, soit 96 % des crédits exécutés au titre du programme.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : Dispositifs d’intervention du programme 103 en 2019 (en CP exécutés)
 
@@ -1360,7 +1302,6 @@ Le programme tend à se concentrer autour des compensations d’exonérations de
 Les dispositifs d’exonération de cotisations sociales visant à favoriser la création d’emplois ont représenté en 2019 un coût budgétaire de 3 752 M€, en hausse de 17 % par rapport à 2018. Celui-ci s’est accru en 2019 notamment sur le dispositif Acre dont le périmètre d’éligibilité a été élargi à tout créateur ou repreneur d’entreprise, au-delà des seuls demandeurs d’emploi. Les besoins complémentaires de financement, par rapport aux inscriptions initiales en LFI, ont été quasiment deux fois plus élevés qu’en 2018.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 61 -->
 
 <!-- tableau id=p061-t206 pages=61 -->
 - **Titre** : Tableau n° 8 : Écarts LFI-Exécution sur les compensations d’exonération de cotisations sociales – hors alternance (CP, en M€)
@@ -1386,7 +1327,6 @@ Compte tenu des enjeux et malgré les contraintes de gestion découlant du respe
 29 Décidé par la loi de financement de la sécurité sociale pour 2018, l’intégration du RSI au régime général de l’assurance maladie est effective depuis le 1er janvier 2020, après une période transitoire de deux ans.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 De son côté, l’Acoss produit depuis le 1er janvier 2020 la prévision relative à l’exonération Acre, ce qui pourrait améliorer la qualité dusuivi. Par ailleurs, un tableau de bord des exonérations présentant les montants déclarés et le nombre d’établissements bénéficiaires, qui sera enrichi au fur et à mesure par les effectifs exonérés recalculés à partir des données individuelles de la déclaration sociale nominative (DSN), sera transmis aux responsables de programmes à partir du deuxième trimestre 2020
 
@@ -1407,7 +1347,6 @@ Au total, les dépenses budgétaires en faveur de l’alternance se sont élevé
 L’aide unique pour les employeurs d’apprentis, créée par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, se substitue à compter du 1er janvier 2019 au crédit d’impôt apprentissage, aux aides individuelles versées par les régions (prime à l’apprentissage et aide au recrutement d’un apprenti supplémentaire) et à l’aide TPE jeunes apprentis. Cette aide est ciblée sur les entreprises de moins de 250 salariés et sur les apprentis préparant un diplôme ou titre à finalité professionnelle équivalant au plus au baccalauréat. La mise en œuvre progressive du
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 63 -->
 
 ###### dispositif explique le décalage constaté entre les niveaux d’engagement (922 M€ d’AE) et de décaissement (221 M€ de CP).
 
@@ -1432,7 +1371,6 @@ L’arrêté du 22 mars 2019 a élargi le périmètre de l’expérimentation à
 Alors que le rythme moyen de demandes acceptées par semaine est passé de 100 à 276 à la suite des mesures d’élargissement et d’assouplissement prises en cours de gestion, un plan d’action a été engagé afin d’accélérer le déploiement du dispositif, qui n’a bénéficié jusqu’ici qu’à 18 752 demandeurs d’emploi, soit 5 % de la population cible.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Trois territoires concentrent 50 % des demandes déposées : le Nord, les Bouches-du-Rhône et la Seine-Saint-Denis. L’aide accordée se concentre sur les CDI (80 %) et les entreprises (90 %) et couvre des secteurs d’activité très divers.
 
@@ -1459,7 +1397,6 @@ Le besoin de financement complémentaire auquel a été confrontée la DGEFP en 
 L’exercice 2019 marque une nouvelle rupture de tendance dans le rythme d’exécution des crédits ouverts en LFI. Il demeure des restes à payer sur ce dispositif en 2020, correspondant à des demandes d’aides déposées avant le 1er janvier 2018 et pour lesquelles le montant maximal de 4 000 € n’a pas été atteint. 20 M€ de CP ont été inscrits en LFI 2020.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 65 -->
 
 ##### 2.2.2 Les autres dépenses
 
@@ -1478,7 +1415,6 @@ L’adoption de la loi du 5 septembre 2018 pour la liberté de choisir son aveni
 30 Selon la DGEFP, « ces dépenses ont été imputées sur le titre 3 après analyse du CBCM. En effet, conformément à la circulaire opérateurs 2B2O-19-3160, dès lors qu’une subvention à destination d’un opérateur est versée dans le cadre d’un dispositif mis en oeuvre par ce dernier, c’est-à-dire qui ne fait pas l’objet de reversement à des intermédiaires (contrairement à la POEC qui passe par les Opco ou encore à Cléa qui passe par des associations), cette subvention doit être considérée comme une dépense de fonctionnement ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### de l’indicateur « Taux d’insertion dans l’emploi des salariés ayant bénéficié d’un contrat de professionnalisation » n’ont en revanche pas été précisées.
 
@@ -1509,7 +1445,6 @@ L’adoption de la loi du 5 septembre 2018 pour la liberté de choisir son aveni
 Hors SCSP des opérateurs (9,9 M€ pour Anact et 8,3 M€ pour l’Ansès), l’essentiel de la consommation des CP (3,5 M€) correspond au poste « représentativités syndicale et patronale » qui porte sur le développement et la maintenance des systèmes d’information relatifs aux élections syndicales et patronales : 2,3 M€ au titre du système d’information MARS (agrégation des résultats des procès-verbaux
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 67 -->
 
 ###### d’élections aux instances représentatives des personnels des entreprises de plus de 11 salariés), 0,7 M€ pour la maîtrise d’ouvrage transverse, 0,5 M€ pour le projet représentation patronale et 0,1 M€ pour le projet TPE.
 
@@ -1534,7 +1469,6 @@ entreprises s’étant mises en conformité suite à un premier constat d’infr
 Quatre des sept indicateurs de ce programme sont désormais relatifs à l’activité de l’inspection du travail, alors que ce programme ne finance pas l’inspection du travail. Les crédits de rémunération (T2), d’action sociale et de formation de l’inspection du travail sont portés par le programme 155 - Conception, gestion et évaluation des politiques de l’emploi et du travail de la mission Travail et emploi. Ses crédits de fonctionnement (HT2) sont portés par le programme 354 - Administration
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### territoriale de l’État de la mission Administration générale et territoriale de l’État.
 
@@ -1555,7 +1489,6 @@ La mission Travail et emploi a respecté le plafond d’emploi défini dans la L
 31 « À compter de l’exercice 2019, le plafond des autorisations d’emplois prévu en loi de finances initiale, spécialisé par ministère […] ne peut excéder de plus de 1 % la consommation d’emplois constatée dans la dernière loi de règlement, corrigée de l’incidence des schémas d’emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus ».
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 69 -->
 
 <!-- tableau id=p069-t194 pages=69 -->
 - **Titre** : Tableau n° 10 : Plafond et schéma d’emplois 2017-2019
@@ -1587,7 +1520,6 @@ Le schéma d’emploi prévu en loi de finances initiale n’a pas été respect
 ###### une réduction de 236 ETPT dans le cadre du schéma d’emplois, dont 101 ETPT au titre de l’extension en année pleine du schéma d’emplois 2018 sur 2019 et 135 ETPT au titre de l’impact du schéma d’emplois 2019 ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### des mesures de transferts sortants, dont 1 ETPT vers la mission 124
 
@@ -1596,7 +1528,6 @@ Le schéma d’emploi prévu en loi de finances initiale n’a pas été respect
 ###### La consommation d’emplois constatée en 2019 est de 8 769 ETPT, soit un écart de - 208 ETPT par rapport à l’exécution 2018, qui s’explique principalement par l’effort de maîtrise des effectifs de l’État.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 71 -->
 
 ###### Graphique n° 11 : Plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -1613,7 +1544,6 @@ La création d’un nouveau réseau territorial par rapprochement des actuelles 
 La création de nouveaux secrétariats généraux communs aux préfectures et aux directions départementales interministérielles, dans un objectif de mutualisation des fonctions support au niveau départemental, sous l’égide du préfet. Les préfigurateurs de ces différentes structures ont été choisis. En raison de la crise sanitaire qui a touché le pays au printemps 2020, la date de création des nouvelles directions a été reportée du 1er juin 2020 au 1er janvier 2021. Les SGC seront créés sur initiative de chaque préfet de département. . À ce jour, seule la contribution du programme 124 au SGC a été arbitrée et incluse dans la loi de finances pour
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### 2020. Les autres transferts (et notamment depuis le programme 155) sont en cours de négociation et interviendront en 2021.
 
@@ -1640,7 +1570,6 @@ Le schéma d’emplois s’est traduit par une diminution de la masse salariale 
 Les dépenses de fonctionnement exécutées sur le programme 155, hors SCSP versées à l’institut national du travail, de l’emploi et de la formation professionnelle (Intefp) et au centre d’études et de recherche sur les qualifications (Céreq), se sont élevées à 64 M€ en AE et 58 M€ en CP. Hors dépenses liées au PIC (systèmes d’information, communication, évaluation) et à l’assistance technique FSE, financées par fonds de concours, elles s’établissent à 42 M€ en AE et en CP, soit un niveau équivalent à 2018.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 73 -->
 
 Les dépenses afférentes à la gestion des ressources humaines s’établissent à 12 M€ en AE et en CP, dont 4,4 M€ en AE et 4,5 M€ en CP au titre de la mise à disposition d’agents et 3,2 M€ en AE et en CP au titre de la restauration.
 
@@ -1653,7 +1582,6 @@ Les dépenses d’investissement exécutées sur la mission Travail et emploi s�
 ###### Les dépenses d’opérations financières exécutées en 2019 s’élèvent 3,8 M€ en AE et 1,1 M€ en CP pour le financement du système d’information du PIC.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 # 3 MOYENS CONSACRES PAR L’ETAT AUX POLITIQUES DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DE L’APPRENTISSAGE
 
@@ -1680,7 +1608,6 @@ Travail et emploi (10 221 M€ de CP exécutés en 2019) et par les dépenses fi
 ###### La politique de l’emploi et de l’indemnisation du chômage (hors politique générale d’allègement de charges sociales) est principalement constituée :
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 75 -->
 
 ###### des allocations versées aux demandeurs d’emploi : le régime général est
 
@@ -1693,7 +1620,6 @@ financé par l’assurance chômage et le régime de solidarité est financé pa
 ###### de plusieurs types d’allocation d’autonomie pour les jeunes : la Garantie jeunes (évoquée ci-avant) et l’allocation du parcours contractualisé d’accès à l’emploi et à l’autonomie depuis le 1er janvier 2017. Le financement de cette dernière est porté par les crédits budgétaires du PIC.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### de dispositifs d’aide à l’emploi : l’État finance soit :
 
@@ -1714,7 +1640,6 @@ Concernant la politique de l’emploi, l’évolution principale en 2019 porte s
 Le financement de la formation professionnelle a été profondément bouleversé par le Plan d’investissement dans les compétences (PIC), déclinaison opérationnelle du Grand plan d’investissement (GPI) lancé par le Gouvernement en septembre 2017, et la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 77 -->
 
 Si la majorité des dépenses de formation professionnelle est prise en charge par les entreprises, soit directement via leurs plans de développement des compétences, soit de manière mutualisée à travers la contribution unique à la formation professionnelle et à l’alternance dont le produit est reversé par France compétences à diverses institutions (dont les opérateurs de compétences et la Caisse des dépôts et consignations), l’État joue également un rôle grâce :
 
@@ -1733,7 +1658,6 @@ Si la majorité des dépenses de formation professionnelle est prise en charge p
 Des financements européens au titre du Fonds social européen (FSE) sont également mobilisés pour cofinancer les actions de formation mises en œuvre par l’État, Pôle emploi et les régions, ainsi que France compétences au titre de la reprise en gestion des appels à projets lancés par le fonds paritaire de sécurisation des parcours professionnels (FPSPP) avant sa disparition le 31 décembre 2018.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### 3.1.3 Apprentissage
 
@@ -1754,7 +1678,6 @@ complément des 51 % du produit de la taxe d’apprentissage affectés aux régi
 Le financement des dépenses d’apprentissage repose sur les entreprises, à travers la contribution unique à la formation professionnelle et à l’alternance, affectée pour partie aux CFA et sections d’apprentissage, pour une autre aux écoles et organismes de formation et enfin, au titre des financements mutualisés, à France compétences, qui assure le remboursement de l’aide au permis de conduire versées par les CFA et sections d’apprentissage aux apprentis depuis le 1er janvier 2019.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 79 -->
 
 ### 3.2 Les dépenses fiscales
 
@@ -1765,7 +1688,6 @@ Le financement des dépenses d’apprentissage repose sur les entreprises, à tr
 Le nombre de dépenses fiscales rattachées à la mission Travail et emploi est passé de 22 à 20 à la suite de la suppression de trois d’entre elles et de la création d’une nouvelle dépense dans le cadre de la loi du 24 décembre 2018 portant mesures d’urgence économiques et sociales. Les dépenses fiscales représentent un coût estimé à 9 583 M€. À isopérimètre, le coût des dépenses fiscales augmente de 1,6 % par rapport à 2018.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### La direction du budget n’a pas mené de réflexion transversale sur les dépenses fiscales rattachées à la mission Travail et emploi en 2019, notamment en raison de l’absence de conférence fiscale.
 
@@ -1794,7 +1716,6 @@ Jusqu’en 2017, l’objectif indiqué pour ces différents dispositifs était d
 ###### exonération du salaire des apprentis et des gratifications versées aux stagiaires (à compter du 12 juillet 2014) (470 M€) ;
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 81 -->
 
 ###### crédit d’impôt sur les sociétés (IS) ou d’impôt sur le revenu (IR) en faveur de l’apprentissage (180 M€) ;
 
@@ -1825,7 +1746,6 @@ Les deux autres dépenses fiscales ont un coût beaucoup plus faible sur toute l
 Après la suppression de l’exonération de la prime forfaitaire pour reprise d’activité prévue à l’article L.5425-3 du code du travail par la loi de finances pour 2017 et celle de la déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an par la loi de finances initiale pour 2019, il ne subsiste plus qu’une seule dépense fiscale rattachée au programme 102 : l’exonération de la TVA des associations intermédiaires conventionnées, visées à l'article L. 5132-7 du
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t225 pages=82 -->
 - **Titre** : code du travail dont la gestion est désintéressée, pour un montant estimé à 90 M€ en 2019.
@@ -1841,7 +1761,6 @@ Après la suppression de l’exonération de la prime forfaitaire pour reprise d
 ###### Graphique n° 14 : Plafond d’emplois et exécution (en ETPT pour les opérateurs)
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 83 -->
 
 Le plafond d’emplois des opérateurs est stable sur la période 2015-2017. Il a été rebasé 2018 avec la classification de l’agence nationale pour la formation professionnelle des adultes (Afpa) comme opérateur au sens de la loi de finances, puis à nouveau en 2019 avec la création de France compétences.
 
@@ -1856,7 +1775,6 @@ Pour la première fois, une partie de la SCSP de Pôle emploi a été mise en r�
 La nouvelle convention tripartite définit une trajectoire financière à la baisse pour la subvention de l’État, « sous réserve de la disponibilité des crédits votés en loi de finances » : 1 236 M€ en 2020, 1 150 M€ en 2021, 1 064 M€ en 2022, soit une baisse de 22 % en quatre ans. En revanche, elle prévoit également une hausse de la contribution de l’Unédic, de 10 à 11 % des cotisations collectées, soit 4 144 M€ en 2020.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t194 pages=84 -->
 - **Titre** : Tableau n° 11 : Concours de la mission à Pôle emploi
@@ -1888,7 +1806,6 @@ Alors que Pôle emploi s’inscrivait dans l’effort transversal demandé par l
 L’Épide est un établissement public à caractère administratif placé sous la tutelle des ministres du travail et de la cohésion des territoires. Il assume une mission d’accompagnement à l’insertion sociale et professionnelle des jeunes en difficulté, dans le cadre de contrats de volontariat pour l’insertion d’une durée de six mois renouvelables trois fois. Les programmes – en internat uniquement – incluent une formation civique et comportementale, une remise à niveau sur les fondamentaux scolaires, une orientation débouchant sur un projet professionnel et une pré-insertion en lien avec les entreprises partenaires du dispositif. Mi-2019, grâce à la montée en charge du centre localisé à Toulouse, l’Épide compte 19 centres permettant l’accueil d’environ 2 955 jeunes.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 85 -->
 
 La SCSP versée en 2019 au titre du programme 102 s’élève à 54 M€, en hausse de 5 % par rapport à 2018. Cependant, l’exécution s’élève à 52 M€, l’écart de 2 M€ entre le montant inscrit en LFI  et l’exécution 2019 correspondant à la part de la réserve appliquée et annulée. L’Épide est par ailleurs cofinancé par le programme 147 - Politique de la ville à hauteur de 26 M€ en 2019. Enfin, 18 M€ d’AE ont été engagés en 2019 sur la ligne PIC-programmes nationaux au profit de l’Épide pour financer des projets immobiliers.
 
@@ -1909,7 +1826,6 @@ Enfin, le contrat d’objectifs et de performance 2018-2021 n’est toujours pas
 ###### établir et actualiser le répertoire national des certifications professionnelles (RNCP) et le répertoire spécifique dans le cadre d’une commission dédiée ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### émettre des recommandations aux autorités publiques chargées de l’alternance sur la politique mise en œuvre.
 
@@ -1934,7 +1850,6 @@ Le plan de transformation présenté par la direction générale de l’établis
 32 108 M€ ont été versés sur les 110 M€ prévus en LFI 2019, au vu des justificatifs attestant de la réalisation effective des missions de service public.
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 87 -->
 
 ###### Le report de la mise en œuvre du plan de restructuration de l’Afpa explique le dépassement de plafond ETPT fixé en LFI (7 070 ETPT exécutés contre 6 629 ETPT prévus33).
 
@@ -1955,7 +1870,6 @@ L’Afpa est un acteur important dans la mise en œuvre du PIC, à travers le di
 33 Le plafond d’emploi ne s’applique qu’à l’établissement public industriel et commercial et ne concerne pas les deux filiales en charge de la formation des demandeurs d’emploi et des salariés
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### 3.3.6 L’Institut national du travail, de l’emploi et de la formation professionnelle (Intefp)
 
@@ -1980,7 +1894,6 @@ L’Agence nationale pour l’amélioration des conditions de travail (Anact) a 
 L’Ansès est rattachée à titre principal au programme 206 - Sécurité et qualité sanitaire de l’alimentation de la mission Agriculture, alimentation, forêt et affaires rurales. Elle bénéficie au titre du programme 111 d’une SCSP de 8,3 M€ en 2019, en hausse de 1,5 % par rapport à 2018.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 89 -->
 
 ### 3.4 Les programmes d’investissements d’avenir
 
@@ -2019,7 +1932,6 @@ La LFR 2010 relative au programme d’investissement d’avenir (PIA) a créé e
 L’appel à projet, lancé le 22 novembre 2010, a été clôturé le 31 décembre 2014. L’enveloppe financière a été engagée à hauteur de 424 M€, dont 180 M€ au titre de l’hébergement et 245 M€ au titre de la modernisation de l’appareil de formation. 168 projets ont été sélectionnés,
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ###### dont 55 ont été livrés au 30 juin 2019 et 80 sont en cours de finalisation. 70 % de crédits de l’enveloppe ont été consommés (294 M€).
 
@@ -2038,7 +1950,6 @@ Le programme a été dimensionné pour soutenir une vingtaine de projets sélect
 La mise en œuvre du programme a fait l’objet d’une convention de partenariat signée entre l’État et la Caisse des dépôts et consignations le 29 octobre 2016 quiajuste l’enveloppe de crédits à 126 M€. Un appel à projets a été ouvert le 1er décembre 2014 et devait initialement être clôturé au 18 juillet 2017. La date de clôture a finalement été avancée au 28 février 2017. 33 projets ont été sélectionnés, pour un montant total d’engagements de 107 M€. La grande majorité des projets concerne la filière industrielle (19 projets) et le numérique (10 projets). Au 30 juin 2018, les décaissements s’élevaient à 28 M€.
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 91 -->
 
 ### 3.5 Le plan d’investissement dans les compétences
 
@@ -2065,7 +1976,6 @@ de concours au second semestre de l’année, une fois la contribution collecté
 34 Cf. décret n°2018-1331 du 28 décembre 2018 relatif à l’organisation et au financement de France compétences.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### la nécessité d’appliquer la réserve de précaution sur des enveloppes
 
@@ -2084,7 +1994,6 @@ Les crédits mobilisés sur le programme 102 sont principalement concentrés sur
 ###### 121 M€ en AE et 193 M€ en CP au titre de l’accompagnement de la Garantie jeunes (97 838 jeunes entrés dans le dispositif en 2019);
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 93 -->
 
 ###### 385 M€ en AE et CP au titre de l’allocation Garantie jeunes ;
 
@@ -2121,7 +2030,6 @@ Par comparaison avec les précédents plans exceptionnels en faveur de la format
 35 Le dernier en date est le plan « 500 000 formations » lancé en 2016 et prolongé en 2017 à hauteur de 180 000 formations supplémentaires
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Au total, les objectifs ont été dépassés puisque 193 687 formations supplémentaires ont été financées, soit 30 % de plus que l’objectif conventionné. Contrairement au plan « 500 000 formations » de 2016, les régions ont davantage dépassé leurs objectifs (+ 34 %) que Pôle emploi (+ 14 %). Le coût du dispositif s’est élevé à 554 M€.
 
@@ -2160,7 +2068,6 @@ Au total, les objectifs ont été dépassés puisque 193 687 formations supplém
 ###### Les pactes régionaux d’investissement dans les compétences (PRIC) ont pris le relais des conventions d’amorçage pour couvrir la période 2019-2022.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 95 -->
 
 Les modalités de gestion des conventions d’amorçage signées en 2018 s’appuyaient sur le nombre d’entrées en formation réalisées par les conseils régionaux et/ou Pôle Emploi et un coût pivot unitaire estimé pour chaque entrée en formation.
 
@@ -2175,7 +2082,6 @@ L’engagement des régions est sensiblement supérieur aux plans exceptionnels 
 ###### 597 M€ ont été versés en 2019, au titre des avances.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 <!-- tableau id=p096-t214 pages=96 -->
 - **Titre** : Tableau n° 14 : Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
@@ -2214,7 +2120,6 @@ L’engagement des régions est sensiblement supérieur aux plans exceptionnels 
 Sont lancées ou intensifiées des actions nationales orientées dans l’accompagnement vers l’emploi de publics fragiles et le soutien aux enjeux de transformation des métiers, le cas échéant sous la forme d’appels à projets : programme préparations opérationnelles à l’emploi collectives (POEC), conventionnement avec les branches professionnelles pour identifier les besoins en compétences, repérage et mobilisation des invisibles pour prévenir l’éloignement durable de certains jeunes du marché de l’emploi, etc.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 97 -->
 
 ###### 3.5.3.4 Appels à projets
 
@@ -2247,7 +2152,6 @@ A l’inverse, un objectif spécifique au PIC a été ajouté à la maquette de 
 ###### « la part des personnes en recherche d’emploi peu ou faiblement qualifiées (sans diplôme ou titulaire d’un diplôme de niveau IV et
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 inférieur) bénéficiaires d’au moins une action de formation professionnelle », décomposé en quatre sous-indicateurs en fonction de fourchettes d’âges (moyenne, moins de 26 ans, entre 26 et 45 ans, plus de 45 ans).
 
@@ -2284,7 +2188,6 @@ POEI 42 000 000 42 000 000 16 800 000 16 800 000 25 200 000 Valoriser son image 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 99 -->
 
 ### 3.6 L’évolution de la dépense totale sur moyenne période
 
@@ -2335,7 +2238,6 @@ Les ressources budgétaires, fiscales et extrabudgétaires de la mission sont pa
 ###### pour les dépenses fiscales, la forte diminution observée en 2016 est liée à l’extinction de la prime pour l’emploi en faveur des contribuables
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 modestes déclarant des revenus d’activité, qui a été remplacée par la prime d’activité à compter du 1erjanvier 2016. La forte augmentation des dépenses fiscales depuis 2017 (+ 35 % entre 2017 et 2019) est liée à la généralisation du crédit d’impôt au titre de l’emploi d’un salarié à domicile et à la création d’une nouvelle dépense fiscale en 2019 dans le cadre de la loi du 24 décembre 2018 portant mesures d’urgence économiques et sociales ;
 
@@ -2348,7 +2250,6 @@ modestes déclarant des revenus d’activité, qui a été remplacée par la pri
 Source : Cour des comptes d’après données budgétaires
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 101 -->
 
 ##### Annexe n° 1 : Listes des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -2379,7 +2280,6 @@ Source : Cour des comptes d’après données budgétaires
 ###### L’accès des jeunes à l’emploi : construire des parcours, adapter les aides, rapport public thématique, septembre 2016.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ###### Le contrat de génération : les raisons d’un échec, rapport public annuel, février 2016.
 
@@ -2468,7 +2368,6 @@ Source : Cour des comptes d’après données budgétaires
 ##### Annexe n° 5 : Schéma de financement de la politique de la formation professionnelle
 
 <!-- p. 111 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 111 -->
 
 <!-- tableau id=p111-t216 pages=111 -->
 - **Titre** : Annexe n° 6 : Évolution 2014-2019 de l’insertion par l’activité économique
@@ -2510,7 +2409,6 @@ Source : Cour des comptes d’après données budgétaires
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- tableau id=p112-t216 pages=112-113 -->
 - **Titre** : Annexe n° 7 : Évolution 2009-2019 du montant des dépenses fiscales
@@ -2561,4 +2459,3 @@ Source : Cour des comptes d’après données budgétaires
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 113 -->

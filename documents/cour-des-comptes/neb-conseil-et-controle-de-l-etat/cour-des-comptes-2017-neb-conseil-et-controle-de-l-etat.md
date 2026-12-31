@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Conseil et contrôle de l’Etat
 
@@ -43,7 +42,6 @@ errata: []
 ###### Programme 340 – Haut Conseil des finances publiques
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 3 -->
 
 ## Synthèse
 
@@ -52,12 +50,10 @@ errata: []
 ###### 0,2 % du budget général hors R & D
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 5 -->
 
 ###### Nombre de dépenses fiscales : 0
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -74,7 +70,6 @@ Le programme 126 s’est illustré par la rédaction du nouveau décret sur le r
 Le programme 164 est marqué par des tensions importantes sur ses crédits de titre 2 : 97,2 % de consommation des crédits, malgré une sous-consommation du plafond d’emploi de plus de 4 %. Cette situation, qui impose un pilotage très fin de la masse salariale et un suivi renforcé de sa consommation, fait peser des contraintes de plus en plus fortes sur les emplois, à un moment où les missions des juridictions financières augmentent.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 7 -->
 
 Le programme 340 demeure caractérisé par un volume de crédits très faible. Les crédits hors titre 2 ont fait l’objet d’une consommation de 0,004 M€ en 2017.
 
@@ -94,7 +89,6 @@ La soutenabilité budgétaire des perspectives pluriannuelles de la mission est 
 Néant
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -119,7 +113,6 @@ Néant
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 9 -->
 
 ## Introduction
 
@@ -138,7 +131,6 @@ Les crédits exécutés de la mission se montent à 655,73 M€1 en AE (soit un 
 [^1]: 1 Les AE consommés du programme 164 peuvent avoir des divergences de consommation suivant les extractions CHORUS car certaines ne tiennent pas compte de retraits d’engagements budgétaires (REJB) pour un montant de 0,47 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 LA MAÎTRISE DES DÉPENSES
 
@@ -168,7 +160,6 @@ Les crédits exécutés de la mission se montent à 655,73 M€1 en AE (soit un 
 Aucun des quatre programmes de la mission Conseil et contrôle de l’Etat n’a subi de modifications de maquette budgétaire ou de périmètre. Il convient, toutefois, de noter que des dispositions législatives intervenues en 2015 ont élargi, à partir de 2016, les missions des juridictions financières par une expérimentation de l’extension de la certification des comptes aux collectivités locales et par une extension du champ du contrôle aux établissements sociaux, médico-sociaux et de santé privée.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 11 -->
 
 ##### 1.1.1 Les hypothèses de budgétisation
 
@@ -183,7 +174,6 @@ Pour le programme 165, la programmation initiale des crédits a été réalisée
 [^2]: 2 CNDA, et juridictions situées en Ile-de-France notamment.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’entrée en vigueur au 1er janvier 2014 d’une réforme de la procédure applicable aux contentieux sociaux, destinée à faciliter l’accès au juge des personnes démunies, se traduit par une baisse du nombre d’ordonnances de tri et l’enrichissement du débat contradictoire pour ce type de dossiers. Cette réforme entraîne donc un alourdissement de la charge de travail des magistrats et des agents de greffe des tribunaux administratifs.
 
@@ -198,7 +188,6 @@ Pour le programme 126, la programmation s’est pleinement inscrite dans la cont
 Pour le programme 164, concernant le titre 2, le socle de la prévision a été constitué par la dépense (hors CAS Pensions) de 2016, apurée des dépenses non reconductibles. A ce socle de dépense prévisionnelle, d’autres facteurs ont été intégrés, à l’image du schéma d’emplois, du GVT, des mesures générales et catégorielles ou des mesures de restructuration. Cependant, des tensions se font jour sur l’exécution du titre 2, alors même que le plafond d’emplois est largement sous-consommé. Ce constat révèle un écart entre la budgétisation des crédits et le plafond d’emplois. La question pourra se poser de l’application de l’article 113 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022. Hors titre 2, la programmation des crédits a notamment tenu compte des dépenses récurrentes, des dépenses obligatoires et inéluctables, des mesures nouvelles ainsi que des mesures d’économie à réaliser. Enfin, des ajustements à la programmation ont eu lieu en cours et en fin de gestion. Ils n’ont pas traduit de sous-budgétisation et ont veillé à contribuer au respect de la norme de dépense de l’Etat.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 13 -->
 
 Pour le programme 340, la dépense prévisionnelle a été évaluée à partir des coûts nominatifs réels constatés en 2016, majorés d’un GVT prévisionnel et d’une marge de sécurité. Quant à la programmation des crédits hors titre 2, elle a tenu compte des besoins d’éventuelles expertises externes sollicitées par le Haut conseil des finances publiques, ainsi que d’une estimation forfaitaire des frais de mission couvrant les déplacements des membres du Haut conseil et du remboursement des frais des personnes invitées pour être auditionnées. La programmation a été ajustée à deux reprises ; il n’est pas apparu de sous-budgétisation.
 
@@ -211,7 +200,6 @@ Pour le programme 165, la budgétisation en AE/CP est réalisée par briques de 
 [^3]: 3 « A compter de l'exercice 2019, le plafond des autorisations d'emplois prévu en loi de finances initiale, spécialisé par ministère, conformément à l'article 7 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi de règlement, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus ». 4 Le CBCM n’est pas compétent pour contrôler le programme 126. 5 Avec une réserve concernant l’obtention de l’arbitrage favorable sur le dépassement du schéma d’emploi du programme 165.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Pour le programme 126, le CESE a, depuis 2014, adopté une programmation en AE/CP permettant de financer des travaux lourds visant à rénover les bétons Perret et à prendre en compte un programme pluriannuel ambitieux de travaux.
 
@@ -228,7 +216,6 @@ Les mouvements de crédits effectués en 2017 n’ont pas contraint les différe
 Pour le programme 165, les mouvements de crédits sont essentiellement dus aux reports. En AE, il est constaté, à la suite du report de plus de 16,4 M€ entre les gestions 2016 et 2017, un nouveau report important d’AE affectées et non engagées en fin d’année 2017 (15,04 M€).Parmi ces reports, 2 M€ concernent l’opération de relogement du TA de Marseille, l’acte de vente en l’état futur d’achèvement (VEFA) ayant été signé le 29 décembre 2017 par le responsable du programme 165 et le 15 janvier 2018 par les autres parties, seule une consommation de 90 % des AE a été réalisée en 2017. Cependant cette somme allouée en LFR n’a pas été engagée sur l’exercice 2017. Par ailleurs, le programme a contribué à des annulations de crédits en cours de gestion à hauteur de plus de 2,83 M€ en AE et de 4,5 M€ en CP. Une sous-exécution du schéma d’emplois durant l’année 2016 a eu pour conséquence une sous-consommation des dotations de masse salariale en 2017. Par ailleurs, un décalage des recrutements prévus durant l’année 2017 a également contribué à minimiser la consommation des dotations de titre 2 qui avaient été budgétisées en LFI. Les crédits ainsi devenus sans objet
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 15 -->
 
 (4,35 M€) ont pu être  partiellement annulés pour un montant de 2,5 M€ lors du décret d’avance 2017-1639 du 1er décembre 2017. Une sous-exécution du schéma d’emploi durant l’année 2016 a eu pour conséquence une sous-consommation des dotations de masse salariale en 2017. Par ailleurs, les crédits du programme 165 ont été gelés en AE et CP à hauteur de 4,34 M€ sur le titre 2 en fin de gestion.
 
@@ -241,7 +228,6 @@ Les annulations, - 0,26 M€, ne concernent que des crédits de titre 2 et corre
 Pour le programme 164, les mouvements de crédits ont surtout consisté en une hausse des crédits liée à des reports de crédits (reports généraux, ainsi que de fonds de concours et attributions de produits), à hauteur de 6,04 M€ en AE et de 7,19 M€ en CP, ainsi qu’à l’attribution de produits pour un montant de 2,28 M€ qui proviennent des jumelages avec les institutions de contrôle du Maroc et de l’Algérie pour 1,26 M€, mais également de prestations de commissariat aux comptes international pour un montant de 0,95 M€. Les annulations intervenues en juillet et en fin de gestion à hauteur de 5,6 M€ en AE et de 1,55 M€ en CP, ont permis de contribuer à garantir le respect de la norme de dépense de l’Etat. Il s’agissait de recrutements effectués plus tardivement que prévu dans l’année, notamment pour répondre au schéma d’emploi en forte augmentation (+ 49).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour le programme 340, les mouvements de crédits sont le fruit de l’annulation de 0,03 M€ de crédits, lors du décret d’avance n° 2017-1182 du 20 juillet 2017,  afin de garantir le respect de la norme de dépense de l’Etat. Ils ont été annulés sur le titre 2.
 
@@ -254,7 +240,6 @@ Pour le programme 126, le titre 2 a reçu l’ensemble des recettes de valorisat
 Pour le programme 164, la fongibilité asymétrique n’a pas été mise en œuvre. Le titre 2 est réparti sur les sept actions du programme dans le cadre des ventilations internes de la comptabilité d’analyse des coûts et les dépenses sont ventilées entre les actions au prorata des effectifs consommés pour chacune d’entre elle. Hors titre 2, à l’exception des crédits qui supportent les marchés d’expertise liés à la certification des comptes de l’État et du régime de la sécurité sociale, ainsi que ceux consacrés aux activités internationales qui sont affectés sur l’action 21, l’ensemble des crédits est affecté sur l’action 27 « pilotage et soutien des juridictions financières ».
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 17 -->
 
 Quant au programme 340, il n’est pas concerné par la fongibilité car il est constitué d’une action unique et de deux titres de dépenses (titres 2 et 3).
 
@@ -267,7 +252,6 @@ Pour le programme 165, les opérations de fin de gestion n’ont pas donné lieu
 Pour le programme 126, il n’y a pas eu de dépenses inhabituelles ou prises en charge par des tiers. En outre, tous les crédits ont été consommés au sens de la LOLF dès lors qu’ils sont virés en intégralité sur le compte bancaire détenu par le CESE dès le début de l’exercice. Le CESE bénéficie d’une large autonomie dans l’utilisation de ses crédits, notamment avec l’absence de comptable public. Ce sont le trésorier et les questeurs qui remplissent ce rôle. Dès lors, le CESE consomme budgétairement l’intégralité de sa dotation votée par le Parlement. Il tient en parallèle une comptabilité de dépenses afin de suivre les opérations quotidiennes, les éventuels reliquats étant conservés par le CESE et utilisable par ce dernier sur des exercices ultérieurs. L’existence d’un compte bancaire séparé de la comptabilité de l’Etat, résulte d’une autorisation ministérielle accordée au CESE en 2015 pour une durée de trois ans6, sur le fondement des dispositions du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP). L’article 8 du décret du 10 mai 2017, entré en vigueur le 1er janvier 2018, autorise la création de ce compte de manière pérenne.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Pour le programme 164, il n’y a pas eu de dépenses inhabituelles et aucune dépense n’a été prise en charge par des tiers. Pour les dépenses normales, certains paiements ont pu être différés, à l’instar des exercices précédents, essentiellement pour des raisons de calendrier budgétaire qui fixe l’arrêt des paiements au 8 décembre. En fin d’exercice, les crédits non consommés se sont élevés à 7,76 M€ en AE et à 5,47 M€ en CP, dont 3,56 M€ en AE et 5,11 M€ en CP concernant les fonds de concours et attributions de produits (reports et flux 2016).
 
@@ -286,7 +270,6 @@ Les écarts entre les crédits disponibles et la consommation de la mission sont
 [^6]: 6 Lettre du ministre des finances et des comptes publics du 7 mai 2015.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 19 -->
 
 Pour le programme 126, l’ensemble des crédits disponibles a été consommé, au sens de la LOLF, lors du versement des crédits sur le compte bancaire du CESE, soit 41,22 M€. Ainsi, s’il existe un solde de gestion ce dernier reste dans la trésorerie du CESE et n’est pas remonté dans la comptabilité de l’Etat.
 
@@ -303,7 +286,6 @@ Pour le programme 126, les dépenses de 2017 ont augmenté de 1,5 % par rapport 
 [^7]: 7 CAA de Bordeaux et de Versailles.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour le programme 164, la forte hausse de la dépense en titre 2 entre 2016 et 2017 (6,95 M€, soit 3,85 %) s’explique par la réalisation quasi intégrale du schéma d’emploi + 49 ETP sur les 50 prévus initialement. Les dépenses hors titre 2 ont, quant à elles, diminué en AE de 8,65 M€ et progressé de 2,52 M€ en CP.
 
@@ -318,7 +300,6 @@ Pour le programme 165, au sein de la juridiction administrative, la maîtrise de
 Pour le programme 164, le solde des annulations et des crédits rendus indisponibles intervenus en 2017 en décret d’avance et par surgel s’est élevé à - 7,05 M€ en AE et à - 3 M€ en CP. Elles ont permis de garantir le respect de la norme de dépenses de l’État dans un contexte de baisse régulière de la ressource LFI des crédits de hors titre 2 depuis 2013. S’agissant du titre 2, l’annulation intervenue en décret d’avance permet aux juridictions financières de contribuer aux objectifs de respect de la norme de dépense fixée pour 2017. Le surgel intervenu suite aux résultats de la préliquidation a permis d’adapter au plus juste la ressource aux besoins, du fait de recrutements intervenus plus tardivement durant l’année. Pour les annulations portant sur le hors titre 2 du programme 164, elles sont rendues possibles par le décalage d’opérations prévues en 2017 sur 2018, afin de permettre aux juridictions financières de contribuer aux objectifs de respect de la norme de dépense fixée pour 2017.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 21 -->
 
 Pour le programme 340, la faiblesse des crédits ne pose pas de difficulté de respect de la norme de dépenses.
 
@@ -333,7 +314,6 @@ Pour ce qui est des restes à payer budgétaires, qui correspondent au solde des
 Quant aux opérations d’investissement, pour le programme 165, l’année 2017 a vu le démarrage de trois nouvelles opérations qui auront des répercussions budgétaires sur les exercices suivants, l’aménagement des locaux du tribunal de Nice, la recherche d’acquisition de locaux pour le tribunal administratif de Marseille et l’extension des locaux de la CNDA. Au 31 décembre 2017, le montant des restes à payer sur le titre 5 s’élève à 20,31 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Pour le programme 126, un plan pluriannuel présentant les choix stratégiques du CESE jusqu’en 2018 a été établi. Il vise, notamment, à l’amélioration de l’accessibilité des espaces recevant du public, à la sécurité incendie ou à la restauration des façades en béton. Ce plan est financé à moyens constants de l’Etat à hauteur de 0,85 M€ par an en CP, et grâce aux recettes propres de valorisation du palais d’Iéna.
 
@@ -350,7 +330,6 @@ Pour le programme 164, le montant d’AE affectées non engagées est de 1,62 M�
 Pour ce qui est des déterminants et des facteurs de rigidité des dépenses, pour le programme 165, la masse salariale représente 83 % de la dépense totale. Cette proportion, stable depuis des années, ne devrait pas évoluer à l’avenir. Par ailleurs, la progression de ces dotations ne devrait pas connaître de changement significatif par rapport à la dynamique actuelle, sous réserve que la juridiction administrative ne soit pas confrontée à une explosion de contentieux qui nécessiterait une augmentation significative de sa capacité de jugement, notamment du contentieux des étrangers.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 23 -->
 
 Pour le programme 126, le budget du CESE devrait être stable ; il est en légère augmentation en 2016. Le degré de rigidité des dépenses est, cependant, très important car 85 % des dépenses sont de titre 2, incluant tout à la fois les rémunérations des personnels, des conseillers, des personnalités associées et le financement budgétaire de la caisse de retraite. La marge de manœuvre est donc très faible, d’autant plus que le plan pluriannuel d’investissements du palais d’Iéna doit être financé. Il convient, enfin, de souligner que le CESE a mené, en 2015, la réforme de la caisse de retraite qui permet, à l’horizon 2025, de stabiliser le financement des retraites et de diminuer notablement le montant des engagements hors bilan de l’Etat. Il faut, également, souligner, le désengagement de l’Etat, dès 2018, concernant le financement des travaux du palais d’Iéna. Le CESE devra financer ses travaux sur ressources propres.
 
@@ -359,7 +338,6 @@ Pour le programme 164, le principal poste budgétaire est la masse salariale, la
 Pour le programme 340, en LFI, la masse salariale représente 71 % et les crédits de fonctionnement 29 % des crédits du programme. La contribution employeur au CAS Pensions représente 18 % des crédits. Il n’existe pas de rigidité particulière sur ces dépenses.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DÉPENSE
 
@@ -395,7 +373,6 @@ A l’inverse, le plafond d’emploi du programme 165 a continué d’augmenter,
 [^8]: 8 Le schéma d’emploi prévisionnel était de 133 ETPT correspondant à 60 ETP plus 73 ETP reportés.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 25 -->
 
 Pour ce qui est de l’exécution du schéma d’emplois, le programme 165 s’est établi à + 95,2 ETP au 31 décembre 2017 par rapport à l’autorisation 2017 (+ 133). Au-delà de la volatilité des populations telles que les membres du Conseil d’Etat et les magistrats, plusieurs facteurs ont impacté négativement le schéma d’emplois, des départs non anticipés intervenus en fin de gestion, qui n’ont pas pu être remplacés avant le 31 décembre 2017, et des recrutements prévus, non réalisés au 31 décembre 2017 : concernant les agents de greffe, il s’agit notamment de décisions de report de recrutements en 2018 de la part du ministère de l'intérieur ou des préfectures ;  concernant les agents du Conseil d’État et de la CNDA, certaines procédures de recrutements se sont vues allongées compte tenu des difficultés à trouver des postulants.
 
@@ -406,7 +383,6 @@ Pour le programme 164, le plafond d’emplois est resté stable et correspond au
 Pour le programme 340, l’exécution du schéma d’emploi s’explique par l’absence de mouvements chez les rapporteurs généraux adjoints.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 2.1.2 La gestion des crédits de titre 2
 
@@ -434,7 +410,6 @@ Pour le programme 126, les crédits ouverts en LFI étaient de 39,56 M€ ; des 
 [^9]: 9 Sous réserve de la validation du schéma d’emploi en cours de gestion ce qui a été le cas.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 27 -->
 
 Pour le programme 164, les crédits ouverts en LFI étaient de 188,51 M€. Ils ont subi une annulation de 0,15 M€ et une attribution de fonds de concours pour 1 M€. Les crédits disponibles se montaient ainsi à 189,36 M€ et la consommation s’est élevée à 187,37 M€. L’écart s’explique essentiellement par un surgel intervenu en fin de gestion de 1,45 M€ lié à une sous-consommation des crédits à la suite de recrutements plus tardifs que prévus initialement et par une non consommation d’un fonds de concours lié au jumelage avec l’organisme supérieur de contrôle de l’Algérie. Enfin, il n’a pas été recouru à la fongibilité asymétrique. Le coût des mesures catégorielles est de 0,86 M€.
 
@@ -458,7 +433,6 @@ Pour le programme 340, les crédits initiaux étaient de 0,4 M€ et les crédit
 Tous les programmes de la mission ont déployé des efforts pour maîtriser leurs dépenses de fonctionnement, notamment par le biais d’une mutualisation de leurs achats, soit en se rattachant aux marchés interministériels portés par le service des achats de l’Etat (SAE), soit en passant des marchés propres à certaines juridictions. Cependant les conséquences sont diverses selon les programmes ; le programme 165 connaît une diminution de consommation, alors que les programmes 126 et 164 consomment plus qu’en 2016. Les trois principaux programmes utilisent plus de crédits que prévu en LFI. Ils sont bénéficiaires de fonds de concours et d’attribution de produits qui leur permettent de répondre aux besoins.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Pour le programme 165, les dépenses du titre 3 ont légèrement baissé en 2017. Le programme 165 a besoin de reports ou d’attribution de produits pour couvrir ses dépenses de fonctionnement. La LFI 2018 tient compte de ce point et prévoit une augmentation sensible du titre 3. La juridiction administrative s’inscrit depuis plusieurs années dans une logique de performance, qui s’est notamment traduite par un renforcement du dialogue de gestion et l’organisation de conférences de gestion annuelles avec les présidents des cours, des tribunaux administratifs, de la Cour nationale du droit d’asile ainsi qu’avec les responsables des services du secrétariat général. Cette démarche a notamment permis de dégager des économies grâce à la renégociation de certains baux et à la professionnalisation progressive de l’achat public qui s’appuie sur un bureau des marchés centralisé et rattaché au secrétariat général du Conseil d’État. Ainsi, le rattachement à des marchés interministériels portés par la DAE ou la mutualisation des marchés propres à la juridiction administrative ont permis de dégager des économies d’échelle. Grâce à la maîtrise des dépenses de fonctionnement, la soutenabilité budgétaire du programme a ainsi pu être préservée malgré la baisse globale des dotations de fonctionnement et d’investissement, dans un contexte de forte progression du contentieux. Par ailleurs, le Conseil d’Etat a engagé une démarche volontariste pour maîtriser ses frais de justice qui, composés essentiellement de frais postaux et de frais d’interprétariat, sont directement liés à l’activité contentieuse (l’application Télérecours a permis de faire baisser de 37 % les frais d’affranchissement).
 
@@ -467,7 +441,6 @@ Pour le programme 126, les dépenses de fonctionnement sont passées de 6,89 M�
 Pour le programme 164, les dépenses de fonctionnement ont augmenté de 10 % entre 2016 et 2017, malgré des économies substantielles dégagées en 2017 sur la location et la maintenance des matériels d’impression, les prestations d’expertise externe relatives à la certification des comptes du régime général de sécurité sociale, la gestion des archives, la téléphonie, les travaux immobiliers, l’électricité et la documentation technique. Les dépenses supplémentaires sont liées, notamment, aux jumelages avec d’autres institutions supérieures de contrôle (génératrices d’une attribution de produits au profit du programme 164) et à des dépenses immobilières visant à équiper les bureaux à la suite de travaux.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 29 -->
 
 Pour le programme 340, la mutualisation de la fonction support du Haut conseil des finances publiques avec celle de la Cour des comptes s’inscrit dans le cadre de la réduction des coûts de fonctionnement. Ainsi, la consommation des crédits de fonctionnement en 2017 est restée stable par rapport à 2016.
 
@@ -497,7 +470,6 @@ La mission ne compte qu’une dépense d’intervention, sur le programme 164, q
 Pour la mission Conseil et contrôle de l’Etat, les dépenses d’investissement sont peu importantes. Elles ne représentent, en effet, en exécution, que 24,5 M€ en AE, soit 3,73 % des AE consommées de la mission, et 9,5 M€ en CP, soit 1,5 % des CP consommés. En outre, elles représentent 21,2 % des AE consommées hors titre 2 et 9,4 % des CP consommés hors titre 2. Il convient de souligner qu’elles apparaissent soutenables. Enfin, aucun programme n’est concerné par l’évaluation préalable des projets d’investissements civils visée par l’article 17 de la LPFP pour 2012-2017.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 2.4.1 Les dépenses de l’exercice
 
@@ -508,7 +480,6 @@ Le programme 126 a utilisé l’ensemble de ses AE disponibles pour l’exercice
 Pour le programme 164, les dépenses réalisées sur le titre 5 représentent 0,93 % (CP) de la dépense totale (titre 2 compris) exécutée en 2017. Sur le seul hors titre 2, la part des investissements est de 3,75 % en AE et de 7,23 % en CP. Il s’agit pour l’essentiel de dépenses liées à la mise en œuvre du schéma stratégique des systèmes d’information (0,18 M€) et à la réalisation d’opérations immobilières (1,72 M€). L’écart observé entre la LFI 2017 et l’exécution 2017 résulte principalement de la mise en œuvre de la réforme territoriale, qui n’avait fait l’objet d’aucun abondement et a donc été intégralement financée sous plafond, par redéploiement au profit de l’investissement. De plus, l’écart par rapport à la prévision initiale s’explique notamment par la difficulté d’anticiper, préalablement au lancement des projets informatiques ou immobiliers, la part des dépenses générant in fine des immobilisations (titre 5) et la part de celles relevant in fine du titre 3.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 31 -->
 
 ##### 2.4.2 La soutenabilité des investissements
 
@@ -527,7 +498,6 @@ Pour le programme 164, la consommation 2017 d’AENE s’élève à 1,26 M€ do
 La mission bénéficie d’un traitement dérogatoire en échappant aux mises en réserve de crédits, en application de décisions prises depuis 2006 par le Premier ministre envers les programmes 164 et 165. Néanmoins, ces programmes font comme les autres l’objet d’annulations de crédits, et participent à la norme de dépense. L’exécution budgétaire de la mission a été, dans l’ensemble, conforme aux principes de la LOLF et la norme de dépenses a été tenue (cf. supra). Ainsi, les écarts entre les prévisions de la LFI et la consommation ont été limités, tant en titre 2 que hors titre 2, et ont eu des explications logiques, principalement liées à des décalages entre la programmation et la réalisation. Le programme 164 a entamé une démarche visant à améliorer sa budgétisation pour mettre en adéquation son plafond d’emplois avec sa masse salariale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Aucune sous dotation n’est apparue, les AE des programmes ayant permis de faire face aux engagements prévus.
 
@@ -542,7 +512,6 @@ Pour le programme 165, la quasi-totalité des dettes juridiquement exigibles à 
 Pour le programme 126, il n’y a pas eu de report de charges sur 2018 puisque l’intégralité des crédits disponibles est consommée. En revanche, les attributions de produits précédemment évoquées suscitent une observation. En effet, ces derniers sont intégralement affectés sur le titre 2 alors qu’il s’agit de prestations de location d’espace avec de la mise à disposition de personnels. Ces crédits sont ensuite utilisés en fonctionnement ou en investissement ce qui nécessite d’avoir recours à la fongibilité pour ventiler ultérieurement les recettes vers les titres 3 et 5.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 33 -->
 
 Pour une meilleure gestion il conviendrait de prévoir la ventilation dès l’affectation de ces crédits.
 
@@ -553,7 +522,6 @@ Pour le programme 164, les restes à payer au 31 décembre 2017 (soit 18,35 M€
 [^10]: 10 L’article 9 prévoit la séparation de l’ordonnateur et du comptable ; l’article 13 prévoit que les comptables sont des agents de droit public ; l’article 17 prévoit que les comptables sont personnellement et pécuniairement responsable des actes et contrôles qui leur incombent.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 10,55 M€, ainsi que pour les nouveaux engagements de marchés (sécurisation de la Cour, nettoyage) pour 4,90 M€.
 
@@ -570,7 +538,6 @@ Les objectifs et les indicateurs des divers programmes de la mission n’ont pas
 Le programme 165 compte huit indicateurs mesurant les quatre objectifs que sont la réduction des délais de jugement, le maintien de la qualité des décisions juridictionnelles, l’amélioration de l’efficience des juridictions et l’efficacité du travail consultatif. Leur suivi régulier au niveau du Conseil d’État, des tribunaux administratifs, des cours administratives d’appel et de la CNDA constitue, pour le responsable de programme, un outil de pilotage de l’activité de la juridiction administrative. Pour l’année 2017, leur bilan est globalement positif, même si tous les indicateurs n’ont pas atteint la prévision du PAP 2017. Par ailleurs, tous les objectifs et indicateurs ont un impact direct sur l’élaboration du budget. En effet, les objectifs fixés à la juridiction administrative, notamment en termes de délai de jugement, sont déterminants pour définir les moyens qu’il est nécessaire d’accorder au programme tant en ETPT qu’en crédits. Enfin, au-delà des indicateurs publiés dans les documents budgétaires, la juridiction administrative dispose d’un nombre important d’indicateurs internes qui permettent d’ajuster la capacité de jugement de chaque juridiction et, le cas échéant, de réorganiser son mode de fonctionnement.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 35 -->
 
 Pour le programme 126, les indicateurs principaux reposent sur le cœur de métier du CESE qu’est la production consultative, qui rassemble près de 70 % des crédits de l’institution. Le Conseil souhaite, d’ailleurs, agir dans les années à venir sur le redéploiement de son personnel vers le cœur de métier, mais cette tâche est sensible, même en s’appuyant sur la mise en place d’une véritable gestion prévisionnelle des emplois et des compétences. Enfin, plus globalement, le Conseil souhaite mettre en valeur les recommandations des avis par un appui aux sections et aux rapporteurs pour qu’ils fassent un effort de promotion des avis et études auprès des acteurs politiques et des acteurs clés de la société civile.
 
@@ -579,7 +546,6 @@ Pour le programme 164, les six objectifs et dix indicateurs reflètent le périm
 Quant au programme 340, il ne comporte qu’un objectif, contribuer à la qualité de l’élaboration des projets de textes financiers, et un seul indicateur mesurant le pourcentage d’avis rendus dans les délais. Les résultats sont stables depuis l’origine du programme avec un taux de 100 %, conforme à la prévision.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 3.2.2 L’utilité du dispositif de performance : l’exemple d’un indicateur par programme
 
@@ -588,7 +554,6 @@ Il existe une corrélation entre performance et budgétisation pour le programme
 Pour le programme 165, le principal indicateur, qui porte sur le délai prévisible moyen de jugement des affaires en stock, est associé à quatre actions du programme (la fonction juridictionnelle du Conseil d’Etat, des CAA, des TA et de la CNDA) qui représentent, après ventilation des dotations inscrites sur l’action soutien, près de 90 % des crédits de la juridiction administrative. La maîtrise des délais de jugement, alliée au maintien de la qualité des décisions rendues, demeure la préoccupation majeure de la juridiction administrative, même si l’objectif est de ramener à un an le délai de jugement devant le Conseil d’État, les cours administratives d’appel et les tribunaux administratifs, fixé par la loi d’orientation et de programmation pour la justice du 9 septembre 2002. Par ailleurs, après la mise en place de la réforme de l’asile de 2015, qui a instauré un délai de jugement de 5 mois pour les procédures normales et de 5 semaines pour celles traitées en procédure accélérée, la cour nationale du droit d’asile doit faire face à un défi supplémentaire, celui de devoir gérer un accroissement de 34 % du nombre des entrées en 2017. Devant le Conseil d’Etat, le délai prévisible moyen de jugement des affaires en stock qui s’élève à 6 mois et 25 jours est encore cette année inférieur aux prévisions et a diminué de 18 jours par rapport à l’année dernière. Pour les cours administratives d'appel et les tribunaux administratifs, le délai prévisible moyen de jugement des affaires en stock a diminué de 7 jours par rapport à 2016 dans les cours administratives d’appel pour s’établir à 10 mois et 29 jours et de 21 jours dans les tribunaux administratifs pour s’établir, en fin d’année, à 9 mois et 18 jours. Pour la cour nationale du droit d’asile, fin 2017, le délai moyen constaté est de 6 mois et 17 jours pour les procédures à « 5 mois » contre 7 mois et 19 jours fin 2016. Pour les procédures accélérées, il est de 2 mois et 28 jours fin 2017 alors qu’il était de 2 mois et 27 jours fin 2016. Il convient de préciser que ce type de décision constitue désormais 38 % des décisions rendues par la cour, cette proportion n’était que de 16,5 % pour 2016. Ainsi, l’adoption de ces indicateurs a permis au programme 165 de véritablement piloter sa performance et de remplir les objectifs fixés par la loi, sauf pour la CNDA. Les délais diminuent chaque année malgré l’accroissement du contentieux.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 37 -->
 
 Pour le programme 126, les objectifs et indicateurs les plus significatifs sont ceux qui concernent le cœur de l’activité du CESE, c’est-à-dire l’activité consultative, et leur bilan est positif. Ainsi, la production intellectuelle du CESE, qui regroupe le nombre d’avis produits, ainsi que le nombre d’études et de communications, a atteint le chiffre de 28 productions en 2017, donc en forte hausse par rapport à 2016 (15) et conforme à la prévision du PAP (25). Cependant cet indicateur n’apporte pas de pertinence pour la réalisation budgétaire. L’autre indicateur qui mesure le montant moyen des dépenses de fonctionnement par membre est lui décorrélé du travail du CESE.
 

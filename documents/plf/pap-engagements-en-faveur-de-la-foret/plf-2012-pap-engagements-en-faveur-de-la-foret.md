@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -85,7 +84,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -116,7 +114,6 @@ Il est composé de deux programmes :
 - le programme 782, relatif aux actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -135,7 +132,6 @@ Il est composé de deux programmes :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -158,7 +154,6 @@ Les ventes de quotas UQA prennent le plus souvent la forme d’une transaction b
 Le montant précis des recettes dépendra de l’évolution de l’offre et de la demande d’UQA entre les pays et entreprises concernés, ainsi que du prix moyen de vente des UQA sur ce marché.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -175,7 +170,6 @@ Le montant précis des recettes dépendra de l’évolution de l’offre et de l
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -193,7 +187,6 @@ Le montant précis des recettes dépendra de l’évolution de l’offre et de l
 # PROGRAMME 781
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 13 -->
 
 ### PROGRAMME 781
 
@@ -209,7 +202,6 @@ Le montant précis des recettes dépendra de l’évolution de l’offre et de l
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -226,7 +218,6 @@ Ce dernier engagement nécessite un effort particulier de 150 M€ en faveur de 
 Pour ce qui concerne plus spécifiquement le programme 781, un montant de 30 M€ (AE=CP) est prévu en projet de loi de finances pour 2012. Il permettra d’impulser des projets bilatéraux, mis en œuvre par l’AFD, en matière de lutte contre la déforestation.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Projets de lutte contre la déforestation dans le cadre du financement précoce PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 781 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -251,7 +242,6 @@ Pour ce qui concerne plus spécifiquement le programme 781, un montant de 30 M�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -274,7 +264,6 @@ Pour ce qui concerne plus spécifiquement le programme 781, un montant de 30 M�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 Projets de lutte contre la déforestation dans le cadre du financement précoce PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 781 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -287,7 +276,6 @@ Pour ce qui concerne plus spécifiquement le programme 781, un montant de 30 M�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -301,7 +289,6 @@ Pour ce qui concerne plus spécifiquement le programme 781, un montant de 30 M�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 Projets de lutte contre la déforestation dans le cadre du financement précoce PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 781 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -332,7 +319,6 @@ L’opérateur est l’Agence française de développement.
 ACTION n° 01 : Projets bilatéraux du ministère des affaires étrangères et européennes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -346,7 +332,6 @@ ACTION n° 01 : Projets bilatéraux du ministère des affaires étrangères et e
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 Projets de lutte contre la déforestation dans le cadre du financement précoce JUSTIFICATION AU PREMIER EURO Programme n° 781 21 -->
 
 <!-- tableau id=p021-t173 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -379,7 +364,6 @@ ACTION n° 01 : Projets bilatéraux du ministère des affaires étrangères et e
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -417,7 +401,6 @@ Le mécanisme REDD+ intervient en plusieurs étapes : avant les incitations aux 
 La stratégie et les actions pilotes doivent porter sur les déterminants de la déforestation et la dégradation des forêts, les questions foncières, les questions de gouvernance, tenir compte d’un ensemble de clauses de sauvegarde socio-économiques et environnementales agréées au niveau international, et assurer la participation pleine et effective des parties prenantes concernées, notamment les populations autochtones et des communautés locales. Les actions de préparation sont déjà engagées dans une quarantaine de pays en développement et ces efforts concentreront la plupart des financements à l’horizon 2012, notamment en ce qui concerne les financements français.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 Projets de lutte contre la déforestation dans le cadre du financement précoce JUSTIFICATION AU PREMIER EURO Programme n° 781 23 -->
 
 Sur l'ensemble du processus, la France a été l'un des pays leader, en particulier pour la mise en place du partenariat provisoire REDD+ préparé suite à la Conférence de Paris (en mars 2010). Ce partenariat met en place un cadre volontaire, provisoire, non contraignant et ouvert à tous les pays souhaitant contribuer, visant à coordonner et faciliter la mise en œuvre des actions « précoces » REDD+ (soit sur la période 2010-2012). Validant les avancées obtenues sous la Convention climat et s’appuyant sur le nouveau dynamisme politique enclenché à Paris en mars dernier, il réaffirme le rôle prééminent de la Convention climat en ce qui concerne les négociations. Il favorise le partage des connaissances et vise à assurer la viabilité et l’intégrité économiques, sociales et environnementales des efforts REDD+ et à accroître les bénéfices sociaux et environnementaux.
 
@@ -428,7 +411,6 @@ Le Partenariat intérimaire se réunit régulièrement au niveau politique ou te
 # PROGRAMME 782
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 25 -->
 
 ### PROGRAMME 782
 
@@ -444,7 +426,6 @@ Le Partenariat intérimaire se réunit régulièrement au niveau politique ou te
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -469,7 +450,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 [^1]: 1 Conclusions des Conseils européens du 11 décembre 2009 et des 25 et 26 mars 2010 et du conseil ECOFIN du 18 mai 2010. Cet engagement financier a été réitéré à plusieurs reprises depuis lors, notamment lors des conseils ECOFIN du 17 novembre 2010, du 7 décembre 2010, du 15 mars 2011 et du 17 mai 2011.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 782 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -496,7 +476,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -521,7 +500,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 782 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -534,7 +512,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -549,7 +526,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 782 31 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -572,7 +548,6 @@ ACTION n° 01 : Actions menées par le Fonds français pour l’environnement mo
 ACTION n° 02 : Actions menées par le Fonds pour l’environnement mondial (FEM)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -589,7 +564,6 @@ Ce fonds a été créé par la Banque mondiale, le Programme des Nations-Unies p
 Les projets qui auraient dû être financés par cette action concernaient plus spécifiquement la lutte contre la déforestation et la gestion durable des forêts.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce JUSTIFICATION AU PREMIER EURO Programme n° 782 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -604,7 +578,6 @@ Les projets qui auraient dû être financés par cette action concernaient plus 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p034-t173 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -637,7 +610,6 @@ Les projets qui auraient dû être financés par cette action concernaient plus 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce JUSTIFICATION AU PREMIER EURO Programme n° 782 35 -->
 
 ### JUSTIFICATION PAR ACTION
 

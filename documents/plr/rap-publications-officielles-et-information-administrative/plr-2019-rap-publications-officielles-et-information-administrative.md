@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Publications officielles et information administrative
 
@@ -123,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -164,7 +161,6 @@ Ces chantiers de modernisation permettent de mieux répondre aux attentes des us
 La DILA maintient sa mission d’éditeur public en publiant sous la marque « La Documentation Française » 274 nouveaux titres (sous format papier et/ou numérique) en son compte propre et pour le compte de tiers. L’année 2019 a été marquée par la sortie en octobre d’un beau livre sur« La Constitution de 1958 à nos jours ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 9 -->
 
 L’imprimerie de la DILA, qui a réussi sa mutation vers les travaux de labeur depuis l’arrêt de l’impression du Journal officiel, est un fournisseur de référence des administrations et des institutions de l’État. Elle imprime de grands rapports publics (Cour des comptes, Conseil d’État, Cour de cassation) mais également des revues internes de nombreux ministères tels que la défense, l’intérieur ou encore la culture. Onze nouveaux clients lui ont accordé leur confiance en 2019.
 
@@ -200,7 +196,6 @@ Ces travaux permettent d’ores et déjà à la DILA de connaître les coûts de
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 Commentaires techniques
 
@@ -236,7 +231,6 @@ Mode de calcul : pour les visites sur le site, il s’agit du total annuel. Pour
 L’objectif fixé à 280 millions pour les visites du site est donc dépassé. Ce résultat est essentiellement dû à la poursuite des travaux d’amélioration en continu du site, en particulier sur la personnalisation de l’information administrative et sur la mise en relation du citoyen avec l’administration. Les détenteurs d’un compte sur le site service-public.fr  (5 millions au total dont 1,5 million de nouveaux comptes ouverts en 2019) peuvent désormais personnaliser des alertes (expiration des documents, suivi des actualités sur un thème particulier, alerte en cas de modification d’une fiche, etc.). Cette augmentation de la consultation des pages éditoriales s’accompagne également d’une forte utilisation des services proposés par le site : plus de 4 millions de démarches en ligne ont été réalisées (3,3 millions en 2018). Les plus usitées sont le changement de coordonnées (1 million de demandes) et les demandes d’actes d’état civil (1,7 million de demandes) ; 53,5 millions de formulaires CERFA ont également été téléchargés. De nouvelles démarches, développées par la DILA en partenariat avec les ministères concernés, ont été mises en ligne en 2019  : démarche d’assistance aux demandes d’autorisation d’urbanisme, demande de correction d'état civil auprès de l'INSEE, demande d'examen au cas par cas préalable à la réalisation éventuelle d’une évaluation environnementale. De nouveaux services sont expérimentés comme le module de prise de rendez-vous en gendarmerie.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 11 -->
 
 Par ailleurs, dans le cadre des élections municipales de mars 2020, plus de 500 000 usagers ont utilisé en 2019 la démarche en ligne de demande d’inscription sur les listes électorales (93 465 utilisations en 2018 soit une hausse de 451 %). Le site service-public.fr donne également aux usagers depuis mars 2019 la possibilité d’interroger leur situation électorale (Suis-je bien inscrit(e) dans mon bureau de vote ?).
 
@@ -253,7 +247,6 @@ Dans le même objectif de transparence sur la qualité du service rendu aux usag
 En termes de partenariats le site service-public.fr entretient depuis sa création, des relations privilégiées avec de nombreuses administrations. En octobre 2019, une nouvelle étape a été franchie avec l’ouverture d’un réseau social dédié, favorisant l’animation des relations partenariales. Cet espace est d'abord un espace d'information à l'intention des 10 000 partenaires (communes, départements, ministères…) de service-public.fr  pour les tenir informés des nouveaux services disponibles susceptibles de les intéresser mais c’est également un outil collaboratif d'échanges et de construction (production de contenus, mise en place et suivi des démarches en ligne, etc.). Les partenaires peuvent accéder aux actualités, et selon leur profil, à des contenus et outils dédiés : bases documentaires, formulaires de demandes d'homologation des Cerfa, etc. En trois mois, plus de 3 500 comptes ont été activés. Toutes les demandes relatives à l’homologation des formulaires Cerfa (demande de création, modification, suppression) se font exclusivement via le nouvel outil. Les référents « homologation » n’ont plus à utiliser l’ancien outil devenu vieillissant et ne répondant plus aux standards actuels d’ergonomie et de navigation.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 La satisfaction des usagers a progressé simultanément à la fréquentation. En 2019, le taux de satisfaction globale est de 87,7 % contre 84 % en 2018, soit une progression de 3,7 points. À noter, la hausse du taux des personnes très satisfaites qui passe de 35,6 % en 2018 à 42,6 % en 2019. Ces taux ont été mesurés par une enquête en ligne sur le site pendant la période allant du 11 au 26 décembre 2019. L’objectif était de mesurer la satisfaction globale des usagers, de prendre connaissance de leurs suggestions d’amélioration et de mieux connaître leur typologie. Le sondage portait à la fois sur les pages d’informations administratives du site et les démarches en ligne abouties  : 3 005 réponses ont été collectées contre 2 049 en 2018, avec une quasi parité hommes/femmes chez les répondants (50,3 % // 49,7 %) et une représentation de toutes les tranches d’âge (de 16 à plus de 65 ans).
 
@@ -274,14 +267,12 @@ Les attentes des utilisateurs de Légifrance, qu’ils soient professionnels du 
 La mise en ligne de la version bêta du site permet de recueillir à une plus grande échelle les remarques et les demandes d’amélioration des utilisateurs ce qui contribue à finaliser la conception du site. Près de 1 800 retours d’usagers ont déjà été recensés par les équipes fin décembre 2019, permettant ainsi d’intégrer un certain nombre d’améliorations avant la fin du projet. La version bêta va rester en ligne quelques mois en parallèle de la précédente version jusqu’à la mise en ligne de la version modernisée définitive, prévue courant 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 13 -->
 
 Parmi les différentes nouveautés, Le site Légifrance modernisé a en premier lieu vu son ergonomie repensée et est désormais consultable en mobilité. Il intègre une nouvelle recherche multi fonds simplifiée en « plein texte » avec des options de filtrage enrichies, permettant au citoyen de trouver rapidement un texte ou un acte réglementaire, sans connaître nécessairement dans quelle base de données juridiques chercher. Le site abandonne par ailleurs, son aspect de portail pour un accès simplifié aux contenus : le moteur de recherche assure directement la mise en relation des différents textes se rapportant à un même sujet. La recherche experte destinée plutôt aux professionnels du droit et aux administrations a par ailleurs été renforcée. Ainsi, de nouvelles fonctionnalités, notamment le « Chrono Légi », permettent de suivre l’évolution dans le temps de la rédaction d’un article de loi, de décret ou de code avec un comparateur de versions qui met en évidence les modifications apportées. Pensé nativement pour l’open-data, le nouveau site a une architecture technique fondée sur des API de consultation (interface de programmation applicative), qui vont faciliter l’accès et la réutilisation des données juridiques par d’autres sites ou applications tierces. Par ailleurs, de nouveaux contenus viennent enrichir le site. Le plus notable est la mise en ligne des versions numérisées et océrisées de tous les Journaux officiels papier depuis 1869.
 
 Le nombre d’abonnés au sommaire interactif du Journal officiel est de 89 857, en hausse de 3 % par rapport à 2018 ; la prévision de 87 000 abonnés est donc dépassée. La communication faite dans la presse et les réseaux sociaux sur la version modernisée du site Légifrance a eu un impact positif sur le résultat 2019 de cet indicateur malgré les opérations régulières de suppression des comptes non validés afin de ne conserver que des utilisateurs actifs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission PRÉSENTATION BUDGÉTAIRE PLR 2019 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -294,7 +285,6 @@ Le nombre d’abonnés au sommaire interactif du Journal officiel est de 89 857
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 Publications officielles et information administrative CONSTATATION DES RECETTES Mission 15 -->
 
 ## CONSTATATION DES RECETTES
 
@@ -328,7 +318,6 @@ Le nombre d’abonnés au sommaire interactif du Journal officiel est de 89 857
 ### RECETTES CONSTATÉES
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission CONSTATATION DES RECETTES PLR 2019 -->
 
 Au 31 décembre 2019, le montant des recettes budgétaires s’élève à 198,1 M€, en hausse de 1 % par rapport à 2018. Ce montant est supérieur à la prévision de recettes présentée en LFI 2019 qui s’élevait à 177,8 M€.
 
@@ -347,7 +336,6 @@ Les recettes des travaux et prestations de service, qui incluent les travaux de 
 Enfin, les autres activités sont en nette réduction de 1,5 M€ par rapport à 2018. Cette baisse avait été prévue au PAP 2019 en raison notamment de l’arrêt du remboursement, par la DSAF, des loyers et charges des locaux de la tour Mirabeau (0,7 M€ en 2018) et des reversements exceptionnels des années 2015 à 2017 relatifs aux appels téléphoniques dans le cadre du service de renseignement « Allo service public 3939 » (0,9 M€ en 2018).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -380,7 +368,6 @@ Enfin, les autres activités sont en nette réduction de 1,5 M€ par rapport à
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES EMPLOIS
 
@@ -395,7 +382,6 @@ Enfin, les autres activités sont en nette réduction de 1,5 M€ par rapport à
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 623 -->
 
 # Édition et diffusion
 
@@ -411,7 +397,6 @@ Enfin, les autres activités sont en nette réduction de 1,5 M€ par rapport à
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Édition et diffusion Programme n° 623 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -456,7 +441,6 @@ Cette politique de modernisation concerne notamment :
 - la rénovation du site journal-officiel.gouv.fr : Le site portant essentiellement sur les annonces des associations a généré 4 millions de visites en 2019. S’ajoutent également les avis du bulletin des annonces légales obligatoires (BALO), le dépôt des comptes annuels des organisations syndicales et professionnelles, les documents administratifs et le bulletin officiel des conventions collectives. L’évolution majeure de cette nouvelle version porte sur la numérisation et l’indexation de l’intégralité des annonces relatives aux associations parues depuis 1901, soit plus de 4,5 millions d’annonces. L’ergonomie et le graphisme du site ont également été repensés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Édition et diffusion Programme n° 623 21 -->
 
 - l’ouverture officielle en test (« version bêta ») de la version modernisée du site Légifrance vise à faciliter l’accès au droit (lois, codes, décrets, conventions collectives et accords d’entreprises, jurisprudences, etc.). Ce nouveau site est le fruit d’une construction en mode « agile » associant un panel d’usagers du site - professionnels ou non- pour mieux prendre en compte leurs besoins. La version bêta intègre à cette fin un outil d’analyse des parcours et de recueil d’avis. De nouvelles fonctionnalités sont proposées avec notamment une recherche multi fonds simplifiée en mode plein texte. La fonctionnalité « Chrono Légi » permet quant à elle de suivre l’évolution dans le temps des différentes rédactions du texte. Les contenus ont été enrichis, avec en particulier la mise en ligne des versions numérisées de tous les journaux officiels papier depuis 1869. Les API (Application Programming Interface) du site modernisé legifrance.gouv.fr ont été ouvertes le 29 novembre 2019. Le site dispose, en effet, d’une architecture technique fondée sur des API de consultation qui permettent d’interroger les bases de données juridiques et de faciliter l’accès et la réutilisation de ces données par d’autres sites ou applications tierces.
 
@@ -481,7 +465,6 @@ La DILA bénéficie également d’un savoir-faire en matière d’édition et d
 - en tant qu’éditeur public, la DILA produit en compte propre (revues Cahiers français, Questions internationales, ouvrages FAC, Doc’en poche) et pour le compte d’autres administrations (Répertoire des carrières territoriales, rapports annuels de la Cour des comptes, du Conseil d’État...). Ainsi 274 nouveaux titres (dont 57 en compte propre) ont été proposés en 2019. La DILA a notamment publié un beau livre sur « La Constitution, de 1958 à nos jours ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 BILAN STRATÉGIQUE PLR 2019 -->
 
 - pour ce qui concerne l’impression, l’année 2019 a été marquée par le renouvellement de la convention de la délégation à l’information et à la communication de la Défense (DICOD) et la signature de nouvelles conventions avec le ministère de la culture et le centre d'information et de documentation jeunesse (CIDJ). D’autres administrations ont pour la première fois fait appel à la DILA pour assurer leurs impressions (dont le ministère de la transition écologique et solidaire, le service technique de l’aviation civile, l'Autorité de contrôle des nuisances aéroportuaires, la Fondation maison des sciences de l’homme, l'Agence nationale pour la gestion des déchets radioactifs, le Défenseur des droits…). L’imprimerie a par ailleurs engagé depuis plusieurs années une démarche éco-responsable, notamment par l’utilisation de papiers recyclés, et a fortement réduit la gâche papier. Les démarches de labellisation Imprim’vert et PEFC des papiers ont été reconduites en 2019.
 
@@ -498,7 +481,6 @@ La DILA bénéficie également d’un savoir-faire en matière d’édition et d
 ### INDICATEUR 1.4 Développer l'édition numérique des publications de la DILA
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -555,7 +537,6 @@ Commentaires : les rectificatifs imputables à la DILA sont à mettre en relatio
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -598,7 +579,6 @@ On note également que l’utilisation des services proposés par le BOAMP est e
 Le nombre d’abonnements aux alertes des marchés publics a également augmenté de 10,7 % par rapport à 2018 et la prévision de 112 000 abonnements est dépassée. L’augmentation des abonnements est liée à celle du nombre de comptes ouverts sur le site. Les alertes permettent de simplifier l’accès aux données compte tenu de la personnalisation et minimisent le nombre de visites dans la mesure où les utilisateurs ne viennent sur le site que si un marché les intéresse. La légère baisse des visites peut s’expliquer d’une part par ces services d’alertes et d’autre part par l’utilisation des API mises à disposition pour faciliter la réutilisation des données.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 25 -->
 
 ### 1.2 Optimiser et sécuriser la production du Journal officiel
 
@@ -623,7 +603,6 @@ En effet, 2019 a été une année de transition majeure : la production numér
 Avec ce nouveau site modernisé, la DILA met à disposition une offre éditoriale repensée, variée, permettant d’éclairer le débat public et de mieux suivre l’évolution des politiques publiques. À partir de 2020, un nouvel indicateur de performance sera mis en place pour suivre cette transformation de l’offre éditoriale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -656,7 +635,6 @@ Avec ce nouveau site modernisé, la DILA met à disposition une offre éditorial
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Édition et diffusion Programme n° 623 27 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -687,7 +665,6 @@ Avec ce nouveau site modernisé, la DILA met à disposition une offre éditorial
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -698,7 +675,6 @@ Avec ce nouveau site modernisé, la DILA met à disposition une offre éditorial
 Sur le programme 623, une annulation de 20,2 M€ en AE et 10,1 M€ en CP de crédits hors titre 2 a été opérée, résultant notamment d'une maîtrise des dépenses liées aux coûts de production et des dépenses informatiques.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 29 -->
 
 <!-- tableau id=p029-t157 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -732,7 +708,6 @@ Sur le programme 623, une annulation de 20,2 M€ en AE et 10,1 M€ en CP de c
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le programme 623 porte l'essentiel des dépenses de fonctionnement courant et la totalité des dépenses d'investissement du budget annexe.
 
@@ -743,7 +718,6 @@ Les restes à payer en fonctionnement portent principalement sur des dépenses i
 Les restes à payer sur investissement se chiffrent à 5,6 M€ et portent principalement sur des investissements informatiques métiers (évolutions du site service-public.fr, refonte légifrance, démarches en ligne) pour 3,4M€ ou de modernisation de l’infrastructure informatique pour 1,2M€. ces dépenses devraient être soldées en 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -786,7 +760,6 @@ La consommation supplémentaire est justifiée par l’engagement des convention
 - des dépenses d’expertise informatique sur les applications liées au BODACC et au BOAMP, programmées sur l’action 2, ont été exécutées sur cette action. Elles s’élèvent à 190 459 € en AE et 191 756 € en CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -837,7 +810,6 @@ Les éléments constitutifs de ces dépenses sont les suivants :
 - les autres achats des départements de l’impression et des moyens généraux pour 31 652 € en AE et 86 357 € en CP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 33 -->
 
 Le taux d’exécution de ces dépenses est de 71 % en AE et 78 % en CP. L’écart s’explique par un moindre recours à la sous-traitance pour les travaux d’imprimerie et par les économies réalisées sur l’entretien des bâtiments grâce aux importants programmes de rénovation menés ces dernières années sur le site de Desaix, réalisés en investissement.
 
@@ -894,7 +866,6 @@ Les taux d’exécution de ces dépenses sont de 69 % en AE et de 78 % en CP et 
 - les autres dépenses liées à l’activité de promotion et de diffusion pour 22 949 € en AE et 16 439 € en CP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le taux d’exécution de ces dépenses est de 31 % en AE et 54 % en CP. Ces écarts par rapport à la prévision s’expliquent par la rationalisation en nombre de titres et de collections de la production éditoriale (arrêt ou transfert de certaines publications), par son évolution avec une part plus importante de produits numériques générant une baisse corrélative des actions de promotion et de diffusion papier (-0,5 M€ en frais d’expédition, -0,3 M€ pour la promotion). Enfin, la fusion du centre de documentation de la DILA avec celui mutualisé de la DSAF à Ségur génère l’écart sur les achats de documentation technique.
 
@@ -927,7 +898,6 @@ En 2019, la DILA a maintenu ses investissements pour assurer aux usagers un meil
 En outre, les évolutions en mode agile de service-public.fr ont eu pour objectif de renforcer la personnalisation de l’accès à l’information administrative (lettres types, parcours guidés, simulateurs…), d’améliorer la qualité des fiches ou de les simplifier en prenant en compte les retours des usagers et de fiabiliser les contenus en renforçant les partenariats avec les administrations et les organismes sociaux ; ces évolutions ont mobilisé 1 289 180 € en AE et 1 163 215 € en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 Le lancement du projet de refonte de l’annuaire institutionnel de service-public.fr, prévu à hauteur de 850  000 € en AE et 500 000 € en CP, a consommé 97 623 € en AE et 303 211 € en CP.
 
@@ -966,7 +936,6 @@ Ils ont pour objet de moderniser l’infrastructure informatique de la DILA avec
 La modernisation de l’offre éditoriale numérique, lancée en 2016, avec la création d'un site unique à la place des sites « vie-publique.fr » et « ladocumentationfrançaise.fr » a été achevée avec l’ouverture en octobre 2019 du site internet « vie-publique.fr » rénové, qui met à disposition des usagers des contenus gratuits et multi formats sur les politiques publiques et le débat public (fiches, actualité, vidéo, infographies, cartographie, rapports publics, etc.). La mobilisation des crédits 2019 pour ce projet s’élève à 240 330€ en AE et 873 350€ en CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - les investissements relatifs aux systèmes d’information de gestion :
 
@@ -1043,10 +1012,8 @@ Ils portent essentiellement sur l’amélioration et la modernisation des outils
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 624 -->
 
 # Pilotage et ressources humaines
 
@@ -1062,7 +1029,6 @@ Ils portent essentiellement sur l’amélioration et la modernisation des outils
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pilotage et ressources humaines Programme n° 624 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1087,7 +1053,6 @@ Les dépenses relatives à la SACIJO s’établissent à 32,7 M€ en 2019 pour
 La participation de la DILA aux caisses de retraite complémentaires concerne les agents de droit privé de la DILA et les personnels de la SACIJO. Elle augmente légèrement en raison du nombre de pensionnés en hausse et de la baisse du nombre de cotisants. Pour l’année 2019, 22,2 M€ ont ainsi été versés dont 12,5 M€ en titre 2 pour les personnels DILA et 9,7 M€ en titre 3 pour les personnels SACIJO.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Pilotage et ressources humaines Programme n° 624 41 -->
 
 La DILA a poursuivi ses efforts d’économies sur ses dépenses de fonctionnement. La baisse en 2019 est de 0,7 M€ en CP par rapport à l’année 2018 en raison notamment de :
 
@@ -1104,7 +1069,6 @@ La DILA a poursuivi ses efforts d’économies sur ses dépenses de fonctionneme
 ### INDICATEUR 1.2 Ratio d'efficience de la gestion des ressources humaines
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1161,7 +1125,6 @@ Il est tenu compte de la moyenne du nombre de fiches de paie établies chaque mo
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 43 -->
 
 Commentaires techniques
 
@@ -1194,7 +1157,6 @@ Le résultat provisoire de la part des bénéficiaires de l’obligation d’emp
 La DILA a aussi participé, pour la deuxième année consécutive, à la nouvelle campagne de sensibilisation pour l’accueil de personne en situation de handicap, à l'événement du « Duoday » le 16 mai 2019 (journée dédiée à l'inclusion par la formation de duos entre des personnes en situation de handicap et des professionnels volontaires). Dans le cadre de la formation professionnelle, la DILA propose des actions de conseil en faveur de l’intégration de collaborateurs en situation de handicap.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Le département des ressources humaines de la DILA a également organisé un « café-démo » sur le thème « Parlons handicap et recrutement à la DILA ». Ce rendez-vous convivial a été précédé, sur la base du volontariat et d’anonymat, d’un quiz de sensibilisation sur les situations de handicap.
 
@@ -1239,7 +1201,6 @@ La diminution des effectifs du fait des départs d’agents dans le dispositif d
 Les résultats des sous-indicateurs relatifs à l’entretien courant et lourd sur la SUB ne sont pas renseignés depuis 2018. Les états de restitution issus de Chorus ne sont pas suffisamment aboutis et pertinents. Par ailleurs, à la suite d’une réorganisation interne avec le transfert de la section « Travaux neufs » du département de la maintenance à celui des moyens généraux, la répartition budgétaire avec l’imputation ad hoc des dépenses d’entretien entre les deux départements n’est pas stabilisée.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Pilotage et ressources humaines Programme n° 624 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1284,7 +1245,6 @@ Les résultats des sous-indicateurs relatifs à l’entretien courant et lourd s
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1306,7 +1266,6 @@ Les résultats des sous-indicateurs relatifs à l’entretien courant et lourd s
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1346,7 +1305,6 @@ L’annulation réalisée sur le programme 624 porte sur 0,5 M€ en AE et CP de
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p048-t149 pages=48 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1390,7 +1348,6 @@ Cette forte baisse s’explique principalement par :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 49 -->
 
 <!-- tableau id=p049-t136 pages=49 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1436,7 +1393,6 @@ Les niveaux de formation de ces apprentis sont les suivants :
 Le taux de la contribution employeur au CAS pensions pour 2019 est resté inchangé à 74,28 %. Le montant des versements a baissé et est passé à 3,9 M€ contre 4,1 M€ en 2018.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p050-t141 pages=50 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1484,7 +1440,6 @@ Le montant des sommes versées au titre des revenus de remplacement du plan de c
 La répartition de cette baisse s’effectue à hauteur de -4,5 M€ sur la masse salariale proprement dite et de + 1,4 M€ sur les dépenses hors périmètre du plafond d’emplois.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 51 -->
 
 <!-- tableau id=p051-t164 pages=51 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1533,7 +1488,6 @@ Les dépenses d’action sociale hors titre 2 se chiffrent à 249 561 € en AE 
 Cette dépense porte sur la participation aux frais de restauration des agents travaillant sur le site de Ségur. Elle se chiffre à 56 997 € en AE et 43 744 € en CP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 #### Famille, vacances :
 
@@ -1560,7 +1514,6 @@ La DILA finance également la commission de gestion des œuvres sociales (CGOS) 
 Certaines dépenses de santé (visites médicales, soins…) ont été prises en charge pour 20 701 € en AE et CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 <!-- tableau id=p053-t157 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1594,7 +1547,6 @@ Certaines dépenses de santé (visites médicales, soins…) ont été prises en
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le programme 624 regroupe les activités dites « support », les dépenses de personnel ainsi que le coût des prestations assurées par la SACI-JO.
 
@@ -1603,7 +1555,6 @@ Ce programme présente peu d'engagements pluriannuels générant des restes à p
 Les RAP hors SACIJO se chiffrent à 1,9 M€ et devraient être soldés en 2020 à hauteur de 1,2 M€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1644,7 +1595,6 @@ Ces dépenses ont été exécutées de la manière suivante :
 - la DILA qui loue, depuis fin 2017, des locaux au sein du Centre de Gouvernement situé au 20 avenue de Ségur à Paris a remboursé, dans le cadre d’une convention signée avec la Direction des services administratifs et financiers, des loyers et charges pour 1 741 651 € en AE et en CP. S’ajoutent à ce remboursement, la location de parkings pour un montant total de 3 787 € en AE et 4 462 € en CP
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La consommation totale de ce poste « loyers » s’élève à 1 745 438 € en AE et 1 746 113 € en CP pour une prévision au PAP de 2 735 000 € en AE et CP. L’écart constaté entre la prévision et l’exécution est dû essentiellement à la restitution de surfaces de bureaux sur le site de Ségur, avec la réinstallation de plusieurs services dont le département des ressources humaines, le pôle des systèmes d’information de gestion du département de l’information administrative et de gestion (DIAG) sur le site de Desaix, ce qui a permis de générer une réduction 679 916 € des charges locatives. A l’occasion de la réinstallation des personnels du département des ressources humaines et du pôle des systèmes d’information de gestion venant de Ségur sur le site de Desaix, la DILA a consommé pour le transport de biens et de matériels informatiques 22 814 € en AE et 34 913 € en CP ainsi que 37 504 € en AE et 20 649 € en CP de frais de déménagement ;
 
@@ -1667,7 +1617,6 @@ Les frais liés aux prestations de restauration des personnels du site de Desaix
 Les frais de déplacements professionnels des agents, programmés au PAP 2019 à hauteur de 60 000 € en AE et en CP, ont été exécutés pour 47 490 € en AE et 50 034 € en CP. Les frais de transport en taxis et les dépenses de carburant ont généré des consommations de 5 696 € en AE et 4 084 € en CP pour une prévision de 5 000 € en AE et CP au PAP 2019. Les dépenses concernant les réceptions, estimées à 70 000 € en AE et CP, ont été exécutées pour 22 861 € en AE et 23 004 € en CP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 57 -->
 
 Les actions de communication, publicité, publications et relations publiques (organisation de colloques et séminaires…) estimées à 200 000 € en AE et en CP ont généré une consommation de 82  382 € en AE et 83 015 € en CP. S’ajoute à ces dépenses, les frais afférents à la documentation générale et technique pour 11 952 € en AE et 16 159 € en CP.
 
@@ -1706,7 +1655,6 @@ En ce qui concerne les dépenses relatives aux versements aux organismes d’app
 Enfin, les diverses autres charges de gestion ordinaire sont de 248 € en AE et en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SUBVENTIONS, TRANSFERTS ET INTERVENTIONS
 
@@ -1740,7 +1688,6 @@ Depuis 2014, la DILA cofinance, avec les greffiers des tribunaux de commerce et 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 59 -->
 
 ### Action 03
 
@@ -1787,7 +1734,6 @@ Depuis 2014, la DILA cofinance, avec les greffiers des tribunaux de commerce et 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

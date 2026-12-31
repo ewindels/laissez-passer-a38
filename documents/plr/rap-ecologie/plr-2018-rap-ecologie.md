@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -139,7 +138,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Écologie, développement et mobilité durables
 
@@ -153,7 +151,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Écologie, développement et mobilité durables Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -180,7 +177,6 @@ En termes de maîtrise de la consommation d’énergie, de développement de l�
 Après une phase d’expérimentation, l’année 2018 a vu la généralisation à l’ensemble du territoire national du Chèque Énergie porté par le programme 345. Entrant dans le cadre de la loi sur la transition énergétique, le chèque énergie doit aider les foyers modestes à régler leurs factures de chauffage ou à financer des travaux de rénovation énergétique. En remplacement des tarifs sociaux de l’énergie ce nouveau dispositif a profité à plus de 3,6 millions de ménages, soit un nombre supérieur à celui des bénéficiaires des tarifs sociaux (3,2 millions en 2016).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Écologie, développement et mobilité durables Mission 9 -->
 
 Bien que ne relevant de la présente mission qu’à partir de l’exercice 2019 (programme 174), il est à noter le succès rencontré en 2018 par la prime à la conversion avec près de 300 000 demandes sur l’année écoulée. Ce dispositif, mis en place par l’État pour répondre aux objectifs de son Plan Climat, vise à renouveler le parc automobile ancien et polluant.
 
@@ -199,7 +195,6 @@ En matière de politique pour un environnement plus sain et plus sûr, le Plan b
 L’État a poursuivi en 2018 son action de préservation des sites remarquables et exceptionnels et de protection des espaces naturels terrestres et maritimes. Ainsi, la France a classé 7 nouveaux sites en 2018 et a pu faire inscrire son 44e bien au patrimoine mondial de l’UNESCO : il s’agit de la Chaîne des Puys - faille de Limagne. En matière de restauration des continuités écologiques, la politique du ministère s’est appuyée en 2018 sur la validation du plan d’action pour une politique apaisée de restauration de la continuité écologique des cours d’eau, la poursuite du troisième plan national d’action en faveur des milieux humides et la participation à la conférence des Parties de la Convention internationale Ramsar sur les zones humides à Dubaï, qui a vu 4 agglomérations françaises obtenir le label « Ville Ramsar ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Écologie, développement et mobilité durables Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 En 2018, le ministère a également mis l’accent sur la politique de l’eau. Ainsi, la première séquence des Assises de l’eau, du 27 avril au 25 mai, a abouti à 17 mesures pour relancer l’investissement dans les réseaux d’eau et d’assainissement. La seconde séquence de ces Assises, portant sur l’adaptation des territoires, des écosystèmes et des acteurs au changement climatique, a débuté en novembre et s’achèvera au printemps 2019. En outre, en 2018, les programmes d’actions régionaux « nitrates » ont été révisés sous l’égide des préfets, la feuille de route en matière de protection des captages d’eau potable a été validée et les systèmes d’assainissement de 252 agglomérations visés par une mise en demeure de la Commission européenne ont été mis aux normes. En termes de prévention des risques, l’année 2018 a été consacrée par le programme 181 à la poursuite de la mise en œuvre des plans de prévention des risques technologiques (PPRT). Ainsi, sur les 388 PPRT à réaliser, 380 ont été approuvés fin 2018. Au Cours de l’exercice écoulé, les services déconcentrés ont été fortement mobilités sur la finalisation des derniers PPRT et sur la mise en œuvre des PPRT approuvés pour permettre d’accélérer la mise en protection des personnes.
 
@@ -212,7 +207,6 @@ Enfin, en matière d’accompagnement des mutations sur le plan économique et s
 L’année 2018 est également la première année de portage des crédits de l’économie sociale et solidaire par le ministère (programme 159). Au-delà de la transition écologique, ces crédits visent à développer le secteur et les structures de l’économie sociale et solidaire et le déploiement des dispositifs locaux d’accompagnement (DLA). Cette première année sous l’égide du MTES s’est concrétisée par la présentation en novembre 2018 du Pacte de croissance de l’Économie Sociale et Solidaire. Fondé sur la vision et les engagements du programme présidentiel et enrichi des concertations avec les acteurs du secteur, il pose pour la première fois une stratégie globale de développement pour cette économie.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Écologie, développement et mobilité durables Mission 11 -->
 
 <!-- tableau id=p011-t152 pages=11 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -251,7 +245,6 @@ Dans le cadre du GPI Transition écologique, la mission Écologie, développemen
 - mettre en place, en application du plan climat, un nouveau fonds Qualité de l’air – mobilité durable, sur lequel elle a engagé 16 M€ en 2018, pour notamment accompagner les territoires dans la mise en œuvre de leur plan de protection de l’atmosphère.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Écologie, développement et mobilité durables Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -290,7 +283,6 @@ Dans le cadre du GPI Transition écologique, la mission Écologie, développemen
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Écologie, développement et mobilité durables Mission 13 -->
 
 ### DÉVELOPPEMENT DE LA COMPTABILITÉ ANALYTIQUE
 
@@ -305,7 +297,6 @@ Par ailleurs, le pôle ministériel a participé aux 1ers échanges organisés p
 Les référents ministériels, désignés au sein de la DAF, ont pour objectif sur les prochains mois de poursuivre cette démarche et ce dans le cadre de la nouvelle organisation de la DAF qui sera effective au 1er juillet 2019.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Écologie, développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -369,12 +360,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie, développement et mobilité durables Mission 15 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Écologie, développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -531,10 +520,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie, développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie, développement et mobilité durables Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -631,10 +618,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Écologie, développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 203 -->
 
 # Infrastructures et services de transports
 
@@ -651,7 +636,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Infrastructures et services de transports Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -672,7 +656,6 @@ Le Parlement a adopté le 27 juin 2018 la loi n°2018-515 pour un nouveau pacte 
 - l’arrêt du recrutement au statut : pour mettre en place progressivement un cadre social équitable entre les différents opérateurs, la date de l’arrêt du recrutement au statut est fixée, par la loi, au 1 er janvier 2020 ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Infrastructures et services de transports Programme n° 203 23 -->
 
 - l’objectif d’une trajectoire économique soutenable : la loi comporte plusieurs dispositions qui encadrent la détermination des redevances d’infrastructure, visant à assurer à SNCF Réseau un niveau de recettes qui couvre ses coûts tout en tenant compte de certains enjeux (ex : aménagement du territoire, pluriannualité). De plus, la « règle d’or », qui fixe les conditions d’investissement de SNCF Réseau, est renforcée afin d’empêcher la reconstitution d’une dette insoutenable. Par ailleurs, le Premier ministre a confirmé, le 25 mai 2018, la reprise des 35 Mds€ de la dette de la SNCF par l’État, en deux phases : 25 Mds€ en 2020 et 10 Mds€ en 2022. En contrepartie de cet engagement la SNCF s’est engagé sur un plan de performance rehaussé permettant à horizon 2026 de réduire de deux tiers son écart de compétitivité avec ses concurrents ;
 
@@ -691,7 +674,6 @@ Enfin, une attention renforcée sera apportée à la qualité de service offerte
 Concernant le réseau fluvial, Voies navigables de France a continué en 2018 à réaliser d’importants travaux pour régénérer le réseau (grâce notamment à un soutien accru de l’AFITF de 80 M€, contre 70 M€ en 2017) ou le moderniser afin d’améliorer la qualité de service. S’agissant du projet de canal Seine-Nord-Europe qui doit relier l’axe séquanien au réseau fluvial Nord Europe, le Gouvernement a inscrit, dans le projet de loi d’orientation des mobilités, l’objectif de sa réalisation en vue d’une mise en service sur la période 2023-2027. Ce projet de loi comprend également une disposition afin de permettre la transformation de la Société du canal Seine-Nord Europe (SCSNE) en établissement public local, les collectivités locales ayant alors la majorité dans son conseil de surveillance.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Infrastructures et services de transports Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Un travail de fond est d'ailleurs engagé avec les professionnels sur la mise en place d'une interprofession fluviale représentative de toutes les familles professionnelles concernées par le transport fluvial de marchandises et de passagers, afin d’accompagner le secteur dans ses transitions économiques, énergétiques, numériques et sociales.
 
@@ -718,7 +700,6 @@ Dans le domaine de la fiscalité portuaire, une disposition du projet de loi PAC
 [^1]: 1 Dossier de presse du CIMER 2018
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Infrastructures et services de transports Programme n° 203 25 -->
 
 Enfin, l’année 2018 a été marquée par la préparation des ports à une éventuelle sortie du Royaume-Uni de l’Union européenne sans accord de retrait. Une attention particulière a été portée sur les connexions entre l’Irlande et l’Europe continentale afin que les propositions de la Commission européenne prennent en compte les ports français.
 
@@ -747,7 +728,6 @@ A travers le volet mobilité des contrats de plan État-région, le développeme
 - améliorer l’accessibilité aux services dans les zones à l’écart des réseaux rapides.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Infrastructures et services de transports Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Dix opérations ou tranches d’opération ont été mises en service en 2018 concernant des réalisations d’aménagements routiers ou des créations de voies nouvelles. Par ailleurs, les travaux de construction de la rocade L2 à Marseille se sont achevés en 2018 dans le cadre du contrat de partenariat signé en 2013. Enfin, les sept sociétés autoroutières historiques participent à deux plans d’investissement :d’une part, le plan de relance autoroutier (PRA) d’un montant de 2,9 milliards d’euros, a été formalisé par avenants aux conventions de concession approuvés par décrets publiés le 23 août 2015. Il confie aux sociétés historiques la mise en œuvre de nouveaux investissements structurants, en contrepartie d'un allongement de la durée de leur concession.
 
@@ -770,7 +750,6 @@ Dans le domaine du transport ferroviaire de marchandises, des mesures structuran
 Dans le domaine du transport routier, la France, aux côtés de ses partenaires de l’Alliance du routier, a été particulièrement active dans le cadre des difficiles négociations sur le paquet mobilité afin de promouvoir un modèle visant à lutter contre la fraude et le dumping social. Après 18 mois de négociations, un accord a été trouvé début décembre au niveau du Conseil des ministres des transports. Ce compromis met en avant un alignement par le haut des droits sociaux des salariés du transport routier, améliore les conditions d’une concurrence plus équilibrée au sein du marché européen et renforce les moyens de contrôle.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Infrastructures et services de transports Programme n° 203 27 -->
 
 Face à des fraudes de plus en plus complexes et organisées, l’accent a été mis en 2018 sur le renforcement de l’efficience des contrôles s’agissant notamment des fraudes liées au cabotage, du travail dissimulé, des véhicules utilitaires légers (VUL), des véhicules de transport avec chauffeur (VTC) et des dispositifs anti-pollution.
 
@@ -793,7 +772,6 @@ Enfin, le paiement pour solde de la dette Dailly dans le cadre de la clôture du
 Dans le cadre de la mise en œuvre de la transition énergétique et la croissance verte, la révision de la Stratégie nationale bas carbone ainsi que de la Programmation pluriannuelle de l’énergie a été menée en 2018. En annexe de la programmation pluriannuelle de l’énergie figure la stratégie de développement de la mobilité propre, qui présente les orientations et actions prévues sur les périodes 2019-2023 et 2024-2028 dans le but de respecter les objectifs et engagements de la France en faveur de la lutte contre le réchauffement climatique et la diminution de la consommation énergétique. Cette stratégie s’inscrit dans le cadre de la préparation de la loi d’orientation des mobilités qui réformera en profondeur le cadre général des politiques de mobilité pour offrir à nos concitoyens des solutions de déplacement à la hauteur de leurs attentes et compatibles avec les impératifs environnementaux. Cette stratégie précise notamment des trajectoires d’évolution des parcs de véhicules, élément clé de la transition énergétique des transports.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Infrastructures et services de transports Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 D’importantes avancées ont été menées concernant le véhicule automatisé avec la présentation le 14 mai 2018 des orientations stratégiques pour l’action publique en faveur du développement des véhicules autonomes. Un appel à projets d’expérimentations de véhicules routiers autonomes, financé par le plan d’investissements d’avenir (PIA), a été lancé par l’Ademe. Il vise à participer au développement de méthodes de validation de la sécurité de ces véhicules, ainsi qu’à améliorer les connaissances sur les usages et l’acceptabilité de ceux-ci.
 
@@ -820,7 +798,6 @@ D’importantes avancées ont été menées concernant le véhicule automatisé 
 ### INDICATEUR 3.3 Contrôle des transports routiers
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -861,7 +838,6 @@ Source des données : système d’informations financières de la DGITM, maîtr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 1.2 Intérêt socio-économique des opérations
 
@@ -907,7 +883,6 @@ Le calcul de ce sous-indicateur repose sur le montant de l’investissement et s
 Il est à noter qu’à l’occasion du PAP 2019, une redéfinition du périmètre de cet indicateur a été mise en œuvre limitant les opérations à celles dont le montant est supérieur à 20 M€. Afin de conserver un périmètre constant de comparaison des réalisations, les valeurs médianes des réalisations 2016 et 2017 ont été recalculées et intégrées au tableau des valeurs dès le PAP 2019. Ainsi, la réalisation 2016 à 1,6 et la réalisation 2017 à 2,05 tiennent compte de ce seuil de 20 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 31 -->
 
 Dans cette logique, la réalisation 2018 tiendra également compte des opérations d’un montant supérieur à 20 M€ uniquement.
 
@@ -944,7 +919,6 @@ Quant à la deuxième opération portuaire renseignée dans le PAP 2018 et relat
 Ainsi, la mise en service de l’opération relative aux installations permanentes de contre-sens (IPCS) entre la Souterraine et le Palais a été phasée en deux temps : la section La Souterraine - Ambazac en décembre 2018 et Ambazac – Le Palais en février 2019. Elle sera donc intégrée au RAP 2019 tout comme l’opération de remise en service de la ligne Saintes-Royan qui avait été ajoutée lors de la rédaction du PAP 2019.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Concernant les réalisations effectives en 2018, trois opérations sont finalement concernées :
 
@@ -977,7 +951,6 @@ En effet, des premières affectations d’autorisations d’engagement (AE) ont 
 Comme pour les prévisions 2018 actualisées du PAP 2019, une opération (RN171-déviation de Bouvron) n’a pas été reprise car elle se situait en deçà du seuil de 20 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 33 -->
 
 ### OBJECTIF N° 2
 
@@ -1024,7 +997,6 @@ Commentaires techniques
 Indicateurs 2.2.1 État des structures de chaussées sur le réseau non concédé Champ : réseau routier national non concédé.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Sources des données : système d’information Image Qualité du Réseau National (IQRN) géré par le CEREMA (Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement) pour le réseau non concédé.
 
@@ -1047,7 +1019,6 @@ Jusqu’à la mise en œuvre de la réforme, la cible à atteindre était fixée
 Les arrêts de navigation sont saisis sur la base « Avis à la batellerie ».
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1074,7 +1045,6 @@ La surface de ponts considérée comme en « mauvais état » (ouvrages notés 3
 Ceci confirme les effets des efforts de mise en œuvre de programmes lourds de réhabilitation de certains ouvrages anciens ou affectés de pathologies particulières, couplés à un effort dans des programmes d’entretien spécialisé permettant de prévenir ce type de dégradations.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Indicateur 2.2.3 – État des voies du réseau ferré national
 
@@ -1115,7 +1085,6 @@ Commentaires techniques
 Sources des données : rapport annuel sur l’année 2017 (daté de juillet 2018) de la Commission des comptes des transports de la Nation (CCTN), dont l'élaboration repose notamment sur le Service de la donnée et des études statistiques (SDES) du Commissariat général au développement durable
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 37 -->
 
 (CGDD). Il est rappelé que le rapport de la CCTN portant sur l’année n est publié chaque année, au plus tôt à la fin du premier semestre de l’année n+1. Ainsi, le rapport de la commission des comptes des transports de la Nation de l’année 2018 sera publié à la fin du 1er semestre de l’année 2019. Ce rythme de recueils et d’élaboration des données statistiques conduit à retenir des chiffres provisoires à la date de publication du rapport annuel de performances (ici RAP 2018). Les chiffres définitifs (consolidés) sont fournis dans la mesure du possible avec le projet annuel de performances de l’année suivante (ici PAP 2020, à l’été 2019) et commentés dans le rapport annuel de performances de l’année suivante (ici RAP 2019). Les données commentées dans le RAP 2018 sont donc celles de 2017. Il est rappelé que les trafics aériens ont été exclus des transports intérieurs dans le calcul du premier sous-indicateur. Le ratio considéré est donc la part modale des transports collectifs dans l’ensemble des transports intérieurs terrestres de voyageurs.
 
@@ -1163,7 +1132,6 @@ Méthodologie – Les parts de marchés sont exprimées en pourcentage concréti
 La valeur de réalisation 2017 a évolué compte tenu d’une analyse de données tardives. Elle passe de 6,8 à 6,7.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 3.3 Contrôle des transports routiers
 
@@ -1199,7 +1167,6 @@ Du fait de ces évolutions, les parts modales évoluent en faveur du ferroviaire
 Pour l’année 2018, les réalisations sont encore des estimations dans l’attente de la publication du rapport annuel de la CCTN à paraître mi-2019. Elles seront impactées par les effets du mouvement social à la SNCF au printemps. Une amélioration de cet indicateur devrait intervenir en 2019 du fait du contre-coup de ce mouvement social.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 39 -->
 
 Pour le transport terrestre de marchandises (hors oléoduc), l’activité (exprimée en tonne-kilomètres) croît de 6 % en 2017 par rapport à 2016. Cette croissance est le fait des transports routier (+6,5 %) et ferroviaire (+2,7 %), le trafic fluvial diminuant (-1,8 %). Les parts modales sont ainsi sensiblement modifiées : le transport ferroviaire passe de 10 % (2016) à 9,6 % (2017) et le transport fluvial de 2,1 % (2016) à 1,9 % (2017).
 
@@ -1226,7 +1193,6 @@ En 2018, le nombre de véhicules en infraction atteint 19,5 %. Ce résultat est 
 Comme en 2017, ce résultat met en évidence le résultat de plusieurs campagnes de contrôles ciblés menées dans le courant de l’année 2018 et visant notamment la fraude aux dispositifs anti-pollution, le cabotage, les véhicules utilitaires légers (VTC). En outre, la poursuite de l’équipement des contrôleurs des transports terrestres en outils de contrôle performants, notamment du matériel de diagnostic numérique, permet de renforcer l’efficience des contrôles en bord de route.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1267,7 +1233,6 @@ Comme en 2017, ce résultat met en évidence le résultat de plusieurs campagnes
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 41 -->
 
 <!-- tableau id=p041-t256 pages=41 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -1304,7 +1269,6 @@ Comme en 2017, ce résultat met en évidence le résultat de plusieurs campagnes
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1355,7 +1319,6 @@ Comme en 2017, ce résultat met en évidence le résultat de plusieurs campagnes
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 43 -->
 
 <!-- tableau id=p043-t237 pages=43 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1393,7 +1356,6 @@ Comme en 2017, ce résultat met en évidence le résultat de plusieurs campagnes
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1438,7 +1400,6 @@ Comme en 2017, ce résultat met en évidence le résultat de plusieurs campagnes
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 45 -->
 
 <!-- tableau id=p045-t138 pages=45 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -1497,7 +1458,6 @@ Comme en 2017, ce résultat met en évidence le résultat de plusieurs campagnes
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1526,20 +1486,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 47 -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 47 -->
 
 [^3]: 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p048-t148 pages=48 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -1552,7 +1508,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 49 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1603,7 +1558,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Un amendement budgétaire au PLF 2018 voté par l’Assemblée nationale (n°II-12) est venu modifier les ressources du programme 203. Il a conduit à réduire de 18,1 M€ en AE/CP les crédits ouverts en LFI 2018 afin de gager spécifiquement les crédits supplémentaires ouverts sur le programme 205 « Affaires maritimes » pour couvrir le rétablissement de l’exonération des charges sociales supportées par les armateurs (-15 M€) et plus généralement gager l’ensemble des mesures nouvelles portées par le PLF 2018 (-3,1 M€).
 
@@ -1644,7 +1598,6 @@ La majorité des fonds de concours perçus par le programme 203 provient de l’
 - de projets relatifs à la création ou au développement de transports collectifs de personnes, y compris l’acquisition des matériels de transport ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 51 -->
 
 - des concours publics dus, au titre de l’État, au titulaire du contrat de partenariat pour la taxe poids lourds (TPL) dite écotaxe.
 
@@ -1677,7 +1630,6 @@ La réserve de précaution a été calculée selon les règles suivantes :
 - calcul spécifique pour la SCSP de VNF tenant compte de la part de masse salariale dans les dépenses de fonctionnement de l’établissement. La modulation a consisté à appliquer le taux réduit de mise en réserve (0,5 %) à la partie dépense de personnel de la SCSP. Ainsi le taux global de mise en réserve appliqué sur la SCSP VNF en 2018 a donc été d’environ 1,3 %.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Elle a été répartie en épargnant le dragage des grands ports maritimes (engagement gouvernemental du CIMER), les aides à la pince pour le transport combiné, les concours ferroviaires pour les TER et les TET et la compensation pour les opérateurs de fret qui sont des dépenses inéluctables (tarification avec visa conforme de l’ARAFER pour la compensation Fret) ainsi que quelques petites lignes (contrôle transport routier etc.).
 
@@ -1715,7 +1667,6 @@ La première version de la nouvelle application a été mise en production en ja
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 53 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -1753,7 +1704,6 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes. La redevance totale pour 2018 s’élève à 24,9 M€ TTC pour une prévision de 25 M€ TTC.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p054-t114 pages=54 lignes=AE|CP -->
 |  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
@@ -1787,7 +1737,6 @@ La section Est a été mise à disposition le 24 novembre 2016 pour une mise en 
 a) Les coûts d’investissement (coûts de conception et de construction de la L2 intégrant les coûts de maîtrise d’ouvrage, de maîtrise d’œuvre et d’acquisitions foncières) font l’objet d’un cofinancement entre la région Provence-Alpes-Côte d’Azur (27,5 %), le département des Bouches-du-Rhône (22,5 %), la métropole Aix-Marseille Provence (22,5 %) et l’État (27,5 %).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 55 -->
 
 Les paiements correspondants sont effectués: -i) en période de construction, par les collectivités territoriales qui versent l’intégralité de leur part (coûts +indexation) et par l’État pour le montant correspondant à la seule indexation de la part d’investissement lui revenant,
 
@@ -1821,7 +1770,6 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 Les écarts constatés entre les prévisions de dépense et l’exécution en 2018 sont la conséquence du retard constaté pour la mise à disposition de la L2 Nord (certaines dépenses envisagées en 2018 devront être reportées à 2019), de l’évolution favorable à l’État des indices permettant le calcul du montant indexé des concours publics, de la commande de prestations non comprises dans le prix du contrat de partenariat initial (dépenses d’investissement), et d’une estimation initiale des coûts de fonctionnement supérieure à ce qui a été constaté.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -1864,7 +1812,6 @@ Après revoyure (signature d’avenants aux contrats métropolitains en 2016 et 
 Concernant spécifiquement l’outre-mer, la loi du 28 février 2017 de programmation relative à l’égalité réelle outre-mer (EROM) institue les plans et les contrats de convergence comme instruments de sa mise en œuvre. Les plans constituent des outils de planification à long terme sur 10 à 20 ans, les contrats de convergence étant les outils de contractualisation et de programmation. Ceux-ci ont vocation à se substituer aux contrats État-région outre-mer (Guadeloupe, Martinique, Mayotte, La Réunion, Guyane) ainsi qu’aux contrats de développement (Saint-Pierre et Miquelon, Wallis et Futuna, Polynésie française). La Nouvelle-Calédonie qui a fait l’objet d’un référendum d’autodétermination le 04 novembre n’est pas concerné, à ce jour, par ce dispositif.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 57 -->
 
 Le Premier ministre a mandaté le 18 septembre 2018 les préfets des territoires pour élaborer la première génération de contrats de convergence pour la période 2019-2022 en concertation avec les collectivités territoriales et autres futurs signataires. Conformément à la loi EROM, les contrats de convergence seront proposés à la signature des établissements de coopération intercommunale, sans se substituer aux dispositifs contractuels type contrats de ville.
 
@@ -1887,7 +1834,6 @@ Les ressources totales de l’État, inscrites dans les contrats de plan 2015-20
 - Au titre des CPIER : Vallée de la Seine : 141,68 M€ -Fer : 51,36 M€ -Ports : 90,32 M€ Plan Rhône : 14,16 M€ -ports : 14,16 M€
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Dans le cadre de la mise en œuvre des contrats de plan État-régions et CPIER 2015-2020, les consommations exécutées en 2018, par mode, en autorisations d’engagement et crédits de paiement, au titre des CPER et CPIER sont les suivantes :
 
@@ -1921,7 +1867,6 @@ Pour les seuls crédits État, le taux d’exécution des CPER et CPIER 2015-202
 L’écart entre prévision et exécution correspond à la réserve de précaution appliquée sur la subvention pour charges de service public versée à Voies navigables de France (VNF) à hauteur de 3,2 M€ (soit 1,3 % du montant de SCSP prévue en LFI 2018).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 59 -->
 
 <!-- tableau id=p059-t161 pages=59 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1957,7 +1902,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1997,7 +1941,6 @@ Il convient par ailleurs de noter que pour l’action 01, la mesure de l’écar
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 61 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2058,7 +2001,6 @@ Les dix consommations de CP les plus élevées en investissement de l’année 2
 - A304 prolongement de l’A34 vers la Belgique (20,2 M€) ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - RN19 Déviation Port sur Saône (15,5 M€) ;
 
@@ -2099,7 +2041,6 @@ Les dépenses relatives à cette action sont issues des crédits votés en loi d
 321,2 M€ d’AE et 320 M€ de CP hors fonds de concours étaient prévus en loi de finances initiales. Les fonds de concours rattachés en 2018 à cette action 04 s’élèvent, pour leur part, à 474 M€ en AE et 482 M€ en CP versés par l’AFITF et 17,4 M€ en AE et 18,8 M€ en CP versés essentiellement par les collectivités territoriales. À ceci s’ajoute le versement de 12,7 M€ en AE/CP d’attributions de produits.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 63 -->
 
 La différence positive entre prévision et exécution s’explique principalement par les reports 2017 vers 2018 qui sont venus abonder les crédits de l’action 04 de 28 M€ en AE et 19,9 M€ en CP. S’agissant des crédits hors fonds de concours, 11 M€ ont permis de financer la condamnation de l’État dans le contentieux qui l’oppose à la société Axxes, société de télépéage, qui réclame des indemnités au titre du préjudice subi suite à l’abandon de l’Ecotaxe. Ces crédits ont été transférés sur l’action 47 pour exécution.
 
@@ -2150,7 +2091,6 @@ Le présent rapport annuel de performance s’appuie donc sur cette structure po
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Les opérations réalisées sur les fonds de concours AFITF (sous-action 04-01) ont notamment concerné pour 464,6 M€ d’AE et 477,8 M€ de CP :
 
@@ -2235,7 +2175,6 @@ Le présent rapport annuel de performance s’appuie donc sur cette structure po
 - les aménagements pour la sécurité des agents (sécurisation des accès aux équipements dynamiques d'exploitation, pré-séquençage de signalisation temporaire, installation d'ITPC à ouverture rapide)
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 65 -->
 
 #### Gestion de trafic et équipements dynamiques (21,96 M€ AE/24,65 M€ CP) :
 
@@ -2289,7 +2228,6 @@ Le présent rapport annuel de performance s’appuie donc sur cette structure po
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p066-t151 pages=66 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -2332,7 +2270,6 @@ La dépense globale de l’action est supérieure à la LFI, en raison, d’une 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 67 -->
 
 Cette ligne comprend principalement les prestations de conseils juridiques et d’études payés en 2018 pour le projet Perpignan-Figueras (0,3 M€ en AE et 1,1 M€ en CP) et 0,5 M€ de CP d’études pour l’électrification de la ligne Paris-Troyes. Le montant négatif d’AE résulte sous Chorus d’un montant plus important de retraits d’engagement juridiques que d’engagement d’AE nouvelles.
 
@@ -2375,7 +2312,6 @@ Les fonds de concours prévus en PLF 2018 sont ceux présentés par erreur en d�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Infrastructures ferroviaires (41-01)
 
@@ -2422,7 +2358,6 @@ Les crédits de l’action 41 permettent également de financer la part françai
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 69 -->
 
 Le grand plan d’investissement comporte une action relative à la rénovation du réseau ferré national : elle s’inscrit pleinement dans la perspective du contrat de performance signé entre l’État et SNCF Réseau et qui vise notamment à garantir un haut niveau de sécurité des personnes et des biens sur le réseau à travers, notamment, une consolidation de l’effort de maintenance.
 
@@ -2464,7 +2399,6 @@ Le reste des dépenses de fonctionnement (0,6 M€ de CP) correspond essentielle
 Les dépenses d’investissement se répartissent entre les travaux de réouverture expérimentale du tunnel du Rove (PACA) pour un montant de 45 k€ de CP et ceux pour l’entretien du domaine public fluvial en Bourgogne pour un montant de 59 k€ d’AE et 20 k€ de CP.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### DEPENSES D’INTERVENTION
 
@@ -2516,7 +2450,6 @@ Les dépenses relatives à cette action concernent :
 Les fonds de concours rattachés en 2018 pour cette action 43 s’élèvent à 32,35 M€ en AE et 41 M€ en CP versés par l’AFITF et 3,6 M€ en AE et 1,8 M€ en CP versés par les collectivités territoriales.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 71 -->
 
 L’écart entre prévision et réalisation se justifie de deux manières :
 
@@ -2572,7 +2505,6 @@ En LFI 2018, outre une augmentation de 19 M€ par rapport à la LFI 2017, ce po
 [^4]: 4 Ces montants tiennent compte de la compensation de la taxe sur salaire pour les ports d’estuaire.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - des projets de développement des GPM menés principalement dans le cadre des CPER, CPIER et de la relance portuaire lancée en 2013. Les principales dépenses concernées sont les suivantes :
 
@@ -2615,7 +2547,6 @@ S’agissant des crédits d’intervention, 1,6 M€ ont par ailleurs été vers
 Ce protocole d’accord, pris en application de la convention collective nationale « ports et manutention » signé le 14 novembre 2013, contractualise le versement d’une contribution forfaitaire de l’État au compartiment « manutention » du dispositif commun de branche, de 5 M€ par an pendant 10 ans.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 73 -->
 
 <!-- tableau id=p073-t151 pages=73 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -2666,7 +2597,6 @@ L’écart entre prévision et exécution en 2018 concerne principalement les in
 - en CP, 39,3 M€ de reports 2017 sont venus porter le montant global de fonds de concours disponibles à 224,5 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p074-t140 pages=74 -->
 - **Titre** : Les consommations de l’action 44 par sous-action se présentent de la manière suivante :
@@ -2699,7 +2629,6 @@ La subvention annuelle versée à la SNCF au titre de la compensation des tarifs
 4,7 M€ étaient prévus en LFI 2018 afin de compenser à la région Grand Est, au titre de l’année 2018, les charges résultant de la recomposition des services régionaux de voyageurs suite à la mise en service de la seconde phase de la LGV Est Européenne le 3 juillet 2016. Ces crédits ont été transférés au programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements » par décret n°2018-724 du 3 août 2018 portant transfert de crédits pour versement à la Région Grand Est. Ainsi, la sous-action 44-04 du programme 203 affiche une exécution nulle pour 2018. En LFI 2019, ces crédits ont été transférés en base au programme 119.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 75 -->
 
 <!-- tableau id=p075-t164 pages=75 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -2754,7 +2683,6 @@ Les écarts entre prévision et exécution sur cette action 45 sont dus principa
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Infrastructure de transport combiné (45-01)
 
@@ -2799,7 +2727,6 @@ Un montant de 96 k€ d’AE a été engagé pour des études et du conseil néc
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 77 -->
 
 <!-- tableau id=p077-t162 pages=77 -->
 - **Titre** : ACTION N° 47 Fonctions support
@@ -2841,7 +2768,6 @@ Les dépenses de fonctionnement réalisées sur cette sous-action (5,1 M€) ont
 - le développement des systèmes et services de transport, qui contribuent en particulier à améliorer la connaissance du secteur et de son évolution (comportements de mobilité, sécurité et sûreté, impacts environnementaux, accessibilité, information multimodale, billettique).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ces études ont été conduites pour partie avec les organismes du réseau scientifique et technique, notamment le Cerema et les services techniques centraux dépendant de la direction générale, mais ont également été confiées à des organismes extérieurs.
 
@@ -2879,7 +2805,6 @@ De même, les principales dépenses d’investissement ont porté sur des systè
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2930,7 +2855,6 @@ En 2018, aucun crédit AFITF n’était prévu, la sous-action 01 a toutefois b�
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Soutien au contrôle routier (50-02)
 
@@ -2971,7 +2895,6 @@ Les opérations d'investissement d’aménagement des aires de contrôle, en tan
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 81 -->
 
 <!-- tableau id=p081-t151 pages=81 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3023,7 +2946,6 @@ Les 0,6 M€ de crédits de fonctionnement correspondent principalement à diver
 6,8 M€ de crédits d’investissement ont permis le financement de travaux d’infrastructures des passages à niveaux routiers/ ferroviaires sur le réseau routier national réalisés sous maîtrise d’ouvrage de l’État dans le cadre du programme national de sécurisation des passages à niveaux. Les dépenses les plus significatives correspondent à des travaux effectués sur un passage à niveau à Salzuit (Auvergne-Rhône-Alpes) pour 2,4 M€, à Autheuil (région Centre-Val-de-Loire) pour 2,2 M€ et à Herrère (Nouvelle-Aquitaine) pour 1,6 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En 2018, 26,7 M€ de crédits d’intervention ont été consacrés à des programmes de sécurité ferroviaire : sécurisation de tunnels ferroviaires (19,5 M€ de CP) et de passages à niveau (18 M€ d’AE et 7,2 M€ de CP).
 
@@ -3070,7 +2992,6 @@ L’action 52 permet de financer, sur crédits votés en loi de finances, l’en
 L’écart entre prévision et exécution provient d’une sous-exécution sur les infrastructures aéroportuaires liée à un report d’un certain nombre d’opérations d’investissement initialement prévues en 2018.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 83 -->
 
 <!-- tableau id=p083-t140 pages=83 -->
 - **Titre** : Les consommations de l’action 52 par sous-action se présentent de la manière suivante :
@@ -3105,7 +3026,6 @@ Dans le cadre des Assises nationales du Transport aérien, la ministre chargée 
 Cet engagement a notamment été rendu possible grâce à un redéploiement de 2,4 M€ d'AE libérées lors du renouvellement du dispositif de financement des liaisons intérieures à la Guyane, qui n'a nécessité que 5,8 M€ pour 4 ans.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p084-t151 pages=84 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -3134,7 +3054,6 @@ Cet engagement a notamment été rendu possible grâce à un redéploiement de 2
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 Infrastructures et services de transports OPÉRATEURS Programme n° 203 85 -->
 
 ## OPÉRATEURS
 
@@ -3164,7 +3083,6 @@ Seule la subvention pour charges de service public versée à Voies navigables d
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2018 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -3203,7 +3121,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -78 -76
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 Infrastructures et services de transports OPÉRATEURS Programme n° 203 87 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3256,7 +3173,6 @@ L’écart concernant les dépenses de fonctionnement est principalement dû à 
 L’écart concernant les recettes, plus importantes que ce qui avait été prévu dans le budget initial, tient à la poursuite d’une forte demande de licences de conducteurs, l’obligation de détenir une licence européenne s’appliquant à partir de mai 2018
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3320,7 +3236,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 3 147
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 Infrastructures et services de transports OPÉRATEURS Programme n° 203 89 -->
 
 Le compte financier 2018 apparaît en bénéfice, alors que le budget initial prévoyait un déficit. Cela tient à l’enregistrement de recettes au-delà du plafond prévu par la loi de finances pour 2018. Ces recettes feront l’objet d’une restitution au budget général en 2019.
 
@@ -3375,7 +3290,6 @@ Le compte financier 2018 apparaît en bénéfice, alors que le budget initial pr
 La sous-exécution en 2018 des emplois de l’EPSF tient à des vacances de postes et à l’existence de délais dans les recrutements au cours de l’année.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2018 -->
 
 ### AFITF - Agence de financement des infrastructures de transport de France
 
@@ -3418,7 +3332,6 @@ L’AFITF, établissement public national à caractère administratif placé sou
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2018 Infrastructures et services de transports OPÉRATEURS Programme n° 203 91 -->
 
 <!-- tableau id=p091-t131 pages=91 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3476,7 +3389,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p092-t176 pages=92 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3531,7 +3443,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 326 911 341 240
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 Infrastructures et services de transports OPÉRATEURS Programme n° 203 93 -->
 
 <!-- tableau id=p093-t126 pages=93 -->
 - **Unité** : (en milliers d’euros)
@@ -3577,7 +3488,6 @@ Les recettes fiscales affectées se sont établies à 566 M€ auxquelles il fau
 Le budget initial pour 2018 avait été adopté dans l’attente des annonces du Premier ministre sur le calendrier du Grand Paris Express, qui ont eu lieu le 22 février 2018. Deux budgets rectificatifs ont donc été adoptés au cours du premier trimestre pour ouvrir les autorisations budgétaires nécessaires pour poursuivre la réalisation de ce projet dans son nouveau phasage.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -3638,7 +3548,6 @@ La Société du Grand Paris contribue financièrement à des projets qui ne sont
 Pour 2018, le budget initial d’intervention de la SGP était fixé à 551 millions d’euros. Il a été exécuté à hauteur de 534 millions d’euros (soit –17 M€).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2018 Infrastructures et services de transports OPÉRATEURS Programme n° 203 95 -->
 
 ### Les produits
 
@@ -3695,7 +3604,6 @@ L’année 2018 a été marquée par les annonces du Premier ministre du 22 fév
 - Réalisation de la ligne 16 entre le Bourget RER et Clichy-Montfermeil, le prolongement jusqu’à Noisy-Champs étant ensuite réalisé au plus tard pour 2030.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2018 -->
 
 Pour les autres lignes, les échéances suivantes ont été retenues :
 
@@ -3750,7 +3658,6 @@ Les dépenses de personnel se sont élevées en 2018 à 29 M€, en retrait par 
 Les dépenses de fonctionnement ont représenté 330 M€, soit une augmentation de +96 M€ par rapport au budget initial, ce qui traduit le rehaussement des dépenses par le biais des deux budgets rectificatifs adoptés en début d’année suite aux annonces du Premier ministre. Ces dépenses sont portées par les lignes 15 Sud, 14 Sud et par les dépenses non répartissables (systèmes d’information, loyers, fournitures, etc.).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 Infrastructures et services de transports OPÉRATEURS Programme n° 203 97 -->
 
 Les dépenses d’intervention correspondent à la contribution de la SGP au financement du plan de mobilisation pour les transports (dont font partie EOLE et le prolongement de la ligne 14 au Nord), à l’adaptation des réseaux existants et à d’autres projets connexes et sont globalement en ligne avec les prévisions du budget initial.
 
@@ -3792,7 +3699,6 @@ Les dépenses d’investissement ont été exécutées en forte augmentation par
 En 2018, le solde budgétaire de la SGP s’est établi en déficit de 2,1 Md€. Comme en 2017, la SGP a recouru à l’emprunt pour répondre à son besoin de financement et a mis en place un programme de financement à court terme (NeuCP) et à long terme (EMTN). La SGP a ainsi contracté 2,4 Md€ de nouveaux emprunts en 2018 et réalisé sa première émission obligataire verte sur les marchés financiers internationaux en octobre pour un montant de 1.75 milliard € à 10 ans.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p098-t149 pages=98 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3839,7 +3745,6 @@ Voies navigables de France a bénéficié d'un financement de l’Agence de fina
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2018 Infrastructures et services de transports OPÉRATEURS Programme n° 203 99 -->
 
 L’État a versé 248 M€ de subvention pour charges de service public (SCSP) à VNF sur l’exercice 2018, correspondant à 251 M€ inscrits en loi de finances initiale (LFI) déduction faite de la réserve de précaution.
 
@@ -3892,7 +3797,6 @@ Concernant le tableau de financement abrégé:
 Comme en 2017, le traitement comptable du partenariat public-privé sur les barrages de l'Aisne et de la Meuse (PPP BAM) a un impact comptable significatif.  En 2018, suite aux mises en services des immobilisations de nouveaux barrages, ce sont 53 M€ qui ont été inscrits en dettes nouvelles.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3941,7 +3845,6 @@ Enfin, les dépenses de « Fonctionnement de l'EPA » regroupent les dépenses d
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2018 Infrastructures et services de transports OPÉRATEURS Programme n° 203 101 -->
 
 <!-- tableau id=p101-t126 pages=101 -->
 - **Unité** : (en milliers d’euros)
@@ -3984,7 +3887,6 @@ L'exécution 2018 est marquée par des taux d'exécution des dépenses élevés,
 Le solde budgétaire de VNF pour l’année 2018 s’est établi à -34,9 M€ et s'explique principalement par, d'une part, le reversement de 20 M€ à l'Union européenne au titre du solde de la convention 2007-2013 de financement du projet Seine-Escaut, et, d'autre part, par les dépenses ouvertes en budget rectificatif n°1 pour faire face aux crues de février 2018 précitées.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p102-t151 pages=102 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4037,7 +3939,6 @@ Le solde budgétaire de VNF pour l’année 2018 s’est établi à -34,9 M€ e
 VNF bénéficiait d’une autorisation au titre de son plafond d’emplois de 4 360 ETPT pour l’ensemble de l’année 2018 (le plafond d’emplois de 4373 ETPT affiché pour le budget initial était commun à VNF et à la Société du Canal Seine-Nord Europe). L'exécution est de 4 340 ETPT. Le schéma d’emplois a été exécuté conformément à la loi de finances pour 2018 (-98 ETP).
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 205 -->
 
 # Affaires maritimes
 
@@ -4054,7 +3955,6 @@ VNF bénéficiait d’une autorisation au titre de son plafond d’emplois de 4 
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Affaires maritimes Programme n° 205 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4083,7 +3983,6 @@ Concernant, la promotion de la flotte de commerce et de l’emploi maritime (obj
 - Le nombre d’emplois directs dans le secteur maritime est en légère baisse en 2018, dans un contexte de conjoncture toujours difficile dans les secteurs de l’offshore et du transport de passagers. La baisse du taux des actifs maritimes (actifs demeurant durablement dans le secteur maritime plus de trois ans) est toutefois corrélée au niveau de diplôme obtenu.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Affaires maritimes Programme n° 205 105 -->
 
 - Un travail important a été mené et doit se poursuivre pour simplifier et moderniser les procédures encadrant la profession, notamment par le développement de portails informatiques et de télé-procédures, et par la réduction des charges administratives.
 
@@ -4118,7 +4017,6 @@ INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime e
 ### INDICATEUR 3.1 Taux d’infractions constatées à la pêche
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4171,7 +4069,6 @@ Les données 2017 et 2018 incluent les pollutions observées en métropole et da
 Source des données : statistiques des centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 107 -->
 
 ### INDICATEUR 1.3 Contrôle des navires
 
@@ -4210,7 +4107,6 @@ Il est à noter que les images issues du système de surveillance par satellite 
 Les contrôles au titre de l’État du port ont permis d’atteindre les objectifs fixés pour 2018 (indicateur 1.3). La réalisation de ces objectifs impose de maintenir un effectif suffisant dans les centres de sécurité des navires, car les inspecteurs effectuent aussi les contrôles résultant de leurs obligations nationales et internationales au titre de l’État du pavillon français et des nouvelles attributions conférées par la réglementation internationale (code ISM et code ISPS sur la gestion de la sécurité et la sûreté des navires, certification sociale des navires, contrôles du taux de soufre dans les combustibles marins). Le taux de contrôle des navires étrangers à inspection obligatoire au regard du ciblage communautaire pour l’année 2017 atteint 97,94 %.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -4256,7 +4152,6 @@ La jauge retenue est la jauge des navires de transport maritimes. Celle des navi
 Sources des données : Direction des affaires maritimes,
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 109 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4298,7 +4193,6 @@ Par « infraction », il faut entendre un procès-verbal d’infraction, un mêm
 Source des données : Direction des Affaires maritimes (DAM), bilans mensuels d’activité et rapports de patrouille des unités du dispositif de contrôle et de surveillance (DCS)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4317,7 +4211,6 @@ Sur les contrôles de filière et commercialisation (criées, poissonneries, etc
 En matière de contrôle des pêches professionnelles, près de la moitié du total des contrôles en mer, et deux tiers des contrôles au débarquement ont été réalisés par les unités des affaires maritimes. Cette proportion tend à augmenter d’année en année, en raison du recentrage des autres administrations sur leur cœur de métier.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 111 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4370,7 +4263,6 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4415,7 +4307,6 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 113 -->
 
 <!-- tableau id=p113-t237 pages=113 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4451,7 +4342,6 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4500,7 +4390,6 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 115 -->
 
 <!-- tableau id=p115-t151 pages=115 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4519,7 +4408,6 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -4545,7 +4433,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 117 -->
 
 <!-- tableau id=p117-t160 pages=117 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -4558,7 +4445,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4604,7 +4490,6 @@ Entre le projet de loi de finances et la loi de finances initiale 2018, un amend
 - Amendement N° II-12 de l’Assemblée Nationale du 20 novembre 2017 de +18 117 455€ en AE et CP : * d’une part pour majorer les crédits du programme de +18 500 000€ afin de tirer les conséquences de la suppression de l’article 53 du PLF 2018, nécessitant par ailleurs un redéploiement au sein du programme de 500 000€ au bénéfice de l’action 3 pour consolider la budgétisation à +19 000 000€. * d’autre part, en minorant de -382 545€ pour gager par des économies complémentaires toutes les dépenses nouvelles ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 119 -->
 
 - Un second amendement a modifié la répartition des crédits au sein de programme. Il s’agit de l’amendement N° 330 de l’Assemblée Nationale du 13 décembre 2017, destiné à l’inscription d’une dotation supplémentaire de 2 000 000€ sur l’action en faveur de la société nationale de sauvetage en mer (SNSM). Le redéploiement s’est effectué à partir de l’action 3, le montant de l’extension du dispositif d’aide à la flotte de commerce ayant été réévalué à la baisse de 19 à 17 M€ en fin d’année 2017.
 
@@ -4637,7 +4522,6 @@ Pour les attributions de produits (2 969 369€ en AE=CP) :
 - FDC 623 (Fonds de concours phares et balises en outre-mer) : 243 729€ - FDC 626 (Fonds de concours phares et balises en métropole) : 2 369 020€ - FDC 702 (Produits de cessions de biens immobiliers) : 342 664€ - FDC 763 (Recettes provenant de la vente d'ouvrages et de publications édités par le ministère chargé de la mer et de la rémunération de prestations intellectuelles et d'études informatiques) : 13 956€
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p120-t151 pages=120 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4682,7 +4566,6 @@ Les crédits de transfert (titre 6) ont été à destination de :
 - l’Agence de service et de paiement (ASP) d’une part au titre de la sous-action ASP n° 07 relative à la formation continue et à la promotion sociale des marins à hauteur de 150 000€ en AE et en CP (action 2) ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 121 -->
 
 <!-- tableau id=p121-t161 pages=121 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4718,7 +4601,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4729,7 +4611,6 @@ L’abaissement du taux de mise en réserve sur les crédits hors masse salarial
 Sur le total des restes-à-payer à fin 2018 (R6), évalué à environ 14,5 M€, la couverture en CP est estimée en 2019 est de 85 % (P5).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 123 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4770,7 +4651,6 @@ Le budget relevant de l’administration centrale portant les programmes techniq
 Dans le cadre de leurs missions de contrôle des navires français (« État du pavillon ») et étrangers (« État du port »), les 16 centres de sécurité des navires (CSN) ont mobilisé 0,76 M€ en AE et 0,77 M€ en CP pour leur fonctionnement. Les principaux postes de dépenses ont concerné les frais liés aux missions et à la logistique, les loyers, l’entretien et la gestion du patrimoine immobilier. Les autres dépenses correspondent à l’achat de matériels informatiques et à l’acquisition de documentation technique.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Des dépenses ont également été réalisées en administration centrale (0,25 M€ en AE et 0,25 M€ en CP) pour des marchés publics d’analyse des prélèvements des combustibles marins et des eaux de ballast, à la cotisation au Memorandum of Understanding de l’Océan Indien, ainsi que l’exploitation et la poursuite du développement du système d’information GINA qui centralise les informations de contrôle des navires.
 
@@ -4804,7 +4684,6 @@ Concernant l’armement des phares et balises (3,78 M€ AE, 1,90 M€ CP)la con
 Les services déconcentrés ont réalisé (0,88 M€ en AE et 0,89 M€ en CP) des réparations de locaux techniques (ateliers de réparation des établissements de signalisation maritime) pouvant être immobilisés (par exemple : optique et certaines peintures de phares), et ont également acquis des véhicules utilitaires (fourgons, remorques, véhicules de déplacement).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 125 -->
 
 <!-- tableau id=p125-t151 pages=125 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4852,7 +4731,6 @@ La subvention pour charges de service public (18,07 M€ en AE = CP) a été ver
 21 852€ en AE et en CP ont été imputés par erreur sur cette catégorie 32, et correspondent à la compensation versée à l’ENSM par l’État pour les frais engendrés par la mutualisation de moyens de l’unité des concours et examens maritimes (UCEM) sur le site nantais de l’école.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Gens de mer (0,85 M€ en AE et 1,03 M€ en CP)
 
@@ -4894,7 +4772,6 @@ Ces transferts ont concerné :
 - La convention d’assistance avec le centre hospitalier de Toulouse dont les médecins apportent une expertise à distance par radio lors de difficultés rencontrées sur un navire en mer (0,07 M€ en AE et CP) - Les subventions à divers organismes et associations du monde maritime (0,06€ en AE et en CP)
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 127 -->
 
 - La convention de financement du service social maritime (0,04 M€ en AE et en CP)
 
@@ -4937,7 +4814,6 @@ Les compensations des exonérations de charges sociales des armateurs de la flot
 - Pour le régime non-ENIM (allocation familiales et risque chômage), les dépenses correspondent d’une part à un versement de 16,79 M€ en AE et CP à l’agence centrale des organismes de sécurité sociale (ACOSS) pour les allocations familiales (Catégorie 64), et d’autres part à un versement de 17,59 M€ en AE et CP à l’UNEDIC pour le risque chômage.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p128-t162 pages=128 -->
 - **Titre** : ACTION N° 04 Action interministérielle de la mer
@@ -4978,7 +4854,6 @@ Dans les services déconcentrés (0,42 M€ AE, 0,43 M€ CP), les crédits ont 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 129 -->
 
 ### Dispositif de contrôle et de surveillance (1,61 M€ en AE et 3,56 M€ en CP)
 
@@ -5012,7 +4887,6 @@ Les dépenses ont concerné Polmar-Terre (0,17 M€ en AE et en CP pour la subve
 La différence entre la budgétisation et l’exécution de l’action soutien provient, pour l’essentiel, du fait qu’un certain nombre de dépenses budgétées sur les activités métier (centres régionaux opérationnels de surveillance et de sauvetage, centres de sécurité des navires, gens de mer, etc.) ont été imputées sur l’action transversale de soutien, notamment lors de factures globales mutualisées (télécommunication, eau, chauffage, etc.) pour lesquelles il n’est pas toujours possible d’appliquer une clé de répartition entre les activités.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5053,7 +4927,6 @@ Les investissements réalisés sur l’action soutien au programme concernent pr
 Ces dépenses ont principalement concerné la contribution au financement d’une étude portant sur le gaz à effet de serre avec l’organisation maritime internationale (OMI), le paiement de l’organisation des assises de l’économie maritime de 2018, et également des participations à des salons d’exposition.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 131 -->
 
 <!-- tableau id=p131-t162 pages=131 -->
 - **Titre** : ACTION N° 06 Gestion durable des Pêches et de l'Aquaculture
@@ -5085,7 +4958,6 @@ Les crédits imputés sur l’action 6 du programme relèvent donc soit d’erre
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Affaires maritimes Programme n° 205 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -5117,7 +4989,6 @@ La subvention pour charges de service public prévue pour l’ENSM en loi de fin
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Affaires maritimes Programme n° 205 133 -->
 
 <!-- tableau id=p133-t138 pages=133 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5140,7 +5011,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -2 -8
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Affaires maritimes Programme n° 205 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5184,7 +5054,6 @@ L’école a enfin engagé en 2017 son second contrat d’objectif et de perform
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Affaires maritimes Programme n° 205 135 -->
 
 <!-- tableau id=p135-t138 pages=135 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5241,7 +5110,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Affaires maritimes Programme n° 205 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p136-t174 pages=136 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5300,7 +5168,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 553
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Affaires maritimes Programme n° 205 137 -->
 
 <!-- tableau id=p137-t126 pages=137 -->
 - **Unité** : (en milliers d’euros)
@@ -5340,7 +5207,6 @@ Il résulte de cette situation, encore en 2018, une sous-consommation du plafond
 La priorité de l’établissement sera donc de parvenir en 2019 à la stabilisation et au renforcement des fonctions support, et à l’amélioration des équipes pédagogiques.
 
 <!-- p. 139 -->
-<!-- entete-page: PROGRAMME 113 -->
 
 # Paysages, eau et biodiversité
 
@@ -5357,7 +5223,6 @@ La priorité de l’établissement sera donc de parvenir en 2019 à la stabilisa
 <!-- /sommaire -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Paysages, eau et biodiversité Programme n° 113 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5384,7 +5249,6 @@ Les actions mises en œuvre obéissent à trois priorités :
 Les actions de préservation, de gestion ou de valorisation des sites et paysages remarquables et exceptionnels du patrimoine français constituent un levier majeur pour garantir l’attractivité du territoire français. Elles font l’objet d’une reconnaissance au niveau national et international par des inscriptions au patrimoine mondial de l’Humanité.  Ainsi, en juillet 2018, la Chaîne des Puys Faille de Limagne a été inscrite sur la Liste du patrimoine mondial de l’UNESCO, constituant ainsi l’aboutissement d’un projet de territoire porté depuis 11 ans par le Conseil départemental du Puy-de-Dôme. Il s’agit du 44ᵉ bien inscrit pour la France, et du 4ᵉ bien naturel après le Golfe de Porto, les Lagons de Nouvelle-Calédonie et les Pitons, cirques et remparts de l’île de la Réunion. Au 31 décembre 2018, la France compte 4 794 sites inscrits portant sur une superficie d’environ 1 683 000 hectares et 2691 sites classés portant sur une superficie de 1 133 780 hectares. 7 nouveaux sites ont été classés en 2018 pour une superficie totale de 17 300 hectares. Ces sites recouvrent des réalités très diverses, la protection intéressant aussi bien des éléments isolés (arbres, rochers, lacs, cascades…) que des espaces ou ensembles paysagers, naturels ou façonnés par l’homme, pouvant atteindre de vastes dimensions. Les Opérations Grands Sites (OGS) constituent un outil de réhabilitation de sites classés particulièrement prestigieux, par conséquent menacés par la surfréquentation et souvent dégradés. Au 31 décembre 2018, la France compte une soixantaine d’OGS dont 18 sites reconnus par un label Grand Site de France. Au titre de l’année 2018, un nouveau label a été attribué et 5 labels ont été renouvelés.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Paysages, eau et biodiversité Programme n° 113 141 -->
 
 Par ailleurs, outre les sites et paysages remarquables exceptionnels, les actions de préservation, de gestion ou d’aménagement des paysages du quotidien jouent un rôle majeur dans l’épanouissement de chacun et le vivre ensemble. En 2018, le club Plans de paysage a accueilli 15 nouveaux membres, lauréats de l’édition 2018 de l’appel à projets Plans de paysage. Ce club qui regroupe désormais 92 membres a pour vocation de créer une dynamique de réseau et de faire émerger des démarches opérationnelles qui prouvent que le changement n’est pas un processus subi mais que chaque collectivité peut, tout au contraire, relever par l’approche paysagère, avec l’aide du réseau, le défi des transitions. En outre, la mise en œuvre de la réforme de la publicité que l’État accompagne contribue à la qualité du cadre de vie.
 
@@ -5407,7 +5271,6 @@ De même, le programme apporte un soutien aux 51 parcs naturels régionaux (PNR)
 La France s’est également donnée pour objectif de constituer une trame verte et bleue (TVB), outil d’aménagement du territoire permettant de créer des continuités territoriales pour faciliter la migration naturelle des espèces. Le déploiement de la TVB a fortement progressé sur le territoire national : les régions ont finalisé la procédure d’adoption de leur Schéma régional de cohérence écologique (SRCE) et sont désormais engagées dans sa mise en œuvre pour limiter la fragmentation des espaces naturels (restauration des milieux dégradés, amélioration de la transparence écologique des infrastructures de transport, implantation de nouvelles infrastructures agro-écologiques…).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Paysages, eau et biodiversité Programme n° 113 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 En Corse et dans les départements d’outre-mer, la prise en compte des enjeux de la TVB progresse également : le plan d’aménagement et de développement durable de Corse (PADDUC), valant SRCE, est désormais adopté ; la Guyane a intégré un chapitre individualisé valant SRCE lors de la révision du schéma d’aménagement régional (SAR) qui sera prochainement adopté par décret en Conseil d’État, et les SAR de Martinique et Mayotte sont respectivement en cours de révision et d’élaboration pour intégrer les enjeux de la TVB.
 
@@ -5430,7 +5293,6 @@ Dans ce contexte, l’approfondissement des connaissances scientifiques relative
 Concernant le littoral, la priorité porte sur la mise en œuvre de la stratégie nationale de gestion intégrée du trait de côte dans le cadre des travaux du comité national de suivi mis en place par la Ministre le 22 janvier 2015, avec une feuille de route établie sur quatre actions prioritaires finalisée à la fin 2015 dans le cadre de la COP 21.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Paysages, eau et biodiversité Programme n° 113 143 -->
 
 Afin de préserver les ressources naturelles, la coordination des différents services en charge de missions de police de l’environnement est nécessaire. Cette coordination des différents services de l’État (préfectures et DREAL, DDT) et des établissements publics concernés (AFB, ONCFS notamment) par l’activité de contrôle est réalisée au moyen des Missions inter-services de l’eau et de la nature (MISEN).
 
@@ -5449,7 +5311,6 @@ Un premier volet des assises de l’eau a porté sur la gestion patrimoniale des
 En matière de gestion des ressources minérales non énergétiques, les substances de mines et les substances de carrières relèvent de stratégies différenciées. A terre, la réforme des schémas des carrières destinée à mieux prendre en compte la gestion durable des granulats, des matériaux et des substances de carrières à l’échelle régionale, est désormais pleinement engagée, suite à la parution au second semestre 2017 de l’instruction du Gouvernement relative à la mise en œuvre de ces schémas. En mer, les préfets maritimes élaborent des documents d’orientation pour une gestion durable des granulats marins au niveau de chacune des façades maritimes. Les projets de documents stratégiques de façade feront l’objet d’une consultation en vue d’être adoptés courant 2019. Ils seront suivis de l’élaboration d’un plan d’action et d’un dispositif de suivi d’ici 2021.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Paysages, eau et biodiversité Programme n° 113 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Concernant les substances de mines, différentes actions ont été demandées par le MTES au BRGM afin d’accroître les compétences françaises en matière d’intelligence économique pour permettre à termes d’assurer la sécurisation de l’approvisionnement de la France et des territoires d’outre-mer en ressources minérales.
 
@@ -5468,7 +5329,6 @@ Enfin, la protection des grands carnivores tels le loup et l’ours, doit être 
 La politique de protection de la biodiversité repose également sur la lutte contre les espèces exotiques envahissantes (EEE), dont la présence menace les écosystèmes en entrant en compétition avec les espèces indigènes et dont les conséquences sont particulièrement néfastes en outre-mer. Plusieurs opérateurs dont l’Office national de la chasse et de la faune sauvage (ONCFS), le Muséum national d’histoire naturelle (MNHN) et l’Agence française pour la Biodiversité (AFB) apportent un appui scientifique et technique au MTES, en particulier sur la surveillance du territoire et le suivi de la progression de ces espèces.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Paysages, eau et biodiversité Programme n° 113 145 -->
 
 ### * * * * *
 
@@ -5497,7 +5357,6 @@ En matière de protection des espaces, les dispositifs prennent appui sur les ai
 Enfin la stratégie nationale pour la biodiversité a pour but de préserver, restaurer, renforcer et valoriser la biodiversité, L’année 2018 a été marquée par la création du Plan biodiversité pour renforcer les actions de préservation et mieux mobiliser les leviers pour la restauration.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Paysages, eau et biodiversité Programme n° 113 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5514,7 +5373,6 @@ Enfin la stratégie nationale pour la biodiversité a pour but de préserver, re
 ### INDICATEUR 2.2 Effort de protection des espaces naturels terrestres et maritimes
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages, eau et biodiversité Programme n° 113 147 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5547,7 +5405,6 @@ Sous-indicateur 1.1.3 « Nombre de schémas d’aménagement et de gestion des e
 Source des données : Renseignements issus de la base de données GESTEAU par les DREAL. Organisme chargé de la collecte : L’Office International de l’Eau. Mode de calcul : nombre de SAGE approuvés L’indicateur de performance associé aux schémas d'aménagement et de gestion des eaux (SAGE) mesure l’avancement au niveau national de la gestion intégrée et concertée de la ressource en eau conduite à l'échelle des sous-bassins. Il porte sur le nombre de SAGE mis en œuvre (approuvés par arrêté préfectoral ou interpréfectoral), c'est-à-dire entrés en vigueur et produisant des effets concrets (en termes d'effets juridiques ou de réalisation d'actions).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 1.2 Préservation de la ressource en eau
 
@@ -5588,7 +5445,6 @@ L’objectif de 130 SAGE mis en œuvre en 2018 dépasse la cible attendue en 202
 Une très légère augmentation du degré de réalisation de cet indicateur est constatée pour l’année 2018 par rapport à l’année 2017. Les services de police de l’eau ont continué à s’approprier la nouvelle procédure de l’autorisation environnementale, concentrant ainsi une partie de leurs efforts aux activités d’instruction. Les services de police de l’eau ont maintenu leurs efforts en 2018 et se rapprochent ainsi de la cible des 20 % du temps passé au contrôle.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages, eau et biodiversité Programme n° 113 149 -->
 
 ### OBJECTIF N° 2
 
@@ -5645,7 +5501,6 @@ Numérateur : surface du territoire terrestre métropolitain sous protection for
 Dénominateur : surface du territoire terrestre métropolitain
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Pour les espaces terrestres, l'indicateur fournit la proportion du territoire français bénéficiant d'une protection forte : cœur de parc national, réserves naturelles, réserves biologiques, site faisant l'objet d'un arrêté préfectoral de protection de biotope et les listes départementales de sites d’intérêt géologique. Cet indicateur ne concerne donc pas l'ensemble des différents types d'aires protégées, ni les aires protégées marines, objet du sous-indicateur suivant. C’est l’unité mixte de service UMS Patrinat qui gère pour le compte du ministère de la transition écologique et solidaire, la base de données des espaces protégés où sont enregistrées les surfaces de la plupart des aires protégées. Le processus d'agrégation des fichiers de cette base de données étant relativement long, les valeurs d’une année N sont celles du 01/01 de cette même année.
 
@@ -5678,7 +5533,6 @@ Si l’impact de ces réformes de lutte contre la dégradation des milieux qui d
 L’année 2018 a été marquée par la finalisation de l’extension du réseau marin. Le réseau Natura 2000 compte 4 nouveaux sites au large des eaux territoriales dans la Méditerranée : 1 site a été identifié au titre de la directive Oiseaux et 3 sites au titre de la directive Habitats-faune-flore. Cet élargissement du réseau répond à la demande de la Commission européenne, dans le cadre d’une demande d’information pré-contentieuse (procédure EU.Pilot) de mieux protéger les oiseaux sauvages, les récifs, le grand dauphin et le marsouin commun.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages, eau et biodiversité Programme n° 113 151 -->
 
 En 2018, le réseau regroupe au total 1 780 sites, s’étendant sur plus de 7 millions d’hectares terrestres (soit 12,9 % du territoire national métropolitain) et sur plus de 12 millions d’hectares marins (soit 34 % de la surface marine – ZEE). Sur terre, la quasi totalité des sites terrestres est dotée de documents d'objectifs (DOCOB). Il convient de les mettre en œuvre à travers le financement d’actions d’animation et des contrats Natura 2000. En mer, les services de l’État accompagnent l’élaboration et la mise en œuvre des documents d’objectifs avec l’appui de l’Agence française pour la biodiversité, à qui a été confié en 2012 le rôle d’opérateur et d’animateur prioritaire, pour le compte de l’État et sous l’autorité des préfets. En 2018, 1 644 sites sont dotés d’un document d’objectif approuvé et 99 sites sont dotés d’un document d’objectif en cours d’approbation. Il convient de souligner que certains de ces documents d’objectifs sont en cours de révision ou de mise à jour, suite à l’extension du périmètre d’un site. Des objectifs de conservation et des mesures de gestion existent donc déjà pour ces sites. Il reste à lancer l’élaboration des documents d’objectifs de 34 sites. 1 514 sites font l’objet d’une animation spécifique à Natura 2000, l’animation de 188 sites est en cours de mise en place, soit 1 702 sites. Le passage en animation de 78 sites est encore à assurer.
 
@@ -5707,7 +5561,6 @@ Par ailleurs, l’action 35 du plan biodiversité prévoit de créer ou d'étend
 Pour 2018, la cible proposée tenait compte de l’augmentation des surfaces Natura 2000 dans le cadre du projet d’extension du réseau au large (90 000 km²) et de l’hypothèse de création d’une grande aire marine protégée autour de l'archipel des Marquises (Polynésie française), dans l’hypothèse d’une surface de 720 000 km². Une première vague de désignation de sites Natura 2000 au large, notamment dans le golfe de Gascogne, a été prise en compte dans les chiffres de 2018. La seconde vague, concernant le golfe du Lion et actée fin 2018, sera prise en compte dans les chiffres de 2019. Le projet d’aire marine protégée dans les îles Marquise étant encore en discussion, l’objectif fixé pour 2018 n’a pas été atteint.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5750,7 +5603,6 @@ Pour 2018, la cible proposée tenait compte de l’augmentation des surfaces Nat
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages, eau et biodiversité Programme n° 113 153 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5785,7 +5637,6 @@ Pour 2018, la cible proposée tenait compte de l’augmentation des surfaces Nat
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p154-t237 pages=154 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5824,7 +5675,6 @@ Pour 2018, la cible proposée tenait compte de l’augmentation des surfaces Nat
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages, eau et biodiversité Programme n° 113 155 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5872,7 +5722,6 @@ Pour 2018, la cible proposée tenait compte de l’augmentation des surfaces Nat
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p156-t151 pages=156 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -5901,7 +5750,6 @@ Pour 2018, la cible proposée tenait compte de l’augmentation des surfaces Nat
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages, eau et biodiversité Programme n° 113 157 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -5926,7 +5774,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^8]: 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p158-t148 pages=158 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -5940,7 +5787,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 159 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5985,7 +5831,6 @@ Les crédits inscrits en PLF 2018 (148,59 M€ en AE=CP) pour le programme 113 o
 Les crédits ouverts en LFI en faveur du programme 113 sont donc de 147,81 M€ (AE=CP).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p160-t151 pages=160 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -6016,7 +5861,6 @@ Pour l’exercice 2018, la réserve de précaution initiale a représenté un mo
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 161 -->
 
 <!-- tableau id=p161-t166 pages=161-162 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -6090,14 +5934,12 @@ Pour l’exercice 2018, la réserve de précaution initiale a représenté un mo
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’écart entre les 1,1 M€ en AE=CP de subventions pour charges de service public versés (SCSP) et les 3,2 M€ en AE et 2,9 M€ de dépenses de fonctionnement en SCSP enregistrés correspond à des erreurs d’imputation des services déconcentrés. La SCSP versée en 2018 se répartie entre le domaine de Chambord pour 0,6 M€ et l’EPMP pour 0,5 M€.
 
 Le programme 113 a également versé en 2018 31,83 M€ en AE et 34,85 M€ en CP en crédits de transferts à un ensemble d’établissements publics n’étant pas sous la tutelle du programme pour la conduite de ses politiques. Parmi ces dépenses, on peut citer les subventions MIG (Missions d’intérêt général) Biodiversité et Outre-mer versées à l’ONF (4,7 M€ en AE et 5 M€ en CP) dans le cadre des politiques forestières, les transferts destinés à l’ASP (15,4 M€ en AE et 16,3 M€ en CP) dans le cadre du financement des dispositifs Natura 2000 et de l’indemnisation des dégâts des loups, ou encore les subventions à l’IGN (1,3 M€ en AE et 1,2 M€ en CP) notamment dans le cadre de la cartographie des habitats naturels et semi-naturels.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 163 -->
 
 <!-- tableau id=p163-t161 pages=163 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6133,7 +5975,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6158,7 +5999,6 @@ Les engagements antérieurs (crédits budgétaires et fonds de concours) non cou
 - des dispositifs mis en œuvre en matière d’espaces protégés et de la trame verte et bleue (TVB) pour environ 7 M€ soit 8 % de l’ensemble des engagements restant à couvrir sur le programme. Parmi ces restes, figurent les subventions d’investissement versées aux parcs nationaux pour près de 2 M€.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 165 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6193,7 +6033,6 @@ Enfin, l’action n°01 recouvre des dispositifs en matière de classement au pa
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 1. Politique des paysages (0,79 M€ en AE et 0,89 M€ en CP)
 
@@ -6224,7 +6063,6 @@ Ces dépenses ont été réalisées quasi intégralement en services déconcentr
 En LFI 2018, il n’était pas prévu de réaliser de dépenses de fonctionnement en matière de publicité. Toutefois, la consommation effective a été de 0,05 M€ en AE et 0,02 M€ en CP, notamment une expertise en matière de limitation des nuisances lumineuses.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 167 -->
 
 <!-- tableau id=p167-t151 pages=167 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6265,7 +6103,6 @@ Quant aux atlas des paysages, les services régionaux y ont consacré une envelo
 En LFI 2018, la prévision de transfert aux collectivités territoriales pour cette politique était de 1,49 M€ en AE et 1,55 M€ en CP. La consommation effective qui a été de 1,13 M€ en AE et de 0,78 M€ en CP a été réalisée en totalité par les services en régions.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ces dépenses ont été consacrées à l’aménagement et à la valorisation des grands sites, à la réalisation d’études de fréquentation, et d’aire d’influence pour 0,35 M€ en AE et 0,26 M€ en CP.
 
@@ -6302,7 +6139,6 @@ Le ministère soutient également les acteurs intervenant dans le domaine des pa
 En services déconcentrés, quelques opérations de moindre envergure ont été réalisées pour 0,25 M€ en AE et 0,18 M€ en CP, en faveur par exemple de gestionnaires de parcs naturels régionaux dans le cadre de l’élaboration de plans de paysage ou de conseils d’architecture, d’urbanisme et de l’environnement (CAUE) pour l’animation de réseaux d’acteurs.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 169 -->
 
 ### 2. Politique des sites, des sites classés et « Opérations Grands Sites » (0,38 M€ en AE et 0,49 M€ en CP)
 
@@ -6336,7 +6172,6 @@ Néanmoins, de modestes dépenses ont été réalisées par la direction région
 L’action n° 02 « Logistique, formation et contentieux » regroupe d’une part les crédits consacrés aux dépenses de fonctionnement courant du programme (formation des agents, frais de représentation, de communication et de mission, maintenance des systèmes d’informations métiers) et d’autre part ceux consacrés au règlement des contentieux relevant de la compétence du programme 113 (ingénierie publique concurrentielle, biodiversité, eau, paysage).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6365,7 +6200,6 @@ Les contentieux se répartissent selon les trois catégories suivantes : les con
 Les dépenses du programme ont porté en premier lieu sur les contentieux de l’eau, de la biodiversité et des sites (1,79 M€ en AE et 2,30 M€ en CP) avec des thématiques diverses (chasse, nature, domaine public maritime, protection des espèces et des espaces, eau, etc.). Les montants dépensés en 2018 se répartissent entre le contentieux traitant d’une part du domaine public maritime (1,5 M€ en AE et 1,84 M€ en CP), d’autre part, de l’eau et de la biodiversité (0,27 M€ en AE et 0,44 M€ en CP) et enfin de la publicité (0,02 M€ en AE=CP).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 171 -->
 
 Il convient de noter la forte hausse des dépenses relatives au contentieux portant sur le domaine public maritime (0,42 M€ en AE et 0,26 M€ CP en 2017) qui s’explique par les dépenses engagées par l’État pour exécuter les décisions de justice en lieu et place des justiciables condamnés afin de prévenir des dommages éventuels qui pourraient être causés à des tiers et pour lesquels sa responsabilité pourrait être mise en cause. Elles portent sur la démolition de constructions illégales sur le domaine public maritime.
 
@@ -6402,7 +6236,6 @@ Ces dépenses correspondent aux dernières indemnisations d’exploitants agrico
 Ces dépenses portent sur des conventions de formation en faveur d’agents de l’administration centrale passées avec des établissements d’études supérieures. Les retraits d’AE correspondent aux reliquats de conventions qui ne feront pas l’objet d’un paiement.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p172-t162 pages=172 -->
 - **Titre** : ACTION N° 07 Gestion des milieux et biodiversité
@@ -6450,7 +6283,6 @@ Le tableau ci-dessous présente la répartition par sous-action des dépenses de
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 173 -->
 
 ### Milieux et espaces marins (4,69 M€ en AE et 3,90 M€ en CP)
 
@@ -6477,7 +6309,6 @@ Pour ce qui concerne les dépenses financées sur des crédits de fonds de conco
 Les dépenses de fonctionnement en matière de politique d’approvisionnement des matières premières non énergétiques ont représenté 0,64 M€ en AE et 0,45 M€ en CP. Les actions mises en œuvre dans le cadre de cette politique visent à garantir la sécurité d’approvisionnement en matières premières, notamment par la réalisation de programmes d’études permettant une meilleure connaissance de la situation des marchés des matières premières et débouchant sur la mise en place en amont de mesures et de dispositifs de prévention.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En administration centrale, les dépenses (0,08 M€ en AE et 0,06 M€ en CP) ont principalement porté sur des prestations d’études, d’expertise ou encore de veille.
 
@@ -6504,7 +6335,6 @@ En matière de bon état des eaux, les crédits exécutés ont représenté une 
 Pour ce qui concerne la gouvernance dans le domaine de l’eau, l’exécution s’élève à 1,13 M€ en AE et 0,69 M€ en CP (pour respectivement des prévisions de 0,68 et 0,73 M€). Ces dépenses, qui représentent environ 7 % du total des CP consacrés aux mesures de l’eau, recouvrent les démarches de concertations sur l’application des directives notamment la DCE, la synthèse nationale SDAGE et les programmes de mesures, l’amélioration du suivi DCE ou encore le fonctionnement des comités de bassin des DOM.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 175 -->
 
 En administration centrale, une partie des dépenses a porté sur la maintenance d’applications informatiques comme OSMOSE (Outil de Suivi des Mesures Opérationnelles Sur l’Eau) qui sert à la mise ne œuvre et le suivi de l’avancement des Programmes de Mesures issus de la Directive Cadre sur l’Eau.
 
@@ -6531,7 +6361,6 @@ Les prévisions inscrites en LFI pour cette politique représentaient 0,15 M€ 
 Une partie du reliquat des dépenses a été utilisée dans le cadre des actions d’études, de coordination et d’animation du réseau Natura 2000 (notamment études, enquêtes, diagnostics, inventaires).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Connaissance et préservation de la biodiversité (3,42 M€ en AE et 2,94 M€ en CP)
 
@@ -6575,7 +6404,6 @@ Le tableau ci-dessous présente la répartition par sous-action des dépenses d�
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 177 -->
 
 En LFI 2018, les prévisions de dépenses d’investissement, hors fonds de concours, ne concernaient que l’action 7 pour 3,04 M€ en AE et 3,10 M€ en CP. Elles portaient sur :
 
@@ -6617,7 +6445,6 @@ Parmi ces dépenses, il convient de relever la subvention versée sur les crédi
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Mesures territoriales dans le domaine de l’eau (0,31 M€ en AE et 0,40 M€ en CP)
 
@@ -6658,7 +6485,6 @@ Au total, la consommation des crédits reçus des agences de l’eau est arrêt�
 Les prévisions en LFI 2018 étaient de 0,32 M€ en AE et 0,40 M€ en CP. Les dépenses constatées ont été réalisées par la DEAL de Guyane dans le cadre de l’aménagement de locaux.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 179 -->
 
 <!-- tableau id=p179-t151 pages=179 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6713,7 +6539,6 @@ Le tableau ci-dessous présente la répartition par sous-action des transferts a
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Milieux et espaces marins (4,10 M€ en AE et 4,80 M€ en CP)
 
@@ -6742,7 +6567,6 @@ Dans les services déconcentrés, le BRGM est plus particulièrement sollicité 
 Outre le BRGM, l’IFREMER a été sollicité pour la réalisation de travaux sur les granulats marins (0,13 M€ en AE et 0,08 M€ en CP).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 181 -->
 
 ### Mesures territoriales dans le domaine de l’eau (0,04 M€ en AE et 0,07 M€ en CP)
 
@@ -6775,7 +6599,6 @@ L’écart entre la prévision et l’exécution s’explique notamment par les 
 La majorité de la consommation de crédits du programme 113, contrepartie nationale à la contribution du Fonds européen agricole pour le développement rural (FEADER), pour la sous-action Natura 2000 est liée au versement de fonds à l’ASP, en charge du paiement de ces aides aux bénéficiaires de cette politique. Or, l’enregistrement par les services en régions de la majorité de ces transferts (titre 6) en région à l’ASP (13,44 M€ en AE – après neutralisation des REJB – et 11,11 M€ en CP) dans Chorus se fait dans la catégorie budgétaire 64 « transfert aux autres collectivités », que ses bénéficiaires relèvent des catégories « ménages », « entreprises », « collectivités territoriales » ou « autres collectivités ». En effet, l’identification de ces catégories lors de la signature d’une convention avec l’ASP, en amont de la réception des demandes d’aides et de leur traitement n’est pas aisée. Il apparaît néanmoins qu’une portion de ces crédits d’intervention relève bien de la catégorie 62 « transferts aux entreprises », notamment des aides versées à des entreprises du secteur agricole, détentrices de foncier sur des territoires relevant de la politique Natura 2000 et devant à ce titre mener des actions de préservation des milieux.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Connaissance et préservation de la biodiversité (1,16 M€ en AE et 1,31 M€ en CP)
 
@@ -6814,7 +6637,6 @@ En LFI 2018, aucune dépense dans cette catégorie n’avait été prévue dans 
 La principale dépense porte sur le domaine public maritime et concerne la contribution du programme 113 au fonctionnement du barrage du Couesnon dans le département de la Manche. Cette aide à hauteur de 1 M€ a pris la forme d’une subvention en faveur du Syndicat mixte du Mont Saint-Michel, gestionnaire de l’ouvrage.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 183 -->
 
 À ces dépenses budgétaires se sont ajoutés 1,46 M€ en AE et 1,15 M€ en CP de fonds de concours AFITF consacrés à la lutte contre l’érosion marine et la protection du littoral. Il s’agit essentiellement de subventions accordées à des collectivités territoriales telles des communautés de communes ou des communautés d’agglomération aux fins d’études ou de travaux (endiguement, renforcement dunaire, ...)
 
@@ -6850,7 +6672,6 @@ S’agissant des parcs naturels régionaux (PNR), les crédits exécutés ont pe
 Le financement des réserves naturelles nationales (RNN) représentent 5,66 M€ en AE et 5,67 M€ en CP de l’enveloppe consacrée aux espaces protégés sous forme de subventions aux collectivités territoriales (hors Terres australes et antarctiques françaises-TAAF). En ajoutant à ce montant celui des dotations versées aux RNN sous forme de transfert aux autres collectivités (en catégorie 64 pour 12,84 M€ en AE et 12,86 M€), à l’exclusion de la tête de réseau Réserves nationales de France, les crédits consacrés aux RNN s’élèvent à 18,50 M€ en AE et de 18,53 M€ en CP, soit une dotation moyenne annuelle pour les 167 RNN d’environ 0,11 M€ (AE=CP).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le montant alloué à la collectivité d’outre-mer Terres australes et antarctiques françaises (TAAF) au titre du fonctionnement de la RNN des terres australes françaises, plus grande réserve naturelle française avec 99 % de la surface totale des RNN, a représenté 1,39 M€ (AE=CP).En 2017, ce montant était de 1 M€ (AE=CP). L’augmentation de la dotation s’explique par l’extension du périmètre de la réserve.
 
@@ -6880,7 +6701,6 @@ L’enregistrement de la majorité de ces dépenses de transferts (10,9 M€ en 
 En ce qui concerne les paiements versés directement vers d’autres acteurs que l’ASP et enregistrés dans la catégorie 63, ceux-ci représentent 4,24 M€ en AE et 4,43 M€ en CP et portent, tout comme ceux versés à l’ASP, à la fois sur les contrats et sur l’élaboration et l’animation des DOCOBS, illustrant les difficultés rencontrées localement pour mettre en place le dispositif Natura 2000 dans le cadre de sa régionalisation. En effet, en l’absence de possibilité de mobilisation locale des fonds européens et afin répondre aux exigences communautaires sur ce dispositif, il a été choisi de financer certaines opérations à 100 % par des crédits du programme 113.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 185 -->
 
 Par ailleurs, dans le cadre de l’actuelle campagne Natura 2000, les régions se sont vues attribuer le rôle d’autorité de gestion des fonds européens, notamment le FEADER (dont la contrepartie nationale est versée par le programme 113 via l’ASP). Les régions ont ainsi notamment la possibilité d’adapter les modèles de contrats passés avec les bénéficiaires du dispositif. À ce titre, il s’avère que certaines d’entre elles n’ont pas été en mesure de communiquer ces modèles, ce qui a fortement perturbé les délais de traitement des demandes en instance. Ces dossiers pourront faire l’objet d’un paiement ultérieurement (et donc impliquer des appels de fonds en conséquence de l’ASP auprès de l’État). Enfin, l’ASP a dû adapter ses systèmes d’information aux spécificités de chaque dimension de la politique Natura 2000 et aux attentes de chaque région. L’ASP a été en mesure de déployer des outils qui ont permis d’assurer toutes les étapes permettant le paiement des aides liées à l’élaboration et l’animation des documents d’objectif (DOCOB). Néanmoins, sur les contrats, un nombre limité de paiements a pu être assuré par l’ASP en raison de ce retard dans la construction des outils, lié notamment à un investissement limité des Régions sur ces dossiers. Ces difficultés ont contribué à retarder les paiements effectués par cet organisme, et par voie de conséquence, les appels de fonds opérés à l’encontre des services de l’État qui interviendront par le biais d’un rattrapage commencé en 2017 et qui se poursuivra durant les années suivantes.
 
@@ -6905,7 +6725,6 @@ Outre le financement des CBN, les actions menées en matière de connaissance et
 Outre la connaissance, cette sous-action intègre également la mise en œuvre des plans nationaux d’action (PNA) qui ont pour but de définir les actions nécessaires à la conservation et à la restauration des espèces les plus menacées afin de s’assurer de leur bon état de conservation (exemples : gypaète barbu, aster des Pyrénées, plantes messicoles ou encore grande mulette). Les crédits consacrés à ce dispositif ont représenté 0,76 M€ en AE et 0,55 M€ en CP.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -6944,7 +6763,6 @@ Dans les services déconcentrés, le montant exécuté s’élève à 0,33 M€ 
 Les dépenses financées quant à elles par des fonds de concours ont été de 2,82 M€ en AE et 1,48 M€ en CP et ont porté sur la protection du littoral et de la gestion trait de côte. Ainsi le CELRL a reçu une contribution, versées en administration centrale à partir des fonds de concours AFITF, de 1,36 M€ en AE et 1,08 M€ en CP afin, dans le cadre de la mise en œuvre de la stratégie nationale du trait de côte, d’élaborer un programme d’actions pour soutenir les opérations expérimentales sur la libre évolution du trait de côte qui sont conduites de façon innovante par cet établissement et ses partenaires gestionnaires.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 187 -->
 
 Le CELRL est un acteur de premier plan dans la protection du littoral et de gestion du trait de côte puisqu’il intervient également à la demande des services en région (0,58 M€ en AE et 0,15 M€ en CP de fonds de concours). Dans le cadre de cette politique le BRGM joue également un rôle de premier ordre comme à Mayotte où il est un partenaire majeur de l’observatoire du littoral du fait de son expertise dans ce domaine. Il a ainsi perçu au titre de son action une subvention de 0,23 M€ en AE et 0,09 M€ en CP.
 
@@ -6977,7 +6795,6 @@ En administration centrale, le montant exécuté s’élève à 3,63 M€ en AE 
 Une enveloppe de 0,81 M€ (AE=CP) a par ailleurs été versée à plusieurs parcs nationaux dans le cadre subventions de fonctionnement ou pour des projets précis comme l’opération menée en Guadeloupe de réintroduction du lamantin des Antilles. Le GIP des forêts de Champagne et de Bourgogne, préfigurateur du 11 e parc national dont l’installation est prévue pour 2019 a également reçu une subvention de fonctionnement exceptionnelle de 0,05 M€.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En matière de politique forestière les dépenses ont représenté 0,25 M€ en AE et 0,26 M€ en CP notamment à travers le soutien apporté à des organismes agissant dans la gestion forestière (Fédération nationale des Communes forestières, Centre national de la propriété forestière ou encore le GIP ECOFOR).
 
@@ -7020,7 +6837,6 @@ Ce montant a principalement porté sur les contrats Natura 2000 (3,13 M€ en AE
 L’essentiel des subventions des services déconcentrés au titre de Natura 2000 est versé à l’ASP en charge du paiement des bénéficiaires de la politique Natura 2000 (9,05 M€ en AE et 10,06 M€ en CP). Ces crédits lui permettent d’assurer le financement de contrats, notamment dans le cadre de conventions régionales 2016-2020 ainsi que le financement de l’élaboration des documents d’objectifs (DOCOB) liés aux nouveaux contrats des conventions 2016-2020 et leur animation, y compris la poursuite de l’animation liée aux précédents DOCOB.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 189 -->
 
 En ce qui concerne les versements à des acteurs autres que l’ASP, les crédits attribués par les services déconcentrés ont été de 3,33 M€ en AE et 3,66 M€ en CP. Ces versements portent majoritairement sur l’élaboration et l’animation des DOCOBS (1,64 M€ en CP et 2,52 M€ en CP).
 
@@ -7065,7 +6881,6 @@ En services déconcentrés, le montant exécuté a été de 11,14 M€ en AE et 
 Ces dépenses ont principalement concerné les actions conduites dans le cadre de la protection des espèces menacées, notamment à travers les 72 plans nationaux d’action (PNA) couvrant plus de 200 espèces (4,46 M€ en AE et 4,48 M€ en CP). Les régions les plus actives ont été l’Occitanie (1,29 M€ en AE et 1,33 M€ en CP, dont l’association La Pastorale Pyrénéenne qui a perçu une aide de 0,44 M€ en AE et CP dans le cadre de son action pour la protection des ours bruns), le Grand-Est (0,68 M€ en AE et 0,67 M€ en CP, dont 0,18 M€ en AE et 0,16 M€ CP en faveur du
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Grand hamster d’Alsace) ou Nouvelle-Aquitaine (0,53 M€ en AE et 0,60 M€ en CP dont 0,12 M€ en AE=CP pour la protection du gypaète). Outre la préservation des espèces menacées, les services en régions ont également, à l’instar ce qui a été réalisé en administration centrale, mis l’accent sur l’acquisition et la valorisation des connaissances en faisant appel aux associations sur le terrain ou à des établissements publics tels que l’Office national des forêts ou des universités. Ces dépenses ont représenté un montant de 4,91 M€ en AE et 4,63 M€ en CP.
 
@@ -7111,7 +6926,6 @@ Ces dotations en fonds propres participent essentiellement au financement d’op
 - de l’aménagement, rénovation ou construction de maisons des parcs nationaux en différents secteurs territoriaux : financement de la participation du parc de la Réunion au projet immobilier de la Providence porté par les services de l’État pour l'implantation des locaux de son secteur Nord, amélioration des locaux du Parc Amazonien de Guyane (délégations de l’Oyapock, du Maroni, antenne de Papaïchton), rénovation des locaux de la maison de Tende (Mercantour), rénovation de la maison des gardes de Bedous (Pyrénées), réfection de la toiture de la maison des gardes du Mussillon à Méribel (Vanoise), rénovation de la maison du parc des Ecrins d’Entraigues, aménagement, réhabilitation, équipements et rénovation muséographiques et scénographiques et énergétique de maisons de parc (Cévennes, Mercantour) ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 191 -->
 
 - de rénovations ou de réhabilitation de bâtiments de sièges : mise aux normes réseau, changement des équipements, accessibilité, isolation, sécurisation des bâtiments du siège (Vanoise et Guyane), participation aux travaux de maîtrise d'œuvre de l'opération de réhabilitation du siège du parc du Mercantour ;
 
@@ -7124,7 +6938,6 @@ Des travaux sur des bâtiments ou espaces à caractère patrimonial ont égaleme
 La moitié des CP versées en 2018 aux parcs nationaux sont des CP sur des AE d’années antérieures, ce qui a permis d’apurer un nombre important de restes à payer (1,92 M€ fin 2018, soit une baisse d’environ 1 M€ depuis 2017).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -7165,7 +6978,6 @@ Les crédits versés sous forme de transferts en 2018 par le programme 113 à se
 Enfin, le programme a également versé en 2018, outre les crédits présentés ci-dessus, 31,83 M€ en AE et 34,85 M€ en CP en crédits de transferts à un ensemble d’établissements publics n’étant pas sous la tutelle du programme pour la conduite de ses politiques (cf. paragraphe sur les subventions aux opérateurs dans le volet JPE).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 193 -->
 
 <!-- tableau id=p193-t190 pages=193 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
@@ -7209,7 +7021,6 @@ Les plafonds notifiés par la tutelle diffèrent de ceux indiqués en LFI  pour 
 - et le plafond d’emplois des parcs nationaux a été fixé à 795 ETPT afin de prendre en compte le remboursement de 2 ETP/ETPT en gestion 2018 au profit de l’AFB (allégement du schéma d’emplois des parcs nationaux ultramarins de 4 ETP/ETPT en 2017 et durcissement de celui de l’AFB en contrepartie).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 Certains opérateurs voient leurs effectifs stabilisés, tels que le Conservatoire de l’espace littoral et des rivages lacustres (CELRL) à 140 ETPT et l’Établissement Public du Marais Poitevin (EPMP) dont les ETPT sont stables à 8 ETPT depuis 2011.
 
@@ -7250,7 +7061,6 @@ Le schéma d’emplois réalisé en 2018 par l’ensemble des opérateurs du pro
 S’agissant des ETPT, la sous-exécution 2017 des opérateurs par rapport au plafond en ETPT explique qu’on ne retrouve pas une baisse de 84 ETPT entre les exécutions 2017 et 2018 d’ETPT.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 195 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7281,7 +7091,6 @@ Le bilan 2018 de leurs contrats d’objectifs et de performance ainsi que leurs 
 - les progrès réalisés en matière de dématérialisation de la déclaration des redevances.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -7328,7 +7137,6 @@ Le montant des dépenses de fonctionnement encadrées est, dans l’ensemble, st
 Les interventions s’élèvent globalement à 1,71 Mds€, contre 1,78 Mds€ prévus. Elles comprennent les aides attribuées sous forme de subventions, les dépenses liées aux redevances et aux interventions ainsi que la contribution des agences de l’eau à l’AFB et à l’ONCFS, d’un montant prévisionnel de 293 M€ et réalisée à hauteur de 280,3 M€. S’y ajoutent les aides versées sous forme d’avances remboursables d’un montant de 204,73 M€ (contre 273,7 M€ prévus). Les écarts entre les prévisions et les réalisations sont expliqués dans la suite dans le cadre de l’analyse des AE et des CP, sachant qu’il y aussi des décalages entre la comptabilité budgétaire et la comptabilité générale.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 197 -->
 
 Les dépenses d’investissement (222,420 M€) comprennent les interventions réalisées sous forme d'avances remboursables (204,730 M€). Concernant les investissements propres aux agences de l’eau (17,690 M€), le taux d’exécution d’environ 64 % s’explique notamment par le report en 2019 de certaines opérations immobilières et informatiques. Le montant du remboursement de capital des emprunts contractés auprès de la Caisse des dépôts et consignations par les agences de l’eau Artois-Picardie et Seine-Normandie s’avère conforme aux prévisions.
 
@@ -7391,7 +7199,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p198-t162 pages=198 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7437,7 +7244,6 @@ L’enveloppe « personnel »  a été consommée à hauteur de 98 %.
 Le taux d’exécution de l’enveloppe « fonctionnement » est de 112,3 % en AE et 109,3 % en CP par rapport aux budgets initiaux, sachant que des modifications sont intervenues en cours d’année lors des budgets rectificatifs. Ces variations sont principalement dues à l’impact des reversements de redevances effectués par les agences suite à des annulations-réductions de redevances d’années antérieures déjà encaissées, augmentant considérablement les dépenses de fonctionnement (de l’ordre de 2 M€ pour l’AELB et 8 M€ pour l’AESN). Leur montant est difficilement prévisible et maîtrisable .
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 199 -->
 
 Par ailleurs, la sous exécution de certaines dépenses s’explique par des factures parvenues trop tardivement n’ayant pas pu être payées avant la fin de l’année, de marchés difficiles à estimer et réalisés à moindre coût, de dépenses de mutualisation moindres que prévues dans l’attente de la concrétisation de projets inter agences en cours d’élaboration, et enfin d’une rationalisation accrue des prestations et développements informatiques, des abonnements, des frais de déplacement, etc.
 
@@ -7458,7 +7264,6 @@ Enfin, le taux de réalisation de l’enveloppe « investissement » s’élève
 En matière de recettes, globalement, le taux de réalisation s’élève à 101,8 %, avec des encaissements de redevances qui atteignent 101,66 % des prévisions initiales. Ce taux s’explique à la fois par un recouvrement optimal des redevances, par des assiettes de redevances parfois supérieures à celles initialement prévues, des volumes prélevés plus importants et également par des majorations de retard de déclaration ou de paiement. Notons plus spécifiquement qu’en 2018, ces écarts s’expliquent également par des émissions de redevances tardives fin 2017 qui ont donné lieu à des encaissements en 2018.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 Ainsi, pour les six agences, le solde budgétaire est excédentaire et atteint 82,997 M€, contre un déficit prévu de 70,534 M€, et se répartit comme suit :
 
@@ -7520,7 +7325,6 @@ S’agissant des décaissements :
 - le remboursement du capital d’emprunt contracté auprès de la Caisse des dépôts et consignations pour les agences de l’eau Artois-Picardie et Seine-Normandie, soit 21,15 M€.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 201 -->
 
 S’agissant des encaissements :
 
@@ -7568,7 +7372,6 @@ En LFI 2018, le schéma d'emplois de l'ensemble des agences de l'eau était de -
 Les emplois hors plafond des agences de l’eau (14 ETPT) sont essentiellement constitués d’apprentis (13,75 ETPT en 2018).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 ### AFB - Agence française pour la biodiversité
 
@@ -7602,7 +7405,6 @@ Enfin, la construction de l’établissement a mobilisé des forces importantes 
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 203 -->
 
 Les crédits d’intervention du programme 113 ont notamment permis de financer la première tranche du versement de la contrepartie nationale du projet Life MARHA (100 k€), les actions liées au secrétariat et à l’animation de l’action IFRECOR(9 k€), ainsi que de financer des outils de valorisation de données relatives à la biodiversité ou une étude sur des indicateurs multi-thématiques dans le cadre de l'ARB Nouvelle-Aquitaine (33 k€).
 
@@ -7653,7 +7455,6 @@ Ainsi, on note que :
 - la trésorerie augmente globalement de 6,5 M€, solde d’un abondement de la trésorerie fléchée de 10 M€ et d’un prélèvement sur la trésorerie non fléchée de 3,5 M€, au lieu d’une stabilité.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 Le fonds de roulement s’établit à 81,39 M€ et la trésorerie à 85,16 M€ à fin 2018.
 
@@ -7704,7 +7505,6 @@ Les autorisations d’engagement d’un montant de 298,67 M€ ont été réalis
 Les crédits de paiement,  quant à eux, ont atteint un total de 283,39 M€, contre 287,58 M€ prévus au dernier BR, soit un taux d’exécution de 98,54 %. On note ainsi une progression de 2,48 % par rapport à l’année 2017, et plus particulièrement une augmentation des taux de réalisation des budgets de fonctionnement et d’investissement, respectivement de 5,56 % et 8,98 %. Par ailleurs, l’exécution des dépenses s’est avérée plus régulière qu’en 2017.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 205 -->
 
 Les recettes ont dépassé les prévisions (289,37 M€ réalisés contre 287,58 M€ prévus). Elles se répartissent entre les recettes globalisées pour 85 % et les recettes fléchées pour 15 %. La légère sur-exécution s’explique par des recettes propres, correspondant aux produits des prestations de formation de l’AFB, à la vente de certaines publications et des cessions de véhicules et matériels, supérieures aux prévisions, et par deux encaissements en recettes fléchés de l’État non prévus provenant à la fois d’une convention pour la mise en œuvre du projet RESCCUE en Polynésie française entre l’ex-AAMP et le Secrétariat général de la Communauté du Pacifique et d’un versement des « Terres australes et antarctiques françaises ».
 
@@ -7749,7 +7549,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p206-t151 pages=206 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7806,7 +7605,6 @@ Les opérations au nom et pour le compte de tiers sont composées de décaisseme
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 207 -->
 
 En LFI 2018, le plafond d’emplois de l’AFB inscrit s’élevait à 1 227 ETPT. Celui-ci doit toutefois être corrigé des mises à disposition des agences de l'eau à destination de l’AFB (-5 ETPT), auxquelles s’est ajoutée une mise à disposition de l’agence de l’eau Loire Bretagne à l’AFB mi 2018 (- 0,5 ETPT), ainsi que le remboursement partiel d’ETPT, issu d’un arbitrage en gestion 2017 destiné à renforcer les moyens mis à disposition des parcs nationaux (-2 ETPT). Le plafond d’emplois effectivement notifié par la tutelle s’élève ainsi à 1 219,5 ETPT pour 2018. L’année 2018 est marquée par une sous-exécution du plafond d’emploi, à hauteur de 1 205 ETPT au lieu de 1 219,5 ETPT autorisés. Cette sous-exécution s’explique principalement par le fait que les emplois permanents vacants au dernier trimestre 2018 n’ont pas pu être pourvus avant la fin de l’année compte tenu des délais de recrutement.
 
@@ -7825,7 +7623,6 @@ Dans le cadre de ses missions de propriétaire le Conservatoire réalise d’une
 En 2018 est poursuivi l’objectif de réaliser des opérations exemplaires de gestion souple du trait de côte en faveur de l’adaptation des territoires littoraux au changement climatique, avec le projet Life Adapt’o : une équipe projet a été déployée sur les principales façades maritimes et des partenariats structurants ont été établis avec l’AFB et le MNHN, s’ajoutant aux actions du BRGM, pour renforcer l’assise scientifique du projet. Un soutien financier de la Fondation Total a été obtenu et une délégation du National Trust a été accueillie pour échanger sur ce projet.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 Responsable du bon état de son patrimoine, le Conservatoire du littoral travaille à l’amélioration constante de la gestion de ses sites en relation étroite avec les collectivités territoriales partenaires et les gardes du littoral. L’établissement a renouvelé de nombreux partenariats en 2018, notamment avec l’Office National des Forêts, les Conseils départementaux de l’Hérault, de l’Aude et des Pyrénées-Orientales, avec l’Office de l’eau de Martinique. Le Conservatoire a mené en 2018 42 opérations faisant appel à l’action sociale, par exemple avec l’Association contre l’exclusion et la délinquance de St Martin. Le site du Fort-Cigogne dans l’archipel des Glénans affecté au Conservatoire a été retenu par le Loto du Patrimoine 2018 et bénéficiera d’un soutien financier pour la réalisation de gros travaux de restauration et d’aménagement prévus jusqu’en 2021. 2018 a également été marquée par l’adoption d’un programme d’actions pluriannuel en faveur de la garderie des sites, avec notamment la consolidation des liens avec les employeurs, le renforcement de l’animation, la professionnalisation des agents et la reconnaissance de leurs métiers. Les rencontres régionales de la garderie ont réuni encore en 2018 un grand nombre d’acteurs (88 % des employeurs d’agents et gardes du littoral y ont participé et 59 % des agents et gardes du littoral).
 
@@ -7855,7 +7652,6 @@ D’autres crédits État ont également affectés au Conservatoire en provenanc
 - 0,267 M€ du programme 162 au titre d’appels à projets concernant l’accélération des actions foncières publiques de conservation des zones humides et des espaces naturels littoraux en baie algues vertes de Bretagne ;
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 209 -->
 
 - 0,004 M€ du programme 105 concernant un atelier sur la gestion intégrée des zones côtières organisé à Téhéran en 2017 et ses suites.
 
@@ -7902,7 +7698,6 @@ Le résultat comptable (14,9 M€) se situe à une hauteur proche de la moyenne 
 Sur la cohérence entre les tableaux de financements de l’État et la comptabilisation de l’établissement dans son compte financier, s’agissant de la ligne du financement de l’actif par l’État du tableau de financement abrégé, sont retracées sur cette ligne les subventions de l’État ayant pour objet le financement d’opérations d’investissement de l’établissement. Des écarts interviennent dans la mesure où une partie de ce montant correspond à des subventions titrées l’année « n » par l’établissement, lors de la notification de conventions, mais dont le versement n’est pas intervenu forcément dans le cours de l’année.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -7941,7 +7736,6 @@ Les dépenses en crédits de paiement hors crédits de personnel (10,2 M€) en 
 Le projet d’établissement adopté en 2015, vise notamment à mettre en œuvre des dispositions de réorganisation, simplification des processus et de dématérialisation afin d’optimiser le cadre d’action de l’établissement ; cette action s’est poursuivie en 2018. Des efforts de réductions de coûts sont régulièrement recherchés sur tous les postes, à titre d’exemple : l’équipement en visioconférence a été déployé sur l’ensemble des sites et le nombre de réunions collectives a été limité ; d’autres projets de nature à permettre des économies ou des gains de productivité sont déjà engagés : la mise en place d’un outil de gestion électronique des documents a été un des chantiers prioritaires de l’équipe informatique en 2018.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 211 -->
 
 <!-- tableau id=p211-t150 pages=211 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7990,7 +7784,6 @@ Dans la continuité des exercices antérieurs, l’exercice 2018 a été marqué
 - des dons des particuliers pour 0,149 M€, en recul par rapport à l’année 2017, année atypique au cours de laquelle l’encaissement des dons a atteint le niveau exceptionnel de 0,178 M€ sous l’effet d’un mouvement important de générosité en raison des incendies qui ont affecté plusieurs sites ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 - des encaissements de legs pour un total de 0,167 M€ qui n’ont pas atteint les niveaux des années 2016 et 2017 (autour de 0,4 M€). Comme les années précédentes, les dons (hors opération Cap Lardier et Cap Taillat) et les legs ont été consacrés aux opérations d’acquisition ;
 
@@ -8032,7 +7825,6 @@ Les restes à encaisser étaient de 2,5 M€ au 31 décembre 2018, en baisse de 
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 213 -->
 
 <!-- tableau id=p213-t139 pages=213 -->
 - **Unité** : (en milliers d’euros)
@@ -8076,7 +7868,6 @@ En 2018, les moyens humains de l’établissement ont été préservés avec l�
 Le Conservatoire a pu recruter 8 agents hors plafond financés par des ressources extérieures obtenues après réponse à des appels à projet. La baisse du volume d’emplois hors plafond mobilisé en 2018 par rapport à 2017 (-6 ETPT) s’explique essentiellement par la fin de l’éligibilité de l’établissement au dispositif des emplois d’avenir. Début 2018, l’établissement comptait 12 emplois d’avenir dont 7 ont quitté l’établissement en 2018 et n’ont pas été remplacés. Concernant les 5 restants, leurs contrats se terminent en 2019 (3 agents) et 2020 (2 agents). Parmi les emplois rémunérés par d'autres organismes, 1 ETPT est mis à disposition par l’État depuis 2018.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 ### Etablissement public du Marais poitevin
 
@@ -8128,7 +7919,6 @@ L’EPMP sera intégré au groupement comptable de l’AFB à compter de 2019.
 Outre la subvention pour charges de service public du programme 113 (0,49 M€), des financements à hauteur de 0,175 M€ ont été reçus en provenance de l’action 6 du programme 162 (Interventions territoriales de l’État sur le Marais poitevin) dans le cadre de deux objectifs (objectif 1 : améliorer la gestion de la ressource en eau (rénovation d'ouvrages hydrauliques) et objectif 2 : Préserver les milieux naturels et les habitats (observatoire du patrimoine naturel, suivi et protection des espèces patrimoniales, gestion des communaux, petits travaux de restauration d'ouvrages dans le cadre des contrats de marais, plan d'action paysage grands sites, suivi des boisements, …).
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 215 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -8177,7 +7967,6 @@ Au total, les produits sont donc proches des prévisions inscrites au budget rec
 Les charges ont été exécutées à hauteur de 1 823 144 € (hors provisions et amortissements), soit à 80 % du budget prévisionnel d’un montant de 2 264 998 €, réparti en 4 masses.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 Les charges d’intervention, nettement inférieures à celles de 2017 (441 102 € contre 1 078 003 €), sont constituées des dépenses effectuées au titre du PITE et correspondent aux conventions d’attribution de subventions engagées depuis 2012. Toutefois, en fonction du rythme d’avancée des travaux moins rapide que prévu, elles n’ont été réalisées qu’à hauteur de 62,5 % du montant inscrit en budget rectificatif n° 2.
 
@@ -8222,7 +8011,6 @@ Les dépenses par destination de l’EPMP se répartissent comme suit :
 Notons ici que les dépenses relatives à la gestion de l’eau et de la biodiversité sont en baisse de 2017 à 2018 du fait de la diminution significative des crédits PITE en AE et en CP liée à la fin de programme.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 217 -->
 
 <!-- tableau id=p217-t150 pages=217 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8271,7 +8059,6 @@ Le taux d’exécution de l’enveloppe « fonctionnement » est de 92 % en AE e
 L’enveloppe « interventions »  a été consommée à hauteur de 84 % en AE et 63 % en CP. Notons que les dépenses d’intervention ont fait l’objet d’ajustements en cours d’année, notamment d’une augmentation des AE, pour prendre en compte les reports, retraits d’engagement et les avenants à la convention de dotation globale PITE 2018 initiale, et d’une baisse des CP pour caler les prévisions de paiements à hauteur de la trésorerie PITE disponible fin 2017. La sous-consommation des CP observée est récurrente. En effet, malgré la mise à jour régulière des échéanciers de versement des subventions PITE auprès des divers bénéficiaires, en fin d’année, selon l’avancement des travaux financés, des écarts peuvent être constatés et sont difficilement maîtrisables. Aussi, sur des opérations dont le financement est important, le montant de sous-réalisation peut augmenter significativement. Toutefois, afin de pouvoir effectuer les versements le cas échéant, les crédits nécessaires pour couvrir les dépenses à hauteur des prévisions doivent être prévus.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 Enfin, le taux de réalisation de l’enveloppe « investissement » s’élève à 63 % en AE et 97 % en CP. Les AE et CP ont fait l’objet d’ajustements à la baisse en BR 2, dus notamment à la réduction du budget alloué au foncier en fonction des acquisitions déjà réalisées. Le taux de réalisation demeure faible en AE du fait de la nécessité pour l’EPMP de disposer en permanence d’un budget suffisant pour pouvoir faire face à une opportunité foncière jusqu’au 31 décembre.
 
@@ -8321,7 +8108,6 @@ Ainsi, au 31/12/2018, le solde budgétaire est déficitaire à hauteur de -101 0
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 219 -->
 
 Comme précédemment évoqué, la variation de trésorerie au 31/12/2018 est de -96 674 €. Elle se compose d’un prélèvement sur la trésorerie fléchée, notamment celle spécifique au PITE, et d’un abondement de la trésorerie non fléchée.
 
@@ -8355,7 +8141,6 @@ La préservation des milieux, qu’il s’agisse d’espaces forestiers, de terr
 Le réseau des espaces protégés, totalisant près de 53 000 ha, a poursuivi ses différentes missions, avec la contribution à la connaissance des espèces et de leurs habitats et l’identification et la mise en œuvre des meilleures pratiques de gestion. Le programme LIFE portant sur les canards hivernants dans la RNN de la baie de l’Aiguillon s’est poursuivi en 2018.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 ### Axe 2 : Améliorer la connaissance pour une expertise solide en matière de faune sauvage
 
@@ -8382,7 +8167,6 @@ La mise en œuvre de ce schéma d’organisation doit permettre des économies s
 En parallèle une démarche de modernisation et de rationalisation du parc immobilier a été lancée dans le cadre du schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement, donnant la priorité à une installation dans des bâtiments publics et particulièrement dans des locaux de l’État et des opérateurs de l’environnement notamment l’AFB, dès lors que de tels locaux sont disponibles dans le secteur recherché et que leur dimensionnement et leur aménagement correspondent aux « exigences métiers » des agents de l’ONCFS.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 221 -->
 
 L’établissement poursuit enfin la réduction de son parc automobile (baisse de 10 % en 5 ans). Cette réduction s’accompagne d’un rajeunissement du parc qui permet de réduire les coûts d’entretien. A noter enfin que, conformément aux exigences du Premier Ministre quant au parc automobile de l’État, l’ONCFS n’achète plus que des véhicules diesels à compter de 2018.
 
@@ -8417,7 +8201,6 @@ Des subventions de fonctionnement ont été accordées au titre de la gestion d�
 S’agissant de la cohérence entre la comptabilisation de l’établissement dans le compte de résultat et le tableau de financement de l’État, d’une part les montants de transfert mentionnés dans le tableau de financement de l’État ne sont pas comptabilisés comme tels par l’établissement d’autre part des écarts de temps peuvent intervenir entre le moment où la subvention est comptabilisée et celui où elle est versée.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 Par ailleurs, les montants des financements de l’État ne correspondent pas à la ligne « financements de l’État fléchés » du tableau du compte financier 2018 pour deux raisons :
 
@@ -8468,7 +8251,6 @@ L’écart entre le BI et les comptes s’agissant des subventions État est not
 La capacité d’autofinancement (CAF) reste à un niveau satisfaisant (légère baisse de 2,2 M€ par rapport à 2017 mais nette amélioration par rapport à la prévision 2018), et s'établit à 3,23 M€, soit 89 % des ressources d’investissement.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 223 -->
 
 Compte tenu de l’évolution de la situation patrimoniale en droit constaté (ressources d’investissement à 0,4 M€ - emplois à 2,09 M€ soit une sous-exécution de 1,5 M€ des investissements par rapport à la prévision 2018), le fonds de roulement est majoré de 1,54 M€. Compte tenu de ces variations, le niveau du fonds de roulement est de 46,79 M€ au 31 décembre 2018, et le niveau final de la trésorerie s’établit à 47,43 M€.
 
@@ -8512,7 +8294,6 @@ Les évolutions sont commentées au niveau des autorisations budgétaires.
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p224-t126 pages=224 -->
 - **Unité** : (en milliers d’euros)
@@ -8553,7 +8334,6 @@ o Redevance pour la délivrance du permis de chasser : 0,898 M€ contre 0,993 M
 -Au titre des financements de l’État (0,398 M€ contre 0,469 M€ en 2017) ont notamment été versés au titre de la convention du réseau SAGIR (réseau national de surveillance épidémiologique des oiseaux et des mammifères sauvages terrestre). Les autres financements publics se sont élevés à 0,287 M€ (contre 0,036 M€ en 2017) au titre des conventions SMPE, des conventions Domaines Grandes Cabanes ou des frais liés aux recettes fléchées.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 225 -->
 
 -Les recettes fléchées, représentant 2 % des recettes totales, diminuent de 6 % par rapport à 2017, et s’élèvent à 2,02 M€, due pour une grande partie à des ajournements ou annulations de la part des financeurs pour les conventions sur recettes fléchées. 0,508 M€ ont été constatés sur le financement de l’État (via l’ASP) pour des subventions relatives aux contrats aidés et à la brigade « Loups ».
 
@@ -8585,7 +8365,6 @@ Les restes à payer s’élèvent à 4,6 M€ à fin 2018, en hausse de 0,3 M€
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p226-t126 pages=226 -->
 - **Unité** : (en milliers d’euros)
@@ -8637,7 +8416,6 @@ En LFI 2018, le plafond d’emplois s’élevait à 1471 ETPT, et le schéma d'e
 Parmi les 65 ETPT emplois hors plafond, 10 ETPT étaient consacrés à des conventions sur recettes fléchées, et 6 ETPT étaient des apprentis en 2018. 8 ETPT hors plafond relevaient également de la Brigade Loups. La diminution des emplois hors plafond par rapport à 2017 s'explique essentiellement par la baisse des contrats aidés en 2018.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 227 -->
 
 ### Parcs nationaux
 
@@ -8658,7 +8436,6 @@ La structuration et l'entretien d’un réseau d’équipements d’accueil du p
 La sensibilisation des différents publics aux missions confiées aux établissements publics des parcs et aux grands enjeux environnementaux, réalisée en application d’une politique d'éducation et d’accueil du public ambitieuse, a permis la poursuite de très nombreuses actions destinées au public scolaire et la participation des établissements aux manifestations locales comme à certains grands événements nationaux et internationaux.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 Les actions d’information à destination des  populations locales ont été  intensifiées pour faciliter et faire connaître la mise en œuvre des chartes, aujourd’hui toutes validées, ainsi que les nombreuses opportunités qu'elles offrent aux territoires et aux acteurs locaux. Les supports de communication ont été réactualisés et plusieurs sites internet modernisés et rendus plus interactifs, en particulier ceux consacrés à la pratique de la randonnée dans les parcs.
 
@@ -8686,7 +8463,6 @@ Les crédits d’intervention du programme 113 ont notamment financé (outre les
 Des crédits à hauteur de 0,238 M€ du programme 112 (Impulsion et coordination de la politique d'aménagement du territoire) au titre du FNADT (concernant notamment les soldes de subvention pour le projet Grand Tour des Ecrins, projet Marque inter-parcs nationaux, l'étude de requalification de la maison Valbergane, la requalification du site des Merveilles – gravures rupestres Mont Bégo ou encore la qualification de l’offre touristique des PN alpins, programme Agro-transformation en Guyane) et 0,05 M€ du programme 175 (Patrimoines) pour la mission de conservation des gravures rupestres du Mont Bégo (pour la surveillance du site et l’emploi de personnels saisonniers dédiés) ont également été attribués. Le programme 123 a également financé à hauteur de 0,082 M€ l’opération Karugéo en Guadeloupe et notamment le développement d’un SIG. Outre les contributions aux emplois d’avenir, l’ASP a également versé des cofinancements (par exemple dans le cadre de Natura 2000 par le biais du FEADER).
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 229 -->
 
 Concernant la cohérence entre la comptabilisation des parcs dans leurs comptes de résultat et le tableau de financement abrégé par rapport au tableau de financement de l’État, les écarts viennent :
 
@@ -8733,7 +8509,6 @@ Concernant la cohérence entre la comptabilisation des parcs dans leurs comptes 
 Les niveaux de fonds de roulement et de trésorerie en fin d’exercice sont, globalement sur l’ensemble des parcs, deux à trois fois supérieurs aux BI du fait, notamment, d’une prévision particulièrement prudentielle.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -8804,7 +8579,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 4 080 491
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 231 -->
 
 Les dépenses de fonctionnement représentent 21 % des dépenses totales en CP des parcs nationaux en 2018. Leur évolution est toutefois hétérogène entre parcs nationaux. Cette augmentation globale s’explique notamment par les dépenses liées aux projets cofinancés. Des économies ont été réalisées sur quelques postes de dépenses, notamment les véhicules (hors carburants)
 
@@ -8827,7 +8601,6 @@ Les recettes fléchées sont en hausse de 4 % entre 2017 et 2018. On peut remarq
 La trésorerie des parcs nationaux est impactée par les opérations fléchées dont les dépenses et les recettes sont souvent en décalage entre les exercices (fonds européens notamment). Les parcs nationaux essaient dans la mesure du possible de valoriser leurs masses salariales dans le cadre d’opérations cofinancées, afin d’éviter de faire peser sur leurs trésoreries des décaissements trop importants.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p232-t151 pages=232 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8886,7 +8659,6 @@ Les opérations pour compte de tiers sont pour une part importante des reverseme
 En LFI 2018, le schéma d'emplois des parcs nationaux s’élevait à -3 ETP, pour un plafond d’emplois fixé à 792 ETPT.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2018 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 233 -->
 
 Afin de prendre en compte le remboursement de 2 ETP/ETPT issu d’un arbitrage en gestion 2017 destiné à renforcer les moyens mis à disposition des parcs nationaux, en allégeant leur schéma d’emplois et en renforçant en parallèle celui de l’AFB, le schéma d’emplois des parcs nationaux notifié par la tutelle a été fixé à –5 ETP en 2018.
 
@@ -8895,7 +8667,6 @@ Le schéma d’emplois réellement exécuté en 2017 s’est élevé à -5,6 ETP
 Concernant les emplois hors plafond (56 ETPT), ceux-ci sont essentiellement en 2018 des contrats aidés (18 ETPT) et des emplois fléchés sur conventions après appel à projets (Life, Natura 2000, Lemed Ibex, Géonature, Leader, Alcotra CclimaTT notamment) pour 37 ETPT.
 
 <!-- p. 235 -->
-<!-- entete-page: PROGRAMME 159 -->
 
 # Expertise, information géographique et météorologie
 
@@ -8912,7 +8683,6 @@ Concernant les emplois hors plafond (56 ETPT), ceux-ci sont essentiellement en 2
 <!-- /sommaire -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Expertise, information géographique et météorologie Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8949,7 +8719,6 @@ Dans le cadre du programme « Action publique 2022 » lancé par le Gouvernement
 Missionnée par le Premier ministre dans le cadre de la démarche « Action publique 2022 », la députée Valéria Faure-Muntian a remis son rapport en juillet 2018. Ce rapport souligne le rôle de l’IGN en tant qu’acteur public central et reconnu de la production de données géographiques souveraines aux côtés d’un nombre d’acteurs importants produisant  de la donnée géographique pour leurs propres besoins.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie RAPPORT ANNUEL DE PERFORMANCES Programme n° 159 237 -->
 
 L’action 13 porte la SCSP de Météo-France qui traduit le financement des attributions de l’État en matière de prévision et de recherche météorologiques et climatiques.
 
@@ -8968,7 +8737,6 @@ Le HCESSIS est chargé de représenter la France dans les instances européennes
 Le Dispositif local d’accompagnement (DLA) permet aux structures de l’Économie sociale et solidaire employeuses (associations, structures d’insertion par l’activité économique, coopérative à finalité sociale) de bénéficier d’accompagnements dans leurs démarches de création, de consolidation et de développement de l’emploi. C’est un dispositif public présent sur tout le territoire qui a accompagné près de 6 000 structures depuis 2003. Les DLA font l’objet d’un partenariat financier entre l’État, la Caisse des dépôts et consignations, le fonds social européen, les régions, les départements, les communes et les structures intercommunales. La majeure partie des crédits consacrés au soutien au DLA sont gérés au niveau déconcentré.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Expertise, information géographique et météorologie Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 <!-- tableau id=p238-t155 pages=238 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -8989,7 +8757,6 @@ Le Dispositif local d’accompagnement (DLA) permet aux structures de l’Écono
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise, information géographique et météorologie Programme n° 159 239 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9024,7 +8791,6 @@ Sous-indicateur 1.1.2 Indicateur N= Nombre de publications N-1/ Nombre de cherch
 Sous-indicateur 1.1.3 Numérateur : seules sont retenues les publications dans des revues scientifiques de rang A, d’impact au sens de l’ISI web supérieur à 1. Il s’agit de revues qui se situent au meilleur niveau international et qui disposent d’un comité de lecture qui sélectionne les articles dont la publication est proposée par leurs auteurs. Toutes les publications de ce type signées ou cosignées par Météo-France sont comptabilisées (compte de présence).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Expertise, information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Dénominateur : les chercheurs pris en compte sont ceux qui font l’objet d’une évaluation de type recherche, présents au sein de Météo-France et dans le laboratoire en cotutelle Météo-France-CNRS.
 
@@ -9069,7 +8835,6 @@ Sous-indicateur 1.2.3 Le pourcentage repose sur le niveau de recettes encaissée
 - Dénominateur : il est constitué par l’ensemble des recettes de l’établissement, y compris la subvention pour charge de service public (SCSP) et les ressources fiscales sur l’année considérée.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise, information géographique et météorologie Programme n° 159 241 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -9104,7 +8869,6 @@ Pour l'IGN
 L’exécution 2018 fait état d’un taux de ressources propres en retrait par rapport à 2017. Ainsi entre 2017 et 2018, le taux de ressources propres est passé de 38,2 % à 34,3 % soit une baisse des recettes sur le chiffre d’affaires 8,61 M€. Ce résultat moins bon qu’attendu se justifie essentiellement par un décalage de recettes de 2018 sur les exercices budgétaires suivants. En effet, la signature d’un nouveau grand contrat initialement prévue en 2018 et décalée en 2019 ainsi que la redéfinition de spécifications techniques sur le projet Géomaps ont conduit à un niveau de recettes moins bon qu’attendu minorant ainsi le poids des ressources propres dans le financement de l’institut. Les recettes attendues initialement en 2018 seront encaissés lors des exercices budgétaires suivants.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Expertise, information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Pour Météo-France
 
@@ -9141,7 +8905,6 @@ Mode de calcul : L’indicateur est calculé par le ratio suivant : Numérateur 
 Le résultat 2018 (7 %) est en hausse par rapport à 2017 (6 %) et conforme aux objectifs fixés à l’opérateur. La montée en puissance des actions de partenariat et d'innovation traduit la priorité affirmée et les efforts consentis pour tourner davantage l'établissement vers les collectivités territoriales. Un reporting spécifique avait été mis en place dans ce but, de même qu'un suivi mensuel des actions menées.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise, information géographique et météorologie Programme n° 159 243 -->
 
 ### OBJECTIF N° 3
 
@@ -9186,7 +8949,6 @@ L’optimisation de cet indicateur est liée à la mise en place des actions sui
 La cible 2018 est largement dépassée car la fixation de l’objectif anticipait un ralentissement de l’augmentation du volume de données consultées en 2018 du fait de l’impact que la migration d’hébergement du Géoportail vers la plateforme interministérielle Oshimae aurait pu avoir sur la disponibilité de l’infrastructure. L’année 2018 a finalement vu se confirmer l’augmentation des volumes de données consultées déjà constatée les années précédentes, la migration, qui ne sera achevée que début 2019, n’ayant pas eu d’incidence sur la disponibilité du système. Cette augmentation suit donc la tendance constatée depuis plusieurs années. Elle est soutenue par la mise en place et la confirmation de contrats importants en 2018 ainsi que par l’enrichissement continu des données mises à disposition.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Expertise, information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 4
 
@@ -9220,7 +8982,6 @@ Sous-indicateur 4.1.1 Au cours de l’année 2018, on dénombre 77 épisodes de 
 Sous-indicateur 4.1.2 En 2018, le sous-indicateur conserve la valeur record atteinte en 2017 (79.3 %), et reste au-dessus de son objectif. Le modèle à maille très fine AROME a bénéficié de l’amélioration de la qualité de ses prévisions de rafales consécutive à la mise au point effectuée sur la chaîne opérationnelle en décembre 2017. Le gain apporté par le modèle à haute résolution AROME par rapport aux modèles globaux ARPEGE et IFS, à maille moins fine, a été particulièrement remarquable en cette année 2018, notamment lors des vagues orageuses du printemps.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise, information géographique et météorologie Programme n° 159 245 -->
 
 ### OBJECTIF N° 5
 
@@ -9253,7 +9014,6 @@ Les chiffres pour l’année N ne sont disponibles qu’en avril-mai de l’ann�
 Du fait du délai nécessaire à la conclusion des enquêtes statistiques, les données définitives ne sont pas disponibles, la prévision 2018 étant envisagée en hausse par rapport au résultat 2017.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Expertise, information géographique et météorologie Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9304,7 +9064,6 @@ Du fait du délai nécessaire à la conclusion des enquêtes statistiques, les d
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Expertise, information géographique et météorologie Programme n° 159 247 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9339,7 +9098,6 @@ Du fait du délai nécessaire à la conclusion des enquêtes statistiques, les d
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Expertise, information géographique et météorologie Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p248-t237 pages=248 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9374,7 +9132,6 @@ Du fait du délai nécessaire à la conclusion des enquêtes statistiques, les d
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Expertise, information géographique et météorologie Programme n° 159 249 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9419,7 +9176,6 @@ Du fait du délai nécessaire à la conclusion des enquêtes statistiques, les d
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Expertise, information géographique et météorologie Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p250-t138 pages=250 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -9456,7 +9212,6 @@ Du fait du délai nécessaire à la conclusion des enquêtes statistiques, les d
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 251 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9501,7 +9256,6 @@ Les crédits inscrits en PLF 2018 ont fait l’objet d’une minoration de 333 9
 Le programme 159 a connu deux modifications de maquette à l’occasion de la préparation du PLF 2018, sous forme de transferts entrants. La première modification a concerné les crédits du Commissariat général au développement durable (CGDD). Jusqu’alors portés par le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables », ces crédits ont été inscrits au programme 159 afin de bâtir un programme spécifique dédié à l’expertise au sein du MTES.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La seconde modification de maquette a concerné les crédits dédiés à l’économie sociale et solidaire (ESS). Ces crédits étaient jusqu’alors portés par deux programmes : le programme 134 « Développement des entreprises et du tourisme » et le programme 103 « Accompagnement des mutations économies et développement de l’emploi ». Afin de permettre au  Haut commissariat à l'économie sociale et solidaire et à l'innovation sociale (HCESSIS), créé en 2017, d’assurer de façon cohérente sa mission d’animation et de développement de l’ESS, ces crédits ont été regroupés au sein d’une action dédiée, sur le programme 159.
 
@@ -9564,7 +9318,6 @@ En 2018, 223,5 k€ ont été rattachés en AE=CP et répartis comme suit :
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 253 -->
 
 La réserve de précaution a été intégralement annulée par la loi de finances rectificative n° 2018-1104 du 10 décembre 2018. Le programme a procédé en début de gestion à deux mouvements de fongibilité destinés à soutenir les crédits dédiés aux dispositifs locaux d'accompagnement (DLA) : 1,5 M€ en AE et en CP destinés initialement à la SCSP de l’IGN, et 97 k€ en CP correspondant aux reports de crédits pour la Mission d’information géographique.
 
@@ -9609,7 +9362,6 @@ Le projet pérennise le Géoportail dans une nouvelle infrastructure maîtrisée
 Le marché relatif au projet venant d'être notifié, les écarts entre les coûts estimés avant le lancement du marché et après notification sont en cours d'évaluation. Ils seront communiqués à l'occasion de la prochaine mise à jour lors de l'actualisation des grands projets. La tendance est à une diminution des coûts par rapport à ce qui avait été prévu. Pour ce qui concerne la durée du projet, aucun changement n'est prévu à ce stade.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -9659,14 +9411,12 @@ En 2018, les CPER ont profité notamment à des communes, communautés et à des
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 255 -->
 
 En plus de leur subvention pour charges de service publique, le Cérema, l’IGN et Météo-France ont reçu des crédits, en provenance du programme 148 « Fonction publique », pour contribuer au financement de l’apprentissage dans la fonction publique, pour un total de 209 k€. L’IGN a également reçu 96 k€ du programme 159, via un fonds de concours de la Caisse des dépôts et consignations au titre du PIA3.
 
 Des subventions à des associations ont versées par erreur en catégorie 32 en région, les commentaires de la justification au premier euro ci-dessous présentent l'exécution retraitée de ces erreurs.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p256-t161 pages=256 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -9702,7 +9452,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 257 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -9715,7 +9464,6 @@ Concernant l’action 14, il est nécessaire de différencier les restes-à-paye
 Pour ce qui est de la sous-action 01,  les paiements sur les engagements des années antérieures dépendent des rythmes de décaissement prévus dans le cadre de conventions pluriannuelles passées entre le HCESSIS et des acteurs de l’ESS. Le rythme des paiements varie ainsi selon l’état d’avancement des projets conventionnés. Ainsi, en 2019, le HCESSI devrait régler pour 1,6 M€ d’engagements sur années antérieures. En 2020, ce montant est estimé à 2,6 M€, en 2021 il est estimé à 2 M€, et en 2022 à 2,98 M€.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9759,7 +9507,6 @@ Les crédits ont financé des travaux et études économiques et méthodologique
 - le soutien à la mise en œuvre de démarches éco-responsables chez les acteurs publics et privés, conduisant à mettre en place diverses actions en faveur de l’adoption de modes de consommation et de production durables, notamment par la promotion des écolabels, l’investissement socialement responsable, la mise en œuvre du plan national pour l’achat public durable, la mobilisation des établissements publics et entreprises publiques pour un comportement durable.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 259 -->
 
 En outre, ces crédits ont financé la gestion du fonds d'indemnisation des commissaires enquêteurs (décret n° 2002-1341 du 5 novembre 2002) assurée par la Caisse des dépôts et consignations.
 
@@ -9792,7 +9539,6 @@ Ces crédits relevant de la direction de la recherche et de l’innovation (DRI)
 - la capitalisation des données et la diffusion des enjeux et des solutions.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 4. Études et enquêtes en matière d’observation et de statistiques : 4 040 131 € en AE et 3 694 967 € en CP.
 
@@ -9828,7 +9574,6 @@ Les dépenses d’investissement du CGDD ont été de 121 314 € en AE et de 32
 Elles correspondent principalement au financement du projet « refonte de l’enquête commercialisation des logements neufs », à la collecte et au traitement de l’enquête déchet, aux travaux de réflexion et de conception autour de la mise à disposition des données statistiques et à la généralisation de la collecte par Internet pour l’ensemble des enquêtes de service.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 261 -->
 
 <!-- tableau id=p261-t151 pages=261 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9867,7 +9612,6 @@ Les crédits d’intervention pour la promotion du développement durable ont fi
 Cette enveloppe couvre le financement de la contribution du MTES au GIS Sol (groupement d’intérêt scientifique Sol), dans le cadre de la convention menée en partenariat avec le ministère chargé de l'agriculture, l'institut national de la recherche agronomique (INRA), l’agence de l'environnement et de la maîtrise de l'énergie (ADEME), l'Institut de Recherche et Développement (IRD)  et l'Institut national de l'information géographique et forestière (IGN). Le GIS SOL est le programme d'acquisition de données sur la qualité et la nature de l'ensemble des sols français et de leur évolution.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 5. Interventions en matière de pilotage du réseau scientifique et technique (284 210 € en AE et 456 010 € en CP)
 
@@ -9891,7 +9635,6 @@ Ces dépenses concernent des dépenses d’interventions qui intéressent l’ac
 L’action 11 du programme 159 « Expertise, information géographique et météorologie » est intégralement constituée de la subvention pour charges de service public (SCSP) du Centre d’études et d’expertise pour les risques, l’environnement, la mobilité et l’aménagement (Cérema). Le Cérema est un établissement public à caractère administratif créé le 1 er janvier 2014 par la loi n° 2013-431 du 28 mai 2013 et le décret n° 2013-1273 du 27 décembre 2013. Ce centre de ressources et d’expertise scientifique et technique interdisciplinaire apporte son concours à l’élaboration, à la mise en œuvre et à l’évaluation des politiques publiques du MTES et du MCTRCT dans ses différents domaines de compétence, offrant une vision transversale au service du développement durable.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 263 -->
 
 La présentation des actions du Cérema, de son budget, de ses effectifs et de son investissement est détaillée dans le volet "opérateurs" du PAP.
 
@@ -9940,7 +9683,6 @@ La consommation négative est due à un retrait d’AE avant clôture d’un dos
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’action 12 « Information géographique et cartographique » du programme 159 « Expertise, information géographique et météorologie » est constituée de la subvention pour charges de service public (SCSP) de l’Institut de l’information géographique et forestière (IGN) et des crédits dévolus au pilotage de la politique d’information géographique.
 
@@ -9968,7 +9710,6 @@ Le montant de la subvention pour charges de service public (SCSP) de l’IGN (88
 En 2018, l’IGN a consacré 75,37 M€ au titre de la sous-action 1, pour ses missions de production d’information géographique et cartographique. L’année 2018 est marquée par un tournant dans le positionnement stratégique de l’institut. L’action de l’IGN se situe pleinement dans la modernisation de l’action publique en saisissant les opportunités offertes par la stratégie de l’État-plateforme. Ainsi, durant l’année 2018, l’IGN a renforcé ses actions pour comprendre les besoins et adapter son offre d’appui aux politiques publiques locales et nationales.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 265 -->
 
 Au cœur des activités de l’IGN, sa mission de producteur de données regroupe un ensemble de productions qui font de l’IGN un acteur important de la modernisation numérique de l’État. Parmi les réalisations 2018 figurent notamment les référentiels suivants :
 
@@ -10007,7 +9748,6 @@ Enfin, l’IGN a apporté en 2018 son soutien et son expertise métier à l’in
 La sous-action 12.2 « Recherche dans le domaine de l’information géographique » retrace la part de la SCSP de l’IGN consacrée au financement des activités de recherche et développement. Cette sous-action est mise en œuvre par la direction de la recherche et de l’enseignement de l’IGN qui a donné de nombreux motifs de satisfaction.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En matière d’enseignement supérieur, l’année 2018 a été marquée par une rentrée universitaire particulièrement réussie. L’ENSG comprend plus de 400 élèves au total dont près de 180 inscrits dans le cycle principal d’ingénieur. L’ENSG est également devenue la toute première école d’ingénieur à obtenir pour 5 ans le label 4DIGITAL décerné par la conférence des grandes écoles certifiant ainsi son processus de formation à distance.
 
@@ -10030,7 +9770,6 @@ La quasi-totalité des actions financées correspond à la mise en œuvre des ex
 -Les activités d’animation exercées par l’AFIGÉO pour la communauté des acteurs du domaine de l’information géographique. Cette action nécessite chaque année 15 000 € en AE=CP. Mais de manière exceptionnelle une subvention pluriannuelle a été mise en place en 2018 afin de permettre à l’AFIGÉO de modifier son modèle économique et d’élargir son action, ce qui a consommé 64 000 € en AE=CP sur 2018.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 267 -->
 
 <!-- tableau id=p267-t151 pages=267 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -10064,7 +9803,6 @@ L'action 13 représente le financement des attributions de l’État en matière
 Cette sous-action correspond à la mission principale de l’opérateur Météo-France et mobilise l’ensemble des infrastructures et des moyens techniques (systèmes d’observation, supercalculateur, systèmes de production et de diffusion, réseau territorial, etc.) ainsi que l’essentiel des compétences dont il dispose. L’activité de l’établissement repose essentiellement sur des réseaux et des infrastructures complexes, dédiés à l'observation, à la modélisation, au traitement et à la diffusion de l’information. Ces réseaux et infrastructures constituent un socle cohérent dont la globalité est indispensable au bon fonctionnement et à la réalisation de l’ensemble des missions de service public. Ainsi, l'observation est un pré-requis à la prévision météorologique et au suivi climatique. De même, avec le développement de la prévision numérique (qui est un élément fondamental pour l’élaboration des prévisions), l’exploitation des données et des modèles suppose des moyens de calcul de grande ampleur et un système d’information particulier. Les différentes activités de cette sous-action concernent plus particulièrement l’observation de l’atmosphère, de l’océan superficiel et du manteau neigeux, la prévision de leur évolution ainsi que la conservation de la mémoire du climat et l’analyse des changements constatés. Elles impliquent en outre la diffusion des informations produites : mise à disposition des prévisions sur un système de communication diversifié (Internet et services web ou mobiles, transmissions spécialisées, etc.) et surtout avertissement des autorités en charge de la sécurité et du grand public sur les risques météorologiques.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 2 - Recherche dans le domaine météorologique
 
@@ -10099,7 +9837,6 @@ La subvention versée au titre de l’action 13 du programme 159 a été consomm
 - à la diffusion des connaissances et des données météorologiques.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 269 -->
 
 Le reste du montant de la subvention (~20,6 M€) a été consacré au financement des activités de recherche propres à l'établissement. Ces activités viennent en support de l’ensemble des métiers de Météo-France. La recherche est la source des innovations mises en œuvre ultérieurement en matière d’observation, de prévision numérique du temps et du climat. Elle contribue à une meilleure connaissance de la physique de l’atmosphère. Elle vise également la compréhension, la représentation et la prévision des phénomènes climatiques. C'est une priorité forte dans les activités de Météo-France, priorité qui s’inscrit dans un cadre fortement internationalisé. Les actions de recherche menées par Météo-France en 2018 ont porté principalement sur :
 
@@ -10143,7 +9880,6 @@ D’autres opérations ont au contraire majoré l’enveloppe des crédits de l�
 Pour donner une vision fidèle des dépenses réalisées au titre de l’ESS, la consommation affichée dans le tableau ci-dessus doit également être corrigée d’erreurs d’imputation à hauteur de 16 224 € en AE et de 10 018 € en CP. La consommation ainsi corrigée est de 17 469 305 € en AE et de 12 885 612 € en CP.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -10187,7 +9923,6 @@ I. Développement de l'économie sociale et solidaire (6,8 M€ en AE et 4,3 M�
 Le HCESSIS soutient les centres de ressources de l’ESS, les organismes de recherche, les têtes de réseaux et les organismes fédérateurs de l’ESS, notamment ceux dont le rôle a été conforté par la loi relative à l’économie sociale et solidaire du 31 juillet 2014 (la Chambre française de l’ESS et le Conseil national des chambres régionales de l’ESS), dans leurs actions de promotion de l’ESS, de structuration des acteurs de l’ESS et d’accompagnement des entreprises et des porteurs de projet tant au niveau national que territorial. Ce soutien sert d’effet levier pour encourager l’engagement financier d’autres partenaires, régions ou autres acteurs privés de l’économie sociale et solidaire ou de l’économie classique. Chaque convention fait l’objet d’un rapport d’activité analysé par les services du HCESSIS et intégrant l’analyse des résultats atteints. Par ailleurs, des crédits sont délégués aux services compétents en régions (secrétariats généraux pour les affaires régionales ou DIRECCTE) et participent au financement des chambres régionales de l’ESS (CRESS) par le biais de conventions pour permettre l’exécution des missions qui leur ont été confiées par la loi du 31 juillet 2014.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 271 -->
 
 \2. Programme French Impact (3 M€ en AE et 1 M€ en CP)
 
@@ -10214,7 +9949,6 @@ En 2018, l’État a également participé, à hauteur de 732 000 € en AE=CP, 
 L’exécution globale sur le Dispositif local d’accompagnement s’établit à 10 128 223 € en autorisations d’engagement et 8 098 008 € en crédits de paiement.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -10246,7 +9980,6 @@ L’exécution globale sur le Dispositif local d’accompagnement s’établit �
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 273 -->
 
 <!-- tableau id=p273-t138 pages=273 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -10269,7 +10002,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -233 -197
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10317,7 +10049,6 @@ On note une hausse de plus de 2 M€ des recettes commerciales, la progression l
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 275 -->
 
 En complément de la subvention pour charges de service public versée par l’État à l’opérateur au titre du programme 159, les autres financements provenant de l’État dont bénéficie Météo-France correspondent :
 
@@ -10362,7 +10093,6 @@ En complément de la subvention pour charges de service public versée par l’�
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 L'exécution du budget 2018 est globalement conforme aux prévisions initiales. On note ainsi un solde budgétaire légèrement déficitaire (écart de moins de 1 M€ par rapport aux prévisions du budget initial) et un apport au fonds de roulement de près de 1 M€. Le résultat comptable est, lui, assez significativement déficitaire (-4,3 M€, déficit en deçà néanmoins de celui de 2017). Ce chiffre doit être relativisé, les principaux écarts avec les chiffres du BI concernant des écritures comptables sans flux financiers associés (avec, d'une part, une significative augmentation des provisions correspondant à la valorisation des jours déposés par les agents de Météo-France sur leur Compte Épargne Temps et, d'autre part, une baisse d'environ 1 M€ des reprises au résultat des financements rattachés à des actifs). Le respect global des trajectoires esquissées initialement, tant en termes de dépenses que de recettes, témoigne de la rigueur avec laquelle Météo-France a prévu et exécuté ce budget. Ceci a également été rendu possible par le strict respect du cadre fixé par le projet de loi de finances 2018 (la subvention pour charges de service public perçue par l'établissement étant strictement équivalente - hors réserve de précaution - au montant inscrit en LFI). S’agissant des recettes, en complément des financements de l’État décrits précédemment, les principales ressources dont dispose Météo-France correspondent :
 
@@ -10411,7 +10141,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 277 -->
 
 Le niveau du taux de consommation des crédits de fonctionnement et d’investissement doit être souligné : si l’on excepte les dépenses liées aux contrats de recherche (pour lesquelles, les prévisions comportent une importante marge d’erreur liée à la difficulté d’établir plus de 6 mois à l’avance une liste des projets auxquels Météo-France va participer et la chronologie exacte de chacun d’entre eux), ce taux s’élève à 99,7 % pour l’enveloppe de fonctionnement et à 99,4 % pour l’enveloppe d’investissement.
 
@@ -10460,7 +10189,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 781
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p278-t164 pages=278 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10513,7 +10241,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 781
 L’exercice 2018 se caractérise par une sous-exécution du schéma d’emplois pour les personnels « sous plafond ». La LFI 2018 prévoyait un schéma d’emplois de -95 ETP. L’établissement ayant exécuté en 2017 -36 ETP de schéma d’emplois au-delà de l’effort demandé en LFI (-96 ETP au regard de -60 ETP initialement fixés), le schéma d’emplois effectif demandé en 2018 s’élevait à -59 ETP. Il a été réalisé au niveau de -71 ETP, soit -12 ETP au-delà de l’effort demandé.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 279 -->
 
 Cet écart de trajectoire a été amplifié par un ralentissement des recrutements décidé après qu’il a été constaté que le nombre de départs à la retraite était inférieur aux prévisions (110 au lieu de 130 initialement prévus). Par ailleurs, d’autres départs, non prévus initialement, sont intervenus en fin d’année, les délais nécessaires au processus de recrutement n’ayant pas permis de pourvoir les postes ainsi libérés avant la fin de l’exercice. L’établissement comptait en conséquence 2868 ETP au 31 décembre 2018.
 
@@ -10528,7 +10255,6 @@ L’institut a également continué le développement de nouvelles bases de donn
 En s’appuyant notamment sur cette plateforme, l’IGN a continué ses actions en faveur du développement des usages des données. Une version 3 du Géoportail de l’urbanisme a été développée en collaboration avec la Direction de l’habitat, de l’urbanisme et des paysages (DHUP) du MTES afin d’offrir une interface applicative programmable (API) pour l’exploitation des données, qui a notamment été utilisée pour un outil de dépôt des autorisations d’urbanisme et pour la connexion avec le logiciel @ctes du ministère de l’intérieur (outil du contrôle de légalité). En parallèle, plusieurs projets portés par des startups ou des PME innovantes ont bénéficié du soutien de l’IGN au titre du dispositif IGNfab. Des jalons importants ont été franchis. Un nouvel appel à projets IGNfab a été lancé dont les résultats seront très prochainement annoncés.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 Enfin, l’année 2018 a été marquée par des réflexions approfondies en vue de préparer le lancement, en fin d’année, de l’élaboration d’un nouveau contrat d’objectifs et de performance (COP). Après une mission de réflexion prospective sur l’IGN conduite par le Conseil général de l’environnement et du développement durable (CGEDD) et le Conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER) et dont les conclusions ont été rendues en novembre 2017, le Ministre d’État, ministre de la Transition écologique et solidaire, a mandaté le directeur général de l’IGN pour élaborer un nouveau projet d’établissement. Celui-ci a été rédigé au premier trimestre 2018 puis transmis au Ministre qui en approuvé les grandes lignes en avril, enjoignant le directeur général de conduire les adaptations d’organisation nécessaires à la mise en œuvre dudit projet. L’institut s’est ainsi résolument engagé dans un travail de préfiguration de sa nouvelle organisation, qui a été déployée le 1er janvier 2019. Parallèlement, le Premier ministre a confié une mission à Madame la députée Valéria Faure-Muntian pour analyser le besoin de données géographiques souveraines ainsi que la répartition des rôles et les modalités de coordination des divers acteurs publics intervenant dans l’élaboration de ces données. Le rapport de mission a été remis en juillet 2018 et conforte le projet d’établissement.
 
@@ -10559,7 +10285,6 @@ Par ailleurs, l'établissement a reçu des subventions de divers programmes de l
 Enfin, l'IGN a également bénéficié de dotations en fonds propres pour 381 k€, versés par l'Agence nationale  de la recherche (ANR), qui n’est pas mentionnée dans le tableau ci-dessus.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 281 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -10608,7 +10333,6 @@ Le niveau des produits, en recul par rapport à la budgétisation initiale et l�
 - Un moins bon résultat qu’attendu sur les grands projets, qui accusent une baisse des recettes de 2,98 M€ par rapport au budget initial soit 17,44 M€ exécutés en 2018. En effet, la signature d’un nouveau grand contrat pour le compte du ministère des armées initialement prévue en 2018 et décalée en 2019 ainsi que la redéfinition de spécifications techniques sur le projet Géomaps ont conduit à un niveau de recettes moins élévé qu’attendu.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 Les subventions (autres que la SCSP) s’établissent à un niveau supérieur de 3,2 M€ à celui anticipé au budget initial, soit 8,16 M€. Ce chiffre provient notamment :
 
@@ -10637,7 +10361,6 @@ A l’issue de l’exercice comptable 2018, sont constatés les éléments suiva
 - une diminution de la trésorerie de 0,39 M€ entre 2017 et 2018 soit un niveau de trésorerie de 15,23 M€. Pour mémoire, la trésorerie de l’institut demeure préemptée par des avances sur marchés qui se traduiront par de futurs décaissements, notamment dans le cadre du projet Géomaps.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 283 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10682,7 +10405,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p284-t126 pages=284 -->
 - **Unité** : (en milliers d’euros)
@@ -10731,7 +10453,6 @@ Le décalage à 2019 de la signature d’un nouveau grand projet (T-Rex) pour le
 Initialement inscrite au BI 2018 à hauteur de 6,2 M€ en AE et 4,2 M€ en CP, l’enveloppe dédiée aux investissements a été exécutée en 2018 à hauteur de 4,17 M€ en AE et 4,49 M€ en CP. Les budgets rectificatifs adoptés en cours d’exercice ont permis de réajuster à la hausse les crédits de paiement dédiés aux investissements de production de l’IGN. Il convient de souligner que les investissements se situent à des niveaux historiquement bas, compte tenu des contraintes pesant sur l’équilibre financier de l’établissement.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 285 -->
 
 Le niveau de recettes encaissées s’élève à 150,19 M€ soit un niveau en baisse de 7,17 M€ par rapport en 2017 et de 4,17 M€ par rapport à la prévision initiale 2018. Hors SCSP, le niveau de recettes propres s’élève à 61,52 M€ soit une exécution moins bonne qu’attendue par rapport à la budgétisation initiale (65,71 M€).
 
@@ -10777,7 +10498,6 @@ Ce niveau inférieur des encaissements s’explique principalement par :
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p286-t149 pages=286 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10815,7 +10535,6 @@ Ses principales missions consistent à promouvoir les modes de gestion des terri
 Il intervient dans de nombreux domaines techniques des deux ministères : l’aménagement, le développement et la cohésion des territoires, l’urbanisme, le respect de l’environnement, la prévention des risques, la réduction des nuisances, la mobilité et les transports, les infrastructures, ou encore l’habitat et l’innovation.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 287 -->
 
 Ses modes d’interventions sont variés et concernent la recherche et l’innovation, les études générales et l’observation des territoires, l’appui méthodologique et l’assistance aux maîtres d’ouvrage, l’ingénierie, la normalisation et la certification, la capitalisation des savoirs et des savoir-faire et la diffusion des savoirs et des connaissances.
 
@@ -10850,7 +10569,6 @@ Le Cerema a reçu un montant de SCSP de 204 224 K€ en 2018 après mise en rés
 Les transferts à partir des programmes 113 et 181 retracés dans le tableau qui précède correspondent aux commandes du ministère auprès du Cerema (prestations de services) et ont été intégrées au compte de résultat du Cerema sur la ligne « autres subventions », à l’exception de 158 k€ inscrits sur la ligne « ressources de l’État » du tableau de financement abrégé (financement de l’acquisition d’un interrogateur de fibre optique).
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -10907,7 +10625,6 @@ Les charges sont supérieures de 1,1 M€ au prévisionnel. Cette évolution s�
 - les charges de personnel : +1,1 M€. Cette augmentation, prévue au budget rectificatif n° 2 s’explique principalement par des rappels sur rémunération au titre des années antérieures plus importants qu’en 2017 et le doublement de rachats de jours de congés non pris ;
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 289 -->
 
 - les charges de fonctionnement : -2,8 M€. Le Cerema a fortement freiné ces dépenses en cours de gestion afin de faire face à une éventuelle sous-réalisation de recettes, notamment fléchées compte tenu du niveau d’exécution constaté en septembre 2018, et à la variation anticipée à la hausse de la masse salariale, dans l’objectif de maintenir ses grands équilibres ;
 
@@ -10958,7 +10675,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p290-t150 pages=290 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11015,7 +10731,6 @@ Compte tenu d’un effort très significatif, le montant des recettes sur produc
 Compte tenu de l’ensemble de ces éléments, en dépenses et en recettes, le solde budgétaire ressort excédentaire à 3,5 M€ contre une prévision initiale de -0,5 M€.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2018 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 291 -->
 
 <!-- tableau id=p291-t151 pages=291 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11072,7 +10787,6 @@ Alors qu’au budget initial, il était prévu un prélèvement sur la trésorer
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2018 -->
 
 Le plafond d’emploi du Cérema en 2018 était fixé à 2 796 ETPT. L’exécution respecte ce plafond et s’établit à 2 747 ETPT, soit une baisse de 120 ETPT entre 2017 et 2018.
 
@@ -11081,7 +10795,6 @@ En matière de schémas d’emplois, la LFI 2018 prévoyait un effort de -103 ET
 L’établissement comptait en conséquence 2 712 ETP au 31 décembre 2018.
 
 <!-- p. 293 -->
-<!-- entete-page: PROGRAMME 181 -->
 
 # Prévention des risques
 
@@ -11098,7 +10811,6 @@ L’établissement comptait en conséquence 2 712 ETP au 31 décembre 2018.
 <!-- /sommaire -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Prévention des risques Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -11127,7 +10839,6 @@ Dans le domaine des risques liés aux pollutions du sol, les actions ont porté 
 Enfin, le travail de simplification s’est poursuivi avec la mise en place de l’autorisation environnementale qui permet de traiter simultanément les aspects eaux et installations classées des projets mais également défrichement et  espèces protégées, en réduisant les délais d’instruction. L’autorisation environnementale est mise en place depuis mars 2017.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Prévention des risques Programme n° 181 295 -->
 
 ### Déchets et économie circulaire
 
@@ -11148,7 +10859,6 @@ La France s’est fortement investie au niveau européen pour défendre une poli
 Dans le domaine des nanomatériaux, la France poursuit les travaux engagés au niveau national (notamment réalisation de la campagne annuelle de déclaration obligatoire des substances à l’état nanoparticulaire). À l’échelle communautaire, la France a participé activement aux débats et a été l’un des pays moteurs concernant l’évolution des annexes du règlement REACH pour les adapter aux spécificités des nanomatériaux. Ces évolutions ont été adoptées en avril 2018 par les États membres.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Prévention des risques Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Enfin, les DREAL ont maintenu en 2018 leur mission de contrôle sur la thématique des produits chimiques. Le guide des bonnes pratiques pour les substances à l’état nanoparticulaires à destination des inspecteurs et des industriels a été diffusé aux inspecteurs qui commencent à l’utiliser sur le terrain.
 
@@ -11171,7 +10881,6 @@ En matière de risque sismique, les travaux soutenus dans le cadre du plan séis
 D’autres risques font l’objet de politiques publiques de prévention, comme les avalanches, les feux de forêts et les mouvements de terrain. Pour les risques en montagne, un appel à projets a été lancé pour aider les collectivités à initier et élaborer une stratégie de gestion intégrée des risques à une échelle territoriale cohérente.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Prévention des risques Programme n° 181 297 -->
 
 La réalisation des plans de prévention des risques naturels (PPRN) a progressé : au 31 décembre 2018, 11 875 communes étaient couvertes par un PPRN approuvé et 214 communes supplémentaires étaient dotées d’un PPRN prescrit. La nouvelle feuille de route des services déconcentrés, signée par le Ministre début 2019, vise à prioriser l’action en matière de prévention des risques naturels.
 
@@ -11196,7 +10905,6 @@ Ce financement par une dotation budgétaire présente l’avantage d’une plus 
 Une composante importante de cette dotation budgétaire s’inscrit dans le cadre du Grand Plan d’Investissement (GPI) Transition écologique. Il s’agit en particulier des fonds chaleur, qualité de l’air et mobilité, fonds économie circulaire ainsi que le soutien aux réductions de gaspillages dans les PME. Pour 2018, ce sont d’ores et déjà 164 millions supplémentaires qui ont été alloués à l’ADEME au titre du GPI.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Prévention des risques Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11219,7 +10927,6 @@ Une composante importante de cette dotation budgétaire s’inscrit dans le cadr
 ### INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 299 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11262,7 +10969,6 @@ Sont également comptabilisées, avec un coefficient 1, les suites formelles des
 En 2018, le nombre total pondéré de contrôles des installations classées sur les effectifs de l’inspection des installations classées (20,0 contrôles pondérés par ETP, soit 14,1 contrôles non pondérés par ETPT technique) est en retrait par rapport à 2017 (20,4 contrôles pondérés par ETP, soit 15 contrôles non pondérés par ETPT technique), dont la réalisation était similaire à 2016 (20,5 contrôles pondérés par ETP). Il reste inférieur à la cible (21) contenue dans le PAP 2018.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Les contrôles sur site constituent un des volets de la police des installations classées, avec l’instruction des dossiers ICPE, l’examen des études de danger, ou encore l’analyse des résultats d’analyse des rejets, qui peuvent se traduire notamment par des arrêtés préfectoraux complémentaires. Le temps consacré aux contrôles sur site est suivi tout particulièrement dans le cadre de cet indicateur pour s’assurer du maintien d’un bon équilibre entre temps d’instruction des dossiers et temps d’inspection sur site pour les inspecteurs des installations classées soumis à une charge de travail croissante (nouveau enjeux à prendre en compte comme la réglementation REACH sur les substances chimiques dangereuses, plans régionaux santé environnement, mise en place des secteurs d’information sur les sols en application de la loi ALUR, rôle de chef de projet dans le cadre de la mise en place de l’autorisation environnementale unique,...) et à des exigences de réduction des délais d’instruction des dossiers.
 
@@ -11297,7 +11003,6 @@ Source des données : système de gestion de l’ADEME.
 Mode de calcul : somme des capacités prévues des opérations ayant obtenu une convention d’aide par l’ADEME dans l’année.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 301 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -11346,7 +11051,6 @@ Commentaires techniques
 Rappel : l’indicateur relatif aux masses d’eau en bon état, mesurant la qualité des eaux au titre du programme « ressources, territoires et habitats », participe également à l’appréciation del’efficience de la prévention des inondations.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Sous-indicateur n°1 : pourcentage de la population habitant en zone inondable protégée par un projet de prévention du risque inondation accompagné par l’État. Cet indicateur correspond au pourcentage de la population de l’enveloppe approchée d’inondation potentielle (EAIP) couverte par un programme d’action de prévention des inondations (PAPI) complet ou d’intention labellisé et/ou une Stratégie locale de gestion du risque inondation arrêtée par le préfet.
 
@@ -11389,7 +11093,6 @@ Commentaires techniques
 Commentaires : pour assurer ses missions dans le domaine du contrôle de la sûreté nucléaire de la radioprotection, l’ASN prend des décisions réglementaires à caractère technique permettant de préciser les décrets et arrêtés réglementaires pris par le Gouvernement.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 303 -->
 
 Ainsi, en complément des décisions individuelles prises par le Gouvernement (décret d’autorisation de création d’une installation nucléaire de base, etc.), l’ASN précise les modalités d’application des textes législatifs pris en matière de sûreté nucléaire ou de radioprotection, à l’exception de ceux ayant trait à la médecine du travail. L’ASN prend également des décisions réglementaires et individuelles dans le domaine des transports de substances radioactives (agréments de colis), dans le domaine des équipements sous pression nucléaire et dans le domaine du « nucléaire de proximité » (autorisation d’activité nucléaire et prescriptions).
 
@@ -11429,7 +11132,6 @@ Pour l'exercice 2019, l’ASN s’assurera, en ce qui concerne les ECS, du respe
 « petits réacteurs »,..).
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Autant de dossiers qui demanderont un investissement important et qui sont appelés à s’étaler sur de nombreuses années. Cette charge de travail ne permet pas en l’état de modifier les délais réglementaires d’instructions des demandes.
 
@@ -11440,7 +11142,6 @@ Les premiers effets sont attendus en 2018.
 Dans ce contexte, la prévision est reconduite à 91 % pour 2019, avec pour objectif d’atteindre la cible de 92 % en 2020.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 305 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11491,7 +11192,6 @@ Dans ce contexte, la prévision est reconduite à 91 % pour 2019, avec pour obje
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -11530,7 +11230,6 @@ Dans ce contexte, la prévision est reconduite à 91 % pour 2019, avec pour obje
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 307 -->
 
 <!-- tableau id=p307-t237 pages=307 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11570,7 +11269,6 @@ Dans ce contexte, la prévision est reconduite à 91 % pour 2019, avec pour obje
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -11621,7 +11319,6 @@ Dans ce contexte, la prévision est reconduite à 91 % pour 2019, avec pour obje
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 309 -->
 
 <!-- tableau id=p309-t233 pages=309 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -11652,7 +11349,6 @@ Dans ce contexte, la prévision est reconduite à 91 % pour 2019, avec pour obje
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES9
 
@@ -11685,7 +11381,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^10]: 10 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 311 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11742,7 +11437,6 @@ Par rapport au PLF 2018, les crédits ont évolué de la façon suivante. L’am
 Le P181 a vu son périmètre étendu en 2018 au versement d’une SCSP à l’ADEME sur la nouvelle action 12 créée à cet effet. Préalablement financé par une affectation d’une part du produit de la taxe générale sur les activités polluantes (TGAP), l’opérateur perçoit désormais une dotation budgétaire du P181, qui a été fixée à 609,25 M€ en LFI 2018.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -11779,7 +11473,6 @@ Ce fonds de concours concerne majoritairement le Plan Loire grandeur nature (PLG
 Les AE non consommées (5,71 M€) correspondent d’une part à des conventions ou avenants en cours de signature et d’autre part à un décalage dans le temps de travaux dont le démarrage était prévu initialement en 2018. Les CP non consommés (7,89 M€) correspondent à des opérations en cours, engagées les années précédentes et pour lesquelles la consommation des CP est prévue en 2019 voire 2020. Une partie de ces crédits non consommés résulte de rattachements tardifs, intervenus après la clôture de la gestion 2018.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 313 -->
 
 - Fonds de concours ADEME bruit : 23-1-2-00207 -« Participation de l'ADEME au versement de subventions pour des opérations d’isolation acoustique ».
 
@@ -11800,7 +11493,6 @@ Ce fonds de concours sert à financer des actions relatives à :
 Ce fonds de concours créé en octobre 2014 est rendu nécessaire en application des dispositions de l’article 118 II-2 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 pour contribuer au financement des études, équipements et travaux de prévention contre les risques naturels majeurs et de protection des lieux habités exposés à des risques naturels, réalisés ou subventionnés par l'État, dès lors qu’ils ont fait l’objet d’un engagement de l'État avant le 1er janvier 2014. Les crédits ouverts en 2018 sont constitués des reports de 2017 sur 2018 (8,42 M€ en CP). Au cours de l’exercice 2018, 0,19 M€ ont été consommés en CP. Le solde non consommé correspond aux opérations dont les réalisations et les paiements se déroulent par phase jusqu’à fin 2019 ou qui ont été décalés suite à des retards pris dans la réalisation des travaux.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Fonds de concours « Éco-organismes » 23-1-2-00537- « Contributions des éco-organismes aux actions de communication grand public sur le recyclage ».
 
@@ -11833,7 +11525,6 @@ En titre 2, les crédits de CAS « Pensions » ont fait l’objet d’un dégel 
 Dans le cadre de l’action 09 « Contrôle de la sûreté nucléaire et de la radioprotection » (BOP central « ASN »), un mouvement de fongibilité asymétrique de 7,3 M€ en AE et CP a été réalisé, au lieu des 8 M€ prévus en LFI 2018, afin de permettre le remboursement des dépenses relatives aux conventions de mise à disposition à l’ASN des salariés d’autres organismes (IRSN, CEA, etc.).
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 315 -->
 
 <!-- tableau id=p315-t157 pages=315 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -11885,7 +11576,6 @@ Les corrections techniques correspondent notamment à l’incidence du repyramid
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les flux de sorties et d’entrées, respectivement 72 et 74 ETP (77 après prise en compte de 3 emplois transférés), sont importants au regard des effectifs de l’ASN. Ces flux concernent principalement des agents de catégorie A. Il a également été constaté en 2018 un flux plus important que prévu concernant les agents de catégorie C. Un pilotage rigoureux de ses recrutements a permis à l’ASN de respecter son schéma d’emplois fixé à +2 ETP pour 2018 en dépit de la gestion complexe des recrutements essentiellement due aux règles de mobilité des ingénieurs de l’industrie et des mines.
 
@@ -11932,7 +11622,6 @@ Au 31 décembre 2018, l’ASN employait, hors agents mis à disposition par dive
 Il est à noter que l’ASN prend en charge, en termes de ressources humaines, la gestion de premier niveau (affectations, régime de travail, gestion des absences, formation, etc.) de l’ensemble de son personnel. La gestion sur le plan réglementaire (avancements, mobilités, etc.) est assurée par les gestionnaires des corps des ministères d’origine des personnels considérés. Il en est de même pour le suivi de la paie et de l’ensemble des actes associés (maladie, accidents de travail, etc) qui sont assurés par les services du ministère de l’économie et des finances dans le cadre d’une délégation de gestion. L’ASN contribue également, en lien avec les établissements concernés, à la gestion des salariés mis à disposition, lesquels ne sont pas intégrés dans son plafond d’emplois.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 317 -->
 
 <!-- tableau id=p317-t127 pages=317 -->
 | Effectifs inclus dans le plafond d’emplois › intégralement gérés | Effectifs inclus dans le plafond d’emplois › partiellement gérés (agents en détachement, en MAD) (1) | Effectifs hors plafond d’emplois › gérés pour un autre ministère | Effectifs hors plafond d’emplois › gérés pour des organismes autres que les ministères | Effectifs hors plafond d’emplois › gérés pour le ministère (CLD, CFA) (2) |
@@ -12000,7 +11689,6 @@ Le montant des crédits afférents aux allocations pour perte d’emploi s’él
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’augmentation des effectifs, passant de 406 ETPT en 2017 à 420 ETPT en 2018, a entraîné de facto l’augmentation de la masse salariale de l’ASN. Cette augmentation porte sur deux postes principaux : le traitement brut et les cotisations qui en découlent, dont les cotisations au CAS « Pensions ».
 
@@ -12043,7 +11731,6 @@ Les coûts moyens des catégories B et C ne sont pas, au regard du nombre rédui
 Pour assurer à ses agents des prestations d’action sociale, l’ASN a conclu avec les ministères économiques et financiers une convention de prestations de service et une convention de gestion en matière de ressources humaines qui contient un volet « action sociale ».
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 319 -->
 
 Les personnels de l’ASN bénéficient de l’ensemble des prestations d’action sociale individuelles, notamment subventions interministérielles pour séjour d’enfants, allocation pour enfants handicapés, aide à la scolarité, etc. dans les mêmes conditions que les agents des ministères économiques et financiers.
 
@@ -12087,7 +11774,6 @@ Enfin, l’ASN alloue une subvention à l’association qui regroupe l’ensembl
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p320-t178 pages=320 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -12132,12 +11818,10 @@ Parmi les subventions versées en 2018 pour charges de service public, le tablea
 La subvention versée en 2018 à l’INERIS comprend 51 793 € en AE/CP pour le remboursement de la moitié des coûts de rémunération et de formation des apprentis précédemment payés par l’établissement.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 321 -->
 
 Par ailleurs, il n’est pas tenu compte dans ce tableau d’un redéploiement intervenu en 2018 dans le cadre des PIA et concernant l’ADEME dont le P181 est le programme chef de file. Ce redéploiement s’est traduit par le rétablissement puis l’annulation en LFR 2018 de 25 M€ en AE et CP. L’affichage de l’exécution 2018 au titre des subventions pour charges de service public s’en trouve diminué d’autant dans la JPE de l’action 12 du programme.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p322-t161 pages=322 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -12173,7 +11857,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 323 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -12184,7 +11867,6 @@ A noter que parmi les engagements antérieurs à 2017 et non couverts par des CP
 Dans le système d’information, les restitutions des crédits ouverts et consommés en 2018 sur le programme sont diminuées par des redéploiements qui sont intervenus dans le cadre des Plans d’investissements d’avenir (PIA) concernant l’ADEME, dont le programme 181 est chef de file. Ces redéploiements ont impacté les crédits ouverts par la voie d’une annulation à hauteur de 25 M€ en AE et CP, dans le cadre de la LFR 2018. Ces redéploiements se traduisent également par un rétablissement de crédits qui diminue d’autant le montant des consommations 2018 en AE et CP. Ils ont donc été répercutés dans la cellule P3 de l’échéancier. L’ensemble de ces redéploiements du PIA est cependant neutre pour le résultat final de cet échéancier de CP (cellules P5 et P6).
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12238,7 +11920,6 @@ Après le retraitement des retraits d’engagements antérieurs (REJB et recycla
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 325 -->
 
 ### Amélioration de la qualité de l’environnement sonore – prévention des risques liés aux agents physiques (ondes électromagnétiques, pollution lumineuse) (0,62 M€ en AE et 0,80 M€ en CP)
 
@@ -12271,7 +11952,6 @@ Le budget consacré à l’élaboration des PPRT, à la concertation autour des 
 - élaboration des plans de prévention des risques technologiques (études techniques, reprographie) : 379 PPRT ont été approuvés à fin 2018 pour un coût moyen constaté à ce stade d’environ 70 000 € par plan ;
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - concertation autour des sites à risque et commissions de suivi de sites (CSS, anciens comités locaux pour l’information et la concertation) mises en place par la loi du 30 juillet 2003. Au total, près de 400 CSS autour d’établissements Seveso seuil haut ont été progressivement créées ;
 
@@ -12304,7 +11984,6 @@ L’enveloppe prévue en LFI 2018 constituait une estimation indicative. Le coû
 Les déplacements et missions imputables au support de cette action s’élèvent à 239 880 € en AE et CP. Le remboursement des mises à disposition de personnel représente 147 111 € en CP.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 327 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -12351,7 +12030,6 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Prévention des IIC (0,05 M€ en AE et CP)
 
@@ -12403,7 +12081,6 @@ TRANSFERTS AUX MÉNAGES
 Les crédits versés par l'ADEME dans le cadre d’un fonds de concours destiné aux opérations de traitement acoustique de façades à réaliser sur le réseau routier national, sont destinés à subventionner les propriétaires de logements situés dans des points noirs de bruit. Les subventions ainsi versées à des particuliers par les services déconcentrés se sont élevées à 961 143 € et 490 670 € en CP.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 329 -->
 
 TRANSFERTS AUX ENTREPRISES
 
@@ -12444,7 +12121,6 @@ Dans ce domaine, les crédits consommés par les services déconcentrés se sont
 Il s’agit en premier lieu du programme porté par le CSTB sur le développement de guides techniques pour favoriser l’utilisation de matériaux recyclés dans le domaine du bâtiment et dont 95 110 € en AE ont été engagés par la DGPR au titre des déchets. En second lieu, il s’agit d’un programme de recherche et développement conduit par la région PACA en partenariat avec le BRGM dans le cadre du plan POLMAR terre, pour un montant de 76 839 € en AE et 38 419 € en CP.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Plan de prévention des risques technologiques (1,30 M€ en AE et 14,65 M€ en CP)
 
@@ -12478,7 +12154,6 @@ La DGPR a dépensé 13 545 € en AE et 32 526 € en CP pour le co-financement 
 Les services déconcentrés ont consommé 23 600 € en AE et 25 100 € en CP dans le cadre de la mise en œuvre des Plans Régionaux Santé Environnement (PRSE) 3 notamment pour la sensibilisation sur les perturbateurs endocriniens, pour l’accompagnement de communes dans le développement de projets favorables à la santé environnementale et pour la sensibilisation des seniors à la pratique des mobilités actives. Ces dépenses comprennent également le solde de conventions antérieures relatives à l’évaluation de la qualité de l’air ou de l’impact sur la santé d’un projet de renouvellement urbain.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 331 -->
 
 ### Plan de prévention des risques technologiques (27,07 M€ en AE et 5,78 M€ en CP)
 
@@ -12515,7 +12190,6 @@ Après le retraitement des retraits d’engagements antérieurs (REJB et recycla
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Subvention aux associations dans le domaine des installations classées (0,06 M€ en AE et en CP)
 
@@ -12550,7 +12224,6 @@ Les autres subventions qui représentent 2 783 175 € en AE et 2 803 175 € en
 - au bénéfice d’associations, dans l’objectif de sensibiliser le grand public ou les professionnels à la prévention des risques liés aux produits chimiques, notamment dans le domaine des produits phytosanitaires et des nanomatériaux (Phytovictimes, INF’OGM, Générations futures, AVICENN…) – et au bénéfice d’organismes internationaux tel le Fonds multilatéral du protocole de Montréal (administré par le Programme des Nations Unies pour l’Environnement pour la mise en œuvre de l’amendement de Kigali au protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone) afin de réduire la consommation et la production des hydrofluorocarbure (HFC), tels les secrétariats des conventions de Bâle, Rotterdam et Stockholm dans le cadre de l’action dite "Bamako" en vue de financer la participation, la formation et le renforcement des capacités des pays africains en vue de contrôler l’importation et l’exportation des produits chimiques et des déchets en provenance de pays tiers et tel l’OCDE dans le cadre d’un accord visant à la poursuite des évaluations périodiques des programmes nationaux de vérification du respect des bonnes pratiques de laboratoire (BPL) sur la gestion des produits chimiques.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 333 -->
 
 ### Subvention au CIDB et autres organismes dans le domaine du bruit (0,80 M€ en AE et 1,07 M€ en CP)
 
@@ -12588,7 +12261,6 @@ Compte tenu de ces retraitements et corrections, la consommation pour 2018, tous
 En 2018, hors ASN, 7 ETPT ont été consacrés à cette action. Ces effectifs sont portés par l’action miroir 16 du P217.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -12637,7 +12309,6 @@ Les moyens budgétaires de l’ASN sont répartis sur différents programmes de 
 - enfin, en application des dispositions de l’article L.592-14 du code de l’environnement, « l’ASN propose au Gouvernement les crédits nécessaires à l’accomplissement de ses missions. Elle est consultée par le Gouvernement sur la part de la subvention de l’État à l’Institut de radioprotection et de sûreté nucléaire correspondant à la mission d’appui technique de l’institut à l’ASN ». Ces crédits d’appui à l’ASN sont inscrits sur l’action 11 « Recherche dans le domaine des risques » du programme 190 « Recherche dans les domaines de l’énergie, du développement et de la mobilité durables ».
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 335 -->
 
 S’agissant des crédits inscrits sur l’action 09 du programme 181, l’écart entre la LFI 2018 (10,7 M€ en AE et 15,7 M€ en CP) et la consommation budgétaire (17,7 M€ en AE et 17,4 M€ en CP) s’explique par divers mouvements intervenus au cours de la gestion : +7,30 M€ en AE et CP au titre de la fongibilité asymétrique (du titre 2 de l’ASN vers le hors titre 2) ; +0,34 M€ en AE et CP au titre du fonds de concours et de l’attribution de produit de l’ASN ; -1,35 M€ en AE et -5,98 M€ en CP au titre du transfert de crédits du programme 181 vers le programme 218. +0,54 M€ en AE uniquement au titre d’un redéploiement effectué au sein du programme 181 au profit de l’action 09.
 
@@ -12684,7 +12355,6 @@ La mission d’information du public sur la sûreté nucléaire et la radioprote
 - la vulgarisation des métiers de l’ASN auprès du public.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Informatique et télécommunication
 
@@ -12727,7 +12397,6 @@ Les crédits consommés au titre du fonctionnement opérationnel des services de
 Les dépenses de fonctionnement directes et identifiables des onze divisions territoriales de l’ASN s’élèvent à 1,34 M€ en AE et 1,49 M€ en CP. Ces dépenses concernent principalement les dépenses de fonctionnement général telles que les frais de déplacements, l’entretien des véhicules, l’entretien des locaux, la restauration collective et les dépenses courantes d’informatique et de téléphonie.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 337 -->
 
 <!-- tableau id=p337-t151 pages=337 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -12774,7 +12443,6 @@ Compte tenu du retraitement des retraits d’AE antérieures, le montant total d
 - 0,11 M€ en AE et en CP au titre des autres subventions.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p338-t162 pages=338 -->
 - **Titre** : ACTION N° 10 Prévention des risques naturels et hydrauliques
@@ -12827,7 +12495,6 @@ Après le retraitement des retraits d’engagements antérieurs (REJB et recycla
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 339 -->
 
 ### Gouvernance de la politique de prévention, évaluation et amélioration des procédures (1,66 M€ en AE et 1,20 M€ en CP)
 
@@ -12867,7 +12534,6 @@ Après le retraitement des retraits d’engagements antérieurs (REJB et recycla
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Connaissance, surveillance et information sur les risques naturels (5,62 M€ en AE et CP)
 
@@ -12910,7 +12576,6 @@ Les crédits ont été utilisés par les services déconcentrés (majoritairemen
 Les crédits ont été consacrés à la poursuite de l’amélioration et de la fiabilisation de l’information des gestionnaires d’ouvrages et à leur accompagnement méthodologique et technique par l’État (développement et amélioration de la base de données « SIOUH »). Un appui pour le recensement des ouvrages et des études techniques pour les cas les plus complexes nécessitant le recours à des compétences spécifiques, a également été apporté dans les services déconcentrés. D’autres crédits dont l’enveloppe a été plus importante que prévu, ont servi au développement de la culture du risque notamment dans le cadre du Plan Rhône.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 341 -->
 
 ### Fonctionnement du SCHAPI et des SPC (y/c hydrométrie) (12,33 M€ en AE et 12,03 M€ en CP)
 
@@ -12949,7 +12614,6 @@ Après la correction des erreurs d’imputations, le total réel des subventions
 La subvention Météo France, correspond à la poursuite du partenariat avec l’établissement. Elle couvre des besoins en systèmes et services d’observation, en outils et supports à la prévision des crues, en appui au suivi de la ressource en eau (pour le programme 113) et en actions communes en matière de R&D, de formation et sur le changement climatique. Les 0,17 M€ payés en 2018 correspondent à un solde d’opérations antérieures qui avaient été imputées en SCSP. La majorité de la subvention versée en 2018 est imputée en transfert aux autres collectivités.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les subventions IRSTEA comprennent un volet « prévision des crues » qui couvre l’appui au développement d’outils et méthodes en matière d’aide à la vigilance et à la prévision des crues, de métrologie, d’évaluation et d’amélioration de la qualité des données hydrométriques (0,42 M€ en AE et en CP) pour le SCHAPI, un volet « sécurité des ouvrages hydrauliques » (0,38 M€ en AE et CP) et un volet prévention des inondations (0,43 M€ en AE et CP).
 
@@ -12980,7 +12644,6 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES
 Après le retraitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses pour immobilisations corporelles au titre des risques hydrauliques, s’élève à 3 696 990 € en AE et 3 089 816 € en CP.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 343 -->
 
 <!-- tableau id=p343-t114 pages=343 -->
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
@@ -13016,7 +12679,6 @@ DÉPENSES POUR IMMOBILISATIONS INCORPORELLES
 Après le retraitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses pour immobilisations incorporelles au titre des risques hydrauliques, s’élève à 31 200 € en AE et 7 800 € en CP.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p344-t114 pages=344 -->
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
@@ -13068,7 +12730,6 @@ Après le retraitement des retraits d’engagements antérieurs (REJB et recycla
 Les crédits employés ont permis la réalisation d’études et d’expertises par les services déconcentrés pour l’acquisition de connaissances sur les risques de mouvements de terrain et d’incendies de forêts.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 345 -->
 
 ### Travaux de prévention des risques naturels (0,66 M€ en CP)
 
@@ -13115,7 +12776,6 @@ Après le retraitement des retraits d’engagements antérieurs (REJB et recycla
 Ces dépenses correspondent à des subventions à des associations, partenaires ou organismes spécialisés sur le risque sismique pour l’acquisition de données et de connaissances.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Connaissance et information sur les risques naturels (1,07 M€ en AE et 1,38 M€ en CP)
 
@@ -13159,7 +12819,6 @@ Les crédits ont permis le financement d’actions de culture du risque inondati
 Les crédits ont contribué à des travaux pour réduire la vulnérabilité des exploitations agricoles et mettre en place des mesures collectives dans le cadre du Plan Rhône. Ils comprennent également le versement d’une subvention à une coopérative d’entreprises qui relève des transferts aux autres collectivités.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 347 -->
 
 ### Programme d’actions de prévention des inondations (0,07 M€ en AE et 0,06 M€ en CP)
 
@@ -13197,7 +12856,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 Après le retraitement des engagements antérieurs (REJB et recyclages), le total réel des transferts versés aux autres collectivités au titre des risques hydrauliques, s’élève à 5 227 775 € en AE et 4 341 241 € en CP.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p348-t114 pages=348 -->
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
@@ -13245,7 +12903,6 @@ Il s’agit d’un appui technique ponctuel du CEREMA et de l’IFSTTAR pour ass
 Ces dépenses correspondent à des subventions à des associations, universités ou chambres d’agriculture non éligibles au FPRNM dans le cadre des plans grands fleuves et des PAPI, sur les bassins Rhône Méditerranée et Seine Normandie.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 349 -->
 
 ### Programmes d’actions de prévention des inondations (0,31 M€ en AE et 0,24 M€ en CP)
 
@@ -13302,7 +12959,6 @@ Ces dépenses relatives aux programmes d’actions des risques liés aux inondat
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -13336,7 +12992,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Après le retraitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des subventions pour charges de service public de l’action 11 s’élève à 28 020 600 € en AE et CP.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 351 -->
 
 <!-- tableau id=p351-t114 pages=351 -->
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
@@ -13378,7 +13033,6 @@ Une indemnisation a été versée en 2018 à hauteur de 757 000 € en AE et CP 
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 TRANSFERTS AUX MÉNAGES
 
@@ -13421,7 +13075,6 @@ Une partie des CP payés en 2018 au BRGM a néanmoins été imputée sur les tra
 Acteur essentiel de la transition énergétique et environnementale, l’ADEME participe à la mise en œuvre des politiques publiques dans les domaines de l'environnement, de l'énergie et du développement durable. Afin de leur permettre de progresser dans leur démarche environnementale, l'Agence met à la disposition des entreprises, des collectivités locales, des pouvoirs publics et du grand public, ses capacités d'expertise et de conseil. Elle aide en outre au financement de projets de recherche, d’études et d’investissements en matière de gestion et de valorisation des déchets, de préservation des sols, d’efficacité énergétique et d’énergies renouvelables, de qualité de l'air, d’atténuation du changement climatique et d’adaptation à ses effets. Le financement de l’agence, auparavant effectué par une affectation d’une part du produit de la taxe générale sur les activités polluantes (TGAP) plafonnée à 448,7 M€, a été remplacé par une dotation budgétaire du programme 181 à compter de la LFI 2018. Ce mode de financement présente également l’avantage d’une plus grande souplesse en termes de trésorerie infra-annuelle dans le cadre d’une programmation tendant à réduire à zéro les réserves de l’opérateur. En effet, le rythme de versement de la TGAP, au fur et à mesure des encaissements par les douanes, contraignait fortement la trésorerie au cours du premier semestre chaque année, avec des versements concentrés sur la période de juin à novembre. Le versement d’une subvention pour charges de service public permet donc de répondre à ces contraintes fortes de trésorerie de l’ADEME. Enfin, ce mode de financement permet une meilleure lisibilité du budget général et des dépenses publiques afférentes aux politiques publiques dont chaque ministre est chargé de rendre compte au Parlement.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 353 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -13446,7 +13099,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 Ce niveau de financement permet de construire une trajectoire budgétaire crédible pour l’ADEME, qui rend compatible le paiement des reste-à-payer issus des engagements antérieurs de l’ADEME, le maintien à un niveau élevé de l’action de l’agence au travers de ses différents dispositifs d’intervention existants (fonds chaleur, déchet et économie circulaire, bâtiment) et la création de nouveaux fonds d’intervention (air, mobilité).
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p354-t151 pages=354 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -13460,7 +13112,6 @@ Ce niveau de financement permet de construire une trajectoire budgétaire crédi
 Sur la durée du quinquennat, afin de développer les énergies renouvelables et l’innovation environnementale, les fonds de l’agence seront augmentés de 720 M€ par rapport à leur niveau de 2017. Pour 2018, 164 M€ sont ainsi alloués à l’ADEME au titre du grand plan d’investissement. Avec cette dotation, inscrite dans la SCSP présentée au point précédent, le grand plan d'investissement assure le soutien des fonds de l'ADEME, en particulier les fonds chaleur, qualité de l'air et mobilité, ainsi que le soutien aux réductions de gaspillages dans les PME. L’agence a ainsi pu en 2018 mobiliser 259 M€ d’autorisations d’engagement (en hausse de 36 M€ par rapport à 2017, soit +16 %) pour soutenir le développement des investissements de production et de réseaux de distribution de chaleur renouvelable. 422 projets ont ainsi pu être soutenus, qui, une fois mis en service, permettront de produire 2,61 TWh/an et de distribuer 1,23 TWh/an par les réseaux de chaleur. L’énergie ainsi produite correspondra à la consommation de chaleur (chauffage +eau chaude) de plus de 225 000 logements. Elle a également engagé significativement son programme de lutte contre le gaspillage TPE & PME gagnantes sur tous les coûts : 215 entreprises de 20 à 250 salariés ont ainsi pu être accompagnées en 2018. Sur la base restreinte des 55 premiers audits analysés, l’économie annuelle prévisionnelle moyenne validée par l’entreprise est supérieure à 200 € par salarié (hors amortissements). Enfin, en application du plan climat et pour notamment accompagner les territoires dans la mise en œuvre de leur plan de protection de l’atmosphère, l’ADEME a mis en place un nouveau fonds Qualité de l’air – mobilité durable, sur lequel elle a engagé 16 M€ en 2018.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Prévention des risques Programme n° 181 355 -->
 
 ## OPÉRATEURS
 
@@ -13496,7 +13147,6 @@ Les différences constatées en catégorie 32 entre le total de ce tableau réca
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p356-t138 pages=356 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -13519,7 +13169,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -27 -29
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Prévention des risques Programme n° 181 357 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -13552,7 +13201,6 @@ Jusqu’en 2017, l’agence percevait un montant stabilisé de 448,7 M€ de TGA
 Sur la durée du quinquennat, afin de développer les énergies renouvelables et l’innovation environnementale, les fonds de l’agence seront augmentés de 720 M€ par rapport à leur niveau de 2017. Pour 2018, 164 M€ sont ainsi alloués à l’ADEME au titre du grand plan d’investissement. Avec cette dotation, inscrite dans la SCSP, l’État assure le soutien des fonds de l'ADEME, en particulier les fonds chaleur, qualité de l'air et mobilité, ainsi que le soutien aux réductions de gaspillages dans les PME.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2018 -->
 
 En 2017, l’État a conforté le rôle de l’ADEME en tant qu’opérateur du PIA3 pour un montant total d’AE d’1 milliard d’euros complémentaires, dont 600 millions en aides d’État et 400 millions en fonds propres, répartis sur 3 actions distinctes soit nouvelles soit dans la continuité des actions menées dans le cadre du PIA :
 
@@ -13603,7 +13251,6 @@ En 2018, l’État a procédé à un redéploiement de 25 M€ au sein du PIA 1-
 Le résultat net comptable de fin d’exercice est sensiblement différent du résultat prévisionnel. Concernant les produits, on note un nouveau report des produits attendus concernant les cessions de parts du fonds FOGIME attendus pour 2019. Par ailleurs, l’ADEME a facturé 2,1 M€ à d’anciens propriétaires en remboursement des travaux de mise en sécurité de sites pollués.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Prévention des risques Programme n° 181 359 -->
 
 Concernant les charges, il est à noter les éléments suivants :
 
@@ -13656,7 +13303,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p360-t126 pages=360 -->
 - **Unité** : (en milliers d’euros)
@@ -13708,7 +13354,6 @@ Les recettes fléchées présentent une réalisation inférieure à la prévisio
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Prévention des risques Programme n° 181 361 -->
 
 <!-- tableau id=p361-t126 pages=361 -->
 - **Unité** : (en milliers d’euros)
@@ -13760,7 +13405,6 @@ De 2012 à janvier 2019, GEODERIS aura terminé 61 études P4, 21 études P5 et 
 En 2018, 6 études de risque ont été programmées. 4 ont été réalisées en 2018 et 2 seront finalisées en 2019.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2018 -->
 
 ### Déchets de l’industrie extractive
 
@@ -13808,7 +13452,6 @@ Le montant des ressources de l’État mentionné au compte financier 2018 de 5 
 Le résultat est de +159 K€ HT.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Prévention des risques Programme n° 181 363 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -13862,7 +13505,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p364-t149 pages=364 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13909,7 +13551,6 @@ Pour mémoire, les emplois du GIP GEODERIS sont mis à disposition par l'INERIS 
 La subvention pour charges de service public du programme 181 notifiée en 2018 s’élève à 27 455 k€ et correspond au montant de la loi des finances initiale (28 040 k€) diminué de la réserve réglementaire pour 585 k€. Quant à la subvention du programme 190, le montant notifié est égal à 6 288 k€ et correspond au montant prévu en loi de finances initiale (6 373 k€) diminué de la réserve réglementaire pour 85 K€. Les crédits transférés au titre du programme 174 s’élèvent à 2 995 k€ et correspondent pour 2 969 k€ au programme de travail prévu avec la direction générale de l’énergie et du climat dans le cadre du laboratoire central de la surveillance de la qualité de l’air et pour 26 k€ à un complément au titre de la coordination de l’élaboration de la campagne exploratoire des pesticides dans l’air ambiant.
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Prévention des risques Programme n° 181 365 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -13976,7 +13617,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2018 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -14027,7 +13667,6 @@ Les dépenses sont également très inférieures au budget du fait notamment :
 - des dépenses de fonctionnement externes en baisse notamment sur les postes de sous-traitance technique et informatique, en lien avec des recettes variables inférieures au prévisionnel.
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Prévention des risques Programme n° 181 367 -->
 
 <!-- tableau id=p367-t151 pages=367 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14080,7 +13719,6 @@ Les dépenses sont également très inférieures au budget du fait notamment :
 Le plafond d’emplois de l’INERIS était fixé à 522 ETPT pour 2018, soit -2 % par rapport à 2017. Le schéma d’emplois (solde entrées-sorties) réalisé est conforme à la prévision. La réalisation du plafond d’emploi, inférieure à la cible fixée, est liée à la conséquence de la vacance constatée fin décembre 2017. Les difficultés de recrutement sont essentiellement liées à la rémunération offerte (inférieure à celle observée dans le secteur privé), aux compétences recherchées tant pour les postes de technicien que ceux d’ingénieur et à la localisation géographique (malgré les efforts consentis par l’INERIS pour le transport, notamment les navettes INERIS-Gare de Creil).
 
 <!-- p. 369 -->
-<!-- entete-page: PROGRAMME 174 -->
 
 # Énergie, climat et après-mines
 
@@ -14097,7 +13735,6 @@ Le plafond d’emplois de l’INERIS était fixé à 522 ETPT pour 2018, soit -2
 <!-- /sommaire -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Énergie, climat et après-mines Programme n° 174 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -14131,7 +13768,6 @@ L’objectif relatif à la réduction des émissions de gaz à effet de serre (o
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie, climat et après-mines Programme n° 174 371 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -14165,7 +13801,6 @@ L’analyse des indicateurs montre un rapport performant des aides en €/tep pa
 s’explique essentiellement par deux phénomènes.D’une part, ce ratio repose essentiellement sur les opérations de géothermie profonde qui représentent 38 % de l’aide à la géothermie et 65 % des tep produites en 2018 alors qu’elles sont peu nombreuses (4 opérations en 2018). D’autre part, le fonds chaleur abonde parfois le fonds de garantie géothermie qui permet de garantir la ressource géothermique en cas de forage profond.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Énergie, climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Le tableau ci-dessous illustre de façon plus globale l’évolution des aides de l’ADEME en fonction des tep. Le rapport €/tep est ici une moyenne du coût sur une période estimée de 20 ans d’exploitation et pour l’ensemble des filières, ce qui explique la différence de montant avec l’indicateur 1.1 qui présente un taux annuel par filière. L’indicateur 1.1 ne tient compte ni des réseaux de chaleur, ni des installations de récupération de chaleur fatale, ni des aides à la méthanisation. Le tableau ci-dessous présente des données toutes filières confondues :
 
@@ -14196,7 +13831,6 @@ Le fonds, géré par l’ADEME, a permis au cours de la période 2009-2018 la cr
 - le rapport €/MWh sur 20 ans des aides à l’investissement est en hausse de 3 % entre 2016 et 2017 ainsi qu’entre 2017 et 2018. Cela traduit l’effet mécanique de la baisse des prix du gaz qui nécessite d’augmenter le coût du soutien afin de déclencher les projets. Avec le temps, les projets sont plus difficiles à monter, plus petits et/ou plus complexes, ce qui laisse penser qu’une augmentation progressive du ratio sera observée. Le niveau de contribution climat-énergie (CCE) a aussi un rôle direct sur ce ratio.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie, climat et après-mines Programme n° 174 373 -->
 
 ### OBJECTIF N° 2
 
@@ -14236,7 +13870,6 @@ Les derniers résultats complets disponibles pour les inventaires d’émissions
 En 2017, les émissions de gaz par effet de serre avec utilisation des terres, leurs changements et la forêt (UTCF) par habitant sont en augmentation de 1,0 % par rapport à 2016. Elles sont en diminution de 28,6 % par rapport à 1990. Les émissions nationales de gaz à effet de serre se sont élevées en 2017 à 433 MtCO 2 e pour les émissions incluant le bilan net des puits et sources d’émissions induites par les changements d’utilisation des terres et la foresterie (« avec UTCF ») et à 464 MtCO2e lorsque l’on exclut les émissions UTCF (total « hors UTCF »).
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Énergie, climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Par rapport à 2016, les émissions non ramenées au nombre d’habitant avec UTCF sont en hausse de 1,5 %. Les émissions non ramenées au nombre d’habitant hors UTCF sont en hausse de +1,1 %.
 
@@ -14251,7 +13884,6 @@ L’évolution 2016-2017 est marquée par une légère remontée des émissions 
 Les émissions non couvertes par le système d’échange de quotas européen se sont élevées en 2016 à 352 MtCO 2 e, soit un niveau nettement inférieur au plafond de 379 MtCO2e fixé par la décision n° 406/2009 relative au partage de l’effort de réduction des gaz à effet de serre entre États membres. Selon les données actuellement disponibles (données du service statistique du Ministère en charge de l’environnement au format bilan de l’énergie), la consommation d’énergie primaire (toutes énergies hors énergies renouvelables thermiques) a diminué de 3,1 % en 2018 par rapport à 2017. Les émissions liées à ces consommations auraient augmenté de 3,5 %.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 375 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -14298,7 +13930,6 @@ Les émissions non couvertes par le système d’échange de quotas européen se
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -14337,7 +13968,6 @@ Les émissions non couvertes par le système d’échange de quotas européen se
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 377 -->
 
 <!-- tableau id=p377-t237 pages=377 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -14372,7 +14002,6 @@ Les émissions non couvertes par le système d’échange de quotas européen se
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -14420,7 +14049,6 @@ Les émissions non couvertes par le système d’échange de quotas européen se
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 379 -->
 
 <!-- tableau id=p379-t164 pages=379 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -14431,7 +14059,6 @@ Les émissions non couvertes par le système d’échange de quotas européen se
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES11
 
@@ -14465,15 +14092,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^11]: 11 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p382-t516 pages=382 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -14488,7 +14112,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^12]: 12 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 383 -->
 
 <!-- tableau id=p383-t148 pages=383 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -14502,7 +14125,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -14555,7 +14177,6 @@ Plusieurs décrets et arrêtés sont venus modifier les crédits en cours d’an
 - le décret n° 2018-663 du 26 juillet 2018 ouvrant 51 793 € en AE-CP au titre du financement de l'apprentissage dans la fonction publique de l’État ;
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 385 -->
 
 - la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018 ouvrant 25,5 M€ en AE et 85,5 M€ en CP. Associé au dégel de la réserve de précaution, ces crédits complémentaires ont d’une part permis de couvrir les 38 M€ en AE-CP ouverts parallèlement sur le compte d’affectation spéciale « Aide à l’acquisition des véhicules propres » afin de financer les dépenses supplémentaires liées au succès massif de la prime à la conversion. D’autre part, 60 M€ de CP ont été ouverts en LFR pour couvrir les engagements au titre de l’enveloppe spéciale de transition énergétique.
 
@@ -14587,7 +14208,6 @@ La réserve de précaution initiale de 12,5 M€ a été dégelée en fin d’ex
 L’État a ouvert 1 505 911 € en AE=CP en 2018 dans le cadre du contrat de plan État-région de l’Île-de-France au titre du financement de l’observatoire AirParif.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p386-t166 pages=386 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -14626,7 +14246,6 @@ Le montant des subventions pour charges de service public enregistré en 2018 su
 Dans le cadre du financement du Laboratoire central de surveillance de la qualité de l’air (LCSQA), des dotations en fonds propres (catégorie 72) et des transferts ont été réalisés au profit de certains opérateurs. Le Laboratoire national de métrologie et d’essais (LNE) et l’Institut Mines Télécom (IMT) Lille Douai ont ainsi bénéficié d’un total de 108 k€ de dotations en fonds propres. L’INERIS, le groupe Mines Télécom et le LNE ont bénéficié de 4 797 M€ de transferts.
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 387 -->
 
 <!-- tableau id=p387-t161 pages=387 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -14662,7 +14281,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -14671,7 +14289,6 @@ Les restes à payer pour l’exercice 2019 s’élèvent à 10,3 M€, constitu�
 Les restes à payer à réaliser après 2019 concernent principalement l’enveloppe spéciale de transition énergétique (215 M€ de CP).
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 389 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -14710,7 +14327,6 @@ Fin 2018, 12 dossiers ont été déposés, dont 2 pour la Nouvelle-Calédonie (p
 Le programme 2018 comportait principalement la présentation initiale du dossier de Polynésie devant la CLPC, la poursuite de l’examen du dossier de « La Réunion, Saint Paul et Amsterdam » et la définition de la stratégie à adopter pour le dossier conjoint avec l’Afrique du Sud. Compte tenu de la réserve de 3 %, 97 000 € ont été engagés et 58 200 € ont été payés au titre de la convention 2018.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 2 - Le contrôle de la qualité des carburants (AE = 628 641 € ; CP = 573 716 €)
 
@@ -14737,7 +14353,6 @@ Les dépenses relatives au projet Cigéo, centre de stockage profond des déchet
 La subvention pour charges de service public versée à l’ANDRA finance des missions d’intérêt général (inventaire national des matières et déchets radioactifs sur le territoire national, prise en charge aidée de certains déchets radioactifs orphelins et réhabilitation des sites pollués orphelins). Les dépenses 2018 s’élèvent à 3,1 M€ (supérieur au montant versé grâce à l’utilisation du solde des versements antérieurs). Le solde cumulé de la subvention du P174 disponible fin 2018 s’élève ainsi à 3 M€.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 391 -->
 
 Les réalisations de 2018 sur la subvention du programme sont les suivantes :
 
@@ -14775,7 +14390,6 @@ Après le retrait des engagements antérieurs (REJB et recyclages), cette catég
 Conformément à l’article L. 542-13 du code de l’environnement, les frais d’établissement et de fonctionnement du comité sont financés à parité par l’État et par les opérateurs intervenant dans le secteur nucléaire, à savoir EDF, ORANO et le CEA. Cette subvention couvre principalement les charges de personnel, les dépenses de communication, les frais d’études et de recherches et les frais de déplacement des membres du comité.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p392-t175 pages=392 -->
 - **Titre** : ACTION N° 04 Gestion économique et sociale de l'après-mines
@@ -14823,7 +14437,6 @@ L’Agence nationale pour la garantie des droits des mineurs (ANGDM) fait l’ob
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 393 -->
 
 Après retrait des engagements antérieurs (REJB et recyclages) et correction des erreurs d’imputation, les dépenses d’intervention réelles s’affichent à 355 503 277 € en AE-CP.
 
@@ -14842,7 +14455,6 @@ Les droits des mineurs qui relèvent du régime spécial de sécurité sociale d
 La CNIEG est chargée de servir, pour le compte de l’État, les pensions de retraite des anciens agents français des établissements publics et offices d’électricité et du gaz d’Afrique du Nord (Algérie, Maroc et Tunisie). L’État rembourse chaque année la CNIEG pour les pensions versées l’année précédente. Cette dépense évolue à la baisse, en rapport avec l’évolution démographique de la population concernée (anciens agents et conjoints survivants).
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### TRANSFERTS AUX ENTREPRISES (CAT.62) (AE = CP = 21 049 000 €)
 
@@ -14851,7 +14463,6 @@ La CNIEG est chargée de servir, pour le compte de l’État, les pensions de re
 La société des Mines de Potasse d’Alsace (MDPA), dont le capital est détenu intégralement par l’État depuis 2004, est en liquidation amiable depuis le 1er janvier 2009. Elle bénéficie chaque année d’une subvention de l’État qui représente désormais la quasi-totalité de ses ressources. Jusqu’à fin 2012, le montant de cette subvention était fixé de façon à couvrir les dépenses de la société MDPA et de sa filiale StocaMine comprenant pour l’essentiel les charges de personnel et de fonctionnement ainsi que l’entretien des installations (bâtiments de surface et installations souterraines). Depuis 2013, ce montant prend également en compte les dépenses supplémentaires liées à la réalisation programmée des travaux nécessaires à la fermeture définitive du site de stockage au fond des déchets industriels ultimes de StocaMine, qui représente aujourd’hui l’activité principale de la société. À la fin de 2012, des mesures ont été prises pour engager le processus de fermeture selon les préconisations de la majorité des experts du comité de pilotage mis en place en 2010, sur la base d’un scénario prévoyant le retrait préalable de plus de la moitié (56 %) de la masse de mercure contenue dans les déchets mercuriels et arséniés (soit environ 4 700 t de déchets sur 44 000 t) et le confinement illimité des autres déchets. Une première tranche de crédits a été dégagée sur le triennal 2013-2015 et l’exploitant a déposé en préfecture, en juin 2013, un dossier de demande d’autorisation de fermeture. Les opérations en vue du retrait de ces déchets ont débuté effectivement en septembre 2014, une fois obtenue l’autorisation des autorités allemandes pour le transfert des déchets dans la mine de Sondershausen, en Thuringe. Au vu des inquiétudes exprimées au niveau local à la suite de l’annonce de cette décision, une nouvelle concertation a été organisée de novembre 2013 à février 2014, sous la responsabilité de l’exploitant et sous le contrôle d’un garant indépendant désigné par la commission nationale du débat public. Elle a permis un travail de pédagogie utile, tout en confirmant la préférence d’une majorité d’acteurs en faveur d’un déstockage maximal des déchets. Au vu des conclusions de la concertation, publié en avril 2014, le Gouvernement a décidé en août 2014 de retenir un scénario de fermeture comportant un objectif de retrait préalable des déchets contenant du mercure jusqu’à hauteur de 93 % du mercure contenu. Compte tenu des risques et des difficultés que comportait l’exécution de ce scénario, tant sur le plan technique que sur celui de la sécurité des travailleurs, un scénario de repli a été demandé à l’exploitant à hauteur d’au moins 56 % du mercure contenu. Sur cette base, l’exploitant a déposé auprès du préfet, en janvier 2015, un nouveau dossier de demande d’autorisation de fermeture. Celui-ci a été complété pour répondre aux avis de la tierce-expertise et de l’autorité environnementale et a fait l’objet d’une enquête publique entre le 7 novembre et le 15 décembre 2016. L’arrêté préfectoral actant les conditions de fermeture du site et intégrant des prescriptions spécifiques pour tenir compte des conclusions du rapport d’enquête publique a été signé en mars 2017. Dans le cadre de ces prescriptions, il a été procédé au retrait des déchets phytosanitaires et au lancement des opérations préliminaires relatives à la réalisation d’un deuxième sondage de surveillance de l’ennoyage. Parallèlement, les opérations en vue du retrait partiel des déchets, engagées en 2014, se sont poursuivies jusqu’à la fin de l’année 2017, date à laquelle l’objectif de retrait de 93 % des déchets mercuriels a été atteint. Ces opérations se sont avérées plus complexes et plus longues que prévu, en raison des contraintes techniques (reconditionnement systématique des fûts de déchets, nécessité de décontaminer les sols et de procéder à des travaux de havage dans les galeries, etc.) et surtout de la dégradation de la tenue minière des galeries, qui présente des risques élevés pour la sécurité des travailleurs. A la suite de la mission d’expertise confiée, en 2018, au Bureau de recherches géologiques minières (BRGM) sur le délai de 15 ans mis en avant par les MDPA pour remonter les déchets hors bloc 15, le Ministère de la transition écologique et solidaire a rencontré les élus du territoire en février 2019 et confirmé le choix du confinement en s’entourant des garanties les plus strictes en matière de protection de la nappe phréatique. Dans un esprit d’apaisement et d’écoute des propositions des élus locaux et des inquiétudes des citoyens, ont été annoncés en parallèle l’organisation d’une nouvelle réunion locale de présentation du rapport du BRGM et le lancement d’une étude technique et financière sur la faisabilité de la poursuite d’un déstockage partiel en parallèle de la poursuite du confinement. Par ailleurs, les opérations spécifiques liées à la liquidation proprement dite des MDPA (travaux de réhabilitation environnementale, mise en sécurité d’anciennes installations, cession de terrains) sont à peu près totalement achevées.
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 395 -->
 
 <!-- tableau id=p395-t175 pages=395 -->
 - **Titre** : ACTION N° 05 Lutte contre le changement climatique et pour la qualité de l'air
@@ -14886,7 +14497,6 @@ Les PPA définissent les objectifs et les mesures, réglementaires ou portées p
 Au 31 décembre 2018, 39 PPA et plans locaux d’amélioration de la qualité de l’air (PLQA) sont approuvés et un PPA est en cours d’approbation. Il est prévu de réviser 8 PPA en 2019.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits consommés ont principalement servi à financer les études nécessaires à l’élaboration, la mise en œuvre et le suivi des PPA. Ils ont permis de réaliser des enquêtes sur les parcs d’appareils de chauffage au bois ou sur le trafic routier, des études sur l’amélioration des estimations de réduction des émissions de polluants atmosphériques grâce aux outils de modélisation, des concertations, des enquêtes publiques, le suivi annuel pour une présentation en CODERST, le rapportage annuel à la Commission européenne, des études complémentaires dans le cadre du contentieux PM10. Ces crédits ont également servi à l’accompagnement de la mise en œuvre des PPA (sensibilisation, communication locale) et au contrôle des actions régaliennes prévues dans les PPA (arrêtés préfectoraux).
 
@@ -14915,7 +14525,6 @@ b) S’agissant des politiques d’atténuation du changement climatique :
 Par ailleurs, au titre du volet efficacité énergétique, le programme a couvert notamment le soutien aux travaux menés par l’Association Technique Énergie Environnement (ATEE) dans le cadre d’une convention pluriannuelle d’objectifs. L’ATEE joue un rôle important dans le cadre du dispositif des certificats d'économies d'énergie. Elle anime un réseau d'experts chargés de proposer de nouvelles fiches d'opérations standardisées ou des améliorations de fiches existantes. De plus, l'ATEE participe à la promotion du dispositif en organisant des sessions de formation ou en consacrant une rubrique à ce sujet dans sa revue Énergie Plus. Enfin, elle anime des réunions de concertation entre parties prenantes du dispositif, notamment les fournisseurs d'énergie obligés, afin de dégager des positions sur l'évolution du dispositif.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 397 -->
 
 c) S’agissant des politiques d’adaptation au changement climatique :
 
@@ -14960,7 +14569,6 @@ Par ailleurs, des dépenses diverses ont été imputées sur cette ligne, compre
 Cet opérateur est notamment chargé de la réalisation des inventaires annuels de polluants atmosphériques et de gaz à effet de serre, qui permettent de répondre à des besoins nationaux et aux engagements communautaires et internationaux de la France. Ce dernier fait l’objet d’une présentation détaillée dans la partie « opérateurs ».
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p398-t151 pages=398 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -14994,7 +14602,6 @@ Le LCSQA est partie prenante de la surveillance des pesticides dans l’air, en 
 En tant que garant de la qualité de la surveillance et des informations produites par le dispositif, le LCSQA a élaboré plusieurs guides techniques, réalisé des audits d’AASQA, conduit des exercices d’inter-comparaisons de mesures avec les AASQA et lancé des travaux visant à harmoniser et améliorer les pratiques de celles-ci en matière de prévision.
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 399 -->
 
 En tant que prescripteur technique, le LCSQA a poursuivi ses travaux de recherche et de développement (développement d’étalons de référence nationaux, lancement du premier essai national d’aptitude sur le terrain de micro-capteurs de gaz et de particules, etc.) à destination des AASQA.
 
@@ -15039,7 +14646,6 @@ La structure et les travaux du LCSQA sont présentés avec les dépenses de la c
 Son objet était de constituer une base de données permettant d’améliorer la qualité des mesures au sein des AASQA au travers de travaux de traitement numérique, du développement et de l’harmonisation des méthodes de mesure des polluants dans l’air et d’une mission plus globale de coordination et de pilotage technique des AASQA.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Autres dépenses réalisées en administration centrale dans le cadre de l’amélioration de la qualité de l’air (AE = CP = 830 752 €) dont à titre principal :
 
@@ -15076,7 +14682,6 @@ Les actions réalisées sur cette ligne sont présentées en détail pp.33-34 av
 Ces crédits ont permis de financer des études en faveur de la qualité de l’air.
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 401 -->
 
 <!-- tableau id=p401-t151 pages=401 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -15120,7 +14725,6 @@ La DGEC a réglé en 2018 pour 2 055 082 € en AE-CP de frais de contentieux, p
 La DGEC se caractérise par des déplacements à l’étranger relativement nombreux, dus à l’évolution continue du cadre réglementaire international, européen et bilatéral en matière de politique énergétique, climatique et de qualité de l’air. En 2018 les personnels de la DGEC ont ainsi effectué 934 déplacements, pour un coût moyen de 362 € par mission.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### - Formation
 
@@ -15155,7 +14759,6 @@ Des dépenses complémentaires ont été imputées sur cette lignepour l’organ
 Une contribution financière de 11 250 € en AE-CP au programme sur l’initiative des véhicules a été attribuée sur cette ligne au bénéfice de l’OCDE.
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2018 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 403 -->
 
 ## OPÉRATEURS
 
@@ -15188,7 +14791,6 @@ En sus des éléments synthétisés ci-dessus, 108 k€ en AE-CP ont été attri
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLR 2018 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -15226,7 +14828,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -10 -3
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2018 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 405 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -15252,7 +14853,6 @@ L’année 2018 a été marquée par un certain nombre d’événements importan
 - l’évolution du système de management intégré se poursuit pour en faire un véritable outil de pilotage au service des priorités stratégiques de l’Agence. Un audit a été réalisé en septembre, il a conduit au renouvellement de la triple certification ISO de l’Andra.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p406-t158 pages=406 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -15306,7 +14906,6 @@ La SCSP versée à l’Andra pour 2018 s’élève à 2,5 M€, en hausse de 0,1
 (1) voté
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2018 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 407 -->
 
 ### Compte de résultat
 
@@ -15333,7 +14932,6 @@ La variation du fonds de roulement de +9 M€ provient pour +12 M€ des fonds n
 La trésorerie diminue de 32 M€ par rapport à 2017, principalement sur les fonds dédiés Cigeo (dont 27 M€ sur le fonds conception et 14  M€ sur le fonds recherche).
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -15387,7 +14985,6 @@ Par ailleurs, la colonne « Investissements » reprend le total des emplois du t
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2018 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 409 -->
 
 <!-- tableau id=p409-t149 pages=409 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15430,7 +15027,6 @@ En plus de ses missions dont le financement relève du programme 174, principale
 L’Agence a reçu en 2018 un financement de l’État à hauteur de 335,32 M€ pour un montant de dépenses de 349,67 M€. Le besoin de financement supplémentaire a été assuré par les ressources propres de l’organisme et le prélèvement sur la trésorerie.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLR 2018 -->
 
 L’écart par rapport à la LFI est lié à l’application de la réserve de précaution ainsi qu’à une diminution de la subvention d’intervention de 5,9 M€ afin de financer les impasses identifiées sur le programme 174 en fin de gestion 2018.
 
@@ -15473,7 +15069,6 @@ L’écart par rapport à la LFI est lié à l’application de la réserve de p
 Les charges de fonctionnement passent de 14,87 M€ en 2017 à 13,46 M€ en 2018, soit une baisse de 9,48 % qui est due principalement à la baisse de la masse salariale. Les charges d’intervention passent de 386,25 M€ en 2017 à 381,78 M€ en 2018, soit une diminution de 1,16 %. En 2018, l’ensemble de ces charges a été financé à 87,8 % par la dotation de l’État. Pour le reste, l’Agence a financé ses charges par des ressources propres (reprises de provisions et refacturations des actifs) et par de l’autofinancement (prélèvement sur le fonds de roulement). Le résultat de l’exercice 2018 est déficitaire de 8,63 M€. Ce résultat négatif résulte très principalement des opérations pour ordre, et dans une moindre mesure du déficit budgétaire de 2 M€.
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2018 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 411 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -15528,7 +15123,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p412-t126 pages=412 -->
 - **Unité** : (en milliers d’euros)
@@ -15585,7 +15179,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 852 2 000
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2018 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 413 -->
 
 <!-- tableau id=p413-t149 pages=413 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15623,7 +15216,6 @@ L’activité en France du CITEPA en 2018 a été particulièrement soutenue, ce
 - des contacts en direct sans soutien logistique ont été pris avec le Maroc (programme de la Banque Mondiale pour le changement climatique, plans d’atténuation locaux, soutien au bureau 4C des inventaires) et la Chine.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p414-t158 pages=414 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -15682,7 +15274,6 @@ Les 165 K€ imputés en dépenses de transferts sur le programme 181 ont été 
 (1) cf. commentaires ci-après
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2018 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 415 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -15728,7 +15319,6 @@ Avertissement
 Le CITEPA a respecté son plafond d’emplois 2018 ainsi que son schéma d’emplois qui était nul.
 
 <!-- p. 417 -->
-<!-- entete-page: PROGRAMME 345 -->
 
 # Service public de l'énergie
 
@@ -15744,7 +15334,6 @@ Le CITEPA a respecté son plafond d’emplois 2018 ainsi que son schéma d’emp
 <!-- /sommaire -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Service public de l'énergie Programme n° 345 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -15761,7 +15350,6 @@ La notion de service public de l’électricité a été introduite dans la loi 
 - financer le dispositif public de médiation dans le secteur de l’énergie. Dans le contexte de maîtrise des dépenses publiques et de mise en œuvre de la réforme de financement des charges de service public de l’énergie, la démarche de performance se renforce. Concernant la péréquation tarifaire, l’objectif d’assurer aux consommateurs des zones non interconnectées un prix de l’électricité comparable à ceux applicables en métropole continentale est atteint. Concernant la lutte contre la précarité énergétique, après deux années d’expérimentation sur 4 départements, 2018 a été la première année de généralisation du chèque énergie à l’ensemble du territoire national. Les chèques de la campagne 2018 ont été envoyés entre fin mars et fin avril aux bénéficiaires (fichier transmis mi-mars par la DGFIP). Ces chèques sont valables jusqu’au 31 mars 2019, les acceptants peuvent en demander le remboursement à l’ASP jusqu’au 31 mai 2019. Au 07/03/2019, le taux d’usage du chèque s’élève à 75,33 %. Ce taux est comparable à ce qui avait été observé au même moment lors de la deuxième année d’expérimentation, et montre une bonne appropriation du dispositif par les bénéficiaires. Dans l’expérimentation, le taux a atteint 82 % à la date finale d’utilisation des chèques (un an après leur émission). Concernant la production d’électricité à partir d’installations de cogénération au gaz, il apparaît qu’un soutien public fort à de nouvelles installations de cogénération fonctionnant au gaz naturel n’est pas justifié au regard des ambitions climatiques de la France ; aucun objectif quantitatif de développement de nouvelles capacité n’est donc fixé dans le cadre de la révision de la PPE pour cette filière. Le projet de PPE prévoit donc de supprimer les dispositifs de soutien pour les nouvelles installations de cogénération gaz.
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Service public de l'énergie Programme n° 345 419 -->
 
 Focus sur la réforme du financement des charges de service public de l’énergie. Jusqu’en 2015, la compensation des charges de service public de l’énergie (soutien aux énergies renouvelables, péréquation tarifaire, dispositifs sociaux…) due aux entreprises des secteurs de l’électricité et du gaz était assurée, de manière extra-budgétaire, par plusieurs contributions spécifiques sur la consommation finale d’électricité et de gaz :
 
@@ -15788,7 +15376,6 @@ Certaines dépenses telles que le budget du Médiateur national de l’énergie,
 ### INDICATEUR 1.1 Nombre de ménages bénéficiaires
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Service public de l'énergie Programme n° 345 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -15821,7 +15408,6 @@ Pour les tarifs sociaux de l’énergie, les données sont collectées par la Co
 Au 7 mars 2019, le taux d’usage du chèque s’élève à 75,33 %. Ce taux est comparable à ce qui avait été observé au même moment lors de la deuxième année d’expérimentation, et montre une bonne appropriation du dispositif par les bénéficiaires. Dans l’expérimentation, le taux a atteint 82 % à la date finale d’utilisation des chèques (un an après leur émission). Les chèques de la campagne 2018 sont valables jusqu’au 31 mars 2019 ; les acceptants peuvent en demander le remboursement à l’ASP jusqu’au 31 mai 2019.
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 421 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -15874,7 +15460,6 @@ Au 7 mars 2019, le taux d’usage du chèque s’élève à 75,33 %. Ce taux est
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Service public de l'énergie Programme n° 345 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -15917,7 +15502,6 @@ Au 7 mars 2019, le taux d’usage du chèque s’élève à 75,33 %. Ce taux est
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 423 -->
 
 <!-- tableau id=p423-t237 pages=423 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -15938,7 +15522,6 @@ Au 7 mars 2019, le taux d’usage du chèque s’élève à 75,33 %. Ce taux est
 (*) y.c. FDC et ADP
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Service public de l'énergie Programme n° 345 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -15967,7 +15550,6 @@ Au 7 mars 2019, le taux d’usage du chèque s’élève à 75,33 %. Ce taux est
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 425 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -16017,7 +15599,6 @@ La formule d’indemnisation s’appuie sur plusieurs paramètres qui seront con
 - une part variable donnant lieu le cas échéant à des versements ultérieurs, reflétant le manque à gagner pour EDF. Cette dernière repose essentiellement sur les évolutions de long terme du prix de l'électricité. La part fixe initiale, qui sera payée en deux ou plusieurs versements, correspond à un montant de 446 M€.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Dans le détail, les premiers paiements doivent intervenir à l'horizon de la fermeture effective de Fessenheim, prévue initialement à la mise en service de la centrale de Flamanville 3, afin de respecter le plafond de capacité nucléaire installée qui a été prévu par la LTECV.
 
@@ -16040,7 +15621,6 @@ La réserve de précaution initiale était de 3 % sur les crédits hors titre 2,
 Afin de maîtriser le montant de report en 2019 des paiements de compensations de charges de service public de l’énergie, le Gouvernement a pris la décision de dégeler la totalité de la réserve en AE, et d’une partie de la réserve en CP, à l’automne 2018.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 427 -->
 
 <!-- tableau id=p427-t161 pages=427 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -16076,14 +15656,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les 446 M€ d’AE relatifs à la couverture des coûts de fermeture de la centrale de Fessenheim n’ont pas été consommés en 2018 puisque le protocole d’indemnisation n’a pas encore été signé : leur report a été demandé sur 2019. Le report de 3 204 931 € de CP de restes à payer sur les frais de gestion du chèque énergie a également été demandé.
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 429 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -16113,7 +15691,6 @@ La péréquation tarifaire permet aux consommateurs des zones non interconnecté
 - des surcoûts d’achat d’électricité dans le cadre de contrats conclus entre les producteurs tiers et les fournisseurs historiques, dans le cadre de contrats de gré à gré. Cela concerne principalement les installations thermiques de production d’électricité (charbon, fioul,…). Le soutien aux énergies renouvelables dans les ZNI est quant à lui financé par le programme 764 du CAS « Transition énergétique ». Les surcoûts d’achat sont calculés comme l’écart entre le prix auquel le fournisseur historique achète l’électricité à un producteur tiers et la part production du tarif réglementé de vente. 303 M€ de charges prévisionnelles 2017 ont été payées en janvier 2018. 1 214 M€ de charges prévisionnelles 2018 ont été payées en 2018 et 323 M€ en janvier 2019.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p430-t162 pages=430 -->
 - **Titre** : ACTION N° 02 Protection des consommateurs en situation de précarité énergétique
@@ -16141,7 +15718,6 @@ Les opérateurs peuvent bénéficier de la prise en charge d’une partie de leu
 - 2 510 369 chèques énergie de la campagne 2018 - 16 848 chèque énergie de la campagne 2017 - 401 chèques énergie de la campagne 2016 et d’accompagner 11 157 logements au titre de l’aide spécifique « résidences sociales » 4) Afficheurs déportés de la consommation d’énergie : 39,2 K€ payés en 2018 En application des articles L. 337-3-1 et L. 445-6 du code de l’énergie, les fournisseurs d’électricité et de gaz naturel doivent proposer à leurs clients bénéficiant du TPN ou du TSS, et équipés d’un compteur communicant Linky ou Gazpar, une offre de transmission de leurs données de consommation d’énergie, exprimées en euros, au moyen d’un dispositif déporté d’affichage. Les coûts correspondants sont compensés, dans la limite d’un montant unitaire maximal par ménage qui sera fixé par arrêté du ministre chargé de l’énergie. 39,2 K€ de charges prévisionnelles 2018 ont été payées en 2018, complétés par un versement de 89,2 K€ en février 2019 conformément à l’évaluation indiquée par la Commission de régulation de l’énergie.
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 431 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -16188,7 +15764,6 @@ Par ailleurs, les frais d’une campagne de communication sur la généralisatio
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Cette action assure la compensation des coûts supportés par les acteurs obligés (EDF, entreprises locales de distribution) dans le cadre de la mise en œuvre des dispositifs de soutien à la cogénération au gaz naturel, tels que les contrats d’obligation d’achat ou de complément de rémunération et le soutien transitoire pour les cogénérations au gaz naturel de plus de 12 MW. 1) Soutien aux installations de cogénération de moins de 12 MW : 676,93 M€.
 
@@ -16222,7 +15797,6 @@ La prime transitoire à la capacité pour les centrales de cogénérations de pl
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 433 -->
 
 <!-- tableau id=p433-t151 pages=433 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -16262,7 +15836,6 @@ Le Médiateur national de l’énergie est une autorité administrative indépen
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p434-t175 pages=434 -->
 - **Titre** : ACTION N° 07 Fermeture de la centrale de Fessenheim
@@ -16274,7 +15847,6 @@ Le Médiateur national de l’énergie est une autorité administrative indépen
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PROGRAMME 217 -->
 
 # Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
 
@@ -16291,7 +15863,6 @@ Le Médiateur national de l’énergie est une autorité administrative indépen
 <!-- /sommaire -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -16314,7 +15885,6 @@ A ce titre, le programme poursuit les priorités suivantes :
 - être exemplaire en termes d’éco et de socio-responsabilité. A cette fin, l’accent est mis sur la mise en œuvre du plan d’action « administration exemplaire » et sur l’insertion des clauses environnementales et sociales dans les contrats d’achats publics.
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la RAPPORT ANNUEL DE PERFORMANCES mobilité durables Programme n° 217 437 -->
 
 Le programme 217 est mis en œuvre par les services déconcentrés des deux ministères et, au niveau central, par le secrétariat général, le conseil général de l’environnement et du développement durable (CGEDD), la CNDP, l’ACNUSA et la CRE. Concernant le dispositif de performance, sa rationalisation s’est achevée lors du PAP 2018. Il s’articule désormais autour de deux objectifs. Les résultats 2018 sont satisfaisants puisqu’ils sont conformes ou meilleurs que la prévision 2018, même s’ils ne sont que provisoires pour deux des cinq indicateurs.
 
@@ -16345,7 +15915,6 @@ Quant à l’objectif 2 « Appliquer une politique des ressources humaines respo
 ### INDICATEUR 2.2 Taux d'emploi des travailleurs handicapés au sein des deux ministères
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -16394,7 +15963,6 @@ Mode de calcul : Le ratio d'efficience bureautique est calculé par tous les min
 - Au dénominateur: valeur minimale entre le nombre d’effectifs physiques comptabilisés (EPC) et le nombre de postes de travail pour le périmètre concerné (AC, SD ultramarins hors Martinique, services déconcentrés ou centraux des programmes 203 et 205). Nombre d’agents : il s’agit de l’effectif physique comptabilisé au 31 décembre de l’année considérée. Nombre de postes de travail : les structures recensent en fin d’année le nombre de PC fixes et portables en service, qui constitue par convention le nombre de poste de travail (physiques). Pour tenir compte des éventuelles évolutions entre deux années, le nombre de postes bureautiques est la moyenne des nombres de postes bureautiques au 31/12/N-1 et au 31/12/N. Par convention, un poste physique partiellement affecté à autre chose que de la bureautique est pris en compte. Les postes physiques en location et ceux affectés à des vacataires sont inclus. Enfin, les postes qui ne sont pas affectés à un usage individuel (équipement des salles de formation, des prestataires ou autres intervenants extérieurs, ou bien encore pour des positions d’accueil ou des positions techniques de supervision et de contrôle) sont également pris en compte.
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 439 -->
 
 ### INDICATEUR 1.2 transversal Efficience de la gestion immobilière
 
@@ -16456,7 +16024,6 @@ Depuis le 1er janvier 2016, le résultat est nommé « Économies d’achat ». 
 La prise en compte des dépenses de téléphonie à compter du PAP 2019 a conduit à une augmentation du ratio de 238 € par rapport à la prévision initiale faite lors du PAP 2018. L’exécution est stable par rapport à la prévision actualisée en 2019.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Cette stabilité a été permise par les efforts de maîtrise des dépenses de fonctionnement induisant une priorisation des dépenses. Ainsi, les dépenses liées à la téléphonie sont en baisse sensible par rapport à 2017 (-500 k€), ce qui a permis une légère augmentation des achats d’équipements bureautiques (+300 k€) tout en réduisant les dépenses globales de bureautique de 200 k€.
 
@@ -16492,7 +16059,6 @@ Mode de calcul :
 - Les effectifs gérés (en nombre d’agents) : Cette notion recouvre la globalité des effectifs gérés, totalement ou partiellement, consommant le plafond d’autorisations d’emplois (PAE). Les effectifs gérés sont exprimés en agents physiques et non en ETP (une quotité de travail inférieure au temps plein n’induit pas un allègement de l’activité des gestionnaires) ; la part des effectifs transférés aux collectivités dans le cadre de la décentralisation, qui demeurent gérés soit intégralement (en position de mise à disposition des conseils départementaux), soit partiellement (en position de détachement sans limitation de durée) par les MTES et MCTRCT, est intégrée à l’assiette des effectifs gérés.
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 441 -->
 
 ### INDICATEUR 2.2 transversal Taux d'emploi des travailleurs handicapés au sein des deux ministères
 
@@ -16531,7 +16097,6 @@ L’enquête de recensement du taux 2018 de travailleurs handicapés au sein des
 Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la prévision actualisée de 8,00 %. 2018 devrait être la dernière année marquée par une augmentation significative du résultat de l’indicateur au regard des années précédentes. En effet, les travailleurs handicapés présentent une ancienneté plus élevée que l’ensemble des agents. Le niveau de départs à la retraite ne sera vraisemblablement pas compensé par les recrutements à venir.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -16589,10 +16154,8 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 443 -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p444-t256 pages=444-445 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -16646,10 +16209,8 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 445 -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -16702,10 +16263,8 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 447 -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p448-t256 pages=448-449 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -16756,10 +16315,8 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 449 -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p450-t237 pages=450 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -16803,7 +16360,6 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 451 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -16864,7 +16420,6 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p452-t352 pages=452 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -16902,7 +16457,6 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 453 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES13
 
@@ -16935,7 +16489,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^14]: 14 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -16991,7 +16544,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 455 -->
 
 <!-- tableau id=p455-t300 pages=455 -->
 - **Titre** : (*) hors FDC et ADP pour les montants de la LFI
@@ -17036,7 +16588,6 @@ Au cours du débat parlementaire, l’adoption de deux amendements a donné lieu
 - un amendement n°330 procédant à une minoration de crédits dans le cadre de la décentralisation, pour un montant de -468 €, a été imputé sur l’action 5 (politique des ressources humaines) du programme.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le solde de ces amendements a contribué à diminuer les ressources inscrites en LFI 2018 d’un montant de 0,88 M€ en AE et CP par rapport au PLF 2018.
 
@@ -17089,7 +16640,6 @@ Au cours de la gestion 2018, le HT2 du programme 217 a été impacté par les mo
 - fonds de concours et attributions de produits rattachés : 2 551 142 € en AE et CP.
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 457 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -17134,7 +16684,6 @@ Les fonds de concours et attributions de produits perçus en 2018 se décomposen
 Le montant des crédits mis en réserve en titre 2 s’élève, en 2018, à 13 942 086 €, dont 4 566 965 € de CAS pensions, correspondant à 0,5 % des crédits inscrits en LFI. La réserve de précaution hors CAS pensions a fait l’objet d’un dégel à hauteur du montant initialement mis en réserve (9,37 M€). Par ailleurs, un gel complémentaire de 20 M€ a été appliqué sur l’enveloppe de CAS pensions, en sus de la réserve de précaution. Dans le cadre de la mise en œuvre des réformes ADS/ATESAT et à la suite des travaux interministériels conduits pour favoriser le recrutement des agents par les collectivités locales, les crédits de titre 2 du programme 217 ont fait l’objet d’une mesure de fongibilité asymétrique vers le titre 6 pour un montant total de 250 000 €. Ces crédits ont financé la prise en charge par l’État des effets du différentiel de taux de cotisations pensions entre le CAS pension civile et le taux CNRACL pour les agents de catégories B et C, précédemment affectés sur les missions ADS/ATESAT, qui ont été recrutés par les collectivités territoriales par la voie du détachement.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Crédits hors titre 2
 
@@ -17182,7 +16731,6 @@ Les mesures de transfert en LFI(R) qui ont été recensées en colonne 7 corresp
 - au transfert de la Direction des Pêches Maritimes et de l'Aquaculture (-80 ETPT) au profit du ministère en charge de l'agriculture.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 459 -->
 
 Les colonnes 9 et 10 correspondent aux effets des schémas d’emplois 2017 et 2018 du programme 217 sur l’année 2018. Elles incluent ainsi les effets du schéma d’emplois 2017 sur 2018 du programme 337, transféré en gestion au programme 217.
 
@@ -17225,7 +16773,6 @@ Les entrées au titre des primo-recrutements (concours externes, recrutements su
 Les départs à la retraite constatés s'élèvent à 1 516 ETP, représentant un taux de départs à la retraite de 3,8 %, en baisse par rapport au taux de départs à la retraite de 2017 (4,1 %, soit 1 667 ETP).
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Sur les flux sortants autres que les départs à la retraite, on remarque un écart entre les prévisions et les sorties réalisées (1 663 ETP réalisés contre 1 518 ETP prévus initialement en PAP).
 
@@ -17266,7 +16813,6 @@ Services départementaux : effectifs des DDT, DDT(M), autres DDI et préfectures
 Opérateurs :  effectifs mis à disposition de l’opérateur Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA).
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 461 -->
 
 Autres : les effectifs des écoles (élèves et personnels le cas échéant) pris en charge par le budget général (ENTE, ENTPE, ENPC, ENGEES) ; les autorités administratives indépendantes (CNDP, ACNUSA, CRE) ; les services en collectivités d'outre-mer ; les services particuliers ; les mises à disposition sortantes ; les effectifs correspondant aux transferts en gestion entrants pour rémunérer des effectifs à statut MTES/MCTRCT œuvrant pour des missions d'autres programmes que les programmes MTES/MCTRCT (services départementaux de l'architecture et du patrimoine (SDAP), etc.) ; les services à compétence nationale et structures particulières (COM, CMVRH, CPII, STRMTG, CETU, APB, etc.) ; les agents mis à disposition des collectivités territoriales (action 22).
 
@@ -17322,7 +16868,6 @@ L’outil « Système d’agrégation en ligne du suivi d’activité » (SALSA)
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Commentaire méthodologique
 
@@ -17361,7 +16906,6 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 149
 Le nombre d’apprentis pour l’année scolaire 2017-2018 dans les services des MTES et MCTRCT était de 149.
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 463 -->
 
 <!-- tableau id=p463-t138 pages=463 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -17429,7 +16973,6 @@ Les dépenses de prestations sociales du programme 217 se sont élevées en 2018
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les principales mesures de transfert et de périmètre 2018 impactant le retraitement de l’exécution 2017 sont :
 
@@ -17450,7 +16993,6 @@ Les principales mesures de transfert et de périmètre 2018 impactant le retrait
 Les données figurant dans le tableau ci-dessus concernent le périmètre de gestion du programme 217.
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 465 -->
 
 En ce qui concerne les coûts moyens, les prévisions retenues en PAP 2018 étaient fondées sur les données de l’exécution 2016. Les coûts moyens présentés en RAP correspondent à ceux constatés en exécution 2018.
 
@@ -17491,7 +17033,6 @@ Les dépenses d’action sociale et de prévention des risques professionnels me
 Les dépenses d’action sociale hors titre 2 en matière de restauration collective se sont élevées à 8,2 M€ en CP en 2018. Les dépenses en matière de politique familiale ont été exécutées pour un montant de 2,62 M€ en CP en 2018. Ces crédits ont notamment permis de financer l’arbre de Noël (subvention de 40 € par enfant de moins de 13 ans), la participation des MTES-MCTRCT au fonctionnement des centres de loisirs et des séjours d’enfants dans les centres de vacances de l’État gérés par le Comité de gestion des centres de vacances (CGCV) ainsi que les réservations de places en crèches.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les subventions versées aux associations se sont élevées à 5,10 M€ en CP. Elles concernent notamment les associations œuvrant dans le champ de l’action sociale, liées aux MTES-MCTRCT par des conventions pluriannuelles d’objectifs pour la période 2015-2018.
 
@@ -17527,7 +17068,6 @@ La signature des contrats a été réalisée le 30 septembre 2014, avec la soci�
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 467 -->
 
 <!-- tableau id=p467-t114 pages=467 lignes=AE|CP -->
 |  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
@@ -17582,7 +17122,6 @@ L’option d’achat prévue dans le bail civil a été levée le 30 juin 2015, 
 La consommation correspond à la prévision pour l’investissement et le financement. Elle est en retrait pour le fonctionnement compte-tenu principalement d’une surestimation de la composante fiscale dans l’échéancier du BEA.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p468-t165 pages=468 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -17605,7 +17144,6 @@ La consommation correspond à la prévision pour l’investissement et le financ
 La différence entre le montant des subventions versées aux deux opérateurs du programme 217 et le montant total exécuté sur la catégorie 32 (SCSP) correspond à des subventions, accordées à des entités qui ne sont pas des opérateurs de l’État, imputées par erreur sur la catégorie 32.
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 469 -->
 
 <!-- tableau id=p469-t161 pages=469 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -17641,7 +17179,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -17654,7 +17191,6 @@ Ce montant total des restes à payer enregistrés fin 2018 est en baisse par rap
 En 2019, un volume de CP de 70,76 M€ (cellule P5) sera consacré au règlement de ces restes à payer. L’essentiel de ces restes à payer est constitué des échéances des contrats du BEA de la Grande Arche et du crédit bail de la tour Séquoia, qui s’exécutent sur plus de vingt annuités.
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 471 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -17696,7 +17232,6 @@ L’écart entre la prévision et la réalisation est habituel en matière de co
 L’année 2018 poursuit une tendance à la diminution des indemnisations versées par l’État au titre des accidents de la circulation, en conséquence de la fin du principe de l’auto-assurance. Cette diminution du nombre de dossiers pris en charge s’effectue sur plusieurs années compte tenu du règlement progressif des dossiers ouverts antérieurement au passage à l’assurance privée. De nouveaux dossiers d’accident sont néanmoins pris en charge (véhicules hors champ de l’assurance privée), mais dans une proportion bien moindre qu’antérieurement. Il convient de relever que le passage à l’assurance privée s’est effectué de manière différenciée dans le temps entre les services déconcentrés, ce qui a limité la prévisibilité quant à ce poste de dépenses.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p472-t162 pages=472 -->
 - **Titre** : ACTION N° 03 Politique et programmation de l'immobilier et des moyens de fonctionnement
@@ -17735,7 +17270,6 @@ Compte tenu d’une gestion maîtrisé des moyens, le fonctionnement courant du 
 - documentation, archives et presse : 1 067 932 € en AE et 1 075 382 € en CP, pour une prévision de 714 130 € en AE et en CP. Une souscription anticipée de certains abonnements de l’année 2019 explique l’écart à la prévision.
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 473 -->
 
 - études liées à la modernisation des services : 420 982 € en AE et 423 246 € en CP, pour une prévision de 629 469 € en AE et CP. Ces dépenses ont permis de mener à bien des projets d’accompagnement et de pilotage des services déconcentrés, de soutien de projets innovants ou de démarches qualité. L’écart par rapport à la prévision résulte, d’une part, de reports ou de mise en œuvre tardive de certaines actions (contrats de transition écologique), et d’autre part, d’une exécution partielle d’autres activités (délégations de crédits aux services déconcentrés pour des actions qualité).
 
@@ -17777,7 +17311,6 @@ Les écarts entre prévision et exécution sont notamment dus :
 - autres charges de fonctionnement : à une sous-budgétisation en PLF liée à une consommation particulièrement faible sur cette ligne en 2017.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 \2. Fonctionnement courant du service de défense, de sécurité et d’intelligence économique (SDSIE) : 411 584 € en AE et 377 636 € en CP, pour une prévision de 355 933 € en AE et CP. Bien que budgétés intégralement en titre 3, ces crédits ont également été exécutés en titre 6, à hauteur de 155 000 € en AE et en CP. L’exécution totale est de 566 584 € en AE et 532 636 € en CP.
 
@@ -17800,7 +17333,6 @@ Rattachements de crédits par voie de fonds de concours et d’attributions de p
 \3. Autres dépenses immobilières : 21 104 714 € en AE et 19 616 249 € en CP, pour une prévision de 18 382 782 € en AE et 17 473 046 € en CP. Bien que budgétés intégralement en titre 3, ces crédits ont également été exécutés en titre 5, à hauteur de 173 820 €  en AE et 77 502 € en CP. L’exécution totale est de 21 122 120 € en AE et 19 552 851 € en CP.
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 475 -->
 
 <!-- tableau id=p475-t153 pages=475 -->
 - **Titre** : Le tableau ci-dessous détaille les prévisions et l’exécution des autres dépenses immobilières.
@@ -17859,7 +17391,6 @@ Les dépenses de fonctionnement courant des services déconcentrés sont netteme
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Outre l’impact des transferts en gestion cités ci-dessus sur chacune de ces dépenses, les écarts entre prévision et exécution sont également dus :
 
@@ -17895,7 +17426,6 @@ Les dépenses immobilières des services déconcentrés sont nettement inférieu
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 477 -->
 
 Outre l’impact des transferts en gestion cités ci-dessus sur chacune de ces dépenses, les écarts entre prévision et exécution sont également dus :
 
@@ -17933,7 +17463,6 @@ Ces dépenses se répartissent selon les activités suivantes : parc automobile,
 Bien que budgétés en titre 5, ces crédits ont été exécutés sur le titre 3, à hauteur de 82 335 € en AE et 13 238 € en CP. En outre, des crédits prévus en titre 3 ont été exécutés en titre 5 pour 1 018 261 € en AE et 1 207 287 € en CP. Aussi, à périmètre comparable, l’exécution corrigée est de 202 876 € en AE et 1 013 279 € en CP, ce qui est conforme à la prévision.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p478-t151 pages=478 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -17976,7 +17505,6 @@ Les dépenses de fonctionnement pour l’action 4 s’établissent à 22 377 932
 \1. Domaines d’échanges : 1 488 476 € en AE et 1 213 391 € en CP, pour une prévision de 1 227 000 € en AE et en CP. Bien que budgétés intégralement en titre 3, ces crédits ont également été exécutés en titre 5, à hauteur de 53 660 € en AE. L’exécution totale est de 1 542 136 € en AE et 1 213 391 € en CP. L’écart à la prévision est essentiellement lié à la reconduction pour une année supplémentaire de la plateforme de travail collaboratif actuelle, à la demande des directions générales qui ont développé des outils pour l’instruction par les services déconcentrés des autorisations environnementales.
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 479 -->
 
 \2. Service d’hébergement applicatif : 2 969 505 € en AE et 2 931 062 € en CP, pour une prévision globale de 4 700 000 € en AE et en CP. Bien que budgétés intégralement en titre 3, ces crédits ont également été exécutés en titre 5, à hauteur de 959 295 € en AE et 863 356 € en CP. L’exécution totale est de 3 928 800 € en AE et 3 794 418 € en CP. L’exécution est en baisse par rapport à la prévision en AE et en CP en raison du report d’une partie des dépenses initialement prévues sur le marché pour le programme OSHIMAE (plateforme d’hébergement interministérielle) et de la révision du calendrier de l’opération.
 
@@ -17999,7 +17527,6 @@ Les dépenses de fonctionnement pour l’action 4 s’établissent à 22 377 932
 \3. Autres systèmes d’information : 1 145 469 € en AE et 1 231 813 € en CP, pour une prévision de 1 250 000 € en AE et en CP. Bien que budgétés intégralement en titre 3, ces crédits ont également été exécutés en titre 5, à hauteur de 13 676 € en AE et 229 708 € en CP. L’exécution totale est de 1 159 145 € en AE et 1 461 521 € en CP.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p480-t140 pages=480 -->
 - **Titre** : Le tableau ci-dessous détaille les prévisions et l’exécution des dépenses de fonctionnement de ces autres SI.
@@ -18038,7 +17565,6 @@ Système d’information « Ressources Humaines » (SIRH) : 2 041 495 € en AE 
 Système d’information « Finances » : 25 255 € en CP, pour une prévision de 217 000 € en AE et de 225 000 € en CP. La prévision surestimait la part de dépenses imputables en immobilisations.
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 481 -->
 
 <!-- tableau id=p481-t175 pages=481 -->
 - **Titre** : ACTION N° 05 Politique des ressources humaines et formation
@@ -18074,7 +17600,6 @@ Bien que budgétés intégralement en titre 3, ces crédits ont également été
 \2. Politique en faveur des enfants : 1 743 623 € en AE et 1 778 719 € en CP, pour une prévision de 2 617 367 € en AE et CP. Une partie des crédits programmés en fonctionnement a été imputée en dépenses d’intervention (72 240 € en AE et en CP). L’exécution totale est donc de 1 815 863 € en AE et 1 850 959 € en CP. L’écart entre l’exécution et la prévision s’explique par des dépenses liées à l’arbre de Noël et aux séjours d’enfants dans les centres de vacances du comité de gestion des centres de vacances (CGCV) moins importantes que prévues.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 \3. Politique en matière de restauration collective : 7 179 433 € en AE et 6 873 240 € en CP, pour une prévision de 8 200 000 € en AE et CP. Une partie des crédits programmés en fonctionnement a été imputée en dépenses d’intervention sous forme de subventions à des associations assurant des prestations de restauration collective (208 032 € en AE et  207 885 € en CP). L’exécution totale est donc de 7 387 465 € en AE et 7 081 125 € en CP. Les dépenses de restauration collective, habituellement stables et en principe décorrélées de la baisse des effectifs, ont connu en 2018 une baisse exceptionnelle liée à plusieurs facteurs : la fermeture prolongée du restaurant de l’Arche de la Défense en raison d’un problème d’inondation qui a conduit les rationnaires à rechercher d’autres modes de restauration et la nouvelle tarification plus élevée qui a également pu contribuer à la baisse de la fréquentation. Dans les services déconcentrés, la situation est contrastée du fait de l’harmonisation interministérielle en cours induisant dans certains services une augmentation de la fréquentation, tandis que d’autres ont vu la pérennisation de nouveaux modes de restauration au détriment de la restauration collective.
 
@@ -18091,7 +17616,6 @@ Bien que budgétés intégralement en titre 3, ces crédits ont également été
 Rattachements de crédits par voie de fonds de concours et d’attributions de produits : 1 005 445 € en AE et CP, versés par le fonds d’insertion des personnes handicapées dans la fonction publique, pour une prévision de 1 000 000 € en AE et CP.
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 483 -->
 
 ### PRÉVENTION DES RISQUES PROFESSIONNELS : 2 100 800 € EN AE ET 1 992 915 € EN CP, POUR UNE PRÉVISION DE 2 465 847 € EN AE ET CP.
 
@@ -18122,7 +17646,6 @@ Bien que budgétés intégralement en titre 3, ces crédits ont également été
 \3. Centres de valorisation des ressources humaines (CVRH), 4 206 580 € en AE et 3 916 189 € en CP, pour une prévision de 4 330 000 € en AE et CP.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Bien que budgétés intégralement en titre 3, ces crédits ont également été exécutés en titre 5 à hauteur de 92 501 € en AE et 59 114 € en CP.
 
@@ -18145,7 +17668,6 @@ Bien que budgétés intégralement en titre 3, ces crédits ont également été
 \3. L’école nationale des techniciens de l’équipement (ENTE) : 2 191 940 € en AE et 1 876 386 € en CP, pour une prévision de 2 484 234 € en AE et CP. Tous titres confondus, les dépenses de l'ENTE se sont élevées à 2 238 984 € en AE et 1 984 700 € en CP. Ces dépenses sont globalement conformes à la prévision en AE et inférieures en CP, du fait de certaines facturations réalisées tardivement. Rattachements de crédits par voie de fonds de concours et d’attributions de produits : 53 626 € en AE et en CP pour une prévision de 50 000 € en AE et CP.
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 485 -->
 
 <!-- tableau id=p485-t151 pages=485 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -18182,7 +17704,6 @@ Les dépenses d’intervention pour l’action 5 s’établissent à 1 065 741 �
 L’analyse de l’exécution des crédits de l’action 6 se fera sur les montants retraités de certaines erreurs d’imputation manifestes (impact de - 3 941 € en AE et +8 743 € en CP) et des retraits d’AE réalisés après la clôture d’engagements juridiques antérieurs à 2018 (impact de +28 256 €), soit 12 106 170 € en AE et 12 111 627 € en CP. Le commentaire de l’exécution par titre est décrit dans les différentes rubriques prévues à cet effet.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -18218,7 +17739,6 @@ Les dépenses d’intervention pour l’action 6 s’établissent à 11 373 406 
 \1. Animation de la politique stratégique et gouvernance en matière de changement climatique et de développement durable : 8 294 051 € en AE et 8 364 051 € en CP, pour une prévision de 7 884 689 € en AE et en CP. L’écart entre la prévision et l’exécution est lié à l’engagement dès fin 2018 de dépenses liées à l’organisation d’événements internationaux prévus en 2019 et au lancement d’études rendues possibles par les économies faites sur le fonctionnement.
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 487 -->
 
 \2. Participation à l’élaboration des normes et de la législation dans le cadre communautaire : 71 600 € en AE et en CP, pour une prévision de 55 000 € en AE et en CP. Un soutien a été apporté aux actions d’influence menées par les organisations non gouvernementales (ONG) européennes en faveur du verdissement de la future politique agricole commune post-2020 et de la mise en œuvre par l’Union Européenne des objectifs de développement durable adoptés en septembre 2015.
 
@@ -18255,7 +17775,6 @@ Le montant des dépenses de titre 7 s’établit à 6 303 €. Cette dépense co
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p488-t175 pages=488 -->
 - **Titre** : ACTION N° 09 Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières"
@@ -18303,7 +17822,6 @@ Le montant des dépenses de titre 7 s’établit à 6 303 €. Cette dépense co
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 489 -->
 
 <!-- tableau id=p489-t193 pages=489 -->
 - **Titre** : ACTION N° 18 Personnels relevant de programmes d'autres ministères
@@ -18349,7 +17867,6 @@ Le montant des dépenses de titre 7 s’établit à 6 303 €. Cette dépense co
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p490-t162 pages=490 -->
 - **Titre** : ACTION N° 24 Personnels oeuvrant dans le domaine des transports aériens
@@ -18393,7 +17910,6 @@ Rattachements de crédits par voie de fonds de concours et d’attributions de p
 L’écart à la prévision s’explique par le recours à d’autre modes que les fonds de concours pour les financements de débats publics (convention de délégation de gestion de crédits).
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 491 -->
 
 <!-- tableau id=p491-t193 pages=491 -->
 - **Titre** : ACTION N° 26 Autorité de contrôle des nuisances aéroportuaires (ACNUSA)
@@ -18438,7 +17954,6 @@ L’analyse de l’exécution des crédits de l’action 27 se fera sur les mont
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Bien que budgétés intégralement en titre 3, ces crédits ont également été exécutés en titre 5 (15 670 € en CP) et en titre 6 (44 801 € en AE et CP). L’exécution totale est donc de 6 342 181 € en AE et 6 092 856 € en CP, ce qui est globalement conforme à la prévision.
 
@@ -18491,7 +18006,6 @@ Ces dépenses, exécutées en titre 5, étaient prévues en titre 3.
 Ces dépenses, exécutées en titre 6, étaient prévues en titre 3. Elles correspondent à des contributions de la CRE à des organisations internationales comme le conseil des régulateurs de l’énergie ou l’association des régulateurs énergie en zone méditerranée.
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 493 -->
 
 <!-- tableau id=p493-t187 pages=493 -->
 - **Titre** : ACTION N° 28 Personnels oeuvrant pour le développement durable et pour les politiques du programme "expertise, information géographique et météorologique"
@@ -18503,7 +18017,6 @@ Ces dépenses, exécutées en titre 6, étaient prévues en titre 3. Elles corre
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -18547,7 +18060,6 @@ En projet de loi de finances (PLF) 2018, les subventions pour charges de service
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 495 -->
 
 <!-- tableau id=p495-t151 pages=495 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -18576,7 +18088,6 @@ Pour l’ENPC, la réalisation 2018 s’établit à 304 ETPT, qui s'explique pri
 L’ENTPE a quant à elle réalisé un schéma d’emplois de -1 ETP pour un plafond d’emplois réalisé de 164 ETPT, ce qui est conforme à la LFI 2018.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -18610,7 +18121,6 @@ Par ailleurs, le programme 150 « Formations supérieures et recherche universit
 Cette subvention a été comptabilisée dans le compte de résultat sur la ligne « autres subventions ».
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 497 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -18677,7 +18187,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2018 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -18728,7 +18237,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 057
 L’exécution budgétaire en dépenses est en léger recul par rapport à la prévision du budget initial 2018, ce qui s’explique par des difficultés à pourvoir certains postes dans le domaine de la recherche et donc à conduire les opérations associées (dépenses de fonctionnement et d’investissement).
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 499 -->
 
 En ce qui concerne les recettes, elles sont supérieures aux prévisions, en particulier grâce à la vente du bâtiment Gallois pour 1,85 M€, malgré une attrition des recettes fléchées liée à des décalages dans des projets de recherche.
 
@@ -18787,7 +18295,6 @@ L’abondement de la trésorerie s’est concentré sur la trésorerie non fléc
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2018 -->
 
 L’écart entre la prévision et le réalisé est lié aux importantes difficultés de recrutement rencontrées par l’établissement et à la réalisation 2017, elle-même inférieure aux prévisions retenues lors de l’élaboration du BI 2018.
 
@@ -18830,7 +18337,6 @@ En LFI 2018, la SCSP s’est élevée à 19 963 k€, soit après amendements et
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 501 -->
 
 <!-- tableau id=p501-t138 pages=501 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -18889,7 +18395,6 @@ Avertissement
 Les dépenses de personnel, réalisées en 2018, ont représenté 66 % du total des dépenses de l’école.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2018 -->
 
 Par ailleurs, l’enseignement et la recherche, cœur des métiers de l’école, représentent en exécution 2018, 62 % des dépenses.
 
@@ -18944,7 +18449,6 @@ Les recettes globalisées sont en augmentation principalement grâce à la hauss
 Les recettes fléchées, quant à elles, sont en recul de 502 k€, en raison d’un retard de versement des programmes européens de recherche pour lequel l’ENTPE est encore en phase d’audit, et d’un décalage dans le versement des crédits CPER d’un programme de recherche.
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 503 -->
 
 <!-- tableau id=p503-t151 pages=503 -->
 - **Titre** : ÉQUILIBRE FINANCIER

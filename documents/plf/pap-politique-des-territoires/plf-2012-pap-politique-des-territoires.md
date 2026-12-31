@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -81,7 +80,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Politique des territoires Mission 7 -->
 
 ### MISSION
 
@@ -92,7 +90,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 12
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -117,7 +114,6 @@ Le soutien financier de l'État aux pôles de compétitivité et aux grappes d'e
 La DATAR anime le réseau interministériel de veille territoriale sur les mutations économiques. En complément des actions en faveur de la compétitivité, le MAAPRAT est en effet chargé de poursuivre l’effort de cohésion en faveur des territoires fragiles, affectés par des mutations économiques et démographiques défavorables. La DATAR prépare et met en œuvre les décisions relatives aux contrats territoriaux et aux contrats de site. Le suivi du dispositif des commissaires à la ré-industrialisation, des conventions de revitalisation, et du fonds national de revitalisation des territoires (FNRT), en coordination avec les ministères du travail et de l’économie est essentiel pour la DATAR qui est ainsi la seule à disposer d’une vision globale de l’état de territoires fragilisés et des moyens qu’ils ont à leur disposition pour rebondir. L’objectif est d’intervenir le plus en amont possible et d’accompagner les territoires dans la conception de projets nouveaux créateurs d’activités diversifiées et d’emplois.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Politique des territoires 9 -->
 
 Par ailleurs, la prime d’aménagement du territoire (PAT) constitue le principal outil d’intervention de la DATAR en faveur de la création de richesses et d’emplois dans les territoires. Centrée essentiellement sur les territoires confrontés à des mutations économiques, la PAT constitue le levier d’action des pouvoirs publics au bénéfice des projets porteurs d’emplois dans les territoires. Elle contribue également à l’accueil en France des projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 2007, elle constitue également un soutien à la réalisation des projets de recherche, de développement et d’innovation des entreprises.
 
@@ -140,7 +136,6 @@ La mise en œuvre d’une politique d’aménagement numérique nationale est in
 La révision à mi-parcours des CPER 2007-2013 opérée en 2011 permet à la fois de faire le bilan de l’avancement des contrats et de réajuster pour les deux années restantes les contrats initiaux en fonction des besoins et des nouvelles priorités des politiques publiques intervenues depuis 2007 (Grenelle de l’environnement, opération Campus, Assises des territoires ruraux…). Cette révision a confirmé également que les orientations et les grands projets retenus dans les CPER en 2007 restaient adaptés au nouveau contexte économique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ### - La prise en compte des spécificités des territoires sensibles
 
@@ -157,7 +152,6 @@ L’aménagement du territoire doit évidemment être coordonné avec les réali
 - l’amélioration de la qualité de l’eau en Bretagne par une démarche active d’incitation des agriculteurs et autres acteurs économiques à supprimer les atteintes à l’environnement et à respecter les normes nationales et européennes. Cette action concerne l’ensemble des bassins versants bretons. Depuis 2007, un accent particulier est mis sur les neuf bassins versants concernés par le contentieux européen au titre de la qualité des eaux potables qui avait valu à la France une condamnation en 2001 par la Cour de justice des communautés européennes (« plan d’urgence nitrates »). Les résultats obtenus ont permis la levée de ce contentieux européen en juin 2010 mais les engagements pris par la France doivent néanmoins être poursuivis : fermeture de quatre captages d’eau potable avec le financement des travaux d’interconnexion permettant d’assurer la continuité de l’alimentation en eau potable des populations ainsi que la souscription d’indemnités compensatoires de contrainte environnementale (ICCE) jusqu’en 2012. Enfin, cette action porte depuis 2010 le « plan algues vertes » destiné à prévenir la formation des algues par le biais de démarches préventives engagées dans le cadre d’appels à projets de territoires visant à réduire les rejets d’azote et de phosphore dans l’environnement. La montée en puissance de ce plan explique l’augmentation des crédits de paiement programmés sur le PITE.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Politique des territoires 11 -->
 
 - la mise en œuvre du programme exceptionnel d’investissements (PEI) en faveur de la Corse se poursuit pendant la période en application des conventions passées avec la Collectivité territoriale de Corse. Le financement de la deuxième convention 2007-2013 a désormais atteint un rythme constant, ce qui se traduit par la stabilisation du montant des crédits à leur niveau de 2010 sur la période 2011-2013. Des opérateurs (AFITF, CNAM, ONEMA, Agences de l'eau, ADEME, FACE et CNDS) sont en outre appelés à compléter les financements prévus au titre du PEI.
 
@@ -195,7 +189,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 (1) Ce montant correspond aux autorisations de crédits pour 2012 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques. (2) Ce montant tient compte des modifications de périmètre et de transferts impactant la mission.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique des territoires Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -216,7 +209,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Politique des territoires 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -246,7 +238,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 # PROGRAMME 112
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 15 -->
 
 ### PROGRAMME 112
 
@@ -267,7 +258,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -288,7 +278,6 @@ En outre, la mise à disposition de la DATAR auprès du ministre de l’agricult
 La politique d’aménagement du territoire est mise en œuvre par la DATAR dans le cadre du programme 112 « impulsion et coordination de la politique d’aménagement du territoire ». L’État contribue également, à travers de nombreux programmes et de nombreux départements ministériels, à la réalisation des objectifs de la politique d’aménagement du territoire. L’intervention de l’ensemble des programmes dans ce domaine est retracée dans le Document de Politique Transversale (DPT) « Aménagement du territoire » dont le chef de file est le ministère de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire, qui comptera en  2012 un total de 35 programmes et 16 missions. Les moyens d’action et de fonctionnement propres de la DATAR sont regroupés dans le périmètre du programme 112. Il traduit les orientations stratégiques du gouvernement tant en faveur des territoires les plus dynamiques qu’en
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire PROJET ANNUEL DE PERFORMANCES Programme n° 112 17 -->
 
 ### direction des territoires plus fragiles. C’est dans ce cadre que la DATAR s’attachera, en 2012, à poursuivre et à mettre en œuvre les priorités suivantes : - L’accompagnement territorial du redéploiement des implantations territoriales des armées
 
@@ -303,7 +292,6 @@ Devant le succès recueilli par la 1ère génération des Pôles d’excellence 
 La création et la mise en œuvre des pôles de compétitivité a permis le renforcement de la compétitivité et de l’attractivité des territoires en valorisant leurs atouts. Leur développement a permis de faire travailler ensemble entreprises, laboratoires de recherche, structures de formation et collectivités locales. Au vu du bilan positif, cette politique a bénéficié d’une nouvelle programmation des pôles prévue sur la période 2009-2012 (phase 2). Une évaluation interviendra en 2012 sur les résultats de 2011. La réussite de cette dynamique d’innovation et de développement économique est imputable à la territorialisation de cette action, qui de ce fait a généré également une dynamique de cohésion sociale. La DATAR est chargée de l’animation de ce dispositif, en lien avec le ministère de l’économie, des finances et de l’industrie. Elle accompagne par ses financements l’animation des pôles, leurs projets collectifs de développement ainsi que les entreprises associées aux pôles par les aides comme la prime d’aménagement du territoire (PAT). Elle veille à la cohérence des financements apportés dans le cadre des investissements d’avenir aux projets des pôles (plateformes, instituts de recherches, diagnostic stratégique et de filière..).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 De plus, à travers l’Agence française pour les investissements internationaux (AFII), opérateur du programme, la DATAR contribue à valoriser les pôles auprès d’entreprises étrangères prêtes à investir en France pour développer le tissu économique et contribuer à la création de croissance et d’emploi, notamment dans les filières relatives aux nouvelles énergies et à la gestion des ressources naturelles.
 
@@ -326,7 +314,6 @@ La DATAR participe à la territorialisation du Grenelle de l’environnement, n�
 2012 sera la sixième année de mise en œuvre des contrats de Projets État – Régions 2007-2013 et des programmes opérationnels des fonds européens, permettant la réalisation de projets structurants pour les territoires. La DATAR intervient à un double titre : en soutenant des projets qui s’inscrivent dans les priorités des politiques publiques d’une part ; en pilotant et coordonnant l’avancement des contrats et des programmes opérationnels d’autre part. La DATAR veille en particulier à assurer une bonne exécution de ces outils contractuels conformément au calendrier prévu.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire PROJET ANNUEL DE PERFORMANCES Programme n° 112 19 -->
 
 La révision à mi-parcours des CPER 2007-2013 opérée en 2011 permet à la fois de faire le bilan de l’avancement des contrats et de réajuster pour les deux années restantes les contrats initiaux en fonction des besoins et des nouvelles priorités des politiques publiques intervenues depuis 2007 (Grenelle de l’environnement, opération Campus, Assises des territoires ruraux…). Cette révision a confirmé également que les orientations et les grands projets retenus dans les CPER en 2007 restaient adaptés au nouveau contexte économique.
 
@@ -355,7 +342,6 @@ L’aménagement du territoire doit évidemment être coordonné avec les réali
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -384,7 +370,6 @@ L’aménagement du territoire doit évidemment être coordonné avec les réali
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 21 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -411,7 +396,6 @@ L’aménagement du territoire doit évidemment être coordonné avec les réali
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -436,7 +420,6 @@ L’aménagement du territoire doit évidemment être coordonné avec les réali
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 23 -->
 
 ### DÉPENSES FISCALES1
 
@@ -548,20 +531,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 25 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 23 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 25 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p026-t137 pages=26-27 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (10)
@@ -618,7 +597,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 27 -->
 
 <!-- tableau id=p027-t344 pages=27 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -636,7 +614,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -660,7 +637,6 @@ Action n° 02 (51,03 %)
 Action n° 04 (9,05 %)
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 112 29 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -697,7 +673,6 @@ L’agence française pour les investissements internationaux (AFII) contribue �
 Le programme contribue aussi à éclairer les choix du Gouvernement en matière d’aménagement du territoire par la production d’études et d’analyses prospectives menées en relation avec les centres de recherche et instituts spécialisés. Cette contribution interministérielle en faveur des territoires s’illustre notamment dans le domaine de l’aménagement numérique, de la compétitivité des territoires, des mutations économiques. Elle vise à favoriser le développement durable des territoires et à renforcer la cohésion sociale et territoriale. La DATAR est en charge du pilotage interministériel de ces outils stratégiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 La politique d’aménagement du territoire est également soutenue par des dépenses fiscales, ainsi que des exonérations de charges fiscales et sociales, orientées vers des zones précisément délimitées.
 
@@ -718,7 +693,6 @@ ACTION n° 02 : Développement solidaire et équilibré des territoires
 ACTION n° 04 : Instruments de pilotage et d’étude
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 112 31 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -747,7 +721,6 @@ L’action « attractivité économique et compétitivité des territoires » re
 - Un plan d’accompagnement des territoires confrontés à la fermeture d’installations militaires est mis en œuvre dans le cadre du redéploiement des armées. Il s’agit de favoriser l’émergence de nouvelles stratégies de développement économique par l’adoption de contrats de redynamisation pour les sites les plus particulièrement touchés ou par des plans locaux de redynamisation visant à créer un volume d’emplois et d’activités économiques comparable à celui supprimé par la restructuration. Ces mesures de redynamisation territoriale sont complétées par un programme de délocalisation de services d’administration centrale vers les agglomérations concernées et par des mesures d’exonération fiscales.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 - La prime d’aménagement du territoire constitue le principal outil d’intervention de la DATAR en faveur de la réalisation d’investissements économiques et de la création ou du maintien d’emplois dans les territoires. Centrée essentiellement sur les territoires confrontés à des mutations économiques, la PAT constitue le levier d’action des pouvoirs publics au bénéfice des projets porteurs d’emplois dans les territoires. Elle contribue également à l’accueil en France des projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 2007, elle constitue également un soutien à la réalisation des projets de recherche, de développement et d’innovation des entreprises.
 
@@ -774,7 +747,6 @@ Ces grandes politiques d’aménagement du territoire se traduisent par :
 - L’ouverture à tous de l’accès aux technologies de l’information et de la communication (TIC) demeure une priorité de l’action de la DATAR en coresponsabilité avec le ministre chargé du développement de l’économie numérique. Le développement constant des technologies pour l’accès au haut débit fixe et mobile justifie le soutien aux opérations inscrites dans les contrats de projets pour favoriser l’accès des populations aux réseaux dans les territoires qui ne sont pas desservis en priorité par les opérateurs intervenant dans ce domaine. Dans le cadre de l’objectif assigné par le
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 112 33 -->
 
 Président de la République de permettre à 100% des foyers d’accéder au très haut débit en 2025, la DATAR assurera le co-pilotage de l’appel à projets financé sur le fonds d’aménagement numérique du territoire (FANT).
 
@@ -803,7 +775,6 @@ La DATAR mène aussi une action d’évaluation des politiques de l’État en m
 L’observatoire des territoires a été mis en place au sein de la DATAR pour fournir des données actualisées sur l’évolution et la situation des territoires. Il constitue un centre de ressources au service de l’ensemble des acteurs de la politique d’aménagement du territoire.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -840,7 +811,6 @@ Précisions méthodologiques
 Source des données : DATAR
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 35 -->
 
 Explications sur la construction : Pour chaque dossier, mesure du délai (en jours calendaires) entre la date d’arrivée du dossier complet de la demande de subvention et la date de la CIALA statuant sur le dossier. Lecture et pertinence : Les bornes retenues pour la mesure du délai (dépôt de la demande et avis de la CIALA) permettent de recentrer sur la responsabilité de la DATAR, sous réserve de l’existence de délais incompressibles dus à l’instruction par l’organisme chargé de l’expertise financière, les préfectures de région, les autres ministères sollicités.
 
@@ -887,7 +857,6 @@ Le deuxième indicateur vise à mettre en évidence la pertinence des zones prio
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Précisions méthodologiques
 
@@ -926,7 +895,6 @@ Explication sur la construction : Somme des emplois déclarés par les maîtres 
 Lecture et pertinence : L’indicateur proposé est limité aux emplois directs et ne recouvre donc pas l’ensemble de l’impact des pôles en termes d’emplois.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 37 -->
 
 ### OBJECTIF n° 3 : Concevoir et piloter l’action publique en matière d’aménagement du territoire
 
@@ -971,7 +939,6 @@ Somme du nombre de cartes visualisées et du nombre de fichiers de données tél
 Lecture et pertinence : L’indicateur proposé permet de mesurer, à partir des outils centraux du site que sont les cartes et les fichiers de données, l’intensité et l’utilisation de celui-ci.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1030,7 +997,6 @@ Le plafond du programme s’élève en 2012 à 136 ETPT. Il tient compte de la s
 [^182]: 182 103
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 39 -->
 
 La DATAR comprend, en 2012, 176 agents répartis de la manière suivante :
 
@@ -1076,7 +1042,6 @@ Le coût moyen indiciaire et indemnitaire (y compris cotisations sociales employ
 Le programme « Impulsion et coordination de la politique d’aménagement du territoire » comprend 136 ETPT répartis dans l’action « Instruments de pilotage et d’études » pour la masse salariale.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p040-t150 pages=40 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -1136,7 +1101,6 @@ Il n’y a pas de mesures générales prévues en 2012.
 Le GVT positif est estimé à 2%, ce qui représente une progression de la masse salariale de 52 000 € hors contributions au compte d’affectation spéciale « pensions ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 41 -->
 
 <!-- tableau id=p041-t163 pages=41 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1187,7 +1151,6 @@ Le montant de 3 450€ figurant dans la rubrique autre du tableau relatif aux pr
 Hormis la subvention pour la restauration collective, la DATAR relève des services du Premier ministre (programme 129 « Coordination du travail gouvernemental ») en ce qui concerne l’action sociale.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1216,7 +1179,6 @@ En 2012, les AE prévues pour les engagements CPER représentent 42,8 % du monta
 Les engagements du Gouvernement : Sont regroupés sous cette rubrique tous les engagements pris par le Gouvernement au titre du fonds national d’aménagement et de développement du territoire (FNADT) en comité interministériel d’aménagement et de développement du territoire (CIADT) ou en réunion interministérielle. Pour 2012, les crédits prévus à ce titre correspondent à 31,6 % des AE et  31% des CP du programme.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 43 -->
 
 <!-- tableau id=p043-t173 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1252,7 +1214,6 @@ Les engagements du Gouvernement : Sont regroupés sous cette rubrique tous les e
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements sur années antérieures non couverts ont été réduits de 30% en 4 ans sur la période 2006/2010. Le montant prévisionnel des engagements restant à couvrir par des CP au 31/12/2012 est équivalent au niveau de celui constaté au 31/12/2010. Depuis la résorption de la dette du FNADT en 2009, les engagements en cours correspondent à deux années de dotations annuelles en CP sur le programme 112 ce qui constitue une dette structurellement basse dans la mesure où les subventions d’investissements représentent près de 80 % des engagements du programme.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1301,7 +1262,6 @@ L’AFII étant opérateur du programme 112, la répartition de ses dépenses et
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 45 -->
 
 Les crédits d’intervention de cette action couvrent :
 
@@ -1347,7 +1307,6 @@ En ce qui concerne les CP, une partie de la dotation (7,7 M€ soit 24 %) est de
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### Engagements CPER
 
@@ -1379,7 +1338,6 @@ Il existe également des grappes d'entreprises dans lesquelles les PME sont trè
 Le plan d’accompagnement des territoires confrontés à la fermeture d’installations militaires mis en œuvre dans le cadre du redéploiement des armées sera financé à hauteur de 15 M€ en AE et de 21,3 M€ en CP. Le contrat de redynamisation de site de défense (CRSD) intervient dans le cas de sites concernés par une perte importante d’emplois et qui connaissent une grande fragilité économique et démographique. Tandis que celui-ci s’applique à un périmètre réduit autour du site libéré, les plans locaux de revitalisation (PLR) s’adressent à l’ensemble d’un département. Cependant, ces derniers suivent une démarche analogue. 41 CRSD/PLR seront mis en œuvre à la fin 2011. En 2012, il est prévu de signer 50 nouveaux CRSD/PLR.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 47 -->
 
 <!-- tableau id=p047-t117 pages=47 -->
 | Engagements du gouvernement | Titre 6 – catégorie 3 |
@@ -1428,7 +1386,6 @@ Les crédits d’intervention de cette action couvrent :
 -les engagements au titre des contrats de projets État-Régions (2007-2013) ; - les engagements nationaux du FNADT, notamment les PER et le rétablissement du caractère maritime du Mont-Saint-Michel ; - les engagements inscrits dans le plan d’action en faveur des territoires ruraux ; - le soutien aux acteurs partenaires de la DATAR. Ces crédits correspondent à 146,51 M€ en AE et 151,86 M€ en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### Engagements CPER
 
@@ -1468,7 +1425,6 @@ A l’issue des Assises des territoires ruraux, le gouvernement a adopté lors d
 - 10 M€ en AE pour les maisons de santé pluridisciplinaires (MSP) qui regroupent les professionnels de santé exerçant dans les mêmes murs. Le programme national de très haut débit (objectif : 100% des foyers connectés en 2025) a été lancé en 2010. Des stratégies de cohérence nationale sont en cours d’élaboration par les préfets de région, en liaison avec les collectivités territoriales. Le FNADT participe à hauteur de 1,5 M€ en AE et en CP au financement de l’élaboration des schémas directeurs d’aménagement numérique, laquelle conditionne l’aide de l’État aux projets « haut débit » et « très haut débit » des collectivités.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 49 -->
 
 6 M€ en AE seront mobilisés sur les opérations décidées par le Gouvernement en CIADT sur les années antérieures et non encore engagées. 4 M€ de cette enveloppe sont destinés à couvrir les besoins d’engagement en 2012 sur l’opération d’intérêt national du rétablissement du caractère maritime du Mont-Saint-Michel. 7 M€ en AE sont réservés aux financements des programmations d’opérations ou de subventions nouvelles. Les CP prévus sur ces opérations, soit 16,2 M€ pour 2012, couvrent d’une part, 15% des engagements de l’année (soit 2,43 M€), et d’autre part les engagements des années antérieures à hauteur de 13,77 M€.
 
@@ -1511,7 +1467,6 @@ Les dépenses de fonctionnement courant s’élèvent à 4,50 M€.
 Le poste de dépenses le plus important concerne le loyer budgétaire de l’immeuble domanial occupé par la DATAR situé 8 rue de Penthièvre à Paris 8è. Le montant du loyer est estimé à 1,62 M€ en 2012. Le reste de la dotation (2,88 M€) concerne les dépenses de fonctionnement courant de la DATAR et des commissariats de massifs. Les principaux postes de dépenses sont les prestations informatiques, les charges locatives, la téléphonie, les travaux d’impression et les fournitures et matériels de bureau ainsi que les remboursements des rémunérations des personnels mis à disposition. Rapportées à l’effectif employé à la DATAR, les dépenses de fonctionnement, loyer compris, représentent 25 600 € par personne et par an.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 1,85 M€ en AE et CP sont affectés aux dépenses de communication du ministère en charge de la politique d’aménagement du territoire.
 
@@ -1536,7 +1491,6 @@ Les dépenses d’investissement correspondent aux quelques dépenses de fonctio
 Les crédits nécessaires pour assurer la contrepartie de l’assistance technique des programmes européens correspondent à 5,6 M€ en AE comme en CP. Ces crédits sont nécessaires notamment pour assurer la couverture des salaires des personnes qui, dans des organismes comme l’agence de services et de paiement, assurent cette activité d’assistance technique. Depuis le printemps 2007, le nouveau logiciel PRESAGE est opérationnel. L’outil a été adapté pour pouvoir suivre conjointement non seulement les programmes européens mais également les CPER, ce qui facilitera la gestion des opérations co-financées et permettra un pilotage plus fin des programmes tout en assurant un partage de l’information tant au bénéfice des ministères que des préfectures et des services déconcentrés.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire OPÉRATEURS Programme n° 112 51 -->
 
 ## OPÉRATEURS
 
@@ -1567,7 +1521,6 @@ Les crédits nécessaires pour assurer la contrepartie de l’assistance techniq
 (1)  La réalisation 2010 reprend la présentation du RAP 2010. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  Selon les informations fournies dans le PAP du programme chef de file.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2012 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1607,7 +1560,6 @@ L’indicateur de performance qui concerne l’agence, « Nombre de projets d’
 (1) La réalisation N2 reprend la présentation du RAP N2. ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (134 Développement des entreprises et de l’emploi).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire ANALYSE DES COÛTS Programme n° 112 53 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1684,7 +1636,6 @@ Instruments de pilotage et d’étude
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 ANALYSE DES COÛTS PLF 2012 -->
 
 ### OBSERVATIONS
 
@@ -1699,7 +1650,6 @@ S’agissant de la répartition des coûts en interne, les crédits de l’actio
 # PROGRAMME 162
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 Interventions territoriales de l’État Programme n° 162 57 -->
 
 ### PROGRAMME 162
 
@@ -1716,7 +1666,6 @@ S’agissant de la répartition des coûts en interne, les crédits de l’actio
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Interventions territoriales de l’État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1743,7 +1692,6 @@ Leur inscription à ce programme a pour objet de contribuer à optimiser la cond
 Ce plan, conçu sur plusieurs années, concerne huit baies (Concarneau, Douarnenez, Guisseny, Horn Guillec, Locquirec, St Michel, St Brieuc et la Fresnaye) impactées par la prolifération des algues vertes. Au-delà des aspects de ramassage et de traitement des algues,  le PLAV fixe des objectifs dans une logique d’action à long terme. Il fait évoluer l’agriculture vers des modes de production à très basses fuites d’azote, via des modifications de pratiques et de systèmes agricoles. Ces évolutions se concrétisent désormais au travers de projets collectifs de territoire, tous mis en œuvre à compter de 2012 (après une expérimentation en 2010 et une généralisation des projets en 2011) à l’issue d’une période de mobilisation volontaire de l’ensemble des acteurs locaux. Pendant la durée du plan, toutes les exploitations feront l’objet d’une campagne d’analyse des reliquats d’azote. Les agriculteurs en difficulté pourront bénéficier d’un accompagnement financier.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 162 Interventions territoriales de l’État 59 -->
 
 L’action 4 poursuivra la mise en œuvre du « Programme exceptionnel d’investissements en Corse » (PEI) par une mise à niveau des équipements publics structurants de l’île. La priorité du PEI en 2012 portera sur le domaine environnemental et en particulier pour combler les retards de la Corse dans le domaine des stations d’épuration (mise aux normes ERU 2000 et ERU 2005). Les opérations prioritaires 2012 seront les systèmes d’épuration des collectivités de Bastia, Bastelica, Borgo Nord, Santa Maria Poggio, Lumio et Belgodère-Lozari. Par ailleurs, le volet environnemental connaîtra la modernisation du centre des déchets de Cervione, et l’amélioration des moyens ferroviaires (centre de maintenance de Bastia). Dans le domaine des infrastructures et notamment du désenclavement de l’île seront mis en œuvre en 2012 la 2ème tranche du port de la commune de l’île Rousse et la 3ème tranche de l’aéroport d’Ajaccio. Enfin, les opérations contractualisées dans les domaines du développement urbain (quartiers prioritaires d’Ajaccio et de Bastia), des universités et de la culture (centres culturels de Corte et de Ghisonaccia) se poursuivront comme prévu. Pour l’action 6 « Plan d'action gouvernemental pour le marais poitevin », les objectifs prioritaires 2012 se concrétiseront plus facilement avec la création du nouvel établissement public dédié au marais poitevin. La ressource en eau connaîtra en 2012 de nouvelles retenues de substitution, l’opération majeure portant sur le bassin de la rivière Vendée, conformément au nouveau schéma directeur d’aménagement et de gestion des eaux (SDAGE) Loire-Bretagne. L’entretien du réseau hydraulique et de gestion des niveaux d’eau du Marais concernera la Sèvre et les principaux canaux évacuateurs (Banche, Bonde, canal de Luçon…). Le nouvel Établissement public du Marais poitevin (EPMP) mettra en œuvre un dispositif de surveillance des niveaux d’eau du marais. S’agissant de la préservation des milieux naturels au titre des sites Natura 2000, les acquisitions foncières seront poursuivies en direction des parties les plus sensibles du marais. Enfin, dans le cadre d’un nouvel accord partenarial avec les conseils généraux et les communes du grand site, les aménagements seront entrepris pour assurer la restauration des marais mouillés de la Venise verte. L’action 8 « Plan chlordécone en Martinique et en Guadeloupe » liée aux risques de contamination des sols par le chlordécone (pesticide utilisé autrefois en Martinique et en Guadeloupe) sera réaménagée en 2012. Prévu initialement jusqu’en 2010, ce plan a été reconduit pour la période 2011-2013 (« plan chlordécone II ») suite aux travaux scientifiques conduits par la direction générale de la santé. Après l’achèvement du programme des jardins familiaux (JAFA) prévu en 2012, un nouveau programme scientifique sera consacré à la surveillance de la chaîne alimentaire animale, à la fois terrestre et maritime (volet halieutique). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1763,7 +1711,6 @@ L’action 4 poursuivra la mise en œuvre du « Programme exceptionnel d’inves
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1794,7 +1741,6 @@ L’action 4 poursuivra la mise en œuvre du « Programme exceptionnel d’inves
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 162 Interventions territoriales de l’État 61 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1823,7 +1769,6 @@ L’action 4 poursuivra la mise en œuvre du « Programme exceptionnel d’inves
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p062-t237 pages=62 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1845,7 +1790,6 @@ L’action 4 poursuivra la mise en œuvre du « Programme exceptionnel d’inves
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 63 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1872,7 +1816,6 @@ Action n° 06 (10,17 %)
 Action n° 08 (6,21 %)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1895,7 +1838,6 @@ Par ailleurs, les spécificités suivantes demeurent :
 - son pilotage obéit à des règles particulières entre le responsable du programme qui assume la responsabilité de sa gestion et le ministère désigné référent, responsable « politique » de l’action. L’action 2 « Eau - Agriculture en Bretagne » vise à améliorer la qualité de l'eau en incitant les agriculteurs et les autres acteurs économiques à supprimer les atteintes à l'environnement et à respecter les normes nationales et européennes. Elle a permis en juin 2010 la levée du contentieux européen au titre de la qualité des eaux potables qui avait valu à la France une condamnation en 2001 par la Cour de justice des communautés européennes. Elle vise également depuis 2011 une réduction de la prolifération des algues vertes par le financement de projets de territoires préventifs destinés à réduire les rejets d’azote et de phosphore dans l’environnement dans le cadre du « plan algues vertes ». L’action 4 met en œuvre le « Programme exceptionnel d'investissements en Corse » qui tend à combler les retards de développement de l'île par une mise à niveau de ses équipements publics structurants. La souplesse du programme portant la mise en œuvre de cette action a permis de réorienter une partie des mesures vers le développement durable (eau, assainissement, déchets) afin de mettre en œuvre les orientations fixées par le Président de la République à Ajaccio le 2 février 2010.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 65 -->
 
 L'action 6 « Plan d'action gouvernemental pour le marais poitevin » entend préserver ce patrimoine naturel remarquable en combinant la mise en œuvre d’un site « Natura 2000 » et d’une opération « grand site », la reconquête du label de parc naturel régional (PNR) dans le cadre fixé par la directive cadre sur l’eau. L’obtention en 2010 du label « grand site de France » constitue une des réussites de ce plan. La création en 2011 de l’établissement public pour la gestion de l’eau et la biodiversité du Marais poitevin vient progressivement renforcer les efforts entrepris. L’action 8 vise à répondre aux risques liés à la contamination des sols par le chlordécone, pesticide utilisé pendant une longue période en Martinique et en Guadeloupe. Prévu initialement jusqu’en 2010, ce plan a été reconduit pour la période 2011-2013 (« plan chlordécone II »). Il intègre désormais un volet halieutique. RÉCAPITULATION DES ACTIONS
 
@@ -1908,7 +1850,6 @@ ACTION n° 06 : Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 ACTION n° 08 : Plan chlordécone en Martinique et en Guadeloupe
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1935,7 +1876,6 @@ La reconquête de la qualité des eaux constitue un objectif prioritaire de la r
 - Axe 3 : améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et le pilotage à long terme.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 67 -->
 
 - Axe 4 : porter les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le « plan d’urgence nitrates ». Il s’agit de :
 
@@ -1968,7 +1908,6 @@ Une deuxième convention d’application du PEI a été signée le 4 mai 2007. E
 - Axe 3 : résorber le déficit en services collectifs (enseignement, formation professionnelle, santé, sports, culture, patrimoine). Au 1er juillet 2011, 485 M€ d’opérations ont été programmés au titre de la deuxième convention du PEI, soit un taux de programmation de 46 %.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### ACTION n° 06 Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 
@@ -1993,7 +1932,6 @@ Ce plan a également pour objectif de mettre en œuvre les engagements de la Fra
 Le chlordécone est un pesticide qui a été utilisé en Martinique et en Guadeloupe pour lutter contre le charançon du bananier. Cette substance très stable persiste dans les sols et peut contaminer certaines denrées végétales ou animales, terrestres ou marines, ainsi que les eaux de certains captages. Les risques liés à cette contamination constituent un enjeu sanitaire, environnemental, agricole, économique et social inscrit comme une des priorités du plan national santé environnement (PNSE), adopté par le gouvernement en juin 2004 et repris dans le deuxième plan pour 2009-2013. Afin de renforcer les actions et mesures concernant cette contamination, le Gouvernement a adopté, en 2008, un premier plan d’action contre le chlordécone en Martinique et en Guadeloupe sur la période 2008-2010.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 69 -->
 
 Compte tenu de la persistance de certains facteurs de risque, des impacts sur les écosystèmes et des impacts possibles sur les populations, une seconde phase d’action (plan « chlordécone II ») a été adoptée pour la période 2011-2013 en vue de pérenniser les actions menées et de conduire certaines actions complémentaires.
 
@@ -2036,7 +1974,6 @@ Le PITE participe, quant à lui, à la mise en œuvre de ce plan par le biais de
 - facilitation de l’élaboration d’une stratégie territoriale de développement durable de la qualité de vie dans le contexte de la pollution au chlordécone.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2077,7 +2014,6 @@ Précisions méthodologiques
 Mode de calcul : Numérateur : nombre de prises d’eau en situation de conformité (taux de conformité au sens de la directive 75-440-CEE) Dénominateur : nombre de prises d’eau concernées par l’objectif de conformité lié au contentieux CJCE 08/03/2001 (11 captages). Source de données : DREAL et DRASS
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 71 -->
 
 ### OBJECTIF n° 2 : Accélérer la mise en oeuvre des projets d’équipement et de services collectifs dans le cadre de l’objectif général fixé par l’article 53, relatif au programme exceptionnel d’investissements en faveur de la Corse, de la loi du 22 janvier 2002
 
@@ -2107,7 +2043,6 @@ Mode de calcul : L’indicateur mesure l’état moyen d’avancement des projet
 - au dénominateur : le montant des engagements de l’État (AE engagées) au titre des dossiers déposés complets. Depuis 2008, seuls les crédits d’État sont pris en compte et non le coût total des opérations. Le résultat s’interprète de la manière suivante : les projets dont le dossier complet a été reçu entre le 1er janvier et le 31 décembre 2007 ont fait l’objet fin 2010 de paiements pour 51,96 % du montant total de l’engagement de l’État. Source de données : préfecture de Corse.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### OBJECTIF n° 3 : Préserver la biodiversité, les habitats, et réhabiliter le caractère de zone humide du Marais Poitevin
 
@@ -2139,7 +2074,6 @@ Sous-indicateur 1 : Mode de calcul : surfaces déclarées en prairies permanente
 - au dénominateur : nombre d’hectares de prairies pouvant faire l’objet d’une contractualisation. Source de données : Directions départementales des territoires
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 73 -->
 
 ### OBJECTIF n° 4 : Réduire l’exposition des populations de Martinique et de Guadeloupe au chlordécone
 
@@ -2173,7 +2107,6 @@ Sous-indicateur 1 : Mode de calcul :
 - au dénominateur : le nombre cumulé de foyers enquêtés s'avérant après analyse de sol et de leurs habitudes alimentaires en situation de risque de surexposition potentielle confirmée. L’abaissement de 50 à 20 µg/kg du seuil de résidus en chlordécone que les légumes risquent de dépasser et à partir duquel un accompagnement dans le cadre de ce dispositif est proposé explique que la prévision 2011 ait dû être revue à la baisse. Sources des données : Comité guadeloupéen d'éducation pour la santé (COGES) et Comité régional d'éducation pour la santé (CRES, en Martinique) après synthèse par les Agences régionales de santé.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 4.2 : Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
@@ -2208,7 +2141,6 @@ D’une manière générale, un tel indicateur composé de données rassemblées
 Sources de données : Directions de l’alimentation, de l’agriculture et de la forêt, Directions des entreprises, de la concurrence, de la consommation, du travail et de l’emploi et synthèse par les Agences régionales de santé.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 75 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2248,7 +2180,6 @@ Dans le cadre de la signature des CPER 2007-2013 et 2000-2006, le programme 162 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p076-t128 pages=76 -->
 - **Titre** : Total des crédits de paiement pour ce programme
@@ -2261,7 +2192,6 @@ Dans le cadre de la signature des CPER 2007-2013 et 2000-2006, le programme 162 
 Action 2 Les crédits présentés ci-dessus correspondent aux crédits délégués par le PITE à l’Agence de services et de paiement (ASP). 1 641 673 € en AE et 1 800 000 € en CP sont prévus pour 2012, dans le cadre des CPER 2007 - 2013. Ils concernent essentiellement le financement de mesures agro-environnementales territorialisées visant à préserver la ressource en eau sur l’ensemble de la région, au titre de la directive cadre sur l’eau (seul poste de dépenses depuis 2010) et la mise en œuvre du programme de maîtrise des pollutions d’origine agricole (PMPOA), qui n’entraine plus de dépense budgétaire depuis 2010. A fin 2010, 9 986 385 € en AE et 2 791 102 € en CP ont effectivement été versés par l’ASP sur la génération 2007-2013. Action 6 Certaines opérations du PITE sont effectuées dans le cadre des CPER pour le compte des programmes 113 « Urbanisme, paysages, eau et biodiversité » et 154 « Économie et développement durable de l’agriculture, de la pêche et des territoires ». Ces opérations, représentant en 2012 un montant total de 402 256 € en AE et 400 000 € en CP, contribuent à la préservation des milieux naturels et à la mise en valeur de la biodiversité du Marais poitevin, par le biais de la mise en œuvre du document d’objectifs du site « Natura 2000 », de la gestion des milieux sensibles et des actions d’acquisition foncière et de protection des milieux sensibles.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 77 -->
 
 <!-- tableau id=p077-t173 pages=77 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2297,7 +2227,6 @@ Action 2 Les crédits présentés ci-dessus correspondent aux crédits délégu�
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. On peut souligner le poids important de l’Agence de Financement des Infrastructures de Transport de France (AFITF) dont la contribution à l’action 4 est rattachée au programme 162 par voie de fonds de concours dans les engagements sur années antérieures non couverts au 31 décembre 2010 (case 3). Ainsi, sur les 216 M€ de restes à payer constatés au 31 décembre 2010, 140 M€ seront couverts par l’AFITF. Excepté ces engagements à couvrir par l’AFITF, les restes à payer sur le programme par les seuls crédits LFI sont donc de 76 M€. Toutefois, les estimations des CP 2013 et 2014 sur engagements non couverts au 31/12/2012 intègrent bien les CP qui seront versés par l’AFITF via le fonds de concours en vertu des conventions conclues entre l’État et l’agence.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2331,7 +2260,6 @@ Les dépenses de fonctionnement sont engagées au titre des axes 2 et 3 mais ég
 - maintenir le contrôle de 50 % des exploitations chaque année, dans les 9 bassins versants concernés par l’ex- contentieux nitrates sur les eaux brutes destinées à la production de l’eau potable, malgré la décision de la Commission européenne de clôturer en 2010 la procédure en infraction lancée contre la France.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 79 -->
 
 Les crédits de fonctionnement courant de cette action visent à donner aux services intervenant dans les domaines de la police de l’eau, des installations classées, de la pêche et de la préservation de l’environnement, des moyens pour mieux détecter les insuffisances, pour renforcer leurs interventions et enfin pour évaluer l’efficacité de leur action. Ces crédits de fonctionnement se décomposent en moyens consacrés notamment :
 
@@ -2370,7 +2298,6 @@ La reconquête de la qualité des eaux vise trois objectifs complémentaires :
 Bretagne (axe 5).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Au total, les crédits d’intervention s’élèvent à 9 201 673 € en AE et à 7 739 000 € en CP afin de couvrir les dépenses articulées autour de ces trois grands axes : Axe 1 - Mise en place de mesures permettant d’atteindre les objectifs fixés par la directive cadre européenne sur l’eau (DCE) sur l’ensemble des bassins versants de Bretagne en incitant les agriculteurs et les autres acteurs à réduire les atteintes à l’environnement : 1 851 673 € en AE et 2 010 000 € en CP.
 
@@ -2391,7 +2318,6 @@ Enfin, l’exploitation de quatre captages d’eau potable est suspendue comme p
 Un appel à projets a été lancé en 2010 pour définir les évolutions des systèmes de production vers des systèmes adaptés aux enjeux locaux de réduction des flux de nitrates dans deux baies pilotes. Les projets de territoires commenceront à être mis en œuvre au second semestre 2011. Les actions financées par le PITE porteront notamment sur des investissements et sur la mise en œuvre de pratiques permettant de réduire les quantités d’azote et de phosphore apportées par l’activité agricole. Un montant de 7 350 000 € d’AE et de 3 969 000 € de CP est prévu dans cet objectif. Par ailleurs, le soutien apporté aux communes pour le ramassage quotidien des algues vertes échouées à hauteur de 50 % des frais engagés sera reconduit en 2012.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 81 -->
 
 <!-- tableau id=p081-t151 pages=81 -->
 - **Titre** : ACTION n° 04 : Programme exceptionnel d’investissements en faveur de la Corse
@@ -2421,7 +2347,6 @@ L’action 4 du PITE regroupe les crédits correspondant à la participation de 
 Depuis 2007, du fait de réformes administratives et financières sur de grands secteurs d’intervention des politiques publiques (infrastructures de transports, rénovation urbaine, politique de l’eau, etc.), les opérations subventionnées dans le cadre du PEI sont marquées par un financement croissant des opérateurs de l’État. Ainsi, les crédits budgétaires inscrits au PLF 2012 représentent 36 % des AE et 27 % des CP du montant total des interventions prévues au titre du PEI en 2012. Les crédits ouverts sur le budget général sont des crédits d’intervention, qui servent à payer en totalité les opérateurs des collectivités territoriales de Corse. Ils s’élèvent à 28 581 402 € en AE et à 18 775 624 € en CP et contribuent au financement des opérations relevant des deux premières conventions d’application sur les axes suivants : Axe 1 – Mettre à niveau les réseaux et équipements collectifs : 11,05 M€ en AE et 6,74 M€ en CP. Les crédits d’intervention dévolus à cet axe seront consacrés notamment à l’approvisionnement en eau, à l’assainissement, à la lutte contre les inondations et au traitement des déchets. Ils contribueront également au développement des nouvelles technologies : réalisation du réseau à haut débit régional et achèvement de la couverture en téléphonie mobile. Axe 2 – Renforcer les infrastructures de mise en valeur du territoire insulaire : 6,09 M€ en AE et 2,08 M€ en CP. Les crédits d’intervention consacrés au renforcement des infrastructures de mise en valeur du territoire insulaire concernent la modernisation des abattoirs, le Groupement d’intérêt public pour la reconstitution des titres de propriété en Corse (GIRTEC) ainsi que le développement urbain et le logement social. Axe 3 – Résorber le déficit en services collectifs : 11,43 M€ en AE et 9,94 M€ en CP. Les crédits dévolus à cet axe concernent, notamment, l’enseignement secondaire avec la modernisation et l’augmentation de la capacité d’accueil des établissements du secondaire, l’enseignement supérieur et la recherche avec le développement de l’Université, la formation professionnelle, la culture et le patrimoine ainsi que la santé.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Enfin, 0,01 M€ (AE=CP) sont prévus pour l’assistance à maîtrise d’ouvrage. Les financements des opérateurs de l’État représentent 50,8 M€ en AE et 51,96 M€ en CP. Ils se répartissent de la manière suivante :
 
@@ -2458,7 +2383,6 @@ Le plan d’action pour le Marais poitevin, décidé par le Gouvernement le 10 j
 Ces crédits seront consacrés notamment à la création de réserves de substitution, outils indispensables pour permettre l’irrigation des cultures sans prélèvements dans le milieu ou dans les nappes phréatiques en période d’étiage. Ces crédits permettront d’engager les travaux du bassin versant du marais poitevin en liaison avec l’Établissement public pour la gestion de l’eau et la biodiversité du Marais poitevin (EPMP), créé en application de l’article 158 de la loi du 12 juillet 2010 portant engagement national pour l’environnement (dite « Grenelle II), qui sera chargé de déterminer l’ordre de priorité et la programmation des différents projets. L’action principale portera sur le bassin de la rivière Vendée. 1 150 000 en AE et 850 000 en CP sont réservés pour ces opérations. 450 000 € (en AE et CP) sont également prévus pour les études préalables à de nouveaux projets, conformément aux travaux menés en 2009 dans le cadre de la finalisation du projet de SDAGE Loire-Bretagne.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 83 -->
 
 #### Entretien du réseau hydraulique et gestion des niveaux d’eau du Marais (500 000 € en AE et CP)
 
@@ -2487,7 +2411,6 @@ Cet objectif est déterminant pour la mise en valeur du Marais et ainsi dévelop
 Dans le cadre d’un nouvel accord partenarial avec les conseils généraux et les communes du grand site, 300 000 € en AE et en CP seront programmés pour poursuivre les aménagements entrepris, relatifs à la restauration du site et à l’accueil du public.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 100 000 € en AE et en CP sont enfin prévus pour la mise en œuvre du Plan de restauration des marais mouillés (PARMM) qui intervient sur le marais mouillé de la Venise verte par la restauration des friches abandonnées en prairies naturelles confiées à des éleveurs en vue de reconquérir les paysages et la biodiversité. Le PARMM est conduit par le parc interrégional du Marais poitevin. ACTION n° 08 : Plan chlordécone en Martinique et en Guadeloupe
 
@@ -2527,7 +2450,6 @@ Afin de garantir la conformité aux normes des denrées mises sur le marché et 
 - une augmentation du nombre de prélèvements effectués.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 85 -->
 
 Les analyses réalisées attestent de l’efficacité des mesures de prévention en agriculture et aquaculture. Elles ont également permis de déceler les faiblesses du dispositif, de définir des zones de réglementation de la pêche côtière et de déterminer les modes d’élevage présentant des risques de contamination du bétail.
 
@@ -2565,7 +2487,6 @@ Il s’avère nécessaire de poursuivre l’acquisition de connaissances en prio
 Les enquêtes sur la santé et les comportements alimentaires (ESCAL, en Martinique) et sur les consommations et approvisionnements alimentaires (CALBAS, en Guadeloupe) réalisées respectivement en 2003-2004 et 2005-2006 ont permis de produire les données nécessaires à une évaluation de l’exposition des populations de Martinique et de Guadeloupe.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 En 2009, le comité scientifique en matière de santé mis en place dans le cadre du plan chlordécone a pris acte de ces études et intégré leurs résultats dans sa synthèse des connaissances acquises sur l’exposition au Chlordécone. Il a recommandé que cette démarche soit poursuivie pour actualiser les connaissances et les développer en direction de populations à risque tels que les pêcheurs et les enfants.
 
@@ -2598,7 +2519,6 @@ L’action consiste à :
 - encourager la production sous signe de qualité, garantie par un cahier des charges (conformité et qualité des produits garanties) afin de restaurer une image valorisante des produits.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 87 -->
 
 L’affichage des informations relatives aux mesures de prévention et à l’origine des produits sur les lieux de vente sera amélioré, contribuant à rassurer le consommateur sur la qualité des produits. Organiser les consultations publiques sur les actions du plan par les autorités locales et consolider la démarche de communication de proximité : 200 000 € en AE et CP
 

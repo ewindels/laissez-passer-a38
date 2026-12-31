@@ -142,7 +142,6 @@ errata: []
 # INTRODUCTION GÉNÉRALE
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir INTRODUCTION GÉNÉRALE 7 -->
 
 # Méthodologie de présentation
 
@@ -191,14 +190,12 @@ Elle est structurée en trois parties :
 Les annexes permettent de compléter les données financières de manière exhaustive. Un glossaire explicite les sigles utilisés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 9 -->
 
 # PREMIÈRE PARTIE
 
 # Présentation générale de France 2030 et des investissements d’avenir
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2027 -->
 
 Depuis sa création, le Programme d’investissements d’avenir (PIA) est un programme d’exception pour accompagner la transformation de notre pays au bénéfice des générations futures, grâce aux moyens déployés plus de 15 ans pilotés par le Secrétariat général pour l'investissement (SGPI).
 
@@ -225,7 +222,6 @@ Quelle que soit son édition, l’efficacité des PIA et de France 2030 passe pa
 [^1]: 1 dont 18,3 Md€ correspondant à des dotations non consommables générant des intérêts.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 11 -->
 
 Enfin, les processus de sélection et de suivi des projets sont régulièrement revus, et seront encore améliorés avec France 2030 afin d’optimiser leur efficacité, notamment en termes de délais et de lisibilité auprès des porteurs de projets.
 
@@ -250,7 +246,6 @@ L’association d’experts des écosystèmes de recherche, d’innovation, des 
 Enfin, le secrétariat général pour l’investissement pilote, sous l’autorité du Premier ministre, l’exécution du plan et est responsable de l’atteinte des objectifs fixés.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2027 -->
 
 Toutes ces nouvelles modalités ont été notamment intégrées dans la nouvelle architecture juridique en vigueur depuis le PIA 4, en particulier l’avenant n°1 à la convention du 8 avril 2021 entre l’Etat, l’ADEME, la CDC, l’ANR et Bpifrance encadrant les dispositions communes relatives au PIA 4 et à France 2030. Pour mémoire, cette architecture se décline comme suit :
 
@@ -273,7 +268,6 @@ France 2030 vient compléter et abonder ces outils existants, ce qui a permis de
 La gestion budgétaire spécifique du PIA a été instaurée de façon à préserver sa vocation pluriannuelle de long terme. L’additionnalité par rapport aux financements budgétaires habituels est un principe qui justifie cette spécificité. Les investissements réalisés par le PIA et France 2030 s’ajoutent au reste de l’action publique et ne la remplacent pas.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 13 -->
 
 S’agissant des PIA 1 et 2, l’ensemble des crédits budgétaires a été voté en autorisations d’engagement (AE) et en crédits de paiement (CP) sur des programmes éphémères au sein de plusieurs missions, principalement « Recherche et Enseignement supérieur », « Economie » et « Ecologie, développement et mobilité durables », et versé aux opérateurs du PIA dès les premières années. Les AE=CP ont été respectivement ouverts par la loi du 9 mars 2010 de finances rectificative pour 2010 et la loi du 29 décembre 2013 de finances initiale pour 2014, ils sont aujourd’hui entièrement consommés.
 
@@ -304,7 +298,6 @@ Ce deuxième flux correspond à l’engagement ferme de l’Etat au bénéfice d
 [^2]: 2 Il est également complété par 2 sources de financement supplémentaires : les intérêts des dotations non consommables (iDNC) des PIA 1 et 2 et les revenus du Fonds pour l’innovation et l’industrie (FII), aujourd’hui clôturé, décrits en partie 2.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2027 -->
 
 Le suivi de l’évolution des enveloppes initialement octroyées ainsi que l’état d’avancement opérationnel du PIA constituent précisément l’objet de la deuxième partie du présent document.
 
@@ -351,7 +344,6 @@ Enfin, les actions des précédents PIA continuent d’être évaluées. Les doc
 [^3]: 3 https://www.info.gouv.fr/organisation/secretariat-general-pour-l-investissement-sgpi/l-evaluation-du-pia
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 15 -->
 
 La performance du plan France 2030 est suivie à trois niveaux :
 
@@ -390,7 +382,6 @@ Les indicateurs génériques sont indépendants des objectifs spécifiques des a
 Les indicateurs de performance qui constituent les indicateurs socles (ou génériques) sont au nombre de 25 et Les impacts sont classés en 5 grandes catégories : innovation, développement économique, capital humain, rayonnement scientifique, transition écologique, autonomie stratégique et mixité. La liste des indicateurs d’impacts est fournie dans le tableau
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2027 -->
 
 <!-- tableau id=p016-t114 pages=16 -->
 | Dimensions d’impacts | Libellé de l’indicateur |
@@ -419,7 +410,6 @@ Pour mémoire, le plan fixe 10 objectifs et 7 leviers qui s’articulent autour 
 La programmation des crédits de France 2030 fait l’objet d’ajustement et de réorientations continus au gré des signaux sectoriels et des éventuels nouveaux besoins identifiés. Ces ajustements ont lieu dans le cadre de la gouvernance interministérielle de France 2030 au fil de l’eau ou lors d’exercices dédiés. Le tableau ci-dessous reflète la déclinaison des enveloppes au 30 juin 2026 qui tient compte des orientations données par le Premier ministre lors du C2I du printemps 2025 et des reliquats de projets abandonnés ou terminés déjà constatés. Cette déclinaison est susceptible d’évoluer à la lumière d’une revue interministérielle en cours et des futurs reliquats issus de projets terminés ou abandonnés. En particulier, un nouvel objectif consacré à « l’économie de guerre » qui serait doté de 300 M€ fait partie des discussions (à enveloppe constante).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 17 -->
 
 Au 30 juin 2026, ce sont plus de 360 appels à projets ou appels à manifestation d’intérêt lancés depuis le début de l’année 2021. 42,16 Md€ ont été engagés au bénéfice de 9300 projets et environ 7000 bénéficiaires uniques (hors fonds propres et aides-guichets), avec la répartition ci-dessous par objectif et levier de France 2030. 19,4 Md€ ont d’ores et déjà été décaissés, soit 47 % des engagements.
 
@@ -470,7 +460,6 @@ La mise en œuvre détaillée pour les 10 objectifs et les 7 leviers de France 2
 La logique d’investissement de France 2030 consiste à consacrer 50 % de ses dépenses à la décarbonation de l’économie, et 50 % à des acteurs émergents porteurs d’innovation (entreprises de moins de 12 ans), sans dépenses défavorables à l’environnement (au sens du principe Do No Significant Harm (« DNSH »)).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2027 -->
 
 ### Objectifs transversaux
 
@@ -499,7 +488,6 @@ Un ETP est mobilisé sur un projet, c’est-à-dire occupé par le projet, peu i
 [^5]: 5 Le TRL est un système de mesure employé pour évaluer le niveau de maturité d’une technologie. L’échelle comporte 9 niveaux de maturité, de 1 faible (observation du principe de base) à 9 fort (commercialisation de l’innovation).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 19 -->
 
 - Emplois créés
 
@@ -508,7 +496,6 @@ Un ETP est mobilisé sur un projet, c’est-à-dire occupé par le projet, peu i
 Au 31 décembre 2025, on comptabilise 6 330 dépôts de brevet envisagés. 35 % des dépôts de brevets envisagés sont inclus dans le levier 6 (CISU).  Les leviers 2 (Composants électroniques), 6 (CISU) et les objectifs 4 (Véhicules) et 7 (Santé) produisent à eux quatre 77 % des brevets annoncés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2027 -->
 
 En moyenne, 0,8 dépôts de brevet sont envisagés par million d’euro investi par France 2030. Seuls les projets ayant renseigné l’indicateur sur les brevets envisagés sont pris en compte6.
 
@@ -519,7 +506,6 @@ On remarque une forte hétérogénéité des impacts selon les axes de la taxono
 [^6]: 6 NB : les brevets liés aux financements de la recherche ne sont pas intégralement comptabilisés, notamment ceux liés aux PEPR ou aux projets de maturation, notamment portés par les IRT / ITE (pas de remontée de grilles d’impact à ce stade)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 21 -->
 
 \4. KPI Mixité
 
@@ -528,7 +514,6 @@ La part moyenne de femmes dans les équipes lauréates est de 36 %.
 Ce chiffre révèle des disparités dans la répartition par objectifs et leviers, et relève le manque structurel de femmes dans certains secteurs industriels (objectifs industriels notamment). Les chiffres sont à interpréter avec prudence car les dernières grilles transmises sont fondées sur des fourchettes (moins de 30 %, entre 30 et 50 %, plus de 50 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2027 -->
 
 ## 5.2. Les rapports d’évaluation relatifs à France 2030
 
@@ -571,7 +556,6 @@ En complément des recommandations sectorielles spécifiques, le CSIA formule 18
 \1. Améliorer l'efficience opérationnelle — lisibilité, rapidité, simplicité. La lisibilité de France 2030 par les acteurs publics et privés est un facteur clé de succès, et elle peut être améliorée. Les délais opérationnels sont en décalage avec les cycles d’innovation et la rapidité opérationnelle doit devenir un objectif en tant que tel. 2. Refondre la gouvernance pour un meilleur pilotage du programme. La gouvernance actuelle a renforcé la coordination interministérielle, mais également complexifié et dilué les chaînes de décision. Le CSIA recommande de confier au SGPI la pleine responsabilité des enjeux interministériels, avec un pilotage renforcé de la mise en oeuvre jusqu'à l'impact. Il recommande également de renforcer la composition des jurys, avec un rôle accru, pour éviter le saupoudrage et garantir l'excellence des projets financés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 23 -->
 
 \3. Optimiser la communication pour favoriser la mobilisation et l’engagement de l’ensemble des parties prenantes de France 2030. L’ambition de France 2030 requiert la mobilisation et l’engagement à long terme de l’ensemble des parties prenantes. A cet effet, le CSIA recommande de renforcer les efforts sur la transparence des informations, avec une meilleure mise en perspective des réussites et des échecs des projets innovants, à l’appui d’éléments scientifiques, de sorte de mieux répondre aux attentes du Parlement, dans une approche transpartisane, assumant la prise de risque inhérente à l’innovation, et permettant de sécuriser France 2030 et son financement dans la durée en évitant tout "stop and go".
 
@@ -596,7 +580,6 @@ Le déploiement du plan repose sur des principes clairs : cibler des priorités 
 - Sur le volet macroéconomique, les estimations ex ante de la DG Trésor ont démontré Un multiplicateur cumulé de 1,1 à 1,5 à horizon 2030 et entre 3,8 et 5,4 à long terme : chaque euro public investi devrait générer jusqu’à 5,4 € de richesse supplémentaire à long terme.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2027 -->
 
 - Une rentabilité renforcée par le volet compétences et capital humain du plan. Le dispositif « Compétences et métiers d’avenir » a permis la formation de plus de 200 000 personnes à fin 2025 et la création de 100 000 places de formation
 
@@ -639,7 +622,6 @@ Jusqu’au PIA 3, la méthodologie de calcul reposait sur un principe d’éco-c
 France 2030 place les enjeux liés à l’environnement et la transition écologique au cœur de son action avec la poursuite des deux objectifs suivants :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 25 -->
 
 - Un engagement d’au moins 50 % des dépenses de France 2030 consacrées à la décarbonation ;
 
@@ -680,7 +662,6 @@ Cet exercice de cotation ex ante a été guidé par les principes suivants :
 [^7]: 7 Cf. Règlement (UE) 2020/852 du Parlement européen et du Conseil du 18 juin 2020 sur l’établissement d’un cadre visant à favoriser les investissements durables et modifiant le règlement (UE) 2019/2088 (Texte présentant de l’intérêt pour l’EEE).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2027 -->
 
 - selon les 6 axes de la taxonomie UE (atténuation climat, adaptation, pollution, biodiversité, protection des ressources, économie circulaire) ;
 
@@ -711,7 +692,6 @@ Pour en bénéficier, la France a présenté un Plan national de relance et de r
 En mai 2022, la Commission européenne a proposé un plan baptisé « RePowerEU » dont l’objectif est de réduire massivement les importations de gaz russe et s’en passer totalement à l’horizon 2027. Chaque pays de l’Union européenne a par la suite présenté son plan de réformes et d’investissements pour recevoir une aide européenne afin d’atteindre les objectifs de « REPowerEU », à savoir le financement de projets visant à réduire la dépendance à l'égard de l'énergie russe et à accélérer la transition verte.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE 27 -->
 
 A cet effet, la France a mis à jour son PNRR le 13 juillet 2023 afin d’y intégrer de nouveaux investissements en faveur de la souveraineté et de l’indépendance énergétiques, qui pourront bénéficier des subventions de l’instrument « REPowerEU » à hauteur de 2,3 Md€.
 
@@ -738,7 +718,6 @@ La Commission a effectué quatre versements à la France :
 D’ici le 30 septembre 2026, la France présentera à la Commission une cinquième et dernière demande de paiement en vue du versement de 6,1 Md€ de subventions.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF 2027 -->
 
 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir
 
@@ -749,7 +728,6 @@ BILAN DE LA MISE EN OEUVRE
 # BILAN GLOBAL DE LA MISE EN ŒUVRE
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 29 -->
 
 # 1. Le suivi budgétaire des actions de France 2030 et des investissements d’avenir
 
@@ -796,7 +774,6 @@ PIA 1 PIA 2 PIA 3 France 2030
 [^8]: 8 Convention du 22 novembre 2021 entre l’État et l’Agence nationale de la recherche relative aux fonds non consommables stipule que les fonds non consommables
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 <!-- tableau id=p030-t132 pages=30 -->
 - **Titre** : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 3 EN M€
@@ -847,7 +824,6 @@ Les enveloppes du PIA 3 n’ont évolué qu’à la marge et n’ont pas connu d
 Les redéploiements 2024 et 2025 détaillent la nature des mouvements impactant la répartition des crédits des PIA 1, 2 et 3.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 31 -->
 
 <!-- tableau id=p031-t142 pages=31 -->
 - **Titre** : TABLEAU 5 : REPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 30 JUIN 2026
@@ -898,7 +874,6 @@ Les redéploiements effectués depuis 2018 ont été de quatre natures : des red
 Dans le cadre de la loi de fin de gestion pour 2025, les redéploiements de 242 M€ en autorisations d’engagement et le rétablissement de 83 M€ en crédits de paiements permettent la poursuite de la mise en œuvre des aides aux entreprises innovantes octroyées par Bpifrance en 2026 et 2027. Plus précisément, ces mouvements sont composés de :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 - Trois recyclages d’engagements juridiques :
 
@@ -934,7 +909,6 @@ Des redéploiements d’AE au sein de France 2030 ont été opérés en septembr
 Au 31 août 2026, la ressource disponible en AE s’élève à 2 055 M€ après reports généraux et transferts. Le tableau ci-dessous présente l’évolution de la ressource disponible ainsi que l’exécution à date :
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 33 -->
 
 <!-- tableau id=p033-t113 pages=33 -->
 |  | En M€ | LFI 2026 | Report | Réserve de précaution | Exercice 2026 Mouvements | Ressource programmable | Exécution au 31/08 |
@@ -966,7 +940,6 @@ A l’issue du deuxième trimestre 2026 (dernières données opérateurs disponi
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 # 2. État d’avancement général
 
@@ -989,14 +962,12 @@ France 2030 a consommé 78 % de son enveloppe. Les montants restant à contractu
 Le taux de décaissement confirme une dynamique d’exécution positive, à 52% (19,4 Md€) sur le périmètre global et 42% (11,4 Md€) sur un périmètre en aides d’Etat (hors dotations non consommables – DNC et aides guichets). Les montants non décaissés restent majoritairement liés au rythme normal d’exécution, et concentrés sur quelques grands projets, traduisant davantage un enjeu de pilotage des grands tickets qu’un risque systémique.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 35 -->
 
 ## 2.2. Les cofinancements
 
 Les PIA et France 2020 investissent aux côtés de nombreux partenaires, issus des secteurs public et privé. Plus le secteur soutenu est mature, plus le cofinancement des projets est important. Les cofinancements sont enregistrés au moment de la contractualisation des projets. Les 105,6 Md€ doivent donc être rapprochés des 87,7 Md€ contractualisés, ce qui représente donc un effet de levier de 1.2 (hors recherche (PEPR et ESRI), délégation de gestion à la DGAC, iDNC, FII). Ce montant de cofinancement est logiquement plus élevé en aval de la chaîne de valeur, étant donné l’effet de levier plus important sur les financements privés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 Les sources du cofinancement se composent notamment de :
 
@@ -1114,7 +1085,6 @@ Les sources du cofinancement se composent notamment de :
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 39 -->
 
 ## 2.2. Les retours financiers
 
@@ -1135,7 +1105,6 @@ Pour la période passée de 2011 à 2025, le bilan, ci-dessous, présente l’ex
 Les montants en colonne présentent :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 -le montant de l’enveloppe à date par nature (prêts, avances remboursables ou fonds propres) ;
 
@@ -1148,7 +1117,6 @@ Cette présentation nouvelle fait suite aux demandes émises par la Cour des com
 Le montant total cumulé entre 2011-2025 pour l’ensemble des retours déclarés par les opérateurs s’élève à 5,45 Md€ qui se décomposent en 2 Md€ pour le budget général, 1,9 Md€ pour le PAPOP et 1,5 Md€ pour le CAS PFE.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 41 -->
 
 <!-- tableau id=p041-t114 pages=41-42 -->
 | Action | PIA | Opérateur | Compte budgétaire | Enveloppe par nature (M €) | Engagement par nature (M€) | Retours déclarés par l'opérateur de 2011 à 2014 | Retours déclarés par l'opérateur de 2015 à 2025 |
@@ -1177,7 +1145,6 @@ Le montant total cumulé entre 2011-2025 pour l’ensemble des retours déclaré
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 ##### 2.2.2. Les retours prévisionnels
 
@@ -1192,7 +1159,6 @@ Le montant prévisionnel des retours financiers s’élèverait à environ 526 M
 A ce montant, s’ajoute une recette au budget général de l’Etat, hors retours financiers, estimée à un minimum de 148 M€, qui résulte d’un travail d’identification des crédits non engagés sur les conventions des PIA 1&2. Le montant agrégé s’élèverait à 673 M€ en 2026.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 43 -->
 
 <!-- tableau id=p043-t139 pages=43 -->
 - **Titre** : Synthèse prévisions de recettes en 2026 et 2027
@@ -1219,7 +1185,6 @@ Les principales modalités de retours pour le volet « aides d’Etat » du PIA 
 Les hypothèses retenues par les opérateurs pour le calcul des avances remboursables sont déterminées de façon prévisionnelle lors de la contractualisation, et en tout état de cause avant le démarrage de tout projet de R&D. Plus particulièrement, l’ADEME prend en compte un risque de sinistralité estimé par projet lors des comités d’évaluation de l’opérateur. Ce risque restant très élevé, il peut notamment se répercuter sur les prévisions tant en termes de montants que de retard temporel.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 Afin de limiter ces deux biais, il est appliqué une logique combinée pour les remboursements d’avances :
 
@@ -1232,7 +1197,6 @@ A titre exceptionnel, dans la mesure où le renseignement de la donnée par les 
 Par ailleurs, les retours liés à l’action « Recherche aéronautique » sont plus spécifiques car ils correspondent à des redevances sur chiffre d’affaires.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 45 -->
 
 <!-- tableau id=p045-t114 pages=45 -->
 | Action | PIA | Opérateur | Compte budgétaire | Prévision d'encaissement par l'Etat en 2026 | Prévision d'encaissement en 2027 | Prévision d'encaissement à partir de 2028 |
@@ -1248,7 +1212,6 @@ Il est également constaté des retours sous forme de :
 o Autres produits : redevances, royalties et autres recettes reversées au budget général :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 <!-- tableau id=p046-t114 pages=46 -->
 | Action | PIA | Opérateur | Prévision d'encaissement par l'Etat en 2026 | Prévision d'encaissement en 2027 | Prévision d'encaissement à partir de 2028 |
@@ -1277,7 +1240,6 @@ Sont présentés ci-après les remboursements de prêts remontant au budget gén
 ### Prêts et intérêts imputés au Budget général
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 47 -->
 
 <!-- tableau id=p047-t114 pages=47 -->
 | Action | PIA | Opérateur | Compte budgétaire | Prévision d'encaissement par l'Etat en 2026 | Prévision d'encaissement en 2027 | Prévision d'encaissement à partir de 2028 |
@@ -1305,7 +1267,6 @@ Les retours présentés infra correspondent aux produits de cessions et revenus 
 A titre illustratif des travaux engagés sur l’approfondissement de la donnée cette année, il est proposé une trajectoire de prévision au-delà de 2026. Toutefois, tous les opérateurs n’ont pas renseigné de prévisions pour 2027 et au-delà. D’autre part, ces prévisions au-delà d’un an sont sujettes à prudence dans la mesure où les estimations sont complexes s’agissant en majorité de fonds d’investissements, fonds directs et fonds de fonds. En effet, l’exécution réelle dépend principalement des cessions, qui ne sont pas prévisibles à moyen terme. Toutefois, l’estimation proposée est faite au regard des dossiers actuellement en traitement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 <!-- tableau id=p048-t145 pages=48 -->
 - **Titre** : Il convient encore de préciser que ces interventions, bien que non prévisibles en matière de retours, sont systématiquement réalisées en respectant le principe d’investissement avisé.
@@ -1324,7 +1285,6 @@ Certains projets pour lesquels l’État attendait des retours financiers ont d�
 #### 2.2.3.1. Pertes
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 49 -->
 
 Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations. Sur l’exercice 2025, la CDC constate + 5,7 M€ de pertes liées principalement à des liquidations de sociétés, soit 52,5 M€ cumulés au 31/12/2025.
 
@@ -1373,7 +1333,6 @@ Bpifrance et l’ONERA10 bénéficient également de frais de gestion, plafonné
 [^10]: 10 L’ASP a également facturé des frais de gestion jusqu’à l’extinction de l’action en 2017.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 Les dispositions relatives aux frais de gestion des fonds d’investissement directs et des fonds de fonds figurent dans les règlements des fonds et ne sont donc pas présentées dans le présent rapport.
 
@@ -1406,7 +1365,6 @@ Durant l’année 2021, le SGPI et les opérateurs ont conjointement mené des t
 [^12]: 12 Convention financière du 10 juillet 2024 entre l’Etat et l’Agence nationale de la recherche relative aux investissements d’avenir et à France 2030
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 51 -->
 
 Par ailleurs, certains cas font l’objet d’un traitement particulier au sein du conventionnement entre le SGPI et certains opérateurs. On citera en exemple les dossiers reçus dans le cadre des PIIEC (projets importants d’intérêt européen commun), dont la tarification des frais de gestion est spécifique.
 
@@ -1429,7 +1387,6 @@ Enfin, chaque convention financière prévoit pour chaque opérateur, comme pour
 En conclusion, outre l’objectif de trouver le bon équilibre entre les attendus de l’Etat sur le niveau de service rendu par les opérateurs et la juste rémunération de ces derniers, la forfaitisation a priori des frais de gestion doit permettre (i) d’établir plus rapidement les éléments de facturation des opérateurs et (ii) de simplifier les opérations de validation du SGPI. Enfin, un premier bilan à 1 an puis la mise en place d’une clause de revoyure régulière permettront d’évaluer les résultats de la mise en place de cette méthode et d’introduire la possibilité de réévaluer cette adéquation des moyens aux besoins.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 <!-- tableau id=p052-t127 pages=52 -->
 - **Titre** : Frais de gestion des opérateurs -France 2030
@@ -1478,7 +1435,6 @@ La combinaison de l’ensemble de ces prévisions permet de dégager une tendanc
 Au 30 juin 2026, le montant des engagements cumulés s’élevait à 42,16 Md€ (y compris IDNC et fonds propres). La baisse constatée par rapport à l’engagement au 31 décembre 2025 résulte d’un désengagement sur certains grands projets, tels qu’ArcelorMittal Dunkerque, projets d’infrastructures en santé et le PIIEC Hydrogène.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 53 -->
 
 Sur l’exercice 2025, l’engagement net de France 2030 a atteint 5 Md€ investis. Comparativement, la dynamique d’engagements de 2026 va s’infléchir, avec une prévision d’engagements à 3 Md€, dans une volonté de contenir le poids des futurs décaissements sur le triennal.
 
@@ -1517,7 +1473,6 @@ L’objectif de ces travaux est d’améliorer le calibrage des crédits de paie
 La prévision révisée de décaissements actuellement proposée par le SGPI est présentée ci-dessous :
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 <!-- tableau id=p054-t128 pages=54 -->
 - **Titre** : Prévisions de décaissements aux bénéficiaires (hors fonds propres)
@@ -1532,14 +1487,12 @@ De manière plus visuelle, la tendance de décaissement de France 2030 est repr�
 La sous-exécution 2025 se répercute mécaniquement sur les années suivantes. Ainsi, les décaissements annuels à venir s’établissent à un niveau durablement élevé.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 55 -->
 
 # TROISIEME PARTIE
 
 # MISE EN ŒUVRE DES PRIORITES STRATÉGIQUES
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Cette troisième partie revient sur la mise en œuvre détaillée des investissements d’avenir et France 2030.
 
@@ -1554,7 +1507,6 @@ Enfin, la mise en œuvre pour chaque action figure comme suit : (i) présentatio
 A titre liminaire, le tableau ci-dessous présente l’état des engagements croisés en M€ au 30 juin 2026 par action budgétaire de France 2030 et par objectif/levier, incluant les frais de gestion, les frais d’évaluation et de fonctionnement SPM :
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 57 -->
 
 <!-- tableau id=p057-t104 pages=57 -->
 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Action / Politique | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 1 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 2 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 3 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 4 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 5 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 6 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 7 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 8 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 9 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Objectif 10 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Levier 1 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Levier 2 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Levier 3 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Levier 4 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Levier 5 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Levier 6 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Levier 7 | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Frais de gestion | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Evaluati on et Fonctio nnemen t SPM | Etat des engagements en M€ au 30 juin 2026 par action budgétaire et par objectif/levier › Total général |
@@ -1575,7 +1527,6 @@ A titre liminaire, le tableau ci-dessous présente l’état des engagements cro
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 # 1. Déploiement de France 2030 et du PIA 4
 
@@ -1606,7 +1557,6 @@ En effet, l’innovation dans le domaine des systèmes nucléaires connaît aujo
 À des concepts de petits réacteurs modulaires basés sur la technologie de référence française de réacteurs à eau sous pression s’ajoutent également de nouvelles technologies de réacteurs modulaires, dont certaines pourraient apporter des avancées pour la fermeture du cycle du combustible, offrant ainsi des perspectives de rupture sur la gestion à long terme des matières radioactives, ainsi qu’en matière de sécurité d’approvisionnement et de sûreté. Dans ce contexte de concurrence internationale de plus en plus marquée, il est ainsi nécessaire d’accélérer la recherche et l’innovation autour de concepts de réacteurs nucléaires en rupture, dont les réacteurs modulaires et les réacteurs avancés, potentiellement portés par de nouveaux acteurs.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 59 -->
 
 L’objectif 1 du plan France 2030 se décline en plusieurs dispositifs pour un volume cible de 0,83413 Md€. Par ailleurs, le plan France Relance a alloué 470 M€ à la filière nucléaire pour renforcer son développement et sa compétitivité :
 
@@ -1635,7 +1585,6 @@ Par ailleurs, France 2030 devrait contribuer au financement du programme de ferm
 [^13]: 13 En 2024, 66 M€ ont été transférés sur le P190 pour le RJH. La dotation de France 2030 est désormais suivie au sein de ce programme.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Au 30 juin 2026, 671 M€ ont été engagés dans le cadre de l’objectif 1 du plan France 2030 au profit de 141 projets. Cela correspond à plus de 2 000 emplois créés (données déclaratives des porteurs de projets).
 
@@ -1664,7 +1613,6 @@ S’agissant de la production d’hydrogène, 170 MW de capacité nouvelle d’�
 Ces 170 MW s’ajoutent aux 414 MW de capacité d’électrolyse engagés fin 2024 (hors TIRUERT/IRICC et hors MSP). Par ailleurs, il convient de relever qu’en juillet 2026 le gouvernement a annoncé les résultats de la première tranche du dispositif MSP, qui permet de faire émerger 164,4 MW supplémentaires de capacité d’électrolyse avec 3 projets lauréats (Hydrozere, eM-Rhône et FertHySomme qui produisent de l’hydrogène pour décarboner respectivement la métallurgie, la production de méthanol et les engrais azotés).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 61 -->
 
 Les différents dispositifs de soutien financés par France 2030 :
 
@@ -1711,7 +1659,6 @@ M€, avec la commande par les régions Bourgogne Franche-Comté, Auvergne Rhôn
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 <!-- tableau id=p062-t114 pages=62 -->
 |  |  |  |  |  |
@@ -1749,7 +1696,6 @@ Cherbourg ont pu bénéficier d’un soutien à hauteur de près de 260 M€, po
 [^14]: 14 Ces deux dispositifs sont hérités du PIA 3 et ont donc été entièrement engagés.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 63 -->
 
 - Un appel à projets générique relatif à l’« aide à l’investissement de l’offre industrielle des énergies renouvelables », doté de 85 M€, est actuellement ouvert. Le niveau d’engagement est actuellement de 55,7 M€.
 
@@ -1787,7 +1733,6 @@ Ainsi, la décarbonation de l’industrie doit répondre à plusieurs objectifs 
 [^15]: 15 Dispositifs non lancés à date, dispositifs à faibles montants et contrats en gré à gré
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - créer et renforcer l’offre de formation répondant aux enjeux de la décarbonation de l’industrie, avec de nouveaux emplois créés.
 
@@ -1814,7 +1759,6 @@ Le 8 novembre 2022, le Président de la République a réuni les représentants 
 [^16]: 16 Le ministère en charge de l’industrie complète le financement de l’AO GPID, en 2025, à hauteur de 1,3 Md€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 65 -->
 
 Les 50 sites industriels les plus émetteurs élaborent leurs feuilles de route de décarbonation et ont partagé leurs trajectoires de décarbonation ainsi que les projets compatibles avec les objectifs fixés par le Président de la République le 5 avril 2023. Les feuilles de route doivent définir des trajectoires de réduction des émissions à horizon 2030 et 2050 en identifiant les leviers, les investissements nécessaires et les besoins en matière d'énergie, d'infrastructures et de financement. Elles permettront ensuite au Gouvernement de mettre en place pour chacun de ces grands sites industriels des « contrats de transition écologique » dans la perspective d’un soutien public proportionné aux efforts des entreprises.
 
@@ -1846,7 +1790,6 @@ o AAP « Industrie Zéro Fossile Volet 2 (DECARB IND) » : efficacité énergét
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 <!-- tableau id=p066-t114 pages=66 -->
 |  |  |  |  |  |  |  |  |
@@ -1880,7 +1823,6 @@ Il est à noter que le ministère en charge de l’industrie a aussi cofinancé 
 Le secteur des transports compte pour un tiers des émissions de gaz à effet de serre du pays, avec 87% de ces émissions provenant du transport routier et 80 % de la mobilité des personnes se faisant par un véhicule routier. La réussite de la transition énergétique et de la décarbonation de nos modes de vie est tributaire de la transformation de nos modes de transport. Pour cela, il est essentiel que l’Etat puisse garantir la continuité du soutien pour structurer et consolider les filières dans la conversion vers l’électrification, et aider à sécuriser les approvisionnements stratégiques dans un marché caractérisé par de fortes barrières à l’entrée et à développer des capacités industrielles pour répondre aux ambitions européennes, notamment avec l’interdiction de vente de véhicules légers thermiques neufs en ligne de mire pour 2035.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 67 -->
 
 ### Avec 4,6 Md€ prévus, France 2030 investit dans des systèmes et solutions de mobilités permettant d’accélérer la sobriété, la performance et la compétitivité des filières concernées, notamment de la filière automobile.
 
@@ -1909,7 +1851,6 @@ Le déploiement des moyens de France 2030 se décline au travers de plusieurs di
 - En complémentarité et dans la continuité de l’AAP Diversification, l’appel à projets « Soutien aux projets d’investissements pour produire en France les véhicules routiers de demain et leurs composants » lancé début 2023 avait comme objectif de soutenir les efforts d’investissement productif de la filière automobile, tant pour les constructeurs que les équipementiers et l’écosystème de sous-traitants, dans le but d’accompagner et d’accélérer la transition de la filière vers l’électrique. Près de 713 M€ ont été engagés au profit de 141 projets et 169 bénéficiaires sur les relèves précédentes, en attendant les lauréats 2026.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - L’appels à projet « Soutien au déploiement des recharges de haute puissance » lancé le 22 mars 2022 a permis d’engager 106 M€ au profit de 19 projets portés par 30 bénéficiaires.
 
@@ -1940,7 +1881,6 @@ France 2030 soutient le projet industriel de la start-up Tiamat, issue des trava
 Le projet d’innovation Plateforme FV du groupe Renault, soutenu en 2024, vise à développer une nouvelle plateforme dédiée à un nouveau véhicule utilitaire léger du segment Medium 100% électrique, remarquable par sa compacité et sa modularité. Ce projet permettra au véhicule de disposer d’un porte-à-faux et d’un rayon de braquage inédits sur le marché des utilitaires de cette dimension.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 69 -->
 
 Enfin, sur le sujet maritime, France 2030 a soutenu le consortium constitué de Grain de Sail Shipping et des chantiers de l’Atlantique pour développer un navire porte-conteneurs démonstrateur à très faible intensité carbone, reposant sur une propulsion vélique principale et un système énergétique embarqué 100 % ENR (solaire, hydrolien et bois).
 
@@ -1975,7 +1915,6 @@ De manière plus transverse, cet objectif se réalise également dans le cadre d
 Le plan France 2030 déploie d’abord des moyens en soutien au « Master Plan » de la filière aéronautique à travers le CORAC, qui vise notamment à accélérer l’entrée en service (à partir de 2030) d’une nouvelle génération d’aéronefs ultra frugaux, compatibles avec les énergies bas carbone et compétitifs sur le marché mondial. Les projets soutenus portent sur les nouveaux moteurs ultra sobres, l’hybridation électrique, l’avion de ligne à très faible consommation, l’avion à hydrogène, les hélicoptères ultra sobres et hybrides ou électriques, la capacité d’incorporation de 100% de carburants aéronautiques durables dans les moteurs, ou encore les opérations aériennes optimisant les trajectoires pour réduire la consommation de carburant.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Les projets sont sélectionnés selon des procédures adaptées (distinctes des appels à projets ou à manifestation d’intérêt plus génériques) et s’inscrivent dans une gouvernance pour partie spécifique, la gestion du CORAC étant déléguée à la DGAC.
 
@@ -2000,14 +1939,12 @@ La prise en compte des effets du changement climatique sur la production agricol
 Les filières agricoles et alimentaires doivent anticiper le changement et se préparer aux évolutions futures. Les investissements dans la résilience et l’innovation seront déterminants pour accompagner les acteurs dans la meilleure prise en compte des effets du changement climatique sur la production agricole (notamment face aux risques d’inondations, de sécheresses et de hausse des températures). L’accès à une alimentation saine, durable et traçable s’inscrit comme l’un des grands enjeux de notre siècle. Pour lutter contre le phénomène de malnutrition et ses conséquences, facteur déclencheur de nombreuses maladies, les filières agricoles et alimentaires doivent être en mesure de proposer des produits locaux, sains et abordables à tous les citoyens. L’investissement dans la recherche scientifique, la formation et les infrastructures conditionnera l’émergence des technologies de demain, nécessaires à la réussite de la transition agro-écologique. Ces innovations ont vocation à renforcer les filières agricoles et alimentaires dans les territoires, dans le but d’augmenter la capacité de production et de diversification des cultures.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 71 -->
 
 Face aux enjeux de réduction des émissions de gaz à effet de serre, de réindustrialisation agricole du pays et de prévention des risques sanitaires, France 2030 a dédié une enveloppe initiale de 1,7 Md€ à l’innovation dans les domaines de l’agriculture et de l’alimentation pour accompagner la 3ème révolution agricole et permettre l’accès de tous à une alimentation saine, durable et traçable.
 
 France 2030 soutient ainsi des projets innovants dans le domaine de la recherche scientifique, des nouvelles technologies, de l’agroécologie ou encore de la formation, pour faire advenir l’agriculture et l’alimentation de demain.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 En 2026, 130 projets innovants ont été lauréats des mesures France 2030 dans les champs de l'agriculture et de l'alimentation, venant ainsi compléter les 505 premiers lauréats annoncés les années précédentes.
 
@@ -2024,7 +1961,6 @@ Dans le domaine de la recherche, trois PEPR ont été lancés : le PEPR « Agro�
 - L’appel à projets « Financement des prototypes de technologies agricoles innovantes » vise le financement de préséries industrielles de machines fixes ou mobiles et d’équipements agricoles intégrant les technologies numériques, permettant d’adapter les prototypes à des conditions climatiques, des systèmes de culture ou d’élevage et des itinéraires techniques variés. Les relèves sont désormais clôturées, et les derniers dossiers sont en cours de sélection.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 73 -->
 
 - L’appel à projets « Résilience et Capacités Agroalimentaires » visent à soutenir les projets qui permettent de renforcer la souveraineté agricole et alimentaire de notre pays, d’accompagner la transformation du secteur agricole et alimentaire et de mieux répondre aux attentes des consommateurs. Il permet de financer des investissements dans des actifs matériels et immatériels contribuant à atteindre la relocalisation des maillons industriels stratégiques, l’industrialisation répondant aux besoins alimentaires de demain, l’industrialisation pour réussir la transition agro-écologique, les démarches collectives de transition et de résilience des filières agricoles et agroalimentaires. A ce jour, 282 M€ ont été engagés sur plus d’une centaine de projets. Les derniers projets sont en cours de sélection.
 
@@ -2063,7 +1999,6 @@ Plus largement, France 2030 a contribué à la structuration et la transformatio
 -L’AMI entreprises de travaux forestiers (ESPR) (20M€)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Ces dispositifs étaient clôturés, mais le suivi des projets financés par le passé a continué pendant l’année 2026.
 
@@ -2096,7 +2031,6 @@ Les principaux succès à mettre en avant sont notamment pour la SABB le passage
 17 La France perd en compétitivité en matière de recherche clinique d’après le dernier baromètre du LEEM : https://www.leem.org/sites/default/files/2024-01/CP_ENQUETE_ATTRACTIVITE%20-%20vF.pdf que celui porté par Treefrog à Bordeaux sur le traitement de la maladie de Parkinson ou encore l’extension du LFB à Ales.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 75 -->
 
 Le volet recherche biomédicale a également connu des succès notables avec le lancement des premiers bioclusters (en particulier, le Paris Saclay Cancer Cluster (PSCC) spécialisé en oncologie visant à catalyser au sein d’un lieu unique une masse critique d’acteurs (industries, recherche, soins, formation) faisant référence). Ce bloc de financement a également permis le financement de chaires d’excellence pour 37 chercheurs de premier plan afin de mener en France de nouveaux projets d’envergure sur une durée de 5 ans, réel levier pour candidater aux appels d’offres européens d’envergure. Enfin l’action FrBioNet regroupe les producteurs et les utilisateurs en recherche des collections d’échantillons biologiques au niveau national pour constituer un véritable système intégré d’accès aux collections et aux données cliniques au bénéfice des acteurs de la R&D;
 
@@ -2121,7 +2055,6 @@ o 6 sont en ligne avec la trajectoire initiale et/ou sans alerte particulière. 
 Saclay Cancer Cluster, dont le projet a démarré en février 2023, avec une subvention contractualisée à hauteur de 100M€ poursuit la dynamique positive engagée depuis le début o 2 ont une appréciation moyenne ou négative quant à leur perspective d’évolution et font l’objet d’un suivi rapproché.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 o 1 est en cours de contractualisation, avec un recul trop faible pour pouvoir en tirer un premier bilan
 
@@ -2152,7 +2085,6 @@ Principaux dispositifs lancés par France 2030 dans le cadre de l’objectif 8 :
 - L’appel à projets « Grande Fabrique de l’image », doté initialement de 350 M€, vise à doubler à la fois notre capacité d’accueil des tournages et le nombre de personnes formées aux métiers de l’image et du son avec une attention particulière à l’ouverture sociale et à la représentation de la diversité de la société. 68 projets ont été sélectionnés : 11 projets de studios de tournage, 23 projets de studios numériques (effets visuels, animation, jeux vidéo) et 34 organismes de formation. Il est complété par le volet Culture du plan « Marseille en grand ». Au 30 juin 2026, 326,5 M€ ont été réservés pour les différents projets et 265,5 M€ d’ores et déjà engagés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 77 -->
 
 - L’appel à projets « Culture immersive et métavers » a été lancé en janvier 2024. 42,4 M€ ont été engagés sur les deux premières vagues au 30 juin 2026. 80 candidatures ont été reçues le 26 novembre 2025 pour la troisième vague du dispositif. [Leur instruction est en voie de finalisation.]
 
@@ -2181,7 +2113,6 @@ Volet soutien à l’export :
 Volet territorial :
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - Le dispositif « Pôles territoriaux d’industries culturelles et créatives » se décompose en 2 phases : un appel à manifestation d’intérêt clos le 31 mars 2023 a permis d’évaluer le potentiel de 25 projets émergents pour 2 M€ ; un appel à projets a lancé en mai 2025 pour financer les projets les plus solides et les plus pertinents. 48 candidatures ont été reçues le 15 octobre 2025. [Les résultats devraient être annoncés prochainement]
 
@@ -2210,7 +2141,6 @@ L’Etat, via France 2030, apporte son soutien notamment pour préserver notre a
 Aussi, grâce aux récentes évolutions technologiques, investir dans l’espace génère de nombreux bénéfices et retombées dans de nombreux secteurs et pour une grande diversité d‘usages (optimisation des trajets maritimes ou aériens afin de réduire leur empreinte environnementale, robotique, positionnement par satellite, télécommunications, observation des évolutions climatiques et de leurs conséquences sur la planète, santé, etc…).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 79 -->
 
 Dans cette perspective, France 2030 entend soutenir la dynamique d’innovation spatiale française en investissant sur trois axes stratégiques complémentaires : garantir un accès autonome et résilient à l’espace, en visant la mise en service d’un mini/micro-lanceur réutilisable dès 2027 ; prendre des positions souveraines sur les nouveaux marchés et usages du spatial, en appuyant les acteurs émergents du New Space tout au long de la chaîne de valeur ; renforcer la place de l’industrie française sur les constellations, notamment dans les sous-segments de l’observation, de la connectivité et du positionnement (voir précisions infra).
 
@@ -2231,7 +2161,6 @@ Le CNES, pour le compte de l’Etat, a lancé un appel d’offres pour la démon
 L'appel à projets « Constellations », lancé en octobre 2022 et doté d’une enveloppe de 74 M€, vise à soutenir le développement et l'industrialisation de nouveaux composants, systèmes et sous-systèmes de constellations de satellites et leurs technologies habilitantes. Il répond aux besoins de connectivité, d'observation de la Terre, de positionnement et navigation, d'essais en orbite et de recherche scientifique. Les principaux domaines ciblés sont les satellites, les moyens au sol et le développement de terminaux utilisateurs. Ces innovations pourront également contribuer à la future constellation européenne de connectivité, IRIS² (Infrastructure de résilience, d’interconnexion et de sécurité par satellite).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - Appels d’offres « Télécoms »
 
@@ -2268,7 +2197,6 @@ Cependant, le nombre croissant de débris spatiaux représente un défi, car leu
 Un lauréat a été sélectionné pour un montant de 18 M€ dans le cadre de l'appel d'offres pour l'achat d'un service de surveillance maritime par échantillonnage de radiofréquences (RF) par satellite, afin de renforcer la surveillance des activités en mer. Cela permettra de soutenir les politiques publiques liées à la mer et de favoriser le développement des acteurs émergents français. L’enveloppe de cet AO est entièrement engagée.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 81 -->
 
 - Appel d’offres « service de mobilité orbitale, d’extension de vie et/ou de gestion de fin de vie »
 
@@ -2303,7 +2231,6 @@ L’objectif est de développer et d’utiliser en mer 10 Nouveaux systèmes ind
 A ce jour, plusieurs dispositifs sont prévus ou ont été lancés pour accompagner les deux dynamiques de la recherche et de l’exploration permettant de comprendre les grands fonds marins :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - Un PEPR (programme et équipement prioritaire de recherche) doté de 50 M€ porté par l’IFREMER, le CNRS et l’IRD, lancé en 2024
 
@@ -2336,7 +2263,6 @@ Les crises sanitaires et le conflit Ukraine/Russie ont révélé l’importance 
 [^19]: 19 Le système comprend notamment, outre le ROV, un conteneur de transport et de stockage, un conteneur C2 et un système de mise à l’eau et de récupération.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 83 -->
 
 France 2030 déploie une approche intégrée, qui prolonge les soutiens apportés dans le cadre du PIA 4 et s’aligne sur les priorités européennes (ex : Critical Raw Materials Act, Refuel EU). Le Levier 1 articule ainsi un ensemble de stratégies complémentaires, couvrant l’ensemble de la chaîne d’intervention, de la recherche fondamentale à l’industrialisation. Le levier 1 a notamment pour ambition de :
 
@@ -2365,7 +2291,6 @@ Les axes stratégiques se déclinent en dispositifs concrets, notamment :
 - L’appel à projets (AAP) France 2030 « Produits biosourcés et biotechnologies industrielles » lancé en janvier 2022 et clos le 15 janvier 2024, visait à soutenir le développement des biotechnologies industrielles en France et la fabrication de produits biosourcés venant notamment se substituer aux produits pétrosourcés. Y sont inclus les carburants issus de ressources durables : biocarburants (issus de biomasse agricole, forestière ou algale), et carburants de synthèse produits à partir d’énergie décarbonée. Les projets retenus accélèrent la mise sur le marché de technologies et/ou de solutions ambitieuses et durables, depuis les phases de recherche industrielle jusqu'à la démonstration d'une solution dans son environnement opérationnel et au-delà, l’AAP visait à soutenir l’industrialisation des innovations dans le domaine des produits biosourcés et des produits issus de biotechnologies industrielles. Au 30 juin 2026, 151 M€ avaient été engagés dans le cadre de ce dispositif au profit de 21 projets et de 47 bénéficiaires.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - L’appel à projets « Recyclage des plastiques » lancé en janvier 2022 visait à soutenir les projets de recyclage chimique et enzymatique des plastiques. En novembre 2022, il a été étendu, par un deuxième volet, au soutien de projets de recyclage mécanique des déchets plastiques permettant de produire une Matière Première de Recyclage (MPR) susceptible d’être employée en substitution de matières plastiques vierges. Dans le cadre de France 2030, l’appel à projet, clos le 30 juin 2023, a ciblé le soutien à l’industrialisation de procédés sur la chaine de recyclage des plastiques, du tri à l’incorporation de matière recyclée. Avec ces deux volets et plus de 330 M€ de soutiens apportés à 36 projets, cet AAP ambitionnait de favoriser le développement des technologies industrielles du recyclage des plastiques en France et la fabrication de MPR venant notamment soutenir une trajectoire ambitieuse de découplage entre croissance économique et consommation de ressources naturelles. Le recyclage, qui conduit à substituer aux matières premières vierges (MPV) des MPR, contribue à ce découplage. A horizon 2030, il est prévu d’atteindre, à partir des financements France 2030, une capacité installée de 240 000 t, soit presque 10% de la capacité nationale prévue à 2030 de 2,5 millions de tonnes.
 
@@ -2388,7 +2313,6 @@ Au 30 juin 2026, en sommants les montants engagés sur les dispositifs présent�
 ### Focus sur la Stratégie Ville Durable et Bâtiments Innovants :
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 85 -->
 
 La stratégie Ville Durable et Bâtiments Innovants s’inscrit dans la démarche « Habiter la France de demain » et a pour objectif d’agir sur trois axes prioritaires, à savoir :
 
@@ -2433,7 +2357,6 @@ Les innovations des technologies numériques, notamment en IA, transforment en p
 Ce levier couvre la stratégie « électronique » initiée dans le PIA 4 et complétée par France 2030 ainsi que la stratégie « robotique » étendue aux innovations en matière de tous équipements. Un montant de 5,7 Md€ est destiné à :
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - Renforcer les capacités de production : accélérer la mise en œuvre du projet Liberty pour atteindre une augmentation de +90% des capacités de production de puces électroniques en France d'ici 2030 ;
 
@@ -2462,7 +2385,6 @@ Le déploiement de la stratégie électronique du levier 2 de France 2030 s’es
 ### La convergence de la robotique avec l’IA générative ouvre des opportunités majeures de nouvelles robotiques en environnements complexes et accélère le développement et déploiement d’équipements industriels innovants aux
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 87 -->
 
 interfaces naturelles et en rupture. La robotique est non seulement l’équipement industriel de choix pour incarner l’IA dans des applications industrielles mais aussi une technologie d’usage général (« General Purpose Technology ») essentielle à la réussite des objectifs de France 2030. La stratégie robotique initiée au 1er trimestre 2023 inclut tous types d’équipement industriel pour accompagner la dynamique de réindustrialisation et de décarbonation de l’industrie, deux axes majeurs de la politique économique de la France. Elle est dotée de 460 M€ et déclinée en 5 dispositifs :
 
@@ -2487,7 +2409,6 @@ Au 30 juin 2026, 5,05 Md€ ont été engagés au profit du levier 2, principale
 - 450 M€ au bénéfice du projet Next-Gen du CEA (conception de nouvelles générations de puces).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 ##### 1.1.13. Levier 3 : Développer les talents en construisant les formations de demain
 
@@ -2516,7 +2437,6 @@ France 2030 a déployé plusieurs dispositif à destination des porteurs de proj
 La grande promesse des TNE réside dans leur modèle de gouvernance décentralisée qui démontre l'efficacité de l'échelon départemental pour fédérer les services de l'État, les collectivités territoriales, le secteur de l'éducation populaire et la filière EdTech. En accordant une autonomie inédite aux territoires, le programme a agi comme un véritable incubateur d'expérimentations locales agiles. Dans la perspective de son extension aux régions académiques à compter de la rentrée 2026-2027, le défi sera de pérenniser ces coopérations interinstitutionnelles et de garantir le maintien des ressources numériques, devenues indispensables aux enseignants.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 89 -->
 
 - L’appel à manifestation d’intérêt « Compétence et métiers d’avenir », lancé en décembre 2021 opéré conjointement par l’Agence nationale de la recherche et la Banque des Territoires, permet d’anticiper et de contribuer à répondre aux besoins en emplois et en compétences de demain, en formant les talents dont notre pays aura besoin. L’appel à manifestation d’intérêt, doté d’une enveloppe d’1,46 Md€,a permis d’engager 1,2 Md€ au profit de 274 projets portés par 568 acteurs de la formation 355 000 places ont été créées en 2025, pour un objectif initial prévu à 250 000 places au départ du dispositif, ces places sont ouvertes en lien directe avec les bassins industriels et d’emploi, dans de nombreuses filières la baisse de la tension en emploi est déjà perceptible comme le nucléaire, la batterie, l’électronique..
 
@@ -2527,7 +2447,6 @@ Bilan d’avancement du levier 3 Formation
 #### Exemples de projets soutenus dans l’AMI Compétences et métiers d’avenir :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Le projet 3NC (« Normandie Nucléaire, Nouvelles Compétences ») est un partenariat régional réunissant 36 acteurs industriels, institutionnels et du monde de l’enseignement pour répondre aux forts besoins de recrutement liés aux grands chantiers du nucléaire normand (construction de deux EPR2, grand carénage, démantèlement et gestion des déchets).
 
@@ -2578,7 +2497,6 @@ Publics ciblés :
 Principaux objectifs et impacts chiffrés :
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 91 -->
 
 - Enseignement supérieur : 110 étudiants diplômés du master EOLE (dont un tiers en alternance) et
 
@@ -2609,7 +2527,6 @@ o Transformer l’innovation technologique dans la Cybersécurité et faire de l
 o Développer une offre technologique industrielle souveraine et compétitive mondialement sur le Quantique ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 o Réduire l’empreinte environnementale du numérique en soutenant l’écoconception, la durabilité des équipements, la sensibilisation des acteurs et le développement de compétences.
 
@@ -2640,7 +2557,6 @@ La stratégie d’accélération cybersécurité (enveloppe cible de 357 M€ ap
 - Le « Grand Défi Automatisation de la Cybersécurité » (doté d’une enveloppe d’1,15 M€) a démontré sa capacité à générer de l’innovation de rupture. Après une première phase où 27 projets lauréats ont exploré des approches technologiques risquées, la seconde phase a été lancée au premier semestre 2023, avec 5 projets concentrés autour des problématiques de sécurité des réseaux et de la protection des petites structures comme les PME ou certaines collectivités ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 93 -->
 
 - Le Programme de maturation de la stratégie nationale (d’une enveloppe de 117 M€) a vu la publication 4 appels à projets entre 2022 et 2024, destinés au développement de technologies innovantes critiques pour la cybersécurité, portant notamment sur l’évaluation de sécurité et la protection des données stockées, transmises ou calculées. 61M€ d’aide ont été octroyés au total sur les 4 appels à projets ;
 
@@ -2667,7 +2583,6 @@ La stratégie nationale quantique, lancée en janvier 2021, était dotée de 600
 - Le programme « Q-Loop », piloté par l’IRT Nanoelec et avec un budget de 40M€, focalise ses efforts de développement sur l’électronique de contrôle et la correction d’erreurs. Ces briques indispensables pour le passage à l’échelle des concepteurs de processeurs quantiques sont encore à des niveaux de maturité faibles, et les années qui viennent seront déterminantes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - « PROQCIMA », un partenariat d’innovation lancé en 2024 pour une durée d’au moins dix ans, visant à soutenir en France l’émergence de deux acteurs capables de fournir à l’État un ordinateur quantique tolérant aux fautes. Cinq entreprises ont été retenues au départ (Alice&Bob, C12, Pasqal, Quandela et Quobly). Compte-tenu de son fort caractère dual, la maîtrise d’œuvre de ce programme de commande publique a été confiée au ministère des Armées. Il est doté d’un budget maximal de 500M€ sur dix ans, 58M€ ont été financés pour la première phase du programme (qui en comporte 4).
 
@@ -2696,7 +2611,6 @@ Pour son volet subventionnel, France 2030 consacre ainsi 3,5 Md€20 aux aides s
 [^20]: 20 Hors France 2030 Régionalisé
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 95 -->
 
 Les outils déployés doivent permettre d’accompagner des entreprises innovantes dans la réalisation de leur projet et de leur stratégie de croissance ou d’hypercroissance (e.g. diagnostiques, stratégies de propriété intellectuelle, fonds propres, passage à l’échelle) ou dans leurs projets d’industrialisation sur tout le territoire.
 
@@ -2723,7 +2637,6 @@ Plusieurs fonds d’investissements ont été prolongés ou créés grâce à Fr
 - Le fonds Ecotech 2, doté d’une enveloppe de 300 M€ et géré par Bpifrance, pour des opérations en fonds propres et quasi fonds propres pour des prises de participation minoritaires dans des PME innovantes actives dans les domaines des énergies renouvelables décarbonées et chimie verte, de l’économie circulaire, des réseaux électriques intelligents ou encore des véhicules du futur. Au 30 juin 2026, le fonds Ecotech 2 a été appelé à hauteur de 69 M€, qui ont permis d’investir dans 14 entreprises. Parmi celles-ci, on trouve par exemple Ambos Energy, qui développe des projets de stockage d’électricité sur batterie et offre une solution de flexibilité permettant d’assurer la stabilité du réseau électrique, l’équilibre offre / demande et de lisser les prix de l’électricité. 2024 a également vu le fonds investir dans TEMO, le spécialiste français de la motorisation électrique de bateaux, basé à Vannes (Morbihan).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - Le fonds SPI – société de projets industriels 2, doté d’une enveloppe de 1,1 Md€ et géré par Bpifrance, doit permettre aux projets industriels les plus porteurs de perspectives d’activité et d’emplois pour les filières industrielles de trouver un appui à leur développement. Au 30 juin 2026, ce sont 30 fonds décaissés à hauteur de 306 M€.
 
@@ -2740,7 +2653,6 @@ Plusieurs fonds d’investissements ont été prolongés ou créés grâce à Fr
 - Le fonds « Scale Up Europe » a reçu une contribution de la France à hauteur de 1 Md € en août 2023 : dans le cadre de la « European Tech Champions Initiative », la FEI va investir dans des fonds de capital-risque (late stage et growth) européens afin de soutenir la souveraineté technologique de l’Europe en comblant les lacunes du marché européen par l’investissement dans des fonds de tailles significatives permettant d’investir d’importants tickets dans des entreprises en forte croissance (scale-ups) européennes. Au 30 juin 2026, 9 fonds majeurs européens de tailles variant entre 665 M€ et 2 Md€ ont été investis, dont 5 fonds français. 222 M€ ont été appelés
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 97 -->
 
 - Le fonds « Deep Tech »a été doté de 100 M€ en 2023 et réabondé en 2025 de 45 M€ par redéploiements depuis les PIA 1 et 2, il doit permettre d’accompagner offensivement le passage à l’industrialisation de sociétés développant des technologies critiques pour la souveraineté nationale et l’émergence de leaders nationaux de la « deep tech » via des investissements en fonds propres ou quasi-fonds propres dans des entreprises innovantes dans les domaines et secteurs en rapport avec les objectifs et leviers France 2030. Au 30 juin 2026, le fonds était investi dans 14 entreprises, et appelé à hauteur de 120 M€. Au sein du portefeuille on pourra remarquer par exemple Latitude, qui développe à Reims son micro-lanceur Zephyr, ou Hexana qui a essaimé du CEA pour développer un petit réacteur nucléaire innovant à neutrons rapides.
 
@@ -2767,7 +2679,6 @@ Pour cette partie, le levier 6 du plan France 2030 s’est décliné en plusieur
 -Développer de nouvelles formes de collaboration entre les acteurs de la communauté éducative.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Il est doté d’une enveloppe initiale de 250 M€, dont 150 M€ ont été transférés aux programmes 139, 140 et 141 pour la création d’un fonds d’innovation pédagogique. Au 30 juin 2026, 95 M€ ont été engagés au profit de 16 projets et 46 M€ ont déjà été décaissés au profit des bénéficiaires.
 
@@ -2792,7 +2703,6 @@ Le volet régionalisé de France 2030 se décline en 5 axes :
 - Les « Projets collaboratifs de recherche et développement » ou « i-Démo régionalisé » concernent les projets rassemblant au minimum deux partenaires industriels ou services (dont une PME ou une ETI et un partenaire de recherche). L’objectif est de constituer un tissu de relations industrielles collaboratives durables d’entreprises de toute taille, peu importe leur place dans la filière, de la recherche industrielle au développement expérimental.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 99 -->
 
 - Les « Projets de filières » visent à renforcer la compétitivité des filières stratégiques françaises en permettant le recours à des moyens de production ou des infrastructures de tests, d’essais ou de recherche-développement partagés.
 
@@ -2838,21 +2748,18 @@ Depuis 2025, l’ensemble des régions hexagonales et ultramarines ont signé un
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Source : données SGPI (hors montants des reliquats du PIA 3)
 
 En outre, l’appel à projets « plan innovation outre-mer » lancé en mars 2022 qui faisait suite à l’appel à manifestation d’intérêt au même intitulé, vise à soutenir une diversification et une modernisation des économies ultramarines en accompagnant l’innovation dans les secteurs à forte valeur ajoutée (voir 2.2.1.1). Les acteurs économiques ultramarins disposent par ailleurs d’un outil d’ingénierie territoriale, financé par l’Etat, offrant des prestations de conseil et de soutien en matière d’innovation, et permettant de faciliter le montage de projets innovants dans le cadre de candidatures à ces différents appels à projets.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 101 -->
 
 ##### 1.1.18 Synthèse chiffrée des objectifs et leviers
 
 ## *
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 103 -->
 
 ## 1.2. La vision par action budgétaire
 
@@ -2881,12 +2788,10 @@ L’enveloppe de 3 Md€ a été intégralement affectée à l’ANR, opérateur
 - Le président de la République a annoncé la création d’agences de programmes, pour poursuivre la transformation de la recherche et de son organisation en France. Les agences de programme, confiées aux organismes nationaux de recherche, sur le modèle de fonctionnement du CNES, ont pour mission un rôle de cartographie et de prospective sur leurs domaines particuliers (énergie, santé, numérique composants et logiciel, société durable, agriculture-alimentation-environnement). Elles signaleront à l’État les secteurs sur lesquels il peut être essentiel d’engager de nouveaux programmes de recherche stratégiques et porteurs d’enjeux de souveraineté. L’avenant à la convention État/ANR sur les PEPR du 14 août 2025 ouvre la voie à un nouveau type de PEPR proposé par les agences de programmes. Ces agences ont vocation à jouer leur rôle dans la gouvernance des PEPR déjà lancés. Ainsi, ces dernières ont proposé à l’État le financement de 15 projets de recherche, représentant un engagement de 300 M€ au 30 juin 2026.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Au titre des PEPR stratégiques (1) et des agences de programmes, 1 644 M€ ont été engagés au 30 juin 2026. Enfin, les PEPR exploratoires sont proposés à l’État par les ONR. Le PEPR exploratoire permet la conduite d’une politique scientifique sur les domaines exploratoires correspondants d’intérêt national et européen ; en fonction de ses résultats et de l’avancée concrète de la transformation, une stratégie peut être lancée par l’État et complétée par d’autres actions. L’État présélectionne les projets proposés en fonction de ses intérêts stratégiques puis un jury international sélectionne au regard des critères d’excellence scientifique. Une fois sélectionné, les pilotes lancent les actions proposées dans le cadre de projet retenu par le jury. Un AAP spécifique relatif à 17 PEPR « exploratoires » a été lancé en juin 2021. Au terme de 3 vagues, 368 projets ont été sélectionnés pour un montant d’aide engagé de 975 M€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 105 -->
 
 Au 30 juin 2026, plus de 2,64 Md€ ont donc été engagés sur l’action Programmes et équipements prioritaires de recherche et 983 M€ ont été décaissés à ce jour.
 
@@ -2921,7 +2826,6 @@ En particulier, un appel à projets générique transverse, piloté par l’ANR,
 ###### 1.2.1.3. Démonstration en conditions réelles, amorçage et premières commerciales
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Cette action, initialement dotée de 2,5 Md€ sur 5 ans, a été portée à hauteur 7,5 Md€ avec le lancement de France 2030. Elle est encadrée par la Convention du 8 avril 2021 entre l’État, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Démonstration en conditions réelles, amorçage et premières commerciales »).
 
@@ -2952,7 +2856,6 @@ Elle a vocation à garantir l’effectivité des conditions de diffusion et d’
 Avec France 2030, en plus des stratégies nationales déjà lancées, elle contribuera à financer le soutien au déploiement et à l’industrialisation en France des projets innovants concernant les énergies renouvelables, l’agriculture et l’alimentation, la santé, les matériaux (métaux, plastique, bois…) et les composants. A titre d’exemple, le plan France 2030 porte l’objectif de mise sur le marché d’au moins 20 biomédicaments, en parallèle du développement de dispositifs médicaux innovants. La priorité donnée à la formation des jeunes aux métiers de demain est également renforcée par France 2030, avec la volonté d’attirer les meilleurs talents français et étrangers vers les filières soutenues par le plan. Un appel à projets « Compétences et métiers d’avenir » a ainsi été lancé (cf. levier 3).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 107 -->
 
 Par ailleurs, cette action vise aussi à doter l’agriculture et le secteur agroalimentaire français d’outils innovants au service d’une alimentation saine, durable et traçable. Cela conduit à la mise en place d’un axe transversal centré sur le développement du capital humain, indispensable pour investir dans la formation des ingénieurs et des techniciens ainsi que sur la recherche, notamment en matière d’intelligence artificielle, dans des filières existantes mais également dans de nouvelles filières.
 
@@ -2981,21 +2884,18 @@ Le volet dédié au « financement structurel des écosystèmes d’innovation �
 Pour cela, le programme 425 a été organisé pour agir à 2 niveaux, au moyen de 2 actions budgétaires du programme 425 : (i) pour amplifier le soutien à l’enseignement scolaire, aux universités, aux grandes écoles, aux organismes de recherche et de transfert de technologie, pour renforcer leur rayonnement scientifique à l’international, développer des campus de démonstration des grandes transitions sociétales, accompagner les innovations jusqu’au marché et faire de la France le terreau le plus fertile d’Europe pour les chercheurs et les entrepreneurs d’une part et (ii) pour financer des projets de R&D risqués et favoriser les synergies entre le monde de la recherche et des entreprises d’autre part. En périmètre, ces deux actions correspondent respectivement et majoritairement à l’objectif 7 (santé) et au levier 6 (sections 1.1.7 et 1.1.16) ainsi qu’aux leviers 5 et 7 (sections 1.1.15 et 1.1.17).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 ##### 1.2.3. Les fonds propres
 
 Tous les fonds propres sont rattachés aux actions « Accélération de la croissance (fonds propres) » du programme 424 et « Aides à l’innovation « bottom-up » (fond propres) du programme 425. Ils sont tous détaillés dans le levier 5 (section 1.1.15).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 109 -->
 
 ## 1.3. La vision territoriale
 
 La vision territoriale présentée infra intègre l’ensemble des 9300 projets, hors aides guichet et les projets en fonds propres.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 # 2. Etat de situation des PIA 1 à 3
 
@@ -3044,7 +2944,6 @@ Les deux actions sont aujourd’hui dans une phase de déploiement.
 En termes opérationnels :
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 111 -->
 
 -95 projets ont fait l’objet d’une convention ; - 1 projet a été contractualisé en 2022 à Pirae, Polynésie française ; - 51 internats d’excellence sont réceptionnés et ouverts correspondant à 7 724 places ouvertes à ce jour ; - 11 621 places devraient ouvrir in fine, sur un objectif de 12 000 places prévues. Au 30 juin 2026, l’action « internats d’excellence » était décaissée à presque 90%.
 
@@ -3083,7 +2982,6 @@ Elle ambitionne d’être à l’origine d’un changement d’échelle et d’u
 (ii) État d’avancement
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 44 projets (2 ont été abandonnés) sont financés pour un montant d’aide de 86 M€. Les projets sont en cours de clôture ou de solde.
 
@@ -3118,7 +3016,6 @@ Elle vise à permettre aux établissements d’exploiter leur potentiel de reche
 (ii) État d’avancement
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 113 -->
 
 53 écoles universitaires de recherche (EUR) sont financées et ont démarré entre 2018 et 2020, pour une fin programmée en 2028. Elles pratiquent un travail constant de transformation et d’examen critique. Parmi les initiatives, on peut notamment mentionner : optimisation des structures de gouvernance ; exécution des recommandations issues des Scientific Advisory Boards ; augmentation de la lisibilité des cursus ; traduction en anglais du formulaire E-Candidat ; réalignement des calendriers de recrutement doctoral pour capter plus en amont le vivier international ; laboratoires juniors et démonstrateurs ; écoles d’été ; MOOCs, chaînes YouTube, nouveaux parcours complets de M1 et M2 intégralement en anglais ; certification des compétences numériques PIX, sites internet bi- ou trilingues, etc.
 
@@ -3139,7 +3036,6 @@ Cette action vise à financer des innovations dans le domaine éducatif, princip
 [^21]: 21 Les projets de rénovation du château de Villers-Cotterêts et du Grand Palais ont fait l’objet d’un transfert à hauteur de 190 M€ vers la mission « Culture » en 2020 et en 2021.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 115 -->
 
 Numérique doit pouvoir proposer des offres d’enseignements étendues aux élèves, aux établissements, aux académies, aux territoires et aux pays francophones. Le projet eINSPE vise le développement d’une plateforme nationale pour l’accompagnement au développement professionnel des enseignants, la production et l’animation de formation, et d’activités de recherche. 6. Enfin, l’enjeu de l’appel à manifestation d’intérêt « Établissements de service » d’une enveloppe de 6 M€ est de développer l’action publique territoriale en matière d’éducation, de jeunesse et de formation. Ces lieux d’innovation, ouverts et coconstruits avec les collectivités territoriales, seront le vecteur d’une démarche orientée « usagers » et d’une collaboration renforcée avec les acteurs du terrain. Au total, 33 projets portés par 17 lauréats (10 académies, 6 collectivités territoriales et 1 DRAAF) mobilisent un soutien de 6 M€ (enveloppe totalement consommée) dont 2,9 M€ ont déjà été versés au 30 juin 2026. Plusieurs dispositifs ont été mis en place ou sont en cours d’élaboration pour les lauréats, dont un webinaire pour aider dans la rédaction des conventions de financement et un dispositif d’animation du réseau des lauréats « Espaces services jeunesse ». Tous les appels à projets et procédures prévus pour cette action sont à présent clôturés et les projets sélectionnés en cours de mise en œuvre. Les bilans de mi-parcours ont classé 7 projets en vert (versements intermédiaires autorisés), 5 en orange (attente de justificatifs ou modifications de convention) et 5 en rouge (plan d’action requis). Les 17 projets ont accueilli 79 207 usagers, dont 1 500 issus des Quartiers Politique de la Ville, et ont établi 179 partenariats avec des structures locales. Tous les appels à projets et procédures prévus pour cette action sont à présent clôturés et en cours de mise en œuvre. Au total, au 30 juin 2026, 191 projets sont suivis mobilisant des engagements à hauteur de 276 M€, dont 153 M€ ont été décaissés.
 
@@ -3166,7 +3062,6 @@ Les aspects financiers généraux de ces actions sont résumés dans le tableau 
 L'action « Sociétés universitaires et de recherche », encadrée par la convention du 29 décembre 2017 entre l’État et la CDC, est dotée de 400 M€ ouverts en crédits de fonctionnement qui transiteront par le compte d'affectation spéciale « Participations financières de l’État ». Suite aux redéploiements en 2021, elle est à ce jour dotée de 80 M€. Cette action avait notamment vocation à soutenir un nombre limité de projets de grande ampleur, pour explorer de nouveaux modes d’intervention, de gestion, de diversifier de façon significative les ressources des établissements et de contribuer ainsi à financer leur développement dans la durée. L’appel à manifestations d’intérêt (AMI) ouvert depuis 2018 a été clôturé fin 2021 en l’absence de nouvelles candidatures enregistrées.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 (ii) État d’avancement
 
@@ -3208,7 +3103,6 @@ Au total, au 30 juin 2026, 669 M€ ont été engagés dans le cadre de cette ac
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 117 -->
 
 ###### 2.1.3.1. « Equipements d’excellence » (EQUIPEX) et « Equipements structurants de recherche » (ESR)
 
@@ -3227,7 +3121,6 @@ L’action Equipex 2010/2011 devait se terminer le 31 décembre 2019.  38 projet
 Dans le cadre du PIA 3, un appel à manifestation d’intérêt, doté de 224 M€, avait été publié en décembre 2019. Il s’articule autour de deux axes : un premier axe « numérique » (services et infrastructures) et un second axe générique. Le couplage de cette action avec le volet thématique de l’action « Programmes prioritaires de recherche » du PIA 3 a été recherché autant que possible afin de renforcer l’impact de ces deux actions. En février 2021, ce sont 50 projets qui ont été sélectionnés pour une aide de 451 M€ ainsi que 2 projets classés en liste complémentaire. A la suite du comité de pilotage « Équipements structurants pour la recherche » du 28 juillet 2021, les 2 projets ont été retenus portant l’aide totale à 460 M€. Le financement est assuré par l’enveloppe du PIA 3 à hauteur de l’enveloppe prévue (224 M€) ainsi que les reliquats constatés sur les actions Équipex des PIA 1 et 2. A fin 2023, 91% des Equipex PIA1 sont ouverts aux communautés et déclarent des utilisateurs (81 776). Les étudiants en master associés aux Equipex s’élevaient au total à 16 946, dont 110 en 2023, les doctorants à 4949 (67 en 2023). Le nombre de publications dans des revues internationales est de 166 cette année (12 679 depuis 2010). 380 brevets ont été déposés pour la période 2010-2023. En 2025, pour les 52 projets ESR/EquipEx+ du PIA 3, on observe un taux moyen d’avancement de 67 %, avec 44 projets à plus de 50 % et 32 à plus de 75 %. L’utilisation moyenne des équipements est de 36 %, car la plupart des projets sont encore en phase de mise en place. 30 projets sur 52 utilisent déjà les équipements à plus de 50 %. En 2025, 7 570 unités de recherche ont utilisé les équipements, soit une moyenne de 140 unités par projet. Depuis 2021, 12 start-ups ont été créées ou sont en cours de création et 30 brevets ont été déposés. Cette action finance également le projet « Collecteur et analyseur de données », porté par l’INSERM, à hauteur de 80 M€. Le CAD a pour ambition de fournir une infrastructure de collecte des données génomiques et de mise à disposition de services, en premier lieu sur le volet du soin pour aider les praticiens à interpréter ces données et en faire bénéficier leurs patients, ensuite sur le volet de la recherche pour offrir à la communauté́ de chercheurs la possibilité́ de mener un large panel d’études sur les données collectées. Le CAD sera le portail de valorisation et d’accès aux données du plan France Médecine Génomique. Ce projet ciblé est porté par l’INSERM. Une convention attributive d’aide a été signée le 22 juillet 2021. Enfin, il finance également le projet de coacquisition avec EuroHPC d’un supercalculateur de classe Exascale : porté par le GENCI, le projet EXASCALE a été conventionné le 7 novembre 2022 pour un montant de 80 M€. Il a pour but l’acquisition d’un supercalculateur réalisant 1018 opérations flottantes par seconde. Les quatre objectifs du projet sont :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - faire avancer la connaissance comme comprendre l’évolution de l’univers depuis le Big Bang, prévoir les changements climatiques, développer de nouveaux matériaux;
 
@@ -3264,7 +3157,6 @@ La convention du 21 septembre 2017 entre l’État et l'ANR encadre la mise en �
 Deux vagues d’appels à projets ont été effectuées en 2017 et en 2018 sur la thématique « Make our planet great again » qui s’inscrit dans la lignée de l’accord de Paris de décembre 2015 sur le climat.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 119 -->
 
 Ils s’adressent à des chercheurs qui ne résident pas sur le territoire national mais qui souhaitent développer en France, et au sein de laboratoires français, des projets de recherche de haut niveau pour faire face au changement climatique. Trois grands domaines de recherche figurent au rang des priorités : les sciences du système terrestre, les sciences du changement climatique et de la durabilité et la transition énergétique.
 
@@ -3297,7 +3189,6 @@ Les 4 instituts 3IA sont labellisés pour une période initiale de quatre ans : 
 - un programme dédié à la recherche dans le domaine du sport de très haute performance : les cibles de cet AAP se déclinent en 9 défis couvrant tous les champs de la performance (Équilibre de vie et Environnement de l’athlète, Prévention et traitement des facteurs de risque, Cognition et Préparation Mentale, Interactions Homme-Matériel et Optimisation du matériel, Apprentissage et Optimisation du geste sportif, Quantification des charges d’entraînement, Big Data et Intelligence artificielle au service de la performance, Performance dans son environnement et Spécificités du domaine paralympique). Les deux vagues ont permis de financer 14 projets à hauteur de 20,4 M€ et 18,9 M€ décaissés au 30 juin 2026. Ce programme a conduit à une mobilisation réussie des projets autour des Jeux Olympiques et Paralympiques de Paris 2024, avec une participation active au stand du Club France, incluant conférences, ateliers pratiques et échanges avec le grand public. Les auditions ont permis d’évaluer les interfaces avec le monde sportif, aboutissant à un bilan global positif.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - Pour accompagner les ambitions sportives de top 5 olympique et paralympique réaffirmées par le Président de la République, la Ministre des Sports, de la Jeunesse et de la Vie associative, le Ministre de l’Enseignement supérieur et de la Recherche ainsi que le Secrétaire général pour l’Investissement ont annoncé, le 4 juillet 2025, le lancement d’un nouveau PPR dédié à la haute performance sportive et à l’innovation. Doté de 20 M€, ce PPR, financé dans le cadre du levier « enseignement supérieur, recherche et innovation » du plan France 2030 (PIA 3), opéré par l’ANR et dont le pilotage scientifique est confié au CNRS, est destiné à l’ensemble de la communauté scientifique et sportive concernée, dans une double logique d’obligation de moyens et de résultats
 
@@ -3308,7 +3199,6 @@ Les 4 instituts 3IA sont labellisés pour une période initiale de quatre ans : 
 - Le PPR Outre-mer, doté de 15 M€ pour une durée de 8 ans, a pour objectif de faire émerger des projets innovants et des consortiums structurants permettant de renforcer les équipes et laboratoires ultramarins. Ilse décline autour de trois défis : Défi 1 – Vulnérabilités et spécificités structurelles des territoires ultramarins face aux pressions anthropiques et économiques générant des pollutions ; Défi 2 – Évaluer les dynamiques des pollutions dans les socio-écosystèmes ultramarins et anticiper leurs impacts et les dégradations potentielles à venir ; Défi 3 – Transition et solutions pour les socio-écosystèmes dégradés par des pollutions. L’année 2026 marque une étape clé avec le lancement du projet éCoSéA, visant à coconstruire des solutions durables pour la santé des socio-écosystèmes face aux pollutions agricoles dans les bassins versants antillais, et l’annonce des résultats de l’AAP. 5 M€ ont été engagés au 30 juin 2026, dont 1,1 M€ décaissés.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 121 -->
 
 ## 2.2. Valoriser la recherche
 
@@ -3344,7 +3234,6 @@ Enfin, un volet consacré à un « Plan innovation outre-mer » (PIOM), doté de
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 ### 1. Les Sociétés d’Accélération de Transfert de Technologie (SATT)
 
@@ -3377,7 +3266,6 @@ Ainsi, elles apportent leurs compétences et leurs moyens importants dans le pro
 Depuis 2010, 1013 start-ups ont été créées et 2,85 Md€ ont été levés.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 123 -->
 
 Dans le cadre du Plan Innovation Outre-mer (PIOM), un AMI a été lancé au printemps 2020 et clôturé en décembre 2020 en raison de la crise sanitaire. Il a abouti à la sélection de 13 projets à hauteur de 1,2 M€. En 2023, l’AAP a donné lieu au financement de 8 projets pour un montant de 13,679 M€. Ils sont en cours de mise en œuvre.
 
@@ -3404,7 +3292,6 @@ Le bilan mi-parcours confirme un retard dans le démarrage des projets (des diff
 Dans le cadre du PIA 3, des expérimentations complémentaires aux SATT (SATE) ont été financées pour les sites universitaires non couverts par une SATT. D’une part, Normandie Valorisation (Université de Normandie), PSL Valorisation (Université Paris Sciences Lettres) et AST La Rochelle (Université de la Rochelle) ; d’autre part, suite à la décision de l’Etat début 2018 de la mise en extinction programmée de la SATT Grand-Centre : C-Valo, Agence Aliénor Transfert et Clermont Auvergne Innovation sur le territoire de couvert par la SATT Grand-Centre. Un plan de rapprochement entre AST la Rochelle et la SATT AST est désormais effectif (AST la Rochelle n’existe plus en tant qu’Expérimentation).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Sur l’année 2025, 17 licences ont été signées, 16 start-ups ont été créées. Depuis le début de l’action, 107 starts-ups ont été créées et 2535 M€ ont été levés.
 
@@ -3439,7 +3326,6 @@ Cette situation peut avoir un effet déceptif important pour les scientifiques p
 (i) Présentation générale
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 125 -->
 
 Les CVT sont des structures de coordination des actions de valorisation des membres d’une alliance thématique ou d’établissements de recherche publique dont ils dépendent. À la suite d’un appel à projets lancé par l’ANR, 6 CVT thématiques ont été sélectionnés en 2012. Une enveloppe de 50 M€ leur a été consacrée. A ce jour, seuls cinq CVT ont bénéficié d’une deuxième période triennale.
 
@@ -3483,7 +3369,6 @@ Depuis 2012, l’ensemble des fonds dédiés à l’action IHU dans le cadre du 
 Dans le cadre du PIA 3, à l’issue du processus de sélection en 2018, seul le projet FOReSIGHT a été retenu comme lauréat au label d’IHU et à un financement de 53 M€ sur 10 ans. Trois projets additionnels ont été distingués par le jury : PreciDIAB, PRISM et THEMA. Ces projets, qui ne peuvent bénéficier du label IHU, se répartissent un financement de 15 M€ maximum. Les projets retenus ont tous été contractualisés à ce jour et sont en cours de décaissement. Fin 2023, 1439 articles ont été publiés, 92 brevets ont été déposés et 65 essais cliniques étaient en cours.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Un nouvel appel à projets (AAP) IHU (IHU3) avait été lancé le 18 mars 2022 visant à financer jusqu’à six instituts hospitalo-universitaires supplémentaires à hauteur de 50 M€ maximum chacun, soit 300 M€ maximum au total. A l’issue du processus de sélection, sur 21 candidatures reçues, 12 projets ont obtenu un financement (5 à hauteur de 30 à 40 M€, 5 à hauteur de 20 M€ et deux « IHU émergents » à hauteur de 5 + 5 M€) ainsi qu’il a été annoncé par la Présidence de la République le 16 mai 2023 (CF. objectif 7 du plan France 2030).
 
@@ -3520,7 +3405,6 @@ Enfin, la valorisation des résultats se poursuit avec la mesure de l’impact m
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 127 -->
 
 L’action « French Tech » (initialement « quartiers numériques ») vise à renforcer la dynamique des écosystèmes de start-ups. Les enjeux de cette action sont ainsi d’accroître l’attractivité et la visibilité de la France dans ce domaine et de créer un environnement d’excellence reconnu à l’international, afin d’accompagner les start-ups du numérique à fort potentiel pour en faire des champions mondiaux, à même de créer de la valeur et des emplois en France.
 
@@ -3539,7 +3423,6 @@ Dans le PIA 3, l'action « Intégration des SATT, incubateurs et accélérateurs
 - 100 M€ de fonds propres dans le prolongement de l’action « French tech Accélération » du PIA 2, pour permettre d’une part de poursuivre l’action engagée dans le PIA 2 pour le financement d’accélérateurs de startups et de fonds associés, et d’autre part d’approfondir de nouveaux modèles. L’intégralité de l’enveloppe est à ce jour souscrite en 2022 et a donné lieu, à ce jour, à l’investissement dans 5 fonds à hauteur de 45 M€, décaissés à 11,9 M€ et 7 sociétés d’incubation ou « venture builders ». L’intégralité de l’enveloppe a été souscrite en 2022 et a donné lieu, à ce jour, à l’investissement dans 7 start-ups studios (≈16 M€) et dans 5 fonds (dont ceux en cours de finalisation) à hauteur de 90,4 M€, décaissés à 48,9 M€ au 30 juin 2026.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Parmi les investissements notables de « French Tech Accélération II », on pourra noter par exemple Axeleo, un accélérateur ciblant des start-ups dans le domaine du numérique en phase post-amorçage/ pré capital-risque, ou encore le start-up studio Technofounders, qui s’appuie sur des partenariats avec la recherche de pointe afin d’identifier les technologies à fort potentiel.
 
@@ -3556,7 +3439,6 @@ Enfin, l’action « Fonds national post-maturation "Frontier venture" », doté
 Au 30 juin 2026, sur une enveloppe totale de 500 M€, 407 M€ ont été engagés et 376 M€ décaissés.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 129 -->
 
 ##### 2.2.2. L’accompagnement des acteurs de l’innovation vers le marché.
 
@@ -3592,7 +3474,6 @@ L’action « démonstrateurs de la transition écologique et énergétique » c
 L’action finance des projets de démonstration de solutions et technologies innovantes dans le domaine de la transition écologique et énergétique : énergies renouvelables, réseaux intelligents et stockage de l’énergie, efficacité énergétique (bâtiment, industrie, agriculture), économie circulaire, écosystèmes et biodiversité. Les démonstrateurs ont vocation à démontrer, en conditions réelles d'utilisation, les technologies et leur usage permettant d'économiser de l'énergie ou des ressources naturelles et de réduire les émissions de CO2 à pouvoir énergétique équivalent et leur usage. L'objectif est de permettre que ces technologies aboutissent à des produits commercialisables offrant des prix de l'énergie compétitifs. Les solutions proposées doivent apporter une plus-value environnementale étayée, répondre à la demande d’un marché (le niveau de maturité doit permettre une commercialisation ou industrialisation à l’issue du projet), être réplicables rendant ainsi possible leur diffusion dans des contextes similaires.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 La présente section couvre également le « fonds écotechnologies » (enveloppe de 225 M€) du PIA 1 et le fonds « first of a kind » (FOAK) (enveloppe de 400 M€) du PIA 3 qui vise à accompagner, de façon minoritaire, des infrastructures de production d'énergie et plus largement de décarbonation de l'économie qui présentent une innovation technologique ou organisationnelle non encore commercialisée.
 
@@ -3623,7 +3504,6 @@ Cette action s’inscrit dans la continuité des actions « Véhicules du futur 
 Un avenant n° 1 du 27 juillet 2020 à la convention permet (i) d’élargir les possibilités d’intervention de l’action notamment pour soutenir des projets de R&D portés par des entreprises, petites, moyennes ou grandes, seules ou associées au sein d’un consortium et soutenir des projets pouvant comporter des phases de recherche industrielle et aller jusqu’à la démonstration plus aval et (ii) de pleinement contribuer au financement du volet relatif à l’innovation et au développement industriel du plan de soutien à l’automobile lancé par le gouvernement en mai 2020.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 131 -->
 
 Au 30 juin 2026, l’action était engagée à hauteur de 121 M€ et décaissée à hauteur de 105 M€.
 
@@ -3652,7 +3532,6 @@ Le PIA 3 prolonge le financement du plan « Nano 2017 » pour la période 2018-2
 Il participe également au financement du plan « Nano 2022 » à hauteur de 368 M€ sous forme de subventions et 200 M€ sous forme de prêts dans le cadre du volet « Technologies numériques » de l’action « Accélération du développement des écosystèmes d’innovation performants ». Ces modifications ont été formalisées dans la convention portant avenant n°2 du 31 décembre 2019 entre l’Etat et la CDC relative à ce volet. Les derniers versements ont été effectués en 2022 en subventions.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 ###### 2.2.2.5. Ville durable et solidaire (VDS)
 
@@ -3719,7 +3598,6 @@ Liste des lauréats :
 - Vitry-sur-Seine
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 133 -->
 
 54 M€ ont été engagés depuis son lancement en 2015. L’engagement opérationnel des projets d’innovation s’est poursuivi en 2021, dans une temporalité souvent propre à chaque projet et liée au NPNRU, auquel les innovations s’articulent. Des ajustements de programmation sans demande de subvention complémentaire VDS ont été réalisés en 2021. Il n’y a pas d’actualité particulière à signaler depuis 2022.
 
@@ -3750,7 +3628,6 @@ Un total de 30 conventions locales sont signées avec les Ecocités, finançant 
 À la suite de la phase d’engagement initial de la tranche 2 en 2015, les Ecocités ont pu continuer à déposer des actions selon un processus d’examen « au fil de l’eau » jusqu’au 31 décembre 2018. Au cours de l’année 2018, une soixantaine de demandes de financement ont été soumises aux Comités (national et régionaux), à l’issue desquels cinquante ont été acceptées pour un montant total de 27 M€ (13 M€ en subventions et 14 M€ en prises de participation).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Les Ecocités sont suivies pour s’assurer de la mise en œuvre des conventions (avancement des projets, modifications et désengagements éventuels, versements, etc). Des revues de projets ont été organisées dans 17 Ecocités en 2019 et dans 3 Ecocités au premier trimestre 2020. Ce dispositif n’existe plus depuis la mise en gestion extinctive de l’action.
 
@@ -3775,7 +3652,6 @@ Le volet « Territoires d’innovation » (TI), doté de 519,9 M€ (219,9 M€ 
 L’originalité du programme réside dans la volonté d’inciter les acteurs des territoires à se mobiliser, coopérer autour d’une thématique commune hors de leurs cadres d’intervention classiques. Pour les partenaires, il s’agit de mettre en commun leurs actions, moyens et ressources respectifs afin de tester la mise en œuvre d‘innovations et de projets ayant un fort effet transformant. En septembre 2019, le Premier ministre a annoncé les 24 lauréats de l’appel à projets. De nombreuses thématiques ont été mises à l’honneur parmi lesquelles l’agriculture et la transition alimentaire ou encore la santé et la mobilité. Les projets récompensés, co-construits avec les acteurs locaux, de Dunkerque à la Vallée de la Drôme en passant par la Nouvelle-Calédonie, attestent du dynamisme de nos territoires qui, en s’alliant, innovent pour emmener notre modèle sociétal vers plus de durabilité et de résilience.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 135 -->
 
 ### CARTE DES 24 LAUREATS SUR LE TERRITOIRE
 
@@ -3790,7 +3666,6 @@ Au 30 juin 2026, 330 M€ étaient engagés sur les deux volets de l’action (a
 Enfin, en lien avec l’Agence nationale pour la rénovation urbaine, 15 territoires sont accompagnés pour mettre en œuvre le volet « quartiers » de « Territoires d’innovation » (« ANRU + ») (CF. action « ville durable et solidaire »).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 ###### 2.2.2.8. Santé et biotechnologies
 
@@ -3836,7 +3711,6 @@ L’ANR et le SGPI ont défini des indicateurs de suivi pour chaque type de proj
 Les résultats des actions terminées sont les suivants :
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 137 -->
 
 <!-- tableau id=p137-t114 pages=137 -->
 | Nombre de Sous-action Brevets déposés publications | Nombre de Sous-action Brevets déposés publications | Nombre de Sous-action Brevets déposés publications |
@@ -3875,7 +3749,6 @@ Une forte progression des publications et brevets pour vague 5 entre 2024 et 202
 Indépendamment des comparaisons entre vagues,  si l’on juge de l’atteinte des objectifs par la notoriété globale des projets de recherche à leur clôture, le bilan est positif puisque quantitativement, les 27 projets clôturés ont été à l’origine de 1108 publications, 81 brevets actifs, 20 licences d’exploitation, 80 produits ou services de valorisation et 10 créations d’entreprise ; treize nouvelles recommandations médicales ont pu être officialisées auprès d’instances nationales ou internationales à partir des résultats obtenus (voir le tableau Bilan 2025 indicateurs en annexe). Trois des projets ont été retenus comme projets phares annuels de l’ANR dont l’un représente une avancée scientifique remarquable dans le domaine de l’oncologie avec la publication dans les meilleures revues (Science,
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Nature Cancer, Nature Med, …) de données démontrant l’interaction entre la nature du microbiote et l’efficacité de l’immunothérapie antitumorale.
 
@@ -3914,7 +3787,6 @@ Pour l’année 2027 :
 -Fin du processus d’évaluation à mi-parcours des projets de la vague 6
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 139 -->
 
 ## 2.3. Moderniser les entreprises
 
@@ -3958,7 +3830,6 @@ Le soutien à la demande peut se traduire par l’adaptation de l’offre de for
 Cette action, confiée à la Caisse des dépôts, avait pour ambition de faire de l’alternance (apprentissage et contrats de professionnalisation) un levier de développement des métiers d’avenir, métiers en émergence ou métiers traditionnels en forte évolution, en les rendant accessibles et attractifs pour les jeunes et en répondant aux besoins des entreprises. Elle est dotée de 415 M€ après redéploiements au 30 juin 2024.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 L’action est en cours de clôture.
 
@@ -4001,7 +3872,6 @@ L’action est dotée d’une enveloppe globale de 166,7 M€ après redéploiem
 28 projets lauréats, dont 11 projets soldés et 1 en instruction de la demande de solde. Le coût total des projets sélectionnés est de 52,38 M€. Le financement PIA3 IFPAI est de 25,69M€ à parité entre l’Etat et les Régions. Le taux de financement (subvention Etat + Régions) de l’ordre de 48,52%
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 141 -->
 
 Les projets lauréats portant essentiellement sur l’ingénierie des formations, les équipements et les outils pédagogiques, les formations ne sont dispensées qu’à partir de la 2ème ou la 3ème année du projet. Un premier décompte, partiel, est présenté dans le tableau qui suit :
 
@@ -4034,7 +3904,6 @@ Ministère du Travail et de la DGEGP - Organisation d l’évènement de clôtur
 ###### 2.3.1.4. French Tech (cf. partie French tech 2.1.5)
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 ##### 2.3.2. Soutenir l’offre aux entreprises
 
@@ -4068,7 +3937,6 @@ Le volet subventions de l’action est doté de 121 M€ au 30 juin 2026 au bén
 Le Fonds PSIM s'adresse aux entreprises lauréates de l’action CMI dans l’une des 8 ambitions suivantes : Stockage d’énergie, Collecte, tri et recyclage, Valorisation des ressources marines, Développement de produits alimentaires à base de protéines végétales, Médecine individualisée, Silver economy, Big Data et Sécurité collective. A l’issue du premier AMI, 13 entreprises ont été qualifiées et l’équipe de gestion instruit les dossiers au fur et à mesure. Deux cessions ont été réalisées en 2019 et en 2021, elles ont dégagé un résultat positif (multiple de 2.9 fois le montant investi). Le second AMI du Fonds a été clôturé en mai 2020 et 13 entreprises ont été qualifiées. Au 30 juin 2026, 185 M€ ont été engagés. Le Concours d'innovation du PIA 3 vise à favoriser l'émergence accélérée d'entreprises leaders sur leur domaine et pouvant prétendre à une envergure mondiale. A terme, cette action permet de générer activités et emplois. L’expérience du Concours mondial d’innovation (complété par l’appel à projets Initiative PME, le Concours d’innovation numérique et les Initiatives innovantes dans l'agriculture et l'agroalimentaire) a montré tout l’intérêt d’un accompagnement dans la durée des start-ups et PME. Cette approche ici est pérennisée et étendue à d’autres secteurs. L’enveloppe consacrée pour le PIA 3 s’élevait à 386 M€ après redéploiements : 276 M€ pour le volet géré par Bpifrance et 110 M€ pour le volet géré par l’ADEME. L’action est encadrée par la convention du 7 avril 2017 entre l’État et Bpifrance et par la convention du 4 mai 2017 entre l’État et l'ADEME. Le volet opéré par Bpifrance est en partie ouvert à la territorialisation, en cofinancement à parité avec les Régions.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 143 -->
 
 ### a) volet national
 
@@ -4099,7 +3967,6 @@ A ce jour, seuls 3 projets poursuivent leur mise en œuvre, et par conséquent s
 La période d’engagement du programme a été clôturée le 31 décembre 2016. L’échéance de remboursement du prêt est fixée au 31 décembre 2029. Il convient de noter que les 3 projets ont demandé des reports des tranches de remboursement en raison de la crise sanitaire.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 ###### 2.3.2.3. Partenariats régionaux d'innovation (PRI) et Fonds d'innovation sociale (FISO)
 
@@ -4142,7 +4009,6 @@ L’enjeu est également de faire émerger ou de consolider des filières indust
 En pratique, les projets pourront comporter des phases de recherche industrielle destinées à faire sauter des verrous technologiques importants ainsi que des phases très aval de développement expérimental, préalables à la mise sur le marché.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 145 -->
 
 Elle est financée à travers les PIA 1 et 2, puis prolongée dans le cadre du PIA 3 via l’action « Soutien à l’innovation collaborative ». La convention du 3 avril 2019 portant avenant n°2 à la convention du 13 octobre 2010 modifiée entre l’État et Bpifrance relative au programme d’investissements d’avenir (action « Renforcement des pôles de compétitivité » et volet « Projets de recherche et développement structurants des pôles de compétitivité ») a permis d’intégrer les dispositions relatives au PIA 3 et présente désormais une vision consolidée de l’ensemble du dispositif.
 
@@ -4188,7 +4054,6 @@ Les deux actions « Aéronautique » des PIA 1 et 2 bénéficient d’une envelo
 La Direction générale de l’aviation civile (DGAC) et la Direction générale de l’armement (DGA) apportent leur support et leurs expertises à l’opérateur.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Conformément à la convention signée par l’État et l’ONERA, il n’y a pas d’appel d’offres formel sur cette action. Le Conseil pour la recherche aéronautique civile (CORAC) est au cœur de la filière aéronautique française, dont il a vocation à organiser et coordonner les développements. C’est principalement par son intermédiaire que les projets présentés à cette action ont été identifiés.
 
@@ -4219,7 +4084,6 @@ Enfin, un appel à manifestation d’intérêt relatif à l’« Aide à l’ém
 Les derniers projets ont été engagés sur cette action en 2020 à l’exception d’un réinvestissement dans la joint-venture Speedinov dans le cadre du projet « TGV du Futur » porté par Alstom Transport SA à hauteur de 39,6M€ en
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 147 -->
 
 Avril 2022. Au 31 décembre 2023, 115 projets étaient en phase d’investissement ou phase de retours financiers. A la même date, 196 projets étaient clos.
 
@@ -4266,7 +4130,6 @@ Avec l’adoption de l’avenant n°1, la nouvelle enveloppe dédiée a permis d
 - le développement de satellites de télécommunication flexibles à hauteur de 35 M€ (couvert par le volet « satellite à forts enjeux applicatifs » de la convention existante), cette enveloppe a été engagée en 2020 par décision du Premier ministre en faveur du projet « Space Inspire » porté par la société Thales Alenia Space. Space Inspire a fait l’objet de deux premières commandes de satellite.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 - des preuves de concept de nouvelles technologies New Space de start-ups et PME avec essais à terre et en vol (par la création d’u nouveau volet « développement et démonstration de technologies spatiales ») pour lesquelles 10 M€ sur 7 projets ont été engagés à ce jour : le projet Cube micro camera visible et infrarouge porté par 3D Plus, le projet EOS déployeur de nano satellites porté par Mécano ID, le projet Triggy (Ecrou séparables en alliage à mémoire de forme porté par Nimesis, le projet PING plateforme Innovante Générique porté par Héméria, le projet de micro camera Auricam porté par SODERN, le projet de Plasma Jet Pack 80 W porté par COMAT et le projet de motoréducteur modulaires porté par Thales Avionics Electrical Motors). Ils sont à ce jour contractualisés.
 
@@ -4297,7 +4160,6 @@ Un second AMI (« Culture, patrimoine et numérique »), doté d’une enveloppe
 [^23]: 23 Convention du 28 décembre 2016 modifiée entre l’Etat et la Caisse des dépôts et consignations relative à la gestion des fonds du programme d’investissements d’avenir (action « Développement de l’économie numérique ») et du plan « France très haut débit ».
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 149 -->
 
 - Soutien aux usages services et contenus numériques innovants
 
@@ -4322,7 +4184,6 @@ Les reliquats de gestion ont permis d’opérer une des thématiques du Concours
 Au 30 juin 2026, l’action P3A a permis d’accompagner près de 270 projets actifs (5 abandonnés). L’enveloppe est à ce jour presque entièrement engagée et décaissée à 98%.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 Dans le cadre de France 2030, FranceAgriMer intervient en tant qu’opérateur associé sur plusieurs dispositifs concernant la filière.
 
@@ -4355,7 +4216,6 @@ L’Etat investit, via son opérateur Bpifrance, dans des projets de nouveaux fo
 [^24]: 24 Investir pour l’avenir, priorités stratégiques d’investissement et emprunt national, Rapport de la commission, pages 31-32, https://www.vie-publique.fr/files/rapport/pdf/094000547.pdf 25 Voir par exemple la note méthodologique « Aides d’Etat, le critère de l’opérateur avisé en économie de marché » de mai 2017, https://www.europe-en-france.gouv.fr/sites/default/files/Fiche_investisseur%20avis%C3%A9%20en%20%C3%A9conomie%20de%20march%C3%A9%20V F.pdf
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 151 -->
 
 Au 31/12/2025, près de 6 Md€ avaient été programmés sur ces actions, les principaux objets étant les familles généralistes des fonds nationaux d’amorçage (FNA1 à 3, 1,5 Md€) et Multicap Croissance (MC2 à MC4, 2,35 Md€ + 500 M€ de recharge), le mandat ETCI pour les fonds européens (1 Md€), mais aussi des outils plus spécialisés comme le Fonds national de venture industriel (FNVI, 350 M€, fonds early stage investissant dans des entreprises industrielles), le Fonds d’accélération Biotech santé (FABS, 140 M€ souscrits à date dans des fonds), ou encore French tech accélération qui a investi dans des fonds adossés à des accélérateurs (FTA 1 et 2, 160 M€).
 
@@ -4388,7 +4248,6 @@ L’Etat a été à l’initiative de véhicules d’investissement dont les th�
 L’action « PIAVE » comporte un volet d’interventions en fonds propres afin d’investir de façon avisée dans des projets d’industrialisation de technologies innovantes. Le fonds SPI (Sociétés de Projets Industriels) a donc été créé en 2015 pour combler les failles de marchés avec pour objectifs la création sur le territoire de nouvelles activités industrielles, la valorisation des efforts de R&D, le soutien des actions du PIA 1 et l’attraction de nouveaux acteurs financiers dans ces projets. Le fonds SPI présente une exécution significative au 30 juin 2026 avec un soutien du PIA de 700 M€ souscrits et 660 M€ appelés. Parmi les 15 entreprises dans lesquelles le fonds a investi, on peut notamment citer Latctips (production de plastique à partir de protéines de lait, dans le département de la Loire) ou Kineis (société de Haute-Garonne qui a pour objectif de faire construire, mettre en orbite basse et exploiter la première constellation de nano-satellites dédiés aux marchés de l'environnement et à l'internet des objets). Un fonds SPI 2 a été créé dans le cadre du PIA 3 via l’action « Accompagnement et transformation des filières » à hauteur de 715,527 M€ après redéploiements. Il a fait l’objet d’une nouvelle convention en date du 31 mars 2022 entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »). Le Fonds est également abondé par France 2030 pour atteindre un volume total d’1 Md €. Au 30 juin 2026, le Fonds avait permis d’effectuer 30 investissements pour un montant total appelé de 415 M€ et 305 M€ décaissés (hors frais de gestion). Parmi les 16 entreprises en portefeuille, on trouve notamment Expliseat, qui industrialise dans le Maine-et-Loire la production de ses sièges d’avions ultra-légers, ou MagREEsource, entreprise grenobloise spécialisée dans le recyclage et de la création d'aimants industriels. L’activité est à présent suivie dans le cadre du Fonds SPI 2 de France 2030.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 ###### 2.3.4.2. Programme de soutien à l’innovation majeure (PSIM)
 
@@ -4411,7 +4270,6 @@ Le fonds MC3 a mis fin à sa période d’investissement avec la création du MC
 Doté de 600 M € dans le PIA 1, le Fonds national d’amorçage (FNA), dont l’opérateur est Bpifrance (initialement CDC entreprises), vise à renforcer les fonds d’investissement de capital-risque en intervenant dans l’amorçage des entreprises, afin d’améliorer le financement en fonds propres des PME innovantes. Il convient de rappeler que le FNA investit progressivement, tout au long de sa période d’investissement, dans des fonds qui investissent eux-mêmes progressivement dans les entreprises sous-jacentes. La période d’investissement des fonds du portefeuille du FNA ne dépasse pas 5 ans. Au 31 décembre 2025, il a souscrit un total de 587 M€ dans 29 fonds. Le Fonds a terminé sa période d’investissement au 30 juin 2017. Au 31 décembre 2025, la taille totale des fonds constitués atteint 1 295 M€. L’effet de levier auprès des investisseurs tiers dans les fonds financés ressort à 120,8%, dont 95,6% sur l’investissement privé (dont le FEI) et 25,3% sur l’investissement public hors FNA. Cela signifie que pour 1€ investi par le FNA, les gérants de fonds ont levé 1,21€ auprès d’investisseurs tiers dont 0,96€ auprès des investisseurs privés (dont le FEI) et 0,25€ auprès d’investisseurs publics. Ces résultats sont nettement supérieurs aux objectifs initiaux assignés au FNA, qui étaient de 67%. Dans le cadre du PIA 3, le FNA 2, dotée de 500 M€ pilotés par Bpifrance, poursuit la stratégie initiée par le premier FNA, en recherchant l’accroissement de l’investissement privé et l’effet de levier, et en permettant au secteur de consolider son modèle de rentabilité et de prendre plus largement son autonomie. Ainsi, le FNA 2 doit permettre le changement d’échelle du capital amorçage en France et donc la pérennité des entreprises innovantes grâce à des tours de table plus importants et donc de plus gros tickets d’investissement. Au 30 juin 2026, la totalité de l’enveloppe de 500 M€ avait été engagée dans 24 fonds et 334 M€ décaissés. Lancé en 2024 dans le cadre de France 2030, le FNA 3 est doté de 400 M€.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 153 -->
 
 (ii) État d’avancement
 
@@ -4446,7 +4304,6 @@ Le Fonds de Fonds Retournement, dont l’opérateur est la CDC, a été constitu
 Après un peu plus de six ans d’existence, le FFR a investi €112,4 millions, soit 90% de l’enveloppe totale, dans 7 fonds. La période d’investissement a été clôturée le 8 avril 2023. Il est composé de 7 fonds dans lesquels l’Etat s’est engagé à hauteur de 112 M€, sur un total levé de 846 M€. 50 entreprises ont été financées à date, représentant environ 20 000 emplois. La taille cumulée des fonds ainsi souscrits par le FFR atteint €846 millions, dont 13% souscrits par le FFR (9% hors Fonds de Renforcement des PME souscrits uniquement par le FFR et Bpifrance Participations). Les financements privés s’élèvent à €416,1 millions (hors FEI, qui a apporté €130,0 millions).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 La valorisation du portefeuille du FFR s’élève à € 58,9 millions au 31 décembre 2025 pour un montant décaissé net de 42,4 M€. Au 31 décembre 2025 le total des distributions perçues s’établit à 25,7 M€. Le multiple brut, mesurant la valeur résiduelle et distribuée des fonds du portefeuille par rapport aux montants versés, est de c. 1,32x. Le déploiement des fonds du FFR entre dans sa phase finale.
 
@@ -4474,7 +4331,6 @@ Le soutien public aux filières a pour objectif de garantir la pérennité du ti
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 155 -->
 
 ###### 2.3.5.1. Aide à la réindustrialisation (ARI)
 
@@ -4511,7 +4367,6 @@ Les « plates-formes mutualisées d’innovation » (PFMI) sont destinées à of
 L’opérateur de cette action, dotée de 27 M€, est la CDC. Elle a permis de sélectionner 3 projets de plateformes. Le financement intervient sous forme d’investissement en capital et de subventions, et s’inscrit dans le cadre des actions menées en faveur du renforcement des pôles de compétitivité. Elle est désormais close.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 La seule plateforme toujours en activité, Inovsys relative au développement de nouveaux procédés et produits dans le domaine de la mécanique, présente des prévisions commerciales positives malgré l’impact de la crise sanitaire. La question des modalités du rachat et de la valorisation de cette société est en cours de discussions.
 
@@ -4536,7 +4391,6 @@ Il permet aussi de financer des infrastructures d’essai, de développement ou 
 Au 30 juin 2026, tous les dispositifs était clos et les engagements s’élevaient à 620,5 M€, parmi lesquels 526 M€ avaient déjà été décaissés.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 157 -->
 
 # 3. Etat de situation des actions terminées
 
@@ -4547,7 +4401,6 @@ Les dotations non consommables (DNC) votées en 2010 et 2014 représentaient un 
 La convention du 22 novembre 2021 entre l’État et l’ANR relative aux fonds non consommables dispose que les DNC non dévolues reviennent à l’État au 5 janvier 2026, soit 6,85 Md€ de recettes non fiscales. Il n’y a donc plus de nouveau financement associé à ces DNC à compter de 2026, les DNC non dévolues ayant été remontées au budget de l’État. Ainsi, à partir de 2026, seuls les intérêts des DNC dévolues continuent d’être versés tous les trimestres, pour un montant annuel d’environ 360 M€. Aussi, depuis 2026, seules les IDNC dévolues continuent d’être versées tous les trimestres et les intérêts liés à des projets France 2030 à DNC en extinction (cf. partie relative à France 2030) mais ne transitent plus par les comptes de l’ANR. Cela correspond à un volume de 360 M€/an qui sont versés aux établissements d’enseignement supérieur pour les actions : IDEX/LABEX et Opération Campus. Ils sont désormais suivis dans le cadre de France 2030 et de l’action 425.1. La part correspondant au financement par intérêt des DNC (IDNC) sur les comptes de l’ANR est substituée par un financement par crédits budgétaires limitatifs sur le programme 425. Cela s’est traduit par l’ouverture de 450 M€ d’AE en LFI 2026, pour un budget annuel moyen de 150 M€.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 <!-- tableau id=p158-t127 pages=158 -->
 - **Titre** : Aspects financiers au 30 juin 2026 (uniquement les dotations consommable)
@@ -4603,17 +4456,14 @@ Un grand nombre d’actions des précédents PIA, en particulier des PIA 1&2 son
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2027 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 159 -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
 # Annexes
 
 ## Annexe 1 : Schéma simplifié des circuits financiers de France 2030
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 161 -->
 
 ## Annexe 2 : L’évolution des dotations budgétaires des PIA 1&2
 
@@ -4673,7 +4523,6 @@ Les annexes 2 et 3 présentent la répartition par mission et programme budgéta
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF 2027 -->
 
 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir
 
@@ -4708,7 +4557,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 163 -->
 
 <!-- tableau id=p163-t099 pages=163 -->
 - **Titre** : TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
@@ -4758,7 +4606,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 ## Annexe 3: Evolution des enveloppes des actions par mission et programme budgétaire
 
@@ -4855,7 +4702,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 <!-- tableau id=p166-t115 pages=166 -->
 - **Titre** : Mission « Cohésion des territoires »
@@ -4933,7 +4779,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 <!-- tableau id=p168-t115 pages=168 -->
 - **Titre** : Mission « Economie »
@@ -4979,7 +4824,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 169 -->
 
 ## Annexe 4 : Suivi des redéploiements sur la mission « Investir pour la France de 2030 »
 
@@ -5010,7 +4854,6 @@ Depuis 2019, les crédits des redéploiements issus des PIA 1&2 en AE=CP vers le
 En 2019, en plus des redéploiements listés infra, 200 M€ en AE sur le volet fonds propres de l’action « Accompagnement et transformation des filières » (fonds SPI) ont fait l’objet d’un retrait d’engagement en fin d’année 2019 puis ont été annulés dans le cadre de la loi de règlement pour neutraliser l’ouverture de 200 M€ en AE sous forme de prêts en LFI 2020 sur un nouveau programme 876 au sein du compte de concours financier (CCF) « Prêts et avances à des particuliers ou à des organismes privés ». Ces crédits ont ainsi rendu possible l’octroi d’un prêt d’un montant total de 200 M€ à la société Soitec pour réaliser des investissements nécessaires aux activités de recherche et développement et de déploiement industriel prévues dans le cadre du plan « Nano 2022 » (rattaché à l’action « Accélération du développement des écosystèmes d’innovation performants » - volet « Technologies numériques) du PIA 3. Pour des raisons de suivi et de cohérence, la gestion et le suivi de ce CCF sont confiés au SGPI.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 <!-- tableau id=p170-t113 pages=170 -->
 | PIA Actions Opérateur Programme Subventions 3 Concours d'innovation Bpifrance 423 2 Programme de soutien à l'innovation majeure (PSIM) Bpifrance 731 2 Programme de soutien à l'innovation majeure (PSIM) Bpifrance 731 1&2 Espace et satellites CNES 193 3 Nucléaire de demain ANR 422 3 ATF (Plan batteries) Bpifrance 423 3 ATF (Plan batteries) Bpifrance 423 3 ATF (Plan batteries) Bpifrance 423 3 Territoires d'innovation de grande ambition (TIGA) CDC 422 Destination Redéploiements 2019 › Ressource › PIA | Ressource › Actions | Ressource › Opérateur | Ressource › Programme |  |  |  |  | en M€ › Subventions | en M€ › Avances remboursables | en M€ › Fonds propres |
@@ -5055,7 +4898,6 @@ En 2019, en plus des redéploiements listés infra, 200 M€ en AE sur le volet 
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 171 -->
 
 <!-- tableau id=p171-t126 pages=171 -->
 | Redéploiements 2021 › Ressource › PIA | Redéploiements 2021 › Ressource › Actions | Redéploiements 2021 › Ressource › Opérateur | Redéploiements 2021 › Ressource › Programme | Redéploiements 2021 › Destination › PIA | Redéploiements 2021 › Destination › Actions | Redéploiements 2021 › Destination › Opérateur | Redéploiements 2021 › Destination › Programme | Redéploiements 2021 › en M€ › Subventions | Redéploiements 2021 › en M€ › Avances remboursables | Redéploiements 2021 › en M€ › Fonds propres |
@@ -5093,7 +4935,6 @@ Aucun redéploiement n’a été effectué en 2022.
 Un seul redéploiement a été effectué dans le projet de loi de fin de gestion 2023. Il a permis de mobiliser 9,1 M€ de reliquats des PIA 1 et 2 des actions « Culture scientifique et technique industrielle (CSTI) » et « Favoriser des politiques de jeunesse intégrées, à l'échelle d'un territoire » pour financer le programme « Quartiers résilients » de l’ANRU dans le cadre de l’action « territoire d’innovation » du PIA 3.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 <!-- tableau id=p172-t113 pages=172 -->
 |  |  |  |
@@ -5137,7 +4978,6 @@ En 2024, plusieurs redéploiements sur les programmes ci-dessous ont été réal
 -Sur le programme 425 : En fin de gestion, 114 M€ ont été redéployés d’anciens PIA (1&2) vers le programme 425 désormais doté d’une enveloppe de 10 097 M€ en AE, afin de renforcer le financement des aides aux entreprises pour l’innovation (volet « aides nationales »).
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 173 -->
 
 ### Annexe 5 : Liste des conventions du PIA 3 et de France 2030 entre l’État et les opérateurs
 
@@ -5184,7 +5024,6 @@ Les précisions en vert correspondent au terme de la convention ou à sa caducit
 - 3 août 2010, Etat/ANR, laboratoires d’excellence ; avenant n°1 du 18 mai 2011 ; avenant n°2 du 25 avril 2017 ; avenant n°3 du 20 juin 2018 ; avenant n°4 du 20 février 2019, avenant n°5 du 24 juin 2020 ; convention du 22 novembre 2021 (abrogée)
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 - 3 août 2010, Etat/CNES, Espace (abrogée) convention remplacée par la convention du 18 juin 2014 (PIA)
 
@@ -5223,7 +5062,6 @@ Les précisions en vert correspondent au terme de la convention ou à sa caducit
 - 16 juin 2010, Etat/ANR, équipements d’excellence ; avenant n°1 du 8 décembre 2014 ; avenant n°2 du 22 avril 2016 ; avenant n°3 du 15 janvier 2018 ; convention du 22 novembre 2021 (abrogée)
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 175 -->
 
 2011
 
@@ -5274,7 +5112,6 @@ Les précisions en vert correspondent au terme de la convention ou à sa caducit
 - 10 décembre 2014, Etat/ANRU, projets innovants en faveur de la jeunesse ; convention portant avenant n°1 du 4 décembre 2015 ; Convention du 20 décembre 2016 portant avenant n° 2 ; avenant n° 1 du 24 décembre
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 2020 relatif à la convention du 20 décembre 2016 ; avenant n° 2 du 13 décembre 2022 relatif à la convention du 20 décembre 2016 (19/12/2027)
 
@@ -5317,7 +5154,6 @@ Les précisions en vert correspondent au terme de la convention ou à sa caducit
 - 29 décembre 2015 Etat/ANR _ instituts d’excellence- instituts thématiques d’excellence en matière d’énergies décarbonnées ; avenant n°1 du 8 novembre 2016 ; avenant n°2 du 28 décembre 2016 (caduque) 2016 - Convention portant avenant du 28 décembre 2016, Etat/CDC, Développement de l'économie numérique et du plan France très haut débit ; avenant n°1 du 7 décembre 2018, avenant n° 2 du 10 juillet 2019 ; avenant n° 3 du 31 décembre 2019 (abrogée) -26 octobre 2016, Etat/CDC, Ville durable et solidaire, excellence environnementale du renouvellement urbain, axe 3 fonds de fonds quartiers prioritaires (27/10/26) -1er mars 2016, Etat/ANR, Instituts convergence ; convention du 22 novembre 2021 (abrogée)
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 177 -->
 
 PIA 3
 
@@ -5376,7 +5212,6 @@ PIA 3
 - Convention du 26 décembre 2019 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action : « Grands défis ») ; avenant n°1 du 11 décembre 2020 ; (28/12/2034)
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 - Convention du 7 août 2020, État/Bpifrance, action « Accompagnement et transformation des filières » - volet « Plan Batteries ») (08/04/2032)
 
@@ -5405,7 +5240,6 @@ PIA 3
 - Action 05 : convention du 22 août 2023 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au Plan France 2030 (action « Accélération de la croissance [fonds propres] »), relative au volet « Fonds Deep Tech » ; avenant du 18 novembre 2025 ; projet d’avenant n° 2 ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 179 -->
 
 - Action 05 : convention du 8 décembre 2023 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance [fonds propres] »), relative au volet « Fonds national d’amorçage n° 3 » ; avenant du 18 novembre 2025 ;
 
@@ -5440,7 +5274,6 @@ PIA 3
 \4. Convention financière du 10 juillet 2024 entre l’Etat et l’Agence nationale de la recherche relative aux investissements d’avenir et au plan France 2030.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 <!-- tableau id=p180-t138 pages=180 -->
 - **Titre** : Annexe 6 : Table de correspondance des stratégies du PIA 4 à rattacher aux objectifs et leviers de France 2030
@@ -5467,7 +5300,6 @@ PIA 3
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 181 -->
 
 ### Annexe 7 : Bilan de la réponse à la crise sanitaire
 
@@ -5498,7 +5330,6 @@ Au total, près de 900 M€ pour la recherche et la production de traitements co
 -Le concours d’innovation i-Nov, dispositif phare du PIA, s’est adapté pour se mettre au service du monde médical. Dans le cadre du concours i-Nov 2020, une thématique « Santé – Situations d’urgences » a recueilli les solutions innovantes porteuses d’efficience pour les services de régulation médicale, les services d’urgences ainsi que les services de réanimation. Les projets qui ont été présentés portent sur le développement de tests de diagnostics ultra rapides, d’outils d’aide à la décision médicale ou encore de technologies innovantes permettant la réduction des délais d’attente aux urgences etc…). 8 projets ont été financés à hauteur de 7 M€.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 En outre, un AAP intitulé « Hybridation des formations de l’enseignement supérieur » a permis de répondre aux conséquences de la crise. Il s'est inscrit en réponse aux difficultés occasionnées par la prolongation des mesures sanitaires liées à la lutte contre la COVID 19 et ce, afin de développer de nouveaux modes d'enseignement à la fois en présentiel et en distanciel. La rapidité d’exécution de cet AAP a été essentielle pour déployer les premiers projets dès la rentrée universitaire 2020. 15 lauréats ont bénéficié d’une aide de 21,7 M€.
 
@@ -5529,18 +5360,15 @@ En revanche, elles ont un impact au niveau opérationnel (flux de l’opérateur
 Enfin, afin de tirer les enseignements de la crise et de renforcer l’intervention publique dans le domaine de la santé, France 2030 consacre 5,6 Md€ à cet objectif, avec notamment 1 stratégie d’accélération concernant les maladies infectieuses et émergentes et menaces NRBC à hauteur de 436 M€.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 183 -->
 
 ### Glossaire
 
 AAP : Appel à projets ADEME : Agence de l’environnement et de la maîtrise de l’énergie AE : Autorisation d’engagement AMI : Appel à manifestation d’intérêt ANAH : Agence nationale de l'habitat ANDRA : Agence nationale pour la gestion des déchets radioactifs) ANR : Agence nationale de la recherche ANRU : Agence nationale pour la rénovation urbaine ARI : Aide à la ré-industrialisation ASP : Agence de services et de paiement ATF : Accompagnement et transformation des filières C2i : Conseil interministériel de l’innovation CDC : Caisse des dépôts et consignations CGDD : Commissaire général au développement durable CEA : Commissariat à l’énergie atomique CIE : Culture de l’innovation et de l’entreprenariat CMI : Concours mondial d’innovation CNES : Centre national d'études spatiales CNRS : Centre national de la recherche scientifique COMEX : Comité exécutif des investissements d’avenir CP : Crédit de paiement CSTI : Culture scientifique et technique industrielle CSIA : Comité de surveillance des investissements d’avenir CVT : Consortium de Valorisation thématique DNC : Dotations non consommables DGA : Direction générale de l’armement DGAC : Direction générale de l’aviation civile DGE : Direction générale des entreprises DGRI : Direction générale pour la recherche et l’innovation DITP : Direction interministérielle de la transformation publique DNSH : Do not significant harm EQUIPEX : Equipements d’excellence ESR : Équipements structurants pour la recherche ESS : Economie sociale et solidaire ETI : Entreprise de taille intermédiaire ETP : Equivalent temps plein EUR : Écoles universitaires de recherche FABS : Fonds d’accélération Biotech Santé FAM : France Agrimer FEI : Fonds européen d’investissement FFR : Fonds de fonds de retournement FII : Fonds pour l’innovation et l’industrie FIS : Filières industrielles stratégiques FISO : Fonds d'innovation sociale FNA : Fonds national d’amorçage FNV : Fonds national de valorisation FOAK : First of a kind FRPME : fonds dit de renforcement des PME FRR : Facilité pour la reprise et la résilience FSN : Fonds national pour la société numérique FST : French Tech Souveraineté FTA : French Tech Accélération FTS : French Tech Seed
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
 GPI : Grand plan d’investissement GUR : Grandes universités de recherche IA : Intelligence artificielle IDEFI : Initiatives d’excellence en formations innovantes IDEX : Initiatives d’excellence IEED : Institut d’excellence en énergies décarbonées (ITE : Instituts pour la transition écologique) IFPAI : Ingénierie de formations professionnelles d'offres d'accompagnement innovantes IF30 : Mission « Investir pour la France de 2030 » IHU : Institut hospitalo-universitaire INBS : Infrastructures nationales en biologie et santé INEE : Innovation numérique pour l’excellence éducative INRA : Institut national de la recherche agronomique IRT : Instituts de recherche technologique ISITE : Initiatives Science – Innovation – Territoires – Économie JORF : Journal officiel de la République française LABEX : Laboratoires d’excellence LFI : Loi de finances initiale LFR : Loi de finances rectificative MC2 : Multicap croissance MC3 : Multicap croissance n°2 MEN : Ministère de l’Education Nationale MESRI: Ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation MOOC : massive open online course – solutions numériques pour l’orientation des études supérieures MOPGA : Make our planet great again NCU : Nouveaux cursus à l’université OAT TEC 10 : Obligations assimilables du Trésor Taux de l’échéance constante à 10 ans ONERA : Office national d'études et de recherches aérospatiales ( OSEO : devenu Bpifrance P3A : Projets agricoles et agroalimentaires d’avenir PCA : Prêts croissance automobile PFMI : Plates-formes mutualisées d’innovation PFPE : Partenariats pour l’emploi et la formation PI : Propriété intellectuelle PIA : Programme d’Investissements d’Avenir PIAVE :  Projets industriels d’avenir PIPC :  Prêts à l’industrialisation des projets issus des pôles de compétitivité PIOM : Plan innovation Outre-mer PME : Petites et moyennes entreprises PMFI : Plates-formes mutualisées d’innovation PNRR : Plan national de relance et de résilience PNTHD : Plan national très haut débit PPR : Programmes prioritaires de recherche PRI : Partenariats régionaux d'innovation PSIM : Programme de soutien à l’innovation majeure PSPC : Projets structurants pour la compétitivité PTI : Projets territoriaux pour la transition énergétique R&D : Recherche et développement RJH : Réacteur « Jules Horowitz » ROI : retours sur investissement SAS : Société par actions simplifiée SATT : Sociétés d’accélération du transfert de technologies SGPI : Secrétariat général pour l’investissement SPI : Sociétés de projets industriels SUR : Sociétés universitaires de recherche TIGA : Territoires d’innovation de grande ambition
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 185 -->
 
 TIP : Territoires d’innovation pédagogique TMD : Transport et mobilité durables VDD : Ville de demain VDS : Ville durable et solidaire VTF : Véhicules du futur

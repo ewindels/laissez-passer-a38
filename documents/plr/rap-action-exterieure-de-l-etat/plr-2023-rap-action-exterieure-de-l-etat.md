@@ -147,7 +147,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Action extérieure de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -186,7 +185,6 @@ Dans un contexte international instable, marqué notamment par la poursuite de l
 - un renforcement des moyens de fonctionnement des postes, afin de leur permettre de faire face aux effets de l’inflation monde. Le ministère a par ailleurs débuté un travail de déconcentration et de simplification de la gestion budgétaire à l’étranger ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 - la création de la délégation à la solidarité et à l’engagement afin de renforcer l’action sociale du ministère au service de ses agent.
 
@@ -207,7 +205,6 @@ Le projet du registre de l’état civil électronique, dont le déploiement per
 Sous l’autorité du Directeur général de la Mondialisation, le programme 185 porte les crédits destinés à mettre en œuvre la politique d’influence de la France, politique qui couvre aussi bien l’enseignement français à l’étranger que la coopération et/ou la diffusion culturelles, linguistiques, universitaires et scientifiques ou encore les activités liées à la diplomatie et à l’attractivité économiques. Mobilisés très majoritairement (à hauteur d’environ ¾ des crédits hors titre 2) par les trois opérateurs que sont l’Agence pour l’enseignement français à l’étranger (AEFE), l’Institut français et Campus France, les crédits relevant du programme 185 sont également déployés au sein d’un réseau culturel et de coopération fort de 142 services de coopération et d’action culturelle (SCAC) et services pour la science et la technologie (SST), 119 établissements à autonomie financière (dont 97 Instituts français pluridisciplinaires ou à compétences spécifiques et 22 Instituts français de recherche à l’étranger) et 829 Alliances françaises Alliances dont 381 conventionnées ou ayant bénéficié d’un soutien du Ministère.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 Les performances de ce réseau ont permis de maintenir un niveau d’activité compatible avec les missions d’influence qui lui sont confiées, en particulier grâce à un autofinancement de 76 %.
 
@@ -256,7 +253,6 @@ Sous-indicateur 4. : données communiquées par le service central d'état civil
 Sous-indicateur 5. : données extraites de l'application réseau mondial (RMV)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 Méthode de calcul :
 
@@ -279,7 +275,6 @@ Visas :
 Le délai moyen de délivrance des visas de court séjour correspond à la moyenne des délais de délivrance des visas de court séjour qui ne nécessitent pas de consultation préalable (administration centrale, ministère de l’intérieur ou partenaires Schengen) établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande et la date d’édition de la vignette visa. Les délais de traitement des demandes de visas qui aboutissent à un refus ne sont pas pris en compte dans cette moyenne ; en effet, à ce jour, aucun outil ne permet de mesurer le délai écoulé entre le dépôt d’une demande de visa et la notification de refus au demandeur.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -318,7 +313,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -366,7 +360,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -430,14 +423,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 17 -->
 
 # PROGRAMME 105 : Action de la France en Europe et dans le monde
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -462,7 +453,6 @@ Le ministère a renforcé les moyens de la direction de la communication et de l
 Le MEAE a maintenu son fort engagement dans les questions stratégiques et de sécurité, notamment à travers notre positionnement au sein de l’Alliance atlantique, notre participation à l’Europe de la défense, l’accompagnement politico-diplomatique de nos opérations militaires extérieures, la lutte contre la prolifération des armes de destruction massive, la maîtrise des armements, la sécurité des activités dans l’espace, la lutte contre le terrorisme et la criminalité organisée, ainsi que la lutte contre les drogues et les conduites addictives. La direction de la coopération de sécurité et de défense (DCSD) a poursuivi le renforcement de son réseau d’écoles nationales à vocation régionale (ENVR) et la diversification de ses partenariats et de ses actions de coopération.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 Enfin, des efforts importants ont été déployés pour les opérations d’évacuation qui ont permis le rapatriement de nos ressortissants au Soudan, au Burkina Faso, au Niger, en Israël et à Gaza.
 
@@ -481,7 +471,6 @@ En 2023, le MEAE a ainsi accéléré la déclinaison sur le terrain de sa strat�
 2023 a été l’année du retour complet à la normale, s’agissant de l’activité des postes diplomatiques et consulaires. Les ambassades et les consulats ont également connu une année caractérisée par la poursuite ou le surgissement de conflits, tensions ou crises, avec des répercussions sur le plan budgétaire : outre la guerre en Ukraine, les crises au Mali et au Soudan survenues en 2022 et dont les effets se sont poursuivis, notre réseau a connu des crises au Niger, au Burkina Faso ainsi qu’en Israël et dans les Territoires palestiniens.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 S’agissant des déplacements, et après une année 2022 marquée par une hausse de la consommation consécutive à la réouverture des frontières, le rythme a suivi celui des tensions ou crises, avec des répercussions immédiates sur les missions des services et dans les postes diplomatiques et consulaires, parfois nécessairement organisées en urgence. Le ministère prend cependant soin de ne programmer, pour la maîtrise des dépenses mais aussi par souci de sobriété énergétique, que les missions strictement nécessaires. Les défis qu’ont constituées en 2023 la guerre en Ukraine, l’inflation mondiale et de multiples crises aux conséquences régionales et internationales ont impacté l’exécution du programme 105. Le renforcement en 2023 des moyens du programme est venu en soutien d’une diplomatie influente, efficace et réactive.
 
@@ -510,7 +499,6 @@ S’agissant des déplacements, et après une année 2022 marquée par une hauss
 ##### INDICATEUR 3.3 : Efficience de la fonction achat
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -553,7 +541,6 @@ Le conflit à Gaza consécutif aux attaques du 7 octobre 2023 a modifié en part
 Le Ministère a mobilisé les acteurs locaux, régionaux et internationaux sur le volet sécuritaire du dossier libyen, la préservation des acquis démocratiques et les réformes économiques en Tunisie, le règlement de la question du
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 Sahara occidental, la mise en œuvre de la résolution 2254 appelant au cessez-le-feu en Syrie, la relance d’un processus politique au Yémen. Les multiples crises sur le dossier iranien ont conduit à une coordination étroite avec nos partenaires régionaux, européens et en P3 (États-Unis, Royaume-Uni, France) et un effort particulier a été mené pour la libération de ressortissants français. La mobilisation en faveur d’une sortie de la crise politique au Liban a été poursuivie et en juin 2023 Jean-Yves Le Drian a été nommé Représentant Personnel du Président de la République pour le Liban. La relation bilatérale franco-irakienne a franchi un nouveau cap par la signature d’un traité de partenariat stratégique à Paris. La dynamique de renforcement de la relation bilatérale avec les États du Golfe et avec l’organisation du Conseil de coopération du Golfe (CCEAG) a été poursuivie dans les domaines politique, économique, commercial, de coopération et d’influence.
 
@@ -572,7 +559,6 @@ La France a suivi une position de dialogue avec l’ensemble des forces politiqu
 Asie et Océanie La visite du Président de la République en Chine au mois d’avril a initié la reprise des échanges franco-chinois, avec la visite du Premier ministre chinois en juin et la tenue des trois dialogues de haut niveau qui structurent la relation : dialogue économique et financier, dialogue stratégique, dialogue sur les échanges humains. À l’occasion de la visite du Premier ministre indien en tant qu’invité d’honneur du 14 juillet, le partenariat stratégique avec l’Inde a été renforcé et inscrit dans la durée avec l’adoption d’une feuille de route de 25 ans. Le partenariat d’exception avec le Japon va s’appuyer sur une nouvelle dynamique à la suite de l’adoption d’une nouvelle feuille de route bilatérale.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 En cohérence avec notre stratégie Indopacifique, le Président de la République a effectué deux visites au Sri Lanka et au Bangladesh, lançant une dynamique nouvelle avec ces deux pays, ainsi qu’une tournée au Vanuatu et en Papouasie-Nouvelle-Guinée, réaffirmant l’ambition française dans le Pacifique. La visite de la Ministre de l’Europe et des Affaires étrangères en Australie et l’adoption d’une feuille de route à cette occasion ont permis de tourner définitivement la page d’AUKUS. Le Ministère a continué de renforcer la relation avec la Corée (deux visites du Président coréen en France), la Mongolie (visites présidentielles croisées) et l’ASEAN (partenariat de développement, fonds dédié auprès de l’organisation) ainsi que ses États-membres (partenariat stratégique avec l’Indonésie, relance de la relation franco-vietnamienne, lancement de consultations bilatérales annuelles avec les Philippines, visites du Roi du Cambodge et du Sultan du Brunei).
 
@@ -589,7 +575,6 @@ AXE 2 : LES QUESTIONS STRATÉGIQUES ET DE SÉCURITÉ
 Efforts portés par la Direction des Affaires Stratégiques, de Sécurité et du Désarment (ASD) Dans le domaine des armes de destructions massives, la France a joué un rôle particulièrement actif dans le nouveau cycle d’examen du Traité de Non-Prolifération nucléaire (TNP) en assurant la promotion d’une vision réaliste et progressive du désarmement nucléaire, en faisant des propositions en matière de renforcement de la transparence et en défendant la fermeté sur les risques posés au TNP par le traité d’interdiction des armes nucléaires. Elle est restée très mobilisée sur la crise iranienne dans ses dimensions nucléaire, balistique, régionale et, avec ses partenaires européens et du G7+, sur la stricte mise en œuvre de l’action internationale contre la prolifération et le détournement des sanctions par la Corée du Nord. L’accent a été mis sur la lutte contre la prolifération des missiles balistiques, la dimension nucléaire de l’OTAN, la maîtrise des armements et la promotion de normes de comportement responsable dans l’espace. La France a poursuivi ses efforts en soutien à l’Organisation sur l’interdiction des armes chimiques et en faveur de la lutte contre la réémergence d’emploi des armes chimiques ; elle a promu plusieurs initiatives lors des premiers travaux du groupe de travail sur le renforcement de la Convention sur l’interdiction des armes biologiques, en tant que vice-présidente. Dans le domaine conventionnel, la France a soutenu le renouvellement et le renforcement du mandat du groupe d’expert gouvernemental sur les systèmes d’armes létaux autonomes en ralliant la majorité des délégations à la double approche qu’elle promeut d’interdiction des systèmes contraires au droit international humanitaire et de régulation des autres systèmes pour garantir le respect de ce droit. De manière transverse, la France a œuvré, aux côtés de ses partenaires, à la préservation des cadres existants dans le domaine du désarmement, de la maîtrise des armements et de la non-prolifération et à la lutte contre la stratégie d’obstruction et de désinformation de la Russie.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 Dans le domaine cyber, la France a joué un rôle moteur dans l’établissement d’une Réserve Cyber européenne, dans le cadre du Règlement UE sur la cyber-solidarité et dans le lancement des activités du Centre de capacités cyber des Balkans occidentaux porté par la France et la Slovénie. Elle a poursuivi sa contribution active à la mise en place en place d’un Programme d’action cyber à l’horizon 2026, ainsi qu’à la finalisation d’une Convention de lutte contre la cybercriminalité.
 
@@ -602,7 +587,6 @@ Efforts portés par la Direction de la coopération de sécurité et de défense
 En Afrique du Nord et au Moyen-Orient, dans un contexte régional complexe, la relation de coopération de sécurité et de défense est restée stable et satisfaisante avec l’ensemble de nos partenaires. Une attention particulière est apportée à la situation en Tunisie, notamment dans le domaine de la sécurité intérieure, pour tenir compte de l’évolution du régime vers un caractère plus autoritaire. La DCSD a mené une politique de consolidation de ses points d’appui (Émirats arabes unis, Jordanie, Liban) par la création de deux nouveaux postes de coopérants en Jordanie et l’accompagnement de la montée en puissance du Centre de réception des alertes et de coordination des secours en mer (JRCC) au Liban. Concernant la dynamique de coopération de défense avec les pays du Golfe - la promotion du modèle français de maintien de l’ordre s’est poursuivie avec notamment l’ouverture d’un poste de coopérant au Koweït. En Amérique latine et aux Caraïbes, la France a contribué au renforcement des capacités des États dans la lutte contre les trafics de stupéfiants en soutenant l’élargissement du projet emblématique d’appui à la lutte contre la criminalité organisée en région Caraïbe au Panama et au Costa Rica, ainsi qu’à la lutte contre les trafics d’armes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 En Europe de l’Est et dans le Caucase du Sud, une action de coopération en matière de protection civile en appui de l’Ukraine a été initiée et la coopération de défense et de sécurité dans les Balkans occidentaux a été renforcée par le développement de l’école régionale cyber C3BO à Podgorica au Monténégro ; et élargie avec l’intégration de la Moldavie au programme EVOFINDER (système de comparaison balistique semi-automatique). Une attention particulière a été portée aux actions aux bénéfices des pays membres de l’Organisation Internationale de la Francophonie (Albanie, Arménie, Macédoine du Nord, Moldavie) ainsi qu’aux membres associés (Kosovo, Serbie) et dans une moindre mesure aux observateurs (Bosnie-Herzégovine, Monténégro, Lettonie, Lituanie et Estonie). Des postes de coopérants ont été créés en Arménie, afin d’apporter un soutien français face à l’agression de l’Azerbaïdjan et accompagner la transformation des forces armées vers le modèle occidental ; et en Moldavie, afin d’accompagner la montée en puissance des carabiniers vers le modèle français de la gendarmerie nationale.
 
@@ -621,7 +605,6 @@ La formation des cadres à l’étranger est le principal mode d’action de la 
 Suite à l’adoption de la R1325 (2000) de l’ONU « Femmes, paix, sécurité », la France se veut exemplaire et a adopté plusieurs plans nationaux d’action successifs afin de prendre en compte de façon systématique les enjeux d’égalité entre les femmes et les hommes dans l’ensemble de son action extérieure en matière de paix et de sécurité. Le troisième Plan national d’action (PNA) Femmes-paix-sécurité de la France pour la période 2021-2025 a ainsi été adopté à l’occasion du Forum Génération Égalité de juillet 2021. Dans l’action de la DCSD, cela s’est traduit en 2023 par : i) la thématique Femmes paix sécurité comme composante pleine et entière du portefeuille d’une rédactrice de la sous-direction des Question Multilatérales et Sectorielles ; ii) la priorité donnée aux candidatures féminines lors de la 6e Formation des Formateurs ONU ; iii) la contribution à la réalisation et à l’adaptation du cours de conseiller / conseillère militaire « genre » (CMG) en Opération de Maintien de la Paix (OMP). Trente auditeurs issus de 20 pays ont été invités à participer à la 6e Formation des Formateurs ONU (2023), et 9 femmes étaient présentes. L’équipe d’instruction de la 7e Formation des Formateurs ONU d’avril 2024 sera pour la première fois dirigée par une directrice de formation.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -660,7 +643,6 @@ Avec 26,5 millions de consultations des pages « Conseils aux Voyageurs », l’
 En 2023, le MEAE a obtenu, suite à un audit par la société AFNOR, le renouvellement de la certification ISO 9001 pour les procédures liées aux fiches conseils aux voyageurs. La rigueur du processus d’élaboration et d’actualisation des fiches conseils aux voyageurs constitue un élément déterminant pour les usagers, entreprises et opérateurs de voyage et permet de leur fournir des informations vérifiées et actualisées en fonction des évènements ou modifications de réglementation. Pour accroître la visibilité des fiches conseils aux voyageurs, dont la qualité est reconnue et appréciée des usagers, le CDCS bénéficie de partenariats de communication ciblés avec des guides touristiques.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 ###### Sous-indicateur 1.2.2 « Ratio personnes localisées / personnes signalées »
 
@@ -683,7 +665,6 @@ En 2023, quatre crises ont nécessité l’activation d’une réponse télépho
 Le temps d’attente moyen pondéré pour l’année 2023 est de 2 minutes et 26 secondes, établi selon la formule suivante : (10sx0.016 + 7sx0.029 + 74sx0.46 + 227sx0.49) / (0.016 + 0.029 + 0.46 + 0.49) = 146 secondes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Promouvoir le multilatéralisme et agir pour une Europe souveraine, unie, démocratique
 
@@ -721,7 +702,6 @@ En 2023, les principales négociations concernant les enjeux globaux ont été t
 Au sein du Conseil de sécurité des Nations Unies, les principales discussions, objets de nombreuses réunions publiques et consultations fermées, ont porté sur la poursuite de la guerre en Ukraine (résolution du 23 février 2023) et le conflit israélo-palestinien (7 votes et 2 résolutions du Conseil de sécurité, 2 résolutions de l’Assemblée générale). Les 12 opérations de maintien de la paix existantes ont été suivies lors de réunions et consultations régulières et le mandat de 10 d’entre elles ont été renégociés et renouvelés pour 1 an ou 6 mois, dont pour la dernière fois celui de la MINUSMA, close depuis le 31 décembre 2023 (liquidation en cours). La France était chargée, en tant que plume, de la coordination de ce suivi pour la MINUSCA, MINUSMA et MONUSCO.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 AXE 2 : LES PRINCIPALES RÉFORMES APPORTÉES AU FONCTIONNEMENT ET À L’ARCHITECTURE DES ORGANISATIONS INTERNATIONALES
 
@@ -740,7 +720,6 @@ L’année 2023 a connu la fermeture de la MINUSMA pour le 31 décembre 2023. Se
 Sous-indicateur 2.1.2. « Effectifs totaux des fonctionnaires internationaux français et comparaison avec autres effectifs » La France, avec 181 cadres, se situe en troisième position derrière les États-Unis (534) et la Chine (228). Elle est suivie par l’Allemagne (147), le Royaume-Uni (126), l’Espagne (119), le Canada (116) et l’Italie (104).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -779,7 +758,6 @@ L’année 2023 a été marquée par une intense activité franco-allemande, fai
 Le dialogue avec l’Italie a été dense, s’appuyant sur des consultations très régulières, à niveau ministériel et infra-ministériel, dans tous les champs de mise en œuvre du Traité du Quirinal, ainsi que sur le premier Comité de
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 Coopération frontalière. Ces échanges se déclinent au niveau technique et le MEAE entretient un dialogue constant avec l’Italie sur les sujets de politique étrangère, à tous les niveaux.
 
@@ -816,7 +794,6 @@ Source des données : Direction des Nations Unies, des organisations internation
 Mode de calcul : l’ensemble des contributions obligatoires versées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -865,7 +842,6 @@ Le ratio reste stable en 2023 à 14,9 m²/poste de travail. La prévision à la 
 Ce ratio qui prend en compte les budgets alloués pour les travaux d’entretien courant et de maintenance en France et dans l’ensemble des postes à l’étranger est en hausse par rapport à 2022 et par rapport à la cible 2023. Ce résultat s’explique principalement par l’accroissement des dépenses à l’étranger ; concernant la centrale, la surconsommation observée (+14 % par rapport à la dotation LFI 2023) est due essentiellement à un avenant au marché multitechniques-multiservices qui a introduit des prestations forfaitaires complémentaires.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ###### 3.1.3 Ratio Entretien lourd / SUB
 
@@ -907,7 +883,6 @@ En ce qui concerne les projets immobiliers, la date d’initialisation d’un pr
 L’unique application répondant aux critères est l’application SAPHIR (Système d’Archivage Pour l’Histoire, l’Information et la Recherche) qui a pour but de mettre en œuvre un système d’archivage électronique et permet de répondre aux besoins de conservation au format électronique et sur le long terme de la totalité de la production dématérialisée du MEAE. Plusieurs évolutions de l’application SAPHIR sont encore à venir pour renforcer la maintenance en condition opérationnelle et le maintien en condition de sécurité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 Le taux d’écart budgétaire réalisé est en hausse par rapport à la cible 2023 avec un coût révisé à 11 M€ en AE. Le taux d’écart calendaire est très proche de la cible 2023 avec un taux de 118 %. Le passage en maintien en condition opérationnelle est prévu pour février 2024, mettant fin à la phase projet.
 
@@ -954,7 +929,6 @@ Quelques actions mises en place par la MDA permettent d’atteindre ce résultat
 - Une méthode d’analyse financière revue qui prend davantage en compte l’estimatif financier puisque les volumes sont prévus en cohérence avec le niveau envisagé de dépenses. À partir de 2024, des marchés – issus des différents plans d’action par directions – viendront compléter l’offre ministérielle. Ces nouveaux supports devraient permettre de dégager des pistes d’économie supplémentaires.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 ## Présentation des crédits
 
@@ -1009,7 +983,6 @@ Quelques actions mises en place par la MDA permettent d’atteindre ce résultat
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1056,7 +1029,6 @@ Quelques actions mises en place par la MDA permettent d’atteindre ce résultat
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t223 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1099,7 +1071,6 @@ Quelques actions mises en place par la MDA permettent d’atteindre ce résultat
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1143,7 +1114,6 @@ Quelques actions mises en place par la MDA permettent d’atteindre ce résultat
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -1193,7 +1163,6 @@ Quelques actions mises en place par la MDA permettent d’atteindre ce résultat
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1213,7 +1182,6 @@ Quelques actions mises en place par la MDA permettent d’atteindre ce résultat
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 ## Justification au premier euro
 
@@ -1258,7 +1226,6 @@ Quelques actions mises en place par la MDA permettent d’atteindre ce résultat
 Aucun amendement au PLF 2023 n’est venu modifier les crédits du programme 105.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1301,7 +1268,6 @@ Le programme a fait l’objet de décrets de transfert pour un montant net de 6,
 - Un transfert en provenance du Ministère de la transition énergétique (programme 174 « Énergie, climat et après-mines », 1 M€) pour le Nouveau pacte financier mondial.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 - Transferts sortants pour un total de 7,14 M€ en AE et CP :
 
@@ -1348,7 +1314,6 @@ Le programme 105 ne comporte aucun fonds de concours ou dispositif d’attributi
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t153 pages=44 -->
 - **Titre** : Le programme 105 a bénéficié d’ouverture de crédits au titre des attributions de produits, soit 15 893 833,42 € en AE et en CP, se décomposant de la manière suivante :
@@ -1390,7 +1355,6 @@ Un surgel de 13,1 M€ en AE et 13,08 M€ en CP a eu lieu en mai 2023. 23,6 M�
 55 M€ en AE et 65 M€ en CP ont été annulés par la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1438,7 +1402,6 @@ Par catégorie, l’exécution 2023 par rapport au plafond LFI s’établit comm
 - catégorie G5 : la consommation se situe à 4 832 ETPT, soit 96,9 % du plafond d’emplois pour cette catégorie ; La consommation du programme 105 s’établit au total à 8 186 ETPT pour une dotation de 8 122 ETPT en loi de finances initiale.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t165 pages=46 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1490,7 +1453,6 @@ Le schéma d’emplois de 107 ETP s’est traduit par des recrutements qui se so
 Les résultats présentés ci-dessus constituent le solde des mesures prises à l’étranger : le MEAE mène une gestion dynamique de son réseau afin de préserver son adaptation aux enjeux auxquels la diplomatie française est confrontée, dans le domaine politique, comme dans le domaine consulaire, celui de la sécurité, de la coopération militaire et de la coopération et l’action culturelle.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 ##### Consommation des ETP par corps
 
@@ -1536,7 +1498,6 @@ AMB/ambassadeur de France, MP/ministre plénipotentiaire, EF/emploi fonctionnel,
 Il n’est pas possible de répartir de façon prévisionnelle les personnels relevant de la catégorie G3 « CDD et volontaires internationaux » et ceux de la catégorie G4 « militaires » entre administration centrale et services à l’étranger. Ils sont donc inscrits par défaut dans la rubrique « autres » en LFI. À titre indicatif, sur le périmètre ministériel, la catégorie G3 s’élève à 1 830 ETP à l’étranger et à 875 ETP en administration centrale. La catégorie G4 compte 597 ETP à l’étranger et 53 ETP en administration centrale. Le programme 105 comporte 18,2 % d’agents contractuels (hors agents de droit local) exerçant majoritairement leurs fonctions dans des métiers pour lesquels il n’existe pas de filière organisée au sein de la fonction publique.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1587,7 +1548,6 @@ Au 31 décembre 2023, le MEAE accueillait 87 apprentis sur le programme 105 pour
 Le montant de la contribution employeur au compte d’affectation spéciale « Pensions » a été de 91,1 M€ pour les personnels civils (calculé sur la base d’un taux de 74.6 %) et de 28,5 M€ pour les personnels militaires (calculé sur la base d’un taux de 126.07 %). Le montant des allocations de retour à l’emploi versées en 2023 s’élève à 1,8 M€ pour 86 bénéficiaires.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1635,7 +1595,6 @@ Le montant des mesures catégorielles s’élève à +5,16 M€. Les mesures gé
 - 3,17 M€ au titre de l’impact de la revalorisation au 1er juillet 2023 du point d’indice sur les rémunérations. Le glissement vieillesse technicité (GVT) solde est évalué à hauteur de +4,50 M€ soit 0,75 % de la masse salariale. Il se décompose entre le GVT positif (effet de carrière) exécuté à +6,33 M€ (soit 1,06 % de la masse salariale hors CAS « Pensions »), compte tenu de l’évolution indiciaire des agents et des mesures de fidélisation pour les agents de droit local et le GVT négatif (effet de noria) exécuté à hauteur de –1,83 M€ (soit -0,30 % de la masse salariale hors Cas Pensions.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 La ligne « Rebasage de dépenses au profil atypique - hors GIPA » correspond au rebasage de +1,05 M€ au titre du compte épargne-temps.
 
@@ -1689,7 +1648,6 @@ Pour les catégories LOLF G3 (CDD et volontaires internationaux), les coûts moy
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 En 2023, le montant exécuté des mesures catégorielles est de +5,2 M€ sur le programme 105, et a permis de financer les principales mesures suivantes :
 
@@ -1725,7 +1683,6 @@ Le coût de ces mesures s’élève à +10 M€ sur le périmètre ministériel,
 Les dépenses de restauration concernent la participation du ministère au coût des repas pris par ses agents dans les restaurants administratifs du ministère à Paris et Nantes ainsi que dans les restaurants inter-administratifs ou d’entreprise pour les agents travaillant sur des sites extérieurs en régions parisienne et nantaise. Ces dépenses impliquent également le coût d’une assistance à maîtrise d’ouvrage pour le suivi du marché de restauration à Paris ainsi que le renouvellement éventuel de matériels de cuisine pour les restaurants du MEAE.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, le montant des dépenses de restauration a été maintenu à un niveau élevé en lien avec les fortes augmentations du coût des denrées alimentaires, des frais fixes des restaurants en lien avec l’inflation actuelle et des contraintes qui pèsent sur les prestataires. En raison de la fermeture du restaurant du Quai d’Orsay en 2023, des coûts supplémentaires se sont rajoutés afin de maintenir une offre de restauration pour les agents concernés (mise en place d’une proposition de restauration sur place de 5 frigos connectés et augmentation du nombre de places réservées dans le restaurant extérieur au MEAE de l’AURI) entraînant un maintien du niveau du budget consacré à la restauration. Les dépenses de logement concernent principalement les conventions de réservation pluriannuelles passées avec des bailleurs sociaux, et dans une moindre mesure, le paiement de loyers d’inoccupation et de l’hébergement d’urgence. Le niveau de la dépense s’est maintenu à un niveau d’environ 2 M€, après l’effort exceptionnel de 2022 qui avait permis d’atteindre un montant de 5 M€ afin de consolider le parc de logements sociaux pour les trois années à venir.
 
@@ -1736,7 +1693,6 @@ Concernant la mutuelle, la convention de référencement sur la période 2017-20
 Par ailleurs, des associations bénéficient de subventions (ADOS – Association Des Œuvres Sociales du ministère des Affaires étrangères, AFCA – Association Française des Conjoints d’Agents, AACS – Association Artistique Culturelle et Sportive à Paris, ASCAEN – Association Sportive et Culturelle des Affaires Étrangères à Nantes, AAEMAE – Association Amicale d’Entraide des Affaires étrangères, ARAMAEN – Association des Retraités et Anciens du MEAE à Nantes, AREMAE - Association des Retraités du MAE à Paris). Ces associations proposent des activités artistiques, culturelles et sportives ou mènent des actions sociales au bénéfice du personnel, des retraités, des ADL et de leur famille. La dotation « prévention / secours » concerne les frais médicaux (analyses, consultations) liés aux visites de départ en poste et le fonctionnement du service de la médecine de prévention. Elle inclut aussi la prise en charge d’éventuels frais médicaux exceptionnels d’agents de droit local (ADL), ainsi que les frais médicaux de ces agents dans 12 pays dans lesquels le système de couverture santé est défaillant. Les « autres types de dépenses » concernent notamment les fêtes de Noël de Paris et de Nantes pour les enfants d’agents jusqu’à 12 ans révolus, le paiement des consultants spécialisés (psychologue, notaire, avocat...) mis à disposition des agents par le service social à Paris et à Nantes ainsi que l’adhésion du ministère au CINDEX, organisme permettant aux conjoints d’agents de bénéficier de certains avantages lorsqu’ils suivent leur conjoint en poste à l’étranger.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 ### Dépenses pluriannuelles
 
@@ -1779,14 +1735,12 @@ Après une version pilote déployée en mai 2019, la suite de l’année a été
 Il reste encore des pans fonctionnels non aboutis, en cours de priorisation, qui devront faire l’objet d’un arbitrage afin de déterminer les conditions d’atterrissage du projet. La grande complexité technique du projet à laquelle s’est ajoutée la crise sanitaire, a conduit à repousser à 7 ans (au lieu de 6 ans en 2020), la durée totale du projet, afin notamment de terminer les pilotes de versement automatiques et de mettre en œuvre le stockage sur bande.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 Le projet s'inscrit dans le « cadre stratégique commun de modernisation des archives » de la circulaire du Premier ministre N°5815/SG du 7 octobre 2015.
 
 Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont difficilement chiffrables étant donné qu'il est question d'une valeur non destructive ; le projet ne permet pas d'engendrer des gains, mais de se prémunir d'une perte.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t171 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1820,7 +1774,6 @@ Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1872,7 +1825,6 @@ Consommation AE : 12,96 M€
 Le Centre de crise et de soutien (CDCS) veille à la sécurité des Français à l’étranger notamment en intervenant dans le cadre des crises survenant à l’étranger (crises sécuritaires, crises socio-politiques, attentats, risques naturels, climatiques, sanitaires, accidents collectifs, etc.) et en éditant les fiches « Conseils aux voyageurs » dont le processus d’élaboration est certifié ISO 9001.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 L’année 2023 a été marquée par une poursuite de l’augmentation des dépenses de fonctionnement du Centre de crise (3 M€ en 2022 contre 3,7 M€ en CP en 2023) notamment en matière :
 
@@ -1904,7 +1856,6 @@ Les opérations de retour des ex-otages du Mali et d’Iran (267 k€), les prem
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 L’année 2023 a vu une reprise d’activité des déplacements ministériels sur une année complète. Le rythme de déplacements traduit une situation caractérisée par la poursuite ou le surgissement de conflits, tensions ou crises, avec des répercussions immédiates sur les déplacements des cabinets ministériels, organisés à la dernière minute et composés d’importantes délégations.
 
@@ -1951,7 +1902,6 @@ Consommation AE : 6,68 M€
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 Les dépenses liées aux visites d’État (Royaume-Uni et Mongolie), aux visites officielles (Ouzbékistan, Kazakhstan, Ukraine, Irak, Vietnam, République populaire de Chine, Chili, Inde, Sultanat de Brunei, Cambodge, République Tchèque) et aux visites de travail (72), soit 85 visites au total, sont en hausse par rapport à l’année 2022 qui totalisait 63 visites.
 
@@ -1989,7 +1939,6 @@ La direction du protocole a organisé ou coorganisé une dizaine de manifestatio
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 La ligne acquisition d’information, de documentation et d’outils de veille couvre l’achat de titres de presse d’information générale et spécialisée, l’accès aux dépêches de presse anglo-saxonnes ainsi qu’à plusieurs bases de données, à la production de panoramas de presse ainsi que le paiement des droits de copie afférents. Les destinataires en sont les services d’administration centrale et les postes à l’étranger. Cette ligne comprend également les dépenses liées aux outils de veille et de prestations de veille stratégique externalisées. Cette ligne de dépense est stable par rapport à 2022, mais légèrement sous-exécutée en 2023, en raison de prestations prévues et finalement annulées. La consommation liée aux actions de communication événementielle a été conforme aux prévisions avec la remise du prix Simone Veil pour l’égalité femmes – hommes et l’organisation d’une exposition « Femmes engagées pour la liberté » le 8 mars ; l’organisation de la Conférence des ambassadeurs et le lancement du « Plan export », nouvelle stratégie de soutien au commerce extérieur, fin août ; la tenue des journées du Patrimoine mi-septembre et la remise du prix Politkovskaïa du courage journalistique en novembre. L’accompagnement du déploiement de la campagne de communication Marque France s’est traduit par des affichages sur les grilles des sites parisiens et nantais du ministère. La sous-consommation s’explique par l’annulation de certaines manifestations.
 
@@ -2023,7 +1972,6 @@ Consommation AE : 3,92 M€
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 Les subventions du centre d’analyse, de prévision et de stratégie (CAPS), versées à des think tanks œuvrant dans le domaine d’intervention du CAPS, ont représenté 0,42 M€ en 2023. Les principaux instituts soutenus ont été l’Institut français des relations internationales (0,18 M€), le Conseil européen des relations internationales ECFR (0,07 M€), la Fondation pour la recherche stratégique (0,05 M€) et l’Institut de relations internationales et stratégiques (0,05 M€). Par ailleurs, le CAPS a assuré la prise en charge de deux experts techniques internationaux placés auprès de think tanks à Washington via Expertise France, pour 0,43 M€ en AE et 0,26 M€ en CP. Les dépenses du programme d’invitation des personnalités d’avenir (PIPA) ont été consacrées principalement à la mise en œuvre du Programme d’invitation des personnalités d’avenir par l’établissement public Campus France (0,58 M€) et ont été conformes aux prévisions, ainsi qu’au développement d’une plateforme pour le développement d’un réseau professionnel à destination des anciens participants du programme (0,02 M€ en AE).
 
@@ -2055,7 +2003,6 @@ La consommation ne comprend pas la participation du MEAE à la commission mixte 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 La consommation liée aux invitations de journalistes étrangers a été conforme aux prévisions, avec l’invitation à Paris de 55 journalistes en 2023, issus du continent africain, du continent américain, de la zone Asie et du continent européen à l’occasion de la préparation du One Forest Summit, pour participer au salon Vivatech, pour la préparation du Sommet pour un nouveau pacte financier mondial, pour des programmes axés sur la lutte contre la désinformation, l’enseignement supérieur et la recherche, l’innovation industrielle et l’attractivité économique ou sur la thématique État de droit, ou encore à l’occasion de la coupe du monde de rugby et du Forum des Industries culturelles et créatives. Conformément à la convention actuellement en vigueur, les frais d’invitation sont réglés par appels de fonds quadrimestriels auprès de Campus France en février (30 %), mai (30 %) et octobre (40 %) sur la base du relevé des dépenses effectives.
 
@@ -2099,7 +2046,6 @@ Les montants de l’exécution 2023 reportés infra sont corrigés des principal
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -2130,7 +2076,6 @@ Le taux de consommation des contributions européennes sur crédits ouverts en L
 On observe par ailleurs en 2023 une sous-consommation des crédits alloués au financement du dispositif des Experts nationaux détachés (END) dans les instances européennes, via l’opérateur Expertise France. Des difficultés à identifier des candidats sur des postes nécessitant une expertise pointue se sont traduites par une sous-consommation en 2023.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution des autres dépenses est globalement conforme à la programmation initiale. La contribution volontaire au FEDEM, en augmentation par rapport à 2022, a été versée pour financer les activités de l’organisation, conformément au programme de travail adopté par ses organes exécutif, en faveur de la démocratie, de la liberté des médias et son travail pour la protection des défenseurs des droits de l’Homme vulnérables, en particulier dans les États du voisinage. Subventions cabinet du secrétaire d’État chargé des Affaires européennes
 
@@ -2172,7 +2117,6 @@ Les subventions attribuées par le cabinet au Affaires européennes à des assoc
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 La consommation des Contributions internationales payables en euros est supérieure de 13 M€ aux crédits votés pour les raisons suivantes :
 
@@ -2222,7 +2166,6 @@ Certaines contributions ont en revanche été inférieures au montant budgété 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 Le taux de consommation des contributions internationales payables en devises représente 98 % des crédits votés en LFI. La sous-consommation constatée en exécution par rapport aux crédits votés en LFI (5 M€) sur la ligne en devises est principalement imputable à :
 
@@ -2266,7 +2209,6 @@ Au-delà du retrait de la MINUSMA, l’écart entre la budgétisation des OMP en
 La quote-part de la France au budget des OMP demeure inchangée (5,2894 %) pour les 3 années 2022, 2023 et 2024. Par ailleurs, les contributions aux OMP étant couvertes par les ordres d’achats à terme, contractés auprès de l’Agence France Trésor dans le cadre de la budgétisation, le risque au change est neutralisé.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t113 pages=67 -->
 | Opération de maintien de la paix | LFI 2023 › AE = CP | Exécution 2023 › AE = CP |
@@ -2313,7 +2255,6 @@ La quote-part de la France au budget des OMP demeure inchangée (5,2894 %) pour 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t140 pages=68 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -2352,7 +2293,6 @@ En outre :
 - les dépenses IHEDN ont généré une économie de 100 k€ suite aux efforts de rationalisation des dépenses réalisés.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 Les missions d’expertise et de conseil consistent à envoyer des experts à l’étranger pour des missions d’évaluation des dispositifs de sécurité intérieure et de défense, de conseil de haut niveau, d’instruction des unités d’intervention et des formateurs des États partenaires. L’écart entre ressource LFI et l’exécution s’explique, par la réserve légale, le surgel et l’annulation de missions d’expertise en particulier au Maroc, en Tunisie, au Liban et en Libye (pour 460 k€) et pour le reste des postes (400 k€). L’aide logistique directe vise à acquérir puis à transférer aux partenaires des équipements permettant de renforcer les capacités de ces derniers dans des domaines présentant également un intérêt pour la sécurité de la France et de ses ressortissants. Ces matériels ont concerné le secteur de la défense (cyber, matériel de mobilité terrestre), de la sécurité intérieure (cyber, déminage, matériel de mobilité terrestre, matériel de maintien de l’ordre), et de la protection civile (véhicules de secours).
 
@@ -2396,7 +2336,6 @@ Les montants de l’exécution 2023 reportés infra sont corrigés des principal
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -2431,7 +2370,6 @@ La consommation 2023 se répartit comme suit :
 - 141 124 € de licence et prestations informatiques, qui étaient facturées directement par l’UGAP dans le cadre de l’ancienne convention. En 2023, compte tenu de la mise en œuvre d’un marché voyagiste conclu dans un contexte d’urgence impérieuse, le ministère a dû engager des coûts spécifiques de raccordements informatiques ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 - 84 944 € pour les autres prestations (taxi, péage, transport en commun…) contre 77 985 € l’an passé ;
 
@@ -2448,7 +2386,6 @@ Les dépenses prises en charge sur l’activité « Fonctionnement des services 
 Les centres de conférences ministériels : le CCM a ainsi accueilli 312 réunions pour un total de plus de 35 000 personnes accueillies. Le contexte international, l’attention portée au réseau diplomatique et aux dialogues avec les agents du ministère ont conduit le CCM à accueillir des évènements diplomatiques, des réunions urgentes, ainsi que des réunions de dialogue social durant toute l’année 2023 (exemples : les sessions bi-annuelles de l’Assemblée des Français de l’étranger (AFE) en mars et octobre, les élections législatives partielles en avril, les réunions plénières du Conseil national du Développement et de la solidarité internationale (CNDSI), la Conférence des ambassadeurs en août, les briefings diplomatiques JOP Paris 2024…). En raison de l’augmentation du prix des liaisons aérienne constatée depuis la crise sanitaire, la consommation de la valise diplomatique excède la dotation prévue en LFI. Cependant, la valise diplomatique bénéficie de rétablissements de crédits, à hauteur de 2,4 M€, du fait de prestations réalisées au titre d’autres ministères.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Ressources humaines
 
@@ -2498,7 +2435,6 @@ Comme chaque année, l’EDI a délégué des crédits à d’autres directions 
 - 40 k€ délégués à la DNUM ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 - 0,1 M € dont 40 k€ provenant de l’ADP ont été délégués au bureau des voyages et des missions (DAF/3/VEM) en complément de la dotation initiale des enveloppes attribuées à l’EDI ;
 
@@ -2535,7 +2471,6 @@ Concernant l’activité Accompagnement VI, contractuels et experts, la consomma
 - souscription LinkedIn proposant des solutions de recrutement et de développement d’une marque employeur à destination notamment des agents contractuels. Ont été engagés 128 341 € correspondant à la souscription déc. 2023/janv. 2026 ; une avance de 121 923 € a également été réglée, sur la base d’une convention d’avance, la facture n’ayant pu être émise avant la fin 2023 par l’UGAP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Immobilier en France
 
@@ -2563,7 +2498,6 @@ Pour Nantes, les fluctuations des tarifs de l’énergie et l’obligation de pr
 Une forte surconsommation (+1,3 M€ en AE et +0,9 M€ en CP, soit respectivement +143 % et +103 %), financée majoritairement par des attributions de produits, est constatée sur l’activité Décoration et patrimoine. Tant en poste qu’à l’étranger, ce sont 1,2 M€ en AE et 875 k€ en CP qui ont été consacrés à des opérations d’aménagement (ex : tapisserie de l’escalier et rideau de l’hôtel du ministre (100 k€), ambassades à Mascate (117 k€), Nouakchott (98 k€) etc.), afin de répondre aux besoins croissants liés à l’augmentation des crédits de travaux lourds en France et à l’étranger, ainsi qu’à une équipe d’architectes d’intérieurs étoffée. Aussi, le budget de cette activité a été consacré à la restauration d’œuvres et de mobiliers de la collection du ministère et des institutions déposantes, ainsi qu’à l’augmentation continue du mouvement des œuvres (rapatriements et prêts), afin de contribuer au rayonnant de la France à travers les collections d’œuvres d’art du ministère.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 En ce qui concerne les locations et charges en France, en raison, d’une part, de l’augmentation des effectifs du ministère et, d’autre part, du lancement fin 2024 d’importants travaux sur le site du Quai d’Orsay pour une durée prévisionnelle de 5 ans, le MEAE a pris à bail des locaux temporaires (un peu moins de 4 000 m²) afin d’y relocaliser une partie de ses effectifs franciliens pour un montant de 5,7 M€, engagé en fin d’exercice 2023. Sous réserve de la levée des clauses suspensives en 2024, cet engagement, effectué pour une durée ferme de 5 ans, explique la forte surconsommation en AE sur cette activité. L’année 2023 a également été celle du renouvellement du bail de la Valise Diplomatique à Châtillon, pour une durée de 3 ans (1,1 M€). Les autres dépenses correspondent à diverses taxes (1 M€) et aux charges de copropriété (site de l’Ilot Saint-Germain essentiellement pour un montant de 0,5 M€), ainsi qu’au loyer de la représentation permanente auprès de l’Unesco. Le loyer du bâtiment des archives de la Courneuve s’inscrit dans le cadre d’une opération de partenariat public/privé (engagement de 141,7 M€ passé fin 2008). Ce loyer est versé conformément à une autorisation d’occupation temporaire du domaine public qui aboutira au bout de 30 ans au transfert de la propriété à l’État. L’engagement passé fait l’objet de liquidations à hauteur de 5 M€ de CP environ chaque année, les charges sont revalorisées annuellement selon les termes de la convention avec la SCI qui gère le site.
 
@@ -2587,7 +2521,6 @@ Les dépenses de la ligne « Sécurité incendie en France » concernent essenti
 La sécurité passive permet le maintien en condition opérationnelle et la mise à niveau des dispositifs de sécurité des sites métropolitains. En 2023, seule une opération d’investissement a été initiée pour un montant de 635 k€. Celle-ci concerne la sécurisation des entrées et sorties du parking du site de Convention. Le reliquat de crédits dédiés aux investissements a été ventilé sur le fonctionnement pour procéder à des mises à niveau d’installation de sécurité des sites français du MEAE.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Numérique
 
@@ -2624,7 +2557,6 @@ Solutions d’impression : 0,55 M€ en AE et 0,60 M€ en CP ont été consacr�
 Télécommunications individuelles : Enfin, 3,60 M€ en AE et 4,88 M€ en CP ont été consacrés aux télécommuni-cations individuelles. Les consommations sont largement inférieures à la programmation initiale. Cette sous consommation s’explique par les mesures nouvelles liées à la migration vers la solution Dphone. Initialement la totalité de cette migration était prévue sur cette activité. Seuls les terminaux (2 341) ont ainsi été acquis sur cette activité pour un montant de 2,07 M€. En revanche, les cartes de chiffrement et licences nécessaires à la sécurisation de la flotte de smartphone sécurisés du ministère ont été acquises sur l’activité service de sécurité du SI. Il convient de noter que la consommation supérieure de CP par rapport aux AE sur cette activité s’explique par le paiement du matériel commandé en 2021 liée au regroupement les infrastructures des centraux téléphoniques autour de la vingtaine de centre régionaux d’assistance aux systèmes d’information et de communication (CRASIC). Au titre d’une mesure nouvelle il a été acquis, en 2023, 4 000 licences de téléphonie logicielle (0,37 M€) qui vont permettre aux agents d’être contactés directement sur leurs ordinateurs portables.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 ##### Services d’infrastructures
 
@@ -2649,7 +2581,6 @@ Il convient de rappeler qu’au titre des mesures nouvelles :
 Une forte sous-consommation est constatée sur cet axe par rapport aux prévisions (10,7 M€ en AE et 13,7 M€ en CP). En effet, cette sous-consommation s’explique notamment par des difficultés de recrutement de chefs de projets ou de sélection de prestataires en adéquation avec les attendus de la DNUM.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Services mutualisés
 
@@ -2682,7 +2613,6 @@ Une enveloppe globale de 10,6 M€ en AE et 9,98 M€ en CP était envisagée. A
 - les travaux de rénovation de la Représentation de la France auprès de l’OCDE rue O. Cruz à Paris, programmés à hauteur de 1,5 M€ en AE=CP, ont dû être repris et décalés dans le temps également, car les études ont engendré des travaux plus conséquents que prévu. Des mises en conformité incendie ou encore des faisabilités de création de surfaces complémentaires de bureaux n’ont pas été réalisées. La consommation au 31/12/2023 était de 450 k€ en AE=CP, consacrés au seul raccordement au chauffage urbain.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 S’agissant de l’entretien lourd, la programmation était de 5,5 M€ en AE et 4,2 M€ en CP, pour une consommation de l’ordre de 3,2 M€ en AE et 2,8 M€ en CP. Ces écarts de consommation s’expliquent par :
 
@@ -2711,7 +2641,6 @@ Sur l’axe « services bureautiques », 303,95 k€ ont été engagés et 596,5
 Enfin, l’axe « services applicatifs » concentre la majorité des dépenses d’investissement de la DNUM (2,34 M€ en AE et 2,75 M€ en CP). Environ 32 % des dépenses d’investissement sur cet axe concernent le projet TOP50 CROCUS (735 k€ en AE), et 27 % le projet TOP50 SAPHIR (630 k€ en AE). Notons par ailleurs que 15 % des dépenses concernent le projet PORHTAIL (345 k€ en AE) et 11 % le projet MODEPAC (260K).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t167 pages=80 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Réseau diplomatique
@@ -2749,7 +2678,6 @@ Les montants de l’exécution 2023 reportés infra sont corrigés des principal
 L’année 2023 a vu une reprise d’activité des postes sur une année complète. Elle a aussi été caractérisée par la poursuite ou le surgissement de conflits, tensions ou crises, avec des répercussions immédiates sur nos ambassades et leurs services, sur le plan budgétaire : outre la guerre en Ukraine, les crises au Mali et au Soudan survenues en 2022 et dont les effets se sont poursuivis, se sont ajoutés en particulier les crises au Niger, au Burkina Faso ainsi qu’en Israël et dans les Territoires palestiniens. Les ressources extra-budgétaires ont progressé, retrouvant un rythme d’avant crise sanitaire et témoignant du regain d’activité des postes qui s’est accéléré en 2023.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 DÉPENSES DE FONCTIONNEMENT Fonctionnement des ambassades Consommation en AE : 111,44 M€
 
@@ -2783,7 +2711,6 @@ Le recours au mécénat sous forme de fonds de concours 01-1-3-240 « contributi
 La ressource disponible des voyages et missions statutaires (LFI 2023) s’établit à 14 M€, pour une consommation totale de 13 007 775 € en AE et 12 986 943 € en CP pour la prise en charge des frais de voyages statutaires et de missions hors zone de compétence. Les crédits ont été consommés à hauteur de 93 % de l’enveloppe dédiée (contre seulement 88 % en 2022). La tarification des billets, tendanciellement à la hausse depuis la pandémie, constitue un point de vigilance, même si la stabilisation des prix semble se dessiner sur la durée désormais. Les voyages statutaires (congés, ruptures d’établissement, participation à un concours) représentent plus de 66 % de cette consommation. Les missions et appels par ordre en France représentent 22 % des dépenses et les missions hors circonscription environ 12 %. Le montant de la dépense statutaire sur cette ligne peut varier sensiblement d’une année sur l’autre, selon l’ampleur des mutations et la composition familiale des agents. La consommation 2023 de l’activité formation linguistique s’élève à 644 361 € en AE et en CP pour l’apprentissage de la langue du pays d’affectation par le personnel expatrié et le perfectionnement en français des agents de droit local, sur une enveloppe (LFI) de 750 000 € en AE et en CP. C’est une enveloppe nécessaire au maintien des compétences linguistiques, indispensables à l’activité des agents.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 La ligne gratification des stagiaires concerne les gratifications versées aux étudiants qui effectuent un stage de plus de deux mois dans une ambassade. La consommation en 2023 de 1 056 194 € en CP (1 075 282 € en AE) sur une dotation (LFI) fixée à 1,2 M€ illustre le besoin important des stagiaires dans le fonctionnement des ambassades, sans pour autant que l’enveloppe ait été entièrement consommée.
 
@@ -2808,7 +2735,6 @@ Consommation en AE : 44,74 M€
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 405 contrats de location à l’étranger (associés à leurs charges connexes) ont été pris en charge par le ministère en 2023, dont 63 baux supérieurs à 18 k€ nouveaux ou bien renouvelés.
 
@@ -2837,7 +2763,6 @@ Les principaux facteurs affectant la consommation de l’activité Voyages statu
 - la prise en charge du voyage d’affectation France/Poste pour l’agent et ses ayants droit : 2 710 026 € (13 % de la dépense totale de l’activité) contre 2 895 714 € (15 %) en 2022 soit une légère baisse de 185 688 €
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 (-9 %). L’importante anticipation des réservations a permis de maîtriser la hausse des tarifs aériens qui s’est poursuivie sur 2022 ;
 
@@ -2878,7 +2803,6 @@ La forte hausse de 11 % de 2022 à 2023 est liée :
 - à la systématisation de la mise en place de contrats de maintenance pour l’ensemble des dispositifs nouvellement installés ou rénovés, afin de garantir un maintien en condition opérationnelle et d’assurer une meilleure sécurité des sites ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 - au niveau de complexité croissant des matériels installés (vidéo-surveillance, détection d’intrusion, contrôle d’accès, …) ;
 
@@ -2909,7 +2833,6 @@ Au 31/12/2023, la consommation sur cette brique budgétaire était de 69,6 M€ 
 S’agissant des AE, ce léger écart dans la consommation des crédits est dû aux remontées de crédits des postes à l’étranger suite à la réception des travaux intervenue en fin de gestion. En effet, il s’agit des crédits sanctuarisés pour les aléas éventuels (entre 5 et 10 % du montant total d’une opération), qui n’ont pas été mobilisés.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 S’agissant des CP, la tenue tardive (avril 2023) du comité de programmation des investissements immobiliers (CPII), organe ministériel chargé de valider la programmation immobilière annuelle, a conduit à retarder le lancement de certaines grosses opérations, décalant à 2024 la consommation d’une partie des CP. Ainsi l’opération à Dakar de création de 8 logements de type studios et 9 logements pour les gendarmes, initialement prévue au premier trimestre, a été décalée au dernier trimestre 2023. Seuls 500 k€, sur les 800 k€ programmés, ont pu être consommés. Le décalage opérationnel, et de facto budgétaire, d’autres opérations s’expliquent par le rallongement du délai prévu pour les études préalables, décalant le lancement des travaux (ex : Lisbonne – Palais Dos Santos – restauration des façades intérieures et remplacement de certaines menuiseries : 362 k€ en AE et 127 k€ consommés sur les 3,3 M€ en AE et 1,3 M€ de CP prévus).
 
@@ -2946,7 +2869,6 @@ Aussi, le développement des énergies renouvelables est une solution pour sécu
 Les dépenses d’investissement pour la sécurité passive des postes sont relatives à la mise à niveau des dispositifs de sûreté en protection périmétrique, équipements et systèmes de sécurité passive ainsi qu’à l’accompagnement, pour leur volet sécuritaire, des opérations immobilières du MEAE. À partir de 2019 et jusqu’en 2020, des projets immobiliers structurants ont été imputés sur le CAS 723. Les dernières opérations imputées sur le CAS 723 ont été lancées en 2022. De ce fait, les opérations nouvelles sont prises en charge par le Programme 105. Le niveau d’engagement présente une forte croissance et est en dépassement, alors que, du fait de la pluri-annualité des opérations et des engagements juridiques, la consommation de CP reste plus faible.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 La forte consommation d’AE est liée à l’utilisation de 10 M€ positionnés sur tranche fonctionnelle les années précédentes et d’un abondement en fin d’année de 6,5 M€ en AE afin de démarrer des opérations lourdes de sécurisation des consulats généraux de France à Oran et Londres ainsi que de l’ambassade de France au Pakistan.
 
@@ -2976,7 +2898,6 @@ Comme pour la maintenance des installations de sécurité passive, l’extension
 En 2023, deux véhicules blindés ont été achetés par l’ambassade de France au Mali (411 k€), 1 minibus a été acquis à Haïti (113 k€) et un minibus a été commandé par l’ambassade de France en Irak (724 k€). Une commande de 5 véhicules blindés a par ailleurs été passée (1,33 M€), ceux-ci seront livrés en début d’année 2025.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3010,7 +2931,6 @@ En 2023, deux véhicules blindés ont été achetés par l’ambassade de France
 # PROGRAMME 185 : Diplomatie culturelle et d'influence
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3043,7 +2963,6 @@ Coordonné par l’AEFE, le réseau d’enseignement français à l’étranger 
 Le réseau de coopération et d’action culturelle a poursuivi ses actions afin de développer un enseignement francophone de qualité, en particulier au travers de la formation des enseignants et du soutien aux systèmes éducatifs locaux. En 2023, 56 000 enseignants y exerçant ont été formés et le réseau d’établissements LabelFrancEducation compte désormais 652 établissements ou filières bilingues labellisées dans 63 pays.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 Un soutien renouvelé à la Fédération internationale des professeurs de français a permis d’organiser la 5e édition de la Journée internationale des professeurs de français ainsi que deux congrès régionaux au Brésil et à Singapour ; un financement a été mobilisé pour le déploiement d’un kit pédagogique conçu par le CAVILAM sur le français langue du sport en vue des JOP.
 
@@ -3070,7 +2989,6 @@ Avec un nombre record de 400 000 étudiants internationaux recensés pour l’an
 - Inscrire la France dans les réseaux internationaux de la recherche de pointe et développer une diplomatie scientifique sur les trois grandes révolutions technologiques en cours (santé, numérique, développement durable) La coopération scientifique vise l’insertion des laboratoires français de pointe dans les meilleurs réseaux mondiaux. Les axes de recherche privilégiés sont définis par les chercheurs eux-mêmes et incluent notamment la recherche en lien avec le climat, l’environnement, la ville durable, les technologies du numérique comme l’intelligence artificielle et les sciences quantiques, ainsi que les recherches en sciences politiques et plus généralement en sciences sociales.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 Notre diplomatie scientifique porte également sur le rayonnement des sciences sociales françaises et francophones et le soutien aux jeunes chercheurs au travers d’un réseau, unique au monde, de 27 UMIFRE présentes dans 33 pays.
 
@@ -3101,7 +3019,6 @@ Via Business France, la direction a poursuivi son accompagnement des entreprises
 l’accueil des investissements étrangers, pour la quatrième année consécutive. Le succès de la 6e édition du sommet Choose France, qui a réuni plus de 200 chefs d’entreprises de plus de 50 nationalités, est venu couronner ces résultats avec 28 projets d’investissements étrangers (13 Md€), confirmant ainsi la première place de la France en Europe. Le Ministère demeure engagé pour la promotion de la Destination France, par ses contributions au PRTT et à la campagne Marque France tout en se mobilisant sur les grands événements internationaux (Coupe du monde de rugby 2023, JOP de Paris et Exposition universelle d’Osaka-Kansaï 2025).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 - Promouvoir des normes internationales confortant les intérêts français La Direction de la diplomatie économique est particulièrement active dans les travaux des enceintes multilatérales en matière de lutte contre la corruption pour l’adoption et la mise en œuvre de standards favorisant les conditions d’une concurrence plus équitable ; elle travaille en collaboration avec la DG Trésor à la promotion des normes financières pour lutter contre le blanchiment d’argent et le financement du terrorisme (GAFI) et contribue à la lutte contre la coercition économique.
 
@@ -3130,7 +3047,6 @@ l’accueil des investissements étrangers, pour la quatrième année consécuti
 ##### INDICATEUR 4.1 : Autofinancement et partenariats
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3177,7 +3093,6 @@ Le sous-indicateur fait référence à l’évolution d’une année sur l’aut
 Périmètre : SCAC de l’ambassade, établissements à autonomie financière pluridisciplinaires (EAF) et alliances françaises conventionnées (AF) dans le pays disposant d’un service de coopération et d’action culturelle (hors poste de présence diplomatique).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3198,7 +3113,6 @@ La croissance du nombre d’abonnés aux réseaux sociaux gérés par le réseau
 La hausse globale du sous-indicateur s’explique en partie par l’élargissement du périmètre de collecte aux réseaux sociaux YouTube et TikTok. Elle témoigne d’une appropriation croissante par le réseau de ces outils autant que de la diversification des supports de communication et des publics ciblés.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3247,7 +3161,6 @@ Périmètre : diplôme initial de langue française (DILF), diplôme d’études
 En 2023, les inscriptions ont augmenté de 3 % pour atteindre un nombre total de 912 273 inscriptions, Alliances françaises et Instituts français confondus, mais restent inférieures à la cible de 2 %. Cette progression s’inscrit dans la dynamique de rééquilibrage post-COVID, quelque peu ralentie par des contextes régionaux difficiles, marqués par la conjoncture économique inflationniste et - pour les zones Afrique et Europe notamment – par la résurgence de crises géopolitiques. Les Alliances françaises enregistrent 66 % du nombre global d’inscriptions avec 598 648 inscrits, soit une hausse de 2 % par rapport à 2022. Cette hausse est principalement portée par les zones Afrique du Nord et Moyen-Orient
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 +23 % et Asie +11 %. Une baisse est notable au sein des zones Amérique -7 % et Europe Continentale -5 %. Si la zone Amérique représente encore 43 % de l’ensemble des inscriptions en Alliances françaises, la diminution est tendancielle et s’explique par le contexte inflationniste et la concurrence accrue des cours privés. Malgré ces difficultés, le Brésil atteint un taux de croissance remarquable de 63 % et le Pérou parvient à stabiliser ses inscriptions, en s’appuyant sur une stratégie marketing dynamique (ferias, portes ouvertes, conférences) autant que l’élargissement et la montée en qualité de son offre de cours (création d’un département des cours externes, mise en place de partenariats, développement des cours comodaux). Les Alliances françaises de la zone Europe Continentale pâtissent quant à elles de la conjoncture économique difficile ainsi que d’un manque structurel d’enseignants qualifiés, excepté pour la Russie qui enregistre un taux de croissance de 5 % et le plus haut nombre d’inscriptions de la région, soit 4 112 inscriptions en 2023.
 
@@ -3262,7 +3175,6 @@ Le nombre d’heures-élèves est en baisse de 3 %, et se stabilise à 30 405 98
 Les évolutions par zones sont très hétérogènes et les tendances divergent entre les Alliances françaises et les Instituts français. Dans les Alliances françaises, on enregistre des taux de croissance positifs dans les zones Afrique du Nord et Moyen-Orient (+12 %), Asie (+12 %), Europe (+9 %) et négatifs notamment en Indopacifique (-30 %). L’inflation a contrarié les objectifs de performance, notamment au Kenya et au Nigéria. Cette baisse s’explique aussi par l’hétérogénéité du réseau et les difficultés rencontrées par certaines Alliances françaises à assurer un suivi RH et pédagogique de qualité. Dans les Instituts français, la baisse est principalement portée par la zone Amérique (-37 %) et en particulier par le Mexique qui dispense 77 % des heures-élèves de la zone et dont l’offre de cours a subi de plein fouet les conséquences du contexte inflationniste, avec la fermeture des cursus FLE. Néanmoins, elle est en partie compensée par la croissance de la zone Europe continentale (+39 %) due au retour des cours dispensés en présentiel et aux efforts de diversification des activités proposées par les Instituts français pour rendre leurs offres de cours plus attractives. Ainsi, la Russie poursuit l’augmentation pour atteindre 219 694 heures-élèves dispensées en 2023.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 Sous-indicateur 3 : « Nombre de candidats aux certifications en langue française » Pour le DELF (Diplôme Élémentaire de Langue Française) et le DALF (Diplôme Approfondi de Langue Française) La cible n’est pas atteinte mais nous constatons une amélioration en 2023 par rapport à 2022 (gain de 49 181 candidats entre 2022 et 2023), qui ne permet cependant pas de retrouver les chiffres record atteints en 2019. Depuis la fin de la pandémie de COVID-19, nous sommes encore en contexte de reprise, plus lente que prévue. Le contexte international et l’inflation peuvent expliquer en partie cette reprise moins dynamique dans certains pays à forts effectifs (Mexique) et la perte de candidats dans d’autres, tout aussi emblématiques, comme l’Allemagne et l’Espagne. Certains pays sont néanmoins en voie de progression comme le Canada ou Madagascar. Pour le TCF (Test de Connaissance du Français)
 
@@ -3287,7 +3199,6 @@ De nombreux projets de numérisation sont en cours de développement pour améli
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 Commentaires techniques
 
@@ -3334,7 +3245,6 @@ Le taux de croissance du nombre d’élèves étrangers inscrits dans les établ
 Il est à noter que dans certains pays, la réglementation interdit l’inscription d’élèves nationaux dans les établissements d’enseignement étranger : par exemple, en Chine, l’interdiction faite aux familles chinoises de scolariser leur enfant dans des écoles qui ne dispensent pas les programmes nationaux, rend impossible l’ouverture des établissements d’enseignement français aux élèves locaux aux niveaux primaires et secondaire. Par ailleurs, en Iran, les autorités ont pris la décision d’appliquer la règlementation locale de manière stricte, à savoir l’interdiction pour les élèves iraniens et binationaux - dont les franco-iraniens - de s’inscrire dans une école internationale étrangère. Les élèves contraints de quitter l’école ont été accompagnés dans la poursuite de leur scolarité : certains élèves iraniens du lycée français de Téhéran ont pu être ainsi accueillis dans les établissements du réseau en Irak, au Liban et dans les pays du Golfe.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Sous-indicateur 2 : « Taux de croissance du nombre d’élèves dans le réseau de l’enseignement français à l’étranger (EFE) »
 
@@ -3357,7 +3267,6 @@ Pour cela, le département et l’AEFE prennent en charge, depuis 2019, une offr
 - L’acquisition de ressources numériques pédagogiques, créées par Réseau Canopé, opérateur du MENJ.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 - Le renforcement de l’environnement francophone de ces établissements labellisés avec la mise en place de projets francophones et le soutien à la mise en place de rencontres et/ou forums régionaux en faveur des lycéens et des enseignants de ce réseau. En 2023, 37 lycéens du réseau LabelFrancEducation, ont participé à un programme d’activités linguistiques, culturelles et sportives, durant deux semaines, au CAVILAM (Centre d’Approches Vivantes des Langues et des Médias), partenaire éducatif du MEAE.
 
@@ -3384,7 +3293,6 @@ Pour autant, dans plusieurs pays, les actions de formation déployées ont permi
 - Grâce au déploiement de formations en ligne de grande envergure, à l’échelle d’un pays voire d’une sous-région (ex : Argentine). La modalité en distanciel a permis également de proposer des formations dans les pays où la forte pression politique exercée sur le système éducatif ne permet pas de les tenir en présentiel (ex : Biélorussie).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Développer l'attractivité de la France
 
@@ -3437,7 +3345,6 @@ Sous-indicateur 4 : « Taux de réussite des Boursiers du Gouvernement Français
 Sources des données : Suivi pédagogique individualisé assuré par l’opérateur Campus France.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 Périmètre : Cet indicateur mis en place en 2021 précise le taux de réussite des boursiers pour lesquels l’information est disponible. Il est exprimé en pourcentage de réussite.
 
@@ -3476,7 +3383,6 @@ En outre, plusieurs chantiers issus du Conseil d’Orientation Interministériel
 En 2022-2023, 203 943 étudiants en mobilité internationale sont inscrits dans les universités de France métropolitaine et des DROM. Cet effectif continue de progresser (+0,8 %) malgré une baisse globale des effectifs universitaires et deux années affectées par la crise sanitaire. La part des étudiants en mobilité internationale dans les universités croît logiquement (12,8 % contre 12,2 % en 2021-2022 et 11,5 % en 2020-2021).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 La réalisation 2023 du nombre d’étudiants étrangers en mobilité inscrits dans une université en France portant sur l’année universitaire 2022-2023 est en deçà des prévisions qui avaient été avancées. L’effet rattrapage post-COVID (report de mobilités) de l’an dernier (+6,6 % en 2021-2022 par rapport à 2020-2021) parait donc moindre.
 
@@ -3503,7 +3409,6 @@ Ces résultats, qui illustrent une croissance de la mobilité et un maintien de 
 En 2023, 46 925 mois bourses avec allocation ont été versés à des boursiers du gouvernement français (BGF). Ce chiffre est en augmentation par rapport à 2022 (43 460) et supérieur à la cible fixée originellement en 2023 (43 000), notamment en raison du retour du nombre de boursiers en gestion à leur niveau d’avant la crise sanitaire et du poids du programme exceptionnel « Urgence FLE Ukraine » pour les étudiants ukrainiens souhaitant intégrer un établissement supérieur français à la rentrée 2023 (346 bénéficiaires d’une bourse FLE). De surcroit, les mobilités individuelles depuis la Russie (qui figure parmi nos 7 premiers postes) n’ont pas été interrompues par la guerre contre l’Ukraine et restent autorisées par le régime de Moscou.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 ##### Sous-indicateur 4 : « Taux de réussite des Boursiers du Gouvernement Français »
 
@@ -3520,7 +3425,6 @@ Sous-indicateur 5 : « Nombre de projets de recherche mis en œuvre dans le rés
 En 2022-2023, la part de femmes parmi les étudiants étrangers en mobilité au sein d’une université française atteint 54,5 %, ce qui correspond à une augmentation par rapport aux deux années précédentes. Les prévisions et cibles pour 2023, initialement estimées à 53 %, ont été dépassées, marquant une amélioration en ce que ces chiffres avoisinent la cible fixée pour 2024 à 54 %.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 Cette rapide augmentation excède la cible initialement fixée pour 2023 mais demeure cohérente avec les chiffres observés toutes nationalités confondues : selon les mêmes sources (MESR/SIES), 55 % des étudiants inscrits dans une université française en 2022-2023 sont des femmes.
 
@@ -3541,7 +3445,6 @@ Ces bons résultats traduisent une atteinte pérenne de l’objectif de représe
 En 2024, le Département poursuivra les mesures entreprises en 2023 par l’inscription dans le contrat d’objectifs et de performance de l’opérateur Campus France d’actions spécifiques de promotion en Afrique et dans les filières scientifiques, où elles sont structurellement moins nombreuses.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 #### INDICATEUR
 
@@ -3574,7 +3477,6 @@ Nombre d’investisseurs rencontrés par les postes : Le nombre d’investisseur
 Nombre de visites d’investisseurs en France auxquelles ont contribué les postes de façon significative : 277 visites d’investisseurs ont été enregistrées en 2023, soit 2,7 en moyenne par poste, en hausse par rapport à l’année dernière à la même période (2 visites par poste). En dépit de cette évolution, il convient de rappeler que l’interprétation de ces résultats est affectée par la tendance de fond liée à l’évolution des usages (échanges digitaux, outils de visualisation à distance, régionalisation des centres de décision susceptible de réduire les déplacements, notamment) qui permet de multiplier les actions de diplomatie économique.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Accroître la performance du dispositif d'aide à l'export
 
@@ -3622,7 +3524,6 @@ Dans ce contexte international tendu, les Postes ont multiplié les actions d’
 Avec plus de 1 927 actions réalisées, la zone Asie concentre 27 % des actions pour la promotion de l’export, suivie par la zone UE (20 %), Afrique et Océan Indien (18 %), Afrique du Nord et le Moyen-Orient (16 %), et Amériques
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 (15 %). Le passage de la zone UE, du 4e au 2e rang des zones concentrant le plus d’actions de soutien aux postes entre 2022 et 2023, pourrait illustrer la réorientation des stratégies internationales des entreprises françaises vers les pays de l’Union européenne, plus proches, mieux intégrés et susceptibles de présenter un moindre risque géopolitique. Le poids économique réduit de la zone EUC, à laquelle s’est ajoutée le déclenchement de l’invasion russe de l’Ukraine en février 2022 expliquent les résultats de la zone, qui ne représentait en 2023 que 4 % des actions de diplomatie économique des postes (contre 7 % en 2021).
 
@@ -3655,7 +3556,6 @@ Sous-indicateur 1 : « Taux des ressources propres des établissements d’ensei
 Sources des données : AEFE/MEAE
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul : Ressources propres / (Subvention de fonctionnement + Ressources propres).
 
@@ -3710,7 +3610,6 @@ Cependant, en 2023, les subventions du MEAE ont également fortement augmenté :
 C’est la raison pour laquelle l’indicateur 2023 est légèrement en baisse par rapport au très bon résultat de 2022.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 ##### Sous-indicateur 2 : « Taux d’autofinancement des établissements à autonomie financière pluridisciplinaires hors personnel MEAE »
 
@@ -3737,7 +3636,6 @@ Les charges de classe 6 n’augmentent que de 4 M€ pour atteindre 227,6 M€. 
 Les dotations de fonctionnement sont restées au même niveau qu’en 2022, 40 M€. En revanche, les dotations pour opérations ont augmenté de 7 M€, soit +40 %. Un certain nombre d’EAF mettent en œuvre des actions dans le cadre du dispositif du FEF et peuvent être choisis depuis 2023 comme opérateurs sous certaines conditions, notamment en Afrique. Cela peut expliquer que le taux d’autofinancement des EAF de la zone DAOI n’ait pas retrouvé son niveau de 2021, qui était de 98 %.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 Sous indicateur 3 : « Montant des participations externes mobilisées par le réseau culturel et de coopération » Le montant des participations externes levées par le réseau dans la mise en œuvre de sa programmation en matière d’action culturelle et d’aide au développement au titre de l’année 2023 s’élève à 141,8 M€, montant inférieur à la cible fixée. Cette donnée a été établie sur la base des éléments reçus de 144 SCAC et Postes à présence diplomatique sur 154 au 22 février 2024.
 
@@ -3748,7 +3646,6 @@ Comme en 2022, cette diminution peut s’expliquer par des situations politiques
 Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parviennent à lever davantage de participations externes que les SCAC non fusionnés. En effet, 63 % du total des participations externes levées par le réseau en 2023 l’ont été au sein de SCAC/EAF.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 ## Présentation des crédits
 
@@ -3807,7 +3704,6 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3858,7 +3754,6 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 <!-- tableau id=p115-t317 pages=115 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3898,7 +3793,6 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3941,7 +3835,6 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t136 pages=117 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -3990,7 +3883,6 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t136 pages=118 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -4019,7 +3911,6 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 ## Justification au premier euro
 
@@ -4060,7 +3951,6 @@ En 2023, ce réseau se compose de 137 services de coopération et d’action cul
 Les AF concentrent souvent leur action sur les cours de français, mais mettent également en œuvre, dans certains cas, des activités dans le domaine culturel, notamment en l’absence d’établissements à autonomie financières (EAF) dans le pays concerné : elles relaient alors les missions culturelles et linguistiques des ambassades. Le Ministère a développé une politique de signature de conventions-cadres de coopération entre les AF locales et les SCAC, permettant à ces derniers de confier au partenaire la gestion de l’action culturelle et/ou pédagogique du poste. La Fondation Alliance française (FAF) et le Ministère ont signé le 30 juin 2021 une convention-cadre de 3 ans (2021-2023), qui traite, entre autres dispositions, des AF à l’étranger et des personnels qui sont mis à leur disposition. Cette convention triennale doit être renouvelée en 2024.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 Les établissements à autonomie financière occupent une place particulière dans le dispositif culturel. Les Conseillers de coopération et d’action culturelle (COCAC) peuvent compter sur un réseau de 119 EAF dont :
 
@@ -4099,7 +3989,6 @@ De plus, régissant les compétences géographiques et thématiques des établis
 - Tous les IF : ajout du domaine « développement et coopération technique ».
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 - Contexte économique Le bilan comptable des EAF s’est amélioré en 2023. Les instituts pluridisciplinaires ont retrouvé un taux d’autofinancement de 76 %, leurs recettes globales ont progressé de 6 % tandis que leurs dépenses ont diminué de 1 %. Le résultat global est positif alors que les EAF affichaient un déficit de 5,5 M€ en 2022.
 
@@ -4128,7 +4017,6 @@ Les fonds de roulement ont connu une légère augmentation pour atteindre 72,3 M
 Les comptes définitifs mettent en évidence une exécution de 77 % pour les dépenses et de 87 % pour les recettes.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 - Compte financier consolidé des années 2021 ET 2022 Recettes
 
@@ -4229,7 +4117,6 @@ Les comptes définitifs mettent en évidence une exécution de 77 % pour les dé
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 Les recettes ont progressé de 6 % entre 2022 et 2023. Les EAF ont augmenté leurs recettes propres de 9 M€ (+6 %). Ainsi, pour 1 € de dotation de l’État, les recettes propres représentent 2,47 €. Ce rapport était de 2,63 € en 2022. La diminution de ce ratio malgré l’augmentation des recettes propres s’explique par la forte progression des dotations pour opérations. Les dotations de fonctionnement restant stables quant à elles.
 
@@ -4295,7 +4182,6 @@ Les gains de change pour opérations sont comptabilisés pour 6,4 M€. Le méc�
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 Les dépenses se sont élevées à 240,3 M€ et diminuent globalement de 1 % par rapport à l’exercice 2022. Les comptes de classe 6 représentent 227,6 M€ alors que les recettes de classe 7 s’établissent à 233,2 M€, avec un résultat positif de 5,6 M€ (-5,5 M€ en 2022). Les dépenses d’investissement sont en baisse de 16 % tandis que les dépenses de fonctionnement n’augmentent « que » de 2 %. Cette tendance s’explique notamment par un report d’opérations immobilières lourdes, financées par certains instituts comme ceux d’Algérie ou du Cameroun. Les dépenses d’eau et d’énergie ainsi que les charges locatives sont stables. Les contrats de sous-traitance sont en hausse de 41 %.
 
@@ -4306,7 +4192,6 @@ L’évolution la plus notable concerne les pertes de change sur opérations fin
 Les missions, invitations, voyages et déplacements sont en augmentation de 10 % et s’élèvent à 3,4 M€. Les cachets versés aux artistes ont augmenté de 5 % par rapport à 2022.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t142 pages=126 -->
 - **Titre** : Comptes de provision
@@ -4345,7 +4230,6 @@ Au-delà de la diplomatie d’influence, cette politique relève aussi de l’ai
 Le nombre de bourses suivies en gestion, en plus d’avoir retrouvé depuis 2022 son niveau d’avant-crise (11 088), est en augmentation en 2023 de +4,8 % par rapport à l’année n-1, atteignant le nombre de 11 617.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 ###### Répartition géographique
 
@@ -4370,7 +4254,6 @@ Parmi les boursiers du P185, 53 % sont des femmes et 47 % sont des hommes. Forte
 L’augmentation du nombre de bourses en 2023 est le fait principalement des bourses de stage. Ceci traduit un rebond sur ce type de mobilités, qui avait fortement chuté pendant la pandémie. Des points d’insatisfaction demeurent au regard des objectifs fixés, notamment la durée moyenne d’une bourse hors programmes spécifiques (MOPGA, France Excellence Europa, Urgence FLE Ukraine) à 5,6 mois en 2023 (contre 5,8 en 2022), alors que le Ministère souhaite encourager les mobilités longues, plus impactantes et porteuses à long terme. Dans ce contexte, les postes diplomatiques ont reçu la consigne de privilégier des mobilités longues, en particulier les bourses d’études aux niveaux master et doctorat, en se saisissant de la marque France Excellence déployée depuis 2023.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 Le coût moyen (hors AEFE, Urgence FLE Ukraine, MOPGA et France Excellence Europa) des bourses gérées en 2023 par l’opérateur Campus France sur le programme 185 s’élève à 879 € par mois (880 € en 2022). Ce coût moyen inclut 3 161 bourses sans allocation de vie versées par le MEAE (BCS) sur le P185.
 
@@ -4403,7 +4286,6 @@ Ainsi, ce sont plus de 10 000 bourses qui ont été financées en 2023, soit 9 8
 Au total, Campus France a géré 57,2 M€ de crédits sur les 64 M€ consommés cette année, soit 89 % des programmes de bourses du Ministère. Ce montant inclut les programmes centraux dits « spécifiques » (cf. supra), la subvention à l’AEFE dans le cadre des bourses Excellence Major et une subvention de 0,27 M€ dans le cadre du renforcement de l’animation du réseau des Alumni boursiers.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 - Les autres programmes
 
@@ -4424,7 +4306,6 @@ Le Ministère a poursuivi son engagement en faveur du programme de bourses MOPGA
 Lancé en 2022 dans le cadre de la Présidence française de l’Union européenne, ce programme permet aux étudiants de 26 pays de l’UE d’obtenir une bourse pour venir étudier au niveau Master dans un établissement d’enseignement supérieur français. Il a vocation à renforcer l’attractivité de la France en Europe dans un contexte post-Brexit où l’on constate depuis plusieurs années un recul de la France comme pays d’accueil pour des mobilités diplômantes. En 2023, 102 boursiers étaient gérés par le Ministère. La nouvelle cohorte se compose de 52 lauréats de 22 pays de l’UE (pour 310 candidatures) en 2023-2024. La politique du Ministère en matière de bourses vise un renforcement de la logique de partenariat : les ambassades sont encouragées à constituer des commissions de bourses avec leurs partenaires locaux et à intégrer leurs programmes de bourses dans les partenariats bilatéraux universitaires et scientifiques existants. Sur le plan budgétaire, il s’agit de d’élaborer des programmes à coûts partagés ou cofinancés par des partenaires locaux étrangers.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Budget général / Budget annexe -->
 
 - Le cofinancement : effet de levier et logique de coopération
 
@@ -4465,7 +4346,6 @@ Des crédits de la gestion 2022 ont été reportés à hauteur de 1 145 393 € 
 -Remboursement des frais de missions de deux collaborateurs de l’ambassadeur thématique chargé de la coopération internationale dans le domaine du patrimoine : 25 000 €.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 En provenance du P185 (transferts sortants) : 198 907 € en AE et en CP
 
@@ -4507,7 +4387,6 @@ En 2023, le programme 185 a reçu 5 009 797,77 € (AE=CP) de crédits issus de 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Titre 2
 
@@ -4547,7 +4426,6 @@ La réserve de précaution initiale du programme s’élevait à 16 463 308 € 
 La consommation du programme 185 s’établit au total à 764 ETPT pour une dotation de 792 ETPT (soit 96,45 %).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 <!-- tableau id=p133-t165 pages=133 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4602,7 +4480,6 @@ Le schéma d’emplois du MEAE s’élève à +107 ETP dont +20 ETP sur le progr
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t136 pages=134 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4647,7 +4524,6 @@ Au 31 décembre 2023, le MEAE n’accueillait aucun apprenti sur le programme 18
 Le montant de la contribution employeur au compte d’affectation spéciale « Pensions » a été de 9 M€ pour les personnels civils (calculé sur la base d’un taux de 74,6 %) et de 60 k€ pour les personnels militaires (calculé sur la base d’un taux de 126,07 %). Le montant des allocations de retour à l’emploi versées en 2023 est de 0,9 M€ pour 30 bénéficiaires.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 <!-- tableau id=p135-t165 pages=135 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4695,7 +4571,6 @@ Le montant des mesures catégorielles s’élève à +1,31 M€. Les mesures gé
 - +0,18 M€ au titre de la revalorisation au 1er juillet 2023 du point d’indice sur les rémunérations. Le glissement vieillesse technicité (GVT) solde est exécuté à hauteur de +0,27 M€ soit 0,43 % de la masse salariale hors CAS « Pensions ». Il se décompose entre le GVT positif exécuté à hauteur de +0,35 M€ (soit +0,56 % de la masse salariale hors CAS « Pensions », compte tenu de l’évolution indiciaire des agents et des mesures de fidélisation pour les agents de droit local et le GVT négatif (effet de noria) exécuté à hauteur de -0,08 M€ (soit -0,12 % de la masse salariale).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 La ligne « Rebasage de dépenses au profil atypique - hors GIPA » correspond au rebasage de 0,10 M€ au titre du compte épargne-temps.
 
@@ -4745,7 +4620,6 @@ Pour les catégories LOLF G3 (CDD et volontaires internationaux), les coûts moy
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 En 2023, le montant exécuté des mesures catégorielles est de +1,3 M€ sur le programme 185, et a permis de financer les principales mesures suivantes :
 
@@ -4764,7 +4638,6 @@ En 2023, le montant exécuté des mesures catégorielles est de +1,3 M€ sur le
 Le coût de ces mesures s’élève à +10 M€ sur le périmètre ministériel, dont +7,1 M€ pour la mission Action extérieure de l’État.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t171 pages=138 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4798,7 +4671,6 @@ Le coût de ces mesures s’élève à +10 M€ sur le périmètre ministériel,
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2023 s’établissent à 1 991 097 €, dont 35 652,36 € de restes et charges à payer.
 
@@ -4811,7 +4683,6 @@ Le montant total des charges à payer et dettes fournisseurs est de 35 266,76 �
 Hors charges à payer, le montant total des restes à payer s’élève à 385,60 € (CP uniquement) et correspond à des remboursements au profit d’agents en flux 4.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4865,7 +4736,6 @@ Après retraitement des erreurs d’imputation entre titres et activités, la co
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 Cette rubrique regroupe les dépenses de fonctionnement des services de coopération et d’action culturelle des ambassades (hors frais de tournées et de représentation des services de coopération et d’action culturelle) et de l’administration centrale (communication, évaluation, informatique, frais de justice, frais de missions et de représentation).
 
@@ -4900,7 +4770,6 @@ Ces crédits concernent les dépenses logistiques liées à l’organisation et 
 S’inscrivant dans le cadre d’un renforcement de la coopération franco-allemande, la création d’instituts culturels franco-allemands (IFCA) constitue l’un des 15 projets prioritaires du Traité d’Aix-la-Chapelle (janvier 2019). Après l’inauguration des Instituts culturels franco-allemands de Palerme, Atlanta et Ramallah en 2022, l’ICFA d’Erbil a fait l’objet d’un événement symbolique de pose de la première pierre le 22 janvier 2023, à l’occasion du 60e anniversaire du traité de l’Élysée. Les autres ICFA poursuivent leurs efforts (création d’EAF, travaux préparatoires à une colocalisation, mise en place d’une programmation d’événements culturels communs) en vue d’une inauguration future.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES D’INTERVENTION
 
@@ -4943,7 +4812,6 @@ Le montant imputé par erreur sur cette catégorie concerne les autres crédits 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t157 pages=143 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4978,7 +4846,6 @@ En 2023, 56 000 enseignants exerçant dans les systèmes éducatifs locaux ont a
 Le réseau d’enseignement français à l’étranger a poursuivi son développement et scolarise à la rentrée 2023 plus de 390 000 élèves dans 580 établissements implantés dans 139 pays, dont 14 établissements nouvellement homologués. Toutefois, outre le retard lié à la pandémie en 2020-2021, les crises multiples en Afrique de l’Ouest ont lourdement impacté les établissements, générant une perte de près de 1 000 élèves. A l’inverse, la zone Asie présente un taux de croissance encourageant de 4,3 %.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 À la suite des consultations pour l’enseignement français à l’étranger conduites en 2023, 11 pays prioritaires ont été identifiés et constituent des pays pilotes pour le développement du réseau : Arabie Saoudite, Brésil, Côte d’Ivoire, Égypte, Émirats Arabes Unis, États-Unis, Inde, Mexique, Nigeria, République Démocratique du Congo, Sénégal.
 
@@ -5001,7 +4868,6 @@ Enfin, différentes actions dans le domaine de la langue française et de la div
 - enfin, en accompagnement des publics en proie à l’insécurité linguistique et/ou numérique dans l’espace francophone, une première formation BELC s’est tenue à la Cité internationale de Villers-Cotterêts, portée par le
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 Centre des monuments nationaux, France Éducation International et la Délégation générale à la langue française et aux langues de France du ministère de la Culture. Celle-ci a rassemblé 50 acteurs des métiers du français de France métropolitaine, des Outre-Mer (La Réunion), d’Afrique (Cameroun, Côte d’ivoire, Maroc, Mali, Maurice) et d’Europe (Belgique, Luxembourg) réunis en dialogue d’expertise pour constituer des outils collectifs au service de l’alphabétisation et de la lutte contre l’illettrisme et l’illectronisme dans l’espace francophone. Sous-action 5 : « Coopération et diffusion culturelles » (52 451 045 €)
 
@@ -5026,7 +4892,6 @@ Crédits bourses : 4 188 € (AE=CP).
 Subventions aux alliances françaises : 44 180 € (AE=CP). Dotations pour opérations aux EAF : 253 251 € (AE=CP).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Subvention pour charges de service public
 
@@ -5076,7 +4941,6 @@ Les échanges d’expertise effectués en 2023 couvrent à la fois le domaine cu
 116 943 € (AE=CP) ont été imputés par erreur sur les comptes 63 et 64.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 ###### Dotations pour opérations aux EAF
 
@@ -5114,7 +4978,6 @@ Les dotations pour opérations aux EAF sur l’action se répartissent à 35 % p
 - lancée en 2020 par l’Ambassade de France et l’Institut français d’Afrique du Sud (IFAS), coconstruite avec le gouvernement et des partenaires sud-africains, la plateforme numérique IQOQO permet de cartographier les secteurs ICC identifiés comme porteurs en Afrique du Sud (mode, musées, l’animation, jeux vidéo, réalité virtuelle, cinéma, architecture, design (mobilier), galeries/foires, marché de l’art). Initiative inédite en ce domaine en Afrique du Sud, cette nouvelle ressource doit permettre de contribuer au dialogue interdisciplinaire et aux projets multi partenariaux. L’objectif est également de favoriser les synergies entre l’Afrique du Sud et la France et l’Europe comme partenaire majeur de l’innovation, du développement de compétences et de la créativité sud-africaine à l’ère numérique ;
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 - en Belgique, France XR showcase a pour objectif de favoriser les échanges (keynote, table ronde, pitch, rencontre B2B) et les projets de collaboration entre acteurs des cultures numériques et des institutions culturelles et patrimoniales mettant en exergue les enjeux de développement des publics et de diversification de l’offre via les technologies émergentes (métavers, web3, NFT, jeu vidéo).
 
@@ -5143,7 +5006,6 @@ Par ailleurs, le processus d’un rapprochement fonctionnel entre la FAF et l’
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 Le réseau des alliances françaises -829 alliances françaises Alliances françaises (AF, structures de droit local) dont 381 conventionnées ou ayant bénéficié d’un soutien du MEAE - est aujourd’hui le premier réseau culturel international au monde.
 
@@ -5177,7 +5039,6 @@ Dans le domaine du français, les principales subventions versées par le Minist
 -un abondement de 2 M€ du fonds de soutien aux écoles francophones chrétiennes d’Orient en 2023 (dont environ 75 % en faveur du Liban), conformément à l’annonce faite par le Président de la République en 2022 du doublement du fonds (versement de 2 M€ à partir de 2022) ; - une subvention de 140 000 € à la Fédération internationale des professeurs de français (FIPF) pour des actions visant à valoriser et à accompagner le métier de professeur de français. Cette dotation a permis d’organiser la 5e édition de la Journée internationale des professeurs de français en novembre 2023 autour du thème « fières et fiers d’enseigner le français » ainsi que deux congrès régionaux au Brésil et à Singapour.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 Elle a également financé le déploiement d’un kit pédagogique conçu par le CAVILAM sur le français langue du sport en vue des Jeux Olympiques et paralympiques de 2024.
 
@@ -5210,7 +5071,6 @@ Dans le domaine de la coopération culturelle, les principales subventions vers�
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t157 pages=151 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5261,7 +5121,6 @@ Cette rubrique concerne les crédits versés à Campus France au titre de la ges
 Autres crédits d’intervention et des postes 1430 € (en AE=CP) ont été imputés par erreur en compte 61.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Transfert aux entreprises
 
@@ -5310,7 +5169,6 @@ Ces dépenses couvrent des actions de plaidoyer en faveur des ODD et la mise en 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t157 pages=153 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5340,7 +5198,6 @@ Les crédits alloués en 2023 ont permis de :
 Fin 2023, 69 postes diplomatiques et 310 établissements d’enseignement supérieur étaient rattachés à la plateforme « Études en France » (EEF), soit une couverture à 95 % du volume des mobilités d’étudiants soumis à visa. La première étape de l’interfaçage entre les plateformes « France-Visa » et EEF a ainsi permis une meilleure coordination des services en charge de la chaîne de l’accueil. Trois cent mille dossiers ont été créés durant la campagne 2021-2022, représentant un million de vœux de formation.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 b/ Le développement de notre offre universitaire à l’international Le développement de notre offre universitaire à l’international serait incomplet sans une active politique de suivi des anciens étudiants et d’évaluation qualitative de nos prestations d’accueil et d’accompagnement. Deux axes de travail se sont ainsi imposés :
 
@@ -5359,7 +5216,6 @@ Deux prestations mériteraient néanmoins d’être améliorées : la connaissan
 La diplomatie scientifique française a pour ambition de développer des coopérations de haut niveau dans des secteurs prioritaires. Parallèlement aux Comités mixtes pour la coopération en science et technologie (COMIXTE), la diplomatie scientifique française s’appuie également sur les partenariats Hubert Curien (PHC), lesquels visent à initier de nouveaux partenariats scientifiques entre des équipes françaises et étrangères en favorisant la mobilité des jeunes chercheurs et les partenariats. 1102 projets dans le cadre d’une soixantaine de PHC ont ainsi été soutenus en 2023 pour un montant de 6,2 M€, les plus importants en volume étant le Brésil, la Tunisie, le Maroc, l’Algérie et l’Irlande. 2 455 mobilités ont été financées dans le cadre de ces projets, soit une baisse de 6 % par rapport à 2022 et de 35 % par rapport au nombre de mobilités enregistrées avant la pandémie en 2019 (3 760). Cette situation s’explique à la fois par le surenchérissement des prix de transport aérien, par l’absence d’effet visible, à ce stade, de la reprise des mobilités depuis la zone asiatique, plus longuement touchée par les mesures restrictives de déplacements liées à la pandémie de covid, enfin par l’émergence de plusieurs zones de tension géopolitique (Russie, Israël/Palestine) qui affectent directement les mobilités de chercheurs. Il est à noter néanmoins que ces chiffres ne prennent pas en compte le nombre de mobilités effectuées dans le cadre des PHC gérés par d’autres partenaires que l’opérateur Campus France.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 Par ailleurs, les PHC ayant vocation à être des financements d’amorçage pour des collaborations plus ambitieuses, notamment à l’échelle européenne, plusieurs formations ont ainsi été organisées en 2023 en lien avec le ministère de l’enseignement supérieur et de la recherche pour favoriser des synergies entre les outils de financement bilatéraux et outils européens, avec l’objectif de consolidation d’un Espace Européen de la Recherche.
 
@@ -5374,7 +5230,6 @@ Par ailleurs, dans le cadre d’une coopération patrimoniale attestant de la pl
 Sur le terrain, le réseau des UMIFRE constitue un point d’appui précieux pour de nombreuses missions et projets patrimoniaux permettant, par leur ancrage historique, d’amorcer les coopérations avec les partenaires locaux, à l’image du Fonds Équipe France (FEF) « Le numérique au service du patrimoine nigérian : protection, formation, diffusion » piloté par l’institut français de recherche en Afrique (IFRA Ibadan) ou encore du FEF-R en vue de la reconstitution de l’escalier du temple de Zeus à Jerash piloté en Jordanie par l’institut français du Proche-Orient (IFPO). État co-fondateur de l’Alliance internationale pour la protection du patrimoine dans les zones en conflit (ALIPH), la France a versé en 2023 la deuxième part de sa contribution à ce fonds, soit 10 M$ correspondant à 9,2 M€ (le P185 du Ministère ayant rassemblé l’ensemble des contributions interministérielles). Entre 2017 et 2023, l’ALIPH a ainsi mené plus de 430 projets dans 35 pays et financé six plans d’urgence dans un contexte de crise (en particulier en Ukraine, pays pour lequel l’ALIPH est parvenue à mobiliser 4 M€ de fonds européens pour son plan d’action de protection du patrimoine ukrainien). Enfin, en 2023, le Ministère a lancé un programme de bourses à destination des professionnels et étudiants africains du patrimoine. Doté d’une enveloppe de 200 k€, ce programme a permis de financer trois bourses, l’une pour un master 2 à l’école du Louvre et les deux autres pour la formation initiale de 18 mois à l’institut national du patrimoine (INP).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES DE FONCTIONNEMENT Dépenses de fonctionnement autres que celles de personnels
 
@@ -5415,7 +5270,6 @@ Dotations pour opérations aux EAF : 37 200 € (en AE=CP).
 Sur l’exercice 2023, la SCSP de Campus France s’est élevée à 3 470 339 € (AE=CP) correspondant aux crédits inscrits en LFI nets de réserve 3 393 969 € en AE=CP. Le détail concernant la SCSP est décrit dans le volet « opérateurs ».
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 DÉPENSES D’INTERVENTION Transferts aux ménages
 
@@ -5452,7 +5306,6 @@ Ces crédits couvrent également des programmes directement financés par les po
 -le Centre Franco-Indien pour la Promotion de la Recherche Avancée (CEFIPRA), organisme de droit indien créé en 1987, qui met en œuvre la coopération en science et technologie entre la France et l’Inde, la promotion et l’animation scientifique ainsi que la mobilité scientifique (de niveau master à scientifique sénior). Financé à parité par l’Inde et la France (1,55 M€ versés annuellement par le Ministère), adossé à une gouvernance renouvelée qui fait preuve de dynamisme et définit une stratégie claire en lien avec les autorités des deux pays, le CEFIPRA a confirmé son attractivité, la haute qualité des projets scientifiques et sa contribution à la mobilité étudiante ; - les programmes menés avec l’Amérique latine : FITEC et FAGRI avec l’Argentine et le Brésil (respectivement mobilités d’élèves-ingénieurs dans le cadre de partenariats entre établissements coordonnés par la Conférence des directeurs des écoles françaises d’ingénieurs et d’élèves dans les domaines de l’agronomie, de l’agroalimentaire, de la médecine vétérinaire en coordination avec le Ministère de l’agriculture et de la souveraineté alimentaire ; programme régional PREFALC (mobilité enseignante visant à développer des formations en master, portée par la Fondation Maison des Sciences de l’Homme (FMSH)).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Autres crédits d’intervention des directions et des postes
 
@@ -5492,7 +5345,6 @@ Plusieurs programmes et nouveaux projets ont ainsi été soutenus en 2023, au no
 - le projet PLMPI (Palm-Leaf Manuscript Profiling Initiative) qui aura permis la venue à l’Institut Français de Pondichéry (IFP) d’un laboratoire portable de l’Université de Hambourg afin de croiser l’étude matérielle des manuscrits avec leur étude textuelle (valorisation d’une collection de manuscrits de l’IFP sur feuilles de palmes classée à l’UNESCO) ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 - le déploiement du programme ANR/FNS (Self-Accomplishment and Local Moralities in East Africa - SALMEA) portant sur les pratiques de l’accomplissement de soi et de la réussite sociale en Afrique de l’Est ;
 
@@ -5526,7 +5378,6 @@ Enfin, dans le domaine spécifique des sciences humaines et sociales (SHS), le M
 Échanges d’expertise et PHC 553 276 € (en AE=CP) ont été imputés par erreur en compte 64.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Dotations de fonctionnement des EAF
 
@@ -5576,7 +5427,6 @@ DÉPENSES DE FONCTIONNEMENT
 Sur l’exercice 2023, la SCSP de l’AEFE s’est élevée à 446 928 726 € (AE=CP) correspondant aux crédits inscrits en LFI nets de réserve (441 162 366 € en AE=CP). Le détail concernant la SCSP est décrit dans le volet « opérateurs ».
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 <!-- tableau id=p161-t167 pages=161 -->
 - **Titre** : ACTION 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence"
@@ -5618,7 +5468,6 @@ Sur l’exercice 2023, la SCSP de l’AEFE s’est élevée à 446 928 726 € (
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p162-t157 pages=162 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5666,7 +5515,6 @@ En 2023, la diplomatie économique française a poursuivi trois objectifs compl�
 - Soutenir les entreprises françaises dans leur internationalisation Pour atteindre l’objectif de de 200.000 entreprises exportatrices en 2030, le dispositif d’aide à l’export a été renforcé dès août 2023 avec le lancement du nouveau Plan Export (Osez l’Export !) dont la mise en œuvre s’appuie à la fois sur le réseau diplomatique et sur l’opérateur Business France. La direction de la diplomatie économique a par ailleurs poursuivi, en s’appuyant sur l’opérateur, l’accompagnement des entreprises françaises sur les marchés internationaux, notamment par l’organisation de forums d’affaires (77 600 € en 2023), en s’attachant plus particulièrement à promouvoir l’offre des entreprises ultramarines auprès de pays voisins (Nouvelle-Zélande, Tanzanie, Mozambique).
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 ##### Renforcer l’attractivité économique de la France
 
@@ -5681,7 +5529,6 @@ Financée par le Ministère à hauteur de 300 000 €, la 6e édition du sommet 
 -48 000 € au titre de la cotisation annuelle au Bureau international des Expositions.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5785,7 +5632,6 @@ Financée par le Ministère à hauteur de 300 000 €, la 6e édition du sommet 
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
@@ -5800,7 +5646,6 @@ Après mise en réserve, la SCSP est notifiée, en début d’année, à un mont
 - SCSP Institut français Après mise en réserve initiale et prise en compte du surgel de 1 % intervenu au cours de l’exercice (190 €) complété de la régularisation de prestations non payées à la Direction du numérique du Ministère en cours d’exercice, le montant de la SCSP s’établit à 27 M€. L’établissement a, par ailleurs, perçu 1,4 M€ afin de mettre en œuvre un appel à projet relatif aux industries culturelles et créatives (ICC) et 10 k€ pour l’organisation d’un événement dans le cadre du Festival de Cannes.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -5848,7 +5693,6 @@ Quant à l’Institut français, il consomme intégralement son plafond d’empl
 Les informations disponibles en l’état ne permettent pas d’évaluer de manière suffisamment fiable la réalisation du schéma d’emplois de l’ensemble des opérateurs du programme.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -5867,7 +5711,6 @@ Par ailleurs, l’AEFE a poursuivi en 2023 la mise en œuvre de certaines de ses
 À la suite des consultations conduites en 2023 auprès de différents acteurs de l’enseignement français à l’étranger, 11 pays prioritaires ont été identifiés comme pays pilotes pour le développement du réseau : Arabie Saoudite, Brésil, Côte d’Ivoire, Égypte, Émirats Arabes Unis, États-Unis, Inde, Mexique, Nigeria, République Démocratique du Congo, Sénégal. En partenariat étroit avec le Ministère et les postes diplomatiques, le service de l’appui et du développement du réseau (SADR) de l’AEFE a lancé une stratégie d’impulsion et de structuration afin de définir les perspectives de développement de ce réseau (analyse du marché éducatif, identification des villes à vivier potentiel d’élèves, intérêt des acteurs des groupes privés d’éducation). L’Inde a été identifié comme pays pilote en la matière. Parallèlement, l’AEFE a poursuivi son adaptation pour renforcer son rôle d’animation du réseau. Désormais pleinement opérationnels, les 16 instituts régionaux de formation (IRF), structures en gestion directe de l’AEFE créés par la loi du 28 février 2022, offrent la possibilité à l’ensemble des enseignants du réseau – tous statuts confondus - de bénéficier d’une offre de formation renouvelée, adaptée et de qualité. Pour mémoire, en 2022-2023, ce sont 2 452 formations soit plus de 38 500 heures qui ont été dispensées auprès de 14 344 agents, soit une hausse de 61,5 % des formations et de 34,75 % du nombre de personnels formés, tous statuts confondus.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 169 -->
 
 Enfin, afin de renforcer l’attractivité des établissements d’enseignement français à l’étranger, certains axes de travail ont été plus particulièrement développés :
 
@@ -5913,7 +5756,6 @@ Le montant des crédits alloués par le Ministère à l’Agence s’établit en
 - au titre de l’action 2 « Accès des élèves Français au réseau AEFE » du programme 151 « Français à l’étranger et affaires consulaires », notamment pour à 105,8 M€ au titre des aides à la scolarité des élèves français du réseau.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -5959,7 +5801,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 <!-- tableau id=p171-t141 pages=171 -->
 - **Titre** : TRÉSORERIE
@@ -6027,7 +5868,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p172-t141 pages=172 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6071,7 +5911,6 @@ Concernant les dépenses de personnel, la sous-exécution de 17,2 M€ en AE et 
 La sous-exécution des dépenses de fonctionnement de 20,3 M€ en CP s’explique essentiellement par des demandes de subvention des établissements du réseau pour des actions de développement et de sécurisation auprès de l’agence moins élevées que prévues (-10 M€), et une baisse des dépenses de fonctionnement des EGD, notamment sous l’effet des taux de change (-5,9 M€). La hausse des dépenses d’intervention, de 14,4 M€ en AE et 9,7 M€ en CP s’explique par l’inscription de la soulte en dépenses et par le dégel de la réserve de précaution du P151 en recettes et en dépenses. Le solde des CP non consommés en 2023 (soit 4,7 M€) a été inscrit en charges à payer (services faits valorisés au 31 décembre 2023) et sera consommé en février 2024 au plus tard.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 Enfin, concernant les dépenses d’investissements, la baisse de 31,3 M€ en AE et 23,6 M€ en CP s’explique pour une grande partie par la déprogrammation de dépenses annuelles d’investissement dans les EGD qui n’ont pu être engagées ou payées avant la fin de l’exercice (-20,8 M€ en AE et -11,9 M€ en CP) et par des dépenses programmées mais non réalisées.
 
@@ -6108,7 +5947,6 @@ Les missions de Campus France s’inscrivent dans le cadre de la stratégie inte
 Le contrat d’objectifs et de performance (COP) 2023-2025, signé en décembre 2023, vient compléter les grandes orientations du précédent contrat d’objectifs, en intégrant notamment les nouvelles priorités géographiques ainsi que le renforcement des campus franco-étrangers, axes fort de la stratégie d’influence.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, Campus France a géré 57,2 M€ de crédits sur les 64 M€ consommés cette année, soit 89 % des programmes de bourses du Ministère. Ce montant inclut les programmes centraux dits « spécifiques » (cf. supra), la subvention à l’AEFE dans le cadre des bourses Excellence Major et une subvention de 0,27 M€ dans le cadre du renforcement de l’animation du réseau des Alumni boursiers.
 
@@ -6152,7 +5990,6 @@ L’opérateur a également accompagné l’organisation de nombreux événement
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 175 -->
 
 L’écart observé entre la prévision (3 470 339 €) et l’exécution 2023 (3 380 854 €) de la subvention pour charges de service public versée par le Ministère s’explique par la mise en réserve initiale complétée d’un surgel survenu en cours d’exercice.
 
@@ -6202,7 +6039,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 Les charges de l’exercice 2023 s’élèvent à 28,91 M€ pour un niveau de produits de 27,67 M€. Le résultat annuel de l’établissement s’établit en conséquence à -1,25 M€. Ce résultat en perte, plus favorable que celui escompté en budget initial 2023 (-1,58 M€), s’explique notamment par des reprises de provisions venues alimenter les produits.
 
@@ -6256,7 +6092,6 @@ La trésorerie s’élève à 87,53 M€ (soit près de 5,5 M€ de plus que les
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 <!-- tableau id=p177-t151 pages=177 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6318,7 +6153,6 @@ La trésorerie s’élève à 87,53 M€ (soit près de 5,5 M€ de plus que les
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 Le solde budgétaire 2023 de Campus France est excédentaire à 717 k€ alors que le budget initial 2023 présentait un déficit budgétaire prévisionnel de -2,33 M€. Cet écart résulte d’un niveau d’exécution des dépenses budgétaires inférieur de 2,94 M€ à la prévision initiale et de recettes budgétaires légèrement supérieures de 112 k€.
 
@@ -6346,7 +6180,6 @@ Opérateur pluridisciplinaire de l’action culturelle extérieure de la France,
 Parallèlement aux efforts déployés afin d’assurer une présence française sur de grandes manifestations internationales à forte visibilité, à l’instar de la Biennale d’architecture de Venise et du Festival de Cannes, l’Institut français a poursuivi son soutien au réseau culturel français à l’étranger (accompagnement à la mise en place d’une programmation culturelle et linguistique enrichie, poursuite de la mise en œuvre de la feuille de route de la transformation numérique, diffusion d’une offre élargie de formations à destination des agents du réseau). Les grandes manifestations emblématiques comme la « Nuit des idées » et « Novembre numérique » ont été reconduites et des initiatives autour du débat d’idées ont été lancées (« Face à la guerre – Dialogues européens » en référence à la guerre en Ukraine) ou poursuivies (« Notre Futur – Dialogues Afrique-Europe » à Alger et à l’Île Maurice). Au plan interne, le nouveau contrat d’objectifs et de performance (COP) pour le biennium 2024-2026 est en cours de préparation. En matière immobilière, l’établissement a finalisé, en novembre 2023, l’opération de relocalisation de son siège sur le site de la « Folie Regnault » (11e arrondissement de Paris) avec un emménagement effectif intervenu au début janvier 2024.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 Enfin, l’Institut français a continué d’investir les enjeux sociétaux prioritaires. Après s’être doté en 2022 d’une feuille de route de la transition écologique afin de promouvoir une diffusion culturelle plus sobre en carbone ainsi que d’une feuille de route de l’égalité femmes-hommes, l’opérateur poursuit leur mise en œuvre sous la supervision d’un comité de gouvernance de la RSE.
 
@@ -6377,7 +6210,6 @@ Enfin, l’Institut français a continué d’investir les enjeux sociétaux pri
 La baisse du montant de la subvention pour charges de service public (SCSP) allouée par le Ministère en exécution 2023 (26,96 M€) par rapport à la LFI (28,27 M€) est liée à l’application de la mise en réserve initiale ainsi que d’un surgel en cours de gestion ainsi qu’à la régularisation de prestations fournies par la Direction du numérique du Ministère en cours d’exercice. Par ailleurs, l’établissement a également perçu des transferts à hauteur de 1,4 M€ afin de mettre en œuvre un appel à projet relatif aux industries culturelles et créatives (ICC) et de 10 k€ pour l’organisation d’un événement dans le cadre du Festival de Cannes.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -6423,7 +6255,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 181 -->
 
 <!-- tableau id=p181-t151 pages=181 -->
 - **Titre** : TRÉSORERIE
@@ -6475,7 +6306,6 @@ Prélevée de 4,9 M€ en raison notamment du travail entrepris par l’Institut
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p182-t151 pages=182 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6533,7 +6363,6 @@ Prélevée de 4,9 M€ en raison notamment du travail entrepris par l’Institut
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 183 -->
 
 <!-- tableau id=p183-t136 pages=183 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6555,7 +6384,6 @@ Prélevée de 4,9 M€ en raison notamment du travail entrepris par l’Institut
 # PROGRAMME 151 : Français à l'étranger et affaires consulaires
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6584,7 +6412,6 @@ Responsable du programme n° 151 : Français à l'étranger et affaires consulai
 - Une annulation de crédits par la loi de fin de gestion 2023 pour 2 M€ en AE et CP HT2.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 ##### En prenant en compte ces mouvements, les crédits disponibles s’établissaient à 142 M€ en AE et 142,8 M€ en CP. 98,4 % de ces crédits (139,5 M€ en AE et 140,5 M€ en CP) ont été consommés au cours d’un exercice budgétaire marqué par les éléments suivants :
 
@@ -6611,7 +6438,6 @@ Les décisions du Conseil constitutionnel ayant conduit à l’annulation de l�
 En 2023, une augmentation de l’activité du réseau consulaire demeure constatée soulignant à nouveau le retour à un fonctionnement d’avant la crise sanitaire. Les cibles de l’objectif n° 1 ont pu globalement être atteintes dans un contexte de renforcement des effectifs des services consulaires et des visas. La réalisation des taux de dématérialisation (objectif n° 2) est inférieure à la cible du fait d’incidents informatiques ayant eu un impact significatif sur le taux de dématérialisation de demande d’acte d’état-civil et d’une stabilisation des demandes d’inscription au Registre des Français à l’étranger après la hausse notable en 2022 liée aux élections présidentielles et législatives.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6626,7 +6452,6 @@ En 2023, une augmentation de l’activité du réseau consulaire demeure constat
 ##### INDICATEUR 2.1 : Dématérialisation des services consulaires
 
 <!-- p. 189 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 189 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6676,7 +6501,6 @@ La lecture de cet indicateur suppose des précautions méthodologiques car il ne
 Après la forte hausse de 2022, effet de rattrapage post-crise sanitaire, le volume de documents « administration des Français » (1.) a continué d’augmenter en 2023, en particulier s’agissant des titres d’identité et de voyage (passeports, cartes nationales d’identité, passeports d’urgence). Cette activité va très probablement se maintenir à un niveau aussi élevé en 2024, compte tenu de plusieurs facteurs (entrée en vigueur d’ETIAS, engouement pour la nouvelle CNIE). Le nombre d’ETPT ayant progressé en 2023 dans le secteur de l’Administration des Français, l’indicateur demeure quasi stable.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Actes d’état civil : établissement et transcription (SCEC)
 
@@ -6716,7 +6540,6 @@ Sous-indicateur 1.2.4. : données communiquées par le service central d’état
 Sous-indicateur 1.2.5. : données extraites de l’application réseau mondial (RMV) et de France Visas
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 Méthode de calculs
 
@@ -6755,7 +6578,6 @@ Les délais de délivrance, compte tenu de deux incidents informatiques majeurs 
 La forte reprise de la demande amorcée en 2022 s’est poursuivie en 2023. La remontée en puissance des moyens de traitement est effective depuis le 1er septembre 2023 et se poursuivra en 2024 grâce à la création de nouveaux ETPT et à la rationalisation de l’organisation des services des visas entamée en 2023. À noter depuis le début de l’année 2023, toutes les demandes de visas traitées par France Visas sont soumises à des contrôles sécuritaires renforcés (CSR). Le délai de traitement d’une demande de visa est donc rallongé.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Simplifier les démarches administratives
 
@@ -6799,7 +6621,6 @@ La fiabilisation des flux de données s’est améliorée au dernier trimestre m
 Les Français de l’étranger réalisent de plus en plus de démarches en ligne comme celle de l’inscription au registre des Français établis hors de France sur le site « www.service-public.fr ». Depuis plusieurs années, cette démarche dématérialisée remporte un certain succès dans la mesure où elle facilite l’accomplissement de certaines démarches consulaires. Après la hausse exceptionnelle de 2022, effet des élections présidentielle et législatives qui ont incité les Français à s’inscrire au Registre, ce taux a baissé à 35 % en 2023.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 ## Présentation des crédits
 
@@ -6842,7 +6663,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6877,7 +6697,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 <!-- tableau id=p195-t222 pages=195 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6919,7 +6738,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6961,7 +6779,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 <!-- tableau id=p197-t136 pages=197 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -6991,7 +6808,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -7034,7 +6850,6 @@ Crédits de titre 2 : aucun amendement en PLF 2023 n’est venu modifier les cr�
 Crédits de titre 2 : aucun changement n’est venu modifier la maquette sur les crédits du programme 151.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 199 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7072,7 +6887,6 @@ Le rattachement de crédits sur l’attribution de produits n° 2-2-00475 a fait
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Crédits de titre 2
 
@@ -7122,7 +6936,6 @@ Par catégorie LOLF, l’exécution 2023 par rapport au plafond LFI s’établit
 La consommation du programme 151 s’établit au total à 3 164 ETPT pour une dotation de 3 259 ETPT (soit 98,6 %). L’approche par catégorie présentée supra concerne l’ensemble des programmes.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 201 -->
 
 <!-- tableau id=p201-t150 pages=201 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -7177,7 +6990,6 @@ Le schéma d’emplois traduit la hausse du plafond ministériel du MEAE et s’
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p202-t136 pages=202 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -7227,7 +7039,6 @@ Le Quai d’Orsay s’engage pour la jeunesse en recrutant des apprentis. L’au
 Le montant de la contribution employeur au compte d’affectation spéciale « Pensions » a été de 29,4 M€ pour les personnels civils (calculé sur la base d’un taux de 74.6 %). Le montant des allocations de retour à l’emploi versées en 2023 est de 0,16 M€ pour 14 bénéficiaires.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 203 -->
 
 <!-- tableau id=p203-t150 pages=203 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -7277,7 +7088,6 @@ Le montant des mesures catégorielles s’élève à +0,65 M€. Les mesures gé
 La ligne « Rebasage de dépenses au profil atypique - hors GIPA » correspond notamment au rebasage de +0,22 M€ au titre du compte épargne-temps.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLR – RAP – Budget général / Budget annexe -->
 
 Les autres variations des dépenses de personnel sont exécutées à hauteur de 4,30 M€. Elles se décomposent comme suit :
 
@@ -7324,7 +7134,6 @@ Les coûts moyens constatés des catégories LOLF G1 (Titulaires/CDI en administ
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 205 -->
 
 L’enveloppe consacrée aux mesures catégorielles sur le périmètre ministériel s’est élevée en 2023 à +9,9 M€ dont +0,7 M€ sur le programme 151 et a permis de financer les principales mesures suivantes :
 
@@ -7343,7 +7152,6 @@ L’enveloppe consacrée aux mesures catégorielles sur le périmètre ministér
 - le coût lié à la revalorisation du groupe d’indemnité de résidence des secrétaires de chancellerie.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p206-t171 pages=206 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7377,7 +7185,6 @@ L’enveloppe consacrée aux mesures catégorielles sur le périmètre ministér
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 207 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 207 -->
 
 ### Justification par action
 
@@ -7421,7 +7228,6 @@ Pole Assemblée des Français de l’étranger (AFE) Dotation en LFI : 2,32 M€
 Consommation CP : 2,15 M€
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses les plus importantes de l’AFE sont essentiellement liées aux indemnités et allocations d’assurance des élus. La répartition des dépenses 2023 s’est établie comme suit :
 
@@ -7450,7 +7256,6 @@ Le SCEC est engagé dans une expérimentation de dématérialisation de l’éta
 Dotation en LFI : 0,77 M€ Consommation AE : 0,62 M€ Consommation CP : 0,64 M€
 
 <!-- p. 209 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 209 -->
 
 - Acheminement de titres sécurisés
 
@@ -7479,7 +7284,6 @@ Dotation en LFI : 0,18 M€ Consommation AE : 0,14 M€
 Consommation CP : 0,17 M€ En 2023, le budget dédié à la communication a été prioritairement utilisé pour assurer la diffusion d’informations concrètes sur les démarches consulaires (sur toutes les thématiques consulaires). Il a également permis l’actualisation des brochures et livrets, l’organisation et la participation à des conférences spécialisées sur la préparation à l’expatriation et la mise en œuvre d’une campagne de communication pour les élections législatives partielles qui se sont tenues en mars 2023.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLR – RAP – Budget général / Budget annexe -->
 
 L’information régulière des usagers dans les domaines relevant de l’action consulaire en faveur des Français résidents ou de passage à l’étranger passe également par une présence accrue sur les réseaux sociaux (France Consul@ire) avec la création d’un compte LinkedIn dédié depuis le 1er janvier 2023 et la mise en ligne de plusieurs webinaires sur la chaîne Youtube France Consulaire. Des partenariats ont été conclus avec des médias spécialisés pour relayer l’information consulaire à destination des Français de l’étranger. Enfin, les crédits 2023 ont financé l’organisation des Journées du Réseau consulaire (100 % en présentiel à Paris) et des actions de communication et de formation internes (formation des nouveaux agents de la DFAE notamment).
 
@@ -7508,7 +7312,6 @@ La consommation des crédits liés à la lutte contre la fraude, certes inférie
 - En raison de la fermeture d’ambassades dans des pays où les levées d’actes sont payantes (Soudan notamment), les dépenses prévues n’ont pas pu être réalisées.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 211 -->
 
 - Service France consulaire
 
@@ -7541,7 +7344,6 @@ La ventilation des 2,52 M€ accordés en LFI a évolué en cours d’année en 
 -Le remplacement, la maintenance et l’achat de nouveaux matériels TES à destination des postes consulaires permettant le recueil des demandes de passeports et cartes d’identité (180 k€) ; - La modernisation de la sphère REGISTRE soit dans le cadre du maintien de l’existant ou de la mise en œuvre de REGISTRE FDE (respectivement 115 et 220 k€) ; - L’adaptation de l’application ELECTIS en raison de la refonte du Répertoire électoral unique REU (150 k€) ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLR – RAP – Budget général / Budget annexe -->
 
 -La mise en place du vote par internet pour les élections législatives et les élections législatives partielles pour 3 circonscriptions (85 k€) ;
 
@@ -7568,7 +7370,6 @@ En plus des modalités de vote classiques, le vote par internet est proposé aux
 En 2023, un budget de 0,17 M€ en AE et 0,31 M€ en CP était prévu. La solution de vote utilisée lors des élections législatives partielles 2023 a été homologuée le 10 mars 2023. L’annonce le 20 janvier 2023 de la tenue d’élections législatives partielles sur trois circonscriptions dont le scrutin 2022 a été annulé sur décisions du Conseil Constitutionnel a nécessité la révision des prévisions de dépenses pour l’année 2023. Comme le prévoit la clé de répartition entre le MEAE et le MIOM, cette activité a été abondée par un transfert en gestion pour la part incombant au MIOM à hauteur de 0,4 M€. Par ailleurs, un report de CP de 0,12 M€ a été obtenu pour le financement des charges à payer de 2022.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 213 -->
 
 Ainsi, 0,77 M€ de crédits ont financé les développements de la solution visant à renforcer la sécurité, l’organisation de tests et d’audits précédant l’élection, son organisation durant les deux tours du scrutin en mars et en avril 2023 (tenue de l’élection, envoi des codes par SMS et courriels, fiabilisation des données, renvoi des codes et l’assistance aux électeurs).
 
@@ -7599,7 +7400,6 @@ Consommation AE : 0,27 M€ Consommation CP : 0,27 M€
 Dans le cadre de l’organisation des élections législatives partielles du printemps 2023 pour les circonscriptions 2, 8 et 9 des Français de l’étranger, les dépenses à l’étranger ont concerné les frais de fonctionnement des bureaux de vote dans les consulats et ambassades et les frais liés à l’organisation de tournées consulaires.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CRÉDITS D’INVESTISSEMENT
 
@@ -7636,7 +7436,6 @@ Consommation CP : 0,33 M€ Les crédits d’intervention de la Mission de l’a
 En 2023, les crédits de subvention de la MAI ont permis de financer à hauteur de 171 k€ euros des projets présentés par des organismes actifs dans le domaine de l’adoption internationale en France : Agence Française de l’Adoption, organismes autorisés pour l’adoption (OAA), associations de personnes adoptées, Service social international (SSI-France). Ce soutien financier s’est accompagné d’un contrôle rigoureux de l’utilisation des fonds publics après remise des comptes rendus et justificatifs. La dépense a été atténuée en gestion 2023 à hauteur de 47 k€ euros ; en effet, des subventions versées en 2022 et 2023 ont été partiellement remboursées, les objectifs fixés n’ayant pas été totalement remplis.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 215 -->
 
 Les crédits de coopération, transférés en 2019 sur le P151, ont permis de financer à hauteur de 206 k€ des projets consacrés à la prévention des abandons d’enfants, la réintégration familiale d’enfants placés ou la prise en charge d’enfants non adoptables. Elle a également apporté son soutien au renforcement des capacités opérationnelles des acteurs locaux de la protection de l’enfance par le financement d’actions de formation en Côte d’Ivoire (rédaction d’un manuel de procédures). En revanche, la MAI a mis fin aux projets de coopération mis en œuvre directement par les administrations des pays d’origine et privilégie dorénavant les projets de renforcement des capacités mis en œuvre par des organisations internationales (Service social international, UNICEF, Bureau permanent de la Conférence de La Haye). En 2024, la MAI accordera une priorité aux projets de coopération visant à accompagner la recherche des origines ou à faciliter la conservation des archives de l’adoption internationale dans les pays d’origine.
 
@@ -7657,7 +7456,6 @@ Le budget annuel du pôle rapatriement comprend comme en 2022 les évacuations s
 - Hospitalisations à l’étranger Dans certains cas, lorsqu’un Français nécessite d’être hospitalisé en urgence, le MEAE peut prendre en charge certains frais liés à l’hospitalisation à l’étranger. Ces dispositifs de financement s’appliquent à des ressortissants en situation d’indigence avérée et obéissent, tout comme les rapatriements sanitaires, à une logique d’avance de frais accordée sur engagement de remboursement. Trois hospitalisations d’urgence à l’étranger ont été prises en charge en 2023 (aucune en 2022).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLR – RAP – Budget général / Budget annexe -->
 
 - Subventions aux organismes d’aide
 
@@ -7680,7 +7478,6 @@ Consommation CP : 14,9 M€
 Pour l’exercice 2023, 15,2 M€ étaient disponibles pour les aides sociales directes après application de la réserve de précaution (5 %) et du surgel (1 %) sur les 16,2 M€ inscrits en LFI. 15,1 M€ de crédits d’aide sociale ont été délégués aux postes diplomatiques et consulaires après la tenue de la Commission permanente pour la protection sociale des Français de l’étranger (CPPSFE) réunie en mars 2023. A l’occasion de cette commission, après des années 2021 et 2022 marquées par la hausse des taux de base dans la plupart des pays, l’effort en direction des Français de l’étranger les plus démunis s’est poursuivi en maintenant les taux de base accordés en 2022 tout en accordant des hausses ciblées permettant de bénéficier au plus grand nombre de Français dans les pays les plus affectés par la conjoncture économique mondiale dégradée. Les taux de base ont ainsi été relevés dans 18 pays (soit 31 postes) au profit de 1 112 allocataires en 2023 (soit 26,2 % des bénéficiaires). En exécution, ce sont 14,9 M€ d’aides sociales directes qui ont bénéficié aux Français de l’étranger en difficulté. La différence entre les mesures validées après avis de la CPPSFE et les dépenses exécutées est due aux départs, aux décès ou encore à la sortie des allocataires du dispositif notamment du fait de la hausse de leurs revenus.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 217 -->
 
 <!-- tableau id=p217-t140 pages=217 -->
 - **Titre** : Par type d’aide, les dépenses 2023 ont été ventilées de la façon suivante :
@@ -7720,7 +7517,6 @@ Dotation en LFI : 2 M€ Consommation AE : 1,55 M€ Consommation CP : 1,55 M€
 Le STAFE, créé en 2018, repose sur l’attribution de subventions aux associations porteuses de projets dont l’objet est de nature éducative, caritative, culturelle ou d’insertion socio-économique et qui contribuent au soutien des Français à l’étranger.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, les crédits alloués à la campagne STAFE s’élevaient à 2 M€ en LFI. Dans un contexte de reprise encore partielle des projets par les associations après la crise sanitaire, 198 subventions (contre 192 en 2022) ont été accordées à la suite de la réunion de la commission consultative du STAFE, pour un montant de 1,57 M€ (contre 1,37 M€ en 2022). Trois projets n’ayant pu être réalisés en cours d’année, la consommation s’est finalement établie à 1,55 M€. Le reliquat disponible a permis de verser une subvention complémentaire à la Caisse des Français de l’Étranger en fin d’année.
 
@@ -7752,7 +7548,6 @@ Les montants disponibles au titre de l’exercice 2023 ont ainsi été portés �
 Au total, ce sont 106,16 M€ qui ont pu être attribués en commission à l’occasion de la campagne de bourses 2023. 23 790 bourses scolaires ont ainsi été attribuées pour 28 273 demandes instruites. Les campagnes 2022/2023 du rythme nord et 2023 du rythme sud ont enregistré une baisse de 4,14 % du nombre de bénéficiaires.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 219 -->
 
 Dans un objectif de résorption progressive de l’excédent de trésorerie (« soulte ») enregistré par AEFE depuis 2015, les crédits alloués en 2022 avaient été ponctuellement réduits, sans impact cependant sur le volume de bourses scolaires attribué. En effet, la situation économique dégradée dans de nombreux pays et le contexte inflationniste généralisé avaient massivement affecté la consommation des bourses (hausse des frais de scolarité, des bourses parascolaires, perte au change notamment). La dotation de l’AEFE au titre des aides à la scolarité comprenait également 1,31 M€ pour l’aide à la scolarisation des élèves en situation de handicap (AESH). Depuis septembre 2021, ce dispositif d’aide a été étendu à toutes les familles résidant à l’étranger dont un enfant (boursier ou non) en situation de handicap est inscrit dans un établissement du réseau, indépendamment des revenus des parents. Afin de faire face à l’augmentation du nombre de familles éligibles à ce dispositif, l’enveloppe réservée avait dès 2022 été portée de 0,31 M€ à 1,31 M€. En 2023, cette mesure a bénéficié à 249 élèves.
 
@@ -7786,7 +7581,6 @@ Consommation AE : 0,14 M€ Consommation CP : 0,14 M€
 Les crédits du fonds de concours « Remboursement par le Fonds européen pour les frontières extérieures des dépenses liées à la politique des visas » ont permis en 2023 la mise en œuvre de trois projets pluriannuels conduits par le MEAE depuis 2022 qui ont fait l’objet, en mars 2023, d’une décision de subvention par la Direction Générale des Étrangers en France (DGEF) du MIOM, autorité de gestion, au titre du fonds européen « Instrument de Gestion des Frontières et des Visas » (IGFV, anciennement fonds FSI) :
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLR – RAP – Budget général / Budget annexe -->
 
 - Missions d’audit et formation des agents des services des visas : en 2023, 17 missions à but d’audit et de formation ont été effectuées dans les postes et un stage destiné à 15 agents visas de recrutement local a été organisé à Nantes pour un montant total de 76 k € ;
 
@@ -7803,7 +7597,6 @@ Depuis le 1er janvier 2022, le programme 151 est chargé de la gestion des frais
 En 2023, afin de traiter un stock de décisions de justice conséquent (3 287 décisions au 1er janvier), la cellule dédiée bénéficiait d’une enveloppe de 1,7 M€ en LFI, complétée par un remboursement de 1,13 M€ du ministère de l’Intérieur et des Outre-mer, en atténuation de dépenses. Un renforcement des moyens (688 k€ reployés en fin de gestion) a permis de réduire le stock de 21 % (2 599 dossiers en instance de paiement au 31 décembre) alors que le flux entrant augmentait de 38 % en 2023.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 221 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

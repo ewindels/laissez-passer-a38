@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -115,7 +112,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçus à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 Participation de la France au désendettement de la Grèce ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -143,7 +139,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -178,7 +173,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -193,7 +187,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs
 
@@ -208,7 +201,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -233,7 +225,6 @@ Ces revenus seraient reversés à la Grèce deux fois par an, en juin et décemb
 Le transfert sur le compte du MES des revenus perçus au titre des années 2017 et 2018 et réservés en loi de finances n’a pas eu lieu sur ces années en l’absence d’instructions reçues de la part du MES.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -268,7 +259,6 @@ Le transfert sur le compte du MES des revenus perçus au titre des années 2017 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -294,7 +284,6 @@ Le transfert sur le compte du MES des revenus perçus au titre des années 2017 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -329,7 +318,6 @@ Le transfert sur le compte du MES des revenus perçus au titre des années 2017 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -360,7 +348,6 @@ Le transfert sur le compte du MES des revenus perçus au titre des années 2017 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 <!-- tableau id=p019-t161 pages=19 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -395,7 +382,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -404,7 +390,6 @@ Concernant la restitution des revenus sur les titres grecs détenus en compte pr
 Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres, les versements de la Banque de France seront effectués annuellement, de sorte que les AE seront ouvertes et consommées annuellement, au même rythme que les CP.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -447,7 +432,6 @@ Les montant restituables sous condition à la Grèce au titre des années 2017 (
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -470,7 +454,6 @@ L’accord de l’Eurogroupe du 22 juin 2018 a réactivé le dispositif. Il conf
 Les montants restituables sous condition à la Grèce au titre des années 2017 (183 M€) et 2018 (148 M€), inscrits en loi de finances en prévision de l’accord de l’Eurogroupe du 22 juin 2018, n’ont pas été versés sur le compte dédié auprès du MES en l’absence de consigne en ce sens donnée par le MES. L’opération devrait être reportée à 2019.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -481,7 +464,6 @@ Les montants restituables sous condition à la Grèce au titre des années 2017 
 Bilan stratégique du rapport annuel de performances 24
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -496,7 +478,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 Le compte d’affectation spéciale est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2020. Si les conventions du 3 mai 2012 et du 26 juin 2013 devaient être révisées durant cette période et si un reversement à la Banque de France devait être décidé dans ce cadre, le présent programme serait doté des crédits nécessaires à ce reversement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -529,7 +510,6 @@ Le compte d’affectation spéciale est ouvert du 1er septembre 2012 jusqu’au 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 

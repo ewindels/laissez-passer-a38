@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -124,7 +122,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Développement agricole et rural Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -159,7 +156,6 @@ Riche d’ambitions renouvelées, il est articulé autour d’un nombre réduit 
 - Renforcer la gestion intégrée de la santé animale et végétale, en développant la place des mesures préventives ou alternatives à l’utilisation de produits phytosanitaires de synthèse ou d’antimicrobiens (gestion de l’assolement, sélection génétique, biocontrôle, méthodes de biosécurité, gestion mécanique, etc ), en particulier pour anticiper et préparer des évolutions réglementaires telles que le non-renouvellement de l’approbation de substances actives au niveau européen, en synergie avec les actions des plans Ecophyto et Ecoantibio.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 - Un enjeu sociétal particulièrement prégnant :
 
@@ -186,7 +182,6 @@ Deux modalités principales sont retenues pour la mise en œuvre de la mission 
 Une attention particulière sera portée à la mise en œuvre d’actions d’animation et de capitalisation transversale sur les différentes thématiques prioritaires, de manière à favoriser la coordination des travaux, à mesurer les avancées et à mobiliser l’ensemble des acteurs dans une logique de résultat.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Développement agricole et rural Mission 11 -->
 
 ### PRINCIPALES RÉFORMES
 
@@ -217,7 +212,6 @@ La mission a pour principaux objectifs:
 - Renforcer le continuum entre recherche et innovation agricole pour accélérer l'émergence et l'appropriation d'innovations répondant aux enjeux d'une quadruple performance sociale, économique, sanitaire et environnementale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -234,7 +228,6 @@ La mission a pour principaux objectifs:
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Développement agricole et rural Mission 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -251,7 +244,6 @@ Depuis la LFI 2015, l'intégralité de la collecte de la taxe due par les exploi
 Pour 2022, l'estimation de recettes est maintenue à 126 M€
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -271,7 +263,6 @@ Pour 2022, l'estimation de recettes est maintenue à 126 M€
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Développement agricole et rural Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -288,7 +279,6 @@ Pour 2022, l'estimation de recettes est maintenue à 126 M€
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -317,7 +307,6 @@ Pour 2022, l'estimation de recettes est maintenue à 126 M€
 ### MINISTRE CONCERNÉ : JULIEN DENORMANDIE, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -348,7 +337,6 @@ OBJECTIF 1 Orienter l’action des structures chargées du conseil aux agriculte
 ### INDICATEUR 1.2 Nombre d'agriculteurs impliqués dans des groupes en transition agroécologique (GIEE- 30 000)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement et transfert en agriculture Programme n° 775 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -383,7 +371,6 @@ Mode de calcul : nombre de documents constatés en fin d'année N.
 Sources des données : La base de données RD-Agri est gérée par l'ACTA. Le MAA demandera à la fin de chaque année civile à l'ACTA de lui fournir la donnée « nombre de documents déposés par les chambres d'agriculture, les ONVAR et les GIEE sur le site RD-Agri au 31 décembre ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -414,7 +401,6 @@ L'état initial (valeur de l'indicateur fin 2020) est connu : le nombre des agr
 Une estimation provisoire de la valeur de l’indicateur pour 2021 et 2022 (+2000/an) laisse à penser qu’il pourrait atteindre voir dépasser 23 000 agriculteurs fin 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -441,7 +427,6 @@ Une estimation provisoire de la valeur de l’indicateur pour 2021 et 2022 (+200
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -466,7 +451,6 @@ Une estimation provisoire de la valeur de l’indicateur pour 2021 et 2022 (+200
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -481,7 +465,6 @@ Une estimation provisoire de la valeur de l’indicateur pour 2021 et 2022 (+200
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -506,7 +489,6 @@ Le ministre chargé de l’agriculture arrête chaque année la répartition des
 - le conseil scientifique de l'APCA et d'autres comités scientifiques en tant que de besoin.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 25 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -542,7 +524,6 @@ Totaux 60 480 000 1 749 550 0 0
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -592,7 +573,6 @@ Les crédits de l’action 1 : « développement et transfert » assurent le 
 - 4 950 000 € en AE=CP, d'appels à projets régionaux portés par les DRAAF en appui aux GIEE ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 27 -->
 
 ### ACTION 0,1 %
 
@@ -620,7 +600,6 @@ Les crédits de cette sous-action financent les actions support du programme 775
 Les crédits de l’action 2 permettent de couvrir les frais de logistique afférents à la gestion et à la mise en œuvre des programmes et projets (organisation de réunions techniques, logiciels, frais de déplacements d'experts et membres de commissions et de jury, etc.).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -654,7 +633,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 29 -->
 
 <!-- tableau id=p029-t140 pages=29 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -683,7 +661,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 ### MINISTRE CONCERNÉ : JULIEN DENORMANDIE, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -706,7 +683,6 @@ Un point d’attention particulier est porté à l’ancrage de l’action des I
 Par ailleurs, il est nécessaire d’assurer une émulation et une mobilisation de l’ensemble des acteurs du continuum entre recherche, enseignement et développement pour élargir le spectre des innovations, favoriser les collaborations entre ces organismes et les acteurs économiques et ainsi accélérer l’adoption de ces nouvelles connaissances sur le terrain. C’est l’objet des trois appels à projets (AAP) lancés dans le cadre du programme 776 pour l’obtention de financements pluriannuels à partir de 2022. Ces AAP sont en nombre limité, avec des modalités administratives et financières communes, afin d’assurer leur lisibilité vis-à-vis des acteurs du développement agricole et rural et d’en diminuer les coûts de gestion. Les projets déposés devront répondre obligatoirement aux enjeux prioritaires définis dans le PNDAR en priorité à une échelle nationale. L’évaluation des projets sera réalisée par des jurys scientifiques et techniques spécifiques et la désignation finale des lauréats par le ministère en charge de l’agriculture sur la base de cette évaluation.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Recherche appliquée et innovation en agriculture PRÉSENTATION STRATÉGIQUE Programme n° 776 33 -->
 
 Pour le(s) thème(s) du PNDAR dans lesquels ils s’inscrivent, les projets auront pour finalités respectives :
 
@@ -732,7 +708,6 @@ Des actions transversales à l’ensemble de la mission DAR seront mises en plac
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -778,7 +753,6 @@ Le taux de succès du réseau ACTA-ITA rapporte le nombre annuel de projets laur
 La subvention prévisionnelle indique la valeur absolue de la somme des subventions prévisionnelles attribuées.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 35 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -826,14 +800,12 @@ Le sous-indicateur 1 correspond à la somme du nombre annuel de participants à 
 Le sous-indicateur 2 correspond à la somme du nombre annuel de visites sur les sites internet animés par les ITA et le nombre de visites sur les webinaires et chaînes vidéos
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Ces indicateurs reflètent la capacité du réseau ACTA-ITA à communiquer directement sur les résultats obtenus auprès des conseillers agricoles, des techniciens et agriculteurs. En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière est attendue. Le réseau ACTA-ITA s'est rapidement adapté à la situation de crise sanitaire en développant une offre de formation en distanciel et de contenus web, ce qui permet d'anticiper une croissance plus rapide que prévue de cet indicateur.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -860,7 +832,6 @@ Ces indicateurs reflètent la capacité du réseau ACTA-ITA à communiquer direc
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -885,7 +856,6 @@ Ces indicateurs reflètent la capacité du réseau ACTA-ITA à communiquer direc
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 39 -->
 
 <!-- tableau id=p039-t226 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -901,7 +871,6 @@ Ces indicateurs reflètent la capacité du réseau ACTA-ITA à communiquer direc
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -918,7 +887,6 @@ Ces indicateurs reflètent la capacité du réseau ACTA-ITA à communiquer direc
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -954,7 +922,6 @@ Totaux 65 520 000 22 470 917 8 608 407 25 871 702
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1014,7 +981,6 @@ Le soutien financier apporté par le programme 776 porte sur les actions relevan
 Des actions en accompagnement aux programmes pluriannuels et annuels des instituts techniques agricole peuvent également être mises en œuvre, de manière réactive à des besoins émergents prioritaires ciblés.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 L’ensemble de ces actions sont développées en mode projet et sont soumises à l'accord préalable du ministère chargé de l'agriculture, qui s'assure de leur adéquation aux objectifs du PNDAR, de leur cohérence avec le contrat d'objectifs de l'ACTA et de la pertinence des impacts visés. Les réalisations font l'objet d'un suivi annuel par la direction générale de l’enseignement et de la recherche dans le cadre d’un dialogue régulier avec chaque institut, le conseil d’orientation scientifique et technique de l’ACTA et enfin par l’analyse systématique du rapport annuel de réalisation présenté pour paiement du solde.
 
@@ -1035,7 +1001,6 @@ Les dossiers sont évalués par un jury spécifique à chaque appel à projets q
 Chaque projet est suivi par un comité de pilotage et fait l’objet en général d'un rapport à mi-parcours et d’un rapport final, systématiquement analysés avant versement du solde.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1091,7 +1056,6 @@ L'augmentation des crédits de la fonction support permettra de couvrir des beso
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1133,7 +1097,6 @@ Dans le nouveau PNDAR 2022-2027, FranceAgrimer sera chargé de la mise en œuvre
 Le montant 2022 transféré à l’opérateur sera donc plus élevé que les années précédentes.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 

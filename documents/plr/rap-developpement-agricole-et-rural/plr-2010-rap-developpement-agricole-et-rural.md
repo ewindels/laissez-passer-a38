@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -93,7 +92,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -104,7 +102,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -137,7 +134,6 @@ Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -150,7 +146,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -174,7 +169,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -190,7 +184,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -211,7 +204,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 775
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Développement et transfert en agriculture Programme n° 775 15 -->
 
 ### PROGRAMME 775
 
@@ -228,7 +220,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -259,7 +250,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs de faç
 ### INDICATEUR 1.1 Nombre d’engagements formalisés portant sur une démarche d’agriculture durable
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Développement et transfert en agriculture CRÉDITS DU PROGRAMME Programme n° 775 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -298,7 +288,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs de faç
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -329,7 +318,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs de faç
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Développement et transfert en agriculture CRÉDITS DU PROGRAMME Programme n° 775 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -349,7 +337,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs de faç
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -382,7 +369,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs de faç
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 775 Développement et transfert en agriculture 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -403,7 +389,6 @@ Action n°01 (99,82%)
 Action n°02 (0,18%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -434,7 +419,6 @@ ACTION n° 01 : Développement et transfert
 ACTION n° 02 : Fonction support
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 775 Développement et transfert en agriculture 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -467,7 +451,6 @@ Mode de calcul : L’indicateur comptabilise le nombre d’engagements formalis�
 La valeur chiffrée de l'indicateur est provisoire car les données relatives aux exploitations ayant souscrit un contrat agro-environnemental en 2010 ne sont pas disponibles en raison de problèmes d’ordre technique survenus lors des engagements 2010 des mesures agro-environnementales (MAE). Ces données devraient être connues en avril 2011. En attendant ces données définitives, pour les MAE ce sont les données 2009 qui ont été reprises. On peut toutefois estimer que l’indicateur va augmenter de 3 % par rapport à 2009. La majeure partie de cette augmentation est due à la croissance du nombre d'exploitations agricoles converties à l'agriculture biologique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -490,7 +473,6 @@ La valeur chiffrée de l'indicateur est provisoire car les données relatives au
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 25 -->
 
 <!-- tableau id=p025-t184 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -530,7 +512,6 @@ La valeur chiffrée de l'indicateur est provisoire car les données relatives au
 80 % des crédits de paiements ont été versés sur des autorisations d’engagement de l’année. Les 20 % restants correspondent à des engagements non couverts par des CP au 31/12/2009 (appels à projets lancés les années précédentes, programmes pluriannuels des instituts techniques).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -581,7 +562,6 @@ L’exécution  réelle est de 49 874 140 € en AE et 49 246 351 € en CP. Des
 - 1 986 000 € en AE et CP pour Tête de réseaux pour l’appui méthodologique aux entreprises (TRAME).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 27 -->
 
 Le programme « Développement et transfert en agriculture » a pour objectif la diffusion des connaissances, le transfert et la généralisation des innovations issues des résultats de la recherche, des études et des expérimentations auprès des agriculteurs et des entreprises du secteur agricole. Il s’appuie notamment sur le réseau des chambres d’agriculture, des coopératives et des ONVAR. Ce programme est défini en cohérence avec les objectifs du Programme national de développement agricole et rural (PNDAR).
 
@@ -617,7 +597,6 @@ Ces crédits ont financé les frais de logistique inhérents à la gestion et à
 # PROGRAMME 776
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Recherche appliquée et innovation en agriculture Programme n° 776 29 -->
 
 ### PROGRAMME 776
 
@@ -634,7 +613,6 @@ Ces crédits ont financé les frais de logistique inhérents à la gestion et à
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -661,7 +639,6 @@ D’importants chantiers en 2010 ont également porté sur les adaptations de l�
 Ainsi, les impulsons données par le pilotage du programme, tant sur le plan des thématiques que des modalités de coopération entre les acteurs de l’innovation, entraînent des évolutions favorables, améliorant le niveau de qualité scientifique et technique au bénéfice de l’agriculture et répondant aux enjeux environnementaux.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 776 Recherche appliquée et innovation en agriculture 31 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -670,7 +647,6 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT), rapportés aux financements de l’appel à projets.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -709,7 +685,6 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Recherche appliquée et innovation en agriculture CRÉDITS DU PROGRAMME Programme n° 776 33 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -740,7 +715,6 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p034-t236 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -762,7 +736,6 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 (*) y.c. FDC et ADP
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Recherche appliquée et innovation en agriculture CRÉDITS DU PROGRAMME Programme n° 776 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -795,7 +768,6 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -816,7 +788,6 @@ Action n°01 (99,73%)
 Action n°02 (0,27%)
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 776 Recherche appliquée et innovation en agriculture 37 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -847,7 +818,6 @@ ACTION n° 01 : Recherche appliquée et innovation
 ACTION n° 02 : Fonction support
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -874,7 +844,6 @@ Par ailleurs, l’intérêt du travail partenarial est désormais bien perçu pa
 Ces raisons expliquent le repositionnement de la valeur de l’indicateur autour d’une proportion de l’ordre de 50 % (53 % en 2010) de projets sélectionnés et étant en lien avec des RMT ou des UMT.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -897,7 +866,6 @@ Ces raisons expliquent le repositionnement de la valeur de l’indicateur autour
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p040-t180 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -960,7 +928,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2010 se déclin
 - 28 835 € pour les dossiers de 2009.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1007,7 +974,6 @@ Dans le cadre de l'action « Améliorer l’efficience des intrants », le rése
 Dans le cadre de l’action « Concevoir des systèmes optimisant les ressources propres de l’exploitation », les ITA ont mis l’accent sur la connaissance des pratiques des agriculteurs au travers d’observatoires (réseaux d’élevage, réseaux de parcelles, enquêtes auprès d’agriculteurs) et la mise au point de systèmes de production.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Enfin, un investissement significatif a été réalisé sur l’action « Développer l’agriculture biologique » qui mobilise 6,7 % du financement des ITA provenant du CAS DAR.
 
@@ -1042,7 +1008,6 @@ Trois appels à projets ont été organisés en 2010 pour un montant de 13 M€.
 porté par ARVALIS - Institut du végétal.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 <!-- tableau id=p043-t178 pages=43 -->
 - **Titre** : ACTION n° 02 : Fonction support

@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission anciens combattants, mémoire et liens avec la Nation
 
@@ -63,7 +62,6 @@ Source : Cour des comptes
 [^1]: 1 000,0
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 3 -->
 
 ## Synthèse
 
@@ -86,7 +84,6 @@ Pour autant, en fin d’année, la situation du CAS Pensions, dispositif qui re�
 1 Imputés sur le programme 169 Reconnaissance et réparation en faveur du monde combattant, programme prépondérant des trois que compte la mission. Les deux autres sont les programmes n° 158 Indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale et n° 167 Lien entre la nation et son armée.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 économies en matière d’alimentation et de transport du fait de la suspension des journées défense et citoyenneté puis de leur reprise sous un format adapté. Ces économies ont donné lieu à des annulations de crédits par la loi de finances rectificatives de fin d’année.
 
@@ -95,7 +92,6 @@ Pour autant, en fin d’année, la situation du CAS Pensions, dispositif qui re�
 Aux ressources budgétaires de 2,089 Md€, la mission comprend 0,71 Md€ de dépenses fiscales (en très légère baisse par rapport à 2020), soit 33% des crédits de la loi de finances, dont l’évaluation demeure perfectible ce qui conduit la Cour à réitérer la recommandation formulée à ce sujet. La seconde recommandation formulée en 2020 a bien été prise en compte par le ministère et ne sera donc pas réitérée.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 5 -->
 
 # Recommandations
 
@@ -104,7 +100,6 @@ Aux ressources budgétaires de 2,089 Md€, la mission comprend 0,71 Md€ de d�
 2 Secrétariat général pour l’administration, Direction de la législation fiscale, Direction du budget.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -130,7 +125,6 @@ Aux ressources budgétaires de 2,089 Md€, la mission comprend 0,71 Md€ de d�
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 7 -->
 
 ## Introduction
 
@@ -149,7 +143,6 @@ La mission se caractérise aussi par le rattachement de six dispositifs de dépe
 3 Elle est aussi responsable du programme 169 Reconnaissance et réparation en faveur du monde combattant.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -168,7 +161,6 @@ La détermination des plafonds d’autorisations d’engagements et de crédits 
 ###### - L’absence d’indice tendant à accréditer l’hypothèse d’une surmortalité marquée des bénéficiaires de la dette viagère ;
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 9 -->
 
 ###### - Le niveau des crédits destinés à la journée défense et citoyenneté était fondé sur un rattrapage de 2020 et une reprise rapide de ces journées ; dans les faits, ces journées n’ont recommencé sous un format adapté, que le 8 juin 2021 ;
 
@@ -185,7 +177,6 @@ maladie (CNAM) des prestations versées à certains grands invalides de guerre a
 La mission a bénéficié de ressources supplémentaires de 25 M€ d’autorisations d’engagement et de 26 M€ de crédits de paiement portant le total des crédits disponibles pour l’année 2021 à 2 115 M€. Ce montant supplémentaire comprend 14.2 M€ de crédits 2020 reportés4 sur l’année 2021, 9.1 M€5 de fonds de concours et 2.8 M€ de crédits apporté par la loi de finances rectificatives (il s’agit d’un solde net, la LFR ayant annulé d’autres crédits sur la mission). 4 Dont 10.2 M€ imputés sur le programme 158, qui représentent 11% des crédits ouverts en LFI 2020. Ce report a été possible par application d’une dérogation au plafond des 3%. Comme en 2020, ces reports sont destinés à prévenir la survenance de dossiers à fort enjeux en matière d’indemnisations des victimes de spoliations. Par ailleurs, le programme 167 a bénéficié d’un report de 1.4 M€ au titre du fonds de concours « Taxe d’apprentissage et contributions diverses au financement du service militaire volontaire » d’une part, et de 0.9 M€ au titre notamment de la sous-consommations constatée sur les postes « alimentation » et « transports » des appelés participant aux journées de défense citoyenne (JDC). Le programme 169 a bénéficié d’un report de 1.7 M€ pour compléter notamment le financement de la dette viagère. 5 Par arrêté du 1er septembre 2021, le fonds de concours « Contribution du fonds social européen au financement du service militaire volontaire » a été ouvert à hauteur de 6.9 M€. 2.1 M€ de crédits ouverts au titre du fonds de concours « Contributions diverses au financement du service militaire volontaire ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Contrairement à l’exercice précédent, elle n’a pas fait l’objet de redotation en gestion. Les responsables de programme ont su faire face à l’ensemble des contraintes de gestion, notamment les effets d’un niveau moindre de sorties des dispositifs de prestations financés par le programme 169, en mobilisant l’ensemble des marges disponibles et en procédant à un pilotage fin de l’exercice. Dans ce cadre, l’exécution 2021 a conduit à consommer 99,3% des crédits disponibles (exécution : 2 101,3 M€), niveau déjà constaté en 2020.
 
@@ -198,7 +189,6 @@ Source : Cour des comptes
 Cette année, le niveau des fonds de concours est élevé. Le programme 167 « Liens entre la Nation et son armée » en est le principal bénéficiaire au titre des « Contributions diverses au financement du service militaire volontaire »6 (2,1 M€), des « Contributions du fonds social européen au 6 Pour le FdC « Contributions diverses au financement du service militaire volontaire » (code 1-2-00583), un montant total de 2 116 079,74 € a été ouvert en 2021 dont la décomposition est la suivante : 703 800€ ont été ouverts au titre de la convention régionale Grand Est signée en 2020 (arrêté du 19 mai 2021) ; 997 917,50€ ont été ouverts au titre de la convention passée avec la région Grand-Est signée en 2021 (arrêté du 14 septembre 2021) ; 403 080,02€ ouverts dans le cadre de la convention passée avec la région Nouvelle-Aquitaine signée en 2021 (arrêté du 4 octobre) ainsi que de moindres recettes d’un montant de 11 362,24 €.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 11 -->
 
 financement du service militaire volontaire »7 (6,8 M€) et dans une moindre mesure des remboursements de la Belgique au titre de l’entretien des sépultures8. Ces deux premiers postes prennent un caractère structurel au regard de l’engagement du ministère dans l’attribution de fonds européens.
 
@@ -213,7 +203,6 @@ De son côté, la gestion du programme 169 Reconnaissance et réparation en fave
 7 En 2021, le FdC « contribution du fonds social européen au financement du service militaire volontaire » (code 1-1-0644) a été ouvert par l’arrêté du 1er septembre 2021. Son montant est de 6 888 001 €. Les bilans intermédiaires de réalisation sont en cours d’instruction par le comité technique de la partie « versante » à savoir le ministère du Travail. 8 Concernant le fonds de concours « Remboursement par la Belgique des dépenses d’entretien des sépultures militaires belges en France » (code 1-3-00031), le montant rattaché en 2021 s’élève à 56 131,06€. 9 La loi n° 2021-953 du 19 juillet de finances rectificative pour 2021 a annulé 604 537 € (AE=CP) et la loi n° 2021-1549 du 1er décembre de finances rectificative (LFR) pour 2021 a annulé 4 343 131 € en AE 4 728 254 € en CP sur le programme 167.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 crédits votés en loi de finances initiale (75,4 M€) étaient ainsi inférieurs de 13,3 M€ au besoin financier. Des tensions sont également apparues sur la dette viagère. Pour faire face à ces derniers besoins financiers, le ministère a mobilisé les ressources du CAS Pensions constitués de crédits laissés sans emploi en fin d’année 2020. Début 2021, le solde des versements du programme 169 « Reconnaissance et réparation en faveur du monde combattant » au programme 743 « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » s’élevait ainsi à 4,68 M€, montant qui est venu abonder les ressources budgétaires disponibles
 
@@ -237,7 +226,6 @@ En complément, la réserve du programme 169 a été levée en totalité pour fi
 Cette situation a également conduit à devoir couvrir l’insuffisance de crédits par un décret de virement depuis le programme 167 excédentaire (0,77M€) puis, dans un second temps, par une ouverture de crédits de 18,17 M€ (AE=CP), au profit du P169, par la LFR du 1er décembre 2021. À cette dernière occasion, la totalité de la réserve du programme 167 a été annulée du fait de la constatation d’une sous-consommation (moindres dépenses dues à la mise en place de journées Défense et citoyenneté en format adapté), pour un montant de 7,47 M€. De son côté, au terme de la gestion 2021, le programme 158 s’est trouvé dans une situation de sous consommation de crédits estimée à 10,2 M€, ce qui a permis de procéder à une annulation de 10 M€, mesure qui s’est inscrite dans le cadre de l’équilibre général de la LFR. Au prix de ces mesures internes à la mission, qui représentent 17,67 M€ d’annulation pour 18,17 M€ d’ouverture de crédits, la gestion du programme 169 a pu s’achever à l’équilibre.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 13 -->
 
 ###### Crise sanitaire
 
@@ -248,7 +236,6 @@ Les mesures de soutien adoptées en 2021 sont dans la continuité de celles mise
 À ce stade, aucun risque susceptible de remettre en cause la trajectoire 2018-2022 n’a été identifié. Le développement des journées Défense et Citoyenneté (JDC) au format numérique, ainsi que la reconfiguration des JDC en présentiel sur une demi-journée (au lieu d’une journée entière) en raison de la crise sanitaire, ont conduit à des dépenses d’alimentation et de remboursement de transport inférieures aux prévisions. En revanche, les tensions constatées sur la dette viagère en 2020 puis en 2021 amènent à s’interroger sur la bonne prise en compte des données démographiques dans la prévision de dépenses des différentes allocations servies aux anciens combattants.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : LFI et exécution 2017-2021 (CP, Md€)
 
@@ -261,7 +248,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 15 -->
 
 ###### Les crédits de paiement de la mission de 2 101 M€ à la fin de l’exercice 2021 diminuent de 3,8 %10 par rapport à la consommation observée en 2020 (2 185,8 M€).
 
@@ -278,7 +264,6 @@ La mission est constituée à 95,5 % de crédits budgétaires d’intervention (
 10 Rythme comparable à celui constaté entre 2019 et 2020.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 de service public (69,94 M€), versées aux trois opérateurs11 de la mission, demeurent structurellement prépondérantes. Imputées au programme 169 elles représentent 70 % des dépenses de fonctionnement et progressent de 10,2 M€. Pour le solde, l’augmentation relevée en 2021 provient essentiellement de la consommation de ressources extrabudgétaires issues, en 2021, du fonds social européen et retranscrite par l’activité fonds de concours « Contribution du fonds Social européen au financement du SMV », à hauteur de 4,9 M€ et des actions de mémoire.
 
@@ -291,7 +276,6 @@ Pour mémoire, le titre 2, qui ne représente que 0,07% des crédits de la missi
 11 Office national des anciens combattants et victimes de guerre, l’institution nationale des invalides et l’ordre de la Libération - Conseil national des communes « Compagnon de la Libération. 12 La CIVS est la commission chargée d’instruire le bien fondé des demandes d’indemnisation ou de restitution de biens en vue de les soumettre à la décision du Premier ministre. Placée sous l’autorité du SGG, elle est installée à Paris et elle dispose d’une antenne à Berlin. 13 Correspondant à la rémunération de 15 agents en effectif temps plein travaillé (ETPT) pour un plafond d’emploi de 16 ETPT en 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 17 -->
 
 ###### Graphique n° 5 : Les dépenses 2017-2021 de la mission par titre (CP, en M€)
 
@@ -304,7 +288,6 @@ La trajectoire des crédits de paiements (CP) de la mission est conforme à cell
 14 Cf. Article 15 de la loi n° 2018-32 du 22 janvier 2018.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 réalisation des prévisions concernant une population atypique en établissant des tables démographiques personnalisées, distinctes de celles qui s’appliquant à l’ensemble de la population française. Si un risque portant sur la correcte réalisation des prévisions budgétaires peut être ainsi déceler, l’expérience a montré qu’il est d’une ampleur limitée et ne remet pas en cause le tendanciel des montants budgétaires fixé par la loi de programmation des finances publiques.
 
@@ -321,7 +304,6 @@ Au vu des résultats de gestion (dépenses de 2021 s’élevant à 2,101 Md€) 
 L’impact environnemental des crédits budgétaires de l’État est apprécié, depuis 2020, dans le cadre d’une démarche de cotation réalisée par la direction du budget selon une méthode conçue par une mission conjointe de l’Inspection générale des finances et du Conseil général de l’environnement et du développement durable. Cette méthode est affinée chaque année. Les résultats de cette cotation sont retranscrits dans un rapport annuel sur l’impact environnemental du budget de l’État annexé au projet de loi de finances.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 19 -->
 
 Le dernier rapport annexé au projet de loi de finances pour 2022 a identifié 42 Md€ de dépenses ayant un impact favorable, défavorable ou mixte sur l’environnement. Les autres dépenses sont neutralisées parce que leur effet sur l’environnement est peu significatif ou indéterminé ou encore parce qu’en l’état des connaissances, il n’existe pas de moyens de substitution plus verts.
 
@@ -330,7 +312,6 @@ Dans ce rapport gouvernemental, les dépenses de la mission Anciens combattants,
 ###### Dans le cadre des travaux interministériels pilotés par la direction du budget, il n’est pas prévu, pour le moment, d’inclure ces dépenses dans la démarche de cotation environnementale
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -357,7 +338,6 @@ Le programme 158 « Indemnisation des victimes des persécutions antisémites et
 ###### - les victimes de spoliations intervenues du fait de législations antisémites (décret n° 99-778 du 10 septembre 1999) ; - les orphelins dont les parents ont été victimes de persécutions antisémites (décret n° 2000-657 du 13 juillet 2000) ; - les orphelins dont les parents ont été victimes d’actes de barbarie (décret n° 2004-751 du 27 juillet 2004).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 21 -->
 
 L’instruction des dossiers est réalisée par la Commission pour l’indemnisation des victimes de spoliations (CIVS), rattachée au programme 158, pour ce qui concerne les dossiers d’indemnisation des spoliations et par le département « Reconnaissance et réparations » de la direction des missions de l’Office national des anciens combattants et des victimes de guerre (ONAC-VG) pour ce qui concerne les dossiers d’indemnisation des orphelins. Les décisions accordant les mesures de réparation financière sont prises par le Premier ministre et le paiement est assuré par l’agent comptable de l’ONAC-VG.
 
@@ -372,7 +352,6 @@ Pour les spoliations, les montants ne peuvent pas être comparés d’un exercic
 La dotation budgétaire 2021 du programme 167 s’établit à 38,36 M€. Son exécution n’a pas soulevé de difficultés, les dépenses se sont établis à 38,82 M€. Cette année, le programme a bénéficié d’un niveau élevé de fonds de concours européen (9,01 M€ près du quart de la dotation). La loi de
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### finances rectificative a entrainé l’annulation de 7,47 M€ qui ont permis de faire face aux difficultés de gestion du programme 169.
 
@@ -389,7 +368,6 @@ Les moindres dépenses des postes « alimentation » (-2,9 M€) et « transport
 15 La ressource dédiée au fonds de concours fonds social européen a été mise en place en 2021, par voie de rattachement. En 2020, elle n’avait pas fait l’objet de rattachement à ce titre.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 23 -->
 
 ###### Graphique n° 6 : Coûts de la journée défense citoyenne
 
@@ -404,7 +382,6 @@ Les dépenses d’intervention d’environ 15 M€ ont été multipliées par tr
 16 L’estimation du coût complet de la JDC a été réalisée à partir du compte rendu de gestion de septembre 2021 pour chaque programme (P167, P178 et P212).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### C - Une politique de JDC adaptée au contexte de la crise sanitaire
 
@@ -421,7 +398,6 @@ Le programme 169 est le support des dispositifs de réparation et de reconnaissa
 Cette redotation montre que la réduction de crédits inscrite dans la loi de finances (1957,85 M€, en diminution de 79,13 M€) semble avoir été trop importante au regard du résultat de l’exécution (1975,20 M€, en dépassement de 17,35 M€), dont le montant est supérieur à la prévision initiale. Les tensions financières sont apparues sur les dispositifs de la
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 25 -->
 
 « dette viagère » ce qui soulève la question de la pertinence d’appliquer à la population des anciens combattants les tables démographiques établies par l’institut national de la statistique et des études économiques (INSEE). La Cour avait en effet demandé au ministère des armées, en 2014 pour la retraite du combattant17 et en 2018 pour la pension militaire d’invalidité et des victimes de guerre18, d’engager l’étude d’un suivi statistique permettant de mettre en évidence les caractéristiques de la population bénéficiaires de ces deux dispositifs. L’écart entre la prévision et l’exécution de la dépense, relevé pour l’exercice 2021, en souligne de nouveau toute la nécessité.
 
@@ -448,7 +424,6 @@ Pour procéder au paiement de la retraite du combattant et des pensions militair
 17 Rapport 70166 du 30 juin 2014. 18 Rapport S2018-1182 du 18 juin 2018.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### - la gestion des droits liés aux pensions militaires d’invalidité, qui comprend les soins médicaux gratuits, l’appareillage des mutilés mais aussi les prestations de sécurité sociale des invalides (117,2 M€ en LFI 2021) ;
 
@@ -463,7 +438,6 @@ Pour procéder au paiement de la retraite du combattant et des pensions militair
 La LFI 2022 apporte des changements de forme et des mesures nouvelles à la mission portant sur le programme 169. Ainsi la maquette budgétaire de la mission évolue en supprimant le programme 167 « liens entre la Nation et son armée » qui est pour partie intégré au sein du P169. Ce dernier regroupera désormais les crédits consacrés aux politiques et actions réalisées au profit du monde combattant, de la jeunesse et de la mémoire. La mission se limitera aux seuls programmes 169 et 158, ce qui continue de lui donner un caractère interministériel.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 27 -->
 
 Par ailleurs, au titre des mesures nouvelles, la LFI 2022 renforcera les droits financiers des anciens combattants. Ainsi, la valeur du point de pension militaire d’invalidité (PMI), qui détermine également le montant de la retraite du combattant et du plafond majorable des rentes mutualistes, sera porté à 15,05 € (contre 14,70 € au 1er janvier 2021). En complément, le budget des aides versées au bénéfice des harkis et des rapatriés augmentera pour passer à 68,5 M€, afin de permettre :
 
@@ -478,7 +452,6 @@ Par ailleurs, au titre des mesures nouvelles, la LFI 2022 renforcera les droits 
 19 Projet de loi adopté par l’Assemblée nationale et le Sénat le 15 février 2022 portant reconnaissance de la Nation envers les harkis et les autres personnes rapatriées d’Algérie anciennement de statut civil de droit local et réparation des préjudices subis par ceux-ci et leurs familles du fait de l’indignité de leurs conditions d’accueil et de vie dans certaines structures sur le territoire français.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 # Chapitre III
 
@@ -501,7 +474,6 @@ Source : Cour des comptes
 ###### Les dépenses fiscales concernent exclusivement le programme 169, comme l’indique le tableau ci-après.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 29 -->
 
 ###### Tableau n° 6 : Les six dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
 
@@ -512,7 +484,6 @@ Source : Tome II Les dépenses fiscales, annexe au projet de loi de finances pou
 ###### À contrario, la recommandation de « procéder à l’appréciation de la pertinence des dépenses fiscales de la mission et justifier de l’opportunité de les maintenir, dans leur totalité, à ce niveau » formulée par la Cour des
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 comptes lors de la campagne NEB 2017 et réitérée depuis, n’a pas été mise en œuvre aux motifs que l’appréciation de ces dépenses fiscales relèverait d’une prérogative exclusive du ministère de l’économie d’une part, et que ces mesures n’ont jamais été remises en cause par le Gouvernement d’autre part. Ces justifications ont été réitérées cette année. Le ministère aurait donc intérêt à intégrer ces mesures dans l’ordre du jour des conférences fiscales qu’il sollicitera. De son côté, la direction du Budget, « renouvelle son accord avec cette recommandation » et s’engage à veiller à ce qu’elle soit mise en œuvre.
 
@@ -538,7 +509,6 @@ La mise en œuvre des dispositifs de la mission Anciens combattants, mémoire et
 ###### En 2021, le montant total des subventions pour charges de service public qui s’élève à 69.9 M€, est en hausse de 18% par rapport à 2020
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIEN AVEC LA NATION 31 -->
 
 (+10,9 M€). Cette évolution correspond à l’augmentation du montant de la subvention versée à l’ONAC-VG : + 7,4 M€ suite à la diminution, en 2020, du financement par le programme 169 compensée par un prélèvement sur la trésorerie de l’opérateur à hauteur de 9,9 M€ ; + 2,5 M€ de crédits supplémentaires dédiés à l’entretien courant des sépultures de guerre et des hauts lieux de la mémoire nationale, antérieurement financé sur le programme 167 – OS « Sépultures de guerre et lieux de mémoire ».
 

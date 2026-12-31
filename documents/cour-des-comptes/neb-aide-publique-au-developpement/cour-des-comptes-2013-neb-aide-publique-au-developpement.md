@@ -102,7 +102,6 @@ La mission APD bénéficiait, jusqu’à présent, d’un statut dérogatoire la
 En effet, la mission connaît en 2013 une réduction globale de sa dotation en AE et CP en LFI, qui s’explique par une baisse de 23,8% du programme 110 en AE (et 2,6 % en CP). Cette baisse est due principalement à celle des dépenses d’opérations financières (titre 7) et des dépenses d’intervention (-60 % des dépenses d’aide budgétaire globale en AE). A l’inverse, la dotation en LFI du programme 209 est en hausse de 1,5 % (compte tenu notamment de la modification de périmètre).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 5 -->
 
 Malgré des postes de dépenses dynamiques et rigides, l’exécution de la mission se maintient dans la trajectoire triennale 2013-2015. Les mouvements budgétaires ont, cependant, eu un impact important sur les crédits disponibles, qui sont réduits respectivement de 8 % en AE et de 11 % en CP.
 
@@ -121,7 +120,6 @@ La Cour prend note des efforts d’évaluation qui ont été conduits en 2013, n
 Par ailleurs, le CICID qui s’est réuni le 31 juillet 2013 a redéfini les priorités de la politique de développement2. Ses conclusions prévoient 1 Avec notamment des restes à payer (sur plusieurs années) d’un montant de 6 Md€, ce qui devrait conduire, à termes, à bloquer tout nouvel engagement. 2 Donner la priorité aux pays les plus pauvres ; mettre les questions du développement durable et de l’égalité hommes-femmes au centre des projets financés par la France ; développer la culture de la responsabilité sociale et environnementale dans les échanges entre les multinationales françaises et les pays étrangers.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 l’élaboration d’un projet de loi d’orientation et de programmation relative à la politique de développement et de solidarité internationale qui devrait mettre, enfin, l’accent sur la cohérence et l’efficacité des actions. La Cour note que la politique d’aide au développement (au sens du document de politique transverse – DPT - et pas seulement de la mission) devra faire l’objet d’une évaluation annuelle, sur la base de 30 indicateurs de résultats.
 
@@ -150,7 +148,6 @@ Le programme s’organise depuis 2013 autour de cinq actions (bilatérale - acti
 Le programme 110 a également pour objectif principal de réduire la pauvreté et de participer à l’atteinte des OMD. Il concentre une partie importante des crédits destinés à des institutions multilatérales de développement ainsi qu’au financement des annulations de dettes bilatérales et multilatérales décidées parfois plusieurs années auparavant.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Mis en œuvre par le directeur général du Trésor, il présente une structure relativement simple puisqu’il ne dispose pas de crédits de titre 2 et que les fonctions « support » sont assurées par d’autres programmes. Il est structuré en trois actions, qui présentent un poids budgétaire inégal : l’aide économique et financière multilatérale regroupe les contributions de la France aux institutions multilatérales d’aide au développement, banques et fonds sectoriels (action 1) ; l’aide économique et financière bilatérale finance principalement les interventions d’aide bilatérales de l’Agence française du développement (AFD) (action 2) ; le traitement de la dette des pays pauvres recouvre les annulations de dettes décidées dans le cadre du club de Paris et impliquant une indemnisation des opérateurs (action 3).
 
@@ -169,7 +166,6 @@ Dotée en LFI de 11 M€ en AE et de 18,5 M€ en CP, la direction générale de
 [^3]: 3 DPT Politique de développement 2014 – LFI 2013. 4 52,8 % pour l’APD au sens du CAD – les crédits budgétaires sont liés aux dépenses comptabilisées au titre de l’aide publique au développement tandis que les dépenses au sens du CAD font l’objet d’une comptabilisation réalisée selon les règles précises du CAD de l’OCDE. 5 Il ne s’était pas réuni depuis 2009.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 9 -->
 
 La Cour prend note qu’une partie des accords de gestion concertée des flux migratoires a fait l’objet d’une évaluation ; elle rappelle l’importance de conduire rapidement l’ensemble des évaluations des actions menées afin d’éviter toute déperdition d’information.
 
@@ -200,7 +196,6 @@ Le programme 209 a bénéficié d’un fonds de concours d’un montant total de
 Le programme 110, quant à lui, ne dispose ni de ressources extrabudgétaires ni de comptes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 4 - Opérateurs
 
@@ -221,7 +216,6 @@ De façon générale, la définition d’une politique cohérente de développem
 [^6]: 6 Pour mémoire, le GIP « Ensemble pour une solidarité thérapeutique hospitalière » en réseau a été créé en 2002 par M. Bernard Kouchner pour promouvoir une prise en charge de qualité pour les personnes atteintes du SIDA/VIH et combattre les inégalités de soins dans les pays en développement. 7 Aides directes et interventions du FED, subventions à l’UNWRA et aides aux territoires palestiniens, subventions au FMS, Muskoka et GAVI et les multiples dons-projets sur la santé, FSP gouvernance et opérations européennes type EUPOL, et.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 11 -->
 
 En ce qui concerne les opérations financées par le programme 301 jusqu’en 2013, il est rappelé que leur objectif initial était d’introduire des éléments de négociation pour une maîtrise des flux migratoires, dans le cadre d’une politique de co-développement. La Cour constate, cependant, que la nouvelle action, qui fait suite et qui est intégrée au programme 209 – action 9, ne se distingue plus, par les priorités qui sont affichées au sein du PAP 2013, des autres actions de développement traditionnellement conduites par le ministère. Elle ne fait qu’ajouter un instrument de dépense supplémentaire aux autres instruments, déjà nombreux dans ce domaine. Elle rappelle la nécessité d’assurer, cependant, la continuité des accords passés, malgré la disparition progressive de cette action. Par ailleurs, la suppression en 2013 du programme 3018 ne semblait pas avoir donné lieu, jusqu’à présent, à une analyse des résultats concrets attendus (au-delà du nombre de conventions signées), alors qu’un total de près de 114 M€ de crédits a été dépensé depuis 2009. Le MAEDI signale toutefois qu’une évaluation a été lancée sur un certain nombre d’accords.
 
@@ -236,7 +230,6 @@ La consommation moyenne au regard des crédits disponibles de la mission s’él
 [^8]: 8 Le programme 301 - Développement solidaire et migrations participait à la politique française d’aide publique au développement et visait à « favoriser le développement en s’appuyant sur les migrations, dans le cadre de relations partenariales fondées sur la recherche de l’intérêt mutuel entre pays d’accueil et pays d’origine des migrations, en particulier en Afrique subsaharienne ». Ce programme, qui disparaît en 2013, avait vocation à soutenir deux types de projets : ceux portés par des migrants en faveur du développement de leurs pays d’origine, quelles que soient la nature et les modalités de leur contribution ; ceux participant dans ces pays à une meilleure maîtrise des flux migratoires.Il était mis en œuvre par le Secrétariat général à l’immigration et à l’intégration, sous la responsabilité du Ministère de l’Intérieur, de l’Outre-mer, des Collectivités territoriales et de l’Immigration.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t199 pages=12 -->
 - **Titre** : Tableau n° 2 :  Exécution par programme, en AE et CP
@@ -274,7 +267,6 @@ CP ;
 - un surgel de 42,83 M€ en AE=CP.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 13 -->
 
 <!-- tableau id=p013-t197 pages=13 -->
 - **Titre** : Sur le programme 110, l’écart d’environ 5 % entre LFI et crédits disponibles s’explique par :
@@ -309,7 +301,6 @@ Pour le programme 110, les sous-consommations ont concerné essentiellement9 :
 9Sont identifiés dans cette liste les postes de dépenses importants. Le détail figure dans la NEB consacrée au programme 110.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 2 - Exécution par titre et par action
 
@@ -343,7 +334,6 @@ Source MAE/CHORUS
 [^10]: 10 Les montants négatifs s’explique par une manipulation technique spécifique aux dépenses d’investissement, sans incidence pour l’exécution.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 15 -->
 
 <!-- tableau id=p015-t185 pages=15 -->
 | Programme 110 (M€) | AE | CP |
@@ -385,7 +375,6 @@ Pour le programme 209, des économies ont été réalisées sur certains disposi
 -2,5 M€ en AE=CP d’atténuation de dépenses suite à la fermeture du GIP ENA.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les dépenses du programme ont été complétées par des financements extra-budgétaires11 concernant notamment :
 
@@ -410,7 +399,6 @@ Pour le programme 110, la baisse de la consommation d’AE de l’année 2013 (-
 [^11]: 11 Les financements extra budgétaires constituent, en effet, des ressources externes venant en complément des dotations budgétaires, dont l'administration dispose librement. Le recours à ces financements conduit à réduire la portée de l'autorisation accordée par le Parlement à l'occasion de l'examen des lois de finances. Lorsqu’ils sont constitués de recettes fiscales, leur montant ne peut qu’être évalué de manière prévisionnelle. 12 Alliance globale pour les vaccins et l’immunisation, fondée en 2000, grâce à un engagement initial de la Fondation Bill et Melinda Gates. Elle est aujourd’hui financée au travers de la Facilité internationale de financement pour la vaccination. 13 La Syrie avait déjà bénéficié de 5 M€ en 2012 au titre de l’aide humanitaire. 14 Les Territoires palestiniens avaient déjà bénéficié en 2012 d’une aide budétaire imprévue de 10 M€ en complément d’une aide budgétaire d’un montant équivalent.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 17 -->
 
 -quant aux dépenses du titre 6, en l’absence d’engagement sur les aides budgétaires régionales, on note une baisse de 60 % des aides budgétaires globales ;
 
@@ -431,7 +419,6 @@ En 2013, une ligne du programme 110 a été supprimée : il a été décidé de 
 [^15]: 15 Association internationale de développement, guichet concessionnel de la Banque mondiale. Elle concentre 36 % des des crédits d’aide bilatérale du programme 110 et 63 % de ses crédits multilatéraux.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 2 - La justification au premier euro
 
@@ -462,7 +449,6 @@ Pour le programme 209, la programmation porte sur les trois BOP du programme (so
 Par ailleurs, le CBCM, en accord avec la direction du budget, a accepté de viser la programmation des crédits du titre 2 sur la base de la totalité des emplois et des crédits de personnel, et non plus par programme17. 16 Les dépenses obligatoires sont les dépenses pour lesquelles le service fait a été certifié au cours de l'exercice précédent et dont le paiement n'est pas intervenu. Les dépenses inéluctables sont les restes à payer à échoir au cours de l'exercice, les dépenses afférentes au personnel en fonction, les dépenses liées à la mise en œuvre des lois, règlements et accords internationaux, ainsi que les dépenses strictement nécessaires à la continuité de l'activité des services. (Art. 95 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 19 -->
 
 Pour le programme 110, la procédure de programmation des crédits repose sur des critères techniques (prise en compte des calendriers pluriannuels de reconstitution des divers fonds multilatéraux, par exemple), diplomatiques et politiques des échéances de réunion, de négociation, position des différents pays et acteurs internationaux, etc. Les indicateurs de performance jouent un rôle indirect dans la mesure où ils traduisent des priorités stratégiques de l’action de coopération de la France telles que décrites dans le document-cadre de coopération et de développement (DCCD) et précisées dorénavant par le CICID du 31 juillet 2013 (ex : Afrique subsaharienne).
 
@@ -481,7 +467,6 @@ En 2013, deux sous-budgétisations ont été constatées mais elles restent faib
 [^17]: 17 Il s’agit de la budgétisation du titre 2 au niveau ministériel. Pour la mission APD, seul le programme 209 comporte des crédits de masse salariale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - la première concerne les annulations de dette décidées en Club de Paris en raison de la révision du traitement de la dette des Comores qui a représenté 1 M€ supplémentaire ;
 
@@ -514,7 +499,6 @@ Les mouvements suivants ont porté sur les crédits disponibles :
 Sur le programme 110, les règles de gel de crédits ont été appliquées au niveau du montant global du programme 110, soit 6 % des crédits votés en LFI (29,70 M€ d’AE et 69,66 M€ de CP). Seul le titre 6 a été concerné par la mise en réserve.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 21 -->
 
 A la réserve s’est ajouté un « surgel » par décision du 14 février 2013 (35 M€ en AE=CP) portant le total des crédits gelés à 64,70 M€ en AE et 104,66 M€ en CP. En fin d’année, des levées partielles de la réserve progressive ont été obtenues les 29 novembre et 2 décembre 2013 (7,68 M€ en AE et 35,62 M€ en CP). Au 3 décembre 2013, le solde de la réserve s’élevait ainsi à 57,02 M€ en AE et 69,04 M€ en CP - crédits annulés en LFR du 29 décembre 2013. Les reports de crédits de 2012 sur 2013 ont représenté 35 M€ en AE et 14,77 M€ en CP.
 
@@ -539,7 +523,6 @@ Pour le programme 209 : la LFR du 29 décembre 2013 a annulé 0,91 M€ en AE et
 La régulation budgétaire a été financée par des économies constatées sur le FED et le GIP ENA, sans perturber la gestion des autres instruments du programme. La gestion 2013 n’a donc pas été affectée par les annulations en LFR et n’auront pas de conséquence sur la gestion 2014.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Pour le programme 110 : les mouvements budgétaires ont été retracés dans la partie consacrée à l’exécution générale : la LFR de décembre 2013 a annulé 57,02 M€ en AE et 69,03 M€ en CP.
 
@@ -562,7 +545,6 @@ Ces dépenses ne résultent pas d’une réduction de crédits sur d’autres mi
 Seul le programme 209 est concerné par les dépenses de titre 2 et par la consommation en ETP. Les ETP et la masse salariale sont regroupés dans l’action spécifique n°08 et constituent 10,8 % de la dotation initiale du programme. Le programme 209 prend en charge (ETP et masse salariale) les personnels dédiés à la diplomatie d’influence (coopération culturelle) dans les pays où l’ensemble de cette activité était financée par le programme 209, avant que n’intervienne en 2011 le changement de périmètre avec le programme 185.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 23 -->
 
 <!-- tableau id=p023-t239 pages=23 -->
 - **Titre** : Tableau n° 6 :  Exécution 2012/Exécution 2013 (M€)
@@ -594,7 +576,6 @@ Le programme 209 représente 14,7 % des ETPT du ministère, dont le total s’é
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En exécution, le plafond d’emplois connaît, entre 2012 et 2013, une baisse de 5,6 % (contre 4,7 % attendus). Entre 2010 et 2013, le plafond d’emplois à baissé de 17,2%, résultant, selon le MAEDI, de :
 
@@ -623,7 +604,6 @@ La dotation LFI en titre 3 entre 2012 et 2013 baisse de 26 %. On retrouve cette 
 Alors qu’en 2012, le titre 3 était sous exécuté, une légère surexécution pour l’ensemble de la mission est constatée en 2013. Elle relève du programme 209 dont l’exécution 2013 est de 8 % supérieure au montant arrêté en LFI (cependant en baisse de 5 % par rapport à l’exécution 2012).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 25 -->
 
 Des économies de fonctionnement ont, selon le MAEDI, été appliquées au GIP Esther : une baisse de 1,5 % sur les dépenses de personnel et de 10 % par rapport à 2010, appliquée sur la subvention finançant des dépenses autres que celles du personnel.
 
@@ -640,7 +620,6 @@ Parmi les dix premiers pays bénéficiaires de l’APD au sens du CAD18, la Chin
 [^18]: 18 Cf. : tableau en annexe. 19 Pour mémoire, les pays pauvres prioritaires dont la liste a été arrêtée par décision du CICID du 31 juillet 2013 sont : Bénin, Burkina Faso, Burundi, Comores, Ghana, Guinée, Madagascar, Mali, Mauritanie, Niger, République centrafricaine, République démocratique du Congo, Tchad, Togo, Sénégal. 20 Cette classification ne prend pas en compte les contributions versées par le biais du canal multilatéral. Par ailleurs, selon la DGT, les prêts à la Chine ne mobilisent pas des crédits de bonification de prêts.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### 1 - Cartographie des dépenses d’intervention
 
@@ -666,7 +645,6 @@ Tableau n° 9 : Principaux postes de dépenses du programme 209
 Le FED et le FMSTP représentent respectivement 39 % et 17 % des dépenses d’intervention. La liste des aides présentées ci-dessus n’est pas exhaustive ; de très nombreux outils supplémentaires représentent 29 % de l’exécution de l’action 2 (aide bilatérale), dont, par exemple, les crédits AFPAK – 14 M€ en CP dédié à l’Afghanistan essentiellement -, le Fonds Pacifique, doté de 1,8 M€ finance une soixantaine de projets, 10 M€ dédiés à Haïti, les projets FSP (hors Muskoka) pour un montant de 25 M€, complétant les aides-projets de l’AFD et les subventions allouées aux ONG.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 27 -->
 
 b) Les principaux postes de dépense du programme 110, en 2013
 
@@ -709,7 +687,6 @@ a) Evolution des contributions bilatérales et multilatérales (CP)
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 (*) comprenant gouvernance et hors gouvernance et actions de codéveloppement ; (**) comprenant également coopération communautaire.
 
@@ -738,7 +715,6 @@ Tableau n° 11 :  Evolution des dépenses d’intervention du programme 209
 L’évolution des dépenses de guichet résulte du changement de maquette budgétaire qui a regroupé sur le programme 185 la totalité des crédits dédiés aux bourses, à l’exception des bourses dans le secteur de la gouvernance, maintenues sur le programme 209. La disparition totale de ces dépenses en 2013 ne signifie en conséquence pas la suppression des bourses de gouvernance. 21 Pour mémoire, la direction du budget a défini trois catégories de dépenses, lesquelles ne sont pas toujours partagées par les ministères dépensiers : les dépenses de guichet dont le paiement intervient automatiquement dès lors que les bénéficiaires remplissent les critères d’éligibilité ; les dépenses discrétionnaires ; et les dotations réglementées ou peu modulables, dont les dépenses contractualisées relevant des engagements internationaux de la France.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 29 -->
 
 Le détail des dépenses est joint en annexe. La Cour, constatant que la catégorisation porte uniquement sur les CP, s’interroge sur la capacité du ministère à différencier au plan comptable, les dépenses obligatoires en AE de celles, discrétionnaires, mais dont les CP sont devenus obligatoires du fait des engagements juridiques. Elle relève que les dépenses sont majoritairement considérées comme obligatoires et inéluctables dans la présentation par BOP faite au CBCM.
 
@@ -768,7 +744,6 @@ Tableau n° 12 : Catégories de dépenses d’intervention
 La forte baisse des CP entre 2012 et 2013 s’explique à titre principal par la baisse des dépenses d’intervention, de 548,7 M€ à 468,3 M€, (-14,6%) notamment celles liées aux aides budgétaires globales (ABG).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Entre 2012 et 2013, les dépenses d’intervention connaissent une baisse de 37 %. Cette diminution s’explique notamment par l’absence d’engagement sur les aides budgétaires régionales (- 60%).
 
@@ -795,7 +770,6 @@ Bien que la subvention pour charge de service public présente une relative stab
 [^22]: 22 Le GIP ENA a été dissout le 23 août 2013.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 31 -->
 
 La réduction des crédits de fonctionnement n’a pas été appliquée au GIP ENA en 2011, du fait de sa création en juillet 2010. En 2012, le GIP a appliqué une réduction sur ses frais de fonctionnement à hauteur de 2,5%, complété par une baisse de 7% en budget prévisionnel 2013, soit une diminution de près de 0,02 M€ sur la période 2011-2013.
 
@@ -818,7 +792,6 @@ Le CBCM n’a relevé aucune irrégularité en cours d’exécution. Le tableau 
 Le sur-calibrage de la contribution au FED s’explique par la baisse en juin 2013 du plafond de la contribution, proposée par la Commission européenne, ce qui a permis de financer certaines dépenses non programmées pour couvrir des situations d’urgence (aide humanitaire en Syrie et aux Philippines).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La diminution des crédits par rapport à 2012 a été intégrée en programmation. Aucun sous-calibrage n’a entraîné d’annulation d’opérations en 2013.
 
@@ -845,7 +818,6 @@ Cependant, contrairement aux années précédentes, un réel effort en matière 
 Pour le programme 209, cinq nouveaux objectifs de performance ont été définis :
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 33 -->
 
 Objectif n°1, Lutter contre la pauvreté et réduire l’inégalité. L’indicateur de performance a le même intitulé que son objectif. Il se décline notamment en « part des engagements du FED dans un secteur donné » et celui de l’AFD concourant directement à l’atteinte des objectifs du millénaire pour le développement (OMD)23. Un seul sous-indicateur est lié à la performance de l’AFD : « le nombre de personnes gagnant un accès pérenne à une source d’eau potable améliorée chaque année ».
 
@@ -862,7 +834,6 @@ Ainsi, selon la direction générale du Trésor, « les indicateurs de performan
 [^23]: 23 Adoptés en 2000 par les Nations-Unies, les OMD (ou Millenium Development Goals) sont au nombre de huit et recouvrent les grands enjeux humanitaires. Ces objectifs doivent être réalisés pour 2015.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### C - SOUTENABILITE
 
@@ -891,7 +862,6 @@ Selon les PAP 2013 et 2014, le plafond de la mission en programmation pluriannue
 [^24]: 24 Le montant affiché au PAP 2014 portant sur l’estimation des restes à payer est cependant de 701,31 M€. 25 Mécanisme de report des AE du FSP affectées, mais non encore engagées.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 35 -->
 
 <!-- tableau id=p035-t209 pages=35 -->
 - **Titre** : Tableau n° 13 : Evolution des crédits pour 2013-2015 – Loi de programmation des finances publiques (en CP)
@@ -932,7 +902,6 @@ Au 31 décembre 2013, le montant actualisé des restes à payer du programme 110
 -les risques associés à ces engagements et à l’endettement (risques de change, de taux, etc.).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 La recommandation a été suivie : ces informations sont désormais disponibles dans le tableau de couverture sur les prochains exercices des engagements restants à couvrir au 31 décembre 2014, figurant dans le PAP 2014. Ce tableau a été enrichi de deux colonnes supplémentaires : une colonne « durée résiduelle des engagements au 31 décembre 2014 » et une autre colonne « CP au-delà de 2020 »
 
@@ -953,7 +922,6 @@ La recommandation a été suivie, le MAE ayant fait savoir que : « Sur ce point
 Dans la mesure où la direction du budget a fait connaître que serait supprimée, dans les prochains PAP et RAP du programme 110, la référence à la dépense fiscale abrogée en 2010, la Cour ne formule pas de nouvelle recommandation.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 37 -->
 
 ## ANNEXES
 
@@ -998,12 +966,10 @@ Programme 209
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Source : MAE
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 39 -->
 
 <!-- tableau id=p039-t197 pages=39 -->
 - **Titre** : Programmation et exécution des crédits du programme 110 en 2013 - Autorisations d'engagements (en M€)
@@ -1027,7 +993,6 @@ Source : MAE
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t222 pages=40 -->
 - **Titre** : Programmation et exécution des crédits en 2013 - Crédits de paiement (en M€)
@@ -1050,7 +1015,6 @@ Programme 110
 ##### 2. Bénéficiaires de l’APD au sens du CAD
 
 <!-- p. 41 -->
-<!-- entete-page: 41 COUR DES COMPTES -->
 
 <!-- tableau id=p041-t209 pages=41 -->
 - **Titre** : 3. Catégorie des dépenses d’intervention

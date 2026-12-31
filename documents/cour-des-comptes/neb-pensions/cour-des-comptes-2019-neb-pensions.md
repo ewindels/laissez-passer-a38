@@ -32,7 +32,6 @@ errata: []
 # Observations définitives
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Pensions
 
@@ -45,26 +44,22 @@ errata: []
 ###### Recettes (en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 3 -->
 
 ###### Dépenses (AE en M€)
 
 ###### Dépenses (CP en M€)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Répartition de la dépense (CP, en M€)
 
 ###### Soldes (en M€)
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 5 -->
 
 ###### Soldes cumulés depuis 2015 (en M€)
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 7 -->
 
 ## Synthèse
 
@@ -79,7 +74,6 @@ La section 2 – « Ouvriers des établissements industriels de l’État » ret
 La section 3 – « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace, en dépenses (1 720 M€ en LFI 2019 sur le programme 743) et en recettes (évaluées à 1 720 M€ en LFI 2019), les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre des engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- tableau id=p008-t145 pages=8 -->
 |  |
@@ -103,7 +97,6 @@ Au total, le rythme de progression des recettes est proche de celui constaté en
 En 2019, le CAS Pensions a enregistré un solde excédentaire de 1 298 M€, inférieur de 282 M€ à la prévision de 1 580 M€ faite en LFI. À la fin de l’exercice 2019, le solde créditeur cumulé du CAS, représentatif des résultats du compte depuis sa création en 2006, s’élève à 7,9 Md€, niveau jamais atteint auparavant, représentant 1,6 mois de prestations.
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 9 -->
 
 Le ministère chargé du budget privilégie néanmoins le maintien à un niveau élevé des taux de contribution au CAS Pensions afin de faire face à la dégradation prévue du solde cumulé à compter de 2023. Si ce lissage des dépenses et recettes dans le temps est sain et permet d’éviter des ajustements par à-coups du taux de contribution employeur, la Cour constate que les prévisions sur lesquelles repose cette politique de taux ne sont pas détaillées dans les documents budgétaires et gagneraient à être mieux justifiées.
 
@@ -116,7 +109,6 @@ Les indicateurs mesurant le coût de gestion des pensions ont été révisés et
 Sur les dépenses du programme 742, dont la gestion est assurée par la Caisse des dépôts et consignations (CDC), les indicateurs ne permettent guère de porter une appréciation sur les frais facturés par la CDC. La réalisation en 2017 par l’Inspection générale des finances et l’Inspection générale des affaires sociales d’une revue de dépenses sur « La gestion des dépenses de guichet et d'intervention par des tiers » n’a pas permis de déterminer plus précisément la nature des coûts facturés par la CDC. Dans son rapport public thématique sur les pensions de retraite des fonctionnaires, la Cour avait déjà soulevé la complexité du modèle de coût de la Caisse des dépôts qui limite les comparaisons des coûts de gestion entre régimes1.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Soutenabilité budgétaire
 
@@ -141,7 +133,6 @@ L’avancement de la réforme a progressé en 2019, puisqu’au 1er janvier 2020
 [^1]: 1 Cour des comptes, Les pensions de retraite des fonctionnaires, rapport public thématique, octobre 2016.
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 11 -->
 
 Les dispositifs permettant de libérer les employeurs des activités retraite sont totalement déployés : l’offre employeur apporte l’appui nécessaire aux ministères pour conduire leurs activités RH. Le parcours usagers fonctionne avec un haut niveau de satisfaction depuis février 2018 et le lien direct entre les assurés et les régimes est renforcé par les services en ligne. Les employeurs peuvent dès lors accélérer leur redéploiement d’effectifs notamment vers les activités de fiabilisation des comptes.
 
@@ -156,14 +147,12 @@ De manière générale, le solde cumulé du CAS Pensions ne fait pas l’objet d
 La recommandation de l’an dernier en la matière est reformulée afin de préciser les données complémentaires qu’il serait souhaitable d’expliciter.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # RECOMMANDATION
 
 Recommandation n°1 (DB): Faire figurer dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS Pensions à un horizon d’au moins trois ans et détailler les hypothèses sous-jacentes, s’agissant des dépenses, des recettes et des facteurs explicatifs (recommandation reformulée).
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 13 -->
 
 ## Sommaire
 
@@ -182,7 +171,6 @@ Introduction ...................................................................
 ###### 3.1 Le suivi des recommandations formulées au titre de 2018... 51 3.2 Récapitulatif des recommandations formulées au titre de la gestion 2019 ......................................................................... 52
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 15 -->
 
 ## Introduction
 
@@ -199,14 +187,12 @@ La section 2 – « Ouvriers des établissements industriels de l’État » ret
 [^2]: 2 Ces pensions concernent les seuls fonctionnaires titulaires. Les agents non titulaires relèvent pour leur retraite de base du régime général de la sécurité sociale et de l’IRCANTEC pour leur retraite complémentaire.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La section 3 – « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre, ainsi que diverses prestations au titre d’engagements historiques et de la reconnaissance de la Nation en application du code des pensions militaires d’invalidité et des victimes de guerre (CPMIVG). Les recettes proviennent pour leur quasi-totalité de subventions du budget général, notamment le programme 169 « Reconnaissance et réparations en faveur du monde combattant3 » de la mission Anciens combattants, mémoire et liens avec la Nation. Les dépenses sont rattachées au programme 743 placé sous la responsabilité du directeur du SRE. Les crédits ouverts en LFI pour 2019 s’élèvent à 1 720 M€ (AE=CP), soit 2,9 % de l’ensemble de ceux du CAS. Ce programme est placé sous la responsabilité du directeur du SRE.
 
 [^3]: 3 Action 01 administration de la dette viagère.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 17 -->
 
 # 1 Les résultats de l’exercice
 
@@ -236,7 +222,6 @@ Les dépenses sont en hausse de 0,9 % par rapport à 2018., Il s’agit de l’u
 [^4]: 4 Cour des comptes, rapport sur la situation et les perspectives des finances publiques, juin 2019.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Dépenses et recettes du CAS Pensions 2010-2019
 
@@ -245,7 +230,6 @@ Source : Cour des comptes
 La quasi-totalité des dépenses du CAS correspondant à des dépenses de « guichet », celles-ci ne peuvent pas faire l’objet d’un pilotage en cours d’année, en dehors de l’ajustement en fin d’année du taux de contribution employeurs, possibilité à laquelle il n’a pas été fait recours depuis décembre 2013. Le respect des prévisions initiales, en recettes comme en dépenses, dépend pour une très large part de la qualité des hypothèses de programmation.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 19 -->
 
 ### 1.2 Les recettes : évaluation initiale, modifications en cours d’exercice et exécution
 
@@ -262,7 +246,6 @@ Les taux de contribution employeur (civils, militaires, allocations temporaire d
 [^5]: 5 L’assiette contributive correspond à la partie de la masse salariale des agents publics dite « indiciée ». Elle comprend les traitements et soldes, les bonifications indiciaires, ainsi que certaines indemnités prises en compte pour le calcul de la pension de retraite, telles que les indemnités de sujétion spéciale de police ou de gendarmerie, l’indemnité mensuelle de technicité versée aux agents relevant des administrations et juridictions financières, etc… 6 Dont les corps de fonctionnaires ont été mis, par ailleurs, en extinction.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le taux de la retenue pour pensions (cotisation salariale) a augmenté de + 0,27 point en 2019 par rapport à l’exercice précédent, conformément à ce qui a été décidé à l’occasion de la réforme des retraites de 2010, afin d’aligner progressivement ce taux sur l’effort contributif des salariés du secteur privé. Assis sur les traitements et éléments de rémunérations « indiciés », il s’est élevé en 2019 à 10,83 %7.
 
@@ -279,7 +262,6 @@ L’estimation des assiettes est plus difficile pour les établissements publics
 [^7]: 7 Article 11 du décret n° 2014-1531 du 17 décembre 2014 relatif au taux des cotisations d’allocations familiales et d’assurance vieillesse de divers régimes de sécurité sociale.
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 21 -->
 
 ###### 1.2.1.2 L’exécution des recettes de la section 1
 
@@ -319,7 +301,6 @@ Les recettes de la section 1 ont été inférieures de 248 M€ aux prévisions 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 L’écart en recettes provient essentiellement des contributions employeurs (- 353 M€). Plus de la moitié de cet écart (- 193 M€) provient des contributions d’Orange S.A. et de La Poste S.A.
 
@@ -343,7 +324,6 @@ Les contributions employeurs des établissements publics et des collectivités t
 [^8]: 8 Le taux est fixé de façon à limiter les distorsions de concurrence. Conformément à aux dispositions du b (La Poste) et c (orange SA.) de l’article 30 de la loi n° 90-568 du 2 juillet 1990 modifiée par la loi n° 2016-483 du 20 avril 2016, le taux dit d’équité concurrentielle » « est calculé de manière à égaliser les niveaux de charges sociales et fiscales obligatoires assises sur les salaires entre France Telecom et les autres entreprises du secteur des télécommunications relevant du droit commun des prestations sociales, pour ceux des risques qui sont communs aux salariés de droit commun et aux fonctionnaires de l’État ».
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 23 -->
 
 À noter que le niveau des recettes de la section 1 n’a été altéré en 2019 ni par des modifications du taux de contribution de l’État au CAS en cours d’année – à la différence de 2009 et de 2013 – ni par des versements du budget général au CAS en provenance de la mission Régimes sociaux et de retraite – à la différence des exercices 2011 et 20129.
 
@@ -375,7 +355,6 @@ Le taux de la retenue pour pension des personnels ouvriers de l’État, identiq
 [^9]: 9 Voir les notes d’analyse de l’exécution budgétaire du CAS Pensions pour les exercices 2011 et 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 2018 à 10,83 % en 2019. Le taux de la contribution employeur a été fixé à 35,01 % pour 2019 (contre 34,63 % en 2017 et 2018)10.
 
@@ -392,7 +371,6 @@ Au-delà des cotisations et des contributions d’équilibre de l’État, les a
 [^10]: 10 Le taux employeur suit depuis le 1er janvier 2012 (décret n° 2011-2079 du 30 décembre 2011) une évolution identique à celle du taux de cotisations employeur d’un salarié non cadre du secteur privé (cotisation employeur vieillesse au régime général, part patronale de la cotisation ARRCO et taux employeur AGFF), qui est fixé à 16,30 % à compter de 2017. 11 Annexe Jaune Pensions du PLF 2020
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 25 -->
 
 ###### 1.2.1.3 L’exécution des recettes de la section 2
 
@@ -418,7 +396,6 @@ En exécution, les recettes ont été inférieures de 33,2 M€ à la prévision
 - Des cotisations salariales et patronales supérieures de 17,5 M€ à la prévision.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 1.2.2 Les recettes de la section 3 « Pensions militaires d'invalidité et des victimes de guerre et autres pensions »
 
@@ -448,7 +425,6 @@ La prévision de recettes de la section 3 résulte directement de la prévision 
 Pour 2019, les recettes prévues en LFI s’élevaient à 1 719,8 M€, soit une réduction de 7,7 % par rapport à 2018. Les prévisions de recettes reflètent ainsi la tendance à la baisse des dépenses du programme 743, du fait de la diminution de la population bénéficiaire.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 27 -->
 
 ###### 1.2.2.2 L’exécution des recettes de la section 3
 
@@ -478,7 +454,6 @@ Les recettes visant à financer les dépenses de la section 3 sont versées suit
 [^12]: 12 Un tel ajustement avait également eu lieu en 2015 et en 2017.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### 1.3 La programmation et l’exécution des dépenses
 
@@ -503,7 +478,6 @@ La LFI 2019 prévoyait 59 600 entrées en paiement pour les pensions de droits d
 [^13]: 13 Jusqu’à 2017, les pensions étaient revalorisées au 1er octobre de l’année en cours ; elles le sont désormais au 1er janvier (Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018).
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 29 -->
 
 S’agissant des pensions militaires, la LFI 2019 prévoyait 10 900 départs en retraite, soit 1,8 % de moins que le nombre prévu au révisé 2018. Au total, en incluant également les entrées en pensions de droits dérivés, notamment les pensions de réversion14, les entrées en pensions étaient évaluées à 80 400 pour les pensions civiles et 19 600 pour les pensions militaires.
 
@@ -542,7 +516,6 @@ Cette sous-exécution s’explique essentiellement par deux effets jouant en sen
 [^14]: 14 Le CPCMR prévoit également des pensions d’orphelins.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - Des dépenses de pensions stricto sensu supérieures de 67 M€ à la prévision de LFI (cf. infra).
 
@@ -557,7 +530,6 @@ Dans le détail, cette dépense au-delà des prévisions repose sur plusieurs fa
 [^15]: 15 La loi du 24 décembre 2018 portant Mesures d’Urgences Économiques et Sociales, a rétabli au 1er janvier 2019 une nouvelle tranche de prélèvement à la CSG, avec un taux de 6,6 % contre 8,3 % pour le taux de droit commun. Le taux intermédiaire n’ayant été effectivement appliqué qu’à partir de mai 2019, les retraités bénéficiaires de ce nouveau taux se sont vus rembourser courant mai le trop-perçu sur les mois de janvier à avril. Ce remboursement a été imputé sur les dépenses du CAS.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 31 -->
 
 <!-- tableau id=p031-t206 pages=31 -->
 - **Titre** : Décomposition de l’écart entre LFI et exécution 2019 – Pensions civiles
@@ -594,7 +566,6 @@ Dans le détail, les écarts à la LFI se décomposent comme suit :
 S’agissant des entrées en paiement, on observe, pour la deuxième année consécutive, un écart à la prévision important (– 6,4 % en 2019, après – 6,0 % en 2018), ce qui est plus élevé que la tendance observée sur les exercices précédents. La surestimation se concentre essentiellement sur les ministères de l’Éducation nationale et de l’Intérieur. S’agissant du premier, le report plus important qu’attendu des départs à la retraite pourrait être lié aux effets de la réforme PPCR : avec la création des nouvelles grilles, les agents retardent leur départ afin d’atteindre un indice terminal plus élevé. Par ailleurs, les professeurs des écoles ayant des droits au titre de la catégorie active ont été également moins nombreux à partir (400 départs en moins par rapport à 2018 ; cette catégorie de personnel devant s’épuiser vers 2030).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le nombre de départs anticipés pour carrière longue décroît pour la deuxième année de suite, pour s’établir à 7 700 départs, contre 8 100 départs en 2018. Cette baisse concerne tous les ministères. Seule l’entreprise La Poste ne connaît pas une telle diminution.
 
@@ -614,7 +585,6 @@ Enfin, pour les militaires, le nombre de départs est en forte hausse en 2019, n
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 33 -->
 
 ###### Prévisions et exécution des entrées en paiement de pensions de droits directs (agents civils)
 
@@ -639,7 +609,6 @@ S’agissant du montant moyen des pensions en stock au 31 décembre 2019, le ryt
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### 1.3.2.1 La programmation des dépenses du programme 742
 
@@ -656,7 +625,6 @@ L’effet de ces hausses devait toutefois être modéré par la diminution du no
 [^16]: 16 L’article 39 du décret du 5 octobre 2004 prévoit que les pensions peuvent être payées « sous avances », ce qui permet à un ouvrier de percevoir une allocation provisoire dès le premier jour du mois civil suivant sa cessation de l’activité, dès lors que la mise en paiement de la pension ne peut pas être effectuée à la fin du mois en question.
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 35 -->
 
 ###### Effectifs de pensionnés du FSPOIE
 
@@ -679,7 +647,6 @@ Cette sur-exécution résulte de deux facteurs jouant en sens inverse :
 -Une sur-estimation des effectifs de pensionnés en LFI par rapport à l’exécution, à hauteur de 426 bénéficiaires, qui conduit à une sous-exécution de 14 M€ ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 -Un effet de structure, c’est-à-dire la différence entre le montant des pensions des flux d’entrées et de sorties, supérieur de 3 M€ en exécution par rapport à la prévision.
 
@@ -713,7 +680,6 @@ Les crédits du programme 743 se ventilent principalement sur les deux première
 L’action 1 « Reconnaissance de la Nation » recouvre essentiellement la retraite du combattant, allocation accordée aux titulaires de la carte du combattant âgés de plus de 65 ans, et, sous conditions, dès 60 ans à certains titulaires d’autres pensions. Son montant est forfaitaire, égal au produit d’un « indice de pension » (52 points à compter du 1er septembre 2017) par la valeur du point d’indice de la pension militaire d’invalidité17 et des victimes de guerre.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 37 -->
 
 L’action 2 « Réparation » regroupe les pensions prévues par le code des pensions militaires d’invalidité et victimes de la guerre. La pension militaire d’invalidité (PMI) est égale au produit d’un indice et de la valeur du point d’indice de PMI, l’indice pris en compte dépend du pourcentage d’invalidité et du grade détenu par le militaire lors de sa radiation des contrôles.
 
@@ -736,7 +702,6 @@ Par rapport aux crédits disponibles, les crédits non consommés s’élèvent 
 [^17]: 17 14,42 € au 1er janvier 2017, puis 14,45 € au 1er avril 2017 (arrêté du 5 novembre 2018), soit une pension brute annuelle de 751,40 € non imposable.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t245 pages=38 -->
 - **Titre** : Crédits disponibles et crédits consommés en 2019 (CP, Md€)
@@ -756,7 +721,6 @@ S’agissant de l’obligation prévue par l’article 21 de la LOLF selon laque
 [^18]: 18 Arrêté du 12 février 2020 portant report de crédits
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 39 -->
 
 ###### Solde cumulé en fin d’année du CAS Pensions (Md€)
 
@@ -769,7 +733,6 @@ Toutefois, la Direction du budget prévoit que les dépenses du CAS devraient ex
 Cette politique de taux repose sur des prévisions de recettes et de dépenses à un horizon pluriannuel qui ne sont pas détaillées dans les documents budgétaires. La direction du budget indique s’appuyer notamment sur les prévisions du conseil d’orientation des retraites (COR). Si les travaux du COR permettent de fournir des informations sur les variations attendues du solde à long terme, sur une période de 60 ans (cf. graphique n° 13), ils sont moins adaptés aux prévisions de court terme et ne peuvent donc suffire à fonder la politique de fixation des taux de contribution de l’État. Par ailleurs, les travaux du COR sont réalisés à législation constante. Il est donc souhaitable que figurent dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS à un horizon de trois à cinq ans et que les hypothèses sous-jacentes soient détaillées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### 1.4.2 La soutenabilité à moyen et long terme
 
@@ -782,7 +745,6 @@ Selon les projections à l’horizon 2030 du Conseil d’orientation des retrait
 [^19]: 19 Prévisions établies à législation des retraites constante.
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 41 -->
 
 ###### Solde du régime de retraite de la FPE à horizon 2030 (en Md€)
 
@@ -821,7 +783,6 @@ Source : COR, novembre 2019
 Les projections à l’horizon 2070 du Conseil d’orientation des retraites, publiées en juillet 2017, indiquent que le régime devrait ensuite retrouver l’équilibre entre 2040 et 2050, en fonction du taux de croissance des revenus retenu. Globalement, plus le salaire moyen par tête progresse, plus le solde s’améliore et redevient positif rapidement, l’effet de la hausse des salaires sur les ressources l’emportant sur l’effet de la hausse du montant moyen des pensions.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Solde du régime de retraite de la FPE à horizon 2070 (en Md€)
 
@@ -834,7 +795,6 @@ Source : rapport annuel 2017 du COR
 Le ratio démographique diminuerait jusqu’en 2035, passant de 0,93 en 2017 à 0,80 en 2035. En lien avec les évolutions du nombre de retraités de droits directs, ce ratio augmenterait ensuite jusqu’en 2055 pour atteindre 0,90, puis baisserait légèrement au-delà (0,89 en 2070).
 
 <!-- p. 43 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 43 -->
 
 Le taux de contribution équilibrant le régime devrait donc augmenter dans un premier temps, avant d’amorcer une décroissance régulière en raison de l’amélioration de la situation démographique du régime, tout en se maintenant à un niveau élevé puisqu’il ne baisserait que de 5 à 15 points d’ici 2060 par rapport à sa valeur actuelle (85 %, cotisations salariales et employeurs).
 
@@ -849,7 +809,6 @@ Au vu des éléments disponibles, les droits acquis dans les régimes actuels di
 [^20]: 20 Étude d’impact du projet de loi instituant un système universel de retraite.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 # 2 La qualité de la gestion
 
@@ -872,7 +831,6 @@ Il est à noter que le format de cet indicateur a changé en 2017, à l’occasi
 [^21]: 21 Le « taux Lépine » est un taux fictif de contribution au CAS Pensions figé à 41,1 %. 22 Cour des comptes, Note d’exécution budgétaire 2015 – CAS Pensions, 2016.
 
 <!-- p. 45 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 45 -->
 
 Le coût de gestion des pensions civiles et militaires de retraite est reparti à la baisse après plusieurs années de hausse (depuis 2016), liées à l’intégration dans le calcul des effectifs et des coûts salariaux des agents du Service des retraites de l’Éducation nationale mis à la disposition du SRE sur la période 2016-2020 et au coût des personnels informatiques rattachés à la gestion des retraites. Le coût par ressortissant a ainsi diminué en 2019 pour le SRE, s’établissant à 16,92 €, contre 17,3 € en 2018.
 
@@ -896,7 +854,6 @@ Ce transfert avait été recommandé par la Cour dans son rapport public annuel 
 [^23]: 23 Le Conseil de modernisation des politiques publiques du 12 décembre 2007 avait décidé que la suppression progressive des services ministériels devait intervenir en 2010-2011.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La montée en charge de ce transfert se poursuit : au 1er janvier 2020, 7/8 des employeurs avaient transféré au SRE l’ensemble de leurs activités retraites. Toutefois, le différentiel entre le coût de gestion du SRE et le coût de gestion global demeure significatif (cf. tableau n° 11). L’achèvement de la mise en œuvre de cette réforme devrait permettre d’obtenir l’ensemble des gains de qualité et d’efficience attendus afin de réduire le coût de gestion des pensions.
 
@@ -922,7 +879,6 @@ Le deuxième indicateur du programme 741 mesurant l’efficience de la gestion, 
 [^24]: 24 Cour des Comptes, Rapport public thématique : Les pensions de retraite des fonctionnaires : des évolutions à poursuivre. La Documentation française, octobre 2016, 197 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 47 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 47 -->
 
 Cet indicateur montre une diminution du coût global de gestion des pensions de retraite civiles et militaires, comprenant les coûts engagés par les ministères employeurs. Cette baisse est le résultat du transfert en cours vers le SRE des tâches de liquidation des pensions.
 
@@ -947,7 +903,6 @@ En 2019, les prévisions de dépenses en LFI ont été correctement évaluées. 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### 2.2.2 Les indicateurs du programme 742 : une augmentation du coût unitaire de contrôle des liquidations
 
@@ -962,7 +917,6 @@ Le premier objectif du programme 742 correspond à la maîtrise des coûts de la
 Sur le programme 742, le nombre de contrôles de liquidations de pensions effectués par la CDC est en légère augmentation par rapport à 2018 (+ 1 %) mais demeure sensiblement inférieur à la prévision initiale. Lors de l’instruction, le ministère des finances a attribué ce résultat à la baisse du nombre de dossiers transmis par le ministère des armées (- 41 % entre 2018 et 2019). Le coût global du processus de contrôle des liquidations est quant à lui en retrait de 12,7 % par rapport à la prévision, ce qui traduit ce qui traduit l’ajustement des moyens humains lié à la baisse de l’activité et à l’optimisation des coûts informatiques. Le coût par dossier s’établit donc à 281 € en 2019, un niveau inférieur à la prévision (304 €) et en baisse de 11 % par rapport à 2018, ce qui confirme la tendance des exercices précédents.
 
 <!-- p. 49 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 49 -->
 
 <!-- tableau id=p049-t194 pages=49 -->
 - **Titre** : Indicateurs 1 et 2 du programme 742
@@ -992,7 +946,6 @@ Le second objectif du programme 742 vise à optimiser le taux de recouvrement et
 [^25]: 25 Cour des comptes, Les pensions de retraite des fonctionnaires, rapport public thématique, octobre 2016.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t194 pages=50 -->
 - **Titre** : Taux de récupération des indus et trop-versés
@@ -1021,7 +974,6 @@ Le troisième objectif du programme 742 consiste à optimiser la prévision de d
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 51 -->
 
 # 3 Les recommandations de la Cour
 
@@ -1040,7 +992,6 @@ Les dispositifs permettant de libérer les employeurs des activités retraite so
 L'année 2020 marquera l’achèvement de ces transferts de gestion vers le SRE. Les derniers employeurs concernés sont les ministères de l’Intérieur, l’armée de terre, l’armée de l’air, le service de santé et les civils des armées, 19 pôles universitaires, 8 petits établissements publics et La Poste, pour un total de 639 000 comptes CIR.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 \2. Faire figurer dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS Pensions à un horizon d’au moins trois ans et détailler les hypothèses sous-jacentes (recommandation reconduite).
 
@@ -1053,7 +1004,6 @@ La Cour formule une recommandation au titre de l’exercice 2019. La première r
 \1. Faire figurer dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS Pensions à un horizon d’au moins trois ans et détailler les hypothèses sous-jacentes, s’agissant des dépenses, des recettes et des facteurs explicatifs (recommandation reformulée).
 
 <!-- p. 53 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 53 -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

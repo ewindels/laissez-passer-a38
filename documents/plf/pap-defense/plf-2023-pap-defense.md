@@ -28,7 +28,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -213,7 +212,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Défense
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -246,7 +244,6 @@ L’année 2023 sera aussi marquée par :
 - la concrétisation des mesures annoncées lors de la conférence salariale de juin 2022 : revalorisation du point d’indice de la fonction publique et la refonte des grilles indiciaires au profit des agents de catégorie B et assimilés en début de carrière.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Défense Mission 11 -->
 
 La préparation de l’avenir des forces reste enfin une priorité majeure de 2023, avec un accent mis sur les investissements dans les domaines clés pour les conflits de demain : le renseignement, l’espace, le cyberespace et le numérique notamment.
 
@@ -277,7 +274,6 @@ Les directions et services de soutien poursuivront leurs plans de transformation
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -320,7 +316,6 @@ L’indicateur représente le nombre d’équipes chirurgicales (EC) armées par
 La disponibilité de l’ensemble des SIC OPS opérés par la DIRISI est au niveau requis et le contrat opérationnel est honoré. La DIRISI mène toutefois des actions pour renouveler les capacités dont le rythme d’obsolescence, la variété et la complexité s’intensifient.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Défense Mission 13 -->
 
 ##### OBJECTIF 2 : Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées (P146)
 
@@ -348,7 +343,6 @@ Le management des risques du programme 146 passe par un contrôle systématique 
 L’objectif de 85 % pour le taux de réalisation des livraisons valorisées est maintenu. L’assiette de calcul prend en compte des jalons spécifiques avec un poids financier plus ou moins important à chaque année. Cet indicateur est complémentaire avec le taux de réalisation, d’où la cohérence de maintenir un objectif élevé et proche de ce dernier.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Défense Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -759,10 +753,8 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Défense Mission 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Défense Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -847,10 +839,8 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Défense Mission 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Défense Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -898,7 +888,6 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -929,7 +918,6 @@ Au titre du PLF 2023, la ressource du programme 144 s’élève à 1 989,8 M�
 Conformément à la loi de programmation militaire (LPM) pour 2019 à 2025, la direction générale de la sécurité extérieure (DGSE) continue d’accentuer ses efforts pour atteindre les objectifs stratégiques fixés, à savoir renforcer son modèle intégré, garantir la résilience de ses infrastructures, répondre aux exigences de sécurité liées à sa mission et accroître ses capacités d’action. L’augmentation de l’activité opérationnelle, dans un contexte géopolitique instable, marqué par la recrudescence des menaces et le retour de la guerre sur le sol européen, nécessite pour le Service d’anticiper les évolutions techniques et de s’adapter aux technologies de plus en plus variées, avec un point d’attention majeur sur la diversification et la sophistication constante de la menace cyber. Conjointement à ces axes de travail, la DGSE mobilise une partie de sa ressource pour le renforcement de son autonomie opérationnelle, le maintien en condition et le développement de dispositifs techniques mutualisés au profit de l’ensemble de la communauté du renseignement. Le projet du nouveau siège de la DGSE sur le site du Fort Neuf de Vincennes se concrétise avec la proposition de signature d’un marché en 2023, le démarrage des travaux prévu à l’automne 2024 et l’emménagement à l’horizon 2028.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Présentation stratégique Programme n° 144 27 -->
 
 La direction du renseignement et de la sécurité de la défense (DRSD) a engagé une transformation inédite dans le cadre de l’actuelle LPM. Face à une menace évolutive et durable, elle s’organise pour accélérer le cycle du renseignement et répondre aux nouveaux défis. Le terrorisme apparaît comme une menace durable sur le territoire national et appelle donc une poursuite de la modernisation des dispositifs de protection de la sphère de défense. L’intensification de la compétition des États-puissance et l’hypothèse d’un engagement majeur impliquent également un effort supplémentaire en matière de contre-espionnage et de contre-ingérence économique. Enfin, les attaques cyber sont en forte croissance et deviennent plus complexes tandis que les opérations d’influence visant la sphère défense se généralisent. La DRSD poursuivra le développement d’un nouvel outil lié à la cyberdéfense, notamment destiné à protéger les entreprises de la BITD, non couvertes par l’Agence nationale de la sécurité des systèmes d’information (ANSSI). Les nouvelles menaces hybrides exigent de la DRSD un niveau d’activité particulièrement soutenu et une adaptation permanente face à l’évolution de la menace. La DRSD modernise ses outils pour être plus efficient et traiter de plus grandes quantités d’informations tout en maîtrisant la croissance de ses effectifs. En 2023, la montée en puissance de la DRSD se traduira par la construction du nouveau bâtiment de 646 places de la direction centrale, la poursuite du développement du système d’information de renseignement de contre-ingérence de défense (SIRCID) et des équipements de la direction en matériels techniques ainsi que l’amélioration de la capacité cyber. Enfin, la DRSD continuera à développer l’outil automatisant la réalisation d’empreintes numériques de surface.
 
@@ -944,7 +932,6 @@ La prospective des systèmes de forces cherche à évaluer les nouvelles menaces
 S’agissant des études amont, la programmation 2023 s’appuie sur le document de référence d’orientation de l’innovation de défense (DrOID) élaboré par l’agence de l’innovation de défense (AID) et mis à jour en 2022. Le PLF 2023 poursuit l’accroissement de l’effort d’investissement tel qu’inscrit dans la LPM 2019-2025, en prévoyant un niveau de ressource permettant d’investir dans des technologies de rupture, de lancer des démonstrateurs innovants et de faire face aux enjeux de préparation des futurs systèmes d’armes. Les principaux engagements de 2023 porteront sur la préparation du renouvellement des capacités de renseignement et de télécommunications spatiales, les études technologiques et d’architecture du système MGCS (Main Ground Combat System) en coopération franco-allemande, les technologies qui concourent au programme SCAF (Système de combat aérien du futur) et aux évolutions du programme Rafale, la poursuite des travaux de coopération franco-britannique sur le futur missile de croisière et des études sur les thématiques d’innovation telles que la lutte anti-drones, l’hypervélocité, le quantique et l’énergie. Le fonds d’investissement en capital-risque « Fonds innovation défense » poursuivra ses investissements dans les entreprises développant des technologies d’intérêt défense, duales et transversales aux différents systèmes de défense. Le fonds d’investissement « DEFINVEST » poursuivra son action, consistant à sauvegarder des PME d’intérêt stratégique pour la sphère défense par des dotations en capital.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 Présentation stratégique PLF 2023 -->
 
 Enfin, l’effort financier en faveur des organismes de recherche (ONERA, Institut franco-allemand de Saint-Louis) et des écoles d’ingénieurs sous tutelle du ministère des Armées sera accentué, en cohérence avec les contrats d’objectifs et de performances.
 
@@ -973,7 +960,6 @@ Pour mener ces actions, la DGRIS s’appuie notamment sur le maintien d’un sol
 ##### INDICATEUR 3.1 : Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Objectifs et indicateurs de performance Programme n° 144 29 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1024,7 +1010,6 @@ Numérateur : nombre d’avis de sécurité émis dans les délais prescrits da
 Dénominateur : nombre total d’avis émis dans cette même période.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1071,7 +1056,6 @@ L’objectif de 95 % de sites militaires, industriels et économiques en relati
 Pour faire face aux aléas liés à la coordination avec les entreprises demandant des annulations ou des reports d’un exercice à l’autre, le Centre de conseil en prévention et des inspections (CCPI) de la DRSD s’adapte en ajustant la programmation des inspections.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Objectifs et indicateurs de performance Programme n° 144 31 -->
 
 En parallèle, le CCPI bénéficie en 2022 d’une hausse d’effectifs pour répondre à la charge de travail et expérimente l’emploi de personnel civil dans les fonctions d’officier inspecteur dédié aux contrôles des emprises industrielles et économiques.
 
@@ -1116,7 +1100,6 @@ Mode de calcul :
 L’indicateur mesure chaque année la somme pondérée des augmentations de TRL démontrées par le franchissement de jalons effectivement atteints dans l’année, rapportée à la même quantité calculée sur les jalons prévus.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1153,14 +1136,12 @@ Mode de calcul  : cet indicateur mesure le délai écoulé entre la date à laq
 Le nombre de dépôt de licences reste à un niveau élevé depuis 2018. Au regard de l’augmentation du flux de licences, du nombre de licences complexes relatives à des transferts d’assemblage, de production locale de composants, de maintenance, voire de co-développement de version propriétaire du pays, l’objectif de délai de traitement des licences fixé par le SGDSN (20 jours) est difficilement atteignable sur la durée. Cependant une amélioration depuis 2021 par rapport aux années précédentes est perceptible (chiffre 2018 : 26.5, chiffre 2019 : 26, chiffre 2020 : 27).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Objectifs et indicateurs de performance Programme n° 144 33 -->
 
 Une évolution logicielle prévue au titre du plan de fiabilisation du SI SIGALE a été implémentée au 2 e semestre 2020 et a porté ses fruits avec une claire stabilisation du système. Par ailleurs, un certain nombre d’actions de simplification du processus d’instruction des licences ont été appliquées et participent directement à cette amélioration globale, d’autres sont toujours en cours de définition sous l’égide du SGDSN.
 
 La question des délais de traitement reste sous surveillance, mais ne fait plus l’objet, à ce jour, d’alerte de la part des opérateurs économiques.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1223,10 +1204,8 @@ La question des délais de traitement reste sous surveillance, mais ne fait plus
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Environnement et prospective de la politique de défense Programme n° 144 35 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p036-t226 pages=36 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1284,10 +1263,8 @@ La question des délais de traitement reste sous surveillance, mais ne fait plus
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Environnement et prospective de la politique de défense Programme n° 144 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1311,7 +1288,6 @@ La question des délais de traitement reste sous surveillance, mais ne fait plus
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 39 -->
 
 <!-- tableau id=p039-t437 pages=39 -->
 - **Titre** : SYNTHESE PAR OS ET PAR TITRE (EN M€)
@@ -1355,7 +1331,6 @@ La question des délais de traitement reste sous surveillance, mais ne fait plus
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p040-t310 pages=40 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
@@ -1390,7 +1365,6 @@ La question des délais de traitement reste sous surveillance, mais ne fait plus
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 41 -->
 
 ### Dépenses pluriannuelles
 
@@ -1429,7 +1403,6 @@ La question des délais de traitement reste sous surveillance, mais ne fait plus
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1463,7 +1436,6 @@ La question des délais de traitement reste sous surveillance, mais ne fait plus
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 43 -->
 
 ### Justification par action
 
@@ -1506,7 +1478,6 @@ La direction générale de la sécurité extérieure (DGSE), dont les missions s
 La DGSE poursuit ses actions en conformité avec sa stratégie définie en loi de programmation militaire (LPM), lui permettant de renforcer son modèle intégré, de garantir sa résilience et sa sécurité et d’accroître ses capacités d’action pour faire face à un monde plus dangereux.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 Les axes prioritaires de la LPM sont ainsi poursuivis :
 
@@ -1558,7 +1529,6 @@ L’évolution des autorisations d’engagement et des crédits de paiement (AE 
 Le volume des besoins couverts par l’OS AOP peut être soumis à de fortes variations car directement lié à l’évolution du contexte sécuritaire international et à la présence du Service à l’étranger.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 45 -->
 
 ##### OS FAS
 
@@ -1605,7 +1575,6 @@ Cinquième exercice de la LPM 2019-2025, l’année 2023 poursuit la réalisatio
 - la poursuite du programme de rénovation des infrastructures techniques du Service, dans le cadre d’une stratégie globale combinant résilience des infrastructures et développement des capacités dans un contexte de déménagement du Service ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 - la poursuite du développement de ses capacités techniques et plus particulièrement dans le domaine cyberdéfense, dont la montée en puissance constitue une priorité au sein de la mission défense ;
 
@@ -1651,7 +1620,6 @@ Directement subordonnée au ministre des Armées, la DRSD siège avec les autres
 La DRSD poursuit la transformation de sa structure et de son fonctionnement, qui s’appuie sur une modernisation de ses moyens techniques, de ses infrastructures et une augmentation de ses effectifs.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 47 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -1692,7 +1660,6 @@ L’OS FAS supporte les dépenses de fonctionnement courant directement liées �
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 ##### 3. Commentaires
 
@@ -1750,7 +1717,6 @@ La dotation augmente de 56,5 % en AE et de 122,5 % en CP, quasi-exclusivement 
 Cette OB englobe l’acquisition et l’entretien des véhicules. Elle ne présente pas d’évolution significative par rapport à 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 49 -->
 
 ##### OB – Systèmes d’information et de communication
 
@@ -1807,7 +1773,6 @@ Cette OB diminue de 1,4 M€ en AE (-13 %) et augmente de 0,2 M€ en CP (+1,
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p050-t136 pages=50 -->
 - **Titre** : TABLEAU DES FDC-ADP (EN M€)
@@ -1859,7 +1824,6 @@ L’objet de la sous-action « Analyse stratégique » est d’éclairer le mi
 Elle porte sur l’analyse prospective de l’évolution de l’environnement international, en particulier des risques et des menaces qui peuvent affecter la sécurité de la France et de l’Union européenne. L’objectif étant d’anticiper les tendances dans le moyen et long terme, en cherchant à identifier quels types de ruptures et de surprises stratégiques pourraient potentiellement affecter cet environnement, ainsi que leurs conséquences prévisibles sur la politique de défense française.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 51 -->
 
 À cette fin, le ministère des Armées commande des études et recherches à des prestataires privés au profit de l’ensemble des organismes de la défense. La diffusion des résultats de ces recherches s’effectue notamment par le biais des sites Internet et Intranet de la DGRIS et par la communication de notes d’analyse et d’études, sans préjudice des travaux menés par les services de renseignement pour leurs propres besoins.
 
@@ -1894,7 +1858,6 @@ Piloté par la DGRIS, le programme a pour ambition de sensibiliser de futures é
 Dans le cadre du soutien apporté par le ministère des Armées à la recherche stratégique, une vingtaine de subventions pour publication est octroyée chaque année. La liste des bénéficiaires est arrêtée en gestion dans le cadre d’un processus formalisé de sélection des dossiers associant la DGRIS et le cabinet du ministre. L’objectif est de promouvoir et valoriser les productions intellectuelles tant au plan national qu’international et, ainsi, contribuer à la politique ministérielle en matière d’influence.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 ##### 2. Aspects financiers :
 
@@ -1934,7 +1897,6 @@ De façon à conjuguer les dimensions opérationnelles et techniques, les activi
 Les études opérationnelles et technico-opérationnelles sont réparties en deux opérations stratégiques (OS)  : « dissuasion » et « prospective et préparation de l’avenir ». Elles se déclinent en six systèmes de force : dissuasion (DISS), commandement et maîtrise de l’information (CMI), engagement-combat (EC), études transverses (ET), projection-mobilité-soutien (PMS) et protection-sauvegarde (PS).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 53 -->
 
 Les EOTO éclairent, dans les domaines opérationnels et techniques, les réflexions capacitaires en matière d’équipement et d’emploi. Ces études visent à :
 
@@ -1984,7 +1946,6 @@ L’opération stratégique « Dissuasion » portent les EOTO liées aux capac
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 ##### OPÉRATION STRATÉGIQUE : PROSPECTIVE ET PRÉPARATION DE L’AVENIR (PPA)
 
@@ -2028,7 +1989,6 @@ Un triple objectif est poursuivi :
 - susciter et accompagner l’innovation dans les domaines intéressant la défense, au travers de dispositifs de recherche coordonnés avec l’agence nationale pour la recherche (ANR), ou en favorisant la compétitivité et l’accès au marché de la défense aux PME/PMI et aux entreprises de taille intermédiaire (ETI).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 55 -->
 
 ##### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -2057,7 +2017,6 @@ Les études du domaine de l’information et du renseignement portent ainsi en p
 Le domaine spatial connaît des ruptures importantes qui ont mis en exergue de nouvelles vulnérabilités  : émergence de nouveaux acteurs, multiplication des mini-satellites civils, comportements potentiellement agressifs dans l’espace, débris spatiaux. En cohérence avec la stratégie spatiale du ministère, les études dans le domaine spatial soutiendront l’ensemble des objectifs prioritaires poursuivis.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 Les actions du domaine contribueront à opérationnaliser le système spatial ainsi qu’au développement de briques technologiques indispensables aux futurs systèmes spatiaux. Elles permettront en particulier la maturation des technologies nécessaires à la préparation des nouvelles capacités souveraines de communications militaires par satellites et de satellites de renseignement, pour permettre d’assurer les capacités de veille stratégique et d’appui aux opérations maritimes, terrestres ou aériennes.
 
@@ -2100,7 +2059,6 @@ Le soutien au développement dans des PME et ETI technologiques à caractère du
 Ce domaine regroupe l’ensemble des actions relatives, d’une part à la maturation, depuis les stades les plus amont, des nouvelles technologies issues de la recherche scientifique et de l’innovation en général, et d’autre part, à l’accélération des projets d’innovation afin de préparer leur intégration dans des opérations d’armement ou plus généralement leur déploiement opérationnel.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 57 -->
 
 Il est structuré autour de quatre objectifs stratégiques :
 
@@ -2144,7 +2102,6 @@ Dans le domaine de la frappe dans la profondeur, les études relatives au démon
 Dans le domaine de la protection et de la surveillance, les principaux engagements 2023 permettront le lancement d’études sur la surveillance maritime et de nouvelles études dans le traitement radar et la surveillance de l’espace. Le financement portera également sur les compléments nationaux aux projets lancés en coopération au titre du fonds européen de défense (en particulier le projet de pseudo-satellite de haute altitude). Les engagements 2023 permettront de poursuivre les travaux en coopération sur la composante post-AWACS et sur les projets de l’EDIDP (la lutte anti-drone, le C2 et la caractérisation des satellites). Les études de maturation technologique des moyens de défense surface-air et d’alerte avancée seront également poursuivies.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 Dans le domaine de la supériorité informationnelle, les engagements 2023 couvriront un large champ d’activités telles que des travaux technologiques sur les liaisons de données, les antennes actives, les liaisons discrètes, les systèmes géographiques et hydrographiques et les réseaux tactiques multifonctions. Plusieurs de ces projets seront réalisés en coopération dans le cadre du fonds européen de défense. Les activités exploitant l’intelligence artificielle seront poursuivies dans les domaines des capteurs embarqués, des systèmes de radiocommunications tactiques, de la guerre électronique ou du renseignement (traitement de données de masse).
 
@@ -2183,7 +2140,6 @@ Conformément au document de référence de l’orientation de l’innovation de
 Le fonds d’investissement « DEFINVEST » poursuivra son action consistant à soutenir des PME d’intérêt stratégique.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 59 -->
 
 ##### OPÉRATION STRATÉGIQUE : DISSUASION
 
@@ -2241,7 +2197,6 @@ Cette sous-action concerne les subventions versées aux opérateurs de l’État
 En 2023, les montants de subvention pour charge de service public respectent les trajectoires des contrats d’objectifs et de performance (COP) 2022-2026, avec la prise en compte de l’inflation et de l’évolution du point d’indice pour les écoles.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -2289,7 +2244,6 @@ La subvention pour charges de service public prévue au titre de 2023 pour les q
 Par ailleurs, les dotations en fonds propres prévues en 2023 s’élèvent à 20 M€ en AE et CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 61 -->
 
 Institut polytechnique de Paris (IP Paris)
 
@@ -2337,7 +2291,6 @@ La convention de 1958 prévoit notamment que les gouvernements français et alle
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 #### ACTION (2,1 %)
 
@@ -2397,7 +2350,6 @@ Les crédits de l’OS FAS couvrent :
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 63 -->
 
 <!-- tableau id=p063-t114 pages=63 -->
 | OS | OB | Prévisions de crédits 2023 › AE | Prévisions de crédits 2023 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
@@ -2457,7 +2409,6 @@ Initié lors du sommet du G8 de Kananaskis en juin 2002 pour une durée de dix a
 L’année 2023 se caractérisera par la poursuite des projets menés dans la lutte contre la prolifération des armes de destructions massives et des matières connexes (coopérations scientifiques avec des instituts de recherche étrangers, création d’une plate-forme collaborative de textes réglementaires et de bonnes pratiques sur la sécurité et la sûreté biologique…).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p064-t176 pages=64 -->
 - **Titre** : SYNTHESE PAR OS ET PAR TITRE
@@ -2513,7 +2464,6 @@ L’année 2023 se caractérisera par la poursuite des projets menés dans la lu
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 65 -->
 
 <!-- tableau id=p065-t200 pages=65 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -2534,7 +2484,6 @@ L’année 2023 se caractérisera par la poursuite des projets menés dans la lu
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2576,7 +2525,6 @@ En 2023, les subventions pour charge de service public versée aux opérateurs d
 Les subventions pour charges d’investissement prévues en 2023 ont pour objectif d’accompagner les établissements dans la modernisation de leur infrastructure et leur moyen technique afin de leur permettre de répondre aux objectifs fixés dans leur COP respectif.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 67 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2616,7 +2564,6 @@ Les subventions pour charges d’investissement prévues en 2023 ont pour object
 L’évolution du plafond d’emploi de l’École polytechnique répond à l’augmentation de la taille des promotions d’élèves officier polytechniciens. Pour l’ONERA, l’augmentation du plafond d’emploi lui permettra de satisfaire ses engagements contractuels, en particulier dans ses domaines d’activité en tension en lien avec les ambitions de la loi de programmation militaire 2019-2025 et du plan de relance.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -2647,7 +2594,6 @@ En 2023, l’ENSTA Bretagne poursuivra la mise en œuvre du nouveau contrat d’
 En matière immobilière, les deux gros programmes du COP (construction d’un bassin d’essais en robotique et rénovation de la résidence des élèves) passeront de la phase études à la phase réalisation. Parallèlement les achats importants de matériel de recherche seront réalisés, grâce au financement obtenu dans le cadre du contrat de plan État-Région.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 69 -->
 
 L’ENSTA Bretagne continuera à développer ses liens avec les écoles d’ingénieurs ayant des objectifs et des cultures proches de la sienne.
 
@@ -2681,7 +2627,6 @@ Les crédits versés le programme 150 correspondent au financement de contrats d
 Au delà de la DFP de 400 k€ prévu en 2022, les autres financements de l’État inscrits au budget initial de l’opérateur intègrent les contrats de recherche financés par des organismes publics, tel que l’agence de l’innovation de défense, non versés sous forme de subventions.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2719,7 +2664,6 @@ Elle concourt, par l’ensemble de ses activités, organisées en collaboration 
 En tant qu’opérateur, l’ENSTA Paris est rattachée à l’action n° 7 « Prospective de défense » du programme 144 « Environnement et prospective de la politique de défense ».
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 71 -->
 
 Les principaux objectifs et indicateurs de l’opérateur ENSTA Paris ont été définis par le contrat d’objectifs et de performance (COP) pluriannuel 2022-20226 qui a été signé 11 avril 2022, en cohérence avec le COP 2022-2026 de l’Institut Polytechnique de Paris.
 
@@ -2750,7 +2694,6 @@ ENSTA Paris a coordonné la contribution d’IP Paris au quatrième programme d�
 Le niveau de SCSP de l’ENSTA Paris au titre de l’année 2023 s’élève à 19,3  M€, soit 1,1 M€ de plus qu’en LFI 2022, correspondant à l’impact de l’inflation et à l’évolution du point d’indice. Une subvention pour charges pour investissement de 0,9 M€ est prévue en 2023.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2791,7 +2734,6 @@ A la demande du Président de la République, l’École polytechnique, l’ENST
 - contribuer à faire du site de Palaiseau une destination reconnue internationalement pour sa formation, sa recherche et ses talents ainsi que pour la création de valeur économique, intellectuelle et scientifique qui en résulte.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 73 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2830,7 +2772,6 @@ Les axes stratégiques de développement de l’Institut ont été formalisés d
 IP Paris participe au plan de relance directement et via ses écoles-membres. En particulier, IP Paris a obtenu, en 2021, un financement de 1 M€ du MESRI au titre de l’hybridation des formations.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p074-t178 pages=74 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2875,7 +2816,6 @@ La subvention versée par le P192 à l’Institut polytechnique de Paris est ver
 Les emplois sous plafond sont stables à 22 ETPT. Pour tenir compte du rythme de développement de l’Institut, les emplois hors plafond augmentent beaucoup fortement grâce à la montée en puissance des ressources propres d’origines publiques, hors subventions de l’État, et privées.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 75 -->
 
 #### OPÉRATEUR ISAE - Institut supérieur de l'aéronautique et de l'espace
 
@@ -2914,7 +2854,6 @@ L’année 2023 sera la 2e année du COP 2022-2026.
 Elle sera l’occasion pour l’ISAE-SUPAERO de renforcer sa position de leader international pour les formations supérieures à l’ingénierie aérospatiale en cohérence avec les orientations stratégiques définies dans son COP.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2023 -->
 
 ##### Participation de l’opérateur au plan de relance
 
@@ -2948,7 +2887,6 @@ Les crédits versés le programme 150 correspondent au financement de contrats d
 Le financement de l’actif par l’État insrit au BI 2022 de l’établissement, au-delà de la dotation en fonds propre versée par le porgramme 144, intère également les financements reçus au titre du volet rénovation énergétique du plan de relance. L’établissent s’est vu attribué 225 k€ de subventions « Cordées de la réussite » dans le cadre de son programme d’ouverture sociale OSE, comptabilisés parmi les recettes globalisées dans les autres financements de l’État.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 77 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2997,7 +2935,6 @@ La forte implication de l’ONERA dans le cadre du plan de relance de l’aéron
 L’ONERA participe pleinement au plan de relance de l’aéronautique civile qui alloue d’importants moyens financiers à la recherche et développement (R&D) pour préparer la prochaine rupture technologique. Ainsi l’ONERA continue de travailler sur la réduction de la consommation en carburant, l’électrification des appareils et la transition vers la « décarbonation » de l’industrie aéronautique. LONERA investit dans la mise à niveau de ses plateformes d’essais dans le domaine de l’aérodynamique et de la propulsion. L’ONERA participe également au plan de relance de l’économie, volet écologie à hauteur de 2,97 M€. Ces actions s’inscrivent dans l’appel à projets « TIGRE » lancé par la Direction de l’immobilier de l’État (DIE) et la Direction de l’habitat, l’urbanisme et des paysages et dans un projet qui concerne exclusivement la région Occitanie.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3037,7 +2974,6 @@ Au-delà de la subvention versée par le P144, l’ONERA reçoit également des 
 La progression des emplois sous plafond et hors plafond de l’établissement traduit la montée en puissance sur des thématiques stratégiques, liés soit à des programmes militaires et civils tels que la dissuasion, le système de combat aérien du futur, la maîtrise de l’Espace ou encore la décarbonation de l’aviation, soit à la recherche sur des technologies de rupture comme les capteurs quantiques (adaptation du gravimètre fourni à la Marine pour ses bâtiments de surface et ses sous-marins). Cette même progression sera en partie compensée par des transferts de charge opérées à partir de thématiques matures et portées par des effectifs d’une moyenne d’âge plus élevée et qui sont d’ores et déjà très bien maîtrisées par l’industrie.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 79 -->
 
 #### OPÉRATEUR X - Ecole polytechnique
 
@@ -3074,7 +3010,6 @@ Des travaux importants de rénovation du campus de l’École polytechnique sont
 La modernisation de la fonction financière mise en œuvre en 2022 avec l’entrée en application d’un nouveau système d’information financière se poursuivra en 2023 dans une démarche de simplification, de digitalisation des processus de gestion et de réorganisation. Cette dynamique sera étendue avec la modernisation de la fonction ressources humaines. L’objectif est d’améliorer le pilotage stratégique et de moderniser les processus de gestion des fonctions de soutien.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2023 -->
 
 ##### Participation de l’opérateur au plan de relance
 
@@ -3121,7 +3056,6 @@ Les dotations pour fonds propre et subventions pour charges d’investissement v
 (1) LFI et LFR le cas échéant
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 81 -->
 
 Le plafond d’emplois évolue à la hausse (+11 ETPT en 2023, contre +13 ETPT en 2022) et s’établit à 2 691 ETPT. Conformément à la trajectoire du précédent COP, cette majoration est liée à l’augmentation de la taille des promotions des élèves officiers polytechniciens.
 
@@ -3136,7 +3070,6 @@ Les emplois hors plafond supplémentaires prévus par l’établissement doivent
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Préparation et emploi des forces Programme n° 178 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3161,7 +3094,6 @@ Réciproquement, les armées doivent contribuer à la cohésion nationale, en pa
 Les armées poursuivront ainsi leur appui aux journées Défense et mémoire et à la conduite de missions d’intérêt général « Défense » qui contribuent à la diffusion de l’esprit de Défense et de résilience.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Préparation et emploi des forces Programme n° 178 85 -->
 
 La dynamique initiée pour les réserves, qui constituent un relais vers la société et contribuent à la réponse aux enjeux de la résilience et de la haute intensité, sera poursuivie, afin de pouvoir être engagées dans des missions plus complexes et dégager des marges de manœuvre pour compléter les effectifs des armées.
 
@@ -3188,7 +3120,6 @@ La solidarité stratégique est à la base de la stratégie d’influence intern
 En Afrique, après la réarticulation de l’opération BARKHANE hors du Mali menée en 2022 en liaison étroite avec nos partenaires régionaux et nos alliés européens, l’année 2023 devrait voir les armées poursuivre la lutte contre les groupes armés terroristes à partir du Niger et du Burkina Faso et la conduite de partenariats militaires opérationnels, en particulier en Afrique de l’Ouest.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Préparation et emploi des forces Programme n° 178 Présentation stratégique PLF 2023 -->
 
 En Europe, l’action des armées en 2023 devrait continuer à combiner le soutien à l’Ukraine, notamment à travers des cessions d’équipements adaptées aux besoins exprimés par Kiev, et le renforcement de la posture de l’Alliance atlantique par la poursuite de la participation des armées aux missions de réassurance sur le flanc oriental de l’Europe.
 
@@ -3233,7 +3164,6 @@ En conclusion, la guerre en Ukraine est venue souligner que nous avons changé d
 ##### INDICATEUR 6.3 : Améliorer le soutien du combattant
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 87 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3279,7 +3209,6 @@ Source des données : état-major des armées - centre de planification et de c
 La capacité d’anticipation opérationnelle se maintient à un niveau constant. Les tendances de fond sont analysées et prises en compte dans les travaux d’Anticipation Stratégique, et en conséquence veillées et suivies par le CPCO.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2023 -->
 
 Celui-ci s’appuie également sur les échanges réguliers qu’il entretient avec les autres entités ministérielles comme interministérielles - MINARM : Direction du Renseignement Militaire (DRM), Direction générale des relations internationales et de la stratégie (DGRIS) ; MEAE : Direction de l’Afrique et de l’Océan Indien (DAOI), Centre d’analyse, de prévision et de stratégie (CAPS) - ainsi qu’avec les instituts de recherche.
 
@@ -3308,7 +3237,6 @@ La mission de la direction du renseignement militaire est de satisfaire les beso
 La fonction stratégique prévention a pour objectif d’assurer une veille permanente pour anticiper les crises sur les zones de souveraineté française et dans ses zones d’intérêt et être ainsi en mesure d’agir en amont, dans un cadre national ou multinational.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 89 -->
 
 #### INDICATEUR
 
@@ -3358,7 +3286,6 @@ Nos forces pré-positionnées consacrent une part prépondérante de leur activi
 Au-delà de la capacité de nos forces pré-positionnées à atteindre ce résultat, ce dernier dépend aussi de nombreux paramètres susceptibles de moduler l’action militaire (évolution des choix de politique intérieure de certains partenaires, phénomènes naturels comme ce fut le cas avec la pandémie de Covid, volonté ou non de nos partenaires de travailler avec nous, demandes de formations variables des pays partenaires, évolutions des missions des Nations Unies et des missions régionales).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le contexte sécuritaire conditionne aussi beaucoup les aptitudes de nos forces. Une crise majeure comme la guerre en Ukraine conduit à réorienter des priorités dans l’emploi de nos forces et de certains moyens qui auraient pu être consacrés aux actions de formations des forces pré-positionnées.
 
@@ -3405,7 +3332,6 @@ Ceux-ci prévoient des forces qualifiées et suffisantes, à la fois pour tenir 
 Pour la DIRISI, sont pris en compte le taux de disponibilité de l’ensemble des réseaux et SIC OPS opérés par la DIRISI (réseaux nationaux, élongations pour les théâtres, SI opérationnels de la DIRISI, SIC internationaux) et le taux de réalisation de l’appui SIC aux missions intérieures (MISSINT).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 91 -->
 
 En complément, deux sous-indicateurs mesurent les résultats pratiques :
 
@@ -3450,7 +3376,6 @@ Le volet protection est assuré à 100 % par le SSA car il dispose des capacit�
 Le cible de 100 % est stable jusque 2025.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### DIRISI :
 
@@ -3511,7 +3436,6 @@ Source des données  :
 Les états-majors d’armée et les directions centrales.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 93 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3546,7 +3470,6 @@ L’aptitude de l’armée de l’Air et de l’Espace à intervenir dans le cad
 Les inflexions à compter de l’année 2023 s’expliquent notamment par les retraits des flottes C160 Transall et Mirage 2000C, conjugué à l’export de Rafale Air d’occasion. Ces réductions des flottes d’avions de chasse et de transport tactique viennent accroître le besoin de régénération des forces aériennes dans l’hypothèse d’un engagement majeur. La livraison de Rafale, combinée avec la fin des livraisons d’avions à la Croatie, devrait néanmoins permettre une amélioration progressive du contrat « Intervention » en 2025.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2023 -->
 
 Néanmoins, l’agrégat avions de transport tactique connait toujours des difficultés en matière de disponibilité, en particulier pour la flotte C130H qui entraînent également des difficultés de formation d’équipages.
 
@@ -3597,7 +3520,6 @@ Pour la DIRISI, sont pris en compte le taux de disponibilité de l’ensemble de
 Source des données  : les données proviennent des états-majors d’armée, des directions et des services.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 95 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3632,7 +3554,6 @@ La disponibilité de l’ensemble des SIC OPS opérés par la DIRISI est au nive
 L’utilisation à pleine capacité technique et opérationnelle des forces et des effectifs nécessite une activité  permanente, régulière et de qualité pour assurer dans les meilleures conditions de préparation et d’efficacité les engagements opérationnels présents ou à venir. Cela nécessite une technicité et des savoir-faire acquis par la combinaison de périodes d’entraînement et d’activités, lesquelles sont fortement dépendantes de la disponibilité technique opérationnelle.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3682,7 +3603,6 @@ Source des données  :
 Les données chiffrées proviennent des états-majors d’armée. La division emploi des forces de l’EMA effectue les analyses capacitaires interarmées.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 97 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3727,7 +3647,6 @@ Les conséquences du retrait de service des C160 Transall ne sont que partiellem
 Les tensions sur la disponibilité des hélicoptères expliquent la légère baisse d’activité des équipages.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3780,7 +3699,6 @@ Source des données  :
 Les données proviennent de l’armée de terre, de la marine nationale et de l’armée de l’air.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 99 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3819,7 +3737,6 @@ Frégates : la cible « frégates » augmente en raison de l’admission au s
 Chasse : maintenue à un haut niveau, la performance de l’agrégat devrait néanmoins baisser à compter de 2023 compte tenu des chantiers capacitaires de mise au standard F4 du Rafale.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2023 -->
 
 Hélicoptères : la cible 2023 est revue à la baisse, principalement en raison d’un fort taux d’immobilisation au Soutien Industriel (retards persistants des chantiers capacitaires), auquel s’ajoutent les retards de livraison de la flotte intérimaire et, pour la flotte CAIMAN, la lourdeur du plan de maintenance et des difficultés technico-logistiques notamment liées à la corrosion. Au regard de cette situation et en dépit de la baisse évoquée, l’objectif de disponibilité envisagé correspond cependant aux attentes fortes d’une amélioration des résultats.
 
@@ -3846,7 +3763,6 @@ Défense sol-air : la période 2023-2025 devrait être marquée par une capacit
 Le soutien représente un ensemble de fonctions d’appui au combattant depuis les opérations, jusqu’au quotidien du personnel. Celui-ci se doit d’être mis en œuvre dans le souci permanent du meilleur emploi des crédits dans un objectif d’efficacité et de conformité aux objectifs. Des fonctions particulièrement transverses de maîtrise des processus, des flux financiers, tout comme l’optimisation de l’emploi des ressources, contribuent à l’efficience du soutien.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 101 -->
 
 #### INDICATEUR
 
@@ -3903,7 +3819,6 @@ Les gains en efficience notamment obtenus à la faveur de la montée en puissanc
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -3962,7 +3877,6 @@ L’augmentation du coût moyen du MCO naval en 2022 et au-delà s’explique pa
 - le contexte économique différent de 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 103 -->
 
 ##### MCO aéronautique :
 
@@ -3999,7 +3913,6 @@ Les données proviennent du service du commissariat des armées.
 Au regard des commandes passées et en cours, les cibles 2023, 2024 et 2025 sont maintenues.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4085,7 +3998,6 @@ Au regard des commandes passées et en cours, les cibles 2023, 2024 et 2025 sont
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 105 -->
 
 <!-- tableau id=p105-t507 pages=105-106 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -4167,10 +4079,8 @@ Au regard des commandes passées et en cours, les cibles 2023, 2024 et 2025 sont
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 107 -->
 
 <!-- tableau id=p107-t226 pages=107 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4228,10 +4138,8 @@ Au regard des commandes passées et en cours, les cibles 2023, 2024 et 2025 sont
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 109 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4259,7 +4167,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -4310,7 +4217,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 111 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4343,7 +4249,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p112-t164 pages=112 -->
 - **Titre** : MESURES DE PÉRIMÈTRE
@@ -4360,7 +4265,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Depuis 2019, le ministère externalise progressivement l’exploitation, la modernisation et l’entretien de ses restaurants. L’acquittement de la TVA par le ministère dû à cette externalisation est compensé par une mesure de périmètre. Cette dernière s’élève à 1,2 M€ pour 2023.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 113 -->
 
 ### Dépenses pluriannuelles
 
@@ -4393,7 +4297,6 @@ Depuis 2019, le ministère externalise progressivement l’exploitation, la mode
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4427,7 +4330,6 @@ Depuis 2019, le ministère externalise progressivement l’exploitation, la mode
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 115 -->
 
 ### Justification par action
 
@@ -4480,7 +4382,6 @@ La sous-action 10 « Emploi des forces » rassemble les crédits de l’état-
 - préparer et conduire les opérations militaires au niveau déconcentré, dans un cadre national ou multinational ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 - anticiper, prévenir et piloter les situations de crise ;
 
@@ -4545,7 +4446,6 @@ Activités nationales :
 Le PLF 2023 s’inscrit dans les orientations de la loi de programmation militaire 2019-2025 en faisant porter les priorités sur le financement des organisations internationales.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 117 -->
 
 ##### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -4590,7 +4490,6 @@ Les crédits prévus au PLF 2023 s’élèvent à 335,8 M€ (soit +89 % par r
 Les crédits d’équipements d’accompagnement et de cohérence de la sous-action 10 comprennent les contributions au budget d’investissement de l’OTAN, les dépenses d’équipement de l’EMA (dont la cyberdéfense) et de ses OIA, ainsi que les acquisitions d’équipements réalisées dans le cadre de la coopération opérationnelle (programme RECAMP et politique des cessions liée aux plans d’actions de renforcement de la coopération militaire en contre-terrorisme).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### 2. Aspects financiers :
 
@@ -4640,7 +4539,6 @@ Les unités de la sous-action sont les suivantes :
 - DAT (9) : détachements avancés des transmissions.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 119 -->
 
 ##### c. Activités principales des forces prévues en 2023
 
@@ -4665,7 +4563,6 @@ Enfin, dans le domaine du renseignement d’origine électromagnétique (ROEM), 
 La DRM intensifie ses actions dans le sens d’un meilleur traitement des données reçues (capteurs plus performants, accords avec les partenaires nationaux et internationaux), ce qui impose un changement de technologie d’hébergement et une extension à de nouveaux sites militaires pour mettre en œuvre de véritables outils big data. La ressource, en augmentation par rapport à l’exercice 2022, devrait permettre à la DRM d’héberger l’ensemble des données collectées et de faire du multi-Int (ROIM-ROC-ROHUM-GEOINT-ROEM), c’est-à-dire du croisement, éventuellement automatique, de données du renseignement d’intérêt militaire provenant de différents capteurs par l’ajout d’outils performants tout en améliorant la disponibilité et la sécurité de l’accès à l’information pour la fonction interarmées du renseignement (FIR) et les théâtres d’opérations.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -4708,7 +4605,6 @@ Cette opération stratégique regroupe les opérations budgétaires « communic
 L’OB « communication et relations publiques » permet de financer les frais de représentation de la DRM (réception d’autorités françaises et de délégations étrangères ou de services partenaires), ainsi que les activités bilatérales avec des pays étrangers pour un total de 0,20 M€.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 121 -->
 
 L’OB « soutien des ressources humaines » regroupe les dépenses liées aux formations propres au renseignement militaire dispensées au profit du personnel de la DRM et de la fonction interarmées du renseignement dans les domaines des outils de théâtre, des télécommunications, des moyens acoustiques et des transmissions.
 
@@ -4759,7 +4655,6 @@ a. Besoins opérationnels
 Cette sous-action comprend les crédits de fonctionnement (hors fonctionnement assuré par les bases de défense) et d’investissement de la Direction interarmées des réseaux d’infrastructure et des systèmes d’information de la Défense (DIRISI) en métropole, outre-mer et à l’étranger, ainsi que des organismes qui lui sont rattachés organiquement.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 Ces organismes ont pour mission de gérer et de maintenir en condition des matériels de télécommunication, de communication et d’information, au profit des armées, directions et services du ministère des armées.
 
@@ -4824,7 +4719,6 @@ La DIRISI assure auprès des organismes en métropole, outre-mer, à l’étrang
 - la mise à niveau des réseaux sécurisés du ministère.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 123 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -4873,7 +4767,6 @@ Les crédits de l’OS AOP visent à assurer la disponibilité des SIC du minist
 Les crédits de fonctionnements,12,4 M€ en AE et 11,7 M€ en CP, sont relativement stables par rapport à l’exercice budgétaire 2022 (+2,3 % en AE et -1,4 % en CP).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### OS AOP
 
@@ -4929,7 +4822,6 @@ Cette opération stratégique permet le maintien en condition opérationnelle (M
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 125 -->
 
 ##### 3. Commentaires :
 
@@ -4984,7 +4876,6 @@ Les quatre échelons de la DIRISI, tels que cités dans la sous-action 01-14, so
 L’année 2023 sera consacrée à la poursuite du déploiement de l’intégrateur SIPS sur sept sites supplémentaires et l’installation de GALILEO PRS.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -5033,7 +4924,6 @@ Les crédits 2023 consacrés à l’OS INFRA sont en forte augmentation par rapp
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 127 -->
 
 <!-- tableau id=p127-t136 pages=127 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -5094,7 +4984,6 @@ Les crédits 2023 consacrés à l’OS INFRA sont en forte augmentation par rapp
 Dans un contexte stratégique très incertain, l’armée de Terre doit être prête à agir sans préavis dans tout type d’engagement opérationnel en prenant en compte le retour des conflits de haute intensité.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 Portée par la vision stratégique du chef d’état-major de l’armée de Terre (CEMAT), l’ambition de l’armée de Terre consiste à mettre à la disposition de la France une force terrestre durcie, prête à faire face aux chocs les plus rudes jusqu’à l’affrontement majeur :
 
@@ -5155,7 +5044,6 @@ Les dépenses de fonctionnement des programmes de la mission défense sont répa
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 129 -->
 
 ##### 3. Commentaires
 
@@ -5197,7 +5085,6 @@ Les crédits 2023 consacrés à l’OS FAS sont en forte augmentation par rappor
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -5271,7 +5158,6 @@ L’année 2023 constitue la cinquième annuité de la LPM 2019-2025. Elle sera 
 - la mise en œuvre d’une prestation de démantèlement des matériels aéronautiques et rechanges déclarés « retrait du service » et stockés au 9e RSAM ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 131 -->
 
 - la poursuite de la modernisation des MCO avec les effets bénéfiques de :
 
@@ -5324,7 +5210,6 @@ La baisse importante en AE (-19,2 %) s’explique par la mise en place, en 2022
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### OPÉRATION STRATÉGIQUE : INFRA (INFRASTRUCTURES)
 
@@ -5386,7 +5271,6 @@ Les crédits d’INFRA (en CP) sont en légère progression (+2,2 %) par rappor
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 133 -->
 
 <!-- tableau id=p133-t241 pages=133 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -5436,7 +5320,6 @@ Les crédits d’INFRA (en CP) sont en légère progression (+2,2 %) par rappor
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p134-t156 pages=134 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5484,7 +5367,6 @@ Au service de l’ensemble des fonctions stratégiques, la marine met en œuvre 
 - une chaîne spécifique de préparation et de conduite des opérations d’action de l’État en mer, dans un cadre interministériel, mise à la disposition du Premier ministre, des préfets maritimes ou des délégués du gouvernement outre-mer.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 135 -->
 
 Les forces navales sont constituées autour :
 
@@ -5551,7 +5433,6 @@ L’OS FAS regroupe les ressources nécessaires à la gestion et à la formation
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### 3. Commentaires :
 
@@ -5590,7 +5471,6 @@ Le niveau de ressources en AE et en CP (135,1 M€) est en hausse de 18,6 % pa
 Les ressources sont stables en AE comme en CP par rapport à 2022.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 137 -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -5641,7 +5521,6 @@ Par ailleurs l’OS Dissuasion supporte l’entretien des infrastructures de la 
 L’opération stratégique « EPM » regroupe les ressources destinées aux opérations d’entretien des matériels de la force d’action navale, de l’aéronautique navale, des forces sous-marines et des fusiliers marins et commandos, hors dissuasion.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### 2- Aspects financiers
 
@@ -5702,7 +5581,6 @@ L’opération stratégique « EAC » regroupe l’ensemble des ressources des
 Cette OS affiche une augmentation de la ressource de 40 % en AE et de 3 % en CP par rapport à la LFI 2022 du fait notamment de l’effort réalisé sur le recomplètement des munitions. Ainsi, de nouvelles commandes de munitions (obus de 100 mm et de 76 mm, bombes aéronautiques) seront réalisées en 2023.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 139 -->
 
 Le deuxième poste des EAC, dit hors munitions, intègre également les premières commandes relatives au renouvellement des équipements des commandos Marine, au prix du maintien au strict besoin des acquisitions dans le domaine SIC/CYBER.
 
@@ -5752,7 +5630,6 @@ La ressource de l’OS INFRA progresse de 219 % en AE et 12 % en CP. De maniè
 La ressource en AE en 2023 permettra notamment l’engagement des marchés pour la réalisation des travaux d’adaptation des appontements Milhaud à Toulon, ainsi que des travaux de modernisation des réseaux électriques sur les ports de Brest et Toulon.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 Par ailleurs les principaux autres investissements de cette opération stratégique concernent la modernisation des installations portuaires des ports de Brest, Lorient et de Toulon :
 
@@ -5817,7 +5694,6 @@ Enfin, la ressource permettra de conduire les travaux suivants :
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 141 -->
 
 <!-- tableau id=p141-t280 pages=141 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTÉES SUR TRANCHES FONCTIONNELLES (EN M€)
@@ -5858,7 +5734,6 @@ Enfin, la ressource permettra de conduire les travaux suivants :
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### CONTENU DE L’ACTION 4
 
@@ -5887,7 +5762,6 @@ Les principaux enjeux de l’armée de l’air et de l’espace pour 2023 sont l
 - la préparation de la montée en puissance des futurs escadrons RAF5 et RAF6 à Orange ;
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 143 -->
 
 - la poursuite de la montée en puissance du commandement de l’espace (renfort de l’appui spatial aux opérations et de la mission permanente de surveillance de l’espace) ;
 
@@ -5948,7 +5822,6 @@ L’opération stratégique « fonctionnement et activités spécifiques » (F
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### 3. Commentaires :
 
@@ -5990,7 +5863,6 @@ L’OB « Soutien des ressources humaines » couvre les dépenses de formation
 Enfin, l’OB « Prestations intellectuelles » voit ses CP diminuer de 53 % (soit 6,1 M€) et ses AE augmenter de 10 %.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 145 -->
 
 <!-- tableau id=p145-t138 pages=145 -->
 - **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
@@ -6055,7 +5927,6 @@ Cette opération stratégique regroupe les crédits consacrés à l’entretien 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p146-t140 pages=146 -->
 - **Titre** : Autorisations d’engagement affectées sur tranches fonctionnelles
@@ -6110,7 +5981,6 @@ L’opération stratégique « EAC » regroupe l’ensemble des ressources des
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 147 -->
 
 ##### 3- Commentaires :
 
@@ -6152,7 +6022,6 @@ Cette opération stratégique permet de financer les opérations des périmètre
 La ressource en AE est en hausse de 44 % par rapport à la LFI 2022, contre 13 % pour la ressource en CP.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 En 2023, les principaux engagements concerneront les opérations suivantes :
 
@@ -6215,7 +6084,6 @@ En 2023, les principaux engagements concerneront les opérations suivantes :
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 149 -->
 
 <!-- tableau id=p149-t140 pages=149 -->
 - **Titre** : FDC - ADP
@@ -6273,7 +6141,6 @@ En 2023, les principaux engagements concerneront les opérations suivantes :
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -6315,7 +6182,6 @@ La forte augmentation en AE (+129 M€ par rapport à la LFI 2022) s’explique
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 151 -->
 
 #### SOUS-ACTION
 
@@ -6348,7 +6214,6 @@ Le montant des AdP pour 2023 est évalué à 439,2 M€ dont 176 M€ (en dimi
 - remboursements des molécules onéreuses-dispositifs médicaux implantables (MO-DMI).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -6367,7 +6232,6 @@ En 2023, les principales mesures prévues pour chacune des chaînes métier du s
 La chaîne transverse « système d’information et numérique » assurera en 2023 le maintien en condition opérationnelle et de sécurité des SI de santé, la réalisation des évolutions fonctionnelles mineures et majeures portées par les chaînes métiers (AXONE et travaux préliminaires à la modernisation du SINAPS notamment) et mettra en œuvre les deux axes prioritaires du volet numérique de l’ambition stratégique 2030 du SSA : la « sécurisation », pour garantir des SI de santé maîtrisés, protégés et résilients et l’ « unification » pour réaliser des SI de santé opérationnels.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 153 -->
 
 ##### DEPENSES DE L’AGREGAT FONCTIONNEMENT
 
@@ -6384,7 +6248,6 @@ L’OS FAS voit son niveau de ressources augmenter (+23,7 % en AE et +6,8 % en
 A titre indicatif, la répartition des attributions de produits attendus par opération budgétaire est la suivante :
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### OPERATION STRATEGIQUE : EAC (EQUIPEMENTS D’ACCOMPAGNEMENT)
 
@@ -6437,7 +6300,6 @@ Depuis 2020, le nombre des BdD s’élève à 55 (chacune correspondant à une u
 En application de la nouvelle architecture budgétaire (NAB), les travaux de maintien en condition (MeC) des infrastructures ainsi que l’allocation pour l’amélioration du cadre de vie (AACV) relèvent également de la sous-action 05-82 depuis le 1er janvier 2020.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 155 -->
 
 Les évolutions notables affectant la sous-action 05-82 en 2023 sont les suivantes :
 
@@ -6495,7 +6357,6 @@ Les crédits relevant de l’OS FAS sont destinés à financer les dépenses d�
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### 3. Commentaires :
 
@@ -6559,7 +6420,6 @@ Cette OS recouvre les crédits destinés au maintien en condition (MeC) de l’i
 A partir du 1er janvier 2023, cette OS comprend également les dépenses liées à l’entretien courant des infrastructures dans un souci de meilleure lisibilité des dépenses d’infrastructures.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 157 -->
 
 ##### 2. Aspects Financiers
 
@@ -6610,7 +6470,6 @@ En 2023, elle couvre les dépenses relatives :
 - aux systèmes d’information (SI) du maintien en condition opérationnelle (MCO) aéronautique, naval et terrestre, et des domaines SCA et C2IA ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 - aux frais de déplacement du personnel de la direction de la maintenance aéronautique (DMAé) ;
 
@@ -6663,7 +6522,6 @@ Les dépenses de l’OS FAS permettent d’honorer les besoins liés au fonction
 Les ressources sur l’OS AOP sont en hausse de 5 % en AE et 2 % en CP par rapport à la LFI 2022 (prise en compte de la hausse des prix).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 159 -->
 
 ##### OS FAS
 
@@ -6710,7 +6568,6 @@ Il est composé d’une direction centrale, de quatre établissements principaux
 Les activités concernées sont l’acquisition (hors périmètre de la direction générale de l’armement (DGA), la gestion, le stockage, la maintenance, le ravitaillement en tous lieux et en tout temps des forces, la maîtrise technique (sous l’autorité technique de la DGA), l’élimination des munitions et la préparation opérationnelle des pyrotechniciens militaires.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -6767,7 +6624,6 @@ Les ressources en AE de cette OS augmentent de 9 %. Cette variation s’expliqu
 Cette opération stratégique regroupe l’intégralité des dépenses de la sous-action 05-84 liées aux opérations de démantèlement de munitions dites « classiques » et « complexes » conduites par le service interarmées des munitions.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 161 -->
 
 ##### 2. Aspects Financiers
 
@@ -6817,7 +6673,6 @@ Le service du commissariat des armées (SCA), en charge de l’administration g�
 Responsable des achats pour la vie courante et le transport des forces ainsi que de l’exécution des dépenses relevant du soutien commun au profit des armées, le SCA est également compétent dans les différents domaines du soutien de l’homme : équipements individuels et collectifs, vivres opérationnels, alimentation à terre hors OPEX et transport.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 Le SCA réalise en outre le paiement de la solde et des frais de déplacement par l’intermédiaire d’une chaîne fonctionnelle dédiée.
 
@@ -6864,7 +6719,6 @@ Dans ce contexte, l’année 2023 sera marquée par :
 Les dépenses de fonctionnement des programmes de la mission défense sont réparties entre deux opérations stratégiques : activités opérationnelles (AOP) et fonctionnement et activités spécifiques (FAS), dont le contenu est développé ci-dessous.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 163 -->
 
 ##### 1. Description :
 
@@ -6908,7 +6762,6 @@ L’OS AOP présente une augmentation des ressources de 12 % en AE et 11 % en 
 Cette OS finance l’ensemble des dépenses « métier » des organismes du SCA (direction centrale, centres interarmées du soutien et organismes opérateurs) et le wifi gratuit du plan famille. Elle porte également les dépenses relatives à la transformation du service réalisées dans le cadre du projet « SCA 22 ». Les ressources de cette OS connaissent une très forte augmentation en AE par rapport à la LFI 2022 (+89 % soit +121 %) en raison de l’engagement en 2023 d’un marché pluriannuel de cinq ans lié à la fourniture du WIFI gratuit en métropole dans le cadre du plan famille.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### FDC – ADP
 
@@ -6966,7 +6819,6 @@ Cette situation s’explique par la notification de plusieurs marchés à fort e
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 165 -->
 
 Les recettes attendues au titre de l’OB « soutien collectif » sont principalement générées par des cessions de vivres opérationnels au profit d’armées étrangères, mais également par le produit des ventes par la direction de l’immobilier de l’État de matériel obsolète ou inutile détenu dans les établissements du SCA. Celles attendues au titre de l’OB « soutien individuel-service courant » correspondent aux cessions à titre onéreux d’effets d’habillement à des tiers individuels (personnel militaire d’active ou de réserve).
 
@@ -7011,7 +6863,6 @@ Les recettes attendues au titre de l’OB « achat et entretien des véhicules 
 La sous-action 05-89 est destinée à financer les travaux d’infrastructure (construction et rénovation) d’organismes de soutien interarmées, d’une partie des bâtiments de la DGA, ainsi que l’infrastructure des bases de défense (BdD) à l’exclusion des dépenses d’entretien et des dépenses de maintien en condition des infrastructures des BdD transférées aux commandants de bases de défense.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7063,7 +6914,6 @@ En 2023, les opérations principales seront réalisées pour :
 - la construction d’un bâtiment COMCYBER 3 pour le site de La Maltière à Saint-Jacques de la Lande.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 167 -->
 
 ##### SYNTHÈSE ACTION 5
 
@@ -7118,7 +6968,6 @@ En 2023, les opérations principales seront réalisées pour :
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p168-t140 pages=168 -->
 - **Titre** : TABLEAU DES FDC-ADP (EN M€)
@@ -7174,7 +7023,6 @@ Ces dépenses recouvrent les différentes prestations de soutien des forces conf
 Les crédits de cette opération budgétaire soutiennent les dépenses d’alimentation, de condition du personnel en opération, de fonctionnement et de travaux (protection des forces…).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 169 -->
 
 ###### Influence militaire en opération
 
@@ -7227,7 +7075,6 @@ Le transport stratégique maritime est presque intégralement mis en œuvre par 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p170-t136 pages=170 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -7280,7 +7127,6 @@ Les crédits de cette action sont destinés à financer les dépenses supplémen
 Ces dépenses sont composées de contrats d’externalisation et de surcoûts de fonctionnement liés directement au déploiement de la mission.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 171 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7332,7 +7178,6 @@ Les crédits alloués aux télécommunications permettent de financer le systèm
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p172-t136 pages=172 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -7356,7 +7201,6 @@ Les crédits alloués aux télécommunications permettent de financer le systèm
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Préparation et emploi des forces Programme n° 178 173 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7395,7 +7239,6 @@ Les crédits alloués aux télécommunications permettent de financer le systèm
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p174-t140 pages=174 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7417,7 +7260,6 @@ Les crédits alloués aux télécommunications permettent de financer le systèm
 Les transferts d’effectifs depuis le plafond d’emploi ministériel du programme permettront de venir renforcer les effectifs de l’École navale et de l’École de l’air et de l’espace en vue de la poursuite de leur développement.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Préparation et emploi des forces Opérateurs Programme n° 178 175 -->
 
 ## Opérateurs
 
@@ -7454,7 +7296,6 @@ Le pilotage stratégique est fixé par le contrat d’objectif et de performance
 L’EAE a atteint un niveau de maturité et de compétence qui lui permettent de poursuivre et de conduire à bien les objectifs fixés dans le COP 2022-2026. Les moyens apportés par la tutelle dans la prévision budgétaire 2023, avec notamment la dotation en moyens humains nécessaires à la poursuite de ce développement, permettront de tenir ces objectifs.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 Opérateurs PLF 2023 -->
 
 L’établissement dispose des compétences et moyens nécessaires pour la passation de ces propres contrats, d’assurer son plan de recrutement et de dispenser l’ensemble de l’enseignement validé. L’effort et l’enjeu principal sera de ce fait d’attirer et de fidéliser les compétences de nos enseignants et de nos agents, ainsi que le recrutement des doctorants, post-doctorats et ingénieurs de recherche tels que prévus dans les contrats de recherches financés essentiellement par l’agence de l’innovation de défense (AID) et l’agence nationale de la recherche (ANR).
 
@@ -7481,7 +7322,6 @@ Le montant de la subvention pour charge de service public (SCSP) de l’École 
 Le montant saisi sur la ligne « autres financements de l’État » du tableau Autorisations Budgétaires (0 €) diffère de la somme des montants indiqués sur les lignes « Transfert » et « Dotation en fonds propres » du tableau Financement de l’État au titre de la LFI 2022 (310 k€), la DFP étant intégrée aux recettes fléchées et plus précisément à la ligne « financements de l’État fléchés ».
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Préparation et emploi des forces Opérateurs Programme n° 178 177 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7516,7 +7356,6 @@ Grande école militaire, implantée à Lanvéoc (Finistère), l’École navale,
 L’École navale est gouvernée par un conseil d’administration composé de 25 membres et présidé par l’amiral (2S) Stéphane Verwaerde, réélu en 2020 parmi les personnalités qualifiées désignées par la ministre des armées. Le contre-amiral Benoît Baudonnière est commandant et directeur général depuis le 24 août 2020. Tous deux disposent d’une lettre de mission signée du chef d’état-major de la marine qui exerce, au nom de la ministre des armées, la tutelle de l’École navale. Le contrat d’objectifs et de performance (COP) 2022-2026 a été validé par le conseil d’administration en mars 2022, et signé par le CEMM en mai 2022.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Préparation et emploi des forces Programme n° 178 Opérateurs PLF 2023 -->
 
 ##### Perspectives 2023
 
@@ -7547,7 +7386,6 @@ La subvention pour charges d’investissement (SCI) d’un montant de 1,1 M€ 
 Le budget initial pour 2022 de l’École navale intègre une dotation en fonds propre de 1,2 M€ réparti entre 0,9 M€ inscrit en recettes non fléchées, participant en particulier au financement du programme pluriannuel d’investissement de l’établissement et 0,3 M€ inscrits en recettes fléchées et dédiés au co-financement du contrat de partenariat État-Région.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Préparation et emploi des forces Opérateurs Programme n° 178 179 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7580,7 +7418,6 @@ Trois postes d’ouvriers d’État sont transférés du Commandement de la zone
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Soutien de la politique de la défense Programme n° 212 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7611,7 +7448,6 @@ En termes de politiques d’accompagnement RH, l’année 2023 sera marquée par
 - l’accroissement des opérations de maintenance du fait de l’extension du parc des établissements sociaux et de vacances propriétés de l’État et non « embasés » ;
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Soutien de la politique de la défense Programme n° 212 183 -->
 
 - l’action sociale au profit des ressortissants du ministère via la revalorisation et l’extension de sa participation aux frais de restauration ;
 
@@ -7650,7 +7486,6 @@ La politique d’aide au logement est une contrepartie aux obligations de dispon
 L’année 2023 verra le démarrage effectif du contrat « Ambition Logement », signé début 2022, qui confie à un concessionnaire la rénovation, l’entretien courant et la gestion locative du parc métropolitain de logements domaniaux. Le contrat prévoit également la rénovation complète de ce parc ainsi que la construction de près de 3  000 logements neufs dès les premières années de mise en œuvre du contrat.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Soutien de la politique de la défense Programme n° 212 Présentation stratégique PLF 2023 -->
 
 Si elle s’adresse aux ressortissants du ministère, cette politique contribue également aux politiques nationales en limitant, en zone tendue, la concurrence avec les publics prioritaires du parc social par le développement d’une offre propre.
 
@@ -7683,7 +7518,6 @@ La politique culturelle s’articule autour de quatre axes principaux, dont le d
 Sont ainsi programmés d’importants projets de rénovation du Palais de Chaillot pour le Musée national de la marine et des infrastructures pour le Musée de l’air et de l’espace. Pour le Musée de l’armée, l’amélioration des conditions d’accueil des visiteurs sur le site des Invalides, l’élargissement de l’offre muséographique et l’aménagement de trois nouveaux parcours (actualité des engagements militaires français, histoire de la colonisation, après 1945 et Guerre Froide) sont prévus.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Soutien de la politique de la défense Programme n° 212 185 -->
 
 La modernisation du SHD, consistant à déployer d’ambitieuses solutions d’archivage numérique facilitant la consultation des archives et l’engageant sur la voie d’une réduction du volume des archives papier, sera également poursuivie. Le développement de la recherche sera aussi intensifié dans le cadre de la mise en œuvre du rapport sur la fonction Histoire et la montée en puissance des dispositifs de soutien, notamment la création de nouveaux contrats doctoraux.
 
@@ -7710,7 +7544,6 @@ La modernisation du SHD, consistant à déployer d’ambitieuses solutions d’a
 ##### INDICATEUR 4.2 : Efficience de la fonction achat
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7758,7 +7591,6 @@ Mode de calcul :
 1.1.2. Militaires ayant quitté le ministère l’année A dans le cadre d’un départ « utile » et ayant accédé à l’emploi dans les six mois suivant leur départ à la suite d’un accompagnement par Défense mobilité / Militaires ayant quitté le ministère l’année A dans le cadre d’un départ «  utile » et ayant bénéficié d’un accompagnement par Défense mobilité avant leur départ.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 187 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7806,7 +7638,6 @@ Sources des données : Direction des ressources humaines du ministère de la d�
 Périmètre  : officiers (OFF) / sous-officiers (SOFF) / militaires du rang (MDR) sous contrats.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLF 2023 -->
 
 Mode de calcul :
 
@@ -7847,7 +7678,6 @@ La forte concurrence du milieu civil liée à la reprise économique du secteur 
 Pour les officiers, la cible 2023 est identique à la cible 2022 et s’établit à 96  %. Pour les sous-officiers, la cible 2023 baisse de 1 point par rapport à la cible 2022 et s’élève à 88 %. Pour les militaires du rang, la cible 2023 est revue à la hausse par rapport à 2022 (+2 points) et correspond à 90 %. Ces cibles 2023 sont reconduites pour 2024 et 2025.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 189 -->
 
 #### OBJECTIF 2 – Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et les délais.
 
@@ -7907,7 +7737,6 @@ La cible en écart budgétaire est en amélioration grâce aux mesures mises en 
 Les pistes d’amélioration pour ces deux indicateurs résident dans la capacité des armées à donner une profondeur pluriannuelle au plan de commande (permettant) ainsi au SID de stabiliser son plan de charge, et dans la poursuite du processus de standardisation des infrastructures, en vue de dégager une dynamique d’industrialisation de l’activité du SID.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 3 – Rationaliser le développement des projets informatiques
 
@@ -7963,7 +7792,6 @@ Cet objectif décline autour de deux axes l’efficience des fonctions transvers
 - maîtriser les coûts en globalisant et en standardisant les achats.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 191 -->
 
 #### INDICATEUR transversal *
 
@@ -8022,7 +7850,6 @@ Il convient de noter que les mesures strictement quantitatives (prix, quantités
 Les cibles sont déterminées par la direction des achats de l’État (DAE).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLF 2023 -->
 
 Source des données  : logiciel interministériel « Impact » (suivi par le DAE).
 
@@ -8051,7 +7878,6 @@ Par ailleurs, l’année 2022 est marquée par un changement de méthode de comp
 Dans ce contexte, le ministère des Armées estime réaliste de réviser l’objectif d’économies d’achats 2023 à un montant ambitieux mais accessible de 100 M€.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 193 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -8210,7 +8036,6 @@ Dans ce contexte, le ministère des Armées estime réaliste de réviser l’obj
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p196-t375 pages=196-199 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -8361,10 +8186,8 @@ Dans ce contexte, le ministère des Armées estime réaliste de réviser l’obj
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 199 -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p200-t226 pages=200 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -8437,10 +8260,8 @@ Dans ce contexte, le ministère des Armées estime réaliste de réviser l’obj
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 201 -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8479,7 +8300,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 203 -->
 
 <!-- tableau id=p203-t178 pages=203 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -8492,7 +8312,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -8582,10 +8401,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 207 -->
 
 <!-- tableau id=p207-t654 pages=207 -->
 - **Titre** : SYNTHESE - REPARTITION DES CRÉDITS PAR OS ET PAR TITRE (EN M€)
@@ -8600,7 +8417,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p208-t114 pages=208 -->
 | TBF1t › Opérations stratégiques | Répartition des crédits par OS - CP 2023 › Titre 3 | Répartition des crédits par OS - CP 2023 › Titre 5 | Répartition des crédits par OS - CP 2023 › Titre 6 | Répartition des crédits par OS - CP 2023 › Titre 7 | Répartition des crédits par OS - CP 2023 › Total |
@@ -8653,7 +8469,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 209 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -8704,7 +8519,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p210-t252 pages=210 -->
 - **Titre** : MESURES DE PÉRIMÈTRE
@@ -8741,7 +8555,6 @@ Dans le cadre de la 3e marche de la NPRM, une partie de l’actuelle indemnité 
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 211 -->
 
 À partir de 2022 et conformément à l’amendement N° II-3512 déposé par le gouvernement et adopté dans le cadre de l’examen du projet de loi de finances 2022, les apprentis n’entrent plus dans le décompte des plafonds d’emplois des ministères. Par conséquent, le PMEA 2022 a été réduit de 2 200 ETPT par rapport au PMEA présenté dans le projet annuel de performance 2022.
 
@@ -8800,7 +8613,6 @@ Effectifs exprimés en
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p212-t178 pages=212 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -8840,7 +8652,6 @@ Les schémas d’emplois positifs pour les catégories A et B ainsi que pour les
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 213 -->
 
 <!-- tableau id=p213-t128 pages=213 -->
 - **Unité** : (en ETP)
@@ -8944,7 +8755,6 @@ Les emplois T2 mis à disposition des opérateurs de l’État, qui couvrent des
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 215 -->
 
 La répartition définitive des effectifs par armées, directions et services n’est arrêtée par gestionnaires de personnel et employeurs qu’après la publication du PLF. Pour cette raison, la répartition du plafond d’emplois par actions et sous actions est donnée à titre indicatif.
 
@@ -8971,7 +8781,6 @@ Les dépenses de Titre 2 et Hors Titre 2 présentées concernent l’année 2023
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### Précisions méthodologiques
 
@@ -9012,7 +8821,6 @@ Il s’agit de poursuivre l’effort de rationalisation engagé par le ministèr
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 217 -->
 
 L’estimation de dépenses 2023 relatives aux « prestations sociales et allocations diverses » comprend notamment la prévision de dépenses relatives à l’allocation de retour à l’emploi (137,75 M€), pour un effectif prévisionnel de 13 030 allocataires.
 
@@ -9078,7 +8886,6 @@ L’estimation de dépenses 2023 relatives aux « prestations sociales et alloc
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 Le solde d’exécution 2022 retraitée inclut notamment, dans la ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique », les dépenses d’OPEX (-262,5 M€) et MISSINT (-80,4 M€), les fonds de concours et attributions de produits (-264,1 M€).
 
@@ -9097,7 +8904,6 @@ Le rebasage de dépenses au profil atypique (hors GIPA) s’effectue pour 2023 e
 Les « autres variations de dépenses de personnel » s’expliquent notamment par l’augmentation des dépenses de rémunération liées au personnel affecté à l’outre-mer et à l’étranger (+2,5 M€), le recours accru aux apprentis (+1,6 M€), la hausse des indemnités opérationnelles (+7,6 M€) et de la réserve opérationnelle (+6,4 M€).
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 219 -->
 
 <!-- tableau id=p219-t136 pages=219 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -9163,10 +8969,8 @@ Les coûts moyens d’entrée et de sortie présentés ci-dessus retracent les c
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 221 -->
 
 Le plan catégoriel et les mesures en faveur du personnel contractuel civil, programmés pour 2023, représentent un montant de 177,7 M€, réparti de la manière suivante :
 
@@ -9217,7 +9021,6 @@ Dans le cadre de la NPRM, qui concerne l’ensemble des personnels sous statut m
 L’agrégat « Autres » recouvre principalement les actions sociales communautaires et culturelles (9,1 M€), le soutien aux structures défense et IGESA (2 M€), les crédits de fonctionnement courant du personnel du réseau social (1 M€), l’allocation pour l’amélioration du cadre de vie en enceinte militaire (0,8 M€), les aménagements de postes de travail au profit des agents en situation de handicap (0,9 M€), les « bourses éducation nationale » accordées aux élèves des lycées militaires dans le cadre de la convention liant l’éducation nationale au ministère des armées (0,6  M€), les chèques sociaux (0,3 M€) ou encore les actions collectives (0,2 M€).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -9268,7 +9071,6 @@ Le projet ARCHIPEL s’inscrit dans la mise en œuvre d’une politique d’arch
 Le projet a été lancé en avril 2015. La fin du projet, qui correspond à la dernière livraison de jalon de la solution, est estimée à mai 2023, soit une prolongation de 17 mois sur la durée du projet (de 81 mois constatés en novembre 2019 à 98 mois relevés en juin 2021). Cette prolongation s’explique par le report de la recette des premiers livrables et par le réajustement du planning opérationnel, en raison de la période de confinement due au COVID-19. La durée de référence est de 8 ans et 2 mois.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 223 -->
 
 Le surcoût lié au développement prévu au PAP 2022 (coût total du projet estimé à 15,2  M€) ne s’étant pas réalisé, le projet est revenu à son coût initial (14,3 M€). Il ne présente donc pas de dérive de coût.
 
@@ -9312,7 +9114,6 @@ Le projet EUREKA s’inscrit dans le cadre général de la transformation numér
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -9362,7 +9163,6 @@ Les gains annuels totaux et le délai de retour sont issus de la dernière mise 
 L’estimation d’un moindre gain moyen annuel HT2 sur la durée de vie du projet et du SI ( -0,2 M€) s’explique par le fait qu’il s’agit d’un nouveau système d’information digitalisé et numérique incluant toutes les prestations de service offertes sur le périmètre des bases de défense en France et à l’étranger.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 225 -->
 
 Le gain moyen annuel T2 (105 ETP) correspond aux gains de productivité des personnels dans l’hypothèse du déploiement de la solution à terminaison (réemploi des soutenants sur des tâches à plus forte valeur ajoutée que la numérisation des documents ou le suivi des prises des rendez-vous).
 
@@ -9413,7 +9213,6 @@ Le projet a été lancé en mars 2016. La fin du projet correspond à la derniè
 Le coût de l’opération SI ROC a été ajusté de +0,1 M€ en 2020 (de 15,5 à 15,6 M€) suite à une augmentation du coût de tierce maintenance applicative. Le surcoût prévu en PAP 2022 (coût total du projet alors estimé à 16,1 M€) a été annulé, le devis de maintenance ayant été revu à la baisse. Le coût total du projet, revenu à son niveau de 2020 (15,6 M€), ne présente pas de nouvelle évolution.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### GAINS DU PROJET
 
@@ -9457,7 +9256,6 @@ La Nouvelle Politique de Rémunération des Militaires (NPRM) induit une nouvell
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 227 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -9500,7 +9298,6 @@ Le projet SOURCE-WEB vise à réaliser une interface simplifiée et sécurisée 
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -9552,7 +9349,6 @@ L’augmentation du coût initial est due à la dématérialisation des fonction
 Les gains annuels totaux et le délai de retour sont issus de la dernière mise à jour de l’analyse de la rentabilité du projet SOURCE-WEB au titre des actualisations des projets relevant du Top 50.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 229 -->
 
 L’estimation du gain moyen annuel HT2 (-0,4 M€) sur la durée de vie du projet et du SI est négative car il s’agit d’un nouveau SI ne remplaçant pas de SI historiques. Il génère ainsi des coûts de fonctionnement, minorés toutefois des gains légèrement à la baisse en matière d’éditique.
 
@@ -9605,7 +9401,6 @@ La prolongation de 10 mois de la durée du projet est due à l’accumulation de
 L’augmentation du coût initial du projet est due au rajout d’une provision pour risques liée aux potentiels besoins de tierce maintenance d’exploitation (TME) sur les environnement d’intégration et de validation.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### GAINS DU PROJET
 
@@ -9656,7 +9451,6 @@ Les chiffres présentés couvrent les engagements par titre jusqu’en 2024 et l
 Le projet de regroupement des états-majors et des services centraux du ministère des Armées sur le site de Balard (Paris XVe) est désigné sous le terme « projet Balard ».
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 231 -->
 
 Ce projet se décompose en deux parties :
 
@@ -9709,7 +9503,6 @@ Les travaux des deux phases (construction du bâtiment ministère et rénovation
 Les crédits programmés en 2023 portent sur le financement des différentes redevances (exploitation, mobilières et immobilières) et divers travaux d’adaptation des locaux.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -9733,7 +9526,6 @@ Les crédits programmés en 2023 portent sur le financement des différentes red
 Les financements des CPER sont clos depuis 2021.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 233 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -9767,7 +9559,6 @@ Les financements des CPER sont clos depuis 2021.
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -9817,7 +9608,6 @@ L’OS FAS comprend deux opérations budgétaires (OB), « logement familial �
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 235 -->
 
 Les crédits de l’OS FAS diminuent de 18 % en AE (-23,9 M€) et augmentent de 7 % en CP (+7,4 M€) par rapport au PLF 2022, l’année 2022 ayant été marquée par le renouvellement de baux administratifs conséquents.
 
@@ -9854,7 +9644,6 @@ Les crédits de l’OS Infrastructures de défense augmentent de 10,1 % (soit 5
 Cette hausse traduit d’abord un effort dans le domaine de la transition écologique : deux contrats de performance énergétiques (CPE) doivent être engagés en 2023, année qui verra également le démarrage d’un plan «  eau » (rénovation des réseaux hydriques communs, extérieurs aux bâtiments, de la production au rejet, en passant par le traitement, la distribution et le stockage). A ce titre, la dotation de l’opération budgétaire (OB) « Maintenir et soutenir les sites » augmente de 53 % en AE (+63,8 M€) et de 48 % en CP (+33,4 M€) par rapport au PLF 2022.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 L’OB « Soutenir les familles » voit sa dotation augmenter de 1 % en AE (+0,6 M€) et 58 % en CP (+47,7 M€), au bénéfice de l’action sociale, avec le financement de nouvelles crèches et la mise aux normes les centres de loisirs de l’IGESA.
 
@@ -9906,7 +9695,6 @@ L’OB « Réaliser les autres opérations centralisées d’adaptation des sit
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 237 -->
 
 Les attributions de produits connaissent une légère baisse par rapport à 2022. Les recettes extrabudgétaires attendues en 2023 viendront financer la maintenance lourde des infrastructures, les réservations de logements familiaux, ainsi que les opérations de transition écologique du ministère des Armées.
 
@@ -9945,7 +9733,6 @@ Les attributions de produits connaissent une légère baisse par rapport à 2022
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p238-t156 pages=238 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10001,7 +9788,6 @@ Les principales mesures prévues en 2023 sont :
 - la notification du marché de réalisation d’un nouveau projet de gestion électronique du courrier pour l’ensemble du ministère.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 239 -->
 
 ##### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -10052,7 +9838,6 @@ La dotation de ce domaine métier couvre la fin du déploiement du projet ARCHIP
 Le budget de l’activité est dédié en grande partie à la maintenance corrective, adaptative et évolutive de projets et d’outils d’ingénierie système de la DGA (SIPROG), le suivi des études, expertises, et évaluations nécessaires à l’exécution des opérations d’armement (TOCATA) et la gestion automatique des études en ligne (GAEL).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### Solde des armées : 7,07 M€ en AE hors TF et 9,38 M€ en CP
 
@@ -10094,7 +9879,6 @@ Ces activités regroupent notamment le financement des SIL non transférés au P
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 241 -->
 
 <!-- tableau id=p241-t144 pages=241 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES
@@ -10142,7 +9926,6 @@ Ces activités regroupent notamment le financement des SIL non transférés au P
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p242-t156 pages=242 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10189,7 +9972,6 @@ Cette sous-action regroupe l’ensemble des dépenses participant à la politiqu
 La dotation totale prévue pour 2023 s’élève à 35 M€ (en AE et en CP). Elle permet de financer des prestations de reconversion à hauteur de 32,3 M€ et des actions de soutien pour 2,7 M€.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 243 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -10236,7 +10018,6 @@ L’évolution de la ressource en AE-CP par rapport au PLF 2022 (+10 %) s’exp
 Cette sous-action regroupe les crédits propres à l’action sociale ministérielle, à la politique de formation du personnel civil et à la couverture des frais de gestion administrative.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -10312,7 +10093,6 @@ Les crédits de formation/Frais de gestion recouvrent essentiellement le finance
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 245 -->
 
 La dotation 2023 augmente de 22 % en AE (+25,8 M€) et de 7 % en CP (+8 M€) par rapport au PLF 2022.
 
@@ -10355,7 +10135,6 @@ Les crédits positionnés sur cette OB concernent notamment :
 - les subventions versées à des associations œuvrant dans le domaine social et militaire (+3,9 M€ en AE par à 2022, suite au renouvellement des conventions triennales avec ces associations) ;
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 - la participation du ministère à la protection sociale complémentaire (PSC) de ses ressortissants sous forme de versements au profit des mutuelles référencées.
 
@@ -10397,7 +10176,6 @@ L’augmentation d’environ 152 % (3,65 M€ contre 1,45 M€ au PAP 2022) s
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 247 -->
 
 Somme Eng. 403 650 26 0 Somme des paiements 403 717 445
 
@@ -10437,7 +10215,6 @@ Cette action finance la politique culturelle, dont l’importance place le minis
 Le budget est principalement consacré au soutien des musées d’histoire militaire et du service historique de la défense (SHD), mais il finance également des actions récurrentes de promotion du patrimoine culturel militaire à travers différents vecteurs, notamment l’édition d’ouvrages et de revues, la production et la diffusion de documentaires audiovisuels, l’organisation d’expositions et de colloques ou, encore, le soutien à la recherche historique.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -10482,14 +10259,12 @@ Les dépenses de l’opération stratégique « Fonctionnement et activités sp
 Les crédits de l’OS FAS s’élèvent à 52,2 M€ en AE et à 62,8 M€ en CP, en légère diminution de 0,5 M€ (-0,9 %) en AE et en augmentation de 14,2 M€ en CP (29 %) par rapport au PLF 2022. Ces évolutions s’expliquent surtout par une augmentation en CP (+14,5 M€) de l’OB « Subventions et transferts » en raison de la montée en puissance des programmes de rénovation des musées, ainsi que par une diminution de l’opération budgétaire (OB) « Patrimoine et actions culturelles » de -0,4 M€ en AE et 0,3 M€ en CP.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 249 -->
 
 Dans le détail, l’OB « subventions et transferts » d’un montant de 51,1 M€ en AE et de 61,7 M€ en CP comprend :
 
 - les subventions pour charges de service public attribuées aux trois musées dotés du statut d’établissement public à caractère administratif (30,4 M€ en AE et en CP), qui couvrent les dépenses de rémunérations et de fonctionnement de ces établissements ;
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 - les subventions pour charges d’investissement (20,1 M€ en AE et 30,7 M€ en CP), qui ont principalement vocation à financer les constructions et les rénovations lourdes. Les principales opérations financées en 2023 sont :
 
@@ -10536,7 +10311,6 @@ Les dépenses de l’OS FAS comprennent :
 - le fonctionnement courant.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 251 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -10584,7 +10358,6 @@ La dotation est stable par rapport à 2022. Les crédits positionnés sur l’OB
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,1 %)
 
@@ -10624,7 +10397,6 @@ L’année 2023 sera marquée par d’importants engagements sur les contrats de
 ##### 1. DESCRIPTION
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 253 -->
 
 L’opération stratégique « Fonctionnement et activités spécifiques » (OS FAS) comprend les crédits relatifs aux volets social et économique de l’accompagnement des restructurations.
 
@@ -10662,7 +10434,6 @@ L’OB « Accompagnement des restructurations » comprend les crédits relatif
 (*) Les CRSD de Creil et Drachenbronn seront clos d’ici la fin de l’année 2022.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -10720,7 +10491,6 @@ L’OB « Restructurations des sites » recouvre le financement des opération
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 255 -->
 
 <!-- tableau id=p255-t343 pages=255 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10754,7 +10524,6 @@ L’OB « Restructurations des sites » recouvre le financement des opération
 Les crédits de cette action permettent de verser des subventions à quatre opérateurs (le service hydrographique et océanographique de la marine, l’établissement de communication et de production audiovisuelle de la défense, le commissariat à l’énergie atomique et aux énergies alternatives et l’Institut de radioprotection et de sûreté nucléaire), d’assurer le financement du partenariat public privé (PPP) Balard, de solder les contentieux non contractuels et de réparation de l’ensemble du ministère des Armées, de financer les dépenses de communication du ministère ainsi que celles des entités d’administration centrale du secrétariat général pour l’administration (SGA) et d’autres dépenses en matière de soutien et de fonctionnement.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -10799,7 +10568,6 @@ Les crédits de l’OB « Déplacements et transport » diminuent de 36 % (so
 L’OB « Fonctionnement courant » regroupe notamment les dépenses au profit du PPP Balard (règlement des redevances forfaitaires prévues ainsi que des dépenses liées à la poursuite des travaux de sécurisation du site et divers travaux d’adaptation réalisés par le titulaire OPALE). La baisse en AE par rapport au PLF 2022 vient du fait que l’année 2022 était marquée par l’engagement de petits travaux de rénovation prévus aux 10 ans du contrat. Les paiements interviendront en 2023, d’où l’augmentation en CP par rapport à la dotation 2022.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 257 -->
 
 L’OB « Communication institutionnelle » voit sa dotation augmenter de 17 % en AE/CP par rapport au PLF 2022 (soit +0,7 M€) afin de financer :
 
@@ -10851,7 +10619,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p258-t164 pages=258 -->
 - **Titre** : SYNTHESE ACTION 11
@@ -10897,7 +10664,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 259 -->
 
 #### ACTION (2,7 %)
 
@@ -10946,7 +10712,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,3 %)
 
@@ -10995,7 +10760,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 261 -->
 
 #### ACTION (6,2 %)
 
@@ -11044,7 +10808,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 #### ACTION (11,4 %)
 
@@ -11093,7 +10856,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 263 -->
 
 #### ACTION (11,7 %)
 
@@ -11141,7 +10903,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 #### ACTION (2,1 %)
 
@@ -11189,7 +10950,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 265 -->
 
 #### ACTION (0,2 %)
 
@@ -11238,7 +10998,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 #### ACTION (1,6 %)
 
@@ -11287,7 +11046,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 267 -->
 
 #### ACTION (0,2 %)
 
@@ -11336,7 +11094,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11382,7 +11139,6 @@ Une subvention est versée à l’Institut de radioprotection et de sûreté nuc
 Le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) bénéficie quant à lui de trois subventions, en contrepartie du soutien qu’il apporte au DSND, à la direction déléguée au contrôle gouvernemental (DDCG), et au titre de la gestion des matières nucléaires intéressant la Défense (GPMN). Les sommes versées visent à couvrir les moyens dépendant du CEA nécessaires à la mise en œuvre de la chaîne de sécurité du contrôle gouvernemental, à la cohérence des données de la gestion patrimoniale des matières nucléaires intéressant la défense et au fonctionnement de l’autorité de sûreté nucléaire de défense (au sein de laquelle sont notamment affectés des personnels du CEA).
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Soutien de la politique de la défense Programme n° 212 269 -->
 
 Pour 2023, le niveau de subvention a été ajusté, de manière conjoncturelle, afin de prendre en compte le niveau de la réserve financière à disposition du DSND.
 
@@ -11427,7 +11183,6 @@ Le schéma d’emploi du programme est positif, à hauteur de :
 - +5 emplois hors plafond pour le service hydrographique et océanographique de la marine (SHOM).
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -11470,7 +11225,6 @@ L’année 2023 marquera une nouvelle étape pour l’établissement avec notamm
 Néant
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de la défense Opérateurs Programme n° 212 271 -->
 
 <!-- tableau id=p271-t150 pages=271 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11522,7 +11276,6 @@ Le montant saisi sur la ligne « autres financements de l’État » du tablea
 (1) LFI et LFR le cas échéant
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2023 -->
 
 Au titre de 2023, l’établissement prévoit de conserver un plafond d’emplois de 257 ETPT et 3 apprentis rémunérés hors plafond.
 
@@ -11551,7 +11304,6 @@ L’année 2023 sera consacrée à la poursuite du programme d’investissement 
 Le musée ne bénéficiera pas de financement au titre du plan de relance pour l’année 2023.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de la défense Opérateurs Programme n° 212 273 -->
 
 <!-- tableau id=p273-t150 pages=273 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11593,7 +11345,6 @@ Le montant saisi sur la ligne « autres financements de l’État » du tablea
 En 2023, le plafond d’emploi de l’établissement reste stable à 100 ETPT.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR Musée de l'armée
 
@@ -11624,7 +11375,6 @@ Outre une programmation culturelle diversifiée, le musée de l’armée présen
 Le musée ne bénéficiera pas de financement au titre du plan de relance pour l’année 2023
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de la défense Opérateurs Programme n° 212 275 -->
 
 <!-- tableau id=p275-t150 pages=275 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11669,7 +11419,6 @@ Le montant saisi sur la ligne « autres financements de l’État » du tablea
 Le plafond d’emplois du musée de l’armée était fixé à 162 ETPT en 2022 et intègre +1 ETPT en 2023 dans le cadre de la mise à niveau de son organisation au regard des enjeux de reconquête des publics et de la poursuite de la rénovation de son parcours d’exposition.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2023 -->
 
 #### OPÉRATEUR Musée national de la marine
 
@@ -11710,7 +11459,6 @@ Le musée ne bénéficiera pas de financement au titre du plan de relance pour l
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de la défense Opérateurs Programme n° 212 277 -->
 
 La subvention pour charges de service public (SCSP), versée par l’État, vise à financer les dépenses courantes de personnel et de fonctionnement. Le montant, pour l’année 2023, est supérieur à celui voté en LFI 2022 (+2  M€, +18 %) afin d’assurer le financement de la masse salariale, du fonctionnement courant et des travaux connexes à la rénovation en prévision de la réouverture du site de Chaillot. Il intègre +0,13 M€ au titre de la prise en charge des frais de sécurité et de sûreté du site de Chaillot dans le cadre du projet Grand Site Tour Eiffel et +0,18 M€ dans le cadre de la revalorisation du point d’indice.
 
@@ -11746,7 +11494,6 @@ Le service hydrographique et océanographique de la marine (SHOM) est un établi
 Il est l’opérateur public pour l’information géographique maritime et littorale de référence.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2023 -->
 
 Il a pour mission de connaître et décrire l’environnement physique marin dans ses relations avec l’atmosphère, les fonds marins et les zones littorales, d’en prévoir l’évolution et d’assurer la diffusion des informations correspondantes.
 
@@ -11799,7 +11546,6 @@ Le SHOM participe au plan de relance par son action dans divers projets. En 2022
 - le projet de détection de plateformes pétrolières par corrélation d’images satellites et de signatures radiofréquences financé par la DINUM pour un montant de 14 k€.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2023 Soutien de la politique de la défense Opérateurs Programme n° 212 279 -->
 
 <!-- tableau id=p279-t150 pages=279 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11854,7 +11600,6 @@ L’augmentation des besoins en ETPT hors plafond découlent des besoins du SHO
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Équipement des forces Programme n° 146 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -11883,7 +11628,6 @@ L’annuité 2023 s’inscrit dans le cadre de la loi de programmation militaire
 Année pivot entre deux LPM, 2023 prend en compte les ajustements décidés face à la dégradation de l’environnement stratégique, l’affirmation de menaces dans tous les milieux et champs de la conflictualité et l’avancement des différentes opérations d’armement. Pour le programme « Équipement des forces », ces ajustements visent à mieux détecter, comprendre, anticiper et contrer les menaces, et à mieux se protéger dans les domaines de la santé, du NRBC et de la lutte anti-drone. Ils permettent également un effort ciblé pour consolider certaines capacités et intensifier le soutien à l’Ukraine.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Équipement des forces Programme n° 146 283 -->
 
 Pour le système de forces « Commandement et Maîtrise de l’Information », les principales commandes concernent la poursuite du renouvellement du Système de Commandement et de Conduite des Opérations Aériennes SCCOA et des stations satellitaires SYRACUSE IV, les capacités ARTEMIS IA, les récepteurs P3TS (GALILEO et GPS), la lutte informatique défensive et le chiffrement. Les livraisons attendues concernent deux systèmes de simulation d’entraînement CERBERE (au CENTAC et au CENZUB), la poursuite de l’intégration de moyens de communication dans les véhicules terrestres, la poursuite de la mise à niveau du système RIFAN sur les bâtiments de la Marine, 1  305 postes CONTACT supplémentaires, le renouvellement d’une partie de SCCOA, la poursuite des livraisons des stations sol et embarquées Syracuse IV et notamment les premières stations en outre-mer.
 
@@ -11910,7 +11654,6 @@ Pour le système de forces Protection Sauvegarde, les principales commandes conc
 ##### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Équipement des forces Programme n° 146 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -11960,7 +11703,6 @@ Mode de calcul  : les indicateurs de progression dans la réalisation des opér
 Le sous-indicateur de progression dans la réalisation est la moyenne non pondérée des progressions de jalons de chaque système de forces.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Équipement des forces Programme n° 146 285 -->
 
 Le calcul des sous indicateurs de progression dans la réalisation prend en compte les avances et retard des opérations  : les jalons prévus en N en PAP N et franchis en N-1 sont déduits des jalons à franchir en N, les jalons prévus en N-1 mais non franchis en N-1 sont ajoutés aux jalons à franchir en N.
 
@@ -11999,7 +11741,6 @@ Mode de calcul  : sur la gestion considérée, l’indicateur donne les évolut
 Le programme 146 conserve pour les années à venir l’objectif de deux mois maximum d’évolution moyenne annuelle des délais. La maîtrise des délais repose sur une démarche qualité certifiée et reconnue. Les facteurs d’optimisation pour pallier les dérives calendaires des opérations d’armement sont les suivants : amélioration du processus de contractualisation, levée de risque technique anticipée, révision du niveau de performances.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Équipement des forces Programme n° 146 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -12057,7 +11798,6 @@ Mode de calcul : montant cumulé des intérêts moratoires versés, sur l’ann
 Sous-indicateur 2.1.2 : Montants des intérêts moratoires versés / montant des paiements.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Équipement des forces Programme n° 146 287 -->
 
 Source des données  : ce sous-indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA (tableau de bord de décembre de l’année en version définitive).
 
@@ -12092,7 +11832,6 @@ Mode de calcul  : l’indicateur permet d’identifier les variations des devis
 Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maximum d’évolution moyenne annuelle des devis. La maîtrise de l’évolution des devis repose sur une démarche qualité certifiée et reconnue. Les devis des principales opérations d’armement sont suivis individuellement chaque année, définis pour chacune des phases d’avancement et représentatifs des données physiques et calendaires. Les évolutions de devis traduisent des variations de coûts induites par des problèmes techniques ou industriels, des modifications de cadences de livraison ou du périmètre technique.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -12270,10 +12009,8 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Équipement des forces Programme n° 146 291 -->
 
 <!-- tableau id=p291-t136 pages=291-293 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -12447,10 +12184,8 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Équipement des forces Programme n° 146 293 -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p294-t226 pages=294 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -12497,7 +12232,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 295 -->
 
 ## Justification au premier euro
 
@@ -12598,10 +12332,8 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 297 -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p298-t706 pages=298-299 -->
 - **Titre** : SYNTHESE PAR OS ET PAR TITRE (EN M€)
@@ -12619,7 +12351,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 299 -->
 
 <!-- tableau id=p299-t279 pages=299 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TF (EN M€)
@@ -12668,7 +12399,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p300-t136 pages=300 -->
 - **Titre** : TABLEAU DES FDC-ADP (EN €)
@@ -12697,7 +12427,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 301 -->
 
 ### Dépenses pluriannuelles
 
@@ -12728,7 +12457,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -12786,7 +12514,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 303 -->
 
 #### SOUS-ACTION
 
@@ -12847,7 +12574,6 @@ M51
 Dans sa logique incrémentale, le programme M51 prévoit que les lots livrés fassent l’objet d’évolutions pour disposer de missiles dans différentes versions M51.2 et M51.3, après la livraison des lots M51.1.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V – ASPECTS FINANCIERS
 
@@ -12904,7 +12630,6 @@ Le programme « Adaptation M51 des SNLE » consiste à adapter les sous-marins
 - l’adaptation au M51 du centre d’entraînement des forces sous-marines.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 305 -->
 
 <!-- tableau id=p305-t146 pages=305 -->
 - **Titre** : II - CIBLE
@@ -12971,7 +12696,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p306-t140 pages=306 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -13039,7 +12763,6 @@ ASMPA RMV
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 307 -->
 
 V – ASPECTS FINANCIERS
 
@@ -13092,7 +12815,6 @@ II - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Les travaux sont confiés à la direction des applications militaires du CEA (CEA/DAM).
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 III - ASPECTS FINANCIERS
 
@@ -13144,7 +12866,6 @@ Cette sous-action regroupe les travaux et opérations visant à :
 - maintenir sur le long terme la capacité nationale de dissuasion.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 309 -->
 
 Elle comprend notamment :
 
@@ -13203,7 +12924,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Pour le programme ASN4G, l’échéancier commandes-livraisons sera défini lors du lancement de la phase de réalisation.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V – ASPECTS FINANCIERS
 
@@ -13263,7 +12983,6 @@ Les principaux engagements prévus en 2023 couvrent :
 - l’exploitation et la rénovation des installations du CEA (centre de Cadarache) qui assurent les missions au service de la propulsion nucléaire (dont l’exploitation du réacteur d’essai RES) ;
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 311 -->
 
 - l’exploitation et la modernisation de l’outil industriel du CEA/DAM, pour répondre notamment aux besoins futurs de production et de recyclage des matières nucléaires.
 
@@ -13320,7 +13039,6 @@ III - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Total - 1 069 218 773 1 069 218 773 922 383 530
 
@@ -13372,7 +13090,6 @@ Cette sous action contribue également à la modernisation des moyens de téléc
 II - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 313 -->
 
 Pour les systèmes de transmissions nucléaires, le maître d’œuvre est Thales SIX GTS France.
 
@@ -13429,7 +13146,6 @@ IV - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Somme des engts 1 727,06 Somme des paiements 1 727,06
 
@@ -13494,7 +13210,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 315 -->
 
 <!-- tableau id=p315-t154 pages=315 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -13552,7 +13267,6 @@ Les engagements prévus en 2023 couvrent la poursuite des travaux de réalisatio
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p316-t136 pages=316 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
@@ -13596,7 +13310,6 @@ Les engagements prévus en 2023 couvrent la poursuite des travaux de réalisatio
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 317 -->
 
 #### SOUS-ACTION
 
@@ -13639,7 +13352,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p318-t140 pages=318 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -13698,7 +13410,6 @@ Les principaux engagements prévus en 2023 couvrent :
 - le lancement de l’incrément 2 de l’opération.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 319 -->
 
 #### SOUS-ACTION
 
@@ -13745,7 +13456,6 @@ SCCOA 4 phase 2 comprend, en complément des étapes précédentes :
 - la poursuite de la mise à niveau de la composante mobile dans un format resserré ;
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 - la rénovation du radar de surveillance spatial GRAVES ;
 
@@ -13799,7 +13509,6 @@ II – CIBLE
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 321 -->
 
 <!-- tableau id=p321-t132 pages=321 -->
 - **Titre** : Étape 4 phase 2
@@ -13870,7 +13579,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Les échéanciers du programme SCCOA 5 seront établis lors du lancement de sa réalisation.
 
@@ -13926,7 +13634,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 323 -->
 
 Les principaux engagements pour 2023 couvrent notamment les commandes :
 
@@ -13965,7 +13672,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’opération SI TERRE a pour finalité de poursuivre la numérisation des forces terrestres et comporte deux volets  : l’évolution des systèmes d’information opérationnels de l’armée de terre et le renouvellement des équipements informatiques de ces systèmes (notamment au titre de C-NUMTACT). Les incréments 1 et 2 de C-NUMTACT doivent permettre le maintien de la capacité actuelle et des extensions pour atteindre l’objectif de numérisation d’un LCC (Land Command Control) pour 2025 (correspondant à une capacité SJO (Small Joint Operation).
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Cette sous-action comprend également :
 
@@ -14023,7 +13729,6 @@ SI TERRE
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 325 -->
 
 L’évolution de l’échéancier des commandes/livraisons résulte de la prise en compte avec le lancement en réalisation de l’incrément 2 des compléments de numérisation apportés par la FEB EMA 2018 et les rétrofits.
 
@@ -14072,7 +13777,6 @@ Les principaux engagements prévus en 2023 couvrent notamment :
 - les hausses économiques.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -14129,7 +13833,6 @@ GEODE 4D
 Le développement du SI GEODE 4D a été scindé en deux incréments. L’incrément 1, commandé en 2016, est en cours de réalisation. La commande de l’incrément 2 du système d’information est reportée à une date ultérieure afin de prendre en compte la complexité, la multiplicité des interfaces et l’évolution des besoins et des technologies, à travers la mise en place d’un nouveau cadre contractuel.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 327 -->
 
 V - ASPECTS FINANCIERS
 
@@ -14186,7 +13889,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 En complément aux systèmes du domaine « commander et conduire » identifiés par ailleurs, cette sous-action comprend les systèmes de commandement et de conduite des opérations interarmées ou d’armées et les outils de simulation ou d’entraînement liés à ces systèmes. Les principaux programmes ou opérations d’armements financés au titre de la sous-action comprennent :
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 CERBERE (centres d’entraînement représentatifs des espaces de bataille et de restitution des engagements)
 
@@ -14245,7 +13947,6 @@ Opérations
 CERBERE
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 329 -->
 
 V - ASPECTS FINANCIERS
 
@@ -14294,7 +13995,6 @@ Les principaux engagements prévus en 2023 couvrent notamment :
 - le soutien de la 1re capacité livrée au CENZUB étendue à la fonction Génie.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -14339,7 +14039,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La majorité des travaux logiciels sont assurées par un groupement industriel (cotraitance SOPRA-STERIA et THALES).
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 331 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -14412,7 +14111,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Les principaux engagements prévus en 2023 sur l’activité SIA couvrent la commande :
 
@@ -14465,7 +14163,6 @@ L’acquisition de moyens techniques pour la lutte informatique défensive (MTLI
 Les acquisitions de chiffreurs de nouvelle génération, d’équipements informatiques sécurisés et le développement d’un composant cryptographique ont été confiés au maître d’œuvre industriel Thales SIX GTS (anciennement Thales Communications & Security).
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 333 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -14531,7 +14228,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Les principaux engagements prévus en 2023 couvrent notamment :
 
@@ -14570,7 +14266,6 @@ L’opération GESA (Gestion des Éléments Secret des Armées) est l’opérati
 L’incrément 1 de GESA, dont la réalisation a été lancée en août 2022, a pour objet de fournir de nouveaux injecteurs en remplacement des injecteurs actuels. En parallèle, la phase de préparation au remplacement des autres composantes du système SELTIC se poursuit.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 335 -->
 
 ###### Soutien à la connectivité multi milieux (AGORA)
 
@@ -14619,7 +14314,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Le décalage du jalon « Fin des mises à niveau des 48 premiers bâtiments » est dû au retard industriel causé par la crise sanitaire COVID-19 et les contraintes liées à l’activité opérationnelle des porteurs.
 
@@ -14668,7 +14362,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 337 -->
 
 <!-- tableau id=p337-t140 pages=337 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -14719,7 +14412,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le programme CONTACT vise à doter les forces d’un réseau de radiocommunications tactiques haut débit, sécurisé et interopérable avec l’OTAN et de postes associés. Ce système contribue à la numérisation de l’espace de bataille. Il fournit une famille de postes radios sécurisés destinés à équiper différentes plates-formes (fantassins, blindés, aéronefs de combats, de renseignement et de transport, navires) en remplacement des systèmes existants (PR4G, SATURN, CARTHAGE, MIDS).
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 La première étape du programme couvre la réalisation du système pour les forces terrestres et navales (opérations amphibies) avec une première tranche de production composée de postes portatifs et de postes pour véhicules correspondant à l’équipement de deux brigades interarmes, la préparation opérationnelle et le soutien initial associés.
 
@@ -14771,7 +14463,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 339 -->
 
 <!-- tableau id=p339-t154 pages=339 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -14819,7 +14510,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p340-t140 pages=340 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -14863,7 +14553,6 @@ Le programme d’armement DESCARTES doit fournir aux armées les services de té
 - les besoins spécifiques d’échanges inter-sites de la défense aérienne (posture permanente de sûreté aérienne ou PPS-Air ), offrant des fonctions de transport de la voix, des données et des images au profit du programme SCCOA, ainsi que l’interconnexion avec d’autres réseaux, notamment ceux de l’aviation civile (DGAC) et de communication satellitaire (SATCOM) SYRACUSE ;
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 341 -->
 
 Le programme DESCARTES Étape 1 comprend plusieurs composantes formant un ensemble cohérent. Il s’agit de :
 
@@ -14917,7 +14606,6 @@ Les contrats de réalisation du programme d’infrastructures sont notifiés apr
 Les aspects industriels de DESCARTES Étape 2 seront précisés lors de son lancement en réalisation.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -14974,7 +14662,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 343 -->
 
 <!-- tableau id=p343-t140 pages=343 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -15030,7 +14717,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le programme CERES (capacité de renseignement électromagnétique spatiale) vient compléter les moyens nationaux de recherche et d’interception des émissions électromagnétiques. Il comprend des fonctions d’interception, de caractérisation et de localisation des signaux électromagnétiques par des moyens satellitaires, leur programmation ainsi que les moyens sol de contrôle des satellites.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Le système CERES est basé sur une constellation de 3 satellites. Il permet de recueillir régulièrement sur l’ensemble du globe les informations permettant de cartographier et d’analyser le fonctionnement des émetteurs électromagnétiques dans les bandes de fréquences d’intérêt radar et télécom. Son architecture SSI répond aux exigences spécifiques des activités ROEM.
 
@@ -15067,7 +14753,6 @@ La maîtrise d’ouvrage est assurée par la DGA avec le CNES en assistance à m
 Les aspects industriels et commerciaux du programme CELESTE seront définis au moment de son lancement en réalisation.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 345 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -15143,7 +14828,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Les principaux engagements prévus en 2023 couvrent la deuxième année de MCO du segment sol de contrôle CERES et pour CELESTE, un complément d’étude de définition et la sécurisation des approvisionnements pour la phase de réalisation.
 
@@ -15170,7 +14854,6 @@ SYRACUSE III (système de radiocommunications utilisant un satellite) est le sys
 COMCEPT (besoins complémentaires en communications d’élongation de projection et de théâtre) :  réalisée en coopération avec l’Italie, cette capacité vise à apporter aux forces un système de communication satellitaire non durci, à haut débit et à garantie d’accès, venant compléter les capacités satellitaires à moyen débit du «  noyau dur » (SYRACUSE et SICRAL2) pour satisfaire les besoins des opérations en réseau. Le système COMCEPT (durée du service : de 2014 à 2029) est constitué d’un satellite ATHENA-FIDUS comportant une charge utile italienne et une charge utile française en bande Ka/EHF, des moyens de contrôle sol associés, de stations au sol fixes et de terminaux utilisateurs déployables. La composante sol utilisateur est issue du marché commercial de la bande Ka et intègre également des stations visant à équiper de moyens de communications par satellites civils de nouveaux bâtiments de la marine nationale.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 347 -->
 
 SYRACUSE IV  est le programme successeur de SYRACUSE III. Il vise à renouveler les satellites SYRACUSE 3A et 3B tout en modernisant et complétant les moyens SATCOM existants au sol. Il répond aux besoins des forces en capacités de télécommunications par satellite nécessaires à l’engagement des armées et au commandement des forces déployées, sur le territoire national et dans les zones prioritaires d’intérêt. Il assurera la cohérence avec l’existant et répondra à l’évolution du besoin et de la menace, en particulier en matière de débits, d’utilisations tactiques des stations (encombrement réduit, robustesse, facilité d’emploi, etc.), de capacité à communiquer en mouvement (drones, porteurs terrestres et aéronautiques, etc.) et d’interopérabilité avec l’OTAN. Le premier satellite SYRACUSE IV-A a été lancé en octobre 2021. Les segments sols sont réalisés selon une démarche incrémentale, le premier incrément du segment sol a été lancé en 2019, le deuxième fin 2020.
 
@@ -15209,7 +14892,6 @@ Pour honorer des accords bilatéraux, le programme national SYRACUSE III a été
 La maîtrise d’œuvre de la composante spatiale ATHENA-FIDUS est réalisée par Thales Alenia Space et celle du segment sol utilisateur, par un groupement constitué de la société Airbus Defence and Space et de ACTIA TELECOM.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 ###### SYRACUSE IV :
 
@@ -15276,7 +14958,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 349 -->
 
 <!-- tableau id=p349-t227 pages=349 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -15323,7 +15004,6 @@ Les principaux engagements prévus en 2023 couvrent notamment :
 - le maintien en condition opérationnelle des segments sol et spatial COMCEPT, SYRACUSE III et SYRACUSE IV.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p350-t152 pages=350 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
@@ -15365,7 +15045,6 @@ La capacité à accéder aux nombreuses sources de données disponibles (patrimo
 Le programme IRIS a été lancé en phase de préparation en 2019.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 351 -->
 
 ###### Autres opérations
 
@@ -15427,7 +15106,6 @@ Opérations
 MUSIS – Satellites optiques
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V - ASPECTS FINANCIERS
 
@@ -15478,7 +15156,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements prévus en 2023 couvrent les travaux de phase B et la poursuite des études technologiques de la phase de préparation d’IRIS.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 353 -->
 
 #### SOUS-ACTION
 
@@ -15520,7 +15197,6 @@ L’incrément 0 du programme ARES fait appel aux sociétés MOSS, CS Défense e
 L’organisation industrielle des incréments ultérieurs du programme sera définie à leur lancement en réalisation.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -15589,7 +15265,6 @@ Les principaux engagements prévus en 2023 couvrent les premières commandes de�
 - les études, développements et acquisition de matériel pour le C2 spatial.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 355 -->
 
 #### SOUS-ACTION
 
@@ -15649,7 +15324,6 @@ Le décalage du premier prototype de récepteur bi-constellation résulte du ret
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V - ASPECTS FINANCIERS
 
@@ -15698,7 +15372,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Cette sous-action regroupe l’ensemble des opérations du domaine « communications » complémentaires à celles des sous-actions identifiées par ailleurs. Elle concerne aussi bien les moyens de communication d’infrastructure et de théâtre que les moyens d’élongation et de desserte. Elle traite également des produits de sécurité nécessaires à la protection des informations et des échanges.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 357 -->
 
 ###### ASTRIDE (accès par satellite et par transmission hertzienne au réseau de zone et de l’intranet de l’espace de bataille)
 
@@ -15752,7 +15425,6 @@ Opérations
 ASTRIDE phase 2
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p358-t114 pages=358 -->
 | Opérations | Évènements | Dates | Références initiales |
@@ -15811,7 +15483,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 359 -->
 
 <!-- tableau id=p359-t140 pages=359 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -15867,7 +15538,6 @@ Chaque système ALSR est composé d’un vecteur aérien et d’un segment sol.
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -15941,7 +15611,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 361 -->
 
 Les principaux engagements prévus en 2023 couvrent notamment :
 
@@ -16006,7 +15675,6 @@ Opérations
 CUGE : système ARCHANGE
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V - ASPECTS FINANCIERS
 
@@ -16059,7 +15727,6 @@ L’opération SDT couvre l’acquisition d’une capacité pérenne de drones t
 Cette opération vise à doter les navires de premier rang de la Marine (FDI, FREMM, FDA, PHA) d’une capacité de drone aérien leur permettant d’accroître significativement leur portée de détection des menaces et leur maîtrise de la situation tactique. Cette capacité doit leur permettre d’optimiser leur performance opérationnelle mais également d’accroître la protection des bâtiments, et par extension, de la force navale.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 363 -->
 
 ###### MALE REAPER
 
@@ -16106,7 +15773,6 @@ L’acquisition de drones MALE Reaper est réalisée selon la procédure FMS (Fo
 Le maître d’œuvre du système de drones MALE européen est Airbus Defence & Space GmbH (Airbus Allemagne), qui est le titulaire du contrat de réalisation passé par l’OCCAR au nom de la France, l’Allemagne, l’Italie et l’Espagne. Les industriels Dassault Aviation, Leonardo et Airbus Defence & Space SAU (Airbus Espagne) agissent en tant que sous-traitants majeurs d’Airbus Allemagne.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -16172,7 +15838,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 365 -->
 
 <!-- tableau id=p365-t154 pages=365 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -16223,7 +15888,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Les avions de guet aérien embarqué (AGE) Hawkeye sont des avions de type E -2C acquis entre 1998 et 2004 et mis en œuvre par la marine nationale. La mise à niveau du Hawkeye permet de conserver l’interopérabilité avec les moyens de l’OTAN et de maintenir l’employabilité des aéronefs.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 L’opération de mise à niveau comprend essentiellement l’intégration de l’IFF NG (mode 5/S), la rénovation du dispositif de détection passive (ESM), la mise en conformité des simulateurs de vol et tactique ainsi qu’une évolution de moyens de communication (dont IDM, JSAT et L22). Pour la part avionique, les travaux portent sur les seules obsolescences et évolutions de réglementations OACI.
 
@@ -16263,7 +15927,6 @@ L’opération d’infrastructure est actuellement en phase de préparation.
 Les infrastructures Hawkeye feront l’objet d’un dossier de consultation pendant la phase de préparation qui déterminera les industriels impliqués dans la réalisation des bâtiments.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 367 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -16335,7 +15998,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Les principaux engagements prévus en 2023 couvrent notamment :
 
@@ -16376,7 +16038,6 @@ Elle est composée de :
 L’opération ROEM Tactique vise à doter le commandement d’une capacité d’appui électronique tactique via le  système tactique de ROEM interarmées (SYMETRIE).
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 369 -->
 
 II – CIBLE
 
@@ -16435,7 +16096,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V - ASPECTS FINANCIERS
 
@@ -16494,7 +16154,6 @@ Les principaux engagements prévus en 2023 couvrent, outre le maintien en condit
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 371 -->
 
 #### SOUS-ACTION
 
@@ -16546,7 +16205,6 @@ L’activité vise au remplacement de ces appareils, en prenant en considératio
 La cible de l’opération SDCA REMPLACEMENT sera définie au lancement de la réalisation.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -16607,7 +16265,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 373 -->
 
 <!-- tableau id=p373-t140 pages=373 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16660,7 +16317,6 @@ L’opération MURIN vise à doter les unités de renseignement des forces terre
 L’opération a été close en 2021.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 ###### Réno SAIM (système d’aide à l’interprétation multicapteurs)
 
@@ -16725,7 +16381,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 375 -->
 
 <!-- tableau id=p375-t140 pages=375 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16782,7 +16437,6 @@ Les principaux engagements prévus en 2023 couvrent, outre le maintien en condit
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p376-t136 pages=376 -->
 - **Titre** : SYNTHESE PAR OS ET PAR TITRE
@@ -16824,7 +16478,6 @@ Les principaux engagements prévus en 2023 couvrent, outre le maintien en condit
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 377 -->
 
 <!-- tableau id=p377-t152 pages=377 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -16868,7 +16521,6 @@ Les capacités de l’A400M lui permettent de transporter 25 tonnes sur 3 700 
 L’opération d’armement comprend le développement et la production des A400M commandés par la France, les prestations de soutien initial de la flotte A400M et certaines prestations liées à la formation des utilisateurs. Les États participant au programme se sont accordés pour demander à l’OCCAr (organisation conjointe de coopération en matière d’armement) de préparer un cœur commun d’activités de soutien.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 La France, première nation ayant réceptionné des A400M, a mis en œuvre un soutien des appareils articulé autour d’une coopération avec le Royaume-Uni depuis 2015, avec l’Espagne depuis fin 2016 et avec l’ensemble des autres nations depuis mi 2019, dont l’objet est en particulier la mise en place de stocks de rechanges communs à certaines nations et l’assistance technique centralisée.
 
@@ -16928,7 +16580,6 @@ Opérations
 A400M
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 379 -->
 
 <!-- tableau id=p379-t114 pages=379 -->
 |  | Premier vol | décembre 2009 | 2005 |
@@ -16993,7 +16644,6 @@ V – ASPECTS FINANCIERS
 TBF3 Niveau Opérations Engagements Paiements
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p380-t114 pages=380 -->
 | Opérations stratégique s |  |  | RàP à fin 2021 | Eng 2022 | Eng 2023 | 2022 | 2023 | 2024 | 2025 | >2025 | Total |
@@ -17039,7 +16689,6 @@ L’opération EPC a pour objet l’acquisition d’ensembles de parachutage du 
 L’opération « C130 Complément capacitaire » doit permettre de renforcer le segment médian de la capacité de transport aérien tactique, avec la fourniture de quatre avions C-130J, dont 2 aptes au ravitaillement en vol d’hélicoptères. L’opération couvre également l’acquisition des moyens et du soutien initial du centre de formation et d’entraînement de l’unité aérienne binationale franco-allemande C130J.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 381 -->
 
 ###### Modernisation des avions C130
 
@@ -17095,7 +16744,6 @@ Le contrat EPC a été notifié à la société Airborne Systems (2009), aujourd
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p382-t140 pages=382 -->
 - **Titre** : 4.1 - Calendrier
@@ -17164,7 +16812,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 383 -->
 
 <!-- tableau id=p383-t169 pages=383 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -17219,7 +16866,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements prévus en 2023 couvrent :
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 - pour l’opération de modernisation des avions C130 : la commande de kits pour la modernisation de l’autoprotection de 7 C130H et la modernisation OACI de 4 C130H ;
 
@@ -17268,7 +16914,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.1 - Calendrier
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 385 -->
 
 <!-- tableau id=p385-t126 pages=385 -->
 | Événements | Dates | Références initiales |
@@ -17336,7 +16981,6 @@ Les engagements 2023 correspondent à des hausses économiques et de provisions 
 ##### OPÉRATION : HIL
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 ##### NOM DU PEM : HIL (HELICOPTÈRE INTERARMÉES LÉGER) - INFRA HIL
 
@@ -17396,7 +17040,6 @@ Le calendrier des incréments ultérieurs de l’opération INFRA HIL sera défi
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 387 -->
 
 <!-- tableau id=p387-t194 pages=387 -->
 - **Titre** : Une commande de 2 hélicoptères H160 supplémentaires a été décidée en 2021 afin de garantir une disponibilité de 5 hélicoptères pour les missions de la Marine Nationale.
@@ -17456,7 +17099,6 @@ Pour le programme d’armement, les engagements 2023 couvrent principalement :
 Pour le programme d’infrastructure, les engagements 2023 couvrent les travaux de viabilisation de la plateforme simulateur du Luc et les études préalables à la réalisation des infrastructures du Luc.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -17512,7 +17154,6 @@ COUGAR : Rénovation
 L’évolution de la date de livraison du dernier appareil rénové résulte de travaux d’optimisation du potentiel de vol disponible ayant conduit au report de l’entrée en chantier des derniers appareils, par ailleurs des problèmes de qualité majeurs ayant été rencontrés auparavant (fin 2013 et début 2014), les contrôles ont été renforcés, enfin des travaux supplémentaires ont été nécessaires, ce qui a impacté le calendrier de livraison.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 389 -->
 
 <!-- tableau id=p389-t180 pages=389 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -17572,7 +17213,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le NH90 CAÏMAN est un hélicoptère bi-turbines de la classe des 11 tonnes avec un système d’armes intégré et des commandes de vol électriques, réalisé en coopération européenne et destiné au renouvellement des flottes de transport tactique et de lutte anti-sous-marine pour la France, l’Allemagne, l’Italie, les Pays-Bas et la Belgique, qui ont depuis été rejoints par la Finlande, la Suède, la Norvège, l’Espagne, la Nouvelle Zélande et l’Australie.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Il se décline en deux versions principales, le NFH (NATO Frigate Helicopter) et le TTH (Tactical Transport Helicopter) :
 
@@ -17633,7 +17273,6 @@ Opérations
 NFH
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 391 -->
 
 <!-- tableau id=p391-t114 pages=391 -->
 | Opérations | C/L | Avant 2022 | 2022 | 2023 | Après 2023 | Cible totale |
@@ -17695,7 +17334,6 @@ Pour l’opération NH90, les principaux engagements 2023 couvrent :
 Pour l’opération Infrastructure HNG, les principaux engagements 2023 couvrent les études et les travaux associés à l’accueil pérenne des NH90 sur la base d’Étain.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -17755,7 +17393,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 393 -->
 
 Les principaux engagements 2023 couvrent au titre des autres opérations d’armement :
 
@@ -17810,7 +17447,6 @@ HMNG
 La commande des huit CARACAL a été décidée dans le cadre du plan de soutien à l’aéronautique. Le calendrier de l’incrément 2 sera fixé lors de son lancement en réalisation.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p394-t146 pages=394 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -17872,7 +17508,6 @@ FTLT :
 Le programme flotte tactique et logistique terrestre vise à remplacer les camions en service de charge utile 4-6t, les camions citernes et porte-blindés, ainsi que camions logistiques, en complément des porteurs polyvalents terrestres déjà acquis dans le cadre du programme PPT étape 1 (clos).
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 395 -->
 
 Les performances opérationnelles principales sont :
 
@@ -17927,7 +17562,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p396-t140 pages=396 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -17981,7 +17615,6 @@ L’opération comprend notamment la maîtrise technique de la flotte Alphajet e
 ###### MENTOR
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 397 -->
 
 L’opération MENTOR vise à répondre au besoin de l’armée de l’air et de l’espace et de la marine nationale de poursuivre la rationalisation et la modernisation du système de formation des pilotes d’aéronefs à voilures fixes, chasse et transport, initiée avec le programme FOMEDEC. Ce besoin se décline sous trois aspects :
 
@@ -18043,7 +17676,6 @@ Opérations
 FOMEDEC
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p398-t114 pages=398 -->
 | MENTOR étape 1 | Lancement de la phase de préparation | juillet 2019 | juillet 2019 |
@@ -18119,7 +17751,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 399 -->
 
 Les principaux engagements prévus en 2023 couvrent notamment :
 
@@ -18168,7 +17799,6 @@ Un ensemble n° 3 est en préparation pour couvrir les besoins liés à l’acc
 II – CIBLE
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p400-t114 pages=400 -->
 | Matériels | Initiale | Actuelle | Raison de la modification acquisition de trois avions A330-200 (dont 2 |
@@ -18230,7 +17860,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 401 -->
 
 Total 457 500 000 - 457 500 000 554 378 933
 
@@ -18280,7 +17909,6 @@ Cette opération a pour objectif de fournir à la Marine nationale les moyens na
 - une composante de transport logistique en solide et liquide (carburants, munitions, vivres) ;
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 - le soutien initial associé.
 
@@ -18361,7 +17989,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 403 -->
 
 <!-- tableau id=p403-t118 pages=403 -->
 |  |  |  |  |  |
@@ -18431,7 +18058,6 @@ Les principaux engagements prévus en 2023 couvrent la commande :
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p404-t132 pages=404 -->
 |  |  |  |  |  |  |  |  |  |
@@ -18481,7 +18107,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La société MBDA assure la maîtrise d’œuvre pour le développement et la production du MDCN.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 405 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -18548,7 +18173,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements prévus en 2023 sont relatifs au paiement des hausses économiques.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -18591,7 +18215,6 @@ Intégration du missile METEOR, clos au premier semestre 2017, dernière descrip
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 407 -->
 
 * 10 avions initialement livrés au standard F1 ont été rétrofités au standard F3.
 
@@ -18644,7 +18267,6 @@ Dans le cadre de la crise sanitaire COVID-19, l’arrêt des travaux pendant le 
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V - ASPECTS FINANCIERS
 
@@ -18703,7 +18325,6 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 409 -->
 
 TBF3 Opérations stratégique
 
@@ -18761,7 +18382,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’AASM a pour objectif de donner la capacité de détruire ou neutraliser des cibles terrestres. Il est complémentaire des missiles de la famille SCALP réservés en priorité aux objectifs de grande valeur situés dans la profondeur d’un territoire ou d’un dispositif adverse. L’AASM est mis en œuvre à partir du Rafale.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 ###### Pod de désignation laser de nouvelle génération (PDL NG)
 
@@ -18821,7 +18441,6 @@ Lance-roquettes unitaire (LRU), clos depuis 2014, dernière description présent
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 411 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -18865,7 +18484,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Le calendrier de l’opération FMC sera défini lors du lancement en réalisation.
 
@@ -18931,7 +18549,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 413 -->
 
 <!-- tableau id=p413-t140 pages=413 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18976,7 +18593,6 @@ Les principaux engagements prévus en 2023 couvrent :
 - pour PDL NG : l’acquisition de rechanges complémentaires et des hausses économiques.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -19003,7 +18619,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 L’organisation industrielle est structurée de manière équilibrée autour des pôles de compétences industrielles « aéronautique de combat » de la France, de l’Allemagne et de l’Espagne. Pour la France, Dassault Aviation, Thales, MBDA et Safran sont impliqués. Les participations industrielles allemande et espagnole se concentrent principalement autour d’Airbus ; la société espagnole Indra tient également un rôle important.
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 415 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -19050,7 +18665,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements prévus en 2023 concernent les investissements des centres de la direction technique de la DGA et des travaux nationaux d’accompagnement du programme de démonstration.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -19095,7 +18709,6 @@ Les autres opérations comprennent notamment les premiers travaux du réexamen d
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 417 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -19141,7 +18754,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p418-t114 pages=418 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -19192,7 +18804,6 @@ Le VBCI est un véhicule blindé à 8 roues motrices se déclinant en deux versi
 - véhicule poste de commandement (VPC) : destiné à assurer l’accueil, le transport et la protection des moyens de commandement de ces mêmes unités d’infanterie, mais également des unités dotées de chars Leclerc.
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 419 -->
 
 Le VCI est équipé d’une tourelle moyen calibre de 25 mm et d’une mitrailleuse de 7,62 mm. Il peut embarquer, outre le pilote et le radio/tireur, un groupe de combat de neuf hommes équipés FELIN.
 
@@ -19233,7 +18844,6 @@ Le programme d’infrastructure « Accueil du VBCI » a été clos en 2018.
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p420-t114 pages=420 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -19283,7 +18893,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le programme est réalisé en coopération avec l’Allemagne et à partir de 2004 avec l’Espagne (HAD) dans le cadre de l’Organisation Conjointe de Coopération en matière d’Armement (OCCAr).
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 421 -->
 
 Concernant le standard 3, la France et l’Espagne ont décidé fin 2021 de lancer les activités communes et spécifiques (sauf allemandes) du contrat, et ont laissé la possibilité à l’Allemagne à les rejoindre d’ici le 1 er juin 2022, ce qu’elle n’a pas fait.
 
@@ -19340,7 +18949,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Total 1 034,46 - 1 034,46 68,87 965,59
 
@@ -19393,7 +19001,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Opérations Événements Dates Références initiales
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 423 -->
 
 <!-- tableau id=p423-t114 pages=423 -->
 | ARTEMIS | Lancement de la réalisation | janvier 2008 | Janvier 2006 |
@@ -19452,7 +19059,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements prévus en 2023 couvrent les hausses économiques.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -19506,7 +19112,6 @@ La maîtrise d’œuvre industrielle est confiée à la société MBDA. La soci�
 ###### FMAN
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 425 -->
 
 La maîtrise d’œuvre industrielle est confiée à la société MBDA. La société Thales est un équipementier majeur de l’opération.
 
@@ -19577,7 +19182,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p426-t154 pages=426 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -19627,7 +19231,6 @@ Les frégates multi-missions (FREMM) constituent l’ossature de la force d’ac
 ###### Infrastructure Accueil FREMM
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 427 -->
 
 L’objectif de ce programme est de réaliser les infrastructures nécessaires au stationnement, à l’entretien et à l’avitaillement en munitions des nouvelles frégates multi-missions (FREMM) dans les bases navales de Brest et de Toulon. À terme, quatre FREMM seront basées à Brest et quatre autres à Toulon. Pour chaque site, il est prévu de réaliser ou d’adapter deux lignes de stationnement, deux quais industriels dédiés aux opérations de maintenance « légère », deux bassins pour les interventions de maintenance lourde et un quai pyrotechnique pour effectuer et sécuriser l’avitaillement en munitions.
 
@@ -19688,7 +19291,6 @@ FREMM
 Concernant les infrastructures FREMM, chaque site comporte 7 installations (cf. paragraphe I.), soit un total de 14 installations suivies au titre de l’échéancier commandes-livraisons.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V – ASPECTS FINANCIERS
 
@@ -19746,7 +19348,6 @@ Les engagements FREMM prévus en 2023 couvrent principalement :
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 429 -->
 
 ###### SNA BARRACUDA
 
@@ -19789,7 +19390,6 @@ Une organisation étatique spécifique à chaque ensemble a été établie avec�
 - une maîtrise d’œuvre d’ensemble de conception assurée par le SID avec deux maîtrises d’œuvre particulières, le CEA pour l’INBS, Naval group pour le bassin 3 et les installations de soutien à terre associées ;
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 - une maîtrise d’œuvre d’ensemble de réalisation assurée par le SID avec le CEA assurant la maîtrise d’œuvre déléguée pour l’INBS, le SID pour le bassin 3 et les installations de soutien à terre avec Naval Group en assistance à maîtrise d’œuvre.
 
@@ -19853,7 +19453,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 431 -->
 
 Total 2 069,38 43,61 2 112,99 358,61 1 754,38
 
@@ -19910,7 +19509,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le fusil d’assaut de nouvelle génération remplace progressivement depuis 2017 le fusil FAMAS, en service dans l’armée française depuis son adoption en 1979.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 L’AIF a la capacité de tirer tous types de munitions de calibre 5,56 mm au standard OTAN, les grenades à fusil, les grenades basse vitesse de calibre 40 mm et s’intègre dans le système FÉLIN et dans les moyens de simulation des armées.
 
@@ -19976,7 +19574,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 433 -->
 
 Revue finale de présentation en qualification octobre 2021 2018
 
@@ -20042,7 +19639,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Les principaux engagements prévus en 2023 couvrent :
 
@@ -20087,7 +19683,6 @@ Les nouveaux incréments pourraient concerner le développement et l’acquisiti
 Le programme de rénovation à mi-vie (RMV) du char Leclerc vise à intégrer ce char dans le combat collaboratif SCORPION, à l’adapter aux nouvelles menaces (amélioration des fonctions protection et agression) et à traiter les obsolescences lourdes.
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 435 -->
 
 Ce programme est constitué de la rénovation du char lancée en réalisation en 2014 et de sa pérennisation nécessaire au maintien de la capacité char lourd, dont le lancement est prévu courant 2022.
 
@@ -20129,7 +19724,6 @@ La maîtrise d’œuvre du marché d’acquisition du premier standard de roboti
 La maîtrise d’œuvre pour les cabines d’entraînement SERKET est confiée à Thales Simulation & Training SAS (ex-Ruag Defence France) et Agueris.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 La maîtrise d’œuvre des opérations d’infrastructure est majoritairement externalisée. La part d’opération réalisée en maîtrise d’œuvre interne (SID) est de 20 % et concerne les travaux préalables (démolitions, dépollution,) ainsi que des opérations présentant des exigences calendaires fortes. Pour la réalisation des travaux, plusieurs centaines d’entreprises du secteur du BTP, essentiellement des PME/TPE, réparties sur l’ensemble du territoire, sont mobilisées.
 
@@ -20187,7 +19781,6 @@ La version initiale de SICS a été livrée en 2020. Les prochains développemen
 Les échéanciers commandes-livraisons de VBAE et EGC seront définis au lancement de la réalisation.
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 437 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20244,7 +19837,6 @@ Les engagements prévus en 2023 couvrent principalement :
 - pour l’opération « INFRA SCORPION Étape 1 », le lancement des travaux sur 5 sites.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -20303,7 +19895,6 @@ Opérations
 M2000D Rénovation à mi-vie
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 439 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20358,7 +19949,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le véhicule blindé léger est un véhicule de 4,5 tonnes, hélitransportable, discret et très mobile, possédant une protection balistique, NBC (Nucléaire, Bactériologique et Chimique).
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Il est décliné en plusieurs versions : véhicule blindé léger (VBL), véhicule blindé léger long (VB2L) en poste de commandement (PC) et patrouille recherche blindée (PRB).
 
@@ -20415,7 +20005,6 @@ Cette sous-action comprend également au titre des autres opérations :
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 441 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -20485,7 +20074,6 @@ Le décalage du jalon de livraison du 1er VLFS résulte de retards industriels.
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 La livraison des Fardier et remorques a été décalée en 2022 pour cause d’effet de la crise sanitaire sur les travaux industriels.
 
@@ -20550,7 +20138,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 443 -->
 
 Les principaux engagements prévus en 2023 couvrent :
 
@@ -20586,7 +20173,6 @@ Les principaux engagements prévus en 2023 couvrent :
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -20623,7 +20209,6 @@ Le calendrier de livraison de l’opération MGCS sera précisé au lancement en
 L’échéancier de l’opération MGCS sera établi lors du lancement de la réalisation.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 445 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20675,7 +20260,6 @@ Depuis juillet 2022, le programme MAST-F est également destiné à équiper les
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -20750,7 +20334,6 @@ Les engagements 2023 couvrent principalement :
 - des prestations d’expertise et d’essais.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 447 -->
 
 #### SOUS-ACTION
 
@@ -20793,7 +20376,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Les technologies mises en jeu sont principalement portées par THALES DMS pour les aspects liés à la détection sous-marine.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -20859,7 +20441,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 449 -->
 
 <!-- tableau id=p449-t140 pages=449 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -20909,7 +20490,6 @@ L’ATL2 est un avion assurant essentiellement les missions de patrouille mariti
 L’opération PATMAR futur vise à renouveler les capacités de patrouille maritime actuellement constituées d’aéronefs de combat de type « Atlantique 2 ». L’opération d’armement est actuellement en phase de préparation.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p450-t146 pages=450 -->
 - **Titre** : II – CIBLE
@@ -20981,7 +20561,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 451 -->
 
 <!-- tableau id=p451-t140 pages=451 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21033,7 +20612,6 @@ Le système de missile moyenne portée (MMP) est destiné à équiper les unité
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -21106,7 +20684,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 453 -->
 
 Les engagements prévus en 2023 couvrent principalement :
 
@@ -21161,7 +20738,6 @@ Opérations
 FTI
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p454-t140 pages=454 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21217,7 +20793,6 @@ Les principaux engagements prévus en 2023 couvrent :
 - des provisions pour hausses économiques et aléas.
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 455 -->
 
 #### ACTION (13,1 %)
 
@@ -21270,7 +20845,6 @@ Les principaux engagements prévus en 2023 couvrent :
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p456-t156 pages=456 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -21319,7 +20893,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel retenu pour la réalisation de l’installation SECOIA est la société ArianeGroup, avec pour sous-traitants majeurs les sociétés KOBE STEEL et TREDI.
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 457 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -21386,7 +20959,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Les engagements prévus en 2023 couvrent principalement :
 
@@ -21432,7 +21004,6 @@ L’activité « patrouilleur futur » prévoit le remplacement de la composan
 (*) Il a été décidé en 2017 d’acquérir hors de l’opération (sur l’AOA Protection et Sauvegarde) un troisième PAG destiné à équiper Fort  de France en remplacement d’un P400.
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 459 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -21485,7 +21056,6 @@ Le calendrier Patrouilleurs Océaniques sera défini lors du lancement en réali
 Les échéanciers de commandes livraisons concernant les Patrouilleurs Océaniques seront définis lors du lancement en réalisation.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V – ASPECTS FINANCIERS
 
@@ -21540,7 +21110,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le MIDE (METEOR) est un missile air-air doté d’un autodirecteur électromagnétique actif et d’une propulsion à statoréacteur, intégré sur le Rafale à compter du standard F3-R. Il est conçu pour intercepter une cible de type avion de chasse moderne à une distance de plusieurs dizaines de kilomètres.
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 461 -->
 
 La rénovation à mi vie du missile permettra de traiter la nécessaire régénération de potentiel des missiles et maintenir ses performances au niveau des menaces à traiter.
 
@@ -21591,7 +21160,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p462-t140 pages=462 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21660,7 +21228,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 463 -->
 
 Les principaux engagements prévus en 2023 couvrent :
 
@@ -21707,7 +21274,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Pour l’opération SURMAR, le marché de traitement de l’obsolescence du capteur EOIR sur Falcon 50 a été confiée à la cotraitance composée de Dassault Aviation (mandataire) et Sabena Technics.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Pour AVSIMAR incrément 1, Dassault Aviation est en charge du marché de réalisation.
 
@@ -21769,7 +21335,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 465 -->
 
 <!-- tableau id=p465-t154 pages=465 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -21811,7 +21376,6 @@ Cette opération vise à renouveler des moyens nécessaires à la marine nationa
 Les bâtiments issus du programme BSAH sont désignés BSAM - Bâtiment de soutien et d’assistance métropolitain. Les BSAM permettront notamment d’assurer le remorquage de navires. Ils disposent également d’aménagements spéciaux (grue, treuil, barrage antipollution, soute à munitions, etc.).
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 ###### Capacité Hydrographique et Océanographique Future (CHOF)
 
@@ -21876,7 +21440,6 @@ Les calendriers de l’opération CHOF seront définis lors du lancement en réa
 La capacité exploratoire MFM débutera fin 2022.
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 467 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -21936,7 +21499,6 @@ Les principaux engagements prévus en 2023 couvrent principalement :
 - pour MFM, les marchés pour la capacité exploratoire.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -21988,7 +21550,6 @@ L’activité budgétaire SAMP-T NG comprend :
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 469 -->
 
 Les cibles ASTER 15, Système SAMP-T et leurs missiles ASTER 30 B1 ont été atteintes avant 2020.
 
@@ -22044,7 +21605,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 V – ASPECTS FINANCIERS
 
@@ -22099,7 +21659,6 @@ Les engagements prévus en 2023 couvrent principalement :
 - les besoins liés au paiement des hausses économiques.
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 471 -->
 
 #### SOUS-ACTION
 
@@ -22140,7 +21699,6 @@ La sous action comprend également les activités suivantes :
 - l’élimination de composants et assainissement du site d’Angoulême : la réhabilitation de ce site impose une dépollution complexe assurée par Nexter Systems (ex-SNPE), dernier exploitant du site ; pour l’État, il s’agit de prendre en charge la majeure partie des frais d’assainissement conformément à ses engagements contractuels lors de la cession du site à l’industriel.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 II – CIBLE
 
@@ -22192,7 +21750,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 473 -->
 
 <!-- tableau id=p473-t140 pages=473 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -22267,7 +21824,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Les principaux engagements prévus en 2023 couvrent :
 
@@ -22304,7 +21860,6 @@ La sous-action comprend également l’activité Infostructure soutien santé (I
 Cette opération vise à doter le SSA de solutions techniques contribuant à une meilleure prise en charge des militaires blessés ou malades, en opération ou en situation d’isolement et répondant aux besoins les plus prégnants du SSA  en matière de numérisation de la chaîne santé.
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 475 -->
 
 II – CIBLE
 
@@ -22372,7 +21927,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p476-t140 pages=476 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -22422,7 +21976,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 L’organisation industrielle du programme sera définie lors de son lancement en réalisation.
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 477 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -22474,7 +22027,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Face à une menace qui se fait prégnante tant sur le territoire national qu’en opérations, l’opération Lutte anti-drones (LAD) vise à acquérir des moyens de lutte contre les micro et mini-drones (masse < 25 kg). Cette capacité incrémentale, destinée à protéger des sites sensibles en métropole et outre-mer ainsi que des forces en opérations, contribuera également à la protection des événements internationaux à venir sur le territoire national.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 L’incrément 0, en complément des moyens existants ou en cours d’acquisition, vise prioritairement à fournir des moyens de lutte anti-drones au profit des dispositifs de sûreté aérienne mis en œuvre en métropole, ainsi qu’au profit des forces en opérations.
 
@@ -22521,7 +22073,6 @@ L’incrément 1 renforce substantiellement les moyens de lutte anti-drones dans
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 479 -->
 
 <!-- tableau id=p479-t114 pages=479 -->
 | Opérations stratégique s |  |  | RàP à fin 2021 | Eng 2022 | Eng 2023 | 2022 | 2023 | 2024 | 2025 | >2025 | Total |
@@ -22583,7 +22134,6 @@ Les principaux engagements 2023 correspondent à la commande des 3 moyens LAD Ma
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p480-t245 pages=480 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -22622,7 +22172,6 @@ L’OS AOP recouvre les dépenses d’activité de la DGA, notamment les dépens
 L’OS FAS recouvre les dépenses de fonctionnement courant de la DGA, de déplacement de son personnel (réalisés dans le cadre de leur activité professionnelle au profit des programmes et opérations d’armement), de communication et de relations publiques, de charges locatives, d’énergies et fluides ainsi que d’entretien courant, ainsi que la subvention de fonctionnement de l’OCCAr (organisation conjointe de coopération en matière d’armement) et les dépenses relatives au soutien des industriels français dans les salons d’armement et pour l’aide à la promotion de matériels d’armement à l’étranger.
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 481 -->
 
 L’OS DHDB recouvre les dépenses réalisées pour fournir à un client public ou privé externe au ministère une prestation d’expertise ou d’essais. Elle est entièrement financée par des fonds de concours et attributions de produits.
 
@@ -22682,7 +22231,6 @@ L’OS DHDB est stable par rapport au PLF 2022 et permet de garantir le maintien
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p482-t186 pages=482 -->
 - **Titre** : TABLEAU DES ENGAGEMENTS ET DES PAIEMENTS (EN M€)
@@ -22731,7 +22279,6 @@ La sous-action est composée de douze activités principales
 - l’architecture des SIAG de la DGA : les investissements assurent la mise à disposition de réseaux informatiques et de serveurs efficients tout en respectant les règles de confidentialité du domaine ;
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 483 -->
 
 - l’environnement des programmes d’armement : ces opérations sont destinées à assurer le soutien de divers organismes dans leurs activités au profit de la DGA (véhicules et équipements spécifiques de la gendarmerie de l’armement, moyens des postes permanents à l’étranger et des services extérieurs, coopérations OTAN) ;
 
@@ -22772,7 +22319,6 @@ En 2023, DGA Maîtrise de l’information réalisera des prestations techniques 
 En 2023, DGA Maîtrise NRBC fournira l’assistance à maîtrise d’ouvrage et les expertises et essais nécessaires aux programmes SECOIA, CINABRE et SCORPION ainsi qu’à d’autres opérations d’armement et études amont du domaine de la défense NBC, réalisera des travaux d’expertise à distance (Reachback) au profit des forces et contribuera à l’entraînement des forces.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 ###### DGA Techniques aéronautiques
 
@@ -22824,7 +22370,6 @@ III - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 485 -->
 
 <!-- tableau id=p485-t318 pages=485-486 -->
 - **Titre** : 3.2 - Tableau des engagements et des paiements (en M€)
@@ -22875,7 +22420,6 @@ III - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 Les principaux engagements prévus en 2023 couvrent :
 
@@ -22915,7 +22459,6 @@ Les principaux engagements prévus en 2023 couvrent :
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Équipement des forces Programme n° 146 487 -->
 
 #### SOUS-ACTION
 
@@ -22950,7 +22493,6 @@ Les besoins du SGDSN portent sur l’acquisition de produits de sécurité de ha
 L’ANSSI (Agence Nationale de Sécurité des Systèmes d’Information) intervient dans le co-pilotage des projets et désigne un officier de programme pour l’interministériel.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Équipement des forces Programme n° 146 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

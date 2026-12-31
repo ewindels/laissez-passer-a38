@@ -180,7 +180,6 @@ Les blocs se séparent par une ligne vide. Dans l'ordre du document :
 | Bloc | Écriture | Règle |
 | --- | --- | --- |
 | Page | `<!-- p. 12 -->` | Avant le premier bloc de chaque page. Numéro de page du PDF. Une source sans pages (un tableur, section 6 ; le XML d'une décision de justice) n'en a pas : la décision se cite par ses numéros de point. |
-| Titre courant | `<!-- entete-page: Programme 178 -->` | Juste après le marqueur de page, **uniquement** s'il porte un contexte absent du flux (mission, programme de la page). Les morceaux imprimés à part s'écrivent dans l'ordre de lecture, séparés par ` \| `. Le chrome répétitif (numéro de page, titre du rapport, URL, pieds de page) est omis. Pas de `--` dans le texte. |
 | Titre | `## Texte` | De `#` à `######`. Réservé **exclusivement au plan logique** du document (ni page de couverture redondante avec l'en-tête YAML, ni titre de tableau, figure ou encadré). Le niveau est continu (pas de saut de `#` à `###`). Un titre imprimé sur deux lignes distinctes (« PROGRAMME 721 », puis son nom) fait deux titres de même niveau, pas un titre et son sous-titre ; de même dans le sommaire. Une source qui a plus de six niveaux de titre fond les niveaux en trop dans le sixième (section 9). |
 | Paragraphe | lignes de texte | Les lignes d'un paragraphe se suivent sans ligne vide. Les artefacts purement mécaniques (césures de fin de ligne, lettrines) sont recollés. Une ligne qui commencerait comme un autre bloc (`#`, `- `, `\|`, `<!--`, `[^`, `1. `, `> `, `\`) s'échappe par `\`. |
 | Liste | `- texte` | Un élément par ligne, deux espaces de retrait par niveau sous le premier (`  - texte`). Un niveau ne saute pas. Les puces typographiques du PDF (`●`, `❑`, `▪`, `➢`) se convertissent en `- `. |
@@ -200,7 +199,6 @@ un paragraphe n'a pas d'identifiant.
 
 ```markdown
 <!-- p. 12 -->
-<!-- entete-page: PLR 2018 Programme 144 -->
 
 <!-- tableau id=p012-t243 pages=12-13 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -475,8 +473,7 @@ ces règles, qui changent la mise en page sans changer le texte :
 - le niveau de chaque rangée vient de la structure qu'il a lue (retrait, gras, codes, totaux) ;
 - les niveaux de titre se classent dans l'ordre, et ceux au-delà du sixième se fondent dans le sixième. Seul le
   nom dérivé d'un tableau (le chemin des titres au-dessus de lui) en est raccourci ;
-- les titres courants des pages intérieures d'un tableau sur plusieurs pages ne sont pas gardés ; le marqueur
-  de la dernière page se réécrit après la région, avec ses titres courants.
+- le marqueur de la dernière page d'un tableau sur plusieurs pages se réécrit après la région.
 
 Une amélioration qui touche beaucoup de documents (encadrés pris pour des tableaux, par exemple) est un
 script qui lit et réécrit le Markdown, lancé une fois et proposé en *pull request* : jamais une règle rejouée sur
@@ -487,6 +484,7 @@ les sources.
 | Perdu | Conséquence |
 | --- | --- |
 | Positions sur la page, retrait, gras (sauf les ajouts d'un tableau comparatif, section 5.6) | La structure ne se devine plus de la géométrie : les niveaux `›`, les lignes `+` et leurs termes la disent. |
+| Titres courants et pieds de page | Le contexte d'une page (mission, programme, action) est dans les titres au-dessus. Un titre, une phrase, une unité ou une année imprimés seulement en haut de page s'écrivent dans le texte ou le tableau. |
 | Identifiants des paragraphes | Un renvoi se fait à la page et au titre. |
 | Défauts d'extraction attachés aux cellules | Le fichier se corrige : une cellule = un montant. |
 | Plus de six niveaux de titre | Les niveaux en trop se fondent dans le sixième. |

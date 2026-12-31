@@ -56,7 +56,6 @@ errata: []
 26 21
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 3 -->
 
 # Synthèse
 
@@ -77,7 +76,6 @@ Près de la moitié des dépenses du CAS destinée à la partie automatisée du 
 Ces dépenses imputées sur le CAS ne représentent qu’une petite fraction des dépenses de l’Etat pour le contrôle des infractions au code de la route1 et de celles qu’il consacre à la politique de sécurité routière telles que récapitulées dans le document de politique transversale éponyme.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Appréciation d’ensemble
 
@@ -92,7 +90,6 @@ Les recettes constatées sur le CAS ont été de 1 315 M€ et les dépenses de 
 [^1]: 1 Les dépenses imputées sur le CAS ne comprennent pas celles du titre 2 des programmes 176-Police nationale et 152-Gendarmerie nationale concourant au fonctionnement du dispositif.
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 5 -->
 
 <!-- tableau id=p005-t156 pages=5 -->
 |  |
@@ -114,7 +111,6 @@ La Cour avait formulé au titre de 2013 les quatre recommandations suivantes :
 [^2]: 2 Correspondant aux crédits ouverts sur les trois programmes opérationnels du CAS 751, 752 et 753.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 - compléter l'information du Parlement en donnant, dans les rapports annuels de performance annexés aux projets de lois de règlements relatifs au CAS, des informations sur le solde cumulé du compte » ;
 
@@ -133,12 +129,10 @@ La première recommandation est mise en œuvre par le biais d’un autre documen
 - dans l’immédiat, établir la programmation budgétaire en fonction de prévisions de recettes prenant mieux en compte les informations disponibles au moment du vote de la loi de finances initiale.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 7 -->
 
 - en tenant compte de la décentralisation du stationnement payant, supprimer le partage formel du CAS en deux sections et réduire le nombre de programmes, source de complexité.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Sommaire
 
@@ -167,7 +161,6 @@ La première recommandation est mise en œuvre par le biais d’un autre documen
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 9 -->
 
 # Introduction et présentation
 
@@ -190,7 +183,6 @@ S’agissant du produit des AF et des AFM, comme en 2013, la loi de finances en 
 [^3]: 3 Créé par l’article 49 de la loi n°2005-1719 du 30 décembre 2005 de finances pour 2006. 4 Article 47 de la loi n°2012-1509 du 29 décembre 2012 de finances pour 2013. 5 Idem. 6 Ce solde avait atteint 181 M€ en 2011, 268 M€ en 2012 et 170 M€ en 2013. 7 Article 47 de la loi n°2012-1509 du 29 décembre 2012 de finances pour 2013.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 2 - L’affectation aux programmes du CAS
 
@@ -211,7 +203,6 @@ Les montants des programmes 751, 752 et 753 sont fixés en loi de finances, tand
 [^8]: 8 Dans le cadre d’une délégation de gestion consentie par le ministère de l’intérieur au ministère de l’écologie en date du 22 janvier 2014.
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 11 -->
 
 Par commodité, les programmes 752, 753, 754 et 755 seront respectivement dénommés ci-après FNPC, PVe, Collectivités territoriales et État.
 
@@ -238,7 +229,6 @@ La structure du CAS demeure difficilement lisible. D’une part, le compte est d
 [^9]: 9 Dont le produit alimente la ligne 2505 : Etat A, article 60, de la loi de finances initiale pour 2014 (Voies et moyens. Partie I – budget général).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 « circulation et stationnement routiers », ce qui revient à créer deux sous-affectations. D’autre part, les recettes sont affectées de manière complexe aux cinq programmes du compte.
 
@@ -255,7 +245,6 @@ En toute hypothèse, l’affectation directe de certaines recettes à certaines 
 [^10]: 10 Cette situation est aussi celle des CAS Gestion du patrimoine immobilier de l’Etat, Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’Etat et Participations financières de l’Etat. 11 « L'ensemble des recettes assurant l'exécution de l'ensemble des dépenses, toutes les recettes et toutes les dépenses sont retracées sur un compte unique, intitulé budget général. »
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 13 -->
 
 La création du CAS en 2006 et son élargissement en 2011 reposaient sur deux éléments : l’abandon du système de prélèvement sur recettes pour le financement de la part revenant aux collectivités territoriales et l’affectation des recettes aux dépenses afin de sécuriser le financement de la montée en puissance du contrôle automatisé. Mais, en 2014, le contexte a profondément évolué : le contrôle automatisé est entré en « régime de croisière » et, surtout, la décentralisation du stationnement payant à partir de 201612 va diminuer le champ des recettes et donc, en partie, des dépenses du CAS. Il conviendrait de réfléchir à une révision de l’architecture du compte, voire à sa suppression.
 
@@ -268,7 +257,6 @@ Le compte d’affectation spéciale représente en LFI environ 2 % du volume des
 [^12]: 12 La loi n°2014-58 du 27 janvier 2014 de modernisation de l'action publique territoriale et d'affirmation des métropoles a dépénalisé, à compter du 1er janvier 2016, les amendes dues en cas de non-respect des règles du stationnement payant. En ce cas, sera dû un « forfait de post-stationnement », institué par les collectivités territoriales.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t191 pages=14 -->
 - **Titre** : LFI 2014 – crédits et structure (€ et %)
@@ -297,7 +285,6 @@ La LFI, comme les années précédentes, ne donne pas de prévision de recettes 
 [^13]: 13 Ce n’est toutefois pas le cas dans le RAP 2014.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 15 -->
 
 <!-- tableau id=p015-t191 pages=15 -->
 - **Titre** : Produit des amendes – prévision et exécution (M€)
@@ -323,7 +310,6 @@ b) Le produit des amendes affecté au CAS et à ses programmes
 En LFI, la prévision des recettes affectées au CAS s’établissait à 1 402 M€. En exécution, le montant atteint 1 315 M€ seulement, en diminution de 5 % par rapport à 2013 (1 382 M€). Si le total des recettes des amendes diminue moins fortement, de 2 % par rapport à 2013 (1 563 M€ contre 1 597 M€), c’est en raison du dynamisme des amendes du contrôle automatisé dont le montant affecté sur le CAS est plafonné en loi de finances, le solde étant versé à l’AFITF.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t191 pages=16 -->
 - **Titre** : Produit des amendes affecté au CAS– prévision et exécution (M€)
@@ -355,7 +341,6 @@ L’action 1 supporte le financement du déploiement, du remplacement et de la m
 L’action 2 finance à hauteur de 91,30 M€ la première dotation à l’agence pour le traitement automatisé des infractions (ANTAI) versée sous la forme d’une subvention pour charges de service public (SCSP) de 80,27 M€ et d’une dotation en fonds propres de 11,03 M€. Ces crédits doivent permettre à l’ANTAI d’assurer le fonctionnement du centre national de traitement situé à Rennes. Sa baisse par rapport à 2013
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 17 -->
 
 (92,34 M€) est justifiée par la situation confortable du fonds de roulement de l’agence.
 
@@ -376,7 +361,6 @@ c) Le programme 753-PVe
 Ce programme verse la deuxième subvention pour charges de service public à l’ANTAI, qui finance notamment l’envoi et le traitement des avis de contravention relevées par PVe. Les crédits ouverts en LFI ont été de 31,56 M€ en AE=CP. Ces crédits ont été intégralement consommés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 d) Le programme 754-Collectivités territoriales
 
@@ -401,7 +385,6 @@ Le programme 755-Etat bénéficie de la dernière fraction du produit des AF et 
 [^14]: 14 Article R 2334-25 du code général des collectivités territoriales (CGCT).
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 19 -->
 
 En LFI, 452,06 M€ de crédits, de titre 3, ont été programmés en AE et CP, puis abondés de 5 M€ par arrêté du 27 mars 2014 portant report de crédits.
 
@@ -414,7 +397,6 @@ La baisse des recettes de la section 2 du CAS explique l’érosion progressive 
 [^15]: 15 Les modalités de dépenses sur ce programme prévoient le versement au budget général des recettes des dix premiers mois de l’année et des deux derniers mois de l’année précédente. Le reliquat de recettes de novembre-décembre 2013 non versé en 2013 figure au solde du CAS et n’est pas formellement demandé en reports de crédits. Les montants ouverts en LFI sont suffisants pour couvrir le versement en 2014.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t209 pages=20 -->
 - **Titre** : Autorisations d’engagement (M€)
@@ -447,7 +429,6 @@ La baisse des recettes de la section 2 du CAS explique l’érosion progressive 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 21 -->
 
 #### 3 - Le solde du compte
 
@@ -474,7 +455,6 @@ L’information sur le solde comptable figure à l’annexe « Développement de
 [^16]: 16 Fraction destinée aux départements et répartie par le comité des finances locales du mois de novembre de l’année en cours.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### B - La programmation des crédits : une évaluation optimiste des recettes
 
@@ -495,7 +475,6 @@ La prévision de dépenses était fondée sur les hypothèses suivantes : rempla
 La programmation des crédits en CP de l’action 1 (contrôle automatisé) a été construite par référence aux coûts moyens constatés en 2013, aux grilles tarifaires des marchés et au nombre de dispositifs, soit
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 23 -->
 
 75,62 M€ pour le maintien en condition opérationnelle, 35,75 M€ pour le déploiement de nouveaux dispositifs et 20,67 M€ pour le pilotage.
 
@@ -526,7 +505,6 @@ La prévision de dépenses était fondée sur le traitement par l’ANTAI de 21,
 La programmation des crédits intégrait le report en 2014 des crédits non consommés en 2013 d’un montant de 3 M€ en AE et en CP, faisant porter la prévision d’exécution du programme à 34,56 M€. Ces crédits n’ayant finalement pas été reportés, la programmation a été revue à 31,56 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### C - La gestion des crédits caractérisée par des reports importants
 
@@ -549,7 +527,6 @@ Sur ce programme ont été imputés en 2014 :
 Ces règles de détermination et de répartition de la part du produit des amendes revenant aux communes et à leurs groupements conduisent à décaler la consommation de crédits (tant en AE qu’en CP) à l’exercice suivant celui où ils étaient disponibles et crée donc un report systématique de plus de 500 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 25 -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -572,7 +549,6 @@ Le nombre de lettres de retraits et de restitution de points du permis de condui
 L’application gérant le système de points dite « système national des permis de conduire » (SNPC), puis FAETON1, de technologie ancienne, est demeurée en place moyennant un maintien en condition opérationnelle de 2,22 M€ en AE et 1,1 M€ en CP. En revanche, l’application FAETON2, appelée à remplacer le SNPC, n’a finalement pas pu être déployée, ce qui pose de nouveau la question de l’application à mettre en place. La dépense en CP est donc inférieure à la programmation (6,08 M€ contre 11,72 M€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 3 - Programme 753-PVe
 
@@ -599,7 +575,6 @@ La dotation versée à l’ANTAI au titre des dépenses liées au PVe, est confo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 27 -->
 
 ### C - L’agence nationale de traitement automatisé des infractions
 
@@ -630,7 +605,6 @@ Elle est soumise à l’obligation de réduction de ses dépenses de fonctionnem
 La LFI a fixé le plafond d’emplois de l’opérateur à 26 ETP. Il se situe à 21 ETP en exécution. Sur les 26 ETP, 6 sont directement rémunérés par l’ANTAI et les 20 restants par le ministère de l’intérieur contre remboursement de l’établissement aux programmes 176-Police nationale, 152-Gendarmerie nationale de la mission Sécurités et 216-17 Contrat d’objectifs et de performance de l’agence.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Conduite et pilotage des politiques de l’intérieur de la mission Administration générale territoriale de l’Etat.
 
@@ -645,7 +619,6 @@ Dans le cadre de la future dépénalisation des amendes de stationnement payant1
 [^18]: 18 Cf. article 83 de la loi n°2014-1654 du 29 décembre 2014 de finances initiale pour 2015 et article 20 de la loi n°2014-1655 du 29 décembre 2014 de finances rectificative pour 2014. 19 Articles 63 et 64 de la loi n° 2014-58 du 27 janvier 2014 portant modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM) déjà citée. 20 Article L.2333-87 du code général des collectivités territoriales. 21 Idem.
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 29 -->
 
 Les pistes actuellement explorées pour une évolution du rôle et du statut de l’ANTAI prévoient que l’agence participe au traitement des FPS et reçoive des redevances pour services rendus. Un projet de décret est en cours de préparation. L’agence devant adapter toute la chaîne de traitement des avis de contravention aux spécificités des FPS, une enveloppe de 5 M€ est programmée dans le budget initial de l’agence pour 2015 à cette fin.
 
@@ -668,7 +641,6 @@ Ce programme compte quatre indicateurs, en relation directe avec la politique su
 - Indicateur 1.1 Evolution des vitesses moyennes
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La vitesse moyenne est globalement en baisse. La cible initiale pour 2014 était de 77,5 km/h, à comparer avec la vitesse de 78,7 km atteinte en 2013 (79,6 km/h en 2010). La cible a été révisée à 78,5 km/h, mais la vitesse moyenne est finalement de 79,8 km/h, en nette hausse.
 
@@ -691,7 +663,6 @@ b) Les programmes 752-FNPC et 753-PVe
 Compte tenu du faible montant des crédits, ces programmes n’ont, chacun, qu’un seul indicateur.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 31 -->
 
 - Indicateur du programme 752-FNPC : évolution du nombre total de lettres de restitution et de retrait de points
 
@@ -710,7 +681,6 @@ La politique de contrôle et de sanction des infractions au code la route est ad
 Les rapports et les projets annuels de performance annexés aux lois de finances se sont progressivement étoffés (mention du solde affecté à l’AFITF, développements sur le déploiement des radars) et ont gagné en clarté.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ### C - La soutenabilité budgétaire
 
@@ -727,7 +697,6 @@ Actuellement, l’équilibre du CAS est fondé sur le maintien d’un dynamisme 
 Il est toujours aussi difficile de prévoir la façon dont les recettes vont évoluer. Si le nombre de radars atteint désormais un palier autour de
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 33 -->
 
 4 200 dispositifs, le niveau des recettes dépend d’éléments jouant en sens inverse, tels que l’amélioration du comportement des conducteurs mais également la performance des radars (de nouveaux radars feux rouges ou radars chantiers engendrent des recettes) et l’encaissement des amendes infligées aux véhicules immatriculés à l’étranger. Dans le même temps, la décentralisation du stationnement payant entrainera de nouvelles dépenses qui restent à chiffrer.
 
@@ -748,7 +717,6 @@ Introduire dans les lois de finances des plafonds, dès 2015 pour toutes les aff
 Supprimer, à l'occasion de l'entrée en vigueur de la dépénalisation des amendes de stationnement payant, le partage formel du CAS en deux sections et réduire le nombre de programmes, source de complexité dépourvue de justifications ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Au-delà, préparer la suppression du CAS, que la perspective de la dépénalisation du stationnement payant et la tendance à la baisse des autres recettes rendent, de toute façon, pertinente à terme.
 
@@ -773,12 +741,10 @@ La Cour formule, en 2014, les recommandations suivantes :
 - dans l’immédiat, établir la programmation budgétaire en fonction de prévisions de recettes prenant mieux en compte les informations disponibles au moment du vote de la loi de finances initiale;
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 35 -->
 
 - en tenant compte de la décentralisation du stationnement payant, supprimer le partage formel du CAS en deux sections et réduire le nombre de programmes, source de complexité.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## Annexe
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts à des États étrangers
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS À DES ÉTATS ÉTRANGERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLF 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -148,7 +145,6 @@ La deuxième section, qui retrace l’exécution des accords conclus avec les go
 - créditée des remboursements en capital effectués par l’Agence française de développement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DU COMPTE Prêts à des États étrangers Mission 9 -->
 
 ### La quatrième section est :
 
@@ -159,7 +155,6 @@ La deuxième section, qui retrace l’exécution des accords conclus avec les go
 Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2016 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -187,7 +182,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Prêts à des États étrangers Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -206,7 +200,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -230,7 +223,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Prêts à des États étrangers Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -252,7 +244,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 851 -->
 
 # Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
@@ -270,7 +261,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -287,7 +277,6 @@ Ce programme a pour objet la mise en œuvre d’une aide économique et financi�
 INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -328,7 +317,6 @@ Explication sur la construction de l’indicateur : la période de deux ans a é
 La prévision 2015 est réduite à 50 %. La prévision 2016 est fixée à 67 % car il est probable que pour deux des six protocoles signés en 2014 (en excluant le protocole correspondant à une augmentation de montant), l’imputation de contrat dans la limite de deux ans après la signature ne soit pas réalisée. Il est à noter que pour l’un des protocoles comptabilisés positivement dans l’indicateur pour 2016, sur un montant de protocole de 52 M€ seul un premier contrat de 4 M€ concernant les études et l’assistance à maîtrise d’ouvrage sera vraisemblablement imputé dans la période de deux ans.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -353,7 +341,6 @@ La prévision 2015 est réduite à 50 %. La prévision 2016 est fixée à 67 % c
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -376,7 +363,6 @@ La prévision 2015 est réduite à 50 %. La prévision 2016 est fixée à 67 % c
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -389,7 +375,6 @@ La prévision 2015 est réduite à 50 %. La prévision 2016 est fixée à 67 % c
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -403,7 +388,6 @@ La prévision 2015 est réduite à 50 %. La prévision 2016 est fixée à 67 % c
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de JUSTIFICATION AU PREMIER EURO Programme n° 851 23 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -437,7 +421,6 @@ Totaux 300 000 000 456 341 307 345 247 475 999 967 707
 Le chiffre des autorisations d’engagement sur années antérieures non couvertes par des crédits de paiement au 31 décembre 2014 correspond au montant des prêts à décaisser sur la totalité des protocoles engagés ; il s’agit d’un majorant de ce qui donnera effectivement lieu à crédits de paiement. Certaines offres de financement ne se concrétiseront pas, soit, dans le cadre d’un appel d’offres avec financement lié, parce que le contrat commercial aura été remporté par des industriels non français, soit, de manière générale, parce que l’État receveur aura choisi d’autres formes de financement (y compris banques de développement). De plus, après mise en vigueur du prêt, certaines opérations pourront être abandonnées ou voir leur format réduit. Par ailleurs, il faut noter que la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volant d’autorisations d’engagement non couvertes par des crédits de paiement. A noter également qu’un travail d’apurement des autorisations d’engagement est désormais effectué annuellement afin de ne conserver que des protocoles « vivants », l’objectif étant, ainsi, de fiabiliser le montant des restes à payer.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -473,12 +456,10 @@ L’engagement juridique de l’État intervient lors de la signature de l’acc
 Autorisations d’engagement (AE) : Pour 2016, 330 M€ sont prévus. Ce montant se justifie d’une part, par des besoins de financement de projets d’infrastructure dans un grand nombre de pays émergents, notamment dans les pays du Maghreb et en Asie. D’autre part, l’opportunité de recourir aux prêts, concessionnels ou non, comme instrument de politique industrielle à l’export, en complément des mesures de redressement productif sur le territoire national, permet à nos entreprises d’acquérir des références sur les marchés porteurs grâce à son caractère lié et contribue à la compétitivité de l’offre française à l’international. Les projets concernent principalement les secteurs du transport (ferroviaire, métro aérien), de l’environnement (secteur de l’eau) et de l’énergie.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de JUSTIFICATION AU PREMIER EURO Programme n° 851 25 -->
 
 Crédits de paiement (CP) : Pour 2016, le montant de CP prévu (300 M€) prend en compte les besoins de financement sur la base des estimations de tirages. Le principe d’un versement progressif en fonction des besoins de paiement, induits par la réalisation des projets, engendre mécaniquement un délai entre les engagements et les paiements, qui s’effectuent sur une base pluriannuelle. Les demandes de CP pour 2016 reposent sur des estimations des tirages au titre des protocoles déjà signés, dont les projets sont en cours de réalisation ou vont entrer en vigueur en 2016, et de ceux dont on prévoit la signature au second semestre 2015 et susceptibles de donner lieu à exécution dès 2016. En 2016, outre le projet de LGV au Maroc, les principaux décaissements prévus concernent les transports avec le projet de métro du Caire, le tramway de Cuenca en Equateur, des projets dans le domaine de l’eau et de l’environnement en Jordanie, en République Dominicaine et au Pakistan, mais aussi dans celui des télécommunications en Indonésie. Pour les AE comme pour les CP, il est important de garder en mémoire que la concrétisation de décisions de financement liées à des interventions dans des États étrangers dépend fortement d’un certain nombre de facteurs exogènes (forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation et de réalisation des marchés, recours in fine à des crédits de marché, etc.) faisant peser un aléa important sur les délais d’engagement et de versement.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 852 -->
 
 # Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -496,7 +477,6 @@ Crédits de paiement (CP) : Pour 2016, le montant de CP prévu (300 M€) prend 
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -513,7 +493,6 @@ A cet effet, la France en tant qu’important créancier public bilatéral des p
 INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l'initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 Prêts à des États étrangers pour consolidation de dettes envers la France OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 852 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -542,12 +521,10 @@ Mode de calcul : La soutenabilité de la dette du pays considéré est évaluée
 Le résultat est resté stable entre 2013 et 2014 (81%), reflétant le fait que le nombre total de pays sortis de l’initiative PPTE demeure identique, ainsi que le ratio de pays à fort risque de surendettement sur le nombre de pays pour lesquels la France figurait parmi les 5 premiers créanciers (respectivement 5 et 27).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 L’atteinte du point d’achèvement de l’initiative PPTE par le Tchad le 24 juin 2015 modifie légèrement ce panorama. La France faisant partie de ses premiers créanciers, et le risque de surendettement du pays demeurant élevé malgré le traitement reçu par le Club de Paris (annulation à 100 % de la dette, soit 62,6 M$), l’indicateur total va sans doute se replier légèrement, à 79 %, qui est donc le niveau de notre nouvelle prévision pour l’année 2015.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -572,7 +549,6 @@ L’atteinte du point d’achèvement de l’initiative PPTE par le Tchad le 24 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -595,7 +571,6 @@ L’atteinte du point d’achèvement de l’initiative PPTE par le Tchad le 24 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -608,7 +583,6 @@ L’atteinte du point d’achèvement de l’initiative PPTE par le Tchad le 24 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -636,7 +610,6 @@ Les recettes sont constituées des remboursements en capital qui sont effectués
 S’agissant des opérations d’annulation de créances, des crédits budgétaires du programme « Aide économique et financière au développement » de la mission « Aide publique au développement » sont sollicités pour indemniser l’AFD au titre des annulations relevant du cadre de traitements par le Club de Paris ou de décisions françaises (par exemple : dispositions des lois de finances pour 1990 et pour 1995, dites respectivement « Dakar 1 » et « Dakar 2 », annulant les créances d’APD sur certains pays d’Afrique sub-saharienne). Pour les créances portées directement par le Trésor, les annulations figurent dans le solde non reporté en loi de règlement.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 35 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -731,7 +704,6 @@ Totaux 734 707 502
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -769,7 +741,6 @@ Les montants d’AE et de CP demandés pour le PLF 2016 correspondent pour l’e
 - au traitement de la dette du Zimbabwe.
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 853 -->
 
 # Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
@@ -786,7 +757,6 @@ Les montants d’AE et de CP demandés pour le PLF 2016 correspondent pour l’e
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -803,7 +773,6 @@ D’autres programmes du compte de concours financiers (851 et 852), ainsi que d
 Dans la mesure où les crédits du présent programme complètent les crédits de bonification versés via le programme 110 pour le financement de l’activité de prêts bonifiés de l’AFD, il a été décidé que les objectifs structurants et les indicateurs de performance correspondants seraient communs aux programmes 110 et 853. Ils sont intégrés en totalité dans le projet annuel de performance du programme 110
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -828,7 +797,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -851,7 +819,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -864,7 +831,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -878,7 +844,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 43 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -914,7 +879,6 @@ Totaux 58 500 000 70 000 000 306 600 000 1 322 865 822
 L’évaluation du montant d’AE restant à couvrir au 31/12/2014 (1,8 Md€) ne tient pas compte d’un retrait d’engagements de 840 M€ d’AE antérieures à 2015 lié de la recapitalisation de l’AFD. Ce retrait d’engagements sera mis en œuvre à hauteur de 280 M€ chaque année en 2015, 2016 et 2017, diminuant de 280 M€ chaque année le besoin de CP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -960,7 +924,6 @@ Les CP se verront attribuer deux affectations distinctes :
 (ii) Un montant négatif de 280 M€ de CP sera retranché au programme pour 2016, en raison de la recapitalisation de l’AFD par l’Etat, qui apportera à l’agence un montant équivalent de ressources sous forme de quasi-capital, en provenance du compte d’affectation spéciale « Participations financières de l’Etat » (CAS PFE). Une opération comparable est intervenue en 2015 et interviendra en 2017. Au total, 840 M€ d’AE antérieures à 2015 seront donc couvertes par des CP du CAS PFE. C’est pourquoi le montant d’AE restant à couvrir par des CP sur le programme 853 devra être réduit de 840 M€, toutes choses égales par ailleurs. Les modalités de la recapitalisation de l’AFD figurent dans le projet annuel de performance du programme 731 « Opérations en capital intéressant les participations financières de l’État ».
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 854 -->
 
 # Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
@@ -977,7 +940,6 @@ Les CP se verront attribuer deux affectations distinctes :
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -990,7 +952,6 @@ Ce programme a été mobilisé en mai 2010 pour effectuer des prêts bilatéraux
 Le programme de prêts bilatéraux a donc été interrompu en décembre 2011 et aucun nouveau décaissement n’a été effectué depuis 2012 (à l’exclusion d’une opération de régularisation de 16,3 M€ effectuée en 2013). Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement en capital de la Grèce, attendu en 2020. Le compte est donc mis en sommeil.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2016 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1015,7 +976,6 @@ Le programme de prêts bilatéraux a donc été interrompu en décembre 2011 et 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1040,7 +1000,6 @@ Numéro et intitulé de l'action / sous-action Prévisions FDC et ADP
 Total
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2016 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 51 -->
 
 <!-- tableau id=p051-t237 pages=51 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1052,7 +1011,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1076,7 +1034,6 @@ Le dernier déboursement d’une tranche de prêt bilatéral à la Grèce a eu l
 Ainsi, sur les 16,8 Mds€ d’AE votées en loi n° 2010-463 du 7 mai 2010 de finances rectificative pour 2010, seuls 11,4 Mds€ ont été effectivement déboursés, les 5,4 Mds€ restants ayant été annulés par la loi de règlement pour 2014. Aucun décaissement n’est à prévoir sur ce compte et aucun mouvement ne sera enregistré avant le premier remboursement en capital de la Grèce, attendu en 2020. Ce programme est donc maintenu en sommeil.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 53 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1169,7 +1126,6 @@ Totaux 0
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 

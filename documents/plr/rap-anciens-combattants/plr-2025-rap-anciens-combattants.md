@@ -123,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Anciens combattants, mémoire et liens avec la Nation
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -169,7 +168,6 @@ Le taux d’intérêt des jeunes pour la JDC dépasse la cible et enregistre une
 En 2024, la DSNJ a été amenée à mettre en œuvre une JDC dans un format ramené à une demi-journée au cours de la période d’août à décembre. Ce format de JDC, s’est vu prolongé de janvier à juillet 2025 afin de permettre l’expérimentation puis la montée en puissance de la JDC nouvelle génération (NG). Ces modalités ont temporairement affecté l’impact de la JDC sur l’image des armées. En effet, une JDC d’une demi-journée ne permettait pas d’approfondir tous les sujets et de développer l’échange entre les jeunes et les animateurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 Cependant, la généralisation de la JDC NG, à partir de septembre 2025, a favorisé à nouveau la hausse de ces résultats : dès la période de septembre-octobre 2025, le taux d’intérêt des jeunes pour les JDC et le taux d’impact de la JDC sur l’image des armées atteignent respectivement des résultats de 88,0 % et 89,1 %.
 
@@ -208,7 +206,6 @@ Le délai moyen de traitement s’établit à 265 jours, au-delà de l’objecti
 Cette dégradation s’explique également par le déficit persistant de médecins-conseils. Les difficultés de recrutement, liées au contexte national de pénurie, limitent la capacité du SPRP à atteindre sa pleine capacité de traitement, malgré les mesures engagées au titre du Plan Blessés. Dans ce contexte, la réduction des délais de traitement s’inscrira de manière progressive. Le maintien d’un objectif fixé à 225 jours pour 2026 apparait réaliste, au regard de la poursuite des actions d’optimisation engagées en 2025 dans le traitement des dossiers, sous réserve d’une amélioration significative de la situation en matière de recrutement de médecins-conseils.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -242,7 +239,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -270,7 +266,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -318,7 +313,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 169 : Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -353,7 +347,6 @@ Concernant la reconnaissance des Harkis, le décret du 20 mars 2025 a revaloris�
 En 2025, l’Office national des combattants et victimes de guerre (ONaCVG) a poursuivi la mise en œuvre de ses missions d’accompagnement et de solidarité au profit de ses ressortissants. Une priorisation des situations les plus sensibles et un suivi infra-annuel renforcé des enveloppes, permettent de préserver l’équilibre du dispositif. Sur le plan de la politique en faveur de la jeunesse, la direction du Service national et de la Jeunesse (DSNJ) a assuré la montée en puissance et la généralisation en France métropolitaine de la JDC NG. En 2025, 799 467 jeunes ont accompli leur JDC. Acteur désormais reconnu de l’insertion professionnelle, le service militaire volontaire (SMV) permet à 83 % de ses volontaires stagiaires (VS) sans emploi, ni formation ou diplôme de bénéficier d’une sortie positive : contrat d’embauche ou reprise de formation. En 2025, le SMV a recruté 1612 volontaires, soit 107,5 % de ses objectifs de recrutement (1331 VS et 281 volontaires experts (VE)) bénéficiant d’une première expérience professionnelle au sein du SMV.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 Pour ce qui concerne la politique mémorielle, l’année 2025 a été marquée par la fin du cycle mémoriel lié au 80e anniversaire des débarquements, de la Libération et de la Victoire, par la valorisation des sites de la Grande guerre inscrits au patrimoine mondial de l’UNESCO et par le soutien exceptionnel apporté aux institutions en faveur de la mémoire de la Shoah.
 
@@ -394,7 +387,6 @@ Les crédits dédiés aux lieux de mémoire ont permis de soutenir l’entretien
 ##### INDICATEUR 6.1 : Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -438,7 +430,6 @@ Explications sur la construction de l’indicateur : en fin de JDC, il est deman
 Le taux d’intérêt des jeunes pour la JDC dépasse la cible et enregistre une hausse de 1,9 point par rapport à l’exercice 2024. Le taux d’impact de la JDC sur l’image des armées demeure légèrement en-deçà de la cible 2025 mais connait une amélioration par rapport à l’exercice 2024. Ces deux résultats demeurent à un niveau tendanciellement élevé.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 En 2024, la DSNJ a été amenée à mettre en œuvre une JDC dans un format ramené à une demi-journée au cours de la période d’août à décembre.
 
@@ -487,7 +478,6 @@ Limites et biais connus : le numérateur peut être affecté par des dépenses e
 Le coût de la JDC est déterminé grâce à l’outil de comptabilité analytique de la DSNJ. En 2025, le coût moyen de la JDC par participant est de 141,11 €, soit un coût global de 112,8 M€ (Titre 2 et CAS Pensions inclus) rapporté à 799 467 jeunes reçus et dans lequel la masse salariale représente une part prépondérante (70 %). La hausse du coût moyen en 2025 résulte de plusieurs facteurs qui se concentrent essentiellement sur les charges afférentes au déploiement de la JDC NG et sa généralisation en France métropolitaine à compter du 1er septembre 2025 :
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 - Des dépenses nouvelles liées à l’achat de matériels techniques (carabines laser, casques de réalité virtuelle, matériels et équipement de cérémonie, etc.) ;
 
@@ -534,7 +524,6 @@ Pour les garçons/filles :
 Source des données : les données sont issues des réponses des jeunes Français aux questionnaires qu’ils acceptent de compléter lorsqu’ils veulent exprimer leur intérêt pour les métiers de la défense au terme de la JDC. Ces données sont enregistrées dans le système informatique « modernisation du passage des tests » (MOPATE) de la DSNJ. Elles sont ensuite intégrées en flux et exploitées dans l’application de restitution QLIK SENSE.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -573,7 +562,6 @@ L’indicateur est calculé pour tous types d’instances (ou demandes) confondu
 Le délai de traitement d’un dossier correspond à la période se situant entre le premier enregistrement de la demande de pension auprès de l’administration (SPRP, hôpital d’instruction des armées (HIA), base de défense ou ONACVG) et l’envoi de la décision. La date de dépôt est connue puisqu’elle conditionne la date de paiement de la pension. Elle constitue en outre la date d’ouverture de l’instance.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -614,7 +602,6 @@ Pour être considérés comme insérés, les volontaires stagiaires doivent just
 Alors que le taux d’insertion était mesuré par promotion de volontaires stagiaires jusqu’en 2020 inclus, il est désormais mesuré par année civile. Ce mode de calcul permet davantage de réactivité dans la production de l’indicateur.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 Source des données : Système automatisé de gestion et d’information – SAGI SOLEIL.
 
@@ -659,7 +646,6 @@ Cet indicateur mesure la part des volontaires-stagiaires (VS) du service militai
 - sorties dynamiques : à l’issue de leur contrat d’engagement avec une insertion professionnelle ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 - en recherche de solution : à l’issue de leur contrat d’engagement sans insertion professionnelle ;
 
@@ -704,7 +690,6 @@ Mode de calcul :
 La comptabilisation des actes de gestion est unitaire. Chaque acte de gestion entrant dans le traitement complet d’un dossier de soin est comptabilisé en un équivalent dossier : dossiers reçus et numérisés, ouverture des droits, carnets de soins médicaux confectionnés, avis médicaux émis, liquidation des dossiers de, dossiers régularisés, indus traités, recours contre tiers traités, dossiers contrôlés a priori et a posteriori, appels téléphoniques traités, courriers/courriels sortants, dont réponses aux réclamations ou demandes de renseignements par courrier/courriel.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 Source de données : applications informatiques de la CNMSS.
 
@@ -744,7 +729,6 @@ Mode de calcul :
 Sources des données : services départementaux, d’outre-mer et d’Afrique du Nord de l’ONaCVG.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -781,7 +765,6 @@ Le délai moyen de traitement des dossiers pour l’exercice 2025 est inférieur
 Cela résulte de la centralisation de l’activité de la carte du combattant au sein du département reconnaissance et réparation (DRR) menée ces dernières années et du renforcement de la professionnalisation des intervenants, permettant une plus grande capacité d’action d’un nombre réduit d’agents. A cela, s’est ajoutée la mise en place, depuis 2020, de l’offre de service des demandes en ligne, ces dernières représentant aujourd’hui plus de 50 % des dossiers. A cet égard, la transmission directe des demandes au service instructeur contribue ainsi à une nette réduction des délais d’acheminement de dossiers qui transitaient jusqu’alors par les services départementaux de l’ONaCVG.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 #### OBJECTIF 6 – Fournir les prestations médicales, paramédicales et hôtelières aux pensionnaires de l'Institution nationale des Invalides au meilleur rapport qualité-coût
 
@@ -816,7 +799,6 @@ Le centre des pensionnaires fait face à une baisse structurelle du nombre de b�
 Un groupe de travail a remis ses conclusions pour faire évoluer les conditions d’admission et étudier une ouverture à d’autres publics (gendarmes, pompiers, police, sécurité civile). Les conclusions de ce groupe de travail devraient permettre une amélioration des résultats de l’indicateur. Des séjours de répit pour les aidants sont également envisagés. Enfin, une comptabilité analytique plus fine est à l’étude pour déterminer précisément le coût journalier par pensionnaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -871,7 +853,6 @@ Un groupe de travail a remis ses conclusions pour faire évoluer les conditions 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t136 pages=29 lignes="Prévision LFI 2025|Consommation 2025" -->
 - **Titre** : 2025 / CREDITS DE PAIEMENT
@@ -922,7 +903,6 @@ Un groupe de travail a remis ses conclusions pour faire évoluer les conditions 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -972,7 +952,6 @@ Un groupe de travail a remis ses conclusions pour faire évoluer les conditions 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t136 pages=31 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1020,7 +999,6 @@ Un groupe de travail a remis ses conclusions pour faire évoluer les conditions 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t152 pages=32 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1058,7 +1036,6 @@ Un groupe de travail a remis ses conclusions pour faire évoluer les conditions 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -1104,7 +1081,6 @@ Un groupe de travail a remis ses conclusions pour faire évoluer les conditions 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : DECRETS DE VIREMENT
@@ -1125,7 +1101,6 @@ Un groupe de travail a remis ses conclusions pour faire évoluer les conditions 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1156,7 +1131,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ## Justification au premier euro
 
@@ -1213,7 +1187,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t148 pages=38 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2025 (EN M€, HORS RETABLISSEMENTS DE CREDITS)
@@ -1259,7 +1232,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -1303,7 +1275,6 @@ Pour le programme 169, les rattachements de fonds de concours s’élèvent à 1
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1339,7 +1310,6 @@ Pour le programme 169, les rattachements de fonds de concours s’élèvent à 1
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ### Justification par action
 
@@ -1388,7 +1358,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1420,7 +1389,6 @@ La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t127 pages=43 -->
 | Niveau | Description | CP › LFI | CP › Prévision FDC/ADP PAP | CP › Consommation | CP › Écart Consommation / Prévisions | Volume | Unité d’œuvre | Ratio |
@@ -1464,7 +1432,6 @@ La dépense est supérieure de 4,4 M€ à la prévision LFI en AE et en CP (dé
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 L’écart constaté par rapport à la prévision LFI (+0,2 M€ en AE et CP) est peu significatif et repose sur le caractère cyclique du renouvellement des dispositifs médicaux.
 
@@ -1501,7 +1468,6 @@ L’écart entre la consommation 2025 et la prévision LFI 2025 (+3,4 M€ en AE
 L’écart constaté par rapport à la prévision LFI 2025 (-0,5 M€ en AE et CP) s’explique par la montée en charge progressive du dispositif, mis en place depuis 2024. En 2025, les dépenses exécutées sont supérieures de 1 M€ aux dépenses en 2024.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 #### SOUS-ACTION
 
@@ -1543,7 +1509,6 @@ L’écart entre l’exécution 2025 et la LFI 2025 est peu significatif et n’
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t153 pages=46 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
@@ -1586,7 +1551,6 @@ Ces travaux concernent principalement ceux menés conjointement par le ministèr
 La sous-action 23 finance la section « Invalides de guerre » du régime général de l’assurance maladie. Cette section est ouverte en faveur des pensionnés qui ne détiennent pas déjà la qualité d’assuré social à un autre titre, pour couvrir les affections dont ils sont atteints et qui ne relèvent pas d’une prise en charge par les soins médicaux gratuits ou au titre de l’appareillage.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t172 pages=47 -->
 - **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
@@ -1631,7 +1595,6 @@ Dans un contexte de décroissance des effectifs, la facture payée en 2025 est i
 (3) Forte baisse des dépenses exécutées due à une modification de la méthode de calcul.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1664,7 +1627,6 @@ La valeur du point PMI au 1er janvier 2025 est portée à 16,07 € (arrêté du
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t140 pages=49 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
@@ -1707,7 +1669,6 @@ Pour 2025, la SCSP de l’INI programmée en LFI et versée à l’opérateur s�
 En 2025, la subvention pour charge d’investissement (SCI) de l’établissement inscrite en LFI, s’élevait à 7,2 M€ en AE et 11,3 M€ en CP. Cette SCI a fait l’objet, en gestion, d’une dotation supplémentaire de 1 M€ par transfert du programme 212, en CP uniquement, pour financer la poursuite des travaux de menuiserie.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OPERATION STRATEGIQUE : RECONNAISSANCE ET REPARATION
 
@@ -1755,7 +1716,6 @@ En 2025, la subventions d’investissement a permis de financer les dépenses su
 CP
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t114 pages=51 -->
 | Niveau | Description | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommation (3) | Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
@@ -1807,7 +1767,6 @@ L’attribution de produits correspond aux remboursements prévus par l’accord
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t170 pages=52 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1846,7 +1805,6 @@ La revalorisation annuelle des majorations légales fixée par arrêté du minis
 Cette sous-action finance les majorations légales et spécifiques des rentes mutualistes auxquelles les anciens combattants peuvent souscrire. Les titulaires de la carte du combattant ou du titre de reconnaissance de la Nation ont en effet la possibilité d’adhérer à un dispositif particulier de rente viagère mutualiste. Ce dispositif leur ouvre droit à une majoration légale et, dans la limite d’un plafond fixé par la loi de finances, au bénéfice d’une majoration spécifique variable selon l’âge et le délai de souscription, après la date de délivrance de la carte ou du titre. Pour mémoire, la dépense 2025 correspond au remboursement des majorations légales et spécifiques qui ont été versées pour le compte de l’État en 2024.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 Le plafond donnant lieu à majoration de la retraite mutualiste du combattant est fixé à 125 points d’indice des pensions militaires d’invalidité (PMI), soit 2 008,75 € au 1er janvier 2025 (arrêté du 23 décembre 2024 portant le point de PMI à 16,07 € au 1er janvier 2025). 2. Aspects financiers :
 
@@ -1935,7 +1893,6 @@ La dépense 2025 s’est élevée à 209,6 M€ en AE et en CP, soit une sous-ex
 [^1]: [1] Arrêté du 18 décembre 2023 portant majoration de certaines rentes viagères
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -2012,7 +1969,6 @@ Cette sous-action finance la prise en charge par l’État des frais de pèlerin
 [^360]: 360 000 0 488 820 128 820 16 NB subventions 30 551
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 ##### 2. Aspects financiers :
 
@@ -2053,7 +2009,6 @@ Cette sous-action retrace le montant de la subvention d’action sociale versée
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 La sous-consommation de -2,5 M€ s’explique par une annulation partielle de la réserve de précaution à hauteur de 2,5 M€.
 
@@ -2088,7 +2043,6 @@ La subvention versée à l’ONaCVG permet le financement de divers dispositifs 
 L’ONaCVG perçoit une subvention pour charges de service public (SCSP) pour couvrir les charges de masse salariale et de fonctionnement courant de sa direction générale, de l’ensemble de ses services départementaux, de ses services des collectivités d’outre-mer et du Maghreb, de ses hauts lieux de la mémoire nationale et de ses secteurs d’entretien et de rénovation des sépultures de guerre et des hauts lieux de la mémoire nationale et depuis 2023, le fonctionnement des maisons ATHOS. L’ONaCVG bénéficie par ailleurs cette année d’une subvention pour charges d’investissement (SCI) destinée au financement des mises aux normes d’espaces de travail et de dépenses informatiques, notamment par le déploiement d’une seconde plateforme serveur.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t186 pages=57 -->
 - **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
@@ -2124,7 +2078,6 @@ La valeur du point PMI au 1er janvier 2025 est portée à 16,07 € (arrêté du
 La sous-action 38 recouvre les dépenses relatives au financement de l’allocation de reconnaissance du combattant. Ces crédits sont reversés au programme 743 du CAS « Pensions », qui assure le règlement des pensions par l’intermédiaire des centres régionaux des pensions et de la trésorerie générale pour l’étranger.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2. Aspects financiers :
 
@@ -2169,7 +2122,6 @@ L’écart entre les dépenses exécutées par le programme 169 (497,1 M€) et 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 (1) Les crédits consommés correspondent à la dépense enregistrée sur le programme 743 du CAS « Pensions ».
 
@@ -2211,7 +2163,6 @@ L’écart entre les dépenses exécutées par le programme 169 (497,1 M€) et 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t157 pages=60 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2246,7 +2197,6 @@ Les crédits retracés à l’action 7 financent les aides versées au bénéfic
 - le dispositif de réparation, institué par la loi n° 2022-229 du 23 février 2022 portant reconnaissance de la Nation envers les harkis et les autres personnes rapatriées d’Algérie anciennement de statut civil de droit local et réparation des préjudices subis par ceux-ci et leurs familles du fait de l’indignité de leurs conditions d’accueil et de vie dans certaines structures sur le territoire français.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t186 pages=61 -->
 - **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
@@ -2278,7 +2228,6 @@ La surexécution du dispositif droit à réparation de +6,8 M€, soit une conso
 Allocation de reconnaissance et allocation viagère : La surexécution des dispositifs d’allocation de reconnaissance de +0,8 M€, soit une consommation 32 M€ en AE et CP, et d’allocation viagère de +4,1 M€, soit une consommation de 25,8 M€ en AE et CP s’explique par les évolutions législatives issues de l’article 218 de la loi n° 2023-1322 du 29 décembre 2023.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### SYNTHESE ACTION 07
 
@@ -2326,7 +2275,6 @@ Allocation de reconnaissance et allocation viagère : La surexécution des dispo
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 ##### PRINCIPALES MESURES DE L’ANNEE
 
@@ -2362,7 +2310,6 @@ La DSNJ assure, par ailleurs, la coordination des dispositifs en faveur de la je
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t113 pages=64 -->
 | Niveau | Description | CP › LFI | CP › Prévision FDC/ADP du PAP | CP › Consommation | CP › Écart Consommation / Prévisions |
@@ -2402,7 +2349,6 @@ Le service militaire volontaire (SMV), service à compétence nationale rattach�
 Des cadres d’active et de réserve issus des 3 armées et du Commissariat des armées encadrent les volontaires. Ils sont appuyés par les différents directions et services du ministères (SSA, DCND, CICOS, SCA…) et par du personnel extérieur au ministère (professeurs de l’éducation nationale détachés au sein du SMV notamment). Cinq centres localisés dans six régions différentes les accueillent : le 1er régiment du SMV (RSMV) déployé à Montigny-lès-Metz avec une antenne à Châlons-en-Champagne, le 2e RSMV à Brétigny-sur-Orge, le 3e RSMV à La Rochelle, le centre
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 SMV (CSMV) de Brest (marine nationale) et le CSMV d’Ambérieu-en Bugey avec une antenne créée en 2021 à Marseille (armée de l’air et de l’espace).
 
@@ -2442,7 +2388,6 @@ Ce fonds de concours concerne les subventions versées par les régions Nouvelle
 - de la région Nouvelle-Aquitaine (NA) : 0,2 M€ au titre du solde de la convention 2023 et 0,33 M€ au titre du 1er acompte de la convention 2025. Outre ces subventions en provenance des régions, ce FDC a été alimenté par des versements correspondant à la taxe d’apprentissage (8 k€).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### Exécution des conventions FSE+
 
@@ -2487,7 +2432,6 @@ La sous-consommation des crédits à hauteur de -0,3 M€ en AE et de -0,5 M€ 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 La sous-consommation des crédits en 2025 (-0,7 M€ en AE et – 0,8 M€ en CP) s’explique notamment par la baisse des dépenses d’alimentation.
 
@@ -2538,7 +2482,6 @@ La sous-consommation des crédits en 2025 (-0,7 M€ en AE et – 0,8 M€ en CP
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t197 pages=68 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2578,7 +2521,6 @@ L’année 2025 a été marquée par la fin des célébrations du 80e anniversai
 Le budget des subventions et transferts permet d’apporter un soutien à des acteurs publics ou privés (établissements publics, collectivités territoriales, associations, fondations, etc.) pour la réalisation de projets mémoriels d’intérêt national de diverses natures : manifestations commémoratives et éducatives, projets pédagogiques d’enseignement de défense, expositions ainsi que l’entretien, la restauration et la valorisation des sépultures de guerre et des lieux de mémoire propriétés du ministère, l’accompagnement de projets sur les lieux de mémoire liés aux conflits contemporains et des actions de promotion du tourisme de mémoire.
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t186 pages=69 -->
 - **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
@@ -2612,7 +2554,6 @@ Les crédits alloués à cette OB (10,5 M€ en AE et CP) ont permis :
 - Le versement de 1 M€ pour soutenir les actions des institutions mémorielles de la Shoah. La sous-consommation de -0,9 M€ en AE et en CP s’explique par un transfert en gestion au profit du groupement d’intérêt public « musée – mémorial du terrorisme » imputé sur la sous-action 32 « subventions aux associations » de l’action 3 « reconnaissance envers le monde combattant » et par un redéploiement de crédits destinés au financement du décret de virement n° 2025-1157 du 3 décembre 2025 au profit du programme 212 « soutien de la politique de la défense ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OPERATION STRATEGIQUE : SEPULTURES DE GUERRE ET LIEUX DE MEMOIRE
 
@@ -2646,7 +2587,6 @@ En 2025, les crédits de l’OB ont permis de soutenir l’entretien et la réno
 - une sous-consommation de 0,2 M€ sur les opérations de tourisme de mémoire liée au report de l’étude sur le tourisme de mémoire à réaliser avec la direction générale des entreprises, de l’enquête de fréquentation des lieux de mémoire et des Rencontres du tourisme de mémoire à 2026.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 OB Subventions et transferts : Les crédits de l’OB correspondent aux subventions versées à l’ONaCVG pour la rénovation des 10 hauts lieux de la mémoire nationale (HLMN), des 290 nécropoles nationales et des 2 170 carrés militaires, propriétés du ministère des armées et des anciens combattants. La sous-consommation de -4,1 M€ en AE et en CP résulte d’un réajustement de la programmation sur les travaux de restauration des HLMN et des sépultures de guerre afin de couvrir le déficit constaté en gestion sur les dispositifs d’allocation de reconnaissance et d’allocation viagère de l’action 7 « Actions en faveur des rapatriés ».
 
@@ -2681,7 +2621,6 @@ Le financement alloué aux projets partenariats territoires (PPT), d’un montan
 La subvention pour charge de service public a été versé à l’Ordre de la Libération-Conseil national des communes « Compagnon de la libération » conformément au montant de la LFI 2025.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t164 pages=72 -->
 - **Titre** : SYNTHESE ACTION 09
@@ -2720,7 +2659,6 @@ La subvention pour charge de service public a été versé à l’Ordre de la Li
 En 2025 a été perçu le montant de l’indemnité annuelle due par le Gouvernement belge aux autorités françaises pour l’entretien des tombes militaires belges en France, qui s’élève à 73 000 €. Suite à une erreur technique, la dépense a été exécutée sur crédits généraux.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2768,7 +2706,6 @@ En 2025 a été perçu le montant de l’indemnité annuelle due par le Gouverne
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette SCI a fait l’objet d’une dotation supplémentaire de 1 M€ en cours de gestion en CP, pour le financement de l’opération d’infrastructure « Aura ». Cette opération vise à remplacer progressivement les fenêtres dégradées de l’INI de manière à améliorer la sobriété énergétique de ses infrastructures.
 
@@ -2810,7 +2747,6 @@ ONAC : l’écart de 3,5 M€ entre la prévision en LFI et l’exécution s’e
 L’ONaC-VG reste en deçà de son plafond d’emplois autorisés (805 ETPT dont 779 sous plafond) en raison d’un faible niveau de trésorerie globalisée qui a nécessité un strict contrôle et un décalage des recrutements qui se concrétise par une vacance frictionnelle. Ainsi les effectifs sous plafond ressortent à 745,59 ETPT.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t136 pages=75 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -2831,7 +2767,6 @@ L’ONaC-VG reste en deçà de son plafond d’emplois autorisés (805 ETPT dont
 Le schéma d’emplois des opérateurs du P169 est exécuté à -3 ETP porté intégralement par l’INI, pour une cible de schéma d’emplois fixée à 0 ETP, en raison des difficultés persistantes de recrutement de l’INI sur la filière médicale.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2867,7 +2802,6 @@ L’année 2025 constitue la 4e du contrat d’objectifs et de performance (COP 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 Pour 2025, le montant de la subvention pour charge de service public (SCSP) de l’INI programmé en LFI s’élevait à 14,4 M€ en AE et en CP, sans évolution par rapport au montant programmé en 2024. Dans le cadre de son plan de retour à l’équilibre, l’INI a mis en œuvre des actions visant à favoriser la maîtrise de ses dépenses (neutralisation des coûts des facteurs). La subvention pour charges de service public (SCSP) d’un montant de 14,44 M€ a été versée intégralement, à la suite de la levée de la réserve de précaution. En 2025, la subvention pour charge d’investissement (SCI) de l’établissement inscrite en LFI, s’élevait à 7,2 M€ en AE et 11,3 M€ en CP.
 
@@ -2904,7 +2838,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t141 pages=78 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2953,7 +2886,6 @@ La trésorerie de l’INI est en progression par rapport aux prévisions du BI d
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 <!-- tableau id=p079-t130 pages=79 -->
 - **Unité** : (en milliers d'euros)
@@ -3019,7 +2951,6 @@ La trésorerie de l’INI est en progression par rapport aux prévisions du BI d
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t210 pages=80 -->
 - **Unité** : (en milliers d'euros)
@@ -3059,7 +2990,6 @@ La trésorerie de l’INI est en progression par rapport aux prévisions du BI d
 - Les lourds travaux d’infrastructure entrepris par l’Institution : L’Institution nationale des invalides, afin de répondre aux normes modernes en matière d’accueil des patients, a entrepris d’importants travaux d’infrastructure. Ces travaux qui vont s’échelonner, a priori, jusqu’en 2030, restreignent l’offre de lits disponibles. Cette baisse de capacité implique un moindre besoin de personnels soignants.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 - Les difficultés de recrutement de personnels soignants, essentiellement infirmiers :
 
@@ -3103,7 +3033,6 @@ Concernant l’action sociale, l’ONaCVG a poursuivi l’accompagnement des pup
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -3114,7 +3043,6 @@ Les allocations reconnaissance et viagère, qui ne s’étaient pas vu appliquer
 L’ONAC a également perçu un transfert de 67,7 M€ du P158 pour le financement des indemnisations aux victimes de la barbarie nazie pendant la Seconde Guerre mondiale.
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3160,7 +3088,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p084-t151 pages=84 -->
 - **Titre** : TRESORERIE
@@ -3220,7 +3147,6 @@ Le montant de la trésorerie globalisée inclut des opérations pour compte de t
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t151 pages=85 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -3288,7 +3214,6 @@ Le montant de la trésorerie globalisée inclut des opérations pour compte de t
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 Les besoins (dépenses) et les financements (ressources) des opérations au nom et pour le compte de tiers ainsi que les encaissements/décaissements non budgétaires se sont élevés à, respectivement, 80,2 M€ pour les besoins et 80,2 M€ pour les financements en exécuté 2025.
 
@@ -3316,7 +3241,6 @@ Les opérations au nom et pour le compte de tiers de l’Office sont constituée
 Ainsi les effectifs sous plafond ressortent à 745,59 ETPT.
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 #### OPÉRATEUR Conseil national des communes « Compagnon de la Libération »
 
@@ -3343,7 +3267,6 @@ L’exécution des dépenses d’investissement atteint 397 994 €. Elle repré
 La subvention pour charges de service public (SCSP) a fait l’objet d’une réserve de précaution qui a été intégralement levée en fin de gestion.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3389,7 +3312,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t151 pages=89 -->
 - **Titre** : TRESORERIE
@@ -3443,7 +3365,6 @@ Le niveau final de la trésorerie de l’Ordre de la Libération-Conseil nationa
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t151 pages=90 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -3499,7 +3420,6 @@ Le niveau final de la trésorerie de l’Ordre de la Libération-Conseil nationa
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t151 pages=91 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -3525,7 +3445,6 @@ Le schéma d’emplois de l’OL est conforme à sa cible (0 ETP).
 # PROGRAMME 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3552,7 +3471,6 @@ Aux termes des décrets mis en œuvre au sein du programme, les décisions accor
 ##### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3594,7 +3512,6 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 - délai moyen exprimé en mois entre la date de réception des décisions d’indemnisation par l’ONAC-VG et la date de versement des indemnités.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3605,7 +3522,6 @@ Le délai global intègre notamment les temps nécessaires à la transmission de
 Dans ce contexte, le maintien d’une cible fixée à 4,5 mois apparaît cohérent avec les performances constatées et traduit un objectif réaliste de stabilisation du délai moyen de paiement, compatible avec les contraintes opérationnelles identifiées
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3654,7 +3570,6 @@ Dans ce contexte, le maintien d’une cible fixée à 4,5 mois apparaît cohére
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -3716,7 +3631,6 @@ Dans ce contexte, le maintien d’une cible fixée à 4,5 mois apparaît cohére
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -3738,7 +3652,6 @@ Dans ce contexte, le maintien d’une cible fixée à 4,5 mois apparaît cohére
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -3775,7 +3688,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 ## Justification au premier euro
 
@@ -3818,7 +3730,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 La maquette budgétaire du programme 158 est restée inchangée en 2025. L’action 01 « Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation » regroupe les crédits relatifs à deux dispositifs, retracés au sein de deux sous-actions :
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 - Sous-action 1 : dispositif institué par le décret n° 2024-11 du 5 janvier 2024 relatif à l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’Occupation ;
 
@@ -3852,7 +3763,6 @@ Réserve de précaution : Outre la réserve de précaution initiale, calculée s
 Le programme 158 n’a fait l’objet d’aucune mesure de fongibilité asymétrique en 2025.
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -3896,7 +3806,6 @@ Le plafond d’emplois de la CIVS est de 16 ETPT pour 2025, en baisse de 1 ETPT 
 Le schéma d’emplois, initialement nul en PLF 2025, a été fixé à -1 ETP en LFI 2025 à la suite d’une mesure de freinage. Cette cible a donc été respectée. L’écart de -0,2 ETP s’explique par le départ d’un agent employé à temps partiel (-0,8 ETP).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -3941,7 +3850,6 @@ L’ensemble des emplois du programme 158 est porté par la sous-action 01-01 et
 Le programme n’a rémunéré aucun apprenti en 2025.
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 <!-- tableau id=p105-t151 pages=105 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3997,7 +3905,6 @@ Aucune allocation pour retour à l’emploi n’a été versée par le programme
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 (en millions d'euros)
 
@@ -4041,7 +3948,6 @@ Aucune mesure catégorielle n’a été mise en œuvre en 2025 sur le programme 
 L’action sociale du programme 158 (hors titre 2) est prise en charge par l’action 10 « Soutien » du programme 129 « Coordination du travail gouvernemental ». Ces dépenses sont documentées à ce titre dans le rapport annuel de performance de ce programme.
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 ### Dépenses pluriannuelles
 
@@ -4077,12 +3983,10 @@ L’action sociale du programme 158 (hors titre 2) est prise en charge par l’a
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 L’ensemble des restes à payer au 31 décembre 2025, correspondant exclusivement à des dépenses de fonctionnement de la CIVS, devrait être réglé en 2026.
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 ### Justification par action
 
@@ -4133,7 +4037,6 @@ L’instruction des dossiers est assurée par la Commission pour la restitution 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -4160,7 +4063,6 @@ Ces dépenses correspondent aux charges de fonctionnement courant de la Commissi
 Hors dépenses immobilières (99 249 €) et dépenses informatiques (49 087 €) refacturées par la direction des services administratifs et financiers (DSAF) du Premier ministre, elles relèvent principalement des dépenses « métier » de la Commission (176 876 €), comprenant notamment les prestations de recherches en archives, les traductions, la documentation et les frais de déplacement.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4193,7 +4095,6 @@ Ces dépenses correspondent aux frais de gestion versés à l’ONaC-VG au titre
 La convention-cadre signée en 2023 avec l’Office national des anciens combattants et victimes de guerre (ONaC-VG) prévoit le versement, pour une année donnée, des montants correspondant aux charges supportées au titre du même exercice. Les arrérages versés à l’ONaC-VG en 2025 couvrent ainsi les douze mois de l’année 2025.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 Entre le lancement de la campagne d’indemnisation en 2000 et le 31 décembre 2024, le département Reconnaissance et réparation de l’ONaC-VG, service instructeur, a enregistré 17 909 demandes. À la même date, le Premier ministre avait accordé la mesure de réparation à 13 663 bénéficiaires et rejeté 658 demandes. Au cours de l’année 2025, aucune nouvelle décision d’octroi n’a été prise par le Premier ministre. Au 31 décembre 2025, le nombre total de demandes reçues par le service instructeur s’établit à 17 909, ce chiffre incluant désormais les 426 dossiers classés sans suite, intégrés au total des demandes enregistrées par l’ONaC-VG à Caen. Sur les 13 663 décisions d’indemnisation prises par le Premier ministre, 6 673 bénéficiaires ont demandé à recevoir la mesure de réparation prévue sous la forme d’un capital (49 %) et 6 990 sous la forme d’une rente mensuelle (51 %).
 
@@ -4227,7 +4128,6 @@ L’instruction des dossiers d’indemnisation des victimes d’actes de barbari
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 ##### DEPENSES DE FONCTIONNEMENT
 
@@ -4246,7 +4146,6 @@ Le nombre de crédirentiers recensés à l’issue de la campagne de certificati
 Conformément aux décrets n° 2009-1003 et n° 2009-1005 du 24 août 2009 modifiant respectivement les décrets n° 2004-751 et n° 2000-657, le montant des rentes viagères est revalorisé annuellement de 2,5 % depuis le 1er janvier 2010. L’arrérage mensuel est ainsi passé de 678,94 € en 2024 à 695,91 € en 2025. La consommation constatée en 2025 (42,8 M€) est inférieure de 3,7 M€ en AE et en CP à la dotation votée en loi de finances initiale. Cet écart s’explique par une prévision établie au premier semestre 2024, avant la disponibilité des résultats des campagnes de certification de vie, ainsi que par le recours à des tables de mortalité statistiques dont la fiabilité demande à être améliorée.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

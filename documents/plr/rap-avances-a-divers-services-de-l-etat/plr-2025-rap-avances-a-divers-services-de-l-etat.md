@@ -153,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts et avances à divers services de l'État ou organismes gérant des services publics
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -188,7 +187,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -225,7 +223,6 @@ L’indicateur donne le nombre de prêts et d’avances ayant donné lieu à :
 Enfin, les avances sont accordées à titre principal pour couvrir des besoins de trésorerie de courte durée, inférieure à un an, ou, pour des besoins d’investissement d’organismes divers d’administration centrale ne pouvant s’endetter à plus d’un an, pour une durée de deux ans renouvelable une fois. Les créances d’une durée supérieure à quatre ans sont des « prêts » au sens de la norme n° 7 du recueil des normes comptables de l’État. Les prêts et avances ne sont accordés qu’en contrepartie de l’existence d’une ressource certaine qui assurera leur remboursement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -270,7 +267,6 @@ Les résultats sont conformes aux prévisions du PAP 2025. Le décret pris en Co
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 Commentaires techniques (a) Pour le programme 824 : les prêts et les avances successivement accordés au BACEA ne constituent pas un renouvellement mais servent à financer de nouveaux projets.
 
@@ -295,7 +291,6 @@ Les prêts et avances constituent un relais financier provisoire pour les béné
 - La cible des avances ayant donné lieu au cours de l’année 2025 à une constatation de perte probable, fixée à zéro, a été atteinte.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et recettes
 
@@ -349,7 +344,6 @@ Le solde de la mission « Prêts et avances à divers services de l’État ou o
 Pour le programme 821, les mouvements intervenus sont neutres sur le solde du compte.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 Pour le programme 823, la consommation de crédits de paiement a été inférieure de 200,9 M€ au montant prévu en LFI alors que les recettes ont été inférieures de 251,3 M€. Il en résulte une différence de solde de -50,4 M€, expliquée par :
 
@@ -384,7 +378,6 @@ Pour le programme 824, la consommation de crédits de paiement a été inférieu
 - En dépenses, la loi de finances initiale a ouvert 73,2 M€ de crédits sur ce programme en 2025. Compte tenu d’une meilleure reprise du trafic aérien que celle prévue lors de la préparation du PLF 2025, le BACEA n’a finalement consommé aucun crédit, soit un écart positif de 73,2 M€ ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - En recettes, un remboursement de 365,5 M€ a été inscrit au titre des prêts et avances accordés au BACEA qui correspondent au remboursement d’une partie des prêts octroyés entre 2013 et 2023 (en général d’une maturité de 10 ans) et au remboursement de la première échéance de remboursement du prêt accordé en 2024. Le montant total de recettes en exécution en 2025 s’élève à 393,6 M€, soit un écart de 28,2 M€ par rapport à la prévision de LFI qui résulte :
 
@@ -413,7 +406,6 @@ Le programme 828, qui n’avait pas prévu de recettes en LFI, a encaissé 74,4 
 [^1]: [1] Décision du 3 décembre 2024 de rééchelonnement de 13 prêts accordés à 5 aéroports en 2020, 2021 et 2022.
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 <!-- tableau id=p015-t166 pages=15 -->
 - **Titre** : Tableau récapitulatif des principales caractéristiques (durée, taux, profil d’amortissement) des prêts et avances accordés durant l’année 2025.
@@ -431,7 +423,6 @@ Le programme 828, qui n’avait pas prévu de recettes en LFI, a encaissé 74,4 
 Aucun prêt ni aucune avance accordé en 2025 n’a fait l’objet d’un décret en Conseil d’État pour déroger à la règle de neutralité budgétaire des opérations pour l’État.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -459,7 +450,6 @@ Pour 2025, les crédits ouverts au programme 821 par la LFI s’élevaient à 10
 Ligne n° 03 : Sur le programme 823, le remboursement des avances dont bénéficient la chambre de commerce et d’industrie de Guyane (0,35 M€), le Gouvernement de Nouvelle-Calédonie (186,6 M€), FranceAgriMer au titre de la gestion du Fonds européen pour les affaires maritimes et la pêche (FEAMP) (5 M€) et la Cité de la Musique (3,9 M€) sont conformes aux prévisions.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 Les écarts entre la prévision et l’exécution sont au nombre de cinq, pour un écart total de -251,3 M€ (détaillé ci-dessus dans l’analyse des écarts entre le solde prévu et le soldé réalisé) : -0,3 M€ sur l’avance AEFE ; -1 M€ sur l’enveloppe FranceAgrimer destinée au préfinancement du FSE+ ; -100 M€ sur la réserve d’urgence ; -100 M€ sur l’enveloppe réservée aux besoins de trésorerie de FranceAgrimer ; -50 M€ sur l’avance FSN.
 
@@ -490,7 +480,6 @@ Sur le programme 826, des avances d’un montant total 699,6 M€ ont été octr
 Les conventions d’avance de 2020 et 2021 prévoient un remboursement du capital entre 2024 et 2030, et une date limite de remboursement fixée au 15 septembre 2030. La recette attendue en 2025 était de 78,1 M€, alors que le montant des recettes en exécution s’élève à 70,5 M€, soit une différence de -7,6 M€ expliquée par des difficultés de trésorerie liées essentiellement à un trafic aérien qui n’est pas revenu à son niveau de 2019 pour certains aéroports (écart détaillé ci-dessus dans l’analyse des écarts entre le solde prévu et le soldé réalisé).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p018-t167 pages=18 -->
 - **Titre** : Le tableau ci-dessous présente l’amortissement du capital sur le P826 jusqu’en 2037 :
@@ -542,12 +531,10 @@ Sur le programme 827, il n’y a pas d’écart à la prévision de LFI. Le remb
 [^2]: [2] Décision du 3 décembre 2024 de rééchelonnement de 13 prêts accordés à 5 aéroports en 2020, 2021 et 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 Ligne n° 08 : Sur le programme 828, 74,7 M€ ont été encaissés au titre du remboursement des prêts destinés à soutenir les autorités organisatrices de la mobilité (AOM) à la suite des conséquences de l’épidémie de Covid-19.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -606,10 +593,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -645,7 +630,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -691,7 +675,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 821 : Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -708,7 +691,6 @@ Les avances de ce programme s’inscrivent dans le cadre particulier du mode de 
 Conformément aux règles financières applicables en matière de prêts et d’avances, fixées par l’article 24 de la loi organique relative aux lois de finances (LOLF), l’opération de préfinancement des aides agricoles communautaires par des avances du Trésor est neutre financièrement pour l’État.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ## Présentation des crédits
 
@@ -757,7 +739,6 @@ Conformément aux règles financières applicables en matière de prêts et d’
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p028-t113 pages=28 -->
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
@@ -793,7 +774,6 @@ Conformément aux règles financières applicables en matière de prêts et d’
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -815,7 +795,6 @@ Conformément aux règles financières applicables en matière de prêts et d’
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -848,7 +827,6 @@ Conformément aux règles financières applicables en matière de prêts et d’
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ### Dépenses pluriannuelles
 
@@ -884,12 +862,10 @@ Conformément aux règles financières applicables en matière de prêts et d’
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ### Justification par action
 
@@ -919,7 +895,6 @@ Le montant effectivement consommé d’autorisations d’engagement et crédits 
 # PROGRAMME 823 : Avances à des organismes distincts de l'État et gérant des services publics
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -942,7 +917,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 1 Le recueil définit les prêts comme les fonds versés à des tiers pour une durée supérieure à 4 ans.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ## Présentation des crédits
 
@@ -987,7 +961,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p038-t113 pages=38 -->
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
@@ -1022,7 +995,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ## Justification au premier euro
 
@@ -1055,7 +1027,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1091,12 +1062,10 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1132,7 +1101,6 @@ La consommation des crédits de paiement est répartie en deux enveloppes :
 # PROGRAMME 824 : Prêts et avances à des services de l'État
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1151,7 +1119,6 @@ De 2015 à 2019, le BACEA a suivi une trajectoire de désendettement, qui s’es
 Compte tenu de la bonne situation de trésorerie du BACEA en 2025, alors que le montant de crédits ouverts en 2025 avait été fixé à 73 M€, aucun crédit n’a été consommé en 2025, portant son endettement à 1 627 M€ à fin 2025, contre 2020 M€ en 2024.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ## Présentation des crédits
 
@@ -1198,7 +1165,6 @@ Compte tenu de la bonne situation de trésorerie du BACEA en 2025, alors que le 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p046-t113 pages=46 -->
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
@@ -1234,7 +1200,6 @@ Compte tenu de la bonne situation de trésorerie du BACEA en 2025, alors que le 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -1265,7 +1230,6 @@ Compte tenu de la bonne situation de trésorerie du BACEA en 2025, alors que le 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1302,7 +1266,6 @@ Compte tenu de la bonne situation de trésorerie du BACEA en 2025, alors que le 
 Compte tenu de la situation favorable de la trésorerie du BACEA au cours de l’année 2025, le besoin de trésorerie a été abaissé. En conséquence, un montant 63,2 M€ a été annulé par décret d’annulation puis un montant de 10 M€ annulé en loi de finances de fin de gestion pour 2025, soit un montant d’annulations de 73,2 M€, équivalent à la totalité des crédits ouverts en LFI.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ### Dépenses pluriannuelles
 
@@ -1338,12 +1301,10 @@ Compte tenu de la situation favorable de la trésorerie du BACEA au cours de l�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les prêts et avances étant octroyés annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ### Justification par action
 
@@ -1373,7 +1334,6 @@ En l’absence de besoin de trésorerie du BACEA, le montant d’autorisations d
 # PROGRAMME 825 : Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1388,7 +1348,6 @@ L’objet du programme 825 est de permettre à l’État d’octroyer des avance
 La loi de finances rectificative (LFR) pour 2011 a instauré un mécanisme de solidarité nationale destiné à faciliter les démarches des victimes du Benfluorex. Ainsi, à titre dérogatoire, l’ONIAM bénéficie d’avances alors que la ressource permettant son remboursement n’a pas de caractère certain, le remboursement dépendant de décisions de justice. Il s’agit d’une exception aux règles d’emploi des avances, en raison du principe de solidarité nationale. C’est la raison pour laquelle les avances accordées à l’ONIAM sont retracées dans un programme budgétaire dédié. En outre, comme le permet l’article 24 de la loi organique relative aux lois de finances, le décret n° 2013-909 du 10 octobre 2013 exonère d’intérêts les avances de l’État à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ## Présentation des crédits
 
@@ -1434,7 +1393,6 @@ La loi de finances rectificative (LFR) pour 2011 a instauré un mécanisme de so
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p056-t164 pages=56 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1461,7 +1419,6 @@ La loi de finances rectificative (LFR) pour 2011 a instauré un mécanisme de so
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 ## Justification au premier euro
 
@@ -1499,7 +1456,6 @@ La loi de finances rectificative (LFR) pour 2011 a instauré un mécanisme de so
 En l’absence de besoin de financement de l’ONIAM, le montant d’autorisations d’engagement effectivement consommées en 2025 est nul.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1535,12 +1491,10 @@ En l’absence de besoin de financement de l’ONIAM, le montant d’autorisatio
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1571,7 +1525,6 @@ L’enveloppe de crédits ouverte par la LFI pour 2025 s’élevait à 15 M€. 
 # PROGRAMME 826 : Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1594,12 +1547,10 @@ Les conditions de recours à une avance ou un prêt du Trésor étaient justifi�
 Compte tenu de la reprise prévisionnelle du trafic, les premières échéances de remboursement étaient prévues à partir de 2024 pour les prêts accordés en 2020 et 2021 et le remboursement intégral courrait initialement jusqu’en 2032 pour les prêts accordés en 2022. Les remboursements ont débuté en 2024. Néanmoins, en raison de difficultés financières de certains aéroports dont le trafic n’est pas revenu au niveau de 2019, cinq exploitants d’aéroport ont bénéficié d’un rééchelonnement des prêts1, fixant la date limite de remboursement à 2035 pour les prêts accordés respectivement en 2020, 2021 et à 2037 pour les prêts accordés en 2022. Ces modalités ont permis ainsi d’alléger les contraintes financières des exploitants d’aéroport et de limiter la hausse des tarifs de la taxe d’aéroport.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 1 Décision du 3 décembre 2024 de rééchelonnement de 13 prêts accordés à 5 aéroports en 2020, 2021 et 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1634,7 +1585,6 @@ Compte tenu de la reprise prévisionnelle du trafic, les premières échéances 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1672,7 +1622,6 @@ Compte tenu de la reprise prévisionnelle du trafic, les premières échéances 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1705,7 +1654,6 @@ Compte tenu de la reprise prévisionnelle du trafic, les premières échéances 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -1741,7 +1689,6 @@ Compte tenu de la reprise prévisionnelle du trafic, les premières échéances 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1761,7 +1708,6 @@ Les prêts accordés aux exploitants d’aéroports touchés par la crise de Cov
 # PROGRAMME 827 : Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1782,14 +1728,12 @@ Les conditions de recours à une avance ou à un prêt du Trésor tiennent :
 i) au caractère certain de la ressource financière permettant le remboursement de l’avance ou du prêt, qu’il s’agisse de son montant ou de la possibilité juridique et technique de la mobiliser. Cette condition est essentielle pour la qualité de la gestion de trésorerie de l’État et la transparence budgétaire vis-à-vis du Parlement. Elle évite que l’octroi d’une avance ou d’un prêt du Trésor ne se transforme de fait en subvention de l’État. Les ressources identifiées pour le remboursement des prêts du programme 827 sont les recettes tarifaires et le versement mobilité ; ii) à la neutralité financière de l’avance ou du prêt pour l’État, cette neutralité étant assurée par la facturation d’un taux d’intérêt au moins égal à celui du titre de dette de l’État de même échéance, conformément à l’article 24 de la LOLF qui prévoit que les prêts et avances « sont assortis d’un taux d’intérêt qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche ». Cet article précise toutefois qu’il peut être dérogé à ce principe de neutralité budgétaire par décret en Conseil d’État. Le choix d’un taux d’intérêt nul est inscrit dans le protocole du 8 septembre 2020 liant l’État et IDFM.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 Lors de l’octroi de l’avance de l’exercice 2021, le taux de l’OAT à 15 ans était supérieur à 0 % : en conséquence, un décret pris en Conseil d’État autorise pour cette avance un taux d’intérêt inférieur à celui des obligations ou bons du Trésor de même échéance.
 
 Les remboursements effectués par IDFM sont retracés dans la partie Mission du rapport annuel de performances établi pour l’ensemble du compte de concours financiers « Prêts et avances à divers services de l’État ou organismes gérant des services publics ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1824,7 +1768,6 @@ Les remboursements effectués par IDFM sont retracés dans la partie Mission du 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1862,7 +1805,6 @@ Les remboursements effectués par IDFM sont retracés dans la partie Mission du 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1895,7 +1837,6 @@ Les remboursements effectués par IDFM sont retracés dans la partie Mission du 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 ### Dépenses pluriannuelles
 
@@ -1931,7 +1872,6 @@ Les remboursements effectués par IDFM sont retracés dans la partie Mission du 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1951,7 +1891,6 @@ Les avances accordées à Île-de-France Mobilités, 1 175 M€ en 2020 ouverts 
 # PROGRAMME 828 : Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1980,7 +1919,6 @@ Désormais, 82 AOM sur 86 ont débuté leur remboursement, dont 11 ont rembours�
 ##### INDICATEUR 1.2 : Taux de remboursement des crédits par les AOM bénéficiaires au 31/12/2021, 31/12/2022 et suivant jusqu'à la date limite de remboursement du 31/12/2030
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 79 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2023,7 +1961,6 @@ La totalité des dépenses de ce programme temporaire ayant fait l’objet d’u
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Commentaires techniques
 
@@ -2048,7 +1985,6 @@ La cible fixée pour 2025 avait été établie à partir des échéanciers de re
 Cet écart s’explique principalement par l’évolution du périmètre des remboursements depuis l’élaboration du PAP 2025. En effet, près d’une trentaine d’AOM supplémentaires ont, depuis lors, conclu des avenants aux conventions initiales et engagé le remboursement de l’avance qui leur avait été consentie en 2021.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
 ## Présentation des crédits
 
@@ -2083,7 +2019,6 @@ Cet écart s’explique principalement par l’évolution du périmètre des rem
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2121,7 +2056,6 @@ Cet écart s’explique principalement par l’évolution du périmètre des rem
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 83 -->
 
 ## Justification au premier euro
 
@@ -2154,7 +2088,6 @@ Cet écart s’explique principalement par l’évolution du périmètre des rem
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -2190,7 +2123,6 @@ Cet écart s’explique principalement par l’évolution du périmètre des rem
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 85 -->
 
 ### Justification par action
 
@@ -2210,7 +2142,6 @@ Les dépenses de ce programme temporaire ayant fait l’objet d’un versement a
 # PROGRAMME 830 : Prêts à FranceAgriMer au titre des préfinancements de fonds européens
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2233,7 +2164,6 @@ Les conditions de recours à un prêt du Trésor tiennent :
 - à la neutralité financière du prêt pour l’État ; cette neutralité étant assurée par la facturation d’un taux d’intérêt au moins égal à celui du titre de dette de l’État de même échéance, conformément à l’article 24 de la LOLF qui prévoit que les prêts et avances « sont assortis d’un taux d’intérêt qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche ».
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 89 -->
 
 ## Présentation des crédits
 
@@ -2281,7 +2211,6 @@ Les conditions de recours à un prêt du Trésor tiennent :
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p090-t136 pages=90 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -2320,7 +2249,6 @@ Les conditions de recours à un prêt du Trésor tiennent :
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 91 -->
 
 <!-- tableau id=p091-t136 pages=91 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2331,7 +2259,6 @@ Les conditions de recours à un prêt du Trésor tiennent :
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2365,7 +2292,6 @@ Les conditions de recours à un prêt du Trésor tiennent :
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 93 -->
 
 ### Dépenses pluriannuelles
 
@@ -2401,7 +2327,6 @@ Les conditions de recours à un prêt du Trésor tiennent :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 

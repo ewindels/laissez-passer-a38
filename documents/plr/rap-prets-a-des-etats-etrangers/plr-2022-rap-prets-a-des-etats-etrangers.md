@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -125,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts à des États étrangers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -166,7 +164,6 @@ La quatrième section est :
 Nature des crédits inscrits : les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Prêts à des États étrangers Mission 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -209,7 +206,6 @@ L’écart entre le solde prévu et le solde réalisé provient du niveau de dé
 L’écart entre le solde prévu et le solde réalisé provient, à niveau de recettes encaissées proche de la prévision initiale, du faible montant de dépenses réalisées : la principale opération prévue initialement pour le refinancement découlant du traitement de la dette du Zimbabwe n’a pas pu intervenir, le Gouvernement n’ayant pas mené les réformes nécessaires à l’avancée des négociations avec les créanciers du Club de Paris.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission Équilibre du compte et recettes PLR 2022 -->
 
 ##### Justification de l’écart entre le solde prévu et le solde réalisé au titre de la section n° 3
 
@@ -220,7 +216,6 @@ L’écart entre le solde prévu et le solde réalisé provient des dépenses ex
 L’écart entre le solde prévu et le solde réalisé provient, en l’absence de dépenses sur le programme 854, de l’encaissement anticipé en 2022 des recettes dont les échéances étaient prévues en 2023, en plus des recettes initialement prévues en 2022.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Prêts à des États étrangers Mission 11 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -251,7 +246,6 @@ Les recettes sont constituées des remboursements en capital issus de restructur
 L’écart entre la prévision (70,4 M€) et l’exécution (73,4 M€) provient (i) d’une part de la première phase de l’opération de refinancement du Suriname (accord du Club de Paris de juin 2022 et accord bilatéral de novembre 2022), qui n’avait pas été anticipée dans la prévision ; (ii) d’autre part, du remboursement avec retard du Vietnam (début 2022 pour une échéance due fin 2021) ; (iii) cela, malgré le fait que le Yémen n’ait pas honoré ses engagements en raison de difficultés économiques et financières liées au conflit en cours.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission Équilibre du compte et recettes PLR 2022 -->
 
 ##### Justification de l’écart entre le montant des recettes constatées et le montant des recettes prévues au titre de la section n° 3
 
@@ -262,7 +256,6 @@ Les recettes liées au remboursement anticipé de ressources à condition spéci
 Le doublement des recettes perçues en 2022 correspond au remboursement en capital en conformité avec l’échéancier complet de remboursement fourni par la Commission européenne pour 2022 (570,24 M€) et à l’encaissement anticipé des échéances prévues pour 2023 (570,24 M€), sur la demande de la Grèce et avec l’accord de l’Eurogroupe.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Prêts à des États étrangers Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -305,7 +298,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts à des États étrangers Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -329,7 +321,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Prêts à des États étrangers Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -364,7 +355,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 851 : Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -399,7 +389,6 @@ Compte tenu de la multiplicité des secteurs d’intervention, de la grande vari
 ##### INDICATEUR 2.1 : Pourcentage de projets engagés qui répondent à un objectif climatique (atténuation et/ou adaptation au changement climatique) au sens des marqueurs de Rio (en % des engagements totaux hors projets militaires)
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Objectifs et indicateurs de performance Programme n° 851 France 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -444,7 +433,6 @@ L’indicateur rend compte de la mobilisation effective des fonds correspondant 
 Différents facteurs exogènes, indépendants de l’activité du programme (diligence de l’administration étrangère, évolution de la conjoncture économique dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.) conditionnent pour une large part la concrétisation de ces décisions, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets concernés. Le levier d’action du responsable de programme réside dans la sélection, l’instruction et le suivi des projets.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Objectifs et indicateurs de performance PLR 2022 -->
 
 Plus de 70 % des sept protocoles de prêts signés au cours de l’année 2020 ont donné lieu à l’imputation d’un contrat avant fin 2022. Cinq protocoles ont fait l’objet d’une imputation dans le délai requis, les deux autres n’ont toujours pas été imputés en raison de l’allongement de la durée des négociations des contrats commerciaux. Cet indicateur est stable par rapport aux années précédentes : sur les huit protocoles signés en 2019, six avaient été imputés dans le délai des deux ans (avant fin 2021).
 
@@ -475,7 +463,6 @@ Ratio : numérateur : nombre d’engagements liés au climat sur l’année n-
 Cet indicateur a été introduit au PLF 2022 et sa cible a été atteinte avec 73  % du montant total des engagements octroyés répondant à un objectif climatique : atténuation et/ou adaptation au changement climatique (au sens des marqueurs de Rio).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Présentation des crédits et des dépenses fiscales Programme n° 851 France 21 -->
 
 ## Présentation des crédits
 
@@ -510,7 +497,6 @@ Cet indicateur a été introduit au PLF 2022 et sa cible a été atteinte avec 7
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -550,7 +536,6 @@ Cet indicateur a été introduit au PLF 2022 et sa cible a été atteinte avec 7
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Présentation des crédits et des dépenses fiscales Programme n° 851 France 23 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -572,7 +557,6 @@ Cet indicateur a été introduit au PLF 2022 et sa cible a été atteinte avec 7
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -611,7 +595,6 @@ Le montant inscrit au PLF a été abondé par un amendement du gouvernement de 5
 La prévision de dépenses ayant été révisée en cours d’année, 13,5 M€ d’AE ont été annulés en fin de gestion dans la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Justification au premier euro Programme n° 851 France 25 -->
 
 <!-- tableau id=p025-t164 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -645,7 +628,6 @@ La prévision de dépenses ayant été révisée en cours d’année, 13,5 M€
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p026-t172 pages=26 -->
 - **Titre** : Échéancier prévisionnel (en M€) des crédits de paiement (CP) sur les autorisations d’engagement (AE) restant à couvrir au 31 décembre 2022 :
@@ -660,7 +642,6 @@ Le volume des AE sur années antérieures non couvertes par des CP au 31 décemb
 Par ailleurs, la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volant d’AE non couvertes par des CP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Justification au premier euro Programme n° 851 France 27 -->
 
 ### Justification par action
 
@@ -696,7 +677,6 @@ La consommation de CP représente 299 M€. Les principaux décaissements ont c
 Les écarts constatés entre la prévision et l’exécution s’expliquent par le fait que la concrétisation des intentions de financement liées à des opérations dans les États étrangers dépend de multiples facteurs exogènes (calendrier et priorités politiques du pays bénéficiaire, durée de la négociation, procédures de désignation des prestataires conformément aux règles locales, déroulement du projet lui-même, changement de la situation politique du pays) qui se répercutent sur les calendriers d’engagement et/ou de tirages.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Justification au premier euro PLR 2022 -->
 
 En 2022, la part de l’encours des prêts présentant des retards de paiement dans l’ensemble de l’encours des prêts aux États étrangers est de 149,7 M€ sur environ 3 565 M€ d’encours global, soit 4,2 %. Ce ratio est en augmentation par rapport à celui de 2021 (3,23 %) et de 2020 (3,17 %).
 
@@ -717,7 +697,6 @@ Enfin, en 2022, plusieurs évaluations sur la part française ont été réalis�
 # PROGRAMME 852 : Prêts à des États étrangers pour consolidation de dettes envers la France
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -742,7 +721,6 @@ En 2022, le traitement de la dette du Suriname par les créanciers du Club de Pa
 La détérioration de l’indicateur de performance du programme, depuis quelques années, traduit la situation préoccupante en matière d’endettement de plusieurs pays ayant bénéficié de l’initiative PPTE.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Prêts à des États étrangers pour consolidation de dettes envers la France Bilan stratégique Programme n° 852 31 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -751,7 +729,6 @@ La détérioration de l’indicateur de performance du programme, depuis quelque
 ##### INDICATEUR 1.1 : Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -784,12 +761,10 @@ Mode de calcul  : La soutenabilité de la dette des pays considérés est éval
 D’un point de vue général, parmi la trentaine de pays ayant bénéficié de l’initiative PPTE, environ la moitié sont retombés en risque élevé ou en situation de surendettement. À plus long terme, cette dégradation est due à des facteurs conjoncturels, telle que la crise du Covid-19, la crise financière de 2008, à des événements climatiques et sécuritaires, ou encore à des dérapages budgétaires internes — des événements et évolutions sur lesquels notre politique de financement n’a que peu ou pas de prise. Par ailleurs, la vague d’endettement post-PPTE est principalement le fait de créanciers privés (vague de sorties des pays en développement sur les marchés financiers internationaux dans un contexte de taux très faible sur la dernière décennie) et des créanciers bilatéraux émergents non membres du Club de Paris (Chine en tête), qui n’ont pas participé à l’initiative PPTE.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Prêts à des États étrangers pour consolidation de dettes envers la France Objectifs et indicateurs de performance Programme n° 852 33 -->
 
 Dans le même temps, depuis la mise en œuvre de l’initiative PPTE, les pays du G7 (et au-delà les créanciers du Club de Paris) et les institutions financières internationales ont pris des mesures pour éviter un réendettement démesuré des pays ayant bénéficié de l’initiative PPTE — à l’image par exemple de la règle implicite dite « doctrine Lagarde ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -824,7 +799,6 @@ Dans le même temps, depuis la mise en œuvre de l’initiative PPTE, les pays d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Prêts à des États étrangers pour consolidation de dettes envers la France Présentation des crédits et des dépenses fiscales Programme n° 852 35 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -865,7 +839,6 @@ Dans le même temps, depuis la mise en œuvre de l’initiative PPTE, les pays d
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -887,7 +860,6 @@ Dans le même temps, depuis la mise en œuvre de l’initiative PPTE, les pays d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Prêts à des États étrangers pour consolidation de dettes envers la France Justification au premier euro Programme n° 852 37 -->
 
 ## Justification au premier euro
 
@@ -924,7 +896,6 @@ Dans le même temps, depuis la mise en œuvre de l’initiative PPTE, les pays d
 La prévision de dépenses ayant été révisée en cours d’année, 160,4 M€ d’AE et de CP ont été annulés en fin de gestion dans la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p038-t164 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -958,7 +929,6 @@ La prévision de dépenses ayant été révisée en cours d’année, 160,4 M�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Prêts à des États étrangers pour consolidation de dettes envers la France Justification au premier euro Programme n° 852 39 -->
 
 ### Justification par action
 
@@ -996,7 +966,6 @@ Le montant de 10,9 M€ en dépenses sur le programme 852 correspond à la prem
 # PROGRAMME 853 : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1025,7 +994,6 @@ Outre les programmes du présent compte de concours financiers, plusieurs autres
 Dans la mesure où le programme 853 participe au financement d’instruments d’intervention similaires à ceux mis en place par l’AFD à partir du programme 110, voire dans certains cas cofinancés par le programme 110, ses performances ne peuvent être isolées. De ce fait les objectifs structurants définis dans le cadre du programme 110, ainsi que les indicateurs de performance correspondants, sont communs aux deux programmes et intégrés en totalité dans les projets et rapports annuels de performances du programme 110.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Présentation des crédits et des dépenses fiscales Programme n° 853 43 -->
 
 ## Présentation des crédits
 
@@ -1060,7 +1028,6 @@ Dans la mesure où le programme 853 participe au financement d’instruments d�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1101,7 +1068,6 @@ Dans la mesure où le programme 853 participe au financement d’instruments d�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Présentation des crédits et des dépenses fiscales Programme n° 853 45 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1124,7 +1090,6 @@ Dans la mesure où le programme 853 participe au financement d’instruments d�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1161,7 +1126,6 @@ Dans la mesure où le programme 853 participe au financement d’instruments d�
 Les crédits du programmes 853 étant évaluatifs, des dépenses nouvelles en AE et en CP pour le versement de trois prêts urgents à l’Ukraine et à la Moldavie, en dépassement de l’ouverture de crédits de paiement en loi de finances initiale, ont successivement fait l’objet d’ouvertures de crédits dans les lois de finances rectificatives n°  2022-1157 du 16 août 2022 (315 M€ en AE et CP) et n° 2022-1499 du 1er décembre 2022 (100 M€ en AE et CP).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Justification au premier euro Programme n° 853 47 -->
 
 <!-- tableau id=p047-t164 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1195,12 +1159,10 @@ Les crédits du programmes 853 étant évaluatifs, des dépenses nouvelles en AE
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Justification au premier euro PLR 2022 -->
 
 Les prêts de l’AFD aux pays en développement sont décaissés plus ou moins rapidement en fonction de l’avancée concrète des projets (études préalables, avancée des travaux, etc.). Les crédits budgétaires du programme 853 sont versés selon le rythme de décaissement de l’AFD et correspondent aux prévisions d’avancement des projets sur le terrain.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Justification au premier euro Programme n° 853 49 -->
 
 ### Justification par action
 
@@ -1242,7 +1204,6 @@ Ces dépenses s’ajoutent aux 190 M€ en CP prévus en LFI afin de bonifier l
 # PROGRAMME 854 : Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1261,7 +1222,6 @@ L’action du FESF et du MES s’est substituée aux prêts bilatéraux du progr
 Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi en 2021 et 2022, pour un montant cumulé de 1 735 M€ (dont 1 140,5 M€ sur l’année 2022). Un mouvement correspondant en recettes a donc été enregistré en 2022.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Présentation des crédits et des dépenses fiscales Programme n° 854 53 -->
 
 ## Présentation des crédits
 
@@ -1294,7 +1254,6 @@ Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1315,7 +1274,6 @@ Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Justification au premier euro Programme n° 854 55 -->
 
 ## Justification au premier euro
 
@@ -1338,7 +1296,6 @@ Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p056-t164 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1372,7 +1329,6 @@ Le remboursement en capital de la Grèce a débuté en 2020 et s’est poursuivi
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Justification au premier euro Programme n° 854 57 -->
 
 ### Justification par action
 

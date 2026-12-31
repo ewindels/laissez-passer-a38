@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -85,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l’apprentissage
 
@@ -102,12 +100,10 @@ Loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011, art. 23
 Ce compte retrace : 1º En recettes : a) La part du quota mentionnée au deuxième alinéa de l'article L. 6241-2 du code du travail ; b) Les versements opérés au Trésor public en application des articles L. 6252-10 et L. 6252-12 du même code ; c) Le produit de la contribution supplémentaire prévue à l'article 230 H du code général des impôts ; d) Les fonds de concours. 2º En dépenses : a) Le financement des centres de formation d'apprentis et des sections d'apprentissage pour lesquels la région a conclu une convention et des centres de formation d'apprentis pour lesquels a été conclue une convention avec l'État en application de l'article L. 6232-1 du code du travail ; b) Le financement des actions arrêtées en application des contrats d'objectifs et de moyens mentionnés à l'article L. 6211-3 du même code ou, dans le cas des centres de formation d'apprentis pour lesquels a été conclue une convention avec l'État, des actions de développement et de modernisation arrêtées dans le cadre de cette convention ; c) Le financement d’actions nationales de communication et de promotion de l’apprentissage ; d) Le versement aux entreprises de 250 salariés et plus dépassant le seuil prévu au I de l’article 230 H du code général des impôts d’aides en faveur de l’emploi des personnes mentionnées à ce même I, dans des conditions prévues par décret ; e) Une fraction de la dotation générale de décentralisation « Formation professionnelle et apprentissage », en complément des versements effectués à partir du budget général au titre des compétences transférées aux régions en matière d’apprentissage et répartie selon les mêmes modalités que celles retenues pour la compensation financière de l’indemnité compensatrice forfaitaire mentionnée à l’article L. 6243-1 du code du travail et transférée aux régions par la loi n° 2002-276 du 27 février 2002 relative à la démocratie de proximité ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l’apprentissage Mission PLF 2014 -->
 
 f) le reversement de recettes indument perçues au titre des années antérieures à l'exercice budgétaire en cours. A compter du 1er janvier 2014, le projet de loi de finances pour 2014 prévoit de compléter les dépenses du CAS par le financement d’une partie des aides versées par les régions au titre des contrats d’apprentissage conclus avant le 31 décembre 2013 et des nouvelles primes d’apprentissage ciblées sur les employeurs de moins de 11 salariés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 Financement national du développement et de la modernisation de l’apprentissage ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -129,7 +125,6 @@ f) le reversement de recettes indument perçues au titre des années antérieure
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l’apprentissage Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -157,7 +152,6 @@ La taxe d’apprentissage a pour objet de favoriser l’égal accès à l’appr
 - lorsque le nombre d’alternants par rapport à l’effectif total est au moins égal à 3 % et inférieur à 4 % : 0,05 %. A compter de la contribution due au titre des rémunérations versées en 2015, un taux de 0,05 % s’applique également si le nombre d’alternants par rapport à l’effectif total au moins égal à 4 % et inférieur à 5 %
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 Financement national du développement et de la modernisation de l’apprentissage ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 11 -->
 
 Les recettes diverses ou accidentelles se réfèrent notamment aux pénalités versées par les entreprises qui ne se sont pas acquittées de la taxe d’apprentissage auprès d’un organisme collecteur avant le 1er mars. Pour 2014, les prévisions de recettes sont établies sur :
 
@@ -166,7 +160,6 @@ Les recettes diverses ou accidentelles se réfèrent notamment aux pénalités v
 1 % de l’effectif total  : +0,05 point pour les entreprises de moins de 2000 salariés et +0,1 point pour les entreprises de plus de 2000 salariés. A ces recettes s’ajoute une mobilisation des excédents constatés sur les exercices antérieurs. Fin 2012, le montant du fonds de roulement du CAS s’élevait à 254 M€ : compte tenu des prévisions retenues pour 2013 (déficit de 137 M€ en LFI), le fonds de roulement disponible à fin 2013 peut être estimé entre 100 M€ et 120 M€ dont une fraction sera mobilisée pour le financement des dépenses prévues en 2014.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement national du développement et de la modernisation de l’apprentissage Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -188,7 +181,6 @@ Les recettes diverses ou accidentelles se réfèrent notamment aux pénalités v
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 Financement national du développement et de la modernisation de l’apprentissage RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -205,7 +197,6 @@ Les recettes diverses ou accidentelles se réfèrent notamment aux pénalités v
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire
 
@@ -222,7 +213,6 @@ Les recettes diverses ou accidentelles se réfèrent notamment aux pénalités v
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -239,7 +229,6 @@ Ce programme a pour but :
 - de compenser le coût des primes versées par les régions aux entreprises employant des contrats d’apprentissage. Le premier objet de cette action consiste à réduire les distorsions entre territoires provenant du mécanisme de collecte de la taxe d’apprentissage. Cette mesure de péréquation est réalisée sous la forme d’un versement aux Conseils régionaux en prenant en compte les effectifs régionaux d’apprentis. Le second objet de cette action permet d’assurer la compensation des aides versées par les régions aux entreprises employant des apprentis. L’intervention des régions évoluera à compter du 1er janvier 2014 : l’indemnité compensatrice forfaitaire (ICF) sera supprimée et remplacée par une nouvelle aide réservée aux entreprise de moins de 11 salariés. Le financement de ces primes pourra évoluer pour partie vers une affectation directe de recettes fiscales aux régions.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -266,7 +255,6 @@ Ce programme a pour but :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -291,7 +279,6 @@ Ce programme a pour but :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -304,7 +291,6 @@ Ce programme a pour but :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -319,7 +305,6 @@ Ce programme a pour but :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire JUSTIFICATION AU PREMIER EURO Programme n° 787 21 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -404,7 +389,6 @@ Totaux 490 773 990 0 0 0
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -448,7 +432,6 @@ Le montant de la péréquation pourrait être revu en fonction des évolutions d
 Cette dépense constitue un transfert aux collectivités territoriales.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire JUSTIFICATION AU PREMIER EURO Programme n° 787 23 -->
 
 ### ACTION n° 02 Compensation au titre des compétences transférées aux régions en matière d’apprentissage
 
@@ -500,7 +483,6 @@ Les contrats d’apprentissage conclus à partir du 1e janvier 2014 dans les ent
 La région détermine le montant de cette prime, qui ne peut être inférieur à 1000 euros par année de formation, ainsi que ses modalités d’attribution.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Le montant de la compensation versée par l’État est déterminé en fonction du nombre d’apprentis inscrits dans les centres de formation d’apprentis et sections d’apprentissage au 31 décembre 2013 et d’un montant de 1000 euros par apprenti et par année de formation. Toutefois, en 2014, 2015 et 2016, le montant total de la compensation versée est respectivement égal à 2 %, 60 % et 96 % du montant tel que calculé en application de l'alinéa précédent, correspondant au rythme de montée en charge du dispositif (les contrats sont pluriannuels et le stock complet n’est atteint qu’en année n+4).
 
@@ -509,7 +491,6 @@ Le montant prévu à ce titre est de 4M€ en AE et en CP.
 Cette dépense constitue un transfert aux collectivités territoriales.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 788 -->
 
 # Contractualisation pour le développement et la modernisation de l’apprentissage
 
@@ -527,7 +508,6 @@ Cette dépense constitue un transfert aux collectivités territoriales.
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -546,7 +526,6 @@ Le développement de l’apprentissage est cofinancé par l’État et les régi
 ### INDICATEUR 1.2 Cofinancement effectif du conseil régional dans le cadre des COM apprentissage
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 Contractualisation pour le développement et la modernisation de l’apprentissage OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 788 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -565,7 +544,6 @@ Les moyens supplémentaires consacrés au développement de l’apprentissage à
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -592,7 +570,6 @@ Les moyens supplémentaires consacrés au développement de l’apprentissage à
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 Contractualisation pour le développement et la modernisation de l’apprentissage PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 788 29 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -617,7 +594,6 @@ Les moyens supplémentaires consacrés au développement de l’apprentissage à
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -631,7 +607,6 @@ Les moyens supplémentaires consacrés au développement de l’apprentissage à
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Contractualisation pour le développement et la modernisation de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 788 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -646,7 +621,6 @@ Les moyens supplémentaires consacrés au développement de l’apprentissage à
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p032-t170 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -679,7 +653,6 @@ Les moyens supplémentaires consacrés au développement de l’apprentissage à
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 Contractualisation pour le développement et la modernisation de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 788 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -719,7 +692,6 @@ Ces crédits visent à développer l’apprentissage, en mobilisant les acteurs 
 - amélioration des conditions de vie des apprentis : aides au transport, hébergement, restauration, premier équipement et mobilité européenne ; Ces opérations visent à atteindre à fin 2017, l’objectif de 500 000 apprentis. Dans cet esprit, les modalités de la nouvelle génération de COM 2011-2015 doivent accroître la pertinence de la contractualisation et améliorer le pilotage et le suivi des actions effectivement réalisées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Le montant prévisionnel de dépenses pour 2014 est estimé à 355 M€ en autorisations d’engagement et en crédits de paiement. Cette dotation est en reconduction par rapport à 2013. Cette dépense constitue, en nomenclature, un transfert aux collectivités territoriales. ACTION n° 02 Modernisation de l’apprentissage dans les CFA à recrutement national
 
@@ -745,7 +717,6 @@ Cette action a pour objet le financement des centres de formation d’apprentis 
 Les crédits de cette action sont dédiés au financement de mesures pour développer et moderniser l’apprentissage dans le cadre de conventions de créations de centres de formation d’apprentis (CFA) à recrutement national. De trois à quatre CFA d’intérêt national devraient ainsi être financés en 2014, pour un montant prévisionnel de 5 M€ en autorisations d’engagement et en crédits de paiement. Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 789 -->
 
 # Incitations financières en direction des entreprises respectant les quotas en alternance
 
@@ -763,7 +734,6 @@ Les crédits de cette action sont dédiés au financement de mesures pour dével
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -788,7 +758,6 @@ Le programme prévoit notamment la mise en œuvre du dispositif d’aide aux ent
 ### INDICATEUR 2.1 Part des entreprises de plus de 250 salariés employant plus de 4 % d’alternants
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 Incitations financières en direction des entreprises respectant les quotas en alternance OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 789 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -821,7 +790,6 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -850,7 +818,6 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 Incitations financières en direction des entreprises respectant les quotas en alternance PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 789 39 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -877,7 +844,6 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -893,7 +859,6 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 Incitations financières en direction des entreprises respectant les quotas en alternance JUSTIFICATION AU PREMIER EURO Programme n° 789 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -909,7 +874,6 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p042-t170 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -942,7 +906,6 @@ Le second indicateur permet de mesurer la part des entreprises de 250 salariés 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 Incitations financières en direction des entreprises respectant les quotas en alternance JUSTIFICATION AU PREMIER EURO Programme n° 789 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -987,7 +950,6 @@ Cette aide est à mettre en regard du malus, surtaxe qui s’applique lorsque le
 Cette dépense constitue un transfert aux entreprises.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 02 Actions nationales de communication et de promotion de l’apprentissage
 

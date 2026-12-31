@@ -28,7 +28,6 @@ errata: []
 # Note d’analyse de l’exécution budgétaire 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Action extérieure de l’État
 
@@ -41,7 +40,6 @@ errata: []
 ###### Graphique n° 1 : Mission Action extérieure de l’État exécution 2021 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 3 -->
 
 # Synthèse
 
@@ -62,7 +60,6 @@ Toutefois, entre 2020 et 2021, le montant des crédits consommés hors titre 2 (
 [^1]: 1 Les variations sur les montants sont calculées à partir des données en euros.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Sur le programme 105 HT2, le dégel de la réserve de précaution et du surgel opéré par la Direction du Budget en début de gestion 2021, associés à des redéploiements en fin de gestion au sein du programme ont permis d’honorer l’ensemble des dépenses prioritaires et obligatoires relatives aux CIOMP.
 
@@ -83,7 +80,6 @@ Par ailleurs, le réseau libanais d’établissements français à l’étranger
 Ces aléas ont été financés principalement par des redéploiements rendus possibles par de moindres dépenses dont l’origine est essentiellement liée aux effets de la crise sanitaire, qui ralentit l’activité du réseau et les projets d’investissement. Le MEAE est malgré tout parvenu, dans ce contexte de pandémie mondiale qui se prolonge, à répondre aux injonctions parfois contradictoires d’une gestion rigoureuse des crédits et d’une anticipation de dépenses difficiles à évaluer.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 5 -->
 
 ###### Des efforts de gestion qui restent constants
 
@@ -106,14 +102,12 @@ La Cour partage l’analyse du CBCM du MEAE qui interroge la stratégie immobili
 Le remboursement attendu entre 2021 et 2025 de l’avance au CAS 723 Créations immobilières et entretien des bâtiments de l’État, pour les crédits de sécurisation des emprises immobilières, rend pourtant nécessaire un plan de cessions pertinent. Dans ces conditions, l’observation déjà émise l’an dernier est maintenue.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Recommandations
 
 \1. Mettre à profit la création d’un outil interministériel de programmation pluriannuelle de l’ensemble des dépenses immobilières, pour apprécier, au plan physico-financier comme au plan de la pertinence, les dépenses et opérations (sur l’ensemble des programmes concernés – 723 et 105) découlant de la stratégie d’implantation du ministère. (recommandation réitérée)
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 7 -->
 
 ## Sommaire
 
@@ -137,7 +131,6 @@ Le remboursement attendu entre 2021 et 2025 de l’avance au CAS 723 Créations 
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Introduction
 
@@ -160,7 +153,6 @@ La mission Action extérieure de l’État représente 0,57 % du budget de l’�
 Le budget de la mission connaît une hausse à périmètre courant de 2,04% en CP. (-0,15% en 2020). Cette évolution est marquée par une hausse en CP du programme 105 (+3,38 %) et une baisse du programme 185 (- 0,21 %), et du programme 151 (- 0,06 %).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 9 -->
 
 <!-- tableau id=p009-t191 pages=9 -->
 - **Titre** : Tableau n° 1 : les masses budgétaires de la mission (M€)
@@ -188,7 +180,6 @@ Le programme 105 a supporté ces dépenses et début 2021, ses crédits ont fait
 [^2]: 2 Une partie de la masse salariale du MEAE est gérée sur le programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### La crise sanitaire a eu également des conséquences sur l’exécution budgétaire des trois programmes.
 
@@ -207,14 +198,12 @@ Enfin des campagnes de vaccination ont été organisées, via le recours à un p
 [^3]: 3 AEMC
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 11 -->
 
 L’attractivité universitaire et la recherche, en lien avec les activités du programme 185 (bourses de courte durée, bourses de stage et échanges d’expertise mis en œuvre par Campus France), ont été affectées par la crise sanitaire.  Une gestion dynamique de la programmation des bourses, prenant en considération l’évolution de la situation sanitaire des zones géographiques de provenance des boursiers et la réallocation de moyens sur des programmes spécifiques tels que Make our planet great again (MOPGA) ou le programme de bouses croisées Afrique France ont permis de maintenir la consommation des bourses à un niveau satisfaisant ( 51,1 M€).
 
 La crise économique a continué de perturber en 2021 le réseau libanais d’établissements français à l’étranger, du fait des difficultés financières des parents d’élèves ayant pour effet une baisse des recettes. Des redéploiements en gestion ont permis d’honorer l’engagement du président de la République de soutenir le Liban, pris durant l’été 2021. Ce soutien a représenté une dépense de 10,9 M€ au total, dont 2,9 M€ au titre du soutien aux familles étrangères en difficulté et 8 M€ au titre du soutien aux établissements.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -229,7 +218,6 @@ En LFI 2021, les crédits de la mission (2 926,81M€) augmentent de 58,45 M€ 
 Sur la période 2017-2021, à périmètre courant pour l’ensemble de la mission, les crédits LFI ont baissé de 2,63 %.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 13 -->
 
 ###### Graphique n° 2 : crédits CP en LFI et exécutés sur 2017-2021
 
@@ -242,7 +230,6 @@ En LFI 2021, plusieurs mesures nouvelles ont été adoptées.
 Sur le programme 105, les crédits des CIOMP augmentent ( + 17,2 M€ en AE et CP), au titre du renforcement du partenariat mondial contre la prolifération des armes de destruction massive et de la lutte contre le terrorisme, pour le renforcement de la prévention des crises et de la performance des opérations de maintien de la paix et pour le programme des jeunes experts associés (JEA), de même que ceux relatifs à l’entretien lourd à l’étranger (+ 24,2 M€ en AE et CP) et à la transformation numérique (+ 13 M€ en AE et 8,8 M€ en CP). Une économie de 2 M€ a été également inscrite sur le budget de fonctionnement des postes à l’étranger.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Sur le programme 185, 9 M€ ont été accordés à l’AEFE, au titre du rebasage des crédits de sécurisation du réseau d’établissements, budgétés en 2019 et 2020 sur le compte d’affectation spéciale (CAS) « Gestion immobilière de l’État », qui s’est révélé inadapté. 3 M€ ont été dédiés à des outils numériques visant à développer l’offre en matière d’enseignement du Français et de la diffusion culturelle à travers les outils numériques et 0,4 M€ pour le financement du surcoût de l’exposition universelle à Dubaï reportée en 2021 suite à la crise sanitaire.
 
@@ -263,7 +250,6 @@ Aucune mesure de périmètre n’impacte la mission Action extérieure de l’É
 La budgétisation est contrainte par la rigidité de certaines dépenses (contributions internationales et opérations de maintien de la paix CIOMP, subventions pour charges de service public et masse salariale). Elle doit par ailleurs anticiper des aléas, le risque de change, l’évolution de la situation internationale et les décisions politiques.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 15 -->
 
 Ainsi, sur le programme 105, hors dépenses de personnel, 62% des crédits LFI sont consacrés aux contributions internationales et opérations de maintien de la paix, tributaires de contraintes externes (négociations des barèmes de contribution, impact du taux de change, notamment).
 
@@ -288,7 +274,6 @@ Il porte sur des dépenses directement réalisées en monnaie locale, mais aussi
 [^4]: 4 Risque classé 16 sur 16 5 Opérations de maintien de la paix
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - Le financement du fonctionnement des réseaux culturels et éducatifs à l'étranger, comme l'AEFE ou les EAF qui comporte une part sensible de rémunérations.
 
@@ -305,7 +290,6 @@ Le dispositif d’achat à terme de devises pour couvrir l’effet de change exi
 Une expérimentation de prise en compte plus complète de ce risque a été mise en place par la lettre plafond du 26 juillet 2019. La lettre plafond 2021 signée le 31 juillet 2020 a prolongé cette expérimentation d’une année, du fait de la crise sanitaire et prévu un bilan dans la perspective de la budgétisation 2022.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 17 -->
 
 ###### Lettre-plafond du 31 juillet 2020
 
@@ -326,7 +310,6 @@ Le programme 105 a bénéficié d’une mesure de compensation du différentiel 
 [^6]: 6 hors extension en 2021 du gain au change réalisé dans le cadre du dernier exercice change-prix intervenu en gestion 2020, prenant effet au mois d'octobre 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 En LFI 2021, l’inflation monde corrigée de l’inflation France affectant les dépenses du réseau culturel à l’étranger (+ 2,3 M€) et les aides sociales (+ 0,4 M€) a été budgétée pour la première fois.
 
@@ -353,7 +336,6 @@ Quatre autres lignes sont budgétées en AE≠CP :
 [^7]: 7 En 2021 un gain au change a cependant été constaté à hauteur de 5,1 M€. 8 Le budget du programme 105 est voté en AE=/=CP depuis 2008, lorsque la totalité des AE du partenariat public privé (PPP) relatif au bâtiment des archives du ministère, situé à La Courneuve, avait été engagée. La dotation du loyer de cette emprise est depuis exclusivement octroyée en CP (5 M€)
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 19 -->
 
 ## II - La gestion des crédits et sa régularité
 
@@ -370,7 +352,6 @@ Le CBCM a visé9 le document de répartition initiale des crédits et des emploi
 [^9]: 9 Par note du 18 décembre 2020
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 185 et 209, mais il a émis une réserve méthodologique, relative à la fois aux modalités de mise en réserve et à l’absence de réserve interne pour aléas de gestion. Il déplore notamment que le ministère n’ait pas modulé les réserves par brique et programme10 et ait continué à répartir la réserve HT2 de manière homothétique. Il recommande de poursuivre la réflexion pour les exercices à venir sur une provision en budgétisation initiale ou pour aléas de gestion, qui pourrait être déterminée par la prise en compte d’une partie des provisions pour risques, identifiées en comptabilité générale.
 
@@ -383,7 +364,6 @@ Plusieurs ministères utilisent d’ailleurs cette méthode depuis 2019 et le ME
 [^10]: 10 Comme préconisé par la circulaire DB-1-BE-20-3927 du 10 novembre 2020
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 21 -->
 
 #### B - Une exécution dont les mouvements budgétaires ont été fortement accrus par différents aléas
 
@@ -398,7 +378,6 @@ L’exécution 2021 a été marquée par la poursuite des effets de la crise san
 - La mise en place de mesures de soutien sanitaire, social et éducatif et l’organisation de campagnes de vaccination pour les Français résidant à l’étranger sur le programme 151 ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - Le soutien financier apporté au réseau libanais d’établissements français à l’étranger, gravement affecté par la crise économique à partir du programme 185.
 
@@ -419,7 +398,6 @@ Les transferts de crédits du titre 2 d’autres ministères se sont limités à
 [^11]: 11 En date du 22 mars 2021
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 23 -->
 
 À l’inverse, ils ont été significatifs pour les crédits hors titre 2 avec 11,81 M€ de crédits entrants, exclusivement vers le programme 105 et 7,69 M€ de crédits sortants.
 
@@ -440,7 +418,6 @@ Ces mouvements ont permis de couvrir des dépenses non budgétées.
 Le CBCM relevait dans son avis du 22 mars 2021 l’existence d’aléas sur la programmation des crédits de la mission AEE, identifiés mais selon ses termes « pas totalement évalués ou restant à confirmer sur la gestion 2021 ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ces aléas concernaient sur le programme 10512 :
 
@@ -467,7 +444,6 @@ Sur le programme 185, trois aléas n’étaient pas pris en compte au premier tr
 [^12]: 12 Le FED étant désormais intégré dans le budget de l’Union européenne, le programme 105 n’aura plus à contribuer à ce titre. 13 FEP : instrument extrabudgétaire, dont l’objectif est d’améliorer la capacité de l’Union à prévenir les conflits, à consolider la paix et à renforcer la sécurité internationale, en permettant le financement d’actions opérationnelles relevant de la politique étrangère et de sécurité commune (PESC), ayant des implications militaires et dans le domaine de la Défense. Adoptée par décision du Conseil des affaires étrangères PESC 2021/509 du 22 mars 2021. Remplace le mécanisme Athena et la facilité de soutien à la paix pour l’Afrique.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 25 -->
 
 - le reliquat du dossier PROFAS14, récurrent depuis 2014 mais dont l’évaluation a été réduite à la baisse ;
 
@@ -486,7 +462,6 @@ Des redéploiements ont été opérés dès le premier semestre 2021 pour financ
 [^14]: 14 PROFAS : Programme de bourses pour doctorants, dans le cadre de la coopération scientifique entre la France et l’Algérie, permettant une mobilité dans un laboratoire de recherche français rattaché à une université – Proposé via Campus France- Existe depuis 1987 et a été rénové en 2014. 15 Foire de Thessalonique : foire commerciale internationale, autour de multiples thématiques (énergie, édition, etc…), avec un pavillon par pays. 16 le niveau global réel des fonds de roulement après correction des taux de chancellerie et déduction des provisions est de 77,8 M€, soit une augmentation, selon les mêmes règles de calcul, de 2 % par rapport au fonds de roulement constaté fin 2020, à 76,2 M€, une hausse n plus faible que celles constatées ces dernières années 17 Sur le compte-rendu de gestion n°1 du MEAE.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Il relevait alors des marges importantes (fonds de roulement des EAF à plus de 100 M€ fin août 202119, trésorerie de certains opérateurs permettant de diminuer le versement de SCSP, soulte des bourses) et des économies de constatation liées au ralentissement de certaines activités, du fait de la crise sanitaire et appelées à se poursuivre jusqu’à la fin de gestion.
 
@@ -501,7 +476,6 @@ Outre les effets de la crise sanitaire sur les moyens de fonctionnement et d’i
 [^19]: 19 C’est le montant de l'exécution des budgets des EAF à date et non celui de la prévision d’exécution sur l’année, ce qui explique un fonds de roulement en cours d'année largement supérieur à celui constaté lors des clôtures d'exercice, du fait de recettes constatées (dotations de fonctionnement aux EAF notamment) bien supérieures aux dépenses exécutées à cette période.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 27 -->
 
 Le centre de crise et de soutien a également été fortement sollicité. Si les opérations d’évacuation depuis l’Afghanistan opérées par le ministère des Armées l’été dernier n’ont pas été refacturées en fin de gestion, le CDCS – outre la mobilisation de sa cellule de crise - a dû prendre en charge des dépenses annexes, pour un montant d’environ 1,2 M€.
 
@@ -516,7 +490,6 @@ Le report exceptionnel de 25 M€ en LFR3 2020 a permis de financer la reconduct
 [^20]: 20 Organismes locaux d’entraide et de solidarité 21 Caisse des Français de l’étranger 22 Centres médico-sociaux
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 (1 M€) ainsi que la mise en place de prestations de vaccination et de conversion des schémas vaccinaux permettant l’obtention du passe sanitaire pour les Français de l’étranger (3,2 M€ en AE). Les projets de modernisation de l’administration consulaire, en particulier le registre de l’état civil électronique, le service France consulaire, et le vote par internet, ont nécessité un renforcement du budget dédié (1,34 M€ de plus que prévu en AE) afin de sécuriser la trajectoire des projets dans les délais convenus
 
@@ -533,7 +506,6 @@ Par ailleurs, le réseau libanais d’établissements français à l’étranger
 Les redéploiements opérés en gestion ont permis de dégager les crédits nécessaires pour honorer en intégralité la part de l’engagement du président de la République pour le Liban, et éviter un report de charge pour 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 29 -->
 
 Durant l’été 2020, une cellule a été mise en place par le MEAE, pour accompagner les touristes étrangers pour l’obtention de QR codes et l’activation de leurs passes sanitaires en France. Les dépenses HT2 sont restées modestes, cette activité ayant été reprise par l’Imprimerie nationale.
 
@@ -552,7 +524,6 @@ La consommation des crédits de rémunération a baissé du fait du gain au chan
 La réserve de précaution sur les crédits T2 de la mission s’est élevée à 0,5 % des crédits LFI soit 4,98 M€ dont 0,76 M€ de crédits CAS Pensions. Elle a été dégelée uniquement sur les crédits du programme 105 (3,44 M€), pour combler un déficit en CAS « Pensions », les réserves des programmes 151 (1,18 M€) et 185 (0,37 M€) ayant été annulées en LFR. La mobilisation de la réserve T2 du programme 105 révèle une sous-budgétisation du programme 105 T2.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 D’autres mouvements ont affecté le T2 :
 
@@ -579,7 +550,6 @@ Sur le programme 105 HT2 diverses sous consommations ont affecté :
 - Les crédits de fonctionnement des services du fait des restrictions sanitaires, les crédits de la direction de l’immobilier et de la logistique (DIL) en raison de la suspension et du retard de nombreux chantiers à l’étranger et les crédits relatifs au projet de co-localisation franco-allemande à Khartoum.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 31 -->
 
 - Les crédits de la direction de la sécurité diplomatique (DSD) du fait de la suspension de chantiers en raison de la situation sanitaire.
 
@@ -598,7 +568,6 @@ Le taux de consommation sur le P185 avoisine les 100 % (99,7 % en CP).
 La mission laisse un solde de crédits T2 en fin de gestion de 13,7 M€ dont 1,8 M€ de crédits CAS « Pensions ». Ce reliquat résulte notamment, au-delà d’une marge de sécurité prise au moment de l’élaboration du schéma de fin de gestion, de la prolongation des facteurs de sous-consommation liés à la crise sanitaire, notamment des aléas de gestion qu’il n’a pu être possible d’anticiper, en particulier des prises de fonction retardées dans les postes à l’étranger à l’occasion des mouvements de personnels centrale-postes, dans le contexte de la pandémie mondiale. Les prises de fonction retardées à l’étranger ont entraîné une sous-consommation des crédits IRE, dont les montants nominaux étaient déjà impactés à la baisse du fait de l’appréciation de l’euro.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les crédits non consommés HT2 s’élèvent à 73,72 M€ en AE et 48,76 M€ en CP sur le programme 105 et sont constitués principalement par :
 
@@ -619,7 +588,6 @@ Le programme 151 est inscrit à l’article 28 de la loi de finance permettant l
 Sur le programme 185 (HT2) les crédits non consommés HT2 s’élèvent à 1,57 M € en AE et 1,89 M€ en CP. Sur ce reliquat, 1,57 M€ en AE et 1,78 M€ en CP ont été sollicités en report sur 2022 dont 1,31 M€ en AE et CP au titre des attributions de produit, 0,26 M€ pour les fonds de concours et le reste au titre des charges et restes à payer (0,23 M€ en CP).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 33 -->
 
 #### C - Des opérations de fin de gestion dans un contexte toujours incertain et fluctuant
 
@@ -644,7 +612,6 @@ Pour le programme 105, la consommation des crédits hors titre 2 est en hausse d
 Les dépenses de fonctionnement sont en baisse de 1% en AE et de 2,8% en CP notamment du fait de la poursuite de la crise sanitaire (baisse des frais de mission et dépenses de fonctionnement des ambassades notamment).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les investissements sont en forte hausse de 34,8% en AE et de 59,6% en CP. Elle s’explique notamment par la rebudgétisation d’une partie des crédits d’entretien lourd sur le programme, en complément des moyens disponibles sur le CAS 723. La forte hausse de la consommation des CP traduit un certain rattrapage des chantiers suspendus en 2020 à cause de la situation sanitaire. L’importante consommation des crédits d’investissement s’explique enfin par l’engagement au cours de l’année de plusieurs projets urgents non prévus en programmation initiale : réouverture de l’ambassade à Tripoli, restructuration de l’ambassade à Zagreb notamment.
 
@@ -659,7 +626,6 @@ L’exécution du programme 151 hors titre 2 est en baisse de 26% en AE et 27 % 
 Cette exécution en baisse s’explique en grande partie par la diminution du versement de la dotation 2021 à l’AEFE au titre de l’aide à la scolarité. En effet, alors que 140,8 M€ avaient été versés en 2020, seulement 80,5 M€ ont été versés en 2021 afin de résorber l’excédent de trésorerie de l’opérateur. Le solde des crédits disponibles (19,6 M€ en AE) a été annulé par la loi de finances rectificative du 1er décembre 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 35 -->
 
 Les autres briques du programme affichent des exécutions en forte hausse par rapport à 2020. La consommation des crédits liés aux projets de modernisation de l’administration consulaire augmente (+ 53 % en AE et + 30 % en CP) en raison du développement de plusieurs projets phare en 2021 (vote par internet, registre d’état civil électronique, Service France Consulaire). De même, le maintien du dispositif du SOS et le soutien renforcé aux organismes venant en aide aux Français de l’étranger, financés grâce aux crédits reportés de la LFR3, ont engendré une augmentation de la consommation par rapport à 2020 (+ 46 %). Les opérations de vaccination et de conversion de passe sanitaire, imputées sur la brique « Service public consulaire », ont fortement renchéri l’exécution (+ 84 % en AE et +74 % en CP), alors même que des réductions budgétaires avaient été réalisées sur certaines activités au sein de la brique (fonctionnement du service central d’état civil, adoption internationale). Enfin, après une année blanche, des élections consulaires se sont tenues en 2021, ce qui a pour effet de fausser les comparaisons de consommation d’une année sur l’autre.
 
@@ -672,7 +638,6 @@ Cette baisse concerne essentiellement les dépenses de fonctionnement, et plus p
 Les dépenses d’intervention (titre 6), s’élèvent à 113,3 M€ (en CP), en baisse de 4,4 M€ par rapport à 2020. Cette baisse s’explique notamment par le redéploiement au profit de l’AEFE d’une partie des reliquats constatés sur les crédits d’intervention du programme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### B - Le budget a été exécuté en respectant le plafond inscrit dans la loi de programmation des finances publiques.
 
@@ -685,7 +650,6 @@ En 2021, les dépenses de la mission sont majoritairement des dépenses d’inte
 ###### Graphique n° 5 : les dépenses 2017-2021 de la mission par titre (CP, en M€)
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 37 -->
 
 ##### 1 - Les emplois et les dépenses de personnel
 
@@ -708,7 +672,6 @@ Au 31 décembre 2021, le MEAE a consommé 98,42 % des crédits de titre 2 dispon
 La mission laisse un solde de fin de gestion de 13,7 M€. Ce reliquat résulte notamment des facteurs de sous-consommation liés à la crise sanitaire, notamment des prises de fonction retardées dans les postes à l’étranger à l’occasion des mouvements de personnels centrale-postes, dans le contexte de la pandémie mondiale. Les prises de fonction retardées à l’étranger ont entraîné une sous-consommation des crédits IRE, dont les montants nominaux étaient déjà réduits du fait de l’appréciation de l’euro.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t178 pages=38 -->
 - **Titre** : tableau n°2: facteurs d’évolution de la masse salariale
@@ -744,7 +707,6 @@ Enfin, la ligne « Autres » de la rubrique « Autres variations des dépenses d
 La répartition de l’enveloppe de mesures catégorielles pour 2021 a évolué par rapport aux prévisions initiales. Les enveloppes de revalorisation de la rémunération des ADL, de revalorisation des agents contractuels et de la révision du CIA des titulaires ont été modulées pour disposer des moyens nécessaires à la révision des barèmes IFSE pour les corps ayant adhéré au RIFSEEP en 2016. Cinq ans après le lancement du dispositif, il était en effet nécessaire de procéder à des ajustements des barèmes de la principale prime du RIFSEEP. Par ailleurs, la réforme des astreintes et interventions, annoncée en prévision initiale, prendra finalement effet à partir de 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 39 -->
 
 <!-- tableau id=p039-t249 pages=39 -->
 - **Titre** : tableau n°3: Plafond d’emplois et exécution (en ETPT pour la mission)
@@ -770,7 +732,6 @@ La crise sanitaire a induit sur l’ensemble de l’année 2021 une sous-consomm
 Plus spécifiquement, sur les catégories où la sous-consommation a un impact fort en masse salariale, la situation sanitaire a notamment entrainé des vacances de postes liées à des démissions et à des prises de postes retardées pour les G3 à l’étranger et une sous-consommation sur les G2 (Titulaires/CDI étranger Titulaires/CDI étranger), notamment liée à la baisse d’activité dans les services visas qui a entrainé le « gel » temporaire de 28 postes.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 A l’inverse, la constitution en août 2021 de deux task-forces liées à la pandémie (une cellule vaccination, chargée d’enregistrer les certificats de vaccination des Français de l’étranger, et une task-force chargée de dons de doses de vaccins à l’international) a généré une surconsommation sur les G3 (CDD en administration centrale ou à l’étranger) estimée à 9 ETPT.
 
@@ -789,7 +750,6 @@ Les écarts au schéma d’emplois constatés par catégorie s’expliquent de l
 - dans la catégorie G1, la sur-exécution du schéma d’emplois de 40 ETP par rapport aux mesures prévues en LFI est notamment due aux détachements sortants (beaucoup plus de sorties que de retours) et aux disponibilités.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 41 -->
 
 - Dans la catégorie G2, l’écart constaté par rapport au schéma d’emplois prévu en LFI (établi à 7) s’explique par les résultats de l’exercice de programmation annuel des effectifs à l’étranger, qui a lieu après la rédaction du PAP. En 2021, ce solde positif sur les G2 s’explique par la re-transformation de postes d’agents de droit local (G5) et de G3 en titulaires et des créations prioritaires liées notamment au renforcement des secrétariats généraux d’ambassade (SGA).
 
@@ -818,7 +778,6 @@ Les crédits inscrits en LFI 2021 au titre des dépenses de fonctionnement (852,
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t156 pages=42 -->
 | En M€ | AE | CP |
@@ -852,7 +811,6 @@ Néanmoins, les dépenses à l’étranger restent soumises à des contraintes n
 Pour les dépenses effectuées depuis la centrale, les services prescripteurs s’efforcent de recourir à des marchés interministériels, notamment en ce qui concerne les dépenses de numérique, d’immobilier et de gardiennage. Les travaux amorcés avec le lancement du Plan d’achats de l’État ont été l’occasion d’identifier les points de difficulté sur le recours aux marchés interministériels.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 43 -->
 
 En ce qui concerne le programme 151, l’administration consulaire est engagée depuis de nombreuses années, sur la voie d’un recentrage de ses missions, d’une simplification et d’une dématérialisation de ses procédures afin de faciliter les démarches des usagers et de réaliser des gains de productivité dans un contexte de réduction de ses effectifs.
 
@@ -869,7 +827,6 @@ Des économies structurelles sont recherchées mais se heurtent à diverses cont
 Comme en 2020, des économies conjoncturelles ont été constatées sur certaines dépenses de fonctionnement, en particulier les frais de mission, directement liés aux conditions sanitaires locales et aux restrictions sur les déplacements internationaux. Ces économies sont néanmoins moins importantes qu’en 2020.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### 3 - Les dépenses d’intervention
 
@@ -896,7 +853,6 @@ En ce qui concerne les contributions internationales et les opérations de maint
 Sur les opérations de maintien de la paix, la hausse résulte d’une part de l’évolution du barème de la quote-part française au budget des OMP et, d’autre part, de la poursuite de l’accélération du rythme de paiement de nos contributions à l’ONU au titre des opérations de maintien de la paix, dans l’objectif de s’acquitter du paiement des contributions aux opérations de maintien de la paix l’année même de leur appel.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 45 -->
 
 Par ailleurs, le budget de deux opérations de maintien de la paix est en hausse :
 
@@ -915,7 +871,6 @@ Sur le programme 151, les dépenses d’intervention concernent en grande majori
 Le montant versé à l’AEFE en 2021 au titre de l’aide à la scolarité est de 80,5 M€, soit une baisse près de 43 % par rapport à 2020 (140,8 M€). Pour mémoire, 101,6 M€ avait été versés en 2019. La dotation exceptionnelle de 2020, alors que la dépense effective s’était finalement établie à 89,2 M€ (du fait d’un décalage de calendrier de la campagne, d’un moindre besoin sur les bourses parascolaires et d’un effet de change favorable), a induit une forte augmentation de la soulte comptable de l’opérateur en 2021. Dans un souci de résorption progressive de cet excédent, et alors qu’un budget de 104,7 M€ était prévu en LFI 2021, un ajustement de la dotation (à 80,5 M€) a été acté.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Le nombre de boursiers est passé de 25 458 en 2019 (dont les nouveaux boursiers intégrés au début de la crise sanitaire sur l’année scolaire 2019/2020) à 25 494 en 2020. Pour l’année 2021, le nombre de bénéficiaires d’une aide s’établit à 24 851, soit une diminution de 2,52 % par rapport à l’année précédente. La dépense effective par l’AEFE est de 102,5 M€, ce qui correspond à un prélèvement sur la soulte de -22,1 M€ (la soulte atteint donc 49,5 M€ fin 2021).
 
@@ -930,7 +885,6 @@ Enfin, les crédits d’intervention de la Mission pour l’adoption internation
 [^23]: 23 Le dispositif du SOS, mis en place en mai 2020, s’inspire de l’aide exceptionnellede solidarité qui a été versée en France aux foyers les plus modestes affectés économiquement par la crise sanitaire. Il permet de verser à nos compatriotes une aide ponctuelle comparable aux secours occasionnels que les postes attribuent déjà aux Français traversant temporairement une période difficile. Maintenu en 2021, le SOS est devenu une aide reconductible tous les mois (jusqu’à 12 mois dans l’année), sur présentation de justificatifs. Il reste une aide à caractère social, soumise aux conditions de revenu, de nationalité et de résidence (inscription au Registre).
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 47 -->
 
 Sur le programme 185 les crédits d’intervention (T6) sont mis en œuvre sous la forme :
 
@@ -953,7 +907,6 @@ Contrairement à 2020 où un soutien exceptionnel avait été apporté au résea
 Les crédits d’investissement inscrits en LFI 2021 augmentent de 63,3 % en AE et de 62,9 % en CP par rapport à la LFI 2020. En exécution les dépenses ont augmenté de 19,4 % en AE et de 44,6 % en CP. Elles sont exclusivement portées par le programme 105 et représentent 4 % des crédits de la mission.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t173 pages=48 -->
 - **Titre** : tableau n°7: Dépenses d’investissement de la mission AEE
@@ -979,7 +932,6 @@ Une importante dotation de 13 M€ en AE a permis à la direction du numérique 
 Les services d’infrastructures ont bénéficié d’une augmentation de 5,9 M€ en AE, afin de renforcer les services et la sécurité du transport des données. Ces investissements ont été rendus nécessaires face aux menaces d’attaques du réseau informatique du MEAE, aussi bien en France que dans le réseau.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 49 -->
 
 ##### Les dépenses en matière de sécurité
 
@@ -1000,7 +952,6 @@ Les risques à moyen terme sur la programmation immobilière, déjà signalés p
 La nécessité de mettre en œuvre une stratégie immobilière est d’autant plus prégnante que le MEAE est devenu, dans le cadre de la réforme des réseaux, l’affectataire unique du parc immobilier de l’État à l’étranger. Il est, à ce titre, responsable de sa rationalisation, avec 215 biens immobiliers nouvellement affectés depuis le 1er janvier 2019.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le MEAE doit enfin mettre en œuvre  la programmation des cessions de biens à l’étranger, afin de garantir le remboursement de l’avance perçue sur le CAS 723.
 
@@ -1019,7 +970,6 @@ En effet, la présentation d’une vision pluriannuelle, comprenant l’ensemble
 [^24]: 24 Cf. annexe 2 : Le suivi des recommandations formulées au titre de la gestion 2017.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 51 -->
 
 ## IV - Perspectives associées à la trajectoire budgétaire
 
@@ -1036,7 +986,6 @@ Comme en 2020, plusieurs projets d’investissements en matière d’immobilier 
 Bien que l’impact de la crise sanitaire ait été moindre qu’en 2020 sur les dépenses de fonctionnement, frais de mission et de représentation, celles-ci n’ont pas retrouvé leurs niveaux d’avant crise. Néanmoins, la gestion de cette crise a continué à marquer la consommation des crédits dédiés à la gestion des crises du Centre de crise et de soutien, en raison du Plan santé demeuré actif durant toute l’année 2021. La consommation en 2021 du CDCS s’élève à 5,4 M€ en AE et 5,1 M€ en CP. La consommation en 2019, année de référence hors crise, s’élevait à 2,8 M€ en AE et 3 M€. La dotation en LFI est passée de 3,8 M€ AE=CP en 2019 à 4,1 M€, hors crédits en cours d’année sur les fonds de concours ouverts en 2020.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Programme 151:
 
@@ -1057,7 +1006,6 @@ Pour le programme 105, le CBCM a émis un avis favorable au programme. Il a not�
 Concernant le programme 151, le CBCM a émis un avis favorable. Il a par ailleurs identifié des marges de manœuvre sur le programme, notamment en ce qui concerne la soulte sur les bourses ayant atteint un niveau exceptionnellement élevé (71,6 M€ en mars 2021) en raison de la dotation supplémentaire de 50 M€ allouée à l’AEFE en 2020 dans le contexte pandémique, ainsi qu’une probable sous-consommation des crédits relatifs aux secours occasionnels exceptionnels (« SOS ») (25 M€ obtenus en report) au regard de l’exécution de 2020 sur ces crédits.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 53 -->
 
 Concernant le programme 185, le CBCM a émis un avis favorable. Toutefois, il a relevé un certain nombre d’aléas tels que le contentieux relatif au domaine « France.com », le financement de la Foire de Thessalonique entre autres, pouvant être couverts par des redéploiements.
 
@@ -1082,7 +1030,6 @@ Les principales dépenses de la mission ont un caractère relativement rigide en
 Le volume d’engagements qui donnera lieu à des décaissements futurs est d’environ 123 M€ correspondant aux restes à payer constatés au 31 décembre 2021. Par ailleurs, des opérations d’investissement nouvelles ou en cours ayant trait à l’immobilier en France et à l’étranger donneront lieu à des engagements et des décaissements en 2022. Ainsi, sur les 25,3
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 M€ d’AENE (autorisations d’engagement affectées non engagées) une partie sera engagée et payée en 2022. En outre, les études qui seront lancées courant 2022 pour les opérations immobilières nouvelles, estimées à plus de 57 M€, donneront lieu également à des engagements et des décaissements.
 
@@ -1114,7 +1061,6 @@ Les engagements non couverts par des paiements s’élèvent à 123 M€. L’é
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 55 -->
 
 Pour le programme 105, les restes à payer (RAP) concernent :
 
@@ -1141,7 +1087,6 @@ A périmètre constant pour l’ensemble de la mission AAE, l’évolution tenda
 Le rapport sur l’impact environnemental des dépenses de l’Etat de septembre 2021, annexé au PLF 2022, identifie un certain nombre de mission ayant un impact sur l’environnement, dont la mission AEE.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Au sein de celle-ci, dont l’impact est majoritairement neutre sur l’environnement, seuls les crédits finançant des actions de politique étrangère en matière de développement durable et de lutte contre le changement climatique, ainsi que les contributions internationales liées à des objectifs environnementaux, ont été cotés comme favorables sur tous les axes environnementaux (19,2 M€ en PLF pour 2022).
 
@@ -1162,7 +1107,6 @@ S’agissant de l’objectif 1, l’indicateur 1.1 « Accroître la sécurité d
 Concernant l’objectif 2, le mode de calcul du sous-indicateur 2.1.1 « Évolution des mandats des opérations de maintien de la paix (OMP) » est modifié et doit permettre de mieux rendre compte l’évolution des mandats des OMP, en remplaçant l’utilisation des plafonds de personnels militaires autorisés par la réalité de l’effectif déployé (mesuré au 31 décembre de chaque année). L’objectif 2 s’enrichit également d’un nouvel indicateur 2.3 « Promouvoir les objectifs environnementaux à l’international ». Cet indicateur comprend un sous-indicateur 2.3.1 : « Part/volume des contributions internationales concourant à des objectifs environnementaux » qui mesure la proportion des contributions internationales ayant un impact environnemental par rapport au volume des contributions internationales obligatoires versées permettant de mesurer l’implication de la France à l’international pour l’environnement.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 57 -->
 
 Enfin, les indicateurs de l’objectif 3 demeurent inchangés.
 
@@ -1193,7 +1137,6 @@ S’agissant du programme 105, les résultats des sous-indicateurs sont globalem
 Par ailleurs, l’interprétation des résultats de l’indicateur 2.3 « Promouvoir les objectifs environnementaux à l’international » doit être prudente. Cet indicateur comptabilise la part des contributions internationales concourant à des objectifs environnementaux. Il permet de mesurer et de valoriser les efforts consentis en matière de dépenses consacrées à l’environnement à travers les contributions obligatoires versées. Or, la légère baisse observée en PLF 2022 par rapport à 2021 est principalement imputable à l’évolution du taux de change €/USD, qui a pour effet de minorer en valeur nominale le montant converti en euros des contributions obligatoires versées en dollars, en particulier les contributions au PNUE.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 De même, le sous-indicateur d’efficience bureautique 3.2.2 fait ressortir une augmentation du coût par poste, tout en constatant une baisse du nombre d’ordinateurs. Le surcoût du poste de travail lié à un changement stratégique de la politique de dotation des agents, qui dans le cadre du plan de transformation numérique, favorise la dotation d’équipements de mobilité plus chers à l’unité que des équipements fixes, plus fragiles et qui génèrent plus de maintenance en condition opérationnel, mais qui ont l’avantage de favoriser et d’accompagner la mise en œuvre du télétravail au sein de notre administration. Ainsi, en 2021, 60 % des agents du MEAE ont été dotés d’ordinateurs portables et le nombre de visioconférences sécurisées a doublé.
 
@@ -1204,7 +1147,6 @@ Deux indicateurs pourraient par ailleurs être réajustés : le « nombre de tou
 La création de l'Observatoire France Tourisme prévue fin 2022 devrait permettre de résoudre le défi de la disponibilité des données grâce à l'utilisation de nouvelles sources et au recoupement de davantage de données. Sa mission première sera d'identifier de grandes tendances, d'analyser les flux et d'étudier l'évolution des marchés afin de produire des chiffres à partir non seulement des statistiques d'Atout France mais également d'autres sources telles que des associations de professionnels.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 59 -->
 
 S’agissant du programme 151, en 2021, la crise sanitaire continue d’avoir un impact sur les objectifs de performance de la direction des Français à l'étranger et de l'administration consulaire, responsable du programme 151, qui par le biais du réseau consulaire et des services centraux, assure une mission de service public.
 
@@ -1213,7 +1155,6 @@ Ainsi les cibles de l'objectif 1 « Renforcer la qualité et l'efficience du ser
 Concernant l’objectif 2 « Simplifier les démarches administratives », la crise sanitaire mondiale n’a pas eu d’incidence sur le taux de dématérialisation puisque les Français ont été invités à privilégier la dématérialisation des démarches pendant la crise.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -1230,7 +1171,6 @@ Il n’y a pas de dépenses fiscales rattachées à la mission25.
 [^25]: 25 À l’occasion de l’analyse de l’exécution de l’exercice 2016, la direction du budget a néanmoins indiqué que l’indemnité de résidence à l’étranger (IRE) devrait toutefois être mise en regard de la dépense fiscale n° 120124 « exonération totale ou partielle des sommes versées aux salariés détachés à l’étranger ». La question de l’inscription de la dépense IRE sur cette ligne spécifique était en instance et le montant de l’exonération fiscale au titre de l’IRE n’était pas connu. La situation n’a pas évolué à ce jour.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 61 -->
 
 ## II - Les opérateurs et les taxes affectées
 
@@ -1247,7 +1187,6 @@ En exécution, toutefois, les SCSP exécutées fin 2021 sont en diminution de - 
 [^26]: 26 Le contrôle d’Atout France, a été transféré au CGEFI par arrêté du 7 décembre 2021
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### 1 - L’AEFE
 
@@ -1264,7 +1203,6 @@ Les dépenses de personnel de l’AEFE sont stables sur les trois dernières ann
 Les dépenses de personnel de l’AEFE sont stables sur les trois dernières années. Elles ont été maitrisées dans le cadre du schéma d’emplois 2018-2020 qui a entrainé la suppression de 512 ETPT sous plafond. Par ailleurs, la légère baisse en 2020 s’explique par une diminution des postes pourvus à la rentrée 2020/2021 du fait de la crise sanitaire.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 63 -->
 
 ##### 2 - Atout France
 
@@ -1285,7 +1223,6 @@ Entre la LFI 2020 et la LFI 2021, la SCSP attribuée à Campus France est passé
 Les dépenses de fonctionnement de Campus France augmentent entre 2020 et 2021. En exécution 2020, elles se sont établies à 7,8 M€ contre 8,6 M€ au budget initial 2021 et 10,2 M€ au budget rectificatif de juillet 2021. Cette augmentation s’explique essentiellement par l’impact de la crise sanitaire mais aussi par des dépenses liées directement à son activité (dépenses liées à l’informatique dans le cadre de la dématérialisation des événements, programmes européens, notamment).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 L’opération de régularisation fiscale entamée en 2019 a eu un impact sur les recettes de l’opérateur27.
 
@@ -1306,7 +1243,6 @@ En LFI 2021, le plafond d’autorisation des emplois s’établit à 10 699 ETPT
 [^27]: 27 La reprise des provisions faites pour anticiper les risques dissipés après clarification de la situation de l'établissement (925 k€) et le remboursement de TVA (900k€), expliquent près de 50 % du résultat patrimonial bénéficiaire enregistré au terme de l'exercice (soit 2,285 M€). Le solde budgétaire est positif à 882 k€, en partie lié aux opérations de régularisation fiscale à hauteur de 480 k€ (soit 57 %) selon l'opérateur.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 65 -->
 
 ##### 2 - Atout France :
 
@@ -1331,7 +1267,6 @@ En LFI 2021, le sous plafond d’emplois de l’Institut français s’établit 
 Le nombre d’emplois hors plafond, porté de 2 à 3 en 2019 puis à 14 en 2020, reste inchangé en 2021. Cette augmentation, votée en conseil d’administration, tient au nombre croissant d’appels à projets (notamment européens) remportés par l’Institut français. En 2021 comme en 2020, aucun ETPT en fonction au sein de l’opérateur n’est rémunéré
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ## III - Les fonds sans personnalité juridique
 
@@ -1348,7 +1283,6 @@ Le MEAE n’a pas apporté d’éléments sur ce point. Une relance a été fait
 [^28]: 28 Un certain nombre de « fonds » existent toutefois, mais qui correspondent en réalité à des dispositifs budgétaires, au sens où ils correspondent bien à des crédits des programmes concernés, mais leur gestion financière est déléguée à un opérateur qui isole ces opérations dans ses propres comptes. Les problématiques sont alors liées au suivi de la consommation des crédits par les opérateurs, qui n’est pas retracée précisément dans le budget de la mission (consommation intégrale au moment de la délégation des crédits).
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 67 -->
 
 ### Annexe n° 1 : Liste des publications et rapports récents de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1440,7 +1374,6 @@ Le MEAE s’est engagé à mettre à jour ou créer les schémas pluriannuels de
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p074-t106 pages=74 -->
 - **Titre** : Exécution par titre
@@ -1485,7 +1418,6 @@ Le MEAE s’est engagé à mettre à jour ou créer les schémas pluriannuels de
 2
 
 <!-- p. 75 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p075-t085 pages=75 -->
 |  |  |  |  |  |  |  |  |  |
@@ -1521,7 +1453,6 @@ Le MEAE s’est engagé à mettre à jour ou créer les schémas pluriannuels de
 3
 
 <!-- p. 76 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p076-t085 pages=76 -->
 | lutte contre la fraude |  |  |  |  |  |  |  |  |
@@ -1559,7 +1490,6 @@ Le MEAE s’est engagé à mettre à jour ou créer les schémas pluriannuels de
 4
 
 <!-- p. 77 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 ### Annexe n° 4 : Gestion infra-annuelle des crédits
 
@@ -1588,7 +1518,6 @@ Les participations diverses aux dépenses du centre de crise et de soutien sur l
 5
 
 <!-- p. 78 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p078-t086 pages=78 -->
 | Programme | Numéro | LIBELLE FDC › Participation de la Commission | Titre | Taux de restitution |
@@ -1617,7 +1546,6 @@ Les participations diverses aux dépenses du centre de crise et de soutien sur l
 6
 
 <!-- p. 79 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p079-t086 pages=79 -->
 | Programme | Numéro | LIBELLE FDC › Participation de tiers métropolitains aux | Titre | Taux de restitution |
@@ -1648,7 +1576,6 @@ Les participations diverses aux dépenses du centre de crise et de soutien sur l
 7
 
 <!-- p. 80 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p080-t086 pages=80 -->
 | Programme | Numéro | LIBELLE FDC › Produit des recettes perçues au titre de la location | Titre | Taux de restitution |
@@ -1681,7 +1608,6 @@ Pour le T2, trois virements d’un montant total de 8 970 000 € en AE et CP on
 8
 
 <!-- p. 81 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p081-t115 pages=81 -->
 - **Titre** : Transferts entrants (T2) :
@@ -1725,7 +1651,6 @@ Pour le T2, trois virements d’un montant total de 8 970 000 € en AE et CP on
 9
 
 <!-- p. 82 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p082-t085 pages=82 -->
 |  |  |  |  | Remboursement des sommes |  |  |
@@ -1765,7 +1690,6 @@ Pour le T2, trois virements d’un montant total de 8 970 000 € en AE et CP on
 10
 
 <!-- p. 83 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 ### Annexe n° 5 : Les facteurs d’évolution de la masse salariale de la mission AEE en 2021
 
@@ -1774,7 +1698,6 @@ Source : MEAE.
 11
 
 <!-- p. 84 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p084-t127 pages=84 -->
 - **Titre** : Annexe n° 6 : Contributions NUOI environnement 2020-2022
@@ -1807,7 +1730,6 @@ Source : MEAE.
 12
 
 <!-- p. 85 -->
-<!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p085-t085 pages=85 -->
 |  |  |  |  |  |  |

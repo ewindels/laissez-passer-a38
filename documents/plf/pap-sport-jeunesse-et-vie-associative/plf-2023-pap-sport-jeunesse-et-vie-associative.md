@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -151,7 +150,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sport, jeunesse et vie associative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport, jeunesse et vie associative Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -180,7 +178,6 @@ Cette refondation institutionnelle des politiques sportives permettra au minist�
 - l’accroissement de la contribution de la filière économique du sport à la richesse nationale et le développement de l’emploi.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Sport, jeunesse et vie associative Mission 9 -->
 
 Le sport vient ainsi au renfort d’autres politiques publiques, notamment en matière d’action éducative, de santé, d’intégration des personnes handicapées, d’essor des marchés économiques ou encore de rayonnement international, notamment à l’occasion de l’organisation de grands événements sportifs.
 
@@ -215,7 +212,6 @@ Dans le cadre du plan « France Relance » en 2020, la mise en place de la pla
 ##### Annoncé par le Président de la République le 1er mars 2020 dans la continuité du plan « 1 jeune 1 solution », le dispositif « 1 jeune, 1 mentor » vise à accroître le nombre de jeunes qui bénéficient de l’accompagnement d’un
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport, jeunesse et vie associative Mission Présentation stratégique de la mission PLF 2023 -->
 
 mentor (étudiant, professionnel en exercice ou retraité), pendant leur parcours scolaire, dans leurs choix d’orientation ou en phase d’insertion professionnelle. Le mentorat est un engagement personnel pour le mentor comme pour le jeune mentoré, fondé sur le volontariat de chaque côté, la confiance, la bienveillance et le respect mutuel. Il s’inscrit dans la durée : le binôme que forment le mentor et le jeune se rencontre plusieurs heures par mois, pendant au moins six mois. Ce binôme est encadré par une structure, le plus souvent une association, qui offre un cadre sécurisé pour chacun. Le Collectif Mentorat qui fédère en son sein les principaux acteurs du mentorat jeunesse appuie l’État dans cette démarche.
 
@@ -255,7 +251,6 @@ Le service national universel est un projet de société qui a pour finalité de
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Sport, jeunesse et vie associative Mission 11 -->
 
 ##### PRINCIPALES RÉFORMES
 
@@ -297,7 +292,6 @@ Concernant le secteur « Sport », les principales réformes sont les suivante
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport, jeunesse et vie associative Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIF 2 : Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau (P219)
 
@@ -328,7 +322,6 @@ Concernant le secteur « Sport », les principales réformes sont les suivante
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Sport, jeunesse et vie associative Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -372,7 +365,6 @@ Concernant le secteur « Sport », les principales réformes sont les suivante
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sport, jeunesse et vie associative Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -438,7 +430,6 @@ Concernant le secteur « Sport », les principales réformes sont les suivante
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Sport, jeunesse et vie associative Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -483,7 +474,6 @@ Concernant le secteur « Sport », les principales réformes sont les suivante
 ##### MINISTRE CONCERNÉE : AMÉLIE OUDEA-CASTERA, MINISTRE DES SPORTS ET DES JEUX OLYMPIQUES ET PARALYMPIQUES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport Programme n° 219 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -522,7 +512,6 @@ Une attention toute particulière sera donnée à la gouvernance territoriale, e
 La dimension régalienne recouvre notamment la lutte contre toutes les formes de violences et de discriminations dans le sport.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 219 Sport 19 -->
 
 Le sport est un vecteur privilégié pour éduquer à la citoyenneté et transmettre les principes qui fondent le pacte républicain : le respect de l’autre, la fraternité et la tolérance, l’égalité entre les femmes et les hommes, la laïcité, le refus de toute forme de discrimination, le respect des règles pour mieux vivre ensemble.
 
@@ -555,7 +544,6 @@ En 2022, une nouvelle feuille de route a été validée. Elle est centrée sur 3
 - identifier des mécanismes budgétaires et/ou financiers susceptibles de créer des effets leviers significatifs sur l’offre de biens et services sportifs et sur les différents niveaux de demande de pratique (professionnelle, amateur licenciée, en structure marchande…) ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport Programme n° 219 Présentation stratégique PLF 2023 -->
 
 - initier des évolutions juridiques et financières structurelles, de façon à optimiser les externalités positives du sport sur la société, notamment sur le plan de la santé, de la solidarité intergénérationnelle et de la citoyenneté ;
 
@@ -590,7 +578,6 @@ Par ailleurs, la formation doit être un levier majeur du développement de la p
 En 2023, une enveloppe de +0,5 M€ sera allouée pour « l’École des cadres », qui s’inscrit dans une volonté d’accompagner l’évolution des missions des conseillers techniques sportifs (CTS), de faciliter leur trajectoire professionnelle et de contribuer au développement de leur expertise au bénéfice de l’action ministérielle. Pensée comme un observatoire stratégique de l’expertise, l’École des cadres est chargée d’étudier les grandes tendances de l’expertise sportive et de proposer une offre de formation adaptée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 219 Sport 21 -->
 
 La Stratégie nationale sport santé (SNSS) 2019 – 2024, co-pilotée avec le ministère de la Santé et de la Prévention et associant de nombreux départements ministériels et parties prenantes, est inscrite dans le Plan national de santé publique (PNSP). Elle a pour objectif de faire de l’activité physique et sportive un élément déterminant en matière de santé et de bien-être, pour toutes et tous, tout au long de la vie
 
@@ -615,7 +602,6 @@ Un autre objectif est de faire des Jeux une vraie fête populaire.
 Afin de promouvoir l’engagement des Français autour des JOP, un programme national de billetterie populaire à destination de publics prioritaires (scolaires et jeunesse, bénévoles du mouvement sportif, personnes en situation de handicap et leurs aidants, agents de l’État impliqués dans l’organisation des Jeux) est mis en place pour les Jeux de 2024. Ce programme bénéficiera d’une enveloppe globale de 11 M€ (dont 5,5 M€ dès 2023) pour l’achat de plus de 400 000 billets.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 Présentation stratégique PLF 2023 -->
 
 En assurant une équité territoriale des dispositifs déployés au-delà des sites de compétitions, le MSJOP contribue à la montée en puissance des temps forts dédiés à la pratique sportive lancés pendant la phase de candidature, comme la « semaine olympique et paralympique » (SOP) et la « journée olympique ». Il contribuera également à la mobilisation de nos concitoyens (tournée des drapeaux, parcours de la flamme, centres de préparation aux jeux (CPJ), etc.) en s’appuyant prioritairement sur le réseau des collectivités labélisées « Terres de Jeux 2024 ».
 
@@ -652,7 +638,6 @@ Enfin, pour que les Jeux de 2024 deviennent une réalité concrète pour tous le
 ##### INDICATEUR 5.1 : Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 219 Sport 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -677,7 +662,6 @@ Le ministère examine, avec l’ensemble des partenaires, les leviers à actionn
 Les crédits déconcentrés alloués par l’Agence nationale du Sport (indicateur 1.2) constituent un soutien à des associations locales dont l’action met en œuvre les priorités ministérielles pour la réduction des inégalités territoriales, sociales, économiques et physiques, le soutien à l’emploi sportif et la promotion du sport comme facteur de santé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR mission
 
@@ -717,7 +701,6 @@ Le décompte du nombre d’associations sportives garantissant l’accueil de pe
 Le prochain recensement sera effectué en 2023.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 219 Sport 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -752,7 +735,6 @@ Mode de calcul : part de crédits de la part territoriale consacré aux publics
 Les cibles sont stables ou en légère augmentation.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 2 – Promouvoir la rigueur financière et l'efficacité des fédérations sportives
 
@@ -804,7 +786,6 @@ En parallèle de l’accompagnement spécifique mis en place pour aider les féd
 Les cibles 2023 et 2024 sont appréhendées à ce stade avec une relative stabilité.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 219 Sport 27 -->
 
 Les prévisions prennent ainsi en compte les tendances observées, les premières consolidations des documents comptables prévisionnels fournis par les fédérations sportives, mais surtout le contexte engendré par la situation sanitaire et ses incidences directes, indirectes à court et moyen termes sur l’activité sportive et économique des fédérations.
 
@@ -844,7 +825,6 @@ Au niveau mondial, le sport de compétition est l’objet d’une concurrence to
 La qualité de « sportif de haut niveau » fait l’objet d’une reconnaissance juridique. Sont sportifs de haut niveau – stricto sensu – les sportifs classés par le ministère des Sports et des Jeux olympiques et paralympiques dans les catégories « Élite », « Senior », « Relève » et « Reconversion ». Cette définition s’accompagne de l’octroi de certains droits : faire acte de candidature aux concours administratifs sans remplir les conditions de diplôme exigées, accéder aux grades et emplois publics de l’État et des collectivités territoriales sans se voir opposer de limite d’âge, bénéficier d’aides personnalisées de l’État. L’efficacité du dispositif repose sur un contingentement du nombre de sportifs inscrits sur les listes établies par le MSJOP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR mission
 
@@ -895,7 +875,6 @@ Pour les indicateurs 3.1.1 et 3.1.2, ces cibles sont issues de la convention d�
 Le sous-indicateur prend en compte uniquement les sports olympiques d’été et d’hiver et ne conserve que les championnats du monde comme compétition de référence (sauf pour les années olympiques où, alternativement, les jeux olympiques d’été ou d’hiver remplacent les championnats du monde des disciplines concernées). Le nombre de médailles obtenues est tributaire du nombre de compétitions de référence organisées lors de l’année.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 219 Sport 29 -->
 
 A noter que certaines fédérations internationales n’organisent pas de championnats du monde tous les ans mais tous les deux ans en alternance avec les championnats continentaux. C’est le cas de la natation et de l’athlétisme qui représentent à elles deux 30 % des titres olympiques.
 
@@ -944,7 +923,6 @@ En revanche, à l’issue de cet évènement particulier « à la maison », l
 Aussi, le bilan de cet indicateur en 2026 et 2027 sera scruté avec une attention toute particulière et l’enjeu sera de maintenir un niveau élevé d’insertion.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 4 – Renforcer le respect de l'éthique dans le sport et préserver la santé des sportifs
 
@@ -981,7 +959,6 @@ Enfin, il est important de noter que 2 biais ne peuvent pas être évacués : l
 Les difficultés que peuvent rencontrer certaines fédérations sportives dans la prise en compte de cette obligation de suivi médical complet sont toujours réelles. Elles peuvent résulter du refus de certains sportifs de s’y soumettre, mais également en raison de disponibilité insuffisante pour certains sportifs internationaux qui voyagent pratiquement toute l’année en dehors de notre territoire. Par ailleurs, les centres médico-sportifs, qui peuvent organiser ce suivi médical, ne sont pas toujours en mesure de réaliser la totalité des examens réglementaires prévus en une seule fois, et ne transmettent pas forcément systématiquement les factures et les résultats des examens aux fédérations sportives dans les délais impartis. Il en résulte ainsi une déperdition dans le recueil des résultats des examens et dans la réalisation de ces derniers, liée au refus ou aux difficultés pour certains sportifs de haut niveau à se déplacer à plusieurs reprises.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 219 Sport 31 -->
 
 Néanmoins, l’objectif ne peut être inférieur à 100 %.
 
@@ -1019,7 +996,6 @@ Dans le cadre des Jeux Olympiques et Paralympiques de Paris, un effort plus impo
 Une des principales finalités des formations professionnelles dans le champ du sport (Brevet Professionnel de la jeunesse, de l’Éducation Populaire et du Sport (BPJEPS), Diplôme d’État de la jeunesse, de l’Éducation Populaire et du sport (DEJEPS), Diplôme d’État supérieur de la Jeunesse, de l’Éducation Populaire et du Sport (DESJEPS)…), est de conduire à une insertion professionnelle réussie. L’évaluation doit donc reposer sur une observation des débuts de carrière afin d’identifier toutes les situations traversées par les diplômés entre leur sortie du système éducatif et la date de l’enquête : emploi, chômage, inactivité, formation ou études (indicateur 5.1).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1060,7 +1036,6 @@ En complément des indicateurs correspondant aux diplômes de la spécialité «
 Malgré la crise sanitaire qui s’est poursuivie tout au long de l’année 2021, la cible 2023 de 77 % de diplômés qui occupent un emploi en rapport avec la qualification obtenue est toutefois maintenue, avec une étape intermédiaire ciblée à 75 % en 2022. Une progression régulière est attendue les années suivantes (cibles 2024 et 2025).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 219 Sport 33 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1101,7 +1076,6 @@ Malgré la crise sanitaire qui s’est poursuivie tout au long de l’année 2
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p034-t226 pages=34 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1135,7 +1109,6 @@ Malgré la crise sanitaire qui s’est poursuivie tout au long de l’année 2
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 219 Sport 35 -->
 
 <!-- tableau id=p035-t222 pages=35 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -1179,7 +1152,6 @@ Malgré la crise sanitaire qui s’est poursuivie tout au long de l’année 2
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1211,10 +1183,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 219 Sport 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1253,7 +1223,6 @@ Par ailleurs, la subvention pour charges de service public verra son montant aug
 - la dotation en faveur de l’organisation de grands événements sportifs internationaux en France augmente de 8,5 M€ en AE = CP, principalement afin d’organiser des événements de premier plan dans la perspective des JOP 2024 (comme par exemple des actions de promotion de l’e-sport) et de mettre en place une billetterie populaire dans le cadre des Jeux ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 39 -->
 
 - les CREPS bénéficient d’une revalorisation de leurs dotations de 3,05 M€ (1,1 M€ dans le cadre de l’accueil des sportifs Ukrainiens au sein de ces centres, 0,25 M€ pour faire face à l’impact de l’inflation et 1,71 M€ liés à l’évolution de la masse salariale notamment GVT et RIFSEEP) ;
 
@@ -1292,7 +1261,6 @@ Pour 2023, les crédits consacrés à la masse salariale des conseillers techniq
 Le programme 219 est uniquement concerné par un transfert d’1 ETPT en provenance du programme 214 « Soutien de la politique de l’éducation nationale », de la mission interministérielle « enseignement scolaire », pour une masse salariale associée de 89 852 € (crédits HT2).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1336,7 +1304,6 @@ Il est prévu l’organisation d’un concours de professeur de sport externe- o
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 41 -->
 
 <!-- tableau id=p041-t128 pages=41 -->
 - **Unité** : (en ETP)
@@ -1385,7 +1352,6 @@ S’agissant des CTS identifiés en administration centrale, il s’agit des dir
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p042-t150 pages=42 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1441,7 +1407,6 @@ Le rebasage de dépenses atypiques (hors GIPA) concernent :
 Les prestations sociales et allocations divers (cat 23) permettent d’inscrire une prévision de dépenses liées aux accidents de travail et de service des CTS à hauteur de 150 000 €.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1482,7 +1447,6 @@ Il est prévu que les professeurs de sport et conseillers techniques pédagogiqu
 Les dépenses d’action sociale sont comptabilisées sur le programme 214 « Soutien de la politique de l’éducation nationale ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1513,7 +1477,6 @@ Le tableau ci-dessus présente un bilan de l’opération en termes de durée de
 Enfin, dans le tableau ci-dessous, qui présente la dépense complète par nature, il est à noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 45 -->
 
 <!-- tableau id=p045-t141 pages=45 lignes=AE|CP -->
 - **Unité** : (en millions d'euros)
@@ -1543,7 +1506,6 @@ Ainsi en 2022, 2 M€ sur les 3 M€ prévus par le PPI 2022-2024, sont consac
 L’avenant n° 27 au contrat a été signé en 2022. Cet avenant transfert en gestion depuis le cadre contractuel du partenariat, les prestations de sureté/sécurité à l’INSEP. L’avenant n° 27 répond à la nécessité de clarifier les responsabilités du partenaire et de l’INSEP en terme de sûreté/sécurité notamment dans la perspective prochaine des JOP de Paris 2024.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 ##### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -1582,7 +1544,6 @@ L’Agence poursuit son action en matière d’accès aux pratiques et aux équi
 Les régions Pays-de-la-Loire et Normandie sont en cours de discussion. Les AE et les CP seront mis à jour ultérieurement
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 47 -->
 
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -1615,7 +1576,6 @@ Pour 2022, le solde des engagements est de 4 331 725 €.
 En dehors de l’enveloppe dédiée à ces territoires, les DROM-COM ont la possibilité de bénéficier des dispositifs de droit commun de l’ANS (Plan aisance aquatique, Mise en accessibilité, Programme des équipements sportifs de proximité, Équipements destinés à la Haute Performance notamment pour les travaux relatifs aux CREPS, Plan de relance en matière de rénovation énergétique, Centres de préparation des Jeux olympiques et paralympiques Paris 2024).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1661,7 +1621,6 @@ En dehors de l’enveloppe dédiée à ces territoires, les DROM-COM ont la pos
 Les clés d’ouverture des crédits de paiement sur AE 2023 indiquées dans l’échéancier ci-dessus ne sont pas significatives car elles sont très globales, s’appliquant à l’ensemble du programme 219 «  Sport », où prédominent très largement les crédits d’intervention (plus des ¾ des crédits du programme hors titre 2, hors programme équipements sportifs de proximité) pour lesquels la budgétisation est AE = CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 49 -->
 
 ### Justification par action
 
@@ -1699,7 +1658,6 @@ Hors subvention attribuée à l’ANS, l’action 1 du programme 219 « Sport 
 Enfin, l’ANS est chargée du soutien financier au développement des pratiques sportives, notamment en direction des publics, territoires ou thématiques prioritaires, au plan national et territorial, selon les orientations de son conseil d’administration et conformément à la convention d’objectifs 2020-2024 qu’elle a conclu avec l’État en application de la loi n° 2019-812 du 1er août 2019.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p050-t179 pages=50 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1743,7 +1701,6 @@ L’erreur d’imputation se situe sur cette ligne.
 Une subvention de fonctionnement est également inscrite à l’action 02 au titre du sport de haut niveau pour le même montant (cf. infra pour l’action 02).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 51 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1784,7 +1741,6 @@ Leur vocation est de diffuser de l’expertise et de valoriser les bonnes pratiq
 - 0,33 M€ (AE=CP) pour soutenir le pilotage d’actions de normalisation des matériels et équipements sportifs et de développement de la connaissance des réalités et de leurs évolutions dans le domaine sportif (s’agissant notamment des équipements). Ce dispositif d’intervention constitue un transfert aux autres collectivités ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 - 0,22 M€ (AE=CP) pour des projets sportifs prenant en compte les sports de nature, le développement durable et la préservation de l’environnement – que ce soit au plan national ou à l’échelon déconcentré, le ministère continuant à accorder la priorité au développement durable. Ce dispositif constitue un transfert aux autres collectivités.
 
@@ -1816,7 +1772,6 @@ Le champ du sport de haut niveau repose sur des critères bien établis qui sont
 Depuis la réforme de l’INSEP (décret du 25 novembre 2009), cet établissement est chargé de l’animation du réseau du sport de haut niveau, constitué par les établissements publics du ministère et les structures retenues dans le cadre des parcours de l’excellence sportive des fédérations sportives. Depuis 2013, cette mission s’est considérablement renforcée avec la conduite de plusieurs actions dans le cadre du réseau « Grand INSEP » dont le pilotage est assuré par l’INSEP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 53 -->
 
 Le principal objectif poursuivi par ce dispositif est de renforcer le travail collaboratif entre les établissements (mutualisation, partage d’outils et d’expériences, travaux techniques thématiques conduits par 8 équipes projet, etc.) et donc d’améliorer la qualité de l’accompagnement des sportifs de haut niveau sur l’ensemble du territoire.
 
@@ -1845,7 +1800,6 @@ S’agissant de la retraite des sportifs de haut niveau, instaurée par la loi d
 Depuis 2016, la couverture des accidents du travail et des maladies professionnelles, instaurée par la loi n°  2015-1541 du 27 novembre 2015 visant à protéger les sportifs de haut niveau et professionnels et à sécuriser leur situation juridique et sociale, est financée par des crédits spécifiques.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p054-t156 pages=54 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1884,7 +1838,6 @@ Enfin, diverses dépenses sont nécessaires à la mise en œuvre des interventio
 Ces dépenses sont évaluées à 1,2 M€ (AE=CP) pour 2023 afin de renforcer les moyens en prestations extérieures concernant l’avenir du Stade de France, l’État se préparant à l’échéance du contrat de concession le 30 juin 2025.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 55 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1919,7 +1872,6 @@ Ainsi, dans le cadre du contrat de PPP de l’INSEP signé fin 2006, la rénovat
 Pour 2023, l’annuité de l’ensemble du loyer d’investissement reste fixée à 2,11 M€ de CP au titre de l’amortissement imputé en titre 5.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1972,7 +1924,6 @@ Cette subvention, versée aux CREPS, est destinée :
 Ce dispositif constitue un transfert aux collectivités territoriales ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 57 -->
 
 4) la prise en charge des cotisations retraite des sportifs de haut niveau éligibles à ce dispositif instauré par l’article L.351-3 du code de la sécurité sociale complété par l’article 85 de la loi de financement de la sécurité sociale pour 2012, pour un montant 2 M€ (AE=CP).
 
@@ -2009,7 +1960,6 @@ Ce dispositif constitue un transfert aux autres collectivités ;
 Ce dispositif constitue un transfert aux autres collectivités.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -2051,7 +2001,6 @@ Cette stratégie est structurée autour de 4 axes visant à renforcer et diffuse
 Le ministère des Sports et des Jeux Olympiques et Paralympiques veille également à la mise en place des actions relatives à la promotion de l’activité physique et sportive prévues par les différents plans nationaux de santé publique (plan cancer, plan diabète...).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 59 -->
 
 Au niveau européen, le ministère contribue aux travaux du groupe d’experts « sport et santé » de la Commission européenne. Il dispose d’un pôle ressources national « sport, santé, bien-être », chargé de lui apporter son expertise, son soutien et ses conseils ainsi qu’aux différents partenaires et acteurs qui interviennent dans ce domaine.
 
@@ -2074,7 +2023,6 @@ La prévention du dopage est une mission assurée par l’État. Les médecins c
 Le ministère a présenté le plan national de prévention du dopage 2019-2024 qui doit permettre d’améliorer la formation des sportifs et des acteurs de la prévention. Dans ce cadre, un travail de construction d’un module de e-learning à destination de l’ensemble des sportifs listés a été engagé. Il a été mis en ligne avec le renouvellement des listes ministérielles de sportifs 2020. L’implication des fédérations dans ce domaine a aussi vocation à être renforcée, ce qui a conduit à l’élaboration d’un guide d’accompagnement à l’élaboration d’une politique de prévention du dopage à destination des fédérations, présenté à l’automne 2020. Le ministère réaffirme la position des Conseillers interrégionaux antidopage (CIRAD) dans la lutte contre les trafics de substances dopantes avec la publication prochaine d’une instruction.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 Le ministère renforcera en 2023 les moyens de l’AFLD et du laboratoire d’analyse antidopage dans le cadre des JOP. De même, le soutien financier à l’Agence mondiale antidopage sera en légère hausse en 2023.
 
@@ -2115,7 +2063,6 @@ La politique du ministère chargé des sports vise à mieux ancrer les sujets so
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 61 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -2148,7 +2095,6 @@ En troisième lieu, il est prévu d’assurer principalement le fonctionnement d
 5) les subventions accordées, au titre de la lutte contre le dopage, à l’Agence française de lutte contre le dopage (AFLD) et à l’Agence mondiale antidopage (AMA), à hauteur de 12,12 M€ (AE=CP).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 L’AFLD, autorité publique indépendante, n’est pas un opérateur de l’État. Elle a pour missions principales l’organisation des contrôles antidopage et les analyses de prélèvements.
 
@@ -2184,7 +2130,6 @@ Un soutien est apporté aux initiatives qui concourent à la promotion du sport,
 Des études prospectives, quantitatives et qualitatives, en matière d’emploi et de formation dans le domaine des métiers du sport sont menées par les DRAJES. Ces études apportent des éléments stratégiques permettant d’apprécier l’évolution des métiers dans le champ du sport et de contribuer à mesurer l’opportunité d’adapter ou de créer de nouvelles spécialités, mentions ou qualifications.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 63 -->
 
 ##### Création, mise en œuvre et contrôle des certifications adaptées aux besoins des branches professionnelles
 
@@ -2225,7 +2170,6 @@ SESAME s’appuie sur un cofinancement du programme 219 « Sport » (2,8 M€
 L’École des Cadres du sport (EDC) a été créée au sein de la Direction des sports (DS) en 2022. Cette structure à l’interface entre la DS et la DGRH du MENJ, a pour objet d’améliorer la formation continue et l’accompagnement des évolutions de missions de l’ensemble des cadres d’État du sport, qu’ils soient affectés ou détachés en établissement, en DRAJES (placés ou non auprès d’une fédération), en SDJES, à l’ANS ou en administration centrale.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 A ce titre, elle est plus particulièrement chargée de :
 
@@ -2268,7 +2212,6 @@ Ils se décomposent en :
 2) moyens permettant d’animer les dispositifs régionaux d’observation de l’emploi et de la formation (DROEF), à hauteur de 0,50 M€ (AE=CP) à un niveau identique à celui des années précédentes. Ces crédits, mis en œuvre au niveau régional, servent au recueil des données régionales sur l’emploi, les métiers et l’insertion professionnelle dans le champ de l’animation sportive et visent à permettre d’analyser la relation emploi – formation ainsi que les besoins en matière de formation, en cohérence avec les données des conseils régionaux et des partenaires sociaux. Par ailleurs, ils contribuent à l’émergence de schémas régionaux du sport ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 65 -->
 
 3) dépenses de fonctionnement courant au niveau central, reconduites au niveau atteint ces dernières années (0,20 M€ en AE et en CP). Ces dépenses sont nécessaires à la mise en œuvre des actions de formation et de promotion des métiers du sport : soutien au fonctionnement du Pôle national des métiers de l’encadrement du ski et de l’alpinisme ;
 
@@ -2307,7 +2250,6 @@ Ce dispositif constitue un transfert aux ménages.
 Le travail d’ingénierie qui est réalisé consiste en la définition des métiers, la construction des diplômes, l’élaboration des référentiels professionnels et de certification, l’élaboration de documents méthodologiques, la formation de formateurs et l’organisation de sessions de regroupement des partenaires impliqués dans ces travaux.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 Ce dispositif constitue un transfert aux autres collectivités ;
 
@@ -2318,7 +2260,6 @@ Ce dispositif constitue un transfert aux autres collectivités.
 Par ailleurs, il est rappelé que les subventions aux fédérations sportives sont attribuées depuis 2020 par l’Agence nationale du sport, toujours dans le cadre de conventions d’objectifs relatives à l’effort de formation. Ces crédits sont issus de la subvention globalisée versée par le ministère à l’Agence sur le programme 219 « Sport ».
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 219 Sport 67 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2364,7 +2305,6 @@ Le montant des subventions pour charges de service public (SCSP) en faveur des o
 Les dotations en fonds propres, à hauteur de 1 M€ en AE et 1,67 M€ en CP, sont destinées aux Écoles et à l’INSEP (partie Sud non couverte par le contrat de partenariat public privé – PPP).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 Justification au premier euro PLF 2023 -->
 
 Les transferts, dont les montants augmentent de 125,63 M€ en AE et 225,63 M€ en CP par rapport à la LFI 2022, correspondent essentiellement :
 
@@ -2410,7 +2350,6 @@ Les emplois sous plafond s’établissent à 568 ETPT pour 2023 (contre 562 ET
 Cette variation de +6 ETPT par rapport à la LFI 2022 est justifiée par un schéma d’emploi positif de 5 ETPT en faveur de l’INSEP et d’un transfert de +1 ETPT en provenance du programme 214 « Soutien de la politique de l’éducation nationale », de la mission interministérielle « Enseignement scolaire », en faveur de l’ENSM.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 219 Sport 69 -->
 
 ## Opérateurs
 
@@ -2451,7 +2390,6 @@ Les moyens financiers (crédits budgétaires issus du programme 219 et taxes aff
 En 2022, il a été décidé que l’Agence reçoive une dotation supplémentaire de 50  M€ en AE pour un nouveau financement de travaux de rénovation énergétique des équipements sportifs.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p070-t178 pages=70 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2493,7 +2431,6 @@ Le montant des taxes affectées perçues par l’ANS, est fixé à 166,1 M€ a
 Le plafond d’emploi de l’ANS demeure fixé à 70 ETPT en 2023.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 219 Sport 71 -->
 
 #### OPÉRATEUR Ecoles nationales des sports
 
@@ -2528,7 +2465,6 @@ L’ENSM œuvre principalement dans le champ de la formation et de la certificat
 Le contrat d’objectifs et de performance (COP) de l’ENSM a été signé le 4 février 2020. Il couvre la période 2020-2022. Les objectifs qui lui sont fixés concernent notamment le renforcement des missions nationales et internationales de l’établissement et l’évolution de son modèle économique. L’établissement ayant néanmoins besoin d’un délai supplémentaire pour fixer ses futurs objectifs stratégiques, une prorogation de son COP a été proposée et sera votée lors du prochain CA.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 Opérateurs PLF 2023 -->
 
 Le plafond d’emplois au titre de l’exercice 2023 augmente de +1 ETPT du fait d’une mesure de transfert.
 
@@ -2578,7 +2514,6 @@ En outre une partie des autorisations budgétaires a été intégrée aux recett
 Le plafond d’emploi des Écoles nationales s’élève à 193 ETPT en 2023.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 219 Sport 73 -->
 
 #### OPÉRATEUR INSEP - Institut national du sport, de l'expertise et de la performance
 
@@ -2601,7 +2536,6 @@ Ses missions exercées dans le domaine du sport de haut niveau sont les suivante
 - Mener des actions en matière de relations internationales et de coopération visant à promouvoir et à développer l’échange d’expertise et de savoir-faire en matière de performance sportive mettant en exergue des projets innovants, mais également de faciliter l’accueil des délégations étrangères dans le respect des projets de performance fédéraux
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2649,7 +2583,6 @@ L’écart entre les autres financement de l’État entre les autorisations bud
 (1) LFI et LFR le cas échéant
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 219 Sport 75 -->
 
 Le plafond d’emploi de l’INSEP passera de 277 en 2022 à 282 ETPT en 2022, soit une augmentation de +5 ETPT. Cette augmentation concerne des emplois visant à la préparation des athlètes dans le cadre des JOP 2024.
 
@@ -2688,7 +2621,6 @@ Le MNS dispose d’un conseil d’administration qui se réunit en moyenne trois
 Outre les activités traditionnelles du musée qui trouvent traduction en partie dans le COP, le MNS va collaborer avec le comité d’organisation des Jeux olympiques et paralympiques de Paris 2024 (COJO) dans le cadre du programme « Héritage des JOP 2024 » du Président de la République, comme un lieu artistique, commémoratif, ouvert sur la pratique du sport pour tous.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2734,7 +2666,6 @@ Cette SCSP sera portée à 3,19 M€ en 2023.
 ##### MINISTRE CONCERNÉ : PAP N'DAYE, MINISTRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Jeunesse et vie associative Programme n° 163 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2765,7 +2696,6 @@ Pour accompagner les jeunes vers l’émancipation, le programme met également 
 Le dispositif « 1 jeune, 1 mentor » ambitionne d’accroître le nombre de jeunes qui bénéficient de l’accompagnement d’un mentor (étudiant, professionnel en exercice ou retraité), pendant leur parcours scolaire, dans leurs choix d’orientation ou en phase d’insertion professionnelle. Ce plan national de soutien au mentorat, doté de 27 M€, apporte un appui concret aux associations dans l’accompagnement des jeunes.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Jeunesse et vie associative Programme n° 163 79 -->
 
 Parallèlement, l’accès des jeunes à l’information, dans tous les domaines, est une condition indispensable de leur émancipation en matière d’emploi, mais aussi de logement, de santé, de culture, de loisirs. À cette fin, le MENJ s’appuie sur le réseau Information Jeunesse, réparti sur l’ensemble du territoire et capable de délivrer une information à la fois généraliste et précise. Fort de 1 300 points d’accueil, ce réseau constitue un outil important.
 
@@ -2790,7 +2720,6 @@ La ressource salariée est également importante pour la structuration du projet
 Enfin, l’État contribue fortement au développement de la vie associative à l’aide de différents dispositifs fiscaux relevant, soit du régime applicable aux organismes (les associations loi de 1901 ne sont en principe pas soumises aux impôts commerciaux), soit d’incitations fiscales aux dons. En prévision 2023, le total de ces mesures, rattachées au programme 163, s’élève à plus de 3,37 Mds€ (chiffrage définitif 2020 au Rapport annuel de performance (RAP) 2021).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Jeunesse et vie associative Programme n° 163 Présentation stratégique PLF 2023 -->
 
 ##### Pour conforter les actions d’éducation populaire
 
@@ -2817,7 +2746,6 @@ L’éducation populaire est une démarche qui vise à assurer à chacun une for
 ##### INDICATEUR 3.1 : Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Jeunesse et vie associative Programme n° 163 81 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2856,7 +2784,6 @@ Le Service National Universel est un projet de société pour la jeunesse. Dans 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Jeunesse et vie associative Programme n° 163 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -2907,7 +2834,6 @@ Source des données  : OFAJ, OFQJ, AEFJS
 Mode de calcul : nombre de jeunes bénéficiaires ayant moins d’opportunité (JAMO) / nombre total de jeunes bénéficiaires soutenus par l’Office franco-allemand pour la Jeunesse (OFAJ), l’Office franco-québécois pour la Jeunesse (OFQJ) et l’Agence Érasmus + France jeunesse & sport (AEFJS). La qualification est opérée par les Offices. Par JAMO on entend des jeunes peu ou pas diplômés, des jeunes issus des quartiers prioritaires ou de zones rurales enclavées ou encore des jeunes scolarisés en réseaux d’éducation prioritaires. La notion de jeunes ayant moins d’opportunités est tirée du droit communautaire : elle est appréciée par rapport à leurs pairs dans une situation réputée comparable. La définition en est donnée dans le guide du programme européen Érasmus+ Jeunesse : « les jeunes ayant moins d’opportunités sont ceux qui se trouvent dans une situation dévalorisée par rapport à leurs pairs, parce qu’ils sont confrontés à une ou plusieurs situations ou obstacles ne leur permettant pas d’accéder de façon satisfaisante à l’éducation formelle et non formelle, à la mobilité transnationale et à la participation, la citoyenneté active, l’épanouissement personnel et l’intégration dans la société dans son ensemble ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Jeunesse et vie associative Programme n° 163 83 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2944,7 +2870,6 @@ L’indicateur 1.3 vise à déterminer la part de jeunes ayant réalisé dans un
 Pour 2023, la cible définie implique que 25 % des jeunes ayant accompli leur séjour de cohésion en 2022 auront réalisé leur mission d’intérêt général début 2023, la partie la plus importante de la cohorte ayant fait le séjour de cohésion pendant l’été.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Jeunesse et vie associative Programme n° 163 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 2 – Soutenir le développement de la vie associative
 
@@ -2985,7 +2910,6 @@ numérateur : nombre d’associations employant au plus deux salariés parmi ce
 dénominateur : nombre total d’associations ayant bénéficié d’une subvention au titre du FDVA dans le cadre du soutien à la formation des bénévoles.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Jeunesse et vie associative Programme n° 163 85 -->
 
 Sous indicateur 2.1.3 :
 
@@ -3036,7 +2960,6 @@ Nombre de contrôles effectués/nombre d’accueils avec hébergement déclarés
 On entend par contrôle les évaluations et contrôles sur place des accueils collectifs de mineurs. Les contrôles sur place s’effectuent sur la sécurité et la qualité.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Jeunesse et vie associative Programme n° 163 Objectifs et indicateurs de performance PLF 2023 -->
 
 Les accueils avec hébergement prennent en compte les séjours de vacances et les accueils de scoutisme tels que définis par l’article R.227-1 du code de l’action sociale et des familles.
 
@@ -3045,7 +2968,6 @@ Les accueils avec hébergement prennent en compte les séjours de vacances et le
 Il est prévu de revenir à la cible 2023 qui avait été définie pré crise sanitaire.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 87 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3086,7 +3008,6 @@ Il est prévu de revenir à la cible 2023 qui avait été définie pré crise sa
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Jeunesse et vie associative Programme n° 163 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p088-t226 pages=88 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3137,7 +3058,6 @@ Il est prévu de revenir à la cible 2023 qui avait été définie pré crise sa
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 89 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3174,10 +3094,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 91 -->
 
 ## Justification au premier euro
 
@@ -3210,7 +3128,6 @@ En 2023, la subvention versée par le programme au Fonds de coopération jeuness
 Le Compte d’engagement citoyen (CEC) est poursuivi. Il vise à reconnaître et valoriser l’engagement des bénévoles associatifs à travers l’octroi d’heures de formation citoyenne ou professionnelle adossées au compte personnel de formation (CPF). Les crédits seront consacrés à la couverture des droits à formation acquis par les bénéficiaires bénévoles, reconnaissant et valorisant ainsi leur engagement.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLF 2023 -->
 
 L’aide financière apportée par le ministère de l’Éducation nationale et de la Jeunesse (MENJ) aux centres régionaux d’information jeunesse (CRIJ) est est stabilisé sur le montant 2022.
 
@@ -3249,7 +3166,6 @@ Il est prévu de recruter 9 608 encadrants du SNU en 2023.
 L’encadrement des jeunes en SNU se compose des chefs de centre de séjour et de leurs adjoints (2 par centre), de cadres spécialisés (infirmières par exemple), de cadres et des tuteurs des jeunes (un tuteur pour 12 jeunes).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 93 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3302,7 +3218,6 @@ La totalité des emplois autorisés sur le P163 est destinée à la mise en œuv
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p094-t178 pages=94 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3354,7 +3269,6 @@ L’augmentation de la masse salariale provient essentiellement de la progressio
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 95 -->
 
 ### Dépenses pluriannuelles
 
@@ -3394,7 +3308,6 @@ L’exécution du programme 163 est réalisée en AE=CP. Néanmoins, des restes 
 Les restes à payer estimés pour la fin de l’exercice 2022 s’expliquent, pour l’essentiel, par des sommes qui resteront à couvrir au titre des conventions de mentorat, dont la complète exécution pourrait être, pour certaines d’entre elles, décalée au premier trimestre 2022 pour un montant estimé à 9 M€ et l’achat des tenues pour le SNU à commander en N-1 à hauteur environ de 9 M€.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -3430,7 +3343,6 @@ L’État soutient les dirigeants bénévoles dans leurs tâches et démarches a
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 97 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -3465,7 +3377,6 @@ Le FDVA est un fonds destiné à accompagner le secteur associatif, aux plans na
 Le FDVA s’adresse à l’ensemble des secteurs associatifs, à l’exception du champ sportif pour l’axe «  formation » (ANS).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLF 2023 -->
 
 - Formation des bénévoles - Fonds de développement de la vie associative (FDVA) : 8 075 852 € (AE=CP)
 
@@ -3498,7 +3409,6 @@ Ces crédits permettent la couverture des droits à formation mobilisés par les
 L’éducation populaire vise à développer les capacités de chacun en dehors des institutions de formation classique initiale ou continue, en complément de l’enseignement formel. Elle vise l’accès à l’autonomie, développe la citoyenneté et repose sur un enseignement par les pairs.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 99 -->
 
 Le ministère soutient, par le versement de subventions, les associations bénéficiant d’un agrément national de jeunesse et d’éducation populaire qui ont vocation à intervenir en direction de la jeunesse et/ou à développer des actions intergénérationnelles. Leur champ d’intervention est très large (loisirs, insertion, handicap, environnement, citoyenneté, etc.) et leur action d’éducation populaire concerne toutes les classes d’âge. Elles constituent un secteur déterminant au sein de la société civile, notamment pour répondre aux exigences de cohésion et d’insertion sociale, d’engagement des jeunes et de valorisation des actions de volontariat. Leurs relations avec les services de l’État doivent concilier leur autonomie et leur force d’innovation avec les grandes orientations de la politique ministérielle.
 
@@ -3533,7 +3443,6 @@ En 2023, cette politique bénéficiera d’une enveloppe complémentaire de 1,32
 Ce soutien se traduit par des subventions allouées soit à des fédérations nationales actives en matière de développement du bénévolat et d’engagement citoyen, soit pour des initiatives fédératrices ou innovantes en matière de développement de la vie associative, de dons et de mécénat : des structures telles que le Mouvement associatif, France Bénévolat ou encore le Réseau national des Maisons des associations sont ainsi subventionnées.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLF 2023 -->
 
 #### ACTION (15,0 %)
 
@@ -3570,7 +3479,6 @@ Les séjours de vacances et les accueils de loisirs ou de scoutisme constituent 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 101 -->
 
 Ces crédits (125 541 484 € en AE=CP) financent plusieurs dispositifs en faveur de la jeunesse et de l’éducation populaire et sont en hausse de 21,3 M€ par rapport à la LFI 2022, essentiellement sous l’effet du financement du dispositif « FONJEP Jeunes » (+14,4 M€).
 
@@ -3603,7 +3511,6 @@ Annoncé par le président de la République le 1er mars 2021 le dispositif « 
 Le mentorat permet de mettre en contact des jeunes de moins de 30 ans en quête de sens, avec des personnes expérimentées et volontaires (salariés, retraités, étudiants, etc.). Elles interagissent avec eux régulièrement pour leur donner des conseils, partager leur expérience ou encore leur mettre à disposition leurs connaissances et leurs réseaux, afin de les aider à bâtir un projet professionnel.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLF 2023 -->
 
 En 2023, le budget est stabilisé par rapport à 2022.
 
@@ -3636,7 +3543,6 @@ L’action en faveur de la francophonie est menée dans le cadre institutionnel 
 Depuis plus de 50 ans, l’Office Franco-allemand pour la jeunesse (OFAJ) favorise les échanges entre la France et l’Allemagne. Il s’agit d’un outil historique et précieux de promotion de l’idée européenne. Il soutient des projets d’échanges individuels et collectifs réalisés par des opérateurs : établissements d’enseignement, associations de jeunesse et d’éducation populaire, fédérations et clubs sportifs, centres de formation, collectivités. Les ministres en charge de la jeunesse en France et en Allemagne co-président le Conseil d’administration.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 103 -->
 
 La France et l’Allemagne y contribuent à parts égales. Le programme 163 « Jeunesse et vie associative » supporte l’intégralité de la contribution française à hauteur de 16 053 200 €.
 
@@ -3669,7 +3575,6 @@ Au niveau régional se trouvent les CRIJ (un par région depuis le 1er janvier 2
 Pour 2023, l’aide financière que le MENJ apporte aux CRIJ est stabilisé sur le montant 2022 à 3 927 923 € afin de poursuivre l’expérimentation actuellement menée dans deux régions (Pays de la Loire et Hauts de France).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLF 2023 -->
 
 ##### Les loisirs éducatifs des jeunes et métiers de l’animation : 10 078 244 € (AE=CP)
 
@@ -3700,7 +3605,6 @@ Les missions de l’INJEP se décomposent en deux axes principaux :
 - constituer un pôle de ressources et d’expertise pour l’ensemble des acteurs dans ces domaines et participer à diffuser les connaissances auprès de ces publics.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 105 -->
 
 Soutien logistique aux activités de jeunesse : 254 695 €
 
@@ -3740,7 +3644,6 @@ Pour l’année 2023, une nouvelle montée en charge est prévue.
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLF 2023 -->
 
 Une subvention pour charge de service public de 518,8 M€ est allouée à l’Agence du service civique en 2023. Cette subvention est en hausse par rapport à la LFI 2022 avec une enveloppe complémentaire de 20 M€.
 
@@ -3786,7 +3689,6 @@ Le développement de ces outils est aujourd’hui assuré par la Start-up d’É
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 107 -->
 
 Le budget pour la mise en œuvre du SNU s’établit à 140 M€. Il progresse de 30 M€ (dont +21,3 M€ de crédits HT2 et +8,7 M€ de crédits de T2) sous l’effet de la montée en charge du dispositif.
 
@@ -3817,7 +3719,6 @@ Les dépenses « support » : 5 M€
 Il s’agit notamment des dépenses de système d’information (site internet, inscription, gestion des missions d’Intérêt général (MIG)) réalisées par la Start-up d’État « engagement civique », de communication et d’évaluation.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3855,7 +3756,6 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » du p
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeunesse et vie associative Programme n° 163 109 -->
 
 <!-- tableau id=p109-t140 pages=109 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3884,7 +3784,6 @@ Ces 48 ETPT hors plafond ainsi que 8 ETPT sous plafond (contribution de l’É
 L’augmentation de +2 ETPT hors plafond provient d’une nouvelle répartition de crédits européens entre le fonctionnement et le personnel qui a permis la création d’un poste au pôle contrôle et procédure, ainsi que la pérennisation d’un second poste dans ce même pôle.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -3915,7 +3814,6 @@ L’Agence est placée sous la tutelle du ministère de l’Éducation nationale
 - d’un Comité national Érasmus+ qui réunit l’ensemble des parties prenantes au programme Érasmus+ jeunesse et sport, à qui sont présentés l’état d’avancement du programme et les problématiques rencontrées et d’un Comité permanent Érasmus+ qui réunit les deux agences nationales Érasmus+ (éducation formelle et non- formelle) et leurs tutelles respectives. Sa mission consiste à suivre les travaux communs menés, de partager les enjeux, difficultés et solutions mises en œuvre par chacun.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Jeunesse et vie associative Opérateurs Programme n° 163 111 -->
 
 Enfin, l’Agence du service civique s’appuie sur un réseau de délégués territoriaux pour porter son action son action au plus près du terrain. Les équipes en charge de cette coordination sont constituées de référents de l’Agence en Délégations Régionales Académiques à la Jeunesse, à l’Engagement et aux Sports (DRAJES) et dans les Services départementaux à la Jeunesse, à l’engagement et aux Sports (SDJES) rattachés aux Directions des Services Départementaux de l’Éducation Nationale (DSDEN). Ces référents sont les acteurs clé de la mise en œuvre et du développement du Service Civique, à la fois proche des volontaires et des structures d’accueil dont ils sont les interlocuteurs de proximité pour répondre à leurs questions et faciliter leurs démarches.
 
@@ -3942,7 +3840,6 @@ Pour l’année 2023, l’ambitieuse montée en charge est confirmée et devra s
 Pour 2022, l’écart entre la LFI et la SCSP renseignée dans le compte de résultat et les autorisations budgétaires s’explique par les crédits Plan de relance (201 M€) et par la réserve de précaution (19,8 M€).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3970,7 +3867,6 @@ Pour 2022, l’écart entre la LFI et la SCSP renseignée dans le compte de rés
 ##### MINISTRE CONCERNÉE : AMÉLIE OUDEA-CASTERA, MINISTRE DES SPORTS ET DES JEUX OLYMPIQUES ET PARALYMPIQUES
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeux olympiques et paralympiques 2024 Programme n° 350 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4011,7 +3907,6 @@ Le budget du COJO doit être à plus de 97 % assuré par des financements priv�
 Le financement public résiduel de 100 M€, dont 80 M€ à la charge de l’État, est destiné aux besoins de fonctionnement des jeux Paralympiques. Une première tranche de 25 M€ a été versée par l’État au COJO en 2022, le solde sera versé en 2023 (25 M€) et 2024 (30 M€).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Jeux olympiques et paralympiques 2024 Présentation stratégique Programme n° 350 115 -->
 
 ##### La Société de livraison des ouvrages olympiques (SOLIDEO)
 
@@ -4044,7 +3939,6 @@ La subvention SOLIDEO prévue pour 2023 se décompose ainsi en (i) une enveloppe
 ##### INDICATEUR 1.2 : Nombre d’ouvrages financés par le programme 350 dont l’équilibre budgétaire est préservé
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeux olympiques et paralympiques 2024 Programme n° 350 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4077,7 +3971,6 @@ Pour 2020 et les années suivantes, qui voient le lancement des chantiers de tra
 À partir de 2022, soit deux ans avant l’organisation des Jeux, il est intéressant d’ajouter un nouveau sous-indicateur, mesurant le niveau de réalisation d’un autre jalon : la livraison de l’ouvrage.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Jeux olympiques et paralympiques 2024 Programme n° 350 117 -->
 
 #### INDICATEUR
 
@@ -4119,7 +4012,6 @@ En 2023, doivent commencer les travaux de climatisation de l’Accor Arena de Be
 L’essentiel des équipements auront été réceptionnés en 2023, dont les plus importants : l’Arena Porte de La Chapelle, le Stade de France rénové, le stade Yves du Manoir et la Marina de Marseille. Certains ouvrages, notamment des sites d’entraînement à moderniser, seront livrés avant la fin avril 2024, sauf trois d’entre eux qui concernent la phase d’héritage.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeux olympiques et paralympiques 2024 Programme n° 350 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -4147,7 +4039,6 @@ L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer u
 Cet indicateur pourra être renseigné pour la première fois après le CA de la SOLIDEO de décembre 2022 au cours duquel sera présentée une nouvelle maquette budgétaire de l’Établissement.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Jeux olympiques et paralympiques 2024 Programme n° 350 119 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4188,7 +4079,6 @@ Cet indicateur pourra être renseigné pour la première fois après le CA de la
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Jeux olympiques et paralympiques 2024 Programme n° 350 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p120-t226 pages=120 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4230,7 +4120,6 @@ Cet indicateur pourra être renseigné pour la première fois après le CA de la
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 121 -->
 
 ## Justification au premier euro
 
@@ -4265,7 +4154,6 @@ Le gouvernement a décidé de conduire et de financer un ensemble de 13 études 
 Quatre ministères seront cofinanceurs de ces études, dont le ministère des Sports et des Jeux Olympiques et Paralympiques, qui en prendra cinq à sa charge. Après avoir consacré 0,1 M€ en 2022, l’effort consenti est de 0,06 M€ en 2023.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -4301,7 +4189,6 @@ Le solde prévisionnel des engagements non couverts par des paiements au 31 déc
 Compte tenu de l’inscription des AE de façon anticipée par rapport aux CP, il n’y a pas de clé d’ouverture des CP sur AE nouvelles 2023, la totalité des CP ouverts en 2023 (ainsi qu’une partie des CP à ouvrir en 2024) devant être consacrée à apurer les restes à payer constatés à fin 2022.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 123 -->
 
 ### Justification par action
 
@@ -4349,7 +4236,6 @@ Les droits de vote au conseil d’administration de la SOLIDEO sont proportionne
 Une subvention de 18,50 M€ (AE=CP) est prévue au titre de 2023. Cette subvention est principalement consacrée à financer la masse salariale de l’établissement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4393,7 +4279,6 @@ Le financement public résiduel, de 100 M€ (80 M€ à la charge de l’Éta
 Une deuxième tranche de la contribution de l’État est inscrite au projet de loi de finances pour 2023 à hauteur de 25 M€.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 125 -->
 
 <!-- tableau id=p125-t156 pages=125 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4444,7 +4329,6 @@ Le financement des dispositifs relevant du programme d’héritage de l’État 
 Cette action, créée dans le PLF 2021 et intitulée « Autres dépenses liées aux Jeux olympiques et paralympiques », vise à permettre à l’État de couvrir des dépenses liées à l’organisation des Jeux olympiques et paralympiques non prises en charge par la SOLIDEO ni le COJO.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p126-t179 pages=126 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4471,7 +4355,6 @@ Ces crédits permettront au ministère des Sports et des Jeux Olympiques et Para
 Le montant de 60 000 € inscrit au PLF 2023 représente la deuxième tranche de dépenses relatives à ces études.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 127 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4504,7 +4387,6 @@ Le montant de 60 000 € inscrit au PLF 2023 représente la deuxième tranche 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p128-t140 pages=128 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -4523,7 +4405,6 @@ Le montant de 60 000 € inscrit au PLF 2023 représente la deuxième tranche 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Jeux olympiques et paralympiques 2024 Opérateurs Programme n° 350 129 -->
 
 ## Opérateurs
 
@@ -4566,7 +4447,6 @@ Les droits de vote des 13 cofinanceurs au conseil d’administration sont propor
 La Société de livraison des équipements olympiques (SOLIDEO) est entrée depuis 2021 dans une nouvelle phase de son activité, celle de la supervision des chantiers après celle de la planification des opérations et de l’attribution des marchés de travaux.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Jeux olympiques et paralympiques 2024 Programme n° 350 Opérateurs PLF 2023 -->
 
 Malgré la crise sanitaire qui a conduit à un mois de suspension des travaux au printemps 2020, puis à leur reprise progressive, aucune dérive du calendrier n’est à déplorer et les objectifs de livraison de l’ensemble ouvrages dans les délais requis sont maintenus.
 

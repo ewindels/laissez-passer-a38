@@ -42,7 +42,6 @@ Sénateurs
 (1) Cette commission est composée de : Mme Sophie Primas, présidente ; M. Alain Chatillon, Mme Dominique Estrosi Sassone, M. Patrick Chaize, Mme Viviane Artigalas, M. Franck Montaugé, Mme Anne-Catherine Loisier, MM. Jean-Pierre Moga, Bernard Buis, Fabien Gay, Henri Cabanel, Franck Menonville, Joël Labbé, vice-présidents ; MM. Laurent Duplomb, Daniel Laurent, Mme Sylviane Noël, MM. Rémi Cardon, Pierre Louault, secrétaires ; M. Serge Babary, Mme Martine Berthet, M. Jean-Baptiste Blanc, Mme Florence Blatrix Contat, MM. Michel Bonnus, Denis Bouad, Yves Bouloux, Jean-Marc Boyer, Alain Cadec, Mme Anne Chain-Larché, M. Patrick Chauvet, Mme Marie-Christine Chauvin, M. Pierre Cuypers, Mmes Marie Evrard, Françoise Férat, Catherine Fournier, M. Daniel Gremillet, Mme Micheline Jacques, M. Jean-Marie Janssens, Mmes Valérie Létard, Marie-Noëlle Lienemann, MM. Claude Malhuret, Serge Mérillou, Jean-Jacques Michau, Mme Guylène Pantel, MM. Sebastien Pla, Christian Redon-Sarrazy, Mme Évelyne Renaud-Garabedian, MM. Olivier Rietmann, Daniel Salmon, Mme Patricia Schillinger, MM. Laurent Somon, Jean-Claude Tissot.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -87,7 +86,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - C. L’ARTICLE 55 A PERMIS D’AUGMENTER LA PRODUCTION DE LOGEMENT SOCIAL — p. 54
@@ -138,7 +136,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
       - (3) Les communes touristiques et les contraintes d’urbanisme : littoral et montagne — p. 98
@@ -184,7 +181,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL : LA LOI SRU, NI TOTEM NI TABOU, POUR UN OBJECTIF
 
@@ -199,7 +195,6 @@ Le projet de loi 4D, qui sera discuté au Sénat début juillet, apportera plusi
 S’inscrivant après les rapports de la Cour des comptes, à la demande de la commission des finances du Sénat, et de la Commission nationale SRU à la demande du Gouvernement, les rapporteurs ont voulu se mettre à l’écoute de l’expérience des maires. Une consultation a été lancée sur le site du Sénat à laquelle plus de 300 maires ont répondu. De nombreux autres ont pris contact directement. L’ensemble de ces contributions forme une sorte de « cahier de doléances » de la loi où figurent des exemples concrets et vécus, des critiques mais aussi des propositions.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Bien que majoritairement déficitaires et carencés, 70 % des maires, qui ont répondu, considèrent que la loi SRU est « utile ». Mais ils sont également 70 % à la juger difficile à appliquer, inefficace ou irréaliste. Comment concilier les deux côtés d’une même réalité, c’est tout l’objet du rapport.
 
@@ -212,7 +207,6 @@ Bien que majoritairement déficitaires et carencés, 70 % des maires, qui ont r�
 La loi SRU est une loi de rupture par rapport à plusieurs décennies de politique d’urbanisation. L’industrialisation, l’exode rural puis les grands projets voulus par l’État après-guerre et jusque dans les années 1970, ont dessiné des espaces spécialisés où le logement social était concentré. La loi SRU, en exigeant sa répartition homogène sur le territoire, marque un tournant. Cela a été trop peu souligné. Cela veut donc dire qu’il n’est pas possible en 20 ou 25 ans de gommer parfois plus d’un siècle d’urbanisme. Le rattrapage est long, voire de très longue haleine. De plus, il transforme les communes. Cela veut donc dire également - et c’est très important - qu’une commune déficitaire n’est pas nécessairement une commune récalcitrante mais plutôt une commune qui a un rattrapage plus compliqué à effectuer. Cette situation a été aggravée par deux décisions. L’objectif a été défini de manière plus mathématique que pratique, toutes les communes devant atteindre la moyenne de 20 %. Et, en 2013, un objectif de 25 % en 2025 a été décrété de manière incantatoire sans vraiment donner le temps aux maires d’y parvenir : 5 points de plus en seulement trois ans ! C’était quasiment impossible dès le départ. Tout le monde le savait. D’ailleurs aujourd’hui, plusieurs travaux montrent que, pour beaucoup de communes, il est
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 ## impossible d’atteindre l’objectif à moyen terme même en construisant massivement des logements sociaux.
 
@@ -231,7 +225,6 @@ Après 30 ans de débats parlementaires, puisque la loi d’orientation sur la v
 La loi SRU a permis de produire plus de logements sociaux. La moitié des 1,8 million de logements sociaux construits en France depuis 20 ans ont été construits dans les communes déficitaires. Par ailleurs, depuis le début de la loi, les objectifs triennaux ont toujours été dépassés alors qu’ils sont passés de 62 000 durant la période 2002-2004 à 196 000 au cours des années 2017-2019.C’est une indéniable réussite, la loi SRU s’affirme comme une loi de production de logements sociaux. La loi SRU a en outre permis une répartition plus homogène des logements sociaux sur le territoire. On constate une meilleure répartition des logements sociaux entre communes mais aussi à l’intérieur des communes elles-mêmes. Les chercheurs parlent de déségrégation alors que le logement social était très concentré.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Est-ce que la loi SRU est responsable à 100 % de ce résultat ? Non, mais les économistes constatent un réel impact lorsqu’ils étudient les communes juste en dessous et juste au-dessus du seuil de la loi. Il faut également tenir compte du contexte. La production HLM était à un point bas à la fin des années 1990. L’histoire des communes est une donnée importante comme d’ailleurs leur dynamique démographique. Mais c’est peut-être la crise de 2008 qui a marqué un tournant. Beaucoup de maires ont pris conscience que leur population avait besoin de logements sociaux dans un contexte de flambée des prix immobiliers. C’est aussi à partir de la crise de 2008 que s’est développée massivement la VEFA-HLM qui permet aux bailleurs d’acheter une partie, 30 à 40 %, d’un programme en vente en l’état futur d’achèvement monté par un promoteur privé. Aujourd’hui, la moitié des logements sociaux sont produits dans des programmes mixtes avec cette méthode.
 
@@ -244,7 +237,6 @@ En revanche, la loi SRU n’a pas permis de faire progresser la mixité sociale 
 Il est important de comprendre pourquoi. La première raison est que le logement social français, fondé sur un modèle universel, est accessible à 70 % des Français. Quand on crée des logements sociaux, on ne loge donc pas que les plus pauvres. Ensuite, 60 % des ménages modestes vivent dans le parc privé comme locataires ou propriétaires. On constate également une paupérisation des quartiers où il y a beaucoup de logements sociaux. Concernant les nouveaux logements, il y aurait deux principales explications : des loyers plus chers en raison d’un équilibre économique plus difficile à atteindre et des attributions de proximité. Quand on crée du logement social, la population déjà présente profite de meilleures conditions de logement.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Au final, la loi SRU n’a donc pas été un outil suffisant pour traiter la question de la mixité sociale. Les travaux de recherche ou de l’Institut Montaigne montrent qu’il faudrait, à côté du logement et de rénovation urbaine, mener des politiques plus volontaristes en faveur de la mixité sociale et de la mobilité résidentielle pour favoriser des parcours ascendants. En résumé, marcher sur deux jambes : l’humain et l’urbain.
 
@@ -257,7 +249,6 @@ Le rapport formule 25 propositions autour de quatre axes : conserver l’objecti
 20 ans après, l’utilité de la loi est reconnue. Sans faire l’unanimité, ses objectifs sont mieux compris. Il faut donc privilégier une certaine stabilité, conserver un objectif de 20 ou 25 % de logements sociaux parmi les résidences principales dans les communes sans créer un objectif infra-communal dans les grandes villes, pour ne pas complexifier, et sans transférer l’objectif au niveau de l’intercommunalité, ce qui le viderait de son sens. Il est ensuite proposé de revenir à un rattrapage glissant, réaliste, sans date butoir. Afin de ne pas dénaturer la loi, il n’est pas possible de retenir un rattrapage en flux, c’est-à-dire ne reposant que sur les constructions neuves. Il convient de conserver un rattrapage en stock mais en définissant un flux annuel sur la base d’un contrat. Il convient également de stabiliser l’inventaire des logements pris en compte sous réserve d’ajustements à la marge et locaux. Enfin, conformément à la jurisprudence du Conseil constitutionnel, aucune sanction automatique ou non proportionnée ne doit être prononcée.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ### B. ADAPTER SANS EXONÉRER, DIFFÉRENCIER POUR ENCOURAGER
 
@@ -266,7 +257,6 @@ Le contrat de mixité sociale (CMS) et le couple maire-préfet doivent devenir l
 Il faut ensuite de supprimer les sanctions inefficaces et contre-productives. Cela a été démontré par la Cour des comptes. La reprise du droit de préemption ou des permis de construire est peu utilisée et inefficace. Les préfets n’ont pas les moyens de l’exercer. Ils ne font pas mieux que les maires. Les bailleurs ne veulent d’ailleurs pas construire dans ces conditions dans une commune. De même, interdire la production de logements intermédiaires dans une commune carencée ne punit que les habitants qui ont encore moins de chance d’accéder à un logement abordable. Enfin, le pire peut-être est la reprise des attributions. Pour les maires et leurs habitants, c’est la double peine ! Non seulement on leur demande de trouver un terrain, de subventionner le bailleur et de garantir l’emprunt mais en plus aucun logement n’est attribué aux habitants ! C’est l’inverse de ce qu’il faudrait faire pour favoriser l’acceptabilité démocratique.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Différencier et encourager sont également essentiels. Il faut faire confiance aux territoires et favoriser l’expérimentation d’une mutualisation intercommunale. Un exemple très récent a été autorisé à Poitiers. Il pourrait être diffusé plus largement auprès des EPCI volontaires.
 
@@ -283,7 +273,6 @@ Ensuite, une surpondération des logements PLAI, c’est-à-dire les plus sociau
 Réduire les effets du surloyer dans les territoires pauvres tout en assurant une rotation plus rapide des logements sociaux dans les communes aisées serait cohérent avec l’objectif fixé. Enfin, les dépenses en faveur de la mixité sociale dans l’éducation, le sport ou la santé pourraient être déduites du prélèvement SRU.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ### D. LEVER LES OBSTACLES À LA CONSTRUCTION DE LOGEMENTS SOCIAUX
 
@@ -300,7 +289,6 @@ Agir pour le logement social, cela veut aussi dire compenser à des bailleurs af
 En dernier lieu, impliquer les citoyens en facilitant la reconnaissance des associations locales qui font de l’intermédiation locative et le conventionnement des logements privés. Pourquoi ne pas créer un « bail social de long terme » dans les communes déficitaires qui, à l’exemple du bail rural de long terme, permettrait en échange d’un conventionnement sur 18 ou 25 ans d’avoir d’importants avantages en termes d’IFI ou de droits de succession ?
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # 25 PROPOSITIONS POUR FAIRE DE LA LOI SRU UN OBJECTIF MIEUX ACCEPTÉ
 
@@ -339,7 +327,6 @@ En dernier lieu, impliquer les citoyens en facilitant la reconnaissance des asso
 - Lier la décision de carencement au non-respect les obligations du CMS.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 \8. Supprimer les sanctions inefficaces et contreproductives : la reprise du droit de préemption, des permis de construire et des attributions, la possibilité de conventionner avec un bailleur social, l’interdiction de créer des logements intermédiaires.
 
@@ -376,7 +363,6 @@ En dernier lieu, impliquer les citoyens en facilitant la reconnaissance des asso
 ## 16. Augmenter la rotation des logements sociaux dans les territoires riches.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 \17. Déduire du prélèvement SRU les dépenses en faveur de la mixité sociale dans le domaine de l’éducation, du sport ou de la santé.
 
@@ -399,7 +385,6 @@ En dernier lieu, impliquer les citoyens en facilitant la reconnaissance des asso
 \25. Développer le conventionnement dans le parc privé en créant un bail solidaire de long terme d’une durée de 18 à 25 ans et ouvrant aux mêmes avantages fiscaux que le bail rural à long terme.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 # PRÉSENTATION DE L’ARTICLE 55 DE LA LOI SRU
 
@@ -410,7 +395,6 @@ Les communes « concernées » par l’article 55 sont celles qui dépassent un 
 Les communes concernées à partir de 2015 bénéficient d’un peu plus de temps. Certaines communes peuvent être exemptées en cas d’inconstructibilité de plus de 50 % de leur territoire urbanisable, de faible demande de logements sociaux ou du manque de transports en commun.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Ce taux de logements locatifs sociaux est calculé par rapport au total des résidences principales. Les différentes catégories de logement pouvant figurer dans l’inventaire des logements locatifs sociaux sont définies par la loi. Il s’agit pour l’essentiel des logements locatifs proposés par les bailleurs sociaux et de logements en foyers. Certains logements locatifs privés conventionnés ou en intermédiation ainsi qu’en accession sociale à la propriété peuvent être également intégrés.
 
@@ -421,7 +405,6 @@ Les communes déficitaires qui ne remplissent pas leurs objectifs à la fin d’
 Selon le bilan national 2019, 125 agglomérations et 214 EPCI représentant 7 907 communes entrent dans le champ de la loi. Au sein de cet ensemble, 2 070 communes sont dites « concernées SRU » en raison de leurs populations. 1 065 communes sont déficitaires. 280 communes ont été carencées.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 # INTRODUCTION
 
@@ -442,7 +425,6 @@ Outre le travail traditionnel de documentation, d’audition et de visites de te
 [^1]: 1 Rapport à la ministre du logement du 27 janvier 2021. 2 L’application de l’article 55 de la loi SRU, février 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Les rapporteurs leur adressent leurs plus vifs remerciements pour avoir pris le temps de contribuer au travail du Sénat et assurer ainsi des remontées de terrain pragmatiques loin des clichés dans lesquels certains voudraient enfermer les maires et leurs communes dès lors qu’ils n’atteignent pas encore les objectifs fixés.
 
@@ -461,7 +443,6 @@ Elles proposent ensuite d’adapter la loi sans exonérer les communes de leurs 
 Ces propositions sont faites dans un esprit pragmatique afin de trouver un équilibre, un compromis, afin que la loi SRU, dans ses objectifs de diffusion du logement social et de mixité, comme dans ses déclinaisons, apparaisse de plus en plus comme un objectif mieux accepté.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 ### Focus sur la consultation des maires
 
@@ -472,7 +453,6 @@ Plus de 50 % des communes sont entrées dans les dispositifs dès 2000 ou 2001 e
 Bénéficiez-vous de périodes triennales au-delà de 2025 ?
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 77 % des communes qui ont répondu sont déficitaires, mais 17,6 % avaient atteint leur objectif dès l’origine et 5,5 % y sont parvenues grâce à un rattrapage.
 
@@ -487,7 +467,6 @@ Parmi les communes déficitaires ayant répondu, 42,4 % sont carencées, soit un
 [^32]: 32 % des communes sont exonérées du prélèvement en raison de leur déficit en logements sociaux. 55 % d’entre elles bénéficient de la dotation de solidarité urbaine (DSU) et disposent déjà d’un volume significatif de logements sociaux, et 45 % sont exonérées pour trois ans, car elles viennent d’entrer dans le dispositif.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 ## I. 20 ANS, LE TEMPS D’UNE ÉVALUATION DÉPASSIONNÉE ?
 
@@ -522,7 +501,6 @@ Le logement social est un logement locatif qui s’opposerait à l’aspiration 
 Ces grandes divisions restent bien présentes et on les retrouve dans les remontées des maires. Certains d’ailleurs dans un moment d’emportement ont pu, devant vos rapporteurs, qualifier cette loi de « soviétique ».
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 On sait cependant que la réalité et les pratiques dépassent ces clivages. En France, le logement social a été largement promu par les entreprises pour leurs salariés notamment à travers le 1 % logement, créé en 1943 par le patronat du Nord et devenu aujourd’hui le groupe Action Logement. Ce modèle forgé après-guerre explique d’ailleurs qu’environ 70 % des Français soient éligibles. La France a adopté un modèle dit « universel »  du logement social et non « résiduel » qui ne viserait à loger que les personnes les plus en difficulté comme dans d’autres pays.
 
@@ -535,7 +513,6 @@ Isabelle Pargade, maire d’Hasparren, Pyrénées-Atlantiques, 7 % de LLS : « A
 Christian Siman, maire de La Crau, Var, 8 % de LLS : « Le taux de réalisation de 25 % n’est ni réaliste ni souhaitable. Un logement social ne rapporte pas d’argent aux communes, mais consomme des services (écoles, crèches, stades...). Une partie des populations éligibles nécessite un accompagnement important. Par ailleurs, exiger qu’un quart de la population soit locataire de son logement n’est pas forcément très pertinent. Le dispositif de la loi SRU devrait au contraire privilégier l’accession sociale : les PSLA et BRS devraient être encouragés. Les objectifs devraient être recentrés sur les flux et non sur le stock de logements en tenant compte des besoins propres à chaque ville. »
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 ## b) Surveiller et punir
 
@@ -546,7 +523,6 @@ Cette approche a été ressentie comme une violence et bien souvent comme une in
 Olivier Guirou, maire de La Fare-les-Olivier, Bouches-du-Rhône, 9 % de LLS : « L’État a été responsable du logement social dans les communes jusqu’à la loi SRU. Dans ma commune il n’a réalisé aucun logement social et "tout d’un coup", quand ce sont les communes qui en ont eu la compétence, il a dit "vous avez trop de retard (à cause de qui ?), vous devez payer". On a vraiment l’impression que ces pénalités ne servent qu’à équilibrer les comptes de la DDTM. Alors qu’à La Fare-les-Oliviers on a une grande volonté depuis 15 ans de faire du logement social (300 logements sociaux réalisés). À tel point qu’on oblige les opérateurs, grâce à notre règlement du PLU, à faire 50 % de logement social dans chaque opération. De plus, cette obligation de faire du logement implique de nouvelles crèches, de nouvelles écoles, du périscolaire supplémentaire, de nouvelles routes  etc., avec une aide de l’État (Dotation de soutien à l’investissement local - DSIL) insignifiante. Enfin comment notre commune pourrait-elle rattraper l’incurie de l’État en construisant 800 logements sociaux d’un coup pour un village de 9 000 habitants ? Merci pour votre questionnaire. »
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Brigitte Bochaton, maire de Jacob-Bellecombette, Savoie, 37 % de LLS : « IL FAUT ARRÊTER DE STIGMATISER LES MAIRES ET SURTOUT ÉVITER DE FAIRE UN COPIER-COLLER AVEC PARIS ET LA RÉGION PARISIENNE ! ! ! Le logement social en province c’est du véritable logement social il se fait régulièrement en sachant qu’une construction c’est long surtout lorsqu’il y a des recours. Mais il est inutile de PUNIR les maires qui prennent souvent la suite d’un héritage très lourd qu’ils vont devoir assumer. Il serait bien aussi que les techniciens de l’État comprennent que CONSTRUIRE cela prend du temps... Par exemple, pour construire une ZAC de 250 logements il faut parfois plus de 10 ans. C’est ce que j’ai vécu, alors il serait bien que nos administratifs et élus qui ne vont pas sur le terrain se disent qu’entre les calculs savants et les statistiques qu’ils produisent il y a celles et ceux qui chaque jour travaillent sur un chantier pour construire... mais que "Paris ne s’est pas fait en un jour"… la preuve ! ! ! À Paris le logement social c’est tout une histoire qui ne concerne malheureusement pas la province. Ne pas l’oublier Mesdames les Sénatrices et Messieurs les Sénateurs ! Éviter de produire encore des lois compliquées, les lois s’entassent et ne servent à rien ! Passons de l’abstrait au concret c’est ça l’urgence d’aujourd’hui ! Merci »
 
@@ -563,7 +539,6 @@ Cette situation est très mal vécue par les maires d’autant qu’ils ne sont 
 Parfois même, et vos rapporteurs en ont rencontré plusieurs exemples, les maires sont montrés du doigt et punis alors qu’ils n’ont jamais autant construit de logements sociaux. Caricaturer n’aide pas à dialoguer. Il faudrait au contraire encourager les maires et reconnaître leurs efforts, avoir une véritable « reward policy ».
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Yannick Fetiveau, maire de Pont-Saint-Martin, Loire-Atlantique : « - Une diminution des objectifs pour des communes SRU isolées dans leur EPCI. Les objectifs sont inatteignables et engendrent un aménagement non maîtrisé de la commune avec le cumul des opérations programmées avec 35 % de LLS et l’ajout des divisions parcellaires. Exemple à Pont Saint-Martin : 645 logements en 6 ans pour 276 log programmés au PLU. --> saturation des équipements publics
 
@@ -584,7 +559,6 @@ Exemple Pont St Martin : Obj PLU/6ans : 276 log --- Réalisés : 288 log dont 38
 - Augmenter le nombre de communes SRU avec une diminution des objectifs pour chacun en périurbain. Actuellement, des communes plus éloignées de la métropole ne sont pas intégrées dans l’unité urbaine. Pour autant, elles bénéficient du train par exemple et sont donc plus enclines à accueillir de nouvelles populations sans moyen de locomotion. Quel manque d’équité dans les secteurs périurbains ! Il faut reconsidérer ce concept d’appartenance à l’unité urbaine et travailler sur la périurbanité au sens large.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Conclusion : Pour la période 2020/2022, j’ai une obligation de rattrapage de 245 LLS en trois ans pour un PLU qui prévoit 276 logements en 6 ans avec de surcroît sans doute une impossibilité de réaliser un lotissement de 150 logements avec 35 % de LLS au regard de l’inventaire biodiversité et ZH en cours. Si nous ajoutons le ZAN, autant lancer "un TGV à grande vitesse face à un mur". Cette loi dont nous épousons les fondements doit être révisée. Il y a urgence pour nos territoires. Décongestionnons, décentralisons, expérimentons ! Les maires de bonne volonté ne sont pas accompagnés. Au contraire, ils sont mis en carence avec des pénalités supplémentaires et une perte de droits (gestion des DIA et attribution des LLS). Quant à la sanction supplémentaire de 30 % de mixité sur les opérations de plus de 10 logements lors de la mise en carence, elle contribue à l’augmentation du prix de sortie des appartements lors de la vente. Cette sanction n’est pas égalitaire, elle exclut les CSP intermédiaires notamment avec un coût du foncier en très forte évolution dans les communes périurbaines (+ 20 %). L’aménagement du territoire s’inscrit sur de la programmation dans le temps. La temporalité des périodes triennales est incompatible. Il faut sur des petites communes entre 3 et 5 ans pour sortir une opération. Il est impossible de rattraper l’histoire d’une commune en 9 années d’autant que l’on comptabilise l’ensemble des constructions nouvelles en diffus. En multipliant par 2,5 le nombre de LLS en six ans, nous progressons très peu avec la multiplication des résidences principales nouvelles en diffus. L’objectif des 25 % est totalement inapproprié pour des communes isolées à fort potentiel foncier dans les villages notamment. Je suis à la disposition de votre commission d’évaluation pour apporter toute mon analyse de cette situation que je qualifie de "kafkaïenne". Ma commune est un cas d’école. »
 
@@ -601,7 +575,6 @@ Son principal outil est le logement social et l’instauration d’un objectif q
 Mais l’outil est en réalité trop grossier pour parvenir à ces fins. C’est caricaturer le logement social que de l’assimiler à la fois à la pauvreté et aux problèmes sociaux ou de sécurité alors que 70 % de la population est éligible. Dans bien des communes pauvres, les locataires du parc privé sont plus fragiles que ceux du parc public. Construire ou détruire des logements sociaux, déplacer des populations ne suffit pas à régler les difficultés rencontrées même si c’est un adjuvant puissant comme l’a montré la politique de rénovation urbaine.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 ## b) Un objectif de 25 % en 2025 plus incantatoire qu’objectif
 
@@ -616,7 +589,6 @@ C’est déjà Louis Besson qui va, en 1990, franchir une étape importante en a
 [^1]: 1 Journée d’études du comité ministériel d’histoire, avec le soutien de l’Union sociale pour l’habitat, vendredi 22 janvier 2021 : « L’article 55 de la loi SRU, 20 ans après. Rééquilibrer l’offre de logement entre les territoires, ambitions et controverses ».
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Mais les recherches montrent aussi que cette idée de quota ou de seuil proviendrait des politiques de peuplement des grands ensembles où, dans les années 1970, les pouvoirs publics ont notamment voulu limiter la présence de familles d’Afrique du Nord à 15 ou 20 % des logements1, politique qui aurait été ensuite poursuivie dans les attributions des bailleurs sociaux.
 
@@ -635,7 +607,6 @@ Mais à plus grande échelle, c’est la révolution industrielle et l’exode r
 [^1]: 1 Fatiha Belmessous, « Du "seuil de tolérance" à la "mixité sociale" : répartition et mise à l’écart des immigrés dans l’agglomération lyonnaise (1970–2000) », Belgeo : Revue Belge de Géographie, National Committee of Geography of Belgium, Société Royale Belge de Géographie, 2014.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Par ailleurs, vivre dans les mêmes lieux n’est pas nécessairement synonyme de « vivre ensemble » ou de mixité. Dans son essai intitulé L’impasse de la métropolisation1, l’historien Pierre Vermeren qui dénonce la scission spatiale des métropoles et de leurs élites par rapport au reste du pays, jette un regard sans affect sur la réalité de cette vie en commun : « La France du XIXe siècle qui s’est prolongée par certains aspects jusqu’aux années 1970, selon les régions et les milieux, était un pays dans lequel les élites étaient dispersées dans le peuple : elles vivaient non pas comme le peuple, mais avec le peuple, par un contact quotidien ».
 
@@ -650,7 +621,6 @@ Les travaux sociologiques, notamment anglo-saxons, tendraient plutôt à montrer
 [^1]: 1 Gallimard, collection Le débat, Paris, 2021, 108 p.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 ### B. L’APPLICATION DIFFICILE D’UNE LOI AUX OBJECTIFS DÉSORMAIS
 
@@ -673,7 +643,6 @@ Parallèlement, l’État est aussi à l’origine du développement des métrop
 [^1]: 1 Pierre Vermeren, L’impasse de la métropolisation, op.cit.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 550 000 cadres et professions libérales selon l’INSEE en 1954 sur 19,5 millions d’actifs - succède une véritable classe sociale forte de 4,7 millions de personnes en 2020 qui se concentre dans des métropoles. Et Pierre Vermeren, qui pointe tous les méfaits de ce modèle aussi bien au plan social qu’économique ou politique, de s’interroger : « Mais comment réparer une société dont les élites ont fait sécession ? »
 
@@ -684,7 +653,6 @@ Christel Royer, Maire de Le Perreux-sur-Marne, Val-de-Marne, 12 % de LLS : « Fi
 Henri Baile, maire de Saint-Ismier, Isère, 11 % de LLS : « La loi SRU n’est pas applicable aux communes comme Saint-Ismier qui sont situées en dehors du périmètre immédiat de l’agglomération. Le prix du foncier est un frein pour les opérateurs et la commune n’a pas les moyens, seule, de porter et de financer le foncier qui serait nécessaire à une production significative de logements sociaux. Au regard de la carence et pour faire face aux objectifs SRU, il faudrait que soient construits 432 logements sociaux d’ici 2025. Cet objectif est totalement inatteignable pour de multiples raisons. En restant sur une part raisonnable de 30 % de social dans les programmes, cela impliquerait la construction de plus de 1 440 logements. Ceci sans compter les conséquences de la loi ALUR et la suppression du COS qui ont pour effet de multiplier les divisions parcellaires, réduisant ainsi le taux de logements sociaux de la commune. Cela représenterait une croissance de 60 % de la population. Cela engendrerait inévitablement une consommation importante de foncier agricole et naturel. Il est illusoire d’imaginer que la densification du bâti existant pourrait produire ce résultat. D’autant que la règle du « zéro artificialisation nette des sols » ne le permet pas. Si on suit la logique, il faudrait démolir des quartiers entiers dans le parc résidentiel privé et reconstruire des logements sociaux en masse. Ce n’est pas réaliste et déconnecté de toute réalité.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Il n’est en aucun cas question de réserver la commune aux propriétaires, mais le cadre de vie est un élément majeur de la vie des Français. Il paraît inconcevable que des décisions technocratiques, à destination des villes et des banlieues puissent impacter le cadre de vie des Ismérusiens. Il en va de la responsabilité des élus locaux. Passer de 7 200 à 11 500 habitants, consommer du foncier agricole, ne pas avoir les moyens de financer les équipements publics nécessaires, ne pas avoir les moyens d’accueillir et d’intégrer cette population, telles sont les conséquences de la loi SRU pour Saint-Ismier. Faire porter une pénalité financière pour carence est totalement cynique, car c’est priver la commune d’une ressource qui lui permettrait d’acquérir du foncier pour proposer des baux à construction ou un autre montage, à des bailleurs sociaux et donc construire du logement. L’analyse et les décisions devraient être conduites au niveau local, par des acteurs locaux qui connaissent et maîtrisent le territoire. »
 
@@ -701,7 +669,6 @@ Beaucoup de maires admettent aujourd’hui assez aisément qu’il faille constr
 [^1]: 1 La loi SRU et les quotas de logements sociaux : bilan et perspectives, Sandrine Levasseur, Revue française des affaires sociales 2016/3, pages 113 à 149.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Toutes ces demandes montrent en fait que l’un des principaux objectifs de la loi, c’est-à-dire non seulement de développer le logement social, mais également dans assurer une certaine homogénéité sur le territoire, n’est pas complètement accepté.
 
@@ -720,7 +687,6 @@ Lorsque nous sommes arrivés à la tête de la mairie de Poulx en 2014, il n’y
 Il nous semble donc particulièrement important de ne pas porter et voir mis en œuvre des projets de plus de 20/25 logements sociaux qui puissent se fondre dans le cadre de vie de notre village. Nous avons par ailleurs actuellement trois programmes qui pourraient porter ce chiffre à 170 environ dans les 3/4 ans à venir. Mais nous serons encore loin de l’objectif qui lui aura encore augmenté entre temps du fait de l’apport de population.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Notre village, porte d’entrée de la réserve de biosphère Unesco et des Gorges du Gardon, poumon vert de l’agglomération nîmoise, avait fait le choix de garder un environnement et un cadre de vie « naturels » ; les constructions n’étaient possibles que sur des terrains de 1 250 m².
 
@@ -735,7 +701,6 @@ Je pense que les logements sociaux réalisés et les projets à venir montrent q
 Louis Bonnet, maire de Mazan, Vaucluse, 5 % de LLS : « Supprimer les pénalités trop lourdes pour les communes carencées. Supprimer l’obligation de créer les logements sociaux basée sur les résidences principales existantes, ne créer l’obligation que sur la base des nouvelles constructions. Mettre en place des outils pour sanctionner les promoteurs, investisseurs qui ne respectent pas la production de logements sociaux. Plus on construit des logements sociaux et des logements libres, plus le quota manquant de logements sociaux augmente, prévoir un plafonnement. Incohérence sur la demande de l’État de tenir compte de la transition écologique sur l’habitat et l’éloignement de bassins d’emplois. En réduisant le foncier constructible dans les communes cela a eu pour conséquence une augmentation des prix des terrains. Cette loi SRU oblige les communes à créer des logements où il n’y a pas de bassins d’emplois À REVOIR. Il faut laisser l’attribution des logements sociaux exclusivement au Maire. Il ne faut pas carencer une commune située dans un EPCI de plus de 50 000 habitants comprenant au moins une commune de 15 000 habitants. Il faut que les communes puissent maîtriser les constructions pour ne pas voir apparaître des ghettos et pour faire du social intelligent, et vivable pour tous. Cette loi est faite pour des mégapoles, mais pas pour des villages, il ne faut surtout pas généraliser cette loi dans les zones rurales. Il ne faut pas détruire nos jolis villages pour créer à tout prix du logement social. Il faut certes en faire, mais pas n’importe comment, il faut de la qualité, de la mixité ; pas de ghettos. Il ne faut pas défigurer nos villages.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Il faut rappeler aux Parisiens que quand ils viennent en vacances chez nous ce n’est pas pour voir le même urbanisme que chez eux. Malgré, toute notre bonne volonté nous ne pourrons jamais atteindre le % demandé. Nous espérons que cette Loi va évoluer de sorte qu’elle ne soit applicable que dans les grandes villes. L’idéal ce serait de l’abroger, car pas réaliste pour nos petites communes. »
 
@@ -760,7 +725,6 @@ Cette réalité n’est pas propre aux Yvelines et se retrouve sur tout le terri
 ## Comme le montrent les hypothèses retenues par Grégoire Fauconnier, cette impossibilité matérielle ne peut pas être imputée seulement à des maires récalcitrants. Ne pas en tenir compte, 20 ans après l’adoption de la loi serait faire preuve d’aveuglement et risquerait de faire basculer l’application de la loi dans l’absurde et le contentieux judiciaire.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 ## Le rapport publié en janvier 2021 de la Commission nationale SRU apparaît comme un retour à la réalité.
 
@@ -771,7 +735,6 @@ Damien Combet, maire de Chaponost, Rhône, 13 % de logements sociaux : « Des co
 Le système est ainsi devenu extrêmement décourageant, voire désobligeant pour les communes qui font pourtant d’importants efforts de production de logement social et qui mettent en place les outils mis à disposition (servitudes de mixité sociale, conventions avec les Établissements Publics fonciers, aides directes aux bailleurs, utilisation du mécanisme des dépenses déductibles, etc.). Pour illustrer le propos : le nombre de logements sociaux manquants à ce jour pour respecter la loi (taux qui est passée entre temps de 20 à 25 %) est plus important qu’en 2000 alors que le taux d’évolution des logements locatifs sociaux (+ 50 %) a progressé plus vite que celui du total des résidences principales (+ 22,2 %).
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Il est également fort désagréable d’être sanctionné sur des éléments non connus à l’avance : la commune a par exemple été sanctionnée pour non atteinte de l’objectif qualitatif à cause de logements en accession sociale (PSLA) qui, à l’époque où ils avaient été décidés, n’étaient pas comptabilisés en logement social. Le fait qu’ils le soient désormais est une bonne chose, mais on ignorait qu’ils seraient assimilés à des logements PLS et qu’ils viendraient plomber le bilan qualitatif auquel la commune avait pourtant été attentive dans le cadre de la délivrance de toutes ses autorisations d’urbanisme. Autre exemple, la commune a commencé la dernière période triennale sur la base d’un objectif quantitatif fixé au niveau du PLH, mais n’a pas été jugée sur la base de ce dernier (qui était pourtant atteint à 146 %), car entre temps, la loi Égalité et Citoyenneté a supprimé la possibilité de prévoir des objectifs mutualisés au niveau intercommunal, ce qui a eu pour effet de doubler l’objectif.
 
@@ -784,7 +747,6 @@ Enfin, il y a un vrai déséquilibre entre les sanctions décidées unilatérale
 - - - Marc Boutruche, maire de Queven, Morbihan, 12 % de LLS : « Autant la loi SRU a été indispensable au début de sa promulgation pour obliger à produire du logement social dans toutes les communes de manière plus équilibrée et systématique, autant aujourd’hui un tel objectif est irréaliste au regard du nombre de logements produits versus le nombre de logements existants... Produire des LLS pour rattraper le retard conduirait à ne faire que du social dans de nouveaux espaces urbanisés... ghettos et autres en reconstitution… = stupide. (exemple : à Quéven, 3 800 logements, 461 LLS... et 60 logements nouveaux prévus dans le nouveau PLU. il faudrait construire près de 500 logements sociaux pour rattraper le retard soit 100 % de la production des dix prochaines années ! ! IMPOSSIBLE et peu vertueux). Il est en revanche indispensable d’obliger la mixité dans chaque réalisation nouvelle et donc d’imposer la loi SRU sur les constructions... MAIS nos PLH le prévoient... donc je propose que les agglos raisonnent en global sur leur territoire, diversifient leur offre de logements (PLAI, PLUS, PLAIA, PLS et autre peut-être, intermédiation locative, etc.) et que les pénalités SRU permettent aux communes d’équilibrer mieux les opérations LLS et autres... »
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 ## d) La rupture de 2013 et le passage tardif de 20 % à 25 %
 
@@ -803,7 +765,6 @@ La commune a mis les moyens depuis 2000 pour augmenter le parc LLS en passant de
 [^1]: 1 Logements sociaux PLAI, PLUS, PLS, PLI, quelles différences ?
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 ## e) Une impossibilité pratique bientôt reconnue par les tribunaux ?
 
@@ -822,7 +783,6 @@ La commune avait attaqué un arrêté ministériel de 2013 qui maintenait l’ob
 À bien y regarder, beaucoup d’autres communes en France pourraient exciper de difficultés similaires. Elles n’ont pas les mêmes moyens juridiques et financiers qu’une ville comme Neuilly-sur-Seine et peuvent difficilement se lancer dans des procédures aussi longues et coûteuses. Mais beaucoup attendent avec intérêt l’arrêt du Conseil d’État, car elles sont confrontées à des objectifs inatteignables, imposés de manière aveugle et indépendamment des difficultés pratiques et temporelles.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 L’irréalisme de la loi SRU telle qu’elle est appliquée aujourd’hui va être toujours plus criant au fur et à mesure que l’on s’approchera de 2025, car le retard accumulé conduit à des objectifs toujours moins atteignables et menace clairement l’acceptabilité de la loi.
 
@@ -833,7 +793,6 @@ Igor Trickovski, maire de Villejust, Essonne, 10 % de LLS : « Je suis un farouc
 Mais surtout c’est la question de la différenciation qui semble centrale. Qu’une commune dense, comptant plusieurs gares, des accès nombreux aux transports en commun, aux services et aux lieux d’activités compte un quota supérieur à 25 % (mais inférieur à 50, voire 40 % comme je le souhaite également) est cohérent. En revanche que de petites communes qui n’ont pas une caractéristique dense et avec peu de services et surtout de transports soient à un quota plus faible, cela mériterait d’être entendu. Pour faire simple, et malgré de nombreuses relances auprès de la population afin de les inciter pour leurs familles, leurs proches à s’inscrire pour obtenir des logements sociaux, le besoin pour les seuls habitants de notre commune et leurs entourages pourrait être satisfait avec un quota de 5 % de logements sociaux... autant dire que sur les 20 autres % à atteindre, une majorité ne connaîtront pas même l’existence de notre ville avant de se voir proposer d’y vivre... autant pour le logement choisi et la bonne adaptation à leur lieu de vie... Peut-être qu’un système à points, lié aux conditions et contraintes existantes, transports, accessibilité, présence de services, présence de lieux et zones d’activités, soient des éléments à prendre en compte dans le calcul du taux à viser et permette ainsi de différencier les situations.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Par exemple présence d’une gare RER sur le Territoire, + 5 à 10 % de logements sociaux ; seuil de présence d’entreprises sur le territoire de la commune + X % ; majorité de terres agricoles sur le territoire communal – X %, survol des avions – X %, etc. Enfin, un point de base vaudrait sincèrement d’être revu, le mode de calcul en lui-même. À savoir que le taux à atteindre soit un pourcentage du nombre de logements de la commune hors logements sociaux, en termes de clarté cela n’est pas grand-chose, mais évite de donner le sentiment d’une course sans fin, tout logement social construit générant lui-même des droits à construire pour de nouveaux logements sociaux. »
 
@@ -852,7 +811,6 @@ Cette situation « décourageante » au regard de « l’effort » réalisé en 
 [^1]: 1 Éditions omniscience, mars 2020, 238 p.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Ce phénomène a des effets bénéfiques. D’un côté il est le vecteur d’une certaine mixité, les logements sociaux et libres cohabitant dans la même résidence même si c’est le plus souvent dans des immeubles ou cages d’escalier différents. Il conduit à banaliser le logement social en termes esthétiques et qualitatifs. Il devient difficile de distinguer l’immeuble social de la promotion libre et permet donc de diminuer les préventions et les stéréotypes contre ces logements. Il présente enfin l’avantage d’apporter une sécurité financière aux promoteurs en leur permettant de placer à prix certains une part importante de leurs programmes. En revanche, il alimente la course sans fin du rattrapage pour les maires déficitaires et parfois carencés.
 
@@ -873,7 +831,6 @@ Sur ce point, Grégoire Fauconnier a montré que ce type de logements représent
 Grégoire Fauconnier donne l’exemple d’une commune qui a ainsi rempli ses obligations du triennat 2011-2013 en construisant une résidence étudiante de 210 logements. Il note qu’une soixantaine seulement de logements sociaux traditionnels auraient pu être construits sur cette parcelle mettant en évidence un vrai biais de la loi SRU dont se plaignent les maires de bonne foi.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Pour Grégoire Fauconnier l’analyse de cas montre l’incapacité de la loi SRU, à elle seule, à réduire les inégalités sociospatiales et que « si la lettre de loi est globalement respectée, son esprit est le plus souvent trahi ».
 
@@ -898,7 +855,6 @@ De même, la couleur politique n’est pas déterminante. Parmi les communes « 
 Il est d’ailleurs constaté que compte tenu de l’évolution du périmètre législatif, le nombre de communes déficitaires a augmenté passant de 728 en
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 2002 à 1 165 en 2018. Parallèlement, le profil des communes déficitaires a évolué. Elles sont plus petites, plus périurbaines et moins favorisées. Elles sont devenues éligibles du fait de la rurbanisation et parfois en raison de l’adhésion à une commune nouvelle ou à un ensemble plus large, agglomération ou métropole. C’est ce qu’ont constaté vos rapporteurs lors de leurs déplacements à Valenciennes et à Nice et ce qui ressort nettement de la consultation des élus. Cela n’avait d’ailleurs pas été anticipé dans le questionnaire qui ne demandait pas de préciser la population de la commune ou sa situation rurale ou périurbaine. Mais beaucoup de témoignages reçus montrent que les communes déficitaires et carencées sont souvent à la frange des grandes villes, parfois éloignées des bassins d’emploi, de vie et des transports. Le logement social et collectif n’est pas ou peu dans leur culture. Sans y être opposées, elles ont du mal à comprendre la pertinence de l’obligation qui leur est faite alors qu’elles ont peu de demandes de logements sociaux.
 
@@ -921,7 +877,6 @@ La Baronne : 560 logements, dont 35 % sociaux : soit 196 et 2 500 m² de commerc
 [^6]: 6 400 habitants, commune carencée avec 4,32 % de logements sociaux et un prélèvement majoré de 293 261 euros.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Opération pilotée par l’EPF, élaborée en collaboration avec la commune et la métropole de Nice-Côte-d’Azur. L’EPF intervient dans le cadre de la convention pour des acquisitions (hors emplacement réservés). L’opération est montée sous forme de ZAC. Elle permettra de financer des équipements publics : voirie, réseaux, extension du groupe scolaire pour partie, salle municipale, installation d’un service communal.
 
@@ -946,7 +901,6 @@ Dans le cadre de leurs déplacements, de leurs auditions et de la consultation, 
 Ces sanctions sont complètement incomprises d’autant qu’elles ont été dans bien des cas imposées par Paris, qui lors du dernier bilan triennal a souhaité afficher une augmentation des pénalités et du nombre de villes carencées. Le bilan de la Commission nationale SRU en témoigne, il n’y est question que d’aggraver les pénalités et les sanctions.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Pour vos rapporteurs, sur le terrain on constate l’impact désastreux de ces « carencés pour l’exemple ».
 
@@ -957,7 +911,6 @@ On peut également s’interroger sur le cas de la ville de Mimet, 4 600 habitan
 Thierry Schaal, maire de Fegersheim, Bas-Rhin, 12 % de LLS : « Il faut conserver la délivrance des permis de construire au niveau communal. Mutualiser les objectifs de logements au niveau de la métropole, avoir une regard micro sur les objectifs et pas une règle unilatérale, disposer de vraies discussions avec les services de l’État et non la forme actuelle de ‘‘tribunal’’ qui stigmatise les communes qui font des efforts et ces efforts ne sont pas reconnus par l’État, avoir un accompagnement d’ingénierie des services de l’État plutôt que d’un simple contrôleur, supprimer les silos dans les services de l’État : exemple : la DDT regroupe l’habitat et le PPRI, or ces deux services ne s’accordent pas afin de prendre en considération la vraie situation du terrain. »
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 - - -
 
@@ -978,7 +931,6 @@ Puis, par les lois du 31 décembre 1993 portant réforme de la dotation globale 
 À la fin des années 1990 reviennent en force dans le débat politique les questions de ségrégation, « d’apartheid territorial » selon une expression de Jean-Pierre Chevènement, et de risque de sécession urbaine. La loi de solidarité et de renouvellement urbain, dite SRU, du 13 décembre 2000, devait d’ailleurs dans son exposé des motifs souligner que ces mouvements qui s’amplifiaient remettaient en cause le lien social, les bases du contrat républicain et le fonctionnement de la démocratie. Raison pour laquelle, elle devait affirmer la volonté de « sortir d’un système dans lequel certaines communes peuvent continuer de refuser la construction de logements sociaux ».
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 L’article 55 de la loi SRU marque la volonté de rendre obligatoire ce qui n’était qu’une orientation dans la LOV. Elle introduit plusieurs évolutions importantes tout en en conservant l’idée générale.
 
@@ -997,7 +949,6 @@ Les communes déficitaires sont contraintes de s’acquitter d’un prélèvemen
 Comme la LOV, la loi SRU a été fortement contestée notamment dans le cadre des débats de la loi portant engagement national pour le logement en 2006 où l’abbé Pierre était venu assister aux débats à l’Assemblée nationale pour s’opposer symboliquement à certaines modifications. La question de la prise en compte de l’accession sociale à la propriété a été vivement débattue, mais rejetée du fait de l’opposition du Sénat. Il l’a renouvelée, en 2009, à l’occasion de la discussion de la loi de mobilisation pour le logement et la lutte contre l’exclusion (MOLLE). En revanche, les aires permanentes d’accueil des gens du voyage ont été réintroduites.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 La loi sur le droit au logement opposable en 2007 a apporté de nouvelles évolutions, l’une d’entre elles a été de remplacer la notion d’agglomération dépendant de l’INSEE par celle d’EPCI.
 
@@ -1018,7 +969,6 @@ La loi égalité citoyenneté du 27 janvier 2017 apporte certains assouplissemen
 Mais elle durcit également les sanctions contre les communes. Déjà par la loi MOLLE, en 2009, les préfets reprenaient automatiquement le droit de préemption dans les communes carencées, puis, par la loi ALUR du 24 mars 2014, les autorisations d’urbanisme et pouvaient établir une convention avec une association d’intermédiation locative, mais la LEC y ajoute la reprise des attributions, la gestion du contingent municipal de logements sociaux.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 ## e) La loi ELAN, le début d’un compromis ?
 
@@ -1047,7 +997,6 @@ Au final, la juriste Alice Fuchs-Cessot1 a pu relever que la loi SRU reposait su
 [^1]: 1 Alice Fuchs-Cessot, « L’article 55 de la loi SRU : une main de velours dans un gant de fer », L’Actualité juridique. Droit administratif, N° 42, 2020, p. 2418.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 ### C. L’ARTICLE 55 A PERMIS D’AUGMENTER LA PRODUCTION DE
 
@@ -1064,7 +1013,6 @@ Selon la Commission nationale SRU, la moitié des 1,8 million de logements socia
 De fait, le bilan triennal 2017-2019 démontre une progression substantielle de la production. Alors que l’objectif était de 197 000 logements sociaux sur trois ans, pour mémoire il était de 90 000 sur la période 2011-2013, il a été atteint à 107 %. La production a augmenté de 12 % par rapport au triennat précédent et le taux de communes déficitaires est resté stable : 53 % en termes qualitatifs, 45 % en termes quantitatifs.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Cette réussite qualifiée « d’incontestable » mérite toutefois d’être relativisée parce que, à la date de son rapport, la Commission est obligée de constater que nombre de logements manquants pour remplir l’objectif assigné par la loi est de 600 000 et que plus de la moitié des communes déficitaires ne sont pas en capacité d’atteindre l’objectif de 25 %.
 
@@ -1083,7 +1031,6 @@ De leur côté, Kevin Beaubrun, maître de conférences à Paris-Dauphine, et Tr
 [^1]: 1 La meilleure répartition des logements sociaux a-t-elle fait progresser la mixité sociale ? Par Pierre-Yves Cusset, Clément Dherbécourt et Alban George, département Société et politiques sociales23février 2021. 2 L’indice de ségrégation correspond à la part ici des logements sociaux qu’il faudrait « déplacer » d’un quartier à l’autre pour que leur part parmi les logements soit la même dans tous les quartiers de l’unité urbaine. 3 Kévin Beaubrun-Diant, Tristan-Pierre Maury, Income Segregation and Social Housing in France, 2020, hal-02526776.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Ces observations et cette corrélation ne suffisent pas toutefois à établir un rapport de causalité puisque d’autres phénomènes entre en jeu comme le développement massif depuis 2010 de la VEFA HLM et des programmes mixtes, une partie des logements (30 à 50 %) d’une promotion immobilière étant des logements sociaux. La VEFA HLM est autorisée depuis la LOV en 1991, mais surtout à partir de la crise de 2008 et la création des secteurs de mixité sociale (SMS) dans les plans locaux d’urbanismes (PLU) par la loi MOLLE du 25 mars 2009. 45 % des logements sociaux sont produits de cette manière alors que la VEFA n’en représentait que 6 % en 2005. À tel point que certains craignent aujourd’hui qu’il ne soit plus possible de construire du 100 % HLM et de financer la construction de logements sociaux sans recourir à ces programmes mixtes.
 
@@ -1100,7 +1047,6 @@ Ils font d’abord le constat que le taux de logements sociaux a progressé avan
 Ils ont ensuite cherché à caractériser un effet de seuil entre 712 petites communes déficitaires (- 15 % de LLS) sous le seuil de la loi et 136 communes également déficitaires, mais juste au-dessus du seuil. Ils montrent alors un effet important. Le taux de logements sociaux des communes situées juste au-dessus augmente de 67 % entre 1999 et 2017, tandis que pour les communes situées en dessous, ce taux n’augmente que de 16 %.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Si la loi SRU a eu un effet déclencheur, il convient de replacer la hausse de la production observée dans son contexte. En effet, en 2000, la production de logements sociaux est à un point bas après une chute observée au milieu des années 1990, c’est ce que rappelait Sandrine Levasseur dans son étude de 20161. Elle indiquait en outre que l’offre de nouveaux logements sociaux depuis le milieu des années 2000 suivait peu ou prou la croissance des nouveaux ménages et que le dynamisme démographique constituait un facteur explicatif important à la fois de l’augmentation de la production et de la difficulté à atteindre l’objectif de la loi SRU.
 
@@ -1109,7 +1055,6 @@ Enfin, Sandrine Levasseur faisait remarquer que la production de logements socia
 [^1]: 1 Sandrine Levasseur, La loi SRU et les quotas de logements sociaux : bilan et perspectives, op.cit.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 ## 4. Un consensus sur ses effets pédagogiques et incitatifs
 
@@ -1132,7 +1077,6 @@ La réforme qui pourrait être menée reposerait sur quatre axes :
 \1. réserver le logement dit "social" aux personnes en grande difficulté (…)
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 \2. demander aux promoteurs du secteur privé de réserver dans leurs programmes une part de logements dont le loyer sera plafonné (…)
 
@@ -1157,7 +1101,6 @@ Bertrand Massot, maire de Luisant, Eure-et-Loir, 19 % de LLS : « Voici quelques
 - Pourquoi ne pas permettre aux locataires d’avoir "un droit à l’acquisition de son bien", avec un prix d’acquisition à définir fonction de l’ancienneté et du loyer payé ?
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 - Le seuil des 3 500 habitants me semble trop bas dans les agglomérations dynamiques démographiquement. Il faudrait, a minima, un seuil plus faible ce qui éviterait d’avoir une marche énorme à franchir quand la commune passe au-dessus des 3 500 habitants. De plus, les communes de moins de 3 500 habitants deviennent prisées par une population qui fuit les communes SRU. Cela nuit à la mixité sociale et fait reposer la solidarité exclusivement sur les communes des zones urbaines.
 
@@ -1182,7 +1125,6 @@ En utilisant un autre critère, la proportion de ces ménages qui habitent dans 
 [^1]: 1 L’indice de ségrégation correspond à la part ici des logements sociaux qu’il faudrait « déplacer » d’un quartier à l’autre pour que leur part parmi les logements soit la même dans tous les quartiers de l’unité urbaine.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 40 % des ménages. Ils sont 48 % dans les quartiers prioritaires de la politique de la ville, là aussi stable sur la période étudiée.
 
@@ -1207,7 +1149,6 @@ Les chercheurs de France Stratégie évoquent plusieurs pistes d’explication q
 - Les quartiers où se trouvent beaucoup de logements sociaux se sont paupérisés, contrebalançant la diffusion des logements sociaux. Ils constatent que dans plusieurs zones où il y a plus de 80 % de logements sociaux, la part des ménages du premier quintile a augmenté de deux points ;
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 - Dans les quartiers où sont construits les nouveaux logements sociaux, on assisterait à un phénomène de substitution entre parc privé et social au profit des ménages modestes qui s’y trouvaient déjà ;
 
@@ -1228,7 +1169,6 @@ Ce constat ouvre deux pistes un peu différentes, mais complémentaires, l’une
 [^1]: 1 La Gazette des communes, 16 mars 2021.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Comme cela a déjà été évoqué, les travaux de sociologie ont plutôt montré qu’il était très difficile de résorber la distance sociale par la proximité spatiale et donc contribué à démythifier la mixité sociale. Ils pointent le fait que le désir d’entre-soi, quoique différemment exprimé, existe aussi bien dans les quartiers bourgeois que dans les quartiers pauvres. L’expérience de la rénovation urbaine a mis en évidence le fait que leurs habitants souhaitaient plutôt rester dans leur commune et à proximité de leur quartier où se trouvent toutes leurs relations et solidarités de proximité.
 
@@ -1241,12 +1181,10 @@ L’Institut Montaigne a abordé la question sous un angle plus géographique so
 [^1]: 1 Institut Montaigne, Les quartiers pauvres ont un avenir, 2020, op.cit.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Pour Hakim el Karoui, sans négliger l’outil central que constitue le logement et sans nier l’impact transformateur de l’ANRU, il est néanmoins nécessaire de sortir du « tout bâtiment » et du « tout logement » dans les politiques en faveur de la mixité. À l’instar de Thomas Kirszbaum qui rappelait l’enjeu initial de la loi SRU, il souligne que la moitié des djihadistes français ayant rejoint Daech sont issus des QPV de seulement 48 communes. Au-delà de « l’ANRU des bâtiments », il est pour lui nécessaire d’inventer une « ANRU des habitants ». Les moyens à mobiliser ne sont pas insurmontables, la politique de la ville, pourtant souvent décriée, coûte 800 € par an et par habitant. Il est possible d’être plus efficace et de consacrer des moyens appropriés à une question devenue essentielle pour la société française.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 ## II. ADAPTER SANS EXONÉRER, DIFFÉRENCIER POUR ENCOURAGER,
 
@@ -1275,7 +1213,6 @@ Le titre III du projet de loi contient plusieurs dispositions de réforme de l�
 La loi SRU est pérennisée au-delà de 2025. Le projet de loi institue un rythme de rattrapage de référence, applicable à toutes les communes, de 33 % du nombre de logements sociaux locatifs manquants, celui-ci étant automatiquement augmenté dès lors que le taux de logement social de la commune se rapproche de l’objectif afin d’éviter une décélération de la production. Par ailleurs, pour tenir compte des difficultés objectives rencontrées par certaines communes pour l’atteinte de leurs objectifs, une adaptation temporaire du rythme de rattrapage est prévue, dans une logique de contractualisation d’objectifs et de moyens, au travers de la signature d’un contrat de mixité sociale entre la commune, l’EPCI et l’État (article 17).
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 L’article 18 inscrit dans la loi les contrats de mixité sociale, en définit le contenu et les objectifs ainsi que la procédure d’élaboration et d’adoption, en cas d’abaissement des objectifs triennaux de rattrapage. En particulier, et afin d’assurer une homogénéité dans l’application de ces dispositions, un avis préalable de la Commission nationale SRU est nécessaire en amont de la signature de ces contrats.
 
@@ -1300,7 +1237,6 @@ C’est tout d’abord l’objectif global de construction de logements sociaux 
 Les chiffres 2020 de la construction sont réellement alarmants ! De l’ordre de 90 000 logements sociaux ont été agréés. Il y en avait plus de 120 000 en 2016. Tous secteurs confondus, fin février 2021, on comptait 73 500 logements neufs autorisés de moins que l’an passé.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Parallèlement, le mal-logement n’a jamais été aussi important dans notre pays. Selon le 26e rapport sur l’état du mal-logement en France (2021) de la Fondation Abbé Pierre, il frapperait plus de 14 millions d’habitants, privés de logements personnels ou vivant dans des conditions difficiles ou de fragilité. On sait par ailleurs qu’il y a plus de 2 millions de demandes de logements sociaux pour 450 000 attributions annuelles. Enfin, la population française croît et les évolutions sociales favorisent la décohabitation.
 
@@ -1319,7 +1255,6 @@ Ensuite, dès lors que le Gouvernement a indiqué vouloir revenir à un rattrapa
 Par ailleurs, la plupart reconnaissent l’utilité d’énoncer l’objectif et d’exercer une certaine pression pour l’atteindre. Cela permet de définir des stratégies pluriannuelles. Beaucoup d’élus en charge de ces questions le voient aussi comme un adjuvant par rapport à des collègues moins sensibilisés. Ian Brossat, adjoint au maire de Paris chargé du logement, indiquait ainsi à vos rapporteurs que c’était un appui important pour lui dans les arbitrages budgétaires à obtenir, car faire du logement social dans une ville, où le foncier est rare et cher, coûte évidemment beaucoup d’argent que l’on pourrait légitimement vouloir flécher vers d’autres urgences.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 ## c) Un objectif calculé par rapport au nombre de résidences
 
@@ -1334,7 +1269,6 @@ Ce mode de calcul suscite de réels reproches des élus. On peut les regrouper e
 - D’autres élus voudraient que la base de calcul soit fixe, soit que le rattrapage soit calculé par rapport au nombre de résidences principales au moment du vote de la loi, soit que les nouveaux logements sociaux n’entrent pas dans le décompte des résidences principales. Ces demandent pointent, quant à elles, le caractère dynamique du rattrapage. Le numérateur et le dénominateur bougent en même temps et mécaniquement lorsque l’on a construit quatre ou cinq logements sociaux de plus, on doit en construire un cinquième ou un sixième… Cela peut avoir un aspect décourageant ! C’est particulièrement sensible dans les communes dont le potentiel de croissance démographique est important. C’est d’autant plus sensible également que la commune est éloignée de l’objectif et fait l’objet d’un fort intérêt des promoteurs que le maire n’est pas forcément outillé pour maîtriser. On retrouve ce cas dans plusieurs communes de la région parisienne. Certains maires nouvellement élus et avec une réelle bonne volonté sont démunis. Mais là aussi, ce serait dénaturer la loi SRU que figer le rattrapage. On recréerait de nouveaux déséquilibres. En revanche, il est nécessaire de donner aux maires des objectifs et des rendez-vous temporels réalistes pour ne pas provoquer une « fatigue de la loi SRU ». Cela ne veut pas dire manquer d’ambition.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Patrick Delebarre, maire de Bondues, Nord, 15 % de logements sociaux : « L’objectif en % est un grave handicap, car il conduit à construire toujours plus : plus je construis, plus je dois construire sans en voir le bout !... il est en fait, décourageant ! À peine je livre 200 logements dont 100 logements sociaux : je dois en construire 50 de plus ! ! ! Toujours plus !... l’objectif national en % est aberrant. Ce n’est pas la volonté de nos habitants. Ce n’est pas compatible avec les lois écologiques de non-artificialisation et non-étalement urbain !
 
@@ -1357,7 +1291,6 @@ Au-delà de l’objectif global d’un taux de logements sociaux à atteindre, c
 Beaucoup de maires ont fait observer qu’une période de trois ans était trop courte au regard de la durée des opérations d’urbanisme. Une période de cinq à six ans est souvent présentée comme mieux adaptée. Du côté des services de l’État, certains s’interrogent sur la rapidité avec laquelle le moment du bilan revient compte tenu de sa lourdeur et du grand nombre de réunions qu’il implique.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Cette demande ne fait cependant pas l’unanimité et il se dessine plutôt une majorité pour maintenir un examen triennal de l’atteinte des objectifs de la loi SRU.
 
@@ -1378,7 +1311,6 @@ ou définir un rattrapage glissant ?
 En effet, comme l’avait montré le rapport de la Commission nationale SRU, définir une nouvelle date, même éloignée, risquait de reproduire les difficultés de l’actuel dispositif, c’est-à-dire le cumul progressif du nombre de logements à construire jusqu’à l’absurdité comme le dénoncent nombre de maires aujourd’hui alors qu’on aborde les deux derniers triennats prévus par la loi.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Opter pour un rattrapage glissant est donc la seule solution pragmatique. Mais ce pragmatisme, s’il doit permettre un rattrapage différencié tenant compte des difficultés objectives des communes, ne doit pas conduire à faire disparaître toute ambition en faisant des 20 ou 25 % un objectif simplement idéal que l’on n’atteindrait jamais.
 
@@ -1401,7 +1333,6 @@ Vos rapporteurs souhaitent donc le maintien de l’objectif de rattrapage par ra
 Un autre point débattu est celui de savoir s’il faut ou non déplacer les objectifs de taux de logements sociaux des communes au niveau des intercommunalités et/ou définir des objectifs au niveau des arrondissements ou de secteurs dans les plus grandes villes.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 (1) Des objectifs intercommunaux ?
 
@@ -1418,7 +1349,6 @@ Cette idée est dans son principe largement soutenue par les maires. La consulta
 Pour autant, les maires ne souhaitent pas se départir de leurs prérogatives en matière d’urbanisme. Vos rapporteurs avaient interrogé les maires en liant intercommunalisation des objectifs et transfert des permis de construire. Ils ont été deux tiers à désapprouver une telle évolution.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Faut-il intercommunaliser les objectifs et transférer les compétences
 
@@ -1431,7 +1361,6 @@ Comme a pu le faire observer Mme Emmanuelle Wargon à vos rapporteurs, il est di
 Par ailleurs, les taux de 20 ou 25 % ne sont pas adaptés aux intercommunalités. Leur simple transfert conduirait à exonérer un grand nombre de communes de toute obligation puisque, souvent, une ville, par son histoire, concentre les logements sociaux, tandis que d’autres, pour les mêmes raisons n’en ont pas ou peu. La loi SRU a justement pour objectif de désagréger ces espaces urbains. Là aussi, cela viderait la loi SRU de l’essentiel de son contenu. Il conviendrait donc de définir un nouveau taux plus ambitieux, mais lequel ? Avec quel impact ? On le voit bien, ce serait rouvrir « la boîte de Pandore » alors que le sujet n’est pas préparé et qu’au final, pour maintenir le même niveau d’ambition, il n’est pas certain que l’on parvienne à une application plus souple de la loi.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Rodolphe Thomas, maire d’Hérouville-Saint-Clair, Calvados, 62 % de LLS : « Il serait pertinent qu’à l’échelle d’une intercommunalité, la participation des communes en termes de créations de logements sociaux soit équitablement répartie et proportionnée dès lors que les objectifs de l’article 55 sont remplis par une commune. Il faudrait que les créations de logements sociaux ne soient pas concentrées uniquement dans les grands centres urbains, mais qu’elles soient réparties dans les communes plus rurales d’une agglomération, pour éviter de faire uniquement peser l’obligation de la loi sur les mêmes communes. »
 
@@ -1444,7 +1373,6 @@ De fait, les très grandes villes comme Paris, Lyon ou Marseille se trouvent dan
 Le cas de Paris est très significatif puisque depuis vingt ans la mairie mène une politique active en faveur du logement social. Le taux de logements sociaux est passé de 13,4 % en 2001 à 21,4 % en 2021. Mais, pour autant, le nombre de logements sociaux reste faible dans les quartiers centraux et de l’ouest de la capitale. Au-delà des oppositions locales parfois vives, cette situation fait ressortir les difficultés réelles de certaines communes pour atteindre les objectifs de la loi SRU. En effet, la politique de la ville de Paris a utilisé tous les outils possibles : la construction neuve et les opérations mixtes, le conventionnement du parc privé des bailleurs sociaux, des opérations d’acquisition-amélioration et de lutte contre le logement indigne et le rachat d’immeubles à des investisseurs institutionnels à un moment où ils étaient vendeurs. Ces mesures ont été particulièrement efficaces dans le nord-est de la capitale et en périphérie, mais là où le foncier est le plus précieux, seules - ou presque - des opérations par voie de préemption sont possibles. Elles sont rares et très chères et donc peu nombreuses. Il sera désormais très difficile de faire progresser le taux parisien.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Source : Commission nationale SRU, rapport janvier 2021
 
@@ -1455,7 +1383,6 @@ Fixer un objectif infracommunal aurait aussi une certaine forme de justice. Plus
 Pour autant, vos rapporteurs n’ont pas retenu cette proposition qui ne fait pas l’unanimité, car elles souhaitent privilégier une certaine stabilité et simplification de la loi. Elles souhaitent aussi laisser une réelle possibilité de différenciation aux communes et au niveau départemental. En dehors de ces cas spécifiques, les travaux de recherche montrent actuellement une réelle homogénéisation de la production de logements sociaux sur l’ensemble du territoire sans que les communes n’aient créé de quartiers réservés pour en préserver d’autres. Une règle de portée générale n’est donc pas vraiment nécessaire. Les municipalités concernées peuvent parfaitement se fixer elles-mêmes l’objectif. Enfin et surtout, ce n’est pas par une nouvelle loi que l’on parviendra à modifier dans la longue durée l’équilibre de ces quartiers pour faire une plus grande place au logement abordable, car il s’agit de zones très denses, entièrement urbanisées, avec un foncier très cher, sans habitat indigne, avec peu de parc conventionnable, souvent peu de foncier public également et où donc la seule voie pour faire progresser la part de logement social est la préemption et le transfert d’immeubles privés vers le parc social. Or, on le sait, non seulement c’est
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 ## la voie la plus onéreuse pour faire du logement social, mais c’est aussi la plus lente.
 
@@ -1472,7 +1399,6 @@ Néanmoins, il soulignait surtout l’impact marginal des nouvelles catégories 
 A contrario, il y a une réelle demande des maires pour prendre en compte un plus grand nombre de types de logements. Elle est parfois liée à des réticences vis-à-vis du logement social en lui-même. Le logement moins social ou en accession à la propriété est préféré par rapport au logement social le plus accessible. Il y a aussi des demandes locales et le besoin d’éviter les effets de bord négatifs de la loi SRU sur certains projets.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Faut-il modifier la liste des logements éligibles ?
 
@@ -1485,7 +1411,6 @@ Faut-il ajouter un objectif de logement intermédiaire
 à celui des logements sociaux ?
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Pour autant, faut-il y donner une suite favorable et à nouveau modifier la loi ? En réalité, depuis les débats sur l’application de la LOV dans les années 1990, le logement intermédiaire a finalement toujours été exclu de la loi SRU. Cela s’explique par le fait que les plafonds de ce type de logements sont nettement plus élevés que les logements sociaux. Ce serait modifier la nature même de la loi SRU que de les y introduire à nouveau.
 
@@ -1510,7 +1435,6 @@ Les maires formulent d’autres demandes inspirées de leur situation locale. De
 Dans plusieurs régions anciennement ouvrières, des communes ont sur leur territoire un important habitat ouvrier ou minier qui souvent a été vendu à leurs occupants lors de la fermeture de l’activité industrielle. C’est dans la plupart des cas aujourd’hui un habitat social de fait en raison des très faibles revenus de leurs habitants, parfois un habitat dégradé, voire indigne et livré à des marchands de sommeil. Or, parce qu’il est privé, cet habitat n’est pas pris en compte dans le quota SRU, il peut même se trouver dans des villes déficitaires qui ont pourtant un parc social de fait important ! Ces communes, si elles ne bénéficient pas de la DSU, sont soumises à un prélèvement qui est loin de leur apporter les solutions dont elles ont besoin.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Quelle solution apporter ? À la suite de leurs auditions, vos rapporteurs n’ont pas identifié de solution qui s’impose. Leur décompte dans le quota SRU pose le problème de leur dénombrement et ouvrirait la voie à une identification du logement social par son occupant et non par son statut ce qui, là aussi, dénaturerait la loi. Une identification via la pauvreté des habitants des communes ou du fait de l’appartenance de la commune à un programme comme l’Engagement pour la rénovation du bassin minier (ERBM) dans le Nord-Pas-de-Calais pourrait être une solution pour amener à une exonération du prélèvement.
 
@@ -1521,7 +1445,6 @@ Vincent Hagenbach, maire de Richwiller, Haut-Rhin, 16 % de LLS : « Lorsqu’une
 Le second cas est celui des logements de fonction des militaires et des fonctionnaires. Le sujet est porté par le maire de Versailles, ville qui est dotée de plus 20 % de logements sociaux contrairement à certaines caricatures. C’est aussi une ville où le nombre des logements sociaux a progressé de 21,5 % depuis 2008 contre seulement 4,9 % pour l’ensemble des résidences principales. Plusieurs autres maires ont fait des demandes similaires. François Demazières, maire de Versailles, fait à juste titre observer qu’un grand nombre de militaires sont logés en caserne sur le territoire de sa commune dans des conditions très similaires à des logements sociaux ce qui pèse sur le calcul du taux SRU sans qu’il n’ait aucun levier d’action. Sur le plateau de Satory, on compte 1 400 logements de gendarmes. Par ailleurs, 600 autres logements sont situés en ville. La SNI a refusé de les conventionner. Par ailleurs s’ajoutent à ces casernes les logements des 300 gardiens du château.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Deux solutions sont proposées, soit les prendre en compte dans les logements sociaux, soit les ôter du total des résidences principales, ce qui permettrait, sans fausser les objectifs de la loi SRU, de neutraliser leur effet sur le reste de la politique de la commune.
 
@@ -1538,7 +1461,6 @@ Vos rapporteurs estiment que la meilleure réponse à ces demandes serait leur p
 Si une telle évolution paraissait trop audacieuse pour recueillir un accord suffisant, il faudrait sans doute consentir à modifier la liste des logements éligibles à la marge dans la loi, comme cela s’est déjà fait par le passé, pour éviter certains effets de bord négatifs de la liste actuelle.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 ## 3. Respecter les principes constitutionnels : non-automaticité et proportionnalité des sanctions
 
@@ -1559,7 +1481,6 @@ Le Gouvernement de l’époque en a d’ailleurs tiré les conséquences et a fi
 La seconde décision est celle du 26 janvier 2017 sur la LEC, où en application de cette jurisprudence il a censuré la disposition qui conduisait à supprimer la dotation de solidarité urbaine et de cohésion sociale (DSU) aux communes carencées. Cette disposition s’appliquait sans proportionnalité par rapport au nombre de logements manquants, sans plafonnement, alors que selon le Conseil, un plafonnement est une des garanties concourant à la préservation des ressources des communes et ainsi au respect du principe de libre administration. Cette disposition censurée conduisait enfin la commune à tomber sous le coup d’un prélèvement voire d’une pénalité sur ses ressources, n’en étant plus exonérée en raison de la perception de la DSU.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Au total, l’absence de plafonnement et de proportionnalité, l’importance de la DSU dans les ressources des communes et la soumission des communes au prélèvement et aux pénalités, alors qu’il s’agissait de communes confrontées à une insuffisance de ressources et supportant des charges élevées, conduisaient selon le Conseil à entraver leur libre administration et ainsi à méconnaître l’article 72 de la Constitution.
 
@@ -1580,7 +1501,6 @@ L’un des aspects de la loi SRU qui rebute le plus les maires, c’est son aspe
 La loi SRU a légitimement voulu sanctionner le non-respect des obligations qu’elle édictait. Néanmoins, les sanctions prononcées par les préfets à l’encontre des communes carencées ont été alourdies successivement par les lois ALUR du 18 janvier 2013, du 24 mars 2014 et égalité et citoyenneté du 27 janvier 2017. Elles permettent de :
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 - majorer jusqu’à cinq fois le prélèvement initial dû par les communes qui ne respectent pas leurs objectifs triennaux de production de logements sociaux ;
 
@@ -1605,7 +1525,6 @@ Dans son rapport sur l’article 55 de la loi SRU, la Cour des comptes a montré
 La Cour relève que les préfets et les DDTM ne sont pas outillés pour reprendre les prérogatives des maires. Ils ne disposent plus des effectifs nécessaires, qui ont également perdu en compétence. À titre d’exemple, la Cour relevait que dans les Alpes-Maritimes, sur 8 144 déclarations d’intention d’aliéner (DIA) en 2018, seules dix ont abouti à une préemption. Sur l’ensemble du territoire national, en 2018,
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 1 286 logements auraient été produits suite à l’exercice du droit de préemption urbain par l’État.
 
@@ -1614,7 +1533,6 @@ La reprise des permis de construire est très peu utilisée, la Cour relève une
 La consultation des maires donne des résultats cohérents avec ces données nationales :
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Vos rapporteurs tirent un constat convergent de leurs propres observations et auditions.
 
@@ -1629,7 +1547,6 @@ Les maires carencés constatent que le préfet ne fait pas mieux qu’eux lorsqu
 Les conséquences sont encore plus graves concernant la reprise par le préfet du contingent d’attribution du maire au profit des ménages bénéficiaires du DALO, car c’est vraiment la double peine pour les maires.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Non seulement on leur demande de trouver, donner ou subventionner le foncier, gérer les recours, réaliser tous les aménagements annexes (voieries…) voire agrandir une école, mais on les empêche d’attribuer un seul logement aux demandeurs de la commune ! Plusieurs maires ont fait part de leur colère et de leur désarroi. Cette sanction aggrave le plus souvent le rejet par la population locale des logements sociaux et met en porte-à-faux les maires qui auraient dans bien des cas voulu défendre une politique d’intérêt général.
 
@@ -1658,7 +1575,6 @@ C’est d’autant plus vrai que du fait du seuil d’entrée de 1 500 habitants
 Vos rapporteurs peuvent citer l’exemple de la commune de Biot dans les Alpes-Maritimes. Elle est sortie de la carence fin 2020. Son effort en matière de logement social est à souligner. Le taux SRU est passé de 4,81 % en 2002 à 13,4 % en 2020 alors même que les conditions de constructions sont réellement difficiles puisque 50 % du territoire communal est en zone rouge d’un plan de prévention des risques et qu’au cours des trente dernières années, elle a été déclarée 28 fois en état de catastrophe naturelle ! Dans cette commune, le maire aurait espéré l’aide de l’État pour construire des logements sociaux. 46 étaient prévus sur deux permis de construire accordés par la commune sur un terrain acquis par l’Établissement public foncier de PACA dans une zone classée en « secteur de mixité sociale ». Or, ces terrains qui sont l’un des derniers gisements fonciers, ne sont accessibles actuellement que par une voie privée que l’État a refusé de classer d’office dans la voirie communale, excipant de l’opposition de plusieurs riverains. Du coup, les deux projets ont dû être abandonnés !
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 Vos rapporteurs ont perçu dans leurs rencontres ou dans certaines contributions des difficultés de compréhension de la loi. Certains dispositifs sont méconnus comme l’intermédiation locative ou l’acquisition-amélioration pour agir sur le parc ancien sans forcément réaliser de constructions nouvelles. Un soutien technique serait bienvenu.
 
@@ -1673,7 +1589,6 @@ Cette volonté de sortir de relations conflictuelles pour arriver à des relatio
 Aujourd’hui, cet outil est peu utilisé ou méconnu. La Cour des comptes relevait qu’en 2018, sur 1 065 communes déficitaires, 213 seulement avaient signé un contrat de mixité sociale et 89 sur 280 parmi les communes carencées. La consultation des maires le montre de manière évidente. Un peu plus d’un quart des maires disent avoir signé un contrat de mixité sociale tandis que sa version intercommunale n’est quasiment pas pratiquée.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Un contrat de mixité sociale (CMS) a-t-il été conclu avec le préfet ?
 
@@ -1686,7 +1601,6 @@ De ce fait, plusieurs maires ont refusé de signer un contrat dans lequel ils é
 L’absence de définition du contrat de mixité sociale (CMS) conduit aussi à ne pas savoir ce qu’il est possible d’y mettre et qui le signe.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Il est évident que l’intérêt du CMS est de prendre en compte les spécificités d’un territoire dans son parcours de rattrapage et donc d’aménager les règles nationales. Mais aujourd’hui, les préfets n’ont guère de latitude pour s’engager dans une telle démarche.
 
@@ -1701,7 +1615,6 @@ Philippe Audebert, maire de la Frette-sur-Seine, Val-d’Oise, 6 % de LLS : « C
 - - -
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Sébastien Poniatowski, maire de L’Isle-Adam, Val-d’Oise, 20 % de LLS : « Je tiens tout d’abord à vous remercier d’avoir pris l’initiative de cette mission d’évaluation et de prendre le temps d’écouter les maires. Voici quelques réflexions que je souhaite partager. En premier lieu, comme beaucoup d’élus, il me semble que l’objectif absolu fixé par la loi SRU est contre-productif ne tenant compte ni des enseignements des trente dernières années (notamment s’agissant de la nécessaire mixité sociale qu’il convient de respecter) ni des contraintes locales. Il me semblerait plus opportun de fixer un objectif glissant sur toutes les nouvelles constructions. Cet objectif pourrait être "négocié" entre les maires et les préfets en fonction du taux global atteint par la ville. À titre d’exemple sur une période de six années, une ville s’engagerait à intégrer à toutes ses nouvelles constructions, un taux compris entre 20 et 30 % de logements sociaux.
 
@@ -1718,7 +1631,6 @@ En résumé la nouvelle loi, en plus de fixer des objectifs de construction, doi
 Dans le cadre de la consultation lancée sur le site du Sénat, vos rapporteurs ont demandé aux maires quelles difficultés ils rencontraient. Il est intéressant d’observer qu’un tiers des maires met en avant le manque de foncier, près d’un quart le manque de moyens financiers pour préempter et enfin 10 % les risques naturels.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 ## a) Exemptions, clarifier et éviter les conséquences manichéennes
 
@@ -1737,7 +1649,6 @@ Mais comme l’a souligné la Cour des comptes, les critères de faible desserte
 La faible desserte en transport est complexe à apprécier et peut même avoir un effet pervers si les communes en arrivent à refuser de le développer pour éviter de tomber sous le coup de la loi SRU… Il repose aussi sur une forme de caricature ou tout du moins une vision datée de la situation de la population vivant en logement social et qui n’aurait pas de véhicule personnel. En réalité, dans nombre de communes périurbaines éligibles, les locataires du parc social comme tous les autres habitants ont absolument besoin de plusieurs véhicules motorisés par foyer.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 De manière moins évidente, la notion d’inconstructibilité est elle aussi mal comprise, car ce n’est pas l’ensemble du territoire communal qui est pris en compte, mais seulement la partie urbanisée qui est parfois la seule constructible…
 
@@ -1752,7 +1663,6 @@ De fait, la commune a fait face à des inondations majeures : crue tricentennale
 Au total, depuis 2012, 28 hectares ont été déclassés de la zone U, ce qui ce qui empêche la commune d’atteindre le seuil de 50 % de zone U classée en zone rouge qui aurait conduit à l’exemption de la loi SRU.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Par ailleurs, la loi du 27 janvier 2017 a introduit une seconde modification qui n’avait pas été complètement perçue lors de son vote. Alors qu’auparavant, les communes remplissant les conditions étaient automatiquement exemptées, ce n’est désormais plus le cas. L’exemption n’est pas de droit. La liste des communes exemptées est fixée par un décret du Premier ministre au début de chaque période triennale, sur proposition des établissements publics de coopération intercommunale auxquels elles appartiennent et après avis du représentant de l’État dans la région et de la Commission nationale SRU. Être éligible ne suffit plus pour être exempté, l’exemption est prononcée « au regard de l’ensemble des intérêts publics en cause et en tenant compte des circonstances locales » dont notamment « le taux de logements sociaux de la commune, sa politique en matière de réalisation de LLS et ses performances passées dans l’atteinte de ses objectifs » selon un arrêt rendu par le Conseil d’État le 1er juillet 2019 (Cne de Leucate et autres).
 
@@ -1783,7 +1693,6 @@ Vos rapporteurs approuvent ces deux évolutions qui figurent dans le projet de l
 Autant les exemptions fondées sur la faible demande de logements sociaux et l’isolement de la commune méritent sans doute d’être revues à une périodicité relativement rapprochée, c’est-à-dire tous les trois ans. Autant l’inconstructibilité d’une commune est stable, car elle résulte de facteurs objectifs hydrographiques, géologiques, technologiques ou de la proximité d’une infrastructure bruyante.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Il serait donc logique de permettre de donner une application plus longue à la décision d’exemption. Une durée de deux périodes triennales est souvent évoquée.
 
@@ -1812,7 +1721,6 @@ Dès lors, vos rapporteurs proposent de réfléchir à la manière de limiter le
 Si l’application de la loi SRU est souvent si mal vécue, c’est parce que les maires ont l’impression que la loi leur impose des choses difficiles à faire tout en étant aveugle à leurs difficultés et à leur histoire.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Amalia Duriez, maire d’Etiolles, Essonne, 12 % de LLS : « Dans un contexte économique difficile pour les collectivités locales, avec une baisse considérable de la DGF depuis des années, l’augmentation exponentielle de la pénalité en cas de carence rend l’exercice de l’équilibre budgétaire complexe. L’application de la loi SRU semble se faire mathématiquement sans aucune prise en compte des spécificités de la commune. Le pourcentage de logements sociaux par commune ne devrait pas être le même pour l’ensemble des communes de France, il devrait s’adapter d’une commune à une autre en tenant compte de plusieurs paramètres (foncier disponible, zones constructibles, moyens financiers de la commune). »
 
@@ -1831,7 +1739,6 @@ Par ailleurs, conséquence du prix du foncier, plusieurs maires ont souligné à
 Ils notent soit des abandons de la part de bailleurs sociaux, soit des oppositions des services de l’État à donner leur accord à des programmes ne contenant pas assez de PLAI dans des villes déficitaires voire carencées. De telles décisions parfaitement justifiées d’un point vue juridique et au plan national, nécessiteraient dans un certain nombre de cas un examen plus localisé et un dialogue plus approfondi avec les maires.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Bernard Gleize, maire de Vauhallan, Essonne, 7 % de LLS : « Une meilleure prise en compte du foncier réellement potentiellement disponible pour la réalisation de logements sociaux. Inciter les bailleurs à faire plus d’opérations favorisant la mixité sociale (des logements sociaux, mais également des logements en accession sociale, voire des logements en accession à la propriété pour des habitants aux revenus modestes). Favoriser les BRS (Bail Réel Solidaire). Un taux de 15, 20 ou 25 % qui s’applique au nombre de résidences principales à une date donnée (date de référence) et non à un nombre de résidences principales qui augmente au fur et à mesure de la réalisation de logements sociaux. Prendre en compte la capacité des équipements collectifs des communes (centres de loisirs...) pour que les nouvelles populations ne soient pas pénalisées par une offre de services limitée. Aider plus les bailleurs sociaux à réaliser des logements sociaux sur les communes où le foncier est relativement cher (les dispositifs existants (yc. via l’EPFIF) s’avèrent insuffisants par exemple sur ma commune et conduisent les bailleurs à renoncer à acquérir la quasi-totalité des biens en vente en raison de l’absence d’équilibre financier a priori.) »
 
@@ -1844,7 +1751,6 @@ Les communes touristiques sont dans une situation très particulière au regard 
 D’autres communes ont des contraintes d’urbanisme propre à leur situation littorale ou montagneuse qui ne sont pas réellement prises en compte.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 Séverine Marchant, maire de La Plaine-sur-Mer, Loire-Atlantique, 5 % de LLS : « Les seules difficultés que je perçois à mon niveau (commune de 4 500 hab, soumise à la loi Littoral) sont la rareté de parcelles conséquentes pour la construction de logements sociaux. Ainsi, les bailleurs doivent revoir leur modèle économique pour disséminer quelques logements (2 à 5) pour remplir les gisements fonciers en centre-ville et hameaux. Par les projets de loi ZAN, loi Littoral, biodiversité cela entraîne une impossibilité de libérer du foncier et le marché de l’immobilier explose. Le seuls fonciers disponibles sont intra-muros des zones U, cela coûte beaucoup plus cher, difficulté de libérer des parcelles conséquentes, toutes petites opérations et cela prend énormément de temps, car nous ne pouvons que préempter donc attendre une vente. »
 
@@ -1857,7 +1763,6 @@ Michèle Quellard, maire du Croisic, Loire-Atlantique, 11 % de LLS : « Il faut 
 Philippe Barthélémy, maire de Saint-Cyr-sur-Mer, Var, 7 % de LLS : « Il serait judicieux de raisonner en pourcentage sur le flux de nouveaux logements plutôt qu’en stock sur le parc existant à la promulgation de la loi, compte tenu de l’histoire et de la vocation initiale de la commune quand la loi SRU a été promulguée. Permettez-nous de préciser les caractéristiques de Saint-Cyr-sur-Mer qui ont forgé l’histoire et les qualités de la commune et conduit sa politique d’urbanisation largement approuvée par ses habitants. Saint-Cyr est tout à la fois, une commune agricole, terroir des vins de Bandol, une commune littorale avec une vocation touristique saisonnière historique, une commune terroir de zones naturelles protégées par des dispositifs nationaux : loi Littoral, espaces Natura 2000, emprise du conservatoire du littoral. L’offre de logements saint-cyriens a historiquement répondu à cette triple vocation : habitat agricole dispersé, résidences secondaires au développement maîtrisé, urbanisation respectant l’existant, habitat des retraités locaux, des actifs locaux du tourisme, de l’emploi environnant et du secteur agricole, avec le respect des zones agricoles et naturelles protégées. Seulement une petite partie du territoire de la commune est constructible en zone urbaine. La mise en œuvre de la loi SRU s’est faite ex nihilo avec un objectif de mixité sociale qui a offert une part importante aux classes moyennes actives travaillant dans la commune et à proximité. L’objectif est de favoriser des programmes d’accession aux prix contingentés, permettant aux ménages et aux jeunes actifs de vivre près de leur lieu de travail. La création des programmes immobiliers se fait avec le souci d’intégrer les nouveaux arrivants avec les équipements socio-éducatifs et culturels adaptés aux besoins des habitants : équipements sportifs, pistes cyclables, jardins familiaux... avec une bonne adaptation au tissu urbain existant, au bassin économique et d’emploi local existant. »
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 (4) Les plans de prévention des risques
 
@@ -1878,7 +1783,6 @@ On peut penser qu’une solution leur sera apportée par l’extension du champ 
 Pascal Perrin, maire d’Yzeure, Allier, 14 % de LLS : « Je souscris totalement au principe de mixité sociale instauré par la loi SRU. Je regrette toutefois qu’il concerne aussi une poignée de communes au marché immobilier très détendu dont celle d’Yzeure. C’est une anomalie qu’il faut corriger notamment via le ratio de tension qui fait apparaître pour l’agglo de Moulins une tension supérieure à Toulouse ! Le questionnaire est donc peu adapté au contexte de ma commune dont la principale contrainte est de produire des logements sociaux sans nuire à l’équilibre très fragile du marché. L’objectif de rattrapage est ainsi irréaliste et la commune se sent abandonnée de ses partenaires institutionnels. Je propose d’ajouter au ratio de tension une référence au zonage A, B, C et d’exclure du dispositif SRU et donc du prélèvement toutes les communes situées en zone C.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 A minima, dans les territoires relevant de la zone C, un objectif de 20 % à l’échelle intercommunale et non commune par commune aurait tout son sens. De plus, l’évolution des textes sans prendre en compte la réalité des constructions de logements sociaux peut être très pénalisante. Pour ma commune, en 2016, alors éligible à la DSU, il lui manquait 29 logements sociaux pour atteindre 15 % et être exemptée du prélèvement. Malgré une production de 227 logements sociaux (+ 34 %) de 2007 à 2019, notamment dans le cadre du projet de rénovation urbaine de Moulins Sud / Yzeure, il lui manque aujourd’hui 341 logements sociaux pour atteindre le taux de 20 %, car la commune n’est plus éligible à la DSU. Dans le même temps, elle ne peut plus mobiliser certains leviers, car le marché est très détendu : faible niveau de programmation PLUS/PLAI, arrêt du conventionnement sans travaux Anah notamment. »
 
@@ -1893,7 +1797,6 @@ Christian Anselme, maire de Fillière, Savoie, 5 % de LLS, concernée par les ob
 - - -
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Teddy Regnier, Maire de Châteaubourg, Ille-et-Vilaine, 13 % de LLS : « Coupler le rattrapage SRU avec un dispositif "type Pinel" pour favoriser la mixité et l’équilibre financier des opérations. Remplacer l’objectif de taux global de la ville par un taux de 30 % obligatoire sur les nouvelles opérations d’aménagements ou de collectifs. Ainsi on peut continuer d’encourager les opérations de densification (construire une maison dans son jardin) sans que cela ne pénalise le taux global.
 
@@ -1910,7 +1813,6 @@ Michel Lafont, maire de Thue-et-Mue, Calvados, 8 % de LLS : « Dans les freins, 
 Roland Moreau, maire de Moncoutant-sur-Sèvre, Deux-Sèvres, 12 % de LLS : « Revoir les critères pour les communes nouvelles en particulier, cinq communes de 1 000 habitants ne font pas un bourg de 5000 habitants. Les capacités d’intégration des petites communes ne sont pas comparables à celles des grosses. Par ailleurs il faudrait aussi prendre en compte les besoins locaux, il faut un équilibre entre l’offre et la demande sous peine de voir beaucoup de vacances et le prix de l’immobilier s’effondrer dans les territoires ruraux. »
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 (7) Les changements de statuts au regard de la loi SRU
 
@@ -1929,7 +1831,6 @@ La loi SRU implique déjà une transformation du tissu urbain et humain des comm
 Nadine Le Goff-Carnec, maire de Saint-Nolff, Morbihan, 11 % de LLS : « Malheureusement ce questionnaire n’oriente que trop les décisions qui seront prises et qui s’appliquent plus à la ville qu’au monde rural pourtant concerné. Regrets : Il n’y a nulle part la place de partager la réalité de cette loi SRU, d’exprimer les incohérences de terrain et la stupidité d’une uniformisation des obligations basées sur un seuil de population, sur un taux irréalisable dont tout le monde est conscient alors que les questions ne tournent malgré cela qu’autour du taux (donc élus toujours pas entendus), sur un système punitif qui est probablement justifié pour certaines villes qui ne veulent pas créer du logement social, mais incompréhensible pour des communes qui ont la volonté, mais aussi la difficulté d’en construire. Là je ne vois aucune question sur cet aspect. Deux questions en une pour un éventuel transfert aux intercos, comment faire quand on veut répondre oui à la 1re question, mais non pour la 2e qui suppose un transfert de l’urbanisme ? Compétence de l’agglomération, il serait judicieux que le taux (si le système en reste là) soit à l’échelle d’un territoire et non à l’échelon d’une commune qui a dépassé le seuil de 3 500 habitants. Commune carencée il y a six ans, j’ai l’expérience d’un système qui vous met la tête sous l’eau sans entendre que vous venez d’être élue, que vous avez la volonté d’intégrer du logement (confirmé depuis par les constructions), mais que vous n’en avez pas eu le temps encore... mais le taux, rien que le taux et toujours le taux !
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Au final c’est un étau avec des sanctions financières lourdes de conséquences. Et au final, une seule personne pour réagir à un texte de loi qui aurait rayé la commune de la carte du Morbihan, car la pénalité était supérieure à son résultat de fonctionnement annuel par la simple privation d’une dotation. Si j’ai quelques propositions à faire : sortir du taux pour les communes de - 10 000 habitants et leur fixer un nombre de logements à construire, par seuil de 3 500 à 5 000, de 5 000 à 7 500 et de 7 500 à 10 000 - ne pas prévoir les mêmes sanctions pour une commune que pour une ville - ne pas considérer que parce que le taux n’est pas atteint, c’est la traduction d’un manque de volonté. Le principe d’obligation est bien, mais le dispositif d’application est à revoir dans sa globalité. »
 
@@ -1962,7 +1863,6 @@ En revanche, plusieurs pistes pourraient être exploitées :
 - de façon plus générale, revoir la politique globale d’aménagement du territoire qui consiste à concentrer les habitations dans des communes en périphérie de grandes villes alors que des dizaines de milliers de villages sont composés de logements vides et que lesdits villages ne demandent qu’à revivre... Tout le monde y gagnerait en qualité de vie (moins de transport, moins de pollution, davantage de lien social, qualité de vie, prix moins élevés, etc.). »
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 ### C. FAIRE CONFIANCE AUX TERRITOIRES
 
@@ -1991,7 +1891,6 @@ En réalité, c’est le couple maire-préfet qui doit assurer le tempo de l’a
 C’est d’autant plus vrai que, dans le département, le préfet doit aussi appliquer les autres politiques publiques et des priorités des autres ministères que celui du logement. Le foncier étant limité, il est incohérent pour le préfet de carencer une commune et donc de lui demander de mettre une priorité très élevée, voire exclusive, sur le logement social et en même temps de la solliciter pour l’implantation de tel ou tel équipement public.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Des maires carencés ont donné l’exemple d’injonctions contradictoires qu’ils recevaient des préfets : accepter de mobiliser du foncier pour une prison et donc pas pour du logement social et continuer d’être carencé ou refuser et empêcher l’édification de cet établissement pénitentiaire important pour le département. Un autre maire carencé relevait lui la demande du préfet de réduire sa zone constructible et de rendre des hectares aux zones naturelles dans son PLU. Encore une fois, injonction contradictoire : faut-il privilégier la préservation de l’environnement ou construire des logements sociaux ?
 
@@ -2010,7 +1909,6 @@ Bernard Dionnet, maire de Morigny-Champigny, Essonne : « 1- Avoir une aide plus
 3- Limiter le droit de recours de tiers pour la construction de logements sociaux ;
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 4 - Passer en ZONE 1 les communes en fort manque de logements sociaux pour faciliter les équilibres financiers des bailleurs qui refusent de venir en ZONE 2 ;
 
@@ -2035,7 +1933,6 @@ Afin d’avoir une vision globale de l’effort des communes en matière d’hé
 Selon les besoins locaux, il pourrait ou non prendre en compte l’acceptation d’un maire d’accueillir un centre d’hébergement d’urgence, un centre d’hébergement d’urgence pour femmes victimes de violences conjugales, une aire d’accueil ou des établissements médico-sociaux si cela se justifie.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 - Pour vos rapporteurs, il ne peut être ensuite question de mettre en place une automaticité des sanctions. Cette manière uniforme d’aborder l’application de la loi est antinomique avec toute idée de différenciation.
 
@@ -2058,7 +1955,6 @@ Ketty Varin, maire de Juziers, Yvelines, 9 % de LLS : « Obligation de construir
 - - -
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Jean-Philippe Choné, maire de Communay, Rhône, 14 % de LLS : « Il est nécessaire de mettre en cohérence les grandes politiques publiques, logement, transports, urbanisme pour que les personnes accueillies dans les communes périurbaines soumises à l’article 55 puissent mettre en cohérence l’accueil de nouveaux habitants avec des emplois en nombre et des transports évitant l’obligation d’un véhicule personnel pour aller travailler. Il est nécessaire de modifier pour les communes rurales l’obligation faite au bailleur de louer le garage en sus. Cela conduit à des garages vides et des voitures garées à l’extérieur dans les communes périurbaines. Cela peut fonctionner à Paris et les grandes villes, mais pas en périphérie. C’est du gâchis de faire construire des parkings vides où siègent des trafics en tout genre. »
 
@@ -2079,7 +1975,6 @@ Olivier Chaplet, Maire de Cesson, Seine et Marne, 17 % de LLS : « Plutôt que d
 - - -
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Clotilde Pouzergue, maire d’Oullins, Rhône, 19 % de LLS : « Tenir compte du foncier disponible impacté par des contraintes urbanistiques (PPRNI, PPRT...). Tenir compte du nombre de logements sociaux produits et leur part relative dans la production totale depuis le début de la loi SRU et non seulement sur une période triennale beaucoup trop courte. Maintenir un taux d’exemption à 20 % pour les communes comptant au moins un quartier en géographie prioritaire politique de la ville. Adopter par contractualisation entre l’État, l’EPCI, les bailleurs et les communes un échéancier de production réaliste et adapté à chaque situation. Apprécier à l’échelle de l’EPCI qui maîtrise le PLU-H, le taux moyen de logements sociaux (avec un taux par exemple relevé de 30 % et en obligeant les communes membres à se situer entre 20 et 40 %). »
 
@@ -2098,7 +1993,6 @@ Dans son rapport, la Cour des comptes a mis en avant l’expérience du Grand Po
 ## Vos rapporteurs pensent que ce qui a été possible à Poitiers devrait pouvoir l’être dans le reste de la France. Elles souhaitent donc que
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 l’examen du projet de loi « 4D » soit l’occasion d’inscrire dans la loi une vraie possibilité d’expérimenter la mutualisation des obligations SRU au niveau intercommunal. Elles notent d’ailleurs que le Premier ministre y a apporté son soutien de principe dans son discours de Grigny, le 29 janvier dernier.
 
@@ -2115,7 +2009,6 @@ Paradoxalement, pour l’élaboration les différents documents d’urbanisme on
 À l’heure où nous raisonnons de plus en plus en aire métropolitaine, nous pouvons nous interroger sur la pertinence d’une mutualisation des contraintes et les modalités de solidarité à mettre en œuvre à l’échelle pertinente d’une métropole ».
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 - - -
 
@@ -2134,7 +2027,6 @@ Luc Bouard, maire de La Roche-sur-Yon, Vendée, 29 % de LLS : « Il faudrait que
 Marie Tonnerre-Desmet, maire de Neuville-en-Ferrain, Nord, 13 % de LLS : « Compte tenu des difficultés de certaines communes carencées à mobiliser du foncier, une approche intercommunale des objectifs au niveau des EPCI devrait pouvoir s’opérer, sans ôter la compétence des maires en matière de délivrance des autorisations du droit des sols. Les élus locaux doivent également pouvoir conserver un droit de participation aux commissions d’attribution, car ils disposent d’une bonne connaissance des conditions de peuplement et des contraintes de leur territoire (mobilité...). Certaines dispositions des lois ELAN, ALUR sont en outre très éloignées des préoccupations et les modalités de participations financières des communes. »
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 ## f) La territorialisation des attributions et la question des
 
@@ -2155,7 +2047,6 @@ Bien entendu, la plupart sont parfaitement conscients que cela ne peut pas et ne
 Là aussi le projet de loi « 4D » va permettre de progresser en introduisant la catégorie des travailleurs clefs dans les publics prioritaires, mais il faudrait pouvoir aller plus loin.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 Les travaux de sociologie ont montré que la crise de 2008 et les besoins en logement qu’elle avait fait ressortir ont été un tournant dans l’acceptation du logement social et dans l’application de loi. Beaucoup d’élus auraient, à partir de ce moment-là, reconsidéré leur position sur le logement social pour répondre à la demande de leurs habitants très largement éligibles d’autant que ces mêmes années ont été marquées par une forte hausse du prix de l’immobilier.
 
@@ -2170,7 +2061,6 @@ Frédéric Chereau, maire de Douai, Nord, 39 % de LLS : « L’application du DA
 - - -
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Véronique Jacqueline, maire de Vaucresson, Hauts-de-Seine, 10 % de LLS : « Le principal sujet réside dans une part très majoritaire, voire totale, laissée aux attributions "ville" pour des personnes habitant ou travaillant sur la commune. Cela ferait stopper les recours. Cela permettrait une nouvelle dynamique de ville. De nombreux établissements (médicaux, paramédicaux, sociaux, éducatifs...) sont en manque de personnel par manque de logements sociaux sur la commune. À cela s’ajoute une mauvaise desserte par les transports en commun. Des logements sociaux réservés aux personnes travaillant sur la commune, complétés par une action des CCAS et autres services, cela crée une véritable politique d’intégration de certains publics, avec un véritable suivi et encadrement. »
 
@@ -2189,7 +2079,6 @@ Le prélèvement financier sur les communes déficitaires et les pénalités maj
 Si le prélèvement est versé pour plus de la moitié à l’EPCI de rattachement (25,2 millions d’euros) ou à un EPF local (3,8 millions d’euros) et peut s’assimiler à un geste de solidarité avec des communes proches, les pénalités, qui sont versées au FNAP, « à Paris », posent problème.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Vos rapporteurs suggèrent deux évolutions pour transformer ce prélèvement en capacité d’action au profit du logement social : élargir les dépenses pouvant être déduites et conserver sur le territoire les pénalités.
 
@@ -2208,7 +2097,6 @@ D’autres maires voudraient voir prendre en compte les dépenses d’entretien 
 Enfin, alors que la construction de logements sociaux conduit à accueillir de nouvelles populations et donc à de nouvelles dépenses pour les écoles ou les équipements sportifs, ne serait-il pas légitime d’en
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 ## permettre la déduction à due proportion comme le sont déjà les travaux de afin de permettre la construction des logements eux-mêmes ?
 
@@ -2235,7 +2123,6 @@ La dotation de solidarité rurale est attribuée aux communes de moins de 10 000
 Or, les communes urbaines qui bénéficient de la dotation de solidarité urbaine et de cohésion sociale (DSU) sont exemptées du prélèvement dès lors qu’elles disposent de plus de 15 % ou 20 % de logements locatifs sociaux selon l’obligation légale applicable.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Vos rapporteurs seraient favorables à ce que les communes rurales éligibles à la DSR et remplissant les mêmes conditions puissent être exemptées du prélèvement SRU.
 
@@ -2252,7 +2139,6 @@ La loi SRU oblige les communes qui n’ont pas assez de logements sociaux à en 
 Mais cet effet attendu ne s’est pas produit. Sans doute la production de logements sociaux n’a pas été suffisante, on estime à plus de 600 000 le nombre de logements sociaux manquants dans les villes SRU déficitaires. Mais il faut constater aussi que l’on a continué à construire beaucoup de logements sociaux là où ils étaient déjà très nombreux puisque la moitié de la production a eu lieu dans les communes non déficitaires. De plus, dans le cadre de la politique de renouvellement urbain, la tendance a été de remplacer un pour un les logements sociaux détruits et d’y reloger les habitants. Dans plusieurs quartiers bien que l’environnement ait été profondément transformé, les problèmes sont restés.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 C’est de ces réflexions qu’est née l’idée de fixer un quota maximum de 40 % de logements sociaux parmi les résidences principales d’une commune.
 
@@ -2271,7 +2157,6 @@ Enfin, le Premier ministre Jean Castex y a apporté son soutien lors du Comité 
 « Dans les communes déjà très dotées de logements sociaux, il est nécessaire d’assurer les conditions d’une mixité sociale à moyen terme. Nous avons donc décidé ce matin d’orienter la construction de logements sociaux dans ces communes au profit de la diversification de l’offre.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 « En clair, pour les communes comptant plus de 40 % de logements sociaux dans leur parc global, l’État limitera les autorisations pour la construction de logements très sociaux aux projets ayant vocation à renouveler le parc existant ou destinés à accueillir des publics spécifiques comme les logements étudiants, les foyers de jeunes travailleurs, les résidences sociales ou les pensions de famille. Là aussi, c’est une action de longue haleine, mais extrêmement structurante pour assurer le renouvellement urbain sur le fondement de la mixité sociale.
 
@@ -2288,7 +2173,6 @@ Beaucoup de maires ont témoigné à vos rapporteurs du besoin de mixité, celle
 A contrario, lorsqu’un maire inscrit un « secteur de mixité sociale » dans son PLU, il a aujourd’hui l’interdiction d’y construire 100 % de logements sociaux car il n’y aurait plus de mixité. C’est ce qu’a jugé la Cour administrative d’appel de Marseille en 2014 (arrêt du 27 mai 2014, Préfet des Pyrénées-Orientales c/Cne Pia).
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 L’idée d’un quota maximum de logements sociaux est d’ailleurs largement soutenue par les maires qui se sont exprimés dans la consultation organisée par le Sénat. Près de 60 % approuvent l’idée d’un « article 55 à l’envers ».
 
@@ -2309,7 +2193,6 @@ David Bustin, maire de Vieux-Condé, Nord, 38 % de LLS : « Il faudrait pouvoir 
 Les travaux de recherche sur la loi SRU ont montré que les maires pouvaient avoir tendance à contourner l’esprit de la loi en favorisant les logements-structures et les petits logements qui diminuent l’impact en termes de mixité sociale sur la population de la commune. Il convient également de remarquer qu’accueillir des étudiants, des personnes âgées ou de jeunes actifs célibataires coûte moins cher puisqu’ils n’ont pas besoin d’école ou d’équipements… Enfin, aujourd’hui, ce type de logement est décompté de la même manière dans le cadre de la loi SRU que de grands logements familiaux. Le T2 vaut la même chose que le T5 pourtant son impact n’est pas du tout le même.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 En termes qualitatifs, depuis 2017, la loi a introduit un minimum de 30 % de PLAI et un maximum de 20 ou 30 % de PLS. Mais d’une part, il s’agit d’une obligation et non d’une incitation, et, d’autre part, les deux types de logement restent décomptés de la même manière alors que les coûts ne sont pas du tout les mêmes pour les communes. Construire des PLAI implique des subventions plus importantes et de mettre en place un accompagnement social renforcé au sein du Centre communal d’action sociale (CCAS).
 
@@ -2328,7 +2211,6 @@ Fabrice Cuchot, maire de Haute-Goulaine, Loire-Atlantique, 10 % de LLS : « Impo
 - - -
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Francis Vercamer, Hem, Nord, 34 % de LLS : « Pondérer les politiques de construction en fonction de la situation sociale de la ville ; tenir compte de la pauvreté des populations (en logement privé) ; prendre en compte la situation initiale dans les politiques de construction (stocks) ; prendre en compte les contraintes environnementales (champs captants, ...) dans la faisabilité ; mettre un critère sur la taille des logements à construire. »
 
@@ -2349,7 +2231,6 @@ Ce mécanisme vertueux qui devait éviter les rentes de situation et favoriser l
 Vos rapporteurs ont recueilli de nombreux témoignages en ce sens de Ian Brossat, communiste, adjoint au maire au logement de la Mairie de
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 Paris, à Bruno Arcadipane, membre du bureau du conseil exécutif du Medef et Président d’Action Logement Groupe.
 
@@ -2374,7 +2255,6 @@ Enfin, pour renforcer le volet mixité sociale de la loi SRU, il est nécessaire
 Dans son rapport sur les quartiers pauvres, l’Institut Montaigne plaide pour « une ANRU des habitants » au côté de l’ANRU des bâtiments qui reste indispensable, en résumé marcher sur deux jambes : l’humain et l’urbain. Des chercheurs ont mis en évidence la quasi-absence de politiques de déségrégation géographique en France à la différence des États-Unis.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Les domaines de l’éducation, du sport et de la santé pourraient être éligibles : les cités éducatives, le soutien scolaire, le sport pour tous, notamment les jeunes filles, les actions de prévention ou d’information là aussi en direction des femmes.
 
@@ -2393,7 +2273,6 @@ Régis Cauche, maire de Croix, Nord, 22 % de LLS : « Autoriser la construction 
 L’évaluation de l’application de la loi SRU ne peut être réalisée indépendamment de l’ensemble de la politique du Gouvernement concernant le logement social. Or, force est de constater que le Gouvernement mène une politique schizophrénique en considérant le logement social comme une source d’économies budgétaires, en multipliant normes et contraintes plutôt que de faciliter les choses et, enfin, en ne favorisant pas suffisamment le conventionnement dans le parc privé.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 ## 1. Une politique schizophrénique du Gouvernement qui ne montre pas l’exemple
 
@@ -2416,7 +2295,6 @@ Enfin, le Gouvernement a poussé les bailleurs à faire de la vente de leur patr
 Dans ce contexte, multiplier les sanctions contre les maires et prolonger la loi SRU comme des « marqueurs » du quinquennat ne peut et ne doit pas masquer une politique qui, depuis quatre ans, affaiblit le logement social.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 ## b) L’État ne montre pas l’exemple
 
@@ -2435,7 +2313,6 @@ Dans le cadre de la consultation organisée par le Sénat, vos rapporteurs avaie
 La rareté et le coût du foncier apparaissent comme le premier frein couplé à l’objectif de zéro artificialisation nette (42,4 %), puis l’opposition des habitants à travers les recours ou les questions de densité (24,9 %), puis le coût des équipements collectifs et l’absence de ressources (18,9 %). Les questions de sécurité et d’intégration des nouvelles populations n’arrivent qu’en dernier avec 14 %.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 ## a) La compensation des exonérations fiscales
 
@@ -2450,7 +2327,6 @@ Mais aujourd’hui, la Commission nationale SRU elle-même tire la sonnette d’
 En effet, le risque est réel que face aux coûts qui accompagnent la construction de logements sociaux (subvention, viabilisation, équipements et services) et à l’absence de recette, les maires ne soient tentés de préférer s’acquitter du prélèvement SRU.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 Compte tenu des montants en jeu, la compensation intégrale de l’exonération de TFPB est sans doute difficile à obtenir, vos rapporteurs proposent donc de la focaliser sur les nouvelles constructions de logements sociaux.
 
@@ -2465,7 +2341,6 @@ Chrystel Bayon, maire de Domène, Isère, 23 % de LLS : « Pour ma part, le loge
 Martine Oger, maire de Thouare-sur-Loire, Loire-Atlantique, 16 % de LLS : « Financer les stationnements publics complémentaires nécessaires à proximité des logements sociaux et les infrastructures communales nécessaires selon l’augmentation de population. Créer des aides spécifiques aux communes calculées en fonction des constructions de logements sociaux en cours, pour rendre possibles des projets d’infrastructures pour tous les habitants, pour faciliter l’acceptabilité des constructions. Subventionner les achats de terrain en centre-ville, ou augmenter les subventions aux constructions de logements sociaux pour permettre la construction même avec un foncier cher, et encadrer les prix de foncier, y compris pour les opérations privées, pour éviter la spéculation. Baisser la surface mini pour appliquer la part de logements sociaux dans les opérations de collectifs privés. Alourdir très fortement les amendes aux communes qui ne tentent pas de rattraper leur retard, et qui n’ont pas de contraintes particulières. Élargir la loi aux agglomérations ou aux communes plus petites, avec un taux plus faible (10 % ?). »
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 - - -
 
@@ -2492,7 +2367,6 @@ Cette nouvelle contrainte va peser lourd sur les bailleurs sociaux.
 Certains estiment qu’ils seront moins impactés, car le logement social est par nature plus dense et s’inscrit dans des périmètres déjà urbanisés.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 Vos rapporteurs ne sont pas convaincus par ces arguments. Aujourd’hui, un grand nombre de communes déficitaires sont de petites communes périurbaines. La réduction de l’artificialisation va contraindre à densifier et crisper encore plus les choses à propos du logement social. Les coûts fonciers vont également augmenter en donnant une rente de situation aux détenteurs de terrains constructibles.
 
@@ -2509,7 +2383,6 @@ Le rapport du groupe de travail sur le ZAN de nos collègues Jean-Baptiste Blanc
 Pour résoudre la crise du logement, elles participent à l’effort de construction. Les communes soumises à la loi SRU, en particulier, doivent mobiliser le foncier disponible pour atteindre les objectifs de mixité sociale. Une partie du territoire est en outre soumise aux obligations des lois Littoral et Montagne. La raréfaction des terrains constructibles pourrait frapper durement ces communes : le rapport estime qu’un objectif de 50 % de réduction de l’artificialisation pourrait conduire à construire 100 000 logements de moins chaque année.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 - Par ailleurs, pour limiter l’artificialisation des sols, il pourrait être logique de dispenser les plus petites communes rurales de l’application de la loi SRU et de relever le seuil d’entrée de 1 500 à 3 500 habitants dans toute l’Île-de-France.
 
@@ -2520,7 +2393,6 @@ Ce problème est particulièrement saillant dans les communes dont le zonage ne 
 Céline Villecourt, maire de Saint-Prix, Val-d’Oise, 15 % de LLS : « Faire porter le quota sur le flux de logements et non sur le stock de résidences principales. Donner aux élus les outils nécessaires pour gérer la division des bâtis et des parcelles que les maires ne maîtrisent pas et qui viennent creuser le déficit en logements sociaux. Élargir le spectre de la définition du logement social et tenir compte de toutes les structures participant à la mixité sociale, essence même de la loi SRU, et favorisant le début d’un parcours résidentiel (CHU, résidences hôtelières, dispositif Pinel, LLI...). Assouplir la gestion des attributions de logements pour permettre aux maires de répondre, en priorité, à la demande locale. Reconnaître les contraintes de territoire et élargir les critères d’exonération ou d’allégement des objectifs SRU. La loi SRU ne doit pas se résumer à un pourcentage de logements sociaux, mais tenir compte de l’effort de construction des communes, ainsi que des caractéristiques et contraintes de chaque ville qui garantissent également de manière conséquente les emprunts des bailleurs avec une dette qui s’inscrit comme une épée de Damoclès. Par ailleurs, les conséquences financières sont une charge lourde à porter pour nos petites villes bientôt privées de la recette d’une taxe d’habitation évolutive désormais bloquée sur les bases de 2018. Enfin, que faire lorsqu’une commune ne dispose plus de foncier constructible ? Moins d’un tiers du territoire de Saint-Prix est urbanisé et dense (les 2/3 sont occupés par un Espace Naturel Sensible et un massif forestier).
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 Les infrastructures routières, l’offre de transport, d’emploi, de commerces et de services ne permettent pas de répondre à un accroissement de la population non maîtrisé (et non financé) : problématiques de stationnement, de circulation intense, nécessité de construire une école, une crèche et un centre de loisirs. Enfin, sur la question de l’intercommunalisation des objectifs : oui, il paraît cohérent d’évaluer l’offre en logements sociaux à l’échelle de l’agglomération, cependant, les maires doivent conserver leur maîtrise du sol et du développement de leur territoire propre. »
 
@@ -2541,7 +2413,6 @@ Ces associations ne gèrent chacune qu’un petit nombre de logements et vos rap
 Lors de son audition la maire de Ville-d’Avray a fait part des difficultés qu’elle rencontrait pour que ses associations locales soient reconnues par l’État ou que leur activité entre dans le cadre de la loi SRU. Mais il est vrai que ces associations ne rentrent pas nécessairement dans les cadres préétablis. L’une des associations est propriétaire des logements, les loyers ne correspondent pas toujours aux barèmes, enfin, l’association souhaite garder la maîtrise des attributions. Une seconde association qui se consacre à l’accueil des migrants et des réfugiés est en cours d’agrément, mais la direction régionale et interdépartementale de l’habitat et du logement (DRIHL) oppose l’aspect local et la petite taille de l’association notamment pour gérer un dispositif d’intermédiation locative et l’accompagnement lié, alors que la proximité de la structure est gage d’écoute, de suivi et d’accompagnement très personnalisé. Aujourd’hui, les logements mis gratuitement à disposition de l’association ne sont pas reconnus comme participant de l’intermédiation locative.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 ## b) Inciter fiscalement à conventionner
 
@@ -2562,7 +2433,6 @@ Vos rapporteurs proposent donc d’utiliser d’autres moyens fiscaux d’incita
 Dans le cadre des investissements forestiers ou agricoles, compte tenu des faibles rendements à long terme, d’importantes déductions ont été consenties en termes de droits de succession et d’impôt sur la fortune immobilière.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 Le bail rural à long terme, qui implique de s’engager pour 18 ou 25 ans vis-à-vis du titulaire du bail, offre deux avantages principaux :
 
@@ -2579,12 +2449,10 @@ Cet avantage ciblé est pertinent, car il touchera des communes déficitaires o�
 Sylvain Sotton, maire de Beaujeu, Rhône, exempté : « Je ne suis pas concerné, mais je suis dans un bourg centre rural ou le prix du marché privé est similaire au prix du logement social et nous déplorons beaucoup de vacance. Les orientations de la loi Cosse ne permettent pas aux investisseurs de venir sur notre commune (nous ne sommes pas en secteur tendu et les investissements ne sont pas amortissables). Il serait bien d’uniformiser les aides pour mobiliser le parc de nos communes rurales. Avantage, si nous logeons les habitants, qui entrent dans les conditions d’accès au parc social sur nos territoires ruraux, la collectivité dans son ensemble peut faire des économies : le logement étant moins cher, les APL sont aussi moins élevées !
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 Sur nos secteurs ruraux dans les centres anciens on pourrait rénover beaucoup de logements vacants et les mettre aux normes thermiques. De plus, suggestion : pour mobiliser le parc social privé sur tous les territoires, il serait peut-être intéressant de sortir de l’impôt sur la fortune immobilière les logements sociaux afin de mobiliser les investisseurs et rénover le parc ancien (souvent en centre-ville). Par contre, il faut dans le même temps renforcer les contrôles des bailleurs : sur les conditions d’entrée dans les lieux des locataires (par rapport aux engagements pris) et aussi pour vérifier que le logement soit bien aux normes (à chaque renouvellement de convention). »
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -2601,7 +2469,6 @@ Un millier de communes restent déficitaires par rapport à cet objectif. Un peu
 Le projet de loi « 4D » apporte plusieurs évolutions notables. Le Gouvernement entend supprimer les dates butoirs de 2022 et 2025. Désireux de pérenniser le dispositif de la loi SRU, il leur substitue un rattrapage glissant, différencié et contractualisé. Il prévoit un contrat de mixité sociale que signeront le maire et le préfet. En contrepartie, le projet de loi renforce les sanctions contre les communes.
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 La Cour des comptes, à la demande de nos collègues de la commission des finances, et la commission nationale SRU, à celle du Gouvernement, ont déjà remis un rapport au début de l’année 2021. Il ne s’agissait pas pour nous de présenter un rapport supplémentaire. Nous avons plutôt cherché, au plus proche du terrain, à relayer l’expérience des maires dans l’application de l’article 55 de la loi SRU.
 
@@ -2620,7 +2487,6 @@ Une commune déficitaire ne correspond pas nécessairement à une commune réfra
 En premier lieu, la définition de l’objectif manque de pragmatisme. Toutes les communes doivent atteindre le même seuil. Initialement de 20 %, celui-ci est passé en 2013 à 25 % avec une échéance à 2025. L’ajout de cinq points à obtenir en seulement trois ans relève d’emblée de la gageure. Des modèles mathématiques le démontrent : nombre de communes ne pourront pas atteindre cet objectif à moyen terme en construisant massivement des logements sociaux.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 En second lieu, les difficultés d’application de la loi SRU transcendent les couleurs politiques et les moyens financiers des communes. Les chercheurs identifient parmi les maires rétifs un tiers d’élus de gauche, deux tiers de droite ; 50 à 60 % des maires qui se conforment aux prescriptions de la loi seraient de droite. Souvent, les communes les plus en retard dans son application s’avèrent aussi les plus pauvres. Il nous faut donc abandonner les idées reçues. Fréquemment, les difficultés des communes se révèlent purement objectives.
 
@@ -2637,7 +2503,6 @@ La loi SRU a tout d’abord permis de produire plus de logements sociaux. La moi
 La loi SRU a ensuite favorisé une répartition plus homogène des logements sociaux entre les communes, mais également à l’intérieur des communes elles-mêmes. Plusieurs études attestent d’un phénomène que les chercheurs qualifient de « déségrégation ». Son importance est d’autant plus forte que la concentration des logements sociaux prévalait auparavant.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 Cependant, si les économistes constatent un effet significatif de la loi dans l’essor du logement social en France, il convient de le replacer dans la conjoncture dans laquelle il s’est inscrit. La production d’habitations à loyer modéré (HLM) se trouvait à un point bas à la fin des années 1990. De plus, la crise de 2008 a marqué un tournant. Nombre de maires ont alors pris conscience du besoin en logements sociaux de leur population, avec de surcroît une hausse du prix de l’immobilier. La vente en l’état futur d’achèvement (VEFA) a commencé à se développer pour les HLM. Cette méthode permet au bailleur social d’acheter de 30 à 40 % du programme d’un promoteur privé. Elle concerne actuellement environ la moitié des logements sociaux produits.
 
@@ -2654,7 +2519,6 @@ En nous appuyant sur cette évaluation et sur ces résultats, nous formulons 25 
 Au titre du premier axe, nous suggérons de conserver la structure de la loi SRU dont l’utilité est reconnue. Sans recueillir l’unanimité, les objectifs de la loi sont désormais mieux compris. Il nous a semblé souhaitable de privilégier une certaine stabilité. Il s’agit de maintenir un objectif de 20 ou 25 % de logements sociaux parmi les résidences principales des communes.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 Ne créons pas d’objectif supplémentaire, par exemple un objectif infra-communal dans les principales communes, afin de ne pas complexifier le dispositif. Ne transférons non plus cet objectif au niveau de l’intercommunalité, ce qui le viderait de son sens.
 
@@ -2675,7 +2539,6 @@ Le cadre contractuel doit également permettre de mieux intégrer les situations
 Nous proposons de supprimer l’ensemble des sanctions qui semblent inefficaces et contre-productives. La Cour des comptes les a identifiées. La reprise par l’État des droits de préemption ou des permis de construire en apporte un exemple. Elle se révèle aussi peu utilisée qu’elle est inopérante. Les préfets ne disposent du reste pas des moyens de l’exercer. De même, interdire la production de logements intermédiaires dans une commune carencée en sanctionne d’abord les habitants qui perdent une chance d’accéder à un logement à un prix abordable. La reprise des attributions par l’État représente une forme de double peine tant pour les maires que pour leurs administrés : les efforts de la commune ne bénéficient plus à ses habitants. Une sanction de cette nature se situe à l’exact opposé de ce qui favoriserait l’acceptabilité du dispositif.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 Différencier et encourager constituent des enjeux essentiels. Accordons notre confiance aux territoires. Nous promouvons l’expérimentation d’une mutualisation intercommunale, tout en maintenant la fixation des objectifs au niveau communal. Récemment, avec l’accord de l’État, un exemple a concerné la ville de Poitiers et son agglomération. Il pourrait faire l’objet d’une large diffusion auprès des EPCI. Notre collègue M. Marc-Philippe Daubresse avait proposé une expérimentation qui a été soumise à tellement de conditions qu’elle n’a pas pu être utilisée. Il convient ensuite d’adapter les règles d’exemptions pour qu’elles soient mieux comprises et plus stables. Nous proposons également de transformer les sanctions financières en capacité d’action. Appauvrir les communes n’est pas une solution. Nous pensons qu’il est possible d’élargir les dépenses déductibles des pénalités pour mieux prendre en compte les investissements en faveur du logement social. Par ailleurs, plutôt que d’être versées au niveau national, les pénalités pourraient être consignées et capitalisées au niveau des communes pour permettre de monter sur place des opérations de logement social. Enfin, nous souhaitons tenir compte d’une importante évolution du paysage de la loi. Aujourd’hui, beaucoup de communes rurales sont concernées. Il serait logique que celles qui sont éligibles à la DSR soient exemptées dans les mêmes conditions que celles qui sont éligibles à la DSU.
 
@@ -2688,7 +2551,6 @@ Mme Valérie Létard. – Nous proposons également d’affermir le volet mixit�
 Nous conseillons ensuite de surpondérer, dans le décompte des logements sociaux, les logements financés par un prêt locatif aidé d’intégration (PLAI). Nous valoriserions ainsi mieux l’effort que les communes accomplissent au moment de la construction de logements et dans l’accompagnement de leurs habitants. À ce jour, un logement financé par le prêt locatif social (PLS) compte autant qu’un logement PLAI, ce qui n’est guère incitatif.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 Il nous semble aussi nécessaire de travailler à réduire les effets du surloyer dans les territoires pauvres, tout en assurant une rotation plus rapide des logements sociaux dans les communes aisées.
 
@@ -2713,7 +2575,6 @@ Madame la présidente, mes chers collègues, voici donc les principaux résultat
 D’une part, il s’agit de préserver les principales dispositions de la loi SRU. Elles restent à même de favoriser la production de logements sociaux, ainsi que la mixité sociale. D’autre part, il paraît indispensable d’adapter profondément cette loi en écoutant les maires et à l’aune de la réalité du terrain. Rien ne serait plus contre-productif que de décourager par des sanctions inadaptées ou des objectifs irréalistes des maires qui font montre de volonté dans l’application de la loi.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 Mme Dominique Estrosi Sassone. – Je précise que vous trouverez dans ce rapport la transcription exhaustive des auditions de maires que nous avons conduites.
 
@@ -2734,7 +2595,6 @@ Issue de concertations avec les associations d’élus, la dernière version du 
 Le groupe Rassemblement des démocrates, progressistes et indépendants (RDPI) salue le travail que la mission a réalisé. Il préfère néanmoins s’abstenir, afin d’aborder sereinement l’examen du projet de loi « 4D » et la question de la prolongation du dispositif de la loi SRU.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 M. Franck Montaugé. – Une expression essentielle me paraît absente d’un travail par ailleurs dense et riche. Il s’agit de celle de la politique de peuplement.
 
@@ -2751,7 +2611,6 @@ Mme Viviane Artigalas. – Comme à l’accoutumée, les représentants du group
 M. Jean-Marc Boyer. – Vous évoquez un engagement entre les maires et les préfets qui inclut la problématique de la lutte contre l’artificialisation des sols. Vous nous indiquez que cette lutte est susceptible d’entraîner la perte de 100 000 logements. Nous constatons que la loi climat tend à son tour à limiter significativement les zones à urbaniser, notamment en périphérie des métropoles. Ces données ne laissent pas d’inquiéter les élus. Quelle articulation concevez-vous entre la préoccupation de ménager une forme de mixité sociale, grâce aux logements sociaux, et la limitation des zones à urbaniser ?
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 M. Pierre Louault. – Nous observons que les territoires particulièrement ruraux ne bénéficient pas du logement social. Les opérateurs du secteur ne veulent supporter la charge de construire et d’administrer dans ces territoires un nombre restreint de logements. Je pense qu’il faudrait inscrire dans la loi, non une obligation, mais un droit au logement social pour de tels territoires, afin que ceux qui souhaitent y vivre le puissent.
 
@@ -2768,7 +2627,6 @@ M. Henri Cabanel. – Je m’associe aux félicitations sur la qualité du trava
 Après l’écoute des propositions du rapport, un constat domine : toute obligation que Paris impose trop unilatéralement aux territoires, sans considération de leurs spécificités, demeure d’une application délicate. Un exemple tiré de mon département de l’Hérault l’illustre. Une commune du littoral, Valras-Plage, ne dispose plus d’espace constructible. Elle ne peut guère que reconstruire quand l’occasion s’en présente. Or, malgré ses contraintes particulières, elle se voit chaque année sanctionnée au motif qu’elle ne respecte pas l’objectif de 20 % de logements sociaux de la loi SRU. À l’évidence, quand les maires s’efforcent de respecter la loi, il importe de ne pas leur appliquer des sanctions systématiques, éloignées de leur réalité quotidienne.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 Mme Sylviane Noël. – Je suis sensible à l’état des lieux que nos deux rapporteurs dressent en rappelant que la plupart des élus, quand ils ne respectent pas les obligations de la loi SRU, le doivent à des contraintes indépendantes de leur volonté, telles que des recours judiciaires ou le désistement de bailleurs. Je les remercie pour le pragmatisme de leurs propositions.
 
@@ -2789,7 +2647,6 @@ Mme Sophie Primas, présidente. – Je propose à nos deux rapporteurs de vous r
 Mme Dominique Estrosi Sassone. – Vous avez bien compris le but que nous poursuivions, notre volonté de compromis et d’équilibre. Nous entendions nous garder de toute caricature. Il ne s’agit nullement de supprimer la loi SRU. Cependant, force est de constater que des maires expriment leur découragement quand, malgré leurs efforts d’adaptation, on les désigne à l’opprobre publique et qu’ils encourent des sanctions aux conséquences toujours plus lourdes pour leurs communes. Nous risquons d’obtenir l’effet inverse à celui recherché, en les dissuadant de continuer à bâtir.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 Soulignons aussi un problème d’acceptabilité du logement social par les populations. Les maires ne peuvent plus guère se dispenser d’aller à leur rencontre et de leur expliquer le sens des programmes de construction. Ces derniers prennent ainsi de plus en plus de temps à se concrétiser.
 
@@ -2802,7 +2659,6 @@ Quant à l’intermédiation locative, nous en reconnaissons l’importance. Con
 S’agissant de l’articulation entre mixité sociale et limitation des zones à urbaniser, elle reposera sur le contrat de mixité sociale. Dans le rapport puis, ultérieurement, dans le projet de loi « 4D », nous entendons lui conférer une base légale. Celle-ci mettra en avant le couple maire-préfet, le mieux à même d’adapter les objectifs de l’article 55 de la loi SRU aux spécificités des différents territoires. En tant que de besoin, le contrat intégrera les critères et contraintes du « zéro artificialisation nette » ou ceux du plan de prévention des risques.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 Enfin, nous approfondirons la question du rôle des intercommunalités. Certains élus nous ont expliqué qu’ils les regardaient comme une solution, mais non à brève échéance. Une première expérimentation n’avait pas abouti à une consécration par la loi ELAN. L’expérience récente du Grand Poitiers que j’évoquais a reçu l’assentiment de l’État en dehors de tout cadre légal. La Cour des comptes la mentionne. Elle offre un bon exemple de contractualisation et de solidarité territoriale à l’échelle de l’intercommunalité.
 
@@ -2817,7 +2673,6 @@ La mutualisation offre un moyen de partager des objectifs qui, pour des raisons 
 Nous constatons que les sujets entrent en résonance les uns avec les autres. Nous ne pouvons continuer de les traiter séparément. La nature, la typologie, des logements que nous construisons dans un quartier, dans une ville, déterminent leur peuplement, partant leur mixité. L’intercommunalité paraît offrir un niveau approprié pour se saisir d’une problématique d’ordre global. La discussion sur le projet de loi « 4D » nous donnera l’occasion de nous y intéresser plus avant.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Au cours de l’élaboration du rapport, nous avons à maintes reprises rencontré le problème des injonctions contradictoires. Le « zéro artificialisation nette » qui requiert la restitution de zones à urbaniser se heurte de front à l’exigence de construction de logements sociaux qui, au contraire, demande de libérer du foncier. Nous nous interrogeons sur l’opportunité d’introduire une certaine souplesse dans le premier au regard de la seconde. Elle pourrait conduire, sinon à des exonérations, du moins à des annulations de consommation foncière.
 
@@ -2830,7 +2685,6 @@ Mme Sophie Primas, présidente. – Au terme de nos échanges, je note l’atten
 La commission adopte le rapport d’information.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2863,7 +2717,6 @@ Association des maires de France et des présidents d’intercommunalité (AMF) 
 - Collectif des maires du Val-de-Marne (94) : M. Charles ASLANGUL, maire de Bry-sur-Marne, Mme Marie-Christine SEGUI, maire d’Ormesson-sur-Marne, M. Sylvain BERRIOS, maire de Saint-Maur des Fossés, M. Jacques MARTIN, maire de Nogent-sur-Marne, Mme Christel ROYER, maire du Perreux-sur-Marne, Mme Catherine PROCACCIA, Sénateur du Val-de-Marne.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 - CDC Habitat : Mme Anne-Sophie GRAVE, présidente du directoire, Mme Anne FREMONT, directrice des affaires publiques.
 
@@ -2904,7 +2757,6 @@ Association des maires de France et des présidents d’intercommunalité (AMF) 
 - News Tank Cities : M. Jean-Luc BERHO, directeur analyses débats et tribunes, président des entretiens d’Inxauseta.
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 #### Jeudi 15 avril 2021
 
@@ -2929,7 +2781,6 @@ Association des maires de France et des présidents d’intercommunalité (AMF) 
 - Préfecture des Alpes-Maritimes : M. Bernard GONZALEZ, préfet, M. Pascal JOBERT, directeur départemental des territoires et de la mer,
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 Mme Dominique DELPUCH, adjointe au chef du service habitat renouvellement urbain à la DDTM des Alpes-Maritimes.
 
@@ -2980,7 +2831,6 @@ M. Laurent BURGOA, sénateur du Gard.
 - Ville de Chateaufort : M. Patrice BERQUET, maire,
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 - Ville de Crespieres : M. BALLARIN, maire,
 
@@ -3033,7 +2883,6 @@ M. Laurent BURGOA, sénateur du Gard.
 - Ville de Saint-Remy-lès-Chevreuse : M. Dominique BAVOIL, maire,
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 - Ville de Saint-Remy-l’Honoré : M. Patrick RATEL, maire,
 
@@ -3050,7 +2899,6 @@ M. Laurent BURGOA, sénateur du Gard.
 - Ministère de la cohésion des territoires : Mme Jacqueline GOURAULT, ministre de la cohésion des territoires et des relations avec les collectivités territoriales, et M. Thomas WELSCH, conseiller aménagement, urbanisme et écologie territoriale.
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 # MODALITÉS DE LA CONSULTATION EN LIGNE
 
@@ -3079,7 +2927,6 @@ Dans ce cadre, elles ont décidé d’interroger les maires des communes entrant
 - Population au moins égale à 3 500 habitants dans les autres régions
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 3.2. Au taux de 20 % de logements sociaux (communes non isolées mais dont le parc de logements existant ne justifie pas un effort de production supplémentaire de logements sociaux au regard de la pression de la demande) :
 
@@ -3132,7 +2979,6 @@ Si oui, pourquoi :
 ## 12. Votre commune est-elle exonérée du prélèvement ? oui / non
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 Si oui, à quel titre ?
 
@@ -3183,7 +3029,6 @@ Des moins-values sur des terrains ou de biens immobiliers pour la réalisation d
 - l’obligation de prévoir une part minimum de 30 % de logements PLUS-PLAI dans les opérations de taille significative
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 - la possibilité pour le préfet de conclure une convention avec un bailleur social pour la réalisation d’une opération de logement social intégrant une contribution financière obligatoire de la commune
 
@@ -3232,7 +3077,6 @@ Des moins-values sur des terrains ou de biens immobiliers pour la réalisation d
 - efficace / inefficace
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 - L’objectif final et les objectifs sont-ils réalistes ? oui / non
 
@@ -3285,7 +3129,6 @@ Si Oui, laquelle ?
 - Si oui, lesquelles ?
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 \28. Faut-il créer un « article 55 à l’envers » pour les communes qui comptent plus de 50 % de logements sociaux comme le propose l’Institut Montaigne, en créant un taux maximum de logements sociaux, par exemple 40 % maximum ? oui / non
 
@@ -3320,7 +3163,6 @@ Si Oui, laquelle ?
 \34. Quelles seraient vos autres propositions de réformes ou commentaires sur le sujet ?
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 # INDEX DES NOMS DE COMMUNES
 
@@ -3365,7 +3207,6 @@ L’Étang-la-Ville ............................................ 133 L’Isle-Ad
 Dagneux ........................................................ 106 Domène ......................................................... 129 Douai ............................................................. 114
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 Les Loges-en-Josas ........................................ 155 Levens ........................................................... 153 Louviers ........................................................ 151 Luisant ............................................................ 60
 

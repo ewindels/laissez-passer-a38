@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -156,7 +155,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances à divers services de l'État ou organismes gérant des services publics
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -191,7 +189,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Avances à divers services de l'État ou organismes gérant des services Bilan de la programmation pluriannuelle publics Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -232,7 +229,6 @@ L’indicateur donne le nombre d’avances ayant donné lieu à :
 - recouvrement immédiat ou poursuite à cette fin ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l'État ou organismes gérant des services publics Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 - rééchelonnement ;
 
@@ -283,7 +279,6 @@ Source des données  : Direction générale du Trésor.
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Avances à divers services de l'État ou organismes gérant des services Bilan de la programmation pluriannuelle publics Mission 11 -->
 
 Commentaires techniques (a) Sur le programme 824, les avances successivement accordées au BACEA ne constituent pas un renouvellement d’avances. En effet, les avances servent à financer de nouveaux projets ; de plus, jusqu’en 2019, le stock d’avances accordées était sur une trajectoire décroissante.
 
@@ -310,7 +305,6 @@ De même, les cibles des avances ayant donné lieu, au cours de l’année, à d
 Enfin, à l’exception de FranceAgriMer dans le cadre de la gestion du Fonds européen d’aides aux plus démunis (FEAD), les bénéficiaires ont respecté les échéanciers de remboursement. La cible relative aux avances ayant donné lieu, au cours de l’année, à rééchelonnement, fixée à zéro, a été atteinte. La cible a été définie lors de la rédaction du PAP 2022, avant que FranceAgriMer ne rembourse un montant inférieur au montant prévu en LFI 2021. Compte tenu des difficultés de trésorerie persistantes de FranceAgriMer dans le cadre de la gestion du FEAD, le rééchelonnement de la dette de FAM est en cours en 2023.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l'État ou organismes gérant des services publics Mission Équilibre du compte et recettes PLR 2022 -->
 
 ## Équilibre du compte et recettes
 
@@ -353,7 +347,6 @@ Sur le programme 823, la consommation de crédits de paiement a été inférieur
 - En dépenses, un écart positif de 150 M€ au titre des dispositifs agricoles dont la gestion est assurée par FranceAgriMer (FAM), pour lesquels 150 M€ de crédits de paiement ont été ouverts en LFI, afin de répondre aux crises agricoles demandant la mise en place de dispositifs d’urgence. En l’absence de besoin de trésorerie signalé en 2022 par FAM, aucune avance n’a été accordé.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Avances à divers services de l'État ou organismes gérant des services Équilibre du compte et recettes publics Mission 13 -->
 
 - En dépenses, un écart positif de 12 M€ au titre des avances accordées à FAM dans le cadre de la gestion du FEAD : 17 M€ ont été ouverts en LFI afin de préfinancer le programme européen de soutien à la reprise REACT-EU. Le besoin de trésorerie de FAM s’est élevé à 5 M€, soit une moindre dépense de 12 M€.
 
@@ -390,14 +383,12 @@ Les recettes du BACEA ont été supérieures de 10,1 M€ au montant prévu en 
 Il en résulte une différence de solde de +365,1 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à divers services de l'État ou organismes gérant des services publics Mission Équilibre du compte et recettes PLR 2022 -->
 
 Sur le programme 826, la consommation des crédits de paiement a été inférieure de 0,1 M€ au montant prévu en LFI. En recettes, un exploitant d’aéroport a remboursé par anticipation l’avance de 0,1 M€ accordée en 2020 dont le remboursement était prévu entre 2024 et 2030 alors que les recettes prévues en LFI étaient nulles. Il en résulte une différence de solde de +0,2 M€.
 
 Sur le programme 829, la consommation de crédits de paiement a été inférieure de 100 M€ au montant prévu en LFI. Les crédits prévus sur ce programme n’ont pas été consommés.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Avances à divers services de l'État ou organismes gérant des services Équilibre du compte et recettes publics Mission 15 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -430,7 +421,6 @@ Le montant de crédits consommés par l’ASP s’élève à 8 081,1 M€. L�
 Sur le programme 823, le remboursement des avances dont bénéficie la chambre de commerce et d’industrie de Guyane (0,35 M€) et la Cité de la Musique (3,8 M€) sont conformes aux prévisions.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à divers services de l'État ou organismes gérant des services publics Mission Équilibre du compte et recettes PLR 2022 -->
 
 Les remboursements de cinq avances diffèrent de la prévision pour un montant total de -167,1 M€ :
 
@@ -455,14 +445,12 @@ Sur le programme 824, l’écart entre le remboursement de 321,9 M€ inscrit e
 Sur le programme 825, il était fait l’hypothèse en LFI que l’enveloppe d’avance de 15 M€ destinée aux avances octroyées au titre de l’indemnisation des victimes du Benfluorex (« médiator ») sera décaissée et remboursée dans l’année. L’écart de -15 M€ vient de l’absence d’octroi d’avance en 2022. En conséquence, aucune recette n’a été perçue.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Avances à divers services de l'État ou organismes gérant des services Équilibre du compte et recettes publics Mission 17 -->
 
 ###### Ligne n° 06
 
 Sur le programme 826, des avances d’un montant total 299,8 M€ ont été octroyées en 2020 aux exploitants de 86 aéroports. Les avances ont été accordées afin de permettre le financement des missions régaliennes de sûreté aéroportuaire dont le coût n’avait pas diminué dans un contexte de crise sanitaire qui a engendré une forte baisse du trafic aérien, et a, en conséquence, réduit les ressources des aéroports. Les conventions d’avance prévoient un remboursement du capital entre 2024 et 2030, et une date limite de remboursement fixée au 15 septembre 2030. La recette attendue en 2022 était donc nulle. Compte tenu de la bonne situation de sa trésorerie, l’exploitant de l’aéroport de Saul (Guyane) a procédé en 2022 à un remboursement anticipé de la totalité de l’avance, soit 0,1  M€. Au final, l’écart de recette s’élève à +0,1 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à divers services de l'État ou organismes gérant des services publics Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -519,10 +507,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Avances à divers services de l'État ou organismes gérant des services Récapitulation des crédits et des emplois publics Mission 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à divers services de l'État ou organismes gérant des services publics Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -564,7 +550,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Avances à divers services de l'État ou organismes gérant des services Récapitulation des crédits et des emplois publics Mission 21 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -620,7 +605,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 821 : Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -637,7 +621,6 @@ Les avances de ce programme s’inscrivent dans le cadre particulier du mode de 
 Conformément aux règles financières applicables en matière de prêts et d’avances, fixées par l’article 24 de la loi organique relative aux lois de finances (LOLF), l’opération de préfinancement des aides agricoles communautaires par des avances du Trésor est neutre financièrement pour l’État.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Présentation des crédits et des dépenses fiscales Programme n° 821 25 -->
 
 ## Présentation des crédits
 
@@ -672,7 +655,6 @@ Conformément aux règles financières applicables en matière de prêts et d’
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -712,7 +694,6 @@ Conformément aux règles financières applicables en matière de prêts et d’
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Justification au premier euro Programme n° 821 27 -->
 
 ## Justification au premier euro
 
@@ -747,7 +728,6 @@ Le montant des crédits d’autorisations d’engagement effectivement consommé
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p028-t164 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -781,12 +761,10 @@ Le montant des crédits d’autorisations d’engagement effectivement consommé
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Justification au premier euro Programme n° 821 29 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont pas vocation à être reportés et les engagements non couverts par des paiements sont annulés à la fin de l’exercice.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -844,7 +822,6 @@ Le remboursement de l’avance a été réalisé en trois versements :
 - le 6 janvier 2023, le solde de l’avance de 7 131 M€ a été remboursé grâce au recours à un emprunt bancaire contracté auprès de plusieurs banques par l’ASP.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Justification au premier euro Programme n° 821 31 -->
 
 Le schéma de préfinancement des aides agricoles communautaires combine ainsi avances du Trésor et emprunt bancaire. Le but est de concilier le besoin de financement de l’ASP, en minimisant ses frais financiers, avec les contraintes de trésorerie de l’État.
 
@@ -865,7 +842,6 @@ Le schéma de préfinancement des aides agricoles communautaires combine ainsi a
 # PROGRAMME 823 : Avances à des organismes distincts de l'État et gérant des services publics
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -890,7 +866,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 [^1]: 1 Le recueil définit les prêts comme les fonds versés à des tiers pour une durée supérieure à 4 ans.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Avances à des organismes distincts de l'État et gérant des services publics Présentation des crédits et des dépenses fiscales Programme n° 823 35 -->
 
 ## Présentation des crédits
 
@@ -925,7 +900,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -966,7 +940,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Avances à des organismes distincts de l'État et gérant des services publics Présentation des crédits et des dépenses fiscales Programme n° 823 37 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1015,7 +988,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1054,7 +1026,6 @@ Par ailleurs, un montant de 49 M€ d’AE et de CP a été reporté de 2021 à
 Le montant d’autorisations d’engagement effectivement consommées en 2022 s’élève à 38,2 M€. Il est inférieur au montant de crédits de paiement consommés qui s’élèvent à 95,0 M€. L’écart de 56,8 M€ correspond aux deux avances mentionnées ci-dessus dont les crédits de paiement ont été engagés en 2021 et reportés en 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Avances à des organismes distincts de l'État et gérant des services publics Justification au premier euro Programme n° 823 39 -->
 
 <!-- tableau id=p039-t164 pages=39 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1069,7 +1040,6 @@ Le montant d’autorisations d’engagement effectivement consommées en 2022 s�
 Afin de sécuriser et stabiliser le marché de la garantie financière des opérateurs de voyages et de séjours dans un contexte de crise économique et sanitaire, la loi de finances a institué un «  Fonds de garantie des opérateurs de voyages et de séjours » (FGOVS) dont la gestion administrative est confiée à la Caisse Centrale de Réassurance (CCR). Afin d’amorcer l’activité de ce fonds qui ne dispose ni de provisions ni de réserves, les crédits ouverts en prévision de l’octroi d’une avance au FGOVS ont été soumis au vote du Parlement par amendement. Le montant de crédits à ouvrir, 15 M€ en AE et en CP, n’était pas arrêté lors de la rédaction du PLF.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p040-t164 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1103,7 +1073,6 @@ Afin de sécuriser et stabiliser le marché de la garantie financière des opér
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Avances à des organismes distincts de l'État et gérant des services publics Justification au premier euro Programme n° 823 41 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont en principe pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
@@ -1112,7 +1081,6 @@ Néanmoins, comme indiqué dans les « éléments transversaux au programme »
 Le montant de 25,2 M€ d’engagements antérieurs à 2021 non couverts par des paiements en 2022 est compensé par un écart négatif de 25,2 M€ entre les AE engagées en 2022 et les CP consommés en 2022, de sorte que le montant des engagements non couverts par des paiements en 2022 est nul.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1156,7 +1124,6 @@ La consommation des crédits de paiement est répartie en cinq enveloppes :
 - Une avance de 56 M€ a été octroyée en 2021 à l’Agence de services et de paiement (ASP) dans le cadre du préfinancement des aides communautaires liées au Brexit, afin d’atténuer les conséquences du Brexit pour la filière pêche dépendante de l’accès aux eaux territoriales britanniques. Une partie des crédits de paiement non consommés en 2021 d’un montant de 39,8 M€ ont été reportés en 2022.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Avances à des organismes distincts de l'État et gérant des services publics Justification au premier euro Programme n° 823 43 -->
 
 L’avance a été versée à hauteur de 6,2 M€, avec une date limite de remboursement fixée au 31 juillet 2022.
 
@@ -1177,7 +1144,6 @@ L’avance a été versée à hauteur de 6,2 M€, avec une date limite de remb
 # PROGRAMME 824 : Avances à des services de l'État
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à des services de l'État Programme n° 824 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1202,7 +1168,6 @@ En conséquence, afin de permettre l’exécution en 2022 des dépenses du BACEA
 Les modalités de remboursement sont encadrées par une convention d’avance, fixant l’année limite de remboursement à 2032.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Avances à des services de l'État Programme n° 824 47 -->
 
 ## Présentation des crédits
 
@@ -1235,7 +1200,6 @@ Les modalités de remboursement sont encadrées par une convention d’avance, f
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à des services de l'État Programme n° 824 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1275,7 +1239,6 @@ Les modalités de remboursement sont encadrées par une convention d’avance, f
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Avances à des services de l'État Programme n° 824 49 -->
 
 ## Justification au premier euro
 
@@ -1310,7 +1273,6 @@ Le montant d’autorisations d’engagement effectivement consommées en 2022 s�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à des services de l'État Programme n° 824 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p050-t164 pages=50 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1344,12 +1306,10 @@ Le montant d’autorisations d’engagement effectivement consommées en 2022 s�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Avances à des services de l'État Programme n° 824 51 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Avances à des services de l'État Programme n° 824 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1387,7 +1347,6 @@ Compte tenu du maintien du trafic aérien en 2022 à 12 % en baisse par rapport
 # et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1404,7 +1363,6 @@ La loi de finances rectificative (LFR) pour 2011 a instauré un mécanisme de so
 En outre, comme le permet l’article 24 de la loi organique relative aux lois de finances, le décret n°  2013-909 du 10 octobre 2013 exonère d’intérêts les avances de l’État à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Présentation des crédits et des dépenses fiscales l'indemnisation des victimes du Benfluorex Programme n° 825 55 -->
 
 ## Présentation des crédits
 
@@ -1437,7 +1395,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1477,7 +1434,6 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Justification au premier euro Programme n° 825 57 -->
 
 ## Justification au premier euro
 
@@ -1513,7 +1469,6 @@ En l’absence de besoin de financement de l’ONIAM, le montant d’autorisatio
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p058-t164 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1547,12 +1502,10 @@ En l’absence de besoin de financement de l’ONIAM, le montant d’autorisatio
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Justification au premier euro Programme n° 825 59 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1589,7 +1542,6 @@ Les crédits prévus pour 15 M€ étaient inscrits en titre 7.
 # touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1608,7 +1560,6 @@ Les conditions de recours à une avance du Trésor tiennent : i) au caractère 
 Compte tenu d’une reprise du trafic prévue pour 2024, les premières échéances de remboursement ont été prévues pour 2024 et leur remboursement intégral pourra intervenir jusqu’en 2030. Ces modalités permettront ainsi d’alléger les contraintes financières des exploitants d’aéroport et de limiter la hausse des tarifs de la taxe d’aéroport.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au Présentation des crédits et des dépenses fiscales titre des dépenses de sûreté-sécurité Programme n° 826 63 -->
 
 ## Présentation des crédits
 
@@ -1643,7 +1594,6 @@ Compte tenu d’une reprise du trafic prévue pour 2024, les premières échéan
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1683,7 +1633,6 @@ Compte tenu d’une reprise du trafic prévue pour 2024, les premières échéan
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au Justification au premier euro titre des dépenses de sûreté-sécurité Programme n° 826 65 -->
 
 ## Justification au premier euro
 
@@ -1724,7 +1673,6 @@ Les crédits ont été ouverts afin de couvrir les dépenses de sûreté-sécuri
 Cette enveloppe a été consommée à hauteur de 149 895 146 €.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p066-t164 pages=66 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1758,12 +1706,10 @@ Cette enveloppe a été consommée à hauteur de 149 895 146 €.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au Justification au premier euro titre des dépenses de sûreté-sécurité Programme n° 826 67 -->
 
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs. En conséquence, les crédits ouverts en LFI mais non consommés n’ont pas vocation à être reportés et les engagements non couverts par des paiements sont annulés en fin d’exercice.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1797,7 +1743,6 @@ La loi de finances initiale pour 2022 a ouvert 150 M€ de crédits sur ce prog
 # PROGRAMME 827 : Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1818,7 +1763,6 @@ Les conditions de recours à une avance du Trésor tiennent : i) au caractère 
 [^1]: 1 Décret n° 2021-1727 du 21 décembre 2021 relatif aux taux d’intérêt des prêts accordés par l’État à l’établissement public « Île-de-France Mobilités » en 2020 et 2021.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Avances remboursables destinées à soutenir Île-de-France Mobilités à la Présentation des crédits et des dépenses fiscales suite des conséquences de l'épidémie de la covid-19 Programme n° 827 71 -->
 
 ## Présentation des crédits
 
@@ -1853,7 +1797,6 @@ Les conditions de recours à une avance du Trésor tiennent : i) au caractère 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1893,7 +1836,6 @@ Les conditions de recours à une avance du Trésor tiennent : i) au caractère 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Justification au premier euro Programme n° 827 73 -->
 
 ## Justification au premier euro
 
@@ -1918,7 +1860,6 @@ Les conditions de recours à une avance du Trésor tiennent : i) au caractère 
 En l’absence de besoin de financement d’Île-de-France Mobilités, le montant d’autorisations d’engagement effectivement consommées en 2022 est nul.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p074-t164 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1952,7 +1893,6 @@ En l’absence de besoin de financement d’Île-de-France Mobilités, le montan
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Justification au premier euro Programme n° 827 75 -->
 
 ### Justification par action
 
@@ -1976,7 +1916,6 @@ Les avances accordées à Île-de-France Mobilités, 1 175 M€ en 2020 ouver
 # PROGRAMME 828 : Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2001,7 +1940,6 @@ L’avance remboursable octroyée a fait l’objet d’une convention signée en
 ##### INDICATEUR 1.2 : Taux de remboursement des crédits par les AOM bénéficiaires au 31/12/2021, 31/12/2022 et suivant jusqu'à la date limite de remboursement du 31/12/2030
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Objectifs et indicateurs de performance Programme n° 828 79 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2046,7 +1984,6 @@ Pour 2022, un remboursement en provenance de 30 AOM pour un montant total de 17�
 Pour 2023, un remboursement en provenance de 25 AOM pour un montant total de 10 229 752 € est attendu. En effet, cinq AOM ont remboursé dès 2022 l’intégralité de leur avance.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2065,7 +2002,6 @@ Par ailleurs, les premiers remboursements étaient attendus au titre de 2022, po
 Enfin, la cible 2023 est déterminée sur la base des échéanciers transmis par les AOM. Le montant attendu de remboursement sur 2023 est de 10 229 752 €, ce qui porterait le remboursement cumulé à 27 635 428,78 €, soit 4,3 % des sommes avancées.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Présentation des crédits et des dépenses fiscales Programme n° 828 81 -->
 
 ## Présentation des crédits
 
@@ -2100,7 +2036,6 @@ Enfin, la cible 2023 est déterminée sur la base des échéanciers transmis par
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2140,7 +2075,6 @@ Enfin, la cible 2023 est déterminée sur la base des échéanciers transmis par
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Justification au premier euro Programme n° 828 83 -->
 
 ## Justification au premier euro
 
@@ -2173,7 +2107,6 @@ Enfin, la cible 2023 est déterminée sur la base des échéanciers transmis par
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p084-t164 pages=84 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2207,7 +2140,6 @@ Enfin, la cible 2023 est déterminée sur la base des échéanciers transmis par
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Justification au premier euro Programme n° 828 85 -->
 
 ### Justification par action
 
@@ -2231,7 +2163,6 @@ Les dépenses de ce programme temporaire ayant fait l’objet d’un versement a
 # PROGRAMME 829 : Avances remboursables destinées au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Avances remboursables destinées au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Programme n° 829 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2248,7 +2179,6 @@ Un tel mode de financement n’a pas vocation à être pérenne dès lors que l�
 Le montant ouvert par la loi de finances initiale pour 2022 est de 744  M€ en AE et de 100 M€ en CP. Néanmoins, en l’absence de besoin formulé pour des projets en 2022, ces crédits n’ont pas été exécutés.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Avances remboursables destinées au financement des infrastructures de Présentation des crédits et des dépenses fiscales Programme n° 829 89 -->
 
 ## Présentation des crédits
 
@@ -2283,7 +2213,6 @@ Le montant ouvert par la loi de finances initiale pour 2022 est de 744  M€ en
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Avances remboursables destinées au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Programme n° 829 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2317,7 +2246,6 @@ Le montant ouvert par la loi de finances initiale pour 2022 est de 744  M€ en
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Avances remboursables destinées au financement des infrastructures de Justification au premier euro Programme n° 829 91 -->
 
 ## Justification au premier euro
 
@@ -2350,7 +2278,6 @@ Le montant ouvert par la loi de finances initiale pour 2022 est de 744  M€ en
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Avances remboursables destinées au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Programme n° 829 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p092-t164 pages=92 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2386,7 +2313,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les avances étant octroyées annuellement, les montants non consommés sont perdus et n’ouvrent droit à aucun crédit au titre des exercices ultérieurs.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Avances remboursables destinées au financement des infrastructures de Justification au premier euro Programme n° 829 93 -->
 
 ### Justification par action
 

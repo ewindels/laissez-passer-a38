@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -106,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Travail et emploi
 
@@ -121,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -152,7 +149,6 @@ La mission s’adresse en premier lieu aux demandeurs d’emploi :
 En matière de politique du travail, l’année 2017 sera consacrée à la mise en œuvre de la loi relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. Cette loi a pour but de donner plus de place à la négociation collective dans le droit du travail pour renforcer la compétitivité de l’économie et développer l’emploi, en donnant une place plus grande aux accords d’entreprise.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 9 -->
 
 En matière de démocratie sociale, au-delà des aspects réglementaires, les services du ministère en charge du travail seront particulièrement attentifs aux évolutions de la négociation collective et à l’appropriation par les entreprises et les salariés des nouvelles dispositions législatives et réglementaires.
 
@@ -175,7 +171,6 @@ En matière de gestion des ressources humaines, 2017 marquera la poursuite de l�
 Un accent particulier sera en outre porté sur les moyens d’études et de statistiques du ministère, dans un objectif d’amélioration de l’évaluation des politiques, ainsi que sur la poursuite de la modernisation et de la sécurisation des systèmes d’informations.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -201,7 +196,6 @@ Par ailleurs, la loi n°2016-231 du 29 février 2016 a instauré une expériment
 Enfin, la convention tripartite entre l’État, Pôle emploi et l’Unedic pour la période 2015/2018 fixe les grandes orientations stratégiques de l’opérateur chargé de l’accompagnement et de l’indemnisation des demandeurs d’emploi. Les objectifs assignés relèvent d’une personnalisation accentuée de l’accompagnement des demandeurs d’emploi, le développement des services numériques, l’instauration d’une meilleure relation avec les entreprises, le renforcement de l’ancrage territorial et des partenariats territoriaux en fonction des situations locales.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -235,7 +229,6 @@ L’indicateur de « Taux d’emploi en France décliné par tranches d’âge (
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -272,7 +265,6 @@ L’indicateur de « Taux d’emploi en France décliné par tranches d’âge (
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Travail et emploi Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -303,7 +295,6 @@ L’indicateur de « Taux d’emploi en France décliné par tranches d’âge (
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -318,7 +309,6 @@ L’indicateur de « Taux d’emploi en France décliné par tranches d’âge (
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Travail et emploi Mission 15 -->
 
 ## ANALYSE DES COÛTS
 
@@ -335,7 +325,6 @@ Le programme 155 « Conception, gestion et évaluation des politiques de l’emp
 Le programme 155 déverse 98,6 % de ses crédits (723,9 M€) au sein de la mission « Travail et emploi ». Le reste des crédits déversés par le programme 155 bénéficie à la mission « Immigration, asile et intégration » (1,3 %) pour 9,6 M€ et à la mission « Économie » (0,1 %) pour 0,5 M€. Pour la mission « Immigration, asile et intégration », il s’agit des crédits de soutien des services de la main d’œuvre étrangère (SMOE) ainsi que les crédits de soutien des services en charge de la lutte contre le travail illégal qui consacrent une partie de leur activité aux employés étrangers sans titre de travail. Pour la mission « Économie », ce sont les crédits de fonctionnement courant des services qui relèvent du ministère de l’économie dans les directions des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIECCTE) en Outre-Mer.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission ANALYSE DES COÛTS PLF 2017 -->
 
 Les crédits complets de la mission « Travail et emploi » s’élèvent à 15 969 M€ pour le PLF 2017 : 96 % (15 338,1 M€) sont consacrés aux politiques de l’emploi (programmes 102 et 103) et 4 % (628,0 M€) aux politiques du travail (programme 111).
 
@@ -348,7 +337,6 @@ L’importance des crédits indirects déversés sur le programme 111 (549,5 M�
 Enfin, on notera que le déversement des crédits indirects permet de valoriser l’action 04 « Lutte contre le travail illégal » du programme 111 qui n’est pas dotée de crédits directs. Les crédits de personnels et de fonctionnement consacrés à cette action du programme 111 s’élèvent à 86,1 M€ en 2017.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Travail et emploi Mission 17 -->
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
@@ -398,7 +386,6 @@ Enfin, on notera que le déversement des crédits indirects permet de valoriser 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Travail et emploi Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ### COMMENTAIRES MÉTHODOLOGIQUES
 
@@ -425,7 +412,6 @@ Les programmes 102, 103 et 111 bénéficient d’un déversement de crédits de 
 Le programme 111 bénéficie en plus d’un déversement spécifique au titre d’une subvention versée à l’organisation internationale du travail (OIT). Ces crédits, inscrits sur le programme 124, sont gérés par la délégation aux affaires européennes et internationales (DAEI).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Travail et emploi Mission 19 -->
 
 #### Déversements extérieurs sortants :
 
@@ -438,7 +424,6 @@ Le programme 111 bénéficie en plus d’un déversement spécifique au titre d�
 - Mission « Économie » (programmes 134 « Développement des entreprises et du tourisme » et 305 « Stratégie économique et fiscale ») : les crédits déversés proviennent de l’action 08 (« Fonctionnement des services ») du programme 155 et correspondent aux crédits de fonctionnement courant des DIECCTE en Outre-Mer é tant donné que les crédits de fonctionnement courant des DIRECCTE sont transférés vers le programme 333 « Moyens mutualisés des administrations déconcentrées » au PLF 2017. Le montant a été déterminé à partir des résultats d’une enquête « affectation opérationnelle » (EAO) (enquête réalisée en 2016 sur la base des ETP présents au 31/12/2015) qui permettent de connaître la part des effectifs financée par les programmes 134 et 305 et celle financée par le programme 155 dans les DIECCTE.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 102 -->
 
 # Accès et retour à l’emploi
 
@@ -457,7 +442,6 @@ Le programme 111 bénéficie en plus d’un déversement spécifique au titre d�
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès et retour à l’emploi Programme n° 102 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -482,7 +466,6 @@ En coordination avec Pôle emploi, le rôle des missions locales à l’attentio
 La mise en place, prévue par la loi relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, d’un parcours contractualisé d’accompagnement vers l’emploi et l’autonomie en 2017 par les missions locales permettra de répondre à ces objectifs en proposant un socle unique et adaptable de l’action du service public de l’emploi vis-à-vis des jeunes. Il constituera le nouveau cadre contractuel d’un accompagnement adapté et gradué dans son intensité en fonction de la situation et des besoins de chaque jeune.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Accès et retour à l’emploi Programme n° 102 23 -->
 
 ### Emplois aidés
 
@@ -501,7 +484,6 @@ En contribuant à l’accès à l’emploi de personnes rencontrant des difficul
 1Au 1er janvier 2014 pour les entreprises d’insertion et entreprises de travail temporaire d’insertion (EI et ETTI), et au 1 er juillet 2014 pour les ateliers et chantiers d’insertion (ACI) et les associations intermédiaires (AI).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l’emploi Programme n° 102 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 Un retour d’expérience sur l’exercice de la modulation en 2015 a permis d’approfondir la réflexion sur les critères de performance et de proposer pour 2016 une méthodologie simplifiée de collecte des critères et de calcul des montants. L’exercice de la modulation bénéficiera dès 2017 de cette opération de simplification. Les exercices suivants seront encore améliorés en fonction des pistes qui auront pu être dégagées pour l’évolution des indicateurs à l’horizon 2018 dans le cadre de l’ouverture intégrale du nouveau système d’informations (SI).
 
@@ -520,7 +502,6 @@ Afin de soutenir durablement le développement du secteur adapté et de conforte
 L’année 2017 marquera le renouvellement de la convention nationale multipartite d’objectifs et de moyens pour l’emploi des travailleurs handicapés, Cette convention, qui arrive à échéance le 27 novembre 2016, a permis la constitution de groupes de travail institués au niveau national qui ont mené différents chantiers assortis de livrables (études, cartographies, etc.). Une mission IGAS a été lancée en juin 2016 pour procéder à une évaluation de la convention et préparer la suivante. Les travaux engagés se poursuivront au regard des orientations de la convention renouvelée et des enjeux de sa déclinaison territoriale au sein des plans régionaux pour l’insertion des travailleurs handicapés (PRITH). L’année 2017 sera pour ces derniers une année pivot avec pour objectif des plans unifiés validés à mettre en œuvre pour les régions ayant fusionné et la continuité des PRITH existants pour les autres.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Accès et retour à l’emploi Programme n° 102 25 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -547,7 +528,6 @@ L’année 2017 marquera le renouvellement de la convention nationale multiparti
 ### INDICATEUR 3.3 Taux de retour à l’emploi durable des travailleurs handicapés suivis par le service public de l’emploi
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -588,7 +568,6 @@ Biais et limites : Certaines reprises d’emploi ne sont pas repérées par l’
 Précisions méthodologiques sur le modèle économétrique (données estimées) La performance de Pôle emploi au regard de cet indicateur est appréciée « à conjoncture et structure de la DEFM constantes » à partir de l’écart entre le niveau observé de l’indicateur et son niveau simulé selon un modèle économétrique. L’appréciation de l’évolution de la performance s’appuie sur un modèle estimé sur le passé (de mars 2008 à septembre 2014) permettant de prédire le niveau des retours à l’emploi qui aurait été atteint sous les seuls effets de la conjoncture et de la structure de la DEFM. Les variables prises en compte dans la modélisation retenue reposent sur la saisonnalité, le niveau de chômage observé au sens du BIT, le taux d’évolution de l’emploi et la part des plus de 50 ans parmi les demandeurs d’emploi en catégories A ou B. L’écart entre l’évolution observée de la reprise d’emploi et cette évolution projetée donne alors une estimation de l’évolution de la performance réelle de Pôle emploi. Pour information, les cibles annuelles s’interprètent par rapport à un niveau de référence 2014 (3 613 870 retours à l’emploi) et à conjoncture constante. Elles sont fixées par le comité de suivi de la convention tripartite État – Unédic – Pôle emploi.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l’emploi Programme n° 102 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -622,7 +601,6 @@ Le nombre de demandeurs d’emploi restés 12 mois en catégorie A pendant les 1
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Précisions méthodologiques
 
@@ -667,7 +645,6 @@ Précisions méthodologiques
 Source des données : Pôle emploi (fichier issu de l’appariement du Fichier National des Allocataires (FNA) pour le repérage des sortants de formation et du Fichier Historique (FH) et des DPAE pour l’identification des reprises d’emploi).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l’emploi Programme n° 102 29 -->
 
 Mode de calcul : Les données sont exprimées en cumul annuel sur la période allant du 1er juillet de l’année N au 30 juin de l’année N+1 (sauf pour l’année 2015, année charnière d’application de la nouvelle convention tripartite avec l’opérateur couvrant les sortants d’octobre 2014 à juin 2015). Proportion de demandeurs d’emploi en emploi durable (CDI ou contrats d’une durée de 6 mois ou plus et créateurs d’entreprise) six mois après la sortie de formation parmi les demandeurs d’emploi sortis de formation en mars. On comptabilise comme emploi durable tout contrat à durée indéterminée, CDD de 6 mois ou plus, ou emploi à son compte que l’on peut repérer à partir des données administratives (DPAE « durables » et bascules en catégorie E – création d’entreprises ou contrats aidés – dont la durée ne peut être inférieure à 6 mois). On estime qu’environ 90 % des DPAE donnent lieu à une embauche effective. Ce taux se définit comme le ratio : Numérateur : nombre de demandeurs d’emploi ayant achevé une formation prescrite et indemnisée par Pôle emploi en mars de l’année N et qui ont eu accès à une activité entre les mois M+1 et M+6 après la sortie de formation (demandeurs d’emploi qui ont eu une DPAE en CDI ou CDD de 6 mois ou plus, ou qui ont basculé en catégorie E) ; Dénominateur : nombre de demandeurs d’emploi ayant achevé en mars de l’année N une formation prescrite et indemnisée par Pôle emploi.
 
@@ -690,7 +667,6 @@ Pour tenir compte de l’impact de ce plan, qui ne pouvait pas être pris en com
 Compte tenu de la structure actuelle des contrats sur le marché du travail, le comité de suivi de la convention tripartite a décidé de la mise en place d’un nouvel indicateur sur un périmètre élargi à tous les contrats d’une durée minimale d’un mois. Le taux de retour à l’emploi six mois après la fin d’une formation s’élève ainsi pour 2015 à 56,4 %, contre 28,6 % sur le périmètre des seuls retours à l’emploi durable mesuré par l’indicateur 4 de la convention tripartite.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 2.2 Taux de satisfaction des services rendus par l’opérateur aux usagers
 
@@ -730,7 +706,6 @@ Pour information, les cibles annuelles sont fixées par le comité de suivi de l
 L’indicateur 2.2 est la traduction dans le PAP des indicateurs 5 et 12 de la convention tripartite 2015-2018 signée entre l’État, l’Unédic et Pôle emploi.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l’emploi Programme n° 102 31 -->
 
 Sur l’indicateur relatif aux demandeurs d’emploi, les objectifs 2016 et 2017 fixés à 67 % traduisent l’ambition d’améliorer de 2,4 points l’indicateur par rapport à son niveau de 2015, et de 2,8 points par rapport à son niveau de 2014.
 
@@ -769,7 +744,6 @@ Source des données : Pôle emploi (SISP, CAPE (Comptabilité Analytique Pôle e
 - entretiens visioconférence ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 - traitement des e mails (Mail. net) ;
 
@@ -815,7 +789,6 @@ Le conventionnement entre les SIAE et l’État est basé depuis 2008 sur un dia
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l’emploi Programme n° 102 33 -->
 
 Précisions méthodologiques
 
@@ -830,7 +803,6 @@ Les taux d’insertion dans l’emploi 6 mois après la sortie d’un CUI-CAE en
 Concernant les emplois d’avenir, les données significatives sur les sorties du dispositif ne seront disponibles qu’en 2017 ; les premières cohortes importantes d’emploi d’avenir sont en effet les entrées du second semestre 2013. La durée moyenne des contrats est de deux ans et les employeurs peuvent bénéficier de l’aide pendant trois ans au maximum pour un même jeune. L’analyse des taux d’insertion à la sortie (6 mois après la sortie) des contrats de deux ans pour cette première cohorte représentative de 2013 interviendra donc au deuxième semestre 2016 et pour les contrats de trois ans (renouvellements compris) au second semestre 2017. Cette durée des parcours en emplois d’avenir ainsi que le niveau élevé de contrats renouvelés impliquent nécessairement de prendre davantage de recul pour disposer des données plus complètes permettant l’analyse pertinente du taux d’insertion dans l’emploi à l’issue du dispositif. Dans l’attente des résultats, les prévisions ne sont pas révisées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 3.2 Taux d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique
 
@@ -862,7 +834,6 @@ Précision sur les sources d’information de la situation du salarié : - Les i
 Les taux de sortie en emploi sont plus élevés dans les associations intermédiaires (AI) et entreprises de travail temporaire (ETTI) qu’en entreprise d’insertion (EI), car ces structures emploient d’une manière générale des publics moins éloignés de l’emploi. Les ateliers et chantiers d’insertion (ACI) accueillent des publics plus éloignés de l’emploi ce qui explique des taux de sortie dans l’emploi moins importants. On note une amélioration des taux d’insertion dans l’emploi sur les dernières années, en particulier dans les associations intermédiaires. La réforme du financement du secteur de l’IAE s’est en effet accompagnée d’une vigilance renforcée portée à la saisie des fiches salariés, ce qui favorise une meilleure connaissance du devenir des salariés de ces structures. Compte tenu du rythme d’évolution constaté sur les années précédentes, les prévisions 2016 et 2017 ont été revues à la baisse par rapport aux cibles initialement fixées.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l’emploi Programme n° 102 35 -->
 
 Il convient néanmoins de relever que l’indicateur livre une image de la situation vis-à-vis de l’emploi à très court terme et ne préjuge pas de l’évolution de la situation future de l’individu (sauf dans les ACI où la situation est connue 6 mois après la fin du contrat aidé). L’évolution de cet indicateur est sensible à la conjoncture. L’information relative à la situation au regard de l’emploi des sortants des SIAE n’est pas disponible pour environ 35 % à 40 % des sortants (personnes sans nouvelles et autre situation connue). Sans comparaison avec des individus témoins, il ne constitue pas une mesure de l’efficacité du passage en SIAE. Dans le cadre de la réforme du financement des structures de l’IAE, les membres du conseil national de l’IAE qui représente le secteur, la DARES et la DGEFP poursuivent les travaux sur la définition de critères plus pertinents de modulation de l’aide apportée par l’État aux structures de l’IAE.
 
@@ -888,7 +859,6 @@ Commentaires : — Le repérage des travailleurs handicapés dans les données d
 Sur le sous-indicateur relatif à Pôle emploi : les prévisions 2016 et 2017 ont été révisées afin de tenir compte de la baisse constatée entre 2014 et 2015 du taux de retour à l’emploi durable des travailleurs handicapés inscrits à Pôle emploi. Sur le sous-indicateur relatif au réseau Cap emploi : la réalisation 2015 est en hausse par rapport à 2014. L’accord-cadre sur le partenariat renforcé signé entre l’État, Pôle Emploi, Cheops, l’Agefiph, le FIPHFP est entré en vigueur en 2015 avec le passage de 70 000 à 77 500 demandeurs d’emploi bénéficiaires de l’obligation d’emploi des TH orientés par Pôle emploi vers les Cap emploi. Le nombre total de personnes accompagnées a augmenté de 2 % en 2014 et 2015, le nombre de placements durables a de son côté progressé de 6 % dont 3 % pour les CDI.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l’emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -923,7 +893,6 @@ Sur le sous-indicateur relatif à Pôle emploi : les prévisions 2016 et 2017 on
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l’emploi Programme n° 102 37 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -956,7 +925,6 @@ Sur le sous-indicateur relatif à Pôle emploi : les prévisions 2016 et 2017 on
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l’emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -979,7 +947,6 @@ Sur le sous-indicateur relatif à Pôle emploi : les prévisions 2016 et 2017 on
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l’emploi Programme n° 102 39 -->
 
 ### DÉPENSES FISCALES2
 
@@ -1005,7 +972,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 3Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1048,7 +1014,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 41 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1084,7 +1049,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 La somme des crédits de paiement rattachés aux autorisations d’engagement 2017 est inférieure aux autorisations d’engagement 2017. En effet, le calcul des crédits de paiement rattachés aux emplois aidés fait intervenir un taux de chute, tenant compte notamment des ruptures anticipées de contrats. Des éléments complémentaires de justification sont présentés dans la partie « dépenses d’intervention » de l’action 2 du programme.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1119,7 +1083,6 @@ Elle vise à une amélioration des performances et des résultats de Pôle Emplo
 Cette action assure également le financement de toutes les allocations de solidarité, qu’elles transitent par le fonds de solidarité comme l’allocation de solidarité spécifique, ou qu’elles fassent l’objet d’une relation directe entre la DGEFP et Pôle emploi, lequel assure un versement au bénéficiaire final pour le compte de l’État.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 43 -->
 
 <!-- tableau id=p043-t156 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1166,7 +1129,6 @@ Conformément à la convention tripartite pluriannuelle entre Pôle emploi, l’
 Concernant la subvention pour charges de service public versée par l’État, la convention tripartite en fixe le montant à 1 507 M€ par an pour le financement des dépenses inscrites aux troisième et quatrième sections du budget de Pôle Emploi.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 En application du dispositif conventionnel, le montant prévu en PLF 2017 s’élève ainsi à 1 507 M€ en autorisations d’engagement et en crédits de paiement, soit la reconduction des crédits de 2016.
 
@@ -1183,7 +1145,6 @@ Un montant de 1 502,205 4 M€ en autorisations d’engagement et en crédits de
 - au niveau de la sous-action 2 « coordination du service public de l’emploi » : — au financement des maisons de l’emploi (10 21 M€ en autorisations d’engagement et en crédits de paiement).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 45 -->
 
 ### SOUS ACTION 1 : INDEMNISATION DES DEMANDEURS D’EMPLOI
 
@@ -1212,7 +1173,6 @@ Les prévisions de dépenses du fonds de solidarité retenues pour la constructi
 2017, inspirée des préconisations du rapport de Christophe Sirugue sur les minimas sociaux : 59,8 M€ en autorisations d’engagement et en crédits de paiement ; —  les allocations de solidarité pour les intermittents du spectacle : 5,1 M € en autorisations d’engagement et en crédits de paiement ; — la participation de l’État à l’indemnisation chômage de certaines catégories de publics – intermittents : 8 M€ en AE et CP. . En nomenclature, cette dépense constitue un transfert aux ménages. Ces allocations ne sont pas directement versées par le Fonds de solidarité. En pratique, Pôle emploi prend en charge les demandes des allocataires ainsi que le versement des allocations. Depuis 2016, les modalités de revalorisation des prestations et minima sociaux ont été harmonisées. Il s’agit de revaloriser les prestations sur la base des dernières données d’inflation (hors tabacs) publiées et appréciées en moyenne annuelle sur les douze derniers mois. Cette disposition permet de neutraliser une éventuelle évolution négative en garantissant le maintien des prestations à leur niveau antérieur en cas d’inflation négative. Ainsi, pour les allocations du régime de solidarité chômage, à savoir l’ASS, l’AER, l’ATS, l’hypothèse d’inflation retenue pour 2017 est de 0,8 %. Les éléments de chiffrage de la participation de l’État au financement du régime de solidarité d’indemnisation du chômage sont fournis ci-dessous :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### (A) Allocation de solidarité spécifique (ASS)
 
@@ -1257,7 +1217,6 @@ La loi de finances initiale pour 2002 a institué, sous conditions de ressources
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 47 -->
 
 Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture entre dispositifs. Les bénéficiaires de l’ASS-F en 2017 passeront 312 jours en moyenne dans le dispositif, soit 3 343 allocataires mandatés.
 
@@ -1296,7 +1255,6 @@ La prime forfaitaire mensuelle d’intéressement à la reprise d’activité, i
 Suite aux préconisations du rapport de Christophe Sirugue, de nouvelles modalités seront appliquées aux flux entrants à une date déterminée par décret et au plus tard le 1er septembre 2017. Un cumul intégral de 3 mois entre les revenus d’activité et l’ASS sera maintenu pour les bénéficiaires de l’ASS reprenant une activité salariée d’au moins 78 heures par mois ou une activité non salariée, et étendu aux bénéficiaires de l’ASS reprenant une activité salariée inférieure à 78 heures par mois. Au-delà de trois mois d’activité, la possibilité d’un cumul entre les revenus d’activité et l’ASS différentielle disparaîtra, afin de mieux articuler ce dispositif avec la prime d’activité.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’impact de cette réforme, sur la base d’ une hypothèse mise en œuvre au 1er juillet 2017[1], est estimé à -9,1 M€ en 2017 1] La date d’entrée en vigueur sera fixée par décret, au plus tard le 1er septembre 2017, en fonction de la mise en place effective des échanges de données entre CAF et Pôle emploi qui permettront l’accès automatique à la prime d’activité. Près de 32 000 personnes pourraient ainsi en bénéficier en 2017, pour un coût d’environ 56,8M€.
 
@@ -1339,7 +1297,6 @@ durée de 2, 3 ou 6 mois et un montant journalier de 30 € par jour.
 Le Gouvernement a décidé de transposer dans la convention d’assurance chômage l’accord unanime du 28 avril 2016 conclu par les partenaires sociaux du secteur du spectacle relatif à l’indemnisation du chômage dans les branches du spectacle.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 49 -->
 
 Ainsi, le décret n°2016-961 du 13 juillet 2016 relatif au régime d’assurance chômage des travailleurs involontairement privés d’emploi proroge, d’une part, les effets de la convention du 14 mai 2014 relative à l’indemnisation du chômage et de ses textes associés et, d’autre part, fixe les règles d’indemnisation applicables aux professions de la production cinématographique, de l’audiovisuel ou du spectacle telles que résultant de l’accord du 28 avril 2016 relatif à l’indemnisation du chômage dans les branches du spectacle et de son avenant d’interprétation du 23 mai 2016.
 
@@ -1366,7 +1323,6 @@ L’AER a été rétablie (les restes à payer des cohortes antérieures à cett
 Il est prévu un montant de dépenses pour 2017 de 19 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Le coût exposé se répartit par cohorte de la manière suivante :
 
@@ -1399,7 +1355,6 @@ En 2013, le Gouvernement a décidé d’élargir le champ de l’ATS. En effet, 
 Afin de remédier à ces situations, le Gouvernement a décidé, d’une part, de modifier les conditions de départ à la retraite pour les personnes ayant commencé à travailler tôt : tel est l’objet du décret du 2 juillet 2012 qui rétablit sous certaines conditions la possibilité d’un départ à la retraite à 60 ans pour ces personnes. Il a prévu, d’autre part, d’élargir les conditions d’accès à l’ATS. Tel est l’objet du décret du 4 mars 2013 instituant à titre exceptionnel une allocation transitoire de solidarité pour certains demandeurs d’emploi nés entre le 1 er janvier 1952 et le 31 décembre 1953 (« ATS 2013 »).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 51 -->
 
 Dans la continuité des mesures d’accompagnement des demandeurs d’emploi âgés de plus de 60 ans, répondant à des caractéristiques similaires à celles des bénéficiaires de l’ATS, le Gouvernement a décidé d’instaurer une prime transitoire de solidarité (PTS) vers la retraite d’un montant de 300 euros par mois (décret n° 2015-860 du 15 juillet 2015 instituant une prime transitoire de solidarité pour certains demandeurs d’emploi). Cette prime est versée depuis le 1er juin 2015 aux demandeurs d’emploi bénéficiaires de l’allocation de solidarité spécifique ou du revenu de solidarité active, nés entre le 1er janvier 1954 et le 31 décembre 1955, qui remplissent les conditions suivantes :
 
@@ -1440,7 +1395,6 @@ Les crédits prévus sur le programme 102 correspondent uniquement aux versement
 Suite aux recommandations du rapport de Christophe Sirugue, l’allocation temporaire d’attente sera supprimée à compter d’une date déterminée par décret et au plus tard le 1 er septembre 2017. Les nouveaux entrants seront orientés vers les dispositifs de droit commun, notamment le RSA pour les plus de 25 ans et la parcours d’accompagnement contractualisé vers l’emploi et vers l’autonomie (PACE) et la Garantie jeunes pour les moins de 25 ans. Les allocataires qui, à la veille de la date d’entrée en vigueur du décret supprimant l’ATA, bénéficient de cette allocation, continueront à en bénéficier jusqu’à extinction de leur droit.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Un montant de 45,2 M€ en autorisations d’engagement et en crédits de paiement est prévu pour le financement 2017 de la mesure. Il faut y ajouter des frais de gestion estimés à 1,9M€ en autorisations d’engagement et en crédits de paiement retracés dans la partie « dépenses de fonctionnement », au titre des frais de gestion facturés par Pôle emploi.
 
@@ -1476,7 +1430,6 @@ Cette sous-action présente la participation financière de l’État aux maison
 Depuis 2014, le financement de l’État aux maisons de l’emploi (MDE) est ciblé sur deux champs prioritaires : — la participation au développement de l’anticipation des mutations économiques à travers notamment la gestion prévisionnelle des emplois et des compétences et l’ingénierie de développement de l’emploi ; — la contribution au développement local de l’emploi à travers notamment le soutien à la création et au développement des entreprises.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 53 -->
 
 En 2016, un travail de cotation des MDE a été mené afin de mettre en évidence leur conformité avec le cahier des charges fixé par l’arrêté du 18 décembre 2013. Ce travail d’évaluation permis d’identifier les MDE les plus performantes et ainsi leur allouer des moyens financiers au plus près de leurs ambitions. Ces opérations ont abouti à une répartition des financements de l’État plus cohérente avec l’activité et la qualité des projets menés, tout en prenant en compte les évolutions structurelles des MDE (regroupements et fusions intervenus ou en cours).
 
@@ -1512,7 +1465,6 @@ Par ailleurs, et afin d’améliorer l’insertion professionnelle des bénéfic
 À l’automne 2013, l’État a lancé le dispositif « Garantie jeunes ». Le déploiement de ce dispositif se poursuit et sera effectif sur l’ensemble du territoire en 2016.7 La Garantie jeunes s’inscrit dans le cadre de l’initiative européenne pour la jeunesse (IEJ) et a pour objet d’amener les jeunes de 18 à 25 ans en situation de grande précarité à l’autonomie en garantissant, d’une part l’accès à des expériences professionnelles et de formation, permettant de bâtir un projet professionnel et, d’autre part, une garantie de ressources en soutien de cet accompagnement. Expérimentée en 2014 sur quelques territoires, elle se développe depuis 2015 conformément aux objectifs définis par le Premier ministre lors de la Grande conférence sociale de juillet 2014, pour proposer un accompagnement renforcé vers l’emploi aux jeunes de 18 à 25 ans en situation de précarité en leur versant une allocation d’un montant équivalent au RSA.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 À compter du 1er janvier 2017, la Garantie jeunes devient un droit ouvert aux jeunes de seize à vingt-cinq ans qui vivent hors du foyer de leurs parents ou au sein de ce foyer sans recevoir de soutien financier de leur part, qui ne sont pas étudiants, ne suivent pas une formation et n’occupent pas un emploi et dont le niveau de ressources ne dépasse pas un montant fixé par décret. Ce droit est ouvert dès lors qu’ils s’engagent à respecter les engagements conclus dans le cadre de leur parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (nouvel article L. 5131-6 du code du travail). Pour 2017, le PLF prévoit ainsi la généralisation du dispositif de la Garantie Jeunes avec l’entrée de 150 000 nouveaux jeunes dans ce dispositif.
 
@@ -1533,7 +1485,6 @@ Ce secteur permet le retour vers l’emploi de personnes rencontrant des difficu
 La subvention de l’État permet de pallier la moindre productivité des salariés dans le cadre d’une activité marchande et de prendre en charge une partie du coût de l’accompagnement renforcé. Le fonds départemental de l’insertion peut être mobilisé pour soutenir la création ou le développement de projets de structures d’insertion par l’activité économique. Il peut également contribuer à la consolidation du modèle économique de ces structures en cas de difficultés conjoncturelles.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 55 -->
 
 La réforme du financement de l’IAE, mise en œuvre en 2014, favorise une vision cohérente du secteur, grâce à la mise en place d’une modalité de financement commune aux quatre catégories de structures d’insertion par l’activité économique (SIAE), que sont les entreprises d’insertion (EI), les entreprises de travail temporaire d’insertion (ETTI), les associations intermédiaires (AI) et les ateliers et chantiers d’insertion (ACI). Elle donne un cadre global qui repose sur une aide au poste, indexée à partir de 2015 sur l’évolution du SMIC, et dont une part est modulée. L’aide au poste d’insertion se substitue ainsi aux autres aides versées par l’État, hors Fonds départemental d’insertion, y compris les contrats aidés dans les ACI. Le montant socle de l’aide est spécifique à chaque type de structure.
 
@@ -1573,7 +1524,6 @@ Les dépenses de fonctionnement regroupent, d’une part, les dépenses de fonct
 Aucun crédit n’est inscrit en PLF au titre des dépenses de fonctionnement courant, puisque les derniers crédits relatifs au marché pour la mise en situation d’emploi de certains publics spécifiques sont transférés au ministère de l’Outre-mer, pour un montant de 5 M€ en crédits de paiement.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Subventions pour charges de service public
 
@@ -1598,7 +1548,6 @@ L’EPIDe prend la forme d’un internat qui répond aux besoins de formation et
 La contribution du ministère de l’emploi prévue en PLF 2017 pour le financement des frais de fonctionnement de l’EPIDe, à hauteur des 2/3 du budget prévisionnel en partage avec le ministère de la ville, de la jeunesse et des sports, Elle s’élève à 54,58 M€ en autorisations d’engagement et en crédits de paiement. En hausse par rapport à 2016, cette dotation doit permettre l’ouverture de deux nouveaux centres dans le sud de la France, à Nîmes et à Toulouse, et est complétée par une subvention d’investissement de 3,11 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 57 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -1643,7 +1592,6 @@ La loi n° 2008-1249 du 1er décembre 2008 généralisant le RSA et réformant l
 L’aide versée à l’employeur correspond à une fraction de la rémunération brute des bénéficiaires de ces contrats. Ce taux de prise en charge ne peut excéder 95 % du SMIC horaire pour les contrats uniques du secteur non marchand et 47 % du SMIC horaire pour ceux du secteur marchand. Pour les bénéficiaires du RSA, l’aide versée à l’employeur fait l’objet d’un cofinancement par les conseils généraux, à hauteur d’une contribution forfaitaire équivalent à 88 % du montant du RSA pour une personne isolée sans activité.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Au niveau régional, le préfet et les services de l’emploi disposent d’une enveloppe physico-financière qui leur est notifiée en début d’année ou à chaque semestre.
 
@@ -1685,7 +1633,6 @@ Le calcul du coût en 2017 des entrées de 2016 suppose la conclusion de 182 000
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 59 -->
 
 Le calcul du coût des nouveaux flux d’entrées en 2017 repose sur des hypothèses de durée moyenne des CUI-CAE de 10,2 mois, d’une durée hebdomadaire de 21,5 heures, et sur la conclusion en 2017 de 200 000 contrats dont près de 20 % cofinancés avec les conseils généraux en faveur des bénéficiaires du RSA.
 
@@ -1728,7 +1675,6 @@ Le calcul du coût en 2017 des entrées de 2016 suppose la conclusion de près d
 Le coût des entrées 2017 repose sur une hypothèse de durée moyenne prévisionnelle des CUI-CIE de 8,5 mois, d’une durée hebdomadaire de 32,5 heures et sur la conclusion en 2017 de 45 000 contrats dont 10 000 CIE starter. Le taux de prise en charge moyen est de 33,9 % du SMIC horaire brut, soit un coût unitaire moyen mensuel de 464,24 €. La part des contrats financés partiellement par les conseils généraux pour les bénéficiaires du RSA s’établit à 4,5 % des CUI-CIE signés en 2017. Il en résulte un coût unitaire moyen pour l’État de 442,9 €.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p060-t151 pages=60 -->
 - **Titre** : CUI – CIE : coût en 2017 des entrées 2017 – AE ≠CP
@@ -1773,7 +1719,6 @@ Le coût en 2017 des entrées 2014est de 109,36 M€ en CP. Il repose sur la con
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 61 -->
 
 Le coût en 2017 des entrées 2016 repose sur une hypothèse de durée moyenne prévisionnelle des emplois d’avenir de 21,7 mois, d’une durée hebdomadaire de 33,6 heures et sur la conclusion en 2016 de près de 68 200 nouveaux contrats.
 
@@ -1810,7 +1755,6 @@ En outre, afin d’assurer l’accompagnement du dispositif, et notamment des b�
 En nomenclature, cette dépense constitue un transfert aux entreprises, aux collectivités territoriales et aux autres collectivités.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SOUS ACTION 2 – ACCOMPAGNEMENT DES PUBLICS LES PLUS EN DIFFICULTE
 
@@ -1841,7 +1785,6 @@ Les crédits prévus en PLF 2017 pour les conventions pluriannuelles d’objecti
 Les crédits de l’État pour le financement des actions d’accompagnement des jeunes assurées par les missions locales (conventions pluriannuelles d’objectifs, accompagnement des jeunes en garantie-jeunes, accompagnement des emplois d’avenir) enregistrent donc une progression de 91,3 M€ par rapport à la LFI 2016, à laquelle s’ajoute 15 M€ de ressource du FSE spécifiquement dédiée. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 63 -->
 
 - Parcours contractualisé vers l’emploi et l’autonomie (PACE) Le parcours contractualisé vers l’autonomie et l’emploi a été créé par la loi n° 2016-1088 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels (modifications des articles L. 5131.3 à L.5131-8 du code du travail).
 
@@ -1874,7 +1817,6 @@ Les missions locales bénéficient par ailleurs d’un soutien financier de l’
 Le coût total du dispositif pour 2017 est de 553,44 M€ en autorisations d’engagement et de 475,01 M€ en crédits de paiement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 #### Coût de l’accompagnement :
 
@@ -1921,7 +1863,6 @@ En 2015, les écoles de la deuxième chance ont accueilli 14 575 jeunes sur les 
 Les E2C ont amélioré leurs résultats avec un taux de sorties positives vers l’emploi ou une formation qualifiante de 59 % en 2015, son plus haut niveau depuis 2009.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 65 -->
 
 En 2017, comme en 2016, 12 000 places en E2C seront cofinancées sur la base d’un coût moyen annuel par place établi à 6 000 €, soit un coût total pour l’État en 2017 de 24 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1972,7 +1913,6 @@ La subvention spécifique versée aux entreprises adaptées a été instituée p
 [^22]: 22 536 14 167 319,27 M€
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Un montant de 40,93 M€ en autorisations d’engagement et en crédits de paiement est prévu au titre de la subvention d’accompagnement et de développement versée aux entreprises adaptées par les services déconcentrés. Cette dotation en hausse de 0,93 M€ par rapport à la LFI 2016, tient compte l’augmentation du nombre d’aides au poste en 2015 et 2016 (financement de 1 000 aides aux postes supplémentaires).
 
@@ -2018,7 +1958,6 @@ Les dotations pour 2017 prévoient le financement des mêmes effectifs qu’en 2
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 67 -->
 
 - Les entreprises d’insertion (EI) et les entreprises de travail temporaire d’insertion (ETTI)
 
@@ -2071,7 +2010,6 @@ Les ACI s’adressent aux publics les plus éloignés de l’emploi. L’aide es
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - Le fonds départemental de l’insertion par l’activité économique (FDI)
 
@@ -2113,7 +2051,6 @@ Il convient de noter que cette exonération est comptabilisée par les organisme
 Une dotation de 69,1M€ en autorisations d’engagement et en crédits de paiement est prévue en 2017 pour compenser aux organismes de sécurité sociale le coût de l’exonération au titre de 2017.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 69 -->
 
 Cette dépense constitue en nomenclature un transfert aux entreprises.
 
@@ -2146,7 +2083,6 @@ Elle vise les personnes privées d’emploi depuis plus d’un an malgré l’ac
 La prise en charge d’une fraction des rémunérations versées par les entreprises aux salariés embauchés dans ce cadre expérimental sera effectuée sous la forme d’une « contribution au développement de l’emploi » versée par un fonds national d’expérimentation territoriale contre le chômage de longue durée créée par la loi et géré sous la forme d’une association loi 1901 afin de mettre en œuvre l’expérimentation.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Le fonds est financé par l’État, ainsi que par les collectivités territoriales, les EPCI, les groupes de collectivités territoriales et les organismes publics et privés mentionnés au I de l’article 1er de la loi lorsqu’elles sont volontaires pour participer à l’expérimentation.
 
@@ -2173,7 +2109,6 @@ En 2017, une dotation de 3 M€ est prévue en vue de couvrir les investissement
 Afin de financer les investissements liés à la création de deux centres dans le sud de la France, une dotation de 3,11 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2017.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Accès et retour à l’emploi Programme n° 102 71 -->
 
 ## OPÉRATEURS
 
@@ -2207,7 +2142,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p072-t150 pages=72 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2228,7 +2162,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 Rappel du schéma d’emplois 2017 en ETP +78
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Accès et retour à l’emploi Programme n° 102 73 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2250,7 +2183,6 @@ En 2017, l’ASP devrait gérer pour ce qui concerne la mission « Travail et em
 L’ASP est un établissement public interministériel à caractère administratif, placé sous la double tutelle des ministères en charge de l’agriculture et de l’emploi. Son régime financier et comptable est basé sur celui des établissements publics à caractère industriel et commercial.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLF 2017 -->
 
 Un nouveau contrat pluriannuel d’objectifs (COP), de moyens et de performance pour les années 2015-2017 a été adopté par le conseil d’administration du 23 juin 2015. Il tient compte des objectifs fixés au Président-directeur général dans les lettres de mission annuelles et de ceux inscrits dans la lettre de mission adressée en septembre 2013 à l’Agent comptable de l’établissement pour les trois années qui viennent. Il met l’accent sur la nécessité de renforcer la capacité d’adaptation et d’anticipation de l’Agence tout en s’inscrivant dans une démarche de simplification pour les usagers. Il s’inscrit également dans le cadre du respect des cadrages budgétaires en crédits et emplois pour la période 2015-2017.
 
@@ -2285,7 +2217,6 @@ Cette dotation doit permettre le financement de l’encadrement des jeunes volon
 En 2015, l’EPIDe a accueilli 3 170 nouveaux entrants. 33 % de ces jeunes sont issus des quartiers prioritaires de la politique de la ville. En 2015, le taux d’occupation moyen des centres s’est établi à 90 % et le taux de sorties positives à 50 %. Enfin, le taux de jeunes ayant abandonné le dispositif ou l’ayant quitté sans solution est en baisse par rapport à 2014 (41 % contre 43 %) mais reste néanmoins élevé.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Accès et retour à l’emploi Programme n° 102 75 -->
 
 ### Action du programme à laquelle se rattache l’opérateur
 
@@ -2332,7 +2263,6 @@ Le contrat d’objectif et de performance (COP) pour la période 2015 – 2017 a
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p076-t130 pages=76 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2379,7 +2309,6 @@ Par ailleurs, le 27 avril 2015, lors de son déplacement à Alençon le Préside
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Accès et retour à l’emploi Programme n° 102 77 -->
 
 <!-- tableau id=p077-t130 pages=77 -->
 - **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
@@ -2428,7 +2357,6 @@ Par ailleurs, le 27 avril 2015, lors de son déplacement à Alençon le Préside
 L’augmentation de la capacité d’accueil des centres existants en 2015 ainsi que la création en 2017 de deux centres à Nîmes et Toulouse se sont traduites par le relèvement du plafond d’emploi entre 2015 et 2017 : 152 ETPT supplémentaires autorisées en 2015 et 78 ETPT supplémentaires en PLF 2017 par rapport à la LFI 2016.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLF 2017 -->
 
 ### Fonds de solidarité
 
@@ -2456,7 +2384,6 @@ Pour financer l’ensemble de ces mesures, le Fonds de solidarité reçoit :
 La LFI 2015 avait prévu un transfert d’une fraction (15,2 %) de la contribution exceptionnelle de solidarité vers le Fonds national des solidarités actives (FNSA), transfert qui n’a pas été reconduit en 2017 en raison de la suppression du FNSA.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Accès et retour à l’emploi Programme n° 102 79 -->
 
 Aussi, la subvention d’équilibre versée par l’État a été minorée à due concurrence sur l’exercice 2017.
 
@@ -2490,7 +2417,6 @@ Le rapport comprend 3 parties : — le fonctionnement général de l’établiss
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLF 2017 -->
 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
@@ -2543,7 +2469,6 @@ Le rapport comprend 3 parties : — le fonctionnement général de l’établiss
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Accès et retour à l’emploi Programme n° 102 81 -->
 
 <!-- tableau id=p081-t130 pages=81 -->
 - **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
@@ -2595,7 +2520,6 @@ Le rapport comprend 3 parties : — le fonctionnement général de l’établiss
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLF 2017 -->
 
 ### Pôle emploi
 
@@ -2614,7 +2538,6 @@ L’équilibre des sections 1, 2 et 5 est assuré par des transferts de fonds de
 Le budget de fonctionnement, d’intervention et d’investissement de Pôle emploi est retracé dans les sections 3 et 4. Le financement de ces dépenses est assuré par une contribution de l’UNEDIC (au moins égale à 10 % des contributions chômage collectées auprès des employeurs affiliés), une subvention de l’État, ainsi que le cas échéant par des subventions de collectivités territoriales ou autres organismes publics et par les produits reçus au titre de prestations pour services rendus, les produits financiers et exceptionnels.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Accès et retour à l’emploi Programme n° 102 83 -->
 
 ### B. Perspectives de Pôle emploi dans le champ du SPE :
 
@@ -2652,7 +2575,6 @@ Enfin, la subvention pour charges de service public versée par l’État est bu
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLF 2017 -->
 
 Les crédits budgétaires de l’État ouverts en LFI au profit de Pôle Emploi ont deux destinations différentes : — une partie des crédits financent les dépenses propres de fonctionnement et d’intervention de Pôle emploi, ils sont ainsi retracés dans le compte de résultat de Pôle emploi ci-dessous. En 2017, une SCSP a été budgétée à hauteur de 1 507 M€ au bénéfice de Pôle emploi ; — une partie des crédits financent les dépenses de Pôle emploi pour le compte de l’État, essentiellement le versement d’allocations qui sont détaillées dans la partie JPE du présent document, ils ne sont ainsi pas présents dans le compte de résultat de Pôle emploi ci-dessous. Ces dépenses de transferts représentent 371 M€ en 2017 en CP, 159 M€ sont portés sur le programme 102 et 212 M€ sur le programme 103.
 
@@ -2693,7 +2615,6 @@ Le budget initial 2016 de Pôle emploi des sections 3 et 4 présente un résulta
 Malgré le résultat à l’équilibre de Pôle emploi, l’opérateur devrait opérer un prélèvement de 32 M€ sur son fonds de roulement du fait de ses investissements qui s’élèvent à 131,7 M€ dans le budget 2016. La trésorerie de l’opérateur est en revanche en augmentation en 2016 pour s’établir à 604 M€, augmentation qui s’explique par la réduction du besoin de fonds de roulement en 2016 en raison notamment de la perception prévue en 2016 de certaines créances de Pôle emploi auprès du fonds social européen.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Accès et retour à l’emploi Programme n° 102 85 -->
 
 ### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2726,7 +2647,6 @@ Avertissement : les dépenses 2016 présentées par destination n’incluent pas
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 87 -->
-<!-- entete-page: PROGRAMME 103 -->
 
 # Accompagnement des mutations économiques et développement de l’emploi
 
@@ -2745,7 +2665,6 @@ Avertissement : les dépenses 2016 présentées par destination n’incluent pas
 <!-- /sommaire -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2760,7 +2679,6 @@ Le programme 103 traduit les interventions du Gouvernement en matière d’accom
 L’action 2 vise l’amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences. Concernant l’insertion et le maintien dans l’emploi, la priorité donnée au développement de l’alternance se traduit par la finalisation de la mise en œuvre de la réforme du financement de l’apprentissage initiée par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de PROJET ANNUEL DE PERFORMANCES Programme n° 103 l’emploi 89 -->
 
 Pour soutenir cette priorité, diverses mesures ont été prises, notamment : l’affectation plus efficiente du produit de la taxe d’apprentissage afin de dégager davantage de ressources en faveur de l’apprentissage, l’attribution directe aux régions d’une ressource fiscale sécurisée et d’une ressource dynamique leur permettant d’assumer pleinement leur responsabilité. Cette réforme a été complétée par un plan de relance de l’apprentissage qui vise à renforcer son attractivité pour les employeurs, améliorer les conditions d’emploi de l’apprenti et adapter l’offre d’orientation et de formation. Dans ce cadre, quatre chantiers ont été considérés comme prioritaires :
 
@@ -2789,7 +2707,6 @@ La loi du 7 août 2015 portant nouvelle organisation territoriale de la Républi
 Le plan d’urgence pour l’emploi annoncé par le Président de la République le 18 janvier 2016 comporte, pour sa part, une mesure en faveur de l’embauche dans les entreprises de moins de 250 salariés (Embauche PME) et un plan 500 000 formations supplémentaires pour les personnes en recherche d’emploi.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 Au 31 août 2016, plus de 590 000 demandes d’aides à l’embauche PME ont été déposées par les entreprises de moins de 250 salariés ; à cette date, les recrutements en contrats à durée indéterminée (CDI) représentent 66 % des contrats.
 
@@ -2822,7 +2739,6 @@ Le plan « 500 000 formations supplémentaires » exprime quant à lui une volon
 ### INDICATEUR 4.2 Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : -26 ans, 26-45 ans, +45 ans)
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l’emploi 91 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2857,7 +2773,6 @@ Biais connu : le numérateur (et non le dénominateur) intègre les contrôles r
 Commentaires : Les éléments constitutifs de cet indicateur sont saisis par les services régionaux de contrôle des DIRECCTE et par l’administration centrale dans l’application PACTOLE. Mis en place en 2006, ce système d’information a fait l’objet d’une bonne appréciation par les services utilisateurs. Il sera remplacé au dernier trimestre de l’année 2016 par un nouveau système intégrant des fonctionnalités équivalentes. Les données concernent la France entière et la période de référence est l’année civile.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2874,7 +2789,6 @@ Dans une logique de sécurisation de l’emploi, l’État s’est doté d’out
 En matière d’anticipation et d’accompagnement des mutations économiques, l’action du Gouvernement se traduira par une triple ambition : 1. Accompagner l’évolution des métiers de certains secteurs clés de l’économie, concernés par des transformations importantes ; 2. Appuyer les mutations des branches professionnelles, pour développer l’emploi et les compétences, tout particulièrement dans les TPE–PME. Les engagements de branches et de filières sont articulés au pacte de responsabilité et de solidarité pour créer des dynamiques positives de création d’emplois, d’adaptation des formations et d’amélioration des conditions de travail ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l’emploi 93 -->
 
 \3. Poursuivre le déploiement local de projets d’accompagnement et d’appui à la gestion des ressources humaines dans les territoires dans une double logique de sécurisation des parcours des actifs et d’accompagnement des plus petites entreprises. Ces actions s’inscrivent dans le cadre du plan Tout pour l’emploi dans les TPE et les PME . ≪ ≫
 
@@ -2923,7 +2837,6 @@ Pour cet indicateur, la seule source disponible est constituée par les données
 Le rythme annuel d’embauches de jeunes s’élève à environ 600 000. L’objectif est de faire passer la part d’embauches de jeunes en CDI de 23 % en 2015 à 24 % en 2017,
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 2.3 Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l’activité partielle
 
@@ -2958,7 +2871,6 @@ L’État mobilise des instruments permettant soit à une entreprise de surmonte
 L’effort de prévention des licenciements doit permettre d’accompagner les petites et moyennes entreprises dans leurs efforts d’adaptation. En aval, l’obligation de revitalisation des territoires et le contrat de sécurisation professionnelle permettent d’accompagner les restructurations d’entreprises le cas échéant.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l’emploi 95 -->
 
 L’obligation de revitalisation (articles L.1233-84 et suivants du code du travail) impose aux entreprises de 1 000 salariés et plus (ou appartenant à un groupe de 1 000 salaries et plus) qui procèdent à des licenciements collectifs pour motif économique affectant, par leur ampleur, l’équilibre du bassin d’emploi concerné, de contribuer à la création d’activités et au développement de l’emploi afin d’atténuer les effets territoriaux de leur projet de restructuration. Cette obligation implique de financer des actions de création d’activités ou de développement des emplois, après signature d’une convention de revitalisation avec l’État.
 
@@ -2999,7 +2911,6 @@ Limites et biais connus de l’indicateur : le bilan des emplois créés à l’
 Dans le cadre du dispositif de revitalisation des territoires, le nombre d’emplois supprimés détermine le nombre d’emplois à créer (hors reclassements internes dans l’entreprise).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Les efforts effectués par les entreprises et les partenaires locaux en termes de revitalisation des territoires se traduisent par un taux de créations d’emploi important. Il faut souligner la diversification des actions, des traditionnelles « aides directes à l’emploi » (subventions et prêts) qui correspondent à une logique de compensation des emplois détruits, vers des actions innovantes et structurantes créatrices d’emplois à plus long terme (appui aux TPE/PME, incubateurs, pôle de compétitivité). Les actions de revitalisation s’inscrivent dans des projets locaux plus larges et leurs effets sur le développement de l’activité et de l’emploi se combinent.
 
@@ -3026,7 +2937,6 @@ Une amélioration significative du taux de reclassement est ainsi attendue à l�
 Un premier bilan au 30 juin 2016 permet de constater une hausse du taux de retour à l’emploi qui est de près de 30 % pour les premières cohortes ayant bénéficié des nouvelles règles à compter de février 2016, contre 26 % sur les 12 dernières cohortes terminées. Cette tendance, qui s’explique notamment par la création de la prime de reclassement, mais également par l’amélioration de la situation sur le marché du travail, doit encore être confirmée. Par ailleurs, près de 2/3 des bénéficiaires ayant retrouvé un emploi sont en CDI.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l’emploi 97 -->
 
 ### OBJECTIF N° 4
 
@@ -3064,7 +2974,6 @@ Dénominateur : nombre de sortants de CFA ou de section d’apprentissage en ann
 Les sortants d’apprentissage sont les personnes qui ont déclaré lors de l’enquête réalisée au 1 er février ne plus être inscrites l’année scolaire suivante et ne pas poursuivre d’études (sous statut scolaire ou non).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 L’indicateur relatif à l’année n est relatif à la situation en février n des apprentis sortis au cours de l’année n-1. On notera que cette définition est différente de celle des contrats de professionnalisation (indicateur 4.2).
 
@@ -3105,7 +3014,6 @@ Dénominateur : nombre de sortants du dispositif (en y incluant ruptures et éch
 L’indicateur relatif à l’année n concerne les sortants de l’année n. À mi 2016, les données 2015 ne sont pas disponibles (l’enquête de terrain n’étant pas encore terminée).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l’emploi 99 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3118,7 +3026,6 @@ En 2016, le plan « 500 000 formations supplémentaires »annoncé en janvier pa
 Le maintien de ces prévisions et cibles volontaristes tient compte de l’objectif gouvernemental de renforcer l’effort global en matière d’alternance.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3142,7 +3049,6 @@ Le maintien de ces prévisions et cibles volontaristes tient compte de l’objec
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l’emploi 101 -->
 
 <!-- tableau id=p101-t256 pages=101 -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -3162,7 +3068,6 @@ Le maintien de ces prévisions et cibles volontaristes tient compte de l’objec
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3184,7 +3089,6 @@ Le maintien de ces prévisions et cibles volontaristes tient compte de l’objec
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l’emploi 103 -->
 
 <!-- tableau id=p103-t256 pages=103 -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -3204,7 +3108,6 @@ Le maintien de ces prévisions et cibles volontaristes tient compte de l’objec
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p104-t237 pages=104 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3225,7 +3128,6 @@ Le maintien de ces prévisions et cibles volontaristes tient compte de l’objec
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l’emploi 105 -->
 
 ### DÉPENSES FISCALES4
 
@@ -3249,7 +3151,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 4Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p106-t123 pages=106-107 -->
 - **Unité** : (En millions d’euros)
@@ -3269,12 +3170,10 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l’emploi 107 -->
 
 5Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3308,7 +3207,6 @@ La première phase de mise en œuvre a été initiée dès la promulgation de la
 1er semestre 2016, est le chargement des heures travaillées en 2015 pour créditer les heures CPF aux titulaires de comptes. La troisième phase est une phase de structuration de la mise en œuvre du CPF.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 109 -->
 
 <!-- tableau id=p109-t130 pages=109 -->
 |  |  |
@@ -3354,7 +3252,6 @@ La loi n° 2016-1088du 8 août 2016 relative au travail, à la modernisation du 
 La DGEFP assure la maîtrise d’ouvrage stratégique du projet et a mis en place des méthodes spécifiques de construction des fonctionnalités et des services du CPA, afin que ceux-ci soient résolument tournés vers les utilisateurs et les professionnels du champ emploi / formation.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 La Caisse des dépôts et consignations (CDC) a été désignée opérateur du CPA par la loi. À ce titre, elle est chargée de mettre en place : — un portail numérique CPA ; — un compte CPA accessible à chacun depuis un espace personnel ; — une plate-forme pouvant accueillir des services numériques utiles à la gestion des parcours professionnels et permettant la consultation des bulletins de paye.
 
@@ -3402,7 +3299,6 @@ Ce projet n’a pas fait l’objet d’évaluation des gains attendus.
 Dans la perspective d’une réponse transversale et sectorielle aux problématiques liées à l’orientation, la formation, l’insertion et le maintien des publics les plus fragilisés sur le marché du travail, la programmation 2015-2020 des contrats de plan État-région (CPER) prévoit de soutenir les actions visant à : — améliorer la connaissance des territoires, des filières ou des secteurs ; — soutenir la mise en place de la réforme du service public de l’orientation professionnelle ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 111 -->
 
 - sécuriser les parcours professionnels des personnes fragilisées sur le marché du travail ;
 - identifier et accompagner les entreprises concernées par les mutations économiques ; -accompagner le déploiement des accords de branche nationaux et des accords régionaux de gestion prévisionnelle des emplois et des compétences.
@@ -3436,7 +3332,6 @@ Outre les opérateurs mentionnés dans le tableau supra, il convient de relever 
 La création d’un établissement public reprenant les activités de l’AFPA et développant ses missions de service public tient à la nécessité pour l’État de pouvoir appuyer ses politiques d’emploi renforcées par une coopération étroite entre les acteurs du service public de l’emploi. Une telle coopération doit permettre d’accroître l’employabilité des publics les plus éloignés du marché du travail. Les nouvelles missions de service public du futur EPIC appelé à remplacer l’AFPA seront définies dans le cadre d’une ordonnance et d’un décret qui préciseront la future organisation et le fonctionnement de l’établissement. Placé sous la tutelle conjointe des ministres chargés de l’emploi, de la formation professionnelle et du budget, l’EPIC doit assurer la valorisation de la politique de certification des titres professionnels et, participant au développement de l’offre de formation professionnelle, traduire l’engagement de l’État de garantir l’accès effectif à la formation et à la qualification des personnes, notamment celles éloignées de l’emploi, sur l’ensemble du territoire national. Par ailleurs, la création de l’EPIC doit permettre d’engager la structure dans un redressement financier durable sur les bases d’un modèle économique pérenne. Pour cela, une stratégie pluriannuelle de baisse des charges sera mise en œuvre.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’opérateur exercera directement trois types d’activités :
 
@@ -3459,7 +3354,6 @@ Un programme pluriannuel de recherche et développement sera mis en œuvre afin 
 Dans le cadre de la démarche d’appui aux mutations économiques, l’État impulse et coordonne, dans une approche globale, des actions partenariales de soutien et de développement de l’emploi et à l’adaptation des compétences. À cet effet, il pourra s’appuyer sur l’expertise de l’établissement pour construire un diagnostic partagé avec les Régions et les branches professionnelles des secteurs d’activités en termes d’évolution des besoins.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 113 -->
 
 ### 4) Appui au conseil en évolution professionnelle à destination des publics les plus fragiles
 
@@ -3470,7 +3364,6 @@ En appui du travail d’accompagnement et d’orientation réalisé par les opé
 Enfin, l’ensemble de ces missions impliquent un maillage territorial homogène et une accessibilité équilibrée sur l’ensemble du territoire notamment pour les centres d’examen. À ce titre et afin de contribuer à l’égal accès à la formation pour les personnes éloignées de l’emploi, l’établissement sera soumis à des sujétions de service public découlant de certaines implantations territoriales.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3506,7 +3399,6 @@ Enfin, l’ensemble de ces missions impliquent un maillage territorial homogène
 La somme des crédits de paiement rattachés aux autorisations d’engagement 2017 est inférieure aux autorisations d’engagement 2017. En effet, les modalités de versement et le mode de calcul des crédits de paiement rattachés aux contrats de génération et aux aides en faveur de l’embauche dans les très petites entreprises et les petites et moyennes entreprises fait intervenir un taux de chute, tenant compte notamment des ruptures anticipées de contrats. Des éléments complémentaires de justification sont présentées dans la partie « dépenses d’intervention » de l’action 1 du présent programme.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3543,7 +3435,6 @@ DÉPENSES DE FONCTIONNEMENT
 Au sein de cette action, les dépenses de fonctionnement représentent pour 2017, 8,01 M€ en AE et CP. Elles correspondent aux frais de gestion versés à Pôle emploi pour un montant de 0,1 M€ en autorisations d’engagement et en crédits de paiement ainsi qu’aux dépenses au titre de l’appui au service public de l’emploi pour un montant de 7,92 M€ en autorisations d’engagement et en crédits de paiement ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### 1 – Frais de gestion
 
@@ -3574,7 +3465,6 @@ DÉPENSES D’INTERVENTION
 Les crédits d’intervention de cette action, prévus à hauteur de 4 077,18 M€ en autorisations d’engagement et 2 335,45 M€ en crédits de paiement, permettent le financement : — des actions de développement de l’emploi en TPE-PME, pour un montant de 3 659,36 M€ en autorisations d’engagement et de 1 967,77 M€ en crédits de paiement — des dispositifs de mesures d’âge pour un montant de 192,8 M€ en autorisations d’engagement et 142,65 M€ en crédits de paiement — des instruments d’accompagnement des restructurations d’entreprises ou d’anticipation des effets économiques de la conjoncture pour un montant de 225,03 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 117 -->
 
 ### SOUS ACTION 1 : DEVELOPPEMENT DE L’EMPLOI EN TPE-PME
 
@@ -3614,7 +3504,6 @@ Cette dépense constitue un transfert aux entreprises.
 Cette aide, annoncée dans le cadre des mesures prises par le Gouvernement en faveur des TPE et PME le 9 juin 2015, a été mise en œuvre par le décret du 3 juillet 2015. Elle concerne l’ensemble des embauches faites dans les entreprises ne disposant d’aucun salarié et consiste en une aide d’un montant maximum de 4 000 € versée à l’entreprise à raison de 500 € par trimestre d’exécution du contrat. Son montant est proratisé en fonction de la durée de travail du salarié, lorsque celle-ci est inférieure au temps plein. Le contrat doit être conclu pour une durée indéterminée ou pour une durée déterminée d’au moins six mois.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Cette aide concerne les embauches effectuées entre le 9 juin 2015 et et le 31 décembre 2016.
 
@@ -3657,7 +3546,6 @@ Une dotation de 14 M€ en autorisations d’engagement et en crédits de paieme
 Cette dépense constitue un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 119 -->
 
 ### 5 – La prestation « Conseil en RH »
 
@@ -3688,7 +3576,6 @@ Le salarié contribue au financement du dispositif en renonçant à la différen
 Une partie de cette enveloppe s’impute sur les crédits de fonctionnement, à hauteur de 0,07M€, correspondant aux frais de gestion versés à Pôle emploi, opérateur gestionnaire de la mesure.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Les dépenses d’intervention s’établissent par conséquent à 6,6 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -3733,7 +3620,6 @@ La justification des crédits 2017 prévus au titre de ce dispositif, soit 3,2 M
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 121 -->
 
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
@@ -3760,7 +3646,6 @@ Le contrat de génération s’adresse à l’ensemble des entreprises et de leu
 La dotation prévue en PLF 2017 est de 180 M€ en autorisations d’engagement et 129,85 M€ en crédits de paiement. Ces crédits permettront de couvrir le coût des entrées 2014, 2015, 2016 et 15 000 aides associées aux nouveaux contrats de génération créés en 2017.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Coût en 2017 des entrées 2014
 
@@ -3829,7 +3714,6 @@ Les actions de reclassement des salariés dont les crédits prévus dans le PLF 
 L’activité partielle est un dispositif qui permet aux entreprises, confrontées à une conjoncture économique difficile ou à des circonstances exceptionnelles (sinistre, intempéries, etc.) de réduire ou suspendre temporairement leur activité, et de maintenir dans l’emploi des salariés le temps que l’entreprise retrouve une situation plus favorable.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 123 -->
 
 L’entreprise assure aux salariés une indemnisation en compensation de la perte de rémunération qui en découle et bénéficie d’une prise en charge forfaitaire de l’indemnisation des heures dites chômées par l’État et l’Unédic.
 
@@ -3870,7 +3754,6 @@ La dotation globale de restructuration permet de prévenir les conséquences soc
 Elle finance : — les conventions de formation et d’adaptation du Fonds national pour l’emploi (FNE), dont la mobilisation sera renforcée dans le cadre du déploiement du plan « Tout pour l’emploi dans les TPE et PME » et de l’offre de services RH pour ces entreprises, — de manière exceptionnelle, des cellules de reclassement permettant l’accompagnement de salariés licenciés pour motif économique, — des dispositifs d’accompagnement renforcé (DAR). Il s’agit pour l’État d’intervenir, de façon exceptionnelle et dérogatoire, en réponse à une situation d’urgence sociale dans des entreprises en redressement ou en liquidation judiciaire qui mettent en œuvre des licenciements collectifs de grande ampleur (plus de 500 salariés).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Ces crédits sont déconcentrés afin de permettre une gestion au plus près du terrain.
 
@@ -3907,7 +3790,6 @@ Compte tenu du nouvel accord national interprofessionnel du 8 décembre 2014 rel
 - l’employeur, qui contribue au financement de l’allocation de sécurisation professionnelle (ASP) versée aux bénéficiaires en s’acquittant du paiement d’une somme correspondant à l’indemnité de préavis de l’intéressé, dans la limite de 3 mois de salaire ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 125 -->
 
 - l’État et les partenaires sociaux. La répartition des financements entre l’État et les partenaires sociaux a également été modifiée dans le cadre de la nouvelle convention :
 
@@ -3959,7 +3841,6 @@ Le coût prévisionnel pour l’État en 2017 est de 67 M€ en autorisations d�
 Ces dépenses constituent, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - L’exonération de cotisations sociales en bassins d’emploi à redynamiser (BER)
 
@@ -3995,7 +3876,6 @@ ACTION N° 02 19,8 %
 Les crédits de cette action visent principalement à soutenir le développement des contrats d’apprentissage et de professionnalisation, qui constituent des outils visant à renforcer la qualification et l’employabilité des jeunes, tout en répondant aux besoins de main d’œuvre qualifiée des entreprises. L’État, en lien avec les conseils régionaux et les branches professionnelles, veille notamment à la pertinence des filières et des niveaux de formation retenus, à la bonne articulation des différentes voies de formation professionnelle des jeunes, ainsi qu’au développement de l’apprentissage dans le secteur public et à la valorisation du statut de l’apprenti. Ainsi, le développement de l’apprentissage constitue une priorité nationale, avec un objectif de parvenir à 500 000 apprentis en 2017.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 127 -->
 
 Les crédits de cette action participent également à l’objectif de renforcement de la qualification et de l’employabilité des personnes, et intègrent le financement du programme « 500 000 formations supplémentaires pour les personnes en recherche d’emploi ». Les montants mobilisés comprennent en outre : — le financement, conjointement avec les conseils régionaux, des dispositifs de validation des acquis de l’expérience (VAE), — le financement du secteur de la formation professionnelle, principalement à travers des subventions à des organismes nationaux (Agence nationale de lutte contre l’illettrisme, Agence « Erasmus + France / Éducation Formation »…) ou locaux (CARIF, OREF…).
 
@@ -4028,7 +3908,6 @@ Dépenses de fonctionnement courant
 Le compte personnel de formation (CPF) est une nouvelle modalité d’accès à la formation créée par la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. Un système d’information (SI) permet depuis le 1er janvier 2015 de mettre à la disposition des titulaires des comptes et des financeurs un portail avec les fonctionnalités suivantes : — un site d’information, un applicatif de gestion des listes de certifications éligibles au CPF ; — les opérations de mobilisation du compte en débit et crédit ; — l’accès au dossier des formations suivies dans le cadre du CPF et plus largement du passeport « orientation formation compétences. Cette dépense fait l’objet de plus amples développements dans la partie « Grands projets informatiques ».
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Le coût de la mise en place de ce SI a été estimé à 32,5 M€ entre 2014 et 2017 à la fois pour la construction du SI et pour son fonctionnement, avec un cofinancement État-fonds paritaire de sécurisation des parcours professionnels (FPSPP). Ce cofinancement prend la forme d’une subvention à la Caisse des dépôts et consignations (CDC), désignée par la loi comme opérateur teneur du CPF.
 
@@ -4063,7 +3942,6 @@ La tutelle de l’État sur Centre INFFO prend la forme d’une contractualisati
 La subvention pour charges de service public de l’État à Centre INFFO s’élève pour 2017 à 4,61 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 129 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -4088,7 +3966,6 @@ Ces dépenses constituent, en nomenclature, un transfert aux entreprises et aux 
 1 – Développement de l’alternance Les crédits d’intervention relatifs au développement de l’alternance s’élèvent à 1 553,82 M€ en autorisations d’engagement et 1 514,32 M€ en crédits de paiement et permettent le financement : — de l’exonération pour les contrats d’apprentissage, pour un montant de 1 254,48 M€ en autorisations d’engagement et en crédits de paiement ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - de l’exonération pour les contrats de professionnalisation, pour un montant de 15 M€ en autorisations d’engagement et en crédits de paiement ;
 - de l’aide TPE-Jeunes apprentis pour un montant de 204,34 M€ en autorisations d’engagement et de 164,84 M€ en crédits de paiement ;
@@ -4124,7 +4001,6 @@ Les contrats de professionnalisation qui bénéficient d’exonérations spécif
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 131 -->
 
 - L’aide TPE – Jeunes apprentis Cette aide, annoncée par le Président de la République le 9 juin 2015 dans le cadre d’un plan de mobilisation pour l’apprentissage, a été mise en œuvre par le décret n° 2015-773 du 29 juin 2015 portant création d’une aide en faveur des très petites entreprises embauchant des jeunes apprentis. Elle permet de couvrir la totalité de la rémunération et des cotisations sociales pendant la première année de contrat des apprentis mineurs et concerne l’ensemble des embauches de ces apprentis effectuées par les entreprises de moins de 11 salariés à compter du 1 er juin 2015. L’aide est versée à chaque trimestre échu du contrat d’apprentissage par l’agence de service et de paiement (ASP), à qui la gestion de l’aide est confiée.
 
@@ -4160,7 +4036,6 @@ Afin de réduire les inégalités dans l’accès à la formation et à la quali
 L’État assurait jusqu’en 2015 la rémunération de certains demandeurs d’emploi non indemnisés par le régime d’assurance chômage (handicapés, administration pénitentiaire, protection judiciaire de la jeunesse, programme Droit des femmes…) ainsi que la rémunération des publics dits spécifiques poursuivant une formation agréée par l’État (articles L6341-1 à L6341-8 du code du travail).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Depuis 2015, conformément aux dispositions de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale, la prise en charge d’une grande partie de ces publics a été transférée aux conseils régionaux.
 
@@ -4205,7 +4080,6 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 Ce groupement d’intérêt public (GIP), créé en août 2000 et auparavant dénommé « Agence Socrate – Leonardo da Vinci », est chargé d’assurer la promotion et la mise en œuvre : — des deux programmes d’actions de l’Union européenne en matière d’éducation et de formation professionnelle ; le programme Socrates et le programme Leonardo da Vinci, — du dispositif Europass-formation, — du programme Erasmus Mundus, — du « Label européen des langues ». Il est placé sous la double tutelle du ministère chargé de l’enseignement supérieur et du ministère chargé de l’emploi.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 133 -->
 
 Une dotation de 0,33 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF pour assurer le financement de cet organisme.
 
@@ -4228,7 +4102,6 @@ L’article 39 de la loi n° 2015-994 du 17 août 2015 relative au dialogue soci
 Lors des vœux aux acteurs de l’entreprise et de l’emploi le 18Lors des vœux aux acteurs de l’entreprise et de l’emploi le 18 janvier 2016, le Président de la République a annoncé un plan d’urgence pour l’emploi afin d’augmenter les opportunités de formation, notamment pour les moins qualifiés, afin de faciliter leur retour vers l’emploi et leur insertion professionnelle durable.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Le volet « formation » de ce plan prévoit la réalisation en 2016 de 500 000 actions de formation de plus qu’en 2015 pour les personnes en recherche d’emploi, soit un doublement de l’effort par rapport à l’année dernière. L’objectif est de :
 
@@ -4258,7 +4131,6 @@ Les crédits de cette action financent également les dispositifs d’exonérati
 Enfin, sur ce même champ, l’État finançait jusqu’en 2016 un parcours d’accompagnement à la création et à la reprise de très petites entreprises (TPE) aux personnes éloignées de l’emploi qui, sans cet accompagnement, n’auraient pas été en mesure de concrétiser leur projet. Le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE) s’articule avec une offre de financement dont la ressource est apportée par la Caisse des dépôts, sous forme de prêts à taux zéro, et dont les caractéristiques sont optimisées afin de renforcer l’effet de levier sur les prêts bancaires. Ce dispositif est décentralisé aux conseils régionaux à compter du 1 er janvier 2017, conformément aux dispositions de la loi du 7 août 2015 portant nouvelle organisation territoriale de la République (loi NoTRE), Ce transfert de compétence fait l’objet d’une compensation aux Régions par affectation de recettes fiscales.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 135 -->
 
 <!-- tableau id=p135-t194 pages=135 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4297,7 +4169,6 @@ Cette dépense constitue un transfert aux entreprises.
 Le dispositif consiste en une exonération de cotisations patronales de sécurité sociale, à l’exclusion des cotisations ATMP, des contributions au fonds national d’aide au logement (FNAL) et du versement transport. Il bénéficie aux établissements de moins de 500 salariés correspondant à la définition d’« organismes d’intérêt général » visée à l’article 200 du code général des Impôts et dont le siège social est situé en zone de revitalisation rurale.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’exonération est sans limitation de durée sur les contrats concernés, mais le dispositif a été fermé pour les nouvelles embauches en loi de financement de la Sécurité sociale pour 2008. L’article 141 de la LFI pour 2014 a de plus introduit un plafonnement et une dégressivité : totale pour les rémunérations inférieures ou égales à 1,5 fois le SMIC, l’exonération s’annule pour les rémunérations égales ou supérieures à 2,4 fois le SMIC. Ces nouvelles modalités sont alignées sur celles du dispositif ZRR (permettant ainsi une simplification de cette catégorie d’exonérations).
 
@@ -4338,7 +4209,6 @@ L’exonération est accordée, quelles que soient la forme et la durée du cont
 - les personnes titulaires de la prestation de compensation du handicap (PCH) ;
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 137 -->
 
 - les personnes percevant une majoration pour tierce personne au titre d’une invalidité ;
 
@@ -4371,7 +4241,6 @@ L’exonération est non cumulable avec la déduction forfaitaire patronale (2 �
 Jusqu’à présent, cette exonération ne faisait pas l’objet d’une compensation par l’État. Or, s’agissant d’une exonération ciblée de cotisations sociales d’emploi et conformément aux principes structurant les relations entre l’Etat et la sécurité sociale, il est fait le choix d’intégrer à compter du 1er janvier 2017 cette mesure au champ des exonérations faisant l’objet d’un remboursement aux régimes de sécurité sociale.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Il convient de noter que cette exonération est comptabilisée par les organismes de sécurité sociale en droits constatés tandis que l’État établit sa comptabilité en caisse. Aussi, un décalage d’exercice, lié aux modalités de paiement et dont l’effet est évalué à un peu plus d’un mois, a été établi entre ces deux types de comptabilité. Ainsi le transfert de la charge de compensation à l’État à compter du 1er janvier 2017 implique une compensation des moindres recettes enregistrées par les organismes de sécurité sociale sur une période de onze mois. L’effet en année pleine de cette mesure de périmètre sur le champ de la mission sera observé en 2018.
 
@@ -4406,7 +4275,6 @@ Les crédits prévus en PLF 2017 s’élèvent à 22 M€ en autorisations d’e
 - 8,7 M€ au titre de la garantie pour les prêts associés au dispositif Nacre ainsi que la garantie qui peut être mise en place pour les prêts accordés dans le cadre des actions d’accompagnement et de conseil prévues aux articles L. 5 141-5 et L. 5 522-21 du code du travail ;
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 139 -->
 
 - 11,3 M€ au titre de la garantie des microcrédits professionnels ;
 - 2 M€ au titre de la garantie des microcrédits sociaux.
@@ -4452,7 +4320,6 @@ Cette dépense constitue en nomenclature un transfert aux ménages.
 Les crédits prévus pour le développement des nouvelles formes d’emploi s’élèvent à 15,91 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Les conventions pour la promotion de l’emploi (CPE)
 
@@ -4489,7 +4356,6 @@ Les crédits prévus en PLF 2017 sont de 0,71 M€ en autorisations d’engageme
 Ces dépenses constituent un transfert aux autres collectivités.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 141 -->
 
 ### 3- Les dispositifs propres à l’outre-mer
 
@@ -4516,7 +4382,6 @@ Par ailleurs, créée par la loi du 21 juillet 2003 de programme pour l’outre-
 Ces dépenses constituent un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OPÉRATEURS PLF 2017 -->
 
 ## OPÉRATEURS
 
@@ -4550,7 +4415,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l’emploi 143 -->
 
 <!-- tableau id=p143-t150 pages=143 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -4571,7 +4435,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 Rappel du schéma d’emplois 2017 en ETP -2
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OPÉRATEURS PLF 2017 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4605,7 +4468,6 @@ Le COM 2016-2019 prévoit également le développement des ressources propres de
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l’emploi 145 -->
 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
@@ -4656,7 +4518,6 @@ Avertissement : les dépenses 2016 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p146-t148 pages=146 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4675,7 +4536,6 @@ Avertissement : les dépenses 2016 présentées par destination n’incluent pas
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 147 -->
-<!-- entete-page: PROGRAMME 111 -->
 
 # Amélioration de la qualité de l’emploi et des relations du travail
 
@@ -4694,7 +4554,6 @@ Avertissement : les dépenses 2016 présentées par destination n’incluent pas
 <!-- /sommaire -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4719,7 +4578,6 @@ S’agissant de la restructuration des branches professionnelles, le ministère 
 En matière de démocratie sociale, plusieurs évolutions importantes trouveront leur aboutissement en 2017.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail PROJET ANNUEL DE PERFORMANCES Programme n° 111 149 -->
 
 L’année 2017 sera celle des résultats de la mesure d’audience des organisations professionnelles, chantier d’envergure initié par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale, et celle des résultats de la mesure d’audience des organisations syndicales pour le deuxième cycle (2013-2016). La mesure de l’audience syndicale prendra notamment en compte les résultats du scrutin « TPE » qui se déroulera du 28 novembre au 12 décembre 2016 auprès des salariés des très petites entreprises et employés à domicile. Elle verra également la mise en place des commissions paritaires régionales interprofessionnelles prévues par la loi du 17 août 2015 relative au dialogue social et à l’emploi, à partir des résultats du scrutin TPE de décembre 2016 et de l’audience patronale.
 
@@ -4738,7 +4596,6 @@ L’année 2017 sera marquée par la première année pleine de mise en œuvre d
 Elle se caractérisera également par la consolidation de la mise en œuvre du compte personnel de prévention de la pénibilité, issu de la loi du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites et modifié pour le simplifier par la loi du 17 août 2015 relative au dialogue social et à l’emploi, avec l’entrée en vigueur au 1er juillet 2016 de l’intégralité des facteurs de pénibilité et l’accompagnement des branches dans l’élaboration de référentiels professionnels destinés à faciliter la mise en œuvre du dispositif dans les entreprises.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 Par ailleurs, l’année 2017 verra la mise en œuvre de la réforme des services de santé au travail, premier réseau de prévention, notamment auprès des PME-TPE. Cette réforme de la médecine du travail et des services de santé au travail, dont les fondements sont posés dans la loi relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, a pour objectif de renforcer l’effectivité et l’efficience des services, en recentrant leur action sur la prévention et en permettant que le droit pour tout travailleur de bénéficier du suivi le plus adapté de son état de santé soit effectivement garanti.
 
@@ -4755,7 +4612,6 @@ L’efficacité de la lutte contre la fraude à la prestation de service interna
 Le fort accent mis sur la lutte contre les fraudes à la PSI ne devra pas conduire les services à négliger les autres formes de fraude. Ainsi, une vigilance particulière devra être portée sur le recours abusif à certains statuts (travailleurs indépendants, contrats à durée déterminée, portage salarial..), mais également sur les fraudes émergentes liées à la transformation numérique de l’économie, les conditions indignes d’hébergement et de travail et en particulier celles qui concernent les personnes vulnérables et la traite des êtres humains, la lutte contre l’emploi d’étrangers sans titres particulièrement dans des filières organisées. Dans le secteur des transports routiers de marchandises, le contrôle devra porter sur toutes les infractions constitutives du travail illégal.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail PROJET ANNUEL DE PERFORMANCES Programme n° 111 151 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4786,7 +4642,6 @@ Le fort accent mis sur la lutte contre les fraudes à la PSI ne devra pas condui
 ### INDICATEUR 5.2 Nombre de procès-verbaux et de sanctions administratives de l’inspection du travail dans lesquels le recours à la prestation de service internationale a été constaté
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4823,7 +4678,6 @@ Mode de calcul : L’indicateur, calculé via les données fournies par le syst�
 La mise en œuvre depuis le début de l’année 2015 de la réforme du système d’inspection du travail a conduit à un recentrage des priorités d’action de l’inspection du travail sur quelques axes importants avec un niveau d’exigence qualitative renforcé en 2016 et notamment la lutte contre les fraudes complexes en matière de fraude à la PSI, la prévention des chutes de hauteur dans plusieurs secteurs d’activité, et une attention particulière sur l’application de la réglementation transport. Ces mêmes axes nationaux sont maintenus en 2017 avec une prévision à hauteur de 35 %.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 153 -->
 
 ### OBJECTIF N° 2
 
@@ -4864,7 +4718,6 @@ Précision sur la série : Pour 2014, les données ne sont pas disponibles en ra
 Cet indicateur traduit les efforts de recentrage de l’activité de l’Agence et de son réseau sur les missions prioritaires de politique publique déterminées avec l’État figurant dans le contrat d’objectifs et de performance (COP) 2014-2017. Le COP initie une démarche de performance, qui s’appuie notamment sur la mise en place d’un pilotage renforcé de l’activité de l’agence et de son réseau ainsi que sur une réorganisation interne volontariste. La prévision 2016 demeure inchangée. En effet, en 2015, le réseau des ARACT s’est engagé dans une réforme territoriale, à l’instar de celle de l’État, qui deviendra effective au 1 er janvier 2017. Par conséquent, le temps d’activité consacré à cette restructuration durant l’année 2016 diminue mécaniquement le temps utile à la production mais portera ses fruits en termes d’économies de gestion dans le moyen terme. À l’issue des fusions programmées des ARACT, le réseau sera alors en capacité d’atteindre ses cibles notamment dans le cadre de la mise en œuvre du Plan santé au travail (PST 3) dont la qualité de vie au travail (QVT), la prévention de la pénibilité et le maintien en emploi ainsi que la prévention des risques et la promotion de la santé au travail qui en constituent les grandes priorités. La prévision 2017 reste en ligne avec la cible prévue dans le contrat d’objectifs et de performance pour 2017 et demeure inférieure à 100 % dans la mesure où l’ANACT développe une activité prospective de veille sur les sujets émergents, qui de fait ne peut être systématiquement prise en compte sous les trois thématiques prioritaires.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 2.2 Part des contrôles de chantier “amiante” sur les contrôles de chantier
 
@@ -4911,7 +4764,6 @@ Mode de calcul : L’indicateur est calculé via les données fournies par le sy
 L’indicateur ne mesure que partiellement l’efficacité des contrôles de l’inspection du travail puisque son mode de calcul exclut les régularisations portées à la connaissance de l’inspection du travail par une autre voie que celle de la contre-visite. La cible est donc un minorant de la mise en conformité à la suite d’un premier constat d’infraction.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 155 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4945,7 +4797,6 @@ S’agissant de l’indicateur 4.2, qui mesure le délai d’extension par l’a
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Précisions méthodologiques
 
@@ -4984,7 +4835,6 @@ Cet indicateur est calculé sur la période comprise entre la demande d’extens
 Le niveau toujours élevé du nombre d’accords de branche, et ce sur des thématiques de plus en plus variées et complexes, nécessite une analyse plus approfondie de l’administration du travail s’agissant, par exemple, des accords de branche relatif au temps partiel ou à l’aménagement du temps de travail. C’est la raison pour laquelle les prévisions s’inscrivent dans une dynamique d’évolution très progressive visant à maintenir le taux de performance défini, qui intègre par ailleurs les effets de la démarche de rationalisation et d’optimisation de la procédure d’extension afin d’améliorer les délais. Ainsi, l’arrêté unique, mis en œuvre pour les accords soumis à la procédure normale ne faisant l’objet d’aucune observation en légalité de l’administration, est désormais également effectif pour les accords de salaires soumis à la procédure dite accélérée de l’article R. 2261-5 du code du travail. Pour 2017, il est par ailleurs envisagé d’étendre l’arrêté unique à certains accords faisant l’objet d’observations classiques dans le cadre de la procédure accélérée. L’ensemble de ces mesures devrait donc avoir un effet sur le délai global d’extension.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 157 -->
 
 ### OBJECTIF N° 5
 
@@ -5024,7 +4874,6 @@ La prévision 2016, telle que présentée dans le précédent projet annuel de p
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Précisions méthodologiques
 
@@ -5039,7 +4888,6 @@ Précision sur la série : En 2014, l’indicateur comprend uniquement le nombre
 La montée en charge du dispositif des « sanctions administratives » et l’objectif qualitatif de l’action de l’inspection du travail justifient la progression des prévisions 2016 et 2017, conformément à la priorité donnée au contrôle de la prestation de service internationale.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 159 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5070,7 +4918,6 @@ La montée en charge du dispositif des « sanctions administratives » et l’ob
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5099,7 +4946,6 @@ La montée en charge du dispositif des « sanctions administratives » et l’ob
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 161 -->
 
 <!-- tableau id=p161-t237 pages=161 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5116,7 +4962,6 @@ La montée en charge du dispositif des « sanctions administratives » et l’ob
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### DÉPENSES FISCALES6
 
@@ -5140,7 +4985,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 6Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 163 -->
 
 <!-- tableau id=p163-t123 pages=163 -->
 - **Unité** : (En millions d’euros)
@@ -5155,7 +4999,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 7Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5194,7 +5037,6 @@ Le programme SI Représentativité regroupe 3 projets nécessaires à la mesure 
 - le projet « MARS » mesure l’audience de la représentativité syndicale qui repose sur le traitement et l’agrégation des résultats des procès verbaux d’élections aux instances représentatives du personnel (IRP) dans les entreprises de 11 salariés et plus, — le projet « TPE » mesure l’audience syndicale avec un scrutin dans les très petites entreprises et employés à domicile, — le projet « Représentativité patronale » mesure l’audience patronale au travers des adhésions des entreprises aux organisations patronales.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 165 -->
 
 Les audiences syndicale et patronale sont mesurées tous les quatre ans. Les prochains résultats seront disponibles en 2017 sur la base des mesures d’audience réalisées au cours du cycle 2013-2016 (du 1er janvier 2013 au 31 décembre 2016). Les projets MARS et TPE s’appuient sur des systèmes d’information dédiés nécessitant des adaptations, tout en mobilisant une maîtrise d’œuvre et une assistance à maîtrise d’ouvrage. Le projet « Représentativité patronale », initié pour la première fois à compter de 2015, requiert la mise en place d’un nouveau système d’information en cours d’élaboration.
 
@@ -5237,7 +5079,6 @@ Au regard des inscriptions faites en PAP 2016 et en RAP 2015, le coût du projet
 Les gains quantitatifs liés à ces projets ne peuvent être mesurés compte tenu du caractère inédit du cycle de la mesure de l’audience des organisations syndicales et des organisations professionnelles.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p166-t168 pages=166 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -5259,7 +5100,6 @@ Les gains quantitatifs liés à ces projets ne peuvent être mesurés compte ten
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 167 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5295,7 +5135,6 @@ Totaux 78 499 400 2 246 903 0 0
 Les engagements non couverts par des paiements au 31-12-2016, évalués à plus de 39,8 M€, concernent essentiellement : — la ligne « Paritarisme et formation syndicale » (à hauteur de 34 M€) au titre de laquelle les conventions triennales conclues en 2015 ont prévu 34 M€ annuels en faveur du fonds paritaire et des organismes chargés d’assurer la formation économique, sociale et syndicale ; — les dépenses relatives à la mesure de la représentativité (évalués à plus de 3 M€) sont les restes à payer de 2016, dernière année du second cycle de mesure de l’audience des organisations syndicales.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5330,7 +5169,6 @@ Les crédits de fonctionnement de l’action n°1 sont destinés au versement d�
 Connaissance des risques professionnels : recherche et exploitation des études 4,24 M€ d’AE et 4,50 M€ en CP sont prévus. Ces crédits permettront d’engager ou de poursuivre les actions suivantes : — études en partenariat avec les organismes de recherche et des organismes experts afin de permettre à l’Etat d’améliorer ses connaissances dans le champ de la santé et de la sécurité au travail, en particulier concernant le domaine du contrôle de qualité des organismes agréés ou celui de la connaissance des expositions professionnelles, mais aussi dans le domaine des risques psychosociaux ; — financement d’actions d’appui aux entreprises et aux représentations locales des branches professionnelles. Ces actions doivent contribuer à l’amélioration de la prévention en matière de risques professionnels considérés comme prioritaires. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 169 -->
 
 Fonds pour l’amélioration des conditions de travail (FACT) 1,49 M€ d’AE et de CP sont prévus au titre du FACT Le Fonds pour l’amélioration des conditions de travail a pour objet d’inciter et d’aider les entreprises, notamment les petites et moyennes entreprises, les associations ou les branches professionnelles au moyen de subventions et dans le cadre de démarches participatives, à concevoir et mettre en œuvre des projets d’expérimentation dans le champ de l’amélioration des conditions de travail. La gestion de ce dispositif est confiée à l’ANACT. Ces projets d’expérimentation s’inscriront en 2017 dans le cadre des priorités du contrat d’objectifs et de performance de l’ANACT 2014-2017, à savoir ; — l’amélioration de la qualité de vie au travail ; — la prévention des risques professionnels ; — la prévention de la pénibilité pour favoriser le maintien en emploi et la qualité des parcours professionnels. En nomenclature, cette dépense constitue un transfert aux entreprises.
 
@@ -5366,7 +5204,6 @@ Les crédits de fonctionnement de l’action n°2 sont destinés à financer l�
 Celle-ci reposera sur un système de désignation des conseillers prud'hommes entièrement fondé sur les résultats de la mesure de l’audience des partenaires sociaux ; ces derniers seront disponibles et consolidés en 2017.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 La mesure de cette audience est en effet en cours pour les organisations syndicales (cycle 2013-2016) et les résultats définitifs de ce deuxième cycle seront disponibles au printemps 2017. La mesure de l’audience des organisations patronales, telle qu’instaurée par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale, sera, en 2017, dans sa troisième année de mise en œuvre opérationnelle.
 
@@ -5391,7 +5228,6 @@ La formation des conseillers prud'hommes étant assurée par des établissements
 Ils permettront de financer les dépenses suivantes : — 1,17 M€ d’AE et de CP sont destinés aux services déconcentrés pour la prise en charge des dépenses liées aux fonctions exercées par les conseillers du salarié telles prévues par les articles L. 1232-10, L.1232-11, D.1232-7 , D.1232-8, D.1232-8 et D.1232-11 du code du travail (remboursements aux employeurs des salaires maintenus pendant les absences du conseiller du salarié pour l’exercice de sa mission ainsi que des avantages et des charges sociales correspondants, remboursement des frais de déplacement supportés par les conseillers du salarié pour l’accomplissement de leur mission, versement de l’indemnité forfaitaire annuelle au conseiller du salarié ayant au moins réalisé quatre interventions dans l’année). Compte tenu du coût moyen d’intervention, soit 28,60 €, environ 41 000 interventions pourront être financées. Cette dépense constitue à la fois un transfert aux ménages, via les remboursements des frais de déplacement et le versement de l’indemnité forfaitaire annuelle aux conseillers ayant exercé au moins quatre interventions dans l’année, et un transfert aux entreprises, via le remboursement aux employeurs des salaires maintenus pendant les absences des conseillers des salariés pour l’exercice de leur mission, ainsi que des avantages et charges sociales correspondants ; — 0,08 M€ d’AE et de CP serviront à payer les cotisations pour la couverture du risque « accident du travail » des conseillers du salarié pendant l’exercice de leur mission. Dans la nomenclature, cette dépense constitue un transfert aux autres collectivités ; — 0,06 M€ d’AE et de CP permettront de verser des subventions au bénéfice d’associations menant des actions ciblées dans le domaine du droit du travail. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 171 -->
 
 ACTION N° 03 13,5 %
 
@@ -5427,7 +5263,6 @@ S’agissant de la mesure de l’audience des organisations syndicales, deux dis
 S’agissant de la mesure de l’audience des organisations patronales, en 2017 aura lieu la première mesure de l’audience patronale sur les critères posés par la loi n°2014-288 du 5 mars 2014. Les crédits inscrits permettront de financer la mise en place du système d’information dédié. 0,65 M€ d’AE et 0,79 M€ de CP sont prévus à ce titre.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Les crédits de fonctionnement serviront également à financer le projet SI des commissions paritaires régionales interprofessionnelles (CPRI) pour 0,11 M€ d’AE et de CP.
 
@@ -5446,7 +5281,6 @@ Son périmètre d’intervention est le suivant : — financement des missions l
 2,11 M€ d’AE et de CP sont prévus pour le financement d’actions nationales ou locales visant à développer le dialogue social, notamment pour favoriser la négociation collective là où, du fait de la faiblesse des acteurs locaux, le dialogue social éprouve des difficultés à naître (petites entreprises, artisanat, secteur agricole).
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 173 -->
 
 ## OPÉRATEURS
 
@@ -5482,7 +5316,6 @@ Les crédits alloués sont destinés à l’ANACT (pour un montant de 10,266 M�
 (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p174-t150 pages=174 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5503,7 +5336,6 @@ Les crédits alloués sont destinés à l’ANACT (pour un montant de 10,266 M�
 Rappel du schéma d’emplois 2017 en ETP -1
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 175 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5534,7 +5366,6 @@ Durant l’exercice 2017, l’ANACT poursuivra la mise en œuvre des orientation
 \1. Favoriser et accompagner les expérimentations en matière de qualité de vie au travail (QVT). Il s’agit, quel que soit le sujet travaillé, d’intégrer les questions de conditions de travail dans une approche large et ouverte qui invite à faire le lien entre la performance des organisations du travail et amélioration des conditions de travail. Pour rappel, l’accord national interprofessionnel (ANI) QVT du 19 juin 2013 a fait de l’ANACT un acteur clé de sa mise en œuvre, notamment en matière de sensibilisation des acteurs régionaux, d’identification des terrains propices et d’évaluation de la démarche QVT.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2017 -->
 
 \2. Renforcer la prévention des risques professionnels et encouragerles politiques de promotion de la santé au travail par des actions conduisant à passer d’une logique axée sur les risques d’exposition à une démarche proactive de développement de la santé au travail au sein des entreprises.
 
@@ -5557,7 +5388,6 @@ Le 3 e  Plan Santé au Travail : Sollicitée en 2015 pour participer à l’éla
 -Expérimenter et développer une offre de services dans plusieurs branches pour la prévention des chutes de plain-pied.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 177 -->
 
 -Impulser et coordonner, dans le cadre des PRST 3, une offre de services régionale et nationale en matière de risques psychosociaux (RPS).
 
@@ -5590,7 +5420,6 @@ Indépendamment des activités conduites dans le cadre des partenariats conventi
 - La transformation numérique : sujet émergent qui s’inscrit dans le cadre de la mise en œuvre du rapport Mettling (« Transformation numérique et vie au travail ») et de la feuille de route issue de la Conférence Sociale de 2015 qui désignent le réseau ANACT-ARACT pour appuyer les entreprises dans leurs réflexions sur les sujets d’organisation et de conditions de travail liés au numérique : appui à la construction de cadres juridiques, conventionnels et RH pour renouveler la réflexion sur le rapport entre la productivité du travail à l’heure du numérique et la santé-sécurité au travail ; explorer les possibilités offertes en matière d’innovation sociale et organisationnelle au travail par les nouvelles technologies de l’information ; appuyer la transformation numérique des TPE/PME ; travailler à l’usage des données dans l’action publique de prévention/promotion de la santé au travail (cartographies).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2017 -->
 
 - La conception des systèmes de travail : sujet corollaire à celui de la transformation numérique laquelle induit de fait la mutation des systèmes productifs et de l’organisation du travail.
 
@@ -5641,7 +5470,6 @@ L’écart entre le montant de la subvention pour charge de service public indiq
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 179 -->
 
 <!-- tableau id=p179-t130 pages=179 -->
 - **Titre** : Autorisations budgétaires (en milliers d’euros)
@@ -5691,7 +5519,6 @@ Le budget initial 2016 mobilise la trésorerie de l’ANACT à hauteur de 4,18 M
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p180-t148 pages=180 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5724,7 +5551,6 @@ L’expertise de l’ANSES répond à des saisines adressées par les ministère
 - expertise dans le cadre des produits réglementés liés à l’évaluation de substances chimiques dans le cadre de la réglementation européenne.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 181 -->
 
 L’ANSES est également en charge de l’évaluation des risques et de l’efficacité de ces produits réglementés en réponse aux demandes de mises sur le marché formulées par les industriels des secteurs concernés. Ces compétences ont été élargies :
 
@@ -5757,7 +5583,6 @@ Le PST3 est structuré autour de 2 axes stratégiques principaux et d’1 axe «
 -Rechercher une amélioration du cadre réglementaire au niveau européen.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2017 -->
 
 ### Axe 2 : Améliorer la qualité de vie au travail, levier de santé, de maintien en emploi des travailleurs et de performance économique et sociale de l’entreprise
 
@@ -5786,7 +5611,6 @@ nanomatériaux qui est l’une des priorités du PST3.
 prévention des risques professionnels.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 183 -->
 
 <!-- tableau id=p183-t180 pages=183 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5807,7 +5631,6 @@ prévention des risques professionnels.
 ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (206 Sécurité et qualité sanitaires de l’alimentation).
 
 <!-- p. 185 -->
-<!-- entete-page: PROGRAMME 155 -->
 
 # Conception, gestion et évaluation des politiques de l’emploi et du travail
 
@@ -5826,7 +5649,6 @@ prévention des risques professionnels.
 <!-- /sommaire -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5847,7 +5669,6 @@ Dans ce cadre, plusieurs priorités orienteront les actions en 2017 :
 - un accent particulier sera en outre porté sur les moyens d’études et de statistiques du ministère, dans un objectif d’amélioration de l’évaluation des politiques, ainsi que sur la poursuite de la modernisation et de la sécurisation des systèmes d’informations.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail PROJET ANNUEL DE PERFORMANCES Programme n° 155 187 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5874,7 +5695,6 @@ Dans ce cadre, plusieurs priorités orienteront les actions en 2017 :
 ### INDICATEUR 3.2 Notoriété des travaux d’études, statistiques, recherche et évaluation
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5901,7 +5721,6 @@ La part des bénéficiaires de l’obligation d’emploi prévue par la loi n°8
 Cette politique volontariste est renforcée en 2016 et 2017. Elle s’inscrit dans le cadre de la labellisation obtenue par les ministères sociaux (label diversité). La cible légale fixée à 6 % est maintenue.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 189 -->
 
 ### INDICATEUR 1.1 transversal Ratio d’efficience de la gestion des ressources humaines
 
@@ -5947,7 +5766,6 @@ Dans ce contexte, la prévision 2016 et la cible 2017 sont maintenues.
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Précisions méthodologiques
 
@@ -5970,7 +5788,6 @@ La performance mesurée par l’indicateur d’efficience bureautique s’inscri
 Les ministères sociaux sont engagés depuis plusieurs années dans une stratégie de rationalisation des coûts immobiliers permettant de générer une meilleure efficience de la gestion immobilière. Le premier axe de rationalisation est basée notamment, sur des réductions des surfaces occupées par regroupement des services, et sur des renégociations des baux lorsque cela est possible. Ainsi, pour l’administration centrale, trois sites annexes ont été rendus à leur propriétaire à la fin de l’année 2015, générant une économie de 0,7 M€/an. Cette rationalisation devra se poursuivre dans le prochain schéma pluriannuel de stratégie immobilière (SPSI) d’administration centrale qui devra prendre en compte l’échéance de certains baux (fin 2019) et elle devra envisager de nouveaux regroupements en conformité avec la politique immobilière de l’État. Le second axe de rationalisation porte sur la maîtrise des coûts d’exploitation et la réduction de la consommation énergétique pour les sites domaniaux, ainsi que sur la sensibilisation des propriétaires et de leurs gestionnaires pour les immeubles loués.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 191 -->
 
 2.3 – Efficience de la fonction achat
 
@@ -6010,7 +5827,6 @@ Le dénominateur est établi à partir de l’inventaire des comptes nominatifs 
 Les prévisions 2016 et 2017 comprennent l’intégration des dépenses de téléphonie dans le périmètre du numérateur. Elles tiennent compte des dépenses de titre 3 consacrées au renouvellement des infrastructures bureautiques qui ont été engagées depuis 2014 (projet Moebius). Les prévisions 2016 et la cible 2017, telles que définies dans le projet de loi de finances 2016, sont confirmées, et ce malgré la constatation d’un décalage calendaire dans le déploiement du projet Moebius (mené à bien courant 2016).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 2.2 transversal Efficience de la gestion immobilière
 
@@ -6062,7 +5878,6 @@ Le périmètre de cet indicateur comprend les marchés des programmes de la miss
 Le décret du 3 mars 2016 précité a renforcé la gouvernance des achats de l’État avec la mise en place de la conférence des achats de l’État. Cette dernière, animée par le Secrétaire général du Gouvernement, réunit les secrétaires généraux des ministères au moins une fois par semestre. Les missions du responsable ministériel des achats (RMA) sont également renforcées dans ce décret et dans sa circulaire d’application du 19 juillet 2016.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 193 -->
 
 Pour le plan triennal 2016-2019, la DFAS a mis en place un recueil des programmations des projets d’achats de l’ensemble des directions et services des ministères sociaux. Ces programmations sont le support des dialogues de gestion qui s’organisent de janvier à mai avec la DAE. En outre, des réunions de travail sont régulièrement mises en œuvre avec les référents achat de chaque direction pour améliorer la performance des pratiques d’achats.
 
@@ -6100,7 +5915,6 @@ Les prévisions de gestion pour l’année en cours conduisent à prévoir un re
 Pour 2017, une stabilisation progressive des dépassements constatés en matière budgétaire et calendaire est attendue. L’objectif est de mettre en œuvre toutes les mesures correctrices nécessaires pour respecter les budgets et les délais impartis. De fait, la prévision 2017 confirme la cible initialement fixée.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### OBJECTIF N° 3
 
@@ -6139,7 +5953,6 @@ La programmation annuelle des publications récurrentes de la DARES est publiée
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 195 -->
 
 Précisions méthodologiques
 
@@ -6152,7 +5965,6 @@ Mode de calcul : l’indicateur mesure la notoriété des travaux d’études, s
 Les prévisions s’appuient sur le développement et la valorisation d’actions de communication auprès des médias et des partenaires institutionnels. Elles se fondent également sur l’intérêt croissant suscité par les travaux de la DARES dans le contexte socio-économique actuel et sur le rôle accru d’internet, devenu le premier relais de médiatisation des travaux de la DARES depuis 2012. Le site internet de la DARES, représente à ce titre un levier d’action important pour faire connaître ses publications, tant auprès des médias que des citoyens.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6179,7 +5991,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 197 -->
 
 <!-- tableau id=p197-t256 pages=197 -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -6202,7 +6013,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6227,7 +6037,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 199 -->
 
 <!-- tableau id=p199-t256 pages=199 -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -6250,7 +6059,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p200-t237 pages=200 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6272,7 +6080,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6311,7 +6118,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 En 2017, les crédits de fonctionnement du programme 155 intègrent : — un transfert de crédits de 30 582 210 € vers le programme 333 « Moyens mutualisés des administrations déconcentrées » de la mission « Direction de l’action du gouvernement », à la suite de la décision du gouvernement de mutualiser les moyens de fonctionnement courant des services déconcentrés placés sous l’autorité des préfets. Ainsi, sont transférés pour la partie concernant les DIRECCTE , les crédits relatifs aux dépenses de fonctionnement courant inscrits à l’action 8, les crédits relatifs aux dépenses de bureautique inscrits à l’action 9, les crédits relatifs à la gestion et à l’entretien du parc immobilier inscrits à l‘action 10, les crédits prévus pour les formations transverses inscrites à l’action 13 ; le tableau ci-dessous récapitule ces transferts.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - un transfert de 3 800 000 € vers le programme 150 « Formations supérieures et recherches universitaires » de la mission « Recherche et enseignement universitaire » correspondant au montant prévu pour la subvention pour charge de service public accordée au Centre d’études de l’emploi (CEE). Ce transfert s’explique par la dissolution du CEE au 1er octobre 2016 et le transfert de ses activités au Conservatoire national des arts et métiers (CNAM).
 
@@ -6334,7 +6140,6 @@ En 2017, les crédits de titre 2 du programme 155 intègrent les transferts suiv
 Le plafond d’emplois de la mission « Travail et emploi » pour 2017 est fixé à 9 523 ETPT, en baisse de 178 ETPT par rapport à la LFI 2016.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 203 -->
 
 Cette baisse résulte de plusieurs facteurs :
 
@@ -6376,7 +6181,6 @@ Les entrées prévues en 2017 (hors promotions vers la catégorie d’emplois su
 -60 réintégrations de droit.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6419,7 +6223,6 @@ La présente répartition est elle aussi indicative. Elle est établie, avant sc
 En 2017, les autorisations d’emplois de la mission « Travail et emploi » s’élèvent à 9 523 ETPT, correspondant à la moyenne annuelle de prise en charge des agents titulaires, des agents contractuels, des agents occasionnels ou saisonniers et des apprentis des cabinets ministériels, de l’administration centrale et des services déconcentrés.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 205 -->
 
 Ces agents contribuent à la conception et à la mise en œuvre des politiques du travail, de l’emploi et de la formation professionnelle qui visent à :
 
@@ -6461,7 +6264,6 @@ Le montant de la cotisation employeur à la caisse nationale d’allocations fam
 Le montant de la cotisation employeur au fonds national d’aide au logement (FNAL) est estimé à 1,4 M€ en 2017.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p206-t140 pages=206 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -6518,7 +6320,6 @@ La ligne « Autres » de l’item « Autres variations de dépenses de personnel
 Le coût global correspond au coût moyen constaté en RAP 2015 pour un agent du programme 155.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 207 -->
 
 ### MESURES GÉNÉRALES
 
@@ -6556,7 +6357,6 @@ La présente répartition est indicative et pourra faire l’objet d’une actua
 Le GVT solde retenu pour l’estimation de la masse salariale 2017 est de 3,5 M€. Il est composé : — d’un GVT positif de +7,6 M€ (effet de carrière), soit 1,77 %. — d’un GVT négatif de -4,1 M€ (effet du différentiel de coûts des entrées et des sorties à effectif constant).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p208-t150 pages=208 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -6595,7 +6395,6 @@ L’item « Autres » regroupe :
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 209 -->
 
 Les crédits d’action sociale – hors titre 2- se composent de cinq postes :
 
@@ -6621,7 +6420,6 @@ Si sa mise en œuvre a été engagée dès l’année 2013 par le GIP Modernisat
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -6667,7 +6465,6 @@ Ce projet porté par le programme 155 accompagne la mise en œuvre de la Déclar
 Les dépenses relatives aux subventions aux opérateurs sont explicitées dans le volet opérateurs.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 211 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -6703,7 +6500,6 @@ Les dépenses relatives aux subventions aux opérateurs sont explicitées dans l
 Suite à la mutualisation des directions support d’administrations centrales des secteurs travail, solidarité, jeunesse et sport, un transfert de crédits d’un montant de 24,98 M€ en AE et de 37,32 M€ en CP a été effectué à destination du programme 124 en gestion 2016. Ainsi l’évaluation des engagements non couverts par des paiements sur le programme 155 correspond : — aux engagements sur années antérieures non couverts par des paiements au 31 décembre 2015 d’un montant de 30 530 599 € ; — montant auquel s’ajoutent les AE ouvertes en 2016, soit 145 941 202 € auxquels on retranche 24 988 832 € qui ont été transférés sur le programme 124, soit 120 952 370 € ; — minoré des CP ouverts en 2015, soit 158 563 787 € auxquels on retranche 37 325 332 € qui ont été transférés sur le programme 124, soit 144 056 692 €. Le total se porte à 30 244 514 €. Ces dépenses concernent essentiellement les sommes relatives aux projets informatiques et aux loyers des directions d’outre-mer dont de nombreux baux engagés de manière pluriannuels ont été renouvelés en 2016.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6740,7 +6536,6 @@ ACTION N° 08 1,7 %
 Cette action regroupe les dépenses de fonctionnement des services de l’administration du travail et de l’emploi, en administration centrale et en services déconcentrés. Les dépenses de fonctionnement rassemblent notamment : — le fonctionnement courant ; — les dépenses de modernisation ; — les frais de justice et de réparations civiles ; — la subvention à Expertise France.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 213 -->
 
 <!-- tableau id=p213-t156 pages=213 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6775,7 +6570,6 @@ Ces crédits correspondent aux frais de justice (exécution des décisions de ju
 Une subvention d’un montant de 270 791 € en autorisations d’engagement et en crédits de paiement est prévue en 2017 pour financer l’opérateur Expertise France. Cet opérateur de coopération technique internationale a repris depuis le 1 er janvier 2015 les activités des acteurs français de l’expertise technique internationale.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 09 3,5 %
 
@@ -6820,7 +6614,6 @@ des SI des ministères sociaux.
 Il est à noter que les crédits informatiques des DIRECCTE sont transférés au 1 er janvier 2017 vers le programme 333 « Moyens mutualisés des administrations déconcentrées » pour un montant de 4 460 513 € en AE et 4 201 192 € en CP, qui ne sont donc pas intégrés dans la budgétisation du programme 155.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 215 -->
 
 ACTION N° 10 1,6 %
 
@@ -6864,7 +6657,6 @@ Dépenses liées aux loyers : 7 434 777 € en AE et 22 143 910 € en CP Pour 2
 Dépenses d’exploitation et d’entretien du patrimoine immobilier : 3 691 928 € en AE et 2 938 35 € en CP (hors charges locatives) Sont inscrites sur cette action l’ensemble des dépenses d’exploitation et d’entretien de l’administration centrale et des directions d’Outre-mer.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p216-t114 pages=216 -->
 | Dépenses d’exploitation et d’entretien immobilier | AE en € | CP en € |
@@ -6914,7 +6706,6 @@ Ces dépenses qui se rapportent à la conception et à la réalisation de campag
 Ces dépenses représentent environ 12 % de la dépense.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 217 -->
 
 ACTION N° 12 1,3 %
 
@@ -6957,7 +6748,6 @@ Afin d’éclairer le débat économique et social et d’apporter un appui à l
 Les crédits d’études et de statistiques sont en progression de 800 000 € par rapport à la LFI 2016 afin d’améliorer les moyens d’évaluation des politiques publiques .
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Subventions pour charges de service public
 
@@ -7009,7 +6799,6 @@ L’action sociale : la justification des crédits d’action sociale est décri
 La formation : les crédits couvrent l’offre de formation statutaire et continue qui n’est pas dispensée par l’INTEFP aux agents du ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social. Il s’agit donc des actions inscrites au plan de formation des agents de l’administration centrale et aux plans régionaux de formation des services déconcentrés.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 219 -->
 
 Il est à noter que les crédits de formation transverse des DIRECCTE sont transférés au 1 er janvier 2017 vers le programme 333 « Moyens mutualisés des administrations déconcentrées » pour un montant de 760 067 € en AE eten CP, qui ne sont donc pas intégrés dans la budgétisation du programme 155.
 
@@ -7046,7 +6835,6 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 Constitués d’une partie des effectifs de la DGEFP et d’une partie des effectifs des services déconcentrés, les effectifs de l’action n°15 contribuent aux politiques publiques visant à prévenir et à prévoir l’impact des restructurations économiques. Leur nombre est estimé à 12,1 % du plafond d’emplois autorisé pour 2017, soit 1 151 ETPT annuels.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 16 46,4 %
 
@@ -7088,7 +6876,6 @@ ACTION N° 18 16,4 %
 Constitués des agents chargés des fonctions d’état-major et de soutien des cabinets ministériels, des agents des directions supports du secrétariat général des ministères chargés des affaires sociales et des agents de l’administration centrale et des services déconcentrés exerçant des fonctions analogues, les effectifs de l’action n°18 sont estimés à 19,4 % du plafond d’emplois autorisé pour 2017, soit 1 850 ETPT annuels.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 221 -->
 
 ## OPÉRATEURS
 
@@ -7122,7 +6909,6 @@ L’évolution entre 2016 et 2017 des crédits alloués aux opérateurs de l’�
 (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p222-t162 pages=222 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
@@ -7156,7 +6942,6 @@ Rappel du schéma d’emplois 2017 en ETP 0
 L’abattement technique et la mesure de périmètre mentionnés dans le tableau ci-dessus sont consécutifs au transfert des activités du CEE au CNAM à compter du 1er octobre 2016.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 223 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7199,7 +6984,6 @@ Dans un contexte marqué par d’importantes réformes législative (loi n° 201
 - Optimiser la gestion des moyens de l’établissement, notamment sur le plan immobilier, dans une démarche de modernisation du cadre financier et comptable de l’opérateur.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p224-t172 pages=224 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -7246,7 +7030,6 @@ Dans un contexte marqué par d’importantes réformes législative (loi n° 201
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 225 -->
 
 <!-- tableau id=p225-t130 pages=225 -->
 - **Titre** : Autorisations budgétaires (en milliers d’euros)
@@ -7297,7 +7080,6 @@ Le budget 2016 est équilibré par prélèvement sur le fonds de roulement desti
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p226-t148 pages=226 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

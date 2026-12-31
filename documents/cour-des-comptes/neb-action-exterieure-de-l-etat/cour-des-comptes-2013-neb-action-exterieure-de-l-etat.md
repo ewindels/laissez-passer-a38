@@ -82,7 +82,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -117,7 +116,6 @@ L’absence d’aléas majeurs, tant sur les contributions internationales que s
 Les dépenses d’intervention constituent toujours un poste dynamique et instable de dépenses, quoique difficilement maîtrisable. Elles représentent cette année près de 40 % en CP de l’exécution de la mission (contre 35 % en 2012). Si l’exercice 2013, comme en 2012, a bénéficié d’une nouvelle marge de manœuvre liée à la baisse des barèmes des contributions versées à l’ONU, les dépenses pour les opérations de maintien de la paix (OMP) sont en hausse : elles ont doublé par rapport à 2012, passant de 240 M€ à 526 M€, du fait de reports d’appel à contribution. L’évolution de ce poste de dépenses demeure instable, malgré la réduction de l’envergure de l’ensemble des opérations, avec notamment l’appel à contribution pour l’OMP MINUSMA pour le Mali qui a été lancé en janvier 2014.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 5 -->
 
 Bien que la gestion et l’exécution 2013 n’aient pas posé de problèmes particuliers, la croissance et l’absence de capacité de maîtrise des loyers budgétaires et privatifs présentent un risque certain sur le long terme. Par ailleurs, 4,6 M€ de crédits supplémentaires ont été consacrés au renforcement de la sécurité en raison de la dégradation des conditions de sécurité dans certains pays.
 
@@ -134,7 +132,6 @@ Le poids des opérateurs dans la mission est important mais sans croissance part
 Le ministère indique que désormais les opérateurs sont soumis aux principes de réduction des dépenses de fonctionnement. La Cour ne peut cependant pas vérifier l’application de la norme de dépenses, compte tenu de l’évolution des périmètres depuis 2011. 1 Pour mémoire : le plafond d’emplois du ministère des affaires étrangères est établi en suivant le périmètre ministériel (14 798 ETPT en 2013 avec une exécution à 14 306 ETPT). La négociation sur le triennum 2013-2015 s’effectue sur ce périmètre : elle prévoyait une réduction de 184 ETP pour l’année 2013.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Si le poids des opérateurs est important, leur participation à la stratégie de performance de la mission est des plus aléatoires. Bien que faisant l’objet de plusieurs indicateurs inscrit au PAP, cette participation relèverait davantage du suivi effectif des contrats d’objectifs, lequel est encore trop peu développé.
 
@@ -153,14 +150,12 @@ La Cour note que la mise en œuvre du contrôle interne budgétaire, en applicat
 [^2]: 2 A titre d’exemple, la Cour a noté la bonne gestion, dans un souci d’économie, du sommet France-Afrique qui s’est tenu dans un format réduit et dans le cadre des locaux existants. L’enveloppe prévue en LFI d’un montant de 7 M€ a été respectée.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 7 -->
 
 La Cour formule une recommandation au titre de l’exercice 2013:
 
 Recommandation n° 1 : Systématiser l’utilisation du tableau de bord établissant un état récapitulatif des dépenses de loyers privatifs et leur évolution prévisionnelle. Ce tableau devrait être actualisé et adressé aux membres de la commission interministérielle pour les opérations immobilières à l’étranger (CIME), préalablement à chacune de ses réunions.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -187,7 +182,6 @@ La Cour note que l’examen de l’exécution des crédits par action ne permet 
 [^3]: 3 Le programme 105 - Action de la France en Europe et dans le monde, Action de la France en Europe et dans le monde ; le programme 185 - Diplomatie culturelle et d’influence : Diplomatie culturelle et d’influence ; le programme 151 - Français à l’étranger et affaires consulaires Français à l’étranger et affaires consulaires. 4 Garantir la sécurité des Français et la sécurité internationale, en 2012 5 Assurer le rayonnement de la France et, plus particulièrement, par le biais de la nouvelle agence de coopération culturelle, en 2012.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 9 -->
 
 ##### 2. Architecture budgétaire et modifications de périmètres intervenues en 2013
 
@@ -204,7 +198,6 @@ En 2012, le programme 332 Présidence française du G8 et du G20 a été clos. L
 La mission représente 2,963 Md€ en AE et 2,972 Md€ en CP, soit 0,7 % du budget de l’Etat. Par rapport à 2012, à périmètre constant, les crédits de la mission connaissent une hausse de 2 % en AE et de 1,6 % en CP. Elle s’explique essentiellement par la priorité donnée aux crédits du titre 3 du programme 105, pour couvrir la hausse des dépenses locatives, l’augmentation des crédits de sécurisation, les frais de déménagement et les frais de bouche des gendarmes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Tableau n° 1 : Masses budgétaires de la mission Action extérieure de
 
@@ -236,7 +229,6 @@ Le BOP MAEDI sur ce programme a bénéficié en 2013 de financements sur fonds d
 [^6]: 6 Pour mémoire, le MAE, comme le ministère de la défense, bénéficie d’une double dérogation portant, d’une part, sur l’attribution de 100 % du produit total des cessions immobilières et, d’autre part, de la capacité à utiliser des crédits du CAS, sous plafond de 10 M€, pour des opérations d’entretien lourd à l’étranger.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 11 -->
 
 <!-- tableau id=p011-t197 pages=11 -->
 - **Titre** : Tableau n° 2 :  Exécution du BOP CAS 723.02 (M€)
@@ -263,7 +255,6 @@ Sur la base de droits de tirage, la mise à disposition des crédits sur le BOP 
 - Comme les années précédentes, le pilotage du titre 2 reste contraint, notamment du fait de la diversité des catégories de personnel, relevant elles-mêmes de différents programmes, et dont les ajustements nécessitent des interventions centralisées, par décret de virement ; la Cour a d’ailleurs noté que le CBCM ne vise plus par programme mais sur la base de la totalité des emplois et des crédits.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - le pilotage de la gestion reste marqué par la rigidité des dépenses et les mouvements budgétaires affectant les programmes en cours de gestion ;
 
@@ -286,7 +277,6 @@ La réduction des dépenses de la mission entre 2012 et 2013 provient essentiell
 [^7]: 7 Cf. tableau général de l’exécution 2013 en annexe.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 13 -->
 
 <!-- tableau id=p013-t197 pages=13 -->
 - **Titre** : Tableau n° 3 : Comparaison 2012-2013 (en M€)
@@ -317,7 +307,6 @@ Exécution du programme 151 : les bourses scolairesreprésentant 75 % de ses cr�
 [^8]: 8 Elle est reportée en 2014.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’économie générale sur le programme 151 a été marquée en 2013 par la mise en place de la réforme du système des bourses scolaires faisant suite à la suppression de la PEC en 2012. Si les dépenses sur l’action 2 entraînaient traditionnellement une demande de dégel de crédits en fin d’exercice budgétaire, cela n’a pas été le cas en 2013. Quant aux dépenses sur l’action 1, elles ont également été contenues et n’ont pas justifié de mesure de dégel.
 
@@ -342,7 +331,6 @@ En LFI 2013, les crédits de la mission AEE s’élevaient en AE à 2,963 Md€ 
 -les annulations sur « crédits frais » prévu par la LFR d’un montant total de 18,45 M€ en AE et 17,30 M€ en CP (uniquement en HT2), dont :
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 15 -->
 
 - 2,8 M€ d’AE et 1,65 M€ de CP annulés sur le programme 105 ;
 
@@ -367,7 +355,6 @@ a)  Pour le programme 105
 [^9]: 9 Correspondant au solde entre, d’une part, l’annulation de crédits en raison d’une sous-consommation sur certains postes à hauteur de 0,28M€, dont 0,23 M€ de sous-consommation sur l’action sociale pour les Français résidant hors de France, et d’autre part, l’ouverture de 33 750€ de crédits au titre de la réserve parlementaire 10 Correspondant notamment à une annulation en raison d’une sous-consommation des crédits ouverts et un ajustement des crédits pour les bourses de mobilité des étudiants étrangers à hauteur de 15,53 M€, tenant compte du reliquat de trésorerie de Campus France.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - Les variations de mandats des OMP. Le travail mené, en 2013, par le secrétariat général des Nations-Unies a permis de baisser certaines contributions en raison de la réduction du mandat et de l’envergure de certaines opérations11. Selon le ministère : « ces baisses ont permis d’absorber la création d’une OMP au Mali (MINUSMA) à compter du 1er juillet 2013 dont la contribution annuelle est estimée à 40,7 M€ ». L’analyse des dépenses d’intervention par la Cour fait apparaître pour l’exercice 2013 des conclusions moins optimistes (voir infra) ;
 
@@ -386,7 +373,6 @@ Près de 60 % des crédits du programme sont affectés aux opérateurs sous form
 [^11]: 11 Notamment : MONUSCO ( RDC - 27,2 M€), MINUAD (Darfour -25,8 M€), AMISOM (Somalie - 17,8 M€), MINUSTAH (Haïti -13 M€), MINUSS (Sud Soudan -8,5 M€), FINUL (Liban -7,4 M€).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 17 -->
 
 Force est de constater cependant, qu’au delà de l’organisation d’une procédure visant à faire remonter les besoins des postes et valider à plusieurs niveaux l’allocation des enveloppes, les hypothèses structurantes pour la programmation, malgré la présentation et la répartition du programme en actions (coopération culturelle et promotion du français, attractivité et recherche, enjeux globaux) ont une traduction budgétaire limitée12. La rédaction d’un document de stratégie pour la diplomatie culturelle, achevée en juillet 2013, devrait toutefois permettre, pour l’exercice 2014, d’avoir une meilleure visibilité.
 
@@ -399,7 +385,6 @@ Selon le ministère, la budgétisation en titre 2 (comprenant également le prog
 [^12]: 12 Le ministère a toujours rappelé que les 40 % restants prennent en compte les besoins exprimés par les SCAC au travers des programmations stratégiques mais également en fonction des taux d’autofinancement et de financements externes levés dont ils bénéficient. 13 Selon le CBCM, ce BOP n’est ni conforme à l’esprit de la LOLF ni en cohérence avec le décret relatif à la gestion budgétaire et comptable publique. 14 Pour permettre notamment une meilleure fongibilité de la masse salariale en fonction des besoins et surtout offrant un cadre de gestion simplifiée au niveau des postes diplomatiques
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 2 - Qualité et sincérité de la programmation
 
@@ -420,7 +405,6 @@ Seul le programme 105 fait l’objet d’une budgétisation différenciée en AE
 La gestion des crédits a connu des mouvements budgétaires d’une grande ampleur, dont les principaux :
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 19 -->
 
 -Des reports de crédits pour un montant de 223 M€ en AE et 185 M€15 en CP (dont 221 M€ en AE et 191 M€ en CP, sur le seul programme 105) ;
 
@@ -443,7 +427,6 @@ Elle a été marquée par :
 - Les évolutions relatives aux contributions internationales et les OMP qui constituent le premier poste de dépense du programme (l’action 4 représente, en LFI 2013, 846 M€ sur les 1278 M€ ouverts au total en HT2.). L’année 2013 a laissé un reliquat de crédits importants, en partie annulé par la LFR, selon le ministère. Mais 21,66 M€ ont fait l’objet d’une demande de report sur 2014 avec l’accord de la direction du budget pour cette ligne ; 15 Ces reports étaient destinés à couvrir les dépenses de contributions internationales de 2012 dont l’appel a été tardif, sans impact sur l’exercice 2013. 16 Selon la répartition suivante : - Programme 105 : 93,003 M€ en AE et 92,39 M€ en CP - Programme 151 : 11,26 M€ en AE et 11,27 M€ en CP - Programme 185 : 33,46 M€ en AE=CP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - La dégradation du contexte sécuritaire, qui a contraint, depuis quelques années, le MAEDI à renforcer les moyens consacrés à la sécurité des emprises et des personnes. L’attentat ayant visé l’ambassade à Tripoli le 23 avril a conduit à adopter des mesures destinées à sécuriser les implantations diplomatiques et consulaires, ainsi que les représentations françaises à l’étranger. Pour répondre à cet objectif, qui constitue désormais une priorité ministérielle, 4,6 M€ de crédits supplémentaires ont été consacrés au renforcement de la sécurité (travaux de sécurité passive dans les postes, achats de véhicules blindés, renforcement du gardiennage, acquisition de matériel, dépenses d’entretien et de maintenance dans les postes les plus exposés) ;
 
@@ -460,7 +443,6 @@ Sont à relever :
 - L’entrée en vigueur de la réforme de l’aide à la scolarité pour les élèves français du réseau scolaire de l’AEFE : l’aide à la scolarité des élèves français dans le réseau AEFE constitue le poste de dépense principal (76% des crédits ouverts au programme). La réforme a permis de réduire les risques de dépassement à travers la mise en place d’une enveloppe fermée ;
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 21 -->
 
 - L’annulation des élections des conseillers AFE, pour lesquelles un montant de 2,04 M€ avait été programmé ;
 
@@ -485,7 +467,6 @@ Il s’agit des dépenses de sécurisation et les dépenses locatives :
 [^17]: 17 La Cour, dans son évaluation du réseau culturel à l’étranger, avait souligné les insuffisances de cette expérimentation. 18 Les dépenses imprévues sur le programme 185 restent faibles (241 500 € pour le pavillon français de l’Exposition Universelle de Milan en 2015 ; 150 000 € à l’Office franco-allemand de la jeunesse. 19 1,93 M€ ont été attribués pour couvrir des travaux de sécurité passive à l’étranger ; 1,40 M€ ont été mis en place pour l’achat de véhicules blindés supplémentaires ; 0,60 M€ ont été attribués pour l’acquisition du matériel de communication, l’équipement des points de regroupement, la constitution de stocks alimentaires et l’achat de kits médicaux pour les pays les plus sensibles ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - Le renforcement de la sécurité des ambassades dans les régions les plus exposées a également induit des dépenses supplémentaires dans l’ensemble des postes : frais de gardiennage, aménagement de logements pour l’installation des détachements de sécurité, augmentation des dépenses de fonctionnement… Les dépenses supplémentaires –couvertes par redéploiement - pour les postes sont estimées à plus de 2 M€. Concernant spécifiquement l’ambassade à Tripoli, sa destruction et sa relocalisation ont entraîné un surcoût estimé à 930.000 € (avec le relogement des agents à l’hôtel Radisson) ;
 
@@ -502,7 +483,6 @@ La réserve de précaution sur la mission AEE s’élevait au total à 107,37 M�
 0,37 M€ ont été alloués pour aider les postes les plus exposés dans leurs dépenses d’entretien et de maintenance ; 0,30 M€ ont été alloués pour renforcer le gardiennage des sites les plus exposés. 20 Note de la DGGN d’avril 2013 faisant référence au protocole d’accord du 8 octobre 1999. 21 En HT2, 6 % des crédits de la mission ont été taxés au titre de la réserve de précaution, soit 102 960 911 € en AE et en 103 512 071 € en CP. Le taux pour le T2 est resté à 0,5 % (4 411 508 € en AE égal CP).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 23 -->
 
 appliqué de façon différenciée au sein des programmes en fonction des priorités de dépenses.
 
@@ -521,7 +501,6 @@ A deux reprises certaines dépenses ont fait l’objet d’un gel supplémentair
 [^22]: 22 L’activité « Service central d’état civil » au titre des frais d’affranchissement incompressibles qui a été taxée à 2,31 % ; l’activité « Caisse des Français de l’Etranger » a été taxée à 0,17%. En effet, elle avait déjà été revue à la baisse dans le cadre d’un amendement gouvernemental à hauteur de 250 000 €. 23 Deux programmes de la mission ont été impactés par le premier surgel, le 105 à hauteur de 11 000 000 € en AE = CP et le 151 à 2 300 000 € également en AE = CP. Lors du second surgel, les crédits de reports des trois programmes de la mission ont
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -544,7 +523,6 @@ Le principal écart provient de la catégorie G4 (militaires) pour laquelle, un 
 [^24]: 24 La correspondance entre leschéma d’emploi décliné en ETP et le plafond d’emplois fixé en ETPT, justifiés par des calendriers d’exécution différents, ne peut cependant être facilement vérifiée.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 25 -->
 
 #### 2 - La masse salariale
 
@@ -567,7 +545,6 @@ Bien qu’il n’y ait pas eu de dérapage aussi important qu’en 2012, la Cour
 [^25]: 25 Bien que la budgétisation s’effectue sur le périmètre du ministère, auquel sont attachés la direction du budget et le CBCM du ministère, la présente analyse porte sur celui de la mission Action extérieure de l’Etat, et exclue de fait l’exécution du programme 209 relevant de la mission Aide publique au développement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t199 pages=26 -->
 - **Titre** : Tableau n° 4 :  Consommation T2 par programmes en 2012 et en 2013
@@ -604,7 +581,6 @@ La Cour constate une meilleure budgétisation en LFI avec une dépense cependant
 Le solde positif des dépenses CAS pensions s’explique par l’abaissement du taux de contribution employeur au CAS pensions des personnels civils pour le seul mois de décembre 2013 au taux de 44,28% et par la baisse des rémunérations principales des agents titulaires sur les programmes 185 et 209 (-1,8 M€) qui constituent l’essentiel de l’assiette du CAS pensions.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 27 -->
 
 ### B - Les autres dépenses de fonctionnement
 
@@ -632,7 +608,6 @@ La dotation en LFI 2013 de la mission connaît une légère progression qui s’
 [^26]: 26 Lors de différentes missions effectuées dans les postes diplomatiques, la Cour avait pu observer que cette démarche conduisait à rogner sur les contrats d’entretien et de maintenance, au détriment de la conservation du patrimoine immobilier.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Sur le programme 105, le maintien de dépenses prioritaires pour la sécurité comme les aléas liés à la hausse des loyers n’ont dégagé aucune économie, ces dépenses imprévues étant prises en charge par le redéploiement de crédits des contributions internationales et des OMP.
 
@@ -653,7 +628,6 @@ La croissance des dépenses d’intervention entre 2012 et 2013 s’explique par
 [^27]: 27 En 2012, les crédits de fonctionnement du programme 151 avaient fait l’objet d’une dotation exceptionnelle en raison de la préparation des élections.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 29 -->
 
 <!-- tableau id=p029-t197 pages=29 -->
 - **Titre** : Tableau n° 7 :  Exécution du titre 6 et évolution 2012/2013
@@ -685,7 +659,6 @@ A titre d’exemple, les crédits de bourse du programme 151 sont présentés au
 [^28]: 28 Pour mémoire, la direction du budget a défini trois catégories de dépenses, lesquelles ne sont pas toujours partagées par les ministères dépensiers : les dépenses de guichet dont le paiement intervient automatiquement dès lors que les bénéficiaires remplissent les critères d’éligibilité ; les dépenses discrétionnaires ; et les dotations réglementées ou peu modulables, dont les dépenses contractualisées relevant des engagements internationaux de la France.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 a) Une exécution à la hausse du programme 105
 
@@ -702,7 +675,6 @@ Il serait souhaitable de pouvoir disposer d’éléments d’information concern
 [^29]: 29 Certaines rubriques n’ont vraisemblablement pas été renseignées à l’identique ; certaines apparaissent en euros en 2012 et en devises en 2013 ou inversement. 30 40 % de la dotation initiale ; 34 % en 2012. 31 Le CBCM indique que le MAEE transfère par décret sortant au profit du MINDEF des crédits pour financer des stagiaires militaires venant en France (en 2013, DT 2013-894 de 8,235 M€). Il ne s’agirait donc pas de surbudgétisation, en revanche, la question de la pertinence de l’inscription de ces montants au budget du MAE doit être posée.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 31 -->
 
 Enfin, si la Cour observe une baisse des contributions internationales de 6 %,elle note cependant que celles concernant l’ONU (hors organismes satellitaires, dont l’UNESCO ou l’OMS…) sont en légère augmentation.
 
@@ -731,7 +703,6 @@ Selon le ministère, le programme 105 est composé essentiellement de dépenses 
 [^32]: 32 Lequel ne prendra effet, cependant, qu’en 2015. 33 Il faut décompter – 2,6 M€ au titre du financement de la desserte internationale de Strasbourg, imputée en 2013 sur une autre ligne budgétaire. 34 La notion de « dépenses rigides » utilisées par le ministère fait référence à des dépenses obligatoires et inéluctables, découlant d’engagements juridiques et ne pouvant faire l’objet d’une modulation en cours d’exécution.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t197 pages=32-33 -->
 - **Titre** : Tableau n° 9 :  Dépenses « rigides » d’intervention du programme 105
@@ -781,12 +752,10 @@ Selon le ministère, le programme 105 est composé essentiellement de dépenses 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 33 -->
 
 Source : MAEDI, retraité Cour b) Exécution, catégorisation et évolution des dépenses d’intervention
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 du programme 185
 
@@ -809,7 +778,6 @@ Jusqu’en 2012, les bourses étaient considérées comme des dépenses de guich
 [^35]: 35 Il s’agit des bourses d’études en France accordées à des étudiants étrangers (à ne pas confondre avec les bourses du programme 151 accordées aux élèves français).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 35 -->
 
 Tableau n° 11 :  Evolution et catégorisation des dépenses
 
@@ -843,7 +811,6 @@ La Cour observe une baisse de 10,5 % des dépenses d’intervention, essentielle
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t215 pages=36 -->
 - **Titre** : Tableau n° 13 : Catégorisation des dépenses du programme 151
@@ -874,7 +841,6 @@ Si l’entretien du propriétaire en France est aujourd’hui financé sur le BO
 [^36]: 36 Depuis 2010, les dépenses d’investissement immobilier ne sont plus financées sur des crédits budgétaires mais par les produits de cession des immeubles qui alimentent le compte d’affectation spéciale « Contribution aux dépenses immobilières » Programme 723 de la mission « Gestion du patrimoine immobilier de l’Etat ». 88,57 M€ ont été affectés en 2013 sur le BOP du MAE. 92,79 M€ en AE et 76 M€ en CP ont été consommés par le ministère pour 250 opérations.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 37 -->
 
 - Les dépenses de sécurité liées à l’obligation de remettre à niveau la sécurité des postes en mettant en place des moyens techniques modernes de surveillance et en effectuant des travaux lourds sur les structures des immeubles. Elles servent également au renouvellement du parc de véhicules blindés ;
 
@@ -901,7 +867,6 @@ Pour les dépenses informatiques : en dotation LFI 2013, des crédits 4,55 M€ 
 [^37]: 37 1,47 M€ ont été consacrés à la réalisation des projets « Portail Diplomatie » (1,12 M€) et SIRHIUS (0,35 M€) ; la modernisation des postes de travail (dont le déploiement de licences bureautiques) a coûté 2,55 M€ ; 2,90 M€ ont servi aux infrastructures et réseaux : 2,02 M€ pour la modernisation et la sécurisation du réseau mondial, et 0,88 M€ pour l’évolution du Data Center (optimisation du stockage et des performances).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Pour les dépenses de sécurité : les crédits au titre de la sécurité intègrent indifféremment les dépenses d’investissement et de fonctionnement. Ils étaient de 19,49 M€ en AE et CP. La dotation initiale 2013 a permis de programmer 13,48 M€ au titre de l’investissement pour la sécurité des postes. Les principaux postes concernés ont été: Kaboul (1,6 M€), Beyrouth (1,1 M€), Nouakchott (1 M€), Islamabad (0,7 M€), Téhéran (0,6 M€), Burkina Faso (0,8 M€), N’Djamena (0,4 M€), Bamako (0,6 M€) et Kampala (0,5 M€). Cette activité « investissement » ayant bénéficié du dégel de la réserve de précaution pour couvrir les dépenses urgentes et non prévues en cours de gestion, le montant de 13,48 M€ de dépenses a pu être porté à 16 M€.
 
@@ -916,7 +881,6 @@ Les dépenses de réhabilitation des services de visas : dans le PLF 2013, les c
 [^38]: 38 Les dépenses inéluctables découlent d’engagement pris en cours d’exercice.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 39 -->
 
 Le montant des AE affectées non engagées s’élève au total à 19,41 M€. Les restes à payer pour l’année 2014 s’élèvent à 7,01 M€ ; pour 2015 à 5,67 M€ et en 2016, à 5 M€.
 
@@ -946,7 +910,6 @@ La mission finance trois opérateurs de l’action extérieure de l’Etat pour 
 En LFI 2013, le montant total des crédits destinés aux opérateurs s’élèvent à 554 ,6 M€ (contre 520,913 M€ en 2012) pour le programme 185 et 110,3 M€ (contre 125,5 M€ en 2012) pour le programme 151. Ils représentent 22 % de la mission. Les subventions pour charge de service public concernant le seul programme 185 représentent un montant de 471 M€ (contre 468,09 M€ en 2012), dont l’AEFE, principal bénéficiaire, perçoit 89 % de ces subventions. Les SCSP représentent 74 % des crédits du programme 185.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’Agence pour l’enseignement français à l’étranger (AEFE), est l’opérateur pivot de l’enseignement français à l’étranger.
 
@@ -975,7 +938,6 @@ L’enveloppe de fonctionnement de Campus France a baissé de près de 5 %, entr
 [^39]: 39 Il bénéficie en outre d’une subvention du programme 150.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 41 -->
 
 #### 3 - Emplois des opérateurs et application du « un sur deux »
 
@@ -1001,7 +963,6 @@ Dans le cadre de la mise en place du nouvel établissement, Campus France a disp
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### 4 - La contribution des opérateurs à la stratégie de performance
 
@@ -1028,7 +989,6 @@ Les observations de la Cour faites en 2012 restent valables pour 2013. L’hét�
 En outre, les indicateurs des programmes 185 et 105 ne renvoient que partiellement à leurs objectifs, lesquels sont définis de façon générale et ambitieuse. La réalisation de ces objectifs dépend souvent de paramètres extérieurs à la seule action du ministère. De ce fait, la fixation de cibles reste un exercice de prévision aléatoire.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 43 -->
 
 #### 2 - Articulation entre budgétisation et performance
 
@@ -1063,7 +1023,6 @@ Les montants des restes à payer et des charges à payer restent faibles. Ils se
 - restes à payer d’un montant total de 158 M€ dans les restitutions CHORUS mais qui comprend 117 M€ du fait du PPP du site de la
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Courneuve, pris sur 30 ans (l’exécution 2014 n’en subit que partiellement l’impact) ; le PAP 2014 fait état d’un montant de 133 M€ dont 123 M€ au titre du loyer du bâtiment de la Courneuve ; et 0,34 M€ pour le programme 151 ;
 
@@ -1090,7 +1049,6 @@ Recommandation 1 :  Sortir d’une logique de guichet ou de rigidité pour les b
 La recommandation de la Cour des Comptes a été suivie d’effet : pour le programme 151, le nouveau dispositif de bourses est entré en vigueur en septembre 2013 pour les pays du rythme nord et en janvier 2014 dans les pays du rythme sud. En 2013, les crédits programmés pour cette activité, 103 M€, ont été consommés dans leur totalité sans faire l’objet de redéploiement complémentaire ni de demande de dégel de la réserve légale. Pour le programme 185, les bourses sont désormais inscrites dans la rubrique "dépenses discrétionnaires".
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 45 -->
 
 Recommandation 2 : Soumettre la participation aux conférences internationales des délégations des ministères à un protocole interministériel que chaque ministère s’engage à respecter, en contrepartie de l’avance de financement fait par le ministère des affaires étrangères ;
 
@@ -1103,7 +1061,6 @@ Recommandation 4 : Consolider la prévision et la gestion de la masse salariale 
 La recommandation n’a pas été mise en œuvre pour les raisons évoquées traditionnellement par le ministère : « le suivi de la masse salariale est assuré à partir de Chorus depuis que ce nouvel outil budgétaire a été mis en place au sein du ministère, soit au début de l’année 2011. Le recours à d’autres outils interministériels existants, tel que Poems, n’a pas abouti, le ministère ayant jusqu’à maintenant choisi de privilégier le renforcement des outils internes existants permettant de lier la gestion administrative de la carrière des agents et la gestion de la paie, mieux adaptés pour tenir compte de la diversité des profils des personnels. En outre, les outils existants, en particulier Poems, ne sont que partiellement compatibles avec les spécificités des personnels du ministère (ainsi, les dépenses HPSOP, ainsi que celles des catégories d’agents G4 et G5, soit 20 % de la masse salariale totale, ne peuvent être suivies par cet outil). La mise en place de « Sirhius » au sein du ministère, qui devrait aboutir courant 2015, devrait permettre de consolider le suivi conjoint gestion administrative/paie pour les agents des catégories G1, G2 et G3 et ainsi renforcer le suivi des dépenses de personnel ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### B - Récapitulatif des recommandations de la Cour
 

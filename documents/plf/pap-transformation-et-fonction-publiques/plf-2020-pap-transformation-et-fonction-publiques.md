@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -105,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action et transformation publiques
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action et transformation publiques Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -150,7 +147,6 @@ Seront ainsi assurées des opérations de restructuration immobilière, d’acqu
 Après une année 2018 consacrée aux nombreuses études préalables nécessaires et  à l’étude des dossiers des premiers candidats, l’année 2019 a permis de sélectionner l’intégralité des cités administratives lauréates (39), à l’issue d’un concours qui aura vu 52 cités présenter et défendre leur projet, et d’engager les premiers travaux structurants. Le projet de loi de finances pour 2020 prévoit de poursuivre cet effort en ouvrant les dernières autorisations d’engagement du programme ainsi que les crédits de paiement nécessaires à la couverture des engagements pris.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Action et transformation publiques Mission 9 -->
 
 ### LE PROGRAMME 349 « FONDS POUR LA TRANSFORMATION DE L’ACTION PUBLIQUE »
 
@@ -175,7 +171,6 @@ Il finance également l'animation de ces dispositifs d’innovation, et fournit 
 L’enjeu de cet outil innovant, en sa seconde année d’existence, sera de réussir le passage à l’échelle de cette dynamique nouvelle, notamment en assurant sa notoriété auprès des agents et managers publics, en accélérant la détection d’opportunités et le lancement de nouvelles startups d’État et en réussissant, pour les produits présentant le plus fort impact, leur généralisation et leur sécurisation opérationnelle au sein des administrations concernées. Afin de réussir cette seconde phase de son existence, ce fonds se voit doter de moyens complémentaires.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action et transformation publiques Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -222,7 +217,6 @@ L'ensemble des crédits du Fonds d'accomapgnement interministériel "Ressources 
 Enfin, le Fonds pour l'accélération du financement des startups d'État (FAST) vise à financer le développement de produits et services numériques innovants permettant de résoudre des problèmes de politique publique. A ce titre, il entre pleinement dans les priorités portées par le Grand plan d'investissement.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Action et transformation publiques Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -261,7 +255,6 @@ Enfin, le Fonds pour l'accélération du financement des startups d'État (FAST)
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action et transformation publiques Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -292,7 +285,6 @@ Enfin, le Fonds pour l'accélération du financement des startups d'État (FAST)
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Action et transformation publiques Mission 13 -->
 
 <!-- tableau id=p013-t126 pages=13 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -321,7 +313,6 @@ Enfin, le Fonds pour l'accélération du financement des startups d'État (FAST)
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action et transformation publiques Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -342,7 +333,6 @@ Enfin, le Fonds pour l'accélération du financement des startups d'État (FAST)
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 348 -->
 
 # Rénovation des cités administratives et autres sites domaniaux multi- occupants
 
@@ -360,7 +350,6 @@ Enfin, le Fonds pour l'accélération du financement des startups d'État (FAST)
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -387,7 +376,6 @@ Ce programme contribue ainsi à la réalisation du grand plan d'investissement (
 Il s'agit dès lors de financer des opérations de restructuration immobilière, des bâtiments nouveaux, que ce soit via des acquisitions ou des constructions, et des travaux lourds relevant du propriétaire, prioritairement quand ils contribuent à la rénovation énergétique et à combattre l’obsolescence de ces ensembles immobiliers. Il s'agit pour l'essentiel de dépenses d'investissement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION STRATÉGIQUE Programme n° 348 occupants 17 -->
 
 Pour ce faire, la direction de l'immobilier de l’État (DIE) a mis à disposition des préfectures de département, responsables de la gestion des cités administratives, son expertise pour faire face aux nombreux besoins identifiés pour ces cités administratives, en engageant une campagne volontariste de remise à niveau.
 
@@ -406,7 +394,6 @@ Les projets retenus sont relativement variés, avec dans tous les cas, une forte
 Autre exemple, la cité administrative d'Avignon constitue un cas de rénovation énergétique au cœur d'un centre-ville historique. Il s'agit en effet d'une ancienne caserne située dans le périmètre classé par les monuments historiques. Le budget global de l’opération est estimé à 14 M€ pour un gain de 2 900 000 kWhep/an (soit 4,8 € / kWhep économisé). Le projet envisage des travaux de rénovation énergétique des bâtiments existants (isolation, chauffage, ventilation…), la mise aux normes du site (sécurité incendie, obligations réglementaires) et des travaux de second-œuvre permettant la densification du site. Le projet prévoit également la cession d'un bien attenant à la cité. Les travaux doivent permettre la densification de la cité avec 139 postes de travail supplémentaires (soit 17% des postes actuels) grâce à la libération de 3 sites en locatif et de 3 bâtiments domaniaux, l’ensemble représentant une économie de 0,47 M€ de loyers et charges annuels. 3 340 m² SUB seront ainsi libérés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 La mise en œuvre du programme 348 a aussi été l'occasion de s'orienter vers des procédés innovants en matière énergétique. Ainsi, à Tarbes, le projet de rénovation intègre la pose de panneaux photovoltaïques biosourcés. L’opération, estimée à 4,8 M€ pour un gain de 880 000 kWhep/an (soit 5,5 € / kWhep économisé), comporte des travaux de rénovation énergétique des bâtiments existants (isolation, chauffage, ventilation…), la mise aux normes du site (sécurité incendie, obligations réglementaires) et des travaux de second-œuvre permettant la densification du site, ainsi que l’installation de panneaux photovoltaïques organiques. Il s'agit de panneaux sans silicium, issus d'une technologie nouvelle mais déjà testée sur plusieurs bâtiments tertiaires. Les travaux doivent également permettre la densification de la cité avec 77 postes de travail supplémentaires (soit 33% des postes actuels) grâce à la libération de deux sites en locatif et d’un bâtiment domanial (2 387 m² SUB seront libérés), l’ensemble représentant une économie de 0,11 M€ de loyers et charges annuels.
 
@@ -426,7 +413,6 @@ Au plan opérationnel, la mise en œuvre du projet de chaque cité sélectionné
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -461,7 +447,6 @@ La rénovation ou la reconstruction des 39 cités administratives lauréates per
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -500,7 +485,6 @@ Mode de calcul :  Cet indicateur permet de mesurer et de suivre l'objectif de r�
 Cet indicateur essentiel au regard des objectifs de la PIE traduit les efforts de mutualisation et de densification des services, dans une logique de rationalisation des implantations immobilières de bureaux de l’État et de ses opérateurs, ainsi que d’économies budgétaires. Il ne se prête pas à une mesure annuelle, mais à une estimation en début de programme (objectif retenu), actualisée en fonction de l’évolution des projets. L’objectif est de maintenir les gains prévisionnels estimés lors de l’élaboration des projets, car ceux-ci ont directement contribué à leur sélection.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 21 -->
 
 Le suivi de l’indicateur et du maintien des objectifs définis dans les dossiers présentés par les préfets de département sera assuré, au cours de la mise en œuvre des projets, dans le cadre du dispositif mis en place par la DIE avec les porteurs de projets (échange de documents de suivi type, conformément à la circulaire du 13 mai 2019 relative à la mise en œuvre opérationnelle du Programme 348 et au suivi de la performance des projets immobiliers de rénovation des cités administratives). Les résultats réels ne pourront être mesurés qu’après la mise en service effective des cités rénovées ou construites.
 
@@ -539,7 +523,6 @@ Précisions méthodologiques
 Source des données : Dossiers de labellisation des cités sélectionnées après expertise de la DIE et examen en CNIP pour la fixation de l'objectif / documents de suivi entre la DIE et les porteurs de projets pour l'actualisation de l'objectif.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Mode de calcul :
 
@@ -554,7 +537,6 @@ Celui-ci ne se prête pas à une mesure annuelle, mais davantage à une estimati
 La prévision de base actualisée pour 2019 est de tenir sous un coût moyen de 7,1 € / kWh énergie primaire économisé. Comme pour les indicateurs supra, le dispositif de suivi des projets par la DIE vise au maintien de cet objectif sur l'ensemble de la durée du programme : il doit donc être respecté au terme de la fin des travaux de la dernière des 39 cités lauréates.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -583,7 +565,6 @@ La prévision de base actualisée pour 2019 est de tenir sous un coût moyen de 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -610,7 +591,6 @@ La prévision de base actualisée pour 2019 est de tenir sous un coût moyen de 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 25 -->
 
 <!-- tableau id=p025-t226 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -625,7 +605,6 @@ La prévision de base actualisée pour 2019 est de tenir sous un coût moyen de 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -649,7 +628,6 @@ Le solde d’autorisations d'engagement, 80 M€ à ouvrir en loi de finances 20
 S'agissant des crédits de paiement à ouvrir, 168 M€ en LFI 2020, ils permettent essentiellement de couvrir les premiers engagements estimés dans les programmations établies dans le cadre d'échanges itératifs et réguliers entre la DIE et les porteurs de projets lauréats (diagnostics spécifiques, marchés d’assistance à maîtrise d’ouvrage, marchés de maîtrise d’œuvre, dépenses liées aux dialogues compétitifs et aux études de conception des marchés globaux de performance, etc.). Les dépenses liées à la phase d’exécution concrète des travaux seront initiées en 2020, et interviendront pour l’essentiel à compter de 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 27 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -685,14 +663,12 @@ Le montant des restes à payer au 31/12/2019 a été évalué par l'agrégation 
 En effet, la sélection du projet immobilier au stade « pré-programme » par la direction de l'immobilier de l’État après avis de la CNIP, permet de réserver les crédits correspondant au montant global de l’opération. La phase suivante du projet, « le programme », est validée par la direction de l'immobilier de l’État, notamment après vérification du maintien des engagements de performance initiaux. Ce n'est qu'après cette phase que les AE correspondant au montant total de l'opération (après déduction du montant de l’enveloppe d‘aléas prévue dans le projet, dont la gestion est mutualisée entre tous les projets afin de permettre une optimisation et une maîtrise des coûts des projets) font l'objet d'une affectation sur tranche fonctionnelle dans le cadre du processus budgétaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ainsi, les AE ouvertes en loi de finances 2019 devraient être affectées en quasi-totalité d’ici la fin 2019 (en fonction de la production, par les titulaires des marchés, des programmes). Pour autant, la mise en œuvre des projets ne pourra pas se traduire dès 2019 par une exécution significative des AE, puisque les engagements juridiques (signature des différents marchés d'exécution des projets) s’échelonneront au fur et à mesure des phases de marchés préparatoires, de conception et de réalisation des travaux (marchés d’assistance à maîtrise d’ouvrage, marchés de maîtrise d’œuvre et autres marchés d’études spécifiques tels que étude de structure, coordinateur sécurité chantier, etc.).
 
 La répartition entre CP sur AE antérieures à 2020 et CP sur AE nouvelles a été établie afin de respecter la structure de l'échéancier ci-dessus. Néanmoins, ce tableau ne prend donc pas en compte la totalité des paiements qui interviendront notamment sur les AE affectées mais non engagées en 2019. Par conséquent, la chronique de consommation des CP sera amenée à évoluer en fonction du déroulement des différents projets immobiliers.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -735,7 +711,6 @@ En CP, le montant a été déterminé à l'aide des échéanciers établis par l
 L’ensemble des crédits du programme 348 « Rénovation des cités administratives et autres sites domaniaux multi-occupants »  est labellisé au titre du Grand plan d'investissement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 12 46,3%
 
@@ -778,7 +753,6 @@ En CP, le montant a été déterminé à l'aide des échéanciers établis par l
 L’ensemble des crédits du programme 348 « Rénovation des cités administratives et autres sites domaniaux multi-occupants »  est labellisé au titre du Grand plan d'investissement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 31 -->
 
 ### ACTION n° 13 30,0%
 
@@ -821,7 +795,6 @@ En CP, le montant a été déterminé à l'aide des échéanciers établis par l
 L’ensemble des crédits du programme 348 « Rénovation des cités administratives et autres sites domaniaux multi-occupants »  est labellisé au titre du Grand plan d'investissement.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 349 -->
 
 # Fonds pour la transformation de l'action publique
 
@@ -839,7 +812,6 @@ L’ensemble des crédits du programme 348 « Rénovation des cités administra
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -862,7 +834,6 @@ La loi de finances pour 2019 a poursuivi la dynamique de transformation en ouvra
 Le projet de loi de finances pour 2020 prévoit de poursuivre cet effort en faveur de la transformation de l'action publique en ouvrant une nouvelle enveloppe de 200 M€ pour la sélection de nouveaux projets et 206 M€ en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Fonds pour la transformation de l'action publique PRÉSENTATION STRATÉGIQUE Programme n° 349 35 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -877,7 +848,6 @@ Le projet de loi de finances pour 2020 prévoit de poursuivre cet effort en fave
 ### INDICATEUR Retour sur investissement attendu des projets financés
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds pour la transformation de l'action publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -921,7 +891,6 @@ A compter de 2020, au regard de la notoriété croissante du Fonds et des enjeux
 En ce qui concerne le délai constaté entre la fin de l'appel à projets et la validation des projets lauréats par le comité de pilotage du Fonds, il s'est établi en moyenne à 55 jours en 2018 (68 jours pour le premier appel à projets et 41 pour le second). En 2019, le délai s'est établi à 69 jours pour la première session de l'appel à projets, clôturé en juin. La deuxième session est actuellement en cours, mais l'instruction des projets candidats est déjà bien entamée et un délai d'environ 70 jours peut également être escompté.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonds pour la transformation de l'action publique Programme n° 349 37 -->
 
 Au-delà du délai d'instruction des projets, on semble pour l'instant constater sur les appels à projets conduits en 2019 une nette réduction du délai de contractualisation, c'est-à-dire de la période écoulée entre la sélection des candidats et la finalisation du contrat permettant le lancement du projet. Cette évolution, attendue, témoigne d'une meilleure appropriation du Fonds par tous les acteurs concernés : porteurs de projets et secrétariat du FTAP.
 
@@ -956,7 +925,6 @@ La première session de l'appel à projets 2019 permet d'observer un taux à peu
 Cette prévision est maintenue pour 2020 et au-delà en cible.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fonds pour la transformation de l'action publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Retour sur investissement attendu des projets financés
 
@@ -993,7 +961,6 @@ Ces retours sur investissement sont très positifs et permettent d'atteindre, a 
 Les retours sur investissement varient de projet en projet et, tant que le porteur ne s'est pas définitivement engagé sur un niveau d'économies dans un contrat signé, il est difficile de prévoir avec précision le ratio qui sera atteint sur les prochaines années. Toutefois, la réalisation d'un ratio au moins égal à 1 faisant partie des critères de sélection du Fonds, cette valeur est retenue comme prévision et cible.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour la transformation de l'action publique Programme n° 349 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1018,7 +985,6 @@ Les retours sur investissement varient de projet en projet et, tant que le porte
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1041,7 +1007,6 @@ Les retours sur investissement varient de projet en projet et, tant que le porte
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour la transformation de l'action publique Programme n° 349 41 -->
 
 <!-- tableau id=p041-t226 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1061,7 +1026,6 @@ Les retours sur investissement varient de projet en projet et, tant que le porte
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1075,7 +1039,6 @@ Les retours sur investissement varient de projet en projet et, tant que le porte
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 43 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1109,7 +1072,6 @@ Les retours sur investissement varient de projet en projet et, tant que le porte
 Les prévisions de décaissement du programme 349 sont susceptibles de variations et devront être mises à jour à l'aune des contrats de transformation signés avec les lauréats et de leur exécution.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1149,7 +1111,6 @@ Les projets éligibles sont ensuite sélectionnés sur la base des cinq critère
 Chaque projet sélectionné donne lieu à la conclusion d'un contrat de transformation conclu entre le lauréat, d'une part, et la DB et la DITP, d'autre part. La conclusion de ces contrats s'avère un processus exigeant qui a notamment pour objet d'engager le porteur de projet sur des objectifs annuels d'économies, déclinés par nature de dépense (dépenses de personnel, autres dépenses de fonctionnement, dépenses d'investissement, etc.). Les financements octroyés par le FTAP font l'objet d'un échéancier pluriannuel, le plus souvent sur trois ans. Les crédits sont mis à la disposition des porteurs de projet et ajustés le cas échéant en fonction de l'avancement du projet et du respect des indicateurs de suivi et de résultat figurant au contrat, lesquels portent à la fois sur le montant d'écomies généré et sur des aspects plus qualitatifs tels que l'amélioration du service délivré aux usagers ou des conditions de travail des agents. La phase de contractualisation fait l'objet d'itérations approfondies entre le porteur du projet et le secrétariat du fonds : DB, DITP et, lorsque le projet comporte une dimension numérique, direction interministérielle du numérique et du système d'information et de communication de l'État (DINSIC).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 45 -->
 
 ### Projets lauréats
 
@@ -1183,7 +1144,6 @@ En 2020, les crédits prévus permettront de poursuivre cette dynamique de trans
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p046-t148 pages=46 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -1201,7 +1161,6 @@ Les dépenses du FTAP s'inscrivent totalement dans la logique du Grand plan d'in
 En 2020, 20 M€ de crédits de paiement seront réalloués du FTAP au bénéfice de l'initiative 26 "Stimuler la transformation des filières agricoles et agroalimentaires" dans le cadre des procédures de réallocation proposées par le Secrétariat général pour l'investissement (SGPI), chargé du suivi de la mise en oeuvre du Grand plan d'investissement.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 351 -->
 
 # Fonds d'accompagnement interministériel Ressources humaines
 
@@ -1219,7 +1178,6 @@ En 2020, 20 M€ de crédits de paiement seront réalloués du FTAP au bénéfic
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1242,7 +1200,6 @@ Un comité de sélection, présidé par le directeur général de l’administra
 ### INDICATEUR Efficience du fonds d'accompagnement interministériel « Ressources Humaines »
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Fonds d'accompagnement interministériel Ressources humaines OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 351 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1271,7 +1228,6 @@ La prévision 2020 repose sur une constatation des délais moyens de traitement 
 Le fonds va connaître une montée en puissance au regard à la fois du nombre de projets susceptibles d’être déposés mais également du nombre d’agents à accompagner dans le cadre de ces projets de réformes. Le fonds sera fortement mobilisé pour accompagner les projets de réforme dans le cadre de la réorganisation du réseau des services déconcentrés de l’État. En outre, des saisines se multiplient pour des projets de transformations d’établissements publics ou de directions d’administration centrale.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1296,7 +1252,6 @@ Le fonds va connaître une montée en puissance au regard à la fois du nombre d
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 Fonds d'accompagnement interministériel Ressources humaines PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 351 51 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1319,7 +1274,6 @@ Le fonds va connaître une montée en puissance au regard à la fois du nombre d
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p052-t226 pages=52 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1334,7 +1288,6 @@ Le fonds va connaître une montée en puissance au regard à la fois du nombre d
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Fonds d'accompagnement interministériel Ressources humaines JUSTIFICATION AU PREMIER EURO Programme n° 351 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1352,7 +1305,6 @@ Le fonds va connaître une montée en puissance au regard à la fois du nombre d
 Le fonds fonctionne sur la base des projets de transformation RH déposés par les ministères et leurs opérateurs. Les projets de transformation de services sélectionnés par le fonds sont notamment issus des plans de transformation ministériels. Il finance des dépenses de fonctionnement (études préalables, enquêtes, évaluation des compétences, formation…) et des dépenses de personnel (indemnités de départ volontaire, accompagnement indemnitaire des mobilités).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1388,7 +1340,6 @@ Le fonds fonctionne sur la base des projets de transformation RH déposés par l
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 Fonds d'accompagnement interministériel Ressources humaines JUSTIFICATION AU PREMIER EURO Programme n° 351 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1437,7 +1388,6 @@ Les dépenses de l’action Accompagnement interministériel « Ressources huma
 L'exécution au 30 juin 2019 est nulle car aucune dépense n'est directement effectuée sur le programme. La mise à disposition des crédits auprès des bénéficiaires des cofinancements intervient par décret de transfert au 4ème trimestre sur la base des dépenses constatées.
 
 <!-- p. 57 -->
-<!-- entete-page: PROGRAMME 352 -->
 
 # Fonds pour l'accélération du financement des start-up d'État
 
@@ -1455,7 +1405,6 @@ L'exécution au 30 juin 2019 est nulle car aucune dépense n'est directement eff
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1492,7 +1441,6 @@ L’enjeu de ce programme 352, dans sa seconde année d’existence, est de réu
 - en réussissant, pour les produits présentant le plus fort impact (pépite d’État), leur généralisation et leur sécurisation opérationnelle au sein des administrations concernées ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 Fonds pour l'accélération du financement des start-up d'État PRÉSENTATION STRATÉGIQUE Programme n° 352 59 -->
 
 - en développant des composants techniques mutualisés facilitant la création de nouvelles startups d’État ;
 
@@ -1521,7 +1469,6 @@ Cette perspective s’appuiera sur la capacité de la DINSIC à attirer en son s
 ### INDICATEUR Nombre d'intrapreneurs formés à la méthode Startup d'État
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1568,7 +1515,6 @@ Les administrations souhaitent mettre à profit l'approche Startup d'État dans 
 A cette fin, la hausse des ressources du programme 352 va permettre la montée en puissance de cette action, d'où une augmentation significative de cet indicateur en 2020.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 Fonds pour l'accélération du financement des start-up d'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 352 61 -->
 
 ### INDICATEUR Nombre de produits abandonnés par an
 
@@ -1627,7 +1573,6 @@ Les produits numériques développés selon l'approche Startup d'État prennent 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -1668,7 +1613,6 @@ Comptage manuel réalisé auprès de tous les anciens EIG (toutes promotions con
 Les 10 mois du programme EIG permettent d'identifier les profils les pertinents à recruter à plus long terme et les opportunités au sein des administrations, ce qui justifie le nombre de recrutements cible : celui-ci correspond à environ 40% de la promotion envisagée en 2020.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 Fonds pour l'accélération du financement des start-up d'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 352 63 -->
 
 A l'issue de chaque promotion, nous observons qu'un peu moins d'un tiers des entrepreneurs d'intérêt général sont recrutés à la suite de leur défi, pour des durées variables. En raison des contraintes et difficultés pour l'administration de pérenniser ce type de profils, il paraît réaliste d'estimer que le nombre de recrutements pour la promotion 2020 sera proportionnel aux précédentes.
 
@@ -1693,7 +1637,6 @@ Les administrations souhaitent mettre à profit l'approche Startup d'État dans 
 La hausse des ressources du programme 352 va permettre la montée en puissance de cette action, d'où une augmentation significative de cet indicateur en 2020.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1718,7 +1661,6 @@ La hausse des ressources du programme 352 va permettre la montée en puissance d
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour l'accélération du financement des start-up d'État Programme n° 352 65 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1741,7 +1683,6 @@ La hausse des ressources du programme 352 va permettre la montée en puissance d
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p066-t226 pages=66 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1754,7 +1695,6 @@ La hausse des ressources du programme 352 va permettre la montée en puissance d
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 Fonds pour l'accélération du financement des start-up d'État JUSTIFICATION AU PREMIER EURO Programme n° 352 67 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1780,7 +1720,6 @@ Le fonds pour l'accélération du financement des start-ups d'État (FAST)  a p
 Aucune évolution n'est opérée au sein du programme 352.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1820,7 +1759,6 @@ Le programme 352 présentait, au 31 décembre 2018, un montant de RAP de 818 058
 Dans le cadre du second compte-rendu de gestion 2019 du programme 352, le reste à payer prévisionnel au 31 décembre 2019 est estimé à  1 674 125 €. Ce montant correspond à l'écart entre les engagements attendus en 2019 sur crédits LFI (4 901 035 €) moins les paiements attendus sur crédits LFI (3 226 910 €). Une consommation intégrale des crédits sur fonds de concours est prévue en 2019.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 Fonds pour l'accélération du financement des start-up d'État JUSTIFICATION AU PREMIER EURO Programme n° 352 69 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1864,7 +1802,6 @@ Appui méthodologique et technique :  4,2 M€ en AE 6,2 M€ en CP
 Dans son rôle d'animation d'un réseau d'incubateurs ministériels, la DINSIC mobilise des coachs et des expertises pointues qui accompagnent les agents publics (intrapreneurs) dans la création de services numériques. Ce soutien permet de faire monter en puissance ces agents publics et favorise l’appropriation des méthodes agiles. Cet appui prend également la forme de développement de composants techniques et fonctionnels mutualisés sur des domaines largement partagés entre les startups d’État, afin de raccourcir le cycle de développement des nouvelles startups d’État.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Accélération des startups existantes et soutien à l’émergence de startups :  5 M€ en AE et CP
 

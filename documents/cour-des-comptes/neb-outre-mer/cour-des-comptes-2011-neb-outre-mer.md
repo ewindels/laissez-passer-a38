@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION OUTRE MER 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION OUTRE MER 3 -->
 
 # Mission
 
@@ -46,14 +44,12 @@ errata: []
 ## Programme 123 – Conditions de vie outre-mer
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION OUTRE MER 5 -->
 
 ## Sommaire
 
 Synthèse ................................................................................................ 7 Introduction .......................................................................................... 9 I  - LA PROGRAMMATION ET L’EXECUTION BUDGETAIRE . 10 A - APERCU GENERAL DE L’EXECUTION DES CREDITS DE LA MISSION EN 2011 ...................................................................... 10 B - LA PROGRAMMATION DES CREDITS .................................. 11 C - LES DEPENSES DE L’EXERCICE ............................................ 14 II  - LE PILOTAGE DES MOYENS ALLOUES A LA MISSION ... 16 A - LA GESTION BUDGETAIRE .................................................... 16 B - LA GESTION DES EMPLOIS .................................................... 18 C - GESTION BUDGETAIRE ET DEMARCHE DE PERFORMANCE ............................................................................... 20 III  - ANALYSES SPECIFIQUES DE QUATRE ASPECTS DE L’EXERCICE 2011 ............................................................................ 24 A - L’EXERCICE 2011 AU REGARD DES DOCUMENTS PLURIANNUELS .............................................................................. 24 B - LES DEPENSES FISCALES ET LEUR EVOLUTION EN 2011 ............................................................................................................ 25 C - LA GESTION DES CREDITS DU TITRE 6 : LES DEPENSES D’INTERVENTION........................................................................... 26 D - LES OPERATEURS RATTACHES A LA MISSION ................ 30 IV  - LES RECOMMANDATIONS DE LA COUR .......................... 30 V  - ANNEXE ....................................................................................... 2
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION OUTRE MER 7 -->
 
 # Synthèse
 
@@ -84,7 +80,6 @@ S’agissant des dépenses fiscales, des évaluations ont enfin été entreprise
 En 2011, la Cour avait formulé cinq recommandations. Elle réitère celles qui n’ont pas été suivies ou ne l’ont été que partiellement :
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 \1. Mettre en place au PAP un indicateur permettant de mesurer l’adaptation de l’offre de logements sociaux à la demande et un indicateur de mesure des actions sanitaires et sociales ;
 
@@ -101,7 +96,6 @@ Elle y ajoute les recommandations suivantes :
 \6. Poursuivre le travail engagé en 2010 pour fiabiliser la comptabilité des engagements, notamment dans le domaine du logement.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION OUTRE MER 9 -->
 
 # Introduction
 
@@ -130,7 +124,6 @@ La mission Outre-mer représente 12,7 % en AE et 11,9 % en CP de l’ensemble de
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t173 pages=10 -->
 |  | Exécution 2010 › AE CP | LFI 2011 › AE CP | PLF 2012 › AE CP |
@@ -172,7 +165,6 @@ La politique transversale de l’Etat outre-mer est portée par 89 programmes re
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION OUTRE MER 11 -->
 
 Mission Outre-mer 1 977,2 2 039,2 1 937,8 (a)LFI +solde des mouvements de toutes natures +fonds de concours et attributions de produits (b) Dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements Source : DéGéOM,  montants au 5 avril 2012
 
@@ -199,7 +191,6 @@ transfert des crédits d’autres missions affectés aux contrats de projets Eta
 pour la construction scolaire à Mayotte, sur l’action n°06, ont été ouverts sur le programme 122 Concours spécifiques et administration de la mission Relations avec les collectivités territoriales (5 M€). Bien que le périmètre du programme 123 manque encore de clarté et de stabilité, ces changements confortent progressivement la spécialisation du programme.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### 2 - Les hypothèses structurantes dans la programmation initiale
 
@@ -234,7 +225,6 @@ a) La soutenabilité budgétaire et la sincérité de la programmation
 La programmation budgétaire initiale (PBI) a été validée le 23 décembre 2010, sans réserve ni observation par le contrôleur budgétaire et comptable ministériel (CBCM).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION OUTRE MER 13 -->
 
 Des crédits de la mission ont été annulés par le décret d’avance de novembre 2011 : 376 859 € (en AE=CP) sur le programme 138-Emploi outre-mer. Cette annulation n’a pas entraîné de report ou de décalage de dépense de 2011 sur 2012.
 
@@ -253,7 +243,6 @@ Les dépenses payées en 2011 ont atteint 1 054 M€. Les crédits ont été dis
 Le montant des dépenses (1 054 M€) est inférieur à celui des remboursements d’exonérations demandés par les organismes de sécurité sociale (1 077 M€), car la direction du budget a refusé de verser au RSI le montant qu’il réclame faute d’éléments justificatifs probants. Au
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 31 décembre 2011, la dette de l’Etat vis-à-vis de ces organismes serait de 48,2 M€ selon leurs déclarations. Il convient de poursuivre l’amélioration des outils de prévisions des organismes de sécurité sociale afin de réduire davantage les incertitudes liées à ces dispositifs.
 
@@ -286,7 +275,6 @@ Sur le programme 138 Emploi outre-mer, fin 2011, restent non consommés 39,55 M�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION OUTRE MER 15 -->
 
 Source: DEPAFI au 6 février 2012
 
@@ -316,7 +304,6 @@ La baisse des dépenses sur le programme 123, entre 2010 et 2011, porte sur les 
 L’augmentation des dépenses sur le programme 138 entre 2010 et 2011 est particulièrement nette pout celles de titre 5 : elle résulte des investissements importants réalisés en 2011 pour mettre en œuvre le plan SMA 6000, après une hausse déjà significative en 2010.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ## II - LE PILOTAGE DES MOYENS ALLOUES A
 
@@ -343,7 +330,6 @@ Il n’y a pas eu d’anticipations de dépenses en 2011. En revanche, plusieurs
 Le 8 décembre 2011, 8 M€ d’AE et 0,6 M€ de CP ont été dégelés sur le programme 138 Emploi outre-mer afin de permettre des versements complémentaires en toute fin d’exercice à l’ACOSS et à la caisse centrale de la mutualité sociale agricole (CCMSA) au titre de la compensation des exonérations de charges de l’année 2011.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION OUTRE MER 17 -->
 
 Par ailleurs, le 8 décembre 2011 également, 7 M€ d’AE et 12,9 M€ de CP ont été dégelés sur le programme 138 puis virés, le 12 décembre, sur le programme 123 pour abonder la dotation exceptionnelle pour la Polynésie française.
 
@@ -366,7 +352,6 @@ b) Sur le programme 138 Emploi outre-mer:
 Des redéploiements au sein de l’action n°1 « soutien aux entreprises » ont été réalisés. Compte tenu des besoins exprimés par les organismes de sécurité sociale au titre des compensations des exonérations de charges patronales, les marges dégagées sur les crédits prévus pour l’aide au fret et l’aide à la rénovation hôtelière ont contribué pour partie aux versements complémentaires précités effectués en toute fin d’exercice 2011 à l’ACOSS et à la CCMSA.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 4 - Les difficultés liées à l’usage de nouveaux outils de gestion
 
@@ -395,7 +380,6 @@ Le doublement des effectifs du service militaire adapté (passage en trois ans d
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION OUTRE MER 19 -->
 
 Source : MIOMCTI
 
@@ -419,7 +403,6 @@ Les emplois hors plafond prévus en 2011, considérés comme temporaires dans l�
 Les personnels employés par LADOM sont rémunérés par elle, le ministère ne mettant pas de personnels à disposition de l’opérateur. Le plafond d’emplois de LADOM a été réduit de 2 ETPT par an, passant de 126 en 2009 à 124 en 2010 (deux agents partis en retraite n’ont pas été remplacés) et de 124 à 122 en 2011. Il s’élèvera à 150 en 2012 après consolidation des 30 ETP précédemment hors plafond.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### C - GESTION BUDGETAIRE ET DEMARCHE DE
 
@@ -452,7 +435,6 @@ Le dispositif de performance du programme 123 a connu trois évolutions :
 - l’indicateur 3.1 a été remanié. Il n’est plus corrigé de l’évolution du coût du pétrole et porte sur « le coût moyen du transport des dispositifs de continuité territoriale ».
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION OUTRE MER 21 -->
 
 c) Analyse de la pertinence des indicateurs au regard des actions
 
@@ -465,7 +447,6 @@ La grande hétérogénéité des actions pourrait s’accommoder d’un nombre p
 La Cour constate donc qu’un objectif, parmi les trois de la mission, demeure orphelin d’un indicateur de résultats. Elle ne peut donc que réitérer sa recommandation à ce sujet.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 2 - L’analyse globale des résultats
 
@@ -492,7 +473,6 @@ Concernant le sous-indicateur 1 de l’indicateur 138-1.1., il est négatif depu
 Concernant le sous-indicateur 2 de l’indicateur 138-1.1, une amélioration est également constatée, l’évolution étant positive de 2,7 points en 2010 et 4 en 2011. En 2010, l’emploi salarié aidé avait diminué
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION OUTRE MER 23 -->
 
 (-2,48 %) mais moins vite que dans les domaines similaire en métropole (-5,2 %). En 2011, l’emploi salarié dans ces secteurs est en augmentation en outre-mer (+0,7 %), mais continue de diminuer dans les secteurs équivalents en métropole (-3,2 %).
 
@@ -507,7 +487,6 @@ Les indicateurs de performance évoluent plutôt de façon négative par rapport
 Les résultats de 2010 ont, selon le ministère, été pris en considération dans la fixation des prévisions actualisées inscrites au PAP 2012. Pour la plupart des indicateurs, la prévision actualisée s’appuie sur le croisement des résultats de l’année précédente, des premières réalisations de l’année et des projections initiales.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ## III - ANALYSES SPECIFIQUES DE QUATRE
 
@@ -546,7 +525,6 @@ Les résultats de 2010 ont, selon le ministère, été pris en considération da
 Les écarts non négligeables par rapport à la programmation pluriannuelle s’expliquent tant par les décisions du CIOM que par le plan de relance.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION OUTRE MER 25 -->
 
 #### 2 - L’exécution au regard du triennal 2011-2013
 
@@ -569,7 +547,6 @@ En 2011, une dépense fiscale a été créée et une autre supprimée :
 - L’article 10 de la loi n°2011-1977 du 28 décembre 2011 de finances pour 2012 a supprimé le dispositif prévu à l’article 217 bis du code général des impôts qui octroyait aux entreprises ultra-marines soumises à l’impôt sur les sociétés un abattement d’impôt correspondant à un tiers de leur bénéfice.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 b) La poursuite de la croissance des dépenses
 
@@ -602,7 +579,6 @@ La mission Outre-mer est essentiellement composée de crédits d’intervention,
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION OUTRE MER 27 -->
 
 Source : DEPAFI au 5 avril 2012
 
@@ -623,7 +599,6 @@ certaines dotations aux collectivités territoriales (programme 123) qui sont r�
 Polynésie française, composée de la DGA (dotation globale d’autonomie), la DTIC (dotation territoriale aux investissements), et le 3ème instrument contractualisé d’un montant de 147,3 M€ en 2011 (programme 123) est également une dépense rigide.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 − Encadrées par une délégation de service public, les aides à la
 
@@ -671,7 +646,6 @@ Fonds exceptionnel d’investissement (6,4 M€ en 2011 - programme 123).
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION OUTRE MER 29 -->
 
 Source : ministère de l’intérieur
 
@@ -688,7 +662,6 @@ Pour les dépenses « de guichet », la marge de manœuvre budgétaire du respon
 Cependant la contrainte politique est particulièrement lourde dans le champ des interventions ultra-marines.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### D - LES OPERATEURS RATTACHES A LA
 
@@ -715,14 +688,12 @@ Les principales recommandations de la Cour sur l’exécution budgétaire 2011 s
 \4. Engager les démarches auprès de chaque responsable de programme impliqué dans l’outre-mer (89 programmes) et auprès de l’AIFE afin de disposer, via le système d’information Chorus, d’une vision transversale sur les dépenses de l’Etat outre-mer.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION OUTRE MER 31 -->
 
 \5. Tirer les enseignements des évolutions négatives en 2011 des indicateurs de performance.
 
 \6. Poursuivre le travail engagé en 2010 pour fiabiliser la comptabilité des engagements, notamment dans le domaine du logement.
 
 <!-- p. 32 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## V - ANNEXE
 

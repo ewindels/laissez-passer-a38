@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pensions
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PENSIONS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -149,7 +146,6 @@ La première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -170,7 +166,6 @@ Le programme 742, « Ouvriers des établissements industriels de l’État », r
 Le programme 743, « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les dépenses et recettes consacrées aux pensions militaires d’invalidité et des victimes de guerre et à d’autres allocations viagères. En 2016, la dépense du programme représentait 3,5 % de la dépense totale du CAS « Pensions ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### Graphique : Répartition entre programmes des dépenses du CAS « Pensions » en 2016 (M€)
 
@@ -193,7 +188,6 @@ En outre, une sous-exécution est également constatée sur le programme 743 à 
 - l’impact de la montée en charge des différentes réformes des retraites qui réduisent temporairement les effectifs de départ en retraite, notamment l’augmentation de l’âge légal d’ouverture des droits prévue par la réforme de 2010 (qui achève sa montée en charge en 2017), l’augmentation de la durée d’assurance requise pour liquider une retraite au taux plein, et la montée en charge du dispositif de décote / surcote.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 11 -->
 
 ### Graphique : Répartition entre programmes des recettes du CAS « Pensions » en 2016 (M€)
 
@@ -212,7 +206,6 @@ Par rapport à 2015, les recettes du compte ont progressé de 476 M€, sous l�
 ### Les dépenses et les recettes ayant progressé au même rythme en 2016, le solde d’exercice du CAS Pensions reste excédentaire en 2016, à un niveau similaire à celui de 2015 (+762 M€ après +779 M€ en 2015), ce qui porte le solde cumulé du CAS Pensions à 3 162 M€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### Le programme 741 est consacré aux régimes de retraite et d’invalidité des fonctionnaires de l’État et est alimenté essentiellement par des contributions et cotisations .
 
@@ -237,7 +230,6 @@ Trois taux de contribution de l’État-employeur sont distingués, en lien avec
 Le programme 741 reçoit également d’autres recettes : cotisations salariales et versements des affiliés pour le rachat d’années d’études, recettes de validations de services, reversement par la CNRACL des cotisations et contributions d’agents transférés aux collectivités locales dans le cadre du dispositif de neutralisation financière susmentionné.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 13 -->
 
 Le programme 742 retrace le régime spécial de retraite des ouvriers d’État et les rentes d'accident du travail d'une partie des ouvriers d’État (RATOCEM).
 
@@ -262,7 +254,6 @@ Au-delà, l’équilibre du FSPOEIE est assuré par une subvention du budget gé
 2Placée sur le programme 613.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### Le programme 743 retrace les pensions militaires d’invalidité et d’autres pensions dont l’État est directement redevable, financées par le budget général .
 
@@ -285,7 +276,6 @@ L’obligation d’équilibre porte sur l’ensemble du compte. Toutefois, les d
 3Respectivement, dans l'ordre du paragraphe précédent, le programme 198 « Régimes sociaux et de retraite des transports terrestres », le programme 195 « Régime de retraite des mines, de la SEITA et divers », le programme 129 « Coordination du travail gouvernemental », le programme 216 « Conduite et pilotage des politiques de l'intérieur », le programme 161 « Sécurité civile » et, pour les 3 dernières dépenses citées, le programme 169 « Reconnaissance et réparation en faveur du monde combattant ».
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 15 -->
 
 ### Graphique : Montant des dépenses du CAS « Pensions » depuis 2006 (M€ courants)
 
@@ -310,7 +300,6 @@ Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte d
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### Graphique : Progression des dépenses de pensions civiles et militaires de l’État et du régime des ouvriers d’État entre 1990 et 2016 (et en moyenne par an)
 
@@ -335,7 +324,6 @@ Outre la subvention, la participation de l’État au financement des dépenses 
 4À noter que 28,1 % des recettes de contribution patronale proviennent d’autres employeurs : établissements publics et entreprises du secteur de la défense
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 17 -->
 
 <!-- tableau id=p017-t156 pages=17 -->
 - **Titre** : Tableau : Taux de la contribution employeur au FSPOEIE
@@ -350,7 +338,6 @@ Outre la subvention, la participation de l’État au financement des dépenses 
 Concernant le programme 743, la spécificité de ses dépenses (pensions et allocations non soumises à cotisation) entraîne mécaniquement un ajustement des recettes provenant du budget général.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -387,7 +374,6 @@ Le solde cumulé du compte s’élève à près de 3,2 Md€ à fin 2016, après
 Son niveau est actuellement situé au-dessus du seuil minimal mentionné dans les recommandations de la Cour des Comptes et du Parlement. Ce niveau élevé ne pose pas de difficulté budgétaire ; il n’apparaît donc pas souhaitable de réduire le niveau des taux de contribution au CAS Pensions, en budgétisation ou en cours d’année, dans la mesure où la dynamique spontanée des dépenses de pension ramènera mécaniquement, après une première phrase de progression, le niveau du solde cumulé du CAS Pensions vers un niveau plus proche du seuil minimal.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 19 -->
 
 <!-- tableau id=p019-t132 pages=19 -->
 - **Titre** : Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
@@ -398,7 +384,6 @@ Son niveau est actuellement situé au-dessus du seuil minimal mentionné dans le
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -483,7 +468,6 @@ Son niveau est actuellement situé au-dessus du seuil minimal mentionné dans le
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1
 
@@ -504,7 +488,6 @@ Les contributions enregistrées sur ces lignes sont inférieures de 52,3 M€ (s
 Cet écart résulte principalement (pour -56 M€) d’une érosion de l’assiette de contribution des ministères au CAS Pensions. Ce phénomène est observé chaque année et provient notamment du fait que le montant des contributions versées par les ministères employeurs dépend des modalités de réalisation de leur schéma d’emploi (choix de gestion sur la répartition de leur enveloppe entre titulaires et contractuels, et entre catégories A, B et C), qu’il n’est pas possible d’anticiper au moment de la préparation d’une LFI.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 23 -->
 
 #### Contributions des autres employeurs de fonctionnaires civils de l’État (lignes 23+24+25) :
 
@@ -553,7 +536,6 @@ L’exécution des recettes de cotisations salariales pour les personnels milita
 Ces lignes correspondent aux contributions de l’État employeur (essentiellement le ministère de la Défense et le ministère de l’Intérieur). Les recettes encaissées sur ces lignes sont supérieures de 56 M€ (+ 0,6 %) aux prévisions.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 #### Contributions des autres employeurs publics au titre des militaires (lignes 53+54+55) :
 
@@ -592,7 +574,6 @@ Les recettes sur ces trois lignes, prévues à 19 M€ en LFI, se sont élevées
 Les recettes relatives à la récupération des indus de pension (15 M€ sur les lignes 67 et 68) tout comme les recettes liées aux arrérages de pensions prescrits et autres recettes diverses (6 M€ sur la ligne 69) demeurent toutefois difficiles à prévoir par nature.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 25 -->
 
 ### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n°2
 
@@ -623,7 +604,6 @@ En 2016, ce montant s’est élevé à 64,1 M€. De manière structurelle, seul
 Cette ligne correspond aux produits financiers, aux produits techniques, ainsi qu’aux produits exceptionnels. Pour l’exercice 2016, les recettes de produits ont représenté 1,5 M€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 #### Recettes provenant du Fonds de solidarité vieillesse (FSV), du Fonds de solidarité invalidité (FSI) et cotisations rétroactives (ligne 75) :
 
@@ -670,7 +650,6 @@ Cette ligne correspond à l’action 5 (anciens agents du chemin de fer franco-�
 Les opérations de recette constatées par la Caisse des dépôts et consignations (CDC) en charge de la gestion du régime des pensions des anciens agents du chemin de fer franco-éthiopien pour le compte de l’État sont réintégrées et comptabilisées sur la ligne 92.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 27 -->
 
 En exécution, le montant des recettes est en phase avec la prévision LFI.
 
@@ -693,7 +672,6 @@ Les versements de ce programme et les opérations de recettes constatées par l�
 En exécution, le montant des recettes est conforme à la prévision LFI.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -722,7 +700,6 @@ En exécution, le montant des recettes est conforme à la prévision LFI.
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS Pensions Mission 29 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -752,7 +729,6 @@ En exécution, le montant des recettes est conforme à la prévision LFI.
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -776,7 +752,6 @@ En exécution, le montant des recettes est conforme à la prévision LFI.
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 741 -->
 
 # Pensions civiles et militaires de retraite et allocations temporaires d'invalidité
 
@@ -792,7 +767,6 @@ En exécution, le montant des recettes est conforme à la prévision LFI.
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -826,7 +800,6 @@ La maîtrise des coûts de gestion du régime des pensions civiles et militaires
 Concernant l’optimisation de la prévision, la performance est évaluée au regard de l’écart entre la prévision et l’exécution des dépenses de pensions civiles et militaires de retraite et d’allocations temporaires d’invalidité, avec et sans prise en compte de la revalorisation. L’écart total observé en 2016 s’établit à 0,19 %. Hors effets comportementaux de départ et de revalorisation, l’écart entre la dépense prévue et exécutée est de seulement 0,02 %. Cet écart est très largement inférieur à l'objectif fixé dans le projet annuel de performances.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires RAPPORT ANNUEL DE PERFORMANCES Programme n° 741 d'invalidité 33 -->
 
 ### Voies d’amélioration de la stratégie du programme
 
@@ -847,7 +820,6 @@ Les objectifs poursuivis depuis plusieurs années visent à faciliter les démar
 L'offre de services numérique va s'élargir avec l'ouverture de l’espace numérique sécurisé de l’agent public (ENSAP), à l'été 2017, qui permettra de répondre aux besoins « information » (conservation et consultation des bulletins de paie, des titres de pensions, visualisation du CIR) et « simulations » du fonctionnaire avec un appui du pôle multi-canal sur sollicitation. La plus-value de l’ENSAP par rapport aux outils de l’inter-régime et du compte personnel d’activité réside dans l’exactitude du montant projeté sur la base du contenu du compte individuel de retraite de l’agent.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Simultanément, l’outil de gestion partagé entre les employeurs et le SRE via le portail PETREL 5 est intégralement déployé dans toutes les administrations comme source de liquidation des pensions depuis fin 2015. Il s'enrichit régulièrement de nouvelles fonctionnalités permettant de répondre aux besoins métiers relatifs au départ en retraite mais aussi d’améliorer la qualité de service ou d’amplifier les gains : simulation de pensions, gestion de documents dématérialisés, suivi de l’entretien information retraite, départ à la retraite en « demande directe ».
 
@@ -868,7 +840,6 @@ En 2016, le SRE a également participé aux différents chantiers de modernisati
 5Portail des éléments transmis pour la retraite en ligne
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -911,7 +882,6 @@ Commentaires techniques
 L’indicateur de coût de gestion des PCMR rapporte le coût global de gestion du régime des PCMR au montant des pensions payées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Les données de coût du numérateur sont identiques aux montants retenus pour l’indicateur 1.1 « coût de gestion d’un ressortissant du régime des PCMR ». Les données relatives aux montants des PCMR payés par les CGR (y compris la direction spécialisée des finances publiques pour l’étranger) prennent en compte toutes les dépenses de pensions payées (pensions d’ayant droit et pensions d’ayant cause). Les soldes de réserve des officiers généraux de seconde section et les pensions « cristallisées » sont également intégrées dans le champ de la dépense. Le montant des pensions civiles et militaires de retraite payées en 2016 s’élève à 51,996 Md€.
 
@@ -948,7 +918,6 @@ Source des données : DGFIP – service des retraites de l’État
 Les dépenses de pensions du programme 741 (pensions civiles et militaires de retraite et allocations temporaires d’invalidité) ont été inférieures aux montants votés en LFI. Elles se sont élevées à 52 132 M€ contre 52 230 M€ votées en LFI, soit un écart de - 98 M€ (- 0,19 %). Cette sous-exécution des dépenses concerne en premier lieu les dépenses de pensions civiles (- 79 M€) et dans une moindre mesure les dépenses de pensions militaires (- 15 M€) et d’ATI (- 4 M€). Elle s’explique principalement par le faible niveau d’inflation conduisant à l’absence de revalorisation des pensions civiles et militaires au 1er octobre 2016 (contre une hypothèse de +0,6 % en LFI) et à une revalorisation des pensions « d’invalidité » de seulement +0,1 % au 1er avril (contre une hypothèse de +0,2 % en LFI). Si l’hypothèse de revalorisation des pensions s’était vérifiée, l’écart entre la réalisation et la prévision n’aurait été que de - 0,06 %.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 37 -->
 
 Compte tenu de la légère sur-estimation des départs à la retraite des civils en 2016 (54 500 départs prévus contre 53 100 départs observés), l’écart relatif entre la prévision et l’exécution n'est plus que de -0,02 %, une fois neutralisés les effets de revalorisation des pensions ainsi que les changements de comportements de départ.
 
@@ -994,7 +963,6 @@ Source des données : DGFiP – service des retraites de l'État, base de flux a
 Source des données : DGFiP – service des retraites de l'État, base de flux annuels.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### Âge moyen à la date de radiation des cadres
 
@@ -1045,7 +1013,6 @@ En 2016 toutes populations confondues, l’âge moyen de départ des femmes (61 
 L’âge moyen de radiation des cadres des militaires est quasiment stable en 2016, après deux années de progression importante (+ 5 mois en 2015, + 6 mois en 2014).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 39 -->
 
 En 2015, cette progression, proche de celle de 2014, s’expliquait principalement par une progression de l’âge de départ des non officiers (+ 6 mois). En 2015, la part des officiers (18 %) ainsi que l'âge de radiation des cadres étaient stables.
 
@@ -1079,7 +1046,6 @@ L’évolution de la durée moyenne de services et bonifications retenus pour la
 [^6]: 6 Nombre de trimestres nécessaires pour obtenir une pension à taux plein dans le régime de retraite de l’assuré.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p040-t144 pages=40 -->
 - **Titre** : Militaires Durées moyennes de services et bonifications retenues pour les militaires (en trimestres)
@@ -1113,14 +1079,12 @@ Ces deux dispositifs sont une incitation significative quant au comportement des
 En 2016, 30 % des nouveaux retraités civils, tous départs hors pensions portées au minimum garanti, bénéficient d’une surcote (31 % en 2015 et 2014). Cette proportion est stable depuis 2014. En 2016, le nombre de surcotés est de 15 800 il était de 16 000 en 2015 et 17 000 en 2014. En 2013, le nombre de surcotés avait baissé de 1 % alors que l’effectif des nouveaux retraités avait augmenté de 10 %. En 2012, l’effectif de nouveaux retraités avait connu une forte baisse (-34 %), principalement du fait de l’extinction progressive des possibilités de départ anticipé pour parents de trois enfants et de la montée en charge de la mesure d’âge. De ce fait, malgré la progression de la part des surcotés, l’effectif de surcotés se réduisait à 18 000 concernés contre 21 000 en 2011. Le montant moyen mensuel de la surcote était de 37 € mensuels en 2004, de 85 € en 2007 et de 153 € en 2009. Il avait nettement progressé en 2010 du fait de la diminution de la part des petites surcotes et de la majoration du taux de surcote (196 € par mois). Entre 2012 et 2015, il était respectivement de 293 €, 304 €, 323 € puis 317 € par mois, en lien avec l’allongement de la durée concernée par le nouveau taux de surcote. En 2016, le montant moyen mensuel de la surcote a légèrement diminué (291 €). Le coût global induit par la surcote est estimé à 55,2 M€ en 2016 contre 61,2 M€ en 2015  et 65,5 M€ en 2014.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 41 -->
 
 #### La décote
 
 En 2016, la part des agents concernés par la décote est, comme en 2015, de 13 %, contre 14 % en 2014 et 16 % en 2013. Comme en 2015 la part des hommes et des femmes concernés est identique. En 2016 et 2015, 6 700 pensions sont des pensions avec décote. Ce nombre était de 7 700 en 2014, de 8 800 en 2013, 7 500 en 2012 et 12 000 en 2011. La perte mensuelle moyenne de pension est de l’ordre de 156 € pour les retraités concernés (141 € en 2015, 138 € en 2014). L’économie globale induite par la décote, hors effet des reports de départ, est estimée à 12,5 M€ en 2016. Cette économie était de 11,3 M€ en 2015 et de 13 M€ en 2014 comme en 2013.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1163,7 +1127,6 @@ En 2016, la part des agents concernés par la décote est, comme en 2015, de 13 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 43 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1198,7 +1161,6 @@ En 2016, la part des agents concernés par la décote est, comme en 2015, de 13 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p044-t237 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1221,7 +1183,6 @@ En 2016, la part des agents concernés par la décote est, comme en 2015, de 13 
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 45 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1242,7 +1203,6 @@ En 2016, la part des agents concernés par la décote est, comme en 2015, de 13 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1283,7 +1243,6 @@ Par arrêté en date du 25 mars 2016 (NOR : FCPB1603825A), le programme 741 a b�
 Le montant des reports de crédits est identique en autorisations d’engagement et crédits de paiement et s’élève à 1 159 262  332 € (dont titre 2 : 1 157 726 281 €).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 47 -->
 
 <!-- tableau id=p047-t138 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1299,7 +1258,6 @@ Le montant des reports de crédits est identique en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p048-t161 pages=48 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1335,7 +1293,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1382,7 +1339,6 @@ Le reste de l’écart entre l’exécution et la prévision de la LFI 2016 s’
 - les variations d’entrées en paiement pour 2015 (effet de base) et 2016, entre l’exécution et les hypothèses retenues pour la LFI, ne remettent pas en cause la dépense (0 M€), compte tenu de l’augmentation du point de la fonction publique et de la réforme PPCR. L’augmentation de +0,6 % du point de la fonction publique au 1er juillet 2016 engendre un surcroît de dépense de +2 M€. L’augmentation indiciaire des personnels de catégorie B en 2016 dans le cadre de la réforme PPCR, contribue également à relever la dépense de +2 M€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les départs à la retraite (entrées en paiement de droit direct) ont été correctement anticipés en 2015 (51 100 départs observés, contre 51 200 prévus en LFI) et légèrement surestimés pour 2016 (53 100 départs observés, contre 54 500 prévus en LFI). Les nombres de pensions entrées en réversion ont été sous-estimées en 2015 (20 400 pensions entrées en réversion contre 19 200 prévues), en lien avec la surmortalité observée cette année, et dans une moindre mesure en 2016 (20 200 pensions entrées en réversion contre 19 500 prévues).
 
@@ -1421,7 +1377,6 @@ Les dépenses exécutées sur ce titre correspondent principalement aux intérê
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 51 -->
 
 La dépense de 131 k€ exécutée sur ce titre correspond au remboursement fait auprès du fonds de solidarité vieillesse (FSV) dans le cadre du minimum vieillesse. En effet, sur l’année 2015, le montant de l’avance a été supérieur au montant des prestations versées au titre du minimum vieillesse. La régularisation, en l’occurrence le remboursement au FSV, est intervenu en 2016.
 
@@ -1467,7 +1422,6 @@ Le reste de l’écart entre l’exécution et la prévision en LFI 2016 est exp
 - les variations d’entrées en paiement pour 2015 (effet de base) entre la réalisation (19 400 entrées) et les hypothèses retenues dans le cadre de la LFI (18 800 entrées) génèrent un surcroît de dépense de +11 M€. Si les départs à la retraite des militaires ont été correctement anticipés en 2015 au moment de la LFI (11 200 départs), le nombre de pensions entrées en réversion a en revanche été sous-estimé (8 200 pensions entrées en réversion en 2015 contre 7 600 prévues) ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - les variations d’entrées en paiement pour 2016 entre la réalisation (19 700 entrées) et les hypothèses retenues dans le cadre de la LFI (19 100 entrées) ne génèrent pas de variation de dépense, compte tenues du calendrier d’entrées en paiement et de la variation de la pension moyenne. En particulier, les départs à la retraite observés (11 400) sont en ligne avec la prévision en LFI (11 500 départs) ;
 
@@ -1498,7 +1452,6 @@ Les autres dépenses exécutées sur le titre 2 s’élèvent à 18 K€ et corr
 Les dépenses exécutées sur ce titre correspondent au paiement d’intérêts moratoires et de frais de justice suite à des décisions de justice défavorables à l’État.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 53 -->
 
 <!-- tableau id=p053-t162 pages=53 -->
 - **Titre** : ACTION N° 03 Allocations temporaires d'invalidité
@@ -1522,7 +1475,6 @@ Les dépenses d’allocations temporaires d’invalidité pour 2016 s’élèven
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 742 -->
 
 # Ouvriers des établissements industriels de l'État
 
@@ -1538,7 +1490,6 @@ Les dépenses d’allocations temporaires d’invalidité pour 2016 s’élèven
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1569,7 +1520,6 @@ L’exécution 2016 des recettes de la section 2 (1 896,6 M€), présentée ci-
 Les cotisations ont été supérieures de 15 M€ en 2016 à la prévision en raison d’un nombre de cotisants plus élevé de 4,4 % que prévu (28 973 en réalisation contre 27 765 en prévision), partiellement contrebalancé par un salaire moyen moins élevé de 1 % (2 805 € en réalisation contre 2 833 € en prévision).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 Ouvriers des établissements industriels de l'État RAPPORT ANNUEL DE PERFORMANCES Programme n° 742 57 -->
 
 Les recettes des compensations démographiques, qui ne sont connues qu’en fin d’année, se sont avérées plus élevées qu’en prévision LFI (+6 M€). En revanche, les « recettes diverses » et « autres financements » avaient été légèrement surestimés dans le PAP 2016 (écart de 0,5 M€) en raison, principalement, des transferts de cotisations vieillesse de la Sécurité sociale et de l’IRCANTEC, suite à la validation des services auxiliaires des agents affiliés au fonds, qui ont été moins importants que prévus.
 
@@ -1594,7 +1544,6 @@ La performance du programme met en évidence globalement une amélioration des i
 ### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1641,7 +1590,6 @@ La maîtrise de cette dépense, sur la durée, est recherchée. Cette dépense e
 L’indicateur est établi en droit constaté.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 59 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1682,7 +1630,6 @@ En 2016, 30 créances ont été abandonnées pour les motifs récurrents d’ins
 La prévision retient un taux de 90 % en raison de l’existence de certaines créances dont le recouvrement s’annonce compromis en raison de l’insolvabilité de certains pensionnés auxquels est demandé un remboursement des trop-perçus des pensions versées sous avance. Le niveau des créances abandonnées reste en revanche très incertain.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Il convient de souligner que l’ancien indicateur 2.2 « Taux de recouvrement des cotisations » n’est plus présenté à compter de l’exercice 2015, en adéquation avec l’analyse de la Cour des comptes sur l’exécution du budget 2013. En effet, les résultats observables depuis plusieurs années ont révélé les limites de cet indicateur, devenu peu pertinent. Les résultats obtenus sont de 100 % depuis de nombreuses années signifiant qu’il existe une adéquation parfaite entre les cotisations déclarées et perçues pour ce programme, en raison de mécanismes automatisés bien en place chez les employeurs.
 
@@ -1715,7 +1662,6 @@ La prévision actualisée de l’écart entre la prévision de dépenses de pens
 L’actualisation des dépenses de prestations versées aux ouvriers de l’État dépend principalement des évolutions d’hypothèses relatives à la revalorisation des pensions et dans une moindre mesure, d’un nombre de départs à la retraite inférieur à la prévision.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1762,7 +1708,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1801,7 +1746,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 63 -->
 
 <!-- tableau id=p063-t237 pages=63 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1822,7 +1766,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 (*) y.c. FDC et ADP
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1843,7 +1786,6 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 65 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1886,7 +1828,6 @@ Par arrêté en date du 25 mars 2016 (NOR : FCPB1603825A), le programme 742 a b�
 Le montant des reports de crédits est identique en autorisations d’engagement et crédits de paiement et s’élève à 51 000 000 € (dont titre 2 : 50 000 000 €).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p066-t138 pages=66 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1902,7 +1843,6 @@ Le montant des reports de crédits est identique en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 67 -->
 
 <!-- tableau id=p067-t161 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1938,7 +1878,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1979,7 +1918,6 @@ Le titre 2 de cette action regroupe les prestations diverses et les allocations 
 L’exécuté 2016 comptabilise des dépenses inférieures de 0,6 M€ à la LFI en raison, notamment, d’un écart sur les transferts de cotisations au régime général de la Sécurité et à l'Ircantec pour les ouvriers de l’État qui, ayant quitté le régime spécial sans droit à pension, doivent être rétablis dans leurs droits auprès de ces deux régimes.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 69 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2015,7 +1953,6 @@ Les dépenses de fonctionnement de cette action regroupent en 2016 les frais d�
 Les crédits consommés au titre de cette action correspondent aux dépenses dévolues à la gestion administrative du FSPOEIE et engagées par la Caisse des dépôts et consignations. Ces dépenses sont pour partie corrélées aux volumétries à traiter mais recouvrent également des dépenses d’investissements notamment informatiques. Les frais de gestion de la CDC en 2016 s’élèvent à 6,5 M€, contre 7,9 M€ en LFI, résultant mécaniquement d’une baisse de la volumétrie à traiter sur l’exercice.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p070-t162 pages=70 -->
 - **Titre** : ACTION N° 05 Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
@@ -2045,7 +1982,6 @@ Les crédits consommés au titre de cette action correspondent aux dépenses dé
 Les crédits consommés correspondent aux frais de gestion engagés par la Caisse des dépôts au titre du régime des rentes accidents du travail des ouvriers civils des établissements militaires.
 
 <!-- p. 71 -->
-<!-- entete-page: PROGRAMME 743 -->
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
@@ -2061,7 +1997,6 @@ Les crédits consommés correspondent aux frais de gestion engagés par la Caiss
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2088,7 +2023,6 @@ Ce programme fait également intervenir d’autres gestionnaires et comptables :
 - l'Office national des anciens combattants et victimes de guerre (ONAC-VG) qui assure, depuis 2015, la gestion des allocations de reconnaissance des anciens supplétifs de l'armée française pour le compte de l'État ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 Pensions militaires d'invalidité et des victimes de guerre et autres pensions RAPPORT ANNUEL DE PERFORMANCES Programme n° 743 73 -->
 
 - la Caisse des dépôts et consignations, qui assure la gestion, pour le compte de l’État, du régime des pensions des anciens agents du chemin de fer franco-éthiopien, ainsi que du régime d’indemnisation des sapeurs-pompiers volontaires et anciens agents de la défense passive victimes d’accidents ;
 
@@ -2097,7 +2031,6 @@ Ce programme fait également intervenir d’autres gestionnaires et comptables :
 Le niveau des recettes et des dépenses exécutées au cours de l'année 2016 est très proche de la loi de finances initiale (plus de 99 %). Le solde budgétaire de l'exercice s'élève à 11,9 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2130,7 +2063,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2016 es
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 75 -->
 
 <!-- tableau id=p075-t256 pages=75 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -2159,7 +2091,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2016 es
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2210,7 +2141,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2016 es
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 77 -->
 
 <!-- tableau id=p077-t237 pages=77 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2232,7 +2162,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2016 es
 (*) y.c. FDC et ADP
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2253,7 +2182,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2016 es
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 79 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2300,7 +2228,6 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2016 es
 Par arrêté en date du 25 mars 2016 (NOR : FCPB1603825A), le programme 743 a bénéficié du report des crédits disponibles en fin d’année 2015 conformément aux dispositions du II de l’article 21 de la LOLF, applicables aux comptes d’affectation spéciale : « Les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante dans les conditions prévues aux II et IV de l’article 15, pour un montant qui ne peut excéder le solde du compte ». Contrairement aux programmes du budget général de l’État et aux budgets annexes, les reports de crédits de paiement disponibles du CAS Pensions ne sont pas soumis à la limitation des 3 % de la loi de finances initiale.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève à 62 022 839 € (dont titre 2 : 2 022 839 €).
 
@@ -2318,7 +2245,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 81 -->
 
 <!-- tableau id=p081-t161 pages=81 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2354,7 +2280,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2396,7 +2321,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 - s’agissant des traitements de la Légion d’honneur et de la médaille militaire : au programme 129 du budget général « Coordination du travail gouvernemental », relevant de la mission « Direction de l’action du Gouvernement ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 83 -->
 
 <!-- tableau id=p083-t162 pages=83 -->
 - **Titre** : ACTION N° 02 Réparation
@@ -2443,7 +2367,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### TITRE 2
 
@@ -2490,7 +2413,6 @@ Les dépenses 2016 (14,6 M€) sont inférieures de 5 % au montant prévu en LFI
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 85 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2538,7 +2460,6 @@ La justification des crédits consommés relatifs à la présente action est dé
 Ces dépenses correspondent aux frais de gestion de la Caisse des dépôts et consignations qui assure, pour le compte de l'État, la gestion du régime des pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p086-t150 pages=86 -->
 - **Titre** : DÉPENSES D’INTERVENTION

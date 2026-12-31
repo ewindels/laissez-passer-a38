@@ -64,7 +64,6 @@ par M. Bruno LE MAIRE Ministre de l’économie, des finances et de la souverain
 et par M. Gabriel ATTAL Ministre délégué chargé des comptes publics
 
 <!-- p. 4 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### TABLE DES MATIÈRES
 
@@ -99,7 +98,6 @@ et par M. Gabriel ATTAL Ministre délégué chargé des comptes publics
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- sommaire -->
 - ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE — p. 69
@@ -114,12 +112,10 @@ et par M. Gabriel ATTAL Ministre délégué chargé des comptes publics
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## Un budget 2022 en amélioration, reflétant l’évolution de la situation sanitaire et la résistance de l’activité économique face aux tensions inflationnistes
 
@@ -134,7 +130,6 @@ Depuis 2018, le Gouvernement a posé des jalons essentiels pour donner un nouvel
 En premier lieu, le calendrier annuel du débat sur les résultats de l’exercice a été profondément remanié depuis 2018. Ainsi, le projet de loi de règlement pour 2020 a pu être déposé au 14 avril 2021, concomitamment avec le programme de stabilité. Malgré un calendrier aménagé en 2022 compte tenu du contexte électoral, cette évolution a vocation à être pérennisée à l’avenir, notamment dans le cadre de l’entrée en vigueur, au 1er janvier 2023, de la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques réformant la LOLF, qui prévoit un dépôt du projet de loi « relative aux résultats de la gestion et portant approbation des comptes de l'année » avant le 1er mai de l’année suivante. Cette évolution permet au Parlement et aux citoyens de bénéficier d’un temps de débat plus approfondi et plus long, exclusivement dédié aux résultats de l’exécution budgétaire et de la gestion, et d’un temps de débat sur la situation des finances publiques distinct du temps consacré à l’adoption de la loi de finances initiale.
 
 <!-- p. 8 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### En second lieu, un important effort d’enrichissement de l’information financière a été réalisé :
 
@@ -161,7 +156,6 @@ Le volet écologie a pour objectif de contribuer à la décarbonation de l’éc
 Le volet compétitivité a pour vocation d’accroître la résilience économique et l’indépendance technologique avec les partenaires européens, à développer l’activité et à créer de l’emploi de façon durable. Les transferts aux entreprises se sont élevés à 1,9 Md€ et ont concerné essentiellement des mesures en faveur de la souveraineté technologique, de la mise à niveau numérique et du financement des entreprises. Les transferts aux entreprises regroupent également des actions de soutien au secteur de la culture.
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le volet cohésion a pour objectif de soutenir les acteurs régionaux, la sauvegarde de l’emploi, l’investissement dans les compétences et les jeunes. Les transferts de la mission « Plan de relance » se sont élevés à 4,6 Md€. Les principaux destinataires ont été les entreprises. Elles ont bénéficié du nouveau dispositif d’APLD cofinancé par l'État et l'Unédic, destiné à la sauvegarde de l’emploi, mais également de la palette de mesures déployées dans le cadre du plan « 1 jeune, 1 solution » en faveur de l’emploi des jeunes, dont une importante partie a été consacrée à l’aide exceptionnelle à l’apprentissage (3,4 Md€).
 
@@ -178,7 +172,6 @@ Afin d’amortir les effets de l’inflation, des dispositifs efficaces ont ét�
 Afin de protéger les consommateurs de la hausse des prix du gaz naturel, un gel des tarifs réglementés de vente du gaz (TRVg) à leur niveau du mois d’octobre 2021 a été instauré dès le 1er novembre 2021, l’État compensant au titre des charges de service public de l’énergie les pertes subies par les fournisseurs. Ce bouclier tarifaire, dont le périmètre a été progressivement élargi au cours de l’exercice pour s’appliquer à tous les distributeurs de gaz naturel et tous les consommateurs finaux, représente un coût de 6,7 Md€ sur l’exercice.
 
 <!-- p. 10 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Mis en place à compter de février 2022, le bouclier tarifaire électricité a permis de contenir à 4 % TTC la hausse des tarifs pour les clients éligibles aux tarifs réglementés de vente de l’électricité (TRVe) sur l’exercice 2022. À partir du 1er février 2023, la hausse des prix payés par les consommateurs éligibles (particuliers, petites collectivités territoriales et micro-entreprises) est limitée à 15 % TTC en moyenne, que ceux-ci soient au TRVe ou en offre de marché. Les ménages chauffés collectivement à l’électricité sont couverts par une aide spécifique qui réplique le mécanisme du bouclier tarifaire collectif gaz. Le bouclier tarifaire électricité est mis en œuvre par l’intermédiaire des fournisseurs d’électricité qui appliquent directement la réduction de prix sur leurs factures et dont la compensation des pertes est intégrée aux charges de service public de l’énergie. Le dispositif représente un coût de 18,3 Md€ sur l’exercice 2022.
 
@@ -187,7 +180,6 @@ Afin de protéger le pouvoir d’achat des ménages dans un fort contexte inflat
 Enfin, le dispositif de chèques énergie a été reconduit et représente 1,8 Md€ de dépenses qui ont bénéficié aux ménages en 2022, du fait du versement sous conditions de ressources de chèques énergies complémentaires (chèque énergie exceptionnel, bois et fioul) à destination des ménages en situation de précarité énergétique, dans un contexte de très forte hausse des prix de l’énergie.
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### Chiffres clés
 
@@ -208,7 +200,6 @@ Enfin, le dispositif de chèques énergie a été reconduit et représente 1,8 M
 ###### Le déficit public rapporté au PIB publié le 28 mars 2023 par l’Insee
 
 <!-- p. 12 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 \1. Le Gouvernement a poursuivi la réduction du déficit public (de - 4,7 % du PIB en 2022 contre - 6,5 % du PIB en 2021) et du ratio de dette publique
 
@@ -225,7 +216,6 @@ La croissance du commerce mondial en biens et services en 2022 est restée soute
 L’activité en zone euro est restée résiliente en 2022 en dépit de la guerre en Ukraine (+ 3,5 % après 5,3 %), portée par un investissement dynamique, et ceci malgré le ralentissement de la consommation privée et du commerce extérieur dans un contexte d’inflation et d’incertitudes élevées. La croissance a cependant été hétérogène selon les marges de rattrapage dont disposaient les pays suite à la crise sanitaire (plus importante en Espagne) et leur degré d’exposition à la crise énergétique (dépendance au gaz russe plus élevée en Allemagne et en Italie).
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 1.2. Une croissance française résiliente
 
@@ -242,7 +232,6 @@ L’inflation (au sens de l’IPC) s’établit en 2022 à + 5,2 % en moyenne an
 Cette résistance de l’économie française a été permise par les mesures prises par le Gouvernement, pour protéger les ménages et les entreprises face à la hausse de l’inflation. En particulier, la préservation du pouvoir d’achat a été permise par les mesures du Gouvernement telles que le bouclier tarifaire, en vigueur depuis le quatrième trimestre 2021, et celles définies dans la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d'achat, les revalorisations anticipées, les chèques énergies ou encore la suppression de la contribution à l’audiovisuel public et la poursuite de la suppression de la taxe d’habitation sur les résidences principales. Le dynamisme des revenus d’activité, dont une nette augmentation des versements de la prime de « partage de la valeur » et l’augmentation du point d’indice de + 3,5 % pour la fonction publique, a également contribué à soutenir le revenu des ménages. Ajusté des transferts sociaux en nature, le pouvoir d’achat a même augmenté de 1,2 % en 2022 par rapport à 2021. Au total, via les mesures de soutien, l'État aurait pris en charge plus de la moitié des pertes de revenu réel en 2022 engendrées par la détérioration des termes de l’échange, les ménages n’en ayant supporté que 6 % en direct. Par ailleurs, la bonne tenue des entreprises, visible dans la forte progression de leur investissement ou de l’emploi a été favorisée par le bouclier tarifaire qui a également profité aux entreprises ainsi que par la mise en place d’une aide aux entreprises énergo-intensives.
 
 <!-- p. 14 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 1.3. Le solde public et la dette publique s’améliorent en 2022
 
@@ -277,7 +266,6 @@ Le déficit est proche du niveau prévu dans la seconde loi de finances rectific
 La dette des administrations publiques au sens de Maastricht s’est établie à 111,6 % du PIB fin 2022, en diminution par rapport à 2021 où elle s’établissait à 112,9 % du PIB. Ce ratio de dette publique est en ligne avec la prévision de la LFR II.
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 2. Une amélioration du déficit budgétaire liée à la bonne tenue de l’activité et des recettes
 
@@ -304,7 +292,6 @@ Enfin, l’amélioration du solde budgétaire s’explique également par l’am
 Le solde budgétaire se caractérise également par une légère amélioration par rapport à celui prévu en loi de finances initiale (+ 2,4 Md€). Cette modification limitée du solde masque toutefois une croissance forte des dépenses du budget général (+ 46,3 Md€), essentiellement du fait d’un contexte inflationniste inédit sur la période récente : ce contexte a pesé sur le niveau des dépenses par ses effets mécaniques, notamment sur la charge de la dette ; surtout, le Gouvernement a fait le choix d’y répondre par des mesures d’ampleur afin de préserver le pouvoir d’achat des ménages et les entreprises (revalorisations salariales et des prestations, dispositifs ciblés sur les prix de l’énergie). Cette mobilisation a permis de soutenir le dynamisme de l’activité économique, dans la continuité des efforts entrepris en 2021, avec une efficacité qui s’est traduite par une dynamique de recettes soutenue, supérieure aux prévisions initiales (+39,5 Md€). A ces variations se sont ajoutées l’amélioration du solde des comptes spéciaux (+6,8 Md€) et une baisse des PSR (-2,3 M€), principalement au profit de l’Union européenne.
 
 <!-- p. 16 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Enfin, le déficit budgétaire constaté est en amélioration de 19,5 Md€ par rapport à la seconde loi de finances rectificative pour 2022, qui prévoyait un déficit à financer de -171,0 Md€. Cette nette amélioration s’explique à la fois par le dynamisme des recettes (+6,7 Md€) grâce à l’amélioration de la situation économique par rapport aux anticipations, par une mobilisation de crédits ouverts sur les dépenses du budget général inférieures aux estimations (8,7 Md€ hors fonds de concours), mais aussi par l’amélioration du solde des comptes spéciaux et budgets annexes (+ 3,4 Md€), notamment du fait du décalage de dépenses sur l’année suivante.
 
@@ -329,7 +316,6 @@ Le résultat patrimonial de l'exercice 2022 se détériore de 19,2 Md€ par rap
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Structure du compte de résultat  2021 - 2022 (en Md€)
 
@@ -374,7 +360,6 @@ Les charges de fonctionnement nettes de l’État s’élèvent à 225,6 Md€ e
 - une forte progression des charges de personnel (+ 5,9 Md€) en raison notamment des revalorisations du point d’indice dans la fonction publique (+ 3,5 %) et des pensions (+ 4,0 %) décidées dans le cadre des mesures de maintien du pouvoir d’achat face à la hausse généralisée des prix ;
 
 <!-- p. 18 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - une progression des charges de fonctionnement indirect (+ 1,3 Md€) sous l’effet du versement d’une dotation exceptionnelle de 2 Md€ à l’établissement France compétences liée aux priorités données à la formation et l’apprentissage ;
 
@@ -411,7 +396,6 @@ Cette progression des produits fiscaux nets est atténuée par la baisse des dro
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Structure du bilan 2021 - 2022 (en Md€)
 
@@ -466,7 +450,6 @@ La valeur nette des immobilisations financières de l’État progresse de 17,4 
 - la progression de 6,7 Md€ de l’écart d’équivalence d’entités contrôlées stratégiques telles que SNCF SA (+ 12,9 Md€, en lien avec la reprise de dette de SNCF Réseau de 10 Md€) et l’EPIC Bpifrance (+ 2,8 Md€), atténuée par la diminution de l’écart d’équivalence d’EDF (- 8,6 Md€) en raison d’un exercice marqué par la crise énergétique.
 
 <!-- p. 20 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### 2.2.2.3. Une progression maîtrisée des dettes non financières et des provisions en forte hausse dans un contexte global marqué par l’inflation
 
@@ -491,7 +474,6 @@ Pour l’exercice 2022, le résultat patrimonial s’établit à - 160 Md€, so
 - Des décalages entre produits et recettes (moindres recettes futures notamment au titre de la FRR pour - 7,4 Md€, compte tenu de l’ajustement du rythme d’encaissements). anticipées notamment au titre de la facilité pour la relance et la résilience pour - 7,4 Md€).
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2.2.4. Évolution de la situation nette et poids de la dette
 
@@ -537,7 +519,6 @@ Le compte général de l’État recense les engagements hors bilan donnés par 
 - des obligations de l’État à l’égard de tiers dans le cadre de la mise en œuvre de politiques publiques : l’engagement hors bilan évalue ainsi la charge potentielle, dont le montant est encore susceptible de varier, projetée sur un horizon pluriannuel long, en fonction d’hypothèses sur l’avenir (démographie des bénéficiaires du dispositif, taux d’actualisation des flux futurs, réformes des dispositifs, etc.). Ils retracent également l’impact potentiel de long terme de dispositifs d’intervention mis en place en réponse à la crise ou dans le cadre du plan de relance.
 
 <!-- p. 22 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le recensement des engagements hors bilan dans le compte général de l’État permet ainsi d’identifier des dépenses futures potentielles sur un horizon pluriannuel de moyen-long terme.
 
@@ -580,7 +561,6 @@ En 2022, le solde d’exécution du budget de l’État s’établit à - 151,4 
 - L’écart entre les deux soldes recouvre tout d’abord les opérations budgétaires traitées en opérations financières : il s’agit de dépenses ou de recettes budgétaires qui constituent des opérations financières en comptabilité nationale, et sont par conséquent sans effet sur le niveau de dépenses ou de recettes non financières.
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 o En 2022, la plupart des prises de participations de l’État, nettes des cessions (5,7 Md€), ne jouent pas sur le besoin de financement de l’État en comptabilité nationale, mais contribuent à dégrader le solde budgétaire. Une partie de ces opérations concerne EDF : l’État a participé à l’augmentation de capital d’EDF en avril 2022 à hauteur de 2,7 Md€, et a acheté des actions (2,5 Md€) et des titres obligataires (OCEANE, 2 Md€) au cours du deuxième semestre dans le cadre de sa montée au capital de l’entreprise. L’État a également acheté des actions d’Orano pour 0,6 Md€.
 
@@ -599,7 +579,6 @@ o La comptabilisation des dépenses d’investissement en matériel militaire à
 o Pour le bouclier tarifaire électricité, le blocage des tarifs réglementés de vente d’électricité, dont le coût en comptabilité nationale en 2022 est estimé à 3 Md€ doit donner lieu à une compensation pour EDF et les entreprises locales de fourniture d’électricité. La dépense budgétaire de 0,1 Md€ (pour les entreprises locales de distribution) est ainsi rehaussée de 2,9 Md€. De même pour le bouclier tarifaire sur le gaz, la dépense budgétaire de compensation aux fournisseurs de 1,3 Md€ doit être rehaussée de 5,3 Md€. Pour l’aide aux paiements des factures d’énergie des entreprises, la dépense budgétaire de 0,1 Md€ doit être rehaussée de 0,4 Md€. En revanche, les dépenses budgétaires pour charges de service public de l’énergie de 7,4 Md€ sont diminuées de 4,4 Md€. L’indemnité exceptionnelle « inflation » de 100 € pour les ménages les plus modestes a été enregistrée en intégralité en
 
 <!-- p. 24 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 2021 en comptabilité nationale, les dépenses budgétaires résiduelles en 2022 sont donc neutralisées (0,4 Md€).
 
@@ -627,7 +606,6 @@ o Par ailleurs, des corrections de droits constatés s’appliquent encore en 20
 * Note : Le solde d’exécution des lois de finances est entendu hors budget annexe dans le tableau supra
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Déficit de l'État en comptabilité nationale de 2011 à 2022 (en Md€)
 
@@ -640,7 +618,6 @@ Déficit de l'État en comptabilité nationale de 2011 à 2022 (en Md€)
 Le déficit de l’État 2019 en comptabilité nationale présenté ci-dessus prend en compte l’effet exceptionnel de la bascule CICE, qui dégrade le solde à hauteur de 21,2 Md€ en 2019, soit 0,9 % PIB.
 
 <!-- p. 26 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### Chiffres clés (en Md€)
 
@@ -655,7 +632,6 @@ Résultat patrimonial - 146,9
 Solde en comptabilité nationale
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 3. Un fort dynamisme des recettes, principalement tiré par l’activité économique
 
@@ -692,7 +668,6 @@ Les recettes d’impôt sur les sociétés net sont supérieures de + 22,1 Md€
 Les recettes d’impôt sur le revenu net sont en ressaut de + 6,6 Md€ par rapport à la loi de finances initiale, essentiellement en lien avec le dynamisme de la masse salariale et des dividendes.
 
 <!-- p. 28 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les recettes de la taxe sur la valeur ajoutée nette sont supérieures de + 2,5 Md€ aux prévisions de la loi de finances initiale, du fait d’un scénario macroéconomique plus favorable. L’Etat a par ailleurs transféré 57,4 Md€ de ces recettes à la sécurité sociale, 40,9 Md€ aux collectivités territoriales (notamment dans le cadre de la réforme de la taxe d’habitation et des impôts de production), et 3,6 Md€ à la suite de la réforme du financement du secteur de l’audiovisuel public. Ces montants transférés sont à nouveau en hausse significative : en 2021, l’Etat avait transféré 53,8 Md€ de TVA à la sécurité sociale et 37,4 Md€ aux collectivités.
 
@@ -711,7 +686,6 @@ A l’inverse, les mesures nouvelles et de transfert entrainent un effet négati
 Ces mesures de baisse des recettes et de soutien au pouvoir d’achat sont partiellement compensées par l’effet retour sur les recettes d’impôt sur les sociétés de la baisse des impôts de production dans le cadre du plan de relance et la fin des deux dispositifs de report en arrière des déficits mis en place pendant la crise sanitaire.
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Évolution des recettes fiscales nettes de 2014 à 2022 (en Md€)
 
@@ -772,7 +746,6 @@ Le dynamisme des dividendes et recettes assimilées (+ 1,6 Md€) et des enchèr
 Par rapport à l’exécution 2021, les recettes non fiscales sont en hausse de + 2,7 Md€. Cette augmentation tient principalement aux versements européens (+ 2,6 Md€) composés de la première tranche de la Facilité pour la reprise et la résilience et des reliquats issus d’anciennes programmations du Fonds européen de développement régional. Cette amélioration tient également à la hausse des dividendes et recettes assimilées (+1,0 Md€) portée par les entreprises non-financières (+ 0,5 Md€) et le fonds de réserve des retraites des agents de la Banque de France (+ 0,4 Md€). La signature d’une convention judiciaire d’intérêt public (+ 0,5 Md€) et le dynamisme des enchères carbone (+ 0,3 Md€) expliquent aussi cette plus-value. Enfin, une partie de cette augmentation tient à la reprise plus forte qu’anticipée du commerce international donnant lieu à des remboursements par l’Union européenne des frais d’assiette et de recouvrement relatifs aux droits de douane (+ 0,2 Md€) et au remboursement anticipés de prêts (+ 0,1 Md€).
 
 <!-- p. 30 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Cette augmentation est toutefois partiellement atténuée par plusieurs contrecoups en lien avec le recul des primes perçues par l’État dans le cadre du dispositif du PGE (- 1,2 Md€), la baisse des produits divers (- 1,0 Md€) à la suite de la rebudgétisation du Fonds Barnier ainsi que la diminution du produit des amendes de la concurrence, moins dynamique qu’en 2021 (- 0,7 Md€).
 
@@ -789,14 +762,12 @@ Cette augmentation est toutefois partiellement atténuée par plusieurs contreco
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le solde des comptes spéciaux s’établit à 6,7 Md€ en 2022, en forte amélioration par rapport à la prévision de la LFI 2022 (+ 6,8 Md€) et par rapport à l’année 2021 (+ 5,9 Md€).
 
 Cette amélioration s’explique principalement par le glissement partiel de l’opération de renationalisation et recapitalisation d’EDF sur la gestion 2023, améliorant le solde du compte d’affectation spéciale « Participations financières de l’État » (+ 5,1 Md€). En outre, le dynamisme des recettes locales contribue à améliorer le solde du compte d’avances aux collectivités territoriales (+ 1,6 Md€)
 
 <!-- p. 32 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 \4. Une gestion 2022 caractérisée par la sortie de crise sanitaire, mais affectée par la réponse apportée aux conséquences économiques et sociales de la guerre en Ukraine, avec une inflation inédite
 
@@ -834,7 +805,6 @@ Cette norme permet d’appréhender les dépenses sur lesquelles des arbitrages 
 L’objectif de dépenses totales de l’État (ODETE), défini au même article, y agrège les autres dépenses, comme par exemple les dépenses d’investissements d’avenir, la charge de la dette, les prélèvements sur recettes à destination de l’Union européenne et des collectivités territoriales.
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.1. Un pilotage de la gestion 2022 qui a préservé les principes de responsabilisation des gestionnaires, en dépit de l’impact substantiel du contexte géopolitique et économique
 
@@ -849,7 +819,6 @@ L’année 2022 a toutefois été marquée par des ouvertures importantes de cr�
 En conduisant à des ouvertures nettes de crédits significatives par un décret d’avance et deux LFR, le contexte à nouveau exceptionnel de l’année 2022 a modifié significativement l’exécution du budget de l’Etat. Les ouvertures en 2022 sont néanmoins restées majoritairement concentrées sur le traitement des effets immédiats de ce contexte sur l’économie française.
 
 <!-- p. 34 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Sur le périmètre de la norme de dépenses :
 
@@ -868,7 +837,6 @@ Les conditions particulières et le contexte d’incertitudes fortes de la gesti
 La très grande majorité de ces sous-consommations a donné lieu à des reports de crédits sur 2023, dès lors que le Parlement a, conformément à la LOLF, autorisé à travers le vote de l’article 140 de la loi de finances initiale pour 2023 le report intégral des crédits sur un certain nombre de programme (cf. infra), et que les besoins associés aux ouvertures de crédits opérées en 2022 perdurent en 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.3. Une exécution qui traduit néanmoins également une normalisation, au regard de la dynamique d’extinction progressive des dispositifs de réponse à la crise sanitaire et économique
 
@@ -887,7 +855,6 @@ L’année 2022 enregistre un net recul des dépenses par rapport à celles enga
 - Matériels sanitaires pour faire face à la crise (P366) : l’exécution s’élève à 55 M€. Elle s’explique par un volume d’achat de masques grand public finalement plus faible que prévu en budgétisation, compte tenu de l’évolution de la situation sanitaire. Les crédits résiduels, portés par le programme 218 « Conduite et pilotage des politiques économiques et financières », ont vocation, en 2023, à financer la couverture des dernières commandes qui n’ont pu être passées en 2022, ainsi qu’un marché de stockage.
 
 <!-- p. 36 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 4.3.2. La quasi-intégralité des crédits dédiés au plan de relance a été engagée à la fin de l’exercice 2022, conformément à l’objectif initialement fixée
 
@@ -910,7 +877,6 @@ Si les reports de crédits du budget général restent à un niveau exceptionnel
 Hors mission « Plan de relance », les reports généraux du budget général s’élèvent à 8,3 Md€ en CP. Ils s’inscrivent dans le cadre autorisé par le Parlement en loi de finances initiale pour 2023 (article 140) d’un déplafonnement de la capacité de reports de 40 programmes.
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Ce niveau des reports généraux s’explique notamment par la non consommation des crédits ouverts en gestion, en particulier pour des dispositifs exceptionnels ouverts dans les deux LFR dont la dépense a finalement dû être décalée sur 2023 (aides énergo-intensifs, chèque énergie exceptionnel et chèques fioul et bois, MaPrimeRénov, soutien aux agriculteurs face aux aléas climatiques et sanitaires).
 
@@ -947,7 +913,6 @@ Md€)
 Fonds de concours Plan d’urgence face à la crise sanitaire Plan de relance Reports généraux
 
 <!-- p. 38 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.5. Des mouvements législatifs et réglementaires afin de répondre au besoin d’adaptation aux évolutions de la crise économique et sociales
 
@@ -997,7 +962,6 @@ Les principales ouvertures de crédits supplémentaires ont concerné les missio
 - « Écologie, développement et mobilité durables » (10,3 Md€ en AE et 7,9 Md€ en CP) pour financer le dispositif remise sur les carburant, la mise en place d’un dispositif de soutien aux travailleurs disposant d’un véhicule et le bouclier tarifaire pour les copropriétés, les chèques énergies et MaPrim’Rénov ;
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - « Travail et emploi » (8,5 Md€ en AE et 4,7 Md€ en CP) pour financer la prolongation des primes exceptionnelles au 2nd semestre et une subvention à destination de France Compétences ;
 
@@ -1030,7 +994,6 @@ En outre, deux opérations de répartition de crédits ont été effectuées (d�
 Enfin, 4 décrets de virement (0,3 Md€ en AE et en CP) et 7 décrets de transfert (2,3 Md€ en AE et 2,2 Md€ en CP) ont modifié la répartition des crédits entre les programmes appartenant respectivement aux mêmes ministères et à des ministères différents.
 
 <!-- p. 40 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### 4.4.1.2. Les modifications affectant le volume de crédits
 
@@ -1059,7 +1022,6 @@ Le projet de loi de règlement comporte des ouvertures de crédits brutes (0,2 M
 Le tableau qui suit récapitule les modifications apportées aux lois de finances initiale et rectificatives par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilés entre le titre 2 (« Dépenses de personnel ») et les autres titres (« Autres dépenses ») est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p041-t216 pages=41 -->
 | (en M€) | Prévisions des lois de finances initiale et rectificative | Décrets d'avance › Ouvertures | Décrets d'avance › Annulations | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
@@ -1095,7 +1057,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p042-t214 pages=42 -->
 | Répartitions Ouvertures Annulations | Répartitions Ouvertures Annulations | Fonds de concours et attributions de produits | Modifications de crédits liées à des plus-values de recettes | Recyclage d'AE | Crédits ouverts | Reports à la gestion suivante | Situation avant l'intervention du projet de loi de règlement | Consommation | Projet de loi de règlement Ajustements de crédits Ouvertures Annulations | Projet de loi de règlement Ajustements de crédits Ouvertures Annulations |
@@ -1117,7 +1078,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.6. Une évolution des restes à payer, des charges à payer et des dettes fournisseurs affectée par de forts investissements
 
@@ -1166,7 +1126,6 @@ Les dettes fournisseurs, notion de comptabilité générale, recouvrent les dép
 L’évolution des restes à payer entre 2021 et 2022 est portée en grande partie par la mission « Engagement financiers de l’Etat » (dont le programme 369 « Amortissement de la dette de l’Etat liée à la Covid 19 », +163,1 M€). Les restes à payer des autres programmes connaissent une augmentation de +36,9 Md€ ciblée sur quelques missions.
 
 <!-- p. 44 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### Les principales hausses se concentrent sur les missions suivantes :
 
@@ -1197,7 +1156,6 @@ L’évolution des restes à payer du programme 203 « Infrastructures et servic
 L’augmentation des restes à payer du programme 174 « Energie, climat et après-mine » (+ 2 Md€) s’explique principalement par les dispositifs de soutien aux ménages décidés en fin d’année : chèque énergie exceptionnel, chèque fioul et chèque bois.
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### « Travail et emploi » (+ 4 Md€)
 
@@ -1222,7 +1180,6 @@ Concernant le programme 161 « Sécurité civile » (+ 51 M€), l’augmentatio
 L’augmentation des restes à payer porte principalement sur le programme 110 « Aide économique et financière au développement » en raison de la reconstitution de la contribution triennale de la France à l’Association internationale de développement (AID), qui a représenté un engagement de 1,5 Md€ d’AE pour un décaissement de 0,4 Md€ de CP.
 
 <!-- p. 46 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### A l’inverse, les principales baisses relèvent de la mission suivante :
 
@@ -1239,7 +1196,6 @@ L’évolution des charges à payer et dettes fournisseurs en 2022 est en baisse
 Les charges à payer sont en baisse de 12,5 % entre 2021 et 2022 (- 1,9 Md€) et les dettes fournisseurs sont légèrement en hausse de 105 M€ soit 3,3 %.
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### Ainsi, les principales hausses se concentrent sur les missions suivantes :
 
@@ -1270,7 +1226,6 @@ Sur cette mission la variation à la hausse entre 2021 et 2022 concerne principa
 L’évolution à la hausse des charges à payer (+ 76 M€) s’explique pour 70 M€ par les aides énergo-intensives portées par le programme 134 « développement des entreprises et régulations».
 
 <!-- p. 48 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### « Enseignement scolaire » (+57 M€)
 
@@ -1303,7 +1258,6 @@ Le reflux de 496 M€ entre 2021 et 2022 des charges à payer sur le périmètre
 Sur la mission, les charges à payer concernent principalement les programmes 157 « Handicap et dépendance » et 304 « Inclusion sociale et protection des personnes » qui concentrent les prestations dont le paiement est confié à la sécurité sociale (allocation aux adultes handicapés, prime d’activité, etc.) et à l’Agence de Services et de paiement (garantie de ressources des travailleurs handicapés, etc.).
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La baisse de 171 M€ entre 2021 et 2022 contracte en réalité des hausses et des baisses suivant les dispositifs concernés. Si ces montants peuvent apparaître importants en volume, ils sont faibles par rapport aux montants des dépenses concernées. Ils s’expliquent également par les modalités de conventionnement avec les organismes de sécurité sociale.
 
@@ -1320,7 +1274,6 @@ S’agissant du programme 112 « Impulsion et coordination de la politique d'am�
 Cette évolution à la baisse s'explique essentiellement par les charges à payer des dépenses d'hébergement d'urgence pour - 64 M€ du programme 303 « Immigration et asile » notamment par un ajustement des modalités d’enregistrement des conventions pluriannuelles d'hébergement qui participe à une meilleure évaluation de ces charges à payer.
 
 <!-- p. 50 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p050-t125 pages=50 -->
 - **Titre** : 4.7. Un plafond de masse salariale rehaussé en raison de la hausse du point fonction publique
@@ -1367,7 +1320,6 @@ Les dépenses brutes de titre 2 du budget général de l’Etat, y compris ratta
 - Transition écologique (+0,12 Md€, dont +0,11 Md€ HCAS soit +4,3%). A l’inverse, les dépenses de titre 2 sont en diminution au ministère de l’économie, des finances et de la relance (-10,6 M€, dont -6 M€ HCAS, soit -0,1%), au ministère du travail, du travail et de l’insertion (-3,3 M€, dont +2,3
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 M€ en HCAS, soit -0,6%), ainsi qu’au ministère de l’enseignement supérieur, de la recherche et de l’innovation (-10,2 M€, dont -6,6 M€ en HCAS, soit -2,4%). La baisse des dépenses de personnel du ministère de l’enseignement supérieur, de la recherche et de l’innovation est principalement liée à des transferts ; deux établissements d’enseignement supérieur supplémentaires étant passés au régime de « Responsabilités et compétences élargies » (RCE). En d’autres termes, leurs dépenses de personnel ne sont plus comptabilisées parmi les dépenses du ministère.
 
@@ -1394,7 +1346,6 @@ Nettes des rattachements de fonds de concours et attributions de produits, les d
 Par rapport à la LFI, le dépassement des crédits de rémunération (+0,91 Md€) - compensé en partie par des sous-consommations (-0,10 Md€) - est porté principalement par trois ministères : le ministère de l’Education nationale, de la jeunesse et des sports (+595 M€ en HCAS) ; le ministère de la Justice (+ 109 M€ en HCAS) ; le ministère des Armées (+92 M€ en HCAS).
 
 <!-- p. 52 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p052-t112 pages=52 -->
 - **Titre** : La moindre consommation des crédits de rémunération (-0,10 Md€) concernent principalement les ministères de l’Agriculture et de l’alimentation (-41 M€ en HCAS) et de l’Intérieur (-14 M€ en HCAS).
@@ -1423,7 +1374,6 @@ Par rapport à la LFI, le dépassement des crédits de rémunération (+0,91 Md�
 (*) l'éxécution HCAS retraité des FDC et ADP ne tient pas compte des transferts en gestion opérés au titre du dispositif "délégués du Préfet"
 
 <!-- p. 53 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p053-t095 pages=53 -->
 - **Titre** : 4.7.3. Une consommation d’emplois maîtrisée
@@ -1458,7 +1408,6 @@ Le plafond des autorisations d’emplois en loi de finances initiale pour 2022 s
 La consommation d’emplois constatée au cours de l’année 2022 s’établit à 1 914 696 ETPT y compris les budgets annexes. Elle est inférieure de 27 681 ETPT au maximum autorisé par la loi de finances initiale et la loi de finances rectificative et diminue de 10 218 ETPT par rapport à la consommation constatée en 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p054-t068 pages=54 -->
 | Ministère | Effet 2022 des mesures de périmètre, des transferts et des corrections techniques (ETPT) (vii) | Impact des schémas d'emplois en 2022 (ETPT) (ix)=[(iv)-(iii)]-[(i)-(viii)]-(vii) | EAP du schéma d'emplois 2021 sur 2022 (ETPT) | Impact du schéma d'emplois 2022 en 2022 (ETPT) | Schéma d'emplois réalisé en 2021 (ETP) | Schéma d'emplois réalisé en 2022 (ETP) |
@@ -1501,7 +1450,6 @@ L’écart entre la consommation des emplois et le plafond d’emplois autorisé
 En 2022, la vacance sous plafond - c’est-à-dire l’écart entre les plafonds d’emplois votés par le Parlement pour chaque ministère et la consommation effective des emplois - s’établit à 1,4 % pour l’ensemble des ministères (budget général), en ligne avec la cible de maintien de cette vacance à un niveau frictionnel (1 %). Les dépassements apparents sont liés aux transferts en gestion.
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p055-t135 pages=55 -->
 | Ministère | Plafond d'autorisation d'emplois 2022 (LFI+LFR) (ETPT) (ii) | Consommation des emplois 2022 (ETPT) (iv) | Vacance sous plafond 2022 (ETPT) | Vacance sous plafond 2022 (en %) |
@@ -1536,7 +1484,6 @@ Hors-plan d’urgence, la créance de l’État à l’égard de la sécurité s
 La situation nette de la mission « Cohésion des territoires », qui porte notamment les aides au logement, est revenue à l’équilibre en 2022, alors que cette mission affichait encore une dette de 0,10 Md€ fin 2021. La dette de l’Etat au titre de la mission « Travail et emploi » a pour sa part reculé pour s’établir à 0,08 Md€ en fin d’exercice, contre 0,14 Md€ fin 2021. La créance au titre de la mission « Gestion des finances publiques », inférieure à 0,01 Md€ en début d’exercice, a progressé pour s’établir à 0,02 Md€ fin décembre 2022. A l’inverse, la mission « Outre-mer » (dette de 0,16 Md€, contre 0,11 Md€ fin 2021) et la mission « Agriculture, alimentation, forêt et affaires rurales » (dette de 0,14 Md€, contre 0,13 Md€ fin 2021) ont toutes deux vu leur dette s’accroître sur la période.
 
 <!-- p. 56 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p056-t149 pages=56 -->
 | Solde État-sécurité sociale au 31 décembre 2021* | + |  | (en M€) |
@@ -1581,7 +1528,6 @@ Pour information, de 2004 à 2021, il s’agit du solde au 31 décembre de l’a
 [^3]: 3 166 3 528
 
 <!-- p. 57 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.9. Les transferts financiers de l’État aux collectivités territoriales en 2022
 
@@ -1608,7 +1554,6 @@ La base d’imposition à la CFE et à la TFPB de la majorité des établissemen
 Les dépenses de la mission « Relations avec les collectivités territoriales » s’établissent à 4,2 Md€ en CP en 2022, en progression de + 72 M€ par rapport à l’exécution 2021.
 
 <!-- p. 58 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 S’agissant du programme 119, l’exécution s’est élevée en 2022 à 4 294 M€ en AE et 3 991 M€ en CP, soit un écart de - 74 M€ en AE et + 4 M€ en CP par rapport à l’exécution 2021. Hors mesures exceptionnelles et de relance, cet écart s’établit toutefois à + 550 M€ en AE et + 225 M€ en CP et s’explique principalement par :
 
@@ -1631,7 +1576,6 @@ Pour ce qui est du programme 122, l’exécution s’est élevée à 322 M€ en
 - la consommation de la dotation exceptionnelle au profit de la Corse de 33 M€ (en AE = CP), créée en LFR 2 pour 2022.
 
 <!-- p. 59 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - Prélèvements sur recettes (PSR) au profit des collectivités territoriales : une progression de + 132 M€ en 2022 par rapport à 2021 (hors effets de périmètre).
 
@@ -1648,7 +1592,6 @@ Cette hausse résulte de l’effet conjugué de plusieurs facteurs, dont princip
 Parallèlement, le fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) a atteint un niveau proche de 6,5 Md€, en diminution de - 248 M€ par rapport à l’exécution 2021.
 
 <!-- p. 60 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p060-t098 pages=60 -->
 - **Titre** : Concours financiers de l’État aux collectivités locales (AE, en M€)
@@ -1692,7 +1635,6 @@ Parallèlement, le fonds de compensation pour la taxe sur la valeur ajoutée (FC
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p061-t075 pages=61 -->
 |  | Exécution 2021 (AE) | Exécution 2022 (AE) | Ecart exécution 2021-2022 |
@@ -1780,7 +1722,6 @@ La contribution de la France au budget européen est principalement retracée so
 [^15]: 15 000
 
 <!-- p. 62 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 L’exécution finale du PSR-UE pour 2022, seconde année du cadre financier européen 2021-2027, s’élève à 24 230 M€, soit un montant en baisse, de - 2,2 Md€, par rapport au montant inscrit en LFI 2022 (26 359 M€), ainsi que par rapport à l’exécution du PSR-UE en 2021 (26 364 M€, soit - 2,1 Md€).
 
@@ -1803,7 +1744,6 @@ Typologie des indicateurs de performance pour l’exercice 2022
 En 2022, la part de sous-indicateurs dont la cible est atteinte reste à un niveau élevé (42% en 2022 contre 45% en 2021), tout comme la part de sous-indicateurs présentant des résultats en amélioration (15% en 2022 contre 16% en 2021). Ces sous-indicateurs orientés positivement (cible atteinte ou amélioration) demeurent majoritaires (57 %, - 4 points).
 
 <!-- p. 63 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le taux de données non renseignées pour les rapports annuels de performances (RAP) 2022 atteint 12%. Ce chiffre est similaire à 2021 et constitue la meilleure réalisation depuis 2014. L’attention renforcée de la part de l’ensemble des ministères a donc permis de donner aux parlementaires un meilleur niveau d’information sur le volet performance.
 
@@ -1812,7 +1752,6 @@ Pour 2022, la performance de chaque mission du budget de l’État est présent�
 Évolution des degrés de réalisation des indicateurs de performance depuis 2007
 
 <!-- p. 64 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.12. Présentation de l’exécution 2022 du budget de l’État cotée avec la méthodologie du « budget vert »
 
@@ -1829,7 +1768,6 @@ Les dépenses favorables à l’environnement atteignent 30,3 Md€, hors missio
 o 2,6 Md€ pour l’amélioration de la performance des réseaux de transport ferroviaire, stable par rapport à la LFI 2022 (2,6 Md€) et à l’exécution 2021 (2,5 Md€) ; o 0,9 Md€ de dépenses en faveur des transports collectifs, stable par rapport à la LFI 2022 (0,9 Md€) et l’exécution 2021 (0,7 Md€) ; o 0,8 Md€ pour l’aide à l’acquisition de véhicules propres, en hausse par rapport à la LFI 2022 (0,4 Md€) et l’exécution 2021 (0,4 Md€) ; o 0,8 Md€ pour la part de taxes affectées à l’Agence de financement des infrastructures de transport de France (AFITF) fléchée vers les projets les plus vertueux d’un point de vue environnemental (exploitation ferroviaire et transports en commun notamment). Le montant est stable par rapport aux années précédentes ; o 0,3 Md€ de soutien au transport maritime et fluvial ; o Au sein de la mission « Plan de relance » : 1,2 Md€ pour le développement d’infrastructures de mobilité verte et le soutien au transport maritime, stable par rapport à la LFI 2022 et l’exécution 2021
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - Les dépenses en faveur de la transition énergétique :
 
@@ -1862,7 +1800,6 @@ Les dépenses mixtes, exécutées à hauteur de 1,5 Md€ en 2022 (stable par ra
 [^1]: 1 Départements et territoires d’Outre-mer, Corse, îles bretonnes
 
 <!-- p. 66 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Exécution 2021, Loi de finances initiale pour 2022, Exécution 2022
 
@@ -1905,7 +1842,6 @@ Dépenses favorables Dépenses mixtes Dépenses défavorables
 Précision méthodologique : les chiffres indiqués ci-dessus sont à titre indicatif. Ils ont fait l’objet d’un retraitement des fonds de concours et attributions de produits : les montants des fonds de concours et attribution de produits retraités correspondent, sauf exception, aux montants rattachés au cours de l’année 2022.
 
 <!-- p. 67 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE
 
@@ -1914,17 +1850,14 @@ Précision méthodologique : les chiffres indiqués ci-dessus sont à titre indi
 La loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques et la loi organique n° 2013-906 du 11 octobre 2013 relative à la transparence de la vie publique ont modifié les dispositions de la loi organique relative aux lois de finances du 1er août 2001 concernant la loi de règlement dans ses articles 37 et 54. Articles du projet de loi : Conformément à l’article 37 modifié de la loi organique relative aux lois de finances du 1er août 2001, la loi de règlement : I A. – comprend l’article liminaire mentionné à l’article 8 de la loi organique 2012-1403 du 17 décembre 2012 précitée. I – […] arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle : article 1er. II – […] arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante, présenté dans un tableau de financement : article 2. III – […] approuve le compte de résultat de l’exercice, établi à partir des ressources et des charges constatées dans les conditions prévues par l’article 30. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que ses annexes : article 3. IV – Le cas échéant, la loi de règlement : 1° Ratifie les modifications apportées par décret d’avance aux crédits ouverts par la dernière loi de finances afférente à cette année : sans objet cette année ; 2° Ouvre, pour chaque programme ou dotation concerné, les crédits nécessaires pour régulariser les dépassements constatés résultant de circonstances de force majeure dûment justifiées et procède à l’annulation des crédits n’ayant été ni consommés ni reportés : articles 4 (budget général), 5 (budgets annexes), 6 (comptes spéciaux - comptes à crédits) ; 3° Majore, pour chaque compte spécial concerné, le montant du découvert autorisé au niveau du découvert constaté : article 6 (comptes spéciaux non dotés de crédits – comptes à découverts) ; 4° Arrête les soldes des comptes spéciaux non reportés sur l’exercice suivant : article 7 ; 5° Apure les profits et pertes survenus sur chaque compte spécial : cf. article 6 – IV ; V – […] peut également comporter toutes dispositions relatives à l’information et au contrôle du Parlement sur la gestion des finances publiques, ainsi qu’à la comptabilité de l’État et au régime de la responsabilité pécuniaire des agents des services publics : sans objet cette année. Annexes au projet de loi : L’article 54 de la LOLF modifié établit la liste des annexes au projet de loi de règlement : 1er – Le développement des recettes du budget général et le montant des dépenses fiscales ; 2 – Des annexes explicatives, développant, par programme ou par dotation, le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications de crédits demandées. Elles présentent également l’écart entre les estimations et les réalisations au titre des fonds de concours : développement des crédits ouverts et des dépenses constatées au budget général ; 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et comportant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ;
 
 <!-- p. 68 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures ; d) La présentation des emplois effectivement rémunérés par les organismes bénéficiaires d'une subvention pour charges de service public prévue au II de l'article 5 ; e) Le montant des dépenses fiscales ; 5 – Des annexes explicatives développant, par programme ou par dotation, pour chaque budget annexe et chaque compte spécial, le montant définitif des recettes et des dépenses constatées, des crédits ouverts ou du découvert autorisé, ainsi que les modifications de crédits ou de découvert demandées. Ces annexes sont accompagnées du rapport annuel de performances de chacun d’entre eux, dans les conditions prévues au 4° ; 6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performances ; 7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, une évaluation des engagements hors bilan de l’État ainsi que la liste des contrats de partenariat et des baux emphytéotiques avec leurs montants et leurs dates d’échéance. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice ; 8 – L'avis du Haut Conseil des finances publiques mentionné au I de l'article 23 de la loi organique 2012-1403 du 17 décembre 2012 précitée ; 9 – La liste des subventions versées sur proposition du Parlement au moyen de crédits ouverts dans les lois de finances afférentes à l’année concernée. Conformément à l'article 11 de la loi organique 2013-906 du 11 octobre 2013 précitée relative à la transparence de la vie publique, cette liste présente, pour chaque département, collectivité d’outre-mer et pour la Nouvelle-Calédonie : a) l’ensemble des subventions pour travaux divers d’intérêt local versées à partir de programmes relevant du ministère de l’Intérieur ; b) l’ensemble des subventions versées à des associations. Elle indique, pour chaque subvention, le nom du bénéficiaire, le montant versé, la nature du projet financé, le programme concerné et le nom du membre du Parlement, du groupe politique ou de la présidence de l’assemblée qui a proposé la subvention.
 
 <!-- p. 70 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ## ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 72 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 #### PROJET DE LOI
 
@@ -1937,7 +1870,6 @@ La loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation
 La Première ministre, Sur le rapport du ministre de l’économie, des finances et de la souveraineté industrielle et numérique, Sur le rapport du ministre délégué auprès du ministre de l’économie, des finances et de la souveraineté industrielle et numérique, chargé des comptes publics, Vu l’article 39 de la Constitution ; Vu la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances ; Vu la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques ; Décrète : Le présent projet de loi de règlement du budget et d’approbation des comptes de l’année 2022, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre délégué chargé des comptes publics qui sera chargé d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 74 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article liminaire Solde structurel et solde effectif de l’ensemble des administrations publiques de l’année 2022
 
@@ -1961,7 +1893,6 @@ Le solde structurel et le solde effectif de l’ensemble des administrations pub
 Exposé des motifs : Le présent article met en œuvre la disposition prévue dans l’article 8 de la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, en comparant les soldes publics effectif, conjoncturel et structurel réalisés en 2022, fondés sur les conventions de la comptabilité nationale, à ceux prévus par la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, d’une part, et à ceux prévus par la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 (ci-après « LPFP 2018-2022 ») d’autre part. Le solde structurel réalisé pour 2022 est calculé sur la base des hypothèses de croissance potentielle retenues dans la LPFP 2018-2022, à savoir 1,35 % pour l’année 2022. En 2022, le déficit public s’est établi à 4,7 % du PIB, après 6,5 % du PIB en 2021. Cette amélioration s’explique notamment par la croissance de l’activité économique (+ 2,6 % en volume) et par une amélioration du solde structurel. Les dernières estimations de l’Insee de l’activité et de solde public conduisent à estimer un solde structurel de - 4,4 points en 2021. En 2022, le solde structurel s’améliore de + 1,0 point de PIB. Cette amélioration est soutenue par la forte diminution des mesures de soutien d’urgence (qui ont été constituées en 2022 presque uniquement de dépenses de santé directement liées à la crise sanitaire) et de l’évolution spontanée vigoureuse des prélèvements obligatoires. À l’inverse, la mise en place des mesures de soutien pour faire face à l’inflation a affecté négativement l’ajustement structurel, tout comme l’augmentation de la charge de la dette et les mesures nouvelles de baisse de prélèvements obligatoires (suppression de la redevance audiovisuelle, poursuite des trajectoires de baisse du taux d’impôt sur les sociétés et de suppression de la taxe d’habitation sur les résidences principales). Le solde structurel serait ainsi de - 3,4 points de PIB en 2022, soit un écart de 2,6 points par rapport à la LPFP. L’écart du solde structurel à la programmation s’établit à 5,8 points de PIB en cumulé sur 2021 et 2022. Conformément à l’article 3 du Traité sur la stabilité, la coordination et la gouvernance des finances publiques, les circonstances exceptionnelles ont été activées dans les conditions prévues à l’article 23 de la loi organique de 2012, comme relevé dans l’avis 2020-1 du 17 mars 2020 du Haut Conseil des Finances publiques (HCFP) sur le PLFR I 2020. Les données du présent article s’appuient, sur les premiers résultats des comptes nationaux des administrations publiques publiés par l’Insee le 28 mars 2023 concernant les ratios de finances publiques et sur les comptes trimestriels publiés par l’Insee le 28 février 2023 concernant l’estimation de la croissance en volume.
 
 <!-- p. 75 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 1er Résultats du budget de l’année 2022
 
@@ -2009,7 +1940,6 @@ I – Le résultat budgétaire de l’État en 2022, hors opérations avec le Fo
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Le solde budgétaire de l’exercice 2022 s’établit à - 151,4 Md€, soit une amélioration de 19,5 Md€ par rapport au solde prévu par la dernière loi de finances rectificative pour 2022 (- 171,0 Md€) et de 2,4 Md€ par rapport à la prévision de la loi de finances initiale pour 2022 (- 153,8 Md€). Cette évolution positive atteste de la résistance de l’économie française malgré le contexte international de tension sur les marchés de l’énergie : en effet, elle résulte d’une progression des recettes, en particulier d’impôt sur les sociétés (IS) net et d’impôt sur le revenu (IR) net plus forte qu’escomptée, ainsi que d’un report partiel de certaines dépenses sur 2023, lié notamment au calendrier de décaissement des mesures de protection des ménages, des entreprises et des collectivités locales contre la hausse des prix de l’énergie. Par rapport à l’exécution constatée en 2021, le solde budgétaire s’inscrit également en nette amélioration de 19,3 Md€
 
@@ -2026,7 +1956,6 @@ Exposé des motifs : Le solde budgétaire de l’exercice 2022 s’établit à -
 Les recettes nettes du budget général s’établissent à 280,0 Md€ (287,5 Md€ avec fonds de concours), soit une augmentation de 7,4 Md€ par rapport aux prévisions de la dernière loi de finances rectificative pour 2022. Cette amélioration est essentiellement liée à l’augmentation des recettes fiscales nettes (+ 7,5 Md€). Celle-ci est portée tout d’abord par la hausse de l’impôt sur les sociétés (IS) net (+ 3,2 Md€) : preuve de la résilience des entreprises française, elle est notamment due à un acompte de décembre supérieur aux prévisions. Le rendement de l’impôt sur le revenu (IR) net s’améliore quant à lui de + 1,6 Md€, en raison du dynamisme de l’emploi et des revenus ainsi que d’un meilleur recouvrement. Les dépenses nettes du budget général s’établissent à 438,2 Md€ (445,7 Md€ y compris fonds de concours), soit une baisse de 8,7 Md€ par rapport à la dernière loi de finances rectificative. Elle s’explique principalement par un niveau de dépense effective inférieur aux ouvertures réalisées au cours de gestion, notamment au titre des dispositifs exceptionnels visant à faire face à la hausse des prix de l’énergie. Les sous-consommations sous normes de dépenses pilotables (- 6,5 Md€) tiennent ainsi en particulier au décalage de paiements sur 2023 sur les périmètres des missions « Économie » (-1,5 Md€) et « Écologie » (- 1 Md€), qui portent respectivement les aides aux entreprises énergo-intensives et les chèques exceptionnels pour l’achat de carburants, de fioul et de bois). Le calendrier de décaissement de ces aides exceptionnelles s’est en effet prolongé au cours de l’hiver 2022-2023. Enfin, le solde des opérations des comptes spéciaux (hors FMI) s’établit à 6,7 Md€, en amélioration de 3,7 Md€ par rapport à la dernière loi de finances rectificative pour 2022. A l’instar des moindres consommations en dépenses du budget général, cette amélioration résulte du décalage vers 2023 d’une partie des dépenses programmées au titre de l’opération de renationalisation et de recapitalisation d’EDF, qui améliore le solde du compte d’affectation spéciale « Participations financières de l’État » (+ 3,1 Md€).
 
 <!-- p. 77 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 2 Tableau de financement de l’année 2022
 
@@ -2071,7 +2000,6 @@ Les ressources de financement comprennent en premier lieu 260,0 Md€ d’émiss
 Les autres ressources de financement se sont élevées au total à 20,0 Md€, en baisse de 17,6 Md€ par rapport à la LFI et de 24,4 Md€ par rapport à la LFR2. Les moindres besoins de financement ont en effet conduit à un moindre recours aux titres de court terme et une moindre variation des disponibilités du Trésor à la Banque de France (par rapport à la LFR2 pour ce second point), même si cette baisse a été en partie atténuée par l’enregistrement de décotes lors des émissions en raison de la hausse des taux d’intérêts au cours de l’année 2022.
 
 <!-- p. 78 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 L’endettement de court terme a diminué de 6,9 Md€, contre une stabilisation envisagée en LFI et en LFR2.
 
@@ -2088,7 +2016,6 @@ La variation nette de la dette négociable de l’État d’une durée supérieu
 [^2]: 2 Une variation positive (respectivement négative) correspond à une diminution (respectivement une augmentation) du solde du compte du Trésor.
 
 <!-- p. 79 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 3 Résultat de l’exercice 2022 Affectation au bilan et approbation du bilan et de l’annexe
 
@@ -2141,7 +2068,6 @@ I. – Le compte de résultat de l’exercice 2022 est approuvé tel que présen
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p080-t112 pages=80 -->
 - **Titre** : Tableau des produits régaliens nets :
@@ -2184,7 +2110,6 @@ II. – Le résultat comptable de l’exercice 2022 est affecté au bilan à la 
 3
 
 <!-- p. 81 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -2248,7 +2173,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2022 est appr
 5
 
 <!-- p. 82 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Le résultat patrimonial de l’exercice 2022 s’établit à - 160,0 Md€, soit une dégradation de 19,2 Md€ par rapport à 2021 notamment du fait de charges exceptionnelles et de l’anticipation de charges futures potentielles.
 
@@ -2257,7 +2181,6 @@ Le résultat patrimonial de l’exercice 2022 s’établit à - 160,0 Md€, soi
 - S’agissant des produits régaliens nets, leur forte augmentation de 26,4 Md€ découle notamment d’une hausse du produit net de l’impôt sur les sociétés (+ 15,9 Md€), principalement en raison du fort rebond du bénéfice fiscal entre 2020 et 2021, d’une augmentation du produit net de l’impôt sur le revenu (+ 9,4 Md€), portée par des salaires et un emploi dynamiques et d’une hausse du produit net de la TVA (+ 5 Md€) en lien avec le maintien d’une consommation et d’un investissement soutenus ainsi que l’inflation, malgré la progression des transferts à la sécurité sociale et aux collectivités. Ces fortes augmentations sont partiellement compensées par la baisse des droits d’enregistrement, de timbre et autres contributions et taxes indirectes (- 4,6 Md€), notamment en raison de la diminution de la taxe intérieure sur la consommation finale d’électricité dans le cadre du volet fiscal du bouclier tarifaire. Au bilan, les comptes de l’État pour 2022 montrent un maintien de la croissance des actifs nets de l’État (+ 61,8 Md€). Celle-ci résulte notamment d’une progression de la valeur nette des immobilisations corporelles de 52,9 Md€, notamment en raison de réévaluations, en partie indexées sur l’inflation, des actifs concédés (+ 27,9 Md€) et des infrastructures routières (+ 15,6 Md€). Par ailleurs, la valeur nette des immobilisations financières s’accroît de 17,4 Md€. Cette évolution résulte notamment de l’acquisition d’actions EDF (8,0 Md€) et de la hausse de l’écart d’équivalence global (+ 6,2 Md€) en particulier imputable à l’opération de reprise de 10 Md€ de dette de SNCF Réseau. L’augmentation du passif de l’État (+ 158,5 Md€) se poursuit mais à un rythme plus faible qu’en 2021. Dans un contexte marqué par un effort financier conséquent pour faire face à l’inflation et soutenir le pouvoir d’achat, les dettes financières progressent de 6,3 % (soit 138,4 Md€) par rapport à fin 2021, pour atteindre 2 328 Md€ au 31 décembre 2022. Les dettes non financières enregistrent une légère diminution de 1,9 Md€ par rapport à fin 2021, notamment du fait de la baisse des charges à payer de crédit d'impôt pour la compétitivité et l'emploi (CICE) de 6,4 Md€. Les provisions augmentent de 16,9 Md€ par rapport à 2021 notamment du fait de la comptabilisation d’une provision pour transferts au titre des dispositifs de boucliers tarifaires gaz et électricité (10,0 Md€). Le passif de l’État augmentant plus vite que l’actif, il résulte de ces évolutions une détérioration de la situation nette de l’État, qui s’établit à - 1 757,9 Md€, inférieure de 96,7 Md€ au niveau constaté fin 2021.
 
 <!-- p. 83 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 4 Budget général – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -2448,10 +2371,8 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- p. 88 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2022 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -2497,7 +2418,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- p. 89 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p089-t068 pages=89-92 -->
 | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -2650,10 +2570,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- p. 93 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Les dépenses brutes du budget général ont atteint en exécution 578,4 Md€ et sont en hausse de 21,3 Md€ par rapport à 2021. Pour notamment faire face à la hausse de la charge de la dette (+ 12,0 Md€), procéder au financement de la recapitalisation d’EDF (+ 10,7 Md€) ou répondre à la hausse des crédits sous norme (+ 17,2 Md€) pour financer les mesures de protection des ménages et des entreprises face au contexte inflationniste, les deux lois de finances rectificatives ont augmenté de 55,0 Md€ les crédits ouverts initialement pour atteindre une prévision totale, hors remboursements et dégrèvements d’impôts, de 453,2 Md€. L’analyse de l’exécution 2022 montre que les principales missions portant les dépenses sont les suivantes (contributions aux pensions comprises) :
 
@@ -2682,7 +2600,6 @@ Exposé des motifs : Les dépenses brutes du budget général ont atteint en ex�
 -le déploiement rapide de dispositifs pour contenir les effets de l’inflation en soutenant les ménages comme les entreprises tels que l’encadrement des prix de l’énergie avec les mesures de soutien à destination des consommateurs de gaz et de carburants ainsi que la remise carburant prises en charge par la mission « Écologie, développement et mobilité durables » ; - les opérations de recapitalisation d’EDF au travers du programme 367 « Financement des opérations patrimoniales envisagées en 2021 et en 2022 » sur le compte d'affectation spéciale « Participations financières de l'État » de la mission « Économie » ; - une hausse de la charge de la dette essentiellement portée par la mission « Engagements financiers de l'État » ; - un effort en faveur de la relance qui se poursuit afin de transformer l’économie française et la rendre plus compétitive. Ces moyens importants au titre du plan de relance, mis en œuvre dès 2020 à la suite de la crise sanitaire économique et sociale liée à l’épidémie de Covid-19, sont en particulier portés par la mission « Plan de relance » (11,6 Md€ en 2022, dont 5,0 Md€ au titre du volet « Écologie », 1,9 Md€ au titre du volet « Compétitivité » et 4,6 Md€ au titre du volet « Cohésion ») mais aussi par des crédits ouverts au sein d’autres missions.
 
 <!-- p. 94 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 5 Budgets annexes – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -2725,12 +2642,10 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2022 sont
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Le solde du budget annexe « Contrôle et exploitation aériens » (BACEA) s’établit à - 24,0 M€ pour 2022 soit une dégradation de 297,5 M€ par rapport à la prévision de la seconde loi de finances rectificative (LFR 2) pour 2022. Cette évolution est principalement liée à des recettes constatées en 2022 inférieures de 284,5 M€ à la prévision de recette ajustée en LFR 2. En effet, il a été constaté un excédent des évaluations sur les produits constatés au niveau des produits bruts des emprunts de 357,5 M€ au niveau de la section des opérations en capital en partie compensé par l’excédent des produits constatés sur les évaluations au niveau de la section des opérations courantes (54,6 M€). En 2022, le budget s’est inscrit dans un contexte de crise persistant. Le budget 2022 avait ainsi pour principaux objectifs de prendre en compte les effets de la crise sur les recettes et les dépenses du BACEA, d’accompagner le secteur de l’aéronautique dans sa résilience face à la crise et de promouvoir les évolutions, notamment environnementales, attendues du transport aérien. Le solde du budget annexe « Publications officielles et information administrative » (BAPOIA) ressort à + 51,4 M€ en 2022, soit une amélioration de 25,1 M€ par rapport à la prévision rectifiée inscrite en LFR 2 pour 2022, qui s’explique principalement par des recettes supérieures de 19,7 M€ à la prévision de recette ajustée en LFR 2, essentiellement au niveau des ventes de produits (+19,4 M€). Au total, les budgets annexes améliorent le solde budgétaire de l’État à hauteur de 27,4 M€.
 
 <!-- p. 96 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 6 Comptes spéciaux – Dispositions relatives aux autorisations d’engagement, aux crédits de paiement et aux découverts autorisés.
 
@@ -2803,12 +2718,10 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 3
 
 <!-- p. 98 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2022, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -2875,10 +2788,8 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2022, p
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- p. 100 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p100-t082 pages=100 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Majorations du découvert |
@@ -2905,7 +2816,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2022, p
 5
 
 <!-- p. 101 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2023 sont arrêtés, à la date du 31 décembre 2022, aux sommes ci-après :
 
@@ -2956,7 +2866,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2023 à l’excepti
 des domaines » ; c) d’un solde créditeur de 211 185 315,07 € concernant le compte d’opérations monétaires « Émission des monnaies métalliques » ; d) d’un solde débiteur de 102 453 040,71 € concernant le compte d’opérations monétaires « Pertes et bénéfices de change ».
 
 <!-- p. 102 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p102-t149 pages=102 -->
 - **Titre** : Exposé des motifs : Le solde des comptes spéciaux (hors FMI) s’est amélioré de 3,8 Md€ par rapport à la prévision établie en seconde loi de finances rectificative pour 2022 pour s’établir à 6,8 Md€.
@@ -2981,7 +2890,6 @@ Par ailleurs, le compte d’opérations monétaires « Opérations avec le FMI �
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 La loi de règlement procède au report du solde des comptes spéciaux, à l’exception des comptes mentionnés ci-dessous :
 
@@ -2996,7 +2904,6 @@ Sur le compte d’opérations monétaires « Pertes et bénéfices de change »,
 Par ailleurs, s’agissant des comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 104 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 ###### Article 7 Règlement du compte spécial « Participation de la France au désendettement de la Grèce »
 
@@ -3011,7 +2918,6 @@ Le compte d’affectation spéciale « Participation de la France au désendette
 Conformément au 4° du IV de l’article 37 de la loi organique relative aux lois de finances, le présent article arrête le solde créditeur du compte d’affectation spéciale « Participation de la France au désendettement de la Grèce » à un montant de 799 800 000,00 € apuré par la présente loi.
 
 <!-- p. 105 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Fait à Paris, le Mme Elisabeth BORNE Par la Première ministre : Le Ministre de l’économie, des finances et de la souveraineté industrielle et numérique
 

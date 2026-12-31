@@ -44,7 +44,6 @@ Voir les numéros :
 Sénat : 573 et 676 (2023-2024)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -75,7 +74,6 @@ Sénat : 573 et 676 (2023-2024)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - • Article 5 quater (nouveau) Précision de la notion de proximité de place de stationnement dans le PLU — p. 66
@@ -105,7 +103,6 @@ Sénat : 573 et 676 (2023-2024)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -120,7 +117,6 @@ LOGEMENT
 Le projet de loi entend développer le logement intermédiaire pour répondre aux difficultés de logement des classes moyennes, en oubliant que les classes moyennes aspirent essentiellement à devenir propriétaires de leurs logements. Or depuis 2017, le gouvernement a supprimé l’APL-accession et restreint l’usage du prêt à taux zéro.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 Le gouvernement dit vouloir libérer l’investissement dans le logement abordable, mais aucune des mesures de ce texte ne vient compenser la réduction de loyer de solidarité (1,3 milliard d’euros par an), ni la hausse de la TVA dans le parc social, ou encore la suppression du « Pinel », pour l’investissement locatif dans le parc privé.
 
@@ -145,7 +141,6 @@ Face à la flambée des prix du foncier et de l’immobilier, l’article 3 auto
 Les articles 7 et 9 sont des mesures techniques visant à faciliter les activités de promotion immobilière des bailleurs sociaux, notamment avec des acteurs privés. Il y est question de sociétés civiles de construction vente, de VEFA inversée, de vente en démembrement de propriété, d’avances en compte courant à des filiales ou du développement du LLI. Mais ces mesures de niche n’auront qu’un impact limité. À titre d’illustration, Action Logement estime que celle sur la vente en démembrement devrait créer seulement 500 logements par an. De même, la hausse du plafond de LLI détenus par des bailleurs sociaux de 10 % à 20 % n’aura pas d’impact avant longtemps, le taux moyen étant actuellement inférieur à 3 %.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 « Est-ce aux locataires HLM de compenser les 1,3 Mds€ de la RLS ? »
 
@@ -166,7 +161,6 @@ On le voit, le nombre de logements qui pourraient être ainsi libérés est sans
 Enfin, l’article 14 simplifie à la marge les ventes HLM en dehors des conventions d’utilité sociale (CUS), en supprimant l’autorisation du préfet pour la confier aux maires. Cela ne représente qu’une vingtaine de ventes par département et par an.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 ## II. DONNER DES OUTILS AUX ACTEURS LOCAUX POUR AMÉLIORER VRAIMENT L’ACCÈS AU LOGEMENT
 
@@ -187,7 +181,6 @@ CONSTRUCTIONS
 La commission a voulu enrichir le volet d’accélération de la construction, indigent dans le texte initial : les articles 4, 5 et 6, ont été « musclés » pour permettre aux différents acteurs de mieux dialoguer en amont, pour pouvoir ensuite réduire les délais d’instruction et les risques de recours, avec notamment la création d’une conférence de pré-instruction en amont de la demande de permis de construire, la création d’un « certificat de projet » (sur le modèle du « certificat de projet friches ») et la possibilité de recourir plus largement à la consultation par voie électronique en lieu et place de l’enquête publique, pour les projets de logement en zones tendues.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Toujours attentive à redonner la main aux maires face à la crise du logement, la commission a étendu à tout le territoire les possibilités de dérogations au PLU à la main du maire, qui ne sont possibles aujourd’hui qu’en zone tendue. Elle a également adopté plusieurs amendements visant à rationaliser les obligations en matière de places de stationnement, un des principaux points de blocage et irritants pour les maires dans la production de logements, et notamment de logements sociaux. Elle également proposé des mesures visant à permettre aux porteurs de projets de mieux anticiper les avis des ABF dans les secteurs protégés, et à ces derniers de mieux prendre en compte les impératifs d’accès au logement.
 
@@ -206,7 +199,6 @@ La commission a décidé de conditionner les augmentations de loyers dans le par
 De même, tout en approuvant le principe d’une contribution plus importante aux locataires HLM les plus aisés et d’une justification de leur situation, elle a notamment exclu de ces mesures les locataires attributaires d’un PLAI dans le cas du SLS, ainsi que ceux bénéficiant de la « prime Macron » pour préserver le pouvoir d’achat.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 D. « BOOSTER » LE LOGEMENT DES SALARIÉS ET L’ACCESSION SOCIALE
 
@@ -225,7 +217,6 @@ Amel Gacquerre, rapporteur
 Enfin, pour soutenir l’accession sociale à la propriété, la commission a ouvert la possibilité de vendre un logement social aux locataires avec une décote de 20 %, et facilité l’essor des sociétés civiles immobilières d’accession progressive à la propriété qui permettent à des personnes qui n’ont pas accès aux prêts bancaires, mais pas forcément à très faibles revenus, de devenir propriétaires au bout de 25 ou 40 ans.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -252,7 +243,6 @@ L’article 55 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solid
 Il impose aux communes de plus de 1 500 habitants dans l’aire urbaine de Paris et plus de 3 500 habitants ailleurs en France, dès lors qu’elles sont comprises dans un établissement public de coopération intercommunale (EPCI) à fiscalité propre et/ou une agglomération de plus de 50 000 habitants comprenant au moins une commune de plus de 15 000 habitants, de disposer d’au moins 20 ou 25 % de logements locatifs sociaux parmi les résidences principales. Ce taux de 20 % ou de 25 % est déterminé en fonction de la demande de logements sociaux. En 2023, 2 007 communes sont concernées par la loi.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Certaines communes en sont toutefois exemptées si elles sont isolées, peu attractives ou si plus de la moitié de leur territoire urbanisé est inconstructible.
 
@@ -277,7 +267,6 @@ Cet arrêté emporte une série de sanctions dont la majoration du prélèvement
 [^1]: 1 Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 En 2023, 341 communes sont carencées.
 
@@ -298,7 +287,6 @@ L’étude d’impact indique également que 50 % des ménages logés en LLI son
 L’article 1er du projet de loi décline l’engagement pris par le Premier ministre Gabriel Attal dans sa déclaration de politique générale devant l’Assemblée nationale, le 30 janvier 2024 : « Nous allons aussi engager un chantier, une réflexion pour faire évoluer le logement social, pour qu’il réponde davantage aux classes moyennes. Vous le savez, d’ici 2025, toutes les communes soumises à la loi SRU doivent posséder au moins un quart de logements sociaux sur leur territoire. Nous proposerons d’ajouter pour une part les logements intermédiaires, accessibles à la classe moyenne, dans ce calcul des 25 % ».
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ## A. Faciliter le logement abordable des classes moyennes
 
@@ -327,7 +315,6 @@ Cette mesure aura deux effets. Il permettra sans doute à plusieurs communes d�
 L’étude d’impact estime que, dans l’hypothèse maximale, la production de LLI dans ce cadre pourrait atteindre un peu moins de 9 000 logements par an et de 27 000 sur trois ans et une réduction d’autant du nombre des logements sociaux construits.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 ## III. La position de la commission – Une évolution insuffisante du cadre de la loi SRU
 
@@ -356,7 +343,6 @@ La commission a donc adopté un amendement des rapporteurs proposant une nouvell
 Il s’agit pour l’essentiel de modifications issues du rapport de la commission portant sur une évaluation de la loi SRU, 20 ans après sa promulgation, présenté par Dominique Estrosi Sassone et Valérie Létard et qui avait été adopté par la commission au printemps 2021. Ces modifications avaient fait l’objet d’amendements votés par la commission et le Sénat dans le cadre de la loi « 3DS » mais non retenus en CMP.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 L’amendement modifie, tout d’abord, les conditions d’exemption en arrêtant de présumer que l’appartenance géographique d’une commune à une agglomération de plus de 30 000 habitants suffit à démontrer qu’elle n’est pas isolée. Nous avons plusieurs cas dans nos territoires qui montrent le contraire.
 
@@ -377,14 +363,12 @@ Nous proposons également que les difficultés propres au ZAN soient prises en c
 Concernant la carence, l’amendement propose de supprimer nombre de sanctions inutiles et inefficaces, cela a été démontré par la Cour des comptes en 2021. Les DDTM n’en ont pas les moyens. Il s’agit de la reprise par le préfet des droits des maires en matière d’urbanisme (permis de construire et préemption) et des conventions de construction avec un bailleur social contre l’avis du maire. En outre, les pénalités de carence ne doivent pas avoir pour objectif ou résultat d’appauvrir les communes, ce qui est désormais le cas dans nombre de collectivités avec le taux plancher institué en 2021, mais au contraire de flécher et de sanctuariser des moyens pour le logement social sur un territoire déficitaire, c’est pourquoi la commission a retenu un versement local à l’EPCI ou l’EPF, solution qui, à la réflexion, nous paraît plus simple qu’une consignation ou un séquestre, plutôt qu’un versement au Fonds national des aides à la pierre.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Enfin, l’amendement procède à la suppression de la commission nationale SRU qui s’interpose entre les maires et les préfets et conduit à imposer des décisions nationales contre des accords locaux.
 
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Article 2 Renforcer les pouvoirs des maires lors des primo attributions
 
@@ -417,7 +401,6 @@ Les EPCI doivent déployer une série d’outils que sont :
 -le programme local de l’habitat (PLH), qui est un document stratégique déclinant sur six ans les réponses locales aux besoins d’habitat ;
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 -la conférence intercommunale du logement (CIL), instance de gouvernance de cette politique, qui doit notamment définir les orientations de la politique d’attribution, les objectifs en termes de mixité sociale ou de relogement des publics prioritaires bénéficiant notamment du droit au logement opposable (DALO) ;
 
@@ -444,7 +427,6 @@ On peut citer notamment :
 - enfin, le maire peut être entendu à sa demande par le conseil d’administration du bailleur (article L. 441-2-4 du CCH).
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 ## 2) Les maires restent néanmoins marginalisés dans les attributions et ont un sentiment de dépossession
 
@@ -479,7 +461,6 @@ Au-delà même de la CALEOL, nombreux sont ceux, aujourd’hui, qui déplorent l
 [^1]: 1 Article 58 de la loi n° 2003-710 du 1 août 2003. 2 Article 75 de la loi n° 2017-86 du 27 janvier 2017 relative à l’égalité et à la citoyenneté. 3 Article 109 de la loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 - le manque de logements sociaux face à une demande croissante, alors que le parcours résidentiel, de la location vers la propriété, est bloqué ;
 
@@ -504,7 +485,6 @@ Dans le cas où la commune ne serait pas représentée, la présidence serait, c
 L’article 2 ajoute également la possibilité pour le président du conseil départemental ou son représentant d’être présent à titre consultatif au sein de la CALEOL. Cela a particulièrement du sens lorsqu’il s’agit d’un bailleur départemental.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 L’article vient préciser que dans le cas de logements faisant l’objet d’une convention de gérance entre bailleurs sociaux, c’est un représentant du bailleur qui est membre de l’organisme gérant et non le président de la CALEOL puisque ce sera désormais le maire.
 
@@ -535,7 +515,6 @@ Cette opposition devra s’appuyer sur la cotation de la demande en logement soc
 Il s’agirait de généraliser une pratique déjà existante, qui était usuelle avant 2017, et la loi relative à l’égalité et la citoyenneté (n° 017-86 du
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 27 janvier 2017). À l’époque, 32 communes sur 36 dans les Hauts-de-Seine, 24 communes dans le Var bénéficiaient, par exemple, d’une telle délégation.
 
@@ -568,7 +547,6 @@ Dans cet esprit, et par cohérence, l’amendement rétablit donc le droit d’o
 Concernant la présidence de la CALEOL, pour tenir compte des fréquentes CALEOL pluricommunales, voire départementales, l’amendement retient que, dans ce cas, la présidence est assurée par un élu, élu par ses pairs et non par différents maires de manière successive. Il supprime aussi la possibilité que la présidence soit assurée par les membres de l’organisme HLM en cas d’absence du maire puisque la modification précédente permettra d’y pallier.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 L’amendement supprime l’exclusion des communes carencées de la possibilité de mener de primo attributions d’un programme de logement social alors que c’est dans ce type de situation que l’incitation sera la plus forte. Ce serait, en outre, revenir sur la suppression de cette sanction qui a été obtenue par le Sénat lors de la discussion de la loi « 3DS » en 2021.
 
@@ -583,7 +561,6 @@ Enfin, il procède à la correction d’une erreur de référence.
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Article 3 Droit de préemption urbain visant à la régulation des marchés fonciers
 
@@ -606,7 +583,6 @@ Dans la plupart des cas, pour les zones soumises à un droit de préemption visa
 [^1]: 1 Art. L. 210-1 du code de l’urbanisme. 2 Art. L. 214-1 à 3 du code de l’urbanisme. 3 C’est notamment le cas pour les droits de préemption dans les espaces naturels sensibles (art. L. 215-1 à L. 217-1 du code de l’urbanisme), pour la préservation des ressources en eau destinées à la consommation humaine (art. L. 218-1 à 14 du code de l’urbanisme) et pour l’adaptation des territoires au recul du trait de côte (art. L. 219-1 à 13 du code de l’urbanisme). 4 Art. L. 213-3 du code de l’urbanisme. 5 Art. L. 213-1 à 18 du code de l’urbanisme.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 ## B. Dans les zones d’aménagement différé, la durée d’utilisation du droit de préemption est limitée à six ans
 
@@ -627,7 +603,6 @@ En règle générale, la création d’une ZAD permet d’ouvrir un droit de pr�
 [^1]: 1 Art. L. 213-2 du code de l’urbanisme. 2 Art. L. 213-4 du code de l’urbanisme. 3 Art. L. 213-2 et 7 du code de l’urbanisme. 4 Art. L. 213-8 du code de l’urbanisme. 5 En cas d’avis défavorable de la commune ou de l’EPCI, la ZAD ne peut être créée que par décret en Conseil d’État. 6 Art. L. 212-1 du code de l’urbanisme. 7 Cf. ci-dessous, I. A. 2.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Ce droit de préemption est ouvert au bénéfice soit d’une collectivité publique ou d’un établissement public y ayant vocation, soit d’un concessionnaire d’une opération d’aménagement. Le bénéficiaire du droit de préemption est désigné dans l’acte de création de la ZAD2. Il peut être modifié dans les mêmes formes3. Le droit de préemption dans les ZAD peut être délégué, par délibération du titulaire du droit de préemption – cette délégation pouvant être soumise à conditions4 -, ou par l’insertion d’une clause de délégation dans un traité de concession d’aménagement5.
 
@@ -640,7 +615,6 @@ La durée de droit commun d’ouverture du droit de préemption dans une ZAD est
 [^1]: 1 Art. L. 212-2 du code de l’urbanisme. En outre, afin d’éviter l’enclenchement de mécaniques spéculatives en amont de la création d’une ZAD, durant la gestation du projet, le préfet, lorsqu’il est saisi d’une proposition de création de ZAD ou demande à une commune ou à un EPCI son avis sur un tel projet, peut prendre un arrêté délimitant le périmètre provisoire de la zone, dans lequel, à compter de la publication de l’arrêté, et jusqu’à publication de l’acte de création de la ZAD, un droit de préemption est ouvert à l’État, et / ou éventuellement à un autre titulaire (art. 212-2-1 du code de l’urbanisme). 2 Art. L. 212-2 du code de l’urbanisme. 3 Art. R. 212-1 du code de l’urbanisme. 4 Art. R. 213-1 du code de l’urbanisme. 5 Art. R. 213-2 du code de l’urbanisme. 6 Art. L. 210-1 du code de l’urbanisme.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Elle résulte d’une modification législative introduite en 20101, pour tirer les conséquences d’un arrêt de Cour européenne de droits de l’homme (CEDH)2 ayant jugé excessive la durée d’existence des ZAD, alors fixée à quatorze ans, pour atteinte excessive au droit de propriété. À l’initiative du Sénat, le délai avait alors été ramené à six ans renouvelables3, la CEDH des droits de l’homme ayant par ailleurs précisé, dans le même arrêt, qu’un délai raisonnable ne devait pas excéder une durée de sept ans, sauf cas particuliers justifiés.
 
@@ -661,7 +635,6 @@ Le droit de préemption urbain (DPU) vise à permettre la réalisation, pour un 
 [^1]: 1 Loi n° 2010-597 du 3 juin 2010 relative au Grand Paris. 2 Motais de Narbonne c. France (Requête n° 48 161/99). 3 Cf. rapport n° 366 (2009-2010), déposé le 25 mars 2010, fait par M. Jean-Pierre FOURCADE au nom de la commission spéciale sur le projet de loi relatif au Grand Paris. 4 Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique. 5 Cf. rapport n° 630 (2017-2018) de Mme Dominique ESTROSI SASSONE, fait au nom de la commission des affaires économiques, déposé le 4 juillet 2018. 6 Art. L. 312-3 du code de l’urbanisme. 7 Art. L. 102-12 du code de l’urbanisme.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 ### Procédure de mise en œuvre
 
@@ -680,7 +653,6 @@ Il peut être délégué par son titulaire6 à l’État, à une collectivité l
 [^3]: 3 Soumises à un droit de préemption spécifique, cf. ci-dessus. 4 Art. L. 211-1 et 2 du code de l’urbanisme. 5 Art. L. 211-2 du code de l’urbanisme. 6 Art. L. 213-3 du code de l’urbanisme. 7 Art. L. 321-4 et 324-1 du code de l’urbanisme. 8 Art. L. 321-17 du code de l’urbanisme. 9 Art. L. 327-1 du code de l’urbanisme. 10 Cf. également art. L. 300-4 du code de l’urbanisme.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 ### Biens pouvant faire l’objet d’une décision de préemption au titre du DPU
 
@@ -701,7 +673,6 @@ Lorsque le DPU a concerné la constitution de réserves foncières, dans le dél
 [^1]: 1 Art. L. 211-4 du code de l’urbanisme. 2 Dans les communes couvertes par une carte communale, l’équipement ou l’opération projeté doit même être précisé au moment de l’instauration du périmètre soumis au DPU (art. L. 211-2 du code de l’urbanisme). 3 Art. L. 213-11 du code de l’urbanisme. 4 Art. L. 213-11 du code de l’urbanisme. 5 S’ils renoncent à cette acquisition, le bien doit être proposé à l’éventuel acheteur potentiel évincé par la décision de préemption. 6 Art. L. 213-11 du code de l’urbanisme.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 ## 2) Le DPU peut déjà être mis en œuvre pour des projets relatifs à la politique du logement
 
@@ -716,7 +687,6 @@ Par exception au principe de spécification, dans la décision de préemption, d
 [^1]: 1 Art. L. 221-2 du code de l’urbanisme. 2 Art. L. 210-1 et L. 300-1 du code de l’urbanisme. 3 Art. L. 212-2 du code de l’urbanisme. 4 Loi n° 2024-322 du 9 avril 2024 visant à l’accélération et à la simplification de la rénovation de l’habitat dégradé et des grandes opérations d’aménagement. 5 Art. L. 211-2-4 du code de l’urbanisme. 6 Art. L. 210-1 et L. 211-1 du code de l’urbanisme. 7 Art. L. 201-1 du code de l’urbanisme.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 ## locatifs sociaux, la décision de préemption peut ne mentionner que les dispositions de ladite délibération1.
 
@@ -743,7 +713,6 @@ Ce droit de préemption « régulation des marchés fonciers et immobiliers » n
 [^4]: 4 Ibid.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Ces secteurs seraient fixés en tenant compte du niveau et de l’évolution des prix de vente et de leur incidence sur la réalisation des objectifs précités, dans des conditions fixées par décret en Conseil d’État.
 
@@ -760,7 +729,6 @@ Le DPU « régulation des marchés fonciers et immobiliers » ne pourrait, par d
 [^1]: 1 La loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, dite loi « Climat-résilience », a renforcé les observatoires de l’habitat et du foncier sur mis en place dans tout territoire disposant d’un programme local de l’habitat. Ces observatoires ont « notamment pour mission d’analyser la conjoncture des marchés foncier et immobilier ainsi que l’offre foncière disponible » (art. L. 302-1 du code de la construction et de l’habitation).
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 ## autre bénéficiaire, du moment que l’utilisation envisagée répond à ces objectifs.
 
@@ -783,7 +751,6 @@ Face à cette situation, l’efficacité de l’outil constitué par le droit de
 [^1]: 1 Étude d’impact, p. 63. 2 Étude d’impact, p. 52. 3 Art. L. 213-4 du code de l’urbanisme.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Théoriquement, un bien proposé à la vente à un prix manifestement disproportionné par rapport aux valeurs de marché locales devrait donc déjà pouvoir être acquis par la collectivité, dans le cadre de l’exercice du droit de préemption urbain « classique », à un coût en accord avec ces valeurs de marché.
 
@@ -804,7 +771,6 @@ Par le même amendement, la commission a également prévu que l’État devrait
 [^1]: 1 Cf. p. 61-62 de l’étude d’impact.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 S’agissant d’un dispositif fortement innovant, la commission a souhaité que soit remis au Parlement un bilan de l’expérimentation, afin de disposer d’éléments d’analyse en vue d’une éventuelle prorogation ou pérennisation du dispositif, au-delà du délai actuellement prévu (amendement COM-196 des rapporteures).
 
@@ -827,7 +793,6 @@ La commission n’a pas modifié les dispositions relatives à l’allongement d
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Article 3 bis (nouveau) Accélération de la cession par l’État de biens immobiliers aux communes
 
@@ -846,14 +811,12 @@ Afin de lever des blocages et retards qui en relèvent parfois que de l’inerti
 [^1]: 1 Art. L. 2141-1 et 2141-2 du code général de la propriété des personnes publiques.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 ## bien pourra être effective, compte tenu des divers avis, décisions et autorisations nécessaires.
 
 La commission a adopté l’article ainsi rédigé.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Article 3 ter (nouveau) Exemption des logements sociaux du décompte de la consommation
 
@@ -872,7 +835,6 @@ Ces objectifs doivent ensuite être territorialisés et déclinés dans les docu
 [^1]: 1 Loi 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains. 2 Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. 3 1° du III de l’article 194 de la même loi « Climat-résilience ». 4 Articles L. 4251-1, L. 4424-9 et L. 4433-7 du code général des collectivités territoriales et article L. 123-1 du code de l’urbanisme. 5 3° du III de l’article 194 de la loi « Climat-résilience ». 6 5° du IV de l’article 194 de la loi « Climat-résilience ».
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Ces contraintes mettent en péril la capacité des communes à satisfaire aux obligations de la loi « SRU » en matière de logement social. En effet, les capacités de production de logements sociaux dans les zones déjà urbanisées sont très restreintes : elles sont par définition résiduelles en constructions nouvelles (uniquement dans des « dents creuses »), tandis que la production de logements sociaux par requalification de bâtiments existants est rendue difficile par le coût de ce type d’opérations, souvent peu compatible avec le coût de sortie souhaité des logements ainsi produits.
 
@@ -887,7 +849,6 @@ La commission a adopté l’article ainsi rédigé.
 [^2]: 2 III ter de l’article L. 302-5 du code de la construction et de l’habitation.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 ### CHAPITRE II
 
@@ -918,7 +879,6 @@ Comme toutes les décisions administratives, les décisions relatives aux autori
 [^1]: 1 Art. L. 411-2 du code des relations entre le public et l’administration.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Conformément au droit commun, le recours gracieux ou hiérarchique doit être introduit dans le délai imparti pour l’introduction du recours contentieux1 ; l’introduction d’un tel recours dans le délai imparti pour l’introduction d’un recours contentieux interrompt le délai de recours contentieux, qui recommence à courir lorsque le recours gracieux et, le cas échéant, le recours hiérarchique, ont été rejetés2. Par dérogation au droit commun, le silence gardé pendant plus de deux mois sur un recours administratif par l’administration concernée vaut décision de rejet3.
 
@@ -935,7 +895,6 @@ Depuis 2019, en application de la loi « ELAN », les demandes de référé-susp
 [^2]: 2 Idem. 3 Art. L. 411-7 du code des relations entre le public et l’administration. 4 Art. L. 511-1 à L. 555-2 du code de justice administrative, notamment art. L. 521-1. 5 Art. L. 521-1 du code de justice administrative. 6 Art. L. 523-1 du code de justice administrative. 7 Art. L. 600-3 du code de l’urbanisme.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 ## 2) Les conditions et délais de recours contre les autorisations d’urbanisme sont identifiés par les acteurs comme un frein important à la production de logements
 
@@ -954,7 +913,6 @@ Plus récemment, dans la lignée du rapport au ministre de la cohésion des terr
 [^4]: 4 Propositions pour un contentieux des autorisations d’urbanisme plus rapide et plus efficace, janvier 2018. 5 Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique. 6 Art. L. 600-7 du code de l’urbanisme.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 ## Les délais de recours et de jugement ont également été progressivement encadrés, par le biais de la limitation de l’introduction de recours multiples relatifs à une même décision d’urbanisme. Ainsi :
 
@@ -977,7 +935,6 @@ Dans la lignée de ces simplifications, les dispositions réglementaires ont ég
 [^1]: 1 Art. L. 600-8 du code de l’urbanisme. 2 Art. L. 600-5 du code de l’urbanisme. 3 Art. L. 600-5-1 du code de l’urbanisme.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 -le délai de jugement a été plafonné à 10 mois (en premier instance et en appel) pour les recours contre les permis de construire comportant plus de deux logements et les permis d’aménager un lotissement (art. R. 600-6 du code de l’urbanisme), mais aussi, depuis 2022, pour les décisions refusant la délivrance de ces autorisations ;
 
@@ -996,7 +953,6 @@ L’article introduit, sur le modèle de la disposition introduite par la loi «
 [^3]: 3 Cf. par exemple Conseil d’État, 6ème / 1ère SSR, 15/04/2016, 375 132. 4 Conseil d’État, 5ème et 6ème chambres réunies, 09/11/2018, 409 872.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 ## B. Une réduction des délais de recours en matière d’urbanisme
 
@@ -1019,7 +975,6 @@ Si la présomption d’urgence pour demander, en référé, la suspension de la 
 [^1]: 1 Cf. ci-dessus.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 En outre, un aboutissement favorable de la requête en référé-suspension ne présumerait pas de celui qui sera réservé à la requête au fond, et n’accélèrerait pas le traitement de cette dernière.
 
@@ -1042,7 +997,6 @@ Le maître d’ouvrage transmet à l’autorité compétente un dossier de prés
 [^1]: 1 Art. L. 300-2 du code de l’urbanisme.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 ## la concertation, au maître d’ouvrage, à qui il appartient d’indiquer la manière dont il prend en compte les observations et propositions ressortant de la concertation. Ce document est joint à la demande de permis.
 
@@ -1061,7 +1015,6 @@ L’amendement COM-202 des rapporteures, adopté par la commission, crée ainsi 
 [^1]: 1 Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Enfin, s’inspirant des assouplissements introduits pour accélérer la réalisation des infrastructures nécessaires à l’organisation des Jeux Olympiques et Paralympiques à Paris en 20241, mais aussi, plus récemment, pour les projets menés dans le cadre d’une opération d’intérêt national ou d’une grande opération d’urbanisme2 – notamment au bénéfice des 22 « Territoires engagés pour le logement » désignés par le Gouvernement en février 2024 pour être les laboratoires d’un « choc d’offre » dans le secteur du logement –, la commission a permis, dans les territoires où l’accès au logement est particulièrement difficile (zones tendues et communes en forte croissance démographique), que soit fait usage de la procédure de participation du public par voie électronique, en lieu et place de l’enquête publique, lorsque la consultation du public est requise au titre du code de l’environnement. Elle a pour cela adopté l’amendement COM-203 des rapporteures.
 
@@ -1070,7 +1023,6 @@ La commission a adopté l’article ainsi modifié.
 [^1]: 1 Art. 9 de la loi n° 2018-202 du 26 mars 2018 relative à l’organisation des jeux Olympiques et Paralympiques de 2024. 2 Art. 50 de la loi n° 2024-322 du 9 avril 2024 visant à l’accélération et à la simplification de la rénovation de l’habitat dégradé et des grandes opérations d’aménagement.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Article 4 bis (nouveau) Suppression de la protection au titre des abords
 
@@ -1093,14 +1045,12 @@ Contrairement à la protection au titre des abords dans un périmètre délimit�
 En outre, la notion de covisibilité obéit à des règles souvent mal comprises par les pétitionnaires, et dont le bien-fondé peut être contesté (c’est le bâtiment dans son entier qui est pris en considération, et non pas seulement la partie impactée par les travaux).
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 La commission a donc adopté un amendement COM-49 pour supprimer ces périmètres de protection par défaut. Afin, cependant, de ne pas priver de protection les immeubles actuellement protégés à ce titre, dans l’attente d’une éventuelle délimitation d’un périmètre de protection ad hoc, l’application de la mesure est différée au 1er janvier 2027.
 
 La commission a adopté l’article ainsi rédigé.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Article 4 ter (nouveau) Avis des architectes des bâtiments de France
 
@@ -1119,7 +1069,6 @@ En effet, dans l’instruction de la demande, l’ABF s’assure uniquement « d
 [^1]: 1 Chiffres fournis par le ministère de la Transition écologique, 2023 (environ 490 000 demandes sur un total d’un peu plus d’1,5 million). 2 https://www.google.com/url ?sa=t&source=web&rct=j&opi=89 978 449&url= https://www.culture.gouv.fr/Media/Medias-creation-rapide-Ne-pas-supprimer/MaletteABFv6.pdf&v ed=2ahUKEwjezJO32cGGAxWVFVkFHQi_D5IQFnoECBQQAw&usg=AOvVaw2YeT1vHYZqd67 IO1MnsUlC 3 Chiffres 2020 ; le nombre de dossiers transmis pour instruction aux ABF aurait cependant augmenté de manière significative depuis cette date.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Afin de permettre une meilleure prise en compte des problématiques d’accès au logement et une meilleure prévisibilité des avis des ABF, la commission a adopté un amendement COM-207 qui prévoit que l’ABF devra également prendre en compte, dans ses avis, les objectifs nationaux et, le cas échéant, locaux, d’accès au logement, et que les avis des ABF rendus à compter du 1er janvier 2024 seront rendus publics.
 
@@ -1128,7 +1077,6 @@ La commission a adopté l’article ainsi rédigé.
 [^1]: 1 Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique. 2 Loi n° 2023-175 du 10 mars 2023 relative à l’accélération de la production d’énergies renouvelables.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Article 5 Assouplissement des conditions de modification des règles d’urbanisme
 
@@ -1161,7 +1109,6 @@ Visant à favoriser la planification stratégique de l’aménagement du territo
 [^1]: 1 Art. L. 151-1 à 43 du code de l’urbanisme.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Obligatoires pour toute nouvelle zone ouverte à l’urbanisation (AU)1, dans lesquelles elles permettent d’organiser de manière cohérente et, dans certains cas, par tranches l’urbanisation de ces zones, elles peuvent également être utilisées sur des secteurs déjà urbanisés (U), notamment dans le cadre de projets de recomposition ou de renouvellement2.
 
@@ -1178,7 +1125,6 @@ Elles peuvent d’ailleurs, ainsi que mentionné ci-dessus, ne pas comporter de 
 [^1]: 1 Art. L. 151-6-1 du code de l’urbanisme. 2 1° du I de l’article L. 151-7 du code de l’urbanisme. Des OAP définissent également obligatoirement une stratégie de mise en valeur des continuités écologiques (art. L. 151-6-2 du code de l’urbanisme). En cas d’absence de schéma de cohérence territoriale (SCoT), elles comportent également obligatoirement des orientations relatives à l’équipement commercial, artisanal et logistique (art. L. 151-6 du code de l’urbanisme). 3 Art. 5. 151-6 du code de l’urbanisme. 4 Art. 5. 151-8 du code de l’urbanisme.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 ## En revanche, l’inclusion de nouvelles OAP passe nécessairement par une modification « classique » du PLU1.
 
@@ -1205,7 +1151,6 @@ Elle est actuellement mobilisable lorsque le projet de modification envisagé4 :
 [^1]: 1 Articles L. 153-36 du code de l’urbanisme (voire, dans le cas où une OAP vaut création d’une zone d’aménagement concerté, par une révision du PLU (art. L. 151-31 du code de l’urbanisme). 2 Art. L. 153-31 à 35 du code de l’urbanisme. 3 Art. L. 153-47 du code de l’urbanisme. 4 Art. L. 153-45 du code de l’urbanisme. 5 Art. L. 153-41 du code de l’urbanisme. 6 Art. L. 151-28 du code de l’urbanisme. 7 Art. L. 153-48 du code de l’urbanisme. 8 Art. L. 153-31 du code de l’urbanisme.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 -porte uniquement sur la rectification d’une erreur matérielle.
 
@@ -1226,7 +1171,6 @@ Les règles d’urbanisme contenues dans les documents du lotissement (règlemen
 [^1]: 1 Art. 194 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. 2 Art. L. 442-2 du code de l’urbanisme. 3 Comme c’est le cas depuis 1978, en application du décret du 7 juillet 1977. Cette nature réglementaire des clauses urbanistiques du cahier des charges non approuvée a été reconnue par le Conseil d’État en 1989 (CE 1989, Commune de Reichstett). Cf. ci-dessous pour les conséquences de cette reconnaissance. 4 Art. L. 442-9 du code de l’urbanisme.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 ## En outre, les règles d’urbanisme contenues dans les documents du lotissement peuvent être modifiées :
 
@@ -1243,7 +1187,6 @@ Tirant les conséquences de la nature réglementaire des règles d’urbanisme c
 [^4]: 4 Cf. ci-dessus. 5 Loi n° 2014-366 du 24 mars 2014 pour l’accès au logement et un urbanisme rénové.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 En revanche, les droits et obligations régissant les rapports entre colotis (dans le cahier des charges du lotissement) et le mode de gestion des parties communes ne sont pas concernées par ces limitations de durée. Alors que la loi ALUR avait également cherché à approfondir les mécanismes de caducité des clauses contractuelles (non règlementaires) du cahier des charges non approuvé d’un lotissement, cette disposition s’est révélée juridiquement fragile en raison des atteintes qu’elle pouvait porter à la liberté contractuelle, constitutionnellement protégée. Par amendement adopté en séance au Sénat, cette disposition a donc été supprimée par la loi ELAN1.
 
@@ -1264,7 +1207,6 @@ Le texte :
 [^1]: 1 Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 ## C. La création d’un nouvel outil d’aménagement, l’opération de transformation urbaine (OTU)
 
@@ -1283,7 +1225,6 @@ La commission considère que toutes les mesures permettant aux maires de facilit
 [^1]: 1 https://www.notre-environnement.gouv.fr/themes/societe/le-mode-de-vie-des-menages-ressources/a rticle/logement-et-artificialisation-des-sols#La-consommation-d-espace-par-l-habitat, consulté le 15 mai 2024. 2 Chiffre cité par l’étude d’impact, p. 81. 3 Cf. par exemple le sondage Kantar pour La Fabrique de la Cité, juin 2022, d’après lequel 79 % des Français préfèrent l’habitat individuel à l’habitat collectif.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 d’urbanisme figurant dans les documents du lotissement semble bel et bien nécessaire pour permettre à la puissance publique, mais aussi aux colotis qui le souhaitent, de surmonter les minorités de blocage au sein des lotissements, il conviendra que ces évolutions s’opèrent dans le dialogue avec les habitants de ces quartiers.
 
@@ -1292,7 +1233,6 @@ La commission a adopté un amendement rédactionnel COM-205 des rapporteures.
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Article 5 bis (nouveau) Extension de dérogations au PLU au-delà des seules zones tendues
 
@@ -1315,7 +1255,6 @@ L’article L. 152-6 du code de l’urbanisme permet à l’autorité compétent
 Des dérogations supplémentaires peuvent en outre être accordées pour les constructions contribuant à la qualité du cadre de vie par la création d’espaces extérieurs (15 % des règles relatives au gabarit) et pour les constructions présentant un intérêt public du point de vue de la qualité, de l’innovation ou de la création architecturales (5 % des règles relatives au gabarit et à la surface constructible).
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Ces dérogations, qui visent à lever certaines rigidités des documents d’urbanisme pour favoriser la création de logements dans les zones tendues pour le logement, notamment celles où le foncier constructible est rare, pourraient en réalité trouver à s’appliquer bien plus largement que dans les seules zones tendues.
 
@@ -1328,7 +1267,6 @@ La commission a adopté l’article ainsi rédigé.
 [^1]: 1 Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Article 5 ter (nouveau) Parkings des logements locatifs sociaux
 
@@ -1347,12 +1285,10 @@ Afin de mieux s’adapter aux réalités et besoins territoriaux, la commission 
 [^1]: 1 Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 La commission a adopté l’article ainsi rédigé.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Article 5 quater (nouveau) Précision de la notion de proximité de place de stationnement dans le PLU
 
@@ -1367,7 +1303,6 @@ Afin de mieux sécuriser les porteurs de projets, la commission a adopté un ame
 La commission a adopté l’article ainsi rédigé.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Article 6 Permis d’aménager multisites
 
@@ -1386,7 +1321,6 @@ Le permis d’aménager est également requis pour les lotissements dès lors qu
 [^1]: 1 La demande de permis d’aménager peut, si les travaux d’aménagements impliquent la démolition de constructions ou la réalisation de constructions sur le terrain, porter également sur le projet de démolition ou de construction (art. L. 441-1 à 3 du code de l’urbanisme). 2 Art. R. 421-19 du code de l’urbanisme. 3 Art. R. 421-20 et 21 du code de l’urbanisme. 4 Réponse écrite de la DHUP. 5 Art. L. 442-2 et a) de l’art. R. 421-19 du code de l’urbanisme.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Ces lotissements ne peuvent actuellement, aux termes de l’article L. 442-1 du code de l’urbanisme, que concerner des unités foncières contigües. Les lotissements au sens du code de l’urbanisme peuvent avoir pour objet la création d’habitations, de jardins ou d’établissements publics et commerciaux1.
 
@@ -1411,7 +1345,6 @@ L’article abroge également les deux dispositions législatives permettant la 
 [^1]: 1 Art. R. 315-1 du code de l’urbanisme. 2 Loi n° n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique. 3 Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale. 4 Étude d’impact, p. 97.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 ## III. La position de la commission – Un élargissement utile du permis d’aménager multisites
 
@@ -1424,7 +1357,6 @@ Elle a adopté un unique amendement de précision COM-206 des rapporteures, qui 
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Article 6 bis (nouveau) Suppression de l’étude obligatoire d’optimisation de la densité
 
@@ -1447,7 +1379,6 @@ La commission a adopté les deux amendements identiques COM-9 et COM-42 qui supp
 La commission a adopté l’article ainsi rédigé.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 ### CHAPITRE III
 
@@ -1480,7 +1411,6 @@ Les plafonds sont les mêmes que ceux définis pour l’investissement Pinel.
 Pour les baux conclus en 2024, les plafonds de ressources et les plafonds de loyer sont les suivants (source étude d’impact) :
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Cette offre de logement est limitée aux communes appartenant aux zones tendues.
 
@@ -1503,7 +1433,6 @@ Dans ce but, le CCH (articles L. 421-1, L. 422-2 et L. 422-3) leur permet de cr�
 Par ailleurs, les sociétés de vente HLM (articles L. 411-2 et L. 422-4 du CCH) ne sont pour l’instant pas autorisées à acquérir en bloc des LLI auprès des filiales créées par les bailleurs sociaux pour les revendre à la découpe à des particuliers comme elles peuvent le faire pour les LLS afin de faciliter leur vente et de permettre aux bailleurs de récupérer leurs fonds plus rapidement.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Il est à noter que seul Action Logement a pour l’instant créé une telle société de vente HLM, l’opérateur national de vente (ONV). CDC Habitat n’y a pas recours et passe par une GIE interne au groupe.
 
@@ -1532,7 +1461,6 @@ Nonobstant ces limites, la facilitation des avances est quant à elle bienvenue 
 La commission a adopté un amendement (COM-187) des rapporteurs.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 En premier lieu, il vise à s’assurer qu’une avance en compte courant consenti par un organisme HLM ne serait pas de nature à menacer sa viabilité ou à aller à l’encontre d’un protocole de prévention ou de consolidation conclue avec la CGLLS. Il impose donc l’information de cette dernière.
 
@@ -1541,7 +1469,6 @@ En second lieu, il permet aux organismes de logements sociaux d’être gestionn
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Article 8 Revalorisation exceptionnelle des loyers à la relocation dans le parc social
 
@@ -1572,7 +1499,6 @@ Par exception, en application de l’article 71 de la loi de finances pour 2024,
 Une autre exception existe lorsque le bailleur fait l’objet d’un plan de redressement piloté par la Caisse de garantie du logement locatif social (CGLLS). Une augmentation de 5 % en sus de l’IRL est alors possible.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Dans la majorité des cas, les loyers pratiqués sont identiques ou très proches des plafonds autorisés.
 
@@ -1601,7 +1527,6 @@ Il s’agit donc de permettre aux bailleurs sociaux de s’affranchir, uniquemen
 Cette faculté pourrait s’exercer sans avenant à la convention APL initiale et cette mesure serait d’application directe sans nécessiter de décret d’application.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Cette faculté pourra s’exercer en une fois et/ou à chaque relocation.
 
@@ -1632,7 +1557,6 @@ Cependant, cela ne peut pas et ne doit pas conduire à faire payer aux locataire
 Le parc le plus ancien aux loyers les plus faibles présente en outre un enjeu social particulier sur lequel les associations de lutte contre le mal-logement ont alerté les rapporteurs puisque c’est lui qui accueille les ménages les plus précaires et prioritaires. Autoriser la réévaluation sans condition des loyers de ce parc présente donc un nouveau risque d’exclusion des plus fragiles, alors que ce public a déjà du mal à accéder au logement social.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 On peut enfin s’inquiéter de l’impact d’une telle mesure sur la mobilité à l’intérieur du parc si un locataire quitte un logement par exemple pour un plus petit qui pourrait être plus cher.
 
@@ -1647,7 +1571,6 @@ Par ailleurs, la commission a adopté deux amendements de simplification de M. M
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Article 9 Faciliter les opérations immobilières des bailleurs sociaux
 
@@ -1670,7 +1593,6 @@ Les organismes HLM peuvent acquérir à due concurrence de leur apport des logem
 Les organismes HLM n’ont pas l’autorisation de réaliser des avances en compte courant au profit de ces SCCV.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 À ce jour, selon les informations recueillies par vos rapporteurs et sans que l’on dispose de chiffres, l’utilisation de ce dispositif juridique est très limitée en dehors de grands groupes comme CDC Habitat et Action Logement pour lequel il reste néanmoins marginal.
 
@@ -1695,7 +1617,6 @@ La loi limite la part maximale de logements privés pouvant être vendus dans ce
 Là aussi, ce dispositif semble rarement utilisé.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 ## D. Les organismes HLM sont soumis à des opérations lourdes et désuètes pour certaines opérations
 
@@ -1722,7 +1643,6 @@ L’article 9 vise à clarifier le cadre juridique pour l’instant peu pratiqu�
 -Le calcul de la part maximale de logements sociaux seraient calculés non plus en nombre de logements mais en surface de plancher ;
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 -Cette surface de logements LLS et LLI marque également la limite de la participation capitalistique des organismes HLM dans la SCCV ;
 
@@ -1753,7 +1673,6 @@ Il propose ensuite de faire passer de 30 à 50 % le volume maximum de logements 
 L’article 9 procède à plusieurs simplifications.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Il supprime l’accord préalable du préfet sur les prises de participation des organismes HLM aux sociétés d’aménagement et de leur permettre de leur consentir des avances en compte courant à partir de leurs fonds « hors SIEG ».
 
@@ -1782,7 +1701,6 @@ La commission a adopté sur proposition des rapporteurs plusieurs amendements vi
 La commission a procédé à deux modifications de principe considérant que les bailleurs sociaux ne devaient pas devenir de banals promoteurs privés et qu’il ne fallait pas mélanger les métiers. Elle a ainsi supprimé la possibilité de vendre en VEFA inversée à des particuliers pour ne conserver que la vente en bloc aux professionnels. Elle a également estimé que les opérations de démembrements de copropriété ne devaient pas non plus conduire à des opérations en dehors du champ social en valorisant par exemple l’usufruit de logements sociaux en zone tendue.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Concernant les aspects techniques, la commission a rétabli le calcul des parts des SCCV en nombre de logements, l’ensemble des acteurs HLM estimant la nouvelle solution plus compliquée et non cohérente avec le décompte fiscal des logements intermédiaires.
 
@@ -1799,7 +1717,6 @@ Enfin, la commission a adopté quatre amendements identiques (COM-2, COM-78, COM
 En la matière, la règle générale, définie par l’article L. 1524-5 du CGCT, prévoit que, à peine de nullité, toute prise de participation directe d’une société d’économie mixte locale dans le capital d’une autre société fait préalablement l’objet d’un accord exprès des collectivités territoriales et de leurs groupements actionnaires disposant d’un siège au conseil d’administration ou au conseil de surveillance en application du premier alinéa. Il en est de même pour la constitution d’un groupement d’intérêt économique par une société d’économie mixte locale, par une société qu’elle contrôle ou par un groupement d’intérêt économique dont elle détient une part du capital ou des droits de vote. Les prises de participation indirectes qui confèrent à une société contrôlée par une société d’économie mixte locale ou à un groupement d’intérêt économique dont une part de capital ou des droits de vote est détenue par une société d’économie mixte locale au moins 10 % du capital ou des droits de vote d’une société sont également soumises à cet accord préalable. Les autres prises de participation indirectes font l’objet d’une information par le représentant de la collectivité territoriale ou du groupement actionnaire à la prochaine assemblée délibérante.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 En conséquence, aujourd’hui, la création d’une filiale par une SEM suppose l’accord préalable des assemblées délibérantes de chaque collectivité membre de son conseil d’administration sous peine de nullité (instaurée par la loi 3DS). Si ce dispositif peut se comprendre pour les filiales « classiques », il s’avère qu’il ralentit considérablement la constitution de société de projets. Ainsi, lorsqu’une Sem souhaite se positionner sur une opération immobilière, elle peut mettre près d’un an avant de récolter la délibération d’accord de l’ensemble de ses actionnaires (allant jusque 18 actionnaires), tandis que le secteur privé peut réaliser une société de projet en quelques semaines.
 
@@ -1808,7 +1725,6 @@ La commission a donc considéré que cet amendement offre une simplification imp
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 ### CHAPITRE IV
 
@@ -1837,7 +1753,6 @@ Action Logement doit participer à hauteur de 25 % des attributions annuelles à
 De fait, plus de la moitié des ménages reconnus prioritaires au titre du DALO ont un emploi.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 L’étude d’impact indique sur 36 départements prioritaires (comptant plus de 50 ménages reconnus DALO), les préfets ont conclu des conventions avec Action Logement, en application de l’article L. 313-26-2 du CCH, dans 18 départements.
 
@@ -1870,7 +1785,6 @@ Ils peuvent le faire auprès des bailleurs sociaux en application de l’article
 L’État peut faire de même auprès des intercommunalités dans le cadre des conventions de délégation des aides à la pierre dès lors que celle-ci prend la responsabilité des attributions DALO et supporte les éventuelles pénalités (L. 301-5-1 CCH).
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 ## II. Le dispositif envisagé – Délégation à Action Logement et simplification de la clause de précarité
 
@@ -1899,7 +1813,6 @@ Il ouvre la possibilité pour un employeur de recourir, via une convention avec 
 Cet amendement élargit les possibilités de délégation du contingent préfectoral pour loger les travailleurs prioritaires dans le cadre de conventions avec les autres bailleurs sociaux qu’Action Logement et les sociétés d’économie mixte (SEM) ainsi qu’avec des entreprises bénéficiant de réservations. Précisons que c’était déjà le cas, mais dans la partie réglementaire du code pour les bailleurs sociaux, et que c’est déjà prévu pour les EPCI dans la partie législative du code.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 L’amendement doit permettre ensuite à des employeurs, établissements publics, de pouvoir garantir les emprunts des bailleurs et acquérir les droits de réservation associés. Dans le cas contraire, un employeur, par exemple la RATP, qui consacre une partie de son foncier au logement ne pourra y loger qu’une minorité de ses salariés.
 
@@ -1914,14 +1827,12 @@ La commission a adopté un second amendement COM-94 de M. Menonville qui a pour 
 L’objectif est ici de permettre aux acteurs institutionnels du LLI, comme CDC Habitat, de sous-louer "en bloc" des logements à des employeurs publics ou privés des logements pour en garantir la jouissance à leurs agents ou salariés dans le cadre d’accords durables et ayant une certaine échelle, comme l’a fait CDC Habitat avec les CHU de Bordeaux ou de Montpellier. Ce serait évidemment de nature à apporter une sécurité et un cadre de moyen terme favorable à ce type d’investissements et au développement du LLI.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Comme le souligne l’exposé des motifs, une telle faculté existe déjà dans le logement social (L.442-8 CCH).
 
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Article 10 bis (nouveau) Possibilité pour les établissements de santé de prendre des participations
 
@@ -1946,7 +1857,6 @@ Cet amendement rapproche les établissements publics de santé :
 La commission a adopté cet article additionnel après l’article 10.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Article 11 Sévériser les critères de fin de droit dans le parc social en zone tendue
 
@@ -1977,7 +1887,6 @@ L’attribution d’un logement social est conditionnée au respect d’un plafo
 Depuis 2018, en application de l’article L. 442-5-2 du CCH, les commissions d’attribution des logements (CAL) sont également chargées d’examiner l’occupation des logements et sont devenues des CALEOL. Dans les zones tendues, elles procèdent à cet examen tous les trois ans. Il revient aux bailleurs de transmettre à la CALEOL les dossiers des locataires qui sont dans une des situations suivantes :
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 - sur-occupation du logement telle que définie à l’article L. 822-101 ;
 
@@ -2012,7 +1921,6 @@ Afin de réaliser son objectif d’accélérer la mobilité dans le parc social 
 [^1]: 1 La norme d’occupation est d’une pièce de séjour, une pièce pour un couple ou un parent isolé, une pièce pour deux enfants de même sexe ou de moins de 7 ans, sinon une pièce par enfant.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Dans ce cas, le bail prendrait fin 18 mois après le 1er janvier de l’année qui suit cette constatation.
 
@@ -2043,7 +1951,6 @@ Mais le gouvernement n’est pas à même d’indiquer combien parmi eux seraien
 Les éléments transmis par CDC Habitat conforte cette incertitude. Dans le parc social de ce bailleur (180 000 logements), seuls sept locataires auraient des ressources supérieures à 150 % du plafond. En appliquant un seuil de 120 % et compte tenu des critères de protection, seuls dix à vingt locataires seraient concernés.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Cela fait tomber, s’il en était besoin, le mythe d’un logement social occupé par un grand nombre de Français aisés qui n’auraient aucun droit à y résider.
 
@@ -2062,7 +1969,6 @@ La commission a également adopté l’amendement COM-117 de M. Menonville qui p
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Article 12 Renforcer l’impact du supplément de loyer de solidarité (SLS)
 
@@ -2095,7 +2001,6 @@ Au total, le SLS représente 133 millions annuels supplémentaires, dont seuls 2
 [^1]: 1 Décret n° 58-1470 du 31 décembre 1958.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 <!-- tableau id=p097-t100 pages=97 -->
 - **Titre** : Tableau - SLS : total des revenus annuels à partir duquel il s’applique (province)
@@ -2134,7 +2039,6 @@ Au total, le SLS représente 133 millions annuels supplémentaires, dont seuls 2
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 ## B. Les exceptions
 
@@ -2181,7 +2085,6 @@ Le SLS ne s’applique pas aux immeubles à loyer moyen (ILM) Outre-mer (L. 441-
 Le SLS ne s’applique pas non plus aux logements ayant bénéficié d’une subvention de l’Agence nationale de l’habitat (ANAH).
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 ## II. Le dispositif envisagé – Le renforcement du SLS comme solution pour lutter contre la baisse de la mobilité dans le parc social
 
@@ -2216,7 +2119,6 @@ L’impact financier n’est pas précisé, car le barème du SLS et tout partic
 Cette mesure aurait un impact assez important puisque 131 000 nouveaux ménages devraient s’acquitter d’un SLS et on peut penser que les 80 000 se trouvant au-delà de 120 % devraient s’acquitter d’un montant plus important.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Toutefois, le ministère du logement a indiqué aux rapporteurs que le SLS perçu sur les locataires dépassant les plafonds de moins de 20 % serait inférieur à 10 euros par mois, mais il n’est pas à même d’indiquer l’impact global car il dépendra de la révision du barème du SLS qui se fera par voie réglementaire.
 
@@ -2245,14 +2147,12 @@ Il s’agit de plus de n’appliquer le SLS qu’aux plafonds de loyer PLUS et d
 Il s’agit ensuite d’éviter des effets de seuil malheureux et qu’une prime exceptionnelle, telle que la prime de partage de la valeur (prime Macron) qui est désormais imposable, ne conduise au paiement d’un surloyer, ce que visait à éviter le seuil de déclenchement à 120 % des plafonds. Le gouvernement ne peut pas reprendre d’une main ce qu’il incite les entreprises à donner de l’autre.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Enfin, l’amendement rétablit la possibilité pour les maires de définir dans leur PLH des zones où le SLS ne s’applique pas. C’est d’autant plus nécessaire qu’outre le retrait de cette prérogative, le décret portant sur les résidences soumises à enjeu de mixité sociale, qui est sensé la remplacer, n’est toujours pas paru et qu’aucun projet n’a été communiqué aux rapporteurs à l’occasion des travaux préparatoires.
 
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Article 13 Élargissement du bail mobilité au parc de logements sociaux
 
@@ -2285,7 +2185,6 @@ En effet, le marché locatif français subit l’attraction pour la location tou
 [^1]: 1 Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 ## B. Le bail mobilité n’est pas autorisé dans le parc social
 
@@ -2318,7 +2217,6 @@ Cette extension nécessite certaines adaptations :
 -une attribution sans passer par le processus normal pour un logement social nue de longue durée.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Par ailleurs, il pourra être mis en œuvre non seulement par les organismes HLM mais aussi par les collectivités territoriales et les sociétés d’économie mixte (SEM) de construction et de gestion de logements sociaux. C’est le sens du nouvel article L. 353-23 du CCH.
 
@@ -2339,7 +2237,6 @@ La commission a donc approuvé cette souplesse supplémentaire tout en regrettan
 La commission a adopté l’article sans modification.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Article 13 bis (nouveau) Création des résidences à vocation d’emploi
 
@@ -2364,7 +2261,6 @@ Par ailleurs, les employeurs pourraient prendre en location les logements dans l
 La commission a adopté cet article additionnel.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Article 14 Simplifier la vente de logements sociaux en transférant l’autorisation
 
@@ -2391,7 +2287,6 @@ Depuis 2020, l’Agence nationale du contrôle du logement social (ANCOLS) assur
 [^1]: 1 Loi n° 65-556 du 10 juillet 1965 relative à l’acquisition d’habitation à loyer modéré à usage locatif par les locataires. 2 Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 ## B. Le cadre juridique
 
@@ -2402,7 +2297,6 @@ En application de l’article L. 443-7 du CCH1, cette vente HLM peut se faire so
 [^1]: 1 Article 106 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et la simplification de l’action publique locale.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Pour mémoire, les organismes d’habitations à loyer modéré peuvent également vendre des logements ou des ensembles de logements construits ou acquis depuis plus de dix ans à travers un contrat de location-accession et un contrat de vente d’immeuble à rénover.
 
@@ -2419,7 +2313,6 @@ L’article 14 propose de supprimer les avis spécifiques du préfet et du maire
 Une information sera toutefois donnée sur la nature particulière de cette vente et lorsque les ventes HLM donnent lieu à l’application différée du statut de la copropriété.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Plus fondamentalement, l’article prévoit de supprimer le rôle des préfets dans les ventes hors CUS, dite « au fil de l’eau », en faisant des maires les seuls décideurs, qu’ils soient déficitaires au titre de loi SRU ou non. Ce rôle sera dévolu de plein droit aux métropoles qui pouvaient déjà bénéficier d’une délégation.
 
@@ -2442,7 +2335,6 @@ Elle a tout d’abord adopté l’amendement COM-183 des rapporteurs afin de sou
 Elle a ensuite adopté les COM-197 des rapporteurs et COM-120 de M. Menonville qui ont pour but de favoriser l’accession sociale à la propriété en permettant aux bailleurs sociaux de proposer des prix de vente HLM décotés, jusqu’à 20 %, pour les locataires de logements sociaux du bailleur-vendeur.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Enfin, la commission a adopté l’amendement CPM-91 de M. Menonville afin de permettre que les logements sociaux vendus « en bloc » ne soient plus soumis à des maxima de loyers et à une attribution sous condition de ressources. Il s’agit de corriger un point laissé de côté lors de la loi « ÉLAN ».
 
@@ -2455,7 +2347,6 @@ Ceci étant, dans ce cas, dans les logements occupés, les baux et la convention
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 Article 15 (nouveau) Faciliter le développement des sociétés immobilières
 
@@ -2482,7 +2373,6 @@ L’article a également pour objet de permettre la combinaison du bail réel so
 La commission a adopté cet article additionnel.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 # TRAVAUX EN COMMISSION
 
@@ -2499,7 +2389,6 @@ Nous examinerons la semaine prochaine deux propositions de loi – la première 
 Si le saucissonnage peut être une tactique parlementaire efficace, en situation de majorité relative, elle ne permet pas de présenter au Parlement la vision stratégique du Gouvernement pour le logement dans notre pays, si tant est que le Gouvernement ait une telle vision. Personnellement, je le regrette.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 Alors que la France est confrontée à une grave crise du logement, le Gouvernement a pris des mesures qui aggravent la situation en cassant l’investissement locatif et en freinant l’accession à la propriété. Il poursuit sa politique d’affaiblissement des bailleurs sociaux au travers de la réduction de loyer de solidarité (RLS) et laisse le HCSF prendre des mesures contraignantes sur le crédit immobilier dans un marché déjà gelé par la hausse des taux !
 
@@ -2512,7 +2401,6 @@ Quand j’examine le projet de loi que vous nous soumettez, le doute m’assaill
 Vous voulez redonner des marges de manœuvre aux bailleurs sociaux tant financièrement que réglementairement, en facilitant les ventes de patrimoine, la copromotion, la vente en l’état futur d’achèvement (Vefa) inversée, la production de logements intermédiaires, l’usufruit locatif social, ce qui est assurément utile, mais aussi en autorisant des augmentations exceptionnelles de loyers dans le parc social. Pourtant, le Gouvernement n’a-t-il pas fait voter deux lois de plafonnement des revalorisations de loyers pour protéger le pouvoir d’achat des Français ? Ce qui m’a encore plus étonnée, c’est que, à la page 131 de l’étude d’impact, l’effet de cette mesure est évalué, à l’horizon de quinze ans, à 1,2 milliard d’euros hors indexation des loyers, soit justement le montant annuel de la RLS ! Il est tout de même un peu fort de constater, d’un côté, que les bailleurs sociaux n’ont plus de capacités d’action, et de l’autre, que l’on fait payer la facture aux locataires ! On voit aussi au travers de ce « détail » qu’une remise en cause de la RLS aurait eu un effet massif et immédiat, même si elle devait être temporaire ou conditionnée, comme nous l’avons évoqué dans le récent rapport de la commission.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 C’est dire, monsieur le ministre, que nous ne manquerons pas de décortiquer et d’enrichir le texte que vous allez nous présenter maintenant.
 
@@ -2527,7 +2415,6 @@ Partout en Europe, cette situation se fait sentir. J’étais hier en Allemagne,
 La crise du logement est aussi, plus largement, une crise de l’emploi et de toute l’économie. Elle a des impacts sociaux délétères et pèse sur notre trajectoire de réindustrialisation et de croissance. Les investissements présentés lors du sommet Choose France lundi dernier par le Président de la République ne pourront se faire dans la durée sans construction rapide de logements. Dans cette optique, nous travaillons depuis trois mois sur plusieurs chantiers, dont je vais détailler cinq priorités qui me paraissent les plus directement liées à l’agenda législatif.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Première priorité : l’accès aux logements abordables pour les classes moyennes, qui est au cœur du projet de loi que j’ai présenté en conseil des ministres.
 
@@ -2540,7 +2427,6 @@ Deuxième priorité : la simplification des procédures pour relancer l’offre,
 Le chapitre II du projet de loi, consacré à cette question, permet au travers de l’article 4 de réduire les délais de recours, qui passent de six à deux mois, et de l’article 6 de favoriser les opérations d’aménagement multisites. Nous devons avoir constamment à l’esprit l’objectif de rendre la vie des artisans et des entreprises du bâtiment et travaux publics (BTP) plus facile, afin que les projets sortent de terre rapidement. Je sais pouvoir compter sur vos propositions pour que nous y parvenions.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 Troisième priorité : construire des logements là où sont les besoins.
 
@@ -2553,7 +2439,6 @@ Nous souhaitons aussi transformer des zones d’activité en entrée de ville en
 Le même objectif est au cœur de la proposition de loi visant à faciliter la transformation des bureaux en logements, qui a été adoptée à l’unanimité de l’Assemblée nationale et qui sera prochainement examinée au Sénat. Dans certains territoires, les modes de travail évoluent et un gisement important de logements apparaît de ce fait, qu’il nous faut à tout prix exploiter. En Île-de-France, 4,5 millions de mètres carrés de bureaux vacants sont concernés. Je me félicite de la volonté sénatoriale, et particulièrement de celle de Mme la rapporteure Berthet, de renforcer ce texte en élargissant sa portée et son champ d’application dans une optique de compromis et de confiance accordée aux élus. En cohérence avec les travaux législatifs, je proposerai aux acteurs de la filière des objectifs ambitieux pour massifier la transformation des bureaux en logements.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Quatrième priorité : créer un choc de confiance pour encourager l’offre locative.
 
@@ -2572,7 +2457,6 @@ Aujourd’hui même, ce 15 mai, l’assouplissement de MaPrimeRénov’ entre en
 Mme Dominique Estrosi Sassone, présidente. – Cela a fortement chuté...
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 M. Guillaume Kasbarian, ministre délégué. – C’est la raison pour laquelle nous avons pris des mesures correctives, madame la présidente.
 
@@ -2589,7 +2473,6 @@ Avec le présent texte, nous ne voulons rajouter aucune contrainte et proposons 
 Ces chantiers n’épuisent pas l’action de mon ministère. J’aurais pu vous citer aussi l’action que je mène, avec mon administration, en matière d’hébergement dans les outre-mer, les projets destinés à favoriser l’accession à la propriété et les différents chantiers en matière fiscale qui vous seront soumis lors de l’examen du projet de loi de finances. Je suis à votre disposition pour répondre à l’ensemble de vos questions sur les différents textes dont nous débattrons ensemble. Je sais pouvoir compter sur la sagesse sénatoriale pour que nous puissions répondre collectivement à la crise du logement, en faisant confiance à l’ensemble des acteurs, en particulier les élus locaux.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Mme Sophie Primas, rapporteur. – Le saucissonnage dont il a été fait mention n’inclut pas le projet de loi de finances ; c’est frustrant, car beaucoup de clés s’y trouvent pour résoudre la crise du logement.
 
@@ -2606,7 +2489,6 @@ Un article du présent projet de loi relatif au développement de l’offre de l
 Aujourd’hui, la gestion du droit au logement opposable (Dalo) est remise en question. Certains disent que le préfet doit garder la main pour garantir l’attribution de logements aux ménages concernés. Pourquoi ne pas faire confiance aux maires en leur confiant cette gestion ? Actuellement, le dispositif empêche les maires de loger des habitants déjà présents dans leur commune, parce qu’ils sont obligés d’accueillir des personnes venant d’ailleurs. Quelle est votre position sur ce sujet ?
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 À la lecture de l’avis du Conseil d’État, on se rend compte que l’un des articles du projet de loi, qui devait faciliter l’accession à la propriété, a été abandonné. N’est-ce pas l’un des angles morts de ce texte ? L’Institut Montaigne soulignait récemment que la véritable aspiration des classes moyennes était non pas l’accès au logement intermédiaire, mais l’accession à la propriété. Dès lors, ne manquez-vous pas la cible ?
 
@@ -2623,7 +2505,6 @@ S’agissant du ZAN, l’objectif de renforcement des contrats de mixité social
 Sur la préemption, nous avons mis en place un dispositif qui a été validé par le Conseil d’État. La question est compliquée parce que le droit de propriété est un principe à valeur constitutionnelle. Fallait-il bloquer les prix des transactions ? Cette mesure aurait été excessive et sans doute sanctionnée par le Conseil constitutionnel. Nous avons donc permis aux communes qui le souhaitent de préempter, sans bloquer lesdits prix. D’autres outils peuvent-ils être utilisés ? Vous avez évoqué les chartes promoteurs ; c’est une bonne idée à laquelle nous pouvons réfléchir. Les accroches sont suffisantes dans le projet de loi pour assurer leur sécurisation juridique ; je suis ouvert sur le sujet.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 Madame la rapporteure Gacquerre, pour ce qui concerne l’attribution de logements, le projet de loi permettra aux maires de trier les profils qui lui sont proposés pour l’ensemble des contingents, y compris ceux qui relèvent du Dalo. Action Logement, le préfet, les fonctionnaires et les réservataires auront toujours, chacun, leur contingent, mais les maires auront la possibilité de mettre un veto, en motivant leur décision, et donc d’avoir un poids décisionnel. La rédaction que nous avons proposée permet déjà de satisfaire votre intention : le maire est au cœur du processus d’attribution, y compris sur les profils Dalo du contingent préfectoral. Pour autant, si vous souhaitez améliorer le dispositif, nous pouvons en discuter ensemble.
 
@@ -2638,7 +2519,6 @@ Le prêt à taux zéro n’a pas disparu : il a été recentré sur l’achat d�
 Je suis très sensibilisé à la question du logement des travailleurs, et souhaite que des logements sociaux leur soient attribués plus facilement. À cet égard, le projet de loi prévoit un conventionnement avec Action Logement, qui fait un très beau travail en fournissant des logements aux salariés des entreprises qui en ont le plus besoin. Faut-il l’étendre à d’autres acteurs ? Pourquoi pas, dès lors que les logements vont aux salariés ? Si tel est le cas, il est possible d’envisager un élargissement de l’article.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Vous avez évoqué la situation des fonctionnaires. Le député David Amiel m’a remis, ainsi qu’à Stanislas Guerini, un rapport préconisant de bonnes mesures auxquelles je souscris et que je souhaite faire prospérer, mais qui nécessitent de mener des concertations – c’est la raison pour laquelle nous ne les avons pas intégrées dans ce texte initial. L’une d’entre elles porte sur la clause de fonction, qui permet d’encourager l’investissement des acteurs publics dans le logement. Il y a dans le projet de loi des accroches qui vous permettront de travailler sur le sujet, et les députés pourront aussi apporter leur pierre à l’édifice.
 
@@ -2655,7 +2535,6 @@ Pour ce qui concerne les modalités d’aménagement prévues dans les contrats 
 Mme Martine Berthet. – Pourquoi ce projet de loi ne comporte-t-il pas de mesures en faveur du recyclage foncier et de la requalification urbaine, qui sont pourtant des gisements importants pour la production de logements ?
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 M. Guillaume Kasbarian, ministre délégué. – Madame Artigalas, la loi 3DS a effectivement pérennisé la loi SRU, dans une logique de consolidation de ce texte datant de l’an 2000, et non de déconstruction ou de détricotage de ladite loi.
 
@@ -2672,7 +2551,6 @@ Pour répondre à votre dernière question, le cumul que vous évoquez sera poss
 Madame Berthet, nous avons l’ambition de réutiliser le foncier déjà existant, de reconstruire la ville sur la ville et d’utiliser les friches commerciales pour les transformer en logements. Olivia Grégoire et moi-même avons priorisé 74 zones commerciales, lesquelles recèlent un potentiel de 25 000 logements supplémentaires. Ces zones étant déjà artificialisées, nous n’allons pas nous priver de cette possibilité de les recycler.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Par ailleurs, nous souhaitons accélérer la densification du foncier déjà utilisé et artificialisé des lotissements, en concertation avec les maires.
 
@@ -2689,7 +2567,6 @@ M. Yannick Jadot. – Concernant la rénovation, nous y travaillons depuis longt
 Ma question porte sur l’article 1er. Nous avons suffisamment d’expérience pour ne pas considérer que la crise du logement a démarré avec la hausse des taux d’intérêt. Pour ce qui concerne les LLI, on sait que seuls 3 % des 2,6 millions de ménages qui sont en demande de logement social dépassent le plafond du prêt locatif social (PLS). Vous êtes peut-être en train d’ouvrir davantage le logement intermédiaire aux classes moyennes – et nous voulons que tout le monde puisse accéder à un logement peu cher –, mais reconnaissez que cela va se faire au détriment de ceux qui ont encore moins de moyens. Vous dites qu’il est indispensable de prévoir du LLI pour rentabiliser une opération de construction. Effectivement, face au manque de moyens, il faut rentabiliser et donc vendre : au final, ceux qui sont les moins favorisés accèdent encore moins au logement social, lequel devient de plus en plus rare.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 M. Bernard Buis. – Le rapport Woerth sera bientôt publié. Considérez-vous que les élus locaux ont assez de compétences en matière de logement ? Ne devrions-nous pas décentraliser les compétences liées à ce secteur ?
 
@@ -2710,7 +2587,6 @@ Enfin, nous avons également simplifié les labellisations pour les artisans.
 Concernant l’article 1er sur le LLI, je souhaite déconstruire l’argument selon lequel il ne concernerait qu’une minorité de Français, ceux qui seraient au-dessus du plafond du logement social et en dessous du plafond du LLI. Tous ceux qui sont sous le plafond du logement social peuvent aussi demander un LLI. Au total, cela représente environ 80 % de la population. Ce produit est important pour les classes moyennes, mais il n’est pas encore assez développé : nous avons 5,5 millions de logements sociaux – leur nombre est de 1 million en Allemagne –, contre seulement 140 000 LLI. Les ménages des classes moyennes qui sont techniquement éligibles au logement social n’en auront pas en raison de la règle de priorisation : ils doivent se débrouiller sur le marché privé. Nous voulons donc encourager le recours à ce produit pour tous ceux qui gagnent de zéro euro au plafond du LLI, tout en continuant à construire plus de logements sociaux – nous avons toujours des objectifs ambitieux en la matière.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 Nous voulons également augmenter la circulation au sein du parc : l’évaluation des revenus et du patrimoine des locataires du parc social est une mesure non pas de stigmatisation de ces derniers, mais de bonne gestion.
 
@@ -2729,7 +2605,6 @@ Dans l’ensemble des textes que je porte, ce sont des mesures qui visent à rem
 Mme Dominique Estrosi Sassone, présidente. – En ce qui concerne le logement intermédiaire, j’entends ce que vous dites. Mais l’objectif n’est pas de faire entrer des personnes dans le logement intermédiaire pour qu’elles se précarisent davantage ou aient plus de difficultés à assumer le loyer et les charges. Si le logement intermédiaire présente un intérêt, notamment dans les zones tendues, il faut aussi tenir compte de la capacité de nos concitoyens à assumer les dépenses contraintes au regard de leurs revenus.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 Par ailleurs, concernant la mobilité dans le parc social, j’attire votre attention sur les difficultés que vont rencontrer les bailleurs sociaux pour évaluer chaque situation particulière. Cela mobilisera beaucoup de moyens humains et matériels, notamment pour obtenir des pièces qui n’étaient pas forcément exigées auparavant et faire le lien avec l’administration fiscale pour les déclarations GMBI (Gérer mes biens immobiliers). « L’aspiration » d’une partie des fonds propres des bailleurs sociaux pour faire ces évaluations pourrait les mettre en difficulté financière.
 
@@ -2746,7 +2621,6 @@ Des marges de manœuvre existent aussi pour leur donner plus de moyens. La moiti
 Les bailleurs sociaux pourront également faire deux fois plus de logements intermédiaires – leur taux passerait de 10 % à 20 % –, recourir à la Vefa inversée, réaliser des opérations de copromotion avec les promoteurs. Nous avons travaillé avec la pluralité du monde HLM, et certains grands bailleurs sociaux nous ont encouragés à proposer des dispositions leur donnant davantage de moyens d’action et de ressources pour produire plus de logements.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 M. Jean-Claude Tissot. – Un chiffre m’a interpellé : en 2022, sur près de 420 000 logements sociaux attribués, seuls 5,8 % ont bénéficié à des ménages reconnus prioritaires au titre du Dalo. Dans un rapport de janvier 2022, la Cour des comptes a appelé à une réforme du droit au logement opposable et a pointé que « pour de trop nombreux ménages, le Dalo n’est pas encore un droit effectif et le risque qu’il devienne un droit source de désillusions augmente ». Elle recommandait de sanctionner les bailleurs refusant sans motif valable d’attribuer un logement à un ménage Dalo et de mieux accompagner les demandeurs.
 
@@ -2767,7 +2641,6 @@ J’aurai deux questions complémentaires.
 Combien de logements estimez-vous rendre disponibles avec le dispositif des surloyers ?
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 Nous avons entendu dire que les taux devraient baisser au début du mois de juin. Vos interventions semblent infirmer cette rumeur. Pouvez-vous clarifier ce point ?
 
@@ -2786,7 +2659,6 @@ Madame Loisier, concernant le supplément de loyer de solidarité (SLS), 130 000
 Enfin, sur les taux, vous avez raison, les choses évoluent. Les banques nous ont indiqué en février dernier que « le robinet du crédit se rouvrait ».
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 Elles continuent de tenir ce discours. Les chiffres du crédit, bien qu’encore faibles par rapport à ceux d’il y a deux ans, augmentent d’un mois sur l’autre. Les taux sont passés sous le seuil symbolique des 4 %. Espérons une baisse des taux de la Banque centrale européenne dans l’année à venir, ce qui faciliterait grandement l’accès à la propriété. La situation s’améliore par rapport à l’année dernière, et je vous encourage à dire à nos concitoyens de refaire leurs simulations de demande de crédit, même en cas de refus précédent.
 
@@ -2805,7 +2677,6 @@ Quand vous prétendez vouloir rendre le logement abordable aux classes moyennes,
 Par ailleurs, quelle place accordez-vous aux bailleurs sociaux dans votre politique du logement ? Avec votre projet de loi, je constate que vous les aidez à optimiser leur politique de loyers, autrement dit à gagner un peu plus d’argent sur leur activité actuelle. Vous les incitez également à vendre ce patrimoine de logement social, c’est-à-dire le patrimoine de ceux qui n’en ont pas.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 M. Christian Redon-Sarrazy. – Nous avons souvent évoqué le patrimoine public géré par les maires, avec notamment la reconquête d’un certain nombre d’habitations dans le cadre du ZAN ou la transformation de bâtiments publics en logements. Toutes ces opérations ont un coût en ingénierie et en préparation de dossiers. Aujourd’hui, nous allons encore demander aux maires d’être à l’initiative d’un certain nombre de démarches, mais ils n’ont pas les moyens pour le faire. Quel appui pourrait leur être apporté pour qu’ils puissent répondre à ces ambitions légitimes, traduites dans les différents textes que nous allons examiner, dans ce contexte de manque criant de moyens ?
 
@@ -2824,7 +2695,6 @@ M. Guillaume Kasbarian, ministre délégué. – Bien sûr, il faut construire p
 M. Daniel Salmon. – On en construit de moins en moins !
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 M. Guillaume Kasbarian, ministre délégué. – … et nous voulons simplifier la vie des bailleurs sociaux pour qu’ils continuent à construire.
 
@@ -2841,7 +2711,6 @@ M. Guillaume Kasbarian, ministre délégué. – Monsieur Redon-Sarrazy, nous so
 D’ailleurs, je n’aime pas que l’on stigmatise les maires non bâtisseurs ; j’entends parfois des expressions extrêmement violentes, comme celle de « maires délinquants ». Certains maires voudraient construire, mais rencontrent quelques difficultés pour le faire. Ce n’est pas à la chambre des territoires que je vais l’apprendre : il faut respecter les élus qui, dans leur immense majorité, ont envie de construire plus de logements, y compris du logement social et du logement abordable. Nous souhaitons, j’y insiste, leur simplifier la vie. C’est exactement le sens du projet de loi. N’hésitez pas à me proposer des mesures qui vont en ce sens pour les accompagner au mieux !
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 - Présidence de Mme Viviane Artigalas, vice-présidente -
 
@@ -2860,7 +2729,6 @@ M. Guillaume Kasbarian, ministre délégué. – Je vous remercie d’avoir pré
 Monsieur Gay, vous m’interrogez sur les chiffres. En ce qui concerne les revenus, ils sont normalement évalués chaque année. Actuellement, 8 % du parc social est occupé par des personnes dépassant le plafond de ressources. En excluant les quartiers prioritaires de la politique de la ville (QPV), cela représente 200 000 logements. Parmi eux, 80 000 logements sont occupés par des personnes dépassant de 20 % le plafond de ressources. La seule donnée qui nous manque, c’est celle concernant le patrimoine éventuel, acquis ou hérité, des locataires, car il n’est pas mesuré. Personne ne peut vous répondre sur ce point.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 C’est ce que vise à corriger le projet de loi. La gauche devrait se réjouir d’une telle mesure ! Ce n’est pas antinomique avec le fait de construire plus. Qui essayons-nous de protéger ? Les personnes dont les revenus sont supérieurs de 20 % aux plafonds déjà très élevés ou qui ont hérité d’un patrimoine et qui pourraient se débrouiller pour se loger dans le parc privé ? Il ne s’agit pas d’un piège ! C’est une mesure de justice sociale, qui permettra d’accélérer la file d’attente pour ceux qui attendent depuis des années. Car on parle d’évaluer le patrimoine et le revenu de ceux qui sont dans les déciles 8, 9, 10. La gauche s’offusque d’une telle mesure, alors qu’elle relève du bon sens et de la bonne gestion.
 
@@ -2873,7 +2741,6 @@ Mme Viviane Artigalas, présidente. – Merci, monsieur le ministre, de votre in
 Cette audition a fait l’objet d’une captation vidéo qui est disponible en ligne sur le site du Sénat.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 ## Examen du rapport
 
@@ -2896,7 +2763,6 @@ Le projet de loi vise à développer le logement intermédiaire pour répondre a
 Le Gouvernement veut libérer l’investissement dans le domaine du logement abordable, mais aucune des mesures proposées ne compense le poids de la réduction de loyer de solidarité (RLS), qui représente 1,3 milliard d’euros par an, ni la hausse de la TVA dans le parc social, ni la suppression du dispositif Pinel pour l’investissement locatif dans le parc privé.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 Le Gouvernement souhaite déclencher un choc d’offre et de simplification pour permettre de construire plus vite et plus facilement, mais c’est à l’inverse que l’on assiste depuis 2017, alors que s’empilent les nouvelles normes telles que la RE 2020 et le « zéro artificialisation nette » (ZAN).
 
@@ -2913,7 +2779,6 @@ Mme Sophie Primas, rapporteur. – Les articles 3, 4, 5 et 6 contiennent quelque
 L’article 4 prévoit ainsi de réduire les délais du contentieux de l’urbanisme et l’article 5 vise à accélérer la production de logements dans les zones déjà urbanisées en facilitant la transformation des lotissements et des zones d’activité économique. L’article 6, qui vise à accélérer la construction de logements neufs, prévoit de créer un permis d’aménager « multisites » pour les lotissements, étendant le dispositif qui avait été créé en 2018 mais uniquement dans le cadre des opérations de revitalisation de territoire (ORT) et des projets partenariaux d’aménagement (PPA).
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 L’article 3 traite le problème de la flambée des prix du foncier et de l’immobilier. Il est ainsi prévu d’autoriser les maires à exercer le droit de préemption urbain (DPU) pour motif de régulation des marchés foncier et immobilier, sans devoir justifier a priori de l’utilisation qui sera faite des biens préemptés. Cette nouvelle modalité sera limitée aux secteurs dans lesquels les prix sont déjà élevés et à des cessions de biens réalisées au-dessus des prix de marché.
 
@@ -2928,7 +2793,6 @@ L’article 13 tend à autoriser le bail mobilité dans le parc social, essentie
 Les articles 11 et 12 ont pour objet d’inciter les locataires du parc social à la mobilité via le surloyer et la remise en cause du droit au maintien dans le logement. Le paiement du supplément de loyer de solidarité (SLS) interviendra dès que les ressources dépasseront les plafonds de ressources applicables à l'attribution de ces logements, alors que l’assujettissement au SLS suppose aujourd'hui de dépasser ce seuil d'au moins 20 %. Cette mesure toucherait 130 000 ménages, mais le supplément ne serait que de 10 euros par mois.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 Concernant le durcissement des conditions de maintien dans les lieux, l’abaissement du plafond de ressources toucherait théoriquement 30 000 ménages, mais il faut exclure ceux qui sont handicapés, qui ont plus de 65 ans, qui vivent dans les quartiers prioritaires de la politique de la ville (QPV), qui ne sont pas en zone tendue et ne dépassent pas le plafond pendant deux années consécutives. Les responsables de la Caisse des dépôts et consignations (CDC) Habitat, que nous avons entendus, ont indiqué que, sur 180 000 logements sociaux, une vingtaine seulement pourrait être concernée.
 
@@ -2943,7 +2807,6 @@ Mme Sophie Primas, rapporteur. – Concernant l’article 1er et la loi SRU, nou
 La loi SRU doit être appliquée en fonction des contraintes locales et de l’histoire des communes. De plus, l’État doit être un partenaire plutôt qu’un donneur de leçons qui prend des sanctions tout en étant incapable de faire mieux que les maires, même lorsqu’il reprend la main sur les décisions d’urbanisme. Certes, le logement social doit être plus important et mieux réparti sur le territoire, mais, en la matière, le pragmatisme sera plus utile que l’idéologie.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 Mme Amel Gacquerre, rapporteure. – En ce qui concerne l’article 2 et le pouvoir d’attribution des maires, nous refusons la confiance en pointillé que l’État souhaite accorder à ces derniers. Les maires doivent avoir un vrai pouvoir d’opposition, fondé sur la cotation de la demande et de l’état du parc de leur commune. Les maires ne sont pas d’irresponsables clientélistes. Il s’agit non pas de changer les règles d’attribution ou les priorités, mais de donner la possibilité aux maires de loger ceux qui font valoir leur droit au logement opposable (Dalo) sur leur territoire et d’attribuer un logement à ceux qui viennent les voir. Il s’agit de leur redonner la main.
 
@@ -2958,7 +2821,6 @@ Nous avons également tenu à « muscler » le reste du volet urbanisme, compris
 Nous souhaitons également renforcer et sécuriser l’action des maires. À cet égard, nous proposons d’étendre à tout le territoire la possibilité de déroger au plan local d'urbanisme (PLU), qui n’existe aujourd’hui qu’en zone tendue. Il s’agit d’une demande forte de l’Association des maires de France et des présidents d’intercommunalité (AMF) et nous avons bien vu, lors de l’examen de la proposition de loi visant à faciliter la transformation des bureaux en logements, que cette problématique prévaut également dans les petites villes ou les centres-bourgs, notamment pour les opérations de requalification urbaine.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 Nous proposerons aussi de redonner davantage la main aux collectivités sur le sujet du stationnement, sur lequel plusieurs amendements ont été déposés par nos collègues.
 
@@ -2979,7 +2841,6 @@ D’abord, nous avons souhaité élargir les délégations du contingent préfec
 Ensuite, nous avons voulu faciliter le logement des travailleurs de première ligne, notamment d’entreprises de transport public comme la RATP. Il n’est pas normal qu’en réalisant à leurs frais et sur leur propre foncier des logements pour leurs salariés, l’essentiel finisse par échapper à ces entreprises. Dans la loi 3DS, notre commission avait fait passer des dispositions en faveur de l’Assistance publique-Hôpitaux de Paris (AP-HP) et nous poursuivons dans cette direction.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 Il nous a également semblé pertinent de retenir deux propositions du rapport du député David Amiel, visant à favoriser le logement des agents publics. Nous proposons ainsi d’élargir la clause de fonction dans le parc social aux fonctions publiques locales et hospitalières. Nous souhaitons aussi majorer fortement les droits de réservation lorsque l’État cède son foncier en les portant de 10 % à 50 % des logements sociaux du programme, pour tenir compte de la réalité de l’effort financier réalisé.
 
@@ -2996,7 +2857,6 @@ Mme Viviane Artigalas. – Je suis d’accord avec vous sur ce point : ce texte 
 Les autres articles contiennent parfois des éléments intéressants, notamment lorsqu’ils visent à construire davantage. Cependant, les mesures proposées ne vont pas assez loin et restent trop diffuses.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 Enfin, aucune des propositions de notre rapport n’a été reprise. Je suis déçue par ce texte ; l’ampleur de la crise du logement et les propositions du Gouvernement rendent impossible le travail dans un esprit constructif.
 
@@ -3019,7 +2879,6 @@ Des mesures pourraient améliorer un peu les choses, mais, au regard de l’ampl
 Le Premier ministre a annoncé un choc de l’offre, mais aucune proposition n’est faite en la matière. La question du foncier représente la base de notre capacité à produire des logements ; sans stratégie foncière, il n’y a pas de politique du logement. Cette question de la stratégie pose aussi celle du « ZAN » puisqu’il faut à la fois respecter l’objectif de sobriété foncière, tout en créant des emplois et héberger celles et ceux qui les occuperont.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 Enfin, en matière de logement, il faut distinguer les territoires, les mouvements démographiques variant d’un lieu à l’autre et les préoccupations n’étant pas les mêmes dans les zones urbaines, rurales ou littorales.
 
@@ -3038,7 +2897,6 @@ Mme Sophie Primas, rapporteur. – Il ne s’agit pas d’une loi qui fait du ma
 Nous plaçons beaucoup d’espoirs dans les contrats de mixité sociale (CMS), qui doivent être portés par l’État de façon locale et travaillés avec les élus locaux. L’État doit apporter des solutions aux maires et ne pas seulement agir en censeur. Il faut que les CMS soient à la main des préfets, qui devront discuter avec les maires et prendre en considération leur réalité ; c’est la condition pour que ces derniers aient confiance et se remettent à construire.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 J’en viens à l’élément budgétaire. D’abord, de nombreuses communes n’ont plus de DGF. Il faut aussi prendre en compte le stock de logements sociaux pour lesquels l’exonération de la taxe foncière n’est pas compensée. Enfin, la compensation de la taxe d’habitation n’est pas dynamique et ne prend pas en considération les nouveaux habitants. Or le projet de loi ne traite pas de ces problématiques lourdes.
 
@@ -3047,7 +2905,6 @@ En application du vade-mecum sur l’application des irrecevabilités au titre d
 Ne sont notamment pas susceptibles de présenter un lien, même indirect, avec le texte déposé, les dispositions relatives aux dispositions d’ordre général ou spécifiques relatives aux procédures d’urbanisme, lorsqu’elles sont dépourvues de lien avec l’une des dispositions citées ci-dessus ; aux dispositions d’ordre général ou spécifiques relatives aux architectes des bâtiments de France, lorsqu’elles sont dépourvues de lien avec l’une des dispositions citées ci-dessus ; aux contrats de construction des maisons individuelles ; à la révision des valeurs locatives ; aux conditions de décence et d’habitabilité des logements ; à la taxe sur les logements vacants ; à l’encadrement des loyers ; au fonctionnement interne ou aux structures fédérales des bailleurs sociaux ; à l’extension du dispositif fiscal Denormandie dans l’ancien ; et aux délais d’instruction de l’Agence nationale de l’habitat (Anah).
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 Il en est ainsi décidé.
 
@@ -3072,7 +2929,6 @@ L’amendement COM-61 n’est pas adopté.
 Mme Sophie Primas, rapporteur. – Avis défavorable aux amendements identiques de suppression COM-51, COM-111, COM-141 et COM-157. Il n’est pas illégitime de prendre en compte le logement locatif intermédiaire (LLI) dans le spectre du logement abordable, même si cela doit être encadré. De plus, il nous semble nécessaire d’apporter des améliorations à la loi SRU pour laisser une plus large part au dialogue et à la négociation entre le maire et le préfet.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 Les amendements identiques COM-51, COM-111, COM-141 et COM-157 ne sont pas adoptés.
 
@@ -3097,7 +2953,6 @@ Concernant le CMS, l’amendement vise à supprimer le taux minimal de rattrapag
 Nous proposons également que les difficultés propres au ZAN soient prises en compte dans le cadre de la signature d’un CMS, pour la définition des objectifs de rattrapage et pour prendre un éventuel arrêté de carence.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 Concernant la carence, l’amendement prévoit de supprimer nombre de sanctions inutiles et inefficaces, pour lesquelles les directions départementales des territoires et de la mer (DDTM) n’ont pas les moyens de remplacer les communes. En outre, les pénalités de carence ne peuvent avoir pour objectif ou résultat d’appauvrir les communes, ce qui est désormais le cas dans nombre de collectivités en raison du taux plancher, institué en 2021. Elles doivent au contraire permettre de flécher et de sanctuariser des moyens pour le logement social sur un territoire déficitaire. Nous sommes donc opposées au versement de la pénalité au Fonds national des aides à la pierre (Fnap) et proposons un versement local aux établissements publics de coopération intercommunale (EPCI) ou aux établissements publics fonciers (EPF), solution qui paraît plus simple qu’une consignation ou un séquestre.
 
@@ -3122,7 +2977,6 @@ L’amendement COM-121 a pour objet de porter à 30 % le volume de LLI pouvant �
 L’amendement COM-17 rectifié prévoit d’inclure les logements des saisonniers dans le rattrapage dans le quota de 25 % de LLI.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 L’amendement COM-19 rectifié bis vise à ne pas plafonner à 25 % le volume de LLI en zones tendues.
 
@@ -3157,7 +3011,6 @@ Mme Sophie Primas, rapporteur. – Avis défavorable à l’amendement COM-27 re
 L'amendement COM-27 rectifié n'est pas adopté.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Mme Sophie Primas, rapporteur. – L’amendement COM-136 tend à supprimer l’objectif de rattrapage de 33 % du déficit et, là encore, à retenir l’idée de flux plutôt que de stock. Avis défavorable.
 
@@ -3190,7 +3043,6 @@ L'amendement COM-24 rectifié bis n'est pas adopté.
 Mme Sophie Primas, rapporteur. – L’amendement COM-76 rectifié tend à exclure les villes thermales classées comme stations de tourisme de l’application de la loi SRU. Rien ne justifie une telle exception d’autant que les logements touristiques, qui ne sont pas considérés comme des résidences principales, n’entrent pas dans le stock du décompte. Avis défavorable.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 L'amendement COM-76 rectifié n'est pas adopté.
 
@@ -3221,7 +3073,6 @@ Les amendements identiques COM-103 rectifié bis et COM-175 sont retirés.
 Mme Sophie Primas, rapporteur. – Avis défavorable à l’amendement COM-30 rectifié, qui tend à imposer un avis conforme du maire lorsque, dans le cadre des sanctions accompagnant l’arrêté de carence, le préfet définit les secteurs dans lesquels il reprend aux maires ses prérogatives en matière d’urbanisme.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 L’amendement COM-30 rectifié n’est pas adopté.
 
@@ -3248,7 +3099,6 @@ L’amendement COM-95 n’est pas adopté.
 Mme Sophie Primas, rapporteur. – L’amendement COM-102 vise à interdire au préfet de demander de manière exhaustive une présentation des projets de la commune en matière de construction de logements sociaux et à l’obliger à indiquer comment l’État viendra soutenir ces projets. Sur le premier point, rien dans la loi n’impose ce type de contrainte. Sur le second, il s’agit de mettre en évidence la situation de maires sommés d’accueillir des populations supplémentaires sans moyens ni aides ; c’est plus une prise de position politique qu’une solution pratique. Nous avons suivi une voie un peu différente : libéraliser le contrat de mixité sociale. Avis défavorable.
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 L’amendement COM-102 n’est pas adopté.
 
@@ -3273,7 +3123,6 @@ Pour tenir compte des fréquentes commissions d’attribution des logements et d
 Nous proposons en outre de supprimer l’exclusion des communes carencées de la possibilité de mener des primo-attributions d’un programme de logement social alors que c’est dans ce type de situation que l’incitation sera la plus forte.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 Par ailleurs, comme dans le cas général, le droit d’opposition du maire ne serait pas limité.
 
@@ -3302,7 +3151,6 @@ L’amendement COM-191 est adopté.
 Mme Sophie Primas, rapporteur. – L’amendement COM-216 rectifié tend à introduire un alinéa pour ouvrir cette nouvelle modalité d’exercice du DPU aux communes insulaires métropolitaines. Or ces dernières ne sont pas exclues du dispositif par la rédaction actuelle du texte. Avis défavorable.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 L’amendement COM-216 rectifié n’est pas adopté.
 
@@ -3327,7 +3175,6 @@ Mme Sophie Primas, rapporteur. – La loi « Élan » a ouvert la possibilité d
 Par ailleurs, il sera tout à fait possible, et même nécessaire, de prévoir dans la convention d’occupation que la cession du bien, ou une étape prédéterminée de la réalisation du projet de réalisation de logements pérennes, fera cesser le droit à occupation, empêchant ainsi que soient retardées les opérations. Avis favorable.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 L’amendement COM-143 est adopté.
 
@@ -3362,7 +3209,6 @@ Mme Sophie Primas, rapporteur. – L’amendement COM-87 rectifié bis a pour ob
 L’amendement COM-87 rectifié bis et devient article additionnel.
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 Les amendements COM-124 et COM-125 sont déclarés irrecevables en application de l’article 45 de la Constitution.
 
@@ -3387,7 +3233,6 @@ Les amendements identiques COM-104 rectifié bis, COM-144 et COM-159 ne sont pas
 Mme Sophie Primas, rapporteur. – À nos yeux, il manque un volet « amont » dans le texte du Gouvernement pour accélérer la production de logements. Notre amendement COM-202 vise à créer un certificat de projet sur le modèle du certificat de projet « friches » pour les projets de réalisation de plus de cinquante logements et à instituer, de manière facultative, autour du maire, une conférence de pré-instruction réunissant autour d’un porteur de projets l’ensemble des administrations appelées à accorder les autorisations nécessaires.
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 L’amendement COM-202 est adopté.
 
@@ -3420,7 +3265,6 @@ Mme Sophie Primas, rapporteur. – Les amendements identiques COM-8 rectifié et
 Les amendements identiques COM-8 rectifié et COM-50 rectifié ne sont pas adoptés.
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 Mme Sophie Primas, rapporteur. – L’amendement COM-35, qui vise à cristalliser les règles d’urbanisme, est satisfait par le droit existant. Avis défavorable.
 
@@ -3451,7 +3295,6 @@ L’amendement COM-207 rectifié est adopté et devient article additionnel.
 L’amendement de précision COM-205 est adopté.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 Mme Sophie Primas, rapporteur. – L’amendement COM-126, qui prévoit des modifications de zonage à l’intérieur du PLU sans révision, semble contraire à l’esprit du PLU et extrêmement permissif. Avis très défavorable.
 
@@ -3482,7 +3325,6 @@ Mme Sophie Primas, rapporteur. – Notre amendement COM-211 vise à préciser la
 L’amendement COM-211 est adopté et devient article additionnel.
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 ## Article 6
 
@@ -3519,7 +3361,6 @@ L’amendement COM-63 n’est pas adopté, non plus que l’amendement COM-67 et
 Mme Sophie Primas, rapporteur. – Les amendements COM-15 rectifié sexies et COM-123 visent à supprimer la possibilité pour le PLU d’édicter des règles relatives aux places de stationnements pour les LLI. Cela me semble trop restrictif et contraire à la liberté de chaque commune. Avis défavorable.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 Les amendements COM-15 rectifié sexies et COM-123 ne sont pas adoptés.
 
@@ -3554,7 +3395,6 @@ L’article 7 est adopté dans la rédaction issue des travaux de la commission.
 Mme Sophie Primas, rapporteur. – L’amendement COM-96 a des répercussions financières. Comme nous nous sommes interdit de telles dispositions, nous y sommes défavorables.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 L’amendement COM-96 n’est pas adopté.
 
@@ -3587,7 +3427,6 @@ L’amendement COM-81 n’est pas adopté, non plus que l’amendement COM-79.
 Mme Sophie Primas, rapporteur. – L’amendement COM-98 vise à supprimer le contrôle préfectoral a priori des délibérations des offices d’HLM relatives au loyer. Ces procédures nous apparaissant lourdes et inutiles, nous sommes favorables à cet amendement.
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 L’amendement COM-98 est adopté.
 
@@ -3616,7 +3455,6 @@ L’amendement COM-185 est adopté. En conséquence, les amendements COM-38, COM
 Mme Sophie Primas, rapporteur. – Les amendements identiques COM-1 rectifié, COM-72, COM-89 rectifié et COM-224 ouvrent la possibilité aux sociétés d’économie mixte (SEM) qui ont une activité de logement social ou intermédiaire de détenir un ou plusieurs livrets A. Nous y sommes favorables.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 Les amendements identiques COM-1 rectifié, COM-72, COM-89 rectifié et COM-224 sont adoptés.
 
@@ -3643,7 +3481,6 @@ Plusieurs promoteurs font part de ce phénomène. Dans les programmes mixtes, le
 L’amendement COM-113 rectifié quater n’est pas adopté.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 ## Article 10
 
@@ -3664,7 +3501,6 @@ Enfin, en application de la recommandation n° 16 du rapport Amiel, l’amendeme
 L’amendement COM-218 est adopté.
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 Mme Amel Gacquerre, rapporteure. – Les amendements identiques COM-54 et COM-147 suppriment la possibilité pour le préfet de déléguer à Action Logement Services (ALS) tout ou partie de son contingent pour loger les salariés faisant partie des publics reconnus prioritaires.
 
@@ -3691,7 +3527,6 @@ Le sujet mérite d’être soulevé, puisque la réévaluation des charges, nota
 Si l’objet de l’amendement nous paraît intéressant, sa rédaction semble toutefois trop imprécise. Nous invitons donc M. Jadot à le retirer pour que nous puissions avoir ce débat en séance et que le Gouvernement puisse répondre à vos arguments et présenter sa solution.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 L’amendement COM-156 est retiré.
 
@@ -3722,7 +3557,6 @@ L’amendement COM-184 est adopté.
 Mme Amel Gacquerre, rapporteure. – L’amendement COM-213 tend à supprimer l’abaissement du seuil de réévaluation du maintien dans les lieux.
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 Nous avons déjà évoqué les raisons pour lesquelles nous n’y sommes pas favorables et avons choisi une voie médiane.
 
@@ -3755,7 +3589,6 @@ Nous ne sommes pas opposées à cet abaissement, qui aura vraisemblablement un i
 À la demande des bailleurs sociaux, qui jugent particulièrement complexe l’évaluation du potentiel locatif d’une propriété et de la possibilité d’accéder grâce à ces revenus à un logement adapté dans le parc privé, nous imposons que l’administration fiscale transmette son évaluation, en prévoyant que ses modalités seront précisées par décret en Conseil d’État.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 En outre, aux termes de notre amendement, le SLS ne s’appliquerait qu’aux plafonds de loyer PLUS et les PLAI en seraient exclus. Les inclure n’aurait guère de sens compte tenu de la modestie des ressources de ces locataires et du fait que la plupart d’entre eux, en tant que bénéficiaires des APL, sont exemptés du SLS.
 
@@ -3780,7 +3613,6 @@ L’article 12 est adopté dans la rédaction issue des travaux de la commission
 Mme Amel Gacquerre, rapporteure. – Les amendements identiques COM-56 et COM-149 visent à supprimer l’article 13, qui ouvre le bail mobilité au logement social. À nos yeux, cette ouverture est une souplesse supplémentaire qui peut apporter des solutions aux jeunes et aux travailleurs en mobilité. Avis défavorable.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 Les amendements identiques COM-56 et COM-149 ne sont pas adoptés.
 
@@ -3811,7 +3643,6 @@ L’amendement COM-188 est adopté et devient article additionnel.
 Mme Amel Gacquerre, rapporteure. – Les amendements identiques de suppression COM-58 et COM-163 s’opposent à ce qui est présenté par le
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 Gouvernement comme une facilitation de la vente HLM. Les dispositions proposées n’ont en réalité qu’un impact très limité. Ici, il s’agit simplement de supprimer un doublon, pour la vente en BRS, et, pour le reste, de s’en remettre à l’avis du maire pour autoriser les ventes au fil de l’eau en dehors des conventions d’utilité sociale, soit 20 à 30 ventes annuelles par département selon les informations du ministère. Nous sommes donc défavorables à ces amendements.
 
@@ -3838,7 +3669,6 @@ L’amendement COM-119 n’est pas adopté.
 Mme Amel Gacquerre, rapporteure. – Vous savez combien l’accession sociale à la propriété nous tient à cœur. Notre amendement COM-197 et l’amendement identique COM-120 visent donc à permettre aux bailleurs sociaux de proposer des prix de vente HLM décotés pour les locataires de logements sociaux du bailleur-vendeur.
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 Depuis la loi « Élan », les bailleurs ne peuvent plus proposer que deux prix de vente : un prix vacant et un prix occupé. Le code de la construction et de l’habitation ne permet plus la pratique des bailleurs visant à accorder un prix préférentiel aux locataires de logements sociaux sur les logements vacants.
 
@@ -3867,7 +3697,6 @@ Les amendements identiques COM-3 rectifié et COM-69 sont déclarés irrecevable
 Mme Amel Gacquerre, rapporteure. – L’amendement COM-16 rectifié sexies vise à permettre aux ménages dépassant les plafonds de ressources de bénéficier du BRS dans la limite de 30 % des logements. Une telle évolution ne nous semble pas justifiée. En effet, le BRS est un outil d’accession sociale à la propriété et doit le rester. Nous y sommes donc défavorables.
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 L’amendement COM-16 rectifié sexies n’est pas adopté.
 
@@ -3900,7 +3729,6 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 <!-- tableau id=p175-t099 pages=175 -->
 | Chapitre Ier : De nouveaux outils pour les Élus bâtisseurs | Chapitre Ier : De nouveaux outils pour les Élus bâtisseurs | Chapitre Ier : De nouveaux outils pour les Élus bâtisseurs | Chapitre Ier : De nouveaux outils pour les Élus bâtisseurs |
@@ -3933,7 +3761,6 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 <!-- tableau id=p176-t100 pages=176-177 -->
 | M. TABAROT | 27 rect. bis | Calculer le pourcentage de logements sociaux à atteindre non pas sur le stock mais sur le flux | Rejeté |
@@ -3990,10 +3817,8 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 <!-- tableau id=p178-t100 pages=178-179 -->
 | Mme PRIMAS, |  | Décret en Conseil d’État précisant les |  |
@@ -4051,10 +3876,8 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 <!-- tableau id=p180-t099 pages=180 -->
 - **Titre** : Article(s) additionnel(s) après Article 5
@@ -4085,7 +3908,6 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 <!-- tableau id=p181-t100 pages=181 -->
 | Mme DELATTRE › M. Jean-Baptiste BLANC | 67 rect. › 68 rect. › 15 rect. sexies | Restrictions de la latitude laissée aux PLU pour les obligations en matière de places de vélo › Exclusion des parkings pour vélos des coefficients d’emprise au sol › Suppression de la possibilité pour le PLU de dispenser les LLI de places de stationnement | Rejeté |
@@ -4115,7 +3937,6 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: - 182 - -->
 
 <!-- tableau id=p182-t100 pages=182 -->
 | Mme DELATTRE | 79 rect. | Soumettre les réévaluations de loyers à la relocation à l’accord express des AOH › Supprimer le contrôle préfectoral a priori sur | Rejeté |
@@ -4147,7 +3968,6 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 <!-- tableau id=p183-t099 pages=183 -->
 | Chapitre IV : Faciliter l’accès au logement |  |  |  |
@@ -4164,7 +3984,6 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 # RÈGLES RELATIVES À L’APPLICATION DE L’ARTICLE 45 DE LA CONSTITUTION ET DE L’ARTICLE 44 BIS DU RÈGLEMENT DU SÉNAT
 
@@ -4179,7 +3998,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 [^1]: 1 Cf. commentaire de la décision n° 2010-617 DC du 9 novembre 2010 - Loi portant réforme des retraites. 2 Cf. par exemple les décisions n° 2015-719 DC du 13 août 2015 - Loi portant adaptation de la procédure pénale au droit de l’Union européenne et n° 2016-738 DC du 10 novembre 2016 - Loi visant à renforcer la liberté, l’indépendance et le pluralisme des médias. 3 Décision n° 2007-546 DC du 25 janvier 2007 - Loi ratifiant l’ordonnance n° 2005-1040 du 26 août 2005 relative à l’organisation de certaines professions de santé et à la répression de l’usurpation de titres et de l’exercice illégal de ces professions et modifiant le code de la santé publique. 4 Décision n° 2020-802 DC du 30 juillet 2020 - Loi organique portant report de l’élection de six sénateurs représentant les Français établis hors de France et des élections partielles pour les députés et les sénateurs représentant les Français établis hors de France.
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 ## Sont susceptibles de présenter un lien, même indirect, avec le texte déposé, les dispositions relatives :
 
@@ -4226,7 +4044,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - aux conditions de recueil de l’avis des maires dans le processus de vente de logements sociaux dans leurs communes.
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 ## Ne sont notamment pas susceptibles de présenter un lien, même indirect, avec le texte déposé, les dispositions relatives :
 
@@ -4251,7 +4068,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 -aux délais d’instruction de l’ANAH.
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -4280,7 +4096,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - Collectif des associations unies (CAU) : M. Emmanuel BOUGRA, responsable du service stratégie analyse des politiques publiques, Mme Maïder OLIVIER, chargée de mobilisation Fondation Abbé Pierre / CAU, et MM. Michel VIVINIS, allié ATD Quart Monde, et Manuel DOMERGUE, directeur des études de la Fondation Abbé Pierre
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 ### Vendredi 24 mai 2024
 
@@ -4295,7 +4110,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - Intercommunalités de France : M. Sébastien MIOSSEC, président délégué et président de Quimperlé Communauté, et Mme Montaine BLONSARD, responsable des relations avec le Parlement
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 # LISTE DES CONTRIBUTIONS ÉCRITES
 
@@ -4326,7 +4140,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - Vilogia
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 # LISTE DES DÉPLACEMENTS
 
@@ -4345,7 +4158,6 @@ Principales personnalités rencontrées
 - Mme Claire GOUDINEAU, directrice de RATP Habitat
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 # LA LOI EN CONSTRUCTION
 

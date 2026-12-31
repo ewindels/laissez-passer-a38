@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -121,7 +118,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -141,7 +137,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2015 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -172,7 +167,6 @@ Pour l’année 2014, le collectif budgétaire de fin d’année avait permis l�
 La fraction de la taxe d’aménagement du territoire allouée au CAS a été de 19 000 000 €, ainsi que prévu par la LFI 2015.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -196,7 +190,6 @@ La fraction de la taxe d’aménagement du territoire allouée au CAS a été de
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -225,7 +218,6 @@ La fraction de la taxe d’aménagement du territoire allouée au CAS a été de
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -243,7 +235,6 @@ La fraction de la taxe d’aménagement du territoire allouée au CAS a été de
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -264,7 +255,6 @@ C’est la raison pour laquelle le secrétaire d’État chargé des transports,
 Alain Vidalies a ensuite présenté le 7 juillet 2015 la feuille de route du Gouvernement pour les TET, afin de prendre d’ici mi-2016 des décisions complètes et cohérentes concernant l’avenir de ces trains. Le Gouvernement a ainsi engagé l’élaboration d’une nouvelle convention avec SNCF Mobilités pour l’exploitation des TET, ainsi qu’une concertation pour faire évoluer leur offre. C’est le Préfet François Philizot qui a été désigné pour conduire cette large concertation avec les régions. Sa mission consiste à examiner avec les élus régionaux les modalités d’évolution des services TET, à partir des évolutions d’offre préconisées par la commission. Les meilleures articulations devront être trouvées entre les offres de chaque activité et de chaque mode de transport, afin d’exploiter au mieux les services existants. Cette mission se poursuitdepuis janvier 2016 avec les nouveaux élus régionaux, et rendra ses conclusions d’ici mai 2016. C’est sur la base notamment des décisions qui seront prises au vu de ces conclusions que sera conclue une nouvelle convention avec SNCF Mobilités sur la période 2016 à 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 Exploitation des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 785 15 -->
 
 Enfin, le secrétaire d’État aux transports a annoncé le 19 février 2016 des évolutions concernant l’offre TET de nuit. Deux des lignes TET de nuit jugées indispensables au titre de l'aménagement du territoire, Paris-Briançon et Paris-Rodez/Latour-de-Carol, sont maintenues dans la convention. L’État décide a contrario de ne plus financer l'exploitation des autres lignes de nuit. Pour autant, il va lancer un appel à manifestation d'intérêt (AMI) afin de permettre à tous les opérateurs ferroviaires de proposer, pour leur propre compte, de nouveaux schémas d'exploitation. D’autres annonces concernant le renouvellement du matériel roulant sont détaillées dans le bilan stratégique du programme 786.
 
@@ -283,7 +273,6 @@ Alain Vidalies a fixé l’échéance au 1er juillet 2016 comme prochain point d
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -322,7 +311,6 @@ Source des données : SNCF Mobilités. Mode de calcul : le remplissage est calcu
 Pour l’année 2015, sur la base d’une première évaluation du nombre de trains-kilomètres transmise par SNCF Mobilités, la contribution à l’exploitation ramenée aux véhicules-kilomètres est estimée à 6,14 €/véhicules-km. La hausse de l’indicateur par rapport à la réalisation 2014 s’explique par la hausse de la compensation prévisionnelle qui sera versée au titre de l’exploitation des TET compte tenu des modalités conventionnelles relatives à l’année 2015 et de la prise en compte de l’augmentation du déficit d’exploitation des TET. Cette valeur sera définitivement établie une fois les comptes attestés de l’activité Intercités relatifs à l’exploitation des trains d’équilibre du territoire transmis par SNCF Mobilités à l’autorité organisatrice, soit au plus tard au 31mai 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 17 -->
 
 Pour l’année 2015, les premiers éléments transmis par SNCF Mobilités permettent d’évaluer le taux de remplissage à 33 %, en baisse par rapport aux années précédentes. La demande de mobilité est en effet en diminution en particulier sur le marché de la clientèle « loisirs ».
 
@@ -354,7 +342,6 @@ Les résultats de la régularité des TET en 2015 se situent à un niveau proche
 Ces résultats globalement stables entre 2014 et 2015 peuvent masquer certains retards vécus par les voyageurs notamment lors d’intempéries exceptionnelles, SNCF Mobilités ne prenant pas en compte ces suppressions, conformément aux termes de la convention d’exploitation (cas de force majeure).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -393,7 +380,6 @@ Ces résultats globalement stables entre 2014 et 2015 peuvent masquer certains r
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 19 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -424,7 +410,6 @@ Ces résultats globalement stables entre 2014 et 2015 peuvent masquer certains r
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -443,7 +428,6 @@ Ces résultats globalement stables entre 2014 et 2015 peuvent masquer certains r
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -472,7 +456,6 @@ Ces résultats globalement stables entre 2014 et 2015 peuvent masquer certains r
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -513,7 +496,6 @@ L’ensemble de ces éléments et en particulier les écarts entre les prévisio
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 23 -->
 
 <!-- tableau id=p023-t161 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -549,14 +531,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les CP 2016 sur engagements non couverts au 31 décembre 2015 (19,3 M€) correspondent au solde prévisionnel de la facture 2015 de la convention qui sera versé en 2016 (19 M€) et pour moins de 300 000 € à des prestations de conseils juridiques ou financiers engagées avant le 31 décembre 2015 mais non payées avant cette même date.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -598,7 +578,6 @@ Les crédits de l’action n° 01 du programme 785 ont permis la couverture de c
 La différence entre les crédits prévus en LFI et ceux effectivement consommés s’explique par l’engagement de la TREF additionnelle perçue au début de l’année 2015 et des reports disponibles sur le CAS.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p026-t174 pages=26 -->
 - **Titre** : ACTION N° 02 Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
@@ -632,7 +611,6 @@ Les crédits de l’action n° 2 ont permis :
 L’augmentation des crédits de l’action n° 2 correspond à une hausse des moyens d’étude de l’autorité organisatrice et des prestations d’assistance dans le cadre de la définition de la nouvelle convention d’exploitation, qui contribue à renforcer la capacité d’expertise de l’État. La LFI 2016 entérine cette progression en doublant l’enveloppe de crédits consacrés à ces dépenses d’études et de conseil (passage de 0,5 M€ à 1 M€).
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -650,7 +628,6 @@ L’augmentation des crédits de l’action n° 2 correspond à une hausse des m
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -679,7 +656,6 @@ Pour l’année 2015, les investissements réalisés dans le cadre du PPI ont pe
 La feuille de route du Gouvernement pour les TET présentée par Alain Vidalies le 7 juillet 2015 marque l’engagement de l’État dans le renouvellement du matériel roulant des TET, dont l’ancienneté et l’obsolescence constituent des handicaps majeurs de confort et de performance.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 Matériel roulant des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 786 29 -->
 
 Le parc de matériel roulant des lignes structurantes de l’offre TET sera ainsi entièrement renouvelé d’ici 2025, pour un montant d’investissement d’environ 1,5 milliard d’euros. Des précisions ont été apportées par Alain Vidalies lors du point d’étape du 19 février 2016 sur les modalités d’acquisition de ce nouveau matériel :
 
@@ -700,7 +676,6 @@ Enfin, lors des annonces du 19 février 2016, le secrétaire d’État a indiqu�
 ### INDICATEUR 1.2 Nombre de trains supprimés à cause d'une défaillance du matériel roulant (du point de vue de l'usager)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -743,7 +718,6 @@ Les défaillances de matériel roulant sont la première cause de suppression de
 Cet indicateur (le nombre de trains supprimés à cause d’une défaillance du matériel roulant exprimé en pourcentage) est calculé pour une année en faisant le rapport du nombre de trains supprimés du fait d’une défaillance de matériel roulant avec le nombre de trains totaux ayant circulé sur l’année. Les valeurs définitives de l’indicateur pour les années précédentes sont établies à partir du décompte pour l’exploitation des TET réalisé chaque année et de son contrôle par l’État, d’où l’écart constaté entre la valeur inscrite dans le présent document et celle présentée dans le RAP 2013 (0,75 ). Pour l’année 2014, la valeur définitive de l’indicateur confirme celle inscrite dans le RAP 2014(0,28).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -758,7 +732,6 @@ Sur la base des premiers éléments transmis par SNCF Mobilités, l’indicateur
 Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2017 permettra de communiquer la valeur exacte de ces deux indicateurs pour 2015, une fois les comptes attestés de l’activité Intercités pour l’année 2015 reçus. Les premiers éléments d’explication pourront également être complétés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -795,7 +768,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 33 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -822,7 +794,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -842,7 +813,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 (*) y.c. FDC et ADP
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -863,7 +833,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -899,7 +868,6 @@ Le collectif budgétaire de fin d’année 2014 avait permis l’adoption d’un
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 37 -->
 
 <!-- tableau id=p037-t161 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -934,7 +902,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -968,7 +935,6 @@ Chaque année, la convention relative au train d'équilibre du territoire prévo
 En 2015, les versements à SNCF Mobilités ont donc eu pour objet le paiement d’une partie de l’acompte pour les exercices 2014 et 2015, soit 118 M€ au titre de chacune des deux années. Les AE liées à ces paiements ont été engagées respectivement le 20 février et le 20 novembre 2015 (DASV de 200 M€ relative à l’exploitation 2014 des TET et DASV de 333,2 M€ à hauteur des produits de CST, de TREF, de TAT et des reports disponibles sur le CAS au titre des années précédentes, diminués de 1 M€ réservé pour les études, destinée au paiement de la compensation pour 2015).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 <!-- tableau id=p039-t174 pages=39 -->
 - **Titre** : ACTION N° 02 Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés

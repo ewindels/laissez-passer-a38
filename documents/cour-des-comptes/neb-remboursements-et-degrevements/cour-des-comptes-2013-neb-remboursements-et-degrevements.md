@@ -86,7 +86,6 @@ Ces montants font de la mission Remboursements et dégrèvements la mission la p
 Les dépenses relèvent de trois groupes distincts : celles qui sont liées à la mécanique de l’impôt (régularisations au profit des entreprises des acomptes d’impôt sur les sociétés, remboursements de crédits de TVA…), qui constituent le poste le plus important en volume (77,6 % des remboursements et dégrèvements d’impôts d’État en 2013 ) ; celles qui relèvent de politiques publiques (notamment les restitutions de crédits d’impôt) ; celles qui résultent de la gestion de l’impôt (recours gracieux ou contentieux, admissions en non-valeur, remises de débets, intérêts moratoires…). Cette ventilation en trois catégories est utilisée pour le programme 200 (impôts d’État), mais ne l’est pas pour le programme 201 (impôts locaux) dont les dépenses sont présentées par impôts.
 
 <!-- p. 6 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 La Cour formule depuis plusieurs années deux recommandations relatives au traitement des remboursements et dégrèvements dans les documents budgétaires, qui n’ont pas été mises en œuvre :
 
@@ -105,7 +104,6 @@ En 2013, les dépenses exécutées ont été inférieures de 9,95 Md€ aux cré
 Les remboursements de crédits de TVA et d’excédents d’impôt sur les sociétés ne peuvent cependant pas être analysés indépendamment des recettes brutes au titre de ces deux impôts. Si les montants remboursés sont inférieurs aux prévisions de la LFI, les recettes brutes le sont encore plus et les recettes nettes sont elles aussi inférieures à la prévision initiale. En revanche, la gestion des contentieux communautaire a contribué à réduire de 3,62 Md€ le déficit budgétaire prévu en LFI.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 5 -->
 
 ###### 4 - Une nomenclature insuffisamment détaillée ne permettant pas d’inventorier les dépenses « pour ordre »
 
@@ -124,7 +122,6 @@ L’examen de l’exécution 2013 n’a pas fait apparaître de problème de ré
 En termes de performance, les indicateurs suivis sont satisfaisants mais ils sont peu nombreux, et essentiellement consacrés à la qualité du service rendu aux usagers. L’analyse de la performance des services fiscaux qui gèrent les crédits de la mission est réalisée dans le cadre du programme 156 – Gestion fiscale et financière de l’État et du secteur public local.
 
 <!-- p. 8 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Au regard de la soutenabilité, l’analyse de la mission Remboursements et dégrèvements n’a pas de pertinence isolément, les crédits de la mission étant évaluatifs et n’entrant dans la programmation pluriannuelle qu’au travers des prévisions de recettes fiscales nettes. L’analyse prospective de la mission doit être menée dans le cadre de l’analyse des recettes nettes du budget général. Il convient toutefois de mentionner les risques liés aux contentieux communautaires en cours de traitement par les tribunaux, qui sont susceptibles de se traduire par des dépenses significatives en 2014 et au cours des années suivantes. __________________ RECOMMANDATIONS  _________________
 
@@ -145,7 +142,6 @@ La Cour maintient au titre de 2013 les huit recommandations qu’elle avait form
 - Recommandation n°7 : enrichir et fiabiliser les informations sur les dépenses relatives à la contribution économique territoriale, notamment sur les dépenses recensées dans la catégorie « autres dégrèvements ».
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 7 -->
 
 - Recommandation n° 8 : publier dans les RAP des informations détaillées sur les remises gracieuses accordées sur les différents impôts.
 
@@ -170,7 +166,6 @@ Les remboursements de crédits de TVA aux entreprises ou les restitutions d’ex
 De même, la mission enregistre des dépenses dites « pour ordre », qui ne sont pas des dépenses réelles puisqu’elles ne donnent lieu à aucun décaissement. Parmi ces dépenses pour ordre, certaines ont pour unique fonction de compenser des recettes pour ordre, ces deux écritures ne correspondant à aucune opération budgétaire : il s’agit par exemple des écritures relatives aux admissions en non-valeur, aux dations en paiement ou aux remises de débet.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 9 -->
 
 ###### Des dépenses de natures très diverses
 
@@ -193,7 +188,6 @@ Cette dernière catégorie « gestion de l’impôt » rassemble également les 
 - un contribuable peut être dispensé du paiement d’un impôt s’il réalise une « dation en paiement ».
 
 <!-- p. 12 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 À la différence du programme 200, le programme 201 relatif aux impôts locaux n’est pas présenté selon les trois catégories de dépenses (mécanique de l’impôt, politiques publiques, gestion de l’impôt) mais comporte trois actions correspondant aux trois impôts (taxe professionnelle et contribution économique territoriale, taxes foncières, taxes d’habitation) ainsi qu’une action retraçant les admissions en non-valeur. Les nomenclatures détaillées des deux programmes sont présentées en annexe.
 
@@ -217,7 +211,6 @@ L’évolution des dépenses de remboursements et dégrèvements est soumise à 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 11 -->
 
 #### A - L’exécution des crédits de la mission en 2013
 
@@ -228,7 +221,6 @@ Cette sous-consommation des crédits est essentiellement le fait du programme 20
 En sens inverse, les dépenses du programme 201 ont été supérieures à la prévision de la LFI, le principal écart provenant des restitutions de CVAE dont la prévision s’avère toujours délicate.
 
 <!-- p. 14 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### B - La programmation des crédits
 
@@ -271,7 +263,6 @@ Dans la LFI 2013, la prévision de dépenses pour le programme 200 était supér
 [^1]: 1 Cette sous-action, précédemment intitulée « Enregistrements, timbres, autres contributions indirectes », ne concerne que la taxe intérieure sur la consommation de gaz naturel.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 13 -->
 
 - une hausse de 600 M€ des remboursements d’excédents d’IS, qui compte tenu d’une minoration exceptionnelle de 350 M€2 des dépenses 2012, supposait une progression des remboursements d’environ 2 % en 2013 ; à cette hypothèse correspondait une prévision de croissance relativement dynamique pour l’IS net, dont la croissance spontanée était estimée à 5,9 % ;
 
@@ -286,7 +277,6 @@ L’exécution 2012 est assez proche de la prévision révisée retenue dans le 
 [^2]: 2 Les remboursements opérés en 2012 ont été exceptionnellement minorés, d’environ 350 M€, en raison de l’adoption de la contribution exceptionnelle d’IS de 5 % dans la 4ème LFR de 2011 (en décembre). Cette contribution n’a, du fait de son adoption tardive dans l’année, pas pu être intégrée dans les acomptes payés en 2011. Son paiement est donc intervenu en 2012 au moment du calcul de la régularisation de l’IS 2011, ce qui a réduit d’environ 350 M€ les restitutions opérées à cette occasion. 3 Il s’agit du contentieux précompte mobilier, du contentieux OPCVM et fonds de pension, et d’un nouveau contentieux en 2013 relatif à la taxe sur les opérateurs de communications électroniques (pour 1,3 Md€). 4 L’article 83 de la LFI pour 2012 a prévu cette réduction homothétique de 15 %, qui fait suite à une première réduction de 10% votée en LFI 2011. Le gain attendu de cette réduction était de 460 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### 2 - Le programme 201
 
@@ -315,7 +305,6 @@ L’exécution 2012 s’est écartée de la prévision révisée du PLF 2013 sur
 [^5]: 5 Alors que la TP était un impôt sur rôle, une des composantes de la CET, la CVAE, est un impôt auto-liquidé, donc pour lequel aucune créance n’est enregistrée en comptabilité (hors procédure de redressement). La diminution des créances avec la CET entraîne mécaniquement une diminution des ANV.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 15 -->
 
 - les dépenses au titre de la taxe d’habitation ont au contraire été moins élevées que prévu, en raison d’un moindre coût du plafonnement de la taxe en fonction du revenu6.
 
@@ -330,7 +319,6 @@ Par ailleurs, la Cour s’était interrogée en 2011 et 2012 sur l’enregistrem
 [^6]: 6 Le seuil de revenu à ne pas dépasser pour pouvoir bénéficier du plafonnement de la taxe d’habitation est habituellement revalorisé comme la limite de la première tranche de l’impôt sur le revenu. Le barème de l’IR ayant été gelé en 2012, le seuil de revenu pour bénéficier du plafonnement de la TH est demeuré inchangé par rapport à 2011, ce qui s’est traduit par une baisse du nombre de bénéficiaires. Cette baisse n’avait pas été intégralement prise en compte dans la prévision. Pour 2013, alors que le barème de l’impôt sur le revenu est encore gelé, la LFI (IV de l’article 2) a prévu une revalorisation de 2% du seuil de revenu pour bénéficier du plafonnement de la TH.
 
 <!-- p. 18 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’enregistrement des restitutions en dépenses du programme 201, appliqué depuis 2011, a deux conséquences contraires : le budget général supporte en dépenses les restitutions de CVAE, et le programme 833 dispose d’un excédent de recettes, qui le rend structurellement excédentaire (cf. analyse de l’exécution budgétaire du Compte de concours financiers Avances aux collectivités territoriales).
 
@@ -353,7 +341,6 @@ L’administration ne conteste pas l’analyse de la Cour et réfléchit à une 
 [^7]: 7 Cette présentation simplifiée ne tient pas compte des décalages d’exercices (les dépenses correspondent aux recettes de l’année précédente). Par ailleurs, le compte d’avances enregistre également, au titre de la CVAE, les différents dégrèvements qui la concernent.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 17 -->
 
 #### C - La gestion des crédits en cours d’exercice
 
@@ -402,7 +389,6 @@ a) Les ouvertures de crédits et l’exécution en 2013
 Les dépenses exécutées dans l’action « mécanique de l’impôt » sont très inférieures à celles qui étaient prévues dans la LFI, de 7,18 Md€, cette baisse ayant été intégrée en quasi-totalité dans la LFR.
 
 <!-- p. 20 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Cette sous-consommation résulte de corrections notables sur les deux principales lignes de l’action : les remboursements d’excédents d’IS et les remboursements de crédits de TVA. Dans les deux cas, la diminution des remboursements et dégrèvements ne peut pas s’analyser isolément des recettes. Comme la Cour l’a observé lors de son enquête sur les prévisions de recettes fiscales, les prévisions d’IS et de TVA faites par l’administration portent sur les montants de recettes nettes, qui sont (plus ou moins étroitement) reliés aux agrégats macro-économiques. Pour les besoins de la présentation du budget de l’État, une estimation des remboursements et dégrèvements est ensuite réalisée, et un montant de recettes brutes en est déduit. Mais cette estimation des R et D repose sur des hypothèses par nature fragiles (à la fois sur les montants en jeu et sur les comportements de demandes de remboursements de crédits de TVA par les entreprises) et est ensuite en cours d’année ajustée aux dépenses observées.
 
@@ -424,7 +410,6 @@ Pour l’IS comme pour la TVA, la diminution des remboursements a accompagné un
 Les remboursements d’excédents d’impôt sur les sociétés ont finalement représenté 10,6 Md€ en 2013, soit 1,7 Md€ de moins que la prévision de la LFI. Cette révision à la baisse s’est accompagnée de révisions à la baisse des recettes brutes et nettes d’IS. La progression de l’IS net a été sensiblement moins forte que prévu, puisque le montant final est de 47,2 Md€ alors que la LFI prévoyait 53,5 Md€. La baisse des restitutions d’IS pourrait s’expliquer par une moindre volatilité de l’IS entre 2012 et 2013.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 19 -->
 
 <!-- tableau id=p021-t234 pages=21 -->
 - **Titre** : Prévisions et exécution des recettes brutes et nettes de TVA en 2013 (Md€)
@@ -443,7 +428,6 @@ Les remboursements de crédits de TVA ont été inférieurs de 5,4 Md€ à la p
 En ce qui concerne le bouclier fiscal (le droit à restitution d’impôt), les dépenses ont été inférieures de 170 M€ à la prévision de la LFI. Depuis 2012, les dépenses enregistrées au titre du bouclier fiscal concernent le dernier « millésime », acquis au 1er janvier 2012 (sur les revenus 2010), et le reliquat des millésimes antérieurs non encore restitués. Pour les foyers assujettis à l’ISF, la restitution ne peut s’opérer que par imputation sur l’ISF : le montant récupérable chaque année est donc limité au montant de l’ISF dû, et la fraction excédant le montant de l’ISF devra être imputée sur l’ISF des années suivantes. L’administration avait évalué à 750 M€ la créance des contribuables au 1er janvier 2012, dont 400 M€ ont été restitués en 2012. Les dépenses prévues pour 2013 étaient donc évaluées à 350 M€. Les dépenses exécutées n’ont été que de 177 M€. L’écart peut en partie trouver une explication dans l’obligation d’imputation sur l’ISF, qui n’a pas permis aux usagers d’imputer la totalité de leur droit à restitution, et qui devrait se traduire par de nouvelles imputations en 20148.
 
 <!-- p. 22 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Enfin la ligne « Autres » correspond aux dégrèvements de contribution sociale sur les bénéfices. Cette contribution, qui avait été affectée à la sécurité sociale en compensation des exonérations de cotisations sociales sur les heures supplémentaires, est de nouveau affectée à l’État depuis la suppression de ces exonérations.
 
@@ -470,7 +454,6 @@ Pour l’impôt sur les sociétés, la prévision avait été construite en fonc
 [^8]: 8 Il est aussi possible que, dans certains cas, l’imputation sur l’ISF du droit à restitution n’ait pas été correctement retranscrite en comptabilité, avec un unique enregistrement en recette des montants payés par les contribuables (ISF net du droit à restitution), alors que l’enregistrement correct nécessitait de séparer l’ISF (en recette brute) et le droit à restitution (en dépense de R et D). Cette comptabilisation réduit les montants de restitutions enregistrés dans la mission R et D, ce qui pourrait expliquer le faible montant constaté en 2013.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 21 -->
 
 A l’occasion de ses travaux sur les prévisions de recettes fiscales, la Cour a d’ailleurs proposé que les restitutions de crédits d’impôt ne soient plus enregistrées en dépenses de la mission Remboursements et dégrèvements, mais soient déduites des recettes fiscales brutes, de manière homogène avec les fractions imputées des crédits d’impôt. Cette option simplifierait la prévision des recettes et des dépenses de R et D puisqu’elle éviterait de devoir faire une distinction très fragile en prévision entre les parts imputées et restituées des crédits d’impôt.
 
@@ -485,7 +468,6 @@ Pour l’action 13 - gestion de l’impôt, les dépenses exécutées sont très
 [^9]: 9 Le prêt à taux zéro est pris en charge par l’État via un crédit d’impôt sur les sociétés au bénéfice des établissements financiers qui délivrent ce type de prêt. 10 Ces sommes sont estimées sur le seul titre courant 11 Ces sommes sont estimées sur le seul titre courant ; ces restitutions portent également sur l’IR, mais pour une part très faible 12 Ces sommes sont estimées sur le seul titre courant
 
 <!-- p. 24 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t197 pages=24 -->
 - **Titre** : Dépenses prévues et réalisées au titre des contentieux, y compris intérêts moratoires (millions d’euros)
@@ -505,7 +487,6 @@ S’agissant du contentieux OPCVM, la dépense a finalement été de 329 M€ (y
 Dans le troisième des contentieux communautaires, la Cour de justice de l’Union européenne a validé la taxe sur les opérateurs de communications électroniques, qui avait été mise en place en 2009 après l’arrêt de la publicité sur chaînes publiques après 20h. La Commission européenne avait contesté la conformité de cette taxe à la directive relative à l’autorisation de réseaux et de services de communications électroniques, qui permet seulement aux États « d’imposer aux fournisseurs de services de communications électroniques des taxes administratives afin de financer les activités de l’autorité réglementaire nationale compétente pour la gestion du système d’autorisation de la fourniture de ces services ainsi que pour l’octroi de droits d’utilisation de numéros ou de radiofréquences ». La CJUE a considéré que la taxe mise en place en 2009, ne s’appliquant pas à tous les opérateurs de communication mais seulement à ceux fournissant un accès aux utilisateurs finals, ne constituait pas une taxe administrative et ne relevait pas de la directive. Aucune dépense n’a donc été constatée au titre de ce contentieux, pour lequel 1,3 Md€ avait été inscrit dans la LFI.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 23 -->
 
 Les moindres de dépenses de 3,62 Md€ au titre des contentieux se répartissent en -2,985 Md€ sur la sous-action 13-03 « Autres impôts directs » et -0,635 sur la sous-action 13-08 « Dations en paiement, intérêts moratoires et remises de débets ».
 
@@ -522,7 +503,6 @@ L’écart entre les recouvrements nets d’impôt sur le revenu et les prévisi
 [^13]: 13 Le contentieux englobe toutes les réclamations présentées par les contribuables en vue d’obtenir soit la réparation d'erreurs commises dans l'assiette ou le calcul, soit le bénéfice d'un droit résultant d'une disposition législative ou réglementaire. 14 Les recours gracieux sont des demandes des contribuables en vue d’obtenir l’abandon de tout ou partie de l’imposition.
 
 <!-- p. 26 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Il convient toutefois de signaler que le programme 200 a enregistré en 2013 des dépenses de restitutions de prélèvements sociaux sur des revenus de placement. Ces dépenses n’ont pas à figurer en dépenses du budget de l’État
 
@@ -531,7 +511,6 @@ L’État assure, pour le compte de la sécurité sociale, le recouvrement des p
 [^15]: 15 Sous-action 13-03 Autres impôts directs.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 25 -->
 
 ###### Observations sur le programme 200
 
@@ -544,7 +523,6 @@ La Cour a d’autre part recommandé, pour la première fois en 2012, que des in
 b) L’évolution des dépenses entre 2012 et 2013
 
 <!-- p. 28 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t203 pages=28 -->
 - **Titre** : Évolution des dépenses du programme 200 entre 2012 et 2013 (en millions d’euros)
@@ -582,7 +560,6 @@ Les principales autres évolutions sont :
 - la baisse de 340 M€ des restitutions de PPE, en raison du gel de son barème ;
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 27 -->
 
 - la baisse de 335 M€ des crédits d’impôt sur l’IR, cette baisse étant inférieure à celle qui était attendue en LFI (850 M€) ;
 
@@ -611,7 +588,6 @@ a) Les ouvertures de crédits et l’exécution en 2013
 Pour l’action 01, taxe professionnelle et contribution économique territoriale, l’exécution est supérieure de 889 M€ à la prévision de la LFI, la LFR ayant intégré et même surévalué ce dépassement. Le remplacement de la taxe professionnelle par la contribution économique territoriale s’est traduit par une diminution des dégrèvements. Mais alors que les prévisions des LFI 2012 et 2013 supposaient une poursuite de cette baisse, les montants se sont stabilisés depuis 2011.
 
 <!-- p. 30 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t203 pages=30 -->
 - **Titre** : Détail de l’action 01 Taxe professionnelle - contribution économique territoriale en 2013 (millions d’euros)
@@ -643,7 +619,6 @@ Les écarts à la LFI ont trois origines :
 [^16]: 16 Dont 122 M€ au titre d’un contentieux de série sur la taxe additionnelle à la CVAE. Cette dépense ne pèse que sur l’exercice 2013.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 29 -->
 
 L’évolution des dégrèvements est difficile à anticiper, et dans la catégorie « Autres dégrèvements », seulement 180 M€ sur les 797 M€ peuvent être expliqués en 2013. Par ailleurs, les restitutions de CVAE se sont fortement écartées de la prévision. La recommandation de la Cour en 2012, invitant à fiabiliser les informations sur les dépenses relatives à la contribution économique territoriale, notamment sur les dépenses recensées dans la catégorie « autres dégrèvements », doit être reconduite.
 
@@ -672,7 +647,6 @@ Les dépenses du programme 201 ont augmenté en 2013 de 179 M€, soit une hauss
 La principale caractéristique de cette évolution est la stabilité des dépenses liées à la contribution économique territoriale et, de manière résiduelle, à la taxe professionnelle : comme en 2012, une baisse d’environ un milliard d’euros était attendue sur ces dépenses, qui ne s’est pas produite.
 
 <!-- p. 32 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Par ailleurs, les dégrèvements relatifs à la taxe d’habitation ont augmenté en 2013, alors qu’ils avaient diminué en 2012.
 
@@ -701,7 +675,6 @@ Les dépenses de la mission R et D sont pour l’essentiel classées dans les d�
 La Cour, en 2011 et 2012, a recommandé que les dépenses de remboursements et dégrèvements, pour celles qui sont relatives à la mécanique de l’impôt, soient retirées des dépenses d’intervention (titre 6) dans la présentation des dépenses ventilées par nature qui figure dans les informations annexes du projet de loi de finances. Les dépenses liées à la mécanique de l’impôt sont des restitutions automatiques aux contribuables, elles sont donc d’une nature très différente de celle des dépenses d’intervention classiques. En 2013, les dépenses d’intervention de l’État (titre 6, CP) ont représenté un montant global de 148,87 Md€. Les remboursements d’excédents d’IS et de crédits de TVA, d’un montant total de 57,56 Md€, ont constitué 39 % des dépenses de titre 6, ce qui accroît artificiellement l’ampleur des dépenses d’intervention de l’État. La Cour maintient donc sa recommandation invitant à présenter les dépenses d’intervention nettes des dépenses liées à la mécanique de l’impôt.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 31 -->
 
 Les remboursements et dégrèvements liés à la mécanique de l’impôt n’ayant pas la nature d’une dépense, il ne s’agit pas de les ajouter à une autre catégorie de dépenses mais de les déduire des recettes fiscales brutes, comme la Cour l’a recommandé à l’issue de son enquête sur les prévisions de recettes fiscales.
 
@@ -712,7 +685,6 @@ La Cour avait recommandé en 2011 et 2012 d’identifier, parmi les dépenses de
 \1. L’État prend en charge un dégrèvement relatif à un impôt local. L’État recouvre les impôts locaux et garantit aux collectivités locales l’intégralité du montant qu’elles ont voté. Si l’État accorde à un contribuable un dégrèvement sur un impôt local, il doit en supporter le coût. Deux cas se présentent : si le contribuable a payé l’intégralité de son impôt, l’État verse au contribuable le montant du dégrèvement (il y a décaissement) ; si le contribuable a payé un montant d’impôt diminué du montant du dégrèvement, alors l’État prend en charge le dégrèvement pour compléter le versement du contribuable : une dépense « pour ordre » est inscrite sur le programme 201, avec pour contrepartie une recette « pour ordre » sur le compte de concours financiers Avances aux collectivités territoriales, précisément sur le programme 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes 17. Le budget général et le compte d’avances aux collectivités territoriales ayant une trésorerie commune, le transfert n’entraîne pas de mouvement de trésorerie, c’est pourquoi la dépense et la recette sont « pour ordre ». Puisque l’État garantit aux collectivités locales l’intégralité du montant de l’impôt qu’elles ont voté, il lui revient également de supporter le risque de non-recouvrement des impôts locaux : l’admission en non-valeur d’une créance d’un impôt local se traduit par une dépense pour l’État, enregistrée sur le programme 201, dont la contrepartie est une recette du compte d’avances aux collectivités territoriales. 17 Le compte d’avances se voit ainsi crédité de l’intégralité du montant d’impôt voté par les collectivités locales : le versement du contribuable (recette réelle) + le dégrèvement pris en charge par l’État (recette pour ordre).
 
 <!-- p. 34 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Actuellement, les systèmes d’information comptable ne permettent pas d’identifier les opérations pour ordre. Cette information serait pourtant utile, afin de mesurer l’importance de ces opérations, et de s’assurer de leur cohérence, notamment entre le programme 201 et le compte d’avances aux collectivités territoriales.
 
@@ -731,7 +703,6 @@ Selon l’article 10 de la LOLF, les crédits relatifs aux remboursements, resti
 Si l’enregistrement des remboursements et dégrèvements au sein d’une mission du budget de l’État leur confère une nature de dépenses, il s’agit néanmoins de dépenses d’un type particulier, parfois qualifiées de dépenses en « atténuation de recettes ». Cette spécificité explique que ces dépenses soient rapprochées des recettes, notamment dans d’autres présentations du budget :
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 33 -->
 
 - la présentation de recettes nettes (diminuées des remboursements et dégrèvements) et de dépenses nettes (hors remboursements et dégrèvements) est systématique dans les documents de synthèse (exposé des motifs, dossiers de presse) et de nature plus économique (présentation de la norme, rapport annexé à la LPFP…). ;
 
@@ -748,7 +719,6 @@ L’administration s’oppose à cette recommandation, et avance quatre argument
 La Cour maintient donc sa recommandation : la présentation des recettes nettes et des dépenses nettes de l’État, dans les tableaux d’équilibre des lois de finances, ne devrait pas inclure la déduction des remboursements et dégrèvements d’impôts locaux.
 
 <!-- p. 36 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### III - Régularité, performance, soutenabilité budgétaires
 
@@ -767,7 +737,6 @@ La mission comporte en tout quatre indicateurs, trois sur le programme 200, un s
 L’indicateur 1.1 « : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés 18 Suite à deux amendements, l’ouverture de crédits en LFR a été de 959 M€. 19 Restitutions INF-BUD-43 et INF-BUD-44 au 25/02/14 remboursées dans un délai inférieur ou égal à 30 jours » s’améliore en 2013, passant de 89,4 % en 2012 à 90,3 %. Cette amélioration provient, selon l’administration, de la généralisation des télé-procédures pour le traitement de l’IS (notamment de l’obligation de télé-payer pour toutes les entreprises), ainsi que du déploiement et de l’appropriation des nouvelles modalités d’exécution comptable des remboursements de crédit de TVA dans l’application MEDOC qui se traduisent par la rationalisation du circuit de la dépense.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 35 -->
 
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » est stable par rapport à 2012, 56 jours, en amélioration sensible par rapport à 2011, 65,3 jours. Depuis 2012, le résultat est supérieur à la cible (60 jours).
 
@@ -784,7 +753,6 @@ L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et 
 Ces résultats paraissent satisfaisants. Ils sont tous supérieurs à leurs cibles. Par ailleurs, il faut trouver un équilibre entre la rapidité du service rendu aux usagers et la qualité du traitement des dossiers, notamment dans une optique de lutte contre la fraude, ce qui invite à ne pas chercher à augmenter inconsidérément le rythme de traitement des demandes des usagers.
 
 <!-- p. 38 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Enfin, le seul indicateur concernant le programme 201, le « Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois » est en diminution, à 97,4 % après 98,2 % en 2012. Le résultat est néanmoins supérieur à la cible pour 2013 fixée à 96,7 %.
 
@@ -807,7 +775,6 @@ Dans la NEB sur l’exercice 2012, la Cour a reconduit six des recommandations q
 - l'administration a indiqué réfléchir à une refonte des nomenclatures des programmes 200 et 201, qui permettrait à la fois de classer les R et D du programme 201 selon les types de dépenses, et de produire une information plus détaillée (notamment sur les différentes politiques publiques) ;
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 37 -->
 
 - des informations sont disponibles sur les parts imputées et restituées des principales dépenses fiscales.
 
@@ -824,7 +791,6 @@ Selon l’administration, « le rattachement des R&D locaux aux dépenses de l'�
 L’administration avance par ailleurs que les « R&D d’impôts locaux ne traduisent pas nécessairement des politiques publiques ou des transferts aux collectivités locales, mais aussi la simple mécanique de l’impôt. C’est le cas par exemple des restitutions d’acomptes de CVAE, qui ne sont absolument pas assimilables à des transferts aux collectivités territoriales. » L’administration a parfaitement raison de mentionner que les restitutions de CVAE relèvent de la mécanique de l’impôt. C’est d’ailleurs la raison pour laquelle il a été expliqué précédemment que ces dépenses n’avaient pas à être rattachées au budget général (ni en moindres recettes, ni en dépenses), mais au compte d’avances aux collectivités territoriales, en moindres recettes.
 
 <!-- p. 40 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Enfin, l’administration rappelle que, « en comptabilité nationale, les dégrèvements d’impôts locaux s’imputent négativement sur les recettes de l’État et ne sont pas considérées comme des dépenses, en conformité avec les normes européennes en vigueur (SEC 95) ». Même si ce dernier argument est vrai, il ne peut pas à lui seul imposer le choix en matière de traitement budgétaire.
 
@@ -843,7 +809,6 @@ Le principe de la nouvelle architecture étant acquis, il reste à en arrêter l
 - Recommandation n°4 : mettre en évidence, à partir de sources extra-comptables, les admissions en non-valeur par année de prise en charge comptable et par impôt, pour chacun des deux programmes.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 39 -->
 
 L’administration peut produire une information détaillée par impôt et par année de prise en charge des ANV à partir de l’application RAR (restes à recouvrer), pour les impôts émis par voie de rôle. La ventilation par impôt de l’ensemble des ANV est également possible, mais sans détail sur les années de prise en charge. Par ailleurs, il n’est toujours pas possible, dans la comptabilité budgétaire, de rattacher les ANV à chaque impôt. L’information disponible devrait être publiée dans les PAP et les RAP de la mission.
 
@@ -864,14 +829,12 @@ L’administration indique que l’amélioration de l’information sur les « a
 L’administration considère que les données détaillées sur les remises gracieuses par impôts (nombre et montants) n’ont pas à figurer dans les RAP qui ont vocation à ne présenter qu’une information synthétique.
 
 <!-- p. 42 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### B - Récapitulatif des recommandations formulées au titre de la gestion 2013
 
 Les huit recommandations de l’exercice 2012 sont reconduites en 2013.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 41 -->
 
 ###### Annexe - nomenclatures des programmes 200 et 201
 
@@ -903,7 +866,6 @@ Les huit recommandations de l’exercice 2012 sont reconduites en 2013.
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t191 pages=44 -->
 - **Titre** : Nomenclature du programme 201

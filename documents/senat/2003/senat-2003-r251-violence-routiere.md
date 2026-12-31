@@ -42,7 +42,6 @@ Sénateur.
 Voir les numéros : Assemblée nationale (12ème législ.) : 638, 689 et T.A. 104 Sénat : 223 (2002-2003) Sécurité routière .
 
 <!-- p. 2 -->
-<!-- entete-page: - 2 - -->
 
 # SOMMAIRE
 
@@ -77,7 +76,6 @@ Voir les numéros : Assemblée nationale (12ème législ.) : 638, 689 et T.A. 10
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 <!-- sommaire -->
 - SECTION I Dispositions relatives à la répression des infractions commises en récidive — p. 38
@@ -107,7 +105,6 @@ Voir les numéros : Assemblée nationale (12ème législ.) : 638, 689 et T.A. 10
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
   - • SECTION 3 Dispositions relatives aux véhicules gravement endommagés — p. 77
@@ -135,7 +132,6 @@ Voir les numéros : Assemblée nationale (12ème législ.) : 638, 689 et T.A. 10
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - CHAPITRE VI DISPOSITIONS RELATIVES À L’OUTRE-MER — p. 101
@@ -150,7 +146,6 @@ Voir les numéros : Assemblée nationale (12ème législ.) : 638, 689 et T.A. 10
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 # LES CONCLUSIONS DE LA COMMISSION
 
@@ -175,7 +170,6 @@ La commission a approuvé le projet de loi tout en adoptant trente amendements t
 ## - prévoir la possibilité de prononcer une peine de stage de sensibilisation à la sécurité routière en matière contraventionnelle ;
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 ## - compléter la liste des peines prévues en cas de risques causés à autrui en prévoyant la possibilité de confisquer ou d’immobiliser le véhicule ;
 
@@ -190,7 +184,6 @@ La commission a approuvé le projet de loi tout en adoptant trente amendements t
 - prévoir explicitement une compensation financière à l’obligation pour les collectivités locales d’établir les statistiques relatives au réseau routier dont elles assurent la gestion.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 # EXPOSÉ GÉNÉRAL
 
@@ -209,7 +202,6 @@ Déjà, l’annonce des mesures envisagées par le Gouvernement, conjuguée à u
 La diminution importante du nombre d’accidents et de tués sur les routes de France au cours des derniers mois, qui peut être expliquée par l’annonce des mesures prévues dans le projet de loi ainsi que par une médiatisation sans précédent des questions de sécurité routière, ne peut masquer une situation encore très préoccupante.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 A. DES RÉSULTATS INSUFFISANTS
 
@@ -251,7 +243,6 @@ Cette évolution récente est encore fragile puisque les bons résultats de 2002
 Surtout, la France figure toujours parmi les pays européens enregistrant les plus mauvais résultats en matière de sécurité routière. En 1999, 2000 et 2001, notre pays a enregistré le plus grand nombre de tués sur les routes des pays de l’Union européenne. Ainsi, en 2000, la France comptait 8.079 tués (dans les trente jours suivant l’accident) contre 7.503 en Allemagne, 6.410 en Italie, 5.776 en Espagne et 3.580 au Royaume-Uni.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 De nombreuses études montrent que certaines règles posées par le code de la route sont encore loin d’être respectées. Selon l’Observatoire national interministériel de sécurité routière, 60 % des automobilistes et des conducteurs de poids-lourds, et 70 % des motards, roulent à des vitesses supérieures aux vitesses normales autorisées.
 
@@ -286,7 +277,6 @@ Fin 2001, 17.501.856 procès-verbaux ont été dressés pour des infractions rou
 - Les infractions à la sécurité routière représentent près de 40 % des délits et des contraventions de la cinquième classe ayant donné lieu à condamnation en 2001.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Les infractions liées à l’état alcoolique (conduite en état alcoolique, homicide et blessures involontaires par un conducteur en état alcoolique) représentent 40,9 % de ces infractions, celles liées aux irrégularités en matière de documents administratifs 31,3 %, les excès de vitesse et les homicides et blessures involontaires « simples » 18,3 % et les infractions tendant à faire obstacle aux contrôles (délits de fuite, refus de se soumettre aux vérifications) 9,3 %.
 
@@ -305,7 +295,6 @@ Cette situation a des conséquences préoccupantes qui vont au-delà du manque �
 Surtout, les contrôles demeurent très insuffisants pour être dissuasifs à l’égard des conducteurs qui ont un comportement dangereux. Selon l’observatoire national de la sécurité routière, le nombre d’heures de contrôle consacrées à la vitesse par les forces de l’ordre a diminué de 19 % entre 2000 et 2001. Le nombre des dépistages d’alcoolémie aurait lui aussi diminué au cours de la même période.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ## II. LE PROJET DE LOI : CONJUGUER LA PRÉVENTION ET LA RÉPRESSION
 
@@ -330,7 +319,6 @@ Le projet de loi tend à créer des infractions spécifiques d’homicide involo
 - les blessures involontaires commises à l’occasion de la conduite et ayant entraîné une incapacité totale de travail de moins de trois mois seraient punies de deux ans d’emprisonnement alors qu’elles constituent jusqu’à présent une condamnation de la cinquième classe.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 La création d’infractions spécifiques, plus sévèrement punies, repose sur le constat opéré par l’exposé des motifs du projet de loi que « La dangerosité intrinsèque d’un véhicule, que la jurisprudence n’hésite d’ailleurs pas dans certains cas à assimiler à une arme, justifie (...) un surcroît d’attention et de prudence de la part d’une personne qui l’utilise. Elle rend ainsi moralement plus blâmable la commission d’une faute d’imprudence au volant (...) ».
 
@@ -357,7 +345,6 @@ Le projet de loi prévoit plusieurs dispositions importantes relatives aux peine
 - impossibilité de limiter la suspension du permis de conduire à la conduite lors de l’activité professionnelle, lorsqu’elle est prononcée pour homicide involontaire, blessures involontaires, conduite sous l’empire d’un état alcoolique ou après usage de stupéfiants, grand excès de vitesse, délit de fuite, conduite malgré la suspension ou l’invalidation du permis de conduire ;
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 - création de deux nouvelles peines complémentaires d’interdiction de conduire certains véhicules et de stage de sensibilisation à la sécurité routière ;
 
@@ -384,7 +371,6 @@ Le projet de loi tend à prévoir les moyens juridiques nécessaires au dévelop
 - institution d’une présomption de domiciliation du contrevenant à l’adresse figurant au fichier national des immatriculations.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 B. RENFORCER L’EFFICACITÉ DE LA PRÉVENTION : LE PERMIS
 
@@ -411,7 +397,6 @@ Afin de renforcer la sécurité routière dans ses diverses composantes, le proj
 - extension des pouvoirs des experts en automobile en matière de retrait des véhicules gravement endommagés (article 14) ;
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 - création d’une peine d’interdiction de se présenter à l’examen du permis de conduire applicable en cas de violences ou d’outrages à l’encontre d’un inspecteur (article 15) ;
 
@@ -436,7 +421,6 @@ A. APPROUVER UN TEXTE NÉCESSAIRE
 Le présent projet de loi mérite d’être approuvé sans réserve. La diminution récente du nombre d’accidents et de tués sur les routes montre que le risque d’être sanctionné, pourvu qu’il soit réel, peut modifier les comportements.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 L’aggravation des peines prévues par le projet de loi a pu susciter des réserves, dans la mesure où les « plafonds » actuels ne seraient pas prononcés par les magistrats. Il s’agit là d’une idée reçue. Le nombre de peines d’emprisonnement ferme prononcées pour des délits routiers n’est en effet pas négligeable comme le montre le tableau suivant.
 
@@ -460,7 +444,6 @@ La remise en cause des « permis blancs » doit permettre d’éviter que la mes
 Rappelons en effet qu’en cas de conduite sous l’empire d’un état alcoolique ou de grand excès de vitesse, le préfet peut prendre un arrêté de suspension du permis de conduire pour une durée maximale de six mois sans aménagement. Ainsi, lorsque les prévenus comparaissent devant une juridiction, ils ont le plus souvent exécuté une mesure de suspension administrative dans l’attente du jugement. Le juge tient compte dans sa décision de la durée de suspension déjà accomplie.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 L’instauration d’un permis probatoire est une mesure particulièrement appréciable. Les jeunes adultes âgés de 18 à 24 ans formaient en 2000 21,4 % des morts sur les routes et 22,8 % des blessés. Une telle situation doit pouvoir être sensiblement améliorée par une responsabilisation accrue de ces jeunes conducteurs.
 
@@ -483,7 +466,6 @@ Afin d’assurer une pleine application du projet de loi, votre commission propo
 - en vue de permettre à terme la disparition des barrières de péage et donc de fluidifier le trafic sur les autoroutes, votre commission vous propose d’étendre la responsabilité pécuniaire du propriétaire du véhicule aux contraventions sanctionnant le non-acquittement des péages. Une telle évolution permettra le développement de contrôles automatisés ;
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 - votre commission vous propose également de préciser les conditions dans lesquelles seront conservées les informations collectées lors des contrôles automatisés des infractions du code de la route ;
 
@@ -500,7 +482,6 @@ Les peines encourues seraient de un an d’emprisonnement lorsque l’infraction
 Après un large débat, la commission a décidé de disjoindre cette disposition du projet de loi, considérant qu’elle soulevait trop d’interrogations -relatives notamment aux principes fondamentaux du droit pénal et au statut du fœtus- pour pouvoir être adoptée dans le cadre de ce texte.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 ## 3. Ne pas renoncer à l’encellulement individuel des prévenus
 
@@ -527,7 +508,6 @@ A cet égard, votre rapporteur se félicite des nombreuses mesures qui ont été
 Sans attendre l’adoption du projet de loi, le Gouvernement vient de prendre un décret destiné à mettre en oeuvre un grand nombre des préconisations du comité interministériel de sécurité routière ne relevant pas du domaine de la loi.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Ainsi, le décret n°2003-293 du 31 mars 2003 relatif à la sécurité routière et modifiant le code de procédure pénale et le code de la route complète les dispositions du projet de loi destinées à améliorer le traitement du contentieux en forfaitisant l’ensemble des contraventions de la quatrième classe. Il aggrave les sanctions prévues pour le défaut d’utilisation des ceintures de sécurité et le non-port du casque, qui sont désormais punis de l’amende prévue pour les contraventions de la quatrième classe et d’un retrait de trois points du permis de conduire. Ce décret définit également les conditions d’application de la loi n°2003-87 du 3 février 2003 relative à la conduite sous l’influence de plantes ou substances classées comme stupéfiants.
 
@@ -548,7 +528,6 @@ Au bénéfice de ces observations et sous réserve des amendements qu’elle vou
 [^1]: 1 La liste de ces auditions est reproduite en annexe du présent rapport.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -575,7 +554,6 @@ Dans son deuxième alinéa, il énonce que toutefois, lorsque la loi le prévoit
 Le troisième alinéa de cet article prévoit qu’il y a également délit, lorsque la loi le prévoit, en cas de faute d’imprudence, de négligence ou de manquement à une obligation de prudence ou de sécurité prévue par la loi ou le règlement, s’il est établi que l’auteur des faits n’a pas accompli les diligences normales compte tenu, le cas échéant, de la nature de ses missions ou de ses fonctions, de ses compétences, ainsi que du pouvoir et des moyens dont il disposait.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Le quatrième alinéa de l’article 121-3 du code pénal dispose que dans les cas d’imprudence, négligence ou manquement à une obligation de sécurité, les personnes physiques qui n’ont pas causé directement le dommage, mais qui ont créé ou contribué à créer la situation qui a permis la réalisation du dommage ou qui n’ont pas pris les mesures permettant de l’éviter, sont responsables pénalement s’il est établi qu’elles ont, soit violé de façon manifestement délibérée une obligation particulière de prudence ou de sécurité prévue par la loi ou le règlement, soit commis une faute caractérisée et qui exposait autrui à un risque d’une particulière gravité qu’elles ne pouvaient ignorer.
 
@@ -594,7 +572,6 @@ De fait, la circulaire du 11 octobre 2000 présentant les dispositions de la loi
 « En effet, la violation d’une règle de sécurité prévue par le code de la route –qui constitue au demeurant une contravention même en l’absence de dommage, ce qui en démontre la gravité– comme le non respect des feux de signalisation ou des dispositions sur le contrôle technique des véhicules pourrait constituer par nature une telle faute ».
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 - Les articles 221-6, 222-19 et 222-20 du code pénal appliquent les principes définis à l’article 121-3 aux homicides et blessures involontaires.
 
@@ -611,7 +588,6 @@ Il convient de noter qu’il n’est pas nécessaire que l’inobservation du co
 [^1]: 1 Cass crim., 16 février 1972.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Ces dispositions sont complétées par plusieurs articles du code de la route, qui font du délit de fuite et de la conduite sous l’empire d’un état alcoolique ou après usage de stupéfiants, des circonstances aggravantes des infractions d’homicide involontaire ou d’atteinte à l’intégrité de la personne prévues par les articles 221-6 et 222-19 du code pénal.
 
@@ -628,7 +604,6 @@ En définitive, compte tenu de l’ensemble de ces dispositions, un homicide inv
 Le tableau suivant retrace le nombre de condamnations prononcées au cours des dernières années sur le fondement des dispositions qui viennent d’être présentées.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Condamnations prononcées pour les blessures et homicides involontaires
 
@@ -671,7 +646,6 @@ Une étude réalisée par la division des études de législation comparée du s
 [^1]: 1 Cette étude est reproduite en annexe du présent rapport.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 En Angleterre et au Pays de Galles, l’homicide commis par un automobiliste constitue une infraction spécifique, dans la mesure où l’automobiliste conduisait de façon « dangereuse ». La conduite dangereuse est définie par la loi comme étant soit d’un niveau très inférieur à celle d’un conducteur compétent et prudent, soit susceptible d’être considérée comme manifestement dangereuse par n’importe quel conducteur compétent et prudent. Le mauvais état du véhicule peut également permettre de qualifier la conduite dangereuse.
 
@@ -690,7 +664,6 @@ L’article 2 prévoit des dispositions similaires en matière de blessures invo
 - Dans son paragraphe II, l’article 2 du projet de loi tend à insérer dans le code pénal un article 222-20-1 pour punir de deux ans d’emprisonnement et de 30.000 euros d’amende l’atteinte involontaire à l’intégrité de la personne ayant entraîné une incapacité totale de travail d’une durée inférieure ou égale à trois mois résultant de la maladresse, l’imprudence, l’inattention, la négligence, ou le manquement à une obligation législative ou réglementaire de sécurité ou de prudence commis par le conducteur d’un véhicule terrestre à moteur.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Plusieurs observations peuvent être formulées.
 
@@ -709,7 +682,6 @@ Dorénavant, les peines seraient aggravées lorsque :
 Il convient de noter qu’actuellement, l’aggravation des peines n’est prévue que si le taux d’alcool dans le sang est supérieur à 0,8 g/l (concentration qui caractérise le délit de conduite sous l’empire d’un état alcoolique). Le projet de loi prévoit la même aggravation lorsque le taux d’alcool est compris entre 0,5 g/l et 0,8 g/l (concentration qui caractérise la contravention de conduite sous l’empire d’un état alcoolique) ;
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 - il résulte d’une analyse sanguine que le conducteur avait fait usage de substances ou plantes classées comme stupéfiants, ou a refusé de se soumettre aux vérifications prévues par le code de la route destinées à établir s’il conduisait en ayant fait usage de stupéfiants ;
 
@@ -730,7 +702,6 @@ La récidive s’apprécie dans le délai d’un an, mais l’article 4 du proje
 La nouvelle circonstance aggravante risque d’être difficile à établir, dès lors qu’elle suppose qu’un contrôle de la vitesse soit opéré au moment même de l’accident. Toutefois, des études sont en cours afin d’équiper à terme les véhicules de dispositifs qui permettront de reconstituer les circonstances ayant précédé un accident ;
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 - le conducteur, sachant qu’il vient de causer ou d’occasionner un accident, ne s’est pas arrêté et a tenté ainsi d’échapper à la responsabilité pénale ou civile qu’il peut encourir.
 
@@ -751,7 +722,6 @@ En présence des circonstances aggravantes qui viennent d’être énumérées, 
 - cinq ans d’emprisonnement et 75.000 euros d’amende en cas de blessures involontaires ayant entraîné une incapacité totale de travail de moins de trois mois accompagnées d’au moins deux circonstances aggravantes.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 <!-- tableau id=p031-t134 pages=31 -->
 - **Titre** : Le tableau suivant récapitule les évolutions proposées par le projet de loi :
@@ -776,7 +746,6 @@ Selon l’étude d’impact du projet de loi, l’augmentation des peines encour
 « Ainsi, en 2001, le quantum moyen des peines d’emprisonnement prononcées, en matière d’accident de circulation, pour les homicides « simples » -punis de trois ans d’emprisonnement- est de six mois (alors qu’en matière de vol simple, puni de la même peine, il est de quatre mois), pour les homicides aggravés par la mise en danger délibérée -punis de cinq ans- il est de huit mois (alors que pour le vol en réunion, puni des mêmes peines, il est de cinq mois), pour l’homicide involontaire avec alcool ou délit de fuite -puni de six ans- il est de dix ou douze mois (alors que pour le vol avec deux circonstances aggravantes, punis de sept ans, il est de huit mois), pour les homicides avec  mise en danger plus alcool ou délit de fuite –punis de dix ans-il est de 12 ou de 36 mois (alors que pour le vol avec trois circonstances aggravantes, puni également de dix ans, il est de 14 mois) ».
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Votre commission vous propose d’adopter les articles 1er et 2 ainsi modifiés.
 
@@ -793,7 +762,6 @@ En 1999, la Cour de cassation a cassé cet arrêt en estimant que la Cour d’ap
 En 2001, dans un arrêt concernant un accident de la circulation, l’Assemblée générale de la Cour de cassation s’est montré plus précise et a décidé « que le principe de la légalité des délits et des peines, qui impose une interprétation stricte de la loi pénale, s’oppose à ce que l’incrimination prévue par l’article 221-6 du code pénal, réprimant l’homicide involontaire d’autrui, soit étendue au cas de l’enfant à naître dont le régime juridique relève de textes particuliers sur l’embryon ou le fœtus »1.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Actuellement, le régime pénal applicable à l’embryon et au fœtus se caractérise par les dispositions suivantes :
 
@@ -818,7 +786,6 @@ L’infraction est punie de cinq ans d’emprisonnement et de 75.000 euros d’a
 [^1]: 1 Cass. Assemblée plénière, 29 juin 2002.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 - enfin, les articles 511-15 à 511-25 du code pénal répriment certains agissements illicites en matière d’obtention et de conception d’embryons. Ces articles punissent notamment le fait d’obtenir des embryons contre paiement ou d’en favoriser l’obtention, le fait d’obtenir des embryons sans respecter les conditions prévues…
 
@@ -839,7 +806,6 @@ Les peines seraient portées à trois ans d’emprisonnement et 450.000 euros d�
 - conduite en état d’ivresse manifeste ou sous l’emprise d’un état alcoolique, ou refus de se soumettre aux vérifications destinées à établir l’existence d’un état alcoolique ;
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 - usage de substances ou de plantes classées comme stupéfiants ou refus de se soumettre aux modifications destinées à établir la conduite après usage de stupéfiants ;
 
@@ -864,7 +830,6 @@ M. Jacques Mahéas a indiqué que cette disposition était la raison première d
 M. Pierre Fauchon a souhaité que la commission suive la proposition de M. Gélard, observant qu’il ne pourrait approuver un rapport contenant une telle disposition. Il a rappelé que, lors de l’élaboration de la loi précisant la définition des délits non intentionnels, il avait pris soin de distinguer la causalité directe de la causalité indirecte, afin de maintenir une répression pleine et entière des homicides et blessures causés dans le cadre de la circulation routière. Il a estimé qu’il n’était pas souhaitable d’opérer de nouvelles distinctions en fonction du type de préjudice causé.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 M. Jacques Larché a observé que le texte adopté par l’Assemblée nationale n’évoquait à aucun moment le statut du foetus. Rappelant que la Cour de cassation considérait qu’un foetus ne pouvait être victime d’un homicide involontaire, il a souligné que l’article 2 bis tendait à créer un délit dont la victime serait la mère et non le foetus.
 
@@ -889,7 +854,6 @@ Le présent article tend à compléter le deuxième alinéa pour prévoir que le
 Ces articles, que le présent projet de loi tend à insérer dans le code pénal, ont pour objet de sanctionner spécifiquement les homicides et les blessures causés par le conducteur d’un véhicule terrestre à moteur. Le texte proposé pour ces articles prévoit que la fuite du conducteur en vue d’échapper à ses responsabilités constitue une circonstance aggravante de nouveaux délits.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Il est donc nécessaire d’exclure les cas prévus par les nouveaux articles dans l’article 434-10 du code pénal.
 
@@ -908,7 +872,6 @@ Dans ces conditions, les dispositions de l’article 434-10 sur le doublement de
 Par un amendement, votre commission vous propose d’insérer un paragraphe additionnel pour prévoir un dispositif transitoire. Le projet de loi prévoit la création de nouvelles infractions plus sévèrement réprimées que les infractions actuelles. Corrélativement, il tend à supprimer de nombreuses dispositions du code de la route prévoyant des sanctions pénales. Dans ces conditions, les infractions commises avant l’entrée en vigueur de la loi risquent de ne plus pouvoir faire l’objet de sanctions adaptées. Les nouvelles dispositions, plus sévères, ne seront pas rétroactives et les anciennes auront disparu. Votre commission propose de prévoir que les dispositions actuellement en vigueur demeurent applicables pour les infractions commises avant l’entrée en vigueur de la loi.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 - Le paragraphe III, inséré dans cet article par l’Assemblée nationale à l’initiative de son rapporteur, tend à modifier l’article 398-1 du code de procédure pénale, qui énumère les délits pouvant être jugés par une formation du tribunal correctionnel comportant un seul juge. Parmi ces délits figurent les délits prévus par le code de la route ainsi que, lorsqu’ils sont commis à l’occasion de la conduite d’un véhicule, par les articles 222-19, 222-20, 223-1 et 434-10 du code pénal. Le présent paragraphe tend à remplacer les références aux articles 222-19 et 222-20, relatifs aux blessures involontaires, par des références aux articles 222-19-1 et 222-20-1 qui sanctionnent désormais spécifiquement les blessures involontaires commises par le conducteur d’un véhicule terrestre à moteur.
 
@@ -931,7 +894,6 @@ Le présent article tend à renforcer les règles applicables lorsque des infrac
 - Le paragraphe I tend à compléter l’article 131-13 du code pénal, qui énumère les peines d’amende pouvant être prononcées en cas de contravention. Le 5° de cet article prévoit que le montant de l’amende est de
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 1.500 euros au plus pour les contraventions de la cinquième classe, montant qui peut être porté à 3.000 euros en cas de récidive lorsque le règlement le prévoit. Le présent paragraphe tend à exclure de cette règle le cas où la loi prévoit que la récidive d’une contravention constitue un délit. De fait, dans de tels cas, le montant de l’amende peut être plus élevé (ainsi, en cas de récidive d’un dépassement de plus de 50 km/h de la vitesse maximale autorisée, le conducteur encourt trois mois d’emprisonnement et 3.750 euros d’amende).
 
@@ -948,7 +910,6 @@ D’autre part, il prévoit un délai de trois ans à compter de l’expiration 
 Le texte proposé pour l’article 132-16-2 du code pénal prévoit également que les délits prévus par les articles L. 221-2 (récidive de la conduite sans être titulaire du permis), L. 234-1 (conduite sous l’emprise d’un état alcoolique ou en état d’ivresse manifeste), L. 235-1 (conduite sous l’influence de plantes ou substances classées comme stupéfiants), L. 413-1 (délit de récidive d’un dépassement de vitesse de plus de 50 km/h) sont considérés, au regard de la récidive, comme une même infraction. Ils seraient également assimilés aux délits d’homicide involontaire et de blessures involontaires s’ils constituaient le second terme de la récidive. Ainsi, un conducteur condamné pour homicide involontaire et conduisant par la suite sous l’emprise de l’alcool pourrait être considéré en état de récidive de l’homicide. Ces dispositions très rigoureuses ont pour but de sanctionner lourdement les conducteurs qui persistent dans un comportement dangereux après avoir été à l’origine d’accidents graves.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 - Le paragraphe IV tend à opérer une coordination dans l’article L. 221-2 du code de la route, relatif à la récidive de la conduite sans être titulaire du permis. Il s’agit d’opérer un renvoi aux nouvelles dispositions de l’article 132-11, qui prévoiront un délai de trois ans pour l’appréciation de la récidive.
 
@@ -963,7 +924,6 @@ SECTION 2 Dispositions relatives aux peines complémentaires
 La présente section a pour objet de compléter la liste des peines complémentaires pouvant être prononcées pour les infractions commises par des conducteurs. Elle tend également à clarifier les règles applicables.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Article 5 (art. 131-6, 131-14, 131-16, 132-28, 221-8, 222-44 223-18, 435-5 du code pénal, art. 708 du code de procédure pénale, art. L. 223-5, L. 224-16, L. 224-17, L. 234-2, L. 234-8, L. 235-1,
 
@@ -982,7 +942,6 @@ Il interdira au juge de prononcer, à titre principal, une peine de suspension d
 - Le paragraphe III tend à compléter l’article 131-16 du code pénal, relatif aux peines complémentaires que le règlement qui réprime une contravention peut prévoir. Il s’agit de prévoir explicitement que le règlement peut exclure toute limitation à la suspension du permis de conduire prévue comme peine complémentaire.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 - Le paragraphe III bis, inséré dans le projet de loi par l’Assemblée nationale à l’initiative de M. René Dosière tend à compléter l’article 131-22 du code pénal relatif à la peine de travail d’intérêt général pour prévoir que les personnes condamnées pour homicide involontaire, blessures involontaires ou délit de fuite, commis à l’occasion de la conduite d’un véhicule, accomplissent « de préférence » la peine de travail d’intérêt général dans un des établissements spécialisés dans l’accueil des blessés de la route.
 
@@ -997,7 +956,6 @@ Le présent paragraphe tend à prévoir que le fractionnement de la peine de sus
 - Le paragraphe VI tend à opérer les mêmes modifications dans l’article 222-44, qui énumère les peines complémentaires applicables en cas d’atteintes à l’intégrité physique ou psychique de la personne. Tout aménagement de la peine de suspension du permis de conduire serait interdit en cas de blessures involontaires commises par un conducteur (articles 222-19-1 et 222-20-1 nouveaux du code de la route). Si des circonstances aggravantes accompagnaient la commission de ces délits, la peine de suspension du permis de conduire pourrait être prononcée pour dix ans au plus.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 - Le paragraphe VII tend à interdire tout aménagement de la peine de suspension du permis de conduire en cas de risques causés à autrui (art. 223-1 du code pénal) et modifie en conséquence l’article 223-18 du code pénal, qui énumère les peines complémentaires encourues pour cette infraction. Il tend également à interdire d’assortir de sursis la peine de suspension du permis de conduire.
 
@@ -1018,7 +976,6 @@ Le présent paragraphe tend à prévoir que la suspension ou le fractionnement d
 - la conduite après usage de plantes ou substances classées comme stupéfiants et le refus de se soumettre aux vérifications destinées à établir cet usage (articles L.235-1 et L. 235-3).
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Le projet de loi initial mentionnait également le refus de remise du permis au préfet après retrait de la totalité des points (article L. 223-5) et le refus de restituer le permis de conduire à la suite d’une décision de suspension ou de rétention du permis (article L. 224-17) parmi les délits concernés pour la mesure d’interdiction d’aménagement de la suspension, mais l’Assemblée nationale, à l’initiative de son rapporteur a supprimé ces dispositions.
 
@@ -1041,7 +998,6 @@ Le présent article tend à créer deux nouvelles peines complémentaires (stage
 - Le paragraphe I tend à compléter l’article 131-16 du code pénal, qui énumère les peines complémentaires pouvant être prononcées en matière contraventionnelle (suspension du permis de conduire, interdiction de détenir ou de porter une arme, confiscation d’une ou plusieurs armes…) afin de prévoir une peine d’interdiction de conduire certains véhicules terrestres à moteur, y compris ceux pour la conduite desquels le permis de conduire n’est pas exigé, pour une durée de trois ans au plus. La précision selon laquelle cette peine ne s’appliquera qu’aux conducteurs de véhicules « terrestres » à moteur résulte d’un amendement présenté par le rapporteur de la commission des Lois de l’Assemblée nationale.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Il convient de noter que l’article 131-6 du code pénal prévoit une peine similaire comme peine alternative à l’emprisonnement en matière délictuelle. En ce qui concerne le peines complémentaires, l’article 131-10, sans se livrer à une énumération, dispose que lorsque la loi le prévoit, un crime ou un délit peut être sanctionné d’une ou de plusieurs peines complémentaires qui, frappant les personnes physiques, comportent interdiction, déchéance, incapacité ou retrait d’un droit…
 
@@ -1058,7 +1014,6 @@ Il prévoit en outre que lorsque la chose confisquée n’a pas été saisie ou 
 - Le paragraphe III tend à insérer, parmi les dispositions du code pénal relatives au contenu et aux modalités d’application de certaines peines, un article 131-35-1 pour définir les modalités de mise en œuvre d’une nouvelle peine complémentaire de stage de formation à la sécurité routière. Le texte proposé pour cet article prévoit que lorsqu’elle est encourue à titre de peine complémentaire, l’obligation d’accomplir un stage de sensibilisation à la sécurité routière est exécutée aux frais du condamné, dans un délai de six mois à compter de la date à laquelle la condamnation est définitive.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 L’accomplissement du stage donnerait lieu à la remise au condamné d’une attestation qu’il devrait adresser au procureur de la République. Il convient de noter que le paragraphe VIII du présent article tend à prévoir une peine de deux ans d’emprisonnement et 30.000 euros d’amende en cas de violation de l’obligation d’effectuer un stage.
 
@@ -1077,7 +1032,6 @@ Le présent article tend à prévoir la possibilité de prononcer quatre nouvell
 - immobilisation, pendant une durée d’un an au plus, du véhicule dont le condamné s’est servi pour commettre l’infraction, s’il en est le propriétaire ;
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 - confiscation du véhicule dont le condamné s’est servi pour commettre l’infraction, s’il en est le propriétaire.
 
@@ -1098,7 +1052,6 @@ Cette règle ne comporte que des tempéraments très limités et spécifiques da
 Le présent paragraphe tend à compléter la liste des peines complémentaires pour mentionner l’interdiction de conduire certains véhicules terrestres à moteur, le stage de sensibilisation à la sécurité routière, l’immobilisation du véhicule. Ces trois peines ne pourraient être prononcées qu’en cas de blessures involontaires commises par le conducteur d’un véhicule terrestre à moteur (articles 222-19-1 et 222-20-1 nouveaux du code pénal).
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Il convient de noter que le projet de loi initial ne prévoyait la peine d’immobilisation du véhicule qu’en cas de condamnation pour blessures avec incapacité de travail de plus de trois mois commises avec une ou plusieurs circonstances aggravantes. L’Assemblée nationale, à l’initiative de son rapporteur, a étendu cette peine à l’ensemble des condamnations pour blessures involontaires.
 
@@ -1115,7 +1068,6 @@ Le présent paragraphe tend à prévoir l’application des mêmes peines en cas
 - Le paragraphe IX tend à compléter l’article 41-1 du code de procédure pénale qui énumère les mesures que peut ordonner le procureur de la République en tant qu’alternatives aux poursuites : rappel des obligations résultant de la loi ; orientation vers une structure sanitaire, sociale ou professionnelle ; demande à l’auteur des faits de régulariser sa situation ; demande de réparation du dommage ; médiation.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Le présent paragraphe tend à prévoir qu’en cas d’infraction commise à l’occasion de la conduite d’un véhicule terrestre à moteur, l’orientation vers une structure sanitaire, sociale ou professionnelle peut consister dans l’accomplissement, par l’auteur des faits, d’un stage de sensibilisation à la sécurité routière.
 
@@ -1136,7 +1088,6 @@ Rappelons que la loi d’orientation et de programmation pour la justice du 9 se
 - conduite en état d’ivresse manifeste ou sous l’empire d’un état alcoolique ou refus de se soumettre aux épreuves permettant d’établir cet état (articles L. 234-2 et L. 234-8 du code de la route) ; actuellement, les peines complémentaires prévues pour ces crédits sont la suspension et l’annulation du permis de conduire, la peine de travail d’intérêt général et la peine de jours-amende. La confiscation et l’immobilisation peuvent également être prononcées lorsque l’infraction est commise en récidive ;
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 - conduite après avoir fait usage de plantes ou substances classées comme stupéfiants ou refus de se prêter aux épreuves de dépistage (articles L. 235-1 et L. 235-3 du code de la route) : actuellement, les peines complémentaires prévues sont la suspension et l’annulation du permis de conduire, le travail d’intérêt général et la peine de jours-amende. La confiscation et l’immobilisation du véhicule peuvent également être prononcées en cas de récidive.
 
@@ -1153,7 +1104,6 @@ Le présent paragraphe tend à prévoir la même obligation d’examen médical 
 Dans son premier alinéa, cet article prévoit que la durée maximale des peines complémentaires de suspension, d’annulation ou d’interdiction d’obtenir la délivrance du permis de conduire prévues par le code de la route ou par les articles 221-8, 222-44 et 434-45 du code pénal est portée au double lorsque l’infraction es commise simultanément avec un délit de fuite ou une infraction de conduite sous l’empire d’un état alcoolique, même en l’absence de signe manifeste d’ivresse.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Ces dispositions rendent très complexes la détermination des peines complémentaires applicables et ne paraissent présenter qu’un intérêt limité.
 
@@ -1178,7 +1128,6 @@ Article additionnel après l’article 6 bis (art. 23 de la loi n°2003-239 du 1
 L’article 23 de la loi n°2003-239 du 18 mars 2003 pour la sécurité intérieure énumère les peines et mesures qui doivent faire l’objet d’une inscription au fichier des personnes recherchées, afin de permettre aux forces de police et de gendarmerie de vérifier, lors de contrôles, que certaines personnes ne sont pas en infraction à une peine ou mesure prononcée à leur encontre.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Par un amendement, votre commission vous propose d’insérer un article additionnel pour prévoir l’inscription au fichier des personnes recherchées de la nouvelle peine d’interdiction de conduire certains véhicules.
 
@@ -1207,7 +1156,6 @@ L’article L. 121-3 du code de la route dont le contenu résulte de la loi n° 
 A l’initiative du Sénat, cet article précise clairement que la personne déclarée redevable n’est pas responsable pénalement de l’infraction, que la décision ne donne pas lieu à inscription au casier judiciaire, ne peut être prise en compte pour la récidive et n’entraîne pas retrait des points affectés au permis de conduire.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 L’introduction de cette disposition avait pour objectif de renforcer l’efficacité du dispositif réprimant les infractions au code de la route, un grand nombre d’amendes n’étant pas recouvrées du fait de l’impossibilité d’identifier de manière certaine le conducteur du véhicule, en cas de contrôle automatisé sans interception du véhicule.
 
@@ -1226,7 +1174,6 @@ Beaucoup de pays ont fait disparaître les barrières installées aux péages, a
 Les contraventions routières peuvent être traitées selon trois procédures :
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 - la procédure ordinaire implique une citation ou une convocation par officier de police judiciaire du contrevenant devant le tribunal de police. Cette procédure est essentiellement pour les contraventions les plus graves ;
 
@@ -1245,7 +1192,6 @@ A l’évidence, cette procédure est complexe et offre de nombreuses possibilit
 Comme l’écrit M. Pierre Pélissier, dans un rapport présenté en juillet 2002 sur les nouveaux modes de poursuite des contraventions au code de la route, « l’abondance des recours ne permet pas de les traiter de façon satisfaisante, voire tout simplement de les traiter. Ces recours portent principalement sur les infractions au stationnement. Le défaut de changement d’adresse sur le certificat d’immatriculation, la question des véhicules de location ou de société (…), constituent les principaux motifs de recours auxquels s’ajoutent des recours purement dilatoires dans l’attente notamment d’une amnistie et utilisant des formulaires recopiés dans des revues spécialisées ».
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Un audit interministériel sur l’efficacité de la procédure de retrait de points du permis de conduire a montré que la complexité de la procédure de l’amende forfaitaire avait des conséquences importantes sur l’efficacité de la procédure de retrait dès lors que la réalité de l’infraction entraînant retrait de points est établie par le paiement d’une amende forfaitaire, l’exécution d’une composition pénale ou par une condamnation définitive.
 
@@ -1260,7 +1206,6 @@ Le présent article tend à rénover la procédure de l’amende forfaitaire, af
 ∗ soit d’un récépissé du dépôt de plainte pour vol ou destruction du véhicule ou d’une copie de la déclaration de destruction du véhicule ou d’une lettre signée de l’auteur de la requête ou de la réclamation précisant l’identité, l’adresse, ainsi que la référence du permis de conduire de la personne qui était présumée conduire le véhicule ;
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 ∗ soit d’un document démontrant qu’il a été acquitté une consignation préalable d’un montant égal à celui de l’amende forfaitaire ou de l’amende forfaitaire majorée, selon le cas ; cette consignation ne serait pas assimilable au paiement d’une amende forfaitaire et ne donnerait pas lieu au retrait des points du permis de conduire.
 
@@ -1277,7 +1222,6 @@ Votre commission vous soumet un amendement tendant à corriger une erreur de dé
 [^1]: 1 CEDH 21 mai 2002, Peltier. 2 CEDH 28 mai 1985, Ashingdane. 3 CEDH 21 février 1984, Oztürk.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 - Le texte proposé pour l’article 529-12 du code de procédure pénale, inséré dans le projet de loi par l’Assemblée nationale prévoit que les informations collectées et enregistrées lors de la constatation d’une contravention au code de la route réalisée au moyen d’un appareil homologué de contrôle automatique sont conservés jusqu’au paiement de l’amende forfaitaire ou de l’amende forfaitaire majorée ou, en cas de contestation, jusqu’à l’épuisement des voies de recours.
 
@@ -1290,7 +1234,6 @@ Le présent paragraphe tend à instituer une présomption de domiciliation en pr
 Une telle disposition doit permettre de surmonter les comportements des contrevenants, qui échappent aux sanctions en omettant de signaler leurs changements d’adresse au service d’immatriculation des véhicules. La rédaction proposée peut donner l’impression que l’avis d’amende forfaitaire majorée est systématiquement adressé par lettre recommandée. Or, cette procédure n’a vocation à être utilisée que pour les contraventions les plus sérieuses, faute de quoi son coût serait prohibitif.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Par un amendement, votre commission propose de préciser clairement que la réclamation n’est plus recevable à l’issue d’un délai de trois mois lorsque l’avis d’amende est adressé par lettre recommandée et non « à compter de l’envoi de la lettre recommandée ».
 
@@ -1309,7 +1252,6 @@ Après le paragraphe V, votre commission vous propose, par un amendement, d’in
 - prévoir que les constatations faisant l’objet d’un traitement automatisé sont conservées pendant une durée maximale de dix ans, sans préjudice de la possibilité pour le conducteur de demander au procureur de la République l’effacement des données le concernant, notamment lorsqu’il a récupéré les points affectés à son permis de conduire. Ce délai est le même que celui que prévoit le projet de loi pour la conservation des informations relatives au retrait de points.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 - Les paragraphes VI et VII tendent à modifier l’article L. 322-1 du code de la route, notamment pour simplifier la procédure d’opposition au transfert de la carte grise.
 
@@ -1328,7 +1270,6 @@ Article 7 bis Rapport sur l’utilisation du produit des amendes
 Le présent article, inséré dans le projet de loi par l’Assemblée nationale à l’initiative de M. Hervé Mariton, prévoit que le Gouvernement présente au Parlement, chaque année, un rapport sur les conditions d’utilisation du produit des amendes engendrées par les infractions au code de la route. Le rapport devrait préciser en particulier la répartition entre l’Etat et les collectivités locales ainsi que les conditions effectives d’affectation de ce produit à des actions de sécurité routière.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Ce dispositif tend à conforter les conclusions du comité interministériel de sécurité routière aux termes desquelles « le produit des amendes issues du contrôle automatisé permettra d’autofinancer le déploiement des matériels ».
 
@@ -1349,7 +1290,6 @@ Aux termes de l’article L. 223-6 du code de la route, si le titulaire du permi
 En 2001, 3,2 millions de points ont été retirés. Le nombre de permis invalidés a progressé de 14 % par rapport à 2000, pour atteindre 13.410. L’application de la règle des trois années passées sans commettre de nouvelle infraction entraînant un retrait de points a bénéficié à près de 770.000 conducteurs.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Article 8 (art. L. 223-1, L. 223-2, L. 223-6, L. 223-8, L. 224-5, L. 224-16, L. 224-17, L. 224-18, L. 231-3, L. 232-1, L. 233-1, L. 233-2, L. 234-1, L. 234-8, L. 235-
 
@@ -1370,7 +1310,6 @@ Le présent paragraphe tend à insérer dans cet article un nouvel alinéa pour 
 Le texte proposé précise en outre qu’à l’issue du délai probatoire, le permis de conduire est affecté du nombre maximal de points, si aucune infraction ayant donné lieu au retrait de points n’a été commise.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Si le conducteur novice se voit retirer des points au cours de la période probatoire, il devra attendre trois ans à compter du dernier retrait de points pour acquérir le nombre maximal de points. Il pourra cependant effectuer un stage de sensibilisation aux causes et aux conséquences des accidents de la route qui lui permettra de récupérer une partie des points perdus.
 
@@ -1389,7 +1328,6 @@ Le présent paragraphe modifie ces dispositions sur plusieurs points :
 Ces dispositions s’accompagnent d’un alourdissement des sanctions encourues pour certaines infractions. Ainsi, le non port de la ceinture de sécurité sera désormais sanctionné d’un retrait de trois points du permis de conduire. Le non port du casque par un motocycliste sera sanctionné d’un retrait de trois points du permis de conduire. L’usage du téléphone portable au volant entraînera un retrait de deux points du permis de conduire.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 - Le paragraphe III tend à modifier l’article L. 223-6 du code de la route, relatif aux modalités de récupération des points du permis de conduire. Dans sa rédaction actuelle, cet article prévoit notamment que si le titulaire du permis de conduire n’a pas commis dans le délai de trois ans à compter de la date à laquelle la dernière condamnation est devenue définitive ou du paiement de la dernière amende forfaitaire, une nouvelle infraction sanctionnée d’un retrait de points, son permis est à nouveau affecté du nombre de points initial.
 
@@ -1404,7 +1342,6 @@ Le présent paragraphe tend à remplacer l’expression « nombre de points init
 L’Assemblée nationale a souhaité faire référence à la formation spécifique « prévue aux articles L. 223-1 et L. 223-6 ». Toutefois, l’article L. 223-1, dans sa rédaction issue du projet de loi, ne fait aucune référence à la formation spécifique. S’il fait référence, après son passage à l’Assemblée nationale, à l’apprentissage anticipé de la conduite, celui-ci ne saurait être confondu avec la formation spécifique suivie par les conducteurs en cas de retrait de points. Par un amendement, votre commission vous propose la suppression de ce paragraphe.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 - Le paragraphe V tend à remplacer, par coordination avec les dispositions précédemment examinées, l’expression « nombre de points initial » par l’expression « nombre maximal de points » dans les articles du code de la route qui sanctionnent l’infraction cause du retrait de plein droit de la moitié des points du permis de conduire.
 
@@ -1425,7 +1362,6 @@ Article 9 (art. L. 223-5 du code de la route) Délai minimum pour passer son per
 L’article L. 223-5 du code de la route énonce les conséquences d’un retrait de la totalité des points du permis de conduire.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Il prévoit en particulier que l’intéressé reçoit de l’autorité administrative l’injonction de remettre son permis de conduire au préfet de son département de résidence et perd le droit de conduire un véhicule.
 
@@ -1446,7 +1382,6 @@ Le présent article, inséré dans le projet de loi par l’Assemblée nationale
 Le présent paragraphe tend à remplacer l’expression « examen médical et psychotechnique » par les termes « un examen ou une analyse médical, clinique, biologique et psychotechnique ». Ces dispositions sont effectivement plus précises et permettront notamment de procéder à des analyses biologiques.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 - Le paragraphe II tend à réécrire l’article L. 224-14 du code de la route qui, dans sa rédaction actuelle, dispose qu’en cas d’annulation du permis de conduire, l’intéressé ne peut solliciter un nouveau permis sans avoir été reconnu apte après un examen médical et psychotechnique effectué à ses frais.
 
@@ -1471,7 +1406,6 @@ Il s’agit de consacrer dans la loi le retrait de points effectué à la suite 
 Dans un arrêt du 14 octobre 20021, le Conseil d’Etat a estimé qu’« en l’absence d’une réclamation formée dans le délai légal, l’émission du titre exécutoire de l’amende forfaitaire majorée doit être assimilée à une condamnation définitive établissant la réalité de l’infraction et entraînant de plein droit le retrait de points du permis de conduire ». 1 CE, Association club défense permis.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Le présent paragraphe tend également à supprimer le dernier alinéa de l’article L. 223-1, aux termes duquel « le contrevenant est dûment informé que le paiement de l’amende entraîne reconnaissance de la réalité de l’infraction et par là même réduction de son nombre de points ». Le paragraphe II du présent article tend à prévoir dans l’article L. 213-3 du code de la route de nouvelles modalités d’information des intervenants.
 
@@ -1488,7 +1422,6 @@ Le texte proposé précise que lorsqu’il est fait application de l’amende fo
 Il convient de rappeler que la procédure de composition pénale permet au procureur de la République de proposer à une personne qui reconnaît avoir commis certains délits ou contraventions d’exécuter une ou plusieurs mesures (versement d’une amende, remise du permis de conduire, exécution d’un travail non rémunéré…). La composition pénale doit être validée par un magistrat du siège. Son exécution éteint l’action publique. La loi n° 2002-1138 du 9 septembre 2002 d’orientation et de programmation pour la justice a étendu le champ d’application de la composition pénale aux contraventions figurant sur une liste fixée par décret en Conseil d’Etat. Depuis sa création en 1999, la composition pénale est applicable au délit de conduite sous l’empire d’un état alcoolique.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 - Le paragraphe III tend à préciser le point de départ du délai de trois ans, prévu par l’article L. 223-6 du code de la route pour récupérer le nombre total de points du permis de conduire après la dernière infraction. Le texte actuel prévoit que le délai court à compter de la date à laquelle la deuxième condamnation est devenue définitive ou du paiement de la dernière amende forfaitaire.
 
@@ -1507,7 +1440,6 @@ Le présent article vient réparer cette incohérence. Il tend en effet à compl
 Dans sa rédaction actuelle, cet article punit de deux ans d’emprisonnement et de 30.000 euros d’amende le fait de refuser de se soumettre à une injonction de l’autorité administrative de remettre son permis en cas de retrait de la totalité des points. Il ne punit pas en revanche le fait de conduire malgré l’injonction de remettre son permis de conduire.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Le présent article tend à compléter l’article L. 223-5 pour punir de deux ans d’emprisonnement et 4.500 euros d’amende le fait pour toute personne de conduire un véhicule à moteur pour la conduite duquel le permis est nécessaire, malgré l’injonction qui lui a été faite de remettre son permis après le retrait de la totalité des points.
 
@@ -1522,7 +1454,6 @@ Il conviendra néanmoins d’être très prudent lors de l’élaboration des di
 Votre commission vous propose d’adopter l’article 11 bis sans modification.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 CHAPITRE IV AUTRES DISPOSITIONS DE NATURE À RENFORCER
 
@@ -1549,7 +1480,6 @@ En troisième lieu, le texte proposé renvoie à l’article R. 188-1 du code de
 Votre commission vous propose la suppression de l’article 12A.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Article 12 (art. L. 317-5 à L. 317-8 nouveaux, L. 413-2 à L. 413-5 nouveaux,
 
@@ -1582,7 +1512,6 @@ Le présent article tend à faire de ces infractions des délits, afin de mettre
 - Le texte proposé pour l’article L. 317-5 nouveau du code de la route tend à punir de deux ans d’emprisonnement et de 30.000 euros d’amende le fait de fabriquer, d’emporter, d’exporter, d’exposer, d’offrir, de mettre en vente, de vendre, de proposer à la location ou d’inciter à acheter ou à utiliser un dispositif ayant pour objet d’augmenter la puissance du moteur d’un cyclomoteur au-delà de la puissance maximale autorisée.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Le fait, pour un professionnel, de transformer un moteur de cyclomoteur en vue d’en augmenter la puissance, au-delà de la puissance maximale autorisée, serait puni des mêmes peines.
 
@@ -1603,7 +1532,6 @@ Toute condamnation pour le délit prévu à l’article L. 317-5 donnerait lieu 
 Le texte proposé pour l’article L. 317-8 du code de la route prévoit la responsabilité des personnes morales pour les infractions définies dans le texte proposé pour l’article L. 317-5. La responsabilité des personnes morales est particulièrement opportune dans une matière où il s’agit de réprimer le comportement de professionnels qui mettent sur le marché des dispositifs prohibés.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Les peines encourues seraient l’amende, dont le montant pourrait atteindre jusqu’à cinq fois le montant encouru par les personnes physiques conformément aux dispositions de l’article 131-38 du code pénal, la fermeture définitive ou provisoire pour une durée maximum de cinq ans, l’exclusion des marchés publics à titre définitif ou pour une période de cinq ans au plus, l’interdiction de faire appel public à l’épargne, la confiscation du matériel ayant servi à commettre l’infraction et l’affichage de la décision judiciaire ou sa diffusion par voie de presse.
 
@@ -1624,7 +1552,6 @@ Le texte proposé pour l’article L. 413-3 du code de la route tend à punir de
 Le texte proposé pour l’article L. 413-4 du code de la route énumère les peines complémentaires encourues, qui seraient les mêmes que celles prévues en matière de commercialisation de dispositifs de débridage.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Enfin, le texte proposé pour l’article L. 413-5 du code de la route prévoit la responsabilité pénale des personnes morales.
 
@@ -1647,7 +1574,6 @@ L’article 13 a pour objet de mettre à la charge des occupants du domaine publ
 Cet article pose le problème des obstacles latéraux en bordure de route qui sont une cause majeure d’aggravation des conséquences matérielles et corporelles des accidents de la route. Près de 3000 morts par an résultent d’un choc sur obstacle fixe, dont 1900 en circulation interurbaine. C’est la raison pour laquelle le rapport « gisements de sécurité routière »1 de 2002 définit un plan d’actions prioritaires parmi lesquelles figure l’élimination des obstacles latéraux. Le Comité interministériel pour la sécurité routière du 18 décembre 2002 a d’ailleurs annoncé un programme pluriannuel d’actions de traitements des obstacles dangereux. Ce programme passe par des actions de tous les gestionnaire de voirie, en particulier les communes et les 1 Rapport établi sous la direction de M. Régis Guyot à l’initiative de la direction de la recherche et des affaires scientifiques et techniques du ministère de l’équipement, des transports et du logement.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 départements qui sont amenés à assumer des compétences croissantes en matière de voirie. De plus, les préfets disposeront de crédits supplémentaires pour développer des actions partenariales au niveau local.
 
@@ -1660,7 +1586,6 @@ A la question de savoir qui de l’occupant ou du gestionnaire de la voirie doit
 En conséquence, ce nouvel alinéa à l’article L. 113-3 du code de la voirie routière offre aux gestionnaires de voirie les moyens juridiques de faire déplacer une grande partie des obstacles latéraux de nos routes. Cette action doit s’étaler dans le temps et viser en premier lieu les zones les plus accidentogènes. Elle suppose également une réflexion sur l’implantation des futures installations, puisque les exigences d’une bonne gestion dissuadent de faire déplacer une installation récemment implantée. Le décret en Conseil d’Etat devrait pourvoir à ces impératifs de cohérence en limitant les possibilités de faire déplacer un ouvrage planté depuis moins de deux ans .
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Dans sa rédaction présente, cet alinéa ne crée pas d’obligation particulière de sécurité et n’est donc pas susceptible d’engager la responsabilité pénale des gestionnaires de la voirie.
 
@@ -1681,7 +1606,6 @@ Le présent article tend à compléter l’article 13 du projet de loi, qui doit
 Néanmoins, la voie choisie par cet article pose certaines difficultés. Tout d’abord, la notion d’obstacle latéral n’a pas de définition en droit positif, bien qu’elle ait un sens pour la nomenclature technique. Cette appellation recouvre outre les arbres, poteaux et autres dispositifs étrangers à la route, les dispositifs de sécurité, tels que les panneaux de signalisation ou les glissières de sécurité. Remarquons également que les implantations de ces dispositifs sont souvent contraintes par la configuration des lieux, notamment en montagne. Une distance de dégagement suffisante n’existe pas partout. Sur certains réseaux, le domaine public routier est trop étroit et l’application de cet article exigerait la mise en oeuvre de procédures foncières complexes, notamment la procédure dite d’alignement.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Si l’orientation définie est bonne, il apparaît nécessaire de ne pas enfermer le maître d’ouvrage routier dans des préconisations incompatibles avec le réseau tel qu’il existe. Une plus grande souplesse est indispensable, notamment pour les panneaux de signalisation routière. Il semble très difficile de prévoir dans un décret l’ensemble des cas particuliers pouvant se présenter sur un réseau. La meilleure démarche consiste à sensibiliser les gestionnaires de voirie à cet enjeu, par exemple en diffusant auprès de chacun d’eux des préconisations. La direction des routes a d’ailleurs élaboré une brochure de ce type.
 
@@ -1702,7 +1626,6 @@ L’article 14 a pour objet d’améliorer la procédure relative aux véhicules
 L’organisation générale de la profession n’est pas bouleversée. Seule est modifiée la composition de la commission nationale chargée d’établir la liste des experts en automobile et d’exercer le pouvoir disciplinaire. En effet, l’article L. 326-3 prévoit que cette commission est composée en nombre égal de représentants de l’Etat, de représentants des professions concernées par l’expertise et l’assurance et de représentants des consommateurs.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 - Le 2° du présent article supprime la mention « en nombre égal », afin de rééquilibrer la composition de la commission. Au delà des difficultés parfois rencontrées pour réunir le quorum de la commission (en trois ans, le quorum n’a pratiquement jamais été atteint), cette modification législative permettra d’améliorer la représentation de la profession d’expert en automobile. Toutefois, ce rééquilibrage ne devrait pas aboutir à abandonner la spécificité de cette commission au sein de laquelle les experts en automobile ne sont pas majoritaires. Il s’agit d’une garantie du bon fonctionnement de cette commission de contrôle et de discipline.
 
@@ -1715,7 +1638,6 @@ La procédure « VGA » a été introduite par le décret n°86-268 du 18 févri
 Cette procédure n’a malheureusement pas produit les effets attendus. Selon la chambre syndicale nationale des experts en automobile de France, près de 80% des véhicules concernés par la procédure « VGA » échappent à celle-ci. Les raisons sont multiples. Les forces de l’ordre connaissent peu cette procédure et ont souvent d’autres préoccupations lors d’un accident. Surtout, elles interviennent principalement sur des accidents corporels. Les accidents uniquement matériels se règlent à l’amiable le plus souvent. Cette faille dans le dispositif n’est que partiellement compensée par la procédure « VEI », qui prévoit également l’intervention des experts en automobile et la mise hors circulation des véhicules pour lesquels le coût des réparations excèdent leur valeur. Malgré les procédures « VGA » et « VEI », 54 % des véhicules endommagés et présentant un danger continueraient à circuler. Certes, la plupart de ces véhicules sont par la suite réparés à l’initiative de leurs propriétaires, mais aucune garantie n’est donnée. De plus, un temps certain peut s’écouler entre l’accident et la réparation.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 C’est pour remédier à l’ensemble de ces dysfonctionnements que l’article 14 de la présente loi crée les articles L.327-4 à L.327-6 du code de la route.
 
@@ -1726,7 +1648,6 @@ Le texte proposé pour l’article L.327-5 est l’innovation majeure du disposi
 La capacité d’initiative conférée à l’expert doit combler les failles du système. Les véhicules ayant échappé aux procédures « VGA » et « VEI » seront immobilisés puis suivis par un expert en automobile. Seuls échapperont encore à l’ensemble de ces dispositifs les véhicules dont les dommages ne sont pas pris en charge par l’assurance. La Chambre syndicale nationale des experts en automobile de France estime que 5 à 10 % des véhicules endommagés et présentant un danger pour la circulation passeront encore au travers des mailles du filet après la mise en place de ce nouveau système. Selon cette même chambre, le nombre d’expert en automobile est suffisant pour traiter ce surcroît d’activité, d’autant que la diminution enregistrée du nombre d’accidents depuis plusieurs mois dégage des marges de manœuvre importantes.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Le texte proposé pour l’article L. 327-6 nouveau prévoit qu’un décret en Conseil d’Etat  fixera les conditions d’application du chapitre VII nouveau intitulé « Véhicules endommagés ».
 
@@ -1751,7 +1672,6 @@ D’ores et déjà, les auteurs de ces infractions encourent les peines prévues
 L’article 15 crée une peine complémentaire qui vient s’ajouter aux dispositifs actuels. En interdisant aux candidats « agressifs » de se présenter à l’examen du permis de conduire pour une durée de trois ans au plus, cette peine complémentaire doit éloigner durablement les condamnés des inspecteurs.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Si ce renforcement des instruments répressifs répond logiquement à la multiplication des agressions depuis plusieurs années (67 plaintes enregistrées en 2002 et 79 en 2001), il faut néanmoins souligner les bons résultats enregistrés par l’expérience de l’annonce différée des résultats. Testée dans 12 départements, l’annonce différée par envoi postal du résultat de l’examen du permis de conduire y a fait baisser le nombre des agressions et a permis de retrouver une certaine sérénité de la part des inspecteurs. Mais le lien de causalité n’est pas évident pour autant puisqu’une baisse, moins forte, a été constatée également dans les autres départements. En outre, l’extension de cette procédure aux autres départements doit faire l’objet d’une concertation locale auprès des exploitants d’établissements d’enseignement de la conduite et des inspecteurs du permis de conduire et de la sécurité routière, organisée sous l’égide des préfets.
 
@@ -1774,7 +1694,6 @@ L’article 16 rend obligatoire pour les collectivités territoriales gestionnai
 Longues de 560.000 kilomètres, dont 60.000 kilomètres en milieu urbain, les voies communales représentent 59 % de l’ensemble du réseau routier. En application des articles L. 5214-16, L. 5215-20 et L. 5216-5 du code général des collectivités territoriales, les communes peuvent confier, et confient de plus en plus, aux établissements publics de coopération intercommunale que sont les communautés de communes, les communautés urbaines et les communautés d’agglomération la gestion des voies reconnues d’intérêt communautaire.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Les conseils généraux assurent quant à eux la construction, l’aménagement et l’entretien des routes départementales situées sur leur territoire, longues de 365.000 kilomètres et représentant 37 % du réseau routier.
 
@@ -1793,7 +1712,6 @@ En revanche, la liste des éléments à fournir et la fréquence de leur mise à
 Notons toutefois que l’article L. 1614-7 du code général des collectivités territoriales dispose déjà que tout transfert de compétences de l’Etat à une collectivité territoriale entraîne, pour celle-ci, l’obligation de poursuivre, selon des modalités définies par décret en Conseil d’Etat, l’établissement des statistiques liées à l’exercice de ces compétences. Il prévoit que les charges financières résultant de cette obligation pour les collectivités territoriales font l’objet d’une compensation par l’Etat 1.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Le présent article ne fait donc que rappeler une obligation qui s’impose déjà aux collectivités territoriales et justifie l’attribution des ressources nécessaires à sa mise en œuvre.
 
@@ -1812,7 +1730,6 @@ Elle vous propose d’adopter l’article 16 ainsi modifié.
 [^1]: 1 Les dispositions réglementaires prises sur le fondement de cet article, codifiées aux articles R. 1614-10 à R. 1614-40 précisent l’obligation faite aux collectivités territoriales de poursuivre l’établissement des statistiques tenues par l’Etat en matière de formation professionnelle et d’apprentissage, d’urbanisme, de ports maritimes, d’action sociale et de santé, de transports scolaires, mais non de voirie.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Article 16 bis Rapport d’inventaire des points du réseau national
 
@@ -1829,7 +1746,6 @@ Mais cet effort de l’Etat n’est qu’une première étape. Comme l’indique
 Votre commission des Lois vous propose d’adopter l’article 16 bis sans modification.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 SECTION 6 Dispositions relatives à la sécurité des transports
 
@@ -1850,7 +1766,6 @@ En outre, la directive communautaire 95/50/CE du 6 octobre 1995 modifiée concer
 - Le paragraphe II ajoute une nouvelle infraction à celles que peuvent d’ores et déjà constater les fonctionnaires ou agents de l’Etat chargés du contrôle des transports terrestres placés sous l’autorité du ministre chargé des transports, lorsqu’elles sont commises au moyen de véhicules affectés au transport routier de voyageurs ou de marchandises. Désormais, ces personnels pourront également constater l’infraction définie à l’article L.233-2 du code de la route qui réprime le refus par tout conducteur de se soumettre à toutes vérifications prescrites concernant son véhicule ou sa personne. Il faut rappeler que l’article L.130-6 permet déjà de telles constatations en cas de résistance d’un conducteur à l’immobilisation de son véhicule (art. L.224-5) et d’infractions à la réglementation en matière d’excès de vitesse ou de bridage des moteurs pour les véhicules de transport routier de voyageurs ou de marchandises (art. L. 317-1 et L.413-1).
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Cette ajout complète l’arsenal pénal à la disposition des « contrôleurs terrestres » et satisfait une directive européenne définissant le cadre d’intervention de ces contrôleurs1.
 
@@ -1867,7 +1782,6 @@ Votre commission des Lois vous propose d’adopter l’article 17 sans modificat
 [^1]: 1 - Directive 2000/30
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Article 17 bis Rapport d’exécution des contrats de plan routiers Etat-régions
 
@@ -1892,7 +1806,6 @@ L’article 18 modifie trois articles de la loi d’orientation des transports i
 La LOTI est la loi-cadre qui définit les grands principes régissant le secteur des transports et en particulier le transport routier de marchandises. Ainsi, l’article 8  de cette loi soumet les entreprises de transport de marchandises à des conditions  d’exercice particulières, à une obligation d’inscription à un registre tenu par les autorités de l’Etat et permet l’adoption de contrats types par décret après avis des organismes professionnels concernés qui trouvent à s’appliquer à défaut de conventions écrites entre les parties. L’article 37 de la LOTI traite des retraits de la licence de transport intérieur en cas d’infraction aux dispositions relatives aux transports, aux conditions de travail et de sécurité et de la possibilité d’immobiliser les véhicules des entreprises en infraction à ces mêmes dispositions.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 Jusqu’à l’arrêt de la Cour de cassation du 3 avril 2001, les contrats de déménagement étaient considérés comme des contrats de transport et étaient donc régis par les règles spéciales applicables au contrat de transport. Mais dans un arrêt de principe la Cour 1 a affirmé que le contrat de déménagement était un contrat d’entreprise. Ce changement de la qualification du contrat est potentiellement porteur de bouleversements de la réglementation applicable aux entreprises de déménagement jusque là assimilées à des entreprises de transport public de marchandises.
 
@@ -1903,7 +1816,6 @@ Dans un avis du 19 juin 2002, le Conseil national des transports relève que cet
 [^1]: 1 - Cass. Comm. n° 98-21233
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Ces commissions de sanctions administratives ont une activité importante. En 2002, 231 entreprises ont été sanctionnées, 163 retraits définitifs de titres et 167 radiations ont été prononcés. Toutefois, les CSA ne peuvent se réunir qu’après que le comité régional des transports a été formé. Or, ces comités comportent entre 45 et 60 membres contre 16 membres pour les CSA. Leur fonctionnement est très lourd et, dans certaines régions, le préfet éprouve des difficultés à réunir rapidement le nombre de représentants nécessaires, en particulier ceux des usagers. Le mandat des membres est en outre relativement court : trois ans renouvelable. Les commissions de sanctions administratives ne se forment donc qu’avec retard ce qui est d’autant plus dommageable que le nombre d’entreprises présentées devant les CSA a triplé depuis 1999. Pour éviter ces inconvénients le projet de loi les place directement auprès du préfet de région et les dissocie des comités régionaux. Les CSA ne seront donc plus nécessairement recrutées au sein des comités régionaux des transports.
 
@@ -1916,7 +1828,6 @@ L’activité de régulation des CSA et l’assainissement du secteur des transp
 L’Assemblée nationale a adopté des amendements rédactionnels.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Votre commission des Lois vous soumet quatre amendements tendant à compléter les dispositions de l’article 18 relatives à la soumission des entreprises de déménagement à la réglementation des transports, afin d’éviter que certaines réglementations du transport de marchandises ne s’appliquent pas aux opérations de transport de déménagement. L’un de ces amendements tend à faire disparaître du projet de loi la notion de « contrat de déménagement » qui aurait introduit en droit positif un nouveau contrat nommé.
 
@@ -1935,7 +1846,6 @@ L’article 19, dont l’Assemblée nationale a amélioré la rédaction, a deux
 Votre commission des Lois vous propose d’adopter l’article 19 sans modification.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 CHAPITRE V DISPOSITIONS DIVERSES ET DE COORDINATION
 
@@ -1956,7 +1866,6 @@ Votre commission vous soumet un amendement de coordination.
 Elle vous propose d’adopter l’article 20 ainsi modifié.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Article 21 (art. L. 225-2, L. 234-8 et L. 234-10 du code de la route)
 
@@ -1977,7 +1886,6 @@ Le présent paragraphe tend à faire référence, dans le texte de l’article L
 - Le paragraphe III tend à préciser les conditions de conservation des informations relatives aux mesures affectant le permis de conduire.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 L’article L. 225-1 du code de la route prévoit l’enregistrement de l’ensemble des informations relatives au permis de conduire et aux mesures susceptibles de l’affecter au sein du fichier national des permis de conduire.
 
@@ -1998,7 +1906,6 @@ A l’initiative de son rapporteur, l’Assemblée nationale a supprimé cette p
 Votre commission vous propose d’adopter l’article 21 sans modification.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Article 21 bis (art. 398-1 et 522 du code de la procédure pénale) Harmonisation terminologique du code de procédure pénale
 
@@ -2021,7 +1928,6 @@ L’article L. 224-2 permet, pour sa part, que lorsque l’état alcoolique est 
 Le présent article, inséré dans le projet de loi par l’Assemblée nationale à l’initiative de son rapporteur, M. Richard Dell’Agnola, tend à compléter les dispositions des articles L. 224-1 et L. 224-2 du code de la route, afin qu’elles s’appliquent également en cas de conduite après usage de stupéfiants.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Ainsi, le permis de conduire pourrait faire l’objet d’une rétention en cas d’analyses et examens établissant que le conducteur avait fait usage de stupéfiants, ou en présence d’une ou plusieurs raisons plausibles de soupçonner un usage de stupéfiants ou en cas de refus de se soumettre aux épreuves de dépistage.
 
@@ -2044,7 +1950,6 @@ Afin d’éviter toute difficulté d’interprétation, le présent article tend
 Votre commission vous propose d’adopter l’article 21 quater sans modification.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Article 22 Ratification de l’ordonnance relative à la partie législative du code de la route
 
@@ -2067,7 +1972,6 @@ L’Assemblée nationale a supprimé, dans le présent article, la référence �
 [^1]: 1 Projet de loi n° 318 (2001-2002).
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 De fait, le Gouvernement n’a pas déposé de projet de loi de ratification de cette ordonnance. Or, l’article 38 de la Constitution prévoit, dans son deuxième alinéa : « Les ordonnances sont prises en Conseil des ministres après avis du Conseil d’Etat. Elles entrent en vigueur dès leur publication mais deviennent caduques si le projet de loi de ratification n’est pas déposé devant le Parlement avant la date fixée par la loi d’habilitation ».
 
@@ -2090,7 +1994,6 @@ Votre commission vous propose à cette occasion d’étendre cette liste aux age
 Le présent article additionnel tend par ailleurs à reprendre les dispositions de l’ordonnance du 21 décembre 2000, qui inséraient un article L. 130-7 dans le code de la route pour prévoir l’obligation de prêter serment devant le juge du tribunal de police pour les agents ayant compétence pour constater par procès-verbal les contraventions.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Article 23 Enquêtes relevant du Bureau enquêtes accidents défense
 
@@ -2111,7 +2014,6 @@ Article 24 (art. 68 de la loi n° 2000-516 du 15 juin 2000 renforçant la protec
 Dans sa rédaction actuelle, l’article 716 du code de procédure pénale prévoit que les personnes mises en examen, prévenus et accusés soumis à la détention provisoire sont placés au régime de l’emprisonnement individuel de jour et de nuit. Il ne peut être dérogé à ce principe qu’en raison de la distribution intérieure des maisons d’arrêt ou de leur encombrement temporaire ou, si les intéressés ont demandé à travailler, en raison des nécessités d’organisation du travail.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 La loi du 15 juin 2000 renforçant la protection de la présomption d’innocence et les droits des victimes a modifié ce dispositif et prévu dans son article 68 que, trois ans après son entrée en vigueur, soit le 15 juin 2003, il ne pourrait plus être dérogé au principe de l’encellulement individuel pour des raisons tenant à la distribution intérieure des maisons d’arrêt ou à leur encombrement temporaire.
 
@@ -2134,7 +2036,6 @@ Le présent article tend à modifier cet article, afin de redéfinir les circons
 - si la distribution intérieure des maisons d’arrêt ou le nombre de détenus présents ne permet pas un tel emprisonnement individuel.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Les critères proposés sont plus précis que ceux qui figurent actuellement dans le code de procédure pénale. Ainsi, il est particulièrement utile de prévoir une possibilité de dérogation à l’encellulement individuel pour les détenus dont la personnalité le justifie. La commission d’enquête du Sénat sur les conditions de détention dans les établissements pénitentiaires avait pu constater que la solitude, pour certains détenus, pouvait augmenter le risque de suicides.
 
@@ -2153,7 +2054,6 @@ Ce nouveau délai de cinq ans doit permettre une mise en œuvre effective d’un
 Votre commission vous propose d’adopter l’article 24 ainsi modifié.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 CHAPITRE VI DISPOSITIONS RELATIVES À L’OUTRE-MER
 
@@ -2182,7 +2082,6 @@ Article additionnel après l’article 25 (art. L. 141-1, L. 142-1, L. 142-4 et 
 Par un amendement, votre commission vous propose l’insertion d’un article additionnel destiné à reprendre dans le code de la route les dispositions relatives à Mayotte de l’ordonnance n°2000-1255 du 21 décembre 2000, devenue caduque, faute du dépôt d’un projet de loi de ratification par le Gouvernement.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Article 25 bis (art. 837 du code de procédure pénale) Harmonisation terminologique des dispositions
 
@@ -2211,7 +2110,6 @@ Article 26 Application outre-mer et habilitation du Gouvernement
 Cet article a pour objet d’habiliter le Gouvernement à prendre par ordonnances les mesures de nature législative permettant de rendre applicable, le cas échéant avec les adaptations nécessaires, le présent projet de loi en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis-et-Futuna.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 Il tend également à habiliter le Gouvernement à prendre par ordonnances les mesures de nature législative permettant de rendre applicables les dispositions de la loi n° 2003-87 relatives à la conduite sous l’influence de plantes ou substances stupéfiantes en Nouvelle-Calédonie et dans les îles Wallis-et-Futuna.
 
@@ -2230,7 +2128,6 @@ Toutefois, sa mise en oeuvre n’est pas exclusive du dispositif de droit commun
 Comme l’a relevé le Conseil constitutionnel dans sa décision n° 77-72 DC du 12 janvier 1977, le Gouvernement doit indiquer avec précision la formalité des mesures qu’il entend prendre sur le fondement de l’habilitation. Aux termes du I de cet article, le champ d’application de l’habilitation limité à l’application de la présente loi et de celle relative à la conduite sous l’influence de stupéfiants avec, le cas échéant, les adaptations nécessaires paraît répondre à cette exigence.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 En outre, le Conseil constitutionnel a indiqué que les dispositions de nature organique devaient être exclues de la délégation (décision n° 81-134 DC du 15 janvier 1982). Le présent article ne porte sur aucune disposition organique et répond à cette exigence.
 
@@ -2253,7 +2150,6 @@ Le 1° du I de cet article indique quelles autorités seront consultées sur les
 En Nouvelle-Calédonie, en application de l’article 90 de la loi organique n° 99-209 du 19 mars 1999, le congrès dispose d’un mois (quinze jours en cas d’urgence) pour rendre son avis sur les projets de loi et sur les projets d’ordonnance qui introduisent, modifient et suppriment des dispositions spécifiques à cette collectivité. Le délai expiré, l’avis est réputé avoir été donné.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 En Polynésie française, l’article 32 de la loi organique n° 96-312 du 12 avril 1996 portant statut d’autonomie prévoit la consultation obligatoire du conseil des ministres sur les dispositions réglementaires prises par l’Etat dans le cadre de sa compétence et touchant à l’organisation particulière de la Polynésie française. Le conseil des ministres dispose d’un délai d’un mois pour rendre son avis.
 
@@ -2270,7 +2166,6 @@ Votre commission vous propose d’adopter l’article 26 sans modification.
 Au bénéfice de ces observations et sous réserve des amendements qu’elle vous soumet, votre commission vous propose d’adopter le projet de loi.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 # TABLEAU COMPARATIF
 
@@ -2325,7 +2220,6 @@ En cas de violation manifestement délibérée d’une obligation particulière 
 « Les peines sont portées à sept ans
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 <!-- tableau id=p107-t101 pages=107 -->
 | d’emprisonnement et | d’emprisonnement et |
@@ -2351,7 +2245,6 @@ En cas de violation manifestement délibérée d’une obligation particulière 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 <!-- tableau id=p108-t101 pages=108 -->
 |  | « 5° Le conducteur a | « 5° Le conducteur a |  |  |
@@ -2380,7 +2273,6 @@ En cas de violation manifestement délibérée d’une obligation particulière 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 En cas de violation manifestement délibérée d’une obligation particulière de sécurité ou de prudence imposée par la loi ou le règlement, les peines encourues sont portées à trois ans d’empri-sonnement et à 45 000 euros d’amende.
 
@@ -2408,7 +2300,6 @@ En cas de violation manifestement délibérée d’une obligation particulière 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 <!-- tableau id=p110-t101 pages=110 -->
 |  |  | « 4° Le conducteur | « 4° Le conducteur |  |
@@ -2436,7 +2327,6 @@ En cas de violation manifestement délibérée d’une obligation particulière 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 <!-- tableau id=p111-t101 pages=111 -->
 | d’emprisonnement et | + | modification) |
@@ -2476,7 +2366,6 @@ En cas de violation manifestement délibérée d’une obligation particulière 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 <!-- tableau id=p112-t101 pages=112 -->
 |  | « 6° Le conducteur ne | « 6° Le conducteur, | « 6° (Sans |
@@ -2515,7 +2404,6 @@ sans
 accompli les diligences normales compte tenu, le cas échéant, de la nature de ses missions ou de ses fonctions, de ses compétences ainsi que du pouvoir et des moyens dont il disposait.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Dans le cas prévu par l’alinéa qui précède, les personnes physiques qui n’ont pas causé directement le dommage, mais qui ont créé ou contribué à créer la situation qui a permis la réalisation du dommage ou qui n’ont pas pris les mesures permettant de l’éviter, sont responsables pénalement s’il est établi qu’elles ont, soit violé de façon manifestement délibérée une obligation particulière de prudence ou de sécurité prévue par la loi ou le règlement, soit commis une faute caractérisée et qui exposait autrui à un risque d’une particulière gravité qu’elles ne pouvaient ignorer.
 
@@ -2528,7 +2416,6 @@ Il n’y a point de contravention en cas de force majeure.
 « Les peines sont portées à trois ans d’emprisonnement et à 45 000 euros d’amende lorsque :
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 « 1° Le conducteur a commis une violation manifestement délibérée d’une obligation particulière de prudence ou de sécurité prévue par la loi ou le règlement autre que celles mentionnées ci-après ;
 
@@ -2541,7 +2428,6 @@ Il n’y a point de contravention en cas de force majeure.
 « 5° Le conducteur a commis un dépassement de la vitesse maximale autorisée égal ou supérieur à 50 km/h ;
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 <!-- tableau id=p115-t101 pages=115 -->
 |  |  | « 6° Le conducteur, |  |
@@ -2560,7 +2446,6 @@ Il n’y a point de contravention en cas de force majeure.
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Art. 221-6-1, 222-19-1 et 222-20-1. —  Cf. supra art. 1er et 2 du projet de loi.
 
@@ -2585,7 +2470,6 @@ Art. L. 234-12. — I. — Toute personne coupable, en état de récidive au sen
 2º L’immobilisation, pendant une durée d’un an au plus, du véhicule dont le prévenu s’est servi pour commettre l’infraction, s’il en est propriétaire.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 II. —  Toute personne coupable de l’une des infractions prévues aux articles L. 234-1 et L. 234-8 et commise simultanément avec l’une des infractions prévues aux articles 221-6 et 222-19 du code pénal encourt les peines complémentaires prévues au I du présent article.
 
@@ -2598,7 +2482,6 @@ Toute condamnation pour l’une des infractions prévues aux art icles 221-6 et 
 Art. L. 235-5. —  I. — Les peines prévues aux articles 221-6 et 222-19 du code pénal sont portées au double en cas de commission simu ltanée d’une des infractions prévues aux articles L. 235-1 et L. 235-3 du présent code. Les peines prévues à l’article 222-19 du code pénal sont applicables si l’atteinte à l’intégrité physique ou psychique de la personne n’a pas entraîné une incapacité totale de travail pendant plus de trois mois en cas de commission simultanée d’une des infractions prévues auxdits articles L. 235-1 et L. 235-3.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 II. — Toute personne coupable de l’une des infractions prévues aux articles L. 235-1 et L. 235-3 commise simultanément avec l’une des infractions prévues aux articles 221-6 et 222-19 du code pénal encourt les peines complémentaires prévues au I de l’article L. 235-4 du présent code.
 
@@ -2619,7 +2502,6 @@ Art. 398-1. —  Sont jugés dans les conditions prévues au troisième alinéa 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 <!-- tableau id=p119-t101 pages=119-120 -->
 | l'occasion de la conduite d'un |  | références : « 222-19, 222- |  |
@@ -2674,10 +2556,8 @@ Art. 398-1. —  Sont jugés dans les conditions prévues au troisième alinéa 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 dans l’air expiré égale ou supérieure à 0,40 milligramme par litre est puni de deux ans d’emprisonnement et de 4 500 euros d’amende.
 
@@ -2704,7 +2584,6 @@ IV. —  (Sans modification)
 II. —  Toute personne coupable de l’infraction prévue au présent article encourt également les peines complémentaires suivantes :
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 1º La peine de travail d’intérêt général selon des modalités prévues à l’article 131-8 du code pénal et selon les conditions prévues aux articles 131-22 à 131-24 du même code et à l’article 20-5 de l’ordonnance nº 45-174 du 2 février 1945 relative à l’enfance délinquante ;
 
@@ -2727,7 +2606,6 @@ Tout conducteur coupable de ce délit encourt également la peine complémentair
 VI (nouveau). — L’avant-dernier alinéa (5°) de l’article 769 du code de procédure pénale est complété par les mots : « ; ce délai est porté à quatre ans lorsqu’il s’agit d’une contravention dont la récidive constitue un délit. »
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 <!-- tableau id=p123-t160 pages=123 -->
 - **Titre** : Ce délit donne lieu de plein droit à la réduction de la moitié du nombre de points initial du permis de conduire.
@@ -2748,7 +2626,6 @@ VI (nouveau). — L’avant-dernier alinéa (5°) de l’article 769 du code de 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 5º L’immobilisation, pour une durée d’un an au plus, d’un ou de plusieurs véhicules appartenant au condamné, selon des modalités déterminées par décret en Conseil d’Etat ;
 
@@ -2765,7 +2642,6 @@ VI (nouveau). — L’avant-dernier alinéa (5°) de l’article 769 du code de 
 11º L’interdiction pour une durée de cinq ans au plus d’exercer une activité professionnelle ou sociale dès lors que les facilités que procure cette activité ont été sciemment utilisées pour préparer ou commettre l’infraction. Cette interdiction n’est toutefois pas applicable à l’exercice d’un mandat électif ou de responsabilités syndicales. Elle n’est pas non plus applicable en matière de délit de presse.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 <!-- tableau id=p125-t125 pages=125 -->
 | Art. 131-14. — Pour toutes les contraventions de la 5e classe, une ou plusieurs | II. — Le 1° de l’article 131-14 du code pénal est complété par les mots | II. — Le 1° de l’article 131-14 du même code est complété par les mots : |
@@ -2789,7 +2665,6 @@ VI (nouveau). — L’avant-dernier alinéa (5°) de l’article 769 du code de 
 6º La confiscation de la chose qui a servi ou était destinée à commettre l’infraction ou de la chose qui en est le produit. Toutefois, cette confiscation ne peut pas être prononcée en matière de délit de presse.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Art. 131-16. —  Le règlement qui réprime une contravention peut prévoir, lorsque le coupable est une personne physique, une ou plusieurs des peines complémentaires suivantes :
 
@@ -2812,7 +2687,6 @@ Art. 131-22. — La juridiction qui prononce la peine de travail d'intérêt gé
 III bis. —  Avant le dernier alinéa de l’article 131-22 du même code, il est inséré un alinéa ainsi rédigé :
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 condamné est incarcéré ou pendant le temps où il accomplit les obligations du service national.
 
@@ -2829,7 +2703,6 @@ IV. — L’article 132-28 du code pénal est complété par les mots suivants :
 IV. —  L’article 132-28 du même code est complétépar les mots : « ; le fractionnement de la peine de suspension de permis de conduire n’est toutefois pas possible en cas de délits ou de contraventions pour lesquels la loi ou le règlement prévoit que cette peine ne peut ne peut pas être limitée à la conduite en dehors de l’activité professionnelle. »
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 <!-- tableau id=p128-t101 pages=128 -->
 | conduire. |  |  |
@@ -2851,7 +2724,6 @@ IV. —  L’article 132-28 du même code est complétépar les mots : « ; le f
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 <!-- tableau id=p129-t125 pages=129 -->
 | 3º La suspension, pour une durée de cinq ans au plus, du permis de conduire, cette | VII. — Le 3° de | VII. — Le 3° de |
@@ -2880,7 +2752,6 @@ IV. —  L’article 132-28 du même code est complétépar les mots : « ; le f
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 <!-- tableau id=p130-t101 pages=130 -->
 | L'exécution d'une | IX. — Le troisième | IX. — Le troisième |
@@ -2910,7 +2781,6 @@ IV. —  L’article 132-28 du même code est complétépar les mots : « ; le f
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 duquel une telle pièce est nécessaire est puni de deux ans d'emprisonnement et de 4 500 euros d'amende.
 
@@ -2927,7 +2797,6 @@ III. —  Toute personne coupable du délit prévu au présent article, dans les
 IV. — L'immobilisation peut être prescrite dans les conditions prévues aux articles L. 325-1 à L. 325-3.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 V. —  Le délit prévu au présent article, dans le cas où il a été commis à la suite d'une décision de suspension ou de rétention du permis de conduire, donne lieu de plein droit à la réduction de la moitié du nombre de points initial du permis de conduire.
 
@@ -2940,7 +2809,6 @@ III. —  Toute personne coupable de l’un des délits prévus au présent arti
 1º La peine de travail d’intérêt général selon des modalités prévues à l’article 131-8 du code pénal et selon les conditions prévues aux articles 131-22 à 131-24 du même code et à l’article 20-5 de l’ordonnance nº 45-174 du 2 février 1945 relative à l’enfance délinquante ;
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 2º La peine de jours-amende dans les conditions fixées aux articles 131-5 et 131-25 du code pénal.
 
@@ -2957,7 +2825,6 @@ Art. L. 234-2. — I. — Toute personne coupable de l’un des délits prévus 
 1º La suspension, pour une durée de trois ans au plus, du permis de conduire, cette suspension pouvant être limitée à la conduite en dehors de l’activité professionnelle ;
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 2º L’annulation du permis de conduire avec interdiction de solliciter la délivrance d’un nouveau permis pendant trois ans au plus ;
 
@@ -2982,7 +2849,6 @@ Art. L. 234-2. — I. — Toute personne coupable de l’un des délits prévus 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 <!-- tableau id=p135-t101 pages=135 -->
 |  | ans au plus ; ». |  | une durée de trois ans au | une durée de trois ans au |  |  |
@@ -3000,7 +2866,6 @@ Art. L. 234-2. — I. — Toute personne coupable de l’un des délits prévus 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 <!-- tableau id=p136-t101 pages=136 -->
 |  | de la procédure, le condamné | qui n’a pas été saisi au cours |  |
@@ -3029,7 +2894,6 @@ Art. L. 234-2. — I. — Toute personne coupable de l’un des délits prévus 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 mesures d’examen médical, de traitement ou de soins, même sous le régime de l’hospitalisation ;
 
@@ -3052,7 +2916,6 @@ mesures d’examen médical, de traitement ou de soins, même sous le régime de
 12º Ne pas fréquenter certains condamnés, notamment les auteurs ou complices de l’infraction ;
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 <!-- tableau id=p138-t101 pages=138 -->
 | 13º S’abstenir d’entrer |  |  |  |  |  |
@@ -3074,7 +2937,6 @@ mesures d’examen médical, de traitement ou de soins, même sous le régime de
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 5º La confiscation d’une ou de plusieurs armes dont le condamné est propriétaire ou dont il a la libre disposition ;
 
@@ -3112,7 +2974,6 @@ mesures d’examen médical, de traitement ou de soins, même sous le régime de
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 <!-- tableau id=p140-t101 pages=140 -->
 | Art. 221-6-1. — Cf supra art. 1er du projet de loi. › Art. 222-44. — Les | plein droit à dix ans et le › tribunal peut, par spécialement motivée, prévoir que cette interdiction est définitive. » | plein droit à dix ans et le › tribunal peut, par spécialement motivée, prévoir que cette interdiction est définitive. » › VI. — L’article 222- | plein droit à dix ans et le › décision spécialement motivée, prévoir que cette interdiction › VI. — L’article 222- | plein droit à dix › tribunal spécialement motivée, prévoir que cette interdiction est définitive. » | plein droit à dix › spécialement motivée, prévoir que cette interdiction est définitive. » › VI. — L’article 222- | peut, par décision spécialement motivée, prévoir que cette interdiction › VI. — L’article 222- | ans et le peut, par décision spécialement motivée, prévoir que cette interdiction › VI. — L’article 222- | VI. — (Sans |
@@ -3128,7 +2989,6 @@ mesures d’examen médical, de traitement ou de soins, même sous le régime de
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 <!-- tableau id=p141-t113 pages=141 -->
 |  | 6º La confiscation |  |  |  |
@@ -3170,7 +3030,6 @@ mesures d’examen médical, de traitement ou de soins, même sous le régime de
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 <!-- tableau id=p142-t101 pages=142 -->
 |  | « 5° Lorsque | « 5° Lorsque | « 5° (Sans |
@@ -3200,7 +3059,6 @@ mesures d’examen médical, de traitement ou de soins, même sous le régime de
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 d’utiliser des cartes de paiement, de fermeture d’établissement ou d’exclusion des marchés publics prononcées en application des articles 131-6, 131-10, 131-14, 131-16 ou 131-17.
 
@@ -3215,7 +3073,6 @@ Art. 41-1. —  S’il lui apparaît qu’une telle mesure est susceptible d’a
 1º Procéder au rappel auprès de l’auteur des faits des obligations résultant de la
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 <!-- tableau id=p144-t101 pages=144 -->
 | loi ; |  |  |  |  |
@@ -3237,7 +3094,6 @@ Art. 41-1. —  S’il lui apparaît qu’une telle mesure est susceptible d’a
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 <!-- tableau id=p145-t101 pages=145 -->
 |  | moteur, y compris ceux pour | moteur, y compris ceux pour | terrestres à moteur, y compris | terrestres à moteur, y compris | terrestres à moteur, y compris |  |
@@ -3264,7 +3120,6 @@ Art. 41-1. —  S’il lui apparaît qu’une telle mesure est susceptible d’a
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 <!-- tableau id=p146-t101 pages=146-147 -->
 | limitée à la conduite en |  |  |  |
@@ -3321,10 +3176,8 @@ Art. 41-1. —  S’il lui apparaît qu’une telle mesure est susceptible d’a
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 <!-- tableau id=p148-t101 pages=148 -->
 |  |  |  |  | « 6° La confiscation |  |
@@ -3353,7 +3206,6 @@ Art. 41-1. —  S’il lui apparaît qu’une telle mesure est susceptible d’a
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 3º La peine de travail d’intérêt général selon des modalités prévues à l’article 131-8 du code pénal et selon les conditions prévues aux articles 131-22 à 131-24 du même code et à l’article 20-5 de l’ordonnance nº 45-174 du 2 février 1945 relative à l’enfance délinquante ;
 
@@ -3368,7 +3220,6 @@ Art. L. 235-1. —  I. — Toute personne qui conduit un véhicule ou qui accomp
 Si la personne se trouvait également sous l'empire d'un état alcoolique caractérisé par une concentration d'alcool dans le sang ou dans l'air expiré égale ou supérieure aux taux fixés par les dispositions législatives ou réglementaires du présent code, les peines sont portées à trois ans d'emprisonnement et 9 000 Euros d'amende.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 <!-- tableau id=p150-t101 pages=150 -->
 | II. — Toute personne | XV. — Le II de | XV. — Le II de | XV. — (Sans |
@@ -3391,7 +3242,6 @@ Si la personne se trouvait également sous l'empire d'un état alcoolique caract
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 L. 325-3.
 
@@ -3416,7 +3266,6 @@ XVI. —  (Sans modification).
 4º La peine de jours-amende dans les conditions fixées aux articles 131-5 et 131-25 du code pénal.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 <!-- tableau id=p152-t101 pages=152 -->
 |  | « 5° L’interdiction de | « 5° L’interdiction de |  |
@@ -3448,7 +3297,6 @@ XVI. —  (Sans modification).
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 <!-- tableau id=p153-t101 pages=153 -->
 | Code de la route |  |  |  |
@@ -3460,7 +3308,6 @@ XVI. —  (Sans modification).
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 <!-- tableau id=p154-t101 pages=154 -->
 | Code pénal | « Art. 223-21. — Les |
@@ -3486,7 +3333,6 @@ sécurité intérieur
 Après le quatrième
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 <!-- tableau id=p155-t101 pages=155 -->
 | « Art. 23. — | cf |  |  | alinéa (3°) du I de l’article |
@@ -3501,7 +3347,6 @@ Après le quatrième
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 <!-- tableau id=p156-t101 pages=156 -->
 | Art. L. 121-3. — Par |  |  |  |
@@ -3522,7 +3367,6 @@ Après le quatrième
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 <!-- tableau id=p157-t101 pages=157 -->
 |  |  | requête doit être |  |  |
@@ -3547,7 +3391,6 @@ Après le quatrième
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 permettant d'identifier l'auteur véritable de l'infraction.
 
@@ -3571,7 +3414,6 @@ A défaut de paiement ou d'une requête présentée dans le délai de trente jou
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 <!-- tableau id=p159-t101 pages=159-160 -->
 |  | dispositions du code de la | dispositions du code de la |  |
@@ -3609,10 +3451,8 @@ A défaut de paiement ou d'une requête présentée dans le délai de trente jou
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 <!-- tableau id=p161-t101 pages=161 -->
 |  | « S’il s’agit d’une | « S’il s’agit d’une | « S’il s’agit… |
@@ -3636,7 +3476,6 @@ A défaut de paiement ou d'une requête présentée dans le délai de trente jou
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 <!-- tableau id=p162-t113 pages=162 -->
 | En cas de |  |  |  |
@@ -3656,7 +3495,6 @@ A défaut de paiement ou d'une requête présentée dans le délai de trente jou
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 véhicules sur certaines voies et chaussées, font foi jusqu’à preuve du contraire.
 
@@ -3672,7 +3510,6 @@ véhicules sur certaines voies et chaussées, font foi jusqu’à preuve du cont
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 <!-- tableau id=p164-t101 pages=164 -->
 | une réclamation, | dans les | par l’article 530 du code de | par l’article 530 du code de |  |
@@ -3692,7 +3529,6 @@ véhicules sur certaines voies et chaussées, font foi jusqu’à preuve du cont
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 <!-- tableau id=p165-t108 pages=165-166 -->
 |  | CHAPITRE III | CHAPITRE III | CHAPITRE III |
@@ -3740,10 +3576,8 @@ véhicules sur certaines voies et chaussées, font foi jusqu’à preuve du cont
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 reconstitution partielle de son nombre de points initial s’il se soumet à une formation spécifique devant comprendre obligatoirement un programme de sensibilisation aux causes et aux conséquences des accidents de la route. Lorsqu’il est titulaire du permis de conduire depuis moins de deux ans, l’auteur d’une infraction ayant donné lieu à une perte de points égale ou supérieure au tiers du nombre de points initial doit se soumettre à cette formation spécifique qui se substitue à l’amende sanctionnant l’infraction.
 
@@ -3770,7 +3604,6 @@ IV. —  (Sans modification)
 2º Les contraventions à la police de la circulation routière susceptibles de mettre en danger la sécurité des personnes et entraînant
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 <!-- tableau id=p168-t101 pages=168 -->
 | retrait de points ; |  |  |  |
@@ -3796,7 +3629,6 @@ IV. —  (Sans modification)
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 <!-- tableau id=p169-t101 pages=169 -->
 |  | est complété par la | phrase | est complété par une phrase |  |
@@ -3815,7 +3647,6 @@ IV. —  (Sans modification)
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 <!-- tableau id=p170-t114 pages=170 -->
 |  | Article 10 | Article 10 | Article 10 |
@@ -3855,7 +3686,6 @@ IV. —  (Sans modification)
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 <!-- tableau id=p171-t101 pages=171 -->
 |  |  | reprochée, dont la | reprochée, dont la |  |
@@ -3889,7 +3719,6 @@ IV. —  (Sans modification)
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 <!-- tableau id=p172-t101 pages=172 -->
 |  | « V. — Le fait pour | « V. — Le fait pour |  |
@@ -3914,7 +3743,6 @@ IV. —  (Sans modification)
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 lorsqu'il est exigé pour la conduite d'un cyclomoteur.
 
@@ -3946,7 +3774,6 @@ lorsqu'il est exigé pour la conduite d'un cyclomoteur.
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 <!-- tableau id=p174-t101 pages=174 -->
 |  |  |
@@ -3970,7 +3797,6 @@ lorsqu'il est exigé pour la conduite d'un cyclomoteur.
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 Art. L. 317-5. Cf. supra.
 
@@ -4005,7 +3831,6 @@ Art. 131-38. —  Le taux maximum de l’amende applicable aux personnes morales
 Art. 131-39. — Lorsque la loi le prévoit à l’encontre d’une personne morale, un crime ou un délit peut être sanctionné d’une ou de plusieurs des peines suivantes :
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 1º La dissolution, lorsque la personne morale a été créée ou, lorsqu’il s’agit d’un crime ou d’un délit puni en ce qui concerne les personnes physiques d’une peine d’emprisonnement supérieure ou égale à trois ans, détournée de son objet pour commettre les faits incriminés ;
 
@@ -4024,7 +3849,6 @@ Art. 131-39. — Lorsque la loi le prévoit à l’encontre d’une personne mor
 6º L’interdiction, à titre définitif ou pour une durée de cinq ans au plus, de faire appel public à l’épargne ;
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 7º L’interdiction, pour une durée de cinq ans au plus, d’émettre des chèques autres que ceux qui permettent le retrait de fonds par le tireur auprès du tiré ou ceux qui sont certifiés ou d’utiliser des cartes de paiement ;
 
@@ -4075,10 +3899,8 @@ Les peines définies aux 1º et 3º ci-dessus ne sont pas applicables aux person
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 <!-- tableau id=p179-t101 pages=179 -->
 |  | « Art. L. 413-5. — | « Art. L. 413-5. — |  |
@@ -4109,7 +3931,6 @@ Les peines définies aux 1º et 3º ci-dessus ne sont pas applicables aux person
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 Art. L. 113-3. —  Sous réserve des prescriptions prévues à l’article L. 122-3, les exploitants de réseaux de télécommunications ouverts au public et les services publics de transport ou de distribution d’électricité ou de gaz peuvent occuper le domaine public routier en y installant des ouvrages, dans la mesure où cette occupation n’est pas incompatible avec son affectation à la circulation terrestre.
 
@@ -4134,7 +3955,6 @@ Supprimé
 « Sur les voiries nationales et départementales, un décret en Conseil d’Etat déterminera la distance minimale en deça de laquelle aucun obstacle latéral nouveau ne pourra être implanté. »
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 <!-- tableau id=p181-t103 pages=181 -->
 |  | Section 3 | Section 3 | Section 3 |
@@ -4163,7 +3983,6 @@ Supprimé
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: - 182 - -->
 
 « Art. L. 326-12. — En cas de refus du propriétaire de céder le véhicule à l'assureur ou de silence dans le délai fixé à l'article L. 326-10, l'assureur doit en informer le représentant de l'Etat dans le département du lieu d'immatriculation.
 
@@ -4186,7 +4005,6 @@ Celui-ci procède alors, pendant la durée nécessaire et jusqu'à ce que le pro
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 L. 325-1 et sur prescription de l’officier de police judiciaire territorialement compétent, les fonctionnaires de police en tenue et les militaires de la gendarmerie habilités à constater par procès-verbaux les contraventions à la police de la circulation routière peuvent, en cas de besoin, ouvrir ou faire ouvrir les portes du véhicule, manoeuvrer ou faire manoeuvrer tous appareils. Ils peuvent conduire le véhicule ou le faire conduire, en leur présence, vers le lieu de mise en fourrière en utilisant, le cas échéant, les moyens autonomes de propulsion dont le véhicule est muni.
 
@@ -4197,7 +4015,6 @@ La mise en fourrière peut également être prescrite par l’agent de police ju
 Dans les cas prévus aux alinéas précédents, l’assureur du propriétaire du véhicule est tenu de garantir dans les limites du contrat la réparation du dommage causé au tiers, sauf recours, s’il y a lieu, contre la collectivité publique qui, par son fait, a causé le dommage ayant donné lieu à la responsabilité de l’assureur et sans qu’une majoration de prime puisse en résulter pour le propriétaire. Il est statué sur ce recours ainsi que sur toute action en responsabilité en cas de non-assurance du véhicule dans les conditions prévues par l’article 1er de la loi nº 57-1424 du 31 décembre 1957 attribuant aux tribunaux judiciaires compétence pour statuer sur les actions en responsabilité des dommages causés par tout véhicule et dirigées contre une personne morale de droit public.
 
 <!-- p. 184 -->
-<!-- entete-page: - 184 - -->
 
 Art. L. 325-3. —  Un décret en Conseil d’État détermine les conditions d’application des articles L. 325-1 et L. 325-2.
 
@@ -4217,7 +4034,6 @@ Il détermine notamment les clauses devant obligatoirement figurer dans le contr
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 <!-- tableau id=p185-t101 pages=185 -->
 | du rapport d’un expert en | + | automobile certifiant que |
@@ -4249,7 +4065,6 @@ Il détermine notamment les clauses devant obligatoirement figurer dans le contr
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 <!-- tableau id=p186-t113 pages=186 -->
 | Code pénal › Art. 222-9 à 222-13 et 433-5. — Cf. annexe. | Article 15 › Il est inséré, dans le chapitre Ier du titre Ier du livre II du code de la route, un article L. 211-1 ainsi rédigé : › « Art. L. 211-1. — En cas de commission des délits de violences ou d’outrage prévus par les articles 222-9 à 222-13 et 433-5 du code | Article 15 › Il est inséré, dans le chapitre Ier du titre Ier du livre II du code de la route, un article L. 211-1 ainsi rédigé : › « Art. L. 211-1. — En cas de commission des délits de violences ou d’outrage prévus par les articles 222-9 à 222-13 et 433-5 du code | Article 15 › (Sans modification). |  |
@@ -4282,7 +4097,6 @@ Il détermine notamment les clauses devant obligatoirement figurer dans le contr
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 <!-- tableau id=p187-t101 pages=187 -->
 |  | assurent la gestion. | assurent la gestion. | l’article L. 1614-7 du code |
@@ -4314,7 +4128,6 @@ Il détermine notamment les clauses devant obligatoirement figurer dans le contr
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 dépendances, notamment par les véhicules de transport en commun, peuvent, à la demande et sous la responsabilité du maire ou de l’officier de police judiciaire territorialement compétent, même sans l’accord du propriétaire du véhicule, dans les cas et conditions précisés par le décret prévu aux articles L. 325-3 et L. 325-11, être immobilisés, mis en fourrière, retirés de la circulation et, le cas échéant, aliénés ou livrés à la destruction.
 
@@ -4329,7 +4142,6 @@ Art. L. 130-6. —  Les infractions prévues par les articles L. 224-5, L. 317-1
 Ces fonctionnaires ont accès à l’appareil de contrôle, dit « chronotachygraphe », et à toutes ses composantes afin d’en vérifier l’intégrité, sur les véhicules soumis à l’obligation d’en être équipés.
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 Art. L. 225-5. — [rédaction issue de la loi pour la sécurité intérieure non encore promulguée] Les informations relatives à l’existence, la catégorie et la validité du permis de conduire sont communiquées sur leur demande :
 
@@ -4352,7 +4164,6 @@ III. — L’article L. 225-5 du même code est complété par un 8° ainsi réd
 6º Aux autorités administratives civiles ou militaires pour les personnes employées ou susceptibles
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 <!-- tableau id=p190-t101 pages=190 -->
 | d’être employées comme |  |  |  |  |  |
@@ -4378,7 +4189,6 @@ III. — L’article L. 225-5 du même code est complété par un 8° ainsi réd
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 <!-- tableau id=p191-t101 pages=191 -->
 | intérieurs | du I, après les mots : « de | du I, après les mots : « de | modification). |  |
@@ -4408,7 +4218,6 @@ III. — L’article L. 225-5 du même code est complété par un 8° ainsi réd
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - -->
 
 <!-- tableau id=p192-t101 pages=192 -->
 | du commissionnaire, du | mots : « le prix | du | mots : « le prix | du |  |  |
@@ -4434,7 +4243,6 @@ III. — L’article L. 225-5 du même code est complété par un 8° ainsi réd
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 - des syndicats représentatifs au plan national des salariés des transports ;
 
@@ -4457,7 +4265,6 @@ Après la première phrase de l’avant-dernier
 Après la première phrase du même alinéa, il est
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 <!-- tableau id=p194-t101 pages=194 -->
 | revêt un caractère | alinéa de ce même article, il | inséré une phrase ainsi |
@@ -4468,7 +4275,6 @@ Après la première phrase du même alinéa, il est
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 <!-- tableau id=p195-t101 pages=195 -->
 | Art. 37. — I. — Les | III. — L’article 37 est | III. — L’article 37 est | III. — (Sans |
@@ -4499,7 +4305,6 @@ Après la première phrase du même alinéa, il est
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 III. —  Un décret en Conseil d’État, pris après avis du Conseil national des transports, fixe les modalités d’application du présent article, notamment celles concernant la publication de la sanction administrative, et fixe la liste des infractions mentionnées au II.
 
@@ -4534,7 +4339,6 @@ b) Par des fonctionnaires assermentés désignés par le ministre des travaux pu
 c) par des agents assermentés dits « contrôleurs des transports terrestres » dont les conditions de désignation et les attributions sont fixées par décret ;
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 d) Par les fonctionnaires et agents assermentés du service des enquêtes économiques, par les agents de la police économique et par les agents des régies financières ayant qualité pour verbaliser.
 
@@ -4553,7 +4357,6 @@ a) Le fait d’exercer une activité de transporteur public de voyageurs, de tra
 1° Au a du II, après les mots : « de transporteur public routier de marchandises », sont insérés les mots : « de déménageur ,» ;
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - -->
 
 b) Le fait d’utiliser une autorisation, une licence ou un duplicata de ce titre délivré pour l’exercice d’une activité réglementée de transport, de location de véhicules industriels ou de commissionnaire de transport, alors que ce titre est périmé, a été suspendu ou est utilisé bien qu’il ait fait l’objet d’une déclaration de perte et ait été remplacé par un titre de même nature ;
 
@@ -4570,7 +4373,6 @@ e) Le fait de mettre en circulation un véhicule pendant la période d’immobil
 1° L’immobilisation pendant une durée d’un an au plus du véhicule objet de l’infraction ou d’un véhicule d’un poids maximum autorisé équivalent ;
 
 <!-- p. 199 -->
-<!-- entete-page: - 199 - -->
 
 2° L’affichage ou la diffusion de la décision dans les conditions prévues par l’article 131-35 du code pénal.
 
@@ -4595,7 +4397,6 @@ concernant les conditions de travail dans les transports routiers
 publics et privés en vue d’assurer la sécurité de la circulation routière
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - -->
 
 <!-- tableau id=p200-t101 pages=200 -->
 | Art. 3. — La | « Art. 3. — Le fait de | « Art. 3. .— Le fait de |
@@ -4626,7 +4427,6 @@ publics et privés en vue d’assurer la sécurité de la circulation routière
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: - 201 - -->
 
 <!-- tableau id=p201-t113 pages=201 -->
 | CHAPITRE V | CHAPITRE V | CHAPITRE V | CHAPITRE V |
@@ -4659,7 +4459,6 @@ publics et privés en vue d’assurer la sécurité de la circulation routière
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: - 202 - -->
 
 <!-- tableau id=p202-t101 pages=202 -->
 |  |  |
@@ -4691,7 +4490,6 @@ publics et privés en vue d’assurer la sécurité de la circulation routière
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: - 203 - -->
 
 <!-- tableau id=p203-t101 pages=203 -->
 |  | « “Art. 221-8. — Les | « “Art. 221-8. — Les |
@@ -4716,7 +4514,6 @@ publics et privés en vue d’assurer la sécurité de la circulation routière
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: - 204 - -->
 
 <!-- tableau id=p204-t101 pages=204 -->
 |  |  |
@@ -4752,7 +4549,6 @@ publics et privés en vue d’assurer la sécurité de la circulation routière
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: - 205 - -->
 
 <!-- tableau id=p205-t101 pages=205 -->
 | du permis de conduire avec | + |  |
@@ -4798,7 +4594,6 @@ publics et privés en vue d’assurer la sécurité de la circulation routière
 Art. 222-19. — Cf. supra art. 2 du projet de loi.
 
 <!-- p. 206 -->
-<!-- entete-page: - 206 - -->
 
 « 2° Le conducteur se trouvait en état d’ivresse manifeste ou était sous l’empire d’un état alcoolique caractérisé par une concentration d’alcool dans le sang ou dans l’air expiré égale ou supérieure aux taux fixés par les dispositions législatives ou réglementaires du code de la route, ou a refusé de se soumettre aux vérifications prévues par ce code et destinées à établir l’existence d’un état alcoolique ;
 
@@ -4825,7 +4620,6 @@ Art. 222-19. — Cf. supra art. 2 du projet de loi.
 « Les peines sont portées à sept ans d’emprisonnement et à 100 000 € d’amende lorsque l’atteinte involontaire à l’intégrité de la personne a été commise avec deux ou plus des circonstances
 
 <!-- p. 207 -->
-<!-- entete-page: - 207 - -->
 
 <!-- tableau id=p207-t101 pages=207-208 -->
 |  | aux 1° et suivants du présent | mentionnées aux 1° et |  |
@@ -4881,10 +4675,8 @@ Art. 222-19. — Cf. supra art. 2 du projet de loi.
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: - 208 - -->
 
 <!-- p. 209 -->
-<!-- entete-page: - 209 - -->
 
 <!-- tableau id=p209-t101 pages=209 -->
 |  | « 1° L’interdiction, | « 1° L’interdiction, |
@@ -4916,7 +4708,6 @@ Art. 222-19. — Cf. supra art. 2 du projet de loi.
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: - 210 - -->
 
 <!-- tableau id=p210-t101 pages=210 -->
 |  | en est le produit ; |  |  |
@@ -4943,7 +4734,6 @@ Art. 222-19. — Cf. supra art. 2 du projet de loi.
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: - 211 - -->
 
 <!-- tableau id=p211-t113 pages=211 -->
 | Code de la route | Article 21 |  | Article 21 | Article 21 |
@@ -4966,7 +4756,6 @@ Art. 222-19. — Cf. supra art. 2 du projet de loi.
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: - 212 - -->
 
 conducteur n’en est pas titulaire. Il peut également prononcer à titre provisoire soit un avertissement, soit la suspension du permis de conduire à l’encontre de l’accompagnateur d’un élève conducteur lorsqu’il y a infraction aux dispositions des articles L. 234-1, L. 234-8 ou L. 234-10.
 
@@ -4977,7 +4766,6 @@ Art. L. 224-8. —  La durée de la suspension ou de l’interdiction prévue à
 Toutefois, en cas d’urgence, sous réserve de l’application de l’article L. 224-1, la suspension peut être prononcée pour une durée n’excédant pas deux mois par arrêté du représentant de l’Etat dans le département pris sur avis d’un délégué permanent de la commission.
 
 <!-- p. 213 -->
-<!-- entete-page: - 213 - -->
 
 Art. L. 225-2 —  I. — Sans préjudice de l’application des lois d’amnistie, les informations relatives aux condamnations judiciaires, aux compositions pénales, aux amendes forfaitaires et aux mesures administratives affectant le permis de conduire doivent être effacées lorsque s’est écoulé un délai de six ans sans que soit à nouveau intervenue une décision judiciaire, une mesure administrative mentionnée au 2º du I de l’article L. 225-1 ou une mesure établissant la réalité d’une infraction dans les conditions prévues à l’article L. 223-1.
 
@@ -5004,7 +4792,6 @@ III. — Au cas où une mesure administrative est annulée, l’effacement des i
 2° Le IV est ainsi rédigé :
 
 <!-- p. 214 -->
-<!-- entete-page: - 214 - -->
 
 <!-- tableau id=p214-t101 pages=214 -->
 | IV. — Le délai prévu | « IV. — En cas | « IV. — En cas |  |
@@ -5027,7 +4814,6 @@ III. — Au cas où une mesure administrative est annulée, l’effacement des i
 2º Les délits prévus par le code de la route ainsi que, lorsqu'ils sont commis à l'occasion de la conduite d'un véhicule, par les articles 222-19, 222-20, 223-1 et 434-10 d d é l du code pénal ;
 
 <!-- p. 215 -->
-<!-- entete-page: - 215 - -->
 
 3º Les délits en matière de coordination des transports ;
 
@@ -5056,7 +4842,6 @@ I. —  Après le deuxième alinéa de l’article L. 224-1 du code de la route,
 (Sans modification).
 
 <!-- p. 216 -->
-<!-- entete-page: - 216 - -->
 
 Il en est de même en cas de conduite en état d’ivresse manifeste ou d’accompagnement en état d’ivresse manifeste d’un élève conducteur ou lorsque le conducteur ou l’accompagnateur refuse de se soumettre aux épreuves et mesures prévues à l’alinéa précédent. Le procès-verbal fait état des raisons pour lesquelles il n’a pu être procédé aux épreuves de dépistage prévues au premier alinéa ; en cas d’état d’ivresse manifeste du conducteur ou de l’accompagnateur, les épreuves doivent être effectuées dans les plus brefs délais.
 
@@ -5071,14 +4856,12 @@ II. —  Il est inséré, après le deuxième alinéa de l’article L. 224-2 du
 Art. L. 224-2. — Lorsque l’état alcoolique est établi au moyen d’un appareil homologué, comme il est dit au premier alinéa de l’article L. 224-1, ou lorsque les vérifications mentionnées aux articles L. 234-4 et L. 234-5 apportent la preuve de cet état, le représentant de l’État dans le département peut, dans les soixante-douze heures de la rétention du permis, prononcer la suspension du permis de conduire pour une durée qui ne peut excéder six mois. Il en est de même si le conducteur ou l’accompagnateur de l’élève conducteur a refusé de se soumettre aux épreuves et vérifications destinées à établir la preuve de l’état alcoolique. Sans préjudice des recours gracieux et contentieux, si l’intéressé estime que la mesure de suspension est excessive, il est entendu à sa demande par la commission spéciale prévue par le premier alinéa de l’article L. 224-8, qui peut proposer au représentant de l’État dans le département de modifier sa décision initiale.
 
 <!-- p. 217 -->
-<!-- entete-page: - 217 - -->
 
 A défaut de décision de suspension dans le délai de soixante-douze heures prévu par l’alinéa précédent, le permis de conduire est remis à la disposition de l’intéressé, sans préjudice de l’application ultérieure des articles L. 224-7 à L. 224-9.
 
 « Lorsqu’il est fait application des dispositions de l’article L. 235-2, les dispositions du présent article sont applicables au conducteur si les analyses et examens médicaux, cliniques et biologiques établissent qu’il conduisait après avoir fait usage de substances ou plantes classées comme stupéfiants. Il en est de même si le conducteur ou l’accompagnateur de l’élève conducteur a refusé de se
 
 <!-- p. 218 -->
-<!-- entete-page: - 218 - -->
 
 <!-- tableau id=p218-t101 pages=218 -->
 |  |  | soumettre aux épreuves de |  |
@@ -5101,7 +4884,6 @@ A défaut de décision de suspension dans le délai de soixante-douze heures pr�
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: - 219 - -->
 
 « Art. L. 130-4. — Sans préjudice de la compétence générale des officiers et des agents de police judiciaire, ont compétence pour constater par procès-verbal les contraventions  prévues par la partie Réglementaire du présent code ou par d'autres dispositions réglementaires, dans la mesure où elles se rattachent à la sécurité et à la circulation routières :
 
@@ -5122,7 +4904,6 @@ A défaut de décision de suspension dans le délai de soixante-douze heures pr�
 « 8° Les agents des concessionnaires d'une autoroute ou d'un ouvrage routier ouvert à la circulation publique et soumis à péage, agréés par le préfet ;
 
 <!-- p. 220 -->
-<!-- entete-page: - 220 - -->
 
 « 9° Les agents verbalisateurs mentionnés à l'article L. 116-2 du code de la voirie routière  ;
 
@@ -5141,7 +4922,6 @@ II. —  Il est inséré après l'article L. 130-6 du même code un article L. 1
 « Ce serment, dont la formule est fixée par décret en Conseil d'Etat, est renouvelé en cas de changement de lieu d'affectation de l'intéressé. »
 
 <!-- p. 221 -->
-<!-- entete-page: - 221 - -->
 
 <!-- tableau id=p221-t101 pages=221 -->
 |  |  |  | III. — Au | I de |
@@ -5166,7 +4946,6 @@ II. —  Il est inséré après l'article L. 130-6 du même code un article L. 1
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: - 222 - -->
 
 <!-- tableau id=p222-t101 pages=222 -->
 | Loi n° 2000-516 du 15 juin | article. | article. |  |
@@ -5193,7 +4972,6 @@ II. —  Il est inséré après l'article L. 130-6 du même code un article L. 1
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: - 223 - -->
 
 <!-- tableau id=p223-t113 pages=223 -->
 |  | CHAPITRE VI | CHAPITRE VI | CHAPITRE VI |
@@ -5219,7 +4997,6 @@ II. —  Il est inséré après l'article L. 130-6 du même code un article L. 1
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: - 224 - -->
 
 <!-- tableau id=p224-t101 pages=224 -->
 |  | la présente loi ; | de l’article 17 et les articles |
@@ -5234,7 +5011,6 @@ Les officiers ou agents de police judiciaire peuvent également faire procéder 
 Si ces épreuves de dépistage se révèlent positives ou lorsque le conducteur refuse ou est dans l’impossibilité de les subir, les officiers ou agents de police judiciaire font procéder à des vérifications consistant en des analyses ou examens médicaux, cliniques et biologiques, en vue d’établir si la personne conduisait sous l’influence de substances ou plantes classées comme stupéfiants.
 
 <!-- p. 225 -->
-<!-- entete-page: - 225 - -->
 
 Un décret en Conseil d’État détermine les conditions d’application du présent article.
 
@@ -5249,7 +5025,6 @@ Le fait de détruire, détourner ou tenter de détruire ou de détourner un véh
 II. — Toute condamnation pour les délits prévus aux articles L. 235-1 et L. 235-3 commis en état de récidive au sens de l’article
 
 <!-- p. 226 -->
-<!-- entete-page: - 226 - -->
 
 132-10 du code pénal donne lieu de plein droit à l’annulation du permis de conduire avec interdiction de solliciter la délivrance d’un nouveau permis pendant trois ans au plus.
 
@@ -5278,7 +5053,6 @@ III. —  Il est inséré après l'article L. 142-3 du code de la route deux art
 « Art. L. 142-4. — Pour l'application dans la collectivité territoriale de
 
 <!-- p. 227 -->
-<!-- entete-page: - 227 - -->
 
 Mayotte du 9° de l'article L. 130-4, les agents verbalisateurs compétents sont :
 
@@ -5301,7 +5075,6 @@ Mayotte du 9° de l'article L. 130-4, les agents verbalisateurs compétents sont
 IV. —  Les dispositions du présent article sont applicables à Mayotte.
 
 <!-- p. 228 -->
-<!-- entete-page: - 228 - -->
 
 Code de procédure pénale
 
@@ -5336,7 +5109,6 @@ II. —   En Nouvelle-Calédonie et dans le territoire des îles Wallis -et-Futu
 1º Les délits prévus par les art icles 66 et 69 du décret-loi du 30 octobre 1935 unifiant le droit en matière de chèques et relatif aux cartes de paiement ;
 
 <!-- p. 229 -->
-<!-- entete-page: - 229 - -->
 
 2º Les délits prévus par les dispositions applicables localement en matière de circulation routière ainsi que, lorsqu’ils sont commis à l’occasion de la conduite d’un véhicule, par les articles 222-19, 222-20, 223-1 et 434-10 du code pénal ;
 
@@ -5345,7 +5117,6 @@ II. —   En Nouvelle-Calédonie et dans le territoire des îles Wallis -et-Futu
 . .  . .  . .  . .  . .  . .  . .  . .  . .  . .
 
 <!-- p. 230 -->
-<!-- entete-page: - 230 - -->
 
 <!-- tableau id=p230-t113 pages=230 -->
 |  |  | Article 25 ter | Article 25 ter |
@@ -5365,7 +5136,6 @@ II. —   En Nouvelle-Calédonie et dans le territoire des îles Wallis -et-Futu
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: - 231 - -->
 
 <!-- tableau id=p231-t101 pages=231 -->
 |  |  |
@@ -5390,7 +5160,6 @@ II. —   En Nouvelle-Calédonie et dans le territoire des îles Wallis -et-Futu
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: - 232 - -->
 
 II. — Les projets d’ordonnances comportant des dispositions relatives à la Polynésie française sont en outre soumis à l’assemblée de ce territoire.
 
@@ -5401,7 +5170,6 @@ III. — Les ordonnances seront prises, au plus tard, le dernier jour du douziè
 III. —  Les ordonnances seront prises, au plus tard, le dernier jour du douzième mois suivant la promulgation de la présente loi. Le projet de loi portant ratification de ces ordonnances sera déposé devant le Parlement au plus tard le dernier jour du dix-huitième mois suivant leur publication.
 
 <!-- p. 233 -->
-<!-- entete-page: - 233 - -->
 
 # ANNEXE N°1 AU TABLEAU COMPARATIF
 
@@ -5440,7 +5208,6 @@ Art. L. 233-1. —  I. —  Le fait pour tout conducteur d’omettre d’obtemp�
 II. —  Toute personne coupable de ce délit encourt également les peines complémentaires suivantes :
 
 <!-- p. 234 -->
-<!-- entete-page: - 234 - -->
 
 1º La suspension, pour une durée de trois ans au plus, du permis de conduire, cette suspension pouvant être limitée à la conduite en dehors de l’activité professionnelle ;
 
@@ -5477,7 +5244,6 @@ Art. L. 317-3. —  I. —  Le fait de faire circuler, sur les voies ouvertes à
 II. —  Toute personne coupable de cette infraction encourt également les peines complémentaires suivantes :
 
 <!-- p. 235 -->
-<!-- entete-page: - 235 - -->
 
 1º La suspension, pour une durée de trois ans au plus, du permis de conduire, cette suspension pouvant être limitée à la conduite en dehors de l’activité professionnelle ;
 
@@ -5516,7 +5282,6 @@ Art. L. 225-1. —   I. —  Il est procédé, dans les services de l’État et
 3º De toutes mesures de retrait du droit de faire usage du permis de conduire qui seraient communiquées par les autorités compétentes des territoires et collectivités territoriales d’outre-mer ;
 
 <!-- p. 236 -->
-<!-- entete-page: - 236 - -->
 
 4º De toutes mesures de retrait du droit de faire usage du permis de conduire prises par une autorité étrangère et communiquées aux autorités françaises conformément aux accords internationaux en vigueur ;
 
@@ -5557,7 +5322,6 @@ Art. L. 225-5. —  Les informations relatives à l’existence, la catégorie e
 Art. L. 225-6. —  Aucune information nominative relative au permis de conduire ne peut être divulguée en dehors des cas expressément prévus aux articles L. 225-3 à L. 225-5.
 
 <!-- p. 237 -->
-<!-- entete-page: - 237 - -->
 
 Art. L. 225-7. —  Le fait de prendre le nom d’une personne dans des circonstances qui ont déterminé ou auraient pu déterminer, en application de l’article L. 225-1, l’enregistrement au nom de cette personne d’une condamnation judiciaire ou d’une décision administrative est puni des peines prévues par l’article 434-23 du code pénal.
 
@@ -5590,7 +5354,6 @@ IV. —  Conformément aux règles internationales, l’enquête technique est d
 Les autorités françaises peuvent déléguer à un État membre de la Communauté européenne la réalisation de tout ou partie de l’enquête technique. Elles peuvent également déléguer à un État non membre de la Communauté européenne la réalisation d’une enquête portant sur un incident survenu à un aéronef immatriculé dans cet État ou des investigations liées à des événements survenus sur le territoire de cet État. Les autorités françaises peuvent accepter la délégation par un État étranger de la réalisation de tout ou partie d’une enquête technique.
 
 <!-- p. 238 -->
-<!-- entete-page: - 238 - -->
 
 Art. L. 711-2. —  L’enquête technique est effectuée par un organisme permanent spécialisé, assisté, le cas échéant, pour un accident déterminé, par une commission d’enquête instituée par le ministre chargé de l’aviation civile.
 
@@ -5615,7 +5378,6 @@ II. —  Lorsqu’il n’y a pas ouverture d’une enquête ou d’une informati
 Art. L. 721-3. —  En cas d’accident ou d’incident ayant entraîné l’ouverture d’une enquête ou d’une information judiciaire, les enquêteurs techniques peuvent procéder, avec l’accord selon le cas du procureur de la République ou du juge d’instruction, au prélèvement, aux fins d’examen ou d’analyse, de débris, fluides, pièces, organes, ensembles ou mécanismes qu’ils estiment propres à contribuer à la détermination des circonstances et des causes de l’accident ou de l’incident.
 
 <!-- p. 239 -->
-<!-- entete-page: - 239 - -->
 
 A défaut d’accord, ils sont informés des opérations d’expertise diligentées par l’autorité judiciaire compétente. Ils ont le droit d’y assister et d’exploiter les constatations faites dans le cadre de ces opérations pour les besoins de l’enquête technique.
 
@@ -5638,7 +5400,6 @@ Art. L. 722-1. —  Il est interdit à toute personne de modifier l’état des 
 En cas d’accident ou d’incident, l’équipage concerné, le propriétaire ou l’exploitant de l’aéronef ainsi que les personnes ou entreprises en relation avec l’accident ou l’incident et leurs préposés prennent toutes les dispositions de nature à préserver les documents, matériels et enregistrements pouvant être utiles à l’enquête, et notamment à éviter l’effacement après le vol de l’enregistrement des conversations et alarmes sonores.
 
 <!-- p. 240 -->
-<!-- entete-page: - 240 - -->
 
 Art. L. 722-2. —  Toute personne impliquée, de par sa fonction, dans un incident qu’elle a spontanément et sans délai signalé à l’organisme permanent et, le cas échéant, à son employeur ne peut faire l’objet d’aucune sanction disciplinaire ou administrative, sauf en cas de manquement délibéré ou répété aux règles de sécurité.
 
@@ -5667,7 +5428,6 @@ Art. L. 741-2. —  Est puni d’un an d’emprisonnement et de 15 000 euros d�
 1º Soit en s’opposant à l’exercice des fonctions dont sont chargés les enquêteurs techniques ;
 
 <!-- p. 241 -->
-<!-- entete-page: - 241 - -->
 
 2º Soit en refusant de leur communiquer les enregistrements, les matériels, les renseignements et les documents utiles, en les dissimulant, en les altérant ou en les fa isant disparaître.
 
@@ -5706,7 +5466,6 @@ Art. 222-10. —  [rédaction issue de la loi pour la sécurité intérieure non
 6º Par le conjoint ou le concubin de la victime ;
 
 <!-- p. 242 -->
-<!-- entete-page: - 242 - -->
 
 7º Par une personne dépositaire de l’autorité publique ou chargée d’une mission de service public dans l’exercice ou à l’occasion de l’exercice de ses fonctions ou de sa mission ;
 
@@ -5743,7 +5502,6 @@ Art. 222-12. —  [rédaction issue de la loi pour la sécurité intérieure non
 7º Par une personne dépositaire de l’autorité publique ou chargée d’une mission de service public dans l’exercice ou à l’occasion de l’exercice de ses fonctions ou de sa mission ;
 
 <!-- p. 243 -->
-<!-- entete-page: - 243 - -->
 
 8º Par plusieurs personnes agissant en qualité d’auteur ou de complice ;
 
@@ -5778,7 +5536,6 @@ Art. 222-13. —  [rédaction issue de la loi pour la sécurité intérieure non
 6º Par le conjoint ou le concubin de la victime ;
 
 <!-- p. 244 -->
-<!-- entete-page: - 244 - -->
 
 7º Par une personne dépositaire de l’autorité publique ou chargée d’une mission de service public dans l’exercice ou à l’occasion de l’exercice de ses fonctions ou de sa mission ;
 
@@ -5803,7 +5560,6 @@ Lorsqu’il est adressé à une personne chargée d’une mission de service pub
 Lorsqu’il est commis en réunion, l’outrage prévu au premier alinéa est puni de six mois d’emprisonnement et de 7 500 euros d’amende, et l’outrage prévu au deuxième alinéa est puni d’un an d’emprisonnement et de 15 000 euros d’amende.
 
 <!-- p. 245 -->
-<!-- entete-page: - 245 - -->
 
 ANNEXE n°2 AU TABLEAU COMPARATIF
 
@@ -5838,12 +5594,10 @@ Loi n° 2003-239 du 18 mars 2003 pour la sécurité intérieure
 .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . .  .  .  .  .  .  .  .  .
 
 <!-- p. 246 -->
-<!-- entete-page: - 246 - -->
 
 # ANNEXES
 
 <!-- p. 248 -->
-<!-- entete-page: - 248 - -->
 
 # ANNEXE 1
 
@@ -5894,7 +5648,6 @@ Conseil national des barreaux
 « Signature SA »
 
 <!-- p. 249 -->
-<!-- entete-page: - 249 - -->
 
 - M. Jean-Yves LE COZ, directeur - Mme Louise D’HARCOURT - M. Hervé PICHON
 
@@ -5941,7 +5694,6 @@ Association des sociétés françaises d’autoroutes
 CFDT (inspecteurs du permis de conduire)
 
 <!-- p. 250 -->
-<!-- entete-page: - 250 - -->
 
 # ANNEXE 2
 
@@ -5970,7 +5722,6 @@ Par rapport au droit actuel, deviennent ainsi des circonstances aggravantes :
 * 3ème aggravation s'il existe deux ou plus des circonstances aggravantes ci-dessus.
 
 <!-- p. 251 -->
-<!-- entete-page: - 251 - -->
 
 Il convient de noter que les dispositions du code de la roue réprimant l'usage des stupéfiants au volant résultent d'une loi définitivement adoptée le 23 janvier 2003 par le Parlement, mais non encore promulguée.
 
@@ -5994,7 +5745,6 @@ Les trois tableaux ci-après comparent les peines encourues en vertu du droit ac
 ## (*) Loi définitivement adoptée le 23 janvier 2003 par le Parlement, mais non encore promulguée
 
 <!-- p. 252 -->
-<!-- entete-page: - 252 - -->
 
 <!-- tableau id=p252-t143 pages=252 -->
 |  |  | PEINES D'EMPRISONNEMENT ENCOURUES EN CAS DE BLESSURES INVOLONTAIRES (ITT + DE 3 MOIS) | PEINES D'EMPRISONNEMENT ENCOURUES EN CAS DE BLESSURES INVOLONTAIRES (ITT + DE 3 MOIS) |
@@ -6014,7 +5764,6 @@ Les trois tableaux ci-après comparent les peines encourues en vertu du droit ac
 ## (*) Loi définitivement adoptée le 23 janvier 2003 par le Parlement, mais non encore promulguée
 
 <!-- p. 253 -->
-<!-- entete-page: - 253 - -->
 
 <!-- tableau id=p253-t128 pages=253 -->
 |  |  | PEINES D'EMPRISONNEMENT (ou d'amende) ENCOURUES EN CAS DE BLESSURES INVOLONTAIRES (ITT - DE 3 MOIS) | PEINES D'EMPRISONNEMENT (ou d'amende) ENCOURUES EN CAS DE BLESSURES INVOLONTAIRES (ITT - DE 3 MOIS) |
@@ -6034,7 +5783,6 @@ Les trois tableaux ci-après comparent les peines encourues en vertu du droit ac
 ## (*) Loi définitivement adoptée le 23 janvier 2003 par le Parlement, mais non encore promulguée
 
 <!-- p. 254 -->
-<!-- entete-page: - 254 - -->
 
 ## CONDAMNATIONS PRONONCÉES POUR BLESSURES ET HOMICIDES INVOLONTAIRES COMMIS À L'OCCASION DE LA CONDUITE D'UN VÉHICULE
 
@@ -6065,7 +5813,6 @@ Les trois tableaux ci-après comparent les peines encourues en vertu du droit ac
 ## Nota : les rubriques "alcool" regroupent les hypothèses d'ivresse manifeste, d'état alcoolique et de refus de vérification
 
 <!-- p. 255 -->
-<!-- entete-page: - 255 - -->
 
 Il peut être remarqué que l'augmentation des peines encourues - même si dans certains cas la peine de dix ans d'emprisonnement est déjà prévue - renforce en réalité l'adéquation du droit positif - qui ne prévoit par nature que des maximums - avec les pratiques judiciaires.
 
@@ -6080,7 +5827,6 @@ Enfin, il convient de signaler que par coordination, les articles du code pénal
 L'augmentation des peines encourues et la meilleure lisibilité du droit applicable est certainement de nature à inciter les conducteurs à une plus grande prudence sur les routes. D'une manière générale, à chaque renforcement significatif de l'arsenal législatif destiné à lutter contre l'insécurité routière - institution du permis à points, création du délit de grand excès de vitesse - on a pu remarquer une diminution des accidents de la circulation.
 
 <!-- p. 256 -->
-<!-- entete-page: - 256 - -->
 
 ## B. Impact économique et budgétaire
 
@@ -6099,7 +5845,6 @@ en matière de sécurité routière Section 1. Dispositions améliorant la répr
 Les dispositions de cette section poursuivent les objectifs suivants : amélioration de la répression des contraventions de la 5ème classe au code de la route devenant des délits en récidive : le délai de récidive passe d'un an à trois ans ; amélioration de la répression des délits de violences routière et du code de la route, qui sont assimilés au regard de la récidive : ainsi l'auteur d'un accident mortel avec stupéfiants et alcool déjà condamné pour conduite sous l'empire de l'alcool ou des stupéfiants sera passible de deux fois dix ans d'emprisonnement, soit vingt ans.
 
 <!-- p. 257 -->
-<!-- entete-page: - 257 - -->
 
 II. Impact social, économique et budgétaire A. Impact social B. Impact économique et budgétaire Section 2. Dispositions renforçant l'efficacité et la cohérence des peines complémentaires I. Impact juridique et administratif
 
@@ -6118,7 +5863,6 @@ En 2001, le nombre des peines complémentaires de suspension du permis de condui
 - délit, en cas de circonstances aggravantes (violation délibérée d’une obligation de sécurité, conduite sous l’empire d’un état alcoolique) : 1957 (3262*) ;
 
 <!-- p. 258 -->
-<!-- entete-page: - 258 - -->
 
 4°) Article 223-18 du code pénal (définissant les peines complémentaires pour des faits de risques causés à autrui : 448 (1215*) ;
 
@@ -6145,7 +5889,6 @@ Les dispositions de cette section :
 2) Tirent les conséquences procédurales de cette disposition en subordonnant la recevabilité des réclamations faites à la suite de l'envoi d'un timbre-amende, au paiement préalable d'une consignation dans les cas où les dispositions de l'article L. 121-3 sont applicables.
 
 <!-- p. 259 -->
-<!-- entete-page: - 259 - -->
 
 3) Clarifient les conditions d'utilisation des appareils de contrôle automatisé des contraventions au code de la route, en précisant que les OPJ et APJ ne doivent dresser un PV du résultat de ces contrôles qu'en cas de réclamation, l'avis de contravention pouvant être adressé au contrevenant sans PV préalable.
 
@@ -6160,7 +5903,6 @@ Les dispositions réglementaires complétant les dispositions ci-dessus et prise
 - Préciser qu'en cas de classement sans suite, l'OMP doit en aviser par écrit la personne - du moins si celle-ci a consigné, pour lui permettre, au vu de cet avis, de demander la restitution des sommes au Trésor. II. Impact social, économique et budgétaire A. Impact social B. Impact économique et budgétaire (2) TABLEAU I
 
 <!-- p. 260 -->
-<!-- entete-page: - 260 - -->
 
 ## RECOUVREMENT DES AMENDES ET
 
@@ -6193,7 +5935,6 @@ Les dispositions réglementaires complétant les dispositions ci-dessus et prise
 [^1]: 1 La loi n°95-884 du 3 août 1995 portant amnistie a eu pour conséquence d’annuler un montant de 16 132,26 millions de francs ; ces annulations portent sur les restes à recouvrer au 1er janvier 1995 (13 502.54 millions de francs) mais aussi sur la prise en charge de l’année 1995 (8 161,72 millions de francs).
 
 <!-- p. 261 -->
-<!-- entete-page: - 261 - -->
 
 (b) TABLEAU II
 
@@ -6227,7 +5968,6 @@ transactions).
 Il s’agit : a) d’instaurer un permis probatoire en rendant progressive l’acquisition des points du permis de conduire (capital initial : moitié des points, porté à la totalité des points au bout de trois ans sans infraction) ;
 
 <!-- p. 262 -->
-<!-- entete-page: - 262 - -->
 
 b) d’augmenter le nombre de points pouvant être retirés en matière contraventionnelle  (la moitié au lieu du tiers) et, par voie de conséquence, de porter la règle, en cas de cumul d’infractions, aux deux tiers du nombre total de points.
 
@@ -6248,7 +5988,6 @@ Par cohérence il est également proposé de porter, en cas de cumul de contrave
 L’attribution d’un nombre plus réduit de points aux nouveaux conducteurs induira une augmentation des invalidations de permis de conduire, de nature à diminuer le comportement infractionniste de cette catégorie de conducteurs. Cette évolution sera accentuée par la multiplication des contrôles dans le cadre de l’automatisation.
 
 <!-- p. 263 -->
-<!-- entete-page: - 263 - -->
 
 Les invalidations plus nombreuses auront pour conséquence de priver de permis de conduire pour six mois minimum, une population souvent jeune dont la capacité à conduire est souvent indispensable pour accéder au monde du travail.
 
@@ -6269,7 +6008,6 @@ b) la confirmation d’un cas de retrait de points (émission du titre exécutoi
 c) la redéfinition du contenu de l’information préalable du conducteur ; d) la création d’ un délit de conduite malgré une invalidation du permis pour solde nul de points.
 
 <!-- p. 264 -->
-<!-- entete-page: - 264 - -->
 
 ## I) Impact juridique et administratif
 
@@ -6292,7 +6030,6 @@ d) il s’agit de corriger une incohérence des textes actuels : la conduite mal
 En conclusion, l’adoption de ces mesures devra donner lieu à modification des dispositions réglementaires correspondantes.
 
 <!-- p. 265 -->
-<!-- entete-page: - 265 - -->
 
 ## II) Impact social, économique et budgétaire II-1 Impact social II-2 Impact économique et budgétaire
 
@@ -6317,7 +6054,6 @@ Il s’agit d’aggraver les sanctions pour la commercialisation des « détecte
 Actuellement, la commercialisation de tels dispositifs ne relève que du domaine contraventionnel et ne revêt pas un caractère suffisamment dissuasif.
 
 <!-- p. 266 -->
-<!-- entete-page: - 266 - -->
 
 ## I - 2. Justification de la mesure
 
@@ -6344,7 +6080,6 @@ II - 2. Impact économique, financier et budgétaire.
 La mise en œuvre de la mesure ne nécessite pas de moyens matériels et financiers supplémentaires.
 
 <!-- p. 267 -->
-<!-- entete-page: - 267 - -->
 
 ## Chapitre IV
 
@@ -6367,7 +6102,6 @@ Il est donc proposé de compléter l’article L. 113-3 du code de la voirie rou
 Il convient, dans ce contexte, de renforcer l’ensemble des moyens dont peuvent disposer les maîtres d’ouvrage des voiries nationales, départementales et communales pour engager localement des actions de traitement de ces obstacles latéraux, que ce soit par suppression, par déplacement, par éloignement, par protection ou par fragilisation (poteaux d’éclairage ou de signalisation) y compris lorsque ce déplacement n’est pas la conséquence de travaux entrepris dans l’intérêt du domaine public occupé et que ces travaux ne constituent pas une opération d’aménagement.
 
 <!-- p. 268 -->
-<!-- entete-page: - 268 - -->
 
 ## I -2 Impact administratif
 
@@ -6390,7 +6124,6 @@ Parmi les obstacles latéraux, la cible prioritaire est constituée des obstacle
 Les gains attendus à terme devraient atteindre au moins 700 morts (Rapport Guyot) tous réseaux confondus sur les voies en milieu interurbain, mais seule l’évaluation permettra d’en chiffrer plus précisément les gains en terme d’accidentologie sur les obstacles latéraux.
 
 <!-- p. 269 -->
-<!-- entete-page: - 269 - -->
 
 ## II-2 Impact économique et budgétaire
 
@@ -6419,7 +6152,6 @@ Par ailleurs, le rôle de l’expert est accru dans le cadre de ses expertises �
 La profession d’expert en automobile est gérée par une commission nationale tripartite qui est composé à part égale de représentants de l’Etat, de représentants des professions concernées par l’expertise et de l’assurance et des consommateurs, et qui a pour objet de constituer et de mettre à jour la liste nationale des experts en automobile et d’exercer des pouvoirs disciplinaires.
 
 <!-- p. 270 -->
-<!-- entete-page: - 270 - -->
 
 Rapporté à sa fonction disciplinaire dont l’exercice exige compétence, rigueur et continuité, l’effectif de la commission est lourd et la profession d’expert n’y est pas suffisamment représentée.
 
@@ -6440,7 +6172,6 @@ Il s’agit d’édicter une interdiction pour le candidat à un examen du permi
 Face aux agressions verbales, physiques ou matérielles à l'encontre des délégués à la formation du conducteur et des inspecteurs du permis de conduire et de la sécurité routière (une centaine ont fait l'objet, en 2001, d'un dépôt de plainte), un certain nombre de mesures pour améliorer la sécurité de ces agents lors du passage des examens a été mis en place depuis 3 ans : observatoire des agressions, formation à la gestion des situations conflictuelles, sécurisation des points de départ de l'épreuve de conduite, expérimentation de l'annonce différée du résultat dans certains départements les plus sensibles.
 
 <!-- p. 271 -->
-<!-- entete-page: - 271 - -->
 
 ## I) Impact juridique et administratif
 
@@ -6461,7 +6192,6 @@ L’importance que revêt aujourd’hui une bonne connaissance de l’accidentol
 Il s’agit d’une mesure totalement nouvelle. Sa mise en œuvre nécessitera l’intervention d’un décret en conseil d’Etat.
 
 <!-- p. 272 -->
-<!-- entete-page: - 272 - -->
 
 ## II) Impact social, économique et budgétaire
 
@@ -6482,7 +6212,6 @@ La recodification du code de la route au 1er juin 2001 a conduit à modifier la 
 L’analyse juridique conduite lors de la recodification du Code de la route a conclu que la rédaction retenue pour l’article R. 411-18 était la seule compatible avec l’article L. 325-1 du code de la route, cet article législatif ne citant pas la réglementation des transports des marchandises dangereuses par route parmi les motifs d’immobilisation.
 
 <!-- p. 273 -->
-<!-- entete-page: - 273 - -->
 
 Sur le fond, l’immobilisation d’un véhicule TMD en infraction est une disposition nécessaire pour pouvoir exiger d’un transporteur qu’il interrompe un transport de marchandises dangereuses effectué dans des conditions contraires à la sécurité et qu’il procède, dans un lieu adéquat, aux remises en conformité requises avant de poursuivre son trajet.
 
@@ -6501,7 +6230,6 @@ La loi n° 82-1153 du 30 décembre 1982 modifiée d'orientation des transports i
 Le I de l'article 8 de la LOTI prévoit que les entreprises de transport public de marchandises peuvent être inscrites à un registre. Le II fixe le cadre général des contrats de transport intérieur et prévoit un système de contrats types. Le non respect des conditions fixées au I de l’article 8 est réprimé par l’article 25 de la loi n° 52-401 du 14 avril 1952 modifiée.
 
 <!-- p. 274 -->
-<!-- entete-page: - 274 - -->
 
 L’article 17 de la LOTI prévoit la composition des comités régionaux des transports (CRT) et des commissions des sanctions administratives (CSA) qui leur sont associées.
 
@@ -6520,7 +6248,6 @@ La modification de l'article 37 a pour objet de lever toute ambiguïté concerna
 Ajouter à l’article 8 les mots "déménager" et "déménagement" permettra de réintégrer les entreprises de déménagement dans la réglementation des transports routiers de marchandises et d’élaborer un contrat type spécifique. La modification de la loi de 1952 permettra de réprimer pénalement les déménageurs ayant commis des infractions aux réglementations les concernant.
 
 <!-- p. 275 -->
-<!-- entete-page: - 275 - -->
 
 Avec la modification de l’article 17, la CSA devient une instance à part entière, placée sous l'égide du préfet de région.
 
@@ -6539,7 +6266,6 @@ La nouvelle rédaction de l’article 37 permettra aux entreprises de connaître
 En confirmant que les déménageurs continuent à faire partie d'une profession réglementée, la modification de l'article 8 permettra à l'Etat de poursuivre la politique d'assainissement de ce secteur, qui se traduit notamment par la lutte contre le travail dissimulé et la répression des entreprises qui le pratiquent. Cette mesure aura donc directement un impact sur le marché du travail et de l'emploi.
 
 <!-- p. 276 -->
-<!-- entete-page: - 276 - -->
 
 ## II-2 Impact économique et budgétaire
 
@@ -6560,7 +6286,6 @@ Cette augmentation n’apparaît cependant pas suffisante pour combler le défic
 Le non-respect prévisible des dispositions du nouvel article 716 du code de procédure pénale à compter du 16 juin 2003 est de nature à engager la responsabilité de l’Etat et impose d’envisager d’ores et déjà une révision du texte.
 
 <!-- p. 277 -->
-<!-- entete-page: - 277 - -->
 
 # ANNEXE 3
 
@@ -6569,7 +6294,6 @@ Le non-respect prévisible des dispositions du nouvel article 716 du code de pro
 # _____
 
 <!-- p. 278 -->
-<!-- entete-page: - 278 - -->
 
 SERVICE DES ÉTUDES JURIDIQUES
 
@@ -6590,7 +6314,6 @@ Ce document constitue un instrument de travail élaboré à l'intention des Sén
 ## n° LC 119 Février 2003
 
 <!-- p. 279 -->
-<!-- entete-page: - 279 - -->
 
 ## LES HOMICIDES COMMIS PAR LES AUTOMOBILISTES
 
@@ -6613,7 +6336,6 @@ Le nouveau délit serait assorti d’une peine de prison d’une durée maximale
 Le projet de loi prévoit également d’ajouter aux peines complémentaires existantes l’obligation de suivre un stage de formation à la sécurité routière, l’interdiction de conduire certaines catégories de véhicules et la suppression de la possibilité d’aménager la peine de suspension du permis de conduire pour tenir compte des obligations professionnelles.
 
 <!-- p. 280 -->
-<!-- entete-page: - 280 - -->
 
 La réforme envisagée en France conduit à s’interroger sur les dispositions en vigueur dans plusieurs pays européens, l’Allemagne, l’Angleterre et le Pays de Galles, la Belgique, le Danemark, l’Espagne, l’Italie et les Pays-Bas, ainsi qu’aux États-Unis.
 
@@ -6636,7 +6358,6 @@ Aux Pays-Bas, le code de la route interdit de se comporter d’une façon qui pu
 Dans les trois cas (Angleterre et Pays de Galles, États-Unis et Pays-Bas), une distinction est établie selon que l’auteur de l’homicide conduisait ou non sous l’emprise de l’alcool ou de produits stupéfiants.
 
 <!-- p. 281 -->
-<!-- entete-page: - 281 - -->
 
 2) Dans les autres pays, l’homicide commis par un automobiliste est le plus souvent considéré comme une forme d’homicide involontaire
 
@@ -6659,7 +6380,6 @@ Dans ces trois pays, en l’absence de disposition spécifique, l’homicide com
 La sanction principale, emprisonnement ou amende, varie beaucoup d’un pays à l’autre et n’est pas liée à la qualification de l’infraction. Du reste, dans les pays qui ont érigé l’homicide commis par un automobiliste en infraction spécifique, les tribunaux recourent parfois aux règles pénales générales sur l’homicide pour sanctionner plus durement les coupables. C’est ainsi qu’aux Pays-Bas des voix s’élèvent pour considérer certains homicides commis par des automobilistes comme des homicides volontaires.
 
 <!-- p. 282 -->
-<!-- entete-page: - 282 - -->
 
 ## ALLEMAGNE
 
@@ -6680,7 +6400,6 @@ Les articles 69 et 69a énoncent que le juge peut également infliger à l’aut
 Par ailleurs, en application de l’annexe 13 du règlement du 18 août 1998 sur le permis de conduire, l’homicide involontaire lié à la conduite d’un véhicule entraîne l’inscription de cinq points de pénalité. Or, lorsque le conducteur totalise dix-huit points, son permis est annulé.
 
 <!-- p. 283 -->
-<!-- entete-page: - 283 - -->
 
 ## ANGLETERRE ET PAYS DE GALLES
 
@@ -6705,7 +6424,6 @@ La rédaction de l’article premier de la loi de 1988 résulte d’une modifica
 - Par ailleurs, l’article 3A de la loi de 1988 prévoit le cas particulier de l’homicide commis par un automobiliste qui a commis une imprudence alors qu’il conduisait sous l’emprise de l’alcool ou de produits stupéfiants.
 
 <!-- p. 284 -->
-<!-- entete-page: - 284 - -->
 
 - Lorsque l’automobiliste auteur de l’homicide conduisait un véhicule volé, l’infraction relève de l’article 12A de la loi de 1968 sur le vol, relatif au vol de véhicules avec circonstances aggravantes.
 
@@ -6734,7 +6452,6 @@ C’est la loi pénale de 1993 qui a modifié la loi de 1988 sur les auteurs d�
 En l’an 2000, 185 conducteurs ont été condamnés pour « homicide dû à une conduite dangereuse ». Pour 158 d’entre eux, soit 85 %, la sanction a été une peine de prison immédiate, la durée moyenne de la peine d’emprisonnement étant d’un peu plus de trois ans.
 
 <!-- p. 285 -->
-<!-- entete-page: - 285 - -->
 
 - Lorsque l’infraction est qualifiée d’homicide par imprudence, la loi pénale générale dispose que la sanction maximale encourue est l’emprisonnement à vie. Toutefois, les auteurs d’homicides par imprudence sont généralement condamnés à quelques années d’emprisonnement (alors que les auteurs d’homic ides volontaires sont automatiquement condamnés à une peine de prison à perpétuité).
 
@@ -6753,7 +6470,6 @@ De plus, la loi de 1988 sur les auteurs d’infractions routières prévoit les 
 En décembre 2000, le gouvernement a lancé une consultation sur la sanction des infractions routières. Il n’envisageait pas d’augmenter la durée maximale de la peine d’emprisonnement prévue en cas d’homicide dû à une conduite dangereuse, mais proposait une période de suspension du permis de conduire d’au moins trois ans. En cas de récidive, la suspension aurait été définitive. En juillet 2002, le gouvernement a publié la synthèse des réponses reçues. Celles-ci font apparaître un large soutien aux propositions précitées et suggèrent même une plus grande sévérité, de sorte que le gouvernement a indiqué qu’il envisageait de porter à quatorze ans la durée maximale de la peine d’emprisonnement encourue par les auteurs d’homicides dus à une conduite dangereuse.
 
 <!-- p. 286 -->
-<!-- entete-page: - 286 - -->
 
 ## BELGIQUE
 
@@ -6772,7 +6488,6 @@ Par ailleurs, la loi sur la circulation routière dispose que le juge pénal peu
 Lorsque l’homicide est « apparemment imputable à la faute grave du conducteur », l’article 55 de la même loi prévoit que le procureur peut ordonner le retrait immédiat du permis de conduire.
 
 <!-- p. 287 -->
-<!-- entete-page: - 287 - -->
 
 ## DANEMARK
 
@@ -6793,7 +6508,6 @@ La notion de circonstances aggravantes n’est pas définie. En règle général
 Par ailleurs, le code de la route prévoit que, lorsqu’un conducteur a, par son imprudence, causé des dommages corporels, le permis de conduire lui est retiré. Le retrait est en principe prononcé pour une durée comprise entre six mois et dix ans, mais il peut être définitif.
 
 <!-- p. 288 -->
-<!-- entete-page: - 288 - -->
 
 ## ESPAGNE
 
@@ -6818,7 +6532,6 @@ Conformément à la classification bipartite des infractions retenue par le code
 L’ancien code pénal, en vigueur jusqu’en mai 1996, traitait déjà le cas particulier de l’homicide commis par un automobiliste. Il était également sanctionné différemment selon la nature de l’imprudence.
 
 <!-- p. 289 -->
-<!-- entete-page: - 289 - -->
 
 ## ITALIE
 
@@ -6843,7 +6556,6 @@ Par ailleurs, en cas d’homicide commis par un automobiliste, le code de la rou
 - une amende, dont le montant varie en fonction de l’infraction routière à l’origine de l’accident.
 
 <!-- p. 290 -->
-<!-- entete-page: - 290 - -->
 
 ## PAYS-BAS
 
@@ -6870,7 +6582,6 @@ C’est en 1997 que la peine maximale pour les infractions à l’article 6 du c
 [^1]: 1 Il existe six catégories d’amende. Le montant maximal des amendes de sixième catégorie est de 450 000 €.
 
 <!-- p. 291 -->
-<!-- entete-page: - 291 - -->
 
 De plus, lorsqu’un conducteur a été condamné sur le fondement de l’article 6 du code de la route, le permis de conduire peut lui être retiré pour une période d’au plus cinq ans.
 
@@ -6881,7 +6592,6 @@ De plus, lorsqu’un conducteur a été condamné sur le fondement de l’articl
 Des voix s’élèvent pour transformer la qualification de certains homicides commis par des automobilistes et en faire des homicides volontaires, d’autant plus que la peine maximale actuellement prévue pour les infractions à l’article 6 du code de la route, neuf années de prison, correspond plus aux sanctions prévues par le code pénal pour les auteurs d’homicides volontaires qu’à celles infligées aux personnes reconnues coupables d’actes ayant involontairement entraîné la mort d’autrui. Les premiers encourent en effet une peine de prison d’une durée maximale de quinze ans, tandis que les seconds sont passibles d’une peine de prison d’une durée maximale de neuf mois.
 
 <!-- p. 292 -->
-<!-- entete-page: - 292 - -->
 
 ## ETATS-UNIS
 
@@ -6908,7 +6618,6 @@ Pour le critère de négligence, les États se répartissent en deux groupes d�
 Dans certains, comme l’Arkansas, Hawaï, l’Idaho, le Maryland, le Minnesota, le New Hampshire et le Wisconsin, la négligence du conducteur, c’est-à-dire la violation du devoir de prudence, suffit pour qualifier l’infraction. Dans la mesure où le dommage, prévisible, aurait pu être évité par l’emploi des précautions commandées par les circonstances, l’automobiliste a commis un « homicide lié à la conduite d’un véhicule ».
 
 <!-- p. 293 -->
-<!-- entete-page: - 293 - -->
 
 Dans d’autres, tels le Colorado, l’Illinois, l’Iowa, le Kansas, le New Jersey, le Nouveau-Mexique ou l’État de Washington, il faut que le conducteur ait été particulièrement négligent pour que l’infraction soit constituée. L’infraction d’« homicide lié à la conduite d’un véhicule » n’est reconnue que si l’automobiliste a fait preuve d’« insouciance ». Sachant par exemple que son attitude pouvait entraîner un dommage, il n’a pas modifié son comportement.
 
@@ -6935,6 +6644,5 @@ Dans les États dans lesquels l’« insouciance » est exigée, l’auteur de l
 En règle générale, que le critère retenu soit la négligence ou l’« insouciance », la durée maximale de la peine d’emprisonnement est de dix ans et le montant maximal de l’amende de 10 000 dollars.
 
 <!-- p. 294 -->
-<!-- entete-page: - 294 - -->
 
 Dans les États qui appliquent la théorie de la faute présumée et où il n’y a pas à faire la preuve de la négligence ou de l’« insouciance » du conducteur, les sanctions prévues sont plus légères. Du reste, l’infraction est souvent classée dans la catégorie des contraventions et non des délits ou crimes. La durée maximale de la peine peut aller jusqu’à cinq ans et le montant maximal de l’amende jusqu’à 2 500 dollars.

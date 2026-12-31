@@ -96,7 +96,6 @@ Ont été entendus :
 ‐ en son rapport, M. Rolland, rapporteur général, rapporteur du projet devant la chambre du conseil, assisté de M. Soubeyran, conseiller maître, M. Zerah, conseiller référendaire en service extraordinaire,
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Mme Loisey, experte de certification, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Fulachier, conseiller maître, contre-rapporteur devant cette même formation ;
 
@@ -141,7 +140,6 @@ Une anomalie est un écart entre :
 - et le montant, le classement, la présentation ou les informations exigés pour cet élément selon les normes comptables applicables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### 1 - La sous-évaluation des provisions et dépréciations liées aux matériels militaires
 
@@ -200,7 +198,6 @@ Cependant, l’État exerce des pouvoirs de contrôle importants :
 [^1]: 1 C’est-à-dire des obligations « hybrides » qui offrent des options de remboursement et de rémunération sous le seul contrôle d’EDF.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le contrôle exercé par l’État sur la section générale de la CDC devrait conduire à inscrire cette dernière à l’actif du bilan de l’État pour sa valeur d’équivalence, soit 52,0 Md€ au 31 décembre 2023, et non pour la valeur historique de 23,9 Md€ établie au 1er janvier 2006.
 
@@ -249,7 +246,6 @@ L’État inscrit à l’actif de son bilan les terrains et bâtiments qu’il c
 [^2]: 2 Par exemple, une ressource propre fondée sur les déchets plastiques non recyclés, un mécanisme d’ajustement carbone, etc. 3 Accord interinstitutionnel du 16 décembre 2020 entre le Parlement, le Conseil et le Commission, dite « décision ressources propres ». 4 Pièces comptables, documents justificatifs, informations provenant d’autres sources internes ou externes à l’entité auditée, notamment.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Plusieurs difficultés pratiques affectent cependant la fiabilité des valeurs figurant dans le compte général de l’État à ce titre.
 
@@ -298,7 +294,6 @@ Dans le cas des infrastructures routières non concédées, une dépréciation a
 [^7]: 7 Dans le cas des autoroutes concédées, aucune dépréciation n’est cependant constatée dès lors que l’obligation de remise en état incombe aux concessionnaires à l’issue de la concession.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 3 - La valeur des actifs liés aux programmes d’armement
 
@@ -347,7 +342,6 @@ Les stocks militaires représentent une valeur nette de 27,9 Md€ dans les comp
 [^9]: 9 Parmi lesquelles le Commissariat à l’énergie atomique et aux énergies alternatives (4,9 Md€) et la société de gestion de participations aéronautiques (3,7 Md€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Par ailleurs, dans la mesure où l’état physique des stocks du ministère des armées ne fait pas l’objet d’une évaluation régulière, il existe une incertitude sur la fiabilité des dépréciations comptabilisées.
 
@@ -392,7 +386,6 @@ Dans les comptes de l’État de 2023, les charges nettes des reprises de provis
 [^10]: 10 Article 181 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 ; décret n° 2022-514 du 9 avril 2022 relatif à l’aide en faveur de l’habitat collectif résidentiel face à l’augmentation du prix du gaz naturel ; décret n° 2022-967 du 1er juillet 2022 instituant une aide visant à compenser la hausse des coûts d’approvisionnement de gaz naturel et d’électricité des entreprises particulièrement affectées par les conséquences économiques et financières de la guerre en Ukraine ; décret n° 2022-1764 du 30 décembre 2022 relatif à l’aide en faveur de l’habitat collectif résidentiel face à l’augmentation du prix de l’électricité au second semestre.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - des provisions pour charges ont été comptabilisées fin 2023 à hauteur de 26,4 Md€ en se fondant sur des hypothèses de consommation et de prix arrêtées au 30 juin 2023, ce qui pourrait conduire à une surévaluation de cette provision ;
 
@@ -443,7 +436,6 @@ Par ailleurs, suite à la réforme qui a conduit en 2023 à remplacer la cotisat
 [^13]: 13 C’est-à-dire dont ils calculent et déclarent eux-mêmes le montant : taxe sur la valeur ajoutée (209,4 Md€ en 2023), impôt sur le revenu au titre du prélèvement à la source (63,7 Md€), impôt sur les sociétés (59,9 Md€), droits de mutation à titre gratuit (21,0 Md€) et taxe sur les salaires (16,3 Md€), principalement. 14 Cour des comptes, Les systèmes d’information de la DGFiP et de la DGDDI : investir davantage, gérer autrement, avril 2019, pages 32 et suivantes.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - la fraction de TVA d’environ 4,7 Md€ qui a été versée en janvier 2024 aux collectivités territoriales au titre des déclarations du mois de décembre 2023 n’a pas été enregistrée en dettes au 31 décembre 2023 ;
 
@@ -478,7 +470,6 @@ Dans le domaine de la certification des comptes, les normes ISSAI sont, au 31 d�
 [^15]: 15 Conformément à la norme ISA 200 « Objectifs généraux de l’auditeur indépendant et conduite d’un audit selon les normes internationales d’audit ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Conformément à l’arrêté du Premier président n° 24-205 du 25 mars 2024 portant sur les normes professionnelles de la Cour des comptes et des chambres régionales et territoriales des comptes, pris en application de l’article L. 120-4 du code des juridictions financières (CJF), la Cour des comptes applique les normes ISA et la norme ISQC 1 dans la mesure de leur compatibilité avec la nature particulière de ses missions de certification ainsi qu’avec les dispositions du CJF.
 
@@ -527,7 +518,6 @@ En raison des limites inhérentes à cette démarche, le risque que certaines an
 [^16]: 16 Norme ISA 320 « Caractère significatif lors de la planification et de la réalisation d’un audit ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### B - Caractéristiques des comptes annuels
 
@@ -578,7 +568,6 @@ En particulier :
 - les comptables sont responsables de la comptabilisation des opérations et garants de leur fiabilité : en administration centrale, ce rôle est assuré par les contrôleurs budgétaires et comptables ministériels ; en administrations déconcentrées, ce rôle revient aux directeurs régionaux ou départementaux des finances publiques ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - un service de la direction générale des finances publiques (DGFiP)
 
@@ -627,7 +616,6 @@ En 2023, après avoir examiné le contrôle interne de la rémunération des age
 [^18]: 18 Décret du 22 avril 2022 relatif au contrôle et à l’audit internes de l’État ; arrêté du 18 décembre 2018 relatif au cadre de référence interministériel du contrôle interne financier applicable aux contrôles internes budgétaire et comptable de l’État. 19 La norme ISA 315 définit le contrôle interne comme « le système dont la conception, la mise en place et le maintien sont assurés par les responsables de la gouvernance, la direction et d’autres membres du personnel et dont l’objet est de fournir une assurance raisonnable quant à la réalisation des objectifs de l’entité en ce qui concerne la fiabilité de son information financière, l’efficacité et l’efficience de ses activités et la conformité aux textes légaux et réglementaires applicables ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - des tests d’efficacité des contrôles internes se rencontrent surtout dans la sphère comptable, de manière non systématique et, le cas échéant, selon des modalités qui ne permettent pas de déterminer des taux d’erreurs résiduelles représentatifs ;
 
@@ -684,7 +672,6 @@ La Cour a revu les informations contenues dans les notes de l’annexe des compt
 [^21]: 21 Dans les conditions fixées par des conventions signées le 23 juillet 2013 par le Premier président de la Cour avec les présidents de l’Assemblée nationale et du Sénat.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La Cour a aussi examiné la présentation, dans le compte général de l’État de 2023, du solde des opérations des exercices 2021 et 2022, non affectés au report à nouveau des exercices antérieurs (cf. § B.1. supra).
 
@@ -765,7 +752,6 @@ TICFE ........... Taxe intérieure sur la consommation finale d’électricité.
 Annexe : résumé du CGE pour 2023 .............................................................40
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ## Annexe : résumé du CGE pour 2023
 
@@ -853,7 +839,6 @@ ANNEXE
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t187 pages=42 -->
 - **Titre** : 2023 2022 retraité Variation
@@ -910,7 +895,6 @@ ANNEXE
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t176 pages=44 -->
 | ENGAGEMENTS RECUS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité |

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Publications officielles et information administrative
 
@@ -111,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -151,7 +148,6 @@ Le premier chantier du plan stratégique vise à améliorer et sécuriser l’ac
 #### Le deuxième chantier porte sur le renforcement de la relation citoyen/administration en poursuivant notamment les évolutions du site « service-public.fr » (SP), entièrement rénové en 2016. Ces évolutions ont pour objectifs d’une part
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 9 -->
 
 de garantir la visibilité et l’attractivité du site et d’autre part d’améliorer la qualité et la clarté de l’information administrative mise en ligne. En outre, la DILA s'attache à développer de nouveaux services en proposant de nouvelles démarches sur le site « service-public.fr ». La Direction interministérielle du numérique et des systèmes d’information (DINSIC) étant en charge du développement d’une nouvelle plateforme d’échanges, la DILA adapte ses projets afin qu’ils soient complémentaires avec ce nouveau système d’échanges et qu’ils favorisent l’innovation au service des usagers.
 
@@ -182,7 +178,6 @@ De nouveaux services et fonctionnalités ont été mis en place depuis 2017, tel
 L’objectif général est de mieux informer l’usager et de faciliter sa mise en relation avec l’administration.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 #### Indicateur :Accès aux informations et aux démarches administratives
 
@@ -222,7 +217,6 @@ Les quatre axes identifiés ci-dessous demeurent les axes prioritaires de dével
 Pour chacun de ces axes, « service-public.fr » accorde une place centrale aux usagers. En complément des dispositifs actuellement en place (tests utilisateurs, enquêtes de satisfaction), 2018 a été l’occasion de lancer les premiers « comités usagers Service-Public.fr » permettant l’expression et le recueil des besoins et attentes des usagers. Par ailleurs, les équipes de la DILA chargées du site se sont également déplacées au cours du premier semestre 2019 dans plusieurs villes de province dans le cadre du dispositif « service-public.fr en région ». L’objectif a été d’une part de rencontrer des citoyens et en particulier ceux ayant des difficultés à entrer en contact avec l’administration pour comprendre leurs difficultés et d’autre part de présenter les services de service public à des agents publics en contact avec le public (employés de mairie, de centre direct de contact administratif, de sous-préfecture, etc.) afin de mieux connaître l’ensemble de l’offre de services disponible sur le site « service-public.fr ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 11 -->
 
 D’ici la fin de l’année, des enquêtes vont être menées auprès d’usagers non utilisateurs du site. Ainsi, si le site dispose d’une accessibilité reconnue, il devra être complété par des services spécifiques en direction des publics précaires et/ou en difficultés face au numérique (par exemple : autorisation d’accès au compte par un tiers « aidant »). Ces différentes actions visent notamment à toucher un public le plus large possible, en visant par exemple des populations qui ont actuellement peu d’usages du site, ce qui contribuerait à augmenter le nombre de visites au cours des trois prochaines années.
 
@@ -254,7 +248,6 @@ Mode de calcul : pour les visites sur le site, il s’agit du total annuel. Pour
 Mis en ligne le 15 septembre 2002 et profondément rénové en janvier 2008, le site « Legifrance.gouv.fr » a principalement trois vocations : il donne accès au droit (tel qu’il est publié au Journal officiel ainsi que sous sa forme consolidée), aux jurisprudences administrative, judiciaire et constitutionnelle et à des contenus éditoriaux touchant à la légistique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Placé sous la responsabilité éditoriale du secrétaire général du Gouvernement qui en est son directeur de publication, le site « Legifrance.gouv.fr » est exploité par la direction de l’information légale et administrative (DILA). Cette dernière en assure la production et la mise en ligne.
 
@@ -289,7 +282,6 @@ Concernant le nombre d’abonnés au sommaire électronique, avec 87 209 abonné
 Le rythme de croissance du nombre d’abonnements est revenu, à un flux similaire à celui constaté sur les années 2015 ou 2016. Aucune opération de communication majeure n’étant prévue pour augmenter le nombre d’abonnements, une phase de stabilisation du nombre d’abonnés autour de 87 000 pour les trois prochaines années est probable.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Publications officielles et information administrative PRÉSENTATION BUDGÉTAIRE Mission 13 -->
 
 ### PRÉSENTATION BUDGÉTAIRE
 
@@ -318,7 +310,6 @@ Le rythme de croissance du nombre d’abonnements est revenu, à un flux similai
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission EVOLUTION DES RECETTES PLF 2020 -->
 
 ### EVALUATION DES RECETTES
 
@@ -361,7 +352,6 @@ Le rythme de croissance du nombre d’abonnements est revenu, à un flux similai
 Les recettes du budget annexe sont composées d’une part, des recettes d’annonces liées aux missions d'accès au droit et de transparence économique, et d’autre part, des recettes hors annonces relevant des missions d'édition publique et d'information administrative.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Publications officielles et information administrative EVOLUTION DES RECETTES Mission 15 -->
 
 #### LES RECETTES D’ANNONCES
 
@@ -396,7 +386,6 @@ Les recettes de l’imprimerie sont en constante augmentation depuis 2017. La ce
 Les autres activités concernent les recettes nouvelles liées aux démarches développées sur le site «  service-public.fr » au profit des administrations et des recettes exceptionnelles (remboursements, avoirs…). Ces recettes, marquées par des versements exceptionnels en 2018, devraient diminuer du fait de la fin de certaines conventions de remboursement.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -429,7 +418,6 @@ Les autres activités concernent les recettes nouvelles liées aux démarches d�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 17 -->
 
 #### RÉCAPITULATION DES EMPLOIS
 
@@ -447,7 +435,6 @@ Les autres activités concernent les recettes nouvelles liées aux démarches d�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 623 -->
 
 # Édition et diffusion
 
@@ -465,7 +452,6 @@ Les autres activités concernent les recettes nouvelles liées aux démarches d�
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Édition et diffusion Programme n° 623 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -496,7 +482,6 @@ L’imprimerie a achevé sa mutation en orientant ses activités vers un modèle
 Enfin, la DILA s’attachera en 2020 à rendre son système d’information plus robuste et plus efficient. A cet effet, elle se dotera d’un schéma directeur informatique, véritable outil stratégique du pilotage des ressources.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Édition et diffusion Programme n° 623 21 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -509,7 +494,6 @@ Enfin, la DILA s’attachera en 2020 à rendre son système d’information plus
 #### Indicateur Développer l'édition numérique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -542,7 +526,6 @@ En 2019, une salle de secours pour la rédaction du Journal officiel a été ins
 Pour favoriser l’accès aux données (le Journal officiel étant totalement numérique depuis le 1er janvier 2016), l’intégralité des textes est accessible sur le site «Legifrance.gouv.fr». «Legifrance.gouv.fr» propose, outre le téléchargement du Journal officiel électronique authentifié et l'accès unitaire aux textes qui le composent, l'abonnement à un sommaire interactif, transmis par mail à chaque parution avec l’ensemble des références des textes de la parution du JO du jour.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 23 -->
 
 #### Indicateur 1.4 : «Développer l'édition numérique»
 
@@ -587,7 +570,6 @@ Les prévisions relatives aux nombres de comptes et d’alertes sont elles, à l
 Par ailleurs, la DILA met à jour en continu les formulaires proposés sur le site afin de prendre en compte de manière réactive les changements de réglementation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 #### Indicateur
 
@@ -636,7 +618,6 @@ En repensant l’organisation avec la maîtrise des risques au cœur des process
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 25 -->
 
 Précisions méthodologiques
 
@@ -685,7 +666,6 @@ Le processus d’amélioration continue s’appuiera également sur des enquête
 Des panels test sont prévus dès l’ouverture du site et à horizon décembre 2019, afin de mesurer par public ciblé l’impact du nouveau site.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLF 2020 -->
 
 ### PRÉSENTATION DES CRÉDITS
 
@@ -724,7 +704,6 @@ Des panels test sont prévus dès l’ouverture du site et à horizon décembre 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 27 -->
 
 <!-- tableau id=p027-t131 pages=27 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -754,7 +733,6 @@ Des panels test sont prévus dès l’ouverture du site et à horizon décembre 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le programme 623 supporte l’essentiel des dépenses de fonctionnement courant et la totalité des investissements de la DILA.
 
@@ -769,7 +747,6 @@ En fonctionnement, la majorité des engagements pluriannuels concernent le domai
 Parmi les investissements, les CP 2020 sur engagements antérieurs à 2020 portent sur les projets d'envergure tels que la refonte du site « legifrance.gouv.fr » pour 500 000 €, les évolutions des applications STILA et SOLON pour 1 950 000 € ou encore le projet immobilier du site de Desaix pour 500 000 €.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 29 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -806,7 +783,6 @@ En ce qui concerne le BOAMP, la DILA propose, outre un outil de saisie en ligne 
 De plus, s’agissant de la publication au BODACC réalisée dans le cadre de la mission de garantie de la transparence de la vie économique et financière qui est dévolue à la DILA, les opérations d’enregistrement de saisies, de contrôles spécifiques et de premier traitement des avis sont confiées, par conventions, aux greffes des tribunaux de commerce et des tribunaux civils compétents. Ces travaux de sous-traitance sont estimés à 2 800 000 € en AE et en CP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Action n° 02
 
@@ -853,7 +829,6 @@ L’évolution des activités de la DILA vers des activités désormais numériq
 Outre ces dépenses informatiques, les dépenses prévisionnelles relatives aux frais téléphoniques et de messagerie, qui intègrent les coûts de télécommunication du centre d’appel interministériel (CAI) de Metz, s’élèvent à 1  000 000 € en AE et 750 000 € en CP. Enfin, les autres dépenses concernent la veille et expertise pour 150 000 € en AE et en CP, les audit SI pour 250 000€ en AE et CP et la sécurité pour 400 000 € en AE et 200 000 € en CP.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 31 -->
 
 Le montant des dépenses liées à la gestion et au traitement des courriels et à l’annuaire de l’administration du département de l’information administrative multi-canale est estimé pour l’année 2020 à 700 000 € en AE et CP.
 
@@ -902,7 +877,6 @@ Le poste « autres charges de gestion ordinaire » de l’action n°2 du progr
 - les droits d’auteur et de reproduction versés aux auteurs pour 300 000€ en AE et en CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### SUBVENTIONS, TRANSFERTS ET INTERVENTIONS
 
@@ -943,7 +917,6 @@ La refonte de l’annuaire du site « service-public.fr » sera poursuivie pou
 Après l’ouverture du site internet « vie-publique.fr » qui proposera la mise à disposition de contenus web gratuits et multi-formats, des évolutions sur un mode itératif seront réalisées à hauteur de 350  000 € en AE et CP afin d’améliorer encore le site grâce au retour des usagers.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 33 -->
 
 ##### En matière d'infrastructure et de sécurité informatique ;
 
@@ -978,12 +951,10 @@ Des actions de prévention et sécurité sont également envisagées portant not
 La DILA souhaite développer l’innovation numérique afin d’augmenter l’offre de services aux usagers (développement d’API, expérimentation d’une application mobile…). Pour assurer le lancement de ces projets qui peuvent être immobilisables, une ligne budgétaire est prévue à hauteur de 1 250 000 € en AE et 200 000 € en CP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le tableau ci-après retrace les projets d'investissement programmés sur 2020 :
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 624 -->
 
 # Pilotage et ressources humaines
 
@@ -1001,7 +972,6 @@ Le tableau ci-après retrace les projets d'investissement programmés sur 2020 
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1036,7 +1006,6 @@ Enfin, le programme 624 porte également les dépenses de fonctionnement courant
 Les indicateurs et objectifs de ce programme concernent l’optimisation des fonctions support et la rationalisation du parc immobilier. Ils n’ont pas fait l’objet de changements par rapport au PLF 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Pilotage et ressources humaines Programme n° 624 37 -->
 
 <!-- tableau id=p037-t183 pages=37 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1051,7 +1020,6 @@ Les indicateurs et objectifs de ce programme concernent l’optimisation des fon
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1094,7 +1062,6 @@ Commentaires : Depuis le 1er janvier 2016, l’assistance bureautique est sous-
 En hausse depuis 2016 (notamment en 2018), le ratio d’efficience bureautique devrait diminuer sensiblement à compter de l’année 2021. Plusieurs projets ont été engagés dès 2018 afin de permettre cette réduction. Par conséquent il paraît difficile de maintenir la cible 2020 inscrite au PAP 2019, soit 1 644 euros. Elle est donc révisée à 1 848 euros et se justifie par les arguments qui suivent.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 39 -->
 
 L’année 2018 a permis de lancer le chantier de migration vers Windows 10 (arrêt du support Windows 7 prévu fin 2019). Cette migration obligatoire impose de remplacer une partie du parc informatique non compatible à ce jour avec Windows 10. Ces achats se poursuivront jusqu’en 2020 (200 postes trop anciens seront à renouveler en 2020 avant de revenir à un rythme standard de renouvellement du parc informatique) et s’accompagneront de prestations de formation et d’accompagnement. Par ailleurs, un renouvellement progressif de l’ensemble de la flotte mobile va être engagé afin de remplacer le matériel vieillissant. Ces éléments expliquent en partie la dégradation de l’efficience bureautique annoncé pour 2020.
 
@@ -1133,7 +1100,6 @@ La baisse globale des effectifs, dans le cadre du dispositif de cessation antici
 Les prévisions 2019 et 2020 tiennent compte d’une baisse progressive plus importante des effectifs gérés que de l’effectif gérant. En effet, très peu de départs sont prévus concernant l’effectif gérant car l’équipe est essentiellement composée de jeunes agents. Par conséquent la cible 2020 inscrite au PAP 2019, soit 2,39 % n’est plus réaliste et est révisée à 3,09 % compte tenu du contexte. Une baisse plus significative du ratio ne s’amorcera qu’à partir de 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Cependant, même si l’effectif géré devrait baisser considérablement dans les trois ans, il est nécessaire de maintenir un seuil minimal d’agents gérants car la charge de travail reste importante. Il faut continuer de gérer à la fois les agents en activité et ceux qui sont partis notamment à travers les plans CAVA, et qui reçoivent un revenu de remplacement jusqu’à leur retraite effective. Certains recrutements (en remplacement) sont nécessaires sur des postes indispensables tel que la gestion de la paye.
 
@@ -1174,7 +1140,6 @@ La DILA reste engagée dans une politique de soutien à l'emploi de personnes en
 - des formations adaptées, en soutien aux agents accueillant dans leur équipe une personne en situation de handicap.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 41 -->
 
 #### Objectif
 
@@ -1225,14 +1190,12 @@ Parallèlement, début 2019, la DILA a transformé des logements de fonction du 
 Ces modulations de surfaces et de répartition des effectifs sur les deux sites parisiens ont généré des économies de loyer et de dépenses d’entretien importantes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les effectifs continueront de diminuer progressivement entre 2019 et 2022 en lien avec l’étalement des départs d’agents entrant dans le dispositif de cessation anticipée volontaire d’activité (plan actuel lancé fin 2016 et prenant fin en 2019 et son prolongement, actuellement en cours de négociation, qui devrait s’étaler de 2020 à 2024 pour les agents de droit privé), d’une part et les départs naturels en retraite tous statuts confondus, d’autre part.
 
 La restructuration des surfaces de bureaux et la baisse continue des effectifs, font que les prévisions et la cible du ratio augmentent mécaniquement.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 43 -->
 
 ### PRÉSENTATION DES CRÉDITS
 
@@ -1277,7 +1240,6 @@ La restructuration des surfaces de bureaux et la baisse continue des effectifs, 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p044-t146 pages=44 -->
 - **Titre** : 2020 / Présentation des transferts en crédits
@@ -1302,7 +1264,6 @@ La restructuration des surfaces de bureaux et la baisse continue des effectifs, 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 45 -->
 
 <!-- tableau id=p045-t131 pages=45 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1358,7 +1319,6 @@ Le plafond d’emplois pour 2020 de la direction de l’information légale et a
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le schéma d’emplois représente une baisse des effectifs qui résulte :
 
@@ -1430,7 +1390,6 @@ Il est à noter que le dispositif de cessation anticipée et volontaire d’acti
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 47 -->
 
 ##### La mesure de transfert :
 
@@ -1469,7 +1428,6 @@ Les perspectives d’économies dégagées par le schéma d’emplois seront moi
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Des coûts de sortie inférieurs aux coûts globaux sont constatés pour les catégories B et C. Ces écarts s’expliquent par le fait que des agents quittant la DILA sont remplacés par des profils de catégorie A principalement dans le secteur du numérique.
 
@@ -1516,7 +1474,6 @@ Les crédits dédiés à l’action sociale hors titre 2 se chiffrent à 293 50
 Cette dépense porte sur la participation aux frais de restauration des agents travaillant sur le site de Ségur. Elle est estimée à 80 000 € en 2020.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 49 -->
 
 ##### Culture et loisirs :
 
@@ -1547,7 +1504,6 @@ La DILA finance la commission de gestion des œuvres sociales (CGOS) dont le but
 Certaines dépenses de santé (visites médicales, soins…) sont prises en charge pour un montant estimé à 3 500 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -1574,7 +1530,6 @@ Le programme 624 regroupe les activités dites « supports » de la DILA, les 
 Par ailleurs, les CP 2020 demandés pour couvrir des AE antérieures à 2020 serviront principalement aux paiements des engagements pluriannuels sur marchés relatifs aux prestations de gestion du parc (nettoyage des locaux, sécurité...).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 51 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1615,7 +1570,6 @@ Les crédits demandés sont répartis comme suit :
 La DILA qui occupe des locaux au sein du Centre de Gouvernement situés au 20 avenue de Ségur à Paris rembourse, dans le cadre d’une convention signée avec la Direction des services administratifs et financiers, des loyers et charges dont le montant pour l’année 2020 est estimé à 1 800 000 € en AE et CP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Pour ce qui est de la gestion du parc immobilier du site situé rue Desaix, les dépenses relatives à la collecte des déchets sont de 100 000 € en AE et en CP et celles relatives au nettoyage des locaux sont de 250  000 € en AE et en CP. Les dépenses de sécurité (gardiennage, télésurveillance) sont fixées à hauteur de 300 000 € en AE et 250 000 € en CP. Enfin la maintenance des espaces verts se chiffre à 60 000 € en AE et en CP.
 
@@ -1646,7 +1600,6 @@ AUTRES CHARGES DE GESTION ORDINAIRE
 Les crédits « autres charges de gestion ordinaire » sont estimés, pour l’année 2020, à 847 800 € en AE et en CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 Ces crédits de fonctionnement correspondent principalement aux prévisions de dépenses d’action sociale. Ils sont notamment consacrés aux subventions aux associations pour un montant total de 213 500 € en AE et CP.
 
@@ -1707,7 +1660,6 @@ Les frais financiers et les coûts relatifs aux pertes de change sont estimés �
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Action n° 04
 
@@ -1732,7 +1684,6 @@ Les frais financiers et les coûts relatifs aux pertes de change sont estimés �
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 #### ELEMENTS DE LA DÉPENSE PAR NATURE
 

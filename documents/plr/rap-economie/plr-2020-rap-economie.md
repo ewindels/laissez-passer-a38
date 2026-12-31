@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -169,7 +168,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## ÉCONOMIE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -196,7 +194,6 @@ Au plan international, la contribution de la direction générale du Trésor à 
 Enfin le programme 134 a été doté de ressources supplémentaires, pour permettre à l’État d’acheter au printemps 333 millions de masques textiles à usage non sanitaire et de financer des frais accessoires de stockage ou de logistique. Les approvisionnements en masques se sont poursuivis pour reconstituer les stocks de l’État en faveur des publics fragiles et des agents de la fonction publique. 102 millions de masques supplémentaires ont ainsi été achetés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 9 -->
 
 ### Les leviers d’action opérationnels de la mission ont été fortement mobilisés
 
@@ -225,7 +222,6 @@ Le programme « Statistiques et études économiques » (programme 220) couvre l
 En matière de production statistique, l’institut a dû en premier lieu s’adapter à la crise sanitaire. En faisant évoluer ses enquêtes mensuelles de conjoncture auprès des ménages et des entreprises, en utilisant de nouvelles sources de données -telles que les transactions par carte de crédit ou les données des téléphones mobiles -, et de nouvelles méthodes - principalement le nowcasting -, l’institut a permis d’éclairer trois sujets d’intérêt majeur : l’évolution de la situation économique française en temps réel, la répartition de la population présente sur l’ensemble du territoire national et l’évolution du taux de mortalité (statistiques de surmortalité). Par ailleurs l’Insee a aidé la Dares, service statistique du ministère du Travail, à adapter l’enquête trimestrielle Acemo (activité et conditions d’emploi de la main d’œuvre) pour produire des données sur le recours au télétravail et au chômage partiel.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 La direction de la législation fiscale (DLF, programme 305) a également participé en 2020 à la réponse du Gouvernement à la crise sanitaire et économique (taux réduit de TVA de 5,5  % sur les tests et masques et taux de 0 % sur les vaccins et les tests). Elle a par ailleurs procédé à l’analyse et à la transcription, dans le projet de loi de finances pour 2021, de certaines propositions de la convention citoyenne pour le climat et poursuivi la mise à jour de la liste des États et territoires non coopératifs (ETNC).
 
@@ -250,7 +246,6 @@ L’année 2020 a marqué également la montée en charge de l’Arcep sur ses m
 A la suite de la décision du Gouvernement en 2019 de régionaliser la politique des pôles de compétitivité (programme 134) , les crédits de l’État pour le financement du fonctionnement des pôles de compétitivité ont été transférés aux régions, pour la période 2020-2022. En 2020, des conventions de transfert des crédits d’animation de 2020 entre l’État et chacune des régions ont été signées. Les régions répartissent les crédits de l’État entre les pôles de leur territoire, et deviennent l’interlocuteur principal du pôle. L’État reste néanmoins garant de la délivrance et de la qualité du label « pôles de compétitivité » et continuera de s’appuyer, en lien avec les régions, sur les écosystèmes territoriaux dans le cadre des politiques nationales d’innovation et de filières industrielles.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 11 -->
 
 Pour mener à bien ses missions, la DGCCRF (programme 134) se transforme. Le plan stratégique 2020 – 2025, élaboré en 2019, remet l’enquête au cœur de son action, en s’appuyant sur le savoir-faire des agents, en recherchant de nouvelles sources d’information et en améliorant le ciblage des enquêtes. Il s’agit ainsi de lutter contre les fraudes les plus dommageables pour l’économie et pour les consommateurs, et de préserver l’ordre public économique Dans ce cadre, la DGCCRF renforce son action sur les secteurs où les enjeux ou les risques sont les plus importants et en particulier dans le numérique et la transition écologique.
 
@@ -279,7 +274,6 @@ La LFR du 30 juillet 2020 a également ouvert des crédits au titre de l’antic
 La direction de la législation fiscale (DLF, programme 305) a pris une part active à l’élaboration du plan, qui s’est traduit par une série de mesures votées dans le cadre de la loi de finances pour 2021. Certaines sont destinées à relancer l’activité, en particulier les investissements en faveur de la transition énergétique (crédits d’impôt pour la rénovation thermique des PME, crédit d’impôts pour l’acquisition de systèmes de charge pour véhicules électriques, prorogation de dispositifs de suramortissement en faveur de l’acquisition d’équipements peu polluants), d’autres à stimuler la compétitivité des entreprises (baisse des impôts de production), notamment les entreprises industrielles et favoriser les décisions d’implantation sur le territoire français.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 A la fin de l’année 2020, le soutien de l’État au titre du Plan France Très Haut Débit (programme 343), s’élève à 3,57 milliards d’euros. Le Gouvernement a ainsi renforcé considérablement les moyens budgétaires mobilisés afin d’accroître le soutien aux réseaux d’initiative publique portés par les collectivités territoriales dans les zones les plus rurales.
 
@@ -327,7 +321,6 @@ Périmètre : Ensemble des entreprises soutenues, une année N donnée, en garan
 Modalités de calcul : La méthodologie de calcul est fondée sur la création d’une population de comparaison constituée d’entreprises similaires aux entreprises aidées selon l’âge, l’effectif et le secteur. Compte tenu du délai de remontée des bilans dans les bases, l’évolution de la VA est calculée entre N-3 et N-1 sur une génération d’entreprises aidées en N-3.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 13 -->
 
 Cette nouvelle méthodologie, plus précise, est désormais utilisée pour calculer l’indicateur. Des méthodes dites de « matching » sont mobilisées afin d’apparier chaque entreprise bénéficiaire d’une garantie à une entreprise non bénéficiaire, ici sur la base d’un « score de propension ». L’objectif est de tenir compte de davantage de caractéristiques observables (par rapport à l’ancienne méthode) qui influent à la fois sur la probabilité de traitement (obtenir la garantie) et les revenus potentiels (la croissance de la valeur ajoutée), et ce afin de réduire le biais de sélection.
 
@@ -370,7 +363,6 @@ La place de la France reste plutôt stable depuis 2017. En 2019, elle est class�
 Dans un environnement international particulièrement concurrentiel, plusieurs pays de la zone OCDE ont d’ores et déjà engagé des mesures de simplification réglementaires ou administratives susceptibles d’améliorer à plus ou moins brève échéance leur classement au sein de l’étude de la Banque mondiale.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -416,7 +408,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -472,7 +463,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -538,7 +528,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 17 -->
 
 <!-- p. 19 -->
 
@@ -549,7 +538,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -578,7 +566,6 @@ Dans ce contexte fortement bouleversé, les trois axes stratégiques pérennes d
 La pérennisation et le développement des petites et moyennes entreprises (PME) et des entreprises de taille intermédiaire (ETI), qui représentent une part importante du tissu productif français, ont constitué une priorité du Gouvernement dans le contexte économique fortement impacté par la crise sanitaire. Face aux difficultés de financement que rencontrent ces entreprises, Bpifrance a répondu aux défaillances du marché en facilitant l’accès au crédit des entreprises et en jouant un rôle contracylique. Outre l’accompagnement des PME, les financements et garanties accordés par Bpifrance ont permis de soutenir l’innovation et de contribuer au transfert de technologies.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations BILAN STRATÉGIQUE Programme n° 134 21 -->
 
 En 2020, au-delà de son rôle de gestionnaire opérationnel des prêts garantis par l’État (PGE), Bpifrance a déployé une offre de crise significative en prêts garantis à destination des entreprises. Une dotation de 100  M€ dans la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 a contribué à son financement. Le prêt Atout a notamment permis, avant la montée en puissance du PGE, de sauvegarder la trésorerie de nombreuses PME dès mars 2020. Une garantie bancaire dédiée au renforcement de trésorerie a également pu jouer ce rôle de relais.
 
@@ -599,7 +586,6 @@ La politique de soutien à l’innovation s’appuie également sur les pôles d
 Les actions de soutien à l’industrie menées par la DGE s’appuient sur les filières industrielles organisées dans des comités stratégiques de filière (CSF) réunis au sein du Conseil national de l’industrie (CNI). Ils ont pour mission d’identifier, dans des « contrats de filière », les enjeux clés de la filière et les engagements réciproques de l’État et des industriels, d'émettre des propositions d'actions concrètes et de suivre leur mise en œuvre. Début 2020, le CSF Sécurité a signé son contrat stratégique de filière, finalisant ainsi le processus de signature des 18 contrats.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 BILAN STRATÉGIQUE PLR 2020 -->
 
 Le contexte sanitaire et économique de l’année 2020 a permis de démontrer la pertinence de cette structuration par filière de l’industrie autour du CNI. La mobilisation des industriels impulsée par le Conseil a été essentielle pour permettre une reprise de l’activité et la relance de l’économie. La structuration par filière a permis au Gouvernement d’être réactif et de travailler directement avec les acteurs industriels, en suivant  la situation industrielle et en accompagnant les entreprises, particulièrement les PME. Les filières ont également mis en place une démarche solidaire, pour l’accompagnement des PME et l’approvisionnement en équipements de protection. Des plans sectoriels de relance ont très vite pu être mis en place par le Gouvernement grâce à un travail étroit dans le cadre des CSF, pour les filières automobile et aéronautique notamment. En outre, des dispositifs de relocalisation de l’activité industrielle ont été mis en place, sous la forme d’un soutien à l’investissement dans des secteurs critiques (agroalimentaire, santé ou électronique, par exemple), ou de soutien à des projets industriels structurants pour les territoires (création de sites, extensions, modernisation et nouveaux équipements, etc.).
 
@@ -620,7 +606,6 @@ Dans le contexte de profondes perturbations du commerce mondial causées par la 
 Dans le cadre de ce volet export,  assuré par Business France pour la période 2020-2022, 6,5 M€ de crédits votés dans la loi n°2020-935 du 30 juillet 2020 de finances rectificative pour 2020 ont permis le déploiement dès octobre 2020 de plusieurs mesures. Ce montant a été versé à l’opérateur dans le cadre d’une convention signée le 13 octobre 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations BILAN STRATÉGIQUE Programme n° 134 23 -->
 
 Depuis le 1er janvier 2017, les garanties publiques, anciennement gérées par la Coface pour le compte de l’État, ont été transférées à Bpifrance Assurance Export. Les différentes garanties proposées constituent un levier majeur de la compétitivité des projets français à l’international. L'effort de modernisation des produits initié en 2018 afin de les rendre à la fois plus simples et plus attractifs, conjugué à l’extension des capacités de distribution via le réseau territorial du groupe Bpifrance, a permis, en 2019, une diffusion plus large intégrant ces produits rénovés, telle la nouvelle Assurance Prospection.
 
@@ -639,7 +624,6 @@ En 2020, la DGCCRF a adapté son activité au contexte de la crise sanitaire. D�
 Sur l’ensemble de ses attributions (concurrence, protection économique du consommateur, loyauté, sécurité), la DGCCRF a adapté la programmation, le ciblage, et les modalités de mise en œuvre des enquêtes. Il s’agissait de tenir compte du contexte économique de l’année 2020, et de l’évolution des modes de consommation (développement des achats en ligne notamment), tout en assurant la protection des agents chargés des contrôles. Dans ce contexte difficile pour nombre d’entreprises, la DGCCRF a adapté sa politique de suites, elle a veillé à accompagner les professionnels loyaux, tout en maintenant une politique répressive ferme contre les abus manifestes et contre les fraudes les plus dommageables pour l’économie.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et régulations Programme n° 134 BILAN STRATÉGIQUE PLR 2020 -->
 
 L’ensemble des actions mises en œuvre par la DGCCRF en 2020 a eu pour objectif de préserver la confiance des consommateurs et de favoriser un redémarrage de l’économie sur des bases saines. Ces actions contribuent à la relance de l’économie en assurant une protection efficace des consommateurs et des entreprises loyales et respectueuses des règles.
 
@@ -677,7 +661,6 @@ Afin d’intégrer les enjeux de protection environnementale dans sa régulation
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -724,7 +707,6 @@ Source des données : Le calcul est effectué par le pôle évaluation de Bpifra
 Modalités de calcul : Ecart en point, entre les taux de survie à 3 ans des entreprises aidées par Bpifrance en garantie l’année de leur création et celui des entreprises similaires créées en France.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Depuis 2012, les règles de calcul de la survie des entreprises bénéficiaires sont harmonisées avec celles retenues par l’INSEE pour calculer la survie des entreprises françaises. Les dates des événements publiées au bulletin officiel des annonces civiles et commerciales / BODACC (disponible à compter de 2005) qui qualifient la cessation d’activité sont désormais utilisées à la place de la date de mise en jeu de la garantie.
 
@@ -775,7 +757,6 @@ Avant 2020, l’indicateur pour les années 2016, 2017, 2018 et 2019 était expr
 À compter du PAP 2020, en lien avec le COM de l’opérateur, il a été décidé de présenter dès 2019 l’indicateur sous forme d'une valeur exprimée en euros.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -824,7 +805,6 @@ Cet indicateur mesure la part des contrôles suivant une première visite  ayan
 Source de données : système d'information de la DGCCRF
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -835,7 +815,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 En dépit du contexte sanitaire et économique particulier de l’année 2020, le respect des demandes de l’administration par les professionnels s’est maintenu à un niveau très élevé.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -902,7 +881,6 @@ En dépit du contexte sanitaire et économique particulier de l’année 2020, l
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -933,7 +911,6 @@ En dépit du contexte sanitaire et économique particulier de l’année 2020, l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 31 -->
 
 <!-- tableau id=p031-t292 pages=31 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -955,7 +932,6 @@ En dépit du contexte sanitaire et économique particulier de l’année 2020, l
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p032-t152 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -998,7 +974,6 @@ En dépit du contexte sanitaire et économique particulier de l’année 2020, l
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 33 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1047,7 +1022,6 @@ En dépit du contexte sanitaire et économique particulier de l’année 2020, l
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1097,7 +1071,6 @@ En dépit du contexte sanitaire et économique particulier de l’année 2020, l
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1119,7 +1092,6 @@ En dépit du contexte sanitaire et économique particulier de l’année 2020, l
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1213,7 +1185,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p044-t679 pages=44 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -1226,7 +1197,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 45 -->
 
 <!-- tableau id=p045-t178 pages=45 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -1250,7 +1220,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1301,7 +1270,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 47 -->
 
 Les amendements adoptés lors du débat parlementaire se sont traduits par une augmentation des crédits hors titre 2 du projet de loi de finances de 32 922 012 € en AE et en CP. Ce montant recouvre :
 
@@ -1336,7 +1304,6 @@ En crédits de titre 2 :
 - un transfert sortant vers le programme 218 pour un montant de 79 087 € en AE et en CP de crédits de titre 2 et d’1 ETPT destiné à financer le transfert de l’activité "médailles du tourisme" de la DGE vers le bureau des cabinets (décret n°2020-1015 du 7 août 2020).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En crédits hors titre 2 :
 
@@ -1371,7 +1338,6 @@ Le programme a bénéficié de reports de crédits hors titre 2 qui se sont éle
 - l’ouverture de crédits en loi de finances rectificative du 30 novembre 2020 à hauteur de 172 M€ en AE et en CP, dont 82 M€ en anticipation des crédits alloués au Plan de relance dans le cadre du projet de loi de finances pour 2021, 60 M€ destinés à accélérer le déploiement des aides pour la numérisation des commerces, et 30 M€ destinés au financement d’un nouveau dispositif d’urgence pour préserver l’emploi associatif. La loi de finances rectificative du 30 novembre 2020 a également procédé à une annulation de crédits en fin de gestion à hauteur de 20 452 841 € en AE et 27 967 909 € en CP ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 49 -->
 
 Le programme 134 a par ailleurs bénéficié d’une ouverture de crédits par décret n°2020-584 du 18 mai 2020 à hauteur de 284,2 M€ en AE et en CP, à partir de la dotation « Dépenses accidentelles et imprévisibles » des « Crédits non répartis », destinés à l'achat de nouveaux masques textiles à usage non sanitaire (264,2 M€) et à des mesures de soutien des centres équestres (20 M€).
 
@@ -1403,7 +1369,6 @@ La réserve de précaution (0,5 %) s'élève à -1 917 597 € dont -1 398�
 La réserve de précaution s'élève à 14 119 303 € en AE et 15 660 220 € en CP en hors titre 2. Cette réserve a été dégelée en totalité, le 14 avril 2020, pour répondre en urgence aux besoins d'achats de masques textiles à usage non sanitaire.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1456,7 +1421,6 @@ Les corrections techniques représentent notamment les mouvements entre catégor
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
 
 La structure des emplois du programme se caractérise en gestion par une prédominance des agents de catégorie A (63 %), soit une hausse de 1 % au regard de la répartition initiale des emplois et de la consommation 2019.
 
@@ -1495,7 +1459,6 @@ Le PAP 2020 prévoyait 358 entrées dont 128 primo-recrutements et 230 autres en
 - une baisse des recrutements par concours organisés par la DGCCRF par rapport aux entrées prévues en LFI.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1559,7 +1522,6 @@ Le programme comprend 4 517 ETPT. La répartition par action est détaillée ci-
 - L’action n° 13 « Régulations des communications électroniques et des postes » comporte 177 ETPT qui correspondent à 3,9 % de l’ensemble des ETPT du programme ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 53 -->
 
 - L’action n° 15 « Mise en œuvre du droit à la concurrence » comporte 193 ETPT qui correspondent à 4,3 % de l’ensemble des ETPT du programme ;
 
@@ -1604,7 +1566,6 @@ L’écart de 5,20 M€ en HCAS entre la LFI et l’exécution est détaillée 
 La consommation totale de crédits de titre 2 est inférieure de 2,95 % par rapport à l’exécution 2019. Cet écart s’explique essentiellement par un décalage, lié à la crise sanitaire, des entrées et des sorties, par de moindres dépenses en matière de restructuration du fait du report de la fin de la réforme des Pôles 3E, et, dans une moindre mesure, s’agissant de la DGE, par une baisse des coûts d’emplois liée à des recrutements de contractuels aux profils plus jeunes. La crise sanitaire a eu de plus pour impact un léger décalage dans le versement de certaines rémunérations.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des prestations relatives à l’allocation d’aide au retour à l’emploi (ARE) a été de 0,67  M€ et a concerné 73 agents en augmentation par rapport à la LFI (0,59 M€). Le recours accru, dans l’ensemble des structures du programme, aux agents contractuels explique cet écart.
 
@@ -1654,7 +1615,6 @@ d’un GVT solde qui s’établit à 0,84 M€, soit 0,3 % de la masse salaria
 La rubrique « autres dépenses de masse salariale » correspond essentiellement aux rappels sur exercices antérieurs versés sur l’année 2019.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 55 -->
 
 Dans la rubrique «Rebasages de dépenses à profil atypique », l’écart de -0,6 M€ par rapport à la LFI 2020 s’explique par une hausse de l’indemnisation des jours de CET (+0,1 M€), un niveau de mesures de restructuration inférieur à la prévision (-1,4 M€) du fait du report de la fin de la réforme territoriale de la DGE et une hausse des rappels sur exercices antérieurs (+0,2 M€). Outre les rappels sur années antérieures, les « autres dépenses de masse salariale » rebasées en 2020 par rapport à 2019 concernent les dépenses d’allocations de retour à l’emploi (en hausse par rapport à 2019) et des recouvrements de cotisations sociales -CNRACL- (en baisse rapport à 2019). La prime « COVID » versée à hauteur de 0,42 M€ pour 675 agents est également retracée dans cette rubrique.
 
@@ -1698,7 +1658,6 @@ Ces coûts moyens sont en hausse par rapport à ceux constatés en 2019 du fait 
 Les mesures catégorielles de 2020 s'élèvent à 1,36 M€, hors CAS Pensions.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Cette enveloppe a notamment permis de financer, au titre des mesures statutaires, la poursuite de la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations et à l’avenir de la fonction publique (dit protocole « PPCR »), à hauteur de 1,18 M€ et la mise en place, au sein de la Direction Générale des Entreprises, de parts variables pour les ingénieurs des mines et de l’industrie et des mines à hauteur de 0,18 M€.
 
@@ -1707,7 +1666,6 @@ Cette enveloppe a notamment permis de financer, au titre des mesures statutaires
 L'action sociale ministérielle est portée par le secrétariat général du Ministère de l’Économie, des Finances et de la Relance. Les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 "Conduite et pilotage des politiques économiques et financières" de la mission « Gestion des finances publiques ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 57 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1744,7 +1702,6 @@ Les travaux menés ont notamment été les suivants :
 - le déploiement du service auprès des autorités compétentes (CFE, mairies…) s’est concentré sur la finalisation de la configuration de leurs moyens de réception des dossiers.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le service Guichet Entreprises bénéficie de 2015 à 2019 d’un fonds de concours annuel de 4 M€ rattaché au programme 134 en HT2 et alimenté par l’institut national de la propriété industrielle (INPI).
 
@@ -1798,7 +1755,6 @@ Dans le cadre de la mise en œuvre du guichet unique électronique prévu par la
 [^2]: [2] Arrêté du 3 août 2020 portant suppression du service à compétence nationale dénommé «guichet entreprises» (JORF n° 0193 du 07 août 2020)
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 59 -->
 
 <!-- tableau id=p059-t178 pages=59 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1833,7 +1789,6 @@ Dans le cadre de la mise en œuvre du guichet unique électronique prévu par la
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Au 31 décembre 2020, les engagements non couverts par des CP s’élèvent à 778 098 110 € et correspondent :
 
@@ -1844,7 +1799,6 @@ Au 31 décembre 2020, les engagements non couverts par des CP s’élèvent à 7
 - aux restes à payer dont les paiements seront assurés par le programme 134 pour 99,56 M€ relatifs, notamment, au soutien à la production de masques (20,04 M€), au soutien en faveur des TPE/PME (9,8 M€), au bail de l’ARCEP (17,1 M€), au bail de l’autorité de la concurrence (6,96 M€), aux engagements de la DGCCRF (3,13 M€) et aux opérations relatives au Commissariat aux communications électroniques de défense (1,87 M€).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1882,7 +1836,6 @@ Les écarts entre la LFI (167 440 081 en AE et en CP) et l’exécution 2020 hor
 - le financement, par redéploiement au sein du programme, de la participation financière du MEFR à la prestation d'accompagnement des préfigurateurs des nouvelles directions départementales interministérielles (13 421 € en AE et en CP) et le versement de 216 667 € en AE et CP de pénalités pour non-respect de l’obligation chiffrée de nominations équilibrées dans l’encadrement supérieur de la fonction publique.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En outre, des crédits n’ont pas été consommés à hauteur de 10 930 017  € en AE, des dépenses ayant été imputées par erreur sur l’action 23 alors qu’elles relevaient de l’action 4 (et notamment la dépense relative au dispositif « IA Booster » pour un montant de 5 M€) et de 20 401 680 € en CP.
 
@@ -1926,7 +1879,6 @@ Cette dépense correspond à la dotation versée à l’Agence nationale des fr�
 Des éléments de justification figurent dans la partie « opérateurs »  du  rapport  annuel  de  performance.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 63 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1965,7 +1917,6 @@ Ces subventions ont permis de mettre en œuvre 10 000 diagnostics numériques et
 \6. le versement de soldes via le fonds de concours n°1-2-00362 pour les projets « Freqlab » et « Blockchain des fréquences » portés par l’ANFR (95 600 € en AE et en CP).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -2008,7 +1959,6 @@ La participation du ministère de l’économie, des finances et de la relance a
 Enfin, un versement de 0,3 M€ en AE et en CP a été effectué sur le compte d’affectation spéciale « Participations financières de l’État », au profit d’Instex.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 65 -->
 
 ### Subvention pour charges de service public allouée à Business France (89,7 M€ en AE et CP)
 
@@ -2039,7 +1989,6 @@ Un montant de 100 M€ en AE et CP, ouvert sur le programme 134 en loi de finan
 Au tout début de la crise de la Covid-19, Bpifrance a pu soutenir de nombreuses entreprises grâce à la création de deux fonds de crise permettant de garantir des lignes de crédits confirmées et des crédits de renforcement de trésorerie. En complément du prêt garanti par l’État (PGE), un dispositif de prêts garantis (Prêts Atout) a permis de financer un renforcement du fonds de roulement de nombreuses PME et ETI.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Subvention à Business France (6,5 M€ en AE et CP)
 
@@ -2083,7 +2032,6 @@ Un montant de 1,8 M€ en AE et CP, ouvert sur le programme 134 en loi de fina
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 67 -->
 
 La contribution du Conseil général de l'économie au fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPH-FP) n'a pas été requise en 2020.
 
@@ -2129,7 +2077,6 @@ Les dépenses de gestion du site s’élèvent à 0,65 M€ en AE et 2,46 en C
 - le budget de formation des collaborateurs s’est élevé à 0,18 M€. Il permet l’accompagnement des équipes dont l’un des enjeux majeurs est le renouvellement et l’extension des compétences à un rythme soutenu au regard des évolutions rapides du secteur, tant sur le cœur de métier, le big data, les data sciences, que sur les soft skills. Un module de formation en e-learning sur le travail à distance a été proposé à l’ensemble des équipes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses des systèmes d’information (1,36 M€ en AE et 1,7 M€ en CP) couvrent les dépenses de fonctionnement courant et de maintenance des logiciels existants ainsi que le déploiement des outils de régulation par la donnée en open data et des outils de cartographie fixe et mobile. Ce poste intègre également les investissements nécessaires aux évolutions du portail d’attribution des fréquences pour expérimentation dans la bande 2.6GHz TDD et à la modernisation et la sécurisation du SI (poursuite du déploiement de la mobilité et des accès distants sécurisés VPN, mise à jour des serveurs).
 
@@ -2163,7 +2110,6 @@ Par ailleurs, l’Autorité a bénéficié de crédits dans le cadre du fond de 
 La priorité de la gestion 2020 a été de faire face à la situation sanitaire. Cela s’est traduit notamment par des dépenses d’ordre sanitaire ainsi que par des dépenses de matériel de télétravail, incluant également des logiciels, et enfin par l’installation d’équipements de visio-conférence.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 69 -->
 
 <!-- tableau id=p069-t145 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2211,7 +2157,6 @@ Les dépenses sur ce poste avait été estimées à 0,45 M€ en AE et en CP. L
 L’exécution est inférieure de près de la moitié à la prévision du PAP, évaluée à 0,30  M€ en AE et en CP, en raison de la crise sanitaire, qui a eu un impact sur les déplacements professionnels à l’étranger.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES D'INVESTISSEMENT
 
@@ -2257,7 +2202,6 @@ Aucun nouveau contrat à impact social (CIS) n’a été lancé en 2020, mais le
 Le versement effectué concerne des frais antérieurs à 2020, de fonctionnement de la délégation interministérielle à l’économie sociale et solidaire.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 71 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -2301,7 +2245,6 @@ Les écarts entre la LFI (350 941 972 € en AE et  360 616 360 € en CP) 
 - le rattachement de crédits du fonds de concours n°1-2-00341 « Téléservices guichet-entreprises » pour un montant de 819 817 € en AE et en CP, par arrêté du 04/09/2020 ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - les annulations de crédits au titre de la loi de finances rectificative n°4 du 30 novembre 2020 d’un montant de - 8 971 270 € en AE et -12 878 901 € en CP portant principalement sur les crédits mis en réserve ;
 
@@ -2347,7 +2290,6 @@ Les ressources disponibles ont été minorées de 4 456 694 € en AE et 4 843 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 73 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2390,7 +2332,6 @@ Le montant exécuté correspond principalement aux dépenses suivantes :
 - aux acquisitions de logiciels, prestations informatiques, accès à des bases de données ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - au financement de formations des personnels des corps techniques de l'industrie (action de formation destinée aux Ingénieurs de l'Industrie et des Mines stagiaires réalisée par l'IMT Lille Douai, formation continue des agents de métrologie), ainsi que des formations métier des personnels des DIRECCTE (formation administration et liquidation des entreprises en difficultés, formation de mise à jour de la réglementation des aides) ;
 
@@ -2433,7 +2374,6 @@ Les crédits ouverts en lois de finances rectificatives n°3 du 30 juillet 2020 
 - «soutien à l’Industrie du futur» (1,18 M€ en AE) dont l’opérateur est l’ASP ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 75 -->
 
 - «soutien aux investissements de modernisation de la filière aéronautique» (1,94 M€ en AE) mis en œuvre par BPiFrance ;
 
@@ -2486,7 +2426,6 @@ Si l’essentiel des centres est désormais financé par le produit de taxes aff
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p076-t126 pages=76 -->
 - **Titre** : Les contributions aux organismes internationaux (2,71 M€ en AE et en CP) déclinées de la façon suivante :
@@ -2535,7 +2474,6 @@ Cette dépense correspond au versement d’une subvention à l’Institut nation
 Cette dépense correspond au plan d’accompagnement des sous-traitants de la filière automobile pour réussir la transition écologique, identifier les meilleures opportunités de diversification, innover et investir dans de nouveaux équipements de production. Cette dépense est intervenue à partir des crédits ouverts par amendement au PLF 2020 (35 M€). Les crédits non consommés seront reportés sur la gestion 2021.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 77 -->
 
 ### Les mesures d’urgence liées à la crise sanitaire recouvrent :
 
@@ -2560,7 +2498,6 @@ Les crédits ouverts en lois de finances rectificatives n°3 du 30 juillet 2020 
 - le dispositif « relocalisation et soutien aux projets dans les secteurs critiques » (126,9 M€ en AE et 37,6 M€ sur une enveloppe de 129 M€ en AE et 40 M€ en CP). Le dispositif opéré par Bpifrance est mis en œuvre par appels à projets (un a été initié en 2020). Il vise à soutenir l’investissement dans les secteurs stratégiques, pour lesquels les enjeux de souveraineté ont été identifiés comme les plus prégnants : santé, agroalimentaire, électronique, intrants essentiels de l’industrie (chimie, matériaux, matière premières, etc.). Les crédits non consommés seront reportés sur le programme 363 « Compétitivité » de la mission relance en 2021 (cf. supra pour les frais de gestion).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La loi de finances rectificative n° 4 du 30 novembre 2020 a ouvert 60 M€ en AE et CP pour le financement du dispositif « digitalisation des commerçants et artisans », qui vise à distribuer 110 000 chèques numériques d’un montant de 500 euros aux TPE ayant dû fermer à la suite du deuxième confinement de 2020. Aucune consommation n’est intervenue en 2020, l’ouverture tardive des crédits sur la gestion n'ayant pas permis de rendre le dispositif opérationnel avant la fin d’année. La gestion et le déploiement du dispositif seront confiés à l’Agence de service de paiement en 2021. L’intégralité des crédits sera reportée sur le programme 363 « Compétitivité » de la mission relance en 2021.
 
@@ -2598,7 +2535,6 @@ Les crédits inscrits sur l'action 24 « Régulation concurrentielle des marché
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 79 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2641,7 +2577,6 @@ Depuis la réforme de 2010 (décrets des 13 juillet et 18 octobre 2010 pris en a
 En 2020, l’INC a perçu une subvention de 2,77 M€ intégrant les crédits des CTRC et la dotation de la commission des clauses abusives placée auprès de lui. À ce montant, se sont ajoutés 0,8 M€ de subvention complémentaire au titre des missions de service public de l’INC et 0,8 M€ d’aide exceptionnelle au titre des pertes enregistrées en raison de la crise sanitaire.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 2) Les subventions au mouvement consumériste (2,95 M€ en AE et en CP)
 
@@ -2683,7 +2618,6 @@ L’action n° 25, créée en 2020, intègre exclusivement des mesures adoptées
 - l’ouverture de crédits par décret n°2020-584 du 18 mai 2020 à hauteur de 284,2 M€ en AE et en CP, destinés à lancer de nouveaux marchés d'acquisition de masques textiles à usage non sanitaire (264,2 M€) et à financer des mesures de soutien des centres équestres (20 M€).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 81 -->
 
 <!-- tableau id=p081-t145 pages=81 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2724,7 +2658,6 @@ Sur les crédits ouverts en loi de finances rectificative n° 2020-473 du 25 avr
 Suite à la fermeture administrative liée à la crise sanitaire au printemps 2020, les cirques animaliers, parcs zoologiques, refuges et établissements apparentés, ont perçu des aides financières exceptionnelles sur le fondement du décret n° 2020-695 du 8 juin 2020.  Ces aides ont été destinées à l’alimentation et à la continuité des soins prodigués aux animaux. Leur versement a fait l’objet d’une délégation de gestion de crédits, établie avec la direction générale de l'aménagement, du logement et de la nature (DGALN) du ministère de la transition écologique et solidaire, avec une exécution des dépenses au niveau déconcentré.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le dispositif a été renouvelé par le décret n° 2020-1429 du 23 novembre 2020, uniquement pour les cirques animaliers, ces structures n’ayant pas pu reprendre une activité habituelle au sortir du premier confinement.
 
@@ -2741,7 +2674,6 @@ Son financement sur le programme 134 a donné lieu à une convention de déléga
 Par ailleurs, 8 M€ ont été ouverts par la LFR de fin d’année, afin de financer un dispositif de soutien complémentaire aux centres équestres. Les crédits ont été reportés en 2021 vers le programme dédié du ministère de l’agriculture et de l’alimentation.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 83 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2783,7 +2715,6 @@ Les crédits du programme versés hors SCSP aux opérateurs du P134 concernent B
 - des opérations pour compte de tiers de la DGE (pôle de compétitivité pour 0,3 M€ et community fund pour 0,27 M€) et 0,1 M€ de recettes fléchées « Welcome French Tech ».
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2837,7 +2768,6 @@ Les effectifs hors plafond d’emploi se sont élevés à 74 ETPT en 2020. Ils s
 Le schéma d’emploi est de +18 ETP : -10 pour Business France, 0 pour l’ANFR et de 28 pour l’INPI.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 85 -->
 
 ## OPÉRATEURS
 
@@ -2874,7 +2804,6 @@ Le Contrat d’objectifs et de performance (COP) a été conclu en 2018 pour la 
 - Moderniser - Optimiser les fonctions support pour s’adapter à la diversification des missions de l’Agence et contribuer à la transformation numérique de l’administration (Axe 3). Le COP prévoit des initiatives de transformation numérique (SURF), de valorisation des effectifs et de performance financière et environnementale.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2020 -->
 
 Pour l’année 2020, huit actions du COP faisaient l’objet d’un sous-objectif qui a été atteint alors que trois faisaient l’objet d’un sous-objectif qui a été partiellement atteint. Concernant l’axe 1, 83 % des six sous-objectifs sont atteints ou partiellement atteints. Concernant l’axe 2, 100 % des trois sous-objectifs sont atteints. Enfin, concernant l’axe3, 60 % des cinq objectifs sont atteints. Du retard est constaté pour un sous-objectif (l'évaluation du dispositif du temps légal au regard des perspectives d'évolution des modalités techniques de diffusion) et deux sous-objectifs ne sont pas considérés comme atteints (la remise d’une GPEEC et des pistes pour améliorer la formation ainsi que la remise d’un bilan pour moderniser et améliorer la vie au travail).
 
@@ -2898,7 +2827,6 @@ Le SPCI 2016-2020 est arrivé à terme en 2020 et le prochain SPSI, pour la pér
 Le montant de la subvention pour charge de service public (SCSP) s’élève en loi de finance initiale (LFI) pour 2020 à 40 050 000 € en AE et en CP. L’écart entre la LFI et le montant versé à l’opérateur s’explique par l’application d’une mise en réserve de 782 460 €, constituée selon les procédures de calcul de mise en réserve pondérée applicable aux opérateurs.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 87 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -2954,7 +2882,6 @@ Pour rappel, le compte financier 2020 fait État du budget « principal » de 
 Le Fonds de réaménagement du spectre (FRS) n’apparaît pas dans les tableaux budgétaires, hormis le tableau d’équilibre financier, ce fonds ayant un impact uniquement sur la trésorerie de l’ANFr.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE DE RESULTAT
 
@@ -3007,7 +2934,6 @@ L’investissement a atteint 3 181 k€ soit un écart de - 440 k€ par rappor
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 89 -->
 
 <!-- tableau id=p089-t150 pages=89 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3071,7 +2997,6 @@ L’investissement a atteint 3 181 k€ soit un écart de - 440 k€ par rappor
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2020 -->
 
 ### AUTORISATIONS BUDGETAIRES
 
@@ -3108,7 +3033,6 @@ Concernant l’enveloppe investissement : l’exécution est inférieure de 165
 Le besoin de trésorerie issu de l’activité principale a été réduit de moitié par rapport à la prévision initiale du fait d’un solde budgétaire moins déficitaire que prévu (-3 110 k€ sur les décaissements, - 411 k€ sur les encaissements) et de la contribution positive des opérations non budgétaires (+451 k€).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 91 -->
 
 <!-- tableau id=p091-t136 pages=91 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3157,7 +3081,6 @@ L’INPI est l’office français de propriété industrielle, chargé d’instr
 Les objectifs stratégiques de l’INPI sont définis dans le Contrat d’objectifs et de performance (COP) signé avec l’État pour une période de 4 ans. L’année 2020 a permis de déployer les dernières actions prévues dans le cadre du COP 2017-2020, malgré le contexte sanitaire difficile et les contraintes liées aux deux confinements. Le taux de réalisation de ce COP atteint 96 % sur la durée de son déploiement, et 94 % sur la seule année 2020.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2020 -->
 
 Le COP 2020-2024 a été signé le 23 février 2021. Il s’inscrit logiquement dans la continuité du précédent COP et constitue la déclinaison opérationnelle du plan stratégique de l’INPI. Les objectifs assignés visent en priorité à offrir des outils de protection de la propriété industrielle plus performants, à proposer de nouveaux services répondant aux attentes des entreprises, à renforcer les compétences des agents de l’INPI et à assurer une gestion raisonnée des ressources de l’établissement.
 
@@ -3185,7 +3108,6 @@ Sur le programme 218, le montant exécuté correspond à d’un versement au tit
 Par ailleurs, en application de l'article L.411-2 du code de la propriété intellectuelle, les recettes de l'INPI sont constituées presque exclusivement de redevances perçues à l'occasion de la délivrance et du maintien en vigueur des tires de propriété industrielle ainsi que de la gestion du registre national du commerce et des sociétés (RNCS); ces recettes se montent à 245,3 M€ pour un total de 249,1 M€ en recettes. Aussi, l'INPI n'est-il habituellement pas destinataire de dotations budgétaires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 93 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3233,7 +3155,6 @@ Le résultat de l’exercice 2020 se solde par un résultat bénéficiaire d’u
 Le fonds de roulement augmente en 2020 de 41,22 M€. Le financement de l’actif par l’État de 11,4 M€ correspond au transfert le 1er août 2020 du logiciel «Guichet-Entreprises», conformément à une convention signée dans le cadre du transfert du SCN « Guichet Entreprises » de la DGE à l’INPI.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p094-t144 pages=94 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3294,7 +3215,6 @@ Le fonds de roulement augmente en 2020 de 41,22 M€. Le financement de l’act
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 95 -->
 
 <!-- tableau id=p095-t142 pages=95 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3348,7 +3268,6 @@ Divers points sont à souligner pour la bonne lecture des tableaux financiers :
 - la fraction des annuités de maintien en vigueur des brevets européens que l'INPI perçoit pour reversement à l'Office Européen des Brevets (OEB) en application de la Convention sur la délivrance de brevets européens du 5 octobre 1973, figure en dépenses et en recettes dans les tableaux d'autorisation budgétaire de l'établissement, mais n'est pas comptabilisée en charges et produits dans le compte de résultat, ce qui explique en grande partie la différence d'ordre de grandeur récurrente entre les produits (179 M€) et les recettes (249 M€).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2020 -->
 
 - A compter de 2021, l'INPI percevra, au titre de sa gestion du guichet unique des formalités des entreprises, des recettes pour reversement à des centres de formalité partenaires. Ces flux devraient s'élever à 80,5 M€ en 2021. Ce motif explique en grande partie la hausse attendue des recettes et dépenses au budget initial 2021.
 
@@ -3388,7 +3307,6 @@ Issu de la fusion d’UBIFRANCE, agence française pour le développement intern
 - et de mettre en œuvre une stratégie de communication et d’influence visant à développer l’image économique de la France à l’international.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 97 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -3415,7 +3333,6 @@ Pour ce qui concerne l’attractivité et les investissements internationaux, l�
 Pour le volet promotion, il s’agissait de contribuer à la stratégie d’influence conduite par le Gouvernement pour améliorer la perception sur l’attractivité de la France. A ce titre, l’agence a co-organisé avec trois ministères le sommet Choose France qui s’est tenu à Versailles le 20 janvier 2020 avec la participation de près de 200 dirigeants d’entreprises étrangères, et plusieurs webinaires de promotion du plan France relance en direction des investisseurs étrangers en amont du sommet Choose France 2021.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p098-t150 pages=98 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3454,7 +3371,6 @@ En 2020, Business France a bénéficié de trois subventions : 89,7 M€ en pro
 Les autres financements correspondent à des transferts pour le financement d’actions prévues dans le cadre de conventions conclues avec ces ministères (telles que l’accompagnement à l’international des entreprises en Outre-Mer, l’action relative aux entreprises du patrimoine vivant pour le programme 134, les actions de communication et études en direction de la filière agroalimentaire pour le programme 149).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 99 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3508,7 +3424,6 @@ Les éléments financiers suivants sont présentés hors flux des indemnités re
 En 2020, l’agence a bénéficié de subvention de l'État à hauteur de 96,8  M€, dont 89,7 M€ depuis le programme 134, 4,7 M€ depuis le programme 112 et 2,5 M€ depuis le programme 149 au titre de la reprise des activités BtoB de Sopexa et de l’Adepta.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2020 -->
 
 Par ailleurs, 7,2 M€ de recettes fléchées ont été versées à l’opérateur dont 6,5 M€ depuis le programme 134 afin d’initier les mesures du plan de relance de l’export dès 2020.
 
@@ -3547,7 +3462,6 @@ Fin 2020, le fonds de roulement s’élève à 130,7 M€.
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 101 -->
 
 <!-- tableau id=p101-t130 pages=101 -->
 - **Unité** : (en milliers d'euros)
@@ -3611,7 +3525,6 @@ Fin 2020, le fonds de roulement s’élève à 130,7 M€.
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p102-t128 pages=102 -->
 - **Unité** : (en milliers d'euros)
@@ -3665,7 +3578,6 @@ Concernant le hors plafond 2020, tel que prévu dans le budget initial 2020 de l
 ## PLAN FRANCE TRÈS HAUT DÉBIT
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Plan France Très haut débit Programme n° 343 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3690,7 +3602,6 @@ A fin 2020, dans le cadre du PFTHD, le soutien de l’État s’élève désorma
 Le financement du PFTHD est assuré, d’une part, par les crédits du Programme d’investissement d’avenir (PIA) au travers de l’action 1 du Fonds national pour la société numérique (FSN) « Accélérer le déploiement des réseaux à très haut débit fixe et mobile sur l’ensemble du territoire national », et d’autre part, des crédits ouverts sur le présent programme 343 « Plan France très haut débit », créée en loi de finances pour 2015, qui apporte les ressources complémentaires nécessaires pour soutenir les Réseaux d’initiative publique (RIP) des collectivités territoriales. A partir de 2021, les crédits budgétaires ouverts sur le programme 364 « Cohésion », vont également contribuer à ce financement.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Plan France Très haut débit Programme n° 343 105 -->
 
 Au 31 décembre 2020, 84 dossiers de collectivités territoriales, recouvrant 98 départements ou collectivités d’outre-mer sont inscrits dans le cadre du PFTHD. Parmi ces projets, certains ont un second volet de déploiement financé (deuxième étape de déploiements lorsqu’il y a plusieurs volets). Parmi ces projets, 64 ont fait l’objet de contractualisation (contre 50 en 2019) et 55 ont bénéficié a minima d’un premier décaissement (contre 40 en 2019).
 
@@ -3703,7 +3614,6 @@ La crise sanitaire, qui a entraîné un léger retard de déploiement, conjugué
 ### INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d'intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Plan France Très haut débit Programme n° 343 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3748,7 +3658,6 @@ La part des logements et locaux professionnels de la zone d’intervention des c
 L’indicateur concerne l’ensemble des projets de l’action 1 « Réseaux d’initiative publique » (RIP), qu’ils soient engagés/financés sur les crédits du programme d'investissements d'avenir (PIA) du fonds pour une société numérique (FSN) ou sur le programme 343. Cet indicateur, réinscrit dans le PAP 2020, correspond toujours à la part des logements et des locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d’ici 2020. Les crédits PIA du FSN et du P 343 étant fongibles, seul un indicateur global à l’ensemble des projets de réseaux d’initiative publique fait sens. Il rend donc compte de l’État d’avancement des conventions de financement des projets des RIP et non des déploiements effectifs.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Plan France Très haut débit Programme n° 343 107 -->
 
 Les projets instruits au 31 décembre 2020 représentent 85 % des logements et locaux professionnels de la zone d’intervention des collectivités territoriales éligibles au très haut débit d’ici 2022 grâce à des technologies filaires (62  % en FttH, 21 % en FttN/VDSL2). Ce résultat est conforme à la prévision de 2020.
 
@@ -3773,7 +3682,6 @@ L’objectif principal du programme est la couverture du territoire en très hau
 En soutenant les projets des collectivités territoriales, le plan « France très haut débit » (PFTHD) contribue ainsi à l’amélioration de la part des logements et locaux professionnels éligibles au très haut débit.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3808,7 +3716,6 @@ En soutenant les projets des collectivités territoriales, le plan « France tr
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan France Très haut débit Programme n° 343 109 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3849,7 +3756,6 @@ En soutenant les projets des collectivités territoriales, le plan « France tr
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3881,7 +3787,6 @@ En soutenant les projets des collectivités territoriales, le plan « France tr
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan France Très haut débit Programme n° 343 111 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3908,7 +3813,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3955,7 +3859,6 @@ Les crédits LFI du programme 343 ont été en 2020 :
 La totalité des crédits du programme 343 participe au Grand plan d'investissement et est, à ce titre, exemptée de réserve de précaution.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 113 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3992,12 +3895,10 @@ La totalité des crédits du programme 343 participe au Grand plan d'investissem
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Sur 2021 les engagements et décaissements au titre des RIP seront prioritairement effectués depuis le reliquat d’enveloppe du PIA 1 (action 1 du FSN). Après prise en compte de ces reliquats (réallocation prévisionnelle de 104,5 M€ de CP) les décaissements prévus sur le programme 343 en 2021 s’élèveraient à 346 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4037,7 +3938,6 @@ L'annulation de 348,4 M€ intervenue en LFR du 30 novembre 2020 n'a pas remis 
 La totalité des crédits versée au titre des RIP depuis 2014, crédits budgétaires et crédits du PIA cumulés, s'établit à 889 M€.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p116-t140 pages=116 -->
 - **Titre** : Elle se décline de la manière suivante :
@@ -4078,7 +3978,6 @@ Le programme 343 a contribué au Grand plan d'investissement au titre de l'initi
 ## STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Statistiques et études économiques Programme n° 220 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4105,7 +4004,6 @@ En écho à ces projets stratégiques, et en cohérence également avec les enje
 En matière de production statistique, l’institut a dû en premier lieu s’adapter à la crise sanitaire. Dès le début de la période de confinement, l’Insee a réussi à réorganiser son travail pour assurer la continuité de ses missions, grâce à la généralisation du télétravail et à l’adaptation de certaines enquêtes auprès des ménages, dont la collecte est passée du face-à-face aux entretiens téléphoniques. L’Insee a également fourni de nouveaux résultats utiles aux décideurs et au public. En adaptant ses enquêtes mensuelles de conjoncture auprès des ménages et des entreprises, en utilisant de nouvelles sources de données - telles que les transactions par carte de crédit ou les données des téléphones mobiles -, et de nouvelles méthodes - principalement la prévision immédiate -, l’institut a permis d’éclairer trois sujets d’intérêt : l’évolution de la situation économique française en temps réel, la répartition de la population présente sur l’ensemble du territoire national et l’évolution du taux de mortalité (statistiques de surmortalité).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 Statistiques et études économiques BILAN STRATÉGIQUE Programme n° 220 119 -->
 
 Par ailleurs l’Insee a aidé la direction de l'animation de la recherche, des études et des statistiques (Dares), service statistique du ministère du Travail, à adapter l’enquête trimestrielle Acemo (activité et conditions d’emploi de la main d’œuvre) pour avoir des données sur le recours au télétravail et au chômage partiel.
 
@@ -4130,7 +4028,6 @@ Plus largement, la dématérialisation des enquêtes, que ce soit auprès des m�
 Afin de permettre à tous les publics de comprendre les publications de l’Insee, il s’agit également d’améliorer en continu la connaissance des attentes des utilisateurs et d’innover en matière de communication. Conformément au jalon prévu dans le contrat, la collection Insee Références a ainsi fait l’objet de plusieurs vidéos de communication grand public. Pour accompagner l’Insee Références Emploi, chômage, revenus du travail, une vidéo en animation graphique a été produite qui présente les principaux résultats de l’ouvrage, et deux vidéos de même nature ont porté sur des dossiers de l'Insee Références France, portrait social.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Statistiques et études économiques Programme n° 220 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4147,7 +4044,6 @@ Afin de permettre à tous les publics de comprendre les publications de l’Inse
 ### INDICATEUR 3.1 Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 121 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4185,7 +4081,6 @@ En septembre 2014, un nouveau règlement du système européen des comptes natio
 En dépit de la crise sanitaire sans précédent et des périodes de confinement, les indices économiques conjoncturels ont été envoyés à Eurostat aux dates prévues par les engagements européens. Un seul retard est à signaler : du fait de la crise sanitaire et du confinement total à partir du 16 mars, l’indice de la production dans la construction a souffert d’un retard, le temps de mettre en place une solution pour pallier la non disponibilité transitoire des enquêtes de branche dans le BTP. La publication de l’indice a pu reprendre normalement dès le mois suivant.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -4226,7 +4121,6 @@ Le pourcentage d'enquêtes auprès des entreprises (Insee ou SSM) utilisant le d
 Pourcentage des enquêtes auprès des ménages intégrant le mode de collecte internet ou une expérimentation internet : Dans le domaine des enquêtes auprès des ménages, les phases d’expérimentations et de tests sont primordiales avant de mettre en œuvre la collecte multimodale et le mode internet. Seules des études méthodologiques très pointues permettent d’assurer une transition sans rupture de séries. En 2020, 67 % des enquêtes auprès des ménages intègrent le mode de collecte internet ou ont donné lieu à une expérimentation d’internet dans le cadre de sa préparation à la collecte multimode. La cible que l’Insee s’était fixée a ainsi pu être tenue dans un contexte rendu difficile par la crise sanitaire.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 123 -->
 
 ### OBJECTIF
 
@@ -4257,7 +4151,6 @@ C’est un enjeu fort pour l’Insee de maintenir un haut niveau d’appréciati
 Des évolutions légères de l'indicateur d'une année à l'autre ne sont statistiquement pas significatives et malgré ces contraintes, le pourcentage d'appréciation est demeuré supérieur en 2020 au seuil prédéfini de 86  %, dans le contexte exceptionnel de la crise sanitaire. L'Insee s'est mobilisé en particulier pour apporter une information rapide et de qualité sur les conséquences économiques et sociales de la crise sanitaire. Parmi les initiatives marquantes de l'année, il a diffusé à intervalles réguliers et très rapprochés, grâce à des innovations méthodologiques, des points de conjoncture sur l'activité économique. Il a été ainsi le premier institut statistique au monde à proposer avant la fin du mois de mars une estimation du recul de l'activité consécutive au confinement. Il a également procédé à une diffusion hebdomadaire des données quotidiennes de décès toutes causes confondues, ou encore sur la population présente sur le territoire avant et après le début du premier confinement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4312,7 +4205,6 @@ Des évolutions légères de l'indicateur d'une année à l'autre ne sont statis
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 125 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4359,7 +4251,6 @@ Des évolutions légères de l'indicateur d'une année à l'autre ne sont statis
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p126-t225 pages=126 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4397,7 +4288,6 @@ Des évolutions légères de l'indicateur d'une année à l'autre ne sont statis
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 127 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4442,7 +4332,6 @@ Des évolutions légères de l'indicateur d'une année à l'autre ne sont statis
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -4494,7 +4383,6 @@ Des évolutions légères de l'indicateur d'une année à l'autre ne sont statis
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 129 -->
 
 <!-- tableau id=p129-t136 pages=129 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4505,7 +4393,6 @@ Des évolutions légères de l'indicateur d'une année à l'autre ne sont statis
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4542,7 +4429,6 @@ Les actions n° 01 « Infrastructure Statistique », n° 02 « Information su
 L’exécution budgétaire de l'année 2020 s'est vue fortement perturbée par la crise sanitaire. Tirant les conséquences de la diminution forcée des frais de déplacement (- 2,9 M€ par rapport à 2019), l'Insee a choisi de redéployer les crédits correspondants dans le développement des outils favorisant le travail à distance, notamment à travers la généralisation des postes nomades et l'extension de la capacité des serveurs.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 131 -->
 
 Il convient par ailleurs de souligner que la sous-consommation des crédits hors titre 2 résulte pour une grande partie de rattachements tardifs d’attributions de produits et de fonds de concours à hauteur de 5,3  M€, qui ont conduit l’Insee à reporter sur 2021 des opérations initialement programmées en 2020, notamment la première tranche du projet Edifice (sécurisation de l'infrastructure de production), estimée à 4 M€ en AE et CP.
 
@@ -4595,7 +4481,6 @@ TRANSFERTS ET VIREMENTS DE CRÉDITS
 - Décret n° 2020-1648 du 22 décembre portant virement de 468 453 € en AE et CP de titre 2 au profit du programme 134 « développement des entreprises et régulations » (293 241 € en Hors CAS Pensions et 15 212 € en CAS Pensions).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p132-t156 pages=132 -->
 - **Titre** : ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4632,7 +4517,6 @@ La loi du 30 juillet 2020 annulant 10 M€ d’AE s’est traduite par le dége
 Aucun mouvement de fongibilité asymétrique n’a eu lieu en 2020.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 133 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4670,7 +4554,6 @@ Le taux de consommation par rapport à la LFI-LFR 2020 se situe à 99,5 %. L’
 Entre 2019 et 2020, l'évolution de la consommation d'emplois à périmètre constant est de – 57 ETPT et traduit la mise en œuvre du schéma d'emplois 2020 à hauteur de - 40 ETPT, conjuguée à l’impact en année pleine du schéma d’emplois 2019 pour -17 ETPT.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p134-t150 pages=134 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4721,7 +4604,6 @@ Le nombre de départs constatés en 2020 est supérieur aux prévisions de dépa
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 135 -->
 
 Les recrutements comprennent les concours externes ou internes (dès lors que les lauréats étaient extérieurs au programme), ainsi que les contrats, qu'ils soient supérieurs ou inférieurs à un an.
 
@@ -4764,7 +4646,6 @@ L’action n° 01 (« Infrastructure statistique ») comporte 1 472 ETPT qui 
 L’action n° 02 (« Information sur les entreprises et synthèses économiques ») comporte 624 ETPT qui correspondent à 12,1 % de l’ensemble des ETPT du programme.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’action n° 03 (« Information démographique et sociale ») comporte 1 122 ETPT qui correspondent à 21,8 % de l’ensemble des ETPT du programme.
 
@@ -4810,7 +4691,6 @@ Les effectifs d’apprentis pour l’année scolaire 2019/2020 s’élèvent à 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 137 -->
 
 Le ratio d’efficience de la gestion des ressources humaines comprend :
 
@@ -4880,7 +4760,6 @@ La consommation des crédits de personnel pour 2020 est en diminution de 3,1 M�
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L'exécution des crédits de titre 2 hors CAS Pensions du programme s'est élevée en 2020 à 266,68  M€, soit une exécution inférieure de 1,77 M€ à la prévision LFI, en raison notamment :
 
@@ -4903,7 +4782,6 @@ La variation de la dépense de l'indemnité exceptionnelle de compensation de la
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 2 agents de l’Insee de catégorie A au titre d’un rattrapage de l’exercice précédent pour un montant total de 559 euros.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4946,7 +4824,6 @@ Les mesures catégorielles de 2020 s'élèvent à 1,9 M€, hors CAS Pensions.
 Cette enveloppe a permis de financer, au titre des mesures statutaires, la révision de la circulaire fixant les conditions d’emploi des enquêtrices et enquêteurs de l’Insee pour 0,46 M€.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’année 2020 a également enregistré la mise en œuvre de la 4ème phase d’application des mesures issues du protocole d’accord relatif aux parcours professionnels, carrières et rémunérations (PPCR) à destination des personnels des catégories A et C de l’Insee pour une dépense de 0,55 M€.
 
@@ -4967,7 +4844,6 @@ Au titre des mesures indemnitaires, l’exercice 2020 a vu la mise en place pour
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, …) est portée par le secrétariat général des ministères économiques et financiers. Les principaux dispositifs, montants et bénéficiaires sont présentés dans la partie "JPE" du programme 218 " Conduite et pilotage des politiques économiques et financières " de la mission " Gestion des finances publiques et des ressources humaines ".
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 141 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5004,12 +4880,10 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En fin d’exercice 2020, le montant des engagements non couverts par des crédits de paiement s’élève à 44,1  M€, en progression de 0,3 M€ par rapport à 2019, à mettre en relation avec l'échéancier de renouvellement des baux d'occupation de locaux. Par ailleurs, 2 M€ correspondent à des engagements ne pouvant être finalisés dans Chorus en raison d’un blocage d’ordre technique.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 143 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5048,7 +4922,6 @@ L’action n° 01 « Infrastructure Statistique » regroupe les activités à 
 Au titre de cette action, 1 472 ETPT ont été consommés, répartis en 90 ETPT d’agents de catégorie A+, 331 ETPT d’agents de catégorie A, 655 ETPT d’agents de catégorie B et 396 ETPT d’agents de catégorie C. Au sein de cette dernière catégorie, l’activité des enquêteurs de l’Insee prise en compte ici est celle des enquêteurs qui réalisent la collecte de l’indice des prix à la consommation et les opérations d’enquêtes liées au recensement (recensement des communautés au sens de l’arrêté du 26 juin 2003, enquête de contrôle de la collecte du recensement, enquêtes de mises à jour du répertoire d’immeubles localisés). Elle a représenté 153 ETPT. Par rapport au RAP 2019 (1 473 ETPT), les effectifs de l’action n° 01 diminuent de 1 ETPT, soit – 0,1 %. Cette variation résulte de l’évolution des moyens affectés à la mise en œuvre des différentes missions de l’Insee.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### TITRE 3 : DÉPENSES DE FONCTIONNEMENT
 
@@ -5096,7 +4969,6 @@ Les transferts aux autres collectivités concernent des subventions à des organ
 L’action n° 02 « Information sur les entreprises et synthèse économique » concerne essentiellement les enquêtes auprès des entreprises. Elle comprend les statistiques structurelles - enquêtes de branche et données issues du dispositif d’élaboration des statistiques annuelles d’entreprises (ESANE) - et les statistiques conjoncturelles d’entreprises comme l’indice de la production industrielle, l’indice des prix de vente dans l’industrie, l’observation et le diagnostic de l’industrie française et du tourisme, ainsi que différentes enquêtes de conjoncture.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 145 -->
 
 <!-- tableau id=p145-t155 pages=145 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5135,7 +5007,6 @@ Les dépenses de fonctionnement de cette action, soit 1 M€ en AE et 1,5 M€
 Il faut noter que certaines dépenses sont susceptibles d’être rattachées par défaut à l’action n° 5 « Pilotage et soutien », lorsqu’il s’agit de facturation globale, notamment pour l’affranchissement, la téléphonie mobile ou encore les frais de déplacement.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -5183,7 +5054,6 @@ Ces dépenses correspondent à des frais généraux liés aux enquêtes auprès 
 - affranchissement : 0,3 M€ en AE et 0,2 M€ en CP.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 147 -->
 
 Il faut noter que certaines dépenses sont susceptibles d’être rattachées par défaut à l’action n°  05 « Pilotage et soutien », lorsqu’il s’agit de facturation globale, notamment pour l’affranchissement ou la téléphonie mobile.
 
@@ -5224,7 +5094,6 @@ L’action n° 05 « Pilotage et soutien » regroupe l’ensemble des fonction
 Au titre de cette action, 1 179 ETPT ont été consommés, répartis en 82 ETPT d’agents de catégorie A+, 322 ETPT d’agents de catégorie A, 588 ETPT d’agents de catégorie B et 187 ETPT d’agents de catégorie C. Par rapport au RAP 2019 (1 213 ETPT), les effectifs de l’action n° 05 diminuent de 34  ETPT, soit – 2,8 %. Cette variation résulte de l’évolution des moyens affectés à la mise en œuvre des différentes missions de l’Insee.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### TITRE 3 : DÉPENSES DE FONCTIONNEMENT
 
@@ -5271,7 +5140,6 @@ Les dépenses d’investissement s’élèvent à 2,3 M€ en AE et à 2 M€ 
 Ces dépenses correspondent à des versements à des associations de restauration collective à destination des agents de l’Insee.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 149 -->
 
 ### ACTION
 
@@ -5313,7 +5181,6 @@ Elles couvrent les frais d’études réalisées en partenariat avec les acteurs
 Les dépenses sont pour l’essentiel, des dépenses d’impression, de frais de réception, de documentation et d’études pour 0,2 M€ en AE et 0,3 M€ en CP, et de frais de déplacement pour 0,3 M€ en AE et en CP .
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -5359,7 +5226,6 @@ Hors rémunération des élèves de l’ENSAE et de l’ENSAI, la plupart des d�
 ## STRATÉGIE ÉCONOMIQUE ET FISCALE
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégie économique et fiscale Programme n° 305 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5394,7 +5260,6 @@ En effet, le Trésor a joué un rôle majeur dans l’élaboration et la mise en
 - réaliser des avances à diverses structures et organismes faisant face à des difficultés de trésorerie, comme les aéroports et aérodromes, ou bien Île-de-France Mobilités.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Stratégie économique et fiscale Programme n° 305 153 -->
 
 Au plan international, la contribution du Trésor à la gestion de la crise s’est faite dans le cadre des instances auxquelles elle participe. Ainsi, dès le 15 avril 2020, le G20 a annoncé un accord prévoyant la suspension, entre le 1er mai et le 31 décembre 2020, des paiements en capital et intérêts de la dette due aux créanciers publics bilatéraux par les pays en développement les plus pauvres (initiative de suspension du service de la dette, ISSD). Une prolongation de 6 mois a été convenue le 14 octobre, avec la possibilité d'une nouvelle prolongation à décider au printemps 2021. Le 13 novembre 2020, les ministres des finances et les gouverneurs de banque centrale du G20 Finances ont adopté, lors d’une réunion extraordinaire, le cadre commun pour les futurs traitements de dette (« Common Framework for Debt Treatments ») qui bénéficie aux pays éligibles à l’initiative du G20 et du Club de Paris. Ces décisions permettent à de nombreux pays de libérer davantage d’espace budgétaire pour financer leurs besoins urgents, notamment sanitaires, et faire face à la pandémie.
 
@@ -5409,7 +5274,6 @@ Dès le premier confinement et tout au long de l’année, la DLF a participé �
 La DLF a par ailleurs pris une part active à l’élaboration du plan de relance, qui s’est traduit par une série de mesures votées dans le cadre de la loi de finances pour 2021. Certaines ont visé à relancer l’activité, en particulier les investissements favorables à la transition énergétique (crédits d’impôt pour la rénovation thermique des PME et l’acquisition de systèmes de charge pour véhicules électriques, prorogation de dispositifs de suramortissement en faveur de l’acquisition d’équipements peu polluants), d’autres à stimuler la compétitivité des entreprises, notamment les entreprises industrielles, et à favoriser les décisions d’implantation sur le territoire français. La loi de finances pour 2021 comporte ainsi quatre mesures permettant de diminuer le poids des principaux impôts de production à hauteur de 10 Md€ par an : réduction de moitié de la cotisation sur la valeur ajoutée des entreprises (CVAE) pour toutes les entreprises redevables de cet impôt ; modernisation des paramètres de la méthode comptable d’évaluation servant au calcul des impôts fonciers de la plupart des établissements industriels ; abaissement du taux de plafonnement de la contribution économique territoriale (CET) en fonction de la valeur ajoutée de 3 % à 2 % ; mise en place d’une mesure permettant de prolonger de trois ans l’exonération de CFE en cas de création ou d’extension d’établissements, sur délibération des collectivités locales.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégie économique et fiscale Programme n° 305 BILAN STRATÉGIQUE PLR 2020 -->
 
 La DLF a également contribué en 2020 au premier « budget vert », qui comprend une cotation intégrale des dépenses, y compris les dépenses fiscales, selon leur impact environnemental. En outre, la DLF a participé à l’analyse et à la transcription juridique de certaines propositions fiscales proposées par la convention citoyenne pour le climat, parmi lesquelles l’instauration d’une taxe sur la masse en ordre de marche des véhicules de tourisme, d’une exonération de taxe spéciale sur les conventions d'assurance (TSCA) au bénéfice des véhicules électriques, l’allongement de la durée de l'expérimentation de la part incitative de la taxe d’enlèvement des ordures ménagères (TEOMi) ou encore l’augmentation du tarif de la taxe intérieure de consommation sur les produits énergétiques (TICPE) applicable à l'essence d'aviation utilisée pour l'aviation de tourisme privée.
 
@@ -5437,7 +5301,6 @@ Enfin, en matière de fiscalité internationale, les services de la DLF ont pour
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 155 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5477,7 +5340,6 @@ Prévision de croissance et d’inflation des instituts de conjoncture : Consens
 Mode de calcul : le tableau fait apparaître les écarts (en points de pourcentage) entre les prévisions de croissance du produit intérieur brut (PIB) et d’inflation effectuées par le Gouvernement d’une part, par les instituts de conjoncture d’autre part, et la réalisation constatée
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.2 – Fiabilité des prévisions de recettes fiscales nettes
 
@@ -5524,7 +5386,6 @@ La prévision de l’inflation totale pour 2020 du Rapport économique social et
 [^2]: [2] Le pétrole est conventionnellement gelé à sa dernière valeur connue lors de la prévision.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 157 -->
 
 #### Croissance du PIB
 
@@ -5571,7 +5432,6 @@ Le montant des dépenses fiscales réalisé en 2020 n’est pas disponible. Tout
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -5616,7 +5476,6 @@ Mode de calcul : la valeur indiquée correspond au nombre de services économiqu
 Le calcul relatif aux publications actualisées est établi au regard d’un «  socle de base » qu’il est demandé aux services économiques de tenir à jour au moins une fois par an : l’insertion de fiches actualisées sur (1) la situation économique du pays de résidence, (2) les relations économiques et financières entre la France et le pays de résidence et (3) le commerce extérieur du pays de résidence. Par ailleurs, les services économiques régionaux (SER) sont tenus de publier au moins deux articles par mois au cours des 12 derniers mois. Les pages-pays des services économiques (SE) obtenant un score d’au moins 2 sur 3 et celles des services économiques régionaux (SER) obtenant un score d’au moins 3 sur 4 sont considérées comme étant de nature à proposer une information pertinente et à jour pour le public.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 159 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5663,7 +5522,6 @@ Source des données : BdF.
 Mode de calcul : le nombre de dossiers ayant fait l’objet d’une décision permettant l’apurement total et définitif de l’endettement est rapporté à l’ensemble des mesures mises en place (plans conventionnels, mesures imposées [rééchelonnement de dettes, remises de dettes, effacement partiel de créances, etc.], mesures de rétablissement personnel avec ou sans liquidation judiciaire).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 4.3 – Efficience du traitement des dossiers de surendettement
 
@@ -5709,7 +5567,6 @@ Du fait du poids des coûts fixes (en particulier : coûts informatiques, immobi
 .
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 161 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5752,7 +5609,6 @@ Du fait du poids des coûts fixes (en particulier : coûts informatiques, immobi
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5787,7 +5643,6 @@ Du fait du poids des coûts fixes (en particulier : coûts informatiques, immobi
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 163 -->
 
 <!-- tableau id=p163-t226 pages=163 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5825,7 +5680,6 @@ Du fait du poids des coûts fixes (en particulier : coûts informatiques, immobi
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5870,7 +5724,6 @@ Du fait du poids des coûts fixes (en particulier : coûts informatiques, immobi
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 165 -->
 
 <!-- tableau id=p165-t136 pages=165 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -5910,7 +5763,6 @@ Du fait du poids des coûts fixes (en particulier : coûts informatiques, immobi
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5941,7 +5793,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 167 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5984,7 +5835,6 @@ Les crédits du programme 305 prévus en PLF ont été modifiés par plusieurs a
 - une minoration de la brique budgétaire "Fonctionnement DG Trésor Centrale" de 0,24 M€ en AE et en CP, faisant passer cette brique de 3,30 M€ en PLF à 3,06 M€ en LFI 2020.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -6023,7 +5873,6 @@ Ces crédits ont été consommés à hauteur de 1,48 M€ en AE et 1,49 M€ e
 S’agissant des attributions de produits, issus de la vente de biens mobiliers du réseau international, n'ont été constatés que des rattachements résiduels (44 150 €), la gestion de ces biens ayant été transférés au 1er janvier 2019 au ministère de l'Europe et des affaires étrangères dans le cadre de la réforme des réseaux de l'État à l'étranger.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 169 -->
 
 <!-- tableau id=p169-t136 pages=169 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -6068,7 +5917,6 @@ Les crédits ouverts en LFI ont fait l’objet d’une mise en réserve initiale
 En LFI 2020, le plafond autorisé d'emplois s'élevait à 1458 équivalents temps plein travaillés (ETPT). Au terme de la gestion, la consommation moyenne annuelle du plafond d'emplois s'établit à 1 458 ETP, dont 31,2  % de catégorie A+, 34,9 % de catégorie A, 9,8 % de catégorie B et 24,1 % de catégorie C. La structure des emplois du programme est stable entre 2019 et 2020. Le taux de consommation par rapport à la LFI 2020 se situe à 100 %.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Par ailleurs :
 
@@ -6115,7 +5963,6 @@ Les primo-recrutements (171 ETP) ont essentiellement concerné des agents de ca
 La ligne "autres" recouvre les effectifs de la représentation permanente de la France auprès de l'OCDE, sise à Paris.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 171 -->
 
 <!-- tableau id=p171-t136 pages=171 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -6148,7 +5995,6 @@ Par ailleurs:
 Nombre d’apprentis pour l’année scolaire 2019-2020 :  7
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p172-t136 pages=172 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -6203,7 +6049,6 @@ Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les ef
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 173 -->
 
 <!-- tableau id=p173-t114 pages=173 -->
 | Catégorie – Ouvriers de l’État (subvention d'équilibre au FSPOEIE) – Autres (Cultes et subvention exceptionnelle au CAS Pensions) Cotisation employeur au FSPOEIE Autres cotisations | Exécution 2019 11 249 904 | Prévision LFI 2020 11 096 266 | Exécution 2020 11 732 539 |
@@ -6254,7 +6099,6 @@ Le montant des prestations relatives aux allocations d’aide au retour à l’e
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’exécution 2020 des crédits de titre 2 hors CAS « Pensions » s’est élevée à 121,2  M€, soit +0,4 M€ par rapport à la LFI. Cette légère surexécution est principalement répartie sur :
 
@@ -6294,7 +6138,6 @@ Le montant de la variation de l'indemnité dégressive IE-CSG est de -0,06 M€
 Le tableau ci-dessus détaille par catégorie les coûts moyens d’entrée et de sortie, ainsi que les coûts moyens globaux à l'issue de la gestion 2020. Ces coûts s’entendent cotisations patronales incluses, hors CAS "Pensions" et hors prestations sociales.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 175 -->
 
 Les coûts afférents aux rémunérations d’activité s’entendent hors cotisations patronales, hors CAS "Pensions" et hors prestations sociales.
 
@@ -6328,7 +6171,6 @@ Les mesures catégorielles réalisées en 2020 s'élèvent à 0,42 M€, hors 
 Les dépenses d'action sociale (aide aux familles, logement, restauration, secours, etc.) sont portées par le programme 218 « Conduite et pilotage des politiques économique et financière » de la mission « Gestion des finances publiques et des ressources humaines ». Les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE de ce programme dont le responsable est la secrétaire générale des ministères économiques et financiers.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6365,7 +6207,6 @@ Les dépenses d'action sociale (aide aux familles, logement, restauration, secou
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 177 -->
 
 Le montant des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 correspond essentiellement :
 
@@ -6374,7 +6215,6 @@ Le montant des CP nécessaires après 2021 pour couvrir les engagements non c
 - à un certain nombre d'engagements de l'agence des participations de l'État (APE) qui n'ont pas été entièrement couverts par des paiements dès 2020.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6415,7 +6255,6 @@ Le montant des CP nécessaires après 2021 pour couvrir les engagements non c
 Aux termes de l’article L.141-7 du code monétaire et financier, l’État rémunère la Banque de France pour les prestations qu’elle effectue pour son compte, sur la base de la couverture des coûts qu’elle engage dans l’exercice des missions d’intérêt général qui lui sont confiées. Les sept conventions techniques signées dans ce cadre concernent le secrétariat des commissions pour le traitement du surendettement, la tenue du compte du Trésor, la mise en circulation des monnaies métalliques, l’appui à la gouvernance de la zone franc, la gestion des accords de consolidation des dettes des États étrangers, les adjudications de valeurs du Trésor et enfin, la gestion du fichier central des chèques, étant précisé que cette dernière mission est financée par une contribution des établissements de crédit.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 179 -->
 
 Le contrat de performance signé le 21 décembre 2011 entre l’État et la Banque de France, complété par un avenant du 20 octobre 2016, prévoyait la fixation d’un objectif annuel de rémunération convenu entre les parties sur la période 2017-2020. La rémunération versée à la Banque de France en 2020 s’est établie à 229,6 M€. Les coûts afférents s’inscrivent dans une tendance baissière favorisée par la diminution de 24 % du nombre de dossiers de surendettement déposés en 2020 (109 000 dossiers) par rapport à 2019 (143 080 dossiers), mais aussi par les réformes engagées depuis plusieurs années par la Banque de France et le Gouvernement. Ainsi, la modernisation du traitement du surendettement a été poursuivie en 2020, permettant de réduire encore les effectifs affectés à cette mission (567 agents). Cette modernisation repose notamment sur le déploiement de nouveaux outils informatiques, ainsi que sur les mesures législatives de simplification et d’accélération de la procédure issues des lois n° 2013-672 du 26 juillet 2013 de séparation et de régulation des activités bancaires, n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique (Sapin II), et n°2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIème siècle, qui produisent désormais leur plein effet.
 
@@ -6442,7 +6281,6 @@ Les crédits nécessaires au fonctionnement de l’Agence France Trésor ont ét
 Ces dépenses recouvrent principalement les remboursements de mises à disposition (0,63 M€ en AE et 0,80 M€ en CP) et le paiement des honoraires des commissaires aux comptes chargés de contrôler et certifier les opérations réalisées avec la garantie de l’État par BPI Assurance Export et aux opérations réalisées pour le compte de l’État par Natixis (0,17 M€ en AE et 0,17 M€ en CP).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Autorité des normes comptables (0,48 M€ en AE et en CP)
 
@@ -6496,7 +6334,6 @@ Les dépenses de l’Autorité des normes comptables (ANC), financées par voie 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 181 -->
 
 ### Titre 3 - Dépenses de fonctionnement
 
@@ -6530,7 +6367,6 @@ La dépense de 277 € correspond à la prise en charge de frais médicaux pour
 L’action n°03 du programme 305 ne porte que sur les emplois et la masse salariale de la direction de la législation fiscale.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p182-t145 pages=182 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6545,7 +6381,6 @@ L’action n°03 du programme 305 ne porte que sur les emplois et la masse salar
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 183 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 

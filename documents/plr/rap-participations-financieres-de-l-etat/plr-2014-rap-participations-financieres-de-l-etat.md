@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l'État
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -123,7 +120,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -143,7 +139,6 @@ Le Commissaire aux participations de l’État, directeur général du service �
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -168,7 +163,6 @@ Deux opérations ont nécessité un versement ad hoc depuis le budget général 
 Les autres recettes du compte sont constituées essentiellement de réductions de capital de GIAT Industries (200 M€) et de la Société de Financement de l’Économie Française (SFEF) à hauteur de 16,97 M€, ainsi que des retours sur investissement au profit de l’État émanant de fonds de capital risque.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 11 -->
 
 ### Justification de l'écart entre le montant de recettes constaté et le montant de recettes prévu :
 
@@ -197,7 +191,6 @@ Ligne 05 : Cette ligne couvre les retours sur investissement pour l’État de p
 Ligne 06 : Les deux versements du budget général prévus dans le PLF ont été mis en œuvre à 1 M€ près. En effet, conformément à la convention du 23 décembre 2014 relative au programme d’investissements d’avenir action « Fonds souverain de la propriété intellectuelle » 99 M€ ont été versés depuis le programme 406 « Innovation » au lieu des 100 M€ initialement planifiés.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -220,7 +213,6 @@ Ligne 06 : Les deux versements du budget général prévus dans le PLF ont été
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Participations financières de l'État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -238,7 +230,6 @@ Ligne 06 : Les deux versements du budget général prévus dans le PLF ont été
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -253,7 +244,6 @@ Ligne 06 : Les deux versements du budget général prévus dans le PLF ont été
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l'État
 
@@ -271,7 +261,6 @@ Ligne 06 : Les deux versements du budget général prévus dans le PLF ont été
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l'État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -302,7 +291,6 @@ Dans ce contexte, la finalité du programme est de contribuer à la meilleure va
 Outre ces objectifs, l’APE veille à la généralisation des bonnes pratiques en matière de gouvernance et assure un suivi renforcé des résultats et des perspectives des entreprises, de leur stratégie, et notamment de leurs opérations de croissance externe sous des aspects économiques, industriels et sociaux. Les activités correspondantes sont décrites dans le rapport relatif à l’État actionnaire, rédigé chaque année par l’APE, en application de l’article 142 de la loi sur les nouvelles régulations économiques (NRE).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Opérations en capital intéressant les participations financières de l'État RAPPORT ANNUEL DE PERFORMANCES Programme n° 731 17 -->
 
 En 2014, le montant des recettes sur le compte d’affectation spéciale s’est élevé à 6 868 M€. Les dépenses sur le programme 731 s’établissent à 5 786 M€, consommés principalement par le dernier versement au profit du mécanisme européen de stabilité (MES) à hauteur de 3 262 M€, par des dotations en capital au sein des actions du Programme d’investissements d’avenir 2 (PIA2), par ’achat de titres Areva auprès du Commissariat à l’énergie atomique et aux énergies renouvelables, par l'augmentation en capital de SOGEPA afin de permettre l’entrée de l’État au capital de PSA Peugeot Citroën et enfin par l'augmentation en capital des banques multilatérales de développement.
 
@@ -329,7 +317,6 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 ### INDICATEUR 2.2 Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -382,7 +369,6 @@ Commentaires techniques
 *Les capitaux employés n'ont pas, à la date du présent rapport, été déterminés, les comptes combinés des entités relevant du périmètre de l'APE étant arrêtés à fin mai 2015.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 ### INDICATEUR 1.4 Soutenabilité de l'endettement
 
@@ -427,7 +413,6 @@ Nota bene : les dividendes sont ceux imputés sur la ligne n°2116 des recettes 
 L’évolution anticipée sur la rentabilité financière des capitaux propres, par rapport à l’exercice précédent, est principalement due à la détérioration du résultat d’AREVA (-4,3 Md€ par rapport à 2013) et la non-reconductibilité du résultat de l’EPFR correspondant à la reprise de la dette par l’État (+4,5 Md€ par rapport à 2013) compensée par l’amélioration de la quote-part de résultat net de GDF Suez (+4,3 Md€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La détérioration de la marge opérationnelle est due à la perte d’exploitation d’AREVA sur l’exercice 2014.
 
@@ -463,7 +448,6 @@ Explications de la construction de l’indicateur : les deux premiers sous-indic
 Les six autres sous-indicateurs concernent les cessions d’entreprises dont le capital est déjà ouvert et qui sont donc cotées en bourse (le cours relevé est le cours de clôture pour chacune des valeurs concernées).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 Les écarts sont donnés en valeur, en rapportant le prix effectif de cession (qu’il s’agisse d’une cession dans le cadre d’une offre à prix ouvert [OPO] ou d’un placement global garanti [PGG]) au prix fixé par la CPT, pour les deux premiers sous-indicateurs, et à la moyenne des cours de bourse 30 jours avant et/ou après l’opération, pour les six autres sous-indicateurs.
 
@@ -513,7 +497,6 @@ Les opérations qui rentrent dans la construction de l’indicateur sont :
 Source des données : contrats d’études préalables aux placements et contrats de placements.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -564,7 +547,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 23 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -607,7 +589,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -628,7 +609,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 (*) y.c. FDC et ADP
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 25 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -651,7 +631,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -690,7 +669,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 <!-- tableau id=p027-t161 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -725,7 +703,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -775,7 +752,6 @@ Les opérations de l’année 2014 intéressent principalement les entités suiv
 - Augmentation de capital de SOGEPA L’État a investi, via SOGEPA, à hauteur de 800 M€ dans le Groupe PSA Peugeot Citroën, en deux étapes : souscription d’une augmentation de capital de 1 Md€ réservée à l’État et à Dongfeng (le partenaire industriel chinois) et souscription d’une augmentation de capital de 2 Md€ sur le marché. L’opération a été calibrée de telle sorte qu’à son issue les trois principaux actionnaires (l’État, Dongfeng et la famille Peugeot) possèdent chacun 14,1 % des droits de vote. Ce financement a été assuré notamment avec le produit de cession de 1 % du capital d’Airbus intervenue le 16 janvier 2014 (451 M€) et par une augmentation de capital de la SOGEPA à hauteur de 300,62 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 - Banques multilatérales de développement (BIRD, BAfD, BAsD et BID) Conformément aux décisions prises dans le cadre du G20, l’État a contribué en 2014 à hauteur de 55,33 M€ aux augmentations de capital de ces institutions.
 
@@ -808,7 +784,6 @@ Différents achats de parts ont eu lieu au cours de l’année 2014 :
 - Achat de titres Areva Conformément à l’arrêté en date du 11 décembre 2014 autorisant le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) à céder à l’État des actions de la société anonyme Areva, il a été décidé d'acquérir auprès du CEA 27 412 875 actions (soit 7,2 % des titres) pour un montant de 334,3 M€.Cette opération de reclassement au sein de la sphère publique est destinée au démantèlement des installations nucléaires du CEA. Cette opération n’a aucune incidence sur la part de détention publique du capital de la société Areva.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - Association nationale pour la Formation Professionnelle des Adultes (AFPA ) Il a été décidé de souscrire à l’émission obligataire de l’AFPA pour un montant de 50 M€, représentant 500 obligations de 100 000 euros chacune. Au terme de cette opération, l’État détient 1 600 obligations de l’AFPA.
 
@@ -847,7 +822,6 @@ L’unique  opération réalisée a été le versement de 2,5 M€ au profit du 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -885,7 +859,6 @@ Cette action créée en octobre 2012 au sein du programme 731 a pour but de retr
 Conformément au traité signé le 2 février 2012 instituant le mécanisme européen de stabilité, ratifié en France par la loi n°2012-324 du 7 mars 2012 publiée au Journal Officiel du 8 mars 2012, et entré en vigueur le 27 septembre 2012, la France s’est engagée à souscrire aux parts libérées du capital social à hauteur de 16 308 720 000 euros. Cette souscription s’est effectuée en cinq versements identiques, les quatre premiers ayant eu lieu en 2012 et 2013, le dernier est intervenu en 2014 pour un montant total de 3 261 744 000 €.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l'État et d'établissements publics de l'État
 
@@ -903,7 +876,6 @@ Conformément au traité signé le 2 février 2012 instituant le mécanisme euro
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -920,7 +892,6 @@ Ce programme retrace les contributions apportées, à partir de la meilleure val
 ### INDICATEUR 1.2 Réduction de la dette et des charges d'intérêts de l'État
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -965,14 +936,12 @@ Source des données : Agence France Trésor
 L’indicateur donne l’impact sur la charge d’intérêt de l’État de l’affectation de recettes au désendettement de l’État, calculé en moyenne annuelle sur les cinq années qui suivent cette affectation. Par hypothèse, l’affectation des recettes au désendettement se traduit par une moindre émission de dette ou par des rachats, l’année de l’affectation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les indicateurs 1.1. de réduction de la dette et des charges d'intérêts des entités entrant dans le périmètre des APU hors État sont nuls, car aucune dépense du CAS n’a réduit la dette des entités entrant dans le périmètre des APU hors État. Concernant l’indicateur 1.2., des produits de cession de participation ont été affectés au désendettement de l’État pour la première fois depuis 2007. En résulte une diminution de la charge d’intérêt nette annuelle.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1007,7 +976,6 @@ Les indicateurs 1.1. de réduction de la dette et des charges d'intérêts des e
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1032,7 +1000,6 @@ Les indicateurs 1.1. de réduction de la dette et des charges d'intérêts des e
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1051,7 +1018,6 @@ Les indicateurs 1.1. de réduction de la dette et des charges d'intérêts des e
 (*) y.c. FDC et ADP
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1082,7 +1048,6 @@ Les indicateurs 1.1. de réduction de la dette et des charges d'intérêts des e
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1117,7 +1082,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 

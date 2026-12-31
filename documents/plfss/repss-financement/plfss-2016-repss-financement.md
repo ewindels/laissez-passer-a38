@@ -73,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: Sommaire -->
 
 ##### Indicateur n°1-2 : Évolution de la dette «courante» des organismes de Sécurité sociale (non reprise par
 
@@ -134,7 +133,6 @@ La structure du prélèvement social doit s’efforcer de concilier une exigence
 L’année 2016 sera marquée par la mise en œuvre de la deuxième étape du pacte de responsabilité et de solidarité. Celui-ci a pour objectif, avec le crédit d’impôt pour la compétitivité et l’emploi créé en 2013, de restaurer la compétitivité des entreprises. En 2015, le coût du travail au niveau du SMIC a été réduit au moyen d’une exonération complète des cotisations que les employeurs acquittent aux URSSAF, dans le cadre d’un renforcement des allègements existants, ainsi que par une baisse de 1,8 point des cotisations d’allocations familiales pour les salaires inférieurs à 1,6 fois le SMIC. En complément, le niveau des allégements de cotisations a été harmonisé pour l’ensemble des entreprises, quelle que soit leur taille.
 
 <!-- p. 6 -->
-<!-- entete-page: Présentation stratégique -->
 
 Les travailleurs indépendants dont les revenus sont inférieurs à 140% du plafond de la sécurité sociale ont bénéficié d’une exonération de 3,1 points de leurs cotisations personnelles.
 
@@ -209,7 +207,6 @@ Le suivi du montant de la dette sociale portée par la CADES permet d’appréci
 Le montant cumulé de la dette reprise par la CADES depuis sa création s’élèvera à fin 2014 à près de 237 Md€ (indicateur n°1-6), dont 110 Md€, soit près de 47%, auront déjà été amortis. La dette restant à amortir s’établit ainsi à
 
 <!-- p. 7 -->
-<!-- entete-page: Présentation stratégique -->
 
 127 Md€, en diminution de près de 4 Md€ par rapport à 2014.
 
@@ -306,7 +303,6 @@ La mise en œuvre du pacte de responsabilité au 1er janvier 2015 a renforcé le
 Enfin, même s’il n’est juridiquement pas de même nature, le crédit d’impôt pour la compétitivité et l’emploi constitue, sur le plan économique, une baisse du coût du travail pour les entreprises. Initialement égal à 4% de l’assiette des rémunérations brutes inférieures à 2,5 smic en 2013, son taux s’établit à 6% depuis 2014. Au total, l’effort public en faveur des allégements de cotisation, qui était de 21 Md€ pour l’ensemble des régimes en 2014 (indicateur de cadrage n°12), sera porté à environ 50 Md€ en 2017.
 
 <!-- p. 8 -->
-<!-- entete-page: Présentation stratégique -->
 
 Au-delà des mesures générales d’abaissement du coût du travail pour l’ensemble des bas salaires, des exonérations ont également été mises en place en faveur de certains publics fragiles, de secteurs d’activité ou de zones géographiques déterminés. Cette politique donne lieu à des compensations financières de la part de l’État qui se sont généralisées à partir de la loi du 25 juillet 1994 et dont le principe a été réaffirmé dans le cadre de la loi du 13 août 2004 réformant l’assurance maladie. Les exonérations ciblées de cotisations sociales qui ne donnent pas lieu à compensation, soit parce qu’elles sont antérieures à 1994, soit parce que le Parlement a explicitement décidé que cette compensation n’avait pas lieu d’être, s’élèveraient à près de 3,7 Md€ en 2014, soit 13% du total des exonérations (indicateur de cadrage n°12).
 
@@ -333,7 +329,6 @@ En revanche les taux de reste à recouvrer restent très importants dans les dé
 Parmi ses domaines de compétence, l’ACOSS mène de nombreuses actions qui visent à contrôler les cotisations versées par les entreprises et ainsi à lutter contre la fraude à la déclaration et au paiement des cotisations sociales et contre le travail dissimulé, synonymes de perte de ressources pour la sécurité sociale. Le taux de couverture du fichier des employeurs des URSSAF par les contrôles atteint 11,7% en 2014, en légère augmentation par rapport à 2013 (+0,3 point), après s’être quelque peu érodé depuis 2010 (indicateur n°5-3).
 
 <!-- p. 9 -->
-<!-- entete-page: Présentation stratégique -->
 
 Par ailleurs, le montant des redressements opérés en 2014 dans le cadre de la lutte contre le travail dissimulé atteint 400 M€ (y.c. UNEDIC), en progression de 25% par rapport à 2013. Ces résultats sont à mettre en regard de l’efficacité du ciblage des activités de contrôle : plus de 80% des actions de contrôle ont abouti à un redressement en 2014 (indicateur n°5-4).
 
@@ -364,7 +359,6 @@ Les responsables administratifs portant à titre principal les politiques sous-j
 # PARTIE I DONNÉES DE CADRAGE
 
 <!-- p. 13 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ## LISTE DES INDICATEURS DE CADRAGE
 
@@ -415,7 +409,6 @@ Les responsables administratifs portant à titre principal les politiques sous-j
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°1 : Montant et évolutions comparées des dépenses et recettes de la Sécurité sociale, de l’État et des collectivités locales
 
@@ -506,7 +499,6 @@ Ensemble des administrations publiques
 Source : INSEE – comptes nationaux base 2010.
 
 <!-- p. 15 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Le déficit (ou besoin de financement) des administrations publiques, autrement appelé déficit public, est de 84,1 milliards d’euros en 2014, soit l’équivalent de 3,9 % du PIB et de 6,9 % des dépenses publiques. Il se réduit globalement pour la cinquième année consécutive (7,2 % du PIB en 2009 puis 6,8 % en 2010, 5,1 % en 2011, 4,8 % en 2012 et 4,1 % en 2013), sans toutefois revenir à son niveau d’avant-crise (3,2 % en 2008).
 
@@ -537,7 +529,6 @@ Avant la crise, en 2007, la part de PIB consacrée aux dépenses des administrat
 Les recettes des administrations centrales s’élèvent en 2014 à 423 milliards d’euros, soit 19,8 % du PIB. Après avoir connu des évolutions heurtées, elles augmentent peu en 2014 (+0,9 %).
 
 <!-- p. 16 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Le besoin de financement des administrations centrales atteint 71,8 milliards d’euros en 2014, soit l’équivalent de 3,4 % du PIB. Après s’être réduit de 2010 à 2013, le déficit se creuse de nouveau en 2014.
 
@@ -554,7 +545,6 @@ Les trente dernières années ont vu l’élargissement progressif des compéten
 Les administrations locales sont déficitaires depuis 2004, alors qu’elles avaient renoué avec les excédents de 1997 à 2003. Toutefois, le solde des administrations locales demeure proche de l’équilibre, les collectivités territoriales ayant obligation de voter un budget équilibré, tel que défini par l’article L1612-4 du code général des collectivités territoriales.
 
 <!-- p. 17 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Précisions méthodologiques Le secteur des administrations publiques (APU) des comptes nationaux comprend 3 sous-secteurs :
 
@@ -582,7 +572,6 @@ Française
 Les données sont issues des comptes nationaux de l’Insee, actualisés en septembre 2015. Pour aller plus loin : Bignon N., Cheloudko P., Jolly C., Kerdrain, Larrieu S., Meinzel Th., Poiblanc B., Prady P., Quevat B., Uteza A. et Vaslin Y., « Les comptes des administrations publiques en 2014 », INSEE Première, n° 1548.
 
 <!-- p. 18 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Sous-indicateur n°1-2 : Part des dépenses consacrées à la protection sociale et à la santé dans les dépenses des administrations publiques.
 
@@ -615,7 +604,6 @@ Les administrations publiques locales versent 30,8 milliards d’euros de presta
 Par ailleurs, 40,2 milliards d’euros de prestations de protection sociale sont versées par le secteur des sociétés financières et non-financières : il s’agit des prestations versées par les mutuelles et institutions de prévoyance à leurs adhérents, des prestations versées par les entreprises à leurs salariés en complément des prestations légales, et des prestations versées par certaines grandes entreprises (comme la RATP) qui gèrent elles-mêmes la protection sociale de leurs salariés en lieu et place du régime général.
 
 <!-- p. 19 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ##### Dépenses des administrations publiques en % du PIB dans l’Union européenne en 2013
 
@@ -664,7 +652,6 @@ Cependant, ce classement comporte des limites : d’une part, les dépenses soci
 Précisions méthodologiques Source des comparaisons internationales Les dépenses des administrations publiques sont ventilées suivant une nomenclature internationale : la classification des fonctions des administrations publiques (CFAP). Cette nomenclature répartit les dépenses des administrations publiques en dix catégories selon leur finalité : services généraux des administrations publiques ; défense ; ordre et sécurité publics ; affaires économiques ; protection de l’environnement ; logement et équipements collectifs ; santé ; loisirs ; culture et culte ; enseignement ; protection sociale. Les montants de la CFAP publiés par Eurostat ont été révisés cette année suite au passage du système européen de comptes de la base SEC 1995 à la base SEC 2010. Ce changement de base a notamment entraîné une réévaluation à la hausse du PIB de la plupart des pays européens, ce qui entraîne mécaniquement une baisse de la part des dépenses publiques dans leur PIB. Source des prestations par secteur institutionnel La première partie de ce sous-indicateur présente les données d’une source différente, les comptes de la protection sociale publiés par la DREES, qui permettent d’analyser finement les dépenses de protection sociale effectuées par tous les secteurs institutionnels. Les dépenses de protection sociale correspondent aux dépenses assurant la couverture sociale des risques maladie-invalidité-accidents du travail, vieillesse-survie des conjoints, maternité-famille, chômage-réinsertion professionnelle, logement, pauvreté-exclusion sociale. Pour aller plus loin, se reporter à : Beffy M., Roussel R., « L’emploi et les politiques sociales en Europe à l’épreuve de la crise », in La protection sociale en France et en Europe en 2013 – édition 2015, DREES, mai 2010.
 
 <!-- p. 20 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°2 : Solde structurel des administrations de Sécurité sociale
 
@@ -696,7 +683,6 @@ Du fait de ces révisions, l’analyse est plus robuste en variation qu’en niv
 [^1]: 1 L’effort structurel représente, ce qui, dans la variation du solde structurel, est imputable à des facteurs discrétionnaires.
 
 <!-- p. 21 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ##### Solde structurel des ASSO (en points de PIB)
 
@@ -763,7 +749,6 @@ L’analyse des graphiques qui précèdent permet de distinguer six grandes pér
 - le début des années 2000 marque le retour d’une forte dégradation du solde structurel qui culmine en 2004 avec un déficit structurel inédit des administrations de Sécurité sociale. Les dépenses de santé, largement indépendantes de la conjoncture, accélèrent en effet sensiblement, l’agrégat étendu de la CSBM (consommation de soins et de biens médicaux) passant de 8% du PIB à 8,7% du PIB entre 2000 et 2004. Les comptes de l’UNEDIC repassent également pendant plusieurs années en position déficitaire ;
 
 <!-- p. 22 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 - la période allant de 2004 à 2008 se traduit par une amélioration de la situation structurelle des régimes sociaux, plus marquée pour les ASSO que pour le régime général. Pour ce dernier, la meilleure maîtrise de l’ONDAM pour la branche maladie a été en partie compensée par une tendance à la dégradation structurelle de la branche vieillesse en raison de l’arrivée de classes plus nombreuses aux âges de la retraite et de la création de la possibilité de retraite anticipée pour carrière longue ;
 
@@ -776,7 +761,6 @@ Précisions méthodologiques Pour le calcul du solde structurel, la première é
 [^1]: 1 Economic Papers n°536 de la Direction Générale pour les Affaires Economiques et Financières de la Commission Européenne, « Adjusting the budget balance for the business cycle : the EU methodology », Gilles Mourre, Caterina Astarita et Savina Princen, novembre 2014.
 
 <!-- p. 23 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°3 : Part des prélèvements obligatoires finançant la protection sociale
 
@@ -795,12 +779,10 @@ D’autres prélèvements obligatoires financent implicitement la protection soc
 Au total, les prélèvements obligatoires finançant directement ou indirectement la protection sociale représentent 30,4 % du PIB en 2013, soit 68 % du total des prélèvements obligatoires.
 
 <!-- p. 24 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Précisions méthodologiques Le taux de prélèvements obligatoires est calculé par l’INSEE. Il consiste à rapporter au PIB la valeur de l’ensemble des prélèvements obligatoires, c’est-à-dire des impôts et cotisations sociales effectives reçus par les administrations publiques et les institutions européennes. Les prélèvements obligatoires directement affectés au financement de la protection sociale sont les cotisations sociales effectives reçues par les administrations publiques et les impôts et taxes affectés à la protection sociale. Pour l’élargissement à l’ensemble des prélèvements obligatoires finançant directement ou indirectement la protection sociale, on considère l’ensemble des contributions publiques versées à la protection sociale et des cotisations imputées des administrations publiques (source : comptes de la protection sociale, DREES). L’agrégat des « prélèvements obligatoires finançant directement ou indirectement la protection sociale » n’était pas présenté dans les éditions précédentes de cette fiche, qui reprenait l’agrégat proche des « prélèvements sociaux », non constitué totalement de prélèvements obligatoires. Pour aller plus loin : « La Protection Sociale en France et en Europe en 2013 – édition 2015 », DREES, Études et Statistiques, fiches A3, B4 et E2.
 
 <!-- p. 25 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°4 : Évolution de la structure des recettes du régime général et des régimes d’assurance sociale des administrations de Sécurité sociale
 
@@ -881,7 +863,6 @@ Source : rapport de la Commission des comptes de la Sécurité sociale. Champ : 
 Les cotisations sociales sont la principale recette dans le champ du secteur institutionnel des administrations de Sécurité sociale (ASSO). Elles représentent 65,4 % des recettes (hors transferts internes aux administrations de Sécurité sociale) en 2013. Au sein des cotisations sociales, ce sont les cotisations à la charge des employeurs qui représentent la plus grande part, soit 44,7 % des recettes totales hors transferts, suivies des cotisations à la charge des salariés (15,4 % des recettes, sur les 20,7 % qu’acquittent au total les personnes protégées).
 
 <!-- p. 26 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Les impôts et taxes affectés sont des prélèvements obligatoires explicitement affectés au financement de la Sécurité sociale. Ils représentent 30,3 % des recettes des administrations de Sécurité sociale en 2013. Les impôts et taxes affectés sont composés principalement de la contribution sociale généralisée (CSG, 17,1 % des recettes), de la contribution au remboursement de la dette sociale (CRDS, 2,8 % des recettes) et des impôts et taxes directement affectés aux caisses de Sécurité sociale pour compenser les exonérations de cotisations sociales patronales (taxe sur les salaires, taxes sur les alcools…). Les contributions publiques, quant à elles, représentent 2,4 % des recettes. Enfin, les transferts consolidés et autres recettes représentent 1,9 % des recettes.
 
@@ -898,12 +879,10 @@ Plus globalement, la baisse de la part des cotisations sociales s’explique par
 De 2006 à 2010, un panier de recettes fiscales a été affecté aux organismes de base de Sécurité sociale pour compenser les allégements généraux de cotisations. Depuis 2011, les allègements ne sont plus compensés par ce panier, les recettes qui le composaient (droits de consommation des tabacs et alcools, taxe sur les salaires…) ayant été définitivement affectées aux caisses de Sécurité sociale selon une clé spécifique. De même, les allégements afférents aux heures supplémentaires et complémentaires, initialement mis en œuvre dans le cadre de la loi TEPA (travail, emploi et pouvoir d’achat), et dont le champ a été réduit en 2013 aux seules cotisations patronales des entreprises de moins de 20 salariés (alors que le dispositif concernait auparavant toutes les entreprises, quelque soit le nombre de salariés et portait également sur les exonérations salariales) sont compensés par l’affectation d’impôts et taxes (TVA brutes avant 2013, remplacées par l’affectation d’une part de TVA nette depuis).
 
 <!-- p. 27 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Précisions méthodologiques Les régimes d’assurance sociale au sens de la comptabilité nationale correspondent à l’ensemble des régimes de base de Sécurité sociale, l’assurance chômage et les régimes de retraite complémentaire, ainsi que certains fonds spéciaux concourant au financement des dépenses sociales comme par exemple le Fonds d’indemnisation des victimes de l’amiante (FIVA), le Fonds de solidarité vieillesse (FSV) et, depuis 2005, la Caisse nationale de solidarité pour l’autonomie (CNSA). L’ensemble des régimes d’assurance sociale et des organismes dépendant des assurances sociales (ODASS), principalement des hôpitaux, constitue le secteur institutionnel des administrations de Sécurité sociale (ASSO). Trois ruptures de séries sont à noter sur le premier graphique : - une rupture de série est observable entre les périodes 1981-1989 et 1990-2005 car, avant 1990, les données n’étaient pas connues avec le même niveau de détail. Ceci a deux conséquences. D’une part, les transferts ne peuvent pas être consolidés sur cette première période, aussi les données 1981-1989 sont-elles présentées hors transferts. D’autre part, les prestations extralégales d’employeurs versées aux agents des administrations de Sécurité sociale ne peuvent pas être distinguées des prestations extralégales d’employeurs versées par les autres administrations publiques et les entreprises, aussi le financement des prestations extralégales d’employeurs est-il exclu des données 1981-1989 ; - depuis la base 2005 des comptes nationaux, le Fonds de réserve des retraites (FRR) et la Caisse d’amortissement de la dette sociale (CADES), financés à près de 90% par des impôts et taxes, sont inclus dans cet agrégat. Ce changement a occasionné une deuxième rupture de série sur la structure globale des recettes ; - une troisième rupture de série provient du passage des comptes nationaux de la base 2005 à la base 2010. Toutefois l’impact de la révision occasionnée par le passage des comptes nationaux de la base 2005 à la base 2010 est de bien moindre ampleur sur la structure des recettes des ASSO dans les Comptes de la protection sociale que celui occasionné par le passage des comptes nationaux de la base 2000 à la base 2005.
 
 <!-- p. 28 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Sous-indicateur n°4-2 : Structure des recettes par branche du régime général et de l’ensemble des régimes de base
 
@@ -970,7 +949,6 @@ Les cotisations représentent 63% de l’ensemble des recettes de la CNAV (55% s
 S’agissant des branches maladie et famille, si elles se sont construites à l’origine selon une logique professionnelle - le droit aux prestations étant conditionné à l’exercice d’une activité professionnelle -, elles ont progressivement évolué vers une logique de droits fondés sur la seule résidence. De ce fait, leur financement a été progressivement élargi à des ressources basées sur des assiettes plus larges que les salaires. La contribution sociale généralisée (CSG), instaurée en 1991 a ainsi été dès l’origine affectée à la branche famille, puis étendue à la branche maladie en 1997. Elle finance également les avantages non contributifs de retraite via le Fonds de solidarité vieillesse (FSV), et la prise en charge de la perte d’autonomie via la Caisse nationale de solidarité pour l’autonomie (CNSA). La CSG représente plus d’un tiers des ressources de la branche maladie (régime général et tous régimes de base), et 19% de celles de la branche famille.
 
 <!-- p. 29 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Les recettes destinées à compenser les allégements généraux, sont, depuis 2011, directement affectées aux branches famille, maladie et vieillesse de sécurité sociale selon des clés de répartition fixées en LFSS. Les branches du régime général bénéficient également de recettes fiscales destinées à la compensation à l’euro près des exonérations sur les heures supplémentaires. Le montant de l’ensemble de ces recettes s’est élevé à 20,1 milliards d’euros en 2014 sur le champ du régime général, soit une légère hausse (3%) par rapport à 2013 entièrement due à l’augmentation des allégements généraux. En effet, le dispositif d’exonération sur les heures supplémentaires est en forte baisse depuis 2012. Les principales recettes sont la taxe sur les salaires, les droits de consommation sur les alcools et les taxes sur le tabac. La CNAMTS reçoit en outre des recettes fiscales spécifiques, telles qu’une fraction supplémentaire des droits de consommation sur les tabacs, des taxes à la charge de l’industrie pharmaceutique. De son côté, la CNAV est destinataire d’une fraction du prélèvement de 2% sur les revenus du patrimoine et des placements.
 
@@ -979,7 +957,6 @@ Certaines branches bénéficient enfin de transferts versés par d’autres bran
 Précisions méthodologiques Les montants de cotisations portés sur le graphique correspondent à la somme des cotisations sociales effectives acquittées par les employeurs, les salariés, les non salariés (regroupés avec les cotisations patronales) et les titulaires de revenus de remplacement (présentés dans le poste « autres cotisations ») ; ils incluent également les cotisations prises en charge par l’État dans le cadre de la compensation des exonérations ciblées de cotisations sociales accordées à des secteurs ou des publics particuliers, et qui se matérialisent par des dotations budgétaires. La contribution sociale généralisée (CSG) est la somme des prélèvements sur les revenus d’activité, les revenus de remplacement, les revenus du patrimoine et des placements et les jeux prévus à l’article L. 136-1 et suivants du code de la Sécurité sociale. Les autres impôts et taxes affectés au régime général correspondent notamment aux recettes fiscales qui, depuis 2011, sont directement affectées aux régimes de sécurité sociale selon des clés de répartition fixées en LFSS (anciennement, ces recettes étaient destinées à la compensation des allégements sur les bas salaires) et au panier de recettes fiscales servant à compenser les allégements de cotisations sociales consentis aux entreprises (loi TEPA). Ils englobent également diverses recettes fiscales affectées au régime général : droits de consommation sur les tabacs, prélèvement de 2% sur les revenus du patrimoine et des placements, taxes sur les industries médicales et pharmaceutiques. Les transferts reçus par les branches du régime général peuvent provenir d’autres branches, à l’instar des versements de la CNAF à la CNAV au titre de l’assurance vieillesse des parents au foyer, ou d’autres régimes ou fonds, comme les versements du Fonds de solidarité vieillesse (FSV) à la CNAV. Les autres produits comprennent principalement les produits financiers et les montants recouvrés au moyen des procédures de recours contre tiers.
 
 <!-- p. 30 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Sous-indicateur n°4-3 : Structure des recettes par assiette économique
 
@@ -1030,14 +1007,12 @@ La part des revenus d’activité dans le financement du régime général a rec
 En conclusion, bien que les évolutions juridiques se traduisent depuis les années 1990 par une modification sensible de la structure du financement de la protection sociale (poids grandissant des impôts et taxes affectées, des transferts et des prélèvements sociaux, cf. indicateur de cadrage n°4-1), la structure des ressources classées par assiette économique ne s’en est trouvée que modestement déformée, le financement restant assis pour 84% sur les revenus du travail.
 
 <!-- p. 31 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Précisions méthodologiques Des conventions ont été retenues pour répartir les recettes entre les quatre catégories d’assiettes économiques (revenus d’activité, de remplacement, du capital, consommation). Les cotisations des salariés et des employeurs pèsent directement sur les revenus d’activité, celles des retraités et des chômeurs sur les revenus de remplacement. Les produits de la CSG assis sur les revenus d’activité, de remplacement et du capital sont prélevés sur chaque assiette correspondante. Celui assis sur les revenus des jeux est prélevé sur la consommation. Concernant les autres impôts et taxes affectés :
 
 - les droits de consommation sur les tabacs et les alcools et la taxe sur les primes d’assurance automobile sont supposés peser sur la consommation totale des ménages, - le prélèvement social sur les revenus du capital et du patrimoine, le prélèvement « au fil de l’eau » sur les supports en euros et la taxe exceptionnelle sur la réserve de capitalisation sont prélevés sur le capital, - la taxe sur les salaires, la taxe sur les contributions à la prévoyance, les prélèvements sur les stock-options et les attributions gratuites d’actions et le forfait social sont assimilés à des prélèvements sur les revenus d’activité. Sont également pris en compte les droits de licence sur la rémunération des débitants de tabacs, la contribution sociale sur les bénéfices, les taxes médicaments, la TSCA (taxe spéciale sur les contrats d’assurance maladie). Les contributions publiques ont été ventilées en fonction de la structure des recettes de l’État. Celle-ci a été estimée en ne considérant que les quatre prélèvements principaux de l’État que sont la taxe sur la valeur ajoutée, la taxe intérieure sur les produits pétroliers, l’impôt sur le revenu et l’impôt sur les sociétés. La TVA et la TIPP sont donc prélevées sur la consommation, l’IS est assis sur le capital, le rendement de l’IR étant pour sa part supposé provenir à 70% des revenus d’activité, à 20% des revenus de remplacement et à 10% des revenus du capital. Par convention, les recettes reçues par le régime général en provenance du FSV, du FOREC et de la CNSA ont été réparties selon la structure de financement de ces fonds. Enfin, les transferts en provenance d’autres régimes et fonds sont supposés reproduire, dans ses grandes lignes, la structure du régime général.
 
 <!-- p. 32 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°5 : Évolution de la part des principaux financeurs des administrations de sécurité sociale et du régime général (ménages, entreprises, administrations publiques)
 
@@ -1076,7 +1051,6 @@ En 2013, les administrations de Sécurité sociale sont financées à hauteur de
 Entre 1990 et 2013, la part de la contribution des ménages au financement des administrations de Sécurité sociale s’est accrue de 13 points en contrepartie d’une diminution de la contribution des entreprises de 8 points et de celle des administrations publiques de 4 points. Les raisons sont notamment la montée en charge de la CSG et la croissance des exonérations de cotisations sociales patronales, compensées à la Sécurité sociale par l’affectation de recettes fiscales. Cette évolution s’est effectuée en plusieurs étapes. Au cours des années 1990, la part du financement à la charge des entreprises s’est réduite de 9 points au profit de celle reposant sur les ménages. La part des entreprises est depuis restée relativement stable, tandis que les parts des ménages et des administrations publiques connaissaient des évolutions plus heurtées. Celles-ci se traduisent en 2013 par une diminution de 4 points de la part du financement des administrations publiques et une augmentation de 3 points de celle des ménages par rapport à 2000.
 
 <!-- p. 33 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Précisions méthodologiques La répartition des recettes du régime général et des administrations de Sécurité sociale est effectuée à partir, respectivement, des comptes des régimes de Sécurité sociale présentés à la commission des comptes de la Sécurité sociale et des comptes de la protection sociale établis par la DREES. Les principales hypothèses retenues sont les suivantes :
 
@@ -1087,7 +1061,6 @@ Précisions méthodologiques La répartition des recettes du régime général e
 - les impôts et taxes affectés sont principalement payés par les ménages, en particulier ceux prélevés sur la consommation (tabac, alcool…), les taxes de type TVA et les impôts sur le revenu et le patrimoine (CSG, CRDS, prélèvement social de 2 %...). Les impôts liés à la production sont toutefois à la charge des entreprises, ainsi que les taxes sur les médicaments (sur la publicité pharmaceutique et sur les grossistes répartiteurs). En outre, la taxe sur les salaires est financée à hauteur de 60 % par les entreprises (part payée par les banques, les assurances, les cliniques et laboratoires, …) et à hauteur de 40 % par les administrations publiques (part payée par les caisses de Sécurité sociale, les hôpitaux, …). Compte tenu des conventions sous-jacentes, cet exercice ne doit être considéré que comme une évaluation approchée. D’une part, cette répartition se base sur l’observation du financement direct, sans chercher à remonter à celui du deuxième ou troisième ordre. Par exemple, on considère que les contributions publiques relèvent de l’État en tant que puissance publique, sans s’intéresser en propre à ses financeurs. D’autre part, on ne cherche pas à évaluer les impacts économiques ou les conséquences indirectes des prélèvements : ainsi on considérera par exemple qu’un alourdissement des taxes sur la consommation (alcool, tabac…) est payé par les ménages, alors qu’il peut en pratique être partiellement absorbé par une baisse de la marge des entreprises. La rupture de série en 2006 s’explique par le passage en base 2005 des comptes de la protection sociale ; la part des ménages augmente de 0,7 point au détriment de la part des entreprises et des administrations publiques. La rupture de série en 2009, due au passage en base 2010 des comptes de la protection sociale, a un impact minime (moins de 0,1 point sur la part des différents financeurs).
 
 <!-- p. 34 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Sous-indicateur n°5-2 : Évolution de la part des principaux financeurs du régime général
 
@@ -1166,7 +1139,6 @@ Administrations publiques
 Source : Commission des comptes de la sécurité sociale
 
 <!-- p. 35 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 L’analyse des ressources du régime général selon leur structure juridique (cotisations sociales, contributions publiques, ressources de nature fiscale et transferts en provenance d’autres régimes et de fonds – cf. indicateur de cadrage n°4-1) peut être complétée par une approche par financeur, les acteurs économiques retenus ici étant les secteurs institutionnels au sens de la comptabilité nationale : ménages (y compris travailleurs indépendants), entreprises et administrations publiques (État, collectivités locales, hôpitaux). Cependant, compte tenu des conventions sous-jacentes, cet exercice ne doit être considéré que comme une évaluation approchée (cf. Précisions méthodologiques).
 
@@ -1187,7 +1159,6 @@ Précisions méthodologiques Les quatre principaux types de recettes du régime 
 - les recettes reçues par le régime général en provenance du FSV ont été réparties entre les différentes catégories de financeurs en fonction de la structure de financement du fonds : les prélèvements sur les revenus des ménages regroupent la CSG, les prélèvements sur les alcools, la taxe sur les contrats de prévoyance et le prélèvement social de 2%. Seule la CSSS est acquittée par les entreprises. Les prélèvements sur les tabacs et les alcools, la taxe sur les contrats de prévoyance et la taxe sur les véhicules terrestres à moteur sont payés par les ménages, alors que la contribution sociale sur les bénéfices des sociétés et la taxe sur les véhicules des sociétés le sont par les entreprises.
 
 <!-- p. 36 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°6 : Comparaison internationale du financement des systèmes de protection sociale
 
@@ -1236,7 +1207,6 @@ La frontière entre ces deux groupes n’est cependant pas aussi tranchée et de
 En 2012, la part des cotisations sociales dans le financement de la protection sociale va de 20 % au Danemark à 81 % en Estonie, avec une moyenne européenne de 55 %. La France est un pays de tradition bismarckienne et a une proportion de cotisations sociales (62 %) plus forte que la moyenne européenne. Si les contributions publiques (y compris impôts et taxes affectés et autres recettes) ne représentent que 38 % du financement de la protection sociale française en 2012, contre 45 % pour la moyenne européenne, celle-ci progresse significativement depuis le début des années 1990.
 
 <!-- p. 37 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ##### Structure de financement des systèmes de protection sociale des pays de l’Union Européenne en 2012 par type de financement (en % du financement total)
 
@@ -1281,7 +1251,6 @@ Précisions méthodologiques La nomenclature européenne classe les sources de f
 - les autres recettes regroupent notamment les ventes de biens et services, les loyers perçus sur les biens immobiliers appartenant aux régimes de protection sociale, les produits financiers, les indemnités d’assurance, la coopération internationale, les amendes et pénalités perçues, les dons reçus... Ici, ces autres recettes ne sont pas distinguées des contributions publiques ; Pour aller plus loin, se reporter à : La Protection sociale en France et en Europe en 2013 – édition 2015, DREES, Études et Statistiques, mai 2015.
 
 <!-- p. 38 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°7 : Évolutions comparées de la masse salariale et des encaissements du régime général
 
@@ -1386,7 +1355,6 @@ Au total, la masse salariale du secteur concurrentiel, principal moteur de l’�
 Les encaissements des URSSAF au titre du secteur privé reflètent globalement l’évolution de la masse salariale privée. Ils peuvent cependant être également affectés par l’évolution des allégements de cotisations ou par des modifications réglementaires (variation des taux de cotisation, par exemple) ou encore par l’évolution de la recouvrabilité. Sur le graphique, la zone située entre la courbe bleu foncé (évolution des « encaissements Urssaf régime général secteur privé ») et la courbe bleu clair (évolution des « encaissements URSSAF régime général secteur privé + exonérations ») illustre notamment l’impact des exonérations sur l’évolution des encaissements. L’exonération des cotisations a, toutes choses égales par ailleurs, un impact négatif sur les encaissements, la courbe bleu clair est alors au dessus de celle en bleu foncé. Ce fut le cas par exemple en 2000 et 2001 avec la mise en place des dispositifs de RTT, en 2007 avec leur remplacement par les allègements « Fillon », en 2008 avec l’instauration des exonérations sur les heures supplémentaires. À l’inverse, quand les exonérations baissent, elles favorisent les encaissements (toutes choses égales par ailleurs) et la courbe bleu foncé passe alors au dessus de celle en bleu clair. C’est notamment le cas depuis la fin 2012 avec les modifications apportées par la LFR d’août 2012 aux exonérations sur les heures supplémentaires. En 2014, la loi de finances a introduit un recentrage des exonérations dont bénéficient les employeurs dans les DOM et une dégressivité pour les bénéficiaires du dispositif ZRR OIG (organismes d’intérêt général en zone de revitalisation rurale) qui ont contribué à limiter les montants d’exonération. A l’inverse, le dispositif en faveur des jeunes entreprises innovantes a été assoupli. Au total, les deux courbes sont assez proches en 2014.
 
 <!-- p. 39 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Mesurés en glissement annuel, les encaissements du secteur privé ont nettement accéléré en 2011. À partir du deuxième trimestre de 2011, leur évolution est plus dynamique que celle de la masse salariale en raison d’une part des limitations apportées à plusieurs dispositifs d’exonérations (mise en place de l’annualisation des allégements de cotisations en faveur des bas salaires, suppression des avantages en nature dans les hôtels-café-restaurants et des exonérations en faveur des entreprises de services à la personne, limitation du dispositif en faveur des jeunes entreprises innovantes) et d’autre part de la hausse de 0,1 point du taux des cotisations accidents du travail. Début 2012, l’effet de ces différents facteurs s’atténue et les évolutions des encaissements et de la masse salariale se rapprochent à nouveau. À partir du deuxième semestre de 2012, la limitation des exonérations sur les heures supplémentaires introduite par la LFR d’août 2012 et la hausse du taux des cotisations vieillesse instaurée par le décret sur les retraites anticipées de juillet 2012 entraînent une accélération des encaissements et à nouveau un écart de dynamique avec la masse salariale. Cet écart s’est maintenu en 2013 jusqu’à la fin de l’année, période à partir de laquelle il s’est réduit, avec l’atténuation de ces effets. La nouvelle hausse des taux vieillesse à partir du 1er janvier 2014 (compensée pour la part patronale par une baisse équivalente du taux famille) a pour effet d’augmenter à nouveau légèrement la différence entre les rythmes de progression. Au 1er trimestre 2015, les encaissements ont diminué sous l’effet de la forte anticipation des paiements fin décembre au titre des échéances de début janvier en raison d’effets calendaires.
 
@@ -1401,7 +1369,6 @@ Au total ces mesures ont contribué à hauteur de 0,5 point à la croissance des
 A l’inverse, la hausse du montant des exonérations de cotisations sociales pour le secteur privé explique -0,1 point de la progression des encaissements.
 
 <!-- p. 40 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 <!-- tableau id=p040-t054 pages=40 -->
 | En point de pourcentage | 2011 | 2012 | 2013 | 2014 (provisoire) |
@@ -1424,7 +1391,6 @@ A l’inverse, la hausse du montant des exonérations de cotisations sociales po
 Précisions méthodologiques Concernant la masse salariale, les données de l’indicateur sont issues d’une part de la base SEQUOIA de l’ACOSS (système pour l’étude quantitative et l’observation des assiettes), qui centralise les déclarations mensuelles et trimestrielles faites par les employeurs sur les bordereaux récapitulatifs de cotisations. Les encaissements retenus comprennent uniquement les cotisations maladie, AT, vieillesse et famille ainsi que la CSG sur revenus d’activité sur le champ des établissements relevant du secteur privé. Les encaissements et exonérations comptabilisées proviennent de la base SICOMOR (système intégré de comptabilité des organismes du recouvrement), qui centralise les montants comptabilisés dans les comptes des organismes.
 
 <!-- p. 41 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°8 : Valeur du point de CSG et des points de cotisation du régime général
 
@@ -1480,7 +1446,6 @@ Précisions méthodologiques Les valeurs de point des cotisations et de la CSG s
 - pour la valeur de point de la cotisation famille : les titulaires des administrations et des collectivités territoriales, les travailleurs indépendants, les médecins…
 
 <!-- p. 42 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°9 : Caractère contributif du système français de protection sociale et de son financement
 
@@ -1505,7 +1470,6 @@ Source : modèle INES (Insee-DREES), enquête Revenus fiscaux et sociaux 2012 ac
 [^20]: 20 à 24 ans 25 à 29 ans 30 à 34 ans 35 à 39 ans 40 à 44 ans 45 à 49 ans 50 à 54 ans 55 à 59 ans 60 à 64 ans 65 à 69 ans 70 à 74 ans 75 à 79 ans 80 ans et plus
 
 <!-- p. 43 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Hors prestations d’assurance maladie, les ménages reçoivent en équivalent personne seule, près de 3 000 euros en moyenne par an de prestations sociales lorsque la personne de référence est âgée de moins de 55 ans. Les prélèvements sociaux acquittés aux âges actifs - incluant les cotisations sociales à la charge des employeurs - augmentent progressivement avec l’âge, et atteignent 10 000 euros par an environ en équivalent personne seule pour les ménages dont la personne de référence est âgée de 50 à 59 ans. Au-delà de la soixantaine, le bilan des transferts sociaux s’inverse nettement, sous l’effet de la perception des retraites : le montant moyen de prestations reçues atteint en équivalent personne seule les 20 000 euros par an, tandis que les prélèvements acquittés retombent autour de 2 000 euros par an.
 
@@ -1540,7 +1504,6 @@ Source : modèle INES (Insee-DREES), enquête Revenus fiscaux et sociaux 2012 ac
 Précisions méthodologiques Les calculs présentés aux graphiques précédents ont été réalisés à l’aide du modèle de microsimulation Ines. Développé conjointement par la Drees et l’Insee, le modèle Ines applique à une population représentative des ménages ordinaires en France métropolitaine la législation socio-fiscale 2014. Le modèle INES est adossé aux enquêtes Revenus fiscaux et sociaux (ERFS) réalisées par l’Insee, la DGFiP, la Cnaf, la Cnav et la MSA, qui apparient les caractéristiques socio-démographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales. Les prélèvements pris en compte sont les cotisations sociales à la charge des salariés, des non salariés, des titulaires de revenus de remplacement et des employeurs, la contribution sociale généralisée (CSG), la contribution au remboursement de la dette sociale (CRDS) et la contribution de solidarité pour l’autonomie (CSA). Dans le cas des salariés, les cotisations à la charge des employeurs ont été intégrées aux calculs car elles constituent une composante, non détachable du salaire net et des cotisations salariales, de la rémunération totale du travail, et également afin de ne pas biaiser l’analyse selon que les ménages comportent des salariés ou des non salariés. En outre, dans la mesure où les prestations de l’assurance maladie ne sont pas intégrées ici aux prestations sociales, les cotisations (salariales et patronales) et contributions sociales qui les financent (une partie de la CSG) sont exclues du champ des prélèvements considéré. Cela implique une rupture de série avec la précédente édition qui prenait en compte les prélèvements de l’assurance maladie malgré l’absence des prestations correspondantes. Les montants de cotisations sont donc moins élevés mais désormais parfaitement comparables aux prestations versées. Les prestations sociales prises en compte sont : les prestations familiales dévolues à la garde d’enfants, les autres prestations familiales (allocations familiales, complément familial…), les aides au logement lorsque le ménage est locataire, les retraites (pensions, retraites, rentes viagères à titre gratuit), les allocations d’indemnisation du chômage, relevant du régime d’assurance et du régime de solidarité.. Les prélèvements acquittés et les prestations reçues pour les ménages sont ramenés en équivalent personne seule, en divisant les montants bruts par le nombre d’unités de consommation représentatif de la composition du ménage. On attribue une unité à la personne de référence du ménage, 0,5 unité aux autres personnes âgées de 14 ans et plus, et 0,3 unité aux enfants âgés de moins de 14 ans. Les montants ainsi calculés expriment ainsi l’incidence, respectivement positive et négative, des prestations et des prélèvements sociaux, sur le niveau de vie des ménages, rendus comparables malgré les différences de taille des ménages.
 
 <!-- p. 45 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°10 : Évolution de la part des salaires dans la valeur ajoutée
 
@@ -1581,7 +1544,6 @@ Puis de 1963 à 1973, la part de la rémunération du travail se stabilise autou
 - de 1974 à 1981, la valeur ajoutée augmente moins vite que la rémunération du travail, car la forte hausse des prix qui se développe alors entraîne un accroissement des salaires, qui étaient indexés sur l’inflation. Durant les huit années qui suivent, l’indexation des salaires sur l’inflation, conjuguée au ralentissement économique lié à la crise, contribue à modérer la rémunération du capital, ce qui accroît fortement la part de la rémunération du travail dans la valeur ajoutée des sociétés non-financières, de 68,6 % en 1973 à 73,3 % en 1981 ;
 
 <!-- p. 46 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 - de 1982 et 1988, la part de la rémunération du travail dans la valeur ajoutée des sociétés non financières diminue de
 
@@ -1658,7 +1620,6 @@ Grèce**
 Au sein de l’Union européenne, la rémunération des salariés représente en moyenne 59 % de la valeur ajoutée brute des sociétés non financières en 2013. Avec une part de la rémunération des salariés dans la valeur ajoutée de 66 % en
 
 <!-- p. 47 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 2013, la France fait partie des pays pour lesquels la valeur de cet indicateur est la plus élevée : elle se situe en deuxième position derrière la Croatie.
 
@@ -1671,7 +1632,6 @@ Précisions méthodologiques Le champ étudié est celui des sociétés non fina
 - l’augmentation notable de la part de la rémunération du travail dans la valeur ajoutée du secteur marchand, consécutive à une progression de la salarisation durant les années 1970 et 1980. Pour aller plus loin, se reporter à : Arnaud F., Debauche E., Laurent Th. [2015], « Les comptes de la Nation en 2014 », INSEE Première n°1549. Bournay J., Chagny O., Husson M. [2015], « Le difficile comptage des dividendes », CGT, Analyses et Documents Économiques n°120. Askenazy Ph., Cette G., Sylvain A. [2012], « Le partage de la valeur ajoutée », La Découverte, Repères. Husson M. [2010], « Le partage de la valeur ajoutée en Europe », Revue de l’IRES n°64. Cotis J.-Ph. [2009], « Partage de la valeur ajoutée, partage des profits et écarts des rémunérations en France », INSEE, Rapport au Président de la République.
 
 <!-- p. 48 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°11 : Niveau et évolution du coût du travail
 
@@ -1720,7 +1680,6 @@ En 2014, le coût horaire de la main d’œuvre s’élève à 34,60€ en Franc
 L’indice du coût du travail mesuré par l’Insee et transmis à Eurostat à des fins de comparaison internationale permet d’apprécier les différences d’évolution entre les pays (cf. précisions méthodologiques). Entre 2008 et 2014, l’indice a progressé de 11 points en France, et de 14 points en Allemagne. Il a augmenté de 12 points pour l’ensemble de l’Union européenne (cf. graphique). C’est en Suède et en Belgique que la croissance a été la plus dynamique (respectivement +17 et +16 points) tandis que le Royaume-Uni est le pays où la hausse a été la plus modérée (+8 points).
 
 <!-- p. 49 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ##### Évolution de l’indice du coût horaire du travail (indice base 100 en 2008) depuis 2008
 
@@ -1797,7 +1756,6 @@ Source : Insee, Eurostat Lecture : En France, la progression annuelle du coût h
 Une analyse par secteur d’activité montre que la France et l’Allemagne se caractérisent à présent par un coût horaire du travail identique dans l’industrie (autour de 37 €), alors qu’en 2012 le coût français (36,4 €) excédait de 1,2 € le coût allemand (35,2 €). En Italie et au Royaume-Uni, le coût dans le secteur industriel reste significativement plus faible qu’en France et en Allemagne (28,0 € en Italie et 22,6 € au Royaume-Uni). Dans le secteur de la construction et dans celui des services, le coût horaire moyen est plus élevé en France que dans les autres pays retenus ici. En revanche, en évolution sur la période 2012-2014, c’est en France que le coût progresse le moins vite pour ces deux secteurs. Par exemple, il progresse de 0,10 € dans le secteur de la construction en France contre 0,40 € en Allemagne et 1,20 € en Italie. Cette faible progression enregistrée en France par rapport à celle de nos partenaires s’explique très largement par la mise en œuvre du CICE, comme l’atteste la contraction observée en 2013 et 2014 des cotisations et des autres prélèvements à la charge des employeurs.
 
 <!-- p. 50 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ##### Évolution du coût de la main d’œuvre hors salaires et traitement par secteur (en pourcentage par rapport à l’année précédente)
 
@@ -1845,7 +1803,6 @@ Source : Insee, Eurostat
 Précisions méthodologiques Les 18 pays qui constituaient la zone euro en 2014 sont l’Allemagne, l’Autriche, la Belgique, l’Espagne, la Finlande, la France, l’Irlande, l’Italie, le Luxembourg, les Pays-Bas, le Portugal, la Grèce, la Slovénie, Chypre, Malte, la Slovaquie, l’Estonie et la Lettonie (les données indiquées ne couvre pas la Lituanie, entrée dans la zone en 2015). Les données relatives à l’union européenne (UE) sont calculées pour les 28 États membres. L'enquête sur le coût du travail (« Labour Cost Survey » - LCS) fournit des informations structurelles sur les coûts de la main-d'œuvre. Il s’agit d’une enquête quadriennale dont la vague la plus récente a été réalisée en 2012. Elle couvre les entreprises de plus de 10 employés et toutes les activités économiques, à l'exception de l'agriculture, de la sylviculture et de la pêche, l'administration publique, les ménages privés et les organisations extra-territoriales. Le coût du travail par heure de la LCS est calculé de la manière suivante: Rémunération des salariés + formation professionnelle + coûts des autres dépenses + Taxes - Subventions. L'indice du coût du travail (ICT, en anglais « Labour Cost Index » - LCI) est un indicateur conjoncturel de l'évolution des coûts salariaux horaires supportés par les employeurs. Il est calculé en divisant les coûts de main-d'œuvre par le nombre d'heures travaillées. Il porte sur l’ensemble des entreprises, quel que soit le nombre de salariés, et sur toutes les activités économiques, à l'exception de l'agriculture, de la sylviculture et de la pêche, les ménages privés et les organisations extra-territoriales. Le coût du travail est constitué du coût des salaires et traitements, ainsi que des coûts non salariaux tels que les cotisations sociales patronales. Ils ne comprennent pas les frais de formation professionnelle ou d'autres dépenses telles que les frais de recrutement, les dépenses en vêtements de travail, etc. L'indice est égal à 100 en 2008. Il est calculé de la manière suivante: Rémunération des salariés + impôts - subventions La décomposition par secteur d’activité correspond à la nouvelle réglementation d’Eurostat (NACE Rév 2) adoptée depuis décembre 2006. Elle comporte 21 catégories de secteurs. Les données relatives à la France utilisées par Eurostat sont produites par l’INSEE. Le crédit d’impôt compétitivité emploi (CICE) étant calculé sur la masse salariale, il est assimilé à une subvention au bénéfice de l’employeur.
 
 <!-- p. 51 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Sous-indicateur n°11-2 : Évolution du coût du travail, net des exonérations de charges sociales, à différents niveaux de rémunération, en France
 
@@ -1902,7 +1859,6 @@ La période 1991-1999 s’est caractérisée par une croissance annuelle de l’
 La période 1999-2012 est marquée par l’abaissement de la durée légale du travail à 35 heures hebdomadaires au 1er janvier 2000 pour les entreprises de plus de 20 salariés. À cette date, et sans tenir compte des revalorisations légales, la rémunération horaire brute des salariés concernés a augmenté de 11,3% à tous les niveaux de revenus. La mesure générale d’exonération dite Aubry II, ouverte aux seuls salariés ayant réduit leur durée du travail, a permis d’atténuer l’effet de la hausse de la rémunération brute sur l’évolution du coût du travail. Toutefois, cette exonération étant dégressive avec le niveau de salaire (cf. Précisions méthodologiques), les effets de la réduction du temps de travail se sont répercutés plus fortement au niveau des hauts salaires (1P et 2P) qu’au niveau du SMIC. Le coût réel du travail a ainsi augmenté au 1er juillet 2000 de 4,2% au niveau du SMIC, et de respectivement 9,6% et 10,4% à 1P et 2P.
 
 <!-- p. 52 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Sur l’ensemble de la période 1999-2012, l’écart entre les évolutions du coût réel du travail au niveau du SMIC et de 1 ou 2 plafond(s) a été cependant moins important qu’au cours des années 1991-1999 (croissance de 1,1% par an en moyenne au niveau du SMIC et de 1,7% par an à 1P et 2P).
 
@@ -1925,14 +1881,12 @@ En supposant que les effets des allégements de la première période de 1993 à
 [^1]: 1 « Les allégements de cotisations sociales patronales sur les bas salaires de 1993 à 2009 », Document d’études n°169, février 2012.
 
 <!-- p. 53 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Enfin, sur la période 2012-2015, de nouvelles dispositions sont entrées en vigueur afin de réduire le coût du travail et de restaurer la compétitivité des entreprises : crédit d’impôt pour l’emploi et la compétitivité (CICE), mis en place en en 2013 et renforcé en 2014, mesures du pacte de responsabilité depuis le 1er janvier 2015 (baisse de la cotisation famille et renforcement des allégements généraux de cotisation). Ces mesures se sont traduites par une forte baisse du coût réel du travail au niveau du SMIC, de 2,4% par an en moyenne sur la période 2012-2015. La baisse a été moins marquée pour les rémunérations à 1P (-0,4%). Cela s’explique par le fait que les mesures du pacte de responsabilité jouent fortement au niveau du SMIC et s’annulent à 1,6 SMIC, c’est-à-dire en deçà du plafond de la sécurité sociale. Quant au CICE, il s’applique aux rémunérations allant jusqu’à 2,5 SMIC et concerne donc les salariés rémunérés au plafond.
 
 Précisions méthodologiques Le coût horaire du travail est ici égal à la somme du salaire brut horaire et de l’ensemble des cotisations patronales (sécurité sociale, assurance chômage, retraite complémentaire, contribution de solidarité pour l’autonomie, ainsi que les taxes diverses – apprentissage, formation continue, versement transport…). Il est calculé pour des cas-types spécifiques (salariés rémunérés à 1 SMIC, 1 plafond de sécurité sociale et 2 plafonds). Les taux retenus pour le calcul des cotisations patronales sont ceux d’une entreprise de plus de 20 salariés basée en région parisienne. Les taux des cadres sont appliqués pour les salaires supérieurs ou égaux à 1P. Du montant de ces prélèvements, sont déduites les exonérations accordées au titre des mesures générales d’allégement. Cet indicateur ne tient pas compte des indemnités diverses et des majorations versées au titre des heures supplémentaires. Il tient compte de l’incidence du CICE (cf. indicateur 11.1). Le coût salarial est calculé au 1er juillet de chaque année, et les séries indicielles déflatées ont été calculées en utilisant l’inflation hors tabac en glissement annuel de juillet à juillet publiée par l’INSEE. Le salaire horaire brut au niveau du plafond est égal au montant mensuel réglementaire du plafond (3 170 € bruts en 2015) divisé par la durée légale du travail (169 heures jusqu’en 2000, puis 151,67 par la suite). Il est par conséquent fait l’hypothèse que la durée de travail des cadres est soumise à une convention de forfait en heures (de 151,67 par mois) plutôt qu’en jours. Pour mémoire, la revalorisation du montant du plafond tient compte de l’évolution moyenne des salaires estimée par le projet de loi de finances. Il est fait l’hypothèse d’une réduction du temps de travail à partir du 1er janvier 2000. De ce fait, entre le 1er juillet 2000 et le 1er juillet 2004 (dernière année avant l’achèvement du processus d’unification des SMIC), l’indicateur tient compte de la garantie mensuelle de rémunération accordée aux salariés dont le temps de travail a été réduit entre le 1er juillet 1999 et le 30 juin 2000 afin de maintenir leur rémunération mensuelle constante en dépit de la baisse du temps de travail (GMR2 de 7,02€/h au 1er juillet 2000, revalorisée annuellement jusqu’en juillet 2005).
 
 <!-- p. 54 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Sous-indicateur n°11-3 : Allégement du coût du travail au niveau du SMIC et réduction des prélèvements acquittés par les employeurs selon le niveau de salaire.
 
@@ -1977,7 +1931,6 @@ Le pacte de responsabilité et de solidarité, dont le 1er volet a été mis en 
 Au dispositif d’allégement général sur les bas salaires s’ajoute le crédit d’impôt pour la compétitivité et l’emploi (CICE), mis en place en 2013, qui bénéficie à l’ensemble des entreprises employant des salariés, imposées à l'impôt sur les sociétés (IS) ou à l'impôt sur le revenu (IR). Initialement, le crédit d’impôt était égal à 4% de la masse salariale pour les salaires inférieurs à 2,5 SMIC. Depuis le 1er janvier 2014, ce taux a été porté à 6%. Au total, la réduction du coût du travail au niveau du SMIC est ainsi, au 1er janvier 2015, de 35,75 points pour les entreprises de moins de 20 salariés, et 36,15 points pour les entreprises de plus de 20 salariés.
 
 <!-- p. 55 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ##### Allègement du coût du travail selon le niveau de salaire pour les entreprises de plus de 20 salariés, en % du salaire
 
@@ -2039,7 +1992,6 @@ Le taux d’exonération au titre des allégements généraux correspond à une 
 Les bénéficiaires du dispositif d’allégement général sur les bas salaires sont les employeurs du secteur privé soumis à l’obligation de cotiser au régime d’assurance chômage, ceux des régimes spéciaux de sécurité sociale des marins, des mines et des clercs et employés de notaires, ainsi que certains employeurs du secteur parapublic (société d’économie mixte, entreprise nationale où le secteur public détient au moins 30 % du capital social, EPIC des collectivités territoriales). Les particuliers employeurs, l’État, les collectivités territoriales, les établissements publics administratifs, les employeurs relevant des autres régimes spéciaux (en ce qui concerne les salariés affiliés à ces régimes) ne peuvent pas en bénéficier.
 
 <!-- p. 56 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Sous-indicateur n°11-4 : L’assiette du crédit d’impôt compétitivité emploi déclarée aux URSSAF
 
@@ -2076,7 +2028,6 @@ En 2014, dans le secteur privé relevant du régime général, l’assiette du C
 La part de la masse salariale éligible au CICE, c’est à dire le ratio assiette CICE / masse salariale, correspond à la part des rémunérations inférieures à 2,5 fois le SMIC. Elle dépend donc de la structure salariale, laquelle est notamment liée à la taille et au secteur d’activité de l’entreprise. Ainsi, hors associations, la part de la masse salariale éligible au CICE décroît avec la taille de l’entreprise. De 78 % pour les entreprises de moins de 9 salariés, elle décroît jusqu’à 54 % pour les entreprises de 500 à 1999 salariés (tableau A). Cette relation reflète des rémunérations en moyenne plus faibles dans les petites entreprises. Les entreprises de plus de 2000 salariés affichent un taux légèrement plus élevé en raison de la composition des très grandes entreprises, qui contiennent beaucoup d’établissements de petite taille.
 
 <!-- p. 57 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Dans les entreprises hors associations, le ratio assiette CICE / masse salariale varie entre 15 % pour le secteur cokéfaction et raffinage et 88 % pour le secteur de l’hébergement et la restauration. Globalement, ce ratio est plus important dans les secteurs à salaire moyen par tête (SMPT) relativement plus faible que la moyenne, et inversement ; le coefficient de corrélation entre les deux séries est de - 0,85. Ce constat ne se vérifie pas pour les associations : malgré un SMPT moyen relativement faible, elles affichent un ratio également faible en raison du poids limité des activités à but lucratif.
 
@@ -2103,7 +2054,6 @@ Précisions méthodologiques Créé par l’article 66 de la loi n° 2012-1510 d
 - quel que soit le régime d'imposition de leur résultat : impôt sur le revenu ou impôt sur les sociétés. Peuvent en bénéficier également les entreprises dont le bénéfice est exonéré temporairement, en application de dispositifs d'aménagement du territoire (zones franches urbaines, zones de revitalisation rurale...) ou d'encouragement à la création et à l'innovation (entreprises nouvelles, jeunes entreprises innovantes). Une entreprise éligible au CICE doit déclarer l’assiette du CICE (ensemble des rémunérations inférieures à 2,5 fois le SMIC) dans les déclarations mensuelles ou trimestrielles qu’elle adresse à son Urssaf ou à la MSA. L’Acoss centralise les déclarations aux Urssaf et transmet les informations relatives au CICE à l’administration fiscale. En outre, pour bénéficier effectivement du crédit d’impôt, l’entreprise doit déposer auprès de l’administration fiscale, en annexe de la déclaration annuelle de résultats, un formulaire spécifique permettant de déterminer le montant du crédit d’impôt. Le champ suivi par l’Acoss est celui des entreprises du secteur privé hors celles dont les salariés relèvent de la MSA (3,4 % de l’assiette déplafonnée en 2012). Les résultats sont présentés avec et hors associations. En effet, la plupart de celles-ci ne se livrant pas à des activités lucratives, elles ne sont pas soumises aux impôts commerciaux et sont donc non éligibles au CICE. Néanmoins, les associations soumises à l’impôt en raison de l’exercice d’activités à but lucratif peuvent bénéficier du CICE. Dans ce cas, l’assiette CICE est calculée sur la base des rémunérations versées aux salariés affectés aux activités soumises à l’impôt. Des résultats complémentaires sont présentés dans la publication Acosstat n° 215. Les montants d’assiette CICE présentés dans cette publication font l’objet de retraitements statistiques afin de corriger les assiettes manifestement atypiques. Ces retraitements ont peu d’impact sur les montants globaux. Les montants des crédits d’impôts accordés dans le cadre du CICE sont estimés en appliquant le taux en vigueur à l’assiette déclarée. Ainsi, le CICE est comptabilisé pour la valeur totale de la créance fiscale acquise au titre des salaires d’une année donnée, et ce, indépendamment de la date et du rythme de récupération de cette créance par l’entreprise, qui pourra être étalée sur plusieurs années, ou du choix de l’entreprise de faire valoir ou non cette créance pour réduire son impôt. Le dispositif du CICE est également traité dans la fiche 3.7 du rapport à la commission des comptes de la sécurité sociale de septembre 2015
 
 <!-- p. 58 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°12 : Montants des exonérations compensées et non compensées et leur répartition (tous régimes)
 
@@ -2181,7 +2131,6 @@ La structure de la répartition des exonérations par destination est la suivant
 La prévision réalisée au titre de l’année 2015 se caractérise par une hausse du montant des exonérations de +19 % due principalement à l’augmentation des allègements généraux (+26 %) dans le cadre du pacte de responsabilité mis en œuvre au 1er janvier 2015. Celui-ci renforce le dispositif d’allégements généraux, de sorte que l’exonération au niveau du SMIC concerne la totalité des charges recouvrées par les URSSAF, soit l’ensemble des cotisations patronales de sécurité sociale (dans la limite d’un point sur le risque des accidents du travail), la contribution de solidarité pour l’autonomie (CSA) et le versement au fonds national d’aides au logement (FNAL). De plus, pour les salaires inférieurs à 1,6 SMIC, le pacte de responsabilité a réduit le taux de cotisation d’allocations familiales de 1,8 point : le taux s’établit désormais à 3,45%.
 
 <!-- p. 59 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Précisions méthodologiques Les montants mentionnés ci-dessus correspondent à ceux des exonérations pour l’ensemble des régimes de sécurité sociale. Ils ont été transmis par les régimes et concernent à la fois les exonérations compensées (soit par le budget de l’État, soit par transfert de recettes fiscales) et les exonérations non compensées. Les montants d’exonérations sont ventilés entre cinq catégories synthétiques qui ont été définies à partir de la classification plus fine établie dans l’annexe 5 au PLFSS 2013. Elles se décomposent comme suit :
 
@@ -2196,7 +2145,6 @@ Précisions méthodologiques Les montants mentionnés ci-dessus correspondent à
 - les mesures d’exonération en faveur de secteurs géographiques (zones franches urbaines, zones de revitalisation rurale, départements d’Outre-mer, …). Il convient de noter que les données présentées ici et extraites de l’annexe 5 au projet de loi de financement de la sécurité sociale sont présentées en droits constatés, alors qu’elles étaient présentées les exercices précédents en encaissement-décaissement.
 
 <!-- p. 60 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°13 : Taux d’exonération apparent des entreprises du secteur privé
 
@@ -2240,7 +2188,6 @@ Deux indicateurs appréhendent l’intensité du recours aux exonérations :
 Le taux d’exonération apparent rapporte le montant total des exonérations à l’assiette des cotisations du régime général. Cet indicateur s’interprète comme étant le taux moyen d’exonération sur l’ensemble des salariés du régime général (cf. Précisions méthodologiques du sous-indicateur n°13-2). Il s’élève en moyenne sur le secteur concurrentiel à 4,5 % en 2014, quasi stable par rapport à 2013 (-0,02 point).
 
 <!-- p. 61 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Le taux d’exonération apparent est très variable selon les secteurs économiques : le secteur « hébergement et restauration » affiche un taux élevé (10,6 %). A l’inverse, le taux est plus bas pour le secteur de l’énergie et celui des activités financières. Plusieurs raisons expliquent ces disparités :
 
@@ -2255,7 +2202,6 @@ Précisions méthodologiques
 Le taux d’exonération rapporte les cotisations exonérées à l’assiette salariale sur le secteur concurrentiel. Les données sont en période de versement de salaires et ont été mises à jour en avril 2015. Les indicateurs sont calculés à partir des données BRC et concerne la France entière sur le seul secteur concurrentiel.
 
 <!-- p. 62 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Sous-indicateur n°13-2 : Par taille d’établissements
 
@@ -2325,12 +2271,10 @@ Le taux d’exonération, globalement stable par rapport à 2013 est en légère
 Le taux d’exonération apparent décroît régulièrement avec la taille de l’établissement et est très faible dans les établissements de plus de 2 000 salariés (0,8 %). La décroissance du taux d’exonération s’explique largement par un effet salaire moyen par tête (SMPT). Le SMPT augmente progressivement avec la taille de l’établissement (cf. tableau) et, parallèlement, le taux d’exonération diminue.
 
 <!-- p. 63 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 Précisions méthodologiques Les données correspondent aux exonérations de cotisations patronales de Sécurité sociale (maladie, famille, vieillesse, accident du travail) accordées aux employeurs du régime général. Elles sont issues des bordereaux récapitulatifs de cotisations (BRC) (données en période d’emploi). A la différence des données comptables définitives après la clôture de chaque exercice, les données issues de la base BRC sont révisées, avec l’ajout d’exonérations pouvant être affectées aux périodes antérieures. Ceci explique les révisions des données relatives aux années antérieures à 2011. Toutefois, la relative instabilité des données du fait de ces corrections permet de mieux appréhender la réalité économique des exonérations. Les données de masse salariale sont issues de la base SEQUOIA de l’ACOSS (système pour l’étude quantitative et l’observation des assiettes), qui centralise les déclarations mensuelles et trimestrielles faites par les employeurs sur les bordereaux récapitulatifs de cotisations. Le secteur concurrentiel comprend tous les secteurs d'activité économique sauf les administrations publiques, l'éducation non marchande (établissements relevant de l'État ou des collectivités locales), la santé non marchande et l'emploi par les ménages de salariés à domicile. De ce fait, les mesures « particuliers employeurs de personnel de maison » et les cotisations prises en charge par la CNAF pour la garde à domicile ne sont pas prises en compte dans l’indicateur. Sont également exclues de celui-ci les données concernant les travailleurs indépendants. Les secteurs d’activité sont issus de la nomenclature agrégée en 17 positions (NA17). Pour une présentation de cette nomenclature, on se reportera au site Internet de l’Insee : http://www.insee.fr/fr/methodes/default.asp?page=nomenclatures/agregatnaf2008/agregatnaf2008.htm Les différents taux calculés (taux d’exonération apparent par tranche de taille ou secteur) correspondent au ratio entre la somme des cotisations exonérées et l’ensemble de l’assiette déplafonnée du secteur considéré.
 
 <!-- p. 64 -->
-<!-- entete-page: PARTIE I - Données de cadrage -->
 
 ### Indicateur n°14 : Indicateur permettant d’évaluer l’ampleur de la fraude
 
@@ -2363,7 +2307,6 @@ Précisions méthodologiques La démarche Tant dans la démarche que dans l’ob
 # PARTIE II OBJECTIFS / RÉSULTATS
 
 <!-- p. 68 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 <!-- tableau id=p068-t117 pages=68 -->
 - **Titre** : LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
@@ -2408,7 +2351,6 @@ Précisions méthodologiques La démarche Tant dans la démarche que dans l’ob
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 <!-- tableau id=p069-t054 pages=69 -->
 | Objectif Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
@@ -2429,7 +2371,8 @@ Précisions méthodologiques La démarche Tant dans la démarche que dans l’ob
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: Obj ectif n°1 : Gar antir l a vi abilité financière des régimes de base de sécurité sociale PARTIE II - Objectifs / Résultats -->
+
+## Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale
 
 ### Indicateur n°1-1 : Taux d’adéquation des dépenses avec les recettes
 
@@ -2465,7 +2408,6 @@ En 2015, la poursuite des hausses des taux de cotisations vieillesse issue des L
 À l’horizon 2019, la projection à moyen terme annexée au PLFSS pour 2016 décrit une trajectoire de redressement progressif du régime général, avec un excédent de 1,8 Md€ prévu pour 2019, qui correspond à une couverture des recettes par les dépenses de 100,5%.
 
 <!-- p. 71 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 ### Sous-indicateur n°1-1-2 : de l’ensemble des régimes de base de sécurité sociale
 
@@ -2499,7 +2441,6 @@ Dans les deux cas, les charges et produits présentés ici sont cohérents avec 
 Il est à noter que si les soldes globaux du régime général et des régimes de base s’obtiennent par une simple addition des soldes des différentes branches, ce n’est pas le cas pour le total des charges et des produits car il s’agit de comptes consolidés (les transferts entre branches y sont donc neutralisés).
 
 <!-- p. 72 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Indicateur n°1-2 : Évolution de la dette «courante» des organismes de Sécurité sociale (non reprise par la CADES)
 
@@ -2529,7 +2470,6 @@ La LFSS pour 2014 a prévu un élargissement du périmètre de la reprise des de
 Toujours en conformité avec ce nouveau schéma de reprise de dette, la CADES a repris en 2015, après régularisation des montants transférés en 2014, les déficits vieillesse 2014 (1,6 Md€ de déficits CNAV, 3,7 Md€ de déficits FSV), le reliquat du déficit maladie pour 2012 (à hauteur de 1,9 Md€) et le déficit famille 2012 (2,5 Md€) ainsi qu’une partie des déficits maladie 2013 (0,3 Md€).
 
 <!-- p. 73 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 Le projet de loi de financement de la sécurité sociale pour 2016 prévoit la suppression du plafond annuel de reprise de dette de 10 Md€ et la saturation immédiate de l’enveloppe de 62 Md€ prévue par la LFSS pour 2011. Ce nouveau schéma de reprise, dont l’objectif est de profiter du niveau historiquement bas des taux sur les marchés obligataires, consiste en un transfert anticipé de 23,6 Md€ de déficits du régime général et du FSV à la CADES dès 2016. Seront ainsi repris :
 
@@ -2546,7 +2486,6 @@ Grâce à ces reprises de dette successives, la dette « courante » du régime 
 Construction de l’indicateur : le montant de la dette sociale non reprise par la CADES ou par l’État est obtenu en faisant la somme des montants des soldes comptables cumulés du régime général, du FSV et de la branche vieillesse du régime des non salariés agricoles et en en déduisant les montants repris par la CADES. Précisions méthodologiques : pour le régime général, afin de tenir compte, d’une part, des précédentes reprises de dette, et, d’autre part, des transferts d’excédents de la CNAV vers le FRR, la dette non reprise est constituée des déficits cumulés de la CNAM depuis 2007, et des déficits des autres branches depuis 2005. Cette évaluation est conforme aux préconisations de la mission d'évaluation et de contrôle de la sécurité sociale (MECSS) du Sénat de mai 2006, qui avait relevé l’absence de parfaite cohérence entre la somme des soldes cumulés depuis 1998 et le report à nouveau des branches.
 
 <!-- p. 74 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Indicateur n°1-3 : Écart entre le taux d’intérêt des emprunts de la Sécurité sociale et le taux d’intérêt du marché
 
@@ -2573,7 +2512,6 @@ Les données retracées dans le tableau ci-après illustrent par ailleurs la mod
 [^1]: 1 Dont un compte à la CDC pour un montant de 500 M€ et un compte à la Banque de France pour 200 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 <!-- tableau id=p075-t054 pages=75 -->
 | En M€ › Plafond initial fixé en LFSS Plafond rectifié Point bas de trésorerie Besoin moyen du compte ACOSS Montants moyens empruntés › Répartition du financement Encours Caisse des dépôts et consignations Encours moyen de billets de trésorerie/dépôts "sphère publique" Encours moyen de billets de trésorerie marché (BT) Encours moyen d'Euro commercial papers (ECP) Maturité moyenne des BT en jours Maturité moyenne des ECP en jours Part taux fixe (TF)/ taux variable (TV) | 2010 › 65 000 -49 700 -33 300 34 000 › 20 488 5 752 5 876 1 926 33,80 94,3 29%/71% | 2011 › 20 000 (58 000 jusqu'au 31 mai 2011) 18 000 -49500 de janvier à fin mai -9709 de juin à fin décembre -14 400 15 800 › 6 734 3 983 2 105 3 004 13,90 63,8 71%/29% | 2012 › 22 000 -18 400 -8 100 11 700 › 879 3 690 1 932 5 173 59 87 73%/27% | 2013 › 29 500 -29 300 -18 962 22 044 › 2 097 4 291 4 232 8 321 33 95 70%/30% | 2014 › 34 500 - 29 600 -22 200 24 800 › 4 456 8 150 2 197 10 014 20 91 82%/18% | 2015(1) › 36 300 -32 941 -26 629 28 257 › *** *** *** *** *** *** *** | Objectif › Pas de dépassement |
@@ -2601,7 +2539,6 @@ Enfin, le taux moyen annuel de financement de l’ACOSS, qui est déterminé en 
 Le coût moyen de financement de l’ACOSS en 2014 a suivi l’évolution à la baisse des taux d’intérêt. De plus, la structure de financement a été profondément modifiée en faisant une large place aux outils de marché à partir de 2011, par rapport à 2010, où le niveau des besoins était tel, qu’il avait exigé le recours auprès de la Caisse des dépôts et consignations à des prêts fixes d’une durée d’un an pour 20 Md€, à des conditions tarifaires plus élevées que les autres supports d’emprunt en raison à la fois du montant très élevé des sommes à mobiliser et de la durée de l’emprunt. La mobilisation des instruments de marché, dans un contexte marqué par une demande très soutenue de titre de court terme et d’« une fuite des investisseurs » vers la qualité, comme en 2013, a permis à l’ACOSS d’obtenir des marges négatives sur les ECP (cf. tableau) et dans une moindre mesure sur les Billets de trésorerie.
 
 <!-- p. 76 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 Par conséquent, le coût de financement s’est établit à 44,2 M€ en 2014 contre 26 M€ en 2013. Cette hausse s’explique principalement par un effet volume, le montant moyen d’emprunt de l’ACOSS est en effet passé de 22 Md€ en 2013 à 25 Md€ en 2014 et par un effet prix sur les mobilisations plus importantes de financement CDC. Les frais financiers restent cependant contenus grâce à un taux de financement de l’ACOSS très bas de 0,199%. Ces résultats traduisent en outre la politique d’optimisation des placements des éventuels excédents de trésorerie associés à la stratégie de gestion des risques financiers. Cette cible se traduit par les produits financiers dégagés par l’Agence, notamment grâce aux dépôts sur le compte de la CDC, de la Banque de France et les placements en pensions livrées, retranscrit dans le tableau par les intérêts créditeurs.
 
@@ -2614,7 +2551,6 @@ Le taux moyen annuel d’emprunt est déterminé en rapportant les seules charge
 Précisions méthodologiques : le taux moyen annuel servant de base de comparaison est la moyenne de l’EONIA journalier (European Over Night Interest Average) pondéré des avances mobilisées chaque jour par l’ACOSS. Il est calculé comme le rapport entre la somme des produits des emprunts journaliers par le taux journalier et la somme des emprunts.
 
 <!-- p. 77 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 ### Sous-indicateur n°1-3-2 : Respect des limites et coûts associés à la politique de couverture des besoins de trésorerie de la Caisse centrale de la mutualité sociale agricole (CCMSA)
 
@@ -2647,7 +2583,6 @@ Cette reprise a été financée par la mobilisation de surcroît de ressources e
 - d’autre part, l’affectation de recettes supplémentaires à la branche vieillesse pour 400 M€ en 2012, soit une réduction de près de 30 % de son besoin de financement en 2012. En 2014, compte tenu du maintien d’une situation déficitaire pour 0,3 Md€ de la branche vieillesse du régime des exploitants agricoles, la trésorerie du régime est caractérisée par un point bas de trésorerie qui s’est établi à 3,051 Md€ – avec une hausse de 0,16 Md€ par rapport à 2013, grâce à la mesure d’optimisation des flux de trésorerie introduite en
 
 <!-- p. 78 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 LFSS pour 2014 –, pour un plafond d’emprunt fixé à 3,5 Md€ en LFSS pour 2014, en baisse de 0,5 Md€ par rapport au montant du plafond de l’année 2013. Pour couvrir les besoins de financement de sa trésorerie, la CCMSA a signé une convention financière couvrant un montant global d’emprunt de 2,95 Md€ au maximum avec un syndicat bancaire mené par le Crédit agricole, élargi à d’autres partenaires bancaires, selon un schéma prévoyant deux tranches :
 
@@ -2656,7 +2591,6 @@ LFSS pour 2014 –, pour un plafond d’emprunt fixé à 3,5 Md€ en LFSS pour 
 - une tranche B pour 50 M€, utilisable pour des tirages de 1 à 7 jours d’un montant minimum de 5 M€. En 2014, la baisse du taux d’emprunt, (de 1,471 % en 2013 à 1,459% en 2014), résultat du faible taux EONIA sur l’année 2014, limite la hausse du coût de financement du régime qui s’établit en légère hausse, à 37,4 M€ contre 35,7 M€ en 2013. La hausse résulte de l’augmentation des montants empruntés de près de 0,2 Md€, passant de 2,368 Md€ à 2,547 Md€ entre 2013 et 2014.
 
 <!-- p. 79 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 ### Indicateur n°1-4 : Suivi de la compensation par l’État des dispositifs supportés pour son compte par la Sécurité sociale
 
@@ -2693,7 +2627,6 @@ Construction de l’indicateur : cet indicateur rapproche les dotations destiné
 Précisions méthodologiques : les montants d’exonération mentionnés pour un exercice donné représentent les pertes de cotisations enregistrées par les régimes du 1er janvier au 31 décembre de cet exercice.
 
 <!-- p. 80 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Sous-indicateur n°1-4-2 : Taux de couverture instantané des dépenses de prestations
 
@@ -2722,7 +2655,6 @@ Construction de l’indicateur : cet indicateur rapproche, pour chaque exercice,
 Les prestations concernées sont l’allocation adulte handicapé, l’aide médicale de l’Etat, les allocations logement, l’aide au logement temporaire, l’allocation supplémentaire invalidité et les prestations financées par le fonds national des solidarités actives qui sont servies par les organismes de sécurité sociale.
 
 <!-- p. 81 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 ### Sous-indicateur n°1-4-3 : Situation nette de l’État vis-à-vis de la Sécurité sociale
 
@@ -2764,7 +2696,6 @@ L’indicateur présente, en volume et en taux d'évolution, la « situation net
 La « situation nette » correspond aux sommes restant dues après déduction des versements éventuels de l'État intervenus entre le 1er janvier et le 30 juin pour apurer les dettes des exercices précédents, notamment en application de dispositions de lois de finances rectificatives.
 
 <!-- p. 82 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Indicateur n°1-5 : Indicateur sur la neutralité des relations financières de la sécurité sociale et de ses partenaires
 
@@ -2798,7 +2729,6 @@ Résultats : le tableau suivant décrit l’écart à la neutralité financière
 [^1]: 1 Concernant plus particulièrement l’État, l’indicateur est en cohérence avec l’état semestriel présentant la dette de ce dernier vis-à-vis du régime général, soit une dette de 0,1 Md€ à fin 2014.
 
 <!-- p. 83 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 - le coût est calculé sur la base du coût de financement annuel moyen de l’ACOSS, soit Eonia1 + 1,6 bp en 2012 pour un prix moyen de 0,18 %, Eonia + 4,3 bp en 2013 pour un prix moyen de 0,14% et Eonia + 10,4 bp en 2014 pour un prix moyen de 0,20% (cf. sous-indicateur n°1-3-1) ;
 
@@ -2825,7 +2755,6 @@ Les graphiques suivants retracent respectivement l’impact quotidien des écart
 [^1]: 1 EONIA (Euro OverNight Index Average), taux de l’argent au jour le jour sur les marchés financiers. Il représente le taux de référence quotidien des dépôts interbancaires en blanc (c »est à dire sans être gagés par des titres) effectués au jour le jour dans la zone euro. Il s’agit de la moyenne, pondérée par les montants, des taux effectivement traités sur le marché monétaire interbancaire de l’euro pendant la journée par un large échantillon de grandes banques, pour des dépôts/prêts jusqu’au lendemain ouvré.
 
 <!-- p. 84 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 #### profil 2005 à 2014 du compte Acoss avec et hors dettes
 
@@ -2878,7 +2807,6 @@ Construction de l’indicateur : il y a spontanément neutralité financière qu
 Quand la neutralité financière n’est pas strictement respectée, l’ACOSS emprunte auprès de la Caisse des Dépôts ou auprès des marchés financiers (sous forme de billets de trésorerie ou d’euro commercial papers) la somme due par le partenaire de façon à ce que son compte bancaire soit équilibré. Cette « sur-mobilisation » (ou, symétriquement, ce moindre emprunt dans le cas d’anticipation de paiement) a un impact sur les intérêts supportés par le régime général.
 
 <!-- p. 85 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 Le coût en termes d’intérêts d’emprunt, valorisé au taux de financement moyen annuel de l’ACOSS (cf. indicateur « objectifs/résultats » n° 1-3, 1er sous-indicateur), est évalué en fonction de la « surmobilisation » imputable au retard de paiement. Les variables retenues pour mesurer le principe de neutralité financière entre l’ACOSS et chaque partenaire sont les suivantes :
 
@@ -2891,7 +2819,6 @@ Le coût en termes d’intérêts d’emprunt, valorisé au taux de financement 
 Précisions méthodologiques : les valeurs relatives aux données 2012 et 2013 concernant le RSA versé par les départements ont été actualisées par rapport à l’édition précédente du PQE. Une mise à jour des résultats a pu être réalisée au regard de l’actualisation des données fournies par la CNAF depuis l’entrée en vigueur du dispositif en 2009 et des travaux d’analyse conduits par la Mission Nationale Financière de l’Acoss.
 
 <!-- p. 86 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Sous-indicateur n°1-5-2 : Indicateur sur la neutralité des relations financières de la CCMSA et de ses partenaires
 
@@ -2918,7 +2845,6 @@ Résultats : le tableau suivant retrace, pour le régime des exploitants agricol
 Sur de nombreux dispositifs, les écarts à la neutralité des versements de l’État dépendent du niveau des dotations de l’État votées en LFI et des prévisions initiales de coût des dispositifs. En effet, les flux financiers pour la compensation des exonérations et le remboursement des prestations sont régis par convention, cette convention prévoyant sur la base des montants de dotation LFI le versement d’un ou de trois acomptes à des dates prédéfinies. Les ajustements aux dépenses ou aux moindres recettes sont réalisés en fin d’exercice. Le calcul de ces écarts à la neutralité intègre également les créances ou les dettes au titre des exercices antérieurs.
 
 <!-- p. 87 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 En 2014, les retards de paiements de l’État ont entraîné une « sur-mobilisation » quotidienne par la CCMSA de 63,14 M€ en moyenne. Cette sur-mobilisation de fonds auprès des partenaires bancaires a induit plus de 30 000€ d’intérêts débiteurs supplémentaires.
 
@@ -2939,7 +2865,6 @@ de fonds ;
 - l’impact sur le profil annuel traduit le montant moyen quotidien des besoins de financement en plus ou en moins induits par le non respect de la neutralité financière par le partenaire.
 
 <!-- p. 88 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Indicateur n°1-6 : Suivi de la dette sociale portée par la CADES
 
@@ -2979,7 +2904,6 @@ Toujours en application du volet « vieillesse » de la reprise de dette prévue
 En 2014, 10 Md€ de dette supplémentaire ont été repris conformément au schéma prévu par la LFSS pour 2014, correspondant, pour 6 Md€ aux déficits prévisionnels pour 2013 de la CNAV et du FSV (respectivement 3,3 Md€ et 2,7 Md€) ainsi qu’à une partie du déficit de la CNAM pour 2012 égale à 4 Md€.
 
 <!-- p. 89 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 En 2015, toujours en application de l’élargissement de périmètre acté en LFSS pour 2014, la CADES a repris, les déficits 2014 de la CNAV (1,6 Md€) et du FSV (3,7 Md€), les montants étant indiqués après régularisation au titre de la reprise 2014, ainsi que le reliquat du déficit 2012 de la CNAM (1,9 Md€), le déficit 2012 de la branche famille (2,5 Md€) et une partie du déficit 2013 de la CNAM (0,3 Md€).
 
@@ -3030,7 +2954,6 @@ Source : CADES, (p) : prévisionnel.
 Construction de l’indicateur : le montant de la dette sociale portée par la CADES est constitué de la somme des montants dont la charge a été transférée à cette caisse par une disposition législative depuis sa création et dont la reprise est effective au dernier jour de l’exercice concerné. Le montant restant à rembourser résulte de la différence entre le montant de la dette sociale transférée à la CADES tel que défini ci-dessus à la fin d’un exercice donné et le montant cumulé des amortissements effectués à la fin de l’exercice concerné. Il correspond à la situation nette comptable de la CADES.
 
 <!-- p. 90 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Sous-indicateur n°1-6-2 : Amortissements annuels et intérêts versés par la CADES
 
@@ -3072,7 +2995,6 @@ Pour l’année 2015, le ratio dette amortie / ressources devrait être en augme
 Construction de l’indicateur : le montant de l’amortissement effectué par la CADES qui s’apparente au résultat net de la Caisse est égal à la différence entre les ressources encaissées pendant l’année et les intérêts payés par la CADES. II est utilisé pour le remboursement du principal.
 
 <!-- p. 91 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 ### Sous-indicateur n°1-6-3 : Perspectives d’extinction de la dette sociale de la CADES
 
@@ -3105,7 +3027,6 @@ Construction de l’indicateur : la CADES présente au passif de son bilan une d
 Le bilan peut ainsi être projeté sur un horizon suffisamment long par la méthode de simulation évoquée, afin de déterminer la vitesse d’amortissement de la dette, et en particulier l’intervalle de confiance de la durée d’amortissement.
 
 <!-- p. 92 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Sous-indicateur n°1-6-4 : Taux de refinancement de la CADES
 
@@ -3134,7 +3055,6 @@ Le maintien du taux de refinancement de la CADES à un niveau bas a permis de ra
 Construction de l’indicateur : les données nécessaires au renseignement de l’indicateur sont fournies par la CADES. Le taux de refinancement de la CADES est le taux moyen pondéré de ses emprunts encore en vie tenant compte des cotations de l’Euribor 3 mois (pour la partie de l’endettement à taux révisable), des variations de l’inflation (réalisée et anticipée pour l’endettement indexé) et de l’impact de la trésorerie. Les taux moyens annuels présentés correspondent aux moyennes des taux journaliers constatés.
 
 <!-- p. 93 -->
-<!-- entete-page: Objectif n°1 : Garantir la viabilité financière des régimes de base de sécurité sociale -->
 
 ### Indicateur n°1-7 : Taux de couverture du passif et performance du FRR
 
@@ -3170,7 +3090,6 @@ Résultats : le tableau suivant présente l’évolution du ratio de couverture 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 Le premier semestre 2015 se caractérise par une hausse sensible des actions jusqu’à mi-avril en zone euro (jusqu’à +27%), dans les pays émergents (+25% en euros, +14% en dollars), et jusqu’au début du mois de juin, au Japon (+21%). Ce mouvement a été initié par le programme de « Quantitative Easing » mené par la Banque Centrale Européenne et consistant à racheter une part importante des obligations de chaque pays de la zone euro (environ 60 Md€ par mois jusqu’en septembre 2016), notamment des obligations d’État. Les actifs des pays émergents (non couverts contre le risque de change) ont largement bénéficié de la dépréciation de l’euro : la performance de ces actions est à +12% mi-juillet, contre +2% en dollars. La performance annuelle estimée depuis le 31 décembre 2014 s’élève donc à 4,1 %, portant la performance nominale annualisée depuis l’origine du fonds à 4,4 % (6,2% depuis fin 2010). La poche de performance enregistre une progression de 9,7 % et la poche de couverture, composée majoritairement d’actifs obligataires, de -1 %. La tendance devrait toutefois s’infléchir au deuxième semestre 2015 en raison notamment de la politique monétaire menée aux États-Unis où la banque centrale (Fed) devrait commencer à relever ses taux directeurs.
 
@@ -3195,7 +3114,6 @@ Précisions méthodologiques : le ratio de couverture du passif du FRR représen
 Le montant du surplus représente l’excédent des actifs sur le passif constitué du total des versements vers la CADES et de la soulte IEG. Le calcul de la performance annuelle du portefeuille d’investissements du FRR traduit la variation de richesse du portefeuille global (l’actif net du fonds) entre le 1er janvier et le 31 décembre de l’année, ajustée des éventuels apports de capitaux. Les valeurs des actifs sont fondées sur leur cours de marchés, pour les actifs cotés, ou sur des valorisations d’experts indépendants, pour les actifs non cotés. Le calcul de la performance est effectué selon un rythme hebdomadaire ainsi qu’en fin de mois. Les performances hebdomadaires sont ensuite chainées pour obtenir la performance cumulée du portefeuille global sur une longue période. La performance moyenne annualisée (c’est à dire rapportée sur une base annuelle) s’obtient par annualisation actuarielle de la performance cumulée.
 
 <!-- p. 95 -->
-<!-- entete-page: Obj ectif n°2 : Veiller à l’ équité du pr élèvement social Objectif n°2 : Veiller à l’équité du prélèvement social -->
 
 ### Indicateur n°2-1 : Importance des prélèvements sociaux en fonction du revenu des ménages
 
@@ -3224,7 +3142,6 @@ Les prélèvements sociaux croissent avec le niveau de vie en raison des allége
 Par ailleurs, les ménages dont la personne de référence est active occupée acquittent proportionnellement plus de prélèvements sociaux que ceux dont la personne de référence est au chômage ou à la retraite : les prélèvements sociaux représentent ainsi 57 % du niveau de vie de ces derniers, contre au maximum 13 % pour les premiers. Cela est dû à la nature des revenus perçus et à l’assiette des prélèvements sociaux. D’une part, les cotisations sociales suivent très majoritairement une logique assurantielle (vieillesse, chômage) et ne pèsent que sur les revenus du travail. Pour les personnes retraitées ayant déjà cotisé durant leur vie active, les cotisations et contributions sociales représentent en moyenne 7 % du revenu disponible par UC de leur ménage. D’autre part, les taux de contributions sociales (CSG et CRDS) sont plus faibles pour les revenus de remplacement que pour les revenus d’activité. Les personnes au chômage ou à la retraite sont ainsi assujetties à des taux inférieurs à ceux applicables aux revenus d’activité. Elles peuvent également bénéficier sous condition de ressources d’un taux réduit voire d’une exonération. Les contributions sociales pèsent donc moins fortement sur leur niveau de vie que sur celui des personnes qui travaillent.
 
 <!-- p. 96 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 <!-- tableau id=p096-t072 pages=96 -->
 - **Titre** : Rapport des prélèvements sociaux au niveau de vie des ménages, par statut de la personne de référence
@@ -3246,7 +3163,6 @@ Précisions méthodologiques : le revenu disponible d'un ménage comprend les re
 Par rapport à l’exercice précédent, la baisse importante des cotisations patronales sur les bas salaires (premiers déciles de niveaux de vie, personne de référence au chômage ou inactive) s’explique principalement par une meilleure prise en compte des réductions de cotisations sur les bas salaires dans le modèle de microsimulation INES.
 
 <!-- p. 97 -->
-<!-- entete-page: Objectif n°2 : Veiller à l’équité du prélèvement social -->
 
 ### Indicateur n°2-2 : Montant des exemptions de cotisations sociales rapporté à la masse salariale
 
@@ -3268,7 +3184,6 @@ Finalité : depuis quelques années, des réflexions sont menées sur l’intér
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 Le montant total des sommes exclues de l’assiette des cotisations sociales en 2014 est de 47,0 Md€, ce qui représente 8,9% de la masse salariale. Certaines rémunérations sont soumises à la CSG et à la CRDS dès le premier euro (épargne salariale et protection sociale complémentaire), d’autres en sont partiellement exonérées (5 Md€ d’exemption pour les indemnités de rupture en 2014).
 
@@ -3285,7 +3200,6 @@ Les indemnités de rupture échappent également largement à l’assiette des c
 La loi de financement de la sécurité sociale rectificative pour 2011 a institué une prime dite « prime dividende » qui est également exemptée des cotisations patronales. Les primes versées dans le cadre de ce dispositif ont représenté un montant total de 0,6 Md€ en 2014. En application de l’article 19 de la loi de financement de la sécurité sociale pour 2015, cette prime est supprimée depuis le 1er janvier 2015.
 
 <!-- p. 99 -->
-<!-- entete-page: Objectif n°2 : Veiller à l’équité du prélèvement social -->
 
 Afin de sécuriser les recettes de la sécurité sociale sans remettre en cause les exemptions d’assiette des cotisations sociales aujourd’hui consenties, la loi de financement de la sécurité sociale pour 2009 a institué un forfait social sur certaines « niches sociales » (intéressement, participation, épargne salariale, retraite supplémentaire), au taux de 2%. Ce taux a ensuite été fixé à 4% par la LFSS pour 2010, puis à 6% par la LFSS pour 2011, à 8% par la LFSS pour 2012 et à 20% à compter du 1er août 2012 par LFR pour 2012. Les indemnités de rupture conventionnelle y sont également assujetties depuis le 1er janvier 2013. Avec l’entrée en vigueur des mesures prises dans le cadre de la loi pour la croissance, l'activité et l'égalité des chances économiques, le taux du forfait social sera modifié pour les entreprises qui ne sont pas soumises à l’obligation de mettre en place un dispositif de participation et qui concluent pour la première fois un accord de participation et d’intéressement (taux de 8%). Par ailleurs, l’abondement des entreprises et les versements des salariés sur les PERCO qui sont investis en titres de PME-ETI seront soumis à un taux dérogatoire de 16%. L’objectif est de faire en sorte que les nouveaux avantages qui vont être consentis aux salariés et aux employeurs sous forme de revenus exonérés (intéressement, participation, retraite supplémentaire) ne se traduisent pas par un manque à gagner supplémentaire pour la sécurité sociale. En outre, une disposition de la loi de programmation des finances publiques pour 2009-2012 prévoit que le Gouvernement fixe chaque année un objectif de coût des exonérations, réductions ou abattements d’assiette des cotisations sociales, et met en place de nouvelles règles de gouvernance : toute création ou extension d’une mesure d’exonération ou de réduction des cotisations sociales devra être compensée par une suppression ou une diminution d’un montant équivalent.
 
@@ -3298,7 +3212,8 @@ L’estimation de la perte d’assiette relative à la protection sociale compl�
 L’estimation de la perte d’assiette relative aux indemnités de rupture a été réalisée en rapprochant les données de l’enquête sur la structure des salaires de 2002 de l’INSEE, d’une part avec les données fournies par la DARES concernant les licenciements, et d’autre part avec les effectifs potentiellement concernés par une dérogation conventionnelle de branche permettant une mise à la retraite d’office avant 65 ans estimés par la CNAV. Il convient de souligner que ces estimations des montants dérogeant à l’assiette des cotisations au titre des indemnités de rupture sont fragiles en raison d’une part de l’ancienneté des données relatives aux indemnités versées (2002), et d’autre part du taux élevé de non-réponse à cet item de l’enquête structure des salaires de l’INSEE en 2002. Enfin, un nouveau dispositif (la rupture conventionnelle) est venu s’ajouter aux deux dispositifs traditionnellement présentés.
 
 <!-- p. 100 -->
-<!-- entete-page: Obj ectif n°3 : Concili er le financement de la Sécurité Social e avec l a politique de l'emploi PARTIE II - Objectifs / Résultats -->
+
+## Objectif n°3 : Concilier le financement de la Sécurité Sociale avec la politique de l'emploi
 
 ### Indicateur n°3-1 : Taux de prélèvement effectif à la charge de l’employeur pour un salarié non-cadre rémunéré au SMIC et pour un salarié rémunéré au plafond de la sécurité sociale
 
@@ -3331,7 +3246,6 @@ Ces dernières années, les taux de cotisation ont été modifiés à plusieurs 
 - dans le cadre des réformes des retraites successives, les taux de cotisation vieillesse plafonné et déplafonné ont été augmentés progressivement, sur la période 2012 à 2017. Ils s’établissent respectivement à 8,45% et 1,75% en 2014 (8,5% et 1,8% en 2015) ;
 
 <!-- p. 101 -->
-<!-- entete-page: Objectif n°3 : Concilier le financement de la Sécurité Sociale avec la politique de l'emploi -->
 
 - le taux moyen de cotisation AT-MP a été relevé de 0,06 point entre 2012 et 2014, il s’élève désormais à 2,44%.
 
@@ -3366,7 +3280,6 @@ Précisions méthodologiques : les cotisations du régime général regroupent l
 Les cotisations hors champ du régime général de sécurité sociale regroupent les cotisations ASSEDIC (assurance chômage et fonds national de garantie des salariés) et retraite complémentaire (ARRCO, AGFF), la contribution de solidarité pour l’autonomie et diverses autres taxes (apprentissage, formation professionnelle, construction, versement transport, versement organisations professionnelles et syndicales et fond national d’aide au logement). Sauf mention contraire, bien que le tableau détaille les situations selon la taille d’entreprise, les taux de cotisation commentés concernent des salariés non cadres des entreprises de plus de 20 salariés domiciliées à Paris.
 
 <!-- p. 102 -->
-<!-- entete-page: Obj ectif n°4 : Si mplifi er les procédures de financement PARTIE II - Objectifs / Résultats -->
 
 ### Indicateur n°4-1 : Proportion d’employeurs utilisant des procédures dématérialisées
 
@@ -3415,7 +3328,6 @@ Fin 2014, 55,3 % des cotisants TI ont dématérialisé le paiement des cotisatio
 En revanche, le niveau du taux de dématérialisation des auto-entrepreneurs se situe à un niveau plus bas : 35,9 % fin décembre 2014. La cible 2017 de 80 % semble être, toutes choses égales par ailleurs, difficile à atteindre si des obligations de dématérialisation des paiements ne sont pas mises en place pour les AE.
 
 <!-- p. 103 -->
-<!-- entete-page: Objectif n°4 : Simplifier les procédures de financement -->
 
 <!-- tableau id=p103-t072 pages=103 -->
 - **Titre** : Taux de dématérialisation des paiements des ETI par sous catégorie à fin décembre 2014
@@ -3443,7 +3355,6 @@ L'indicateur porte sur l'ensemble des travailleurs indépendants ISU et non ISU,
 Les données sont calculées sur le champ de la France métropolitaine (Urssaf, Lozère et Cnaf).
 
 <!-- p. 104 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Indicateur n°4-2 : Indicateurs permettant de mesurer la complexité du calcul des cotisations sociales pour les entreprises
 
@@ -3476,7 +3387,6 @@ Le nombre moyen de « codes-type de personnel » par établissement : pour toute
 L’indicateur le plus pertinent correspond au rapport entre le nombre annuel de codes-types utilisés et le nombre annuel de BRC. On obtient ainsi un nombre moyen de codes-types utilisé par BRC (ce qui correspond à un nombre moyen de codes-types par établissement et par période).
 
 <!-- p. 105 -->
-<!-- entete-page: Objectif n°4 : Simplifier les procédures de financement -->
 
 Résultats : en 2014, chaque BRC compte en moyenne 8,2 codes-types (soit +0,3 point par rapport à 2013). Cette augmentation s’explique par la montée en charge du CICE et de la mise en place de la modulation chômage en juillet 2013. 88,1 % des BRC contiennent au moins un code-type exonération (-0,2 point par rapport à 2013). en 2014, 18,6% des lignes BRC sont liées à un code-type exonération (contre 19,1 % l’année précédente).
 
@@ -3520,7 +3430,6 @@ Précisions méthodologiques : la part des entreprises faisant l’objet d’un 
 Le nombre moyen de « codes-type de personnel » par établissement : Les données sont issues de la base BRC et sont arrêtées à fin juin 2014.
 
 <!-- p. 106 -->
-<!-- entete-page: Obj ectif n°5 : Amélior er l’efficience de la gesti on fi nanci ère et du recouvr ement PARTIE II - Objectifs / Résultats -->
 
 ### Indicateur n°5-1 : Coût de 100 euros recouvrés par la branche recouvrement
 
@@ -3575,7 +3484,6 @@ Construction de l’indicateur : il rapporte les charges de fonctionnement de ge
 - le dénominateur correspond aux encaissements totaux de la branche, à savoir ceux collectés par les URSSAF et ceux arrivant directement au siège (ACOSS).
 
 <!-- p. 107 -->
-<!-- entete-page: Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement -->
 
 ### Indicateur n°5-2 : Taux de restes à recouvrer
 
@@ -3605,7 +3513,6 @@ Jusqu’en 2008, le taux de restes à recouvrer du secteur privé en métropole 
 [^1]: 1 Le taux de restes à recouvrer de 2009 n’est cependant pas aussi élevé que celui enregistré lors de la précédente crise économique en 1993 (au-delà de 2 %).
 
 <!-- p. 108 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 <!-- tableau id=p108-t072 pages=108 -->
 - **Titre** : Taux de restes à recouvrer du secteur privé hors contrôle vu à fin mars n+1 (en %) – Métropole
@@ -3633,7 +3540,6 @@ Construction de l’indicateur : l’indicateur rapporte le montant des cotisati
 Précisions méthodologiques : les données ne tiennent pas compte des redressements effectués au cours des opérations de contrôle.
 
 <!-- p. 109 -->
-<!-- entete-page: Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement -->
 
 ### Indicateur n°5-3 : Taux de couverture du fichier des URSSAF par l’activité de contrôle
 
@@ -3670,7 +3576,6 @@ Construction : le taux de couverture du fichier rapporte l'ensemble des actions 
 Précisions méthodologiques : les indicateurs sont calculés pour l’ensemble des personnes contrôlables figurant dans les fichiers des Urssaf. Les données sont issues de la « V2 Contrôle » (application informatique nationale de la fonction contrôle au sein de laquelle l'ensemble des résultats du contrôle sont comptabilisés).
 
 <!-- p. 110 -->
-<!-- entete-page: PARTIE II - Objectifs / Résultats -->
 
 ### Indicateur n°5-4 : Contrôles ciblés contre le travail dissimulé : montant des redressements opérés
 
@@ -3699,7 +3604,6 @@ Est définie comme action 130 l’action engagée dès qu'une information reçue
 Cet indicateur tient compte des actions de contrôle diligentées à la fois à l'égard des employeurs et des travailleurs indépendants.
 
 <!-- p. 111 -->
-<!-- entete-page: Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement -->
 
 Les données sont issues de l’application « V2 Contrôle » (application informatique nationale de la fonction contrôle au sein de laquelle l'ensemble des résultats du contrôle sont comptabilisés).
 
@@ -3771,7 +3675,6 @@ Précisions méthodologiques : l’indicateur inclut uniquement les redressement
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: Liste des sigles utilisés -->
 
 <!-- tableau id=p114-t058 pages=114 -->
 | H |  |  |

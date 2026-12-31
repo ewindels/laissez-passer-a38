@@ -20,7 +20,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 N O T E D E S Y N T H È S E
 
@@ -69,7 +68,6 @@ Sénat - 15, rue de Vaugirard - 75291 Paris Cedex 06 - www.senat.fr
 [^20]: 20 MAI 2019
 
 <!-- p. 2 -->
-<!-- entete-page: PROJET DE LOI PORTANT CRÉATION D’UNE TAXE SUR LES SERVICES NUMÉRIQUES ET MODIFICATION DE LA TRAJECTOIRE DE BAISSE DE L’IMPÔT SUR LES SOCIÉTÉS 2 -->
 
 ## La modification de la trajectoire de baisse de l’impôt sur les sociétés : une pause, qui ne saurait entraîner un renoncement au taux de 25 % en 2022
 
@@ -114,7 +112,6 @@ visant à placer des annonces ciblées en fonction de données de l’utilisateu
 Ce périmètre exclut les services de mise à disposition de contenus numériques et l’e-commerce.
 
 <!-- p. 3 -->
-<!-- entete-page: PROJET DE LOI PORTANT CRÉATION D’UNE TAXE SUR LES SERVICES NUMÉRIQUES ET MODIFICATION DE LA TRAJECTOIRE DE BAISSE DE L’IMPÔT SUR LES SOCIÉTÉS 3 -->
 
 - Un taux de 3 % est appliqué à une assiette spécifique, correspondant au produit du total des sommes encaissées au titre des services taxables par l’entreprise dans le monde et de la proportion de leurs utilisateurs français.
 
@@ -153,7 +150,6 @@ Ce périmètre exclut les services de mise à disposition de contenus numérique
 - Le rendement reste enfin très incertain et sera avant tout fonction du « civisme » des entreprises qui y sont en principe assujettis.
 
 <!-- p. 4 -->
-<!-- entete-page: PROJET DE LOI PORTANT CRÉATION D’UNE TAXE SUR LES SERVICES NUMÉRIQUES ET MODIFICATION DE LA TRAJECTOIRE DE BAISSE DE L’IMPÔT SUR LES SOCIÉTÉS 4 -->
 
 # La position de la commission : sécuriser le dispositif de la taxe, consacrer son caractère temporaire et limiter ses effets collatéraux
 

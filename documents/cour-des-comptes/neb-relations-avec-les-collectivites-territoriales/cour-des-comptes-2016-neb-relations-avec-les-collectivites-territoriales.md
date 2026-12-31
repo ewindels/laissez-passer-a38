@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Relations avec les collectivités territoriales
 
@@ -41,12 +40,10 @@ errata: []
 ###### 0,9 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 1
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 5 -->
 
 ## Synthèse
 
@@ -63,7 +60,6 @@ En raison de l’ampleur des annulations de crédits portées par la DGE des dé
 [^1]: 1 En 2016, les transferts financiers de l’État (fiscalité comprise) s’élevaient en AE à 99,9 Md€ en loi de finances initiale. En 2015, ils s’élevaient à 101,5 Md€ en loi de finances initiale, dont 31,3 Md€ de fiscalité transférée et 53,6 Md€ au titre des concours financiers sous norme. 2 Report de 5 M€ en AE et de 16,8 M€ en CP pour la DGD « SCHS » (afin de compenser l’avance faite par décret de transfert n°2015-1467 du 10 novembre 2015 au programme 122, pour les besoins liés aux calamités publiques et au fonds de soutien aux communes touchées par le redéploiement territorial des armées, qui avait été imputée sur le concours SCHS) ; de 475 586 € en AE et en CP pour la DGD des départements ; de 1 049 786 € en AE et en CP pour la DGD des régions ; de 16 203 € en AE et en CP pour la DGD de la Corse ; de 378 232 € en AE et en CP pour la DGD « domaine public fluvial » ; de – 221 426 € en AE et en CP (diminution de charges à déduire des enveloppes 2016 pour les collectivités concernées) pour la DGD « ports maritimes ». 3 Trois décrets d’avance de juin, octobre et décembre 2016.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La consommation des autorisations d’engagement (AE) a progressé de 25 % entre 2015 et 2016 du fait, notamment, des ouvertures de 25 M€ d’AE supplémentaires pour la dotation politique de la ville (DPV) en loi de finances initiale pour 2016 et de 200 M€ d’AE au profit de la DETR. Ces hausses d’AE, confirmées en 2016 pour la DPV et la DETR, et auxquelles s’ajoutent 800 M€ d’AE au titre du fonds de soutien aux projets communaux et intercommunaux, créé par l’article 159 de la loi de finances pour 2016, conduisent à une augmentation progressive mais durable des besoins de CP pour la mission Relations avec les collectivités territoriales. Le plafond de celle-ci devrait donc continuer à progresser dans les prochaines années.
 
@@ -76,7 +72,6 @@ Pour la sous-action « calamités publiques », les crédits ouverts (28,02 M€
 [^4]: 4 SCHS : services communaux d’hygiène et de santé. 5 ACOTU : autorité compétente pour l’organisation des transports urbains.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 7 -->
 
 Sur le programme 122, la consommation d’AE s’était élevée en 2015 à 308,5 M€ (hors minorations d’AE sur exercices antérieurs, de 13,5 M€ dont 3 M€ pour les calamités publiques et 10,5 M€ pour les TDIL). En 2016, elle est passée à 291,2 M€. L’impact de la création d’un BOP FIPD, sur le programme 122, doté de 69,4 M€ en LFI de 2016, est atténué par une consommation de 29,3 M€ en 2016 pour la dotation de solidarité, au lieu de 67,1 M€ en 2015.
 
@@ -89,7 +84,6 @@ Compte tenu de l’évolution de l’architecture de la mission, la question se 
 La gestion budgétaire de la mission est contrainte par les dispositions constitutionnelles, législatives et réglementaires qui s’imposent au responsable des programmes. Ainsi que la Cour l’a déjà antérieurement relevé, les marges de gestion du responsable des programmes sont limitées. Cette spécificité, couplée avec un soutien renforcé de l’investissement local impose un choix : imputer la réserve de précaution sur les dotations d’investissement du programme 119 afin de disposer de plus grandes marges de manœuvre ou considérer que cette spécificité rend inadaptée l’application de la mise en réserve des crédits de toute la mission.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- tableau id=p008-t145 pages=8 -->
 |  |
@@ -115,7 +109,6 @@ Le responsable de programme a rappelé que l'importance des reports et la comple
 La DGCL a précisé qu’il en sera de même en 2017 pour la dotation de solidarité (échéancier actualisé au fur et à mesure des nouvelles intempéries faisant l’objet d’une indemnisation) et pour les subventions « travaux divers d’intérêt local ».
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 9 -->
 
 ###### Concernant la recommandation 2
 
@@ -138,7 +131,6 @@ Recommandation 3 : (réitérée) Regrouper les crédits de fonctionnement et d�
 Recommandation 4 : (nouvelle) Appliquer la réserve de précaution à un périmètre pertinent au sein de la mission RCT pour ne pas avoir chaque année à décider son dégel sur les dotations juridiquement dues aux collectivités.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -161,7 +153,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 45 4.2 Les recommandations formulées au titre de la gestion 2016 46
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 11 -->
 
 ## Introduction
 
@@ -178,7 +169,6 @@ Il s’agit, d’autre part, d’accompagner, voire de favoriser l’investissem
 [^6]: 6 DGD et dotations outre-mer, données sur la base de l’exécution 2016, en CP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les autres crédits de la mission (6 %) servent à financer une partie des dépenses de fonctionnement de la direction générale des collectivités locales, des aides exceptionnelles aux collectivités territoriales et les subventions pour travaux divers d’intérêt local.
 
@@ -191,7 +181,6 @@ Par ailleurs la suppression du prélèvement sur recettes portant les crédits d
 [^7]: 7 Actions en faveur des jeunes, prévention des violences faites aux femmes, des violences intrafamiliales et l’aide aux victimes, action pour améliorer la tranquillité publique, plan de lutte anti-terrorisme. En 2017, les crédits du FIPD, qui s’élèvent à 80 M€ (AE=CP) sont transférés du programme 122 au programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 13 -->
 
 Enfin, la dotation globale de construction et d’équipement des collèges de Nouvelle-Calédonie8 a fait l’objet d’un transfert au profit du programme 123 de la mission « Outre-mer ».
 
@@ -206,7 +195,6 @@ Les lignes budgétaires regroupées sur cette mission présentent, en outre, la 
 [^8]: 8 12,2 M€ en PLF 2016. 9 En 2016, le programme 122 accueille les dotations outre-mer suivantes : - la dotation globale de fonctionnement des provinces de Nouvelle-Calédonie (82,7 M€ d’AE=CP consommés en 2016) ; - la dotation globale de compensation versée à la Nouvelle-Calédonie au titre des services et établissements publics transférés (50,3 M€ d’AE=CP consommés en 2016); - la dotation globale de compensation de la Polynésie française au titre des services et établissements publics transférés (1 M€ d’AE=CP consommés en 2016) ; - la dotation globale de compensation versée à Saint-Martin (4,4 M€ d’AE=CP consommés en 2016).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -219,7 +207,6 @@ Ces dotations fonctionnant selon une logique d’appel à projets, il y a néces
 10 3,1 Md€ en AE et 2,8 Md€ en CP en 2015. 11 LFI 2016 : 3,9 Md€ en AE et 3,0 Md€ en CP. 12 LFR 2016. 13 Décrets d’avance 2016. 14 À comparer à une exécution de 2,98 Md€ en AE et 2,75 Md€ en CP en 2015. 15 Le DGCL a précisé la méthode, partagée avec la direction du budget, adoptée pour élaborer le modèle de prévision des besoins de CP des dotations d’investissement (DPV, DETR, DSIL). Les années de référence à partir desquelles sont calculées les clefs de paiement en fonction des besoins de CP des années précédentes sont 2009 pour la DPV, 2008 pour la DETR (issue de la fusion en 2011 des DGE/ DDR, pour lesquelles les données étaient recensées depuis 2008). Le modèle propre à la DDU /DPV est un peu plus complexe afin de différencier les dépenses de fonctionnement et d’investissement. Malgré des modalités de gestion sensiblement différentes, le modèle de prévision de la DETR est utilisé comme référence pour la prévision de consommation des besoins en CP de la DSIL créée en 2016, pour laquelle la DGCL ne disposait d’aucun recul sur un dispositif non pérenne. En ce qui concerne les subventions pour travaux divers d’intérêt local, un rapport de l’IGA de 2013 a établi une méthodologie permettant d’élaborer des clefs de paiement servant de base à des échéanciers pluriannuels.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 15 -->
 
 <!-- tableau id=p015-t217 pages=15 -->
 - **Titre** : Tableau n° 1 :  Évolution des crédits exécutés de la mission entre 2012 et 2016
@@ -241,7 +228,6 @@ Source : Cour des comptes
 [^16]: 16 Report sur 2016 de 11,8 M€ d’AE restés sans emploi au niveau central, de même que 5 M€ d’AE et 16,8 M€ de CP ouverts par la loi de finances rectificative du 29 décembre 2015 en vue rembourser les crédits constitutionnellement dus du concours SCHS.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : Montants en exécution en AE et CP des principales actions de la mission RCT en 2016 (M€)
 
@@ -254,7 +240,6 @@ Le contrôleur budgétaire et comptable ministériel (CBCM) a émis deux avis d�
 [^17]: 17 CBCM du ministère de l’intérieur, avis sur les programmes 119 et 122, 22 février 2016. 18 À hauteur de 143 624 € en AE et en CP pour la DGD des départements (ajustement de la compensation de plusieurs départements au titre de transferts de services du ministère de l’environnement, de l’énergie et de la mer liés à la première loi de décentralisation de 1985) ; 21 854 € en AE et en CP pour la DGD des régions (ajustement de la compensation des régions d’outre-mer au titre du transfert des services des parcs de l’équipement au 1er janvier 2011 et au titre de la réforme de la formation des masseurs-kinésithérapeutes introduite par un arrêté du 2 septembre 2015) ; 32 229 € en AE et en CP pour la DGD « aérodromes » (compensation d’un poste d’ouvrier des parcs et ateliers au sein des services transférés par le ministère de l’environnement, de l’énergie et de la mer en application de la loi LRL de 2004) ; 149 026 € en AE et en CP pour la DGD « domaine public fluvial » (ajustement de la compensation du transfert au 1er janvier 2015 des services du ministère de l’environnement, de l’énergie et de la mer
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 17 -->
 
 ##### 1.1.1 Un risque de surbudgétisation de certaines dépenses
 
@@ -269,7 +254,6 @@ En outre, l’augmentation exceptionnelle de la DETR en 2015, à hauteur de 200 
 chargés de la gestion du domaine public fluvial de la Sèvre niortaise, du Mignon et des Autizes). 19 L'enveloppe de 500 M€ concerne la réalisation de projets de rénovation thermique, de transition énergétique, de développement des énergies renouvelables, de mise aux normes des équipements publics, de développement d'infrastructures en faveur de la mobilité ou de l'accueil de populations nouvelles, notamment en matière de construction de logements et d'équipements publics rendus nécessaires par l'accroissement du nombre d'habitants. Elle est répartie entre les régions de métropole et d'outre-mer, ainsi que du Département de Mayotte au prorata de leur population. Toutes les communes et les EPCI de métropole et des régions d'outre-mer y sont éligibles. 20 L'enveloppe de 300 M€ était destinée à accompagner les projets d'investissement des communes de moins de 50 000 habitants ou l’EPCI dont elles sont membres lorsque l'opération concerne une compétence qui lui a été transférée. Les enveloppes sont réparties entre chaque région et le département de Mayotte au prorata de leur population se situant dans des communes appartenant à des unités urbaines de moins de 50 000 habitants.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les modalités de répartition de la DETR sont caractérisées à la fois par une gestion largement déconcentrée permettant une adaptation aux réalités de chaque territoire et par l’association des élus locaux à cette répartition, puisqu’une commission départementale d’élus est chargée de définir les catégories d’opérations prioritaires, les taux de subvention maximaux applicables, et de donner son avis sur tous les projets de subvention supérieurs à 150 000 €.
 
@@ -284,7 +268,6 @@ Au total, sur les trois dotations d’investissement (DETR, DPV et DSIL), on rel
 [^21]: 21 Décret n°2015-510 du 7 mai 2015 portant Charte de la déconcentration. 22 Services communaux d’hygiène et de santé. 23 Autorités compétentes pour l’organisation des transports urbains.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 19 -->
 
 <!-- tableau id=p019-t280 pages=19 -->
 - **Titre** : Tableau n° 2 :  Crédits en AE et CP dédiés à la DETR, à la DPV et à la DSIL
@@ -313,7 +296,6 @@ D’autre part, des ajustements de compensation au titre des dotations général
 [^24]: 24 Ce montant comprend les CP générés par les AE de la DETR mais aussi des ex DGE communes et DDR. 25 Ils se répartissent de la manière suivante : Diminution de 0,16 M€ pour la DGD des départements (ajustement de la compensation de deux départements au titre de transferts de services du ministère de l’environnement, de l’énergie et de la mer liés à la première loi de décentralisation de 1985) ; Augmentation de 1,2 M€ en AE et en CP pour la DGD des régions (ajustement de la compensation des régions d’outre-mer et de la Corse) ; Augmentation de 0,3 M€ pour la DGD « ports maritimes » (ajustement de
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### 1.1.2 Une budgétisation difficile d’autres dépenses
 
@@ -340,7 +322,6 @@ Les prévisions pour l’indemnisation des collectivités territoriales au titre
 la compensation des postes d’ouvriers des parcs et ateliers chargés de la gestion des ports départementaux et des ports d’intérêt national, transférés par le ministère de l’environnement, de l’énergie et de la mer en application de la loi LRL de 2004) ; Augmentation de 0,5 M€ pour la DGD « domaine public fluvial » (ajustement de la compensation du transfert au 1er janvier 2015 des services du ministère de l’environnement, de l’énergie et de la mer chargés de la gestion du domaine public fluvial de la Sèvre niortaise, du Mignon et des Autizes). 26 Conseil général de l’agriculture, de l’alimentation et des espaces ruraux, conseil général de l’environnement et du développement durable, inspection générale de l’administration et inspection générale des finances.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 21 -->
 
 ### 1.2 La gestion infra-annuelle des crédits
 
@@ -376,7 +357,6 @@ la compensation des postes d’ouvriers des parcs et ateliers chargés de la ges
 Les deux programmes de la mission Relations avec les collectivités territoriales ont connu une mise en réserve de leurs crédits à hauteur de 8 % en 2016, par application de la norme générale relative aux crédits autres que de dépenses de rémunération. Selon la direction du budget, le gel devrait être appliqué sur les crédits qui répondent à une « logique d’enveloppe » dont l’utilisation est discrétionnaire, c’est-à-dire la DETR, la DPV et la DSIL s’agissant du programme 119 et sur les TDIL s’agissant du programme 122.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 a) Le programme 119
 
@@ -397,7 +377,6 @@ Le respect du CGCT27 impose que les crédits de la DETR soient notifiés en tota
 [^27]: 27 Article L. 2334-36 du CGCT.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 23 -->
 
 Le mode de répartition de la DPV en 2016 implique également que l’ensemble des AE puisse être délégué au niveau local, sans conditionner une répartition totale des crédits à un éventuel dégel28.
 
@@ -422,7 +401,6 @@ La réserve de précaution initiale s’élève en 2016 à 285,3 M€ en AE et 2
 [^28]: 28 À partir de 2017, le même délai légal que la DETR s’impose à la DPV.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 − 87,5 M€ en AE (soit leur totalité) et 34,5 M€ en CP sur la DGD « concours organisation et financement des transports urbains », dite DGD ACOTU.
 
@@ -441,7 +419,6 @@ Sur le BOP SEC30 (Aides exceptionnelles aux collectivités territoriales), le mo
 [^29]: 29 71,3 M€ sur les 80,4 M€ ouverts en LFI pour la DGD bibliothèques. 30 Secours exceptionnels.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 25 -->
 
 La répartition de la réserve de précaution du BOP SEC par sous-actions n’a été effectuée que sur deux sous-actions : pour la sous-action « aides aux communes en difficulté financière », à hauteur de 160 000 € en AE et en CP ; Pour la sous-action « dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques », à hauteur de 13 246 589 €.
 
@@ -462,7 +439,6 @@ Les annulations de crédits31 ont fortement affecté la DGE des départements da
 [^31]: 31 Deux séries d’annulation intervenues au cours de l’exercice 2016 ont concerné le programme 119 :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La DGD bibliothèques a, quant à elle, porté pour 1,9 M€ l’annulation d’AE dans le cadre du décret d’avance du 3 octobre 2016, après avoir fait l’objet d’un surgel dans le cadre du tamponné du 1er avril 2016 pour un montant de 12 M€ en AE et en CP. Le tamponné de dégel du 25 novembre 2016 a permis de lever partiellement la mise en réserve en AE à hauteur de 4,7 M€. Toutefois la somme correspondante en CP n’a fait l’objet d’aucune mesure de dégel. Dans la mesure où la délégation des DGD se fait en AE = CP, la DGD bibliothèques a bénéficié d’un mouvement de fongibilité en CP en provenance des dotations d’investissement du BOP n°1 à hauteur de 4,7 M€. La totalité des crédits disponibles sur cette sous-action en AE a ainsi été consommée au 31 décembre 2016, mais seulement 71 M€ sur les 80 M€ ouverts en LFI.
 
@@ -479,7 +455,6 @@ Le décret n° 2016-732 du 2 juin 2016 portant ouverture et annulation de crédi
 - Leur taux d’épargne brute, - du niveau des dépenses d’allocations individuelles de solidarité (notamment le revenu de solidarité active) et - du reste à charge par habitant du département des dépenses exposées au titre du revenu de solidarité active.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 27 -->
 
 collectivités de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon, d’autre part.
 
@@ -498,7 +473,6 @@ Au total, les reports de crédits 2015 sur 2016 de la mission Relations avec les
 [^33]: 33 Ils concernent : 16,8 M€ en AE et en CP pour la DGD « SCHS » ; 26 205 € en AE et de 110 205 € en CP pour la DGD « documents d’urbanisme » ; 475 586 € en AE et en CP pour la DGD des départements ; 1 049 786 € en AE et en CP de pour la DGD des régions ; 16 203 € en AE et en CP de pour la DGD de la Corse ; 1 846 477 € en CP de pour la DGD organisation et financement des transports urbains ; – 221 426 en AE et en CP de (diminution de charges à déduire des enveloppes 2016 pour les collectivités concernées) pour la DGD « ports maritimes » ; 25 000 € en AE et en CP pour la DGD « bibliothèques » ; 23 391 € en CP de pour la DGD « aérodromes » ; 378 232 € en AE et 408 722 € en CP pour la DGD « domaine public fluvial ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Après la fin de gestion (pour les CP), des crédits ont été ouverts sur le programme 119 par le décret n° 2016-1784 du 19 décembre 2016, transférant 13,4 M€ à partir du programme 203 du ministère de l’environnement, de l’énergie et de la mer (« Infrastructures et services de transports »). Ce transfert a été réalisé au titre de l’ajustement de la compensation due aux régions pour la redevance de quai des années 2014, 2015 et 2016. Ces crédits font l’objet de la demande de report de crédits de 2016 sur 2017, pour le compte de la DGD des régions.
 
@@ -519,7 +493,6 @@ Concernant le programme 119, le refus de certaines demandes de reports et le dé
 - Le report demandé en AE au titre de la DPV n’ayant pas été accordé, un mouvement de fongibilité en provenance des sous-actions « DGE des départements » et « Dotation titres sécurisés » est venu abonder le 5 juillet 2016 les AE disponibles au titre de la DPV à hauteur de 840 988 € (afin de compenser des erreurs commises par les plateformes Chorus de trois départements en 2015).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 29 -->
 
 - Le report de 25 000 € en AE et en CP au titre de la DGD « bibliothèques » ayant été visé par la mesure de surgel du 1er avril 2016, un mouvement de fongibilité en provenance de la DGD de la collectivité territoriale de Corse est venu abonder du même montant les AE et les CP de cette DGD (afin de compenser une erreur du SGAR de la région PACA en 2015 dans le traitement d’un dossier prioritaire).
 
@@ -534,7 +507,6 @@ Les sous-actions contributrices ont été les suivantes : la DSIL, pour ses deux
 - Des mouvements de fongibilité sont intervenus en décembre 2016 afin de répondre à des besoins de CP pour les deux enveloppes de la DSIL : 0,6 M€ ont été récupérés sur la DETR (0,42 M€ pour l’enveloppe « grandes priorités » et 0,13 M€ pour l’enveloppe « bourgs-centres »). L’enveloppe « bourgs-centres » a aussi fait l’objet en décembre 2016 d’un mouvement de fongibilité en CP vers l’enveloppe « grandes priorités », pour 0,4 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 De très nombreux mouvements de fongibilité sont intervenus sur le programme 122 au cours de l’exercice 2016.
 
@@ -567,7 +539,6 @@ Les crédits ouverts en loi de finances rectificatives pour 2016 font, pour la p
 Les reports de crédits du programme 119 s’élèvent à 13,75 M€ en AE (dont 0,33 M€ en AE et CP correspondent à des ouvertures LFR de fin d’année 2016 et 13,42 M€ en AE/CP à des crédits qui n’ont pu être consommés au titre de la compensation due aux régions suite à la création de la redevance de quai en 2014 après décret de transfert du 19/12/2016) et 205 M€ en AE et CP sur le programme 122 (dont 200 M€ d’ouvertures LFR de fin d’année pour le fonds d’urgence des départements et 5 M€ au titre des calamités publiques). Soit, au total, des reports de crédits de 2016 sur 2017 pour la mission Relations avec les collectivités territoriales d’un montant de 218,75 M€ en AE et CP.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 31 -->
 
 ##### 1.2.7 Des reports de charges de plus en plus importants
 
@@ -580,7 +551,6 @@ En raison de l’ampleur des annulations de crédits portées par la DGE des dé
 Ce report de charges se reproduit de façon accrue en fin d’exercice 2016 puisque seuls le solde des besoins de 2015 et le 1er trimestre de 2016 ont pu être versés durant l’exercice 2016. Les besoins au titre des 2ème et 3ème trimestres 2016 constituent donc un report de charges significatif de 2016 sur 2017.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En effet, en 2016, les crédits de la DGE ont fait l’objet d’une mise en réserve initiale d’un montant de 27,7 M€ en AE et en CP, puis d’un surgel de 6,5 M€ en AE et 8,5 M€ en CP. Ils ont par ailleurs compensé l’absence de report pour la DETR et la DPV en AE.
 
@@ -589,7 +559,6 @@ Les crédits de la DGE ont également été fortement impactés par les deux sé
 La multiplication des annulations et le dégel partiel des crédits posent des difficultés quant à la consommation et la programmation des crédits. Les restes à charges reportés d’une année sur l’autre se trouvent donc accrus depuis 2014.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 33 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -604,7 +573,6 @@ Comme la Cour le relevait en 2015, il conviendrait de parachever les transferts 
 [^34]: 34 En 2015, ces dépenses s’élevaient à 0,75 M€ en loi de finances initiale. L’exécution 2015 s’établissait à 0,63 M€ en AE et 0,59 M€ en CP. Poste en baisse par rapport à 2014. 35 Fonds de concours n° 09-2-2-194. 36 Après une baisse de 42 % entre 2015 et 2014 et une hausse de 47 % par rapport à 2013, due à l’élection des nouveaux membres du comité des finances locales.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 (PIACL) déjà transféré au programme 216. Si cette recommandation de la Cour recueille toujours l’accord de la direction du budget, la DGCL confirme son opposition.
 
@@ -621,7 +589,6 @@ Comme en 2015, aucun crédit n’a été ouvert en loi de finances initiale pour
 [^37]: 37 Dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 35 -->
 
 Enfin, les subventions pour travaux divers d’intérêt local, au sein du programme 122 constituent également des dépenses d’intervention. La consommation des AE et des CP est en diminution de, respectivement, 3  % et 14 % par rapport à 2015, ce qui confirme la tendance observée ces dernières années conformément aux recommandations de la Cour formulées dans le cadre d’un référé publié sur ces dépenses38.
 
@@ -638,7 +605,6 @@ Concernant la recommandation de « mettre en place, pour chaque subvention, un d
 [^38]: 38 Cour des comptes, référé n°71261 au ministre des finances et des comptes publics et au ministre de l’intérieur, sur les subventions pour travaux divers d’intérêt local, 27 novembre 2014.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En outre, depuis le 15 novembre 2016, un site internet a été créé sur la page du ministère de l’intérieur39, à destination des parlementaires, des collectivités territoriales, et des préfectures en mettant à disposition tous les textes applicables et des fiches techniques. Une foire aux questions doit prochainement l’enrichir.
 
@@ -651,7 +617,6 @@ S’agissant du « raccourcissement des délais de réalisation des projets » :
 Concernant la recommandation d’« étendre aux subventions attribuées au titre de la réserve ministérielle la publication prévue par l’article 11 de sa loi organique n°2013-906 du 11 octobre 2013 ou, a minima, rendre compte de façon détaillée dans le rapport annuel de 39 http://www.interieur.gouv.fr/Demande-de-subvention-pour-les-collectivites-territoriales. 40 Article 140 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 37 -->
 
 performances de l’emploi de ces crédits » : en l’absence de toute disposition législative, le ministre de l’intérieur a pris des dispositions en ce sens dès 2013 avec la publication sur le site internet du ministère de l’intérieur de l’ensemble des subventions attribuées en 2011. Depuis 2014, cette publication est systématique : les données 2016 ont été publiées le 18 janvier 2017.
 
@@ -680,7 +645,6 @@ Au sein des dotations d’intervention, la question est posée du caractère in�
 [^41]: 41 Restructurations Défense.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Le caractère inéluctable de la DGD bibliothèques éventuellement
 
@@ -693,7 +657,6 @@ Une seule dépense fiscale43 est rattachée à un des programmes de la mission, 
 [^42]: 42 Références juridiques : Article 72-2 de la Constitution ; Articles 60 et 61 de la loi n°83-663 du 22 juillet 1983, concernant la compétence des communes et départements sur les bibliothèques ; Loi de finances pour 2004, concernant l’intégration dans la DGF de 95% de la DGD. 43 Créée en 2008, modifiée en 2012, source Tome 2 Voies et Moyens.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 39 -->
 
 10 % pour les prestations de déneigement des voies publiques rattachées à un service public de voirie communale ou départementale ». D’un montant modeste, cette dépense fiscale est évaluée à 8 M€. Le chiffrage s’appuie d’une part, sur le coût des achats du sel nécessaire aux opérations de déneigement et, d’autre part, sur la part de ces achats dans le total des coûts des opérations de déneigement.
 
@@ -708,7 +671,6 @@ Aucune étude ni analyse n’ayant été faite depuis lors, la Cour renouvelle l
 [^44]: 44 Réponse du directeur général des collectivités territoriales au rapport d’observations provisoires de la NEB 2014 de la mission Relations avec les collectivités territoriales, 1er avril 2015.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # 3 SOUTENABILITE ET PERFORMANCE BUDGETAIRES
 
@@ -738,7 +700,6 @@ Aucune étude ni analyse n’ayant été faite depuis lors, la Cour renouvelle l
 Le report de charges (cf. supra) de 2015 sur 2016 ainsi que l’écart croissant, d’année en année, entre les engagements et les paiements font peser un risque, même s’il est maîtrisé, sur la soutenabilité de la mission Relations avec les collectivités territoriales. L’écart entre les engagements et les paiements est passé de 16 M€ en 2012 à 912,9 M€ en 2016 et pour se maintenir à près de 900 M€ en loi de finances initiale pour 2017. Cette augmentation exponentielle des AE entraînera une hausse des besoins de CP dans un contexte budgétaire pourtant contraint. Elle apparait comme une mesure compensatoire à la baisse de la dotation globale de fonctionnement, mais qui réduit d’autant les économies attendues de la part des collectivités territoriales appelées à relancer leurs dépenses d’investissement.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 41 -->
 
 Par ailleurs, la dynamique de certains postes de dépenses et la prise en compte de dépenses non prévues en lois de finances initiales pourraient remettre en cause, en partie, l’équilibre budgétaire de la mission Relations avec les collectivités territoriales. En effet, les dépenses de la DETR, de la DPV et de la DSIL devraient augmenter ces prochaines années, compte tenu de la hausse des AE en lois de finances. Ainsi, la DETR a bénéficié d’un abondement de 200 M€ entre 2014 et 2015, reproduit à hauteur de 180 M€ en LFI 2017, portant le montant d’AE à 996 M€ pour 2017. Ceux de la DPV sont augmenté de 50 M€ pour atteindre 150 M€.
 
@@ -755,7 +716,6 @@ Parmi les trois indicateurs de la mission, un seul porte sur les crédits budgé
 [^45]: 45 Pour le programme 119, un objectif unique a été retenu : « promouvoir les projets de développement local ». Il est évalué à partir de deux indicateurs : Indicateur 1 « pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35% ». Indicateur 2 : « délai séparant la décision de subvention de la fin de la réalisation du projet ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 25 et 35 % ». La DETR doit avoir un effet de levier et, pour ce faire, il est recommandé aux préfets de département d’éviter le « saupoudrage ». Le bilan DETR permet chaque année de connaître le taux moyen réel appliqué dans chaque département. Les relevés réalisés auprès de chaque préfecture permettent de connaître les montants des projets subventionnés et les montants des subventions accordées. Les résultats atteints au titre de l’exercice 2016 ne sont pas encore disponibles pour les deux indicateurs relatifs à la DETR au moment du dépôt du rapport provisoire.
 
@@ -770,7 +730,6 @@ Selon la DGCL, la cible de délai fixée par le secrétariat général du gouver
 Compte tenu de l’augmentation importante des crédits de soutien à l’investissement local, il serait souhaitable que l’État se donne les moyens de mettre en place une évaluation ex ante et ex post de l’efficacité, au regard de l’effet de levier des subventions attribuées par l’État, et de l’utilité des investissements réalisés par les collectivités territoriales, dans le respect des priorités des ministres concernés. Le DGCL a précisé partager pleinement cet objectif et avoir demandé à ses services de proposer une méthode pour approfondir l’évaluation de l’impact de ces dispositifs. Dès 2016, les préfets de régions ont transmis un bilan détaillé des projets soutenus et une première analyse de l’effet de levier de la DSIL sur les projets financés a été conduite. Le commissariat général à l’égalité des territoires (CGET) a plus particulièrement travaillé sur la répartition territoriale des investissements. La reconduite de la dotation et le recul plus important permettront, selon le DGCL, d’affiner ces analyses en 2017.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 43 -->
 
 La DGCL a précisé que dans le cadre de la DETR, de la DPV et de la DGE des départements, un bilan annuel de l’utilisation des crédits est demandé à chaque préfecture, en complétant des tableaux via l’application ORIP2.
 
@@ -783,7 +742,6 @@ Dans le cadre de la DGE des départements, le bilan de l’utilisation des créd
 -de déterminer l'excédent ou le déficit de l’année résultant de la différence entre les consommations de crédits et les montants ouverts par la loi de finances ; - de répondre au Parlement dans le cadre des questions parlementaires relatives au projet de loi de finances de l’année prochaine ; - de compléter le projet annuel de performance remis au Parlement à l’occasion du projet de loi de finances suivant.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En ce qui concerne la DSIL, le bilan élaboré à partir des données recueillies pour les deux enveloppes auprès des préfectures par les SGAR a permis de mettre en évidence les points suivants :
 
@@ -794,7 +752,6 @@ En ce qui concerne la DSIL, le bilan élaboré à partir des données recueillie
 -77 % des subventions accordées portent sur des communes de moins de 10 000 habitants.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 45 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -817,7 +774,6 @@ Le responsable de programme a rappelé que l'importance des reports et la comple
 La DGCL a précisé qu’il en sera de même en 2017 pour la dotation de solidarité (échéancier actualisé au fur et à mesure des nouvelles intempéries faisant l’objet d’une indemnisation) et pour les subventions « travaux divers d’intérêt local ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Concernant la recommandation 2
 
@@ -840,7 +796,6 @@ Recommandation 3 : (réitérée) Regrouper les crédits de fonctionnement et d�
 Recommandation 4 : (précisée) Appliquer la réserve de précaution à un périmètre pertinent au sein de la mission RCT pour ne pas avoir chaque année à décider son dégel sur les dotations juridiquement dues aux collectivités.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 47 -->
 
 ##### Annexe n° 1 : Échéancier du fonds d’investissement local
 
@@ -863,7 +818,6 @@ Recommandation 4 : (précisée) Appliquer la réserve de précaution à un péri
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : DSIL : répartition des subventions par strate de population
 

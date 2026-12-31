@@ -103,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Participations financières de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission Présentation du compte PLF 2024 -->
 
 ## Présentation du compte
 
@@ -174,7 +173,6 @@ e) les remboursements de créances résultant d’autres interventions financiè
 f) les versements du budget général.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation du compte Participations financières de l'État Mission 9 -->
 
 2°) En dépenses :
 
@@ -203,7 +201,6 @@ Ces cessions constituent de droit l’essentiel des recettes du compte, distinct
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -246,7 +243,6 @@ Ligne n° 01 :  45 M€
 En dehors de cette recette, aucun reversement de produits résultant des cessions de titres, parts et droits de sociétés détenus directement par l’État n’est prévu pour 2024, à la date de l’élaboration du présent document.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Participations financières de l'État Mission 11 -->
 
 En effet, à date, l’État actionnaire n’envisage pas de cession significative en 2024. Pour une partie des sociétés du portefeuille, la détention capitalistique de l’État actionnaire est proche d’un seuil dont le franchissement à la baisse pourrait limiter le poids de l’État actionnaire directement dans la gouvernance, ainsi que sa capacité d’intervention. Par ailleurs, les niveaux de valorisation actuels d’une partie des participations détenues par l’État actionnaire restent insatisfaisants, et notamment inférieurs aux niveaux pré-crise COVID, à la fois en absolu (cours de bourse) et en relatif (niveau des multiples de valorisation par rapport aux principales sociétés comparables). Cela concerne en particulier les sociétés des secteurs du transport aérien, de l’automobile, de l’énergie, ainsi que les telecoms.
 
@@ -279,7 +275,6 @@ Les versements du budget général sont répartis comme suit :
 1    652 M€ issus du budget général pourront être mobilisés à partir de crédits reportés sur le programme 367 « Financement des opérations patrimoniales en 2024 sur le compte d’affectation spéciale « Participations financières de l’État » ». Ce report de crédits est lié à un décalage en 2024 d’opérations confidentielles, initialement prévues en 2023.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 ##### - Au titre du financement des opérations ne relevant pas du périmètre APE
 
@@ -318,7 +313,6 @@ Au vu de l’ensemble de ces éléments, le montant de recettes prévisionnelles
 Cependant comme les années précédentes, la prévision de recettes est une prévision notionnelle qui ne saurait en aucun cas préjuger du choix et des montants des opérations telles qu’elles pourraient être décidées et mises en œuvre effectivement en 2024.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Participations financières de l'État Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -344,7 +338,6 @@ Cependant comme les années précédentes, la prévision de recettes est une pr�
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -397,7 +390,6 @@ Cependant comme les années précédentes, la prévision de recettes est une pr�
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -434,7 +426,6 @@ Au-delà des entreprises stratégiques, l’État a apporté parallèlement son 
 - Désormais, l’État actionnaire poursuit son engagement à travers un autre levier d’intervention initié pendant la crise sanitaire, à savoir le recours aux fonds sectoriels assurant le soutien en fonds propres de certaines filières stratégiques fragilisées durant la crise sanitaire et permettant ainsi de sécuriser leurs capitaux. A ce jour, 158,11 M€ ont été versés via le CAS PFE au Fonds d’Avenir Automobile n° 2, au Fonds France Nucléaire, au Fonds Ace Aero Partenaires.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Présentation stratégique Programme n° 731 17 -->
 
 ##### b) En tenant compte de la souveraineté économique et des besoins liés à l’industrialisation
 
@@ -467,7 +458,6 @@ d) de faciliter la prise de décision et le pilotage stratégique de l’entrepr
 L’État actionnaire dispose d’outils spécifiques qui lui permettent de contribuer à la sécurisation du capital d’entreprises d’importance stratégique ou à la mise en place de dispositifs de suivi appropriés. Au-delà de la prise de participation au capital pour une part significative, l’État peut ainsi dans certains cas se doter d’actions spécifiques ou d’actions de préférence comme il a été amené à le faire courant 2023 dans le secteur de la défense et de l’aéronautique.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Présentation stratégique PLF 2024 -->
 
 ##### 3. Veiller à ce que les entreprises du portefeuille soient des acteurs économiques responsables en termes sociaux et environnementaux
 
@@ -502,7 +492,6 @@ Enfin, ce programme n’appréhende pas les moyens humains et de fonctionnement 
 ##### INDICATEUR 2.2 : Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Présentation stratégique Programme n° 731 19 -->
 
 ##### OBJECTIF 3 : Assurer la performance des entreprises du périmètre APE en matière de responsabilité sociale et environnementale
 
@@ -511,7 +500,6 @@ Enfin, ce programme n’appréhende pas les moyens humains et de fonctionnement 
 ##### INDICATEUR 3.2 : Entreprises ayant au moins 25% de femmes dans les instances dirigeantes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -538,7 +526,6 @@ Trois indicateurs permettent de mesurer la performance globale des participation
 - la soutenabilité de l’endettement qui mesure le rapport de la dette nette à l’EBITDA (Earnings before Interest, Taxes, Depreciation and Amortization), proche de l’excédent brut d’exploitation (EBE) dégagé par ces entités ; il mesure le nombre d’années d’EBITDA qui serait nécessaire, toutes choses égales par ailleurs, pour atteindre une dette nette nulle ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 21 -->
 
 - la dynamique de la dette sur quatre ans qui mesure le taux de croissance de la dette entre les quatre derniers exercices.
 
@@ -580,7 +567,6 @@ Précisions méthodologiques :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -625,7 +611,6 @@ Les données contribuant à la formation de l’endettement net, de l’EBITDA e
 - Le poids de la dette rapporte la dette nette (passif financier courant et non courant diminué des disponibilités et valeurs mobilières de placement) aux capitaux propres ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 23 -->
 
 - la soutenabilité de l’endettement mesure le rapport de la dette nette à l’EBITDA (Earnings before Interest, Taxes, Depreciation and Amortization), proche de l’excédent brut d’exploitation (EBE) dégagé par ces entités ; il mesure le nombre d’années d’EBITDA qui serait nécessaire, toutes choses égales par ailleurs, pour atteindre une dette nette nulle ;
 
@@ -671,7 +656,6 @@ Il est égal à : TSR = (P1 – P0 + D1 + C1) / P0
 P1 et P0 étant la valeur du portefeuille en début (P0) et fin (P1) de période (ajusté par la variation du nombre d’actions détenu en portefeuille), D1 les dividendes reçus au cours de la période, et C1 le produit des cessions nettes des sommes éventuellement réinvesties.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -700,7 +684,6 @@ Au 30 juin 2023, et hors EDF, le taux de rendement actionnarial total du portefe
 A l’occasion de la rédaction du PAP 2021, le CAC 40-GR a été ajouté comme nouveau sous-indicateur. Le TSR CAC 40-GR représente l’évolution de la capitalisation boursière de l’ensemble des entreprises de l’indice CAC 40, plus les dividendes bruts perçus par leurs actionnaires, permettant de connaître la rentabilité à long terme des investissements dans les sociétés composant le CAC 40. Sa méthode de calcul s’approche de celle retenue pour le TSR du portefeuille de l’État et permet en ce sens de comparer plus finement la performance du portefeuille de l’État.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 25 -->
 
 <!-- tableau id=p025-t144 pages=25 -->
 - **Titre** : Dividendes perçus par l’État actionnaire (en Md€ par exercice budgétaire)
@@ -740,7 +723,6 @@ Le succès des opérations de cessions résulte également de l’intérêt qu�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -795,7 +777,6 @@ L’APE estime par ailleurs que pour une partie des sociétés du portefeuille, 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 27 -->
 
 Précisions méthodologiques
 
@@ -840,7 +821,6 @@ Dans le prolongement de cet effort, deux indicateurs de performance extra-financ
 Pour ce faire, l’État actionnaire engage les entreprises, en gouvernance et dans les groupes de travail RSE, à la réalisation de bilans carbone complets (pour la prise en compte de leurs émissions directes et indirectes), ainsi qu’au développement de politiques de parité hommes/femmes ambitieuses.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -891,7 +871,6 @@ Ainsi, l’APE cherche a encourager et accompagner les entreprises sur le calcul
 La Loi Grenelle II porte, depuis 2010, l’obligation de publication d’un bilan d’émissions de gaz à effet de serre (BEGES) pour certaines entreprises. Cette réglementation a notamment été révisée en 2015 pour préciser la périodicité de la réalisation des BEGES, ainsi que le montant des amendes en cas de non respect (1 500 €).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 29 -->
 
 La publication du décret n° 2022-982 du 1er juillet 2022 relatif aux bilans d’émission de gaz à effet de serre vient substantiellement renforcer les obligations relatives à la publication d’un BEGES, par :
 
@@ -946,7 +925,6 @@ Explications sur la construction de l’indicateur
 L’indicateur calcule le nombre d’entreprises ayant au moins 25 % de femmes dans leurs instances dirigeantes par rapport au nombre d’entreprises suivies par le pôle RSE. Le nombre d’entreprises suivies est légèrement inférieur au nombre d’entités relevant du périmètre de l’APE et comme pour l’indicateur 3.1, se compose des mêmes 51 entreprises dont ont été exclues, entre autres, les sociétés dans lesquelles l’État n’exerce pas de droit en gouvernance, les véhicules d’investissement intermédiaires, ainsi que les sociétés en extinction.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLF 2024 -->
 
 Cet indicateur est également décliné de façon détaillée dans le cadre du rapport sur l’État actionnaire, et vise à renseigner le niveau de maturité des entreprises face aux enjeux d’égalité et de parité pour leurs collaborateurs et collaboratrices.
 
@@ -981,7 +959,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 (2) Loi n° 2021-1774 du 24 décembre 2021 visant à accélérer l’égalité économique et professionnelle
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Présentation des crédits et des dépenses fiscales Programme n° 731 31 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1018,7 +995,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p032-t227 pages=32 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1049,7 +1025,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 33 -->
 
 ## Justification au premier euro
 
@@ -1069,7 +1044,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1105,7 +1079,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 35 -->
 
 ### Justification par action
 
@@ -1153,7 +1126,6 @@ Le montant total des opérations relevant de l’action 1 s’élève à 3 180�
 En 2015, l’État, actionnaire unique, a souscrit au capital de la SLI à hauteur de 750 M€, avec la perspective de porter ses fonds propres à 1 Md€. Ces fonds sont destinés à financer à horizon 2025 environ 10 830 logements intermédiaires au sens de l’ordonnance du 20 février 2014 à l’origine du dispositif (engagement de location minimum de 10 ans à des loyers plafonnés par décret), localisés dans des bassins d’emploi tendus. L’État libère le capital souscrit à mesure que la société constitue son patrimoine. Après plusieurs décalages du plan d’affaires, liés à la conjoncture du marché immobilier (rareté du foncier, augmentation des coûts de construction et allongement des délais d’autorisation), le fonds SLI affiche désormais un rythme d’investissement important et devrait terminer la phase de constitution de son actif d’ici 2024 avec des livraisons de logement et des appels de fonds correspondant s’échelonnant jusqu’en 2027.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2024 -->
 
 Au 31 août 2023, la SLI a contractualisé l’acquisition de 6 655 logements, correspondant à un engagement de près de 620 M€ de ses fonds propres, dont 504,85 M€ ont été libérés par l’État au fur et à mesure des décaissements opérés par la société auprès des promoteurs. Les prochains versements sont évalués à 49 M€ en 2024.
 
@@ -1182,7 +1154,6 @@ De par la nature patrimoniale des investissements du PIA, le CAS PFE intervient 
 Des précisions complémentaires sur l’objet de ces investissements sont disponibles dans le projet annuel de performances de la mission « Investir pour la France de 2030 ».
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 37 -->
 
 ##### - Opérations concernant les banques multilatérales de développement : 198 M€
 
@@ -1215,7 +1186,6 @@ A partir du CAS « Participations financières de l’État » préalablement 
 Parallèlement à ce versement, l’AFD procédera également en 2024, sur le programme 853, à un remboursement partiel anticipé à due concurrence des versements de ressource à condition spéciale (RCS) intervenus en 2024, soit 150 M€ sur les 171,5 M€ de recettes du Programme 853 en 2024. Cette conversion est essentielle au déploiement de l’activité de l’AFD, dans le respect du cadre prudentiel auquel elle est soumise en tant que société de financement (CRR2). En effet, du fait d’un changement réglementaire, les RCS ne sont plus prises en compte dans le calcul du ratio grands risques auquel l’Agence est soumise depuis juin 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p038-t258 pages=38 -->
 - **Titre** : ACTION 03 – Achats ou souscriptions de titres, parts ou droits de société
@@ -1252,7 +1222,6 @@ L’État peut réaliser des opérations financières qui ne sont ni des prêts 
 Seules les opérations qui impliquent, en contrepartie au bilan de l’État, la création d’un actif financier, l’acquisition d’un actif ou la souscription d’un engagement peuvent rentrer dans cette catégorie.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 39 -->
 
 L’État doit se comporter comme un investisseur avisé et espérer un retour futur sur son investissement, qu’il s’agisse d’une augmentation de la valeur de son actif, des dividendes ou des intérêts rémunérant la mise à disposition de ressources et/ou la prise de risques.
 
@@ -1289,7 +1258,6 @@ Afin d’accompagner la croissance et de soutenir l’ancrage français des PME 
 L’ensemble du dispositif s’inscrivant dans le cadre d’opérations patrimoniales, les libérations successives du capital auquel l’État a souscrit le 16 mai 2018 (conformément à l’arrêté en date du 2 février 2018 l’y autorisant) sont réalisées via le CAS PFE après abondement préalable à due concurrence en recettes en provenance du programme 144 « Environnement et prospective de la politique de défense ». A ce titre, cinq appels de fonds sont intervenus entre 2018 et 2022 à hauteur du montant global de la souscription.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2024 -->
 
 Or, en application de l’arrêté du 22 avril 2022 autorisant l’augmentation de la valeur de 1000 € à 2000 € de chacune des 50 000 parts A du fonds « Definvest », le ministère des Armées, au nom de l’État, a décidé à cette date d’augmenter son engagement dans le Fonds pour un montant supplémentaire de 50 M€ répartis sur 5 ans et a souscrit à cet engagement complémentaire le 13 juillet 2022.
 
@@ -1324,7 +1292,6 @@ Au titre de 2024, la prévision de dépense est évaluée à 27 M€. Le CAS «
 Par ailleurs, l’État poursuivra en 2024 le financement de ses prises de participation au Fonds Ace Aéro Partenaires, au Fonds France Nucléaire, ainsi qu’au Fonds Avenir Automobile 2 sans qu’une ouverture de crédits supplémentaire ne soit nécessaire. En effet, ces opérations seront financées en recettes et en crédits par report du solde comptable du CAS PFE de 2023 sur 2024 dont une partie, évaluée à la date de rédaction du PAP, à 145 M€ sera dédiée à ces opérations précisément. Ces dépenses ont été financées en recettes à partir d’abondements depuis le Programme 358 « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » préalablement à sa clôture.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 41 -->
 
 ##### a) Abondement par l’État du Fonds Ace Aéro Partenaires : 20 M€
 
@@ -1359,7 +1326,6 @@ Au titre de 2024, il est envisagé une première dépense prévisionnelle à hau
 Une seconde souscription pourra par la suite être activée à hauteur de 100 M€ à parts égales pour l’État et EDF, soit 50 M€ chacun. Dans cette hypothèse, un nouvel appel de fonds à hauteur de 20 M€ pourrait être attendu.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p042-t175 pages=42 -->
 - **Titre** : ACTION 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État
@@ -1404,7 +1370,6 @@ Les opérations pouvant donner lieu à des commissions ou frais juridiques (rém
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1437,7 +1402,6 @@ En l’absence de recettes de cession significatives, et compte tenu du caractè
 ##### INDICATEUR 1.2 : Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Désendettement de l'État et d'établissements publics de l'État Objectifs et indicateurs de performance Programme n° 732 45 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1474,7 +1438,6 @@ La dette nette des établissements correspond à leur dette financière brute d�
 La dette est établie en données nettes, afin d’éliminer l’impact du décalage entre le versement de dotation et le remboursement d’échéances et de prendre en compte les ressources propres que l’établissement peut affecter au désendettement (cession d’actifs ou abondements via le Budget général).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1505,7 +1468,6 @@ En 2024, le CAS « Participations financières » présente un montant de dép
 En tenant compte désormais des recettes disponibles résultant de l’abondement du budget général et non plus exclusivement des recettes de cessions, le ratio s’élèvera à 191,17 %.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Désendettement de l'État et d'établissements publics de l'État Présentation des crédits et des dépenses fiscales Programme n° 732 47 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1534,7 +1496,6 @@ En tenant compte désormais des recettes disponibles résultant de l’abondeme
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p048-t227 pages=48 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1565,7 +1526,6 @@ En tenant compte désormais des recettes disponibles résultant de l’abondeme
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Désendettement de l'État et d'établissements publics de l'État Justification au premier euro Programme n° 732 49 -->
 
 ## Justification au premier euro
 
@@ -1581,7 +1541,6 @@ En tenant compte désormais des recettes disponibles résultant de l’abondeme
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1617,7 +1576,6 @@ En tenant compte désormais des recettes disponibles résultant de l’abondeme
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Désendettement de l'État et d'établissements publics de l'État Justification au premier euro Programme n° 732 51 -->
 
 ### Justification par action
 
@@ -1647,7 +1605,6 @@ Or comme indiqué précédemment, ces cessions ont été momentanément interrom
 Pour autant, eu égard à la nécessité d’amortir la dette de l’État liée à la crise sanitaire liée à la Covid-19, la Caisse de la dette publique (CDP) devrait se voir dotée de ressources en capital au cours des prochaines années, afin de contribuer à l’amortissement de cette dette. A titre exceptionnel et compte tenu de la forte incidence budgétaire des dotations correspondantes, ainsi que d’un contexte de marché conjoncturellement peu propice à la réalisation de cessions, les dépenses réalisées à ce titre à partir du programme 732 pourront se voir financer par des abondements budgétaires, réalisés au moyen du programme 369 du budget général, intitulé « Amortissement de la dette de l’État liée à la Covid -19 ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p052-t174 pages=52 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

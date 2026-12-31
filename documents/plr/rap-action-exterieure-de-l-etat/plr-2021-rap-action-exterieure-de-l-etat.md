@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -155,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Action extérieure de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -196,7 +194,6 @@ Au service de la mise en œuvre des trois objectifs assignés au programme 105 (
 - contribué à conforter le rayonnement et l’influence politique de la France sur la scène internationale, à travers le financement des opérations de maintien de la paix et de près de 90 organisations internationales ou européennes et autres instruments internationaux auxquels la France est partie ; outre les contributions obligatoires, le renforcement des contributions volontaires traduit la volonté française de continuer, face à des partenaires offensifs, d'être un acteur de premier plan d’un système multilatéral efficient, engagé en faveur de la préservation de la stabilité et de la coopération internationales et participant activement au traitement des questions globales (sécurité internationale, santé environnement, commerce, énergie) ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Action extérieure de l'État Mission 9 -->
 
 - concouru, à côté du programme spécifique qui lui est dédié, à la promotion des objectifs de la présidence française du Conseil de l’Union européenne du premier semestre 2022 et, partant, à sa bonne préparation ;
 
@@ -219,7 +216,6 @@ Le MEAE a aussi œuvré à la mise en place de campagnes de vaccination à l’a
 L’année 2021 a aussi été marquée par la tenue des élections des conseillers des Français de l'étranger et des délégués consulaires, initialement prévues en 2020. En dépit d'une situation épidémique souvent difficile, ces élections ont pu se dérouler dans 144 pays au mois de mai 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Enfin, l’administration consulaire a poursuivi le recentrage de ses missions, la simplification et la dématérialisation de ses procédures afin de faciliter les démarches des usagers et de réaliser des gains de productivité, tout en garantissant aux usagers un service public de qualité. Parmi les principaux projets de modernisation conduits par la DFAE, trois font partie de la réforme prioritaire « Améliorer et moderniser le service public des Français à l’étranger » : le registre de l’état civil électronique (RECE) dont la mise en service est intervenue en mars 2021, l’expérimentation du centre de réponse aux appels et aux courriels mondial (service France consulaire) ouvert au public dans un certain nombre de postes pilotes depuis octobre 2021 et le vote par internet qui a marqué une forte percée dans le cadre des élections consulaires de 2021 (86 % des votants y ont eu recours contre 43 % lors des élections consulaires de 2014).
 
@@ -238,7 +234,6 @@ Le réseau comprend également 386 alliances françaises recevant une dotation d
 L’année 2021 a été entre autres marquée par le prolongement de la crise sanitaire et le soutien apporté en fin d’année au réseau libanais d’enseignement français à l’étranger (EFE), suite à l’engagement présidentiel décidé à l’été 2021, dans le prolongement de la réponse apportée en 2020. En dépit des conséquences de la pandémie sur les activités culturelles, les mobilités et les échanges internationaux, le ministère et son réseau ont démontré une nouvelle fois leur résilience au service du rayonnement de la France et de son influence.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Action extérieure de l'État Mission 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -289,7 +284,6 @@ Visas :
 Le délai moyen de délivrance des visas de court séjour correspond à la moyenne des délais de délivrance des visas de court séjour qui ne nécessitent pas de consultation préalable (administration centrale, ministère de l’intérieur ou partenaires Schengen) établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande et la date d’édition de la vignette visa. Les délais de traitement des demandes de visas qui aboutissent à un refus ne sont pas pris en compte dans cette moyenne ; en effet, à ce jour, aucun outil ne permet de mesurer le délai écoulé entre le dépôt d’une demande de visa et la notification de refus au demandeur.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -325,7 +319,6 @@ Le délai moyen de délivrance des demandes de visas de court séjour (5) s’es
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Action extérieure de l'État Mission 13 -->
 
 Commentaires techniques
 
@@ -356,12 +349,10 @@ La fin de l’année 2021 confirme les tendances observées depuis l’été car
 A la demande de ses tutelles, l’opérateur Atout France a lancé en mai 2021 une grande campagne de communication paneuropéenne ciblant 10 marchés européens moins affectés par les mesures restrictives de voyages.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 En novembre 2021, les recettes du tourisme international en France affichent une hausse de 162,3  % par rapport à novembre 2020, grâce à l’apport des clientèles de proximité et une reprise d’activité de la clientèle américaine. L’écart par rapport à 2019 s’établit à -10,3 % en novembre 2021. La France renforce son leadership européen en matière de recettes internationales, devant l’Espagne et l’Italie, même si les signes d’amélioration sont également forts dans ces pays. Au cours des 11 premiers mois de 2021, les recettes du tourisme international atteignent 31,5 Md€ en France contre 26 Md€ en Espagne et 20,6 Md€ en Italie et la baisse enregistrée par rapport à 2019 y est plus faible : -40,4 % contre respectivement -61,4 % et -50,9 %, signe de la capacité de résilience du secteur en France.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Action extérieure de l'État Mission 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -401,7 +392,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -449,7 +439,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Action extérieure de l'État Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -511,7 +500,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action extérieure de l'État Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 19 -->
 
@@ -520,7 +508,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 105 : Action de la France en Europe et dans le monde
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -541,7 +528,6 @@ En parallèle, la France a œuvré activement à la recherche de solutions polit
 La France a continué tout au long de l’année 2021 de mobiliser tous ses efforts, aux côtés de ses partenaires britannique et allemand (E3), pour préserver l’Accord de Vienne sur le nucléaire iranien (Plan d’Action Global Commun - PAGC), fragilisé par le retrait des États-Unis le 8 mai 2018 et le rétablissement subséquent de leurs sanctions contre l’Iran, qui de son côté a amorcé depuis juillet 2019 un désengagement progressif de ses obligations au titre l’Accord. Les efforts diplomatiques de haut niveau menés par la France ont permis une reprise ces derniers mois, de négociations substantielles à Vienne, avec l’objectif de parvenir à une solution négociée qui permette le retour de l’Iran au plein respect de ses engagements au titre du PAGC, et le retour des États-Unis dans l’Accord.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Bilan stratégique Programme n° 105 21 -->
 
 Elle œuvre également, en lien avec ses partenaires E3 à une désescalade des tensions dans la région, restant convaincue de la nécessité de répondre à nos autres sujets de préoccupations dans la région, qu’il s’agisse du programme de missiles et de drones de l’Iran et de ses activités régionales déstabilisantes.
 
@@ -556,7 +542,6 @@ De manière générale, la France œuvre pour la défense d’un espace indopaci
 S’agissant de l’Europe centrale et orientale, la France est tout d’abord restée pleinement mobilisée pour maintenir un dialogue exigeant avec la Russie et, dans un contexte de montée des tensions à la faveur du renforcement militaire opéré par cette dernière à sa frontière avec l’Ukraine à partir du printemps, de continuer à tout faire pour tenter, malgré tout, de créer les conditions d’une résolution de ses différends avec les pays concernés par ses exigences vis-à-vis de l’OTAN et/ou touchant aux fondamentaux de l’architecture de sécurité européenne. La France a ainsi notamment poursuivi ses efforts dans le cadre du format Normandie (France, Allemagne, Ukraine, Russie), en vue de la mise en œuvre des accords de Minsk. Elle a dans le même temps activement participé aux travaux destinés à préparer néanmoins un paquet de sanctions économiques et commerciales pouvant être activées en cas de violation de l’intégrité territoriale de l’Ukraine par la Russie. Elle a parallèlement soutenu la mise en place de sanctions à l’encontre du régime biélorusse et continué de condamner fermement ses agissements. S’agissant enfin du Haut-Karabagh, la co-présidence française du groupe de Minsk a poursuivi, non sans difficultés, ses efforts de médiation, afin d’avancer sur les mesures humanitaires et de confiance, ainsi que sur les questions de frontière et d’accès à la région.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 Bilan stratégique PLR 2021 -->
 
 2) L’année 2021 a été consacrée, pour l’essentiel, à la préparation de la présidence française du Conseil de l’Union européenne du premier semestre 2022, avec comme objectifs principaux d’affermir la souveraineté et l’unité de l’Union européenne et d’accroître la protection qu’elle assure aux citoyens européens. Dans ce cadre ont été définies plusieurs priorités d’action autour desquelles s’est structuré le travail de préparation : renforcement de l’Europe de la Santé, via le renforcement du Centre européen de contrôle et de prévention des maladies (ECDC) ou de l’Agence européenne des médicaments (EMA), solidarité sociale (salaire minimum européen, égalité salariale homme-femme, portabilité des droits de formation entre pays, RSE, etc.), lutte contre le dérèglement climatique (paquet énergie-climat), souveraineté numérique (projets de règlement Digital Services Act et Digital Market Act, renforcement de l’autonomie stratégique (adoption de la boussole stratégique, instrument relatif aux marchés publics internationaux, règlement antisubventions, etc.), justice et affaires intérieures (réforme des règles Schengen, Pacte asile et migrations), état de droit et multilatéralisme. L’année a également été marquée par une intensification des relations bilatérales avec l’ensemble des pays européens, à commencer par l’Allemagne, dans le contexte du changement d’équipe gouvernementale opéré à l’issue des élections législatives de septembre, et le Royaume-Uni, dans le cadre des efforts conduits pour reconstruire la relation franco-britannique post-Brexit. La France a enfin œuvré à la mise en place d’une stratégie européenne d’influence dans le système multilatéral (élection des dirigeants, placement des personnels européens, valorisation des contributions financières de l’UE aux organisations internationales).
 
@@ -579,7 +564,6 @@ S’agissant de l’Europe centrale et orientale, la France est tout d’abord r
 ##### INDICATEUR 2.3 : Promouvoir les objectifs environnementaux à l'international
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Bilan stratégique Programme n° 105 23 -->
 
 ##### OBJECTIF 3 : Assurer un service diplomatique efficient et de qualité
 
@@ -594,7 +578,6 @@ S’agissant de l’Europe centrale et orientale, la France est tout d’abord r
 ##### INDICATEUR 3.5 : Efficience de la fonction achat
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -646,7 +629,6 @@ Mode de calcul :
 Sous-indicateur 1.2.1 « Nombre de consultations de la rubrique ‘Conseils aux voyageurs’ » = Nombre de consultations de la rubrique sur le site France Diplomatie
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 25 -->
 
 Sous-indicateur 1.2.2 « Ratio personnes localisées/personnes signalées » = Pourcentage des personnes localisées sur l’ensemble des personnes recherchées dans un délai de 45 jours
 
@@ -679,7 +661,6 @@ Les 10 fiches pays les plus consultées en 2021 ont été les suivantes : Espag
 Cet indicateur ne peut pas être renseigné pour 2021. En effet, aucune des cellules de crise ouvertes par le CDCS l’an dernier (RESEVAC d’Afghanistan en août ; évacuation des Français et ayant-droits d’Éthiopie en novembre) n’a nécessité de rechercher de potentielles victimes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Sous-indicateur 1.2.3 « Temps moyen d'attente d'un appelant »
 
@@ -714,7 +695,6 @@ En 2021, le MEAE a poursuivi son action en faveur du traitement des principales 
 - En Afrique de l’Ouest : poursuite de l’appui aux pays du Sahel dans la lutte anti-terroriste suivant les décisions du sommet de Ndjamena (16 février), et en cohérence avec la réorganisation du dispositif militaire français au Sahel annoncée en juillet 2021. Coordination internationale avec la CEDEAO, l’UE, l’ONU et l’UA, pour inciter les autorités maliennes issues du second coup d’État du 24 mai à mettre en œuvre leurs engagements pour la transition politique et s’abstenir de recourir à des mercenaires étrangers. Devant la descente de la menace terroriste vers le sud, renforcement des échanges avec les États côtiers voisins du G5 Sahel (Bénin, Togo,
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
 Ghana, Côte d’Ivoire). En soutien aux efforts de la région, accompagnement exigeant de la transition en Guinée après le coup d’État du 5 septembre. Dialogue étroit avec le Ghana au titre de sa présidence de la CEDEAO, et le Sénégal en amont de sa présidence de l’UA.
 
@@ -741,7 +721,6 @@ Ghana, Côte d’Ivoire). En soutien aux efforts de la région, accompagnement e
 - Nicaragua : le régime de Daniel Ortega a poursuivi sa politique répressive à l’égard de ses opposants et sa reprise en main de l’ensemble des institutions du pays, y compris les universités. Avec tous les États-membres de l’Union européenne, la France a souligné le caractère non représentatif des élections présidentielles du 7 novembre 2021 et dénoncé l’arrestation des principaux candidats de l’opposition.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLR 2021 -->
 
 - Venezuela : le pays connaît la plus grave crise politique, économique et sociale du continent, ayant conduit plus de 6 millions de personnes à migrer vers les pays voisins. Plus de 90% de la population vit désormais en situation de pauvreté. Maintenu au pouvoir par des élections frauduleuses, le régime chaviste est sous sanctions des États-Unis et de l’UE. Face à l’urgence humanitaire, la France a porté son aide bilatérale à 5 M euros en 2021. Sur le plan politique, nos efforts au sein de l’UE et du Core group visent à obtenir la reprise des négociations entre le gouvernement et l’opposition à Mexico, aujourd’hui suspendues du fait du régime, et à permettre l’organisation d’élections démocratiques, préalable indispensable à toute reconstruction institutionnelle du pays.
 
@@ -762,7 +741,6 @@ La France a enfin suivi la situation en mer de Chine méridionale, en rappelant 
 - Renforcement de la présence militaire russe aux frontières de l’Ukraine : ce renforcement initié dès le printemps 2021 a été conduit à un rythme soutenu avant de connaître une accélération en fin d’année 2021. Cette augmentation très forte, tant en termes d’effectifs que de matériels militaires russes aux frontières de l’Ukraine ont rapidement été considérés comme les signes avant-coureurs d’une offensive militaire russe contre l’Ukraine. Parallèlement à ce renforcement menaçant de sa présence militaire, la Russie a émis des exigences vis-à-vis des États-Unis et de l’OTAN touchant aux fondamentaux de l’architecture de sécurité européenne. En réaction, les États-Unis, l’OTAN, mais aussi l’OSCE et l’UE ont apporté leurs contributions pour alimenter des canaux de dialogue avec la Russie, afin de créer les conditions d’une résolution durable de différends touchant aux intérêts vitaux des parties concernées. La France a poursuivi ses efforts dans le cadre du format Normandie (France, Allemagne, Ukraine, Russie), en vue de la mise en œuvre des accords de Minsk. Dans le même temps, elle a activement participé à l’élaboration d’un paquet de sanctions économiques et commerciales pouvant être activées en cas de violation de l’intégrité territoriale de l’Ukraine.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 29 -->
 
 - Biélorussie/déroutement d’avion/crise migratoire : après l’élection frauduleuse d’A. Loukachenko en août 2020, qui avait conduit l’UE à ne pas reconnaître la légitimité des résultats de cette élection, le régime biélorusse a poursuivi en 2021 sa politique de répression dans le pays et à entreprendre des actions mettant en danger la sécurité internationale. Le régime biélorusse a ainsi opéré le 23 mai 2021 le déroutement d’un avion de ligne de la Ryan Airlines au-dessus de son territoire pour capturer un opposant politique et a également créé artificiellement une crise migratoire d’ampleur aux frontières de l’UE (Pologne, Lituanie). Ces développements négatifs ont entrainé, à ce jour, cinq trains de sanctions contre le régime biélorusse.
 
@@ -789,7 +767,6 @@ En 2021, la direction des Affaires stratégiques, de sécurité et du désarmeme
 - Négociation de l’agenda « OTAN 2030 » adopté au Sommet de Bruxelles en juin 2021, en même temps qu’un communiqué qui engage une révision du Concept Stratégique, en date de 2010.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLR 2021 -->
 
 - Préparation du volet sécurité et défense de la présidence française du Conseil de l’UE 2022, en accompagnant le SEAE dans l’élaboration de la Boussole stratégique, en faisant agréer le principe d’une stratégie de sécurité et de défense spatiale de l’UE, la définition d’une nouvelle zone d’intérêt pour la mise en place d’une présence maritime coordonnée (nord-ouest de l’océan Indien) ou encore l’adoption d’une stratégie européenne pour l’Indopacifique, de certains projets institutionnels structurants et du lancement d’une mission de la PSDC au Mozambique et dans les groupes de travail dédiés à la lutte contre le terrorisme.
 
@@ -814,7 +791,6 @@ En 2021, les efforts de la direction de la Coopération de sécurité et de déf
 - Action de l’État en mer et sécurité maritime en Océan indien : La DCSD a contribué à la défense de la souveraineté de la France dans l’océan Indien. En cohérence avec la stratégie Indopacifique de la France, elle s’est appuyée sur le plan « émergence défense » malgache et sur la coopération naissante avec le Mozambique pour poursuivre le développement des capacités d’action de l’État en mer et sécurité maritime (AEM) de ces pays dont, pour Madagascar, la poursuite de la chaîne sémaphorique dans le cadre de la surveillance maritime.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 31 -->
 
 #### OBJECTIF 2 – Promouvoir le multilatéralisme et agir pour une Europe souveraine, unie, démocratique
 
@@ -871,7 +847,6 @@ Sous-indicateur 2.2.1 « Nombre de dossiers préparés dans le cadre des éché
 Sous-indicateur 2.2.2 « Nombre de dossiers préparés dans le cadre des échanges bilatéraux »
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -916,7 +891,6 @@ Si la crise sanitaire a eu pour conséquence de réduire le nombre des déplacem
 Sur le volet bilatéral, l’activité est restée très soutenue. Les sous-directions bilatérales ont également dû faire face à une très importante activité de parangonnage durant la crise (mesures sanitaires, contrôle aux frontières etc.) en liaison avec nos postes et la Task Force Coronavirus. L’année 2021 est restée dense en matière de préparation de dossiers bilatéraux, en lien tout particulièrement avec la préparation de la PFUE 2022.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 33 -->
 
 ##### Indicateur 2.3 – Promouvoir les objectifs environnementaux à l'international
 
@@ -947,7 +921,6 @@ La France, attachée à la mise en œuvre des meilleures pratiques de gouvernanc
 - renforcement de l’architecture multilatérale de santé et de l’OMS : dans le contexte de la crise de la Covid-19, des propositions ont été faites par la France en lien avec ses partenaires européens pour renforcer l’architecture multilatérale de santé autour de l’Organisation mondiale de la santé. En décembre 2021, au cours d’une session extraordinaire de l’Assemblée mondiale de la santé, la France a par ailleurs soutenu l’ouverture de négociations d’un traité international sur les pandémies. La France a également soutenu la mise en place de groupes d’experts de haut niveau pour renforcer l’architecture multilatérale de la santé : le Panel d’experts de haut niveau « Une seule santé », lancé en mai 2021 et le Groupe consultatif scientifique de l’OMS sur les origines des nouveaux agents pathogènes, lancé en octobre 2021 ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLR 2021 -->
 
 - renforcement de la coordination européenne pour peser davantage dans le fonctionnement des institutions multilatérales : alors que le système multilatéral est marqué par une montée en puissance des enjeux globaux et un jeu des acteurs plus compétitif, la France encourage la mise en place par l’Union européenne et ses États membres d’une stratégie européenne d’influence dans le système multilatéral, en favorisant la convergence des positions européennes dans les enceintes multilatérales, sur, notamment, l’élection des dirigeants des organisations internationales, le placement de personnels européens, une meilleure valorisation des contributions financières de l’Union européenne et des États membres aux organisations internationales. Ce travail est cohérent avec les objectifs de la communication conjointe de la Commission et du Haut représentant pour la politique étrangère relative au renforcement de la contribution de l'UE à un multilatéralisme fondé sur des règles, dont la France souhaite assurer l’opérationnalisation.
 
@@ -982,7 +955,6 @@ La sous-direction des relations extérieures a notamment été impliquée dans l
 Parallèlement à cette préparation qui a mobilisé l’essentiel de ses ressources pendant toute l’année 2021, le service a été particulièrement sollicité dans la gestion des crises internationales marquées d’une dimension européenne centrale : crise des sous-marins australiens ; crise migratoire biélorusse à l’été 2021 ; retrait américain d’Afghanistan ; préparation et ré-articulation de notre dispositif d’engagement militaire au Sahel ; montée des tensions à la frontière russo-ukrainienne.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 35 -->
 
 ###### Volet bilatéral :
 
@@ -1013,7 +985,6 @@ Le taux inscrit est le taux d’emploi direct déclaré au FIPHFP (Fonds pour l�
 La déclaration au FIPHFP étant établie en N+1 sur la base des effectifs au 31 décembre N, la réalisation  affichée pour 2021 correspond à ce que le ministère déclarera auprès du FIPHFP en 2022, au titre de l’année 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -1071,7 +1042,6 @@ Mode de calcul :
 L’indicateur a été développé suivant une méthodologie interministérielle conformément à la circulaire 2PERF-19-3083.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
 En ce qui concerne le ratio SUN/poste de travail, la SUN est calculée sur l'échantillon suivant :
 
@@ -1133,7 +1103,6 @@ Mode de calcul :
 Gains relatifs aux actions d’achats = montants de référence sur la durée des marchés – nouveaux montants estimés sur la durée des marchés Gains ramenés sur une base annuelle.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1164,7 +1133,6 @@ Si la hausse du ratio est notable, sa valeur reste, cependant, inférieure à l�
 Avec une réalisation de 14,6 m²/poste de travail, la baisse du ratio constatée les années précédentes ne s’est pas poursuivie en 2021 en raison d’une augmentation de la SUN qui n’a pas permis d’atteindre l’objectif de 13,77 m²/poste de travail. En effet, dans le cadre de la fiabilisation du patrimoine, la SUN, qui a été recalculée pour certains pays composant l’échantillon de référence, notamment en Allemagne, en Argentine, aux États-Unis ou encore au Japon, passe de 57 258 m² à 61 498 m². Le nombre de postes de travail reste quant à lui stable. Pour autant, la tendance à la baisse du ratio devrait persister puisque le projet QO21 prévoit dans les prochaines années de regrouper les effectifs franciliens du ministère au sein de 3 sites (Quai d’Orsay, Convention et La Courneuve).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Action de la France en Europe et dans le monde Programme n° 105 39 -->
 
 ###### 3.3.2 Ratio entretien courant / SUB
 
@@ -1193,7 +1161,6 @@ Le projet CROCUS porte sur le développement d’un nouveau logiciel de gestion 
 Les taux d’écart agrégé réalisés sont légèrement supérieurs aux taux prévisionnels actualisés. Ces résultats s’expliquent essentiellement par un décalage d’une année de la date de fin du projet SAPHIR avec une  mise en service estimée à fin 2022 entraînant une augmentation du budget de 1,5 M€. Quant au déroulement du projet CROCUS, il est conforme aux prévisions du PLF 2021 avec un déploiement complet au 01/01/2022 et un respect des coûts de développement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 Objectifs et indicateurs de performance PLR 2021 -->
 
 ###### 3.4.2 Projets immobiliers
 
@@ -1222,7 +1189,6 @@ Plusieurs explications peuvent être avancées :
 Compte tenu de la situation et de facteurs exogènes, on peut noter que presque 60% des marchés notifiés en 2021 ont été générateurs d’économies achat au moyen de différents leviers : juste besoin, négociation, mobilisation de la concurrence.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Action de la France en Europe et dans le monde Programme n° 105 41 -->
 
 ## Présentation des crédits
 
@@ -1253,7 +1219,6 @@ Compte tenu de la situation et de facteurs exogènes, on peut noter que presque 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p042-t136 pages=42 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1303,7 +1268,6 @@ Compte tenu de la situation et de facteurs exogènes, on peut noter que presque 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Action de la France en Europe et dans le monde Programme n° 105 43 -->
 
 <!-- tableau id=p043-t136 pages=43 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1356,7 +1320,6 @@ Compte tenu de la situation et de facteurs exogènes, on peut noter que presque 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p044-t175 pages=44 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1410,7 +1373,6 @@ Compte tenu de la situation et de facteurs exogènes, on peut noter que presque 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Action de la France en Europe et dans le monde Programme n° 105 45 -->
 
 <!-- tableau id=p045-t309 pages=45 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -1449,7 +1411,6 @@ Compte tenu de la situation et de facteurs exogènes, on peut noter que presque 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -1498,7 +1459,6 @@ Compte tenu de la situation et de facteurs exogènes, on peut noter que presque 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 47 -->
 
 ## Justification au premier euro
 
@@ -1545,7 +1505,6 @@ Le programme 105, programme support du ministère de l'Europe et des affaires é
 Hors T2, un amendement gouvernemental ( n°1240) a minoré les crédits du programme de 4,7M€ en AE et en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1581,7 +1540,6 @@ Au 31 décembre 2021, le programme 105 a consommé 98,8 % des crédits disponib
 Les crédits de titre 2 du programme 105 mis en réserve ont été entièrement dégelés en fin de gestion  afin notamment d'assurer les opérations de préliquidation de la paye de décembre 2021.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 49 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1631,7 +1589,6 @@ Par catégorie LOLF, l’exécution 2021 s’établit comme suit en référence 
 - catégorie G5 : la consommation se situe à 4 894 ETPT, soit 98 % du plafond.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p050-t149 pages=50 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1677,7 +1634,6 @@ Il en ressort les éléments suivants :
 - dans la catégorie G2, le solde positif s’explique par la re-transformation de postes d’agents de droit local (ADL - G5) et d'agents contractuels recrutés sur place (CRSP - G3) en titulaires et par des créations prioritaires liées notamment au renforcement des secrétariats généraux d’ambassade (SGA). La crise sanitaire a souligné la nécessité de disposer d’agents titulaires pour occuper certaines fonctions à l’étranger ; elle a également mis en évidence une situation de sous-effectif dans de nombreuses ambassades, en particulier dans les secrétariats généraux subissant la plus forte charge de travail.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 51 -->
 
 - dans la catégorie G3, le solde positif s’explique par le recours aux agents contractuels pour combler les postes vacants en administration centrale, pourvoir les postes créés dans le cadre du renforcement des missions effectuées à la demande du président de la République et armer la cellule passe vaccinal chargée de la saisie des données des certificats de vaccination des Français de l’étranger.
 
@@ -1716,7 +1672,6 @@ AMB/ambassadeur de France, MP/ministre plénipotentiaire, EF/emploi fonctionnel,
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p052-t127 pages=52 -->
 - **Unité** : (en ETP)
@@ -1764,7 +1719,6 @@ Par ces recrutements, le ministère contribue à la politique gouvernementale d�
 Le recours aux apprentis permet notamment de mieux faire connaître les métiers de la fonction publique et de susciter des vocations dans certaines filières.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 53 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -1808,7 +1762,6 @@ La catégorie 23 «Prestations sociales et allocations diverses» intègre, entr
 Pour l'ensemble des programmes du MEAE, le montant versé s'est élevé à 3,66 M€ en 2021 ; cette allocation a été versée mensuellement à 219 bénéficiaires tous programmes confondus.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p054-t149 pages=54 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1856,7 +1809,6 @@ Le GVT positif (ou effet de carrière) du programme 105 est évalué à 5,19 M�
 Enfin, la ligne «Autres» de la rubrique «Autres variations des dépenses de personnel» regroupe les autres facteurs explicatifs de variation de la masse salariale hors CAS, notamment le gain au change des rémunérations des personnels expatriés et agents de droit local découlant de l'appréciation de l'euro à la suite du plan de relance européen.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 55 -->
 
 <!-- tableau id=p055-t136 pages=55 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1895,7 +1847,6 @@ En outre, les coûts moyens d'entrée des catégories LOLF G5 sont désormais in
 L'enveloppe consacrée aux mesures catégorielles a été consommée à hauteur de 3,05 M€ sur le programme 105. La répartition de l’enveloppe a évolué par rapport aux prévisions initiales. Les enveloppes de revalorisation de la rémunération des ADL, de revalorisation des agents contractuels et CDI et de révision du complément indemnitaire annuel (CIA) des titulaires ont été modulées pour disposer des moyens nécessaires à la révision des barèmes IFSE (indemnité de fonctions, de sujétions et d’expertise) pour les corps ayant adhéré au régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) en 2016. Cinq ans après le lancement du dispositif, il était en effet nécessaire de procéder à des ajustements des barèmes de la principale prime du RIFSEEP. Par ailleurs, la réforme des taux de rémunération des astreintes et des interventions, annoncée en prévision initiale, prendra finalement effet à partir de 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p056-t146 pages=56 -->
 - **Titre** : Enveloppe globale au périmètre ministériel :
@@ -1933,7 +1884,6 @@ Les dépenses de logement social concernent principalement les conventions de r�
 Les dépenses de crèche correspondent à la réservation de berceaux en crèche à hauteur de 0,28 M€ d'AE et 0,38 M€ de CP ainsi que des dépenses pour une assistance à maîtrise d’ouvrage dans le cadre du renouvellement du marché crèche en 2021. La consommation intègre 0,05 M€ de rétablissements de crédits liés au paiement de la prestation de service enfance et jeunesse (PSEJ) par la Caisse d’Allocations Familiales.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 57 -->
 
 Les dépenses de mutuelle et associations couvrent la participation du ministère à la Mutuelle des affaires étrangères (1,08 M€), avec laquelle le ministère est lié par convention sur la période 2017-2023 en tant qu’organisme assureur de référence. Les subventions versées à diverses associations du MEAE à caractère social se sont élevées à 0,32 M€.
 
@@ -1942,7 +1892,6 @@ Les dépenses de prévention couvrent la prise en charge des frais médicaux ind
 Les autres types de dépenses concernent notamment l'organisation d'événements comme l'arbre de noël au bénéfice des enfants des agents du ministère, les consultations facturées par divers intervenants sociaux ainsi que le paiement de cotisations.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -1986,7 +1935,6 @@ L'outil de comptabilité à l'étranger « Crocus », successeur de « Corèg
 Le logiciel Crocus a été déployé de manière progressive : lancé dans 9 pays pilotes le 1er janvier 2020, il a dans un premier temps été étendu aux postes situés dans la zone euro en 2021 puis à l'ensemble des postes du réseau à compter du 1er janvier 2022. Le coût du projet au 31/12/2021 est conforme aux prévisions données lors du lancement du projet en 2016, soit un total de 12,6 M€.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 59 -->
 
 ##### GAINS DU PROJET
 
@@ -2039,7 +1987,6 @@ Le projet « Saphir » (système d’archivage pour l’histoire, l’informat
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 Depuis septembre 2020, le service d’archivage fonctionnait en production, basé sur la version 2 du back-office Vitam. Une mise à jour annuelle est nécessaire notamment pour conserver un niveau de sécurité suffisant. Durant l’exercice 2021, la livraison du back-Office de mars 2020 (la version 3) s'est avérée incompatible avec l’éco-système du MEAE. De nombreuses recherches techniques ont été réalisées pour tenter résoudre cette difficulté technique, sans succès. En septembre 2021, il a été décidé par le comité de direction du projet d’abandonner cette mise à jour de la V3 et de recommencer toute l’installation, sur une nouvelle version plus récente (la V4),  contraignant à reverser les archives pourtant déjà traitées depuis 2020 dans la V2. De ce fait, un délai supplémentaire de 18 à 24 mois est à prévoir pour l’aboutissement des travaux. Aussi, des engagements de qualité ont été demandés à l’équipe interministérielle Vitam afin de garantir la faisabilité des prochaines mises à jour et ainsi limiter les risques d’incompatibilité.
 
@@ -2050,7 +1997,6 @@ Le projet s'inscrit dans le « cadre stratégique commun de modernisation des a
 Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont difficilement chiffrables étant donné qu'il est question d'une valeur non destructive ; le projet ne permet pas d'engendrer des gains, mais de se prémunir d'une perte.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 61 -->
 
 <!-- tableau id=p061-t164 pages=61 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2084,14 +2030,12 @@ Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 Le montant total des restes à payer (engagements non couverts par des paiements) au 31 décembre 2021 s'établit à 119,3 M€. L'essentiel des restes à payer porte sur l'opération de partenariat public/privé relative au bâtiment de la Courneuve (engagement de 141,7 M€ passé en 2008). Cet engagement est liquidé à raison de près de 5 M€ chaque année.
 
 Les restes à payer concernent également d'autres engagements pluriannuels tels que des baux fermes de location et des contrats de maintenance à l'étranger, le règlement de contrats d'investissement relatifs à des logements sociaux, des opérations informatiques ou d'investissement immobilier, des travaux de sécurisation de postes diplomatiques et consulaires.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 63 -->
 
 ### Justification par action
 
@@ -2141,7 +2085,6 @@ Consommation AE :  5,17 M€
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 La prolongation de la crise sanitaire s’est accompagnée d'une forte reprise des dépenses de fonctionnement en 2021 (2,59 M€ en AE en 2021 contre 1,57 M€ en 2020). Bien que toujours affectéespar la pandémie de covid-19, les activités du CDCS ont repris à un rythme croissant, notamment en matière de formation des ambassades et consulats à la gestion des crises consulaires ainsi qu’à la modernisation des moyens de communication autonomes utilisés par le réseau diplomatique et consulaire à l’étranger en situation de crise. En outre, le CDCS a continué à fournir de stocks de sécurité, médicaments et autres matériels destinés à équiper les points de regroupement.
 
@@ -2160,7 +2103,6 @@ S’agissant de l’Afghanistan, en amont de l’opération APAGAN réalisée pa
 L’affrètement d’un avion ainsi que la réservation de places sur des vols commerciaux ont également été financés sur des crédits CDCS dans le cadre de l’opération d’évacuation d’Éthiopie en novembre, pour un montant de 0,5 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 65 -->
 
 ÉTAT MAJOR
 
@@ -2208,7 +2150,6 @@ Consommation AE :  8,51 M€
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 ##### Visites d’État, officielles ou de travail
 
@@ -2247,7 +2188,6 @@ Il convient de noter que le Forum des mondes méditerranéens qui devait se teni
 Par ailleurs, 1 M€ ont été transférés en cours d’année vers le programme 209 au titre de la participation financière française à l’organisation du XVIIIème Sommet de la Francophonie en Tunisie.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 67 -->
 
 ##### Distinctions honorifiques
 
@@ -2289,7 +2229,6 @@ Cette ligne couvre l'achat de titres de presse d'information générale et spéc
 L’augmentation des dépenses par rapport à l’année précédente s’explique par le renouvellement du marché interministériel d’abonnements piloté par la Direction des achats de l’État, dont le nouveau prestataire s’avère plus onéreux, l’élargissement de la diffusion du panorama de presse (et donc l’augmentation des droits de copie connexes) ainsi que par la refonte du point de presse électronique quotidien.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 ##### Actions de communication événementielle
 
@@ -2336,7 +2275,6 @@ Consommation d’AE :  2,62 M€
 Ces crédits d’intervention se composent des subventions du cabinet et de celles du délégué interministériel à la Méditerranée.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 69 -->
 
 Les subventions ont été principalement versées à des associations. Quatre grands domaines d’intervention ont caractérisé la politique de subvention du cabinet :
 
@@ -2369,7 +2307,6 @@ La consommation s’est élevée à 0,06 M€, soit 82% de la dotation. Il s’
 COMMUNICATION
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 Consommation d’AE :  0,22 M€
 
@@ -2411,7 +2348,6 @@ Quatre subventions ont été octroyées pour un montant total de 0,03 M€, lé
 Les montants de l'exécution 2021 reportés infra sont corrigés des principales erreurs d'imputation budgétaire conformément au référentiel de programmation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 71 -->
 
 <!-- tableau id=p071-t152 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2454,7 +2390,6 @@ Consommation de CP : 0,65 M€
 La majeure partie de ces subventions a été attribuée à des associations œuvrant en faveur de l’intégration et du développement, de la citoyenneté, de la jeunesse, de la culture et des valeurs européennes. Au total, 29  projets ont été subventionnés.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 CONTRIBUTIONS EUROPÉENNES – INTERVENTION
 
@@ -2488,7 +2423,6 @@ Les autres dépenses sont conformes à la programmation, à l’exception notabl
 Par ailleurs, une contribution volontaire a été versée au profit du Fonds européen pour la démocratie (FEDEM) afin de renforcer l’influence de la France, membre du Conseil d’administration du Fonds, et d’y défendre plus efficacement ses priorités, notamment dans la perspective de la Présidence française de l’Union européenne (PFUE) en 2022.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 73 -->
 
 <!-- tableau id=p073-t161 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Contributions internationales
@@ -2528,7 +2462,6 @@ La budgétisation des OMP en PLF 2021 a été marquée par deux incertitudes maj
 - un changement de barème des contributions applicable au 1er janvier 2022 : les contributions de la France ont été budgétées sur la base de deux barèmes différents, le barème en vigueur pour 2019-2021 pour les contributions dues au titre de la période du 1er juillet au 31 décembre 2021 et le barème en vigueur pour 2022-2024 pour les contributions dues au titre de la période du 1er janvier au 30 juin 2022. Ce nouveau barème 2022-2024 n’a été voté qu’à la fin de l’année 2021. Le Secrétariat des Nations Unies a néanmoins émis des appels de fonds pour toute la période sur la base du barème 2019-2021. Pour éviter de verser un trop perçu, le ministère de l’Europe et des affaires étrangères a recalculé les contributions de la France aux OMP dues pour la période du 1er janvier au 30 juin 2022 sur la base de projections du barème 2022-2024 (évaluation de la quote-part française à 5,2861%). Cette estimation a été confortée en début d’année par le vote d’un nouveau barème établissant la quote-part de la France à 5,2894%.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 - la baisse du barème des OMP, compensée par des appels complémentaires sur le budget 2020-2021 et payés en début d’exercice pour la MINUAD et la MINUSS à hauteur de 11,4 M€, a permis au Département de s’acquitter de la totalité des contributions dues au titre du biennium 2021-2022 (dont 138 M au titre du premier semestre 2022)
 
@@ -2574,7 +2507,6 @@ Cette sous-consommation a été en partie compensée par :
 - un versement complémentaire à la CCNUCC (Convention cadre contre le changement climatique) d’un montant de 1,4 M€ dans le cadre d’un versement anticipé.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 75 -->
 
 Il convient également de noter un transfert de crédits de 0,1 M€, du ministère des Armées (programme 144) vers le programme 105, en faveur de l’Organisation pour l'interdiction des armes chimiques (OIAC). Il s’agit pour la France de soutenir la création d’un nouveau laboratoire permettant de renforcer les mécanismes d’inspection de l’organisation. Sur ce point, un soutien de 0,5 M€ est attendu sur une période de trois ans (2019-2021).
 
@@ -2639,7 +2571,6 @@ Cette légère surconsommation résulte du paiement en dollars d’une fraction 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p076-t359 pages=76 -->
 - **Titre** : ACTION 05 – Coopération de sécurité et de défense
@@ -2671,7 +2602,6 @@ Les montants de l'exécution 2021 reportés infra sont corrigés des principales
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 77 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -2711,7 +2641,6 @@ Des ressources extrabudgétaires ont été perçues par voie de fonds de concour
 - les activités de formations, initiales ou continues, bénéficient aux cadres des pays partenaires dans les domaines de la défense, de la sécurité intérieure et de la protection civile. Elles sont assurées en France ou à l’étranger parmi le réseau des 22 écoles nationales à vocation régionales (ENVR) ou internationales (EIVR).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 Les montants engagés dans le domaine de la formation ont atteint un niveau comparable à celui de 2020 (15,31 M€ en 2021 contre 15,12 M€ en 2020) du fait de la poursuite de la crise sanitaire et de ses effets.
 
@@ -2741,7 +2670,6 @@ Les montants engagés dans ce domaine ont atteint 13,85 M€, soit 74% de plus 
 Les montants de l'exécution 2021 reportés infra sont corrigés des principales erreurs d'imputation budgétaire conformément au référentiel de programmation.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 79 -->
 
 <!-- tableau id=p079-t152 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2791,7 +2719,6 @@ Consommation AE : 24,61 M€
 La consommation des crédits s’élève à 2,62 M€, soit une hausse de 30% par rapport à 2020. Elle reste néanmoins en deçà de la programmation LFI. En effet, dans le contexte de crise sanitaire internationale, de très nombreuses missions ont été annulées jusqu’au second semestre 2021, qui a vu s'amorcer une reprise des déplacements.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 La consommation 2021 se répartit comme suit :
 
@@ -2828,7 +2755,6 @@ La convention UGAP pour l’accueil téléphonique ministériel commun aux sites
 Les autres postes de dépenses ont concerné l’approvisionnement courant des services en mobilier, les fournitures de bureau, le papier (photocopies et reprographie), les travaux d’édition, les boites d’archives, les commandes de titres de séjours, de médailles, de tampons officiels, l’habillement professionnel réglementaire, les fontaines à eau et le pavoisement.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 81 -->
 
 ##### Fonctionnement des CCM
 
@@ -2873,7 +2799,6 @@ Les dépenses en matière de formations ont de nouveau été marquées par la si
 - les délégations de crédits dans les postes pour financer les frais de mission des agents titulaires et recrutés locaux qui viennent suivre une formation en face : 0,31 M€ en AE et CP ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 - les dépenses consacrées à la montée en puissance de la formation en ligne et la mise en place de la nouvelle plateforme Diplomatica se sont élevées à 0,22 M€ en AE 0,08 M€ en CP ;
 
@@ -2924,7 +2849,6 @@ Consommation en AE : 12,1 M€
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 83 -->
 
 Les crédits dédiés à l’entretien et la maintenance des bâtiments parisiens et nantais sont consommés principalement par la partie technique d’un marché public pluriannuel «multi technique multi services» qui comprend une part forfaitaire de 2,8 M€ pour la partie parisienne et 0,64 M€ pour la partie nantaise, permettant de couvrir les dépenses récurrentes de maintenance.
 
@@ -2955,7 +2879,6 @@ Consommation en AE : 12,76 M€
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 La réorganisation de la gestion du gardiennage et de l’accueil a permis de générer une diminution substantielle de cette ligne de dépense en 2020. Avec la reprise des manifestations évènementielles en 2021 la consommation des crédits de dispositifs ponctuels de sûreté a augmenté par rapport à l’année précédente. Les crédits investis dans les équipements de contrôles de sûreté (notamment tunnels à rayons X) fin 2019, permet de limiter également le coût de fonctionnement sur les dispositifs évènementiels.
 
@@ -2992,7 +2915,6 @@ Consommation en AE : 48,2 M€
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 85 -->
 
 La consommation sur l’axe services bureautiques s’établit à 18,7 M€ en AE et 15,6 M€ en CP et correspond à des équipements mis à disposition des utilisateurs localement, dans un environnement physique proche : station de travail, téléphonie, licences bureautiques et anti-virus. Ainsi, et conformément à l’engagement pris d’un investissement massif sur la ligne postes de travail , la mesure nouvelle de 5,7 M€ a été engagée afin de faire face aux demandes et doter les utilisateurs d’outils de mobilité. La crise sanitaire et la pénurie mondiale de composants informatiques qui en a découlé n’a pas permis d’engager et consommer la totalité des crédits programmés. 3,6 M€ ont par ailleurs été engagés pour l’achat courant de matériel bureautique et de serveurs en France et à l’étranger. 0,52 M€ en AE et 0,53 M€ en CP ont été consacrés aux solutions d’impression , principalement pour la location de copieurs multifonctions et pour l’achat de consommables en administration centrale.
 
@@ -3009,7 +2931,6 @@ La consommation de l’axe services applicatifs s’établit à 10,3 M€ en AE
 La consommation de l’axe services mutualisés s’établit à 0,62 M€ en AE et 0,63 M€ en CP. Ces crédits ont été mobilisés pour les activités transverses de la DNUM portant sur la gouvernance et le pilotage des différentes missions du service. La surconsommation constatée est due aux fléchages de certaines dépenses sur cette activité comme les projets relatifs à l’assistance data visualisation, l’infogérance de la solution de reprographie ou bien encore de prestation Microsoft support Premier en vue d’une meilleure maîtrise et sécurisation des technologies Microsoft.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 DÉPENSES D’INVESTISSEMENT - IMMOBILIER FRANCE
 
@@ -3051,7 +2972,6 @@ D’autre part, ont été lancées de nombreuses études de faisabilité ou de m
 La sous-consommation constatée sur cette activité s’explique par le transfert sur les activités de fonctionnement d’une partie du marché multi technique multi-services en cours de gestion.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 87 -->
 
 <!-- tableau id=p087-t175 pages=87 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Réseau diplomatique
@@ -3111,7 +3031,6 @@ Consommation AE : 84,79 M€
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 Les montants votés en LFI ont été complétés par des ressources issues des fonds de concours et attributions de produits suivants :
 
@@ -3132,7 +3051,6 @@ L’optimisation du fonctionnement courant des ambassades entamée depuis plusie
 La baisse de consommation en 2021 par rapport à 2019 (85 M€ contre 99 M€ en 2019) s’explique par la persistance du contexte sanitaire lié à la crise du Covid-19 qui a prévalu durant l’essentiel de l’année. Comme en 2020, les dépenses en matière de représentation, de tournées, de « voyages et missions » ou encore de gratification des stagiaires ont été faibles.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 89 -->
 
 Néanmoins, là où cela a été possible et où le tissu d’entreprises n’était pas paralysé par la pandémie, des efforts ont été réalisés afin d’améliorer les conditions de travail et de logement par le biais de petits travaux d’entretien et l’acquisition de nouveaux équipements.
 
@@ -3163,7 +3081,6 @@ Malgré un contexte sanitaire parfois contraignant selon les pays, les postes on
 La levée du mécénat, via le fonds de concours 01-1-3-240 "contributions au financement des dépenses de représentation des postes à l'étranger", destiné à financer les réceptions de notre fête nationale a connu un important ralentissement, les conditions n’étant pas réunies pour organiser des réceptions dans leur format traditionnel et pour solliciter des mécènes en difficulté.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 ##### Voyages et missions statutaires
 
@@ -3194,7 +3111,6 @@ Cette ligne reste soumise à des tensions en raison du déploiement des outils d
 Cette activité supporte les dépenses relatives aux contentieux et transactions concernant les agents de droit local dans les postes. En 2021, la consommation s’élève à 0,36 M€, soit un niveau équivalent à celui de 2020.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 91 -->
 
 ##### Attachés de coopération ultramarins
 
@@ -3246,7 +3162,6 @@ La consommation sur cette activité en 2021 s’est élevée à 25,5 M€ en AE
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 Enfin, les baux de certains postes (en majorité les postes à présence diplomatique) sont pris en charge directement depuis la centrale, pour un montant de 1,5 M€. Il s’agit notamment des loyers pour les ambassades et résidences au Cap-Vert, Honduras, Kirghizstan, Liberia, Moldavie, Népal, Seychelles, Soudan du Sud.
 
@@ -3293,7 +3208,6 @@ La ligne consacrée au gardiennage est en constante augmentation depuis plusieur
 - facteurs de gestion : une politique d’externalisation (remplacement d’ETP d’agents de sécurité ADL par des prestations de gardiennage, occasionnant un transfert de charge du titre 2 vers le titre 3), les conséquences de la réforme des réseaux de l’État à l’étranger (RREE) en matière de regroupement des budgets de gardiennage des autres services ministériels sur le programme 105.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 93 -->
 
 Dans le but de contenir la hausse des moyens budgétaires consacrés à ces prestations, des mesures de rationalisation et mutualisation sont entreprises (remise en concurrence des entreprises locales, tous les cinq ans maximum, avec des entreprises locales ou le cas échéant des entreprises françaises de sécurité, ajustement au strict nécessaire des amplitudes horaires, etc.).
 
@@ -3330,7 +3244,6 @@ Consommation AE : 2,59 M€
 La politique de renouvellement progressif du parc automobile des postes à l'étranger s’est poursuivie en 2021, même si le contexte sanitaire a sensiblement allongé le délai de traitement des dossiers. Le remplacement des véhicules est systématiquement soumis à un examen de la rationalisation du parc de chaque ambassade et s’inscrit dans une logique de services publics écoresponsables par l’acquisition de véhicules propres lorsque les conditions le permettent et que cela est pertinent.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 IMMOBILIER A L’ÉTRANGER – ENTRETIEN LOURD
 
@@ -3385,7 +3298,6 @@ Malgré la crise sanitaire, les 128 opérations en cours en 2021 sur le programm
 - BAKOU – Ambassade - Rénovation des oriels et remplacement de certaines fenêtres ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 95 -->
 
 - MADRID et BARCELONE : travaux techniques préparatoires à la mise en œuvre du projet de regroupement de l’ambassade dans l’actuelle résidence à Madrid, et du projet de regroupement du consulat général dans le bâtiment de l’institut français à Barcelone.
 
@@ -3420,7 +3332,6 @@ Toutes les opérations de construction ou de relocalisation intègrent les impé
 L’effort en faveur des aménagements spécifiques d’accessibilité a été très significatif en 2021  : 1,1 M€ contre 0,56 M€ en 2017. Les travaux portent sur la mise aux normes d’ascenseurs (SCAC New-York, chancellerie à Bogota, résidence à Ottawa, ambassade et SCAC à Dakar, chancellerie à Riyad, Riga), la création de sanitaires PMR (Santiago) ou encore la mise en accessibilité de certains espaces (à Ankara ou Moscou). Au total, 15 opérations dédiées ont été réalisées en cette année 2021.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 ##### La transition écologique
 
@@ -3464,7 +3375,6 @@ La consommation indiquée ne reflète pas la réalité des autorisations d’eng
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Action de la France en Europe et dans le monde Justification au premier euro Programme n° 105 97 -->
 
 Les dépenses réalisées à l’étranger inférieures à 0,1 M€ regroupent principalement des achats pour la vidéo-surveillance, l’installation de portes blindée, de portiques de sécurité et de tunnels à rayons X, ainsi que les phases d’études pour de futurs opérations d’investissement.
 
@@ -3475,7 +3385,6 @@ En 2021, la DSD n’a pas acheté de véhicules neufs, conséquence d’un déca
 La consommation indiquée ne reflète pas la réalité des autorisations d’engagements passées : suite au passage à l’application Crocus pour la gestion des dépenses à l’étranger, tous les postes ont été invités à solder leurs engagements juridiques en fin de gestion et d’en demander les reports en 2022. La consommation réelle s’élève à 1,4 M€ en AE.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Action de la France en Europe et dans le monde Programme n° 105 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3505,7 +3414,6 @@ La consommation indiquée ne reflète pas la réalité des autorisations d’eng
 # PROGRAMME 185 : Diplomatie culturelle et d'influence
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Diplomatie culturelle et d'influence Programme n° 185 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3528,7 +3436,6 @@ Le Plan pour la langue française et le plurilinguisme du président de la Répu
 La mise en œuvre du plan de développement de l’enseignement français à l’étranger se poursuit dans le contexte d’une sortie progressive de la crise sanitaire. Le nombre d’élèves scolarisés dans les établissements du réseau d’enseignement français à l’étranger a augmenté de 2,8 % à la rentrée 2021. Ce réseau scolarise près de 380 000 élèves. Suite à la campagne d’homologation 2021, 13 nouveaux établissements ont rejoint le réseau d’enseignement français portant à 552 le nombre total d’établissements homologués. Ces nouveaux établissements se trouvent notamment au Liban, en Côte d’Ivoire, en Tunisie et en Égypte. En dépit de contextes sanitaires souvent perturbants, aucun établissement d’enseignement français n’a fermé ses portes en 2021, et la continuité pédagogique a été assurée. Au Liban, la crise politique et économique a continué d’affecter notre réseau d’établissements (premier réseau d’établissements français avec 17 % des effectifs de l’AEFE), ce qui a nécessité un soutien du Département, suite à l’engagement présidentiel de l’été 2021.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Bilan stratégique Programme n° 185 101 -->
 
 La croissance du réseau d’établissements labélisés LabelFrancEducation a permis de dépasser en 2021 l’objectif de 500 établissements labélisés fixé dans le plan présidentiel pour 2022. On compte aujourd’hui 523 établissements ou filières bilingues labélisées LabelFrancEducation dans 62 pays. Le soutien de la France à la Fédération internationale des professeurs de français (FIPF) a été maintenu. En 2021, cette subvention a contribué à l’organisation du XVe Congrès mondial de la FIPF et a permis de soutenir des actions de formation à destination de cadres associatifs ou de jeunes enseignants. La troisième édition de la Journée internationale des professeurs de français (JIPF) s’est déroulée le 25 novembre 2021 sous le parrainage d’Eric-Emmanuel Schmitt.
 
@@ -3547,7 +3454,6 @@ Parmi les autres éléments stratégiques ayant marqué l’année 2021, on rel�
 - le fait que la gouvernance des UMIFRE ait été revue, clarifiant et confortant le pilotage des deux ministères, MEAE et MESRI, en lien avec le CNRS, sur un réseau qui, par sa géographie au contact des zones les plus sensibles de la planète, constitue un observatoire remarquable sur l’évolution du monde et sur le rapport des sociétés à la science. A l’agenda des UMIFRE en 2021 : les questions d’ingérences politique dans la science, les libertés académiques, l’islamologie ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Diplomatie culturelle et d'influence Programme n° 185 Bilan stratégique PLR 2021 -->
 
 - la réflexion qui a été menée sur notre diplomatie scientifique : le MEAE a organisé le 21 décembre 2021, en partenariat avec les comités d’éthique des organismes de recherche français, un colloque sur « Ethique, recherche et diplomatie », qui a permis de mettre en évidence les nouveaux défis de la diplomatie scientifique face aux remises en cause des valeurs portées par la France (liberté académique, intégrité scientifique, dignité de la personne humaine, partage des savoirs). Ces travaux marquent une première étape dans la refonte de notre doctrine de diplomatie scientifique et s’inscrivent dans une forte dynamique européenne sur ce sujet (conférence PFUE de Marseille 8-9 mars 2022).
 
@@ -3564,7 +3470,6 @@ En matière d’expertise culturelle, la demande adressée à la France est croi
 S’agissant du dispositif de coopération culturelle en place à l’étranger, le réseau de coopération et d’action culturelle a été largement affecté par la crise sanitaire depuis mars 2020. Depuis mai-juin 2021, la situation s’est améliorée notamment au sein de la zone Europe. Grâce au soutien du MEAE, en 2020 et en 2021, aucune fermeture définitive d’établissement à autonome financière (EAF) ou d’Alliance Française (AF) n’a été à déplorer. Lors des exercices de mi-gestion, des fongibilités ont été opérées par la direction générale de la mondialisation (DGM) en faveur des postes dont les instituts et les alliances étaient en grande difficulté (10 M€ en 2020, 1,6 M€ en 2021). L'Institut Français Paris a également poursuivi son rôle de soutien au réseau culturel à l'étranger en proposant des solutions et des formations adaptées (webinaires sur les cours de français en ligne, offres culturelles numériques, etc.) afin de faciliter l'accélération du passage au numérique. La crise a ainsi permis d'illustrer le rôle de l'Institut français Paris au service des deux réseaux (Instituts français et Alliances françaises) et sa double mission culturelle et linguistique en faveur de la langue française.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Bilan stratégique Programme n° 185 103 -->
 
 Le rapprochement de la Fondation des Alliances françaises (FAF) et de l’Institut français (IF), annoncé par le président de la République en août 2017, s’est traduit par un rapprochement fonctionnel qui s’est concrétisé par la convention tripartite entre le MEAE, la FAF et l’IF signée en 2019 et qui est en cours de renouvellement. Elle confie le soutien au FLE, la diffusion culturelle, la professionnalisation des agents du réseau des Alliances françaises et la mise en œuvre de la démarche qualité à l’IF. En 2021, des échanges en format tripartite se sont tenus dans un climat constructif, notamment concernant l’articulation des outils numériques, développés par la FAF (IntrAlliances) et l’IF (Whaller). Le rapprochement immobilier est en cours : conformément aux recommandations de la Direction de l’immobilier de l’État, l’IF a identifié de nouveaux locaux pour un déménagement début 2023 et qui doit permettre d’y accueillir des personnels de la FAF.
 
@@ -3585,7 +3490,6 @@ Enfin, l’ensemble des services mobilisés ont poursuivi en 2021 leurs efforts 
 La stratégie adoptée en 2018 pour renforcer l’attractivité économique de la France a témoigné de sa pertinence, malgré la crise : depuis 2019, la France est le 1er pays européen pour l’accueil des projets d’investissements internationaux, devant le Royaume-Uni et l’Allemagne, selon le baromètre EY.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 Bilan stratégique PLR 2021 -->
 
 Cette dynamique a été portée par les pouvoirs publics selon deux axes : améliorer la compétitivité de l’économie française, et par extension des entreprises, par des réformes ambitieuses (lancement des plans France Relance et France 2030, baisses de la fiscalité, dont l’impôt sur les sociétés et les impôts de production, mise en œuvre de la loi n° 2020-1525 du 7 décembre 2020 d'accélération et de simplification de l'action publique , identification de 49 nouveaux sites « clés en main », etc.) ; et renforcer la prospection des projets et la promotion de l’image économique de la France à l’étranger selon quatre axes : i) poursuivre la priorisation géographique notre action autour de 40 pays prioritaires ; ii) organiser des actions et évènements d’influence auprès des investisseurs étrangers, notamment avec le sommet Choose France et la programmation des événements « Investor’s day » ; iii) poursuivre les actions de communication sur l’image économique de la France, par le biais d’argumentaires sur l’attractivité et les réformes, de la préparation du lancement d’une campagne internationale de la Marque France (France TM), ou encore du travail interministériel pour améliorer la position de la France dans les classements internationaux ; et iv) capitaliser sur le travail collectif entre les acteurs de l’attractivité au niveau national, régional et local, avec la montée en puissance de la Team France Invest (TFI).
 
@@ -3624,7 +3528,6 @@ Notre action s’est également traduite par un soutien aux entreprises confront
 ##### INDICATEUR 4.1 : Autofinancement et partenariats
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 105 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3671,7 +3574,6 @@ Le sous-indicateur fait référence à l'évolution d'une année sur l'autre du 
 Périmètre  : SCAC de l'ambassade, établissements à autonomie financière pluridisciplinaires (EAF) et alliances françaises conventionnées (AF) dans le pays disposant d'un service de coopération et d'action culturelle (hors poste de présence diplomatique).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -3714,7 +3616,6 @@ Le sous-indicateur fait référence au nombre d'inscrits aux certifications de l
 Périmètre  : diplôme initial de langue française (DILF ), diplôme d’études en langue française (DELF), le diplôme approfondi de langue française (DALF) et le test de connaissance du français (TCF).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 107 -->
 
 #### INDICATEUR
 
@@ -3771,7 +3672,6 @@ Le sous-indicateur fait référence aux enseignants des systèmes éducatifs loc
 Périmètre : Établissements d'enseignement locaux en lien avec les SCAC de l'ambassade dans le pays disposant d'un service de coopération et d'action culturelle.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3794,7 +3694,6 @@ En 2020, la part du volume des crédits consacrés aux projets culturels incluan
 Le volume de 38 % en 2021 montre d’une part qu’opérant dans un contexte de crise sanitaire depuis 18 mois, les postes ont su s’adapter et proposer des actions, répondant aux objectifs de mise en réseau, de professionnalisation, de promotion des ICC françaises, d’acculturation ou d’accès aux marchés internationaux. Il montre d’autre part l’utilité de l’appui particulier apporté par le Département pour la mise en œuvre de projets en 2021 (appel à projets de 530 000 €). On peut citer l’exemple du Canada (Plateforme Calgary) et la mise en place de bourses Enterprising Culture pour l'accueil de 9 start-up françaises de la musique dans l'incubateur canadien Platform Calgary dans le but de favoriser l’insertion d’entreprises françaises au Canada. Ce programme d’immersion a permis aux entreprises françaises de développer leurs compétences et leurs contacts professionnels au Canada, et a été source de collaborations structurantes et fructueuses (ex : rencontres numériques de professionnels du livre en Espagne, rencontre de professionnels de la vidéo à HongKong).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
 ##### Sous-indicateur 3 : « Taux de croissance du nombre d’abonnés aux réseaux sociaux gérés par le réseau culturel et de coopération »
 
@@ -3819,7 +3718,6 @@ Les chiffres pour le DELF-DALF en ce qui concerne l’année 2021 (369 087 cand
 S’agissant du DELF-DALF, après une perte de la moitié des candidats enregistrée en 2020 par rapport à 2019, l’année 2021 marque une relance des sessions dans une large majorité des pays du dispositif DELF-DALF. En 2021, l’augmentation est de 43 % par rapport à l’année 2020. L’activité reste encore en deçà de celle de l’année 2019, avant la pandémie (-29 % de candidats entre 2019 et 2021). Toutes les déclinaisons du DELF-DALF (tout public, junior, scolaire, Prim, Pro) voient leur nombre de candidats augmenter en 2021 par rapport à 2020. En 2021, les services de France Éducation international ont accompagné individuellement de nombreux postes diplomatiques (plus de 120) pour que les organismes de gestion centrales soient en capacité de proposer rapidement des sessions d’examen malgré un contexte sanitaire instable. Un protocole sanitaire, mis à jour régulièrement, a ainsi été élaboré par France Éducation international et envoyé aux centres avec de nombreuses recommandations. Les services de France Éducation international ont par ailleurs poursuivi en 2021 les mesures exceptionnelles accordées en 2020 : report de la date de fin des habilitations des examinateurs-correcteurs, possibilité de reporter les sessions, etc.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le TCF a quant à lui dépassé le précédent record enregistré en 2018 : 219 375 candidats inscrits en 2021, dépassant ainsi les objectifs fixés par France Éducation international de +10 %. Par rapport à 2020, l’augmentation est de 62 % et par rapport à 2019, année précédant la pandémie, l’augmentation est de 28 %. La version « tout public », utilisée pour l’accès à l’université, reste celle à laquelle s’inscrit le plus grand nombre de candidats au TCF. L’évolution la plus forte enregistrée est celle du TCF Canada dont le nombre de candidats a doublé en un an. Les centres agréés par France Éducation international sont à chaque fois plus nombreux à offrir cette version du TCF. Les services de France Éducation international ont notamment accompagné les principaux pays du dispositif TCF, comme l’Algérie, le Maroc, la Tunisie ou le Liban, afin de faciliter l’organisation d’un nombre important de sessions répondant aux candidats restés dans l’attente à la suite des annulations de 2020. L’option sur ordinateur pour le TCF a permis aux centres de fluidifier l’organisation des sessions et d’augmenter le nombre d’inscriptions.
 
@@ -3844,7 +3742,6 @@ En premier lieu, un phénomène de lassitude des personnels devant les modalité
 Le second phénomène réside dans la difficile alternance entre enseignement présentiel et enseignement distanciel, décidée par les autorités locales : ces changements fréquents, qui ont rythmé l’année 2021, ont contraint les personnels à surinvestir les temps d’enseignement au détriment des moments de formation.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 111 -->
 
 Au total, on note que 5 617 personnels enseignants (sur un total de 34 256) ont suivi au moins une formation en 2021, contre 6 731 en 2020. Dans le détail, l’évolution est plus nuancée, puisque les personnels de droit local, à destination desquels l’Agence a engagé en 2021 un effort particulier de formation (Parcours « Professeurs à professionnaliser ») se sont davantage investis dans des actions de formation (+25,3 % dans le 1er degré, +9,6 % dans le 2nd degré). La baisse de participation est surtout le fait des personnels détachés ou expatriés.
 
@@ -3869,7 +3766,6 @@ Les postes se sont également adaptés aux nouvelles demandes exprimées par les
 Ces partenariats ont pu être instaurés grâce à la crédibilité de l’expertise française en éducation et à la solidité des relations bilatérales dans le domaine de l’éducation. Un dialogue soutenu avec les autorités locales a été maintenu par les postes afin de pouvoir répondre aux demandes d’accompagnement exprimées.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Développer l'attractivité de la France
 
@@ -3924,7 +3820,6 @@ Sources des données : Suivi pédagogique individualisé assuré par l'opérateu
 Périmètre : Cet indicateur mis en place en 2021 précise le taux de réussite des boursiers pour lesquels l'information est disponible. Il est exprimé en pourcentage de réussite.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 113 -->
 
 Sous-indicateur 5 : « Nombre de projets de recherche mis en œuvre dans le réseau culturel et de coopération dans le cadre d'un partenariat Hubert Curien »
 
@@ -3976,7 +3871,6 @@ Sources des données : enquête annuelle auprès des ambassades
 Périmètre : ensemble des ambassades et Business France
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4015,7 +3909,6 @@ En réponse à la crise sanitaire, cette stratégie a été poursuivie et adapt�
 - la prolongation exceptionnelle des bourses du gouvernement français pour les étudiants bloqués en France et l'autorisation exceptionnelle à la rentrée 2020 de verser la bourse avant l'arrivée de l'étudiant sur le territoire ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
 - la prolongation des titres de séjour pour études, le traitement prioritaire des visas pour études par les consulats et le classement des étudiants dans les catégories de voyageurs admis sur le territoire même s'ils viennent de pays classés en rouge ;
 
@@ -4038,7 +3931,6 @@ Créé en 2021 cet indicateur repose sur un travail d’amélioration du suivi d
 Les prévisions pour 2021 intégraient un potentiel recul du taux de réussite en conséquence d’une refonte de la méthode de collecte de ces données par l’opérateur qui aura pour conséquence d’augmenter le taux de retour, qui a vocation à s’approcher des 100 %. En l’absence de cette évolution, les résultats pour 2021 sont établis sur la base des données recensées par l'opérateur Campus France pour la période 2020/2021 à partir de la réponse de 2 321 boursiers (hors programmes Excellence Eiffel et Excellence Major), sur un total de 6 506 boursiers d’études en 2021 – soit un taux de retour de 35 %.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLR 2021 -->
 
 Dans ce cadre, à relativiser en raison du taux de retour incomplet, le taux de réussite des boursiers est stable (96  %). Pour rappel et à titre de comparaison, les chiffres disponibles sur la réussite des étudiants étrangers en France font valoir un taux de réussite de 45 % en licence (contre 40 % pour les ressortissants français) et de 56 % en master (contre 67 % pour les ressortissants français).
 
@@ -4063,7 +3955,6 @@ Les actions de promotion de la Destination France se sont par conséquent canton
 Dans le cadre de la nouvelle stratégie touristique portée par le Plan destination France, annoncé par le Premier ministre le 20 novembre 2021, l’opérateur Atout France a été missionné pour la conception et le pilotage d’un vaste plan de promotion de la destination France jusqu’en 2024. Le ministère de l’Europe et des affaires étrangères et le réseau diplomatique français participeront également à la promotion internationale et au renforcement de l’attractivité touristique de la France.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 117 -->
 
 Il est à noter qu'Atout France travaille par ailleurs à la consolidation des données communiquées par les différents acteurs du tourisme au sein d’un observatoire destiné à permettre une meilleure analyse du secteur et de l’activité touristique en France. Le développement de cette plateforme, qui permettra de remédier aux difficultés de récolte de statistiques relatives à l’activité et à la performance du secteur touristique, est retenu comme l'une des priorités du Plan Destination France, et inscrit à ce titre dans les objectifs fixés au sein du contrat d’objectifs et de performance de l’opérateur. Cette plate forme sera opérationnelle en 2022.
 
@@ -4086,7 +3977,6 @@ Les résultats pour l’année 2021 portent sur un échantillon de pays représe
 Le ratio atteint en 2021 est de 27,9 %, en hausse par rapport à 2020 (20,5 %) du fait de la progression du nombre de visites en France et de la stabilité du nombre de rencontres d’investisseurs. Il ne faudrait toutefois pas interpréter ce ratio comme un taux de transformation en projet d’investissement. En effet, de nombreux projets sont réalisés en France sans qu’une visite ne soit nécessaire, ce qui est notamment le cas pour les projets d’extensions de sites existants (41 % des projets recensés) où les équipes dirigeantes de l’investisseur sont déjà présentes en France. De plus, de nombreuses rencontres d’investisseurs, entre autres dans le cadre des « Investor’s Days », sont à but de sensibilisation aux atouts de l’économie française, sans que la concrétisation d’un projet à court terme ne soit réaliste.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLR 2021 -->
 
 Ainsi, l’analyse séparée d’une part de l’évolution du nombre de visites et d’autre part du nombre de rencontres d’investisseurs serait plus éclairante quant à l’atteinte de nos objectifs.
 
@@ -4134,7 +4024,6 @@ En 2021, 231 contrats signés ont procédé d’une implication significative de
 Le nombre d’entreprises reçues par les postes en 2021 s’élève à 7 368, en augmentation de 11 % par rapport à 2020 en raison du rebond économique mondial en 2021. Il ne comprend pas les visites d’entreprises reçues uniquement par Business France et comptabilise à une seule reprise les rencontres multiples d’une entreprise avec les postes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 119 -->
 
 Le ratio de ce sous-indicateur atteint 16,5 % en 2021, dépassant la prévision initiale (15 %), et en recul par rapport à 2020 (21,5 %). Cette évolution s’explique par la forte hausse du nombre d’entreprises reçues (+11 %) et le recul des changements obtenus (-12,9 %) et contrats signés (-10,5 %). Dans un contexte épidémique prolongé, l’activité concrète des entreprises a pu ralentir (baisse des contrats et différends à régler), avec toutefois une reprise significative de la prospection et des salons professionnels (entreprises reçues).
 
@@ -4186,7 +4075,6 @@ Numérateur : total des produits (classe 7 du compte de résultat consolidé) h
 Dénominateur : total des charges (classe 6 du compte de résultat consolidé).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLR 2021 -->
 
 Périmètre : suite à la fusion SCAC-EAF, les établissements culturels sont désormais des établissements à autonomie financière pluridisciplinaires (EAF). La liste de l’arrêté de 1999 est mise à jour chaque année. Les IFRE (Instituts français de recherche à l’étranger) et les alliances françaises ne sont pas dans le périmètre de cet indicateur.
 
@@ -4233,7 +4121,6 @@ Le résultat triennal sur les années de 2019 à 2021 est de 73 %, soit 4 point
 Cette hausse s’inscrit dans le contexte d’une maîtrise renforcée des dépenses tout en traduisant les efforts des instituts français pour développer une offre de services (cours, activités culturelles) en présentiel et distanciel, en lien avec la transformation numérique du réseau. Les différences entre les taux selon les zones géographiques reflètent la gravité de l’épidémie en fonction des situations locales mais aussi l’adaptation des instituts français à ces contextes. Sur le continent américain et en Asie, par exemple, où les établissements ont dû fermer parfois assez tôt au public dès le début de l’épidémie (Asie orientale) et se redéployer sur des activités en ligne, le taux moyen est particulièrement bas (moins de 50 % en Argentine, au Laos et au Vietnam). Nos instituts en Afrique, continent relativement épargné par la pandémie, ont majoritairement conservé un taux d’autofinancement supérieur à 80 %.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Diplomatie culturelle et d'influence Programme n° 185 121 -->
 
 <!-- tableau id=p121-t146 pages=121 -->
 - **Titre** : La répartition par zone est la suivante :
@@ -4264,7 +4151,6 @@ En 2021, les montants les plus importants de participations externes ont été l
 A l’inverse, les effets négatifs de l’épidémie semblent se poursuivre dans certains pays dans lesquels, malgré une certaine reprise des participations externes entre 2020 et 2021, les niveaux de 2019 n’ont pas été retrouvés. C’est notamment le cas dans la zone Amériques (-34 % par rapport à 2019) qui a été très touchée par la diminution des participations externes en 2020. Au Brésil, la crise économique et la pandémie ayant entraîné le désistement de certains partenaires historiques, le montant mobilisé en 2021 (13 M€), même important, reste encore en deçà du montant levé dans le pays en 2019 (23,5 M€). Dans une autre mesure, au Japon, l'année 2021 a vu se prolonger les restrictions d'accès au territoire japonais à cause de la pandémie, limitant le nombre de projets mais aussi la mobilisation de partenaires. De fait, alors qu’un total de 16,2 M€ avait pu être levé en 2019, les participations externes baissent pour la deuxième année consécutive pour atteindre 1 M€ en 2021. Malgré une reprise globale des participations externes en 2021, le bilan reste hétérogène selon les pays et la capacité du réseau à mobiliser des ressources extérieures demeure encore dépendante des contraintes liées à l’épidémie.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Sous-indicateur 4 : « Part des cofinancements d'Atout France »
 
@@ -4273,7 +4159,6 @@ L’année 2021 a continué à être marquée par la crise sanitaire due au Covi
 Atout France a su faire preuve de résilience malgré ces difficultés et la part des cofinancements (recettes de partenariats) représentent, fin 2021, 45 % de la totalité des financements mobilisés par l‘opérateur, conformément à la prévision initiale. En 2022, Atout France sera un acteur central du « Plan Destination France 2030 » annoncé par le Premier ministre le 20 novembre 2021, il sera donc bénéficiaire de nombreux financements publics visant à soutenir la mise en œuvre de neuf mesures, qui lui permettront de faire jouer à plein l’effet de levier sur la mobilisation de financements complémentaires auprès de ses partenaires .
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Diplomatie culturelle et d'influence Programme n° 185 123 -->
 
 ## Présentation des crédits
 
@@ -4332,7 +4217,6 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4383,7 +4267,6 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Diplomatie culturelle et d'influence Programme n° 185 125 -->
 
 <!-- tableau id=p125-t384 pages=125 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4413,7 +4296,6 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d'influence Programme n° 185 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p126-t152 pages=126 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4467,7 +4349,6 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Diplomatie culturelle et d'influence Programme n° 185 127 -->
 
 <!-- tableau id=p127-t296 pages=127 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -4507,7 +4388,6 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d'influence Programme n° 185 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4518,7 +4398,6 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 129 -->
 
 ## Justification au premier euro
 
@@ -4561,7 +4440,6 @@ Elles permettent à la France d’attirer les futures élites mondiales et les m
 En 2021, la reprise des mobilités internationales, fortement impactées en 2020 par la pandémie, a permis une augmentation de 11 % du nombre de boursiers en gestion (9 862) par rapport à 2020 (8 866 hors programme Maakum1), sans revenir toutefois au niveau d’avant crise (10 854 en 2019, soit +9  % de plus qu’en 2021). La proportion des BGF de la zone Asie-Océanie continue à diminuer (16 % des BGF en 2021 contre 19 % en 2020 et 2019 quand ils étaient 21 % en 2018) au profit de l’Afrique du Nord / Moyen Orient (32 % en 2021 contre 27 % en 2020).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 Fortement impactées par les restrictions d’accès au territoire, contrairement aux mobilités pour études qui ont bénéficié d’une dérogation tout au long de la crise, les bourses de mobilités de courtes durées (notamment les stages dans des centres de FLE pour apprendre le français en France) reprennent (+20 % par rapport à 2020) mais restent très en deçà de leur niveau d’avant-crise (-46 % par rapport à 2019).
 
@@ -4602,7 +4480,6 @@ Enfin, 2,5 M€ de bourses spécifiques initiées à partir de nos ambassades �
 - les programmes FITEC mis en œuvre avec le Brésil, le Mexique et l’Argentine (237 K€) qui soutiennent le développement d’un réseau d’établissements via des projets de coopération entre les établissements d’enseignement supérieur français et brésilien, argentin ou mexicain, dans le domaine de la formation des ingénieurs, à travers notamment des programmes d’échanges d’étudiants et d’enseignants ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 131 -->
 
 - le programme de bourses franco-algérien PROFAS B+(198 K€, dont 300 doctorants soutenus depuis 2014). Le programme cofinancé a été suspendu en 2021 et les crédits redirigés vers le financement de bourses uniquement financées par la France dans l’attente d’une décision sur la poursuite ou non du programme.
 
@@ -4627,7 +4504,6 @@ Ainsi, 1,78 M€ ont été consacrés à ce programme en 2021 par le ministère
 Ces bourses permettent aux meilleurs bacheliers étrangers des lycées français à l’étranger, souvent tentés par les établissements anglo-saxons, de poursuivre leurs études supérieures en France, jusqu’à l’obtention d’un diplôme de niveau master, avec un très fort taux de sélectivité. En 2021, 200 nouveaux lauréats ont été sélectionnés (soit 13 de plus qu’en 2020) parmi 755 candidats (soit 180 de plus que l’an dernier) originaires de 90 pays (soit 16 de plus que l’an dernier). En 2021, le programme a ainsi porté un total de 1 049 boursiers, nombre stable par rapport aux dernières années, pour un montant global de 7,8 M€ par an, dont 4 M€ versés par le MEAE à l'AEFE sous forme de subvention.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 ##### Effet de levier et logique de coopération
 
@@ -4658,7 +4534,6 @@ Plus de 22 000 lauréats américains et français ont bénéficié du programme 
 La politique d’attractivité étudiante est concentrée sur les grands pays émergents et les grands pays partenaires. Les impacts de la crise sanitaire ont toutefois conduit à revoir les objectifs initiaux à la baisse dans certaines zones, notamment en Asie.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 133 -->
 
 En 2021, les boursiers originaires d’Afrique du Nord et du Moyen-Orient (ANMO) représentaient 32 % du total des boursiers en gestion sur l'année (contre 26 % l’an dernier), suivi de ceux d’Afrique subsaharienne (21 %, contre 25 % l’an dernier), d’Asie et Océanie (16 %, contre 20 %), d’Europe (20 %) et des Amériques (11 %).
 
@@ -4705,7 +4580,6 @@ En 2021, les bourses d’études étaient à 73 % pour des niveaux master, à 1
 [^1]: 1 Le programme MAAKUM consistait en une aide d’urgence ponctuelle (versement d’une allocation de rentrée unique) à des étudiants libanais déjà inscrits en France et n’est pas comparable aux BGF habituellement mises en place à des fins d’attractivité universitaire. Ainsi en 2020, parmi les 11 417 boursiers financés, 2 551 étaient des lauréats de ce programme. La crise des mobilités avait donc alors un impact de -1 988 boursiers et non -563 comme initialement analysé.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p134-t136 pages=134 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -4746,7 +4620,6 @@ Au 31 décembre 2021, le programme 185 a consommé 97,78 % des crédits disponi
 - la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 a eu pour conséquence une annulation de crédits de 6 579 104 € ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 135 -->
 
 - la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 a eu pour conséquence une annulation de crédits de 5 000 000 € ;
 
@@ -4788,7 +4661,6 @@ Crédits hors titre 2 :
 La réserve de précaution du programme, initialement de 12 808 988 €, avait été diminuée en cour d’année d’abord à hauteur de 6 579 104 € (LFR n° 2021-953 du 19 juillet 2021), puis en fin de gestion de 5 000 000 € (LFR n° 2021-1549 du 1er décembre 2021). Le solde de réserve restante (1 229 884 €) a été dégelé pour venir en aide au réseau de l’enseignement français à l’étranger via l’AEFE.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4833,7 +4705,6 @@ La consommation du programme 185 s’établit au total à 747 ETPT pour une dota
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 137 -->
 
 REMARQUES SUR LES CRÉDITS DE PERSONNEL DES QUATRE PROGRAMMES DU MINISTÈRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
@@ -4871,7 +4742,6 @@ Il en ressort les éléments suivants :
 Les résultats présentés ci-dessus constituent le solde des mesures prises à l’étranger : le MEAE mène une gestion dynamique de son réseau afin de préserver son adaptation aux enjeux auxquels la diplomatie française est confrontée, dans le domaine politique, comme dans le domaine consulaire, celui de la sécurité, de la coopération militaire et de la coopération et l’action culturelle.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 ##### CONSOMMATION DES ETP PAR CORPS :
 
@@ -4919,7 +4789,6 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 À titre indicatif, sur le périmètre ministériel, la consommation de la catégorie G3 s’est élevée à 1 776 ETPT à l'étranger et à 762 ETPT en administration centrale.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4966,7 +4835,6 @@ La catégorie 23 «Prestations sociales et allocations diverses» intègre, entr
 Le montant du versement de l'ARE s'est élevé en 2021 à 3 655 344 € pour l'ensemble des programmes du MEAE et cette allocation a été versée mensuellement à 219 allocataires tous programmes confondus.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p140-t149 pages=140 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5014,7 +4882,6 @@ Le GVT positif (ou effet de carrière) du programme 185 est évalué à 0,56 M�
 Enfin, la ligne «Autres» de la rubrique «Autres variations des dépenses de personnel» intègre principalement les autres composantes soclées de la dépense et notamment, le gain au change des rémunérations des personnels expatriés et agents de droit local découlant de l'appréciation de l'euro.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 141 -->
 
 <!-- tableau id=p141-t136 pages=141 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5052,7 +4919,6 @@ S'agissant des coûts moyens entrants des ADL, ils sont désormais inférieurs a
 L'enveloppe consacrée aux mesures catégorielles a été consommée à hauteur de 0,1 M€ sur le programme 185. La répartition de l’enveloppe a évolué par rapport aux prévisions initiales. Les enveloppes de revalorisation de la rémunération des ADL, de revalorisation des agents contractuels et CDI et de révision du complément indemnitaire annuel (CIA) des titulaires ont été modulées pour disposer des moyens nécessaires à la révision des barèmes IFSE (indemnité de fonctions, de sujétions et d’expertise) pour les corps ayant adhéré au régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) en 2016. Cinq ans après le lancement du dispositif, il était en effet nécessaire de procéder à des ajustements des barèmes de la principale prime du RIFSEEP. Par ailleurs, la réforme des taux de rémunération des astreintes et des interventions, annoncée en prévision initiale, prendra finalement effet à partir de 2022.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p142-t164 pages=142 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5086,7 +4952,6 @@ L'enveloppe consacrée aux mesures catégorielles a été consommée à hauteur 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 143 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2021 s’établissent à 330 106 €, dont 203 641 € de restes et charges à payer :
 
@@ -5099,7 +4964,6 @@ Le montant total des charges à payer est de 196 441 €. Il correspond princip
 Hors charges à payer, le montant total des restes à payer s’élève à 7 200 € (CP uniquement) et correspond à la deuxième tranche de la subvention « Spring Legal ».
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -5154,7 +5018,6 @@ Après retraitement des erreurs d’imputation entre titres et activités, la co
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 145 -->
 
 Cette rubrique regroupe les dépenses de fonctionnement de l’administration centrale (communication, évaluation, information – par exemple la dématérialisation de la gestion comptable des EAF, frais de justice, frais de missions et représentations) – les frais de tournée des services de coopération et d’action culturelle (SCAC) étant pris en charge sur le programme 105 depuis le transfert en base inscrit en loi de finance initiale pour 2019.
 
@@ -5191,7 +5054,6 @@ Les crédits relatifs à l’appui logistique concernent les dépenses liées à
 La consommation des crédits correspond aux crédits votés en LFI .
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -5244,7 +5106,6 @@ Les dépenses imputées par erreur sur cette catégorie (395,2 K€) concernent 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 147 -->
 
 Les priorités accordées à la langue française telles que définies par le Président de la République en 2018 sont restées d’actualité en 2021. Leur mise en œuvre par le réseau de coopération et d’action culturelle s’est poursuivie et a été marquée, comme en 2020, par une nécessaire adaptation des actions aux évolutions des contextes sanitaires liés à la pandémie.
 
@@ -5265,7 +5126,6 @@ Le renforcement des usages numériques est resté une priorité au service de la
 - en septembre 2021, le programme d’accélération a été lancé au Liban, afin d’accompagner les startups libanaises du numérique éducatif (une préfiguration du programme s’est également mise en place au Portugal).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 Dans le domaine de l’action culturelle et des activités culturelles internationales, le soutien à la mobilité artistique et l’organisation d’évènements culturels d’ampleur ont été en 2021 un des moyens privilégiés de diffusion du modèle français.
 
@@ -5295,7 +5155,6 @@ DÉPENSES DE FONCTIONNEMENT
 La consommation des crédits de subvention pour charges de service public est conforme à la LFI, après déduction de la réserve de précaution (cf. partie OPÉRATEURS).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 149 -->
 
 ##### Dépenses de fonctionnement autres que celles de personnel
 
@@ -5346,7 +5205,6 @@ De même que les bourses, ces crédits ont principalement été versés à Campu
 2 283 € (en AE=CP) ont été imputés par erreur en compte 61. Ils ont été réimputés en compte 64.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 ##### Transferts aux entreprises
 
@@ -5386,7 +5244,6 @@ En matière de coopération et de diffusion culturelle, les EAF ont contribué e
 - la création d’un partenariat entre l’Institut français aux Emirats Arabes Unis et la Cité du Design Saint-Etienne pour engager des coopérations avec les acteurs du design aux Emirats Arabes Unis (exposition dans le cadre de la Dubaï Design Week, mise en place la visite d’une délégation de Saint-Etienne en novembre pour rencontrer les acteurs locaux de la filière) ;
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 151 -->
 
 - la mise en place d’un partenariat entre l’Institut français du Chili et le célèbre festival Santiago a Mil qui a ainsi permis d’inscrire la Nuit des Idées dans le paysage culturel chilien, à un moment où s’écrivait une page décisive de l’histoire du Chili (rédaction de la nouvelle Constitution chilienne) ;
 
@@ -5427,7 +5284,6 @@ Par ailleurs, la coordination locale du réseau des alliances françaises est as
 Le réseau des alliances françaises est aujourd’hui le premier réseau culturel international au monde. En 2021, il comptait 832 implantations sur les cinq continents et dans 128 pays. Près de 440 alliances françaises locales bénéficient d’un soutien en moyens financiers ou humains du ministère de l'Europe et des affaires étrangères.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 En sus de la subvention à la Fondation des alliances françaises et des crédits alloués à la coordination et à l’appui aux alliances françaises au niveau régional (cf. supra), le montant des subventions versées aux alliances locales pour les soutenir dans leurs missions (cours de français, activités et échanges culturels) s’est élevé en 2021 à 7,5  M€. En 2021, un soutien d’environ 1,6 M€ a été apporté par redéploiement de crédits au réseau des alliances françaises fragilisées par le prolongement de la crise sanitaire, ce qui explique la surconsommation.
 
@@ -5475,7 +5331,6 @@ Dans le domaine du français, la mise en œuvre des mesures du plan pour la lang
 - l’octroi par le MEAE d’une subvention de 140 000 € à la Fédération internationale des professeurs de français (FIPF) pour des actions visant à valoriser et à accompagner le métier de professeur de français. Cette subvention a en premier lieu soutenu la tenue du XVème Congrès mondial de la FIPF, qui a réuni 1 400 congressistes autour de 350 interventions. La subvention du MEAE a également permis à la FIPF de soutenir des actions de formation à destination de cadres associatifs au Mali, au Canada, en Belgique) ou de jeunes enseignants avec un déploiement progressif de dispositifs de tutorat en Roumanie, au Bénin, en Tunisie et en Suède. Enfin, la subvention a contribué à l’organisation de la troisième édition de la Journée internationale des professeurs de français (JIPF), événement emblématique, institué par le Président de la République dans le plan pour la langue française et le plurilinguisme. En partenariat avec le réseau de coopération et d’action culturelle, l’Organisation internationale de la Francophonie (OIF) et les opérateurs de la Francophonie, en premier lieu l’Agence Universitaire de la Francophonie (AUF), à travers leurs programmes sont mobilisés pour mettre en œuvre les priorités du plan. Ces programmes ou dispositifs ont pour objectif d’améliorer la qualité des apprentissages en renforçant les compétences pédagogiques et didactiques des enseignants.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 153 -->
 
 - le développement de la plateforme France Education (FRED) qui a été traduite en mandarin en février 2021 et lancé en Chine. On comptabilise 12 204 visites en 2021. La Chine est le 2 e pays en termes de nombre de visites et le chinois arrive en 4e position dans le classement des langues du navigateur utilisées. Globalement, on constate une diversité géographique globale et équilibrée.
 
@@ -5500,7 +5355,6 @@ Afin de soutenir la stratégie gouvernementale en faveur des industries culturel
 - notre poste au Nigéria crée et diffuse des modules de formation aux métiers du cinéma et de l’audiovisuel en partenariat avec la start-up française LAFAAAC (L’Académie franco-anglophone des arts audiovisuels et du cinéma). Ce projet répond à un objectif de structuration des écosystèmes ICC au Nigéria et de professionnalisation des acteurs de la filière ;
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 - notre poste au Canada met en place des bourses Enterprising Culture pour l'accueil de 9 start-up françaises de la musique dans l'incubateur canadien Platform Calgary, dans le but de favoriser l’insertion d’entreprises françaises au Canada. Ce programme d’immersion a permis aux entreprises françaises de développer leurs compétences et leurs contacts professionnels au Canada ;
 
@@ -5545,7 +5399,6 @@ Ces projets, dans des secteurs très différents (audiovisuel, cinéma, jeux-vid
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 155 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -5594,7 +5447,6 @@ La consommation, inférieure à la cible, est en grande partie liée aux mesures
 1 116 € (en AE=CP) ont été imputés par erreur en compte 62. Ils ont été réimputés en compte 64.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 ##### Transfert aux autres collectivités
 
@@ -5643,7 +5495,6 @@ Les dotations pour opérations aux EAF en matière d’ODD s’élèvent à 116 
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 157 -->
 
 <!-- tableau id=p157-t152 pages=157 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5685,7 +5536,6 @@ Concernant la modernisation des procédures :
 - la plateforme France Alumni a gagné près de 3 000 inscrits en 2021, passant à 343 000 membres, dans 128 pays (contre 124 l’année dernière, suite à la création des sites Qatar, Royaume-Uni, Suisse et Caraïbes Orientale). Le réseau est également très actif sur les réseaux sociaux.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 b/ Développer de nouvelles formes de coopération dans une optique d’influence
 
@@ -5708,7 +5558,6 @@ c/ Le climat et l’environnement entrent pleinement dans le cadre de la diploma
 Concernant le volet développement durable de notre diplomatie scientifique, les actions marquantes sont (i) la poursuite de la mise en œuvre de campagnes océanographiques, malgré la baisse du nombre de demandes en 2021, (ii) la révision de la gouvernance de l’Institut polaire Emile Victor, (iii) le travail sur la rédaction du nouveau contrat d’objectifs de l’IRD qui intégrera fortement la notion de « science de la durabilité ». Les laboratoires de recherche français ont pleinement participé aux grands événements multilatéraux sur ce sujet. Enfin, le programme MOPGA (Make our planet great again) pour des jeunes chercheurs de haut niveau se pérennise, malgré la crise sanitaire, à travers le financement de 40 lauréats pour l’appel « Une seule santé », dont la moitié en provenance du continent africain.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 159 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -5759,7 +5608,6 @@ Ces dotations de fonctionnement ont été versées pour un montant total de 4,5�
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 Le montant de la subvention pour charges de service public versée à l’opérateur est conforme à la LFI après déduction de la réserve de précaution (cf. partie OPERATEURS).
 
@@ -5802,7 +5650,6 @@ Cf. partie « GRANDS PROJETS TRANSVERSAUX »
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 161 -->
 
 Ces crédits comprennent les crédits versés à Campus France au titre de la mise en œuvre des échanges d’expertise et des programmes scientifiques programmés par les SCAC ou par l’administration centrale. Les crédits dédiés aux échanges d'expertises financent la prise en charge de déplacements d’experts et de personnalités. Les bénéficiaires participent à des instances d’échanges tels que des congrès, des conférences et des ateliers.
 
@@ -5833,7 +5680,6 @@ Autre illustration : le CEFIPRA, qui est un organisme de droit indien, créé en
 - 741 660 € (AE=CP) d’autres crédits d’intervention ont bien été imputés sur le compte 61, mais il s’agissait de bourses.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 ##### Transferts aux entreprises
 
@@ -5873,7 +5719,6 @@ Nos EAF ont aussi mené des actions en lien avec les thématiques de l’enseign
 - notre IF en République Tchèque a contribué à l’organisation des 30 ans du CEFRES et notamment à la tenue d’un séminaire de haut niveau sur les libertés académique, ouvert par le secrétaire d’état chargé des affaires européennes.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 163 -->
 
 <!-- tableau id=p163-t146 pages=163 -->
 - **Titre** : Autres crédits d’intervention des directions et des postes
@@ -5913,7 +5758,6 @@ Dans le domaine spécifique des sciences humaines et sociales (SHS), le Départe
 - de 60 000 € au fonctionnement de l’École biblique et archéologique française de Jérusalem (EBAFJ). Plus ancienne institution française vouée aux recherches dans les domaines de l’archéologie, de l’histoire et de l’ethnologie dans la région, elle a été à l’origine d’importantes fouilles et de restaurations de sites, notamment en Jordanie. Dotée d’une bibliothèque et d’une photothèque de grande renommée, elle accueille régulièrement des chercheurs de toutes origines et dispense, en français, des enseignements spécialisés (archéologie antique, histoire des religions, anthropologie). Notre coopération en archéologie dans cette zone se trouve renforcée du fait des liens créés entre l’EBAFJ et l’antenne de l’IFPO à Jérusalem, ces deux établissements menant des programmes de recherche et de formation archéologiques dans la région. Le Département lui a par ailleurs accordé en 2021 une dotation supplémentaire de 40 000 € afin de soutenir les activités d’archéologie.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 - de 25 000 € à la Fondation Maison des sciences de l’Homme (FMSH). Cette subvention s’inscrit dans le partenariat noué entre le ministère de l’Europe et des affaires étrangères et la FMSH en 2013 afin de soutenir le réseau des UMIFRE. Cette subvention sert à financer des actions de communication (notamment à travers la publication du Cahier des UMIFRE) et son programme de mobilité entrante et sortante à destination des post-doctorants, le programme Atlas.
 
@@ -5947,7 +5791,6 @@ Les programmes spécifiques de bourses (le programme MOPGA à hauteur de 1,78 M
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 165 -->
 
 <!-- tableau id=p165-t146 pages=165 -->
 - **Titre** : Le montant corrigé des erreurs d’imputation de l’action 5 s’établit comme suit :
@@ -5998,7 +5841,6 @@ DÉPENSES D’INTERVENTION
 - 25 600 € (en AE=CP) imputés par erreur en « dotations en capital AEFE » ont été réimputés en « dotations pour opérations aux EAF » de l’action 2 (compte 64).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p166-t161 pages=166 -->
 - **Titre** : ACTION 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence"
@@ -6040,7 +5882,6 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 167 -->
 
 <!-- tableau id=p167-t152 pages=167 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6092,7 +5933,6 @@ Le détail concernant la réalisation de l’activité de l’opérateur se trou
 312 389 € (en AE=CP) d’autres crédits d’intervention et 2 312 € (en AE=CP) de crédits d’animation du réseau ont été imputés par erreur en titre 3 (compte budgétaire 31), et ont été réimputés en compte budgétaire 64 de l’action 7.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -6147,7 +5987,6 @@ La consommation corrigée de ces crédits, à hauteur d’environ 7 M€ en AE 
 - de l’organisation, en partenariat avec Atout France, de la première édition du Sommet Destination France, à hauteur de 126 155 € (AE) et 126 051 € (CP). Ce sommet a pour but la valorisation touristique de la France auprès des entreprises leader du secteur, des opérateurs de voyage et prescripteurs - priorité du Plan Destination France annoncé par le Premier ministre en novembre 2021.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 169 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6236,10 +6075,8 @@ La consommation corrigée de ces crédits, à hauteur d’environ 7 M€ en AE 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 171 -->
 
 Les écarts entre la prévision et la réalisation tiennent à plusieurs facteurs :
 
@@ -6266,7 +6103,6 @@ D’autres subventions de volume moindre, supérieures à 100 K€, ont égaleme
 - l’Institut national du patrimoine (INP) a été bénéficiaire d’une subvention de 100 K€ (AE=CP) de façon à poursuivre l’action pour la protection du patrimoine et le soutien de l’expertise française en matière d’’archéologie à l’étranger.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Diplomatie culturelle et d'influence Programme n° 185 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -6321,7 +6157,6 @@ Le solde d’emplois positif de l’AEFE en 2021 fait suite aux difficultés ren
 Dans une moindre mesure, la reprise de l’activité de Campus France en 2021 a provoqué un schéma d’emplois positif dû à un rattrapage d’embauche. Pour mémoire, la crise sanitaire avait impliqué des reports de recrutements en 2020.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Diplomatie culturelle et d'influence Programme n° 185 173 -->
 
 De même, pour Atout France, le schéma d’emplois positif est dû à l’impact de la crise sanitaire. Il s’explique principalement par le nombre de CDD de renfort engagés pour accompagner la relance et notamment la campagne Pan Européenne initiée par le GIE en 2021. Par ailleurs, certains postes CDI vacants en 2020 ont été pourvus en 2021.
 
@@ -6340,7 +6175,6 @@ A noter que le tableau ci-dessous rectifie une erreur matérielle au RAP 2020 re
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -6365,7 +6199,6 @@ Les enseignements de la crise sanitaire ont conduit l’AEFE à accélérer en 2
 La transformation numérique de l’Agence s’est concrétisée en 2021 avec le développement de nouveaux outils. Au début de l’année 2021, le projet d’Intranet collaboratif Orion, mis en suspens en 2020 en raison de la pandémie, a été repris et a été officiellement lancé le 1er septembre. Les 40 000 personnels du réseau d’enseignement français à l’étranger disposent désormais d’une plateforme sécurisée et collaborative au service de la communication interne et de la mutualisation des bonnes pratiques.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 175 -->
 
 Dans le domaine de la formation, l’année 2021 a été marquée par la poursuite du développement des formations en ligne. En partenariat avec Réseau Canopé, opérateur du ministère de l’éducation nationale, de la jeunesse et des sports (MENJS), a été développée une plateforme de formation continue « m@gistère » dédiée à l’enseignement français à l’étranger (EFE), liée au plan de formation de l’Agence.
 
@@ -6412,7 +6245,6 @@ Le montant de la dotation à l’Agence s’établit en 2021 :
 - au titre de l’action 5 « Agence pour l’enseignement français à l’étranger » du programme 185 « Diplomatie culturelle et d’influence », à 423 350 920 € dont 10,9 M€ correspondant à une aide complémentaire financée par le P 185 pour le soutien aux établissements et aux familles du Liban ;
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 - au titre de la subvention au lycée franco-australien de Canberra sur l'action sous-action 02-01 du programme 185 pour 570 K€ ;
 
@@ -6464,7 +6296,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 177 -->
 
 Le budget de l'AEFE a été exécuté pour la première année complètement hors doubles flux. Cette présentation permet d’éviter un double flux croisé qui correspond à l’enregistrement d’une opération en quatre écritures comptables : une dépense et une recette dans la comptabilité des services centraux, une dépense et une recette dans la comptabilité des EGD notamment pour les bourses scolaires versées aux EGD. Elle permet en conséquence d’améliorer la lisibilité budgétaire de l’Agence.
 
@@ -6518,7 +6349,6 @@ L'augmentation de 3,3 M€ sur la trésorerie s'explique notamment par un solde
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p178-t141 pages=178 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6578,7 +6408,6 @@ L'augmentation de 3,3 M€ sur la trésorerie s'explique notamment par un solde
 L’exercice 2021 se clôture par un résultat excédentaire de 27,8 M€. Ce résultat s’explique d’une part, par une évolution à la hausse des recettes résultant d’une subvention complémentaire à hauteur de 10,9 M€ versée dans le cadre de l’aide au Liban et d’une augmentation des recettes propres correspondant à un taux de recouvrement supérieur à une prévision prudente établie dans un contexte encore incertain, en particulier pour la participation à la rémunération des résidents (PRR), et d’autre part, par des dépenses moindres détaillées ci-après.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 179 -->
 
 La différence de 4,6 M€ entre le montant des « Autres financements de l’État » inscrit dans le tableau des autorisations budgétaires et le montants des transferts dans le tableau « Financement apporté à l’opérateur par le budget de l’État » s’explique par des versements des services centraux de l’AEFE à ses EGD effectués en 2021 au titre de l’année scolaire 2020/2021 avec une comptabilisation dans les EGD selon l’ancienne méthodologie.
 
@@ -6610,7 +6439,6 @@ La diminution des dépenses d’investissement par rapport au budget initial s�
 La consommation 2021 s'élève à 10 418 ETPT, dont 5 401 ETPT sous plafond et 5  017 ETPT hors plafond, soit un taux de consommation de 97,4 % du plafond d'emplois prévu en LFI 2021. La sous-consommation constatée s’explique par des difficultés rencontrées pour pourvoir des postes à la rentrée scolaire 2021 toujours en raison de la pandémie de Covid-19. Les difficultés de recrutement concernent principalement des établissements situés dans les zones Afrique (52) et Amérique (43).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 #### OPÉRATEUR Atout-France
 
@@ -6633,7 +6461,6 @@ Dans la poursuite de « l’Appel à candidatures de Solutions touristiques inn
 L’Agence a également initié, avec un collectif d’acteurs du tourisme, une consultation citoyenne sur le tourisme responsable. Le dispositif, en ligne du 10 mai au 20 juin 2021, a remporté un très vif succès avec près de 50 000 participants. Plus de 1 800 propositions ont ainsi émergé et vont permettre d’alimenter les stratégies touristiques et actions concrètes au niveau local et national. Les conclusions ont nourri le Plan Destination France de reconquête et de transformation du tourisme appelé de ses vœux par  le Président de la République en juin 2021 et présenté par le Premier ministre le 20 novembre 2021.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 181 -->
 
 Par ailleurs, Atout France a organisé deux sessions de journées partenariales en juin et en septembre afin de préparer avec ses partenaires la relance et la reconquête des marchés internationaux. Ainsi, en juin, s’est déroulée une série de conférences digitales ouvertes aux adhérents, dans le but de mettre en lumière les perspectives de reprise des différents marchés. En septembre, des conférences digitales thématiques, ainsi que des rendez-vous individuels pour les adhérents de l’opérateur ont eu lieu, avec une ouverture assurée par le ministre Jean-Baptiste Lemoyne.
 
@@ -6666,7 +6493,6 @@ A noter que la SCSP a diminué de 4 M€ conformément au plan d’économies l
 Par ailleurs, l’opérateur a bénéficié de 3,6 M€ de crédits de transferts issus du programme 185, dont 1,4 M€ liés aux recettes visas de l’année 2020 auxquelles s’ajoute 2,2 M€ de recettes exceptionnelles afin de compenser la diminution des recettes des droits de visas du fait de la crise sanitaire.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -6723,7 +6549,6 @@ Les subventions liées aux recettes visas atteignent, en 2021, 12,6 M€ et se 
 - 2,2 M€ de complément de subventions versé depuis le programme 185 afin de compenser la perte de recettes visas.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 183 -->
 
 Sur ces 12,6 M€, Atout France a mené un ensemble d’actions lié à la promotion touristique à hauteur de 7,1  M€. Le solde, soit 5,5 M€, a été reporté en 2022 conformément aux conventions et en accord avec les tutelles, afin de mobiliser des moyens supplémentaires au moment de la reprise.
 
@@ -6759,7 +6584,6 @@ Les charges de personnel sont estimées à 16,5 M€, en retrait de 3,7 M€ p
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 En 2021, la persistance de la crise sanitaire n’a pas permis à l’opérateur de retrouver un niveau d’activité normal, ce qui devrait entraîner un nouvel abondement de sa trésorerie à hauteur de 5,9 M€, principalement en raison des reports de crédits.
 
@@ -6814,7 +6638,6 @@ Le budget initial 2021 ne tenait pas compte de l'atterrissage 2020 (+10,3 M€ 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 185 -->
 
 En 2021, la persistance de la crise sanitaire a poussé l’opérateur à maintenir le gel de certains postes du fait des restrictions à certains marchés.
 
@@ -6835,7 +6658,6 @@ Sur le plan de la communication, à des actions de crise, permettant d’informe
 Des échanges nourris ont eu lieu tout au long de l’année entre l’opérateur et les tutelles autour du renouvellement de la convention-cadre de mandat (signée le 24 décembre 2021 pour trois ans). Les débats ont notamment porté surla nécessité de simplifier les modalités de gestion des bourses et missions, en particulier sur le volet du logement et de la couverture sociale, ou encore sur les exigences de reporting précis sur les activités de l’opérateur.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 Le dernier contrat d’objectifs et de moyens (COM) est arrivé à échéance le 31 décembre 2020. Afin de prendre en compte les impacts de la crise sanitaire et l’arrivée d’une nouvelle direction générale à la tête de l’opérateur, il a été décidé de reporter à l’automne 2022 l’adoption du prochain contrat d’objectifs. Ce délai permettra d’affiner les priorités stratégiques fixées à l’opérateur en intégrant les nouveaux enjeux liés notamment à la Feuille de route de l’influence, ainsi qu’aux orientations fixées par les nouveaux ministres.
 
@@ -6878,7 +6700,6 @@ L'écart observé entre la prévision (3 470 339 €) et l'exécution (3 400 00
 S’agissant des transferts (crédits mandatés à l’opérateur pour la mise en œuvre des programmes de mobilités sur les P185 et P209), la différence avec la LFI s'explique par l’impact de la crise sanitaire sur les mobilités qui a continué à se faire ressentir sur l’exercice, mais aussi par le décalage à 2022 de la mise en œuvre de certains programmes.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 187 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -6926,7 +6747,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Les charges de l’exercice 2021 s'élèvent à 23,13 M€ pour un niveau de produits de 25,415 M€. Le résultat annuel de l’établissement s’établit en conséquence à 2,285 M€. Comme en 2020, ce résultat positif dans un contexte de crise s’explique par les suites de l’opération de régularisation fiscale amorcée en 2019, ayant conduit notamment à un remboursement de TVA et à des reprises de provisions venues alimenter les produits à hauteur de 1,135  M€. Le résultat de l’établissement retraité après ces opérations est estimé à 1,150 M€  contre une prévision initiale de -1,248M€.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p188-t141 pages=188 -->
 - **Titre** : TRÉSORERIE
@@ -6966,7 +6786,6 @@ Pour mémoire, elle s’établissait à 72,55 M€ en 2020 et 56,35 M€ en 20
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 189 -->
 
 <!-- tableau id=p189-t130 pages=189 -->
 - **Unité** : (en milliers d'euros)
@@ -7032,7 +6851,6 @@ Pour mémoire, elle s’établissait à 72,55 M€ en 2020 et 56,35 M€ en 20
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p190-t237 pages=190 -->
 - **Unité** : (en milliers d'euros)
@@ -7082,7 +6900,6 @@ Hors ces opérations exceptionnelles, le résultat exclusivement lié à l’act
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 191 -->
 
 Le total des ETPT pour l’année 2021 est inférieur au total des autorisations votées lors du dernier conseil d'administration (Budget rectificatif n°1, juillet 2021) qui étaient de 207,96 ETPT sous plafond et de 2,76 ETPT hors plafond ; soit un écart global entre prévision et réalisation de -4,36 ETPT.
 
@@ -7103,7 +6920,6 @@ Enfin, après une augmentation exceptionnelle en 2019 puis une stabilisation en 
 L’établissement a poursuivi en 2021 le projet de relocalisation de son siège, engagé depuis plusieurs années afin de résoudre la problématique du coût trop élevé de l’actuel siège situé Carré Suffren dans le 15ème arrondissement parisien. Le 15 décembre 2021, la Commission nationale de l’immobilier public a rendu une décision favorable s’agissant d’un site localisé dans le 11ème arrondissement et présentant de nombreux avantages, notamment un loyer modéré et une surface permettant l’accueil de personnels de la Fondation des Alliances françaises (FAF) dans le contexte du rapprochement de l’établissement avec cette dernière. L’Institut français prévoit d’emménager sur ce site au printemps 2023, au terme d’une période de transition, notamment via le recours au coworking.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p192-t149 pages=192 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7140,7 +6956,6 @@ Sur le Programme 209, l'établissement a perçu 488 K€ au titre des Fonds de s
 Par ailleurs, l’établissement a perçu en toute fin d’année une subvention de 1,6  M€ en provenance du Programme 185 afin d’accompagner la transformation numérique du réseau, ainsi que, parmi les versements au titre du Programme 359 (Présidence française de l’Union européenne), un financement du MEAE pour l’organisation de 3 forums, à hauteur de 300 K€ d’AE et 30 K€ de CP.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 193 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -7190,7 +7005,6 @@ L'exécution 2021 présente un résultat comptable déficitaire à hauteur d’u
 La première s’explique par une sous-consommation significative des crédits en fonctionnement (en raison de dépenses d’activités inférieures aux prévisions, notamment en ce qui concerne celles en lien avec le développement et les partenariats ainsi que la langue française et le développement artistique, secteurs dans lesquels les projets non engagés sont en majorité portés par des financements extérieurs et feront l’objet d’une reprogrammation sur 2022).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 La seconde découle principalement de revenus d’activité largement inférieurs aux prévisions (à hauteur de -75%), en lien avec la forte baisse du niveau des financements publics fléchés (UE, AFD notamment) et la baisse d’un peu plus de moitié des recettes de mécénat (fortement affectées par la crise Covid, car majoritairement orientées vers des projets décalés ou annulés en conséquence de celle-ci).
 
@@ -7244,7 +7058,6 @@ Prélevée de 2,6 M€, la trésorerie au 31/12/2021 est de 25,9 M€ (contre 
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2021 Diplomatie culturelle et d'influence Opérateurs Programme n° 185 195 -->
 
 <!-- tableau id=p195-t141 pages=195 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -7304,7 +7117,6 @@ Prélevée de 2,6 M€, la trésorerie au 31/12/2021 est de 25,9 M€ (contre 
 L’Institut français, qui avait terminé l’exercice 2020 avec un solde budgétaire excédentaire de +6,9  M€, enregistre un déficit à hauteur de 1,2 M€ en 2021. Cette dégradation résulte d’un niveau de recettes (37,7 M€) inférieur aux décaissements de crédits de paiement (38,9 M€). Il convient cependant de noter qu’un déficit plus important (résultant d’un niveau de décaissements plus élevé de 9 % pour un niveau de recettes déjà moindre) était anticipé en budget rectificatif n°2.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Diplomatie culturelle et d'influence Programme n° 185 Opérateurs PLR 2021 -->
 
 Ces évolutions s’expliquent par la variation significative de certaines natures de recettes en cours d’exercice (financements de l’Union européenne et de l’Agence française de développement, recettes de mécénat), et par la sous-consommation des crédits de paiement résultant de reports d’événements (saisons culturelles notamment) ainsi que d’une baisse importante des coûts de structure (du fait d’un engagement important pour le bail intervenu en 2020, qui par définition n’avait pas à être reconduit en 2021).
 
@@ -7336,7 +7148,6 @@ Par ailleurs, la LFI 2021 indiquait 14 ETPT hors plafond, tandis que le réalis�
 # PROGRAMME 151 : Français à l'étranger et affaires consulaires
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Français à l'étranger et affaires consulaires Programme n° 151 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7365,7 +7176,6 @@ Ces reports ont permis de financer la reconduction du secours occasionnel de sol
 Enfin, ils ont financé des aléas apparus en gestion 2021, notamment la prise en charge des opérations de rapatriement des personnels civils de recrutement local d’Afghanistan (1 M€) ainsi que la mise en place de prestations de vaccination et de conversion des schémas vaccinaux permettant l’obtention du passe sanitaire pour les Français de l’étranger (3,2 M€ en AE).
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Bilan stratégique Programme n° 151 199 -->
 
 Par la suite, 4,6 M€ en AE et CP, correspondant à 85% de la réserve de précaution du programme 151 ont été annulés par la loi du 19 juillet 2021 de finances rectificative. En complément, la loi du 1er décembre 2021 de finances rectificative a annulé 21,9 M€ en AE et  22,6 M€ en CP, correspondant principalement aux crédits non consommés des bourses scolaires et des élections, ainsi qu’au solde de la réserve de précaution.
 
@@ -7396,7 +7206,6 @@ La dématérialisation des démarches consulaires (objectif 2) se poursuit posit
 ##### INDICATEUR 2.1 : Dématérialisation des services consulaires
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Français à l'étranger et affaires consulaires Programme n° 151 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7438,7 +7247,6 @@ L’indicateur 1.1 permet la mesure d’une productivité moyenne mensuelle.
 - L’indicateur « visas (réseau) », la productivité mensuelle en matière de visas.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Français à l'étranger et affaires consulaires Programme n° 151 201 -->
 
 #### INDICATEUR mission
 
@@ -7493,7 +7301,6 @@ Le délai moyen de délivrance des visas de court séjour correspond à la moyen
 La lecture de cet indicateur suppose des précautions méthodologiques car il ne tient compte ni des spécificités du traitement des demandes en poste (type de documents délivrés, contexte local lié au risque migratoire ou sécuritaire, à la fraude documentaire, etc.), ni de la structure des équipes consulaires (statuts et attributions très variés, télétravail potentiellement imposé par les confinements locaux). Il est en effet plus difficile de rationaliser l’organisation dans les petits postes consulaires (deux ou trois agents totalement polyvalents). De plus, il faut prendre en considération le fait que les agents dédiés à l’administration des Français peuvent également cumuler d’autres activités telles que l’inscription sur la liste électorale, l’établissement de procurations de vote, la délivrance de certificats de vie, etc. Ces activités ne sont pas prises en compte dans ce calcul, de même que les services liés à l'information et à l'assistance consulaire apportés à nos compatriotes.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Français à l'étranger et affaires consulaires Programme n° 151 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Administration des Français (réseau)
 
@@ -7516,7 +7323,6 @@ En 2020, l'activité visa (4) a connu une baisse sans précédent, conséquence 
 Comme en 2020, les délais de délivrance des passeports ordinaires (1) et des nouvelles cartes nationales d’identité (2), calculés entre la date de dépôt de la demande auprès du poste consulaire et la date de mise à disposition des documents au demandeur, restent affectés par les perturbations du trafic aérien, qui ont rallongé l'acheminement auprès des postes consulaires et des usagers (envoi par courrier sécurisé au domicile). En raison des confinements, certains usagers sont également parfois empêchés de retirer leur passeport et/ou nouvelle carte d’identité auprès du poste consulaire, ce qui rallonge fictivement le délai.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Français à l'étranger et affaires consulaires Programme n° 151 203 -->
 
 ##### État civil - transcription des actes (réseau)
 
@@ -7560,7 +7366,6 @@ Sous-indicateur 2.1.1 = Nombre de demandes d’actes d’état-civil dématéria
 Sous-indicateur 2.1.2 = Nombre de Français inscrits au Registre en ligne dans l'année / Nombre de Français inscrits au Registre dans l'année.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Français à l'étranger et affaires consulaires Programme n° 151 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -7569,7 +7374,6 @@ Le taux de dématérialisation de demande des actes reste stable et à un niveau
 Dès le début de la crise sanitaire, les Français de l'étranger ont été invités à privilégier les démarches en ligne telle que l'inscription au registre des Français établis hors de France sur le site «www.service-public.fr». En 2021, cette démarche est en léger repli puisqu'on estime que 40 % des demandes d'inscription au registre ont été réalisées en ligne.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Français à l'étranger et affaires consulaires Programme n° 151 205 -->
 
 ## Présentation des crédits
 
@@ -7612,7 +7416,6 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Français à l'étranger et affaires consulaires Programme n° 151 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7673,7 +7476,6 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Français à l'étranger et affaires consulaires Programme n° 151 207 -->
 
 <!-- tableau id=p207-t393 pages=207 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7697,7 +7499,6 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Français à l'étranger et affaires consulaires Programme n° 151 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p208-t136 pages=208 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -7745,7 +7546,6 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 209 -->
 
 ## Justification au premier euro
 
@@ -7792,7 +7592,6 @@ Aucun amendement n'est venu minorer ou majorer en 2021 les crédits de titre 2.
 Aucun dégel de la réserve de précaution n'a été demandé en gestion sur le HT2.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 Les mouvements réglementaires suivants sont intervenus en cours de gestion :
 
@@ -7833,7 +7632,6 @@ Le programme 151 bénéficie de deux fonds de concours et d’une attribution de
 - 20 667,78 € au titre du solde du projet Amélioration des procédures de vérifications d'état civil dans le cadre de regroupements familiaux (FAMI-I-14-173).
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 211 -->
 
 ###### Crédits de titre 2
 
@@ -7876,7 +7674,6 @@ Dans le cadre du schéma de fin de gestion, la réserve de précaution restante 
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p212-t127 pages=212 -->
 - **Unité** : (en ETPT)
@@ -7925,7 +7722,6 @@ En 2021, l’arrêt d’Action publique 2022 (AP2022) a permis au MEAE de stabil
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 213 -->
 
 ##### PAR CATÉGORIE D’EMPLOIS :
 
@@ -7960,7 +7756,6 @@ Les résultats présentés ci-dessus constituent le solde des mesures prises à 
 AMB/ambassadeur de France, MP/ministre plénipotentiaire, EF/emploi fonctionnel, CAE/conseiller des affaires étrangères, SAE/secrétaire des affaires étrangères, ASIC/attaché des systèmes d’information et de communication, SCH/secrétaire de chancellerie, SESIC/secrétaire des systèmes d’information et de communication, ADJCH/adjoint administratif de chancellerie, ADJTEC/adjoint technique de chancellerie.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -8009,7 +7804,6 @@ Nombre d’apprentis pour l’année scolaire 2020-2021 :  0
 Les informations relatives à l'emploi d'apprentis au ministère de l'Europe et des affaires étrangères sont inscrites au programme n°105.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 215 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -8050,7 +7844,6 @@ La catégorie 23 «Prestations sociales et allocations diverses» intègre, entr
 Pour l'ensemble des programmes du MEAE, cette allocation de 3,66 M€ a été versée mensuellement à 219 bénéficiaires, tous programmes confondus.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p216-t149 pages=216 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8098,7 +7891,6 @@ Le GVT positif (ou effet de carrière) du programme 151 est évalué à 1,99 M�
 Enfin, la ligne «Autres» de la rubrique «Autres variations des dépenses de personnel» intègre principalement les autres composantes soclées de la dépense et notamment, le gain au change des rémunérations des personnels expatriés et agents de droit local découlant de l'appréciation de l'euro.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 217 -->
 
 <!-- tableau id=p217-t136 pages=217 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -8138,7 +7930,6 @@ L'enveloppe consacrée aux mesures catégorielles a été consommée à hauteur 
 Le budget de l'action sociale relevant du programme 105, ces dépenses HT2 sont retracées dans la partie éléments salariaux relatifs à ce programme.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p218-t164 pages=218 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8172,7 +7963,6 @@ Le budget de l'action sociale relevant du programme 105, ces dépenses HT2 sont 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 219 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2021 s’établissent à 3 317 981 € en CP dont 2     227 801 € (hors engagement pluriannuels) qui bénéficient d'un report de CP en 2022.
 
@@ -8185,7 +7975,6 @@ Hors charges à payer, le montant total des restes à payer s’élève à 1 523
 Le reste correspond à des dépenses liées à la vaccination et aux passes sanitaires, ainsi qu’au paiement de l’acheminement des titres d’identité sécurisés pour le dernier trimestre 2021.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -8232,7 +8021,6 @@ Les dépenses les plus importantes de l’AFE sont essentiellement liées aux in
 - Indemnités des 442 conseillers des Français de l’étranger (CFDE) et allocations d’assurance : 1,71 M€. Ces indemnités sont versées deux fois par an, chaque début de semestre. La différence entre la programmation et les versements effectivement réalisés s’explique par la diminution des indemnités allouées suite à la non-participation de certains élus aux conseils consulaires et par l’absence de présentation systématique des attestations d’assurance requises.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 221 -->
 
 - Remboursement des dépenses engagées par les 90 conseillers AFE pour leur venue aux sessions : 0,08 M€ en AE. Comme en 2020, la crise sanitaire a fortement affecté l’organisation des deux sessions annuelles de l’AFE en Paris. En raison des restrictions de déplacements internationaux et des confinements, la 34ème session de mars s’est tenue en distanciel dans sa totalité ; les élus ne se sont donc pas déplacés. La 35ème session, initialement prévue en octobre, a dû être décalée à la mi-décembre en raison de l’organisation tardive des élections des conseillers AFE début décembre. Cette session, la première de la nouvelle mandature, s’est tenue à la fois en présence et à distance (visioconférences) pour permettre à la majeure partie des élus de participer aux débats. Pour toutes ces raisons, le montant des remboursements reste inférieur à ceux de 2019, bien que proche des montants de 2020. En raison du calendrier de fin de gestion, seules les AE ont pu être engagées en 2021. Ces dépenses ont été soldées tout début 2022.
 
@@ -8265,7 +8053,6 @@ En prévision du déploiement progressif du registre de l’état civil électro
 En effet, la mise en œuvre du RECE doit permettre de diminuer les dépenses d’affranchissement du SCEC (85% du budget total) ainsi que des dépenses annexes (15 % du budget : location de matériel pour le courrier, contrats, achats fournitures bureau et de consommables, papier, enveloppes).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 En raison de la crise sanitaire, la première phase de dématérialisation de la délivrance du RECE, initialement prévue en octobre 2020, a été mise en service en mars 2021 occasionnant des dépenses d’affranchissement imprévues. Un abondement complémentaire de 166 k€ a été nécessaire afin de couvrir les dépenses du premier trimestre.
 
@@ -8296,7 +8083,6 @@ Consommation CP : 0,00 M€
 L’utilisation de la dotation 2021 de la mission de l’adoption internationale a été, comme l’année précédente, conditionnée aux effets de la crise sanitaire qui a successivement frappé les continents et les pays d’origine des enfants adoptés en France au cours l’année. De fait, cette crise a eu des effets directs sur le fonctionnement et les actions de la MAI : annulation de toutes les missions dans les pays d’accueil et réduction drastique des déplacements en régions. Le colloque annuel (Rencontres de la MAI) et la réunion annuelle des opérateurs ont toutefois pu être maintenus en décembre 2021 à la faveur d’un allégement des contraintes sanitaires. En raison du calendrier de fin de gestion, seules les AE ont pu être engagées en 2021. Ces dépenses ont été soldées tout début 2022.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 223 -->
 
 - Communication
 
@@ -8335,7 +8121,6 @@ Les dotations versées par le MEAE, destinées à la prise en charge totale ou p
 Depuis 2020, l’activité des agences consulaires a été particulièrement affectée par la crise sanitaire. Des agences ont été contraintes de fermer alors que d’autres ont été bien plus sollicitées qu’à l’accoutumée. En 2021, bien que l’on observe une certaine reprise de l’activité des agences, le niveau de délivrance des documents administratifs n’est pas revenu à celui constaté en 2019 alors qu’a contrario, les demandes d’aide d’urgence, difficiles à chiffrer et chronophages, ont augmenté. La crise sanitaire a également entraîné des retards dans la nomination des nouveaux consuls honoraires, laissant certaines agences vacantes. La combinaison de tous ces facteurs permet d’expliquer que l’ensemble des crédits n’ait pas pu être consommé en totalité en 2021.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 Il est néanmoins important de noter qu’en 2021, comme en 2020, c’est la solidité et l’étendue du réseau des agences consulaires qui ont permis aux postes diplomatiques et consulaires de pouvoir absorber la charge de travail supplémentaire engendrée par la crise sanitaire.
 
@@ -8376,7 +8161,6 @@ Consommation AE : 4,9 M€
 Consommation CP : 3,7 M€
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 225 -->
 
 En 2021, la DFAE a poursuivi les différents chantiers de modernisation et de transformation numérique visant à améliorer le service rendu aux usagers et aux agents des services consulaires.
 
@@ -8397,7 +8181,6 @@ Concernant les élections législatives de 2022, suite à l’attribution du nou
 Enfin, le nouveau centre de contact Service France Consulaire (consommation de 562 k€ en AE et 346 k€ en CP) a été mis en service en octobre 2021. Joignable par courriel ou par téléphone, il permet aux Français de l’étranger d’obtenir sans délais une information et une assistance pour initier leurs démarches administratives. Hébergé dans les locaux du MEAE, le plateau de réponse est opéré par le prestataire Teletech International (qui fournit l’infrastructure technique et les ressources humaines pour la réponse de niveau 1), et piloté par une équipe d’agents du MEAE. Un accord-cadre est également passé avec Orange pour la collecte des appels à l’étranger (sans surcoût pour les usagers). La phase pilote prévoyait l’ouverture du service à 5 pays (Croatie, Danemark, Irlande, Slovénie et Suède). Au vu des résultats encourageants (taux de décroché de 98 %, satisfaction des ambassades pilotes, utilisation croissante par les usagers), le périmètre sera progressivement élargi aux autres pays d’Europe en 2022. Du fait de l’ouverture au public retardée (principalement en raison de la situation sanitaire), la totalité des CP alloués en 2021 n’a pas été consommée (-139 k€). A contrario, l’accord-cadre passé avec Teletech International courant finalement jusqu’en avril 2022, un abondement en AE a été nécessaire à hauteur de 77 k€.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 ##### POLE ÉLECTIONS
 
@@ -8430,7 +8213,6 @@ Consommation CP : 0,78 M€
 Des crédits ont été délégués à l’étranger afin de leur permettre l’organisation des élections consulaires (location de locaux le cas échéant, prestations de gardiennage et de sécurité, achat de consommables, tournées consulaires pour le recueil de procurations, remboursement des frais de campagne des candidats pour l’impression des bulletins et des affiches) et sénatoriales (transmission à l’unique bureau de vote à l’urne ouvert à Paris des plis de vote par anticipation des membres du collège électoral).
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 227 -->
 
 En raison du contexte, par mesure de sécurité et grâce au possible recours au vote par internet, le dispositif de bureaux de vote des élections consulaires a finalement dû être réduit, essentiellement dans les capitales, induisant ainsi une sous-consommation des crédits. Certains postes ont profité de ce reliquat pour débuter les préparatifs des élections présidentielle et législatives de 2022 (achat d’urnes, d’isoloirs, réservations de locaux).
 
@@ -8467,7 +8249,6 @@ Consommation AE : 0,85 M€
 Consommation CP : 0,85 M€
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 - Rapatriements et assistance aux Français en difficulté à l’étranger
 
@@ -8506,7 +8287,6 @@ Consommation AE : 0,5 M€
 Consommation CP : 0,5 M€
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 229 -->
 
 La loi de modernisation sociale du 17 janvier 2002 – article L.766-2-3 – a instauré une aide à l’accès à la Caisse des Français de l’étranger (CFE) : la catégorie, dite "aidée", qui a pour objet de permettre à nos compatriotes expatriés les plus démunis de bénéficier de la protection sociale offerte par la CFE tout en s’acquittant d’une cotisation minorée. Ce dispositif est ouvert aux personnes disposant de revenus inférieurs ou égaux à la moitié du taux de base de la Sécurité Sociale.
 
@@ -8550,7 +8330,6 @@ En complément, et afin de répondre aux besoins accrus de nos compatriotes frag
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 ##### Organismes locaux d’entraide et de solidarité à l’étranger (OLES)
 
@@ -8593,7 +8372,6 @@ Consommation CP : 0,92 M€
 Le fonds de soutien au tissu associatif des Français de l’étranger (STAFE) a été créé en 2018 en relève du dispositif de la réserve parlementaire. Le STAFE repose sur l’attribution de subventions sur les crédits du P 151 aux associations porteuses de projets dont l’objet est de nature éducative, caritative, culturelle ou d’insertion socio-économique. Il contribue au rayonnement de la France et au soutien des Français à l’étranger et des publics francophones.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 231 -->
 
 En 2021, les crédits alloués à la campagne STAFE s’élevaient à 2 M€ en LFI. Avec la poursuite de la crise sanitaire et la nécessité de soutenir davantage les Français particulièrement touchés par la crise, les critères d’attribution des subventions STAFE ont évolué pour privilégier les associations qui en avaient le plus besoin (celles avec un budget ne dépassant pas 1 M€) et les projets bénéficiant très largement aux Français de l’étranger.
 
@@ -8631,7 +8409,6 @@ En 2021, 104,75 M€ étaient ouverts en LFI sur le programme 151 au titre de l
 Toutefois, la dotation versée à l’Agence pour l’Enseignement Français à l’Etranger (AEFE) s’est élevée à 80,46  M€, dont 0,31 M€ au titre de l’aide à la scolarisation des élèves en situation de handicap (ASESH). En effet, le versement exceptionnel de 140,8 M€ en gestion 2020, dans le cadre du plan d’urgence, alors que la dépense effective s’était finalement établie à 89,2 M€ (du fait d’un décalage de calendrier de la campagne, d’un moindre besoin sur les bourses parascolaires et d’un effet de change favorable) a induit une forte augmentation en 2020 des excédents de trésorerie de l'opérateur constitués sur les crédits versés par l'État au titre des aides à la scolarité. Dans un souci de résorption progressive de cet excédent de trésorerie, un ajustement a été acté.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 L’exécution 2021 des aides à la scolarité de l'AEFE s’établissant à 102,57  M€, la subvention du programme 151 a été complétée par un prélèvement de 22,1 M€ sur les excédents de trésorerie à ce titre.
 
@@ -8671,7 +8448,6 @@ Enfin, le dispositif d’aide à la scolarisation des enfants en situation de ha
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2021 Français à l'étranger et affaires consulaires Justification au premier euro Programme n° 151 233 -->
 
 Les crédits du fonds de concours « remboursement par le Fonds européen pour les frontières extérieures des dépenses liées à la politique des visas » concernent la mise en œuvre de trois projets pluriannuels FSI (Fonds de Sécurité Intérieure). Ces projets font l’objet d’un conventionnement avec le ministère de l’intérieur (direction générale des étrangers en France), autorité responsable de ces Fonds.
 
@@ -8696,7 +8472,6 @@ La direction générale des étrangers en France (DGEF - autorité nationale res
 Le projet FAMI concernant les vérifications d’actes d’état civil pour des demandes de visa déposées dans le cadre des procédures de regroupement familial OFII et de réunification familiale OFPRA a pris fin le 31 décembre 2020 et ne pourra pas être renouvelé du fait du seuil trop élevé imposé par la Commission.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

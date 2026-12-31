@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -65,7 +64,6 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS Mission Pouvoirs publics 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS DE LA MISSION
 
@@ -92,14 +90,12 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 9 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES À LA
 
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2008 -->
 
 La présente annexe explicative est jointe au projet de loi de règlement, conformément aux termes du paragraphe II de l’article 115 de la loi de finances pour 2002. PRÉSENTATION DES COMPTES DE LA PRÉSIDENCE
 
@@ -128,7 +124,6 @@ Le budget 2008 est le premier budget de la Présidence issu de la consolidation 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 11 -->
 
 Les dépenses se sont élevées au total en 2008 à 112 570 740 €. Un résultat positif a été dégagé à hauteur de 20 660 €. La différence avec la dotation attribuée s’explique par des dépenses prises en charge par la Présidence relatives à la PFUE (relevant d’un financement par le programme 306) qui seront remboursées en 2009 par le Ministère des Affaires Etrangères et Européennes, des dépenses afférentes à des opérations 2007 dont le financement est partiellement assuré par une reprise sur un reliquat de crédits accordés en 2007 par le MAEE et non employés avant le 31 décembre 2007, et des produits divers. DESCRIPTION DES CHARGES
 
@@ -143,7 +138,6 @@ Elles représentent 23,11 % du total des dépenses de l’année, regroupant les
 - Les achats Le poste Achats-Approvisionnements, à hauteur de 5 millions, concerne 20 % des charges de fonctionnement courant. Ce poste évolue de 14,5 % par rapport à l’année précédente. Il est bien évidemment lié à la progression de l’activité présidentielle, très nette par rapport à une année de référence comme 2006, (2007, année charnière, étant atypique) puisque les réceptions ont été multipliées par deux et les déplacements par trois. Ainsi le tiers de ce poste est consacré aux dépenses de l’intendance. Les mesures prises en 2008, c’est-à-dire négociations de remises systématiques auprès des fournisseurs, mise en concurrence de traiteurs, facturations des plateaux-repas aux conseillers ont permis de maîtriser l’évolution de la dépense malgré un nombre de réceptions et d’invités en forte augmentation. On peut estimer en moyenne le gain obtenu auprès des fournisseurs de l’ordre de 10%. Ce poste concerne également pour 25 % les fluides et les carburants. Sur le premier point la consommation est surveillée et des mesures inspirées des préoccupations environnementales ont été prises. Ainsi l’installation d’ampoules à économie d’énergie a été étendue, les moyens de régulation de la température interne en fonction de la température extérieure ont été développés, le double fenêtrage a été étendu également et les consommations d’eau sont aussi régulièrement contrôlées. La consommation de carburants est de même étroitement surveillée, bien que les déplacements du parc automobile aient globalement augmenté. Des indicateurs détaillés ont été mis en place pour en parfaire le suivi.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2008 -->
 
 Les autres achats de fournitures et matériels couvrent 41% du poste Achats. Les achats liés au fonctionnement des services ont supporté des efforts d’économie importants pour certains postes. A titre d’exemple, les fournitures administratives de 400 000 € environ en 2007 sont passées à 288 000 €, soit une diminution de 39 %. Les dépenses de mobilier ont aussi fait l’objet de réductions drastiques puisque de 400 000 € en 2007, elles ont été contenues à 103 000 € en 2008, soit une baisse de 74%. S’agissant des achats de matériels informatiques, le même effort a été produit avec priorité donnée au redéploiement de matériels, notamment après réparations. Ainsi, les acquisitions d’équipements se traduisent par 60 % de moins d’imprimantes et 70 % de moins pour les ordinateurs, par rapport il est vrai à une année 2007 qui a été celle de l’installation de nouvelles équipes. Une première phase de rationalisation des modèles d’imprimantes du parc, couplée à une gestion au flux plus tendu de leurs consommables a également permis de réguler leur coût, ce qui a permis une baisse d’environ 9 % des frais de consommables d’impression en 2008. Une politique affirmée de négociation avec les fournisseurs a également permis de réduire de 27% le coût d’achats des présents diplomatiques en 2008.
 
@@ -154,7 +148,6 @@ Les autres achats de fournitures et matériels couvrent 41% du poste Achats. Les
 Ce poste de dépense a marqué une nette progression depuis le début du mandat du Chef de l’Etat. Il constitue 14,5 % du budget total en 2008. Cependant, ces chiffres ne retracent pas l’activité de celui-ci en tant que Président de l’Union Européenne pendant le second semestre, imputée sur le programme 306, c’est-à-dire sur les crédits spécifiques PFUE. La Présidence de la République a toutefois payé 1,750 million d’Euros à ce titre, qui lui seront remboursés par le MAEE. Une analyse détaillée du coût des voyages en 2008 a cependant permis d’encadrer les conditions de réservation des différentes prestations extérieures tant en France qu’à l’étranger. Ainsi le coût des hébergements à l’étranger, les locations de véhicules sur place font l’objet de discussions via les représentants de la France dans les ambassades, et ne sont approuvés qu’après validation de la Présidence. La vigilance sur le niveau du transport emprunté par les personnels de la Présidence, a aussi contribué à contenir les coûts. Les négociations avec le principal transporteur Air France, ont permis par exemple d’accroître les taux de remise obtenus. En effet, la somme des remises obtenues en 2008 est de 313 225 €, soit un taux d’économie globale de 12,82 %. Par ailleurs, le pourcentage de vols en classe économique sur moyen courrier, est passé de 48,4 % en 2007 à 60 % en 2008. En 2008, le remboursement du coût des avions militaires utilisés pour les déplacements du Président a, pour la première fois, été intégré dans ces coûts.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 13 -->
 
 ### 3°) Les charges de personnel
 
@@ -169,7 +162,6 @@ Les impôts et taxes, à hauteur de 114 978 €, comprennent essentiellement les
 Les charges exceptionnelles, d’un montant de 164 568 €, représentent moins de 0,15 % des charges de la Présidence de la République. Elles comprennent principalement des aides financières accordées, au nom du Chef de l’Etat, aux personnes en difficultés financières sur rapport des services sociaux locaux et, pour une part plus modeste, les concours apportés depuis toujours par la Présidence de la République à des fondations reconnues d’utilité publique.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2008 -->
 
 ### 6°) La dotation d’investissement
 
@@ -180,14 +172,12 @@ Les produits divers se sont élevés à 772 396 €. Ils sont composés notammen
 Le résultat dégagé, en 2008, est positif pour 20 660 €.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 17 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES AUX
 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires RAPPORT RELATIF AUX DOTATIONS PLR 2008 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -200,7 +190,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## SÉNAT
 
@@ -216,7 +205,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires RAPPORT RELATIF AUX DOTATIONS PLR 2008 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -231,7 +219,6 @@ L'utilisation de la dotation de la chaîne parlementaire et les résultats des s
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 21 -->
 
 ## INDEMNITÉS DES REPRÉSENTANTS FRANÇAIS AU PARLEMENT EUROPÉEN
 
@@ -244,14 +231,12 @@ Depuis 2007, le service des «Indemnités des représentants français au Parlem
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 23 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES AU
 
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil constitutionnel RAPPORT RELATIF AUX DOTATIONS PLR 2008 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -272,7 +257,6 @@ Le budget initial était de 452.500 € Les dépenses se sont élevées à  460.
 Le budget initial était de               1.077.000 € Les dépenses se sont élevées à 1.271.832 €
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 25 -->
 
 La dotation budgétaire prévue pour cette action a été insuffisante ; ce déficit résulte des décisions suivantes :
 
@@ -293,7 +277,6 @@ Le budget initial était de 1.884.973 € Les dépenses se sont élevées à 1.7
 - la contribution employeur due au régime des pensions civiles de retraite pour les fonctionnaires détachés dans un emploi ne conduisant pas à pension de l’État. Pour 2008, cette situation a concerné douze personnels dont deux membres et l’ensemble des magistrats. Cette contribution a été intégrée dans les charges de personnel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil constitutionnel RAPPORT RELATIF AUX DOTATIONS PLR 2008 -->
 
 - la prise en charge, à la demande du ministère de la défense, du dispositif des gendarmes assurant la sécurité de l’Institution, les nuits et week-ends, pour un montant de 495.473 €. L’excédent budgétaire dégagé sur cette action résulte notamment :
 
@@ -324,14 +307,12 @@ Recettes diverses 85 808
 Solde général global 43 194
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 RAPPORT RELATIF AUX DOTATIONS Cour de justice de la République 29 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES À LA
 
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Cour de justice de la République RAPPORT RELATIF AUX DOTATIONS PLR 2008 -->
 
 <!-- tableau id=p030-t177 pages=30 -->
 - **Titre** : DOTATION 2008 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES

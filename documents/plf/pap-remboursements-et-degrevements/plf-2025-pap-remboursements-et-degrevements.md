@@ -97,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Remboursements et dégrèvements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -118,7 +117,6 @@ La performance de la mission est mesurée par quatre indicateurs : trois pour le
 Les indicateurs retenus pour la performance de la mission sont sélectionnés pour leur puissance heuristique au sein d’une gamme plus vaste : la DGFiP dispose en réalité d’une batterie complète de critères qualitatifs et quantitatifs visant à apprécier sa performance dans le cadre des politiques publiques qui lui sont confiées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -202,10 +200,8 @@ Les indicateurs retenus pour la performance de la mission sont sélectionnés po
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -239,7 +235,6 @@ Les indicateurs retenus pour la performance de la mission sont sélectionnés po
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -263,7 +258,6 @@ Les indicateurs retenus pour la performance de la mission sont sélectionnés po
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -296,7 +290,6 @@ Au sein du programme, les dépenses sont distinguées selon qu’elles relèvent
 L’objectif du programme est de permettre aux usagers de bénéficier de leurs droits en matière de remboursements et dégrèvements d’impôts d’État le plus rapidement possible, tout en garantissant le bien-fondé des dépenses au regard de la législation. Du point de vue des usagers, notamment professionnels, il s’agit de pouvoir gérer de manière fluide leur trésorerie pour éviter des frais financiers inutiles et gagner en compétitivité. Les trois indicateurs du programme ont été définis en cohérence avec ce double objectif de qualité et de rapidité.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -311,7 +304,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 ##### et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -346,7 +338,6 @@ En 2023, 89,1 % des demandes de remboursement de crédits de TVA et de restituti
 - L’indicateur est largement respecté pour le remboursement de crédits de TVA ; il s’est établi à 89,1 % en 2023 (après 90,9 % en 2022). L’indicateur est ainsi en légère baisse, ce qui s’explique par une hausse importante du volume de demandes reçues et traitées par les services (4,6 %), auxquelles les services de la DGFiP ont pu faire face grâce à des efforts de rationalisation, depuis 2015, du circuit de la dépense.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 - L’indicateur est également largement supérieur à la cible de 80 % pour les demandes de restitution d’excédent d’IS. Sur l’année 2023, il s’établit en effet à 88,7 %. Il s’agit d’une baisse par rapport à 2022 (où il avait atteint 91,9 %), ce qui peut s’expliquer par l’augmentation de plus de 25 % du nombre de demandes de remboursement.
 
@@ -377,7 +368,6 @@ Cet indicateur mesure la durée moyenne pour que les demandes de remboursement d
 La cible, ambitieuse, de l’indicateur, avait été arrêtée à 60 jours et n’a pas été atteinte depuis l’année 2017. En 2023, l’indicateur s’améliore toutefois, avec un délai moyen de traitement qui passe de 65,4 jours en 2022 à 64,0 jours en 2023, en dépit d’un contexte de forte hausse du nombre de demandes traitées en circuit long (+22 %). Si l’objectif fixé à 60 jours n’est pas atteint, le niveau actuel de 64,0 jours permet cependant de limiter les risques sur les demandes les plus significatives et les plus complexes, tout en permettant une restitution rapide aux entreprises de leurs créances.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 La cible de l’indicateur 1.2 est dans ce contexte maintenue à 60,0 jours pour les exercices 2024 à 2027, afin d’inciter les services à revenir progressivement aux performances antérieures à 2017 sans pour autant dégrader les investigations nécessaires à la vérification des demandes de remboursement.
 
@@ -412,7 +402,6 @@ En 2023, 94,8 % des réclamations avaient été traitées dans un délai de 30 j
 Au premier semestre 2024, l’indicateur s’établit à 94,9 %, en progrès de 0,6 point par rapport à la même période de 2023. Ce résultat laisse augurer que la cible sera atteinte en 2024, dans un contexte où, cependant, les réclamations en matière d’impôt sur le revenu continuent d’augmenter (+15 000 par rapport au premier semestre 2023). Ce dernier élément justifie la stabilisation de la cible de l’indicateur 1.3 du programme 200 à 94,0 % pour les années 2025 et suivantes.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -478,7 +467,6 @@ Au premier semestre 2024, l’indicateur s’établit à 94,9 %, en progrès de 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 <!-- tableau id=p021-t245 pages=21-22 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : CREDITS DE PAIEMENTS
@@ -540,7 +528,6 @@ Au premier semestre 2024, l’indicateur s’établit à 94,9 %, en progrès de 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p022-t344 pages=22 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -583,10 +570,8 @@ Au premier semestre 2024, l’indicateur s’établit à 94,9 %, en progrès de 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -628,10 +613,8 @@ Au premier semestre 2024, l’indicateur s’établit à 94,9 %, en progrès de 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -667,7 +650,6 @@ Au premier semestre 2024, l’indicateur s’établit à 94,9 %, en progrès de 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ### Justification par action
 
@@ -698,7 +680,6 @@ Toute entreprise soumise à l’impôt sur les sociétés doit verser des acompt
 En 2024, la consommation de crédits de cette action atteindrait 18,5 Md€. Cette dépense est attendue en faible hausse par rapport à celle constatée en 2023 (17,9 Md€). Comme l’an dernier, malgré une faible évolution agrégée des bénéfices fiscaux entre 2022 et 2023, leur forte dispersion induit d’importants remboursements d’excédents d’acomptes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 En 2025, le niveau des dépenses est attendu à 15,5 Md€, en baisse par rapport à 2024. Cette diminution résulte d’une hypothèse de faible diminution du bénéfice fiscal en 2024 (-1 %) et d’une hypothèse de dispersion des bénéfices taxables correspondant à une moyenne historique.
 
@@ -723,7 +704,6 @@ Cette sous-action permettait la mise en œuvre du bouclier fiscal institué par 
 Les dépenses correspondantes sont désormais résiduelles, le bouclier fiscal s’étant appliqué jusqu’aux créances de 2012. La dépense s’est élevée à 0,0 Md€ en 2023 et est prévue à 0,0 Md€ en 2024 et 2025.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 #### SOUS-ACTION
 
@@ -750,7 +730,6 @@ Cette sous-action a été mise en place en 2023 pour suivre les remboursements d
 En 2023, la dépense de la sous-action 11-06 s’élève à 0,5 Md€. Elle est estimée à 0,5 Md€ pour 2024 et 2025.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (13,2 %)
 
@@ -786,7 +765,6 @@ Cette sous-action regroupe les restitutions au titre des crédits d’impôt don
 Les dépenses de la sous-action s’établiraient à 6,6 Md€ en 2024, en légère baisse par rapport à 2023 (7,1 Md€), en raison principalement de la suppression en 2019 du crédit d’impôt en faveur de la compétitivité et de l’emploi, pour lequel les dépenses sont désormais résiduelles (0,1 Md€ en 2024 contre 1,1 Md€ en 2023). La dépense se stabiliserait à 6,7 Md€ en 2025, en l’absence de crédit d’impôt nouveau ayant une portée significative sur l’impôt sur les sociétés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 #### SOUS-ACTION
 
@@ -826,7 +804,6 @@ Cette sous-action retrace les remboursements de la taxe intérieure sur la conso
 Cette sous-action correspond à des transferts aux ménages et comptabilise l’acompte de 60 % versé en janvier au titre de certains crédits et réductions d’impôts. Cette avance, prévue à l’article 1665 bis du CGI, concerne les dispositifs suivants : crédit d’impôt pour l’emploi d’un salarié à domicile, crédit d’impôt pour la garde d’enfants de moins de 6 ans, crédit d’impôt pour les cotisations syndicales, réduction d’impôt pour les dons aux associations, réduction d’impôts pour frais d’hébergement en Ehpad, réductions d’impôt pour l’investissement locatif.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 La dépense s’est élevée à 5,6 Md€ en 2023. Elle est estimée à 5,8 Md€ pour 2024 et 5,7 Md€ en 2025. La diminution de la dépense prévue en 2025 serait due à la montée en charge du dispositif d’avance immédiate du crédit d’impôt lié à l’emploi d’un salarié à domicile, lequel est budgétairement enregistré sur la sous-action 200-12-10.
 
@@ -861,7 +838,6 @@ Cette sous-action correspond à des transferts aux organismes sociaux. Elle comp
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Cette action retrace principalement les dégrèvements liés à la gestion des produits de l’État, ainsi que des restitutions de trop-perçu, des intérêts moratoires, et des admissions en non-valeur.
 
@@ -888,7 +864,6 @@ Cette sous-action regroupe les dégrèvements recensés au titre des autres imp�
 Cette sous-action retrace aussi les décaissements de certains droits liés aux contentieux de série : les droits dégrevés dans le cadre des contentieux « OPCVM » et de certains contentieux « Précompte » y sont notamment comptabilisés. La dépense s’est élevée à 2,1 Md€ en 2023. En 2024, elle est prévue à 3,6 Md€, dont 1,9 Md€ au titre des contentieux de série (parmi lesquels 1,0 Md€ sont en attente de décisions de justice). En 2025, la dépense est estimée à 2,0 Md€ dont 1,1 Md€ au titre des contentieux de série.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -937,7 +912,6 @@ Cette sous-action regroupe les opérations de gestion diverse, telles que :
 La dépense s’est élevée à 1,4 Md€ en 2023 et est attendue à 1,2 Md€ en 2024. Cette diminution est due à de moindres remboursements d’amendes exceptionnelles, partiellement compensés par un surcroît d’annulations de crédits de fonds de concours. En 2025, la dépense est prévue à 0,9 Md€, en supposant un retour des annulations de fonds de concours à leur niveau usuel.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### SOUS-ACTION
 
@@ -976,7 +950,6 @@ La dépense s’est élevée à 0,1 Md€ en 2023 et est prévue à 0,1 Md€ en
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1005,7 +978,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 ##### INDICATEUR 1.1 : Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1038,14 +1010,12 @@ Au 31 décembre 2023, l’indicateur affiche un taux de 97,6 %, dépassant ainsi
 En dépit de la suppression de la taxe d’habitation sur les résidences principales à partir de 2023 (seuls les logements vacants et les résidences secondaires restant soumis à la taxe d’habitation), le nombre de réclamations traitées par les services locaux a fortement augmenté en 2023 par rapport à 2022 (+12 %). Cette hausse résulte notamment des difficultés rencontrées pour établir, via la nouvelle déclaration, la situation d’occupation de chaque bien au 1er janvier 2023. Ces difficultés provenaient essentiellement de propriétaires n’ayant pas correctement déclaré les occupants de leurs biens et de locataires n’ayant pas signalé leurs changements d’adresse dans leurs déclarations de revenus.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 Au premier semestre 2024, l’indicateur s’est établi à 95,4 % (contre 95,3 % à fin juin 2023). Ce léger progrès est atteint en dépit de l’augmentation marquée du nombre de réclamations, les services locaux de la DGFiP ayant dû statuer sur 115 000 cas de plus qu’au premier semestre 2023 (+38 %).
 
 Traditionnellement, deux tiers des flux de réclamation d’une année ont toutefois lieu au second semestre (consécutifs pour la plupart à l’émission des avis à compter de novembre). L’atteinte de la cible en 2024 est donc directement contrainte par le dynamisme des réclamations en fin d’année. Or, le nouveau dispositif déclaratif n’étant en vigueur que pour la deuxième année, le nombre d’erreurs déclaratives et de demandes de corrections pourrait rester important, même si un plan d’action a été mis en place par la DGFiP, incluant des évolutions applicatives et des actions de relance et de communication. Pour ne pas présager de l’appropriation par les propriétaires de biens immobiliers des obligations déclaratives concernant l’occupation de leurs biens, il convient de maintenir à 95,0 % la cible de l’indicateur 1.1 du programme 201 pour les années 2025 et suivantes.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1102,7 +1072,6 @@ Traditionnellement, deux tiers des flux de réclamation d’une année ont toute
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t134 pages=42 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : Présentation des crédits par titre pour 2024, 2025, 2026 et 2027
@@ -1135,7 +1104,6 @@ Traditionnellement, deux tiers des flux de réclamation d’une année ont toute
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ## Justification au premier euro
 
@@ -1158,7 +1126,6 @@ Traditionnellement, deux tiers des flux de réclamation d’une année ont toute
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1194,7 +1161,6 @@ Traditionnellement, deux tiers des flux de réclamation d’une année ont toute
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ### Justification par action
 
@@ -1225,7 +1191,6 @@ L’action retrace les dégrèvements et crédits d’impôts effectués sur la 
 - Les dégrèvements en matière de taxe professionnelle ou de CET destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à l’un des dispositifs précédents. La dépense de l’action 01 est fortement marquée par la suppression progressive de la CVAE. Le taux d’imposition de chacune des tranches déterminées en fonction du chiffre d’affaires selon les modalités prévues à l’article 1586 quater du CGI a été diminué de moitié pour 2023, puis doit être réduit, selon la LFI 2024, d’un quart par an pour arriver à une suppression définitive de la CVAE. Les abaissements de taux successifs de plafonnement ont été calibrés de manière à neutraliser l’impact de la réduction progressive du taux de CVAE.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 La dépense de l’action 01 s’est élevée à 1,9 Md€ en 2023. Avec la nouvelle imputation des restitutions de CVAE sur le programme 200, elle est prévue à 1,4 Md€ pour 2024, qui se décompose en 1,0 Md€ de plafonnement de la CET, 0,3 Md€ de dégrèvements accordés à la suite de réclamations contentieuses ou de demandes gracieuses et 0,0 Md€ de restitutions de TA-CVAE.
 
@@ -1266,7 +1231,6 @@ La dépense de l’action 02 s’est élevée à 2,1 Md€ en 2023. Relativement
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 #### SOUS-ACTION
 

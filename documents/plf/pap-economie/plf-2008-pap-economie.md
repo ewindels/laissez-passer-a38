@@ -75,7 +75,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Développement et régulation économiques Mission 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement et régulation économiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2008 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -126,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Développement et régulation économiques Mission 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -157,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique Programme n° 134 11 -->
 
 ## PROGRAMME 134
 
@@ -176,7 +172,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -201,7 +196,6 @@ Le développement des entreprises, en particulier petites et moyennes, des secte
 - disposer d’une batterie d’indicateurs qui couvrent de façon aussi équilibrée que possible les trois axes de performance que sont l’efficience, la qualité de service et l’efficacité socio-économique.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PROJET ANNUEL DE PERFORMANCES Programme n° 134 13 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -248,7 +242,6 @@ DRIRE.
 - INDICATEUR 10.1 : Mesure de la performance du site de vente en ligne "franceguide.com" - INDICATEUR 10.2 : Mesure des équivalents publicitaires des retombées presse et médias suscitées par l’action de Maison de la France à l’étranger
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 ## OBJECTIF 11 : Favoriser l’amélioration de l’offre touristique pour répondre aux attentes du marché et orienter la demande en accompagnant les démarches qualité
 
@@ -259,7 +252,6 @@ DRIRE.
 - INDICATEUR 12.1 : Amélioration de la part des bénéficiaires des chèques-vacances partant effectivement en vacances - INDICATEUR 12.2 : Effet multiplicateur des mesures fiscales en faveur des chèques-vacances sur les recettes fiscales induites
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique CRÉDITS DU PROGRAMME Programme n° 134 15 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -288,7 +280,6 @@ DRIRE.
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement des entreprises, des services et de l’activité touristique Programme n° 134 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p016-t254 pages=16 -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -313,7 +304,6 @@ DRIRE.
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique CRÉDITS DU PROGRAMME Programme n° 134 17 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -339,7 +329,6 @@ DRIRE.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement des entreprises, des services et de l’activité touristique Programme n° 134 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p018-t254 pages=18 -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -363,7 +352,6 @@ DRIRE.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique CRÉDITS DU PROGRAMME Programme n° 134 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -394,7 +382,6 @@ DRIRE.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises, des services et de l’activité touristique Programme n° 134 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## PRÉSENTATION DES DÉPENSES FISCALES1
 
@@ -723,15 +710,12 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique CRÉDITS DU PROGRAMME Programme n° 134 29 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises, des services et de l’activité touristique Programme n° 134 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que le chiffrage de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux » élargit la notion de « dépense fiscale » aux mesures dérogatoires applicables aux impôts directs locaux présentant un impact direct sur les ressources et les charges de l'État (mesures compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique CRÉDITS DU PROGRAMME Programme n° 134 29 -->
 
 <!-- tableau id=p029-t430 pages=29 -->
 - **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
@@ -787,7 +771,6 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises, des services et de l’activité touristique Programme n° 134 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p030-t596 pages=30 -->
 - **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
@@ -802,7 +785,6 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 134 31 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -847,7 +829,6 @@ Action n°11 (3,16%)
 Action n°12 (9,09%)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -880,7 +861,6 @@ La mise en œuvre du programme prend en compte les actions des collectivités te
 La mise en œuvre du programme associe la direction générale des entreprises (DGE) dans son ensemble et spécifiquement la direction de l’action régionale, de la qualité et de la sécurité industrielle (DARQSI), la direction générale du trésor et de la politique économique (DGTPE), notamment au travers de ses deux opérateurs UBIFRANCE et AFII, la direction du tourisme (DT), la direction du commerce, de l’artisanat, des services et des professions libérales (DCASPL), le Conseil général des mines (CGM) et le Conseil général des technologies de l’information (CGTI). Ces directions s’appuient sur les pôles “gestion publique et développement économique” créés auprès des préfets de région. Elles collectent et diffusent l’information dans leurs domaines de compétence, élaborent et proposent aux ministres les actions à conduire, veillent à leur bonne exécution, assurent l’élaboration des textes législatifs et réglementaires, entretiennent des relations avec les organisations représentatives du secteur.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 134 33 -->
 
 ## Organisation et fonctionnement
 
@@ -893,7 +873,6 @@ Action n°2 : Développement des PME, du commerce, de l’artisanat et des profe
 -une UO, placée sous la responsabilité du chef du service de la MiTEM en administration centrale, qui sert à financer le groupe des écoles des mines, et six UO locales placées sous la responsabilité des directeurs d’écoles en qualité d’ordonnateurs secondaires ; - une UO, placée sous la responsabilité du chef du service des technologies et de la société de l’information de la DGE, qui met en œuvre les financements du volet « Formation » du Groupe des écoles des télécoms (GET), de l’Ecole nationale supérieure d’électricité (Supélec) et de l'Ecole nationale supérieure de création industrielle (ENSCI). L’action 7 « Développement international et compétitivité des territoires » a pour objet l’information et le soutien aux entreprises françaises, et notamment aux PME, à l’étranger et participe à la promotion du territoire français auprès des sociétés étrangères susceptibles de s’y implanter. Elle se réalise au travers du BOP n°3, placée sous l’autorité de la DGTPE. Les crédits des opérateurs (Ubifrance et AFII), relèvent d’une UO. Deux BOP centraux sont définis pour la mise en œuvre de l’action 8 « Expertise, conseil et inspection » : le BOP n°7 dont le Conseil général des mines est responsable et le BOP n°8 dont le Conseil général des technologies de l’information est responsable. La DARQSI, au sein de la DGE, est responsable du BOP n°9 qui met en œuvre les actions 9, 10 et 11. Ces actions s’exécutent dans un BOP central qui comporte 5 UO qui correspondent à 24 UOL. L’organisation mise en place fait intervenir les services centraux et les DRIRE. En ce qui concerne l’action 9 « Développement industriel et métrologie », la DGE (service des politiques d’innovation et de compétitivité) anime et suit les actions conduites par les divisions « développement industriel » des 24 DRIRE. Dans le domaine de la métrologie, la DGE/DARQSI est chargée de l’élaboration de la réglementation au niveau national et s’appuie sur les divisions chargées des contrôles techniques dans les 24 DRIRE ; une organisation par pôles interrégionaux spécialisés, qui apportent leur soutien dans les domaines de la métrologie légale requérant des compétences très pointues, est en cours d’expérimentation.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Pour ce qui concerne les missions des DRIRE exercées sous l’autorité du ministre d’Etat, ministre de l’écologie, du développement et de l’aménagement durables, dans le cadre du décret n°2007-995 du 31 mai 2007, le programme comporte une action 10 « miroir » destinée à assurer une gestion optimale des moyens en personnel et en crédits des DRIRE qui leur sont alloués, pour répondre aux objectifs fixés par le MEDAD. Pour ce faire, le MEDAD transfère au programme en gestion les emplois et les crédits correspondants. Les divisions chargées de l’environnement, des contrôles techniques, de l’énergie et du sous-sol des 24 DRIRE mettent en œuvre, sous l’autorité des préfets de département pour les missions régaliennes, la politique et les directives métiers définies par le MEDAD en matière d’inspection des installations classées, d’énergie et de contrôles techniques de sécurité, et veillent au respect de ces directives. La DARQSI assure l’interface avec le MEDAD pour la définition de l’organisation mise en place dans les DRIRE dans ces domaines, et pour la gestion du personnel correspondant. L’action 11 « Soutien au réseau des DRIRE » concourt à la réalisation de l’ensemble des missions confiées par le MINEFE et par le MEDAD. En gestion 2008, le MEDAD procédera au transfert de la dotation en emplois et en crédits liée aux fonctions de soutien au réseau des DRIRE pour la quote-part correspondant aux missions relevant de son autorité. L’action 12 « Tourisme » a pour objet d’accroître l’activité touristique en France par la promotion de l’image touristique de la France notamment à l’étranger, l’adaptation des entreprises du secteur aux demandes de la clientèle, le développement de la qualité des produits touristiques. Elle vise en outre à favoriser l’accès de tous aux vacances. Cette action est mise en œuvre par la direction du tourisme avec un BOP central et par les 25 délégations régionales au tourisme lesquelles disposent chacune d’un BOP régional. Opérateurs
 
@@ -930,7 +909,6 @@ ACTION n° 11 : Soutien au réseau des directions régionales de l’industrie, 
 ACTION n° 12 : Tourisme
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 134 35 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -967,7 +945,6 @@ Ceux-ci visent à faciliter la création, le développement et la reprise d’en
 La mise en œuvre de l’action passe par des partenariats entre l'État et les collectivités locales, les organisations professionnelles représentatives du secteur et le tissu associatif œuvrant en faveur des entreprises. Les fonds européens peuvent participer au financement des actions menées par l’État et les collectivités territoriales.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## Opérateurs et acteurs les plus importants
 
@@ -1004,7 +981,6 @@ L’action est mise en œuvre par la direction générale des entreprises (DGE) 
 - la formalisation puis la diffusion d'informations stratégiques sous la forme d'études, de monographies, de normes, de recueil de bonnes pratiques ou de guides opérationnels, destinés à étayer leur veille en la matière. Ces documents sont pour la plupart accessibles sur les sites industrie.gouv.fr et minefe.gouv.fr ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 134 37 -->
 
 - l’encouragement, financier ou autre, à la réalisation de projets concernant un ensemble d’acteurs (actions collectives, projets coopératifs, appels à projet sur des thèmes stratégiques, réseaux d’accompagnement, groupement d’entreprises ou d’employeurs, ingénierie ou moyens techniques mis à disposition, actions sur l’attractivité des métiers, etc.). Partenariats et cofinancements
 
@@ -1035,7 +1011,6 @@ L’action poursuit deux priorités :
 L’action est mise en œuvre par la direction générale des entreprises (DGE) qui participe aux négociations communautaires relatives au cadre réglementaire des secteurs postal et des communications électroniques, et élabore les cadres réglementaires nationaux afférents, et participe aux travaux concernant les échanges internationaux dans le cadre de l’UPU et de l’UIT. Elle exerce la tutelle de La Poste et de l’Agence nationale des fréquences. En outre, elle sert de support au concours financier apporté par l’État à La Poste au titre du transport de presse. Partenariats et cofinancements
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 L’action de la DGE est relayée par divers services déconcentrés dont les directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE). Elle est complémentaire des interventions de l'agence de régulation des communications électroniques et des postes (ARCEP) qui relèvent du programme « Régulation et sécurisation des échanges de biens et de services ». Elle s'enrichit des résultats du programme « Recherche industrielle » de la mission « Recherche et enseignement supérieur ». Opérateurs
 
@@ -1054,7 +1029,6 @@ Ces établissements forment des ingénieurs possédant des compétences scientif
 - Les écoles des mines (5 327 élèves) et celles des télécommunications (4 706 élèves) offrent des formations spécialisées (à bac+6) conduisant à la délivrance de mastères, ainsi que des formations doctorales. Elles forment également des ingénieurs pour l’administration (ingénieurs des mines, ingénieurs des télécommunications, ingénieurs de l'industrie et des mines).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 134 39 -->
 
 SUPÉLEC accueille 1 844 étudiants dont 1 573 en formation d’ingénieur ou de master recherche, 214 doctorants et 93 en mastères spécialisés.
 
@@ -1067,7 +1041,6 @@ Toutes les écoles qui relèvent du MINEFE participent, comme opérateurs de l'�
 Les dotations (GET et écoles des mines) ou subventions (SUPÉLEC et ENSCI) versées aux écoles au titre du programme « Développement des entreprises, des services et de l’activité touristique » sont complétées par des ressources relevant de la mission interministérielle « Recherche et enseignement supérieur » et de la mission « Culture » pour l’ENSCI,  ainsi que par des ressources propres issues pour l’essentiel des droits et frais de scolarité, de la taxe d’apprentissage, de la formation continue financée par des tiers et de contrats de recherche passés avec les entreprises et les administrations. L’action est complémentaire de l'action « Recherche publique sur les technologies de base » du programme « Recherche industrielle » de la mission « Recherche et enseignement supérieur », les activités de formation des écoles s’appuyant sur leurs activités de recherche et de développement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## ACTION n° 06 Accompagnement des mutations industrielles
 
@@ -1084,7 +1057,6 @@ Pour les entreprises industrielles, l’action est mise en œuvre par la directi
 L’article L.321-17 du code du travail (article 76 de la loi du 18 janvier 2005) crée une obligation de revitalisation territoriale à l’égard des entreprises privées de plus de 1 000 salariés lorsqu’elles suppriment des emplois. Les entreprises doivent financer le développement local par voie de convention avec l’État. Leur intervention financière doit être égale à la valeur de deux SMIC par emploi supprimé. Elles agissent le plus souvent en recourant à un prestataire spécialisé dans la revitalisation territoriale. Plus généralement, l’accompagnement des mutations économiques doit être pris en compte, au niveau national, communautaire et international, dans l’élaboration du droit dans les secteurs du commerce, de la concurrence, de la sécurité, de l’environnement, de la normalisation, des aides d’État ou de la sécurité sociale. Un crédit de taxe professionnelle (article 1647 C sexies du code général des impôts) a été créé par la loi de finances 2005 au bénéfice des entreprises industrielles et de services implantées dans des bassins en grande difficulté au regard des délocalisations. Il a pour objet de soutenir l’emploi dans ces bassins. Depuis 2005, 70 zones d’emplois ont bénéficié du dispositif.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 134 41 -->
 
 ## Partenariats et cofinancements
 
@@ -1103,7 +1075,6 @@ La mission de l’établissement public industriel et commercial UBIFRANCE est d
 L’action est mise en œuvre par les opérateurs UBIFRANCE et AFII avec le concours de la direction générale du trésor et de la politique économique (DGTPE) qui mobilise à cet effet une partie des effectifs des directions régionales du commerce extérieur (DRCE) en région et des missions économiques à l’étranger, structures qui relèvent de l’action n°2 « Développement international de l’économie française » du programme 305 « Politique économique et de l’emploi ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Elle implique également la direction générale des entreprises (DGE) pour des rencontres technologiques bilatérales ou, avec l’appui des DRIRE, l’implantation de projets industriels en France. L’action recouvre deux types d’activités : 1° Le soutien au développement international des entreprises françaises et la définition de priorités géographiques ou sectorielles, qui passent par l’identification des attentes des entreprises et la connaissance du tissu économique des pays concernés, qui est une valeur ajoutée de première importance. Elle comporte les tâches suivantes :
 
@@ -1114,7 +1085,6 @@ Elle implique également la direction générale des entreprises (DGE) pour des 
 L’action a pour finalité d’éclairer les décideurs publics au moyen d’avis, d’audits et de contrôles. Cette action est mise en œuvre par le Conseil général des mines et le Conseil général des technologies de l’information dans le cadre de leurs attributions et compétences respectives. Le Conseil général des mines (CGM) est compétent dans les domaines de l’industrie, de l’énergie, des ressources minières et minérales et de l’utilisation du sous-sol, ainsi que pour toutes les activités, notamment en matière de développement économique, de formation, de recherche et de technologie, de sécurité industrielle et de risques technologiques, s’y rattachant. Il peut être appelé à conduire, pour le compte des ministres chargés des domaines correspondants, des missions d’information, des enquêtes ou des études ainsi que des missions d’inspection, de contrôle, d’audit, d’évaluation et d’expertise. Il assure notamment une mission permanente d’inspection des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) et des établissements publics placés sous la tutelle du ministre chargé de l’industrie et désignés par celui-ci. Il assure également la tutelle des écoles des mines, la gestion du corps interministériel des ingénieurs des mines et la rédaction en chef de la revue des Annales des mines. Le Conseil général des technologies de l’information (CGTI) est compétent en matière de technologies de l’information et, notamment, dans les domaines des télécommunications, des services postaux, de l’informatique, de l’électronique, de l’Internet, de l’audiovisuel et de l’espace. Il peut être appelé à conduire, pour le compte des ministres chargés des secteurs correspondants, des études ainsi que des missions d’information, d’inspection, de contrôle, d’audit, d’évaluation et d’expertise. Il assure la tutelle technique et pédagogique du groupe des écoles des télécommunications ainsi que la gestion du corps interministériel des ingénieurs des télécommunications. Il assure également le secrétariat général du conseil stratégique des technologies de l’information et le suivi des recommandations, propositions et avis de ce conseil stratégique. ACTION n° 09 Développement industriel et métrologie
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 134 43 -->
 
 10,4 %
 
@@ -1133,7 +1103,6 @@ S’agissant du volet développement industriel, les orientations générales d�
 -le soutien à l’innovation et à la diffusion des technologies, notamment au travers des pôles de compétitivité, - l’anticipation et l’accompagnement des mutations industrielles ; - la sensibilisation des PME aux problématiques du développement durable ; - l’accompagnement des démarches de développement des compétences. Les DRIRE effectuent des visites en entreprises, afin de connaître leurs besoins et leurs attentes (5 500 visites ont été effectuées en 2006). Elles mettent en œuvre les appuis de nature financière (actions collectives, etc) ou non financière, nécessaires à la réalisation de projets concernant un ensemble d’entreprises et de partenaires. Les actions collectives, en priorité destinées aux PME et aux entreprises de services à l’industrie, sont de deux natures : 1° des opérations de mobilisation autour de thèmes à forts enjeux tels que l’innovation, l’économie de l’immatériel, l’accès aux technologies de l’information et de la communication, l’intelligence économique, le développement durable, le capital humain et la GRH ; 2° des actions destinées à un projet commun spécifique présenté directement par des entreprises et jugé prioritaire pour leur développement, comme la préparation aux changements de normes, ou encore la diversification commerciale. S’agissant des aides individuelles aux entreprises, elles font l'objet, conformément à l'article 1er de la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, d'une expérimentation de délégation par l'État à un certain nombre de régions.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 L’accompagnement du développement des entreprises et des territoires et la connaissance du tissu industriel local reposent également sur la réalisation d’études thématiques et d’analyses stratégiques régionales, notamment sur les forces et faiblesses des territoires, largement diffusées. En outre, les DRIRE participent activement aux pôles “gestion publique et développement économique” constitués autour des préfets de région et pilotés par les trésoriers payeurs généraux ; elles ont la charge d’animer le volet développement économique de ces pôles. En ce qui concerne la métrologie, les dispositifs de contrôle mis en place reposent largement sur un système d’agrément ou d’habilitation d’opérateurs privés qui réalisent les vérifications de conformité des instruments pour le compte de l’Etat. L’action des services consiste alors à délivrer des décisions d’agrément ou d’habilitation sur la base de critères définis,  puis à procéder :
 
@@ -1150,7 +1119,6 @@ L’action vise à mettre en œuvre les missions des DRIRE exercées sous l’au
 - les contrôles techniques de sécurité dans les domaines des mines et carrières, des stockages souterrains, de la sécurité des barrages, des véhicules routiers, des équipements sous pression, des explosifs, des équipements utilisables en atmosphère explosible, de la distribution et de l’utilisation du gaz combustible, des canalisations de transport d’hydrocarbures, de gaz et de produits chimiques. Ces trois types de missions définissent trois sous-actions “miroirs” dans le cadre du présent programme ; deux d’entre elles (sous-actions 1 « installations classées » et 3 « contrôles techniques de sécurité » font référence au nouveau programme 181 « Protection de l’environnement et prévention des risques » (actions 1 « Prévention des risques et lutte contre les pollutions » et 4 « Contrôles techniques de sécurité ») ; la sous-action « énergie » fait quant à elle référence au nouveau programme 174 « Energie et matières premières » (action 1 « Politique de l’énergie et des matières premières ») .
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 134 45 -->
 
 ## Partenariats et cofinancements
 
@@ -1171,7 +1139,6 @@ Les bénéficiaires sont les agents des DRIRE en charge des missions confiées p
 L’action est mise en œuvre, dans chaque DRIRE, par les équipes du secrétariat général. La fonction de pilotage et de coordination exercée par le secrétariat général des DRIRE de la DARQSI contribue à l’amélioration continue des prestations des SG des DRIRE en organisant des échanges de bonnes pratiques et en veillant à la professionnalisation du contrôle de gestion du réseau. ACTION n° 12 Tourisme
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises, des services et de l’activité touristique Programme n° 134 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 9,1 %
 
@@ -1188,7 +1155,6 @@ L’amélioration des prestations dans le secteur du tourisme est un axe central
 L'administration du tourisme continuera son effort pour favoriser le départ en vacances des personnes en difficultés. Ainsi, depuis 2001, le ministère chargé du tourisme développe un dispositif de labellisation des établissements et sites touristiques pour les rendre accessibles aux personnes handicapées. En 2008, le développement de ce dispositif, mobilisateur pour les professionnels du tourisme, et son articulation avec les dispositions de la loi du 11 février 2005 relative à la mise en accessibilité des équipements ouverts au public seront réalisés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 134 47 -->
 
 En outre, l'Agence nationale pour les chèques-vacances (ANCV) est chargée de développer l'accès aux vacances et aux loisirs pour tous et ainsi contribuer à l'insertion citoyenne. Cet établissement public assure ainsi :
 
@@ -1199,7 +1165,6 @@ Afin de mettre en œuvre la politique définie, le ministère chargé du tourism
 -une administration centrale ; - vingt-cinq délégations régionales au tourisme ; - deux opérateurs : le GIE Maison de la France et le GIP ODIT-France.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1220,7 +1185,6 @@ Cet objectif porte sur les aides et les dispositifs d’accompagnement mis en œ
 Précisions méthodologiques : Mode de calcul : moyenne de la variation de la valeur ajoutée des entreprises aidées par OSEO-Garantie moins moyenne de la variation de la valeur ajoutée de l’ensemble des entreprises. L’indicateur est calculé sur l’ensemble des entreprises ayant bénéficié d’une garantie vivantes deux ans plus tard et dont la valeur ajoutée est connue pour ces deux années. L’indicateur pour l’année N est le taux de variation à deux ans de la valeur ajoutée entre les années N-4 et N-2. Source des données : OSEO-Garantie et base DIANE. * anciennement OSEO-Sofaris
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 49 -->
 
 ## INDICATEUR 1.2 : Taux de survie des entreprises aidées
 
@@ -1252,7 +1216,6 @@ Source des données : recensement interne à OSEO-Garantie (entreprises aidées)
 - Sous-indicateur c) : taux de survie à 3 ans des entreprises aidées dans le cadre des mutations industrielles. Le sous-indicateur porte sur les entreprises concernées par le dispositif d’anticipation et d’accompagnement des mutations industrielles. Mode de calcul : le sous indicateur comporte, au dénominateur, le nombre d’entreprises soutenues par le dispositif d’anticipation et d’accompagnement des mutations industrielles au cours de l’année n-3 et, au numérateur, le nombre des mêmes entreprises toujours en activité au cours de l’année n. Source des données : la liste des entreprises accompagnées sera dressée par les délégataires de service public de la DSP de revitalisation territoriale, notamment en fonction des tableaux de bord d’activité sur les opérations en cours.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## OBJECTIF n° 2 : Améliorer la qualité et l’efficacité du soutien aux entreprises à l’exportation
 
@@ -1284,7 +1247,6 @@ UBIFRANCE et le réseau international du MINEFE participent en étroite synergie
 [^2]: 2 Afrique du Sud, Algérie, Allemagne, Brésil, Canada, Chine, Corée du Sud, États-Unis, Hongrie, Israël, Inde, Italie, Japon, Malaisie, Maroc, Mexique, Pays-Bas, Pologne, République Tchèque, Royaume-Uni, Russie, Taiwan, Thaïlande, Turquie et Tunisie.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 51 -->
 
 Afin d’éviter les doubles comptabilisations, les entreprises clientes sont décomptées sur la base du numéro SIRET, pour les entités domiciliées en France, et de l'identifiant de l'entreprise, indiqué sur la base de données ATHENA de la DGTPE, pour les entreprises à l’étranger (ou à défaut sur la raison sociale) à l'exclusion des prestations correspondant à la vente d'ouvrages de tiers par UBIFRANCE. Source des données : DGTPE et UBIFRANCE. La collecte des données de base est réalisée par le système automatisé de gestion et d’information interne à la DGTPE et d'UBIFRANCE. La périodicité de la mesure est trimestrielle. Le calcul est effectué sur les douze derniers mois sur la base de la date d'émission de la facture en dédoublonnant les données.
 
@@ -1303,7 +1265,6 @@ Précisions méthodologiques : Mode de calcul : l’unité de mesure du niveau d
 Les formations supérieures dispensées en France sont une des clés de la position de notre pays dans le monde au cours des années à venir. Pour contribuer au rayonnement de la France et développer des liens culturels solides nécessaires à la compréhension entre les peuples et favorables à un développement économique maîtrisé, il convient non seulement d'offrir des formations de haut niveau aux jeunes Français pour leur permettre d'affronter les conditions sévères d’un monde de plus en plus compétitif, mais aussi d’être capables d’attirer les meilleurs éléments étrangers (enseignants et étudiants). Les indicateurs de performance associés à cet objectif répondent aux exigences de bonne gestion des deniers publics (indicateur n°1 et n°4), de formations adaptées aux besoins des entreprises (indicateur n°2) et de qualité de la formation dispensée (indicateur n°3). La productivité des formations dispensées par les écoles rattachées au programme constitue une exigence importante de bonne utilisation des deniers publics. L’indicateur n°1 porte, en conséquence, sur la progression de la productivité des formations. La réponse aux besoins des entreprises peut s’évaluer par le taux de placement des élèves diplômés ou des stagiaires. Ces éléments sont déterminés par la qualité de l’enseignement dispensé, l’efficacité des dispositifs de prospection auprès des employeurs potentiels, l’adéquation entre la formation dispensée et les attentes des partenaires, la qualité des relations avec les acteurs économiques locaux, nationaux ou internationaux et enfin le niveau de confiance que ces acteurs accordent aux formations mises en place. C’est l’objet du deuxième indicateur.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 La qualité de l’enseignement et de la recherche pratiquée dans les établissements d'enseignement supérieurs du programme peut être mesurée indirectement par le taux d’étudiants étrangers (indicateur n°3). L’attractivité des écoles d’ingénieurs relevant de la tutelle du ministère de l’économie, des finances et de l’emploi dépend de leur activité de recherche, du niveau général de recrutement, de la qualité du corps enseignant et de leur positionnement à l’international. Les diplômés de ces écoles sont de plus en plus amenés à opérer dans un contexte international auquel ils doivent être bien préparés. Il importe, qu’outre des stages à l’étranger, ils bénéficient au sein même des écoles d’un environnement international de qualité. Cet environnement résulte de l’accueil en nombre significatif d’étudiants et d’enseignants étrangers, provenant généralement d’universités partenaires où nos propres élèves et enseignants vont passer une partie de leur cursus. La capacité des écoles d’ingénieurs du programme à développer leurs ressources propres (c’est-à-dire autres que budgétaires) fait l’objet de l’indicateur n°4.
 
@@ -1344,7 +1305,6 @@ Précisions méthodologiques : Mode de calcul : a) nombre d’élèves diplômé
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 53 -->
 
 Précisions méthodologiques : Mode de calcul : nombre d’élèves étrangers diplômés au cours de l’année n / nombre total d’élèves inscrits dans les écoles d’ingénieurs relevant du programme au cours de la même année. Source des données : statistiques des écoles.
 
@@ -1375,7 +1335,6 @@ La mise en œuvre de mesures de simplifications administratives en direction des
 Précisions méthodologiques : Mode de calcul : pourcentage de personnes répondant d’accord ou tout à fait d’accord à la question : “ Êtes-vous tout à fait d'accord, d'accord, pas d'accord ou pas d'accord du tout, avec l’opinion suivante : Il est difficile de créer sa propre affaire à cause de la complexité des procédures administratives ”. Source des données : FLASH EUROBAROMETRE. “ L'esprit d'entreprise ”, sondage téléphonique réalisé par l’institut Gallup pour le compte de la Commission des Communautés européennes, auprès d’un échantillon national de 500 personnes, représentatif de la population âgée de 15 ans et plus. Le caractère non régulier de cette enquête d’opinion (il n’y en a pas eu en 2005, par exemple) ne permet pas d’avoir des éléments à date fixe comparables d’une année sur l’autre.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## OBJECTIF n° 5 : Renforcer la capacité des PME à accéder aux technologies productives et organisationnelles et à l’information
 
@@ -1406,7 +1365,6 @@ Précisions méthodologiques : Source des données : les données relatives au f
 - A l’inverse, une cible trop élevée inciterait à une quote-part limitée apportée par les DRIRE, ce qui entraînerait un saupoudrage des crédits sans effet véritablement incitatif et tendrait à signifier que les financements DRIRE sont peu utiles. Élément de contexte complémentaire à l’indicateur : le nombre des PME accompagnées dans le cadre d’actions collectives, rapporté au nombre des PME de la région, fait l’objet d’un suivi particulier, dans chaque région et au niveau national. La cible de ce ratio est fixée à 20 % en moyenne nationale annuelle, ce qui traduit le fait qu’en quelques années, une part importante des entreprises d’une région se sera approprié les enjeux du développement et de la compétitivité, et aura adhéré à une démarche collective de progrès. Le suivi de ce ratio est donc assuré en complément de l’indicateur. OBJECTIF n° 6 : Maintenir ou réduire le coût de l’inspection des installations classées, dans le respect des objectifs fixés par le programme "Protection de l’environnement et prévention des risques" de la mission "Ecologie, développement et aménagement durable"
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 55 -->
 
 Le programme gère, pour le compte du ministère de l’écologie, du développement et de l’aménagement durables, les crédits (personnel et fonctionnement) destinés aux DRIRE pour réaliser l’inspection des installations classées. Il convient que ces moyens soient gérés de façon optimale. Le présent objectif est donc de maintenir ou réduire le coût de l’inspection des installations classées, dans le respect des objectifs fixés par le responsable du programme « Protection de l’environnement et prévention des risques » de la mission « Écologie, développement et aménagement durables ». Pour atteindre cet objectif, un indicateur est défini pour mesurer l’efficacité de la gestion, en particulier des frais de fonctionnement liés à l’inspection des installations classées ; cet indicateur traduit le coût de fonctionnement complet d’une inspection, en rapportant le coût total annuel (masse salariale, mais aussi coût en matière de formation, loyers, entretien des bâtiments, déplacement, informatique, etc.) de l’action « Prévention des nuisances et des risques industriels », au nombre total pondéré des contrôles des installations classées effectués par les DRIRE. Pour atteindre la cible fixée, les moyens mis en œuvre comprennent :
 
@@ -1427,7 +1385,6 @@ Le programme gère, pour le compte du ministère de l’écologie, du développe
 Précisions méthodologiques : Les résultats de l’indicateur seront obtenus de façon définitive une fois par an à la clôture de l’exercice budgétaire. Des résultats intermédiaires pourront être calculés afin de piloter l’action en cours d’année. Mode de calcul : l’indicateur prend en compte les dépenses de fonctionnement courant, les crédits de personnel affectés directement à l’action mais également les dépenses support qui seront ventilées, soit au prorata des m² occupés par les services concourant à l’action s’il s’agit de dépenses immobilières, soit au prorata des ETP de l’action pour les autres natures de dépenses. Source des données : les données sur les dépenses de fonctionnement seront issues de l’application “Guépard” des DRIRE qui permet d’affecter chaque dépense à une action ou une sous-action. Les données obtenues sont rapprochées de l’application comptable interministérielle “ Accord ”, de manière à en vérifier l’exactitude. Les données relatives aux ETP sont extraites de l’application informatique “ Temporel ” de décompte des unités d’œuvre. Les données relatives au total de contrôles des installations classées seront fournies par le MEDAD à partir de son application métier “ Gidic ” qui permet d’enregistrer les inspections réalisées. Les contrôles des installations classées sont définis par le MEDAD ; ils consistent à examiner tout ou partie des prescriptions applicables à un établissement, et peuvent porter sur des thèmes ou des unités précis, dans un cadre formalisé et, le cas échéant, selon un programme préétabli. Une visite d’inspection peut être “ approfondie ”, “ inopinée ” ou “ courante ” ce qui, selon ces critères, nécessite d’y consacrer plus ou moins de temps. Pour prendre en compte cette différence, le dénominateur de l’indicateur est la somme des visites réalisées pondérées (exemple : la visite d’inspection approfondie des établissements SEVESO 2 est assortie d’une pondération égale à 3).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## OBJECTIF n° 7 : Assurer un niveau approprié d’exactitude et de fiabilité des instruments de mesure réglementés
 
@@ -1458,7 +1415,6 @@ Précisions méthodologiques : Mode de calcul : nombre d’instruments trouvés 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 57 -->
 
 L'erreur relative moyenne du parc des EMR est déduite des données fournies à la DARQSI par les organismes vérificateurs agréés. Le volume total annuel national des carburants et le prix unitaire moyen sont déduits des données fournies par la base PEGAZE de la DGEMP et par la base du CPD P (Comité Professionnel Du Pétrole). OBJECTIF n° 8 : Optimiser la gestion des moyens, en limitant le coût de la fonction soutien des DRIRE
 
@@ -1487,7 +1443,6 @@ Précisions méthodologiques : il s’agit de la moyenne des résultats de l’i
 - au dénominateur : total des ETPT de la DRIRE. Ce ratio est ramené à l’ETPT, le calcul de ces ETPT ne prenant pas en compte les MADS issus de l’opération d’externalisation des contrôles périodiques des poids lourds (dans la mesure où ils n’interviennent pas dans le cadre du présent programme), mais intègrent en revanche les agents des délégations de l’ASN en régions (qui sont hébergés par la DRIRE et bénéficient globalement des prestations fournies par la fonction soutien), ainsi que les MADE dont la DRIRE assure la gestion. Les données relatives au coût de la fonction soutien et au budget exécuté global des DRIRE sont issues de l’application “ Guépard ” qui permet de suivre l’exécution de la dépense dans le réseau des DRIRE. Cette application dispose d’un module permettant d’assurer la ventilation et le suivi analytique de la dépense par action. Les données ainsi obtenues sont rapprochées des applications comptables interministérielles “ Accord ” et “ India LOLF ” pour en vérifier la cohérence. L’indicateur est suivi régulièrement (points d’étape trimestriels) et consolidé définitivement en fin d’exercice budgétaire. Les données relatives aux ETPT sont extraites de l’application informatique “ Temporel ” de décompte des unités d’œuvre.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## OBJECTIF n° 9 : Augmenter la capacité des opérateurs du ministère chargé du tourisme à mobiliser des partenariats financiers
 
@@ -1539,7 +1494,6 @@ Le rapport (montant du financement des partenaires / montant total des études e
 Afin de neutraliser les variations importantes qui pourraient se manifester d’une année sur l’autre pour des raisons non imputables directement à ODIT-France, l’indicateur est calculé en prenant une moyenne glissante de 3 années, comprenant les données afférentes aux années n, (n-1) et (n-2).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 59 -->
 
 ## OBJECTIF n° 10 : Attirer et fidéliser un nombre croissant de touristes étrangers susceptibles de contribuer à l’augmentation des recettes touristiques
 
@@ -1574,7 +1528,6 @@ La révision à la baisse de la prévision 2007 est due à un démarrage plus le
 L’élaboration d’un quatrième sous-indicateur relatif à la valeur du chiffre d’affaires généré est en cours et pourra figurer dans le PAP 2009.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## INDICATEUR 10.2 : Mesure des équivalents publicitaires des retombées presse et médias suscitées par l’action de Maison de la France à l’étranger
 
@@ -1601,7 +1554,6 @@ Le troisième sous-indicateur est calculé, pour la prévision 2008 et la cible,
 Afin de favoriser le développement du secteur du tourisme et de ses emplois, il est essentiel que les professionnels du tourisme adaptent leur offre à l’exigence de qualité exprimée par la clientèle. C’est pourquoi le ministère chargé du tourisme et ses organismes associés ont décidé d’accompagner les démarches qualité entreprises par les professionnels du secteur, d’une part, en les sensibilisant à la nécessité de s’engager dans des démarches qualité conformes au plan « Qualité Tourisme » et, d’autre part, en les conseillant sur les modalités concrètes d’adaptation de l’offre à la demande. Dans un premier temps, la marque « Qualité Tourisme » concernera les activités professionnelles et notamment l’hôtellerie, la restauration, les cafés-bars-brasseries, les résidences de tourisme, les campings, les offices de tourisme, les meublés de tourisme, les agences de voyages et les activités de transport, les palais et salle de congrès, les meublés, les chambres d’hôtes et les villages de vacances. Cependant, un produit touristique n’est pas seulement constitué d’hébergement et de restauration. Une seconde phase du plan « Qualité Tourisme » devrait être développée pour les activités de loisirs et les lieux de visite. Ainsi, le plan « Qualité Tourisme » voulu par le Gouvernement devrait couvrir à terme non seulement les professions du tourisme mais aussi l’ensemble des activités.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 61 -->
 
 ## INDICATEUR 11.1 : Corrélation entre l’action sur l’offre et la satisfaction de la clientèle
 
@@ -1671,7 +1623,6 @@ Grâce aux conventions qui sont établies avec les délégataires de la marque �
 4) Le taux d’occupation annuel moyen des campings Qualité Tourisme est de 39,4 %, pour un taux annuel moyen de 31,4 % pour l’ensemble des campings.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## OBJECTIF n° 12 : Expérimentation sur l’évaluation de l’impact des mesures fiscales en faveur de l’Agence nationale pour les chèques-vacances
 
@@ -1710,7 +1661,6 @@ Précisions méthodologiques En 2006, le montant des exonérations fiscales lié
 Source de données : Extrait d’une enquête BVA pour le compte de l’ANCV.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 63 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1754,7 +1704,6 @@ Source de données : Extrait d’une enquête BVA pour le compte de l’ANCV.
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## ÉVOLUTION DES EMPLOIS
 
@@ -1784,7 +1733,6 @@ C’est à partir de la répartition ci-dessus, plus fidèle à la réalité, qu
 Toutes catégories confondues, 87 départs définitifs sont prévus, dont 48 au titre des départs en retraite et 39 au titre des autres départs définitifs. Les dates moyennes de sortie sont estimées à juillet pour les agents de catégorie A+ et A et à juin pour les agents de catégorie B et C.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 65 -->
 
 <!-- tableau id=p065-t143 pages=65 -->
 - **Titre** : HYPOTHESES D’ENTREES
@@ -1829,7 +1777,6 @@ Un GVT négatif de 0,3 M€ euros représente l’économie naturelle due à l�
 Le périmètre du programme « Développement des entreprises, des services et de l’activité touristique » a considérablement été modifié par rapport à la présentation réalisée dans le cadre du Projet annuel de performance 2007. En effet, les crédits et les effectifs de la direction générale de l’énergie et des matières premières (DGEMP) retracés dans le PAP 2007 à l’action n°01 « Politique de l’énergie et des matières premières » ont été transférés sur le programme 174 « Energie et matières premières » du ministère de l’Ecologie, du développement et de l’aménagement durables (MEDAD). En outre, les effectifs de la direction générale du trésor et de la politique économique (DGTPE) portés en 2007 sur l’action n°07 « Développement international de l’économie française » sont inscrits désormais sur le programme 305 « Politique économique et de l’emploi ». Seuls les crédits destinés aux opérateurs (Ubifrance et AFII), aux contrats de plan Etat-Régions et la subvention à l’association « Partenariat France » sont portés sur l’action n°07 « Développement international et compétitivité des territoires » de ce programme. Désormais, les effectifs des différentes actions du programme se déclinent de la manière suivante :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - le plafond d’emplois de la direction du commerce, de l’artisanat, des services et des professions libérales (DCASPL) inscrit sur l’action n°02 du programme a été reconduit en 2008, à savoir 193 ETPT ;
 
@@ -1850,7 +1797,6 @@ Le périmètre du programme « Développement des entreprises, des services et d
 Le PLF 2008 a été construit avec l’hypothèse d’une valeur du point fonction publique identique à celle de 2007 (valeur du point au 1er février 2007 : 54,4113 €). Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4%) est de 4,72 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de  0,66 M€. Le montant de la contribution employeur au compte d’affectation spéciale « pensions » est estimée à 44,26 M€, au titre des pensions des personnels civils (taux de 55,71%), des personnels militaires (taux de 103,85 %) et de l’allocation temporaire d’invalidité (taux de 0,31%). La contribution versée au titre de la subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l’Etat (FSPOEIE) est estimée à 0,02 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 67 -->
 
 ## PRINCIPALES MESURES CATEGORIELLES
 
@@ -1883,7 +1829,6 @@ Les crédits du titre 2 qui lui sont consacrés sont inscrits au sein du program
 - les subventions interministérielles pour séjours d’enfants : 0,43 million d’euros de dépenses en 2006 pour 8 717 bénéficiaires et 80 702 jours subventionnés (colonies de vacances, centres de loisirs, séjours linguistiques notamment, hors séjours en centres de vacances, centres aérés et résidences de vacances proposés par les services d’action sociale du MINÉFI) ; il s’agit d’une prestation interministérielle à réglementation commune sous plafond de ressources mais comportant des critères d’attribution propres à chaque ministère.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1926,7 +1871,6 @@ pour 2008
 [^52]: 52 259 032 94 241 044
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 69 -->
 
 <!-- tableau id=p069-t173 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1949,7 +1893,6 @@ pour 2008
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2002,7 +1945,6 @@ Dépenses d’intervention - Transferts aux entreprises (catégorie 62) : 143,29
 ## I. La branche « Soutien au développement des PME ».
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 71 -->
 
 Les crédits de la branche soutien au développement des PME retracent la politique menée en la matière par la DCASPL. Cette politique peut se décliner en quatre axes principaux. 1 - Favoriser l’initiative économique (109 788 264 € en AE  et  89 788 264 en CP). a) Le Fonds d’intervention pour les services, l’artisanat et le commerce (80 M€ en AE et 60 M€ en CP).
 
@@ -2019,7 +1961,6 @@ Les actions développées dans ce cadre visent au développement de l’offre d�
 - L’ISM (Institut supérieur des métiers) a pour objet : * d’organiser la formation et le perfectionnement des agents de développement économique, des cadres de l’artisanat ainsi que de ses élus en fonction au sein des chambres de métiers et des organisations professionnelles ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 * de développer la recherche sur l’évolution du secteur des métiers ; * de construire et animer un réseau de compétences pour assurer l’adaptation des innovations technologiques au secteur de l’artisanat, et d’étudier les modes de diffusion de ces innovations dans ces entreprises ; * d’assurer le secrétariat de la commission nationale des entreprises du patrimoine vivant (EPV) ainsi que l’instruction des demandes (loi du 2 août 2005 en faveur des PME et décret du 23 mai 2006 relatif à l’attribution du label « EPV »). Pour 2008, le concours financier de l'Etat est fixé à 2 780 000 €.
 
@@ -2036,7 +1977,6 @@ Les actions développées dans ce cadre visent au développement de l’offre d�
 - Les CFA (centres nationaux de formation des apprentis) reçoivent des subventions soit de fonctionnement (charges salariales et frais de fonctionnement) soit pour financer des projets innovants : * l'ITEMM - Institut technologique européen des métiers de la musique, dont le concours de l’État a été fixé à 6,72% des dépenses estimées, soit 145 000 € ; * le CERFAV - Centre européen de recherche et de formation aux arts verriers, dont le concours financier de l’État a été fixé à 15% du total des dépenses estimées, soit 35 000 € ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 73 -->
 
 * le Centre de formation des apprentis des facteurs d'orgue d’Eschau, dont le concours financier de l’Etat a été fixé à 15% du total des dépenses estimées, soit 40 000 €.
 
@@ -2049,7 +1989,6 @@ La DCASPL soutient les réseaux d’appui aux entreprises dans les domaines de l
 Ces aides permettent d’appuyer les actions qui contribuent à fédérer les initiatives de différents partenaires socioprofessionnels. Elles sont versées aux organisations professionnelles nationales du commerce, de l’artisanat et de la distribution pour accompagner des actions à vocation nationale à destination des chefs d’entreprises pour pérenniser l’entreprise, et à destination des jeunes dans le cadre de la valorisation des métiers de ces secteurs. Ces actions sont composées d’études et d’opérations de promotion dont on attend un effet de levier substantiel pour renforcer l’attractivité des professions concernées.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 h) Le soutien aux métiers d’art (1 500 000 € en AE = CP). Un soutien particulier est apporté au secteur des métiers d'art pour répondre à leurs spécificités et aux facteurs qui ont contribué à fragiliser les entreprises (contraintes de marché et exigence de productivité, raréfaction voire disparition de certains matériaux, évolution des modes de vie etc.). Cette politique s'articule essentiellement autour du soutien à la Société d'encouragement des métiers d'art (SEMA) qui mène, pour le compte de l'Etat, une action renforcée en matière de formation et d'information, d'appui technique aux collectivités territoriales et de promotion de ces métiers. i) Les aides aux organismes en restructuration (300 000 € en AE = CP). Ces aides ont pour vocation à soutenir des chambres de métiers et de l’artisanat principalement implantées dans les départements d'outre-mer. La population artisanale dans ces départements est très faible, de sorte que le produit de la taxe pour frais de chambres est largement insuffisant pour équilibrer leurs budgets. Les aides accordées peuvent se traduire sous la forme d’un soutien à la trésorerie des chambres de métiers, notamment par reconstitution de leur fonds de roulement et par accompagnement de plans sociaux. j) Les études (200 000 € en AE = CP).
 
@@ -2060,7 +1999,6 @@ Les crédits destinés au fonctionnement de ces deux catégories de commissions 
 - L’aide au départ. L’aide au départ, à caractère social, est destinée aux artisans ou aux commerçants âgés qui, arrivant à l’âge de la retraite, voient leur entreprise dépréciée et éprouvent des difficultés à trouver un repreneur. Elle permet aux chefs d’entreprises individuelles artisanales et commerciales qui envisagent de cesser leur activité professionnelle de bénéficier d’une indemnité de départ, sous conditions de ressources, d’âge et de durée d’affiliation au Régime Social des Indépendants (RSI). Depuis 2005, le nombre de bénéficiaires de cette aide est relativement stable (sont attribuées environ 3 400 aides par an).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 75 -->
 
 - La prime de transmission. La prime de transmission a été créée à compter du 1er janvier 2006 par la loi n°2005-882 du 2 août 2005 en faveur des PME. Ce dispositif vise à octroyer une prime d’un montant forfaitaire de 1 000 € au cédant d’un fonds de commerce pour lui permettre d’assurer le tutorat de son successeur. Destinée à favoriser la transmission des petites entreprises et à améliorer leur taux de survie à long terme, elle a un caractère économique et n’est pas cumulable avec l’indemnité de départ. Sa mise en place effective a eu lieu en 2007 avec les décrets d’application de la loi précitée. Le nombre de primes à verser en 2008 est estimé à 3 500. 4 – Bonifications d’intérêts (500 000 € en AE = CP). Ce dispositif est en voie d’extinction (2008 devrait être la dernière année d’un encours de prêts achevé en 2000). La charge de bonification est destinée à couvrir l’écart entre le montant annuel des intérêts supportés par les bénéficiaires de prêts bonifiés artisans et le taux de refinancement des établissements de crédit. Le montant des bonifications est déterminé sur la base des justifications comptables communiquées par les banques suite à l’établissement de leur bilan. II. Les crédits de la branche « Garanties financières aux entreprises » sont fixés à 2 000 000 € en AE et CP. Cette branche retrace les interventions : 1) des divers dispositifs de garanties pour 2 000 000 € ;
 
@@ -2069,7 +2007,6 @@ Les crédits destinés au fonctionnement de ces deux catégories de commissions 
 OSEO-GARANTIE est un établissement du groupe OSEO dont la mission est de garantir des prêts accordés aux PME. Le groupe OSEO, créé en 2005 est l’un des piliers de la politique du gouvernement dans l’accompagnement de la croissance des PME et dans la diffusion de l’innovation. Il est issu du rapprochement entre deux organismes publics accordant des aides ou octroyant des financements aux PME : l'Agence nationale de valorisation de la recherche (ANVAR) et la Banque du développement des PME (BDPME). Ce rapprochement a été décidé par le gouvernement afin, d'une part, de rationaliser le dispositif de soutien public aux PME et, d'autre part, de favoriser le développement des entreprises innovantes ainsi que la diffusion de l'innovation dans les PME en alliant l'expertise technique de l'ANVAR, désormais OSEO Innovation et les ressources et compétences financières de la BDPME, désormais OSEO Financement. La volonté du gouvernement d'agir en faveur de l’innovation technologique et industrielle, facteur de croissance, s’est notamment concrétisée par les « plans innovation » dont une des principales mesures fut la création du dispositif de soutien aux projets de jeunes entreprises innovantes, la création de l’Agence de l’innovation industrielle (AII) et le doublement des moyens d’intervention d’OSEO Innovation entre 2005 et 2007. L’AII et le groupe OSEO sont désormais rapprochés afin de recentrer l’action publique en faveur de la recherche et du développement vers les entreprises de taille intermédiaire. Du fait de leur réactivité et de leur capacité de progression, les PME constituent une catégorie d’acteurs spécifiques, moteurs de l’innovation industrielle globale. Toutefois leur taille réduite et leur plus grande exposition au risque constituent des faiblesses qui limitent fortement leur accès aux financements privés classiques et donc leur développement. Ces limites peuvent être compensées par des interventions appropriées de l’État. Les modalités et les conséquences du rapprochement entre l’AII et le groupe OSEO, notamment en termes de structure et de fonctionnement, sont en cours de définition et ne peuvent donc être détaillées à ce stade. En 2008 OSEO Garantie disposera d’un budget d’intervention de 280 M€.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p076-t151 pages=76 -->
 - **Titre** : ACTION n° 03 : Environnement et compétitivité des entreprises industrielles
@@ -2106,7 +2043,6 @@ OSEO-GARANTIE est un établissement du groupe OSEO dont la mission est de garant
 Les dépenses de fonctionnement relevant de cette action sont fixées à 53 538 100 € en AE = CP. Ces dépenses regroupent des dépenses de fonctionnement autres que de personnel et des subventions pour charges de services publics. Les dépenses de fonctionnement autres que de personnel (catégorie 31) s’élèvent à 5 200 000 € en AE = CP. Il s’agit d’une dotation destinée à renforcer la capacité d’expertise de l’administration en recourant à des prestataires de service extérieurs. Ces crédits permettent de financer des études industrielles ou sur l’environnement économique des entreprises, et d’acquérir des bases de données « multiclients ». Sont également réalisés, des analyses ou des expertises technico-économiques ainsi que des diagnostics d'entreprises. Une quarantaine d’études sont financées chaque année pour des montants variant de 30 000 à 150 000 €. Les expertises sont commandées en fonction des besoins, leur montant varie de 1 000 à 4 000 € en moyenne. Afin de contribuer à la surveillance du marché et des produits, des contrôles et essais seront confiées à différents laboratoires. 200 000 € sont prévus à cet effet. Enfin, les remboursements de personnel mis à disposition par des personnes morales autres que l’Etat sont financés à partir de cette action pour un montant d’environ 360 000 €. Le montant des subventions pour charges de service public (catégorie 32) est de 48 338 100 € en AE = CP. Il s’agit de dotations de fonctionnement et d’investissement versées au Laboratoire national de métrologie et d’essais (LNE) pour 31 256 591 €, et à l’Association française de normalisation (AFNOR) pour 17 081 509 €, en contrepartie de leurs missions de service public en faveur du développement de la normalisation, de la certification, de la métrologie et, de façon générale, de la promotion de la qualité dans les entreprises. Des éléments de justification complémentaires apparaissent dans la partie « Opérateurs » consacrée à ces organismes.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 77 -->
 
 <!-- tableau id=p077-t191 pages=77 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2122,7 +2058,6 @@ Les dépenses d’intervention de l’action sont fixées à 68 778 111 € en A
 Les subventions attribuées aux centres techniques industriels (CTI) et aux organismes assimilés leur permettent de mettre en œuvre, au profit de l’ensemble des entreprises de leur ressort, des actions de promotion de l’industrie, de contribuer à l’évolution des structures productives et à la diffusion des progrès techniques, de favoriser l’adaptation des entreprises aux besoins du marché, d’encourager les progrès de la normalisation et de la qualité des produits dans leurs domaines de compétences. Les organismes bénéficiant d’une subvention sont le C.T.I.F. (Centre technique des industries de la fonderie) ; l’I.F.T.H. (Institut français du textile habillement), l’I.F.M. (Institut français de la mode), le C.T.T.N. (Centre technique de la teinture et du nettoyage), le F.C.B.A. (Institut technologique Forêt-Cellulose-Bois-Construction-Ameublement), l’I.T.E.R.G. (Institut des corps gras) et le C.T.P. (Centre technique du papier). Les activités de service public du CETIM (Centre technique des industries mécaniques), du CETIAT (Centre technique des industries aérauliques et thermiques), du CTICM (Centre technique industriel de la construction mécanique), du CTDC (Centre technique de l'industrie du décolletage) et de l'IS (Institut de la soudure) sont désormais exclusivement financés par la voie d'une taxe affectée. b) Actions collectives de développement en faveur des PMI (34 055 000 € en AE et 23 558 586 € en CP). L’ouverture de 34 055 000 € en AE (5 900 000 € en catégorie 62 et 28 155 000 € en catégorie 64) et 23 558 586 € en CP (5 000 000 € en catégorie 62 et 18 558 586 € en catégorie 64) correspond à la mise en œuvre et au financement des actions collectives que sont les programmes de soutien à destination de groupes d’entreprises, plus particulièrement les petites et moyennes entreprises, pour faire face à des enjeux de compétitivité. Les actions collectives visent à faire franchir un saut qualitatif de performance à leurs bénéficiaires, grâce à des soutiens pour le renforcement des compétences ou d’aide à l’organisation. Une action collective incite ainsi les entreprises à travailler en groupe, avec des partenaires (relais, consultants, formateurs), dans le cadre d’un programme défini conjointement, ou sur une thématique donnée (la réflexion stratégique, les TIC, l’export, les ressources humaines, la relation donneur d’ordre/sous-traitant, la participation aux travaux des instances de normalisation…) et animée par un maître d’œuvre (organisation professionnelle, chambre de commerce et d’industrie…). Ces dispositifs ne visent pas à apporter une aide directe aux entreprises concernées, mais à agir sur leur capacité d’anticipation afin de créer les conditions favorables à leur développement économique ou technologique, c’est pourquoi la part des aides versées aux entreprises est relativement faible (moins de 20%). Suivant leur nature, ces opérations interviennent :
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - après lancement d’un Appel à Projet (AAP) par la Direction générale des entreprises : les organismes et entreprises sont invités à déposer un projet sur la base d’un dossier type définissant le thème et les modalités des actions susceptibles d’être soutenues. La sélection des projets est ensuite effectuée par un comité de pilotage associant les experts de l’administration et des professions ;
 
@@ -2139,7 +2074,6 @@ Les subventions attribuées aux centres techniques industriels (CTI) et aux orga
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
 - **Titre** : ACTION n° 04 : Développement des télécommunications, des postes et de la société de l’information
@@ -2178,12 +2112,10 @@ Les dépenses d’intervention de l’action sont fixées à 170 672 525 € en 
 - aux remboursements à La Poste des courriers des particuliers adressés en franchise postale (1 770 600 € en AE=CP). A titre d’exemple, en 2006, le coût de ces courriers s’est élevé environ à 1 710 000 € dont 1 659 356 € pour les cécogrammes et enregistrements sonores, le solde correspondant aux frais d’affranchissement de la Présidence de la République.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 2 - Les dépenses d’intervention sous forme de transferts aux autres collectivités (catégorie 64) sont fixées à 9 901 925 € en AE=CP. Ces dépenses recouvrent : 1° des subventions aux organismes internationaux  (8 701 000 € en AE et CP). Le ministère chargé de l’industrie anime des réflexions sur les travaux de normalisation et joue un rôle actif au niveau multilatéral en participant à des instances comme l’Union Internationale des Télécommunications (UIT), l’Union postale universelle (UPU), la Conférence européenne des postes et télécommunications (CEPT), les organisations internationales de satellites, les structures assurant la gouvernance d'Internet, également dans le cadre des Nations Unies. En contrepartie, il participe au financement de ces instances, selon des modalités de contribution négociées au niveau des États, sur une base annuelle ou pluriannuelle selon les organismes. Conférence européenne des postes et télécommunications (CEPT) : Créée en 1959, la CEPT regroupe 46 administrations européennes. L’acte fondamental est l'Arrangement instituant la CEPT. Seules les administrations européennes des P & T déjà membres de l'UPU et de l'UIT peuvent y adhérer. La présidence de la conférence est assurée sur une base volontaire et pour une durée d’un an par une des 46 administrations. Chaque administration verse sa participation selon un partage en six classes. La France cotise dans la classe dite « de 25 parts ». Union internationale des télécommunications  (UIT et UIT-CRR) : La France contribue à hauteur de 30 unités au budget de fonctionnement de l’UIT ainsi qu’au coût des suites de la deuxième phase de la Conférence régionale des radiocommunications. Union postale universelle (UPU) : L’Union postale universelle est une des plus anciennes organisations internationales puisque sa création remonte à 1875. Elle est rattachée à l’Organisation des Nations Unies depuis 1948. Le Congrès se réunit tous les quatre ans et arrête le montant maximum des dépenses de l’Union. Le prochain congrès aura lieu à Nairobi en 2008. La France, qui cotise dans la classe de 50 unités, fait partie des 5 principaux contributeurs au budget de l’Union. Les frais de traduction UPU ont été transférés à l’action n°4 du programme en 2007. D’un montant de 100 000 € en moyenne, ils étaient financés jusqu’en 2006 par le programme « Conduite et pilotage des politiques économique, financière et industrielle » géré par la direction des personnels et de l’adaptation de l’environnement professionnel du MINEFE. Bureau européen des Radiocommunications (ERO) : L’ERO, créé par la CEPT, est un organisme fondé en 1991 (un protocole d'accord a été signé en vue d'un accord international pour la gestion des fréquences). La France cotise dans la classe de 25 unités. Institut Européen des normes de télécommunications (ETSI) : L'administration française participe à l'Institut européen des normes de télécommunications (ETSI) depuis sa création. Elle y adhère depuis le 1er janvier 1991 et est inscrite pour 45 unités. L'ETSI est une association de la loi de 1901, installée à Sophia-Antipolis, qui réunit les autorités de régulation, les opérateurs publics et les principaux acteurs dans le domaine des télécommunications. Bureau européen des télécommunications (ETO) : La France cotise dans la classe de 25 unités à cet organisme créé en 1994 par la CEPT. Universal Mobile Télécommunications Service Forum (UMTS) : Forum créé en mars 1996, l’UMTS coordonne les programmes de normalisation, l’adaptation des régimes de licence et la libéralisation harmonisée des fréquences.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 81 -->
 
 <!-- tableau id=p081-t139 pages=81 -->
 - **Titre** : Les contributions 2006 à ces organismes se sont élevées (en €) à :
@@ -2238,7 +2170,6 @@ Les dépenses d’intervention de l’action sont fixées à 170 672 525 € en 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Cette dotation est destinée à couvrir les charges de service public des écoles du programme « Développement des entreprises, des services et de l’activité touristique » (Ecoles des mines, Groupe des écoles des télécommunications (GET), Ecole nationale supérieure d’électricité (SUPELEC) et Ecole nationale supérieure de création industrielle (ENSCI). Elle s’élève (AE=CP) pour les écoles des mines à 24 209 800 €, pour le GET à 58 493 499 €, pour SUPELEC à 8 515 000 € et pour l’ENSCI à 1 458 021 €. Une description détaillée de leurs missions et budgets est présentée dans la partie « Opérateurs » de ce programme.
 
@@ -2280,7 +2211,6 @@ Cette dotation est destinée à couvrir en fonds propres les écoles des mines q
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 83 -->
 
 Les crédits d’intervention de l’action (catégorie 62) s’élèvent à 9 996 086 € en AE et 7 492 500 € en CP. Ces dotations recouvrent principalement trois types d’intervention : 1° Les actions de reconversion et restructuration industrielles (CIRI/Hors CIRI) : 996 086 € en AE et 992 500 € en CP sont prévus pour financer des interventions destinées à la reconversion ou aux restructurations industrielles pour des « sinistres individuels ». L’évaluation des besoins est extrêmement difficile à établir en raison de la nature même des interventions puisqu’il s’agit d’apporter des financements à des opérations par nature non programmables. Les versements interviennent généralement à hauteur de 80% de l’engagement dès notification et 20% en fin d’opération. Les CP sont destinés à couvrir les interventions 2008 et le solde d’éventuelles opérations 2007 ; 2° Les actions de conversion industrielle par l’intermédiaire de délégations de service public (DSP) de conversion industrielle, pour un montant de 5 000 000 €, permettant un soutien important à la création d’emplois. En moyenne, le montant d’une DSP s’élève à 1 200 000 € pour 500 emplois. En 2007, une intervention est engagée pour la revitalisation territoriale Mulhouse Sud Alsace. L’ouverture en CP de 2 500 000 € correspond, d’une part, à la couverture des engagements antérieurs (1 500 000 €) et, d’autre part, au financement de nouvelles opérations selon l’échéancier suivant : 20% en année N et 4 000 000 € les années suivantes, selon le déroulement des opérations et la création d’emplois nouveaux. 3° Les actions spécifiques au secteur de la construction navale, pour un montant de 4 000 000 € en AE. Le nouvel encadrement des aides à la construction navale privilégie le soutien à l’innovation pour la conception et la réalisation des navires par les chantiers navals européens. Un régime d’aide à l’innovation précisant les conditions d’application et plafonnant les aides à l’innovation a été notifié à la Commission européenne par la France en octobre 2004. La dotation prévue en 2008 permettra de financer une opération. Les CP ouverts à hauteur de 1 800 000 € serviront à couvrir cet engagement selon l’échéancier suivant : 800 000 € en année n (20%), 2 400 000 € en année n+1 (60%) et 800 000 € en année n+2 (20%). 1 000 000 € sont prévus pour les aides à l’innovation qui seraient engagées fin 2007.
 
@@ -2306,7 +2236,6 @@ Par ailleurs, 2 200 000 € de CP sont ouverts pour la couverture d’engagement
 Le montant des subventions pour charges de service public (catégorie 32) s’élève à 48,3 M€ en AE=CP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 L’agence UBIFRANCE, EPIC, opérateur du programme intervient en liaison avec le réseau international de la DGTPE en soutien aux entreprises exportatrices. Une subvention, destinée à financer une partie de son fonctionnement, de 33,3 M€, en baisse de 0,75 M€, lui sera versée par l’Etat en 2008. Cette subvention est destinée pour l’essentiel à couvrir la masse salariale de l’organisme qui assure aussi une part d’autofinancement de son activité par des ressources propres. L’Agence française pour les investissements internationaux percevra en 2008 une subvention de 15 M€ destinée à financer une partie de son fonctionnement au titre du programme « Développement des entreprises, des services et de l’activité touristique ». L’Agence perçoit également une subvention de fonctionnement au titre du programme « Aménagement du territoire » piloté par la DIACT. L’action de ces deux opérateurs est prioritaire pour développer l’économie française à l’international.
 
@@ -2341,7 +2270,6 @@ Crédits d’intervention - Transferts aux entreprises (62) : 1 300 000 € en C
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 85 -->
 
 Ces crédits sont destinés au financement des emplois des agents du Conseil Général des Mines (CGM) et du Conseil Général des Technologies de l’Information (CGTI). En ce qui concerne le Conseil général des mines, 107 emplois ont été transférés depuis le programme 218 « Conduite et pilotage des politiques économique, financière et industrielle » vers le programme 134 «Développement des entreprises, des services et de l’activité touristique », dont 89 ingénieurs généraux des mines, ingénieurs, ingénieurs-élèves et cadres, 10 agents de catégorie B et 8 agents de catégorie C. Le CGM est un organisme d’inspection et de conseil, présidé par le ministre chargé de l’industrie. Le décret du 9 mai 2007 précise qu’il « est compétent dans les domaines de l’industrie, de l’énergie, des ressources minières et minérales et de l’utilisation du sous-sol, ainsi que pour toutes les activités, notamment en matière de développement économique, de formation, de recherche et de technologie, de sécurité industrielle et de risques technologiques, s’y rattachant ». De plus, le Vice-président du CGM est chef du corps des ingénieurs des mines et ses services en assurent la gestion. Le CGM est également chargé de l’exercice de la tutelle sur les six écoles des mines de Paris, Saint-Etienne, Albi-Carmaux, Alès, Douai et Nantes. L’action 05 détaille les activités des écoles des mines. En ce qui concerne le Conseil général des technologies de l’information, 48 emplois ont été transférés depuis le programme 218 pour figurer dans le programme 134, dont 29 ingénieurs généraux des télécommunications et contrôleurs généraux économiques et financiers, 3 personnes mises à disposition (1 par la DPAEP, 2 par La Poste). A ces permanents s’ajoutent une vingtaine de personnalités qualifiées (non rémunérées par le CGTI) qui en sont membres associés. Le CGTI a été créé par décret en date du 13 décembre 1996. Ses missions peuvent se résumer comme suit :
 
@@ -2377,7 +2305,6 @@ Ces crédits sont destinés au financement des emplois des agents du Conseil Gé
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p086-t147 pages=86 -->
 - **Titre** : EFFECTIFS
@@ -2412,7 +2339,6 @@ S’agissant du volet développement industriel, les emplois de cette action son
 En matière de développement industriel, les dépenses pour 2008 correspondent à une douzaine d’études en matière d’anticipation des mutations économiques (diagnostics de territoires, suivi de filières, faisabilité de plans d’actions), ainsi qu’à l’organisation de manifestations permettant l’intermédiation technologique ou financière entre des entreprises et des acteurs du développement économique. Pour ces opérations, la dépense sera de 0,44 M€ en 2008. S’agissant du domaine de la métrologie, des crédits à hauteur de 0,08 M€ sont inscrits pour financer des essais dans le cadre de la surveillance du marché. Outre la protection économique et en termes de sécurité pour les utilisateurs de ces produits, qui est leur premier objectif, ces opérations de surveillance du marché apportent un moyen de lutter contre la concurrence déloyale dont peuvent être victimes des entreprises françaises par rapport à des fabricants peu rigoureux ou mal contrôlés.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 87 -->
 
 <!-- tableau id=p087-t192 pages=87 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2452,7 +2378,6 @@ En matière de développement industriel, les dépenses pour 2008 correspondent 
 \2. Éléments détaillés par type de procédures a) Les aides individuelles (15,89 M€ en AE et 11,46 M€ en CP). Le dispositif d’aides individuelles aux entreprises a pour fondement l’article 1er de la loi du 13 août 2004 relative aux libertés et responsabilités locales portant délégation de compétence de l’Etat aux régions en matière d’aides individuelles ainsi que la circulaire d’application du ministère de l’intérieur et de l’aménagement du territoire du 23 janvier 2006, et celle du MINEFI du 5 avril 2006. Pour la mise en œuvre de ce dispositif, il est nécessaire de maintenir, pendant la durée de l’expérimentation et jusqu’en 2009, les crédits correspondant aux actions individuelles sur les lignes budgétaires du MINEFE. Le montant à prévoir pour 2008 est de 15,89 M€ en AE, semblable au montant prévu dans le projet annuel de performance pour 2005 et 2006. b) Les actions collectives (53,17 M€ en AE et 56,60 M€ en CP). Les actions collectives sont des programmes de soutien sur des bassins localisés à destination de groupes d’entreprises, plus particulièrement les petites et moyennes industries, pour faire face à des enjeux de compétitivité.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Elles visent à faire franchir un saut qualitatif de performance à leurs bénéficiaires, grâce à des soutiens pour le renforcement des compétences ou d’aide à l’organisation. Ainsi, une action collective incite les entreprises à travailler en groupe, avec des partenaires (relais, consultants, formateurs), dans le cadre d’un programme défini conjointement, sur une thématique donnée (la réflexion stratégique, les TIC, l’export, les ressources humaines, la relation donneur d’ordre / sous traitants, etc). Ce programme est animé par un maître d’œuvre, par exemple une organisation professionnelle ou une chambre de commerce et d’industrie. Elle comporte une obligation de résultats pour chaque contractant. Ces dispositifs ne visent pas à apporter une aide directe aux entreprises concernées, mais à agir sur leur capacité d’anticipation afin de créer les conditions favorables à leur développement économique ou technologique. Après une phase de montée en puissance depuis 2005, les DRIRE ont vocation à jouer pleinement leur rôle de pivot en termes de développement économique local des entreprises, au sein des pôles “gestion publique et développement économique” mis en place auprès des préfets de région, et en liaison avec les services territoriaux de l’emploi. Les AE ouvertes pour ces actions servent à couvrir : Les nouveaux engagements des contrats de projets 2007-2013 concernant :
 
@@ -2491,7 +2416,6 @@ Elles visent à faire franchir un saut qualitatif de performance à leurs béné
 Les DRIRE participent à la structuration de filières industrielles régionales ou interrégionales. Ces filières peuvent s’organiser en pôles de compétitivité. Dans le cadre de la labellisation de 71 pôles de compétitivité (66 labellisés en
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 89 -->
 
 2005, et 5 en 2007), a été prévu un accompagnement de ces pôles par les DRIRE chargées de permettre une animation des pôles de compétitivité sur quelques thèmes privilégiés :
 
@@ -2522,7 +2446,6 @@ Les besoins de financement pour les actions 2008 en région dans ce domaine s’
 - réseaux locaux d’entreprises : soutien prioritaire des projets de SPL (Systèmes Productifs Locaux). Les dépenses globales d’AE en 2008 pour ces engagements de l’État hors CPER sont de 6,2 M€. Autres thèmes : ● Utilisation des TIC dans les entreprises : la déclinaison régionale du plan national TIC-PME 2010 vise à accélérer le déploiement des nouvelles technologies dans les PME par des actions de sensibilisation et d’accompagnement. ● Les écotechnologies et le règlement européen “Reach” : Le règlement européen “Reach” entré en vigueur le 1er juin 2007 vise à améliorer la connaissance des propriétés des substances chimiques fabriquées ou mises sur le marché dans l’Union européenne. Tous les industriels sont donc directement ou indirectement concernés. Les écotechnologies permettent le remplacement d’une substance nocive par une autre présentant une certaine innocuité. En région, quatre formes d’actions à destination des PME sont prévues ; sensibilisation, formation collective, formation par chaîne de valeur et accompagnement individualisé sur site. ● L’accès des PME aux financements publics internationaux (marchés ITER et financements PCRDT) : des actions à destination des PME sont nécessaires pour améliorer leur accès aux financements internationaux attachés à ce grand projet ITER et pour augmenter le taux de retour sur les programmes européens PCRDT nécessaire à l’économie française. ● La compétitivité des entreprises : des programmes de soutien à destination de groupes d’entreprises, pour faire face à des enjeux de compétitivité, visent à faire franchir un saut qualitatif de performances à leurs bénéficiaires. Ces actions structurent et consolident le tissu des entreprises grâce à un travail en réseau. Les différents domaines d’actions à destination des PME sont :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - qualité, propriété industrielle et marques ;
 
@@ -2556,7 +2479,6 @@ L’action vise à mettre en œuvre les missions des DRIRE exercées sous l’au
 - les contrôles techniques de sécurité dans les domaines des mines et carrières, des stockages souterrains, de la sécurité des barrages, des véhicules routiers, des équipements sous pression, des explosifs, des équipements utilisables en atmosphère explosible, de la distribution et de l’utilisation du gaz combustible, des canalisations de transport d’hydrocarbures, de gaz et de produits chimiques. Pour ce faire, le MEDAD transfère au programme les emplois et les crédits de masse salariale, de fonctionnement et d’investissement correspondants. L’action n’est donc pas dotée en loi de finances initiale : le programme « Développement des entreprises, des services et de l’activité touristique » ne comporte ni effectifs, ni crédits rattachés à cette action. Ces derniers figurent dans le programme 217 “ Conduite et Pilotage des Politiques de l'Écologie et de l'Aménagement Durables (CPPEDAD) de la mission « Écologie, développement et aménagement durables ». Les DRIRE se sont dotées d’applications informatiques permettant le suivi de la consommation des ETPT et de la masse salariale, ainsi que des crédits de fonctionnement et d’investissement, couplées à un module de comptabilité analytique. Ce dernier permet à la DARQSI de rendre compte précisément de l’utilisation des crédits qui lui ont été transférés par le MEDAD pour la mise en œuvre de ces missions. ACTION n° 11 : Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE)
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 91 -->
 
 <!-- tableau id=p091-t276 pages=91 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -2592,7 +2514,6 @@ Cette action regroupe 426 ETPT, dont les composantes essentielles sont les suiva
 Le montant des crédits de fonctionnement de l’action est de 6,7 M€ (AE en CP). Compte tenu des nouvelles attributions dévolues au MINEFE d’une part, et au MEDAD d’autre part, ce dernier se voit confier dorénavant, outre les activités d’inspection des installations classées, déjà assurées pour son compte par les DRIRE, également les activités de sécurité industrielle (après mines, sous sol explosifs, véhicules, équipements sous pression, barrages), et énergie assurées par les DRIRE. Ainsi, dans une optique “métiers”, dorénavant 80% des activités des DRIRE sont effectuées pour le compte du MEDAD et 20% pour le compte du MINEFE.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Dans ce contexte, l’intégralité des dépenses d’investissement et d’entretien immobilier (correspondant à l’infrastructure et à la logistique lourde) par nature indivises, sont imputées à 100% au MEDAD. Par ailleurs, en raison du rattachement du budget de l’Autorité de sûreté nucléaire au MEDAD, la quote-part de dépenses liées à l’hébergement des divisions territoriales de l’ASN est imputée à 100% au MEDAD. Le partage entre le MINEFE et le MEDAD a été effectué à partir d’un montant global nécessaire au soutien des DRIRE, diminué de ces deux natures de dépenses (indivises et hébergement des divisions de l’ASN). Ce dernier montant est ventilé entre le MEDAD et le MINEFE au prorata du poids relatif des ETPT des DRIRE de chaque ministère. Au final, compte tenu de ces répartitions de natures de crédits et d’ETPT, la quote-part MINEFE des crédits de fonctionnement pour le soutien des DRIRE, inscrite en budgétisation en loi de finances initiale sur ce programme, est de 17%, soit 6,7 M€ , du montant total (équivalant à 38,3 M€). Le solde des crédits de fonctionnement (et d’investissement) nécessaire au soutien des DRIRE, soit 83% du montant total, est inscrit en loi de finances initiale sur le programme 217 « Conduite et pilotage des politiques de l’écologie du développement et de l’aménagement durables » du MEDAD et fera l’objet d’un transfert en gestion. En termes de justification, les crédits inscrits sont regroupés dans trois unités de justification, correspondant :
 
@@ -2610,7 +2531,6 @@ Dans ce contexte, l’intégralité des dépenses d’investissement et d’entr
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 93 -->
 
 <!-- tableau id=p093-t147 pages=93 -->
 - **Titre** : EFFECTIFS
@@ -2640,7 +2560,6 @@ Les crédits de fonctionnement s’élèvent à 54 258 000 € en AE et à 51 80
 Ce montant permettra de réaliser essentiellement deux objectifs : l’organisation de grands événement tels que les Assises nationales du tourisme (0,365 M€) d’une part, et les campagnes de communication en direction des professionnels notamment en poursuivant la promotion du label « Tourisme et Handicap » (0,2 M€). Ces crédits permettront également l’édition des études réalisées par le ministère chargé du tourisme en matière d’observations économiques et l’amélioration de l’ergonomie et de la lisibilité du site Internet du ministère chargé du tourisme. b) Au Plan Qualité Tourisme (PQT) pour 600 000 € en AE et en CP. Cette dotation permettra notamment d’étendre la marque « Qualité Tourisme » aux lieux de visite dans un premier temps (volet 2 du PQT), en aidant les associations concernées à se conformer aux exigences du dispositif, et aux activités sportives et de loisirs destinées aux touristes dans un second temps (volet 3 du PQT), en soutenant les fédérations et associations participant à cette action (la fédération des sports nautiques par exemple). Ces crédits permettront en outre d’assurer la gestion et la promotion de la marque Qualité Tourisme, en orientant notamment la communication autour de ce dispositif plus seulement vers les professionnels mais également vers le grand public. c) Aux enquêtes statistiques nationales pour 3 400 000 € en AE et 2 000 000 € en CP. Le projet de budget correspond notamment aux financements de l’enquête auprès des visiteurs venant de l’étranger (EVE), et du suivi de la demande touristique des Français (SDT). L’enquête EVE (0,6 M€ en CP) permet de connaître, trimestriellement, le nombre, la provenance et le comportement des visiteurs non-résidents en France. Sont ainsi analysés : les dates et durées de séjours, les modes de transports utilisés, les activités exercées, les motifs de séjour et la répartition territoriale de la fréquentation touristique. Cette enquête permet également d’évaluer les recettes de la ligne « voyages » de la balance des paiements qui est calculée, mensuellement, trimestriellement et annuellement par la Banque de France. Cette dernière information constitue, pour la Banque de France, une obligation vis-à-vis d’Eurostat. L’enquête EVE ne nécessite plus d’AE car celles-ci ont été obtenues en LFI 2007.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 L’enquête SDT (2,7 M€ en AE et 1 M€ de CP) porte sur l'observation des déplacements (avec ou sans nuitée) des Français, leurs dépenses lors des voyages en France ainsi que leurs dépenses lors de leurs voyages à l'étranger. Le marché concernant cette enquête arrive à échéance à la fin du mois de juin 2008 et fera l’objet d’un nouveau marché pour la poursuite de l'enquête sur les trois années à venir. C’est pourquoi le projet de budget est établi avec un montant d’AE supérieur à celui des CP. Cette dotation permettra aussi de poursuivre les enquêtes de fréquentation conduites par l’INSEE pour le compte de la direction du tourisme, enquêtes qui permettent de connaître la situation financière des acteurs économiques et d’avoir, avec les professionnels concernés, un dialogue approfondi (0,7 M€ en AE et 0,4 M€ en CP). d) Aux dépenses nécessaires à la conduite de la politique du tourisme d’un montant de 7 450 000 € en AE et 6 400 000 € en CP Ces dépenses recouvrent :
 
@@ -2669,7 +2588,6 @@ L’enquête SDT (2,7 M€ en AE et 1 M€ de CP) porte sur l'observation des d�
 Les dépenses d’intervention s’élèvent à 12 471 000 € en AE et à 18 561 000 € en CP. Quatre des six sous-actions de l’action Tourisme présentent des dépenses d’intervention : 1. La promotion de l’image touristique de la France et de ses savoir-faire pour 300 000 € en AE et en CP. Cette dotation permettra :
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique JUSTIFICATION AU PREMIER EURO Programme n° 134 95 -->
 
 - d’une part à la mission des affaires internationales de réaliser des actions de coopération en collaboration avec le ministère des affaires étrangères, de mettre en place un dispositif de sensibilisation auprès des professionnels destiné à assister les touristes français à l’étranger, et d’améliorer l’accès des professionnels français aux programmes communautaires et internationaux (0,15 M€) ;
 
@@ -2694,14 +2612,12 @@ Les dépenses d’intervention s’élèvent à 12 471 000 € en AE et à 18 56
 - Les contractualisations conclues par les DRT dans les régions pour lesquelles le contrat de projet ne contient pas de volet Tourisme. Ces contractualisations concerneront dans cette sous-action la mise en accessibilité des équipements de tourisme pour 0,84 M€ en AE et 1,168 M€ en CP. 4. Les opérations contractualisées dans le cadre des CPER et des contrats de projet pour 4 431 000 € en AE et 9 400 000 € en CP. Ces crédits relèveront de deux catégories de dépenses :
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises, des services et de l’activité touristique Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - le plan d’apurement de la dette à hauteur de 4,5 M€ en CP. Au 31 décembre 2007, le montant des restes à payer dans le cadre des contrats de plan État-régions 2000-2006 s’élèvera à 25,8 M€. Initié en 2007, le plan d’apurement de la dette devrait réduire les restes à payer de 17% en 2008 ;
 
 - les contrats de projets 2007-2013 pour 4 431 000 € en AE et 4 900 000 € en CP avec au titre de l’action « Tourisme » deux volets : d’une part le volet « Qualité, développement durable et accessibilité » pour 3,431 M€ en AE et 3,9 M€ en CP, d’autre part le volet « Observation régionale du tourisme » pour 1 M€ en AE = CP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 97 -->
 
 # OPÉRATEURS
 
@@ -2747,14 +2663,12 @@ Les chiffres présentés dans le tableau ci-dessus correspondent aux emplois (ET
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT.
 
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 99 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2778,7 +2692,6 @@ L’AFII, créée par la loi sur les nouvelles régulations économiques promulg
 En ce qui concerne le Programme n° 112 « Aménagement du territoire » :
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p100-t126 pages=100 -->
 - **Titre** : (hors titre 2) (En milliers d’euros)
@@ -2823,7 +2736,6 @@ Les sept emplois portés à la ligne « autres emplois en fonction dans l’opé
 UBIFRANCE est un EPIC placé sous la tutelle du ministre et de la DGTPE. Il résulte de la fusion en 2004 du CFCE et de l’association UBIFRANCE. La mission d’UBIFRANCE est de proposer, essentiellement à titre payant, des produits d’information commerciale adaptés aux besoins des entreprises sur les marchés extérieurs. Dans ce cadre, l’organisme assure prioritairement la commercialisation des prestations réalisées conjointement avec les missions économiques de la DGTPE. Il organise des actions de prospection et de promotion individuelles ou collectives (présence dans les foires, salons, expositions et manifestations internationales ou nationales à l’étranger) destinées à préparer et à accompagner les entreprises françaises en matière de coopération industrielle et technologique ou d’accès aux marchés. La subvention principale du MINEFE à UBIFRANCE est inscrite dans l’action n°7 « Développement international et compétitivité des territoires » du programme « Développement des entreprises, des services et de l’activité touristique » pour 33,3 millions d’euros dans le PLF 2008. Elle assure le financement des dépenses de fonctionnement de l’Agence, y compris le personnel, non couvert par des ressources propres. UBIFRANCE est lié à l’État par une convention triennale d’objectifs et de moyens signée le 22 juin 2006. Cette convention comporte 6 indicateurs d’activité, de gestion et de performance. Dans le cadre du PAP du programme « Développement des entreprises, des services et de l’activité touristique », la performance d’UBIFRANCE est mesurée à travers deux indicateurs inclus dans l’objectif n°2 « Améliorer la qualité et l’efficacité du soutien aux entreprises à l’exportation » :
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 101 -->
 
 - Indicateur n°1 : Nombre d'entreprises clientes des prestations payantes du réseau international du MINEFE et d’UBIFRANCE ;
 
@@ -2858,7 +2770,6 @@ Le montant de la subvention inscrit au budget de l’opérateur intègre la mise
 - Les ressources propres regroupent les recettes résultat de la facturation des prestations fournies aux entreprises par l’agence et le réseau des Missions Économiques. Ces prestations sont des prestations d’information, d’accompagnement et sur mesure individuelles et collectives.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p102-t140 pages=102 -->
 - **Titre** : Dépenses de l’opérateur (En milliers d’euros)
@@ -2884,7 +2795,6 @@ Le montant de la subvention inscrit au budget de l’opérateur intègre la mise
 Les écoles nationales supérieures des mines de Paris et de Saint-Étienne ainsi que les écoles nationales supérieures des techniques industrielles et des mines d'Albi-Carmaux, Alès, Douai et Nantes forment des ingénieurs entrepreneurs, possédant des compétences scientifiques, techniques, humaines et organisationnelles de haut niveau, bien préparés à l'internationalisation du management des entreprises, aptes à prendre rapidement des responsabilités dans tous les domaines de la vie des entreprises. Ces écoles développent, outre leurs formations classiques d'ingénieurs, des formations spécialisées (à bac +6) conduisant à la délivrance de mastères ainsi que de formations doctorales réputées. Les écoles de Paris, Albi-Carmaux, Alès, Douai et Nantes forment en outre des ingénieurs pour l'administration (ingénieurs des mines pour la première, ingénieurs de l'industrie et des mines pour les autres). Les écoles des mines concourent à la coopération internationale en matière d’enseignement et de recherche ; elles participent au développement économique et au développement territorial, à la création d’activités, à l’innovation et au transfert technologique. Elles contribuent ainsi directement à l’amélioration de la compétitivité des entreprises, notamment des petites et moyennes industries, avec lesquelles de nombreux partenariats sont noués. Dans les neuf régions (Aquitaine, Île-de-France, Languedoc-Roussillon, Lorraine, Midi-Pyrénées, Nord-Pas-de-Calais, Rhône-Alpes, Pays-de-la-Loire, Provence-Alpes-Côte d'Azur) où sont implantés leurs dix-sept sites d'enseignement et de recherche, les écoles des mines développent également des actions de créations d'entreprises et d'activités. Pour accroître l'effort déjà important réalisé dans ce domaine, elles ont contribué à mettre en place des incubateurs et des pépinières d'entreprises, en liaison avec les collectivités locales, les universités et d'autres grandes écoles. Les écoles des mines et l’association ARMINES font partie des 20 premiers organismes de recherche labellisés « Instituts Carnot » dont la vocation est d’accroître et de professionnaliser la recherche partenariale. En 2006, les écoles des mines ont participé à 23 projets labellisés dans 4 des 6 pôles mondiaux, 2 des 9 pôles à vocation mondiale, 5 des pôles internationaux et 4 des 37 pôles monorégionaux. Il est prévu en 2008 le lancement d’une nouvelle phase de développement du Centre de Microélectronique de Provence à Gardanne. Une autorisation d’engagement de 3 millions d’euros et des crédits de paiement à hauteur d’un million d’euros sont prévus à ce titre.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 103 -->
 
 ## Chiffres clés
 
@@ -2905,7 +2815,6 @@ Les écoles des mines, établissements publics administratifs, sont placées sou
 - le développement de la présence à l’international, - une stratégie d’alliances et de partenariats en matière de recherche, - une politique de recherche dans le cadre de l’institut Carnot M.I.N.E.S. et le renforcement de la place du doctorat, - le développement des relations avec les entreprises et les territoires, - l’ouverture sociale et la validation des acquis de l’expérience (VAE), - une gouvernance adaptée à une stratégie coordonnée du Groupe des Écoles des Mines.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 ## FINANCEMENTS DE L’ETAT
 
@@ -2949,7 +2858,6 @@ Le montant de la subvention inscrit au budget de l’opérateur intègre la mise
 La différence entre les ressources et les dépenses de l’opérateur qui peut être constatée dans ces tableaux résulte de différences de présentation entre les documents comptables de l’ordonnateur et les chiffres volontairement simplifiés du tableau de synthèse des dépenses figurant dans les projets annuels de performance.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 105 -->
 
 <!-- tableau id=p105-t137 pages=105 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2966,7 +2874,6 @@ La progression entre 2006 et 2007 provient de l’extension en année pleine de 
 Le Groupe des Écoles des Télécommunications (GET) est un établissement public administratif, sous tutelle du ministre chargé des télécommunications, regroupant quatre écoles (Ecole Nationale Supérieure des Télécommunications de Paris, Ecole Nationale Supérieure des Télécommunications de Bretagne, Institut National des Télécommunications d'Evry qui comprend une école d'ingénieur et une école de management). Il fait partie de deux GIE : Telecom Lille 1 avec l'Université de Lille et l'institut EURECOM à Sophia-Antipolis avec différents partenaires académiques européens et une dizaine d’industriels. Les principales missions du GET sont la formation initiale d'ingénieurs, la formation continue diplômante ou non et la recherche académique ou appliquée, dans les domaines des télécommunications et plus largement des sciences et technologies de l'information et de la communication. En matière de formation, le GET se positionne comme une fédération d'écoles à taille humaine et complémentaires, répondant à la diversité des besoins en cadres supérieurs des technologies de l'information et de la communication. Il forme des cadres supérieurs ayant un profil de généralistes ouverts sur toutes les dimensions de la société de l’information. Outre les formations initiales d’ingénieurs, les écoles du GET offrent des formations doctorales avec des partenaires universitaires et des formations spécialisées : formation au diplôme national de master (DNM), mastères spécialisés de la conférence des grandes écoles, Master of Sciences destinés principalement aux étudiants étrangers anglophones (dont la plupart conduisent au DNM), etc. Le GET se positionne comme un organisme public de recherche unique, regroupant les laboratoires de ses écoles, conduisant des activités de recherche fondamentale et appliquée. Il dispose de pôles d'excellence répartis sur l'ensemble du domaine des TIC, complémentaires de ceux des autres grands organismes publics comme le CNRS, l'INRIA et le CEA : systèmes de communication (réseaux très haut débit, mobiles),  systèmes de traitement de contenus (ex. la norme multimédia MPEG4) et applications des TIC ( ex. le traitement d'images satellites pour la surveillance de l'environnement). Le soutien à la création d'entreprises constitue un axe important pour le GET, avec des actions de formation et l'accompagnement de projets de création d’activité. 163 entreprises ont été créées depuis 2000 avec l’appui des incubateurs du GET, dont 38 en 2006.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 ## Chiffres clés :
 
@@ -2996,7 +2903,6 @@ Le Groupe des Écoles des Télécommunications (GET) est un établissement publi
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 107 -->
 
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
@@ -3040,7 +2946,6 @@ SUPELEC est une école d'ingénieurs intervenant dans le domaine des sciences de
 - la participation à cinq écoles doctorales en partenariat avec des universités. SUPELEC délivre également des diplômes d’établissement (mastères spécialisés de la Conférence des Grandes Écoles et diplômes de spécialisation), en formation initiale ou continue. Enfin, SUPELEC dispose d’une offre de formation continue non diplômante. Académique ou industrielle, la recherche est marquée par ses liens étroits avec la formation et son contenu technologique, la valorisation industrielle étant un objectif prioritaire.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 Conformément à son plan de développement adopté en 2000, SUPÉLEC a augmenté ses promotions de 360 à 440, créé 22 emplois d'enseignants chercheurs et aménagé 1000 m² de surface pédagogique. L'accroissement du nombre d’étudiants s'est accompagné d'une refonte des enseignements, de l'utilisation de nouveaux outils pédagogiques et d'une poursuite de l'ouverture internationale (un tiers des ingénieurs obtenant un deuxième diplôme à l'étranger). Le prochain contrat 2006-2009 prévoit de renforcer l’ouverture internationale de l’école, un accroissement  limité des promotions étant envisagé.
 
@@ -3051,7 +2956,6 @@ En 2006 SUPELEC a délivré :
 - 398 diplômes d'ingénieurs, 78 diplômes de master de recherche (attribués majoritairement à des élèves ingénieurs obtenant les 2 diplômes), 9 diplômes de spécialisation, - 48 doctorats avec ses universités partenaires, - 65 diplômes de mastères spécialisés (essentiellement en formation continue). Pour l’année universitaire 2006-2007, SUPELEC comptait 1844 étudiants, dont 1573 en formation d’ingénieur ou de master de recherche, 214 en doctorat et 93 en mastères spécialisés. SUPELEC comptant fin 2006, 297 personnes en CDI, dont 147 enseignants-chercheurs (en ETP). Les ressources 2006 de l’établissement étaient de 35,5 M€, dont 19,2 M€ de subventions de l'État et 16,3 M€ de ressources propres, dont 4,5 M€ de contrats de recherche et 1,3 M€ pour la formation continue. La subvention du MINEFE à SUPELEC est inscrite à l'action n°5 « Offre de formation aux entreprises » du programme « Développement des entreprises, des services et de l’activité touristique ». SUPELEC bénéficie également des crédits de l'action "Recherche publique sur les technologies de base" du programme « Recherche industrielle » pour certains de ses projets de recherche menés en coopération avec des industriels. En 2006, la subvention versée par le MINEFE s’est élevée à 10,48 M€ : les 8,51 M€ initialement prévus ont été complétés par un versement exceptionnel en gestion de 1,965 M€, dont 1,826 M€ au titre du contrat 2002-2005. Cette dotation exceptionnelle a été utilisée pour reconstituer les fonds propres de SUPELEC qui avait cumulé plus de 2 M€ de pertes. En 2007, la subvention prévue est de 8,51 M€, identique au montant 2006 hors versement exceptionnel. Les exonérations de taxe sur les salaires, accordées aux établissements d’enseignement supérieurs à partir de septembre 2007 par l’article 86 de la loi de finances rectificative pour 2006, devraient contribuer à restaurer durablement l’équilibre financier de SUPELEC. Les ministères chargés de l'industrie et de l'enseignement supérieur assurent par leurs subventions annuelles un peu plus de la moitié du budget de SUPELEC. Les directions de tutelle (DGE et DGES) sont représentées au conseil de gestion et au comité de direction de l'association SUPELEC. L’École est liée par une convention de fonctionnement avec l'État (industrie, enseignement supérieur et défense), EDF, la fédération des industries électriques, électroniques et de communication (FIEEC) et le Syndicat des sociétés d’études et de conseil (Syntec). SUPELEC contribue à la réalisation de l’objectif n°3 « Développer l’efficience et l’attractivité des formations des écoles » du programme, avec comme indicateurs l’évolution de la productivité des écoles d’ingénieurs, le taux de placement des élèves à 6 mois et la proportion d’élèves étrangers parmi les diplômés.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 109 -->
 
 <!-- tableau id=p109-t144 pages=109 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3106,7 +3010,6 @@ L'Institut national de la propriété industrielle est un établissement public 
 - d'appliquer les lois et règlements en matière de propriété industrielle, de registre du commerce et des sociétés, de répertoire des métiers ; à cet effet, l'Institut pourvoit, notamment, à la réception des dépôts de demandes des titres de propriété industrielle (ou annexes à la propriété industrielle), à leur examen, à leur délivrance ou à leur enregistrement, à la surveillance de leur maintien ; il centralise le registre du commerce et des sociétés ainsi que le répertoire des métiers ; il assure la diffusion des informations techniques, commerciales et financières contenues dans les titres de propriété industrielle et instruments centralisés de publications légales ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 - de prendre toute initiative en vue d'une adaptation permanente du droit national et international aux besoins des innovateurs et des entreprises ; à ce titre, il propose aux pouvoirs publics toute réforme utile ; il participe à l'élaboration des accords internationaux ainsi qu'à la représentation de la France dans les organisations internationales. L’INPI relève de l’action n°3 « Environnement et compétitivité des entreprises industrielles » du programme « Développement des entreprises, des services et de l’activité touristique » bien que l’établissement ne reçoive pas de subvention de l’État. Le contrat d'objectifs entre l'INPI et l'État signé pour la période 2005-2008 définit le cadre dans lequel l'Institut met en œuvre les orientations stratégiques fixées par les pouvoirs publics dans le domaine de la propriété industrielle. Privilégiant une approche de service, le contrat passé avec l’État retient sept objectifs :
 
@@ -3131,7 +3034,6 @@ Des produits exceptionnels et financiers (2%) ainsi que des amortissements et pr
 - Frais de personnels : 29,5% - Rapport de recherche dans le cadre de la procédure d'octroi du brevet en France : 18,3% - Contributions (OEB, OMPI, ...) : 28,2% - Fonds Régional de Développement de la Propriété Industrielle : 0,5% - Frais de fonctionnement : 23,5%
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 111 -->
 
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
@@ -3169,7 +3071,6 @@ Commentaire : le budget prévisionnel de 2006 se situait au même niveau que ceu
 L’ENSCI est un établissement public à caractère industriel et commercial créé le 26 octobre 1984 et placé sous la double tutelle des ministères chargés de l’industrie et de la culture. Bien que située au sein du programme « Développement des entreprises, des services et de l’activité touristique », dans l’action n°5 « Offre de formation aux entreprises », l’ENSCI est opérateur principal rattaché à l’action « Soutien à l’enseignement supérieur et insertion professionnelle » au sein du programme 224 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture ». L’équilibre des financements entre les deux ministères conduit à rattacher l’ENSCI au ministère de la culture. La subvention allouée par le ministère chargé de l’industrie s’élève à 1,458 M€ pour 2008. L’ENSCI a pour mission d’enseigner la création industrielle, sur la base de projets concrets appelés à s’inscrire dans les contraintes de la gestion d’entreprises. Chaque année, l’école propose à plus de 220 étudiants de toute nationalité, une formation fortement individualisée en création industrielle à bac +5 homologuée au niveau II ainsi que des formations complémentaires dans le cadre de l’Atelier national d’art textile (ANAT) et un mastère spécialisé « création en nouveaux médias » accrédité par la Conférence des Grandes Ecoles.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 En 2006, 241 élèves et stagiaires étaient inscrits à l’ENSCI au titre des trois formations :
 
@@ -3186,7 +3087,6 @@ Le Laboratoire national de métrologie et d’essais (LNE) est un établissement
 La subvention d'exploitation finance des activités de service public, de recherches et d'études ainsi que l'appui aux pays en voie de développement. L'effectif du LNE est de 700 équivalents temps plein. Sujets d’actualités - Fin 2006, un rapport d’audit scientifique a été demandé au directeur honoraire du BIPM afin de dégager les forces et les faiblesses des quatre laboratoires de métrologie fédérés par le LNE, et de dégager les synergies à renforcer ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 113 -->
 
 - En 2005, le LNE a étendu la portée des activités de sa filiale commerciale LNE Asia installée depuis 2001 à Hong Kong avec un partenaire chinois, la société CMA–TCL pour traiter les activités d’essais appliquées aux importations d’appareils électrodomestiques. Un bureau de représentation a été ouvert à Shanghai, et la création d’une entité juridique de droit chinois pour cette structure a été lancée fin 2006 ;
 
@@ -3206,7 +3106,6 @@ La subvention d'exploitation finance des activités de service public, de recher
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
@@ -3240,7 +3139,6 @@ Commentaire : en gestion 2007, 28 personnes en formation doctorale représentant
 L’AFNOR est une association loi de 1901 reconnue d'utilité publique, qui regroupe quelques 2500 adhérents dont plus de 70% d'entreprises. Elle dispose d’un réseau de 14 délégations. En 2001, afin de séparer les activités relevant du domaine purement concurrentiel de celles relevant du service public, l’AFNOR a créé une filiale pour les activités de certification (AFNOR-Certification) puis en 2002, une filiale pour les activités de formation-conseil (CAP-AFNOR). Le 1er janvier 2005, un nouveau groupe AFNOR a été créé, avec le soutien des pouvoirs publics. Issu de fusion de deux associations AFNOR et AFAQ, il comprend, outre l’association AFNOR, une société par actions simplifiée à associé unique (SASU), dénommée AFAQ AFNOR qui dispose de trois filiales commerciales. Cette fusion instaure les conditions favorables à l’émergence d’un pôle français de normalisation et de certification sensiblement renforcé, à l’exemple de ce qui existe déjà dans d’autres pays européens. Elle correspond à un projet stratégique et industriel attendu par les entreprises et les autres acteurs socio-économiques français. Au sein du groupe AFNOR, l’association AFNOR permet de distinguer toutes les opérations relevant du service public, notamment la coordination de la normalisation française, des filiales qui, elles, relèvent du secteur marchand. La gestion des filiales ne doit faire peser aucun risque majeur sur l’association AFNOR chargée d’une mission de service public. C’est pourquoi des modalités spécifiques de gouvernance et de sécurité pour assurer, dans la durée, l’intégrité patrimoniale et la stabilité économique et financière de l’association ont été mises en œuvre, avec l’accord des pouvoirs publics, tout en lui garantissant une nécessaire et légitime autonomie de gestion. La constitution de ce nouveau groupe permet, mieux que par le passé, de promouvoir les intérêts et priorités stratégiques français en Europe et à l’international. Elle ne remet nullement en cause les modalités réglementaires de la tutelle de l’Etat sur le système français de normalisation.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 115 -->
 
 Ce renforcement offre à la France un meilleur accompagnement, par la normalisation, des évolutions déjà ressenties depuis ces dix dernières années. Les enjeux se situent désormais non seulement au niveau européen mais aussi au niveau international, dans le cadre complexe instauré par les règles de l’accord OMC/OTC sur la normalisation, notamment le code de bonne pratique sur les normes et la déclaration de 2000 de cet accord. Plus que jamais, la France doit donc disposer d’un système normatif fort, capable de traduire clairement ses priorités nationales et de les défendre efficacement au niveau international et européen.
 
@@ -3249,7 +3147,6 @@ Ce renforcement offre à la France un meilleur accompagnement, par la normalisat
 Le décret n°84-74 du 26 janvier 1984 confie une mission générale de service public relative à l’animation et à la coordination du système français de normalisation à AFNOR. Le ministre chargé de l’industrie exerce la tutelle d’AFNOR et définit la politique française en matière de normalisation. Ses fonctions sont exercées par délégation par le délégué interministériel aux normes qui assure également  la fonction de commissaire du gouvernement auprès d’AFNOR. Il s’appuie sur le groupe interministériel des normes qui définit les orientations de la politique nationale et internationale des pouvoirs publics en matière de normes et dans l’évaluation des résultats de cette politique. AFNOR dispose ainsi de prérogatives de puissance publique, telle que l’homologation des normes françaises. De même, par l’article 5 du décret précité, l’Etat a délégué à AFNOR « … la représentation des intérêts français dans les instances internationales non gouvernementales de normalisation… » Pour assurer ses missions, l’AFNOR coordonne l’activité de 25 bureaux de normalisation. Au total, près de 25 000 experts d’entreprises, de laboratoires, d’organisations syndicales et de consommateurs participent aux travaux de normalisation non seulement en France mais aussi en Europe et à l’international. Le délégué interministériel aux normes est consulté sur tous les projets de normes avant que ceux-ci ne soient homologués par AFNOR. Les grands thèmes du contrat d’objectifs signé entre l’Etat et AFNOR pour la période 2006-2010 s’appuient sur les axes stratégiques principaux définis par la nouvelle stratégie française de normalisation à l’horizon 2010. Les réflexions nécessaires à l’élaboration de ces deux documents ont été conduites en parallèle, avec le souci de veiller à leur cohérence réciproque. Il a fait l’objet de consultations avec les acteurs socio-économiques, utilisateurs et bénéficiaires de la normalisation et les pouvoirs publics. Il a été discuté et validé dans le cadre du groupe interministériel des normes. Il s’article autour de cinq grands objectifs, accompagnés des actions, indicateurs, moyens de fonctionnement et annexe financière correspondants : 1° Améliorer la transparence du système de normalisation afin d’aboutir à une meilleure utilisation des normes par les entreprises ; 2° Améliorer l’efficacité du système de normalisation en organisant un réseau d’acteurs locaux par la mobilisation des délégations régionales de l’AFNOR ; 3° Favoriser la connaissance de la normalisation en développant son enseignement en France ; 4° S’imposer au niveau international et promouvoir le modèle européen de normalisation grâce à la coopération technique internationale ; 5° Clarifier la complémentarité entre normes et réglementation en utilisant la normalisation comme instrument privilégié de mise en œuvre de la réglementation dans le cadre notamment de la « Nouvelle Approche » communautaire. La subvention du MINEFE à l’AFNOR est inscrite à l’action « Environnement et compétitivité des entreprises industrielles» au sein du programme « Développement des entreprises, des services et de l’activité touristique » pour un montant de 17,082 M€ dans le PLF 2008.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p116-t144 pages=116 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3300,7 +3197,6 @@ Commentaire  : il n’y a pas eu d’augmentation de personnel au sein du groupe
 L’Agence nationale des fréquences (ANFr) est un établissement public administratif créé par la loi du 26 juillet 1996 portant réglementation des télécommunications qui a pour mission de gérer les ressources domaniales rares que constituent les fréquences radioélectriques. A cette fin :
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 117 -->
 
 - elle prépare la position française et coordonne l’action de la représentation française dans les négociations internationales relatives aux fréquences radioélectriques ;
 
@@ -3346,7 +3242,6 @@ Total
 [^36]: 36 337 Le montant de la subvention inscrit au budget de l’opérateur intègre la mise en réserve. * autres subventions et dotations = subvention du ministère des affaires étrangères. ** ressources propres et autres : y.compris prélèvement de 2 M€ sur le fonds de roulement autorisé par la DGE en octobre 2006 pour financer l’activité PRTV et de 580 620 € relatif aux commandes non dénouées en 2006.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Développement des entreprises, des services et de l’activité touristique Programme n° 134 OPÉRATEURS PLF 2008 -->
 
 * y.c  le prélèvement sur le fonds de roulement de 2 M€ pour le financement de l’activité PRTV en 2007 et de 580 620 € relatif aux commandes non dénouées en 2006.
 
@@ -3389,7 +3284,6 @@ Ses objectifs et indicateurs sont présentés dans la partie « Objectifs et ind
 En 2007 et en 2008, la subvention pour charge de service public comprend le financement des mesures décidées en faveur du secteur des hôtels, cafés et restaurants.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique OPÉRATEURS Programme n° 134 119 -->
 
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
@@ -3425,7 +3319,6 @@ Le montant de la subvention inscrit dans le budget prévisionnel du GIE pour 200
 Maison de la France compte des agents de droit public et de droit privé répartis entre son siège et les bureaux à l’étranger. En 2006, les effectifs de Maison de la France s’élevaient au total à 343 personnes. Pour 2007, l’effectif prévu est de 342.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Développement des entreprises, des services et de l’activité touristique Programme n° 134 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3550,7 +3443,6 @@ PREVENTION DES RISQUES
 PREVENTION DES RISQUES
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique ANALYSE DES COÛTS Programme n° 134 121 -->
 
 <!-- tableau id=p121-t168 pages=121 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3590,7 +3482,6 @@ PREVENTION DES RISQUES
 Ventilation des crédits de l’action « environnement et compétitivité des entreprises industrielles » dans les actions du programme et dans le programme « recherche industrielle » Compte tenu du mode de fonctionnement de la direction générale des entreprises (DGE) qui met en synergie les activités qui relèvent des programmes « développement des entreprises, des services et de l’activité touristique » et « recherche industrielle », l'ensemble des effectifs et des frais de fonctionnement y concourant a été rattaché par convention au premier. Il est à noter que l'ensemble des agents de la DGE concernés, à quelques exceptions près, exercent des activités qui relèvent de plusieurs actions ou des deux programmes, d'où la nécessité de ventiler les crédits en fonction des résultats prorata temporis d'une enquête unités d'œuvre. Les agents des écoles des mines participent pour partie à l’action « recherche publique sur les technologies de base » du programme « recherche industrielle » mais pour des raisons de rationalisation de la gestion de ces effectifs, l’ensemble du personnel des écoles des mines a été inscrit sur le programme « développement des entreprises ».
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Développement des entreprises, des services et de l’activité touristique Programme n° 134 ANALYSE DES COÛTS PLF 2008 -->
 
 La dernière enquête en date, portant sur l'ensemble de l'année  2006, permet une répartition selon les modalités suivantes. Les crédits gérés par la DGE dans l’action « environnement et compétitivité des entreprises industrielles » se déversent, sur la base de l’enquête unité d’œuvre, au sein de trois actions du programme :
 
@@ -3603,12 +3494,10 @@ La dernière enquête en date, portant sur l'ensemble de l'année  2006, permet 
 Les crédits des actions « état-major, médiation et politiques transversales », « promotion des politiques économiques, financières et de l’emploi » et « prestations d’appui et de support » du programme « conduite et pilotage des politiques économique et financière » sont ventilés dans les différents programmes de politique publique du ministère du budget, des comptes publics et de la fonction publique, d’une part, et du ministère de l’économie, des finances et de l’emploi, d’autre part. Toutefois, notamment en application de recommandations du comité interministériel d’audit des programmes (CIAP), ne sont pas réparties les fonctions d’état major (cabinets ministériels, secrétariat général, agence centrale des achats, médiateur et haut fonctionnaire de défense), les fonctions de pilotage, le personnel mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique du MINEFE ou du MBCPFP. De même les crédits des actions « expertise, audit, évaluation et contrôle » et « contribution au respect du droit et à la sécurité juridique » ne sont pas ventilés car leurs activités vers une multitude de bénéficiaires couvrent des montants peu significatifs. Ces crédits sont ventilés au prorata des effectifs contribuant à la mise en œuvre de chacune des actions du programme selon les clés de répartition décrites supra pour les moyens de gestion. COMMENTAIRE DES RÉSULTATS
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2008 Développement des entreprises, des services et de l’activité touristique ANALYSE DES COÛTS Programme n° 134 123 -->
 
 A ce stade et malgré le peu de recul que permet le caractère récent de l’exercice, l’analyse des coûts du programme a permis de mettre en évidence la diversité des politiques avec lesquelles il interagit. Cela tient au souhait des responsables de programme concernés de ne pas multiplier au sein de chaque programme des moyens de gestion lourds au regard de la faiblesse des effectifs concernés et de rationaliser leur gestion. En outre, le responsable du programme s’est attaché à améliorer les modalités d’appréciation des crédits à déverser en les calculant sur la base de clés reposant en partie sur des effectifs prévisionnels et non pas seulement constatés. Cet effort d’identification des coûts réellement supportés par le programme a vocation à être amplifié dans l’avenir. L’analyse des coûts des actions 9, 10 et 11 permet par ailleurs de mettre en évidence la diversité des politiques auxquelles le programme apporte son soutien, au travers du champ d’action des DRIRE. Néanmoins il convient cependant d’observer que ce programme étant appelé a assurer des fonctions de soutien au profit des programmes politiques de deux ministères, il est particulièrement touché par la réorganisation de la structure budgétaire consécutive aux modifications des périmètres ministériels et que de ce fait, le travail d’évaluation des déversements entre programmes devra être approfondi dans l’avenir.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2008 Régulation économique Programme n° 199 125 -->
 
 ## PROGRAMME 199
 
@@ -3627,7 +3516,6 @@ A ce stade et malgré le peu de recul que permet le caractère récent de l’ex
 <!-- /sommaire -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Régulation économique Programme n° 199 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3644,7 +3532,6 @@ Les principales finalités de ce programme s’articulent autour des deux axes s
 - protéger les consommateurs, pour développer la confiance dans l’acte d’achat, et leur assurer le niveau de sécurité des produits échangés ou circulant sur le territoire qu’ils sont en droit d’exiger. Cette double finalité s’inscrit, pour la DGCCRF comme pour les autorités administratives indépendantes de régulation (Conseil de la concurrence, Commission de régulation de l’énergie – CRE - et Autorité de régulation des communications électroniques et des postes - ARCEP), dans un contexte européen très structurant, qui s’est constitué autour des principes de fonctionnement concurrentiel des marchés et de libre circulation des marchandises. Le code de la consommation et le code de commerce déclinent une partie de ces principes. Alors que prévalait antérieurement la suppression de toute entrave à la liberté des échanges, la nécessité de garantir un niveau de sécurité adapté pour les citoyens s’est récemment imposée face aux évolutions des échanges internationaux et à la multiplicité grandissante des sources d’approvisionnement. La DGCCRF doit, de ce fait, accorder une place accrue à la surveillance et au contrôle des marchandises lors de la première mise sur le marché national. La coopération, l’échange d’informations et les démarches d’analyse de risques sont devenus les fondements indispensables à l’organisation de systèmes de contrôles adaptés aux modalités et à l’ampleur des échanges, dont le volume a quasiment doublé au cours des dix dernières années en Europe. L’approfondissement de cette démarche de coordination et d’échange d’information au niveau national dans ce domaine a pour but d’assurer l’efficacité optimale des actions de prévention en direction des entreprises et des consommateurs, et des actions de contrôle et de répression des activités pouvant porter atteinte à la loyauté des transactions ou à la sûreté des personnes. Dans cet esprit de coopération, la DGCCRF a pour ambition de renforcer sa collaboration tant avec le Conseil de la concurrence qu’avec les autorités de régulation sectorielle. L’ARCEP et la CRE ont pour mission, dans leurs secteurs d’activité respectifs, d’assurer le bon fonctionnement du service public et de veiller au développement d’une concurrence effective, notamment en garantissant aux consommateurs le libre choix du fournisseur, aux opérateurs la liberté d’établissement et aux utilisateurs des réseaux de ces secteurs un accès transparent et non discriminatoire. Le Conseil de la Concurrence veille au bon fonctionnement concurrentiel des marchés en mettant en œuvre les sanctions appropriées lorsque l’atteinte à la concurrence est démontrée. Les objectifs retenus dans le cadre de ce programme reflètent une double préoccupation : d’une part, mettre en place un environnement favorable à la compétitivité des entreprises, en accompagnant leur expansion économique ou commerciale, et, d’autre part, garantir la protection et la sécurité des citoyens et consommateurs, en sécurisant la chaîne logistique. Les cinq objectifs correspondent aux finalités d’intérêt général du programme. Le contrat pluriannuel de performance 2006-2008 signé au printemps 2006 par la DGCCRF est en parfaite cohérence avec ces objectifs (cf. partie "grands projets transversaux et crédits contractualisés"). Pour garantir une concurrence saine entre les acteurs économiques, le programme s’articule autour de trois objectifs, un objectif d’efficacité socio-économique et deux objectifs de qualité du service rendu, permettant la prise en compte des attentes des usagers :
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 199 Régulation économique 127 -->
 
 - renforcer la lutte contre les pratiques préjudiciables au bon fonctionnement des marchés et à l’emploi, notamment en améliorant l'action répressive de la DGCCRF contre le non respect des règles de sécurité et de loyauté et en matière de lutte contre les pratiques anti-concurrentielles (ententes et abus de position dominante), grâce à un ciblage des contrôles qui tienne davantage compte du poids économique des secteurs et de leur intensité concurrentielle (objectif n° 1) ;
 
@@ -3679,7 +3566,6 @@ Les principales finalités de ce programme s’articulent autour des deux axes s
 - INDICATEUR 5.1 : Temps consacré aux enquêtes (concurrence et marchés publics, protection économique du consommateur, qualité loyauté, sécurité du consommateur) rapporté au temps total travaillé (DGCCRF)
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Régulation économique Programme n° 199 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3716,7 +3602,6 @@ Les principales finalités de ce programme s’articulent autour des deux axes s
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 199 Régulation économique 129 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3755,7 +3640,6 @@ Les principales finalités de ce programme s’articulent autour des deux axes s
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Régulation économique Programme n° 199 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p130-t237 pages=130 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3783,7 +3667,6 @@ Les principales finalités de ce programme s’articulent autour des deux axes s
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 199 Régulation économique 131 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3819,7 +3702,6 @@ Action n°08 (7,16%)
 Action n°09 (21,31%)
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Régulation économique Programme n° 199 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -3844,7 +3726,6 @@ Le programme a pour unique opérateur l’Institut national de la consommation (
 Les finalités du programme conduisent à l’organiser en sept actions. L’action « Régulation concurrentielle des marchés » a pour finalité de déterminer et de faire respecter les règles de concurrence afin de favoriser le développement d’un marché ouvert et loyal en luttant contre les pratiques restrictives de concurrence et les pratiques anticoncurrentielles.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 199 Régulation économique 133 -->
 
 L’action « Protection économique du consommateur » a pour finalité de fixer et de faire respecter les règles relatives à l’information des consommateurs et à la loyauté des pratiques commerciales vis-à-vis des consommateurs. L’action « Sécurité du consommateur » a pour finalité de déterminer et de faire respecter les règles de sécurité relatives à des produits alimentaires ou non alimentaires ou à des prestations de service nécessitant des précautions particulières. L’action « Mise en œuvre indépendante du droit de la concurrence », réalisée par le Conseil de la concurrence, a pour finalité la répression des pratiques anticoncurrentielles et l’expertise du fonctionnement des marchés. L’action « Régulation et contrôle des marchés de l’énergie », mise en œuvre par la Commission de régulation de l’énergie (CRE), a pour finalité d’assurer l’exercice d’une concurrence effective et le fonctionnement efficace des marchés de l’électricité et du gaz. A cet effet, elle garantit l’absence de discrimination et elle veille à l’indépendance de l’exercice des missions des gestionnaires de réseaux. Elle contribue au développement du marché unique européen de l’énergie. L’action « Régulation des communications électroniques et des postes », mise en œuvre par l’Autorité de régulation des communications électroniques et des postes (ARCEP), vise, dans le secteur des communications électroniques, à favoriser l’exercice de la concurrence, à veiller à la fourniture et au financement du service public et, en matière de régulation postale, à concilier le service universel et l’introduction de la concurrence. L’action « Soutien » comporte les dépenses des services concernés de la DGCCRF qui sont transversales, car elles ne peuvent être imputées a priori sur une des actions du programme. RÉCAPITULATION DES ACTIONS
 
@@ -3863,7 +3744,6 @@ ACTION n° 08 : Régulation des communications électroniques et des postes (ARC
 ACTION n° 09 : Soutien
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Régulation économique Programme n° 199 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -3894,7 +3774,6 @@ L’action a pour finalité d’informer de façon loyale le consommateur et de 
 Afin de garantir aux consommateurs et aux professionnels la qualité des produits et services, ainsi que la loyauté de l’information et des transactions, la DGCCRF effectue des contrôles, soit de sa propre initiative, soit sur plainte. Ces contrôles visent à prévenir ou sanctionner les tromperies et falsifications, notamment par rapport aux règles et signes de qualité. Certains de ces contrôles peuvent donner lieu à des prélèvements, pour analyse par les laboratoires. La DGCCRF soutient la normalisation et les signes officiels de qualité, notamment en collaborant avec l’Agence française de normalisation (AFNOR), avec laquelle elle a conclu une convention financière, et le Comité français d’accréditation (COFRAC), qui a pour fonction de vérifier la compétence des organismes de contrôle, en vue de leur accorder une accréditation. Les consommateurs, en particulier les plus vulnérables, doivent être en mesure d’effectuer des choix éclairés parmi les offres commerciales et ne pas subir de comportements déloyaux. La DGCCRF détecte et sanctionne les pratiques préjudiciables aux consommateurs (publicité mensongère, faux rabais, ventes liées), notamment sur la base de leurs plaintes. Elle vérifie les règles de la publicité des prix, notamment la sincérité des annonces de réduction de prix, les conditions d’affichage des prix et de délivrance des informations devant être obligatoirement fournies au consommateur. En 2006, les secteurs de l’immobilier, des banques et du soutien scolaire ont fait l’objet de contrôles plus importants. Les relations avec le consommateur (accueil, litiges de la consommation, droit des contrats, soutien aux organisations de consommateurs, lutte contre le surendettement) font partie de cette action. La DGCCRF a ouvert un centre de traitement des appels de consommateurs, qui lui sont transmis par le service interministériel d’appel 39-39. La mise en œuvre de cette action se traduit également par des interventions auprès des opérateurs économiques et des mécanismes de concertation (Conseil national de la consommation).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 199 Régulation économique 135 -->
 
 ## Éléments caractéristiques des activités et des moyens mobilisés
 
@@ -3919,7 +3798,6 @@ La DGCCRF exerce cette action grâce à des services répartis sur le territoire
 La DGCCRF participe, avec les ministères chargés de l’agriculture et de la santé, aux opérations conjointes menées en matière de sécurité alimentaire (ESB, listéria, contamination par les dioxines ou les pesticides, contrôle de traçabilité des OGM), et échange en permanence des informations avec les administrations et les agences spécialisées telles que l’AFSSA (Agence française de sécurité sanitaire des aliments) et l’AFSSAPS (Agence française de sécurité sanitaire des produits de santé). Au plan local, une programmation et une coordination des contrôles sont mises en place avec les services vétérinaires et les services chargés de l’action sanitaire et sociale. Des contrôles coordonnés ou conjoints sont par ailleurs conduits avec la DGDDI, notamment sur les produits importés sur le territoire européen et susceptibles d’être dangereux pour le consommateur. ACTION n° 06 Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence)
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Régulation économique Programme n° 199 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 4,1 %
 
@@ -3940,7 +3818,6 @@ Créé par l’ordonnance du 1er décembre 1986 qui a été intégrée en septem
 - il peut prendre des mesures d’urgence. Pour améliorer l’efficacité de la lutte contre les pratiques anticoncurrentielles et accélérer le traitement des saisines, de nouvelles procédures ont été introduites par la loi du 15 mai 2001 relative aux nouvelles régulations économiques (clémence, transaction) et par l’ordonnance du 4 décembre 2004 portant adaptation de certaines dispositions du code de commerce au droit communautaire de la concurrence (engagements). En outre, pour assurer une pleine efficacité à ses décisions, le Conseil a obtenu de pouvoir infliger des astreintes. Les décisions du Conseil sont susceptibles de faire l’objet d’un recours devant la Cour d’appel de Paris, devant laquelle le Conseil peut, depuis un décret de 2005, présenter des observations orales. L’arrêt de la Cour peut lui-même faire l’objet d’un pourvoi en cassation. Depuis l’entrée en vigueur du règlement communautaire 1/2003 relatif à la mise en œuvre des règles de concurrence prévues aux articles 81 et 82 du traité CE, le Conseil est intégré au réseau européen regroupant la Commission européenne et les autorités nationales de concurrence. Le règlement institue un régime de compétences parallèles permettant à la Commission et aux autorités nationales d’appliquer les articles 81 et 82 du traité CE. Il organise un mécanisme de coopération pour l’attribution des affaires et l’assistance. Afin d'harmoniser le programme de clémence au plan européen, le réseau européen de concurrence s'est accordé sur un programme modèle de clémence qui a abouti le 17 avril 2007 à l'adoption par le Conseil de la concurrence d'un communiqué de procédure relatif au programme de clémence français. Pour assurer une application homogène du droit communautaire de la concurrence par les juridictions nationales, le Conseil peut intervenir auprès des juridictions en tant qu’amicus curiae (son rôle consistant alors à éclairer ces dernières dans des situations débordant le seul intérêt des parties au litige).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 199 Régulation économique 137 -->
 
 ## ACTION n° 07 Régulation et contrôle des marchés de l’énergie (CRE)
 
@@ -3959,7 +3836,6 @@ Conformément au calendrier fixé par les directives européennes l’ouverture 
 La Commission de régulation de l’énergie (CRE), autorité administrative indépendante organisée par les lois du 10 février 2000, du 3 janvier 2003 et du 7 décembre 2006, s’est vu confier les pouvoirs nécessaires pour assurer le bon fonctionnement des marchés de l’électricité et du gaz naturel. La CRE a pour mission générale de concourir au bon fonctionnement des marchés de l’électricité et du gaz naturel au profit du consommateur final. Elle veille en conséquence à la mise en place et au respect de règles claires et transparentes qui donnent les moyens aux consommateurs de faire jouer pleinement la concurrence et aux nouveaux fournisseurs d’entrer sur le marché. A ce titre, elle a pour mission de garantir un accès équitable aux réseaux publics de transport et de distribution de gaz et d’électricité, aux installations de gaz naturel liquéfié (GNL) et aux stockages de gaz. La concurrence ne peut s’exercer que si tous les fournisseurs d’énergie disposent d’un accès à l’ensemble des réseaux, ouvrages et installations de la chaîne d’acheminement de l’énergie jusqu’au consommateur final. Cet accès doit être transparent et non discriminatoire. Pour assurer cette mission, la CRE propose au gouvernement les tarifs d’utilisation des réseaux de transport et de distribution de gaz et d’électricité ainsi que les tarifs d’utilisation des stockages et terminaux méthaniers. La CRE veille également au bon développement des réseaux et à leur bon fonctionnement. Pour cette mission elle approuve les programmes d’investissement des gestionnaires des réseaux de transport aussi bien en électricité qu’en gaz naturel. Elle approuve également les principes de séparation juridique et comptable entre les activités de transport, de fourniture et de distribution. Elle s’assure de l’absence de subventions croisées au sein des entreprises verticalement intégrées des secteurs électrique et gazier en vérifiant les comptes séparés de ces sociétés. Elle veille au respect des codes de bonne conduite et publie chaque année un rapport sur le respect de ces règles ainsi que sur l’indépendance des gestionnaires de réseaux. Elle participe aux initiatives régionales européennes visant à renforcer les interconnexions des réseaux indispensables à la réalisation d’un marché européen intégré de l’électricité et du gaz et à harmoniser la gestion des congestions. La CRE surveille les marchés de l’électricité et du gaz. Elle est notamment chargée, aux termes de la loi du 7 décembre 2006, de la surveillance des transactions sur les marchés de gros, organisés ou non.  L’action de la CRE vise à détecter, par l’analyse des prix et des décisions des acteurs, tout comportement  paraissant anormal et pouvant révéler une manipulation. En rassurant les intervenants, une surveillance efficace favorise la multiplication des transactions et renforce la capacité du marché à donner des signaux de prix pertinents. La confiance dans la formation des prix est également déterminante pour les investisseurs et contribue à la sécurité d’approvisionnement du marché français de l’énergie. La CRE participe à la mise en place des dispositions relatives au service public de l’énergie en vue de concilier concurrence et maintien des missions de service public. Elle procède chaque année à l’évaluation des charges du service public de l’électricité (CSPE) qui sont dues au titre du soutien à la cogénération et aux énergies renouvelables, à la péréquation tarifaire dans les zones non interconnectées et aux dispositions sociales en vigueur depuis 2005.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Régulation économique Programme n° 199 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Elle met en œuvre la procédure des appels d’offres décidés par le ministre chargé de l’énergie pour construire de nouveaux moyens de production d’électricité à partir des énergies renouvelables. Un Comité de règlement des différends et des sanctions, distinct du collège de la Commission, a été créé au sein de la CRE par la loi du 7 décembre 2006. Il a compétence pour régler les différends entre, d’une part, les utilisateurs et, d’autre part, les gestionnaires des réseaux publics de transport ou de distribution d’électricité et de gaz naturel et les exploitants des installations de gaz naturel liquéfié (GNL). L’ensemble des activités de la CRE s’effectue en coordination avec les régulateurs européens, en particulier au sein du Conseil européen des régulateurs de l’énergie (CEER) et du Groupe des régulateurs européens institué par la Commission européenne (ERGEG) dans le domaine de l’électricité et du gaz, mais aussi dans le cadre de relations directes avec les institutions communautaires et de contacts bilatéraux et multilatéraux, notamment par l’Agence internationale de l’énergie (AIE). ACTION n° 08 Régulation des communications électroniques et des postes (ARCEP)
 
@@ -3996,7 +3872,6 @@ L’ARCEP conduit cette action selon les modalités qui suivent : 1 - en matièr
 - de rédiger des documents de consultation publique qui donneront lieu à des projets de décision, lesquels seront transmis pour avis au Conseil de la concurrence puis notifiés à la Commission européenne et aux autres régulateurs européens, qui pourront émettre des observations.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 199 Régulation économique 139 -->
 
 A la fin de ce processus, les décisions pourront entrer en vigueur et conduiront à la mise en œuvre d’un certain nombre d’obligations par les opérateurs qui auront été désignés puissants sur les marchés dont la situation justifie une régulation spécifique. 2 – en matière de régulation du secteur postal : La loi prévoit qu’un décret fixe les caractéristiques de l’offre de service universel. Ce décret précisera les prestations retenues dans chaque catégorie de produits, le niveau de qualité des offres génériques au grand public, l’accessibilité (densité du réseau des bureaux, couverture en boîtes aux lettres de dépôt, jours et heures de distribution, etc.), les indicateurs de la qualité de service. Le secteur réservé au prestataire du service universel postal, suivant les étapes de libéralisation prévues par la directive de juin 2002, comprend les envois de correspondance nationaux et transfrontaliers entrants. La loi instaure pour les opérateurs postaux un régime d’autorisations qui crée un cadre de droits et d’obligations. Le régulateur doit aussi veiller au contrôle du financement équitable du service universel qui s’exerce par le contrôle comptable et tarifaire du prestataire du service universel. Le régulateur sera saisi des différends nés des contrats dérogeant aux conditions du service universel et des litiges relatifs aux conventions d’accès aux moyens indispensables à l’exercice des activités postales. Dans les deux cas, l’Autorité devra s’assurer que les conditions techniques et tarifaires ne sont pas discriminatoires. ACTION n° 09 Soutien
 
@@ -4009,7 +3884,6 @@ Cette action comprend des dépenses qui participent à la mise en œuvre du prog
 - l'ensemble des crédits de fonctionnement ou d'investissement qu'il n'est pas possible d'imputer a priori sur l’une des trois actions opérationnelles de la DGCCRF au sein de ce programme.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Régulation économique Programme n° 199 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4030,7 +3904,6 @@ Les principales pratiques préjudiciables au bon fonctionnement des marchés et 
 Précisions méthodologiques : Le taux des mesures administratives dans le total des suites données aux contrôles est le rapport entre le nombre de ces mesures et le nombre total de suites qui peuvent prendre la forme d’un procès-verbal, d’un rappel de réglementation, d’un courrier d’information notifiant les textes applicables, d’une mesure administrative d’un certificat de non conformité ou d’une saisie. Par mesure administrative, on entend notamment la prise de mesures correctives, le prononcé de la fermeture de l’établissement ou de l’arrêt de l’une de ses activités, la suspension de la mise sur le marché, le retrait, le rappel, la destruction ou la mise en conformité d’un lot de produits. Source des données : système d’information de la DGCCRF.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 199 Régulation économique 141 -->
 
 ## INDICATEUR 1.2 : Taux de suite opérationnelle des indices transmis par les directions départementales de la concurrence et de la répression des fraudes aux services spécialisés (BIEC).
 
@@ -4074,7 +3947,6 @@ Les trois autorités administratives indépendantes (Autorité de régulation de
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Régulation économique Programme n° 199 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Précisions méthodologiques : Certains avis sont soumis à délais tandis que les autres ne sont pas encadrés :
 
@@ -4119,7 +3991,6 @@ L’objectif est d’obtenir que les produits (non alimentaires ou alimentaires)
 Précisions méthodologiques : L’indicateur rapporte le nombre d’établissements visités au moins une fois au cours de l’année dans le cadre du contrôle de la première mise sur le marché au nombre total d’établissements éligibles au contrôle de la première mise sur le marché (CPMM). Compte tenu du nombre élevé d’entreprises éligibles au CPMM, toutes les entreprises finalement retenues en raison du risque qu’elles représentent ne pourront pas être contrôlées en une seule année. Il est donc important de prévoir une programmation pluriannuelle sur trois ans par exemple.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 199 Régulation économique 143 -->
 
 Mode de calcul : le taux de couverture correspond aux nombre d'établissements visités, rapporté à l'ensemble des entreprises identifiées comme à risque, l'objectif est de les voir toutes sur une période de trois ans. Sources des données : système d’information de la DGCCRF OBJECTIF n° 4 : Fournir un service de qualité en apportant des réponses rapides et satisfaisantes aux usagers
 
@@ -4150,12 +4021,10 @@ La DGCCRF poursuit un objectif de renforcement de la présence des agents sur le
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Régulation économique Programme n° 199 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Précisions méthodologiques : Source des données : les données sont issues des comptes rendus informatisés saisis chaque semaine par les services déconcentrés de la DGCCRF. Les prévisions 2007 à 2008 prennent en compte les éléments connus au premier semestre 2006.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 145 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -4196,7 +4065,6 @@ Précisions méthodologiques : Source des données : les données sont issues de
 La répartition 2007 des emplois par catégorie mentionnée dans le premier tableau relatif aux dépenses de personnel ci-dessus est celle qui figurait dans le Projet annuel de performances pour 2007. Toutefois, l’effet de diverses décisions prises en fin de gestion 2006 et en gestion 2007 a conduit à actualiser la ventilation des emplois par catégorie de la façon suivante :
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p146-t117 pages=146 -->
 |  | Catégorie d’emplois | Répartition actualisée pour 2007 |
@@ -4231,7 +4099,6 @@ Toutes catégories confondues, 120 départs définitifs sont prévus, dont 89 au
 Toutes catégories confondues, 246 entrées sont prévues, dont 242 au titre des recrutements externes de titulaires ou de contractuels. Les dates moyennes d’entrée sont estimées à juillet pour les agents de catégorie A+, à août pour les agents de catégorie A, à septembre pour les agents de catégorie B et à octobre pour les agents de catégorie C. Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit. Ces coûts s’entendent hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales. Pour les catégories A+ ils concernent un effectif restreint ce qui le rend peu significatif (la DGCCRF n’effectue pas de recrutement en A+).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 147 -->
 
 <!-- tableau id=p147-t130 pages=147 -->
 |  | Coût moyen d’entrée | Coût moyen de sortie |
@@ -4266,7 +4133,6 @@ Les personnels du programme connaissent une évolution de leur rémunération li
 Concernant la DGCCRF, les actions de concurrence et de protection du consommateur sont des activités d’enquête sur les opérateurs économiques. La notion d’enquête est trop disparate pour donner lieu à un indicateur d’activité satisfaisant. Le nombre d’établissements visités au moins une fois dans l’année donne une mesure plus fiable de l’activité de contrôle sur les opérateurs économiques. Le nombre de visites dans ces établissements et le nombre de kilomètres parcourus en véhicules de service fournissent des indicateurs complémentaires. Pour mémoire, l’activité des laboratoires est désormais retracée au sein du programme 218 « Conduite et pilotage des politiques économique et financière » suite aux modifications des périmètres ministériels. Pour la ventilation des effectifs par actions, on distingue les effectifs d’enquêtes qui couvrent les actions n°01 « Régulation concurrentielle des marchés », n°02 « Protection économique du consommateur » et n°05 « Sécurité du consommateur ». L’action n°09 « Soutien » comptabilise les effectifs affectés aux fonctions d’état-major de l’administration centrale ainsi que ceux des services à compétence nationale de moyens (service informatique SICCRF et école ENCCRF). Hormis ces effectifs, la plupart des agents ont une activité polyvalente, qui ne peut être répartie a priori en fonction des temps agent mesurés quotidiennement pour les activités d’enquêtes. Concernant la Commission de régulation de l’énergie : c’est dans un contexte caractérisé par la préparation de l’ouverture complète des marchés du gaz et de l’électricité à échéance du 1er juillet 2007, que la commission de régulation de l’énergie (CRE) a vu évoluer le niveau des emplois budgétaires (ETPT) de la façon suivante entre 2005 et 2008 : 117 emplois en 2005, 120 en 2006, 126 en 2007 et 131 en 2008. L’ensemble des effectifs de catégorie A représente 90% du total des emplois de la CRE. Pour ses recrutements, la CRE fait essentiellement appel à des personnels expérimentés, disposant d’un haut degré de technicité et immédiatement opérationnels sur les responsabilités qui leur sont confiées. C’est ainsi que plus de 80% des effectifs de la CRE sont constitués d’agents contractuels, dont plus d’un tiers provient du secteur de l’énergie. 85% des effectifs de la CRE seront affectés en 2008 aux fonctions opérationnelles de la régulation, tandis que 15% assureront des fonctions de support : administration, gestion, communication, informatique, documentation. Le montant des crédits de masse salariale de la CRE s’élèvera, en 2008, à 11,40 millions d’euros (y compris les cotisations patronales pour pensions civiles des fonctionnaires inscrites au budget de la CRE).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Concernant le Conseil de la concurrence, le niveau d’emploi s’établira en 2008 à 127 ETPT (+2 par rapport à 2007). Les effectifs supplémentaires vont permettre au Conseil de créer et de renforcer des services transversaux, distincts des services d’instruction, ayant pour vocation d’intervenir :
 
@@ -4295,7 +4161,6 @@ Une enveloppe de 1,83 million d’euros a été prévue pour le programme au tit
 Les prestations sociales et allocations diverses prises en charge par l’État dont le financement est prévu par le programme sont estimées à 1,31 million d’euros. Elles concernent notamment les congés de longue durée (revenu de substitution des agents en position de CLD), les accidents de service / accidents du travail et maladies professionnelles, les revenus de remplacement du congé de fin d’activité, les allocations pour perte d’emplois, les allocations d’invalidité temporaire, et le capital décès.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 149 -->
 
 Le financement de ces prestations sociales est prévu dans les crédits du programme. L’action sociale interministérielle Les crédits du titre 2 permettent la mise en œuvre de prestations interministérielles à réglementation commune telles que :
 
@@ -4310,7 +4175,6 @@ Le financement de ces prestations sociales est prévu dans les crédits du progr
 Dans le contexte de la mise en œuvre de la loi organique relative aux lois de finances du 1er août 2001 (LOLF), le programme « Régulation économique » offre un cadre annuel commun cohérent pour les services de la DGCCRF. Cependant, afin d'apporter à cette direction la pluriannualité nécessaire pour inscrire sa stratégie dans la durée et préciser les moyens alloués pour atteindre ses objectifs, le processus de contractualisation associant respectivement la DGCCRF avec le secrétariat général du MINEFI et la direction du budget s'est concrétisé par la signature d'un contrat de performance au printemps 2006. Cette démarche contractuelle illustre pleinement l'effort de modernisation et la culture de performance dans lesquels est engagée cette direction. Elle est présentée succinctement dans les développements suivants. La DGCCRF a signé le 20 juin 2006 un contrat pluriannuel de performance qui couvre la période 2006-2008. Ce contrat identifie quatre orientations stratégiques déclinées en quinze engagements opérationnels. La première orientation vise à rééquilibrer les interventions de la direction entre ses trois grandes missions au profit notamment de la régulation concurrentielle des marchés et à définir des priorités en prise avec les acteurs économiques, entreprises et consommateurs tout en renforçant les partenariats avec d’autres intervenants dans les domaines communs (autres administrations de contrôle, autorités de régulation, mouvement consumériste, etc.). La deuxième orientation porte sur l’amélioration de l’impact de l’action de la direction par le développement de l’effectivité des contrôles réalisés notamment en utilisant les nouvelles mesures alternatives aux poursuites pénales (ordonnance pénale, transaction, etc.). Elle vise également à renforcer la culture de résultat et améliorer la communication. Les deux orientations suivantes touchent davantage au fonctionnement de la direction, à travers une organisation qui s’appuiera beaucoup plus sur le niveau régional et une activité en réseau, et par une gestion renouvelée des ressources humaines ainsi que des moyens optimisés. A cet égard, si les applications informatiques métiers permettent d’améliorer et fiabiliser les informations sur les acteurs économiques contrôlés, elles ne peuvent pas remplacer l’enquêteur sur le terrain. Seules les fonctions de gestion administratives offrent des possibilités de gains de productivité, par le biais de la régionalisation des structures déconcentrées ou par la mise en place de nouveaux outils de gestion (SIRH par exemple). Dans ce contexte, après 13 emplois en 2006, 15 en 2007, ce sont 17 emplois qui sont supprimés en 2008. Les moyens autres que ceux de personnel seront reconduits en 2008 à leur montant de la LFI 2007. Toutefois, les crédits de fonctionnement et d'investissement (5,5 millions d’euros) du service commun des laboratoires sont désormais inscrits sur le programme 218 « Conduite et pilotage des politiques économique et financière » de la mission « Gestion et contrôle des finances publiques et des ressources humaines ». La répartition des crédits de fonctionnement et d'investissement inscrits sur le programme 199 est la suivante :
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - 12,2 millions d’euros en faveur de l’Institut national de la consommation et du mouvement consumériste ;
 
@@ -4319,7 +4183,6 @@ Dans le contexte de la mise en œuvre de la loi organique relative aux lois de f
 - 0,7 million d’euros de crédits d’investissement.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 151 -->
 
 <!-- tableau id=p151-t173 pages=151 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4342,7 +4205,6 @@ Dans le contexte de la mise en œuvre de la loi organique relative aux lois de f
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -4390,7 +4252,6 @@ Les crédits d’investissement de l’action n°01 sont inscrits dans l’actio
 Les coûts présentés dans le tableau ci-dessus sont calculés à partir des crédits demandés pour 2008 (soit 61.935.243 €). Le nombre de jours enquêteurs sur le terrain pour l’action « Régulation concurrentielle des marchés » est issu du logiciel « AGAT » (bilan 2006 établi en 2007).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 153 -->
 
 La prévision 2008 du nombre de jours enquêteurs consacré à cette action s’établit au niveau de 2007. (*) Définition d’une action de contrôle : il s’agit d’un contrôle sur un produit ou une prestation à l'occasion d'une visite chez un professionnel ou dans une entreprise. Cette visite peut donc générer plusieurs actions de contrôle sur des points particuliers de l’activité. ACTION n° 02 : Protection économique du consommateur
 
@@ -4426,7 +4287,6 @@ L’action « Protection économique du consommateur », conduite par la DGCCRF,
 Les crédits communs aux trois actions de la DGCCRF (« Régulation concurrentielle des marchés », « Protection économique du consommateur » et « Sécurité du consommateur ») correspondant aux locaux, aux véhicules de services des enquêteurs, à la formation, à la communication, à l’informatique et au pilotage sont inscrits dans l’action n°09 « Soutien ». La subvention de fonctionnement de l’Institut national de la consommation (INC) est inscrite dans les crédits de fonctionnement de l’action n°02 (subvention pour charge de service public).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## DÉPENSES D’INVESTISSEMENT
 
@@ -4462,7 +4322,6 @@ L’action n° 02 comporte des dépenses d’intervention en faveur des associat
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 155 -->
 
 <!-- tableau id=p155-t147 pages=155 -->
 - **Titre** : EFFECTIFS
@@ -4505,7 +4364,6 @@ Les crédits d’investissement de l’action n°05 sont inscrits dans l’actio
 (*) Voir renvoi (*) tableau coûts synthétiques action 1
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Les coûts présentés dans le tableau ci-dessus sont calculés à partir des crédits demandés pour 2008 (soit 28.513.698 € hors subvention à la Commission de sécurité des consommateurs). Le nombre de jours enquêteurs sur le terrain pour l’action n° 05 est issu du logiciel « AGAT » (bilan 2006 établi en 2007). ACTION n° 06 : Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence)
 
@@ -4551,7 +4409,6 @@ Les coûts immobiliers regroupent l'ensemble des postes afférents à la structu
 Les dépenses liées au renouvellement et à la maintenance de ses matériels sont évaluées à 280.000 €. Les dépenses de maintenance et de développement de l'application Pégase pour la gestion des dossiers s'élèvent à 80.000 €. En 2008, le Conseil a prévu de moderniser et de sécuriser ses accès à Internet et sa messagerie électronique. Le coût de ce projet, en prestations et en matériels, est évalué à 120.000 €.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 157 -->
 
 ## LA LOGISTIQUE
 
@@ -4593,7 +4450,6 @@ Ce poste recouvre notamment les dépenses liées à l'activité communautaire et
 Outre les crédits de rémunérations afférents à ces effectifs, cette action porte également les crédits de fonctionnement justifiés ci-dessous.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4630,7 +4486,6 @@ Pour 2008, les dépenses de fonctionnement courant (matériel et fournitures de 
 Priorité a été donnée au développement des compétences informatiques en interne afin d’assurer la maîtrise de la qualité et de la sécurité des systèmes et dans un souci d’économie budgétaire. Seule la maintenance des matériels d’exploitation est externalisée. Les dépenses informatiques de la CRE pour 2008 représentent 3,7% du total des dépenses de fonctionnement en progression par rapport à 2007 en raison du renouvellement d’une partie du parc bureautique et des serveurs.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 159 -->
 
 <!-- tableau id=p159-t151 pages=159 -->
 - **Titre** : ACTION n° 08 : Régulation des communications électroniques et des postes (ARCEP)
@@ -4686,7 +4541,6 @@ Ces dépenses comportent principalement le montant du loyer (2,495 millions d’
 Autorisations d’engagement : 1 100 000 € et crédits de paiement : 1 100 000 € Hors réseaux, ces dépenses sont estimées à 0,95 million d’euros.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## DÉPENSES DE LOGISTIQUE
 
@@ -4734,7 +4588,6 @@ La DGCCRF a choisi de faire porter les 17 suppressions d'emplois prévues en 200
 Les crédits de fonctionnement communs aux trois actions de la DGCCRF (« Régulation concurrentielle des marchés », « Protection économique du consommateur » et « Sécurité du consommateur »), soit au total 21,78 millions d’euros d’AE et de CP, correspondent à trois postes principaux de dépenses : Poste n°1 Les dépenses relatives au plateau technique de base (c'est-à-dire les dépenses relatives aux loyers, fluides, nettoyage, entretien et aménagement des locaux) pour un montant de 11,13 millions d’euros en AE/CP. La DGCCRF occupe en 2007 plus de 74.000 m² (surface SHON) et gère 126 immeubles (hors laboratoires et logements de fonction), dont 59% en domanial. Le parc immobilier de la direction peut désormais être considéré comme stable, à l'issue des opérations de réorganisation territoriale liées à la régionalisation. La part des moyens consacrés aux loyers augmente depuis plusieurs années, le marché évoluant à la hausse. Le relogement de certaines directions départementales (Mende par exemple), rendu nécessaire par l’état des locaux actuellement occupés, devrait être mené à bien. Poste n°2 Les dépenses relatives aux missions (c'est-à-dire les frais de déplacement, le parc automobile, les frais de téléphonie et frais postaux et les dépenses informatiques) pour un montant de 9,5 millions d’euros. Poste n°3 Les dépenses relatives au cadre de travail (c'est-à-dire les achats de mobilier, de matériels ou de prestations non spécifiques et courants, les frais de congés et de changement de résidence, les versements aux œuvres sociales, pour un montant de 1,15 million d’euros. La direction poursuit la réduction de son parc de véhicules de services, qui s'élève désormais à 691 véhicules. L'application des directives de la mission interministérielle de modernisation de la gestion du parc automobile de l'État (MINGA) conduit au remplacement de véhicules anciens par des modèles répondant mieux aux préoccupations environnementales, mais dont le coût demeure élevé. En 2008, la DGCCRF sera amenée à remplacer une part de son parc informatique, soit près de 2.000 unités centrales, ainsi qu'environ 40 serveurs des unités déconcentrées.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 161 -->
 
 ## 2/ Les crédits de fonctionnement des laboratoires (DGCCRF)
 
@@ -4757,7 +4610,6 @@ Les dépenses d’investissement au titre de la maintenance du parc immobilier s
 Déterminants physiques de la dépense : Le tableau ci-dessous détaille la répartition et l’évolution des moyens de fonctionnement communs aux trois actions de la DGCCRF, hors crédits du service commun des laboratoires.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p162-t116 pages=162 -->
 | Nature de la dépense | Pourcentage des dépenses 2006 |
@@ -4783,7 +4635,6 @@ Ces coûts représentent des ratios indicatifs des frais de fonctionnement néce
 Un établissement visité est un établissement (entreprise ou professionnel) dans lequel les enquêteurs de la DGCCRF ont effectué au moins une visite. Au cours d'une même visite, plusieurs actions de contrôles (cf. définition de l’action de contrôle dans l’action n°01 / Coûts synthétiques) sont réalisées et peuvent être reliées aux trois actions n°01, 02 ou 05. Pour cette raison, les établissements visités sont indiqués à l'action n°09.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2008 OPÉRATEURS Programme n° 199 Régulation économique 163 -->
 
 # OPÉRATEURS
 
@@ -4809,7 +4660,6 @@ Le programme 199 comporte un opérateur unique : l’Institut National de la Con
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Régulation économique Programme n° 199 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4910,7 +4760,6 @@ Soutien
 Soutien
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 199 Régulation économique 165 -->
 
 <!-- tableau id=p165-t171 pages=165 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -4952,7 +4801,6 @@ L’action « Soutien » du programme comprend :
 - l'ensemble des crédits de fonctionnement ou d'investissement qu'il n'est pas possible d'imputer a priori sur une des trois actions opérationnelles de la DGCCRF au sein de ce programme.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Régulation économique Programme n° 199 ANALYSE DES COÛTS PLF 2008 -->
 
 La répartition des crédits de l’action « Soutien » sur chacune des actions opérationnelles concernées s’effectue au prorata des effectifs participant à sa mise en œuvre, soit :
 

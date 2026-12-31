@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sport, jeunesse et vie associative
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport, jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -128,7 +125,6 @@ Priorité du Gouvernement, la politique en faveur de la jeunesse s’inscrit dan
 Le programme « Jeunesse et vie associative » permet à l’Etat d’exercer son rôle d’impulsion, de coordination interministérielle, d’expertise, d’innovation, de régulation et de financement direct de certaines actions. L’un des objectifs est de favoriser la mobilité des jeunes et leurs possibilités d’engagement au sein de la société. Cela passe par le soutien accordé à différents dispositifs comme les plateformes locales de mobilité initiées en 2013, l’Office franco- allemand pour la jeunesse, l’Office franco-québécois pour la jeunesse. De même, le développement du service civique constitue l’un des axes prioritaires pour 2014, avec le souhait de toucher un total de 31 000 volontaires cette année, l’objectif 2015 demeurant quant à lui conforme au budget triennal 2013-2015. L’accès au service civique sera notamment encouragé pour les jeunes résidant dans les quartiers prioritaires de la politique de la ville ou pour les jeunes en situation de handicap. Il s’agira aussi de veiller à la diversité et à la qualité des missions et à celle des organismes d’accueil.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Sport, jeunesse et vie associative 9 -->
 
 Le programme permettra également de poursuivre le soutien à la vie associative, sur le fondement des préconisations du Haut Conseil à la vie associative. Dans ce domaine, l’État agira de concert avec les associations et les collectivités territoriales pour sécuriser les relations contractuelles avec les associations et défendre un modèle de service public reposant sur l’initiative associative et la subvention, chaque fois que cela est permis par le droit communautaire. La nouvelle Charte des engagements réciproques, qui traduit la reconnaissance du rôle joué par les associations dans le dialogue civil, donnera une reconnaissance nouvelle à ce partenariat.
 
@@ -158,7 +154,6 @@ Enfin, les services du ministère sont pleinement mobilisés, aux niveaux centra
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport, jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 <!-- tableau id=p010-t147 pages=10 -->
 - **Titre** : PLAFONDS DE LA MISSION (hors programmes d'investissements d'avenir)
@@ -206,7 +201,6 @@ Pour le secteur « Jeunesse et vie associative », il s’agira, pour l’année
 - de renforcer la capacité d’expertise stratégique du ministère dans son rôle d’observatoire de la jeunesse et dans les champs de la statistique, de l’évaluation des politiques publiques et de la vie associative au sein de l’INJEP, service à compétence nationale ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Sport, jeunesse et vie associative 11 -->
 
 - d’élaborer ou de mettre à jour et de faire partager des outils contractuels permettant de préserver l’initiative associative. Les moyens humains et de fonctionnement consacrés à la mise en œuvre des politiques du sport, de la jeunesse et de la vie associative sont retranscrits à travers l’analyse des coûts, qui repose sur le déversement de dépenses indirectes, constituées des crédits de personnel, de fonctionnement et d’immobilier inscrits principalement sur le programme support contributeur n°124 « Conduite et soutien des politiques sanitaires, sociales, du sport de la jeunesse et de la vie associative ». Dans le cadre de la préparation du PLF 2014, deux enquêtes-activité ont été menées respectivement en services déconcentrés et en administration centrale : elles permettent de mesurer précisément l’activité des services et de procéder à une consolidation des crédits sur chacune des actions des deux programmes de politique publique de la mission.
 
@@ -243,7 +237,6 @@ En matière de politique de la jeunesse, l’orientation est de développer des 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport, jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ### OBJECTIF : Favoriser l’engagement et la mobilité des jeunes
 
@@ -256,7 +249,6 @@ En matière de politique de la jeunesse, l’orientation est de développer des 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Sport, jeunesse et vie associative 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -279,7 +271,6 @@ En matière de politique de la jeunesse, l’orientation est de développer des 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sport, jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -305,7 +296,6 @@ En matière de politique de la jeunesse, l’orientation est de développer des 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 219 -->
 
 # Sport
 
@@ -327,7 +317,6 @@ En matière de politique de la jeunesse, l’orientation est de développer des 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport Programme n° 219 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -356,7 +345,6 @@ Il existe un engouement réel pour les activités physiques et sportives. Deux p
 - des inégalités entre les différentes composantes de la société française ensuite : la proportion des jeunes filles et des femmes dans les licences sportives demeure plus faible que celle des garçons et des hommes, même si elle est en augmentation. La pratique sportive des personnes en situation de handicap reste trop limitée. Le taux de licences dans les quartiers prioritaires de la politique de la ville est plus de deux fois inférieur au taux national alors qu’à l’inverse, les catégories socioprofessionnelles supérieures et les professions intermédiaires sont les plus investies dans la pratique sportive avec un engagement plus fréquent dans les clubs. Dans son rapport public thématique consacré à la politique sportive, la Cour des comptes a mis en évidence l’insuffisante efficacité de la politique de lutte contre les inégalités d’accès au sport en raison notamment de la trop grande dispersion des interventions du Centre national pour le développement du sport (CNDS). Une action résolue a donc été conduite dès 2013 afin de recentrer le CNDS sur le sport pour tous : les crédits de ce fonds consacrés au financement des grands événements ont été réduits et le financement des stades de l’Euro 2016 sera assuré par des ressources spécifiques. Une concertation a par ailleurs été engagée avec les élus locaux et le mouvement sportif pour que les moyens du CNDS destinés aux clubs et aux équipements sportifs soient concentrés sur les publics et les territoires qui subissent les plus grandes inégalités d’accès au sport. Cette réforme sera finalisée pour 2014. Enfin, les ressources du CNDS seront consolidées en 2014 avec notamment une extension de l’assiette du prélèvement sur les droits de diffusion télévisuels de manifestations sportives, dit « taxe Buffet », qui permettra que les compétitions internationales organisées sur le sol français participent à la solidarité financière avec le sport amateur.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 219 Sport 17 -->
 
 ### Deuxième orientation : le renforcement de la performance du sport du haut niveau
 
@@ -371,7 +359,6 @@ La Cour des comptes a souligné l’impact du sport du haut niveau sur le rayonn
 La France dispose déjà d’un important dispositif de lutte contre le dopage, qu’il s’agisse de ses normes juridiques, conformes au code mondial antidopage et aux standards internationaux, de l’Agence de lutte contre le dopage, de son programme national de prévention du dopage, de son action résolue de lutte contre les trafics de produits dopants ou encore de la politique de recherche avec l’industrie pharmaceutique. Cet effort devra être poursuivi et même amplifié au niveau national avec le projet de modernisation du code du sport ; au niveau européen dans le cadre des travaux conduits au Conseil de l’Europe et à la commission européenne ; et au niveau international avec la refonte du code mondial anti-dopage. Aujourd’hui notre pays est également à la pointe de la lutte contre les matchs truqués dans le cadre des paris sportifs. Au niveau national, l’accent a d’abord été mis sur la prévention. Pour limiter le risque de matchs truqués, les paris sur les matchs sans enjeux ont été interdits. La sensibilisation des joueurs a été intégrée dans toutes les formations. Ensuite, afin d’améliorer la coordination des actions du mouvement sportif en ce domaine, un délégué intégrité a été nommé dans chaque fédération. En outre, pour faciliter l’identification des tricheurs, un décret permet désormais à l’ARJEL de vérifier que les acteurs d’une compétition ne parient pas sur leurs propres matchs. Enfin, au niveau international, la France occupe la vice-présidence du groupe de rédaction d’une convention internationale sur la lutte contre les matchs truqués, qui devrait aboutir en août 2014. Les travaux des deux comités d’éthique consacrés l’un au « supportérisme » et l’autre à la lutte contre les discriminations seront poursuivis au sein de la formation restreinte « éthique et valeurs du sport » du Conseil national du sport créé par le décret n°2013-289 du 4 avril 2013.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport Programme n° 219 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ### Quatrième orientation : la promotion du « sport santé » comme facteur de santé publique
 
@@ -384,7 +371,6 @@ Ce développement repose sur l’adaptation du dispositif de formation aux méti
 - avec le comité français du sport international, le mouvement sportif dispose désormais de l’outil qui lui permettra de développer une diplomatie sportive d’influence destinée à permettre à la France d’obtenir l’organisation de grands événements sportifs dont l’impact sur l’économie locale, le tourisme et les entreprises du sport n’est plus à démontrer ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 219 Sport 19 -->
 
 - la direction des sports participera en 2014 aux actions engagées par les services du ministère du commerce extérieur
 
@@ -425,7 +411,6 @@ INDICATEUR 4.1 Nombre de sportifs de haut niveau ou « espoirs » ayant satisfai
 ### INDICATEUR 5.2 Part des formations assurées dans le réseau des établissements correspondant aux secteurs cibles « coeur de métier »
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -434,7 +419,6 @@ INDICATEUR 4.1 Nombre de sportifs de haut niveau ou « espoirs » ayant satisfai
 L’État, les collectivités territoriales et leurs groupements, les fédérations sportives, les associations et les clubs locaux participent au développement de la pratique sportive. Le ministère chargé des sports intervient, au nom de l’État, pour initier et mettre en œuvre cette politique en faveur du sport en renforçant la connaissance et l’analyse des pratiques sportives, en attribuant des concours financiers et en personnels, en assurant la qualité de l’encadrement, en contribuant à la réalisation d’équipements sportifs et en soutenant l’organisation de grands événements internationaux qui ont un impact certain sur le nombre des licences. 2014 sera l’année d’une nouvelle génération des conventions d’objectifs passées avec les fédérations sportives. Le traitement de la réduction des inégalités d’accès entre les femmes et les hommes, entre les territoires urbains et ruraux, entre les personnes valides et les personnes en situation de handicap, d’une part, et la pratique des adolescents, d’autre part, feront l’objet d’une attention particulière. Les licences sont délivrées par les fédérations sportives qui entretiennent avec l’État des relations d’ordre juridique par la tutelle exercée et financières par le concours apporté par l’Etat dans le cadre des conventions d’objectifs. Enfin, en termes d’appui en personnel, 1.660 agents du ministère exerçant des missions de conseiller technique sportif (CTS) sont placés auprès des fédérations, au niveau national ou régional (ligues régionales) qui assurent des missions de développement de la pratique sportive, de promotion de la performance des sportifs français et de formation des cadres en vue des compétitions internationales. L’indicateur de résultat (indicateur 1.1) associé à l’objectif de réduction des inégalités dans la pratique sportive permet d’apprécier, in fine, l’impact des actions volontaristes de développement qu’accompagne le ministère. Les actions proposées se caractérisent par une pratique diversifiée et adaptée aux publics visés, des plans de féminisation et la prise en compte des difficultés rencontrées dans les quartiers populaires. Le ministère chargé des sports finance, au plan national, les projets des fédérations qui développent ce type d’actions dans le cadre des conventions d’objectifs et, au plan local, par le biais des plans de développement proposés par les clubs sportifs. Pour chacune des fédérations, c’est un élément permettant d’apprécier l’évolution des pratiques et des disciplines concernées et d’en déduire, après analyse des contextes particuliers (démographie, répartition territoriale, coût des pratiques et financement des fédérations, sécurité…) des plans d’action qui peuvent avoir pour effet d’augmenter le nombre de licences ou, si nécessaire, d’enrayer des baisses et favoriser la pratique sportive des publics prioritaires. La stratégie volontariste suivie par le ministère se traduit par un appui humain, matériel et financier aux fédérations et aux clubs sportifs. Le ministère soutient très prioritairement la pratique sportive licenciée, car le club est porteur de valeurs, constitue un outil de la « mixité sociale » et favorise l’engagement citoyen. Le club est un espace de rencontres entre des individus que rien ne prédestinait à se côtoyer. Il permet à certains publics qui en sont souvent éloignés d’accéder à des responsabilités. Le ministère, par le biais du CNDS, intervient en tant que co-financeur des équipements sportifs et défend au sein des instances de cet établissement une politique de rééquilibrage territorial. Il est donc apparu pertinent de mesurer la réalisation de cette politique par un indicateur (indicateur 1.2) reflétant le soutien financier apporté par l’État (CNDS) aux départements dits « sous-équipés ». Par ailleurs, l’Etat intervient auprès des maîtres d’ouvrage (et notamment des collectivités territoriales) en tant que facilitateur par la mise à disposition des informations issues notamment du RES (recensement des équipements sportifs, cartographie des fédérations,...) qui mettent en lumière des écarts entre territoires. D’une manière générale, les services du ministère des sports apportent leurs conseils et expertise aux collectivités maitres d’ouvrage et une mission d’ingénierie. Les subventions allouées par le centre national pour le développement du sport (CNDS) dans le cadre de la part territoriale (indicateur 1.3) constituent un soutien à des associations locales dont l’action met en œuvre les priorités ministérielles pour la réduction des inégalités territoriales, sociales, économiques et physiques et la lutte contre la violence et les incivilités. Les associations sportives locales constituent le maillage le plus adapté à des politiques sportives de proximité y compris en matière de développement maîtrisé des sports de nature qui doivent répondre aux mêmes critères de sécurité. Les études réalisées par le ministère montrent que les personnes socialement défavorisées pratiquent nettement moins d’activité sportive que d’autres publics. Un des objectifs du ministère est de rapprocher la proportion des jeunes filles et des femmes détenant une licence (37 % environ) de la proportion de femmes dans la population (50 %). De même, l’objectif de favoriser l’insertion des personnes handicapées passe par un soutien aux projets des fédérations « spécifiques » mais aussi par une incitation des autres fédérations et des clubs qui leur sont affiliés à intégrer dans leurs activités les personnes handicapées. Dans le cadre du projet de modernisation du code du sport, le ministère examinera avec l’ensemble des partenaires réunis au sein du Conseil national du sport, les leviers à actionner permettant d’infléchir ces tendances. Cette politique se traduit également par la valorisation et la diffusion de « bonnes pratiques », la mise en place d’observatoires, de diagnostics, l’animation de réseau par les quatre pôles ressources nationaux (sport et handicaps, sport éducation mixités et citoyenneté, sports de nature, sport-santé) avec notamment l’organisation de rencontres interfédérales.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 21 -->
 
 ### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
@@ -469,7 +453,6 @@ Sources des données : Mission des Études, de l’Observation et des Statistiqu
 - que le taux de licences des jeunes de 14 à 20 ans est 1,82 fois plus élevé que le taux de licences au plan national (48,7 / 26,8 -> 1,82) - que le taux de licences au plan national est 1,37 fois plus élevé que le taux de licences féminines (26,8 / 19,6 ->1,37) - que le taux de licences au plan national est 2,16 fois plus élevé que le taux de licences en ZUS (26,8 / 12,4 -> 2,16)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -510,7 +493,6 @@ La notion d’équipement sportif recèle une grande diversité. Ainsi, l’indi
 Le ratio national du nombre d’équipements sportifs pour 10.000 habitants (pour les 5 familles d’équipements sportifs considérées) s’établit à 19,14 en 2012 (à la date du 7 janvier 2013), contre 19,03 en 2011 et 19,06 en 2010.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -545,7 +527,6 @@ Dynamique Espoir Banlieue (à compter de 2009), dans la rubrique « statut du te
 Les crédits mobilisés pour les différents sous-indicateurs en 2012 ont été les suivants : 5,6 millions d’euros pour les personnes handicapées ; 6,6 millions d’euros pour les jeunes filles et femmes (pour des actions ciblées et non au titre du développement général de la pratique) ; 35,3 millions d’euros pour les publics socialement défavorisés (ZUS et DSR). Les prévisions pour 2014 et 2015 se basent sur une progression régulière de la fraction de la part territoriale du CNDS consacrée aux publics ou territoires prioritaires. Il est à noter qu’à la demande de la ministre chargée des sports, le CNDS a engagé en 2013 des travaux et des concertations en vue de réformer à partir de 2014 ses critères d‘attribution de subvention et de répartition territoriale des crédits qui sont de nature à peser sur l’évolution de l’indicateur.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### OBJECTIF n° 2 : Promouvoir la rigueur financière et l’efficacité des fédérations sportives
 
@@ -599,7 +580,6 @@ Le champ de l’indicateur est limité aux fédérations bénéficiant d’un so
 Les données financières des fédérations agréées bénéficiant d’un soutien financier du ministère des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 25 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -639,7 +619,6 @@ La décomposition des réalisés 2011 et 2012, par type de fédérations, est la
 - 2012 : 4 fédérations présentant une subvention du ministère des sports > 50 % de leurs ressources dont 4 fédérations unisport et aucune fédération multisports ; 74 présentant une subvention du ministère des sports > 10 % de leurs ressources dont 58 fédérations unisport et 16 fédérations multisports. Les prévisions pour 2013 et 2014 prennent en compte l’impact attendu des compétitions ainsi que les éléments prévisionnels disponibles. L’année cible est fixée à 2016 en cohérence avec les jeux olympiques devant se dérouler cette année là à Rio.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### OBJECTIF n° 3 : Conforter le rang de la France parmi les grandes nations sportives et favoriser l’insertion professionnelle des sportifs de haut niveau
 
@@ -680,7 +659,6 @@ Le renseignement de ce sous-indicateur n’est réactualisé que tous les deux a
 Sous-indicateur 3.1.2 : Le mode de calcul est basé sur la méthode universelle du tableau des médailles lors des épreuves paralympiques d’été et d’hiver. Le classement des nations est calculé à partir du nombre de médailles d’or avec un départage des ex-æquo en fonction du nombre de médailles d’argent puis de bronze.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 27 -->
 
 Le renseignement de ce sous-indicateur n’est réactualisé que tous les deux ans, à l’occasion des Jeux Paralympiques d’hiver ou d’été, soit à la fin de chaque année paire. La réalisation 2011 est donc, par construction, déterminée par le cumul des performances réalisées à Pékin (2008) et à Vancouver (2010). La réalisation 2012 correspond au cumul des performances réalisées à Vancouver (2010) et Londres (2012).
 
@@ -718,7 +696,6 @@ Sous-indicateur 3.1.1 « apprécié à partir des résultats des finalistes aux 
 Le total de médailles (34) aux JO de Londres est au niveau de celui des JO d’Athènes (33) mais en dessous de celui de Pékin (41), meilleur résultat des délégations françaises depuis Anvers. Il est également sous la moyenne des 4 derniers JO qui se situe à 37 et sous la moyenne des JO de 1996 à 2004 qui se situe à 36. Le nombre de médailles d’or (11) est supérieur à celui de Pékin (7), égal à celui d’Athènes mais inférieur à celui de Sydney (13) et à celui d’Atlanta (15). La France est classée à la 7e place (10e place à Pékin) au classement des nations par le comité international olympique qui utilise comme critère le nombre de médailles d’or. La France est, au nombre des médailles d’or, ex-æquo avec l’Allemagne qui est classée 5e car son nombre de médailles d’argent est de 19 contre 11 pour la France. Cependant, on remarque que la France fait partie du groupe de pays qui ont un nombre de médailles d’or à deux chiffres sur les 85 pays qui obtiennent au moins une médaille. La France reste donc dans le top 10 des pays médaillés aux Jeux olympiques depuis Séoul. Il convient de retenir que la France réussit à se maintenir à la 6e place du sous indicateur 3.1.1 alors même que la concurrence internationale s’élargit à des pays peu familiers des finales olympiques (par exemple un chilien en finale au sol masculin en gymnastique artistique, une indienne en finale du lancer du disque). Concernant l’effort accompli par la France, il peut être mesuré, non seulement par l’importance du soutien financier au développement du sport de haut niveau dans les fédérations sportives, en particulier les fédérations olympiques, mais également à travers la contribution du réseau des établissements du ministère des sports (INSEP, IFCE, ENSM, ENVSN ou CREPS) à cette performance sportive. Ainsi, sur 514 points obtenus par l’ensemble des sportifs aux JO de Londres 2012 et de Vancouver 2010, 353 points (69 %) ont été obtenus par des sportifs inscrits dans les structures PES des établissements tout au long de l’olympiade. Cela montre le niveau des prestations proposées pour répondre aux besoins de formation et de préparation formulés par les fédérations. Sur les 20 établissements nationaux, 12 accueillent des structures qui ont préparé les sportifs de la délégation olympique. Il faut noter que 60 % des sportifs médaillés ont été accueillis dans une des structures de PES implantées à l’INSEP, ce qui en fait le meilleur contributeur aux médailles. La France ambitionne de retrouver son 5ème rang mondial dès 2014 et de le maintenir en 2016. Sous-indicateur 3.1.2 « apprécié à partir des résultats des médaillés aux Jeux Paralympiques hiver + été » : La France ambitionne un 10e rang mondial en 2016 à Rio. Sous-indicateur 3.1.3 « apprécié à partir des résultats des médaillés dans les disciplines reconnues de haut niveau » : Selon cet indicateur, la hiérarchie des 10 premières nations mondiales en 2012 est la suivante :
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 <!-- tableau id=p028-t259 pages=28 -->
 | Rang 2012 | Pays | Classement moyen à partir du nombre de médaillés |
@@ -756,7 +733,6 @@ Mode de calcul : Cet indicateur mesure l’insertion professionnelle des sportif
 Les données utilisées pour renseigner cet indicateur sont issues d’une enquête réalisée auprès des directeurs techniques nationaux (DTN) à partir des états, fournis par le ministère, de sportif(ve)s de haut niveau classés « Seniors » ou « Elite » deux ans après leurs dernières inscriptions en liste.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 29 -->
 
 L’objectif est de réduire sensiblement la proportion d’anciens sportif(ve)s de haut niveau en situation de recherche d’emploi ou en formation deux ans après leur dernière inscription sur la liste des sportifs de haut niveau, ce qui peut être considéré pour une partie d’entre eux comme un échec au regard de la notion de double projet. Il convient cependant de nuancer les résultats bruts, d’une part parce que de nombreux sportifs sont engagés dans des cursus universitaires ou des formations professionnelles longues et d’autre part  du fait de l’étalement des parcours de formation pour maintenir des volumes d’entrainement compatibles avec les exigences de la concurrence internationale.
 
@@ -781,7 +757,6 @@ Le second vise à établir le coût moyen des contrôles et des analyses antidop
 Le troisième évalue la proportion de contrôles effectués en dehors des compétitions. Les analyses réalisées à l’occasion des contrôles hors compétition ne produisent qu’une fraction minime de résultats positifs, en raison de la liste de produits interdits plus limitée à l’entraînement qu’en compétition (excluant notamment le cannabis, les corticoïdes, les stimulants…).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 4.1 : Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs
 
@@ -821,7 +796,6 @@ Source des données : Agence française de lutte contre le dopage (AFLD)
 Mode de calcul : L’AFLD exerce ses responsabilités dans six domaines complémentaires : l’organisation des contrôles antidopage, les analyses des prélèvements, le suivi des procédures disciplinaires incombant, selon le cas, aux fédérations ou directement à l’Agence, ainsi que, en corollaire, la délivrance des Autorisations d’usage à des fins thérapeutiques (AUT), la recherche, la prévention, la présence internationale et la fonction de conseil des fédérations et du Gouvernement dans la lutte contre le dopage.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 31 -->
 
 Le présent indicateur analyse le coût moyen global des deux premiers domaines de compétence de l’Agence : l’organisation des contrôles antidopage d’une part, les analyses des prélèvements d’autre part
 
@@ -877,7 +851,6 @@ Suivi du coût moyen global des contrôles et des analyses antidopage en disting
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Coût moyen global des contrôles et des analyses antidopage en compétition (5.2.2) : 541 € en 2012
 
@@ -928,7 +901,6 @@ Source des données : Agence française de lutte contre le dopage (AFLD) Mode de
 Plus de 42 % des contrôles antidopage ont été diligentés hors compétition en 2012. L’Agence française de lutte contre le dopage (AFLD) prévoit de maintenir une forte proportion de contrôles hors compétition pour les années 2013 à 2016. Il s’agit d’un ajustement désormais durable de la politique de contrôle en France conforme aux exigences de l’agence mondiale antidopage qui a pris la mesure de l’efficacité de ce type de contrôles par rapport à ceux diligentés en compétition.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 ### OBJECTIF n° 5 : Adapter la formation aux évolutions des métiers et favoriser l’insertion professionnelle
 
@@ -975,7 +947,6 @@ En 2012, parmi les titulaires d’un BEES 1er degré ou d’un BPJEPS « sport �
 [^54]: 54 % ont répondu, soit un taux de réponse en hausse de 7 points par rapport au dernier RAP. Une région n’a pas répondu.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 5.2 : Part des formations assurées dans le réseau des établissements correspondant aux secteurs cibles « coeur de métier »
 
@@ -1014,7 +985,6 @@ Les données de l’année n de l’enquête relative à la formation profession
 L’indicateur 5.2 relatif à la part des formations assurées dans le réseau des établissements correspondant aux activités en environnement spécifique et aux secteurs en tension est estimée en 2012 à 85,3 %. A l’instar de l’année 2011, ce résultat, bien qu’inférieur à la cible prévisionnelle, demeure satisfaisant au regard de l’instruction n°09-112 relative à l’une des missions prioritaires des établissements qu’est la formation professionnelle dans les établissements du ministère. L’analyse montre encore que l’approche moins restrictive de la notion de secteur en tension initiée en 2009 a bien été suivie par les établissements, notamment en matière « d’autres activités prioritaires ». Les DRJSCS, autorités académiques, poursuivent leurs efforts d’analyse s’agissant des formations à prédominance du service public de formation (secteur en tension) en fonction des caractéristiques et donc des besoins de chaque région, ce qui a pour conséquence d’abonder la liste nationale « cœur de métier ». C’est dans ce secteur d’arbitrage régional que se situe le différentiel entre le prévisionnel et le réalisé 2012 entraînant un écart de plus de 5 points.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 35 -->
 
 <!-- tableau id=p035-t143 pages=35 -->
 - **Titre** : La décomposition de l’indicateur 5.2 est la suivante :
@@ -1032,7 +1002,6 @@ L’indicateur 5.2 relatif à la part des formations assurées dans le réseau d
 Les prévisions se basent sur une progression régulière de l’indicateur de 2013 à 2015.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1063,7 +1032,6 @@ Les prévisions se basent sur une progression régulière de l’indicateur de 2
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 37 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1092,7 +1060,6 @@ Les prévisions se basent sur une progression régulière de l’indicateur de 2
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1117,7 +1084,6 @@ Les prévisions se basent sur une progression régulière de l’indicateur de 2
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 39 -->
 
 ### DÉPENSES FISCALES1
 
@@ -1147,7 +1113,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1182,7 +1147,6 @@ Les principales évolutions concernant le présent programme sont les suivantes 
 - une dotation prévisionnelle d’1 M€ est prévue pour financer les primes aux médaillés des Jeux olympiques et paralympiques d’hiver qui auront lieu à Sotchi. Par ailleurs, et sans que la structure du programme « Sport » par action n’en soit affectée, un transfert limité de crédit est effectué au profit du Musée national du sport désormais localisé à Nice, ce transfert correspondant au coût annuel d’occupation de ses anciens locaux parisiens (transfert de 0,5 M€ du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » vers le programme 219 – action 1).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 41 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1216,7 +1180,6 @@ En 2007, l’État a également versé au titulaire du contrat une contribution 
 Des critères de performance sont définis au contrat de partenariat pour les prestations de services qui seront à la charge du partenaire et les consommations d’énergie. Le contrat prévoyait par ailleurs des recettes annexes et des procédures dites de « benchmark » pour certaines prestations. Cette analyse comparative des coûts permet de s’assurer, selon une certaine périodicité (5 ou 7 ans), que la prestation fournie par le titulaire du contrat est conforme à celle réalisée par d’autres prestataires dans des conditions économiques similaires.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Raisons d’éventuelles modifications au contrat
 
@@ -1264,7 +1227,6 @@ Saumur. Cette subvention a été intégralement versée à l’établissement av
 - 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). Les opérations de restructuration du CREPS ont été longtemps retardées dans l’attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue finalement le 21 février 2013 et le fonds de concours a pu être rattaché au programme 219 pour un montant de 2,75 M€ (en AE).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 43 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1333,12 +1295,10 @@ Le solde des engagements non couverts par des paiements au 31/12/2013 provient p
 - les opérations de modernisation des CREPS et des Écoles nationales (14,5 M€). Un certain nombre d’opérations ont démarré en 2013, d’où un accroissement sensible du solde des engagements non couverts par des paiements à fin 2013. Les gros programmes concernés sont : la rénovation et l’extension du gymnase du CREPS de Châtenay-Malabry, la rénovation des écuries de l’Institut français du cheval et de l’équitation (IFCE), l’isolation thermique de l’École nationale des sports de montagne (ENSM) à Chamonix (total engagé de 3,8 M€ sur la période 2010-2013/14), la rénovation intérieure de la tour d’hébergement, de la piscine et de la patinoire du site de Font-Romeu du CREPS de Languedoc-Roussillon (8,8 M€ sur 2011-2013), l’important chantier de rénovation du CREPS de Pointe-à-Pitre (hébergement, restauration, salle d’escrime, salle de formation, soit 8,8 M€ sur la période 2011-2013/14).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les clés d’ouverture des crédits de paiement sur AE 2014 indiquées dans l’échéancier ci-dessus sont très globales puisqu’elles s’appliquent à l’ensemble du programme 219, où prédominent largement les crédits d’intervention pour lesquels AE = CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1362,7 +1322,6 @@ Il s’agit d’accroître la pratique d’activités physiques et sportives, to
 - le soutien à l’exploitation du Musée national du sport, lieu de la promotion et de mémoire sur l’évolution du phénomène sportif dans la vie de la société française. Érigé en établissement public en 2006, le musée est désormais implanté à Nice au sein du nouveau stade ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - la mise en œuvre d’une fonction règlementaire d’observation et de conseil en matière d’équipements sportifs et de partage des sites de pratique. L’adaptation de ces équipements à l'évolution de la demande sociale et aux nouvelles formes de pratiques est encouragée par l’État. L’État veille également à ce que les règles fédérales concernant les équipements qui accueillent des compétitions soient adoptées selon une procédure régulière et facilite la concertation entre mouvement sportif et collectivités locales pour limiter l’impact financier de ces règles ;
 
@@ -1392,7 +1351,6 @@ Il s’agit des dépenses de fonctionnement en relation avec la promotion sporti
 Il s’agit de poursuivre la mise en œuvre, par les services déconcentrés, du recensement des équipements sportifs, fondé sur la mise à jour en continu des déclarations obligatoires des propriétaires d'équipement et sur une révision exhaustive des fiches descriptives d'un quart des équipements chaque année (l'objectif étant de conduire par cycle de quatre ans une révision totale des données du recensement). Ce recensement des équipements sportifs est au cœur des problématiques d’aménagement du territoire : c’est un des outils d’observation permettant aux maîtres d’ouvrage d’élaborer des stratégies partagées à même de doter le pays des équipements structurants dont il a besoin et de veiller à réduire les déséquilibres territoriaux, révélés par exemple par l’atlas des équipements sportifs. La dotation pour ces opérations à gestion déconcentrée est prévue pour un montant de 0,46 M€ en AE et en CP, soit une diminution de 4 % (conforme aux normes d’économie gouvernementales) par rapport au montant  inscrit en LFI 2013.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 47 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1421,7 +1379,6 @@ Comme en 2013, le ministère disposera d’une dotation prévisionnelle de 0,33 
 Par ailleurs, 82 fédérations unisport dont 32 olympiques et 25 fédérations multisports (dont 2 paralympiques) reçoivent de l’État un concours financier dans des conditions fixées par une convention d’objectifs. L’attribution d’une subvention est le résultat de l’instruction, par les services de la direction des sports, du dossier déposé par la fédération. Le dossier de demande de subvention fait ressortir pour l’année en cours les objectifs prioritaires de la fédération et les actions ou projets que la fédération entend réaliser pour atteindre ces objectifs partagés. Une phase de rencontre entre les services de la direction des sports et la fédération permet de préciser le montant de l’intervention du ministère chargé des sports pour cette année.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les négociations entre les fédérations et la direction des sports prennent en compte les éléments relatifs au fonctionnement général, à la gestion et à la situation financière de la fédération, à la stratégie sportive définie, aux résultats enregistrés (en matière de développement de la pratique, de sport de haut niveau, de sécurité des pratiques, de lutte contre le dopage et de formation/emploi) et aux moyens (humains, matériels et financiers) mobilisés. La convention d’objectifs ou l’avenant à la convention pluriannuelle précise la destination des subventions et les objectifs du partenariat.
 
@@ -1453,7 +1410,6 @@ Le maintien du sport français à un rang international très élevé passe par 
 Le champ du sport de haut niveau repose sur des critères bien établis qui sont : la reconnaissance du caractère de haut niveau des disciplines sportives ; les compétitions de référence ; la liste des sportifs de haut niveau ; les filières d’accès au sport de haut niveau, désormais organisées en parcours de l’excellence sportive (PES).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 49 -->
 
 Dans le cadre de la réforme de l’INSEP (décret du 25 novembre 2009), celui-ci est chargé de l’animation du réseau du sport de haut niveau constitué par les établissements publics du ministère et les structures retenues dans le cadre des parcours de l’excellence sportive des fédérations sportives. Le ministère assure la rénovation et la modernisation des équipements de ses établissements d’entrainement et de formation et leur verse des subventions pour charges de service public.
 
@@ -1484,7 +1440,6 @@ En matière d’insertion professionnelle des sportifs de haut niveau, le minist
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1507,7 +1462,6 @@ Il est prévu une subvention pour charges de service public à l’Institut nati
 - 17,84 M€ d’AE et de CP correspondant à la prise en charge d’une part importante de la masse salariale de l’établissement. L’augmentation de cette dotation par rapport à celle inscrite en LFI 2013 (17,21 M€) traduit principalement l’incidence du plan de titularisation des contractuels (en application de la loi Sauvadet – 0,42 M€), une fois neutralisées les incidences sur la masse salariale de la réduction des emplois (- 2,0 % en 2014, soit – 6 ETP) et du GVT, en sens contraire (+ 2 %) ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 51 -->
 
 - 3,10 M€ d’AE et de CP destinés à la fois à la conduite des missions traditionnelles de l’établissement relatives au sport de haut niveau, essentiellement l’accompagnement des sportifs de haut niveau dans la réalisation de leur double projet (sportif et professionnel), et à l’élargissement de ses missions en matière d’expertise et d’animation technique du réseau national du sport de haut niveau, ainsi qu’au financement des frais de fonctionnement liés à la poursuite des travaux en cours ;
 
@@ -1540,7 +1494,6 @@ La majeure partie des crédits de paiement (60 %) est destinée à l’INSEP dan
 - la prise en compte du développement durable.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 La rénovation de la partie Nord du site, qui comprend les locaux d’hébergement et de formation, a été confiée à la société Sport Partenariat dans le cadre d’un contrat de partenariat public-privé (PPP) signé fin 2006 et pour lequel 93,5 M€ d’AE auront été engagés au total fin 2013 (dont 10,8 M€ pour permettre, conformément aux règles de budgétisation applicables en matière de PPP, de couvrir un éventuel dédit de l’État dans l’hypothèse la plus défavorable). Selon les termes de ce contrat, le ministère doit verser à la société Sport Partenariat un loyer destiné à compenser l’investissement, son financement et la maintenance/exploitation du bâtiment (s’agissant de la prestation de maintenance/exploitation, le loyer est assimilé d’un point de vue comptable à une dépense de fonctionnement, de même que la somme due au titre des charges financières – voir supra). La réception définitive des bâtiments de la partie Nord a eu lieu le 17 mai 2010.
 
@@ -1567,7 +1520,6 @@ Années antérieures à
 Les propositions de programmation des travaux de rénovation, issues des dernières enquêtes techniques, des contrats de performance des établissements et de leurs schémas pluriannuels de stratégie immobilière, tiennent compte de la nécessité de mise en conformité avec les normes sanitaires, de sécurité, d’accessibilité aux personnes handicapées, des objectifs gouvernementaux en matière de développement durable et de réduction de la dépense énergétique ainsi que de la cartographie des pôles des parcours d’excellence sportive implantés dans ces établissements. A titre d’illustration, peuvent être mentionnées les programmations d’engagement de travaux en 2014 pour la réfection de la piscine du site de Font-Romeu du CREPS de Montpellier, la restauration du CREPS de Wattignies et la poursuite de la restructuration du CREPS de Pointe-à-Pitre. Les crédits de paiement seront consacrés en 2014 à la couverture des opérations engagées avant 2014, notamment sur le site de Font-Romeu (tour d’hébergement), pour l’IFCE (sécurité des écuries), sur le site de Chamonix de l’ENSM (isolation), pour le CREPS de Châtenay-Malabry (gymnase) et le CREPS de Pointe-à-Pitre.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 53 -->
 
 Une partie de ces travaux est susceptible d’être confiée aux établissements eux-mêmes : la dépense sera dans ce cas imputée en gestion sur le titre 7 « Dépenses d’opérations financières » / catégorie 72 « Dotations en fonds propres ».
 
@@ -1598,7 +1550,6 @@ Et, toujours comme les années passées, un crédit de 0,18 M€ en AE = CP est 
 Comme en 2013, aucun montant n’est prévu au titre du contrat de concession pour la gestion du stade de France (notamment pour l’indemnité pour absence de club résidant, qui s’élevait à près de 12 M€ en 2012). La renégociation du contrat de concession engagée par la ministre chargée des sports a abouti à un avenant au contrat signé en septembre 2013. Il met fin aux clauses financières pesant sur l’Etat et qui avaient été déclarées illégales par la justice administrative, tout en consacrant la renonciation du consortium stade de France à l’indemnité pour absence de club résidant, qui se serait élevée à 16 M€ en 2013 et 2014, sous réserve de poursuite des conventions avec les fédérations partenaires (football et rugby).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p054-t153 pages=54 -->
 - **Titre** : Formation, insertion sociale et professionnelle des sportifs de haut niveau, aides personnalisées aux sportifs de haut niveau, retraite des sportifs de haut niveau, aides aux sportifs professionnels : 16,90 M€ en AE = CP
@@ -1620,7 +1571,6 @@ Les conventions d’objectifs avec les fédérations sportives intègrent des ai
 Cette dotation de 0,65 M€ (en AE = CP) est prévue pour financer les besoins en matériels d’entraînement (sportifs et audiovisuels) des installations sportives livrées à l’INSEP (piscine et tir à l’arc).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 55 -->
 
 ### ACTION n° 03 Prévention par le sport et protection des sportifs
 
@@ -1646,7 +1596,6 @@ Avec ses partenaires, le ministère initie ou participe à la réalisation d'act
 La prévention du dopage est une mission assurée par l’État. Les médecins conseillers dans les DRJSCS, les antennes médicales de prévention du dopage (AMPD) implantées dans des établissements de santé et l’association « Dopage Info Service » contribuent à promouvoir la santé des sportifs et à prévenir les risques de dopage. Des commissions régionales de prévention et de lutte contre les trafics de produits dopants, de nature interministérielle, ont été instituées courant 2004 dans chaque région. Le décret n° 2013-557 du 26 juin 2013 redéfinit leur composition et leurs missions et prévoit l’animation et la coordination des commissions régionales par le directeur des sports et le directeur des affaires criminelles et des grâces. Par ailleurs, la France participe aux travaux des groupes spécialisés (éducation, questions juridiques, science) du groupe de suivi de la convention contre le dopage du Conseil de l’Europe et la Ministre chargée des sports siège au sein du conseil exécutif de l’Agence mondiale anti dopage au titre de représentante des pays européens. Contrôle des conditions de pratique des activités physiques et sportives, sécurité des équipements sportifs
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Le ministère chargé des sports met en œuvre un contrôle des établissements d’activités physiques et sportives et des éducateurs sportifs via les DDCS/DDCSPP chargées de la cohésion sociale afin d’assurer la sécurité des pratiquants. Dans un souci de prévention des accidents et pour une meilleure adéquation de l’encadrement juridique aux pratiques physiques ou sportives, les directions départementales veillent à l’effectivité des déclarations d’accidents et mènent des enquêtes administratives telles que prévues par le code du sport, afin d’éclairer les autorités de tutelle sur leurs conditions de survenue. Par ailleurs, la sécurité des équipements sportifs représente un enjeu fondamental pour la sécurité des pratiquants et des spectateurs. Le ministère chargé des sports mobilise les compétences de ses personnels en ce qui concerne, et d’autre part, les procédures d’homologation des enceintes accueillant des manifestations sportives et d’homologation des circuits de vitesse et, d’autre part, la participation aux commissions consultatives départementales de sécurité et d’accessibilité. Prévention et lutte contre les incivilités et la violence dans le sport
 
@@ -1666,7 +1615,6 @@ La création (loi n° 2006-405 du 5 avril 2006) de l’Agence française de lutt
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 57 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -1691,7 +1639,6 @@ En conformité avec l’article L. 230-1 du code du sport, un programme de reche
 Pour l’échelon déconcentré, un montant de 0,19 M€ en AE = CP (- 4 % par rapport à la LFI 2013) doit permettre d’assurer principalement le fonctionnement des commissions régionales de prévention et de lutte contre les trafics de produits dopants, dont le secrétariat est assuré par les directions régionales de la jeunesse, des sports et de la cohésion sociale ainsi que la formation des animateurs de prévention du dopage et la structuration de leur réseau.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Par ailleurs, s’agissant du suivi médical des sportifs, différentes actions sont menées au niveau déconcentré (BOP régionaux), hors suivi médical réglementaire (effectué par les fédérations dans le cadre des conventions d’objectifs) pour un montant prévisionnel de 0,72 M€ en AE et en CP (- 4 % par rapport à la LFI 2013) : aide au financement de plateaux techniques en médecine du sport accueillant notamment les sportifs de haut niveau ; équipement et soutien de centres médico-sportifs identifiés dans le réseau régional de médecine sportive ; prise en charge d’intervention de professionnels de santé sur les pôles ; partenariat avec les CHU s’agissant de l’accidentologie dans le sport ; conventions avec les organismes de formation des professionnels de santé (ex. soutien à l’enseignement de la médecine du sport). Prévention et lutte contre les incivilités et la violence dans le sport : 0,59 M€ en AE = CP
 
@@ -1719,7 +1666,6 @@ Des études prospectives quantitatives et qualitatives en matière d’emploi et
 Les certifications sont créées en lien avec les partenaires sociaux de la commission professionnelle consultative (CPC) des métiers du sport et de l’animation, afin de favoriser leur reconnaissance sur le marché du travail. Les services déconcentrés mettent en œuvre et contrôlent les dispositifs de certification, validation des acquis de l’expérience professionnelle et organisation des examens (jurys) conduisant à l’ensemble des diplômes délivrés par le ministère. Mise en œuvre et contrôle des actions de formation professionnelle
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 59 -->
 
 La formation professionnelle initiale et continue conduisant aux qualifications du sport permet aux employeurs de s’attacher le concours de personnels qualifiés. Les établissements publics de formation relevant du ministère des sports et leurs services associés de formation mettent l’accent, dans le cadre de leur mission de service public, sur la formation professionnelle initiale des jeunes, la formation relative aux activités se déroulant en environnement spécifique (mesures de sécurité accrues) et la formation professionnelle continue dans les secteurs relevant du « cœur de métier ». Par ailleurs, ils conduisent en tant qu’opérateurs contractuels pour les conseils régionaux et les organismes paritaires collecteurs agréés (OPCA), des formations en apprentissage et des formations professionnelles continues. Ces activités sont inscrites dans le contrat de performance de chaque établissement en tenant compte du contexte propre à chacun d’entre eux.
 
@@ -1750,7 +1696,6 @@ Il s’agit des dépenses d’organisation des certifications mises en œuvre au
 Au niveau central, diverses dépenses de fonctionnement courant, à hauteur de 0,18 M€ en AE et en CP, sont nécessaires à la mise en œuvre des actions de formation et de promotion des métiers du sport : frais d’organisation de regroupements et groupes de travail notamment investis dans la rénovation des formations, fonctionnement et prise en charge des déplacements de la commission professionnelle consultative (CPC) des métiers de l'animation et du sport et de la commission de reconnaissance des qualifications (CRQ), achat de documentation, études,…
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1781,7 +1726,6 @@ La subvention, correspondant essentiellement à la masse salariale de l’établ
 En raison de l’extinction du dispositif déconcentré (CREPS et hors CREPS) de soutien à la formation professionnelle qui relève, pour son financement, de la compétence des conseils régionaux et des branches professionnelles, il ne subsiste que 0,51 M€ en AE = CP au lieu de 3,13 M€ en LFI 2013 La formation initiale conduisant aux qualifications sportives mise en œuvre par l’Etat sera recentrée sur les Ecoles nationales et à l’INSEP (0,43 M€ en AE = CP), afin de permettre la prise en charge partielle des frais de formation des stagiaires concernés. Les stagiaires de l’INSEP et des Ecoles nationales qui relèvent de la formation professionnelle continue et qui sont inscrits dans des formations à recrutement national peuvent bénéficier de rémunérations versées par l’État. Pour 2014, il est prévu à nouveau 0,40 M€ en AE et en CP au titre de la rémunération de ces stagiaires en formation professionnelle, sur la base d’un effectif de 104 stagiaires pour un coût moyen par stagiaire de 3 846 €. Le montant de 2013 est ainsi reconduit.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 61 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1792,7 +1736,6 @@ Il s’agit des actions menées par les fédérations sportives en faveur de la 
 Le travail d’ingénierie qui est réalisé consiste en la définition des métiers, la construction des diplômes, l’élaboration des référentiels professionnels et de certification, l’élaboration de documents méthodologiques, la formation de formateurs et l’organisation de sessions de regroupement des partenaires impliqués dans la réforme. En AE = CP, 0,17 M€ sont prévus en 2014, principalement pour les niveaux III et supérieurs.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 OPÉRATEURS PLF 2014 -->
 
 ## OPÉRATEURS
 
@@ -1832,7 +1775,6 @@ Les subventions pour charges de service public s’élèvent en 2014 à 94,5 M�
 (1)  La réalisation 2012reprend la présentation du RAP 2012. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. Les plafonds d’emplois seront notifiés aux opérateurs en ETP en 2014. Le décompte en ETPT pour 2014 est donné à titre indicatif car il ne présente pas à ce jour le même niveau de fiabilité que celui effectué en ETP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 219 Sport 63 -->
 
 <!-- tableau id=p063-t154 pages=63 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1852,7 +1794,6 @@ Les subventions pour charges de service public s’élèvent en 2014 à 94,5 M�
 La baisse de 24 du nombre d’emplois dans les opérateurs représente, sur l’ensemble des établissements, 1,5 % du plafond d’emplois de 2013 (en ETP). Elle est conforme aux cadrages du budget triennal 2013-2015 (-1,5 % par an). L’effort demandé à l’INSEP et aux écoles nationales est plus marqué (-2 %) que celui demandé aux CREPS (-1,2 %) considérant que ces derniers avaient fortement réduit leur marge de manœuvre durant les derniers exercices. Pour atteindre cet objectif, chaque établissement devra conduire une réflexion approfondie sur son mode de fonctionnement et sur la recherche d’une meilleure efficience dans la conduite de ses missions.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 OPÉRATEURS PLF 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1876,7 +1817,6 @@ L’opérateur « CREPS » regroupe 16 établissements publics administratifs r�
 En 2014, la subvention pour charges de service public prévue pour les CREPS s’élève à 50,9 M€, dont 45,5 M€ de masse salariale des agents.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 219 Sport 65 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -1933,7 +1873,6 @@ En 2014, la subvention pour charges de service public prévue pour les CREPS s�
 Dépenses de fonctionnement = 38 864 K€ - 4 562 K€ de dotation aux amortissements  = 34 302 K€ Depuis 2012, l’ensemble des dépenses de personnel est supporté par le budget des CREPS. Comme les années précédentes, on constate que les deux postes les plus importants de dépenses des CREPS correspondent aux deux missions prioritaires confiées à ces établissements, le sport de haut niveau d’une part et la formation « cœur de métier » d’autre part.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p066-t150 pages=66 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1965,7 +1904,6 @@ Le constat d’une situation financière dégradée en 2012 et structurellement 
 De même, le financement des dépenses relatives aux stades de l’Euro 2016, prévues à ce jour à hauteur de 160 M€ mais dont le montant final n’est pas définitivement établi, sera intégralement couvert par des recettes dédiées afin de ne pas peser sur le plan de redressement du CNDS.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 219 Sport 67 -->
 
 Sur le chapitre des équipements, l’enveloppe des crédits régionalisés faisant suite à l’annulation de la campagne « équipements » de la fin de 2012 n’a pas été dotée en 2013.
 
@@ -2000,7 +1938,6 @@ Quant aux subventions d’équipement, essentiellement recentrées au niveau nat
 - le CNDS cible davantage les subventions de fonctionnement distribuées sur des projets de développement de la pratique du sport assortis d’indicateurs de résultats avec obligation d’un volet éducatif sous-jacent ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 OPÉRATEURS PLF 2014 -->
 
 - il a mis en place un seuil minimum de subventions de fonctionnement afin d’encourager la logique de projet et de contribuer à la structuration devenue nécessaire du mouvement sportif : seuil fixé à 750 € depuis le 1er janvier 2011 contre 600 € en 2009 - 2010 et 450 € en 2008 ;
 
@@ -2035,7 +1972,6 @@ Dans l’attente de cette échéance, un contrat de performance a été établi 
 Il est prévu que le CNDS continue en 2014 à contribuer à hauteur de 19,5 M€ par an, par la voie d’un fonds de concours inscrit au budget de l’État, au financement des politiques fédérales de développement de la pratique sportive.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 219 Sport 69 -->
 
 Ce mode opératoire a été choisi pour respecter le principe de clarification des compétences entre l’État et le CNDS, qui prévoit notamment que l’État négocie la totalité des conventions d’objectifs avec les fédérations sportives. Suivant une recommandation de la Cour des comptes, le directeur général du CNDS contresignera les conventions d’objectifs concernées.
 
@@ -2092,7 +2028,6 @@ L’État a annoncé une contribution publique nationale de 160 M€ pour la ré
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 OPÉRATEURS PLF 2014 -->
 
 Dépenses de fonctionnement = 1 379 K€ - 110 K€ de dotation aux amortissements = 1 269 K€
 
@@ -2110,7 +2045,6 @@ Dépenses de fonctionnement = 1 379 K€ - 110 K€ de dotation aux amortissemen
 Le réseau national des établissements comprend trois écoles nationales : l’École nationale de voile et des sports nautiques (ENVSN), l’École nationale des sports de montagne (ENSM) et l’Institut Français du Cheval et de l’Équitation (IFCE), qui gère l’Ecole nationale d’équitation de Saumur. L’École nationale de voile et des sports nautiques (ENVSN) a pour mission la formation et le perfectionnement des professionnels et des autres acteurs du nautisme dans les domaines de l’animation, de l’entraînement, du développement sportif et de la gestion des structures nautiques. L’ENVSN contribue également à la mise en œuvre des politiques sportives des fédérations nautiques, au développement du nautisme en général et à la protection de ses usagers. Par son action, elle contribue au respect de l’espace naturel littoral dans une politique de développement durable. Pour ce faire, elle développe des recherches appliquées dans les domaines de la performance sportive et de l’ingénierie de formation; elle anime et enrichit un centre de ressources techniques, scientifiques, pédagogiques et juridiques indispensables à la pratique sportive nautique. Le contrat de performance de l’ENVSN a été signé le 16 novembre 2010. 4 objectifs prioritaires et 10 indicateurs de performance ont été définis. Ces éléments concernent d’une part, les principaux champs d’intervention de l’école (formation et sport de haut niveau) et, d’autre part, la gestion de l’établissement (gestion des ressources humaines, comptabilité analytique). Le prochain contrat d’objectifs et performance, qui portera sur la période 2014/2017, est en cours d’élaboration et devra traduire l’objectif de positionner au mieux l’école dans la perspective des Jeux olympiques et paralympiques de Rio (2016). Par ailleurs, une nouvelle directrice de l’ENVSN vient d’être nommée au 1er juillet 2013 et sa lettre de mission sera finalisée avant la fin de l’année. Elle portera sur les chantiers prioritaires à conduire. L’École nationale des sports de montagne (ENSM) a été créée par décret en date du 12 novembre 2010. Elle compte deux sites : l’Ecole nationale de ski et d’alpinisme (ENSA) à Chamonix (Haute Savoie) et le Centre national de ski nordique et de moyenne montagne (CNSNMM) à Prémanon (Jura). Ces deux sites fonctionnent en synergie depuis le 1er septembre 2009.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 219 Sport 71 -->
 
 L’ENSM œuvre principalement dans le champ de la formation et de la certification des professionnels de la montagne. Elle bénéficie d’un monopole pour la formation des guides de haute montagne et des moniteurs de ski alpin et nordique. Elle élabore les méthodes d’enseignement en matière de ski et de sports de montagne. L’école est chargée de la formation et du perfectionnement des entraîneurs et des personnels techniques et d’encadrement pour les équipes nationales et les clubs. Elle accueille également, pour leur formation et leur perfectionnement, des skieurs et des alpinistes étrangers et conduit des actions en matière de relations internationales et de coopération dans son domaine de compétence. L’ENSM contribue également à l'information et à la formation dans les domaines du ski et de la montagne des agents publics. Elle gère un fonds documentaire destiné à la recherche et à l’expertise dans le domaine du ski et de la montagne. Dans le champ du sport de haut niveau, l’activité de l’école concerne essentiellement le site de Prémanon avec la préparation de l’équipe olympique de ski nordique. Cette mission revêt un caractère prioritaire dans la perspective des Jeux olympiques et paralympiques d’hiver (février/mars 2014). De plus, le CNSNMM développe une expertise reconnue dans le champ de la préparation physique qui bénéficie à de nombreux sportifs de haut niveau des autres disciplines sportives. Le contrat de performance, adopté en conseil d’administration le 29 mars 2012, fixe 9 objectifs principaux à l’établissement. Ils concernent l’activité de l’établissement (formation, expertise, sport de haut niveau) et sa gestion (ressources humaines, gestion du patrimoine immobilier). La lettre de mission du directeur général de l’ENSM a été signée par la ministre des sports le 6 avril 2011. L’Institut français du cheval et de l’équitation (IFCE), sous double tutelle avec le ministère chargé de l’Agriculture est rattaché au programme 154 de la mission « Agriculture, pêche, alimentation, forêt et affaires rurales ». Etablissement couvrant un champ d’intervention très large lié aux chevaux et à l’équitation, la subvention pour charges de service public du ministère chargé des sports est maintenue afin de conduire les missions dévolues à cet établissement dans le champ du sport de haut niveau, de l’art équestre (Cadre noir de Saumur) et de la formation. Le contrat d’objectifs et de performance pluriannuel actuellement en vigueur a été signé le 20 avril 2012 par l’établissement et les deux ministères. Il porte sur l’ensemble de l’activité de l’établissement (formation, sport de haut niveau, recherche, services aux éleveurs, valorisation des équidés, traçabilité des équidés…) et sur la conduite de l’établissement (ressources humaines, gestion immobilière…). Pour 2014, l’Institut doit continuer à conforter l’action développée par son service formation en s’appuyant sur ses relais régionaux : conseil et expertise aux opérateurs de formation de niveau IV, mise en œuvre de formations professionnelles des niveaux supérieurs, actions internationales…. Dans le cadre de la concertation initiée par le ministère chargé de l’agriculture le 5 novembre 2012 autour des missions de l’IFCE afin d’élaborer le prochain contrat d’objectifs et de performance de l’établissement, des travaux visant à définir au mieux la place de l’IFCE en matière de sport de haut niveau ont été menés par les acteurs de la filière équine. Ainsi, les différents acteurs concernés, dont la fédération française d’équitation (FFE), ont été associés à ces travaux qui déboucheront également sur la signature d’une convention entre la FFE et l’IFCE.
 
@@ -2127,7 +2061,6 @@ L’ENSM œuvre principalement dans le champ de la formation et de la certificat
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 OPÉRATEURS PLF 2014 -->
 
 Périmètre : ENSM + ENVSN. Le ministère financera, sur le programme « Sport », les deux écoles ENSM et ENVSN à hauteur de 11 638 M€. Cette subvention se décompose de la façon suivante : 0,05 M€ prévus sur l’action 1 pour les relations internationales ; 0,189 M€ prévus sur l’action 2 (sport de haut niveau) ; 11,399 M€ prévus sur l’action 4, dont 10,649 M€ pour les dépenses de personnel (6,915 M€ pour l’ENSM et 3,734 M€ pour l’ENVSN). Par ailleurs, 0,230 M€ sont prévus au titre des bourses de formation initiale conduisant aux qualifications sportives (titre 6). L’IFCE bénéficiera de 7,555 M€ (0,15 M€ prévus sur l’action 2 (sport de haut niveau) et 7,405 M€ prévus sur l’action 4, dont 7,213 M€ pour les dépenses de personnel). Par ailleurs, 0,095 M€ sont prévus au titre des bourses de formation initiale conduisant aux qualifications sportives (titre 6). Le montant total des subventions du programme « sport » accordées aux trois écoles (ENSM + ENVSN + IFCE) pour 2014 représente 19,193 M€ (11,638 + 7,555). Sur ce total, 17,862 M€ seront consacrés à la rémunération des agents, soit 93 %.
 
@@ -2166,7 +2099,6 @@ Périmètre : ENSM + ENVSN. Le ministère financera, sur le programme « Sport �
 (1) voté Périmètre : ENSM + ENVSN
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 219 Sport 73 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2208,7 +2140,6 @@ L’Institut national du sport, de l’expertise et de la performance (INSEP) es
 - de la protection de la santé des sportives et des sportifs, de la recherche dans les champs sportif et médical, du développement des relations internationales et de coopération.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 OPÉRATEURS PLF 2014 -->
 
 Les évolutions statutaires et fonctionnelles ainsi que l’élargissement des missions accompagnent la rénovation complète des installations de l’INSEP à laquelle l’État consacre plus de 200 millions d’euros, afin de doter la France de l’outil qui permettra notamment de préparer dans les meilleures conditions nos équipes olympiques et paralympiques. Le nouveau contrat de performance pluriannuel de l’établissement a été signé le 12 avril 2012 et couvre la période 2012 - 2014. Il a été élaboré afin de tenir compte des nouvelles missions de l’établissement notamment en mettant en place de nouveaux indicateurs de performance. Le directeur général de l’INSEP, nommé en mars 2013, a été destinataire d’une lettre de mission signée par la ministre chargée des sports.
 
@@ -2247,7 +2178,6 @@ La ventilation des 22,970 M€ de financement prévu pour l’établissement en 
 (1) voté
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 219 Sport 75 -->
 
 <!-- tableau id=p075-t131 pages=75 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2302,7 +2232,6 @@ Dépenses de fonctionnement = 21 870 K€ - 10 413 K€ de dotation aux amortiss
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. La réalisation 2012 ne peut pas être mentionnée en ETPT faute d’un suivi adapté.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 OPÉRATEURS PLF 2014 -->
 
 L’impact en ETPT du schéma d’emplois 2014 de l’opérateur exprimé et arbitré en ETP à - 6 ETP, est estimé à - 3 ETPT considérant que les départs s’effectuent en moyenne au 1er juillet. MNS - MUSÉE NATIONAL DU SPORT
 
@@ -2321,7 +2250,6 @@ Le Musée national du sport, érigé en établissement public administratif par 
 - d’une directrice générale, nommée par arrêté conjoint du ministre chargé des sports et du ministre chargé de la culture. Compte tenu de la renégociation du partenariat engagé en 2010 avec la ville de Nice, le projet de relocalisation du Musée, comprenant la mise à disposition de locaux à la hauteur des collections, a pu aboutir dans des conditions financières soutenables pour l’État. De ce fait, l’année 2013 est consacrée à l’installation du Musée national du sport à Nice, dans le cadre du nouveau stade de la Plaine du Var. Le siège est transféré, par arrêté publié le 15 mai 2013, de Paris à Nice, à compter du 1er septembre 2013. Le transfert des collections, initié fin avril 2013, s’est achevé début juillet 2013. Les collections sont installées dans les réserves du nouveau musée à Nice. L’ouverture du Musée au public est prévue en 2014, à l’issue des opérations d’aménagement intérieur du musée qui comprend, outre les réserves, un espace pour les expositions temporaires, un espace pour les expositions permanentes, un auditorium, une boutique, un centre de recherches et les services administratifs. Une cellule d’accompagnement individualisé des personnels a été mise en place afin de prendre en compte les contraintes imposées par cette relocalisation et les choix de suivre ou de ne pas suivre leur poste à Nice. Le premier contrat de performance, signé le 11 février 2010, a couvert la période 2010-2012. Le nouveau contrat d’objectifs et de performance, qui portera sur la période 2014-2017, sera finalisé en début d’année 2014. Il tiendra compte de la nouvelle dimension du musée avec son installation dans des locaux favorables à son essor. La lettre de mission de la directrice générale a été signée le 19 mars 2012.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 219 Sport 77 -->
 
 <!-- tableau id=p077-t144 pages=77 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2372,7 +2300,6 @@ En 2014, la subvention pour charges de service public prévue pour le MNS s’é
 (1) voté Lors de l’élaboration du budget primitif 2013, une incertitude existait encore sur les conditions du déménagement du musée à Nice : le montant de la subvention 2013 pour charges de service public notifié à l’établissement a donc été calibré sur la base d’une hypothèse basse (2 092 K€ à comparer à 2 549 K€ inscrits en LFI 2013). Depuis, le déménagement a été acté, et ce montant initial sera complété par des subventions complémentaires, notamment pour tenir compte des primes de restructuration allouées aux agents du musée concernés.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 OPÉRATEURS PLF 2014 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2403,7 +2330,6 @@ Dépenses de fonctionnement = 1 170 K€ - 98 K€ de dotation aux amortissement
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. Dans le cadre de son installation à Nice et des perspectives d’évolution envisagées, une nouvelle cartographie des emplois sera élaborée en 2014 et sera susceptible d’évoluer en fonction du développement de son activité et de son modèle économique. A ce stade, l’impact en ETPT du schéma d’emploi 2014 de l’opérateur exprimé et arbitré en ETP à  - 1 ETP, est estimé à - 1 ETPT.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 219 Sport 79 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2456,7 +2382,6 @@ P333 Moyens mutualisés des administrations
 déconcentrées
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p080-t180 pages=80 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2516,7 +2441,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 219 Sport 81 -->
 
 ### ÉVOLUTION DU MODÈLE
 
@@ -2535,7 +2459,6 @@ A chaque action émettrice du programme 124 vers le programme 219 « Sport », c
 ### Au total, neuf clés permettent de déterminer le coût complet du programme 219 « Sport » : sept au titre du programme 124, une au titre du programme 333 et une au titre du programme 309.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sport Programme n° 219 ANALYSE DES COÛTS PLF 2014 -->
 
 ### PRÉSENTATION DES ACTIONS DE SOUTIEN
 
@@ -2562,7 +2485,6 @@ L’action la plus importante, en termes budgétaires, demeure l’action 02 « 
 Enfin, le déversement interne au programme, opéré en faveur de l’action 04 « Promotion des métiers du sport » pour un montant de 19,8 M€, a permis de valoriser cette action à hauteur de 143,9 M€ en coût complet. Ce montant total traduit ainsi le soutien mené en faveur de la professionnalisation au sein du programme « Sport » (formation professionnelle, certification, qualification) en prenant en compte, dans le cadre du déversement, le concours apporté par les CREPS et l’INSEP en ce domaine.
 
 <!-- p. 83 -->
-<!-- entete-page: PROGRAMME 163 -->
 
 # Jeunesse et vie associative
 
@@ -2584,7 +2506,6 @@ Enfin, le déversement interne au programme, opéré en faveur de l’action 04 
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Jeunesse et vie associative Programme n° 163 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2597,12 +2518,10 @@ Enfin, le déversement interne au programme, opéré en faveur de l’action 04 
 Le programme jeunesse et vie associative regroupe une partie limitée des crédits alloués à la politique en faveur de la jeunesse et du développement de la vie associative. Il soutient une intervention spécifique de l’État dans des secteurs qui sont par nature partagés entre de multiples acteurs. Les politiques de jeunesse, comme celles qui accompagnent la vie associative ou l’éducation populaire, font tout d’abord l’objet d’une mobilisation interministérielle permanente dont il est rendu compte sur le plan budgétaire dans les « Document de politique transversale - politiques en faveur de la jeunesse » et « Effort financier de l’État en faveur des associations ». Ces politiques partenariales se construisent également avec une intervention de tous les échelons des collectivités territoriales mais aussi en partenariat direct avec le secteur associatif. Dans ce contexte, le programme jeunesse et vie associative permet à l’État de jouer un rôle d’impulsion, de coordination interministérielle, d’expertise, d’innovation, de régulation et de financement direct de certaines actions. Ce rôle s’est incarné en 2013 par la préparation du comité interministériel de la jeunesse et l’adoption de 47 mesures au service de la priorité jeunesse du quinquennat. En matière de vie associative, le ministère a conduit le chantier structurant de la sécurisation des relations contractuelles avec les pouvoirs publics et la réactivation de la « Charte des engagements réciproques » qui sera signée par le Premier ministre en décembre 2013. Les acteurs de l’éducation populaire ont montré, avec le soutien du ministère, leur rôle de pivot dans le cadre de la réforme des rythmes éducatifs. Ils sont pleinement mobilisés pour la rentrée scolaire 2013-2014, notamment dans l’élaboration des Projets éducatifs de territoire (PEDT). Enfin, fil rouge de ces politiques, l’insertion sociale et l’emploi ont été remis au cœur de l’action du ministère. En matière de jeunesse grâce à une montée en charge très dynamique des emplois d’avenir dans les secteurs du sport, de la jeunesse et de l’éducation populaire, ou encore avec le développement d’outils spécifiques comme le service civique « décrocheurs ». En matière de vie associative, pourvoyeur d’un emploi privé sur dix, grâce à la consolidation des postes du Fonds de coopération de la jeunesse et de l’éducation populaire (Fonjep), notamment en accompagnement des emplois d’avenir. En matière éducative, enfin, la réforme des rythmes scolaires ouvrant des perspectives d’emplois qualifiés et pérennes, avec le soutien des certifications du ministère. Pour conduire ces actions, le ministère s’appuie essentiellement sur des personnels en administration centrale comme en services déconcentrés dont la légitimité repose sur une expertise indépendante, une connaissance fine du tissu local, de ses enjeux et de ses acteurs ainsi qu’une capacité à les fédérer et les mettre en réseau pour élaborer des diagnostics partagés et des plans d’actions concertés. Dans le cadre de la modernisation de l’action publique, le ministère a engagé une réforme structurelle qui entrera en vigueur dès 2014 et permettra de renforcer sa capacité de coordination interministérielle (création d’un délégué interministériel de la jeunesse) ainsi que son expertise stratégique (renforcement de l’INJEP comme observatoire de la jeunesse, dans les champs de la statistique, de l’évaluation des politiques publiques et de la vie associative), tout en rationalisant ses opérateurs afin d’accompagner la montée en charge des politiques prioritaires que sont le service civique et la mobilité internationale des jeunes (création d’un opérateur unique de l’engagement intégrant l’agence française du programme européen « Jeunesse en action » et l’Agence du service civique).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 163 Jeunesse et vie associative 85 -->
 
 Certaines de ces actions bénéficient de crédits attribués dans une logique d’effet de levier et regroupés dans le programme 163 : information jeunesse, structuration du tissu associatif et formation des bénévoles, actions partenariales locales, financement des organisations de jeunes et des mouvements de jeunesse et d’éducation populaire. D’autres sont financées à titre principal par l’État qui en assure le pilotage en lien avec les parties prenantes (service civique, mobilité internationale...). Trois priorités ont été retenues pour 2014, en veillant au sein de chacune d’elles à développer leur rôle en matière d’accès à l’emploi : 1 - Favoriser l’engagement et la mobilité des jeunes dans un souci d’équité territoriale et de mixité sociale ; 2 - Soutenir le développement de la vie associative notamment dans le champ de l’éducation populaire ; 3 - Développer la qualité éducative dans les accueils collectifs de mineurs dans une perspective de coéducation. Le premier objectif passe par l’accès à une information accessible et lisible par tous et à un accompagnement de qualité, l’aide à la mobilité locale et internationale (plateformes locales de mobilité, accords internationaux concernant l’Office franco-allemand pour la jeunesse, l’Office franco-québécois pour la jeunesse, programmes européens dont le programme européen « jeunesse en action » (PEJA) qui va évoluer à partir de 2014) et le soutien et la valorisation de la prise de responsabilité dans la vie de la cité dans le cadre associatif et par le service civique dont le budget continuera à croître en 2014. L’ensemble des actions en matière de jeunesse s’intègre dans le plan « Priorité Jeunesse » adopté par le Comité interministériel de la jeunesse (CIJ) du 21 février 2013 avec 47 mesures concrètes, regroupées en 13 chantiers destinés à réformer en profondeur l’action publique en direction des jeunes. Le CIJ se réunira annuellement, l’année 2014 permettant ainsi de faire une première évaluation de l’impact des décisions prises en 2013. En matière de vie associative, s’appuyant sur les préconisations du Haut Conseil à la vie associative, l’État se concentre sur sa fonction d’orientation stratégique, d’impulsion et de coordination. Le travail de sécurisation des relations contractuelles entre l’État, les collectivités territoriales et les associations sera poursuivi en coopération avec le centre national de la fonction publique territoriale (CNFPT) pour identifier les instruments conciliant les obligations découlant du droit communautaire et l’initiative associative. Les outils issus de ce travail (définition légale de la subvention, nouvelle circulaire relative au financement des associations, outils méthodologiques sur les appels à projets…) prendront leur plein effet en 2014. La nouvelle Charte des engagements réciproques, qui traduit la reconnaissance du rôle des associations dans le dialogue civil, intègre désormais les collectivités locales dans la démarche. Elle connaîtra des déclinaisons territoriales ou sectorielles. Le travail des services sera facilité par la mise en place d’un système d’information partagé relatif à la vie associative intégrant l’ensemble des données disponibles au sein du ministère et ouvrant l’accès à une vision partagée des politiques mises en œuvre sur le territoire. En matière d’éducation populaire, les actions conduites visent à préserver le maillage du territoire par des partenaires actifs et pertinents que sont les associations de ce secteur. Les subventions d’aide à la structuration du tissu associatif versées par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (Fonjep) constituent à ce titre un outil majeur au service de l’emploi pérenne avec un fort effet de levier des aides de l’État. Il est précisé que les dépenses de personnels sont rattachées à une autre mission (« Solidarité, insertion et égalité des chances ») excepté pour le service civique dont les crédits comprennent également les dépenses de l’Agence du service civique, y compris de ses personnels. En revanche, les dépenses des personnels des services déconcentrés qui contribuent à la mise en œuvre du service civique sont eux aussi rattachées à la mission « Solidarité, insertion et égalité des chances ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Jeunesse et vie associative Programme n° 163 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 <!-- tableau id=p086-t150 pages=86 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2621,7 +2540,6 @@ Certaines de ces actions bénéficient de crédits attribués dans une logique d
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 87 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2642,7 +2560,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Précisions méthodologiques
 
@@ -2691,7 +2608,6 @@ Source des données : interrogation par la DJEPVA des associations nationales ag
 Mode de calcul : Nombre de membres des instances dirigeantes des associations concernées de moins de 30 ans au 31 décembre de l’année écoulée / nombre de membres des instances dirigeantes des associations concernées. On entend par instances dirigeantes le conseil d’administration ou s’il n’en existe pas, le bureau de l’association.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 89 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2722,7 +2638,6 @@ Les informations actuellement disponibles sont insuffisantes et reposent sur cel
 Compte tenu des précisions méthodologiques qui ont été apportées ci-dessus, les chiffres prévisionnels mentionnés pour la période intermédiaire 2013-2014 restent encore indicatifs d’une tendance espérée à la hausse. Ces données seront affinées grâce au déploiement du système d’information sur la vie associative pour la partie FONJEP prévue d’ici la fin de l’année 2013. L’objectif est à terme de parvenir à un équilibre entre associations locales et associations fédérées (30 % à l’échéance 2018).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 2.2 : Proportion d’associations non employeurs ou faiblement employeurs ayant bénéficié d’une subvention au titre du fonds pour le développement de la vie associative (FDVA)
 
@@ -2759,7 +2674,6 @@ Diverses démarches ont été en outre entreprises pour renforcer cette action d
 Enfin, la mise en œuvre des nouveaux rythmes éducatifs devrait entraîner, à la rentrée 2013 et plus encore à la rentrée 2014, une augmentation du nombre des accueils de loisirs périscolaires qui seront déclarés dans le cadre des projets éducatifs territoriaux (PEDT). Leur évaluation et leur contrôle devront être organisés dans le souci de favoriser la qualité éducative des activités proposées aux enfants dans ce cadre.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 91 -->
 
 ### INDICATEUR 3.1 : Nombre de contrôles / nombre d’accueils déclarés
 
@@ -2798,7 +2712,6 @@ Le sens de l’évolution de cet indicateur de contexte ne permet pas de conclur
 Le maintien de cet indicateur à 15% en 2013 tant pour les séjours avec hébergement que pour les accueils sans hébergement représentera un effort significatif pour les services soumis à un schéma d’emploi arrêté lors du précédent budget triennal. Le niveau de protection des mineurs n’en sera pas affecté si les services de l’Etat (DDCS, DDCSPP et DRJSCS) poursuivent l’amélioration du ciblage des évaluations et des contrôles prévu aux plans départementaux de protection des mineurs. La mise en place progressive des projets éducatifs territoriaux (PEDT) entre 2013 et 2015 nécessitera un suivi plus régulier des accueils de loisirs périscolaires, aujourd’hui assez peu évalués et contrôlés par les services. Le renforcement de l’évaluation et du contrôle de ces accueils périscolaires ne devra toutefois pas se faire au détriment du suivi des autres types d’accueil si on souhaite maintenir à niveau constant la mission de développement qualitatif des accueils et plus généralement celle de protection des mineurs. En 2014, les propositions de formation inscrites au plan national de formation et dans les plans régionaux de formation devraient permettre d’augmenter le nombre des agents mobilisables sur les actions de contrôle et d’évaluation des accueils collectifs de mineurs de manière à atteindre les prévisions de 15 % et 16 % pour l’indicateur 3.1.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2827,7 +2740,6 @@ Le maintien de cet indicateur à 15% en 2013 tant pour les séjours avec héberg
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 93 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2854,7 +2766,6 @@ Le maintien de cet indicateur à 15% en 2013 tant pour les séjours avec héberg
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p094-t237 pages=94 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2874,7 +2785,6 @@ Le maintien de cet indicateur à 15% en 2013 tant pour les séjours avec héberg
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 95 -->
 
 ### DÉPENSES FISCALES3
 
@@ -2955,20 +2865,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 95 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 97 -->
 
 <!-- tableau id=p097-t137 pages=97 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -2985,7 +2891,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3001,7 +2906,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 99 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3066,7 +2970,6 @@ Totaux 229 300 000 29 815 0 0
 Le montant des engagements non couverts par des paiements au 31/12/2013 est très faible (moins de 1,3 %) et correspond principalement à des opérations à solder.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3098,7 +3001,6 @@ Apporter un appui aux associations nécessite de stabiliser et d’expliquer le 
 Le financement de ce soutien s’inscrit dans le cadre du Fonds de développement de la vie associative (FDVA), dispositif centré sur les spécificités associatives qui bénéficie aux associations de tous les secteurs hormis celles qui disposent d’un agrément « sport », qui bénéficient des crédits du Centre national pour le développement du sport (CNDS). Les subventions sont affectées pour l’essentiel à la formation des bénévoles associatifs et, de façon complémentaire, à la réalisation d’études ou à la mise en œuvre d’expérimentations qui contribuent au développement de la vie associative par l’innovation sociale. En 2009, les deux tiers des crédits consacrés à cette action ont fait l’objet d’une déconcentration au niveau régional, ce qui a permis de développer des partenariats rénovés entre les services déconcentrés et les collectivités, notamment les conseils régionaux, au service d’une politique commune de soutien à la vie associative.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 101 -->
 
 <!-- tableau id=p101-t149 pages=101 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3127,7 +3029,6 @@ Le soutien aux dirigeants bénévoles dans leurs tâches et démarches administr
 Le Fonds de développement de la vie associative est un fonds destiné à soutenir au plan national et au plan local des initiatives de développement de la vie associative, notamment au travers d’actions de formation tournées vers la conduite du projet associatif et organisées par des associations à destination de leurs bénévoles responsables élus ou responsables d’activités. Il a également vocation à permettre la réalisation d’études destinées à développer la vie associative ou l’expérimentation de nouveaux services porteurs d’innovation sociale. Dans un contexte de demande sociale croissante, la question de la formation des bénévoles est un sujet majeur. Le soutien à ces actions de formation est un signe modeste de la reconnaissance publique à l’égard des bénévoles qui consacrent leur temps et leur énergie à conduire des actions d’intérêt général. 10,83 M€ en AE et CP prévus à cet effet permettent le financement de près de 15 000 sessions de formation pour des groupes de 12 à 25 bénévoles (le soutien forfaitaire apporté à une session d’une journée étant habituellement de 700 €).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 02 Actions en faveur de la jeunesse et de l’éducation populaire
 
@@ -3161,7 +3062,6 @@ L’accès à des loisirs éducatifs de qualité est, en particulier pour les en
 Le ministère encourage principalement les échanges interculturels et la mobilité des jeunes en s’appuyant sur l’Office franco-allemand pour la jeunesse (OFAJ) et l’Office franco-québécois pour la jeunesse (OFQJ). Il contribue également au dialogue et à la coopération internationale dans ce domaine au travers de sa participation à la conférence des ministres de la jeunesse et des sports des pays ayant le français en partage (CONFEJES), qui soutient la formation d’experts et favorise l’insertion économique des jeunes des pays du Sud.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 103 -->
 
 ### INJEP
 
@@ -3188,7 +3088,6 @@ Soutien aux projets associatifs d’éducation populaire Le ministère attribue 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -3223,7 +3122,6 @@ Ces crédits seront mobilisés autant que possible pour la mise en œuvre des me
 Le ministère accorde en outre, sur critères sociaux, des bourses individuelles pour des jeunes préparant le BAFD, diplôme non professionnel d’encadrement des centres de vacances et de loisirs. Le montant de cette aide modulable est fixé à 500 € maximum par stagiaire BAFD pour l’ensemble de la formation.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 105 -->
 
 L’aide que le ministère apporte aux 28 centres d’information jeunesse (CRIJ) est fonction du nombre de jeunes de 15 à 28 ans de la région et du nombre de départements de la région dans laquelle le CRIJ a son siège. Elle est destinée à permettre l’accueil des jeunes et la coordination de l’animation du réseau régional par le financement de documentations, de formations des personnels et d’actions concertées du réseau.
 
@@ -3246,7 +3144,6 @@ Le ministère assure la promotion des actions en faveur de l’éducation popula
 Le ministère apporte également pour un montant de 9,13 M€ en AE et CP une aide au secteur associatif à travers des subventions aux associations et fédérations bénéficiant d’un agrément national de jeunesse et d’éducation populaire. Les associations nationales agréées, qui ont à l’égard de leurs réseaux des fonctions d’information, d’ingénierie de formation, de coordination et d’impulsion, accompagnent les associations de leur réseau et sont à ce titre des acteurs fondamentaux et structurants du domaine. Les associations de jeunesse et d’éducation populaire ont vocation à intervenir en direction de la jeunesse et /ou à développer des actions intergénérationnelles dans des domaines qui concernent notamment les loisirs de proximité (ex : scoutisme, chantiers de jeunes, maisons des jeunes et de la culture), le développement de la citoyenneté, les actions de prévention des pratiques addictives et celles en direction de publics vulnérables, l’engagement au service de l’intérêt général (solidarité nationale ou internationale) et la formation des animateurs. Les subventions allouées donnent lieu à convention dès 23 000 euros, annuelles ou pluriannuelles (ces dernières représentant presque 70 % de l’enveloppe allouée).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 04 Actions particulières en direction de la jeunesse
 
@@ -3284,7 +3181,6 @@ C’est une structure dédiée, l’ASC, qui le met en œuvre. Structure de gest
 Le fonds d’expérimentations pour la jeunesse a permis de soutenir et d’évaluer, selon des modalités précises, des actions et démarches innovantes en faveur de l’insertion sociale et professionnelle des jeunes, dans l’optique d’une généralisation et de la mise en place de nouvelles politiques publiques à leur égard.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 107 -->
 
 Le conseil de gestion en est présidé par le ministre chargé de la jeunesse, la direction de la jeunesse, de l’éducation populaire et de la vie associative assurant son animation et la caisse des dépôts et consignations sa gestion. L’État a contribué à son financement en partenariat avec des acteurs privés qui en partagent les objectifs.
 
@@ -3315,7 +3211,6 @@ L’État compense directement à l’Agence centrale des organismes de sécurit
 Des éléments complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2014 -->
 
 ## OPÉRATEURS
 
@@ -3361,7 +3256,6 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » du pro
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 109 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3370,7 +3264,6 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » du pro
 Le groupement d’intérêt public dénommé « Agence du service civique » a été créé pour une durée de cinq ans par le décret n°2010-485 du 12 mai 2010. L’État, l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé), l’Institut national de la jeunesse et de l’éducation populaire (INJEP) et l’Association France Volontaires en sont membres. Chacun d’eux apporte une contribution au GIP chaque année, l’Injep et France Volontaires par la valorisation d’apports conceptuels, l’Acsé par la mise à disposition à titre gratuit de deux agents. Les missions de l’Agence du service civique (ASC) ont été précisées par la loi n°2010-241 du 10 mars 2010. Outre la définition des orientations stratégiques et des missions prioritaires du service civique, l’Agence, qui agrée les structures au plan national pour l’accueil de jeunes en service civique, est chargée du soutien financier apporté par l’État, par l’intermédiaire de l’Agence de services et de paiement (ASP), pour l’accueil des volontaires (indemnités versées aux volontaires, une part de la couverture sociale des jeunes, aide aux structures d’accueil des jeunes engagés). Au plan local, ce sont les délégués territoriaux de l’Agence, soit les préfets de région (les directions régionales de la jeunesse, des sports et de la cohésion sociale) qui agréent les organismes locaux pour l’accueil de jeunes en service civique. Une convention financière entre le ministère et l’ASC a été signée le 27 mai 2011. Annexée au contrat de performance conclu pour les années 2012 à 2014, elle a pour objet de définir les modalités de versement de la subvention pour charges de service public allouée par le ministère pour le financement des dépenses d’intervention et de fonctionnement de l’ASC. La convention conditionne le versement de la subvention semestrielle à l’établissement d’un compte rendu, l’atteinte des objectifs étant mesurée par des indicateurs quantitatifs visant à l’optimisation de la gestion des agréments accordés et qualitatifs (satisfaction des acteurs et mixité sociale). L’exécution financière fait également l’objet d’un bilan au 31 juillet chaque année. Par ailleurs, l’ASC transmet mensuellement les états statistiques du nombre de contrats signés et le nombre de volontaires susceptibles d’être accueillis. La montée en charge du dispositif au cours d’année fait donc l’objet d’un suivi précis qui permet d’assurer l’adéquation entre les objectifs assignés à l’ASC et les moyens alloués. La convention de mutualisation et de remboursement conclue entre la direction des affaires financières, informatiques, immobilières et des services (DAFIIS) du ministère et l’ASC ayant pour objet le remboursement par l’ASC des prestations relatives au fonctionnement courant et à la mise à disposition des locaux permet de rationnaliser les prestations liées au fonctionnement de l’ASC. L’ASC a également adopté un schéma pluriannuel de stratégie immobilière (SPSI). Le rapport d’activité 2012 de l’ASC a été approuvé par le conseil d’administration du 13 juin 2013. En janvier 2013, l’Agence a lancé une consultation pour mettre à l’étude la dématérialisation des processus et échanges documentaires entre les différents acteurs impliqués dans la gestion des contrats de service civique (de la signature du contrat du jeune à la prise en charge financière par l’ASP). Cette mesure permettra à l’Agence d’examiner les pistes possibles de gains consécutifs à la dématérialisation. Par ailleurs, le Gouvernement a souhaité accompagner les jeunes en service civique tout au long de leur engagement par la mise en place de formations destinées aux tuteurs (dans le cadre d’un marché passé par l’agence) et l’adoption d’un décret instituant une aide aux organismes pour l’organisation de la formation civique et citoyenne des jeunes. L’ASC a également initié des partenariats donnant aux jeunes volontaires un accès privilégié à de nombreux services. En 2013, il a été demandé à l’Agence d’orienter la montée en charge du service civique selon trois axes : le renforcement de la qualité des missions pour les jeunes, les structures d’accueil et les bénéficiaires ; le développement de la mixité sociale et de la diversité dans le cadre d’un « service civique pour tous » et enfin la consolidation des instances territoriales de suivi du service civique pour renforcer le lien entre agréments nationaux et agréments locaux. L’objectif est de permettre à 31 000 jeunes de réaliser une mission de service civique en 2014. En 2014, une plus grande synergie sera recherchée entre le service volontaire européen et le service civique pour permettre à davantage de jeunes disposant de moins d’opportunités de bénéficier d’une mobilité internationale. Les capacités de pilotage du programme service civique ont été améliorées par le déploiement de nouveaux outils d’information pour un suivi fin de son encours financier. Ainsi l’Agence entretient-elle avec l'ASP des relations suivies pour optimiser les processus de traitement des dossiers des jeunes et de versement des indemnités aux jeunes et aux structures, dans le respect des procédures de contrôle et d'évaluation du dispositif. Enfin, le service civique s’inscrit dans deux programmes gouvernementaux en 2013 :
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2014 -->
 
 - le programme de lutte contre le décrochage scolaire en vue de proposer à des jeunes en rupture des solutions spécifiques permettant d’allier un projet de formation avec l’engagement dans une mission de service civique ;
 
@@ -3407,7 +3300,6 @@ Le groupement d’intérêt public dénommé « Agence du service civique » a �
 (1) voté
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 111 -->
 
 <!-- tableau id=p111-t131 pages=111 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3458,7 +3350,6 @@ Fonctionnement : 4 989 K€ - 9 K€ (dotation aux amortissements) = 4 980 K€
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2014 -->
 
 ### INJEP - INSTITUT NATIONAL DE LA JEUNESSE ET DE L’ÉDUCATION POPULAIRE
 
@@ -3479,7 +3370,6 @@ Les crédits alloués à l’INJEP permettent de financer la rémunération des 
 Conformément aux dispositions de la circulaire du 16 septembre 2009 relative aux schémas pluriannuels de stratégie immobilière (SPSI), l’INJEP a adopté son SPSI en Conseil d’administration du 11 juillet 2012 et a prévu un suivi annuel. Conformément aux dispositions de la circulaire du Premier ministre du 2 juillet 2010 relative à l'État exemplaire et à la rationalisation de la gestion du parc automobile de l'État et de ses opérateurs, l’INJEP s’est séparé de ses deux derniers véhicules de service.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 113 -->
 
 <!-- tableau id=p113-t144 pages=113 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3546,7 +3436,6 @@ Conformément aux dispositions de la circulaire du 16 septembre 2009 relative au
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p114-t352 pages=114 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3561,7 +3450,6 @@ Conformément aux dispositions de la circulaire du 16 septembre 2009 relative au
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 115 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3624,7 +3512,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p116-t134 pages=116 -->
 - **Unité** : (en milliers d’euros)
@@ -3674,7 +3561,6 @@ déconcentrées
 Prévue par l’article 27 de la LOLF, dans le cadre des projets annuels de performance, la comptabilité d’analyse des coûts (CAC) vise à apprécier le coût complet prévisionnel des politiques publiques, en présentant l’ensemble des moyens budgétaires affectés, directement et indirectement, à leur réalisation. Le coût complet d’une politique publique correspond à la somme de l’autorisation de crédits demandés pour l'action concernée et des dépenses indirectes prévisionnelles, constituées des crédits de personnel, de fonctionnement et d’immobilier inscrits sur le ou les programme(s) support contributeur(s). Le modèle analytique du programme 163 « Jeunesse et vie associative »est relativement stable entre le PLF 2013 et le PLF 2014 : il bénéficie principalement du concours du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative ». Toutefois, deux principes sont dorénavant applicables à l'architecture du modèle analytique commun aux programmes des ministères sociaux, afin de faire gagner en précision les modalités de déversement des dépenses indirectes.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 117 -->
 
 Le premier principe répond à l'exigence de transparence des déversements de crédits de soutien mutualisés sur des programmes interministériels.
 
@@ -3699,7 +3585,6 @@ Dans la mesure où la nomenclature budgétaire du programme 124 présente les d�
 - l’action 12 « Affaires immobilières », qui porte l’ensemble des crédits immobiliers de l’administration centrale et des départements d’outre-mer ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLF 2014 -->
 
 - l’action 14 « Communication », qui couvre les dépenses de communication des ministères chargés des affaires sociales, de la santé, des sports, de la jeunesse et de l’éducation populaire et des droits des femmes ;
 
@@ -3712,7 +3597,6 @@ Dans la mesure où la nomenclature budgétaire du programme 124 présente les d�
 L’écart de + 52,2 % entre les crédits directs et les crédits complets du programme 163 traduit les déversements de 111,3 M€ au titres des actions du programme 124, de 8,2 M€ au titre du programme 333 et de 0,3 M€ au titre du programme 309.
 
 <!-- p. 119 -->
-<!-- entete-page: PROGRAMME 411 -->
 
 # Projets innovants en faveur de la jeunesse
 
@@ -3731,7 +3615,6 @@ L’écart de + 52,2 % entre les crédits directs et les crédits complets du pr
 <!-- /sommaire -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projets innovants en faveur de la jeunesse Programme n° 411 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3744,7 +3627,6 @@ L’écart de + 52,2 % entre les crédits directs et les crédits complets du pr
 L’action du Gouvernement en faveur de la jeunesse s’organise autour d’une mobilisation interministérielle renforcée et du développement de partenariats innovants avec les collectivités territoriales, les associations, les entreprises et les jeunes eux-mêmes. Le comité interministériel de la jeunesse (CIJ) du 21 février 2013, qui se réunira désormais annuellement, a ainsi retenu 47 mesures au sein du plan « Priorité Jeunesse » dont la mise en œuvre implique 25 ministères. Le financement de ce plan est assuré sur les crédits budgétaires des ministères « pilotes » de ces mesures, le cas échéant en partenariat avec d’autres financeurs. Ces interventions sont retracées au sein des missions dont ils ont la responsabilité et sont consolidées dans le document de politique transversale « politiques en faveur de la jeunesse ». En complément de ces interventions, le Gouvernement a également souhaité traduire la priorité jeunesse au sein du nouveau programme d’investissements d’avenir (PIA) piloté par le Commissariat général à l’investissement (CGI). Il a vocation à amorcer de nouveaux projets en proposant des partenariats innovants, à grande échelle, entre acteurs publics et privés. La mise en œuvre de ce programme passe par des appels à projets ciblés, dont les réponses obtenues sont analysées par un jury indépendant : les projets retenus pour leur caractère innovant pourront alors bénéficier d’un financement du PIA. Tout en préservant la forte sélectivité des projets et l’émulation des acteurs locaux, le nouveau PIA, doté de 12 Md€, se distingue du PIA initial par la volonté d’être plus proche de la création d’activités et d’emplois. Parmi les priorités retenues, l’orientation « Jeunesse, formation et modernisation de l’État » sera dotée de 550 millions d’euros. Elle est déclinée en 4 axes, dont « Projets innovants en faveur de la jeunesse », dotée de 100 millions d’euros et qui est l’objet du présent programme budgétaire. Le programme n°411« Projets innovants en faveur de la jeunesse » a vocation, comme l’ensemble du PIA, à accompagner la réalisation de projets à forte valeur ajoutée collective et économique, permettant de lutter efficacement contre les inégalités sociales et territoriales. Le Commissariat général à l’investissement s’appuiera sur l’Agence nationale pour la Rénovation Urbaine (ANRU) et le ministère chargé de la jeunesse, en lien avec les autres ministères concernés, pour lancer l’appel à projet, gérer et engager les fonds et suivre les projets retenus au cours des différentes étapes de leur réalisation. Dans ce cadre, l’ANRU interviendra dans sa dimension généraliste sans limiter son action aux territoires relevant de la politique de la ville ou aux projets d’équipements. Le programme a retenu un objectif structurant, issu du plan « priorité jeunesse ». Il consiste à favoriser par le biais d’un appel à projets l’émergence de politiques de jeunesse intégrées, qui permettent de traiter les problématiques de jeunes de façon globale et cohérente à l’échelle d’un territoire, en évitant l’écueil d’une juxtaposition d’initiatives sectorielles non harmonisées. Le succès de la territorialisation des politiques de jeunesse dépend étroitement de la qualité de son pilotage local, qui doit reposer sur un chef de file en capacité de fédérer et de décloisonner les interventions des nombreux partenaires impliqués, qu’ils relèvent de la sphère publique ou privée. Il s’agit d’inciter les collectivités et les acteurs locaux (associations, entreprises, services de l’État, etc.) à concevoir, avec les jeunes, des politiques de jeunesse ambitieuses et partenariales. Ces objectifs ont été définis en cohérence avec les autres programmes de l’orientation ciblés directement vers les jeunes (« Formation » et « Internats de la réussite »).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 411 Projets innovants en faveur de la jeunesse 121 -->
 
 Ces politiques de jeunesse intégrées devront notamment traiter des axes suivants qui sont autant de facteur d’autonomie des jeunes :
 
@@ -3774,7 +3656,6 @@ Ces politiques de jeunesse intégrées devront notamment traiter des axes suivan
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projets innovants en faveur de la jeunesse Programme n° 411 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3820,7 +3701,6 @@ Précisions méthodologiques
 Source des données : Structures soutenues. Mode de calcul : Consolidation par le MSJEPVA et l’ANRU
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 411 Projets innovants en faveur de la jeunesse 123 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3851,7 +3731,6 @@ N2 = Total des financements réunis par les projets soutenus par le PIA
 Afin de permettre au PIA de jouer pleinement son rôle d’amorçage et d’entrainement, l’objectif est d’obtenir au global un effet de levier au moins égal à 50 % pour les projets soutenus par le PIA.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projets innovants en faveur de la jeunesse Programme n° 411 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3876,7 +3755,6 @@ Afin de permettre au PIA de jouer pleinement son rôle d’amorçage et d’entr
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 411 Projets innovants en faveur de la jeunesse 125 -->
 
 <!-- tableau id=p125-t237 pages=125 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3890,7 +3768,6 @@ Afin de permettre au PIA de jouer pleinement son rôle d’amorçage et d’entr
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projets innovants en faveur de la jeunesse Programme n° 411 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3923,7 +3800,6 @@ Ces politiques de jeunesse intégrées devront en particulier répondre aux prob
 Dans le cadre de la rénovation du service public d’orientation, de nouvelles stratégies doivent être développées pour adapter et améliorer l’information et l'orientation des jeunes mais également pour repérer ceux qui ont besoin d’un accompagnement spécifique notamment les jeunes en situation de décrochage scolaire. La dispersion des structures existantes et  les difficultés à assurer leur meilleure articulation nécessitent une impulsion innovante, partant des territoires, pour amorcer une recomposition de l’offre qui renforce son impact et sa lisibilité auprès des jeunes, au niveau local comme au niveau national. Sont ainsi notamment concernés les réseaux propres à la « jeunesse » (CIDJ,
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 411 Projets innovants en faveur de la jeunesse 127 -->
 
 CRIJ, BIJ et PIJ5), au « travail » (Pôle emploi et PAIO6), aux « affaires sociales » (PAEJ7), et à « l’éducation nationale » (ONISEP et CIO8). Ce service public de l’information et de l’orientation ne doit pas reposer sur les seules structures institutionnelles pour atteindre son objectif auprès des jeunes. Il doit également mobiliser des outils innovants et sans cesse réactualisés, notamment issus des nouvelles technologies, tant pour proposer de nouveaux outils que dans une logique de simplification de l’accès à l’information. Il doit également associer étroitement les jeunes eux-mêmes en les rendant acteurs de nouveaux modes de transmission des connaissances. Ce programme pourra soutenir, aux côtés de porteurs de projets, de telles actions, dès lors qu’elles se distinguent par leur caractère innovant et la capacité à avoir un effet mesurable sur le public ciblé. Ces axes seront proposés à la fois aux collectivités territoriales (Régions en particulier) aux associations et aux services et opérateurs de l’État, notamment lorsqu’ils sont gestionnaires de structures d’information des jeunes. Ils seront également ouverts aux entreprises pour contribuer à l’émergence de solutions innovantes pour l’information des jeunes ou la mise en réseau des acteurs. Un lien pourra être fait avec la rénovation du service public de l’orientation et sa préfiguration qui s’engage sur des territoires pilotes, ainsi que le travail de rationalisation des différents réseaux d’information ministériels engagé dans le cadre du comité interministériel de la jeunesse (CIJ).
 
@@ -3940,12 +3816,10 @@ Il s’agit de rendre effectif l’accès aux loisirs éducatifs et à la cultur
 Développer l’entreprenariat des jeunes nécessite d’investir massivement dans le soutien aux projets et aux initiatives à visée professionnelle. 5 Centre d’information et de documentation de la jeunesse (national), centres régionaux d’information jeunesse (régional), bureaux d’information jeunesse (départemental) et points d’information jeunesse (locaux). 6 Permanences d’accueil, d’information et d’orientation 7 Point d’accueil et d’écoute des jeunes 8 L’Office national d’information sur les enseignements et les professions (ONISEP) et les centres d’information et d’orientation (CIO)
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projets innovants en faveur de la jeunesse Programme n° 411 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Il s’agit d’encourager la formation et la sensibilisation à l’entrepreneuriat, ainsi que la création d’incubateurs d’activités communs universités/quartiers/entreprises ainsi que le développement de pépinières et de couveuses innovantes (en renforçant par ailleurs leur accessibilité aux jeunes handicapés) et de favoriser la mise à disposition de services accessibles, de juniors entreprises dans les lycées et les centres de formation d’apprentis et de coopératives-jeunesse de services. Les projets soutenus par le PIA pourront, pour certains d’entre eux, s’appuyer sur les pôles étudiants pour l’innovation, le transfert d’entreprises et l’entrepreneuriat développés dans l’enseignement supérieur, ainsi que sur les laboratoires d’innovation de l’Éducation nationale, afin de donner une échelle suffisamment structurante aux projets, Enfin, une attention particulière sera portée à l’émergence de coopératives-jeunesse de services, suivant un modèle déjà largement développé au Québec, où il existe des coopératives de petits services (jardinage, bricolage, aide aux personnes âgées, garde d’enfants…) créées et gérées par les jeunes à l’échelle d’un quartier, permettant notamment une initiation au fonctionnement d’une entreprise et à l’organisation collective du travail. De façon plus large, ils permettront le développement de pépinières et de couveuses d’activités économiques, associatives, publiques, sur les territoires, notamment dans les quartiers sensibles.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2014 Projets innovants en faveur de la jeunesse OPÉRATEURS Programme n° 411 129 -->
 
 ## OPÉRATEURS
 

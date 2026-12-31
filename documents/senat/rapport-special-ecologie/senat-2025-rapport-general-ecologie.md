@@ -75,7 +75,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 [^174]: 174 « Énergie, climat et après-mines », 345 « Service public de l’énergie », 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables », 380 « Fonds d’accélération de la transition écologique dans les territoires » et 235 « Sûreté nucléaire et radioprotection »)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -101,7 +100,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
   - 2. La prévention des risques naturels et hydrauliques : la mise en œuvre des plans de prévention des risques naturels se poursuit — p. 57
@@ -131,7 +129,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
     - 4. Les charges relatives à la cogénération déclinent à la suite de la mise en extinction progressive des mécanismes de soutien — p. 92
@@ -160,7 +157,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 <!-- sommaire -->
 - EXAMEN EN COMMISSION — p. 135
@@ -169,7 +165,6 @@ Sénat : 143 et 144 à 150 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -188,7 +183,6 @@ Source : commission des finances du Sénat
 Le Gouvernement a par ailleurs déposé un amendement de crédits sur la mission « Écologie » à l’Assemblée nationale, qui ne sera pas examiné en raison du rejet de la première partie, mais qui permet de clarifier ses intentions. Il prévoit de diminuer de 4,9 % les CP de la mission, notamment sur le fonds vert (- 216 millions d’euros), ainsi que sur la politique de l’énergie. Sur le périmètre retraité des effets conjoncturels (programme 345 et transfert
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 ## de MaPrimeRénov’), les AE diminuent de 24,5 % et les CP de 14,6 % par rapport à la LFI pour 2024.
 
@@ -199,7 +193,6 @@ B. LES OPÉRATEURS DE LA MISSION DOIVENT DAVANTAGE PARTICIPER À L’EFFORT DE R
 En 2025, le plafond d’emplois de la mission s’élèverait à 37 041 ETPT, contre 35 460 ETPT en LFI pour 2024. Si on retranche l’effet de la création de l’ASNR, c’est-à-dire si on ne considère que les effectifs portés par le programme 217, la hausse est beaucoup moins marquée : le plafond d’emplois demandé en 2025 est de 35 014 ETPT, contre 34 990 ETPT en 2024. Surtout, la diminution des effectifs totaux de la mission depuis plusieurs année tranche avec l’augmentation enregistrée dans le champ des opérateurs rattachés aux programmes étudiés par le rapporteur spécial.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Comparaison de l’évolution du nombre d’ETPT sous plafond de l’ensemble des emplois du ministère et celui des opérateurs du ministère de la transition écologique (hors météorologie et transports)
 
@@ -214,7 +207,6 @@ Cette progression des emplois des opérateurs n’est pas une bonne nouvelle. La
 En particulier, certaines des dépenses de l’Office français de la biodiversité (OFB) soulèvent des interrogations. Les atlas de la biodiversité communale (ABC) correspondent à un dispositif déjà pris en charge par le fonds vert, et l’ajout d’un supplément de subvention à l’OFB ne semble pas nécessaire. En outre, les dépenses de communication de l’OFB, d’un montant de 7 millions d’euros en exécution pour l’année 2023, paraissent également trop élevées au regard des besoins de l’opérateur. Enfin, près de 7 % des dépenses de l’Office, hors frais de personnel, sont consacrées à la mission « Formation et mobilisation des citoyens et des parties prenantes » : le rapporteur spécial n’a pas réussi à identifier les actions réalisées au regard de ces 45 millions d’euros de dépenses.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 S’agissant de l’Agence de transition écologique (Ademe), il apparaît que l’augmentation de sa subvention ainsi que du nombre de ses ETPT correspond en grande partie à des missions du plan de relance qui devaient à l’origine être temporaires, mais qui ont finalement été pérennisées. Or, l’Inspection générale des finances (IGF), dans une revue de dépenses d’avril 2023 consacrée aux aides à la transition écologique, souligne que les trois-quarts des dispositifs d’aide de l’Ademe n’ont pas fait l’objet d’évaluations. D’une manière plus générale, il convient également de se demander si certaines missions de l’ADEME ne pourraient pas être réalisées par les directions régionales de l'environnement, de l'aménagement et du logement (DREAL).
 
@@ -231,7 +223,6 @@ La protection de la biodiversité n’est pas un objectif secondaire par rapport
 S’agissant de la politique de l’eau, l’année 2025 sera la première année de mise en œuvre du 12ème programme d’intervention des agences de l’eau. S’il était prévu que ce programme bénéficie d’un surplus de financement de 25 % par an par rapport au 11ème programme, la mise en œuvre complète de la réforme a été décalée d’un an : le plafond des agences de l’eau (aussi appelé « plafond mordant ») devait être relevé de 175 millions d’euros en 2025, mais cette augmentation ne sera finalement effective qu’en 2026. Le rehaussement du plafond a été reporté à l’année suivante, en raison notamment de l’opposition des représentants des agriculteurs à une hausse de la redevance pour pollution diffuse.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Trajectoire du plafond des Agences de l’eau entre 2023 et 2026
 
@@ -246,7 +237,6 @@ Le fonds pour la prévention des risques naturels majeurs « FPRNM », mieux con
 Or, on constate aujourd’hui un écart massif entre les financements du fonds Barnier et le prélèvement sur les contrats d’assurance : en 2023, le produit de cette taxe a atteint 273 millions d’euros, tandis que le fonds Barnier s’élevait à 205 millions d’euros. Ce décalage va s’amplifier : le relèvement du taux de la surprime de 12 % à 20 % prévu au 1er janvier 2025 conduira à une hausse du rendement du prélèvement sur la garantie CatNat, qui devrait atteindre 450 millions d’euros l’année prochaine.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Comparaison entre le produit du prélèvement sur la garantie « CatNat »
 
@@ -261,7 +251,6 @@ Une telle situation n’est pas acceptable. Le prélèvement sur les contrats d�
 Les enjeux de prévention des risques dépassent par ailleurs le champ actuel du fonds Barnier. Le retrait-gonflement des argiles (RGA) et le recul du trait de côte ne sont en effet pas pris en charge par le fonds, bien qu’ils présentent des enjeux financiers considérables. Or, des mesures de prévention existent, et elles peuvent réduire considérablement la pression sur le régime d’indemnisation CatNat. Le rapporteur présente donc un amendement de crédits visant à augmenter les crédits de la politique de prévention des risques naturels de l’État sur le programme 181 de 220 millions d’euros à 450 millions d’euros, en les prélevant sur l’action relative à l’adaptation au changement climatique du fonds vert. Des crédits seront fléchés vers le fonds Barnier pour l’amener à 300 millions d’euros, tandis que les sommes restantes serviront à financer d’autres actions de prévention (50 millions d’euros sur l’action 10 pour subventionner des travaux dans des communes non dotées d’un plan de prévention des risques naturels majeurs ; 100 millions d’euros pour une nouvelle action de prévention du RGA).
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 D’autres mesures de la politique de prévention des risques sont en revanche plus discutables. 6 millions d’euros sont consacrés sur le programme 181 à la subvention des associations pour leur participation aux filières « REP » (responsabilité élargie du protecteur). Or, ces filières font l’objet de nombreuses critiques, en raison de leurs problèmes de gouvernance et de leur faible efficacité, et il est impératif de mettre en place les réformes nécessaires avant de poursuivre leur soutien. Le rapporteur spécial propose donc un amendement de suppression de cette ligne budgétaire.
 
@@ -278,7 +267,6 @@ Exécution des crédits du fonds vert en 2024
 Source : commission des finances
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Ces variations extrêmes sont particulièrement dommageables pour la conduite des politiques de transition écologique par les collectivités territoriales. Ce sont des investissements qui s’inscrivent dans le temps long, et qui nécessitent donc de la prévisibilité. La situation actuelle des finances publiques nécessite de réaliser des économies, et il n’est pas question de remettre en cause cette exigence, mais la progression du fonds vert aurait dû être davantage lissée les années précédentes, afin d’éviter le mouvement de « Stop and Go » auquel nous faisons face aujourd’hui.
 
@@ -295,7 +283,6 @@ A. EN 2025, LE COÛT POUR L’ÉTAT DES CHARGES DE SERVICE PUBLIC DE L’ÉNERGI
 D’après une délibération de la Commission de régulation de l’énergie (CRE) en juillet 2024, le montant global des compensations de CSPE au titre de l’exercice 2025 représenterait 9,5 milliards d’euros, soit un retour à un niveau comparable aux années d’avant crise. Un effet de périmètre conduit à profondément affecter le montant de crédits inscrits sur le programme 345 « Service public de l’énergie ». En effet, l’article 7 du présent PLF prévoit de réformer le mode de financement du soutien aux zones non interconnectées (ZNI) pour en faire un dispositif de nature fiscale entrainant par voie de conséquence une diminution de 3 milliards d’euros des crédits inscrits. Dans ces conditions, le PLF prévoit 6,7 milliards d’euros de crédits sur le programme. À travers une série de mesures d’optimisation des compensations de charges de service public de l’énergie, le Gouvernement a par ailleurs annoncé vouloir réduire par amendement ce montant de 214 millions d’euros.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Durant la période de crise des prix de l’énergie, c’est-à-dire principalement au cours des années 2022 et 2023, le fonctionnement habituel des compensations de CSPE a été profondément bouleversé. En effet, en raison de l’augmentation très sensible et inédite des prix de l’électricité sur les marchés de gros, les mécanismes de soutien à la production d’électricité au moyen d’énergies renouvelables (EnR) sont devenus en pratique des dispositifs de prélèvement automatique de revenus exceptionnels qui auraient pu être perçus par les producteurs du fait de cette hausse des prix historique.
 
@@ -310,7 +297,6 @@ Source : commission des finances du Sénat d’après les délibérations de la 
 À ce titre, à la fin de l’année 2022, au regard des prévisions d’évolution des prix de l’électricité sur les marchés de gros, la CRE estimait que l’État pourrait percevoir 30 milliards d’euros de recettes exceptionnelles prélevées sur les producteurs d’électricité renouvelable. Finalement, la baisse des prix de marchés beaucoup plus rapide qu’anticipé aura limité ces recettes exceptionnelles à 5,9 milliards d’euros (respectivement 1,9 et 4,0 milliards d’euros au titre des années 2022 et 2023). En 2024, les compensations pour charges de service public relatives à la production d’électricité renouvelable en métropole représenteront à nouveau un coût pour l’État, qui pourraient atteindre 2,5 milliards d’euros. En 2025, les évaluations de la CRE font état d’une prévision de 4,3 milliards d’euros de dépenses dont 2,9 milliards d’euros, soit les deux-tiers, pour la seule filière photovoltaïque.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Alors que la mise en œuvre du nouveau mécanisme de soutien à la production d’hydrogène décarboné a pris énormément de retard, les crédits prévus à ce titre en 2025 sont manifestement beaucoup trop élevés et ne pourront être exécutés. Aussi, le rapporteur propose-t-il par amendement d’annuler les 25 millions d’euros de CP et 425 millions d’euros d’AE prévus dans le PLF en faveur de ce dispositif. Par ce même amendement, elle propose de réallouer 10 millions d’euros de CP et 300 millions d’euros d’AE au fonds chaleur (voir infra) ainsi que d’affecter 100 millions d’AE à une action 15 « Prévention du risque de retrait-gonflement des argiles » du programme 181 « Prévention des risques ».
 
@@ -321,7 +307,6 @@ Les mesures de soutien exceptionnel aux consommateurs d’électricité et de ga
 [^1]: 1 C’est-à-dire la minoration du tarif d’accise sur l’électricité.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Coût pour les finances publiques des mesures de soutien aux consommateurs finals d’électricité et de gaz mises en œuvre
 
@@ -338,7 +323,6 @@ L’année 2025 doit marquer la fin des dernières mesures de soutien. En effet,
 En 2025, une évolution de périmètre substantielle affecte le programme 174 « Énergie, climat et après-mines » : le transfert du dispositif MaPrimRénov’ vers le programme 135 « Urbanisme, territoires et amélioration de l’habitat » de la mission « Cohésion des territoires ».
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Les crédits proposés en 2025 sur le programme s’élèvent à 2,4 milliards d’euros en AE et 2,1 milliards d’euros en CP, soit, à périmètre constant, des diminutions respectives de 38,5 % et 26,4 %. Comme précisé infra, ces réductions s’expliquent principalement par la baisse des crédits relatifs aux dispositifs d’aides à l’acquisition de véhicules propres ainsi que par le recul des dépenses prévisionnelles liées au chèque énergie résultant de la réforme de son mode d’attribution. Elles ont aussi pour origine la non reconduction de l’aide ciblée portant sur la consommation de carburants des actifs ayant besoin de leur véhicule pour se rendre sur leur lieu de travail.
 
@@ -349,7 +333,6 @@ Comme l’avait souligné le rapporteur dans son rapport relatif à l’examen d
 Pour tenir compte des conséquences induites par la suppression de la TH sur les résidences principales, l’article 60 du présent PLF prévoit une révision des modalités d’attribution du chèque énergie. Les critères d’éligibilité au dispositif seraient désormais appréciés à la maille du foyer fiscal à partir des données issues des déclarations d’impôt sur le revenu. Cependant, pour éviter que deux chèques soient envoyés pour les ménages qui vivent ensemble mais déclarent leurs revenus séparément, il est nécessaire de croiser ces données avec l’information relative à l’occupation d’un logement, elle-même appréciée à partir du numéro de point de livraison du compteur d’électricité qui serait transmis à l’Agence de services et de paiements (ASP) par les fournisseurs d’électricité. Du fait de cette révision, l’attribution et l’envoi du chèque énergie ne sera plus systématiquement automatique. Certains bénéficiaires devront effectuer la démarche volontaire de se manifester, sur une plateforme électronique ou par courrier, pour réclamer leur droit. De ce fait, en raison du phénomène inévitable de
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 « non recours », certains foyers éligibles ne recevront pas de chèque et ne pourront pas bénéficier du dispositif.
 
@@ -362,7 +345,6 @@ Les crédits proposés en 2025 par le PLF initial pour financer les aides à l�
 Aussi, au total, la réduction du montant de crédits prévus en 2025 au titre des aides à l’acquisition de véhicules propres par rapport aux dépenses exécutées en 2024 représenterait 1 176 millions d’euros (- 64 %).
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Évolution des crédits (CP) consacrés aux aides à l’acquisition
 
@@ -379,7 +361,6 @@ C. UN FONDS CHALEUR MANIFESTEMENT SOUS-DOTÉ
 Le présent PLF prévoit de réduire de 820 à 540 millions d’euros les crédits du fonds chaleur, géré par l’Ademe. Cette diminution de crédits conduirait à une « année blanche », au sens où 2025 serait entièrement consacré au financement de projets déjà engagés, et qu’il serait impossible d’accepter de nouveaux projets. Le rapporteur propose ainsi un amendement prévoyant de prélever 10 millions d’euros de crédits de paiement (CP) et 300 millions d’euros d’autorisations d’engagement (AE) sur l’action 18 « Soutien hydrogène » du programme 345 pour les affecter au fonds chaleur.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ## VII. LEVER LES OBSTACLES À LA FUSION DE L’ASN ET DE L’IRSN
 
@@ -392,7 +373,6 @@ La date d’entrée en vigueur de la fusion entre l’ASN et l’IRSN fait l’o
 [^1]: 1 Le numéro du programme « 235 » a été choisi en référence à l’isotope fissile uranium 235, qui est utilisé comme combustible primaire dans la plupart des réacteurs nucléaires.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Comparaison entre les financements publics de l’ASN et à l’IRSN en 2024
 
@@ -411,14 +391,12 @@ Réunie le 19 novembre 2024, sous la présidence de M. Claude Raynal, président
 ## Réunie à nouveau le jeudi 21 novembre 2024, sous la présidence de M. Claude Raynal, président, la commission a confirmé définitivement ses votes émis sur toutes les missions, tous les budgets annexes, tous les
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 comptes spéciaux et les articles rattachés aux missions, ainsi que les amendements qu’elle a adoptés, à l’exception des votes émis pour les missions « Culture », « Direction de l’action du Gouvernement », « Enseignement scolaire », « Médias, livre et industries culturelles », « Audiovisuel public », « Recherche et enseignement supérieur », ainsi que des comptes spéciaux qui s’y rattachent.
 
 Au 10 octobre 2024, date limite, en application de l’article 49 de la loi organique relative aux lois de finances, pour le retour des réponses du Gouvernement aux questionnaires budgétaires concernant le présent projet de loi de finances, 30 % des réponses portant sur la mission Écologie, développement et mobilités durables.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 # PREMIÈRE PARTIE ANALYSE GÉNÉRALE DE LA MISSION
 
@@ -445,7 +423,6 @@ Le présent rapport porte sur les programmes de la mission « Écologie, dévelo
 [^1]: 1 Soit les programmes 203 « Infrastructures et services de transports », 205 « Sécurité et affaires maritimes, pêche et aquaculture » et 159 « Expertise, géographie et météorologie ».
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 - le programme 345 « Service public de l’énergie », qui regroupe les charges de service public de l’énergie, auparavant inscrites sur le CAS « Transition énergétique » ;
 
@@ -462,7 +439,6 @@ Lorsque l’on retranche ces deux facteurs, les financements des autres programm
 [^1]: 1 Le numéro du programme « 235 » a été choisi en référence à l’isotope fissile uranium 235, qui est utilisé comme combustible primaire dans la plupart des réacteurs nucléaires.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 <!-- tableau id=p027-t150 pages=27 -->
 - **Titre** : Évolution des crédits de la mission « Écologie, mobilité et développement durables »
@@ -484,7 +460,6 @@ Lorsque l’on retranche ces deux facteurs, les financements des autres programm
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Évolution des crédits entre la LFI 2024 et le PLF 2025 (avec et sans le programme 345 « Service public de l’énergie » et MaPrimeRénov’)
 
@@ -503,7 +478,6 @@ Dans le détail, l’évolution des autres programmes est la suivante :
 - les crédits du programme 181, « Prévention des risques », diminuent faiblement – de 3,9 % – pour atteindre 1,3 milliard d’euros ;
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 - le programme 217, « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables », connaît une augmentation de 119,7 millions d’euros en AE et en CP, qui découle en partie des mesures de revalorisation salariale.
 
@@ -524,7 +498,6 @@ Les autres mouvements de crédits sont liés pour l’essentiel aux mesures tran
 Le Gouvernement a également annoncé un abondement de 80 millions d’euros sur le programme 181, pour amener le fonds Barnier à un montant de 300 millions d’euros. Cette mesure n’a cependant pas fait l’objet d’un amendement déposé à l’Assemblée nationale.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Conséquences de l’amendement du Gouvernement déposé
 
@@ -550,7 +523,6 @@ Conséquences de l’amendement du Gouvernement déposé
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Conséquences de l’amendement du Gouvernement déposé
 
@@ -565,7 +537,6 @@ Source : commission des finances
 Sur le périmètre retraité des effets conjoncturels (P345 et transfert de MaPrimeRénov’), les AE diminuent de 24,5 % et les CP de 14,6 % par rapport à la LFI 2024. Comme mentionné supra, en tenant compte des annulations de crédits en cours de gestion sur le budget 2024, la baisse entre les deux exercices est moins importante. Ces quelques chiffres soulignent la forte contribution des crédits de la mission Ecologie à la diminution du déficit public.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 ## II. LES EFFECTIFS ET LE PATRIMOINE IMMOBILIER DU MINISTÈRE
 
@@ -590,7 +561,6 @@ En 2025, le plafond d’emploi de la mission s’élèverait à 37 041 ETPT, con
 [^1]: 1 Ministère de la transition écologique. 2 Ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## l’essentiel par le transfert des emplois de l’IRSN de la mission « Recherche et enseignement supérieur » dans le contexte de la création de l’ASNR.
 
@@ -617,7 +587,6 @@ Si on retranche l’effet de la création de l’ASNR, c’est-à-dire si on ne 
 Le total des transferts entrants est quant à lui de 8 ETPT, et ils concernent des ETPT en provenance du ministère de l’Intérieur, du ministère des armées et du budget annexe « contrôle et exploitation aériens », ce qui permet bien d’arriver à un solde de transferts de - 193,27 ETPT.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Évolution du plafond d’emploi du programme 217
 
@@ -651,7 +620,6 @@ Le schéma d’emploi du programme 217 en année pleine est nul en 2025, alors q
 Les opérateurs de la mission continuent de voir leurs effectifs augmenter. Le plafond d’emploi des opérateurs de la mission (hors transports) demandé pour 2024 s’élève à 7 353 ETPT contre 7 310 ETPT en 2025. Cette évolution est principalement portée par l’ADEME, qui gagne
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 35 ETPT entre 2024 et 2025. Les effectifs de cet opérateur ont augmenté de 26,7 % en cinq ans.
 
@@ -686,7 +654,6 @@ Si l’on souhaite freiner durablement la progression des dépenses publiques, i
 Concernant les autorités administratives indépendantes rattachées à la mission, leurs ETPT restent stables, à l’exception bien entendu de l’Autorité de sûreté nucléaire et de radioprotection, qui est dotée de 2027 ETPT pour sa création. Les modalités de calcul de ce plafond d’emploi en comparaison de celui de l’ASN et de l’IRSN (mission « Recherche et enseignement supérieur ») seront détaillées infra.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 <!-- tableau id=p036-t132 pages=36 -->
 - **Titre** : Plafond des ETPT des autorités administratives indépendantes rattachées à la mission Écologie, développement et mobilités durables (hors transports)
@@ -715,7 +682,6 @@ Le programme 217 hors titre 2 est doté 286,7 millions d’euros en CP et de 275
 La sous-action 3, portant les dépenses d’immobilier de l’administration centrale, de l’Inspection générale de l’environnement et du développement durable (CGEDD) au sein du MTE, du MCTRCT et du ministère de la mer, voit ses AE augmenter de 19,6 millions d’euros entre 2024 et 2025, après une progression importante de 40,5 millions d’euros entre 2023 et 2024. Ces hausses successives s’expliquent essentiellement par le lancement des travaux de réfection de la tour Séquoia. Pour mémoire, la tour Séquoia est un gratte-ciel situé dans le quartier de La Défense, occupé par une partie du personnel du ministère de la Transition écologique depuis 2024.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Initialement, une rénovation complète de la façade était envisagée, pour un coût estimé à 90 millions d’euros. Cependant, en raison de la structure du bâtiment, l’administration a estimé les gains d’énergie à 1 % ou 2 %, ce qui n’était pas suffisant pour justifier une telle dépense. Le ministère de la transition écologique a donc retenu l’option d’une réfection moins ambitieuse, d’un coût d’environ 50 millions d’euros, ayant vocation à renforcer la sécurité du bâtiment.
 
@@ -724,7 +690,6 @@ Plus généralement, la question de l’avenir de la tour Séquoia se pose. L’
 ## En tout état de cause, le choix de la tour Séquoia pour héberger le personnel du ministère ne semble pas avoir été un pari gagnant financièrement pour l’État.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 # DEUXIÈME PARTIE LE FINANCEMENT DES POLITIQUES
 
@@ -751,7 +716,6 @@ Le programme connaît une baisse significative de ses crédits dans le PLF pour 
 Cette réduction des crédits s’explique principalement par la diminution des montants alloués à l’action 07 « Gestion des milieux et biodiversité », qui voit ses crédits en CP diminuer de 14,7 %. L’action comprend néanmoins toujours 94,4 % des crédits du programme.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 <!-- tableau id=p040-t137 pages=40 -->
 - **Titre** : Évolution des crédits du programme 113 entre 2024 et 2025
@@ -772,7 +736,6 @@ Cette baisse des crédits résulte d’une diminution des financements de la Str
 Le rapport « financement de la stratégie nationale pour la biodiversité (SNB) pour 2030 », de l’inspection générale des finances (IGF) et de l’inspection générale de l’environnement et du développement durable (IGEDD) de novembre 2022, prévoyait un besoin de financement net provenant de l’État de 372,4 millions d’euros en 2025, et progressant jusqu’à atteindre 465,1 millions d’euros en 2027.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 <!-- tableau id=p041-t134 pages=41 -->
 - **Titre** : Besoins de financements nets à couvrir de la stratégie nationale biodiversité
@@ -803,7 +766,6 @@ Hors SNB 2030, on compte deux mesures de nature « tendancielle » : premièreme
 Enfin, le plan d’accompagnement des cirques bénéficie de 8 millions d’euros en 2025, comme en 2024. Le plan est prévu pour s’achever en 2026. Cette mesure a vocation à mettre en œuvre une disposition de la loi n° 2021-1539 du 30 novembre 2021 visant à lutter contre la maltraitance animale prévoyant que la détention d’animaux sauvages dans des établissements itinérants afin de les présenter au public soit interdite à partir du 1er décembre 2028. Le programme 113 prévoit ainsi une aide à la fixation des cirques ainsi que le financement du placement d’animaux en refuge.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 B. LES OPÉRATEURS DE L’EAU ET DE LA BIODIVERSITÉ
 
@@ -834,7 +796,6 @@ Montant pluriannuel des dépenses du 11e programme d’intervention
 [^1]: 1 Article L. 213-9-2 du code de l’environnement. Ces actions ou travaux d’intérêts communs doivent contribuer à la gestion équilibrée et durable de la ressource en eau, des milieux aquatiques, du milieu marin et de la biodiversité.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Le 11e programme pluriannuel d’intervention des agences de l’eau 2019-2024, adopté à l’automne 2018, a fait l’objet d’une révision de ses dépenses par un arrêté du 24 juin 2022. Le plafond pluriannuel des autorisations d’engagement des agences de l’eau sur les cinq ans est désormais fixé à 12,595 milliards d’euros, hors contributions aux autres opérateurs de l’eau et de la biodiversité, et hors plan de relance.
 
@@ -851,7 +812,6 @@ Trajectoire du plafond mordant entre 2023 et 2026
 Source : commission des finances
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 ## 2. Les moyens de l’Office français de la biodiversité peuvent être rationalisés
 
@@ -874,7 +834,6 @@ Les contributions des agences de l’eau restent le principal moyen de financeme
 La subvention pour charges de service public de l’OFB sera quant à elle de 117,7 millions d’euros en 2025, en hausse de 15 millions d’euros par rapport à l’année précédente, du fait de la reconduction des 10 millions alloués en gestion 2024 pour le financement des actions relatives à la SNB, de 4,9 millions d’euros de compensation par l’État du surcoût de la protection complémentaire pour les agents de l’OFB et des parcs nationaux, et enfin de la hausse des cotisations au CAS pensions.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 <!-- tableau id=p045-t202 pages=45 -->
 - **Titre** : Évolution de la subvention du programme 113 à l’OFB depuis sa création
@@ -899,7 +858,6 @@ l’OFB
 Le budget initial de l’OFB pour 2023, rectifié en cours d’année, comprend un total de dépenses de 580,1 millions d’euros en crédits de paiement, dont 50,8 % de dépenses d’intervention.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 <!-- tableau id=p046-t119 pages=46 -->
 - **Titre** : Répartition des dépenses de l’OFB de 2021 à 2024
@@ -931,7 +889,6 @@ S’agissant des moyens humains, l’opérateur connaît une augmentation de son
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Certaines des dépenses de l’OFB soulèvent des interrogations. Ainsi en est-il des atlas de la biodiversité communale (ABC) qui constituent un dispositif déjà pris en charge par le fonds vert. Dès lors, l’ajout d’un supplément de subvention à l’OFB ne semble pas nécessaire.
 
@@ -946,7 +903,6 @@ En outre, les dépenses de communication de l’OFB, d’un montant de 7 million
 Au regard de tous ces éléments, le rapporteur spécial présentera un amendement visant à réduire le montant de la subvention du programme 113 à l’Office français de la biodiversité.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 ## II. REPENSER LA POLITIQUE DE PRÉVENTION DES RISQUES
 
@@ -970,7 +926,6 @@ Au regard de tous ces éléments, le rapporteur spécial présentera un amendeme
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 A. LE MONTANT DU FONDS « BARNIER » DOIT ÊTRE MIS EN COHÉRENCE
 
@@ -999,7 +954,6 @@ Source : réponse au questionnaire budgétaire du rapporteur spécial
 [^1]: 1 20 millions d’euros en AE et en CP avaient été ajoutés au cours de la navette parlementaire.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 <!-- tableau id=p050-t131 pages=50 -->
 - **Titre** : Répartition de l’intervention1 du FPRNM par type de risque de 2019 à 2023
@@ -1028,7 +982,6 @@ Cela ne signifie pas que ce prélèvement ait disparu : une nouvelle taxe a ét�
 [^1]: 1 Les montants correspondent aux délégations des crédits extra-budgétaires du FPRNM.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Le régime d’indemnisation des catastrophe naturelles et la surprime CatNat
 
@@ -1053,7 +1006,6 @@ Or, on constate aujourd’hui un décalage massif entre les financements du fond
 [^1]: 1 Rapport général fait au nom de la commission des finances du Sénat, Rapporteur général M. Jean-François Husson, Tome II fascicule 1, pages 584-598.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Ce décalage va s’amplifier. Le relèvement du taux de la « surprime CatNat » de 12 % à 20 % prévu au 1er janvier 2025 conduira à une hausse du rendement du prélèvement sur la garantie CatNat des contrats d’assurance, qui devrait atteindre 450 millions d’euros l’année prochaine, alors que le montant du fonds Barnier n’est que de 220 millions d’euros.
 
@@ -1072,7 +1024,6 @@ Note : l’allocation de 220 millions d’euros au fonds Barnier pour 2025 est p
 Source : commission des finances
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Le rapporteur spécial avait déjà alerté sur cette situation dans son rapport sur le régime d’indemnisation des catastrophes naturelles, adopté par la commission des finances le 15 mai dernier : « Il serait incompréhensible pour l’ensemble des acteurs de l’assurance et de la prévention des risques que le relèvement du taux de la surprime ne se traduise pas par un rehaussement parallèle des financements du fonds Barnier, ou du moins, des dépenses destinées à la prévention des risques. »1
 
@@ -1087,7 +1038,6 @@ Les enjeux de prévention des risques dépassent par ailleurs le champ des mesur
 [^1]: 1 Rapport d’information n° 603 (2023-2024) du 15 mai 2024 de Mme Christine Lavarde fait au nom de la commission des finances sur le régime d’indemnisation des catastrophes naturelles. 2 Rapport d’information n° 603 (2023-2024) du 15 mai 2024 de Mme Christine Lavarde fait au nom de la commission des finances sur le régime d’indemnisation des catastrophes naturelles.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 À l’avenir, le poids du RGA au sein du régime d’indemnisation des catastrophes naturelles devrait augmenter fortement, avec une volatilité qui pourrait être considérable selon les scénarios de hausse de température. Les indemnités versées au titre de la sécheresse devraient avoisiner 43 milliards d’euros entre 2020 et 2050, contre 13,8 milliards d’euros au cours des trente dernières années. Environ 50 % des maisons individuelles en France sont situées dans une zone d’exposition à ce risque.
 
@@ -1108,7 +1058,6 @@ Source : rapport d’information n° 354 (2022-2023) du 15 février 2023 de Mme 
 Le recul du trait de côte présente des enjeux financiers moins importants, mais néanmoins significatifs. Le rapport de la mission de l’IGEDD et de l’Inspection générale de l’administration (IGA) de novembre 2023 relatif au financement des conséquences du recul du trait de côte considère ainsi que plusieurs milliers de logements sont menacés à l’horizon 2050 : « Le nombre de locaux menacés est d’environ 8 200 pour les logements et activités. Le nombre de logements est d’environ 5 200, pour une valeur totale estimée à 1,1 milliard d’euros. Le nombre de locaux d’activité (hors équipements publics) est d’environ 1 400 ; dominés à près de 60 % par les commerces, hôtels et locaux de camping. La valeur des bureaux et des commerces est estimée à 120 millions. S’y ajoutent environ 100 locaux d’équipements publics ».
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Des mesures de prévention existent là aussi, mais le recul du trait de côte est aujourd’hui un angle mort de la politique de prévention des risques. Des mesures sont prévues dans le fonds vert, mais elles concernent des montants très faibles (6 dossiers ont été acceptés en 2024 au 31 août, pour un montant de 2,2 millions d’euros).
 
@@ -1123,7 +1072,6 @@ Ces évolutions sont pourtant indispensables. Le rapporteur présentera un amend
 [^1]: 1 Rapport d’information n° 603 (2023-2024) du 15 mai 2024 de Mme Christine Lavarde fait au nom de la commission des finances sur le régime d’indemnisation des catastrophes naturelles.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 ## permet de subventionner des travaux dans des communes non dotées d’un plan de prévention des risques naturels majeurs ; 100 millions pour une nouvelle action de prévention du RGA).
 
@@ -1142,7 +1090,6 @@ Ces plans permettent d’agir sur l’urbanisation autour des installations pré
 Enfin, des mesures alternatives aux mesures foncières peuvent être prescrites par arrêté préfectoral après l’approbation du PPRT. Ces mesures concernent uniquement les biens autres que les logements, dès lors qu’elles apportent une amélioration substantielle de la protection des populations et que leur coût est inférieur aux mesures foncières qu’elles permettent d’éviter. Ces mesures peuvent notamment porter sur les activités économiques.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Au 1er août 2024, pour la première fois les 387 PPRT prescrits ont été approuvés. Le dernier PPRT l’a été au second semestre de l’année 2023. Ainsi, vingt-trois ans après la catastrophe de l’usine AZF, l’élaboration de ces plans est achevée. Désormais, l’enjeu est celui de leur mise en œuvre effective.
 
@@ -1169,7 +1116,6 @@ Les AE et les CP inscrits pour 2025 sur l’action 10 « Prévention des risques
 La prévention des risques naturels et hydrauliques, visant à assurer la protection des personnes et des biens face aux catastrophes naturelles telles les inondations, les mouvements de terrains, les séismes, ou les submersions marines, est mise en œuvre par les plans de prévention des risques naturels (PPRN), les programmes d’actions de prévention contre les inondations (PAPI), outils de contractualisation entre l’État et les collectivités permettant de promouvoir une gestion des risques d’inondation, ou encore le plan
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 ## séisme Antilles. Cette politique de prévention revêt un caractère crucial dans un contexte de dérèglement climatique.
 
@@ -1186,7 +1132,6 @@ Source : réponses au questionnaire budgétaire du rapporteur spécial
 [^1]: 1 À la fin août 2022, 15 077 communes étaient couvertes par un PPRN opposable, et 2 173 communes relevaient d’un PPRN prescrit. 2 La diminution du nombre de communes sur le territoire desquelles un PPRN est prescrit depuis le milieu des années 2000 résulte de l’approbation d’un nombre croissant de PPRN.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 D’après les informations communiquées au rapporteur spécial, 67 % des communes couvertes par un PPRN approuvé le sont pour l’aléa inondation et 13 % pour l’aléa retrait-gonflement des argiles.
 
@@ -1203,7 +1148,6 @@ Avant d’investir davantage d’argent public dans des mesures de soutien à ce
 [^1]: 1 Rapport d’information n° 603 (2023-2024) du 15 mai 2024 de Mme Christine Lavarde fait au nom de la commission des finances sur le régime d’indemnisation des catastrophes naturelles. 2 Cette problématique est identifiée depuis longtemps. Voir par exemple « Les dysfonctionnements de « la responsabilité élargie du producteur » et des éco-organismes », Jean-Baptiste Bahers, revue Mouvement n° 86. 3 « Performance et gouvernance des filières à responsabilité élargie du producteur », IGF, IGEDD, CGE, juin 2024
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 C. LES DÉPENSES DE L’ADEME PEUVENT ÊTRE RATIONALISÉES
 
@@ -1226,7 +1170,6 @@ Une partie de la hausse très importante enregistrée entre 2023 et 2024 devait 
 [^1]: 1 En 2023, l’agence perçoit avait perçu 175 millions d’euros en CP par des crédits issus du plan de relance, sur le programme 362 « Écologie ». Le fonds de décarbonation de l’industrie est en tête des financements, avec 110 millions d’euros en CP, suivi par les mesures en faveur de la mobilité, pour un montant de 64,2 millions d’euros en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 ## temporaires, mais, comme de nombreuses autres mesures, ils se poursuivent au-delà de l’échéance initiale du plan.
 
@@ -1247,7 +1190,6 @@ Cette progression du plafond d’emploi de l’ADEME fait suite à plusieurs aug
 [^1]: 1 Ces deux ETPT ont vocation à participer au développement d’éco-scores sur des équipements utilisés pour la transition écologique. 2 Lors des auditions du PLF pour 2024, les représentants de l’ADEME ont indiqué au rapporteur spécial qu’ils estiment que chaque tranche de 10 millions d’euros supplémentaires pour le fonds chaleur nécessite un ETPT de plus pour l’absorber.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 France 2030, et un renforcement des missions de l’ADEME dans certains domaines, comme la mise en place du bonus-malus par modèle de véhicule ;
 
@@ -1274,7 +1216,6 @@ Or, l’Inspection générale des finances (IGF), dans une revue de dépenses d�
 [^1]: 1 Inspection générale des finances, « Revue des aides à la transition écologique », avril 2023.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 L’IGF précise ensuite qu’un grand nombre de dispositifs sont en réalité d’une ampleur limitée, et l’Inspection conclut que « le risque de redondance avec des dispositifs existants ne peut être exclu »1. Cette conclusion peut être étendue au-delà de la question des aides à la transition écologique.
 
@@ -1297,7 +1238,6 @@ Ce fonds finance deux types de projets : les installations de petite et moyenne 
 [^1]: 1 Réponses au questionnaire du rapporteur spécial.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Les soutiens apportés par le fonds visent à atteindre les objectifs fixés tant par la loi que par la programmation pluriannuelle de l’énergie (PPE) d’avril 2020 :
 
@@ -1325,7 +1265,6 @@ En mars 2022, dans le cadre du plan de résilience pour faire face aux conséque
 Il était initialement prévu que le fonds chaleur connaisse une forte augmentation de ses crédits dans les années à venir. Dans la dernière trajectoire présentée par la direction générale de l’énergie et du climat dans le cadre de la programmation pluriannuelle de l’énergie, le fonds chaleur est censé atteindre 1,2 milliard d’euros en 2025, puis augmenter de 200 millions d’euros par an, jusqu’en 2029 où il progressera de 300 millions d’euros.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 <!-- tableau id=p065-t191 pages=65 -->
 - **Titre** : Trajectoire pluriannuelle prévisionnelle du fonds chaleur en 2024
@@ -1349,7 +1288,6 @@ Le Fonds « économie circulaire » vise à accompagner la politique des pouvoir
 [^1]: 1 Réponses de l’ADEME au questionnaire du rapporteur spécial.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 En 2023 et en 2024, 300 millions d’euros ont été consacrés au fonds « économie circulaire »1. Cette somme était en augmentation de 133 millions d’euros par rapport aux financements du fonds en 2022 par le budget incitatif de l’ADEME, mais elle venait surtout compenser la fin du plan de relance.
 
@@ -1377,12 +1315,10 @@ De la multiplicité des financements de l’économie circulaire nait une certai
 [^1]: 1 Dont un million d’euro provenant de manière résiduelle du plan de relance.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Du fait d’un manque de ressources humaines, les contrôles de l’État sur les éco-organismes gestionnaires de REP sont peu nombreux. Pour autant, ces structures reçoivent des sommes significatives acquittées de manière obligatoire par les consommateurs. À titre d’exemple, ecosystem a perçu 263,3 millions d’euros nets d’éco-participation en 2023 et employait 169 collaborateurs. Malgré ces moyens financiers et humains importants, le rapporteur spécial a eu des retours selon lesquels l’éco-organisme ne répond pas aux consommateurs ni par voie électronique ni par voie postale.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 ## III. LE PROGRAMME 380 : LE FONDS VERT, HISTOIRE D’UNE
 
@@ -1407,7 +1343,6 @@ Enfin, l’action 03 « Amélioration du cadre de vie » comprend des politiques
 Pour 2025, le fonds vert est doté de 1 milliard d’euros en AE et de 1,143 milliard d’euros en CP, ce qui représente une baisse de 60 % en AE et une hausse de 1,7 % en CP.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 <!-- tableau id=p069-t137 pages=69 -->
 - **Titre** : Évolution des crédits du programme 380 entre 2024 et 2025
@@ -1434,7 +1369,6 @@ En outre, un amendement que le Gouvernement a déposé à l’Assemblée nationa
 [^1]: 1 Les AE demeureraient inchangées.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 La situation actuelle des finances publiques nécessite de réaliser des économies, et il n’est pas question de remettre en cause cette exigence, mais la progression du fonds vert aurait dû être davantage lissée les années précédentes, afin d’éviter le mouvement de « Stop and Go » auquel nous faisons face aujourd’hui.
 
@@ -1449,7 +1383,6 @@ Cette évolution interroge toutefois sur la nature du fonds vert. Lors de sa mis
 Certaines mesures ont d’ailleurs été ajoutées au fonds vert – comme le financement des « territoires d’industrie » – alors qu’elles n’ont qu’un rapport indirect avec la transition écologique.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 D’autres mesures, comme l’adaptation au changement climatique, auraient pu être intégrées au programme 181 « prévention des risques », dans la mesure où elles s’intègrent à des politiques existantes. Par exemple, 72 % des dossiers acceptées en matière de prévention des inondations concernent le renforcement des aides apportées par les PAPI. La politique de valorisation des déchets est également en ligne droite des politiques déjà menées par l’ADEME dans le cadre du fonds « Économie circulaire ».
 
@@ -1471,7 +1404,6 @@ Cette diversité des politiques financées – qui met à mal le principe de sp�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 L’absence de chiffrage des mesures du fonds vert pour 2025
 
@@ -1496,7 +1428,6 @@ Interrogée sur le devenir du fonds territorial climat, l’administration a ré
 [^1]: 1 Le dispositif devait être applicable à la métropole de Lyon, et le périmètre de la métropole du Grand Paris, les fonds étaient prévus pour être versés aux établissements publics territoriaux.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Dans le cadre de la fusion du fonds vert avec la DSIL et la DETR, la mise en œuvre du fonds territorial climat pourrait être facilitée. Le rapporteur spécial sera vigilant sur ce point.
 
@@ -1511,7 +1442,6 @@ Le risque est que les élus et les préfets privilégient les mesures les moins 
 [^1]: 1 Rapport d’information n° 806 (2021-2022) fait au nom de la commission des finances du Sénat sur les dotations d’investissement aux collectivités territoriales, Charles Guené et Claude Raynal, 22 juillet 2022, page 28.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Il faut néanmoins reconnaître que le fonds vert comprend des mesures d’aide à l’ingénierie. Des prestations d’ingénierie peuvent être financées par le fonds, et des partenariats avec la Banque des territoires sont possibles. L’administration indique également que la montée en puissance du programme « Action des collectivités territoriales pour l’efficacité énergétique » (ACTEE) devrait permettre de résoudre une partie des difficultés concernant les études thermiques préalables pour la rénovation des bâtiments publics.
 
@@ -1550,12 +1480,10 @@ Le tableau suivant présente les chiffres de l’exécution du fonds vert.
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Source : réponses au questionnaire du rapporteur spécial
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Au niveau global, l’ensemble des AE – après l’annulation de 400 millions d’euros prévue par le PLFG – devraient être consommées d’ici la fin de l’année. Concernant les CP, l’administration estime qu’ils devraient connaître une sous-consommation d’au moins 27 millions d’euros, soit 4 % des crédits disponibles. Pour cette raison, elle a formulé la demande que le programme 380 puisse figurer dans la liste des programmes pouvant bénéficier d’une majoration des plafonds de reports des crédits de paiement.
 
@@ -1576,7 +1504,6 @@ Le fonds friches a vocation à financer des opérations de recyclage de friches 
 [^1]: 1 Exception faite des Terres australes antarctiques Françaises, qui ont consommés 73,3 % des autorisations d’engagement notifiées.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Le Cerema estime ainsi que les friches représentent un stock de 150 000 hectares, dont 41 500 hectares en zone tendue.
 
@@ -1599,7 +1526,6 @@ Au 31 juillet 2024, dans le cadre du fonds vert, on compte 156 projets lauréats
 - la transformation de friches en espace naturel, agricole et forestier, d’environ 5000 000 m².
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 ## 3. La rénovation énergétique des bâtiments des collectivités territoriales
 
@@ -1620,7 +1546,6 @@ La moitié de ces dossiers concernent plus spécifiquement le soutien aux dépen
 S’agissant de la prévention des risques d’incendie de forêt, les financements les plus demandés portent sur la protection et la défense des zones déjà urbanisées contre les incendies (37 % en 2023) l’aménagement de la forêt aux abords des zones urbanisées (32 %), la détection précoce des départs de feux et la surveillance (15 %) et enfin le développement de la connaissance et de la culture du risque (11 %).
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 # TROISIÈME PARTIE SERVICE PUBLIC DE L’ÉNERGIE ET TRANSITION ÉNERGÉTIQUE
 
@@ -1641,7 +1566,6 @@ La délibération de « réévaluation » des CSPE pour 2023 publiée au début 
 [^1]: 1 En vertu des dispositions de l’article L. 121-9 du code de l’énergie. 2 Délibération n° 2022-272 de la Commission de régulation de l’énergie du 3 novembre 2022 relative à la réévaluation des charges de service public de l’énergie pour 2023.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Toutefois, le reflux beaucoup plus rapide qu’anticipé des prix de l’électricité au cours de l’année 2023, confirmée en 2024, a conduit à réviser à la baisse de manière très significative ces recettes exceptionnelles. En définitive, les recettes exceptionnelles perçues par l’État au titre de ces dispositifs auront été de 1,9 milliard d’euros en 2022 et de 4 milliards d’euros en 2023, soit au total environ 24 milliards d’euros de moins que les estimations qui avaient été réalisées à la fin de l’année 2022.
 
@@ -1658,7 +1582,6 @@ Source : commission des finances du Sénat d’après les délibérations succes
 En 2024, d’après la délibération de la CRE du 11 juillet dernier, les compensations de CSPE relatives aux dispositifs de soutien à la production d’électricité renouvelable en métropole repasseront dans leur globalité en « territoire positif » pour un montant prévisionnel de 2 525 millions d’euros. Parmi les types de technologies de production, seule la filière des éoliennes terrestres continuerait d’afficher des charges négatives et donc des recettes pour l’État à hauteur de 251 millions d’euros.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Évaluation par la CRE des compensations de charges de service public de l’énergie résultant des dispositifs de soutien à la production d’électricité
 
@@ -1681,7 +1604,6 @@ ZNI : zones non interconnectées.
 Source : commission des finances du Sénat, d’après la délibération n° 2024-139 de la CRE du 11 juillet 2024 relative à l’évaluation des charges de service public de l’énergie pour 2025 et à la réévaluation des charges de service public de l’énergie pour 2024
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 B. EN 2025, LES COMPENSATIONS VERSÉES PAR L’ÉTAT RETROUVENT
 
@@ -1702,7 +1624,6 @@ Le périmètre du programme 345 avait été bouleversé en 2023 par la création
 Une nouvelle révision de périmètre prévue par le présent projet de loi de finances (PLF) doit profondément affecter le volume de crédits inscrits sur le programme 345. Il s’agit de la réforme du dispositif de financement du système de péréquation des tarifs de l’électricité en faveur des zones non interconnectées (ZNI). L’article 7 du présent PLF prévoit en effet que les charges de service public de l’énergie résultant de ce soutien ne soient plus compensées au moyen de crédits budgétaires de l’action 11 « Soutien dans les zones non interconnectées au réseau métropolitain » du programme 345 comme c’était le cas jusqu’en 2024 mais par l’affectation aux opérateurs qui assument ces charges d’une fraction prélevée sur le produit des accises appliquées aux combustibles de chauffage. Seuls les territoires de Saint-Martin et Saint-Barthélemy ne sont pas concernés par cette réforme, ce qui explique que 70 millions d’euros de crédits résiduels soient prévus sur l’action 11 du programme 345 pour l’exercice 2025.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Les charges correspondantes étant évaluées par la CRE à 3 milliards d’euros pour 2025, ce phénomène explique la majeure partie de l’écart constaté entre le montant des compensations prévisionnelles au titre de l’année 2025 par le régulateur et le montant total des crédits inscrits sur le programme 345 pour ce même exercice : 6,7 milliards d’euros. Révélateur de la situation de sortie de crise des prix de l’énergie et de retour à une situation plus habituelle, ce montant est quasiment identique à celui qui avait été constaté au titre de l’exercice 2020 moyennant le retraitement des charges relevant du soutien aux ZNI.
 
@@ -1715,7 +1636,6 @@ avec les crédits inscrits sur le programme 345 en 2025
 Source : commission des finances du Sénat
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Crédits du programme 345 « Service public de l’énergie »
 
@@ -1742,7 +1662,6 @@ Crédits du programme 345 « Service public de l’énergie »
 Il est à noter qu’un montant nul est indiqué à l’action 15 « Frais divers » dans le projet annuel de performances 2025 du programme 345. Cette situation résulte de l’affectation à l’État du complément de prix Arenh (voir supra), prévue par la LFI pour 2024 et estimée à 556 millions d’euros. Cette recette, correspondant à une compensation négative de CSPE doit être imputée sur cette action 15 qui ainsi, en pratique, présente un solde prévisionnel négatif de 538 millions d’euros au titre de l’année 2025. Elle sera in fine déduite des compensations de charges dues à la société Électricité de France (EDF).
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Comme l’illustre le graphique ci-dessous, 43 % des 6,7 milliards d’euros de compensations prévisionnelles dues par l’État au titre de l’année 2025, soit 2,9 milliards d’euros, seraient versés à la seule filière photovoltaïque.
 
@@ -1759,7 +1678,6 @@ Dans le cadre de son plan de 5 milliards d’euros d’économies complémentair
 La DGEC a signalé au rapporteur que ces économies pourraient résulter de la mise en œuvre d’une série de mesures visant notamment à davantage encadrer les rémunérations versées aux centrales renouvelables pour les inciter à réduire leur production dans les périodes de prix de marchés négatifs. Deux articles additionnels rattachés à la mission Écologie ont été transmis par le Gouvernement pour permettre la mise en œuvre de ces dispositifs.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Ces économies passent aussi par l’annulation de 25 millions d’euros de crédits de paiement prévus au titre du soutien à la production d’hydrogène décarboné et qui ne pourront être exécutés en 2025 compte-tenu du retard pris dans la mise en œuvre par l’Ademe de ce nouveau dispositif (voir infra).
 
@@ -1776,7 +1694,6 @@ Toutefois, pendant la période de crise de l’énergie, les prix de l’électr
 Comme souligné supra, d’après la délibération de la CRE de juillet 2024, les recettes exceptionnelles ainsi perçues par l’État en 2023 au titre des dispositifs de soutien à la production d’énergie renouvelable électrique se sont finalement établies à 4 milliards d’euros. En 2022, ces recettes avaient représenté 1,9 milliard d’euros. Le cumul des recettes exceptionnelles perçues par l’État au titre de ces deux années atypiques a ainsi atteint 5,9 milliards d’euros, soit un montant infiniment moins élevé que ce qui avait pu être envisagé à l’automne 2022, au moment du pic de la crise des prix de l’énergie.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 En 2024, alors que la CRE anticipait encore en juillet 2023 des charges de service public négative à hauteur de 2,7 milliards d’euros, ces dernières vont finalement à nouveau représenter un coût pour l’État, évalué par le régulateur1 à 2,5 milliards d’euros.
 
@@ -1795,7 +1712,6 @@ En 2025, toujours d’après les dernières évaluations de la CRE, les compensa
 [^1]: 1 Dans sa dernière délibération de juillet 2024.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 \2. Le soutien à l’injection de biométhane : une charge de 1,2 milliard d’euros multipliée par 20 en 7 ans pour tenir les objectifs ambitieux de la programmation pluriannuelle de l’énergie (PPE)
 
@@ -1814,7 +1730,6 @@ En 2025, le coût pour l’État des dispositifs de soutien à l’injection de 
 [^1]: 1 Dans cette perspective, l’article L. 446-2 du code de l’énergie prévoit que les fournisseurs de gaz naturel sont tenus de conclure des contrats d’achat de biométhane produit par les installations éligibles à l’obligation d’achat. L’application de ces contrats génère un surcoût, qui correspond à la différence entre le prix d’acquisition du biométhane et le prix moyen constaté sur le marché de gros du gaz naturel ainsi qu’aux coûts de gestion du dispositif. C’est ce surcoût, évalué tous les ans par la Commission de régulation de l’énergie (CRE), que l’État prend à sa charge.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 La DGEC souligne par ailleurs que ce développement de la filière résulte des objectifs ambitieux fixés par la programmation pluriannuelle de l’énergie (PPE) : 6 TWh de biométhane injecté en 2023, et entre 14 et 22 TWh en 2028. Le projet de nouvelle PPE prévoit une ambition de développement bien plus forte encore avec un objectif de 44 TWh de biométhane injecté à l’horizon 2030.
 
@@ -1827,7 +1742,6 @@ Néanmoins, compte-tenu des délais nécessaires au développement des projets, 
 [^1]: 1 Réponses de la DGEC au questionnaire du rapporteur.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 ## 3. En 2025, le financement de la péréquation tarifaire en faveur des consommateurs des zones non interconnectées (ZNI) serait assuré par l’affectation d’une fraction de l’accise sur les énergies
 
@@ -1848,7 +1762,6 @@ En 2025, le montant prévisionnel des compensations des charges liées à cette 
 [^1]: 1 Évaluées chaque année par la CRE dans les mêmes conditions que les autres charges de service public de l’énergie faisant l’objet de compensations.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 D’après la CRE, l’augmentation substantielle du coût prévisionnel du soutien aux ZNI en 2025 est principalement liée à deux phénomènes :
 
@@ -1873,7 +1786,6 @@ La réforme du financement des dispositifs de soutien aux ZNI s’applique à to
 [^1]: 1 La seconde étant l’interconnexion dite SARCO (pour Sardaigne-Corse).
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 ## 4. Les charges relatives à la cogénération déclinent à la suite de la mise en extinction progressive des mécanismes de soutien
 
@@ -1892,7 +1804,6 @@ Ces montants devaient permettre la mise en œuvre d’un dispositif de soutien �
 [^1]: 1 Ce processus permet d’atteindre des rendements énergétiques globaux supérieurs à ceux obtenus via la production séparée de chaleur (chaudières) et d’électricité (centrales électriques) et de générer ainsi des économies d’énergie primaire. La chaleur produite est généralement utilisée par injection dans un réseau de chaleur ou pour un processus industriel.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 L’objectif poursuivi est celui d’un déploiement à horizon 2029 d’une production d’hydrogène décarboné soutenue pour une puissance de 1 GW d’électrolyse. Il est prévu que la montée en puissance du dispositif se réalise en trois étapes. Un premier objectif de 150MW en 2024, une deuxième phase de 250MW en 2025 puis 600MW dès 2026 avant de parvenir à l’objectif d’1 GW en 2029.
 
@@ -1903,7 +1814,6 @@ En réponse au questionnaire du rapporteur, la DGEC a confirmé qu’aucun créd
 Le projet annuel de performances 2025 du programme 345 prévoyait de réinscrire 692,5 millions d’euros d’autorisations d’engagement et 25 millions d’euros de crédits de paiement au titre du soutien à la production d’hydrogène. Cependant, comme indiqué supra, le Gouvernement prévoit, dans le cadre de son plan d’économies complémentaires de 5 milliards d’euros, de réduire les crédits du programme 345 à hauteur de 214 millions d’euros ce qui inclut notamment les 25 millions d’euros de crédits de paiement qui avaient été inscrits à l’action 18 dans le projet annuel de performances 2025 du programme 345. Ce montant semble encore très ambitieux au rapporteur spécial, qui relève que mi-novembre l’appel d’offres n'a pas été lancé et que lors de son audition l’Ademe a indiqué qu’il faudrait a minima un an entre la date de publication de l’appel d’offres et les premiers engagements. Par voie d’amendement, le rapporteur propose de sincériser l’action 18 et éviter ainsi une nouvelle annulation importante d’AE en fin de gestion. Par ce même amendement, elle propose une réallocation partielle de ces crédits à hauteur de 10 millions de CP et 300 millions d’euros d’AE sur le fonds chaleur.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 C. EN 2025, LA « QUEUE DE COMÊTE » DES MESURES EXCEPTIONNELLES
 
@@ -1922,7 +1832,6 @@ En 2022 puis en 2023, un dispositif dit de « bouclier tarifaire » sur les prix
 Au coût de ce « bouclier tarifaire » sur les prix de l’électricité peut être ajouté celui qui résulte de la minoration des tarifs de l’accise sur l’électricité (l’ancienne taxe intérieure sur la consommation finale d’électricité ou « TICFE ») à leur niveau minimum autorisé par le droit de l’Union européenne. Cette minoration a été mise en œuvre en 2022 puis en 2023 avant d’être atténuée en 20241 pour une baisse de recettes publiques cumulée estimée à 20 milliards d’euros. En outre, en 2022, le bouclier tarifaire sur les prix de l’électricité a également été financé, à hauteur d’environ 8 milliards d’euros, par le relèvement de 20 TWh du volume d’accès régulé à l’électricité nucléaire historique (Arenh). Une charge qui a reposé entièrement sur l’entreprise Électricité de France (EDF) dont l’actionnariat est devenu 100 % public en juillet 2023.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Comme pour le gaz mais avec retard, un dispositif spécifique appliqué ex post aux consommations électriques dans l’habitat collectif a été mis en œuvre à compter de la fin de l’année 20222 et jusqu’à la fin de l’année 2024. Le coût de ce dispositif est évalué à 0,9 milliard d’euros.
 
@@ -1939,7 +1848,6 @@ Source : commission des finances du Sénat d’après les réponses au questionn
 [^1]: 1 Les tarifs normaux d’accise sur l’électricité avaient alors été relevés par voie réglementaire à 21 euros par MWh pour les particuliers et 20,50 euros par MWh pour les entreprises. 2 Avec un effet rétroactif sur le deuxième semestre de l’année 2022.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Au total, les mesures exceptionnelles de soutien aux consommateurs de gaz et d’électricité auront pesé à hauteur de 50 milliards d’euros sur les finances publiques dont 20 milliards d’euros pour le volet fiscal du bouclier tarifaire sur les prix de l’électricité1 et 30 milliards d’euros pour les dépenses budgétaires ayant résulté des autres dispositifs.
 
@@ -1956,7 +1864,6 @@ En dépit de la fin de l’ensemble des dispositifs de soutien, 337 millions d�
 [^1]: 1 La minoration des tarifs d’accise sur l’électricité. 2 180 millions d’euros pour l’électricité et 105 millions d’euros pour le gaz.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 ## II. PROGRAMME 174 « ÉNERGIE, CLIMAT ET APRÈS-MINES » : DES
 
@@ -1985,7 +1892,6 @@ Cette baisse significative des crédits inscrits sur le programme 174 a trois pr
 [^1]: 1 1 milliard d’euros d’AE et 1,4 milliard d’euros de CP en 2025. 2 Géré par la Direction générale de l’aménagement, du logement et de la nature. 3 435 millions d’euros de crédits avaient été ouverts au titre de ce dispositif dans le cadre de la LFI pour 2024.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Crédits prévus au titre du programme 174 « Énergie, climat et après-mines »
 
@@ -2013,7 +1919,6 @@ Enfin, dans le cadre de sa volonté de réaliser 5 milliards d’euros d’écon
 [^1]: 1 À périmètre constant, c’est-à-dire en retraitant les crédits alloués au dispositif MaPrimeRenov en LFI pour 2024.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 A. UNE RÉFORME INCONTOURNABLE DES MODALITÉS D’ATTRIBUTION
 
@@ -2040,7 +1945,6 @@ Jusqu’en 2023, le critère de la composition familiale du ménage était appr�
 [^1]: 1 Il a été instauré par l’article 201 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte pour remplacer les tarifs sociaux de l’énergie. Après une phase d’expérimentation il a été généralisé en 2018. 2 La première personne du ménage compte pour 1 UC, la deuxième pour 0,5 UC et les suivantes pour 0,3UC.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 La distribution par montants du nombre de chèques émis au titre de la compagne 2024 est présentée dans le graphique ci-après.
 
@@ -2057,7 +1961,6 @@ Compte tenu de la suppression de la taxe d’habitation sur les résidences prin
 Aussi, en complément, un guichet de demande a-t-il été mis en place afin de permettre aux ménages qui sont éligibles au chèque énergie au titre de leur situation en 2022 (revenus et composition du ménage), mais ne l’étaient pas au titre de leur situation en 2021 ou dont la situation a changé depuis 2021, de réclamer l’attribution du chèque énergie auquel ils ont droit. Cette situation concerne par exemple les jeunes primo-déclarants qui entrent dans la vie active, les ménages qui ont connu une baisse de revenus entre 2021 et 2022 ou les ménages qui ont connu une naissance en 2022. Ouvert le 4 juillet dernier, ce guichet doit rester accessible jusqu’au 31 décembre 2024.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 D’après les éléments figurant dans le projet annuel de performances du programme 174, un million de ménages pourraient être concernés par ce système déclaratif. Le taux de recours de ce chèque énergie « quérable » est estimé à seulement 40 % par l’administration. Il pourrait ainsi représenter 60 millions d’euros1.
 
@@ -2076,7 +1979,6 @@ En outre, pour éviter que deux chèques soient envoyés pour les ménages qui v
 [^1]: 1 42 millions d’euros pourraient être dépensés en 2024 et 18 millions d’euros en 2025 selon une hypothèse d’utilisation de 70 % de ces chèques dès 2024. 2 Hors chèques énergie exceptionnels.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 titulaire du contrat de fourniture d’électricité. Ce croisement doit assurer qu’un seul chèque soit envoyé par logement.
 
@@ -2091,7 +1993,6 @@ Pour l’année 2025, seuls 615 millions d’euros de crédits de paiement sont 
 En outre, le rapporteur observe qu’aujourd’hui, compte-tenu du calibrage du critère de revenus, certains ménages qui se situent sous le seuil de pauvreté (60 % du revenu médian) ne sont pas éligibles au chèque énergie. Dans le futur, elle estime qu’il serait juste de paramétrer le dispositif de façon à s’assurer que tous les ménages situés sous le seuil de pauvreté bénéficient effectivement de ce dispositif de soutien. Toutefois, par esprit de responsabilité et compte-tenu de l’impératif de redresser à court terme l’état préoccupant de nos finances publiques, le rapporteur convient que cette évolution nécessaire ne pourra pas être mise en œuvre dès 2025.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 ## 3. Des frais de gestion de 35 millions d’euros qui interpellent
 
@@ -2112,7 +2013,6 @@ La DGEC a souligné au rapporteur que l’ampleur de ces frais de gestion est pr
 [^1]: 1 Notamment en lien avec la création de la nouvelle plateforme électronique permettant aux bénéficiaires potentiels de se faire connaître.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Avec notamment la création d’une plateforme de demande électronique, les besoins liés au nouveau système d’attribution doivent se traduire par une augmentation supplémentaire de ces frais que le rapporteur espère non pérenne. Elle suivra avec attention les évolutions de ces dépenses au cours des années à venir.
 
@@ -2129,7 +2029,6 @@ En outre, dans le cadre de son plan d’économies complémentaires de 5 milliar
 [^1]: 1 C’est le Fonds d’aide à l’acquisition de véhicules propres, dont la gestion est assurée par l’Agence de services et de paiement, qui est chargé du suivi des dossiers des demandes d’aides et qui assure leur versement.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Au total, la réduction du montant de crédits prévus en 2025 au titre des aides à l’acquisition de véhicules propres par rapport aux dépenses exécutées en 2024 s’élèverait ainsi à 1 176 millions d’euros, soit une baisse de 64 %.
 
@@ -2148,7 +2047,6 @@ D’après les informations fournies au rapporteur par la direction générale d
 [^1]: 1 Dont 131 000 bonus attribués à des voitures particulières. 2 Dont 298 000 bonus attribués à des voitures particulières.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Au cours des sept premiers mois de l’année 2024, 40 000 primes à la conversion ont été distribuées pour 141 millions d’euros. En 2023, 76 000 primes avaient été attribuées (un chiffre en baisse de 17,4 % par rapport à 2022) pour un montant de 250 millions d’euros.
 
@@ -2161,7 +2059,6 @@ Pour que ces dispositifs d’aides ne génèrent pas en 2025 des coûts supérie
 Toujours d’après les éléments transmis par la DGEC, au cours des sept premiers mois de l’année 2024, 178 900 voitures électriques neuves ont été immatriculées en France, contre 157 400 sur la même période en 2023. Leur part de marché a ainsi progressé de 1,7 point pour atteindre 16,9 %.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Part de marché des véhicules électriques1 (2011-2024)
 
@@ -2178,7 +2075,6 @@ Jusqu’en 2023, alors que les trois quarts des voitures électriques vendues en
 [^1]: 1 Dans les ventes annuelles de véhicules neufs. 2 Dans les ventes annuelles de véhicules neufs.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Elle avait invité le Gouvernement de l’époque à concevoir un dispositif, sur le modèle notamment des mesures mises en place par les États-Unis à l’été 2022, permettant de prendre en compte l’empreinte carbone des véhicules sur l’ensemble de leur cycle de vie et non les seules émissions générées lors de leur usage. Cette méthode, plus respectueuse des enjeux climatiques devait également permettre de privilégier les véhicules produits en France et en Europe, du fait d’un mix énergétique moins carboné qu’en Chine.
 
@@ -2191,7 +2087,6 @@ Cette réforme a eu pour effet de sensiblement réduire la part des véhicules n
 [^1]: 1 Décret n° 2023-886 du 19 septembre 2023 relatif au conditionnement de l’éligibilité au bonus écologique pour les voitures particulières neuves électriques à l’atteinte d’un score environnemental minimal. 2 Arrêté du 19 septembre 2023 relatif à la méthodologie de calcul du score environnemental et à la valeur de score minimale à atteindre pour l’éligibilité au bonus écologique pour les voitures particulières neuves électriques. 3 La dernière liste a été complétée par l’arrêté du 7 octobre 2024 modifiant l'arrêté du 14 décembre 2023 fixant la liste des versions de voitures particulières électriques ayant atteint le score environnemental minimal conditionnant l'éligibilité à certaines aides à l'achat ou à la location de véhicules peu polluants.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Le rapporteur se félicite des bons résultats de cette réforme qu’elle avait appelée de ses vœux un an avant qu’elle ne soit effectivement mise en œuvre.
 
@@ -2208,7 +2103,6 @@ Compte-tenu de la baisse des crédits prévues au titre des aides à l’acquisi
 [^1]: 1 Pour une durée minimum de 3 ans.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 ## III. LA CRÉATION D’UN NOUVEAU PROGRAMME PORTANT LES MISSIONS DE LA NOUVELLE AUTORITÉ DE SÛRETÉ ET DE RADIOPROTECTION
 
@@ -2235,7 +2129,6 @@ Les missions de l’ASNR seront les suivantes :
 - le contrôle de la sûreté nucléaire, de la radioprotection et des activités nucléaires comportant un risque d’exposition des personnes aux rayonnements ionisants ;
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 - une mission générale d’expertise, de recherche et de formation dans les domaines du nucléaire et de la radioprotection ;
 
@@ -2265,7 +2158,6 @@ La subvention pour charges de service public (SCSP) de l’IRSN pour 2024, imput
 [^1]: 1 Le programme 212, « soutien de la politique de défense » porte également une subvention à l’IRSN d’un montant de 4,4 millions d’euros pour 2024.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 La disparition de l’IRSN en tant qu’entité propre pose d’ailleurs la question de l’avenir de cette contribution. L’article 5 du présent projet de loi de finances proposer ainsi de fusionner la CSRN avec la taxe sur les installations de base, et il a été décidé de ne pas affecter cette nouvelle imposition à l’ASNR.
 
@@ -2280,7 +2172,6 @@ Au total, les crédits ouverts en 2024 pour l’ASN et l’IRSN – en incluant 
 Après retraitement des périmètres, l’ASN et l’IRSN bénéficient ainsi de 303,4 millions d’euros en 2024, soit 61,8 millions d’euros de moins que ce qui est inscrit pour l’ASNR sur le programme 235.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Ce décalage s’explique de plusieurs manières :
 
@@ -2301,7 +2192,6 @@ Plus généralement, une augmentation des moyens relatifs à la régulation et �
 [^1]: 1 Le Gouvernement a avancé cet argument lors de son audition publique à l’OPECST, le 16 février 2023 : « le dispositif actuel de gestion de crise souffre actuellement de la dualité du système de sûreté nucléaire français, qui conduit à avoir, pour les autorités publiques, deux entités comme interlocutrices sur le même sujet, et disposant chacune d’une cellule de crise ».
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 Il est possible que la rationalisation des activités puisse permettre des économies dans les prochaines années, mais celles-ci ne sont pas garanties, sachant que la fusion n’a pas été effectuée pour des raisons budgétaires2.
 
@@ -2316,7 +2206,6 @@ S’agissant des emplois, 2027 ETPT sont demandés pour l’ASNR en 2025. Là au
 [^1]: 1 Cour des comptes, « L’Institut de radioprotection et de sûreté nucléaire (IRSN », 26 octobre 2021. La Cour des comptes pouvait ainsi écrire : « Si l’Institut a équilibré son budget au cours de la période contrôlée du fait de l’absence de dotations aux amortissements, il enregistre des déficits comptables récurrents, ce qui signifie que l’Institut ne constitue ou ne reconstitue pas les réserves financières nécessaires au renouvellement de ses matériels, aménagements et plateformes techniques. » 2 Jean-François Rapin, rapport d’information fait au nom de la commission des finances, « Relance du nucléaire : adapter les moyens de l’Institut de radioprotection et de sûreté nucléaire (IRSN) », 24 mai 2023 : « Les acteurs entendus par le rapporteur spécial sont tous allés dans le sens de l’absence de gains d’efficience attendus de la fusion. La direction du budget a mis en avant ses « espoirs tout à fait mesurés sur des pistes de rationalisation » émergeant de la nouvelle organisation. »
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 En effet, le plafond d’emploi de l’ASN en 2024 est de 470 ETPT, tandis que celui de l’IRSN est de 1654 ETPT. À la somme des deux, il faut d’abord retrancher les transferts vers la direction de l’expertise nucléaire de défense (- 131 ETPT), le commissariat de l’énergie atomique (- 38 ETPT) et le service du contrôle budgétaire et comptable ministériel du ministère de l’écologie (- 1 ETPT). On doit également compter l’effet des schémas d’emplois 2024 et 2025 (+ 9 ETPT) et l’inclusion des doctorants dans le plafond d’emplois (63 ETPT)1.
 
@@ -2335,7 +2224,6 @@ La date de fusion entre l’ASN et l’IRSN, prévue pour le 1er janvier 2025, f
 [^1]: 1 Les doctorants sont comptés hors plafond dans un EPIC, mais ils sont comptés dans le plafond dans un EPA.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 L’une des difficultés est que l’ASN est un établissement public d’administration (EPA), tandis que l’IRSN est un établissement public industriel et commercial (EPIC), ce qui signifie que les agents de l’ASN relèvent du droit public, tandis que ceux de l’Institut ont un statut de droit privé.
 
@@ -2370,7 +2258,6 @@ Source : commission des finances, d’après les réponses de l’IRSN au questi
 [^1]: 1 Réponses de l’IRSN au questionnaire du rapporteur.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 Ces difficultés sont réelles, mais repousser la date de fusion de l’IRSN et de l’ASN n’est pas une option viable. Le processus est déjà largement engagé, et revenir sur la date choisie signifierait devoir refaire l’ensemble de la maquette budgétaire de la nouvelle autorité. En outre, le maintien des deux entités pendant plusieurs mois pourrait entraîner des surcoûts.
 
@@ -2385,12 +2272,10 @@ Toutefois, le montant mentionné ci-dessus repose sur l’hypothèse d’un assu
 Un rescrit sur cette question a donc été demandé à l’administration fiscale, et celui-ci devrait être transmis fin novembre selon les dernières informations du rapporteur spécial. Selon les conclusions de ce rescrit, il sera alors nécessaire ou non de modifier le budget de l’ASNR.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Enfin, la construction budgétaire des crédits de titre 2 a été bâtie sur l’hypothèse d’une exonération totale de l’ASNR de la taxe sur les salaires payée par l’IRSN (2,7 millions d’euros). Or, les travaux réalisés dans le cadre de la demande d’un rescrit fiscal à la DGFiP laissent entendre que cette exonération ne pourrait être que partielle. La réponse sera apportée par le rescrit fiscal, qui est attendu début décembre 2024.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 ## IV. LE COMPTE D’AFFECTATION SPÉCIALE « FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L’ÉLECTRIFICATION RURALE (FACÉ) »
 
@@ -2413,7 +2298,6 @@ Ces aides sont réparties par département sous forme de dotations affectées à
 [^1]: 1 La création du CAS par l’article 7 de la loi n° 2011-1978 de finances rectificative pour 2011 du 28 décembre 2011 a conduit à budgétiser des aides auparavant directement prises en charge par le Fonds d’amortissement des charges d’électrification géré par Électricité de France (EDF), qui avait été mis en place dès 1936 par l’article 108 de la loi de finances du 31 décembre 1936, confirmé par l’article 38 de la loi du 8 avril 1946 sur la nationalisation de l’électricité et du gaz. Elle a nécessité la reprise par les services de l’État de la gestion de ces aides avec la création d’une mission chargée du financement de l’électrification rurale, placée sous l’autorité du directeur général de l’énergie et du climat. 2 C’est à dire des travaux de premier établissement, d’extension, de renforcement et de perfectionnement des ouvrages de distribution. 3 Si ces opérations permettent d’éviter des extensions ou des renforcements de réseaux. 4 Lorsque ces opérations permettent d’éviter des extensions ou des renforcements de réseaux.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Le regroupement des AODÉ, et donc de la maîtrise d’ouvrage, au niveau départemental, a été encouragé par le législateur1. Les modalités de versement des aides du FACÉ incluent depuis 2013 un dispositif financier d’incitation au regroupement à l’échelle départementale2.
 
@@ -2428,7 +2312,6 @@ Au surplus, le cadre européen harmonisé ne permet pas de procéder à des modu
 [^1]: 1 La loi n° 2006-1537 du 7 décembre 2006 relative au secteur de l’énergie prévoit que le préfet engage une procédure de création d’un syndicat de communes ou d’un syndicat mixte à l’échelle environnementale lorsque la maîtrise d’ouvrage n’est exercée ni par le département, ni par un groupement couvrant le territoire départemental, ni par un groupement de collectivités territoriales dont la population est au moins égale à un million d’habitants. 2 Article 16 de l’arrêté du 27 mars 2013 pris en application du décret n° 2013-46 du 14 janvier 2013 relatif aux aides pour l’électrification rurale. Ces minorations ne peuvent représenter plus de 25 % des droits à subvention des AODE concernées. 3 C’est à dire principalement Enedis (ex ERDF) et les autres entreprises locales de distribution (ELD). 4 25 juillet 2018, affaire C-103/17, Messer c/ France, point 43.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 Aussi, afin de sécuriser le mode de financement des aides à l’électrification rurale, l’article 7 du présent projet de loi de finances prévoit-il de substituer à la contribution existante l’affectation d’une fraction de l’accise sur l’électricité pour un montant de recettes identique.
 
@@ -2458,7 +2341,6 @@ Le CAS FACÉ se compose de deux programmes, qui se décomposent en actions corre
 - 99 % des crédits du compte d’affectation figurent au programme 793 « Électrification rurale », doté de 357 millions d’euros en 2025, un montant strictement identique à celui inscrit en 2024.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 Les crédits de ce programme servent à financer des aides destinées aux réseaux électriques1. La moitié des crédits du programme (187 millions d’euros2) sont dévolus au renforcement des réseaux et un quart (90 millions d’euros) à leur sécurisation3 ;
 
@@ -2469,7 +2351,6 @@ Le programme 794 est consacré aux aides à la production d’électricité à p
 [^1]: 1 Pour améliorer la qualité de l’électricité distribuée, la sécurisation des réseaux face aux intempéries, ainsi que leur extension et leur enfouissement. 2 En hausse de 6 millions d’euros par rapport à 2024. 3 Le montant consacré à la sécurisation des réseaux baisse de 5 millions d’euros en 2025 en raison de la résorption progressive du stock de réseaux à fils nus.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 # EXAMEN DE L’ARTICLE RATTACHÉ
 
@@ -2486,7 +2367,6 @@ Aussi, parce que ce chèque reste avant toute chose un soutien à caractère soc
 Le rapporteur spécial propose d’adopter cet article ainsi modifié.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 I. LE DROIT EXISTANT : LES CRITÈRES ET LES MODALITÉS D’ATTRIBUTION DU CHÈQUE ÉNERGIE ÉTAIENT DÉPENDANTS DES DÉCLARATIONS COLLECTÉES PAR L’ADMINISTRATION POUR ÉTABLIR ET RECOUVRER LA TAXE D’HABITATION
 
@@ -2507,7 +2387,6 @@ Pour l’appréciation de l’éligibilité au chèque énergie et pour calculer
 [^1]: 1 Il a été instauré par l’article 201 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte pour remplacer les tarifs sociaux de l’énergie. Après une phase d’expérimentation il a été généralisé en 2018. 2 Les usagers pouvant modifier leur déclaration de revenus après la clôture de la période déclarative (printemps N - 1) jusqu’au mois de décembre N - 1, le temps de traitement des données par l’administration fiscale ne permet de disposer des revenus définitifs N - 2 qu’en mars de l’année N. 3 Ces valeurs étant réduites de moitié pour les enfants mineurs en résidence alternée au domicile de chacun des parents.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Jusqu’en 2023, le critère de la composition du ménage était apprécié à partir de la base de données afférente à la taxe d’habitation (« base TH ») tenue et mise à jour par la direction générale des finances publiques (DGFiP). Cette base permettait de reconstituer les ménages par logement, indépendamment du regroupement ou non des membres au regard de l’impôt sur le revenu.
 
@@ -2533,7 +2412,6 @@ Ainsi, depuis 2021, la loi d’accélération et de simplification de l’action
 [^1]: 1 Loi n° 2020-1525 du 7 décembre 2020 d’accélération et de simplification de l’action publique. 2 Décret n° 2020-1763 du 30 décembre 2020 modifiant les modalités de mise en œuvre du chèque énergie.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Par ailleurs, afin de faciliter l’usage du chèque énergie et d’améliorer son taux d’usage, l’article 231 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 a introduit la possibilité d’utiliser le chèque énergie pour le paiement des charges locatives dans les logements locatifs sociaux, compte tenu du caractère d’intérêt général de ces logements. Depuis le 1er janvier 2024, il est donc possible d’utiliser le chèque énergie pour le paiement des charges locatives incluant des charges d’énergie dans les logements locatifs sociaux1.
 
@@ -2550,7 +2428,6 @@ Cette situation était insatisfaisante à double titre. D’une part, elle a mai
 [^1]: 1 Décret n° 2024-411 du 4 mai 2024 relatif au chèque énergie émis au titre de l'année 2024 et modifiant les modalités de la mise en œuvre du chèque énergie.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 En février 2024, des associations de consommateurs1 ainsi que la Fédération nationale des collectivités concédantes et régies (FNCCR) ont alerté les pouvoirs publics quant aux conséquences du modèle dégradé d’attribution du chèque énergie initialement retenu par le Gouvernement de l’époque. Elles ont mis en évidence le fait qu’environ un million de ménages pourraient se retrouver privés de cette aide quand bien même ils auraient dû pouvoir en bénéficier. Face à la polémique, le Gouvernement de l’époque a été contraint d’ajuster le dispositif qu’il avait envisagé à l’origine et, pour régler la question de ces bénéficiaires privés de leur droit légitime, l’administration a mis en place en juillet 2024 un guichet permettant à ces ménages de se faire connaître et de réclamer l’attribution de leur chèque énergie2. Ce guichet doit rester ouvert jusqu’au 31 décembre 2024.
 
@@ -2567,7 +2444,6 @@ Pour tenir compte des conséquences induites par la suppression de la taxe d’h
 [^1]: 1 La CLCV, l’Afoc, Familles rurales, le Cnafal, l’UFC et l’Unaf. 2 Les modalités spécifiques d’attribution du chèque énergie pour la campagne 2024 ont été prévues par le décret n° 2024-411 du 4 mai 2024 relatif au chèque énergie émis au titre de l’année 2024 et modifiant les modalités de la mise en œuvre du chèque énergie. 3 42 millions d’euros pourraient être dépensés en 2024 et 18 millions d’euros en 2025 selon une hypothèse d’utilisation de 70 % de ces chèques dès 2024. 4 Hors chèques énergie exceptionnels.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 ## du chèque énergie doivent cependant rester les mêmes, à savoir les revenus d’un ménage et sa composition.
 
@@ -2586,7 +2462,6 @@ Sur ce dernier point, et pour éviter l’envoi de chèques indus, le 2° du mê
 Dans la même logique et avec les mêmes intentions, que la modification de la définition du chèque énergie au premier alinéa de l’article L. 124-1, le 1° du III du présent article modifie la rédaction du premier alinéa de l’article L. 124-2 du même code pour indiquer que le montant du
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 ## chèque est fonction « des revenus et du nombre de personnes composant le foyer fiscal du titulaire du contrat de fourniture d’électricité ».
 
@@ -2607,7 +2482,6 @@ En revanche, elle ne pourra pas automatiser l’envoi de chèques aux nouveaux b
 [^1]: 1 C’est-à-dire des foyers qui n’étaient pas éligibles au dispositif au cours des trois années antérieures.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 Les nouvelles modalités pratiques d’identification des bénéficiaires et d’attribution des chèques énergie par l’ASP seraient ainsi prévues dans un nouvel article L. 124-1-1 du code de l’énergie dont la création est proposée au II du présent article (voir infra).
 
@@ -2624,7 +2498,6 @@ Le II de ce même article préciserait que « l’ASP assure le traitement des d
 Enfin, le III de l’article prévoirait que les modalités d’application de ses dispositions seraient définies par un décret en Conseil d’État, pris après avis de la Commission nationale de l’informatique et des libertés (CNIL).
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 III. LA POSITION DU RAPPORTEUR SPÉCIAL : UNE RÉFORME INÉVITABLE QUI VA CEPENDANT SE TRADUIRE, AU MOINS À COURT TERME, PAR UNE BAISSE DU NOMBRE DE BÉNÉFICIAIRES
 
@@ -2639,7 +2512,6 @@ S’il confirme ce phénomène, le projet annuel de performances 2025 du program
 Pour l’année 2025, seuls 615 millions d’euros de crédits de paiement sont inscrits sur le programme 174 au titre du chèque énergie, soit une baisse de 180 millions d’euros par rapport aux montants prévus en 2024. En revanche, les autorisations d’engagement prévues pour cette même année 2025 au titre du dispositif restent stables à 900 millions d’euros. Cela signifie que l’administration considère que l’ensemble des nouveaux bénéficiaires non connus de l’ASP se manifesteront et que la réforme ne se traduirait que par un retard dans l’attribution des chèques considérés et dans leur utilisation qui interviendrait pour une part plus importante en année N + 1, c’est-à-dire en 2026 s’agissant de la campagne 2025. Cette hypothèse apparaît cependant manifestement irréaliste. Il ne fait en réalité pas de doute que la quérabilité partielle du dispositif engendrera une part de non recours et que certains foyers éligibles ne réclameront pas leur chèque. Aussi, par son amendement le rapporteur propose-t-elle de réduire les crédits relatifs aux engagements prévus au titre du chèque énergie en 2025, comme présenté supra dans les développements du rapport relatifs à l’analyse des crédits du programme 174.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Cette conséquence est tout à fait regrettable mais, compte-tenu des données actuellement disponibles, elle semble malheureusement inévitable au moins à court terme. En effet, dans les conditions actuelles, le maintien d’une automatisation complète de la détermination de la liste des foyers éligibles et de l’envoi des chèques supposerait de ne se fonder que sur la base des seules déclarations d’impôt sur le revenu. Cependant, comme précisé supra, ce modèle conduirait à attribuer deux chèques pour les personnes d’un même foyer, vivant dans le même logement, mais qui déclarent leurs revenus séparément. D’après l’évaluation préalable, une telle hypothèse se traduirait par « un doublement du coût du dispositif et à l’attribution d’environ 3 millions de chèques indus ». Cette perspective n’est évidemment pas envisageable.
 
@@ -2652,7 +2524,6 @@ Aussi, parce-que ce chèque reste avant toute chose un soutien à caractère soc
 ## Proposition du rapporteur spécial : le rapporteur spécial propose d’adopter cet article ainsi modifié.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 # EXAMEN PAR L’ASSEMBLÉE NATIONALE
 
@@ -2661,7 +2532,6 @@ En première lecture, l’Assemblée nationale n’ayant pas adopté la premièr
 En conséquence, sont considérés comme rejetés les crédits de la mission « Écologie, développement et mobilité durables » (et article 60) et donc des programmes 113 « Paysages, eau et biodiversité », 181 « Prévention des risques », 174 « Énergie, climat et après-mines », 345 « Service public de l’énergie », 217 « Conduite et pilotage des politique de l’écologie, du développement et de la mobilité durables », 380 « Fonds d’accélération de la transition écologique dans les territoires » et 235 « Sûreté nucléaire et radioprotection » et le compte d’affectation spéciale « Financement des aides aux collectivités pour l’électrification rurale (FACÉ) ».
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -2678,7 +2548,6 @@ Un amendement du Gouvernement déposé à l’Assemblée nationale prévoyait d�
 La mission « Écologie, développement et mobilités durables » contribue donc déjà largement à l’effort de réduction du déficit pour 2025, mais il est sans doute possible de faire encore un peu mieux.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 Si le solde du schéma d'emploi de la mission est nul pour 2025, alors qu'il était légèrement positif en 2023 et 2024, les effectifs de certains opérateurs continuent d’augmenter. L’Agence de l’environnement et de la maîtrise de l’énergie (Ademe) gagne ainsi 35 équivalents temps plein travaillés (ETPT), soit une croissance de ses effectifs de presque 27 % en cinq ans.
 
@@ -2697,7 +2566,6 @@ Nous proposerons donc un amendement visant à porter à 450 millions d’euros l
 Nous demandons également la création d'une action nouvelle spécifiquement consacrée à la prévention du retrait-gonflement des argiles (RGA), un risque qui n'est pas pris en charge par le fonds Barnier. Cette idée, esquissée par les rédacteurs du projet annuel de performances du programme 181, n’avait finalement pas été retenue. Nous voulons donc aider l’administration à concrétiser ses projets !
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 En ce qui concerne les risques industriels, nous nous félicitons que les 387 plans de prévention des risques technologiques (PPRT) soient enfin achevés. Il aura fallu attendre vingt-trois ans après le drame d’AZF… L’enjeu réside désormais dans leur mise en œuvre effective. Entre 2009 et 2023, 273 millions d'euros ont été engagés et 180 millions d’euros ont été versés pour soutenir cette politique de prévention.
 
@@ -2714,7 +2582,6 @@ Les crédits consacrés aux politiques de soutien aux consommateurs diminuent as
 L’article 60 du PLF pour 2025, rattaché à la mission « Écologie, développement et mobilité durables », prévoit une refonte du dispositif du chèque énergie pour tenir compte de la suppression de la taxe d'habitation. Bien qu’inévitable, cette révision se traduira certainement par un phénomène de non-recours assez important, l’attribution du chèque cessant d’être entièrement automatisée. Il ne serait donc pas surprenant de constater des annulations assez importantes de crédits en fin de gestion pour ce dispositif d’aide, dont les frais de gestion – 35 millions d'euros pour 2025 – nous alertent également. Après les surcoûts liés aux chèques exceptionnels et au développement du nouveau système d’attribution, espérons que ces frais pourront être contenus à l’avenir.
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 Le succès de la politique d’aide à l’achat de véhicules propres a dépassé toutes les attentes, notamment grâce au mécanisme de leasing social ouvert par la loi de finances initiale (LFI) pour 2024. Dès janvier, plus de 50 000 dossiers avaient été déposés, alors que le Gouvernement en attendait entre 10 000 et 20 000 pour l'ensemble de l'année. En conséquence, selon les dernières prévisions, les crédits consommés en 2024 pourraient atteindre 1 846 millions d’euros, soit 346 millions d’euros de plus que les crédits adoptés en LFI pour 2024. Pour 2025, ces crédits s’établiraient à 670 millions seulement, en baisse de 64 %.
 
@@ -2729,7 +2596,6 @@ La filière biométhane, qui se développe très rapidement, représentera un co
 Le programme 345 portait aussi les crédits de la péréquation tarifaire dans les zones non interconnectées, évalués à 3 millions d’euros pour 2025. Ces derniers seront désormais financés par une fraction du produit des accises sur l'énergie, à l'exception des 70 millions d’euros concernant Saint-Martin et Saint-Barthélemy.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 Déduction faite des dépenses de péréquation, en se limitant au périmètre des énergies renouvelables, les charges de soutien au service public de l’énergie s’élèvent donc à 6,7 milliards d’euros pour 2025, un montant quasiment identique à celui qui avait été constaté en 2020. La filière photovoltaïque représente à elle seule 43 % de ce montant.
 
@@ -2744,7 +2610,6 @@ Par ailleurs, vous avez sans doute tous été mobilisés autour de la diminution
 J’en viens au compte d’affectation spéciale « Financement des aides aux collectivités pour l'électrification rurale », le CAS Facé. Je suis certaine que, sur ce sujet aussi, vous avez été sollicités… Je vous invite à la prudence. Deux décisions de la Cour de justice de l’Union européenne (CJUE) viennent fragiliser le mode de financement actuel du CAS Facé : qu’un contentieux éclate, et le système s’écroule ! En revanche, il n’y a rien à craindre du changement de règles de financement. Au lieu de passer par les distributeurs, nous passons par une affectation budgétaire, mais à la même hauteur que précédemment et toujours avec le même différentiel d’une vingtaine de millions d'euros entre les recettes affectées et les crédits ouverts, afin d’apurer la dette. Autrement dit, nous ne faisons que lever le risque juridique sur le financement du CAS dans la durée.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 Enfin, le Gouvernement supprime à la hache des crédits d’intervention : c’est le plus facile à faire ! Si nous voulons respecter nos objectifs écologiques sans créer une trop forte dette écologique, il va falloir s’attaquer à la rationalisation du fonctionnement du ministère et de ses opérateurs.
 
@@ -2757,7 +2622,6 @@ Effectivement, on imagine qu’une fusion, à court ou moyen terme, est source d
 Or, cela a été rappelé, il manquerait aujourd'hui 19,4 millions d'euros pour assurer des dépenses qui, en très grande majorité, sont incompressibles et obligatoires. Je ne voudrais pas que l’objectif premier de la réforme, qu’une majorité de sénateurs a votée, soit de rationaliser les moyens dédiés à la sûreté nucléaire et que les activités de recherche aient à pâtir des réductions de crédits. Nous attendons effectivement des réponses pour des rescrits fiscaux à hauteur de 20 millions d'euros ; s’ils étaient octroyés, le problème serait résolu.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 M. Fabien Genet, rapporteur pour avis de la commission de l'aménagement du territoire et du développement durable sur la mission « Écologie, développement et mobilité durables ». – Je concentrerai mon intervention sur les crédits du fonds Chaleur. Le déclenchement de la guerre en Ukraine a engendré une dynamique de la chaleur décarbonée et le fonds Chaleur a augmenté en conséquence. En dépit de cette hausse, le portefeuille de projets pouvant être financés reste très important. Voir ce fonds diminuer de 820 millions d'euros à 500 millions d'euros est donc une mauvaise nouvelle, d’autant qu’avec les futures élections municipales en 2026, l’année 2025 aurait été une année importante pour mener à bien de tels projets au sein des collectivités. J’attends donc les propositions de Mme le rapporteur spécial. Si nous pouvons trouver des améliorations dans le cadre des discussions parlementaires, ce serait une bonne chose.
 
@@ -2774,7 +2638,6 @@ Le nombre de bénéficiaires du chèque énergie est en très forte diminution. 
 Je terminerai mon propos en évoquant les taxes. Sur l’électricité, je partage la proposition de revenir au niveau d’avant la crise et, sur le gaz, je suivrai aussi la proposition de Mme le rapporteur spécial. Certes, cela peut concerner des familles aux revenus plutôt faibles, mais le décalage positif est tel pour le gaz que l’évolution est pertinente.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 M. Thomas Dossus. – Merci à Mme le rapporteur spécial de sa présentation précise dans un temps limité. Elle parlait d’envoyer des signaux… Je pense qu’ils sont clairs ! Il ne faut pas être trop éco-anxieux quand on regarde l’enchaînement des événements climatiques récents et le budget que l’on met en face pour l’atténuer. C’est clairement un sabotage budgétaire !
 
@@ -2791,7 +2654,6 @@ M. Marc Laménie. – Merci, madame le rapporteur spécial, pour la présentatio
 Mme Florence Blatrix Contat. – À mon tour, je remercie Mme le rapporteur spécial pour son rapport très étayé. Plus d’un an après la présentation de la planification écologique par le Président de la République, nous en sommes au renoncement… Certes, nous saluons le fait qu’on limite la baisse du fonds Chaleur, mais le sacrifice du fonds vert – il est supprimé deux ans après sa mise en place – prive les collectivités territoriales de visibilité. Autre sacrifiée : la stratégie nationale pour la biodiversité, alors même qu’elle est essentielle.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 Je partage les regrets exprimés sur la trop faible utilisation du chèque énergie. Nous attendons les propositions. Il a été question du coût de ce chèque énergie : s’agit-il de coûts sur une seule année ou de coûts récurrents ?
 
@@ -2810,7 +2672,6 @@ Entre Christine Lavarde et les rapporteurs pour avis, j’ai noté une convergen
 Mme Christine Lavarde, rapporteur spécial. – En ce qui concerne le soutien à la filière photovoltaïque, les mesures liées aux tarifs étant d’ordre réglementaire, il sera possible d’en prendre dès le début de l’année 2025. Des travaux actuellement menés par la direction générale de l’énergie et du climat (DGEC) vont dans ce sens. Pour autant, ces décisions n’auront aucun impact sur le budget 2025, puisque l’attribution d’un tarif dépend de la date de demande complète de raccordement. Ainsi, les charges de service public diminueront dans le futur. Je rappelle que les dépenses du programme 345 sont liées à des activités des années antérieures. Il faudra notamment aligner tous les tarifs sur ceux qui sont les plus bas.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 Monsieur Laménie, vous trouverez le détail des effectifs des opérateurs dans le « jaune budgétaire ». Cette politique publique a une spécificité : un certain nombre d’établissements et d’organismes font cohabiter des agents de l’État et des agents de collectivités locales.
 
@@ -2825,7 +2686,6 @@ Afin de contribuer à l’effort nécessaire de redressement de nos finances pub
 En 2025, l’effort d’économies sera nettement plus important puisque le PLF prévoit déjà de réduire de 750 millions d’euros les moyens de l’Afit France par rapport aux montants alloués en LFI de 2024. Par ailleurs, le Gouvernement souhaite accentuer cet effort en baissant encore ces moyens de 60 millions d’euros. Il faut rappeler que les ressources financières de l’Agence avaient nettement augmenté en 2024. Ainsi, en 2025, les investissements de l’État dans les infrastructures de transport retrouveraient globalement leur niveau de 2023, soit environ 3,7 milliards d’euros.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 Ce budget a été calibré pour permettre d’honorer les restes à payer pour 2025, liés aux programmes déjà engagés pour lesquels des appels de fonds étaient prévus l’an prochain. Les projets qui n’étaient pas engagés avant 2025 ne pourront pas être financés. Cette situation se traduira notamment par un décalage dans le temps de la réalisation d’opérations prévues dans les volets « transport » des contrats de plan État-régions (CPER), alors que les avenants correspondants viennent tout juste d’être signés. Ce ralentissement de la mise en œuvre des CPER sera vraisemblablement amplifié par la situation financière des collectivités, notamment par celle des régions, qui seront sûrement appelées à revoir leur participation à la baisse.
 
@@ -2838,7 +2698,6 @@ Nous constatons une exception notable à ce principe : les investissements d’e
 M. Jean-Baptiste Olivier, rapporteur spécial de la mission « Écologie, développement et mobilité durables » sur les programmes « Infrastructures et services de transports » et « Affaires maritimes, pêche et aquaculture ». – Concernant le domaine ferroviaire, deux évolutions me semblent notables. D’abord, le PLF prévoit l’ouverture de 797 millions d’euros de crédits pour financer un contrat de location de matériel roulant, qui doit permettre de renouveler les rames de trains de nuit. Ensuite, les soutiens consacrés au fret ferroviaire et plus particulièrement à l’aide à l’activité de wagon isolé augmenteront de 30 millions d’euros.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 Le rapport d’information sur la SNCF et le système ferroviaire de MM. Hervé Maurey et Stéphane Sautarel, déposé en mars 2022, a été précurseur pour identifier et évaluer le manque d’investissement dans la régénération et la modernisation du réseau ferroviaire. Depuis, leurs constats et recommandations ont été repris par un rapport du Conseil d’orientation des infrastructures (COI), puis par la Première ministre un an plus tard. L’État a pris l’engagement de revaloriser progressivement les investissements de régénération et de modernisation du réseau. À l’horizon 2027, cette revalorisation doit atteindre 1,5 milliard d’euros : 1 milliard d’euros en régénération et 500 millions d’euros en modernisation.
 
@@ -2855,7 +2714,6 @@ En fin d’année dernière, la Société du Grand Paris a été rebaptisée Soc
 Par ailleurs, Voies navigables de France (VNF) a actualisé son contrat de performance à la fin de l’année dernière. Sa trajectoire pluriannuelle d’investissement a été revalorisée afin d’accélérer la régénération et la modernisation du réseau fluvial existant, qui a souffert pendant des décennies d’un sous-investissement chronique. Contrairement à ce qui avait été prévu, le Gouvernement vient de décider de diminuer les effectifs de VNF de 37 ETP sur 4 028, ce qui représente une baisse d’1 %.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 Concernant cet opérateur, deux problématiques méritent notre attention et des évolutions seront sans doute nécessaires dans les années à venir. Il faudra réfléchir aux règles relatives à la redevance hydraulique, principale ressource propre de l’établissement, et aux modalités de financement de nouvelles demandes adressées à VNF en matière de prévention des inondations. En effet, les missions de l’opérateur dépassent aujourd’hui ses missions traditionnelles de transport.
 
@@ -2872,7 +2730,6 @@ Des épisodes récents et malheureusement de plus en plus récurrents nous montr
 Je voudrais insister sur l’IGN, qui se retrouve dans une situation d’impasse budgétaire. L’année dernière déjà, l’établissement ne pouvait pas faire adopter son budget et, à mon initiative notamment, la loi de finances de fin de gestion (LFG) avait permis d’attribuer une majoration de 4 millions d’euros de sa subvention. L’analyse partagée alors par l’établissement et ses tutelles faisait état d’une difficulté passagère liée à des financements promis par certains ministères, qui n’avaient pas été honorés dans les délais anticipés. L’IGN réalise en effet des prestations pour d’autres ministères au titre de grands programmes.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 Cependant, il apparaît cette année que les difficultés financières de l’établissement sont plus graves et structurelles. Un rapport de l’inspection générale de l’environnement et du développement durable (Igedd) réalisé l’été dernier a démontré un déficit structurel de 15 millions d’euros par an des missions de base de l’établissement, qui ont vocation à être couvertes par la SCSP. L’augmentation des coûts de production de ces missions et la mise à disposition gratuite des données publiques de l’IGN ont creusé ce déficit dans des proportions aujourd’hui insoutenables.
 
@@ -2887,7 +2744,6 @@ Je voudrais rappeler que le Cerema a réalisé ces dernières années ce que l�
 J’en viens au budget annexe « Contrôle et exploitation aériens » (Bacea), dont les recettes dépendent du trafic. Si ce dernier a retrouvé ses niveaux d’avant la crise du covid, cette évolution doit être nuancée tant les difficultés se font sentir sur les vols intérieurs. En effet, le trafic intérieur ne représente que 74 % de son niveau d’avant la crise et se trouve sur une trajectoire déclinante.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 Cette situation ne manquera pas d’être aggravée par le projet du Gouvernement d’augmenter de 1 milliard d’euros la fiscalité sur le transport aérien. Tel qu’il a été annoncé, le projet se traduirait par des plans sociaux pour les compagnies aériennes et réduirait la connectivité des territoires en métropole et en outre-mer. Pour atténuer ces effets récessifs, il m’apparaît nécessaire, a minima, de réduire la hausse prévue pour les vols intérieurs et à destination des territoires ultra-marins.
 
@@ -2902,7 +2758,6 @@ Une des mesures prévues dans le protocole ne figure pas dans le PLF, pour ne pa
 Depuis 2024, la trajectoire pluriannuelle des investissements du Bacea a été réévaluée à la hausse. De grands programmes de mise à niveau informatique et numérique continuent de se déployer. Dans le même temps, je l’avais souligné devant la commission, l’ensemble des infrastructures de base ont une dette technique, ce qui nécessite de fournir un effort d’investissement pour éviter l’obsolescence et la dégradation, ce qui explique l’augmentation des dépenses d’investissement observée en 2025.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Enfin, après avoir culminé à 2,7 milliards d’euros en 2022, la dette du Bacea a amorcé un repli en 2023. Elle pourrait passer sous la barre des 2 milliards d’euros l’année prochaine et la DGAC a pour objectif qu’elle soit inférieure à 1,5 milliard d’euros à l’horizon 2027. Avant la crise du covid et l’effondrement du trafic, cette dette représentait moins de 700 millions d’euros. La volonté de la faire baisser est à saluer.
 
@@ -2917,7 +2772,6 @@ Le dispositif envisagé par le Gouvernement sur la taxe de solidarité sur les b
 Il me paraît également pertinent de pérenniser la possibilité pour les employeurs de prendre en charge 75 % des abonnements de transport de leurs salariés au lieu de 50 %.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 Enfin, le Gouvernement a déclaré être ouvert à ce que nous portions une augmentation raisonnable du versement mobilité (VM) à deux conditions : financer une augmentation de l’offre par le biais des Serm et assurer une concertation avec les employeurs. J’envisage donc de proposer une augmentation du taux de plafond du VM pour les intercommunalités ayant obtenu la labélisation d’un Serm et de créer une part de VM régionale, ce qui faciliterait le financement des investissements dans le transport ferroviaire.
 
@@ -2932,7 +2786,6 @@ D’abord, en matière d’infrastructures de transport, ce PLF marque une ruptu
 Dans ce contexte, les dépenses de l’Afit France seront revues à la baisse. Bien que la ventilation précise de cet affaissement de moyens ne soit pas encore connue, nous savons déjà que le plan Vélo et marche 2023-2027 fera partie des sacrifiés puisqu’aucune AE nouvelle ne sera ouverte. En parallèle, s’il est légitime que les collectivités participent à l’effort collectif de redressement des finances publiques, nous craignons que la route ne soit la variable d’ajustement budgétaire au niveau local. Pourtant, les besoins se chiffrent en milliards d’euros, ne serait-ce que pour assurer l’entretien du réseau routier, dont l’état sera encore aggravé par les effets du changement climatique. Il est impératif que la conférence nationale sur le financement des mobilités permette une remise à plat du modèle de financement des transports et l’identification de nouvelles recettes pérennes. À ce titre, le moment est venu d’envisager la généralisation de la possibilité pour les régions de mettre en place une écocontribution sur le transport de marchandises, comme l’a fait la région Grand Est.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 J’en viens aux mobilités en zones peu denses. Le droit actuel conditionne la possibilité de lever le VM à l’organisation de services réguliers de transport public de personnes, ce qui empêche en pratique les petites AOM d’en bénéficier. Afin d’aller au bout de l’ambition portée par la LOM de mettre fin aux zones blanches de la mobilité, je proposerai d’assouplir ces conditions pour permettre aux AOM de lever le VM afin d’organiser un panel de services plus large, intégrant les mobilités partagées, souvent plus pertinentes que les transports collectifs dans les espaces peu denses.
 
@@ -2947,7 +2800,6 @@ M. Marc Laménie. – En ce qui concerne le volet ferroviaire, j’ai en mémoir
 M. Pascal Savoldelli. – L’IGN est maintenant une société commerciale. En dix ans, sa SCSP a baissé de 10 %. Son modèle économique ne cesse de changer. L’an dernier, le rapporteur spécial avait déposé un amendement visant à augmenter les crédits de 4 millions d’euros et j’en avais déposé un prévoyant une hausse de 6 millions d’euros. Proposerez-vous cette année un abondement conséquent pour l’IGN, dont les missions sont de plus en plus complexes et importantes, au regard des guerres probables et du changement climatique ?
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 M. Arnaud Bazin. – J’aurai une demande de précision pour Vincent Capo-Canellas sur les conséquences de la taxe sur l’aviation civile, en mettant de côté l’aviation à la demande. Quel sera son impact différentiel sur la compagnie nationale par rapport aux autres compagnies opérant sur notre territoire ?
 
@@ -2968,7 +2820,6 @@ J’en viens aux autoroutes. Dans le rapport que j’ai présenté récemment, j
 Monsieur Laménie, pour l’évolution des investissements dans les infrastructures, nous avions évoqué le chiffre de 1,5 milliard d’euros par an dans notre rapport. Cependant, rien de concret ne se produit si ce n’est que, chaque année, on prélève davantage sur les résultats de SNCF Voyageurs pour financer SNCF Réseau, ce qui n’est ni sain ni satisfaisant.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 Pour le fret ferroviaire, à la suite d’une demande des instances européennes, nous avons récemment procédé à une opération de dissociation entre l’opérateur ferroviaire Hexafret, qui a dû renoncer à 30 % de son activité, et Technis, chargé de la maintenance des locomotives. C’est à ce prix que nous avons pu éviter d’avoir à rembourser des sommes colossales.
 
@@ -2985,7 +2836,6 @@ Une note circule sur le possible regroupement du Cerema, de l’ANCT et de l’A
 Concernant la taxation du secteur aérien, il n’y a pas eu d’étude d’impact et cette mesure nous parvient par voie d’amendement. Il faudrait faire un état des lieux exhaustif des taxes du transport aérien. Le budget de la DGAC s’élève à 2,7 milliards d’euros, qui sont prélevés sur le secteur, par le biais de taxes, de redevances, de certifications et de services fournis. Il s’agit d’ajouter 1 milliard d’euros à la TSBA, qui s’élevait déjà à 340 millions. Quelles seront les conséquences ? Air France a chiffré entre 250 et 300 millions d’euros l’impact supplémentaire de cette taxe. La première version de la taxe était très importante pour les longs courriers et les classes avant, ce qui agressait le modèle économique de la compagnie nationale et sa capacité à générer du profit. Le Gouvernement en a pris conscience et a modéré son envie. Cependant, en ce qui concerne les courts et moyens courriers, la taxation pourrait passer de 2,63 à 9,50 euros. Or pour les compagnies présentes en France métropolitaine et dans les outre-mer, la sensibilité au prix est très importante. Selon tous les modèles que j’ai pu consulter, il y aura des plans sociaux, des fermetures de lignes et de bases. De nombreuses compagnies sont en train de chiffrer les licenciements. Au-delà du débat de fond sur la pertinence de la taxation, l’impact pose problème. Il y aura moins de dessertes dans les territoires, notamment dans les outre-mer. Il faut trouver des solutions pour modérer les effets sociaux et économiques d’une telle augmentation.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 La question de l’avion du futur et de la décarbonation aurait dû être prise en compte. Nous allons affaiblir les capacités contributives des compagnies, qui vont devoir décaler le renouvellement de leurs flottes.
 
@@ -3012,7 +2862,6 @@ Mme Christine Lavarde, rapporteur spécial. – L’amendement II-25 (FINC.4) pr
 L’amendement II-25 (FINC.4) est adopté.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 Mme Christine Lavarde, rapporteur spécial. – L’amendement II-26 (FINC.5) contribue à la mise en place de la politique de prévention des risques que nous appelons de nos vœux, avec notamment un abondement du fonds Barnier, un renforcement de l’action sur les risques hydrauliques et la création d’une action sur le retrait-gonflement des argiles.
 
@@ -3039,7 +2888,6 @@ Mme Christine Lavarde, rapporteur spécial. – J’émets un avis favorable à 
 La commission a décidé de proposer au Sénat d’adopter, sans modification, les crédits du compte d’affectation spéciale « Financement des aides aux collectivités pour l’électrification rurale ».
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 ## *
 
@@ -3048,7 +2896,6 @@ La commission a décidé de proposer au Sénat d’adopter, sans modification, l
 Réunie à nouveau le jeudi 21 novembre 2024, sous la présidence de M. Claude Raynal, président, la commission a confirmé définitivement ses votes émis sur toutes les missions, tous les budgets annexes, tous les comptes spéciaux et les articles rattachés aux missions, ainsi que les amendements qu’elle a adoptés, à l’exception des votes émis pour les missions « Culture », « Direction de l’action du Gouvernement », « Enseignement scolaire », « Médias, livre et industries culturelles », « Audiovisuel public », « Recherche et enseignement supérieur », ainsi que des comptes spéciaux qui s’y rattachent.
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -3087,7 +2934,6 @@ Réunie à nouveau le jeudi 21 novembre 2024, sous la présidence de M. Claude R
 - M. Nicolas LE BIGOT, directeur des affaires environnementales, techniques et réglementaires.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 ## Commission de régulation de l'énergie (CRE)
 
@@ -3120,7 +2966,6 @@ Réunie à nouveau le jeudi 21 novembre 2024, sous la présidence de M. Claude R
 - M. Bernard DOROSZCZUK, président.
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 # LA LOI EN CONSTRUCTION
 

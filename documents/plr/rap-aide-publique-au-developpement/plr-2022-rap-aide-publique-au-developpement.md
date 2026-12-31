@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -142,7 +141,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Aide publique au développement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -165,7 +163,6 @@ La mission interministérielle « Aide publique au développement » porte env
 - le programme 110 « Aide économique et financière au développement », mis en œuvre par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique (MEFSIN) ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Aide publique au développement Mission 9 -->
 
 - le programme 209 « Solidarité à l’égard des pays en développement », mis en œuvre par le ministère de l’Europe et des affaires étrangères (MEAE).
 
@@ -196,7 +193,6 @@ L’année 2022 a été marquée par des versements :
 - au titre de la coopération bilatérale pour un total de 1 435,5 M€ en AE (1 624,8 M€ hors régularisation comptable) et 1 476,3 M€ en CP. Cette action a notamment été mise en œuvre à travers l’aide projet (1 057,2 M€ en AE et 911,6 M€ en CP dont 61 M€ via le dispositif ministériel des fonds de solidarité pour les projets innovants et le reste via l’AFD), les crédits de gestion et de sortie de crise (357 M€, dont le fonds d’urgence humanitaire pour 208,5 M€ et l’aide alimentaire programmée pour 140,4 M€), les moyens attribués aux établissements partenaires (16 M€ en AE et 15,5 M€ en CP via Expertise France, CFI, l’Institut Pasteur et le CIRAD), l’attribution de bourses (5,6 M€), le volontariat (21,5 M€) et la coopération décentralisée (près de 13 M€) ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 - aux organismes multilatéraux à hauteur de 995,9 M€ en AE et 973,6 M€ en CP. Ceux-ci se composent de 55,2 M€ d’AE et 61 M€ en CP dédiés à la Francophonie, 435,1 M€ en AE et CP de contributions volontaires aux Nations unies, 501,6 M€ d’AE et 473,9 M€ de CP d’autres contributions volontaires et 4,1 M€ dédiés aux jeunes experts associés ;
 
@@ -221,7 +217,6 @@ Sur le climat, la France consacre plus de 2,5 Md€ d’APD bilatérale à l’
 La France a renforcé son soutien aux pays les moins avancés, parmi les plus vulnérables et les plus fragiles, via ses contributions aux guichets concessionnels de la Banque mondiale et de la Banque africaine de développement. La France a en particulier augmenté de 10 % sa contribution sur 2020-2023 à l’Association internationale de développement (AID / IDA), guichet de la Banque mondiale pour les pays les plus pauvres et le plus grand fonds concessionnel. En 2021, les PMA sont destinataires de 19 % de l’APD bilatérale de la France calculée en équivalent-don, soit 1,5 Md€ (contre 1,8 Md€ en 2020).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Aide publique au développement Mission 11 -->
 
 <!-- tableau id=p011-t142 pages=11 -->
 - **Titre** : FONDS DE SOLIDARITÉ POUR LE DÉVELOPPEMENT
@@ -269,7 +264,6 @@ Au 31 décembre 2022, le solde du FSD est de 22,3 M€, du fait de l’inutilis
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### [1] data.aide-developpement.gouv.fr (site internet inauguré le 14 novembre 2022)
 
@@ -294,7 +288,6 @@ Coefficient calculé sur des données comptables en cours de validation par les 
 Le coefficient d’exploitation du Groupe ressortirait à 58,3 % en 2022, soit un niveau similaire à l’année précédente (57,8 %). Cette tendance s’explique par une évolution de même ampleur (environ +5 %) du produit net bancaire (PNB) ainsi que des frais généraux. L’amélioration du coefficient par rapport à la cible 2022 (64 %) est liée au PNB, qui a évolué positivement entre l’exercice d’estimation ayant permis d’établir la cible et aujourd’hui. Cette progression est à mettre aux crédits des taux de marché qui ont baissé, permettant à l’Agence de refinancer son activité de crédits à des coûts plus favorables qu’estimé.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Aide publique au développement Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -336,7 +329,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aide publique au développement Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -370,7 +362,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Aide publique au développement Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -424,7 +415,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 110 : Aide économique et financière au développement
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -449,7 +439,6 @@ Le programme 110 a la charge du volet économique et financier des grands fonds 
 Le programme 110, dont le niveau d’exécution s’établit à 3 100,6 M€ en AE (2 811,6 M€ hors retraits d’engagements juridiques basculés) et 1 801,7 M€ en CP, traduit ces objectifs en trois actions, en intégrant les spécificités économiques et financières de l’action du ministère. Il inclut des crédits destinés aux institutions financières internationales, en particulier aux banques multilatérales de développement (action 1 « Aide économique et financière multilatérale » pour 1 815,5 M€ en AE et 1 244,0 M€ en CP), des crédits d’aide bilatérale (action 2 « Aide économique et financière bilatérale » pour 1 204,3 M€ en AE et 448,4 M€ en CP), notamment des crédits de bonifications destinées à rendre les prêts de l’Agence française de développement (AFD) moins coûteux pour les pays emprunteurs, ainsi que des crédits destinés à l’assistance technique, et enfin des crédits finançant des annulations de dette bilatérales et multilatérales, souvent décidées il y a plusieurs années mais continuant de produire leurs effets (action  3 « Traitement de la dette des pays pauvres » pour 80,8 M€ en AE et 109,4 M€ en CP).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Aide économique et financière au développement Bilan stratégique Programme n° 110 19 -->
 
 Au niveau multilatéral, l’année 2022 a été marquée par deux reconstitutions : celle des ressources de l’AID (Association internationale de développement, branche de la Banque mondiale dédiée pays les plus pauvres) avec une année d’avance sur le calendrier initial, et celle du Fonds pour l’environnement mondial. Plusieurs annonces ont également été faites lors des sommets internationaux : une contribution au Fonds d’adaptation lors de la COP 27 de Charm el-Cheikh et une contribution au Fonds d’intermédiation financière de la BIRD lors du G20 de Bali.
 
@@ -468,7 +457,6 @@ S’agissant de la concentration géographique, les contributions versées aux g
 S’agissant des priorités thématiques et notamment la lutte contre le changement climatique, cinq ans après la signature de l’Accord de Paris, les grandes banques et fonds multilatéraux de développement s’efforcent de consacrer une part plus importante de leur financement pour répondre à la menace du changement climatique. L’engagement d’assurer une activité compatible avec l’Accord de Paris a également été demandé au groupe AFD.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 Bilan stratégique PLR 2022 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -491,7 +479,6 @@ S’agissant des priorités thématiques et notamment la lutte contre le changem
 ##### INDICATEUR 2.3 : Frais de gestion du programme 110
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -549,7 +536,6 @@ L’AFD finance les prêts concessionnels qu’elle octroie dans les États étr
 La ressource de marché seule permet de financer des prêts à conditions de marché. Les crédits de bonification permettent d’abaisser le taux de sortie du prêt, en réduisant sur toute la durée du prêt les échéances en intérêt dues par le bénéficiaire. La RCS procure un avantage financier à l’AFD qui est fonction de la différence entre son taux de refinancement sur les marchés et 0,25  % (avantage que l’on mesure en comparant ce taux fixe de 0,25 % au taux de référence à 10 ans, le TEC 10) ; cet avantage peut être répercuté sur le bénéficiaire sous forme d’un « équivalent-bonification » du taux d’intérêt.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 Objectifs et indicateurs de performance PLR 2022 -->
 
 Jusqu’en 2018, les prêts souverains ou non souverains) ont été adossés de manière complémentaire sur les trois ressources, selon une méthode définie en 2010, appelée « mix produit ». Cette méthode vise à consommer les enveloppes du programme 110 et du programme 853 au même rythme, au fur et à mesure des octrois de prêts autorisés en conseil d’administration, afin de s’assurer d’une exécution budgétaire homogène entre les deux programmes. Depuis 2019, la RCS n’est plus utilisée pour financer les prêts concessionnels octroyés par l’AFD dans les États étrangers.
 
@@ -601,7 +587,6 @@ Cet indicateur rapporte le montant de prêts octroyés par le groupe AFD avec un
 Le contrat d’objectifs et de moyens (COM) 2020-2022 du groupe AFD fixe une cible de 50 % de financements présentant un co-bénéfice climat, en considérant l’ensemble des financements du Groupe : AFD et Proparco, en prêts et dons, pour les États étrangers. L’indicateur 1.4, ici, a un périmètre plus restreint que celui du COM car il concerne les prêts uniquement (la redevabilité budgétaire ici portant sur le programme  110). À partir du PAP 2022, l’indicateur 1.4. et la cible de 50 % qui lui est associée dans les documents budgétaires au Parlement, intègrent Proparco pour être plus aligné au COM.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 23 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -620,7 +605,6 @@ Le contrat d’objectifs et de moyens (COM) 2020-2022 de l’AFD précise que 85
 La réalisation 2022, supérieure à la cible anticipée, s’explique, dans un contexte de forte hausse des taux, à la fois par une baisse de l’activité non souveraine bonifiée (qui se faisait traditionnellement hors pays prioritaires) et par une activité renforcée des prêts souverains bonifiés sur le continent africain par rapport aux années précédentes (1,85  Md€ de prêts souverains bonifié en 2022 contre 1,6 Md€ en 2021). Dans la zone Proche et Moyen-Orient, le niveau de bonification est resté stable.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Indicateur 1.3 - Part des ressources subventionnées des banques multilatérales et de développement et des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID
 
@@ -635,7 +619,6 @@ La santé figure parmi les indicateurs de performance du P110 depuis le projet d
 En 2022, cette cible a été atteinte et même largement dépassée (70 % sur le périmètre AFD prêts — par rapport à un objectif de 50 %). Ceci s’explique par les résultats exceptionnels du groupe et donc de l’AFD en matière de finance climat afin de contribuer à l’objectif présidentiel de 6 Md€ de la France en faveur de la lutte contre le changement climatique et ses effets (engagement auprès de la CCNUCC). Cette ambition a ainsi été le moteur des opérations de l’AFD sur l’année 2022.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 25 -->
 
 #### OBJECTIF 2 – Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au développement
 
@@ -690,7 +673,6 @@ Aussi le coût-État calculé pour une année donnée (à partir des montants de
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -731,7 +713,6 @@ L’indicateur vise à évaluer le montant des frais administratifs qu’engagen
 À noter enfin qu’une part importante des frais de gestion ici calculés et affichés ne sont pas portés par nos contributions mais payés par les clients eux-mêmes, par exemple via les intérêts qu’ils payent sur les prêts concessionnels.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Aide économique et financière au développement Programme n° 110 27 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -754,7 +735,6 @@ En 2022, le taux de satisfaction des projets jugés satisfaisants est de 72,7 %
 Dans le cadre de la volonté du gouvernement d’une aide plus transparente et efficace, avec pour objectif une redevabilité accrue sur les résultats des projets, il apparaît nécessaire de maintenir les frais de gestion sur le canal multilatéral à un niveau relativement faible. La réalisation 2022 est stable à 12 %, proche de la cible, .
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -797,7 +777,6 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 29 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -830,7 +809,6 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p030-t152 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -873,7 +851,6 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -917,7 +894,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -964,7 +940,6 @@ En 2022, deux transferts et un virement en gestion ont permis au programme 110 d
 - la mise en place de la commission d’évaluation de l’APD (1,2 M€ en AE et en CP) avec un transfert au programme 164 de la Cour des comptes ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 33 -->
 
 - la contribution à l’Alliance internationale pour la protection du patrimoine dans les zones en conflit (ALIPH) avec un transfert de 0,5 M€ en AE et en CP au programme 185 du MEAE ;
 
@@ -984,7 +959,6 @@ L’arrêté du 17 mars 2022 portant report de crédits a abondé les crédits d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p034-t164 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1018,7 +992,6 @@ L’arrêté du 17 mars 2022 portant report de crédits a abondé les crédits d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 35 -->
 
 Compte tenu des engagements pluriannuels du programme 110 (fonds multilatéraux, bonifications pour les prêts aux États étrangers de l’Agence française de développement), le montant annuel des crédits de paiement (CP) n’est jamais égal au montant annuel des autorisations d’engagement (AE). Pour un certain nombre d’engagements, les paiements s’étalent sur plusieurs années, ce qui explique les besoins de CP relatifs à des AE antérieures à l’année considérée.
 
@@ -1027,7 +1000,6 @@ Prévision de couverture sur les prochains exercices des engagements à couvrir 
 Note : l’écart avec le montant indiqué ci-dessus (9 696,3 M€) s’explique par le retraitement des décaissements à venir sur l’IFFIm, qui sont effectués depuis le Fonds de solidarité pour le développement depuis 2017 alors que les AE correspondantes ont été consommées sur le programme 110 en 2007. Ces AE font l’objet de retraits d’engagement au fur et à mesure des décaissements (cf. partie « Justification au premier euro »).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 37 -->
 
 ### Justification par action
 
@@ -1067,7 +1039,6 @@ La France contribue depuis plusieurs années au soutien budgétaire aux Territoi
 Le Centre pour l’intégration en Méditerranée (CMI) est une plateforme de mise en réseaux de différents acteurs méditerranéens, de partage de connaissances et d’assistance technique mise en place en 2009, située à Marseille, et actuellement gérée par le Bureau des Nations unies pour les services d’appui aux projets (UNOPS). Le Centre constitue en outre un élément de la stratégie méditerranéenne de la France. En cumulé entre 2011 et 2021, la contribution de la DG Trésor au financement du CMI s’élève à 0,7 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 La DG Trésor s’est engagée à contribuer à hauteur de 100 000 € par an pendant trois ans à partir de 2022 au budget du CMI. Les financements sont fléchés vers la réalisation par le CMI d’études et l’organisation ou la contribution à l’organisation d’évènements consacrés (i) aux chaînes de valeur méditerranéennes, (ii) à l’intégration économique dans la zone Méditerranée-Afrique, (iii) aux enjeux de numérisation, (iv) aux enjeux d’inclusion financière, (v) au rôle économique des diasporas sud-méditerranéennes. Le versement de 100 000 € correspond à la tranche 2022.
 
@@ -1094,7 +1065,6 @@ La contribution à ces fonds, engagée pour 6 M€ en 2021, a été décaissée
 Dans le cadre de la présidence française du G7, une contribution de la France à des initiatives en faveur de l’inclusion numérique financière des femmes en Afrique a été annoncée en juillet 2019. La France a soutenu, à travers une contribution de 25 M$ sur la période 2020-2022, plusieurs initiatives complémentaires (infrastructures, recherche, réglementation) pour améliorer l’égalité femmes hommes sur le sujet :
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 39 -->
 
 \1. ADFI (African Digital Financial Inclusion Facility) :
 
@@ -1121,7 +1091,6 @@ Le J-PAL (Laboratoire d’action contre la pauvreté) est un réseau de 194 cher
 L’Initiative pour favoriser l’accès des femmes au financement en Afrique, baptisée AFAWA par son acronyme anglais (Affirmative Finance Action for Women in Africa) est une initiative panafricaine qui vise à combler le déficit de financement qui affecte les femmes en Afrique. La participation française avait été annoncée lors du sommet du G7 à
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Biarritz en août 2019. Le mécanisme financier d’AFAWA proposé par la Banque africaine de développement (BAfD) propose de garantir un portefeuille de prêts à des PME dirigées par des femmes africaines, accompagné d’une assistance technique aux banques commerciales et autres intermédiaires financiers opérant en Afrique qui octroient ces prêts. Le fonds africain de garantie (AGF – African Guarantee Fund), institution dont la France est actionnaire via le groupe AFD, aux côtés d’autres agences de développement européennes et de la BAfD, met  en œuvre un mécanisme de partage des risques avec la BAfD, les bailleurs partenaires et les banques privées africaines. La contribution de la France engagée en 2021 pour 25 M€ via le programme 110 a concouru au volet « garantie » de l’initiative et a servi à absorber les éventuelles pertes encourues sur les prêts. Un dernier décaissement de 10  M$ soit 8,87 M€ est intervenu en 2022 après 15 M$ en 2021. Un engagement complémentaire a été nécessaire du fait de la variation des taux de change depuis l’engagement initial. Cette contribution a complété une garantie de 45 M€ (votée lors de la loi de finances 2020).
 
@@ -1146,7 +1115,6 @@ Créé à Beyrouth (Liban) en 2004, le METAC dessert quatorze pays du Maghreb, d
 La zone couverte par le METAC est prioritaire pour la France et fait l’objet d’une attention politique renforcée depuis la crise des réfugiés. Les priorités de la nouvelle phase V, débutée en janvier 2022, sont très alignées avec les priorités françaises : le genre, le climat et 60 % des financements alloués aux États fragiles.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 41 -->
 
 \2. Africa Regional Technical Assistance Center (AFRITAC) : 4 M€ en AE et 7,0 M€ en CP
 
@@ -1175,7 +1143,6 @@ Le GAFI est une institution intergouvernementale créée en 1989 chargée de la 
 Le GIABA est une institution établie en 2000, spécialisée de la Communauté économique des États de l’Afrique de l’Ouest, chargée du renforcement des capacités des États membres dans la prévention et la lutte contre le blanchiment de capitaux et le financement du terrorisme dans la région. La France a décidé en 2022 de contribuer financièrement à hauteur de 0,15 M€, sur la période 2022 à 2024, au processus d’amélioration de l’efficacité du GIABA, figurant dans le programme « Travail et Budget » de l’OCDE. Le financement a été versé par l’intermédiaire du Groupe d’action financière (GAFI), organisation sans personnalité morale, dont l’OCDE assure le secrétariat. 50 k€ en CP ont été versés en 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ###### Initiatives en faveur de la mobilisation des ressources intérieures – Action multilatérale : 7,8 M€ en CP
 
@@ -1202,7 +1169,6 @@ La DMF est un fonds fiduciaire multi-donateurs qui soutient la mise en œuvre et
 Le programme multi-donateurs LoGRI, porté par le Centre international pour la fiscalité et le développement (International Center for Tax and Development - ICTD), également soutenu par la Fondation Bill et Melinda Gates et les agences publiques de coopération et de développement norvégienne et allemande (Norwegian Agency for Development Cooperation – Norad ; Gesellschaft für Internationale Zusammenarbeit - GIZ), vise à renforcer la collecte de revenus des collectivités locales dans les pays à faible revenu, notamment en Afrique subsaharienne. L’objectif du programme est de remédier aux faiblesses des taxes foncières sur le continent, de stimuler et d’encourager une utilisation étendue de taxes foncières plus efficaces, en soutenant les réformes et la recherche en la matière.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 43 -->
 
 Ce programme permet d’étendre et d’approfondir les travaux menés par l’ICTD dans le cadre d’un précédent programme, l’Initiative africaine pour la taxe foncière (African Property Tax Initiative - APTI), mis en place avec le soutien de la Fondation Bill et Melinda Gates dès 2017. Un engagement de 2 M€ et un premier décaissement de 0,5 M€ ont été réalisés en 2021. Un deuxième versement de 0,75 M€ est intervenu en 2022. Le solde sera versé 2023.
 
@@ -1229,7 +1195,6 @@ Le versement de 51,9 M€ en CP correspond au dernier versement de la 7e recons
 Les négociations au titre de la 8e reconstitution du FEM ont abouti en 2022, conduisant à une hausse de la contribution française à 360 M$ pour la période 2023-2026. Le choix de retenir le taux de change de la Banque mondiale et d’effectuer un paiement accéléré a conduit à un engagement effectif de 297,68 M€. Quatre versements de 74,7 M€ auront lieu entre 2023 et 2026.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ###### Fonds pour les pays les moins avancés : 20,0 M€ en AE et 10 M€ en CP
 
@@ -1254,7 +1219,6 @@ Le Fonds vert pour le climat est le bras financier de l’Accord de Paris et le 
 À la suite de l’annonce du Président de la République lors du Sommet du G7 à Biarritz en 2019, la France a doublé sa contribution pour la période 2019-2022, portant ainsi l’engagement français à 1 548 M€. Cet engagement fort, qui représente un effort budgétaire important, a placé la France au rang de troisième contributeur en élément-don à la reconstitution derrière le Royaume-Uni et l’Allemagne. Au total depuis la création du fonds en 2015 la France est le quatrième contributeur derrière ces pays et le Japon. La contribution française comprend une partie de don pour 1 238 M€, financée à la fois par le Fonds de solidarité pour le développement (FSD) et par le programme 110. Le solde de l’engagement sur le P110 a été versé en 2022 pour un montant de 419,28 M€ en CP. 234,1 M€ ont également été versés à partir du FSD en 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 45 -->
 
 La contribution française comprend également un prêt très concessionnel de 310 M€ dont les bonifications d’intérêts sont également portées par P110. Pour rappel, lors de la précédente reconstitution, un prêt avait été accordé pour 285 M€.
 
@@ -1277,7 +1241,6 @@ La 11e reconstitution du Fonds a été conclue en 2022, avec un budget de 540 
 En raison des circonstances exceptionnelles liées à la pandémie, les négociations portant sur la nouvelle reconstitution concernant le Fonds pour la mise en œuvre du Protocole de Montréal relatif aux substances appauvrissant la couche d’ozone, pour la période 2021-2023, n’ont été finalisées qu’en 2022. Le montant définitif de la reconstitution pour cette période s’élève à 31,14 M€, comprenant 0,64 M€ de part bilatérale et 30,5 M€ de part multilatérale.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Afin d’assurer au Fonds une trésorerie suffisante et permettre une continuité de son fonctionnement, la France a versé une contribution provisoire en 2021 de 10,7 M€ AE et en CP pour la part multilatérale, et de 0,64 M€ en AE et en CP pour la part bilatérale, sans attendre la fin de la négociation de reconstitution. Le montant engagé pour la fin de la période 2021-2023 était de 19,8 M€ pour la part multilatérale. Cet engagement s’est accompagné d’un versement de 9,4 M€. Le solde de 10,4 M€ sera versé en 2023.
 
@@ -1304,7 +1267,6 @@ En 2022, 36 % des crédits de paiement du programme 110 ont concerné l’Assoc
 La contribution à l’AID est en montant la première contribution multilatérale portée par le programme 110. Guichet concessionnel de la Banque mondiale (dont la France est le cinquième actionnaire, ex aequo avec le Royaume-Uni), l’Association internationale de développement (AID) octroie des dons et des prêts à taux très faibles aux pays en développement les plus pauvres. Sa 19e reconstitution, dite AID-19, a mobilisé un montant record de 82 Md$ pour financer l’activité de l’AID sur la période 2020-2023. Pour l’AID-19, la France a annoncé une contribution de 1 631 M$ entièrement en dons, se maintenant au 5e rang des contributeurs — derrière le Royaume-Uni (1er donateur avec 3 894 M$), le Japon, les États-Unis et l’Allemagne. Les priorités françaises ont bien été prises en compte dans le cadre de ces négociations. En particulier, l’augmentation des actions en faveur du Sahel de 30  % par rapport à l’AID-18 et l’accroissement des financements contribuant à la lutte contre le changement climatique (cible d’un minimum de 30 % des financements). En tenant compte de la couverture de change et du calendrier de paiement accéléré en trois ans (qui génère un crédit d’accélération), cette contribution a été engagée pour un montant de 1  335,4 M€ en 2020. Le deuxième des trois décaissements est intervenu en 2022 pour un montant de 445,06 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 47 -->
 
 Les représentants des États membres de l’AID, réunis le 8 février 2021, ont décidé d’avancer d’une année la 20 e reconstitution, du fait de la crise créée par la Covid-19. Les négociations se sont terminées fin 2021. Le conseil des gouverneurs de l’AID a adopté en mars 2022 la 20e reconstitution de ses ressources couvrant la période du 1er juillet 2022 au 30 juin 2025. En tenant compte de la couverture de change et du calendrier de paiement accéléré en trois ans (qui génère un crédit d’accélération), cette contribution a été engagée pour un montant de 1 445,58 M€ en 2022 et fera l’objet d’un versement annuel de 481,86 M€ en 2023, 2024 et 2025. L’année 2023 verra donc à la fois le versement par la France de sa première tranche de contribution à l’AID-20 et celui de sa dernière contribution à l’AID-19.
 
@@ -1321,7 +1283,6 @@ Le Fonds asiatique de développement (FAsD) constitue le guichet concessionnel d
 Le FAsD-13 prévoit la fusion des différentes fenêtres de dons thématiques en un seul fonds avec un champ d’action élargi incluant les sujets de lutte contre le changement climatique et les questions de genre. La France a annoncé une contribution à hauteur de 52,4 M$ au FAsD-13 (56,9 M$ au FAsD-12), ce qui permet un maintien de sa place dans la reconstitution à 1,9 % et conserve son rang de 5e donateur non-régional. En tenant compte de la couverture de change, du calendrier de paiement accéléré en quatre ans et de la clôture du fonds fiduciaire d’assistance technique et l’utilisation du solde restant, la contribution française a été ramenée à un montant de 50,5 M$ soit 40,8 M€. Le deuxième décaissement est intervenu en 2022 pour un montant de 10,34 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2 – ENTREPRENEURIAT – CRÉATION DE VALEUR (CP : 28,54 M€)
 
@@ -1359,7 +1320,6 @@ Les dépenses de fonctionnement comptabilisées sur l’action 1 multilatérale 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 49 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1398,7 +1358,6 @@ En outre, il est à noter que cette ligne sert également au paiement d’honora
 Les crédits concernés par cette ligne servent principalement à rémunérer les missions d’expertise, réalisées par des experts indépendants, dans le cadre de l’évaluation préalable des projets pour lesquels un financement par Prêt du Trésor, voire exceptionnellement par le Fonds d’étude et d’aide au secteur privé (FASEP), est sollicité. Ils peuvent également être utilisés pour rémunérer un prestataire (conseil technique, financier ou autre) en appui au bon déroulement du projet. La consommation de crédits en 2022 s’élève à 0,27 M€ en AE et 0,18 M€ en CP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2 – RECHERCHE INNOVATION ÉVALUATION (0,36 M€ en AE et 0,44 M€ en CP)
 
@@ -1427,7 +1386,6 @@ Les bonifications de taux d’intérêt versées par l’État à l’Agence fra
 Ces crédits contribuent au financement des activités de prêt de l’AFD. S’agissant de la répartition géographique de cet effort budgétaire, le Comité interministériel de la coopération internationale et du développement (CICID) du 8 février
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 51 -->
 
 2018 et le Contrat d’objectifs et de moyens (COM) de l’AFD pour la période 2020-2022 réaffirment l’objectif de concentration géographique sur le continent africain des ressources budgétaires consacrées à la politique française d’aide publique au développement, à travers la définition d’un système dit de « partenariats différenciés ». Il consiste à ajuster les modalités d’intervention de l’AFD (et, s’agissant des prêts, leurs conditions financières et donc le niveau de bonification consommé) en fonction des caractéristiques et des besoins des pays bénéficiaires.
 
@@ -1454,7 +1412,6 @@ Comme en 2021, le FASEP a enregistré en 2022 une forte demande de la part des e
 Le Fonds d’expertise technique et d’échange d’expériences (FEXTE) a été créé en 2013 dans un contexte de recentrage et de recherche d’une plus grande efficacité de l’aide au développement française. Cet outil financier a pour finalité de répondre aux demandes et besoins d’expertise française des pays émergents et des pays à revenu intermédiaire à croissance rapide, tout en créant les conditions favorables aux intérêts économiques français. Il permet ainsi de financer des programmes de coopération technique tels que de l’assistance technique résidente, de l’expertise de court terme, des actions de formation, des partenariats stratégiques entre institutions publiques, etc., sur un champ sectoriel prioritaire, comme la croissance verte et solidaire ou la gouvernance économique et financière. Le FEXTE vise in fine à établir un environnement institutionnel, normatif et technique propice au choix d’une offre française, dans des secteurs où ses avantages comparatifs sont établis.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Le FEXTE intervient en complémentarité du Fonds d’étude et d’aide au secteur privé (FASEP). Tandis que le FEXTE intervient très en amont dans le cycle du projet, sur le renforcement de capacités, permettant par exemple le transfert d’expertise ou encore la conception de schémas directeurs destinés à créer un écosystème favorable à l’offre française, le FASEP finance des études de faisabilité ou démonstrateurs pour des projets d’infrastructure ou de transports directement identifiés, contribuant fortement au développement de l’emploi en France et se positionnant ainsi au plus proche de la réalisation du projet. FEXTE et FASEP contribuent ainsi à créer un continuum de soutien aux entreprises françaises dans le cycle projet. Ces deux outils contribuent à l’influence française de façon complémentaire. La gouvernance partagée du FEXTE entre l’AFD et la DG Trésor permet de recourir à l’outil le plus adapté en fonction des caractéristiques du projet.
 
@@ -1477,7 +1434,6 @@ Dans la continuité de l’annonce du Conseil présidentiel du développement du
 La mise en place de ce nouveau dispositif nécessite de constituer un vivier de candidats, ce qui a ralenti les déboursements. Au total on enregistre une consommation de 6 M€ en AE et de 2,5 M€ en CP sur les 10 M€ prévus en LFI.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 53 -->
 
 ###### Dotation « Expertise France » : 7,3 M€ en AE et 6,7 M€ en CP
 
@@ -1502,7 +1458,6 @@ Le PRCC a été initié en 2002 entre, d’une part, la direction générale du 
 Le PRCC propose une grande flexibilité thématique (s’articulant principalement autour de la démarche qualité, du soutien aux structures collectives et de la facilitation des échanges) et une ouverture large en matière de partenariat. Le portefeuille d’activité démontre qu’un projet issu du PRCC est généralement multi-facettes : formation, organisation/support aux groupements professionnels et structures institutionnelles, certification et mises en place d’indications géographiques, qui sont le signe d’une démarche structurante et intégrée. La consommation est conforme à la prévision et s’élève à 6 M€ en CP. La consommation en CP résulte de quatre versements de 1,5 M€ réalisés au titre des PRCC 4 et 5.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 4 – RECHERCHE INNOVATION ÉVALUATION (AE : 10,0 M€ ; CP : 13,8 M€)
 
@@ -1535,7 +1490,6 @@ Le FID bénéficie depuis 2021 de crédits à hauteur de 10 M€ par an sur 5 a
 La filiale dédiée au secteur privé du groupe AFD, Proparco, a investi dans une tranche de premières pertes pour le Fonds d’investissement climat à destination de l’Afrique, le Climate Finance Partnership (CFP) soutenu par la France dans le cadre du One Planet Summit. Du fait des forts risques associés à cette tranche, celle-ci est couverte par des crédits budgétaires pour un montant maximum de 30 M$ soit 26,5 M€ engagés en 2020 et répartis à parts égales entre les programmes 110 et 209. Le premier décaissement de 3,3 M€ en CP est intervenu en 2022 conformément à la prévision.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 55 -->
 
 ###### Fonds français pour l’environnement mondial (FFEM) : 24,9 M€ de CP
 
@@ -1571,7 +1525,6 @@ Le FFEM a été reconstitué lors de la loi de finances 2019 pour la période 20
 À l’occasion du sommet du G8 à Gleneagles (juillet 2005), l’Initiative d’annulation de la dette multilatérale (IADM) a été lancée, prévoyant d’annuler la dette des pays pauvres très endettés (déjà bénéficiaires de l’initiative PPTE) envers l’Association internationale de développement (AID). À l’instar de ses partenaires, la France s’est engagée à participer à la compensation auprès de l’AID du coût de cette annulation. Afin que l’AID puisse disposer d’une visibilité de sa capacité d’engagement, les bailleurs s’engagent sur une période glissante de 10 ans sur les montants correspondant à cette compensation d’annulation de dette. L’annulation se déroule en effet sur très longue durée, au fil des remboursements prévus des prêts de l’AID.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 En 2022, à l’occasion de la 20e reconstitution de l’AID, la France a complété son engagement afin de couvrir la période 2007-2033, soit un engagement complémentaire de 80,78 M€.
 
@@ -1590,7 +1543,6 @@ Le montant des CP consommés en 2022 s’établit à 28,1 M€ et correspond a
 # PROGRAMME 365 : Renforcement des fonds propres de l'Agence française de développement
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1607,7 +1559,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 [^1]: [1] Cette conversion est essentielle au déploiement de l’activité de l’AFD, dans le respect du cadre prudentiel auquel elle est soumise en tant que société de financement. Depuis juin 2021, en application du règlement européen CRR2, les RCS ne sont plus prises en compte au titre des fonds propres pour le calcul du ratio grands risques auquel l’Agence est soumise, et qui limite à 25 % des fonds propres au maximum son exposition sur une géographie.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Renforcement des fonds propres de l'Agence française de développement Présentation des crédits et des dépenses fiscales Programme n° 365 59 -->
 
 ## Présentation des crédits
 
@@ -1642,7 +1593,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1682,7 +1632,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Renforcement des fonds propres de l'Agence française de développement Justification au premier euro Programme n° 365 61 -->
 
 ## Justification au premier euro
 
@@ -1715,7 +1664,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p062-t164 pages=62 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1749,7 +1697,6 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Renforcement des fonds propres de l'Agence française de développement Justification au premier euro Programme n° 365 63 -->
 
 ### Justification par action
 
@@ -1791,7 +1738,6 @@ Les crédits ont été ouverts en loi de finances initiale pour 2022 sur le tit
 # PROGRAMME 209 : Solidarité à l'égard des pays en développement
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l'égard des pays en développement Programme n° 209 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1818,7 +1764,6 @@ Les actions du programme 209 s’articulent autour de trois canaux d’acheminem
 Le directeur général de la mondialisation, de la culture, de l’enseignement et du développement international (DGM) est responsable du programme 209, dont une partie des crédits est également mise en œuvre par la direction des Nations unies, des organisations internationales, des droits de l’Homme et de la francophonie (NUOI), la direction de la coopération de sécurité et de défense (DCSD) et le centre de crise et de soutien (CDCS) du ministère de l’Europe et des affaires étrangères.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Bilan stratégique Programme n° 209 67 -->
 
 ##### 1. Contribuer à la mise en œuvre des ODD, en renforçant l’investissement dans les biens publics mondiaux, et en concentrant l’aide sur les pays prioritaires.
 
@@ -1841,7 +1786,6 @@ La France promeut une politique partenariale de développement qui reconnaît le
 ##### La loi de programmation du 4 août 2021 a fixé l’objectif de doubler le montant (en valeur absolue) de l’aide publique au développement transitant par les organisations de la société civile (OSC) entre 2017 et 2022. En 2021, l’APD transitant
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l'égard des pays en développement Programme n° 209 Bilan stratégique PLR 2022 -->
 
 par les OSC s’est élevée à 585 M€ tous ministères confondus (7,3 % de l’APD bilatérale), soit une augmentation de 7,5 % par rapport à 2020. L’APD transitant par les OSC est principalement financée par l’Agence française de développement (291 M€ en 2021). Cette enveloppe comprend le dispositif I-OSC, guichet de financement à destination des OSC de solidarité françaises sur crédits du programme 209 (109,9 M€ en 2021 et 120,7 M€ en 2022). Les financements du MEAE mis en œuvre par des OSC transitent en particulier par le CDCS, le volontariat, les crédits des postes diplomatiques et l’aide alimentaire programmée. Ces financements se sont élevés à 176,5 M€ en 2021.
 
@@ -1864,7 +1808,6 @@ Les secteurs d’intervention de l’aide française (crises, fragilité, éduca
 Dans le contexte de la hausse des moyens consacrés à l’aide publique au développement et afin de répondre à un impératif démocratique, la loi du 4 août 2021 prévoit le renforcement de l’évaluation de la politique de développement française. Elle crée ainsi une commission d’évaluation, placée auprès de la Cour des comptes et chargée de conduire des évaluations portant sur l’efficience, l’efficacité et l’impact des stratégies, des projets et des programmes d’aide publique au développement.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Bilan stratégique Programme n° 209 69 -->
 
 La transparence de la politique de développement est un enjeu majeur pour la France. Depuis la Déclaration de Paris (2005) et les Forums de haut niveau d’Accra (2008) et de Busan (2011) sur l’efficacité de l’aide, le système de redevabilité de sa politique de développement a été amélioré afin d’en renforcer le pilotage et l’appropriation par les pays partenaires. La France publie depuis 2022 l’ensemble des données relatives à son aide au développement sur un site internet unique (data.aide-developpement.gouv.fr ; données disponibles à partir de l’année 2018). Les projets de l’AFD et du MEAE sont en outre présentés sur un portail unique depuis 2016, selon les standards de l’Initiative internationale pour la transparence de l’aide (IITA), à laquelle la France a adhéré en 2016. Elle transmet chaque année au Comité d’aide au développement (CAD) de l’OCDE les données statistiques de l’APD française, provenant de 24 programmes budgétaires et des taxes affectées. Ces données publiques et exhaustives répondent à une nomenclature précise endossée par le CAD et permettent de définir et de comparer les flux internationaux d’APD. Ces données sont mises en ligne en accès libre. Elles sont en outre publiées et décomposées sur le portail unique de l’aide française, instauré par la loi du 4 août 2021 et inauguré en novembre 2022.
 
@@ -1897,7 +1840,6 @@ La transparence de la politique de développement est un enjeu majeur pour la Fr
 ##### INDICATEUR 4.2 : Frais de gestion du programme 209
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1962,7 +1904,6 @@ Dans le cadre de l’exercice annuel de déclaration des données d’APD auprè
 - Le marqueur CAD 2 est attribué si l’égalité femmes-hommes constitue l’objectif principal du projet (exemple : projet principalement conçu pour prévenir la violence fondée sur le sexe dans les situations de conflit et/ou y répondre) ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 71 -->
 
 - Le marqueur CAD 1 est attribué si l’égalité femmes-hommes est un objectif important du projet , sans pour autant constituer le principal motif de sa mise en œuvre (exemple : projet visant à assurer l’approvisionnement d’une localité en eau potable, qui comporte des objectifs et des activités spécifiques pour permettre aux femmes et aux filles d’accéder aisément et en toute sécurité aux installations de distribution de l’eau potable) ;
 
@@ -2035,7 +1976,6 @@ Sous-indicateur 1 : « Part des crédits du programme et des taxes destinées 
 Sources des données : MEAE – Données budgétaires du tendanciel du P209 ; OCDE – données d’APD (base SNPC).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2022 -->
 
 Au moment de la rédaction de ce RAP, seules des données provisoire d’APD 2021 sont disponibles pour le MEAE et l’AFD. Les données d’APD sont extrapolées sur les données budgétaire du tendanciel du P209.
 
@@ -2068,7 +2008,6 @@ Les crédits bilatéraux pour le climat, l’adaptation et l’atténuation des 
 La France poursuit avec détermination ses engagements en faveur de la mise en œuvre irréversible de l’Accord de Paris et le rehaussement de l’ambition pour le climat. Elle s’est ainsi engagée à augmenter les volumes de financements dédiés à la lutte contre le changement climatique pour atteindre 6  Md€ par an de 2021 à 2025, dont un tiers dédié à l’adaptation au changement climatique. Le dernier CICID, en 2018, a également décidé de relever l’ambition sur l’adaptation au changement climatique à 1,5 Md€ d’engagements par an dès 2020 (contre 1 Md€ auparavant), avec une priorité accordée à l’Afrique, aux pays les moins avancés (PMA) et aux pays les plus vulnérables au changement climatique. Le CICID a décidé que les volumes de financements à co-bénéfice «  climat » devront représenter au minimum 50 % des engagements de l’AFD, qui s’est engagée à devenir la première institution financière « 100 % accord de Paris » lors du One Planet Summit de décembre 2017.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 73 -->
 
 ##### Sous-indicateur 3 : « Part des crédits bilatéraux pour l’éducation »
 
@@ -2087,7 +2026,6 @@ La part des crédits bilatéraux pour la santé s’élève à 14,2 % en 2022, 
 Il faut en outre souligner que l’action de la France en matière de santé s’opère essentiellement au niveau multilatéral, même si la santé maternelle, néonatale et infantile, la lutte contre les maladies non-transmissibles, la prise en compte des déterminants individuels, sociaux, économiques et environnementaux de la santé, la lutte contre la malnutrition ainsi que la sécurité sanitaire internationale demeurent des priorités bilatérales.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### 1.2 – Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
@@ -2114,7 +2052,6 @@ La France a en effet fait de la santé un axe majeur de son action au niveau int
 La loi de programmation affirme que la priorité géographique de la politique de développement solidaire et de lutte contre les inégalités mondiales de la France est accordée aux pays d’Afrique. Cette attention particulière portée à la relation avec l’Afrique avait été réaffirmée lors du CICID du 8 février 2018, qui a fixé une liste de 19 pays prioritaires [1] de la politique française de développement, tous situés en Afrique à l’exception d’Haïti. La loi de programmation rappelle ainsi que les moyens en hausse de l’APD seront concentrés sur les pays prioritaires, qui doivent bénéficier de : (i) la moitié de l’aide-projet mise en œuvre par l’État, dont un tiers est concentré sur les pays du G5 Sahel (Burkina Faso, Mali, Mauritanie, Niger et Tchad) ; (ii) deux tiers des subventions mises en œuvre par l’AFD et (iii) 25 % de l’aide pays programmable en 2025. Les pays prioritaires bénéficient également de l’aide française via le canal multilatéral. En 2022, un tiers (33,1 %) des crédits bilatéraux et multilatéraux du P209 et des taxes affectées ont été alloués à ces pays, en hausse par rapport à 2021, notamment du fait de l’augmentation des contributions aux organisations des Nations unies, dont les versements aux pays prioritaires représentent 38 % des versements totaux. Il s’agit par ailleurs d’un résultat légèrement supérieur à la cible fixée à l’occasion du PLF (32 %).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 75 -->
 
 [1] Bénin, Burkina Faso, Burundi, République centrafricaine, Comores, Djibouti, Éthiopie, Gambie, Guinée, Haïti, Libéria, Madagascar, Mali, Mauritanie, Niger, République démocratique du Congo, Sénégal, Tchad et Togo
 
@@ -2161,7 +2098,6 @@ Cet indicateur est calculé en année N sur la base des décaissements de l’an
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -2227,7 +2163,6 @@ Il s’agit ici uniquement des données concernant Expertise France.
 Le volume de l’APD transitant par les OSC poursuit sa progression conformément à l’objectif de doublement entre 2017 et 2022 : 310 M€ en 2017, 532 M€ en 2020, 574,2 M€ en 2021. L’APD bilatérale transitant par les OSC a ainsi augmenté de 42,2 M€ entre 2020 et 2021. Si ce chiffre reste en phase avec la trajectoire annoncée (objectif de 558  M€ en 2021), la croissance a été deux fois plus faible que l’année précédente.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 77 -->
 
 En 2021, l’APD transitant par les OSC, représente ainsi 7,25 % de l’APD bilatérale française totale, légèrement en hausse par rapport à 2020 (6,64 %). Cette légère progression s’explique par l’augmentation plus importante des volumes d’APD alloués aux instances multilatérales par la France en 2021, permettant une augmentation relative de l’APD/OSC parmi l’APD bilatérale, qui a elle augmenté plus faiblement. Atteindre l’objectif de 620  M€ en 2022 permettra de maintenir cette trajectoire de croissance en atteignant 7,8 % de l’APD bilatérale française qui transite par des OSC, un résultat légèrement plus haut que la cible initialement présentée.
 
@@ -2254,7 +2189,6 @@ La part des crédits de la DAECT destinée à soutenir l’engagement des collec
 Sur l’ensemble des appels à projets de 2022, 113 projets ont été présentés et 104 acceptés. En parallèle, la DAECT a poursuivi la mise en paiement et le suivi des cofinancements engagés au titre des appels à projets pluriannuels antérieurs initiés en 2019, 2020 et 2021. Au total, ce sont donc 228 dossiers qui auront été traités à la DAECT au cours de l’année 2022. Ainsi, la DAECT a délégué 8 M€ (+13,6 % par rapport à 2021) sous forme de subventions à destination des collectivités territoriales dans le cadre des AAP en 2022.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2022 -->
 
 On soulignera, qu’à ce montant, s’ajoutent les versements au titre des échanges d’expertise et de formation des élus (dispositif EXPE-CT). En outre, la DAECT a consacré, en 2022, 101 000 € de sa programmation budgétaire aux projets de renforcement des capacités mené par le Programme des Nations Unies pour le Développement (PNUD) en Moldavie particulièrement, en phase avec l’effort de solidarité et de soutien à l’encontre des pays frontaliers de l’Ukraine. Enfin, la montée en puissance du programme Clés en main avec France Volontaires  a donné lieu à un décaissement de 950 000 € en 2022 pour financer le programme Territoires volontaires.
 
@@ -2279,7 +2213,6 @@ Le soutien apporté sur les projets européens est au cœur du nouveau modèle �
 En 2022, le montant total des contrats confiés à Expertise France en gestion déléguée par l’Union européenne s’est élevé à 215,1 M€, en comparaison d’un volume de signatures de 151,6 M€ en 2021.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 79 -->
 
 65 % de ces signatures concernent le continent africain pour un montant de 140 M€. Les deux signatures les plus importantes de 2022 (dépassant 15 M€ de budget) concernent le projet MASFAN « Mesure d’Assistance au titre de la facilité européenne pour la paix afin de Soutenir les Forces Armées Nigériennes » pour un montant de 25 M€ et le projet « Unis pour la Paix et la Sécurité » en République Démocratique du Congo pour un montant de 16 M€.
 
@@ -2317,7 +2250,6 @@ L’indicateur de l’année N-1 (2022) n’est pas consolidé au moment de l’
 Il convient de noter que la programmation du 11e FED (2014-2020) est arrivée à son terme et que les engagements ont définitivement été clôturés au 31 décembre 2020. Dès lors, les versements de 2021 et des années suivantes correspondent uniquement aux engagements pris jusqu’à fin 2020 et se poursuivront jusqu’à la clôture financière des programmes en cours. Le FED a fusionné, ainsi qu’une dizaine d’autres instruments européens de financement de l’aide au développement, au sein du nouvel instrument unique de voisinage, de coopération au développement et de coopération internationale de l’UE (IVCDCI-Europe dans le monde), financé par le budget général de l’Union européenne pour la période 2021-2027. Celui-ci finance désormais les priorités stratégiques françaises.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2342,7 +2274,6 @@ Parmi les versements réalisés en 2022 (EU Aid Explorer, 10 février 2023) pour
 Nonobstant l’échéance programmée de l’instrument du FED, la superposition des versements au 11 e FED et de la nouvelle allocation du NDICI ne devraient pas impacter le volume de l’aide publique au développement européenne affectée à la stabilité internationale et à la lutte contre les fragilités (sorties de crise, actions d’urgence). Il est à noter que le nouvel instrument NDICI-Europe dans le monde finance notamment un pilier thématique pour la paix, la stabilité et la prévention des conflits. De même, le pilier de réaction rapide doit permettre à l’UE d’intervenir rapidement et efficacement pour prévenir des conflits et réagir à des situations de crise ou d’instabilité sur la période 2021-2027.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 81 -->
 
 Sous-indicateur 3 : « Part des versements du FED sur l’adaptation et l’atténuation face au changement climatique (marqueurs de Rio) » En 2022, la part des versements du FED pour l’adaptation et l’atténuation face au changement climatique (marqueurs de Rio) s’élève à 17 % (chiffre provisoire), en augmentation par rapport à la cible 2022 (11,32 %).
 
@@ -2367,7 +2298,6 @@ Parmi les versements réalisés en 2022 (EU Aid Explorer, 10 février 2023), on 
 Nonobstant l’échéance programmée de l’instrument du FED, la superposition des versements au 11 ème FED et de la nouvelle allocation du NDICI ne devraient pas impacter le volume de l’aide publique au développement européenne consacré à favoriser l’égalité entre les femmes et les hommes. Dans le cadre du nouvel instrument NDICI-Europe dans le monde, il est à noter qu’au moins 85 % des actions devront avoir pour objectif principal ou significatif l’égalité entre les femmes et les hommes, et qu’au moins 5 % des actions comme objectif principal. En 2021 (dernières données disponibles), 78,1 % des actions engagées au titre du NDICI (236 actions) ont l’égalité de genre pour objectif principal ou significatif (marqueur 1 de l’OCDE) et 9,7 % des actions (23 actions) ont l’égalité de genre pour objectif principal (marqueur 2 de l’OCDE).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Sous-indicateur 6 : « Part des versements du FED pour la santé »
 
@@ -2415,7 +2345,6 @@ Périmètre  : P209 et taxes affectées
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Solidarité à l'égard des pays en développement Programme n° 209 83 -->
 
 Commentaires techniques
 
@@ -2462,7 +2391,6 @@ La refonte de la convention cadre a permis de réaliser des économies substanti
 ##### Sous-indicateur 1 : « Frais de gestion sur le canal multilatéral »
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l'égard des pays en développement Programme n° 209 Objectifs et indicateurs de performance PLR 2022 -->
 
 En 2022, les versements couvrant les frais de gestion sur le canal multilatéral se sont élevés à environ 50  M€, soit 4,3 % des versements sur le canal multilatéral du P209. Ce volume de frais de gestion est en hausse par rapport à 2021 (37,6 M€), toutefois la baisse de la cible (part des frais de gestion dans le total des versements) est principalement attribuable à la hausse substantielle des versements sur le canal multilatéral du P209, notamment dans le cadre des contributions volontaires aux organisations des Nations unies.
 
@@ -2471,7 +2399,6 @@ En 2022, les versements couvrant les frais de gestion sur le canal multilatéral
 En 2022, la part des versements du FED pour couvrir les frais de gestion s’élève à 1,88 % (chiffre provisoire), en nette diminution par rapport à la cible 2022 (3,9 %). Cela s’explique principalement par la diminution des décaissements du FED au fur et à mesure de la clôture des programmes en cours d’exécution. Les frais de gestion servant principalement à payer les salaires des agents en poste en délégation de l’UE dédiés à la gestion des projets FED et les projets FED mis en œuvre ayant diminué, l’allocation de ressources dédiées à ces projets a en conséquence connu une diminution. Par ailleurs, la prévision de 3,9 % concernant ces frais de gestion pour 2022 n’a probablement pas tenu compte de la fusion des différents instruments européens d’aide au développement. Ceci explique l’écart important entre la prévision (3,9 %) et le réalisé (1,88 %). L’absence de nouveaux engagements du FED depuis le 1er janvier 2021 devrait conduire à une progressive diminution de la part des versements relatifs aux frais de gestion consacrés aux projets financés par le FED, qui arrivent à échéance. Ceux-ci sont désormais principalement couverts par le nouvel instrument unique NDICI – Europe dans le monde, financé par le budget général de l’UE pour 2021-2027.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Solidarité à l'égard des pays en développement Programme n° 209 85 -->
 
 ## Présentation des crédits
 
@@ -2518,7 +2445,6 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l'égard des pays en développement Programme n° 209 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2581,7 +2507,6 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Solidarité à l'égard des pays en développement Programme n° 209 87 -->
 
 <!-- tableau id=p087-t385 pages=87 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2616,7 +2541,6 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p088-t268 pages=88 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -2656,7 +2580,6 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Solidarité à l'égard des pays en développement Programme n° 209 89 -->
 
 <!-- tableau id=p089-t136 pages=89 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -2686,7 +2609,6 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -2731,7 +2653,6 @@ Les crédits du programme 209 inscrits dans le projet de loi de finances (PLF) p
 Aucun amendement dans le cadre du projet de loi de finances 2022 n’est venu modifier les crédits de titre 2 du programme 209.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 91 -->
 
 ###### Crédits hors titre 2 :
 
@@ -2774,7 +2695,6 @@ Plusieurs mouvements réglementaires sont intervenus dans le cadre du schéma de
 - 30 000 € en AE = CP du programme 110 pour le financement de la mission de préfiguration de la Maison des mondes africains et des diasporas, dans le cadre du suivi du sommet Afrique-France.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 - Décrets de transfert sortants :
 
@@ -2820,7 +2740,6 @@ Cinq fonds de concours ont été abondés sur le programme 209 pour un total de 
 Le dispositif de mise en réserve initiale 2022 a été constitué d’un gel de la réserve de précaution instituée selon le 4° bis de l’article 51 de la LOLF, calculée sur la base de 0,5 % des crédits de titre 2 s’élevant ainsi pour les crédits de titre 2, à 788 391 € en AE et en CP. En fin de gestion, la réserve de précaution portant sur les crédits de titre 2 du programme a été dégelée dans son intégralité.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 93 -->
 
 ###### Crédits hors titre 2 :
 
@@ -2860,7 +2779,6 @@ La consommation du programme 209 s’établit au total à 1 486 ETPT pour une 
 L’effectif rémunéré par le programme 209 est composé à 82,98 % d’agents contractuels. Si l’on exclut la catégorie G5 (agents de droit local), les agents contractuels exercent majoritairement leurs fonctions dans les métiers pour lesquels il n’existe pas de filière spécifique au sein de la fonction publique, notamment pour les métiers techniques tels que celui de la communication et de l’informatique de haut niveau.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p094-t149 pages=94 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -2905,7 +2823,6 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 À titre indicatif, sur le périmètre ministériel, la consommation de la catégorie G3 s’élève à 1 767 ETPT à l’étranger et à 741 ETPT en administration centrale.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 95 -->
 
 <!-- tableau id=p095-t136 pages=95 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2958,7 +2875,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale « 
 Le montant des allocations de retour à l’emploi versées en 2022 est de 1,8 M€ pour 105 allocataires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p096-t149 pages=96 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3006,7 +2922,6 @@ La ligne « Rebasage de dépenses au profil atypique -hors GIPA » correspond 
 Le GVT positif (ou effet de carrière) du programme 209 est évalué à +1,27 M€ (soit 0,93 % de la masse salariale HCAS), compte tenu de l’évolution indiciaire des agents et des mesures de fidélisation pour les agents de droit local. L’impact du GVT négatif (ou effet de noria) est valorisé à hauteur de -0,68 M€ (-0,5 % de la masse salariale HCAS), soit un solde de +0,59 M€ (0,43 %).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 97 -->
 
 Enfin, la ligne « Autres » de la rubrique « Autres variations des dépenses de personnel » représente l’ajustement nécessaire au titre de l’écart entre l’effet réel de l’inflation sur les rémunérations des personnels expatriés et agents de droit local rémunérés à l’étranger sur les crédits du programme et le montant de sa provision en PLF.
 
@@ -3050,7 +2965,6 @@ En 2022, le montant exécuté des mesures catégorielles est de 1,03 M€ sur l
 En outre, compte tenu de la date de parution au Journal officiel de la décision du 29 décembre 2022 fixant la répartition des emplois du réseau culturel et de coopération, le premier volet d’un plan de convergence des rémunérations des contractuels de droit public affectés à l’étranger avec celles des titulaires, à fonctions identiques (volet qui a concerné les fonctions de conseiller de coopération et d’action culturelle, conseiller adjoint de coopération et d’action culturelle, secrétaire général d’institut français et secrétaire général adjoint, directeurs d’alliance française) n’a pas pu être mis en œuvre en 2022.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 99 -->
 
 <!-- tableau id=p099-t164 pages=99 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3084,7 +2998,6 @@ En outre, compte tenu de la date de parution au Journal officiel de la décision
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3128,7 +3041,6 @@ Les crédits d’appui logistique aux projets de coopération, utilisés princip
 Ces crédits permettent notamment d’appuyer le travail d’experts techniques internationaux (ETI), ou encore de soutenir la mise en œuvre d’actions de communication et de sensibilisation sur des thèmes globaux ou en lien avec des actions de coopérations spécifiques. Enfin, ces crédits permettent de financer la réalisation d’évaluations stratégiques.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 101 -->
 
 À titre d’illustration, la France a soutenu en 2022 l’organisation de la quinzième conférence des parties (COP) de la Convention des Nations unies sur la lutte contre la désertification à Abidjan à hauteur de 675 343 €. Cette contribution répondait à une demande d’appui financier de la Côte d’Ivoire, émise à travers une lettre au MEAE le 23 février 2022, puis à l’occasion de l’entretien le 18 mars 2022 entre le Premier ministre et son homologue ivoirien. Une partie des surcoûts de l’organisation de la COP ne pouvait être couverte par le plan de financement ivoirien.
 
@@ -3167,7 +3079,6 @@ La sous-consommation observée en 2022 tient à la nouveauté du programme. En e
 Une baisse importante du nombre de bénéficiaires a été constatée depuis 2020, en raison de la crise sanitaire (169 bénéficiaires au total). En 2022 une reprise a été amorcée en nombre de bénéficiaires, sans pour autant revenir au niveau d’avant crise (1 099 bénéficiaires en 2019). En 2022 ces crédits ont ainsi financé 229 missions et 386 invitations, soit 650 bénéficiaires qui sont majoritairement :
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 - des personnalités étrangères invitées en France (personnalités de haut niveau invitées par leurs homologues français : ministres, parlementaires, hauts fonctionnaires, avocats…). En 2022, le coût moyen d’une invitation est de l’ordre de 295 € par jour pour une durée moyenne de 7 jours.
 
@@ -3203,7 +3114,6 @@ Le contrat d’objectifs et de moyens (COM) 2020-2022 a fait évoluer le modèle
 Les moyens alloués à l’opérateur par le MEAE répondent dorénavant à cette typologie avec, d’une part, une commande publique et, d’autre part, un mécanisme d’appui des opérations financées par un bailleur tiers, structurellement déficitaires, et jugées stratégiques par l’État.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 103 -->
 
 Le mécanisme d’appui représentait 9,9 M€ d’AE et 8,1 M€ de CP en 2022, financés à hauteur de 65 % par le programme 209 et de 35 % par le programme 110. En plus de soutenir les projets déjà en cours d’exécution, cet appui a permis à Expertise France de s’engager sur 28 nouveaux projets en 2022, pour un montant total de 140  M€. Les principaux contrats soutenus portent notamment sur la promotion des technologies d’adaptation au changement climatique en République démocratique du Congo, l’appui à la réforme de l’administration publique au Liban, ou encore l’appui à la lutte contre la criminalité organisée en Amérique Latine via la seconde phase du programme El PAcCTO.
 
@@ -3231,7 +3141,6 @@ Par ailleurs, CFI s’attache à renforcer la lisibilité de son action et sa pr
 CFI a initié en 2021 la mise en place d’études, sur le moyen et le long termes, pour évaluer l’impact de ses projets sur les bénéficiaires des actions, les contenus médiatiques et leurs éventuels effets sur les changements de comportement, et les populations en termes de développement durable. Les conclusions de deux études qui concernaient les projets « EBTICAR » et « Échos des voix féminines » ont été présentées en 2022.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 Deux ans après la fin du projet Échos des voix féminines au Maroc, les évaluateurs qualifient les impacts du projet de « forts, concrets et mesurables » avec notamment la création de deux radios associatives dans la région et la décision de sept personnes (six femmes et un homme) de se présenter aux élections locales.
 
@@ -3262,7 +3171,6 @@ L’année 2022 a vu la poursuite de la mise en œuvre de projets majeurs comme�
 - Le PAMT2 (programme européen d’appui aux médias tunisiens) pour lequel CFI est le chef de file d’un consortium euro-méditerranéen (5,3 M€). En 2022, plusieurs études ont été menées parmi lesquelles une évaluation de la couverture médiatique des enjeux socio-économiques, une étude sur le financement des médias et les stratégies des annonceurs publicitaires en Tunisie, et sur l’établissement d’un fonds de soutien à la création audiovisuelle. Par ailleurs, plusieurs actions de formation (aspects management et éditoriaux) ont été menées auprès d’une quinzaine de radios associatives.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 105 -->
 
 <!-- tableau id=p105-t140 pages=105 -->
 - **Titre** : CIRAD
@@ -3300,7 +3208,6 @@ De nombreux ateliers associant chercheurs, apprenants et société civile ont é
 Un point d’étape de cette première année de projet est attendu pour fin février. Le travail est appelé à se poursuivre en 2023. Les différents livrables du projet ont vocation à nourrir l’action du ministère et celle de ses partenaires et opérateurs, au Nord et au Sud.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p106-t140 pages=106 -->
 - **Titre** : Institut Pasteur
@@ -3345,7 +3252,6 @@ En 2022, la totalité de la subvention à hauteur de 1,92 M€ attribuée à l�
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 107 -->
 
 Au total, la rémunération versée à l’AFD s’est élevée à 92 M€ en 2022. Ce montant établi sur la base des montants délégués sera définitivement arrêté en année n+1 après la clôture des comptes définitifs de l’Agence, qui permettra une connaissance de leur utilisation effective par type d’intervention.
 
@@ -3381,7 +3287,6 @@ Par ailleurs, en 2022, la DAECT a cofinancé quinze associations dont les montan
 En phase avec l’effort de solidarité et de soutien à l’encontre des pays frontaliers de l’Ukraine, la DAECT a consacré 101 000 € de sa programmation budgétaire aux projets de renforcement des capacités mené par le Programme des Nations unies pour le développement (PNUD) en Moldavie particulièrement. Enfin, la montée en puissance du programme Clés en main avec France Volontaires a donné lieu à un décaissement de 950 000 € en 2022 pour financer le programme Territoires volontaires.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 ###### Transferts aux autres collectivités
 
@@ -3435,7 +3340,6 @@ Ces crédits permettent aux directions sectorielles de l’administration centra
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 109 -->
 
 <!-- tableau id=p109-t166 pages=109 -->
 - **Titre** : En 2022, l’exécution au niveau de l’Aide-projet AFD s’est établie à hauteur de 806,7 M€ en AE et 850,9 M€ en CP et se détaille comme suit :
@@ -3477,7 +3381,6 @@ Conformément aux objectifs de la politique française de développement, le con
 (Inclut MINKA, FAPS, FICOL, FISONG et FFID, hors programme de renforcement des capacités commerciales (PRCC) de la DGT, microfinance RSUB et I3S, et hors TTF.)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 Source AFD 2022 - Données en cours de contrôle qualité
 
@@ -3492,7 +3395,6 @@ Sur le plan sectoriel, ces crédits ont permis à l’AFD d’engager de nombreu
 ##### Ventilation des consommations d’AE et de CP de l’AFD sur dons-projets 2022, par secteurs CICID :
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 111 -->
 
 *En 2022, en transversalité sur l’ensemble de ces secteurs, l’Agence a consacré 230,9 M€ en AE et 132,5 M€ en CP à la facilité Minka
 
@@ -3513,7 +3415,6 @@ Dans le domaine de la santé, l’effort en subventions est resté important (10
 L’AFD a également pu financer des projets transversaux de promotion de l’égalité femmes-hommes via ses interventions dans le domaine de la santé de la reproduction maternelle, néonatale, infantile, adolescente  ; de la nutrition ; dans le renforcement de l’autonomisation des femmes et leur participation à tous les niveaux et dans tous les secteurs de la société civile, ou encore en portant des appuis à des politiques et initiatives de lutte contre toutes formes de violences faites aux femmes. À titre d’exemple, le projet « Pour Elles : Appui aux femmes entrepreneures » (12 M€) a pour objectif général de contribuer à l’autonomisation économique des femmes en République démocratique du Congo, en apportant un soutien financier et technique aux entreprises portées par des femmes dans les provinces de Kinshasa, Kikwit et Bukavu, et en renforçant les acteurs de l’écosystème public-privé entrepreneurial qui appuie l’entrepreneuriat féminin. En 2022, une contribution de 10 M€ a également été apportée au Fonds de soutien aux organisations féministes (FSOF).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 La disponibilité des ressources en subvention a enfin permis de renforcer les financements de projets d’adaptation ou d’atténuation du changement climatique et de protection de la biodiversité. En 2022, l’AFD a notamment poursuivi la mise en œuvre de la deuxième phase du programme AdaptAction, centrée sur douze pays d’Afrique, dont l’objectif est d’accompagner les pays dans l’élaboration et la mise en œuvre des stratégies d’adaptation et de trajectoires de développement résilient. Le projet BIODEV2030, qui apporte son soutien à un groupe pilote de seize pays partenaires, a entamé lui aussi sa deuxième phase cette année (5 M€). Ce projet a notamment pour objectif d’accompagner les pays dans la prise en compte de la biodiversité dans les secteurs économiques stratégiques afin de réduire et d’éviter les pressions sur la nature dans la prochaine décennie.
 
@@ -3545,7 +3446,6 @@ Ces crédits, mis en œuvre par la direction de la coopération de sécurité et
 Comme le souligne le Président sénégalais Macky Sall (2 février 2023), « aucun développement n’est possible en dehors d’un environnement de paix ». Par son action au profit des forces de sécurité intérieure du partenaire, la DCSD contribue ainsi à améliorer la sécurité des pays partenaires.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 113 -->
 
 L’enveloppe de ces crédits, nette de réserve, s’est établie à 2 200 000 € pour la DCSD.
 
@@ -3579,7 +3479,6 @@ L’ensemble de ces projets a été mis en œuvre pour une grande partie dans de
 Certains postes diplomatiques ont connu des difficultés dans la mise en œuvre de leurs projets en raison de la crise sanitaire mondiale. Ainsi, 13 projets initiés en 2020 ont fait l’objet de reports d’exécution sur les années 2021 et 2022. Par ailleurs, le volume des remontées de crédits effectuées avant la clôture budgétaire s’est élevé à 886  141 €. Ces crédits correspondent à une difficulté de gestion avec l’opérateur dans le cas d’un projet (151  543 €), ainsi que de reliquats minimes en fin d’année qui n’ont pas été nécessaires au financement des activités. Le résiduel de crédits (386 007 €) est remonté après clôture budgétaire au budget de l’État.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 Les 19 pays prioritaires comptabilisent à eux seuls en 2022 l’octroi de 11 701 849 € de crédits au titre des nouveaux projets 2022, 15 730 310 € au titre des récurrences et reports sur 2022 pour un total de 27 430 000 €.
 
@@ -3610,7 +3509,6 @@ Amérique centrale (Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicar
 Vanuatu : projet « Employabilité des étudiants de l’Université nationale de Vanuatu (UNV) » : 555 000 €. Le projet se propose d’améliorer de manière concrète et opérationnelle l’accès au marché du travail des étudiants en passe de terminer leurs études au sein de l’UNV en accompagnant le développement de l’offre de l’UNV en matière de formations professionnelles qualifiantes et par la mise à niveau l’IFEV, le collège agricole et l’ITV pour tracer la voie de l’intégration des institutions de formation professionnelle au sein de l’UNV.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 115 -->
 
 Tchad : projet « Désinfox » : 950 000 €. Ce projet vise à contribuer à la stabilité et la cohésion sociale du Tchad en garantissant l’accès de la population à une information vérifiée, impartiale et inclusive, ainsi qu’à un environnement numérique propice à la création d’espaces de dialogue citoyen pluralistes et pacifiés. Il s’articule autour de trois axes  :
 
@@ -3638,7 +3536,6 @@ Les cinq pays bénéficiaires d’un C2D actif (Cameroun, Congo, Côte d’Ivoir
 Les écarts constatés entre la prévision 2022 et la réalisation 2022 sont principalement dus aux rééchelonnements ISSD, dont les paramètres précis n’ont été connus qu’à l’issue de l’exercice de programmation budgétaire, après signature de l’ensemble des accords sur les différés de dette en application de l’ISSD. Ils ont pu être pris en charge grâce à des redéploiements à partir de marges apparus en gestion sur le programme.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p116-t114 pages=116 -->
 | Pays | Prévu 2022 (en M EUR) › Part AFD (P209) | Prévu 2022 (en M EUR) › Part État | Réalisé 2022 (en M EUR) › Part AFD (P209) | Réalisé 2022 (en M EUR) › Part État |
@@ -3690,7 +3587,6 @@ Le Centre des opérations humanitaires et de stabilisation (COHS) du Centre de c
 - enfin en matière partenariale, avec des capacités d’action renforcées par la solidarité des collectivités territoriales, des fondations d’entreprises, mais aussi le renforcement des coopérations interministérielles pour répondre aux crises (ministère des armées, ministère de l’intérieur, ministère de la santé et de la prévention).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 117 -->
 
 ##### 1/ Une croissance exceptionnelle des activités et des dépenses qui s’accompagne de la diversification de nos modes opératoires
 
@@ -3723,7 +3619,6 @@ La réponse aux conséquences humanitaires de la guerre a fortement mobilisé le
 Sur un total de 54,1 M€ mobilisés, 30 M€ ont permis le financement d’actions humanitaires mises en œuvre par des ONG et partenaires spécialisés (santé, alimentation, eau, abris, soutien aux déplacés, lutte contre les violences sexuelles, déminage humanitaire, médias, déminage, etc.). Plus de 40 opérations logistiques de solidarité ont également été réalisées dont le « bateau pour l’Ukraine », et plus de 2 500 tonnes de biens humanitaires acheminés, pour un montant de l’ordre de 24 M€. Toutes ont bénéficié d’une prise en charge par le MPCU mis en place par l’UE, permettant le remboursement des coûts de transport à hauteur de 75 % (pour un montant estimé de 3 à 4 M€).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 D’autres collaborations en réponse aux demandes d’assistance technique de l’État ukrainien ont été développées en lien avec le ministère de l’intérieur, en particulier en matière de lutte contre l’impunité et de déminage/formation, sans oublier les nombreux appuis matériels et techniques en faveur de la sécurité civile.
 
@@ -3758,7 +3653,6 @@ Parmi les 84 ONG financées, au total, 15, en majorité françaises (3 anglo-sax
 Par ses financements aux ONG, le CDCS a permis de renforcer la diplomatie humanitaire de la France. Cette démarche se nourrit de partenariats renforcés avec les ONG spécialisées, mais aussi avec l’UE (DG ECHO), en matière logistique en particulier, et d’un dialogue constant avec nos collègues européens, anglais, américains en matière d’humanitaire et de stabilisation.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 119 -->
 
 - Des opérateurs publics français participent de manière croissante à la mise en œuvre des actions du CDCS pour un montant global de 10 M€.
 
@@ -3809,7 +3703,6 @@ octroyés
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 ##### 5/ Une redevabilité renforcée
 
@@ -3837,7 +3730,6 @@ En conclusion, il est important de souligner durant l’année écoulée le rôl
 Déjà observée depuis 2014, la dégradation de la sécurité alimentaire et de la nutrition dans le monde est désormais accentuée par l’invasion de l’Ukraine par la Russie, dont les conséquences viennent exacerber les crises alimentaires existantes — elles-mêmes déjà renforcées par la pandémie de Covid-19. En agressant l’Ukraine, la Russie a accentué les risques pour la sécurité alimentaire et la nutrition de millions de personnes, non seulement dans ce pays, mais aussi dans le monde entier, en particulier dans plusieurs pays en développement — tous affectés par la hausse des coûts des produits agricoles.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 121 -->
 
 Pour mémoire, le rapport « SOFI » des Nations unies estimait dans sa dernière édition (juillet 2022) que 828 millions de personnes avaient souffert de la faim en 2021, soit 9,8 % de la population mondiale. Si toutes les régions du monde sont concernées, l’Afrique présente la plus forte prévalence de la faim : une personne sur cinq y a été confrontée en 2021. En conséquence notamment des effets socio-économiques persistants de la pandémie de Covid-19, les chiffres de la faim dans le monde ont donc augmenté de 150 millions de personnes par rapport à l’année 2019. Sur le plan de la malnutrition infantile, aucune région n’est épargnée, et les pays cumulent souvent un « triple fardeau » : en 2020, 22 % des enfants de moins de 5 ans étaient affectés par un retard de croissance (sous-nutrition chronique), 6,7 % par l’émaciation (sous-nutrition aiguë) et 5,7 % par le surpoids.
 
@@ -3856,7 +3748,6 @@ En 2022, le budget total de l’AAP, géré par le MEAE avec l’appui du Comit�
 Ces crédits ont permis de financer 118 interventions ciblant un peu plus de 5,4 millions de bénéficiaires directs dans 47 pays (contre 37 pays servis en 2021).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 Plus de 66 % de cette aide ont bénéficié à l’Afrique (66,18 % / 92,9 M€). Les pays du G5 Sahel se sont vu allouer 24,82 % des crédits / 34,83 M€. Viennent ensuite les zones Afrique du Nord/Moyen-Orient (14,75 % / 20,7 M€), Asie (7,30 % / 10,25 M€), Amériques/Caraïbes (6,07 % / 8,5 M€) et Europe continentale (5,70 % / 8 M€).
 
@@ -3883,7 +3774,6 @@ L’instrument AAP s’est donc adapté aux nouvelles géographies des crises al
 De manière générale, les ambassades ont été invitées à privilégier les projets ciblant la lutte contre la malnutrition et se concentrant sur les femmes enceintes et allaitantes et les enfants de moins de deux ans (période dite « des 1 000 jours », cruciale en matière de développement physique et cognitif). L’objectif figurant dans la Stratégie internationale de la France pour la sécurité alimentaire, la nutrition et l’agriculture durable 2019-2024 (consacrer 50 % des financements de l’AAP à la nutrition) s’applique à chacun des postes. Alors que le ministre Le Drian avait annoncé les engagements de la France en faveur de la nutrition au Sommet Nutrition pour la croissance/N4G, le 7 décembre 2021 à Tokyo, y compris à travers l’AAP, et compte tenu du fait que la France accueillera la prochaine édition de ce sommet en 2024 ou 2025, l’attente y sera forte à l’égard de la France.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 123 -->
 
 En outre, alors que la France accueillera la première réunion mondiale de la Coalition pour l’alimentation scolaire à Paris à l’automne 2023, des projets portant notamment sur les cantines scolaires ont également été financés dans plusieurs pays : Algérie, Gambie, Guinée, Haïti, Liban, Mauritanie, Niger, Togo, Ukraine (projet du PAM de 5 M€), Venezuela et Yémen.
 
@@ -3911,7 +3801,6 @@ Les crédits qui y sont destinés sont principalement mis en œuvre par deux op�
 Ce fonds assure la gestion technique et administrative des dispositifs de volontariat international d’échange et de solidarité via une convention cadre signée avec le MEAE ;
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 - La plate-forme France Volontaires (8,88 M€)
 
@@ -3934,7 +3823,6 @@ Si les différents dispositifs n’ont pas encore retrouvé en 2022 leurs niveau
 Enfin, les financements du MEAE et de l’AFD consacrés entre 2015 et 2020 à l’éducation à la citoyenneté et à la solidarité internationale ont fait l’objet d’une évaluation conjointe qui s’est terminée en 2022. Elle a conclu à l’efficacité et l’efficience de ces financements au regard des objectifs. Certaines recommandations formulées par l’évaluateur feront l’objet d’une mise en œuvre dans les mois et années à venir. Le dispositif du VSI, principal poste de dépenses au sein de l’enveloppe Volontariat, a également fait l’objet d’une évaluation minutieuse finalisée en 2022 dont les conclusions ont pu trouver une traduction concrète dans l’arrêté du 1er décembre 2022 fixant, d’une part, les conditions de délivrance et le montant des aides de l’État au volontariat de solidarité internationale et, d’autre part, les montants minimum et maximum des indemnités versées par les associations aux volontaires.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 125 -->
 
 <!-- tableau id=p125-t140 pages=125 -->
 - **Titre** : Fonds Pacifique
@@ -3974,7 +3862,6 @@ D’autres sujets importants ont bénéficié de cofinancements, notamment des p
 \1. La France a également soutenu la FAO en 2022 via les autres contributions volontaires à hauteur de 145  000 €, pour l’organisation d’ateliers thématiques, la rédaction de rapports, le soutien à des projets et l’appui du Comité de la sécurité alimentaire mondiale (CSA), hébergé par la FAO.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 En 2022, la France a versé environ la moitié de cette contribution (70  000 €) pour appuyer le Groupe d’experts de haut niveau du CSA, ainsi que le Mécanisme de la société civile et des peuples autochtones (MSCPA) qui facilite la participation de la société civile aux travaux du Comité. Le reste de la contribution (75 000 €) a permis de soutenir des activités réalisées par la FAO elle-même, pour soutenir les investissements responsables des jeunes ruraux au Sahel, améliorer la nutrition au Laos (pays prioritaire de la feuille de route internationale de la France pour la nutrition) et appuyer l’Observatoire des agricultures du monde (OAM).
 
@@ -4018,7 +3905,6 @@ Les dépenses consacrées à la Maison de la Francophonie en 2022 se sont élev�
 Traduction d’un engagement pris par la France, la mise à disposition de la Maison de la Francophonie a fait l’objet d’une convention entre l’Organisation internationale de la francophonie (OIF) et l’État, signée à Québec le 18 octobre
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 127 -->
 
 2008 et entrée en vigueur le 1er septembre 2009, sur autorisation du Parlement (loi n° 2009-893 du 24 juillet 2009). Cette convention prévoit la mise à disposition des locaux pour une durée de 50 ans, pouvant être prorogée pour une durée équivalente par accord entre les parties. La société de valorisation foncière et immobilière (SOVAFIM), détenue par l’État, a acquis l’immeuble auprès de l’État pour 59 M€ en septembre 2008, l’a aménagé et le loue à l’État (MEAE), qui le met à la disposition de l’OIF. À noter que le gouvernement a décidé en 2021 de transformer la SOVAFIM, qui est devenue l’Agence de gestion de l’immobilier de l’État (AGILE).
 
@@ -4058,7 +3944,6 @@ La France a poursuivi son engagement en matière de santé mondiale au travers d
 - 50 M€ dans le cadre de la poursuite des engagements pris par le Président de la République au titre du déploiement des outils de lutte contre la Covid-19 (ACT-A) ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 - 20 M€ alloués à Unitaid dans le cadre d’ACT-A, afin de soutenir l’accès équitable aux traitements et aux diagnostics, priorité de la France (cf. partie « autres contributions volontaires infra ») ;
 
@@ -4118,7 +4003,6 @@ La France a également poursuivi sa politique d’appui aux organisations intern
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 129 -->
 
 <!-- tableau id=p129-t453 pages=129 -->
 - **Titre** : Autres contributions volontaires
@@ -4138,7 +4022,6 @@ L’année 2022 s’inscrit dans la continuité des engagements pris par la Fran
 En choisissant de s’investir de manière significative au sein du PME (dont elle est désormais 3 e bailleur), la France a fait du PME un levier majeur de sa stratégie de coopération en éducation, principalement sur le continent africain. Sur les 4,98 Mds$ engagés et décaissés par le PME entre 2002 et 2021, près de 75,6 % ont bénéficié à l’Afrique subsaharienne. Les activités du PME sont complémentaires de nos engagements bilatéraux dans ce secteur et ont un effet de levier sur d’autres secteurs tels que la santé et l’égalité femmes-hommes. Grâce au PME, l’AFD a un rôle cardinal dans l’orientation des réformes éducatives des pays récipiendaires. Sur le cycle actuel, elle met en œuvre 294 M$ dans 6 pays (Sénégal, Burkina Faso, Burundi, Niger, Guinée et, plus récemment, RDC). Elle gère ainsi 8 % des fonds du PME sur le terrain, en tant que 3e agent délégataire derrière la Banque mondiale (55 %) et UNICEF (22 %).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 Le PME contribue à la réduction des inégalités de genre en soutenant l’accès à l’éducation des filles dans les pays partenaires et fait de cette thématique un pilier de son Plan stratégique 2025. Les données collectées dans le cadre de l’analyse des résultats et des performances du PME sont désagrégées par sexe et permettent de mettre en lumière les inégalités de genre dans l’éducation, les progrès effectués et le chemin qu’il reste à parcourir dans chaque pays.
 
@@ -4169,7 +4052,6 @@ En 2022, ont notamment été approuvés des projets régionaux en Afrique centra
 En 2022, la France a contribué à hauteur de 3 M€ à l’initiative CAFI, s’ajoutant aux 12 M€ déjà versés depuis son adhésion en 2016 (15 M€ au total), soit le 5e bailleur du fonds. À ce jour, 852 M$ sont engagés par neuf membres bailleurs (Norvège, Allemagne, Royaume-Uni, Pays-Bas, Union européenne, Corée du Sud, Belgique, Suède, France)
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 131 -->
 
 jusqu’en 2025. L’AFD, en tant qu’une des principales agences de mise en œuvre du fonds derrière le PNUD, fait partie des principaux bénéficiaires de ces fonds.
 
@@ -4202,7 +4084,6 @@ La contribution 2022 du MEAE à la Communauté d’universités et établissemen
 Le rapport d’activité pour l’année 2022 a été validé par le comité de suivi interministériel qui s’est tenu le 9 janvier 2023.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 ##### Fonds mondial pour les récifs coralliens : 1 M€ versé en 2022
 
@@ -4239,7 +4120,6 @@ En outre, les dépenses suivantes ont été mises en œuvre en lien avec le PAME
 - Une contribution volontaire à hauteur de 1 143 000 € octroyée au Plan d’action pour la Méditerranée, convention de mer régionale hébergée par le Programme des Nations unies pour l’environnement (PNUE/PAM). Cette contribution permet d’engager le programme de travail de la Convention fixé en décembre 2021.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 133 -->
 
 - 40 000 € versés pour l’organisation, à Athènes, du comité de pilotage du Plan, sous présidence française (PNUE/PAM). Cette contribution a permis de financer le déplacement des points focaux des pays du Sud de la Méditerranée, la location de la salle, ainsi que les services d’interprétation.
 
@@ -4268,7 +4148,6 @@ Les actions menées dans le cadre du plan d’action, avec les moyens dédiés p
 - considération du pays hôte, du point de vue programmatique (agroécologie) et institutionnel, avec des effectifs croissants et une présence de haut niveau à Montpellier, puisque, dans le cadre de la nouvelle gouvernance un directeur général (sur trois), deux directeurs administratifs (sur quatre), et deux directeurs scientifiques (sur trois) y sont basés, les autres étant à Rome ou Washington.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 ##### III/ Égalité Femmes/Hommes
 
@@ -4293,7 +4172,6 @@ Dans le cadre du partenariat renouvelé avec l’Afrique voulu par le Président
 Le programme AFAWA propose de créer un effet de levier sur les financements publics (multiplication par 10), avec pour objectif de mobiliser entre 1,5 et 3 Md$ de financement pour des entreprises appartenant et dirigées par des femmes. Il déploie une série d’instruments de financement qui inclut des garanties, des lignes de crédit améliorées pour les institutions financières afin de cibler les femmes, ainsi que des investissements directs pour soutenir le développement de PME dirigées par des femmes. Ce programme permet de réduire le coût de l’accès au crédit pour les femmes en Afrique, en permettant, via des mécanismes de garanties en chaîne, de mettre à disposition au sein des banques des prêts à des taux plus abordables, sans que les femmes entrepreneures ne se voient réclamer des garanties qu’elles ne peuvent produire. AFAWA est déployée dans 23 pays et des accords de garantie à hauteur de 183 M USD ont été signés avec le Fonds africain de garantie pour les PME (AGF) avec une vingtaine d’institutions financières partenaires. Au 31 juillet 2022, 480 entreprises « féminines » avaient bénéficié de prêts AFAWA pour un total de 44 M$.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 135 -->
 
 La contribution française s’élève à hauteur de 95 M$ pour la France : sous forme de garanties (60 M$, MEFSIN), d’assistance technique (25 M$, MEAE) et en fonds propres (10 M$, Proparco).
 
@@ -4320,7 +4198,6 @@ Pour rappel, cette contribution s’ajoute à la contribution annuelle de la Fra
 En parallèle du versement à Unitaid, en 2022, 53,5 M€ ont été versés au Medicines Patent Pool — dont 15 M€ en appui au hub sud-africain de transfert de technologie ARNm qui a annoncé en février 2022 avoir réussi à mettre au point un vaccin contre la Covid-19 à partir des données publiques du vaccin Moderna — ainsi que 8,5 M€ pour les activités et partenaires du hub et 30 M€ pour le déploiement des antennes du hub.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 Rappel sur les contributions à ACT-A :
 
@@ -4357,7 +4234,6 @@ GAVI a été fortement mobilisé en réponse à la pandémie de Covid-19, héber
 La France a versé 200 M€ à COVAX depuis 2020, avec une promesse additionnelle de 100 M€ faite en 2022 et qui sera opérationnalisée en trois tranches entre 2023 et 2025.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 137 -->
 
 En 2022, 55 M€ ont été versés à GAVI à partir du programme 209, au titre de notre engagement de 500 M€ pour la période 2021-2025 (250 M€ sur le P209 et 250 M€ via l’International Finance Facility for Immunisation - IFFIm). Il s’agit de la troisième tranche honorant notre engagement de 250 M€ sur le P209, après un premier versement de 15 M€ en 2020 et un deuxième de 29,7 M€ en 2021.
 
@@ -4394,7 +4270,6 @@ L’impact de l’épidémie de Covid-19 sur les services de santé maternelle, 
 Ainsi, une participation supplémentaire aux efforts de renforcement du système de santé a été mise en place en 2020 et pérennisée en 2021, la contribution à ce volet atteignant 25 % de l’allocation à destination des pays (contre 20 % en
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 2019). S’agissant des autres volets, la nutrition a représenté 25 % ; la santé maternelle, infantile et planification familiale, 25 % ; la santé sexuelle et reproductive et des adolescents, 25 %. Lors du forum Génération Égalité en juillet 2021, la France a ainsi pu annoncer le renouvellement de son engagement politique, technique et financier au Fonds Français Muskoka, accompagné d’un nouvel engagement financier de 50 M€ jusqu’en 2026.
 
@@ -4421,7 +4296,6 @@ Plusieurs opérateurs et ONG français contribuent à la mise en œuvre des proj
 En 2022, la Facilité a également permis de réduire les effets de la crise économique et financière turque sur ces populations (dépréciation de la livre de 31 %, impact de la hausse des prix alimentaires et énergétiques sur les millions de réfugiés syriens vivant en Turquie). Plusieurs actions, telles que l’organisation de cours de langue turque et de stages d’apprentissage en entreprises, ont par ailleurs permis de lutter contre leur stigmatisation, dans un contexte d’augmentation du sentiment anti-migrants en Turquie à l’approche des élections présidentielles et législatives de 2023.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 139 -->
 
 ##### VI/ Mobilisation des ressources intérieures publiques (MRIP)
 
@@ -4461,7 +4335,6 @@ En 2022, les crédits des autres contributions volontaires ont également permi
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 La consommation des crédits est conforme à la programmation, en hausse de 6,125 M€ par rapport à 2021.
 
@@ -4486,7 +4359,6 @@ La francophonie se donne également pour objectifs de renforcer sa place sur la 
 En 2022, le ministère de l’Europe et des affaires étrangères a renouvelé son soutien à l’Agence universitaire de la francophonie (AUF), premier réseau universitaire au monde de plus de 1 000 établissements universitaires dans 119 pays sur tous les continents. À la suite de son assemblée générale (septembre 2021), lors de laquelle elle s’est dotée d’une nouvelle stratégie quadriennale, l’AUF a notamment entrepris un travail de concertation et de synthèse pour aboutir à un manifeste pour une diplomatie scientifique francophone, cosigné par près de 40 pays (dont la France) lors de la 6e conférence ministérielle du Caire, le 26 octobre 2022, à l’occasion de la 2e édition de la semaine mondiale de la francophonie scientifique.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 141 -->
 
 Le ministère a poursuivi son appui à l’Association internationale des maires francophones (AIMF), qui a organisé en juin 2022 à Abidjan son congrès annuel ainsi que la première « COP des Villes » auxquels a participé la maire de Paris. La France a également renouvelé son soutien financier auprès de l’Assemblée parlementaire de la francophonie (APF — organisation interparlementaire œuvrant notamment à la promotion de la démocratie et de l’État de droit), ainsi qu’à l’université Senghor d’Alexandrie, qui a pour vocation de former, en français, des cadres créatifs, capables de relever les défis du développement durable de l’Afrique, en offrant des formations pluridisciplinaires.
 
@@ -4524,7 +4396,6 @@ L’évaluation stratégique externe de la contribution française à l’AUF, l
 L’enveloppe de crédits correspondant au programme des Jeunes experts associés (JEA) et fonds fiduciaires est répartie entre la direction du développement durable (DDD) et la direction des Nations unies (NUOI).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 En 2022, 3,9 M€ ont été alloués à NUOI, permettant de poursuivre la montée en puissance des recrutements de JEA, telle que souhaitée par le Président de la République. La consommation finale s’est établie à 4,1 M€.
 
@@ -4562,7 +4433,6 @@ Le MEAE finance des postes de Volontaires des Nations unies (VNU), spécialistes
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 143 -->
 
 <!-- tableau id=p143-t152 pages=143 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4587,7 +4457,6 @@ L’identification de reliquats (fonds non-utilisés lors de la mise en œuvre d
 Il est à noter que certains reliquats ont exceptionnellement été réengagés en 2022. La décision du Conseil de l’UE du 12 juillet 2022 (2022/1223) a acté le réengagement de 600 M€ de reliquats identifiés sur les 10e et 11e FED pour soutenir les pays ACP les plus touchés par la crise alimentaire et le choc économique consécutifs à la guerre en Ukraine. Cette décision, opérationnalisée par deux mesures spéciales adoptées en comité FED le 5 septembre 2022, repose sur trois piliers : (i) renforcement des capacités productives et de la résilience agroalimentaire (350 M€) ; (ii) assistance humanitaire (150 M€) et (iii) soutien macro-économique (100 M€). 14 pays couverts par ces mesures spéciales figurent parmi les 19 pays prioritaires de l’APD française (Burkina Faso, Burundi, Djibouti, Éthiopie, Haïti, Madagascar, Mali, Mauritanie, Niger, République démocratique du Congo, République centrafricaine, Sénégal, Tchad et Togo). Pour la France, cela représente un coût budgétaire total de 135 M€, dont 112 M€ pour le 10e FED et 23 M€ pour le 11e FED (montants qui ne seront pas déduits des prochaines contributions françaises au FED).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 #### ACTION
 
@@ -4615,7 +4484,6 @@ Il est à noter que certains reliquats ont exceptionnellement été réengagés 
 Les dépenses de personnel du P209 font l’objet d’une analyse supra, dans la partie « Emplois et dépenses de personnel » de la justification au premier euro.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 145 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4699,7 +4567,6 @@ Les dépenses de personnel du P209 font l’objet d’une analyse supra, dans la
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
 <!-- p. 147 -->
 
@@ -4708,7 +4575,6 @@ Les dépenses de personnel du P209 font l’objet d’une analyse supra, dans la
 # PROGRAMME 370 : Restitution des "biens mal acquis"
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Restitution des "biens mal acquis" Programme n° 370 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4735,12 +4601,10 @@ Le programme budgétaire dédié (P370), créé en 2022 et géré par le minist�
 Ce programme sera doté au fur et à mesure de l’encaissement du produit de la vente des biens mal acquis sur le budget général de l’État. Ces cessions sont assurées par l’Agence de gestion et de recouvrement des biens saisis et confisqués (AGRASC) qui opère sous la double tutelle du ministère de la justice et du ministère de l’économie, des finances et de la souveraineté industrielle et numérique. L’AGRASC a procédé à des ventes de biens meubles en fin d’année 2022 dans le cadre de la procédure « Obiang ».
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Restitution des "biens mal acquis" Bilan stratégique Programme n° 370 149 -->
 
 Ces actions de coopération et de développement ne seront pas comptabilisées en aide publique au développement dans les déclarations effectuées par la France à l’Organisation de coopération et de développement économique (OCDE). La France rejoint ainsi les quelques pays (États-Unis, Suisse) ayant mis en place des dispositions comparables.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Restitution des "biens mal acquis" Programme n° 370 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -4773,7 +4637,6 @@ Ces actions de coopération et de développement ne seront pas comptabilisées e
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Restitution des "biens mal acquis" Programme n° 370 151 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4805,7 +4668,6 @@ Ces actions de coopération et de développement ne seront pas comptabilisées e
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Restitution des "biens mal acquis" Programme n° 370 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -4842,7 +4704,6 @@ Ces actions de coopération et de développement ne seront pas comptabilisées e
 Il n’y a pas eu de modification de maquette du programme 370 en 2022.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Restitution des "biens mal acquis" Programme n° 370 153 -->
 
 <!-- tableau id=p153-t164 pages=153 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4876,7 +4737,6 @@ Il n’y a pas eu de modification de maquette du programme 370 en 2022.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Restitution des "biens mal acquis" Programme n° 370 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 

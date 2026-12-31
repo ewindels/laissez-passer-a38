@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux collectivités territoriales
 
@@ -92,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLF 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -113,7 +110,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 46, I et I
 Avances aux collectivités territoriales rencontrant des difficultés momentanées de trésorerie ou décidant de contracter un emprunt : Ordonnance n° 2002-1450 du 12 décembre 2002, article 6, codifié à l'article L. 2574-18 du CGCT (communes de Mayotte) ; Ordonnance n° 2005-432 du 6 mai 2005, article 29, codifié à l'article L. 2581-1 du CGCT (Saint-Pierre-et-Miquelon) ; Loi n° 2007-224 du 21 février 2007, article 1er (II et IV), codifié aux articles L. 6173-7, L. 6173-8, L. 6473-8 et L. 6473-9 (collectivités de Mayotte et de Saint-Pierre-et-Miquelon).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DU COMPTE Avances aux collectivités territoriales Mission 9 -->
 
 ### OBJET
 
@@ -124,7 +120,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre des finances et des comptes publics
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2019 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -146,7 +141,6 @@ Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Avances aux collectivités territoriales Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -166,12 +160,10 @@ Ce compte de concours financiers est composé de deux sections :
 En 2019, le solde du compte d’avances aux collectivités territoriales s’établirait à l’équilibre, contre une prévision de solde à 0,5 Md€ inscrite en LFI 2018. La baisse du solde du compte entre 2018 et 2019 s’explique essentiellement par les effets pluriannuels sur les encaissements et décaissements de cotisation sur la valeur ajoutée des entreprises (CVAE) de la décision du Conseil constitutionnel du 19 mai 2017 (décision n° 2017-629 QPC « Société FB Finance ») et de la mesure introduite en conséquence à l’article 15 de la LFI 2018. Alors que ces mesures sont équilibrées à compter de 2020 en régime de croisière, le mode de fonctionnement du compte d’avances conduit, par rapport à la situation antérieure à la décision du Conseil constitutionnel, à une dégradation du solde du compte de 0,2 Md€ en 2017, à une amélioration de 0,5 Md€ en 2018 et à une dégradation de 0,3 Md€ en 2019. S’agissant des impôts sur rôle, l’augmentation entre 2018 et 2019 des prévisions de recettes et dépenses, notamment de taxe d’habitation et de cotisation foncière des entreprises, est principalement liée à la révision du coefficient de revalorisation forfaitaire des bases, en ligne avec le scénario macroéconomique de hausse de l’inflation.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2019 -->
 
 Un projet de refonte de la nomenclature budgétaire des recettes du compte d’avances aux collectivités territoriales est en cours et devrait aboutir pour le prochain projet de loi de finances : alors que la majorité des recettes est aujourd’hui retracée au sein de la seconde section, l’objectif est d’établir une nomenclature plus lisible détaillant les recettes du compte par catégorie d’impôt.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Avances aux collectivités territoriales Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -191,7 +183,6 @@ Un projet de refonte de la nomenclature budgétaire des recettes du compte d’a
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -207,7 +198,6 @@ Un projet de refonte de la nomenclature budgétaire des recettes du compte d’a
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 832 -->
 
 # Avances aux collectivités et établissements publics, et à la Nouvelle- Calédonie
 
@@ -224,7 +214,6 @@ Un projet de refonte de la nomenclature budgétaire des recettes du compte d’a
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -245,7 +234,6 @@ Le programme est structuré en :
 - cent deux BOP locaux, confiés aux préfets de départements et deux BOP confiés aux Hauts-Commissaires de la République en Polynésie française et en Nouvelle- Calédonie.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Avances aux collectivités et établissements publics, et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -276,7 +264,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -305,7 +292,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Avances aux collectivités et établissements publics, et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -318,7 +304,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -335,7 +320,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Avances aux collectivités et établissements publics, et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 21 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -368,7 +352,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -398,7 +381,6 @@ Cette action  a pour but d'accorder des avances à des collectivités et des ét
 Les deux procédures d’octroi de ces avances expliquent les modalités de calcul des montants de crédits reconduits pour 2019 au titre de l’action :
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Avances aux collectivités et établissements publics, et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 23 -->
 
 Procédure déconcentrée : Les crédits sont mis à la disposition des préfets de départements de la métropole et d'outre-mer, de la collectivité territoriale de Saint-Pierre-et-Miquelon, ainsi que des hauts-commissaires de la République en Polynésie française et en Nouvelle-Calédonie. Ces crédits permettent aux délégataires d'accorder des avances aux communes et à leurs établissements publics dans la double limite :
 
@@ -417,7 +399,6 @@ L'objet de cette action est de permettre au ministre de l'économie et des finan
 Aucun crédit n’est ouvert en 2019 au titre de cette action.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### ACTION N° 03
 
@@ -447,7 +428,6 @@ Compte tenu de l'engagement constant de l'État aux côtés de la Nouvelle-Calé
 Aucun crédit n’est ouvert en 2019 au titre de cette action.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 833 -->
 
 # Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
@@ -465,7 +445,6 @@ Aucun crédit n’est ouvert en 2019 au titre de cette action.
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -492,7 +471,6 @@ Ce programme, dont le Directeur général des finances publiques est responsable
 ### INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -531,7 +509,6 @@ Les chiffres indiqués ci-dessus appellent quelques remarques :
 - la prévision actualisée 2018 n’est plus disponible compte tenu du rythme annuel des enquêtes déclaratives.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### OBJECTIF N° 2
 
@@ -566,7 +543,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 - la prévision actualisée 2018 n’est plus disponible compte tenu du rythme annuel des enquêtes déclaratives.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -597,7 +573,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -626,7 +601,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -639,7 +613,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -656,7 +629,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -717,7 +689,6 @@ Totaux 110 604 910 447
 Le montant négatif des engagements sur années antérieures non couverts par des paiements au 31/12/2017 correspond pour l’essentiel à des engagements de crédits relatifs à des trop-versés de 2017.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -756,7 +727,6 @@ ACTION N° 02 5,3 %
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 35 -->
 
 <!-- tableau id=p035-t156 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -771,7 +741,6 @@ ACTION N° 02 5,3 %
 Cette action finance la compensation au profit des départements du transfert de la gestion et du paiement du revenu minimum d’insertion (RMI) prévue par l’article 59 de la loi de finances pour 2004, et à compter du 1er juin 2009, du revenu de solidarité active (RSA). Elle finance en outre la compensation au profit du département de Mayotte des charges nouvelles résultant pour cette collectivité du processus de départementalisation la concernant. 1. Le droit à compensation pérenne des départements au titre du RSA, hors le département de Mayotte, s’établit à 5 861 M€, dont 4 942 M€ au titre du RSA socle (ancien RMI) et 919 M€ au titre du RSA socle majoré (ancien API). 2. Par ailleurs, une compensation est versée au département de Mayotte en compensation des charges nouvelles résultant pour cette collectivité du processus de départementalisation la concernant (RSA, financement des formations sociales initiales, des aides aux étudiants inscrits dans ces formations, des aides aux personnes âgées et handicapées ainsi qu’à la gestion et financement du fonds de solidarité pour le logement et de la protection juridique des majeurs). S’agissant du financement des formations sociales initiales et des aides aux étudiants inscrits dans ces formations, la compensation allouée au département de Mayotte s’élève à 731 415 € au titre de la montée en charge progressive de cette compétence. La compensation au titre de l’aide sociale aux personnes âgées et aux personnes handicapées, hors APA et PCH, est fixée définitivement en 2019 à hauteur de 301 689 €. Quant à la compensation définitive au titre de la gestion et du financement du fonds de solidarité pour le logement, elle est fixée à 211 150 €. Concernant la compensation allouée au titre du RSA, celle-ci est devenue définitive en 2015 conformément aux dispositions de l’ordonnance n° 2011-1641 du 24 novembre 2011 portant extension et adaptation du revenu de solidarité active au département de Mayotte. Le montant de la compensation est calculé en fonction des dépenses de RSA de 2014. Le montant du droit à compensation définitif de Mayotte au titre du RSA s’élève ainsi à 15 315 670 €. Néanmoins, en cas de recentralisation du RSA de Mayotte et Guyane au 1 er janvier 2019, prévue par le PLF pour 2019, le département de Mayotte ne bénéficierait pas de cette compensation de 15 315 670 € qui reviendrait ainsi à l’État. Pour la Collectivité de Guyane, la compensation revenant à l’État en lieu et place de la collectivité s’élèverait à 80 182 242 €. Par conséquent, le montant total de la TICPE revenant in fine à l’État dans cette hypothèse serait de 95 497 912 € à déduire du montant global de cette action. La compensation définitive au titre du transfert de compétence de l’aide sociale à l’enfance (ASE), elle, s’élève à 9 594 939 €. La compensation définitive au titre du transfert de la compétence de la protection maternelle et infantile (PMI) au département de Mayotte en application de l’ordonnance n°2008-859 du 28 août 2008 relative à l’extension et l’adaptation outre-mer de diverses mesures bénéficiant aux personnes handicapées et en matière d’action sociale et médico-sociale, a été fixée à 14 530 672 €. Enfin, l’article 120 de la loi n°2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels prévoit l’application du code du travail à Mayotte au 1 er janvier 2018 entraînant la mise en œuvre de nouvelles compétences en matière de formation professionnelle ; le financement de cette compétence a été fixé à 917 431 €. Au total le montant de TICPE transféré aux départements à partir de l’action n° 02 du programme 833 est évalué à 5 903 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 03 0,9 %
 
@@ -808,7 +777,6 @@ ACTION N° 04 0,9 %
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 37 -->
 
 <!-- tableau id=p037-t156 pages=37 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

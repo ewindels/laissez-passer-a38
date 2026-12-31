@@ -81,7 +81,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS Mission Santé 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
@@ -112,7 +111,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -135,7 +133,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS Mission Santé 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -162,7 +159,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Santé publique et prévention Programme n° 204 11 -->
 
 ## PROGRAMME 204
 
@@ -181,7 +177,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé publique et prévention Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -194,7 +189,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 La loi du 9 août 2004 relative à la politique de santé publique a fixé à un horizon de cinq ans des objectifs quantifiés en vue de protéger, promouvoir et restaurer l’état de santé de la population ou de groupes plus vulnérables en s’attachant à corriger les inégalités. Les résultats en matière de santé publique ne peuvent en effet véritablement se mesurer que dans la durée. Une majorité d’actions dans ce champ a vocation à faire évoluer les comportements individuels et collectifs et appellent donc des actions à la fois précises et de longue portée. Cependant l’inscription dans le cadre du programme annuel de performances d’un certain nombre d’indicateurs dont la robustesse s’améliore d’année en année permet, d’ores et déjà, de rendre compte sur la période courte de l’annualité budgétaire des résultats et des engagements de la direction générale de la santé, de ses opérateurs et des services déconcentrés dans cette politique de santé publique. Dès cette année, des résultats significatifs sont enregistrés. Parmi les principes qui fondent l’efficacité des politiques de santé publique celui de la concertation ou autrement dit, de la démocratie sanitaire justifie d’accroître l’implication des citoyens dans la définition et la mise en œuvre des politiques publiques. La loi du 9 août 2004 a fortement accru la place des usagers et des citoyens dans le système de santé. Le présent rapport annuel de performances permet de constater des avancées concrètes dans les taux de participation des associations représentatives aux différentes instances. La mise en place des Groupements régionaux de santé publique, instaurés par la loi du 9 août 2004 relative à la politique de santé publique, s’est achevée en 2006. Des moyens importants ont été mobilisés tant en administration centrale que dans les services déconcentrés pour accompagner la constitution progressive de ce réseau (création et mise au point d’outils communs, formation, etc.), la montée en puissance du dispositif se poursuivant en 2007. Le ministre a donné en 2006 le coup d’envoi des Etats généraux de la prévention, postérieurement à l’adoption du projet annuel de performances. Les assises nationales, suivies de débats dans chacune des régions, ont permis de mettre en évidence un panel de mesures, destinées à accentuer et renforcer la stratégie de prévention, qui verront le jour à partir de 2007. Enfin, la place de l’usager au sein des instances hospitalières ou de santé publique, prévue par les lois du 2 mars 2002 et du 9 août 2004, a été renforcée avec l’installation de la Commission nationale d’agrément des associations représentant les usagers et le renforcement, dans le même temps, des moyens destinés à la formation et à la représentation des usagers au sein de ces instances. La majorité des actions prévues pour 2006 en matière de santé bucco-dentaire a pu être réalisée. Les principales actions entreprises ont contribué à la mise en œuvre du plan de prévention bucco-dentaire présenté par le ministre de la santé en novembre 2005. Les principales actions prévues en matière de santé périnatale ont été réalisées ou largement engagées et s’inscrivent dans les mesures préconisées par le plan périnatalité 2005-2007. Elles contribuent notamment à une meilleure information des femmes sur les risques liés à la grossesse. La recentralisation des compétences sanitaires (art 71 de la loi du 13 août 2004) concerne 60 départements dans lesquels les conseils généraux ont décidé d’abandonner tout ou partie des compétences sanitaires. La lutte contre le cancer a été la compétence la plus massivement abandonnée (54 CG), suivie de la lutte contre les infections sexuellement transmissibles (52), la lutte contre la tuberculose (45) et les vaccinations (41). Dans la perspective de l'élaboration du plan qualité de vie des maladies chroniques, des opérations ont pu être financées en vue notamment de la mise en œuvre d'un protocole d'expérimentations sur quatre sites d'une prise en charge de malades chroniques atteints de diabète, d'insuffisance respiratoire (BPCO) et asthme, de maladies neuro-dégénératives (SEP, parkinson), de pathologies cardiaques de type « desease management » et d'actions de formation à l'éducation thérapeutique. Le déploiement du Plan national maladies rares (période 2004-2008) s’est poursuivi en 2006. Les principaux financements ont contribué au développement de la base de données Orphanet dans le cadre de la convention tripartite avec l’INSERM 2005/2008 et au soutien des patients souffrant de maladies rares via les associations œuvrant dans ce champ. Dans les domaines de la santé de l’enfant et des troubles de l’apprentissage, les principales opérations ont consisté en la réalisation d'un colloque et d'actes pour prévenir précocement la maltraitance et au soutien des associations. Les actions financées dans le cadre de la maladie d’Alzheimer ont permis de poursuivre la mise en œuvre du plan Alzheimer 2004-2007. Elles ont concernées notamment : la formation des professionnels, l’information sur cette pathologie et l’amélioration du dépistage ainsi que sa prise en charge et l’organisation d’un congrès européen sur la maladie d’Alzheimer à Paris. Pour ce qui relève des maladies du vieillissement, des financements ont été accordés notamment pour :
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 204 Santé publique et prévention 13 -->
 
 - la réalisation d'un colloque national consacré au "Bien vieillir" qui s'inscrivait dans le cadre du plan annoncé par le ministre en octobre 2006 ;
 
@@ -211,7 +205,6 @@ La loi du 9 août 2004 relative à la politique de santé publique a fixé à un
 - du CHU de Nice, qui, à la demande de la DGS, coordonne pour la France le projet européen d’éducation « Bug Investigators », qui concerne les enfants de 9 à 16 ans scolarisés, et qui est destiné à améliorer leurs connaissances sur la flore bactérienne, les infections, l’utilité des antibiotiques et les dangers de leur utilisation inappropriée. Ce projet est en cours de mise en place, en lien avec le Ministère de l’éducation nationale.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé publique et prévention Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 L’année 2006 a également vu : -la tenue des états-généraux de l’Alcool avec une mobilisation importante autour de cette thématique ; -la préparation de l’interdiction de fumer dans les lieux collectifs ; -le renforcement des actions de prévention du VIH. Les taux de pénétration des campagnes de prévention et en particulier leur taux de reconnaissance par la population mesurée pour ce rapport annuel sont désormais jugés positivement par les acteurs de la santé publique. Compte tenu du taux encore élevé des contaminations récentes d’infection par le VIH, l’amélioration de l’efficacité de ces campagnes de prévention en particulier pour les populations les plus exposées reste d’actualité en raison des caractéristiques de cette épidémie et de son impact sur la santé publique ; -la mise en œuvre du plan psychiatrie et santé mentale annoncé en avril 2005 ; -la mise en œuvre de la stratégie nationale de contraception ; En matière de santé environnementale l’augmentation des valeurs des indicateurs retenus en vue de la réduction des expositions des populations à certains risques environnementaux témoignent, ces premières années de montée en charge, principalement du renforcement de la surveillance et du dépistage. Les progrès suivants ont été apportés en 2006 : -le dispositif expérimental de surveillance des intoxications au monoxyde de carbone a été étendu à toutes les régions en France ;
 
@@ -250,7 +243,6 @@ L’année 2006 a également vu : -la tenue des états-généraux de l’Alcool 
 - INDICATEUR 6.2 : Pourcentage des jeunes de 18 à 24 ans ayant utilisé un préservatif lors de leur dernier rapport.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 204 Santé publique et prévention 15 -->
 
 - INDICATEUR 6.3 : Taux de reconnaissance des campagnes de prévention SIDA par les publics cibles.
 
@@ -267,7 +259,6 @@ L’année 2006 a également vu : -la tenue des états-généraux de l’Alcool 
 - INDICATEUR 7.5 : Indicateur sur la fonction de coordination de l’InCA.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Santé publique et prévention Programme n° 204 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -314,7 +305,6 @@ L’année 2006 a également vu : -la tenue des états-généraux de l’Alcool 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 204 Santé publique et prévention 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -343,7 +333,6 @@ L’année 2006 a également vu : -la tenue des états-généraux de l’Alcool 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Santé publique et prévention Programme n° 204 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -362,7 +351,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 204 Santé publique et prévention 19 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -381,7 +369,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Santé publique et prévention Programme n° 204 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -417,7 +404,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 204 Santé publique et prévention 21 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -457,7 +443,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Santé publique et prévention Programme n° 204 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -491,7 +476,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 204 Santé publique et prévention 23 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -518,7 +502,6 @@ Action n°03 (69,38%)
 Action n°04 (3,65%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Santé publique et prévention Programme n° 204 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -555,7 +538,6 @@ Action n°04 (3,65%)
 - Structuration en actions Les constats mentionnés, en particulier par le Haut comité de la santé publique, quant au paradoxe de la santé en France, - une mortalité et une morbidité relativement élevées, notamment avant 65 ans malgré un système de soins des plus performants - relèvent au premier chef d’une politique de prévention. Ils montrent que les faiblesses de la situation française tiennent pour une grande part au déséquilibre entre soins et prévention, cette dernière n’ayant pas fait l’objet d’investissements et de développements suffisants. Ces faiblesses impliquent un besoin de renforcer les fonctions et instruments de pilotage de la politique de santé publique, besoin pris notamment en compte par la LPSP. La France partage également avec la plupart des pays industrialisés une situation démographique caractérisée par le vieillissement de la population, induisant la nécessité d’actions de prévention visant à retarder les conséquences des maladies chroniques et des maladies du grand âge (augmenter l’espérance de vie en bonne santé). Pour répondre à cet enjeu de renforcement de la prévention, le programme est articulé en quatre actions correspondant aux besoins d’élaborer, de piloter et d’évaluer la politique de santé publique, d’agir sur les comportements individuels et collectifs, d’entreprendre des actions de prévention des maladies présentant une mortalité et une morbidité élevées, d’améliorer la qualité de vie des malades et de lutter contre les handicaps. Cette politique s‘inscrit dans une perspective de pluri-annualisation des actions de santé, de mobilisation et de responsabilisation de l’ensemble des acteurs sur les enjeux de santé publique et l’évolution indispensable des pratiques et des comportements. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 204 Santé publique et prévention 25 -->
 
 ACTION n° 01 : Pilotage de la politique de santé publique
 
@@ -566,7 +548,6 @@ ACTION n° 03 : Pathologies à forte morbidité/mortalité
 ACTION n° 04 : Qualité de la vie et handicaps
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Santé publique et prévention Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -596,7 +577,6 @@ L’objectif n’a pas été maintenu dans le PAP 2007 compte tenu d’une part,
 Commentaires techniques : La participation effective des représentants d’usagers du système de santé (associations agréées) est mesurée par la présence effective dans les instances concernées : Au niveau national, 16 instances ou agences pour lesquels les textes prévoient des représentants d’usagers ont été recensés. Sur les 74 sièges à pourvoir dans ces instances (50 sièges de titulaires et 24 suppléants), 70 sièges sont pourvus : soit un taux de désignation de 94.5%. Le taux de participation effective, sur 13 instances ayant répondu, est estimé à 78.7%. Au niveau régional, au moins 10 instances ont été recensées pour chaque région. La remontée des informations à ce jour ne permet pas d’afficher le taux de participation. L’estimation qui a été faite est voisine du taux national (76 %) si l’on exclut les instances hospitalières pour lesquelles les données ne sont pas disponibles sur 2006.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Santé publique et prévention 27 -->
 
 Le taux de participation demande un recueil d’information encore difficile à réaliser de manière exhaustive au niveau des instances hospitalières. L’année 2006 a été caractérisée par l’augmentation du nombre de demandes d’agrément au niveau régional et des avis émis par la Commission nationale d’agrément (CNA), la mise en place du  financement des formations des représentants d’usagers (financement du Collectif Inter associatif Sur la Santé (CISS) national et des CISS régionaux) et la  mise en place du congé de représentation.
 
@@ -613,7 +593,6 @@ Commentaires techniques : Cet indicateur n’a pas été retenu dans le PAP 2007
 La loi du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé a créé un dispositif d’agrément des associations qui assurent la représentation des personnes malades et des usagers du système de santé (article L1114-1 du code de la santé publique) dans les instances de santé publique et hospitalières, modifié par la loi du 9 août 2004 relative à la politique de santé publique. Les pouvoirs publics ont souhaité accroître l’implication des citoyens dans la définition, la mise en œuvre et le suivi de la politique de santé publique, pour atteindre un haut niveau de participation des représentants des usagers dans les structures de pilotage de la politique de santé publique. De nombreuses instances de santé publique et plusieurs agences sanitaires ont intégré des usagers du système de santé dans la composition de leur conseil d’administration ou conseil d’orientation. Ces résultats montrent une désignation effective des représentants d’usagers dans les instances auxquelles ils doivent participer et une montée en puissance des dispositifs. Le rapprochement du taux de participation avec le taux de désignation permettrait une meilleure approche du sujet. Ce point sera approfondi en vue du PLF 2008. Les associations, pour lesquelles des financements sont demandés en année N+1 font automatiquement l’objet d’évaluation de leurs activités au titre de l’année antérieure. Les dispositifs d’évaluation devront s’intégrer par la suite dans les conventions pluriannuelles.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Santé publique et prévention Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 3 : Améliorer la connaissance de l’état de santé de la population en réduisant les délais de traitement par l’Institut national de la santé et de la recherche médicale (INSERM) des certificats de décès (du point de vue du citoyen)
 
@@ -655,7 +634,6 @@ Commentaires techniques : Compte tenu de la nouvelle méthodologie de comptage r
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Santé publique et prévention 29 -->
 
 Commentaires techniques : Enquête réalisée selon une méthodologie probabiliste (comme le Baromètre), mais sur un échantillon beaucoup plus réduit : 3 200 interviews (Baromètre 2005 = 30 514). Les intervalles de confiance à 95 % sont plus étendus d'autant plus que les résultats concernent des sous-échantillons. Comme il est indiqué supra, la prévalence du tabagisme des jeunes demeure problématique. Les efforts doivent se poursuivre.
 
@@ -672,7 +650,6 @@ Commentaires techniques : Cet indicateur a été abandonné dans le PAP 2007. Il
 Les indicateurs du PAP 2006 ont été déterminés de manière à mettre l’accent sur les 3 axes majeurs de la lutte contre les pratiques addictives (alcool, tabac, drogues). Les crédits afférents à ces déterminants de santé ont été rattachés en 2006 au PAP Drogues et Toxicomanies. Parce que le pilotage de la politique conduite sur ces trois déterminants incombe, en termes de santé publique, à la Direction générale de la Santé, le directeur, responsable du programme, a porté néanmoins l’objectif. L’objectif « alcool » est de faire diminuer la consommation globale, qui impacte les consommations problématiques, conformément à l’objectif n°1 de la Loi relative à la politique de santé publique (LPSP) (diminuer de 20% la consommation annuelle moyenne d’alcool par habitant de 15 ans et plus). Les résultats 2006 ne sont pas encore disponibles. L’objectif « tabac » est de diminuer la prévalence du tabagisme quotidien en population générale par sexe et par âge. La baisse de la prévalence du tabagisme chez les hommes et les femmes adultes est plus que conforme aux objectifs. En revanche, la baisse prévue de la prévalence du tabagisme des jeunes n’est pas atteinte. L’une des explications possibles peut être recherchée dans le moratoire décidé sur l’augmentation du prix du tabac. L’évolution de la prévalence du tabagisme des jeunes est problématique. Plusieurs éléments peuvent conduire à contrer cette évolution : respect de l’interdiction de vente de tabac aux mineurs, application effective de l’interdiction de fumer dans les lieux à usage collectif notamment scolaire et poursuite de la politique offensive d’augmentation du prix du tabac.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Santé publique et prévention Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 5 : Réduire l’exposition des populations à certains risques environnementaux (du point de vue du citoyen)
 
@@ -699,7 +676,6 @@ Commentaires techniques : 1.615 affaires d'intoxications au CO survenues en 2006
 Le rendement du dépistage du saturnisme infantile diminue régulièrement en France depuis qu’il est mesuré. Il était estimé à 24 % en 1995. Cette baisse est liée en partie à une diminution de la prévalence, liée elle-même à une diminution des expositions. Elle peut aussi être liée à un élargissement du dépistage vers des groupes d’enfants à prévalence plus faible que précédemment. Le rendement du dépistage ne peut ainsi être un indicateur correct d’une réduction de l’exposition. Il mesure plutôt l’efficacité du ciblage du dépistage. Cette donnée ne peut refléter qu’en partie l’effort réalisé par les différents acteurs pour améliorer le dépistage du saturnisme en France.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Santé publique et prévention 31 -->
 
 L'accroissement des affaires d’intoxication au CO signalées en 2006 est lié à l'extension et l'amélioration du recueil sur le territoire national. L’effet d'une augmentation réelle d'incidence des intoxications au CO ne peut être apprécié que par une analyse plus fine réalisée sur les départements ayant une stabilité de recueil d'information depuis le démarrage du nouveau dispositif. L'antériorité de ce recueil n'est pas encore assez importante pour analyser une tendance. L'augmentation du nombre d'affaires recueillies en 2006 est un signe positif d'extension et de dynamisation du système de surveillance, utile à la prévention -particulièrement des récidives-, qu'il convient encore d'appuyer, notamment dans les régions les plus touchées. La montée en puissance et la meilleure couverture nationale du nouveau dispositif de surveillance de 2005 à 2006 pourraient encore "masquer" pendant 2 ou 3 ans - et tant que le recueil n'est pas stabilisé - d'éventuels effets bénéfiques des politiques de prévention et d'information conduites. OBJECTIF n° 6 : Renforcer l’adoption de comportements de prévention du VIH/SIDA (du point de vue du citoyen)
 
@@ -741,7 +717,6 @@ Commentaires techniques : Quatre raisons ont motivé la suppression de ces indic
 - un nouvel indicateur plus pertinent a été proposé concernant le nombre de contaminations récentes parmi les nouveaux diagnostics d’infection par le VIH (inférieur à 6 mois).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Santé publique et prévention Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p032-t154 pages=32 -->
 - **Titre** : INDICATEUR 6.3 : Taux de reconnaissance des campagnes de prévention SIDA par les publics cibles.
@@ -768,7 +743,6 @@ Commentaires techniques : L’estimation du taux de participation au dépistage 
 - Le taux de participation au programme de dépistage du cancer du sein présenté ici ne concerne que la population qui se fait dépister dans le cadre du programme. Il est mesurable chaque année, ce qui permet de suivre sa progression.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Santé publique et prévention 33 -->
 
 - Le taux de couverture du dépistage du cancer du sein dans la population cible concerne la population qui a eu recours au dépistage, que ce soit de façon spontanée ou opportuniste (hors programme) ou de façon organisée (dans le cadre du programme). L’estimation du taux de couverture est beaucoup plus difficile à effectuer et encore plus sur une base périodique dans le cadre d’un suivi annuel. Son estimation peut être entachée d’erreur notamment car il malaisé pour l’assurance maladie de faire la distinction entre mammographie de dépistage et mammographie de diagnostic mais aussi parce que certaines femmes peuvent à la fois recourir au dépistage organisé dans le cadre du programme et au dépistage spontané.
 
@@ -805,7 +779,6 @@ Commentaires techniques : * : les chiffres 2006 ne sont pas connus définitiveme
 Commentaires techniques : L’indicateur a été abandonné au PLF 2007. Il était davantage un indicateur de moyens et de suivi d’une planification initiale que de performance de l’action publique.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Santé publique et prévention Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p034-t154 pages=34 -->
 - **Titre** : INDICATEUR 7.5 : Indicateur sur la fonction de coordination de l’InCA.
@@ -824,7 +797,6 @@ Cet objectif fait référence explicitement à la participation de la population
 - de dépister les cancers à un stade plus précoce de la maladie. L’indicateur de coût nous permet d’avoir une donnée de base sur le coût d’une femme dépistée dans le cadre du programme national, l’objectif étant que ce coût soit inférieur au coût minimal estimé à 40 euros pour une femme dépistée dans le cadre du dépistage individuel qui ne bénéficie pas d’une double lecture des clichés ne présentant pas d’anomalies à la première lecture. L’objectif à moyen terme de réduire les coûts unitaires par un taux de dépistage organisé accru et par un fonctionnement et une organisation optimisés des structures de gestion, notamment des petits départements, est confirmé.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 35 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -866,7 +838,6 @@ Cet objectif fait référence explicitement à la participation de la population
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p036-t170 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -896,7 +867,6 @@ Cet objectif fait référence explicitement à la participation de la population
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 37 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -941,7 +911,6 @@ Les dépenses de fonctionnement courant se sont élevées à 6.354.124 € en 20
 Des crédits à hauteur de 5.991.910 € correspondent à une fraction de la subvention à l’INPES, le reste étant ventilé sur les trois autres actions (voir détail dans la partie “ opérateurs ”). 300 000 € ont été versés à l’Office national d’indemnisation des accidents médicaux (ONIAM).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p038-t150 pages=38 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -970,7 +939,6 @@ Des actions de soutien et de partenariat ont été menées pour relayer la polit
 - Le soutien au programme de recherche « Avenir 2005 » Le programme Avenir 2005 a été financé à hauteur de 0,1 M€ (AE et CP), au delà de la prévision initiale, et par anticipation sur une partie du financement prévu en 2007. La qualité des projets a pu justifier l’effort ainsi consenti par le ministère. Le programme « Avenir » dans sa globalité représente 0,33 M€ en pluriannuel (AE et CP), dont le financement sera réparti en fonction de l'avancement du projet. Les dépenses relatives à l'étude INSERM sur les effets des THS et le risque de cancer du sein ont été repoussées à 2007 et 2008 et l’annulation en 2006 du projet de lancer une nouvelle cohorte sur les effets des THS ont permis dans le cadre de la fongibilité de réorienter 200 000 euros.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 39 -->
 
 Opérations relatives aux inégalités de santé : En 2006, 10 M€ étaient prévus au titre des services déconcentrés et 0,585 M€ au titre de l’administration centrale. 12 M€ ont été consacrés aux actions de lutte contre les inégalités de santé, soit une légère sur-exécution budgétaire. Les crédits ont été affectés à 95% en région et 5% en administration centrale. Au total, 82% des crédits de la sous-action ont été consacrés à cette thématique qui constitue l’un des objectifs prioritaires de la loi relative à la politique de santé publique du 9 août 2004. 11,4 M€ ont été utilisés, au niveau régional, pour le financement des programmes régionaux pour l’accès à la prévention et aux soins des personnes les plus démunies (PRAPS), soit 14 % de plus que le budget prévu. Ces crédits ont été consacrés :
 
@@ -994,7 +962,6 @@ Opérations relatives aux inégalités de santé : En 2006, 10 M€ étaient pr�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1036,7 +1003,6 @@ Ces crédits de 7.187.155 € correspondent à une fraction de la subvention à 
 L’exécution budgétaire en 2006 a été marquée par le transfert des crédits (18,061 M€) consacrés aux actions sur les déterminants de santé Alcool, Tabac et Autres pratiques à risques sur le programme 136 « Drogue et Toxicomanie » de la MILDT, à la suite d’un amendement parlementaire.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 41 -->
 
 Traumatismes par accident et violence : 3.502.008 euros étaient prévus au PAP 2006 pour la mise en œuvre du plan national de lutte pour limiter l’impact de la violence, qui constitue l’un des cinq plans stratégiques prévus par la loi du 9 août 2004 relative à la santé publique, ainsi que 253.787 € au titre du matériel de prévention dans le cadre de la promotion de la sécurité routière. Au total, 1.332.749 euros ont été consacrés à cette sous-action, soit un taux d’exécution de l’ordre de 40% qui s’explique par le fait que le plan national n’a pas été annoncé avant la fin de l’année 2006 et par conséquent que toutes les actions prévues n’ont pu être lancées. Les crédits sont répartis à 63% en services déconcentrés et 37% au niveau central. En services déconcentrés, 840.913 euros ont été utilisés pour l’achat de kits de prélèvement sanguins pour les forces de l’ordre et pour des actions locales expérimentales sur les réseaux de prise en charge des victimes, la formation des professionnels et l’information du public. En administration centrale, 491.836 euros ont été mobilisés pour financer des recherches sur les relations entre la violence et la santé et des actions permettant d’améliorer la prévention, le repérage et la prise en charge des victimes de violences. Des actions d’information du public et de formation des professionnels ont également été financées. Nutrition et santé : 3.456.371 € étaient prévus pour le plan national nutrition santé et la mise en œuvre du programme d’actions contre les maladies cardio-vasculaires au niveau national mais aussi par des actions de proximité. Les crédits consommés s’établissent 2.960.269 €, dont 2.458.302 € consommés au niveau des services déconcentrés et 501.967 € consommés au niveau central. Les conventions pluriannuelles en cours ont été honorées à hauteur de 255.000 € et 246.967 € de crédits ont été utilisés pour subventionner des associations développant des référentiels ou des expérimentations d’éducation nutritionnelle. 40 000 € qui avaient été mis en priorité 2 ont fait l’objet d’une réserve de précaution et ces crédits n’ont pas été utilisés pour la nutrition. La part de la dotation attribuée aux services déconcentrés sur le programme SPP correspondant aux aspects de la santé environnementale (dont le travail) s’est élevée à 2.044.345 € pour les actions de prévention des risques sanitaires environnementaux. Ces crédits ont permis l’extension effective des deux dispositifs de surveillance des intoxications au monoxyde de carbone et du saturnisme. Ils ont également contribué au développement d’actions de prévention et d’éducation pour la santé dans ce domaine ainsi que pour certains risques environnementaux liés aux comportements (ex : prévention des risques auditifs liés à l’écoute de musique amplifiée). Monoxyde de carbone La mise en place du nouveau dispositif de surveillance piloté par l’InVS repose sur les services déconcentrés. Elle s'est échelonnée au cours de l'année 2005 et en 2006, l'ensemble des régions sont rentrées dans ce nouveau système. 1.615 affaires ont été enregistrées dans la base informatique correspondant à 3.210 fiches d'intoxiqués renseignées. Cette mise en place s’est accompagnée d’actions de formation et d’information des acteurs de la surveillance (services de secours, établissements hospitaliers, médecins généralistes, SCHS) et de subvention aux Centres anti-poisons qui contribuent au recueil des données médicales. Par ailleurs, comme les années précédentes, les services déconcentrés ont mis en œuvre des actions de communication locales ciblées sur la prévention des intoxications par le monoxyde de carbone en renforcement de la campagne nationale. Elles ont notamment mis l'accent sur la prévention des accidents chez les personnes âgées et les personnes en difficulté sociale. Des régions se sont également impliquées dans des études, à titre d'exemple :
 
@@ -1045,7 +1011,6 @@ Traumatismes par accident et violence : 3.502.008 euros étaient prévus au PAP 
 - évaluation du degré d’information du public sur le risque CO (DRASS Aquitaine).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Lutte contre le saturnisme infantile Pour ce qui concerne le saturnisme, les services déconcentrés ont poursuivi leurs actions d’information, de prévention et de dépistage. Ces actions ont été renforcées par l’impact de la parution en avril 2006 des décrets et arrêtés d’application du nouveau dispositif législatif. En particulier, cette parution a entraîné la fin des zones identifiées par arrêté préfectoral où les mesures préventives étaient rendues obligatoires ; ces dernières ont été étendues à l’ensemble du territoire, constituant une novation dans certains départements. L’effet de cette extension paraît se refléter dans l’accroissement du nombre de dépistages selon de premiers résultats provisoires du système de surveillance des plombémies. Les dépenses de transfert aux collectivités territoriales correspondent à des actions conduites par les services déconcentrés. ACTION n° 03 : Pathologies à forte morbidité/mortalité
 
@@ -1078,7 +1043,6 @@ Les crédits consommés correspondent principalement :
 - à 300.000 € versés à l’InVS pour l’étude de l’imprégnation de la population par certaines substances cancérigènes.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 43 -->
 
 <!-- tableau id=p043-t150 pages=43 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1108,12 +1072,10 @@ Les crédits « Cancer » consommés en administration centrale (hors INCa) s’
 - les actions d’amélioration des pratiques qui ont concerné le financement d’actions destinées à intégrer des bonnes pratiques de repérage et de prise en charge en particulier en médecine de ville : 210 000 € ont ainsi été attribués aux services déconcentrés pour la diffusion des techniques d’intervention brève et de repérage précoce (RPIB). En matière de lutte contre le VIH-Sida, la mise en œuvre par les services déconcentrés des priorités régionales de santé publique s’est traduite par un léger recentrage des crédits sur des publics et des régions prioritaires. 32,1 M€ ont été consacrés à cette action, soit un taux d’exécution budgétaire de 88%. Les crédits déconcentrés représentent 84% du total. 5,2 M€ ont été consacrés, au niveau central, au soutien des associations nationales de lutte contre le VIH/sida, ainsi qu’au financement des interventions associatives en direction des populations prioritaires (migrants et homosexuels), de la population générale et des personnes atteintes par le VIH. La subvention à l’association AIDES représente à elle seule 56 % de ces crédits.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 26,9 M€ ont été utilisés au niveau déconcentré pour subventionner des associations menant des actions de proximité. Le soutien aux associations intervenant en direction des personnes atteintes du VIH/SIDA représente 64% de ces crédits. Il concerne les dispositifs de prise en charge extra-hospitalière (maintien à domicile prévu par la circulaire DGS/DSS/96/10 du 8 janvier 1996, hébergement, réseaux ville hôpital). Les crédits destinés aux interventions des associations en direction des populations prioritaires (migrants et homosexuels et habitants des DFA) et de la population générale ont représenté respectivement 17% et 15% de ces crédits. Les crédits consacrés aux actions de lutte contre les hépatites se sont élevés à 1.633.303 € (dont 924.389 € en services déconcentrés et 708.914 € en administration centrale). Les crédits ont permis de mettre en œuvre le programme national "hépatites virales B et C" au travers d’actions de communication pour l'incitation au dépistage des personnes à risque, du soutien aux associations d'écoute et d'information des personnes atteintes d'une hépatite virale, de prévention des contaminations notamment dans les activités de soins, et d’appui aux actions des réseaux locaux de prise en charge des personnes malades. 212.211 € qui avaient été mis en priorité 2 (pour l’impression et la diffusion du référentiel du parcours de soins des patients hors ALD) n’ont pas été consommés : cette action a été annulée du fait que la Haute Autorité de Santé a reporté la définition des critères d'obtention de l’exonération du ticket modérateur pour les hépatites à fin 2007. Un groupe de travail a néanmoins été mis en place en 2007 et a élaboré des recommandations pour l’amélioration de la prise en charge de l’ensemble des patients entre la ville et l’hôpital. Une subvention à l’INSERM préalablement évaluée à 105.000 € a été versée à hauteur de 95.000 € et deux autres subventions à des associations ont été diminuées (ISM secrétariat, ACT UP). 54.550 € ont été consommés en administration centrale (sur 104.500 € prévus) pour la participation aux objectifs du plan de lutte contre la résistance aux antibiotiques. 550 € ont été utilisés pour la fourniture et la mise à jour d’une banque de données sur les médicaments antibiotiques commercialisés en France et 54.000 € ont servi à participer au financement d’un projet européen de sensibilisation des lycéens au bon usage des antibiotiques (diffusion d’un « pack » éducatif destiné à des élèves de 9 à 16 ans porté par le CHU de Nice : impression du pack à charge de chaque pays). Les 50.000 € non utilisés et réaffectés à d’autres opérations proviennent du report de l’édition du guide « suivi de la consommation des antibiotiques » en raison de la réserve de précaution affectant ces crédits. La montée en charge du plan psychiatrie et santé mentale annoncé en 2005 a conduit à une sur-consommation des crédits. 5,8 M€ étaient inscrits au PAP 2006 pour financer des actions de promotion de la santé mentale et de prévention du suicide. 6,9 M€ ont été consacrés en 2006 à ces actions, soit une sur-exécution budgétaire de l’ordre de 19%. Ce résultat s’explique d’une part, par la volonté des services déconcentrés de s’impliquer plus fortement dans la mise en œuvre d’une politique publique pour laquelle un plan pluriannuel (2005-2008) offre un cadre de lisibilité de l’action et d’autre part, par une légère surconsommation au niveau national. Les crédits sont utilisés à 85% en services déconcentrés. 0,96 M€ ont été consacrés, au niveau central, à la formation de formateurs appelés ensuite à mettre en œuvre des formations au niveau régional (160.000 €), au soutien des associations d’usagers et de famille qui doivent prendre leur place dans les instances de concertation et de décision notamment au bénéfice des 3 grandes associations tête de réseau que représentent la FNAP-PSY, l’UNAFAM et France Dépression (400.000 €), à la recherche, études et conception d’outils (400.000 €). Les crédits utilisés au niveau régional s’élèvent à 5,92 M€ et se répartissent comme suit : environ 40% pour l’aide à la personne et accès au droit, 25% pour l’éducation à la santé, 23% pour les actions de formation, information. Les 12% restant sont consacrés à des actions diverses. 40,3 M€ ont permis le financement des actions recentralisées en application de la loi du 13 août 2004 relative aux libertés et responsabilités locales dans l’ensemble des domaines (19,6 M€ pour le financement des structures habilitées pour la lutte contre tuberculose ; 14,1 M€ vaccinations ; 6,6 M€ infections sexuellement transmissibles). Ces crédits ont permis d’assurer le financement des structures habilitées pour lutter contre les pathologies recentralisées. Chaque département (DDASS) qui a repris la gestion des compétences a ainsi habilité en moyenne 2 structures (centres hospitaliers, centres de santé) pour assurer la gestion des dispositifs de lutte. Amélioration de la santé bucco-dentaire des personnes handicapées (dispositif pilote comportant : la construction d’un site internet mettant en relation les familles et associations de personnes handicapées, les établissements spécialisés dans l’accueil de ces personnes et les chirurgiens-dentistes intervenant dans ce domaine ; la formation des personnels et la mise en place de protocoles de soins d’hygiène bucco-dentaire dans 50 établissements accueillant 2.000 personnes handicapées). Cette opération fait l’objet d’une convention passée en 2006 entre la DGS et une association, l’ASPBD, pour un montant total de 215.000 €. Le premier versement, d’un montant de 120.000 €, correspondant à la première phase de l’action, a été effectué au troisième trimestre 2006. Le reste de la subvention, soit 95.000 € fait l’objet d’un report de CP et sera versé en 2007 au moment de la réalisation de la deuxième phase de l’action et de la remise du rapport final. Cette action est actuellement en cours et représente en 2006 une consommation de 215.000 € d’AE et 120.000 € de CP. Enquête épidémiologique sur l’état de santé bucco-dentaire des enfants de 6 et 12 ans (à partir d’un échantillon national représentatif des enfants scolarisés appartenant à ces classes d’âge). Cette enquête a fait l’objet d’une convention entre la DGS et une association, l’UFSBD, pour un montant total de 120.000 €. En 2006, 80.000 € de CP, représentant le solde de la subvention, ont été versés. Le rapport final de l’enquête a été remis en novembre 2006. Les services déconcentrés ont participé à des actions de prévention à hauteur de 126.400 € (principalement des actions d’éducation à la santé et de dépistage) réalisées par des associations locales, conjointement avec les caisses nationales d’assurance maladie (CNAMTS, MSA, RSI). ACTION n° 04 : Qualité de la vie et handicaps
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 45 -->
 
 <!-- tableau id=p045-t382 pages=45 -->
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -1140,7 +1102,6 @@ Les crédits « Cancer » consommés en administration centrale (hors INCa) s’
 Ces crédits de 2 249 815 €  correspondent à une part de la subvention à l’INPES, le reste de la subvention est ventilée sur les trois autres actions (voir détail dans la partie “ opérateurs ”).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p046-t150 pages=46 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1161,7 +1122,6 @@ La santé périnatale et les problèmes liés à la reproduction et au développ
 - 879.957 € pour de le développement du plan pour l’amélioration de la qualité de vie des personnes atteintes de maladies chroniques ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 47 -->
 
 - 648.122 € pour les maladies liées au vieillissement, douleur et soins palliatifs ;
 
@@ -1184,7 +1144,6 @@ La santé périnatale et les problèmes liés à la reproduction et au développ
 - Alzheimer et maladies apparentées (158.587 €).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Santé publique et prévention Programme n° 204 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -1224,7 +1183,6 @@ La santé périnatale et les problèmes liés à la reproduction et au développ
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 204 Santé publique et prévention 49 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1255,7 +1213,6 @@ La loi relative à la politique de santé publique du 9 août 2004 a précisé e
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Santé publique et prévention Programme n° 204 OPÉRATEURS PLR 2006 -->
 
 ## DÉPENSES DE L’OPÉRATEUR
 
@@ -1303,7 +1260,6 @@ Le montant total des dépenses 2006 s’établit à 97.676 K€ soit un taux d�
 - La part très limitée des dépenses consacrées au fonctionnement courant de l’établissement (dépenses dites de structure) qui sont de l’ordre de 3,6 % des dépenses totales (4,86 % en 2004 et 3,52 % en 2005). Elles sont en progression de 19,6 % par rapport à 2005. Cette hausse est notamment due au développement de fonds documentaire de l’établissement, aux prestations d’assistance à maîtrise d’ouvrage liées au SDSI, aux frais de déplacements et de missions du personnel et des experts, aux travaux d’entretien et de réparation, et à l’augmentation des loyers, charges locatives, primes d’assurances. L’écart constaté par rapport aux prévisions de dépenses 2006 s’explique essentiellement par la non exécution des dotations aux amortissements liées à la mise en place du SDSI. En effet, la mise en place du SDSI nécessitant un travail préalable de mise à plat des processus et de rédaction des cahiers des charges, les investissements à réaliser dans le cadre de la mise en œuvre de ce projet n’ont pas eu lieu en 2006 et sont prévus en 2007.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 204 Santé publique et prévention 51 -->
 
 - La part importante des dépenses d’intervention (87,6 % des dépenses totales), et leur concentration sur les comptes 623 (achats d’espace, impressions, réalisation de campagnes et support de communication pour 50.991 K€ soit 59,6 % des dépenses d’intervention), et 657 (subventions pour 20.310 K€, soit 23,7 % des dépenses d’intervention). En effet, on constate une progression de l’activité de l’établissement sur l’ensemble des actions LOLF et des services notamment :
 
@@ -1346,7 +1302,6 @@ Le montant total des dépenses 2006 s’établit à 97.676 K€ soit un taux d�
 - - Les outils de formation Alzheimer et éducation du patient (0,5 M€) ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Santé publique et prévention Programme n° 204 OPÉRATEURS PLR 2006 -->
 
 - - L’enquête EDUPEF d’état des lieux des programmes d’éducation du patient proposés aux personnes atteintes de maladies chroniques et l’enquête sur les besoins et les attentes des patients atteints de maladies chroniques dans le cadre de la relation avec leur médecin (0,2 M€) ;
 
@@ -1359,7 +1314,6 @@ Le montant total des dépenses 2006 s’établit à 97.676 K€ soit un taux d�
 - - Le développement du site INPES en lien avec le SDSI (0,2 M€). Par ailleurs, les subventions diverses, initialement imputées sur l’action 4 (politique de santé publique) à hauteur de 0,87 M€ ont été en réalité imputées sur les actions 1, 2 et 3 en fonction de l’objet des projets subventionnés pour 1,5 M€. Enfin, le montant total des dépenses imputées sur l’action déterminant de santé est supérieur au montant initialement prévu (+1,263 M€). En effet, un dépassement a été réalisé sur les programmes alcool, nutrition et traumatismes. L’écart constaté aurait toutefois été plus important si l’établissement avait été en capacité de mieux réaliser son programme sur la santé environnementale, mais cela n’a pas été possible car l’INPES ne disposait pas d’agence de communication sur le sujet. Un marché a été notifié en fin d’année 2006 à cet effet. 2° - Les dépenses de personnel s’établissent à 8.439 K€ (92 % d’exécution budgétaire), en progression de 15 % par rapport à 2005. Cette hausse est notamment due à une politique active de recrutement qui a permis de contenir le taux de vacance de postes, au coût du reclassement dans le quasi statut, et au rattachement en 2006 des pensions civiles des quatre dernières années des fonctionnaires détachés à l’établissement. En effet, les rémunérations des personnels permanents sont en progression de 18 % par rapport à 2005 (4,93 M€ en 2006 contre 4,19 M€ en 2005) et présentent un taux d’exécution budgétaire de 92 % (86 % en 2005). Ceci s’explique notamment par le rattachement en 2006 sur le compte 641 des salaires des agents sous contrat à durée déterminée supérieure à 10 mois d’une part, et par le remplacement en 2006 des agents ayant démissionné en fin d’année 2005 d’autre part. Par ailleurs, les salaires servis au titre du remplacement des agents en congés de maternité ou maladie s’établissent en 2006 à 334.675 €, soit 64 % d’exécution contre 85 % en 2005. Quant aux rémunérations d’experts, elles sont en nette progression et présentent un taux d’exécution de 59 % en 2006 contre 9 % en 2005. Enfin, les charges de sécurités sociale et de prévoyance et les autres charges sociales (médecine du travail, frais de restauration des agents de l’établissement, subvention à l’association Hygée et Panacée …) présentent des taux d’exécution respectivement de 64 % et 89 % et sont en progression par rapport à 2005. 3 ° Les dépenses d’investissement s’établissent à 189 K€ (25 % d’exécution budgétaire) et sont en diminution de 17 % par rapport à 2005. La part la plus importante des dépenses d’investissement prévues en 2006 était liée à la réalisation d’investissements informatiques dans le cadre du SDSI. Cependant, la phase préalable de choix des solutions informatiques s’est poursuivie en 2006. Il a en effet été nécessaire d’approfondir et préciser les besoins des utilisateurs afin d’engager efficacement les procédures d’achat. 4° Les recettes s’établissent à 99.097,6 K€ soit 102 % d’exécution budgétaire. Les postes dont la progression résulte mécaniquement de l’arbitrage budgétaire avec les autorités de tutelle sont la subvention État (+23 %) et la dotation assurance maladie (+24 %). L’écart constaté par rapport aux prévisions 2006 au niveau de la subvention de l’Etat correspond à la réserve prudentielle de 0,8 M€ qui n’a pas été libérée.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 204 Santé publique et prévention 53 -->
 
 La dotation de l’Assurance maladie d’un montant de 66.152.900 € a été notifiée pour le montant prévu. Les autres ressources qui affichent un écart important par rapport aux prévisions 2006 sont :
 
@@ -1374,7 +1328,6 @@ La dotation de l’Assurance maladie d’un montant de 66.152.900 € a été no
 L’Institut National du Cancer (INCa) a une mission générale de coordination des actions de lutte contre le cancer comportant notamment : la définition de référentiels de bonnes pratiques en cancérologie et de critères d’agrément des établissements pratiquant la cancérologie ; l’information des professionnels et du public ; la coordination et le développement de l’effort de recherche sur le cancer ; l’expertise. L’INCa est constitué, dans des conditions prévues par le décret n°2005-419 du 3 mai 2005, sous forme d’un groupement d’intérêt public sans limitation de durée entre l’État et les différents acteurs de la lutte contre le cancer (caisses nationales d’assurance maladie, INSERM, CNRS, fédérations hospitalières et associations de patients). L’État est représenté par le ministère de la santé et des solidarités (DGS, DHOS, DSS) et par le ministère de la recherche. L’INCa est doté d’un agent comptable désigné par arrêté du ministre chargé du budget. L’INCa se rattache à l’action n°3 du programme 204 Santé publique et prévention (Pathologies à forte morbidité / mortalité, sous action 3-4 : cancer). Dans ce cadre général, une convention lie la DGS et l’INCa en matière de dépistage des cancers, avec pour objectif partagé : la généralisation à l’ensemble du territoire national des dépistages des cancers du sein et du colon, l’augmentation de la participation des personnes invitées au dépistage organisé des cancers du sein et du colon, l’amélioration de la qualité du dépistage organisé, la réduction des inégalités de santé en permettant un accès équitable au dépistage des cancers.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Santé publique et prévention Programme n° 204 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p054-t150 pages=54 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1425,7 +1378,6 @@ L’Institut National du Cancer (INCa) a une mission générale de coordination 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 204 Santé publique et prévention 55 -->
 
 <!-- tableau id=p055-t141 pages=55 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1451,7 +1403,6 @@ L’Institut National du Cancer (INCa) a une mission générale de coordination 
 [^1]: [1] comprenant personnels propres + personnels mis à disposition de structures extérieures à l’INCa. ANALYSE DES RÉSULTATS
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Santé publique et prévention Programme n° 204 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1496,7 +1447,6 @@ Qualité de la vie et handicaps
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 204 Santé publique et prévention 57 -->
 
 ## DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -1531,14 +1481,12 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Le programme bénéficie de la ventilation des dépenses du programme « Conduite et soutien des politiques sanitaires et sociales », mission « Solidarité et intégration », selon les clés explicitées dans ce programme. Pour mémoire, les dépenses de l’action “ Soutien de l’administration sanitaire et sociale ” et celles de l’action “ Gestion des politiques sanitaires ” sont déversées dans les programmes de politique publique au prorata des ETP travaillés. Les dépenses de personnel, pour des raisons explicitées dans la présentation du programme « Conduite et soutien », sont répartis analytiquement entre les différents programmes de politique publique de la mission « Santé » en fonction des organigrammes réels des services centraux et déconcentrés. A l’intérieur du programme, ces dépenses sont réparties au prorata des montants de dépenses exécutées par action. Cette clé a été modifiée dans le cadre du PLF 2007 pour retenir une répartition en fonction des effectifs, en application d’une recommandation du comité interministériel d’audit des programmes (CIAP). Les dépenses d’état major et de statistiques, d’études et de recherche sont réparties, sauf affectation directe, au prorata des montants de dépenses exécutées par action. La subvention au GIP Esther est affectée à l’action “Pathologie à forte morbidité/mortalité“ du programme.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Santé publique et prévention Programme n° 204 ANALYSE DES COÛTS PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
 La sous-exécution budgétaire relative du programme (12,7 M€ soit 5,3 % en dessous de la prévision) est contrebalancée en grande partie par un surcroît, par rapport à la prévision, de déversement depuis le programme « conduite et soutien des politiques sanitaires et sociales » (+ 9,9 M€), dû pour l’essentiel à la forte augmentation de la subvention versée au GIP ESTHER (+ 6,1 M€).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 204 Santé publique et prévention 59 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1568,7 +1516,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts directs comprennent presque exclusivement des charges ayant donné lieu à décaissement (interventions et fonctionnement). Le déversement externe obéit aux mêmes règles que celles appliquées aux dépenses.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 Offre de soins et qualité du système de soins Programme n° 171 61 -->
 
 ## PROGRAMME 171
 
@@ -1587,7 +1534,6 @@ Les coûts directs comprennent presque exclusivement des charges ayant donné li
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Offre de soins et qualité du système de soins Programme n° 171 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1600,7 +1546,6 @@ Les coûts directs comprennent presque exclusivement des charges ayant donné li
 (*) Jean Castex n’est plus responsable du Programme 171 “ Offre de soins et qualité du système de soins ”, cette fonction étant désormais exercée depuis le 21 septembre 2006 par Annie PODEUR. Le Programme “ Offre de soins et qualité du système de soins ” est né du double souci d’un pilotage stratégique de l’organisation de l’offre de soins et d’un accompagnement des réformes hospitalières. En 2006, les politiques publiques afférentes au programme se sont concentrées sur la formation des étudiants effectuant des études médicales au sens large (médecine, pharmacie et odontologie) ainsi que sur le pilotage d’opérateurs, notamment les Agences régionales de l’hospitalisation (ARH). Les actions mises en œuvre au titre de la formation des étudiants de médecine ont traduit le souci de maintenir à un haut niveau de qualité les cursus de formation des internes, notamment dans le cadre des stages obligatoires effectués à l’extérieur des structures hospitalières de rattachement (stages extrahospitaliers et stages pratiques chez un médecin généraliste agréé). Des actions de recherche et de sensibilisation à la recherche médicale ont tout autant été mises en place grâce à l’année-recherche, dispositif offert à l’ensemble des internes dans le cadre d’un DEA ou d’un Master. De plus, la qualité du processus de recrutement et de sélection des internes a constitué un autre volet important du programme avec l’organisation et le déroulement de l’examen classant national. Enfin, la mise en place en 2006 d’un stage de sensibilisation à la médecine générale pour les externes de 4ème et 5ème année de médecine apparaît comme le dernier élément fort en faveur de la qualité et l’accessibilité de notre système de soin. Le pilotage des opérateurs rattachés au Programme “ Offre de soins et qualité du système de soins ” constitue le deuxième volet phare des politiques publiques afférentes à l’offre de soins financées sur des crédits d’Etat. Les subventions pour charge de service public versées aux Agences régionales de l’hospitalisation (ARH), à l’Agence technique pour l’information sur l’hospitalisation (ATIH) et au Groupement d’intérêt public – Carte de professionnel de santé (GIP-CPS) ont ainsi contribué à l’accompagnement des réformes hospitalières et au soutien de l’offre de soin au sens large. Se situant au cœur d’un vaste processus de réformes hospitalières, les ARH se sont vu confier de nouvelles missions (SROS de 3ème génération, contractualisation par objectifs, mise en œuvre de la tarification à l’activité ou T2A, gouvernance) qui ont fait apparaître des besoins nouveaux dont les incidences financières ont été en très grande partie prises en charge par les crédits du programme. Parallèlement, l’ATIH qui œuvre à la sécurisation des informations produites et à l’analyse des résultats dans le cadre de la T2A a vu ses moyens financiers stabilisés compte tenu des ressources importantes que requiert cette mission ; la fiabilisation des données d’études de coût du champ MCO (Médecine Chirurgie Obstétrique), le développement des études relatives aux autres champs de l’activité hospitalière et la mise en place de la convergence tarifaire entre le secteur public et privé seront de nature à consolider l’accompagnement financier de cet opérateur. Rétrospectivement, l’exécution 2006 a conforté les choix stratégiques du responsable de programme en faveur d’un pilotage stratégique des réformes hospitalières et de la qualité de la formation des futurs médecins. Si certains aménagements pourront intervenir à l’avenir, notamment en ce qui concerne le périmètre des objectifs et/ou indicateurs, la pertinence d’un programme consacré à l’offre de soins semble se confirmer après une année de gestion en forme LOLF.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 171 Offre de soins et qualité du système de soins 63 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1619,7 +1564,6 @@ Agences régionales de l’hospitalisation (ARH)
 - INDICATEUR 3.1 : Taux de satisfaction, mesuré à un an et à dix ans après la fin des études, relatif aux diverses modalités de stages extrahospitaliers de troisième cycle (année recherche, autres stages d’internat extrahospitaliers, stages chez le praticien)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Offre de soins et qualité du système de soins Programme n° 171 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1664,7 +1608,6 @@ Agences régionales de l’hospitalisation (ARH)
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 Offre de soins et qualité du système de soins CRÉDITS DU PROGRAMME Programme n° 171 65 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1691,7 +1634,6 @@ Agences régionales de l’hospitalisation (ARH)
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Offre de soins et qualité du système de soins Programme n° 171 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1709,7 +1651,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 Offre de soins et qualité du système de soins CRÉDITS DU PROGRAMME Programme n° 171 67 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1727,7 +1668,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Offre de soins et qualité du système de soins Programme n° 171 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p068-t237 pages=68 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1762,7 +1702,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 Offre de soins et qualité du système de soins CRÉDITS DU PROGRAMME Programme n° 171 69 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1792,7 +1731,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Offre de soins et qualité du système de soins Programme n° 171 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1816,7 +1754,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 171 Offre de soins et qualité du système de soins 71 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1840,7 +1777,6 @@ Action n°02 (1,69%)
 Action n°03 (31,90%)
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Offre de soins et qualité du système de soins Programme n° 171 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1863,7 +1799,6 @@ Action n°03 (31,90%)
 - Action 2 : Accessibilité de l’offre de soins. Une action de soutien (action 3), regroupant les moyens de fonctionnement spécifiques de la DHOS et les subventions pour charges de service public aux opérateurs.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 171 Offre de soins et qualité du système de soins 73 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -1874,7 +1809,6 @@ ACTION n° 02 : Accessibilité de l’offre de soins
 ACTION n° 03 : Soutien
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Offre de soins et qualité du système de soins Programme n° 171 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1895,7 +1829,6 @@ Le pilotage par la performance des ARH a connu, en 2006, deux avancées majeures
 ARH Bourgogne : 8 objectifs sur 13 du contrat ont été pleinement atteints (62%) 86% des indicateurs du tableau de bord de pilotage ont été renseignés. ARH Bretagne : 6 objectifs sur 10 du contrat ont été pleinement atteints (60%) 91% des indicateurs du tableau de bord de pilotage ont été renseignés. ARH Limousin : 8 objectifs sur 12 du contrat ont été pleinement atteints (67%) 85% des indicateurs du tableau de bord de pilotage ont été renseignés. ARH Lorraine : 4 objectifs sur 10 du contrat ont été pleinement atteints (40%) 74% des indicateurs du tableau de bord de pilotage ont été renseignés. ARH Provence -Alpes -Côte d’azur : 7 objectifs sur 10 du contrat ont été pleinement atteints (70%) 65% des indicateurs du tableau de bord de pilotage ont été renseignés. Pour les cinq agences expérimentatrices considérées globalement : 33 objectifs sur 55 du contrat ont été pleinement atteints (60%) 80% des indicateurs du tableau de bord de pilotage ont été renseignés.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 171 Offre de soins et qualité du système de soins 75 -->
 
 Au-delà des chiffres qui témoignent d’une bonne appropriation de la démarche par les ARH, l’expérimentation a permis, d’un point de vue méthodologique, d’améliorer la procédure d’élaboration et de négociation des contrats et, sur le fond, d’en renforcer la dimension stratégique par une densification des objectifs. - La généralisation des contrats à l’ensemble des agences, du fait de l’ampleur de la démarche, s’est étagée entre juin 2006 et février 2007. La DHOS dispose donc désormais d’un outil complet qui la conforte dans le pilotage et l’évaluation du système de soins mais dont les effets ne se déploieront véritablement qu’en 2007 en raison du calendrier indiqué précédemment. Les dialogues de gestion qui se dérouleront à la fin de l’année 2007 permettront d’évaluer les résultats de la première année de généralisation de la contractualisation Etat-ARH et le degré d’atteinte des objectifs dont le contenu a été, au demeurant, rehaussé (renforcement des objectifs liés à la maîtrise des dépenses hospitalières et à l’efficience des établissements en particulier). OBJECTIF n° 2 : Améliorer l’impact de l’évaluation du système de santé (du point de vue du citoyen)
 
@@ -1923,7 +1856,6 @@ Les résultats du taux de suivi des recommandations de la Haute autorité de san
 Commentaires techniques : Les données afférentes au réalisé 2006 seront présentées au PAP 2008, celles-ci n’étant pas disponibles à ce stade. En effet, les cycles de formation universitaires des internes ne permettent pas de connaître au moment de la rédaction du RAP ce taux de satisfaction.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1963,7 +1895,6 @@ Commentaires techniques : Les données afférentes au réalisé 2006 seront pré
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 77 -->
 
 ## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -2028,7 +1959,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2072,7 +2002,6 @@ Les crédits de fonctionnement ouverts effectivement sur cette action ont corres
 Les crédits de fonctionnement réservés à la réalisation d’études et de projets ou à l’achat de prestation se sont élevés à 1 800 495 € en AE et en CP. Ils ont permis le recours à des intervenants extérieurs : consultants en vue d’une aide pour la conduite de différents projets ou experts pour l’assistance à la définition et mise en œuvre des diverses interventions publiques. Enfin, une partie de ces crédits a été destinée à la passation de conventions ou à l’achat de prestations diverses comme la publication au BOAMP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 79 -->
 
 <!-- tableau id=p079-t188 pages=79 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2107,7 +2036,6 @@ L’écart de 13 734 € entre la consommation telle qu’elle ressort de l’ex
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 3 – Enfin, la subvention versée à la Haute autorité de santé s’est élevée à 6.111.534 € en AE et CP. Initialement prévue à hauteur de 9.649.790 € en AE et CP, la subvention de la HAS a été réduite de 3,5 millions d’euros compte tenu du niveau très important du fonds de roulement de la Haute autorité (45 M€) et de ses réserves de trésorerie immédiates (35 M€). Globalement, l’écart entre le montant des crédits inscrits en LFI 2006 sur l’action 1 (70.060.060 €) et le montant des crédits consommés au cours de l’exercice sur cette action (65 376 894 €), soit un écart de 4.683.166 €, s’explique à la fois par le redéploiement d’une partie des crédits de la HAS (cf. supra) vers l’action 3 et les besoins en termes de contentieux ainsi que par l’annulation d’une partie de la réserve de précaution imputée sur cette action. ACTION n° 02 : Accessibilité de l’offre de soins
 
@@ -2141,7 +2069,6 @@ L’écart de 13 734 € entre la consommation telle qu’elle ressort de l’ex
 Les crédits d’intervention de cette action ont couvert les dépenses consacrées au financement du déploiement de la télémédecine. Ces actions ont représenté 1.290.087 € en AE et en CP. Les actions en faveur de la télémédecine sont réalisées dans le cadre des contrats de plan État-Régions. Dans le cadre des contrats de plan État-Régions 2000 – 2006, neuf régions (Bourgogne, Champagne-Ardenne, Basse-Normandie, Haute Normandie, Midi-Pyrénées, Nord Pas-de-Calais, PACA, Pays de la Loire et Poitou-Charentes) mènent des actions de développement de la télémédecine avec le concours financier de l’État. Les types d’actions visant à la promotion du développement des réseaux de télésanté sont les études de faisabilité, l’aide à l’implantation technique, les coûts de mise en œuvre des réseaux, la formation des personnels techniques et des utilisateurs ainsi que l’évaluation et couvrent des champs divers comme la cancérologie, la périnatalité ou le développement de réseaux d’imageries. Des conventions sont établies chaque année entre l’État et les directeurs des établissements hospitaliers concernés par les projets de télémédecine mis en œuvre. Par ailleurs, 387 845 € ont été dépensés au titre des réserves parlementaires.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 81 -->
 
 <!-- tableau id=p081-t160 pages=81 -->
 - **Titre** : ACTION n° 03 : Soutien
@@ -2175,7 +2102,6 @@ Les crédits de fonctionnement courant de cette action ont été destinés à co
 Les crédits de cette action consacrés aux subventions pour charges de service public se sont élevés à 21.956.840 € en autorisations d’engagement comme en crédits de paiement. Les subventions pour charge de service public à destination de l’ensemble des 26 agences régionales de l’hospitalisation (ARH) ont représenté 19.631.240 € en AE et en CP. Les deux autres opérateurs ayant bénéficié d’une subvention pour charge de service public sont l’Agence technique de l’information sur l’hospitalisation (ATIH) et le groupement d’intérêt public “ Carte professionnel de santé ” (GIP CPS). La subvention de l’État en 2006 pour l’ATIH s’est élevée à 1.557.100 € et celle pour le GIP CPS s’est élevée à 768.500 €. La présentation synthétique de ces dépenses est retracée dans le tableau suivant :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p082-t113 pages=82 -->
 | Subventions pour charge de service public | ARH | ATIH | GIP CPS | Titre 3 – catégorie 2 |
@@ -2207,7 +2133,6 @@ Il convient de souligner que les subventions aux opérateurs ont été réalisé
 Les crédits d’intervention de cette action ont couvert les subventions d’investissement accordées dans le cadre des contrats de développement passés avec certaines collectivités d’outre-mer (Nouvelle Calédonie, Polynésie française et Wallis et Futuna). Ces dépenses d’intervention se sont élevées en 2006 à 5.331.326 € en AE et 6.936.359 € en CP. Elles ont eu pour objet le financement de la réhabilitation d’établissements de santé ou l’édification de nouveaux bâtiments. Les différences entre le prévisionnel et le réalisé 2006, notamment pour la partie afférente aux catégories de transferts, s’explique essentiellement par des difficultés de définition des besoins au début de ce premier exercice en forme LOLF. En effet, il avait été initialement décidé de répartir uniformément les AE entre chaque catégorie de transfert et de faire porter l’effort de CP sur les collectivités territoriales. Au cours de l’exécution budgétaire, le responsable de programme a choisi de concentrer les dépenses tant en AE qu’en CP sur les collectivités territoriales.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 Offre de soins et qualité du système de soins OPÉRATEURS Programme n° 171 83 -->
 
 # OPÉRATEURS
 
@@ -2249,12 +2174,10 @@ Les crédits d’intervention de cette action ont couvert les subventions d’in
 L’exécution des crédits 2006 a, pour les opérateurs figurant au Programme 171 “Offre de soins et qualité du système de soins”, traduit le maintien des subventions pour charge de service public à hauteur des crédits inscrits en LFI, et ce malgré des mesure de gels et/ou d’annulations importantes.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Offre de soins et qualité du système de soins Programme n° 171 OPÉRATEURS PLR 2006 -->
 
 La volonté du responsable de programme a été de sanctuariser les crédits à destination des opérateurs compte tenu du caractère stratégique des missions des ARH, de l’ATIH et du GIP-CPS dans le pilotage de l’offre de soins et dans la réussite des réformes impactant le système de soins.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 Offre de soins et qualité du système de soins OPÉRATEURS Programme n° 171 85 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2303,14 +2226,12 @@ Les autres subventions et dotations des ARH sont des fonds ayant pour origine l�
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Offre de soins et qualité du système de soins Programme n° 171 OPÉRATEURS PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
 L’exécution 2006 a marqué une consommation totale des moyens dévolus aux ARH compte tenu des besoins très importants liés à l’évolution de leur rôle et à leur implication dans la mise en œuvre du vaste train des réformes hospitalières.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 Offre de soins et qualité du système de soins ANALYSE DES COÛTS Programme n° 171 87 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2352,7 +2273,6 @@ Soutien
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Offre de soins et qualité du système de soins Programme n° 171 ANALYSE DES COÛTS PLR 2006 -->
 
 ## DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -2392,14 +2312,12 @@ Les dépenses de l’action « Soutien » sont réparties à parts égales entre
 Le programme bénéficie de la ventilation des dépenses du programme « Conduite et soutien des politiques sanitaires et sociale », mission « Solidarité et intégration », selon les clés explicitées dans ce programme. Pour mémoire, les dépenses de l’action « Soutien de l’administration sanitaire et sociale » et celles de l’action « Gestion des politiques sanitaires » sont déversées dans les programmes de politique publique au prorata des ETP travaillés. Les dépenses de personnel, pour des raisons explicitées dans la présentation du programme « Conduite et soutien », sont réparties analytiquement entre les différents programmes de politique publique de la mission « Santé » en fonction des organigrammes réels des services centraux et déconcentrés. A l’intérieur du programme, ces dépenses sont réparties au prorata des montants de dépense réelle des actions.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 Offre de soins et qualité du système de soins ANALYSE DES COÛTS Programme n° 171 89 -->
 
 Les dépenses d’état major et de statistiques, d’études et de recherche sont réparties, sauf affectation directe, au prorata des montants de dépense réelle des actions. Cette clé a été modifiée dans le cadre du PLF 2007, pour retenir une répartition en fonction des effectifs, en application d’une recommandation du comité interministériel d’audit des programmes. ANALYSE DES RÉSULTATS
 
 L’écart entre la dépense complète effective et la prévision est due au déversement moins élevé que prévu, en provenance du programme « conduite et soutien des politiques sanitaires et sociales », lui-même lié à une dépense moins élevée de l’action « soutien de l’administration sanitaire et sociale » de ce programme et à une meilleure répartition des dépenses de personnel, tel qu’explicité dans le rapport annuel de performances de ce programme.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Offre de soins et qualité du système de soins Programme n° 171 ANALYSE DES COÛTS PLR 2006 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2428,7 +2346,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts directs des actions du programme comprennent des charges ayant donné lieu à décaissement (100 M€, interventions et fonctionnement) et des charges non décaissées recensées en fin d’exercice, presque exclusivement imputées sur l’action « Niveau et qualité de l’offre de soins ». Il s’agit de dotations aux provisions pour risques (32,7 M€, constituées pour deux litiges européens : laboratoires d’analyses médicales et reconnaissance des qualifications professionnelles) et d’un différentiel négatif de charges à payer (-12,1 M€). Les règles appliquées au déversement externe sont les mêmes que pour les dépenses complètes.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 Drogue et toxicomanie Programme n° 136 93 -->
 
 ## PROGRAMME 136
 
@@ -2447,7 +2364,6 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Drogue et toxicomanie Programme n° 136 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2460,12 +2376,10 @@ Les coûts directs des actions du programme comprennent des charges ayant donné
 L’adoption par le gouvernement le 26 juillet 2004 du plan gouvernemental de lutte contre les drogues illicites, le tabac et l’alcool 2004-2008 a permis d’établir les axes stratégiques devant être mis en œuvre par l’ensemble des ministères et relayés localement par leurs services. Dans ce cadre, le programme drogue et toxicomanie s’est attaché à mobiliser l’ensemble les services de l’État au niveau national et territorial en veillant à une meilleure articulation entre les trois volets du plan (prévention, soin, application de la loi et lutte contre le trafic). Dans le cadre de son action de coordination interministérielle, la MILDT a mobilisé environ 90% de son budget afin de mieux articuler les trois approches de la lutte contre la drogue en donnant aux acteurs publics au niveau national et déconcentré les outils interministériels nécessaires à la conduite d’une politique publique cohérente et lisible. La réalisation fin 2006 des objectifs opérationnels de ce plan au-delà des prévisions (37 pour 30 prévus) conforte la MILDT dans son rôle de pilotage, d’animation et de coordination des ministères compétents. L’année 2006 a été marquée par le renforcement de la coordination interministérielle des services déconcentrés qui a nécessité une réorganisation du dispositif territorial de la MILDT, autour des chefs de projets en préfecture et de centres de ressources régionaux interministériels (CIRDD), qui a d’ores et déjà permis la déclinaison de plans départementaux mobilisant efficacement tous les services déconcentrés. De même dans un soucis d’efficacité, il a été demandé aux chefs de projet départementaux MILDT de fournir un rapport d’activité 2006 en cohérence avec les objectifs et les indicateurs du PAP de la MILDT qui permette dès 2007 de réajuster, par redéploiement, les dotations en fonction de la stratégie retenue et de la performance de chaque plan départemental. Par ailleurs, 10 CIRDD régionaux ont été labellisés au 31 décembre 2006, ils offrent aux chefs de projet MILDT et aux décideurs locaux un outil interministériel d’expertises et de propositions nécessaire à l’amélioration et à l’efficacité globale de l’action publique. Au niveau national, le travail de coordination et de soutien apporté par la MILDT a permis la construction d’une politique de prévention structurée autour des objectifs du plan gouvernemental impliquant l’ensemble des composantes sociales et facilitant le travail des acteurs en leur donnant les outils de connaissances, de recherche et d’échanges nécessaires pour agir sur les comportements. L’inscription par l’éducation nationale dans le cursus scolaire d’un véritable programme obligatoire à la prévention des pratiques addictives du CM2 à l’université consolide dès à présent dans la durée ce mouvement de prise de conscience des personnels et des élèves : l’école joue ainsi en synergie avec les parents son rôle d’éducation à la citoyenneté dans la construction de jeunes adultes responsables face à la problématique drogue. L’inscription de la prévention de la toxicomanie dans le socle commun des connaissances des élèves défini par le ministère de l’Education donne toute sa légitimité à la politique de prévention voulue par le plan. Les milieux sportifs, les milieux de loisirs, les partenaires institutionnels et associatifs présents dans les zones urbaines sensibles, le milieu du travail se sont également tous mobilisés avec les départements ministériels concernés pour agir en cohérence et donner de la lisibilité à cette nouvelle politique de prévention interministérielle et multiforme. En matière de prise en charge sanitaire et sociale, de nombreuses actions ont aussi été entreprises pour améliorer les traitements de substitution avec notamment l’amplification du contrôle de la CNAMTS pour protéger la délivrance de ces médicaments face à l’existence d’un trafic avéré. Conformément à la volonté affirmée dans le plan de diversifier et d’améliorer l’offre de soins, la MILDT a voulu avec le ministère de la santé développer des alternatives à la substitution en renouvelant le modèle des communautés thérapeutiques. La concertation avec les professionnels a abouti à un cahier des charges qui s’attache à prévenir les dérives sectaires et attentatoires aux droits de la personne. La mise en place d’un programme crack s’est attaché pour le nord-est parisien à répondre concrètement et globalement aux problèmes socio-sanitaires et de sécurité publique posés par l’usage de cette substance en associant les collectivités, les services de l’Etat et les habitants. Dans les DFA, compte tenu de la pénurie, les mesures ont d’abord concerné le renforcement des structures de prise en charge. Le plan addiction du ministère de la Santé qui vient d’être adopté rejoint en les amplifiant les objectifs du plan gouvernemental. Il va désormais conforter les mesures prises en donnant un nouvel élan à la prise en charge des conduites addictives appuyé sur le renforcement universitaire de l’addictologie.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 136 Drogue et toxicomanie 95 -->
 
 Le respect de la loi qui constitue, dans nos sociétés, le cadre indispensable du vivre ensemble a fait l’objet d’une attention particulière dans la mise en œuvre du plan gouvernemental. Il s’est agit d’abord de prendre toutes les mesures facilitant l’évolution et le respect des législations relatives à l’alcool et au tabac. A cet égard, le décret du 15 novembre 2006 fixant l’interdiction de fumer dans les lieux publics constitue l’aboutissement d’une réflexion interministérielle entamée en 2005 sur l’effectivité de la loi Evin. Par ailleurs, les réflexions menées tant sur l’harmonisation des pratiques pénales que sur l’articulation justice/santé ont permis de prévoir une réponse judiciaire systématique, graduée et adaptée notamment pour les mineurs. L’optimisation du dispositif CDO, l’instauration d’un réseau de médecins relais et l’élargissement des alternatives aux poursuites prévu par le projet de loi sur la prévention de la délinquance s’inscrivent dans cet objectif de rétablissement de la portée de la loi sur la base d’une approche sociale psychologique privilégiant la voie sanitaire. Le renforcement de la lutte contre le trafic qui constitue le volet réduction de l’offre de la politique publique a donné lieu à une série de mesures efficaces passant par la réorganisation des services spécialisés de la mission nationale de contrôle des précurseurs chimiques, de la gendarmerie, de la police, des douanes tandis que les dotations du fonds de concours drogue de la MILDT ont permis d’équiper les unités de moyens modernes de lutte contre le trafic. La montée en puissance des GIR, la création d’une antenne OCTRIS en Martinique ont par ailleurs contribué à renforcer la répression contre les nouvelles formes de trafic organisé, tandis que la plateforme interministérielle sur les avoirs criminels créée au ministère de l’intérieur et l’étude lancée par la MILDT sur l’économie souterraine s’attachent à lutter contre le trafic local. De même, sous l’impulsion de la MILDT, s’est instaurée une collaboration interministérielle en vue du développement d’une veille coordonnée des utilisations d’Internet dans les trafics de stupéfiants et de cigarettes de contrebande. L’action de la MILDT dans le cadre de l’expérimentation de nouveaux dispositifs s’est révélée en 2006 plus difficile à conduire que prévu. En effet, il a été retenu dans le cadre des objectifs du plan gouvernemental le principe d’amélioration de la réponse du système de soins en facilitant la mise en place de projets devant au terme de l’expérimentation être repris par le droit commun. Ce sont environ 2,5 millions qui devaient servir à financer l’expérimentation de nouvelles alternatives à la substitution par le renouvellement des communautés thérapeutiques. Le choix porté par le ministère de la santé a été d’inscrire cette expérimentation de nouvelles structures de prise en charge sanitaire directement dans le cadre du PLFSS 2007. L’action de lutte contre la drogue appelle une approche transnationale qui s’est traduite par l’intensification des contacts bilatéraux avec l’Allemagne, les Pays Bas et l’Espagne tandis que se sont développées les actions d’assistance technique avec les zones géographiques prioritaires : pays de l’Europe centrale et orientale, Amérique latine et Caraïbes. La France s’est fortement impliquée dans l’adoption du plan d’action drogue de l’union européenne pour 2005/2008 avec la volonté de rapprocher les politiques des Etats et de bâtir des stratégies prenant en compte à la fois la prévention, la prise en charge et la lutte contre le trafic. Le bilan d’avancement du plan au 1er janvier 2007 témoigne de l’efficacité des mesures phares impulsées pour répondre de façon pragmatique aux évolutions de l’offre et de la demande de produits psychoactifs dans tous les lieux de vie. Pour 2008, un renforcement de la cohérence, de la visibilité et de l’interministérialité de la politique publique de lutte contre la drogue sera menée afin de renforcer l’efficacité globale de l’action publique prioritairement sur son aspect sociétal afin d’être pleinement lisible par nos concitoyens. L’effort global mené par l’ensemble des ministères et leurs services déconcentrés dans le cadre d’une politique cohérente de lutte contre la drogue trouverait toute sa légitimé au travers d’un « document de politique transversal ».
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Drogue et toxicomanie Programme n° 136 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2486,7 +2400,6 @@ Le respect de la loi qui constitue, dans nos sociétés, le cadre indispensable 
 - INDICATEUR 4.1 : Pertinence des actions coordonnées d’assistance technique dans les zones géographiques prioritaires
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 136 Drogue et toxicomanie 97 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2531,7 +2444,6 @@ Le respect de la loi qui constitue, dans nos sociétés, le cadre indispensable 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Drogue et toxicomanie Programme n° 136 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2558,7 +2470,6 @@ Le respect de la loi qui constitue, dans nos sociétés, le cadre indispensable 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 136 Drogue et toxicomanie 99 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2576,7 +2487,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Drogue et toxicomanie Programme n° 136 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2594,7 +2504,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 136 Drogue et toxicomanie 101 -->
 
 <!-- tableau id=p101-t237 pages=101 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2630,7 +2539,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Drogue et toxicomanie Programme n° 136 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2684,7 +2592,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 136 Drogue et toxicomanie 103 -->
 
 <!-- tableau id=p103-t221 pages=103 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2695,7 +2602,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Drogue et toxicomanie Programme n° 136 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2719,7 +2625,6 @@ Action n°02 (9,32%)
 Action n°03 (1,75%)
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 136 Drogue et toxicomanie 105 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2750,7 +2655,6 @@ ACTION n° 02 : Expérimentation de nouveaux dispositifs partenariaux de préven
 ACTION n° 03 : Coopération internationale
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Drogue et toxicomanie Programme n° 136 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2782,7 +2686,6 @@ Objectif rattaché à l’action n° 01 : Coordination interministérielle des v
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 136 Drogue et toxicomanie 107 -->
 
 <!-- tableau id=p107-t244 pages=107 -->
 - **Titre** : INDICATEUR 2.2 : Effet levier des financements MILDT : capacité de la MILDT à susciter des financements additionnels
@@ -2800,7 +2703,6 @@ Objectif rattaché à l’action n° 01 : Coordination interministérielle des v
 Cet objectif vise à renseigner sur le pilotage interministériel de la MILDT au niveau central et territorial. Le niveau central enregistre une réalisation proche de la prévision, 5 coopérations formalisées sur les 4 prévues avec les principaux plans nationaux entrant dans le champ (inscription de la prévention des conduites addictives dans le socle commun des connaissances par l’éducation nationale, plan addiction mis en œuvre par la santé, projet de loi de prévention de la délinquance, circulaires de politique pénale pour le petit contentieux et l’usage de produits stupéfiants et inscription de la politique de la MILDT dans le DPT « politique de la ville »). Au niveau territorial, pour ce premier exercice de performance en mode LOLF, les outils de suivi des indicateurs n’ont pas été mis en place suffisamment en amont des rapports d’activité demandés aux chefs de projet MILDT, des difficultés de recueil d’informations en fin d’année ont vu le jour dans quelques départements (13 départements n’ont pas pu renseigner l’indicateur coopérations formalisées et 15 départements n’ont pas réussi à reconstituer les parts de crédits hors MILDT dans leurs plans départementaux). La part des crédits de partenaires privés s’avère très difficile à mobiliser, ces partenaires considérant qu’il s’agit d’une politique publique qui ne relève pas de l’action privée. Les chefs de projet ont donc consacré la première année de construction de leurs plans départementaux à la mobilisation des services déconcentrés de l’État et des collectivités territoriales. Concernant le nombre de coopérations formalisées, la réalisation à hauteur de 63% de la prévision 2006 s’explique en partie par la réorganisation au niveau territorial des plans et schémas en cours afin de répondre aux nouvelles orientations prises au niveau national (création des commissions pivots, contrats urbains de cohésion sociale, redéfinition des nouveaux contrats de plan..). L’ensemble de cette réorganisation a entraîné un retard dans la formalisation de coopération entre les différents plans territoriaux.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Drogue et toxicomanie Programme n° 136 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 3 : Améliorer la pertinence des dispositifs expérimentaux d’intervention (du point de vue du citoyen)
 
@@ -2833,7 +2735,6 @@ Objectif rattaché à l’action n° 03 : Coopération internationale.
 La MILDT avec le soutien des ministères compétents (affaires étrangères, intérieur, douanes, gendarmerie) a impulsé 7 projets susceptibles d’être repris par les États ou les organismes internationaux. En 2006, 2 projets ont été repris l’un en étroite collaboration entre la direction des douanes et les pays de la zone caraïbe (projet channellita), le second par les services aéroportuaires du Venezuela (test urinaire pour la détection de produits ingérés).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 136 Drogue et toxicomanie 109 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2873,7 +2774,6 @@ La MILDT avec le soutien des ministères compétents (affaires étrangères, int
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Drogue et toxicomanie Programme n° 136 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## DÉPENSES HORS PERSONNEL
 
@@ -2884,7 +2784,6 @@ Doté initialement en PLF 2006 de 37,33 millions d’euros le programme a béné
 - d’autre part, 2.091.966 euros ont été imputés à l’action 2 « expérimentation de nouveaux dispositifs partenariaux » alors que ces dépenses d’intervention devaient être comptabilisées au titre de l’action 1 dans le cadre de la mise en œuvre des plans départementaux. Un travail de reventilation des dépenses par actions et titres permet d’identifier les crédits qui auraient effectivement dus être consommés au titre de chaque dispositif. C’est sur cette base qu’est présentée la justification au premier euro par action.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 136 Drogue et toxicomanie 111 -->
 
 ## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -2949,7 +2848,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Drogue et toxicomanie Programme n° 136 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2988,7 +2886,6 @@ Au total, le PAP 2006 prévoyait 12,13 millions de dépenses de fonctionnement d
 Ce poste comptable n’avait pas été prévu initialement dans le PAP 2006, il correspond à l’acquisition de matériels amortissables par certains ministères dans le cadre de l’utilisation du fonds de concours.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 136 Drogue et toxicomanie 113 -->
 
 <!-- tableau id=p113-t150 pages=113 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3020,7 +2917,6 @@ Dans le PAP 2006, ces dépenses prévues à hauteur de 18,5 millions devaient fi
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Drogue et toxicomanie Programme n° 136 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p114-t150 pages=114 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3063,12 +2959,10 @@ Ce poste comptable n’avait pas été prévu en LFI. Il a correspondu à l’ac
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 136 Drogue et toxicomanie 115 -->
 
 La MILDT avait prévu 1,2 million d’euros de crédits destinés à financer les actions d’assistances techniques, les contributions aux organismes internationaux et les actions menées par les ministères dans les zones géographiques prioritaires. 0,8 million d’euros a été effectivement consommé, certains projets menés par les ministères à l’étranger ayant connu des difficultés de mise en œuvre ce qui a ralenti la consommation de CP.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Drogue et toxicomanie Programme n° 136 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -3112,7 +3006,6 @@ La MILDT avait prévu 1,2 million d’euros de crédits destinés à financer le
 Le PAP 2006 prévoyait 9 millions d’euros de subventions pour charge de service public afin de financer les quatre opérateurs principaux du programme. Il ressort de l’exécution budgétaire un écart de 2M€. Cet écart correspond à des erreurs d’imputation de la part des services déconcentrés comme précédemment signalé dans la partie JPE du programme action 1. Les dépenses relevant de ces quatre opérateurs se sont élevées à 9.020.277 euros pour l’exercice budgétaire 2006.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Drogue et toxicomanie Programme n° 136 OPÉRATEURS PLR 2006 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3157,7 +3050,6 @@ Le PAP 2006 prévoyait 9 millions d’euros de subventions pour charge de servic
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 136 Drogue et toxicomanie 119 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -3178,7 +3070,6 @@ SERVICE, 38 appels sur la ligne Ecoute cannabis et 51 sur la ligne Ecoute alcool
 - Réseau Education jeunesse (structures Jeunesse et sports, structures CNOUS, Maisons des jeunes et de la culture) - Missions locales, Foyers de Jeunes travailleurs, plannings familiaux, Ecoles des parents, CMPP - Gendarmerie nationale et Police nationale Par ailleurs, le GIP DATIS, s’est associé au développement du réseau national des CIRDD en mettant à sa disposition le répertoire national des structures spécialisées dans les domaines de l’intervention en toxicomanie et en alcoologie (plus de 2000 structures recensées et mise à jour en permanence).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Drogue et toxicomanie Programme n° 136 OPÉRATEURS PLR 2006 -->
 
 ## CENTRE INTERMINISTÉRIEL DE FORMATION ANTI DROGUE
 
@@ -3235,7 +3126,6 @@ SERVICE, 38 appels sur la ligne Ecoute cannabis et 51 sur la ligne Ecoute alcool
 Le CIFAD a pour objet d’organiser des actions de formation spécialisées en matière de lutte contre la drogue et la toxicomanie et de prévention des dépendances, principalement dans les domaines de la réduction de l’offre de drogue et de la lutte contre le blanchiment, mais également dans celui de la réduction de la demande.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 136 Drogue et toxicomanie 121 -->
 
 Ces actions sont destinées :
 
@@ -3246,7 +3136,6 @@ Ces actions sont destinées :
 - Ciblage international aéroportuaire (DGDDI) - Analyse criminelle à Cuba (ASI Cuba) - Traitement judiciaire de la toxicomanie à Cuba (ASI Cuba) - Nouveaux instruments « Perben II » (OCRTIS) - Ciblage aérien et formation de formateurs au Mexique (ASI Mexique) - Langues (OCRTIS) - Prévention éducateurs (Rectorat) - Article 17 de la Convention de Vienne (autorités préfectorale et militaire) - Ciblage des conteneurs au Nicaragua (CICAD) - Ciblage des conteneurs au Pérou (ERCAIAD) Indicateur 2 : Rapport entre le nombre d’actions réunissant des stagiaires d’au moins trois administrations et le nombre d’actions organisées dans l’année Le rapport est de 43,75%. Si on considère les 32 actions organisées en « national » par le CIFAD en 2006, on remarque que 14 d’entre elles ont réuni des agents de trois administrations au moins. Les actions de prévention sont en grande majorité destinées à un type de public à la fois (14 en 2006) tandis que les actions traitant de répression sont le plus souvent destinées à l’ensemble des services répressifs (14 sur 18). Indicateur 3 : rapport entre le nombre de stagiaires en provenance de pays sensibles préalablement définis comme tels et le nombre total de stagiaires étrangers (Les pays retenus sont les suivants : Colombie, Pérou, Équateur, Venezuela, Trinidad et Tobago) Le rapport est de 12%. Ce rapport est assez faible, avec 37 stagiaires pour 310 étrangers. Plusieurs éléments viennent toutefois expliquer ce chiffre : D’une part, le CIFAD travaille en partenariat avec des structures similaires dans sa zone d’action, comme l’ERCAIAD, la CICAD et plus récemment UKSAT. A ce titre, le CIFAD a participé conjointement avec nos partenaires britanniques à la formation de 36 fonctionnaires d’Antigua. D’autre part, la réalisation des actions commandées par la CICAD
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Drogue et toxicomanie Programme n° 136 OPÉRATEURS PLR 2006 -->
 
 (Nicaragua) et les ASI de Cuba et de Mexico a eu pour incidence une augmentation sensible des stagiaires de ces pays : 139 fonctionnaires, soit 42% pour ces seuls pays. Indicateur 4 : capacité à susciter des financements additionnels Le CIFAD bénéficiera d’un total de 59 810 € au titre des Fonds de Coopération Régionale (FCR), répartis comme suit :
 
@@ -3284,7 +3173,6 @@ Ces actions sont destinées :
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 136 Drogue et toxicomanie 123 -->
 
 <!-- tableau id=p123-t167 pages=123 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3300,14 +3188,12 @@ Ces actions sont destinées :
 La subvention pour charge de service public était prévu dans le PAP 2006 à hauteur de 3,3 millions d’euros, une réserve de précaution de 5% a été mise en place sur le budget de l’opérateur. Le versement de la réserve, conditionné par le dégel de la réserve de précaution globale affectée au programme, n’a pu être effectué compte tenu de l’annulation au niveau du programme de l’intégralité de la réserve mise en place en début d’année. C’est donc un budget de 3,1 millions qui a été utilisé par la structure pour répondre aux demandes d’études, d’enquêtes et d’évaluations souhaitées par les ministères membres du comité d’administration du GIP. Le GIP OFDT a en charge l’observation du phénomène des drogues et des toxicomanies en France et de ses conséquences. Les informations produites concernent aussi bien l’ensemble de la population que des espaces et usagers particuliers. Elles éclairent les pouvoirs publics dans leurs prises de décisions et sont mises à la disposition des professionnels et des citoyens. L’OFDT, avec l’appui de son collège scientifique et après validation de son conseil d'administration interministériel, oriente ses travaux et établit son programme de travail dans le cadre des objectifs prioritaires de la politique publique et plus particulièrement du « Plan gouvernemental de lutte contre les drogues illicites, le tabac et l’alcool ». Dans le cadre du projet annuel de performances de l’OFDT, 3 indicateurs ont été mis en place afin de mesurer son efficacité dans sa participation aux trois actions prioritaires du programme Drogue et toxicomanie. Au titre de l’action n°1, l’OFDT apporte les éléments de réflexions et de connaissances, scientifiquement validés, à l’ensemble des acteurs publics afin de mieux articuler les trois approches de la lutte contre la drogue nécessaire à la conduite d’une politique cohérente et lisible. Indicateur : prise en compte dans ses travaux des objectifs spécifiques du plan gouvernemental pour lesquels l’OFDT est concerné. 1. OBSERVATION EN POPULATION GENERALE - Enquêtes consommations et perceptions - Repérage de l’usage problématique de cannabis - Une activité en réseau : les groupes de travail - Alcool (groupe IDA) et tabac (groupe IDT) - Etude Accidents mortels de la route et usage de stupéfiants (Etude SAM) – volet Alcool - Mortalité liée à l’alcool - Répertoire des sources tabac, alcool et drogues illicites - Indicateurs sur les quantités d’alcool consommées en France (données calculées à partie des ventes) - Tableau de bord des indicateurs relatifs au tabac et au tabagisme en France - Achats transfrontaliers et contrebande de tabac 2. OBSERVATION DES POPULATIONS CONSOMMATRICES DE DROGUES Dispositif TREND : Dispositif de surveillance des tendances et des phénomènes émergents - Le réseau des sites - Analyse des procédures d’interpellations : cocaïne, état des lieux du petit trafic
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Drogue et toxicomanie Programme n° 136 OPÉRATEURS PLR 2006 -->
 
 - Analyse des procédures d’interpellations : héroïne, état des lieux du petit trafic - Estimations locales du nombre d’usagers problématiques de drogue – NEMO - Les populations consommatrices de drogues les plus marginalisées - Approche qualitative des usages fréquents de cannabis - Les usages contemporains des « drogues naturelles » hallucinogènes et/ou stimulantes - Les usagers « cachés » de cocaïne : carrières de consommation, conséquences sociales et sanitaires, perception et gestion des risques associés à l’usage - Homosexualité masculine et usages de substances psychoactives en contextes festifs gays - Usage de drogues et risques en milieu carcéral - Travail bibliographique sur les usages de drogues chez les mineurs. Dispositif SINTES Volet observation du dispositif Sintes : Enquête cocaïne 3. OBSERVATION DES ACTIONS ET DES ACTEURS - Les actions de prévention conduites en France - Les interventions conduites auprès d’usagers de cocaïne et de crack - Mise en place de RECAP (Recueil commun sur les addictions et les prises en charge) - Enquête une semaine donnée sur les patients hébergés dans les centres de soins de suite et de réadaptation (CSSR-- A) et dans les centres d’hébergement et de réhabilitation spécialisés (CHRS-A) en alcoologie - Rapports d’activité des structures de soins spécialisées - Les prises en charge dans les structures non spécialisées - Les traitements de substitution - Le système d’information CAARUD - Enquête réglementation tabac dans les lycées Au titre de l’action n°2, l’OFDT assure l’évaluation des nouveaux dispositifs expérimentaux mis en œuvre par la MILDT (prévention, prise en charge et application de la loi). Indicateur : Nombre de dispositifs expérimentaux évalués.
 
 - Suivi des indicateurs du plan quinquennal - Consultations cannabis - La formation des médecins généralistes au repérage précoce et à l’intervention brève en matière d’alcool - La prise en charge des UD en réseau microstructure et en cabinet médical conventionnel Au titre de l’action n°3, l’OFDT répond aux obligations de la France de se doter d’un point focal national, correspondant de l’agence européenne OEDT. De plus, il participe dans son domaine de compétence à l’ensemble des actions d’assistance technique d’ampleur internationale, menées par le gouvernement français sur le volet de la lutte contre la drogue. Indicateur : Degré de réalisation du contrat REITOX et nombre de participation de l’OFDT à des actions de coopération internationales Point focal français du réseau européen Reitox Depuis la mise en place au niveau européen de l’OEDT, l’OFDT est officiellement le point de contact français (point focal). Ce contrat occasionne la production d’un nombre important de rapports aussi bien techniques, administratifs que financiers. L'Early Warning System (EWS) – Système d’alerte européen Comme chaque année, deux rapports semestriels ont été envoyés à l'OEDT et deux représentants de l’OFDT ont participé à la réunion annuelle du réseau de l’EWS.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 136 Drogue et toxicomanie 125 -->
 
 En 2006, une personne de l’OFDT a participé à un groupe de travail réuni pour la révision des guidelines de l’EWS. D’autre part, deux substances ont été identifiées pour la première fois et notifiées à l'OEDT : la BZP et la TMFPP. L’OEDT a également été tenue informée des événements survenus en France susceptibles d’alimenter l’activité de l’EWS. Autres partenariats internationaux Réseau méditerranéen, Pologne, Jordanie, Iran, Colombie, Slovaquie TOXIBASE
 
@@ -3351,7 +3237,6 @@ Exécution (En milliers d’euros)
 Personnel Fonctionnement Investissement Total
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Drogue et toxicomanie Programme n° 136 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p126-t141 pages=126 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3367,7 +3252,6 @@ Personnel Fonctionnement Investissement Total
 L’association Toxibase a été créée en 1986 à la demande des pouvoirs publics afin d’animer un réseau documentaire sur le thème des drogues. L’association a été financée jusqu’en 2006 à 100% par la MILDT. Il a été décidé d’intégrer cette activité documentaire au réseau national des CIRDD créé et financé par la MILDT et de confier le pilotage de l’ensemble directement à la MILDT. Dans ce contexte l’association a voté à l’unanimité lors d’un comité d’administration exceptionnel la liquidation de la structure. Les comptes définitifs 2006 seront communiqués à la MILDT par le liquidateur.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 136 Drogue et toxicomanie 127 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3413,7 +3297,6 @@ Coopération internationale
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Drogue et toxicomanie Programme n° 136 ANALYSE DES COÛTS PLR 2006 -->
 
 ## DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -3451,14 +3334,12 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Le programme bénéficie de la ventilation des dépenses du programme « Conduite et soutien des politiques sanitaires et sociales », mission « Solidarité et intégration », selon les clés explicitées dans ce programme. Pour mémoire, les dépenses de l’action « Soutien de l’administration sanitaire et sociale » et celles de l’action « Gestion des politiques sanitaires » sont déversées dans les programmes de politique publique au prorata des ETP travaillés. Les dépenses de personnel, pour des raisons explicitées dans la présentation du programme « Conduite et soutien », sont répartis analytiquement entre les différents programmes de politique publique de la mission « Santé » en fonction des organigrammes réels des services centraux et déconcentrés. A l’intérieur du programme, ces dépenses sont réparties au prorata des montants de dépense réelle des actions. Les dépenses d’état major et de statistiques, d’études et de recherche sont réparties, sauf affectation directe, au prorata des montants de dépense réelle des actions. Cette clé a été modifiée dans le cadre du PLF 2007, pour retenir une répartition en fonction des effectifs, en application d’une recommandation du comité interministériel d’audit des programmes.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 136 Drogue et toxicomanie 129 -->
 
 ## ANALYSE DES RÉSULTATS
 
 L’écart entre la dépense complète effective et la prévision établie en LFI 2006 est dû à 60 % au déversement moins élevé que prévu en provenance du programme « conduite et soutien des politiques sanitaires et sociales » (- 7,9 M€), tant en ce qui concerne l’action « soutien de l’administration sanitaires et sociale » de ce programme que la dépense de personnel. A cet égard, cela s’explique notamment par le fait qu’avait été prise en compte en prévision la totalité des effectifs de la MILDT et non les seuls effectifs à la charge du programme « conduite et soutien des politiques sanitaires et sociales », la MILDT bénéficiant par ailleurs d’un certain nombre de mises à disposition par différents départements ministériels.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Drogue et toxicomanie Programme n° 136 ANALYSE DES COÛTS PLR 2006 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

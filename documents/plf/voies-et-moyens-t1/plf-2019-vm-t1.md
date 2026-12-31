@@ -28,7 +28,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
@@ -86,7 +85,6 @@ errata:
 # Introduction
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2019 Les innovations du PLF 2019 Voies et Moyens I 5 -->
 
 Le présent Voies et moyens annexé au PLF 2019 poursuit l’effort de lisibilité des informations délivrées qui avait été entamé dans les précédents PLF, grâce à la fois à l’approfondissement de l’effort d’explication du contenu et à une nomenclature stabilisée. Des encadrés présentant les modalités de prévision des principales recettes fiscales sont notamment introduits dans le document.
 
@@ -117,7 +115,6 @@ Afin d’accompagner la mise en œuvre du prélèvement à la source, les lignes
 # Évaluation des recettes du budget général
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Évaluation des recettes du budget général Voies et Moyens I 7 -->
 
 ### PRÉVISION DES RECETTES FISCALES ET NON FISCALES
 
@@ -136,7 +133,6 @@ Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-
 L’élasticité des recettes fiscales de l’État, qui correspond à leur évolution à législation constante rapportée à la croissance nominale du PIB, est de 1,7 pour 2018 et 1,2 pour 2019. Les recettes fiscales nettes présenteraient donc une croissance nettement supérieure à celle du PIB en 2018, le dynamisme étant soutenu par l’impôt sur le revenu et les droits de mutations à titre gratuit. En 2019, l’élasticité des recettes fiscales serait encore supérieure à l’unité, principalement portée l’impôt sur les sociétés.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2019 -->
 
 ##### ÉVOLUTION DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -195,7 +191,6 @@ dont État
 En 2019, les prélèvements obligatoires diminuent de près de 25 Md€, après une baisse de 10 Md€ en 2018. La transformation du CICE en allègement pérenne de cotisations sociales représente une baisse d’environ 20 Md€ financée par l’État par le biais d’un transfert supplémentaire de TVA à la sécurité sociale d’un montant de 23,7 Md€, partiellement compensé par les recettes d’impôt sur les sociétés supplémentaires qui seront générées mécaniquement pour un montant d’environ 2,0 Md€ et par l’impact des mesures CICE votées en loi de finances pour 2018 (baisse du taux de 7 % à 6 % et suppression en 2019) qui généreraient un montant d’environ 1,7 Md€. La politique du Gouvernement conduit à réduire les prélèvements obligatoires pesant sur les ménages de 6 Md€ en 2019, après une baisse de 2 Md€ en 2018, sous l’effet des mesures déjà votées dans la loi de finances initiale pour 2018 : la poursuite du dégrèvement de la taxe d’habitation pour 80 % des ménages (- 3,8 Md€) et la bascule cotisations/CSG (- 4,1 Md€) ne sont en effet que partiellement atténuées par la poursuite de la hausse de la fiscalité énergétique (+ 1,9 Md€). Au total, la baisse des prélèvements obligatoires est en 2019 quasi intégralement financée par l’État, les autres mesures se compensant globalement. Dans le cadre des projets de loi de finances et de financement de la sécurité sociale pour 2019, les règles de partage du financement de la baisse des prélèvements obligatoires entre l’État et la sécurité sociale sont rénovées. L’État continuera d’assurer la compensation stricte, par crédits budgétaires, des exonérations ciblées de cotisations sociales. Les autres baisses de prélèvements obligatoires seront désormais, pour celles créées à compter de 2019, supportées par la sphère à laquelle le prélèvement est affecté : ainsi, par exemple, l’exonération de cotisations sur les heures supplémentaires, de portée générale, sera financée par la sécurité sociale. Enfin, si la transformation du CICE en allégement pérenne de cotisation est intégralement compensée par l’État en 2019, un dispositif de solidarité financière entre les deux sphères est institué par le présent projet de loi, conduisant à compter de 2020 à réduire progressivement ce transfert dans le contexte de retour durable à l’équilibre de la sécurité sociale et du maintien d’un déficit budgétaire de l’État élevé.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Évaluation des recettes du budget général Voies et Moyens I 9 -->
 
 ##### RÉVISION DES ÉVALUATIONS DES RECETTES FISCALES DE L’ÉTAT POUR L’ANNÉE 2018
 
@@ -242,7 +237,6 @@ La prévision au titre des amendes prononcées par l’Autorité de la concurren
 - la prévision d’impôt sur le revenu ressort en baisse de 2,6 Md€ sous l’effet du décalage d’un mois des recettes du prélèvement à la source qui sera mis en œuvre à compter du 1 er janvier 2019, qui fait plus que compenser l’évolution spontanée de l’impôt sur le revenu ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2019 -->
 
 - la prévision d’impôt sur les sociétés ressort en hausse de 5,8 Md€ sous l’effet, d’une part, de la transformation du CICE en allègement pérenne de cotisations qui génère des effets retour sur l’impôt sur les sociétés de 3,7 Md€ et, d’autre part, de la mesure de renforcement temporaire du 5 e acompte versé le 15 décembre par les entreprises dont le chiffre d’affaires est supérieur à 250 M€, pour un rendement supplémentaire estimé à 1,5 Md€ ;
 
@@ -277,7 +271,6 @@ Pour les recettes fiscales, il s’agit d’une estimation de l’évolution li�
 L’évolution spontanée est corrigée de l’incidence du cadre juridique et réglementaire tel qu’il existe avant intervention du projet de loi de finances. Il s’agit de l’incidence des mesures exceptionnelles ou venant à expiration, des effets d’extension en année pleine des mesures mises en œuvre au cours de l’année 2017 ou encore des conséquences de certaines décisions à caractère réglementaire ou législatif ayant une première incidence budgétaire ou une incidence supplémentaire en 2019 par rapport à 2018.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Évaluation des recettes du budget général Voies et Moyens I 11 -->
 
 En 2019, les mesures fiscales antérieures au présent PLF, hors mesures de transfert et de périmètre, viennent diminuer le produit des recettes de - 0,1 Md€. A noter que le coût des contentieux est en forte baisse en 2019 par rapport à 2018 en raison du contrecoup du contentieux « 3 % dividendes » ; ces contentieux minoreraient les recettes de l’État de - 1,3 Md€ en 2019.
 
@@ -324,7 +317,6 @@ Le présent PLF prévoit également la rebudgétisation de la fraction de la tax
 Enfin, il rebudgétise ou ajuste les plafonds de diverses taxes affectées.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Évaluation des recettes du budget général Voies et Moyens I TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT PLF 2019 -->
 
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
@@ -382,10 +374,8 @@ Enfin, il rebudgétise ou ajuste les plafonds de diverses taxes affectées.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE Évaluation des recettes du budget général TRANSFERT Voies et Moyens I 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Évaluation des recettes du budget général Voies et Moyens I TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES DU PRÉSENT PLF PLF 2019 -->
 
 ### TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES DU PRÉSENT PLF
 
@@ -424,7 +414,6 @@ Enfin, il rebudgétise ou ajuste les plafonds de diverses taxes affectées.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL Évaluation des recettes du budget général Voies et Moyens I 15 -->
 
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
@@ -470,7 +459,6 @@ Enfin, il rebudgétise ou ajuste les plafonds de diverses taxes affectées.
 # Recettes fiscales nettes
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Recettes fiscales nettes Voies et Moyens I 17 -->
 
 ### IMPÔT NET SUR LE REVENU
 
@@ -523,7 +511,6 @@ L’impôt sur le revenu concerne les personnes physiques dont le domicile fisca
 - bénéfices agricoles.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recettes fiscales nettes Voies et Moyens I IMPÔT SUR LE REVENU PLF 2019 -->
 
 1,2. Calcul de l’impôt dû
 
@@ -572,7 +559,6 @@ Les autres postes constituant les recettes brutes d’impôt sur le revenu sont 
 De ces recettes brutes sont retranchés les remboursements et dégrèvements (R&D) d’impôt sur le revenu, constitués principalement des R&D liés à des politiques publiques (jusqu’en 2018, il n’existe pas en matière d’impôt sur le revenu de remboursements et dégrèvements liés à la mécanique de l’impôt), et parmi ceux-ci la partie restituée de la prime pour l’emploi qui fait l’objet d’une sous-action spécifique. La prime pour l’emploi a été supprimée, à compter de 2016, par la LFR 2 pour 2014.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Recettes fiscales nettes Voies et Moyens I 19 -->
 
 ###### 2. Méthode de prévision (antérieure à la mise en œuvre du prélèvement à la source)
 
@@ -619,7 +605,6 @@ L’impôt sur le revenu s’établit à 73,0 Md€ en exécution 2017 contre un
 Les mesures nouvelles (hors contentieux et STDR) sont quant à elles venues diminuer le produit de l’impôt de 1,0 Md€. Ce total inclut en particulier la baisse d’impôt sur le revenu en faveur des ménages moyens et modestes (- 1,0 Md€) votée en LFI 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recettes fiscales nettes Voies et Moyens I IMPÔT SUR LE REVENU PLF 2019 -->
 
 ##### RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2018
 
@@ -640,7 +625,6 @@ Une moins-value budgétaire de 5,9 Md€, sans impact en comptabilité nationale
 Les mesures nouvelles antérieures au présent projet de loi de finances augmenteraient le rendement de l’impôt sur le revenu net de 0,8 Md€ et comprennent notamment la réforme et le contrecoup de la prorogation du crédit d’impôt transition énergétique (+ 0,8 Md€) et la mise en œuvre du prélèvement forfaitaire unique (- 0,3 M€), votés en LFI 2018. La prévision d’impôt sur le revenu pour 2018 intègre également une extinction des recettes de lutte contre la fraude au titre du STDR à la suite de la fermeture du guichet de ce dernier au 1 er janvier 2018 (- 0,3 Md€).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Recettes fiscales nettes Voies et Moyens I 21 -->
 
 La prévision inclut l’impact de l’article 4 du présent projet de loi de finances relatif au plafonnement de la réduction d’impôt sur le revenu dans les DOM, qui générerait un rendement de 23 M€ en 2019. Le dynamisme des dividendes pris en compte en 2018 est repris en base en 2019 (cf. graphique supra) : cette hypothèse s’appuie sur un scénario de rattrapage sur plusieurs années des bénéfices non distribués depuis 2014 qui devra être confirmé.
 
@@ -692,10 +676,8 @@ La prévision inclut l’impact de l’article 4 du présent projet de loi de fi
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recettes fiscales nettes Voies et Moyens I IMPÔT SUR LE REVENU PLF 2019 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Recettes fiscales nettes Voies et Moyens I 23 -->
 
 <!-- tableau id=p023-t139 pages=23-25 -->
 - **Titre** : Mesures de la loi de finances rectificative pour 2016
@@ -742,7 +724,6 @@ La prévision inclut l’impact de l’article 4 du présent projet de loi de fi
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Recettes fiscales nettes Voies et Moyens I 25 -->
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
@@ -789,7 +770,6 @@ Mesures nouvelles, de périmètre ou de transfert 100 000
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recettes fiscales nettes Voies et Moyens I IMPÔT SUR LE REVENU PLF 2019 -->
 
 #### Acomptes de crédits et de réductions d'impôts sur le revenu : 08
 
@@ -829,7 +809,6 @@ Mesures nouvelles, de périmètre ou de transfert -200 000
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LES SOCIÉTÉS Recettes fiscales nettes Voies et Moyens I 27 -->
 
 ### IMPÔT NET SUR LES SOCIÉTÉS
 
@@ -866,7 +845,6 @@ L’impôt sur les sociétés est versé par les sociétés selon un système d�
 Depuis 2005, les sociétés dont le chiffre d’affaires est supérieur à un certain seuil doivent appuyer le calcul de leur dernier acompte sur leur résultat fiscal estimé pour l’année en cours, les modalités de ce « cinquième acompte » (qui représente la majoration du dernier versement due au titre de cette règle de calcul) ayant été modifiées en LFI 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recettes fiscales nettes Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
 
 Ainsi en l’état actuel de la législation, pour les sociétés réalisant plus de 250 M€ de chiffre d’affaires et dont le bénéfice augmente au-delà d’un certain seuil, le dernier acompte doit représenter un certain pourcentage de l’impôt total dû au titre de l’année en cours, net des trois acomptes déjà versés, sous peine de pénalités. En sens inverse, toutes les entreprises ont la possibilité de moduler à la baisse leurs acomptes lorsque leur bénéfice diminue (autolimitation). Le présent PLF introduit une modification limitée à 2019 des pourcentages dus au titre du dernier acompte par les entreprises dont les chiffres d’affaires sont compris entre 250 M€ et 5 Md€ (95 % au lieu de 80 % pour la première tranche et 98 % au lieu de 90 % pour la seconde, la tranche supérieure étant inchangée).
 
@@ -909,7 +887,6 @@ L’évaluation des recettes se fait poste par poste (acomptes, cinquième acomp
 - Enfin, le bénéfice fiscal 2019, lui aussi projeté à partir d’indicateurs macro-économiques, permet d’estimer le cinquième acompte net de l’autolimitation qui sera versé en 2019.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LES SOCIÉTÉS Recettes fiscales nettes Voies et Moyens I 29 -->
 
 ###### 2.2. Estimation de l’évolution du bénéfice fiscal
 
@@ -958,7 +935,6 @@ Au total, l’évolution spontanée de l’impôt net sur les sociétés serait 
 - diverses mesures incluant notamment les effets des mesures successives concernant le prêt à taux zéro et les effets des mesures relatives à la fiscalité énergétique.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recettes fiscales nettes Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
 
 ##### ÉVALUATION PROPOSÉE POUR 2019
 
@@ -1008,7 +984,6 @@ La prévision d’impôt sur les sociétés pour 2019 inclut également l’effe
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LES SOCIÉTÉS Recettes fiscales nettes Voies et Moyens I 31 -->
 
 <!-- tableau id=p031-t130 pages=31-34 -->
 - **Unité** : (en milliers d'euros)
@@ -1089,7 +1064,6 @@ La prévision d’impôt sur les sociétés pour 2019 inclut également l’effe
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recettes fiscales nettes Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
@@ -1108,7 +1082,6 @@ La prévision d’impôt sur les sociétés pour 2019 inclut également l’effe
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LES SOCIÉTÉS Recettes fiscales nettes Voies et Moyens I 35 -->
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
@@ -1138,7 +1111,6 @@ La prévision d’impôt sur les sociétés pour 2019 inclut également l’effe
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recettes fiscales nettes Voies et Moyens I CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS PLF 2019 -->
 
 ### CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
@@ -1185,7 +1157,6 @@ La prévision s’établit à 1 280 M€ en 2019, en légère hausse par rapport
 (en milliers d'euros)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Recettes fiscales nettes Voies et Moyens I 37 -->
 
 ### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -1233,7 +1204,6 @@ C’est sur la TICPE totale (avant transferts aux collectivités territoriales) 
 Hormis transferts spécifiques, les montants de TICPE garantis aux régions et départements en loi de finances initiale sont calculés à partir de fractions appliquées à des consommations historiques (actuellement celles de 2008). Les montants qui leurs sont transférés chaque mois s’appuient toutefois sur les volumes de l’année en cours. Les montants transférés mensuellement peuvent ainsi s’avérer inférieurs aux montants garantis, les régions et départements bénéficiant alors de régularisations en fin d’année :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recettes fiscales nettes Voies et Moyens I TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2019 -->
 
 - concernant les régions (dispositif LRL), la régularisation au titre de l’année N intervient en janvier de l’année N+1 : ce transfert est comptabilisé budgétairement en N pour les régions - durant la période complémentaire - mais en N+1 pour l’État ;
 
@@ -1278,7 +1248,6 @@ La prévision de TICPE brute s’établit à 17,0 Md€ en 2019 en tenant notamm
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Recettes fiscales nettes Voies et Moyens I 39 -->
 
 <!-- tableau id=p039-t116 pages=39 -->
 - **Unité** : (en milliers d'euros)
@@ -1299,7 +1268,6 @@ La prévision de TICPE brute s’établit à 17,0 Md€ en 2019 en tenant notamm
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recettes fiscales nettes Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2019 -->
 
 ### TAXE NETTE SUR LA VALEUR AJOUTÉE
 
@@ -1342,7 +1310,6 @@ Chaque mois, l’entreprise calcule la TVA encaissée sur les ventes du mois pr�
 Les recettes budgétaires nettes de taxe sur la valeur ajoutée sont le résultat de la différence entre recettes budgétaires brutes et remboursements et dégrèvements de TVA (dans une très grande majorité remboursements et restitutions liés à la mécanique de l’impôt – il n’existe pas de poste de remboursements et dégrèvements liés à des politiques publiques en matière de TVA). Une fraction de la TVA nette budgétaire totale est par ailleurs transférée aux administrations de sécurité sociale. À compter de 2018, une part de TVA nette est également affectée aux régions en remplacement de leur dotation globale de fonctionnement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 TAXE SUR LA VALEUR AJOUTÉE Recettes fiscales nettes Voies et Moyens I 41 -->
 
 ###### 2. Méthode de prévision
 
@@ -1377,7 +1344,6 @@ La prévision est révisée à 157,0 Md€ en 2018, dont 211,4 Md€ de TVA brut
 La prévision de TVA nette s’établit à 130,3 Md€ en 2019, dont 186,3 Md€ de TVA brute et 55,9 Md€ de remboursements et dégrèvements. Cette prévision tient compte d’une évolution spontanée de la TVA nette totale fixée à 3,3 % en 2019 (en hausse de 0,3 pt par rapport à la prévision macroéconomique de croissance des emplois taxables qui ressortirait à 3,0 %), de 0,7 Md€ de mesures nouvelles et antérieures et d’un transfert supplémentaire de TVA à la Sécurité sociale d’un montant de 32,5 Md€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recettes fiscales nettes Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2019 -->
 
 La prévision inclut ainsi les mesures suivantes :
 
@@ -1430,7 +1396,6 @@ Depuis le 1er janvier 2018, une fraction de TVA est affectée aux régions en re
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 TAXE SUR LA VALEUR AJOUTÉE Recettes fiscales nettes Voies et Moyens I 43 -->
 
 <!-- tableau id=p043-t121 pages=43 -->
 |  |  |  |
@@ -1458,7 +1423,6 @@ Depuis le 1er janvier 2018, une fraction de TVA est affectée aux régions en re
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recettes fiscales nettes Voies et Moyens I AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES PLF 2019 -->
 
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES
 
@@ -1500,7 +1464,6 @@ La prévision s’établit à 3 415 M€ en 2019, en hausse de 2,6 % par rapport
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales nettes Voies et Moyens I 45 -->
 
 ### AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
@@ -1535,7 +1498,6 @@ La prévision s’établit à 3 415 M€ en 2019, en hausse de 2,6 % par rapport
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recettes fiscales nettes Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2019 -->
 
 ### Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu (ligne 1401)
 
@@ -1596,7 +1558,6 @@ La prévision est révisée à 4 070 M€ en 2018 en raison du dynamisme des div
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales nettes Voies et Moyens I 47 -->
 
 ### Précompte dû par les sociétés au titre de certains bénéfices distribués (loi n°65-566 du 12 juillet 1965 art 3) (ligne 1404)
 
@@ -1662,7 +1623,6 @@ La prévision est révisée à 1 767 M€ en 2018 et se décompose de la façon 
 - 1 200 M€ au titre du nouvel impôt sur la fortune immobilière ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recettes fiscales nettes Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2019 -->
 
 - 567 M€ au titre de l’impôt de solidarité sur la fortune des années antérieures, dont 267 M€ au titre du Service de traitement des déclarations rectificatives qui a fermé le 31 décembre 2017 mais qui continue de donner lieu à paiement au titre des dossiers déposés avant cette date.
 
@@ -1703,7 +1663,6 @@ La prévision est par conséquent révisée à 135 M€ en 2018 afin de tenir co
 La prévision s’établit à 100 M€ en 2019, dans une vision prudente, compte tenu du caractère historiquement heurté de cette recette.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales nettes Voies et Moyens I 49 -->
 
 <!-- tableau id=p049-t116 pages=49 -->
 - **Unité** : (en milliers d'euros)
@@ -1773,7 +1732,6 @@ La prévision est révisée à 31 M€en 2018 compte tenu de la moins-value cons
 La prévision s’établit à 32 M€ en 2019, en hausse de 3,0 % par rapport à 2018 (hypothèse d’élasticité unitaire à la croissance).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recettes fiscales nettes Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2019 -->
 
 <!-- tableau id=p050-t128 pages=50 -->
 - **Unité** : (en milliers d'euros)
@@ -1836,7 +1794,6 @@ La prévision est par conséquent révisée à 198 M€en 2018 afin de tenir com
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales nettes Voies et Moyens I 51 -->
 
 ### Cotisation nationale de péréquation de taxe professionnelle (ligne 1421)
 
@@ -1904,7 +1861,6 @@ Le prélèvement social sur les revenus du patrimoine, jusqu’à présent affec
 Le prélèvement social sur les produits de placement, jusqu’à présent affecté au Fonds de solidarité vieillesse et à la Caisse nationale de solidarité pour l’autonomie, est assis sur les produits de placement. Il est issu de la fusion du prélèvement social sur les produits de placement et de la contribution additionnelle au prélèvement social sur les produits de placement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recettes fiscales nettes Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2019 -->
 
 <!-- tableau id=p052-t168 pages=52 -->
 - **Titre** : La prévision s’établit à 4 039 M€en 2019.
@@ -1966,7 +1922,6 @@ Les encaissements s’établissent à 629 M€ à fin août 2018.
 La prévision est par conséquent révisée à 1 079 M€ afin de tenir compte du dynamisme des encaissements constaté à fin août.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales nettes Voies et Moyens I 53 -->
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2019
 
@@ -2012,7 +1967,6 @@ La prévision s’établit à 1 095 M€ en 2019 et tient notamment compte des �
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2019 -->
 
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
@@ -2069,7 +2023,6 @@ La prévision s’établit à 1 095 M€ en 2019 et tient notamment compte des �
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 55 -->
 
 ### Droits de mutations à titre onéreux (lignes 1701-1704)
 
@@ -2096,7 +2049,6 @@ Les encaissements s’établissent à 498 M€ à fin août 2018, contre 429 M�
 La prévision est révisée à 708 M€ en 2018, en hausse de 10 % par rapport à 2017, afin de tenir compte du dynamisme des encaissements constaté à fin août.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2019 -->
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2019
 
@@ -2150,7 +2102,6 @@ Les recettes au titre des successions se sont élevées à 10,6 Md€ en 2017 (d
 Comme expliqué dans l’exposé général des motifs du projet de loi de règlement pour 2017, la création fin 2017 de nouvelles structures dédiées aux missions d’enregistrement, accompagnée d’un nouveau dispositif informatique, a conduit à un retard dans la comptabilisation des droits d’enregistrement qui n’ont pas pu être imputés comptablement à leur bénéficiaire pour un montant d’environ 1,52 Md€, réparti entre 0,20 Md€ de recettes au titre des donations (ligne 1705) et 1,32 Md€ de recettes au titre des successions (ligne 1706).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 57 -->
 
 ##### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2018
 
@@ -2213,7 +2164,6 @@ La prévision est révisée à 719 M€ en 2018 sous l’effet de la reprise en 
 Les recettes se sont élevées à 466 M€ en 2017, contre une prévision à 524 M€ dans la dernière LFR.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2019 -->
 
 ##### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2018
 
@@ -2278,7 +2228,6 @@ La prévision est révisée à 189 M€ en 2018 sous l’effet de la reprise en 
 La prévision s’établit à 195 M€ en 2019, en hausse de 3,0 % par rapport à la prévision révisée pour 2018 (hypothèse d’élasticité unitaire à la croissance). Elle tient compte par ailleurs de l’effet, globalement neutre, de l’article 52 du présent projet de loi de finances relatif à la suppression de l’exonération de taxe sur les conventions d’assurance sur la garantie décès des contrats d’assurance emprunteur, qui générerait un rendement de 100 M€ affecté à la société Action Logement Services.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 59 -->
 
 <!-- tableau id=p059-t116 pages=59 -->
 - **Unité** : (en milliers d'euros)
@@ -2350,7 +2299,6 @@ La prévision de la loi de finances initiale s’établit à 10,4 Md€en 2018.
 Les encaissements s’établissent à 7,4 Md€à fin août 2018 contre 7,0 Md€ à fin août 2017 :
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2019 -->
 
 - la TICFE ressort à 5,5 Md€ à fin août 2018 contre 5,6 Md€ à fin août 2017 ;
 
@@ -2403,7 +2351,6 @@ Les recettes se sont élevées à 4 M€ en 2017, contre une prévision à 2 M�
 [^621]: 621 430
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 61 -->
 
 ##### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2018
 
@@ -2468,7 +2415,6 @@ La prévision est révisée à 750 M€ en 2018 afin de tenir compte du dynamism
 La prévision est ramenée à 700 M€ en 2019, dans une vision prudente.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2019 -->
 
 <!-- tableau id=p062-t116 pages=62 -->
 - **Unité** : (en milliers d'euros)
@@ -2533,7 +2479,6 @@ Les recettes se sont élevées à 40 M€ en 2017, contre une prévision à 41 M
 - 10 M€ au titre de la taxe spéciale sur la publicité télévisée ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 63 -->
 
 - 26 M€ au titre du produit de la taxe sur la publicité diffusée par voie de radiodiffusion sonore et de télévision ;
 
@@ -2604,7 +2549,6 @@ La prévision est maintenue inchangée à 24 M€ en 2018.
 La prévision est maintenue à 24 M€ en 2019.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2019 -->
 
 ### Taxe sur les installations nucléaires de base (ligne 1781)
 
@@ -2676,7 +2620,6 @@ La prévision s’établit à 2 412 M€ en 2019, avec une évolution spontanée
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 65 -->
 
 ### Prélèvements sur le produit des jeux dans les casinos (ligne 1786)
 
@@ -2748,7 +2691,6 @@ La prévision est révisée à 453 M€ en 2018 au regard des encaissements cons
 La prévision s’établit à 566 M€ en 2019. Cette prévision fait l’hypothèse d’une croissance structurelle des mises avec une évolution spontanée de 25 % en 2019.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2019 -->
 
 <!-- tableau id=p066-t116 pages=66 -->
 - **Unité** : (en milliers d'euros)
@@ -2815,7 +2757,6 @@ La prévision s’établit à 1 122 M€ en 2019 en tenant compte des deux effet
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 67 -->
 
 <!-- tableau id=p067-t116 pages=67 -->
 - **Unité** : (en milliers d'euros)
@@ -2876,7 +2817,6 @@ La prévision s’établit à 500 M€ en 2019, en tenant compte de la baisse du
 # Remboursements et dégrèvements
 
 <!-- p. 69 -->
-<!-- entete-page: PLF RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS Remboursements et dégrèvements Voies et Moyens I 69 -->
 
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
@@ -2923,10 +2863,8 @@ La prévision s’établit à 500 M€ en 2019, en tenant compte de la baisse du
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Remboursements et dégrèvements Voies et Moyens I RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS PLF -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Remboursements et dégrèvements Voies et Moyens I 71 -->
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT
 
@@ -2959,7 +2897,6 @@ La majeure partie des remboursements et dégrèvements est liée à la mécaniqu
 Les remboursements et dégrèvements liés à des politiques publiques (crédits d’impôt notamment) ont été en net recul depuis 2010 et jusqu’en 2013, d’une part compte tenu du contrecoup positif des mesures du plan de relance 2009, et d’autre part compte tenu des efforts de réduction de niches fiscales engagés. L’exécution 2013 a ainsi été en baisse de - 14,2 % par rapport à 2012. A l’inverse, l’exécution 2014 s’est caractérisée par une très forte hausse (+ 78 % par rapport à 2013) des R et D liés à des politiques publiques, due notamment à la mise en place du crédit d’impôt en faveur de la compétitivité et de l’emploi. La montée en charge du CICE s’est poursuivie en 2015, avec une hausse de + 17,4 % de ces R et D. La tendance s'est infléchie en 2016, avec l’extinction de la PPE (- 4,5 %), mais est repartie à la hausse en 2017 (+ 24,7 %) sous l’effet de la poursuite de la montée en charge du CICE. La hausse se poursuivrait en 2018 (+ 31,7%) en raison de la montée en charge du CICE, de l’uniformisation de l’aide à l’emploi d’un salarié à domicile et, dans une moindre mesure, de la fiscalité écologique. En 2019, la hausse aurait été de 3,1 % à nomenclature inchangée, mais l’accompagnement du prélèvement à la source conduirait à une hausse supplémentaire de 11,2 Md€ des remboursements et dégrèvements dans la nouvelle nomenclature, à prévision d’IR net inchangée.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2019 -->
 
 Les autres remboursements et dégrèvements sont liés à la gestion de l’impôt. Il s’agit d’opérations diverses telles que notamment les restitutions des sommes indûment perçues, les remboursements et rectifications de produits d'État encaissés les années antérieures, l’apurement des créances (remises de débet et admissions en non-valeur). C’est dans cette catégorie que sont notamment comptabilisées les dépenses de contentieux.
 
@@ -2993,7 +2930,6 @@ Dans le présent PLF, l’évaluation pour 2018 des remboursements et dégrèvem
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Remboursements et dégrèvements Voies et Moyens I 73 -->
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2019
 
@@ -3035,7 +2971,6 @@ Au total, la prévision 2019 de remboursements et dégrèvements liés à la ges
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2019 -->
 
 #### Impôt sur le revenu : 05
 
@@ -3080,7 +3015,6 @@ Mesures nouvelles, de périmètre ou de transfert 100 000
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Remboursements et dégrèvements Voies et Moyens I 75 -->
 
 - Réduction homothétique de 10% des réductions et crédits d'impôt qui entrent dans le champ du plafonnement prévu à l’article 200-0 A du code général des impôts à l'exclusion du crédit d'impôt au titre des sommes versées pour l'emploi d'un salarié à domicile (199 sexdecies), du crédit d'impôt au titre des frais de garde des jeunes enfants, (200 quater B) et de la réduction d'impôt pour investissement locatif dans les DOM (199 undecies C).
 
@@ -3121,7 +3055,6 @@ Mesures nouvelles, de périmètre ou de transfert 100 000
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2019 -->
 
 #### Acomptes de crédits et de réductions d'impôts sur le revenu : 08
 
@@ -3210,7 +3143,6 @@ Mesures nouvelles, de périmètre ou de transfert -200 000
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Remboursements et dégrèvements Voies et Moyens I 77 -->
 
 <!-- tableau id=p077-t141 pages=77 -->
 - **Titre** : Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Dations en paiement, intérêts moratoires, remises de débets : 08
@@ -3234,7 +3166,6 @@ Mesures nouvelles, de périmètre ou de transfert 100 000
 100 000
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX PLF 2019 -->
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX
 
@@ -3269,7 +3200,6 @@ Le montant révisé pour 2018 dans le cadre du présent PLF revoit cette prévis
 Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2018 à 19,9 Md€, soit une augmentation de 3,8 Md€ par rapport à la prévision révisée pour 2018.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX Remboursements et dégrèvements Voies et Moyens I 79 -->
 
 Cette hausse s’explique principalement par la mesure de dégrèvement de taxe d'habitation pour 80 % des foyers évoquée supra qui monte en charge pour la deuxième année de sa mise en œuvre (0,2 Md€ de dégrèvement anticipé et 3,6 Md€ de dégrèvement principal en 2019).
 
@@ -3324,7 +3254,6 @@ Cette hausse s’explique principalement par la mesure de dégrèvement de taxe 
 # Recettes non fiscales
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 Recettes non fiscales Voies et Moyens I 81 -->
 
 ##### TABLEAU RÉCAPITULATIF
 
@@ -3361,7 +3290,6 @@ En 2017, les recettes non fiscales s’élèvent à 13,8 Md€, soit une légèr
 Le tableau ci-dessous récapitule les principaux mouvements de recettes non fiscales en 2017 (exécution par rapport à la LFI 2017).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Recettes non fiscales Voies et Moyens I PLF 2019 -->
 
 ##### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2018
 
@@ -3378,7 +3306,6 @@ Les recettes non fiscales s’établiraient à 13,4 Md€ en 2018, en hausse de 
 La prévision au titre des amendes prononcées par l’Autorité de la concurrence est provisoirement maintenue à 500 M€ en 2018 dans l’attente d’une révision en PLFR 2018 à la lumière des encaissements constatés.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 Recettes non fiscales Voies et Moyens I 83 -->
 
 ##### L’ÉVOLUTION PROPOSÉE POUR 2019
 
@@ -3399,7 +3326,6 @@ Ces évolutions sont expliquées de façon plus détaillée dans les description
 Le tableau ci-dessous récapitule les principaux mouvements de recettes non fiscales en 2018 (prévision révisée par rapport à la LFI 2018) et en 2019 (par rapport à la prévision révisée pour 2018).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Recettes non fiscales Voies et Moyens I DIVIDENDES ET RECETTES ASSIMILÉES PLF 2019 -->
 
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
@@ -3434,7 +3360,6 @@ La prévision de versement du dividende de la Caisse des dépôts et consignatio
 Pour mémoire, une modification temporaire des règles de calcul du versement est intervenue en février 2016 : pour les versements 2016 et 2017, la règle d’un versement représentant 50 % du résultat net consolidé dans la limite de 50 % du résultat net social a été appliquée ; cela devait permettre à la Caisse des dépôts et consignations d’augmenter ses fonds propres et de mobiliser une enveloppe importante destinée à l’investissement.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 DIVIDENDES ET RECETTES ASSIMILÉES Recettes non fiscales Voies et Moyens I 85 -->
 
 Pour 2019, la prévision de produit des participations de l’État dans les entreprises financières s’établit à 3,9 Md€.
 
@@ -3476,7 +3401,6 @@ Enfin, en comptabilité nationale, la CRIS fait partie des prélèvements obliga
 La prévision pour 2018 s’établit à 479 M€, contre une exécution 2017 de 576 M€ et une prévision LFI 2018 de 447 M€. Cette diminution de la prévision 2018 par rapport à l’exécution 2017 est liée, d’une part, à un résultat en baisse entre 2017 et 2018 et, d’autre part, à la non récurrence de la contribution exceptionnelle à l’impôt sur les sociétés de 15 % applicable à l’exercice 2017. La légère variation à la hausse de la prévision 2018 par rapport à la LFI est, quant à elle, due à un montant de liquidation de la CRIS 2017 plus important que prévu.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Recettes non fiscales Voies et Moyens I DIVIDENDES ET RECETTES ASSIMILÉES PLF 2019 -->
 
 Pour 2019, le montant prévisionnel de la contribution de la Caisse des dépôts et consignations représentative de l’impôt sur les sociétés s’établirait à 410 M€, en baisse de 0,1 Md€ par rapport à 2018. Cette révision à la baisse est liée à un résultat stable de la Caisse des dépôts et consignations et à la non récurrence, en 2019, de l’importante liquidation de la CRIS N-1 intervenue en 2018.
 
@@ -3521,7 +3445,6 @@ Pour 2019, la prévision s’établit à 4 M€.
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 PRODUITS DU DOMAINE DE L'ÉTAT Recettes non fiscales Voies et Moyens I 87 -->
 
 ### PRODUITS DU DOMAINE DE L'ÉTAT
 
@@ -3558,7 +3481,6 @@ Les recettes prévues pour 2018 s’établissent à 8 M€, contre 173 M€ en L
 1Notamment définies par les articles L.1126-1 et L.1126-4 du code général de la propriété des personnes publiques (CG3P).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L'ÉTAT PLF 2019 -->
 
 été transférée de la ligne 2202 « Autres revenus du domaine public » vers la ligne 2203 « Revenus du domaine privé ». Cette évolution de nomenclature rend mieux compte de la  distinction entre le domaine public et le domaine privé, telle que l'entend le code général de la propriété des personnes publiques.
 
@@ -3593,7 +3515,6 @@ Pour 2019, la prévision s'établit à 310 M€, compte tenu de l’achèvement 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 PRODUITS DU DOMAINE DE L'ÉTAT Recettes non fiscales Voies et Moyens I 89 -->
 
 ### Paiement par les administrations de leurs loyers budgétaires (ligne 2209)
 
@@ -3630,7 +3551,6 @@ Aucune contribution n’est prévue en 2018 et en 2019.
 Cette ligne, créée en 2009, a pour vocation de mieux retracer les produits de cessions d’actifs, à l’exclusion de ceux relatifs au patrimoine immobilier. Il pourra s’agir par exemple de produits de la cession de biens appartenant à l'État réalisée dans le cadre des opérations de délocalisation, ou encore de ventes d'actifs non immobilisés (matériels ou autres…) dans le cadre des procédures dérogatoires.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L'ÉTAT PLF 2019 -->
 
 Aucune contribution n’est prévue en 2018 et en 2019.
 
@@ -3651,7 +3571,6 @@ Cette nouvelle prévision de 11 M€ est reconduite pour 2019.
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 PRODUITS DE LA VENTE DE BIENS ET SERVICES Recettes non fiscales Voies et Moyens I 91 -->
 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
@@ -3688,7 +3607,6 @@ Pour 2019, le montant des remboursements prévus est estimé à 421 M€, selon 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2019 -->
 
 ### Autres frais d'assiette et de recouvrement (ligne 2303)
 
@@ -3738,7 +3656,6 @@ Les encaissements attendus sur cette ligne en 2018 et 2019 sont très faibles.
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 PRODUITS DE LA VENTE DE BIENS ET SERVICES Recettes non fiscales Voies et Moyens I 93 -->
 
 ### Produits de la vente de divers services (ligne 2306)
 
@@ -3777,7 +3694,6 @@ Cette prévision de 15 M€ est reconduite pour 2019.
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2019 -->
 
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
@@ -3814,7 +3730,6 @@ Le montant des intérêts des programmes 851 et 853 est relativement stable dans
 La prévision de la LFI à 162 M€ pour 2018 est revue à la baisse à 84 M€, du fait principalement du décalage à 2019 de l'opération de refinancement de la dette somalienne via le programme 852. La prévision de recette pour cette ligne inclut les prêts aux États membres de l'Union européenne dont la monnaie est l'euro pour un montant de 10 M€ en 2018.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Recettes non fiscales Voies et Moyens I 95 -->
 
 Pour 2019, la prévision s’élève à 153 M€ dont 46 M€ pour le programme 851, 52 M€ pour le programme 852 et 55 M€ pour le programme 854 retraçant les prêts aux États membres de l'Union européenne dont la monnaie est l'euro compte tenu du scénario de taux. Cette prévision tient compte du calendrier de traitement des opérations de refinancement de dettes d’États étrangers.
 
@@ -3915,7 +3830,6 @@ Par leur nature et leur caractère assez imprévisibles, le montant des recettes
 Conformément aux préconisations de la Cour des comptes, cette ligne accueille notamment les reversements au budget général, opérés dans le cadre des mécanismes de rééchelonnement de dettes issues de prêts souverains pour lesquels l’État aura pu être appelé en garantie, ces créances s’analysant, selon la Cour, comme des créances subrogatives. Par suite, les éventuels intérêts moratoires courant sur le droit de créance acquis par l’État par son intervention en qualité de caution, ont également vocation à s’imputer sur cette ligne.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Recettes non fiscales Voies et Moyens I 97 -->
 
 La prévision de la LFI de 14 M€ pour 2018 est légèrement revue à la baisse à 13 M€, du fait de l'exécution de l'année passée.
 
@@ -3948,7 +3862,6 @@ Pour 2018, la prévision s'établit à 27 M€, au vu de l'évolution des année
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Recettes non fiscales Voies et Moyens I AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES PLF 2019 -->
 
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
@@ -3990,7 +3903,6 @@ Pour 2019, la prévision s’établit à 497 M€.
 Les recettes enregistrées sur cette ligne sont constituées par les diverses sanctions prononcées, dans le domaine de la concurrence, par des autorités nationales ou communautaires.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES Recettes non fiscales Voies et Moyens I 99 -->
 
 La prévision de la LFI de 500 M€ pour 2018 est provisoirement maintenue dans l’attente d’une actualisation en PLFR, à la lumière des encaissements constatés.
 
@@ -4027,7 +3939,6 @@ Cette ligne enregistre l’ensemble des recettes sur titre de perception émis o
 Que l'État soit en demande ou en défense, l'AJE est (sauf exceptions légales ou réglementaires) le représentant de l'État devant toutes les juridictions civiles ou commerciales pour les causes étrangères à l'impôt et au Domaine ; l’AJE disposant, pour l'exercice de son mandat légal de représentation en justice, auprès de chaque cour d'appel et de chaque tribunal de grande instance d'avoués et d'avocats nommés par arrêté du ministre chargé du budget.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Recettes non fiscales Voies et Moyens I AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES PLF 2019 -->
 
 La ligne 2504 enregistre ainsi l’ensemble des recouvrements opérés au profit de l'État par l'AJE ou toute autorité ainsi spécialement investie, par délégation ou ponctuellement, de la qualité d'agent judiciaire du Trésor pour ester en justice au nom et pour le compte de l'État.
 
@@ -4073,7 +3984,6 @@ Pour 2019, la prévision s’établit à 460 M€, au vu de l’évolution des a
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES Recettes non fiscales Voies et Moyens I 101 -->
 
 ### Frais de poursuite (ligne 2510)
 
@@ -4123,7 +4033,6 @@ Les encaissements attendus sur cette ligne en 2018 et en 2019 sont très faibles
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Recettes non fiscales Voies et Moyens I AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES PLF 2019 -->
 
 ### Pénalités (ligne 2513)
 
@@ -4142,7 +4051,6 @@ Cette nouvelle prévision de 2 M€ est reconduite pour 2019.
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 DIVERS Recettes non fiscales Voies et Moyens I 103 -->
 
 ### DIVERS
 
@@ -4178,7 +4086,6 @@ Cette nouvelle prévision de 2 M€ est reconduite pour 2019.
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Recettes non fiscales Voies et Moyens I DIVERS PLF 2019 -->
 
 ### Reversements de Natixis (ligne 2601)
 
@@ -4223,7 +4130,6 @@ Au total, la contribution globale de la Caisse des dépôts et consignations (ve
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 DIVERS Recettes non fiscales Voies et Moyens I 105 -->
 
 ### Divers produits de la rémunération de la garantie de l'État (ligne 2604)
 
@@ -4276,7 +4182,6 @@ Pour 2019, la prévision s’établit à 8 M€, au vu de l’évolution des ann
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Recettes non fiscales Voies et Moyens I DIVERS PLF 2019 -->
 
 ### Prélèvement effectué sur les salaires des conservateurs des hypothèques (ligne 2613)
 
@@ -4315,7 +4220,6 @@ Les encaissements attendus sur cette ligne en 2018 et en 2019 sont très faibles
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 DIVERS Recettes non fiscales Voies et Moyens I 107 -->
 
 ### Frais d'inscription (ligne 2616)
 
@@ -4363,7 +4267,6 @@ La prévision de la LFI de 6 M€ pour 2018 est maintenue et reconduite pour 201
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Recettes non fiscales Voies et Moyens I DIVERS PLF 2019 -->
 
 ### Récupération d'indus (ligne 2620)
 
@@ -4409,7 +4312,6 @@ Cette ligne est alimentée par des reversements provenant de la BEI (Banque euro
 Ces prêts, mis en œuvre par la BEI ou la Commission, sont consentis dans le cadre des conventions entre l’Union européenne et les pays ACP, conventions dites de Yaoundé et de Lomé, I, II et III (soit du 2e au 8e FED).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 DIVERS Recettes non fiscales Voies et Moyens I 109 -->
 
 La prévision de la LFI de 18 M€ pour 2018 est révisée à la baisse à 14 M€, du fait de l’exécution de l'année passée.
 
@@ -4455,7 +4357,6 @@ Pour 2019, la prévision s'établit à 32 M€, au vu de l'évolution des année
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Recettes non fiscales Voies et Moyens I DIVERS PLF 2019 -->
 
 ### Recettes diverses en provenance de l'étranger (ligne 2625)
 
@@ -4496,7 +4397,6 @@ Aucune recette n’est prévue en 2018 et 2019.
 Cette ligne accueille notamment les reversements par les établissements financiers de gains de change, les reversements de la part communautaire de la prime au maintien du troupeau des vaches allaitantes, les reversements d’indemnités compensatoires de handicaps naturels, les remboursements de dégrèvements au titre de la THLV (taxe d'habitation sur les logements vacants), les remboursements par le Fonds d’intervention et de réglementation du marché du sucre, ainsi que par l’office national interprofessionnel des vins et la société des alcools viticoles, des rémunérations des personnels mis à leur disposition, les reversements des sommes perçues à tort au titre de l’indemnité compensatrice versée aux employeurs d’apprentis (loi n° 96-376 du 6 mai 1996).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 DIVERS Recettes non fiscales Voies et Moyens I 111 -->
 
 La ligne enregistre aussi la contribution forfaitaire représentative des frais de réacheminement des étrangers dans leur pays d’origine, les versements par France Télécom de l'indemnité compensatrice forfaitaire prévue par la loi du 2 juillet 1990 relative à l'organisation du service public de la poste et des télécommunications, les versements de l'ACOSS relatifs à la régularisation des remboursements au titre du FNS (Fonds national de solidarité), divers versements de l’ONU, le remboursement de l’aide exceptionnelle versée par le secrétariat d’État à l’Outre-mer, zone dite «des 50 pas géométriques», les reversements au titre du FEOGA-Garantie et POSEÏDOM-Sucre, les versements relatifs aux débets juridictionnels, ainsi que diverses autres recettes.
 
@@ -4539,7 +4439,6 @@ Mesures nouvelles, de périmètre ou de transfert 4 500
 - Prélèvement sur ressources accumulées de la Chambre nationale de la batellerie artisanale (CNBA) 4 500
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Recettes non fiscales Voies et Moyens I DIVERS PLF 2019 -->
 
 ### Autres produits divers (ligne 2699)
 
@@ -4568,7 +4467,6 @@ Pour 2019, la prévision s'établit à 179 M€, au vu de l'évolution des anné
 # Prélèvements sur les recettes de l'État
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 115 -->
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
@@ -4601,7 +4499,6 @@ Pour 2019, la prévision s'établit à 179 M€, au vu de l'évolution des anné
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2019 -->
 
 La nomenclature des prélèvements sur recettes tient compte dans le présent Voies et Moyens, de la suppression de deux lignes (3117 et 3120) correspondant à deux anciennes dotations ou compensations ne donnant plus lieu à des prélèvements sur recettes.
 
@@ -4642,7 +4539,6 @@ Le montant de la DSI en PLF 2019 s’établit à 11 M€, soit -1,7 M€ par rap
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 117 -->
 
 ### Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements (ligne 3104 )
 
@@ -4677,7 +4573,6 @@ Ce prélèvement a été institué par la loi de finances pour 1992 afin de comp
 Le périmètre de ce PSR a évolué en 2012. Il comprend désormais les montants alloués au titre de la compensation de réduction pour création d’établissement (RCE), auparavant intégrés au PSR au titre de la dotation de compensation de la TP qui est désormais supprimé, ainsi que les nouvelles compensations au titre des allègements de cotisation sur la valeur ajoutée des entreprises (CVAE).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2019 -->
 
 Le montant ouvert en PLF 2019 s’élève à 2 200 M€, soit environ 120 M€ au-delà du montant de la LFI 2018. Ce montant tient compte de l’évolution spontanée de ces allocations, notamment du fait de la compensation de l’exonération de CFE pour les entreprises réalisant un faible chiffre d’affaires.
 
@@ -4712,7 +4607,6 @@ Afin d’accompagner les départements dans leur politique de retour à l’empl
 - une troisième part au titre de l’insertion (30 % du fonds), qui vise à accompagner les politiques de retour à l’emploi (Revenu de solidarité active (RSA) et contrats de travail aidés). Les critères de répartition de cette troisième part ont été modifiés par la LFI 2017 afin de tenir compte des besoins identifiés sur chaque territoire, et des efforts réalisés par les départements en matière de financement des contrats aidés.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 119 -->
 
 La LFR 2006 a porté la dotation du fonds à 500 M€ par an en 2006, 2007, 2008, 2009 et 2010. Ce montant a été reconduit en 2011 et 2012, puis par la LFI 2013 pour la période 2013-2015, et enfin par la LFI 2015 pour la période 2015-2017. L’article 89 de la LFI 2017 a pérennisé ce fonds à hauteur de 500 M€. Le montant figurant au PLF 2019 s’élève toutefois à 492 M€ du fait d’une mesure de périmètre de -8,1 M€ liée à la recentralisation du RSA concernant le département de Mayotte.
 
@@ -4746,7 +4640,6 @@ Le révisé 2018 s’établit à 3 042 M€, soit environ 102 M€ au-dessus du 
 Dans le PLF pour 2019, la DCRTP sera minorée dans le cadre du mécanisme des variables d’ajustement pour gager les hausses des concours financiers de l’État aux collectivités territoriales par rapport aux plafonds prévus par la loi de programmation des finances publiques pour les années 2018 à 2022. Cette minoration atteint -15 M€ pour le bloc communal, -25 M€ pour les départements et -25 M€ pour les régions. La DCRTP atteindra ainsi 2 977 M€ en PLF 2019.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2019 -->
 
 ### Dotation de compensation de la réforme de la taxe professionnelle (ligne 3122 )
 
@@ -4788,7 +4681,6 @@ Depuis 2011, seules certaines allocations compensatrices composant la dotation p
 La dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP) a été créée par l’article 51 de la loi de finances pour 2011 (n° 2010-1657 du 29 décembre 2010) afin d’accroître la lisibilité des concours de l’État aux collectivités. En 2011, cette dotation était financée par le PSR au titre de la dotation de compensation de la taxe professionnelle désormais supprimée (ex ligne 3105), et par la compensation d’exonération au titre de la réduction de la fraction des recettes prises en compte dans les bases de taxe professionnelle des titulaires de bénéfices non commerciaux également supprimée (ex ligne 3114).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 121 -->
 
 Depuis 2012, le PSR correspondant à la DUCSTP regroupe la fraction des anciens PSR de compensation de la taxe professionnelle hors réduction pour création d’établissement et de compensation de l’abaissement de la fraction des recettes des titulaires de bénéfices non-commerciaux qui revenait aux communes et à leurs groupements à fiscalité propre.
 
@@ -4823,7 +4715,6 @@ sociale et économique
 [^8]: 8 000
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2019 -->
 
 ### Fonds de compensation des nuisances aéroportuaires (ligne 3133 )
 
@@ -4865,7 +4756,6 @@ L’article 15 de la LFI 2016, modifié par l’article 2 de la LFR 2016, a pré
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 123 -->
 
 ### Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane (ligne 3136 )
 
@@ -4886,7 +4776,6 @@ sociale et économique
 9 000
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE PLF 2019 -->
 
 ### PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE
 
@@ -4914,7 +4803,6 @@ Au cours de l’exercice 2018, cinq projets de budgets rectificatifs ont été p
 Néanmoins, une incertitude importante pèse encore à ce stade de l’année sur la prévision de PSR-UE pour 2018. Celle-ci est liée au niveau exact d’exécution du budget 2018 de l’Union européenne, qui pourrait le moment venu faire l’objet d’un ajustement par la Commission (à la hausse ou à la baisse).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 Prélèvement sur les recettes de l'État au profit de l'Union Prélèvements sur les recettes de l'État européenne Voies et Moyens I 125 -->
 
 <!-- tableau id=p125-t131 pages=125 -->
 - **Titre** : Ventilation du prélèvement pour 2018
@@ -4963,7 +4851,6 @@ Le financement du budget de l’Union européenne est assuré par des ressources
 La contribution de la France au budget de l’Union prend la forme d’un prélèvement sur recettes au profit de l’Union européenne (PSR-UE) en application de l’article 6 de la LOLF. Depuis la loi de finances pour 2010, le PSR-UE ne comprend plus les ressources propres traditionnelles. En effet, ces ressources ne constituent pas des ressources budgétaires de l’État mais des ressources de l’Union européenne collectées par l’État pour le compte de l’Union. En comptabilité générale, elles sont comptabilisées en compte de tiers.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE PLF 2019 -->
 
 ##### ANALYSE DU PRÉLÈVEMENT POUR 2018
 
@@ -5000,7 +4887,6 @@ En 2019, l’estimation de la contribution française intègre en outre, à haut
 Le prélèvement sur recettes au profit de l’Union européenne est évalué à 21 515 M€ en 2019. Cette estimation correspond à une augmentation de + 957 M€ par rapport à l’évaluation révisée pour 2018 (soit + 5 %).
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 Prélèvement sur les recettes de l'État au profit de l'Union Prélèvements sur les recettes de l'État européenne Voies et Moyens I 127 -->
 
 <!-- tableau id=p127-t131 pages=127 -->
 - **Titre** : Ventilation du prélèvement pour 2019
@@ -5031,7 +4917,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Fonds de concours
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 FONDS DE CONCOURS ET RECETTES ASSIMILÉES Fonds de concours Voies et Moyens I 129 -->
 
 ### FONDS DE CONCOURS ET RECETTES ASSIMILÉES
 
@@ -5161,7 +5046,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Fonds de concours Voies et Moyens I FONDS DE CONCOURS ET RECETTES ASSIMILÉES PLF 2019 -->
 
 <!-- p. 134 -->
 
@@ -5170,7 +5054,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 135 -->
 
 L’article 51-1° de la loi organique relative aux lois de finances (LOLF) du 1 eraoût 2001 impose de faire figurer en annexe au projet de loi de finances de l’année la liste et l’évaluation par bénéficiaire ou catégorie de bénéficiaires des impositions de toutes natures affectées à des personnes morales autres que l’État. Sont donc détaillées dans les tableaux qui suivent les affectations des impositions de toutes natures, triées par catégorie de bénéficiaire :
 
@@ -5205,7 +5088,6 @@ Les symboles ou abréviations suivants signifient :
 - LFI : loi de finances initiale - LFR : loi de finances rectificative - PLF : projet de loi de finances initiale - LFSS : loi de financement de la Sécurité sociale - PLFSS : projet de loi de financement de la Sécurité sociale
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2019 -->
 
 ##### PRINCIPES DU PLAFONNEMENT DES TAXES AFFECTÉES
 
@@ -5234,7 +5116,6 @@ En loi de finances initiale pour 2012, le principe du plafonnement a été mis e
 À l’occasion de la loi de finances initiale pour 2013, le champ du plafonnement a été élargi à 12 nouvelles taxes affectées bénéficiant à 12 nouveaux bénéficiaires ou groupes de bénéficiaires. Cet élargissement a porté principalement sur les ressources affectées aux organismes consulaires (chambres de commerce et d’industrie, chambres de métiers et de l’artisanat, chambres d’agriculture, dont les ressources représentaient près de 84 % du montant global des nouvelles ressources plafonnées) conduisant à faire passer le périmètre des ressources plafonnées de 3,0 Md€ en 2012 à 5,1 Md€ en 2013. Une mesure complémentaire d’extension de périmètre des ressources affectées plafonnées a également été adoptée en loi du 29 décembre 2012 de finances rectificative pour 2012, portant le périmètre 2013 des ressources plafonnées à 5,2 Md€.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 137 -->
 
 Dans la loi de finances initiale pour 2014, le mécanisme de plafonnement concernait 59 dispositifs pour un montant total de 5,6 Md€. Ont notamment été intégrées au champ d’application du mécanisme les ressources affectées à l’Autorité des marchés financiers (AMF) et à l’Autorité de contrôle prudentiel (ACPR). Une taxe supplémentaire, affectée à l’Agence nationale des titres sécurisés (ANTS), a été intégrée à l’occasion de la loi de finances rectificative pour 2014. Enfin quatre taxes supplémentaires, dont deux affectées à France Agrimer, une à l’Agence de services et de paiement (ASP) et une à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) ont été intégrées à l’occasion de la seconde loi de finances rectificative pour 2014.
 
@@ -5259,7 +5140,6 @@ Dans le prolongement des orientations de la loi de programmation des finances pu
 Le même article indique qu’à compter du 1 er janvier 2018 le niveau de plafond de taxes affectées résultant de la loi de finances initiale de l’année ne peut excéder de plus de 5 % le rendement de l’imposition prévue dans l’annexe « Voies et moyens » du projet de loi de finances de l’année. Un bilan de cet article sera réalisé dans le cadre du rapport préparatoire au débat d'orientation des finances publiques (DOFP).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2019 -->
 
 ##### AMÉNAGEMENTS DU PLAFONNEMENT PROPOSÉS POUR 2019
 
@@ -5284,7 +5164,6 @@ Une provision de 211 M€ a été établie afin de tenir compte des modification
 Le PLF 2019 initie un programme de réduction des taxes à faible rendement conformément à la circulaire du Premier ministre en date du 29 mars 2018. Dans un objectif de simplification du système fiscal, plusieurs taxes à faible rendement sont supprimées en 2019 qu’elles soient affectées au budget général de l’État ou à des organismes tiers : sur le champ des taxes affectées à des personnes morales autres que l’État, douze taxes ont vocation à être supprimées conformément aux dispositions prévues aux articles 9 et 29 du présent PLF (cf. tableau ci-dessous).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 139 -->
 
 ##### PRÉSENTATION DU BILAN D’EXÉCUTION 2017 DES PLAFONNEMENTS
 
@@ -5301,7 +5180,6 @@ L’article 46 de la LFI 2012 dispose que : « Est joint en annexe au projet de 
 - la taxe additionnelle à la cotisation foncière des entreprises et la taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises affectées aux chambres de commerce et d'industrie de région (CCI), respectivement pour un montant de 41 M€ et 30 M€ .
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2019 -->
 
 <!-- tableau id=p140-t151 pages=140-142 -->
 - **Titre** : DÉTAIL DES PLAFONNEMENTS POUR 2017
@@ -5402,10 +5280,8 @@ L’article 46 de la LFI 2012 dispose que : « Est joint en annexe au projet de 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2019 -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 143 -->
 
 <!-- tableau id=p143-t155 pages=143-145 -->
 - **Titre** : DÉTAIL DES PLAFONNEMENTS POUR 2018 ET POUR 2019
@@ -5519,10 +5395,8 @@ L’article 46 de la LFI 2012 dispose que : « Est joint en annexe au projet de 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 145 -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2019 -->
 
 ##### TABLEAU RÉCAPITULATIF
 
@@ -5570,7 +5444,6 @@ Le présent PLF initie un programme de réduction des taxes à faible rendement 
 L’exercice 2019 est également marqué par l’affectation à l’État du produit des prélèvements sociaux sur le capital, à l’exception de la contribution sociale généralisée (CSG) et de la contribution à la réduction de la dette sociale (CRDS), dans le but de tirer les conséquences de l’arrêt de la Cour de justice de l’Union européenne « De Ruyter » et de sécuriser le dispositif : l’affectation à l’État d’une taxe précédemment affectée à un tiers est indiquée par un tiret «-».
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2019 Produit des impôts affectés à des personnes morales autres que l’État ORGANISMES D'ADMINISTRATION CENTRALE Voies et Moyens I 147 -->
 
 ### ORGANISMES D'ADMINISTRATION CENTRALE
 
@@ -5686,10 +5559,8 @@ L’exercice 2019 est également marqué par l’affectation à l’État du pro
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I ORGANISMES D'ADMINISTRATION CENTRALE PLF 2019 -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2019 Produit des impôts affectés à des personnes morales autres que l’État SECTEUR SOCIAL Voies et Moyens I 157 -->
 
 ### SECTEUR SOCIAL
 
@@ -5754,10 +5625,8 @@ L’exercice 2019 est également marqué par l’affectation à l’État du pro
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I SECTEUR SOCIAL PLF 2019 -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2019 Produit des impôts affectés à des personnes morales autres que l’État SECTEUR LOCAL Voies et Moyens I 163 -->
 
 ### SECTEUR LOCAL
 
@@ -5859,10 +5728,8 @@ L’exercice 2019 est également marqué par l’affectation à l’État du pro
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2019 Produit des impôts affectés à des personnes morales autres que l’État SECTEUR LOCAL Voies et Moyens I 171 -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I DIVERS PLF 2019 -->
 
 ### DIVERS
 
@@ -5974,7 +5841,6 @@ L’exercice 2019 est également marqué par l’affectation à l’État du pro
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I DIVERS PLF 2019 -->
 
 <!-- p. 180 -->
 
@@ -5983,7 +5849,6 @@ L’exercice 2019 est également marqué par l’affectation à l’État du pro
 # Mesures fiscales adoptées depuis le dépôt du précédent PLF
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2019 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I 181 -->
 
 Conformément à l’article 12 de la loi de règlement pour 2007, sont présentées dans le présent fascicule les dispositions relatives aux règles concernant l’assiette, le taux et les modalités de recouvrement des impositions de toute nature, adoptées depuis le dépôt du projet de loi de finances de l’année précédente.
 
@@ -6023,7 +5888,6 @@ Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I PLF 2019 -->
 
 <!-- p. 186 -->
 
@@ -6032,7 +5896,6 @@ Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son
 # Résultats du contrôle fiscal
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 187 -->
 
 L’article 66 de la loi de finances pour 1976 prévoit que les résultats du contrôle fiscal seront publiés en annexe du fascicule des voies et moyens.
 
@@ -6049,7 +5912,6 @@ Comme les années précédentes, le bilan de l’action menée par les services 
 - des procédures d’opposition à fonction.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Résultats du contrôle fiscal Voies et Moyens I PLF 2019 -->
 
 ### RÉSULTATS DES OPÉRATIONS DE CONTRÔLE
 
@@ -6074,7 +5936,6 @@ Il est précisé que :
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 189 -->
 
 <!-- tableau id=p189-t113 pages=189 -->
 | b) Droits simples rappelés |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | % Evolution 2017/2016 |
@@ -6110,7 +5971,6 @@ La DGFiP accentue sa politique de développement du datamining et d'analyse pré
 Par ailleurs, la DGFiP a participé en septembre 2017 à la 11e réunion du Forum de l'OCDE sur l'administration fiscale (FTA). Les échanges ont principalement porté sur la lutte contre l'érosion de la base d'imposition et le transfert de bénéfice (BEPS et échange automatique des informations financières), la lutte contre l'économie souterraine et les enjeux de la transformation numérique (montée en puissance des administrations fiscales en matière d'utilisation et d'analyse des données).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Résultats du contrôle fiscal Voies et Moyens I PLF 2019 -->
 
 Concernant les flux internationaux et la participation de la France au renforcement de la transparence fiscale internationale, la DGFiP entretient une coopération soutenue avec les administrations fiscales étrangères de plus de 160 pays.
 
@@ -6143,7 +6003,6 @@ Cette stabilité des résultats à un niveau élevé montre qu'au-delà des rect
 La répartition des résultats entre les différents impôts traduit cette année encore une présence toujours marquée sur l’impôt sur les sociétés, avec des droits rectifiés qui s’élèvent à 3,42 milliards d’euros soit 44 % du total de ceux issus du contrôle externe (contre près de 3,34 milliards d’euros en 2016 et 42 % du total de ceux issus du contrôle externe).
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 191 -->
 
 Au total, les montants rectifiés proviennent pour 44,2 % de la vérification de grandes entreprises (chiffre d’affaires supérieur à 152,4 millions d’euros pour les entreprises de vente ou 76,6 millions d’euros pour les prestataires de service). La part des directions nationales, qui contrôlent les grandes entreprises et les contribuables disposant de revenus élevés, et des DIRCOFI en charge des entreprises de taille intermédiaire, est ainsi prépondérante. En 2017, ces directions ont réalisé 37,5 % des contrôles, pour 77,7 % des droits nets.
 
@@ -6197,7 +6056,6 @@ Au total, les montants rectifiés proviennent pour 44,2 % de la vérification de
 S’agissant des délais d’intervention, en dépit d’un allongement conjoncturel dû à la mise en place des contrôles des comptabilités informatisées, la part des opérations dont la durée sur place est inférieure à 9 mois se maintient à un haut niveau, respectivement 84,9 % pour les grandes entreprises et 96 % pour les PME.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Résultats du contrôle fiscal Voies et Moyens I PLF 2019 -->
 
 La part des contrôles ciblés est en hausse de 1,4 point pour représenter 22 % des opérations réalisées en 2017 (20,6 % en 2016). Ces opérations sont essentiellement réalisées par les directions départementales et régionales. La mise en œuvre de la nouvelle procédure d'examen de comptabilité a contribué à cette hausse.
 
@@ -6232,7 +6090,6 @@ La déclaration pré-remplie, enrichie des revenus de capitaux mobiliers en 2008
 Le montant des droits supplémentaires issus du contrôle d’initiative est en recul mais la généralisation des pôles de contrôle revenus patrimoine (PCRP) permet la mise en place d’équipes dédiées au contrôle.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 193 -->
 
 Par ailleurs, pour lutter contre le développement des montages patrimoniaux complexes, une brigade patrimoniale, chargée de réaliser le contrôle sur pièces approfondi des dirigeants, ou associés personnes physiques des entreprises a également été créée dans chaque direction spécialisée de contrôle fiscal (DIRCOFI).
 
@@ -6272,7 +6129,6 @@ Le montant global des sommes recouvrées est en baisse en 2017, compte tenu de l
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Résultats du contrôle fiscal Voies et Moyens I PLF 2019 -->
 
 ##### 6. RÉSULTATS DU CONTRÔLE FISCAL EXTERNE PAR COMPÉTENCE TERRITORIALE
 
@@ -6317,7 +6173,6 @@ Les tableaux ci-après présentent les résultats 2017 par inter-région, selon 
 (1) : Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 195 -->
 
 <!-- tableau id=p195-t309 pages=195 -->
 - **Titre** : (Nombres en unités et montants en millions d’euros)
@@ -6356,7 +6211,6 @@ Les tableaux ci-après présentent les résultats 2017 par inter-région, selon 
 (1) :Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Résultats du contrôle fiscal Voies et Moyens I PLF 2019 -->
 
 ##### 7. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D’HABITANTS)
 
@@ -6389,7 +6243,6 @@ Les tableaux ci-après présentent les résultats 2017 par inter-région, selon 
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 197 -->
 
 ### RECOUVREMENT DES IMPOSITIONS DE CONTRÔLE FISCAL SUR PLACE
 
@@ -6436,7 +6289,6 @@ Les tableaux ci-après présentent les résultats 2017 par inter-région, selon 
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Résultats du contrôle fiscal Voies et Moyens I PLF 2019 -->
 
 ##### Taux de recouvrement constatés au 31 décembre 2017 sur les années 2014 et 2015
 
@@ -6487,7 +6339,6 @@ Ces impositions pour lesquelles le recouvrement est légalement suspendu s’él
 Globalement, le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre. Pour l’impôt sur le revenu et les prélèvements sociaux, près de 47 % des cotes, en montant, restent à recouvrer, ce qui représente 35 % du nombre des émissions. Pour les autres impôts d’État, 5 % des cotes, en montant, restent à recouvrer, ce qui représente 9 % du nombre des émissions.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 199 -->
 
 ##### LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2016 ET 2017
 
@@ -6523,7 +6374,6 @@ Le taux net des suspensions légales de poursuite, apprécié au 31/12/N+1, a gl
 Les suspensions légales de poursuites représentent 29 % du montant total des prises en charge, soit 29 % du montant des émissions d’impôt sur le revenu et de prélèvements sociaux et 2 % du montant des émissions d’autres impôts d’État.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Résultats du contrôle fiscal Voies et Moyens I PLF 2019 -->
 
 - Les émissions de 2017
 
@@ -6555,7 +6405,6 @@ Pour l’impôt sur le revenu et les prélèvements sociaux, les taux de recouvr
 Pour les autres impôts d’État, les taux de recouvrement ont fortement progressé : + 29,50 points pour le taux de recouvrement brut, + 30,13 points pour le taux de recouvrement net des suspensions légales de poursuites et + 29,45 points pour le taux de recouvrement effectif.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 201 -->
 
 #### ANNEXE I
 
@@ -6608,7 +6457,6 @@ II. Autres impôts d’État
 4e année 90,68
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Résultats du contrôle fiscal Voies et Moyens I PLF 2019 -->
 
 ##### 3. IMPÔTS DONT LE RECOUVREMENT EST ASSURÉ PAR VOIE D’AVIS DE MISE EN RECOUVREMENT
 
@@ -6649,7 +6497,6 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 À la fin 2017, les sommes à recouvrer sont encaissées à hauteur de 47,3 % pour les créances mises en recouvrement au cours de cette même année. Les créances de l’année 2014 sont recouvrées à hauteur de 72,2 %. Les créances des millésimes 2015 et 2016 sont, pour leur part, recouvrées respectivement à hauteur de 73,4 % et de 48,6 %.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 203 -->
 
 ### POURSUITES PÉNALES POUR FRAUDE FISCALE
 
@@ -6696,7 +6543,6 @@ La commission des infractions fiscales a examiné, au cours de l’année 2017, 
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Résultats du contrôle fiscal Voies et Moyens I PLF 2019 -->
 
 ### PLAINTES POUR ESCROQUERIE FISCALE
 
@@ -6716,7 +6562,6 @@ La commission des infractions fiscales a examiné, au cours de l’année 2017, 
 (*) Depuis 2015, la judiciarisation de la fraude dite « carrousels TVA » qui relève de l'escroquerie est opérée en amont au moyen d'un signalement au procureur de la République sur le fondement de l'article 40 du code de procédure pénale. En 2017, 35 signalements ont ainsi été effectués (contre 21 en 2016 et 19 en 2015). Ces signalements sont intégrés dans le nombre de plaintes pour escroquerie mais pas dans les éléments financiers, la quantification des enjeux reposant alors sur les investigations judiciaires.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2019 Résultats du contrôle fiscal Voies et Moyens I 205 -->
 
 ### PROCÉDURES D’OPPOSITION À FONCTIONS (1)
 

@@ -169,7 +169,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Économie
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -194,7 +193,6 @@ Bpifrance Assurance Export bénéficie également de crédits sur le programme 1
 Enfin, Bpifrance disposera d’une dotation pour financer ses activités en 2024, en particulier le renforcement de ses missions d’accompagnement, ainsi que sa contribution au plan « Quartiers 2030 ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Économie Mission 9 -->
 
 2/ Le programme « Statistiques et études économiques » (programme 220) couvre les activités de l’Institut national de la statistique et des études économiques (Insee). Afin d’éclairer le débat économique et social, l’Insee collecte, produit, analyse et diffuse des informations socio-économiques : recensement de la population, enquêtes auprès des ménages et des entreprises. Il produit des études et des données nécessaires à l’analyse des situations macroéconomique, démographique et sociale, françaises ou européennes, qui permettent d’éclairer les acteurs du débat public. L’Insee coordonne également les travaux des services statistiques ministériels et contribue, en lien avec Eurostat et avec ses homologues de l’Union européenne, à la production de statistiques européennes harmonisées. L’Insee est enfin chargé de la tenue de registres nécessaires à la vie économique, sociale et démocratique.
 
@@ -222,7 +220,6 @@ Enfin, Bpifrance disposera d’une dotation pour financer ses activités en 2024
 Afin de tirer les conséquences des transferts de compétences mis en œuvre par les lois « Avenir professionnel » (2018) et « PACTE » (2019) et inciter les chambres à poursuivre leur transformation, le plafond de la taxe affectée aux chambres des métiers et de l’artisanat (CMA) diminuera de -60 M€ d’ici 2027 par rapport à 2022 (dont -7 M€ en 2023) pour atteindre 143 M€ en 2027. Pour permettre aux chambres de s’y adapter, cette baisse sera progressive et suivra la trajectoire suivante : -29 M€ en 2024, -4 M€ en 2025, -10 M€ en 2026 et -10 M€ en 2027.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### PRINCIPALES RÉFORMES
 
@@ -251,7 +248,6 @@ avril 2023 et qui entrera en vigueur dans sa phase transitoire à compter du 1er
 Conformément aux orientations portées par le Gouvernement, notamment à travers le projet de loi « Industrie verte », Bpifrance sera chargé de déployer, en 2024, une offre spécifique dédiée à la transition énergétique et écologique des entreprises ainsi qu’à la réindustrialisation. Par ailleurs, le crédit d’impôt « Investissement Industries vertes » (dit « C3iv »), intégré au PLF pour 2024, devra favoriser l’implantation, sur nos territoires, des secteurs productifs (photovoltaïque, éolien, batteries, pompes à chaleur) qui développent les technologies de demain pour atteindre nos objectifs de neutralité carbone, créer les conditions d’une croissance verte et de l’emploi.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Économie Mission 11 -->
 
 ##### 3/ La poursuite de l’appui à la transformation numérique de l’économie
 
@@ -276,7 +272,6 @@ L’Autorité de la concurrence veillera à ce que la concurrence soutienne la c
 L’Arcep continuera à répondre aux besoins de connectivité pour tous et sur tout le territoire, notamment par le suivi du déploiement de la 5G et aux attentes sur le secteur postal en matière de régulation et d’aménagement du territoire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -312,7 +307,6 @@ Mode de calcul : Écart de prix pour les plus gros consommateurs d’électrici
 Biais méthodologiques :  Les entreprises électro-intensives ne consomment pas toutes plus de 150 GWh par an, et, à l’inverse, des entreprises qui ne sont pas électro-intensives peuvent être parmi les plus grandes consommatrices. Ce biais conduit à surévaluer le prix effectivement payé par les entreprises électro-intensives, le prix moyen sur lequel l’indicateur se base comportant des entreprises bénéficiant des réductions d’accise et d’autres qui n’en bénéficient pas. Aussi, les données Eurostat n’internalisent pas le bénéfice de certains dispositifs de soutien spécifiques tels que la compensation des coûts indirects, les subventions aux moyens de production sur site (énergies renouvelables ou cogénérations) et certaines aides d’urgence mises en place dans le cadre du conflit ukrainien. Ce biais conduit, de manière générale, à surestimer le prix effectivement payé par les entreprises électro-intensives tant en France que dans les pays de comparaison.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Économie Mission 13 -->
 
 Enfin, le prix de l’approvisionnement en électricité ne constitue qu’un des facteurs de compétitivité des entreprises. A titre d’exemple, la visibilité de l’approvisionnement par un contrat de long terme et la volatilité des prix de marché constituent également des facteurs qui influencent la capacité des industriels à investir et à être compétitifs.
 
@@ -329,7 +323,6 @@ L’indicateur illustre un maintien d’un différentiel de prix comparable aux 
 La cible 2024 progresse par rapport aux années précédentes en raison d’un parc nucléaire annoncé comme plus disponible bien que toujours perturbé. Par ailleurs, le niveau important des prix de marché à terme, pour livraison en 2024, explique une cible légèrement supérieure à 2023. Les difficultés d’exploitation du parc nucléaire devraient être résorbées à compter de 2025. A plus long terme, le déploiement des énergies renouvelables dans chacun des pays et les aboutissements de la réforme du marché européen de l’électricité rendent incertains les niveaux de prix atteignables pour ces consommateurs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### Indicateur 1.2 : Écart entre le taux de croissance des entreprises aidées par Bpifrance et celui des entreprises comparables (P134)
 
@@ -364,7 +357,6 @@ Le résultat 2022 indique que le taux de croissance à deux ans des entreprises
 L’objectif est d’atteindre un écart de 6,9 points à partir de 2023, pour la cohorte 2017.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Économie Mission 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -419,10 +411,8 @@ L’objectif est d’atteindre un écart de 6,9 points à partir de 2023, pour l
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Économie Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -500,10 +490,8 @@ L’objectif est d’atteindre un écart de 6,9 points à partir de 2023, pour l
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Économie Mission 19 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -535,7 +523,6 @@ L’objectif est d’atteindre un écart de 6,9 points à partir de 2023, pour l
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Économie Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -559,7 +546,6 @@ L’objectif est d’atteindre un écart de 6,9 points à partir de 2023, pour l
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -590,7 +576,6 @@ En 2024, son action se traduira plus particulièrement par :
 - la mise en place du fonds territorial d’accessibilité pour participer au financement de travaux de mise en accessibilité des établissements recevant du public (ERP) privés de 5e catégorie, ciblant ainsi les petits commerces et établissements de proximité ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Présentation stratégique Programme n° 134 23 -->
 
 - la mise en œuvre d’un filtre cybersécurité dit « anti-arnaques » visant à protéger les français en limitant la capacité des cybercriminels à exploiter les vecteurs habituels de diffusion d’une cyberattaque et en perturbant leurs modèles d’affaires ;
 
@@ -623,7 +608,6 @@ L’année 2024 confortera les évolutions majeures intervenues au 1er janvier 
 Business France assure, au sein de la « Team France Export », l’accompagnement public des PME et ETI sur les marchés internationaux. En matière de développement des investissements étrangers, la coordination des services de l’État, de Business France et des régions s’est renforcée autour de la « Team France Invest » pour rendre plus efficace la prospection des projets d’investissements étrangers et faciliter leur réalisation en France. Le prochain contrat d’objectifs et de moyens entre l’opérateur et ses tutelles est en cours de finalisation. Ce dernier prendra en compte les évolutions du contexte international et les priorités stratégiques du Gouvernement, telles qu’exposées dans le Plan Export annoncé le 31 août 2023 : renforcement des outils existants, développement d’outils numériques de prospection et de projection pour les entreprises françaises, verdissement de l’activité de l’opérateur et de son fonctionnement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et régulations Programme n° 134 Présentation stratégique PLF 2024 -->
 
 ##### b) Soutenir les entreprises dans la conquête de nouveaux marchés
 
@@ -646,7 +630,6 @@ L’Arcep poursuivra ses missions pour répondre aux besoins de connectivité po
 L’Autorité de la concurrence lutte contre les pratiques anticoncurrentielles et la concentration excessive du pouvoir de marché. Elle assume également un rôle de conseil et de recommandation auprès des pouvoirs publics pour favoriser un environnement normatif propice. L’entrée en vigueur du règlement sur les marchés numériques confère à l’Autorité un rôle de premier plan pour lutter contre les pratiques anticoncurrentielles des grands acteurs du numérique.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Présentation stratégique Programme n° 134 25 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -675,7 +658,6 @@ L’Autorité de la concurrence lutte contre les pratiques anticoncurrentielles 
 ##### INDICATEUR 4.1 : Évolution des recettes issues du tourisme
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -709,7 +691,6 @@ Lecture : L’indicateur mesure l’écart de prix moyen de l’électricité p
 Source des données : Eurostat – Prix de l’électricité pour client non résidentiel : tranche IG (consommation > 150 GWh), en €, toutes taxes et prélèvements compris en France, Allemagne et Norvège[1].
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 27 -->
 
 Mode de calcul :  Écart de prix pour les plus gros consommateurs d’électricité (> 150 000 MWh/an) entre la France et deux pays en €/kWh.
 
@@ -732,7 +713,6 @@ La cible 2024 progresse par rapport aux années précédentes en raison d’un p
 [^2]: [2] Le mode de calcul de l’indicateur a été modifié à des fins d’interprétation (pour diviser par le prix du pays de comparaison plutôt que par le prix en France, comme c’était le cas dans le PAP 2023).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR mission
 
@@ -782,7 +762,6 @@ L’objectif est d’atteindre un écart de 6,9 points à partir de 2023, pour l
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 29 -->
 
 Précisions méthodologiques
 
@@ -811,7 +790,6 @@ La cible est maintenue pour 2024 et les années suivantes.
 Il convient toutefois de noter que l’évolution de cet indicateur est soumise à de nombreuses inconnues indépendantes de l’action de Bpifrance. Ces aléas incluent notamment le comportement de la demande de financement émanant des entreprises sur les différents segments de marché couverts par la garantie, cette demande étant susceptible de varier en fonction de la conjoncture. D’autre part, le recours ou non à la garantie pour servir cette demande dépend du comportement des banques partenaires (politique commerciale, stratégie de gestion du risque, perception de ce niveau de risque en lien avec la conjoncture, etc…). Enfin, les performances des entreprises bénéficiaires ainsi que celles du contrefactuel dépendent également de nombreux facteurs indépendants de l’action de Bpifrance, et notamment de l’évolution de la conjoncture.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -851,7 +829,6 @@ Ces deux effets sont calculés de la manière suivante :
 L’indicateur précédent visait à estimer l’impact des financements garantis par Bpifrance sur la valeur ajoutée des entreprises bénéficiaires, deux ans après l’octroi du soutien. Cet indicateur 1.3 a pour objectif de mesurer, pour une année donnée, (i) l’effet de levier des fonds publics mobilisés sur le montant des financements effectivement couverts par la garantie Bpifrance (également appelé « montant en risque ») et (ii) l’effet d’entraînement de ce montant de financements couverts sur le montant total des prêts octroyés par les partenaires bancaires dans le cadre de cette garantie. La combinaison de ces deux effets permet d’apprécier, in fine, quelle quantité totale de financement bancaire a été octroyée aux entreprises bénéficiaires du dispositif de garantie au cours d’une année, à partir d’un niveau donné de dotations publiques.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 31 -->
 
 Pour une année de référence N donnée, relativement aux deux indicateurs initialement transmis, cet indicateur permet d’étudier une génération de soutiens plus récente, compte tenu de la méthodologie et de la disponibilité des données nécessaires au calcul de ces différents indicateurs (génération des soutiens en garantie de l’année N-1 pour le nouvel indicateur vs génération des soutiens en garantie de l’année N-6 pour les indicateurs initiaux).
 
@@ -882,7 +859,6 @@ Précisions méthodologiques
 Source des données : Business France.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLF 2024 -->
 
 Mode de collecte des données : Le chiffre d’affaires additionnel cumulé à l’export généré par les entreprises projetées par la Team France export (TFE) est collecté via une enquête IPSOS commandée par Business France.
 
@@ -915,7 +891,6 @@ Le taux de suite opérationnelle des enquêtes en matière de pratiques anticonc
 Les enquêtes de pratiques anticoncurrentielles sont confiées à des brigades d’enquêtes spécialisées (BIEC). Les dossiers sont ensuite proposés à l’Autorité de la Concurrence (AC) qui peut s’en saisir, ou traités par la DGCCRF elle-même.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 33 -->
 
 Pour assurer l’efficacité de son action, la DGCCRF donne des suites efficaces et dissuasives aux manquements et infractions constatés, au bénéfice des acteurs des marchés économiques, et en particulier des consommateurs. Elle dispose d’une palette de suites adaptées à la diversité de natures et de gravités des pratiques constatées. Les suites peuvent être répressives, correctives ou pédagogiques.
 
@@ -962,7 +937,6 @@ Source de données : système d’information de la DGCCRF
 Cet indicateur reflète la capacité de la DGCCRF, d’une part, à concentrer son effort sur les secteurs, pratiques et entreprises les plus susceptibles de donner lieu à des constats de fraude (qualité du ciblage) et, d’autre part, à détecter la fraude à l’occasion du constat réalisé (qualité de l’investigation).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLF 2024 -->
 
 Son calcul correspond à la part de visites de contrôle et d’enquête donnant lieu au constat d’une anomalie sur l’ensemble des visites de contrôle et d’enquête réalisées par les services d’enquête de la DGCCRF. Pour atteindre la cible, la DGCCRF dispose des leviers d’action suivants  : améliorer la qualité du ciblage des pratiques et des entreprises et renforcer les efforts de détection des fraudes lors des actes de contrôle et d’enquête.
 
@@ -999,7 +973,6 @@ Cet indicateur permet de mesurer le niveau des recettes annuelles générées pa
 Périmètre : touristes étrangers en France.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 35 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1008,7 +981,6 @@ Au cours des dix dernières années, la fréquentation touristique (avec des ré
 Cette dynamique devrait se poursuivre en 2024. En point de référence, lors des « années normales », le taux de croissance des recettes du tourisme international est de l’ordre de 2 %. La croissance de ces recettes sera supérieure en 2023 et 2024 en raison de l’inflation qui agit à la hausse sur les prix. Aussi, il est attendu 60,1 Md€ de recettes en 2023 et la cible est fixée à 62,5 Md€ en 2024. En 2025, le taux de croissance reviendrait à la normale, soit une cible de 63,7 Md€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1038,7 +1010,6 @@ Cette dynamique devrait se poursuivre en 2024. En point de référence, lors des
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 37 -->
 
 <!-- tableau id=p037-t136 pages=37 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -1064,7 +1035,6 @@ Cette dynamique devrait se poursuivre en 2024. En point de référence, lors des
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p038-t227 pages=38 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1098,7 +1068,6 @@ Cette dynamique devrait se poursuivre en 2024. En point de référence, lors des
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 39 -->
 
 <!-- tableau id=p039-t347 pages=39 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1142,7 +1111,6 @@ Cette dynamique devrait se poursuivre en 2024. En point de référence, lors des
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1233,7 +1201,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 47 -->
 
 <!-- tableau id=p047-t531 pages=47 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -1247,7 +1214,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p048-t151 pages=48 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -1280,7 +1246,6 @@ Une nouvelle dépense fiscale, le crédit d’impôt « Investissement Industri
 Les dépenses fiscales du programme 134 participent à cinq grandes politiques publiques :
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 49 -->
 
 <!-- tableau id=p049-t127 pages=49 -->
 - **Titre** : Tableau n° 1 : Classement des dépenses fiscales
@@ -1326,7 +1291,6 @@ La dépense fiscale relative au soutien du secteur de la restauration consiste 
 La filière restauration comptait, selon l’Insee, 214 036 entreprises à fin 2020 (dont 167 172 restaurants et services de restauration mobile, 11 984 traiteurs et 34 880 débits de boissons) et 515 387 salariés. Le chiffre d’affaires des restaurants, traiteurs et débits de boissons, s’élevait à 57,5 Md€ fin 2020, dont 42,6 Md€ pour les restaurants et services de restauration mobile (traditionnelle, cafétérias et autres libres services, restauration de type rapide)[3].
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 Avant 2009, la restauration à emporter bénéficiait d’un taux de TVA à 5,5 % tandis que la restauration sur place était taxée au taux plein de TVA. En 2009, le taux de TVA sur la restauration sur place a été aligné sur le taux réduit de 5,5 %.
 
@@ -1376,7 +1340,6 @@ Quatre dépenses fiscales du programme 134 soutiennent les industries les plus 
 Les entreprises pour lesquelles l’électricité représente une part importante des coûts sont dites électro-intensives. Ces entreprises appartiennent à des secteurs stratégiques et fortement soumis à la concurrence internationale. Ces entreprises représentaient, en 2013, 97 000 emplois, concentrés dans les secteurs de la chimie, de la sidérurgie, du textile et du bois.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 51 -->
 
 Le marché européen de l’électricité prévoit le financement des missions de services publics liés à l’électricité (développement du renouvelable, alimentation des zones isolées) par des accises sur la consommation d’électricité, portées en France à 22,5 €/MWh depuis 2016.
 
@@ -1413,7 +1376,6 @@ Ces dépenses fiscales s’élèvent à 891 M€ (hors mesures non chiffrées) 
 - trois mesures spécifiques visent à appuyer le développement de fonds d’investissements de proximité (FIP) et fonds communs de placements dans l’innovation (FCPI) sous la forme d’un avantage fiscal à l’entrée (mesures dites « Madelin »), en soutenant les entreprises régionales, notamment en Corse, et les sociétés innovantes ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 - huit mesures générales favorisent l’investissement des ménages dans les fonds propres des entreprises et fonds communs de placements à risques (FCPR) sous la forme d’exonérations d’impôts sur le revenu sur les plus-values et les revenus de placements.
 
@@ -1467,7 +1429,6 @@ chiffrage
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 53 -->
 
 <!-- tableau id=p053-t114 pages=53 -->
 | MADELIN) | MADELIN) | MADELIN) | MADELIN) | MADELIN) | MADELIN) |
@@ -1502,7 +1463,6 @@ Les principales dépenses sont :
 - l’exonération des plus-values professionnelles en cas de cessions à titre onéreux d’une entreprise individuelle ou d’une activité par une société de personnes ou en cas de cessation d’un office d’avoué dans le cadre du départ à la retraite du cédant ou de l’associé de la société cédante, pour 109 M€ en 2024 (ordre de grandeur identique d’une année sur l’autre) ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 - l’abattement fixe applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite, estimé à 80 M€ pour 2024 ;
 
@@ -1536,7 +1496,6 @@ Les principales dépenses sont :
 [1] Cette dépense fiscale figure à titre subsidiaire dans le PAP du programme 134 : elle est rattachée principalement au PAP du programme 103 « Accompagnement des mutations économiques et développement de l’emploi » de la mission Travail et Emploi.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 55 -->
 
 [2] L’article 150-0-D ter du code général des impôts prévoit que cette mesure s’applique jusqu’à fin 2024. Mise en place depuis 2005, celle-ci a été considérée à date comme faisant partie de l’ensemble de dépenses fiscales pérenne et concourant à la transmission d’entreprises.
 
@@ -1573,7 +1532,6 @@ Le régime fiscal des impatriés a été amélioré en 2017, à la suite du Brex
 Dix-huit dépenses fiscales du programme poursuivent un objectif isolé :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 - sept sont des mesures de soutien à des secteurs ou types d’entreprises ciblés (jeux-vidéos, pompistes, assurances, bassins d’emploi à redynamiser, logements, sociétés coopératives, entreprises sinistrées) pour un total inférieur à 85 M€ en 2022, estimé à 70 M€ en 2023 et à 93 M€ en 2024 dont plus de 60 % est constitué de l’aide au secteur du jeu vidéo ;
 
@@ -1633,7 +1591,6 @@ N° Libellé Fiabilité du
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 57 -->
 
 Lecture : Epsilon : estimation inférieure à 500 000 € des non-recettes liées à la mesure.
 
@@ -1648,7 +1605,6 @@ Dix mesures sont des mesures conjoncturelles ou dont l’extinction a été déc
 - deux sont des mesures ponctuelles visant à accélérer, sur une durée limitée, la transformation d’un secteur (une mesure sur la robotique (6 M€ en 2023), une mesure sur les simulateurs de conduite dans les auto-écoles (inférieure à 500 k€) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 - le crédit d’impôt de compétitivité et d’emploi (CICE) qui a été transformé en baisse de charge et ne persistera qu’à Mayotte, principale dépense fiscale du programme 134 (1 173 M€ prévus en 2023) ;
 
@@ -1661,7 +1617,6 @@ A noter que la dépense fiscale n° 120301 concernant la déduction des intér�
 Enfin la dépense relative au crédit d’impôt au titre des dépenses engagées par les PME pour la rénovation énergétique de leurs bâtiments à usage tertiaire, éteinte en 2022, a été rétablie en la loi de finances pour 2023 jusqu’au 31 décembre 2024 et la dépense relative à l’exonération des acquisitions de droits sociaux de société en difficulté ou entre sociétés d’un même groupe est rattachée au programme 134 à compter de 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 59 -->
 
 ## Justification au premier euro
 
@@ -1690,7 +1645,6 @@ Les crédits hors titre 2 du programme 134 s’élèvent à 2 533,22 M€ en A
 Cette baisse s’explique pour l’essentiel par l’arrêt du dispositif d’aide temporaire pour les entreprises les plus consommatrices de gaz et d’électricité particulièrement touchées par l’augmentation du coût de l’énergie, soit une baisse de -4 000 M€ en AE et en CP sur l’action 23 « Industrie et services ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1732,7 +1686,6 @@ Cette baisse s’explique pour l’essentiel par l’arrêt du dispositif d’ai
 Les transferts en titre 2 correspondent à la régularisation de mises à disposition au profit de l’Insee et au transfert d’activités portées par la DGE vers le Secrétariat général du ministère (programme 218) s’agissant de la production graphique et de la gestion de marchés publics.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 61 -->
 
 ##### Les transferts de crédits hors titre 2 sont les suivants :
 
@@ -1781,7 +1734,6 @@ Le plafond d’emplois a été construit en intégrant :
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 Le schéma d’emplois se traduit par une hausse de 11 ETP (à périmètre constant c’est-à-dire sans prendre en compte les transferts).
 
@@ -1819,7 +1771,6 @@ Toutes catégories confondues, 620 entrées sont prévues, dont 172 primo-recrut
 Les dates moyennes d’entrée sont estimées comme intervenant au mois de mai pour les agents des catégories A+ et B et C, au mois de juin pour les agents de catégorie A.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 63 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1877,7 +1828,6 @@ Les effectifs du Service de l’information stratégique et de la sécurité éc
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 Le programme comprend 4 596 ETPT. La répartition par action est détaillée ci-après :
 
@@ -1922,7 +1872,6 @@ Le recensement correspond au nombre d’apprentis relevant du T2 du ministère p
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 65 -->
 
 Il est prévu le versement de 1,3 M€ au titre de l’allocation de retour à l’emploi (ARE) à plus de 60 bénéficiaires.
 
@@ -1970,7 +1919,6 @@ Les montants inscrits dans la ligne « autres » de la rubrique « rebasage d
 Les « mesures générales » comprennent la prise en compte de la variation du point d’indice de la fonction publique (+1,5 % au 1er juillet 2023), qui génère une extension en année pleine de +1,61 M€.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 Il est prévu de verser au titre de l’indemnité dite de garantie individuelle de pouvoir d’achat (décret n° 2008-539 du 6 juin 2008) un montant de 99 264 € au bénéfice de 157 agents, en hausse par rapport au PLF 2023.
 
@@ -2021,7 +1969,6 @@ L’évolution des coûts par rapport au PLF 2023 s’explique par leur actualis
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 67 -->
 
 4,41 M€ de mesures catégorielles sont intégrées au programme 134 en PLF 2024 dont :
 
@@ -2056,7 +2003,6 @@ L’évolution des coûts par rapport au PLF 2023 s’explique par leur actualis
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc) est portée par le Secrétariat général des ministères économiques et financiers : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -2098,12 +2044,10 @@ La majorité des engagements non couverts au 31 décembre 2023 concerne :
 - les loyers issus des baux pluriannuels pour l’Arcep, l’Autorité de la concurrence et la DGCCRF;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 69 -->
 
 - des engagements restant à couvrir principalement liés aux calendriers des projets informatiques (CCED, Arcep, DGCCRF).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2147,7 +2091,6 @@ Les dépenses de fonctionnement autres que celles de personnel sont fixées à 2
 - l’initiative France Num pour la transformation numérique des TPE/PME. Ces crédits permettront de poursuivre les dispositifs récurrents mis en œuvre dans le cadre de l’initiative France Num (pilotage de l’initiative, maintenance du site internet et production des contenus, actualisation du baromètre France Num), ainsi que le développement de l’animation territoriale du réseau France Num et la labellisation des activateurs (0,3 M€ en AE et 0,28 M€ en CP).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 71 -->
 
 Les subventions pour charges de service public (SCSP) sont fixées à 51,5 M€ en AE et en CP.
 
@@ -2186,7 +2129,6 @@ La Poste contribue, par son réseau de points de contact, à l’aménagement et
 ###### Aide au transport de presse (42,80 M€ en AE et en CP)
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 Les sujétions particulières supportées par La Poste en raison du régime d’acheminement et de distribution de la presse prévu par la loi font l’objet d’une compensation financière de l’État. Pour faire face à l’érosion des volumes et favoriser une meilleure articulation entre postage et portage, une réforme globale de la distribution de la presse a été décidée et traduite dans un protocole d’accord signé le 14 février 2022. Cette réforme qui se déploiera jusqu’en 2026 a été mise en œuvre le 1er janvier 2023 après décision de la Commission européenne en date du 5 décembre 2022 déclarant les compensations versées à La Poste compatibles avec les règles européennes en matière d’aides d’État. Cette réforme prévoit le maintien de la mission de service public de transport de la presse par La Poste dans des conditions visant à améliorer l’équilibre économique de cette mission. Pour l’État, cette réforme se traduira par une réduction progressive jusqu’en 2026 de son soutien financier à cette mission de La Poste. Le contrat d’entreprise 2023-2027 entre l’État et La Poste, signé le 26 juin 2023, reprend les dispositions de ce protocole d’accord.
 
@@ -2213,7 +2155,6 @@ Ces crédits recouvrent les subventions versées aux organismes internationaux d
 Ces crédits financent les dépenses d’intervention de la « Mission French Tech », et notamment les dépenses du programme « French Tech Tremplin » (programme créé en 2019 et financé par le programme 134 depuis 2023) à hauteur de 11,2 M€, et des acteurs clefs de l’écosystème que constituent les capitales et communautés French Tech nationales et internationales (avec l’AAP Financement des capitales French Tech et l’AAP French Tech Community Fund 2023-2024) à hauteur de 5 M€. L’ensemble des actions et des programmes stratégiques réalisés en 2023 sera maintenu en 2024.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 73 -->
 
 Par ailleurs, 4,5 M€ en AE et 2,3 M€ en CP en 2024 serviront à financer la mise en œuvre du filtre national de cybersécurité dit « anti-arnaque », prévu par le projet de loi « sécuriser et réguler l’espace numérique ». Il vise à protéger les Français en limitant la capacité des cybercriminels à exploiter facilement les vecteurs habituels de diffusion d’une cyberattaque et en perturbant leurs modèles d’affaires..
 
@@ -2247,7 +2188,6 @@ L’action 07 a pour objectifs :
 Cette action porte ainsi le financement de l’activité de Business France, qui agit en lien avec le réseau des services économiques de la direction générale du Trésor, dont les crédits sont portés par le programme 305 « Stratégies économiques », ainsi que la rémunération de Bpifrance Assurance Export au titre de la gestion pour le compte de l’État des financements publics export (incluant, depuis 2023, la gestion des missions de soutien financier public à l’export jusqu’alors dévolues à Natixis, y compris les garanties pour la construction navale précédemment confiées à la Caisse française de développement industriel - CFDI). Enfin, elle intègre la participation du ministère aux évènements contribuant au développement de l’économie française à l’international et à l’attractivité de la France.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p074-t157 pages=74 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2285,7 +2225,6 @@ Cette dotation budgétaire correspond à la rémunération de Bpifrance Assuranc
 Les flux financiers liés aux garanties octroyées sont, pour leur part, retracés sur le compte de commerce 915 (« Soutien financier au commerce extérieur »). Les flux financiers liés aux autres financements sont retracés sur les comptes de commerce 904 (« Lancement de certains matériels de guerre et matériels assimilés ») et 915 (« Soutien financier au commerce extérieur ») et sur les programmes budgétaires 851 (« Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France ») et 862 (« Prêts pour le développement économique et social »).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 75 -->
 
 ###### Évènements contribuant au développement de l’économie française à l’international et à l’attractivité de la France (0,7 M€ en AE et en CP)
 
@@ -2329,7 +2268,6 @@ L’action 08 a pour finalité d’éclairer les décideurs publics au moyen d�
 La dotation de 89 409 € finançe la contribution du CGE au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) et la quote-part (40 000 €) du CGE à l’étude intitulée « baromètre du numérique », enquête sur la diffusion des outils numériques et l’évolution de leurs usages faisant l’objet d’un marché annuel lancé avec l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,8 %)
 
@@ -2371,7 +2309,6 @@ L’Arcep fait l’objet d’une présentation plus détaillée dans le jaune re
 ##### DÉPENSES DE FONCTIONNEMENT
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 77 -->
 
 ###### Dépenses de gestion du site : 1,17 M€ en AE et 3,09 M€ en CP
 
@@ -2414,7 +2351,6 @@ Ces dépenses sont liées à des développements d’applications métier.
 Ces dépenses d’opérations financières correspondent à l’indexation du dépôt de garantie sur l’indice des loyers des activités tertiaires (ILAT).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 #### ACTION (1,4 %)
 
@@ -2462,7 +2398,6 @@ L’Autorité de la concurrence est implantée à Paris sur trois sites géogra
 Les dépenses de prestations générales comprennent les charges courantes telles que les dépenses de nettoyage, de gardiennage, de maintenance, d’énergie, d’eau et de travaux d’entretien des locaux.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 79 -->
 
 Ce poste comprend également les dépenses de fonctionnement courant (achats de mobilier, de fournitures, et de matériels).
 
@@ -2506,7 +2441,6 @@ Elle comprend également la première phase de la mise en place d’un plan de c
 L’action 23, mise en œuvre par la Direction générale des entreprises (DGE) et ses services déconcentrés en région dans les DREETS (Directions régionales de l’économie, de l’emploi, du travail et des solidarités), ainsi que par la Direction générale du Trésor (DG Trésor) s’agissant de Bpifrance, vise à améliorer la compétitivité de l’industrie française en agissant sur son environnement économique, réglementaire et financier, en proposant un accompagnement collectif sur des priorités stratégiques, et en appuyant l’anticipation et l’accompagnement des mutations économiques des entreprises industrielles et des territoires.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 Les interventions prioritaires portent sur les facteurs de compétitivité des entreprises, tels que l’innovation, les stratégies immatérielles (marques, brevets, qualité, normes, outils de création industrielle, techniques d’intelligence économique…), l’accès aux technologies de l’information et de la communication et à leurs usages, et le développement international.
 
@@ -2544,7 +2478,6 @@ Ces crédits financent également l’abonnement à des bases de données écono
 ###### Soutien aux filières industrielles et de services - Service à la personne (0,4 M€ en AE et en CP)
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 81 -->
 
 Ces crédits financent le marché de prestations du système d’information NOVA relatif au traitement, par les DREETS, des demandes d’agrément et de déclaration d’entreprises et d’associations de services à la personne et à la gestion de la base de données correspondante.
 
@@ -2579,7 +2512,6 @@ Ces crédits financent l’organisation de manifestations (colloques, rencontres
 Ces crédits visent à financer des prestations d’appui et de conseil dans le cadre de la mission de restructuration des entreprises (MRE) pilotée par la DGE, en lien avec le Délégué interministériel aux restructurations d’entreprises. Ces prestations visent notamment à trouver des solutions de reprise pour des entreprises en difficulté ou à accompagner la relance d’entreprises considérées comme stratégiques pour le pays afin d’assurer le maintien d’activités stratégiques et génératrices d’emplois.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 ###### Les subventions pour charges de service public (28,7 M€ en AE et en CP)
 
@@ -2612,7 +2544,6 @@ Ces crédits sont ciblés sur l’animation et la gouvernance des pôles de comp
 Les pôles de compétitivité regroupent, dans une démarche partenariale, entreprises, centres de formation et organismes de recherche, sur des projets communs et innovants relevant d’une stratégie commune, avec l’objectif d’atteindre une taille critique suffisante pour acquérir une visibilité internationale, ainsi que des positions clés sur les marchés concernés.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 83 -->
 
 En 2023, la phase V des pôles de compétitivité a été lancée pour les quatre prochaines années (2023-2026), se traduisant par la labellisation de 55 pôles de compétitivité pour une durée comprise entre un et quatre ans. Cette nouvelle phase vise à mieux articuler priorités régionales et nationales et à amplifier le rayonnement international de nos écosystèmes d’innovation en mobilisant les financements européens. Le rôle des pôles sera également recentré sur l’accompagnement des entreprises innovantes dans leur transition vers une économie plus écologique et numérique, en lien avec les priorités du plan France 2030 et des politiques régionales d’innovation.
 
@@ -2645,7 +2576,6 @@ Conformément à la loi du 11 février 2005 pour l’égalité des droits et des
 La conférence nationale du handicap du 26 avril 2023 a annoncé la création d’un fonds territorial d’accessibilité (FTA) confié aux préfets de département. Ce fonds a vocation à co-financer des travaux de mise en accessibilité des établissements recevant du public (ERP) privés de 5e catégorie, en ciblant les petits commerces et établissements du quotidien, notamment en vue de l’accueil des Jeux Olympiques et Paralympiques (JOP) de 2024. Au total, 300 M€ sont prévus pour abonder ce fonds sur 2023-2028.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 ###### Contributions aux organismes internationaux (3,1 M€ en AE et en CP)
 
@@ -2678,7 +2608,6 @@ L’accréditation étant une activité autofinancée, l’État apporte son sou
 ###### Soutien en faveur du tourisme (6,2 M€ en AE et en CP)
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 85 -->
 
 Ces crédits relèvent du plan « Destination France » ou « Plan de Reconquête et de Transformation du Tourisme » (PRTT) lancé fin 2021, afin de renforcer, à la suite de la crise sanitaire, le secteur du tourisme, l’accompagner dans les transformations numérique et écologique, et conforter la France comme première destination touristique mondiale. Le plan fixe, à dix ans, une trajectoire de rebond et de transformation du secteur touristique. Les crédits en 2024 permettent de couvrir :
 
@@ -2718,7 +2647,6 @@ Elles visent à lui donner l’assurance d’une information claire et loyale da
 Les contrôles de la DGCCRF, mis en œuvre par les directions départementales chargées de la protection des populations et par le service national des enquêtes (SNE), couvrent tous les champs de la consommation (produits alimentaires et non-alimentaires, services) et tous les stades de l’activité économique (production, importation, gros, distribution, commerce électronique). Ils évoluent avec les nouveaux modes de consommation (commerce numérique, influenceurs, etc.).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 - les règles de sécurité relatives à des produits non alimentaires, ou à des prestations de service nécessitant des précautions particulières
 
@@ -2753,7 +2681,6 @@ Ces crédits intègrent notamment les dépenses informatiques de la direction g�
 - la sécurisation de l’infrastructure et l’évolution du socle technique, conditions nécessaires pour assurer le fonctionnement des projets du plan stratégique 2020-2025 de la DGCCRF et pour faire face à la montée des risques cyber.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 87 -->
 
 Par ailleurs, la DGCCRF bénéficie, à compter de 2024, d’une mesure nouvelle (0,13 M€ en AE et en CP) pour réaliser des prélèvements sur internet, à des fins d’enquête par les services déconcentrés.
 
@@ -2775,7 +2702,6 @@ L’action 24 porte des dépenses d’intervention en faveur de l’Institut nat
 Aucun crédit n’est prévu en 2024 au titre de l’action 25 « Mesures exceptionnelles dans le cadre de la crise sanitaire ».
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2815,7 +2741,6 @@ La subvention pour charges de service public de l’agence nationale des fréque
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Justification au premier euro Programme n° 134 89 -->
 
 <!-- tableau id=p089-t140 pages=89 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2843,7 +2768,6 @@ Le schéma d’emplois des opérateurs s’élève à -9 ETP en 2024 et se déc
 Le schéma d’emplois de Business France est nul. Par ailleurs, 5 ETP sont transférés d’Atout France vers les emplois du programme 134.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -2874,7 +2798,6 @@ La loi n° 2015-136 du 9 février 2015 relative à la sobriété, à la transpa
 La mission de diffusion du signal horaire lui a été confiée par voie législative (loi portant évolution du logement, de l’aménagement et du numérique, dite loi « ELAN ») à compter du 1er janvier 2019.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Opérateurs Programme n° 134 91 -->
 
 La loi n° 2022-300 du 2 mars 2022 visant à renforcer le contrôle parental sur les moyens d’accès à internet a donné une compétence supplémentaire à l’ANFR, qui sera chargée, à compter de 2024, de contrôler que les équipements terminaux d’accès à internet non professionnels comportent bien un dispositif de contrôle parental présentant les fonctionnalités minimales et les caractéristiques techniques fixées par voie réglementaire.
 
@@ -2901,7 +2824,6 @@ L’ANFR verra sa mission de surveillance du marché des équipements radioélec
 Elle poursuivra également la préparation et la mise en œuvre des Jeux olympiques et Paralympiques (JOP) de 2024 avec un renforcement de ses moyens de contrôle et des recrutements dédiés à cet évènement d’ampleur. Cette perspective crée pour la gestion du spectre radioélectrique des enjeux de sécurité, financiers et d’image ainsi que de forts enjeux techniques.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2024 -->
 
 Les actions de l’Agence s’articulent ainsi autour de trois enjeux cruciaux pour le succès des JOP :
 
@@ -2930,7 +2852,6 @@ Le montant de la subvention pour charges de service public pour 2024 prend en co
 La préparation des JOP, débutée en 2021 avec l’acquisition de matériels radioélectriques supplémentaires, va permettre un contrôle simultané sur un grand nombre de sites différents.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Opérateurs Programme n° 134 93 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2971,7 +2892,6 @@ S’appuyant sur un réseau de 29 bureaux répartis dans 26 pays et développant
 En 2024, l’opérateur continue à renforcer ses liens avec les territoires en poursuivant la conclusion de contrats cadre de développement et d’internationalisation avec au moins 12 régions. Atout France poursuivra également le déploiement du dispositif France Tourisme Ingénierie (FTI) – programme ayant vocation à accélérer et accroître le rythme annuel d’investissement touristique dans l’ensemble des territoires français – en pilotant au moins 130 projets (soit 50 projets supplémentaires par rapport à 2021), ce qui représente un volume de produits de 3,24 M€ en cumulé sur 2020-2022. Le GIE continue également de participer à l’amélioration de l’offre touristique en incitant les hébergements à s’inscrire dans une démarche de classement (par exemple, plus de 87 % des hôtels étaient classés fin 2022) et développe l’innovation du secteur en accompagnant des entreprises innovantes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2024 -->
 
 Par ailleurs, l’opérateur poursuit le développement du projet de plateforme « France Tourisme Observation ». Il y intégrera des données plus variées et plus complètes (statistiques publiques et privées, études, etc…), tout en veillant à ce que le nombre de partenaires institutionnels et privés engagés dans la plateforme continue à augmenter. Atout-France présentera enfin une stratégie permettant de stimuler l’attractivité de la destination France en lien avec les grands évènements, et développera également l’adhésion des partenaires aux actions du GIE.
 
@@ -3004,7 +2924,6 @@ Dans ce cadre, l’opérateur a notamment les deux grandes missions suivantes :
 - le suivi des moyens complémentaires ponctuels nécessaires à la mise en œuvre du Plan Destination France.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Opérateurs Programme n° 134 95 -->
 
 <!-- tableau id=p095-t151 pages=95 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3052,7 +2971,6 @@ La baisse du plafond d’emplois de -5 ETPT s’explique par un transfert vers 
 La réduction du nombre d’emplois rémunérés par l’État de -3 ETPT s’explique par des départs à la retraite.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2024 -->
 
 #### OPÉRATEUR Business France
 
@@ -3093,7 +3011,6 @@ Le maintien des moyens de l’opérateur sur toute la durée de son contrat d’
 ##### Participation de l’opérateur au Plan Export
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Opérateurs Programme n° 134 97 -->
 
 A compter de 2023, Business France prend une part active au Plan Export annoncé le 31 août 2023 par le ministre délégué chargé du commerce extérieur, de l’attractivité et des Français de l’étranger. Le volet « accompagnement export » de ce Plan inclut : (i) le déploiement et la pérennisation pour toute la durée du Plan Export des mesures susmentionnées pour lesquelles une hausse du montant de SCSP avait été acté en 2023, (ii) le déploiement d’un dispositif de volontariat territorial export (VTE) en entreprises pour aider les PME à structurer leur stratégie export et (iii) le soutien à l’embauche par les PME-ETI de VIE issus de formations courtes ou de quartiers prioritaires de la politique de la ville (QPV).
 
@@ -3130,7 +3047,6 @@ Deux subventions pour charges de service public sont versées annuellement à l�
 Par ailleurs, l’opérateur percevra en 2024 une subvention de 3,7 M€ en provenance du programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture » au titre de la reprise des activités Sopexa.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3174,7 +3090,6 @@ Le COP se décline ainsi selon trois axes stratégiques :
 - améliorer l’expérience utilisateur sur les titres de propriété industrielle ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Développement des entreprises et régulations Opérateurs Programme n° 134 99 -->
 
 - renforcer les titres et outils de preuve ;
 
@@ -3213,7 +3128,6 @@ En 2024, l’action de l’INPI sera prioritairement consacrée à la consolidat
 L’INPI est exclusivement financé par les redevances payées par les entreprises pour le dépôt et le maintien en vigueur de leurs titres de propriété industrielle ou pour leurs formalités administratives, sans versement de subvention de l’État.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises et régulations Programme n° 134 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3243,7 +3157,6 @@ La programmation des emplois de l’INPI pour 2024 (+2 ETP en schéma d’emplo
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Plan France Très haut débit Programme n° 343 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3272,7 +3185,6 @@ Le dispositif des « Conseillers numériques France Services », qui agissent 
 ##### [1] Volets 3, 4 et 5 de l’Auvergne, volet 2 de la Haute-Savoie, volet 3 du Doubs, volets 2 et 3 de la Bretagne, volet 2 du Cher, volet 2 de l’Indre, volet 2 de la Seine-et-Marne, volet 2 de la Manche, volet 2 de la Dordogne, volet 2 de l’Aude et volet 2 de la Sarthe. Par ailleurs, deux autres projets, le SIEA et la Guyane, ont fait l’objet d’une instruction en comité CESAR.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Plan France Très haut débit Programme n° 343 103 -->
 
 ##### Résumé de la présentation stratégique du programme 343
 
@@ -3285,7 +3197,6 @@ La généralisation de la fibre optique jusqu’à l’abonné et de la 4G pour 
 ##### INDICATEUR 1.1 : Nombre cumulé de locaux (foyers et entreprises) éligibles à la FttH au titre de l’année N dans la zone d’initiative publique France entière
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Plan France Très haut débit Programme n° 343 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3324,7 +3235,6 @@ Mode de calcul :
 Les données sont consolidées par l’Arcep à partir de données collectées auprès des opérateurs (d’infrastructures ou commerciaux) au titre de la décision n° 2018-0170 de l’Autorité du 22 février 2018. Les informations publiées constituent une synthèse des réponses des opérateurs. Les chiffres sont arrondis à la centaine de millier et peuvent faire l’objet de corrections ultérieures. Enfin, la donnée est extraite du recensement trimestriel fait par l’Arcep pour les locaux couverts en FttH de la zone d’initiative publique. Ces données sont renseignées par l’Arcep sur une base trimestrielle (une somme est faite pour additionner les valeurs trimestrielles).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Plan France Très haut débit Programme n° 343 105 -->
 
 La cible indiquée sur l’année 2023 correspond à la projection du nombre de nouveaux locaux éligibles à la FttH dans la zone d’initiative publique (soit, +2,7 millions de locaux, donnée Infranum), cumulée au nombre de locaux éligibles à la FttH au 31 décembre 2022 (soit, 12,2 millions de locaux, donnée ARCEP). Ce raisonnement est applicable pour les années 2024 et suivants.
 
@@ -3337,7 +3247,6 @@ La cible finale est à ce stade estimée à 18 millions de locaux par l’Arcep.
 Au T4 2022, 12,2 millions de locaux étaient raccordables à la fibre optique jusqu’à l’abonné (FttH) sur la zone d’initiative publique, démontrant les fortes capacités industrielles disponibles malgré la crise sanitaire. Au vu de l’atteinte de la cible de 2022 (9,4M de locaux en cible et un réalisé de 12,2 M de locaux, soit 2,8 M de plus), les cibles annuelles ont été réévaluées à la hausse.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Plan France Très haut débit Programme n° 343 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3374,7 +3283,6 @@ Au T4 2022, 12,2 millions de locaux étaient raccordables à la fibre optique j
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Plan France Très haut débit Programme n° 343 107 -->
 
 <!-- tableau id=p107-t227 pages=107 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3405,7 +3313,6 @@ Au T4 2022, 12,2 millions de locaux étaient raccordables à la fibre optique j
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Plan France Très haut débit Programme n° 343 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3432,7 +3339,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Plan France Très haut débit Programme n° 343 109 -->
 
 ## Justification au premier euro
 
@@ -3458,7 +3364,6 @@ Les projets d’initiative publique sont accompagnés, instruits et suivis par l
 En 2024, des engagements seront pris sur l’appel à projet « Création d’infrastructures de génie civil nécessaires aux raccordements finals » ainsi que dans le cas de la réouverture de l’appel à projet « Plan France très haut débit – Réseaux d’initiative publique (RIP) » pour Mayotte (action 1), et sur les deux appels à projet « Cohésion numérique des territoires » et « Continuité territoriale numérique » (action 2).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Plan France Très haut débit Programme n° 343 Justification au premier euro PLF 2024 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3474,7 +3379,6 @@ En 2024, des engagements seront pris sur l’appel à projet « Création d’
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Plan France Très haut débit Programme n° 343 111 -->
 
 ### Dépenses pluriannuelles
 
@@ -3510,7 +3414,6 @@ Totaux 464 470 090 247 145 200 99 979 719 278 799 125
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Plan France Très haut débit Programme n° 343 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -3536,7 +3439,6 @@ En 2023, les projets de RIP financés sont quasi finalisés s’agissant des pro
 Un nouvel appel à projet « Création d’infrastructure de génie civile nécessaires aux Raccordements finals » en date du 19 avril 2022 est venu compléter l’appel à projet « RIP » en ouvrant une enveloppe de 150 M€ destinés à financer en deux temps (une première tranche en 2022 et une seconde en 2023) les raccordements les plus complexes à réaliser. En effet, au terme d’une étude pilotée en 2021 par la Direction générale des entreprises et l’Agence nationale de la cohésion des territoires (ANCT), il est apparu que l’absence de génie civil en aval des points de branchement optique et en domaine public est une complexité qui est susceptible de concerner un nombre conséquent de locaux situés en zone d’initiative publique et pourrait ainsi constituer un frein majeur aux déploiements concernant le raccordement final des locaux concernés. L’État renforce une nouvelle fois son intervention pour lever les derniers freins financiers au raccordement final en zone d’initiative publique en prenant en compte les cas d’infrastructures de génie civil manquantes sur le domaine public et ainsi assurer le succès plein et effectif du grand chantier du déploiement de la fibre sur tout le territoire. Aucun engagement de crédits n’interviendra pour 2024, en raison de l’engagement des crédits réalisé à hauteur de 88,7 M€ en 2022 et de 61,3 M€ en 2023. L’enveloppe cible de 150 M€ sera ainsi respectée. Une enveloppe cible de 3 M€ est prévue en décaissement pour 2024 avec une trajectoire de consommation croissante jusqu’à 2027.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Plan France Très haut débit Programme n° 343 113 -->
 
 <!-- tableau id=p113-t157 pages=113 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3570,7 +3472,6 @@ Sur l’action 2 :  Afin de contribuer aux objectifs de connectivité, une nouve
 La gestion du Fonds pour la société du numérique (FSN), fonds sans personnalité juridique, comportant les sources de financement du PFTHD précités, géré initialement par la Caisse des dépôts et consignation pour le compte de l’État a été transféré au 1er janvier 2023 à l’Agence nationale pour la Cohésion des territoires. Seuls quelques projets résiduels relatifs aux projets liés à la couverture mobile restent gérés par la Caisse des dépôts jusqu’à leur extinction. Une nouvelle convention de mandat de gestion entre la DGE et l’ANCT, confiant la gestion administrative et budgétaire des crédits dédiés au financement du PFTHD a été conclue en date du 16 août 2023.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Plan France Très haut débit Programme n° 343 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p114-t157 pages=114 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3610,12 +3511,10 @@ Une ligne budgétaire dotée de 44 M€ dédiée au financement des « conseil
 L’État a ainsi financé la formation et l’activité de ces conseillers numériques France Services accueillis par des collectivités territoriales et les acteurs privés associatifs ou relevant de l’économie sociale et solidaire. Cet investissement inédit a marqué un tournant dans l’action publique en faveur de la médiation numérique.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Plan France Très haut débit Programme n° 343 115 -->
 
 Ces postes sont subventionnés entre 18 et 24 mois de manière à ce que le salaire minimum versé soit à hauteur du SMIC, à temps plein. Une formation certifiante de Responsable d’Espace de Médiation numérique (REMN), ainsi qu’une certification PIX ont également été proposées aux conseillers numériques. Ce sont plus de 3 600 conseillers numériques France Services qui assurent des permanences, organisent des ateliers, proposent des formations afin de permettre à chacun, près de chez soi, de s’approprier progressivement les usages numériques du quotidien : protéger ses données personnelles, maîtriser les réseaux sociaux, effectuer une démarche en ligne, vérifier les sources d’information, faire son CV, vendre ou acheter en ligne, travailler à distance, consulter un médecin, etc. Près de 2 200 000 personnes ont ainsi déjà été accompagnées. Le dispositif s’articule également avec le programme des maisons France services : si les maisons France services sont centrées sur l’accompagnement aux démarches administratives et du quotidien, les Conseillers numériques France Services agissent pour l’autonomie numérique. Le dispositif a connu un fort succès auprès des structures d’accueil publiques comme privées, ainsi que du grand public. Il relève de la politique prioritaire du Gouvernement « Devenir la première puissance numérique européenne ».
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Plan France Très haut débit Programme n° 343 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3657,7 +3556,6 @@ Ces postes sont subventionnés entre 18 et 24 mois de manière à ce que le sala
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Statistiques et études économiques Programme n° 220 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3684,7 +3582,6 @@ L’institut a produit et commenté des statistiques innovantes, notamment sur l
 Les chantiers de transformation de l’Insee se poursuivent dans un cadre contractuel renouvelé.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Statistiques et études économiques Programme n° 220 119 -->
 
 Un nouveau contrat budgétaire 2023-2025 a été signé par le directeur général de l’Insee, la directrice du budget et la secrétaire générale des ministères économiques et financiers le 29 mars 2023. Comme le précédent, ce contrat offre un cadre pluriannuel stable qui doit permettre à l’Insee d’engager ses projets d’investissement à horizon pluriannuel avec l’assurance de bénéficier des moyens nécessaires pour les trois prochaines années.
 
@@ -3715,7 +3612,6 @@ Le contrat fixe une trajectoire jusqu’en 2025 pour l’emploi, les dépenses d
 ##### INDICATEUR 3.1 : Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Statistiques et études économiques Programme n° 220 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3755,7 +3651,6 @@ Sources des données :
 - publication des communiqués de presse d’Eurostat. Délais dans les règlements et plan d’action de l’Union économique et monétaire (UEM).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Statistiques et études économiques Programme n° 220 121 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3776,7 +3671,6 @@ Dans le domaine des enquêtes auprès des entreprises, le dispositif Coltrane me
 Depuis plusieurs années, l’Insee développe un programme de modernisation de ses enquêtes auprès des ménages visant à proposer aux personnes interrogées différents modes de réponses (face à face, courrier, téléphone, internet). Désormais, l’ensemble des enquêtes sont examinées dans l’optique d’une refonte (ou d’une conception) en multimode, lorsqu’elle est souhaitable au regard des critères de qualité statistique et d’efficience. Ces refontes sont étagées dans le temps en fonction des possibilités techniques, de complexité croissante, liées au développement des outils de collecte et des gains attendus.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Statistiques et études économiques Programme n° 220 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3813,7 +3707,6 @@ Les évolutions fonctionnelles des outils de collecte dématérialisée des enqu
 L’indicateur relatif aux enquêtes auprès des ménages évolue à partir de 2023. Auparavant, l’indicateur mesurait la de ménages interrogés à qui on proposait le mode de collecte internet pour répondre à une des enquêtes pérennes de l’Insee. Cet indicateur est devenu peu adapté pour plusieurs raisons. D’une part, il ne porte que sur les enquêtes réalisées chaque année, champ sur lequel la plus grande part du développement du multimode est désormais achevée. D’autre part, il retrace mal le fait que la réalisation d’une partie des enquêtes par téléphone en multimode contribue, tout comme les enquêtes par internet, à la stratégie de modernisation et de réduction des coûts des enquêtes de l’Insee.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Statistiques et études économiques Programme n° 220 123 -->
 
 A partir de 2023, l’indicateur relatif aux enquêtes auprès des ménages suivra, en cohérence avec l’objectif de développement du multimode, la part des enquêtes pour lesquelles est proposé un mode de réponse par internet ou par téléphone en multimode. Cet indicateur mesurera les efforts de l’Insee dans le développement du multimode. À partir de son niveau actuel (60 %), il progresserait jusqu’à 88 % en 2026.
 
@@ -3846,7 +3739,6 @@ Résultat de l’enquête « Image » réalisée chaque année auprès d’au 
 L’atteinte d’un niveau élevé de satisfaction dans un contexte économique et social difficile et en évolution rapide (crise du Covid-19, guerre en Ukraine, contexte inflationniste…) nécessite de la part de l’Insee une bonne connaissance des besoins d’information de ses publics, une forte capacité d’adaptation de son dispositif d’observation via le déploiement d’innovations méthodologiques pour suivre au plus près les évolutions conjoncturelles, et enfin un dispositif de diffusion et de communication adapté et efficace. L’objectif est que le pourcentage d’appréciations favorables reste supérieur à un seuil prédéfini, fixé à 88 % depuis 2023.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Statistiques et études économiques Programme n° 220 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3887,7 +3779,6 @@ L’atteinte d’un niveau élevé de satisfaction dans un contexte économique 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Statistiques et études économiques Programme n° 220 125 -->
 
 <!-- tableau id=p125-t227 pages=125 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3913,7 +3804,6 @@ L’atteinte d’un niveau élevé de satisfaction dans un contexte économique 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p126-t347 pages=126 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -3941,7 +3831,6 @@ L’atteinte d’un niveau élevé de satisfaction dans un contexte économique 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Statistiques et études économiques Programme n° 220 127 -->
 
 ## Justification au premier euro
 
@@ -3983,7 +3872,6 @@ L’atteinte d’un niveau élevé de satisfaction dans un contexte économique 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2024 -->
 
 Les transferts de crédits de titre 2 correspondent aux transferts d’emplois mentionnés dans le tableau des transferts de la partie « Emplois rémunérés par le programme » ainsi qu’aux transferts de crédits de masse salariale concomitants détaillés dans la rubrique relative aux « Éléments salariaux ».
 
@@ -4028,7 +3916,6 @@ Le plafond d’emplois a été construit sur :
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Statistiques et études économiques Programme n° 220 129 -->
 
 Le schéma d’emplois se traduit par une diminution de 2 ETP. Sa répartition par catégorie d’emplois n’inclut pas les promotions inter-catégorielles. Pour l’année 2024, l’évolution des effectifs est retracée (à périmètre constant, soit hors mesures de transfert et de périmètre) dans les tableaux ci-après :
 
@@ -4064,7 +3951,6 @@ Hors effet des promotions inter-catégorielles, et toutes catégories confondues
 Les dates moyennes d’entrée sont estimées comme intervenant au mois de juillet pour les agents de la catégorie A+, au mois d’août pour les agents de la catégorie A, au mois de juin pour les agents de la catégorie B et au mois de juillet pour les agents de la catégorie C.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2024 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4116,7 +4002,6 @@ Les 149 ETPT indiqués en « Autres » correspondent aux élèves fonctionnai
 Les enquêteurs de l’Insee relèvent de l’action 01 (relevés de prix et enquêtes de recensement auprès des personnes vivant en communautés) et de l’action 08 (enquêtes auprès des ménages). Ils représentent 140 ETPT au sein de l’action 01 et 500 ETPT au sein de l’action 08, soit un total de 640 ETPT.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Statistiques et études économiques Programme n° 220 131 -->
 
 <!-- tableau id=p131-t165 pages=131 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -4162,7 +4047,6 @@ Les effectifs de gestionnaires sont exprimées en ETP : l’équivalent temps 
 - Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs en situation de handicap, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2024 -->
 
 - Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins en emplois et en compétences et prévision des évolutions quantitatives et qualitatives des métiers, valorisation et maintien des compétences rares, constitution d’un répertoire des métiers, anticipation des recrutements et des formations, accompagnement des projets et parcours professionnels des agents, constitution de viviers de compétences, animation de bourses aux emplois, appui méthodologique aux services dans le domaine des RH, etc.
 
@@ -4225,7 +4109,6 @@ En revanche ne sont pas comptabilisés :
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Statistiques et études économiques Programme n° 220 133 -->
 
 Le montant prévu au titre du versement de l’allocation d’aide au retour à l’emploi (ARE) est égal à 1,0 M€ pour un nombre de bénéficiaires estimé à 200.
 
@@ -4271,7 +4154,6 @@ Les personnels du programme connaissent une évolution de leur rémunération li
 Il est prévu de verser au titre de l’indemnité dite de garantie individuelle de pouvoir d’achat (décret n° 200-539 du 6 juin 2008) un montant de 0,6 M€ au bénéfice de 400 agents.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2024 -->
 
 Le montant prévisionnel des mesures bas salaires s’élève à 0,18 M€ au bénéfice de 356 agents.
 
@@ -4315,7 +4197,6 @@ Le coût de sortie des personnels des catégories A+ est inférieur au coût moy
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Statistiques et études économiques Programme n° 220 135 -->
 
 Une enveloppe de 3,07 M€ est prévue pour le programme au titre des mesures catégorielles (hors CAS « Pensions »).
 
@@ -4340,7 +4221,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 Les crédits du programme 220 fléchés vers l’action sociale s’inscrivent donc dans la continuité de l’action sociale ministérielle, et prolongent cette dernière au bénéfice des agents de l’Insee.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -4374,7 +4254,6 @@ Les crédits du programme 220 fléchés vers l’action sociale s’inscrivent d
 Les autorisations d’engagement non couvertes par des crédits de paiement à fin 2023 sont estimées à 15,5 M€, correspondant essentiellement à des engagements sur des baux privés.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Statistiques et études économiques Programme n° 220 137 -->
 
 ### Justification par action
 
@@ -4416,7 +4295,6 @@ Tous les ans, les populations légales sont authentifiées par décret à la fin
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2024 -->
 
 À cette action, il est prévu de rattacher 0,7 M€ en AE et en CP de fonds de concours et d’attributions de produits, portant le total des ressources qui permettront de couvrir les dépenses de fonctionnement de l’action à 9,0 M€ en AE et 10,0 M€ en CP.
 
@@ -4445,7 +4323,6 @@ Les dépenses de fonctionnement hors recensement couvrent l’indice des prix à
 - les frais de déplacement des enquêteurs en charge des relevés de prix et des enquêtes liées au recensement dans les communautés, à hauteur de 0,7 M€ en AE et en CP.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Statistiques et études économiques Programme n° 220 139 -->
 
 #### ACTION (8,9 %)
 
@@ -4490,7 +4367,6 @@ Les dépenses de cette action couvrent les frais engendrés par la réalisation 
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2024 -->
 
 Cette action regroupe les activités concernant l’information économique, démographique et sociale aux travers des enquêtes et études économiques relatives aux entreprises et aux ménages. Elle traite notamment :
 
@@ -4529,7 +4405,6 @@ Cette action regroupe la réalisation des enquêtes auprès des entreprises pour
 - saisie, en particulier des enquêtes statistiques annuelles d’entreprise (ESANE) et achats de fichiers ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Statistiques et études économiques Programme n° 220 141 -->
 
 - frais de déplacements, pour les ingénieurs-enquêteurs en charge des enquêtes auprès des entreprises, les enquêteurs en charge de la collecte des enquêtes auprès des ménages et les gestionnaires contribuant à la réalisation de ces travaux et au traitement post-collecte des enquêtes, à hauteur de 2,5 M€ en AE et en CP ;
 
@@ -4561,7 +4436,6 @@ Cette action recouvre le pilotage, l’organisation et la coordination des fonct
 - la communication générale de l’Institut.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Statistiques et études économiques Programme n° 220 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p142-t157 pages=142 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4624,7 +4498,6 @@ Les autres dépenses de fonctionnement courant (mobilier, formation, subventions
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégies économiques Programme n° 305 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4651,7 +4524,6 @@ Le programme 305 porte la rémunération de la Banque de France au titre des mis
 et transformation verte de l’économie. La création le 1er septembre 2023 d’une nouvelle sous-direction permettra d’ailleurs de renforcer les capacités de la direction en matière d’analyse économique et de conseil sur les politiques publiques relatives à la transition écologique et énergétique. Face à un environnement international de plus en plus incertain, elle poursuivra son action en faveur d’une régulation multilatérale efficace.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Stratégies économiques Programme n° 305 147 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4674,7 +4546,6 @@ et transformation verte de l’économie. La création le 1er septembre 2023 d�
 ##### INDICATEUR 3.2 : Efficience du traitement des dossiers de surendettement
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4712,7 +4583,6 @@ Cet objectif est évalué à l’aide de deux indicateurs :
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 149 -->
 
 Précisions méthodologiques
 
@@ -4752,7 +4622,6 @@ Les services économiques de la direction générale du Trésor (DG Trésor) à 
 Le premier doit permettre d’apprécier la participation des Services économiques aux travaux d’institutions financières internationales, comme le Fonds monétaire international (FMI) ou l’Organisation de coopération et de développement économiques (OCDE). Ainsi, le taux de réponse apporté par les services économiques aux saisines du bureau de l’administrateur auprès du FMI et de la représentation permanente auprès de l’OCDE illustre leur réactivité et leur capacité d’expertise macroéconomique.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLF 2024 -->
 
 Le second, relatif à l’animation par les services économiques des communautés d’affaires françaises à l’étranger, doit donner une vision qualitative de l’action du réseau de la DG Trésor à l’étranger et permettre de s’assurer de la bonne implication de ces services dans l’animation et le développement de ces communautés d’affaires françaises.
 
@@ -4803,7 +4672,6 @@ Les SE seront sensibilisés afin que la cible maximale soit atteinte en 2024, 20
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 151 -->
 
 Précisions méthodologiques
 
@@ -4848,7 +4716,6 @@ La loi n° 2010-737 du 1er juillet 2010 portant réforme du crédit à la conso
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -4896,12 +4763,10 @@ Mode de calcul :
 S’agissant du coût complet, l’hypothèse formulée pour 2023 était une inscription dans la tendance baissière des coûts mise en œuvre sur la décennie précédente jusqu’à la crise sanitaire. Le nombre de dossiers par agent était maintenu à un niveau stable élevé.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 153 -->
 
 Au regard des résultats définitifs pour 2022, et en l’attente potentielle d’une légère hausse des dépôts de dossiers en 2023 qui se stabiliserait sur le reste de la période en prévision de l’amélioration de la situation économique et de l’emploi par les actions diligentées par le Gouvernement, il est proposé, à titre conservatoire, une cible de dossiers par agent stabilisée sur la période 2024-2026 et une cible de coût complet qui se stabiliserait en fin de période de l’actuel COP au niveau de 2022, les efforts d’efficience sur la période du COP venant compenser les effets dus à l’inflation dont les revalorisations salariales. Cette cible est à ce stade maintenue pour 2025 et 2026 en l’attente de la discussion des nouveaux termes d’un contrat de performance de la Banque de France pour la période 2025-2027 qui sera entamée en 2024, et qui permettra le cas échéant de revoir cette trajectoire.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4938,7 +4803,6 @@ Au regard des résultats définitifs pour 2022, et en l’attente potentielle d�
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Stratégies économiques Programme n° 305 155 -->
 
 <!-- tableau id=p155-t227 pages=155 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -4964,7 +4828,6 @@ Au regard des résultats définitifs pour 2022, et en l’attente potentielle d�
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p156-t152 pages=156 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -4994,7 +4857,6 @@ Au regard des résultats définitifs pour 2022, et en l’attente potentielle d�
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Stratégies économiques Programme n° 305 157 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5022,7 +4884,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -5060,7 +4921,6 @@ Le programme 305 ne compte aucun transfert sortant au titre du PLF 2024.
 En revanche, un transfert entrant du 1er janvier 2024 correspond à la régularisation du transfert en gestion 2023 au titre de la création de 10 postes pour renforcer les travaux du Trésor relatifs à la transition écologique, planification écologique et énergétique, et notamment à la mise en place d’une sous-direction à cette fin.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 159 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5107,7 +4967,6 @@ En 2024, le schéma d’emplois se traduit par une augmentation de 2 ETP en adm
 Pour l’année 2024, l’évolution des effectifs est retracée (à périmètre constant) dans les tableaux ci-après :
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p160-t161 pages=160 -->
 - **Titre** : Hypothèses de sorties
@@ -5147,7 +5006,6 @@ Le volume significatif des entrées et sorties de la catégorie C concerne pri
 [^1]: [1] Ces départs définitifs correspondent aux radiations des cadres, décès, départs à l’extérieur du ministère d’agents appartenant à une autre administration, collectivité ou établissement public accueillis au sein du programme, ainsi qu’aux démissions de fonctionnaires et d’agents contractuels et aux fins de contrat).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 161 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5196,7 +5054,6 @@ Le programme comprend 1 322 ETPT. La répartition par action est détaillée c
 - l’action 02 « Développement international de l’économie française » comporte 509 ETPT qui correspondent à 39 % de l’ensemble des ETPT du programme.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p162-t136 pages=162 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5241,7 +5098,6 @@ Outre les agents de corps directionnel (attachés économiques ; décret n° 9
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 163 -->
 
 <!-- tableau id=p163-t136 pages=163 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5301,7 +5157,6 @@ Le montant des prestations relatives aux allocations d’aide au retour à l’e
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2024 -->
 
 La ligne « autres » de la rubrique « débasage de dépenses au profil atypique » (-1,11 M€) comprend principalement -0,80 M€ au titre des rappels sur exercices antérieurs, -0,26 M€ au titre du versement des indemnités de fin de fonctions versées aux ADL et aux agents contractuels et -0,05 M€ au titre de la prime « pouvoir d’achat » versée en 2023.
 
@@ -5333,7 +5188,6 @@ Le tableau ci-dessus présente les estimations des coûts moyens d’entrées et
 Les coûts liés aux rémunérations d’activité s’entendent hors charges patronales, hors cotisations au CAS Pensions et hors prestations sociales.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 165 -->
 
 <!-- tableau id=p165-t136 pages=165 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5368,7 +5222,6 @@ L’enveloppe de 1,46 M€ est composée de mesures  :
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques ».
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 167 -->
 
 ### Dépenses pluriannuelles
 
@@ -5410,7 +5263,6 @@ Le stock d’engagements non couverts par des paiements résulterait ici pour l�
 - des engagements au titre de l’économie sociale, solidaire et responsable (ESSR), estimés à 12,6 M€, dont 6 contrats à impact (CI) ainsi que diverses opérations menées au niveau des UO régionales ;
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2024 -->
 
 - des engagements au titre de l’Agence des participations de l’État (APE), à 11,2 M€ au titre des études financées à partir du programme 305 ;
 
@@ -5419,7 +5271,6 @@ Le stock d’engagements non couverts par des paiements résulterait ici pour l�
 - des engagements pris par l’administration centrale, estimés à 5,0 M€ dont 3,6 M€ au titre des marchés portant sur le renouvellement ou la cession du Stade de France.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 169 -->
 
 ### Justification par action
 
@@ -5464,7 +5315,6 @@ Les dépenses afférentes à cette action sont des dépenses de l’administrati
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2024 -->
 
 ##### Prestations réalisées pour le compte de l’État par la Banque de France (187 M€ en AE et CP)
 
@@ -5489,7 +5339,6 @@ La loi (articles L. 518-25, L 221-2, R. 221-3 et R. 221-5 du code monétaire et
 Au titre de ces obligations spécifiques, LBP perçoit une compensation financière proportionnée aux missions de service d’intérêt économique général (SIEG) qui lui sont confiées, qui a été autorisée par la Commission européenne par sa décision du 26 juillet 2021 pour la période 2021-2026. L’arrêté qui fixe le montant de cette rémunération a été publié le 9 août 2021. Cette mission suit une trajectoire dégressive afin de répondre à l’exigence d’incitation à l’efficience de la mission prévue par la réglementation européenne.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 171 -->
 
 Le financement de la MAB a été assuré jusqu’à fin 2022 par le Fonds d’épargne de la Caisse des dépôts (CDC), en vertu de l’article L.221-6 du code monétaire et financier. Depuis janvier 2023, les versements à ce titre le sont sur le programme 305.
 
@@ -5537,7 +5386,6 @@ En rémunération de ces prestations, les crédits prévus pour 2024 s’élèv
 ##### Marchés de prestations intellectuelles de l’Agence des participations de l’État (8 M€ en AE et CP)
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2024 -->
 
 En raison de la spécificité et de la technicité des opérations majeures portant sur les sociétés de son portefeuille (opérations de cession, d’acquisition, d’évaluation d’actifs), l’Agence des participations de l’État (APE) a recours à l’expertise diversifiée de conseils financiers (banques d’affaires) et juridiques (cabinets d’avocats) et de consultants experts (cabinets de conseil) afin de l’accompagner dans la conduite desdites opérations ainsi que dans l’analyse des perspectives d’entreprises jugées stratégiques par le Gouvernement.
 
@@ -5576,7 +5424,6 @@ Ces crédits permettent à l’Agence France Trésor (AFT) de financer princip
 Cette enveloppe couvre les audits et études économiques réalisés par la DG Trésor pour répondre à des besoins ponctuels en lien direct avec son activité. Elle couvre également diverses dépenses de l’administration centrale de la DG Trésor, les remboursements de mises à disposition de personnels et les dépenses liées à la certification des comptes des activités Bpifrance Assurance Export, qui gère les financements export publics au nom et pour le compte de l’État. En outre, l’enveloppe prévoit en 2024 les crédits nécessaires aux opérations préalables (marchés) portant sur le renouvellement de la concession (ou la vente) du Stade de France.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 173 -->
 
 ##### Participation au financement d’organismes de recherche en économie et finance (16,22 M€ en AE et 6,8 M€ en CP)
 
@@ -5610,7 +5457,6 @@ Le montant des crédits rattachés à ce fonds de concours en 2024 est estimé 
 Cette action porte une partie des dépenses du réseau international de la DG Trésor, la majeure partie des dépenses exécutées à l’étranger étant supportée par le programme 105 relevant du ministère de l’Europe et des affaires étrangères depuis le 1er janvier 2019.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2024 -->
 
 Constitué de 32 circonscriptions (depuis septembre 2022 au lieu de 31 précédemment) placées sous l’autorité des chefs des services économiques régionaux en charge de coordonner et d’animer l’activité des services économiques des ambassades de leur zone de compétence, ce réseau a pour missions :
 
@@ -5643,7 +5489,6 @@ Depuis le 1er janvier 2019, les dépenses courantes, les dépenses de déplacem
 Les crédits maintenus sur l’action 2 du programme 305 couvrent principalement les dépenses gérées par l’administration centrale de la DG Trésor : frais de changement de résidence des agents, dépenses informatiques, paiement de prestations de la Banque de France, prise en charge de la couverture sociale des volontaires internationaux en administration (VIA) et dépenses de formations spécifiques aux agents des services économiques.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 175 -->
 
 #### ACTION (2,7 %)
 
@@ -5675,7 +5520,6 @@ Enfin, elle participe au développement de l’ESSR à l’échelle européenne 
 La sous-action 2 finance le dispositif local d’accompagnement (DLA), à partir de crédits déconcentrés, délégués aux directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS), y compris en outre-mer.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Stratégies économiques Programme n° 305 Justification au premier euro PLF 2024 -->
 
 Ce dispositif est destiné à accompagner la consolidation et le développement des entreprises de l’ESSR. Cofinancé par l’État, la Caisse des dépôts et consignations (CDC), le Fonds social européen (FSE) et les collectivités territoriales, le DLA accompagne à travers un réseau d’opérateurs régionaux et départementaux environ 6 000 structures de l’ESSR chaque année. Cet accompagnement, à destination principalement des associations, se traduit par des missions d’ingénierie sur leurs projets stratégiques, leur organisation interne, leurs compétences internes, leur modèle économique, leurs projets de regroupements et de partenariats.
 
@@ -5716,7 +5560,6 @@ L’État poursuivra son soutien à l’accompagnement des projets bénéficiant
 Ces crédits permettront notamment de financer les dépenses obligatoires de représentation de la France auprès des institutions internationales.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Stratégies économiques Programme n° 305 177 -->
 
 ##### II. Dispositif local d’accompagnement (DLA) (11,5 M€ en AE et en CP)
 
@@ -5749,7 +5592,6 @@ Comme en 2023, l’État participera en 2024 au financement du bouquet de servic
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Financement des opérations patrimoniales en 2024 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5774,7 +5616,6 @@ Les versements seront réalisés progressivement, au fur et à mesure de la surv
 En raison de la nécessité d’articuler le rythme de versement au compte d’affectation spéciale « Participations financières de l’État » avec la réalisation effective des opérations financières de nature patrimoniale qui sont envisagées, le responsable de programme est le Commissaire aux participations de l’État.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Financement des opérations patrimoniales en 2024 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5799,7 +5640,6 @@ En raison de la nécessité d’articuler le rythme de versement au compte d’a
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Financement des opérations patrimoniales en 2024 sur le compte Présentation des crédits et des dépenses fiscales d'affectation spéciale « Participations financières de l'État » Programme n° 367 183 -->
 
 <!-- tableau id=p183-t227 pages=183 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -5820,7 +5660,6 @@ En raison de la nécessité d’articuler le rythme de versement au compte d’a
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Financement des opérations patrimoniales en 2024 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -5836,7 +5675,6 @@ En raison de la nécessité d’articuler le rythme de versement au compte d’a
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 Financement des opérations patrimoniales en 2024 sur le compte d'affectation spéciale « Participations financières de l'État » Justification au premier euro Programme n° 367 185 -->
 
 ### Dépenses pluriannuelles
 
@@ -5872,7 +5710,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Financement des opérations patrimoniales en 2024 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 

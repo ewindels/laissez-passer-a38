@@ -58,7 +58,6 @@ Programme 754 – Contribution à l’équipement des collectivités territorial
 ## Programme 755 – Désendettement de l’Etat
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 5 -->
 
 # Sommaire
 
@@ -80,7 +79,6 @@ Programme 754 – Contribution à l’équipement des collectivités territorial
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 7 -->
 
 # Synthèse
 
@@ -101,7 +99,6 @@ Cependant, le CAS ne regroupe qu’une partie du produit des amendes (86 %) : l�
 En outre, les règles de répartition au sein des deux sections sont relativement complexes avec un nombre important de bénéficiaires et des circuits différents selon le système automatisé ou non de la constatation des amendes, selon leur caractère forfaitaire ou forfaitaire majoré et selon différentes clés de répartition après prélèvements et affectation. 1 Ce montant a été modifié par les lois de finances rectificatives (LFR). Il a été porté à 180 M€ et ensuite à 198 M€.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le produit total des AF « radars » est passé de 468,4 M€ en 2010 à 539 M€ en 2011, soit une progression de 15 %. Cette augmentation s’explique principalement par le déploiement des nouveaux dispositifs automatisés (feux rouges, radars discriminants, etc.). En ce qui concerne les autres AF et les AFM le montant total des recettes a été arrêté à 977 M€ en 2011, soit une baisse de - 3,5 % par rapport à 2010. Sur ces recettes, 1 299,6 M€ ont été affectées au CAS.
 
@@ -122,14 +119,12 @@ Au regard des exigences de soutenabilité, la mission dispose des crédits néce
 [^2]: 2 Personal digital assistant : assistant numérique personnel
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 9 -->
 
 Les vérifications dans le cadre de la présente analyse de l'exécution budgétaire n'ont pas conduit à relever d'irrégularités. Il convient cependant de veiller à la correcte imputation des dépenses aux différents titres notamment en ce qui concerne les subventions pour charges de service public et les dépenses d’intervention.
 
 Enfin la gestion de la mission témoigne d'une prise en compte des objectifs de performance attachés aux programmes qui en disposent et les résultats constatés sur les indicateurs se situent au niveau des cibles fixées.
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 11 -->
 
 # Introduction
 
@@ -146,7 +141,6 @@ La seconde section, intitulée « section 7. Circulation et stationnement routie
 [^3]: 3 Selon les dispositions de l’article 62 de la LFI pour 2011 qui a modifié celles de l’article 49 de la loi n°2005-1719 du 30 décembre 2005.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Afin de conserver une stabilité dans les ressources, une clé de répartition entre les ressources dévolues aux collectivités territoriales (53 %) et celles revenant à l’État (47 %) a été calculée sur la base des exercices antérieurs.
 
@@ -157,7 +151,6 @@ L’élargissement de la mission avait pour objectif de mettre fin à un systèm
 Par ailleurs l’organisation des structures a aussi connu des évolutions. Depuis la création du compte d’affectation spéciale, la mise en œuvre du programme n°751 s’appuyait sur les agents de la délégation à la sécurité et la circulation routières (DSCR) et de la direction de projet interministériel du contrôle automatisé (DPICA). L’arrêté du 5 janvier 2010 modifiant l’arrêté du 9 juillet 2008 portant organisation de l’administration centrale du ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire, a fait évoluer la DPICA en deux structures : d’une part un établissement public, l’Agence nationale du traitement automatisé des infractions (ANTAI)5, placée sous la tutelle du ministre de l’intérieur, qui est chargé du traitement automatisé des infractions, d’autre part un service de la DSCR, le département du contrôle automatisé (DCA), 4 Notamment dans son rapport public annuel 2010. 5 Créé par le décret n° 2011-348 du 29 mars 2011.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 13 -->
 
 qui est chargé notamment du déploiement, de la maintenance des dispositifs de contrôle automatisé et du traitement des questions transversales attachées à ces actions. Ainsi c’est la DSCR qui est responsable de l’acheminement des informations jusqu’au Centre national de traitement (CNT)6 qui gère le traitement des infractions.
 
@@ -174,7 +167,6 @@ Le programme n°751-Radars, dont le responsable est le DSCR, finance le déploie
 [^6]: 6 Le Centre national de traitement (CNT) gère, avec d’autres entités, sur le même site à Rennes, toute la chaine de traitement automatisé des infractions routières. 7 En application de l’article 6 du décret n° 2010-1444 du 25 novembre 2010 relatif aux attributions du ministre de l'intérieur, de l'outre-mer, des collectivités territoriales et de l'immigration.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le programme n°752, dont le responsable est le secrétaire général du ministère de l’intérieur, ne comprend quant à lui qu’une seule action. Ce qu’il est convenu d’appeler le « fichier national du permis de conduire » (FNPC) est un service opérationnel qui exploite l’application « système national des permis de conduire (SNPC) », qui regroupe toutes les informations nécessaires à la gestion des droits de conduire et gère près de 39 millions de dossiers individuels. Cette application qui fonctionne depuis 1992 doit être remplacée par l’application FAETON fondée sur une nouvelle architecture fonctionnelle et technique. Le projet FAETON a été engagé en 2006 à la suite de l’adoption de la directive européenne n°2006-126 du 20 décembre 2006 relative au permis de conduire prévoyant d’harmoniser au sein de l’Union européenne les règles de délivrance de ce permis s’appliquant à compter du 19 janvier 2013. Ce projet a été retardé dans l’attente de l’aboutissement de la normalisation du permis à puce et de la clarification des règles de sa mise en œuvre ou de la définition et de la répartition des tâches entre les différents services du ministère de l’intérieur ou établissements publics (mission des titres sécurisés, direction des systèmes d’information, FNPC, Agence nationale des titres sécurisés, Imprimerie nationale). Le programme n°752 finance également la gestion des points du permis de conduire (envoi de lettres de retraits et de restitution de points). Le responsable de ce programme est le secrétaire général du ministère de l’intérieur.
 
@@ -187,7 +179,6 @@ Enfin, le CAS contribue au désendettement de l’État puisqu’une partie du p
 Même après l’élargissement du CAS, le système d’emploi du produit des amendes reste relativement complexe. Le nombre de bénéficiaires est important : collectivités territoriales, syndicat des transports d’Île-de-France, État et opérateurs qui concourent aux programmes (ANTAI, AFITF, Fonds interministériel pour la prévention de la délinquance (FIPD) constitué au sein de l’ACSé). Les circuits et la répartition restent différents selon le système automatisé ou non de la constatation des amendes et selon son caractère forfaitaire ou forfaitaire majoré. Cette complexité est renforcée par la juxtaposition de désormais deux sections. Tout en gardant les mêmes clefs, une répartition séquentielle aurait pu conduire aux mêmes résultats.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 15 -->
 
 Par ailleurs, le CAS ne présente l’affectation que d’une partie du produit des amendes puisqu’une autre partie est affectée directement à l’AFITF et à l’ACSé. Cette affectation directe, en vertu de dispositions ad hoc des lois de finances, elles-mêmes prises en application de l’article 36 de la LOLF, contribue à la complexité du système et réduit de 216 M€, en présentation, le total des dépenses et de recettes de l’État.
 
@@ -206,7 +197,6 @@ Cependant, même si l’intitulé du programme n°755-Désendettement de l’Ét
 Le nouveau périmètre du CAS, qui comporte trois nouveaux programmes, recouvre un montant de recettes et dépenses qui a été considérablement étendu. Les crédits ont ainsi été multiplié par six, passant de 212,05 M€ en LFI 2010 à 1 291,1 M€ en 2011. Ce compte représente 1,2 % du volume des comptes d’affectation spéciale et 8 % hors CAS Pensions. En LFI les programmes opérationnels (n° 751-752-753) représentent 15 % des crédits alors que les deux autres en concentrent 85 %.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### LFI 2011 – crédits et structure (€ et %)
 
@@ -235,7 +225,6 @@ En exécution ? les recettes affectées au compte se sont élevées à 1 299,6 M
 Le montant total des amendes est en fait de 1 516 M€. Les recettes issues du produit des AF « radars » sont passées de 468,4 M€ en 2010 à 539 M€ en 2011, soit une progression de 15 %. Cette augmentation s’explique principalement par le déploiement des nouveaux dispositifs automatisés (feux rouges, radars discriminants, mobiles et embarqués, etc.). Les recettes issues du produit des autres AF et des AFM ont été arrêtées en exécution à 977 M€ soit en baisse de - 3,5 % par rapport à 2010. Au total le produit total des amendes a connu une progression de 2,5 % générée par les AF « radars ».
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 17 -->
 
 ##### Produit des amendes – prévision et exécution (M€)
 
@@ -270,7 +259,6 @@ Après mouvements en cours d’année, les AE ouvertes s’établissent à 191,9
 [^8]: 8 Hors CAS : 35 M€ est un montant fixé par la LFI. 9 Hors CAS : 181 M€ est un montant défini par la LFI et les LFR.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Selon la DSCR, « la consommation de 163,1 M€ correspond à une consommation d'AE nette et ne correspond pas à la consommation brute des AE, c'est à dire hors désengagement sur années antérieures. La consommation brute est de 173,4 M€. Les crédits non consommés sont donc de 18,5 M€ et correspondent pour 18 M€ aux crédits inscrits en LFR et pour 0,5 M€ à des AE affectées mais non engagées sur opérations d'investissement. L'écart entre 173,4 M€ et 163,1 M€ correspond à des désengagements sur années antérieures dont 10 M€ sont relatifs à un problème intervenu sur le marché de déploiement des radars « vitesses moyennes ». Conformément à la LOLF, les AE n'ont pas fait l'objet de réengagement car pour cela il convient d'attendre la production d'un arrêté de report. Il apparait que l'écart entre la programmation et l'exécution n'est pas si important que cela eu égard à l'ouverture de 18 M€ en LFR et eu égard aux désengagements sur années antérieures».
 
@@ -283,7 +271,6 @@ b) Le programme n°752 FNPC
 Pour ce programme, les AE et les CP votées en LFI 2011 ont été de 16 M€ soit pratiquement les mêmes montants qu’en 2010. Après mouvements en cours d’année les AE s’établissent à 33,6 M€. Les consommations au 31 décembre 2011 ont atteint 15,4 M€, ce qui montre un écart relatif important que devra prendre en compte la programmation budgétaire. Pour les CP les ouvertures ont été de 42,2 M€. Les consommations au 31 décembre 2011 ont atteint 12,4 M€ soit un taux de consommation de 29 %, ce qui entrainera un nouveau report de 29,8 M€. Cette situation est récurrente depuis le lancement du projet de rénovation des applications et de FAETON. Le programme dispose actuellement d’une marge qui devrait être nécessaire pour faire face aux évolutions ; ceci rend d’autant plus nécessaire une bonne programmation.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 19 -->
 
 Les crédits nécessaires en 2011 ont été évalués en fonction des besoins estimés pour assurer la gestion des droits à conduire dans l’actuel système national des permis de conduire (SNPC) ainsi que sa maintenance. Pour 2011, les coûts reposaient sur une prévision d’envoi de près de 16 millions de lettres (retraits et restitutions de points). Par ailleurs, ces crédits ne concernaient pas l’avancement du projet FAETON de modernisation du système informatique dont la maîtrise d’ouvrage a été confiée à la mission des titres sécurisés (MTS). En fait les crédits initialement ouverts en AE et en CP ont été abondés par des reports à hauteur de 17,6 M€ en AE et de 26,2 M€ en CP pour la mise en œuvre du projet FAETON.
 
@@ -315,7 +302,6 @@ Pour ce programme, les AE et les CP votées en LFI ont été de 440,8 M€ et le
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### Crédits de paiement (€)
 
@@ -347,7 +333,6 @@ En 2010, la part du produit des amendes forfaitaires de la police de la circulat
 Ces dépenses et recettes sont décalées d’un exercice. Le versement aux collectivités territoriales du produit des amendes d’une année s’effectue toujours au début de l’année suivante après répartition par le comité des finances locales, sauf pour une fraction de 60 M€ correspondant à la part revenant aux départements qui est versée l’année d’encaissement des amendes.
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 21 -->
 
 Le versement, début 2011, de la part du produit des amendes allouée aux collectivités territoriales au titre de 2010 (589,5 M€) a été fait par prélèvement sur les recettes de l’État de 2010, comme prévu dans la LFI pour 2010. Sur le programme n°754, la part du produit des amendes allouée aux collectivités territoriales, au titre de 2011, ne leur sera versé que début 2012 ; ce programme supporte donc en 2011 une dépense limitée au seul versement de la part revenant aux départements (60 M€).
 
@@ -362,7 +347,6 @@ Compte tenu des flux de recettes et dépenses, le CAS devrait connaître, à par
 Par ailleurs le prélèvement sur les recettes de l’État du produit des amendes forfaitaires de la police de la circulation et des radars était inclus dans le périmètre de la norme de dépense de l’État qui concerne les dépenses du budget général ainsi que les PSR (à l’exception des compensations liées à la réforme de la taxe professionnelle). La suppression de ce PSR par la
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 LFI 2011 est assimilée à un effet de périmètre sur la norme de dépense en 2011 car les CAS sont exclus de ce périmètre.
 
@@ -383,7 +367,6 @@ Les reports restent particulièrement importants du fait du décalage entre l’
 Le CBCM auprès du MEDDTL indique que « le montant prévisionnel des crédits de paiement disponibles en fin de gestion 2012, soit environ
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 23 -->
 
 40 M€, peut être considéré comme très proche d'un niveau minimum compte tenu des modes de gestion des programmes. Il est, en effet, inévitable que des marchés à bons de commande à exécution pluriannuelle génèrent des reports « frictionnels » ».
 
@@ -406,7 +389,6 @@ e) Le programme n° 755-Désendettement de l’État
 Les dotations en LFR de 24,1 M€ (en AE et CP) portent les AE ouvertes à 464,9 M€. Les consommations au 31 décembre 2011 ont atteint 362,2 M€. Pour les CP les dotations en LFR de 24,1 M€ portent les CP ouverts à 464,9 M€. Les consommations au 31 décembre 2011 ont atteint 362,2 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 3 - Les ajustements de prévision de recettes
 
@@ -429,7 +411,6 @@ compte le déploiement du PVé qui est censé améliorer le taux de paiement des
 des AF des radars10. Le montant des recettes de la seconde section du CAS a été revu à la hausse en LFR 201111 de +51 M€, passant de 1 119 M€ à 1 170 M€, sur la base d’une prévision qui anticipait une augmentation du produit des amendes en fin d’année 2011 sous le double effet du développement du PVé et de la 10 Cette fraction des recettes d’AF radars destinées aux collectivités territoriales a été portée de 130 M€ à 160 M€ suite à un amendement sénatorial à la LFI 2011. 11 Loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011 revalorisation de 11 à 17 € de l’amende pour les contraventions de 1ère classe sanctionnant le non paiement du stationnement. Cette prévision de l’automne 2011 s’est ensuite avérée trop optimiste puisque le produit final des recettes de la deuxième section s’est établi en définitive à 1 102 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 25 -->
 
 #### 4 - Programmation en AE et CP
 
@@ -444,7 +425,6 @@ Ainsi, en ce qui concerne le programme n°751, les crédits ouverts par la LFI 2
 Pour le programme n°752, la demande de crédits pour le FNPC ne portait en 2011 que sur les crédits de fonctionnement nécessaires à la gestion du permis à points par ce service. Cette demande s’appuyait sur la prévision du nombre de lettres notifiant les retraits ou les restitutions de points envoyés par le FNPC. Les prévisions pour les LFI s’ajustent d’une année à l’autre, car l’activité de ce service est elle même dépendante de paramètres qui lui sont exogènes comme l’activité verbalisatrice ou le délai de restitution de points. En 2011, les crédits ouverts en LFI sont légèrement inférieurs à ceux de l’année 2010. Ce programme est doté en LFI en AE=CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le programme n°753 ne connaît pas de problème de programmation puisqu’il verse uniquement une subvention pour charges de service public à l’ANTAI pour financer le volet déploiement du PVé conduit par cet établissement.
 
@@ -467,7 +447,6 @@ vitesse à partir de véhicules en circulation (0,28 M€ engagés en 2011) ;
 de franchissement de passage à niveau, (0,95 M€ engagés en 2011) ;
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 27 -->
 
 − acquisition de nouveaux dispositifs homologués pour le contrôle
 
@@ -496,7 +475,6 @@ c) Programme n 753-PVé
 Pour ce programme, les crédits ont été consommés à hauteur de 100 % des AE et des CP ouverts du fait du versement intégral de la subvention pour charges de service public à l’ANTAI (21,2 M€). Les crédits ont été imputés en titre 6 alors qu’il s’agit d’une subvention pour charges de service public destinée à financer les activités de l’ANTAI en matière de PVé. Cette mauvaise imputation a été rectifiée en LFI pour 2012 où les crédits sont ouverts en titre 3.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 d) Programme n°754-Collectivités territoriales
 
@@ -523,7 +501,6 @@ Le programme n°754 ne contient qu’une action (contribution à l’équipement
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 29 -->
 
 #### 2 - Évolution sur moyenne période (2007-2011)
 
@@ -548,7 +525,6 @@ Pour le programme n°752 les charges à payer s’élèvent à 0,150 M€.
 Pour les autres programmes il n’y a pas de charges à payer. Toutefois, sur le programme n°754 la répartition du produit des amendes de police relevées par les radars automatiques au profit des départements a été effectuée en novembre 2011 pour un montant de 60 M€ en AE et en CP. Fin décembre 2011, la préfecture de Vaucluse n’a pas utilisé les CP pour un 12 Article 51 alinéa 4 bis de la LOLF.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 montant de 0,367 M€. Ces crédits sont donc demandés en reports afin d’être versés en 2012 au département de Vaucluse. Par ailleurs, les autres crédits reportés en 2012 au titre des recettes réellement encaissées en 2011 sont répartis en février 2012 et avaient été inscrits en provision pour charge.
 
@@ -571,7 +547,6 @@ Par ailleurs, au CNT, des personnels de l’État participent à la chaîne de t
 [^13]: 13 Le centre automatisé de constatation des infractions routières est un service commun à la police et à la gendarmerie nationales.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 31 -->
 
 Les agents du service du FNPC chargés de la gestion du permis à points et des droits à conduire sont au nombre de 48.
 
@@ -600,7 +575,6 @@ rapport au nombre d’infractions relevées par les flashs des radars : le pourc
 [^14]: 14 Les résultats de performance sur l’exercice 2010 pour les indicateurs 1.1 et 1.2
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 des radars est de 92,1 % en 2011 soit une progression de +0,3 point mais qui vient après une baisse de -1,4 point. Les objectifs et indicateurs du programme n°751 pour l’année 2011 sont identiques à ceux définis pour 2010 après avoir été modifiés en 2009 avec la suppression d’un des deux sous-indicateurs de l’indicateur 1.3 qui concernait l’intégralité des véhicules immatriculés en France et à l’étranger. Seul a été conservé le sous-indicateur concernant les véhicules immatriculés en France ou dans un pays ayant signé un accord opérationnel avec la France.
 
@@ -628,7 +602,6 @@ b) Les autres programmes de la mission
 Pour le programme n°752 l'indicateur unique est le nombre de courriers de gestion de points adressés aux conducteurs n'ayant pas commis de nouvelle infraction dans un délai de 3 ans. L’évolution a été de 2 395 272 en 2010 et 2 365 658 en 2011 pour un objectif qui était de 2 500 000.
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 33 -->
 
 Pour le programme n°753 l’indicateur retrace le nombre de PVé rapporté au nombre total de PV dressés de façon électronique et manuscrite. Il n’a pas connu de modification en 2001.
 
@@ -655,7 +628,6 @@ Aucun indicateur n’est associé aux programmes n°754 et n°755.
 Pour le programme n°751 les inscriptions budgétaires de 2011 sont in fine supérieures de 2 M€ aux crédits prévus dans le triennal. Néanmoins, le budget 2012 est en baisse de 10 M€ (176 M€) par rapport à la prévision initiale du triennal (186 M€). Au total des deux exercices, les crédits sont en baisse de 8 M€ soit une diminution de 2 %. Les dépenses du programme sont conformes aux objectifs de l’année 2011 ; en effet le triennal 2011-2013 prévoit des dépenses en CP supérieures aux nouvelles ouvertures en loi de finances, en diminuant fortement les reports de CP constatés en fin d’année. La prévision de baisse de 50  % des reports (passage de 140 M€ à 70 M€) a été respectée en particulier si l’on ne prend pas en compte le report de 18 M€ de CP inscrits en LFR de fin d’année.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Pour le programme n 752 le budget triennal ne comporte pas de trajectoire s'agissant du projet FAETON. Pour les crédits du FNPC, la trajectoire devrait rester stable sur les années 2011-2012, en revanche le tendanciel 2013 est susceptible d’évolution compte tenu de la mise en œuvre opérationnelle de FAETON en janvier 2013. Les résultats de l’exécution 2011 sont en ligne avec le triennal 2011-2013.
 
@@ -689,7 +661,6 @@ Le compte d’affectation spéciale ne comporte pas de dépenses fiscales rattac
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 35 -->
 
 Le programme n°751 comporte une seule dépense imputée sur le titre 6 pour un montant de 16 744 € en AE et CP relatif à la mise en place du nouveau cahier des charges d’homologation des dispositifs de contrôle du respect des feux rouges. Cette dépense a été imputée en subvention à l’établissement public LNE (Laboratoire National d’Essai).
 
@@ -708,7 +679,6 @@ Compte-tenu des modalités de répartition du produit des amendes de police, il 
 Jusqu’en 2011, le produit des amendes de police relevait d’un prélèvement sur les recettes de l’État. Les collectivités territoriales percevaient le produit des amendes forfaitaires tandis que l’État recevait les amendes forfaitaires majorées. En prenant ces données jusqu’en 2010 et les dépenses du CAS à partir de 2011 on constate que les transferts aux collectivités territoriales ont connu une progression moyenne de l’ordre de +8 % par an ce qui représente un rythme très soutenu. La raison principale tient au fait que le calcul de la part qui leur revient est assise sur les amendes forfaitaires du contrôle automatisé et que ce sont celles-ci qui connaissent la plus forte progression.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### Evolution en M€
 
@@ -733,7 +703,6 @@ Pour le programme n°754, les ressources du compte d’affectation spéciale son
 [^15]: 15 Taux de croissance annuel moyen
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 37 -->
 
 Pour la part versée aux départements (60 M€), la répartition se fait proportionnellement à la longueur de la voirie des départements.
 
@@ -756,7 +725,6 @@ Au titre du programme n°753 cet opérateur est chargé du traitement automatis�
 [^16]: 16 Sa présentation détaillée figure dans le projet annuel de performance du programme n° 753
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 2 - L’application aux opérateurs des dispositifs de maîtrise de la dépense et des emplois en 2011
 

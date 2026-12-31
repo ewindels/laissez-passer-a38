@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Publications officielles et information administrative Mission 7 -->
 
 ### MISSION
 
@@ -95,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -106,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 La programmation pluriannuelle de la mission « Publications officielles et information administrative » pour 2009-2011 mettait en avant la poursuite des orientations stratégiques ayant présidé aux deux premiers exercices du nouveau budget annexe rassemblant depuis 2007 les directions de la Documentation française et des Journaux officiels, dans un souci réaffirmé d’équilibre budgétaire. S’appuyant sur les compétences des deux entités et optimisant la complémentarité des missions, cette stratégie a marqué au quotidien l’activité de chacun,  dans la perspective officialisée par le Secrétariat général du gouvernement d’une fusion entre les deux directions en janvier 2010. Finalisant certains projets et préparant la mise en place de ce qui est devenu en 2010 la Direction de l’information légale et administrative (DILA), l’année 2009 peut donc être considérée comme une année charnière. Ainsi, les réorganisations se sont accélérées : l’harmonisation du logiciel de gestion budgétaire et comptable a marqué une première étape, avec le  progiciel de gestion intégrée « ORACLE » implanté à l’agence comptable début 2009 ; la gestion des systèmes d’information a été rendue unique, au travers de la création d’un seul service, dont les dépenses ont été rassemblées sur le programme 621. La  réunion des centres interministériels de renseignement administratif en un seul centre d’appels à METZ a été actée pour être effective en janvier 2010. A la direction des Journaux officiels, les plans de départs anticipés se sont poursuivis, tant pour les personnels DJO que pour les personnels de la SACI-JO. Les  regroupements de service ont commencé à intervenir fin 2009, tant pour les personnels techniques (regroupement sur le site DESAIX en un atelier de l’expédition et de la finition), que commerciaux (regroupement des deux librairies de la Documentation française et des Journaux officiels en une seule, dans les locaux de la première) et qu’administratifs (département des ressources humaines,  département des finances). Parallèlement étaient développées ou créées  de nouvelles prestations : site BOAMP, site « circulaires », site BODACC, publication des comptes des associations et fondations, prestations pour la DGME (dans le cadre d’une convention tripartite DGME/DJO/DDF). Les opérations d’investissement ont fait l’objet d’un nouveau phasage, pour mieux s’adapter aux nouvelles évolutions, notamment celles touchant à la restructuration des locaux et aux regroupements des services, ainsi qu’à la sécurisation des installations électriques ; ont été lancées la création d’une nouvelle salle informatique aux normes, répondant aux besoins accrus du numérique, notamment dans le cadre de la convention avec la DGME, et une nouvelle étape de la modernisation de l’imprimerie, avec la procédure de dialogue compétitif pour le remplacement de la rotative. L’ensemble s’est déroulé dans la plus grande vigilance quant à l’équilibre de la gestion financière. La baisse effective des recettes entre 2008 et 2009 a été bien moindre que prévue, et c’est donc une réalisation excédentaire de 38 M€ qui peut être affichée avec satisfaction pour 2009.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 Publications officielles et information administrative TABLEAU D’ÉQUILIBRE Mission 9 -->
 
 ## TABLEAU D’ÉQUILIBRE
 
@@ -143,7 +139,6 @@ La programmation pluriannuelle de la mission « Publications officielles et info
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission RECETTES CONSTATÉES PLR 2009 -->
 
 ## RECETTES CONSTATÉES
 
@@ -199,7 +194,6 @@ Total recettes nettes y.c. FDC et ADP 196 480 830 208 095 122 +11 614 292
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 Publications officielles et information administrative RECETTES CONSTATÉES Mission 11 -->
 
 <!-- tableau id=p011-t131 pages=11 -->
 - **Titre** : Détail des recettes de fonctionnement
@@ -236,7 +230,6 @@ L’évaluation des recettes pour 2009 avait été faite dans un contexte d’é
 Parallèlement à cette baisse du secteur des annonces a été constatée une légère baisse des produits autres, notamment celui aux abonnements et prestations ; il est à noter que la DJO est devenue, par convention, prestataire de services pour la DGME pour l’hébergement de certaines de ses applications. La facturation des produits hors annonces s’est établie à 194,8 M€ en 2009 contre 200 M€ en 2008.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission RECETTES CONSTATÉES PLR 2009 -->
 
 <!-- tableau id=p012-t140 pages=12 -->
 - **Titre** : Le total des facturations s’établit  comme suit :
@@ -251,7 +244,6 @@ Parallèlement à cette baisse du secteur des annonces a été constatée une l�
 La facturation des annonces représente donc 92% des produits facturés. Concernant les encaissements et les recettes budgétaires au sens de l’article 28 de la LOLF : Le rythme d’encaissement s’est maintenu et le traitement des restes à classer (valeurs restant à imputer en fin d’exercice, non rattachables à un client identifiable avant la clôture des comptes) s’est amélioré, le montant de ceux-ci sur 2009 étant de 1.6 M€, contre 10.9 M€ sur 2008. L’ensemble a permis d’établir des recettes budgétaires encaissées de 192,5 M€  dont 178,3 M€ pour les annonces (92%) et 14,2 M€ (8 %) pour les autres produits. L’encaissement de 192M€ a été largement supérieur à la prévision budgétaire initiale (LFI 2009, amendement DGME compris : 178,2 M€, soit +8 %). Pour le programme 622 (DDF), les prévisions budgétaires de 17,75 M€ ont été réalisées à 87 % ; d’une part, des prestations envisagées pour le compte de diverses administrations ne se sont que partiellement réalisées (ainsi, la Documentation française a été chargée d’assurer la campagne d’information sur le RSA) et le secteur économique de l’édition a marqué une baisse générale tendancielle. Pour le budget annexe, globalement, c’est donc 208 M€ qui ont été encaissés en 2009, soit une réalisation de 106% rapportée à la LFI, amendement DGME compris (196,4 M€).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Publications officielles et information administrative 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -279,7 +271,6 @@ La facturation des annonces représente donc 92% des produits facturés. Concern
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -304,7 +295,6 @@ La facturation des annonces représente donc 92% des produits facturés. Concern
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Publications officielles et information administrative 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -330,7 +320,6 @@ La facturation des annonces représente donc 92% des produits facturés. Concern
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -372,7 +361,6 @@ La facturation des annonces représente donc 92% des produits facturés. Concern
 # PROGRAMME 621
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Accès au droit, publications officielles et annonces légales Programme n° 621 19 -->
 
 ### PROGRAMME 621
 
@@ -389,7 +377,6 @@ La facturation des annonces représente donc 92% des produits facturés. Concern
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Accès au droit, publications officielles et annonces légales Programme n° 621 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -418,7 +405,6 @@ La stratégie du projet annuel de performances pour 2009 était axée sur deux �
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 Accès au droit, publications officielles et annonces légales CRÉDITS DU PROGRAMME Programme n° 621 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -463,7 +449,6 @@ La stratégie du projet annuel de performances pour 2009 était axée sur deux �
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès au droit, publications officielles et annonces légales Programme n° 621 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -490,7 +475,6 @@ La stratégie du projet annuel de performances pour 2009 était axée sur deux �
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Accès au droit, publications officielles et annonces légales CRÉDITS DU PROGRAMME Programme n° 621 23 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -508,7 +492,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès au droit, publications officielles et annonces légales Programme n° 621 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -535,7 +518,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Accès au droit, publications officielles et annonces légales CRÉDITS DU PROGRAMME Programme n° 621 25 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -567,7 +549,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès au droit, publications officielles et annonces légales Programme n° 621 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -588,7 +569,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 621 Accès au droit, publications officielles et annonces légales 27 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -612,7 +592,6 @@ Action n°02 (34,45%)
 Action n°03 (27,61%)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès au droit, publications officielles et annonces légales Programme n° 621 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -625,7 +604,6 @@ ACTION n° 02 : Diffusion des données
 ACTION n° 03 : Soutien technique, administratif et commercial
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Accès au droit, publications officielles et annonces légales 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -678,7 +656,6 @@ D’autre part, divers éléments concomitants ont contribué, soit à accroîtr
 Le résultat de pratiquement 84% reste cependant très honorable et confirme que les efforts doivent continuer à être suivis en 2010, au travers du même indicateur.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 1.3 : Coût moyen de traitement de la page pondérée
 
@@ -714,7 +691,6 @@ Indicateur 2.11 : nombre de visiteurs uniques du site « Legifrance » rapporté
 Source des données :
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Accès au droit, publications officielles et annonces légales 31 -->
 
 Service de la Documentation juridique pour les données de visite (statistiques établies automatiquement par l’entreprise d’hébergement du site) ; service du budget (comptabilité analytique) pour la détermination des coûts complets.
 
@@ -779,7 +755,6 @@ Commentaires :
 Cet indicateur est à mettre en relation avec l’indicateur 2.11 « nombre de visiteurs uniques rapporté au coût de gestion du site  Journal officiel ». La réflexion en cours sur la refonte de ce site, le lancement d’autres sites (« BOAMP », « Circulaires ») dans le souci de mieux servir les attentes des usagers, ont fondé la décision de mesurer différemment l’attractivité de ces sites par la Direction des Journaux officiels à partir de 2010. Le calcul de cet indicateur a été modifié, de fait, mi 2009. En effet, compte tenu du proche abandon de l’indicateur, le marché liant la DJO à l’entreprise extérieure chargée de l’enquête n’a pas été renouvelé. La seconde vague de l’année a donc été administrée en interne, sur le site internet de la DJO, et non plus par enquête téléphonique. La comparaison avec les enquêtes précédentes et l’objectif fixé n’est donc pas cohérente. A titre indicatif, l’enquête effectuée au 1° trimestre de l’année, selon les anciennes modalités, a donné un résultat de 58% de taux de satisfaction.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 2.3 : Coût de diffusion
 
@@ -836,7 +811,6 @@ Le résultat de l’indicateur pour 2009 est de 0,624 par poste, en amélioratio
 D’une part, la totalité des charges relatives au parc informatique a été prise en charge en 2009 sur le programme 621, dans le cadre de la création d’un service informatique unique pour les directions des Journaux officiels et de la Documentation française. La connaissance précise de l’ensemble du parc, passé de 348 pour la seule Direction des Journaux officiels à 909 pour l’ensemble du périmètre, était mal connue au moment de l’élaboration des prévisions.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Accès au droit, publications officielles et annonces légales 33 -->
 
 D’autre part, l’installation du centre d’appels de Metz fin 2009 pour ouverture au 1/1/2010  a engendré des coûts importants : coûts directs d’acquisition de postes de travail pour 80 personnes supplémentaires (ordinateurs, écrans, imprimantes) et coûts associés.
 
@@ -871,7 +845,6 @@ En effet, l’effectif gérant (20,85 en 2009, contre 19,41 en 2008) a connu une
 L’effectif géré a légèrement diminué, passant de 651 à 640 entre 2008 et 2009, mais il faut observer que, si les effectifs physiques présents diminuent depuis 2007 à la DJO, les effectifs gérés ne diminuent pas à hauteur, les départs anticipés s’accompagnant d’une gestion assez lourde des dossiers afférents (allocations de remplacement, indemnisation du départ, mise à la retraite) et des dossiers connexes (gestion des CDD, chômage, formation). En outre, il faut souligner qu’au contraire des autres administrations ou établissements publics, qui  sous- traitent la rémunération de leurs agents au travers du système de paye à façon assuré par le Trésor public, la DJO effectue la rémunération de ses propres personnels. A titre indicatif, les agents gérants la paye représentent 6 ETPT.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p034-t127 pages=34 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -910,7 +883,6 @@ L’effectif géré a légèrement diminué, passant de 651 à 640 entre 2008 et
 L’exécution du budget 2009 s’achève sur une consommation de 521 ETPT réalisés pour un plafond de 588 emplois. Les évènements majeurs de l’année sont la poursuite du plan de cessation anticipée d’activité (24 départs en 2009), l’intégration des personnels informaticiens de la DDF dans une division des systèmes d’information rattachée à la DJO (18 agents) , la prise en charge d’agents de la DGME dans le cadre d’une convention d’hébergement d’applications informatiques liées à l’administration électronique (7 agents ) et enfin la réduction du recours au personnel temporaire.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 35 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -953,7 +925,6 @@ En 2009, les efforts de réductions d’effectifs ont notamment porté sur l’a
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La consommation des crédits du titre 2 s’élève à 51,03M€ hors CAS pension : 38,151M€ sont consacrés aux rémunérations (cf : tableau des dépenses de personnel par catégorie). Le reste, soit 12,8M€ (+1,35M€ par rapport à 2008) représente les dépenses hors plafond d’emplois et diverses : charges de pension (8,7M€), dépenses liées aux plans de départs CATS et CFA (0,4M€) , au plan de départs anticipés CAAPAT (3,7M€), et diverses autres charges, déduction faite des indemnités journalières reversées pour subrogation (0,1M€ : chômage, action sociale, contribution de l’employeur à l’effort de construction,…). Les mesures catégorielles concernent la revalorisation du secteur technique pour un montant de 298 237 € en 2009 soit un coût de 390 000 € en année pleine.
 
@@ -992,7 +963,6 @@ Les prestations sociales se sont élevées à 440 110 € réparties comme suit 
 98 189 € au titre du congé de fin d’activité ; 341 921 € au titre de l’allocation pour perte d’emploi.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 37 -->
 
 <!-- tableau id=p037-t184 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1034,7 +1004,6 @@ Les prestations sociales se sont élevées à 440 110 € réparties comme suit 
 Le solde des engagements non couverts par des paiements au 31/12/2009 correspond aux restes à payer pour 25 419 183 € dont 2 189 693 € au titre des charges à payer. Elles concernent pour l’essentiel des opérations d’achats, de sous traitance et de services extérieurs. Le montant des engagements sur années antérieures non couverts par des paiements au 31/12/2008 (16 123 619 €) ne correspond pas à celui qui figure au RAP 2008 (17 445 483 €). La différence (1 321 864 €) correspond à des engagements annulés car finalement injustifiés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1071,7 +1040,6 @@ Les dépenses d’investissement s’élèvent à 0,074 M€ en autorisations d�
 Les dépenses d’achats et de services extérieurs s’établissent à 28,1 millions d’euros en autorisations d’engagement (AE) et à 25,2 millions d’euros en crédits de paiement.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 39 -->
 
 Les principaux postes de dépenses sont les suivants :
 
@@ -1126,7 +1094,6 @@ Les dépenses d’investissement de l’action 2 « diffusion des données » on
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p040-t147 pages=40 -->
 - **Titre** : ACTION n° 03 : Soutien technique, administratif et commercial
@@ -1164,7 +1131,6 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 # PROGRAMME 622
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 Édition publique et information administrative Programme n° 622 43 -->
 
 ### PROGRAMME 622
 
@@ -1181,7 +1147,6 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Édition publique et information administrative Programme n° 622 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1194,7 +1159,6 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 * A la suite de la nomination de Monsieur Olivier Cazenave en tant que conseiller maître en service extraordinaire à la Cour des Comptes le 25 mars 2009, Monsieur Xavier Patier, Directeur des Journaux officiels, a été nommé directeur de la Documentation française par intérim. Les orientations stratégiques 2009 ont été révisées à la suite des préconisations du Conseil de modernisation des politiques publiques de décembre 2007 et, en particulier, des instructions du Secrétaire général du Gouvernement en date des 25 février et 19 novembre 2008. Ces instructions se sont appuyées sur des travaux d’analyse et de réflexion menés au sein des deux directions (début 2008), sur des propositions relatives à l’évolution des activités et des produits soumises à un groupe d’experts (mai 2008) et ont donné lieu à une information et des échanges avec les représentants du personnel (entamés en 2008 et poursuivis toute l’année 2009). L’instruction de novembre 2008 a confirmé les missions de la Direction de la Documentation française, ainsi que celles de la Direction des Journaux officiels, dans le cadre de la création d’une nouvelle direction. La Direction de l’Information Légale et Administrative a été créée en janvier 2010 (décret du 11 janvier 2010). Les modalités d’exécution des missions doivent être « profondément modernisées » pour répondre à l’évolution des attentes, des besoins et des techniques. La nouvelle direction doit devenir un organisme de référence pour l’information publique et appliquer les technologies numériques et internet à l’information et à l’édition publiques. Les prestations assurées par la nouvelle direction et ses produits doivent permettre de moderniser la diffusion légale et de rendre plus efficaces sa contribution à l’information administrative, ainsi que l’accès au débat public. Le renseignement administratif par téléphone a été regroupé à Metz et recentré sur 4 secteurs : droit du travail, intérieur, justice, équipement et urbanisme. Il s’appuie sur un opérateur privé pour les réponses de « 1er niveau ». Les CIRA de province, le CIRA de Paris et le Secrétariat Général des CIRA ont été supprimés au 1er janvier 2010. La nouvelle entité exercera un rôle interministériel particulier dans le domaine de l’édition publique et de l’information administrative. L’année 2009 a été consacrée à la préparation de la création de cette nouvelle direction sur les plans juridique (nouveau décret d’attributions), budgétaire (organisation en deux nouveaux programmes, redéfinition des objectifs et indicateurs de performance, etc.), des ressources humaines (organisation, effectifs, rémunérations, dialogue social, analyse des risques psychosociaux, etc.), logistique (regroupement et déménagement de services), informatique (adaptation du progiciel de gestion, de l’application de paie, etc.), en liaison étroite avec le Secrétaire général du Gouvernement et la Mission d’Organisation des Services du Premier Ministre. L’impact budgétaire de cette réforme sera important en 2010. Pour 2009, l’équilibre budgétaire du programme 622 de la Documentation française n’a pas été modifié sensiblement. Par ailleurs, un amendement présenté par le gouvernement, lors du débat budgétaire, a augmenté le montant des crédits en AE et en CP du programme 622 de 478 K€ par rapport au projet initial, afin de matérialiser les accords de délégation de maîtrise d’ouvrage de la Direction générale de la Modernisation de l’État et de la Documentation française pour le développement de télé-procédures en ligne sur le site « Service-Public ». La Documentation française développe les télés-procédures dématérialisées « changement d’adresse » et « demande d’acte d’état civil » et les Journaux officiels, également délégataires, assurent l’hébergement informatique. Ces prestations sont assurées en contrepartie de redevances ; les crédits supplémentaires sont donc équilibrés par des recettes équivalentes.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 622 Édition publique et information administrative 45 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1217,7 +1181,6 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 ### INDICATEUR 4.1 Efficience de la gestion des ressources humaines
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Édition publique et information administrative Programme n° 622 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1262,7 +1225,6 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 Édition publique et information administrative CRÉDITS DU PROGRAMME Programme n° 622 47 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1289,7 +1251,6 @@ Au total, c’est donc 2 286 043 € qui ont été engagés en 2009 et 2 901 819
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Édition publique et information administrative Programme n° 622 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1307,7 +1268,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 Édition publique et information administrative CRÉDITS DU PROGRAMME Programme n° 622 49 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1334,7 +1294,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Édition publique et information administrative Programme n° 622 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1366,7 +1325,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 Édition publique et information administrative CRÉDITS DU PROGRAMME Programme n° 622 51 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1387,7 +1345,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Édition publique et information administrative Programme n° 622 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1411,7 +1368,6 @@ Action n°02 (18,77%)
 Action n°03 (13,73%)
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 622 Édition publique et information administrative 53 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1424,7 +1380,6 @@ ACTION n° 02 : Renseignement administratif
 ACTION n° 03 : Soutien
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Édition publique et information administrative Programme n° 622 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1452,7 +1407,6 @@ Le surcoût unitaire de 0,14 € en 2009 par rapport au coût unitaire 2008 de 4
 Comme il était déjà indiqué dans le rapport pour 2008, il n’y a pas de comparaison possible, au sens strict, entre les 2 ratios ci-dessus, du fait que le coût du contact humain lors de chaque appel téléphonique est naturellement plus élevé (et peu dégressif) que le renseignement standard par internet, mais permet une meilleure personnalisation de la réponse, une meilleure transmission de l’information et une meilleure explicitation (par le dialogue).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 622 Édition publique et information administrative 55 -->
 
 ### OBJECTIF n° 2 : Améliorer l’information administrative du public diffusée par la Documentation française et les CIRA
 
@@ -1493,7 +1447,6 @@ La forte progression du nombre de visites et la stabilité du taux de satisfacti
 Lors de la remise des « Trophées Qualiweb » en février 2010, le portail Service-Public a été classé 3ème meilleur site internet du secteur public (après Légifrance et la RATP) pour la qualité des réponses fournies aux courriels des usagers. Ce classement est effectué après une enquête indépendante d’une société privée portant sur 305 sites internet les plus visités parmi 17 secteurs d’activité en France.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Édition publique et information administrative Programme n° 622 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Comme en 2008, une enquête interne a été réalisée par le Secrétariat général des CIRA, en novembre 2009, auprès de 1780 usagers, dont la demande de renseignement téléphonique venait d’être traitée au niveau 1. Sept questions étaient posées pour évaluer le profil et la satisfaction des usagers. Le taux de satisfaction de 94% est la moyenne des réponses aux deux questions suivantes :
 
@@ -1520,7 +1473,6 @@ L’indicateur - qui porte uniquement sur les ouvrages et périodiques édités 
 Le nombre d’ouvrages et périodiques vendus en 2009 (577 000 exemplaires) enregistre une baisse sensible (-15%) par rapport à 2008 (675 000 exemplaires vendus) et 2007 (676 000 exemplaires vendus). Cette baisse du nombre d’exemplaires vendus correspond - en pourcentage - à la baisse du nombre de nouveautés éditées par la Documentation française, qui s’établit à 298 nouveaux titres ou nouvelles éditions, contre 345 en 2008 et 395 en 2007. Si les pourcentages de baisse sont très comparables et si la diminution du nombre de nouveautés explique une grande part de la variation des exemplaires vendus, il convient de relever aussi qu’il n’y a pas eu en 2009 de rapports publics rencontrant les mêmes succès qu’en 2008 (avec notamment le rapport de la commission Attali et le Livre blanc sur la Défense). Il résulte de la diminution simultanée du numérateur et du dénominateur un ratio quasiment stable (90) par rapport à 2008. Malgré la concurrence de l’internet vis-à-vis des publications imprimées, le nombre d’exemplaires moyen vendus reste compris entre 1900 et 2000 exemplaires, à un niveau meilleur qu’en 2006 et 2007. C’est le nombre de nouveautés éditées par la Documentation française pour le compte des administrations qui a diminué le plus sensiblement (-19%), passant de 232 en 2008 à 188 en 2009. C’est la deuxième année de baisse du nombre de nouveautés des administrations, qui traduit une tendance à la diminution du nombre d’impressions des publications administratives (au profit du numérique). Le ratio de 90 (base 100 en 2004) est inférieur à la prévision initiale de 110, qui n’avait été atteinte (et dépassée) qu’en 2005 avec 2 ventes records à plus de 50 000 exemplaires chacune. Cet indicateur évoluera en 2010 pour refléter la seule performance des publications propres de la DILA, sans subir les aléas des publications éditées pour les administrations. OBJECTIF n° 4 : Assurer le soutien au moindre coût
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 622 Édition publique et information administrative 57 -->
 
 ### INDICATEUR 4.1 : Efficience de la gestion des ressources humaines
 
@@ -1540,7 +1492,6 @@ L’indicateur retenu est du type : effectif gérant sur effectif géré. Numér
 Le résultat de l’indicateur est de 1,95% en 2009, soit un pourcentage inférieur à la prévision, en raison du départ en retraite d’un gestionnaire RH en fin de premier semestre et d’un redéploiement de l’effectif restant.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p058-t127 pages=58 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1586,7 +1537,6 @@ La réalisation des dépenses de personnel 2009 est nette des cotisations au CAS
 La consommation du plafond d’emplois en 2009, qui s’est élevé à 330 ETPT, a été inférieure aux prévisions, la perspective de la fusion de la DDF avec la DJO au sein d’une nouvelle entité unique ayant provoqué un gel de certains recrutements.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 59 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1629,7 +1579,6 @@ La consommation du plafond d’emplois en 2009, qui s’est élevé à 330 ETPT,
 Le changement de périmètre du programme en 2009 par rapport à 2008 correspond au transfert du personnel informaticien de la Documentation française à la Direction des Journaux officiels au 1er janvier 2008 (- 1 035 000 euros hors CAS Pension) et au transfert des personnels de la DGME au 1er janvier 2009 (+ 190 000 euros hors CAS pension).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p060-t155 pages=60 -->
 - **Titre** : Le coût moyen indiciaire et indemnitaire (y compris charges sociales et prestations sociales) est réparti comme suit par catégorie d'emplois :
@@ -1678,7 +1627,6 @@ Les mesures générales en 2009 s’élèvent à 28 735 euros hors CAS pension. 
 2009 aura  vu la mise en œuvre des mesures statutaires concernant les personnels de catégorie A avec le reclassement de 8 agents dans l’emploi de chef de mission. Par ailleurs, 82 agents  auront bénéficié de la prime créée dans le cadre de la restructuration des CIRA. En outre, des mesures catégorielles diverses ont été attribuées pour 188 095 euros De plus, l’incidence des promotions et avancements (échelon, grade, corps) a été en 2009 de 44 688 euros et la revalorisation des contrats s’élève à 37 714 euros. Ces éléments salariaux sont exprimés hors CAS pension.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 61 -->
 
 <!-- tableau id=p061-t150 pages=61 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1700,7 +1648,6 @@ Les prestations sociales se sont élevées à 170 186 € réparties comme suit 
 116 523 € au titre des allocations pour perte d’emploi ; 53 663 € au titre des congés de longue durée.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p062-t184 pages=62 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1746,7 +1693,6 @@ Le montant des engagements sur années antérieures non couverts par des paiemen
 Le différentiel (1 755 950 €) correspond à des montants d’AE engagées sur des commandes antérieurement à 2009 mais non consommés par des paiements car ne correspondant pas à des livraisons attendues et ayant donc fait l’objet d’annulation.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1774,7 +1720,6 @@ Les autres charges de gestion courante sont les dépenses relatives aux droits d
 Les charges exceptionnelles représentent les intérêts moratoires versés aux fournisseurs au titre de l’action 1 (356 euros).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p064-t147 pages=64 -->
 - **Titre** : ACTION n° 02 : Renseignement administratif
@@ -1815,7 +1760,6 @@ Les loyers payés par certains CIRA de province et les dépenses de documentatio
 Les dépenses relatives aux achats et services extérieurs de l’action 3 représentent 1 736 571 euros en AE et 1 210 960 euros en CP en 2009. Elles couvrent pour l’essentiel les fluides (eau, gaz, électricité), les fournitures et le petit matériel de bureau et le carburant (517 632€ en AE et 447 388€ en CP).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 65 -->
 
 Le nettoyage des locaux, les travaux d’entretien, la location de matériels, la maintenance de la chaufferie, de la climatisation et des ascenseurs, la restauration administrative, les frais de déplacements, les frais de correspondance administrative, les assurances et taxes sur les bureaux (1 218 939€ en AE et 763 572 en CP).
 

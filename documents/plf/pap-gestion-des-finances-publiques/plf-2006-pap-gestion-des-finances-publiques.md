@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNGA.doc 30/09/05 09:00 -->
 
 # Projet de loi de finances
 
@@ -98,12 +97,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Gestion et contrôle des finances publiques -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Gestion et contrôle des finances publiques -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -118,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Gestion et contrôle des finances publiques -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -148,7 +144,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Gestion et contrôle des finances publiques -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -180,14 +175,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 # Programme 156 :
 
 # Gestion fiscale et financière de l’État et du secteur public local
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -232,7 +225,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -271,7 +263,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -297,7 +288,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -317,7 +307,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -359,7 +348,6 @@ Action n°08 (0,88%)
 Action n°09 (32,01%)
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ### Présentation du programme
 
@@ -422,7 +410,6 @@ S’agissant des actions 5 à 8, relatives à la gestion financière et comptabl
 - l’action « gestion de fonds déposés », mise en œuvre par la DGCP, correspond aux activités bénéficiant aux secteurs d’intérêt général que sont respectivement les organismes soumis à une obligation de dépôt auprès de l’Etat et la clientèle de la Caisse des dépôts et consignations, pour laquelle le Trésor public agit en qualité de préposé.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Enfin, l’action 9, « soutien », regroupe le coût des fonctions transversales, des dépenses indivises et du programme COPERNIC.
 
@@ -461,7 +448,6 @@ afin dont l’objectif est de ne plus être centrée sur les procédures mais su
 Ainsi, l’administration fiscale a-t-elle entrepris de rapprocher ses centres et ses recettes des impôts, afin que les PME puissent bénéficier d’un service fiscal unifié compétent pour l’ensemble des affaires fiscales courantes les concernant. Au 1er janvier 2005, 75 % des sites disposaient d’un service unifié pour l’établissement et le recouvrement des impôts professionnels. Cette réforme sera achevée à la fin de l’année 2005, selon deux formules qui sont fonction de la taille du site.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Ces restructurations en profondeur visent à mettre en place un véritable service fiscal des professionnels, de nature à améliorer la qualité du service rendu et à mieux exercer les missions fiscales, grâce à une organisation moins cloisonnée, plus souple et plus réactive. Elles doivent contribuer à renforcer le civisme fiscal, par une information plus ciblée et plus proche des entreprises. L’interlocuteur fiscal unique (IFU) regroupe la tenue des fichiers, les travaux d’assiette des impôts professionnels, le recouvrement de la TVA et, depuis 2004, de l’impôt sur les sociétés et de la taxe sur les salaires.
 
@@ -500,7 +486,6 @@ Ainsi, les deux directions ont-elles pris, dès 2004, des engagements communs da
 Parallèlement, grâce à la mise en œuvre progressive du programme COPERNIC, les canaux d’accès se diversifient : portail fiscal (51 millions de visites entre le 1er janvier et le 10 mai 2005), télédéclaration de l’impôt sur le revenu (procédure suivie par 3,7 millions de contribuables en 2005 pour la déclaration des revenus 2004) et paiement en ligne des impôts.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Dans le même temps, le Trésor public s’est mobilisé pour développer le prélèvement automatique de l’impôt, en s’appuyant sur une meilleure prise en compte des attentes des contribuables à l’égard des différentes modalités de prélèvement et sur une politique de communication adaptée à leur promotion.
 
@@ -543,7 +528,6 @@ Cette action a pour finalité d’assurer le recouvrement, au meilleur coût, de
 Le réseau comptable secondaire de la DGDDI compte 784 ETPT compétents pour l’ensemble des opérations d’encaissement des droits et taxes dont la gestion est confiée à la DGDDI. Le réseau comptable est aligné sur l’organisation territoriale de la douane (circonscriptions douanières). Il existe 44 recettes régionales qui centralisent les écritures des 280 bureaux de douane.  L’ensemble de ces unités comptables est relié au système de dédouanement et de comptabilité informatisé (SOFI) grâce à un système de transmission à haut débit, tant en métropole que dans les départements d’outre-mer. La totalité des opérations comptables est centralisée par le Trésorier Payeur Général (comptable principal) du département du siège de la circonscription douanière.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 La fonction de recouvrement de recettes exercée par la DGDDI se caractérise par la diversité des impositions et la variété des bénéficiaires. En 2004, elle a perçu 58,8 milliards d’euros.
 
@@ -588,7 +572,6 @@ Cette fonction fait en outre l’objet d’une modernisation accrue, en partenar
 ###### Paiement des dépenses de l’Etat
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Garant de la régularité des dépenses de l’Etat, le Trésor public contribue au pilotage de la dépense publique et à la sécurité juridique de la chaîne des procédures de dépense à travers ses missions de contrôle financier des dépenses déconcentrées, de paiement des dépenses centrales et déconcentrées (355,4 milliards d’euros au titre du budget général 2004) et de contrôle externe de l’utilisation de fonds publics (notamment les organismes de sécurité sociale et les associations bénéficiant de financements publics).
 
@@ -643,7 +626,6 @@ Cette dynamisation s’inscrit dans le contexte du transfert du service des doma
 aspects sociaux (qualité du service à rendre aux usagers), de la perspective du «papy boom» de la fonction publique et, enfin, de la nécessité de mettre en œuvre la profonde réforme du régime des retraites de l’Etat, introduite en 2003, et les dispositions de la LOLF relatives aux pensions des agents de l’Etat.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 La gestion des pensions doit concilier trois finalités :
 
@@ -696,7 +678,6 @@ En matière de gestion financière, les comptables du  Trésor public sont les p
 L’exercice des métiers du secteur public local repose sur les unités opérationnelles de base que constituent les trésoreries (3.000 trésoreries sont concernées dont 540 spécialisées sur le secteur public local). Les compétences d’animation et de soutien à ces unités de base sont réparties entre les niveaux départemental, régional et national.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 La modernisation de l’exercice de ces métiers prendra appui sur la refonte complète et l’unification des applications informatiques dédiées au secteur local, mise en œuvre à travers le programme HELIOS, appelé à être déployé progressivement à partir de fin 2005.
 
@@ -761,7 +742,6 @@ Cette mission de conseil constitue un axe fort de la relation partenariale entre
 Le Domaine, dont les services relèvent de la DGI, intervient, en qualité d’expert, au profit des collectivités locales et organismes publics. Il est consulté sur la valeur des biens immobiliers que se proposent d’acquérir, d’aliéner ou de prendre à bail, les collectivités territoriales et les organismes placés sous leur contrôle, qui peuvent également solliciter son aide dans la réalisation de leurs opérations d’aménagement (réhabilitation de quartiers, travaux routiers).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 L’activité du Trésor public a été profondément recentrée entre 2001 et 2003, à la suite de l’arrêt des prestations offertes aux particuliers (cessation de la tenue de comptes de dépôts de fonds des particuliers fin 2001, arrêt de la distribution des produits de la CNP fin 2003).
 
@@ -804,7 +784,6 @@ Les huit objectifs correspondent aux trois grandes finalités d’intérêt gén
 - La mise en œuvre de la finalité tendant à promouvoir le civisme fiscal et à renforcer la lutte contre la fraude est une préoccupation majeure des réseaux de la DGI et de la DGCP.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Déclarer ses revenus, puis s’acquitter de son impôt, est l’expression concrète du consentement à l’impôt qui fonde le pacte républicain. C’est pourquoi les deux administrations s’attachent à améliorer le civisme fiscal, c’est-à-dire l’accomplissement volontaire de leurs obligations par les contribuables, en offrant aux usagers une offre de service mieux adaptée, des démarches simplifiées et une administration d’une qualité de service de haut niveau, devenue plus accessible grâce aux nouvelles technologies.
 
@@ -847,7 +826,6 @@ Trois objectifs de qualité de service ont été définis pour répondre à ces 
 - optimiser, par l’accélération des délais de traitement, la qualité du service rendu aux agents publics en matière de pensions (objectif 8).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Favoriser l’accomplissement volontaire de leurs démarches et obligations fiscales par les usagers (civisme fiscal).
 
@@ -906,7 +884,6 @@ Exprimé en taux, cet indicateur comprend au numérateur la population connue po
 ###### Le taux net de recouvrement des impôts sur rôle (impôt sur le revenu, taxe d’habitation, taxe foncière et taxe professionnelle principalement) comprend au numérateur le total des recettes (effectives et recettes d'ordre) et au dénominateur le total des prises
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 en charge, net des cotes en suspension légale de poursuites et en suspension administrative de poursuites, sur lesquelles les comptables ne peuvent pas agir. Cet indicateur est décliné à l'échelon départemental et constitue l'un des outils de base dans l'animation de la mission du recouvrement par les trésoreries du Trésor public.
 
@@ -954,7 +931,6 @@ L’indicateur correspond à l’agrégation pondérée des résultats de la mes
 Source des données : Selon les engagements du programme PVFI, les mesures sont effectuées soit par un prestataire externe, soit par des enquêtes diligentées par les corps d’audit interne de la DGI et de la DGCP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 <!-- tableau id=p027-t097 pages=27 -->
 - **Titre** : Indicateur n° 2 : Niveau de développement des procédures dématérialisées, commun à la DGI et à la DGCP.
@@ -1005,7 +981,6 @@ Les trois indicateurs évaluent les résultats obtenus dans l’atteinte de l’
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Cet indicateur, exprimé en taux, comprend au dénominateur, le nombre des opérations de contrôle fiscal sur place réalisées au cours d’une année, et au numérateur, les opérations dites à caractère répressif, c’est-à-dire ayant abouti à l’application d’un niveau élevé de sanctions exclusives de bonne foi, défaillance déclarative, et/ou ayant donné lieu à propositions de poursuites pénales. Commun à toutes les catégories d’usagers, cet indicateur est décliné dans chaque direction des services fiscaux et fait l’objet d’une mesure chaque trimestre.
 
@@ -1044,7 +1019,6 @@ Le taux de recouvrement contentieux des amendes rapporte les recettes effectivem
 Les administrations financières s’engagent à améliorer les conditions dans lesquelles elles exercent leurs actions tout en en réduisant le coût pour la collectivité, ce dont témoignent, de manière complémentaire, les taux d’intervention et la mesure de la productivité.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 La production annuelle des taux d’intervention (indicateurs 1 et 2) permet de mesurer le rapport entre les coûts des administrations financières et les masses financières qu’elles sont chargées de collecter ou de payer. Initiée dès 1999 dans le domaine fiscal (taux d’intervention sur l’impôt), cette démarche a été étendue aux recettes non fiscales des collectivités locales, aux recettes douanières et, enfin, au paiement des dépenses publiques.
 
@@ -1094,7 +1068,6 @@ Ce taux concerne l’ensemble des recettes non fiscales recouvrées pour le comp
 ###### Source des données : DGCP
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Coûts de gestion des impôts (DGI, DGCP et DGDDI) :
 
@@ -1138,7 +1111,6 @@ Coût de gestion des dépenses de l’Etat et du secteur public local :
 Ces sous-indicateurs indiquent la valeur absolue du numérateur des deux premiers sous-indicateurs : coûts complets de la fonction de contrôle et paiement des dépenses de l’Etat par le Trésor public et coûts complets de la fonction de contrôle et de paiement des dépenses du secteur public local par les trésoreries.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 <!-- tableau id=p031-t122 pages=31 -->
 - **Titre** : Indicateur n° 3 : Indice synthétique de productivité, commun à la DGI et à la DGCP.
@@ -1171,7 +1143,6 @@ Ainsi, la DGCP pilote l’amélioration de la qualité comptable de l’Etat, gr
 - par ailleurs, le contrôle interne comptable doit périodiquement être évalué, par un acteur spécifique. C’est le rôle assigné à l’audit comptable et financier, chargé d’analyser qualitativement les processus comptables mis en œuvre à la fois par les gestionnaires et les comptables. Le rapport entre les volumes financiers correspondant aux processus comptables audités et les volumes financiers globaux soumis à certification (indicateur 2) permettra de mesurer la contribution de la fiabilisation des processus comptables à la démarche de certification que ces audits visent à favoriser. Cet indicateur, pertinent au niveau national, sera décliné au plan local par un indicateur intermédiaire, portant sur les diagnostics effectués par chaque comptable sur les différents processus comptables qu’il met en œuvre.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 En matière de comptabilité du secteur public local, déjà doté de plans comptables respectant les principes de la comptabilité patrimoniale, l’enjeu est de consolider les acquis, notamment en rénovant les procédures de contrôle comptable et en développant le partenariat comptable autour d’un diagnostic partagé. La mise en place d‘un indice synthétique relatif au suivi qualitatif des comptes locaux (indicateur 3) s’inscrit pleinement dans cette logique visant à mettre la qualité comptable au cœur des préoccupations des ordonnateurs et des comptables du secteur local.
 
@@ -1224,7 +1195,6 @@ Cet indice repose sur une méthode de « scoring » destinée à mesurer le resp
 Pondérés en fonction des enjeux propres à chacune des comptabilités (population des collectivités concernées, masses financières gérées), ces différentes mesures élémentaires permettent d’obtenir, par agrégation successive, une valeur synthétique nationale. Cette valeur est elle-même mise en base 100 de sorte à mesurer les progrès qui seront réalisés par rapport à la référence initiale, située en 2004. Aucun palier intermédiaire n’est défini pour 2005 car le pilotage local de l’indicateur ne débutera que fin 2005.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ###### Source des données : DGCP
 
@@ -1267,7 +1237,6 @@ Acteur de la décentralisation, le Trésor public oriente ses actions autour de 
 ###### Le taux de réalisation des conventions de service comptable et financier (indicateur 1) constitue ainsi un élément de mesure du renforcement du service partenarial rendu par la DGCP au secteur public local. En effet, la mise en place de conventions de
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 service comptable et financier (CSCF) vise à apporter une réponse globale aux attentes des collectivités concernées, s’appuyant sur la formalisation d’objectifs contractualisés entre l’ordonnateur et le comptable et la définition de plans d’actions et d’indicateurs attestant de la réalisation effective des actions. Le contenu des conventions s’articule, de manière modulaire et personnalisée, autour des différents axes et leviers de modernisation que sont principalement : la reconfiguration des chaînes de recettes et de dépenses, le développement de la monétique, la dématérialisation, la qualité comptable, l’offre de conseil, d’expertise et d’outils d’aide à la décision.
 
@@ -1308,7 +1277,6 @@ Les sous-indicateurs 2 et 3 rapportent le nombre d’actions de modernisation de
 Cet indicateur rapporte le nombre total de conventions de dématérialisation qui seront conclues à fin 2008 avec les ordonnateurs du secteur public local dans chacun des trois domaines concernés par le champ de mise en œuvre de la dématérialisation (paye-titres de recettes – mandats et pièces justificatives) au volume total du potentiel ciblé.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ###### Source des données : DGCP
 
@@ -1355,7 +1323,6 @@ Mode de calcul : l’indicateur mesure le taux des dossiers de demande de pensio
 Source des données : service des pensions.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 <!-- tableau id=p036-t107 pages=36 -->
 - **Titre** : Indicateur n° 3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques.
@@ -1385,7 +1352,6 @@ L’indicateur inclut :
 Source des données : service des pensions.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ## Projet annuel de performances :
 
@@ -1429,7 +1395,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ##### Éléments sur les effets de structure
 
@@ -1486,7 +1451,6 @@ Au total, les flux d’entrées s’élèvent à 3 467 ETPT.
 Les réformes conduites au sein du programme et les efforts de productivité permettent de proposer la suppression de 1 950 ETPT. Ainsi les suppressions d’emplois devraient s’établir à 1 150 ETPT à la direction générale des impôts, et à 800 ETPT à la direction générale de la comptabilité publique.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Cependant, et compte tenu du caractère prioritaire des missions du service des pensions, des créations d’emplois ont été prévues à hauteur de 15 ETPT. Ces créations visent à renforcer le contrôle des informations communiquées aux fonctionnaires dans le cadre du projet CIR (compte individuel de retraite). Cet effectif ne permettra qu’un contrôle par échantillonnage sur les renseignements issus des employeurs ; une procédure d’assurance qualité avec un contrôle très léger devra être mise en œuvre avec les plus grands employeurs.
 
@@ -1524,7 +1488,6 @@ Elle permettra par ailleurs le financement en année pleine de la revalorisation
 Le PLF 2006 prévoit également une provision pour la mise en place d’un dispositif d’intéressement prévoyant que, dès lors qu’un nombre suffisant d’objectifs représentatifs de l’activité et de la qualité de service d’une direction sera atteint, l’ensemble de ses agents bénéficiera d’un intéressement forfaitaire. Pour l’année 2006, ce dispositif concerne les directions à réseau du Minefi.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 <!-- tableau id=p040-t122 pages=40 -->
 - **Titre** : Effectifs et activité des services
@@ -1584,7 +1547,6 @@ Ces crédits permettent la mise en œuvre de prestations interministérielles à
 - les allocations aux personnes handicapées.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Sur ce programme, ces crédits s’élèvent pour 2006 à 1,48 M€.
 
@@ -1632,7 +1594,6 @@ Les principes de construction du PAO version 4 ont conduit à opter pour des tra
 En matière de fiscalité personnelle, l’application d’assiette existante sera modifiée jusqu'au printemps 2009 pour devenir une application nationale unique accessible sans limites géographiques. Concernant la fiscalité foncière, l’application d’assiette existante sera également transformée pour supprimer les limitations géographiques actuelles (deuxième semestre 2007), ainsi que les contraintes temporelles (fin 2008), et servir de référentiel unique des locaux (fin 2009).
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ###### Chantiers transversaux :
 
@@ -1674,7 +1635,6 @@ Ce coût total a, depuis son lancement, été globalement estimé à 100 M€. L
 En 2007, HELIOS sortira du mode projet. La reprise en gestion par les services traditionnels de la DGCP (maîtrise d’ouvrage et maîtrise d’œuvre) générera des besoins budgétaires pour le fonctionnement et l’évolution du logiciel HELIOS.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Les prévisions complémentaires portent sur 3 postes de dépenses :
 
@@ -1738,7 +1698,6 @@ Ces différents temps d’activité ont été appliqués à l’effectif de chac
 Ont été ajoutés les ouvriers du service national de documentation du cadastre (SDNC) pour la part de leur tâche afférant aux grandes entreprises.
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Soit un total de  932 ETPT.
 
@@ -1791,7 +1750,6 @@ Une enquête annuelle est réalisée auprès des services de la DGI afin d’est
 - les conservations des hypothèques,
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 - le réseau comptable,
 
@@ -1858,7 +1816,6 @@ Parmi elles, 3 613 405 sont imposables à la TVA, selon la décomposition suivan
 - 496 440 au régime simplifié agricole.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Ces chiffres constituent l’un des éléments de référence utilisés dans le cadre du dialogue de gestion.
 
@@ -1928,7 +1885,6 @@ Soit un total de 25 334 ETPT
 S’agissant de la DGCP, la ventilation des effectifs sur cette action s’apprécie au regard de l’organisation du recouvrement des impôts sur rôles.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Précisions sur l’organisation du recouvrement dans le Trésor public.
 
@@ -1980,7 +1936,6 @@ Les dépenses d’investissement concourant à cette action sont des dépenses i
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 <!-- tableau id=p048-t139 pages=48 -->
 - **Titre** : Ventilation des effectifs
@@ -2020,7 +1975,6 @@ Les dépenses concourant à cette action sont des dépenses indivises inscrites 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 <!-- tableau id=p049-t105 pages=49 -->
 - **Titre** : Ventilation des effectifs
@@ -2077,7 +2031,6 @@ Illustrer les métiers « comptabilité » et « expertise », par des unités d
 L’action n° 05 mobilise 6,75 % des crédits du titre 2 du programme compte tenu du volume global des ETPT pourvus pour cette action et de leur structure par catégorie.
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2120,7 +2073,6 @@ Les autres dépenses d’investissement contribuant à cette action sont des dé
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 <!-- tableau id=p051-t107 pages=51 -->
 - **Titre** : Explicitation de la ventilation des ETPT de l’action.
@@ -2168,7 +2120,6 @@ Les responsables locaux bénéficiant de l'utilisation de ces immeubles devront 
 En sensibilisant les occupants du parc domanial de l'Etat au coût de leur occupation, la mise en place des loyers budgétaires vise à créer, sur la durée, les conditions financières d'une gestion plus rationnelle de l'ensemble du patrimoine immobilier de l'Etat dans le cadre posé par la LOLF d'autonomie et de responsabilité accrue des gestionnaires.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Cette expérimentation sur le programme « Gestion fiscale et financière de l’Etat et du secteur public local », pilotée par le ministère chargé du budget, porte également sur les programmes « Régulation et sécurisation des échanges de biens et services » et « Conduite et pilotage des politiques économique, financière et industrielle ».
 
@@ -2224,7 +2175,6 @@ Nombre de dépenses du secteur public local payées :
 - autres dépenses = 71 810 000 (69 480 000 en 2003).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 L’action n° 07 mobilise 18,76 % du total des crédits du titre 2 du programme, compte tenu du volume global des ETPT prévus pour cette action et de leur structure par catégorie.
 
@@ -2274,7 +2224,6 @@ Au sein du réseau du trésor public, les activités opérationnelles correspond
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Nombres de comptes des clientèles CDC (comptes à vue) = 50 700
 
@@ -2332,7 +2281,6 @@ Soit un total de 13 559 ETPT.
 Pour ce qui concerne la DGCP, la sous action Soutien autre que Copernic  comprend les personnels affectés sur des fonctions transversales, qui participent de ce fait indirectement à l’ensemble des actions conduites par le réseau de la DGCP. Les principales fonctions concernées sont les suivantes : fonctions d’état-major, de pilotage transversal, d’audit interne, de gestion des ressources humaines, de gestion logistique et immobilière, fonctions de service, fonctions informatiques non dédiées à un domaine métier, et toutes autres fonctions transversales dont l’exercice ne relève pas directement des 5 actions de politique publique conduites par la DGCP (actions 3, 5, 6, 7 ou 8 du présent programme). Au total, ces fonctions transversales correspondent à 5 942 ETPT.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 L’action n° 09 mobilise 16,26 % des crédits du titre 2 du programme compte tenu du volume global des ETPT prévus pour cette action et de leur structure par catégorie.
 
@@ -2363,7 +2311,6 @@ Cette expérimentation sur le programme « Gestion fiscale et financière de l�
 2) accomplissement des missions : affranchissement (hors affranchissement informatique affecté directement), imprimés, frais de poursuite (hors frais liés aux huissiers de justice affectés directement), coût des réseaux de télécommunication informatique, achat de matériels informatiques et de progiciels, notamment Hélios (cf. supra « grands projets transversaux). Ces dépenses représentent 41 % du total.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 3) moyens de fonctionnement : fournitures, frais de déplacement des agents, formation professionnelle des agents du Trésor public, documentations professionnelles – abonnements. Ces dépenses contribuent à l’exercice des missions de service public. Ces moyens représentent 11,5 % du total.
 
@@ -2408,7 +2355,6 @@ Ce même phénomène existe pour les grands projets transversaux Copernic et Hé
 ###### Autorisations d’engagement demandées au titre du PLF 2006
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Les dépenses du titre 2 sont budgétisées en AE=CP.
 
@@ -2421,7 +2367,6 @@ L’écart entre AE et CP obéit à la même logique en ce qui concerne le progr
 Pour le programme Copernic, la budgétisation des crédits du titre 5 a été construite sur le principe de la couverture en AE du financement des tranches fonctionnelles (cf présentation des grands projets transversaux).
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2466,7 +2411,6 @@ Gestion des fonds déposés
 Soutien
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 <!-- tableau id=p059-t136 pages=59 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -2508,7 +2452,6 @@ En second lieu, cette action regroupe, conformément aux prescriptions données 
 L’action inclut enfin les crédits du programme COPERNIC, commun à la DGI et la DGCP, transversal aux trois premières actions du programme relatives à la fiscalité et qui a pour objectif de faire évoluer les systèmes d’information fiscaux de ces deux directions vers un nouveau système unique, décloisonné et partagé, centré sur l’usager via la mise en place du compte fiscal, pour les particuliers comme pour les entreprises.
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
 
 Modalités de rapprochement et de ventilation des dépenses de soutien dans les actions du programme « Gestion fiscale et financière de l’Etat et du secteur public local ».
 
@@ -2559,7 +2502,6 @@ Modalités de rapprochement et de ventilation des crédits du programme « Régu
 La part correspondante des coûts de la DGDDI inscrits sur l’action « Soutien » du programme « Régulation et sécurisation des échanges de biens et services » est ventilée au prorata des effectifs de la DGDDI (soit 784 agents sur 15.358) participant à la mise en œuvre de l’action «Fiscalité des marchandises et des moyens de transport » du programme « Gestion fiscale et financière de l’Etat et du secteur public local».
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 # Programme 218 :
 
@@ -2568,7 +2510,6 @@ La part correspondante des coûts de la DGDDI inscrits sur l’action « Soutien
 # industrielle
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -2601,7 +2542,6 @@ La part correspondante des coûts de la DGDDI inscrits sur l’action « Soutien
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -2632,7 +2572,6 @@ La part correspondante des coûts de la DGDDI inscrits sur l’action « Soutien
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 <!-- tableau id=p064-t131 pages=64 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -2655,7 +2594,6 @@ La part correspondante des coûts de la DGDDI inscrits sur l’action « Soutien
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2685,7 +2623,6 @@ Action n°04 (2,95%)
 Action n°05 (42,37%)
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ### Présentation du programme
 
@@ -2750,7 +2687,6 @@ Ce programme est structuré autour de  cinq actions :
 \3. Promotion de l’action du ministère : activités menées par le SIRCOM en vue, d’une part de garantir la cohérence de la communication ministérielle au niveau central et local (proposition d’orientations stratégiques formalisées par un plan de communication ministériel, coordination des actions conduites par chaque direction et service devant s’inscrire dans les axes de ce plan), et d’autre part, de favoriser l’adhésion des publics aux politiques ministérielles en optimisant cette communication.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 \4. Contribution au respect du droit et à la sécurité juridique : activités prises en charge par la direction des affaires juridiques.
 
@@ -2797,7 +2733,6 @@ La politique de modernisation de l'organisation permet l’adaptation de l’org
 La politique ministérielle d’action sociale, conduite au bénéfice de l’ensemble des agents en activité ou retraités du ministère, est un élément à la fois du dialogue social et d’accompagnement de la politique de GRH interdirectionnelle ; elle est concertée dans le cadre d’instances paritaires nationales et départementales. Sa mise en œuvre est très largement déconcentrée auprès de délégations départementales d’action sociale. Les principales prestations (restauration, logement, colonies de vacances et tourisme social) sont servies par quatre associations principales disposant d’un droit exclusif pour leur mise en œuvre. Enfin, cette politique s’appuie sur un réseau national d’assistants de service social.
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 Fondée sur un dispositif réglementaire et s’appuyant sur un réseau pluridisciplinaire (médecins de prévention, inspecteurs d’hygiène et de sécurité), la politique d'hygiène, de sécurité et de prévention médicale a pour objectif de surveiller la sécurité de l'ensemble des 7 500 sites du ministère, et d'assurer la protection de la santé des personnels dans le cadre professionnel. Mise en œuvre par les comités d’hygiène et de sécurité, (départementaux ou spéciaux), dans le cadre d’orientations nationales définies par le comité d’hygiène et de sécurité ministériel, elle est également un élément substantiel du dialogue social.
 
@@ -2838,7 +2773,6 @@ Le conseil général des mines (CGM) assure l’inspection des directions régio
 Le conseil général des technologies de l’information (CGTI) est compétent en matière de technologies de l’information et dans les domaines des télécommunications, de l’ensemble des services postaux, de l’informatique, de l’électronique, de l’audiovisuel, de l’espace et de l’Internet. Il peut être appelé à conduire, pour le compte des ministres chargés des secteurs correspondants, des études ainsi que des missions d’information, d’inspection, de contrôle, d’audit, d’évaluation et d’expertise. Il assure la tutelle technique et pédagogique du groupe des écoles des télécommunications,
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 la gestion du corps interministériel des ingénieurs des télécommunications, le secrétariat général du conseil stratégique des technologies de l’information ainsi que le secrétariat permanent de la commission chargée de délivrer le label « école de l’Internet ».
 
@@ -2901,7 +2835,6 @@ Le SIRCOM répond, par exemple, aux demandes de cette clientèle interne en mati
 - conception d'une campagne d'information,
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 - amélioration de la formation des acteurs de communication des services et des réseaux locaux.
 
@@ -2958,7 +2891,6 @@ Ses missions transversales et interministérielles en font une structure ouverte
 Le regroupement des fonctions support de l’ensemble des services centraux vise à améliorer la qualité de la dépense dans les domaines transversaux. Il permet d’optimiser le coût de gestion, grâce aux économies d’échelles et à la mutualisation des ressources et des moyens d’action d’intérêt commun. L’expertise acquise dans l’exercice de ces fonctions est parallèlement réinvestie au profit de l’ensemble des services du ministère en appui des fonctions support prises en charge par les programmes de politique.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ###### Mise en œuvre de l’action
 
@@ -2981,7 +2913,6 @@ En complément, la DPMA a en charge la politique de formation de l’administrat
 Parallèlement à l’exercice de ces fonctions support des services centraux, le programme « conduite et pilotage des politiques économique, financière et industrielle » exerce des fonctions d’appui, dans les mêmes domaines, au bénéfice de l’ensemble des programmes du ministère, voire au bénéfice de l’ensemble des administrations. En matière immobilière, la DPMA coordonne et anime le réseau des responsables immobiliers des directions à réseau du ministère. Elle conçoit et met à leur disposition des outils d’aide à la gestion du parc et à la prise de décision. Elle assure également, pour leur compte, des prestations de maîtrise d’ouvrage, d’assistance à la maîtrise d’ouvrage et d’expertise. Outre la gestion des agents d’administration centrale, la DPMA participe à la gestion d’autres personnels dont les emplois sont inscrits aux différents programmes relevant du ministère de l’économie, des finances et de l’industrie, sous réserve des attributions des directions, du conseil général des mines et du conseil général des technologies de l’information. Elle peut exercer cette compétence dans le cadre de protocoles conclus avec les directions et services concernés. Sous réserve, le cas échéant, des attributions des autres directions, des conseils généraux et des corps de contrôle, la DPMA anime la gestion des cadres supérieurs du ministère. Elle conduit et développe la politique du ministère relative aux personnes handicapées. Elle connaît de toutes les questions relatives à la déontologie applicable aux agents du ministère, sous réserve, le cas échéant, des attributions des conseils généraux et des corps de contrôle. L’IGPDE contribue à l’offre de formation interdirectionelle et ouvre un certain nombre de ses actions aux fonctionnaires des autres départements ministériels. Au-delà de son activité de préparations aux concours et examens pour l’ensemble des agents du Minéfi et d’autres administrations, l’IGPDE est un des principaux opérateurs ministériels de formation permanente aux savoirs et métiers de base de l’administration, aux domaines de la gestion publique et du management, à l’économie. L’IGPDE s’attache, plus particulièrement, à accompagner le mouvement de modernisation en développant son offre sur des métiers émergents et stratégiques. En outre, en partenariat avec la direction de la réforme budgétaire (DRB), un important programme d’actions et de produits de formation sur la LOLF, destinés tant aux agents du Minéfi, qu’à ceux des autres départements ministériels, a été engagé. L’IGPDE a été chargé de créer une « école de la LOLF », ouverte à tous les ministères, qui proposera des formations favorisant la mise en œuvre de la LOLF ainsi que des cycles spécifiques destinés, principalement, aux
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 responsables de budgets opérationnels de programme (BOP).
 
@@ -3020,7 +2951,6 @@ L’analyse de l’environnement du programme et des attentes de ses bénéficia
 Les objectifs qui découlent de ces axes stratégiques permettent de prendre en compte toutes les dimensions de la performance et seront suivis au sein du tableau de bord du responsable de programme : ils traduisent les priorités accordées par les acteurs du programme au renforcement de la qualité de service et de l’efficience de la gestion.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 La finalité première du programme est de développer la qualité des actions qu’il assure, au profit de l’ensemble du ministère, à coûts optimisés.  Les cinq objectifs « Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration », « Améliorer la qualité des prestations de conseil et d’audit », « Développer l’accès des agents du Minéfi à une solution de restauration collective », « Mettre en œuvre une gestion personnalisée des ressources humaines » et « Maîtriser le coût des fonctions support » concernent donc la « qualité de service » et sont articulés autour des différents publics des prestations.
 
@@ -3049,7 +2979,6 @@ Pour la communication, l'outil de mesure global permet d’apprécier le niveau 
 Pour la médiation, l’indicateur retenu, composé de deux sous-indicateurs, permet de mesurer le double impact de l’activité de médiation à travers, d’une part, le taux de satisfaction donnée à l’usager par la médiation et, d’autre part, le taux de réponse apportée par les services aux propositions de réforme faites par le médiateur pour améliorer le fonctionnement du ministère dans ses relations avec les usagers.
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 <!-- tableau id=p074-t097 pages=74 -->
 - **Titre** : Indicateur n° 1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public.
@@ -3105,7 +3034,6 @@ Il n’apparaît pas possible de bâtir un indicateur synthétique mesurant rigo
 - hormis les campagnes publicitaires, ils ne sont pas tous aujourd'hui évalués systématiquement et par des méthodes normées ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 - il serait délicat d'établir une moyenne ou autre agrégation des évaluations des divers dispositifs car les indicateurs diffèrent par les bases interrogées, la collecte et la nature des données, la construction, et les valeurs moyennes de référence.
 
@@ -3143,7 +3071,6 @@ Compte tenu de la diversité de la typologie de ces prestations et de l’hété
 Le premier indicateur vise à mesurer la satisfaction des commanditaires sur les missions de conseil, d’études, d’inspection, d’évaluation et de contrôle de l’inspection générale des finances (IGF), les commanditaires étant les demandeurs de la mission, destinataires du rapport ou de l’étude.
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 Le second indicateur a trait au suivi des préconisations formulées par les contrôleurs généraux économiques et financiers à l’occasion de leur suivi des organismes relevant du contrôle général économique et financier (CGEFI).
 
@@ -3204,7 +3131,6 @@ L’indicateur, à construire, aura pour données de base les résultats d’un 
 La restauration collective constitue la première priorité de l’action sociale du Minéfi, mais aussi de l’action sociale interministérielle. Le développement de l’accès à des solutions de restauration collective, à des tarifs harmonisés conformes à la politique sociale du ministère, doit notamment accompagner l’évolution de la répartition des effectifs du Minéfi sur le territoire. Cette activité représente ainsi le budget le plus important de l’action sociale (environ 30%) et mobilise des moyens très importants. Chaque année, 10 millions de repas sont servis par environ 1 000 structures de restauration relevant de la responsabilité du Minéfi pour un tiers d’entre elles et subventionnées pour le reste.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 Dans ce contexte, les leviers d’action spécifiques permettant la réalisation de cet objectif sont les suivants :
 
@@ -3251,7 +3177,6 @@ Pour cet objectif, deux indicateurs ont donc été retenus. Le premier porte sur
 Les leviers permettant d’atteindre ces objectifs résultent du rôle de coordinateur des politiques ministérielles en matière de gestion des ressources humaines, assuré par la DPMA.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 <!-- tableau id=p078-t097 pages=78 -->
 - **Titre** : Indicateur n° 1 : Nombre d’entretiens d’évaluation-notation réalisés au premier trimestre rapporté à l’effectif total.
@@ -3310,7 +3235,6 @@ Par ailleurs, les dépenses de structures liées à l’immobilier représentant
 ###### Enfin, les actions engagées en vue de professionnaliser et moderniser l’exercice des fonctions de gestion des moyens en termes d’organisation, de méthodes et d’outils de travail, ainsi que la prise en compte des effets induits par la LOLF doivent se traduire par
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 une optimisation des ressources humaines affectées à ces activités au sein de l’ensemble des services du ministère. Cet indicateur est également transverse à l’ensemble des directions du ministère.
 
@@ -3363,7 +3287,6 @@ Cet indicateur se décompose en deux sous-indicateurs : l’un se rapportant aux
 (*) Les premières données, relatives à la réalisation pour l’année 2005, seront disponibles dans le PAP annexé au PLF 2007. La définition de cibles de résultat interviendra une fois ces premières données connues (PLF 2007).
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ###### Précisions méthodologiques :
 
@@ -3382,7 +3305,6 @@ Le second sous-indicateur rapporte :
 ###### Source des données : DPMA.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ## Projet annuel de performances :
 
@@ -3428,7 +3350,6 @@ Le tableau ci-dessus décrit la structure d’emploi du seul programme « Condui
 - les suppressions d’emplois du programme pour -123 ETPT ;
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 - la mise en œuvre des mesures transversales décidées dans le cadre du PLF 2006 au titre des mises à disposition des fonctionnaires de l’Etat auprès d’organismes tiers (-21 ETPT) ;
 
@@ -3479,7 +3400,6 @@ Aucune création nette d’emplois n’est prévue, dans les directions et struc
 Ce programme réalise au contraire un effort important de réductions d’effectifs, à hauteur de 123 ETPT, soit un effort de productivité d’environ 2,2%. Ainsi à la direction du personnel, de la modernisation et de l’administration (y compris l’Institut de la gestion publique et du développement économique), les suppressions d’emploi devraient s’établir à 83 ETPT.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 <!-- tableau id=p083-t107 pages=83 -->
 - **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
@@ -3523,7 +3443,6 @@ Cette mesure s’inscrit dans le cadre d’une évolution des corps de catégori
 Il est également prévu le financement en année pleine  de la revalorisation de 1,8% de l’allocation complémentaire de fonction (ACF) et de l’indemnité mensuelle de technicité (IMT) décidée au titre de l’année 2005.
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 <!-- tableau id=p084-t122 pages=84 -->
 - **Titre** : Effectifs et activité des services
@@ -3577,7 +3496,6 @@ L'action sociale ministérielle est mise en oeuvre dans le cadre d'une politique
 Les crédits qui lui sont consacrés sont inscrits sur le titre 3 du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ### Justification par action
 
@@ -3619,7 +3537,6 @@ Ces crédits font l'objet, en début de chaque gestion, d'une répartition au vu
 Le compte rendu détaillé de l’exécution de ces crédits sera fourni dans le rapport annuel de performance.
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ###### 2 – Crédits relatifs à l’action sociale
 
@@ -3666,7 +3583,6 @@ Les investissements prévus s’élèvent à 0,900 M€ en AE et 0,300 M€ en C
 [^2]: 2 AGRAF (Association pour la Gestion des Restaurants des Administrations Financières) pour la gestion des restaurants de Paris ; ATRAF (Association des Titres-Restaurant des Administrations Financières) pour la gestion du titre-restaurant ; ALPAF (Association pour le Logement des Personnels des Administrations Financières) pour le secteur du logement et des prêts à l’installation ; ÉPAF (Éducation Plein Air Finances) pour le secteur du tourisme social et des colonies de vacances
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ##### Action n° 02 : Expertise, audit, évaluation et contrôle
 
@@ -3713,7 +3629,6 @@ Les crédits inscrits sur cette action correspondent aux moyens directement mis 
 - les prestations de communication proprement dites.
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 Ces dernières, qui représentent plus de 95 % des dépenses de fonctionnement inscrites sur l’action, regroupent à la fois les actions récurrentes de communication et les grandes campagnes de communication, ponctuelles ou limitées dans le temps.
 
@@ -3747,7 +3662,6 @@ L’action Contribution au respect du droit et à la sécurité juridique regrou
 Les crédits de fonctionnement inscrits sur cette action représentent les moyens d’intervention directement mis en œuvre par la direction des affaires juridiques (DAJ). Ils correspondent, pour plus de 95%, aux frais de justice et réparations civiles afférents aux contentieux dont la direction des affaires juridiques assure le suivi. L’évaluation et la justification de la dépense est, en la matière, particulièrement difficile. Il est notamment impossible de baser cette évaluation sur une estimation du nombre de contentieux qui s’achèveront au cours de l’année 2006 et du montant des frais de justice qui en résulteront pour le Minéfi. De même, la DAJ ne peut apprécier le nombre de contentieux qui vont naître au titre de 2006, leur typologie, leur complexité ainsi que leur durée. De plus, les frais de justice comprennent, indépendamment des honoraires des auxiliaires de justice, les dépens du procès qui eux ne sont tarifés qu’à la fin de la procédure et laissés à la charge de l’une des parties selon les règles du nouveau code de procédure civile. Le montant prévu pour 2006 a donc été calé sur la dotation prévue pour 2005, soit 6,080 M€ (à périmètre 2006), en AE et en CP. A titre accessoire, une dotation provisionnelle de 0,300 M€, en AE et en CP, est réservée pour financer des prestations d’études juridiques ponctuelles auxquelles la DAJ n’a recours qu’à titre tout à fait exceptionnel.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 Les autres moyens de fonctionnement courant de la DAJ sont, pour des raisons liées à la gestion et à l’exécution comptable des dépenses de fonctionnement courant des services centraux du ministère de l’économie, des finances et de l’industrie, inscrits sur l’action 05 Prestations d’appui et de support (cf. infra).
 
@@ -3793,7 +3707,6 @@ Le coût moyen d’utilisation d’une application s’élève aujourd’hui à 
 La modernisation de plusieurs applications, comme Rébecca (archivage), est source d'une diminution importante des coûts de maintenance. La DPMA cherche également à étendre l'utilisation d'applications ou services (courriel, congéflow …) afin de permettre des économies d'échelle. Elle assure également en interne le développement d’un plus grand nombre d'applications.
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 Les serveurs utilisés par la DPMA sont progressivement consolidés afin d'en diminuer le nombre, de rendre leur gestion plus facile et de réduire les coûts.
 
@@ -3832,7 +3745,6 @@ Cette expérimentation sur le programme « Conduite et pilotage des politiques �
 b) Les dépenses courantes liées aux locaux intègrent également toutes les dépenses nécessaires à l'entretien des bâtiments et au confort des agents de l'administration centrale.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 Ces dépenses recouvrent les prestations suivantes :
 
@@ -3881,7 +3793,6 @@ Le montant estimé pour l’année 2006 au titre des dépenses de fluides (EDF, 
 Ces dépenses sont fonction d’éléments et de contraintes extérieurs. Dans un souci de bonne gestion, toutes les dépenses pouvant faire l’objet de négociations notamment au travers de marchés (électricité, téléphone, …) ont été  rationalisées. Ainsi, les dépenses téléphoniques ont été diminuées fortement en 2003 et sont désormais stabilisées. En revanche, la  maîtrise des consommations d’électricité (et de fluides en général) ne suffit pas à compenser l’augmentation constante des prix.
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 c) Le montant des crédits au titre du PLF 2006 s’élève à 35,949 M€ en AE et 32,778 M€ en CP.
 
@@ -3924,7 +3835,6 @@ Sur les sites hors Bercy (Nantes, Chevaleret, Vincent-Auriol, Noisiel, etc.), le
 La réalisation de la 2ème tranche de détection incendie représentera une dépense de 1,000 M€ en AE et de 2,000 M€ en CP.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ###### 3 – Les dépenses liées à la conception de type modulable du site de Bercy
 
@@ -3971,7 +3881,6 @@ Le montant des crédits de paiements (CP) demandés en 2006 au titre de ces auto
 - poursuite de l’opération « rénovation de la détection incendie du site de l’INSEE à Malakoff » pour 1,5 M€ ;
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 - diverses opérations de rénovation en cours pour 1M€.
 
@@ -3994,7 +3903,6 @@ Dans les deux cas, la méthode de budgétisation adoptée ne doit pas conduire �
 Seuls subsisteront les écarts liés aux opérations véritablement pluri-annuelles.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4069,7 +3977,6 @@ AIDE ECONOMIQUE ET FINANCIERE  AU
 DEVELOPPEMENT
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 <!-- tableau id=p096-t130 pages=96 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -4117,7 +4024,6 @@ Placé sous l’autorité du directeur du personnel, de la modernisation et de l
 \3. « Promotion de l’action du ministère » : ce sont les activités menées par le service de la communication
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 
 (SIRCOM)  : communication interne et externe pour favoriser l’adhésion des publics aux politiques ministérielles.
 

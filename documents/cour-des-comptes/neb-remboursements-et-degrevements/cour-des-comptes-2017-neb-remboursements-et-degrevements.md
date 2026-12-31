@@ -34,7 +34,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Remboursements et dégrèvements
 
@@ -43,7 +42,6 @@ errata: []
 ###### Programme 201 – Remboursements et dégrèvements d’impôts locaux
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -64,7 +62,6 @@ Les dépenses relatives aux politiques publiques ont également été plus élev
 Cette augmentation de la dépense par rapport à la prévision initiale a été en partie compensée par des remboursements liés à la mécanique l’impôt plus faibles que prévu, concernant l’IS (-2,6 Md€) en raison d’un bénéfice fiscal plus dynamique qu’anticipé en loi de finances initiale, et concernant la TVA (-1,5 Md€) malgré le dynamisme des recettes de TVA brute.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 5 -->
 
 Cette sur-exécution avait été anticipée en LFR1 et LFR2. En définitive, les dépenses de la mission ont été inférieures de 0,71 Md€ à l’évaluation de LFR2.
 
@@ -79,7 +76,6 @@ Elle s’explique par le remboursement aux entreprises de la taxe sur les divide
 Les dépenses de la mission vont continuer à croître en 2018, la LFI prévoyant une dépense de 119,97 Md€, en hausse de 7,39 Md€ par rapport à 2017. Les R&D d’impôts d’État vont augmenter sous l’effet de la poursuite de la montée en charge du CICE (taux de 7 % en 2017) et de la restitution intégrale des créances non imputées (millésime 2014). Les R&D d’impôts locaux vont croître de 2,7 Md€ en 2018, notamment sous l’effet de la première étape du dégrèvement de taxe d’habitation pour 80 % des foyers fiscaux, mesure dont le coût est évalué à 3 Md€ en 2018. À compter de 2019, le prélèvement à la source conduira les R&D d’impôt sur le revenu à augmenter fortement (estimation préliminaire de l’administration de 10 Md€).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La présentation budgétaire de la mission demeure insatisfaisante
 
@@ -106,7 +102,6 @@ Portant sur l’architecture de la mission ou sur l’information budgétaire à
 Au titre de la gestion 2017, la Cour formule quatre recommandations : une recommandation faite au titre de la gestion 2016 est reformulée ; les trois autres sont reconduites en l’état.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 7 -->
 
 - Recommandation n° 1 : ne plus faire figurer dans les dépenses de la mission les remboursements et dégrèvements relevant de la mécanique de l’impôt ainsi que les crédits d’impôt retracés dans l’action Politiques publiques. Les comptabiliser en déduction des recettes fiscales brutes (recommandation reconduite) et présenter l’information budgétaire pertinente au sein du tome 1 des Voies et moyens (recommandation reformulée).
 
@@ -117,7 +112,6 @@ Au titre de la gestion 2017, la Cour formule quatre recommandations : une recomm
 - Recommandation n° 4 : retracer dans le PAP et dans le RAP les admissions en non-valeur par année de prise en charge comptable de la créance et par impôt, pour chacun des deux programmes (recommandation reconduite).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -140,7 +134,6 @@ Introduction ...................................................................
 [^4]: 4 LES RECOMMANDATIONS DE LA COUR ........................ 39
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 9 -->
 
 ## Introduction
 
@@ -163,7 +156,6 @@ Les raisons pour lesquelles l’État peut être amené à restituer des sommes 
 [^1]: 1 Selon le recueil de la comptabilité budgétaire, les dépenses d’intervention « comprennent les transferts aux ménages, aux entreprises, aux collectivités territoriales et aux autres collectivités ainsi que les dépenses résultant de la mise en jeu de la garantie de l’État. Ces dépenses sont motivées par la mission de régulateur économique et social de l’État. »
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Cette dernière catégorie « gestion de l’impôt » rassemble également les situations dans lesquelles l’État opère « l’apurement comptable » d’une créance sans l’avoir recouvrée. Cet apurement conduit à enregistrer une recette comme si la créance était recouvrée. Cette recette « pour ordre » est compensée par l’enregistrement d’une dépense « pour ordre » du même montant. Cette procédure s’applique à trois types d’opérations :
 
@@ -184,14 +176,12 @@ En conséquence, les prévisions sont particulièrement difficiles à réaliser.
 Par ailleurs, les remboursements et dégrèvements sont des dépenses qui pour l’essentiel s’imposent à l’État et qui pour cette raison ne sont pas pilotables en cours de gestion. C’est le cas notamment des remboursements de crédits de TVA, des régularisations de trop-versés d’impôt, des restitutions de crédits d’impôt, des décisions de justice.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 11 -->
 
 En conséquence de la difficulté de prévoir les dépenses et de les piloter en cours de gestion, les crédits de la mission Remboursements et dégrèvements sont des crédits évaluatifs (article 10 de la LOLF du 1er août 2001). En cours d’année, les plafonds de crédits des deux programmes peuvent être ajustés, parfois significativement, à l’occasion des lois de finances rectificatives, en fonction des dépenses constatées.
 
 Les remboursements et dégrèvements ont augmenté sur longue période, de 69,4 Md€ en 2005 à 112,6 Md€ en 2017. Sur cette période, ils ont connu une forte croissance depuis 2005 avec un pic en 2009, une phase de décrue jusqu’en 2013, et évoluent de nouveau à la hausse depuis. Ils s’établissent en 2017 à 4,9 % du PIB.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1 UNE DEPENSE QUI AUGMENTE DAVANTAGE QUE PREVU
 
@@ -222,7 +212,6 @@ La programmation initiale, comme d’ailleurs la gestion du programme, ne font p
 [^2]: 2 Ce dernier se prononce en revanche sur les transaction conclues entre l’Etat et les collectivités territoriales, dans le cadre du règlement de contentieux de nature fiscale entre eux.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 13 -->
 
 ##### 1.1.1 Une prévision initiale de hausse des R&D d’impôts d’État en raison du CICE et de l’accélération de l’activité
 
@@ -262,7 +251,6 @@ La LFI pour 2017 a doté de 96,96 Md€ de crédits le programme 200 soit une pr
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Ainsi, les remboursements et dégrèvements liés à la mécanique de l’impôt (action n°1) devaient augmenter par rapport à l’évaluation révisée pour 2016 de près de 2 Md€. Les crédits de remboursement de la TVA augmentaient de 1,42 Md€ et les remboursements d’excédents d’IS de 0,59 Md€.
 
@@ -277,7 +265,6 @@ Cette prévision supérieure de 4,46 Md€ par rapport à l’évaluation révis
 La LFI pour 2017 a ouvert 11,87 Md€ de crédits sur le programme 201 alors que l’évaluation révisée pour 2016 s’établissait à 12,26 Md€. Cette prévision résultait pour l’essentiel de l’effet des mesures antérieures, en particulier de la fin des dégrèvements de taxe d’habitation et taxe foncière pour les ménages modestes, accordées en 2015 et 2016. Les exonérations accordées aux ménages modestes en LFI pour 2016 n’avaient en effet pas pu être financées par des exonérations, ayant été décidées trop tard dans l’année. L’avantage fiscal a donc été accordé ex-post sous forme de dégrèvements portés par le programme 201, avec un impact portant sur les exercices budgétaires 2015 et 2016.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 15 -->
 
 ###### Tableau n° 3 : Consommation de crédits prévue pour 2016 et 2017
 
@@ -308,7 +295,6 @@ Les dépenses du programme 201 – Remboursements et dégrèvements d’impôts 
 [^3]: 3 L’intitulé complet de cette action est : « Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Elles ont dépassé la prévision initiale de 7 %. Depuis 2012, l’exécution du programme 201 a été systématiquement supérieure à la prévision de LFI.
 
@@ -341,7 +327,6 @@ Les écarts importants à la prévision initiale sont de sens contraires et se c
 L’exécution du programme 200 s’établit pour l’année 2017 comme suit :
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 17 -->
 
 ###### Tableau n° 5 : Crédits ouverts et exécutés sur le programme 200 en
 
@@ -382,7 +367,6 @@ Certaines dépenses sont plus élevées que la prévision initiale :
 - les dépenses liées à la gestion des produits d’État (contestations, contentieux, remises gracieuses, erreurs matérielles, etc.) sont plus élevées que la prévision, à hauteur de +6,62 Md€, soit une augmentation de 58 % des dépenses de l’action. Cette augmentation résulte de deux facteurs principaux : pour 4,68 Md€ des remboursements et dégrèvements des « autres impôts directs », en raison de l’annulation de la taxe à 3 % sur les dividendes ; pour 1,21 Md€ des remboursements et dégrèvements d’IS plus élevés. Ce quasi-doublement de la dépense résulte, selon l’administration, de décharges exceptionnelles d’IS accordées à des entreprises, par exemple suite à des contrôles fiscaux ; le reste de l’écart entre prévision et exécution (0,8 Md€) résulte des dations en paiement et d’intérêts moratoires plus élevés que prévu, l’écart s’expliquant pour près des deux tiers par les intérêts moratoires liés au contentieux sur la taxe à 3 % sur les dividendes ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - les dépenses au titre des politiques publiques sont supérieures à la prévision concernant l’IS (+0,5 Md€), du fait du dynamisme des restitutions de créances au titre du CICE.
 
@@ -397,7 +381,6 @@ Le montant des crédits de TVA demandés et non traités au 31 décembre 2017 s�
 En définitive, l’événement exceptionnel qu’a constitué le remboursement de la taxe à 3 % sur les dividendes, entraînant une dépense pour le programme de 5,3 Md€ pour la seule année 2017, a un impact atténué sur l’exécution du programme 200 grâce à la bonne conjoncture économique qui a engendré des remboursements d’excédents d’IS moindres que prévu (-2,6 Md€) et à la composition de la TVA qui a conduit à des remboursements de crédits TVA moins importants qu’anticipé (- 1,5 Md€).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 19 -->
 
 ##### 1.2.2 Des R&D d’impôts locaux en hausse en raison de l’allongement des délais de publication des actes du fichier immobilier par les services de publicité foncière
 
@@ -426,7 +409,6 @@ La prévision initiale de dépense pour le programme 201 a été dépassée de 0
 [^4]: 4 Observations définitives, Le service de la publicité foncière, exercices 2008 à 2016, 2017
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Inconstitutionnalité des modalités d’imposition de la CVAE pour les
 
@@ -447,7 +429,6 @@ Source : DC n° 2016-629 QPC du 19 mai 2017, synthèse Cour des comptes
 L’exécution 2017 de la mission Remboursements et dégrèvements s’établit à 112,57 Md€, en augmentation de 9,24 Md€ par rapport à 2016, soit une hausse de près de 9 % de la dépense en une année.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 21 -->
 
 ##### 1.3.1 Des R&D d’impôts d’État qui augmentent du fait des contentieux fiscaux et des crédits d’impôt
 
@@ -490,7 +471,6 @@ Les dépenses du programme 200 ont augmenté de 9,29 Md€ entre 2016 et 2017. C
 - une forte augmentation de la dépense de contentieux à la suite de l’annulation par la CJUE et le Conseil constitutionnel de la taxe à 3 % sur les dividendes distribués. La dépense de la sous action (13-03) qui regroupe les dégrèvements à destination des particuliers et des entreprises et porte les restitutions au titre de cette annulation a augmenté de 4,85 Md€ par rapport à 2016. La sous action 13-08 regroupant les intérêts moratoires, dations en paiement et remises de débets est en forte hausse, la dépense ayant quasiment triplé par rapport à 2016, pour s’établir à 1,32 Md€ en 2017 au lieu de 0,48 Md€ en 2016. Les intérêts moratoires au titre du contentieux sur la taxe sur les dividendes s’élèvent à 0,54 Md€. Au total, les remboursements au titre de ce contentieux se seraient élevés à 5,25 Md€ pour l’année 2017.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Tableau n° 8 : Coût budgétaire des contentieux fiscaux en 2017 (en
 
@@ -520,7 +500,6 @@ Cette contribution a été créée, aux termes de l’exposé des motifs du proj
 Ce contentieux présentait un coût pour l’État évalué alors à 4,2 Md€ sur trois ans. La création de la contribution additionnelle à l’impôt sur les sociétés de 3 % sur les montants distribués par les sociétés visait à répondre à cet enjeu financier.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 23 -->
 
 L’incompatibilité avec le droit communautaire déclarée en mai 2017 par le juge communautaire concernant les situations transfrontières
 
@@ -537,7 +516,6 @@ L’annulation par le Conseil constitutionnel en octobre 2017 concernant l’ens
 Le 10 juillet 2017, le Conseil constitutionnel a été saisi par le Conseil d’État d’une question prioritaire de constitutionnalité. Le Conseil d’État a, en effet, considéré que l’arrêt de la CJUE ne valait que pour les situations les situations relevant de la directive « mère-fille » et ne portait pas sur les dividendes distribués par les sociétés-mères dont une partie des bénéfices proviennent de filiales françaises ou de filiales établies hors de l’Union européenne. Le Conseil d’État a renvoyé au Conseil constitutionnel la question de savoir si, comme invoqué par les sociétés requérantes, la différence de traitement entre les sociétés-mères (selon que les bénéfices qu'elles redistribuent proviennent ou non de filiales établies dans des pays de l’Union européenne) résultant de l’arrêt de la CJUE portait ou non atteinte aux principes d'égalité devant la loi et devant les charges publiques.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Par une décision du 6 octobre 2017, le Conseil constitutionnel a jugé qu’en effet, cette taxe méconnaissait les principes d’égalité devant la loi et devant les charges publiques. Il a considéré que l’objectif de rendement poursuivi par le législateur pour compenser le coût engendré par l’annulation de la fiscalité des OPCVM étrangers ne constituait pas, en lui-même, un motif d’intérêt général suffisant pour justifier la différence de traitement ainsi instituée entre sociétés mères. La taxe sur les dividendes distribués était ainsi contraire à la Constitution et son produit devait dès lors être restitué aux entreprises l’ayant acquittée et qui en effectuent la demande.
 
@@ -565,7 +543,6 @@ Sources : extrait du PLFR du 2 novembre 2017 (exposé des motifs) ; DC n° 2017-
 Le dynamisme de la dépense au titre du CICE s’explique principalement par le fait que les créances de CICE non imputées (millésime 2013) deviennent intégralement remboursables en 2017 pour la première fois pour l’ensemble des entreprises. Le CICE s’impute sur l’impôt à payer, les entreprises ayant le choix de l’imputer ou bien sur chaque acompte ou bien sur l’impôt finalement dû lors de sa liquidation. Si le CICE ne peut pas être utilisé intégralement (en cas d'excédent), il peut servir au paiement de l'impôt dû au cours des trois années suivantes. La fraction non imputée est remboursée intégralement au terme de cette période de 3 ans5. Ainsi, 2017 est la première année à partir de laquelle les créances non imputées deviennent intégralement restituables. Ces restitutions de créances 2013 se sont élevées à environ 2,7 Md€ en 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 25 -->
 
 - l’augmentation des dépenses liées à la gestion de l’IS (+1,36 Md€ en 2017 par rapport à 2016) provient de décharges exceptionnelles à hauteur de 1,2 Md€.
 
@@ -580,7 +557,6 @@ Les autres éléments notables de l’exécution 2017 sont les suivants :
 [^5]: 5 La fraction non imputée peut être remboursée immédiatement pour certaines catégories d’entreprises (PME, jeunes entreprises, entreprises en difficulté…) 6 Les entreprises versent quatre acomptes d’IS au cours de l’année n au titre du bénéfice de l’année n, l’impôt finalement dû ne pouvant être liquidé qu’en année n+1 sur la base des résultats définitifs de l’année n. Ces acomptes sont calculés en fonction du bénéfice de l’année n-1. Lorsque les acomptes versés en année n excèdent l’impôt dû au titre de l’exercice n, l’Etat restitue ce trop perçu en année n+1.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Tableau n° 10 : Montant des admissions en non-valeur par impôt et
 
@@ -618,7 +594,6 @@ Les autres éléments notables de l’exécution 2017 sont les suivants :
 Les dépenses du programme 201 sont restées stables entre 2016 et 2017 (-0,04 Md€).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 27 -->
 
 ###### Tableau n° 12 : Évolution des dépenses du programme 201 entre
 
@@ -645,7 +620,6 @@ Les R&D de taxe d’habitation diminuent, conformément à ce qui était attendu
 En revanche, les remboursements et dégrèvements de taxe foncière continuent d’augmenter, contrairement à ce qui était attendu. La quasi-totalité des dépenses 2017 résulte de réclamations contentieuses ou gracieuses. Le niveau élevé de l’exécution s’explique selon l’administration par le retard des services de publicité foncière à l’enregistrement des nouveaux propriétaires dans un contexte où le nombre de transactions immobilières est élevé (cf. 1.2.2.)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Tableau n° 13 : Évolution des dépenses relatives à l’action n° 2
 
@@ -688,7 +662,6 @@ L’analyse de la soutenabilité de la mission Remboursements et dégrèvements 
 [^7]: 7 Voir la note d’analyse de l’exécution budgétaire des recettes fiscales.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 29 -->
 
 La mission R&D a vocation à voir ses crédits augmenter dès 2018, cette augmentation devant, à règles inchangées, se poursuivre en 2019 et 2020.
 
@@ -728,7 +701,6 @@ S’agissant des impôts d’État, la montée en charge du CICE se traduira par
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le taux du CICE revient dès 2018 à 6 %. Le CICE sera supprimé en 2019 et remplacé par un allègement de cotisations patronales à hauteur de 6 % (article 9 de la loi de financement de la sécurité sociale pour 2018). Le programme 200 continuera cependant, à droit constant, à supporter une dépense à l’issue de cette suppression, les créances de CICE étant reportables sur trois exercices.
 
@@ -755,7 +727,6 @@ Le risque pesant sur l’État du fait des contentieux fiscaux de série est app
 Une provision pour « autres litiges » (4,2 Md€) retrace les autres contentieux, non fiscaux, qui peuvent également être des contentieux de série.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 31 -->
 
 ###### Graphique n° 1 : provisions pour litiges liés à l’impôt et provision
 
@@ -774,7 +745,6 @@ Le prélèvement à la source de l’impôt sur le revenu aura pour effet d’ac
 En effet, alors que les crédits d’impôt et réductions d’impôt s’imputent actuellement sur l’impôt dû, le programme 200 ne remboursant que les éventuels reliquats à rembourser, l’impôt sera prélevé à la source au niveau de l’impôt dû, puis les contribuables seront remboursés des crédits et des réductions d’impôt. Il en résulte une dépense supplémentaire sur le programme 200 dont l’ordre de grandeur serait de 10 Md€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En 2019, le basculement du régime actuel vers le prélèvement à la source entraînera de plus une dépense temporairement supérieure. En effet, les crédits d’impôt et réduction d’impôt dûs au titre de 2018 seront maintenus ce qui conduira à augmenter significativement la dépense au titre de l’exercice 2019.
 
@@ -799,7 +769,6 @@ L’administration indique envisager les modifications suivantes de l’architec
 Les dépenses du programme 201 devraient augmenter au cours des années à venir, en raison de la mesure de dégrèvement de taxe d’habitation pour 80 % des foyers qui s’étale sur trois ans. Le coût de la première étape de cette mesure est évalué à 3 Md€ dans le PLF 2018.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 33 -->
 
 # 2 UNE PRESENTATION BUDGÉTAIRE QUI DEMEURE INSATISFAISANTE
 
@@ -831,7 +800,6 @@ Selon le glossaire établi par la direction du budget, en annexe du recueil de l
 Cette définition ne peut s’appliquer aux dépenses liées à la mécanique de l’impôt qui représentent plus de la moitié des crédits de la mission. De fait, les remboursements et dégrèvements apparaissant en moindres recettes et en moindres dépenses dans le budget de l’État, les dépenses au titre de la mission n’apparaissent pas en tant que dépenses d’intervention dans le budget de l’État.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les dépenses des relatives aux ANV, aux remises de débet, aux dations et intérêts moratoires notamment (trois dernières sous actions de l’action n°3) sont classées en dépenses de fonctionnement pour des raisons purement conventionnelles. L’administration estime que les autres dépenses du programme qui sont des transferts aux entreprises ou aux ménages constituent plutôt des dépenses d’intervention, ces dépenses qui sont souvent des dépenses d’ordre (pas de décaissement) relèvent davantage du titre 3.
 
@@ -852,7 +820,6 @@ Les remboursements et dégrèvements qui relèvent de la mécanique de l’impô
 Les dépenses relevant de l’action 12, « Politiques publiques » devraient être enregistrées en minoration des recettes s’agissant des crédits d’impôts : les dépenses rattachées à la mission Remboursements et dégrèvements ne recensent que les fractions des crédits d’impôt qui sont restituées aux contribuables, qui, à elles seules, n’ont pas de signification.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 35 -->
 
 La Cour recommande en conséquence de ne plus enregistrer en dépenses les remboursements et dégrèvements qui relèvent de la mécanique de l’impôt ni les crédits d’impôt recensés dans l’action « Politiques publiques ». Ces sommes devraient être enregistrées en déduction des recettes fiscales brutes.
 
@@ -867,7 +834,6 @@ En effet, seuls des encaissements au titre des impôts d’État sont enregistr�
 Certaines « dépenses » de la mission Remboursements et dégrèvements ne correspondent pas à des décaissements. Dans certaines situations (admission en non-valeur, remise de débet, dation en paiement), « l’apurement comptable » de la créance nécessite l’enregistrement d’une recette comme si la créance était recouvrée. Pour ne pas déséquilibrer le budget de l’État, cette recette « artificielle » est compensée par l’enregistrement d’une dépense, tout aussi artificielle, dans la mission Remboursements et dégrèvements. Ces écritures ne devraient pas figurer dans la comptabilité budgétaire, puisqu’aucun mouvement de trésorerie ne leur est associé.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 # 3 UNE GESTION DES CREDITS GUIDEE PAR L’OBJECTIF DE RAPIDITE DE TRAITEMENT DES DOSSIERS
 
@@ -884,7 +850,6 @@ L’indicateur 1.1 du programme 200 « Taux de demandes de remboursement de cré
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours », avec une valeur de 62,0 jours en 2017 après 58,0 jours en 2016, accuse en revanche une dégradation notable, le résultat étant supérieur à la cible fixée à 60 jours. Pour la première fois depuis 2011, la cible n’est pas atteinte. Cette dégradation intervient dans un contexte de hausse du nombre total de demandes de remboursements (+ 0,82 % entre 2016 et 2017). Ainsi, l’administration souligne que le nombre de demandes traitées en plus de 30 jours diminue de plus de 10 % (137 668 demandes en 2016 contre 123 151 demandes en 2017).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 37 -->
 
 L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois » couvre 40 % du contentieux traité par la DGFIP. Le taux enregistré en 2017, de 97,25 % (niveau stable par rapport au taux de 97,33 % enregistré en 2016) est supérieur à la cible fixée en 2017 à 96,6 %.
 
@@ -905,7 +870,6 @@ L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et 
 Enfin, le seul indicateur du programme 201, le « taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux » couvre 30 % du contentieux traité. Il est stable, à 98,19 % en 2017 après 98,08 % en 2016. Ce résultat est supérieur à la cible pour 2017, fixée à 96,8 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Tableau n° 20 : Suivi de l’indicateur de performance du programme
 
@@ -930,7 +894,6 @@ L’administration indique envisager une évolution pour l’indicateur 1.3 du p
 Source : Rapport d’information fait au nom de la commission des finances du Sénat sur la maquette budgétaire de la mission « Remboursements et dégrèvements », Par Mme Marie-France BEAUFILS, Sénatrice, 12 juillet 2017
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 39 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -951,7 +914,6 @@ Les remboursements de crédit de TVA et d’excédent d’IS sont sans lien avec
 S’il est nécessaire de maintenir l’information du Parlement sur le niveau des remboursements de crédits de TVA et d’IS, rien n’oblige à conserver les éléments fournis dans la mission Remboursements et dégrèvements, ces éléments pouvant être présentés par exemple dans le tome 1 du Voies et moyens.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La recommandation est reconduite et reformulée.
 
@@ -972,7 +934,6 @@ Enfin, l’administration souligne que les R&D locaux traduisent la simple méca
 En outre l’administration avance que les normes comptables (SEC 2010) imposent d’imputer les R&D comme des moindres recettes et non comme des dépenses. La comptabilité nationale prévoit que « le montant des impôts (…) est diminué des remboursements d’impôts effectués par les administrations publiques dans le cadre de leur politique économique et des restitutions d’impôts en cas de perception indue ». La comptabilité nationale présente une vision consolidée des finances publiques englobant l’ensemble des administrations publiques, dont l’État et les collectivités locales. Dans un tel contexte, les remboursements d’impôts locaux s’imputent, comme les remboursements d’impôts d’État, à la somme des impôts perçus par l’État et par les collectivités locales.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 41 -->
 
 En revanche, la solution actuellement retenue qui consiste à diminuer les recettes fiscales perçues par l’État (TVA, IR, IS, TICPE…) des remboursements et dégrèvements d’impôts perçus au bénéfice d’autres administrations publiques (CVAE, TH, TF etc.) ne peut être justifiée par la comptabilité nationale dont l’objet est précisément de consolider les différents niveaux d’administration publique.
 
@@ -989,7 +950,6 @@ La mission a connu une refonte de son architecture en 2010 : la distinction entr
 Le programme 201 concernant les remboursements et dégrèvements d’impôts locaux présente la dépense par type d’impôts, mais ne précise nullement s’ils se rattachent à des politiques publiques, à la mécanique de l’impôt ou à sa gestion.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La Cour avait dès 2010 souhaité que l’administration aligne la nomenclature du programme 201 qui retrace les remboursements et dégrèvements d’impôts locaux sur celle du programme 200 afin que l’administration soit amenée à mener une réflexion sur ces remboursements et dégrèvements d’impôts locaux. En effet l’article 7 de la LOLF dispose : « Un programme regroupe les crédits destinés à mettre en oeuvre une action ou un ensemble cohérent d'actions relevant d'un même ministère et auquel sont associés des objectifs précis, définis en fonction de finalités d'intérêt général, ainsi que des résultats attendus et faisant l'objet d'une évaluation. »
 
@@ -1008,7 +968,6 @@ Les ANV restent cependant insuffisamment connues. Leur montant est significatif 
 Cette recommandation avait fait l’objet d’une mention dans le référé du Premier président de la Cour des comptes du 19 juillet 2017, adressé au ministre de l’action et des comptes publics, relatif aux 50 recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 43 -->
 
 La Cour reconduit cette recommandation.
 
@@ -1025,7 +984,6 @@ En effet, depuis l’adoption de loi relative à la lutte contre la fraude fisca
 La Cour a relevé dans son rapport annuel pour l’année 2018 que « Les informations recensées par le rapport d’avril 2017 restent d’une fiabilité insuffisante et doivent encore être complétées. En outre, si le rapport s’attache à expliquer les variations du nombre de demandes gracieuses, les transactions ne font l’objet d’aucune mise en perspective. Les éléments chiffrés fournis ne sont accompagnés d’aucune analyse qualitative de l’action de l’administration. » En conséquence, elle a recommandé à l’administration de publier ce rapport en annexe au projet de loi de finances, d’inclure les données de la DGFIP et de la DGDDI (actuellement non couverte) et de compléter les lacunes graves actuelles de ce rapport. L’administration indique qu’une actualisation de ce rapport sera fournie lors de l’examen du prochain projet de loi de finances. Elle indique que les informations les plus précises seront données, compte tenu des contraintes des systèmes d’information de la DGFIP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La Cour en prend acte et vérifiera la bonne mise en œuvre de cette recommandation en 2018.
 
@@ -1042,7 +1000,6 @@ Au titre de la gestion 2017, la Cour formule quatre recommandations :
 - Recommandation n° 4 : retracer dans le PAP et dans le RAP les admissions en non-valeur par année de prise en charge comptable de la créance et par impôt, pour chacun des deux programmes (recommandation reconduite).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 45 -->
 
 ##### Annexe n° 1 : Nomenclature des programmes 200 et 201
 
@@ -1085,7 +1042,6 @@ Au titre de la gestion 2017, la Cour formule quatre recommandations :
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : Répartition des admissions en non-valeur par
 
@@ -1133,12 +1089,10 @@ Au titre de la gestion 2017, la Cour formule quatre recommandations :
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 47 -->
 
 Sources : DGFIP, synthèse Cour des comptes
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t202 pages=48 -->
 - **Titre** : Annexe n° 3 :  Principaux contentieux communautaires

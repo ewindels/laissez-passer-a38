@@ -56,7 +56,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - C - La contribution de l’État au développement du véhicule autonome se concentre sur les adaptations réglementaires nécessaires à son expérimentation — p. 64
@@ -130,7 +129,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La présente enquête, qui n’était pas un contrôle mais une évaluation,
 
@@ -185,7 +183,6 @@ Le projet de rapport soumis pour adoption à la chambre du conseil a été prép
 Il a été examiné et approuvé, le 23 mars 2021, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Camby, rapporteure générale du comité, MM. Morin, Andréani et Terrien, Mme Podeur, MM. Charpy et Gautier, présidents de chambre, et Mme Hirsch de Kersauson, Procureure générale, entendue en ses avis.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne
 
@@ -206,7 +203,6 @@ Les réponses sont publiées à la suite du rapport. Elles engagent la seule res
 Ont participé au délibéré : M. Moscovici, Premier président, MM. Morin, Andréani, Terrien, Mme Podeur, MM. Charpy, Gautier, Mme Camby, présidents de chambre, M. Briet, Mme Moati, présidents de chambre maintenus, M. Lefebvre, Mme Carrère-Gée, MM. Guéroult, Viola, Glimet, Berthomier, Mmes de Coincy, Faugère, MM. Appia, de Combles de Nayves, Kruger, Mmes Hamayon, Riou-Canals, Mercereau, MM. Duguépéroux, Champomier, Mme Lignot-Leloup, conseillers maîtres, MM. Collin, Richier, Mme Reynier, M. Autran, conseillers maîtres en service extraordinaire, MM. Serre, Roguez, Michaut, Mmes Daussin-Charpentier, Renet, présidents de chambre régionale des comptes.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Ont été entendus :
 
@@ -237,7 +233,6 @@ Parallèlement, l’évolution du nombre des blessés du fait d’accidents de l
 Ces données ne remettent pas en cause le succès sur la longue période de la politique menée. Elles justifient cependant une analyse en profondeur de ses ressorts et de ses performances, afin d’identifier des marges de progrès et des ajustements qui permettraient de mieux les exploiter. C’est ce à quoi la Cour s’est attachée en entreprenant pour la première fois d’effectuer une évaluation globale et détaillée de la politique de sécurité routière.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Elle a retenu pour cette évaluation la période 2008-2019, afin de disposer d’un champ suffisamment large autour de l’année charnière que semble être l’année 2013. Cela lui a permis d’analyser les instruments du succès de long terme que traduit la baisse du nombre de morts jusqu’à cette date, tout en s’interrogeant sur les causes de l’interruption apparente de cette dynamique dans la période qui suit, en cherchant s’il est possible de renouer avec elle et par quels moyens.
 
@@ -272,7 +267,6 @@ L’orientation fondamentale qui a été choisie dans les années 2000, et qui c
 La connaissance des déterminants de l’accidentalité routière a fait, depuis les années soixante-dix, l’objet de nombreux travaux scientifiques, qui classent les causes d’accidents en trois grandes familles : celle se rapportant au comportement (H), celle relevant de l’environnement et des infrastructures (E), la dernière étant celle afférant au véhicule (V). De façon constante, ces travaux mettent en évidence une présence déterminante des facteurs appartenant à la famille H. Dans le cadre de la présente évaluation, l’étude menée par la Cour sur l’accidentalité mortelle de l’année 2015 en France, en coopération avec le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA), confirme cette conclusion.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’option centrale d’une action sur les comportements est en outre confortée par deux facteurs ; d’une part, du fait de l’existence d’un outil performant et efficient pour servir ce choix à un coût limité : le contrôle radar automatisé ; d’autre part, du fait que l’État ne disposait que d’une capacité d’action limitée sur les deux autres familles de facteurs, en particulier l’infrastructure routière à présent dévolue pour l’essentiel aux départements.
 
@@ -305,7 +299,6 @@ Cet examen a amené la Cour à retenir trois constats principaux.
 Les objectifs de la politique de sécurité routière restent trop focalisés sur le nombre de tués et devraient évoluer pour rendre compte de deux séries d’évolutions : le nombre des blessés graves qui s’accroît, phénomène dont la prise en compte se heurte à des difficultés méthodologiques qu’ont pu néanmoins surmonter d’autres pays comme l’Allemagne et que retient aujourd’hui la majorité des pays européens ; le nombre des victimes parmi les populations vulnérables, dont le volume s’accroît en raison de la mutation des mobilités (piétons et cyclistes) et de l’évolution de la démographie (personnes âgées). L’accent un peu hésitant mis sur ces catégories par la politique de sécurité routière devrait être plus constant et plus résolu.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La priorité accordée aux contrôles automatisés doit s’accompagner d’une clarification du volume, des modalités et des objectifs de ces outils et d’une concertation accrue sur leur implantation avec les collectivités territoriales. Elle doit aussi s’accompagner d’une présence maintenue, active ou dissuasive, des forces de sécurité au bord des routes et dans les flux de circulation, en particulier de la part de la police nationale, dont l’implication directe dans la politique de sécurité routière a sensiblement diminué à la faveur du développement des contrôles automatisés.
 
@@ -336,7 +329,6 @@ Qu’ils décalquent le modèle du « système sûr » ou qu’ils l’adaptent 
 L’approche française gagnerait par ailleurs à s’appuyer davantage sur les initiatives et les réussites de terrain. Responsable de la politique de sécurité routière, l’État doit faire prévaloir des règles nationales qui encadrent les comportements des usagers de la route, garantissent la qualité des infrastructures mises à leur disposition et rendent les véhicules plus sûrs. Pour autant, l’identification, la mise en valeur et la diffusion des pratiques locales efficaces d’un territoire à l’autre sont des leviers d’action puissants, qui pourraient être davantage mobilisés. L’articulation entre plans nationaux et départementaux, aujourd’hui limitée, devrait être renforcée.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Dans le cadre de l’évaluation, la Cour a comparé trois paires de départements aux résultats contrastés en matière de sécurité routière, en dépit de caractéristiques socio-géographiques très proches ; elle en a tiré cinq facteurs-clés de succès : « l’existence de politiques locales explicites et claires » ; « la qualité des échanges et de la coopération entre le réseau associatif, la préfecture et le conseil départemental » ; « la continuité des actions de prévention menées par les acteurs locaux » ; « l’engagement de l’éducation nationale » ; « la disponibilité et le partage d’une information de qualité sur l’accidentalité du département ». Ces conclusions rejoignent celles tirées de l’observation des meilleures pratiques étrangères, qui font ressortir un rôle décisif de la qualité des échanges entre acteurs et du consensus atteint autour des grands choix de la politique de sécurité routière.
 
@@ -371,7 +363,6 @@ Au total, un renouvellement conceptuel et pratique de la politique de sécurité
 \2. Dans les mesures et les moyens des plans de sécurité routière, maintenir le soutien apporté par les pouvoirs publics au développement de l’assistance automatisée à la conduite (DSR, DGE, SGPI).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### Rechercher une plus grande adhésion
 
@@ -426,7 +417,6 @@ Dès 1973-1974 d’autres décisions fortes sont prises : obligation du port de 
 [^1]: 1 Système de management de la sécurité routière. Exigences et recommandations de bonnes pratiques. Norme internationale ISO 39001-2012. 2 Circulaire du 14 août 1893 définissant le certificat de capacité valable pour la conduite des véhicules ; décret du 10 mars 1899 réglementant la circulation des automobiles. 3 Le nombre des décès avait doublé en dix ans, 9140 personnes ayant été tuées en 1961.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Au début du XXIème siècle, si le nombre de décès a significativement diminué (8 100 en 2001), la France reste néanmoins en retard par rapport aux autres pays européens. Les années 2000 marquent une inflexion forte. Le 14 juillet 2002, la sécurité routière devient un des trois chantiers présidentiels, au même titre que la lutte contre le cancer et l’insertion des personnes handicapées. La loi de 2003 renforçant la lutte contre la violence routière4 porte des évolutions structurantes : l’aggravation des peines ; l’automatisation des sanctions grâce au développement des radars ; l’instauration du permis probatoire. Les résultats sont spectaculaires : en 2010, le nombre de personnes tuées sur les routes passe pour la première fois sous le seuil de 4 000. Il atteint des niveaux historiquement bas en France métropolitaine en 2018 et 2019, de 3 248 et 3 244 respectivement, même si les comparaisons européennes invitent à relativiser les résultats dans la période évaluée.
 
@@ -455,7 +445,6 @@ Dans un premier temps, le présent rapport s’attachera à expliquer comment la
 Dans un deuxième temps seront explorées les différentes explications possibles des limites sur lesquelles bute, depuis 2013, la politique de sécurité routière française, dont les résultats ont atteint un plateau, à l’instar des autres pays européens, mais révèlent aussi un affaiblissement de la position relative de notre pays. La complexité de la question imposera de passer en revue un certain nombre de causes, de les analyser pour bien les comprendre, afin d’identifier des voies de progrès.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Enfin, la troisième partie du rapport tentera de définir les conditions du nécessaire renouvellement de la politique de sécurité routière, en tirant les leçons d’autres modèles observés à l’étranger, des meilleures pratiques constatées dans les territoires et en soulignant l’importance de la dimension interministérielle ainsi que de la transparence sur les coûts.
 
@@ -474,7 +463,6 @@ La littérature scientifique identifie trois grands facteurs d’accidents de la
 L’importance prépondérante du premier de ces trois facteurs justifie que les pouvoirs publics y attachent une importance prioritaire, qui s’explique aussi par les limites de ses capacités d’action sur les deux autres facteurs d’accidents. D’une part, la gestion du réseau est placée, très largement, dans les mains des collectivités départementales, intercommunales et communales. D’autre part, les progrès dans la conception et l’équipement des véhicules, s’ils peuvent être encouragés par l’État, reposent avant tout sur la capacité d’innovation des constructeurs automobiles et des équipementiers.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ## I - Des études convergentes montrent l’importance prépondérante du comportement dans l’explication des accidents graves
 
@@ -507,7 +495,6 @@ Connaître les déterminants des accidents pour identifier les gisements de prog
 [^8]: 8 NHTSA (2008), National Motor Vehicle Crash Causation Survey: a Report to Congress. U.S. Department of Transportation, Washington, DC. DOT HS 811 059. 9 Shinar D., 2019, Crash Causes, Countermeasures, and Safety Policy Implications, Accident Analysis & Prevention, Volume 125, April 2019, pp. 224-231.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Il convient de rappeler que l’accidentalité est le plus souvent caractérisée par plusieurs facteurs qui, combinés, entraînent une issue tragique. Ainsi on ne rapporte qu’un seul facteur en jeu dans seulement 9,2 % des accidents mortels, la situation la plus fréquente étant celle où trois facteurs se cumulent.
 
@@ -534,7 +521,6 @@ Source : étude FLAM
 [^13]: 13 On ne peut faire directement la somme (I+V) pour la comparer à (E) chez Treat et al.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Pour ce qui est des infrastructures et des conditions de circulation, trois facteurs sont très présents : l’adéquation aux contraintes dynamiques des infrastructures, la visibilité et l’absence de possibilités d’évitement et de récupération. Ils apparaissent beaucoup moins que les facteurs humains (dans 1 095 accidents sur 2 878, la vitesse est relevée, soit 38 % des cas, tandis que la mauvaise adéquation des infrastructures ne l’est que dans 8,2 % des cas).
 
@@ -567,7 +553,6 @@ Le nombre de radars a augmenté régulièrement, passant de 257 en 2004, à 2 30
 [^15]: 15 Bilan du comportement des usagers de la route – Année 2008 – Ministère de l’intérieur, de l’outre-mer et des collectivités territoriales – Direction de la modernisation de l’action territoriale, sous-direction de la circulation et de la sécurité routières, bureau de la sécurité et de la réglementation routières – page 2. 16 Loi n° 2003-495 du 12 juin 2003 renforçant la lutte contre la violence routière, par l’aggravation des peines pour les fautes les plus graves et l’instauration d’un permis probatoire de trois ans pour les nouveaux conducteurs ; arrêté du 27 octobre 2003 portant création du système de contrôle automatisé ; loi n° 2004-204 du 9 mars 2004 portant adaptation de la justice aux évolutions de la criminalité, créant cinq nouveaux délits comme le défaut de permis de conduire et d’assurance.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Parallèlement, les radars se sont diversifiés, permettant de verbaliser des infractions différentes (vitesse, franchissement de feux…) et de mieux identifier le véhicule en infraction en différenciant les véhicules de tourisme et les camions dont les vitesses maximales autorisées sont différentes. La récente loi d’orientation des mobilité (LOM) n° 2019-1428 du 29 décembre 2019 a poursuivi cette démarche et ouvert de nouvelles possibilités de verbalisation automatisée17. Désormais plus de huit types de radars différents sont déployés sur les routes françaises.
 
@@ -632,7 +617,6 @@ Dans le contexte d’une priorité donnée au contrôle sanction automatisé et 
 [^18]: 18 Les années 2018 et 2019 se caractérisent par une vague de destruction des radars, leur caractère atypique justifie de les exclure de l’analyse. 19 Voir notamment Enquête sur le rapport à la règle des automobilistes français, ORSI Évaluation des politiques de sécurité routière, IFFSTARR, CEREMA Ouest, 13 décembre 2018, pages 24 et suivantes.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Dès 2003, la responsabilité du contrôle automatisé a été confiée à un opérateur privé, le centre national de traitement (CNT). La responsabilité de pilotage des contrats d’équipement et de prestation mis en œuvre par le CNT est confié depuis 2011 à l’agence nationale du traitement automatisé des infractions (ANTAI)20, dont la tutelle est exercée depuis 2013 par la délégation à la sécurité routière.
 
@@ -659,7 +643,6 @@ Selon les données de l’observatoire des vitesses de l’ONISR27 pour les véh
 [^24]: 24 Article L. 121-6 du code de la route. 25 Magazine Flottes automobiles, N° novembre 2019. 26 Rapport d’activité 2018 de l’ANTAI. 27 Depuis 2016, le relevé est effectué à partir de « 215 points de mesure dont 79 points faisant également l’objet de mesures de nuit. Les points de mesure hors autoroute sont regroupés dans une vingtaine de départements répartis sur le territoire métropolitain. Les points sur autoroutes peuvent être situés dans une quinzaine de départements supplémentaires » (source ONISR, rapport 2019 sur les vitesses ; le détail de la méthodologie est présenté dans ce document).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : évolution de la moyenne des vitesses pratiquées des véhicules de tourisme en km/h (2009-2019)
 
@@ -690,7 +673,6 @@ Fondée sur les données de l’ANTAI30, elle visait à apprécier comment le co
 [^29]: 29 Cf. annexe 6. 30 Données quotidiennes collectées entre le 1er janvier 2016 et le 31 mars 2019 pour l’ensemble des équipements de terrain implantés en métropole (radars vitesse fixes, qu’ils soient discriminant ou non). 31 Les radars étant souvent recouverts d’une bâche, ou de peinture.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Sur les 39 mois de l’étude, la Cour a caractérisé le lien de causalité entre le taux de disponibilité des radars et l’amplitude des excès de vitesse constatés. Cette relation est clairement négative : plus les radars sont disponibles (et donc, visiblement en bon état), moins la vitesse constatée au-delà de la VMA est élevée (cf. graphique n° 4).
 
@@ -719,7 +701,6 @@ Source : Cour des comptes, d’après données ANTAI
 La Cour a tenté de comparer le niveau des dépassements de vitesse avant la crise et pendant la crise, pour chacun des groupes de départements. Ici encore, les résultats sont très marqués. Là où les radars ont été le plus détruits, les excès de vitesse ont le plus nettement progressé (avec un pic très marqué en décembre 2018). On peut en inférer que la destruction massive des radars a libéré le comportement des conducteurs qui, confiants dans le faible risque d’être verbalisés, ont roulé plus vite32.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : moyenne des excès de vitesse par groupe de départements / mois
 
@@ -754,7 +735,6 @@ La politique de contrôle sanction automatisé est portée par le programme budg
 [^33]: 33 Un « message d’infraction » (MIF) est le relevé d’une infraction par un radar, transmis au CNT en vue de l’établissement d’un « avis de contravention » (ACO). 34 Il a été choisi en revanche de maintenir l’ensemble des dépenses des actions de communication, même si certaines d’entre elles ne sont pas exclusivement au service du CSA, compte tenu du relatif faible montant des dépenses et du fait que cette action a, dès la création du programme, été incluse dans celui-ci et contribue aux indicateurs d’efficacité du programme.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ## III - La politique menée depuis 2008 vise à modifier les comportements en recourant à la norme
 
@@ -797,7 +777,6 @@ Ces plans privilégient les mesures concrètes en réponse à des difficultés. 
 La politique de sécurité routière concerne les citoyens dans leur vie quotidienne. L’observatoire des territoires soulignait en 2019 que des différences très importantes sont observées, en temps de trajet comme en modalités de déplacement, entre communes centres, banlieue et communes péri-urbaines mais également entre l’Île-de-France et le reste du pays. Hors Île-de-France, les déplacements en voiture et deux-roues motorisé sont majoritaires partout, mais leur utilisation est d’autant plus courante que l’aire urbaine est petite et que l’on s’éloigne du centre. Les modes actifs de déplacement (marche et vélo principalement), représentent plus du tiers des déplacements au centre des aires urbaines, mais moins d’un sur cinq pour les résidents des espaces périurbains. À Paris, l’usage de la voiture et des deux-roues motorisés est au contraire minoritaire (13 % des déplacements).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 La politique de sécurité routière doit apporter une réponse à ces situations, ce qui contribue à expliquer le nombre important de mesures adoptées.
 
@@ -822,7 +801,6 @@ Source : Cour des comptes d’après CISR (1) Ont été regroupées sous la dén
 À la diversité des domaines d’action, s’ajoute celle des leviers d’action. Pour obtenir une diminution de la vitesse, par exemple, il est possible de modifier la norme de vitesse sur les routes, de former les conducteurs au respect des normes existantes, de communiquer sur les dangers de la vitesse, d’accentuer la politique de contrôle et de sanction, ces « outils » pouvant être actionnés simultanément ou à des moments différents. Ces options existent pour chacune des actions prioritaires ci-dessus et la politique de sécurité routière les a toutes utilisées.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : nombre de mesures par « leviers d’actions »
 
@@ -849,7 +827,6 @@ Source : Cour des comptes d’après les mesures des CISR 2006-2018 – « Compo
 Le regroupement des leviers d’actions par thèmes met également en valeur les lignes de force de la politique. L’action normative et son contrôle représentent 45 % des leviers d’action, devant la prévention (17 % des actions) et les actions liées à la gouvernance de la sécurité routière (12,7 % des mesures). Les démarches partenariales d’impulsion des mesures auprès des partenaires ou de co-construction des projets représentent 8.4 % des mesures, les études 4 %.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : nombre de mesures par groupe de leviers d’action
 
@@ -880,7 +857,6 @@ La mise en œuvre de la politique de sécurité routière ne fait pas l’objet 
 - le risque professionnel routier (43 % d’actions mises en œuvre).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Les autres actions prioritaires affichent des taux de réalisation voisins de 60 % (comportements [59 %], approche géographique [61 %], permis de conduire [62 %] parmi les principales priorités. Au sein des leviers d’action, les écarts sont plus importants et varient entre un taux de mise en œuvre supérieur à 71 % pour la production de nouvelles normes et de 28 % pour les actions de prévention.
 
@@ -923,7 +899,6 @@ La gestion des infrastructures routières a été majoritairement confiée aux d
 [^37]: 37 Loi n° 2004-809 du 13 août 2004.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t319 pages=58 -->
 - **Titre** : Tableau n° 6 : répartition du réseau routier par gestionnaires
@@ -962,7 +937,6 @@ L’ordonnance n° 2016-1018 du 27 juillet 2016 relative à la communication des
 Pour traiter la problématique spécifique des infrastructures routières, les principes et méthodes d’action mis en œuvre par l’État pour maintenir le réseau routier national sont transposables aux collectivités territoriales et tenus à leur disposition. De même, l’État met régulièrement à jour l’instruction interministérielle sur la signalisation routière et la réglementation nationale sur les équipements de la route. Mais l’intervention de l’État auprès des collectivités territoriales est surtout incitative : elle passe par la diffusion, par le CEREMA notamment, de guides méthodologiques, sur des sujets comme le traitement des obstacles latéraux, les fortes pentes, la lutte contre les prises à contre-sens, la prise en compte des deux roues motorisés, et par l’organisation de conférences techniques interdépartementales des transports et de l’aménagement (CoTITA) appréciées des praticiens.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Pour encourager une coopération entre tous les gestionnaires de routes, la décision a été prise par ailleurs, en janvier 2015, de créer un « observatoire national de la route ». Rapprochant dans un partenariat complexe l’État, les départements et les intercommunalités volontaires, les industriels et entrepreneurs de la route et l’institut des routes, des rues et des infrastructures de la mobilité (IDRRIM), cet organisme a pour mission, d’une part, de partager l’expertise disponible sur la gestion économe des réseaux routiers et, d’autre part, d’objectiver l’état des réseaux routiers. Il contribue à l’objectif de sécurité routière, mais sa gouvernance illustre les limites de l’intervention de l’État sur les infrastructures routières.
 
@@ -987,7 +961,6 @@ Les progrès réalisés dans la conception et l’équipement des véhicules dé
 Les pouvoirs publics ne sont pas absents de cette dynamique industrielle, qu’ils encouragent de plusieurs manières. Une « Fondation sécurité routière », cofinancée par l’État et des organismes privés a pu ainsi, entre 2007 et 2017, subventionner 34 projets en sécurité routière. La coopération entre secteur public et secteur privé passe également par des partenariats entre le LAB, organisme de recherche appliquée créé dès 1969 par Renault et le futur groupe PSA, sous le nom de « laboratoire de physiologie et de biomécanique » (LPB), et les établissements publics de l’État que sont le CEREMA et l’Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR), intégré désormais dans l’université Gustave Eiffel. C’est dans le cadre de cette coopération qu’a pu être engagé, par exemple, le projet VOIESUR, en 2011, qui a permis de mesurer les effets sur l’accidentalité des aides à la conduite équipant les nouvelles générations de véhicules. Le Centre européen d’études de sécurité et d’analyse des risques (CEESAR), créé en 1992 pour compléter l’action du LAB, est un autre creuset, de statut associatif, où se rejoignent entreprises privées et institutions publiques, pour partager des acquis et des expériences, mener des recherches et des essais, en biomécanique notamment, destinés à étudier le comportement du corps humain lors des accidents.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 L’action de l’État passe aussi par le soutien financier qu’il apporte à Euro-NCAP, association de droit belge qui évalue et compare chaque année les performances d’une quarantaine de modèles produits en Europe, en ayant recours à une cotation à étoiles. Ces tests consuméristes entretiennent une concurrence vive, encourageant le « mieux-disant sécuritaire ». Les constructeurs sont d’autant plus incités à s’adapter aux standards de sécurité les plus élevés ainsi identifiés que les réglementations nationales applicables aux véhicules, transposant des normes européennes, rendent en général obligatoires les meilleures pratiques du marché, quelques années après leur prise en compte dans les tests d’Euro-NCAP. Ainsi ont été imposés, dès 2018, le contrôle électronique de stabilité (Electronic Stability Control, ESC), et, pour les poids lourds et les autocars, les systèmes d’alerte en cas de déviation de trajectoire, qui étaient déjà utilisés comme référence par Euro-NCAP. Le Règlement général n° 2019/2144 de l’Union européenne sur la sécurité des véhicules et sur la sécurité des piétons rend désormais obligatoire, d’une part, un large éventail d’équipements standards pour différents types de véhicules, et, d’autre part, de nouveaux dispositifs de sécurité rendus possibles par le progrès technologique, selon un calendrier échelonné commençant le 6 juillet 2022.
 
@@ -1012,7 +985,6 @@ D’autre part, les caméras embarquées facilitent désormais le maintien d’u
 Il est encore tôt pour mesurer tous les effets sur la sécurité routière de ces systèmes, qui seront progressivement complétés par les « technologies du véhicule connecté », qui créent des liens entre le véhicule, l’infrastructure et le gestionnaire selon la DGTIM. Le parc de véhicules n’est en effet complètement renouvelé que tous les huit ans environ. Mais leurs fortes potentialités sont communément admises par les constructeurs comme les utilisateurs. Il apparaît donc essentiel que, dans le soutien apporté par l’État à la filière automobile la contribution des aides à la conduite à la sécurité routière soit pleinement prise en compte.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 #### C - La contribution de l’État au développement du véhicule autonome se concentre sur les adaptations réglementaires nécessaires à son expérimentation
 
@@ -1045,7 +1017,6 @@ Par ailleurs, les progrès dans la conception et l’équipement des automobiles
 Le centrage de la politique de sécurité routière sur le comportement des usagers de la route a été facilité, à partir de 2003, par l’apparition d’un outil efficient pour lutter contre les excès de vitesse : le radar automatique. À partir de cette date, le déploiement du contrôle sanction automatisé, soutenu par une chaîne efficace de traitement des infractions confiée à l’ANTAI, a permis d’obtenir des résultats incontestables, à un coût maîtrisé.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 À la fin des années 2010, la politique menée continue d’appliquer les principes définis avec pertinence quinze ans auparavant, qui, privilégient l’action sur les comportements par le recours à la norme, dont l’efficacité est vérifiée et le coût modéré. Tel est l’axe central des plans de sécurité routière adoptés depuis 2006, au-delà de la diversité des domaines d’action qu’ils abordent. Il n’est pas surprenant, dans ce contexte, que le ministère de l’intérieur ait acquis progressivement un rôle central dans le pilotage de la politique de sécurité routière.
 
@@ -1070,7 +1041,6 @@ Ainsi la doctrine d’usage du contrôle sanction automatisé, après quinze ans
 Concentrée historiquement sur des objectifs ambitieux de diminution du nombre des tués, la politique de sécurité routière menée dans notre pays ne lui permet pas de se rapprocher de ses voisins les plus performants. De plus, les résultats obtenus sont marqués par des inégalités interdépartementales et l’accent placé sur le redressement des comportements n’a pas pour effet de diminuer la part relative de ce facteur dans les causes d’accidents graves.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### A - Les objectifs sont focalisés historiquement sur la diminution du nombre des tués
 
@@ -1105,7 +1075,6 @@ Une recherche engagée récemment semble prometteuse. Elle vise à extraire auto
 [^40]: 40 L’absence d’objectif chiffré, selon la délégation à la sécurité routière (DSR), est liée pour partie à la difficulté de recueillir de manière fiable, au niveau national, des données harmonisées sur le nombre de blessés graves. 41 Celles-ci sont évaluées selon l’échelle IIS (Injury Impairement Scale), qui définit un niveau de déficience probable à un an. Elle intègre le type de handicap et une échelle de gravité des séquelles. 42 Est appelée personne hospitalisée la personne hospitalisée plus de 24 heures non décédée à 30 jours. Cette notion reste cependant peu informative puisqu’elle ne renseigne ni sur le temps d’hospitalisation, ni sur le type de service d’accueil ou d’intervention chirurgicale. Elle n’est pas reprise dans le rapport de l’ONISR de 2018. 43 Projet « Traitement automatisé des résumés de passage aux urgences pour un observatoire national », INSERM, ANSM, Santé Publique France, CHU de Bordeaux, Délégation à la sécurité routière.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 L’enjeu de la connaissance des conséquences des accidents de la route au-delà de la mortalité est important. Selon les données partielles disponibles, le nombre de blessés graves était estimé en France en 2016 à 25 000, ce qui correspond à un ratio de sept blessés graves pour un tué, qui est supérieur à la moyenne européenne de cinq blessés graves pour une personne tuée. Par ailleurs, selon les données de l’ONISR, 1 % des blessés garderont des séquelles graves et 34 % des séquelles mineures ou modérées. Ce dernier chiffre est vraisemblablement sous-estimé, compte tenu de la difficulté de mesurer la part des séquelles « invisibles » (troubles psycho-affectifs et émotionnel notamment).
 
@@ -1138,7 +1107,6 @@ On observe une forte diminution des décès entre 2008 et 201346, année où le 
 [^44]: 44 Quelques exemple : Slovénie : réduction de 50 % du nombre de blessés graves entre 2022 et 2030 ; Portugal : réduction de 22 % du nombre de blessés graves entre 2010 et 2020 ; Pologne : réduction de 40 % du nombre de blessés graves entre 2010 et 2020 ; Norvège : moins de 350 blessés graves en 2029 ; Pays Bas : moins de 10 600 blessés (MAIS 2) en 2020 soit - 43% par rapport à 2010 ; Finlande : moins de 5 750 blessés graves en 2020 ; Autriche : réduction de 40 % du nombre de blessés graves entre 2010 et 2020 avec un objectif intermédiaire de réduction de 20 % entre 2010 et 2015. 45 Royaume-Uni inclus. 46 2011 apparaît comme une exception dans cette tendance positive, mais est plus que compensée par les années 2012 et 2013, particulièrement favorables, qui ont enregistré une baisse consécutive de 8 % du nombre de décès sur les routes.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : évolution du nombre de morts par million d’habitants en Europe et en France (2008-2019)
 
@@ -1163,7 +1131,6 @@ Le graphique ci-dessous montre que les deux pays (Espagne et Luxembourg) qui ava
 [^48]: 48 ETSC, Ranking EU Progress on Road Safety - 14th Road Safety Performance Index Report, juin 2020. La France transmet à l’Europe les données de la France métropolitaine, plus favorables, et non ceux de la France entière, ce qui ne semble pas justifié. Cela induit de plus des erreurs et conduit à ce que ce rapport, qui prend en compte l’ensemble de la population française, attribue un taux de 48,5 morts par million d’habitants à la France en 2019. La Cour a donc corrigé les données concernant la France afin de prendre en compte les données France entière.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : évolution du nombre de morts par million d’habitants – comparaison entre la France et les pays similaires
 
@@ -1190,7 +1157,6 @@ Ce constat rappelle que les politiques des pays membres de l’Union se rapproch
 [^51]: 51 L’indicateur « nombre de morts par milliard de km parcouru » n’est pas disponible dans l’ensemble des pays de l’Union. Les quelques comparaisons effectuées sur la base de cet indicateur ne modifient cependant pas les constats.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### 2 - Des évolutions préoccupantes pour certaines catégories
 
@@ -1236,7 +1202,6 @@ b) Une mortalité masculine supérieure à celle des femmes
 En 2018 comme en 2008, plus des trois quarts des décès sur les routes concernent des hommes. Les données sur les auteurs présumés d’accidents mortels montrent que ceux-ci sont, de manière stable sur la période, des hommes dans plus de 82 % des cas. Les hommes sont une population dont le comportement la rend à risque, à la fois pour elle-même et pour les autres, ce qui devrait justifier, au moins en termes de communication, des mesures spécifiques.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 c) Une évolution du nombre de blessés hospitalisés inquiétante
 
@@ -1275,7 +1240,6 @@ Source : Cour des comptes, à partir des données ONISR
 Ce schéma, qui montre la diversité des situations départementales, suggère que les modes de déplacement ont un impact sur la sécurité routière. Ainsi, on observe que les départements d’Île-de-France (région très spécifique, en termes d’utilisation des transports en commun notamment) sont pratiquement tous dans le quadrant 1, à l’exception du département de la Seine-Saint-Denis, qui en est néanmoins très proche.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Afin de tenir compte de l’impact des caractéristiques différentes des départements sur le plan géographique, socioéconomique et des modes de déplacements, la DSR a défini des familles de départements, revues en 2017. Ces départements ont été classés selon 68 critères de nature économique, populationnelle, géographique, qui intègrent également des données sur le parc de véhicules, le linéaire routier et le débit moyen.
 
@@ -1334,7 +1298,6 @@ Les données BAAC sont par contre disponibles pour les facteurs alcool et stupé
 [^56]: 56 Période sur laquelle les comparaisons entre les bilans de l’ONISR sont possibles sur ce critère.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t291 pages=82 -->
 - **Titre** : Tableau n° 11 : évolution des résultats de sécurité routière par type de causes (2008-2018)
@@ -1382,7 +1345,6 @@ La décision de confier à des sociétés privées la conduite de véhicules con
 [^57]: 57 Le Parisien, 21 juin 2013. 58 Plan du 2 octobre 2015.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Le type d’infractions susceptibles d’être verbalisées de manière automatisée a été étendu, en 2016, 2018 puis en 2019. Il est désormais légalement possible de relever 12 catégories d’infractions de sécurité routière59 de manière automatisée. Cependant, le déploiement des radars nécessaire pour la verbalisation de ces infractions a connu des reports dès 2016 compte tenu de difficultés techniques touchant les équipements et leur installation, puis de la dégradation des radars en 2018 et 2019. Début 2021, la verbalisation automatisée des nouvelles infractions (téléphone tenu en main, franchissement de ligne continue…) n’est pas mise en œuvre.
 
@@ -1419,7 +1381,6 @@ La politique nationale de contrôle ne comporte pas de position affirmée sur l�
 [^60]: 60 Cette donnée n’est pas disponible au niveau européen. Dans l’enquête Irtad /CEREMA / Cour des comptes déjà citée, sur les huit réponses reçues à cette question, six indiquent que les radars fixes sont annoncés. Un pays (Allemagne) indique que les dispositifs ne sont majoritairement pas annoncés, mais que cette politique dépend des Länder et n’est pas uniforme. Les conducteurs sont généralement prévenus, en revanche, sur les autoroutes. Enfin un pays (Nouvelle-Zélande) répond que les radars ne sont pas annoncés, mais que le plan 2020-2030 de sécurité routière prévoit de le faire pour les radars fixes. 61 Il n’en est fait aucune mention dans les plans de sécurité routière dans la période 2008-2019, bien que 881 dispositifs de ce type soient installés sur le territoire au 31 décembre 2019- Rapport annuel de performance Structures et dispositifs de sécurité routière, 2019.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Selon une étude du CEREMA62, les effets sur la vitesse sont réels aux abords des radars pédagogiques, dès lors que la politique est dynamique et que le dispositif change de lieu d’implantation régulièrement : la réduction des infractions va jusqu’à 50 % et la part des conducteurs en infraction diminue de 4 % à 30 % selon les lieux. Ce dispositif est bien accepté. « Selon des études menées aux États-Unis, (…) [les usagers] sont 95 % à déclarer qu'ils baisseraient leur vitesse s'ils rencontraient un radar pédagogique indiquant qu'ils sont au-dessus de la limite autorisée ». Selon une étude effectuée par la métropole de Grenoble, qui a un usage important de ces dispositifs, l’implantation d’un radar pédagogique sur un axe dont la vitesse limite est 30 km/h fait, dans un premier temps, sensiblement baisser les vitesses pratiquées. Le respect de la vitesse limite autorisée diminue légèrement au fil du temps, tout en restant en deçà de la situation initiale.
 
@@ -1454,7 +1415,6 @@ Au cours de la période étudiée, la disponibilité des équipes des FSI consac
 [^63]: 63 Loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé ; décret n° 2016-1152 du 24 août 2016 relatif à la lutte contre la conduite après usage de substances ou plantes classées comme stupéfiants et arrêté du 13 décembre 2016 fixant les modalités du dépistage des substances témoignant de l’usage des stupéfiants et des analyses et examens prévus par le code de la route 64 Expérimentation Seolane. 65 Building an Ecosystem to Generate Opportunities in Open Data, financé par les fonds de financement régional européen - FEDER INTERREG NWE.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Dans ces conditions, l’activité consacrée à la sécurité routière s’est-elle dégradée, ou s’est-elle redéployée à la faveur de l’évolution technique et juridique ?
 
@@ -1483,7 +1443,6 @@ La politique de sécurité routière n’est pas affectée par l’expansion d�
 En France, la diminution de la présence des forces de sécurité intérieure sur le bord des routes doit désormais être enrayée. La gendarmerie, qui a réussi à la maintenir, s’est appuyée pour ce faire sur l’activité de ses réservistes. Leur contribution dans les opérations de contrôle de la route est effective dans la gendarmerie, certaines équipes étant même composées exclusivement de réservistes pour cette mission. Le nombre d’opérations de contrôles a au total peu baissé dans la gendarmerie (- 3 % entre 2014 et 2015 mais moins 15 % dans la police sur la même période). La police, dont la réserve est composée essentiellement de policiers retraités, ne bénéficie pas de cet apport. Dans le cadre d’une réforme annoncée de la réserve de la police nationale, la sécurité routière pourrait bénéficier de ressources nouvelles, dès lors qu’elles seraient suffisamment formées.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 De leur côté, les polices municipales contribuent de plus en plus à la sécurité routière, tendance amplifiée par la loi de modernisation de la justice du XXIe siècle71. Désormais les réunions d’échange prévues par les conventions de coordination devront « systématiquement » faire « un état des résultats enregistrés en matière de sécurité routière ».
 
@@ -1516,7 +1475,6 @@ Le choix de l’implantation des radars poursuit plusieurs objectifs : diminuer 
 Il reste néanmoins que les collectivités territoriales pourraient être mieux associées aux décisions. Les propositions issues des territoires ne sont en effet pas systématiquement acceptées par la DSR, pour des raisons budgétaires ou de difficulté pratiques d’implantation. En 2015, le taux de validation par la DSR des propositions des préfectures avait chuté à 56,8 %. La DSR a justifié cette baisse par le plan de modernisation des radars fixes, qui contraint les ressources disponibles, situation que les dégradations des radars en 2018 et 2019 n’ont pas permis d’améliorer. Par ailleurs, l’implication des collectivités locales dans le choix des implantations est variable : dans plusieurs des six territoires témoins pris en compte pour la présente évaluation, les conseils départementaux n’avaient pas été sollicités depuis plusieurs années sur ce sujet.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ##### 2 - Des verbalisations inégales selon les catégories de véhicules
 
@@ -1555,7 +1513,6 @@ La puissance de contrôle apportée par le contrôle sanction automatisé a fait
 76Assailly, J.P, Cauzard, J.P., Dekkers, M.A., Delhomme, P., Lassare, S., Malaterre, G., Ragot, I. (2006), L’acceptabilité sociale, in ONISR (Ed.). Impact du contrôle sanction automatisé sur la sécurité routière (2003-2005). (pp. 47-54). Paris : Ministère de l’équipement, 2006. 77 Dans ce paragraphe, l’analyse est fondée sur la période 2008-2017 et non 2008-2018 ou 2019, compte tenu des difficultés de la verbalisation par radar en 2018 et 2019, liées à la dégradation des dispositifs.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- tableau id=p094-t210 pages=94 -->
 - **Titre** : Tableau n° 13 : évolution du nombre d’infractions contraventionnelles (en millions) de 2008 à 2017
@@ -1600,7 +1557,6 @@ Les plans de sécurité routière se succèdent rapidement et selon un rythme ir
 Ainsi, à propos de la lutte contre la conduite en état d’ivresse, par exemple, le CNSR proposait en 2013/2014 une stratégie globale, la mise en place d’un dispositif de suivi et d’évaluation et la généralisation des offres de dépistage. De cette approche impliquant plusieurs acteurs et un déploiement sur plusieurs années, n’ont été retenues que les mesures les plus concrètes, telles que la possession des éthylotests ou le contrôle des débits de boisson.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Cette pression du court terme peut conduire retenir des mesures à forte portée symbolique, dont le réalisme n’est pas toujours assuré. Ainsi la décision d’imposer la présence d’éthylotest dans les véhicules a été annulée par le plan de 2018. La politique en faveur de la diminution de la mortalité des deux-roues motorisés a également subi des à-coups, faute d’une préparation suffisante avec les principaux intéressés : alors que le plan 2011 prévoyait trois mesures80 en faveur de la sécurité des deux-roues motorisés, l’une d’entre elle a été définitivement abandonnée, compte tenu de l’opposition suscitée et les deux autres, un temps écartées, ont été reprises en 2015.
 
@@ -1627,7 +1583,6 @@ Dès son annonce par le Premier ministre, la mesure devint un des étendards du 
 [^82]: 82 Dans sa réponse à la Cour, l’Assemblée des départements de France rappelle qu’elle avait « proposé que le Gouvernement fixe un pourcentage de routes à 80 km/h (par exemple 75 %) et que les 25 % restant à 90 km/h soient choisis par un dialogue entre le Président du Département et le Préfet » et que « le Gouvernement en est venu à autoriser les Départements à un retour à 90 km/h, non sans multiplier les obstacles à leur libre décision ». Elle continue d’assimiler l’abaissement de la vitesse maximale autorisée à 80 km/h à « l’exemple caricatural de ce qu’il ne faut plus faire ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Cette situation conduisit le Gouvernement à assouplir la mesure dans le cadre de la loi LOM, en laissant aux gestionnaires de voirie la possibilité de revenir à 90 km/h. Selon certaines sources, dont le CEREMA et la presse locale, sur les 400 000 km de voies concernées, environ 15 000 km seraient revenus à 90 km/h et concerneraient moins d’une trentaine de départements. Une consolidation de ces chiffres était attendue pour la fin de l’année 2020.
 
@@ -1664,7 +1619,6 @@ Enjeux du DGO 2018 – 2022 : Quatre enjeux impératifs : le risque routier prof
 Des enjeux facultatifs, susceptibles d’être retenus au niveau départemental : le partage de la voirie (urbain/interurbain), les deux-roues motorisés (2RM), la vitesse, les distracteurs.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Si la démarche des DGO est formellement mise en œuvre, elle se heurte à de réelles difficultés.
 
@@ -1695,7 +1649,6 @@ Le formalisme dans l’élaboration des documents contraste avec l’absence de 
 La DSR n’a disposé de données relatives à la mise en œuvre des plans de sécurité routière qu’à compter du plan de 2010. Les plans antérieurs avaient nécessité des études ad hoc. Les plans de sécurité routière ne comprennent pas de calendrier de mise en œuvre des mesures. Or, certaines d’entre elles, en l’absence de loi générale sur la sécurité routière, sont dépendantes du calendrier d’autres acteurs (santé, justice, sécurité intérieure, écologie, transport), ce qui peut retarder leur application, sans que la DSR ait de vision sur ces délais. La DSR suit l’adoption des textes (loi, règlement, conventions de partenariat) mais non, en général, leur application. Ainsi, la mesure décidée en 2008 visant la mise en place des commissions d'usagers pour la signalisation routière a pu être considérée comme mise en œuvre dans la mesure où une circulaire en prévoyait la généralisation. Un bilan établi en 2012 fait pourtant état de la présence effective de ces commissions dans la moitié seulement des départements. Un décret de 201285 en a ensuite étendu les compétences mais aucun suivi ne permet de connaître leur situation actuelle.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Pour les besoins de l’analyse, la Cour a considéré que toute mesure ayant fait l’objet des textes prévus avait été mise en œuvre, ce qui conduit à en maximiser le taux d’application. Selon son étude, 58 % des 307 mesures ont été mises en œuvre, 15 % ont été partiellement mises en œuvre et 25 % ne l’ont pas été. La mise en œuvre de quelques mesures n’a pu être évaluée. Les plans de 2006 et 2008 sont ceux dont le taux de mise en œuvre est le plus élevé (respectivement 75 % et 76 %), tandis que le plan de 2011 a rencontré de grandes difficultés d’application (43 % de mesures mises en œuvre plus de huit ans après son adoption). Les plans les plus récents de 2015 et 2018 présentent des taux de mise en œuvre de 54 % et 48 %. Cependant, si on prend en compte les mesures partiellement mises en œuvre, ces taux atteignent 73 % et 78 %. Le plan de 2018 a été particulièrement dépendant de la loi LOM, adoptée fin 201986 et certains textes d’application sont en cours de mise au point.
 
@@ -1724,7 +1677,6 @@ En revanche, l’axe relatif à « la lutte contre le non-respect du code de la 
 [^87]: 87 Direction générale du travail, Caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS), Mutualité sociale agricole (MSA), ONISR, Santé publique France, Unité mixte de recherche épidémiologique et de surveillance transport travail environnement (UMRESTTE), IFSTTAR. 88 La première étude, qui porte sur l’année 2017, a été publiée début 2020.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 La réactivation en 2016, après trois années de sommeil, de l’observatoire des comportements, créé en 2010 au sein de l’ONISR, est susceptible de permettre de mesurer plus efficacement l’impact de mesures concernant, par exemple, les distracteurs.
 
@@ -1757,7 +1709,6 @@ Les résultats ne se sont révélés disponibles et fiables que pour 71 mesures.
 Les résultats présentés ci-dessous sont donc partiels, puisqu’ils concernent moins d’un quart des 307 mesures adoptées sur la période (23 %). Si l’on s’en tient à ce seul périmètre, alors les résultats sont positifs puisque 60 des 71 mesures obtiennent un résultat bon ou partiellement bon (cf. méthode de cotation en annexe 2).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 <!-- tableau id=p106-t210 pages=106 -->
 - **Titre** : Tableau n° 14 : évaluation de l’impact de 71 mesures des plans de sécurité routière (2006-2018)
@@ -1799,7 +1750,6 @@ Dans la note de 2007, l’objectif de réduire le nombre de personnes tuées sur
 [^89]: 89 La variation est de 6 dans le Territoire de Belfort et la Creuse à 121 dans les Bouches-du-Rhône, la moyenne en France métropolitaine étant de 35 et la médiane de 34 - Rapport ONISR 2018, p. 28. 90 La variation est de 17 dans les Hauts-de-Seine à 144 dans les Alpes-de-Haute-Provence. La moyenne de la France métropolitaine se situe à 53 - Rapport ONISR 2018, p. 28.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Les directives les plus contraignantes, bien que non chiffrées sur la période, sont issues des instructions sur les primes accordées aux préfets qui, à compter de 2014, voient leur part variable augmenter dans le total indemnitaire. Un quart de cette part variable repose sur les indicateurs de la sécurité routière. Ces derniers sont définis comme « l’évolution du nombre de morts et de blessés sur les routes en année glissante ». Cette démarche a cependant été abandonnée en 2018, au profit d’une évaluation de chaque préfet (de région et de département) au regard de la mise en œuvre de leurs lettres d'objectifs.
 
@@ -1837,7 +1787,6 @@ L’analyse de ces évolutions montre que les politiques de mobilité, d’une p
 Depuis une vingtaine d’années, pendant que la politique de sécurité routière se déployait sur la base de principes d’action constants, définis en début de période, la politique des transports a connu une transformation profonde : d’une approche fondée sur le développement des infrastructures, elle a évolué vers le concept de « politique de mobilité », qui part des besoins des usagers et intègre, à travers une action multimodale, l’impératif d’efficience énergétique et de limitation de l’empreinte environnementale.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Ce changement, contemporain d’un recentrage des politiques publiques sur les déplacements de proximité, a été rendu possible par le haut niveau d’équipement qu’a atteint du territoire national en matière d’autoroutes et de lignes à grande vitesse.
 
@@ -1872,7 +1821,6 @@ Dans ce mouvement historique de convergence de la politique de transition écolo
 [^92]: 92 À travers le décret n° 2020-457 du 21 avril 2020.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Le CIADT du 18 décembre 2003 citait, certes, « l’impératif de la sécurité routière ». Il évoquait la baisse historique du nombre de morts et de blessés, sous l’effet du message du Président de la République de juillet 2002 et de la mise en place des radars automatiques. Mais son enjeu, conformément à la tradition planificatrice française, demeure la programmation des investissements à réaliser dans les infrastructures de transport.
 
@@ -1901,7 +1849,6 @@ Dans les métropoles cohabitent, dans des espaces resserrés, un grand nombre de
 Ainsi, comme l’écrit à la Cour la directrice du département des déplacements de Nantes Métropole, dans une analyse que corroborent les constats effectués dans d’autres métropoles : « La notion de sécurité routière existe depuis plusieurs décennies et est aujourd’hui identifiée par une très large part de la population, par les élus et par le milieu associatif. (…) Néanmoins, (…) la notion de « routière » n’est pas automatiquement associée au milieu urbain (on parle de route, pas de rue) et ramène essentiellement aux véhicules, en particulier motorisés (…), plus qu’aux usagers. La notion de sécurité des déplacements ou de la mobilité, (…), paraît plus adaptée aux enjeux de déplacements et de cohabitation entre les usagers ».
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Le directeur général des services de Grenoble Alpes Métropole, de son côté, signale dans une réponse à un questionnaire de la Cour que sa collectivité mène depuis dix années, « une politique globale de sécurité des déplacements (intégrant les enjeux de sécurité de tous les modes de déplacements et de tous les usagers de l'espace public) ». Une compétence particulière en matière de sécurité des déplacements.
 
@@ -1930,7 +1877,6 @@ Au carrefour des problématiques de sécurité et d’écologie s’est dévelop
 [^98]: 98 Article L. 228-2 du code de l’environnement. 99 Arrêté royal du 4 avril 2003, modifiant un arrêté royal du 1er décembre 1975 portant règlement général sur la police de la circulation routière, sur « la police de la circulation routière et de l’usage de la voie publique ».
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Dès 1990, une politique d’abaissement de la vitesse de circulation a été engagée en milieu urbain. Ainsi, la vitesse autorisée a été réduite de 60 km/h à 50 km/h lors des traversées d’agglomérations100. Le même texte donnait aux villes la possibilité de créer des zones limitées à 30 km/h.
 
@@ -1961,7 +1907,6 @@ Quoi qu’il en soit, le concept de « code de la rue », même s’il ne marque
 [^104]: 104 Patins et planches à roulettes, trottinettes, électriques ou non, gyropodes, gyroroues.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2012,7 +1957,6 @@ Elle doit aussi être rendue plus acceptable. Elle a, depuis les années 1970, s
 L’évolution nécessaire du modèle sur lequel a été conçue, dans les années 2000, la politique de sécurité routière suppose un renouvellement des principes fondateurs et des pratiques concrètes. Trois orientations pourraient être suivies. En s’inspirant des exemples d’autres pays européens, des stratégies plus globales et mieux partagées pourraient être envisagées. Les politiques territoriales les plus efficaces pourraient constituer une autre source d’inspiration. Enfin, la place donnée à l’évaluation et à l’interministérialité mériterait d’être rehaussée.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ## I - La gouvernance de la sécurité routière pourrait mieux associer les parties prenantes
 
@@ -2047,7 +1991,6 @@ Enfin, depuis une modification introduite en janvier 2020110, le texte souligne 
 [^108]: 108 Décret n°75-360 du 15 mai 1975, modifiant le décret n° 72-608 du 5 juillet 1972 instituant la DSR. 109 Décret n° 2013-728 du 12 août 2013. 110 Décret n° 2020-55 du 28 janvier 2020.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Concrètement, la délégation à la sécurité routière (DSR), héritière de la délégation à la circulation et à la sécurité routière (DCSR)111, tire l’essentiel de sa légitimité et de ses moyens, humains, matériels et financiers, du ministère de l’intérieur. Elle s’appuie pour exercer son action sur une équipe de près de 200 personnes ainsi que sur le CEREMA et l’Université Gustave Eiffel. Elle exerce par ailleurs la tutelle de l’agence nationale de traitement automatisé des infractions (ANTAI).
 
@@ -2088,7 +2031,6 @@ Dans les territoires, les initiatives des écoles et des EPLE au-delà du contin
 [^112]: 112 Arrêté interministériel du 25 mars 2007 relatif à l'organisation et à la délivrance des attestations scolaires de sécurité routière de premier et de second niveau, de l'attestation de sécurité routière et de l'attestation d'éducation à la route. 113 Article L. 312-13-2 du code de l’éducation, introduit par la loi n° 2019-142 du 29 décembre 2019 d’orientation des mobilités. 114 Instruction interministérielle n° DS/DS3A/DGESCO/DSR/DGTIM/2020/48 du 10 mars 2020 relative à l’organisation du déploiement du programme interministériel Savoir Rouler à Vélo. NOR : SPOV2007267J.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 En Charente, le partenariat entre les chefs d’établissement, les forces de l’ordre et les associations de prévention routière est étroit ; la sécurité routière est fréquemment intégrée dans les actions menées par les comités d’éducation à la santé et à la citoyenneté (CESC) constitués au sein des collèges et des lycées115. Dans l’Yonne, la coopération entre la préfecture de département et les services de l’éducation nationale mériterait d’être développée. Dans les Bouches-du-Rhône, le chargé de mission « sécurité routière » de l’éducation nationale constate une très grande hétérogénéité des pratiques dans les écoles et établissements scolaires, que le ministère explique par la diversité des besoins des populations scolaires.
 
@@ -2125,7 +2067,6 @@ La feuille de route du préfet est en principe le document général d’orienta
 Plusieurs responsabilités spécifiques incombent au préfet en matière de sécurité routière : le contrôle des écoles de conduite, qui fait intervenir les inspecteurs et délégués du permis de conduire, rattachés dans la plupart des cas à la DDT ; la gestion des droits à conduire, qui met à contribution des médecins agréés, statuant, lorsqu’expire la suspension d’un permis de conduire, sur le rétablissement ou non des droits à conduire.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Enfin, la commission consultative des usagers de la route pour la signalisation routière fonctionne de façon diverse selon les territoires. À l’inverse, la commission départementale de sécurité routière est réunie régulièrement, dans l’ensemble des départements visités, essentiellement pour exercer les deux compétences pour lesquelles son avis est resté obligatoire :
 
@@ -2168,7 +2109,6 @@ La composition du CNSR reflète en principe la diversité des parties prenantes 
 [^119]: 119 Décret n° 2016-1511 du 8 novembre 2016 relatif au conseil national de la sécurité routière.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 - le collège des gestionnaires de voierie (3 membres) ;
 
@@ -2211,7 +2151,6 @@ L’adhésion à une norme est un processus en trois temps. La norme doit d’ab
 [^121]: 121 Les IDSR sont des personnes bénévoles, désignées par le préfet de département, qui participent à des actions de préventions. 122 Les conditions de l’acceptabilité d’une technologie ont été décrites par le modèle de Nielsen (1993) et peuvent trouver une transposition dans les mesures de sécurité routière. Cette acceptabilité repose sur deux conditions que sont l’utilité et l’utilisabilité, cette dernière étant entendue à la fois comme l’efficacité, l’efficience, la satisfaction à l’usage, la facilité d’apprentissage, l’appropriation et la fiabilité.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Du point de vue de la politique publique, l’acceptabilité est favorisée par le sens donné aux mesures prises. Le contrôle sera d’autant plus efficace qu’il aura du sens. La sanction financière porte, à elle-seule, peu de sens et c’est la compréhension de la sanction qui permet de modifier durablement le comportement. De la même manière, les mesures emblématiques insérées dans une stratégie globale auront davantage de sens pour l’usager si cette stratégie lui semble équilibrée. Les « groupes de discussion » rassemblés lors de cette évaluation ont montré que les personnes interrogées considéraient plus favorablement une politique décloisonnée et équilibrée entre contrôle, sanction, éducation et prévention.
 
@@ -2240,7 +2179,6 @@ Le rapport à la norme varie d’un pays à l’autre. L’étude cherche à app
 [^124]: 124 IFFSTAR et al., Enquête sur le rapport à la règle chez les automobilistes, 13 décembre 2018, p. 36.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ###### Étude E-survey of Road User’s Attitudes (ESRA) – 2ème vague (2018)
 
@@ -2269,7 +2207,6 @@ La démarche de prévention en matière de sécurité routière, en s’inspiran
 Ces outils d’association ou démarches engageantes pourraient être imaginés sur d’autres thématiques que l’alcool, la jeunesse ou encore la conduite au travail qui sont propices à la définition d’actions engageantes.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 La volonté de la DSR lors du CISR de janvier 2018, de valoriser les comportements exemplaires va également dans ce sens, même si, à ce jour, ses traductions concrètes sont encore en nombre limité125.
 
@@ -2306,7 +2243,6 @@ La temporalité est de long terme, plusieurs dizaines d’années compte tenu de
 Dans l’approche qui fonde le « système sûr », agir sur les causes principales des accidents ne suffit pas car les êtres humains seront toujours susceptibles de commettre des erreurs. Le « système sûr » accepte qu’un élément du triptyque responsable des accidents - le comportement, le véhicule, l’infrastructure- puisse être défaillant ; il organise les actions pour que les autres facteurs atténuent les conséquences de cette défaillance. Ainsi les aides à la conduite (action sur les véhicules) contribuent à modifier les comportements. Ils alertent sur une vitesse excessive, ralentissent un véhicule qui se rapproche dangereusement du véhicule qui le précède et peuvent contribuer à redresser une trajectoire dangereuse. Les séparateurs centraux sur les routes bidirectionnelles, particulièrement développés en Suède ou aux Pays-Bas, évitent les dépassements dangereux. La suppression des obstacles latéraux limite le nombre de décès. Cette approche partage les constats sur les causes des accidents qui fondent la politique de sécurité routière en France, mais les intègre dans un contexte global, en faisant appel à la responsabilité des acteurs, l’idée de responsabilité tendant à l’emporter sur celle de culpabilité.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 L’un des principes essentiels du système sûr est celui de la « route pardonnante ». Contrairement à ce que pourrait suggérer le terme « pardonnant », le concept n’est pas associé à une plus grande tolérance des comportements déviants. L’ambition impose que des règles strictes soient posées dans la définition des vitesses maximales autorisées, de la consommation d’alcool ou de stupéfiants et de l’attention au volant. Leur respect est contrôlé, afin de protéger l’usager, quel que soit son mode de déplacement ou son âge. La route pardonnante est celle qui est aménagée de telle façon qu’en cas d’accident les conséquences matérielles et corporelles soient minimisées.
 
@@ -2337,7 +2273,6 @@ Selon une étude de l’IRTAD127, en 2019, 16 pays avaient adopté le « systèm
 [^127]: 127 IRTAD, Rapport annuel 2019.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 Le plan espagnol suit cette démarche. Prévu pour dix ans (2011-2020), il a bénéficié d’une évaluation suivie de révisions à mi-parcours en 2015. Il débute par une présentation schématique de l’ensemble des politiques dont la sécurité routière est indissociable : l’écologie, avec des objectifs de réduction de la pollution de l’air, d’économie d’énergie ou de réduction des nuisances sonores ; la santé, avec des objectifs de réduction des blessures et handicaps et le soutien au déplacement de publics vulnérables tels que les jeunes ou les personnes âgées ; le bien être, avec la promotion des modes actifs de déplacement ; l’économie, avec la volonté d’assurer des conditions de transport optimales, notamment par la fluidité des trafics ; le respect des droits de la population, notamment le droit de se déplacer même si on ne dispose pas de véhicule, le droit de disposer de transports en commun à un coût acceptable, etc.
 
@@ -2370,7 +2305,6 @@ De nombreux exemples montrent l’intérêt d’exporter d’un département à 
 La prise en compte des bonnes pratiques constatées dans les territoires et leur diffusion font partie des missions de la DSR. Dans l’organigramme de la DSR figure un bureau des politiques et de l’animation locale, qui, dans une note de synthèse non diffusée de septembre 2020, désigne « l’initiative locale » comme « l’ADN des actions de prévention routière ». La DSR s’appuie sur trois réseaux pour favoriser la diffusion des bonnes pratiques : les coordonnateurs départementaux, chevilles ouvrières de l’animation des actions locales ; les chefs de projets que sont les directeurs de cabinet des préfectures de département ; les animateurs régionaux, dont la DSR attend qu’ils démultiplient son action.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Les coordonnateurs départementaux sont réunis en principe deux fois par an à Paris, pour des réunions où interviennent les différentes composantes de la DSR. Pour animer le réseau des coordonnateurs départementaux, la DSR s’appuie sur les animateurs régionaux. Ils sont principalement chargés de répartir les crédits dus aux préfectures de département au titre des PDASR, de lancer des actions de formation à destination des acteurs locaux de la sécurité routière et de prendre des initiatives sur la thématique du risque routier professionnel, en liaison avec les DIRECCTE et les CARSAT. Leur rôle d’animation des coordonnateurs départementaux se trouve néanmoins limité par l’absence de tout lien hiérarchique avec eux et par la modestie des moyens humains à leur disposition.
 
@@ -2401,7 +2335,6 @@ Les deux facteurs clés de succès les plus importants (auxquels un poids de 3/1
 [^129]: 129 Ministère de l’écologie, de l’énergie, du développement durable et de la mer, conseil général de l’environnement et du développement durable : n° 0046-40-08, ministère de l’intérieur, de l’outre-mer et des collectivités territoriales, inspection générale de l’administration n° 09-095-01, inspection générale de la police, inspection de la gendarmerie nationale : Audit des politiques locales de sécurité routière - rapport de synthèse, audits réalisés dans 13 départements. 130 Yvon Lebas, Michèle Mazo, Philippe Péret, Françoise Steinhart, Bruno Thiberge, Mobiliser les énergies, mobiliser les territoires, la politique locale de sécurité routière de 1982 à 2008 , L’Harmattan 2019.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 <!-- tableau id=p144-t219 pages=144 -->
 - **Titre** : Les études menées dans les départements ont conduit à identifier les éléments qui permettaient qu’un FCS puisse être considéré comme acquis ou partiellement acquis.
@@ -2456,7 +2389,6 @@ Lors des déplacements de la Cour à l’occasion de cette évaluation, il a ét
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Les collectivités territoriales (y compris les conseils départementaux) ne sont pas systématiquement destinataires des procès-verbaux d’accidents, y compris lorsqu’ils en font la demande131. L’incompatibilité entre les logiciels entrave parfois l’échange des informations issus des BAAC et leur retraitement par les collectivités territoriales. Ces situations nuisent à l’implication des collectivités dans la politique de contrôle qui, si elle reste principalement de la responsabilité de l’État, doit se déployer avec le soutien de ses partenaires.
 
@@ -2487,7 +2419,6 @@ Les statistiques portant sur l’insécurité routière se nourrissent tradition
 [^134]: 134 Arrêté du 27 mars 2007 relatif aux conditions d'élaboration des statistiques relatives aux accidents corporels de la circulation. 135 Instruction ministère de l'intérieur n° INT-K15-20193-J du 9 novembre 2015. 136 Autres sources: le système d’immatriculation des véhicules, (SIV), le fichier national des permis de conduire (FNPC), les données de l’ANTAI concernant le contrôle sanction automatisé, le registre du Rhône, les fichiers des assureurs, des sociétés d’autoroutes, et les données collectées par les systèmes GPS.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Les forces de l’ordre, lorsqu’elles interviennent sur un accident corporel relevant de leur réseau routier de compétence (gendarmerie, sécurité publique, CRS, police de l’air et des frontière, préfecture de police), dressent un procès-verbal qui sert de base pour d’éventuelles procédures pénales et l’indemnisation des victimes. Elles renseignent le BAAC, dont la formule a été standardisée plusieurs fois137, notamment pour tenir compte des spécificités de la conduite en agglomération (2005). À cet effet, elles utilisent un logiciel de saisie qui leur est propre (PULSAR, pour la gendarmerie, PROCEA pour la police nationale).
 
@@ -2524,7 +2455,6 @@ Le système TRAxy, développé sous la maîtrise d’ouvrage de l’ONISR afin d
 Si une partie de la puissance de TRAxy est offerte au plus grand nombre, les données contenues dans les fiches BAAC, comme celles relatives à l’alcoolémie, à l’usage de stupéfiants ou à la validité du permis de conduire, sont sensibles car elles permettent d'identifier les personnes impliquées, indirectement ou par déduction. Elles sont donc soumises à la loi informatique et libertés. L’accès, via TRAxy, à ces éléments inclus au BAAC fait donc l’objet d’une convention entre le DSR et les personnes intéressées, ce qui justifie son déploiement progressif.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 TRAxy constitue donc une avancée notable qu’il convient de saluer, propre à faciliter le recours à des statistiques décisionnelles actuelles, pertinentes et fiables, pour de nombreux acteurs de la sécurité routière. Ce système pourrait également, au-delà des personnes qu’il touche actuellement, nourrir la réflexion des acteurs de la sécurité routière, associatifs, chercheurs, et favoriser l’adhésion des citoyens, sous les réserves précédemment mentionnées.
 
@@ -2576,7 +2506,6 @@ Enfin, la subvention que l’État accorde chaque année à l’Agence de financ
 [^138]: 138 Sur la période 2008-2018, 26 programmes budgétaires différents sont mentionnés dans les DPT Sécurité routière, 22 programmes sont présents dans le DPT 2020 et 20 d’entre eux sont en capacité de définir leurs dépenses. 139 Ce constat n’est cependant pas spécifique au DPT « Sécurité routière ». La circulaire du 8 juillet 2020 NORECOB2010394C de la direction du budget relative à l’élaboration des documents de politique transversale dans le cadre du projet de loi de finances pour 2020 appelle les chefs de files « à une vigilance particulière sur la pertinence des rattachements de crédits (…), sur la fiabilité et sur la traçabilité des données déclarées par les contributeurs ». 140 Opérateur sous tutelle du ministère de la transition écologique et solidaire.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Les crédits accordés par l’État à la sécurité routière sont essentiellement portés par le ministère de l’intérieur (2 558,2 M€, soit 69 % des dépenses, selon le DPT) et dans une moindre mesure le ministère de la transition écologique et solidaire (894,2 M€, 24 % des dépenses). Deux autres ministères ont une contribution annuelle supérieure à 100 M€ (ministère de la justice : 141 M€, 3,8 % des dépenses de sécurité routière, ministère chargé de l’éducation nationale : 107 M€, 2,9 % des dépenses de sécurité routière). Les autres ministères ont une contribution budgétaire marginale, inférieure ou égale à 0,01 % pour les ministères de la santé et des sports. Cette situation est stable globalement sur la période étudiée.
 
@@ -2617,7 +2546,6 @@ Sur les seules données spécifiquement affectées à la sécurité routière pa
 [^141]: 141 Conseil général de l’environnement et du développement durable –n°009460-01 ; inspection générale de l’administration n° 14-074/14-016/01bis ; inspection générale de la police nationale n° 13-1360-I ; inspection générale de la gendarmerie nationale n°1951 IGGN/CAB, Évaluation de la politique de sécurité routière – Rapport de diagnostic tome 2, annexe 7. 142 4,2 Md€ pour l’État et 6,3 Md€ pour les collectivités territoriales ; les crédits du programme 754, (les 690 M€ octroyés par l’État aux collectivités territoriales) sont uniquement dans les crédits de l’État.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ##### 2 - Une absence de lisibilité des données qui ne facilite pas l’adhésion de la population
 
@@ -2648,7 +2576,6 @@ Surtout, aucun de ces documents ne permet de faire un lien direct entre les dép
 Pour faciliter l’affectation des dépenses aux sein des programmes et permettre l’analyse budgétaire dans le temps, le DPT est organisé autour d’une structuration constante des actions sur plusieurs années. Or, les plans de sécurité routière en France présentent une succession d’axes prioritaires différents. Ainsi de manière constante sur plusieurs années, les axes de la politique de sécurité routière décrits dans les DPT sont au nombre de quatre : axe 1 : la réduction de l'accidentalité routière ; axe 2 : l'éducation routière à tous les âges ; axe 3 : le renforcement de la sécurité des infrastructures routières et des véhicules ; axe 4 : la lutte contre le non-respect du code de la route. Ils ne recoupent pas les axes du plan de sécurité routière 2018, au nombre de trois : axe 1 : l’engagement de chaque citoyen ; axe 2 : protéger tous les usagers de la route ; axe 3 : anticiper les nouvelles technologies au service de la sécurité routière. Le plan sécurité routière de 2015, comme les plans antérieurs, présentaient d’autres axes prioritaires. Si certaines actions et dépenses peuvent aisément être comparées sur plusieurs années au-delà des axes auxquelles elles sont rattachées dans les DPT et dans les plans qui portent la politique publique, l’exercice souvent est ardu et toujours incomplet.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ##### 3 - Des analyses socioéconomiques relatives à la sécurité routière à encourager par l’État
 
@@ -2697,7 +2624,6 @@ Tous ces passages à niveau ne présentent pas le même niveau de dangerosité :
 La sécurisation se fait, principalement, soit par une mise en impasse de la voie qui mène aux rails, soit par le détournement du trafic, soit par un ouvrage d’art dénivelé. Le coût des travaux est donc très variable selon la situation et le passage à niveau concerné. Le coût des ouvrages d’art dénivelés pour les passages à niveau prioritaires est supporté à 50 % par l'agence de financement des infrastructures de transport de France (AFTIT) et 50 % par la collectivité locale dont il dépend. 32 M€ ont été consacrés par l’État en 2018 à la sécurisation de ces ouvrages.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Pendant la période 2011-2018 (cf. graphique n° 15), en moyenne annuelle, 109 collisions ont été constatées, occasionnant 30 tués et 14 blessés graves. L’immense majorité de ces accidents (90 %) sont intervenus entre un train et un véhicule léger de moins de 3,5 tonnes. Le comportement des automobilistes était en cause dans 98 % des cas, qu’ils aient été impatients, que leur vigilance ait été prise en défaut, qu’ils aient enfreint le code de la route.
 
@@ -2730,7 +2656,6 @@ Si l’on retient ces hypothèses, supprimer tous les passages à niveau en Fran
 Ces chiffres, toutefois, ne sont donnés qu’à titre indicatif.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 On ne peut en effet :
 
@@ -2783,7 +2708,6 @@ Pour autant, l’étude d’impact aurait gagné à être mieux diffusée en amo
 Deux outils seraient susceptibles d’améliorer l’évaluation des plans retenus, en explicitant les impacts attribuables aux décisions de politique de sécurité routière, jusqu’ici insuffisamment étudiés.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 D’une part, un « diagramme d’impact » devrait idéalement leur être adjoint, afin de clarifier dès l’origine les réalisations planifiées (par exemple, « des actions de communication engageantes »), les résultats qu’on en espère (une « modification des attitudes des jeunes conducteurs ») et, enfin, les impacts attendus (une « réduction du nombre d’infractions au code de la route pour cette catégorie de conducteurs »). Cela irait dans le sens d’une clarification des attendus et pourrait jouer un rôle à tout le moins pédagogique.
 
@@ -2812,7 +2736,6 @@ Par exemple, dans la phase qui a précédé la généralisation de la limitation
 La construction de contrefactuels est par essence difficile, mais dans la perspective d’une évaluation rigoureuse, elle doit être recherchée systématiquement. Une bonne pratique pourrait consister, dans cet esprit, à recourir plus largement à l’expérimentation des mesures de sécurité routière, sur le fondement de l’article 37-1 de la Constitution, lorsque cela est nécessaire, pendant un temps suffisant, sur une population donnée ou sur un territoire, l’une comme l’autre susceptibles d’offrir la puissance statistique idoine afin de juger effectivement de l’impact attendu. La secrétaire générale du Gouvernement juge cette suggestion « intéressante » et considère qu’elle doit être mise en œuvre « au cas par cas, (…), dans le respect des conditions définies par le Conseil constitutionnel (en particulier (Décisions n° 2004-503 DC du 12 août 2004, cons. 14, et n° 2011-635 DC du 4 août 2011, cons. 17 et suiv.) ».
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 Les exemples de mobilisation de ce dispositif sont nombreux. Pour n’en citer que quelques-unes (103 expérimentations ont été lancées ou conclues sur la période 2017-2019 sur le fondement de cet article), six ont été votées par la loi de réforme de la justice151, six également par la loi PACTE152. Antérieurement, c’est également sur cette base que le RSA a été lancé, son expérimentation ayant été inscrite dans la loi de finances de 2007 dans l’optique d’une évaluation sous un délai de trois ans, assurant la faisabilité de cet exercice. Il est à ce titre remarquable que l’association des différents acteurs de l’évaluation ait été prévue très en amont de la généralisation de la mesure.
 
@@ -2841,7 +2764,6 @@ Dans sa réponse à la Cour, la secrétaire générale du Gouvernement soutient 
 [^155]: 155 Notamment : démarche SURE (Sécurité des Usagers sur les Routes Existantes) et ISRI (Inspections de Sécurité Routière sur les Routes Existantes).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 Pour rétablir un équilibre dans la prise en charge de cette politique par l’appareil central de l’État, il convient à tout le moins de rattacher la DSR aux deux ministères chargés des transports et de l’intérieur. Cette réforme limitée accompagnerait utilement une meilleure prise en compte par la DGITM de sa responsabilité générale sur les infrastructures, tous réseaux confondus. Elle aurait par ailleurs le mérite de lier administrativement l’enjeu de transition écologique et l’enjeu de sécurité routière, que rapproche désormais la problématique commune de la sécurité des mobilités. Il conviendra également de réfléchir à la manière d’associer plus étroitement les ministères de l’éducation nationale et de l’enseignement supérieur à l’action de la DSR.
 
@@ -2858,7 +2780,6 @@ L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 Cette nouvelle architecture nationale devrait trouver un écho dans chaque département. Les préfets de département, qui aujourd’hui coordonnent l’élaboration, une fois tous les cinq ans, du document général d’orientation (DGO), seraient invités à construire un plan d’action départemental à long terme (2022-2030), qui déclinerait le plan d’action national en fonction des caractéristiques, des besoins et des contraintes de leurs territoires. Ce plan de long terme ferait l’objet, comme au niveau national, d’une révision à mi-parcours. Il serait conçu en étroite coordination avec les exécutifs locaux. L’association à l’exercice des autres parties prenantes, dont les initiatives dans les territoires sont foisonnantes, serait assurée par la création d’un conseil territorial de la sécurité routière, pendant départemental du CNSR, qui, en dehors de sa saisine obligatoire sur le plan départemental de long terme et sa révision, pourrait être consulté à l’initiative du préfet, sur des sujets et selon un rythme qu’il lui appartiendrait de déterminer. Par souci de rationalité et d’économie de moyens, les compétences actuellement exercées dans les départements par la commission consultative des usagers de la route et la commission départementale de la sécurité routière seraient transférées au conseil territorial de la sécurité routière, et ces deux commissions disparaîtraient.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2897,7 +2818,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 \11. pour certaines mesures pour lesquelles l’adhésion des citoyens est déterminante, procéder à des expérimentations sur la base de l’article 37-1 de la Constitution (SG) ;
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 \12. placer la délégation à la sécurité routière sous l’autorité conjointe des ministres chargés de l’intérieur et des transports (SGG) ;
 
@@ -2918,7 +2838,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 ACC .................. Adaptative Cruise control ACO ................. Avis de contravention ADAS ............... Advanced driver assistance system ADF .................. Association des départements de France AEB .................. Autonomous emergency braking system AFITF ............... Agence de financement des infrastructures de transport de France AIS ................... Abbreviated injury scale ANTAI ............. Agence Nationale du traitement automatisé des infractions AOM ................. Autorité organisatrice de mobilité APAM .............. Auteur présumé d’accident mortel APER ................ Attestation de première éduction à la route ASR .................. Attestation de sécurité routière ASSR ................ Attestation scolaire de sécurité routière BAAC ............... Bulletin d’analyse des accidents BEPCASER ...... Brevet pour l’exercice de la profession d’enseignement de la conduite automobile et de la sécurité routière BOP .................. Budget opérationnel de programme CARSAT .......... Caisse d’assurance retraite et de la santé au travail CAS .................. Compte d’affectation spéciale CEE .................. Commission économique européenne CEESAR ........... Centre européen d’études de sécurité et d’analyse des risques CEREMA ......... Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement CESC ................ Comité d’éducation à la santé et à la citoyenneté CETE ................ Centre d’études techniques de l’équipement CFA .................. Centre de formation pour adulte
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 CGCL ............... Code général des collectivités locales CGDD ............... Commissariat général au développement durable CIADT .............. Comité interministériel d’aménagement et de développement des territoires CISR ................. Comité interministériel de la sécurité routière CNEN ............... Centre national d’évaluation des normes CNIR ................ Centre national d’information routière CNSR ............... Conseil national de sécurité routière CNT .................. Centre national de traitement CoTITA ............ Conférence technique interdépartementale des transports et de l’aménagement CRICR .............. Centre régional d’information et de coordination routière CRS .................. Compagnie républicaine de sécurité CRSA ............... Compagnie républicaine spécialisée dans la surveillance des autoroutes CSA .................. Contrôle sanction automatisé CSP ................... Catégorie socio professionnelle CTSR ................ Conseil territorial de sécurité routière DASEN ............. Directeur académique des services de l’éducation nationale DB .................... Direction du budget DDE .................. Direction départementale de l’équipement DDSP ................ Direction départementale de sécurité publique DDT .................. Direction départementale des territoires DGCL ............... Direction générale des collectivités locales DGE .................. Direction générale des entreprises DGEC ............... Direction générale de l’énergie et du climat DGESCO .......... Direction générale de l’enseignement scolaire DGGN .............. Direction générale de la gendarmerie nationale DGO ................. Document général d’orientation DGPN ............... Direction générale de la police nationale DGS .................. Direction générale de la santé DGTIM ............. Direction générale des infrastructures de transport et de la mer DIRECCTE ...... Direction régionale des entreprises, de la concurrence,
 
@@ -2933,7 +2852,6 @@ LISTE DES ABRÉVIATIONS
 DIR .................... Direction interdépartementale des routes DISR ................. Délégation interministérielle à la sécurité routière DPT .................. Document de politique transversale DRE .................. Direction régionale de l’équipement DSCR ............... Délégation à la sécurité et à la circulation routières DSR .................. Délégation à la sécurité routière EDR .................. Enregistreur de données EDSR ................ Escadron départemental de sécurité routière EPCI ................. Établissement public de coopération intercommunale EPLE ................ Établissement public local d’enseignement ESC ................... Electronic stability control ESR ................... Éducation à la sécurité routière ESRA ................ E-survey of road user’s attitude ETSC ................ European transport safety Council ETP ................... Équivalent temps plein ETPT ................ Équivalent temps plein travaillé FCS ................... Facteur clé de succès FIT .................... Forum international des transports FLAM ............... Facteurs liés aux accidents mortels FSI .................... Force de sécurité intérieure IDSR ................. Intervenant départemental de sécurité routière IFSTTAR .......... Institut français des sciences et technologies des transports et de l’aménagement et des réseaux IRTAD .............. International road traffic and accidents data bases LCA .................. Lane centering assist LDW ................. Lane departure warning LGV .................. Ligne à grande vitesse LKA .................. Lane keeping assist LOM ................. Loi d’orientation des mobilités LOPSI ............... Loi d’orientation et de programmation pour la sécurité intérieure LPB ................... Laboratoire de physiologie et de biomécanique LRL .................. Libertés et responsabilités locales MAIS ................ Maximum abbreviated injury scale MIF ................... Message d’infraction
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 ODSR ............... Observatoire départemental de la sécurité routière ONISR .............. Observatoire national de la sécurité routière ONU ................. Organisation des nations unies PCA .................. Post crash clinical analysis PDASR ............. Plan départemental d’action de sécurité routière PDCR ............... Plan départemental de contrôle routier PDU .................. Plan de déplacement urbain PERLE .............. Prévention et éduction routière au lycée, évaluation des actions PLF ................... Projet de loi de finances PIB .................... Produit intérieur brut RCB .................. Rationalisation de choix budgétaires RNIL ................. Route nationale d’intérêt local RPU .................. Résumé de passage aux urgence SAM ................. Sans accident mortel SAMU .............. Service d’aide médicale urgente SDIS ................. Service départemental d’incendie et de secours SGG .................. Secrétariat général du Gouvernement SGPI ................. Secrétariat général pour les investissements SMUR ............... Service médical d’urgence et de réanimation SNBC ............... Stratégie nationale bas carbone SNIT ................. Schéma national des infrastructures de transport TCSP ................ Transport collectif en site propre TDRF ................ Taux de disponibilité des radars fonctionnels TP ..................... Titre professionnel UMZ ................. Unité motorisée zonale UTAC ............... Unité technique de l’automobile, du motocycle et du cycle VMA ................. Vitesse maximale autorisée
 
@@ -2951,7 +2869,6 @@ ODSR ............... Observatoire départemental de la sécurité routière ONIS
 <!-- /sommaire -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 ### Annexe n° 1 : la méthodologie générale de l’évaluation
 
@@ -2964,7 +2881,6 @@ La politique de sécurité routière a été appréhendée de manière globale, 
 La pertinence compare les besoins servis par la politique publique de sécurité routière aux objectifs qui lui sont assignés. Une question évaluative principale guide ce travail : « Dans quelle mesure les priorités et les leviers d’action à l’œuvre depuis 2008 sont-ils adaptés aux objectifs poursuivis ? »
 
 <!-- p. 177 -->
-<!-- entete-page: ANNEXES 177 -->
 
 L’utilité rapporte les résultats aux besoins. Or, les besoins liés à la sécurité routière sont par nature très variée, puisqu’elle vise tant la sécurité des personnes, quels que soient leur âge et leurs modalités de déplacement, que la sécurité de l’approvisionnement des entreprises et de la distribution. Le choix a été fait de privilégier la sécurité des personnes.
 
@@ -2983,7 +2899,6 @@ La cohérence externe est également analysée, notamment en questionnant la pla
 Les impacts (outcomes) sont abordés sous l’angle des résultats globaux, et pas par la mesure des effets de chaque mesure prise. Cette approche globale est celle privilégiée par la majorité des pays européens qui ont des bons résultats en matière de sécurité routière. Une évaluation d’impact rigoureuse aurait nécessité de disposer d’une situation contrefactuelle, de sorte qu’une partie des usagers, ceux qui n’accèdent pas à la politique, aurait pu servir de point de repère pour juger des effets de cette dernière sur l’autre partie, ceux qui y accèdent. Dans le domaine de la sécurité routière, des telles comparaisons ne sont pas possibles. En réalité, les exemples donnés par d’autres pays de l’Union européenne le montrent, l’adhésion à la politique de sécurité routière est globale et privilégie les changements collectifs de comportements, qui de fait contribuent à la mise en œuvre effective de mesures ponctuelles.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 Enfin, la durabilité de la politique est appréciée en analysant les ressorts de son acceptabilité, de l’internalisation des règles qui la structurent, par les usagers. Les ateliers citoyens, comme l’analyse de sondages d’opinion, sous-tendent cette analyse.
 
@@ -3008,7 +2923,6 @@ L’application des principes retenus pour évaluer la politique de sécurité r
 3°) Une étude inédite mettant à contribution la DSR et recensant l’ensemble des mesures incluses dans les plans de sécurité routière depuis 2006, de leur mise en œuvre et de l’évaluation de leur impact
 
 <!-- p. 179 -->
-<!-- entete-page: ANNEXES 179 -->
 
 ###### 4°) Des études territoriales, selon trois modalités :
 
@@ -3021,7 +2935,6 @@ L’application des principes retenus pour évaluer la politique de sécurité r
 5°) Enfin, un parangonnage international destiné à comparer la politique menée en France à celles d’autres pays de l’Union européenne. Ont été examinés les cas du Royaume-Uni, des Pays-Bas, de la Suède, de l’Allemagne et de l’Espagne.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 ### Annexe n° 2 : la méthode d’analyse des mesures inscrites dans les plans de sécurité routière adoptés entre 2006 et 2019
 
@@ -3040,7 +2953,6 @@ Difficultés rencontrées et choix effectués
 1- Certains sujets ne sont présents qu’une fois dans les plans d’action, ce qui risquait de multiplier les rubriques d’analyse. Le choix a été fait de les identifier lorsque le sujet conservait un intérêt en 2018. Ainsi, l’action prioritaire « égalité territoriale » a été identifiée. En revanche, certains sujets ont été regroupés dans un ensemble plus large « autres ». C’est par exemple le cas de l’infraction de non-respect des bandes blanches incluse dans l’action prioritaire « autres infractions ».
 
 <!-- p. 181 -->
-<!-- entete-page: ANNEXES 181 -->
 
 2- L’énoncé de certaines mesures comprend plusieurs sous-mesures
 
@@ -3055,7 +2967,6 @@ Difficultés rencontrées et choix effectués
 6- Un manque de rigueur dans la définition des mesures des plans est parfois observé, certaines d’entre elles étant en réalité des déclarations d’intention. Le classement en « actions prioritaires » et « leviers prioritaires d’action » a été fondé sur les déclarations qui décrivaient les résultats attendus ou les intentions, au moment de la présentation de la mesure.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 Ainsi définie, la classification adoptée est présentée dans les tableaux ci-dessous :
 
@@ -3092,7 +3003,6 @@ Ainsi définie, la classification adoptée est présentée dans les tableaux ci-
 (1) N’ont été rangées sous le terme de communication que les mesures faisant référence à un plan de communication ou un action précise de communication. (2) Ne sont classées ici que les mesures qui ne pouvaient être classées dans un rubrique plus spécifique, telles que communication ou formation par exemple. (3) Ces mesures créent réglementairement de nouveaux droits ou de nouvelles obligations. Les mesures qui durcissent une réglementation existante (transformation d’une infraction de nature contraventionnelle en délit par exemple) ont été classées dans contrôle sanction.
 
 <!-- p. 183 -->
-<!-- entete-page: ANNEXES 183 -->
 
 ### Annexe n° 3 : les critères de choix des départements étudiés
 
@@ -3113,7 +3023,6 @@ Un bref retour sur la méthodologie utilisée par SOPRA-STERIA doit être tout d
 - tourisme (nombre de nuitées d’hôtels et de camping, pourcentage de résidences secondaires) ;
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 - parc de véhicules (nombre de véhicules légers, VU, PL, TC, pourcentage ménages équipés d’au moins un véhicule) ;
 - immatriculations (nombre de 2RM immatriculés par an par exemple) ;
@@ -3135,7 +3044,6 @@ Hormis le taux moyen de morts par million entre 2013 et 2017, les autres critèr
 Ainsi, il est préférable d’accorder un poids plus important au taux moyen de mort par million qui lui est exempt de ce défaut. Pour ce faire la maximisation de la distance intra-classe qui est à la base de la construction de nos dendrogrammes est pondérée par deux paramètres présentés ci-dessous.
 
 <!-- p. 185 -->
-<!-- entete-page: ANNEXES 185 -->
 
 Nous avons fait le choix pour la création du dendogramme d’accorder un poids de 0,75 à la distance entre chaque combinaison de département du taux moyen par million d’habitants en 2017, et un poids de 0,25 à la distance agrégée des autres critères de sécurité routière. Il est à noter que le poids de 0,75 confère à la variable « taux moyen par millions » un poids discriminant dans le choix des départements. L’algorithme du dendrogramme assemble les éléments qui lui sont soumis en raison de leur proximité. Or, nous nous intéressons à la dissimilarité des départements quant à leurs résultats de sécurité routière. Nous avons donc transformé la mesure de proximité en mesure d’éloignement en en prenant l’inverse. Le dendrogramme est alors appliqué sur cette distance modifiée.
 
@@ -3156,7 +3064,6 @@ Elle est par ailleurs caractérisée par peu de permis A1. Dans cette classe, le
 On peut voir que la population jeune est surreprésentée par rapport à la moyenne (tous les critères d’âge inférieur à 24 ans sont très au-dessus de la moyenne des autres classes et au contraire tous les critères d’âge supérieur à 55 ans sont très inférieurs à la moyenne des autres classes). Donc la classe 1 est caractérisée par une population plutôt jeune. Concernant l’emploi, les parts des agriculteurs, des artisans-commerçants et des retraités est plutôt en-dessous de la moyenne, en revanche la part de professions intermédiaires est plus élevée et la part des ouvriers est la plus élevée de toutes les classes. Donc la classe 1 est caractérisée par une population ouvrière ou de professions intermédiaires très importante.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ###### Schéma n° 4 : dendogramme de la classe 1
 
@@ -3167,7 +3074,6 @@ La comparaison de ces départements deux à deux nous mène à choisir l’Eure 
 ###### Départements choisis de la classe 1
 
 <!-- p. 187 -->
-<!-- entete-page: ANNEXES 187 -->
 
 <!-- tableau id=p187-t198 pages=187 -->
 - **Titre** : Tableau n° 18 : départements choisis de la classe 1
@@ -3194,7 +3100,6 @@ Les départements de la classe 2 sont caractérisés par une météo peu clémen
 Le nombre de permis passés est peu élevé (peut-être parce que la population de ces départements est peu élevée également et donc que le nombre de véhicules est peu élevé) et le pourcentage de permis A2 est minimal. La typologie des véhicules dans cette classe est caractérisée par une part de véhicules légers et de deux roues immatriculés basse, il y a beaucoup de véhicules utilitaires et de poids lourds. La part de transport en commun est au minimum ce qui explique en partie le pourcentage très élevé de ménage avec au moins 1 voiture.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 La population y est plutôt vieillissante avec un pourcentage de moins de 17 ans dans la moyenne des départements français mais avec des pourcentages d’habitants entre 18 et 54 ans bien en dessous de celle-ci et des pourcentages dans les plus de 55 ans en revanche plutôt élevés. La part des agriculteurs, des ouvriers et des retraités sont proches des maxima alors que la part des cadres et professions supérieures, des professions intermédiaires et des employés sont proches des minima ce qui explique le PIB peu élevé de ces départements.
 
@@ -3207,7 +3112,6 @@ Nous avons fait le choix de retenir la classe 2, et non pas la classe 1, car les
 Le schéma ci-dessous représente les distances maximales entre chaque département de la classe 2. Les départements les plus éloignés en terme de résultats de sécurité routière sont cote à cote. Leur distance relative s’apprécie en raison du segment vertical qui forme chaque fourchette horizontale. Par exemple, le Cher et l’Orne sont très distants, tandis que le Cher et Vaucluse sont beaucoup plus proches (le segment vertical les liant étant évidemment plus long).
 
 <!-- p. 189 -->
-<!-- entete-page: ANNEXES 189 -->
 
 ###### Schéma n° 5 : dendogramme de la classe 2
 
@@ -3232,7 +3136,6 @@ L’Yonne est identifiée dans notre modèle comme un département dangereux, il
 Les autres couples de départements mis en évidence dans le dendogramme ci-dessus sont aussi très distants, en revanche, ils ne présentent pas le même écart sur la variable discriminante de notre analyse : le taux de morts moyen par millions.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ###### Analyse de la classe 7
 
@@ -3251,7 +3154,6 @@ On peut voir que la consommation de carburant y est importante, ce qui correspon
 Le schéma suivant expose les distances maximales des combinaisons de départements de la classe 7, cette classe est plus simple à étudier au vu du peu de départements constituant ce groupe.
 
 <!-- p. 191 -->
-<!-- entete-page: ANNEXES 191 -->
 
 ###### Schéma n° 6 : dendogramme de la classe 7
 
@@ -3260,7 +3162,6 @@ Par ailleurs, l’analyse de cette classe a pour objectif secondaire d’identif
 Il est cependant important de relativiser nos interprétations concernant l’analyse comparative des métropoles : la distribution de l’activité économique, des catégories socio-professionnelles, du trafic routier, ainsi que d’autres variables ne sont pas prises en compte sur le territoire départemental et pourraient les différencier sensiblement.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 <!-- tableau id=p192-t198 pages=192 -->
 - **Titre** : Tableau n° 20 : départements au distance maximale de la classe 7
@@ -3279,7 +3180,6 @@ La tableau ci-dessus offre des comparaisons de résultats de sécurité routièr
 Les Bouches-du-Rhône avec la métropole de Marseille et ses alentours semblent plus meurtriers que la Gironde avec la métropole de Bordeaux. Les chiffres bruts relatifs au nombre total des accidents et des blessés est bien plus importants dans les Bouches-du-Rhône que dans la Gironde. Lorsque nous contrôlons par la population et les diverses politiques de sécurité routière, nous voyons que le département des Bouches-du-Rhône reste bien plus meurtriers (30 % supplémentaire dans les Bouches-du-Rhône du Taux moyen de morts par millions).
 
 <!-- p. 193 -->
-<!-- entete-page: ANNEXES 193 -->
 
 ### Annexe n° 4 : principales mesures de sécurité routière dans les pays de l’Union européenne
 
@@ -3319,7 +3219,6 @@ Les Bouches-du-Rhône avec la métropole de Marseille et ses alentours semblent 
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 ###### Le taux d'alcool autorisé au volant
 
@@ -3334,7 +3233,6 @@ Certains pays ont également instauré un taux d'alcoolémie inférieur pour les
 En Croatie, en Allemagne, en Italie, en Slovénie et en Lituanie, si l'alcool est habituellement toléré jusqu'à 0,5 g/l (0,4 g/l en Lituanie), il est formellement interdit pour les jeunes conducteurs.
 
 <!-- p. 195 -->
-<!-- entete-page: ANNEXES 195 -->
 
 ###### L’usage de substances psychoactives
 
@@ -3365,7 +3263,6 @@ La plupart des pays utilisent le système de permis à points : celui-ci impliqu
 D'autres pays ne devraient pas tarder à l'adopter, tel que la Suède. Contrairement à ce qui était prévu, la question du permis à points en Belgique est repoussée à 2021.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ### Annexe n° 5 : étude FLAM menée en partenariat avec le CEREMA sur l’accidentalité mortelle 2015 en France
 
@@ -3384,7 +3281,6 @@ Ce travail est organisé de la façon suivante : une première section fait un p
 [^156]: 156 Voir par NHTSA (2008), Otte et al. (2009) ou bien encore Dingus et al. (2016), pour ne citer que les articles focalisés sur l’Europe et les États-Unis. 157 Les principaux résultats, comme les diagrammes de Venn présentant les grandes familles de causes, sont identiques, mais des sous-catégories d’analyses peuvent présenter des écarts.
 
 <!-- p. 197 -->
-<!-- entete-page: ANNEXES 197 -->
 
 ###### A. Analyse de la littérature
 
@@ -3395,7 +3291,6 @@ Dans leur travail séminal, Treat et al. (1972, 1979) mettent en évidence la pr
 Quelques modulations à ce cadre tri-factoriel méritent d’être mentionnées.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 Najm et al. (2002) conduisent par exemple une étude de grande ampleur, analysant 992 000 accidents, en s’affranchissant de ce cadre pour lui préférer celui d’une grille d’analyse en 5 causes critiques (alcool + drogues, réaction inappropriée du conducteur, distraction, vitesse, délit de fuite) ; leur résultat met en évidence le rôle important de la vitesse dans l’accidentalité (environ 35 % des situations d’accidents sur autoroute contre 22,6 % hors autoroute).
 
@@ -3408,7 +3303,6 @@ On peut également citer des extensions du cadre tri-factoriel qui apparaît dan
 ###### Schéma n° 8 : part des facteurs dans l’accidentalité 2002-2005, Irlande, Risk Solutions
 
 <!-- p. 199 -->
-<!-- entete-page: ANNEXES 199 -->
 
 Quel que soit le cadre proposé, les résultats convergent vers la mise en exergue d’un rôle déterminant du comportement humain dans l’accidentalité grave, au rang duquel la vitesse, l’alcool, la prise de stupéfiants tiennent une place centrale. La méthodologie dans ces études n’est pas sophistiquée et consiste le plus souvent à s’en tenir à des tris à plat. En revanche, la sélection des échantillons, comme le travail sur les bases de données, sont conséquents.
 
@@ -3417,7 +3311,6 @@ Ces travaux doivent cependant être pris avec un peu de distance, comme l’indi
 [^159]: 159 Quand on s’affranchit d’une norme définie dans une loi ou un règlement, on commet une infraction, soumise à sanction. Quand la norme est dépourvue de portée juridique, les écarts à cette norme sont des erreurs sans être des infractions, et l’identification d’un comportement inapproprié est difficile.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ###### B. Description de la base de données et statistiques descriptives concernant l’accidentalité en France en 2015
 
@@ -3438,7 +3331,6 @@ Le CEREMA est gestionnaire du BAAC. Ce dernier est disponible via une base intit
 [^161]: 161 Tout accident corporel de la circulation routière connu des forces de l’ordre fait l’objet d’une fiche BAAC (Bulletin d’Analyse des Accidents Corporels) par les services de police ou de gendarmerie territorialement compétents.
 
 <!-- p. 201 -->
-<!-- entete-page: ANNEXES 201 -->
 
 Au total, 2 878 accidents mortels sont recensés dans FLAM sur les 3300 accidents mortels de l’année 2015. Cette perte d’environ 13 % des accidents s’expliquent notamment par divers facteurs :
 
@@ -3481,7 +3373,6 @@ Il convient toutefois de noter que la base est encore en cours de consolidation 
 Le tableau n° 21 présente une ventilation des décès de 2015 selon la catégorie d’usager et leur sexe. La mortalité routière est trois fois plus élevée pour les hommes que pour les femmes (près de 15 fois supérieure pour ce qui est des 2RM) ; le seul cas où plus de femmes que d’hommes meurent se trouve dans la catégorie des passagers.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 <!-- tableau id=p202-t210 pages=202 -->
 - **Titre** : Tableau n° 21 : catégorisation des personnes décédées en 2015 sur le territoire français
@@ -3517,7 +3408,6 @@ Un premier développement empirique est dédié à la mise en évidence de quelq
 [^162]: 162 Une observation ne donne pas le sexe de la personne décédée, ce qui explique le décalage 3113 vs. 3114 dans d’autres tableaux.
 
 <!-- p. 203 -->
-<!-- entete-page: ANNEXES 203 -->
 
 ###### Analyse de l’âge et de l’ancienneté : meurt-on vraiment jeune et inexpérimenté ?
 
@@ -3532,7 +3422,6 @@ Dans le graphique ci-dessous, la médiane s’établit à 38 ans (50% des conduc
 [^163]: 163 La base indique un nombre très limité de conducteurs âgés de 14 à 17 ans inclus (26 sur 1 280 observations, soit 2% de l’échantillon), ce qui ne paraît pas compatible avec la détention d’un de ces permis de conduire : ces observations ont été écartées de l’analyse. 164 La médiane dans les deux cas est située très « à gauche » de la fonction de répartition. Positionnée au centre du graphique, aucune conclusion sur l’âge et l’ancienneté n’auraient pu être tirées.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 ###### Graphique n° 19 : ancienneté du permis de conduire des conducteurs décédés
 
@@ -3543,7 +3432,6 @@ Deux effets sont donc clairement à l’œuvre165 : l’âge des conducteurs et 
 [^165]: 165 On notera que l’analyse porte sur un sous-échantillon de la population considérée, certains conducteurs de véhicules spécifiques n’ayant pas besoin de permis de conduire. En fonction des critères de définition du périmètre retenu, les résultats peuvent varier.
 
 <!-- p. 205 -->
-<!-- entete-page: ANNEXES 205 -->
 
 ###### Les lieux des accidents mortels :
 
@@ -3568,12 +3456,10 @@ Les différences entre la carte n° 2 et la carte n° 3 permettent de nuancer no
 [^166]: 166 Les déplacements urbains se font à une vitesse réduite et les contrôles sont plus fréquents. Un trafic dense peut impliquer des incitations positives sur le comportement des conducteurs.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ###### Carte n° 2 : ratio d’accidentalité
 
 <!-- p. 207 -->
-<!-- entete-page: ANNEXES 207 -->
 
 ###### Carte n° 3 : ratio de mortalité
 
@@ -3586,7 +3472,6 @@ La variable « personnes décédées » regroupe les personnes conduisant un vé
 Le tableau n° 22 ci-dessous propose une analyse détaillée des décès en 2015 sur le territoire français en fonction du type de route dominant.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 <!-- tableau id=p208-t198 pages=208 -->
 - **Titre** : Tableau n° 22 : mortalité par type de voies
@@ -3617,7 +3502,6 @@ En % du milieu : la part des personnes décédés dans la population des piéton
 L’analyse brute de cette table de données nous permet d’identifier que le nombre total de décès est supérieur hors agglomération (environ 74%) qu’en agglomération (environ 26%). Une lecture par milieu fait ressortir, comme attendu, la dangerosité des zones urbaines pour les piétons (environ 63% des décès pour cette catégorie d’usagers en ville).
 
 <!-- p. 209 -->
-<!-- entete-page: ANNEXES 209 -->
 
 <!-- tableau id=p209-t198 pages=209 -->
 - **Titre** : Tableau n° 23 : accidentalité mortelle, en/hors agglomération
@@ -3647,7 +3531,6 @@ L’analyse de la base, détaillée en addendum 2, met en évidence qu’on meur
 La mortalité hors intersections y est respectivement de 8.5% pour les piétons et de 71% pour les personnes dans un véhicule. Les intersections sont également très dangereuses (15.5% des décès tous usagers). Les piétons sont plus largement exposés hors intersections (67% des décès de cette catégorie).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 <!-- tableau id=p210-t198 pages=210 -->
 - **Titre** : Tableau n° 24 : accidentalité mortelle, intersection/hors intersection
@@ -3677,7 +3560,6 @@ Celle-ci est conduite en deux temps : tout d’abord, les chiffres bruts mettent
 L’analyse brute fournit des résultats ininterprétables d’un point de vue probabiliste. Nous souhaitons comme dans la dernière analyse trouver un dénominateur commun qui nous permettrait de fournit une analyse comparative.
 
 <!-- p. 211 -->
-<!-- entete-page: ANNEXES 211 -->
 
 <!-- tableau id=p211-t210 pages=211 -->
 - **Titre** : Tableau n° 25 : personnes impliquées dans un accident mortel de la circulation par catégorie de véhicules
@@ -3700,7 +3582,6 @@ L’analyse brute fournit des résultats ininterprétables d’un point de vue p
 Il est important de préciser que cette analyse ne tient pas compte du nombre de km parcouru ni du type de déplacement de ces véhicules.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 <!-- tableau id=p212-t210 pages=212 -->
 - **Titre** : Tableau n° 26 : étapes de construction du score de dangerosité relative (normé par le parc de véhicules motorisés en France)
@@ -3732,7 +3613,6 @@ Il est cependant nécessaire de souligner que les distances moyennes parcourues 
 En reprenant la même logique que précédemment, on estime le nombre de km total parcouru par les motos et les automobiles (respectivement 5,3 Md km contre 422,5 Md km), soit respectivement 1,24 % des déplacements vs. 98,76 %). Il vient que le risque relatif des motos par rapport aux véhicules légers est, dans ce cadre, de l’ordre de 13,5 (à comparer avec l’indice précédemment calculé de 3,17 sur la base du nombre de véhicules).
 
 <!-- p. 213 -->
-<!-- entete-page: ANNEXES 213 -->
 
 ###### Attitude au volant, quelques repères
 
@@ -3749,7 +3629,6 @@ La fréquence de la présence d’alcool dans l’accidentalité mortelle est im
 Une analyse de la distribution des âges des personnes ayant ou non de l’alcool dans le sang est présentée dans le graphique n° 22. L’alcool est davantage présent chez les conducteurs dont l’âge est compris entre 18 à 27 ans. La distribution de l’âge est plus étalée concernant les conducteurs non alcoolisés. Cela signifie, en première intuition, que chez les jeunes, population à risque, la consommation d’alcool est probablement un facteur aggravant. Ainsi les effets alcool et âge se mélangent.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 ###### Graphique n° 22 : densité nombre de morts / âge
 
@@ -3758,7 +3637,6 @@ Une analyse de la distribution des âges des personnes ayant ou non de l’alcoo
 Le graphique n° 23 permet de visualiser la distribution sous forme de boîte à moustache. Celles-ci confirment la concentration des jeunes avec présence d’alcool dans le sang : la médiane s’établit à 34 ans (50% de la population ayant de l’alcool dans le sang et impliquée dans un accident mortel a entre 14 et 34 ans), tandis que la médiane dans l’autre groupe s’établit à 43 ans.
 
 <!-- p. 215 -->
-<!-- entete-page: ANNEXES 215 -->
 
 ###### La prise de stupéfiants
 
@@ -3775,14 +3653,12 @@ Le graphique n° 26, sous forme d’une boîte à moustache, vient confirmer cet
 [^167]: 167 Certains de ces conducteurs n’ont pas pu être testés aux narcotiques. 168 Certains conducteurs ont été retirés de notre analyse à cause du manque d’information sur la présence ou non de stupéfiants.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 ###### Graphique n° 25 : densité nombre de morts / âge
 
 ###### Graphique n° 26 : boîte à moustaches sur ces distributions
 
 <!-- p. 217 -->
-<!-- entete-page: ANNEXES 217 -->
 
 ###### Les distracteurs au volant
 
@@ -3799,14 +3675,12 @@ Le lien entre la présence de distracteurs et l’âge reprend nos dernières co
 On retrouve ces résultats dans la distribution qui est bien plus étalée pour les personnes impliquées dans un accident mortel sans avoir été distrait, comparativement au groupe des personnes distraites (cf. graphique n° 28). La médiane dans le graphique n° 29, montre que 50% des personnes n’ayant pas été distraites avaient un âge compris entre 14 ans et 48 ans, tandis que les personnes ayant été distraites avaient un âge compris entre 14 ans et 34 ans.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 ###### Graphique n° 28 : densité nombre de morts / âge
 
 ###### Graphique n° 29 : boîte à moustaches sur ces distributions
 
 <!-- p. 219 -->
-<!-- entete-page: ANNEXES 219 -->
 
 ###### C. Déterminants de l’accidentalité : une analyse des facteurs prépondérants
 
@@ -3853,7 +3727,6 @@ Ces 16 APAM sont :
 - cause indéterminée (aucune cause claire APAM)
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 Les APAM sont mis de côté dans l’analyse car redondant avec les facteurs. L’objectif était uniquement de déterminer quelles sont les causes liées à l’auteur de l’accident.
 
@@ -3883,7 +3756,6 @@ La lecture de ce tableau montre la similarité du taux de facteur humain dans le
 Le facteur véhicule, quant à lui, apparaît plus présent dans FLAM que dans Treat and al. (environ 20% contre 12,6%).
 
 <!-- p. 221 -->
-<!-- entete-page: ANNEXES 221 -->
 
 ###### Les combinaisons de facteurs
 
@@ -3912,7 +3784,6 @@ Les accidents où seuls des facteurs humains sont impliqués représentent près
 [^169]: 169 Notamment le facteur « I », 0%
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 Le schéma n° 9 présente un graphique de Venn qui met en évidence la prépondérance du facteur humain dans les causes des accidents mortels.
 
@@ -3921,7 +3792,6 @@ Le schéma n° 9 présente un graphique de Venn qui met en évidence la prépond
 Il est opportun de rappeler que les causes d’un accident mortel sont multifactorielles dans 90% des cas. Un accident peut cumuler jusqu’à 15 causes. En moyenne 3,7 causes sont mises en évidence dans un accident mortel. Le tableau n° 30 ci-après détaille le nombre d’accidents mortels en fonction du nombre de causes cumulé.
 
 <!-- p. 223 -->
-<!-- entete-page: ANNEXES 223 -->
 
 <!-- tableau id=p223-t222 pages=223 -->
 - **Titre** : Tableau n° 30 : nombre de facteurs globaux par accident mortel issu de la base FLAM (52,4% des accidents mortels impliquent 1, 2 ou 3 causes cumulées)
@@ -3943,7 +3813,6 @@ La ventilation de ces familles de facteurs par milieu met en évidence de façon
 Si on s’attarde sur les 10 facteurs qui reviennent le plus on observe que 8 d’entre eux relèvent de la catégorie « comportement (« H »), le 9ème et le 10ème relevant respectivement des catégories « C » et « I ».
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 <!-- tableau id=p224-t210 pages=224 -->
 - **Titre** : Tableau n° 31 : dix facteurs les plus présents dans la base FLAM, toutes familles confondues
@@ -3965,7 +3834,6 @@ Si on s’attarde sur les 10 facteurs qui reviennent le plus on observe que 8 d�
 Quel que soit le facteur, ceux ayant trait au véhicule ne sont présents qu’au maximum dans 1,9 % des accidents mortels.
 
 <!-- p. 225 -->
-<!-- entete-page: ANNEXES 225 -->
 
 <!-- tableau id=p225-t210 pages=225 -->
 - **Titre** : Tableau n° 32 : détail par famille de facteurs des causes les plus souvent relevées
@@ -3986,7 +3854,6 @@ Pour rappel les trois plus importants par ordre décroissant :
 - Conditions de circulation : (mauvaise adéquation de l'infrastructure), éblouissement, météo dégradée, visibilité.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 ###### Les facteurs certains versus potentiels
 
@@ -3999,7 +3866,6 @@ La comparaison des trois diagrammes de Venn (figurant en rouge, bleu et vert) pe
 Facteurs certains
 
 <!-- p. 227 -->
-<!-- entete-page: ANNEXES 227 -->
 
 Facteurs probables
 
@@ -4018,12 +3884,10 @@ Cas 2 : Seul un ou n véhicules légers sont impliqués, à l’exclusion de tou
 Les facteurs globaux ressortent à des niveaux comparables à ceux obtenus sur l’ensemble de la base. Seul le facteur véhicule s’écarte de plus d’un point par rapport à sa fréquence de référence obtenue sur la base FLAM complète (17 % dans ce cas, contre 20 % dans le cas global). Peut-être faut-il y voir un effet du contrôle technique obligatoire.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 ###### Schéma n° 11 : diagrammes de Venn pour la composition des facteurs, tous facteurs, certains et probables, base FLAM réduite aux accidents où 1 véhicule léger au moins est impliqué
 
 <!-- p. 229 -->
-<!-- entete-page: ANNEXES 229 -->
 
 Les facteurs certains et probables sont quasi identiques dans le Cas 1 et pour l’analyse globale bien que de valeur légèrement inférieure ou égale (ce qui corrobore le résultat précédent).
 
@@ -4032,7 +3896,6 @@ Les facteurs certains et probables sont quasi identiques dans le Cas 1 et pour l
 Le schéma n° 12 confirme bien l’intuition identifiée précédemment (schéma n° 11). Le facteur véhicule est en net retrait (11%) sur ce sous ensemble d’accidents n’impliquant que des véhicules légers ce qui suggère effectivement que ces derniers sont plus sûrs que les autres (soit en raison de l’ancienneté moindre du parc ou en raison du contrôle technique obligatoire).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 ###### Schéma n° 12 : diagrammes de Venn pour la composition des facteurs, certains et probables, base FLAM réduite aux accidents où seuls des véhicules légers sont impliqués
 
@@ -4041,7 +3904,6 @@ Facteurs certains
 Facteurs probables
 
 <!-- p. 231 -->
-<!-- entete-page: ANNEXES 231 -->
 
 La distinction facteurs certains facteurs probables n’apporte pas vraiment d’élément nouveau.
 
@@ -4068,7 +3930,6 @@ Pour rappel, parmi eux, les trois plus importants par ordre décroissant :
 - Conditions de circulation : éblouissement, météo dégradée, visibilité
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 ###### Cas 2 :
 
@@ -4083,7 +3944,6 @@ Pour rappel, parmi eux, les trois plus importants par ordre décroissant :
 ###### Graphique n° 32 : décomposition des facteurs par famille, base FLAM limitée au Cas 1 ; dans le sens des aiguilles d’une montre, en partant du premier cadrant en haut à droite, H, V, I, C
 
 <!-- p. 233 -->
-<!-- entete-page: ANNEXES 233 -->
 
 ###### Graphique n° 33 : décomposition des facteurs par famille, base FLAM limitée au Cas 2 ; dans le sens des aiguilles d’une montre, en partant du premier cadrant en haut à droite, H, V, I, C
 
@@ -4094,7 +3954,6 @@ L’accident mortel frappe les véhicules légers dans des conditions de trafic 
 ###### Graphique n° 34 : conditions de trafic, base FLAM filtrée selon le Cas 1 ou le Cas 2
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Les accidents ont tendance à survenir plutôt en fin de semaine et sur la plage 12h-18h. Pour ce qui est du Cas 2 particulièrement, on note une accidentalité nocturne élevée les vendredis et samedis.
 
@@ -4107,7 +3966,6 @@ Les accidents mortels ne concernant que les véhicules légers se répartissent 
 Enfin, pour ce qui relève des conditions météorologiques, si l’écrasante majorité des accidents mortels a lieu sous des conditions atmosphériques clémentes, la légère supériorité du pourcentage d’accidents affectant les véhicules légers seuls par temps de pluie pourrait s’expliquer par la moindre présence de 2RM sur les routes dans ces conditions.
 
 <!-- p. 235 -->
-<!-- entete-page: ANNEXES 235 -->
 
 ###### Graphique n° 37 : conditions atmosphériques, base FLAM filtrée selon le Cas 1 ou le Cas 2
 
@@ -4116,7 +3974,6 @@ Enfin, pour ce qui relève des conditions météorologiques, si l’écrasante m
 La distribution des âges des personnes impliquées dans un accident mortel concernant les véhicules légers est fortement déséquilibrée : les jeunes payent évidemment un fort tribu à la route. Les hommes, dans le cas 2, ont un âge moyen inférieur de 3,5 ans environ à celui des femmes impliquées. Cette observation s’explique probablement par le caractère plus riscophile des jeunes hommes par rapport aux jeunes femmes.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 ###### Graphique n° 38 : âge et sexe des accidentés, base FLAM filtrée selon le Cas 1 ou le Cas 2
 
@@ -4125,7 +3982,6 @@ La relative surreprésentation des jeunes dans les accidents mortels impliquant 
 ###### Graphique n° 39 : ancienneté du permis de conduire, base FLAM filtrée selon le Cas 1 ou le Cas 2
 
 <!-- p. 237 -->
-<!-- entete-page: ANNEXES 237 -->
 
 ###### Conclusion
 
@@ -4140,7 +3996,6 @@ Pour ce qui est des infrastructures, trois facteurs sont très présents dans la
 Enfin le facteur véhicule paraît très lié aux près de 750 décès pour les 2RM par an : c’est la faible visibilité de ceux-ci, comme leur puissance, qui est mise en cause. L’état des pneumatiques est également souvent mis en cause. Or, quand on restreint cette analyse aux seuls véhicules légers, il apparaît clairement que la famille « V » est moins signalée dans les statistiques que quand on analyse la base dans sa globalité (7 % pour les seuls véhicules légers, contre 20% pour la base globale ; pour mémoire, Treat et al. 12,6 %).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 La dangerosité des 2RM est également révélée par quelques chiffres simples, qui mériteraient d’être affinés, mais dont le sens est cohérent avec les connaissances disponibles : les 2RM de plus de 125 cm3 représentent 4% des véhicules sur les routes mais près de 13 % des morts. Si on reprend ces chiffres en incluant le kilométrage moyen de chaque type de véhicule, le constat est sans appel, le rapport de dangerosité des 2RM par rapport aux véhicules légers étant quasiment de 14 pour 1.
 
@@ -4149,7 +4004,6 @@ Les jeunes et les jeunes permis payent un lourd tribut à la route (bien qu’un
 Enfin, les routes secondaires totalisent le plus de mort (c’est également le réseau le plus grand), l’accidentalité mortelle se rencontrant pour près des ¾ hors agglomération. Le risque piéton, de façon attendue, est quant à lui nettement présent en agglomération (26 % des décédés). De façon plus inattendue peut-être, on rappellera enfin que la mortalité sur les voies de circulation est présente de façon massive hors intersection (près de 80 % des cas), bien que cette situation soit moins contrastée pour les piétons qui trouvent la mort aux croisement des voies dans près de 30 % des cas.
 
 <!-- p. 239 -->
-<!-- entete-page: ANNEXES 239 -->
 
 <!-- tableau id=p239-t154 pages=239 -->
 |  |
@@ -4172,7 +4026,6 @@ Rolison Jonathan J., Shirley Regev, Salissou Moutari, Aidan Feeney (2018), What 
 Treat J.R., Tumbas N.S., McDonald S.T., Shinar D., Hume R.D., Mayer R.E, Stansifer R.L., Castellan N.J. (1979), Tri-level study of the causes of traffic accidents, executive summary, Institute of public health safety working paper, Indiana University.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 Treat, J.R., Joscelyn, K.B. (1971), A Study to Determine the Relationship Between Vehicle Defects and Crashes. Mimeo, Indiana University, Bloomington IN.
 
@@ -4181,7 +4034,6 @@ U.S. Department of Transportation (2008), National Motor Vehicle Crash Causation
 Vogel L., C.J. Bester (2005), A Relationship Between Accident Types And Causes, Proceedings of the 24 Southern African Transport Conference (SATC).
 
 <!-- p. 241 -->
-<!-- entete-page: ANNEXES 241 -->
 
 <!-- tableau id=p241-t198 pages=241 -->
 - **Titre** : Tableau n° 33 : addendum 1 : mortalité selon le type de voies
@@ -4229,7 +4081,6 @@ Vogel L., C.J. Bester (2005), A Relationship Between Accident Types And Causes, 
 La table détaillée ci-dessus apporte une analyse plus précise des situations à risque en France. Les accidents hors intersection occupent une place prépondérante dans les accidents français (80%). Cette base de données distingue les conducteurs, passagers, piétons. Elle prend en compte aussi de manière plus précise les différentes situations résumées précédemment.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 ### Annexe n° 6 : étude sur l’effectivité de la politique de contrôle sanction automatisée menée sur les données de l’ANTAI
 
@@ -4246,7 +4097,6 @@ L’article est organisé de la façon suivante. Dans une première partie, nous
 [^170]: 170 Le risque de collision augmente avec la vitesse moyenne en fonction d'une puissance ou d'une loi exponentielle (ceci est encore discuté, voir par exemple Stipdonk 2019). 171 Arrêté du 27 octobre 2003 portant création du système de contrôle sanction automatisé.
 
 <!-- p. 243 -->
-<!-- entete-page: ANNEXES 243 -->
 
 ###### A. Bases conceptuelles pour l’étude
 
@@ -4266,7 +4116,6 @@ Nous cherchons précisément à établir les faits suivants :
 On remarquera que nous ne nous intéressons pas à la vitesse moyenne observée sur ces réseaux, que nous ne sommes pas en mesure d’établir avec les données dont nous disposons, mais bien des excès de vitesse, c’est-à-dire à la violation d’une règle de droit établie dans l’intérêt de tous. Nous en faisons donc le marqueur de l’acceptation sociale de la norme.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 Cela implique donc :
 
@@ -4285,7 +4134,6 @@ une fois relevées les dossiers d’infractions (DIF), c’est-à-dire la mesure
 - de travailler sur des fenêtres temporelles adaptées à notre objectif : on retient ici deux plages de 6 mois pour servir de base « avant » l’épisode, 10/2016-03/2017 (avant_1) et 10/2017-03/2018 (avant_2). L’épisode est quant à lui circonscrit sur la période 10/2018-03/2019 (pendant). Nous avons choisi de réduire la taille des fenêtre « avant » à six mois, bien que nous disposions des données sur toute l’année, de façon à capturer sur un intervalle de temps de même ampleur et positionné de façon identique à la période « pendant », des éléments influençant le trafic routier de façon similaire (conditions atmosphériques, ensoleillement, périodes de vacances etc.).
 
 <!-- p. 245 -->
-<!-- entete-page: ANNEXES 245 -->
 
 - pour les différentes études prévues (globale ou par type de route), d’analyser le nombre et l’ampleur des excès de vitesse constatés pour les groupes tests et témoin. Une étude par différence de différences est mise en œuvre pour contrôler les évolutions endogènes qui se seraient produites en absence du choc « gilet jaunes », autant que possible.
 
@@ -4326,7 +4174,6 @@ Nous disposons de l’intégralité des années 2016 à 2018, et des 6 premiers 
 La base de l’ONISR est celle du BAAC consolidé.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 Parmi les nombreuses informations qui y figurent, on dispose des :
 
@@ -4351,7 +4198,6 @@ On s’intéresse donc tout naturellement à la corrélation entre ces deux vari
 L’estimation de la forme réduite du modèle est exécutée sur les dates allant de janvier 2016 à mars 2019, la variable prise en compte dans l’analyse réduite est le taux de disponibilité des radars. On peut s’interroger sur les variables pouvant éventuellement affecter à la fois la disponibilité des radars et les excès de vitesse moyens. Par exemple, l’épisode critique gilets jaunes, l’incivisme « ordinaire », les déficiences techniques aléatoires affectent la disponibilité des radars et leur covariance avec cette dernière est très probablement négative. Il n’en va probablement pas de même pour ces variables (ainsi que pour d’autres, comme la consommation d’alcool et de stupéfiants) et les excès de vitesse pour lesquelles la covariance est certainement positive.
 
 <!-- p. 247 -->
-<!-- entete-page: ANNEXES 247 -->
 
 Ainsi, par construction l’estimateur 𝛽 des modèles 1 et 2 (infra) est très probablement sous-estimé.
 
@@ -4362,7 +4208,6 @@ Ces variables ne sont pas distribuées normalement, et aucune d’entre elles ne
 Dès lors, nous estimons un taux de corrélation non paramétrique en utilisant la statistique de Spearman. Sa valeur est négative comme attendu ( 0,46) et statistiquement significative. En bleu sont reportés les couples disponibilité - excès de vitesse pendant la crise des gilets jaunes, en noir, avant.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 ###### Graphique n° 41 : association entre les variables « disponibilité » et « excès »
 
@@ -4379,7 +4224,6 @@ La même analyse est conduite en taux de variation pour faire apparaître une é
 ln (𝑌)𝑖,𝑘= 𝛼+ 𝛽 ln (𝐹𝑖,𝑘) + 𝜖𝑖,𝑘  (Modèle 2)
 
 <!-- p. 249 -->
-<!-- entete-page: ANNEXES 249 -->
 
 <!-- tableau id=p249-t198 pages=249 -->
 - **Titre** : Tableau n° 35 : résultats de l’estimation des modèles 1 et 2
@@ -4406,7 +4250,6 @@ C’est une analyse délicate car la crise sociale a pu avoir au moins deux effe
 À cet effet, nous distinguons deux périodes, la première s’étendant de janvier 2016 à octobre 2018 (dite période « avant gilets jaunes »), la seconde couvrant les mois de novembre 2018 à mars 2019 (dite période « pendant gilets jaunes »). La relation observée entre la disponibilité des radars et les excès de vitesse moyens est-elle similaire sur ces deux périodes ? Si on observe une dissimilarité, on sera fondé à étudier plus avant l’impact spécifique de la crise des gilets jaunes sur les excès de vitesse. Pour autant, les forces à l’œuvre avant la crise n’ont aucune raison de ne pas être présente durant la crise sans être pour autant exclusives d’autres facteurs qui se manifesteraient durant l’épisode critique.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 Nous commençons par tester une éventuelle rupture de la relation excès de vitesse / disponibilité des radars à l’occasion de la crise des GJ à l’aide du test de Chow. Celui-ci permet de comparer les estimations de la régression entre deux sous-groupes. L’hypothèse nulle est l’égalité de tous les coefficients estimés. On travaille ici sur des fenêtres de 6 mois allant d’octobre à mars pour les années 2016-2017 (fenêtre 1, avant 1), 2017-2018 (fenêtre 2, avant 2) et 2018-2019 (fenêtre 3, pendant) afin de contrer le phénomène de saisonnalité et d’éviter de travailler sur des données de panel.
 
@@ -4419,7 +4262,6 @@ On pose maintenant un modèle pour expliquer les excès de vitesse moyens sur l�
 𝑌𝑖,𝑘= 𝛼𝑖+ 𝛽𝑖 𝑇𝑅𝐷𝐹𝑖+ 𝛿𝑖,𝑘𝐷𝑖,𝑘+ 𝜃𝑖𝑇𝐷𝑅𝐹𝑖,𝑘× 𝐷𝑖,𝑘+ 𝜖𝑖,𝑘 (Modèle 4, 39 mois)
 
 <!-- p. 251 -->
-<!-- entete-page: ANNEXES 251 -->
 
 <!-- tableau id=p251-t198 pages=251 -->
 - **Titre** : Tableau n° 36 : analyse économétrique, modèles 3 et 4
@@ -4446,7 +4288,6 @@ Le coefficient pour la variable TDRF (β = -11,11 en arrondissant) indique l’e
 Donc, sur la fenêtre temporelle « avant », la variation du TDRF est associée à une augmentation de l’excès de vitesse moyen de -11,11.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 Le coefficient pour le terme d’interaction (θ = 4,83) représente la différence de l’effet du TDRF sur les excès de vitesse « avant » la période critique en référence à celui observé « pendant » cette dernière. Durant l’épisode critique, l’effet du TDRF sur les excès de vitesse est donc (-11,11+4.83) soit -6,28.
 
@@ -4461,7 +4302,6 @@ Pour aller plus loin dans l’analyse, on tente maintenant d’observer le compo
 Le travail s’attache maintenant à calculer la disponibilité standard des radars en dehors de la période critique. On travaille sur toutes les voies au niveau d’un département pour rechercher un point de repère que nous appellerons « le taux de disponibilité des radars fonctionnels » (TDRF). Aucun radar ne permet une transformation à 100% des DIF en ACO. Parfois la plaque est illisible, parfois on ne peut attribuer l’infraction à un véhicule spécifique lorsqu’ils sont plusieurs à apparaître sur un cliché, parfois l’équipement est simplement défectueux.
 
 <!-- p. 253 -->
-<!-- entete-page: ANNEXES 253 -->
 
 ###### Graphique n° 42 : histogramme sur 2 fois 6 mois (Avant)
 
@@ -4470,7 +4310,6 @@ Pour les 94 départements étudiés, le taux de transformation s’étende de 51
 Cette disponibilité moyenne des équipements présente une certaine volatilité (intra départementale). Cette dernière est donc établie sur 12 mois (deux fenêtre des 6 mois, avant). Celle-ci s’établit entre 1.54% et 8.88%, sa moyenne étant de 4,06 . Le nombre d’observations dont nous disposons ne permet pas de tester avec une puissance satisfaisante si la distribution, par département, de la disponibilité des radars suit une loi normale. On peut supposer que cette dernière étant le fait d’une combinaison de hasards indépendants, le théorème central limite pourrait s’appliquer. Si tel était bien le cas, en retenant les variables centrales, cela voudrait dire que la disponibilité des radars en période standard suivrait une 𝒩(0.655,0.0406). Dans 95% des cas, un radar aurait ainsi une disponibilité comprise entre 57,5 % et 73,5 % ce qui est cohérent avec la fonction de répartition empirique que nous obtenons sur la totalité des observations sur la période de référence (valeur du quantile à 2,5 % = 52,91 %, valeur du quantile à 97,5 % = 78,06 % ; un test de normalité de Shapiro ne permet pas par ailleurs de rejeter l’hypothèse nulle d’absence de normalité de la distribution de cette disponibilité, la p.value étant de 43,8 %).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 ###### Graphique n° 43 : fonction de répartition sur 2 fois 6 mois (Avant)
 
@@ -4483,7 +4322,6 @@ La même analyse est conduite pour la période de test. Le taux moyen de transfo
 On adapte maintenant le graphique n° 44 en y incluant le taux de transformation moyen dans la fenêtre critique, par département (triangles rouges).
 
 <!-- p. 255 -->
-<!-- entete-page: ANNEXES 255 -->
 
 ###### Graphique n° 45 : taux moyen de transformation moyen observé sur chaque fenêtre de 6 mois (Avant et Pendant)
 
@@ -4492,7 +4330,6 @@ L’effet visuel est très clair : la dégradation des radars a entrainé, dans 
 Pour la sélection des groupes test et témoins nous procédons à ce stade de l’analyse, à un filtrage qui écarte les départements pour lesquels la volatilité du taux de transformation ACO/DIF en dehors de la période critique est trop importante pour identifier un effet « gilet jaunes » sans ambiguïté.  Par exemple, on voit que le département 65 présente une volatilité importante de son taux de transformation entre les deux fenêtres précédant la période critique. On pourrait l’identifier comme un département « témoin » car l’attrition observée durant la période critique paraît faible. Cependant, la forte volatilité qui caractérise ce département nous empêche de nous prononcer sur le niveau normal de transformation qui y prévaut (deux mesures divergentes). L’attrition qui serait liée au seul phénomène « gilet-jaunes » y est difficilement appréciable puisque justement la mesure de la disponibilité des radars durant cette période n’est pas différente de celle qui prévalait 12 mois avant, mais bien différente de celle qui prévalait 24 mois avant. Autrement dit, ce département connaît une attrition exogène au seul phénomène gilets jaunes. Il doit donc être écarté de notre raisonnement.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 Or, ce département n’est pas le seul en cause. Pour les identifier, nous avons calculé les valeurs centrales et de dispersion de la variable « attrition du taux de transformation » entre les deux premières fenêtres temporelles (hors gilets jaunes) sur les 94 départements français. Cette variable est distribuée normalement. Le test de Shapiro ne permet pas de rejeter l’hypothèse nulle de normalité (p.value = 0.22801).
 
@@ -4503,7 +4340,6 @@ Or, ce département n’est pas le seul en cause. Pour les identifier, nous avon
 La même méthode est ensuite utilisée en s’intéressant à la variation du nombre de radars disponibles dans un département. À cet effet, nous identifions chaque mois les équipements qui ouvrent au moins un DIF. Leur nombre peut varier en raison de l’indisponibilité technique d’un équipement (détruit, nouvel équipement installé, durablement hors-service…). Ici également on peut calculer la variation de ce nombre d’équipement fonctionnel, par département, d’un mois sur l’autre (ce que nous appelons le taux de croissance des équipements fonctionnels ou TCEF). Nous faisons ce calcul pour les trois fenêtres temporelles précédemment décrites. Les résultats sont proposés dans le graphique 8 (triangles bleus, TCEF par département pour chacune des deux fenêtres temporelles avant l’épisode critique, point violet, leur moyenne ; triangle rouge, TCEF par département pendant l’épisode critique).
 
 <!-- p. 257 -->
-<!-- entete-page: ANNEXES 257 -->
 
 ###### Graphique n° 47 : histogramme sur 2 fois 6 mois (Avant / Pendant)
 
@@ -4512,7 +4348,6 @@ La même méthode est ensuite utilisée en s’intéressant à la variation du n
 ###### Graphique n° 49 : évolution de la moyenne des variations en % du nombre d'équipements techniques aptes à envoyer au moins 1 DIF par mois avant l'épisode critique (triangles bleus et gris) et pendant l'épisode critique (triangles rouges) par département
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 Comme précédemment, on cherche à identifier les départements où la variation du taux de disponibilité des radars se situent dans les queues de distribution (par exemple, le « 92 »). Les seuils retenus pour qualifier la forte volatilité dans ce cas est fixé à 1,96.
 
@@ -4525,7 +4360,6 @@ Nous combinons maintenant l’attrition du taux de transformation pendant/avant 
 Pour obtenir 2 groupes de départements de 20 unités, on se concentre sur les 35 % des départements ayant connu les dégradations les plus marquées contre les 35 % de ceux ayant connu les dégradations les moins marquées pour obtenir deux groupes de 20 départements. Cela correspond à deux seuils : ceux pour lesquels IG a été égale ou pire que -45.67 % et ceux pour lesquelles elle a été de 68,88 % ou plus.
 
 <!-- p. 259 -->
-<!-- entete-page: ANNEXES 259 -->
 
 Deux listes de 20 départements sont ainsi identifiées.
 
@@ -4546,7 +4380,6 @@ En bleu : « témoins », en rouge : « tests »
 On se reportera à l’addendum 1 pour les tests.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 ###### Le comportement des automobilistes est-il différencié dans ces deux groupes de département durant l’épisode « gilets jaunes » ?
 
@@ -4561,7 +4394,6 @@ Les distributions n’étant pas normales, nous effectuons un test non paramétr
 À cet effet, mois par mois, on calcule pour chaque département dans les groupes témoins et tests la moyenne de ces dépassements. Cela donne 20 chroniques de 39 observations (janvier 2016 à mars 2019) pour les départements du groupe témoins, et autant pour le groupe test.
 
 <!-- p. 261 -->
-<!-- entete-page: ANNEXES 261 -->
 
 De même, on calcule selon les mêmes modalités la productivité moyenne des radars (cette dernière étant calculée comme le rapport du nombre de dossiers d’infraction dans un département par le nombre de radars qui y sont au moins partiellement fonctionnels).
 
@@ -4572,7 +4404,6 @@ De même, on calcule selon les mêmes modalités la productivité moyenne des ra
 L’évidence graphique, si elle ne suffit pas, suggère que la dynamique des excès de vitesse a été sensiblement la même durant la période qui a précédé l’épisode critique dans les deux groupes de départements. En revanche, un effet global de la crise dite des gilets jaunes semble se manifester à compter du mois de novembre 2018 où les excès de vitesse sont en forte augmentation dans les deux groupes, et ce de manière criante dans le groupe test (où les radars ont été largement dégradés).
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 Pour dépasser cette analyse visuelle, nous proposons de conduire une analyse économétrique. L’idée est d’établir si l’effet « global », qui affecte les deux groupes, c’est-à-dire l’augmentation de la sévérité des excès de vitesse à compter de novembre 2018 est significative d’une part, et si le comportement des automobilistes dans les départements tests ont été, comme semble l’indiquer le graphique, plus excessifs que ceux ayant prévalu dans le groupe témoin.
 
@@ -4601,7 +4432,6 @@ La valeur du coefficient estimé par régression, noté par la suite δ correspo
 L’estimateur du coefficient qui l’affecte, noté par la suite γ, correspond au différentiel des excès de vitesse attribuable observé en moyenne sur ces deux groupes sur toute la chronique (avant et pendant l’épisode critique).
 
 <!-- p. 263 -->
-<!-- entete-page: ANNEXES 263 -->
 
 - du croisement les deux précédentes variables 𝑋𝑖,𝑘𝐷𝑖,𝑘.
 
@@ -4632,7 +4462,6 @@ Les spécifications du modèle 3.1 sont identiques à celles du modèle 3.0 à c
 Les résultats de l’estimation des modèles 3.0 et 3.1 sont présentés dans le tableau n° 37 ci-dessous.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 ###### Pour le modèle 3.0 :
 
@@ -4667,7 +4496,6 @@ La constante α estime l’excès de vitesse moyen observé dans les départemen
 On notera que le R2 corrigé pour ce modèle est très satisfaisant puisqu’il atteint les 20 %.
 
 <!-- p. 265 -->
-<!-- entete-page: ANNEXES 265 -->
 
 ###### Pour le modèle 3.1 :
 
@@ -4696,7 +4524,6 @@ On vient de voir que la période dite des gilets jaunes a bien été accompagné
 - "Excès de vitesse d'au moins 30 km/h et inferieur a 40 km/h par conducteur de véhicule à moteur"
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 ###### Grade 4 (E/VMA importants) :
 
@@ -4723,12 +4550,10 @@ On rassemble les résultats de l’estimation de ces modèles. Ils respectent la
 Un premier résultat est à mentionner : durant la période critique, le nombre d’infractions de petite ampleur a fortement chuté. Le trafic pourrait avoir joué un rôle dans ce résultat.
 
 <!-- p. 267 -->
-<!-- entete-page: ANNEXES 267 -->
 
 ###### Graphique n° 54 : évolution du nombre moyen d'excès de vitesse par grade et par département
 
 <!-- p. 268 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 <!-- tableau id=p268-t198 pages=268 -->
 - **Titre** : Tableau n° 38 : analyse de l'évolution de la sévérité des infractions
@@ -4759,7 +4584,6 @@ Cela suggère qu’en l’état la politique répressive est nécessaire, et que
 [^172]: 172 Ce modèle ne peut être estimé comme les autres en panel avec effets aléatoires en raison d’une matrice singulière altérant la procédure d’estimation. Les coefficients et la significativité sont estimés par un modèle OLS simple avec une estimation de la matrice de variance covariance de type HC0. Le modèle est estimé avec des variables indicatrices pour tenir compte de la saisonnalité, ce qui n’est pas fait pour les grades 1 à 4 estimés en panel. Les coefficients ne sont pas reportés, leur interprétation étant sans objet ici.
 
 <!-- p. 269 -->
-<!-- entete-page: ANNEXES 269 -->
 
 ###### Analyse de la mortalité
 
@@ -4774,7 +4598,6 @@ En moyenne, sur les mois de novembre et décembre, avant l’épisode gilets jau
 On teste donc l’égalité des moyennes dans ces deux distributions à l’aide d’un test non paramétrique de Wilcoxon-Mann-Witney. Le test indique qu’on ne peut rejeter l’hypothèse nulle d’égalité des moyennes. Sur la base de cette statistique, on ne peut conclure à un épisode gilet-jaunes meurtrier sur les routes. Pour autant, cette conclusion ne peut être définitive comme on va le voir maintenant.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 Une seconde question consiste à vérifier si on peut mettre en évidence un lien sévérité de l’excès de vitesse/mortalité en général.
 
@@ -4787,7 +4610,6 @@ L’analyse de la causalité met en évidence un lien positif entre ces excès e
 [^173]: 173 On ne reporte pas ici les coefficients estimés pour la saisonnalité, mais elle est bien prise en compte.
 
 <!-- p. 271 -->
-<!-- entete-page: ANNEXES 271 -->
 
 <!-- tableau id=p271-t194 pages=271 -->
 - **Titre** : Tableau n° 39 : analyse économétrique, modèles 5.1 et 5.2
@@ -4830,7 +4652,6 @@ Cette relation est toujours significative et sensiblement identique dans les deu
 Or, on sait que les excès au-delà de la VMA ont effectivement augmenté en moyenne durant la période gilet jaunes (16,37 km/h pendant, contre 14,37 km/h avant sur les 40 départements test et témoins. On ne semble pas retrouver une telle augmentation du nombre de décès pendant l’épisode gilets jaunes relativement à la période antérieure (cf. graphiques n° 57 et 58 ci-dessous).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 ###### Graphique n° 57 : personnes décédées
 
@@ -4839,7 +4660,6 @@ Or, on sait que les excès au-delà de la VMA ont effectivement augmenté en moy
 On tente cependant une modélisation économétrique de la relation destruction des radars/mortalité, ou destruction des radars/dommages à la personne (modèles 7.0 et 7.1). Les résultats sont proposés au tableau n° 41.
 
 <!-- p. 273 -->
-<!-- entete-page: ANNEXES 273 -->
 
 <!-- tableau id=p273-t198 pages=273 -->
 - **Titre** : Tableau n° 41 : analyse économétrique, modèles 7.0 et 7.1
@@ -4866,7 +4686,6 @@ Les modèles 7.0 et 7.1 ne permettent pas de mettre en évidence le moindre lien
 Il vient que nous sommes donc dans l’impossibilité de confirmer ou d’infirmer sur cette base l’effet mortifère de la dégradation des radars telle qu’elle a été présentée à l’occasion de la communication des résultats des chiffres de la sécurité routière en 2019 à partir du bilan 2018.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ###### Conclusion
 
@@ -4881,7 +4700,6 @@ En termes de politique publique, ce travail souligne tout d’abord la nécessit
 Enfin, cette étude met en lumière la dégradation des dispositifs techniques durant la période critique, certains territoires ayant connu un taux de casse des radars affligeant.
 
 <!-- p. 275 -->
-<!-- entete-page: ANNEXES 275 -->
 
 ###### Bibliographie
 
@@ -4898,7 +4716,6 @@ Treat J.R., Tumbas N.S., McDonald S.T., Shinar D., Hume R.D., Mayer R.E, Stansif
 Treat, J.R., Joscelyn, K.B. (1971), A Study to Determine the Relationship Between Vehicle Defects and Crashes. Mimeo, Indiana University, Bloomington IN.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 #### Addendum 1 : constitution des groupes « test »
 
@@ -4921,7 +4738,6 @@ On compare la distribution des groupes témoins (gris) et tests (orange) sur les
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: ANNEXES 277 -->
 
 Ces distributions sont très similaires, seul le TDRF présente une moyenne significativement supérieure chez les tests par rapport aux témoins.
 
@@ -4946,7 +4762,6 @@ Cette première analyse permet de montrer une inversion de l’ordre des grandeu
 Cette dégradation est-elle vraiment significative d’un point de vue statistique ? Pour répondre à cette question, on compare la distribution de l’écart observé pour les TDRF et TCEF entre les phases « avant » et « pendant » pour les deux groupes de départements.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 ###### Graphique n° 61 : comparaison des densités de distribution de l’attrition du taux de transformation des groupes témoin et test « pendant »
 
@@ -4967,7 +4782,6 @@ Nous vérifions maintenant si les deux groupes « tests » et « témoins » pr�
 Pour rappel, la distance agrégée correspond à la somme de la dégradation normalisée du TDRF et de la dégradation normalisée du TCEF (avant/après). L’interprétation de cette distance agrégée normalisée est peu intuitive. Les valeurs positives correspondent aux distances les plus faibles, les négatives, aux distances les plus élevées.
 
 <!-- p. 279 -->
-<!-- entete-page: ANNEXES 279 -->
 
 ###### Graphique n° 62 : distance normalisée entre les deux groupes de départements
 
@@ -4983,7 +4797,6 @@ Il apparaît visuellement que le choix des groupes tests et témoins sépare bie
 Ces éléments nous permettent de conclure que les groupes « tests » et « témoins » sont bien différents quant à la disponibilité apparente du parc d’équipements fixes.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 #### Addendum 2 : structure de la base
 
@@ -5014,7 +4827,6 @@ Yi,k représente l’excès de vitesse moyen dans le département i pour le kiè
 L’indice i prend 40 valeurs différentes (départements étudiés), l’indice k en prend 11 (mois étudiés par comparaison avec le 12ème mois). Cette indicatrice sera utilisée si une estimation en panel s’avère impossible.
 
 <!-- p. 281 -->
-<!-- entete-page: ANNEXES 281 -->
 
 #### Addendum 3
 
@@ -5033,7 +4845,6 @@ Il en va de même pour le modèle 3.1’ qui analyse la productivité moyenne pa
 Les modèles 3.0’ et 3.1’ sont également entachés d’hétéroscédasticité. Leurs résultats sont estimés par les MCO. Les résidus étant hétéroscedastiques, les statistiques sont corrigées en utilisant des écart-types robustes tels que proposés par Davidson et Mackinnon (voir supra).
 
 <!-- p. 282 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 ###### Résultats
 
@@ -5102,7 +4913,6 @@ La Cour estime en conséquence que des évolutions de doctrine de la politique d
 Elle recommande en substance une stratégie globale et multidimensionnelle, au travers d’une approche interministérielle renforcée, s’appuyant également sur les acteurs de terrain (la Cour relève l’hétérogénéité des situations géographiques, notamment entre zones urbanisées et zones rurales). En termes méthodologiques, elle préconise une plus grande part laissée à l’expérimentation et à l’évaluation.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 En termes organisationnels, la Cour propose une gouvernance rénovée et élargie de la politique de sécurité routière, comportant une dimension interministérielle plus marquée. Elle recommande notamment le rattachement conjoint de la délégation à la sécurité routière aux ministères chargés de l’Intérieur et des Transports.
 
@@ -5141,7 +4951,6 @@ De même, la comparaison avec les autres États européens présente des limites
 Bien que d’autres États membres présentent un taux inférieur, cela n’a pas dissuadé la Commission européenne de faire appel à notre pays dans le programme « European Union Road Safety Exchange » de soutien et de parrainage d’autres États membres moins performants, comme la Grèce et la Pologne, pour lequel l’expérience française est sollicitée.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 3°- Concernant plus précisément les recommandations figurant dans le projet de rapport, elles appellent de ma part les observations suivantes.
 
@@ -5178,7 +4987,6 @@ En ce qui concerne la recommandation n°9 invitant à « compléter les plans de
 La police nationale dispose d’une panoplie d’actions informatives de prévention menées à ce titre auprès des jeunes et des collectivités (entreprises, foyers, collectivités territoriales, transporteurs) ainsi que d’un volet éducatif, mis en œuvre auprès des jeunes, assorti d’actions de sensibilisation, de communication et de contrôles préventifs.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 S’agissant des gendarmes, cette recommandation découle d’une observation sur la baisse d’effectifs enregistrée en matière de sécurité routière et sur la baisse des actions de prévention de 20 % en dix ans. Cette recommandation paraît judicieuse puisque son application permettrait d’assurer une meilleure coordination de la politique de prévention au niveau départemental.
 
@@ -5215,7 +5023,6 @@ Le phénomène est bien connu des gestionnaires de voiries. Les très bons résu
 Ainsi, la mise en place de plans nationaux et départementaux, comme préconisé par la Cour, qui auraient pour finalité une action plus prononcée sur les infrastructures, ne me semble pas des plus pertinentes dès lors que la très grande majorité des accidents est liée au comportement des conducteurs, par définition changeant et peu susceptible d’être anticipé sur une longue durée.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 Je prends note de la recommandation n°16 : de « Supprimer le compte d’affectation spéciale (CAS), le Contrôle de la circulation et de stationnement routier » et « regrouper l’ensemble des dépenses de sécurité routière dans une annexe budgétaire unique, permettant de faire un lien avec les plans de sécurité routière et préservant une identification de l’usage du produit des amendes de circulation ».
 
@@ -5246,7 +5053,6 @@ Pour sa part, l’ADF avait proposé de travailler avec les préfets au niveau d
 Cet exemple suffit à illustrer une absence évidente de concertation, une réticence à l’adaptation de la politique nationale aux contextes locaux et une certaine défiance de l’État vis-à-vis des collectivités locales qui sont pourtant des partenaires incontournables et non des services déconcentrés. J’approuve donc les propositions 13 et 14 du rapport qui portent sur « la création au sein du Conseil National de la Sécurité Routière d’une commission État-territoires associant les ministres compétents et les associations représentatives d’élus chargée de formuler des avis sur les orientations de la politique de sécurité routière », ainsi qu’une déclinaison de cette instance au niveau Départemental.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Comme le projet de rapport, je constate également que la politique nationale de sécurité routière est marquée par certains biais qui nuisent à son efficacité :
 
@@ -5289,7 +5095,6 @@ Les organismes communaux et intercommunaux emploient 1,4 million d’agents et s
 - la réglementation, le pouvoir de police et les contrôles par la police municipale,
 
 <!-- p. 298 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 - l’urbanisme et l’organisation des transports,
 
@@ -5336,7 +5141,6 @@ Cet effort est mené de manière continue et la baisse d’intensité de l’ent
 Même si le Conseil départemental des Bouches-du-Rhône n’a que peu d’action sur l’amélioration de la sécurité des véhicules motorisés, il œuvre pour un plus grand report modal vers les modes actifs au travers de la réalisation massive de pistes cyclables sécurisées et l’incitation financière à l’utilisation des vélos. Ce changement de mode de déplacement impacte la sécurité routière car un nombre plus important de citoyens peuvent rouler à vélo en sécurité en évitant également de prendre la voiture.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Avec notamment l’action « Partage ta route » à destination des collégiens, le Conseil départemental des Bouches-du-Rhône s’attache à impliquer et sensibiliser la population dès le plus jeune âge pour agir le plus efficacement possible sur les générations futures et limiter tant que faire se peut les comportements dangereux conduisant à des accidents parfois dramatiques dont on sait que les jeunes (16-24 ans) en sont souvent victimes ou acteurs.
 
@@ -5379,7 +5183,6 @@ Aussi, il me semble particulièrement utile d'insister sur la nécessaire transm
 Le Département tient à saluer particulièrement votre analyse et à vous remercier de cette démarche.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DU CONSEIL DÉPARTEMENTAL DE LA GIRONDE
 
@@ -5408,7 +5211,6 @@ la mise en place d'une politique systémique doit s’accompagner d'une évaluat
 Enfin, le département de la Gironde aimerait revenir sur la problématique des obstacles latéraux, facteur aggravant de nombreux accidents et nécessitant des moyens financiers importants pour leur traitement. Une évolution du cadre normatif a minima pour les projets neufs ou nouveaux réseaux permettrait de solutionner directement à la base certains aspects de cette problématique. À titre d’exemple, le déploiement de la fibre aurait pu se faire avec un cadre règlementaire national strict pouvant conduire à l’interdiction de supports en bord de route.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 <!-- tableau id=p304-t154 pages=304 -->
 |  |

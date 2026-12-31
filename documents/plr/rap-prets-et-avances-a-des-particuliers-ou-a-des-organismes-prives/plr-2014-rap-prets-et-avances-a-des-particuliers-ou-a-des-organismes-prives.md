@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -108,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -129,7 +126,6 @@ La première section ne comporte plus, à partir de 2014, que les « Avances aux
 - aux « Prêts aux petites et moyennes entreprises » (ligne de recette n° 09 et programme n° 866 qui retracent le versement et le remboursement des prêts aux entreprises dans le cadre du programme d’investissements d’avenir).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -157,7 +153,6 @@ La première section ne comporte plus, à partir de 2014, que les « Avances aux
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -177,7 +172,6 @@ La première section ne comporte plus, à partir de 2014, que les « Avances aux
 Les recettes effectivement perçues confirment les hypothèses prises lors de l’élaboration du projet de loi de finances 2014.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -210,7 +204,6 @@ Les recettes effectivement perçues confirment les hypothèses prises lors de l�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -236,7 +229,6 @@ Les recettes effectivement perçues confirment les hypothèses prises lors de l�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -256,7 +248,6 @@ Les recettes effectivement perçues confirment les hypothèses prises lors de l�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l'État
 
@@ -274,7 +265,6 @@ Les recettes effectivement perçues confirment les hypothèses prises lors de l�
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -289,7 +279,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d'avance des agents de l'État en fonction à l'étranger pour la prise en location d'un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Prêts et avances pour le logement des agents de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -320,7 +309,6 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 Pour l’année 2014, le délai de traitement s’élève à 1,47 jours contre 2,66 jours en 2013. Le traitement de l’engagement et de l’ordonnancement par le CSP de la DG Trésor a permis cette amélioration du délai.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -355,7 +343,6 @@ Pour l’année 2014, le délai de traitement s’élève à 1,47 jours contre 2
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 19 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -386,7 +373,6 @@ Pour l’année 2014, le délai de traitement s’élève à 1,47 jours contre 2
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -403,7 +389,6 @@ Pour l’année 2014, le délai de traitement s’élève à 1,47 jours contre 2
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -424,7 +409,6 @@ Pour l’année 2014, le délai de traitement s’élève à 1,47 jours contre 2
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -455,7 +439,6 @@ Pour l’année 2014, le délai de traitement s’élève à 1,47 jours contre 2
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 23 -->
 
 <!-- tableau id=p023-t161 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -491,7 +474,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -531,7 +513,6 @@ Les crédits pour 2014 permettaient de couvrir 20 dossiers d’avances dans l’
 La consommation réalisée en 2014 qui s’élève à 361 146 € correspond au versement de 16 prêts pour un montant moyen de 22 572 €. L’écart entre la budgétisation et l’exécution, s’explique par le caractère difficilement prévisible de ces dépenses, le montant de ces dernières dépendant de la volumétrie des dossiers présentés par les administrations gestionnaires des agents en poste à l’étranger.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -549,7 +530,6 @@ La consommation réalisée en 2014 qui s’élève à 361 146 € correspond au 
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -570,7 +550,6 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -613,12 +592,10 @@ Mode de calcul : nombre de prêts consentis en année n-3 n’ayant pas enregist
 Indicateur 1.1 Dans un contexte économique difficile, les prêts du Fonds de développement économique et social (FDES) octroyés en 2014 génèrent un effet de levier qui permet à un euro public investi de mobiliser 3 euros privés. Ce niveau est inférieur à la réalisation de 2013ainsi qu’à la dernière prévision actualisée pour 2014, compte tenu de prêts réalisés pour des montants importants avec un effet de levier limité.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Indicateur 1.2 La sinistralité des prêts accordés en 2014 est conforme à la dernière prévision réalisée, avec un taux de remboursement qui s’élève à 100 %, à un niveau égal à celui de l’année 2013. Il est toutefois difficile d’en tirer une tendance, compte tenu du faible nombre de prêts FDES concernés (deux prêts en 2010 et un en 2011).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -653,7 +630,6 @@ Indicateur 1.2 La sinistralité des prêts accordés en 2014 est conforme à la 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -680,7 +656,6 @@ Indicateur 1.2 La sinistralité des prêts accordés en 2014 est conforme à la 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -697,7 +672,6 @@ Indicateur 1.2 La sinistralité des prêts accordés en 2014 est conforme à la 
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -718,7 +692,6 @@ Indicateur 1.2 La sinistralité des prêts accordés en 2014 est conforme à la 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -749,7 +722,6 @@ Indicateur 1.2 La sinistralité des prêts accordés en 2014 est conforme à la 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -785,7 +757,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -821,14 +792,12 @@ En LFI 2014, le montant des autorisations d’engagement (AE) et des crédits de
 Le montant des prêts engagés en 2014 s’élève à 114,5 M€ en AE, dont la totalité a été versée. L’écart à la prévision de la LFI s’explique par la nature difficilement prévisible des dépenses du programme. En effet, les prêts octroyés sont peu nombreux chaque année, et de montants très variables (de l’ordre de 100 000 € jusqu’à plusieurs millions d’euros).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Chaque demande fait l’objet d’un examen approfondi et seuls les dossiers répondant à des critères précisément définis (nécessité d’un apport public, perspectives réelles de redressement de l’entreprise, apport concomitant de fonds privés avec un effet de levier) sont retenus. En 2014, six prêts ont été consentis à des entreprises de taille et de secteurs diversifiés (énergie renouvelable, logistique, production de biens de consommation, agro-alimentaire, etc.).
 
 Afin de gérer au mieux la sortie de la crise économique, l’État a souhaité maintenir une capacité d’accompagnement de la restructuration financière et commerciale des entreprises en difficultés. Une dotation budgétaire de 200 M€ a ainsi été allouée pour 2015, sans toutefois que les crédits non consommés en 2014 ne fassent l’objet d’un report de crédits sur l’exercice 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 863 -->
 
 # Prêts à la filière automobile
 
@@ -846,7 +815,6 @@ Afin de gérer au mieux la sortie de la crise économique, l’État a souhaité
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -865,7 +833,6 @@ Enfin, le Fonds automobile a été mis en place en 2013 dans une 2e étape du pl
 INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l'innovation de la filière automobile.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts à la filière automobile Programme n° 863 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -892,7 +859,6 @@ Mode de calcul : Le montant des prêts octroyés est rapporté au montant des fi
 Faute d’engagement en 2014, il n’est pas possible de calculer la valeur de l’indicateur. Comme il n’est plus prévu d’engagement sur cette action, il a été proposé d’abandonner l’indicateur en 2015.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -929,7 +895,6 @@ Faute d’engagement en 2014, il n’est pas possible de calculer la valeur de l
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts à la filière automobile Programme n° 863 41 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -954,7 +919,6 @@ Faute d’engagement en 2014, il n’est pas possible de calculer la valeur de l
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p042-t237 pages=42 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -971,7 +935,6 @@ Faute d’engagement en 2014, il n’est pas possible de calculer la valeur de l
 (*) y.c. FDC et ADP
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts à la filière automobile Programme n° 863 43 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -992,7 +955,6 @@ Faute d’engagement en 2014, il n’est pas possible de calculer la valeur de l
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1018,7 +980,6 @@ Les prêts à la filière automobile (action 02) ont pris fin le 31/12/2011. La 
 Les prêts du fonds de soutien à la filière automobile visent à accompagner, sous forme de prêts non bonifiés, des investissements productifs destinés à moderniser l’outil industriel d’entreprises de la filière automobile. Les PME et les entreprises de taille intermédiaire constituent la cible prioritaire du dispositif.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Prêts à la filière automobile Programme n° 863 45 -->
 
 <!-- tableau id=p045-t161 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1054,7 +1015,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1095,7 +1055,6 @@ L’action est entièrement constituée par des prêts. La consommation d’auto
 Les prêts du fonds de soutien à la filière automobile visent à accompagner, sous forme de prêts non bonifiés, des investissements productifs destinés à moderniser l’outil industriel d’entreprises de la filière automobile. Les PME et les Entreprises de taille intermédiaire (ETI) constituent les cibles prioritaires du dispositif. A cette fin, la loi de finances pour 2013 a abondé de 15 M€ le programme 863 « Prêts à la filière automobile » du compte de concours financiers « Prêts et avances aux particuliers ou à des organismes privés ». Le fonds prévoyait également un soutien via des subventions (programme 134) pour soutenir des projets d’implantation dans les bassins d’emplois fragilisés par la crise automobile (Aulnay, Rennes,..), qui n’a finalement jamais été mis en place. Le dispositif a été rendu opérationnel via un appel à projets s’appuyant sur un cahier des charges. Les premiers dossiers correspondant à ce cahier des charges ont été déposés en 2014. Un report intégral des autorisations d’engagement a donc été demandé de 2013 vers 2014.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Prêts à la filière automobile Programme n° 863 47 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1110,7 +1069,6 @@ Les prêts du fonds de soutien à la filière automobile visent à accompagner, 
 Sur l’exercice 2014, la consommation de crédits s’élève à 0,6 M€ en AE et en CP correspondant à un unique dossier de prêt ; néanmoins, ce dossier est retracé sur l’action 2.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 866 -->
 
 # Prêts aux petites et moyennes entreprises
 
@@ -1128,7 +1086,6 @@ Sur l’exercice 2014, la consommation de crédits s’élève à 0,6 M€ en AE
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts aux petites et moyennes entreprises Programme n° 866 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1163,7 +1120,6 @@ OBJECTIF 1 Oeuvrer au financement de l'économie dans le cadre des priorités de
 ### INDICATEUR 3.1 Volume du chiffre d'affaires développé grâce à l'action "Prêts à l'industrialisation"
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Prêts aux petites et moyennes entreprises Programme n° 866 51 -->
 
 ### OBJECTIF 4 Soutenir la modernisation des moyens de production sur le territoire par les prêts à la robotisation
 
@@ -1174,7 +1130,6 @@ OBJECTIF 1 Oeuvrer au financement de l'économie dans le cadre des priorités de
 ### INDICATEUR 5.1 Part des prêts bénéficiant à des PME dans le cadre de l'action "Prêts aux usages et technologies du numérique"
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts aux petites et moyennes entreprises Programme n° 866 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1227,7 +1182,6 @@ Source des données : EPIC BPI-Groupe Mode de calcul L’indicateur sera calcul�
 La convention signée le 10 décembre 2014 prévoit un rythme d’engagement annuel prévisionnel et un volume des tranches successives en intervention de prêts de 10 M€ en 2014, 200 M€ en 2015 et 130 M€ en 2015. Les prêts prévus en 2014 n’ayant pas été octroyés compte tenu de la date de mise en place effective du dispositif, le tableau prévisionnel du volume des engagements annuels sur les deux prochaines années 2015 et 2016 devrait être revu de la manière suivante : une intervention en prêts de 200 M€ inchangée en 2015 et de 140 M€ en 2016.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts aux petites et moyennes entreprises Programme n° 866 53 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1268,7 +1222,6 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts aux petites et moyennes entreprises Programme n° 866 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1291,7 +1244,6 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 L’évaluation des projets adossés au programme s’inscrit dans le long terme et ne pourra être réalisée que postérieurement à l’année 2014. Il apparaît à ce stade prématuré d’apprécier le niveau d’atteinte des objectifs du programme pour l’année 2014.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts aux petites et moyennes entreprises Programme n° 866 55 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1340,7 +1292,6 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts aux petites et moyennes entreprises Programme n° 866 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p056-t237 pages=56 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1360,7 +1311,6 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 (*) y.c. FDC et ADP
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Prêts aux petites et moyennes entreprises Programme n° 866 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1399,7 +1349,6 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts aux petites et moyennes entreprises Programme n° 866 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p058-t161 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1434,7 +1383,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Prêts aux petites et moyennes entreprises Programme n° 866 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1476,7 +1424,6 @@ La convention prévoit un rythme prévisionnel d’engagements sous forme d’in
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts aux petites et moyennes entreprises Programme n° 866 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1516,7 +1463,6 @@ L’action « Prêts pour l’industrialisation » mobilise globalement 300 M€
 La modernisation des processus de production demeure insuffisante en France : le taux d’investissement en machines et équipements des entreprises françaises (rapporté à leur valeur ajoutée) était de 3,7 % en France et de 5,9 % en Allemagne en 2008. Des besoins importants de robotisation existent en matière d’applications spécifiques, conditionnement, robotisation de lignes de production. Par le plan « France robots initiatives », la France se fixe comme objectif de figurer parmi les cinq nations leaders de la robotique dans le monde à l’horizon 2020 : les investissements en robots des entreprises françaises pourront soutenir l’essor de cette filière.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Prêts aux petites et moyennes entreprises Programme n° 866 61 -->
 
 L’action « Prêts à la robotisation » mobilise globalement 360 M€, dont 300 M€ de prêts ouverts sur le présent compte de concours financier « Prêts et avances à des particuliers ou à des organismes privés », et 60 M€ dédiés à la garantie et à la bonification des prêts, ouverts au budget général, sur le programme n° 405 « Projets industriels ». La convention a été passée avec l’opérateur le 29 septembre 2014, ce qui a permis le versement des crédits correspondants. Le programme a donc démarré fin 2014, sur un rythme d’engagement inférieur à celui prévu, puisque 20 M€ des prêts ont été versés, contre une prévision de 38 M€. Il peut cependant être estimé que ce retard de versement sera comblé dès 2015, eu égard au flux de projets en cours d’examen par Bpifrance (68 M€ de prêts en instruction à fin janvier 2015 pour un objectif de 75 M€ sur l’année).
 
@@ -1549,7 +1495,6 @@ L’enveloppe de prêts pourra être utilisée, en complément des interventions
 L’action « Prêts aux usages et technologies du numérique » a mobilisé globalement 400 M€, dont 50 M€ de prêts ouverts sur le présent compte de concours financier « Prêts et avances à des particuliers ou à des organismes privés », et 350 M€ ouverts au budget général, sur le programme n°407 « Économie numérique », autour de deux axes : le soutien aux technologies numériques les plus propres à être mises en œuvre dans toutes les filières industrielles (technologies de « cœur de filière ») et les usages innovants du numérique. La convention a été passée avec l’opérateur le 17 décembre 2014, ce qui a permis le versement des crédits correspondants. En revanche, le programme lui-même n’a pas démarré en 2014, et aucun fonds n’a été in fine versé aux bénéficiaires.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prêts aux petites et moyennes entreprises Programme n° 866 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p062-t280 pages=62 -->
 - **Titre** : ACTION N° 05 Prêts aux projets territoriaux intégrés pour la transition énergétique

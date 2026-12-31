@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -132,7 +131,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## IMMIGRATION, ASILE ET INTÉGRATION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -161,7 +159,6 @@ Par ailleurs, la rationalisation du parc d’hébergement a été poursuivie ave
 L’intégration des réfugiés, auxquels la France accorde sa protection, est également un axe important du plan gouvernemental « Garantir le droit d’asile, mieux maîtriser les flux migratoires », avec des traductions en matière d’hébergement et d’accompagnement des publics. Cet axe a été développé dans le cadre de la stratégie interministérielle d’accueil et d’intégration des réfugiés présentée lors du Comité interministériel à l’intégration (C2I) du 5 juin 2018. La mise en œuvre des mesures de cette stratégie s’est poursuivie en 2020 par la direction de l’asile et la délégation interministérielle à l’accueil et à l’intégration des réfugiés (DI-AIR) dans le contexte de la crise sanitaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Immigration asile et intégration Mission 9 -->
 
 La politique des visas du gouvernement vise à concilier le nécessaire renforcement de l’attractivité de notre pays avec le maintien d’un haut niveau de vigilance sur la fraude et l’appréciation des risques sécuritaires et migratoires.
 
@@ -180,7 +177,6 @@ Les efforts pour assurer une plus grande homogénéité des pratiques des préfe
 Dans le domaine de l’intégration des étrangers primo-arrivants, l’année 2020 a été consacrée à la poursuite des mesures ambitieuses décidées par le Comité interministériel à l’intégration le 5 juin 2018 et la loi n° 2018-778 du 10 septembre 2018 pour renforcer le parcours d’intégration républicaine. La signature du contrat d’intégration républicaine (CIR) marque l’engagement de l’étranger dans ce parcours. L’entretien personnalisé avec un auditeur de l’Office français de l’immigration et de l’intégration (OFII) permet l’évaluation de la situation et des besoins de l’étranger et une première orientation vers les services publics de proximité. Le signataire du CIR bénéficie depuis le 1 er mars 2019, de formations civique et linguistique renforcées, tant s’agissant du nombre d’heures offertes que des pédagogies mises en œuvre. Cette première année 2020 de mise en œuvre intégrale de ces outils rénovés a toutefois subi l’impact de la crise sanitaire; 78 764 contrats ont été signés soit une baisse de 26 % par rapport à 2019 et la suspension des formations en présentiel au printemps n’a été que partiellement compensée par la mise en place de formations à distance. Après le CIR, l’étranger a la possibilité de poursuivre son parcours linguistique vers le niveau A2, requis pour l’obtention de la carte de résident, puis vers le niveau B1 oral et écrit exigé dans le cadre d’une demande de naturalisation. Il peut également bénéficier d’initiatives soutenues par les préfets dans les territoires au moyen de crédits dédiés, en forte augmentation depuis 2019. En 2020, l’accent a été mis sur l’accompagnement des étrangers vers l’insertion professionnelle, en lien avec les priorités du comité interministériel du 6 novembre 2019 relatives à la valorisation des qualifications et de l’expérience acquises à l’étranger et à l’augmentation du taux d’activité et du taux d’emploi des femmes primo-arrivantes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Dans le domaine de l’accès à la nationalité, l’année 2020 a été marquée par les efforts déployés, en termes d’animation du réseau, pour la reprise d’activité des 42 plateformes après le confinement. Toutes procédures confondues (accès à la nationalité par décret ou par déclaration, on dénombre 61 371 naturalisations soit une baisse de 20 % par rapport à 2019. Cette diminution a été plus sensible pour les acquisitions de la nationalité française par déclaration (-28 %) que celles par décret (-15 %). Le nombre de dossiers déposés en 2020 est aussi en diminution du fait de l’impact du premier confinement. L’année 2020 a également été celle du relèvement de l’exigence linguistique pour l’accès à la nationalité française (de B1 oral au B1 oral et écrit).
 
@@ -205,7 +201,6 @@ Concernant la politique d’intégration, les entretiens de fin de CIR ont permi
 Grâce à la forte implication des services déconcentrés malgré la crise sanitaire, les actions menées au plan local ont pu être menées à bien, et, conformément aux orientations transmises, près de 54  % des crédits ont permis de soutenir des actions d’accompagnement global vers l’emploi. Le développement des partenariats avec les collectivités territoriales s’est poursuivi, se traduisant par une augmentation de 30 % du montant des crédits consommés par rapport à 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Immigration asile et intégration Mission 11 -->
 
 En matière d’accès à la nationalité française, le pilotage des 42 plateformes d’accès à la nationalité française a dû être adapté au contexte sanitaire afin d’accompagner au mieux le réseau dans les phases de confinement et de redémarrage d’activité. Dans ce cadre, la mise en œuvre du rehaussement du niveau de langue (exigence du B1 oral et écrit) a été différée du 1er avril au 11 août 2020 afin de tenir compte des impacts du premier confinement.
 
@@ -243,7 +238,6 @@ Le dispositif expérimental de préparation au retour des étrangers en situatio
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIF 3 : Améliorer l'efficacité de la lutte contre l'immigration irrégulière (P303)
 
@@ -260,7 +254,6 @@ Le dispositif expérimental de préparation au retour des étrangers en situatio
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Immigration asile et intégration Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -294,7 +287,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Immigration asile et intégration Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -326,7 +318,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Immigration asile et intégration Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -372,7 +363,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## IMMIGRATION ET ASILE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration et asile Programme n° 303 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -397,7 +387,6 @@ Concernant le parc d’hébergement, l’année 2020 a été marquée par l’ac
 La crise sanitaire aura in fine retardé les effets attendus de plusieurs mesures de la LFI 2020 en matière de réduction des délais de traitement de la demande d’asile, à commencer par le rehaussement de la capacité de décisions de l’OFPRA grâce au renfort de 200 ETPT. Ces mesures devraient, sauf circonstances exceptionnelles, donner leur plein effet en 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Immigration et asile Programme n° 303 19 -->
 
 ### GÉRER DE MANIÈRE CLAIRE, ADAPTÉE ET ÉQUILIBRÉE LES FLUX MIGRATOIRES
 
@@ -428,7 +417,6 @@ La France a délivré 715 350 visas en 2020 (pour 874 011 demandes), soit une �
 La délivrance des visas étudiants se maintient à un niveau conséquent. 87 000 dossiers pour études ont été reçus et plus de 62 000 visas délivrés, soit une baisse atténuée à 28 % par rapport à 2019. La baisse de la demande s’établit à 23 % par rapport à la campagne étudiante 2019. Malgré les restrictions sanitaires imposées, certaines catégories de demandeurs relevant de la politique d’attractivité ont été autorisées à entrer sur le territoire (bénéficiaires de visa « passeport talent », chercheurs, étudiants, etc.).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 BILAN STRATÉGIQUE PLR 2020 -->
 
 En matière de lutte contre l’immigration irrégulière, l’année 2020 a été fortement contrainte par le contexte sanitaire (raréfaction des liaisons aériennes et fermeture des frontières).
 
@@ -463,7 +451,6 @@ En outre, des dépenses d’investissement en vue de l’harmonisation des syst�
 ### INDICATEUR 3.2 Nombre d'éloignements et de départs aidés exécutés
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -518,7 +505,6 @@ Source des données :
 Les données proviennent du système d’information DNA géré par l’office français de l’immigration et de l’intégration (OFII). Elles sont complétées par des données issues d’enquêtes de la direction générale des étrangers en France (DGEF) pour certains types de places d’hébergement qui ne sont pas encore enregistrés dans le DNA.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul :
 
@@ -571,7 +557,6 @@ Source des données  :
 3e indicateur : les prévisions sont établies par la DGEF sur la base des objectifs fixés dans le plan « garantir le droit d’asile, mieux maîtriser les flux migratoires » du 12 juillet 2017. Les résultats sont communiqués par l’OFPRA.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 23 -->
 
 Mode de calcul :
 
@@ -602,7 +587,6 @@ Au total, la crise sanitaire a ainsi eu pour effet de dégrader le délai moyen 
 La productivité moyenne des agents instructeurs en 2020 (259 décisions par agent) est quant à elle conforme à la prévision actualisée qui tenait compte de l’impact de la crise sanitaire.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -661,7 +645,6 @@ Le nombre de retours aidés exécutés comptabilise :
 - les départs volontaires aidés qui concernent les ressortissants étrangers n’ayant pas fait l’objet d’une mesure d’éloignement, et qui décident de quitter le territoire national en bénéficiant d’aides au retour.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -674,7 +657,6 @@ Toutefois, l'éloignement des étrangers en situation irrégulière n'a jamais �
 Les dispositifs de retours aidés participent également à la politique de lutte contre l’immigration irrégulière. Toutefois, en raison de la crise sanitaire, la réalisation 2020 (2 588) a été également inférieure à la prévision (5 200).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -721,7 +703,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Immigration et asile Programme n° 303 27 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -760,7 +741,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p028-t225 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -798,7 +778,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Immigration et asile Programme n° 303 29 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -843,7 +822,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -890,7 +868,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -931,7 +908,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 Les crédits prévus au PLF 2020 ont été majorés de 0,4 M€ par un amendement gouvernemental visant à poursuivre le déploiement progressif de vacations de psychologues intervenant en centres de rétention administrative, compte tenu des besoins nés de l’allongement de la durée maximale de rétention, portée de 45 à 90 jours par la loi n°2018-778 du 10 septembre 2018.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -976,7 +952,6 @@ Il a également bénéficié de reports de fonds de concours de 2019 sur 2020 d�
 Par ailleurs, l’interruption du délai de paiement en 2019 suite aux désaccords intervenus entre la Commission interministérielle de coordination des contrôles (CICC) et la DGEF en tant qu’autorité responsable de la gestion des fonds européens FAMI et FSI, a limité la trésorerie disponible en 2020 ce qui a nécessité de prioriser les paiements des bénéficiaires de ces fonds. Les paiements dus aux associations et plus globalement aux bénéficiaires privés ont été effectués en priorité.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 33 -->
 
 La CICC a décidé des corrections d’un montant de 48,4 M€, sur une demande de paiement de 152,5 M€, ce qui vient minorer d’autant les recettes pouvant être perçues par la France sous forme de fonds de concours.
 
@@ -1010,7 +985,6 @@ Le solde correspondant aux dépenses au titre du FSI et du FER.
 La totalité de la réserve de précaution (48,05 M€ en AE et 43,43 M€ en CP) a été dégelée en novembre 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1047,7 +1021,6 @@ La totalité de la réserve de précaution (48,05 M€ en AE et 43,43 M€ en 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 35 -->
 
 Le montant des restes à payer (RAP) s’élève 413,77 M€ dont 241,11 M€ de CP 2021 sur les engagements non couverts au 31 décembre 2020 et 172,66 M€ de CP nécessaires après 2021.
 
@@ -1084,7 +1057,6 @@ Au sein de l’action relative au soutien (action 4), 6,55 M€ de restes à pa
 Enfin une partie des restes à payer pour près de 2 M€ correspond à des engagements antérieurs à 2020 qui n’ont pu être finalisés/clôturés par l’AIFE.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1116,7 +1088,6 @@ L’exécution en 2020 s’est élevée à 596 111 € en AE et en CP, dépens
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 37 -->
 
 ### ACTION
 
@@ -1160,7 +1131,6 @@ La réserve de précaution (2,25 M€) a été redéployée vers l’allocation
 La présentation de la gestion de l’OFPRA est détaillée dans la partie « Opérateurs ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 2 – Allocation pour demandeurs d’asile (ADA)
 
@@ -1187,7 +1157,6 @@ Enfin, la crise sanitaire a occasionné des dépenses non prévues. L’article 
 En dernier lieu, le déploiement de dispositifs pouvant entraîner des économies a été retardé. Il s’agit notamment de la transmission dématérialisée de la convocation à l’entretien et de la notification de la décision OFPRA. L’expérimentation en Bretagne et en Nouvelle-Aquitaine de ce dispositif, qui permet la réduction des délais de procédure, a été décalée du premier au second semestre à cause du premier confinement. En conséquence, la généralisation à l’ensemble de la métropole, prévue au second semestre 2020, est décalée en 2021.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 39 -->
 
 Les frais de gestion de l'allocation s’élèvent à 6,02 M€ contre 4,8 M€ en 2019. Cette progression s’explique par le renouvellement du marché du prestataire de l’ASP, le remplacement de l’intégralité des cartes en circulation, ainsi que par les coûts induits pour adapter les systèmes d’information au passage d’une carte de retrait à une carte de paiement.
 
@@ -1224,7 +1193,6 @@ L’exécution correspond au financement :
 La LFI a été complétée par un fonds de concours de 7,06 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 3.2 – Hébergement des demandeurs d’asile :
 
@@ -1267,7 +1235,6 @@ L’exécution 2020 correspond à :
 - 33,64 M€ en CP pour les 5 351 places du marché PRAHDA à un coût journalier moyen de 17,25 €.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 41 -->
 
 ### 4 – Fonds de concours
 
@@ -1309,7 +1276,6 @@ L’exécution 2020 correspond à :
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -1344,7 +1310,6 @@ Ce repli est lié à la baisse des éloignements (-47,8 % entre 2019 et 2020 do
 La consommation des crédits de fonctionnement comprend des fonds britanniques à hauteur de 1,25 M€ en AE et en CP dans le cadre des dispositifs de préparation au retour des déboutés de la région Hauts-de-France.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 43 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -1381,7 +1346,6 @@ Le montant de la prise en charge des dispositifs sanitaire à Calais et Dunkerqu
 Les crédits ont permis le paiement de la convention passée avec la Croix-Rouge française pour l’assistance humanitaire dans la zone d’attente de Roissy ainsi que le paiement de l’assistance juridique dans les CRA.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 3 - Autres dépenses
 
@@ -1431,7 +1395,6 @@ Depuis la création de la direction du numérique (DNUM) au 1er janvier 2020, un
 L’action 04 du programme 303 conserve les dépenses au titre du « sac-à-dos » numérique (achats de bornes Eurodac, SBNA, Visabio et la réalisation de petites évolutions d’outils internes ou de prestation d’assistance) ainsi que les dépenses de prestation d’assistance et de modernisation en matière de systèmes d’information, notamment au regard des échéances européennes pour assurer l'interopérabilité.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 45 -->
 
 Les dépenses réalisées au titre du « sac-à-dos numérique » des agents des préfectures ou des services opérationnels ont vocation à faciliter le travail des agents de terrain afin de diminuer les tâches répétitives et de renforcer leur montée en compétence. Les dépenses introduites au profit des usagers, notamment dans le cadre de l’accessibilité ou de l’existence d’un compte usager unique, visent à inverser le paradigme en mettant l’usager étranger au cœur des réflexions et en respectant le cadre réglementaire.
 
@@ -1477,7 +1440,6 @@ Toutefois, le niveau de consommation global est demeuré à un niveau relativeme
 Les prestations de fonctionnement ont permis de maintenir l’activité et de renforcer l’efficience des systèmes d'information notamment dans le contexte de la crise sanitaire de 2020.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Systèmes biométriques (système biométrique national d’ANEF et visa, Eurodac - 1,56 M€ en AE et 0,50 M€ en CP)
 
@@ -1516,7 +1478,6 @@ L’acquisition de nouvelles fonctionnalités en vue de l’harmonisation des sy
 Ces dépenses concernent le fonctionnement des services de la DGEF et principalement les subventions de fonds européens (FAMI) versées à l’opérateur ADOMA dans le cadre du projet intitulé « ATSA » à hauteur de 2,1 M€. Ce projet vise à renforcer et développer tous les aspects du système d’asile européen commun en matière d’accueil et d’accompagnement des demandeurs d’asile.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 47 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1552,7 +1513,6 @@ En 2020, le programme 303 a principalement financé les opérateurs suivants :
 - l'AFPA qui a bénéficié de 1,85 M€ au titre des places de CAES situées dans des locaux de l’AFPA en Loire-Atlantique.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -1590,7 +1550,6 @@ En 2020, le programme 303 a principalement financé les opérateurs suivants :
 Le schéma d'emploi prévu en LFI 2020 s'élevait à 200 ETP. L'OFPRA a été autorisé à exécuter par anticipation une première partie de ce schéma d'emplois à hauteur de 75 ETP dès la fin 2019. Les 125 ETP qui restaient à réaliser en 2020 ont tous été recrutés. Les derniers renforts ont pu rejoindre l’Office en octobre.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Immigration et asile Programme n° 303 49 -->
 
 ## OPÉRATEURS
 
@@ -1619,7 +1578,6 @@ La protection des réfugiés et des bénéficiaires de la protection subsidiaire
 En 2020, 36 099 actes d’état civil ont été reconstitués par l’OFPRA à destination des personnes placées sous la protection internationale. Si l’activité de reconstitution d’actes a fléchi de 20 % par rapport à 2019, l’année 2020 a été caractérisée par une augmentation significative du nombre de copies d’actes d’état civil délivrés en ligne (+ 37  %).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2020 -->
 
 Cette augmentation résulte des deux confinements successifs qui ont conduit l’Office à fermer l’accueil physique des personnes protégées au sein de l’OFPRA.
 
@@ -1642,7 +1600,6 @@ Les différents conseils d’administration organisés en 2020 et l’examen des
 - le déploiement du télétravail : introduit en 2017 (pour 30 % de l’effectif des officiers de protection), le télétravail était en cours d’extension, en fin d’année 2019, pour les agents affectés à la protection des réfugiés et aux autres services support. En 2020, dans le contexte de la crise sanitaire, l’Office a été conduit à généraliser le télétravail pour toutes les activités pouvant être accomplies à distance. De nouveaux outils informatiques ont ainsi été déployés en 2020. Cette démarche permettra de revoir en 2021 le périmètre des missions concernées ainsi que le nombre des bénéficiaires du déploiement de ces outils.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Immigration et asile Programme n° 303 51 -->
 
 <!-- tableau id=p051-t150 pages=51 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -1690,7 +1647,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p052-t142 pages=52 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -1748,7 +1704,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Immigration et asile Programme n° 303 53 -->
 
 <!-- tableau id=p053-t142 pages=53 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -1810,7 +1765,6 @@ La SCSP représente la quasi-totalité des recettes de l’établissement. Minor
 En exécution, elle a été réduite de 7,5 M€ au troisième quadrimestre 2020 pour atteindre un montant final de 81,92 M€.  Elle est complétée de recettes fléchées à hauteur de 1,2 M€ émanant de financements européens. Le résultat comptable de +4,6 M€ de l’exercice est la conséquence du ralentissement de l’activité de l’établissement durant la crise sanitaire.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2020 -->
 
 Les dépenses de personnel et de fonctionnement ont été affectées par les conséquences de la crise sanitaire. Ainsi, les écarts entre les prévisions et l’exécution des dépenses de personnel inscrites au budget initial 2020 résultent du décalage sur plusieurs mois, entre mars et novembre, du recrutement et de l’intégration des 125 agents restant à recruter pour pourvoir le total des 200 nouveaux emplois inscrits au LFI 2020. Les écarts relatifs aux dépenses de fonctionnement s’expliquent pour leur part par le ralentissement de l’activité de l’établissement en raison de la crise sanitaire.
 
@@ -1853,7 +1807,6 @@ L’écart entre la prévision et l’exécution du plafond d’emplois (-94,5 E
 ## INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Intégration et accès à la nationalité française Programme n° 104 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1880,7 +1833,6 @@ Les étrangers primo-arrivants s’engagent dans un parcours d’intégration r�
 La signature du CIR implique le suivi d’une formation civique pour s’approprier les principes et valeurs de la République ainsi que le fonctionnement de la société française et d'une formation linguistique pour ceux des primo-arrivants le nécessitant. En 2020, 45,2 % des signataires du CIR n’avaient pas le niveau A1 du cadre européen commun de référence des langues à l’issue des tests d’évaluation et ont bénéficié d’une formation linguistique.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française BILAN STRATÉGIQUE Programme n° 104 57 -->
 
 Au-delà du CIR, l’étranger qui le souhaite peut poursuivre son parcours de formation linguistique délivrée par l’OFII pour atteindre le niveau A2 de connaissance du français. Ce niveau est l’une des conditions de délivrance de la carte de résident et permet à la France de se rapprocher des standards européens et de favoriser l’autonomie des étrangers dans notre société, notamment par l’accès à l’emploi et à la formation professionnelle. L’étranger peut ensuite bénéficier gratuitement d’une formation linguistique de niveau B1 (50 heures) organisée également par l’OFII.
 
@@ -1897,7 +1849,6 @@ Le programme 104 soutient également le fonctionnement de la sous-direction de l
 Enfin, les crédits du programme 104 participent à la mise en œuvre du plan de rénovation des foyers de travailleurs migrants (FTM) piloté par le délégué interministériel pour l’hébergement et l’accès au logement (DIHAL). Cette participation se traduit, sur la base d’un appel à projets national, par une contribution au financement de surcoûts liés à la réalisation de travaux de rénovation de foyers et à leur transformation en résidences sociales, de l’ingénierie sociale d’accompagnement de résidents immigrés, notamment de résidents âgés, de l’équipement en mobilier et de versement de l’aide transitoire au logement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Intégration et accès à la nationalité française Programme n° 104 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### L'ACCOMPAGNEMENT DES RÉFUGIÉS
 
@@ -1938,7 +1889,6 @@ Ces mesures ont commencé à être mises en œuvre en 2018 et se sont poursuivie
 ### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 59 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1994,7 +1944,6 @@ Mode de calcul :
 [(Nombre de signataires du contrat d’intégration républicaine (CIR) non dispensés et orientés vers le service public de l’emploi qui se sont inscrits lors de la durée du CIR à Pôle emploi ou à la mission locale) / Nombre de signataires du CIR non dispensés et orientés vers le service public de l’emploi ayant eu leur entretien de fin de CIR)] *100
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Compte tenu des données disponibles dans le système d’information de l’opérateur source de la donnée, la base de calcul est restreinte  : ne sont comptabilisées que les personnes sans emploi lors de l’entretien initial d’accueil, ayant exprimé à cette occasion le souhait d’être orienté vers le service public de l’emploi et déclarant s’être effectivement inscrits auprès de l’opérateur du service public de l’emploi concerné lors de l’entretien de bilan de fin de CIR.
 
@@ -2040,7 +1989,6 @@ Le départ officiel du délai est le dépôt du dossier en préfecture attesté 
 La durée moyenne d’instruction d’un dossier de naturalisation est établie à partir des délais de traitement de deux types de dossiers  : les dossiers des demandeurs ayant plus de 10 ans de résidence qui doivent être traités dans les 12 mois, et les dossiers des demandeurs ayant moins de 10 ans de résidence qui sont à traiter dans les 18 mois (la première catégorie de dossiers représente 60 % du total des dossiers et la seconde 40 %).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 61 -->
 
 Modalités d’interprétation  :
 
@@ -2055,7 +2003,6 @@ S'agissant des décisions favorables, les prévisions 2020 (320 jours) avaient �
 Pour les décisions défavorables, le délai de 185 jours en 2020 est conforme à la prévision initiale. Ces décisions sont prises directement par les plateformes ce qui permet d'atteindre un délai de traitement inférieur à celui des décisions favorables dont la chaîne de traitement implique également l'administration centrale, le service central de l’État civil puis la publication du décret au journal officiel.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2106,7 +2053,6 @@ Pour les décisions défavorables, le délai de 185 jours en 2020 est conforme �
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 63 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2149,7 +2095,6 @@ Pour les décisions défavorables, le délai de 185 jours en 2020 est conforme �
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p064-t225 pages=64 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2185,7 +2130,6 @@ Pour les décisions défavorables, le délai de 185 jours en 2020 est conforme �
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 65 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2226,7 +2170,6 @@ Pour les décisions défavorables, le délai de 185 jours en 2020 est conforme �
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p066-t136 pages=66 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -2264,7 +2207,6 @@ Pour les décisions défavorables, le délai de 185 jours en 2020 est conforme �
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 67 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2309,7 +2251,6 @@ Les crédits prévus au PLF 2020 ont été minorés de 5,75 M€ par un amendem
 Ils ont également été minorés par un amendement parlementaire organisant le transfert de 0,40 M€ de l’action n° 16 « Accompagnement du plan de traitement des foyers de travailleurs migrants » du programme 104 vers l’action n° 3 « Lutte contre l’immigration irrégulière » du programme 303 pour le déploiement de psychologues dans les centres de rétention administrative.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2342,7 +2283,6 @@ Par ailleurs, l’interruption du délai de paiement en 2019 suite aux désaccor
 La CICC a décidé des corrections d’un montant de 48,4 M€, sur une demande de paiement de 152,5 M€, ce qui vient minorer d’autant les recettes pouvant être perçues par la France sous forme de fonds de concours.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 69 -->
 
 Afin d’assurer les paiements dus malgré cette minoration des ressources, tout en optimisant la demande de remboursement 2020 auprès de la Commission européenne (laquelle dépend du montant des paiements effectués au 15 octobre de l’année) et en limiantr les risques de dégagement d'office, il a été nécessaire de mobiliser les crédits budgétaires de la mission « IAI » à hauteur de 38,9 M€, dont 20,7 M€ en AE et 20,4 M€ en CP sur le programme 104.
 
@@ -2364,7 +2304,6 @@ Le programme 104 a exécuté 43,5 M€ en AE et 43,3 M€ en CP au titre des f
 La mise en réserve initiale, qui s’est élevée à 24,43 M€ en AE et 24,44 M€ en CP, a été intégralement annulée.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2401,12 +2340,10 @@ La mise en réserve initiale, qui s’est élevée à 24,43 M€ en AE et 24,44
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 71 -->
 
 Le montant des restes à payer au 31 décembre 2020 s’élève à 1,8 M€. Il correspond à des dépenses de marchés publics de formations linguistiques passés au niveau national et en Île-de-France, à des conventions pluriannuelles d’objectifs pour le versement de subventions conclues à partir de 2017, pour une période de 2 ou 3 ans, au sein de l’action 12 - accompagnement des étrangers en situation régulière et à des marchés pluriannuels énergie-fluide de la SDANF.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2459,7 +2396,6 @@ En outre, 11,26 M€ de fonds européens au titre du FAMI ont été rattachés 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 73 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2507,7 +2443,6 @@ Exécution FDC : 6,49 M€ en AE et CP
 Les crédits de l’action 12 permettent le financement d’actions d’accompagnement complémentaires (sociales, professionnelles, linguistiques) facilitant, au-delà du CIR, la poursuite du parcours d’intégration républicaine durant les cinq années suivant l’obtention d’un titre de séjour délivré à l’étranger venant d’un pays hors de l'Union européenne. Ces actions s’inscrivent dans les priorités d’action de la politique d’intégration des étrangers primo-arrivants. Elles sont déployées principalement au niveau local, par le biais d’appels à projets régionaux ou départementaux lancés par les services déconcentrés (SGAR, DRJSCS, DDCS) et au niveau national ou interrégional via un appel à projets national et assurées essentiellement par le réseau associatif.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’écart entre la prévision et l'exécution sur les crédits nationaux s’explique par l’annulation de la mise en réserve (3,19 M€) , un transfert de 0,1 M€ vers le programme 129 « Coordination du travail gouvernemental » pour le financement de la fondation du Camp des Mille et un redéploiement des crédits vers les actions 15 « accompagnement des réfugiés » et 16 « accompagnement du plan de traitement des foyers de travailleurs migrants » lié à une moindre dépense sur les formations linguistiques de niveau A2/B1 impactées par la crise sanitaire et, dans une moindre mesure, sur les projets de partenariat avec les collectivités territoriales.
 
@@ -2549,7 +2484,6 @@ DÉPENSES D’INTERVENTION
 L’écart entre la prévision et l'exécution s’explique par la mise en réserve annulée (3,16 M€), un transfert vers le programme 129 (0,1 M€), un rattachement de fonds de concours inférieur aux prévisions (3,64 M€), une moindre dépense de la formation linguistique de niveau A2/B1 (2,99 M€) et un montant de dépenses de fonctionnement supérieur (+0,45 M€) aux prévisions 2020. Les crédits non consommés ont été redéployés au profit des actions 14 et 15, pour le financement de dispositifs d’hébergement des réfugiés en Île-de-France notamment, et de l'action 16 pour des actions d’accompagnement renforcé des résidents des foyers pour travailleurs migrants dans le cadre de la crise sanitaire.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 75 -->
 
 81 % des dépenses d’intervention sur les crédits nationaux ont été exécutées au niveau local, soit près de 37 M€, dans le cadre des priorités d’action transmises aux préfets par l'instruction du 27 décembre 2019. Les actions ont été déclinées de la manière suivante :
 
@@ -2593,7 +2527,6 @@ L’écart entre la prévision et la réalisation s’explique par l’applicati
 Les dépenses d’investissement ont notamment permis le remplacement du véhicule de service ainsi que des travaux de climatisation du bâtiment et ont fait l’objet d'un paiement partiel sur 2020 de 0,03  M€ au titre d'une avance sur la commande de véhicule et de 0,01 M€ au titre des travaux de climatisation.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -2637,7 +2570,6 @@ L’exécution au 31 décembre 2020 s’élève à 79,07 M€ en AE et CP. Elle
 Ces places ont été financées à un coût journalier moyen de 25 € (avec un complément journalier de 13 € par place pour les places spécialisées).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 77 -->
 
 ### 2 – Les actions d’accompagnement en faveur des réfugiés
 
@@ -2686,7 +2618,6 @@ Ces crédits ont également permis de financer des dispositifs spécifiques tels
 - le remboursement de primes et surcoûts Covid dans les CPH et les dispositifs d'hébergement des réfugiés en Île-de-France ainsi qu'à Mayotte (1,4 M€). Les surcoûts ainsi que les primes remboursés ont fait l'objet d'un cadrage de la direction de l'asile en lien avec les règles de prise en charge de la DGCS indiquées dans une circulaire du 24 juillet 2020.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 3 – Fonds de concours
 
@@ -2731,7 +2662,6 @@ L’écart entre la prévision et l’exécution s’explique par la mise en ré
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 79 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -2750,7 +2680,6 @@ Concernant les dépenses d’intervention, les crédits ont permis de soutenir l
 La crise sanitaire a contribué à mettre en lumière l’importance que revêt une accélération des opérations de transformation afin d’offrir une meilleure protection aux résidents.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2798,7 +2727,6 @@ En 2020, le programme 104 a principalement financé les opérateurs suivants :
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 81 -->
 
 <!-- tableau id=p081-t164 pages=81 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2836,7 +2764,6 @@ La sous exécution du plafond d'emplois en 2020 illustre les difficultés rencon
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -2865,7 +2792,6 @@ Il convient de noter la mise en place lors du premier confinement et dès le moi
 L’OFII a également en charge la mission de premier accueil des demandeurs d’asile et le pilotage du dispositif national d’accueil des demandeurs d’asile (DNA). En amont des prises en charge en centre d’accueil pour les demandeurs d’asile (CADA), l’OFII pilote un réseau de structures d’accueil, d’orientation et d’accompagnement des demandeurs d’asile. Ce réseau est composé de 34 plateformes d’accueil pour demandeurs d’asile (PADA), dont la gestion est assurée contractuellement par des prestataires dans le cadre de marchés publics pluriannuels. Un nouveau marché est mis en œuvre depuis 2019 et pour une durée de 3 ans. L’implantation des plateformes est articulée à la cartographie de la régionalisation de l’admission au séjour des demandeurs d’asile.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 83 -->
 
 En raison du caractère forfaitaire du marché, l’exécution 2020 de la dépense est proche de la prévision avec 38,02  M€ en CP pour 39,50 M€ inscrits au BI.
 
@@ -2902,7 +2828,6 @@ Outre la tenue de pré-CA et CA, organisés 3 fois par an et en tant que de beso
 Par ailleurs, au niveau du RFFIM, le club des tutelles et des opérateurs du ministère de l’intérieur permet à l’OFII de présenter ses avancées et résultats, notamment dans les domaines budgétaire et immobilier.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2020 -->
 
 De plus le schéma pluriannuel de stratégie immobilière (SPSI) 2020-2024 de l'OFII a été adopté lors du CA du 26 novembre 2020.
 
@@ -2949,7 +2874,6 @@ L’incohérence relative à la ventilation de la SCSP et des transferts s’agi
 Les 475,52 M€ versés au titre de l'ADA ne sont pas retracés dans les recettes et produits du compte financier dans la mesure où il s'agit d'un dispositif non budgétaire géré en compte de tiers.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 85 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3003,7 +2927,6 @@ Les financements effectivement perçus par l'OFII en 2020 en provenance de créd
 - au titre de l'action 2 du programme 303 : 6,02 M€ de frais de gestion ADA.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p086-t144 pages=86 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3066,7 +2989,6 @@ Les financements effectivement perçus par l'OFII en 2020 en provenance de créd
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 87 -->
 
 <!-- tableau id=p087-t142 pages=87 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3116,7 +3038,6 @@ Les aides au retour volontaire sont également en forte diminution en 2020 avec 
 Les opérations pour compte de tiers correspondent aux crédits d'interventions versés à l'OFII par le programme 303 au titre de la prise en charge de l'allocation pour demandeur d'asile (ADA).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p088-t136 pages=88 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

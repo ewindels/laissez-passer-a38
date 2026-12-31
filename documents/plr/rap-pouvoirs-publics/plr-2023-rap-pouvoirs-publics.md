@@ -63,7 +63,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 7 -->
 
 # Récapitulation des crédits
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 # Présidence de la République
 
@@ -132,7 +130,6 @@ L’exécution 2023 est marquée par une hausse des dépenses totales à 124,25 
 Malgré cela, le pilotage resserré et les actions mises en œuvre tout au long de l’année, ont permis de limiter les reports de crédits sur 2024, tout en présentant un solde de trésorerie à hauteur de 3 M€ au 31 décembre 2023. Ces résultats sont en partie liés à des recettes exceptionnelles financières, à la priorisation et au gel de projets d’investissement, ainsi qu’aux efforts de maîtrise des dépenses de fonctionnement, hors activité présidentielle, qui, à périmètre constant, se traduisent par une baisse de 0,4 % par rapport à 2022, soit près de 100 k€ en euros courants. Toutefois si l’on prend en compte les effets de l’inflation cumulée sur la période 2022-2023 (+10,1 %), les dépenses de fonctionnement, hors activité présidentielle, diminuent de 9,5 % en euros constants sur la période, soit un gain de 2,57 M€.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 ### PRÉSENTATION BUDGÉTAIRE
 
@@ -147,7 +144,6 @@ Ce résultat tient compte de plusieurs facteurs, notamment la hausse des dépens
 Les dépenses sont détaillées ci-après par nature de dépenses et par destination :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ### A - Les dépenses de personnel (72,94 M€ en AE et en CP)
 
@@ -166,7 +162,6 @@ Les dépenses de fonctionnement 2023, hors activité présidentielle, s’élèv
 Les dépenses de fonctionnement liées à l’activité présidentielle s’élèvent à 3,7 M€ en crédits de paiement, en hausse de 26 % par rapport à 2022. Cette augmentation est notamment liée à l’impact des travaux des grandes cuisines (début de chantier en juillet 2022 ; fin de chantier prévue en avril 2024), qui ont bouleversé l’organisation des grands évènements tels que les dîners d’État qui ont dû être délocalisés en dehors du Palais de l’Élysée. Cela n’est pas sans conséquences sur le volume des dépenses, puisque cette organisation engendre d’importants frais liés à des prestations externes (traiteur, intérim, scénographie) qui sont normalement internalisées dans le cadre des réceptions au Palais.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ### D - Les dépenses d’investissement (6,91 M€ en AE et 6,92 M€ en CP)
 
@@ -193,7 +188,6 @@ Le travail d’optimisation des recettes propres, particulièrement les demandes
 Le volume des crédits de paiement 2023 à hauteur de 124,25 M€ est financé pour partie par la dotation et les produits propres à hauteur de 114,78 M€. Il en résulte un déficit budgétaire de 9,47 M€ budgétairement. Ce déficit illustre le besoin d’un recalibrage réaliste de la dotation de la présidence de la République restée inchangée de 2017 à 2022.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 # Assemblées parlementaires
 
@@ -221,7 +215,6 @@ Le montant des crédits initiaux ouverts au titre des dotations des assemblées 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ## La Chaîne parlementaire
 
@@ -238,7 +231,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 # Conseil constitutionnel
 
@@ -298,7 +290,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 L’évolution des dépenses par rapport aux années précédentes On rappelle que l’année 2022 (et dans une moindre mesure 2021) a été marquée par des dépenses supplémentaires liées au rôle du Conseil dans le contrôle des élections présidentielle et législatives, couvertes par une dotation de 2 500 000 €. Ces dépenses sont isolées dans les tableaux. Hors dépenses liées aux élections, on constate en 2023 par rapport à 2022 :
 
@@ -315,7 +306,6 @@ Les recettes totales (dotation budgétaire + quelques recettes propres) se sont 
 Dans de moindres proportions, les dépenses de personnel (hors membres) ont été supérieures aux prévisions. En revanche, les dépenses relatives aux rémunérations des membres et aux investissements ont été moindres que prévu.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 # Cour de justice de la République
 

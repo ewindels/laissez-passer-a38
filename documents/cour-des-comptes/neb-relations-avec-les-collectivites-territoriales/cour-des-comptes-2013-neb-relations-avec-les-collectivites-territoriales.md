@@ -98,7 +98,6 @@ En dépit de cette augmentation, des sous-consommations par rapport aux crédits
 Ainsi que la Cour l’a déjà antérieurement relevé, la spécificité de cette mission limite les marges de gestion du responsable des programmes et se prête mal à l’application uniforme qui est faite de la mise en réserve sur tous les crédits de la mission.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS AVEC LES 5 -->
 
 #### 2 - L’appréciation d’ensemble sur la gestion budgétaire
 
@@ -137,7 +136,6 @@ La mission poursuit deux objectifs principaux. Il s’agit d’une part de compe
 [^1]: 1 Le secrétaire général des ministères financiers aurait dû émettre un avis. Le CBCM des ministères financiers a validé le document de répartition initiale des crédits et des emplois des programmes 119, 120 et 121.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 7 AVEC LES -->
 
 Les autres crédits de la mission servent à financer une partie des dépenses de fonctionnement de la direction générale des collectivités locales, des aides exceptionnelles aux collectivités territoriales et les subventions pour travaux divers d’intérêt local. Cette dernière dotation est traditionnellement abondée lors du vote de la loi de finances par les crédits dits de la « réserve parlementaire » ; si les crédits de la mission ont augmenté de 5 % entre le projet de loi et la loi de finances (+ 127 M€), c’est en grande partie (pour 106 M€) en raison des subventions pour travaux divers d’intérêt local.
 
@@ -148,7 +146,6 @@ Les dépenses de la mission ne représentent qu’une faible part des flux finan
 [^2]: 2 Article 111 de la loi n°2012-1509 du 29 décembre 2012 de finances pour 2013. 3 DGD relative à l’élaboration et à la mise en œuvre des documents d’urbanisme. 4 Décret n°2013-363 du 26 avril 2013 relatif aux dotations de l’État aux collectivités territoriales et à la péréquation des ressources fiscales. 5 Circulaire n° INT/B/13/20884/C du 2 août 2013. 6 La consommation de CP est de 2,72 Md€ pour des transferts financiers de 99,8 Md€ (TDIL et fiscalité transférée compris) en 2013.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Même si la dotation générale de décentralisation est « gelée » à compter de 2009 en application de l’article 30 de la loi de finances pour 20127, les crédits budgétaires de la mission augmentent progressivement, compte tenu de nouveaux transferts : + 11 % entre 2009 et 2014.
 
@@ -181,7 +178,6 @@ A droit constant, des économies ne semblent pas possibles sur ces dotations au 
 [^7]: 7 Loi n°2011-1977 du 28 décembre 2011 de finances pour 2012.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 9 AVEC LES -->
 
 <!-- tableau id=p009-t191 pages=9 -->
 - **Titre** : Programmation et exécution des crédits en CP
@@ -220,7 +216,6 @@ La direction générale des collectivités locales a procédé à un retraitemen
 [^8]: 8 L’écart s’explique par le fait que la restitution du « cœur de Chorus » intègre, au titre de 2013, l’ensemble des minorations d’AE qui portent sur tous les millésimes d’AE encore ouvertes à la différence de l’infocentre Chorus.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t191 pages=10 -->
 - **Titre** : Aperçu général de l’exécution des crédits en CP
@@ -247,7 +242,6 @@ Les dotations au titre de la décentralisation sont exécutées à 100 %. En out
 [^9]: 9 Loi n°2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 11 AVEC LES -->
 
 Dès le document prévisionnel de gestion (DPG) de 2013, la direction générale des collectivités locales a fait valoir un besoin complémentaire en AE et CP de 14,5 M€ pour la dotation de développement urbain (DDU) et de 9,2 M€ pour la dotation d’équipement des territoires ruraux (DETR), qui devait être financé par des reports de crédits. Or, les arrêtés de reports des 28 et 29 mars 2013 n’ont octroyé au programme 119 que 1,3 M€ en AE et 0,65 M€ en CP. Le responsable de programme prévoyait de consommer 100 M€ de plus en 2013 qu’en 201210. In fine, si toutes les AE disponibles ont été consommées, sans reports, près de 40 M€ de CP ont été annulés dans le cadre de la loi de finances rectificative, dont 4,5 M€ au titre de la DETR et 35 M€ pour la DDU. Ces crédits étaient devenus sans emploi (cf. infra). Il existe donc un écart significatif entre les besoins exprimés, les crédits votés et l’exécution en CP, principalement pour la DDU. Il convient néanmoins de noter que la DDU avait bénéficié d’une augmentation de 25 M€, par amendement gouvernemental, lors des débats au Parlement à la suite de la grève de la faim du maire de Sevran.
 
@@ -271,7 +265,6 @@ Le DPG du programme 122 faisait également apparaître des besoins complémentai
 La direction générale des collectivités locales reconnaît que ces reports lui permettent de financer « un certain nombre de sous-actions […] qui ne font pas l’objet d’une ouverture de crédits en loi de finances, 10 865,02 M€ en AE et 832,19 M€ en CP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 et qui sont par conséquent alimentées par des crédits obtenus par report ». Ainsi, le projet de loi de finances n’est pas totalement sincère puisque certaines catégories d’opérations retracées dans les documents budgétaires seront en fait financées par des reports de crédits. Il conviendrait de prévoir les crédits en loi de finances initiale en réduisant, à due concurrence, le montant des reports de crédits. Les évolutions en AE et CP au cours de l’année 2013 sont détaillées par dispositif d’aide aux collectivités du programme 122 en annexe A à la présente note.
 
@@ -288,7 +281,6 @@ Un transfert de ce poste de dépense vers le programme 552 - Dépenses accidente
 Il existe également un écart entre le projet de budget, les crédits votés, la prévision d’exécution et la consommation finale pour les subventions pour travaux divers d’intérêt local. La prévision d’exécution dans le DPG exprimait un besoin d’AE et de CP supérieur aux crédits votés. Pourtant la consommation des AE aura été finalement inférieure de 15,4 M€ aux crédits initiaux, alors que la consommation des CP aura été supérieure de 13,9 M€ grâce aux reports de crédits. Ces variations soulèvent des interrogations sur la qualité de la programmation de ces dépenses.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 13 AVEC LES -->
 
 ###### Les restructurations du ministère de la défense
 
@@ -305,7 +297,6 @@ Concernant la mise en sécurité des établissements scolaires, il s’agit en f
 [^11]: 11 Programme 212 - Soutien de la politique de la défense de la mission Défense. 12 Programme 112 - Impulsion et coordination de la politique d’aménagement du territoire de la mission Politique des territoires.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 2 - Une articulation AE-CP perfectible
 
@@ -322,7 +313,6 @@ Une partie des CP du programme 122 ouverts en loi de finances initiale de l’an
 Les programmes de la mission Relations avec les collectivités territoriales connaissent une mise en réserve de leurs crédits à hauteur de 6 % en 2013, par application de la norme générale relative aux crédits 13 Financé par redéploiement interne à partir des reports de crédits éventuels en 2014. 14 Entre 12 M€ et 21 M€ sur les quatre dernières années (données PAP). 15 408,1 M€ d’AE au PLF 2013 engendrent 408,1 M€ de CP la même année, comme s’il n’y avait pas de nouveaux restes à payer.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 15 AVEC LES -->
 
 autres que de dépenses de rémunération16. La mission a également contribué au « surgel » à hauteur de 38,01 M€ sur les programmes 119 et 122.
 
@@ -337,7 +327,6 @@ Comme chaque année, le ministère a demandé, dès le début de la gestion, la 
 [^16]: 16 Circulaire DF-1BE-12-3207 du 29 novembre 2012 du ministre délégué chargé du budget. 17 Le surgel représente 1,4 % des CP de la mission Relations avec les collectivités territoriales alors que 2 M€ correspondent à 2,5 % de l’enveloppe programmée des subventions des travaux divers d’intérêt local. 18 Tamponné n°33 du 18 novembre 2013.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour le programme 122, seules les AE ont été dégelées (36,39 M€) en novembre, mais le montant final de l’exécution montre que la libération totale des AE n’était pas nécessaire. S’agissant des CP gelés du programme 122, le responsable de programme n’en a pas obtenu le dégel dans un premier temps, alors même qu’il devait verser la dotation pour les bibliothèques municipales et départementales de prêt (18,3 M€) et la dotation globale de fonctionnement des provinces de Nouvelle-Calédonie (6,2 M€). Il a donc utilisé les 25 M€ de reports de crédits de 2012 sur 2013 au titre du fonds « emprunts structurés ». Ce n’est que fin décembre, quand le versement des 25 M€ devait être effectué, après la date limite de fin de gestion, que les CP ont été dégelés sur le programme 122 à due concurrence. Le ministère a demandé un report en 2014 des CP restants qui n’ont pas été dégelés mais qui n’ont pas non plus été annulés pour 12,7 M€.
 
@@ -352,7 +341,6 @@ Le programme 122 - Concours spécifiques et administration fait partie des progr
 [^19]: 19 Arrêtés des 28 et 29 mars 2013 relatifs aux reports de crédits de 2012 sur 2013. 20 Loi n°2012-1509 du 29 décembre 2012 de finances pour 2013. 21 Soit un montant bien supérieur à la limite de 3 % en vertu de l’article 15 de la loi organique relative aux lois de finances (16,1 M€).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 17 AVEC LES -->
 
 Sur les 54,2 M€, 25 M€ avaient été ouverts par la troisième loi de finances rectificative pour 2012 compte-tenu de la création du fonds pour les emprunts toxiques contractés par les collectivités23. Ils avaient été reportés en 2013 de telle sorte que la totalité du montant a été versée à l’Agence de services et de paiement (ASP) en décembre 2013. Ce report de 25 M€, et par conséquent l’article de majoration, étaient donc justifiés. Les 29,2 M€ restants n’ont pas été consommés dans leur intégralité puisque le montant des CP pouvant être reportés en 2014 s’élève à 24,6 M€ pour le programme 122. Le report en 2013 de l’intégralité des crédits non consommés à fin 2012 ne paraît ainsi pas justifié.
 
@@ -381,7 +369,6 @@ Les trois autres programmes sont soumis au plafond de 3 % qui limite le report p
 [^22]: 22 Exposé des motifs de l’article 39 du projet de loi de finances pour 2012 et de l’article 54 du projet de loi de finances pour 2013. 23 Article 4 de la loi de finances rectificatives du 29 décembre 2012.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le décret d’avance du 28 novembre 201324 a conduit à l’ouverture de 43,5 M€ en AE pour le programme 122 pour l’indemnisation des calamités publiques pour les biens non assurables des collectivités territoriales. Ce dispositif, non doté en AE en loi de finances pour 2013, est abondé en crédits en cours de gestion une fois connu et définitivement arrêté le niveau des indemnisations des événements de l’année antérieure, voire de l’année en cours. Ainsi ces ouvertures de crédits sont nécessaires afin de permettre de couvrir les besoins relatifs aux indemnisations des intempéries.
 
@@ -392,7 +379,6 @@ Le système d’indemnisation pourrait être dévoyé si d’autres critères é
 [^24]: 24 Décret n°2013-1072 du 28 novembre 2013 portant ouverture et annulation de crédits à titre d’avance. 25 Conseil général de l’agriculture, de l’alimentation et des espaces ruraux, conseil général de l’environnement et du développement durable, inspection générale de l’administration et inspection générale des finances. 26 Lettre de mission du 24 juin 2013 du ministre de l’intérieur et des ministres chargés de l’agriculture, de l’écologie et du budget. 27 Compte-rendu de la réunion interministérielle tenue le 22 octobre 2013. 28 La circulaire n°COTB1118700C du 7 octobre 2011 ne mentionne, parmi les critères, que « la capacité contributive de la commune » et non des autres collectivités. 29 Circulaire n°COTB1118700C du 7 octobre 2011 relative aux règles d’emploi des subventions d’équipement aux collectivités territoriales et leurs groupements pour la réparation des dégâts causés par les calamités publiques.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 19 AVEC LES -->
 
 »30.
 
@@ -405,7 +391,6 @@ Cette ouverture d’AE entraînera logiquement un besoin de CP dès 2014. Le DPG
 [^30]: 30 Rapport de la mission d’inspection interministérielle, page 39. 31 Le programme 122 n’a pas consommé 59,27 M€ d’AE en 2013 dont 35,93 pour les calamités publiques. 32 14,27 M€ d’AE sont demandées en report pour un besoin estimé en 2014 à 6 M€. 33 Article 12 de la loi organique relative aux lois de finances.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 c) Une loi de finances rectificative ouvrant et
 
@@ -422,7 +407,6 @@ Les ouvertures en loi de finances rectificative sont traditionnelles pour tenir 
 [^34]: 34 Au titre de la mise en œuvre de la loi du 11 octobre 1985 relative à la prise en charge par l’État, les départements et les régions des dépenses de personnel, de fonctionnement et d’équipement des services placés sous leur autorité. 35 Ajustement de la compensation allouée au titre du transfert des services en charge des ports.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 21 AVEC LES -->
 
 d) Une utilisation appropriée de la fongibilité des
 
@@ -443,7 +427,6 @@ Depuis 2008, l’ensemble des crédits du titre 2 nécessaires pour la gestion d
 [^36]: 36 Décret n°2013-1045 du 20 novembre 2013 portant transfert de crédits.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Conduite et pilotage des politiques de l’intérieur de la mission Administration générale et territoriale de l’État.
 
@@ -460,7 +443,6 @@ Les dépenses de fonctionnement du comité des finances locales sont financées 
 [^37]: 37 Article 27 de la loi organique relative aux lois de finances. 38 Loi n°79-15 du 3 janvier 1979 instituant une dotation globale de fonctionnement versée par l’Etat aux collectivités locales et à certains de leurs groupements et aménageant le régime des impôts directs locaux pour 1979.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 23 AVEC LES -->
 
 Les dépenses de fonctionnement de la direction générale des collectivités locales, comme c’est déjà le cas pour la direction générale des outre-mer, pourraient être transférées au programme 216 - Conduite et pilotage des politiques de l’intérieur de la mission Administration générale et territoriale de l’État. Comme pour les crédits de titre 2, la comptabilité d’analyse des coûts permettra de calculer les coûts complets du programme 122 en intégrant la part des dépenses de fonctionnement qui lui reviennent.
 
@@ -477,7 +459,6 @@ Ces dépenses sont inéluctables car liées à la mise en œuvre de la Constitut
 Enfin, les subventions pour travaux divers d’intérêt local, au sein du programme 122, pour lesquelles l’essentiel du montant des crédits n’est arrêté chaque année que lors des débats parlementaires, constituent également des dépenses d’intervention. Les bénéficiaires sont choisis par les présidents des commissions des finances du Parlement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t203 pages=24 -->
 - **Titre** : Crédits disponibles et crédits consommés pour les « subventions pour travaux divers d’intérêt local »
@@ -505,7 +486,6 @@ La quasi-totalité des 20 départements41 ayant bénéficié en 2013 de la subve
 [^39]: 39 Prévisions de consommation en 2014 (DPG), intégrant les reports de crédits et un besoin de crédits supplémentaires. 40 Y compris les reports de 2012 sur 2013 (8,46 M€ en AE et 0,096 M€ en CP). 41 Les deux seules exceptions sont le Val-de-Marne et l’Allier.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 25 AVEC LES -->
 
 Par comparaison, la moyenne de DETR par habitant42 s’est établie à 8,70 € en 2013 pour un maximum de 54,72 € et un minimum de zéro (cf. annexe D). Le nombre de départements ayant bénéficié d’un montant de subventions compris entre 0,5 et 1,5 fois la moyenne s’est élevé à 49, tandis que 41 départements ont perçu un montant supérieur à 1,5 fois la moyenne nationale. Sur les 20 départements ayant perçu le plus de subventions en 2013, 17 étaient déjà dans cette situation entre 2010 et 2012. Tant pour les travaux divers d’intérêt local que la DETR, la Lozère est le département qui obtient le plus.
 
@@ -520,7 +500,6 @@ La direction générale des collectivités locales bénéficie de deux applicati
 Le module ACTES43 BUDGETAIRES, qui a été déployé dans les préfectures depuis 2011, permet la transmission simultanée des budgets et 42 Pour la DETR l’administration utilise le critère de population « DGF » incluant les résidents secondaires, pour les TDIL l’analyse de la Cour a toujours pris comme référence la population INSEE. 43 Aide au contrôle de légalité dématérialisé.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 des comptes administratifs au préfet au titre du contrôle budgétaire et au comptable public. 1 888 nouvelles collectivités émettrices ont rejoint la démarche en 2013, en plus des 904 premiers raccordés de l’année 2012. Les maquettes suivantes sont proposées à ces collectivités au format dématérialisé : la M. 1444 (présentations par nature et par fonction), les déclinaisons de la M. 445, la M. 5246 (présentations par nature et par fonction), la M. 6147 et la M. 7148 (présentation par fonction). Ces maquettes dématérialisées sont actualisées tous les ans, lors de l’entrée en vigueur des arrêtés d’actualisation des instructions budgétaires et comptables. L’année 2014 sera essentiellement consacrée aux travaux de dématérialisation de la nouvelle nomenclature budgétaire et comptable applicable aux futures métropoles : la M. 57.
 
@@ -533,7 +512,6 @@ Sans objet.
 [^44]: 44 Applicable aux communes et aux établissements publics communaux et intercommunaux à caractère administratif. 45 Applicable aux services publics locaux industriels et commerciaux. 46 Pour les départements et de leurs établissements publics administratifs. 47 Pour les services départementaux d'incendie et de secours. 48 Applicable aux régions. 49 Cotisation sur la valeur ajoutée.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 27 AVEC LES -->
 
 ### F - La persistance d’une dépense fiscale reconnue comme inefficace
 
@@ -546,7 +524,6 @@ Une conférence fiscale a été organisée en 2013 conformément à la circulair
 [^50]: 50 En application de l’article 12 de la loi de programmation des finances publiques du 9 février 2009, l’ensemble des dépenses fiscales et niches sociales existantes à cette date, à savoir 538 mesures dérogatoires fiscales et sociales, ont fait l’objet d’une évaluation de leur bilan coût/efficacité. Ce travail été mené sous la direction d'un comité d'évaluation mis en place à cette fin, présidé par M. Henri Guillaume. Le rapport a été publié en juin 2011. 51 Circulaire du ministre de l’économie et des finances et du ministre délégué chargé du budget du 5 avril 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## III - Régularité, performance, soutenabilité budgétaires
 
@@ -563,7 +540,6 @@ Au titre de l’arrêté du 26 janvier 200654, le visa préalable du contrôleur
 [^52]: 52 Une moitié est financée par une réduction du produit des amendes de circulation et du stationnement destiné aux collectivités territoriales, l’autre par des crédits du budget général du programme 122 - Concours spécifiques et administration. 53 Article 92 de la loi n°2013-1278 du 29 décembre 2013 de finances pour 2014. 54 Arrêté du 26 janvier 2006 relatif au contrôle financier des programmes et des services du ministère de l'intérieur et de l'aménagement du territoire supprimé par l’arrêté du 16 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire des ministères de l’intérieur et des outre-mer pris en application de l'article 105 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 29 AVEC LES -->
 
 10 décembre. À partir de 2015, l’État versera au fonds la totalité des 100 M€, dont la sera financée par une contribution du secteur bancaire, via un relèvement de la taxe de risque systémique.
 
@@ -580,7 +556,6 @@ Si les rétablissements de crédits doivent, en règle générale, être exercé
 [^55]: 55 Article 83 de la loi n°2010-1658 du 29 décembre 2010 de finances rectificative pour 2010. 56 Évaluation préalable de l’article 34 du quatrième projet de loi de finances rectificative pour 2010. 57 En application d’une convention signée par la directrice de la protection judiciaire de la jeunesse, le directeur du budget, le directeur général des collectivités locales et le président directeur général de l’ASP, conformément au protocole signé le 31 mai 2013 entre l’État et l’assemblée de départements de France relatif au dispositif national de mise à l’abri, d’évaluation et d’orientation des mineurs isolés étrangers 58 Article 7 de l’arrêté du 2 juin 1986 relatif aux modalités de comptabilisation des recettes et des dépenses de l’État.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Toutefois, au titre de l’article 17 de la loi organique relative aux lois de finances, ne peuvent donner lieu à rétablissement de crédits que « les recettes provenant de la restitution au Trésor de sommes payées indûment ou à titre provisoire sur crédits budgétaires [ou] les recettes provenant de cessions entre services de l’Etat ayant donné lieu à paiement sur crédits budgétaires ». Aucune de ces deux conditions n’était remplie.
 
@@ -595,7 +570,6 @@ De fait, aucun objectif ou indicateur n’est associé aux programmes 120 Concou
 [^59]: 59 Note du 28 mars 2013.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 31 AVEC LES -->
 
 Le projet annuel de performances de la mission Relations avec les collectivités territoriales contient une annexe B présentant des indicateurs se rapportant aux prélèvements sur recettes et se rattachant à trois objectifs.
 
@@ -614,7 +588,6 @@ La baisse des concours financiers de l’État aux collectivités imputée sur l
 [^60]: 60 Prévisions 2013 (PAP 2013). 61 Prévisions 2014 (PAP 2014).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le premier indicateur, qui concerne la péréquation verticale, est conçu en divisant le montant de péréquation verticale par le montant de DGF notifié pour chacune des catégories de collectivité, chacune correspondant à un sous-indicateur. La péréquation verticale bénéficie par la loi de finances d’une dynamique positive puisque celle-ci accroît sa part chaque année au sein de la DGF. Cette progression s’effectue par une diminution corrélative de deux autres composantes de la DGF, les dotations de garantie et de compensation compte-tenu du gel de la DGF jusqu’en 2013. L’indicateur, qui mesure la part de la péréquation verticale respectivement communale, départementale et régionale de la DGF, ne fait ainsi que constater mécaniquement les choix du législateur. En 2013, les prévisions pour chacune de ces composantes étaient respectivement de 24,00 %, 11,40 % et 3,45 %. Les résultats 2013 dépassent ces objectifs puisqu’ils sont respectivement de 24,95 %, 11,50 % et 3,54 %. Les cibles pour 2014 et 2015 sont encore plus ambitieuses.
 
@@ -631,7 +604,6 @@ onds de péréquation titre onéreux (DMTO)63 et, depuis 2013, comme le recomman
 [^65]: 65 Article 113 de la loi de finances pour 2013 et article L. 3335-1 du code général des collectivités territoriales.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 33 AVEC LES -->
 
 A compter de 2014, un nouveau sous-indicateur relatif à la péréquation horizontale régionale a été mis en place à la suite de la cr
 
@@ -650,7 +622,6 @@ Ce dernier objectif comporte trois indicateurs. Le premier mesure la proportion 
 [^67]: 67 Article 113 de la loi de finances pour 2013 et article L. 4332-9 du code général des collectivités territoriales. 68 CVAE, IFER, FNGIR.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### C - La soutenabilité budgétaire
 
@@ -667,7 +638,6 @@ Les données relatives aux charges à payer ne sont pas encore disponibles pour 
 [^69]: 69 L’écart entre les engagements et les paiements était de 17,95 M€ en 2011 contre 93,84 en 2013. 70 Données du PAP 2014. 71 Données du PAP 2013.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 35 AVEC LES -->
 
 ## IV - Les recommandations de la Cour
 
@@ -698,7 +668,6 @@ Au titre de 2012, la Cour a donc formulé les recommandations suivantes :
 La première recommandation a été prise en compte par la direction générale des collectivités locales dès le projet de loi de finances pour 2013 avec des crédits inscrits pour les calamités publiques et les restructurations de la Défense. Concernant la deuxième recommandation, bien que les conditions de levée de la réserve n’aient pas fondamentalement changé, il ne semble pas que des difficultés majeures aient perturbé la gestion 2013. La troisième est une priorité pour la direction générale qui a bien pris en compte la nécessité de développer chaque année de nouveaux modules et d’interfacer l’application « Colbert départemental » avec CHORUS, avec les préfectures en France métropolitaine et dans les outre-mer. La dernière recommandation n’a pas encore été mise en œuvre mais elle devrait l’être, à compter du rapport annuel de performances pour 2013, conformément à l’article 54 de la loi organique relative aux lois de finances, modifié par la loi organique du 11 octobre 2013.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### B - Récapitulatif des recommandations formulées au titre de 2013
 

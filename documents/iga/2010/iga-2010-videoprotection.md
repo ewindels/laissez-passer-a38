@@ -106,7 +106,6 @@ l’administration
 ## Novembre 2010
 
 <!-- p. 3 -->
-<!-- entete-page: 1/3 -->
 
 Synthèse du rapport complémentaire sur l’efficacité de la vidéoprotection - n° 010-059-2, établi par D. Chabrol, P. Debrosse- IGA, JP. Sallaz - IGPN, R. Mertès - IGGN
 
@@ -129,7 +128,6 @@ Trois fonctionnalités de ces équipements doivent être distinguées : leur eff
 IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection novembre 2010
 
 <!-- p. 4 -->
-<!-- entete-page: 2/3 -->
 
 Synthèse du rapport complémentaire sur l’efficacité de la vidéoprotection - n° 010-059-2, établi par D. Chabrol, P. Debrosse- IGA, JP. Sallaz - IGPN, R. Mertès - IGGN
 
@@ -152,7 +150,6 @@ Au total, la vidéoprotection s’inscrit dans la dynamique des réseaux de tran
 IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection novembre 2010
 
 <!-- p. 5 -->
-<!-- entete-page: 3/3 -->
 
 Synthèse du rapport complémentaire sur l’efficacité de la vidéoprotection - n° 010-059-2, établi par D. Chabrol, P. Debrosse- IGA, JP. Sallaz - IGPN, R. Mertès - IGGN
 
@@ -169,7 +166,6 @@ Sur ces bases, la mission propose des conclusions qui corroborent celles qu’el
 IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection novembre 2010
 
 <!-- p. 6 -->
-<!-- entete-page: 4/3 -->
 
 Synthèse du rapport complémentaire sur l’efficacité de la vidéoprotection - n° 010-059-2, établi par D. Chabrol, P. Debrosse- IGA, JP. Sallaz - IGPN, R. Mertès - IGGN
 
@@ -1974,7 +1970,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p081-t137 pages=81 -->
 - **Titre** : Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
@@ -2008,7 +2003,6 @@ grande couronne
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p082-t137 pages=82 -->
 - **Titre** : Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
@@ -2042,7 +2036,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p083-t137 pages=83 -->
 - **Titre** : Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
@@ -2191,7 +2184,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p087-t137 pages=87 -->
 - **Titre** : Vols avec violence à main armée - index 15 - 16 - 17 - 19
@@ -2225,7 +2217,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p088-t137 pages=88 -->
 - **Titre** : Vols avec violence à main armée - index 15 - 16 - 17 - 19
@@ -2259,7 +2250,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p089-t137 pages=89 -->
 - **Titre** : Vols avec violence à main armée - index 15 - 16 - 17 - 19
@@ -2406,7 +2396,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p093-t137 pages=93 -->
 - **Titre** : Vols avec violence avec arme blanche - index 20 - 22
@@ -2440,7 +2429,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p094-t137 pages=94 -->
 - **Titre** : Vols avec violence avec arme blanche - index 20 - 22
@@ -2474,7 +2462,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p095-t137 pages=95 -->
 - **Titre** : Vols avec violence avec arme blanche - index 20 - 22
@@ -2623,7 +2610,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p099-t137 pages=99 -->
 - **Titre** : Vols avec violence sans arme - index 23 - 25 - 26
@@ -2657,7 +2643,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p100-t137 pages=100 -->
 - **Titre** : Vols avec violence sans arme - index 23 - 25 - 26
@@ -2691,7 +2676,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p101-t137 pages=101 -->
 - **Titre** : Vols avec violence sans arme - index 23 - 25 - 26
@@ -2840,7 +2824,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p106-t137 pages=106 -->
 - **Titre** : TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
@@ -2874,7 +2857,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p107-t137 pages=107 -->
 - **Titre** : TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
@@ -2908,7 +2890,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p108-t137 pages=108 -->
 - **Titre** : TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
@@ -3055,7 +3036,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p112-t137 pages=112 -->
 - **Titre** : Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
@@ -3089,7 +3069,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p113-t137 pages=113 -->
 - **Titre** : Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
@@ -3123,7 +3102,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p114-t137 pages=114 -->
 - **Titre** : Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
@@ -3270,7 +3248,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p118-t137 pages=118 -->
 - **Titre** : Vols simples - index 31 -32 - 35 - 36 - 37 - 38
@@ -3304,7 +3281,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p119-t137 pages=119 -->
 - **Titre** : Vols simples - index 31 -32 - 35 - 36 - 37 - 38
@@ -3338,7 +3314,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p120-t137 pages=120 -->
 - **Titre** : Vols simples - index 31 -32 - 35 - 36 - 37 - 38
@@ -3475,7 +3450,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p124-t137 pages=124 -->
 - **Titre** : Autres vols simples contre des particuliers dans des locaux ou lieux publics - index 43
@@ -3509,7 +3483,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p125-t137 pages=125 -->
 - **Titre** : Autres vols simples contre des particuliers dans des locaux ou lieux publics - index 43
@@ -3543,7 +3516,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p126-t137 pages=126 -->
 | Autres vols simples contre des particuliers dans des locaux ou lieux publics - index 43 2009 -7,9% -8,9% -17,3% -1,4% 32 333 13 345 6 108 12 880 | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
@@ -3701,7 +3673,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p131-t137 pages=131 -->
 - **Titre** : Coups et blessures volontaires - index 6 - 7
@@ -3735,7 +3706,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p132-t137 pages=132 -->
 - **Titre** : Coups et blessures volontaires - index 6 - 7
@@ -3769,7 +3739,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p133-t137 pages=133 -->
 - **Titre** : Coups et blessures volontaires - index 6 - 7
@@ -3920,7 +3889,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
 
 <!-- tableau id=p138-t137 pages=138 -->
 - **Titre** : Autres destructions et dégradations - index 66 - 67 - 68
@@ -3954,7 +3922,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
 
 <!-- tableau id=p139-t137 pages=139 -->
 - **Titre** : Autres destructions et dégradations - index 66 - 67 - 68
@@ -3988,7 +3955,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
 
 <!-- tableau id=p140-t137 pages=140 -->
 - **Titre** : Autres destructions et dégradations - index 66 - 67 - 68
@@ -4142,7 +4108,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p145-t137 pages=145 -->
 TOTAL Vols avec violence - Index 15 - 16 - 17 - 19 -20 - 22 - 23 - 25 - 26
@@ -4292,7 +4257,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p149-t137 pages=149 -->
 Vols avec armes - Index 15 - 16 - 17 - 19
@@ -4432,7 +4396,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p153-t137 pages=153 -->
 Vols avec violence avec arme blanche - Index 20 - 22
@@ -4570,7 +4533,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p157-t137 pages=157 -->
 Vols avec violence sans arme - Index 23 - 25 - 26
@@ -4722,7 +4684,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p162-t137 pages=162 -->
 TOTAL Cambriolages et vols sans violence - Index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
@@ -4860,7 +4821,6 @@ Tableau 4 : Faits constatés par habitant - TOUTES CSP de 100 000 à 150 000 hab
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p166-t137 pages=166 -->
 Cambriolages hors locaux d'habitation et résidences secondaires - Index 29 - 30
@@ -5008,7 +4968,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p170-t137 pages=170 -->
 Vols simples sans violence - Index 31 - 32 - 35 - 36 - 37 - 38
@@ -5146,7 +5105,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p174-t137 pages=174 -->
 Vols simples contre des particuliers dans des locaux ou lieux publics - Index 43
@@ -5294,7 +5252,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p178-t137 pages=178 -->
 Coups et blessures volontaires - index 6 - 7
@@ -5442,7 +5399,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p182-t137 pages=182 -->
 Destructions et dégradations - index 66 - 67 - 68
@@ -5825,7 +5781,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants -->
 
 <!-- tableau id=p194-t137 pages=194 -->
 Vols à main armée - index 15 - 16 - 17 - 19
@@ -5861,7 +5816,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants -->
 
 <!-- tableau id=p195-t137 pages=195 -->
 Vols à main armée - index 15 - 16 - 17 - 19
@@ -5897,7 +5851,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p196-t137 pages=196 -->
 Vols à main armée - index 15 - 16 - 17 - 19
@@ -6307,7 +6260,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants -->
 
 <!-- tableau id=p207-t139 pages=207 -->
 Vols avec violence sans arme - index 23 - 25 - 26
@@ -7414,7 +7366,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants -->
 
 <!-- tableau id=p236-t137 pages=236 -->
 Coups et blessures volontaires - index 6 - 7
@@ -7450,7 +7401,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants -->
 
 <!-- tableau id=p237-t137 pages=237 -->
 Coups et blessures volontaires - index 6 - 7
@@ -7486,7 +7436,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p238-t138 pages=238 -->
 - **Titre** : province, petite et grande couronnes
@@ -7734,7 +7683,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
 
 <!-- tableau id=p244-t139 pages=244 -->
 Destructions et dégradations - index 66 - 67 - 68

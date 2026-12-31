@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -126,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Anciens combattants, mémoire et liens avec la Nation
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la Nation Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -157,7 +155,6 @@ La SCSP de l’INI intègre l’effet de la hausse de la valeur du point fonctio
 En outre, l’INI bénéficiera d’une subvention pour charges d’investissement en crédits de paiement à hauteur de 6,7 M€ afin de poursuivre le programme pluriannuel de travaux de rénovation des infrastructures de l’établissement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Anciens combattants, mémoire et liens avec la Nation Présentation stratégique de la mission Mission 9 -->
 
 Le budget dédié à la Journée Défense et Citoyenneté (JDC) progresse de 0,8 M€ en 2023. Cette augmentation s’explique pour l’essentiel par une hausse du nombre de jeunes attendus (+14 000 par rapport à la cohorte retenue en LFI 2022, l’INSEE ayant réalisé de nouvelles projections nationales sur la base de scenarios révisés) mais également par la prise en compte de l’inflation à hauteur de 2,70 %, en particulier sur les activités transport et alimentation qui représentent environ 78 % du budget consacré à la JDC.
 
@@ -191,7 +188,6 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la Nation Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -249,10 +245,8 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Anciens combattants, mémoire et liens avec la Nation Récapitulation des crédits et des emplois Mission 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants, mémoire et liens avec la Nation Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -299,7 +293,6 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Anciens combattants, mémoire et liens avec la Nation Récapitulation des crédits et des emplois Mission 13 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -338,7 +331,6 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -373,7 +365,6 @@ La mise en œuvre des dispositifs décrits ci-dessus s’appuie notamment sur de
 Le programme 169 finance également les politiques concourant à la diffusion de l’esprit de défense au sein de la Nation à travers, d’une part, l’organisation de la journée défense et citoyenneté (JDC), la mise en œuvre du plan Ambition Armées Jeunesse et le service militaire volontaire (SMV) et, d’autre part, la mise en œuvre de la politique de mémoire.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation stratégique liens avec la Nation Programme n° 169 17 -->
 
 Levier majeur du lien armées-Nation, la JDC participe à bâtir une citoyenneté vivante, fondée sur l’engagement, le sentiment d’appartenance à la communauté nationale et à conforter l’ambition ministérielle de justice sociale au service de la cohésion nationale. En 2023, les JDC, dont l’organisation a été particulièrement affectée par la crise sanitaire entre mars 2020 et août 2022, se dérouleront à nouveau intégralement dans un format classique mais modernisé en fonction du retour d’expérience et des réflexions issues de la crise. L’année 2023 verra aussi la poursuite du Plan Ambition Armées-Jeunesse destiné à renforcer l’ensemble des dispositifs et actions en faveur de la jeunesse (classes de défense, rallyes citoyens, semaines Stages Défense).
 
@@ -416,7 +407,6 @@ La politique de mémoire bénéficiera de crédits supplémentaires qui permettr
 ##### INDICATEUR 6.1 : Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -472,7 +462,6 @@ Explications sur la construction de l’indicateur :  en fin de JDC, il est dema
 Les réponses « d’accord » et « plutôt d’accord » sont prises en compte au numérateur de l’indicateur. Le dénominateur prend en compte le nombre de réponses enregistrées dans MOPATE pour cette question.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 19 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -529,7 +518,6 @@ En 2023, la cible est fixée à 140 € par jeune. Cette cible, supérieure aux
 - la prise en compte de certaines dépenses nouvelles relatives au fonctionnement de la JDC (formation des agents, fonctionnement d’un serveur vocal interactif), dépenses masquées par les fortes variations du coût de la JDC durant la crise sanitaire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le niveau de cette hausse sera toutefois contenu par les efforts de réduction des coûts réalisés sur certains postes de dépense, parmi lesquels la démarche générale de conventionnement des trajets des jeunes auprès des opérateurs locaux de transport. Ainsi, la cible plafond de 140 € est maintenue en l’état.
 
@@ -580,7 +568,6 @@ Le taux d’intérêt pour les métiers de la défense a connu d’importantes f
 Les cibles pour les années 2023 à 2025 sont définies en tenant compte du retour à une JDC se déroulant sur une journée pleine et dans une version modernisée. Cette nouvelle JDC, visant à renforcer l’intérêt des jeunes, doit permettre de faire croître ce taux à un niveau supérieur aux résultats d’avant crise sanitaire.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 21 -->
 
 En 2022, les dénominateurs comprenaient l’ensemble de la population des filles et des garçons. Conformément à la démarche de budgétisation intégrant l’égalité (BIE), le taux d’intérêt pour les métiers de la défense est décliné par genre. Pour des raisons d’harmonisation, le calcul de cet indicateur évolue en 2023, en rapportant désormais le nombre de jeunes filles ou de jeunes garçons ayant exprimé un intérêt pour les métiers de la défense au nombre de jeunes filles ou de jeunes garçons reçus en JDC.
 
@@ -625,7 +612,6 @@ Le stock global des instances en cours d’instruction est passé de 12 500 au 
 La durée de traitement des instances contemporaines (ancienneté de deux ans), en baisse depuis 2017, a augmenté en 2020 et 2021, en raison de l’impact de la crise sanitaire COVID-19. Pour 2022, la cible fixée à 230 jours reste ambitieuse. En effet, l’assainissement du stock PMI, qui permet d’envisager l’atteinte d’un niveau incompressible à fin 2022, a entraîné une concentration des dossiers récents. Ce constat positif a pour effet une nette amélioration du traitement des instances ainsi qu’une augmentation du volume d’instances contemporaines traitées de l’année N-1.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLF 2023 -->
 
 La maîtrise du délai de traitement des instances contemporaines est toutefois limitée car on observe une augmentation du traitement des instances nécessitant un temps d’instruction plus long, notamment les premières instances. De facto, les données au 1er août 2022 laissent présager un dépassement de la cible 2022 d’une vingtaine de jours et la cible 2023 est revue à la hausse à 235 jours.
 
@@ -670,7 +656,6 @@ Mode de calcul : [Nombre de volontaires stagiaires VS insérés entre la signat
 Entre sa création en 2015 et 2020, le SMV a atteint un taux d’insertion professionnelle de ses volontaires stagiaires de 70 %. Ce taux a même atteint 82 % en 2021, dans un contexte favorable de reprise post-crise sanitaire. Cependant, les incertitudes liées à la situation économique motivent le maintien de cette cible à 70 %.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 23 -->
 
 #### OBJECTIF 4 – Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
@@ -717,7 +702,6 @@ Le développement et le déploiement de nouveaux outils de prescription et de fa
 La reprise d’activité du thermalisme, notamment, ne peut pas être considérée comme une tendance sûre pour les années à venir. À cet égard, la situation connue 2021, demeure exceptionnelle.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 5 – Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
 
@@ -771,7 +755,6 @@ Pour mémoire, les ETP consacrés à cette mission sont passés de 20 en 2021 à
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 25 -->
 
 Précisions méthodologiques
 
@@ -826,7 +809,6 @@ Dénominateur : nombre de journées réalisées au centre des pensionnaires au 
 Sources des données : département achats finances, patientèle et systèmes d’information de l’INI.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -837,7 +819,6 @@ En effet, malgré une maîtrise des coûts de fonctionnement, les mesures résul
 Par ailleurs, eu égard aux travaux de réhabilitation de l’institution, et bien que la capacité théorique du centre des pensionnaires reste de 80 lits, le taux d’occupation prévisionnel du centre devrait diminuer pour atteindre 93 %, au lieu de 98 % comme usuellement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 27 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -889,7 +870,6 @@ Par ailleurs, eu égard aux travaux de réhabilitation de l’institution, et bi
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p028-t178 pages=28 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -937,7 +917,6 @@ Par ailleurs, eu égard aux travaux de réhabilitation de l’institution, et bi
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 29 -->
 
 <!-- tableau id=p029-t226 pages=29 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -990,10 +969,8 @@ Par ailleurs, eu égard aux travaux de réhabilitation de l’institution, et bi
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 31 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1024,7 +1001,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1057,7 +1033,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 33 -->
 
 ### Dépenses pluriannuelles
 
@@ -1089,7 +1064,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1136,7 +1110,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 35 -->
 
 #### SOUS-ACTION
 
@@ -1171,7 +1144,6 @@ Est prévue, en 2023, l’ouverture du droit aux PMI à l’ensemble des victime
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 Les effectifs prévisionnels pour 2022 et 2023 sont établis par rapport à l’évolution constatée les années précédentes (de 2018 à 2021), soit une diminution de -6 % par an.
 
@@ -1217,7 +1189,6 @@ De plus, la dotation inscrite au projet de budget pour 2023 fait l’objet d’u
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 37 -->
 
 <!-- tableau id=p037-t154 pages=37 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant
@@ -1265,7 +1236,6 @@ Cette action recouvre les droits accessoires ouverts aux titulaires d’une pens
 Les principaux intervenants dans la gestion des droits liés aux pensions militaires d’invalidité sont la Caisse nationale militaire de sécurité sociale (CNMSS) et l’Office national des anciens combattants et victimes de guerre (ONACVG) pour les soins médicaux gratuits et l’appareillage, ainsi que la Caisse nationale d’assurance maladie (CNAM) pour le régime de sécurité sociale des pensionnés de guerre.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p038-t156 pages=38 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1311,7 +1281,6 @@ L’article L. 213-1 du CPMIVG dispose que les invalides pensionnés au titre du
 La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces prestations. Elle permet également de financer les frais de gestion de la CNMSS et, depuis 2011, les expertises médicales prescrites aux demandeurs de pensions militaires d’invalidité. Depuis 2016, la sous-action prend en compte le remboursement des frais de soins en milieu civil des militaires ayant été reconnus victimes d’une affection présumée imputable au service (APIAS).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 39 -->
 
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1367,7 +1336,6 @@ La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 Les bénéficiaires de l’appareillage sont les invalides pensionnés atteints d’une infirmité ayant motivé l’octroi de la pension. La dotation 2023 pour l’appareillage des mutilés (4,8 M€) est en diminution de 0,4 M€ par rapport à la LFI 2022 (5,2 M€).
 
@@ -1398,7 +1366,6 @@ La hausse de la productivité des agents de la CNMSS (en lien notamment avec la 
 La dotation 2023 est maintenue à 9 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 41 -->
 
 ##### Fonds de concours et attribution de produits
 
@@ -1451,7 +1418,6 @@ Cette sous-action concerne la prise en charge par l’État des réductions sur 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 Le montant de 758 520 € en gestion 2022 correspond à la dépense réelle facturée par la SNCF au titre de l’année 2021.
 
@@ -1497,7 +1463,6 @@ A contrario, le projet de facture adressé par la CNAM laisse apparaître un mon
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 43 -->
 
 #### ACTION (17,0 %)
 
@@ -1551,7 +1516,6 @@ A contrario, le projet de facture adressé par la CNAM laisse apparaître un mon
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -1599,7 +1563,6 @@ La dotation 2023, fixée à 211,4 M€ est en diminution de 11,1 M€ par rapp
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 45 -->
 
 #### SOUS-ACTION
 
@@ -1646,7 +1609,6 @@ Cette sous-action finance la prise en charge par l’État des frais de pèlerin
 Les crédits sur la sous-action 33 font l’objet d’une programmation budgétaire en 2023 à hauteur de la dotation de l’an dernier, soit 50 k€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -1686,7 +1648,6 @@ Cette sous-action retrace le montant de la subvention pour charges de service pu
 La trajectoire de la subvention pour charge de service public (SCSP) évolue en lien avec celle de la masse salariale prévue dans le COP 2020-2025 de l’Office, tout en étant majorée pour couvrir le coût programmé du soutien des nouvelles mesures d’accompagnement et de réparation en faveur des Harkis ainsi que pour la revalorisation du point d’indice de la fonction publique.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 47 -->
 
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1739,7 +1700,6 @@ En 2023, la subvention pour charges d’investissement de l’établissement s�
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -1783,7 +1743,6 @@ La SCSP est en hausse par rapport aux précédentes années afin d’intégrer l
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
@@ -1826,7 +1785,6 @@ L’ONACVG prend en charge l’instruction et le paiement de ces prestations.
 L’année 2023 constitue le deuxième exercice du dispositif de réparation portant reconnaissance de la Nation envers les harkis et leurs familles. 60 M€ lui sont consacré en 2023.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1866,7 +1824,6 @@ Au-delà de sa mission traditionnelle d’administration du service national, la
 Le service militaire volontaire (SMV), service à compétence nationale, vise à délivrer à 1 300 volontaires stagiaires français âgés de 18 à 25 ans, en situation de précarité et éloignés de l’emploi, un parcours individualisé d’accompagnement intensif vers l’insertion socio-professionnelle.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 51 -->
 
 ##### CONTENU DE L’ACTION
 
@@ -1905,7 +1862,6 @@ Les crédits de l’OB « Autres actions en faveur de la jeunesse » s’élè
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 ##### OPÉRATION STRATÉGIQUE : SERVICE MILITAIRE VOLONTAIRE
 
@@ -1940,7 +1896,6 @@ En 2023, le fonds de concours versé par le FSE devrait s’élever à 27,5 M�
 Catégories de dépenses éligibles au financement par le FSE : dépense au profit des volontaires stagiaires, dans le but d’améliorer la qualité du dispositif, d’ouvrir davantage le recrutement afin d’augmenter le nombre de participants, de maximiser le nombre de sorties positives et l’insertion socio-professionnelle. A contrario sont exclues les dépenses suivantes : salaires, soldes ou traitements, formation professionnelle, investissement (infrastructure, achat de biens immobilisables).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 53 -->
 
 <!-- tableau id=p053-t164 pages=53 -->
 - **Titre** : SYNTHÈSE ACTION 08
@@ -1991,7 +1946,6 @@ Catégories de dépenses éligibles au financement par le FSE : dépense au pro
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p054-t179 pages=54 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2028,7 +1982,6 @@ Pour 2023, des moyens supplémentaires seront affectés à l’organisation logi
 Le budget de la politique de mémoire permettra également de poursuivre le programme de restauration et de valorisation du patrimoine mémoriel de pierre de l’État (sépultures de guerre et HLMN) : augmentation de la ressource de +2,7 M€ dont +2,3 M€ pour des travaux sur les HLMN et les nécropoles nationales, mis en œuvre par l’ONACVG et +0,4 M€ pour les opérations sur les lieux de mémoire réalisées à l’étranger.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 55 -->
 
 <!-- tableau id=p055-t150 pages=55 -->
 - **Titre** : OPÉRATION STRATÉGIQUE : MÉMOIRE
@@ -2082,7 +2035,6 @@ Une dotation de 0,3 M€ (inchangée par rapport à 2022) est réservée aux pu
 - le dispositif « Héritiers de mémoire », adopté en 2016, qui finance la réalisation, avec le concours de l’Établissement de communication et de production audiovisuelle de la défense (ECPAD), de films documentaires retraçant l’implication de classes d’élèves dans un projet d’enseignement de défense.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 ##### Subventions et transferts
 
@@ -2124,7 +2076,6 @@ Les crédits de cette OB sont destinés aux sépultures de guerre et HLMN en Fra
 L’enveloppe dédiée au développement des partenariats avec les territoires dans le cadre du tourisme de mémoire est fixée à 0,8 M€, inchangée par rapport à 2022. Les crédits permettront de finaliser les dossiers pour lesquels l’État s’est engagé les années précédentes et de débuter quelques nouveaux partenariats avec les collectivités territoriales pour la création et surtout la rénovation d’équipements mémoriels, en privilégiant les thématiques mémorielles de l’année 2023.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 57 -->
 
 ##### Fonds de concours et attribution de produits
 
@@ -2164,7 +2115,6 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2196,7 +2146,6 @@ L’évolution de la SCSP de l’Office national des anciens combattants et vict
 La SCSP de l’Institution nationale des Invalides, d’un montant de 13,7 M€ en 2023, intègre la mesure d’augmentation de la valeur du point d’indice de la fonction publique. La subvention pour charges d’investissement de 2023, conforme au COP 2022-2026 de l’Institution, prend en compte le coût de réalisation de l’opération du schéma directeur d’infrastructure (SDI) et la phase d’études relatives aux travaux du bâtiment Robert de Cotte.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 59 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2231,7 +2180,6 @@ La SCSP de l’Institution nationale des Invalides, d’un montant de 13,7 M€
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -2268,7 +2216,6 @@ La composition du conseil d’administration est la suivante :
 - en qualité de représentants d’associations œuvrant dans le domaine de la mémoire et de l’histoire de la Résistance et de la Libération, le président de l’association nationale des communes médaillées de la Résistance française (ou représenté par le secrétaire général de l’association), le président de l’association des familles de Compagnons de la Libération (ou son représentant) ; le président de l’association des amis du musée de l’Ordre de la Libération ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 61 -->
 
 - en qualité de personne qualifiée, le président du conseil scientifique du musée de l’Ordre de la Libération.
 
@@ -2316,7 +2263,6 @@ Créée en vue de continuer l’œuvre de l’Hôtel royal des Invalides, fondé
 - accueillir au sein du centre des pensionnaires, à titre permanent ou temporaire, les invalides bénéficiaires du code des pensions militaires d’invalidité et de victimes de guerre satisfaisant aux conditions fixées par les textes ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLF 2023 -->
 
 - dispenser dans un centre médical des soins en hospitalisation ou en consultation, en vue de la rééducation, et de la réadaptation fonctionnelle, professionnelle et sociale des patients, et délivrer aux assurés sociaux les soins qui incombent aux établissements de santé, en application de l’article L.6111-1 du code de santé publique ;
 
@@ -2351,7 +2297,6 @@ Le COP prévoit en 2023 la montée en puissance progressive du pôle inter-étab
 Enjeu majeur du COP, l’année 2023 verra se poursuivre l’opération du schéma directeur d’infrastructure (SDI) avec comme jalon, en décembre, la livraison de la dernière phase de la tranche ferme des travaux. Cette échéance mettra à disposition le bâtiment Sud dédié à l’activité de réhabilitation psychique en hospitalisation conventionnelle, en hospitalisation de jour et en soins externes autour de plateaux techniques dédiés. À l’issue l’opération se poursuivra par la réalisation des travaux de la tranche optionnelle (bâtiment central), qui a été affermie en 2022.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 63 -->
 
 L’année 2023 verra également la livraison de grands projets du COP, hors SDI. Le 1 er concerne la finalisation de la réhabilitation des plateaux techniques spécialisés de kinésithérapie, cœur de la prise en charge de la rééducation et de la réadaptation des Pensionnaires et des patients. Le second porte sur la finalisation de la réhabilitation du foyer, espace de vie et de convivialité, ouvert aux Pensionnaires, aux patients et à leurs familles.
 
@@ -2388,7 +2333,6 @@ Cette opération, initiée en 2021 et en lien avec le calendrier de l’opérati
 Le financement apporté à l’INI par le P169 comprend la subvention pour charges de service public (SCSP) au titre de la participation du ministère des Armées aux dépenses de fonctionnement. À cela s’ajoute une subvention pour charges d’investissement versée pour la réalisation de l’opération du schéma directeur d’infrastructure (SDI) et pour la phase études relatives aux travaux du bâtiment Robert de Cotte.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLF 2023 -->
 
 Par ailleurs, l’INI reçoit une dotation annuelle de fonctionnement (DAF) de 14,0 M€, allouée par le ministère de la santé et de la prévention pour financer la part des dépenses prises par le régime d’assurance maladie.
 
@@ -2436,7 +2380,6 @@ Le contrat d’objectifs et de performance (COP), conclu pour une durée de 6 an
 Afin de s’assurer de la bonne mise en œuvre du contrat d’objectifs et de performance 2020-2025, 20 indicateurs et 26 engagements répartis dans 5 axes différents ont été retenus.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 65 -->
 
 Concernant plus particulièrement les 20 indicateurs, 18 d’entre eux avaient une cible en 2021. Il en résulte pour cette année que :
 
@@ -2486,7 +2429,6 @@ La trajectoire de la SCSP évolue en lien avec celle de la masse salariale prév
 Ce montant prend en compte la revalorisation du point d’indice des fonctionnaires, le coût du soutien du dispositif des droits à réparation des harkis et enfants de harkis, ainsi que, pour 2,9 M€, le transfert du dispositif ATHOS de réhabilitation psychosociale dédié à l’accompagnement des militaires blessés psychiques, dont le pilotage est transféré de l’état-major de l’armée de Terre (EMAT) à l’Office.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLF 2023 -->
 
 Les transferts financent pour l’essentiel les dispositifs suivants :
 
@@ -2534,7 +2476,6 @@ Le plafond d’emplois de l’Office national des anciens combattants et victime
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2573,7 +2514,6 @@ S’agissant de l’indemnisation des victimes de spoliations, il est constaté 
 ##### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Indemnisation des victimes des persécutions antisémites et des actes de Objectifs et indicateurs de performance barbarie pendant la seconde guerre mondiale Programme n° 158 69 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2613,7 +2553,6 @@ Ne sont pas pris en compte les dossiers rendus complexes par des procédures not
 Modalités de calcul  : le délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations après émission de la recommandation est la somme des trois délais suivants :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Objectifs et indicateurs de performance PLF 2023 -->
 
 - délai moyen exprimé en mois entre la date d’émission de la recommandation (CIVS) et la date de transmission par la CIVS de la recommandation à la Première ministre;
 
@@ -2638,7 +2577,6 @@ Si le volume des dossiers traités est en baisse sur les dernières années du f
 Les délais moyens constatés sont stables mais difficilement compressibles, compte tenu notamment des délais nécessaires au retour des justificatifs bancaires des bénéficiaires et de la nécessité de maintenir la couverture du risque juridique. Cela explique la permanence des résultats depuis 2014, ainsi que leur report en prévision 2023 puis en cible 2024.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Indemnisation des victimes des persécutions antisémites et des actes de Présentation des crédits et des dépenses fiscales barbarie pendant la seconde guerre mondiale Programme n° 158 71 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2671,7 +2609,6 @@ Les délais moyens constatés sont stables mais difficilement compressibles, com
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p072-t226 pages=72 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2722,7 +2659,6 @@ Les délais moyens constatés sont stables mais difficilement compressibles, com
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Indemnisation des victimes des persécutions antisémites et des actes de Présentation des crédits et des dépenses fiscales barbarie pendant la seconde guerre mondiale Programme n° 158 73 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2749,7 +2685,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -2783,7 +2718,6 @@ Le tableau ci-dessus détaille le niveau de crédits par dispositif d’indemnis
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 75 -->
 
 Les emplois figurant au programme 158 sont ceux de la commission pour l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’Occupation (CIVS), instituée par le décret n°  99-778 du 10 septembre 1999. La gestion des agents de la CIVS et la définition de la politique salariale sont intégralement assurées par la direction des services administratifs et financiers du Premier ministre.
 
@@ -2827,7 +2761,6 @@ Un schéma d’emplois de 0 ETP est prévu en 2023.
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p076-t136 pages=76 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2885,7 +2818,6 @@ Un schéma d’emplois de 0 ETP est prévu en 2023.
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 77 -->
 
 La ligne « Autres » de la rubrique « Autres variations de dépenses de personnel » intègre notamment une provision de 15 000 € permettant de couvrir la revalorisation des agents de droit local de l’antenne de Berlin ainsi que les évolutions ponctuelles de rémunération des collaborateurs (payés à l’acte).
 
@@ -2898,7 +2830,6 @@ Il n’est pas prévu de mesures catégorielles nouvelles en 2023.
 L’action sociale du programme 158 (hors titre 2) est prise en charge par l’action 10 « Soutien » du programme 129 « Coordination du travail gouvernemental ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -2929,7 +2860,6 @@ L’action sociale du programme 158 (hors titre 2) est prise en charge par l’a
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 79 -->
 
 ### Justification par action
 
@@ -2957,7 +2887,6 @@ Les emplois de la CIVS sont les seuls à figurer au programme 158. La gestion ad
 Afin de clarifier la procédure de recherche et de restitution des biens culturels (livres, œuvres d’art…) spoliés pendant la Seconde Guerre mondiale, une réorganisation des démarches a été mise en œuvre. Ainsi l’instruction des dossiers a été confiée au ministère de la culture ; cette mission doit permettre de faciliter la recherche des ayants droits. Sur la base de cette instruction, la CIVS peut recommander à la Première ministre la restitution des biens spoliés.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p080-t156 pages=80 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2996,7 +2925,6 @@ Le coût moyen par recommandation, calculé sur l’ensemble des indemnités all
 Le coût moyen prévisionnel s’élève à 22 000 € par recommandation, hors quelques dossiers à fort enjeu financier dont l’instruction devrait s’achever, en raison de la levée croissante de parts réservées. Le coût moyen traduit mal la grande diversité des patrimoines spoliés, et donc les disparités considérables entre les indemnités accordées. Il est par ailleurs difficile de déterminer la date à laquelle doit arriver à terme l’instruction de dossiers concernant des patrimoines importants, toujours en cours à la commission. De même, il est difficile d’évaluer la date à laquelle les parts réservées vont être levées par les bénéficiaires.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 81 -->
 
 Toutefois, les recherches et instructions menées par la CIVS depuis l’année 2019 ont permis d’affiner la prévision, tant en montant qu’en calendrier de paiement.
 
@@ -3028,7 +2956,6 @@ Le bénéfice de cette indemnisation est également ouvert aux personnes mineure
 En revanche, ce dispositif d’indemnisation n’est pas ouvert aux personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche pour les mêmes faits.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2023 -->
 
 L’aide financière prend la forme, au choix du bénéficiaire, d’une indemnité en capital de 27 440,82 € ou d’une rente viagère mensuelle dont le montant est revalorisé chaque année depuis le 1 er janvier 2009 en application du décret n° 2009-1003 du 24 août 2009. L’indemnité était de 630,46 € en 2021, 646,22 € en 2022 et sera de 662,38 € en 2023.
 
@@ -3055,7 +2982,6 @@ Les prévisions pour 2023, à dispositif réglementaire constant, sur la base de
 Les montants demandés sont en légère diminution par rapport aux crédits fixés en loi de finances initiale pour 2022. Le nombre de crédirentiers attendus et de décisions nouvelles diminuent. Néanmoins, de nouvelles demandes continuent d’être déposées. En parallèle, le montant des rentes est revalorisé de 2,5 % chaque année depuis le 1er janvier 2009 conformément au décret n° 2009-1003 du 24 août 2009. Le montant de la rente mensuelle pour l’année 2023 s’élève ainsi à 662,38 €, pour un coût d’arrérage annuel s’élevant à 7 948,56 € par crédirentier.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 83 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

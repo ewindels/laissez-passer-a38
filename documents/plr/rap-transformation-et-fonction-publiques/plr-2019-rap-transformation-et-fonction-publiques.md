@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -111,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action et transformation publiques
 
@@ -125,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action et transformation publiques Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -144,7 +141,6 @@ Le programme 348 a pour objectif le financement interministériel de la rénovat
 Le Fonds pour la transformation de l’action publique (FTAP), doté de 700 millions d’euros sur le quinquennat, permet d’investir dans des projets de transformation de l’État et de ses opérateurs pour réaliser des économies tout en améliorant le service aux usagers et la qualité de travail des agents publics. Après une année 2018 consacrée au lancement du Fonds, qui a notamment permis de sélectionner plus de 30 premiers projets lauréats, l'année 2019 a permis de poursuivre le déploiement de ce nouvel outil.  Au terme d'une nouvelle procédure d'appel à projets, 32 projets portés par les administrations centrales ou déconcentrées de l'Etat ou par ses opérateurs ont été sélectionnés ; une partie de l'enveloppe a, par ailleurs, été déconcentrée pour accompagner les préfets de régions dans la mise en œuvre de la réforme de l'organisation territoriale de l’État. Parallèlement, la contractualisation avec les porteurs de projets lauréats a poursuivi son essor.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action et transformation publiques Mission 9 -->
 
 L'année 2019 a également vu le lancement effectif d’un nombre croissant de projets. La consommation des autorisations d'engagement (AE) s'est accélérée, tandis que les premiers crédits de paiement (CP) ont été consommés. L'exécution du programme est toutefois demeurée inférieure aux prévisions de la loi de finances pour 2019 en raison d'une montée en charge plus lente qu'anticipée des projets lauréats.
 
@@ -171,7 +167,6 @@ En parallèle, 8 produits ont été abandonnés.
 Par ailleurs, la DINUM a  lancé en 2019 deux appels à projets qui co-financent l'accélération de services publics numériques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action et transformation publiques Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 <!-- tableau id=p010-t149 pages=10 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -200,7 +195,6 @@ Par ailleurs, la DINUM a  lancé en 2019 deux appels à projets qui co-financen
 Les crédits de la mission "Action et transformation publiques" relèvent, dans leur intégralité, du Grand plan d'investissement (GPI).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action et transformation publiques Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -244,7 +238,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action et transformation publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -274,7 +267,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action et transformation publiques Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -330,7 +322,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 348 -->
 
 # Rénovation des cités administratives et autres sites domaniaux multi- occupants
 
@@ -346,7 +337,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -371,7 +361,6 @@ La gouvernance pluriannuelle de ce programme s’inscrit dans les objectifs du G
 Ainsi, l'année 2018 a été dédiée à l'approfondissement de la connaissance technique du parc immobilier des 54 cités administratives par le biais d'audits techniques et énergétiques, menés par des cabinets spécialisés, permettant d'identifier les sites nécessitant des travaux importants (restructuration, gros entretien renouvellement, reconstruction éventuellement sur un nouveau site). Les résultats de ces audits ont permis l'élaboration de projets globaux, sous la responsabilité des préfets de région et de département, et avec l’aide de marchés régionaux d’assistance, intégrant les problématiques bâtimentaires, énergétiques et d’optimisation immobilière (optimisation de l’occupation des bâtiments), avec proposition de plusieurs scénarios plus ou moins ambitieux. La DIE a par la suite expertisé ces dossiers afin de proposer le choix des cités qui feront l'objet de travaux, dans une logique d’appel à projets et de concours, pour sélectionner les projets les plus performants et les plus pertinents. La CNIP a ensuite examiné, en formation dédiée, avec notamment la présence d'un représentant de la direction de l'habitat, de l'urbanisme et des paysages (DHUP) du Ministère de la Transition écologique et solidaire (MTES), les projets de scénarios de travaux pour chaque cité (52 dossiers déposés par les préfets), en vue de la labellisation et de la priorisation des dossiers répondant aux objectifs du programme 348 dans le cadre du GPI. Au 31 décembre 2018, la CNIP avait sélectionné 9 projets et réservé leur financement à hauteur de 301 millions d'euros.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-BILAN STRATÉGIQUE Programme n° 348 occupants 17 -->
 
 En 2019, l'examen des dossiers s'est poursuivi durant le premier semestre et 30 projets supplémentaires ont été sélectionnés par la CNIP. Ce sont ainsi, en tout, 39 projets de cités administratives qui ont été retenus par la direction de l'immobilier de l'Etat, par délégation du ministre chargé du Domaine, pour près de 989 millions d'euros d’investissement. Pour le solde, une part a été consacrée aux études préalables et diagnostics divers (énergétiques, marchés de définition de projets…) et l’autre part va être consacrée à des études complémentaires sur cité (Nanterre). Ainsi, au 15 juillet 2019, l’intégralité des crédits du programme ont fait l’objet d’une programmation et d’une répartition entre les projets.
 
@@ -388,7 +377,6 @@ Toutefois, le démarrage du premier projet de rénovation s'est concrétisé à 
 Par ailleurs, 9 autres projets (Amiens, Besançon, Cergy-Pontoise, Charleville-Mézières, Colmar, Melun, Metz, Strasbourg et Tours) ont fait l'objet d'une validation de leur programme de travaux qui s'est traduite par l'affectation sur tranche fonctionnelle de leurs budgets.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 BILAN STRATÉGIQUE PLR 2019 -->
 
 La gestion 2020 sera notamment caractérisée par la validation définitive de l'ensemble des programmes de travaux des 29 derniers projets, ce qui permettra d’engager la quasi-intégralité de l’enveloppe d’AE du programme, à l’exception de l’enveloppe dédiée aux aléas et révisions de prix, conservée par mesure de prudence au niveau du programme. A la mi-février 2020, 3 ont d'ores et déjà été validés et 5 sont en instance de validation.
 
@@ -401,7 +389,6 @@ La gestion 2020 sera notamment caractérisée par la validation définitive de l
 ### INDICATEUR 1.2 Investir en vue de réduire les dépenses immobilières relatives aux cités administratives et aux sites multi-occupants
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -450,7 +437,6 @@ Compte tenu du changement d'indicateurs intervenu au cours de l'année 2019, cet
 Les indicateurs de performance du P348 communiqués dans les PAP 2018 et 2019 étaient en phase de construction, s’agissant d’un programme nouveau, pour lesquels les objectifs ne pouvaient être définis en amont sans élément de référence. Un travail d’ajustement et de re-définition a été mené au vu des audits réalisés et des indicateurs de performance retenus dans le cadre du Grand Plan d’Investissement. La DIE a donc proposé de remplacer les deux indicateurs initialement prévus par trois nouveaux indicateurs de performance, en cohérence avec ceux retenus pour le suivi du GPI et ceux mis en place dans le cadre de l’expertise et la sélection des projets.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 En conséquence, les 2 anciens indicateurs n'ont pas été calculés pour l'exercice 2019.
 
@@ -493,7 +479,6 @@ Les économies d’énergie prévues dans les projets sont de deux types :
 Sur cette base, l'objectif des économies d'énergie attendues à 139 millions de kWh d'énergie primaire a été maintenu au 31/12/2019.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 21 -->
 
 ### INDICATEUR 1.2 Optimisation de la surface occupée
 
@@ -534,7 +519,6 @@ Les dépenses du programme 348 s’inscrivent également dans le cadre d’un ob
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Précisions méthodologiques
 
@@ -551,7 +535,6 @@ Cet indicateur ne se prête pas à une mesure annuelle, mais davantage à une es
 La prévision de base actualisée pour 2019 de demeurer sous un coût moyen de 7,1 € / kWh d'énergie primaire économisé a été maintenue jusqu'au 31/12/2019. Comme pour les indicateurs supra, le dispositif de suivi des projets par la DIE vise au maintien de cet objectif sur l'ensemble de la durée du programme : il doit donc être respecté au terme de la fin des travaux de la dernière des 39 cités lauréates.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 23 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -594,7 +577,6 @@ La prévision de base actualisée pour 2019 de demeurer sous un coût moyen de 7
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -641,7 +623,6 @@ La prévision de base actualisée pour 2019 de demeurer sous un coût moyen de 7
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 25 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -682,7 +663,6 @@ La prévision de base actualisée pour 2019 de demeurer sous un coût moyen de 7
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -693,7 +673,6 @@ La prévision de base actualisée pour 2019 de demeurer sous un coût moyen de 7
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -734,7 +713,6 @@ Par ailleurs, compte tenu des spécificités du programme (budget fermé de 1 Md
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -743,7 +721,6 @@ Le décret n° 2019-988 du 25 septembre 2019 portant virement de crédits a ouve
 74,1 millions d’euros de crédits de paiement ont été annulés en loi de finances rectificative 2019 compte tenu de la sous-consommation constatée sur l'exercice 2019. Cette sous-exécution s'explique par le décalage des échéanciers de paiement associés à certaines des opérations immobilières en cours sur le programme. Cette sous-consommation est inhérente au fonctionnement des projets immobiliers et au décalage lié à la phase de sélection des projets. Ces crédits auront vocation à être remis à disposition sur le programme lors des exercices ultérieurs, pour couvrir les engagements.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 29 -->
 
 <!-- tableau id=p029-t157 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -777,7 +754,6 @@ Le décret n° 2019-988 du 25 septembre 2019 portant virement de crédits a ouve
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les restes à payer du programme 348 au 31 décembre 2019 s’élèvent au total à 85 342 998,82 € et concernent :
 
@@ -794,7 +770,6 @@ Les restes à payer concernent quasi-exclusivement le BOP Normandie et le projet
 Le reliquat de restes à payer concerne essentiellement l'action 11 et est lié à l'engagement des marchés d'assistance à maîtrise d'ouvrage de plusieurs cités ayant validé leur programme de travaux.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -842,7 +817,6 @@ Ainsi, les montants engagés concernent notamment :
 En crédits de paiement, la consommation a couvert le paiement des études engagées en 2018, des assistances à maîtrise d'ouvrage programmiste, ainsi que les indemnités des candidats non retenus pour la réhabilitation de la cité administrative de Rouen.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p032-t168 pages=32 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -885,7 +859,6 @@ Les crédits engagés au titre de l’action 12 « Travaux et gros entretien à
 En crédits de paiement, la quasi-intégralité de la consommation concerne le paiement d'une avance dans le cadre du projet de la cité de Rouen.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 33 -->
 
 <!-- tableau id=p033-t145 pages=33 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -935,7 +908,6 @@ Les crédits engagés et payés au titre de l’action 13 « Acquisitions, cons
 L'ensemble des dépenses de cette action contribue au Grand plan d'investissement.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 349 -->
 
 # Fonds pour la transformation de l'action publique
 
@@ -951,7 +923,6 @@ L'ensemble des dépenses de cette action contribue au Grand plan d'investissemen
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds pour la transformation de l'action publique Programme n° 349 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -976,7 +947,6 @@ La loi de finances pour 2019 a ouvert 245 M€ en AE et 160 M€ en CP. L’ann
 Par souci de lisibilité, un appel à projets unique divisé en deux sessions a été lancé le 8 février 2019  ; les deux sessions ont été clôturées, respectivement, les 29 mars et 12 juillet 2019. 16 lauréats ont été sélectionnés fin juin pour des projets concernant, par exemple, le recours aux technologies innovantes d'intelligence artificielle et de big data pour garantir une meilleure fiabilité des bases de la fiscalité directe locale, la modernisation du centre d'étude et d'expertise pour les risques, l'environnement, la mobilité et l'aménagement (CEREMA) ou encore la création d'une interface utilisable en mobilité permettant d'accéder lors des contrôles en entreprise aux données pertinentes pour les agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). 16 autres projets lauréats ont été sélectionnés fin septembre, parmi lesquels un projet de transformation numérique de la commande publique, un projet relatif à la construction d’une prison expérimentale ou encore la création d’une plateforme téléphonique novatrice et expérimentale pour les services déconcentrés de l’État en Charente-Maritime. Au total, l’enveloppe allouée aux projets sélectionnés en 2019 atteint près de 161 M€. 17 projets sont portés par des administrations centrales, 7 projets par des services déconcentrés de l’État et 8 projets par des opérateurs de ce dernier. Parallèlement, il a été décidé de déconcentrer une partie de l'enveloppe du Fonds aux préfets de régions afin d'accompagner leurs projets de transformation dans le cadre de la réforme de l'organisation territoriale de l'État. Une première enveloppe de 6 M€ a ainsi été mise à disposition des préfets de régions fin juillet, qui pourra être complétée en 2020 à hauteur des économies permises par chaque projet d'organisation.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Fonds pour la transformation de l'action publique BILAN STRATÉGIQUE Programme n° 349 37 -->
 
 ### Poursuite du processus de contractualisation avec les porteurs de projets lauréats
 
@@ -1001,7 +971,6 @@ L’année 2019 a également vu le lancement effectif des projets dont le contra
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fonds pour la transformation de l'action publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1041,7 +1010,6 @@ En 2019, le taux de sélectivité constaté sur la première session de l'appel 
 En ce qui concerne le délai constaté entre la fin de l'appel à projets et la validation des projets lauréats par le comité de pilotage du Fonds, il s'est établi en moyenne à 55 jours en 2018 (68 jours pour le premier appel à projets et 41 pour le second). En 2019, le délai s'est établi à 69 jours pour la première session de l'appel à projets et à 73 jours pour la seconde, soit un délai moyen de 71 jours.  En tendance, le délai d’instruction des projets semble donc se situer autour de 70 jours. Cette durée s’explique par les différentes étapes qui jalonnent la sélection des projets candidats au FTAP et garantissent la rigueur de cette dernière : instruction au fond des projets par les différentes administrations concernées (DITP, DB, DINUM, SGPI) ; instruction par les membres du COPIL, dont les personnalités qualifiées extérieures auxdites administrations ; auditions des candidats pour lesquels des précisions ou éclaircissements sont jugés nécessaires.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonds pour la transformation de l'action publique Programme n° 349 39 -->
 
 ### OBJECTIF 2
 
@@ -1092,7 +1060,6 @@ Environ 50% des projets lauréats des appels à projets conduits en 2018 ont eu 
 Les appels à projets 2019 permettent d'observer un taux à peu près similaire, autour de 50% des projets lauréats. On peut notamment citer un projet de création de centres de mutualisés de médecine de prévention interconnectés dans trois départements normands (Manche, Eure, Seine-Maritime), la création d'une interface utilisable en mobilité permettant aux agents de la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) d'accéder aux données pertinentes lors des contrôles en entreprises, le développement de nouveaux services numériques tournés vers les usagers afin de mieux comprendre leurs besoins et, dès lors, de mieux cibler les actions de l'Autorité régionale de santé d'Ile-de-France, le financement d’un établissement pénitentiaire expérimental ou la transformation numérique de la commande publique.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fonds pour la transformation de l'action publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Retour sur investissement
 
@@ -1101,7 +1068,6 @@ Sur la base des contrats signés en 2019 avec les porteurs de projets, une écon
 Ce retour sur investissement est très positif et permet d'atteindre, a priori, la cible fixée par le rapport sur le Grand plan d'investissement publié en septembre 2017. Il faut néanmoins prendre ces chiffres avec précaution car il s'agit d'un engagement des porteurs de projets sur la base d'une prévision qui demandera à être confirmée à l'issue de la réalisation du projet.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour la transformation de l'action publique Programme n° 349 41 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1136,7 +1102,6 @@ Ce retour sur investissement est très positif et permet d'atteindre, a priori, 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1190,7 +1155,6 @@ Ce retour sur investissement est très positif et permet d'atteindre, a priori, 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour la transformation de l'action publique Programme n° 349 43 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1222,7 +1186,6 @@ Ce retour sur investissement est très positif et permet d'atteindre, a priori, 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1233,7 +1196,6 @@ Ce retour sur investissement est très positif et permet d'atteindre, a priori, 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1278,7 +1240,6 @@ Un amendement adopté par l'Assemblée nationale a prévu la création d'un nouv
 Par un décret en date du 5 novembre 2019, 0,6 M€ en titre 2 ont été transférés du programme 349 à destination du programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail » de la mission « Travail et emploi », du programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire » et du programme 333 « Moyens mutualisés des administrations déconcentrées » de la mission « Direction de l'action du Gouvernement ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Ce transfert était destiné à permettre la couverture des besoins en titre 2 (dépenses de personnel), au titre de l'exercice 2019, de certains projets lauréats du Fonds de transformation de l'action publique (projet « Plateforme régionale des achats de l'Etat étendue » porté par la direction des achats de l’État [DAE] et projet « Indicateurs d'insertion » porté conjointement par le ministère de l'éducation nationale et de la jeunesse et par celui du travail).
 
@@ -1293,7 +1254,6 @@ La loi de finances rectificative pour 2019 a procédé à l'annulation de 76,7 M
 Les crédits du programme 349 relèvent intégralement du Grand plan d'investissement (GPI) et sont à ce titre, conformément à la circulaire du Premier ministre en date du 3 janvier 2018, exonérés de mise en réserve.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 47 -->
 
 <!-- tableau id=p047-t157 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1327,12 +1287,10 @@ Les crédits du programme 349 relèvent intégralement du Grand plan d'investiss
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L'estimation des CP nécessaires en 2020 et au-delà pour couvrir les engagements non couverts au 31 décembre 2019 est effectuée sur la base des échéanciers prévus par les contrats de transformation conclus avec les porteurs de projets.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1368,7 +1326,6 @@ Les projets éligibles sont ensuite sélectionnés sur la base des cinq critère
 \5. Pour les projets spécifiquement numériques, la conformité aux principes de l’État plateforme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Chaque projet sélectionné donne lieu à la conclusion d'un contrat de transformation conclu entre le lauréat, d'une part, et la DB et la DITP, d'autre part. La conclusion de ces contrats s'avère un processus exigeant qui a notamment pour objet d'engager le porteur de projet sur des objectifs annuels d'économies, déclinés par nature de dépense (dépenses de personnel, autres dépenses de fonctionnement, dépenses d'investissement, etc.). Les financements octroyés par le FTAP font l'objet d'un échéancier pluriannuel, le plus souvent sur trois ans. Les crédits sont mis à la disposition des porteurs de projet et ajustés le cas échéant en fonction de l'avancement du projet et du respect des indicateurs de suivi et de résultat figurant au contrat, lesquels portent à la fois sur le montant d'économies généré et sur des aspects plus qualitatifs tels que l'amélioration du service délivré aux usagers ou des conditions de travail des agents. La phase de contractualisation fait l'objet d'itérations approfondies entre le porteur du projet et le secrétariat du fonds : DB, DITP et, lorsque le projet comporte une dimension numérique, direction interministérielle du numérique (DINUM).Pour rappel, deux premiers appels à projets ont été menés à bien en 2018 ; ils ont permis de sélectionner 33 projets lauréats. Les projets sélectionnés portent principalement sur le numérique et concernent des domaines variés tels que la recherche d’emploi, les prévisions météorologiques, la politique d’hébergement et de logement des personnes sans abri ou encore le parcours universitaire des étudiants. Au total et en prenant en compte certaines évolutions décidées par le COPIL (abandon des projets France Connect et Padotems – Télémédecine, ajustement à la hausse du montant attribué au projet Health Data Hub et, en sens inverse, ajustement à la baisse du montant attribué au projet porté par l’AMUE), l’enveloppe attribuée aux projets sélectionnés en 2018 atteint 191 M€ soit la quasi-totalité de l’enveloppe ouverte par la loi de finances.
 
@@ -1395,7 +1352,6 @@ Sur le fond, les projets lauréats peuvent être classés en quatre catégories�
 Parallèlement, une partie de l'enveloppe du FTAP a été déléguée aux préfets de régions pour accompagner leurs projets de transformation dans le cadre de la réforme de l'organisation territoriale de l'État (OTE), conformément à la circulaire du Premier ministre en date du 12 juin 2019. Afin de permettre l’engagement des premières dépenses, une avance de 6 M€ a été mise à disposition des préfets de région fin juillet 2019, soit 0,4 M€ par préfecture de région (0,2 M€ pour les préfectures de Corse, Guyane, Mayotte, Martinique, Guadeloupe et de la Réunion). Le montant définitif des enveloppes attribuées à chaque préfecture de région sera déterminé courant 2020 et correspondra au montant des économies permises par chaque projet de réorganisation.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 51 -->
 
 - L’année 2019 a, par ailleurs, permis de poursuivre la contractualisation avec les projets lauréats.
 
@@ -1418,7 +1374,6 @@ Enfin, à titre exceptionnel, le FTAP peut être amené à financer des dépense
 En AE comme en CP, la sous-exécution par rapport aux crédits ouverts par la LFI pour 2019 s’explique principalement par la montée en charge plus lente qu’anticipé des projets financés par le Fonds.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p052-t145 pages=52 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1456,7 +1411,6 @@ L’ensemble des crédits du programme « Fonds pour la transformation de l’a
 Les dépenses du FTAP s’inscrivent dans la logique du Grand plan d’investissement en permettant de moderniser l’action publique et de réduire structurellement la dépense publique.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 53 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1490,7 +1444,6 @@ Les dépenses du FTAP s’inscrivent dans la logique du Grand plan d’investiss
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 351 -->
 
 # Fonds d'accompagnement interministériel Ressources humaines
 
@@ -1506,7 +1459,6 @@ Les dépenses du FTAP s’inscrivent dans la logique du Grand plan d’investiss
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1529,7 +1481,6 @@ En 2019, 8,9 M€, dont 7,4 M€ de dépenses de personnel, ont été mobilisés
 ### INDICATEUR 1.1 Efficience du fonds d'accompagnement interministériel « Ressources Humaines »
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 Fonds d'accompagnement interministériel Ressources humaines OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 351 57 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1560,7 +1511,6 @@ Fixé à 60 jours en 2019, le délai moyen constaté d’instruction à compter 
 Néanmoins, le délai moyen entre la réception du dossier initial et sa présentation en comité est de 30 jours. En effet, sur les douze dossiers reçus en 2019, neuf ont fait l’objet d’une demande de compléments en cours d’instruction. Ces demandes portent pour l’essentiel sur des précisions à apporter quant aux modalités de calculs des dépenses prévisionnelles présentées dans ces dossiers. Aucun dossier n’a nécessité plus d’une itération entre les services instructeurs et les porteurs de projets. En outre, les porteurs de projets ont, dans l’ensemble, fait preuve d’une grande réactivité pour la production des éléments complémentaires demandés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1593,7 +1543,6 @@ Néanmoins, le délai moyen entre la réception du dossier initial et sa présen
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 Fonds d'accompagnement interministériel Ressources humaines PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 351 59 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1637,7 +1586,6 @@ Néanmoins, le délai moyen entre la réception du dossier initial et sa présen
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1668,7 +1616,6 @@ Néanmoins, le délai moyen entre la réception du dossier initial et sa présen
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 Fonds d'accompagnement interministériel Ressources humaines JUSTIFICATION AU PREMIER EURO Programme n° 351 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1710,7 +1657,6 @@ En fin de gestion les crédits restant au programme, 807 000€, correspondent a
 Le programme 351 n'a pas fait l'objet d'amendement.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1739,7 +1685,6 @@ Les mouvements réglementaires ayant affectés les crédits votés en loi de fin
 L'ensemble des crédits du programme est labellisé en grand plan d'investissement. A ce titre, ils sont exonérés de réserve de précaution.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 Fonds d'accompagnement interministériel Ressources humaines JUSTIFICATION AU PREMIER EURO Programme n° 351 63 -->
 
 <!-- tableau id=p063-t157 pages=63 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1773,7 +1718,6 @@ L'ensemble des crédits du programme est labellisé en grand plan d'investisseme
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1817,7 +1761,6 @@ Ils se répartissent comme suit :
 - 0,71 M€ transférés sur le programme 203 au bénéfice de Voie navigables de France (co-financement à hauteur de 50 % pour des actions relevant de la phase de conception du projet – formation et licence pour un outil de GPRH – et d'accompagnement collectif anticipé – formation des encadrants à la conduite du changement et coaching, dispositif d'écoute) ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 Fonds d'accompagnement interministériel Ressources humaines JUSTIFICATION AU PREMIER EURO Programme n° 351 65 -->
 
 - 0,34 M€ transférés sur le programme 149 au bénéfice de l’Institut français du cheval et de l’équitation (co-financement à hauteur de 50 % pour 3 indemnités de départ volontaire (IDV), 8 primes de restructuration des services (PRS), la masse salariale correspondant à deux agents contractuels recrutés pour constituer une cellule d'accompagnement au sein de la DRH, l’accompagnement individuel de six agents par un prestataire (définition d'un projet professionnel, aide à la rédaction de CV, proposition d'emplois et préparation aux entretiens de recrutement), 10 bilans de compétences, 2 validations des acquis de l’expérience (VAE) et 10 formations de reconversion) ;
 
@@ -1841,7 +1784,6 @@ Par ailleurs, les écarts constatés entre l’annulation de crédits sur le pro
 L'ensemble des crédits du programme 351 sont labélisés grand plan d'investissement.
 
 <!-- p. 67 -->
-<!-- entete-page: PROGRAMME 352 -->
 
 # Fonds pour l'accélération du financement des start-up d'État
 
@@ -1857,7 +1799,6 @@ L'ensemble des crédits du programme 351 sont labélisés grand plan d'investiss
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1896,7 +1837,6 @@ Par ailleurs, la DINUM a  lancé en 2019 deux appels à projets qui co-financen
 La loi de finances pour 2020 permet de poursuivre cette dynamique d’accélération des startups d’État en dotant le programme 352 de 9,2 M€ en AE et 11,2 M€ de crédits de paiements . Ce budget financera également le programme « Entrepreneurs d’Intérêt Général », qui contribue de la même manière que les startups d’État à diffuser la culture de l’innovation numérique au sein de l’État. Ce programme était auparavant financé par le « Programme d’Investissement d’Avenir ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 Fonds pour l'accélération du financement des start-up d'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 352 69 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1929,7 +1869,6 @@ Auparavant, l'investigation du problème était réalisée après le lancement d
 L'objectif fixé en 2019 a légèrement été dépassé, avec 5 problèmes investigués de plus que la prévision PAP 2019. Cela a été rendu possible par le succès du programme proposé à destination des territoires, qui a permis de faire remonter des problèmes rencontrés sur le terrain par des agents publics territoriaux. Ce succès nous a permis de rôder la méthodologie de la phase d'investigation afin de gérer la croissance du programme en 2020 (objectif : quasi-doublement du nombre de problèmes investigués). Par ailleurs, en permettant de filtrer les sujets, la phase d'investigation a prouvé son efficacité à réduire les risques en évitant des investissements conséquents sur des sujets pour lesquels un service numérique n'aurait pas un impact significatif, ou pour lesquels des solutions existent déjà sur le marché. En 2020 il est prévu de déployer la phase d'investigation prévue à la DINUM au sein des incubateurs partenaires.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR : 1.2 : Nombre de produits lancés par an
 
@@ -1986,7 +1925,6 @@ Cet indicateur représente la quantité de produits abandonnés au cours de leur
 En 2019, 8 produits ont été abandonnés au cours de leur cycle de vie : DossierSco, Plateforme EAC, Reuni, Trait d'Union, Fil'harmonic, Cobot, Fluctuat, Permis de construire Facile.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 Fonds pour l'accélération du financement des start-up d'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 352 71 -->
 
 La justification d'arrêt varie en fonction de chaque produit. Les principaux motifs d'abandon sont :
 
@@ -2037,7 +1975,6 @@ En 2019, le ministère de l'éducation nationale a décidé de généraliser le 
 Le service se présente sous la forme d’une plateforme en ligne d’évaluation et de certification des compétences numériques dont l'objectif est de susciter l’envie de se former tout au long de la vie en proposant des méthodes d’évaluation innovantes, exigeantes et bienveillantes ainsi que des recommandations de formations ciblées.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2 : DÉVELOPPER DES MÉTHODES DE RECRUTEMENT INNOVANTES POUR RÉSOUDRE DES DÉFIS PUBLICS
 
@@ -2066,7 +2003,6 @@ En 2019, onze collectivités ont  coopéré avec la DINUM afin d’expérimente
 Grâce à ces coopérations État-Territoires, 21 agents de l'administration centrale et  60 agents publics territoriaux ont été accompagnés pendant 9 semaines dans le cadre du programme de préincubation de  beta.gouv.fr. et ont été formés à l'approche Beta.gouv.fr.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour l'accélération du financement des start-up d'État Programme n° 352 73 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2101,7 +2037,6 @@ Grâce à ces coopérations État-Territoires, 21 agents de l'administration cen
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2142,7 +2077,6 @@ Grâce à ces coopérations État-Territoires, 21 agents de l'administration cen
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour l'accélération du financement des start-up d'État Programme n° 352 75 -->
 
 <!-- tableau id=p075-t152 pages=75 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2185,7 +2119,6 @@ Grâce à ces coopérations État-Territoires, 21 agents de l'administration cen
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p076-t136 pages=76 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -2205,7 +2138,6 @@ Grâce à ces coopérations État-Territoires, 21 agents de l'administration cen
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 Fonds pour l'accélération du financement des start-up d'État JUSTIFICATION AU PREMIER EURO Programme n° 352 77 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2250,7 +2182,6 @@ Le montant total des crédits inscrits en loi de finances initiale pour 2019 s'�
 La maquette n'a pas été modifiée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2283,7 +2214,6 @@ Les rattachements intervenus en 2019 servent à financer des Startups d'État, e
 Les crédits du fonds pour l’accélération du financement des startups d'État ont été labellisés au titre du « Grand plan d’investissement » et sont par conséquent, exonérés de la réserve de précaution.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 Fonds pour l'accélération du financement des start-up d'État JUSTIFICATION AU PREMIER EURO Programme n° 352 79 -->
 
 <!-- tableau id=p079-t157 pages=79 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2317,7 +2247,6 @@ Les crédits du fonds pour l’accélération du financement des startups d'Éta
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 A fin 2018, les engagements non couverts par des CP s'élevaient à 0,82 M€. Ce reste à payer a été  intégralement couvert par des CP 2019. L'échéancier fait cependant apparaître un montant de 1728 €. Ce montant correspond à des autorisations d'engagement qui ont vocation à être annulés.
 
@@ -2334,7 +2263,6 @@ Le montant total des engagements non couverts par des paiements au 31 décembre 
 La totalité des restes à payer à fin 2019 devraient faire l'objet de paiement au cours de l'exercice 2020.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 Fonds pour l'accélération du financement des start-up d'État JUSTIFICATION AU PREMIER EURO Programme n° 352 81 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2382,7 +2310,6 @@ Les crédits engagés en 2019, ont permis :
 - de nouer des partenariats afin de financer des Startups d'État en coopération avec diverses entités publiques hors État (opérateurs, collectivités locales).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La DINUM a, par ailleurs,  lancé en 2019 deux appels à projets du FAST qui co-financent l'accélération de services publics numériques :
 

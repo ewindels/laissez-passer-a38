@@ -100,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Participations financières de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -145,7 +144,6 @@ e) les remboursements de créances résultant d’autres interventions financiè
 2°) En dépenses : a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les dotations au Fonds de réserve pour les retraites ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ;
 
@@ -162,7 +160,6 @@ Ces cessions constituent de droit l’essentiel des recettes du compte, distinct
 \2. Les prestations de service : elles visent directement à protéger les intérêts d’actionnaire de l’État ou lui permettre de valoriser, dans les meilleures conditions possibles, son patrimoine financier, dans le cadre défini par le Conseil constitutionnel dans sa décision n° 2005-530 du 29 décembre 2005 (points 29 à 33). Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique de la mission
 
@@ -191,7 +188,6 @@ Ainsi depuis maintenant près de quatre ans, l’État actionnaire, en tant qu�
 - l’acquisition au premier trimestre 2026 de l’intégralité du capital de Bull auprès d’ATOS Group, cette opération constituant une étape majeure pour la souveraineté technologique française et européenne, en particulier dans les domaines du calcul haute performance, de l’intelligence artificielle et des technologies quantiques répondant ainsi aux besoins de la défense, de la recherche, de l’industrie.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ##### Parallèlement, l’État actionnaire veille à clarifier son portefeuille d’actifs pour une meilleure adéquation entre ce dernier et sa doctrine d’intervention.
 
@@ -208,7 +204,6 @@ L’État actionnaire poursuit, par l’intermédiaire de l’APE, depuis mainte
 - l’exemplarité en termes de responsabilité : exerçant ses missions dans le cadre des orientations fixées par le Gouvernement, l’APE veille à ce que les entreprises du portefeuille soient des acteurs économiques responsables en termes sociaux et environnementaux. Les objectifs sont désormais clairement affichés et repris notamment à l’objectif 3 du présent projet annuel de performances. En 2027, l’APE poursuivra les missions de l’État actionnaire dans le respect de ces règles et principes d’organisation avec une volonté réaffirmée, dans un contexte budgétaire contraint, qui peut nécessiter la réalisation de cessions, comme en 2026, afin de donner au CAS PFE une capacité de financement adaptée aux ambitions de l’État actionnaire. Comme en 2026, le Projet annuel de performance au titre de 2027 présente des prévisions de cessions qu’il s’agira de confirmer au cours des prochains mois à l’issue des travaux d’instruction. Ces éventuelles cessions devront contribuer au financement d’une partie des opérations patrimoniales prévues en 2027 minorant ainsi, le cas échéant, le niveau de ressources potentielles en provenance du Programme 367, ce dernier étant reconduit sur la gestion 2027.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -231,7 +226,6 @@ L’État actionnaire poursuit, par l’intermédiaire de l’APE, depuis mainte
 (+ : excédent ; - : charge)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -270,7 +264,6 @@ Cette ligne couvre les retours sur investissement pour l’État de plusieurs fo
 Ligne n° 06 : 459,99 M€ (459 986 733 €) Cette ligne couvre divers versements du budget général destinés principalement au financement des dépenses non couvertes par les recettes prévisionnelles prévues en Lignes 1 et 5, soit :
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 - Les dépenses hors périmètre APE faisant l’objet d’abondements du CAS PFE via divers programmes du budget général, à hauteur d’un montant global de 314,50 M€ ;
 
@@ -301,7 +294,6 @@ Or l’ensemble des opérations patrimoniales devant être réalisées en 2027 s
 - 646,40 M€ au titre de la part du solde comptable prévisionnel consacrée à l’ensemble des dépenses (hors COVID/Relance, désendettement et Fonds Quartier 2030) et contribuant ainsi au financement du solde des opérations du périmètre APE et du périmètre hors APE (non couvertes par les abondements du Budget général),
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - 7,9 M€ au titre de la part du solde comptable prévisionnel consacrée aux dépenses Covid/Relance et Fonds Quartier 2030,
 
@@ -310,7 +302,6 @@ Or l’ensemble des opérations patrimoniales devant être réalisées en 2027 s
 Soit un montant total de ressources disponibles en recettes de 3 680,69 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -337,7 +328,6 @@ Soit un montant total de ressources disponibles en recettes de 3 680,69 M€.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -363,7 +353,6 @@ Soit un montant total de ressources disponibles en recettes de 3 680,69 M€.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -385,7 +374,6 @@ Soit un montant total de ressources disponibles en recettes de 3 680,69 M€.
 # PROGRAMME 731 : Opérations en capital intéressant les participations financières de l'État
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -418,7 +406,6 @@ Responsable du programme n° 731 : Opérations en capital intéressant les parti
 ##### INDICATEUR 3.2 : Entreprises ayant au moins 25% de femmes dans les instances dirigeantes
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -435,7 +422,6 @@ Sur le périmètre des participations cotées, la prédominance des entreprises 
 En outre, l’APE a initié des travaux afin de mesurer la création de valeur actionnariale nette du portefeuille, entreprises cotées et non cotées confondues, retraitée d’un certain nombre d’éléments :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Précision méthodologique : pour les sociétés non cotées, la valeur retenue est la valeur comptable des capitaux propres au 31 décembre N-1.
 
@@ -460,7 +446,6 @@ Le ROCE (Return on Capital Employed) mesure le rapport entre le résultat opéra
 La rentabilité des capitaux investis (ROCE), depuis l’exercice 2016, porte sur les sociétés industrielles et commerciales. Les deux sociétés ayant une activité bancaire intégrée globalement (i.e.La Poste et SFIL) ont été retirées du calcul.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -493,7 +478,6 @@ Les données contribuant à la formation de l’endettement net, de l’EBITDA e
 - Le poids de la dette rapporte la dette nette (passif financier courant et non courant diminué des disponibilités et valeurs mobilières de placement) aux capitaux propres ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - la soutenabilité de l’endettement mesure le rapport de la dette nette à l’EBITDA (Earnings before Interest, Taxes, Depreciation and Amortization), proche de l’excédent brut d’exploitation (EBE) dégagé par ces entités ; il mesure le nombre d’années d’EBITDA qui serait nécessaire, toutes choses égales par ailleurs, pour atteindre une dette nette nulle ;
 
@@ -537,7 +521,6 @@ Il est égal à : TSR = (P1 – P0 + D1 + C1) / P0
 P1 et P0 étant la valeur du portefeuille en début (P0) et fin (P1) de période (ajusté par la variation du nombre d’actions détenu en portefeuille), D1 les dividendes reçus au cours de la période, et C1 le produit des cessions nettes des sommes éventuellement réinvesties.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 Le TSR, dès 2023, n’inclut plus EDF qui faisait l’objet d’une offre publique d’achat initiée par l’État ; le cours de la société est donc resté au prix de l’offre (12 €) ou très près jusqu’à son retrait obligatoire de la cote intervenu le 8 juin 2023.
 
@@ -572,7 +555,6 @@ L’absence de TSR cible s’explique par la dépendance de la performance bours
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – Assurer le succès des opérations de cessions des participations financières
 
@@ -612,7 +594,6 @@ Sont prises en compte dans le calcul de l’indicateur les opérations suivantes
 - Les opérations au fil de l’eau (avec intermédiaire financier).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 Ne sont pas prises en compte dans le calcul de l’indicateur les opérations suivantes :
 
@@ -663,7 +644,6 @@ Les coûts incluent :
 Trois types de placements, qui présentent des degrés de complexité et de mobilisation des réseaux bancaires différents, sont envisageables en fonction des opérations :
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - les commissions versées lors des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordres ;
 
@@ -694,7 +674,6 @@ Au-delà de la création de valeur et des performances financières des entrepri
 Dans le prolongement des travaux sur la mesure de de la performance extra-financière du portefeuille de l’APE, deux indicateurs ont été introduits pour la première fois dans le projet annuel de performances pour 2024. Ces deux indicateurs sont fondamentaux pour permettre aux entreprises de déployer des stratégies ambitieuses en matière de décarbonation et de féminisation. Ils posent les fondations d’une démarche de responsabilité sociétale d’entreprise (RSE) structurée et exigeante :
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 - la réalisation d’un bilan carbone complet (intégrant les émissions de GES de l’ensemble de la chaîne de valeur de l’entreprise);
 
@@ -713,7 +692,6 @@ Dans le prolongement des travaux sur la mesure de de la performance extra-financ
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Précisions méthodologiques
 
@@ -726,7 +704,6 @@ Cet indicateur est également publié au sein de la section en lien avec la poli
 Limites et biais connus de l’indicateur :
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -745,7 +722,6 @@ Ainsi, l’indicateur suivi par l’APE s’inscrit en conformité avec les exig
 ##### Le bilan carbone d’une entreprise est structuré autour des trois périmètres d’émissions (appelés « Scope ») suivants :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -784,7 +760,6 @@ Cet indicateur est également décliné de façon détaillée dans le cadre du r
 Limites et biais connus de l’indicateur :
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -809,7 +784,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 - les groupes de travail RSE qu’elle pilote.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -854,7 +828,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p040-t236 pages=40 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -885,7 +858,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ## Justification au premier euro
 
@@ -905,7 +877,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -941,7 +912,6 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Justification par action
 
@@ -985,7 +955,6 @@ Ainsi en 2027, outre l’acquisition possible par l’État des 20 % restants du
 Pour rappel : En vertu du décret n° 2025-675 du 18 juillet 2025, l’État a décidé la création d’une société par actions simplifiée « Météore Holding » et a souscrit le 25 juillet 2025 au capital de cette société à hauteur de 3,40 M€ détenant ainsi 100 % du capital de Météore Holding. Le 23 mars 2026, conformément à l’arrêté du 6 mars 2026, l’État a souscrit à une nouvelle augmentation de capital de ladite société pour un montant global de 600 M€ en vue d’acquérir plusieurs sociétés détenues ou constituées par ATOS (dont entre autres Bull SAS, Bull Gmbh, société de droit allemand et ATOS Holding France 1) regroupant les activités de calcul de haute performance d’ATOS, Quantum et IA ainsi que les activités informatiques y afférentes. Le 20 avril 2026, la société Météore Holding SAS a changé de dénomination sociale et est devenue Bull Holding. Le montant de 600 M€ fixé à l’époque avait été déterminé en fonction des informations connues à ce moment, et notamment de l’estimation de la somme effectivement à verser à Atos au moment de la réalisation de l’opération, et des besoins de financement de la nouvelle société dans les premiers mois de ses opérations. En 2027, une augmentation de capital de la société Bull Holding à hauteur d’un montant prévisionnel de 150 M€ pourrait être envisagée afin de poursuivre le développement de la société essentielle à la souveraineté technologique française et européenne, en particulier dans les domaines du calcul haute performance, de l’intelligence artificielle et du quantique, et d’assurer au mieux son développement dans un contexte évoluant rapidement (forte demande des clients mais demandant des préfinancements plus importants, tensions importantes sur l’approvisionnement de certains composants demandant un fonds de roulement plus important, opportunités stratégiques…).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Au-delà de ces dépenses identifiées et précisées dans le PAP à hauteur de 350 M€, le reliquat des crédits ouverts en loi des finances au titre de l’action n° 1 relevant du périmètre APE, soit 633,60 M€ permettra de financer, à due concurrence, des opérations confidentielles relevant également de l’action 1. Les opérations confidentielles (considérées comme telles afin de protéger les intérêts patrimoniaux de l’État) représentant un intérêt majeur pour l’État sont en cours d’instruction, à un stade plus ou moins avancé mais toutes d’importance stratégique garantissant la souveraineté de l’État dans des secteurs diversifiés.
 
@@ -1002,7 +971,6 @@ La France a pris l’engagement en 2011 de contribuer aux recapitalisations de p
 - la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 (Article 184) a autorisé la France à souscrire à une nouvelle augmentation de capital de la Banque de développement des États de l’Afrique centrale (BDEAC) dans la limite d’un montant total de 3 801 697 € dont 950 425 € de parts appelées et 2 851 272 € de parts appelables. À la suite de la résolution n° 226/AGE/67/23 adoptée le 27 juillet 2023 par l’assemblée générale de la BDEAC relative à l’augmentation de capital de la banque et de la résolution n° 230/AGE/69/23 adoptée le 5 octobre 2023 par l’assemblée générale de la Banque fixant (i) le capital appelé et libéré à 25 % du capital souscrit (ii) le capital sujet à appel à 75 % (iii) la libération du capital appelé sur une période de 5 ans à compter du 1er janvier 2024, la France a souscrit, le 17 juin 2024, à 248 actions nouvelles de catégorie B de 10 000 000 de FCFA chacune, soit un montant total de 2 480 000 000 FCFA (soit 3 780 735,63 €), portant ainsi la participation de la France à 1 246 actions dont 312 actions au titre du capital libérable et 934 actions au titre du capital sujet à appel. Cette souscription est libérée pour un montant de 621 250 000 FCFA (soit 947 089,52 euros), à verser en cinq tranches annuelles sur la période 2024-2028. Après une première tranche versée en 2024 à hauteur de 189 417,92 €, une deuxième tranche versée en 2025 à hauteur de 189 417,90 €, puis une troisième tranche de même montant attendue fin 2026, une nouvelle libération devrait intervenir en 2027, de nouveau à hauteur de 0,189 M€ (soit 189 417,90 €) ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 - À la suite de l’adoption par le Conseil des gouverneurs de la Banque européenne pour la reconstruction et le développement (BERD), le 15 décembre 2023, de la résolution n° 265 intitulée « Augmentation de capital autorisé et souscriptions y afférentes » aux termes de laquelle est approuvée une augmentation du capital de la BERD d’un montant de 4 Md€ représentant 400 000 nouvelles actions libérées de 10 000,00 € de valeur nominale chacune, la France a souscrit, le 17 mars 2025, à 34 360 actions libérées supplémentaires du capital social de la BERD pour un montant de 343,60 M€. Conformément à la résolution précitée établissant les termes et conditions de l’augmentation de capital, et à l’article 141 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025, le paiement des actions libérées souscrites par la France sera effectué en cinq versements égaux de 68,720 M€ chacun (sur la période de 2025-2029) à raison d’un versement par an. Après un premier versement intervenu le 4 juillet 2025, suivi d’un deuxième versement en 2026, chacun à hauteur de 68,72 M€, un troisième versement de 68,72 M€ est attendu en 2027.
 
@@ -1015,7 +983,6 @@ Dans l’hypothèse d’un taux de conversion applicable de 1 €=1,0804579 USDo
 ##### - Renforcement en fonds propres de l’Agence française de développement (AFD) : 115 M€ (115 000 000 €)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 À partir du CAS « Participations financières de l’État » préalablement abondé en recettes par le programme 365 de la mission « Aide publique au développement », l’État réalisera en 2027 un nouveau renforcement des fonds propres de l’AFD par voie de dotation en capital à hauteur de 115 M€. Cette dotation correspond à une conversion de la ressource à condition spéciale (RCS) versée à l’AFD depuis le programme 853 et qui n’est plus assimilable à des fonds propres depuis une modification de la réglementation européenne en 2021 (règlement « CRR2 »).
 
@@ -1043,7 +1010,6 @@ Ce niveau de crédits supplémentaires permettra ainsi de garantir un équilibre
 Les instruments qui sont ici visés sont des valeurs mobilières au sens de l’article L. 211-2, §1 du code monétaire et financier émises par des personnes morales. Entrent dans cette catégorie à titre non limitatif : les actions et parts sociales, les obligations, les bons de souscriptions, les certificats d’investissement et les titres participatifs, les valeurs donnant accès au capital ou donnant droit à l’attribution de titres de créances, ainsi que les droits détachés de l’ensemble de ces titres lorsqu’ils sont négociables ou susceptibles de l’être.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 L’État peut acquérir ces instruments dans le cadre d’une prise de participation dans une entité qui est sans impact sur le niveau de ses capitaux propres mais qui va traduire la naissance d’un lien durable, de nature patrimoniale et financière, avec cette entité.
 
@@ -1060,7 +1026,6 @@ L’État prévoit ainsi une dépense à hauteur de 1 000 M€ afin de couvrir l
 Pour rappel : Le 31 décembre 2024, l’État a acquis auprès de la société Alcatel Lucent, filiale du groupe Nokia, 24 451 900 actions de la société par actions simplifiée Nokia Submarine Networks Holding, aujourd’hui dénommée ASN Holding. Cette prise de participation, qui a permis à l’État d’acquérir in fine 80 % du capital d’Alcatel Submarine Networks (la société ASN Holding détenant 100 % des titres d’ASN), s’inscrit dans une stratégie de long terme visant à sécuriser les intérêts nationaux et européens. En 2027, l’État est susceptible d’acquérir les 20 % restants du capital d’ASN auprès de la société Alcatel Lucent (soit 6 112 975 actions actuellement détenues par Nokia) dès lors que cette dernière exercera sa promesse de vente dans les conditions prévues au Pacte d’associés signé le 31 décembre 2024. Le prix d’acquisition des titres, dépendant de l’application de plusieurs paramètres dont la valeur de l’entreprise au 31 décembre 2026 et la dette financière nette de celle-ci, est évalué à un montant prévisionnel de 100 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### ACTION (8,9 %)
 
@@ -1088,7 +1053,6 @@ Ainsi l’État a souscrit le 27 juillet 2021 à 250 000 parts de catégorie A d
 En 2027, la prévision de dépense au titre des appels de fonds auprès de l’État est établie pour un montant maximal de 17 M€, le CAS PFE devant faire l’objet d’un nouvel abondement préalable à partir du même programme 134. La période d’investissement du Fonds fixée initialement jusqu’au 10 septembre 2025 a été prolongée à titre définitif pour une période d’un an supplémentaire, soit jusqu’au 10 septembre 2026, sans nouvelle prolongation possible de la période d’engagement. Dans ce contexte, le niveau définitif d’engagement du Fonds est à ce jour évalué à 153 M€ auxquels s’ajoutent 15 M€ de frais, soit un niveau de consommation prévisionnel total de 168 M€. Par ailleurs, l’État devrait poursuivre en 2027 le financement de ses prises de participation au Fonds Ace Aero Partenaires ainsi qu’au Fonds Nucléaire sans qu’une ouverture de crédits supplémentaire ne soit nécessaire. Le financement total à hauteur d’un montant prévisionnel de 7,40 M€ interviendra en effet à partir du report de solde comptable du CAS PFE de 2026 sur 2027 dont une partie réservée aux opérations initialement typées « COVID » sera dédiée aux appels de fonds desdits Fonds.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 Pour mémoire, la partie COVID du solde du CAS PFE a été initialement constituée en recettes à partir d’abondements du programme 358 « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » préalablement à sa clôture.
 
@@ -1111,7 +1075,6 @@ Au-delà du troisième volet des programmes d’investissements d’avenir annon
 - Le Fonds de soutien aux industries agro-alimentaires : financement appelé à hauteur de 60 M€ Afin de renforcer la compétitivité de la filière agro-alimentaire et de certaines entreprises (PME-TPE) de plus en plus fragilisées sous l’effet conjugué à la fois de difficultés conjoncturelles (crise énergétique et inflation des matières premières industrielles et agricoles qui contribuent à la hausse des prix et complexifient les négociations commerciales, changement climatique qui bouleverse les chaînes d’approvisionnement de l’industrie agro-alimentaire) et de difficultés structurelles marquées par l’insuffisance d’investissements, l’État a présenté le 3 mars 2023 un plan de soutien en trois volets, dont la principale mesure repose sur la création d’un Fonds public/privé investissant en logique de marché, représentant une enveloppe cible de 500 M€, dont 200 M€ financés par l’État.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Ce Fonds est destiné à accompagner les entreprises agro-alimentaires sur le temps long, en capital-développement et en consolidation dans leurs projets de modernisation (par-exemple numérisation des usines) et de transition écologique notamment des processus de production.
 
@@ -1134,7 +1097,6 @@ Afin d’accompagner la croissance et de soutenir l’ancrage français des PME 
 Par la suite, en application de l’arrêté du 22 avril 2022 autorisant l’augmentation de la valeur de 1000 € à 2000 € de chacune des 50 000 parts A du fonds « Definvest », le ministère des Armées, au nom de l’État, a décidé d’augmenter son engagement dans le Fonds pour un montant supplémentaire de 50 M€ répartis sur 5 ans et a souscrit à cet engagement complémentaire le 13 juillet 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 Au titre de cette deuxième souscription au Fonds « Definvest », trois libérations sont intervenues sur la période 2022-2025 pour un montant total de 30 M€. Au titre de 2027, la prévision de dépense s’établit à 10 M€. À cette fin, le CAS PFE sera préalablement abondé en recettes à due concurrence via le programme 144 « Environnement et prospective de la politique de défense ».
 
@@ -1153,7 +1115,6 @@ Ce Fonds s’inscrit dans le cadre plus large du programme éponyme, annoncé lo
 Ainsi en application (i) de l’arrêté du 24 décembre 2024 du ministre de l’économie, des finances et de la souveraineté industrielle et numérique autorisant l’État à souscrire au fonds professionnel spécialisé « Fonds de Fonds Entrepreneuriat Quartiers 2030 », (ii) de la décision de la Direction générale du Trésor de souscrire audit Fonds, l’État a souscrit, le 30 décembre 2024, à 5 500 parts de catégorie A de ce fonds d’une valeur nominale unitaire de mille euros chacune, soit pour un montant total de 5,50 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Doté en loi de finances de fin de gestion pour 2024 de crédits à hauteur de 5,50 M€, le Programme 134 a abondé le 30 décembre 2024 le CAS PFE en recettes à hauteur de l’intégralité du montant de la souscription qui devra être libérée au cours des prochaines années. Ce montant, non consommé en 2024, a fait l’objet d’un report en recettes et crédits en 2025 sur le CAS PFE. Trois libérations sont intervenues à ce jour pour un montant total de 0,357 M€ (deux libérations en 2025 pour un montant total de 0,192 M€ et une libération en 2026 pour un montant de 0,165 M€, étant précisé qu’une nouvelle libération est attendue au cours du dernier trimestre 2026 à hauteur de 0,200 M€). En 2027, une libération prévisionnelle de 0,500 M€ est annoncée.
 
@@ -1185,7 +1146,6 @@ Or en vertu des dispositions contractuelles prévues :
 - aux Contrats de cessions et d’acquisitions des actions de la Société Française du Tunnel Routier du Fréjus, d’une part, de la Société Concessionnaire Française pour la Construction et l’Exploitation du Tunnel Routier sous le Mont-Blanc d’autre part, signés en date du 20 juillet 2026, diverses clauses de révisions à la baisse sont prévues :
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 - au titre des paiements interdits - dans le cas de l’allongement de la durée de fermeture du Tunnel du Mont-Blanc
 
@@ -1210,7 +1170,6 @@ Article 48 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 : 
 # PROGRAMME 732 : Désendettement de l'État et d'établissements publics de l'État
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1231,7 +1190,6 @@ En l’absence de recettes de cession significatives, et compte tenu du caractè
 Or la suppression des crédits du Programme 369 actée en loi de finances initiale pour 2025 a mis un terme à l’isolement de la dette COVID et à son financement spécifique à partir d’un Programme dédié du Budget général. En conséquence les crédits du Programme 732 dédiés à cette dépense spécifique ont également été supprimés à due concurrence. À compter de 2025, les ressources du Programme 732 sont de nouveau, en recettes, les produits de cession dès lors qu’il est décidé de les affecter au financement du désendettement, mais également, des recettes correspondant à des retours de fonds des Programmes d’investissement d’avenir dont les Conventions de gestion prévoient explicitement que lesdits produits encaissés sur le CAS PFE doivent servir au désendettement de l’État via le Programme 732. Dès lors que l’État a connaissance de l’encaissement à venir de recettes de cette nature, il convient de demander en loi de finances l’ouverture de crédits correspondants sur le Programme 732 afin de financer la dépense dédiée au désendettement. Au titre de 2027, la dépense au titre du désendettement s’élève à 109,44 M€ avec une demande d’ouverture de crédits en loi de finances de près de 96 M€ et un report de crédits 13,63 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1242,7 +1200,6 @@ Or la suppression des crédits du Programme 369 actée en loi de finances initia
 ##### INDICATEUR 1.2 : Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1257,7 +1214,6 @@ C’est ainsi qu’au cours de ces trois dernières années, la dotation annuell
 En conséquence, l’absence d’abondement du Programme 732 via le Programme 369 d’une part et l’affectation de recettes de cession potentielles au financement exclusif des opérations patrimoniales d’autre part, impactent le résultat des deux indicateurs rattachés au Programme 732, qui permettent de mesurer la contribution des dotations du programme à la diminution de la dette nette et de la charge d’intérêt nette des APU, qu’il s’agisse directement de l’État ou d’autres participations du périmètre APU.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 #### INDICATEUR
 
@@ -1288,7 +1244,6 @@ Ainsi l’encaissement intervenu en 2025 sur le CAS PFE d’un premier retour de
 Concernant la gestion 2027 : Au titre de la convention du 29 décembre 2015, un nouveau versement de 13,63 M€ intervenu sur le CAS PFE fin 2025 mais n’ayant pu donner lieu à l’ouverture de crédits correspondants sur le Programme 732 en 2026 devrait faire l’objet en loi de finances de fin de gestion pour 2026 d’une annulation de crédits sur le Programme 731 pour ouverture de crédits sur le Programme 732 à due concurrence (soit 13,63 M€) : ce montant de crédits serait reporté sur le programme 732 en 2027, tout comme la recette de même montant, permettant ainsi le versement d’une dotation de 13,63 M€ à la Caisse de la Dette publique. En 2027 également, le CAS PFE serait susceptible de bénéficier d’un reversement évalué à ce jour à 95,81 M€. En effet par avenant n° 4 du 11 juillet 2023 à la convention du 2 septembre 2010 entre l’État, l’Agence nationale de la recherche et la Caisse des dépôts et consignations (CDC) relative au Programme d’investissement d’avenir (action « France Brevets »), il a été mis fin de manière anticipée à ladite convention. À ce titre, la Convention prévoit le reversement à l’État du solde des fonds qui lui ont été confiés et en instance d’affectation, précisant à ce titre que les produits des investissements effectués par la CDC doivent être reversés par la CDC à l’État à des fins de désendettement via le programme 732. Dans cette perspective, il est demandé pour le PLF 2027 l’ouverture de crédits correspondants sur le Programme 732 (soit précisément 95 813 811,35 €) afin que le CAS PFE soit en mesure de financer la dépense correspondante auprès de la Caisse de la Dette publique. Le résultat prévisionnel de l’indicateur pour 2027 est à ce stade fixé à 109,44 M€, mais sera susceptible d’ajustements en fonction (i) de la confirmation du montant dédié au désendettement au titre du Programme d’investissement d’avenir (action « France Brevets »), (ii) de l’encaissement de nouveaux retours sur investissements dédiés au financement du désendettement.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -1313,7 +1268,6 @@ L’indicateur mesure la part des recettes du compte affectée au désendettemen
 Au titre de 2027, le CAS « Participations financières de l’État » (CAS PFE) présente un montant de dépenses total de près de 3 680,69 M€ (équivalent au montant de recettes) dont 3 571,25 M€ destinés aux investissements et 109,44 M€ consacrés au désendettement. En tenant compte désormais des recettes disponibles résultant de l’abondement du budget général et non plus exclusivement des recettes de cessions, le ratio s’élèvera à 3,064 %. Cependant le résultat final de l’indicateur dépendra également - nonobstant le niveau de recettes définitif consacré aux investissements en 2027 - du montant total des retours sur investissements intervenus au titre des Programmes d’Investissements d’avenir encaissés effectivement sur le CAS PFE soit en 2027, soit en 2026 et reportés en crédits et recettes sur la gestion 2027 pour versement à la Caisse de la dette publique.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1342,7 +1296,6 @@ Au titre de 2027, le CAS « Participations financières de l’État » (CAS PFE
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p062-t236 pages=62 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1371,7 +1324,6 @@ Au titre de 2027, le CAS « Participations financières de l’État » (CAS PFE
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ## Justification au premier euro
 
@@ -1387,7 +1339,6 @@ Au titre de 2027, le CAS « Participations financières de l’État » (CAS PFE
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1423,7 +1374,6 @@ Au titre de 2027, le CAS « Participations financières de l’État » (CAS PFE
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 ### Justification par action
 

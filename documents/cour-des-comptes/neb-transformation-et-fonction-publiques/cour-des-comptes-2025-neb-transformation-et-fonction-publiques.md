@@ -72,7 +72,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - C - La réforme de la gestion du parc immobilier de l’État — p. 53
@@ -110,7 +109,6 @@ La mission respecte la trajectoire de la loi de programmation des finances publi
 Le programme 148 finance la formation interministérielle des fonctionnaires de l’État, l’action sociale interministérielle et l’appui dans le domaine des ressources humaines. La DGAFP exerce en outre la tutelle sur le centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH) et sur les instituts régionaux d’administration (IRA), opérateurs de l’État rattachés au programme.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La programmation 2025 a mieux tenu compte qu’en 2024 de la réalité de l’exécution des crédits d’action sociale. Cependant, l’exécution 2025 est inférieure de 11 M€ à la LFI compte tenu notamment de la sous-consommation des actions sociales individuelles dont le barème n’a pas été revalorisé.
 
@@ -153,7 +151,6 @@ Doté de 71 M€ en AE et 103,1 M€ en CP en 2025, le programme, déjà modeste
 Les gains générés par les activités financées par le FTAP (un euro investi devant dégager au moins un euro d’économie sur trois ans) sont difficiles à évaluer. A contrario, le pilotage des prestations intellectuelles mis en place par la DITP ainsi que la création d’une agence de conseil interne de l’État ont permis une baisse des dépenses des ministères en la matière et un gain évalué par la DITP à 5,4 M€ en 2025, par substitution à des prestataires privés. Par ailleurs, les indicateurs de performance, instables depuis la création du programme, pourraient être revus dans une logique de performance et d’évaluation des gains.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Des interrogations quant à l’avenir de la mission Transformation et fonction publiques
 
@@ -190,7 +187,6 @@ Le programme 368 Conduite et pilotage de la transformation et de la fonction pub
 [^1]: 1 Selon l’instruction du 19 janvier 2007 « un ensemble immobilier où sont logés au moins trois services administratifs, cette condition devant s’apprécier au regard de départements ministériels différents ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Enfin, le programme 352 - Innovation et transformation numériques, piloté par la direction interministérielle du numérique (DINUM), a été fusionné avec le programme 129 Coordination du travail gouvernemental de la mission Direction de l'action du Gouvernement. Il ne fait donc plus parti du périmètre de la mission en 2025.
 
@@ -231,7 +227,6 @@ En loi de finances initiale (LFI), la programmation initiale 2025 de la mission 
 [^2]: 2 Rémunération de formation ou de surveillance d’examen (P 148) et de possibilité de recrutements en contrats courts/apprentis pour l’administration territoriale de l’État (P 354), non utilisés cependant.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution des dépenses exécutées, périmètre mission courant (en M€)
 
@@ -242,7 +237,6 @@ Source : Cour des comptes ; *données loi de finances initiale 2026
 Source : Cour des comptes
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 ###### Graphique n° 5 : montants des crédits mis en réserve et utilisation (CP)
 
@@ -255,7 +249,6 @@ Source : Cour des comptes
 [^3]: 3 En 2025, écart de 3 M€ identifié sur le P 348 entre AEBE (239 M€) et la somme des titres transmis dans les questionnaires (236 M€) en raison d’un écart de 2 M€ sur le T3 et d’1 M€ sur le T6, soit un total AEBE de 592 M€ avec des réponses au questionnaire de 589 M€ (hypothèse liée à la date d’extraction dans « chorus »). De plus, les dépenses de titre 7 d’opérations financières ne sont pas indiquées sur le graphique (11 M€ en 2025).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t134 pages=16 -->
 - **Titre** : Tableau n° 2 :  dépenses de la mission par titre (CP) en M€
@@ -286,7 +279,6 @@ Les crédits du programme 148 adoptés en loi de finances initiale (LFI) 2025 é
 S’agissant des dépenses discrétionnaires, la programmation a intégré le soutien renforcé aux IRA de 4,4 M€ pour compenser des mesures salariales, l’inflation et l’augmentation de l’indemnité de maintien de rémunération (IMR) des élèves stagiaires. L’inflation sur les marchés de prestations sociales (chèques-vacances, CESU et réservation de places en crèche) a impacté la programmation de 2,5 M€. L'offre du système d’information RH et la sécurité des infrastructures (CISIRH) ont été renforcés pour 1 M€. S’agissant des dépenses de guichet, 2,7 M€ supplémentaires ont été prévus, d’une part sur le dispositif de l’aide au maintien à domicile
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 (AMD) compte tenu de la hausse prévisionnelle du nombre de bénéficiaires âgés de plus de 75 ans et, d’autre part, du fait du nouveau dispositif créé par le décret du 17 juin 20244 relatif à la mise en place d’une rente temporaire d’éducation et d’une rente viagère pour handicap versées aux ayants droits des agents de l’État pour 15 M€.  Au total, il a été mieux tenu compte qu’en loi de finances 20245 de la réalité de l’exécution des crédits d’action sociale interministérielle, dont la programmation 2025 de 140 M€ en AE et 142 M€ en CP est proche des dépenses constatées en 20246 (136,5 M€ en AE et 141,5 M€ en CP).
 
@@ -320,7 +312,6 @@ Les mouvements entrants en reports de crédits 2024 sont les autorisations d’e
 [^4]: 4 Décret n° 2024-555 du 17 juin 2024 relatif aux garanties en matière de risque décès des agents publics de l'État, des militaires et des ouvriers de l'État. 5 Observation relevée dans la note d’exécution budgétaire 2024. 6 Source rapport annuel de performance (RAP) 2024 7 Autorisations d’engagement (AE) votées dont les engagements juridiques ne sont pas arrivés à échéance. 8 Arrêté du 5 février 2025 portant report de crédits AENE. 9 Arrêté du 10 février 2025 portant report de crédits (fonds de concours).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 S’ajoutent des reports de crédits généraux10 pour 3,6 M€ en AE, des arrêtés de rattachement de fonds de concours (9,6 M€ en AE/CP) pour le financement des réservations de berceaux et crèches (8 M€) et la participation financière des partenaires du CISIRH aux travaux de déploiement et de conception du SI RenoiRH (1,7 M€) et des arrêtés de rattachement d’attribution de produits, soit 0,03 M€ en AE et en CP.
 
@@ -350,7 +341,6 @@ Le montant des crédits ouverts s'est élevé à 267,6 M€ pour les AE et 267,2
 [^10]: 10 Arrêté du 13 mars 2025. Crédits en surgel en début d’exercice débloqués en fin de gestion. 11 Décret n° 2025-374 du 25 avril 2025 portant annulation de crédits. 12 Décrets n° 2025-624 du 9 juillet 2025 et n° 2025-1158 du 3 décembre 2025.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 258 M€ pour les AE et 267,2 pour les CP. 249 M€ (AE et CP) ont été consommés (cf. tableau n° 4), laissant 18,1 M€ de crédits de paiement non consommés au 31 décembre 2025.
 
@@ -384,7 +374,6 @@ Le taux de consommation des crédits inscrits en LFI s’élève globalement à 
 [^13]: 13 Aide au financement de places pour les employeurs (contrat enfance-jeunesse CAF/régions/exploitants). 14 7 000 accords de financement des frais de formation des contrats d’apprentissage dans la FPT, soit 11,3 M€, en deçà du plafond annuel de la convention d’objectifs et de moyens 2023-2025 (fixé à 15 M€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 1 - Une sous-consommation de 8,4 M€ en CP des dépenses d’action sociale interministérielle
 
@@ -403,7 +392,6 @@ Selon la DGAFP, la subvention pour charges de service public des IRA serait « s
 Outre les mesures salariales, la hausse des dépenses s’explique par l’augmentation des effectifs d’élèves. L’année 2025 a été marquée en effet par une situation de double promotion ayant conduit à une augmentation du plafond d’emplois des opérateurs de 127 ETPT. La cible 2026 et suivants est de former un effectif de 944 élèves, portant le plafond d’emploi des IRA à 750 ETPT dont 120 ETPT permanents. L’ouverture du site de Nanterre a impacté le budget de l’IRA de Lille, qui est passé de 11 M€ en 2024 à 17 M€ en 2025 pour des emplois relevés de 103 à 190 ETPT. Au regard de ces éléments, la capacité des IRA à financer leurs dépenses au moyen d’une subvention pour charges de service public revue en baisse à 50,3 M€ en loi de finances 2026 apparaît hypothétique et n’est en tout état de cause pas documentée.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 <!-- tableau id=p021-t242 pages=21 -->
 - **Titre** : Tableau n° 6 :  ETPT et subvention pour charges de service public des IRA
@@ -430,7 +418,6 @@ Ces dépenses concernent les actions relatives aux mesures et aux politiques de 
 [^15]: 15 L’augmentation du plafond d’emplois des IRA pour l’année 2025 est due à l’organisation d’une session supplémentaire du concours des IRA pour une promotion dont la formation a eu lieu entièrement sur l’année en janvier 2025. Cette promotion supplémentaire, sur la seule année 2025, avait pour objectif d’éviter une année blanche en 2025 avec le passage à la promotion unique. La cible 2026 est à 944 élèves, soit 750 ETPT. 16 circulaire du Premier ministre du 4 octobre 2025
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 4 - Une exécution des dépenses du centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH) conforme à la prévision
 
@@ -459,7 +446,6 @@ Créé en loi de finances 201817, son premier objectif était de financer un pla
 [^17]: 17 Sous la dénomination Rénovation des cités administratives et des sites multi-occupants. 18 54 cités administratives existaient au moment de la création du programme (1 million de m2) avec une faible performance énergétique et des coûts de fonctionnement élevés.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 #### A - Une programmation initiale déterminée par les dépenses d’investissement
 
@@ -486,7 +472,6 @@ Ce programme est caractérisé par le poids prédominant des dépenses d’inves
 [^19]: 19 Les crédits ouverts sur cette action financent des actions dites « à gains rapides » et des aménagements intérieurs pour contribuer à la densification des espaces. 20 L’engagement des travaux de rénovation du centre administratif départemental de Nanterre, le deuxième du pays en taille, et des travaux sur les cités administratives de Melun, Cayenne et La-Roche-sur-Yon. 21 Pour mémoire, les crédits de personnels rattachés au programme sont dans le programme 156 Gestion fiscale et financière de l'État et du secteur public local. La DIE et son réseau comptent environ 1 500 agents sur un total d’environ 13 500 relevant de la filière immobilière au sein de l’État.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Tableau n° 9 : montants en M€ et parts en % des dépenses d’investissement (titre 5)
 
@@ -534,7 +519,6 @@ Quant aux crédits consommés au regard des crédits ouverts, le taux d’exécu
 L’écart important et régulier entre budgétisation et exécution s’explique par le primat des dépenses d’investissement qui représentent la quasi-totalité des crédits de ce programme. Il s’agit de rénovation lourde du parc existant en vue d’assurer la transition environnementale : isolation des immeubles, équipements réduisant les consommations de fluides et l’émission des gaz à effet de serre, densification des espaces, optimisation et mutualisation des implantations immobilières, travaux immobiliers à gains rapides énergétiques (TIGRE).
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Cela se traduit par des appels à projets impliquant de nombreux acteurs et financeurs pour des travaux s’échelonnant sur plusieurs années. Il est par conséquent difficile de bien identifier le volume des engagements de dépenses, ce qui explique une sous-exécution des AE quasi structurelle. À cela, la DIE répond qu’elle s’est engagée en 2025 dans un dispositif de réduction de ces sous-consommations d’AE, sans en préciser les modalités.
 
@@ -563,7 +547,6 @@ La mise en réserve initiale de 16,5 M€ est conforme au taux de 5,5 % du monta
 [^22]: 22 Cf. la circulaire n° DF-1BE-24-0065 du 22 novembre 2024 mentionne que « le taux effectif de mise en réserve est maintenu à 4 % globalement sur les crédits hors masse salariale […] » et « un taux de mise en réserve sur les programmes dont les dépenses sont plus modulables de 5,5 % des AE et des CP hors titre 2 ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Tableau n° 12 : montants des crédits mis en réserve et utilisation (en CP, en M€)
 
@@ -610,7 +593,6 @@ Selon la DIE, les crédits non consommés fin 2025 s’élèvent à 52,7 M€ en
 [^23]: 23 Une tranche fonctionnelle désigne un sous-ensemble d’un projet immobilier qui regroupe des bâtiments, des infrastructures ou des services cohérents sur le plan fonctionnel (habitation, bureaux, commerces, équipements publics, etc.) et qui peuvent être réalisés, livrés ou exploités de façon autonome, sans dépendre de l’achèvement des autres parties du projet. En cela, elle constitue une phase opérationnelle clairement identifiée dans le planning et le budget.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Les incertitudes budgétaires (services votés, gels et surgels) ont retardé certains arbitrages et leur mise en œuvre sur la gestion 2025, entraînant le décalage de la fin du programme de rénovation des cités administratives à 2026.
 
@@ -654,15 +636,12 @@ Les crédits du programme 348 sont marqués par une sous-consommation chronique 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 [^24]: 24 Les annulations en 2024 se montaient à 59,43 M€ en AE et 56,55 M€ en CP. Aucune annulation n’a eu lieu en 2023, tant en AE qu’en CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -677,7 +656,6 @@ Les études financées par l’action 11 ne dépassent pas les 40 M€ en AE et 
 [^25]: 25 Travaux immobiliers à gains rapides énergétiques dits « TIGRE ». 26 Cf. les annexes 46 et 45 des rapports de l’assemblée nationale sur les PLF 2024 et 2025, respectivement pages 17 et 20. 27 En ce qui concerne la rénovation des cités administratives, projet en voie d’achèvement, les dépenses d’études concernent avant tout des restes à payer pour de la maîtrise d’œuvre ou de l’assistance à maîtrise d’ouvrage. 28 Ces études comprennent, pour chaque projet immobilier de rénovation lourde, des diagnostics préalables à l’élaboration des programmes (étude de structure, diagnostic amiante, étude géotechnique, fouilles archéologiques, etc.), des prestations de maîtrise d’œuvre (architecte, bureau d’étude) et d’assistance à maîtrise d’ouvrage tout au long de l’opération (ordonnancement, pilotage et coordination des travaux, contrôle technique, sécurité, protection de la santé, conseil juridique, conseil technique, etc.). Ces dernières sont susceptibles, à titre exceptionnel, d’entraîner une consommation d’AE jusqu’à la fin de l’opération (ex : assistance à la réception de travaux).
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 L’action 13, qui finance des acquisitions ou constructions, s’élève à 50,9 M€ en AE et 8,3 M€ en CP (2025). De façon générale, l’État privilégie la rénovation aux acquisitions ou constructions neuves qui ne doivent intervenir que si ces options sont plus vertueuses, tant sur le plan budgétaire qu’environnemental. Aussi, aucun montant n’était budgété sur cette action en 2025, aussi bien en AE qu’en CP.
 
@@ -713,7 +691,6 @@ Selon la DIE et le secrétariat général des ministères économiques et financ
 [^29]: 29 Réponse de la DIE : « Concernant les charges à payer, il nous est difficile de reconstituer l'historique avant 2024 ». 30 Cf. la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### III - Le programme 349 - Transformation publique
 
@@ -744,7 +721,6 @@ Les crédits du programme 349 - Transformation publique s’établissent en loi 
 [^31]: 31 Gérées par le programme 368 Conduite et pilotage de la transformation et de la fonction publiques en dehors de crédits alloués en LFI de 1,5 M€ en AE et en CP qui ont vocation à poursuivre les mêmes objectifs qu’en 2024, à savoir recruter des contrats courts et des apprentis au profit de l’administration territoriale de l’État afin de soutenir la réalisation de leurs projets. Ils seront exécutés via le programme 354 après transfert. 32 Cf. LOI n° 2025-127 du 14 février 2025 de finances pour 2025 (1) - Légifrance.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Les crédits baissent régulièrement entre 2023 et 2025, tant en AE (- 76,53 %) qu’en CP (- 58,95 %). En 2025, les crédits ouverts sur le programme 349 ont diminué de 6,46 M€ (AE et CP) entre le PLF et la loi de finances pour 2025.
 
@@ -787,15 +763,12 @@ Le programme 349 est caractérisé par de très importants écarts entre les cr�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 [^33]: 33 Rapports NEB Transformation et fonction publiques 2024 et Le fonds de transformation de l’action publique : un bilan insaisissable imposant des clarifications à l'avenir, Cour des comptes, novembre 2025. 34 77 % des 149 projets lancés depuis 2018 étaient achevés en juin 2025.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -816,7 +789,6 @@ En cours de gestion, des annulations ont porté au total sur 27,9 M€ d’AE et
 [^35]: 35 La circulaire de fin décembre 2021 (NOR TFPC2138898C) a introduit, à partir du 1ᵉʳ janvier 2022, la possibilité pour les préfets de région de redéployer jusqu’à 3 % des effectifs de l’administration territoriale de l’État. Cette mesure remplace le dispositif de la réserve régionale qui nécessitait alors une approbation préalable des administrations centrales. Le but est de favoriser une déconcentration plus fluide afin de répondre plus facilement aux priorités territoriales. 36 Le Parcours flexible en licence est issu d’un appel à projets lancé par le ministère de l’enseignement supérieur, de la recherche et de l’innovation le 22 mai 2019. Financé par le FTAP, il vise à réduire le taux d’échec en licence, à accompagner l’augmentation des effectifs et à flexibiliser le modèle de formation afin d’améliorer l’accès et la réussite des étudiants.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Le programme 349 a aussi bénéficié du rattachement de 0,14 M€ au fonds de concours Cofinancements européens de projets sur la transformation publique, issus de crédits européens du fonds Horizon37 dans le cadre d’un programme de recherche sur la transformation publique associant huit pays européens (RADAR).
 
@@ -846,7 +818,6 @@ La mise en réserve en 2025 a été élevée, à hauteur d’un tiers des crédi
 [^37]: 37 Le programme Horizon Europe 2026-27 a pour but de soutenir la recherche, l’innovation et les carrières scientifiques sur le continent. 38 Agora est une plateforme gratuite qui vise à permettre aux citoyens français de dialoguer avec l’exécutif en participant à des consultations en ligne initiées par les ministères et en posant des questions au Gouvernement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Tableau n° 19 : montants des crédits mis en réserve et utilisation (en CP, en M€)
 
@@ -893,7 +864,6 @@ Les annulations de crédits sont très importantes, en hausse entre 2023 et 2025
 [^39]: 39 Le Fonds Vert de l’État (FVE) est un des leviers de financement du plan de transformation écologique de l’État (PTEE) identifié par la circulaire n°6425/SG du 21 novembre 2023 relative au plan de transformation écologique de l’État pour des Services publics écoresponsables (SPE). Il a donné lieu à des comités d’investissement en 2024 présidés par la DITP.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 <!-- tableau id=p035-t134 pages=35 -->
 - **Titre** : Tableau n° 21 :  annulations de crédits en M€
@@ -938,7 +908,6 @@ Le programme 349 se caractérise par une sous-consommation des crédits ouverts.
 L’année 2025 se caractérise par la baisse du nombre de projets portés par le FTAP, soit environ 50 contre 125 en 2024, ce qui induit une baisse des crédits consommés par l’action 1
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 (27,46 M€ en AE et 41,44 M€ en CP) par rapport aux deux années précédentes. L’instance du CITP prévue en octobre 2025 ne s’étant pas tenue en raison de la démission du gouvernement, le FTAP reste aujourd’hui en attente d’une décision quant à son avenir.
 
@@ -957,7 +926,6 @@ Le plafond d’emplois de la DITP est passé de 91 à 176 ETPT entre 2022 et 202
 [^40]: 40 Circulaire n° 6329/SG du 19 janvier 2022 relative à l’encadrement du recours par les administrations et les établissements publics de l’État aux prestations intellectuelles. 41 Cette cible de 75 ETP a été fixée par le ministre à la création de l’agence en 2024, sans traduction à ce stade en loi de finances.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 #### D - Une perspective à arbitrer pour le programme 349
 
@@ -989,7 +957,6 @@ Sur un plan calendaire, les charges à payer seront soldées pour l’essentiel 
 [^42]: 42 C’est un chiffre provisoire. Les montants définitifs des charges à payer ne seront connus qu’en février après l’intégration des services faits saisis en janvier 2026 avec une date d’effet en 2025. 43 Parmi les charges à payer sur le FTAP, 36 % concernent les projets relatifs à la procédure pénale numérique (PPN), 26 % les reliquats du Fonds vert de l’État et 25 % les guichets numériques pilotés par la DINUM. 44 Le décalage à janvier 2026 est notamment dû à des anomalies comptables. Par exemple 0,3 M€ non décaissé sur le guichet numérique DATA de la DINUM n’ayant pas consommé des CP 2025 pour cause d’erreur de typage de deux factures qui auraient dû bénéficier des dérogations aux dates de fin de gestion accordées au FTAP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### IV - Un plafond d’emplois et une masse salariale en hausse sur le programme 368 - Conduite et pilotage de la transformation et de la fonction publiques
 
@@ -1019,7 +986,6 @@ L’exécution 2025 du programme 368 poursuit cette même dynamique, avec toutef
 [^45]: 45 Budgétisation en titre 2 réalisée au niveau programme et répartition par action à titre indicatif.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 <!-- tableau id=p039-t134 pages=39 -->
 - **Titre** : Tableau n° 25 : crédits ouverts en 2025 pour le programme 368 (en M€)
@@ -1057,15 +1023,12 @@ La mission bénéficie depuis 2022 d’une hausse régulière de son plafond d�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 [^46]: 46 Les nouvelles mesures catégorielles de revalorisation du gain d’accueil à 10 % et des contrats de 2 % pour les non-titulaires n’ont pas été mises en œuvre en 2025.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Source : SG MEF
 
@@ -1103,7 +1066,6 @@ Le schéma d’emplois 2025 du programme 368 a été exécuté à hauteur de + 1
 Au total, cela a généré un impact de + 5,7 ETPT au vu des dates d’entrées et de sorties constatées et de - 4,6 ETPT pour l’extension en année pleine.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 <!-- tableau id=p041-t134 pages=41 -->
 - **Titre** : Tableau n° 29 :  exécution du schéma d’emplois 2025 (en ETP)
@@ -1141,7 +1103,6 @@ En PLF 2023, le programme 348 avait été coté comme étant entièrement favora
 [^47]: 47 55 leviers de France nation verte https://www.info.gouv.fr/grand-dossier/france-nation-verte. 48 Le parcours de formation comprend des conférences mises en place par le centre national de la recherche scientifique (CNRS), des ateliers ainsi que des visites de « terrain » effectuées auprès d’acteurs impliqués dans la transition écologique.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Comme pour le reste de la mission en dehors du programme 348, la majorité des crédits du programme 349 - Transformation publique sont non cotés ou sont cotés neutres. Par ailleurs, il n’y a pas de nouveau critère lié à la lutte contre le changement climatique intégrés en 2025 dans les cahiers des charges des actions financées par le programme.
 
@@ -1162,7 +1123,6 @@ La période des services votés a été pilotée au niveau du responsable du pro
 [^49]: 49 Cf. Rapport sur l’impact environnemental du budget de l’État, annexe au PLF 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 En 2025, les dépenses d’intervention ayant un caractère obligatoire représentent près de 80 % des dépenses totales du programme 148, soit 195 M€ en CP (contre 20 % pour les dépenses dites discrétionnaires, soit 54 M€ en CP). À ce stade, l’exécution 2025 pendant la période de services votés n’a pas permis de dégager des économies ni généré des coûts supplémentaires, les dépenses ayant seulement été reportées.
 
@@ -1181,7 +1141,6 @@ Pour mémoire, le programme 349 supporte peu de dépenses d’intervention, qui 
 [^50]: 50 L’aide à l’installation des personnels de l’État. 51 L’aide au maintien à domicile. 52 Le chèque emploi service universel (CESU). 53 Les sections régionales interministérielles d'action sociale (SRIAS).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les autres dépenses réalisées sur le programme 349 par la DITP ont été limitées à des enjeux de continuité de service et des engagements antérieurs qui n’avaient pas encore été traités comptablement. Plus généralement, aucun impact sérieux54 et aucun surcoût n’ont été générés par cette période des services votés au titre du programme 349. L’un des motifs permettant d’autoriser des dépenses, au lieu de les reporter après l’adoption d’une LFI 2025, était d’éviter ces surcoûts.
 
@@ -1214,7 +1173,6 @@ Les moyens financiers alloués portent sur trois champs d’actions découlant d
 [^55]: 55 (1) « faire vivre un dialogue social de qualité et équilibré » ; (2) « piloter la fonction ressources humaines en lien avec les DRH ministérielles en s’appuyant sur le Conseil d’orientation des ressources humaines (CORH) et les plates-formes d’appui à la gestion des ressources humaines (PFRH) » ; (3) « appuyer les transformations sur les processus de recrutement, la mobilité interministérielle, la formation tout au long de la vie, les dispositifs favorisant la diversité et l’égalité des chances ». 56 Le projet stratégique DGAFP 2030 | Le portail de la fonction publique. 57 Penser la politique RH sur le temps long ; Consolider la DRH de l’État ; Piloter un droit de la fonction publique plus simple et plus accessible ; Promouvoir une fonction publique exemplaire ; Mettre la politique RH au service des transformations.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Sept indicateurs de performance sont suivis pour le programme. Certains pourraient faire l’objet d’évolutions. Par exemple, l’indicateur du nombre de corps mériterait d’être réinterrogé dès lors que ce nombre est stabilisé. A contrario, le dispositif prépa talents pourrait justifier un indicateur dédié.
 
@@ -1257,7 +1215,6 @@ La DGAFP assure le financement des classes préparatoires et des bourses Talents
 [^61]: 61 Schéma directeur 2024-2027, 3e schéma directeur après les deux précédents (2018-2020 et 2021-2023). 62 « La plateforme d’appui interministériel à la gestion des ressources humaines […] est notamment chargée de contribuer à la définition et à la mise en œuvre, dans les régions, des priorités arrêtées dans le cadre de la stratégie interministérielle de ressources humaines. […] elle agit […] pour définir des actions de nature à répondre aux enjeux régionaux. […]». 63 Bourse du supérieur, priorisant les personnes issues de quartier prioritaire de la ville (QPV). 64 Ordonnance du 3 mars 2021 favorisant l’égalité des chances pour l’accès à certaines écoles de service public. 65 Loi n° 2025-269 du 24 mars 2025 visant à proroger le dispositif d'expérimentation (…). 66 Institut national du service public (INSP), institut national des études territoriales (INET), école des hautes études de santé publique (EHESP) pour les corps de directeur d’hôpital et de directeur d’établissement sanitaire, sociaux et médico-sociaux, école nationale supérieure de la police (ENSP) et école nationale d'administration pénitentiaire (ENAP).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Sur la période 2021-2025, près de 6 700 élèves ont bénéficié du dispositif, avec une progression des effectifs et une augmentation du taux de remplissage des classes, de 71 % en 2021 à 87 % en 2025. Le réseau compte plus de 100 classes, réparties sur l’ensemble du territoire. Les taux de réussites aux concours ont augmenté, par comparaison avec les taux des classes préparatoires intégrées (CPI) ayant précédé le dispositif. En 2024, le taux d’admissibilité était de 38 % et d’admission de 28 %. Les chiffres 2025 ne sont pas disponibles.
 
@@ -1312,7 +1269,6 @@ Quatre dispositifs collectifs complètent les prestations de l’action sociale 
 [^67]: 67 Article L213-1 du code général de la fonction publique « La formation ouvrant droit au bénéfice du congé de formation syndicale (…) peut faire l'objet d'une aide financière de l'État. ». 68 « Des subventions sont allouées aux organisations syndicales représentatives de fonctionnaires de l'État au niveau national. Le montant de la subvention accordée à chaque organisation syndicale est déterminé en fonction du nombre de sièges dont elle dispose au Conseil supérieur de la fonction publique de l'État. (...) ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t174 pages=50 -->
 - **Titre** : Tableau n° 32 :  prestations d’actions sociales interministérielles
@@ -1377,7 +1333,6 @@ Si ces indicateurs, orientés vers la performance, sont cohérents avec deux des
 [^69]: 69 La consommation d’énergie de l’état : des objectifs ambitieux, un suivi à fiabiliser, Cour des comptes, juillet 2025.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le plan de rénovation des cités administratives arrivant à échéance, il faudra également que la DIE revoie les indicateurs adossés au programme 348 afin qu’ils mesurent l’ensemble de son activité au regard de son triple objectif de sobriété énergétique, de décarbonation et de densification. Si les indicateurs figurant dans le PAP 2026 du programme restent inchangés, ce dernier en mentionne trois nouveaux, envisagés pour le PLF 2027, qui seront aptes à mesurer l’atteinte de l’ensemble des objectifs stratégiques précités71.
 
@@ -1410,7 +1365,6 @@ Afin la gestion du patrimoine immobilier de l’État, l’idée de remettre en 
 [^77]: 77 Cf. La consommation d’énergie de l’État : des objectifs ambitieux, un suivi à fiabiliser, Cour des comptes, juillet 2025. 78 Le programme 348 ne représente que 5,35 % de l’ensemble en AE et 2,84 % en CP. 79 Cf. La politique immobilière de l’État, une réforme nécessaire pour aborder les enjeux à venir, Cour des comptes, décembre 2023. Le rapport souligne le retard pris dans l’atteinte des deux grands objectifs assignés à la politique immobilière de l’État, à savoir la rationalisation du parc et la prise en compte du changement climatique. La principale cause mise en avant est le « primat de la gestion par ministère [qui] a pour conséquences, identifiées de longue date, un sous-entretien chronique des bâtiments, la concentration des crédits et des compétences sur les grandes opérations emblématiques et une inertie marquée de la rationalisation du parc ainsi que de sa valorisation économique. ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### III - Un retour sur investissement du programme 349 qui reste à évaluer
 
@@ -1451,7 +1405,6 @@ Selon la direction, les économies pérennes générées par ces projets se mont
 [^82]: 82 « Nombre annuel de visiteurs uniques du site internet et mobile Services Publics + », « Taux de complétude des éléments d’appréciation qualitative de la mise en œuvre des politiques prioritaires dans l'outil interne de pilotage territorialisé de l’État (PILOTE) » et « Nombre annuel de visiteurs uniques sur le baromètre des résultats de l’action publique ». 83 Cf. le projet annuel de performance (PAP) 2020 du programme 349 page 4. 84 Il s’agit d’un engagement des porteurs de projets lors de la signature des contrats : « L’estimation des économies doit néanmoins être prise avec précaution car il s'agit d'un engagement des porteurs de projets sur la base d'une prévision qui demandera à être confirmée à l'issue de la réalisation du projet. » (PAP 2021), « S’agissant de la rentabilité, une étude menée sur 85 % des projets de l’enveloppe initiale, fondée sur le déclaratif des porteurs, fait apparaître les données suivantes […] » (PAP 2023). 85 Cf. la recommandation n° 5 du rapport de la Cour des comptes sur le FTAP adressée à la direction du budget et la direction interministérielle de la transformation publique : Prévoir un dispositif d’audit des économies et les modalités de leur prise en compte dans la préparation des exercices budgétaires annuels.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Sur un montant de 859 M€ de crédits programmés dans le cadre des contrats de transformation, 764 M€ ont été effectivement investis (dont 33 M€ dans des projets abandonnés86 donc sans économies). Cela conduirait, toujours selon la DITP, à un ratio global de 1,1 euros d’économie par euro investi (818 / 764) sur l’ensemble du portefeuille de projets FTAP, et non entre 1,3 et 1,5 comme mentionné dans les PAP/RAP sur la période 2019 à 2024. Hors projets abandonnés, les projets actifs représentent 792 M€ programmés et 731 M€ investis, l’écart de 61 M€ correspondant à des financements programmés, mais non mobilisés.
 
@@ -1503,7 +1456,6 @@ Les emplois et dépenses de personnel de la DITP, de la DGAFP et du CISIRH relev
 [^88]: 88 En 2025, le PIAPI a fait l’objet de 60 saisines de la part des ministères et des opérateurs adhérents aux accords-cadres portés par la DITP et a participé à 11 comités d’engagement ministériels. La DITP a rendu 5 avis favorables lors de ces comités et 3 avis défavorables dont un projet qui a été renvoyé dans la perspective d’une internalisation totale. Durant ses quatre premières années d’activité, le PIAPI a fait l’objet d’environ 360 saisines et a participé à 51 comités d’engagement ministériels au cours desquels 70 dossiers ont requis un avis DITP en application de la circulaire (38 ont reçu un avis favorable).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Cependant la taille réduite du programme 368 peut être de nature à générer des difficultés pour dégager des marges de manœuvre en gestion dans le pilotage du plafond d’emplois et de la masse salariale. La loi de finances 2026 a programmé 52,8 M€ pour un plafond d’emplois de 540 ETPT. Les plafonds et schémas d’emplois sont atteints pour chacune des actions du programme, et un risque d’impasse pourrait être constaté en masse salariale au regard de l’extension en année pleine des recrutements complémentaires au profit de la DITP. En outre, il convient d’anticiper les besoins de montée en charge du centre interministériel de services informatiques relatifs aux ressources humaines, avec l’intégration des ministères de l’éducation nationale et le ministère des armées dans RenoiRH. Ce dernier intègre à date 400 000 agents pour un coût de gestion de 3,05€ par agent. La cible est à 800 000 dans trois ans et 1,2 dans six ans, selon le CISIRH.
 
@@ -1528,7 +1480,6 @@ La Cour formule les recommandations suivantes :
 Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB .......................................... 60 Annexe n° 2 : calendrier des rénovations des cités administratives ............................................ 61
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1595,6 +1546,5 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Source : DIE

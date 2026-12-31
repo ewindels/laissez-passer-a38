@@ -168,7 +168,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Solidarité, insertion et égalité des chances
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -185,7 +184,6 @@ Le programme 157 « Handicap et dépendance » a quant à lui pour objectif de p
 Le programme 137 « Égalité entre les femmes et les hommes » s’inscrit dans une stratégie nationale ambitieuse au service des droits des femmes et de l’égalité. Devenue grande cause nationale depuis le précédent quinquennat, l’égalité entre les femmes et les hommes est une politique interministérielle. En mars 2023 le plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027 a affirmé une nouvelle ambition en ce domaine afin d’amplifier la lutte contre les violences faites aux femmes, améliorer l’accès à la santé, développer l’égalité professionnelle et économique et diffuser la culture de l’égalité.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Le programme 124 « Conduite et soutien des politiques sanitaires et sociales » met à la disposition des services les moyens nécessaires à la mise en œuvre des politiques publiques dont ils ont la charge. Il leur permet de bénéficier de ressources matérielles (systèmes d’information, immobilier, fonctionnement courant, appui juridique, études, recherche et statistiques…) et centralise l’ensemble des emplois et la masse salariale correspondante de l’administration centrale ainsi que des services déconcentrés de la sphère « Santé-solidarités ». Le programme 124 porte également la subvention pour charges de service public versée aux 18 agences régionales de santé.
 
@@ -204,7 +202,6 @@ En 2023, la revalorisation légale des prestations sociales du 1er avril 2023 a 
 En 2023, est également intervenue la création du portail national de l’édition accessible annoncée lors du Conseil interministériel du handicap du 3 février 2022, visant à simplifier sensiblement les démarches des personnes en situation de handicap pour se procurer des livres et des revues accessibles et également d’augmenter de manière significative l’offre de contenus à destination des publics empêchés de lire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 Concernant le programme 137, le ministère en charge de l’Égalité a renforcé en 2023 ses efforts à travers la mobilisation de 14,8 M€ de crédits supplémentaires par rapport à la LFI 2022, dont +4,4 M€ destinés à lutte contre les violences faites aux femmes qui ont permis :
 
@@ -240,7 +237,6 @@ Mode de calcul :
 Ces données annuelles résultent de la moyenne sur quatre trimestres de données trimestrielles.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 Pour l’indicateur 1.1.1
 
@@ -288,7 +284,6 @@ Source des données : informations collectées par les directions départemental
 Mode de calcul : total du budget des services mandataires / nombre de points des services mandataires (le point étant l’indice de mesure de la lourdeur de la prise en charge des mesures de protection judiciaire).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -337,7 +332,6 @@ Source des données : CNAF, fichier BENETRIM.
 Mode de calcul : allocataires de l’AAH percevant des ressources d’activité professionnelle propres en milieu ordinaire / allocataires de l’AAH de moins de 60 ans.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 Sous-indicateur 3.1.3
 
@@ -358,7 +352,6 @@ Ce sous-indicateur mesure le taux d’emploi en milieu ordinaire de travail et l
 En 2023, les effectifs de bénéficiaires de l’AAH qui exercent une activité en milieu ordinaire ont encore cru par rapport à 2022 (+7 % entre 2022 et 2023, passant de 142 000 bAAH en milieu ordinaire à 152 000). Si les données du 1er trimestre 2022 surévaluaient l’indicateur (12,6 % des bAAH étaient en milieu ordinaire sur ce seul trimestre), en réalité, sur l’année, c’étaient 11,2 % des bAAH qui exerçaient une activité en milieu ordinaire. Cet indicateur progresserait donc entre 2022 et 2023 de +0,5 point (sur les deux seuls trimestres de 2023) contrairement à ce que la chronique détaille ici.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -403,7 +396,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -477,10 +469,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -546,7 +536,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # : Inclusion sociale et protection des personnes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -583,7 +572,6 @@ Les prestations sociales portées par le programme 304 sont la prime d’activit
 Dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, la contractualisation avec les collectivités locales a été prolongée en 2023, avant leur reprise dans le cadre du Pacte des solidarités à compter de 2024. L’appel à projets conduit au cours de l’année 2023 a permis de sélectionner 11 territoires pour expérimenter le dispositif « Territoires zéro non-recours » pour lutter contre le non-recours aux droits sociaux ; cette expérimentation est étendue en 2024 à 28 territoires supplémentaires dans le cadre du Pacte des solidarités. De la même manière, un « Fonds d’innovation pour la petite enfance » pour lutter contre le non-recours des familles les moins favorisées aux modes d’accueil du jeune enfant a été initié en 2023 en préfiguration de son déploiement dans le cadre du Pacte des solidarités. Enfin, en 2023, un nombre croissant de communes a mis en œuvre une tarification sociale des cantines (+24,3 % pour atteindre 2 300 communes entrées dans le dispositif à fin 2023) permettant à 194 000 élèves de bénéficier du dispositif (soit +45 %).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 Le Gouvernement accentue également son engagement en matière de lutte contre la précarité alimentaire en menant une politique interministérielle pilotée par le Ministère du travail, de la santé et des solidarités avec pour objectif de sécuriser quantitativement et qualitativement l’accès aux denrées des personnes en situation de vulnérabilité économique ou sociale. Des crédits complémentaires, à hauteur de 39 M€, ouverts en loi de finances rectificative de fin d’année 2022, ont pu être mobilisés en 2023 pour renforcer l’action de l’État auprès des structures qui mettent en œuvre l’aide alimentaire sur le terrain et sont confrontées aux conséquences de l’inflation (hausse du coût de l’énergie et des achats de denrées, augmentation des files actives), ainsi qu’à destination des étudiants. Par ailleurs, le programme « Mieux manger pour tous « a été initié en 2023 pour assurer une alimentation saine et diversifiée aux personnes en situation de vulnérabilité économique ou sociale avec comme objectifs l’amélioration de la qualité nutritionnelle et gustative des denrées, le verdissement des filières d’approvisionnement avec notamment le recours aux circuits courts localement en complément des autres actions ; 60 M€ y ont été consacrés en 2023. Depuis 2022, le Fonds social européen plus (FSE +) de soutien européen à l’aide alimentaire contribue également à la lutte contre la précarité alimentaire. Les marchés d’achat de denrées passés par FranceAgriMer sont cofinancés à hauteur de 90 % par des crédits européens (contre 85 % sur le fonds précédent) et sont destinés aux quatre réseaux associatifs (Restos du cœur, Banques alimentaires, Croix-Rouge française, Secours populaire français). Sur la période de programmation 2022-2027, ce sont 582 M€ qui seront mobilisés par l’Europe.
 
@@ -602,7 +590,6 @@ L’ensemble des politiques sociales portées par la DGCS a un impact sur l’ex
 Le dispositif de protection juridique des majeurs vise à garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins, en donnant sa pleine effectivité aux principes de nécessité et de subsidiarité s’agissant de mesures restrictives de droits, en améliorant la qualité du service rendu aux majeurs protégés dans le respect de leurs droits et libertés et en assurant un financement adapté et équitable des mesures de protection aux mandataires judiciaires à la protection des majeurs (MJPM) qui les mettent en œuvre (services mandataires et mandataires individuels). Environ un million de mesures de protection sont exercées dont la moitié donne lieu à un financement subsidiaire du coût de la mesure par l’État (828 M€ en 2023) ; l’essentiel de la dépense est destiné aux services mandataires.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 Enfin, le déploiement du dispositif d’information et de soutien aux tuteurs familiaux sur l’ensemble du territoire se poursuit, afin de répondre aux objectifs de prise en charge accrue des mesures de protection par les familles.
 
@@ -619,7 +606,6 @@ Enfin, le déploiement du plan des 1000 premiers jours, promouvant une nouvelle 
 ##### L’année 2023 a été une année de transition pour la contractualisation tripartite entre les départements, les ARS et l’État dans le cadre de la Stratégie nationale pour la prévention et la protection de l’enfance 2020-2022, avant le renouvellement du cadre conventionnel en 2024.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -644,7 +630,6 @@ Enfin, le déploiement du plan des 1000 premiers jours, promouvant une nouvelle 
 ##### INDICATEUR 4.1 : Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -685,7 +670,6 @@ L’étude menée par l’Institut IPSOS au printemps 2021 auprès de 3 000 comm
 - Au total, ce sont 537 000 élèves qui déjeunent à la cantine avec une tarification adaptée aux revenus de leurs parents.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 #### OBJECTIF 2 – Inciter à l'activité et au maintien dans l'emploi
 
@@ -743,7 +727,6 @@ Source des données : fichiers de la Caisse nationale des allocations familiales
 La part des foyers bénéficiaires du RSA sans emploi dont au moins l’un des membres reprend une activité et accède à la prime d’activité (indicateur 2.1.1) reste en hausse, comme en 2021 et en 2022. Le résultat obtenu en 2023 de 9,7 % est supérieur à la cible 2023 (de 9,5 %). La cible pour 2024 demeure à 10 % de foyers bénéficiaires du RSA sans emploi dont au moins l’un des membres reprendra une activité et accède à la prime d’activité.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 Le second sous-indicateur permet de mesurer la part des foyers bénéficiaires du RSA sans emploi dont au moins l’un des membres reprenant une activité est une femme. Pour l’année 2023, ce taux de 32,3 % se situe au-delà de la cible 2022, fixée à 32 %, et permet d’entrevoir une cible 2024 atteignable (32,5 %).
 
@@ -796,7 +779,6 @@ Source des données : fichiers de la Caisse nationale des allocations familiales
 Le deuxième indicateur comptabilise la part des foyers ayant droit à la bonification de la prime d’activité afin d’apprécier la qualité des emplois occupés. La bonification est ouverte, pour une personne seule, lorsque le revenu d’activité mensuel (à l’exclusion des différentes allocations ou prestations) dépasse 0,5 SMIC et jusqu’à 1,5 SMIC. Ainsi, les personnes bénéficiant de bonification occupent une activité relativement stable et rémunératrice, témoignant d’une plus grande autonomie financière que les bénéficiaires de la prime d’activité non bonifiée. Le premier sous-indicateur permet ainsi de mesurer la part de foyers bénéficiaires dont au moins l’un des membres ouvre droit à une bonification. Pour l’année 2023, ce taux s’élève à 92,4 %, en très légère progression par rapport aux années 2021 et 2022. Cet indicateur se situe au-dessus de la cible 2023 (fixée à 91,5 %) et est proche de la cible fixée pour 2024 (92,5 %).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 Le deuxième sous-indicateur mesure la part des foyers bénéficiaires de la prime d’activité dont les deux membres perçoivent un montant de prime bonifiée. Elle s’élève à 37,4 % en 2023, en recul par rapport aux années précédentes et en deçà de la cible 2023 (à 41 %). La hausse constatée en 2019 et 2020, conséquence de la revalorisation exceptionnelle, qui avait favorisé les couples bi-actifs est stoppée depuis 2021. Dans ces conditions, la cible 2024 semble difficile à atteindre (40 %). Le troisième sous-indicateur présente la part des femmes bénéficiaires de la prime d’activité qui ouvrent droit à une bonification. Ce sous-indicateur est en hausse, à hauteur de 78,1 %, légèrement au-dessus de la cible 2023 (78 %), laissant une perspective d’atteinte de la cible 2024 (78,5 %).
 
@@ -833,7 +815,6 @@ Les différentes revalorisations de la prime d’activité ont repoussé le poin
 La cible 2024 avait été revue à la baisse à la suite des données 2022. Elle semble désormais atteignable.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Améliorer le repérage des enfants en danger ou en risque de danger
 
@@ -871,7 +852,6 @@ Les deux indicateurs d’activité du service national téléphonique de l’enf
 Les appels traités par le service des écoutants (équipe pluridisciplinaire composée d’environ 50 professionnels de formations complémentaires : psychologues, juristes, travailleurs sociaux) donnent lieu soit à une information préoccupante qui sera transmise au département et/ou à une aide immédiate (conseil, orientation…). En 2023 57,3 % des situations traitées sont qualifiées en informations préoccupantes.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 #### OBJECTIF 4 – Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
 
@@ -913,7 +893,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 Cette augmentation est transverse à tous les services ; elle n’explique pas pourquoi la part des services s’écartant de + de 10 % de la valeur moyenne du point augmente (ce qui est l’inverse d’une convergence, mais une divergence).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -984,7 +963,6 @@ Cette augmentation est transverse à tous les services ; elle n’explique pas p
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1018,7 +996,6 @@ Cette augmentation est transverse à tous les services ; elle n’explique pas p
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t279 pages=32 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1050,7 +1027,6 @@ Cette augmentation est transverse à tous les services ; elle n’explique pas p
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t222 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1087,7 +1063,6 @@ Cette augmentation est transverse à tous les services ; elle n’explique pas p
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1131,7 +1106,6 @@ Cette augmentation est transverse à tous les services ; elle n’explique pas p
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -1161,7 +1135,6 @@ Cette augmentation est transverse à tous les services ; elle n’explique pas p
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1197,7 +1170,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t481 pages=37-38 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -1214,10 +1186,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 ## Justification au premier euro
 
@@ -1268,7 +1238,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 Plusieurs amendements gouvernementaux ont modifié en LFI les crédits initialement inscrits en PLF 2023 sur le programme :
 
@@ -1307,7 +1276,6 @@ Par ailleurs, des virements de crédits sont intervenus, uniquement avec le prog
 - Contribution (50 k€) au coût d’un système d’information pour l’inspection contrôle.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 ##### 2°) arrêtés d’ouverture de crédits issus de fonds de concours
 
@@ -1346,7 +1314,6 @@ Un total de 64 887 357 € en AE et 108 702 677 € de crédits budgétaires non
 - 3 M€ ouverts par voie d’amendement parlementaire en loi de finances de fin de gestion 2023 pour financer la prime Ségur des salariés des EHPAD relevant de la branche de l’aide à domicile.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t151 pages=42 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1366,7 +1333,6 @@ Elle a été augmentée en avril 2023 d’un surgel de 13,99 M€ en AE et CP.
 Avant mise en œuvre du schéma de fin de gestion (dégel total de la réserve et ouverture de crédits en loi de finances de fin de gestion), la réserve du programme s’élevait donc à 83,92 M€ en AE et CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1402,7 +1368,6 @@ Avant mise en œuvre du schéma de fin de gestion (dégel total de la réserve e
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1443,7 +1408,6 @@ En 2023, les crédits d’intervention consommés s’élèvent à 12 819 113 96
 - La catégorie « Transfert aux autres collectivités » comprend les frais de gestion afférents à la prime d’activité, au RSA jeunes et au RSA recentralisé versés aux Caisses en charge de leur gestion (CNAF et CCMSA).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 ##### PRIME D’ACTIVIT֤É
 
@@ -1480,7 +1444,6 @@ Elle a simultanément été impactée par :
 - une revalorisation exceptionnelle de +35 % du montant des « primes de Noël » pour les familles monoparentales, avec un montant progressif en fonction du nombre d’enfants à charge, financée par la voie d’un amendement gouvernemental au projet de loi de fin de gestion 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RSA JEUNES
 
@@ -1519,7 +1482,6 @@ L’exécution 2023 s’élève à 1 588,5 M€, soit 103 % des crédits ouverts
 - Expérimentation de la recentralisation en Métropole : 739,3 M€ (dont 1 M€ de frais de gestion).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t167 pages=47 -->
 - **Titre** : ACTION 13 – Ingénierie, outils de la gouvernance et expérimentations
@@ -1565,7 +1527,6 @@ Les actions en faveur des femmes précaires ont notamment permis de :
 - Sensibiliser sur les menstruations et le bon usage de protections périodiques pour les femmes précaires et les intervenants sociaux.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 Ces actions sont financées par voie de subventions à des associations. Elles se déclinent majoritairement au niveau régional, pour encourager les initiatives locales et créer un effet levier sur les actions déjà initiées par les acteurs locaux. Le volet central a quant à lui permis le financement, pour 1,8 M€, de 7 associations.
 
@@ -1606,7 +1567,6 @@ Ainsi au titre de l’année 2023, les dépenses suivantes ont été effectuées
 En outre, les crédits du CNLE ont permis de financer des études ainsi que la rémunération d’un post-doctorant.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 ##### 4°) Le financement des associations relevant précédemment du P177
 
@@ -1634,7 +1594,6 @@ Tout d’abord dans le cadre de la Stratégie nationale de prévention et de lut
 Par ailleurs, l’Union européenne est également partie prenante de la lutte contre la précarité alimentaire à travers le Fonds européen d’aide aux plus démunis (FEAD) qui est intégré pour la période 2022-2027 au sein du Fonds social européen Plus (FSE+). La France dispose ainsi d’une dotation de 647 millions d’euros au titre du FSE+, contre 587 millions d’euros pour la campagne 2014-2020 du FEAD. Le taux de co-financement national sur les achats de denrées a également été relevé à 90 % (contre 85 % sur la précédente campagne).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t157 pages=50 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1675,7 +1634,6 @@ L’essentiel des dépenses de fonctionnement concerne la subvention pour charge
 C’est le FSE+ qui cofinance depuis 2022 les marchés d’achat de denrées passés par FranceAgriMer. Le taux de cofinancement du FSE+ est fixé à 90 % du programme « marchés centralisés d’achat de denrées ». Les tensions très importantes observées sur les marchés agricoles, en particulier depuis le déclenchement de la guerre en Ukraine, ont provoqué plusieurs marchés infructueux et/ou résiliés c’est-à-dire des marchés n’ayant fait l’objet d’aucune offre ou ayant fait l’objet de demandes de résiliation pour force majeure par les fournisseurs sélectionnés, finalement dans l’incapacité d’honorer leurs livraisons.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 Pour limiter les marchés infructueux, une expérimentation a débuté dès juin 2022 sur cinq produits (lait UHT, sucre, haricots, petits pois / carottes, flageolets) visant à séparer d’une part, les marchés publics pluriannuels d’achat de denrées et, d’autre part, les marchés publics pour les prestations de logistique-transport. Cette expérimentation a permis une amélioration de la qualité de service envers les associations notamment en diminuant le nombre des interlocuteurs et a produit des résultats jugés très positifs par l’ensemble des acteurs. Ainsi, à compter d’avril 2023, cette dissociation de l’achat de denrées et de la prestation de logistique-transports a été étendue aux marchés annuels d’achats de produits secs et ambiants.
 
@@ -1710,7 +1668,6 @@ Ce fonds, destiné à lutter contre la précarité alimentaire, est un fonds d�
 478 projets ont été sélectionnés parmi les 1 200 projets déposés et ont fait l’objet de la signature d’une convention triennale en 2023. Un montant total de 60,2 M€ en AE et 58,7 M€ en CP a été exécuté en 2023 sur ce programme.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ##### b) Les épiceries sociales : 9 M€
 
@@ -1737,7 +1694,6 @@ Cette ligne comporte un abondement spécifique qui finance le dispositif annonc�
 - 6,5 M€ - crédits exceptionnels dédiés à la lutte contre la précarité alimentaire des étudiants. Des crédits exceptionnels dédiés à la lutte contre la précarité alimentaire des étudiants annoncés en novembre 2022 par le ministère des Solidarités, de l’Autonomie, et des Personnes Handicapées et celui de l’Enseignement supérieur ont mobilisé une enveloppe de dix millions d’euros exécutés en 2023 et ont permis de renforcer la coordination entre les DREETS et ses partenaires institutionnels tels que les Commissaires à la lutte contre la Pauvreté, les DRAAF, l’ARS et le rectorat.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 Le volet régional a bénéficié de 6,5 millions d’euros, exécutés en 2023 et répartis en fonction du nombre d’étudiants par région. Ces crédits ont permis de conduire des actions structurantes sur les territoires (renforts des distributions auprès d’acteurs intervenant près des universités, couverture de zones sans restauration universitaire etc..) qui vont se poursuivre partiellement en 2024 avec les crédits de renforts ouverts en LFG 2023 et qui seront reportés sur 2024.
 
@@ -1778,7 +1734,6 @@ Cette action comprend à la fois des crédits en T2 destinés à l’indemnisati
 - à financer le processus de certification professionnelle du travail social ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 1. Certification professionnelle : 1 703 547 € en AE et en CP (HT2)
 
@@ -1811,7 +1766,6 @@ Les crédits exécutés ont permis le financement d’actions locales d’appui 
 - les actions de professionnalisation, destinées prioritairement aux membres des jurys de certification ainsi qu’aux formations de tuteurs référents de sites qualifiants pour l’accueil des étudiants en travail social en parcours d’alternance.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t167 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 16 – Protection juridique des majeurs
@@ -1848,7 +1802,6 @@ Les mandataires individuels sont financés uniquement par l’État et les servi
 Les dépenses de fonctionnement s’élèvent à 2 259 384 € en AE et 2 256 934 € en CP. Elles correspondent principalement aux remboursements effectués dans le cadre du contentieux tarifaire propre à la Polynésie Française de 2 007 627 €. Les 249 307 € restant relèvent d’une erreur d’imputation et qui concernent des dépenses d’intervention.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 Au sein du titre 6, 767 722 € en AE et 753 496 € en CP ont été transférés aux ménages. Cette somme recouvre :
 
@@ -1889,7 +1842,6 @@ La mise en place d’indicateurs tenant compte de la charge de travail des servi
 L’évolution de l’indicateur « poids moyen de la mesure du majeur protégé » montre que le poids des mesures gérées par les services tutélaires évolue peu,
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 La « valeur du point service » depuis 2019 progresse à nouveau. En 2023, la progression est liée à l’impact en année pleine de l’augmentation des budgets des services du fait des revalorisations salariales (prime dite « Ségur III » et augmentation du point) et du recrutement d’ETP supplémentaires.
 
@@ -1935,7 +1887,6 @@ Les crédits de l’action 17 du programme 304 financent principalement :
 - Le soutien à des têtes de réseaux associatifs partenaires dans le domaine de la protection et de l’accompagnement de l’enfance, de l’adolescence et des familles vulnérables ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 - Des mesures enfance, liées au déploiement du Plan des 1000 premiers jours et du Plan de lutte contre les violences faites aux enfants ;
 
@@ -1974,7 +1925,6 @@ Le montant total des dépenses d’intervention sur cette action en 2023 s’él
 Créé par la loi du 7 février 2022 relative à la protection des enfants, le GIP « France enfance protégée » exerce à l’échelon national, des missions d’appui aux autorités publiques dans l’élaboration et la mise en œuvre de la politique publique de prévention et de protection de l’enfance, d’adoption nationale et internationale ainsi que d’accès aux origines. La convention constitutive du GIP « France enfance protégée » a été approuvée par arrêté du 10 décembre 2022 sans limitation dans le temps.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 Il a notamment pour mission :
 
@@ -2007,7 +1957,6 @@ Mise à l’abri et évaluation de la minorité : 56 000 000 € en AE et 62 000
 La publication du décret n° 2023-1240 du 22 décembre 2023 modifiant les modalités de mise à l’abri et d’évaluation des personnes se déclarant mineures et privées de la protection de leur famille et les modalités de versement de la contribution forfaitaire de l’État aux dépenses engagées par les départements pour l’évaluation de ces personnes définit le nouveau cadre réglementaire encadrant cette phase et plus particulièrement la durée de l’accueil provisoire d’urgence, identification des besoins en santé ainsi que les modalités de présentation de la personne en préfecture. Il précise également le cadre de la modulation de la participation forfaitaire de l’État au titre de l’évaluation sociale en application de l’article L.221-24 susmentionné dont l’entrée en vigueur a été fixé au 1er janvier 2024.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 Financement de l’État pour les MNA confiés à l’ASE : 17 652 000 € en AE et en CP.
 
@@ -2038,7 +1987,6 @@ En 2023, ce sont 123 Unités d’accueil pédiatrique enfant en danger (UAPED) e
 47 associations ont été financées en 2022 suite à deux appels à projets réalisés en vue d’assurer un maillage territorial pour un accompagnement de proximité des mineurs et de leurs familles et de déployer des maraudes numériques pour renforcer le repérage des jeunes victimes. Le financement a été reconduit à l’identique en 2023.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ###### 5 c) Le plan des 1 000 premiers jours de l’enfant : 1 417 249 € en AE et 11 088 564 € en CP
 
@@ -2069,7 +2017,6 @@ Ces crédits comprennent le financement :
 Les frais de justice recouvrent principalement le paiement des honoraires d’avocats dans le cadre de l’accompagnement juridique ou la défense des intérêts des pupilles de l’État, lorsqu’ils sont mis en cause dans une procédure juridictionnelle ou victimes d’infractions et parties civiles à une action pénale.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t167 pages=62 -->
 - **Titre** : ACTION 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS)
@@ -2103,7 +2050,6 @@ Un versement de 170 k€ à la Caisse de la mutualité sociale agricole de Picar
 Le nombre de bénéficiaires a progressé de 60 % en 2023 (107 à fin décembre 2023 contre 67 bénéficiaires fin décembre 2022). Le montant moyen des prestations versées s’élève à 629 € en 2023 contre 517 € en 2022. Les dépenses de fonctionnement correspondent aux frais de gestion versés à la Caisse de la mutualité sociale agricole de Picardie.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t167 pages=63 -->
 - **Titre** : ACTION 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes
@@ -2146,7 +2092,6 @@ L’écart entre les crédits ouverts en LFI et les crédits consommés est lié
 -Un transfert de 0,18 M€ vers le P124 afin de financer une étude de la DREES sur le non recours au RSA et à la prime d’activité ; - Une réserve de précaution de 1,3 M€ en AE et CP, dont le dégel intervenu en fin de gestion, a été mobilisé pour limiter l’ouverture de crédits en loi de fin de gestion 2023 pour financer les prestations servies par le programme.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 L’année 2023 s’est principalement traduite par :
 
@@ -2163,7 +2108,6 @@ L’année 2023 s’est principalement traduite par :
 - Le lancement de l’expérimentation « Territoires zéro non recours » dans 11 territoires pour un total de 2 M€. Cette expérimentation sera poursuivie et renforcée dans le cadre de l’objectif d’amélioration de l’accès aux droits porté par le Pacte des Solidarités. Le dispositif consiste à financer des actions de lutte contre le non-recours proposées et mises en œuvre par des collectivités territoriales. Les projets retenus sont financés par le biais de conventions de subvention pluriannuelles.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t167 pages=65 -->
 - **Titre** : ACTION 21 – Allocations et dépenses d'aide sociale
@@ -2200,7 +2144,6 @@ L’exécution 2023 constatée sur l’action 21 s’élève à 36,20 M€ en AE
 Elle permet, d’autre part, de prendre en charge, pour des personnes âgées ou handicapées sans domicile fixe, les frais de séjour en établissements d’hébergement, des prestations d’aide-ménagère, de frais de repas, ou l’allocation compensatrice pour tierce personne. Il s’agit d’une compétence résiduelle de l’État, dérogatoire à la compétence d’aide sociale décentralisée aux départements (article 62 de la loi n° 86-17 du 6 janvier 1986 adaptant la législation sanitaire et sociale aux transferts de compétences en matière d’aide sociale et de santé). L’action 21 porte également le versement de l’aide exceptionnelle d’urgence aux familles dont le proche est atteint de la maladie de Creutzfeldt-Jacob. Instituée par la circulaire n° 2001/139 du 14 mars 2001, cette aide vise à prendre en charge les dépenses exceptionnelles liées à la maladie non prise en charge par la Sécurité sociale. Le montant forfaitaire s’élève à 30 489,90 euros par famille.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 L’enveloppe de cette action a été revalorisée de 2 M€ en 2023, afin de tenir compte de l’augmentation des frais de séjour en établissement (personnes âgées et handicapées), qui représentent plus de 88 % des dépenses.
 
@@ -2214,7 +2157,6 @@ L’enveloppe de cette action a été revalorisée de 2 M€ en 2023, afin de te
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2269,7 +2211,6 @@ L’enveloppe de cette action a été revalorisée de 2 M€ en 2023, afin de te
 # PROGRAMME 157 : Handicap et dépendance
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2288,7 +2229,6 @@ Le Gouvernement a fait du handicap une priorité, comme cela a été rappelé lo
 La feuille de route gouvernementale, présentée par la Première Ministre en avril 2023, a inscrit dans l’ensemble des portefeuilles ministériels des actions visant à renforcer l’accessibilité aux personnes en situation de handicap. Les orientations en faveur des personnes en situation de handicap, qui sont notamment portées par 17 hauts fonctionnaires au sein de chaque ministère, visent à changer le regard de la société, à faciliter la vie au quotidien par une société plus accessible et à apporter des réponses effectives aux besoins des personnes quel que soit leur handicap et leur âge et dans tous les secteurs. L’accessibilité dans tous les domaines de la vie sociale est un impératif national (cadre bâti, transports, culture et loisirs, communication, accessibilité des élections). Le développement de solutions d’accompagnement de proximité et adaptées aux besoins, à l’image de l’habitat inclusif, permet aux personnes d’affirmer et de vivre leur projet de vie. Le développement du service public de l’école inclusive permet désormais la scolarisation de 409 000 enfants en situation de handicap en milieu ordinaire. Avec 40 000 étudiants en situation de handicap, l’enseignement supérieur s’ouvre à une diversité de parcours et de talents afin que chaque jeune soit en capacité de concrétiser ses choix d’études. Afin de développer un accompagnement toujours plus individualisé, la coopération entre l’Éducation nationale et le secteur médico-social est renforcée et les moyens consacrés à l’aide individualisée à la compensation dans l’enseignement supérieur ont été doublés.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 Pour mieux accompagner les personnes présentant un trouble du neuro-développement et notamment autistique, la « Stratégie nationale pour les troubles du neuro-développement 2023-2027 » a été présentée le 8 novembre 2023. Celle-ci s’inscrit dans le cadre de la stratégie de transformation de l’offre médico-sociale avec l’objectif de développer davantage de services médico-sociaux et de solutions innovantes s’articulant avec la scolarisation, l’habitat ou l’emploi en milieu ordinaire. Pour les enfants et adolescents, comme pour les adultes, la totalité des mesures proposées sont inclusives. Par ailleurs, la politique de prévention et de lutte contre la maltraitance devient une référence structurante pour l’ensemble des acteurs concernés dans le champ de l’enfance mais aussi de l’âge et du handicap et un principe guidant l’action sanitaire, sociale et médico-sociale.
 
@@ -2303,7 +2243,6 @@ Les collectivités territoriales, et en premier lieu les conseils départementau
 Les crédits du programme 157 « Handicap et dépendance » contribuent très majoritairement au soutien du revenu des personnes en situation de handicap par le financement de l’allocation aux adultes handicapés (AAH) : 1,2 million de bénéficiaires de l’AAH pour un montant de 12 669 M€ en 2023 (89 % des dépenses du programme), en progression de 753 M€ par rapport à 2022 (+6,3 %). Depuis le 1er octobre 2023, la mesure de déconjugalisation de l’AAH est mise en œuvre. Il s’agit de la suppression de la prise en compte des revenus du conjoint et à l’application du plafond applicable aux personnes seules pour le calcul de la prestation des bénéficiaires en couple lorsque cette option est plus favorable au bénéficiaire.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 Ces crédits financent également plusieurs mesures œuvrant pour l’inclusion par le travail. Ainsi ils financent « l’aide au poste » versée par l’État aux établissements et services d’aide par le travail (ESAT), au titre de la garantie de rémunération des travailleurs handicapés (GRTH), pour un montant constaté de 1 500 M€ en 2023, en progression +4,2 % par rapport à 2022. Cette aide bénéficie à quelque 120 000 personnes accompagnées par 1 500 ESAT. Ils financent également l’emploi accompagné (24,5 M€ en 2023). Par ailleurs, au titre d’une convention cadre de financement État/Fonds de 2017, l’AGEFIPH et le FIPHFP ont contribué au financement et au suivi effectif de ces mesures à hauteur 15,7 M€ en 2023 (respectivement 12,7 M€ pour l’AGEFIPH et 3 M€ FIPHFP).
 
@@ -2324,7 +2263,6 @@ Ces crédits financent également plusieurs mesures œuvrant pour l’inclusion 
 ##### INDICATEUR 3.1 : Part des allocataires de l'AAH percevant une rémunération d'activité
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2373,7 +2311,6 @@ Les sous-indicateurs font apparaître des écarts type qui mesurent la dispersio
 Conformément aux circulaires du Premier ministre de juillet 2018 et de juin 2019 relatives à la réforme de l’organisation territoriale de l’État et à sa mise en œuvre, le pilotage de la politique du handicap – plus spécifiquement de l’AAH – passe par une revue des modalités de représentation de l’État au sein des MDPH et par la création d’une mission nationale de contrôle et d’audit des MDPH.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 Par lettre de mission d’avril 2019, la secrétaire d’État chargée des personnes handicapées a chargé l’IGAS d’une mission relative à l’élaboration de scénarios de création de cette mission nationale de contrôle et d’audit. Le rapport de fin de mission a été publié en février 2020 mais la mise en œuvre des propositions formulées a été retardée du fait de la crise. Cette mission nationale a pour objet d’assurer l’égalité de traitement entre les bénéficiaires, l’équité territoriale dans l’attribution de ces droits et l’efficience de la gestion des demandes par les MDPH. Elle serait particulièrement attentive à la juste attribution des prestations attribuées par les MDPH et financées par le budget de l’État, comme l’AAH. Une première pierre à la construction d’une mission de cette nature a été posée par l’engagement 34 de la COG conclue entre la CNSA et l’État en 2022. Celui-ci fait référence à la mise en place d’une mission d’appui et d’évaluation de la qualité chargée d’accompagner les départements et les MDPH dans l’attribution des droits et des prestations d’autonomie.
 
@@ -2390,7 +2327,6 @@ Les données nouvellement présentées par la CNSA ont été collectées au moye
 Ainsi, à partir de ces nouvelles données, l’écart type des taux départementaux des premiers accords d’allocation aux adultes handicapés (AAH) pour mille habitants de 20 à 62 ans était de 2,8 en 2021, de 2,5 en 2022 et de 2,1 en 2023. La cible de 2024 de 1,5 serait donc atteignable.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 #### INDICATEUR
 
@@ -2439,7 +2375,6 @@ Selon la CNSA, l’écart-type 2023 des taux départementaux des accords sur dé
 De la même manière, sur l’échantillon des 92 MDPH ayant répondu en 2022 et en 2023, les disparités se stabilisent sur un an puis l’écart type s’élève à 2,7 en 2023 contre 2,6 en 2022. Pareillement, les écarts-type des taux départements des accords de renouvellement d’AAH-1 et d’AAH-2 suivent de facto la même tendance, à savoir respectivement 1,4 en 2023 contre 1,2 en 2022 et 1,9 en 2023 contre 1,8 en 2022.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Développer l'insertion professionnelle des travailleurs handicapés
 
@@ -2494,7 +2429,6 @@ Source : extranet ESAT de l’Agence de services et de paiement
 Mode de calcul : nombre de travailleurs handicapés mis à disposition d’un utilisateur privé ou public dans le cadre d’un contrat de mise à disposition / nombre total de travailleurs handicapés présents dans l’ESAT au 31/12 de l’année considérée.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2521,7 +2455,6 @@ Le nombre de travailleurs en double activité reste faible, mais son développem
 La part de travailleurs mis à disposition devrait également augmenter par la possibilité reconnue par le CASF pour l’ESAT de facturer à l’utilisateur l’ensemble des coûts induits (rémunération, accompagnements, frais de déplacements). Le nombre de travailleurs sortant d’ESAT pourrait également augmenter avec la mise en œuvre de certaines propositions de la mission IGAS-IGF, comme l’attribution de l’aide au titre de la reconnaissance de la lourdeur du handicap – RLH - pendant 6 ans et au montant le plus élevé, afin de sécuriser les travailleurs dans leur emploi.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Accompagner le retour vers l'emploi pour développer la part du revenu du travail dans les ressources des allocataires de l'allocation aux adultes handicapés (AAH)
 
@@ -2566,7 +2499,6 @@ Mode de calcul : addition des deux sous-indicateurs précédents.
 Cet indicateur retrace la proportion des bénéficiaires de l’AAH qui exercent une activité à caractère professionnel en milieu protégé (ESAT). Le Gouvernement œuvre pour permettre aux bénéficiaires de l’AAH dont la situation le justifie d’accéder aux ESAT, tout en favorisant les transitions du milieu protégé vers le milieu ordinaire de travail dès que cela est possible. A ce titre, le dispositif d’emploi accompagné a vocation à inclure davantage de bénéficiaires de l’AAH en milieu ordinaire et de favoriser leur maintien dans l’emploi. Le renforcement de ce dispositif se poursuit afin d’améliorer l’accompagnement vers et dans l’emploi des personnes en situation de handicap, ainsi que de sécuriser leurs parcours. Compte tenu du développement des passerelles vers le milieu ordinaire, et du moratoire en vigueur depuis 2013 sur les créations de places en ESAT pour concentrer les moyens sur l’accompagnement en milieu ordinaire, les cibles sont volontairement ajustées à la baisse. En 2021, les ESAT étaient au cœur d’une réflexion plus large visant à transformer l’offre dans la continuité des propositions du rapport IGAS-IGF paru à ce sujet en octobre 2019. Les groupes de travail mis en œuvre avaient pour objectif de donner davantage de souplesse de gestion aux établissements, de faire sauter certains verrous administratifs et de favoriser des partenariats avec d’autres acteurs. L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale permet ainsi aux travailleurs en ESAT de cumuler une activité partielle dans ce secteur et une activité partielle en milieu ordinaire de travail. Cette mesure a pour vocation d’encourager les travailleurs en ESAT à prolonger leur parcours en milieu ordinaire, dans la perspective d’une sortie du milieu protégé. Un mode de calcul spécifique de l’AAH, adapté à ces situations dites de « double activité », est ainsi entré en vigueur au 1er janvier 2023.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 Le nombre de travailleurs d’ESAT en temps partagé depuis le 1er janvier 2023 reste modeste mais devrait augmenter avec la réforme de la RSDAE permettant aux travailleurs d’en conserver le bénéfice au-delà de 6 mois et pour une durée de travail supérieure au mi-temps. En 2023, 8,3 % des bénéficiaires de l’AAH perçoivent une rémunération d’activité en milieu protégé. Si les effectifs restent stables en raison du moratoire du nombre de places (autour de 120 000 bAAH), la proportion diminue en raison de la hausse des effectifs de bénéficiaires de l’AAH. Néanmoins, la baisse n’est pas aussi élevée que ce que la chronique laisse présumer.
 
@@ -2577,7 +2509,6 @@ Sous-indicateur 3.1.2 : Part des bénéficiaires de l’AAH percevant une rémun
 Ce sous-indicateur retrace la proportion des bénéficiaires de l’AAH percevant des ressources d’activité, qu’il s’agisse du milieu ordinaire ou du milieu protégé. Ainsi, en 2023, 20 % des bénéficiaires de l’AAH ont perçu des ressources d’activité, soit une proportion inférieure à la cible (21,9 %). A noter que les données de 2023 sont issues des données de mars et de juin 2023, soit deux trimestres manquants.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2616,7 +2547,6 @@ Ce sous-indicateur retrace la proportion des bénéficiaires de l’AAH percevan
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2647,7 +2577,6 @@ Ce sous-indicateur retrace la proportion des bénéficiaires de l’AAH percevan
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t222 pages=82 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2690,7 +2619,6 @@ Ce sous-indicateur retrace la proportion des bénéficiaires de l’AAH percevan
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t136 pages=83 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -2728,7 +2656,6 @@ Ce sous-indicateur retrace la proportion des bénéficiaires de l’AAH percevan
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2770,10 +2697,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t150 pages=86 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -2803,7 +2728,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t307 pages=87 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -2818,7 +2742,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2857,7 +2780,6 @@ L’amendement gouvernemental n° II-730 a augmenté, en 1re lecture au Sénat d
 Les crédits présentés dans le PLF 2023 s’élevaient à 14 082 165 651 € en AE et 14 083 462 101 € en CP. Ils atteignent en LFI 2023 14 085 171 428 € en AE et 14 086 467 878 € en CP.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t151 pages=89 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2877,7 +2799,6 @@ Un surgel de 14,1 M€ en AE et CP est intervenu en mai 2023 Un dégel de 14,7 M
 Dans le cadre du schéma de fin de gestion, la totalité des crédits mis en réserve a été dégelée.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t171 pages=90 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2911,7 +2832,6 @@ Dans le cadre du schéma de fin de gestion, la totalité des crédits mis en ré
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 ### Justification par action
 
@@ -2949,7 +2869,6 @@ L’AAH bénéficie aux personnes qui respectent les critères suivants :
 -un taux d’incapacité permanente égal ou supérieur à 50 % et inférieur à 80 % et qui présentent une restriction substantielle et durable pour l’accès à l’emploi (RSDAE), au titre de l’article L. 821-2 du code de la sécurité sociale (« AAH-2 »). Les dépenses d’AAH ici retracées comprennent le financement de l’allocation dans son ensemble ainsi que de ses compléments, à savoir, la majoration pour la vie autonome (MVA) et le complément de ressources (CR). Depuis le 1er décembre 2019, le complément de ressources a été supprimé pour les nouveaux demandeurs. Il continue néanmoins d’être versé, y compris à l’occasion d’une demande de renouvellement, pendant une durée maximale de dix ans (soit jusqu’en décembre 2029), pour les personnes qui en bénéficiaient avant cette date, temps qu’elles continuent d’en remplir les conditions.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Les crédits consommés en 2023 pour financer l’AAH 12 669,07 M€ en AE = CP, soit 137,06 M€ (+1,1 %) de plus que les crédits ouverts en LFI à ce titre (12 532,01 M€ en AE = CP)
 
@@ -2983,7 +2902,6 @@ Le nombre de bénéficiaires, au 30 juin 2023, est estimé par la CNAF et la CCM
 * Les prévisions du nombre de bénéficiaires de l’AAH étaient anciennement réalisées par la DREES, qui ne produit plus ces prévisions. La prévision 2023 (au 31 décembre) a été réalisée par la DGCS, à partir des données semi-définitives de la CNAF et de la CCMSA (collectées par la DREES dans le cadre du suivi de la crise sanitaire).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t140 pages=93 -->
 - **Titre** : Le tableau ci-dessous permet de constater les évolutions sur un an entre juin 2022 et juin 2023 :
@@ -3022,7 +2940,6 @@ Au-delà et afin de donner des pouvoirs accrus à cette mission, le gouvernement
 La DGCS a d’ores et déjà exprimé le besoin que cette mission produise des analyses qualitatives régulières sur le traitement des demandes d’AAH, notamment l’AAH 2 et l’analyse de l’« employabilité ». De même, il a été demandé que cette mission, puisse objectiver les raisons des écarts entre MDPH sur les taux d’accord, sur les détails de traitement, avec un focus particulier sur l’AAH. Il a également été demandé que cette mission puisse faire des préconisations d’amélioration pour que soient diffusées des bonnes pratiques aux MDPH.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 A la suite des annonces du Président de la République lors de la Conférence nationale du handicap du 26 avril 2023, le cumul de l’AAH et d’une activité professionnelle est facilité, notamment pour ceux qui reprennent une activité en milieu ordinaire au-delà d’un mi-temps. Il est ainsi prévu une mesure de maintien de la restriction substantielle et durable pour l’accès à l’emploi (RSDAE) pour les bénéficiaires de l’AAH-2 en activité lorsqu’ils reviennent devant la commission des droits et de l’autonomie des personnes handicapées (CDAPH).
 
@@ -3037,7 +2954,6 @@ La rémunération directement financée par les ESAT à partir de la valeur ajou
 L’aide au poste est versée aux ESAT par l’intermédiaire de l’Agence des services et de paiement (ASP). Les crédits consommés en 2023, d’un montant de 1 500,28 M€ en AE et 1 500,22 M€ en CP, correspondent au financement de la compensation servie pour la rémunération des travailleurs handicapés orientés et accompagnés dans les 118 814 places d’ESAT autorisées (source Extranet ESAT). Ils prennent en compte les effets de la revalorisation du SMIC, de la hausse de la cotisation maladie et la baisse du taux de cotisation accidents du travail. Ils intègrent aussi les effets de la mesure d’annualisation du calcul de l’aide au poste, entrée en vigueur en 2022 dans le cadre du plan ESAT, pour donner une plus grande souplesse de gestion du droit au retour à l’issue d’un contrat de travail et au remplacement de travailleurs absents pour une longue durée, et qui fait l’objet d’un complément de crédits en base de 10 M€. Ces crédits couvrent également le financement de frais de gestion de l’ASP dont la consommation en 2023 a été de 1,23 M€ en AE et 1,17 M€ en CP. Dans la continuité du rapport IGAS-IGF d’octobre 2019, les travaux sur l’avenir des établissements et services d’aide par le travail (ESAT) engagés en 2021 sous l’égide du Secrétariat d’État chargé des personnes handicapées (SEPH), constituent une étape supplémentaire dans le renforcement et la transformation de l’offre d’accompagnement à l’inclusion professionnelle des personnes en situation de handicap.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 Les principales mesures s’incarnent dans un plan partagé de transformation des ESAT consacré sur le plan juridique par l’article 136 de la loi n° 2022-217 du 21 février 2022 portant diverses mesures de simplification de l’action publique locale, ainsi que par un décret en Conseil d’État du 13 décembre 2022.
 
@@ -3056,7 +2972,6 @@ Pour mémoire par ailleurs, une ordonnance du 19 octobre 2022 sur les droits soc
 Enfin, un rapport de mission IGF-IGAS sur les ESAT a été remis fin février 2024, dont les recommandations seront examinées dans le cadre de la budgétisation 2025.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t167 pages=96 -->
 - **Titre** : ACTION 13 – Pilotage du programme et animation des politiques inclusives
@@ -3091,7 +3006,6 @@ L’action 13 vise enfin à assurer l’accompagnement de l’ensemble des actio
 Créés par la loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, les FDCH s’adressent aux bénéficiaires de la prestation de compensation du handicap (PCH) et visent à accorder des aides financières aux personnes handicapées pour leur permettre de faire face aux frais liés au handicap et pouvant rester à leur charge après déduction des prestations légales.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 Ils sont financés de manière volontaire par de nombreux acteurs intervenants dans le champ du handicap : État, Conseils départementaux, autres collectivités locales, organismes d’assurance maladie, caisses d’allocations familiales, l’association de gestion du fonds pour l’insertion des personnes handicapées (AGEFIPH), le fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
@@ -3125,7 +3039,6 @@ Les crédits sont prévus également pour le financement des formations des ense
 Le dispositif d’accompagnement dans l’emploi des personnes en situation de handicap de l’emploi accompagné constitue l’un des axes de développement de l’insertion durable des personnes en situation de handicap dans le milieu de travail ordinaire. Compte tenu de l’évolution des profils accueillis et de l’inclusion scolaire en milieu ordinaire, ce dispositif vise à apporter une réponse aux personnes ayant un projet d’insertion en milieu ordinaire de travail, mais nécessitant un accompagnement du binôme « employeur-employé ». En 2023, un montant de
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 24 506 000 € a été versé au fonds d’intervention régional (FIR) des Agences régionales de santé (ARS) pour la mise en œuvre du dispositif d’emploi accompagné.
 
@@ -3152,7 +3065,6 @@ En 2023 comme en 2022, il s’est agi de déployer et d’accompagner les platef
 La montée en charge des plateformes emploi accompagné est continue sur le territoire. Au 30/09/2023, 8 495 personnes étaient accompagnées, soit une croissance d’environ 950 personnes accompagnées sur les trois premiers trimestres 2023 (+11 %).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 ##### La lutte contre la maltraitance (0,59 M€ en AE et 1,99 M€ en CP) – Fédération 3977
 
@@ -3181,7 +3093,6 @@ L’année 2023 a vu la gouvernance de l’association renforcée (nomination d�
 Une convention pluriannuelle d’objectifs (CPO) 2021-2023 a été signée avec la Fédération le 29 septembre 2021 avec un engagement de 3 850 028 € en AE sur les 3 915 552 € prévus, à la suite d’une reprise sur excédent de 95 624 € en 2022.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 Afin de soutenir le projet associatif de la Fédération et le dispositif, 1 390 000 € de CP lui ont été versés au titre de la dernière année d’exécution de la CPO en 2023 pour poursuivre la mise en œuvre des objectifs initiaux :
 
@@ -3214,7 +3125,6 @@ Depuis 2017, la répartition des subventions locales se fait selon la règle sui
 - 7 500 € dans les départements où le dispositif est assuré par un partenaire institutionnel.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 ##### Subventions nationales aux associations de personnes handicapées et âgées (2,24 M€ en AE et 2,19 M€ en CP)
 
@@ -3241,7 +3151,6 @@ La dépense des contentieux et études s’élève à 2 284 611 € en AE et 2 2
 - Études : 552 426 € en AE et 530 247 € en CP : Ces crédits financent des dépenses d’ingénierie et d’évaluation des politiques publiques relatives au programme 157 (« Observation et recherche »). Il s’agit de marchés et d’études comme par exemple les développements d’exploitation DSN INVENIS dans le cadre de tableaux de bord RAMSES ou encore la prestation d’étude sur un SI dédié aux vacances adaptées organisés (VAO) pour les adultes en situation de handicap.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3272,7 +3181,6 @@ La dépense des contentieux et études s’élève à 2 284 611 € en AE et 2 2
 # PROGRAMME 137 : Égalité entre les femmes et les hommes
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3297,7 +3205,6 @@ Ainsi, au-delà du programme 137, l’engagement de l’État est mesuré chaque
 Sur toutes les dimensions de l’égalité entre les femmes et les hommes, le travail interministériel a été renforcé et le suivi de l’application des mesures fait l’objet d’une attention continue ; chaque ministre dispose d’une feuille de route du Premier ministre rappelant l’obligation d’inscrire les enjeux d’égalité dans chaque politique publique.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 Le plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027 présenté en mars 2023 par la Première ministre a affirmé une nouvelle ambition pour amplifier la lutte contre les violences faites aux femmes, améliorer l’accès à la santé, développer l’égalité professionnelle et économique et diffuser la culture de l’égalité.
 
@@ -3324,7 +3231,6 @@ Il a aussi été donné une nouvelle dimension au label Égalité professionnell
 ##### Enfin, un effort particulier a été poursuivi en faveur de l’insertion professionnelle des femmes les plus éloignées de l’emploi au sein des centres d’information sur les droits des femmes et des familles (CIDFF).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 ##### L’ACCÈS AUX DROITS ET LA DIFFUSION DE LA CULTURE DE L’ÉGALITÉ.
 
@@ -3357,7 +3263,6 @@ L’ensemble de ces actions répond aux grandes orientations définies par la co
 ##### INDICATEUR 3.1 : Déploiement des parcours de sortie de prostitution (PSP)
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3402,7 +3307,6 @@ Pour 2023, on constate :
 - La mise en place à partir de fin 2023 d’un service de traduction simultanée pour les appelantes allophones via l’association ISM interprétariat, qui sera déployé de manière optimale sur 2024 ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 - L’année 2023 a été moins marquée en termes de difficultés techniques malgré une coupure Isicom en mars, nécessitant le passage en système de secours. Le renforcement du service informatique sur 2024 devrait permettre de diminuer encore l’impact des difficultés techniques rencontrées sur la ligne.
 
@@ -3448,7 +3352,6 @@ Après vérification, la réalisation de 2022 correspondait à l’indicateur «
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3492,7 +3395,6 @@ La réalisation est inférieure à la prévision actualisée mais permet tout de
 Cet indicateur permet de souligner l’effet de levier des crédits utilisés dans le cadre du programme 137 en matière d’égalité professionnelle au regard de l’ensemble des crédits tous financeurs confondus (hors FSE+).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Aider à la sortie de la prostitution et lutter contre son développement
 
@@ -3523,7 +3425,6 @@ Au 31 décembre 2023, 845 parcours de sortie de la prostitution en cours ont ét
 -La circulaire interministérielle du 13 avril 2022 a mobilisé les préfets sur la mise en place et l’animation des commissions départementales qui étudient les demandes d’entrée en PSP.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3566,7 +3467,6 @@ Au 31 décembre 2023, 845 parcours de sortie de la prostitution en cours ont ét
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3601,7 +3501,6 @@ Au 31 décembre 2023, 845 parcours de sortie de la prostitution en cours ont ét
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t222 pages=113 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3636,7 +3535,6 @@ Au 31 décembre 2023, 845 parcours de sortie de la prostitution en cours ont ét
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3685,7 +3583,6 @@ Au 31 décembre 2023, 845 parcours de sortie de la prostitution en cours ont ét
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3715,7 +3612,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3754,7 +3650,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits inscrits en LFI 2023 s’élèvent à 62,2 M€ en AE et 65,4 M€ en CP. Ils ont été augmentés de 7,7 M€ en AE et CP lors de l’adoption du texte sur le fondement de l’article 49-3 de la Constitution : les abondements prévus par l’amendement n° II-2621 examiné à l’Assemblée nationale (+2 900 000 € pour le financement complémentaire du 39-19) et l’amendement du Gouvernement adopté par le Sénat n° II-730 (+4 785 135 € pour le financement de la revalorisation salariale de 3 % et le Ségur des structures conventionnées de la branche de l’action sanitaire et sociale).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -3790,7 +3685,6 @@ Un surgel de 0,62 M€ en AE et 0,65 M€ en CP, est intervenu en mai 2023.
 Dans le cadre du schéma de fin de gestion, la totalité des crédits mis en réserve a été dégelée.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t171 pages=118 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3824,7 +3718,6 @@ Dans le cadre du schéma de fin de gestion, la totalité des crédits mis en ré
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 ### Justification par action
 
@@ -3866,7 +3759,6 @@ Les dépenses de communication exécutées au niveau central (368 181 € en AE 
 - La réalisation du dossier de presse sur le « Plan national de lutte contre l’exploitation et la traite des êtres humains » ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 - La réalisation de kits de communication pour accompagner la mise en place de l’aide universelle d’urgence et l’expérimentation « pack nouveau départ ». Depuis le 1er décembre 2023, les victimes de violences conjugales peuvent bénéficier d’une aide financière leur permettant de quitter rapidement leur foyer, de se mettre à l’abri et de faire face aux dépenses immédiates. Ces kits sont composés : d’une affiche, de flyers à destination des victimes et des professionnels, d’un « questions-réponses » ou encore des gabarits pour les réseaux sociaux ;
 
@@ -3905,7 +3797,6 @@ En 2023, les crédits consommés se sont élevés à 25,32 M€ en AE et 25,25 M
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 Les dépenses portées sur cette action financent :
 
@@ -3930,7 +3821,6 @@ Au niveau local, il est possible de remarquer les soutiens financiers apportés 
 Un montant de 7,8 M€ a été consacré aux CIDDF en 2023. Les actions conduites par les 98 CIDFF agréés, ayant pour mission principale d’assurer gratuitement l’accès des femmes à l’information sur leurs droits dans les domaines juridique, économique, professionnel, social et familial. Il est à noter qu’un soutien financier particulier a été accordé afin de renforcer l’accompagnement juridique proposé par ces structures fortement implantées dans les territoires. Selon les chiffres consolidés pour l’année 2023 par la Fédération nationale des CIDFF (FNCIDFF), les CIDFF ont accueilli 205 218 personnes pour des informations individuelles et ont réalisé 324 694 entretiens ayant permis de répondre à un total de 769 623 demandes d’information.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 Les crédits alloués aux Établissements d’information, de consultation et de conseil familial (EICCF) - Espaces de vie affective, relationnelle et sexuelle (EVARS), ont été consommés à hauteur de 4,1 M€. Les EICCF-EVARS sont des services spécifiques contribuant, aux côtés des centres de planification et d’éducation familiale (CPEF) placés sous la compétence des conseils départementaux, à informer et à accompagner les personnes en matière de vie affective, relationnelle et sexuelle. Plus de 160 000 personnes, en majorité des jeunes, ont été reçues pour des informations sur leurs droits ou pour un accompagnement (contraception, IVG, prévention des IST, désir ou non-désir d’enfant, emprise mentale, etc.) et 175 000 jeunes, élèves ou étudiants, ont été informés et sensibilisés à la vie affective et sexuelle lors d’interventions animées en milieu scolaire et universitaire par près de 160 structures agréées ou en préfiguration, désormais coordonnées au niveau national par le MFPF, comme le prévoit la CPO évoquée ci-dessus. Un montant de 3,4 M€ a été consacré à la mixité et l’entreprenariat des femmes en 2023.
 
@@ -3953,7 +3843,6 @@ Les financements mis à disposition des services déconcentrés au titre des « 
 Il est à noter une erreur d’imputation sur cette action pour un montant de 4 800 € en AE et CP, qui aurait dû relever de l’action 25.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t167 pages=123 -->
 - **Titre** : ACTION 25 – Prévention et lutte contre les violences et la prostitution
@@ -3991,7 +3880,6 @@ Les dépenses exécutées sur cette action permettent de :
 Dans la lignée du Grenelle des violences conjugales, les mesures portent prioritairement sur les violences au sein du couple, en incluant une offre d’intervention en direction des auteurs de violences conjugales pour contribuer à une meilleure prévention de la récidive et à la protection des victimes. - Contribuer à la prévention et à la lutte contre la prostitution et la traite des êtres humains, principalement à des fins d’exploitation sexuelle.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 Il s’agit, entre autres, de déployer le dispositif du parcours de sortie de la prostitution (PSP) créé par la loi du 13 avril 2016 renforçant la lutte contre le système prostitutionnel et l’accompagnement des personnes prostituées.
 
@@ -4006,7 +3894,6 @@ En 2023 sur ce champ d’intervention, des moyens supplémentaires ont été mob
 - de renforcer l’offre globale d’écoute téléphonique à destination des femmes victimes de violences proposée par la FNSF et ses partenaires et soutenir l’attractivité des emplois associatifs dans le domaine de la lutte contre les violences et l’accompagnement des victimes. Cela s’est notamment traduit par le recrutement d’écoutantes et le développement de nouvelles modalités de réponse pour les besoins jusqu’ici non couverts (réponses numériques ou via WhatsApp pour les femmes françaises vivant à l’étranger, des traductions simultanées pour femmes allophones, des adaptations pour les femmes malentendantes…). En outre, les conditions matérielles et techniques des écoutantes ont été améliorées, tout comme l’offre des formations à leur disposition. Enfin, les autres plateformes téléphoniques contribuant au fonctionnement du 3919 ont également été soutenues dans le cadre de cette démarche générale d’amélioration du service procuré aux femmes victimes de violences.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4045,7 +3932,6 @@ En 2023 sur ce champ d’intervention, des moyens supplémentaires ont été mob
 # PROGRAMME 124 : Conduite et soutien des politiques sanitaires et sociales
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4066,7 +3952,6 @@ Par ailleurs, comme en 2022, les services ont été mobilisés durant toute l’
 La consommation de masse salariale a été plus élevée que prévue en LFI 2023 en raison des dépenses supplémentaires induites par les mesures de revalorisation salariale interministérielles intervenues à l’été 2023. Un arrêté de répartition est venu abonder le programme 124 pour couvrir ces dépenses nouvelles pour près de six millions d’euros. Par ailleurs, 3,1 M€ de mesures statutaires et indemnitaires ont été versés, notamment pour poursuivre la politique d’attractivité des ministères sociaux. Enfin, du point de vue des ressources humaines, dans le contexte d’un schéma d’emplois positif, la consommation des emplois constatée en 2023 a atteint 5070 ETPT, soit une vacance de 20 ETPT ou 0,4 % sous le plafond actualisé des mouvements en gestion (5090 ETPT).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 Après plusieurs années durant lesquelles les agences régionales de santé se sont retrouvées en première ligne pour gérer une succession de crises à forts enjeux sanitaires et sociaux (crise du Covid en 2020-2021, Monkeypox, déplacés ukrainiens et triple épidémie Covid-grippe-bronchiolite en 2022), en 2023 les ARS ont pu pleinement réinvestir les politiques structurelles visant à améliorer la prévention et l’offre de soins.
 
@@ -4081,7 +3966,6 @@ En outre, les services centraux ont géré durant l’année 2023 plusieurs dém
 Dans le domaine des systèmes d’information, les dépenses se sont élevées à 71,2 M€ en AE et 74,6 M€ en CP, soit +6,6 M€ en AE et +10 M€ en CP comparativement aux crédits votés en LFI. Cet écart a été couvert par des financements externes provenant d’autres programmes ou issus de fonds de concours d’une part, et par un effort de redéploiements internes des ressources du programme au profit des projets SI pilotés par la DNUM. Enfin, notons que la consommation constatée en 2023 en matière de communication s’est élevée à 10,8 M€ en AE et 12,8 M€ en CP, à la suite d’un abondement obtenu depuis le programme 304 « Inclusion sociale et protection des personnes » afin de financer une campagne de communication relative à la lutte contre les violences sexuelles faites aux enfants.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4104,7 +3988,6 @@ Dans le domaine des systèmes d’information, les dépenses se sont élevées �
 ##### INDICATEUR 3.1 : Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4148,7 +4031,6 @@ L’efficience de la gestion des ressources humaines est mesurée par le ratio �
 La direction des ressources humaines (DRH) du secrétariat général des ministères chargés des affaires sociales assure la gestion des agents relevant des périmètres Santé, Solidarité, Travail et Emploi, que ce soit en administration centrale, en services déconcentrés ou, pour partie, la gestion des personnels affectés au sein des opérateurs bénéficiant d’une autonomie de gestion (Agences régionales de santé).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, la gestion RH des corps et des statuts sur les deux programmes (environ une quinzaine de statuts différents) génère toujours une charge de gestion importante pour les services RH des ministères sociaux notamment en termes d’avancement et promotion, de mobilité, de recrutement, de concours, de rémunération et de formation.
 
@@ -4189,7 +4071,6 @@ La cible légale fixée à 6 % est l’objectif minimal à atteindre pour les mi
 L’atteinte de cette cible repose sur la réalisation du plan d’action de la politique handicap, animé par le référent handicap national des ministères sociaux et les référents handicap nommés dans chaque direction d’administration centrale et dans chaque service déconcentré. Ils sont chargés du déploiement des différents axes du plan et de l’accompagnement des agents en situation de handicap tout au long de leur carrière. L’axe dédié à la sensibilisation et à la communication doit permettre une lutte efficiente contre les préjugés incitant les bénéficiaires de l’obligation d’emploi à se déclarer auprès de leur administration et de connaître leurs droits associés, permettant ainsi le maintien, voire un accroissement, de la cible. Ces actions s’appuient également sur une politique de recrutements de personnes en situation de handicap via la voie dérogatoire de l’article L 352-4 du Code général de la fonction publique, toutes catégories confondues. Ainsi, chaque année, 6 % des postes ouverts aux différents concours sont accessibles aux personnes éligibles par la voie contractuelle. Le recrutement des apprentis en situation de handicap est un objectif prioritaire du 5e plan handicap des ministères sociaux. Le taux d’emploi de 6,03 % en 2022 était supérieur à la cible prévisionnelle de 6 %. Pour mémoire, il était de 7,05 % en 2021 et 6,56 % en 2020. La campagne actuelle, lancée du 1er février au 30 avril 2024 par le Fiphfp, va permettre d’actualiser le nouveau taux d’emploi 2023 des ministères sociaux dont la cible à atteindre demeure à 6 %.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 #### OBJECTIF 2 – Accroître l'efficience de la gestion des moyens
 
@@ -4238,7 +4119,6 @@ L’indicateur résulte du rapport entre la surface utile nette (SUN) en m² et 
 Le ratio entretien courant/SUB s’établit en 2023 pour l’administration centrale à 26,6 €/ m², il est au-dessus de la valeur cible mais diminue très fortement par rapport à 2022 (32,8 €/m²).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 Le ratio SUN / poste de travail de l’administration centrale s’établit en 2023, pour l’administration centrale, à 13,9 m², soit légèrement en-dessous de la cible 2023. Ce ratio est en hausse par rapport aux années précédentes mais cette évolution était attendue et signalée dans le PAP 2023 (situation transitoire de relogement impliquant une organisation de déménagement / ré-emménagement assez complexe).
 
@@ -4277,7 +4157,6 @@ Les ministères sociaux ont mis en œuvre des actions favorisant la performance 
 Parmi les autres actions, le recours massif à des accords cadre interministériels (ACIM) est à souligner. Or, les économies les plus conséquentes sont normalement obtenues sur ces supports interministériels massifiant les besoins de plusieurs services et opérateurs de l’État. Cependant, une économie achat réalisée sur un marché interministériel porté par la Direction des achats de l’État (DAE) sera enregistrée sur le compte de cette direction et non pas sur les comptes des ministères utilisant le dit marché. Pour l’exercice 2023, le recensement des gains achats a été enregistré dans l’application informatique des achats de l’État (APPACH) et au fil de l’eau, contrairement aux années précédentes durant lesquelles la saisie se faisait en une seule campagne en fin de gestion. Les gains achat se sont élevés à 1,72 M€ en 2023 contre 1,37 M€ en 2022 et 2,10 M€ en 2021.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 Un groupe de travail organisé par la DAE rassemblant tous les Responsables Ministériels Achats (RMA) a conclu à la nécessité d’élaborer une méthodologie plus précise des modalités de calcul des gains. Cette démarche devrait permettre d’améliorer le travail des acheteurs, notamment en expérimentant un calcul des gains achat non plus sur 12 mois mais sur la durée totale du marché, ce qui permettra de mieux prendre en compte les aléas économiques tels que l’inflation.
 
@@ -4319,7 +4198,6 @@ Taux d’écart calendaire (%) = moyenne des écarts entre durées réactualisé
 En 2023, les ministères sociaux ne financent aucun projet retenu dans la définition des grands projets sur ses programmes supports.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Améliorer la qualité du service rendu dans les autres fonctions transversales
 
@@ -4356,7 +4234,6 @@ En 2023, la cible de 0 jour entre la date prévue et la date réelle de mise à 
 Cependant, certains livrables accusent un retard ; souvent pour des raisons techniques ou en raison d’investigations méthodologiques. Celui-ci n’excède toutefois pas deux à trois semaines dans la majorité des cas. Les utilisateurs ont alors été informés des modifications du calendrier de diffusion.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 ## Présentation des crédits
 
@@ -4401,7 +4278,6 @@ Cependant, certains livrables accusent un retard ; souvent pour des raisons tech
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t136 pages=138 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -4442,7 +4318,6 @@ Cependant, certains livrables accusent un retard ; souvent pour des raisons tech
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4482,7 +4357,6 @@ Cependant, certains livrables accusent un retard ; souvent pour des raisons tech
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p140-t177 pages=140 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -4520,7 +4394,6 @@ Cependant, certains livrables accusent un retard ; souvent pour des raisons tech
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 <!-- tableau id=p141-t222 pages=141 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4561,7 +4434,6 @@ Cependant, certains livrables accusent un retard ; souvent pour des raisons tech
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4606,7 +4478,6 @@ Cependant, certains livrables accusent un retard ; souvent pour des raisons tech
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t136 pages=143 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -4656,7 +4527,6 @@ Cependant, certains livrables accusent un retard ; souvent pour des raisons tech
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p144-t136 pages=144 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4676,7 +4546,6 @@ Cependant, certains livrables accusent un retard ; souvent pour des raisons tech
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 ## Justification au premier euro
 
@@ -4723,7 +4592,6 @@ Cependant, certains livrables accusent un retard ; souvent pour des raisons tech
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p146-t164 pages=146 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -4758,7 +4626,6 @@ Titre 2 1. Les mouvements sortants sont les suivants (pour -1 ETPT et un montant
 - deux virements sortants (décret n° 2023-510 du 27 juin 2023 portant virement de crédits et décret n° 2023-1060 du 20 novembre 2023 portant virement de crédits) pour un montant de – 501 507 euros en AE et CP puis de 109 867 euros en AE et en CP, à destination du programme 304 (hors titre 2) « Inclusion sociale et protection des personnes » de la mission « Solidarité, insertion et égalité des chances », destinés au financement du groupement d’intérêt public France enfance protégée (sans ETPT) ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 - un transfert sortant (décret n° 2023-1061 du 20 novembre 2023 portant transfert de crédits) pour -1 ETPT et un montant de – 171 500 euros en AE et CP à destination : du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État », dans le cadre de la contribution du programme 124 à la constitution de l’équipe du délégué interministériel à l’accueil et à l’intégration des réfugiés ;
 
@@ -4787,7 +4654,6 @@ Le décret n° 2023-511 du 27 juin 2023 a porté des transferts sortants depuis 
 - 32 754 € en AE et en CP à destination du programme 217 « Soutien aux politiques publiques des ministères de la transition écologique et solidaire (MTES) et de la cohésion des territoires et des relations avec les collectivités territoriales (MCTRCT) » au titre de la participation des ministères sociaux au financement de l’hébergement interministériel DNS (système des noms de domaine) ;
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 - 23 333 € en AE et en CP à destination du programme 129 « Coordination du travail gouvernemental » au titre du projet VIVATECH ;
 
@@ -4826,7 +4692,6 @@ Le décret n° 2023-510 du 27 juin 2023 a également porté trois virements entr
 - 300 000 € en provenance du programme 304 « Inclusion sociale et protection des personnes » au titre du financement de l’étude sur la prostitution infantile en outre-mer.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 Enfin, le décret n° 2023-1060 du 20 novembre 2023 a porté un virement entrant en provenance du programme 304 « Inclusion sociale et protection des personnes » au titre du financement de l’évolution du système d’information (SI) ICEA pour 50 000 € en AE et en CP.
 
@@ -4862,7 +4727,6 @@ Par voie de fonds de concours, 2 921 105 € en AE et en CP ont été rattachés
 Hors titre 2 Des crédits à hauteur de 14 235 715,19 € en AE et en CP ont été rattachés par voie de fonds de concours et attribution de produits. Le détail par fonds de concours est précisé dans la partie « origine et emploi des fonds de concours et attributions de produits ».
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 4) Loi de finances de fin de gestion :
 
@@ -4904,7 +4768,6 @@ Hors titre 2 En 2023, six fonds de concours destinés à financer des dépenses 
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t136 pages=151 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4948,7 +4811,6 @@ Au cours de la gestion 2023, la réserve de précaution a évolué à la suite d
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p152-t127 pages=152 -->
 - **Unité** : (en ETPT)
@@ -4980,7 +4842,6 @@ La correction technique correspond à l’écart entre l’incidence en ETPT du 
 La correction technique rend par ailleurs compte des décalages entre la gestion administrative et la prise en charge effective en paie sur le programme ; ainsi, la correction technique négative traduit principalement l’existence de rémunérations versées par acompte (recrutements) qui ne donnent pas lieu, pour autant, à consommation d’ETPT dans le plafond d’emplois. A contrario, le schéma d’emplois déclaré décompte des ETPT aux dates d’effet administratives indiquées.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t165 pages=153 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -5023,7 +4884,6 @@ Pour rappel, les recrutements d’agents temporaires en renforts dans les DREETS
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p154-t141 pages=154 -->
 - **Unité** : (en ETP)
@@ -5062,7 +4922,6 @@ La répartition par action de la consommation 2023 est établie sur la base du p
 Il s’agit d’une enquête annuelle pilotée par la DFAS permettant de rendre compte de la répartition des ressources humaines dans les services déconcentrés des ministères sociaux entre les différentes fonctions et missions assurées par ces services. Non inclus dans le plafond de la LFI 2023, les renforts recrutés en services déconcentrés au titre de l’accompagnement des déplacés d’Ukraine se sont élevés à 98 ETPT et sont inscrits en réalisation sur l’action 21 « Personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement ». Ces emplois ont conduit à une ouverture de +75 ETPT en loi de fin de gestion 2023. En plus de la comparaison entre la réalisation 2023 et la LFI 2023, le rapprochement de la réalisation 2023 à la réalisation 2022 (répartition basée sur les résultats de l’« Enquête sur les Affectations Opérationnelles » (EAO) au 31 décembre 2021) apporte un éclairage complémentaire.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t320 pages=155 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5099,7 +4958,6 @@ Les prestations sociales et allocations diverses versées en 2023 s’élèvent 
 L’évolution de l’exécution entre 2022 et 2023 s’explique par différents facteurs, liés à la valorisation du schéma d’emplois et aux mesures nouvelles relatives au pouvoir d’achat des gestions 2022 (effet année pleine) et 2023 (hausse du point d’indice de la fonction publique, prime pouvoir d’achat, mesures bas salaires).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p156-t165 pages=156 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5147,7 +5005,6 @@ Le glissement vieillesse-technicité (GVT) positif hors CAS Pensions s’élève
 Le GVT négatif, économie réalisée au titre de l’écart de rémunération entre les entrants et les sortants, s’élève quant à lui à -2,05 M€, soit 0,6 % des crédits hors CAS Pensions consommés en 2023. Le GVT solde est évalué à 0,4 % et à 1,24 M€.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 ##### Rebasage de dépenses au profil atypique – hors GIPA
 
@@ -5194,7 +5051,6 @@ Les mesures catégorielles exécutées en 2023 comprennent :
 - la revalorisation de la grille indiciaire de la catégorie B pour un montant de 40 k€ hors CAS Pensions.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 ##### b) Mesures statutaires (1 M€) :
 
@@ -5236,14 +5092,12 @@ Ces dépenses se décomposent selon le schéma suivant :
 - 559 546 € pour le poste Mutuelles, associations, qui concerne l’aide du ministère à la protection sociale complémentaire des agents, ainsi que l’ensemble des subventions versées aux associations du personnel pour les activités culturelles et sportives proposées aux agents affectés aussi bien en administration centrale qu’en services déconcentrés ; la forte hausse du montant par rapport à 2022 (près de 187 k€) s’explique un nombre croissant d’adhérents aux mutuelles référencées par les ministères sociaux (MGAS/MGEN) ainsi qu’une allocation de moyens en hausse destinée aux associations sportives et culturelles du ministère (nouvelle convention conclue avec l’ASMAS depuis l’emménagement des directions sur le site de la Tour Olivier-de-Serres) ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 - 225 026 € pour le poste Prévention, dont les dépenses ne relèvent pas de l’action sociale au sens strict, mais accompagnent les objectifs conduits par la DRH. Ainsi sont financées des actions liées aux conditions de travail avec la mise en place d’un réseau de psychologues du travail pour les risques psychosociaux, une cellule d’écoute et d’alerte afin de lutter contre la discrimination ainsi que des actions liées à l’obligation de l’employeur et qui concernent la médecine de prévention (honoraires et expertises, fournitures et matériel pharmaceutiques) ;
 
 - 258 466 € pour le poste Autres qui correspond à l’accompagnement et l’amélioration des conditions de travail des travailleurs handicapés (par exemple frais de transport et aménagement des postes de travail) et aux autres dépenses d’action sociale.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p160-t171 pages=160 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5277,7 +5131,6 @@ Ces dépenses se décomposent selon le schéma suivant :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 ### Justification par action
 
@@ -5331,7 +5184,6 @@ La consommation constatée sur l’action 10 en 2023 s’élève à 20,68 M€ e
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses de fonctionnement courant des services s’élèvent en 2023 à 14 706 970 € en AE et 14 548 675 € en CP.
 
@@ -5372,7 +5224,6 @@ En effet, l’essentiel des crédits de fonctionnement courant des D(R)(I)EETS a
 - en second lieu, les crédits de fonctionnement courant des DJSCS de la Martinique, de la Guadeloupe, de Mayotte et de la Réunion ont été transférés en base en LFI 2020 au nouveau programme 354 « Administration territoriale de l’État » (fusionné avec l’ex-programme 333) ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 - enfin, les crédits de fonctionnement courant des services jeunesse et sports des collectivités d’outre-mer ont été transférés en gestion 2021 et en LFI 2022 au programme 214 « Soutien de la politique de l’Éducation nationale » du ministère de l’éducation nationale de la jeunesse et des sports.
 
@@ -5423,7 +5274,6 @@ En administration centrale, les dépenses de contentieux s’élèvent en 2023 �
 - Pour 0,08 M€ à l’indemnisation des préjudices subis par les agents des services de l’administration sanitaire et sociale (contentieux de personnels).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p164-t146 pages=164 -->
 - **Titre** : PILOTAGE DE LA SÉCURITÉ SOCIALE
@@ -5470,7 +5320,6 @@ DÉPENSES D’INVESTISSEMENT Les dépenses d’investissement s’élèvent en 2
 Elles relèvent des dépenses de fonctionnement courant des services d’administration centrale et concernent principalement le renouvellement du parc automobile de l’administration centrale (0,09 M€ en AE et 0,6 M€ en CP), conformément aux dispositions interministérielles et instructions de la Mission Interministérielle Parc Automobile (MIPA).
 
 <!-- p. 165 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 165 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -5514,7 +5363,6 @@ Depuis 2018, les crédits destinés aux infrastructures, ainsi qu’à la bureau
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Les dépenses inscrites sur l’action 11 en 2022 s’élèvent à 71,2 M€ en AE et 74,6 M€ en CP. Elles sont supérieures de +6,6 M€ en AE et +10 M€ en CP aux crédits prévus en LFI. Cet écart a été couvert par divers mouvements en gestion :
 
@@ -5553,7 +5401,6 @@ Pour l’administration centrale, l’exécution constatée pour la bureautique 
 - L’homologation de conformité NIS2 (Network and Information Security) : renforcement des normes en matière de sécurité suite à leur publication au Journal Officiel de l’Union européenne en décembre 2022 ;
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 - Le renforcement de la sécurisation des infrastructures où sont entreposées les annuaires (bases de données contenant les habilitations, droits d’accès au SI, à la messagerie, aux espaces partagés, aux applications métiers, …
 
@@ -5590,7 +5437,6 @@ Les dépenses d’investissement sur l’action n° 11 s’élèvent à 65 773 �
 Les dépenses d’intervention sur l’action n° 11 s’élèvent en 2023 à 1 723 453 € en AE et CP.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
 Il s’agit d’une subvention allouée à l’agence du numérique en santé (ANS) destinée au déploiement du moteur de recherche Santé.fr dans le cadre du projet « Service public d’information en santé » (SPIS). Son montant est supérieur de 361 453 € à celui indiqué en prévision LFI à la suite de développements complémentaires qui se sont révélés nécessaires en cours de gestion 2023.
 
@@ -5612,7 +5458,6 @@ En 2022, l’impossibilité de renouveler les baux des sites de Montparnasse (fi
 Cette action porte également les dépenses d’investissement relatives au second grand site domanial de l’administration centrale (« Malakoff »). Cette opération permet à terme le regroupement des services sur deux équipements publics domaniaux (Duquesne et Malakoff) au lieu des divers sites occupés dans le parc locatif privé. Le projet prévoit ce regroupement sur une partie de l’emprise de l’ancien site de l’INSEE situé à Malakoff. La maîtrise d’ouvrage de l’opération a été confiée à la Direction des finances, des achats et des services (DFAS). Le projet Malakoff est réalisé dans le cadre d’un marché global de performance (MGP) lancé en 2020, associant conception, réalisation et entretien maintenance. Le marché a été notifié le 14 novembre 2022 à un groupement dont le mandataire est la société Eiffage Construction grands travaux, accompagné notamment de l’agence Viguier en tant que concepteur. La déconstruction du bâti actuel est engagée et la livraison du nouvel immeuble est prévue à la fin du premier semestre de l’année 2027. Son armement complet (agencement des espaces, mobilier, fonctionnement à blanc des prestations nécessaires à l’usage du site) permettra une entrée dans les lieux pour les services au cours du second semestre 2027.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 169 -->
 
 <!-- tableau id=p169-t157 pages=169 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5657,7 +5502,6 @@ Ces crédits couvrent les dépenses de loyers et de charges locatives prévues d
 Ces dépenses se répartissent entre l’administration centrale des ministères sociaux et la DCSTEP de Saint-Pierre et Miquelon.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p170-t113 pages=170 -->
 | Autres dépenses immobilières 2023 | AE | CP |
@@ -5691,7 +5535,6 @@ En 2023, les dépenses d’investissement, à hauteur de 7,4 M€ en AE et 24,4 
 L’action n° 14 couvre les dépenses de communication des services de l’administration sanitaire et sociale. Elles sont effectuées par la Délégation à l’information et à la communication (DICOM) des ministères sociaux.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 <!-- tableau id=p171-t157 pages=171 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5728,7 +5571,6 @@ Une campagne de communication pour valoriser et mieux faire connaître le métie
 En septembre, le ministère a diffusé des messages pour rappeler aux parents et à l’entourage des enfants les bons gestes pour prévenir la diffusion de la bronchiolite.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 Dans le cadre du plan interministériel pour la sécurité des professionnels de santé, une campagne de lutte contre les violences faites aux professionnels de santé a été lancée en décembre. Elle vise à sensibiliser les usagers au changement de comportement en rappelant que toute violence est punie par la loi. Son objectif était également d’inciter les professionnels de santé à porter plainte.
 
@@ -5747,7 +5589,6 @@ En mai, elle a publié et lancé la nouvelle feuille de route du numérique en s
 La 6e Conférence nationale du handicap a été organisée le 26 avril 2023 avec pour objectif de présenter le bilan des politiques publiques engagées pour les personnes en situation de handicap et de fixer les orientations et les moyens de cette politique pour les années à venir. Au-delà des crédits fléchés dédiés à la communication de la Délégation interministérielle à la stratégie nationale pour les troubles du neurodéveloppement (DI-TND), des crédits supplémentaires ont été engagés notamment pour financer des actions de communication notamment lors de la journée mondiale de sensibilisation à l’autisme (2 avril) et pour la réalisation d’une concertation citoyenne visant à enrichir les mesures de la nouvelle stratégie nationale 2023-2027. Un appui en communication a été apporté à la Commission indépendante sur l’inceste et les violences sexuelles faites aux enfants (CIIVISE) au travers de relations presse pour les réunions d’information organisées en région et la réalisation du rapport de la CIIVISE.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 Le reste de la dépense a porté sur des prestations événementielles, graphiques, digitales et vidéos ou encore pour la réalisation d’études.
 
@@ -5783,7 +5624,6 @@ Ces crédits sont portés par la Délégation aux affaires européennes et inter
 L’activité européenne et internationale reflète l’engagement de la DAEI dans un contexte marqué par de nombreux bouleversements (pandémie de la Covid-19, conflit militaire en Ukraine, contestations du multilatéralisme). Ces chocs s’ajoutent aux transformations structurelles du travail, de l’emploi, de la protection sociale engagées sous l’effet des transitions démographique, numérique et climatique. Face à ces défis, la DAEI a œuvré collectivement et sans relâche à porter la voix de la France. Après la Présidence française du Conseil de l’Union européenne en 2022, alors que l’Europe sociale est en plein renouveau et qu’une Union de la Santé s’affirme, l’action de la Délégation s’est jouée en 2023 à de multiples autres moments et dans bien d’autres enceintes, aux Nations Unies - singulièrement à l’Organisation internationale du Travail et à l’Organisation mondiale de la Santé, à l’OCDE, au Conseil de l’Europe, sans compter les relations bilatérales, marquées par une nouvelle dynamique d’accords signés par les ministres et l’intensification de la coopération transfrontalière avec les pays voisins.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p174-t222 pages=174 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5821,7 +5661,6 @@ S’agissant des dépenses d’intervention exécutées sur l’action 15, pour 
 - d’autres contributions volontaires.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 175 -->
 
 <!-- tableau id=p175-t153 pages=175 -->
 - **Titre** : Le tableau suivant détaille l’ensemble des dépenses d’intervention effectuées en 2023, par bénéficiaire et par action :
@@ -5863,7 +5702,6 @@ L’action 16 regroupe les dépenses de production de statistiques, études et r
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, les crédits de la LFI ont été complétés par des mouvements entrants à hauteur de 0,5 M€ en AE et 0,9 M€ en CP ainsi que par des crédits de fonds de concours à hauteur de 2,2 M€ en AE et 3,8 M€ en CP.
 
@@ -5902,7 +5740,6 @@ En administration centrale, ces dépenses ont concerné :
 La valorisation de l’ensemble de ces travaux (publications, diffusion, colloques, séminaires) mais aussi l’administration du site internet de la DREES ont été financées à hauteur de 0,6 M€ en AE et CP. La DREES diffuse gratuitement toutes ses publications et ses données sur son site internet pour améliorer l’accès à ses productions dans une optique open data.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 ##### 3 - Informatique : 2,6 M€ en AE et 3,3 M€ en CP
 
@@ -5936,7 +5773,6 @@ En 2023, en administration centrale, les dépenses d’intervention s’élevaie
 Cette action recouvre la subvention pour charges de service public versée aux agences régionales de santé (ARS).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p178-t157 pages=178 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5974,7 +5810,6 @@ Au regard de l’instruction du 20 décembre 2023 de la Direction générale des
 Constitués des personnels mettant en œuvre les politiques sociales et de santé, les effectifs de l’action 18 s’élèvent à 3 081 ETPT annuels, soit 60,8 % des emplois consommés en 2023.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 <!-- tableau id=p179-t157 pages=179 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6012,7 +5847,6 @@ Constitués des personnels mettant en œuvre les politiques pour les droits des 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p180-t167 pages=180 -->
 - **Titre** : ACTION 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement
@@ -6049,7 +5883,6 @@ Constitués des personnels mettant en œuvre les politiques de la ville, du loge
 Constitués des personnels transversaux et de soutien, les effectifs de l’action 22 s’élèvent à 1 003 ETPT annuels, soit 19,8 % des emplois consommés en 2023.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 181 -->
 
 <!-- tableau id=p181-t157 pages=181 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6094,7 +5927,6 @@ Cette action regroupe l’ensemble des dépenses de personnel, hors masse salari
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
 La consommation hors titre 2 constatée en 2023 sur l’action 23 s’élève donc à 21 439 853 € en AE et 20 188 579 € en CP.
 
@@ -6133,7 +5965,6 @@ Les crédits consommés s’élèvent en 2023 à 15,1 M€ en AE et 14,1 M€ en
 - le paiement des gratifications des étudiants de l’enseignement supérieur accueillis en stage en administration centrale : 0,3 M€ en AE et CP.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 183 -->
 
 ##### Accompagnement à la gestion des RH
 
@@ -6167,7 +5998,6 @@ L’action n° 26 « Formations à des métiers de la santé et du soin », cré
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES D’INTERVENTION
 
@@ -6176,7 +6006,6 @@ En 2023, les dépenses d’intervention s’élèvent à 1 297 747 € en AE et 
 En 2023, le financement de la revalorisation salariale des agents et salariés exerçant dans les instituts de formation paramédicale et de sage-femmes publics et privés de la Martinique et de la Guadeloupe (conventions à hauteur de 0,37 M€ en AE et CP) a pu être obtenu dans le cadre de la campagne de reports des crédits de 2022 à 2023 en raison du retard pris en 2022 dans la signature des conventions des deux régions précitées.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 185 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6211,7 +6040,6 @@ En 2023, le financement de la revalorisation salariale des agents et salariés e
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -6249,7 +6077,6 @@ Le schéma négatif de -105 ETP s’explique par une contraction entre le schém
 De même, la réalisation tient compte du départ des 167 ETP restants pour accompagner la crise sanitaire, et d’un solde de recrutements s’élevant à +30 ETP. Sur l’évolution des ETPT : En exécution, le plafond d’emplois des ARS est sous-exécuté à hauteur de 102 ETPT. Cela représente un niveau de consommation du plafond d’emplois de presque 99 %, soit une quasi-saturation et, surtout, l’atteinte de la cible CPOM. La non-saturation s’explique principalement par une vacance frictionnelle liée aux mouvements de personnel et également par quelques difficultés de recrutements portant sur des emplois spécifiques et certains territoires moins attractifs.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 ## Opérateurs
 
@@ -6272,7 +6099,6 @@ Les agences régionales de santé (ARS) pilotent la politique sanitaire et médi
 En parallèle, les parties des Projets régionaux de santé (PRS) relatives à l’offre de prévention, de soins et d’accompagnement (schéma régional de santé) et aux populations précaires (programme régional d’accès à la prévention et aux soins des plus démunis - PRAPS) ont été renouvelées pour une durée de 5 ans. Ce renouvellement a donné lieu, dans chaque ARS, à un travail approfondi de concertation avec l’ensemble des acteurs des territoires, les élus, les professionnels de santé, les représentants des usagers, les autres services de l’État concernés et les préfets, entre la phase d’évaluation du précédent PRS à l’été 2022 et l’élaboration des nouveaux PRS tout au long de l’année 2023. Ces travaux, auxquels ont fortement contribué les instances de démocratie en santé (conférence régionale de la santé et de l’autonomie-CRSA, conseil territorial de santé-CTS notamment), ont en partie rejoint ceux réalisés dans le cadre du CNR, et se sont enrichis mutuellement.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLR – RAP – Budget général / Budget annexe -->
 
 Le travail partenarial avec les acteurs des territoires se concrétise aussi par la signature continue de nouveaux Contrats locaux de santé (CLS) avec les communes ou leurs groupements, souvent sur des volets de prévention ou de santé environnement mais de plus en plus aussi sur l’accès aux soins. Le taux de couverture de la population par un CLS progresse fortement depuis quelques années : 42 millions de personnes sont aujourd’hui couvertes par un CLS signé ou à venir, soit 62 % de la population française contre 42 % en 2019, témoignant ainsi du dynamisme de la politique contractuelle portée par les ARS avec les collectivités.
 
@@ -6283,7 +6109,6 @@ Au-delà de l’effort d’investissement, les ARS se sont fortement attachées 
 Au-delà du fonds d’urgence, l’année 2023 a été marquée par la préparation des « 50 000 solutions » qui seront proposées aux enfants et aux adultes en situation de handicap entre 2024 et 2030. Cette mesure portée par le Comité interministériel du handicap (CIH), et pilotée par la CNSA,s’appuie sur une forte déconcentration des solutions à proposer, qui repose sur les ARS en collaboration étroite avec les Conseils départementaux (méthodologie concertée, diagnostics territoriaux partagés, travail avec les partenaires locaux de droit commun – école, transports, logement, … -, travail avec les associations d’usagers). Par ailleurs, les ARS ont poursuivi la campagne exceptionnelle d’inspection et de contrôle des EHPAD lancée en 2022 à la suite de l’affaire « Orpéa » et sont en ligne avec l’objectif d’avoir contrôlé l’ensemble des 7 500 EHPAD du territoire à la fin de l’année 2024.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 189 -->
 
 En matière de prévention, les ARS ont mené en 2023 deux nouvelles campagnes nationales : celle sur la prévention de la bronchiolite par l’administration du Nirsévimab chez les nourrissons, qui a connu une très forte adhésion ; celle sur la prévention des infections à papillomavirus, par la vaccination des collégiens en classe de 5e qui semble remporter à ce stade un moindre succès malgré un déploiement important en relation avec les rectorats. Les campagnes de vaccination contre le Covid-19, parfois en concomitance avec la grippe, se sont aussi poursuivies et demandent un travail permanent d’information et de sensibilisation de la population pour éviter la maladie et, parfois, sauver des vies. L’année 2023 a aussi été consacrée à préparer le cadre de « Mon bilan prévention » avec l’assurance-maladie et les professionnels de santé, pour un déploiement en 2024. En ce qui concerne la veille et la sécurité sanitaire, l’ensemble des ARS a engagé, dans le cadre de la réforme des vigilances relatives aux produits de santé achevée en 2023, la définition d’un schéma d’organisation territoriale des missions d’addictovigilance, d’hémovigilance, de matériovigilance, de pharmacovigilance et de réactovigilance. Ces missions sont coordonnées dans le cadre du réseau régional de vigilances et d’appui (RRéVA) animé par chaque agence. D’autre part, le nouveau dispositif ORSAN (organisation de la réponse du système de santé en situations sanitaires exceptionnelles) a été mis en place par toutes les ARS. Enfin, les directeurs généraux des ARS bénéficient depuis le 7 avril 2023 d’un droit de dérogation sur leur champ de compétence, identique à celui qui existait déjà pour les préfets depuis 2020. Ce droit de dérogation a déjà permis de débloquer une vingtaine de situations locales, au motif de l’intérêt général pour la santé des populations. Comme pour les préfets, ce droit reste cependant assez contraint et un travail juridique doit être poursuivi pour donner encore plus de latitude aux territoires.
 
@@ -6300,7 +6125,6 @@ Le Conseil national de pilotage des ARS (CNP) occupe une place essentielle dans 
 Les CPOM de troisième génération (2019-2023) sont arrivés à échéance. Les nouveaux CPOM portant sur la période 2024-2028 sont élaborés avec les ARS et avec les directions centrales des ministères de la santé et des solidarités, dans une perspective de cohérence avec les priorités du Conseil national de la refondation (CNR) et des politiques prioritaires du gouvernement (PPG), ainsi qu’avec la nouvelle stratégie nationale de santé et les projets régionaux de santé des ARS.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 Les CPOM intègrent des objectifs et des indicateurs dont la cible régionale est coconstruite avec les ARS pour en faire un outil de pilotage régional. Ils prennent en compte les particularités régionales via l’introduction d’indicateurs spécifiques régionaux proposés par les ARS. Ils sont pilotés via le système d’information « 6PO » qui permet également le suivi des programmes nationaux et des projets régionaux de santé.
 
@@ -6317,7 +6141,6 @@ Les nouveaux projets de SPSI de 3e génération (2024-2028) en cours d’élabor
 La circulaire du Premier ministre datée du 13 novembre 2020 relative à la gestion des nouvelles mobilités de l’État, élargit le champ de la fonction transport à la notion de mobilités, incluant les aspects durables, trajets domicile-travail compris, (covoiturage, déplacements à vélo…) établis au travers de Plans de mobilités déclinés localement par site. La sécurité routière est intégrée pour maîtriser le risque routier professionnel, en tenant compte des déplacements actifs encouragés au titre de la sobriété énergétique. En matière d’achats de véhicules, le seuil de 50 % de véhicules à faibles émissions (véhicules électriques ou hybrides rechargeables) lors du renouvellement annuel doit être respecté. La gouvernance dédiée à la mobilité repose sur la mise en place d’un référent mobilité ministériel, sous l’égide du secrétaire général de chaque ministère, et de référents mobilité dans chaque établissement public dont le parc automobile est supérieur à 100 véhicules. Le référent mobilité des ministères sociaux a souhaité que chaque ARS puisse disposer d’un référent mobilité, même si leur parc est inférieur à 100 véhicules.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 ##### Mutualisation des achats
 
@@ -6372,7 +6195,6 @@ Sur 2023, le CRN CP a réalisé 6 achats groupés (deux achats d’abonnements, 
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Les 11,9 M€ d’écart entre la LFI et l’exécution de la subvention pour charges de service public du programme 124 s’expliquent, comme chaque année, par le gel de la réserve de précaution (6,5 M€) et de crédits destinés aux systèmes d’informations mutualisés des ARS gérés par un service à compétence nationale mutualisant ainsi les compétences en systèmes d’information (9,2 M€), soit un total de -15,7 M€.
 
@@ -6389,7 +6211,6 @@ Le programme 157 « handicap et dépendance » finance deux dispositifs d’inte
 - le dispositif « emplois accompagnés » qui permet l’accompagnement vers et dans l’emploi ordinaire des travailleurs reconnus handicapés au moyen d’un dispositif qui combine un accompagnement médicosocial et un accompagnement à visée d’insertion professionnelle des travailleurs handicapés ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 - une partie des Centres Régionaux d’études, d’actions et d’informations en faveur des personnes en situation de vulnérabilité (CREAI).
 
@@ -6426,7 +6247,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p194-t141 pages=194 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6471,7 +6291,6 @@ Enfin le montant des transferts indiqué dans le tableau des financements ne se 
 Le niveau de la trésorerie des ARS indiqué supra intègre les montants de trésorerie totaux, y compris ceux constitués avant l’exercice 2023, alors que le tableau de l’équilibre financier ne s’attache qu’au seul exercice 2023.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 <!-- tableau id=p195-t154 pages=195 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6526,7 +6345,6 @@ Le niveau de la trésorerie des ARS indiqué supra intègre les montants de tré
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p196-t141 pages=196 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6566,7 +6384,6 @@ Le niveau de la trésorerie des ARS indiqué supra intègre les montants de tré
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 En complément du tableau des dépenses par destinations :
 

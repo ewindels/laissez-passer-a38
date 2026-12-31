@@ -102,7 +102,6 @@ Pour le premier degré (1ère partie), des progrès avérés ont été constaté
 -la lutte contre le cancer (chapitre II), dont le pilotage a été largement renforcé ;
 
 <!-- p. 4 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 -les juridictions administratives (chapitre III), dont la gestion a été sensiblement améliorée ;
 
@@ -159,7 +158,6 @@ le maintien ne se justifie plus ;
 (chapitre IV), dont la réforme risque d’être tronquée.
 
 <!-- p. 6 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Les magistrats, conseillers maîtres en service extraordinaire, rapporteurs extérieurs1 et experts2 dont les noms suivent ont effectué les contrôles sur lesquels le présent rapport (tome II) est fondé.
 
@@ -202,7 +200,6 @@ En 2011, plus précisément, sur les 772 recommandations ayant donné lieu à un
 [^3]: 3 Programme n° 164 « Cour des comptes et autres juridictions financières », relevant de la mission budgétaire « conseil et contrôle de l’Etat » rattachée au Premier ministre.
 
 <!-- p. 8 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Passé de 73 % en 2009 à 71 % en 2010, le taux remonte à 72,5 %, en
 
@@ -259,7 +256,6 @@ L’examen des suites données aux recommandations de la Cour a permis de consta
 ##### La Cour recommandait que le concours prévu pour l’intégration des inspecteurs de l’académie de Paris dans le corps des inspecteurs d’académie-inspecteurs pédagogiques régionaux ne soit pas réduit à une simple formalité. Elle préconisait également qu’une formation approfondie, suivie d’une validation, soit organisée à leur intention.
 
 <!-- p. 11 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Un décret du 26 octobre 2009 a supprimé les emplois d’inspecteur d’académie de Paris à compter du 29 octobre 2011. Le ministère de l’éducation nationale avait donc deux ans pour le mettre en œuvre.
 
@@ -314,7 +310,6 @@ Au total, la Cour prend acte du fait que le ministère a supprimé les emplois d
 Toutefois, l’ensemble des inspecteurs de l’académie de Paris admis aux concours de recrutement sur titres a suivi la même formation que tous les autres inspecteurs d’académie-inspecteurs pédagogiques régionaux stagiaires, avec une alternance pendant une année entre des temps de formation à l’école supérieure de l’éducation nationale (ESEN) et des temps d’activité en académie, Or certains d’entre eux n’avaient ni les compétences professionnelles, ni l’expérience préalable indispensable pour remplir certaines des missions dévolues aux inspecteurs pédagogiques régionaux. Pour autant, aucune formation spécifique n’a été organisée pour eux.
 
 <!-- p. 13 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ## II - La cessation de fonctions de six inspecteurs de
 
@@ -358,7 +353,6 @@ Conformément aux recommandations de la Cour, le ministère de l’éducation na
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE L’EDUCATION NATIONALE,
 
@@ -399,7 +393,6 @@ Ainsi, les lauréats du concours sur titres ont bénéficié de cette évolution
 Ces actions ont été prolongées par des rencontres particulières en académie et l'accompagnement par un tuteur. Il en est résulté, localement, une individualisation du parcours de formation de nature à mettre en évidence les situations professionnelles requérant une concentration de l'effort de formation, nonobstant la circonstance que, comme le relève d'ailleurs le projet d'insertion que vous m'avez communiqué, la spécialité « administration et vie scolaire » dans laquelle les concours sur titres ont été organisés de 2009 à 2011 est « accessible à des personnes ne disposant pas de compétences particulières dans une discipline d'enseignement ».
 
 <!-- p. 18 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En ce qui concerne, ensuite, la recommandation visant à ce que l'administration s'assure, à l'avenir, de la réalité du service fait par les anciens inspecteurs de l'académie de Paris recrutés et titularisés dans le corps des inspecteurs d'académie, inspecteurs pédagogiques régionaux à l'issue des concours sur titres organisés entre 2009 et 2011, là encore, elle reflète la pratique déjà mise en œuvre par l'administration.
 
@@ -454,7 +447,6 @@ D’autre part, la gestion de l’INCA avait été plus spécifiquement analysé
 [^5]: 5 Selon l’Institut national de veille sanitaire, le cancer est depuis 2004 la première cause (à hauteur de 30 % en 2010) de décès en France. 6 La mise en œuvre du plan cancer, juin 2008, 177 pages. 7 L’Institut national du cancer : une remise en ordre à parfaire, rapport public annuel 2009, pp 107-124.
 
 <!-- p. 21 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Depuis lors, l’Etat a mis en œuvre un nouveau Plan cancer qui couvre la période 2009-2013 et a signé un contrat d’objectifs et de performance pour les années 2011-2014 avec l’INCA.
 
@@ -513,7 +505,6 @@ Les données publiées par l'INCA ou communiquées par la direction générale d
 Un renforcement des dispositifs de suivi épidémiologiques est mis en œuvre comme l’avait souhaité la Cour. Elle avait préconisé la transmission obligatoire des données épidémiologiques par les établissements et les professionnels, avec sanctions en cas de manquement. La phase pilote pour la mise en œuvre de la déclaration obligatoire des mésothéliomes a été lancée par l’Institut national de veille sanitaire (InVS) dans six régions en janvier 2011, son déploiement national étant prévu au deuxième semestre 2011, après publication des textes réglementaires.
 
 <!-- p. 23 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 En ce qui concerne l’amélioration souhaitée de la collecte de données épidémiologiques, notamment des certificats de décès nominatifs aux registres du cancer, le délai de production a été réduit d’une année pour les trois-quarts des registres (19 registres sur 26 mi-2011)9.
 
@@ -548,7 +539,6 @@ Comme la Cour l’avait préconisé, la stratégie de dépistage organisé est p
 Pour évaluer régulièrement les nouveaux tests et moyens de dépistage, notamment pour le dépistage du cancer colorectal, un rapport comparatif des tests au gaïac et des tests immunologiques a été finalisé, avec retard, en 2011. De façon à assurer le strict respect des cahiers des charges relatifs à la réalisation des dépistages du cancer colorectal, un guide d’organisation et de procédures a été diffusé aux centres de lecture des tests de détection de sang dans les selles.
 
 <!-- p. 25 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour le dépistage organisé du cancer du sein, la dématérialisation de la transmission et de l’archivage des données a été reportée dans l’attente de la mise aux normes, nouvelles, de contrôle de qualité des mammographes. La formation des radiologues aux techniques numériques se poursuit. Pour ce qui est de l’examen de l’opportunité de mettre un terme au remboursement du dépistage individuel du cancer du sein dans la tranche d’âge concernée par le dépistage organisé, un rapport de la Haute autorité de santé (HAS), saisie dès 2008, est attendu fin 2011.
 
@@ -579,7 +569,6 @@ Afin de faciliter le diagnostic et la surveillance des cancers, l'augmentation d
 [^11]: 11 Un biomarqueur peut notamment être une protéine recherchée dans le sang, dont la présence permet de confirmer le diagnostic, voire d’orienter la thérapie.
 
 <!-- p. 27 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En revanche, le réexamen, qui devrait être à la hausse, des seuils d’agrément de soins en cancérologie n’est pas prévu avant fin 2012. Cette procédure d’agrément en fonction de la composition des équipes soignantes et de seuils d’activité a été l’une des innovations majeures du plan précédent, dans une perspective de qualité et de sécurité des soins. Elle a d’ores et déjà entraîné des réorganisations de grande ampleur : le nombre d’établissements autorisés à traiter les malades du cancer a été réduit à 881, un quart de ceux qui en traitaient en 2008 n'ayant pas reçu d’autorisation. Pour autant, dans certains établissements autorisés les seuils minima d’activité ne sont pas atteints, en particulier dans le domaine de la chirurgie du cancer où ils avaient pourtant été fixés relativement bas.
 
@@ -610,7 +599,6 @@ A la suite de la recommandation d’accompagner tout plan de santé publique d�
 Le dispositif de suivi des taux de réalisation adopté par le comité de pilotage du plan cancer en juin 2011 est plus partiel encore. Six mesures et dix indicateurs « phares » ont été désignés. Certains risquent d’être peu ou tardivement éclairants : ainsi, pour le dépistage des cancers du sein et du cancer colorectal, suivre la croissance du taux de participation pourrait n’être plus suffisant à l’heure où se font jour des interrogations grandissantes sur les risques résultant de surdiagnostics. Toutefois, des indicateurs de prévalence ont été inclus, qui constituent des 12 Cf. ministère de l’enseignement supérieur et de la recherche, ministère du travail, de l’emploi et de la santé, Plan cancer 2009-2013, 3ème rapport d’étape au Président de la République, juin 2011, 132 pages. 13 Le résultat peut être évalué en termes, notamment, d’impact sur l’état de santé et la longévité du patient, notamment en gain de « déficience ajustée par année de survie », mais ces données ne peuvent être collectées et analysées qu’à moyen et long termes.
 
 <!-- p. 29 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 indicateurs de résultats intermédiaires: ainsi le 3ème rapport semestriel de juin 2011 a-t-il noté que, « avec 33,6 % de fumeurs en 2010, la France est encore loin de l'objectif général du Plan cancer ciblant une réduction de la prévalence du tabagisme de 30 % à 20 % »14.
 
@@ -653,7 +641,6 @@ L’articulation entre l’INCA et l’INSERM n’a été également précisée 
 De fait, l’INSERM s’est vu finalement attribuer 19,7 M€ de crédits supplémentaires en 2011, dont le plan cancer avait initialement prévu l’affectation à l’INCA. Il est désormais chargé de la formation des chercheurs et des médecins par la recherche, des équipements stratégiques pour les laboratoires de cancérologie, et des coopérations scientifiques.
 
 <!-- p. 31 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’INCA garde seulement la responsabilité des appels à projets destinés à la communauté scientifique pour lesquels il dispose d’une enveloppe de 40 M€.
 
@@ -688,7 +675,6 @@ Malgré les difficultés rencontrées en ce domaine par l’INCA en l’absence 
 [^17]: 17 Ces audits ont fait apparaître des dysfonctionnements majeurs dans un seul cas auquel l’INCA a tardivement donné suite lors de l’enquête de la Cour.
 
 <!-- p. 33 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### ______________________ CONCLUSION _____________________
 
@@ -715,7 +701,6 @@ Dans le prolongement de cette enquête et de celle qu’elle avait réalisée en
 <!-- /sommaire -->
 
 <!-- p. 35 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA
 
@@ -754,7 +739,6 @@ Sur la pertinence d'une stratégie s'appuyant sur des référentiels régionaux,
 Je partage pleinement vos remarques sur l'amélioration de la gestion de l'INCa depuis 2009 avec la construction d'un dispositif de gestion des emplois (grille de classification, référentiel de compétences, parcours de professionnalisation), la mise en place du contrôle interne comptable, la refonte des circuits et des procédures et l'élaboration du projet d'établissement en cours de finalisation.
 
 <!-- p. 37 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 S'agissant du retard pris dans l'élaboration du contrat d'objectifs et de performance (COP), dans la structuration des relations avec les agences régionales de santé (ARS) et dans l'articulation avec l'INSERM, je souhaiterais apporter quelques nuances en vous rappelant que la création des ARS est récente (1er avril 2010) et que l'exercice 2011 constitue la première année « pleine » pour les agences. Dès la création des ARS, des contrats pluriannuels d'objectifs et de moyens ont été élaborés afin de définir les orientations stratégiques au niveau régional. La structuration des relations entre l'INCa et les ARS a été amorcée dès la création des agences en 2010. En parallèle, le contrat d'objectifs et de performance a été construit sur la période 2011-2014 afin d'orienter les actions stratégiques de l'INCa en 2014 et d'anticiper l'achèvement du Plan Cancer fin 2013.
 
@@ -799,7 +783,6 @@ Je n’ai pas d’observations à apporter à ce rapport qui m’apparaît fidè
 Je peux, en tout état de cause, vous assurer de mon engagement et de celui des équipes de l’INCa pour continuer à mettre en œuvre les recommandations de la Cour et répondre à l’enjeu essentiel pour tous nos concitoyens que représente la promotion de la politique de lutte contre le cancer.
 
 <!-- p. 41 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT-DIRECTEUR GENERAL DE L’INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE
 
@@ -818,7 +801,6 @@ DE VEILLE SANITAIRE (INVS)
 A la lecture de l'insertion intitulée« La lutte contre le cancer » destiné à figurer dans le prochain rapport public annuel de la Cour des comptes, je n'ai pas de remarques particulières à formuler sur ce document.
 
 <!-- p. 43 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 REPONSE DU DIRECTEUR GENERAL DE LA CAISSE NATIONALE
 
@@ -861,7 +843,6 @@ A l’issue d’un nouveau contrôle mené en 2010 et début 2011, la Cour a con
 [^18]: 18 Depuis la mise en place de la loi organique sur les lois de finances (LOLF) en 2006, le budget du Conseil d’Etat et des juridictions administratives a été rattaché au Premier ministre - programme 165 « Conseil d’Etat et juridictions administratives » - et il ne relève plus du ministère de la justice.
 
 <!-- p. 45 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Au cours de la décennie 2000-2010, les juridictions administratives ont, dans un contexte de progression constante du volume du contentieux, (6 % en moyenne par an), ramené à onze mois en moyenne le délai de traitement des dossiers que ce soit dans les cours administratives d’appel ou dans les tribunaux administratifs.
 
@@ -904,7 +885,6 @@ A cela s’ajoute la mise en place d’outils pour s’assurer de la sécurité 
 Les juridictions administratives ont développé, depuis une quinzaine d’années, une organisation informatique qui a permis d’améliorer à la fois la productivité des rapporteurs, le suivi des dossiers, la production de statistiques, ainsi que, plus généralement, la qualité du service rendu aux usagers.
 
 <!-- p. 47 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le déploiement d’ARAMIS, logiciel informatique intégrant la chaîne de traitement des dossiers, devrait permettre de franchir une étape supplémentaire et d’accélérer la généralisation de la dématérialisation des procédures et des méthodes de travail.
 
@@ -951,7 +931,6 @@ L’effort réel en vue de résorber les stocks anciens doit être poursuivi, m�
 Les améliorations constatées  résultent, certes, d’un renforcement des effectifs et des autres moyens, mais il n’aurait pu, à lui seul, permettre de faire face à l’accroissement et à la complexité croissante des contentieux.
 
 <!-- p. 49 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Une politique dynamique des ressources humaines, la qualité  du dialogue de gestion, la pertinence des outils informatiques et statistiques ont contribué à ce redressement, qui s’est appuyé également sur une modernisation des procédures. Cette évolution a aussi été portée par une volonté collective.
 
@@ -976,7 +955,6 @@ Enfin, au-delà des juridictions administratives, comme le rappelle fréquemment
 <!-- /sommaire -->
 
 <!-- p. 51 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 REPONSE DU PREMIER MINISTRE
 
@@ -1005,7 +983,6 @@ Enfin, conscient de la nécessité de poursuivre la réduction des délais de ju
 Vos autres recommandations n'appellent aucune observation de ma part.
 
 <!-- p. 53 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 REPONSE DU VICE-PRESIDENT DU CONSEIL D’ETAT
 
@@ -1034,7 +1011,6 @@ La loi du 10 juillet 2000 avait reconnu au Conseil des ventes volontaires de meu
 Le silence des textes avait conduit le Conseil à considérer que sa gestion relevait du droit public, notamment qu’il pouvait recruter des agents de statut public, bien que la plus grande partie de son personnel soit soumise au droit privé et à une convention collective.
 
 <!-- p. 55 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Le Conseil des ventes volontaires de meubles aux enchères publiques ne disposait par ailleurs d’aucun des attributs d’une autorité régulatrice, que ce soit un pouvoir de contrôle ou un pouvoir normatif.
 
@@ -1083,7 +1059,6 @@ Pour exercer ses missions, le Conseil perçoit une cotisation professionnelle ac
 Sous le régime de la loi de 2000, il en fixait lui-même le taux. Il avait ainsi pu se constituer des excédents significatifs, que des ajustements à la baisse opérés depuis 2005 n’avaient pas suffi à résorber.
 
 <!-- p. 57 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les fonds propres du Conseil atteignaient, fin 2009, 3,4 M€ et représentaient prés de deux ans de charges de fonctionnement.
 
@@ -1126,7 +1101,6 @@ Il lui reste maintenant, pour parvenir à exercer une véritable mission de rég
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 REPONSE DU GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
@@ -1147,7 +1121,6 @@ DU GOUVERNEMENT
 Cette insertion n’appelle aucune observation particulière de ma part.
 
 <!-- p. 62 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 REPONSE DE LA PRESIDENTE DU CONSEIL DES VENTES VOLONTAIRES DE MEUBLES AUX ENCHERES PUBLIQUES
 
@@ -1172,7 +1145,6 @@ Par ailleurs, le coût unitaire élevé du contrat de transition professionnelle
 [^21]: 21 140 000 personnes en 2009 (dont 15 000 contrats de transition professionnelle (CTP)) et 110 000 en 2010 (dont 17 000 CTP) ont adhéré à ces parcours de reclassement d'une durée maximale de 12 mois, proposés à tous les salariés visés par un licenciement économique dans une entreprise de moins de 1000 salariés, ou en situation de redressement/liquidation judiciaire, assurant un revenu brut indemnisé de 80 % du salaire de référence antérieur, moyennant l'abandon de l'équivalent de deux mois de l'indemnité de préavis. 22 Le coût moyen consolidé pour l'Etat d'un parcours de contrat de transition professionnelle s'est élevé à 8 000 €.
 
 <!-- p. 64 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 La Cour préconisait donc :
 
@@ -1217,7 +1189,6 @@ En portant la contribution des salariés au financement du dispositif de deux à
 [^23]: 23 Le versement des allocations au titre de l'allocation d’aide au retour à l’emploi débute à l'issue de la durée de préavis, d'un délai d'attente de 7 jours et d'un différé d'indemnisation lié aux congés non pris indemnisés par l'employeur, ainsi qu'au montant des indemnités de rupture qui excède le niveau des indemnités légales.
 
 <!-- p. 66 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ## II - Un opérateur unique : Pôle emploi
 
@@ -1256,7 +1227,6 @@ Les partenaires sociaux ont accepté un surcoût annuel pour l’Unédic de 150 
 [^25]: 25 Un arrêté du 1er septembre 2011 précise que le contrat de sécurisation professionnelle peut être conclu avec la société de gestion du contrat de transition professionnelle (SGCTP) sur les sept bassins initiaux d'expérimentation du contrat de transition professionnelle dans l'attente de la mise en œuvre des marchés que Pôle emploi va conclure avec certains opérateurs de placement.
 
 <!-- p. 68 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 L’Etat, qui contribuait pour près de 40 % au financement de l’allocation versée aux bénéficiaires du contrat de transition professionnelle, ne participera pas aux revenus des titulaires du nouveau contrat, sauf pour les salariés entrés avec une ancienneté comprise entre un et deux ans. Il a accepté de prendre en charge la moitié du surcoût, par rapport à l'indemnisation au niveau de l'allocation d’aide au retour à l’emploi, que représente l'allocation versée au titre du nouveau contrat à cette catégorie de bénéficiaires.
 
@@ -1300,7 +1270,6 @@ En conséquence, la Cour renouvelle les trois recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI ET
 
@@ -1361,7 +1330,6 @@ La Nouvelle-Calédonie comprend une population d’environ 246 000 habitants, co
 La loi organique modifiée du 19 mars 1999 relative à la Nouvelle-Calédonie précise que le dispositif législatif et réglementaire régissant l’intercommunalité locale  relève toujours de la compétence de l’Etat. Pour autant, le code général des collectivités territoriales n’est pas applicable en Nouvelle-Calédonie et le territoire possède son propre code des communes. Ce dernier a peu évolué ces dernières années. Seule est prévue la formule du syndicat ou du syndicat mixte pour organiser la coopération intercommunale, et les syndicats ne disposent ni d’une fiscalité propre, ni d’une dotation d’intercommunalité. Par ailleurs, les textes en vigueur ne prévoient pas les modalités des transferts de compétences pour le personnel, le patrimoine ou les contrats.
 
 <!-- p. 75 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 S’agissant du grand Nouméa, même si une réorganisation des
 
@@ -1410,7 +1378,6 @@ Le syndicat est désormais plus vigilant sur l’application des règles relativ
 [^27]: 27 « L’intercommunalité en France », rapport public thématique, novembre 2005. « Bilan d’étape de l’intercommunalité en France », rapport public annuel 2009, tome 2, chapitre 3, p. 213.
 
 <!-- p. 77 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ## II - Des progrès à poursuivre en matière de gestion
 
@@ -1471,7 +1438,6 @@ Dans ces conditions, pour faciliter le développement de ce mode de gestion publ
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE L’INTERIEUR, DES COLLECTIVITES
 
@@ -1502,7 +1468,6 @@ DU GOUVERNEMENT
 J’ai l’honneur de vous faire savoir que cette insertion n’appelle pas d’observation de ma part.
 
 <!-- p. 82 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT DU SYNDICAT INTERCOMMUNAL
 
@@ -1559,7 +1524,6 @@ Elle a recommandé, en particulier, de clarifier la définition des dépenses fi
 [^28]: 28 La création de dépenses fiscales se traduit, en effet, dans les comptes de l’Etat, par une diminution du produit des impôts et non par une augmentation des dépenses.
 
 <!-- p. 86 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 L’examen des suites données à ces recommandations montre que certaines d’entre elles ont été suivies d’effets. Les lois de finances votées en 2011 incluent de nouvelles mesures de réduction du coût des dépenses fiscales. La définition qui en est donnée dans le rapport annexé au projet de loi de finances pour 2012 est plus précise. Un rapport présentant une évaluation de nombreux dispositifs a été publié.
 
@@ -1602,7 +1566,6 @@ Constatant que figurent seulement sur cette liste les dispositifs se traduisant 
 [^29]: 29 Par exemple, sur le classement des mesures de réduction des taux de TVA. 30 Il était de 75 Md€ en 2009. Sa diminution en 2010 tient à deux dispositifs, le régime d’intégration fiscale et celui des sociétés mères et filiales, dont les coûts (respectivement 15 et 23 Md€ en 2010) évoluent comme le produit de l’impôt sur les sociétés.
 
 <!-- p. 88 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ### B - Un progrès réel dans la loi de finances pour 2012,
 
@@ -1641,7 +1604,6 @@ La norme de référence relative aux mutations à titre gratuit n’est pas clai
 Les dispositions fiscales qui résultent de la qualification juridique de certaines opérations (exclusion des contrats d’assurance vie des successions) ou d’obligations internationales (exonération des carburants pour avions au titre de la taxe intérieure de consommation sur les produits énergétiques) sont considérées comme relevant de la norme de référence.
 
 <!-- p. 90 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Une approche plus économique conduirait, cependant, à les classer parmi les mesures dérogatoires32.
 
@@ -1680,7 +1642,6 @@ La fiche de présentation de chaque mesure fiscale dans le rapport annexé au PL
 Les documents budgétaires ne permettent donc pas de mesurer l’importance des changements de méthode intervenus à l’occasion du PLF pour 2012. Les informations apportées par l’administration montrent cependant que la méthode retenue a été modifiée pour cinq mesures, ce qui a conduit à relever de 0,7 Md€ le coût total des dépenses fiscales (pour 2010 et, par effet de base, pour les années ultérieures). Ces modifications résultent des travaux du comité d’évaluation des dépenses fiscales et des observations de la Cour sur le chiffrage de la prime pour l’emploi (relevé de 0,3 Md€).
 
 <!-- p. 92 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Selon le rapport annexé au projet de loi de finances pour 2012, la fiabilité du chiffrage est « bonne » ou « très bonne » pour 50 % des dépenses fiscales. Pour l’autre moitié, soit le coût affiché est un « ordre de grandeur », soit aucune estimation n’est donnée. Ces deux dernières catégories représentaient 54 % des dépenses fiscales dans le PLF pour 2006 (en nombre de mesures35).
 
@@ -1721,7 +1682,6 @@ Le plan de relance a eu un impact très important sur le coût du crédit d’im
 [^37]: 37 Parmi les mesures annoncées relatives à des dépenses fiscales (nouveau « coup de rabot », suppression du dispositif « Scellier », recentrage des prêts à taux zéro, notamment), la seule qui a un impact en 2012 est la hausse de la TVA de 5,5 à 7 % sur les produits pour lesquels l’application du taux réduit figure sur la liste des dépenses fiscales annexée au PLF (le taux a aussi été remonté sur des produits n’y figurant pas). 38 Les autres dépenses fiscales relevant du plan de relance ont un coût très faible après 2009.
 
 <!-- p. 94 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 D’après les rapports sur les prélèvements obligatoires annexés aux PLF, le plan de relance a augmenté le coût du CIR de 3,8 Md€ en 2009 et de 1,8 Md€ en 2010, puis le diminuerait de 1,5 Md€ en 2011 et 2,2 Md€ en 2012.
 
@@ -1775,7 +1735,6 @@ Le recensement de tels dispositifs suppose toutefois de fixer d’autres normes 
 [^41]: 41 0,8 Md€ en 2011 puis 3,2 Md€ en 2012. 42 Soit 3,0 % selon les prévisions de la Commission européenne. 43 3,4 Md€ en 2011, puis 4,5 en 2012 et 3,0 en 2013. 44 2,6 Md€ en 2011, puis 1,3 en 2012 et 2,0 en 2013.
 
 <!-- p. 96 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 A titre seulement indicatif, et sans se prononcer sur ce que pourraient être de nouvelles normes de référence, les dispositifs suivants, dont la modification a un impact budgétaire en 2011 ou 2012, ont été retenus dans le présent rapport : reports, en avant et en arrière, des déficits des entreprises ; abattement dérogatoire pour durée de détention sur les plus-values immobilières ; quote-part pour frais et charges appliquée aux dividendes et aux plus-values de long terme sur les titres de participation ; réduction des droits de donation ; seuil de cession pour l’imposition des plus-values de cession de valeurs mobilières ; taux réduit de TVA sur les offres dites « triple play ».
 
@@ -1816,7 +1775,6 @@ Elle rappelle enfin que la portée des règles d’encadrement des dépenses fis
 Dans son rapport public annuel 2011, la Cour notait que deux méthodes pouvaient être utilisées pour diminuer le coût des dépenses fiscales. La première consiste à réduire d’un même pourcentage les taux et/ou les plafonds de toutes les dépenses fiscales. C’est le « coup de rabot »46 et il a l’avantage d’éviter des choix difficiles, en l’absence d’évaluations incontestables de l’efficacité des dépenses fiscales.
 
 <!-- p. 98 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Celles-ci peuvent toutefois être justifiées par leurs effets économiques et sociaux. Elles peuvent en effet favoriser des comportements favorables à l’intérêt général ou contribuer à une meilleure distribution du revenu disponible des ménages.
 
@@ -1861,7 +1819,6 @@ Les rapporteurs du comité se sont attachés à caractériser les dispositifs, �
 Des échanges ont eu lieu avec quelques administrations en-dehors des ministères financiers et, exceptionnellement, avec des organismes privés. Dans la plupart des cas, les représentants des bénéficiaires de ces dispositifs, ainsi que des autres personnes ou entreprises concernées, n’ont pas été entendus formellement, ce qui constitue une limite à cette démarche d’évaluation.
 
 <!-- p. 100 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 La très grande hétérogénéité des informations disponibles et le manque de temps pour procéder à des analyses statistiques lourdes ne pouvaient que limiter la qualité de certaines évaluations. Les niches pour lesquelles les enjeux financiers sont les plus importants ont cependant fait l’objet d’études plus approfondies qui ont parfois été confiées à des centres de recherche. En dépit de l’hétérogénéité des données disponibles, les rapporteurs ont utilisé des méthodes harmonisées et les résultats sont présentés sous une forme standardisée. En particulier, l’efficience de chaque mesure a été notée sur une échelle de 0 (mesure inefficiente) à 3 (mesure très efficiente). Le coût des dépenses fiscales notées 0 ou 1, c’est-à-dire peu ou pas efficientes, s’élève à 40 Md€.
 
@@ -1902,7 +1859,6 @@ Dans son rapport sur la situation et les perspectives des finances publiques de 
 La Cour avait aussi souligné que la convergence fiscale entre la France et l’Allemagne suppose de relever les taux réduits de TVA et d’en restreindre le champ en France.
 
 <!-- p. 102 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Dans son rapport public annuel 2011, elle avait aussi noté que la prime pour l’emploi et le revenu de solidarité active visent des objectifs très proches et qu’une meilleure articulation entre les deux dispositifs, passant éventuellement par la suppression de l’un d’eux et l’adaptation de l’autre, est nécessaire.
 
@@ -1939,7 +1895,6 @@ Réponse commune du ministre de l’économie, des finances et de l’industrie 
 116
 
 <!-- p. 105 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 REPONSE COMMUNE DU MINISTRE DE L’ECONOMIE, DES FINANCES ET DE L’INDUSTRIE ET DE LA MINISTRE DU
 
@@ -1968,7 +1923,6 @@ Dans un contexte de réduction des dépenses fiscales, il peut paraître surpren
 La Cour souligne l’intérêt de la démarche d’évaluation et la qualité des travaux produits par le Comité d’évaluation des dépenses fiscales et des niches sociales. Nous souhaitons souligner qu’à notre connaissance, cette initiative est sans équivalent dans les États de l’OCDE, ce que la Cour pourrait mettre en évidence. Le calendrier de publication du rapport et le fait qu’il s’agissait d’un document d’experts expliquent que toutes les conclusions qu’il appelle n’en aient pas encore été tirées. Le Gouvernement soutient l’idée que cette démarche doit être poursuivie et amplifiée.
 
 <!-- p. 107 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 La Cour recommande également dans son rapport d’aller plus loin que la LPFP et le gel en valeur du coût des dépenses fiscales, en introduisant un montant minimum annuel de réduction de dépenses fiscales. Cette évolution de la règle de la LPFP ne semble pas souhaitable, dans la mesure où un objectif similaire existe déjà dans la LPFP sur le champ des prélèvements obligatoires. Cette enveloppe annuelle définissant un minimum de mesures nouvelles de prélèvements obligatoires avait d’ailleurs été introduite car elle permettait de contourner la difficulté de définition des dépenses fiscales, avec un champ plus large. De plus, dans les faits, une grande partie des mesures relatives à la LPFP a été concentrée sur les dépenses fiscales, niches sociales et les dispositifs dérogatoires.
 
@@ -1997,7 +1951,6 @@ La nécessité de la réforme avait été soulignée par la Cour dans son rappor
 Beaucoup des observations alors faites, ainsi qu’à l’occasion des contrôles successifs des établissements publics gérant les ports, ont été prises en compte dans les textes de la réforme.
 
 <!-- p. 109 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Un premier suivi49, dont il a été rendu compte dans le rapport public annuel 2010 de la Cour, l’a relevé, tout en soulignant que les enseignements tirés de la réforme du statut des dockers invitaient à la prudence et en recommandant que la mise en œuvre de la réforme soit guidée par la même volonté que celle ayant inspiré l’élaboration des règles nouvelles.
 
@@ -2038,7 +1991,6 @@ Parmi les trois premiers ports français51, seul celui du Havre a su conserver s
 [^51]: 51 Ils représentent en 2010, avec un tonnage global de 199 Mt, près des trois quarts (73 % exactement) du trafic global des grands ports maritimes français.
 
 <!-- p. 111 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ## I - Une gouvernance rénovée et des stratégies
 
@@ -2083,7 +2035,6 @@ Ainsi dans le projet stratégique de Marseille, un trafic de 120 Mt est envisag�
 Pour les grands projets d’investissement, diverses difficultés, administratives, environnementales et autres, ont entraîné leur report ou une modification de leur contenu, si ce n’est leur abandon : tel est le sort du projet de terminal méthanier au Verdon - qui est considéré comme majeur dans la stratégie du grand port maritime de Bordeaux - à la suite d’une décision gouvernementale, admise avec difficulté par les autorités portuaires.
 
 <!-- p. 113 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Du fait de ces évolutions, les trajectoires financières inscrites dans les projets stratégiques ne sont  plus d’actualité : à Nantes-Saint-Nazaire, un volume d’investissement de 302 M€ était prévu entre 2009 et 2013 ; la révision faite dans le cadre du projet d’entreprise, arrêté depuis lors, conduit à un total de 179 M€ dans cette période, soit un montant moindre de 44 %. Les actualisations faites se traduisent pareillement par des prévisions inférieures à celles envisagées dans le projet stratégique, de 44 % au Havre et de 29 % à Marseille.
 
@@ -2118,7 +2069,6 @@ Une commission nationale d’évaluation a été créée pour veiller au bon dé
 Les conditions dans lesquelles les outillages ont été cédés se sont avérées, au final, onéreuses pour les ports.
 
 <!-- p. 115 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 #### 1 - Une vente des outillages à bas prix
 
@@ -2161,7 +2111,6 @@ Beaucoup d’observateurs estiment que l’addition de tous ces éléments a mis
 La commission nationale d’évaluation des cessions d’outillages portuaires, prenant en compte le contexte économique et l’équilibre général du terminal avec ses perspectives de développement, a généralement validé l’accord obtenu entre le port et les opérateurs, après avoir demandé parfois des éléments complémentaires.
 
 <!-- p. 117 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Lorsque les conditions de cession venaient en discussion devant le conseil de surveillance, ce qui était rare, le débat suscitait de fortes réactions des délégués syndicaux. A Nantes, lors d’une telle réunion55, le représentant du personnel en est venu à parler de « bradage » des outillages.
 
@@ -2208,7 +2157,6 @@ La procédure de cession des outillages instaurée par la loi de juillet 2008 a,
 A Bordeaux, le bénéficiaire de la convention de terminal, qui concerne les trois sites où le trafic est manutentionné, est une société constituée en vue du transfert. Elle regroupe une filiale du premier groupe européen de manutention de pondéreux, pour 65 % du capital, un opérateur local, pour 15 %, et enfin le grand port maritime de Bordeaux lui-même, pour 20 %. La convention de terminal est conclue pour une durée de 35 ans. Par l’organisation ainsi donnée au transfert des terminaux, le port prend un risque sérieux de se fermer à l’arrivée de nouvelles entreprises de manutention et donc à la concurrence.
 
 <!-- p. 119 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 A La Rochelle, des dissensions sont apparues lors du transfert des terminaux, un manutentionnaire minoritaire mettant en cause, devant le tribunal administratif et la justice européenne, l’attribution de trois terminaux aux entreprises d’un groupe de dimension internationale, qui, tout en ne traitant pas la majorité du trafic, assure les neuf dixièmes de celui qui est manutentionné56. Ce manutentionnaire a dénoncé la création d’une situation monopolistique. Après appel à candidatures, les deux terminaux restant à transférer ont alors été attribués à une structure constituée par un opérateur émanant du monde agricole et par ce manutentionnaire minoritaire.
 
@@ -2243,7 +2191,6 @@ La convention-cadre prévoyait aussi l’engagement de négociations relatives �
 Tout en ayant pris un important retard par rapport au calendrier fixé par la loi, les négociations étaient quasiment conclues au début du mois de mai 2010, mais elles ont buté sur la difficile question de la pénibilité.
 
 <!-- p. 121 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Les organisations syndicales demandaient, en effet, la mise en place d’un dispositif de préretraite, pouvant aller jusqu’à 5 ans d’anticipation. Finalement, à l’automne 2010, les négociations se sont heurtées au débat sur la réforme des retraites, au cours duquel les perspectives étaient plus celles d’un relèvement de l’âge de départ à la retraite que d’un abaissement.
 
@@ -2282,7 +2229,6 @@ Lors des négociations locales est apparue, par ailleurs, la revendication d’u
 Au total, les grands ports maritimes ont provisionné en 2010, au titre du volet social de la réforme, un peu plus de 100 M€, en  étant fort loin d’être exhaustifs dans l’évaluation de son coût. A Marseille, les charges directement liées au processus de la réforme sont évaluées à près de 61 000 € par agent concerné.
 
 <!-- p. 123 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ### B - Un transfert partiel vers les entreprises de
 
@@ -2321,7 +2267,6 @@ Certaines solutions, inventées en fonction des circonstances, ne vont pas manqu
 Par ailleurs, la coexistence de structures séparées dans beaucoup de ports pour la gestion des dockers et celle des conducteurs d’engins ne va pas dans le sens du regroupement de ces catégories et de l’unité de commandement souhaitée.
 
 <!-- p. 125 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Ainsi, les transferts de personnel n’ont été réalisés, dans l’urgence de la mise en œuvre de la réforme, que de façon minoritaire selon un schéma réellement fidèle aux ambitions de la loi de juillet 2008.
 
@@ -2360,7 +2305,6 @@ Certains ports, comme celui de Marseille, disposent aussi de services de restaur
 La question de l’adaptation de leurs effectifs propres demeure posée dans les grands ports maritimes et une gestion prévisionnelle reste à mettre en place.
 
 <!-- p. 127 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ### B - Une fiabilité à développer
 
@@ -2403,7 +2347,6 @@ En s’attachant à ces conditions, la Cour formule les recommandations suivante
 concernant les grands ports maritimes eux-mêmes : 1. - se dégager, le plus rapidement possible, des sources de coûts supplémentaires pour eux : les aides, sur une durée bornée, à certains terminaux, les filiales ou sociétés dans lesquelles ils se sont engagés pour faire aboutir la réforme, les structures accueillant la maintenance, qui devait être transférée ; 2. - adapter leurs effectifs à leurs besoins réels, ce qui suppose que les départs anticipés, favorisés par les mesures d’accompagnement de la réforme, ne soient pas systématiquement remplacés et qu’une gestion prévisionnelle des effectifs  soit mise en  place ;
 
 <!-- p. 129 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 \3. - réviser les projets stratégiques, élaborés dans une hâte excessive et assortis d’objectifs de développement manifestement irréalistes et incohérents entre eux ;
 
@@ -2439,7 +2382,6 @@ concernant les grands ports maritimes eux-mêmes : 1. - se dégager, le plus rap
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE L’ECONOMIE, DES FINANCES
 
@@ -2462,7 +2404,6 @@ LA REFORME PORTUAIRE 143
 recommandation de la Cour s’agissant du rôle d’« ensemblier » et d’animation commerciale qu’il convient de confier aux présidents de directoire afin de permettre à ces derniers de défendre l’intérêt social de leur établissement, y compris dans le cadre de leurs relations avec des opérateurs de terminaux qui peuvent souvent s’appuyer sur des groupes internationaux de taille considérable. L’autorité portuaire doit, en effet, prévaloir et garantir les conditions d’une saine concurrence entre les opérateurs privés. Le rôle central du président du directoire suppose naturellement une attention toute particulière au recrutement de personnalités disposant d’une compétence reconnue.
 
 <!-- p. 133 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -2487,7 +2428,6 @@ MARITIME DE BORDEAUX
 J’ai l’honneur de vous faire connaître que je n’ai aucune observation à formuler sur le rapport.
 
 <!-- p. 135 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT PAR INTERIM DU DIRECTOIRE
 
@@ -2518,7 +2458,6 @@ Il nous semble donc qu’il convient de ne pas mélanger les aménagements tarif
 De plus notre activité conteneurs est globalement bénéficiaire au sens de notre comptabilité analytique, ce qui selon nos sources est le seul cas en
 
 <!-- p. 137 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 France. Il faut cependant noter que le GPMH n’a pas d’autre choix compte tenu de l’importance de ce trafic.
 
@@ -2551,7 +2490,6 @@ Par ailleurs quel sens a le mot contrat ici ? L’Etat peut se voir engagé sur 
 La question des dividendes qui fait couler tant d’encre et de salive n’en est pas une à notre avis. L’Etat comme tout actionnaire avisé doit garder sa liberté de fixer les dividendes en fonction des circonstances. Et si les projets stratégiques avaient un tel degré de précision qu’ils dépendraient crucialement de cette incertitude que devrions-nous dire des simples incertitudes sur les trafics futurs ?
 
 <!-- p. 139 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ###### Commentaires détaillés
 
@@ -2594,7 +2532,6 @@ Les prix n’ont jamais été déterminés en tenant compte des éléments list�
 Pour le Terminal MTV, dans la phase de gré à gré, la méthode « du plan d’affaires avec résultats prévisionnels de l’exploitation » ou encore méthode des free cash-flow a été retenue mais la cession en gré à gré n’a pas été conduite à son terme et le terminal sera vendu par appel d’offres (dans des conditions financières encore plus mauvaises). Pour le Terminal MC6, la méthode retenue est celle d’une évaluation du coût de l’investissement qu’il faudrait faire au jour de la vente pour répondre au trafic, le tout amputé de l’obsolescence réelle du terminal.
 
 <!-- p. 141 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 La CNE a validé la totalité des cessions intervenues dans la phase de gré à gré.
 
@@ -2657,7 +2594,6 @@ Le sort du département de maintenance est en cours de négociation, dans un con
 De là à dire que la démarche a échoué au Havre est un peu hâtif puisque la négociation est actuellement en cours, en n’écartant pas le détachement d’une bonne partie des personnels exerçant l’assistance exploitation (60 personnes environ).
 
 <!-- p. 143 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 REPONSE DU DIRECTEUR GENERAL DU GRAND PORT MARITIME
 
@@ -2676,7 +2612,6 @@ NANTES SAINT-NAZAIRE
 Je vous informe que ce projet n’appelle pas de réponse de ma part.
 
 <!-- p. 145 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 REPONSE DU DIRECTEUR GENERAL DU GRAND PORT MARITIME
 
@@ -2717,7 +2652,6 @@ La stratégie Europe 2020 comporte plusieurs objectifs chiffrés en relation dir
 Les crédits affectés par l’Union européenne à la politique de cohésion, et en particulier au FSE, sont fixés par cycle de sept ans. Au sein de l’actuel cadre financier (2007-2013), la « politique de cohésion » constitue, avec 35 % des crédits, le deuxième poste budgétaire de l’Union, peu après la politique de gestion des ressources naturelles, qui inclut la politique agricole commune. Les trois fonds structurels, consacrés à la « politique de cohésion » - le FEDER, le FSE et le Fonds de cohésion -, représentent au total, pour l’actuelle programmation 2007-2013, 347,5 Md€, dont 76 Md€ sont affectés au FSE.
 
 <!-- p. 148 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 En raison de l’élargissement de l’Union européenne, le volume global des crédits du FEDER et du FSE affectés à la France59 a diminué d’un quart entre les programmations 2000-2006 et 2007-2013. La France reçoit, pour l’ensemble de la période 2007-2013, une enveloppe de crédits de 14,3 Md€ représentant 4,1 % de l’ensemble des allocations financières de la « politique de cohésion ». A titre de comparaison, les crédits affectés à l’Allemagne s’élèvent à 26,3 Md€ et au Royaume Uni à 10,6 Md€.
 
@@ -2758,7 +2692,6 @@ Pour la programmation 2000-2006, six axes d’intervention ont été définis :
 [^60]: 60 Les crédits du FSE de la programmation 2000-2006 étaient répartis entre trois objectifs, l’objectif 1 concernant les régions les plus en difficulté (les DOM pour la France), l’objectif 2 concernant (certaines régions en difficulté de métropole), l’objectif 3 concernant l’ensemble des régions de métropole. L’objectif 3 représentait l’essentiel des crédits affectés à la France, soit 4,9 Md€ sur un total de crédits FSE de 7 Md€.
 
 <!-- p. 150 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 -axe 3 : apprentissage, renforcement de l’enseignement professionnel,  lutte contre le décrochage scolaire, validation des acquis de l’expérience, orientation des publics et individualisation des formations ;
 
@@ -2797,7 +2730,6 @@ Pour un volume de crédits comparable, l’Angleterre ne dispose que de 50 organ
 [^61]: 61 Mis en place à la suite d’initiatives communales dans les années 1990, les PLIE regroupent 5 400 communes représentant 25 millions d’habitants. Leur vocation est de mobiliser et de renforcer les moyens concourant à l’accompagnement des publics les plus éloignés de l’emploi. 62 L’organisme intermédiaire a la responsabilité de la gestion des crédits qui lui sont attribués par voie de subvention globale et qu’il peut utiliser, soit pour assurer le financement de ses propres actions, soit pour cofinancer des actions d’autres organismes. Il exerce les responsabilités de l’autorité de gestion en particulier dans le domaine du contrôle du service fait.
 
 <!-- p. 152 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ##### Les exemples anglais et portugais.
 
@@ -2844,7 +2776,6 @@ Cette multiplicité des organismes financés reflète également l’éclatement
 La gestion des crédits européens repose sur la distinction des autorités de gestion, de certification et d’audit.
 
 <!-- p. 154 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 Dans son rapport annuel 2006, la Cour avait relevé trois carences : le département FSE de la DGEFP n’avait pas réussi à s’affirmer dans son rôle de pilotage du programme opérationnel ; les fonctions de gestion et de certification n’étaient pas suffisamment séparées ; le dispositif national de contrôle présentait de nombreuses faiblesses.
 
@@ -2879,7 +2810,6 @@ La programmation 2000-2006 a fait l’objet, au titre de l’objectif 3, d’une
 D’une part, la Commission européenne peut ne pas suivre l’avis de la CICC et procéder à un calcul différent du solde. En particulier, des insuffisances dans le système de gestion et de contrôle ont été identifiés en Ile-de-France, conduisant à des suspensions de paiement par la Commission portant sur 50 M€.
 
 <!-- p. 156 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 D’autre part, la DGEFP a été dans l’obligation de procéder en 2005 à une minoration de 118,1 M€ du volume des dépenses déclarées à la Commission entre 2000 et mi 2005, à la suite de l’ensemble des contrôles effectués. La Commission européenne avait, en effet, diligenté des audits qui avaient révélé des carences systémiques dans les procédures de contrôle de service fait et de certification des dépenses. Cette correction financière, qui a pour l’essentiel un caractère forfaitaire, porte sur 59,4 M€ de crédits FSE pour le volet déconcentré de la gestion et à 58,7 M€ sur le volet national du programme.
 
@@ -2910,7 +2840,6 @@ Leur mise en œuvre en France commence seulement à voir le jour :
 -la forfaitisation des coûts indirects, dans la limite d’un plafond de 20 % des coûts directs, a été introduite par le règlement européen du 5 juillet 2006 relatif au FSE. Elle est opérationnelle en France depuis le 1er janvier 2011. Elle s’applique à toute opération mise en œuvre par voie de subvention, d’un montant par tranche annuelle d’exécution égal ou inférieur à 500 000 €, hors cas spécifiques. Elle facilitera la justification des charges indirectes pour beaucoup de porteurs de projets ; - la mise en place de coûts standards unitaires, prévue par le règlement européen du 6 mai 2009, a été rendue possible par la modification du décret relatif aux dépenses éligibles, intervenue le 21 janvier 2011. Cette simplification permet de valoriser les actions sur la base d’un barème-type, par exemple dans le domaine de la formation professionnelle. Le régime des coûts standard unitaires vient d’être mis en œuvre, par arrêté du 1er septembre 2011, pour les dépenses acquittées par les OPCA au titre des périodes de professionnalisation et des contrats de professionnalisation ; - la mise en place de coûts forfaitaires pour les opérations d’un montant inférieur à 50 000 €, prévue par le même règlement, devait faire l’objet d’une instruction de la DGEFP fin 2011. Il s’agit de définir le coût d’une opération sur une base estimative, sans recours aux pièces comptables justificatives.
 
 <!-- p. 158 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ### B - La réduction des délais de paiement
 
@@ -2945,7 +2874,6 @@ Pour réduire les délais de paiement aux porteurs de projet, la DGEFP a décid�
 La Cour avait noté la faiblesse de la démarche d’évaluation et le caractère insatisfaisant du suivi des actions financées. La saisie des données était lacunaire et l’évaluation faite à mi-parcours n’avait porté que sur une partie des mesures.
 
 <!-- p. 160 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Depuis lors, dans le cadre de la programmation 2007-2013, la France a structuré sa démarche d’évaluation de l’impact des crédits du fonds affectés au programme opérationnel concernant la métropole. Des objectifs quantifiés ont été fixés, accompagnés d’indicateurs de contexte, de réalisation et de résultats.
 
@@ -2986,7 +2914,6 @@ En revanche, deux recommandations n’ont pas été prises en compte :
 - alors que la Cour avait recommandé par ailleurs de mettre un terme au suivi informatisé par deux outils distincts, pour le FEDER, d’une part, et pour le FSE, d’autre part. il y a eu certes, dans le cadre de l’actuelle programmation, la généralisation de l’outil PRESAGE pour l’ensemble des fonds structurels. Néanmoins, la relative inadaptation de PRESAGE à la gestion du FSE a conduit la DGEFP à développer des outils spécifiques de suivi des actions. Il serait souhaitable que l’ensemble de ces outils soient refondus au sein d’une application commune permettant de répondre aux fonctionnalités attendues de programmation, de suivi et d’évaluation des actions. Les propositions de la Commission européenne pour la future programmation 2014-2020 présentées le 29 juin 2011 annoncent une stabilisation du budget européen sur toute la période à 1 % du revenu national brut européen mais aussi la volonté de faire passer la politique de cohésion de 35 à 36,7 % du budget européen.
 
 <!-- p. 162 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 Pour la France, ces propositions pourraient se traduire par une hausse des fonds attribués au FSE qui en imposera d’autant plus le meilleur emploi dans le contexte de restrictions budgétaires annoncé.
 
@@ -3016,7 +2943,6 @@ Aussi la Cour formule trois nouvelles recommandations et réitère deux de ses r
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI
 
@@ -3083,7 +3009,6 @@ Elle préconisait notamment de :
 [^65]: 65 Auxquelles la Cour a consacré en 2005 un rapport public particulier : Les personnes âgées dépendantes, novembre 2005, 437 p. Elle en a assuré le suivi dans son rapport public 2009, tome II. La prise en charge des personnes âgées dépendantes, pp. 303 à 319. 66 Rapport sur l’application des lois de financement de la sécurité sociale (RALFSS) pour 2003, chapitre XII, Santé et couverture maladie des personnes âgées, pp. 361 à 403. 67 Etymologiquement, la iatrogénie désigne ce qui est provoqué par le médecin, comprenant en particulier les effets indésirables d’origine médicamenteuse.
 
 <!-- p. 167 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 - mettre en place une filière spécifique pour leur prise en charge en urgence. Sur ces différents plans, le bilan réalisé huit ans plus tard par la Cour fait apparaître des avancées significatives, mais aussi l’ampleur des progrès encore nécessaires pour mieux prendre en compte la spécificité d’une population présentant souvent une poly-pathologie complexe.
 
@@ -3124,7 +3049,6 @@ La loi de santé publique du 9 août 2004, puis les plans nationaux et les progr
 Plusieurs des cent quatre objectifs que la loi de santé publique du 9 août 2004 avait fixés pour la période 2004-2008 concernaient plus particulièrement les personnes âgées, dans une visée générale d’amélioration de leur santé.
 
 <!-- p. 169 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 Trois thèmes, la douleur, la déficience et le handicap et les maladies infectieuses (vaccination antigrippale), comportaient des indicateurs spécifiquement ciblés sur cette population. Un autre était propre aux  personnes âgées, avec trois objectifs : réduire la dénutrition, diminuer le nombre de chutes et baisser le nombre de prescriptions médicamenteuses inadaptées, objectif qui donnait suite aux recommandations formulées sur ce point par la Cour.
 
@@ -3163,7 +3087,6 @@ Les contrats d’amélioration des pratiques individuelles (CAPI) signés entre 
 [^73]: 73 Le projet régional de santé est le document stratégique de l’agence régionale de santé (ARS) qui fixe les objectifs et les priorités de santé en région et planifie les actions dans les différents champs d’intervention de l’agence : prévention, organisation des soins de ville et dans les établissements de santé, secteur médico-social, accès aux soins, gestion du risque, accompagnement des handicaps et de la perte d’autonomie, télémédecine, définition des territoires de santé.
 
 <!-- p. 171 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Avant même qu’un bilan approfondi ait pu être dressé de ce dispositif, la convention signée le 26 juillet 2011 entre les syndicats de médecins et l’assurance maladie a entendu amplifier cette démarche et prévoit, au titre de ses objectifs généraux, de valoriser l’engagement des médecins traitants dans la coordination des soins, d’améliorer la prévention des pathologies chroniques et leur suivi, ainsi que de favoriser l’efficience des prescriptions. Plusieurs dispositions visent les personnes âgées et notamment, comme pour le CAPI, la couverture vaccinale contre la grippe.
 
@@ -3198,7 +3121,6 @@ Ces problématiques ont été prises en compte dans plusieurs plans nationaux de
 Plusieurs initiatives visant au bon usage des médicaments ont été ainsi concrètement engagées. L’Agence française de sécurité sanitaire des produits de santé (AFSSAPS) a publié en 2005 un document intitulé « Questions/réponses à l'attention du public » et une mise au point destinée aux professionnels de santé « Prévenir les effets indésirables des médicaments chez les personnes âgées » qui ont été diffusés à l’ensemble des médecins concernés et notamment aux généralistes, sans toutefois qu’une évaluation de l’impact effectif de cette initiative ait été menée. Elle actualise aussi régulièrement les recommandations figurant sur son site Internet relatives au bon usage du médicament en cas de vague de chaleur. Il conviendrait de prévoir une analyse de l’apport de ces publications.
 
 <!-- p. 173 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 Pour sa part, dans le cadre des plans « Bien vieillir » (2007-2009) et Alzheimer (2008-2012), la Haute autorité de santé a développé trois programmes-pilotes concernant plus particulièrement le bon usage du médicament chez la personne âgée :
 
@@ -3237,7 +3159,6 @@ La Cour avait relevé que les atteintes poly-pathologiques des personnes âgées
 Leur fragilité suppose en particulier une étroite coordination en amont pour prévenir la détérioration, parfois brutale, de leur état de santé 75 Les classes thérapeutiques dont relèvent ces dix spécialités sont respectivement, pour trois d’entre elles, l’ophtalmologie, pour trois autres, la rhumatologie, pour deux autres, la cancérologie (hématologie), pour une autre l’hémostase et le sang et, pour une dernière, la neuropsychiatrie. 76 Rattachée à la Haute autorité de santé.
 
 <!-- p. 175 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 qui provoque ensuite des hospitalisations en urgence, très déstabilisantes, mais aussi lors de l’admission aux urgences, pour éviter l’enclenchement, souvent extrêmement rapide, d’une spirale  de dégradation accélérée.
 
@@ -3274,7 +3195,6 @@ Elle avait souligné la nécessité « dans le cadre de la coordination géronto
 Aucune évolution importante n’a pu toutefois être constatée à cet égard. Une enquête de l’Observatoire de l’action sociale décentralisée (ODAS) menée en 2010 auprès des départements montrait pourtant qu’une majorité d’entre eux avaient réorganisé les centres locaux d’information et de coordination ou s’apprêtaient à le faire avec pour objectifs de mutualiser les moyens, de mettre en cohérence les services et les territoires et de simplifier les démarches. La bonne articulation entre les centres locaux d’information et de coordination et les réseaux de santé a par ailleurs fait l’objet de recommandations ministérielles en 2004 et 2007. Des difficultés subsistent pourtant dans l’articulation des acteurs.
 
 <!-- p. 177 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 Ainsi, selon l’enquête de l’observatoire national de l’action sociale décentralisée, si les trois quarts des départements disposaient de réseaux gérontologiques, seulement 62 % d’entre eux travaillaient avec les centres locaux d’information et de coordination et plus de 90 % estimaient le travail engagé peu ou moyennement satisfaisant. L’augmentation du nombre de réseaux gérontologiques de 30 en 2004 à 126 en 2010 rend pourtant impératif un nouvel élan de coopération.
 
@@ -3325,7 +3245,6 @@ Dans cette perspective, la Cour recommande de :
 <!-- /sommaire -->
 
 <!-- p. 180 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI
 
@@ -3362,7 +3281,6 @@ Il convient enfin de distinguer les médecins spécialistes en gériatrie, des m
 Pour l’année 2011, la Cour a noté des chiffres non négligeables pour la formation continue des médecins généralistes qui tiennent compte uniquement des capacités de gérontologie. Afin de mesurer la diffusion des connaissances gériatriques auprès des médecins, il aurait  été intéressant d’y ajouter les nombreux diplômes universitaires suivis par les médecins généralistes autour de la prise en charge des patients âgés.
 
 <!-- p. 182 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -3415,7 +3333,6 @@ Je soutiens votre recommandation de renforcer les connaissances épidémiologiqu
 Le projet envisagé par l'Institut national de veille sanitaire (INVS), que vous mentionnez, nécessite toutefois une concertation avec les parties prenantes et que l'INVS y consacre des moyens spécifiques. Il n'a pas pu être inscrit au programme de travail 2012 de l'INVS mais pourra être envisagé pour les années ultérieures.
 
 <!-- p. 184 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 *
 
@@ -3452,7 +3369,6 @@ Le débat sur la dépendance a fait progresser notre connaissance des besoins de
 Les constats et préconisations de la Cour portant sur ces trois domaines, auxquels je souscris pleinement, appellent, pour les différents chapitres correspondants de son rapport, les remarques et précisions suivantes relativement aux mesures déjà engagées ou envisagées par le Gouvernement :
 
 <!-- p. 186 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 II - Une politique de santé publique aux résultats incertains.
 
@@ -3493,7 +3409,6 @@ On soulignera tout particulièrement avec la Cour, le progrès majeur que consti
 Dans le prolongement de cette dynamique et sur la base du rapport Haut Conseil pour l’avenir de l’assurance maladie (HCAAM) précité, l’article 70 de la Loi de Financement de la Sécurité Sociale pour 2012 a donné une base légale à des expérimentations régionales, sur la base du volontariat, pour mettre en œuvre une plus grande continuité de la prise en charge des personnes âgées, en amont et en aval de l’hospitalisation : en prévenant leur hospitalisation en établissement de santé avec hébergement, en gérant leur sortie d’hôpital et en favorisant la continuité des différents modes de prise en charge sanitaires et médico-sociaux.
 
 <!-- p. 188 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 Ces expérimentations devraient permettre de déroger à un certain nombre de règles de facturation et de tarification applicables à ces établissements, afin que les segmentations financières ne bloquent pas ou ne retardent pas le passage des usagers d’une structure à l’autre. Une plus grande fongibilité des enveloppes au niveau régional doit permettre aux ARS de mieux organiser la fluidité des parcours.
 
@@ -3530,7 +3445,6 @@ Pour les personnes en situation complexe, le plan prévoit que les MAIA disposen
 L’article 78 de la loi n° 2010-1594 du 20 décembre 2010 de financement de la sécurité sociale a donné une base légale aux MAIA et renvoie à un cahier des charges approuvé par décret le soin de fixer leurs modalités d’organisation et de fonctionnement.
 
 <!-- p. 190 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 La généralisation se poursuit par la création de 100 MAIA supplémentaires en 2012.
 
@@ -3559,7 +3473,6 @@ Deux d'entre elles, l'Alliance des Sciences de la Vie et de la Santé (AVIESAN) 
 Dans le cadre de la programmation nationale de l'Agence Nationale de la Recherche (ANR), de nombreux appels à projets nationaux en biologie-santé et en sciences humaines et sociales concernent le vieillissement de la population, à 1'exemple du programme TecSan qui soutient de nombreux projets visant à améliorer le diagnostic, la réhabilitation, les services à la personne pour les personnes âgées ou du programme sur la maladie d'Alzheimer, tel que rappelé par la Cour.
 
 <!-- p. 192 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 L'ANR soutient également un programme européen « Ambient Assisted Living » visant à développer des technologies pour l'autonomie et le maintien à domicile, ainsi qu'un programme commun sur la maladie d'Alzheimer. Une initiative de programmation conjointe est en cours de mise en place concernant la problématique du vieillissement démographique en Europe, dont la France est un des acteurs majeurs.
 
@@ -3596,7 +3509,6 @@ La Haute Autorité de Santé s’en tiendra à la réponse écrite ci-après, et
 Globalement, la HAS n’a pas d’observations sur le document et en partage les principales conclusions.
 
 <!-- p. 194 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 REPONSE DU DIRECTEUR GENERAL DE L’AGENCE FRANCAISE
 
@@ -3635,7 +3547,6 @@ Les principales industries d’armement contrôlées majoritairement par l’Eta
 - DCNS, entreprise détenue à 75 % par l’État et à 25 % par le groupe privé Thales, est spécialisée dans l’armement naval. Elle fabrique et entretient des navires de combat : porte-avions, frégates, sous-marins nucléaires, etc. Avec un effectif de 12 500 agents à la fin 2010, le groupe a réalisé cette même année un chiffre d’affaires de l’ordre de 2,5 Md€ ;
 
 <!-- p. 197 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 - la quatrième activité industrielle concerne le service industriel de l’aéronautique (SIAé), qui est géré en régie directe par les armées; ce service est notamment chargé de la maintenance de la flotte aérienne militaire : avions de combat - Mirage, Rafale -, avions de transport et de surveillance, hélicoptères79. Avec un chiffre d’affaires de 530 M€ en 2010, le SIAé employait, à la fin de cette même année, 4000 agents.
 
@@ -3676,7 +3587,6 @@ Dans la pratique, le ministère de la défense et le ministère de l’économie
 Or, ce montage peut présenter une difficulté de mise en œuvre pour l’exercice de l’action spécifique, notamment en ce qui concerne le niveau auquel sera exercée l’action spécifique, selon le sens dans lequel sera effectuée l’absorption. 80 Participations de SME dans Pyroalliance (85 %), Structil (80,05 %) et Roxel (50 %) et Regulus (40 %).
 
 <!-- p. 199 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 L’action spécifique étant logée dans la filiale de SNPE :
 
@@ -3725,7 +3635,6 @@ Dans le domaine de l’entretien des matériels d’armement, la Cour formulait 
 [^82]: 82 Il s’agit de l’entretien et de la maintenance des matériels militaires.
 
 <!-- p. 201 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 La Cour avait notamment relevé, au début des années 2000, un entretien insuffisant des matériels militaires qui avait abouti à dégrader leur taux de disponibilité : elle en déduisait qu’il conviendrait d’observer un meilleur équilibre entre l’acquisition de nouveaux matériels et l’entretien du parc existant. Ce rééquilibrage passait par une réorganisation du dispositif d’entretien des matériels concernés.
 
@@ -3776,7 +3685,6 @@ des contrats pluriannuels qui donnent une meilleure visibilité aux entreprises 
 En conclusion, deux points doivent être soulignés :
 
 <!-- p. 203 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 - les recommandations de la Cour ont été en bonne partie mises en œuvre. Toutefois, dans deux domaines, les principales restructurations industrielles, auxquelles les entreprises publiques d’armement françaises doivent participer, pour éviter d’être progressivement marginalisées, restent à entreprendre, tant à l’échelon national qu’à l’échelon européen : elles concernent aujourd’hui, pour l’essentiel, DCNS et GIAT-Industries. Elles supposent, certes, l’accord d’éventuels partenaires – dont la décision échappe à l’actionnaire public – mais elles requièrent également une ouverture du management de ces deux entreprises à de tels partenariats : dans ce dernier domaine, l’État actionnaire peut et doit exercer pleinement ses responsabilités ;
 
@@ -3793,7 +3701,6 @@ En conclusion, deux points doivent être soulignés :
 <!-- /sommaire -->
 
 <!-- p. 205 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE LA DEFENSE ET
 
@@ -3840,7 +3747,6 @@ Parallèlement, Thales a annoncé sa décision, prise lors de la réunion de son
 Comme le mentionne la Cour des comptes, l’opération de cession à Safran des actifs de propulsion solide de SNPE est désormais réalisée. Elle visait à constituer, au sein de Safran, un acteur de référence au niveau mondial dans le domaine de la propulsion solide. En effet, le rapprochement de SNPE Matériaux Energétiques (SME) et de Snecma Propulsion Solide (SPS) permet de mettre en place un modèle industriel simplifié et intégré, contribuant à la compétitivité de la filière française de la propulsion solide. Il contribue ainsi au maintien à coût maîtrisé des compétences et des savoir- faire technologiques dans le domaine de la propulsion solide, essentiel pour la force de dissuasion et le maintien de l’accès autonome à l’espace.
 
 <!-- p. 209 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 La protection des actifs stratégiques de cette activité repose sur une action spécifique instituée au capital de SME par le décret n° 2011-268 du 14 mars 2011 et, pour les actifs ne pouvant entrer dans le périmètre de cette action spécifique , sur un avenant à la convention signée le 21 décembre 2004 entre l’Etat, Sagem et Snecma, relative à la protection des actifs et filiales stratégiques de défense.
 
@@ -3863,7 +3769,6 @@ L’Etat reste aujourd’hui le premier actionnaire de Safran, avec 30,2 % du ca
 Enfin, s’agissant de l’entretien des matériels d’armement, je partage l’avis de la Cour sur l’accroissement du rôle dévolu à Nexter Systems dans le maintien en condition opérationnelle des matériels de l’Armée de terre, cette évolution ayant notamment été permise par la mise en place de contrats de maintenance pluriannuels.
 
 <!-- p. 211 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -3926,7 +3831,6 @@ En revanche, l’effet de ces réformes sur l’efficience du ministère ou des 
 L’enquête de suivi, qui a porté sur les trente-cinq plus importantes opérations achevées ou en cours entre 2007 et 2011 - représentant un montant total de l’ordre de 1,9 Md€ - fait ainsi ressortir des performances médiocres quant à la tenue des devis et des délais des chantiers, avec notamment un dépassement moyen des coûts d’objectif de l’ordre de 25 %.
 
 <!-- p. 215 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 Par ailleurs, au vu du montant des besoins de financement d’ores et déjà constatés, des prévisions relatives à leurs charges de fonctionnement, la Cour attire l’attention sur les risques de dérapage budgétaire des grandes opérations d’investissement culturel.
 
@@ -3967,7 +3871,6 @@ Avec la mise en place, systématique à partir de 2004, du suivi global des cré
 Depuis 2007 et notamment à la suite des observations de la Cour, le ministère et les établissements qui lui sont rattachés se sont engagés dans un important travail de définition et de programmation pluriannuelle de leurs projets d’investissement, en mettant progressivement en place des indicateurs de résultats et des moyens communs, afin de les gérer et de les évaluer dans la durée. La mise en œuvre du système d’information interministériel Chorus devrait en outre, permettre à terme de disposer d’un instrument informatisé utile à la programmation et au suivi des travaux.
 
 <!-- p. 217 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Comme l’ensemble des autres départements ministériels depuis 2009, le ministère s’est engagé dans la réalisation d'un audit physique et financier de son parc immobilier, ainsi que dans l’élaboration d'un plan stratégique sur cinq ans visant à accroître les performances de sa gestion, en cohérence avec les orientations fixées par le gouvernement. Conformément aux instructions interministérielles, ces travaux ont conduit à la définition de schémas pluriannuels de stratégie immobilière (SPSI).
 
@@ -4000,7 +3903,6 @@ Désormais, l’opérateur du patrimoine et des projets immobiliers de la cultur
 La mise en place effective de l’opérateur du patrimoine et des projets immobiliers de la culture est intervenue très rapidement dès la publication de son décret constitutif, en juillet 2010. Ses effectifs ont été fixés à 114 agents, à comparer au total des 122 emplois ouverts à l’établissement de la maîtrise d’ouvrage des travaux culturels (76) et au service national des travaux (46). Même si l’établissement a dû attendre le vote de la loi de finances rectificative pour disposer de certains crédits, ce qui a été à l’origine de légers retards, dans l’ensemble, l’installation de l’opérateur a été réalisée dans de bonnes conditions administratives et financières. La continuité des opérations héritées de l’établissement de la maîtrise d’ouvrage des travaux culturels et du service national des travaux n’en a pas pâti.
 
 <!-- p. 219 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 L’action de l’opérateur du patrimoine et des projets immobiliers de la culture est trop récente pour avoir fait l'objet d'une évaluation. On peut seulement constater que le portefeuille de l’opérateur du patrimoine et des projets immobiliers de la culture, à ce jour, est à 95 % francilien et reste encore principalement centré sur son cœur de métier, la maîtrise d’ouvrage, sans faire encore apparaître une réorientation d’activités à laquelle prédisposent ses statuts. Par ailleurs, pour répondre pleinement aux recommandations de la Cour des comptes, il importe que l’opérateur du patrimoine et des projets immobiliers de la culture finalise un contrat de performance consignant les critères d’évaluation de son action, et améliore, par ailleurs, la qualité d’une comptabilité analytique aujourd’hui défaillante.
 
@@ -4027,7 +3929,6 @@ Dans le cadre des aménagements apportés au droit des monuments historiques, en
 L'ordonnance du 8 septembre 2005 relative aux monuments historiques et aux espaces protégés avait déjà fait évoluer la donne en réaffirmant la qualité de maître d'ouvrage des personnes publiques ou privées, propriétaires ou affectataires de monuments classés. Elle précisait, en outre, qu’ils n’étaient plus tenus de faire systématiquement appel à un architecte en chef en cas de travaux, mais pouvaient recourir à un maître d'œuvre, répondant aux critères professionnels définis par décret en Conseil d'État. A partir du moment où l'Etat n'assumait plus la maîtrise d'ouvrage sur l’ensemble des monuments historiques, il n'était en effet plus possible que les architectes en chef des monuments historiques, qui sont des fonctionnaires, conservent leurs prérogatives sur les autres monuments que ceux  de l'État.
 
 <!-- p. 221 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 Les textes réglementaires précisant les contours de cette réforme, dont l’incidence juridique et économique sur la profession d’architecte en chef est forte, ont été plusieurs fois contestés. Ce n’est qu’avec le décret - n°2009-749 du 22 juin 2009 relatif à la maîtrise d’œuvre sur les immeubles classés au titre des monuments historiques que les règles fixant les conditions d'intervention des architectes pour les travaux sur les monuments historiques ont été stabilisées.
 
@@ -4103,7 +4004,6 @@ Enfin, pour mesurer la soutenabilité de l’effort financier à la charge de l�
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 ### A - La prépondérance des chantiers franciliens et des
 
@@ -4144,7 +4044,6 @@ L’enquête de suivi fait cependant ressortir des performances généralement m
 A cet égard, si l’efficience du ministère de la culture, ou des établissements placés sous sa tutelle, ne s’est pas notablement améliorée pour la réalisation de grands travaux depuis 2007, il est juste de souligner qu’il est encore trop tôt pour mesurer le plein effet des réformes récentes mises en œuvre au ministère en matière de maîtrise d’ouvrage.
 
 <!-- p. 227 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 #### 1 - La programmation et la conduite des travaux
 
@@ -4175,7 +4074,6 @@ Le projet du musée des civilisations de l’Europe et la méditerranée, décid
 [^84]: 84 La construction du bâtiment Ricciotti, la restauration et l’aménagement du Fort Saint-Jean s’élèvent à 160 767 M€.
 
 <!-- p. 229 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 Le projet de construire sur le site de la Cité de la musique à la Villette une grande salle de concert remonte à la fin des années 1990. Il a donc fallu attendre 2006 pour que l’opération sorte des limbes et soit officialisée. À l’issue d’un concours international, la réalisation du l’équipement a été attribuée, en avril 2007, aux ateliers Jean Nouvel. Toutefois, à ce stade, ni l’organisation de la maîtrise d’ouvrage ni le financement du projet n’étaient encore finalisés.
 
@@ -4202,7 +4100,6 @@ Sans perdre de vue les circonstances propres à la réalisation de chacun de ces
 [^86]: 86 C’est ce qui a été fait, en homogénéisant les données (actualisation du coût d’objectif initial en euros constants, montant des travaux actualisé à la date de l’avant-projet définitif, coût final) de façon à éviter des distorsions trop fortes, liées notamment au démarrage lent de certains projets.
 
 <!-- p. 231 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 − la sous-qualification, et la faiblesse numérique des services
 
@@ -4241,7 +4138,6 @@ La durée moyenne de réalisation de ces opérations depuis la date de leur lanc
 [^87]: 87 Pour les sept opérations du panel achevées au 31 décembre 2010, la durée effective est de 60 mois en moyenne dont 12,7 mois de retard imputable à la phase de travaux. 88 A titre indicatif, il a fallu 8 ans pour réaliser l’école nationale supérieure d’architecture de Belleville de Nantes, 7 ans pour l’ENSA de Belleville Paris-
 
 <!-- p. 233 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 Pour les opérations en cours au 31 décembre 2010, la quantification des délais est plus difficile. Si l’on neutralise la phase de latence entre le lancement du projet et l’ouverture du chantier et si l’on part du début effectif des travaux89, on constate néanmoins que la plupart des opérations enregistrent déjà des retards prévisibles de plusieurs mois, y compris pour certaines qui viennent juste de commencer : 21 mois pour la philharmonie, 20 mois pour la cité des sciences et de l’industrie, 12 mois pour la rotonde du Grand Palais.
 
@@ -4274,7 +4170,6 @@ Pour évaluer les montants des investissements relatifs aux catégories 32i et 6
 La politique d’investissement du ministère poursuit traditionnellement deux grandes orientations : la sauvegarde du patrimoine monumental et la réalisation de nouveaux équipements culturels. Même si plusieurs grands projets entraînent la construction de nouveaux édifices, qu’il s’agisse du centre d’archives de Pierrefitte et de la philharmonie de Paris, la période actuelle est surtout marquée par la place donnée à la modernisation de monuments anciens.
 
 <!-- p. 235 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 Il est donc de moins en moins pertinent d’opposer la réalisation des grands projets culturels à la politique de conservation du patrimoine. Outre que des équipements nouveaux, tels que le musée des civilisations de l’Europe et de la méditerranée ou le département des arts de l’Islam, obéissent en effet à une logique mixte, qui conjugue chantier de restauration et de construction, la plupart  des projets en cours portent sur la restauration et la transformation d’un monument historique aux fins de l’adapter aux exigences contemporaines de sa mission. Tel est le cas, par exemple, de la rénovation du théâtre de la salle Favart, de la création de la cité de l’architecture et du patrimoine (CAPA) au Palais de Chaillot, ou des aménagements du Grand Palais.
 
@@ -4301,7 +4196,6 @@ Au vu des résultats de la gestion des grands chantiers et de leur surcoût, ét
 [^91]: 91 Service national des travaux/Opérateur du patrimoine et des projets immobiliers de la culture et service centralisé des archives nationales. 92 Cette situation n’est pas vraiment corrigée si l’on ajoute aux dépenses d’investissement les dépenses d’entretien du patrimoine historique, comptabilisées comme des dépenses de fonctionnement. Celles-ci, au cours des dernières années, ne représentent en effet en moyenne qu’environ 3,5 % des dépenses d’investissement immobilier.
 
 <!-- p. 237 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 ### B - La réduction des marges budgétaires
 
@@ -4340,7 +4234,6 @@ Enfin, la salle n'ouvrant en principe qu'en 2014, le budget triennal ne prévoit
 [^94]: 94 Ce qui implique que soient également tranchés l’avenir et le fonctionnement de la salle Pleyel pour l’instant rattachée au projet.
 
 <!-- p. 239 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 Tant en investissement qu’en fonctionnement, le financement des grands équipements culturels en cours de réalisation exposent donc le budget du ministère à des tensions importantes dans les prochaines années.
 
@@ -4387,7 +4280,6 @@ Palais Royal, manufacture de Sèvres, manufacture des Gobelins et Mobilier natio
 <!-- /sommaire -->
 
 <!-- p. 242 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 REPONSE DE LA  MINISTRE DU BUDGET DES COMPTES PUBLICS ET DE LA REFORME DE L’ETAT,
 
@@ -4424,7 +4316,6 @@ Cet avenir devra en outre être pensé dans le cadre d'un arbitrage global sur l
 Toute décision à ce stade apparaîtrait prématurée sur un sujet qui pourra constituer un point d'arbitrage en vue du budget triennal 2013-2015.
 
 <!-- p. 244 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE LA CULTURE
 
@@ -4457,7 +4348,6 @@ L’absence de stabilité des coûts s'explique en premier lieu par la spécific
 Le faible nombre d'opérations achevées durant la période (7) limite la portée de l'analyse sur les performances en matière de délai. Sur des opérations d'une durée de réalisation de cinq ans en moyenne, le retard moyen de treize mois environ observé par la Cour sur la phase de travaux s'explique principalement par les résultats relevés sur deux opérations. L'école nationale supérieure d'architecture de Paris-Belleville, achevée en 2009, a, en effet, connu des sinistres et des défaillances d'entreprise qui ont engendré un retard de 31 mois et la Cité de l'architecture et du patrimoine, achevée en 2007, a donné lieu à une réhabilitation complexe du Palais de Chaillot réalisée avec vingt-cinq mois de retard. Ces deux opérations particulières mises à part, le retard moyen s’élève à 7 mois sur la phase de travaux.
 
 <!-- p. 246 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 La durée de la période préalable au lancement des travaux constatée sur un nombre plus important d'opérations (28) s'établit à trente mois environ. Ce délai s'explique par l’ambition culturelle et financière des projets, ainsi que par les contraintes techniques et administratives inhérentes : études préalables et diagnostics, concours et études de maîtrise d’œuvre, obtention des autorisations de travaux et consultation des entreprises, avec des délais contraints à chaque étape, notamment par le code des marchés publics.
 
@@ -4486,7 +4376,6 @@ IV. La politique de grands projets n'est pas contradictoire avec l'objectif de r
 Les grands chantiers culturels ont longtemps été concentrés dans la capitale. Les vastes opérations de rénovation des grands équipements culturels localisés en majorité à Paris, qui font partie du périmètre de l'étude de la Cour, ne peuvent donc échapper à cette logique. Toutefois, pour inverser cette tendance, le choix a été fait d'installer en priorité les nouveaux équipements en périphérie de Paris, dans les espaces où se cumulent inégalités territoriales et sociales. Il en va ainsi, par exemple, du centre des archives de Pierrefitte-sur-Seine et de la Tour Médicis, projet artistique et culturel d'excellence situé à Montfermeil. En parallèle, l'effort en direction des régions a été maintenu depuis 2007 avec, notamment, le MuCEM, le
 
 <!-- p. 248 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 Centre Pompidou-Metz, le Louvre-Lens, le centre Pompidou mobile et les opérations portant sur les écoles d'architecture de Nantes, Clermont-Ferrand et Strasbourg.
 
@@ -4509,7 +4398,6 @@ La première partie, relative à la présentation de l'établissement et au diag
 Parmi les axes de progrès mis en avant dans le contrat figure le développement d'une comptabilité analytique visant notamment à permettre une meilleure appréciation de la charge de travail imputable à chaque opération.
 
 <!-- p. 250 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT DE L’ASSOCIATION PHILHARMONIE
 
@@ -4526,7 +4414,6 @@ REPONSE DU PRESIDENT DE LA BIBLIOTHEQUE NATIONALE DE FRANCE
 J’ai l’honneur de vous confirmer que je n’ai pas de remarques particulières à apporter au rapport intitulé « Les grands chantiers culturels ».
 
 <!-- p. 252 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT DE LA CITÉ DE L’ARCHITECTURE
 
@@ -4547,7 +4434,6 @@ DE FRANCE
 J’ai l’honneur de vous faire savoir que ce rapport n’appelle pas de remarque de ma part.
 
 <!-- p. 254 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT DE LA REUNION DES MUSEES
 
@@ -4586,7 +4472,6 @@ Une démarche de recrutement a été engagée dès le printemps 2009, prioritair
 La DMO a bâti courant 2010 une stratégie de programmation pour que le Centre des monuments nationaux exerce pleinement sa mission d’entretien, de conservation et de restauration des monuments nationaux, à travers une approche globale du monument intégrant toutes les dimensions d’un projet patrimonial complet. La programmation triennale des études et des travaux a été conçue selon trois grands axes : la connaissance de l’état sanitaire des monuments, la conservation du patrimoine monumental et quatorze grandes opérations structurantes. Parallèlement, la DMO a programmé des aménagements, à la fois pour améliorer l’accueil du public, la fréquentation et donc les ressources propres de l’établissement (librairies boutiques et billetteries) mais aussi les conditions de travail des agents.
 
 <!-- p. 256 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 Cette stratégie a donné lieu à un plan pluriannuel d’investissements, à titre prospectif, sous réserve de la disponibilité des crédits alloués par la tutelle. Elle a été intégrée au contrat de performance 2012-2014 de l’établissement qui a été approuvé par le conseil d’administration le 30 novembre 2011.
 
@@ -4605,7 +4490,6 @@ DE L’EUROPE ET DE LA MEDITERRANEE
 J’ai l’honneur de vous faire savoir que je ne souhaite pas apporter de réponse à ce rapport pour ce qui concerne le Musée des civilisations de l’Europe et de la Méditerranée (MuCEM).
 
 <!-- p. 258 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT DU MUSEE D’ORSAY
 
@@ -4628,7 +4512,6 @@ La création d'une direction en charge de la maîtrise d'ouvrage au sein de l'é
 Pour ce qui le concerne, le musée du Louvre met déjà en œuvre les recommandations de la haute juridiction puisque l'élargissement du champ de la comptabilité analytique de l'établissement est en cours de réalisation tandis qu'un schéma pluriannuel de stratégie immobilière a été établi en 2008 (sous l'intitulé « Louvre 2020 »), schéma qui est en permanence actualisé, notamment en fonction de 1'évolution des ressources budgétaires disponibles.
 
 <!-- p. 260 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 REPONSE DE LA PRESIDENTE DU MUSÉE PICASSO
 
@@ -4673,7 +4556,6 @@ Ces recommandations portaient tant sur des enjeux stratégiques que sur des poin
 Le bilan des suites qu’à ce jour, France Télévisions a donné à ces recommandations apparaît inégal selon les domaines.
 
 <!-- p. 263 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 ## I - Un redressement financier à consolider
 
@@ -4720,7 +4602,6 @@ Recommandation : d’une part, écarter du conseil d’administration les person
 Ces deux recommandations ont été mises en œuvre par des modifications apportées au règlement intérieur du conseil d’administration.
 
 <!-- p. 265 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 Ce texte présente désormais une clause selon laquelle « tout administrateur est tenu d’informer le président ainsi que, le cas échéant, l’instance qui l’a désigné de toute situation le concernant susceptible de créer un conflit d’intérêts avec la société ou de nuire aux intérêts de celle-ci. L’administrateur s’abstient alors de prendre part à tout vote sur la question donnant lieu à conflit d’intérêts ». L’effectivité de cette clause sera, selon France Télévisions, examinée dans le cadre d’une autoévaluation du conseil d’administration et de ses services spécialisés.
 
@@ -4763,7 +4644,6 @@ Recommandation : traduire sous forme de bilans prévisionnels et de tableaux de 
 Outre l’amélioration des documents financiers qu’elle met à la disposition de son conseil d’administration, France Télévisions a récemment élaboré un tableau de financement pluriannuel 2012-2015. Une démarche de gestion prévisionnelle sera progressivement mise en place, notamment pour estimer, secteur par secteur d’activités, les besoins humains et financiers.
 
 <!-- p. 267 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 La Cour ne sous-estime pas le travail accompli. Toutefois elle observe que les états auxquels elle a pu avoir accès restent encore en deçà des standards auxquels devraient se conformer les documents de gestion prévisionnelle produits par une entreprise publique de l’importance de France Télévisions.
 
@@ -4800,7 +4680,6 @@ Ainsi les recommandations de la Cour sur la construction de l’ « entreprise c
 Comme celle qui l’a précédée, l’actuelle équipe de France Télévisions se donne pour objectif la mise en œuvre de l’« entreprise commune ». Signé en novembre 2011, le contrat d’objectifs et de moyens pour la période 2011-2015 explicite le contenu des actions à engager en matière de mutualisation des moyens et des services. Cette politique s’accompagne d’un plan de départs volontaires à la retraite. L’objectif initial était de l’ordre de 900 départs à la fin 2012, mais l’entreprise estime qu’ils n’atteindront que 520 à cette date, du fait des retards pris dans sa réorganisation. Au-delà, France Télévisions prévoit une baisse de 5 % de ses effectifs au cours de la période 2013-2015.
 
 <!-- p. 269 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 France Télévisions devra également tenir compte du contexte très mouvant dans lequel s’inscrit ce processus, marqué par l’accroissement du nombre de chaînes à accès gratuit, le passage à la TNT et la diversification des supports de diffusion.
 
@@ -4843,7 +4722,6 @@ Selon France Télévisions, la réorganisation de ses services a visé une respo
 La mise en œuvre de ce principe général devra être vérifiée à l’épreuve des faits. Certes, la nomination d’un directeur général adjoint chargé des rédactions et des magazines d’information permet à France Télévisions de pouvoir disposer désormais d’une vision globale dans ce secteur jusqu’alors fortement cloisonné entre les différentes chaînes. Il reste que des marges de progrès n’en demeurent pas moins pour aboutir à un pilotage unifié des moyens budgétaires et humains de ce secteur qui mobilise plus de la moitié des effectifs de l’entreprise.
 
 <!-- p. 271 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 Recommandation : mener à bien la refonte des conventions collectives et accords d’entreprise existants afin d’unifier les règles encadrant la gestion des ressources humaines de l’information.
 
@@ -4882,7 +4760,6 @@ Recommandation : procéder à un chiffrage « au premier euro » du coût de l�
 France Télévisions a indiqué que le coût de l’offre d’information est évalué chaque année en croisant deux types d’analyses qui portent sur la nature et la destination des dépenses. Ces données servent à quantifier les ressources qu’il convient de réserver pour couvrir les grands événements prévisibles de l’année à venir.
 
 <!-- p. 273 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 Pour intéressante qu’elle soit, cette méthode demeure éloignée de la justification « au premier euro » suggérée par la recommandation de la Cour. En tout état de cause, France Télévisions estime que l’évolution du coût de la grille de l’information (+1,3 % en moyenne annuelle au cours de la période 2006-2010) témoigne d’une bonne maîtrise des dépenses concernées : le contrat d’objectifs et de moyens pour la période 2011-2015 postule une progression des coûts de l’information inférieure au rythme des glissements salariaux naturels, ce qui exigera des efforts significatifs de productivité.
 
@@ -4921,7 +4798,6 @@ La Cour ne méconnaît pas l’importance que revêt le principe d’une telle d
 France Télévisions a précisé qu’elle souhaite stabiliser sa contribution à la création audiovisuelle à hauteur de 20 % d’une assiette établie à partir de son chiffre d’affaires précédent : sa contribution serait alors proportionnée à la réalité de ses ressources, à défaut d’être fixée en volume horaire. Toutefois, ce mécanisme ne garantit pas contre le risque d’une augmentation des coûts horaires de la création. C’est pourquoi l’entreprise entend optimiser sa politique de production, notamment en s’efforçant de maîtriser les coûts et en diffusant les créations sur les différentes chaînes, tout en veillant à développer des programmes destinés aux nouveaux usages numériques.
 
 <!-- p. 275 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 La Cour prend note de la volonté affichée par France Télévisions d’optimiser ses coûts de production. Elle en mesurera ultérieurement les résultats. Les obligations d’investissement dans la création qui découlent des textes en vigueur n’exonèrent aucunement l’entreprise de faire preuve d’exigences accrues vis-à-vis des producteurs, notamment en matière de détermination des devis, de suivi financier et de reddition des comptes.
 
@@ -4962,7 +4838,6 @@ De manière générale, le contrat d’objectifs et de moyens pour 2011-2015 pr�
 [^97]: 97 Pour les programmes de stock, les principaux « genres » sont les documentaires, les fictions, les variétés, les programmes pour enfants, etc. Ces émissions ont des durées souvent standardisées (par exemple, 26 ou 52 minutes) qui sont appelées « formats » et qui facilitent leur insertion dans les « grilles ».
 
 <!-- p. 277 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Par ailleurs, lorsque les comptes ne sont pas produits, il est prévu qu’un audit soit systématiquement effectué. Toutefois, France Télévisions a souligné que cette situation est peu courante dans la mesure où il est rare que les producteurs ne remettent pas leurs comptes, du fait que la reddition de ces derniers conditionne la dernière échéance des versements. D’une façon générale, l’entreprise estime que la nécessité d’un audit doit être appréciée au cas par cas par la direction de la production. Il conviendrait que cette liberté d’appréciation n’aboutisse pas à s’affranchir de l’exigence du recours à un audit.
 
@@ -5003,7 +4878,6 @@ L’examen des suites données par France Télévisions aux 27 recommandations q
 La période récente a été marquée par l’initiation de plusieurs mesures qui coïncident avec les préoccupations alors relevées par la Cour. Toutefois, leur degré de mise en œuvre est inégal et les objectifs poursuivis ne répondent souvent que de façon partielle aux préconisations de la Cour.
 
 <!-- p. 279 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 C’est notamment le cas du déploiement de l’« entreprise commune ». Bien qu’amorcé au cours des dernières années, il nécessitera encore un long processus de transformation et de rationalisation, passant par une intensification des efforts de mutualisation des moyens mobilisés et une recherche accrue de gains d’efficience et de productivité. Sans méconnaître les rigidités internes et externes que France Télévisions doit surmonter pour y parvenir, la Cour estime que les chantiers engagés doivent être approfondis et élargis aux différents secteurs d’activité de France Télévisions.
 
@@ -5037,7 +4911,6 @@ Pour faire face à ces enjeux très évolutifs, France Télévisions entend renf
 <!-- /sommaire -->
 
 <!-- p. 282 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE L’ECONOMIE, DES FINANCES
 
@@ -5074,7 +4947,6 @@ Nonobstant ces éléments confortant la solidité de la trajectoire financière 
 Il convient de noter en premier lieu, comme le souligne la Cour, que la création de l’entreprise commune a permis de renforcer utilement la gouvernance de l'entreprise. Le comité d’audit a soutenu les progrès accomplis dans différents domaines : en matière de qualité de l’information comptable et financière, qui demeure cependant perfectible, comme en matière d’audit interne et de maîtrise des risques, qui ont connu des améliorations très nettes. Comme cela est rappelé, la création d’un sous-comité des engagements a permis de renforcer le suivi par le conseil d’administration des engagements en matière de programmes. Ce sous-comité a notamment eu pour effet de porter des demandes de clauses d’audience et d’audit bien calibrées, qui se sont révélées particulièrement utiles et ont permis d’obtenir des économies substantielles. Elles devront donc, à l’avenir, être systématisées, sur les programmes de flux comme sur les œuvres.
 
 <!-- p. 284 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 Toutefois, la Cour constate que la mise en œuvre de l’entreprise commune n’est pas encore achevée. Ce constat se vérifie en effet dans plusieurs domaines tels que les systèmes d’information, dont la convergence ne devrait être achevée qu’à l’horizon 2013, ou encore le coût de l’information. Ce sujet fait légitimement l’objet de développements particulièrement nourris dans les travaux de la Cour, et il conviendra de voir si les efforts de mutualisations et d’économies prévus pour la couverture des échéances électorales de 2012 sont réalisés.
 
@@ -5091,7 +4963,6 @@ De fait, à ce jour, le plan de départs volontaires mis en œuvre par l’entre
 Outre la situation financière de l’entreprise, sa trésorerie et son niveau de fonds propres, qui continueront de faire l’objet d’un suivi détaillé sur l’ensemble de la période, l’Etat actionnaire exercera donc une vigilance toute particulière sur les questions de synergies et fera de la mise en œuvre de gains de productivité une priorité dès le stade de la préparation du budget 2013.
 
 <!-- p. 286 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -5124,7 +4995,6 @@ S'agissant des relations avec les producteurs, la dernière partie du paragraphe
 Enfin, vos autres recommandations sur le secteur de l'information et des rédactions, et sur les relations avec les sociétés de production indépendantes n'appellent pas de remarque particulière de ma part.
 
 <!-- p. 288 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE LA CULTURE
 
@@ -5165,7 +5035,6 @@ Après avoir, conformément à la loi, été transmis au Conseil supérieur de l
 Le COM signé le 22 novembre 2011 prévoit que France Télévisions propose une offre d’information élargie et diversifiée, tant par le nombre d’émissions que par leur format (journaux télévisés, émissions de débat, magazines…) sur les chaînes mais aussi au travers des différentes éditions d'une même chaîne. Il fixe au groupe l'objectif de modernisation du processus de fabrication de l’information afin d’accroître l'efficacité éditoriale ainsi que son efficience. Il s'agit notamment d'améliorer la couverture de l'actualité par les différentes équipes des rédactions au moyen d’une plus grande coordination. Celle-ci se traduit notamment par la création d’une direction des reportages et des moyens commune aux différentes rédactions nationales, un mécanisme de coordination centrale des reportages et la modernisation des procédés de production de l’information grâce à la dématérialisation de la chaîne de fabrication.
 
 <!-- p. 290 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 L'exigence de qualité a, par ailleurs, fait l'objet de la Charte des antennes élaborée en 2011.
 
@@ -5190,7 +5059,6 @@ FRANCE TELEVISIONS 311
 France Télévisions dans le processus de développement des œuvres de fiction. Il s’agit ainsi de préciser les modalités de travail et les responsabilités de chacun, en particulier en cas d’interruption du développement d’un projet. L’objectif est, entre autres, d’optimiser les investissements de France Télévisions dans la fiction.
 
 <!-- p. 292 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT-DIRECTEUR GENERAL
 
@@ -5223,7 +5091,6 @@ La Cour a noté le lancement en novembre 2011 de notre nouvelle offre numérique
 Concernant plus généralement les rédactions nationales et l’information, la Cour souhaite « le développement d'un référentiel de qualité sur la base de critères objectifs (durée des reportages, angle international, point de vue d'experts, débats contradictoires) » et considère qu'au vu des réponses de France Télévisions, « force est de constater que le secteur de l'information et des rédactions n'a connu que des évolutions situées bien en-deçà des enjeux identifiés par les recommandations de la Cour ». Pour sa part, la direction de France Télévisions n’estime pas que le développement d’outils quantitatifs de mesure de la qualité de l’information puisse permettre de planifier et piloter ex ante de manière satisfaisante l’activité des rédactions. Le service public doit en effet avant tout témoigner de sa réactivité pour être en mesure de couvrir les grands événements d’actualité, de la capacité de ses journaux à être présents sur les théâtres où elle se joue (ex. Tunisie, Egypte, Lybie, Syrie, Japon...), et de son expertise dans le décryptage de l'info (paroles d'experts internes/externes), ou encore dans l’organisation des débats contradictoires de qualité, en fonction de l’actualité et dans le respect des moyens dont elle dispose. Pour autant,
 
 <!-- p. 294 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 France Télévisions ne conteste pas la nécessité de disposer d’indicateurs de suivi des moyens affectés à la collecte et à la fabrication de l’information, pour son pilotage interne comme pour en rendre compte à son actionnaire (cf. infra).
 
@@ -5260,7 +5127,6 @@ Un plan d’audit renforcé a été mis en place en 2011 et pour 2012, sur la ba
 En ce qui concerne les contrats de production, la présentation homogène des devis et des remises de comptes, l’identification et le chiffrage de la rémunération des producteurs, et l’insertion d’une échéance de paiement à la remise des comptes figurent bien dans tous les nouveaux contrats.
 
 <!-- p. 296 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 Ainsi, dans le respect des obligations fixées par la réglementation et des engagements quantitatifs de création inscrits au COM, France Télévisions se donne pour objectif d’optimiser les coûts unitaires de production et le service rendu aux téléspectateurs.
 
@@ -5281,7 +5147,6 @@ Les investigations auxquelles a procédé la Cour confirment que si la fiabilit�
 [^98]: 98 Article 32 de la loi du 10 août 2007 : L’Etat peut transférer aux établissements publics à caractère scientifique, culturel et professionnel qui en font la demande la pleine propriété des biens mobiliers et immobiliers appartenant à l’Etat qui leur sont affectés ou sont mis à leur disposition.
 
 <!-- p. 298 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 Ces constats sont de nature, s’il n’y est pas porté remède, à réduire l’exercice d’une autonomie réelle des universités. Le ministre de l’enseignement supérieur et de la recherche et le ministre du budget en ont été alertés par un référé qui leur a été adressé par la Cour le 21 avril 2011.
 
@@ -5326,7 +5191,6 @@ Le dispositif de maîtrise de ces risques est cependant aujourd’hui loin d’a
 Rares sont les universités ayant formalisé une analyse des risques et un plan d’actions correctrices.  L’élaboration de cartographies des risques n’était engagée, au moment des contrôles, que dans deux établissements (universités Paris VI et Paris XI) et seulement sur un périmètre restreint de processus.
 
 <!-- p. 300 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 La faiblesse de la politique de formation ne concourt pas à la professionnalisation de la fonction comptable et financière. Elle est, au demeurant, trop souvent perçue comme se limitant à l’agence comptable et à la direction des affaires financières, ce qui fragilise les procédures et entrave la circulation de l’information.
 
@@ -5373,7 +5237,6 @@ Au terme des ces analyses, la Cour avait, dans son référé du 21 avril 2011, i
 Dans leur réponse au référé de la Cour, les deux ministres ont considéré, avec la Cour, que la contrepartie nécessaire de l’accession aux responsabilités et compétences élargies doit être le renforcement de la professionnalisation de la gestion et de la transparence comptable des universités.
 
 <!-- p. 302 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 Ils ont souligné que, d’une manière générale, le passage aux responsabilités et compétences élargies, notamment par le biais de la certification, a déclenché une dynamique d’amélioration de la qualité comptable au sein des établissements.
 
@@ -5412,7 +5275,6 @@ La qualité comptable des universités est en retrait comparée à celle des aut
 [^100]: 100 Les comptes 2010 des universités certifiées font en moyenne l’objet de 3,3 réserves par leur commissaire aux comptes. Pour les autres opérateurs, le nombre moyen de réserves s’établit à 0,2.
 
 <!-- p. 304 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 ### C - Le traitement des zones de risque principales
 
@@ -5455,7 +5317,6 @@ la qualité comptable et de la maîtrise des risques ; − sur la nécessité de
 corpus de règles comptables modernisé et des outils de gestion adéquats, notamment en matière de gestion des rémunérations ;
 
 <!-- p. 306 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 − sur les actions de formation et de sensibilisation des personnels
 
@@ -5477,7 +5338,6 @@ Aussi la Cour réitère-t-elle les deux recommandations suivantes : 1. intensifi
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -5526,7 +5386,6 @@ La Cour recommandait en conséquence que des adaptations soient mises en œuvre 
 Deux ans après cette première communication, la Cour a souhaité examiner de nouveau la formation professionnelle en alternance, à l’occasion d’un contrôle de suivi portant sur les seuls contrats de professionnalisation et sur les mesures de soutien prises depuis 2009 pour les promouvoir, notamment en réponse à la crise.
 
 <!-- p. 311 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 Les résultats constatés montrent un impact récent des mesures de soutien mais les faiblesses structurelles du dispositif subsistent.
 
@@ -5591,7 +5450,6 @@ Source : DARES
 L’observation des évolutions semestrielles met en évidence une évolution encore plus heurtée : en effet, le nombre de contrats conclus s’est effondré au cours du premier semestre 2009 (- 41 % par rapport au 1er semestre 2008), avant de connaître une stabilisation au cours du second semestre. Le premier semestre 2010 marque à nouveau une chute, alors que le second semestre 2010 est meilleur que celui de 2009.
 
 <!-- p. 313 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 Les données disponibles pour l’année 2011 confirment une reprise avec plus de 173 000 entrées en contrats de professionnalisation représentant une augmentation de 17% par rapport à l’année précédente.
 
@@ -5630,7 +5488,6 @@ Les « conventions cadres pour le développement des contrats de professionnalis
 Alors que l’accord national interprofessionnel du 5 décembre 2003 mentionnait « les jeunes sans qualification professionnelle » au premier rang des bénéficiaires potentiels du contrat de professionnalisation, force est de constater que la proportion de ces derniers n’a cessé de se réduire depuis l’introduction de ce dispositif, cette tendance s’étant encore aggravée à l’occasion de la crise.
 
 <!-- p. 315 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 Répartition des contrats de professionnalisation
 
@@ -5709,7 +5566,6 @@ Par ailleurs, l’évaluation de l’efficacité des contrats de professionnalis
 Si, en effet, de premières études ministérielles tendent à montrer que l’insertion des contrats de professionnalisation serait proche de celle des contrats d’apprentissage, ces données demandent être confirmées par le dispositif d’évaluation « permanent » de l’insertion des bénéficiaires des contrats de professionnalisation que les pouvoirs publics n’ont mis en place que récemment.
 
 <!-- p. 317 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 ##### __________CONCLUSION ET RECOMMANDATIONS ________
 
@@ -5738,7 +5594,6 @@ En conséquence, la Cour recommande :
 <!-- /sommaire -->
 
 <!-- p. 319 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI
 
@@ -5783,7 +5638,6 @@ Par ailleurs, le gouvernement a mis en œuvre un certain nombre de mesures dans 
 - mettre en relation des employeurs et salariés potentiels à travers la bourse en ligne de l'emploi en alternance, actuellement disponible sur le site suivant : www.alternance.emploi.gouv.fr. ;
 
 <!-- p. 321 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 - simplifier les démarches et les procédures administratives dans le recrutement des jeunes en contrat d'alternance, avec notamment une aide au choix du contrat et un simulateur de calcul de la rémunération ;
 
@@ -5824,7 +5678,6 @@ Il appartient à l'OPCA de formaliser ses priorités en matière de formation, d
 Comme le souligne le projet de rapport, le contrat de professionnalisation est avant tout un outil aux mains des branches professionnelles.
 
 <!-- p. 323 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 A la différence des contrats uniques d'insertion (CUI), voire de l'apprentissage, l'Etat ne dispose pas de moyens financiers pour développer « à la demande » le contrat de professionnalisation, comme il est possible de le faire, par exemple, par le biais des COM apprentissage (conventions conclues entre l'Etat et les conseils régionaux relatives au développement de l'apprentissage) pour lesquels près de 350 M€ issus de la taxe d'apprentissage sont disponibles chaque année.
 
@@ -5853,7 +5706,6 @@ J'observe cependant qu'une partie de vos constats, compte tenu des délais de mi
 Ces éléments nouveaux viendront compléter le constat que vous dressez et traduisent la priorité que le Gouvernement entend apporter à l'insertion dans l'emploi des jeunes et à la formation des demandeurs d'emplois les moins qualifiés.
 
 <!-- p. 325 -->
-<!-- entete-page: 346 COUR DES COMPTES -->
 
 REPONSE DU DIRECTEUR GENERAL DE POLE EMPLOI
 
@@ -5884,7 +5736,6 @@ Depuis 2009, la chambre régionale des comptes a poursuivi la mise en œuvre du 
 [^101]: 101 Cour des comptes, rapport public annuel 2009, chapitre 3, pp. 347 à 362.
 
 <!-- p. 327 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 ### A - Un retour progressif à l’équilibre budgétaire
 
@@ -5929,7 +5780,6 @@ Si ce dernier s’écarte des avis rendus par la chambre régionale des comptes,
 Au cas d’espèce, la municipalité a presque systématiquement remis en cause les arrêtés préfectoraux pris après avis de la chambre régionale des comptes, tout en persistant à pratiquer une gestion dispendieuse.
 
 <!-- p. 329 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 ### A - Des décisions budgétaires successives non conformes
 
@@ -5989,7 +5839,6 @@ La Cour demande que cette amélioration, qui paraît indispensable dans une situ
 <!-- /sommaire -->
 
 <!-- p. 333 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -6026,7 +5875,6 @@ Les modalités de règlement du budget retenues par le préfet permettaient en e
 Le choix fait par le préfet de maintenir inchangée la baisse des taux d'imposition adoptée par la nouvelle municipalité était motivé par le fait que sur le plan financier, la différence paraissait minime, que cette baisse correspondait à une attente forte de la population qui a été lourdement mise à contribution pendant plusieurs années et enfin que dès lors que l'équilibre réel du budget primitif était assuré, il n'y avait pas de raison d'imposer à la commune un choix fiscal différent de celui qu'elle avait adopté sous peine de s'exposer à la critique d'avoir exercé un contrôle d'opportunité dépassant le cadre d'un strict contrôle budgétaire.
 
 <!-- p. 335 -->
-<!-- entete-page: 356 COUR DES COMPTES -->
 
 Les décisions prises par le préfet ont permis, comme le souligne la Cour, à la commune d'adopter son premier budget équilibré après cinq années de déficit. La persévérance de l'autorité préfectorale aura été déterminante pour obtenir ce résultat, alors que la situation de la commune était particulièrement dégradée. Ainsi, l'ensemble des décisions budgétaires de la commune ont été déférées à la chambre régionale des comptes par les services préfectoraux entre 2006 et 2011 (près de trente saisines au titre du contrôle budgétaire).
 
@@ -6053,7 +5901,6 @@ Concernant les limites de la procédure de contrôle budgétaire, je souscris pl
 Je crois cependant qu’il est souhaitable d’aller plus loin et de rechercher les moyens de prévenir l’apparition de déséquilibres trop importants par des mesures permettant de détecter les dérives financières dès leur apparition.
 
 <!-- p. 337 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 Il peut arriver en effet que les collectivités soient tentées de masquer leurs premières difficultés par des artifices comptables, le plus fréquent étant l’accumulation de factures impayées, à l’insu tant du comptable que des autorités de contrôle. Ces derniers n’en prennent alors connaissance que trop tardivement, le plus souvent à l’occasion de réclamations des fournisseurs ou éventuellement, d’un changement de majorité au sein de l’assemblée délibérante.
 
@@ -6086,7 +5933,6 @@ J'approuve donc fortement la proposition d'encadrement des possibilités de déc
 Je souhaite aussi que cet encadrement fonctionne de façon préventive dès que le responsable de la collectivité concernée manifeste, par ses décisions, la volonté de ne pas tenir compte des alertes qui lui sont adressées.
 
 <!-- p. 339 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 En plus de ces remarques, je souhaite ajouter qu'il me paraîtrait juste qu'une procédure de destitution des maires soit systématiquement instruite et conduite rapidement, après constat d'actions volontaires destinées à falsifier les comptes. Je pense également que des procédures disciplinaires doivent être menées systématiquement à l'encontre des fonctionnaires ayant participé activement à ces manœuvres sans exercer leur devoir d'alerte.
 
@@ -6113,7 +5959,6 @@ Le 26 avril 2010, le Préfet du Gard dans un communiqué de presse qui fera la u
 Au cours de l'été  2010, grâce au travail de la Gendarmerie Nationale et d'un  juge d'instruction, la partialité du rapporteur de la CRC était révélée.
 
 <!-- p. 341 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 Dans un blog anonyme intitulé Gilbert. B, ce « magistrat » à la déontologie incertaine, déversait sa haine à mon encontre. Le 15 octobre, le Midi Libre annonce en première page que le Préfet du Gard valide une baisse de la fiscalité pour 2010 plus importante que celle proposée par l'ancienne municipalité !
 
@@ -6152,7 +5997,6 @@ Ainsi 1'arrêté du Préfet valant budget 2009 de la commune reconnaîtra le car
 La Cour des Comptes et les Chambres Régionales constituent des institutions indispensables à notre démocratie. Elles ont pleinement conscience de 1'énorme pouvoir que constitue la médiatisation de leurs écrits. Le bon fonctionnement de notre démocratie exige donc, que ces institutions puissent reconnaître leurs erreurs, quitte à ce que l'échelon supérieur, en l'occurrence la Cour, soit amenée à désavouer l'échelon inférieur, la Chambre Régionale, comme la justice administrative le fait fréquemment.
 
 <!-- p. 343 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 REPONSE DE L’ANCIEN MAIRE DE LA COMMUNE DE PONT-SAINT-ESPRIT (PREMIER ADJOINT DESIGNE COMME MAIRE POUR LES PERIODES D’OCTOBRE 2009
 
@@ -6193,7 +6037,6 @@ POURQUOI LE PREFET N'A PAS SUIVI L'AVIS DE LA CHAMBRE ?
 Page 4 de votre projet B - UNE DERIVE DE CERTAINES DEPENSES  DE FONCTIONNEMENT « l'examen de gestion de la commune, réalisé par la chambre .... a montré qu'au cours des années 2007 à 2010 ..... ne disposait pas de crédits suffisants » là non plus vous ne mentionnez pas les efforts de la commune à partir de 2009 et surtout en 2010. Ces efforts préconisés par la chambre et mis en place par la mairie sont pourtant soulignés par la chambre régionale des comptes Languedoc-Roussillon (pièce n° 6) dans son pré-rapport d'examen de gestion qui stipule : « Le déficit qui a atteint le niveau de - 8,5 M€ en 2008 s'est résorbé, en raison des restrictions budgétaires préconisées en 2009 et en 2010 par la chambre régionale des comptes suite à sa saisine par le préfet. Le mouvement de rigueur s'est d'ailleurs largement maintenu en 2011. Avec la diminution des dépenses de fonctionnement, la capacité d'autofinancement (CAF) EST ENFIN DEVENUE POSITIVE EN 2009, pour atteindre le niveau de 3 M€ en 2010 ».
 
 <!-- p. 345 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 COMME VOUS CITEZ « L'EXAMEN DE GESTION DE LA COMMUNE PAR LA CHAMBRE » POURQUOI VOUS NE CITEZ PAS CETTE AMELIORATION ?
 
@@ -6240,7 +6083,6 @@ Dans un contexte économique très défavorable, le régime des annexes 8 et 10 
 Jouant un rôle désormais marginal, le fonds financé par l’Etat a néanmoins été pérennisé.
 
 <!-- p. 348 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 ## I - Un déficit chronique d’un milliard d’euros pour
 
@@ -6283,7 +6125,6 @@ Pour un salaire d’activité brut correspondant à 1 500 € mensuels, l’allo
 En l’absence de modification des conditions de fonctionnement du régime des annexes 8 et 10, la progression des effectifs indemnisés s’est poursuivie de manière régulière depuis 2007, à un rythme moyen de 1 % par an.
 
 <!-- p. 350 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 Nombre d’intermittents indemnisés au moins une fois dans l’année
 
@@ -6336,7 +6177,6 @@ Alors que le niveau des indemnités versées aux intermittents avait augmenté �
 Des différences importantes sont perceptibles entre les indemnisations versées aux artistes et celles versés aux techniciens : l’allocation journalière moyenne s’élève à 54,12 € pour les premiers contre 63,73 € pour les seconds. Cet écart s’explique à la fois par les salaires supérieurs perçus par les techniciens et par leur temps de travail plus élevé (779 heures par an en moyenne contre 693 heures pour les artistes).
 
 <!-- p. 352 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 En moyenne, les indemnités annuelles versées aux intermittents s’établissaient à 11 844 € en 2010. Une forte dispersion est cependant constatée : les 10 % des intermittents ayant les allocations les plus élevées perçoivent annuellement 39 867 € contre 4 812 € pour les 10 % percevant les indemnités les plus faibles.
 
@@ -6385,7 +6225,6 @@ Fondé sur un système entièrement déclaratif, le régime des intermittents du
 Des moyens renforcés ont été mis en œuvre par Pôle emploi dans le cadre d’un service de « Prévention et lutte contre la fraude » créé en 2009.
 
 <!-- p. 354 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 Animé par 21 personnes, ce service a réalisé des contrôles ayant permis de mettre en évidence pour l’exercice 2009 des comportements frauduleux qui ont occasionné un préjudice financier d’un montant total de 1,8 M€ ; cette activité a également un caractère préventif puisqu’elle a permis d’éviter pour 800 000 € supplémentaires de préjudice au détriment de l’assurance chômage. Si ces montants ne sont pas négligeables et témoignent d’un effort réel de contrôle, ils n’en restent pas moins marginaux au regard du total des dépenses du régime des annexes 8 et 10.
 
@@ -6482,7 +6321,6 @@ Source : Pôle emploi
 [^2]: 2 328
 
 <!-- p. 356 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 Le régime d’indemnisation financé par l’Etat a représenté en 2006 jusqu’à 10 % des dépenses du régime d’assurance chômage en faveur des intermittents. En 2010, il ne concernait plus que 9 094 personnes pour des dépenses s’élevant à 9,3 M€.
 
@@ -6532,7 +6370,6 @@ Elle leur recommande :
 <!-- /sommaire -->
 
 <!-- p. 359 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI
 
@@ -6583,7 +6420,6 @@ Par ailleurs, le fait de circonscrire la mise en place d'un dispositif pénalisa
 En outre, c'est la récurrence des épisodes de chômage qui fait augmenter le coût du régime. Si l'on suit la logique de la Cour, c'est donc la fréquence de retour en indemnisation (en lien avec la longueur des contrats de travail) qui est pénalisante pour les salariés et le régime. Il convient donc de chercher à allonger la durée des contrats, dans une perspective de sécurisation professionnelle.
 
 <!-- p. 361 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 S'agissant plus particulièrement de la lutte contre la fraude, les efforts accomplis en la matière depuis 2009, grâce notamment à la création au sein de Pôle emploi d'une direction dédiée à la prévention des fraudes, ont été complétés en 2011 par un renforcement des prérogatives des agents de Pôle emploi en charge de la prévention des fraudes.
 
@@ -6610,7 +6446,6 @@ Concernant le fonds de solidarité et de professionnalisation, et au vu des él�
 Je partage l'avis de la Cour quant à la nécessité de rendre les actions de formation et de reconversion plus sélectives, d'en améliorer le suivi et de mieux en mesurer l'impact.
 
 <!-- p. 363 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE LA CULTURE
 
@@ -6643,7 +6478,6 @@ Par ailleurs, je souligne, s’agissant du recours à l’intermittence, que les
 J’ajoute que la plus grande attention a été portée par les mêmes acteurs à la professionnalisation du secteur, qu’il s’agisse de développer la formation à l’entrée dans les métiers ou la sécurisation des parcours professionnels, ou d’informer et responsabiliser les employeurs, notamment pour les plus petites entreprises. C’est ainsi notamment qu’un accord-cadre pour des actions de développement de l’emploi et des compétences (ADEC) a été signé pour trois ans entre la branche du spectacle vivant et les ministères chargés de l’emploi, du travail et de la culture, en mars 2009, porteur d’actions concrètes en ce sens.
 
 <!-- p. 365 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 S’agissant du régime subsidiaire financé par l’Etat, dont la pérennisation fait l’objet de réserves de la part des rapporteurs, je souhaiterais rappeler d’une part que les fonds provisoire puis transitoire créés après la crise sociale de 2003 ont bien répondu aux objectifs pour lesquels il avaient été conçus, à savoir constituer un amortisseur des effets de la réforme. Le fonds de professionnalisation et de solidarité créé en 2007 à titre pérenne et dont le nombre de bénéficiaires et le coût sont bien inférieurs aux fonds qui l’ont précédé, repose essentiellement sur l’allocation de fin de droits. Celle-ci vise à aider les artistes et techniciens les plus anciens à se maintenir dans le régime des annexes et permet de doter le secteur d’un dispositif équivalent à l’allocation de solidarité spécifique, à laquelle les artistes et techniciens ne pouvaient du fait de leurs conditions d’emploi pas accéder.
 
@@ -6668,7 +6502,6 @@ La remise en cause du système, selon les orientations proposées par la Cour, n
 S’agissant de "l’inertie face aux abus et aux fraudes", je souhaite particulièrement souligner les efforts, encore accrus par Pôle emploi, réalisés par l’Assurance chômage avec la création du Centre National du Cinéma Spectacle et, aujourd’hui, le développement de "l’ouverture des droits" par ce service unique, à même de mieux couvrir les risques soulignés par la Cour. Les constats dressés par la Cour imposent, à l’évidence, de renforcer encore, dans ce contexte, l’ensemble des actions visant à la détection des comportements frauduleux.
 
 <!-- p. 367 -->
-<!-- entete-page: 390 COUR DES COMPTES -->
 
 REPONSE DU DIRECTEUR GENERAL DE POLE EMPLOI
 
@@ -6703,7 +6536,6 @@ Par conséquent, le lien qui est établi dans le projet d’insertion de la Cour
 2° Il est par ailleurs à noter que l’accompagnement proposé par le volet social et professionnel de ce fonds est basé sur le volontariat. La personne contactée dans le cadre des campagnes de détection est dès lors parfaitement libre de refuser tout accompagnement. Le principe d’intervention du Fonds repose depuis sa création sur cette adhésion libre et responsable des bénéficiaires éventuels à cette démarche d’accompagnement. Dans ces conditions, il est patent qu’il y aura toujours un décalage entre le nombre de bénéficiaires potentiels identifiés et le nombre de personnes ayant effectivement choisi de bénéficier des prestations du Fonds.
 
 <!-- p. 369 -->
-<!-- entete-page: 392 COUR DES COMPTES -->
 
 3° Lancé au mois d’avril 2007, le volet professionnel et social n’a réellement commencé à fonctionner qu’au début de 2008 (temps de mise en place des comités, de sélection des consultants, d’élaboration des outils, etc.). Il s’agit d’un accompagnement personnalisé et complexe car il assure une prise en charge professionnelle, sociale, voire psychologique globale. Le premier contact, initialement conçu comme une simple vérification de l’éligibilité dans le dispositif, s’est transformé en un véritable entretien professionnel, visant notamment à la clarification du projet professionnel ou encore à l’orientation vers les organismes compétents (Afdas, Pôle emploi, cap emploi). Lorsque le professionnel est porteur d’un projet professionnel, il peut accéder aux soutiens du Fonds de professionnalisation et bénéficier d’entretiens très approfondis, d’une durée de 4 heures (évaluation des points forts, des points faibles, identification des progressions professionnelles envisageables ou réorientations, élaboration d’un plan de formation, etc.). Par ailleurs, pendant cette démarche on peut observer que toute opportunité professionnelle interrompt la démarche, qui reprendra postérieurement. L’accompagnement professionnel s’inscrit donc dans le temps et sa durée s’étale en moyenne sur six à 9 mois. Les aides professionnelles viennent le compléter. Leur attribution est, du fait des conditions de mise en œuvre, relativement longue. Ainsi, ces aides sont parfois débloquées un an après la validation du projet. Leur démarrage a donc pris du temps mais au 31.12.2011 sur les 3 556 demandes d’aides effectuées, 1 464 ont été attribuées (soit 496 en 2011), 1 328 sont en cours d’attribution et 764 ont été rejetées pour des critères de ressources ou de demandes non prévues dans le dispositif. Par ailleurs, dans cette prise en charge globale, les fonds sociaux du groupe Audiens sont intervenus pour 619 bénéficiaires dont la situation sociale était critique.
 
@@ -6750,7 +6582,6 @@ En 2006, peu après le lancement du plan 2005-2007 « Humanité, proximité, sé
 [^103]: 103 Plans 1970-1976, 1995-2000 et 2005-2007. 104 Rapport public annuel 2006, La politique de périnatalité, pp. 367 à 396.
 
 <!-- p. 372 -->
-<!-- entete-page: 396 COUR DES COMPTES -->
 
 -le besoin d’une réaffirmation du rôle et des missions des services de protection maternelle et infantile (PMI) dépendant des départements.
 
@@ -6801,7 +6632,6 @@ La mortalité au cours de la première semaine de vie a augmenté de 1,6 en 2005
 [^107]: 107 Ces données doivent toutefois être considérées avec une relative prudence compte tenu de la variabilité selon les pays de la distinction entre mort-né et décès néonatal pour les décès se produisant au moment de la naissance. 108 En France, le taux de mortalité au cours des 28 premiers jours (2,6 pour 1000) est supérieur en 2009 au taux de mortalité des enfants au cours de leur première année de vie en Suède (2,5 pour 1 000). 109 Le score Apgar consiste à évaluer cinq éléments : fréquence cardiaque, respiration, tonus musculaire, réponse aux stimulations, coloration cutanée.
 
 <!-- p. 374 -->
-<!-- entete-page: 398 COUR DES COMPTES -->
 
 Alors même que cette situation de stagnation de la mortalité infantile est particulièrement préoccupante, ses déterminants demeurent incomplètement cernés.
 
@@ -6832,7 +6662,6 @@ En lissant les données sur cinq ans, les écarts entre départements métropoli
 Ainsi, sur la période 2005-2009, le taux de mortalité infantile d’un département de l’est de la France et celui d’un département de la couronne parisienne se sont établis à un même niveau élevé de 5,3 pour 114 Aux Etats-Unis, où le taux de prématurés est beaucoup plus élevé (12,4 % des naissances en 2004), les nouveau-nés peuvent être réanimés à partir de 22 semaines, alors qu’en France, la réanimation est pratiquée à partir de 24 semaines et/ou un poids supérieur à 500g. A partir de 25 semaines, le pronostic en terme de mortalité et de morbidité (séquelles neurologiques) est meilleur et la réanimation plus intensive. Selon l’enquête EPIPAGE, à l’âge de 5 ans, près de 40 % des anciens grands prématurés (moins de 33 semaines) présentent des troubles moteurs, sensoriels ou cognitifs. 115 J. H. Richardus et al.: « Suboptimal care and perinatal mortality in ten European regions », J. Matern Fetal Neonatal Med, octobre 2003. 116 Opus cité, note 11.
 
 <!-- p. 376 -->
-<!-- entete-page: 400 COUR DES COMPTES -->
 
 \1000. Toutefois, dans le premier département, 63 % des décès sont intervenus dans la première semaine de vie contre seulement 47 % dans le second - soit un niveau proche de la moyenne nationale. Les mauvais résultats du département de l’est, qui peuvent moins s’expliquer par des phénomènes de précarité, pourraient être liés à un taux inférieur à la moyenne d’enfants mort-nés, d’autant que le taux de malformations congénitales à l’origine de décès d’enfants avant leur premier anniversaire représente dans ce département plus du double de la moyenne nationale - 45 % contre 22 %.
 
@@ -6861,7 +6690,6 @@ Au-delà, cet objectif doit également être pris en compte lors de l’élabora
 [^120]: 120 M. Saucedo et al. : « Disparités régionales de mortalité maternelle en France : situation particulière de l’Île-de-France et des départements d’outre-mer, 2001-2006 », Bulletin épidémiologique hebdomadaire (BEH), janvier 2010. 121 Les maternités accueillant les grossesses sans problème identifié sont classées de type I, celles disposant d’un service de néonatologie sur le même site que le service d’obstétrique, de type II et celles destinées à prendre en charge les grossesses « à risque », avec un service de réanimation néonatale et un service de néonatologie, de type III. 122 L’embolisation est une technique ayant pour but d’injecter à l’intérieur d’une artère une substance qui va l’obstruer totalement.
 
 <!-- p. 378 -->
-<!-- entete-page: 402 COUR DES COMPTES -->
 
 ### C - Une dégradation du système d’information
 
@@ -6886,7 +6714,6 @@ Le programme de médicalisation des systèmes d’information aurait dû permett
 [^127]: 127 Terme de 22 semaines ou plus de 500 grammes, alors que n’étaient enregistrés précédemment que les enfants de plus de 28 semaines. 128 Par trois décisions du 6 février 2008, la Cour de cassation (la chambre civile de la Cour de cassation) a jugé que l’article 79-1, alinéa 2, du code civil ne subordonne l’établissement d’un acte d’enfant sans vie ni au poids du fœtus, ni à la durée de la grossesse. 129 12 pour 1000 en 2009 contre 9,3 en 2007. 130 En France, comme en Allemagne, mais à la différence d’autres pays qui fixent la limite à 24 semaines, les interruptions médicales de grossesse peuvent être pratiquées à tout moment de la grossesse sous certaines conditions.
 
 <!-- p. 380 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 Seuls cependant les premiers certificats de santé (CS8), remplis par un professionnel de santé au cours de la première semaine de vie de l’enfant, pourraient permettre de disposer en routine de données sur la prématurité, sur les enfants de petit poids, sur l’état de santé des enfants à la naissance, sur les anomalies congénitales, sur le suivi de la grossesse, ainsi que sur le niveau d’étude, la profession et l’activité professionnelle des deux parents. Les services départementaux de protection maternelle et infantile (PMI) qui en sont destinataires ont l’obligation légale de transmettre annuellement ces données au ministère de la santé, (direction de la recherche, des études, de l’évaluation et des statistiques) mais tous ne le font pas ou ne le font qu’incomplètement. Ainsi, même si le taux de couverture a tendance à s’améliorer, seuls 78 départements ont transmis ces informations en 2009.
 
@@ -6919,7 +6746,6 @@ Malgré de nets progrès, les normes ne sont pas encore respectées partout. Ain
 Les réseaux permettent l’harmonisation des pratiques et la mobilisation des professionnels autour des problématiques de sécurité et de qualité de la prise en charge. Même si leur dynamisme et leur efficacité sont variables, ils ont généralement permis une meilleure adéquation entre niveau de risque et type de la maternité. Leur apport est réel lorsqu’ils associent les services de protection maternelle et infantile - qui relèvent de la compétence des départements - et sont ouverts vers la médecine de ville.
 
 <!-- p. 382 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 Selon les résultats de l’enquête nationale 2010, 98 % des maternités sont membres d’un réseau de santé en périnatalité contre 92 % en 2003. Ces réseaux associent les protections maternelle et infantile dans 80 % des cas (contre 60 % en 2003), ainsi que les professions libérales huit fois sur dix.
 
@@ -6970,7 +6796,6 @@ Ces différences sont considérables, même si elles tiennent pour partie au fai
 Comme la Cour le constatait déjà en 2006 pour le plan précédent, les actions en faveur des populations défavorisées n’ont quasiment pas été mises en œuvre. Pour diverses raisons, sur les dix mesures prévues par le plan périnatalité 2005-2007, seule une - la parution d’une circulaire - a abouti.
 
 <!-- p. 384 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 Quelques initiatives récentes méritent toutefois d’être soulignées : la commission nationale de la naissance et de la santé de l’enfant a mis en place un groupe de travail « périnatalité et précarité » chargé de l’élaboration d’un guide pratique à l’attention des professionnels ; la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) développe des actions en direction des femmes en situation défavorisée - ateliers collectifs ciblés et sensibilisation des professionnels de santé libéraux à la prise en charge des femmes enceintes en situation de précarité.
 
@@ -6995,7 +6820,6 @@ Si le nombre moyen d’échographies et de visites augmente, des écarts sensibl
 [^136]: 136 Sources : Direction de la recherche, des études, de l’évaluation et des statistiques, exploitation de l’enquête nationale périnatale 2010 et A. Vilain et al. : « Complément de cadrage : les disparités sociales en matière de santé périnatale », document de travail, direction de la recherche, des études, de l’évaluation et des statistiques (DREES) 2005. Ces chiffres concernent les naissances uniques. 137 Un mauvais suivi est corrélé avec le niveau d’études puisque selon l’enquête nationale de périnatalité (ENP) 2010, 40 % des femmes non scolarisées n’ont pas effectué les sept visites prénatales obligatoires contre 5 % de celles qui ont atteint un niveau d’études supérieur au bac. 138 Les femmes enceintes bénéficient d’une prise en charge à 100 % à partir du sixième mois de grossesse, mais certains examens ayant lieu avant le sixième mois comme les échographies du premier et du deuxième trimestre, ne sont pas pris en charge à 100 %. Comme l’indiquait la Cour en 2011, « cette prise en charge est marquée par de nombreuses incohérences » (chapitre X du rapport sur l’application des lois de financement de la sécurité sociale 2011). 139 « L’une des mesures qui offrent les meilleures chances de réduire les inégalités en santé en l’espace d’une génération est d’investir dans les premières années de l’existence. Le vécu pendant la petite enfance (du développement du fœtus jusqu’à l’âge de huit ans) et pendant l’éducation initiale et ultérieure jette les bases de toute
 
 <!-- p. 386 -->
-<!-- entete-page: 410 COUR DES COMPTES -->
 
 #### 2 - L’insuffisante prise en considération de la situation défavorable des départements d’outre-mer (DOM)
 
@@ -7028,7 +6852,6 @@ Au plan local, l’article R. 2112-8 du code de la santé publique prévoit l’
 [^141]: 141 Direction de la recherche, des études, de l’évaluation et des statistiques, Etudes et résultats : « La situation périnatale en France en 2010 : premiers résultats de l’enquête nationale périnatale », n° 775, octobre 2011. 142 La dernière -statistique - date de 1998 : Q.C. Dinh : « Les inégalités sociales de la mortalité infantile s’estompent », Economie et statistique, n° 314, juin 1998.
 
 <!-- p. 388 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 ### B - Mieux impliquer et mieux coordonner les différents
 
@@ -7057,7 +6880,6 @@ Cinq ans après la précédente enquête de la cour, les indicateurs de périnat
 La mise en œuvre seulement très partielle du plan périnatalité 2005-2007 n’a pas permis de remédier à des difficultés que la Cour avait identifiées en 2006  : une analyse insuffisamment précise des causes d’une situation médiocre et marquée de considérables disparités territoriales, un effort de prévention très insuffisant en direction des femmes en situation de vulnérabilité, une absence de prise en considération prioritaire de la situation des départements d’outre-mer, une implication inégale des services de PMI des départements. 147 En 2011, la caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) s’est engagée à structurer et à harmoniser sur le territoire son partenariat avec les services de PMI en concluant de nouvelles conventions pour mieux organiser la participation financière des  caisses primaires d’assurance maladie (CPAM) aux actions de prévention.
 
 <!-- p. 390 -->
-<!-- entete-page: 414 COUR DES COMPTES -->
 
 Une remobilisation de l’ensemble des acteurs s’impose, au niveau national comme sur le plan local, pour améliorer au plus vite nos performances sanitaires dans un domaine généralement considéré comme reflétant le niveau de développement d’un pays.
 
@@ -7083,7 +6905,6 @@ Ainsi, la Cour réitère ses recommandations antérieures et en formule cinq sup
 Directeur général de la caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS)
 
 <!-- p. 392 -->
-<!-- entete-page: 416 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE L’ECONOMIE, DES FINANCES
 
@@ -7118,7 +6939,6 @@ Les revues de mortalité et de morbidité :
 Les revues de mortalité et de morbidité, qui correspondent à une démarche d'apprentissage par l'erreur non culpabilisant ayant pour finalité l’amélioration continue de la qualité des soins et leur sécurisation, sont d’ores et déjà systématiquement prévues en établissement de santé. En effet, lors de la procédure de certification des établissements de santé, la Haute autorité de santé, qui publie les recommandations en la matière, vérifie que l’organisation des revues de mortalité et de morbidité soit bien effective. Cet élément est obligatoire.
 
 <!-- p. 394 -->
-<!-- entete-page: 418 COUR DES COMPTES -->
 
 Les réseaux en santé périnatale, dans le cadre de leur mission générale de formation, ont parfois d’ores et déjà un rôle dans l’organisation de ces revues de mortalité et de morbidité. Par sa recommandation n° 6, la Cour propose que les réseaux les organisent systématiquement. Cette possibilité pourra être étudiée dans le cadre des travaux en cours sur la redéfinition des réseaux de santé périnatale, qui ont été signalés au rapporteur. Il s’agit de prioriser les missions remplies par ces réseaux, sur la base du cahier des charges porté par la circulaire n° 2006-151 du 30 mars 2006.
 
@@ -7171,7 +6991,6 @@ En ce qui concerne l’offre de soins, nous pourrions enfin signaler l’inaugur
  de répondre aux urgences ressenties, afin d’orienter la vraie urgence médico-obstétricale vers l’hôpital ;
 
 <!-- p. 396 -->
-<!-- entete-page: 420 COUR DES COMPTES -->
 
  de participer au suivi échographique des femmes enceintes, afin d’augmenter l’incidence de la première échographie ;
 
@@ -7202,7 +7021,6 @@ Je partage pleinement le souhait de la Cour de pouvoir disposer de données fiab
 La Cour s'intéresse ensuite aux décès maternels évitables, notamment pour la part importante  liée aux hémorragies  de la délivrance et préconise de « mener une campagne forte de prévention s'inspirant des expériences étrangères pour en faire diminuer le nombre ». Je ne peux que m'associer à cette demande.
 
 <!-- p. 398 -->
-<!-- entete-page: 422 COUR DES COMPTES -->
 
 Puis, afin de corriger l'une des principales insuffisances relevées, la Cour envisage de « renforcer la prévention en direction des femmes en situation défavorisée notamment par une prise en charge psychosociale plus efficace ».
 
@@ -7233,7 +7051,6 @@ L’insuffisance souvent structurelle des moyens (en particulier des médecins d
 Mais, il faut aussi considérer des facteurs qui modifient de façon très importante le recours à la PMI : la désertification médicale qui engendre des difficultés d’accès au médecin généraliste ; la raréfaction des pédiatres... ; la réduction de la durée du séjour en maternité (3 jours maxi) ; et des causes conjoncturelles qui démultiplient la précarité… conduisent de nombreux nouveaux publics vers les services de PMI, les contraignant à compléter, et le plus souvent à pallier aux défaillances des systèmes de soins classiques surchargés ou déficitaires.
 
 <!-- p. 400 -->
-<!-- entete-page: 424 COUR DES COMPTES -->
 
 Du reste, les services d’urgence des hôpitaux sont confrontés à des effets de reports qui ne sont pas bien éloignés de ceux ressentis par les services de PMI.
 
@@ -7258,7 +7075,6 @@ mieux concertée » effectivement souhaitable pour servir les programmes ambitie
 L’esprit de décentralisation repose sur une culture partagée de l’exercice des compétences dans la cadre d’une gouvernance partagée. De nombreuses politiques se construisent ensemble dans le cadre d’un partenariat où les acteurs sont à égalité de droits et de devoirs.
 
 <!-- p. 402 -->
-<!-- entete-page: 426 COUR DES COMPTES -->
 
 REPONSE DU PRESIDENT DE LA HAUTE AUTORITE
 
@@ -7285,7 +7101,6 @@ L'accent que vous mettez sur les nécessités de renforcer nos connaissances de 
 Seuls quelques points particuliers du texte appellent des remarques spécifiques de notre part :
 
 <!-- p. 404 -->
-<!-- entete-page: 428 COUR DES COMPTES -->
 
 - le paragraphe sur le niveau de soins des maternités peut prêter à confusion car il agrège des plateaux techniques néonatal avec des plateaux de réanimation adulte. Il existe des types 3 sans réanimation adulte et de nombreux type 1 avec une réanimation adulte ;
 
@@ -7310,7 +7125,6 @@ La Cour, depuis la création de la prime, a déjà procédé à trois contrôles
 [^148]: 148 Rapport établi par la « mission d’audit de modernisation » à la suite d’une enquête conjointe des inspections générales des finances, des affaires sociales et de l’administration. 149 Entre 1985 et 1995, la moyenne des autorisations de programme était de 76 M€. Ce budget a diminué progressivement pour atteindre 71 M€ entre 1996 et 2004 et se stabiliser à hauteur de 40 M€ à partir de 2005.
 
 <!-- p. 406 -->
-<!-- entete-page: 430 COUR DES COMPTES -->
 
 ## I - Un dispositif vieilli à l’efficacité incertaine
 
@@ -7343,7 +7157,6 @@ Enfin, les cinq régions les plus riches153 concentrent plus de 41 % de l’aide
 [^152]: 152 L’a PAT a pourtant été concentrée à partir de 2008 sur les activités supports aux filières industrielles (automobile, aéronautique, agro-alimentaire). 153 Hors Ile-de-France : Rhône-Alpes, Provence-Alpes-Côte-D’azur, Nord-Pas-de-Calais, Pays- de-la-Loire et Aquitaine (source : INSEE).
 
 <!-- p. 408 -->
-<!-- entete-page: 432 COUR DES COMPTES -->
 
 La première réglementation des aides à finalité régionale (AFR) a vu le jour en 1971. Dès 1994, la carte des zones bénéficiaires des AFR a subi une première réduction de population éligible : environ 40 % de la population française ont été couverts durant la période 1994-1999. En 2000, une seconde réduction a été effectuée, faisant passer ce taux de 40 % à 34 % pour la période 2000-2006. La règlementation européenne154 impose à la France, fin 2006, une baisse de 55 % de la population couverte par rapport à la période précédente. Ainsi seuls 15,5 % de sa population sont désormais éligibles au lieu de 34 %.
 
@@ -7358,7 +7171,6 @@ LA PRIME A L’AMENAGEMENT DU TERRITOIRE 433
 Le montant des sommes allouées à la prime est en moyenne de 40 M€ par an. Il ne représente donc qu’une part minoritaire des crédits d’intervention de la DATAR pour l’aménagement du territoire (12 % des autorisations d’engagement et 9 % des crédits de paiements consommés). Selon celle-ci, ce régime d’aide subsiste néanmoins pour deux raisons :
 
 <!-- p. 410 -->
-<!-- entete-page: 434 COUR DES COMPTES -->
 
 − ses objectifs en termes d’attractivité nationale et de soutien des
 
@@ -7401,7 +7213,6 @@ Une étude155 sur l’évaluation de l’efficacité de l’aide au cours de la 
 Ainsi peut-on en déduire que sur les 38 625 emplois soutenus de 2005 à 2009, seuls 11 900 emplois seraient imputables à la prime. Sur ces bases, le montant moyen d’aide octroyée par emploi créé, maintenu ou repris de 5 200 €, se révélerait bien supérieur et atteindrait 16 900 €. Encore conviendrait-il, si on appliquait la réglementation européenne, de 155 Katalyse conseillers d’entreprise « Evaluation du dispositif de la prime d’aménagement du territoire commandée par la DIACT », février 2006.
 
 <!-- p. 412 -->
-<!-- entete-page: 436 COUR DES COMPTES -->
 
 s’assurer que ces emplois aidés subsistent toujours cinq ans après la réalisation du programme d’aide (ou trois ans dans le cas des PME). Or ce contrôle n’est jamais effectué, faute de suivi individualisé des emplois créés.
 
@@ -7446,7 +7257,6 @@ Une approche macroéconomique permet d’apprécier le poids relatif de plusieur
 [^158]: 158 Le décret du 15 juin 2007 relatif à la PAT « Recherche, développement et innovation » (RDI). 159 Valeur seuil égale à 7,5 M€.
 
 <!-- p. 414 -->
-<!-- entete-page: 438 COUR DES COMPTES -->
 
 La part relative de la prime à l’aménagement du territoire par rapport aux autres aides est négligeable. Elle s’établit à 0,1 %, étant précisé que les aides sont octroyées selon des modalités différentes (subventions, avances remboursables, crédit d’impôt, projets collaboratifs ou individuels) et qu’elles ne produisent pas les mêmes effets (apport de ressources, renforcement des fonds propres, effets sur le cofinancement, effets sur l’impôt, etc.,…).
 
@@ -7499,7 +7309,6 @@ Outre le faible impact de la prime « recherche » comparé au crédit d’impô
 [^160]: 160 ANR à hauteur de 51,6 M€ en deux ans, FUI pour 472 M€ et CIR. 161 Inspection générale des finances (IGF), « Mission d’évaluation sur le crédit d’impôt recherche », rapport n° 2010-M-035-02, septembre 2010. 162 Assemblée nationale, « Rapport d’information en conclusion des travaux de la Mission d’évaluation et de contrôle (MEC) sur le crédit d’impôt recherche », 30 juin 2010.
 
 <!-- p. 416 -->
-<!-- entete-page: 440 COUR DES COMPTES -->
 
 ##### Créations d’emplois prévues pour les dossiers de prime
 
@@ -7544,7 +7353,6 @@ Les avenants conclus suite à l’avis de la commission interministérielle pour
 Dans certains cas, lorsque les seuils d’éligibilité ne sont pas atteints en fin de programme, l’entreprise est pourtant exonérée du remboursement de l’aide versée. En effet, la DATAR estime que l’éligibilité par rapport au seuil d’emplois ou d’investissement ne s’apprécie que lors de l’instruction du dossier et juridiquement à la date de la décision du ministre. Elle n’applique pas les critères d’éligibilité lors du paiement et surtout de la liquidation finale des programmes. Ainsi, au cours de la période étudiée, 50 dossiers présentant cette caractéristique ont néanmoins bénéficié d’une aide globale de 6 M€ dont la moitié n’est pas justifiée par une réalisation en termes d’emplois. Si les dispositions en vigueur au plan national rendent possibles de telles décisions, elles font courir un risque à la France en cas de contrôle par la Commission européenne, pour laquelle le versement de la prime doit être subordonné à la réalisation effective des engagements initiaux de l’entreprise.
 
 <!-- p. 418 -->
-<!-- entete-page: 442 COUR DES COMPTES -->
 
 Enfin, le contrôle des emplois primés soulève plusieurs difficultés. Les décrets de 2001 puis de 2007 ouvrent la possibilité pour l’Etat de demander le remboursement de la subvention aux entreprises qui ne maintiennent pas les emplois créés et les investissements réalisés durant la durée imposée par le règlement européen (cinq ans pour les grandes entreprises et trois ans pour les PME à compter de 2007). Cette condition correspond aux règles nationales mais ne respecte pas les règles communautaires pour lesquelles l’aide doit impérativement être remboursée dans sa totalité en l’absence du maintien des emplois comme des investissements164. Par ailleurs, le contrôle a posteriori demeure théorique car il se révèle, dans la pratique, inapplicable. Les services déconcentrés ne disposent pas des moyens, plusieurs années après l’expiration de la convention, de distinguer les emplois créés grâce à la prime des effectifs préexistants de l’entreprise.
 
@@ -7569,7 +7377,6 @@ Au cours de la période étudiée, un quart seulement du montant des titres de p
 En résumé, les marges d’interprétation que s’autorise la DATAR dans l’instruction et la liquidation des dossiers illustrent la volonté du Gouvernement de conserver à ce dernier dispositif d’aide directe aux entreprises une souplesse permettant de tenir compte des aléas de la conjoncture économique, mais aussi, parfois, de pressions politiques 165 La DATAR bénéficie des sommes rétrocédées par voie de bordereau récapitulatif d’annulation des dépenses à opérer (BRADO) permettant le rétablissement des crédits sur le programme budgétaire 112.
 
 <!-- p. 420 -->
-<!-- entete-page: 444 COUR DES COMPTES -->
 
 locales. Le risque inhérent à de telles pratiques est de contrevenir aux règles européennes applicables à la gestion de la prime.
 
@@ -7611,7 +7418,6 @@ Par ailleurs, de trop nombreux exemples illustrent l’inobservation des disposi
 166C’est le cas, au cours de la période 2005-2009, de 15 % des aides octroyées, représentant 32,6 M€ d’AE.
 
 <!-- p. 422 -->
-<!-- entete-page: 446 COUR DES COMPTES -->
 
 voire irrégulier, de subventions octroyées à des entreprises pour lesquelles elles constituent des effets d’aubaine.
 
@@ -7631,7 +7437,6 @@ Les mêmes objectifs peuvent aujourd’hui être atteints en utilisant d’autre
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 448 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE L’AGRICULTURE, DE L’ALIMENTATION, DE LA PECHE ET DE L’AMENAGEMENT
 
@@ -7688,7 +7493,6 @@ Il convient de rappeler que la PAT n'est en aucune façon un droit. Si la prése
 En période de crise, la PAT devait contribuer tout autant au maintien de l'emploi qu'à son développement. Au demeurant, on notera que les cas relevés par la Cour s'agissant des conditions de liquidation des conventions, ne représentent qu'une minorité de dossiers.
 
 <!-- p. 426 -->
-<!-- entete-page: 450 COUR DES COMPTES -->
 
 Une étude faite par le cabinet KATALYSE en 2005, portant sur la période 1996-2004, a montré que 56 % des emplois n'auraient pas été créés sans la PAT et que, dans un cas sur cinq, l'obtention de la PAT décide de la localisation en France de 1'investissement.
 
@@ -7735,7 +7539,6 @@ En conséquence, la PAT RDI ne peut être considérée comme un dispositif redon
 Sans revenir sur l'intérêt global de la PAT sur des projets à forte mobilité internationale, on notera que les aspects R&D sont particulièrement concernés.
 
 <!-- p. 428 -->
-<!-- entete-page: 452 COUR DES COMPTES -->
 
 3 - Un pilotage resserré de la PAT
 
@@ -7782,7 +7585,6 @@ Au-delà, j'ai donné des instructions pour qu'une optimisation de l'articulatio
 Je reste convaincu que cet outil, qui conjugue l'objectif de soutien à l'économie, aux investissements et à l'emploi, avec celui d'un développement économique qui bénéficie à l'ensemble des territoires de manière équilibrée, doit être maintenu.
 
 <!-- p. 430 -->
-<!-- entete-page: 454 COUR DES COMPTES -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -7825,7 +7627,6 @@ La réorganisation projetée devait se développer autour de trois axes :
 - une amélioration de l’information des actifs et des retraités, comme prévu par la loi du 21 août 2003 portant des réformes des retraites ;
 
 <!-- p. 432 -->
-<!-- entete-page: 456 COUR DES COMPTES -->
 
 - le passage, à terme, à un processus simplifié de liquidation des pensions reposant sur le compte individuel et permettant de dégager des gains de productivité, notamment dans les ministères employeurs, comme annoncé en décembre 2007 par le conseil de modernisation des politiques publiques.
 
@@ -7872,7 +7673,6 @@ L’adaptation des outils informatiques permettant la liquidation sur la base du
 [^167]: 167 Cette échéance est prévue par l’article 2 du décret n° 2010-981 du 26 août 2010 relatif au compte individuel de retraite et à la procédure de liquidation des droits à pension.
 
 <!-- p. 434 -->
-<!-- entete-page: 458 COUR DES COMPTES -->
 
 Le nouvel outil PETREL, destiné à remplacer l’application utilisée par une grande partie des ministères employeurs pour la saisie du dossier de départ en retraite, est en voie de déploiement dans cinq administrations.
 
@@ -7929,7 +7729,6 @@ La réorganisation de la fonction « paiement et comptabilisation » au sein de 
 [^168]: 168 ETP : équivalent temps plein. L’ETP correspond à l’effectif physique multiplié par la quotité de travail. Ainsi, un agent à temps plein représente 1 ETP ; un agent à temps partiel (quotité de 50%, par exemple) représente 0,5 ETP.
 
 <!-- p. 436 -->
-<!-- entete-page: 460 COUR DES COMPTES -->
 
 La réforme s’est par ailleurs accompagnée de la volonté d’améliorer la qualité du service rendu à l’usager. Deux centres, Rennes et Bordeaux, sont ainsi plus spécifiquement chargés de répondre aux questions des retraités de la fonction publique de l’Etat et ont vu leurs effectifs augmenter en conséquence (40 ETP supplémentaires).
 
@@ -7974,7 +7773,6 @@ La Cour recommande donc que ce point crucial soit clarifié rapidement et tranch
 Premier ministre 464
 
 <!-- p. 439 -->
-<!-- entete-page: 464 COUR DES COMPTES -->
 
 REPONSE DU PREMIER MINISTRE
 
@@ -8045,7 +7843,6 @@ Achats .........................................................................
 328
 
 <!-- p. 442 -->
-<!-- entete-page: 468 COUR DES COMPTES -->
 
 Ressources humaines ....15, 23, 36, 50, 54, 57, 124, 263, 283, 286, 289,
 

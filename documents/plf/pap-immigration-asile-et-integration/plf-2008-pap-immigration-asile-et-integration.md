@@ -75,7 +75,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Immigration, asile et intégration Mission 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration, asile et intégration Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2008 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Immigration, asile et intégration Mission 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -146,7 +143,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 Immigration et asile Programme n° 303 11 -->
 
 ## PROGRAMME 303
 
@@ -167,7 +163,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration et asile Programme n° 303 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -180,7 +175,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 L’immigration est un sujet central pour la société française depuis plusieurs décennies. Les questions soulevées par la maîtrise des flux migratoires, l’intégration des étrangers en situation régulière titulaires d’un titre de séjour, l’accès à la nationalité et au-delà la prise en compte dans le débat public du concept d’identité nationale, ont été au centre des engagements du Président de la République durant la campagne présidentielle. Les engagements se sont traduits depuis le 18 mai 2007 par la création d’un nouveau ministère de plein exercice en charge de l’immigration, de l’intégration, de l’identité nationale et du co-développement, qui regroupe sous autorité directe ou conjointe du ministre l’ensemble des administrations concernées. La création d’une nouvelle mission au sein du budget général, marque incontestablement une autre étape en individualisant au sein du budget de l’État les crédits et les emplois consacrés à l’ensemble de cette politique. Cette mission comprend deux programmes dont l’un est plus spécifiquement consacré à la lutte contre l’immigration illégale et à la prise en charge des demandeurs d’asile. Dans ce domaine les résultats enregistrés depuis la loi du 10 décembre 2003, confortée par la loi du 24 juillet 2006 relative à l’immigration et à l’intégration, dans les domaines clefs des reconduites à la frontière, des interpellations d’étrangers en situation irrégulière ou encore en matière d’exercice du droit d’asile sont encourageants. Depuis plusieurs années, le nombre de visas délivrés reste globalement stable (autour de 1 900 000). Parallèlement, le nombre de reconduites effectives depuis la métropole est passé de 10 067 en 2002 à 23 831 fin 2006, le nombre d’interpellations a progressé significativement entre 2002 et 2006 pour atteindre 90 362 en 2006; enfin la baisse de la demande d’asile est un fait marquant de l’année 2006 avec 30 748 premières demandes soit une baisse de 27,8% par rapport à 2005. Ce rappel ne serait pas complet si l’on ne soulignait pas ici que le retour à la rigueur dans la gestion de la politique de l’immigration a permis en 2005, pour la première fois en France depuis dix ans d’inverser la tendance, avec 195 000 premiers titres en 2005 contre 201 500 en 2003. En 2006 cette tendance s’est confirmée avec 191 500 premiers titres. Ces bons résultats qui s’inscrivent dans la dynamique de l’action publique conduite depuis 2005 par le comité interministériel de contrôle de l’immigration constituent une première étape. La seconde étape est marquée par les objectifs majeurs assignés par le Président de la République et le Premier ministre au ministre de l’immigration, de l’intégration, de l’identité nationale et du co-développement par leur lettre de mission du 9 juillet 2007. L’ambition ainsi définie se décline d’abord par la priorité à l’immigration économique qui devra atteindre à terme 50% du flux total des entrées à fin d’installation durable en France. Elle porte ensuite sur la réforme des conditions d’entrée en France des migrants familiaux (candidats au regroupement familial, mais aussi conjoints de Français) qui, avant de venir en France, seraient soumis à un test de connaissance de la langue et des valeurs de la République et, le cas échéant, à une formation complémentaire permettant d’améliorer cette connaissance. Les moyens techniques de lutte contre l’immigration clandestine seront développés grâce à la généralisation de la biométrie en matière de visas consulaires et à la création du titre de séjour électronique. Enfin les actions de lutte contre les filières d’immigration illégale et de travail clandestin seront amplifiées, et les objectifs réévalués en conséquence. Par ailleurs, la création du ministère, en mettant en cohérence les différents services, va permettre de poursuivre l’effort de réduction des délais d’instruction des demandes d’asile et d’alléger le coût budgétaire de leur hébergement. Telle est l’ambition du programme 303 « Immigration et asile » qui, en regroupant d’une part les emplois transférés de plusieurs ministères en charge jusqu’alors de la police et de la circulation des étrangers, du droit au séjour, du droit d’asile et de la prise en charge sociale des demandeurs d’asile, et d’autre part les crédits de fonctionnement des centres de rétention administrative, les dépenses d’éloignement, les dépenses d’intervention notamment en matière d’hébergement en CADA des demandeurs d’asile et les fonctions support de la future administration centrale dont le principe de la création est aujourd’hui retenue à effet du 1er janvier 2008 marque la volonté de fédérer les compétences, les moyens et les acteurs au service d’une politique d’immigration choisie. Cette politique, qui tient compte des intérêts de la France autant que des pays d’origine, repose sur une meilleure coordination des autorités administratives en France, mais aussi sur la multiplication des accords de gestion concertée des flux migratoires. L’exercice de la révision générale des politiques publiques qui comportera notamment un audit des politiques d’immigration et d’asile doit concourir à en évaluer rapidement les résultats, à proposer les réformes structurelles qui pourraient s’avérer encore nécessaires et à mettre sous tension la dépense publique. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 303 Immigration et asile 13 -->
 
 ## OBJECTIF 1 : Améliorer l’efficacité du traitement des recours hiérarchiques visant des décisions de refus d’autorisation de travail
 
@@ -199,7 +193,6 @@ L’immigration est un sujet central pour la société française depuis plusieu
 - INDICATEUR 4.1 : Coût moyen d’une reconduite à la frontière - INDICATEUR 4.2 : Nombre de mesures de reconduites effectives à la frontière - INDICATEUR 4.3 : Nombre d’interpellations d’"aidants" - INDICATEUR 4.4 : Nombre de personnes mises en cause pour infraction à la législation relative à l’entrée, au séjour ou à l’emploi des étrangers sans titre de travail
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Immigration et asile Programme n° 303 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -230,7 +223,6 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 303 Immigration et asile 15 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -259,7 +251,6 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Immigration et asile Programme n° 303 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p016-t237 pages=16 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -285,7 +276,6 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 303 Immigration et asile 17 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -312,7 +302,6 @@ Action n°03 (19,02%)
 Action n°04 (8,94%)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration et asile Programme n° 303 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -329,7 +318,6 @@ Cadre général : les résultats du programme peuvent être affectés par de mul
 -au niveau national : de la baisse de la demande d’asile et de la poursuite de la réduction des délais de procédure relative à l’examen des demandes d’admission au statut de réfugié par l’OFPRA et la commission de recours des réfugiés (CRR). - au niveau de l'Union  européenne : de l’élaboration progressive d’une politique européenne en matière d’immigration, d’intégration, d’asile et de co-développement. - au plan international : de l’évolution, depuis le début de la décennie, des flux migratoires -légaux et irréguliers- et de la demande d’asile vers l’Europe et plus particulièrement vers la France.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 303 Immigration et asile 19 -->
 
 ## Opérateurs
 
@@ -344,7 +332,6 @@ ACTION n° 03 : Police des étrangers
 ACTION n° 04 : Soutien au programme "Immigration et asile"
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -363,7 +350,6 @@ Faire en sorte que les demandeurs d’asile aient accès à des conditions optim
 Poursuite de la réduction du stock de demandes et des délais de procédure. Ces actions constituent une étape qui sera suivie par une réforme plus substantielle en, 2009 de la CRR.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 303 Immigration et asile 21 -->
 
 La prise en charge sociale des demandeurs d'asile 1. Accueil et hébergement a) problème collectif à résoudre : assurer l’accueil des demandeurs d'asile et, pendant toute la durée d’instruction de leur demande d’asile, l’hébergement, au titre de l’aide sociale, de ceux qui le demandent. Cette prise en charge intervient sous la forme soit d’un hébergement accompagné en centre d’accueil pour demandeurs d’asile (CADA), soit du versement d’une prestation financière, l’allocation temporaire d’attente , qui peut être associée, pour les familles avec enfants et d’autres personnes vulnérables, à un hébergement d’urgence. La première solution est à privilégier d’une part, pour assurer, au meilleur rapport coût/efficacité, l’accès des intéressés aux procédures OFPRA et aux prestations sociales auxquelles ils peuvent prétendre et, d’autre part, pour préserver les meilleures conditions du retour de ceux qui sont déboutés de leur demande à l’issue des procédures. Elle découle directement des dispositions de la loi du 24 juillet 2006 relative à l’immigration et à l’intégration et plus précisément de son article 95. b) usagers concernés : demandeurs d’asile en attente d’une décision de l’Office français de protection des réfugiés et apatrides (OFPRA) ou de la Commission de recours des réfugiés (CRR) qui sont admis, sur leur demande, au bénéfice de l’aide sociale de l’État. c) mise en œuvre :
 
@@ -382,7 +368,6 @@ La prise en charge sociale des demandeurs d'asile 1. Accueil et hébergement a) 
 - les personnes avec enfants et d’autres personnes vulnérables bénéficient également, prioritairement sur les personnes seules, de la prestation en nature que constitue l’hébergement dans un dispositif d’urgence. b) usagers concernés : demandeurs d'asile en attente d’une décision ne bénéficiant pas, malgré leur demande d’un hébergement en CADA;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 c) mise en œuvre : OFPRA, UNEDIC, ASSEDIC, préfectures, DDASS, partenaires associatifs gestionnaires des capacités d’accueil d’urgence, hôteliers. d) nombre de demandeurs d’asile bénéficiaires de l’allocation ( y compris  réfugiés et apatrides): 15 525 personnes environ bénéficiaient de cette allocation à la fin 2006 ; e) actions à conduire :
 
@@ -393,7 +378,6 @@ c) mise en œuvre : OFPRA, UNEDIC, ASSEDIC, préfectures, DDASS, partenaires ass
 Cette action concentre les dépenses de rétention et d’éloignement, ainsi que l’accompagnement social des personnes en rétention. Elle a pour finalités de regrouper l’ensemble des crédits dédiés à la police des étrangers en situation irrégulière et notamment les actions de rétention administrative en Centres de rétention administrative (CRA) gérés par la Direction générale de la police nationale (DGPN) ou la Direction de la gendarmerie nationale (DGGN), mais aussi les dépenses d’éloignement du territoire des étrangers qui font l’objet d’une telle mesure (obligation de quitter le territoire français, arrêté préfectoral de reconduite à la frontière, arrêté ministériel d'expulsion, interdiction du territoire français). Elle intègre également une dimension sociale et humanitaire au travers des actions conduites notamment par l’Agence Nationale de l’Accueil des Étrangers et des Migrations (ANAEM) et la CIMADE (comité intermouvements auprès des évacués) en CRA. 1/ Assistance sanitaire et sociale aux personnes étrangères en situation particulière : a) problème collectif à résoudre : fournir l’assistance humanitaire indispensable aux personnes étrangères devant être éloignées du territoire. b) usagers concernés : étrangers en centres de rétention administrative c) mise en œuvre : ANAEM, une association à caractère national ayant passé marché avec l'État au titre du décret du 30 mai 2005, DDASS, établissements de santé, acteurs du système de soins. d) nombre de places de CRA à couvrir (données fin d'année) : 2003 : 773 ; 2004 : 1 099 ; 2005 : 1 129, 2006 : 1 524 et prévision 2007 : 1 950 (fin décembre) e) action à conduire : fournir les prestations sanitaires et sociales nécessaires à toutes les personnes concernées en accompagnement de l'augmentation du nombre de places de rétention. 2/ Fonctionnement hôtelier des centres de rétention administrative et dépenses d’éloignement : a) problème collectif à résoudre : assurer le fonctionnement courant des CRA gérés par les unités de police ou de gendarmerie, et organiser efficacement les procédures d’éloignement sur les zones aéroportuaires. b) usagers concernés : étrangers en centres de rétention administrative c) mise en œuvre : DGPN et DGGN, et sous-traitants de la fonction hôtelière, Aéroport de Paris (ADP). d) nombre de places de CRA à couvrir à mi-2008 : 2053 (DGPN), 338 (DGGN). Nombre d’éloignements : fin 2006 : 23 831 ; fin 2007 (prévision) : 25 000. e) action à conduire : poursuivre en 2008 la mise en œuvre du plan triennal de déploiement des places de CRA.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 303 Immigration et asile 23 -->
 
 ## ACTION n° 04 Soutien au programme "Immigration et asile"
 
@@ -410,7 +394,6 @@ Le responsable du programme et les responsables de BOP d) principales actions à
 Mettre en place le nouveau ministère et ses outils de gestion Mener à bien les orientations et chantiers du nouveau programme et le doter de moyens de fonctionnement appropriés et optimisés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -433,7 +416,6 @@ Précisions méthodologiques : Les nouvelles fonctionnalités de l'application i
 Après avoir connu, entre 1997 et 2003, une croissance particulièrement soutenue de la demande d'asile, la France reste encore l'un des premiers pays au monde pour l'accueil des demandeurs d'asile. Toutefois, les flux ont fortement ralenti en 2006, de l'ordre de 27,8%, et continuent de diminuer pour les premiers mois de 2007. Cette tendance à la baisse des flux doit permettre, conjuguée avec la forte hausse du nombre de places d’hébergement en CADA ces dernières années, d’optimiser les moyens dédiés à la prise en charge des demandeurs d’asile. La prise en charge sociale des demandeurs d’asile, que l’État est tenu d’assurer, intervient sous la forme d’un hébergement accompagné en centre d’accueil de demandeurs d’asile (CADA) ou, à défaut de place disponible en CADA, sous la forme du versement d’une prestation financière, l’allocation temporaire d’attente (ATA) et, le cas échéant, d’un hébergement dans des structures d’urgence. L’hébergement dans les CADA répond mieux que d'autres modes de prise en charge (accueil collectif, hôtels) aux normes minimales d’accueil prévues par la réglementation européenne. Aussi, l’objectif est-il d’augmenter le taux d’hébergement dans ces centres en diminuant la durée moyenne de séjour en CADA par des progrès en matière d’organisation de la sortie de ces centres des déboutés et des réfugiés. La réalisation des objectifs affichés dans ce domaine, dont un déterminant externe est l’évolution de la demande d’asile adressée à la France, résultera de la conjugaison de plusieurs actions coordonnées :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 25 -->
 
 - la réduction des délais d’instruction des demandes d’asile par l’OFPRA et la commission des recours des réfugiés (CRR) qui doit générer un accroissement mécanique de la capacité d’accueil en CADA par la réduction de la durée de séjour des demandeurs d’asile. En 2007, la mise en œuvre de la réforme de l’asile prévue par la loi du 24 juillet 2006, pourrait se traduire par un délai moyen de traitement des demandes d’asile par l’OFPRA et la commission de recours des réfugiés (CRR) de 13 mois. La réalisation de l’objectif cible est liée à la baisse de ces délais de traitement à 10 mois ;
 
@@ -453,7 +435,6 @@ Après avoir connu, entre 1997 et 2003, une croissance particulièrement soutenu
 Précisions méthodologiques : Le taux est apprécié sur la population présente au 31 décembre de l’année. Il évolue d'une part en fonction des actions de l'Etat pour améliorer le dispositif de prise en charge, d'autre part selon l'évolution du nombre de demandeurs d'asile. Pour 2008, la prévision budgétaire se fonde sur un hébergement en CADA de 62% du flux de demandeurs d'asile. Le présent indicateur donne ici une valeur instantanée au 31 décembre. Sources des données : OFPRA, CRR, ANAEM et DRASS. Production annuelle. Précisions méthodologiques : sous-indicateur 2.1.1 Cet indicateur traduit une amélioration de la qualité de la prise en charge si l’augmentation du taux est liée à l’accroissement du numérateur (nombre de demandeurs d’asile accueillis en CADA). Par contre, une amélioration liée à la baisse du dénominateur peut tenir à deux phénomènes, soit une diminution du besoin global d’hébergement, ce qui est positif, soit une insuffisance de moyens pour assurer l’hébergement complémentaire en structures d’urgence. Le dénominateur est constitué de la population de demandeurs d’asile en CADA au 31 décembre de l’année à laquelle est ajoutée une estimation sur un jour des demandeurs d’asile hébergés en structures d’urgence et à l’hôtel fondée sur leur nombre constaté en moyenne quotidienne (le comptage des demandeurs d’asile hébergés en structures d’urgence et à l’hôtel un jour donné n’est pas réalisable en l’état actuel des systèmes de gestion des opérateurs de terrain). Sources des données : ANAEM et DRASS. Production annuelle. Précisions méthodologiques : sous-indicateur 2.1.2 L’appréciation de cet indicateur se fonde sur l’analyse de l’évolution de chacun des éléments qui le composent : il traduit une amélioration de la qualité de prise en charge si l’augmentation du taux est liée à l’accroissement du numérateur (nombre de demandeurs d’asile accueillis en CADA). Par contre, une amélioration liée à la baisse du dénominateur peut tenir à deux phénomènes, soit une diminution du besoin global d’hébergement, ce qui est positif, soit une insuffisance de moyens pour assurer l’hébergement complémentaire en structures d’urgence. Cet indicateur présente  en outre un biais dans la mesure où : - le mode de dénombrement des demandeurs d’asile hébergés par l’État (dénominateur) est hétérogène, une partie étant constituée par les demandeurs d’asile hébergés en CADA au 31 décembre de l’année considérée, l’autre étant le nombre moyen quotidien des demandeurs d’asile hébergés dans un dispositif d’urgence ; - les demandeurs d'asile sans autorisation provisoire de séjour (procédure Dublin ou procédure prioritaire) hébergés en structure d'urgence ne peuvent pas prétendre à un hébergement en CADA. Les résultats de cet indicateur pourraient enfin être influencés par la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable qui intéresse les personnes accueillies dans une structure d’hébergement d’urgence du fait de la difficulté pour les réfugiés d'accéder aux logements sociaux de droit commun. Sources des données : ANAEM et DRASS. Production annuelle.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## INDICATEUR 2.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile en cours de procédure
 
@@ -474,7 +455,6 @@ Pour les mêmes raisons, un traitement rapide des dossiers de recours devant la 
 Le programme 303 envisage de remettre à l’ordre du jour, comme cela avait déjà été engagé en 2003, la contractualisation de ses liens avec son opérateur. Il ne faut pas nier la difficulté de la signature d’un contrat d’objectifs et de moyens dans un contexte où une juridiction administrative indépendante (la CRR) est de facto rattachée au plan budgétaire à l’OFPRA.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 27 -->
 
 Les cibles de ces deux indicateurs sont donc les délais d’instruction, tant devant l’OFPRA que devant la CRR.
 
@@ -498,7 +478,6 @@ Réduction du stock : L’effort engagé à l’Office a permis de réduire sign
 Réduction du délai moyen de traitement : Le délai moyen de traitement reste supérieur à 3 mois avec 110 jours en 2006 contre 108 en 2005. Le traitement prioritaire des dossiers les plus anciens dans l’opération de déstockage conduite en 2006 n’a pas permis de réduire le délai moyen de traitement. Un traitement limité aux dossiers les plus récents au cours de l’année 2006, aurait significativement réduit ce délai, mais de manière artificielle. La prévision est d’un délai moyen de 100 jours pour 2007 et de 80 jours pour 2008, sous réserve que la situation internationale ne provoque pas une affluence de demandeurs d’asile supplémentaire. Source de données : Tableaux de bord de l’OFPRA Les délais sont donnés à titre indicatif compte tenu de l’indépendance de la juridiction par rapport à la tutelle du ministère des affaires étrangères. A la CRR, la baisse des recours constatée en 2005 se confirme en 2006 avec 30 477 recours enregistrés, contre 38 563 l’année précédente, soit une diminution de 21%, répercutant ainsi la baisse globale de la demande d’asile. On constate en revanche une division par 2 du nombre de décisions rendues par la juridiction, celui-ci s’établissant à 29 938 en 2006 contre 62 262 en 2005 (-52%). Cette baisse s’explique par le départ, en décembre 2005, de 125 agents contractuels recrutés pour un an à la Commission pour résorber le stock des dossiers en instance. Cette baisse de l’effectif des rapporteurs explique également des délais de traitement supérieurs en 2006 (314 jours contre 283 en 2005). En dépit du départ des 125 agents temporaires, le nombre de dossiers en instance de traitement a diminué légèrement, passant de 21 300 au 31 décembre 2005 à 20 389 au 31 décembre 2006. Il représente à cette date 5 mois d’activité. La prévision est d’un délai moyen de 300 jours pour 2007 et de 250 jours pour 2008. Source des données : Tableaux de bord de la CRR.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## INDICATEUR 3.2 : Coût de l’examen d’une demande d’asile par l’OFPRA et de traitement d’un dossier de recours par la commission de recours des réfugiés
 
@@ -520,7 +499,6 @@ Le coût d’examen d’une demande d’asile est évalué sur la base des dépe
 La création du nouveau ministère en charge des politiques de contrôle des flux migratoires emporte une évolution sensible de la coordination des services de police et des unités de gendarmerie dans le domaine stratégique de la lutte contre l’immigration clandestine et l’immigration irrégulière. Cet objectif qui comporte 4 indicateurs dédiés à l’éloignement, à la rétention administrative en CRA, aux interpellations d’aidants et enfin aux étrangers sans titre de travail doit retracer aussi précisément que possible l’activité de la DGPN et de la DGGN dans ce domaine. La lutte contre les filières d’immigration clandestine est une priorité de la lutte contre l’immigration irrégulière. Ces filières représentent en effet une forme de criminalité humainement, socialement et économiquement dévastatrice. Outre les infractions liées aux règles de l’entrée et du séjour des étrangers ou celles relatives à la fraude documentaire, ces filières alimentent le travail irrégulier, et faussent les équilibres concurrentiels entre entreprises. Ces filières nourrissent également la délinquance et les trafics les plus divers. L’indicateur relatif aux aidants (au sens de l’article L.622-1 du CESEDA) n’est pas seulement un indicateur d’activité mais d’efficacité compte tenu du travail en profondeur qu’implique le démantèlement des filières.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 29 -->
 
 ## INDICATEUR 4.1 : Coût moyen d’une reconduite à la frontière
 
@@ -561,7 +539,6 @@ Précisions méthodologiques : Sont comptabilisés pour cet indicateur les étra
 Précisions méthodologiques : Indicateur construit à partir des données de l’état 4001 (DCPJ) et de la base de données PAFISA 2 (DCPAF). L’index 70 enregistre le nombre de procédures quel que soit le nombre de personnes mises en cause (au moins une personne par procédure); la base PAFISA 2 prend en compte le nombre de personnes interpellées. Pour rapprocher au plus près le nombre d’aidants interpellés, il convient de comptabiliser les interpellations effectuées par la PAF et d’ajouter les procédures réalisées par les autres services de police et obtenues par déduction à partir de la base 4001. Sources de données : DCPAF (PAFISA 2) et DCPJ (état 4001).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## INDICATEUR 4.4 : Nombre de personnes mises en cause pour infraction à la législation relative à l’entrée, au séjour ou à l’emploi des étrangers sans titre de travail
 
@@ -578,7 +555,6 @@ Précisions méthodologiques : Indicateur construit à partir des données de l�
 Précisions méthodologiques : Cet indicateur se décompose en trois sous-indicateurs : nombre de personnes mises en cause pour infraction à la législation sur les étrangers. Ce sous-indicateur est alimenté par l’état 4001, base de données statistiques commune à la police et à la gendarmerie nationales. Sous l’index 69, sont comptabilisées l’ensemble des faits constatés et l’ensemble des personnes mises en cause pour infraction à la législation des étrangers. nombre de personnes mises en cause pour travail dissimulé Ce sous-indicateur correspond à l’index 93 de l’état 4001. Il comptabilise, à partir du nombre total de personnes mises en cause pour travail dissimulé, le nombre de ressortissants étrangers. nombre de personnes mises en cause pour emploi d’étrangers sans titre de travail Ce sous-indicateur correspond à l’index 94 de l’état 4001. Il comptabilise, à partir du nombre total de personnes mises en cause pour emploi d’étrangers sans titre, le nombre de ressortissants étrangers. Sources de données : DCPJ
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 31 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -616,7 +592,6 @@ Précisions méthodologiques : Cet indicateur se décompose en trois sous-indica
 A titre liminaire, il convient de noter que la LFI pour 2007 fait l’objet d’un retraitement afin de suivre les crédits à périmètre comparable. Les 250 ETPT transférés de différents ministères (MAEE, Intérieur) constituent la base de la LFI pour 2007 à structure constante en titre 2. Il n’est pas possible, à ce stade, de présenter un schéma complet et détaillé des entrées et des sorties attendues en 2008 eu égard aux décisions qui doivent intervenir dans les prochains mois, au sujet de l’organisation de la future administration centrale du ministère de l’immigration, de l’intégration, de l’identité nationale et du co-développement, relatives à la consultation des CTPM et aux modalités d’affectation des agents actuellement en poste au sein du ministère de l’intérieur, de l’outre-mer et des collectivités territoriales d’une part, du ministère des affaires étrangères et européennes d’autre part. De même la création de 120 postes nouveaux donnera lieu au sein de l’action 04 à une description d’ensemble du schéma d’emploi de ces effectifs destinés aux services du cabinet du ministre et du futur secrétariat général.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 En revanche, le RAP 2008 présentera au titre de l’exécution de cet exercice des éléments précis sur la structure d’emplois et sur les mouvements enregistrés s’agissant de ces personnels (entrées  et sorties). A cet égard, il convient de souligner  qu’en accord avec la DGME, la DGAFP et la direction du Budget, le principe de la mise en œuvre de délégations de gestion en application du décret du 14 octobre 2004 a été retenu s’agissant de la gestion statutaire et de la rémunération des personnels transférés. Le détail des emplois et leur répartition ainsi que les éléments salariaux disponibles figurent dans le contenu de la partie JPE de l’action 04 « soutien du programme immigration et asile ».
 
@@ -630,7 +605,6 @@ En revanche, le RAP 2008 présentera au titre de l’exécution de cet exercice 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 33 -->
 
 <!-- tableau id=p033-t173 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -653,7 +627,6 @@ En revanche, le RAP 2008 présentera au titre de l’exécution de cet exercice 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -689,7 +662,6 @@ Fonctionnement de l’administration des visas : La prévision de crédits pour 
 - de contribuer à la formation des agents des services des visas ; 2/ Dans le domaine de l’information du public : D’actualiser les pages du site Internet du MAEE relatif aux visas ; 3/ Dans le domaine du traitement des demandes de visa : d’apporter son expertise dans l’analyse des dossiers de certaines catégories de demandeurs ; de traduire certaines problématiques en modification des instructions ou en projet de textes ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 35 -->
 
 de suivre les interventions des parlementaires et des personnalités ; 4/ Dans le domaine des recours après un refus de visa : de l’aide à la rédaction de la motivation en cas de refus dont le motif doit être communiqué au demandeur ; des recours hiérarchiques contre les refus de visa ; du traitement des recommandations de la Commission des recours contre les refus de visa ; du contentieux visas (Conseil d’État). ACTION n° 02 : Garantie de l’exercice du droit d’asile
 
@@ -723,7 +695,6 @@ OFPRA : Il est prévu une subvention pour charges de service public à l’OFPRA
 - fonctionnement et investissements : 13 500 000 € La présentation de l’office est détaillée dans la partie « Opérateurs »
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p036-t154 pages=36 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -750,7 +721,6 @@ La prévision de crédits pour 2008 est de 5,28 M€ en AE = CP. Deux types d’
 - d'autre part, dans le nouveau dispositif de prise en charge sociale mis en place par les réglementations relatives à l’allocation temporaire d’attente et aux procédures rénovées d’admission en CADA. Ainsi, les plates formes sont désormais appelées à assurer l’enregistrement et le suivi de la demande d’hébergement, notamment l’établissement du diagnostic de la situation personnelle, familiale et sociale des demandeurs d’hébergement en CADA et la présentation aux demandeurs d’asile de l’invitation à se présenter au gestionnaire d’un CADA. Enfin les plates formes offrent également un accompagnement administratif et social aux demandeurs d’asile qui ne peuvent être accueillis en CADA. Le financement de ces structures est assuré sur la base d’un forfait par plate-forme, complété par une enveloppe de crédits complémentaires, variant en fonction du flux de demandeurs d’asile accueillis localement ; 1.1.2) Le financement d’associations, notamment, offrant une prise en charge médico-psychologique à des demandeurs d'asile victimes de tortures ou une action de soutien aux demandeurs d'asile hors CADA. Les actions d’appui aux associations agissant spécifiquement en faveur des demandeurs d’asile, qu’il s’agisse d’assurer leur accompagnement social ou administratif, ou d’offrir une prise en charge adaptée aux personnes victimes de torture répondent à la tradition française dans l’accomplissement par notre pays de ses obligations internationales en matière d’asile. -
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 37 -->
 
 Explications des prévisions pour 2008 Pour 2008, il est proposé une diminution de 6,6 % de la dotation 2007 pour tenir compte, d'une part, de la baisse des flux des demandeurs d'asile  et, d'autre part, du projet d'un redéploiement d'activité des plates-formes associatives vers certaines plates-formes de l'ANAEM (cartographie à définir). Un montant de 4 780 000 € permettra donc de financer les plates formes et points d'accueil qui seront maintenues. Il sera réparti comme suit :
 
@@ -761,7 +731,6 @@ Explications des prévisions pour 2008 Pour 2008, il est proposé une diminution
 - enfin le solde soit 980 000 € sera réparti entre les régions en fonction du flux de demandeurs d'asile qu'elles accueillent. En outre, un crédit de 500 000 € permettra de financer des associations exerçant une action de portée nationale et répondant aux besoins spécifiques des demandeurs d’asile. Autorisations d’engagement : 5 280 000 € Crédits de paiement : 5 280 000 € Ces dépenses constituent un transfert aux autres collectivités. 1.2) Hébergement des demandeurs d'asile 1 2.1) Dispositif pérenne : les centres d'accueil de demandeurs d'asile (CADA) La prévision de crédits pour 2008 est de 192,90 M€ en AE = CP. L'État finance, au titre de l’aide sociale, un dispositif national d’accueil des demandeurs d'asile (DNA). Ce dispositif spécifique d’hébergement pérenne comporte notamment 271 centres d’accueil pour demandeurs d’asile (CADA) et deux centres de transit (soit 20 689 places prévues en année pleine 2008) qui, outre l’hébergement, offrent aux demandeurs d'asile des prestations d’accompagnement social et de suivi administratif de leur demande auprès de l’OFPRA ou de la Commission de Recours des Réfugiés (CRR). Le parc de places de centres d'accueil pour demandeurs d'asile En raison de l’augmentation des besoins résultant de la forte croissance de la demande d’asile entre 1997 et 2003, l’évolution de la capacité des CADA, sur la période récente a été la suivante : 5 282 places au 1er janvier 2001, 6 782 places au 1er janvier 2002, 10 317 au 1er janvier 2003, 12 470 début 2004, 15 470 début 2005, 17 470 fin 2005, 19 6410 fin 2006 et 20 410 prévues fin 2007, soit près du quadruplement de la capacité en 7 ans. Les quatre premiers opérateurs (AFTAM, ADOMA, FTDA, Forum réfugiés) gèrent près de 50% des places. A ces places de CADA au sens strict doivent être ajoutées les 246 places des centres de transit et les 33 places du centre d’accueil et d’orientation des mineurs isolés demandeurs d’asile (CAOMIDA), soit un total de 20 689 places. La LFI pour 2007 a prévu la création de 1 000 places supplémentaires financées sur 6 mois. Ces nouvelles places ont été créées par priorité dans les régions dont les CADA assurent la sortie des déboutés et réfugiés dans les conditions prévues par le décret n° 2007-399 du 23 mars 2007 relatif aux CADA. Ces ouvertures impliquent un complément de financement sur 6 mois en loi de finances pour 2008 pour en assurer le financement en année pleine. Les objectifs fixés par le plan de cohésion sociale étant à présent atteints, il n’est pas prévu de créer de nouvelles places de CADA en 2008.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p038-t151 pages=38 -->
 - **Titre** : Répartition des places de CADA sur le territoire (non comprises les 246 places de transit et les 33 places du centre d’accueil et d’orientation des mineurs demandeurs d’asile, CAOMIDA) :
@@ -798,7 +767,6 @@ Explications des prévisions pour 2008 Pour 2008, il est proposé une diminution
 La composition des coûts : Les CADA sont des structures hétérogènes, ce qui entraîne des différences de coûts. Certains CADA sont spécialisés dans l'accueil de catégories particulières de populations : personnes isolées, couples avec enfants, parent seul avec enfants. Ces centres peuvent être en résidences ou constitués d'un ensemble de logements répartis. Leur capacité d’hébergement est hétérogène (de 12 places à 210 places). Le gestionnaire peut être propriétaire ou locataire du ou des biens immobiliers, il peut s'agir d'une association locale gérant ou non d'autres structures sociales, ou d'une association ou société à compétence nationale. Enfin, ils relèvent de diverses conventions collectives qui ont une incidence différente sur leurs charges de personnels. Le poste “hébergement” varie également sensiblement selon le mode de restauration proposé par le CADA. Le poste “accompagnement social” recouvre notamment les actions liées au suivi médical et social des personnes (accompagnement psychologique, apprentissage de l'économie familiale, vêtements…) et à l’aide à la scolarisation des enfants ainsi que l'animation de la vie du CADA. Par ailleurs, les coûts de personnel représentent en moyenne 39 % de l’ensemble des coûts. La principale catégorie socioprofessionnelle est celle des personnels socio-éducatifs. La circulaire de mars 2000 sur les missions des CADA prévoit un taux d'encadrement moyen d'un ETP pour 10 personnes. Pour autant, la structure des effectifs peut varier en fonction de différentes caractéristiques de l'établissement : par exemple, les structures collectives doivent avoir des animateurs, des personnels d'entretien, une animation des espaces collectifs et des veilleurs de nuit, ce dont n'ont pas besoin les structures dispersées. En outre, les frais d'interprétariat sont variables selon que l'établissement a ou non des bénévoles compétents ou qu'il accueille des personnes utilisant des langues rares. Afin de mieux définir la composition des coûts, ces références ont été testées en 2006 auprès d’un échantillon de plusieurs CADA présentant des caractéristiques différenciées (taille, situation, type de gestionnaire, zone urbaine ou rurale, etc). A partir de ces travaux, la mise en place d’un système de contrôle de gestion sur les prestations des CADA est engagée par l’administration. La phase de conception d’un cahier des charges est prévue en 2007. Le financement de l'État est apporté sous forme d'une dotation globale annuelle, qui résulte d'une analyse contradictoire d'un projet de budget basé sur ces variables. Le coût de 25,11 €/jour (base 2007) qui est utilisé pour déterminer l'enveloppe est donc un prix moyen de référence. Explications des prévisions pour 2008 : Pour l'année 2008, il est prévu un flux de demandeurs d'asile de 30 600, contre 36 000 attendus en 2007. La durée moyenne d'hébergement devrait être de 13 mois (contre 17 mois constatés en 2006), couvrant notamment des délais de traitement de la demande d’asile de 10 mois et les délais de sortie. L'objectif est d'héberger 77% des demandeurs d'asile dont 62 % en CADA, les autres étant pris en charge dans les capacités d’accueil d'urgence. Il convient donc de disposer de 25 526 places, dont 20 689 places de CADA. Le taux de revalorisation retenu pour les établissements sociaux et médico-sociaux en 2008 est de 1,51%. Le coût journalier moyen d’une place de CADA en 2008 est de 25,11€ x 1,0151 soit 25,48 €. Compte tenu de ces éléments, le coût de financement des places de CADA en 2008 sera de : 25,48€ X 365jours X 20 689 places = 192 480 000 €, auxquels il faut ajouter un surcoût résultant pour les CADA de la prise en charge d’un nombre croissant de demandeurs d’asile isolés, soit 400 000 €, pour un total arrondi à 192 900 000 € Autorisations d’engagement : 192 900 000 € Crédits de paiement : 192 900 000 € Ces dépenses constituent un transfert aux entreprises pour 39 749 000 € et aux autres collectivités pour 153 151 000 €.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 39 -->
 
 ### 1.2.2) Dispositifs d'hébergement d'urgence
 
@@ -807,7 +775,6 @@ La prévision de crédits pour 2008 est de 35,30 M€ en AE = CP. Le parc de pla
 - dispositif à gestion nationale Le dispositif d’urgence géré par ADOMA (ex SONACOTRA) est destiné à l'hébergement hors Ile de France de demandeurs d’asile arrivant en région parisienne (qui représentent plus de 40 % des demandeurs) et à la prise en charge des demandeurs d’asile des autres régions qui accueillent une part importante du flux national. Outre des demandeurs d’asile remplissant les conditions d’admission en CADA mais auxquels il n’a pas été possible de trouver une place adaptée, ce dispositif pourrait également accueillir à compter du 1er janvier 2008 des demandeurs d’asile en procédure prioritaire ou en procédure « Dublin », (personnes déjà identifiées dans un autre État membre de l’Union européenne et en instance de réadmission dans cet État), qui ne disposent pas d’un titre de séjour provisoire. Ces personnes sont néanmoins autorisées à demeurer sur le territoire et doivent être prises en charge. Les prestations dont bénéficient les demandeurs d'asile sont d'une part, l'hébergement, et d'autre part, un accompagnement administratif. Ce dispositif offre donc des conditions d’hébergement de qualité dans des structures collectives pour un coût inférieur à l’hébergement en hôtel. Par ailleurs, le dispositif est utilisé, en tant que de besoin pour accueillir temporairement les étrangers en situation irrégulière se trouvant dans le Calaisis, conformément aux décisions arrêtées depuis le 4 avril 2006, par le comité interministériel de contrôle de l’immigration (CICI). A ce titre, le dispositif met actuellement à disposition 62 places d'hébergement dans des centres gérés par ADOMA. Sur le 1er semestre 2007, 3 204 migrants du Pas de Calais ont bénéficié de ce dispositif
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Explications des prévisions pour 2008 Le maintien d'un financement en année pleine de 1 500 places, est prévu au titre du PLF 2008. Le coût moyen journalier d’une place d’hébergement d’urgence du dispositif national est évalué à 17,69 €. Crédits prévus en LFI 2008 : 17,69 X 365jours X 1 500 places = 9 687 630 € arrondis à 9 690 000 € en AE = CP.
 
@@ -818,7 +785,6 @@ Explications des prévisions pour 2008 Le maintien d'un financement en année pl
 - environ 13 % de la dotation déconcentrée, destinés à divers secours d'urgence (alimentation principalement). Explications des prévisions pour 2008 Le montant de 25 610 000 €, correspond au financement de 3 510 places sur la base d'un coût moyen journalier évalué en moyenne à 17,69 € et à divers secours d’urgence dont la part représente environ 13 % de ces crédits. Hébergement : 3 510 places * 365 jours*17,69 €/J*1,13 (autres dépenses) = 25 609 804 € arrondis à 25 610 000 € en AE = CP. Autorisations d’engagement : 35 300 000 € Crédits de paiement : 35 300 000 € Ces dépenses constituent un transfert aux entreprises pour 12 596 000 € et aux autres collectivités pour 22 704 000 €. 2) Allocation temporaire d’attente : La prévision de crédits pour 2008 est de 28,04 M€ en AE = CP. Conformément à la directive européenne 2003/9/CE du Conseil du 27 janvier 2003 relative aux normes minimales d'accueil des demandeurs d’asile dans les États membres, l’allocation temporaire d’attente (ATA) créée par la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 (article L351-9 du code du travail), est versée aux demandeurs d’asile pendant toute la durée de la procédure d’instruction de leur demande, y compris en cas de recours devant la Commission des recours des réfugiés. Cette prestation est servie aux demandeurs d’asile ne pouvant être hébergés en CADA alors qu'ils ont accepté l’offre de prise en charge qui leur a été présentée lors de leur admission au séjour. La gestion de l'ATA (y compris les décisions d’attribution et de rejet) est confiée à l'Unédic et aux Assédic. L’objectif de rationalisation de la gestion a par ailleurs conduit à organiser les modalités de transmission des informations nécessaires au service de l'allocation entre les partenaires concernés : Unédic, Assédic, Agence nationale de l’accueil des étrangers et des migrations (ANAEM), Office français de protection des réfugiés et apatrides (OFPRA), préfectures, gestionnaires de CADA, DDASS et DRASS. Compte tenu de la baisse de la demande d'asile, il est possible de prévoir une forte diminution du besoin de financement sur l'allocation temporaire d'attente. Cette baisse sera cependant atténuée par le fait que l’allocation d'insertion qui l'a précédée n'était versée que pendant un an au maximum, alors que la nouvelle prestation peut être versée pendant toute la durée de la procédure de la demande d’asile. Le nombre de bénéficiaires de l'ATA est établi à partir du flux de primo-demandeurs adultes tel qu’estimé par l’OFPRA en excluant les personnes qui ne peuvent juridiquement en bénéficier (personnes hébergées en CADA ou ayant refusé l’offre de prise en charge, personnes dont la demande d’asile est examinée en procédure prioritaire) et à partir d’une estimation du stock de bénéficiaires au 31 décembre 2007. L’évaluation du coût intègre la durée de traitement de la demande d’asile qui détermine la durée de versement de cette allocation, augmentée d’un mois et demi, la réglementation prévoyant l’interruption des droits à l’allocation au terme du mois qui suit celui de la notification de la décision définitive sur la demande d’asile. Explications des prévisions pour 2008 Les 28 040 000 M€ qui sont prévus en 2008 permettraient de financer environ 13 226 bénéficiaires pour une moyenne de versement de l'allocation de 10 mois, sur la base des éléments suivants : 1) le montant de l’allocation (base 2007) est de 306,6 €/mois. Une revalorisation sera appliquée au 1er janvier 2008 (inflation), avec prise en compte des frais de gestion de l'allocation par l’Unedic (31,10 € par nouveau dossier et 8,5 € par dossier et par mois en 2007. 2) l'hypothèse de délai d'instruction et de décision sur les demandes d'asile en 2007 est de 13 mois, en 2008 de 10 mois. On considère donc qu’en moyenne un allocataire (stock 2007 qui reste sur une partie de 2008 ou en flux 2008) perçoit une demi-fois la durée moyenne 2007 et une demi-fois la durée moyenne 2008, augmentée d’un mois et demi (puisque le versement de l’allocation prend fin au terme du mois qui suit celui de la notification de la décision définitive concernant la demande) ; 3) le coût de la gestion de l'ATA est donc de 5 811(effectif des entrées 2008) x [31,10 € + 8,50 € X5,75 (durée de traitement 2008 augmentée d'1,5 mois / 2)] + [7 415(stock ATA 2007 x 8,50 € x 7,25(durée de versement 2007 augmentée d'1,5 mois / 2)] X1,014 (revalorisation) = 934 588 € 4) le montant de l’allocation est donc de [5 811 (Effectif des entrées 2008)X 310,89 € (après revalorisation) x 5,75 (durée de versement 2008 augmentée d'1,5 mois / 2) + 7 415(stock ATA 2007) x 310,89 € (après revalorisation) x 7,25 (durée de versement 2007 augmentée d'1,5 mois / 2)] = 27 101 112 €
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 41 -->
 
 <!-- tableau id=p041-t374 pages=41 -->
 |  | Nombre de bénéficiaires | Coût unitaire | Délai de versement | Prévision 2008 en AE = CP |
@@ -849,7 +815,6 @@ Le montant des crédits inscrits est donc de : 27 101 112 + 934 588 (frais de ge
 Ces dépenses regroupent deux catégories de crédits relatifs au fonctionnement hôtelier des CRA police et gendarmerie d’une part, aux frais d’éloignement d’autre part.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 1) Centres de rétention administrative : La prévision de crédits pour 2008 est de 27,61 M€ en AE=CP. La dotation des CRA au titre du fonctionnement hôtelier sous-traités par la DGPN et la DGGN depuis le 1er janvier 2007 intègre un transfert de 25,09 M€ de la DGPN au titre des 2053 places de CRA ouverts en juin 2008 et, de 2,52 M€ de la DGGN au titre des 338 places prévues à mi-2008 pour la DGPN. Les ouvertures prévues en 2008 au titre de la DGPN concernent les sites de Coquelles (96 places), de Nanterre (30 places), de Roissy en France (96 places) et d’Orly (136 places), Au titre de la DGGN ce sont  95 places qui seront ouvertes en octobre 2008 pour le CRA de METZ 2. Le coût moyen à la place est de 31,5 €/jour. Le financement de la réalisation des centres au titre de l’investissement, n’est pas imputé sur cette action et reste à la charge des ministères intéressés jusqu’au terme du plan triennal prévu au 1er semestre 2009. 2) Éloignement : La prévision de crédits pour 2008 est de 39,60 M€ en AE=CP. Ce montant transféré du programme 176 « Police nationale » action 04 de la DGPN prend en compte un objectif de 26.000 reconduites en 2008, pour un montant moyen de 1 523 € par reconduite, il s’agit essentiellement des frais de billetterie d’avion, de train ou de bateau. Depuis le 1er janvier 2007, ce sont au total 17 vols groupés qui ont pu être organisés dont 10  par la France et 7 par les autres états membre de l’UE.
 
@@ -864,7 +829,6 @@ Ces dépenses regroupent deux catégories de crédits relatifs au fonctionnement
 Assistance sanitaire et sociale en centre de rétention administrative (CRA) : Les personnes retenues en centre de rétention administrative (CRA) doivent, aux termes du décret n° 2005-617 du 30 mai 2005 relatif à la rétention administrative et aux zones d’attente pris en application des articles L111-9, L551-2, L553-6 et L821-5 du Code de l’entrée et du séjour des étrangers et du droit d’asile, bénéficier de prestations d’information, de soutien et d’aide pour préparer les conditions matérielles de leur départ, fournies par l'ANAEM, d'une couverture sanitaire sur place, par convention avec un hôpital, et enfin de prestations permettant l'exercice effectif de leurs droits, ces dernières étant actuellement assurées par l'association CIMADE. Ces prestations sont financées par le programme 303 et l'ANAEM. Le volontarisme du gouvernement dans la politique de reconduite à la frontière des étrangers en situation irrégulière amène le ministère de l'intérieur et le ministère de la défense à développer fortement la capacité d’accueil des centres de rétention administrative au titre du plan triennal lancé en 2005 par le CICI : fin 2006, le nombre de places était de 1 524 contre 1 099 fin 2004. Ce ministère envisage de porter cette capacité à 1 950 places fin 2007 et à 2 290 places fin 2008. Compte tenu des dates d'ouverture prévues, ce nombre équivaut à 2 155  places à financer en année pleine 2008. 1 Prise en charge sanitaire dans les Centres de rétention administrative (CRA) : La prévision de crédits pour 2008 est de 8,09 M€ en AE = CP. Le décret du 30 mai 2005 précité a confirmé le principe de la gratuité des soins apportés aux étrangers placés en rétention administrative en l'attente de reconduite à la frontière. Dans les centres de rétention administrative (CRA), le service public hospitalier intervient en application des articles L 6112-1 et L 6112-8 du code de la santé publique, dans des conditions précisées par voie de convention passée entre le préfet territorialement compétent et un établissement public hospitalier. La sous-action intègre également la couverture financière des interventions sanitaires sur la zone d'attente pour personnes en instance de l’aéroport de Roissy (ZAPI). La zone sanitaire de la ZAPI a pour objet d'accueillir et d'isoler avant leur entrée sur le territoire français des personnes cliniquement indemnes mais susceptibles de développer une affection, par exemple en période de maladie épidémique de type SRAS ou grippe aviaire et de répondre aux problèmes de santé des personnes présentes. L'équipe médicale intervenant dans la ZAPI de Roissy a effectué 7 400 consultations en 2006 (qui peuvent concerner plusieurs fois la même personne) et a diagnostiqué 2 527 pathologies. Explications des prévisions pour 2008 Les éléments physiques de base de la prise en charge en CRA ont été fixés par une circulaire interministérielle du 7 décembre 1999 De fait, les normes de 1999 ne sont qu'imparfaitement utilisées pour la détermination des financements afférents. Face à la réalité, évolutive, des situations locales (capacité de négociation avec les centres hospitaliers, ouvertures de places en cours d'année, historique des institutions…), des écarts par rapport aux conditions de référence peuvent se rencontrer. Ces normes étant anciennes, un groupe de travail a été mis en place pour les mettre à jour en 2007, ce travail est en cours. Les dotations sont actuellement globalement forfaitisées par groupes homogènes de taille du CRA. Modalités de détermination des crédits demandés : Il est inscrit en LFI pour 2007, 6 528 177 M€. Ce montant prend en compte l’ouverture de 4 nouveaux CRA (Hendaye, Roissy et Martinique-Lamentin), les extensions (Mesnil Amelot) et les augmentations de places (Rouen, Vincennes et Guyane-Rochambeau En tenant compte des dates d'ouverture prévues en 2008 et de l’inflation, le coût de la place est estimé à 3 643 €. La dotation de la ligne budgétaire pour les interventions sanitaires en CRA atteindrait 8 093 521 €  dont 0,24 M€ pour les interventions sanitaires à la ZAPI de Roissy. Le montant des crédits inscrits à cette sous-action pour 2008, correspond à une augmentation de + 24% pour suivre la hausse du nombre de places de CRA. Il est à noter que les extensions prévues au plan triennal s’achèveront en 2009, avec l’ouverture du Mesnil Amelot 2.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 43 -->
 
 <!-- tableau id=p043-t402 pages=43 -->
 | Nombre de places | Coût moyen d’intervention | Prévision 2008 en AE = CP |
@@ -875,7 +839,6 @@ Assistance sanitaire et sociale en centre de rétention administrative (CRA) : L
 Autorisations d’engagement : 8 093 521 € Crédits de paiement : 8 093 521 € Ces dépenses constituent un transfert aux autres collectivités. 2) Accompagnement social : actions d’information, de soutien et d’aide à l’exercice des droits dans les CRA : La prévision de crédits pour 2008 est de 5,16 M€ en AE et 3,86 M€ en CP. Le décret du 30 mai 2005 précité prévoit que, pour permettre l'exercice effectif de leurs droits par les étrangers maintenus dans un centre de rétention administrative, l'État passe une convention avec une association à caractère national ayant pour objet d'informer les étrangers et de les aider à exercer leurs droits. L'association assure à cette fin dans chaque centre des prestations d'information, par l'organisation de permanences et la mise à disposition de documentation. L'association CIMADE est à ce titre titulaire d’un marché public avec l'État dans un cadre pluriannuel. En 2007, ce marché était d'un montant de 3 881 027 € pour 62,38 ETP d'intervenants sociaux, dont 1,5 outre-mer, correspondant à une couverture de 1 521 places de CRA, soit un coût moyen annuel de 2 552 € par place et de 62 215 € par intervenant. Au titre de l’année 2007, le montant estimatif du financement résulte de la revalorisation du coût par intervenant (évolution de la convention collective de l'opérateur intervenant) et de l’augmentation du nombre de places en CRA. Ce coût comprend les coûts salariaux pour 82,8%, les frais de fonctionnement pour 11,6 % et les frais de déplacement pour 5,6%, ce qui est justifié s'agissant d'une prestation effectuée sur place dans le CRA. L'association a fait l'objet d'un contrôle favorable de l'IGAS en 2007. Modalités de détermination des crédits demandés : Le calcul du coût 2008 au titre de cette mission doit comporter deux éléments, la revalorisation du montant par intervenant selon un indice prévu dans le marché et l’évolution du nombre de places. S’agissant du 1er point, la prévision est que la hausse 2007-2008 pourrait être égale à l'évolution du coût de la vie (soit 1,4%). La programmation d'ouvertures de places de CRA du ministère de l'intérieur et du ministère de la défense (établie en mars 2007), compte tenu des dates d'ouverture prévues, équivaut à une capacité de 2 155 places en année pleine, le nombre moyen d'ETP à financer en 2008 serait donc de 81,47, dont 2,5 outre mer, (soit un ratio de 1 ETP pour 26,4 places de CRA). Le crédit de 5,16 M€ inscrit pour 2008 vise à permettre de suivre l'augmentation du nombre de places de CRA La prévision 2008 est de [78,97 (ETP métropole) X 5207,55 (coût mensuel d'un intervenant en métropole) + 2,5 (ETP outre mer) X 7 290,60(coût mensuel d'un intervenant outre mer)] X12 mois = 5 160 000 €
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p044-t191 pages=44 -->
 |  | Places de CRA par ETPT | Besoin d’ETPT pour 2008 | Coût moyen annuel d’1 ETPT | Prévision 2008 en AE | Prévision 2008 en CP |
@@ -904,7 +867,6 @@ Les effectifs portés à l'action 04 "Soutien du programme immigration et asile"
 -Service des étrangers en France : 137 ETPT (dont 3 au titre de la mission « Visas biométriques »), - Ambassadeur au co-développement : 3 ETPT (ces emplois contribuent directement au fonctionnement du programme 301 « co-développement »), - Sous-direction des étrangers et de la circulation transfrontière de la DLPAJ : 101 ETPT, - Mission visas biométriques : 8 ETPT - Comité interministériel de contrôle de l’immigration (CICI) : 1 ETPT
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 45 -->
 
 La masse salariale des services transférés se répartit comme suit : 1/ Au titre des emplois transférés du ministère des affaires étrangères et européennes : 6 305 295 € dont 240 761 € au titre des emplois affectés au co-développement. Les crédits consacrés à l’action sociale s’élèvent à 14 804 € ; 2/ Au titre des emplois transférés du ministère de l’intérieur, de l’outre-mer et des collectivités territoriales: 5 126 410 € dont 415 000 € au titre des emplois de la mission « visas biométriques » et du secrétariat général du CICI. Les crédits consacrés à l’action sociale s’élèvent à 68 205 €. Par ailleurs 120 emplois sont créés aux fins de dotation des services du cabinet du ministre (bureau du cabinet, secrétariat, chauffeurs, personnels des appartements du ministre) d’une part, du secrétariat général d’autre part qui devrait regrouper un ensemble de services à compétence transversale dont la gestion des ressources humaines, les affaires budgétaires et financières, les  affaires générales et la logistique, la communication, les systèmes d’information notamment et des entités spécifiques comme le pôle des affaires internationales et du co-développement. La répartition précise de ces ETPT ne sera arrêtée qu’au terme de la réflexion conduite au second semestre 2007 en lien avec la DGME et qui doit s’achever avant la fin 2007 par la publication du décret d’organisation de l’administration centrale du ministère. La répartition indicative des 120 ETPT par catégorie est de 22 A et A+, 29 B et 69 C pour une masse salariale totale de 6 931 809 €. Ce montant inclut les indemnités versées aux collaborateurs de cabinet (ISP) ainsi que la rémunération des contractuels de cabinet. La ventilation prévisionnelle à ce stade des 120 ETPT est de 50 à 60 ETPT au titre des services du cabinet du ministre et de 60 à 70 ETPT au titre des services transverses et du pôle affaires internationales, européennes et co-développement. Le coût moyen de référence retenu (hors Cas pensions) est de :
 
@@ -921,7 +883,6 @@ La masse salariale des services transférés se répartit comme suit : 1/ Au tit
 Cette action se décompose en 2 rubriques : 1/ Frais d’étude : développement des connaissances sur les populations et les migrations : La prévision de crédits pour 2008 est de 0,5 M€ en AE = CP Le programme «immigration et asile» intègre le suivi des questions relatives à la démographie et à l'immigration dans notre pays. Par ailleurs, la création du ministère de l’immigration, de l’intégration, de l’identité nationale et du co-développement implique des réflexions nouvelles qui doivent alimenter la nouvelle administration qui se mettra en place à la fin de l’année 2007. A cette fin, un nouveau programme d’études sera lancé.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Explications des prévisions pour 2008 Dans le cadre du nouveau ministère, il est envisagé de développer les soutiens aux opérateurs et les études sur les populations et les migrations. 500 000 € sont prévus à ce titre. Autorisations d’engagement : 500 000 € Crédits de paiement : 500 000 € 2/ Fonctionnement courant des services : La prévision de crédits pour 2008 est de 5,95 M€ en AE = CP. Les besoins de fonctionnement des services transférés ou dont la création est programmée dés le 1er janvier 2008 font l’objet d’une enveloppe de crédits constitué :
 
@@ -944,7 +905,6 @@ Explications des prévisions pour 2008 Dans le cadre du nouveau ministère, il e
 -mars 2007 : notification d’un marché d’assistance à maîtrise d’ouvrage, destiné à apporter l’expertise du pilotage de projets interministériels lourds, et les expertises techniques nécessaires à la conception d’un système et au suivi de sa réalisation répondant aux objectifs fonctionnels du ministère ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 47 -->
 
 -décembre 2007 : publication de l’appel d’offres de réalisation ; - printemps 2008 : notification du marché de réalisation ; - printemps 2009 : pilotes et déploiement Le coût du projet est évalué à 12,4 M€ en AE et 5 M€ en CP en 2008, couvrant ainsi la poursuite de l’assistance à maîtrise d’ouvrage dans la conduite des opérations, et le début de réalisation de l’application. Il convient de souligner qu’un reliquat de 2 M€ de CP correspondant aux engagements antérieurs portés par le ministère de l’intérieur, de l’outre mer, et des collectivités territoriales, reste provisionné sur le programme 108 « administration territoriale » de la mission « administration générale et territoriale de l’État ». Le coût global du projet, qui s’élève à 18,5 M€, comprend le financement de l’assistance à maîtrise d’ouvrage et de la maitrise d’œuvre et des matériels, mais n’intègre pas la production du titre de séjour biométrique, exigible par l’Union européenne à partir de 2010. L’échéancier indicatif AE/CP est le suivant :
 
@@ -959,7 +919,6 @@ Explications des prévisions pour 2008 Dans le cadre du nouveau ministère, il e
 2/ EURODAC : La prévision de crédits pour 2008 est de 0,6 M€ en AE = CP. Depuis 2002 la partie française du système EURODAC a mis en œuvre 39 bornes opérationnelles. Le montant de 600 k€ en AE et CP en 2008 correspondra à l’acquisition de 10 bornes complémentaires (pour un total final de 49 bornes) et la maintenance associée au système déjà existant. Ces deux applications nationales seront conduites en lien avec la direction des systèmes d’information du ministère de l’intérieur, de l’outre-mer et des collectivités territoriales. 3/ Réseau Mondial Visa (RMV) : Les crédits relatifs au développement du système d’information Réseau Mondial Visa (RMV) sont inscrits sur le programme 151 « Français à l’étranger et étrangers en France » de la mission « Action extérieurs de l’État ». Toutefois les services du ministère de l’immigration, de l’intégration, de l’identité nationale et du co-développement sont associés aux choix de développement de cette application en lien avec la direction des systèmes d’information du ministère des affaires étrangères et européennes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2008 -->
 
 # OPÉRATEURS
 
@@ -998,7 +957,6 @@ Explications des prévisions pour 2008 Dans le cadre du nouveau ministère, il e
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2008 OPÉRATEURS Programme n° 303 Immigration et asile 49 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1041,7 +999,6 @@ Total
 [^45]: 45 257
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1057,7 +1014,6 @@ Total
 La prévision pour 2008 s’inscrit dans le cadre de l’application du schéma prévisionnel des emplois pour la période 2006/2008 qui comprend en 2008 du plan de transformation de 120 emplois vacants de contractuels de catégorie A et C sur 3 ans, à raison de 20 A et de 20 C par an.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 303 Immigration et asile 51 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1128,7 +1084,6 @@ CODEVELOPPEMENT
 CODEVELOPPEMENT
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Immigration et asile Programme n° 303 ANALYSE DES COÛTS PLF 2008 -->
 
 <!-- tableau id=p052-t171 pages=52 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1164,7 +1119,6 @@ Le présent programme bénéficie également de soutien externe :
 -d’une part du programme « Conception, gestion et évaluation des politiques de l’emploi et du travail » de la mission « Travail et emploi » au titre du coût de fonctionnement des services de la main d’œuvre étrangère (SMOE), conformément aux recommandations du CIAP, selon une affectation directe (pour un montant de 7,3 M€) sur l’action « circulation des étrangers » ; - d’autre part du programme « Conduite et soutien des politiques sanitaires et sociales » de la mission «Solidarité, insertion et égalité des chances » au titre du financement de dispositifs gérés par les services déconcentrés des affaires sanitaires et sociales. Ce soutien, qui concerne également le programme « Intégration et accès à la nationalité française », est partagé entre ces deux programmes au prorata des crédits relevant d’une gestion déconcentrée, puis ventilé sur chacune des actions comportant des dispositifs à gestion déconcentrée, en fonction du poids respectif de ces actions dans le total des crédits correspondant au financement de ces dispositifs déconcentrés (soit 13,16 M€). Les choix opérés pour la répartition en analyse des coûts, compte tenu de la création nouvelle de la mission et du programme, ne manqueront pas d’être affinés ultérieurement grâce au retour d’expérience lié à l’exécution de la gestion du programme.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2008 Intégration et accès à la nationalité française Programme n° 104 55 -->
 
 ## PROGRAMME 104
 
@@ -1185,7 +1139,6 @@ Le présent programme bénéficie également de soutien externe :
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Intégration et accès à la nationalité française Programme n° 104 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1198,7 +1151,6 @@ Le présent programme bénéficie également de soutien externe :
 L’immigration est un sujet central pour la société française depuis plusieurs décennies. Les questions soulevées par la maitrise des flux migratoires, l’intégration des étrangers en situation régulière titulaires d’un titre de séjour, l’accès à la nationalité et au-delà la prise en compte dans le débat public du concept d’identité nationale, ont été au centre des engagements du Président de la République durant la campagne présidentielle. Cet engagement s’est traduit depuis le 18 mai 2007 par la création d’un nouveau ministère de plein exercice en charge de l’immigration, de l’intégration, de l’identité nationale et du co-développement, qui regroupe sous l’autorité directe ou conjointe du ministre l’ensemble des administrations concernées. La création d’une nouvelle mission au sein du budget général marque incontestablement une nouvelle étape en individualisant au sein du budget de l’État les crédits et les emplois consacrés à l’ensemble de cette politique. Cette mission comprend deux programmes dont l’un est plus spécifiquement consacré à l’intégration des étrangers en situation régulière et à l’accès à la nationalité française. Dans ce domaine les résultats enregistrés depuis la loi du 10 décembre 2003, confortés par ceux résultant de la loi du 24 juillet 2006  relative à l’immigration et à l’intégration dans les domaines clefs de l’accueil des étrangers et de leur intégration  professionnelle et citoyenne dans la société française sont encourageants. La généralisation du contrat d’accueil et d’intégration en 2006 (96 000 contrats signés en 2006), et le déploiement des implantations de l’ANAEM sur l’ensemble du territoire ont marqué  une inflexion forte de la politique conduite par le gouvernement depuis 2003. Le développement et la modernisation des procédures de naturalisation avec la nouvelle application informatique PRENAT constituent en ce domaine une avancée significative qui permet de traiter les 100 000 demandes annuelles de naturalisation plus efficacement avec les préfectures. Ces bons résultats qui s’inscrivent dans la dynamique de l’action publique conduite par le comité interministériel de contrôle de l’immigration et le comité interministériel à l’intégration représentent une première étape. La seconde étape est marquée par les objectifs assignés par le Président de la République et le Premier ministre au ministre de l’immigration, de l’intégration, de l’identité nationale et du co-développement par leur lettre de mission du 9 juillet 2007. Cette ambition se décline d’abord par la priorité à l’immigration économique qui devra atteindre à terme 50% du flux total des entrées à fin d’installation durable en France. Elle porte ensuite sur la réforme des conditions du regroupement familial subordonné à l’accès à un logement autonome et à la possession de revenus suffisants pour vivre en famille. Le projet de loi relatif à la maîtrise de l’immigration, à l’intégration et à l’asile adopté en conseil des ministres le 4 juillet 2007, consacre une inflexion majeure de notre politique en matière d’intégration. Il  crée un « contrat d’accueil et d’intégration pour la famille », signé par les conjoints et l’État. Dans ce cadre, les parents recevront une formation sur leurs droits et devoirs en France – parmi lesquels l’égalité dans l’exercice de l’autorité parentale, mais aussi le devoir, qui pèse sur les parents, de s’assurer du respect, par leurs enfants, de l’obligation d’assiduité scolaire. Par ailleurs, les personnes entrant dans notre pays durablement, qu'il s'agisse d’étrangers candidats au regroupement familial ou de conjoints de Français commenceront leur parcours d’intégration à l’étranger en subissant un test de connaissance de la langue française et des valeurs de la République et en recevant, le cas échéant, une formation complémentaire dans ces deux domaines. Une fois établis en France, ils seront, chaque fois qu'ils le souhaitent, accompagnés dans leur démarche d'intégration professionnelle permettant ainsi de concilier leur intégration et la réponse aux besoins de notre pays en termes d'emploi, qualifié ou non. L’intégration des étrangers désireux de s’installer durablement en France et au-delà de solliciter l’acquisition de la nationalité française doit devenir une priorité qui se traduira par un renforcement des actions d’intégration, de formation et de promotion sociale et professionnelle conduites par les opérateurs de l’État que sont l’Agence Nationale de l’Accueil des Étrangers et des Migrations (ANAEM) et l’Agence pour la Cohésion Sociale et l’Égalité des chances (ACSE). Le développement en 2008 de l’application TRINAT (Tribunaux/Nationalité) doit permettre de poursuivre le travail de modernisation des procédures d’acquisition de la nationalité française en coordination avec les ministères des affaires étrangères et européennes et de la justice. Telle est l’ambition du programme 104 « Intégration et accès à la nationalité » qui en regroupant d’une part les emplois transférés de la direction des populations et des migrations et du Haut Conseil à l’Intégration, d’autre part les crédits d’intervention consacrés aux actions d’insertion et de lutte contre les discriminations, les crédits en faveur des aides au retour ou à la réinsertion des étrangers dans leur pays d’origine, les dépenses de fonctionnement de la sous-direction des naturalisations, délocalisée en province, à Rezé depuis 1987, et enfin les dépenses de personnel affectées au programme 104, marque la volonté de fédérer les compétences, les moyens et les acteurs au service d’une politique d’immigration et d’intégration ambitieuse. Cette politique qui tient compte des intérêts des pays d’origine autant que des pays d’accueil, repose sur une meilleure coordination des autorités administratives. Au-delà de la création du nouveau ministère et, à compter du 1er janvier 2008, de son administration centrale, l’exercice de la revue générale des politiques publiques qui comportera notamment un audit des politiques d’immigration et d’intégration doit concourir à en évaluer rapidement les résultats, à proposer les réformes structurelles qui pourraient s’avérer nécessaires et notamment quant aux relations entre l’État et les deux  opérateurs que sont l’ANAEM et l’ACSE et à mettre sous tension la dépense publique. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 104 Intégration et accès à la nationalité française 57 -->
 
 ## OBJECTIF 1 : Améliorer les conditions d’accueil et d’intégration des étrangers
 
@@ -1209,7 +1161,6 @@ L’immigration est un sujet central pour la société française depuis plusieu
 - INDICATEUR 2.1 : Nombre de dossiers de demande de naturalisation ayant fait l’objet d’une décision par ETP d’agent instructeur
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Intégration et accès à la nationalité française Programme n° 104 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1242,7 +1193,6 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2008 Intégration et accès à la nationalité française CRÉDITS DU PROGRAMME Programme n° 104 59 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1281,7 +1231,6 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Intégration et accès à la nationalité française Programme n° 104 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p060-t237 pages=60 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1308,7 +1257,6 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2008 Intégration et accès à la nationalité française CRÉDITS DU PROGRAMME Programme n° 104 61 -->
 
 ## PRÉSENTATION DES DÉPENSES FISCALES1
 
@@ -1330,7 +1278,6 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que le chiffrage de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux » élargit la notion de « dépense fiscale » aux mesures dérogatoires applicables aux impôts directs locaux présentant un impact direct sur les ressources et les charges de l'État (mesures compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1360,7 +1307,6 @@ Action n°14 (0,75%)
 Action n°15 (6,85%)
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 104 Intégration et accès à la nationalité française 63 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1373,7 +1319,6 @@ Le responsable du programme est le secrétaire général du ministère de l'immi
 Le ministère est en charge de la conception des textes relatifs à l'intégration des migrants en situation régulière tels que les modalités du contrat d'accueil et d'intégration ; il élabore, en lien avec les ministères concernés, les textes relatifs à l’accueil et à la prise en charge des immigrants, à la lutte contre les discriminations. Dans le cadre de sa compétence juridique en matière de naturalisations, il participe, avec le ministère de la justice, à l’élaboration et à l’application des règles relatives à la nationalité.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## Environnement du programme
 
@@ -1398,7 +1343,6 @@ ACTION n° 14 : Naturalisation et accès à la nationalité
 ACTION n° 15 : Soutien du programme "intégration et accès à la nationalité"
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 104 Intégration et accès à la nationalité française 65 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1423,7 +1367,6 @@ a) problème collectif à résoudre et usagers concernés : Donner toutes les ch
 - renforcer les liens des acteurs de l'intégration au plan local par les plans départementaux d’accueil des nouveaux migrants (préfets- DDASS), prévus par la circulaire interministérielle du 12 mars 1993 modifiée par une circulaire du 24 novembre 2003 qui rappelle notamment leur articulation avec les programmes régionaux d'insertion des populations immigrées (PRIPI) dont ils doivent constituer le volet «accueil».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## ACTION n° 12 Intégration et lutte contre les discriminations
 
@@ -1452,7 +1395,6 @@ a) problème collectif à résoudre : faciliter, pour  les migrants âgés qui l
 - mettre en place le nouveau dispositif (après publication du décret en Conseil d’État pris pour l’application de la loi du 5 mars 2007).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 104 Intégration et accès à la nationalité française 67 -->
 
 ## ACTION n° 14 Naturalisation et accès à la nationalité
 
@@ -1469,7 +1411,6 @@ a) problème collectif à résoudre : répondre efficacement à la demande d'acq
 a) problème collectif à résoudre : Eu égard au nombre d'emplois limité du nouveau ministère de l'immigration, de l'intégration, de l'identité nationale et du co-développement, la taille critique de la mission "immigration, asile et intégration" ne justifie pas d'y créer un programme spécifique pour porter les crédits affectés aux fonctions support que représente la prise en charge des dépenses de personnel, de fonctionnement et d'investissement des services. Il a donc été choisi d'intégrer à chacun des programmes qui la composent une action "soutien du programme" pour porter ces dépenses. b) mise en œuvre : Pour financer les fonctions support que représente la prise en charge des dépenses de personnel, de fonctionnement et d'investissement des services, il a été choisi d'intégrer au programme 104 "intégration et accès à la nationalité" une action "soutien du programme" pour les porter. Ce soutien du programme  porte ainsi les effectifs de l’actuelle direction de la population et des migrations (231,1 ETPT) et ceux du Haut conseil à l'intégration (HCI) (8 agents). Les moyens de fonctionnement courant de la sous-direction des naturalisations étant inscrits sur l'action 14 "Naturalisation et accès à la nationalité", les crédits de fonctionnement hors titre 2 de la présente action concernent les autres services d'administration centrale du ministère concourant à la réalisation du programme. c) usagers concernés : Le responsable du programme et les responsables de BOP. d) principales actions à conduire : Mettre en place le nouveau ministère et  ses outils de gestion. Mener à bien les orientations et chantiers du nouveau programme en le dotant de moyens de fonctionnement appropriés et optimisés.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 104 Intégration et accès à la nationalité française 69 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1478,7 +1419,6 @@ a) problème collectif à résoudre : Eu égard au nombre d'emplois limité du n
 Le comité interministériel à l’intégration du 10 avril 2003 a affirmé la volonté du Gouvernement d'accompagner le migrant régulier dans son parcours d'intégration depuis son entrée sur le territoire national jusqu’à son éventuelle naturalisation. Les décisions de ce comité interministériel ont été prolongées et complétées par les 17 mesures du comité interministériel à l’intégration du 24 avril 2006. La réussite de l’accueil des étrangers en France est une condition primordiale pour leur bonne intégration. Proposition est donc faite aux immigrants de suivre d’une part une journée de formation civique conçue selon les préconisations du Haut conseil à l’intégration et destinée à les initier aux institutions, à l’organisation et aux valeurs de la République française et, d’autre part, selon leur niveau de maîtrise du français, de bénéficier d’une formation linguistique. Pour participer à ces formations, qui sont gratuites, ils signent le contrat d’accueil et d’intégration (CAI) qui formalise leur engagement et celui  des pouvoirs publics. Un nouveau pas dans le déploiement de cette politique d’accueil a été franchi avec l’adoption de la loi relative à l’immigration et à l’intégration du 24 juillet 2006. La signature du contrat d’accueil et d’intégration est rendue obligatoire pour les étrangers admis pour la première fois au séjour en France ou qui entrent régulièrement en France entre l'âge de seize ans et l'âge de dix-huit ans et qui disposent d’un titre de séjour d’au moins un an. Toutefois, en sont dispensés ceux des étrangers ainsi définis qui ont effectué leur scolarité dans un établissement d'enseignement secondaire français à l'étranger pendant au moins trois ans. Cette obligation n’est toutefois pas assortie d’une sanction immédiate en cas de refus de signature ou de non-respect des dispositions du contrat. Indicateur : La maîtrise du français est une condition majeure de la réussite de l’intégration. Une part importante des migrants primo-arrivants signataires du CAI (71 % en 2006) n’a pas besoin de suivre une formation linguistique car elle maîtrise suffisamment le français à l’oral. Depuis le 1er janvier 2007, s'ils ont réussi un test de connaissances orales et écrites en langue française, ils reçoivent sur la plate-forme d'accueil de l'ANAEM une attestation ministérielle de dispense de formation linguistique. Pour les autres, 25% sont orientés vers une formation linguistique gratuite, sanctionnée également par l'AMCL puis par le DILF depuis janvier 2007 (cf. infra), et 5 % ne peuvent accéder, immédiatement au moins, à une formation pour diverses raisons qui leur sont propres. Les taux d'attestations délivrées à l'issue de la formation sont encore faibles mais il faut rappeler  trois éléments : le dispositif a été généralisé à partir de fin 2006 et a eu besoin d’un peu de temps pour trouver ses repères; 10 % des personnes n'ont jamais été scolarisées, ce qui représente une difficulté personnelle forte pour leur entrée en formation ; il y a un fort taux d'abandon en cours de formation, qui peut être lié à diverses difficultés : gardes d'enfants, entrée dans l'emploi, faible motivation… La loi du 24 juillet 2006 relative à l'immigration et à l'intégration prévoit qu'à partir de 2007, les nouveaux entrants en formation linguistique attestant, au terme de la formation, de l'acquisition d'un niveau satisfaisant de maîtrise de la langue française à l’oral et à l’écrit, se voient délivrer un diplôme reconnu par l'État. Ce diplôme est le diplôme initial de langue française (DILF) défini par le ministère de l'éducation nationale (arrêté du 19 janvier 2007). Ce nouveau diplôme, qui se substitue progressivement aux attestations, sanctionne donc, à leur issue, les formations linguistiques engagées à partir de janvier 2007. Sur les 4 premiers mois de 2007, 72,4 % des signataires du CAI ont été reconnus comme ayant un niveau linguistique au moins égal au DILF et 27,6 % des signataires ont fait l'objet d'une prescription de formation linguistique.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## INDICATEUR 1.1 : Taux d’étrangers (non francophones) signataires du CAI qui obtiennent le DILF à l’issue de la formation prescrite dans le cadre du CAI à compter de 2007
 
@@ -1507,7 +1447,6 @@ L’acquisition de la nationalité française est, pour un grand nombre de migra
 Précisions méthodologiques : Le nombre de dossiers traités annuellement (décisions d’acceptation ou de refus) rapporté à un équivalent temps plein d’agent instructeur du ministère rend compte du niveau de performance par rapport à l’objectif. Le nombre de dossiers par agent atteint fin 2004 sert de base à l’indicateur permanent d’évaluation. La sous-direction des naturalisations a augmenté très fortement en 2003 le nombre de dossiers traités par ETP (1 958 contre 1 680 en 2002), et a maintenu ce niveau d’efficience. Cette productivité a globalement permis de résorber le stock en attente en 2004 et 2005. L'objectif est de maintenir ce taux, alors qu'il est constaté un afflux de nouvelles demandes. Néanmoins, en 2007, du fait de la mobilisation des moyens humains de la sous-direction pour former les personnels des préfectures à l’application PRENAT (voir plus haut) et des délais locaux de montée en charge, une partie des saisies qui seront réalisées dans les préfectures à la fin de l'année sont encore à la charge de la sous-direction, amenant un allongement de certains délais. Par conséquent,  le nombre de dossiers traités par ETP pourrait ne pas  atteindre l'objectif. Source des données : Sous-direction des naturalisations de la DPM. Production annuelle.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 71 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1546,7 +1485,6 @@ Précisions méthodologiques : Le nombre de dossiers traités annuellement (déc
 A titre liminaire, il convient de noter que la LFI pour 2007 fait l’objet d’un retraitement afin de suivre les crédits à périmètre comparable. Les 239 ETPT transférés du ministère du travail (programme 124) constituent la base de la LFI pour 2007 à structure constante en titre 2. Il n’est pas possible, à ce stade, de présenter un schéma complet et détaillé des entrées et des sorties attendues en 2008 eu égard aux décisions qui doivent intervenir dans les prochains mois, préalables à la création et à l’organisation de l’administration centrale du ministère de l’immigration, de l’intégration, de l’identité nationale et du co-développement, à la consultation des CTPM et à la détermination des modalités d’affectation des agents actuellement en poste au sein du ministère du travail, des relations sociales et de la solidarité.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 En revanche, le RAP 2008 présentera au titre de l’exécution de cet exercice des éléments précis sur la structure d’emplois et sur les mouvements enregistrés s’agissant de ces personnels. A cet égard, il convient de souligner  qu’en accord avec la DGME, la DGAFP et la direction du Budget, le principe de la mise en œuvre de délégations de gestion en application du décret du 14 octobre 2004 a été retenu s’agissant de la gestion statutaire et de la rémunération des personnels transférés au sein de la nouvelle administration centrale.
 
@@ -1562,7 +1500,6 @@ En revanche, le RAP 2008 présentera au titre de l’exécution de cet exercice 
 Les effectifs mentionnés au programme 104 pour l'année 2008, correspondent aux emplois transférés au ministère de l'immigration, de l'intégration, de l'identité nationale et du co-développement à partir du programme 124 "Conduite et soutien des politiques sanitaires et sociales" de la mission "Solidarité et intégration" en 2007, soit les effectifs attribués à l’actuelle direction de la population et des migrations et au Haut conseil à l'intégration. Les ETPT mentionnés en catégorie "A+" correspondent aux seuls emplois fonctionnels de la direction de la population et des migrations. Les crédits demandés pour 2008 par catégorie d'emplois figurant au tableau ci-dessus correspondent à la masse salariale chargée (y-compris Cas-pensions) ; ils ne comprennent pas les crédits de prestations sociales (82 980 €). Le montant de la cotisation employeur au compte d’affectation spécial des pensions est de 3 554 529 € (taux de 56,02 % dont 0,31 % pour les allocations temporaires d’invalidité). Une présentation plus détaillée des effectifs figure dans les commentaires relatifs à la JPE de l'action n° 15 : Soutien du programme "intégration et accès à la nationalité". Il convient de souligner que les emplois de la HALDE ne figurent plus au programme 104 et ont été transférés au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du gouvernement ».
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 73 -->
 
 <!-- tableau id=p073-t173 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1585,7 +1522,6 @@ Les effectifs mentionnés au programme 104 pour l'année 2008, correspondent aux
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1617,7 +1553,6 @@ La prévision de crédits pour 2008 est de 44,61 M€ en AE = CP. Le montant fin
 -pour les parents d’enfants ayant bénéficié du regroupement familial, un contrat d’accueil et d’intégration pour la famille ; - pour l’immigration familiale, une évaluation dans le pays d’origine du degré de connaissance de la langue française et des valeurs de la République et en cas de besoin une formation correspondante. Ce nouveau CAI, dont l’organisation relèvera de la compétence de l'ANAEM, comportera une formation sur les droits et devoirs des parents en France. En outre, l'agence devrait disposer à fin 2007 d'un fonds de roulement prévisionnel important dépassant son besoin de fonds de roulement prudentiel estimé à 17M€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 75 -->
 
 Les 18 000 000 € de crédits de fonctionnement destinés à l’ANAEM en 2007 ont permis la prise en charge des personnels sociaux du SSAE et l’accroissement du nombre des personnels participant au dispositif d’accueil des primo-arrivants sur les nouvelles plates formes d’accueil ou assurant l’accompagnement social des étrangers en CRA. Pour 2008, l’actualisation de ces crédits correspond à 252 000 €. En outre, un supplément d’activité est lié à l’augmentation du nombre des places de CRA, au développement du CAI et à la création de nouvelles plates formes, ainsi qu’au fonctionnement des nouvelles directions régionales de l’ANAEM correspondant à 700 000 €. Les crédits de fonctionnement pour 2008 s'élèvent donc à : 18 000  000 + 252 000 (actualisation) + 700 000 (développement des activités) = 18 952 000 € Au regard de ces ressources, le solde du besoin de financement des dépenses d'intervention serait couvert par 25 656 685 € de subvention, complétés le cas échéant, d'une éventuelle augmentation des autres taxes et redevances par voie réglementaire. (1er titre de séjour par exemple) Le total du montant demandé pour 2008 s'établit donc à 18 952 000€ + 25 656 685€ = 44 608 685€. Autorisations d’engagement : 44 608 685 € Crédits de paiement : 44 608 685 € Ces dépenses constituent une subvention pour charges de service public. La présentation de l'ANAEM et de ses missions est détaillée dans la partie “opérateurs”.
 
@@ -1628,7 +1563,6 @@ La prévision de crédits pour 2008 est de 5,55 M€ en AE = CP. Origine des cr�
 -50 % du montant du concours du FEI au titre du programme 2007soit  2 565 000 € au début de la gestion 2008 ; - 50 % du montant du concours du FEI au titre du programme 2008, soit 2 990 000 € dans le courant de la gestion 2008. Le versement des soldes de ces concours, calculés en fonction des justificatifs produits par l'ANAEM, interviendra probablement en 2009 pour le programme 2007 et en 2009 ou 2010 pour le programme 2008.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p076-t151 pages=76 -->
 - **Titre** : ACTION n° 12 : Intégration et lutte contre les discriminations
@@ -1656,7 +1590,6 @@ La prévision de crédits pour 2008 est de 5,55 M€ en AE = CP. Origine des cr�
 La prévision de crédits pour 2008 est de 3,04 M€ en AE = CP La “Cité nationale de l'histoire de l'immigration” (CNHI), établissement public administratif créé par le décret N° 2006-1388 du 16 novembre 2006 sous tutelle des ministères chargés de la culture, de l'intégration, de l'éducation nationale et de la recherche, est financée en 2007 par ces ministères et par l'ACSE. S'agissant essentiellement d'un établissement de type culturel, le programme "chef de file" relève de la mission Culture (programme 224 « Transmission des savoirs et démocratisation » de la culture, action 04 « Actions spécifiques en faveur des publics »). Pour autant, les missions qui lui sont confiées au titre de l'intégration des personnes migrantes et issues de l'immigration justifient l'intervention politique et financière du programme 104. Institution culturelle d’une conception inédite, la Cité associe en effet un site central à Paris et un réseau de partenaires, qui a pour dessein de regrouper des associations, des institutions culturelles, des entreprises, des chercheurs et des collectivités locales en France et à l’étranger pour contribuer à l'évolution des  représentations sur l’immigration et, ainsi, à la cohésion sociale. Les projets d'activité pour 2007 portent essentiellement sur l'ouverture au public de l'établissement, le développement de l'offre culturelle, la montée en puissance du centre de ressources, dont la médiathèque et la consolidation du réseau des associations et organismes partenaires, élément essentiel de la politique d'intégration. L'établissement est actuellement financé par subventions des ministères chargés de la culture, de l'immigration et de l'éducation nationale. Fin 2007, les effectifs de l'établissement devraient atteindre 64 personnes. Pour 2008, en réponse à la demande de simplification présentée par le rapporteur du budget à l'Assemblée nationale et à celle du conseil d'administration de l'ACSE du 3 avril dernier, il est décidé que l'ensemble de la subvention du programme 104, dont l'essentiel était versé par l'ACSE serait dorénavant versé directement par le ministère de l'immigration, de l'intégration de l'identité nationale et du co-développement. Il est donc proposé de transférer 2,6 M€ de la sous-action ACSE à la sous-action "Promotion sociale, culturelle et professionnelle" au sein de l'action 02 – « Intégration et lutte contre les discriminations ». La globalisation de cette subvention permettra au responsable du programme 104 de fixer à ce nouvel établissement des objectifs propres aux politiques d'intégration, indépendants des objectifs culturels spécifiques qui pourraient lui être fixés par le ministère de la culture.  Enfin, 2008 sera l'année européenne du dialogue interculturel dont le portage pour notre pays est confié à la CNHI. Explications des prévisions pour 2008 : Si en 2007, le programme 104 portait une subvention directe de 292 000 € au profit de la CNHI, en 2008 il versera en subvention directe la subvention actuellement versée par l'ACSE. Il  est également attendu des recettes par ressources propres (droits d'entrée, mécénat, locations d'espace, coproductions) dès lors que l'établissement sera ouvert au public. Les crédits de fonctionnement de la CNHI inscrits au programme 104 sont donc d’un montant de 3 042 000 € (0,4 M€ de subvention 2007 + 2,6 M€ basculant de l'Agence) pour un budget prévisionnel de fonctionnement estimé à 7M€. Autorisations d’engagement : 3 042 000 € Crédits de paiement : 3 042 000 €
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 77 -->
 
 <!-- tableau id=p077-t629 pages=77 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1672,7 +1605,6 @@ La prévision de crédits pour 2008 est de 3,04 M€ en AE = CP La “Cité nati
 1) L'Agence nationale pour la cohésion sociale et l'égalité des chances (ACSE) est présentée de manière détaillée dans la partie opérateurs du programme 147 « ville et logement ». La prévision de crédits d’intervention pour 2008 est de 98,92 M€ en AE = CP. Si le conseil interministériel des villes du 9 mars 2006  a arrêté un nouveau cadre de référence pour la politique de la ville dont la mise en œuvre est confiée à l'Agence nationale pour la cohésion sociale et l'égalité des chances (Acsé), celle-ci demeure un acteur important de l'action 02 “intégration et lutte contre les discriminations” du programme 104.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 En effet, elle a pour mission de contribuer à la mise en œuvre des priorités définies par le comité interministériel à l'intégration du 24 avril 2006 dans les domaines de l'accès à la langue française, de l'exercice de la citoyenneté, jusqu'à, le cas échéant, l'acquisition de notre nationalité et de l'accès à l'emploi et au logement. L'agence assure pleinement de ce fait les missions qui furent précédemment celles du FASILD, hormis le contrat d'accueil et d'intégration (CAI) transféré à l'ANAEM en 2007. Elle intervient notamment en matière d'observation et d’analyse de l’immigration, d’intégration, d'apprentissage du français par les migrants non primo-arrivants, mais aussi de diagnostics territoriaux avec les acteurs locaux pour construire localement une stratégie d'action concertée en faveur de l'intégration ou de la lutte contre les discriminations ou pour conduire des études de niveau national ou local (ainsi en 2006, une étude sur la mobilité résidentielle des ménages immigrés). Son action à ce titre vise l'ensemble du territoire, tant rural qu'urbain, à la différence de ce qu'elle fait au titre de la politique de la ville. A ces divers titres, l'agence finance de nombreuses associations et organismes, tant locaux que nationaux. Ainsi, 4 803 organismes ont été subventionnés en 2006, au titre des dépenses d’intervention pour un montant global de 101M€. Interventions : 98 916 000 € Autorisations d’engagement : 98 916 000  € Crédits de paiement : 98 916 000 € Les dépenses d’intervention en faveur de l'intégration des personnes immigrées ou issues de l'immigration relèvent de deux grands types d'actions : des aides spécifiques relatives à l'intégration des réfugiés et l'accompagnement du processus d'intégration des personnes étrangères en situation régulière en France depuis plusieurs années. Ces aides passent, en tant que de besoin, par des subventions à des organismes divers pour des actions précises et par le financement de deux opérateurs importants pour mener les politiques publiques décidées par l'Etat : l'ACSE et la CNHI (voir supra "dépenses de fonctionnement" : subventions pour charges de service public). Concernant l'aide à l'intégration des personnes ayant obtenu le statut de réfugié, on distingue d'une part le financement d'établissements spécifiques, les centres d'hébergement provisoire (CPH), d'autre part des subventions à des associations spécifiques, regroupées en aides à la promotion sociale et professionnelle.
 
@@ -1683,7 +1615,6 @@ La prévision de crédits pour 2008 est de 12,30 M€ en AE = CP Pour répondre 
 -le mode d’hébergement peut être soit collectif, dans des résidences, soit diffus dans un ensemble de logements répartis dans le parc de logements de droit commun ; - les formules de restauration mises en œuvre sont soit collectives, soit individuelles ; - la structure gestionnaire et les modalités d’organisation retenues sont variables : association locale ou association ou société à compétence nationale ; - la capacité d’hébergement par centre est très variable ; - les employeurs relèvent de conventions collectives différentes qui ont une incidence variable sur les charges de personnels.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 79 -->
 
 Explications des prévisions pour 2008 : La capacité du dispositif étant maintenue à son niveau antérieur, la dépense au titre des CPH est évaluée en reconduction affectée d'une revalorisation de 1,51 % au titre des augmentations salariales et de la hausse des prix des établissements sociaux. Note : Le montant 2007, en AE supérieures aux CP, résulte des conditions de réintégration en 2007 au programme 104 des crédits de l'action 8 du programme des interventions territoriales de l'État -PITE qui concernait la région Rhône-Alpes en 2006. Cette région faisant état de besoins non couverts en 2007 pour l'hébergement des demandeurs d'asile et des réfugiés, il a paru légitime pour 2008 de prévoir une budgétisation en AE=CP en retenant pour base de calcul le montant des AE 2007. Les 1 083 places de CPH dont le financement est demandé au titre du présent programme correspondent au montant de la dépense prévisionnelle pour 2007, actualisée au taux de 1,51 %, arrondis à 12 300 000 €. Le coût journalier moyen à la place en 2008 est donc estimé à 31,04 €, sur la base d'un taux d'occupation de 100 %.
 
@@ -1702,7 +1633,6 @@ Les aides traditionnelles de cette sous-action sont distribuées par des associa
 -d’aides d'urgence et d'intégration au bénéfice des réfugiés statutaires ; - de bourses attribuées à des réfugiés statutaires poursuivant en France des études universitaires. S'agissant de l'intégration des réfugiés et dans la perspective de fluidifier le dispositif national d'accueil des demandeurs d’asile, il est en outre nécessaire d'engager des efforts particuliers sur deux segments complémentaires : l'accès au logement et l'accès à l'emploi. Il est proposé de mettre en place au plan local des actions de coordination ou de facilitation d'accès à ces droits en étroite liaison avec les services de l’État dans certains départements ou régions confrontés à des tensions particulières sur ces domaines. Les dispositifs ainsi financés demeurent souples et ponctuels. La création de centres de ressources opérationnels dédiés au logement social de droit commun avec les bailleurs et les donneurs d'ordre et à l'emploi-formation en constitue une dimension permettant de réduire la durée du parcours d'insertion. Le développement de mécanismes de solvabilisation de la demande de logement par des réfugiés constitue un autre volet. L'intégration des réfugiés a bénéficié en LFI pour 2007 de 1 496 420 € dont une mesure nouvelle de 0,5 M€ destinée à favoriser l'accès à l'emploi et au logement des réfugiés. L'appel à projet a été lancé auprès des DRASS. Il a connu un grand succès puisque 70 propositions ont été reçues pour plus de 4M€. Il est donc proposé de compléter l'enveloppe de cette mesure nouvelle en 2008 à hauteur de 2 M€ afin de financer les projets retenus sur la base d'un financement en année pleine. Il est enfin prévu, dans le cadre de la nouvelle organisation budgétaire,  un transfert au programme de 300 000 € d’allocations forfaitaires régulières et secours occasionnels versés jusqu’en 2007 par le Ministère des Affaires étrangères et européennes à des réfugiés d'Afrique du Nord, marocains ou tunisiens, anciens chefs, caïds ou fonctionnaires des anciens protectorats français qui, ayant choisi la fidélité à la France, ont dû s'y réfugier au moment de l'indépendance de leur pays. Pour l'essentiel, ces allocations sont versées tous les deux mois à des personnalités d’origine marocaine ou tunisienne résidant en France ou, le cas échéant, aux veuves de ces derniers. En outre sont également prévus 30 000 € de subventions à des associations œuvrant pour aider les demandeurs d'asile et les réfugiés : notamment des associations ayant pour but d'assurer une prise en charge médicale, sociale et psychologique des demandeurs d'asile et des réfugiés ou d'aider les réfugiés à s'insérer en France.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### 4.2 Autres interventions en faveur de la promotion sociale et professionnelle des personnes immigrées et issues de l'immigration :
 
@@ -1713,7 +1643,6 @@ L'État soutient par des subventions l'action d'acteurs économiques et sociaux 
 La prévision de crédits pour 2008 est de 1,91 M€ en AE = CP. Origine des crédits : Fonds européen pour les réfugiés (FER) :
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 81 -->
 
 La Commission européenne poursuit le solde des opérations des programmes FER I (2000-2004) et FER II (2005-2007) et prépare la mise en œuvre du programme FER III (2008-2013). Au titre du programme FER III, des actions en vue d'améliorer les conditions d'accueil des demandeurs d’asile et de faciliter l'intégration des réfugiés seront co-financées. Le montant prévu sur la présente action porte sur la seule intégration des réfugiés. Les rattachements attendus en 2008 sont ceux relatifs au solde du programme 2005 du FER (510 000 euros) et au "préfinancement" (versement de 50 % du montant du concours prévu, soit 1 400 000 euros) du programme 2008 du FER. Ce dernier programme n'étant pas encore adopté par les instances européennes au moment de la rédaction du présent document, cette prévision doit être regardée comme indicative. Il faut également noter que ce programme retrace pour 2007 un montant de 624 000 € de fonds de concours qui relevait de la HALDE. Le fonds de concours n’existe plus en 2008 car il correspondait au financement de l’année européenne pour l’égalité des chances. D’autre part, le support budgétaire de la HALDE est désormais le programme 129 "Coordination du travail gouvernemental". ACTION n° 13 : Aide au retour et à la réinsertion
 
@@ -1751,7 +1680,6 @@ La prévision de crédits pour 2008 est de 3,00 M€ en AE = CP. Les articles 58
 - qui effectuent des séjours de longue durée dans leur pays d’origine. Modalités de détermination des crédits engagés : Destinée notamment à ceux des anciens salariés dont les retraites contributives sont très faibles, cette aide vise à compléter leurs ressources afin qu’ils puissent, s’ils le désirent, retourner durablement dans leur pays. Son montant, différentiel, est évalué par rapport à un plafond de ressources qui sera fixé par décret.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Sur une hypothèse de plafond fixé à environ 650 euros par mois, le calcul des crédits à inscrire en loi de finances est le suivant :
 
@@ -1785,7 +1713,6 @@ Sur une hypothèse de plafond fixé à environ 650 euros par mois, le calcul des
 Fonctionnement au titre des naturalisations : La prévision de crédits pour 2008 est de 1,47 M€ en AE = CP La sous-direction des naturalisations du ministère de l'immigration, de l'intégration, de l'identité nationale et du co-développement a été délocalisée en 1987 à Rezé, dans la proche banlieue de Nantes, où sont également installées d’autres administrations centrales de l’État comme la sous-direction de la circulation des étrangers (du même ministère), le service central de l’état civil (affaires étrangères et européennes), le casier judiciaire national (ministère de la justice), le service des pensions (ministère des finances) et le bureau des pensions des ministères sociaux. Elle a pour mission d’instruire les demandes de naturalisation par décision de l’autorité publique et les demandes d’enregistrement des déclarations de nationalité à raison du mariage. Elle a ainsi préparé, en 2006, 62 décrets de naturalisation, correspondant à plus de 117 000 personnes ainsi devenues françaises. Elle gère aussi le contentieux lié aux décisions défavorables, contribue à l’établissement de la preuve de la nationalité française (elle gère à ce titre une base de données de la nationalité concernant plus de 6 000 000 personnes) et participe à la préparation des textes législatifs et réglementaires dans le champ de la nationalité. Elle est, du fait de ses missions, la tête de réseau en matière d’acquisition de la nationalité française, et anime les relations  avec les préfectures (qui jouent le rôle de guichet pour la procédure de naturalisation, constituent les dossiers, font faire les enquêtes réglementaires et donnent un avis), le ministère de la justice (direction des affaires civiles et du sceau, tribunaux d’instance) et le  service  central de l’état civil qui est en bout de chaîne pour l’établissement de l’état civil des nouveaux Français. Du fait du rôle prééminent du ministre chargé des naturalisations, la SDN pilote les projets d’informatisation qui contribuent ou vont contribuer à moderniser les procédures : projet PRENAT (PRÉfectures / NATuralisation) pour les naturalisations par décret et son extension TRINAT (TRIbunaux / NATuralisation), pour les déclarations de nationalité à raison du mariage. Le fonctionnement en est assuré par l’action 05 du programme 104. Service d'administration centrale délocalisé, la sous-direction comprend 6 bureaux et 157 agents. Elle bénéficie d'un budget global de fonctionnement (hors masse salariale et informatique). Elle a ainsi la responsabilité de ses dépenses locales : loyer, impôts fonciers, micro-informatique et consommables, mais aussi de fournitures documentaires à destination des préfectures en lien avec la procédure de naturalisation (production des dossiers de naturalisation destinés aux cérémonies d'accueil dans la nationalité dans les préfectures). Par contre, l’action 05 du programme 104 prend en charge les dépenses de personnel (hors action sociale locale) ainsi que celles liées au développement et au fonctionnement du réseau et du serveur informatique, ou certains audits, ainsi que les charges liées au développement de PRENAT et TRINAT. Autorisations d’engagement : 1 468 000 € Crédits de paiement : 1 468 000 € Ces dépenses sont des dépenses de fonctionnement hors titre 2. ACTION n° 15 : Soutien du programme "intégration et accès à la nationalité"
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 83 -->
 
 <!-- tableau id=p083-t452 pages=83 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -1799,7 +1726,6 @@ Fonctionnement au titre des naturalisations : La prévision de crédits pour 200
 Les effectifs portés à l'action 15 "Soutien du programme intégration et accès à la nationalité" correspondent aux emplois transférés au ministère de l'immigration, de l'intégration, de l'identité nationale et du co-développement à partir du programme 124 "Conduite et soutien des politiques sanitaires et sociales" de la mission "Solidarité et intégration" en 2007, soit les effectifs attribués à l’actuelle direction de la population et des migrations et au Haut conseil à l'intégration. Les ETPT mentionnés en catégorie "A+" correspondent aux seuls emplois fonctionnels de l’actuelle direction de la population et des migrations. Ces effectifs au terme des arbitrages rendus par le Premier ministre dans le cadre de la constitution de l’administration centrale du ministère de l’immigration, de l’intégration, de l’identité nationale et du co-développement  conformément aux dispositions du décret d’attributions du ministre du 30 mai 2007, ont fait l’objet d’un transfert du ministère du travail, des relations sociales et de la solidarité en ETPT et en crédits. Ils se décomposent, d’une part, en emplois de l’actuelle direction de la population et des migrations (DPM) qui a vocation à rejoindre dans son intégralité la future administration centrale du ministère dont le principe de la création au premier janvier 2008 a été arrêté et, d’autre part, du Haut conseil à l’intégration (HCI). Cette répartition s’établit, pour  la DPM, à 231 ETPT représentant 112 210 points d’indice et une masse salariale chargée (Cas pensions inclus) de 12 619 714 €  auxquels il convient d’ajouter  80 671 € de prestations sociales et, pour le HCI à 8 ETPT, soit 5 486 points d’indice pour une masse salariale de 456 993 € et 2 308 € au titre des prestations sociales.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Sur la base des éléments communiqués par  le ministère du travail, des relations sociales et de la solidarité (DAGPB), le montant moyen de la rémunération principale par catégorie  d’emploi est le suivant : Catégories A et A+ (y-compris emplois fonctionnels) : 52 683 € ; Catégorie B : 30 841 € ; Catégorie C : 23 894 €. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1814,7 +1740,6 @@ Sur la base des éléments communiqués par  le ministère du travail, des relat
 Fonctionnement courant : La prévision de crédits pour 2008 est de 0,23 M€ en AE = CP Eu égard au nombre d'emplois limité du nouveau ministère de l'immigration, de l'intégration, de l'identité nationale et du co-développement, la taille critique de la mission "immigration, asile et intégration" ne justifie pas d'y créer un programme spécifique pour porter les crédits affectés aux fonctions support que représente la prise en charge des dépenses de personnel, de fonctionnement des services. Le montant des dépenses de fonctionnement courant a été établi sur la base d’une enveloppe de 189 310 € pour les 76 ETPT de la DPM (hors Rezé) et de 39 805 € pour les 8 ETPT du HCI. Pour porter les crédits relatifs à ces fonctions, il a donc été choisi d'intégrer au programme 104 "intégration et accès à la nationalité" une action "soutien du programme". Les dépenses de fonctionnement correspondent aux dépenses de personnel des effectifs transférés de l’actuelle direction de la population et des migrations (231 ETPT) et du Haut conseil à l'intégration (HCI : 8 ETPT) pour 13,16 M€ et à des crédits de fonctionnement courant pour 229 115 € (en complément de la dotation de la sous-direction des naturalisations qui figure à l'action 14 du programme). L'ensemble de l'action est doté de : Autorisations d’engagement : 13 388 801 € dont 13 159 686 € de crédits de titre 2 et 229 115 € de crédits de fonctionnement hors titre 2 ; Crédits de paiement : 13 388 801 € dont 13 159 686 € de crédits de titre 2 et 229 115 € de crédits de fonctionnement hors titre 2.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2008 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 85 -->
 
 # OPÉRATEURS
 
@@ -1853,7 +1778,6 @@ Ligne subventions pour charge de service public : PLF 2007 : l'ANCSEC succède a
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2008 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1864,7 +1788,6 @@ Créée par la loi de programmation pour la cohésion sociale du 18 janvier 2005
 -à l'introduction en France, au titre du regroupement familial ou en vue d'y effectuer un travail salarié, d'étrangers ressortissants de pays tiers à l'Union européenne ; - à l'accueil des demandeurs d'asile ; - au contrôle médical des étrangers admis à séjourner en France pour une durée supérieure à trois mois ; - à l'entrée et au séjour d'une durée inférieure ou égale à trois mois des étrangers ; - au retour et à la réinsertion des étrangers dans leur pays d'origine ; - à l'emploi des Français à l'étranger. Elle est également chargée, sur l'ensemble du territoire, du service public de l'accueil des étrangers titulaires, pour la première fois, d'un titre les autorisant à séjourner durablement en France. Depuis le 1er janvier 2007, en conséquence de la création de l'Agence nationale pour la cohésion sociale et l'égalité des chances (ACSE, ex-FASILD) par les articles 38 et 39 de la loi n° 2006-396 du 31 mars 2006, l'ANAEM est chargée de l'ensemble des actions liées à la mise en œuvre du contrat d'accueil et d'intégration (CAI) qu'exerçait jusqu'alors le FASILD. Cette définition englobe les actions de formation civique et linguistique et le module d’information sur la vie en France, qu'il s'agisse de leur organisation, de la sélection des prestataires ou du financement de l'ensemble du dispositif. Ce transfert d’attributions s'accompagne d'un besoin de financement. Ce besoin est d’autant plus élevé que la signature du CAI est devenue obligatoire, le 1er janvier 2007 (loi n° 2006-911 du 24 juillet 2006, décret d'application n° 2006-1791 du 23 décembre 2006), même si, dans les faits, plus de 90% des migrants signaient le CAI lorsqu'il était facultatif. L’activité de l’ANAEM se rattache en totalité au présent programme : action 01 «accueil des étrangers primo-arrivants», au titre des dépenses liées au service public de l'accueil, dont, depuis 2007, les charges liées au transfert des prestations du FASILD relatives au CAI, et pour partie au programme 303, action 02 «garantie de l’exercice du droit d’asile» et 03 «police des étrangers» au titre de l’activité de l’ANAEM en centre de rétention administrative . Ses activités au titre des actions 01 du programme 104 et 02 du programme 303 sont financées en tout ou partie par les ressources provenant des taxes et redevances que l’agence perçoit pour l’exercice de ses missions. Son action au titre des aides au retour des étrangers dans leur pays d'origine s'exerce dans le cadre de l'activité de co-développement du ministère. L’agence est placée sous la tutelle des ministres chargés de l'immigration, de l'intégration, de l'identité nationale et du co-développement d'une part, du travail d'autre part. Un contrat d’objectifs et de moyens portant sur la période 2007-2009 a été signé début 2007. La réussite de l’accueil des étrangers en France est une condition primordiale pour leur bonne intégration. La principale innovation dans la politique de l’accueil a été, à partir de juillet 2003, la proposition faite aux immigrants de suivre d’une part une journée de formation civique conçue selon les préconisations du Haut conseil à l’intégration et destinée à les initier aux institutions, à l’organisation et aux valeurs de la République française et, d’autre part, selon leur niveau de maîtrise du français, de bénéficier d’une formation linguistique. Pour participer à ces formations, qui sont gratuites, ils signent le contrat d’accueil et d’intégration (CAI) qui formalise leur engagement et celui  des pouvoirs publics. Étape clef du processus d’intégration, l’accueil doit concerner l’ensemble des publics venant s’installer régulièrement et durablement en France, et être mis en œuvre sur l’ensemble du territoire. L' Agence nationale de l’accueil des étrangers et des migrations (ANAEM) participe au dispositif d’accueil en animant des plates-formes d’accueil destinées aux nouveaux migrants (bénéficiaires du regroupement familial, étrangers membres de famille de français, réfugiés…) désireux de s’installer durablement en France, auxquels est proposé le CAI en achevant le déploiement de ses plateformes. L'ANAEM a finalisé au 31 juillet 2007, le service public de l'accueil dans toutes les régions métropolitaines. De par la loi du 31 mars 2006 pour l'égalité des chances, à compter de janvier 2007, l’agence assure également l'organisation et le financement des prestations de formation proposées au nouvel arrivant en substitution du FASILD, devenu Agence pour la cohésion sociale et l'égalité des chances (ACSE). Un nouveau pas important dans le déploiement de cette politique d’accueil des nouveaux migrants a été franchi avec l’adoption de la loi relative à l’immigration et à l’intégration du 24 juillet 2006. La signature du contrat d’accueil et d’intégration est notamment rendue obligatoire pour les étrangers admis pour la première fois au séjour en France ou qui entrent régulièrement en France entre l'âge de seize ans et l'âge de dix-huit ans et qui disposent d’un titre de séjour d’au moins un an. Cependant, avec 94 500 premiers titres de séjour délivrés en 2005, l’immigration familiale reste le principal vecteur de l’immigration en France, loin devant les flux d’étudiants (48 900 titres en 2005) ou de travailleurs (13 650 titres en 2005). Le Gouvernement a donc présenté un projet de loi qui vise à permettre aux étrangers membres de famille de mieux réussir leur parcours d’intégration en le préparant dès avant leur venue en France. À cette fin, le membre de famille qui demande à rejoindre la France bénéficie dans son pays de résidence ou, s’agissant d’un conjoint d’une français, dans celui où il sollicite le visa, d’une évaluation de son degré de connaissance de la langue et des valeurs de la République. Si le besoin en est établi, l’autorité administrative compétente organise à l’intention de l’intéressé, dans son pays de résidence une formation d’une durée maximale de deux mois. Ces bilans et formations seront organisés par l'Agence nationale de l'accueil des étrangers et des migrations (ANAEM) ou par des organismes accrédités par elle. Le projet de loi relatif à la maitrise de l’immigration, à l’intégration et à l’asile prévoit également pour les parents d’enfants ayant bénéficié du regroupement familial un  contrat d’accueil et d’intégration pour la famille qui comportera une formation sur les droits et devoirs des parents en France, qui sera également organisé et pris en charge par l'ANAEM.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2008 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 87 -->
 
 <!-- tableau id=p087-t564 pages=87 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1893,7 +1816,6 @@ Total
 [^134]: 134 551 Le montant porté en subvention de l'État inclut 5 M€ au titre de l'aide au retour.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p088-t127 pages=88 -->
 - **Titre** : Dépenses de l’opérateur (1) (En milliers d’euros)
@@ -1916,7 +1838,6 @@ Total
 (1) - La différence par rapport aux 873 agents indiqués dans le PAP 2007 provient d’un taux de réfaction entre emplois autorisés et ETPT (3,9%) inférieur à celui de 2005 (5,5% dans le PAP 2007) ce qui reflète des embauches plus rapides sur les postes vacants suite à l'intégration du SSAE. Le chiffre de 888, bien que supérieur aux 873 inscrits dans le PAP pour 2007 ne pose pas de problèmes ayant été validé lors du RAP. (2) - La différence par rapport aux 889 agents prévus dans le PAP 2007,  provient de la prise en charge complète des prestations du CAI par l’ANAEM à compter du 1er janvier 2007 (37 etpt). Les 889 ETPT du PAP 2007 intégraient les 16 médiateurs des CRA recrutés dans le cadre de la montée en charge du plan triennal d’ouverture de places en CRA sur la période 2006-2008.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2008 Intégration et accès à la nationalité française ANALYSE DES COÛTS Programme n° 104 89 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1967,7 +1888,6 @@ Soutien du programme Intégration et accès à la nationalité française
 Soutien du programme Intégration et accès à la nationalité française
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Intégration et accès à la nationalité française Programme n° 104 ANALYSE DES COÛTS PLF 2008 -->
 
 <!-- tableau id=p090-t168 pages=90 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2008,7 +1928,6 @@ Le programme dispose d’une action de soutien dont les crédits sont ventilés 
 Ils sont ventilés au prorata de la masse financière des actions du programme, hors action « naturalisation et accès à la nationalité », cette dernière comportant d'ores et déjà les crédits de fonctionnement de la sous-direction des naturalisations.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2008 Intégration et accès à la nationalité française ANALYSE DES COÛTS Programme n° 104 91 -->
 
 ## MODALITÉS DE VENTILATION DES CRÉDITS DE SOUTIEN EXTERNE
 

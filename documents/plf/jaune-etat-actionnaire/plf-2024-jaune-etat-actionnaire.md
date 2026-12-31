@@ -41,7 +41,6 @@ Bernard Gaetan / Energie Didier Marc, PWP, Capa Pictures / EDF Antoine Soubigou 
 ###### Rapport d’activité – octobre 2023
 
 <!-- p. 3 -->
-<!-- entete-page: Introduction Introduction 3 3 -->
 
 ## Sommaire
 
@@ -83,7 +82,6 @@ Bernard Gaetan / Energie Didier Marc, PWP, Capa Pictures / EDF Antoine Soubigou 
 ###### Bruno Le Maire, ministre de l’Économie, des Finances et de la Souveraineté industrielle et numérique
 
 <!-- p. 5 -->
-<!-- entete-page: Introduction Introduction 5 5 -->
 
 ## Avant-propos
 
@@ -98,7 +96,6 @@ L’accentuation du dérèglement climatique nous impose de traiter le sujet de 
 Ainsi, le Gouvernement a-t-il montré sa volonté de renforcer l’indépendance énergétique de la France, au moment même où une crise de l’énergie touchait l’Europe, avec la finalisation du rachat, le 8 juin 2023, de 100 % du capital d’EDF. Cette opération, menée par les équipes de l’APE, donne au groupe français un actionnariat unique prêt à accompagner l’entreprise sur le long terme afin de lui permettre de relever les défis énergétiques des décennies à venir et de continuer de fournir aux Français et aux entreprises une électricité abondante, abordable et décarbonée. Pour ce faire, EDF a des objectifs clairs : outre le rétablissement de la production du parc nucléaire français, l’entreprise doit mener à bien le programme de nouveau nucléaire français (construction de 6 EPR 2 avec une mise en service du premier réacteur à l’horizon 2035), et participer à l’accélération du déploiement des énergies renouvelables en France.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Rapport d’activité 2022 – 2023 de l’APE -->
 
 Le développement de l’industrie verte est l’autre grand chantier entamé cette année. Les crises nous ont appris, dans des circonstances difficiles, que nous devions être plus autonomes pour les approvisionnements essentiels et faire revenir sur notre sol les chaînes de valeur stratégiques. Avec le projet de loi sur l’industrie verte, nous affirmons notre volonté de décarboner l’industrie existante mais aussi de produire, sur le sol français, les nouvelles technologies vertes qui vont nous permettre d’accélérer la décarbonation de notre économie.
 
@@ -109,7 +106,6 @@ L’APE, qui est présente au capital de plus de 80 entités dans les secteurs 
 Bruno Le Maire, ministre de l’Économie, des Finances et de la Souveraineté industrielle et numérique
 
 <!-- p. 7 -->
-<!-- entete-page: Introduction Introduction 7 7 -->
 
 ## Trois questions au Commissaire aux participations de l’État
 
@@ -136,7 +132,6 @@ L’État actionnaire entend ainsi jouer un rôle dans la réponse apportée par
 Ainsi, j’ai fait de l’application de la feuille de route RSE de l’APE une priorité, car l’enjeu climatique nous oblige. Aujourd’hui, ce sujet irrigue toutes nos actions, toutes nos entreprises et l’ensemble de mes équipes. Nous avons des objectifs clairs pour les entreprises dont nous significative observée sur les marchés actions. La valeur totale du portefeuille de l’APE est estimée au 30 juin 2023 à 153 Md€ (128 Md€ au 30 juin 2022).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport d’activité 2022 – 2023 de l’APE -->
 
 En écho avec le projet de loi sur le partage de la valeur, nous avons étudié les mécanismes mis en œuvre au sein des entités du portefeuille, dont la participation, l’intéressement et l’actionnariat salarié. Nous proposerons prochainement une doctrine sur le sujet invitant nos entreprises, déjà exemplaires, à retrouver le sens et la cohérence d’une politique de partage de la valeur distincte de la politique salariale stricto sensu. Parmi les objectifs sur lesquels elles seront saisies : un intéressement plus pilotable et plus incitatif et le développement de l’actionnariat salarié, principalement dans les sociétés cotées, avec des cibles de détention ambitieuses et un plan de communication spécifique.
 
@@ -153,7 +148,6 @@ L’État a également soutenu le plan de transformation capitalistique et organ
 L’État actionnaire est un investisseur sélectif et subsidiaire, qui intervient dans des secteurs économiques stratégiques et qui contribuent à l’indépendance de notre pays. Pour chacune de ses participations, l’APE a des objectifs de performance, de résilience et de responsabilité. Au-delà de ce rôle d’investisseur avisé, responsable et de long terme, garant des intérêts patrimoniaux de l’État et de l’intérêt social des entreprises concernées, l’État actionnaire inscrit son action dans les priorités gouvernementales.
 
 <!-- p. 9 -->
-<!-- entete-page: Introduction Introduction 9 9 -->
 
 ## Principales participations de l’État
 
@@ -204,7 +198,6 @@ Société cotée Société non-cotée
 Au sein de chaque secteur, la taille des cercles est proportionnelle à la part de l’État dans la capitalisation boursière pour les entreprises cotées (pleins) et dans la valeur des capitaux propres pour les entreprises non cotées (vides).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## 85 entités relevant du périmètre de l’Agence des participations de l’État
 
@@ -223,7 +216,6 @@ Ainsi par exemple, seule l’entité de tête de la SNCF est mentionnée alors q
 Par ailleurs, la liste comprend les participations détenues via une holding transparente dont la totalité du capital est détenu par l’État (ex. KNDS NV détenue via GIAT Industries)
 
 <!-- p. 11 -->
-<!-- entete-page: Introduction 11 -->
 
 n TRANSPORTS Aéroport de Bordeaux – Mérignac Aéroport de la Réunion – Roland Garros Aéroport de Marseille – Provence Aéroport de Montpellier – Méditerranée Aéroport de Strasbourg – Entzheim Aéroport de Toulouse – Blagnac Aéroport Martinique – Aimé Césaire Aéroports de Paris (ADP) Air France-KLM Caisse nationale des autoroutes Compagnie générale maritime et financière (CGMF) Fonds pour le développement d’une politique intermodale des transports dans le massif alpin (FDPITMA) Grand port maritime de Bordeaux Grand port maritime de Dunkerque Grand port maritime de la Guadeloupe Grand port maritime de la Guyane Grand port maritime de la Martinique Grand port maritime de la Réunion Grand port maritime de La Rochelle Grand port maritime de Marseille Grand port maritime de Nantes Saint‑Nazaire Grand port fluvio-maritime Haropa RATP Société aéroportuaire de Guadeloupe Pôle Caraïbes Société nationale SNCF Société concessionnaire française pour la construction et l’exploitation du tunnel routier sous le Mont-Blanc (ATMB-Autoroutes et tunnel du Mont-Blanc) Société des autoroutes Rhône-Alpes (AREA) Société des chemins de fer luxembourgeois Société française du tunnel routier du Fréjus (SFTRF) Société internationale de la Moselle
 
@@ -251,7 +243,6 @@ Adit, Airbus Defence and Space Holding France SAS, ArianeGroup SAS, Aubert & Du
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Missions et doctrine
 
@@ -302,7 +293,6 @@ Cette doctrine doit s’apprécier au regard de trois facteurs majeurs qui affec
 ###### GÉRER le portefeuille de participations à travers les opérations d’acquisition, de fusion ou de rapprochement actionnariaux.
 
 <!-- p. 15 -->
-<!-- entete-page: Panorama général 15 -->
 
 ## Les équipes de l’APE
 
@@ -361,7 +351,6 @@ Regroupées en quatre directions de participations, les équipes en charge du su
 ###### Services & Finance
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Chiffres clés
 
@@ -392,7 +381,6 @@ Frais de gestion de l’APE. Ils ont représenté en 2022 près de 10,04 M€. 
 Les 20 premières entreprises du portefeuille employant plus de 4 000 salariés rassemblaient un effectif global d’environ 1,66 million de collaborateurs en 2022.
 
 <!-- p. 17 -->
-<!-- entete-page: Panorama général 17 -->
 
 44 %
 
@@ -443,7 +431,6 @@ Montant des dividendes reçus par l’État actionnaire en 2022 dont 1 358 M�
 - rachat auprès de l’EPIC Bpifrance de 12 357 234 actions EDF (représentant 0,31 % du capital d’EDF) pour 92 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Faits marquants
 
@@ -458,7 +445,6 @@ Montant des dividendes reçus par l’État actionnaire en 2022 dont 1 358 M�
 4 octobre 2022 : Engie a finalisé la cession de sa filiale Equans au groupe Bouygues. Cette opération permet à Engie de réduire sa dette nette d’environ 7,1 Md€ ce qui permet à Engie d’investir pour continuer d’accélérer dans la transition énergétique. C’est également une étape majeure dans la stratégie de recentrage stratégique du groupe.
 
 <!-- p. 19 -->
-<!-- entete-page: Panorama général 19 -->
 
 24 octobre 2022 : Livraison du MSC World Europa, le plus grand paquebot du monde propulsé au GNL et l’un des premiers à intégrer la technologie de la pile à combustible. Le World Europa est ainsi le navire de croisière le plus innovant et le plus avancé sur le plan environnemental à ce jour construit par Les Chantiers de l’Atlantique. En plus des grandes avancées en termes de réduction des émissions et d’efficacité énergétique, le MSC World Europa ouvre également la voie vers l’adoption de carburants synthétiques neutres en carbone et de combustibles alternatifs dès lors qu’ils seront disponibles à grande échelle.
 
@@ -471,7 +457,6 @@ Novembre-décembre 2022 : Débouclage des participations croisées entre ADP e
 31 décembre 2022 : Bpifrance a fêté ses 10 ans et poursuit sa mission via des orientations stratégiques renouvelées et ambitieuses et une activité record.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport d’activité 2022 – 2023 de l’APE -->
 
 6 février 2023 : L’Alliance entre Renault, Nissan et Mitsubishi a annoncé une nouvelle approche en trois dimensions visant à maximiser la création de valeur pour toutes les parties prenantes de l’Alliance et comprenant : des projets opérationnels à forte création de valeur en Amérique Latine, en Inde et en Europe ; une agilité stratégique accrue avec de nouvelles initiatives auxquelles les partenaires peuvent se joindre ; des participations croisées rééquilibrées entre Renault et Nissan et une gouvernance de l’Alliance renforcée.
 
@@ -486,7 +471,6 @@ Février 2023 : Publication des résultats annuels 2022 de SNCF confirmant l
 19 avril 2023 : Sortie du dispositif d’aide accordé par l’État français en vertu du cadre temporaire des aides d’État de l’Union européenne lié au Covid-19 et levée des contraintes opérationnelles qui y étaient associées. Le 17 mars puis le 19 avril, Air France-KLM a entièrement remboursé le solde des obligations hybrides perpétuelles souscrites par l’État français, pour un montant nominal de 600 M€, et procédé au paiement de la compensation de l’État requise au titre des actions souscrites en avril 2021. Le groupe a refinancé ces remboursements par le biais de nouvelles émissions d’obligations hybrides perpétuelles auprès de l’État français, dépourvues de contraintes opérationnelles pour la société.
 
 <!-- p. 21 -->
-<!-- entete-page: Panorama général 21 -->
 
 20 avril 2023 : L’opérateur finlandais TVO a annoncé la livraison provisoire de la centrale d’Olkiluoto-3 qui devient ainsi le premier EPR à être mis en service commercial en Europe. Il s’agit d’une étape déterminante dans ce projet mené par Areva.
 
@@ -501,7 +485,6 @@ Février 2023 : Publication des résultats annuels 2022 de SNCF confirmant l
 3 juillet 2023 : La préparation de la sortie du cadre bancaire de Dexia se poursuit avec la demande de retrait d’agrément déposé le 3 juillet 2023, traduisant une étape importante de l’extension dans les meilleures conditions possibles des activités de Dexia.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Responsabilité sociale, sociétale et environnementale
 
@@ -536,7 +519,6 @@ RSE de l’APE, une communauté qui se réunit régulièrement pour partager les
 1  –  Loi n° 2021-1774 du 24 décembre 2021 visant à accélérer l’égalité économique et professionnelle.
 
 <!-- p. 23 -->
-<!-- entete-page: Panorama général 23 -->
 
 durables, partage de la valeur, plans de transition, inclusion, économie circulaire, etc.). En mai 2023, l’APE a organisé la première réunion plénière RSE sur les achats durables et le partage de la valeur, présidée par le Commissaire aux participations de l’État.
 
@@ -603,7 +585,6 @@ En janvier 2023, dans la lignée des débats sur le projet de loi « Partage d
 2  –  CSRD : Directive sur les rapports de développement durable des entreprises.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## L’État, actionnaire unique d’EDF, pour quels enjeux ?
 
@@ -630,7 +611,6 @@ Durant l’année écoulée, EDF a poursuivi la mise en œuvre du programme de n
 ###### Dix-huit ans après l’ouverture du capital d’EDF, l’État en redevenait donc l’actionnaire unique.
 
 <!-- p. 25 -->
-<!-- entete-page: Panorama général 25 -->
 
 ## L’« Industrie Verte », une feuille de route pour les entreprises du portefeuille de l’État
 
@@ -665,7 +645,6 @@ La disponibilité du foncier est un enjeu majeur pour augmenter l’attractivit�
 L’APE a engagé avec les entreprises de son portefeuille des travaux sur le rôle et les impacts de leurs politiques d’achats pour soutenir les efforts de l’industrialisation verte en France. L’APE recommande aux foncier. L’objectif est double : optimiser la valorisation de ce patrimoine à des fins productives et répondre à la pénurie de foncier industriel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport d’activité 2022 – 2023 de l’APE -->
 
 En 2023, l’APE va continuer d’encourager auprès des entreprises de son périmètre le recours aux différentes expertises et dispositifs de Bpifrance, notamment dans le cadre d’initiative sectorielle, permettant d’engager leurs fournisseurs sur ces enjeux.
 
@@ -694,7 +673,6 @@ En 2023, à la suite d’un cycle de conférence pour les collaborateurs de l’
 ###### L’APE travaille en collaboration avec la Mission French Tech.
 
 <!-- p. 27 -->
-<!-- entete-page: Panorama général 27 -->
 
 ## Gouvernance et nominations
 
@@ -739,7 +717,6 @@ Enfin, l’État actionnaire a récemment renforcé ses exigences quant à la pr
 2  –  La loi n° 2019-486 du 22 mai 2019, dite loi PACTE, a habilité le Gouvernement à transposer la directive UE 2017/828 du 17 mai 2017, modifiant la directive 2007-1936 en vue de promouvoir l’engagement à long terme des actionnaires (SRD II). L’ordonnance n° 2019-1234 du 27 novembre 2019 complétée par le décret n° 2019‑1235 du même jour a transposé la directive 2007/36/CE.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ##### La nomination des dirigeants et administrateurs
 
@@ -754,7 +731,6 @@ La capacité à identifier et recruter les profils d’administrateurs les plus 
 1  –  Hors administrateurs élus par les salariés actionnaires, les élus, les personnalités qualifiés, et participants au conseil qui n’ont pas de statut d’administrateur. Les 300 représentants de l’État comprennent les représentants de l’État au sens de l’article 4 de l’ordonnance du 20 août 2014, les administrateurs proposés par l’État et les administrateurs nommés par décret.
 
 <!-- p. 29 -->
-<!-- entete-page: Panorama général 29 -->
 
 ## Gestion du portefeuille
 
@@ -809,7 +785,6 @@ Airbus 11 361 M€ 22,7%
 [^653]: 653 M€ 1,3%
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ##### Participations de l’État dans les entreprises cotées au 30 juin 2023
 
@@ -857,7 +832,6 @@ cotée depuis le 8 juin 2023). Il prend en compte la performance des cours de bo
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: Panorama général 31 -->
 
 <!-- tableau id=p031-t134 pages=31 -->
 - **Titre** : Figure  5. Composition sectorielle du portefeuille coté
@@ -883,7 +857,6 @@ Dans ce contexte, l’État actionnaire s’est montré dynamique et en soutien 
 À cet égard, l’opération emblématique des douze derniers mois porte sur l’offre publique d’achat simplifiée (OPAS) d’EDF. En vue de favoriser la relance de la filière nucléaire et en particulier la construction de quatorze nouveaux réacteurs, dans la lignée du discours de Belfort du Président de la République en février 2022, l’État actionnaire s’est renforcé au capital du principal acteur national, EDF, via une OPAS, souhaitant ainsi augmenter sa participation au capital de 84,1 % à 100 % ainsi que racheter 40 % des obligations à option de conversion et/ou d’échange en actions nouvelles ou existantes non détenues. Le principe de l’opération a été annoncé le 19 juillet 2022, puis celle-ci a été lancée le 4 octobre 2022, et s’est achevée le 8 juin 2023 par le retrait de cote de la société. L’opération représente un montant total de 9,6 Md€ (actions et obligations convertibles, y compris frais de centralisation et frais liés au retrait obligatoire).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport d’activité 2022 – 2023 de l’APE -->
 
 EDF par exemple compte plus de 60 Md€ de dette obligataire en circulation au 30 juin 2023 (en valeur nominale, toutes maturités et devises confondues).
 
@@ -898,7 +871,6 @@ L’État actionnaire a poursuivi sa participation aux opérations de renforceme
 Le soutien de long terme de l’État actionnaire a été particulièrement utile dans un environnement plus compliqué pour les émetteurs de dette : avec le durcissement des politiques des principales banques centrales, les marchés obligataires ont été volatils tout au long de l’année 2022 et au premier semestre 2023, ce qui a raccourci les fenêtres d’émissions d’obligations. Cette contrainte s’est ajoutée à l’augmentation sous-jacente des taux d’intérêts, et donc a complexifié l’équation de financement de bon nombre d’entreprises. À ce titre, le rôle de l’État actionnaire est d’autant plus important que plusieurs participations du portefeuille de l’APE comptent parmi les plus grands émetteurs de dette obligataire en Europe :
 
 <!-- p. 33 -->
-<!-- entete-page: Panorama général 33 -->
 
 <!-- tableau id=p033-t147 pages=33 -->
 - **Titre** : Figure  6. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE (au 30 juin 2022)
@@ -929,7 +901,6 @@ Le premier semestre 2023 a été plus favorable pour les marchés actions, qui o
 Les marchés actions ont été impactés en 2022 par la guerre en Ukraine, le retour de l’inflation en Europe et le durcissement progressif mais rapide des politiques monétaires des banques centrales, et terminent l’année en baisse (-9,5 % pour le CAC 40). Le portefeuille coté de l’APE a démontré sa résilience et termine l’année en hausse à +10,6 %, hors EDF. Il a été soutenu par la rotation sectorielle observée sur les marchés actions : en 2022, les investisseurs ont bien plus favorisé les thématiques de la défense, des infrastructures ou de l’énergie, qui constituent une part significative de la valeur des investissements de l’État. En incluant EDF, le portefeuille coté de l’APE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### Figure 7. Évolution du portefeuille coté de l’APE (hors EDF*) comparé au CAC 40 depuis janvier 2022
 
@@ -1007,7 +978,6 @@ Le secteur de l’aéronautique et de la défense a en particulier enregistré u
 Le secteur de l’automobile a progressé de 29,1 % entre le 30 juin 2022 et 30 juin 2023 ; Renault de son côté a connu une surperformance significative et a crû de 62,2 %. Le secteur automobile au global a été soutenu par la robustesse des chiffres d’immatriculations nouvelles et la résorption progressive des tensions sur la chaîne d’approvisionnement. Le cours de Renault a été soutenu par une série d’annonces d’ampleur sur cette période :
 
 <!-- p. 35 -->
-<!-- entete-page: Panorama général 35 -->
 
 la présentation du nouveau plan straté-gique en novembre 2022, qui inclue l’accélération des efforts sur le véhicule électrique avec la création de la filiale Ampère, et la renégociation des termes de l’alliance avec Nissan début 2023 ont été très bien accueillis par le marché.
 
@@ -1042,7 +1012,6 @@ Le total des dividendes en numéraire perçus par l’État sur le périmètre c
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Synthèse des comptes combinés (2022) de l’État actionnaire
 
@@ -1061,7 +1030,6 @@ Les perspectives de l’année 2022 semblaient favorables. Une reprise de l’a
 - Dans le secteur des transports ferroviaires, les activités ont été moins affectées par les conséquences de la pandémie de Covid-19, que lors des exercices précédents, même si pour la RATP l’activité et les résultats sont encore affectés par la baisse du trafic voyageurs et une réduction de l’offre globale et si pour la SNCF l’activité voyageurs connaît une reprise progressive portée principalement par la clientèle « loisir ». Pour les deux groupes, la hausse mondiale et significative de l’inflation se traduit par un renchérissement du coût des facteurs de production (salaires et énergie). Les couvertures (physiques ou financières) souscrites par le groupe RATP, ainsi que les mécanismes d’indexation contractuelle, variables selon les contrats, ont partiellement amorti les effets de l’inflation. Le groupe SNCF a, pour sa part, limité les effets de ces évolutions, grâce à des mécanismes de couvertures, la poursuite de son plan d’économies et le maintien de ses efforts d’adaptation au nouveau contexte économique. Ainsi, le groupe RATP a un chiffre d’affaires en hausse de 10 % à 6,1 Md€ en 2022 et le groupe SNCF en hausse de 19% à 41,4 Md€ avec une marge d’EBITDA à 16% contre 12 % en 2021.
 
 <!-- p. 37 -->
-<!-- entete-page: Panorama général – Synthèse des comptes combinés (2022) de l’État actionnaire 37 -->
 
 Orano a bénéficié au cours du 1er semestre 2022 de l’augmentation du prix de marché de l’uranium, mais également des services de conversion et d’enrichissement. Cette tendance s’est maintenue depuis. Ces variations à la hausse ne compensent, toutefois, pas la perte de volume lié à l’accord signé en aout 2021 avec les électriciens allemands pour un montant total de plus de 1 Md€ concernant le retour de l’intégralité des déchets nucléaires allemands entreposés au sein de l’usine Orano La Hague. Ces variations négatives sont accrues par les performances des actifs sans risques (obligations d’État) et des actifs risqués (obligations d’entreprises, marchés actions) qui sont tous en fort recul sur l’année.
 
@@ -1082,7 +1050,6 @@ En 2022, au-delà de la crise mondiale des semi-conducteurs survenue en 2021, le
 - la confirmation du bouclier tarifaire afin de limiter la hausse des prix de l’électricité à 4 % TTC pour les clients résidentiels au Tarif Réglementé de Vente (TRV), et son extension au TRV appliqué aux petits consommateurs professionnels qui en bénéficient.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### Enjeux stratégiques
 
@@ -1113,7 +1080,6 @@ Le plan d’investissement France 2030 présenté le 12 octobre 2021 par le pr�
 Suite à la loi de finances rectificative du 16 août 2022, la contribution à l’audiovisuel public (CAP – ex-redevance) a été supprimée pour être remplacée par une ressource publique provenant d’une fraction du produit de la TVA encaissée chaque année par l’État dont le montant est défini chaque année dans le cadre du Projet de Loi de Finances (ressource publique non assujettie à la TVA), ceci avec effet au 1er août 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: Panorama général – Synthèse des comptes combinés (2022) de l’État actionnaire 39 -->
 
 ##### Opérations de la période (2022)
 
@@ -1152,7 +1118,6 @@ Le 7 avril 2022, EDF a réalisé une augmentation de capital en numéraire avec 
 Le 27 octobre 2022, le Conseil d’administration d’EDF, s’appuyant notamment sur les travaux et recommandations du comité ad hoc constitué en interne et sur les conclusions du cabinet Finexsi, désigné en qualité d’expert indépendant, a rendu un avis motivé favorable sur l’Offre.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport d’activité 2022 – 2023 de l’APE -->
 
 Le 22 novembre 2022, l’AMF a déclaré conforme l’Offre initiée par l’État français, qui proposait aux actionnaires et aux porteurs d’OCEANEs d’EDF d’acquérir au prix de 12 € par action et de 15,52 € par OCEANE l’intégralité des actions et OCEANEs apportées à l’Offre, ouverte à compter du 24 novembre 2022.
 
@@ -1191,7 +1156,6 @@ Les conditions le permettant étant remplies, l’État a adressé le jour-même
 Le 1er janvier 2022, l’État a repris un montant de 10 Md€ de dettes, en valeur nominale de remboursement, à SNCF Réseau conformément aux dispositions de la loi de Finances initiale pour 2022. Les modalités de cette reprise sont identiques à celles mises en œuvre lors de la première phase de reprise d’un montant de 25 Md€ intervenue au 1er janvier 2020. La reprise de
 
 <!-- p. 41 -->
-<!-- entete-page: Panorama général – Synthèse des comptes combinés (2022) de l’État actionnaire 41 -->
 
 ##### Données chiffrées des comptes combinés de l’État actionnaire
 
@@ -1254,7 +1218,6 @@ favorable sur le chiffre d’affaires d’EDF et à la poursuite de la reprise d
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### SNCF Voyageurs (+19% vs 2021 et +68 % vs 2019).
 
@@ -1327,7 +1290,6 @@ Les investissements d’EDF se sont élevés à 21,2 Md€ (20,0 Md€ en 2021
 Au total, le résultat net de l’ensemble combiné est en nette diminution par rapport à l’exercice précédent, passant de 9,0 Md€ en 2021 à -12,5 Md€ en 2022. Cette évolution est liée à la dégradation de l’EBITDA, accentuée par la hausse des pertes de valeur et moins-values sur cession d’actifs, ainsi que la dégradation du résultat financier, partiellement compensée par des effets impôts positifs.
 
 <!-- p. 43 -->
-<!-- entete-page: Panorama général – Synthèse des comptes combinés (2022) de l’État actionnaire 43 -->
 
 Les investissements de SNCF se sont élevés à 7,9 Md€ (8,7 Md€ en 2021) et sont essentiellement constitués par (i) les infrastructures ferroviaires pour un montant de 5,4 Md€. Il s’agit d’investissements réalisés pour la régénération du réseau (renouvellements de voies, déploiement de la fibre optique, signalisation et Commande centralisé du réseau), la mise en conformité du réseau et pour les projets de développement en cours (EOLE, CDG Express, projets régionaux de développement), (ii) des investissements réalisés par Gares et Connexions à hauteur de 1,0 Md€, relatifs notamment à la modernisation et la mise en accessibilité des gares, aux projets régionaux de développement financés par le contrat
 
@@ -1394,7 +1356,6 @@ Subvention d'investissements
 La dette financière nette est en forte hausse (+19,6 Md€), ceci est la résultante de plusieurs effets : une capacité d’autofinancement négative (0,6 Md€) qui ne permet pas de financer les investissements nets des subventions de la période (27,8 Md€) partiellement compensé par les impacts positifs de la reprise de la dette de SNCF Réseau par l’État à hauteur de 10 Md€ et des augmentations de capital pour 5,2 Md€ (principalement EDF).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### Figure 16. Variation de capitaux propres
 
@@ -1488,7 +1449,8 @@ Les capitaux propres part du groupe s’élèvent à 131,3 Md€ au 31 décemb
 # ÉNERGIE
 
 <!-- p. 49 -->
-<!-- entete-page: Panorama sectoriel – Énergie 49 -->
+
+## Panorama sectoriel – Énergie
 
 Depuis 2022, la guerre russe en Ukraine a mis au premier plan les enjeux d’indépendance et de souveraineté énergétiques. L’énergie nucléaire, qui a représenté 63 % de la production électrique française en 2022, continuera à jouer un rôle majeur dans le mix de production d’électricité en France et bénéficie d’un regain d’attrait dans de nombreux pays à l’international. Afin de réaffirmer le soutien de long terme de l’État à la stratégie industrielle d’EDF, notamment le programme de construction de réacteurs nucléaires de technologie EPR2 en France, l’État a lancé en 2022 une offre de rachat des actions des minoritaires d’EDF finalisée avec succès en juin 2023, l’État étant depuis lors l’actionnaire unique d’EDF. Comme un symbole supplémentaire de ce renouveau, le démarrage commercial du premier EPR en Europe a eu lieu en Finlande en avril 2023. Par ailleurs, la croissance des énergies solaire et éolienne au cours des dernières années a contribué à une augmentation forte de la part des renouvelables dans la production d’électricité en France, passée de 14 % en 2010 à 23 % en 2021. Cette croissance sera amenée à s’accélérer dans les années à venir.
 
@@ -1505,7 +1467,6 @@ Plusieurs étapes majeures ont été franchies au cours de l’année 2022 dans 
 Plusieurs jalons importants ont également été franchis par les entreprises de la filière nucléaire française. Ainsi, la construction par Areva d’un réacteur nucléaire EPR à Olkiluoto en Finlande (projet OL3) a franchi une nouvelle étape déterminante, avec l’annonce de la livraison provisoire de la centrale le 20 avril 2023 qui fait de la centrale d’Olkiluoto-3 le premier EPR à être mis en
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### edf.fr
 
@@ -1546,7 +1507,6 @@ Du fait de la forte hausse du prix des commodités, le chiffre d’affaires 2
 ###### La hausse des prix de l’électricité a conduit à un retour massif des consommateurs vers EDF
 
 <!-- p. 51 -->
-<!-- entete-page: Panorama sectoriel – Énergie 51 -->
 
 ###### rte-france.com
 
@@ -1590,7 +1550,6 @@ L’EBITDA 2022 ressort à 1 845M €, en baisse de 249 M€ sur un an, la b
 Les investissements se sont établis à un niveau record en 2022 (+10 % par rapport à 2021), dans un contexte de montée en puissance des raccordements des parcs éoliens en mer, des travaux d’interconnexion et du renouvellement du réseau.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### enedis.fr
 
@@ -1633,7 +1592,6 @@ Le chiffre d’affaires d’Enedis s’établit en léger repli de 0,8 % à 15
 En 2022, les investissements ont à nouveau été très soutenus, à hauteur de 4,3 Md€ (en croissance de 13,6 % par rapport à 2021). En particulier, 2,3 Md € ont été consacrés aux raccordements des nouveaux clients et des producteurs, ainsi qu’au renforcement du réseau et 1,1 Md€ à la modernisation du réseau.
 
 <!-- p. 53 -->
-<!-- entete-page: Panorama sectoriel – Énergie 53 -->
 
 ###### framatome.com
 
@@ -1676,7 +1634,6 @@ En 2022, Framatome a réalisé un EBITDA de 571 M€, en légère diminution de
 L’entreprise a poursuivi en 2022 la montée en puissance des fabrications de son usine de Saint-Marcel, spécialisée dans la fabrication de composants lourds. Par ailleurs, à la suite de la découverte d’un phénomène de corrosion sous
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### orano. group/fr
 
@@ -1715,7 +1672,6 @@ Enfin, après des difficultés techniques en 2021 ayant réduit la production, u
 Le groupe vise, pour l’année 2023, la poursuite de sa dynamique favorable sur l’amont du cycle, avec un chiffre d’affaires en croissance et supérieur à 4,3 Md€, un taux de marge d’EBITDA sur chiffre d’affaires compris entre 23 % et 25 % et un cashflow net positif. Orano compte bénéficier du regain d’intérêt constaté à l’échelle mondiale pour l’énergie nucléaire, qui se manifeste notamment par la hausse récente des cours de l’uranium et de la conversion et de l’enrichissement. Orano étudie par ailleurs l’extension d’une unité d’enrichissement en
 
 <!-- p. 55 -->
-<!-- entete-page: Panorama sectoriel – Énergie 55 -->
 
 ###### sa.areva.com
 
@@ -1740,7 +1696,6 @@ La prochaine étape attendue pour le projet OL3 est la livraison finale de la ce
 Les équipes d’Areva SA sont pleinement mobilisées pour la réussite de ce projet.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### engie.com
 
@@ -1775,7 +1730,6 @@ Le groupe a par ailleurs versé 1,1 Md€ au titre des mécanismes gouvernement
 Après une année 2022 exceptionnelle, le groupe prévoit à moyen terme une croissance principalement portée par les investissements dans les énergies renouvelables et une contribution stable des infrastructures. Engie anticipe un résultat net récurrent part du groupe compris entre 3,4 et 4 Md€ pour l’année 2023. Le groupe a par ailleurs réaffirmé sa politique de dividendes pour la période 2023-2025 : distribution de 65 à 75 % du résultat net récurrent part du groupe avec un dividende plancher à 0,65€ par action.
 
 <!-- p. 57 -->
-<!-- entete-page: Panorama sectoriel – Énergie 57 -->
 
 ###### eramet.com
 
@@ -1812,7 +1766,6 @@ Dans un contexte macroéconomique favorable, Eramet a ainsi enregistré des rés
 En Nouvelle-Calédonie, la production de minerai de nickel de la Société le Nickel (SLN, filiale à 56 % d’Eramet) a atteint 5,4 Mth en 2022, un niveau stable par rapport à 2021. Ce chiffre reflète les difficultés persistantes d’opération des mines dans un contexte de fortes intempéries et de difficultés d’alimentation en minerai et
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### groupe-lfb.com
 
@@ -1867,7 +1820,6 @@ Reprise de la demande, défis opérationnels et économiques dans un contexte de
 Airbus et Safran, mais aussi Thales, KNDS ou encore Naval Group doivent également relever le défi de l’économie de guerre. Au-delà de la suprématie technologique qu’ils doivent conserver afin de permettre la supériorité opérationnelle des forces armées françaises et alliées qu’ils équipent, l’industrie de défense française doit se mettre en ordre
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### airbus.com
 
@@ -1906,7 +1858,6 @@ Airbus prévoit pour 2023, 720 livraisons et un résultat opérationnel de l’o
 ###### Avec 11,3 Md€ de chiffre d’affaires (19 % du CA), Airbus Defence & Space est l’un des
 
 <!-- p. 63 -->
-<!-- entete-page: Panorama sectoriel – Industrie 63 -->
 
 ###### safran-group.com
 
@@ -1945,7 +1896,6 @@ Safran reste par ailleurs pleinement concentré sur les défis de long terme de 
 Safran a obtenu en 2021 sa première notation de crédit de Standard & Poor’s, qui lui a attribué une note long terme de BBB+ avec une perspective stable, passée à A- avec perspective stable, en fin d’année 2022. Les perspectives de moyen terme sont en effet solides, ce qui permet à Safran d’envisager pour 2023 une forte augmentation de son chiffre d’affaires (+23 %) et une légère hausse de sa profitabilité.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### thalesgroup.com
 
@@ -1986,7 +1936,6 @@ Les objectifs 2023 restent ambitieux avec un ratio de book-to-bill encore supér
 Thales a réussi à dépasser la génération de trésorerie record de 2021 avec 2 527 M€ de free cash-flow opérationnel en 2022 (contre 2 515 M€ en 2021), soit 162 % du résultat net ajusté. Cette rare performance traduit les très fortes prises de commandes à l’export (acomptes Rafale notamment).
 
 <!-- p. 65 -->
-<!-- entete-page: Panorama sectoriel – Industrie 65 -->
 
 ###### group.renault.com
 
@@ -2035,7 +1984,6 @@ Pour 2023, Renault a annoncé viser l’atteinte d’une cible de marge opérati
 - le projet Horse, au sein duquel Renault combinera ses technologies de motorisations thermiques et hybrides avec celles de Geely pour créer un équipementier mondial de premier rang ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### naval-group.com
 
@@ -2076,7 +2024,6 @@ Naval Group s’est également doté fin 2022 d’une raison d’être : « 
 Dans le domaine des services, 2022 a vu des événements marquants, comme la fin de l’arrêt technique du porte-avions Charles de Gaulle, mais aussi l’avancement des travaux sur le sous-marin Perle, incendié en 2020 et qui a
 
 <!-- p. 67 -->
-<!-- entete-page: Panorama sectoriel – Industrie 67 -->
 
 ###### chantiers-atlantique.com
 
@@ -2121,7 +2068,6 @@ Les Chantiers sont aussi actifs dans la maintenance de navires militaires.
 Enfin, les commandes passées en 2022 et au premier semestre 2023 permettent aux Chantiers d’envisager l’avenir de moyen terme sereinement, à commencer par l’année 2023 qui devrait s’inscrire dans la lignée des deux précédentes, avec une première livraison en mai 2023, le MSC Euribia, équipé lui aussi d’une propulsion au GNL.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### knds.com
 
@@ -2158,7 +2104,6 @@ Le retour sur le devant de la scène du combat terrestre, y compris en Europe, q
 Le développement du futur char franco-allemand dans le cadre du programme MGCS (Main Ground Combat System), futur char lourd devant remplacer à terme le Léopard allemand et le Leclerc français, sera bien entendu une opportunité structurante pour la société. En sus des programmes étatiques, KNDS poursuit également ses efforts pour développer de nouveaux produits innovants tirant au mieux parti des forces de ses filiales allemandes et françaises.
 
 <!-- p. 69 -->
-<!-- entete-page: Panorama sectoriel – Industrie 69 -->
 
 ###### technicatome.com
 
@@ -2195,7 +2140,6 @@ L’activité aura été soutenue sur les quatre grands programmes de la Propuls
 Les études pour le SNLE 3G et le porte-avions de Nouvelle génération ont avancé de concert, avec l’ambition de favoriser au maximum les choix technologiques communs entre ces deux programmes.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### eurenco.com
 
@@ -2230,7 +2174,6 @@ Pour 2023, Eurenco vise les 400 M€ de chiffre d’affaires, avec une rentabil
 Le résultat opérationnel est légèrement positif à 4 M€, dans une année marquée par des conditions économiques globalement adverses, du fait de l’inflation et d’importantes tensions sur les chaines d’approvisionnement, encore exacerbées par la guerre en Ukraine : produits de souveraineté, les poudres et explosifs et leurs
 
 <!-- p. 71 -->
-<!-- entete-page: Panorama sectoriel – Industrie 71 -->
 
 ###### monnaiedeparis.fr
 
@@ -2295,7 +2238,6 @@ La Poste a poursuivi activement sa stratégie de diversification, notamment au m
 La Française des Jeux a présenté des résultats en hausse en 2022, avec un résultat net de 308 M€. Dans le cadre de sa stratégie de diversification et de rééquilibrage entre activités en monopole et en concurrence, elle a signé un accord préparant son rapprochement avec la société ZeTurf, active principalement en France sur le marché des paris hippiques et sportifs.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### bpifrance.fr
 
@@ -2326,7 +2268,6 @@ Bpifrance a été placée au cœur des grands plans d’investissement du Gouver
 Bpifrance a enfin poursuivi le déploiement de sa feuille de route stratégique avec les plans de transformation de l’économie : plan Deeptech, plan Startups et PME industrielles en particulier.
 
 <!-- p. 75 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 75 -->
 
 ###### groupelaposte.com
 
@@ -2361,7 +2302,6 @@ En 2022, le groupe a dû faire face, dans ses différentes activités, aux répe
 Le groupe a mis à jour son objectif de réduction de ses émissions de CO2 d’ici à 2030 (soit -42 % entre 2020 et 2030) et poursuit un objectif de neutralité carbone en 2040. Après avoir obtenu, en 2019, la validation de sa trajectoire par l’organisme Science-Based Targets initiative (SBTi) comme compatible avec l’Accord de Paris pour un réchauffement global à maximum +2°C, La Poste S.A. a déposé auprès de la SBTi en décembre 2022 une trajectoire révisée alignée sur +1,5°C. La Banque Postale a vu sa propre trajectoire à +2°C validée par la SBTi en 2021, et GeoPost sa trajectoire à +1,5°C en début 2023.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### orange.fr
 
@@ -2398,7 +2338,6 @@ Le groupe a poursuivi le déploiement de ses réseaux fixes et mobiles, avec le 
 Enfin, Orange Espagne et MasMovil ont signé en juillet 2022 un accord ferme portant sur le regroupement de leurs activités en Espagne, sous forme d’une coentreprise à 50/50. L’opération revêt une importance stratégique majeure pour Orange, car elle permettrait, en cas d’accord des autorités compétentes, un retour à la croissance du marché espagnol.
 
 <!-- p. 77 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 77 -->
 
 ###### groupefdj.com
 
@@ -2435,7 +2374,6 @@ Après avoir développé en 2021 une nouvelle offre à destination des particuli
 FDJ maintient son haut niveau d’exigence en matière de jeu responsable, et a notamment consacré 10 % de son budget publicitaire à ce sujet.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### dexia.com
 
@@ -2468,7 +2406,6 @@ Pour remplir cette mission, trois objectifs principaux, qui forment le cœur du 
 Le plan de résolution repose sur la vente des franchises commerciales viables et le portage à maturité des actifs résiduels. Dexia respecte les engagements de cessions pris dans le cadre de ce plan avec, en 2019 et en 2020, la fermeture de sa succursale à Madrid et la vente de la filiale allemande du groupe (Dexia Kommunalbank Deutschland) et la poursuite d’un programme de cessions d’actifs appelé « Remedial Deleveraging Plan » (RDP). Ces actions ont contribué à réduire la taille de son bilan de 357 Md€ à fin 2012 (dont 36 Md€ d’actifs commerciaux) à 64 Md€ fin 2022 (98,7 Md€ en 2021).
 
 <!-- p. 79 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 79 -->
 
 ###### francetelevisions.fr
 
@@ -2507,7 +2444,6 @@ Face à l’urgence climatique et la crise énergétique, France Télévisions s
 Son ancrage territorial sur 24 antennes régionales de France 3 lui a assuré, en 2022, un volume global de diffusion de plus de 34 500 heures, en hausse de 2,6 % en un an. Cette croissance de l’offre générale a été portée par l’information de proximité, qui a représenté près de 17 800 heures, soit 2 300 heures de plus qu’en 2021. En effet, quatre matinales communes avec France Bleu supplémentaires ont été déployées au cours de l’année. France Télévisions a également lancé en mars 2022, en collaboration avec Radio France, l’offre numérique de proximité dénommée « ICI ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### radiofrance.fr
 
@@ -2546,7 +2482,6 @@ Ces performances témoignent de la transition de Radio France vers un média glo
 La stratégie portée par Radio France ces dernières années a permis de rencontrer de nouveaux publics. Alors que les jeunes ont tendance à délaisser la radio (les 13-29 ans sont 15 % de moins à écouter la radio sur les quatre dernières années), ils sont 18 % de plus à écouter les antennes de Radio France. Dans le cadre de ses missions de service public, rendre la radio et la culture accessibles aux jeunes est un objectif prioritaire de Radio France. En témoigne la proposition de contenus dédiés, tel que le podcast «Toudou» destiné aux enfants de 2 à 4 ans, ou le lancement de l’enceinte Merlin à destination des enfants de 3 à 12 ans. Il en est de même pour l’accessibilité géographique. Alors que les communes rurales et les agglomérations de moins de 20 000 habitants perdent 4 %
 
 <!-- p. 81 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 81 -->
 
 ###### pro.arte.tv
 
@@ -2591,7 +2526,6 @@ L’audience linéaire a ainsi établi un nouveau record en Allemagne avec 1,2�
 Le numérique poursuit quant à lui sa forte progression avec 169,4 millions de vidéos vues mensuelles, soit +10,8 % par rapport à 2021 et +24,3 % par rapport à 2020.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### francemediasmonde.com
 
@@ -2626,7 +2560,6 @@ confondues sur toute la zone Amérique latine ; – la poursuite de la transfo
 - le 5e anniversaire de France 24 en espagnol avec l’effet en année pleine du passage à 24h/24 de la diffusion quotidienne de la chaine en espagnol. France 24 couvre désormais 37 millions de foyers dans le monde. En termes d’audience, la chaîne est désormais suivie en « broadcast » par 3,1 millions de téléspectateurs chaque semaine (+15 %) mesurés dans trois pays (Colombie, Argentine et Mexique) et 4,1 millions de téléspectateurs toutes langues
 
 <!-- p. 83 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 83 -->
 
 ###### rungisinternational.com
 
@@ -2661,7 +2594,6 @@ La société a poursuivi son plan « Rungis 2035 » pour densifier le march�
 L’activité à l’international poursuit sa croissance, le chiffre d’affaires atteignant 2,8 M€, après 1,3 M€ en 2021.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### ingroupe.com
 
@@ -2714,7 +2646,6 @@ Les huit aéroports régionaux du portefeuille de l’APE (31 millions de passa
 Le transport terrestre a poursuivi son rebond en 2022 puis début 2023 avec un fort engouement pour les voyages en train. La concurrence dans le transport ferroviaire de voyageurs en France, effective depuis 2021, s’est intensifiée.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### parisaeroport.fr
 
@@ -2753,7 +2684,6 @@ Le chiffre d’affaires 2022 du groupe ADP s’élève à 4,7 Md€ (contre 2,8
 En 2023, le trafic du groupe ADP est attendu entre 95 % et 105 % du niveau de 2019 et celui de Paris Aéroport entre 87 % et 93 %. L’EBITDA est attendu entre 32 % et 37 % du chiffre d’affaires et au moins égal au niveau d’EBITDA enregistré en 2019.
 
 <!-- p. 89 -->
-<!-- entete-page: Panorama sectoriel – Transports 89 -->
 
 ###### airfranceklm.com
 
@@ -2796,7 +2726,6 @@ Le 17 mars 2023, Air France-KLM a procédé au remboursement de 320 M€ supp
 La direction d’Air France-KLM a par ailleurs annoncé que la priorité sera donnée à la restauration de son bilan et en particulier de la situation de fonds propres du groupe au travers de nouvelles opérations financières. Ce renforcement devrait permettre à Air France-KLM de participer le cas échéant à la consolidation en cours du marché européen et de poursuivre son engagement en faveur du développement durable.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### sncf.com
 
@@ -2837,7 +2766,6 @@ Les ambitions de l’État pour le secteur ferroviaire ont été renforcées en 
 En 2022, le groupe a généré une marge opérationnelle (EBITDA) de 6,6 Md€ et un résultat net positif de 2,4 Md€ portés principalement par la reprise dynamique de l’activité et la plus-value de cession
 
 <!-- p. 91 -->
-<!-- entete-page: Panorama sectoriel – Transports 91 -->
 
 ###### ratp.fr
 
@@ -2874,7 +2802,6 @@ L’activité de la filiale RATP Dev est en hausse en 2022, avec l’effet en an
 L’ouverture à la concurrence des marchés historiques de la RATP, prévue à l’horizon 2024 pour le bus, 2029 pour le tramway et 2039 pour le métro et le RER, est activement préparée par le groupe, qui finalise des chantiers importants de transformation pour gagner en compétitivité (organisation interne, fonctions support, transformation de l’ingénierie).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### haropaports.com
 
@@ -2909,7 +2836,6 @@ La société Terminal Investment Limited (TiL), filiale du groupe MSC et actionn
 En 2022, le chiffre d’affaires de l’établissement public a augmenté d’environ 8 % par rapport à 2021, s’établissant à 380 M€. Les droits de ports passent de près de 140 M€ à 153 M€ et les recettes domaniales de 190 M€ à plus de 200 M€. Ayant réalisé un excédent brut d’exploitation de près de 130 M€, HAROPA Port présente une trésorerie nette de 142 M€ à fin 2022.
 
 <!-- p. 93 -->
-<!-- entete-page: Panorama sectoriel – Transports 93 -->
 
 ###### marseille-port.fr
 
@@ -2944,7 +2870,6 @@ Le chiffre d’affaires du GPMM est en hausse de 16 % par rapport à 2021 et s
 À la suite de l’annonce du président de la République de constituer un grand port fluvio-maritime de l’axe Méditerranée-Rhône-Saône, le GPMM participe activement aux discussions avec ses partenaires de l’axe et les services de l’État.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ###### dunkerque-port.fr
 
@@ -2977,7 +2902,6 @@ La désorganisation du transport maritime consécutive à la crise sanitaire et 
 Le chiffre d’affaires 2022 du GPMD est en progression de 21 % (102 M€), porté par la croissance des droits de ports de 26 % (48,4 M€) et des redevances domaniales de 21 % (44,8 M€). L’excédent brut d’exploitation progresse de 35 % (53 M€). La dette financière nette s’élève à environ 16 M€, en baisse de 22 %.
 
 <!-- p. 95 -->
-<!-- entete-page: Panorama sectoriel – Transports 95 -->
 
 ###### www.sftrf.fr www.atmb.com
 
@@ -3037,7 +2961,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Annexe 1 Participations directes de l’État
 
@@ -3112,10 +3035,8 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: Annexes 99 -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Annexe 2 Gouvernance
 
@@ -3149,7 +3070,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 ###### * Société cotée
 
 <!-- p. 101 -->
-<!-- entete-page: Annexes 101 -->
 
 <!-- tableau id=p101-t242 pages=101-104 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3252,7 +3172,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rapport d’activité 2022 – 2023 de l’APE -->
 
 <!-- tableau id=p104-t625 pages=104 -->
 | Services & finance |  |  |
@@ -3267,7 +3186,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: Annexes 105 -->
 
 <!-- tableau id=p105-t131 pages=105-107 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3349,10 +3267,8 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: Annexes 107 -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Rapport d’activité 2022 – 2023 de l’APE -->
 
 <!-- tableau id=p108-t131 pages=108 -->
 | Entreprise |  | Administrateurs | Autres participants |
@@ -3396,7 +3312,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: Annexes 109 -->
 
 <!-- tableau id=p109-t131 pages=109-114 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3555,10 +3470,8 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Rapport d’activité 2022 – 2023 de l’APE -->
 
 <!-- p. 115 -->
-<!-- entete-page: Annexes 115 -->
 
 ## Annexe 3 Rémunérations 2022 des dirigeants des entreprises cotées
 
@@ -3585,7 +3498,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 ###### (2) Montant versé calculé pro rata temporis à compter de la date de nomination de Luc Rémont en qualité de président-directeur général le
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rapport d’activité 2022 – 2023 de l’APE -->
 
 <!-- tableau id=p116-t125 pages=116-117 -->
 | Entreprise | Rémunéra-tion fixe annuelle au titre de l'exercice 2022 | Rémunération variable au titre de l'exercice 2022 › Montant maximal | Rémunération variable au titre de l'exercice 2022 › Montant Critères attribué d'attribution | Rémunéra-tion excep-tionnelle au titre de 2022 | Indem-nité de départ | Clause de non con-currence | Régime de retraite supplé-mentaire | Montant attribué d'actions de perfor-mance au cours de l'exercice 2022 | Rémunéra-tions › Adminis-trateurs au titre de l'exercice 2022 |
@@ -3614,10 +3526,8 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: Annexes 117 -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rapport d’activité 2022 – 2023 de l’APE -->
 
 <!-- tableau id=p118-t229 pages=118 -->
 - **Titre** : Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2023
@@ -3657,7 +3567,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Annexes 119 -->
 
 <!-- tableau id=p119-t125 pages=119 -->
 | Entreprises Groupe Keolis SAS | Prénom Jérôme | Nom Tolot | Fonction Président du CS | Rémunération attribuée en 2023 Part variable (montant Total Fixe maximal (montant maximal) versé en 2024) 150 000 - 150 000 | Rémunération attribuée en 2023 Part variable (montant Total Fixe maximal (montant maximal) versé en 2024) 150 000 - 150 000 | Rémunération attribuée en 2023 Part variable (montant Total Fixe maximal (montant maximal) versé en 2024) 150 000 - 150 000 |
@@ -3713,7 +3622,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 (5) Rémunération annuelle jusqu’au 2 juillet 2023, date à laquelle il a quitté ses fonctions.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Annexe 5 Principales opérations conduites par l’APE depuis 2013
 
@@ -3794,7 +3702,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 2015
 
 <!-- p. 121 -->
-<!-- entete-page: Annexes 121 -->
 
 <!-- tableau id=p121-t255 pages=121-123 -->
 |  | Cessions par l’État | Principales augmentations de capital, souscriptions à des instruments de quasi fonds propres et prises de participations |
@@ -3885,10 +3792,8 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: Annexes 123 -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Annexe 6 Recettes et emplois du CAS PFE
 
@@ -3914,7 +3819,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 ###### *au 30 juin 2023
 
 <!-- p. 125 -->
-<!-- entete-page: Annexes 125 -->
 
 <!-- tableau id=p125-t139 pages=125 -->
 - **Titre** : Emplois
@@ -3974,7 +3878,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 ###### e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1°, ainsi qu’aux c) et d) du présent 2°.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Annexe 7 Féminisation des instances de gouvernance
 
@@ -4021,7 +3924,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: Annexes 127 -->
 
 ##### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 2023 (49 entreprises)
 
@@ -4060,7 +3962,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Rapport d’activité 2022 – 2023 de l’APE -->
 
 <!-- tableau id=p128-t125 pages=128 -->
 | Entreprises | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
@@ -4105,7 +4006,6 @@ Notas :
 ###### Exclues : SOFEMA, Sofresa, SNCM, SIMOSELLE, Chemins de fer du Luxembourg, AREA,Dassault Aviation, Casino Aix les bains, Airbus DS Holding, Airbus DS Geo, GEAST, Nexter, Safran Ceramics, Arianegroup SAS, Solinter holding
 
 <!-- p. 129 -->
-<!-- entete-page: Annexes 129 -->
 
 ## Annexe 8 Effectifs par entreprise et par secteur
 
@@ -4136,7 +4036,6 @@ Notas :
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Annexe 9 Charte de l’État actionnaire en matière de responsabilité sociale, sociétale et environnementale des entreprises
 
@@ -4179,7 +4078,6 @@ Elles incluent dans leur stratégie d’entreprise des objectifs visant à contr
 Les entreprises dont l’État est actionnaire favorisent les initiatives visant à réduire leur impact environnemental et la production des déchets liés à leur activité. Elles s’efforcent de maximiser le contenu recyclé dans leurs produits.
 
 <!-- p. 131 -->
-<!-- entete-page: Annexes 131 -->
 
 ###### Contribuer à la préservation de la biodiversité
 
@@ -4224,7 +4122,6 @@ La politique d’achat des entreprises du portefeuille doit être attentive aux 
 ###### Les entreprises dont l’État est actionnaire promeuvent des initiatives d’utilité sociale en lien avec leur activité.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ## Annexe 10 L’équipe dirigeante
 
@@ -4257,7 +4154,6 @@ En juin 2022, Céline Fornaro rejoint l’APE comme responsable du pôle Finance
 ###### Céline Fornaro est diplômée d’un Master of Science du College of
 
 <!-- p. 133 -->
-<!-- entete-page: Annexes 133 -->
 
 Aeronautics de Cranfield University (UK) et est ingénieure diplômée de l’Ecole Nationale de l’Aviation Civile.
 
@@ -4314,7 +4210,6 @@ May Gicquel est diplômée de l’École polytechnique et de l’École national
 ###### Elle siège aux conseils d’administration
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Rapport d’activité 2022 – 2023 de l’APE -->
 
 ##### Gustave Gauquelin
 

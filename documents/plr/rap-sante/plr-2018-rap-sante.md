@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Santé
 
@@ -108,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -123,7 +120,6 @@ La sécurité sanitaire est également un champ important du programme afin de g
 Les objectifs poursuivis par le programme sont de prévenir le développement de pathologies le plus tôt possible, d’assurer à toute la population un accès aux soins identique, préparer, coordonner et piloter les opérations de gestion de crises sanitaires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 La prévention et l’éducation pour la santé sont ainsi au cœur des politiques du programme. Leur efficacité se mesure à moyen, voire long terme mais aussi à court terme (voir la baisse de vente du tabac au cours de l’année 2018). De fait, les indicateurs réunis sous l’objectif « Améliorer de l’état de santé de la population et réduire les inégalités territoriales et sociales de santé » permettent notamment de mesurer l’efficacité de la politique de prévention par le dépistage des cancers, la lutte contre l’augmentation du tabagisme, tout comme la priorité donnée à la couverture vaccinale. Le PNSP est l’outil qui permet de répondre à ce projet d’envergure pour améliorer la santé de la population.
 
@@ -146,7 +142,6 @@ L’architecture budgétaire du programme 204 a été ajustée en PLF 2018 afin 
 Des réflexions sur la mise en place d’éléments de comptabilité analytique ont été initiées, en lien avec les services du ministère de l’Action et des comptes publics (MACP). Il s’agit, en se basant sur la comptabilité générale, de procéder au calcul de différents coûts en vue d’éclairer les décisions d’organisation et de gestion. Les responsables de programme de la mission seront associés à ces travaux, afin d’intégrer dans cette démarche les spécificités des politiques portées par chacun. La comptabilité analytique permettra notamment d’enrichir certains éléments de la partie « Justification au premier euro » des Projets et Rapports annuels de performance.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -190,7 +185,6 @@ Source France : Institut national d’études démographiques (Ined), Institut n
 Mode de calcul de l’indicateur : Compilation des données issues des informations recueillies lors d’enquêtes déclaratives. Fraction d’une espérance de vie. Il s’agit d’une enquête intégrant différents facteurs (financier, social, condition de vie) des personnes interrogées en face en face. Les données sont collectées annuellement au moyen d’une enquête en panel. Les données de l’année N ne sont disponibles qu’en fin d’année de l’année N+1. Le résultat 2018 n’est donc pas connu à date.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS Mission Santé 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -214,7 +208,6 @@ Mode de calcul de l’indicateur : Compilation des données issues des informati
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -247,7 +240,6 @@ Mode de calcul de l’indicateur : Compilation des données issues des informati
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS Mission Santé 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -274,7 +266,6 @@ Mode de calcul de l’indicateur : Compilation des données issues des informati
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 204 -->
 
 # Prévention, sécurité sanitaire et offre de soins
 
@@ -291,7 +282,6 @@ Mode de calcul de l’indicateur : Compilation des données issues des informati
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -322,7 +312,6 @@ Le pilotage stratégique des agences nationales s’exerce via une instance déd
 En 2018, le CASA a été conforté dans son rôle d’espace de coordination stratégique. Pour mémoire, l'ordonnance du 15 juillet 2016 relative à la coordination du système d’agences sanitaires nationales, à la sécurité sanitaire et aux accidents médicaux confie à l'État « la coordination de l'exercice des missions » des neuf agences sanitaires, qui porte « sur les domaines dans lesquels il est nécessaire d'assurer le bon fonctionnement de leurs interactions ou l'harmonisation de leurs pratiques, dans l'intérêt de la santé publique et de la sécurité sanitaire ». En application de cette ordonnance, un décret en conseil d’État en date du 22 novembre 2017 est venu préciser la composition et le fonctionnement du CASA.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Prévention, sécurité sanitaire et offre de soins Programme n° 204 17 -->
 
 Le premier acte de travail commun des agences en 2018 a été de procéder à la relecture du Plan Priorité Prévention, rendu public le 26 mars 2018 par le Premier ministre dans le cadre du CIS. La lutte contre le tabac, la promotion des vaccins, le renforcement du dépistage organisé des cancers, l’ambition d’un changement profond par l’éducation à la santé, par la promotion des comportements favorables à la santé ont été fortement portés dans ce cadre. Les travaux du CIS en 2018 ont également portés sur l’intelligence artificielle dans le contexte de la préparation de la loi de bioéthique, les évaluations d’impact en santé ainsi que les enjeux spécifiques de l’outre-mer.
 
@@ -347,7 +336,6 @@ Dans le cadre de la lutte contre les maladies transmises par des vecteurs et les
 La loi n°2016-41 du 26 janvier 2016 relative à la modernisation de notre système de santé (dite « LMSS ») a conduit à des restructurations profondes de l’offre de soins, tant dans le domaine hospitalier que dans le champ ambulatoire. Ainsi l’organisation de l’offre de soins doit se transformer à partir des besoins des patients dans une logique de développement de parcours de santé coordonnés, de renforcement de la démocratie sanitaire et d’accompagnement des ressources humaines du système de santé en veillant à garantir un égal accès aux soins dans les territoires.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 La création des groupements hospitaliers de territoire (GHT), le développement des maisons de santé pluri-professionnelles (MSP), des plates-formes d’appui territoriales (PTA), le financement destiné à l’appui des Conseils nationaux professionnels (CNP) ainsi que les mesures relatives à la qualité de vie au travail pour les personnels des établissements publics de santé, sociaux et médicaux-sociaux et la généralisation de la télémédecine  participent notamment de ces évolutions.
 
@@ -372,7 +360,6 @@ Au-delà de l’accompagnement de ces mesures, l’efficience de tous les profes
 ### INDICATEUR 2.3 Délai de traitement des autorisations de mise sur le marché (AMM)
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -413,7 +400,6 @@ L'analyse des chiffres met en évidence une augmentation modérée des couvertur
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -464,7 +450,6 @@ Après une légère baisse en 2017, on prévoit une augmentation modérée des c
 La participation de la population au programme de dépistage du cancer colorectal a augmenté depuis le changement de test en 2015. Toutefois elle apparait plus faible sur la dernière période mesurée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 21 -->
 
 La cible d’un taux de participation de 50% au moins en 2020 conformément aux préconisations européennes semble difficile à atteindre en France. Parmi les actions engagées pour atteindre cet objectif, un arrêté du 19 mars 2018 facilite désormais la mise à disposition des kits de dépistage pour la population. La progression enregistrée sur la période précédente est la conséquence du remplacement de l’ancien test au gaïac par un test immunologique plus simple d’utilisation pour les personnes. Le nouveau test était en outre très attendu des médecins car ses performances sont bien meilleures en termes de détection de sang dans les selles. Les structures en charge de la mise en œuvre des dépistages étaient, en 2018, en cours de réorganisation (régionalisation) ce qui a pu impacter la participation de la population (mission d’information de la population et des professionnels sur l’intérêt du dépistage).
 
@@ -505,7 +490,6 @@ Nombre d’UDI d’eau potable présentant des dépassements des limites de qual
 Compte tenu des aléas liés à l’échantillonnage et au contexte de la production des eaux, cet indicateur se fonde sur le respect des limites de qualité microbiologique (Escherichia coli et entérocoques) pour 95 % des prélèvements réalisés annuellement dans le cadre du contrôle sanitaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 2.2 Pourcentage de signalements traités en 1h
 
@@ -559,7 +543,6 @@ Mode de calcul de l’indicateur :
 Nombre de jours entre la date de réception effective par l’ANSM des dossiers et la date de notification de l’ANSM ou de demande d’informations complémentaires.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -578,7 +561,6 @@ Instruction des AMM nationales : l'année 2018 a été consacrée aux travaux d�
 Notification des AMM issues des procédures européennes MRP/DCP (Traductions des AMM initiales et modifications d'AMM) : la mise en œuvre et le pilotage du processus optimisé ont permis une nette amélioration des délais.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -612,7 +594,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 <!-- tableau id=p025-t256 pages=25 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -642,7 +623,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -671,7 +651,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 <!-- tableau id=p027-t256 pages=27 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -698,7 +677,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -731,7 +709,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -778,7 +755,6 @@ Notification des AMM issues des procédures européennes MRP/DCP (Traductions de
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -803,20 +779,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -868,7 +840,6 @@ Le montant des crédits prévus en PLF a été modifié par deux amendements lor
 Au total, les crédits du programme 204 ont été votés à hauteur du montant inscrit dans le projet de loi de finances.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 33 -->
 
 <!-- tableau id=p033-t138 pages=33 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -917,7 +888,6 @@ En sus des SCSP initiales des opérateurs du programme 204, des compléments de 
 En outre, des subventions versées à des organismes soumis au contrôle de l’État ont été imputés en 2018 dans la catégorie « subvention pour charge de service publique ». Ces subventions sont détaillées dans les actions 11, 12, 14, 15, 16 et 19 de la JPE.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -953,7 +923,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -992,7 +961,6 @@ Ces crédits ont été dédiés au fonctionnement du Haut conseil de la santé p
 -l’appui logistique apporté aux quatre commissions spécialisées et deux groupes de travail permanents (santé de l’enfant et stratégie nationale de santé) ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 -la valorisation des travaux scientifiques et techniques produits par le HCSP (publication de 27 avis et 9 rapports ; organisation d’un séminaire conjoint CNS/HCAAM/HCSP intitulé « priorité prévention, passons à l’acte ») ; - l’édition d’une revue trimestrielle intitulée « actualité et dossier en santé publique » (ADSP) portant sur des thématiques de santé et présentant la synthèse des travaux du HCSP.
 
@@ -1025,7 +993,6 @@ Ces dépenses étaient prévues dans la LFI 2018 en intervention (titre 6) et on
 0,04 M€ en AE et CP ont été alloués pour participer au financement d’une expertise collective relative à la nutrition et à l’alimentation dans les départements et régions d’outre-mer.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 37 -->
 
 ### Développement et exploitation des systèmes d’information de santé publique : 0,46 M€ en AE et CP
 
@@ -1071,7 +1038,6 @@ Ces crédits ont principalement été consacrés :
 -au financement d’études et recherches en santé à hauteur de 0,69 M€ en AE et 1,01 M€ en CP ; - à la poursuite de la refonte du système d’information SICAP relatif au traitement des données recueillies par les centres antipoison (0,75 M€ en AE et CP) ; - à une subvention au bénéfice de l’union nationale des associations agréées d’usagers du système de santé (UNAASS) pour un montant de 0,61 M€ en AE et CP, au titre de sa contribution à des actions de promotion de la santé ; - à une contribution obligatoire de la France à l’organisation panaméricaine de la Santé (0,13 M€ en AE et CP) ; - à un renfort temporaire en personnel des établissements de santé de Guyane (0,02 M€ CP) ; - à des actions sanitaires à Saint-Pierre-et-Miquelon (0,09 M€ en AE et CP).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Actions juridiques et contentieuses : 1,10 M€ en AE et en CP
 
@@ -1108,7 +1074,6 @@ Un montant de 0,01 M€ en AE et CP a été mobilisé pour obtenir auprès du pr
 Initialement programmés en dépense d’intervention (cf. action 11), ces crédits ont d’abord été utilisés pour soutenir l’Institut national d’études supérieures agronomiques de Montpellier (réseau RESEDA) afin de développer des actions de prévention et de promotion de la santé au bénéfice des élèves et établissements de l’enseignement agricole. Une subvention a également été versée à l’Institut national de la santé et de la recherche médicale (INSERM) pour la finalisation de ses travaux concernant l’établissement des nouvelles courbes de croissance dans le cadre de la refonte du carnet de santé de l’enfant.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 39 -->
 
 <!-- tableau id=p039-t151 pages=39 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1149,7 +1114,6 @@ L’exécution est conforme aux prévisions. Un soutien a été apporté aux ass
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT : -0,03 M€ en AE et 0,34 M€ en CP
 
@@ -1188,7 +1152,6 @@ Ces crédits ont permis le soutien à des actions d’évaluation et de recherch
 Ces crédits ont été versés à l’Observatoire français drogues et toxicomanies (OFDT).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 41 -->
 
 <!-- tableau id=p041-t151 pages=41 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1233,7 +1196,6 @@ Ils ont en particulier permis de subventionner :
 -en matière de lutte contre le tabac, quatre associations nationales intervenant auprès du grand public et des professionnels et veillant au respect du cadre légal et réglementaire qui a fortement évolué en 2016. Leur action s’inscrit dans le cadre du programme national de lutte contre le tabac 2018-2022 porté conjointement par les ministres chargés de la santé et des comptes publics et qui vise à poursuivre et amplifier la stratégie de réduction du tabagisme en France ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 -en matière de lutte contre l’alcool, une coordination associative des mouvements d’entraide menant des actions de prévention et d’accompagnement en direction d’anciens buveurs, plusieurs associations œuvrant dans la lutte contre les usages nocifs de l’alcool et des associations veillant au respect des normes publicitaires pour les boissons alcooliques et menant des actions de communication et de plaidoyer ; - en matière de lutte contre les drogues illicites, plusieurs associations nationales œuvrant dans le champ de la réduction des risques et des dommages auprès des usagers de drogues, notamment pour disposer de matériels de formation pour les professionnels et bénévoles, appuyer des interventions et disposer d’une connaissance de l’état des automates distributeurs/récupérateurs de trousses de prévention. Leur action s’inscrit plus particulièrement dans le cadre du plan gouvernemental de lutte contre les drogues et les conduites addictives.
 
@@ -1258,7 +1220,6 @@ La LFI 2018 prévoyait des crédits à hauteur de 1 M€ en AE et en CP. Les éc
 o les soutiens financiers ont été maintenus ; o une action portée par l’INSERM destinée à finaliser le cadre évaluatif de l’expérimentation sur les dispositifs d’accompagnement à l’autonomie en santé et aider les promoteurs à s’approprier ce cadre a été financée sur des dépenses de fonctionnement à hauteur de 0,035 M€ en AE et CP (cf. supra) ; o par ailleurs, des subventions ont été revues à la baisse pour deux associations en raison du soutien accordé dans le cadre du FNDS. Une diminution du soutien accordé a été également mise en œuvre pour des associations en raison du moindre coût des projets ; o certaines actions n’ont pas été financées, faute de projets finalisés.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 43 -->
 
 - le soutien aux acteurs de la plate-forme maladies rares et d’Orphanet pour la diffusion d’informations relatives aux maladies rares a été conforme aux prévisions. ;
 
@@ -1295,7 +1256,6 @@ Les actions d’évaluation et de recherche menées par l’Agence nationale de 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT : 0,06 M€ en AE et 0,08 M€ en CP
 
@@ -1341,7 +1301,6 @@ Les dépenses d’intervention ont représenté en 2018 1,32 M€ en AE et 1,4 M
 Ces crédits ont principalement été alloués au centre scientifique et technique du bâtiment pour des actions dans le domaine de l’air intérieur (amiante, radon, plomb).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 45 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS : 0,86 M€ en AE et 1,09 M€ en CP
 
@@ -1378,7 +1337,6 @@ Ces financements regroupent les interventions notamment :
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT : 0,54 M€ en AE et 0,60 M€ en CP
 
@@ -1424,7 +1382,6 @@ Ces crédits correspondent aux opérations suivantes :
 Ce montant négatif correspond à l’annulation de l’engagement effectué en 2017 pour le versement d’une subvention en appui au développement de télé-épidémiologie dans le cadre de la lutte anti vectorielle (CIRAD). Ce versement a en effet été requalifié en subvention pour charges de service public et relève donc du titre 3.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 47 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS : 0,24 M€ en AE et CP
 
@@ -1473,7 +1430,6 @@ Conformément aux prévisions en LFI 2018, ces crédits ont été versés à l�
 La présentation détaillée de l’ANSM figure dans la partie « Opérateurs » du présent rapport annuel de performance.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p048-t151 pages=48 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1507,7 +1463,6 @@ Ces crédits ont également permis de poursuivre des actions de soutien et de pa
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 49 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1543,7 +1498,6 @@ L’écart constaté entre la prévision et l’exécution budgétaire est notam
 Il s’agit notamment d’une subvention versée à Sciences Po Paris pour un montant de 15 K€ dans le cadre d’un partenariat ayant pour objet la mise en œuvre d’un projet collectif portant sur la réalisation de guides pratiques en matière d’accès aux soins à destination des collectivités locales.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p050-t151 pages=50 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1577,7 +1531,6 @@ Dans ce contexte, les crédits ouverts en LFI pour le fonctionnement courant de 
 Le groupement d’intérêt public « Agence pour le développement des Systèmes d’Information de santé Partagés » (GIP-ASIP santé) a perçu une subvention de 0,49 M€ en AE et CP pour concourir au financement du répertoire partagé des professionnels de santé (RPPS).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 51 -->
 
 ### Les autres subventions : 3 ,83 M€ en AE et 3, 84 M€ en CP
 
@@ -1588,7 +1541,6 @@ L’exécution au-delà de la programmation initiale s’explique pour l’essen
 Une subvention a enfin été versée à l’école des hautes études de santé publique (EHESP) pour un montant de 0,23 M€ afin de financer la formation des médiateurs régionaux et interrégionaux pour les personnels des établissements publics de santé, sociaux et médico-sociaux dans le cadre de la préfiguration de la mise en œuvre de ce dispositif national. De plus, la Fédération des spécialités médicales (FSM) et le Collège de médecine générale (CMG) ont reçu chacun un montant de 0,2 M€ en AE et CP pour notamment accompagner la politique conduite dans le champ de la formation des professionnels de santé au titre du développement professionnel continu (DPC).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -1628,7 +1580,6 @@ Une subvention a enfin été versée à l’école des hautes études de santé 
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 53 -->
 
 <!-- tableau id=p053-t138 pages=53 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1651,7 +1602,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -57 -57
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1700,7 +1650,6 @@ Diverses actions ont été conduites pour la mise en œuvre des orientations str
 Toutes ces actions permettent à l’agence de mieux piloter ses opérations pour assurer ses missions de service public dans un environnement de flux très intenses, de forte exposition et de contraintes sur les ressources.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 55 -->
 
 ### Optimisation de la dépense
 
@@ -1746,7 +1695,6 @@ L’écart entre la LFI 2018 et le compte financier 2018 s’explique principale
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p056-t156 pages=56 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1795,7 +1743,6 @@ L’enveloppe d’intervention a permis de financer :
 Les dépenses d’investissement de l’Agence, soit 5,9 M€ en AE et 6,9 M€ en CP 2018.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 57 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -1859,7 +1806,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2018 -->
 
 Le budget initial 2018 a connu trois budgets rectificatifs au cours de l’année. Le budget rectificatif n°1, en date du 8 mars 2018, a eu pour but de viser le report d’autorisation d’engagement à hauteur de 352 500 € au titre de l’article 185 du décret GBCP du 7 novembre 2012. Il convient de noter que l’augmentation du niveau des AE dans ce cadre n’a pas de conséquence sur les principaux équilibres budgétaires.
 
@@ -1907,7 +1853,6 @@ Le budget rectificatif n°3 en date du 29 novembre 2018 visait, d’une part, à
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 59 -->
 
 <!-- tableau id=p059-t149 pages=59 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1945,7 +1890,6 @@ Depuis 2017, l’agence a regroupé l’ensemble de ses équipes franciliennes s
 Afin de répondre à des objectifs de professionnalisation et de rationalisation des achats, la recherche de mutualisation avec les autres opérateurs du système d’agence s’est poursuivie. Cela s’est traduit par exemple par la signature de la convention de groupement de commandes inter-agences pour les achats informatiques et par la signature d’une convention avec l’INCa permettant le groupement de commandes relatives à la conception, l’organisation et la réalisation de divers événements (colloques, séminaires, journées scientifiques etc.).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2018 -->
 
 En région, conformément à l’article L.1413-2, l’agence dispose, sous son autorité de cellules d’intervention placées auprès des directeurs généraux des agences régionales de santé.  Dans ce cadre, plusieurs transferts de personnels entre les ARS et SpF ont eu lieu ; la dernière phase de transfert s’étant déroulée en 2018.
 
@@ -2000,7 +1944,6 @@ L’écart entre la LFI 2018 et le compte financier 2018 s’explique principale
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 61 -->
 
 <!-- tableau id=p061-t144 pages=61 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2041,7 +1984,6 @@ Comparativement à 2017, l’exécution budgétaire 2018 se caractérise par :
 - une augmentation des dépenses de personnel de +1,2 M€ notamment liées à l’augmentation des dépenses liées à la réserve sanitaire.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2090,7 +2032,6 @@ Destination « fonctionnement courant support » : la baisse des dépenses (-2,1
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 63 -->
 
 <!-- tableau id=p063-t126 pages=63 -->
 - **Unité** : (en milliers d’euros)
@@ -2139,7 +2080,6 @@ Ainsi, le niveau de réalisation des recettes est globalement conforme à la pr�
 L’exécution en CP se traduit par un solde budgétaire déficitaire, proche de l’équilibre, de -1,5 M€, donc moindre que le déficit de -15,0 M€ initialement programmé au BI 2018.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p064-t164 pages=64 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2194,7 +2134,6 @@ Le niveau de trésorerie au 31 décembre 2018 (83 M€) reste en cohérence avec
 NB : La valeur des emplois sous plafond indiquée en réalisation 2017 (573 ETPT) n’intègre pas la consommation au titre des absences pour arrêt maladie : le différentiel porterait le total à 591 ETPT.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 65 -->
 
 ### INCa - Institut National du Cancer
 
@@ -2230,7 +2169,6 @@ La subvention pour charges de service public (SCSP) de 41 248 606 € (contre 41
 L’écart entre la LFI 2018 et le compte financier 2018 s’explique principalement par la réserve de précaution appliquée (à hauteur 0,5 % sur la masse salariale et 3 % sur les autres dépenses) qui n’a pas été rétrocédée à l’INCa. Le montant de la SCSP versé est donc conforme aux prévisions.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -2281,7 +2219,6 @@ Le montant des financements d’État représente 90 % des ressources de l’Ins
 Les engagements pluriannuels de l’Institut national du cancer sont évalués au 31 décembre 2018 à 74,9 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 67 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2336,7 +2273,6 @@ Pour donner une vision plus précise des moyens consacrés aux différentes miss
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p068-t126 pages=68 -->
 - **Unité** : (en milliers d’euros)
@@ -2385,7 +2321,6 @@ Un budget rectificatif (BR) voté au CA du 12 octobre 2018 avait pour objet d’
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 69 -->
 
 <!-- tableau id=p069-t126 pages=69 -->
 - **Unité** : (en milliers d’euros)
@@ -2421,7 +2356,6 @@ Un budget rectificatif (BR) voté au CA du 12 octobre 2018 avait pour objet d’
 Le plafond d’emplois (147 ETPT contre 149 ETPT en 2017) a été respecté en 2018, il a été exécuté à hauteur de 98 %.
 
 <!-- p. 71 -->
-<!-- entete-page: PROGRAMME 183 -->
 
 # Protection maladie
 
@@ -2437,7 +2371,6 @@ Le plafond d’emplois (147 ETPT contre 149 ETPT en 2017) a été respecté en 2
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2462,7 +2395,6 @@ La centralisation de l’instruction des demandes d’AME dans les trois caisses
 En ce qui concerne le FIVA, la demande globale poursuit en 2018 la tendance baissière initiée en 2016 pour retrouver un niveau comparable à celui observé en 2013. Ainsi, le nombre de nouveaux dossiers subit un recul de 5,5%, tandis que le nombre total de demandes reçues s’établit, en léger retrait, à 18 504 unités (-1,5%). Le FIVA a présenté 17 161 décisions en 2018, dont 15 359 offres et 1 802 rejets, soit un recul de 11,6% par rapport à l’année précédente.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Protection maladie Programme n° 183 73 -->
 
 Ce résultat s’explique par la mise en œuvre du nouveau formulaire de demande d’indemnisation, à destination des ayants droit, qui tend à majorer le nombre de demandes par dossier. Si l’essentiel des nouveaux dossiers ont fait l’objet d’une ou plusieurs offres principales, certaines demandes liées à des préjudices supplémentaires peuvent demeurer en attente en raison de l’absence des pièces nécessaires à leur instruction, et ce malgré les actions de relance faites auprès des demandeurs.
 
@@ -2484,7 +2416,6 @@ Le programme 183 comprend deux dispositifs principaux qui garantissent le princi
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2535,7 +2466,6 @@ Les taux de contrôle par l’agent comptable indiqués par les CPAM et CGSS son
 Le délai moyen d’instruction des dossiers de demande d’AME s’établit à 25 jours sur l’ensemble de l’année 2018, en cohérence avec l’objectif assigné pour cette année. Il est stable par rapport à l’année 2017, alors que le nombre de dossiers complets traités est en légère hausse (+1,5 %), ce qui témoigne de l’effort des caisses d’assurance maladie dans la maîtrise de ces délais d’instruction.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 75 -->
 
 En outre, les caisses dont les délais d’instruction étaient supérieurs à l’objectif fixé, notamment la CGSS de Guyane, ou dans une moindre mesure les CPAM de Loire-Atlantique, du Rhône et des Hauts-de-Seine ont déployé les moyens nécessaires à la réduction de ces délais, permettant de passer d’un délai moyen national de 27 jours au premier trimestre à 22 jours au dernier trimestre.
 
@@ -2570,7 +2500,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais moyens des offres d
 Les offres « présentées » correspondent aux demandes transmises au FIVA, traitées par le juriste responsable du dossier, validées en pré-visa par l’agence comptable et envoyées à la victime.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
@@ -2608,7 +2537,6 @@ A cet égard, il convient de rappeler les facteurs qui contribuent à limiter l�
 -les délais de traitement du groupe d’experts Mésopath pour les mésothéliomes non reconnus en maladie professionnelle (MP) ; - ceux de la commission d’examen des circonstances de l’exposition à l’amiante (CECEA) qui intervient pour toutes les pathologies à la fois non reconnues comme MP et non visées par l’arrêté du 5 mai 2002 pour lesquelles le lien de causalité avec l’exposition à l’amiante ne peut donc être présumé ; - les délais inhérents à la reconnaissance en maladie professionnelle des victimes par les organismes de sécurité sociale (OSS). En effet, lorsque cela est nécessaire, le FIVA réalise une offre partielle pour les préjudices extrapatrimoniaux autres que l’incapacité fonctionnelle qui sera indemnisée dans un second temps par une offre complémentaire après réception de la reconnaissance en maladie professionnelle de l’OSS.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 77 -->
 
 ### Indicateur 2.2 « Pourcentage des offres payées dans le délai réglementaire de deux mois »
 
@@ -2617,7 +2545,6 @@ En 2018, le délai moyen de paiement respecte le délai légal de 2 mois pour to
 Les objectifs cibles en termes de délai de paiement des offres aux victimes sont quasiment atteints malgré un léger repli lié aux facteurs cités plus haut (92 % pour les pathologies graves et 95 % pour les maladies bénignes).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2656,7 +2583,6 @@ Les objectifs cibles en termes de délai de paiement des offres aux victimes son
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 79 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2687,7 +2613,6 @@ Les objectifs cibles en termes de délai de paiement des offres aux victimes son
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p080-t237 pages=80 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2710,7 +2635,6 @@ Les objectifs cibles en termes de délai de paiement des offres aux victimes son
 (*) y.c. FDC et ADP
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 81 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2739,7 +2663,6 @@ Les objectifs cibles en termes de délai de paiement des offres aux victimes son
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2764,7 +2687,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2805,7 +2727,6 @@ Celui-ci tient compte des prévisions de fin d’année 2017 faisant apparaître
 Les prévisions pour la fin de gestion 2018 ont été révisées afin d’intégrer les dernières données disponibles. Aussi, la prévision des dépenses pour la fin de gestion 2018 a été réévaluée à une croissance de 7,5 % contre 6,4 % en budgétisation pour 2018, avec un coût moyen prévisionnel revu à la hausse (+7,1 %). En effet cette révision tient compte de la hausse constatée des dépenses de 5,4 % au premier semestre 2018 et de l’hypothèse d’une plus forte dynamique des dépenses au second semestre 2018. Cette dernière hypothèse repose sur l’observation d’une proportion de dépenses liquidées au 1 ersemestre relativement élevée en 2017 par rapport à ce qui a été constaté les années antérieures (en moyenne +1 point du total des dépenses).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Compte tenu de ces nouvelles prévisions, le besoin de financement prévisionnel pour 2018 était alors estimé à 21,3 M€ après dégel de la réserve.
 
@@ -2824,7 +2745,6 @@ Pour couvrir ces dépenses prévisionnelles, et afin de ne pas accroître la det
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 85 -->
 
 <!-- tableau id=p085-t161 pages=85 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2860,7 +2780,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2910,7 +2829,6 @@ Le montant des dépenses d’intervention de l’action n° 02 totalise 911 055 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 87 -->
 
 L’exécution 2018 a été marquée par un ressaut de 13 % des crédits consommés par rapport à 2017 (soit +98,7 M€). Cette évolution s’explique par trois effets conjugués :
 
@@ -2937,7 +2855,6 @@ Le ralentissement de l’évolution du nombre de bénéficiaires constaté depui
 Compte tenu de cette prévision des effectifs moyens en 2018, le coût moyen par bénéficiaire progresserait de 5,1 % entre 2017 et 2018, passant de 641 € à 674 € . 81 % de cette hausse est due à l’évolution du coût moyen hospitalier. En effet la dépense moyenne en prestations hospitalières a évolué de 7 % en 2018 contre 1,9 % en 2017, et 3 % en 2016.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 2°) Les soins urgents, deuxième poste de dépenses de l’AME
 
@@ -2973,7 +2890,6 @@ Les crédits consommés correspondent au remboursement direct et ponctuel de pri
 La dotation de l’État au FIVA s’élevait à 8 M€ en  LFI. La réserve de précaution de 0,24 M€ a été redéployée vers l’action n°02 « Aide médicale de l’État ». L’ensemble des crédits a été consommé à hauteur de 7,76 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 89 -->
 
 <!-- tableau id=p089-t114 pages=89 -->
 | Comptes du fonds (en millions d’euros) | 2016 Réalisation | 2017 Réalisation | 2018 (PAP 2018) | 2018 (PAP 2019) | 2018 Réalisation |
@@ -3011,7 +2927,6 @@ Le résultat au titre de l’exercice 2018 s’élève ainsi à 4,1 M€.
 Le fonds de roulement, qui était de 94,5 M€ fin 2017, s’élève fin 2018 à 100,9 M€. Ce niveau demeure supérieur à la réserve prudentielle de deux mois de dépenses d’indemnisation au rythme actuel (50 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p090-t114 pages=90 -->
 |  | Nouvelles demandes d’indemnisation reçues par le FIVA : demandes de victimes directes | Dont demandes de victimes supplémentaires | Demandes des ayants-droits | Total des demandes |

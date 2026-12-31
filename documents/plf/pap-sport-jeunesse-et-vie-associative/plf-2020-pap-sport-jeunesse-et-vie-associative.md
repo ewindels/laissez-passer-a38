@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sport jeunesse et vie associative
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -144,7 +141,6 @@ Cette refondation institutionnelle des politiques sportives permettra de mener �
 - la mise en œuvre d’une stratégie nationale sport-santé organisée en 4 axes : le renforcement et la diffusion des connaissances relatives aux liens entre activités physiques et sportives ainsi qu’à leurs impacts, la meilleure protection de la santé des sportifs et le renforcement de la sécurité des pratiques, la promotion de la santé et du bien-être par l’activité physique et sportive et enfin le développement de l’offre et du recours à l’activité physique adaptée à des fins d’appui thérapeutique. Afin de mettre en œuvre ces orientations une nouvelle offre de maisons sport-santé sera labellisée ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 - la promotion de l’intégrité dans le sport au niveau national, européen et international et le renforcement du rayonnement de la France ;
 
@@ -167,7 +163,6 @@ Le développement de nouveaux services numériques est également essentiel. Afi
 En matière de jeunesse, comme les enquêtes sur les valeurs des jeunes le montrent régulièrement, ceux-ci désirent accéder aux formes d’autonomies de leurs aînés : autonomie économique (accéder à un emploi stable), autonomie résidentielle (accéder à un logement indépendant) et autonomie familiale.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 11 -->
 
 L’accès des jeunes à l’information en matière d’emploi mais aussi de logement, de santé, de culture et de loisirs est une condition indispensable de cette autonomie. Face à la grande complexité et au foisonnement des offres, le phénomène de non-recours à celles-ci constitue un frein indéniable. Pour surmonter ces difficultés, le ministère s’appuie sur le réseau Information Jeunesse et notamment sur les Centres régionaux d’Information Jeunesse (CRIJ)[1] qu’il soutient avec les régions. Fort de 1 300 points d’accueil répartis sur l’ensemble du territoire et capable de délivrer une information à la fois généraliste et personnalisée, ce réseau constitue un outil indispensable, en particulier dans le cadre de la loi pour la liberté de choisir son avenir professionnel qui confie aux régions l’organisation des actions d'information sur les métiers et les formations. Par ailleurs, le ministère a entrepris de développer et de déployer un outil numérique, « la « boussole des jeunes ». Cet instrument, une fois déployé sur les territoires, permettra aux jeunes, de manière simple, intuitive et précise, de trouver le service le plus proche ou l’information indispensable à la poursuite de leur parcours.
 
@@ -186,7 +181,6 @@ L’année 2020 vise à poursuivre le déploiement du SNU, sur la base du volont
 Par la suite, les jeunes pourront poursuivre volontairement leur service national en réalisant une période d’engagement d’une durée d’au moins trois mois, liée, par exemple, à la défense et à la sécurité , à l'accompagnement des personnes, à la préservation du patrimoine ou de l'environnement. Ces différentes opportunités d’engagements, civils ou militaires, intégreront les formes de volontariat existantes ainsi que des propositions nouvelles, y compris celles qui émaneront des jeunes eux-mêmes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 L’éducation populaire vise à assurer à chacun une formation tout au long de la vie, en dehors des institutions de formation initiale ou continue, en complément de l’enseignement formel. Elle vise l’accès à l’autonomie, développe la citoyenneté et repose sur un enseignement par les pairs.
 
@@ -222,7 +216,6 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 - s’agissant de l’amélioration de la performance du sport de haut niveau dans la perspective notamment de l’accueil des Jeux Olympiques et Paralympiques de 2024, il s’agira pour l’Agence nationale du Sport, aux côtés des fédérations et de tous les acteurs du sport professionnel, de permettre une meilleure détection des potentiels, de donner aux jeunes sportifs les conditions sportives et matérielles nécessaires à leur réussite et d’accompagner leur reconversion ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 13 -->
 
 - le développement des pratiques sportives pour tous, partout, tout au long de la vie et la promotion du sport comme facteur de santé et de bien-être, s’inscrira dans la volonté de créer une culture de la pratique des activités physiques et sportives qui contribue au mieux vivre ensemble et à construire une société fraternelle, qui s’adresse à tous, quel que soit le désir (plaisir, santé ou compétition) ou le mode de pratique sportive (en milieu associatif avec une licence ou en pratique libre non encadrée) ;
 
@@ -243,7 +236,6 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 - continuer à veiller à la sécurité et à la qualité éducative des accueils collectifs de mineurs (ACM). Tout mineur accueilli hors du domicile de ses parents est placé sous la protection des autorités publiques. Ce principe de portée générale se traduit, en matière d’ACM, par une série d‘obligations règlementaires s’imposant aux organisateurs et une procédure de déclaration préalable. Au-delà de la santé et de la sécurité des mineurs, ces procédures et plus largement l’action du ministère visent l’accroissement de la qualité des accueils à travers un renforcement des projets éducatifs, notamment dans le cadre de la mise en œuvre du « Plan mercredi » ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sport jeunesse et vie associative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 - soutenir le développement de la vie associative. L’État, s’appuyant sur les travaux conduits en lien avec le monde associatif autour d’une nouvelle stratégie associative, se concentre sur sa fonction d’orientation stratégique, d’impulsion et de coordination ;
 
@@ -285,7 +277,6 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 15 -->
 
 ### OBJECTIF: Favoriser l'engagement et la mobilité de tous les jeunes (P163)
 
@@ -302,7 +293,6 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Sport jeunesse et vie associative Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -351,10 +341,8 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Sport jeunesse et vie associative Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -409,10 +397,8 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Sport jeunesse et vie associative Mission 21 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -426,7 +412,6 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 219 -->
 
 # Sport
 
@@ -445,7 +430,6 @@ Concernant le secteur « Sport », les cinq orientations majeures précitées 
 <!-- /sommaire -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 219 Sport 25 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -470,7 +454,6 @@ L’ANS a été conforté dans ses missions par la publication de la loi n°2019
 Les conférences régionales du sport réuniront l’ensemble des acteurs du sport à l’échelle régionale. Elles auront pour but d’établir un projet sportif territorial (PST) dont le contenu devra être défini à partir de plusieurs thématiques prévues par la loi précitée : le développement du sport pour tous, le haut niveau, la réduction des inégalités, les équipements sportifs, le handicap, le sport professionnel, la promotion de l’engagement associatif et bénévole, la défense de l’éthique et la lutte contre les discriminations. Ces conférences régionales seront avant tout des instances de dialogue, de concertation et de réflexion sur les priorités en matière de politique sportive du territoire concerné. Leur champ d’intervention est large et permettra d’évoquer et de traiter de manière concertée l’ensemble des problématiques des politiques sportives qu’elles relèvent de l’ANS ou des services déconcentrés du ministère des sports. Ce projet sportif territorial guidera alors le travail et le fléchage des crédits ventilés dans le cadre des conférences des financeurs. Le texte de loi précise la composition de ces conférences régionales du sport. Les conférences des financeurs sont instaurées par les conférences régionales du sport. Leur composition est précisée par la loi et elles auront également leur gouvernance propre. L’objectif de ces conférences sera d’étudier les dossiers sportifs du territoire, en cohérence avec le projet sportif territorial et les plus structurants pour le territoire. Ainsi, un des sous-jacents est la bonne coordination des financeurs en faveur du développement du sport.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Dans le cadre de la transformation de l’action publique, les travaux entrepris sur la rénovation de la gouvernance du sport ont débouché sur un ensemble d’actions nécessitant le repositionnement de l’administration centrale sur des missions, un fonctionnement et une organisation rénovés. Le décret n°2005-1795 du 30 décembre 2005 portant organisation de l’administration centrale du ministère chargé de la jeunesse, des sports et de la vie associative et l’arrêté du 30 décembre 2005 portant organisation des directions et sous-directions de l’administration centrale du ministère chargé de la jeunesse, des sports et de la vie associative seront donc modifiés au 1 er janvier 2020.
 
@@ -505,7 +488,6 @@ Ainsi, l’ANS a permis de créer un lieu de mise en cohérence stratégique, au
 - améliorer l’évaluation des performances des fédérations dans la détection et la formation des athlètes à fort potentiel de médailles, en particulier dans le champ du handisport et du sport adapté ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 219 Sport 27 -->
 
 - pouvoir disposer de professionnels de soutien de très haut niveau (coachs mentaux, préparateurs physiques, ostéopathes, mais aussi data-scientists, etc…) et de les projeter auprès des athlètes dans leur fédération, en fonction des besoins ;
 
@@ -536,7 +518,6 @@ En lien avec Jean-Michel BLANQUER, Ministre de l’éducation nationale, il s’
 L’enjeu majeur du développement d’une culture de la pratique d’activités physiques et sportives chez les plus jeunes et tout au long de la vie mobilisera le ministère de manière importante en 2019/2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 En partenariat avec Julien DENORMANDIE, Ministre de la cohésion des territoires et des relations avec les collectivités territoriales, chargé de la ville et du logement, une circulaire interministérielle « Sports-Villes-Inclusion » a été présentée inscrivant pour la première fois le sport à des fins d’inclusion sociale dans les contrats de ville, ouvrant ainsi de nouvelles perspectives pour mettre en valeur le rôle d’inclusion sociale du sport en particulier pour les jeunes issus des quartiers prioritaires de la ville.
 
@@ -581,7 +562,6 @@ En lien avec les départements ministériels concernés, l’accent sera mis en 
 - développement de l’activité physique adaptée pour les personnes atteintes de maladies chroniques ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 219 Sport 29 -->
 
 - promotion des activités physiques et sportives auprès des enfants, des jeunes et des étudiants dans tous les temps éducatifs (plan aisance aquatique initié par la ministre des sports, déploiement des Classes Bleues afin d’amplifier et d’optimiser l’apprentissage de la natation et ce dès le plus jeune âge, déploiement du savoir rouler à vélo, etc.) ;
 
@@ -620,7 +600,6 @@ Ce qui donnera notamment lieu en 2019/2020 à :
 - l’accompagnement des fédérations sportives dans la mise en œuvre de la loi n°2017-261 du 1er mars 2017 visant à préserver l'Éthique du sport et plus particulièrement dans la mise en œuvre de l’article L.131-15-1 du code du sport, dans le cadre d’un dialogue renforcé avec le CNOSF.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Sur la prévention plus spécifique de la radicalisation, l’objectif est de poursuivre le développement d’une culture commune de la vigilance des acteurs et l’animation des réseaux de référents notamment avec l’appui de l’agent de liaison missionné à cet effet.
 
@@ -653,7 +632,6 @@ Cette dynamique a généré, dans le courant du dernier trimestre 2019, la créa
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 219 Sport 31 -->
 
 ### OBJECTIF Promouvoir la rigueur financière et l'efficacité des fédérations sportives
 
@@ -678,7 +656,6 @@ Cette dynamique a généré, dans le courant du dernier trimestre 2019, la créa
 ### INDICATEUR Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -699,7 +676,6 @@ Sur le dopage, compte tenu des orientations de l’AMA, il est procédé au   c
 Les indicateurs de niveau « mission » : 1.1 et 3.1 sont reconduits en 2020. Ceux-ci permettent des comparaisons internationales et restent les plus représentatifs de la mission.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF mission
 
@@ -735,7 +711,6 @@ Les crédits déconcentrés alloués par l'Agence nationale du Sport (indicateur
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 35 -->
 
 Précisions méthodologiques
 
@@ -770,7 +745,6 @@ Les prévisions actualisées pour 2019 et 2020 se basent sur une progression des
 Le nombre de clubs garantissant l’accueil de personnes en situation de handicap est estimé à 5600 en 2018 contre 5 238 en 2017 soit + 6,91% (+ 15,8% en 2017). Sur les 5 925 associations dont les fiches ont été mises à jour, 4 253 soit une proportion de 71,78 % déclarent accueillir effectivement des personnes en situation de handicap. La réalisation 2018 est estimée à 5 600 (71,78% x 7801 clubs inscrits sur Handiguide). Pour 2019, la prévision du nombre de clubs garantissant l'acceuil de personnes en handicap s'élève à 5 750. Pour 2020, la prévision est maintenue à 7 000 en raison de la refonte d'handiguide qui s'accompagne d'une forte mobilisation du CPSF et des fédérations sportives.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Le nombre de clubs garantissant l’accueil de personnes en affection de longue durée est attendu à 3 500 en 2019. Cette prévision résulte d'une consolidation, effectuée mi 2019, sur la base des données transmises par les DR(D)JSCS  qui ont été considérées plus fiables que des données très sensiblement supérieures issues des fédérations sportives. Le manque de base méthodologique harmonisée pour le recueil de cet indicateur explique ce décalage entre les sources de données. La mise en place de critères nationaux s’inscrit dans les objectifs de la Stratégie nationale sport santé présentée le 25 mars 2019 lors du Comité interministériel de la santé et validée le 20 mai. Une campagne de sensibilisation continue auprès des fédérations sportives devrait permettre de stabiliser et d’assurer un juste recueil des données et faire progresser sensiblement l’indicateur en 2020.
 
@@ -805,7 +779,6 @@ Source des données : Base de données OSIRIS (2018) hors Corse, Wallis et Futun
 Pour l'ensemble des sous-indicateurs, le ratio rapporte les crédits consacrés au montant total de la part territoriale soit 133,7  M€ en 2017 et 110 M€ en 2018 (hors Wallis-et-Futuna, Polynésie française, Corse et hors financements consacrés aux AMPD)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 37 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -850,7 +823,6 @@ Deux indicateurs sont associés à cet objectif :
 Afin de renforcer son influence sur la rigueur financière et l’efficacité des fédérations sportives, le ministère s’est engagé depuis plusieurs années, dans le cadre des campagnes de conventionnement qu’il s’agisse des conventions pluriannuelles d’objectifs (CPO) ou des conventions annuelles Haute Performance (CO HP), à mettre en œuvre les préconisations suivantes :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - suivre de manière spécifique et régulière, sous la forme de rencontres et d’établissements de situations financières intermédiaires, les fédérations qui présentent une situation financière dégradée ;
 
@@ -906,7 +878,6 @@ En parallèle de l’accompagnement spécifique mis en place pour aider les féd
 Ces fédérations vont faire l’objet au cours de l’année 2020 d’un accompagnement particulier et d’une procédure dite d’audit flash qui permet de mieux identifier les pistes d’amélioration de gestion de ces fédérations si elles n’ont pas déjà été auditées.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 39 -->
 
 La tendance à la multiplication des grands événements sportifs internationaux organisés en France pour soutenir la candidature de Paris 2024 est susceptible de conduire à une fragilisation de la situation financière de certaines fédérations.
 
@@ -946,7 +917,6 @@ Au niveau mondial, le sport de compétition est l’objet d’une concurrence to
 La qualité de « sportif de haut niveau » fait l’objet d’une reconnaissance juridique. Sont sportifs de haut niveau – stricto sensu – les sportifs classés par le ministère chargé des sports dans les catégories « Elite », « Senior », « Jeune » et « Reconversion ». Cette définition s’accompagne de l’octroi de certains droits : faire acte de candidature aux concours administratifs sans remplir les conditions de diplôme exigées, accéder aux grades et emplois publics de l’État et des collectivités territoriales sans se voir opposer de limite d’âge, bénéficier d’aides personnalisées de l’État… L’efficacité du dispositif repose sur un contingentement du nombre de sportifs inscrits sur les listes établies par le ministère chargé des sports.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Un indicateur de résultat mesure l’évolution du rang sportif de la France (indicateur 3.1) à partir, d’une part, des résultats des finalistes aux Jeux olympiques d’hiver et d’été, et, d’autre part, d’un classement mondial établi sur la base du nombre de médailles obtenu dans un panel de sports présents aux Jeux olympiques. Concernant les Jeux paralympiques d’été et d’hiver, le rang de la France est calculé à partir du classement des médailles.
 
@@ -997,7 +967,6 @@ Cette méthode permet de disposer d’un indicateur annuel fondé sur un périm�
 Ce sous-indicateur n'est réactualisé que tous les deux ans, à l'occasion des Jeux olympiques d'hiver ou d'été, soit à la fin de chaque année paire. La réalisation 2017 est donc, par construction, identique à la réalisation 2016 déterminée par le cumul des performances réalisées à Sotchi (2014) et à Rio (2016). La réalisation 2018 correspond au cumul des performances réalisées à Rio (2016) et à Pyeongchang (2018).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 41 -->
 
 <!-- tableau id=p041-t173 pages=41 -->
 - **Titre** : Selon cet indicateur, la hiérarchie des 10 premières nations mondiales en 2017 était la suivante :
@@ -1040,7 +1009,6 @@ Concernant les Jeux d’hiver de PyeongChang (2018), la France a gagné une plac
 Concernant l’effort accompli par la France, il peut être mesuré, non seulement par l’importance du soutien financier au développement du sport de haut niveau dans les fédérations sportives, en particulier les fédérations olympiques, mais également à travers la contribution du réseau des établissements du ministère des sports (Institut national du sport, de l’expertise et de la performance (INSEP), Institut français du cheval et de l’équitation (IFCE), Ecole nationale des sports de montagne (ENSM), École nationale de voile et des sports nautiques (ENVSN) ou Centres de ressources, d’expertise et de performance sportives (CREPS) à la préparation des différentes équipes de France.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La France ambitionne de maintenir son 5ème rang mondial en 2020.
 
@@ -1088,7 +1056,6 @@ Lors des Jeux paralympiques d’hiver de PyeongChang 2018, la France termine 4è
 En 2018, selon cet indicateur, la hiérarchie des 10 premières nations mondiales est désormais la suivante :
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 43 -->
 
 <!-- tableau id=p043-t114 pages=43 -->
 | Pays Rio 2016 + PyeongChang 2018 | Or | Argent | Bronze | Total | rang médaille |
@@ -1153,7 +1120,6 @@ Championnats du monde (disciplines olympiques) et Jeux Olympiques hiver 2018
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Championnats du monde (disciplines olympiques) et Jeux Olympiques hiver 2018
 
@@ -1200,7 +1166,6 @@ L’objectif est de réduire sensiblement la proportion d’anciens sportif(ve)s
 Le nombre de situations inconnues ou non renseignées est important et s’explique par la volonté de nombreux sportifs de haut niveau, après de longues années dédiées à la pratique sportive intensive, de tourner la page et de s’engager leur « seconde vie ». Cette absence de réponse ne signifie nullement que les SHN sont en situation de recherche d’emploi. Au-delà de ce taux de réponse partiel, les fédérations démontrent une forte implication dans la gestion des situations individuelles des sportifs pendant toute la durée de la conduite de leur double projet.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 45 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1237,7 +1202,6 @@ Le second évalue la répartition des prélèvements recueillis dans le cadre du
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -1277,7 +1241,6 @@ L’indicateur ne porte que sur les prélèvements recueillis dans le cadre du p
 Les données pour les exercices 2017 et 2018 ont été reconstituées de manière estimative à partir des catégories de sportifs de haut niveau et professionnels, la définition des sportifs de niveau national et international n’ayant été établie qu’en 2019, en application de l’article L. 230-3 dans sa rédaction issue de l’ordonnance n° 2018-1178 du 19 décembre 2018.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 47 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1316,7 +1279,6 @@ Le champ géographique est la France entière hors Guadeloupe, Guyane et Mayotte
 Mode de calcul : Entre 2005 et 2016, un système de recueil annuel de données du ministère auprès des services déconcentrés a été mis en place sur la base de questionnaires auto-administrés via courrier postal ou internet pour mesurer l’insertion professionnelle des diplômés de niveau IV du champ sport (spécialités sportives du BPJEPS) et plus particulièrement la proportion de ceux qui, au sein de leur emploi, exercent les qualifications obtenues lors de la délivrance du diplôme considéré. Sur cette période, la MEOS (actuelle MEDES) disposait de remontées de données agrégées pour chacune des régions. A partir de 2017, la collecte par Internet a été généralisée à l’ensemble des régions et la MEDES a pour la première année centralisé des données individuelles anonymisées, permettant une analyse plus fine des résultats. Ce sont les diplômés répondants à l’enquête qui déclarent si leur emploi est en lien direct ou non avec leur qualification. Ils occupent généralement des postes d’animateur sportif, d’animateur socioculturel, de responsable de structure d’animation, de personnel pédagogique dans une structure d’animation ou de responsable de projet d’animation ou relatif à la jeunesse, aux sports ou à la vie associative. Le numérateur et le dénominateur de l’indicateur ne retiennent que les diplômés en situation d’emploi.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les services déconcentrés interrogent les titulaires d’un des diplômes délivrés par leurs soins au cours d’une période de référence et ce au moins sept mois après la conclusion des dernières sessions. Pour l’année 2018, la période de référence de délivrance s’étend de mai 2017 à avril 2018 et la période d’interrogation de décembre 2018 à février 2019.
 
@@ -1337,7 +1299,6 @@ En 2018, parmi les titulaires d’un BPJEPS « sport » en emploi, 71,8 % occupe
 Les prévisions actualisées pour 2019 anticipent une amélioration de l‘insertion par rapport à 2018 et une atteinte de la cible en 2020.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1368,7 +1329,6 @@ Les prévisions actualisées pour 2019 anticipent une amélioration de l‘inser
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1397,7 +1357,6 @@ Les prévisions actualisées pour 2019 anticipent une amélioration de l‘inser
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 51 -->
 
 <!-- tableau id=p051-t226 pages=51 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1424,7 +1383,6 @@ Les prévisions actualisées pour 2019 anticipent une amélioration de l‘inser
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -1456,10 +1414,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 53 -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 55 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1498,7 +1454,6 @@ Les principales évolutions par rapport à la LFI 2019 sont les suivantes :
 - augmentation de la dépense prévisionnelle pour l'organisation des grands événements sportifs internationaux - GESI (+ 2,41 M€ en CP). Il s'agit d'un des dispositifs transférés par le CNDS au programme 219 en LFI 2019 ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - revalorisation substantielle (+ 0,27 M€ en AE = CP) de la subvention en faveur de l'Agence mondiale antidopage (AMA) ;
 
@@ -1546,7 +1501,6 @@ Par ailleurs, trois autres mouvements de transfert sont effectués du programme 
 - transfert de 13 ETP relevant du périmètre sport au nouvel opérateur "Agence nationale du sport (ANS)", pour un coût total de 1,24 M€ en AE = CP (coût imputé sur le titre 3 du P219 au titre de la subvention de fonctionnement - subvention pour charges de service public - accordée à l'Agence) ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 57 -->
 
 - transfert de 4 ETP vers l'Agence française de lutte contre le dopage (AFLD) dans le cadre de l'évolution du dispositif des CIRAD (conseillers interrégionaux antidopage), pour un coût total de 0,30 M€ (en AE = CP) ;
 
@@ -1592,7 +1546,6 @@ Par ailleurs, trois autres mouvements de transfert sont effectués du programme 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p058-t188 pages=58 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1626,7 +1579,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  0
 Les taux des contributions employeurs au compte d’affectation spéciale « Pensions » pour 2020 demeurent inchangés par rapport à ceux fixés pour 2019 (74,28 % pour les pensions de retraite des personnels civils, 126,07 % pour celles des militaires et 0,32 % pour le financement des allocations temporaires d’invalidité).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 59 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -1669,7 +1621,6 @@ Le GVT négatif, économie réalisée au titre de l’écart de rémunération e
 Le coût global correspond au coût moyen par agent, hors catégorie 23, constaté en 2018.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1684,7 +1635,6 @@ Le coût global correspond au coût moyen par agent, hors catégorie 23, constat
 Le montant indiqué au titre des mesures catégorielles correspond à la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) au titre de 2020, pour un coût estimé à 0,27 M€ hors CAS Pensions.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 61 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1725,7 +1675,6 @@ Le deuxième tableau ci-dessus présente un bilan de l’opération en termes de
 La rénovation de 14 bâtiments situés dans la partie Nord du site de l’INSEP est achevée. Ces bâtiments, d’une surface de 34 000 m², sont destinés essentiellement à l’hébergement, à la restauration, à la formation, à la recherche, aux services médicaux et à l’administration. La maîtrise d’œuvre de cette rénovation avait été confiée au cabinet Barthélémy & Griño. Le coût de construction assumé par les cocontractants était de 77,165  M€, y compris les frais financiers et annexes, toutes taxes comprises. L’État s’est engagé de son côté à verser, à compter de la livraison définitive intervenue le 17 mai 2010 et jusqu'à l'échéance du contrat (2036), un loyer annuel d’un montant de 12,9 M€ TTC (valeur 2015) en contrepartie de l’investissement réalisé et de son financement (loyer fixe pour ces deux postes de 4,298 M€ TTC par an), ainsi que des prestations de services fournies (prestations actualisables : gros entretien renouvellement, maintenance, gardiennage, sécurité incendie, gestion hôtelière des hébergements, restauration, entretien des espaces verts, gestion des déchets).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En 2007, l’État a également versé au titulaire du contrat une contribution financière de 20  M€ de CP après avoir engagé, en décembre 2006, 87,1 M€ d’AE (investissement et financement).
 
@@ -1768,7 +1717,6 @@ En 2019, le montant versé au titre du contrat de PPP devrait être de 15,02 M�
 - 9,46 M€ en AE= CP pour les loyers de fonctionnement L2, L3 et L4, incluant notamment 0,41 M€ au titre des prestations de sécurité-sûreté complémentaires au contrat, dans le cadre du renforcement du plan Vigipirate (avenant n° 14) ainsi que les effets des différents avenants toujours en cours de négociation (0,28 M€).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 63 -->
 
 ### Objectif de performance assigné au partenaire privé
 
@@ -1803,7 +1751,6 @@ En 2018, trois avenants complémentaires ont été signés :
 - avenant n°19 : signé le 21 mars 2018, cet avenant technique permet de consolider la base contractuelle d’établissement des factures semestrielles) ; il est sans impact financier pour l’Etat et pour l’INSEP ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - avenant n°20 : signé le 17 juillet 2018, il porte sur la redéfinition des prestations d’entretien et de maintenance des espaces verts pour permettre à l’INSEP de se conformer aux préconisations formulées par la commission départementale de la nature, des paysages et des sites (CDNPS) de la Ville de Paris (plan de gestion différenciée des espaces verts) ; une nouvelle consultation d’entreprises a été effectuée aux frais du partenaire et une nouvelle entreprise retenue ; cet avenant prévoit une augmentation de loyer (L3) de 8 000 € HT/an (valeur 2006) ;
 
@@ -1832,7 +1779,6 @@ Ces avenants porteront sur différentes thématiques allant de la sûreté/sécu
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 65 -->
 
 <!-- tableau id=p065-t127 pages=65 -->
 - **Titre** : Total des crédits de paiement pour ce programme
@@ -1861,7 +1807,6 @@ Le paiement de la rénovation du CREPS de Vallon-Pont-d’Arc devrait s’étale
 Au total pour l’Agence nationale du sport, les AE s’élèvent à 9,10 M€ pour le CPER 2015-2020 (3,60 M€ en 2016 et 5,50 M€ en 2017). Les opérations ont été engagées en totalité.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -1901,7 +1846,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2019 (58,06 M�
 Les clés d’ouverture des crédits de paiement sur AE 2020 indiquées dans l’échéancier ci-dessus ne sont pas significatives car elles sont très globales, s’appliquant à l’ensemble du programme 219, où prédominent très largement les crédits d’intervention (plus des ¾ des crédits du programme hors titre 2) pour lesquels AE = CP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1937,7 +1881,6 @@ Hors subvention attribuée à l'ANS, l’action 1 du programme « Sport » con
 Enfin, l'ANS, nouvel opérateur créé en avril 2019, disposera en 2020 des crédits de l'action 1 consacrés à la conclusion des conventions d'objectifs avec les fédérations sportives, selon les orientations de son conseil d'administration et conformément à la convention d'objectifs qu'elle conclura avec l'Etat en application de la loi n° 2019-812 du 1er août 2019 (convention en préparation).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p068-t166 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1981,7 +1924,6 @@ Cette dotation est destinée en premier lieu à couvrir les charges du Musée na
 En deuxième lieu, des subventions pour charges de service public sont versées aux Écoles et à l’INSEP pour la mise en œuvre d’actions entrant dans le champ des protocoles et accords intergouvernementaux : la dotation des LFI précédentes (0,13 M€ en AE = CP) est reconduite à cet effet. Les accords en question ont pour objet de favoriser la formation de formateurs, de développer des échanges d’experts (entraîneurs, etc.) et d’étendre la connaissance réciproque de l’organisation du sport.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 69 -->
 
 En troisième lieu, une subvention de 1,87 M€ en AE = CP est attribuée à l'Agence nationale du sport (ANS) pour son fonctionnement (financement de la masse salariale principalement) relevant du développement des pratiques sportives - une subvention de fonctionnement d'un montant identique venant abonder l'action 02 au titre du sport de haut niveau (cf. infra pour l'action 02).
 
@@ -2014,7 +1956,6 @@ Enfin, une subvention globalisée de 43,83 M€ en AE = CP est attribuée à l'A
 - de soutenir les fédérations sportives dans le cadre des conventions d'objectifs conclues entre elles et l'Agence pour la promotion du sport pour le plus grand nombre ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - d'accompagner le développement des pratiques sportives en soutenant notamment des projets sportifs de territoire préparés à l'échelon régional dans le cadre de conférences des financeurs du sport associant l'Etat, le mouvement sportif, la région, les départements ainsi que les blocs communaux et leurs groupements ;
 
@@ -2052,7 +1993,6 @@ Le champ du sport de haut niveau repose sur des critères bien établis qui sont
 Depuis la réforme de l’INSEP (décret du 25 novembre 2009), cet établissement est chargé de l’animation du réseau du sport de haut niveau constitué par les établissements publics du ministère et les structures retenues dans le cadre des parcours de l’excellence sportive des fédérations sportives. Depuis 2013, cette mission s’est considérablement renforcée avec la conduite de plusieurs actions dans le cadre du réseau « Grand INSEP » dont le pilotage est assuré par l’INSEP. Le principal objectif poursuivi par ce dispositif est de renforcer le travail collaboratif entre les établissements (mutualisation, partage d’outils et d’expériences, travaux techniques thématiques conduits par 8 équipes projet, etc.) et donc d’améliorer la qualité de l’accompagnement des sportifs de haut niveau sur l’ensemble du territoire.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 71 -->
 
 La population de sportifs concernés par cette politique est de 4 905 sportifs de haut niveau (effectif à fin 2018), auxquels s’ajoutent les sportifs classés « espoirs » (7 143), les sportifs des collectifs nationaux (2 187) et les sportifs hors liste ministérielle appartenant aux structures retenues dans les PES.
 
@@ -2077,7 +2017,6 @@ S’agissant de la retraite des sportifs de haut niveau, instaurée par la loi d
 Depuis 2016, la couverture des accidents du travail et des maladies professionnelles, instaurée par la loi n° 2015-1541 du 27 novembre 2015 visant à protéger les sportifs de haut niveau et professionnels et à sécuriser leur situation juridique et sociale, est financée par des crédits spécifiques.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p072-t152 pages=72 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2116,7 +2055,6 @@ Enfin, 0,55 M€ en AE = CP sont destinés à couvrir en 2020 (même montant que
 Par ailleurs, diverses dépenses sont nécessaires à la mise en œuvre des interventions en faveur du sport de haut niveau : marchés d’assistance juridique et financière (notamment pour le suivi de la concession du Stade de France - à noter qu'un nouveau marché débutera à l'été 2020), prestations d’études (en particulier dans le cadre du contrat de filière sport), frais d’organisation de réunions, frais de déplacement d’experts conviés à participer à des réunions organisées par la direction des sports, documentation, etc. Elles sont évaluées à 0,48 M€ en AE = CP pour 2020.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 73 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -2149,7 +2087,6 @@ Ils concernent uniquement l’amortissement du contrat de partenariat public-pri
 Ainsi, dans le cadre du contrat de PPP de l’INSEP signé fin 2006, la rénovation de la partie Nord du site, qui comprend les locaux d’hébergement, de formation et d’administration, a été confiée à la société Sport Partenariat. Au total, 96,5 M€ d’AE auront été engagés fin 2019 (dont 10,8 M€ pour permettre, conformément aux règles de budgétisation applicables en matière de PPP, de couvrir un éventuel dédit de l’État dans l’hypothèse la plus défavorable). Selon les termes de ce contrat, le ministère doit verser à la société Sport Partenariat un loyer destiné à compenser l’investissement, son financement et la maintenance/exploitation du bâtiment (s’agissant de la prestation de maintenance/exploitation, le loyer est assimilé d’un point de vue comptable à une dépense de fonctionnement, de même que la somme due au titre des charges financières – voir supra). La réception définitive des bâtiments de la partie Nord a eu lieu le 17 mai 2010.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Pour 2020, l’annuité de l’ensemble du loyer d’investissement/financement (dit L1) reste fixée à 4,30 M€ en CP, dont 1,84 M€ de CP au titre de l’amortissement imputé en titre 5.
 
@@ -2207,7 +2144,6 @@ La subvention de fonctionnement aux CREPS est consacrée :
 - au plan Etudiants ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 75 -->
 
 - à la formation professionnelle continue des agents des CREPS (dans le cadre du plan national et des plans régionaux de formation).
 
@@ -2258,7 +2194,6 @@ Ce dispositif constitue un transfert aux autres collectivités ;
 Ce dispositif constitue un transfert aux autres collectivités ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 11) les conventions et subventions à des associations nationales, pour un montant  réduit à 1,10 M€ en AE/CP en 2020 compte tenu du transfert de 5,0 M€ à l'ANS (dans le cadre de la subvention globale de 90,0 attribuée au titre de la haute performance et du haut niveau - cf. supra) et d'une mesure d'économie de 3,05 M€ (rappel : la dotation LFI 2019 était de 9,15 M€ sur l'ensemble de ce dispositif)..
 
@@ -2304,7 +2239,6 @@ Cette stratégie est structurée autour de 4 axes visant à renforcer et diffuse
 Le ministère des sports veille également à la mise en place des actions relatives à la promotion de l’activité physique et sportive prévues par les différents plans nationaux de santé publique (plan cancer, plan diabète...).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 77 -->
 
 Au niveau européen, le ministère des sports contribue aux travaux du groupe d’experts « sport et santé » de la Commission européenne. Il dispose d’un pôle ressources national « sport, santé, bien-être », chargé de lui apporter son expertise, son soutien et ses conseils ainsi qu’aux différents partenaires et acteurs qui interviennent dans ce domaine.
 
@@ -2329,7 +2263,6 @@ Le ministère chargé des sports met en œuvre un contrôle des établissements 
 Par ailleurs, la sécurité des équipements sportifs représente un enjeu fondamental pour la sécurité des pratiquants et des spectateurs. Le ministère chargé des sports mobilise les compétences de ses personnels en ce qui concerne, d’une part, les procédures d’homologation des enceintes accueillant des manifestations sportives et d’homologation des circuits de vitesse et, d’autre part, la participation aux commissions consultatives départementales de sécurité et d’accessibilité.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Prévention et lutte contre les incivilités et la violence dans le sport / prévention de la radicalisation dans le sport
 
@@ -2362,7 +2295,6 @@ Lutte contre le dopage : Agence française de lutte contre le dopage (AFLD) et A
 S’intégrant dans un système internationalisé, la France a fait un pas de plus dans la mise en conformité du droit national avec le code mondial antidopage en adoptant, d’une part, l’ordonnance n° 2018-603 du 11 juillet 2018 créant un organe de sanction indépendant de l’AFLD et, d’autre part, l’ordonnance n° 2018 1178 du 19 décembre 2018 et les décrets d’application n° 2019-322 du 12 avril 2019 et n° 2019-432 du 9 mai 2019. Une nouvelle version du code mondial sera adoptée à la fin de l’année 2019 et entrera en vigueur au 1er janvier 2021. En conséquence, le Gouvernement devra mettre en conformité le droit national durant l’année 2020, afin que la France soit en situation de conformité à la date d’entrée en vigueur du nouveau code mondial antidopage.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 79 -->
 
 <!-- tableau id=p079-t152 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2407,7 +2339,6 @@ Ces crédits d'intervention se décomposent dans les dispositifs suivants :
 En premier lieu, il s'agit de financer, au niveau déconcentré, des actions de promotion des APS comme facteur de santé, notamment pour la prise en charge de publics spécifiques (personnes sédentaires, seniors, personnes atteintes de pathologies chroniques, jeunes obèses, etc.), conformément aux orientations du plan national d’action pluriannuel « sport, santé, bien-être » mis en place depuis 2013.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En deuxième lieu, s’agissant du suivi médical des sportifs, différentes actions sont menées au niveau déconcentré, hors suivi médical réglementaire (effectué par les fédérations dans le cadre des conventions d’objectifs) : aide au financement de plateaux techniques en médecine du sport accueillant notamment les sportifs de haut niveau  ; équipement et soutien de centres médico-sportifs identifiés dans le réseau régional de médecine sportive ; prise en charge d’interventions de professionnels de santé sur les pôles ; partenariat avec les CHU s’agissant de l’accidentologie dans le sport ; conventions avec les organismes de formation des professionnels de santé (ex. soutien à l’enseignement de la médecine du sport).
 
@@ -2438,7 +2369,6 @@ Il s’agit principalement d’actions nationales de prévention, qui sont dédi
 A l'exception du premier dispositif (PRN - transfert aux collectivités territoriales), l'ensemble de ces dispositifs constituent des transferts aux autres collectivités.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 81 -->
 
 Par ailleurs, il est rappelé que les subventions aux fédérations sportives seront attribuées désormais par l'Agence nationale du sport (ANS), toujours dans le cadre de conventions d'objectifs relatives à la structuration et au développement des activités médicales (suivi médical réglementaire des sportifs de haut niveau et des sportifs classés « espoirs », encadrement sanitaire des équipes de France, promotion de la santé par la pratique sportive, prévention du dopage). Ces crédits seront issus de la subvention globalisée versée par le ministère à l'Agence sur le programme 219.
 
@@ -2486,7 +2416,6 @@ Les établissements publics de formation relevant du ministère des sports et le
 De plus, ils portent une attention particulière au développement de l’apprentissage et à la formation des jeunes recrutés sur des dispositifs d’emplois aidés dans les champs du sport et de l’animation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les contrats d’objectifs et de performance (COP) des établissements tiennent compte de ces éléments.
 
@@ -2535,7 +2464,6 @@ Ils se décomposent en :
 1) moyens consacrés à l'organisation des certifications mises en œuvre au niveau déconcentré au sein des BOP régionaux (frais de déplacement et de fonctionnement divers permettant d’assurer les sessions d’examen pour l’accès aux diplômes conduisant aux qualifications sportives). La dotation est reconduite avec 1,31 M€ en AE et en CP;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 83 -->
 
 2) moyens permettant d'animer les dispositifs régionaux d’observation de l’emploi et de la formation (DROEF), à hauteur de 0,50 M€ en AE et en CP (comme les années précédentes). Ces crédits des BOP régionaux sont mis en place pour le recueil des données régionales sur l’emploi, les métiers et l’insertion professionnelle dans le champ de l’animation sportive et visent à permettre d’analyser la relation emploi – formation ainsi que les besoins en matière de formation, en cohérence avec les données des conseils régionaux et des partenaires sociaux. Par ailleurs,  ils contribuent à l'émergence de schémas régionaux du sport ;
 
@@ -2588,7 +2516,6 @@ Ce dispositif constitue un transfert aux ménages ;
 Le travail d’ingénierie qui est réalisé consiste en la définition des métiers, la construction des diplômes, l’élaboration des référentiels professionnels et de certification, l’élaboration de documents méthodologiques, la formation de formateurs et l’organisation de sessions de regroupement des partenaires impliqués dans la réforme. Les crédits prévus en 2020 sont destinés principalement à la prise en charge des études complémentaires et des actions faisant suite au rapport de l'inspection générale de la jeunesse et des sports sur l'évaluation des politiques publiques en matière d'emploi et de formation.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ce dispositif constitue un transfert aux autres collectivités ;
 
@@ -2599,7 +2526,6 @@ Ce dispositif constitue un transfert aux autres collectivités.
 Par ailleurs, il est rappelé que les subventions aux fédérations sportives seront attribuées désormais par l'Agence nationale du sport (ANS), toujours dans le cadre de conventions d'objectifs relatives à l'effort de formation. Ces crédits seront issus de la subvention globalisée versée par le ministère à l'Agence sur le programme 219.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 85 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2647,7 +2573,6 @@ Les transferts correspondent :
 A noter que l'IFCE a également comme programme chef de file le programme 149.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2699,7 +2624,6 @@ Ainsi, le plafond d'emplois alloué à l'ANS est fixé à 42 ETPT en 2020 :
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 219 Sport 87 -->
 
 ## OPÉRATEURS
 
@@ -2729,7 +2653,6 @@ L’Agence nationale du sport (ANS) a été confortée dans ses missions par la 
 Outre la subvention versée par le programme 219 sport à hauteur de 137,56 M€, l’ANS bénéficiera en 2020 de taxes affectées pour un montant de 146,44 M€ soit un total de 284 M€.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Sport Programme n° 219 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2766,7 +2689,6 @@ L’ENVSN développe une offre de formations aux métiers de la voile et des spo
 Dans son référé en date du 12 juillet 2017, la Cour des comptes a constaté les réelles difficultés de positionnement de l’école dans son environnement qui est devenu, au fil des années, très concurrentiel dans le champ de la formation professionnelle et du sport de haut niveau. Une large concertation a donc été initiée dès septembre 2017 dans un objectif de recentrage des missions de l’établissement sur les missions nationales qui s’accompagnera d’un calibrage des moyens humains et financiers à moyens termes (réduction d’emplois), et de définition d’un nouveau modèle économique qui devra générer de nouvelles ressources afin de réduire la dépendance de l’établissement vis-à-vis des financements publics.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 219 Sport 89 -->
 
 Le plafond d’emplois est ainsi réduit de 5 ETPT de 2019 à 2020 et la subvention pour charges de service public baisse de 0,3 M€ entre 2019 et 2020.
 
@@ -2806,7 +2728,6 @@ Dans ce cadre, un contrat d’objectifs et de performance couvrant la période 2
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Sport Programme n° 219 OPÉRATEURS PLF 2020 -->
 
 Ce tableau retrace le financement de l’ENVSN et de l’ENSM qui s'élève à 12,122 M€ pour la subvention pour charges de services publics en 2020 contre 12,347 M€ en 2019. La baisse de la subvention pour charges de service public est consécutive à la baisse de celle prévue pour l’ENVSN (3,825 M€ en 2020 contre 4,168 M€ en LFI 2019) suite à la réforme engagée.
 
@@ -2837,7 +2758,6 @@ En revanche, le plafond d’emplois alloué à l’ENSM est en augmentation. Cet
 Cette augmentation ne s’accompagne pas d’une hausse de la subvention pour charges de service public. Ces ETPT supplémentaires sont financés par les ressources attendues de cette nouvelle mission confiée à cet établissement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 219 Sport 91 -->
 
 ### INSEP - INSTITUT NATIONAL DU SPORT, DE L'EXPERTISE ET DE LA PERFORMANCE
 
@@ -2877,7 +2797,6 @@ Le bilan du COP 2015-2017, associant  l’INSEP, la direction des sports et des
 Compte tenu du transfert de la mission d’optimisation de la performance de l’INSEP et de la recherche sur la performance vers l’agence nationale du sport, la subvention pour charges de service public est fixée à 22,005 M€ en 2020 contre 22,896 M€ en 2019, soit une baisse de 4 %.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Sport Programme n° 219 OPÉRATEURS PLF 2020 -->
 
 S'agissant de la dotation en fonds propres, 1,80 M€ et 0,90 M€ en CP sont prévus pour la poursuite des opérations de rénovation de la partie sud du site de l'INSEP : 0,1 M€ de CP pour les logements de fonction, 1,80 M€ d'AE et 0,80 M€ de CP pour des travaux de préparation des JO 2024 relatifs à la natation, le hockey sur gazon et le tir à l'arc.
 
@@ -2922,7 +2841,6 @@ Le musée s’est engagé dans une politique de diversification des offres pour 
 En 2018, le musée a enregistré 61 648 visiteurs (contre 57 000 en 2017 et 45 825 en 2016), soit une augmentation de 34 % en deux ans.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 219 Sport 93 -->
 
 A la suite d’une grande étude des publics lancée en 2018, le MNS s’est engagé en 2019 dans la révision de son projet scientifique et culturel (PSC), conformément  aux orientations de la ministre des sports définies dans la lettre de mission qui lui a été adressée le 7 février 2018. Cette révision devra permettre l’élaboration du nouveau contrat d’objectifs et de performance (COP) pour la période 2019-2024. Dans ce cadre, il sera demandé au MNS de s’inscrire dans la dynamique des Jeux Olympiques et Paralympiques de Paris en 2024.
 
@@ -2962,7 +2880,6 @@ La part versée pour le fonctionnement du musée intègre la redevance d'occupat
 Le plafond d’emploi du MNS est fixé à 23 ETPT en 2020 contre 22 en 2019, soit une augmentation d’1 ETPT. Ce nouveau recrutement est nécessaire pour sécuriser les procédures budgétaires et comptables de l’établissement.
 
 <!-- p. 95 -->
-<!-- entete-page: PROGRAMME 163 -->
 
 # Jeunesse et vie associative
 
@@ -2981,7 +2898,6 @@ Le plafond d’emploi du MNS est fixé à 23 ETPT en 2020 contre 22 en 2019, soi
 <!-- /sommaire -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Jeunesse et vie associative Programme n° 163 97 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3008,7 +2924,6 @@ Dans le même domaine, mais dans une logique d’intervention différente, la mi
 La ressource salariée est également importante pour la structuration du projet associatif. C’est l’objet du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) qui permet, au bénéfice des associations «  jeunesse et éducation populaire » pour l’essentiel, de financer des emplois dans une perspective de développement de l’action de ces organismes. À cet égard, le soutien aux associations, qui elles-mêmes soutiennent les associations telles que les centres de ressources et d’information des bénévoles (CRIB) est également essentiel. Les moyens consacrés à ces dispositifs seront en progression de 3,4 M€ en 2020 pour atteindre 35,9 M€ permettant ainsi la création de 500 postes FONJEP supplémentaires.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Au-delà des montants cités supra, 25 M€ seront consacrés au soutien au fonctionnement et à l’innovation des associations locales via le Fonds de développement de la vie associative (FDVA).
 
@@ -3045,7 +2960,6 @@ L’accès des jeunes à l’information, dans tous les domaines, est une condit
 Parallèlement le ministère a entrepris de développer un outil numérique, la «  boussole des Jeunes », qui permettra aux jeunes, de manière simple, intuitive et précise de trouver le service le plus proche ou l’information indispensable à la poursuite de leur parcours.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Jeunesse et vie associative Programme n° 163 99 -->
 
 La mobilité internationale est également un facteur important d’intégration sociale et professionnelle des jeunes. Les bénéfices pour ceux-ci sont à la fois personnels et professionnels : la découverte d’une autre culture et la compréhension mutuelle, l’acquisition de compétences socio-professionnelles grâce à la mobilité et l’engagement, constituent de puissants atouts pour leur avenir. Le ministère dispose d’importants leviers d’intervention dans ce domaine : le service civique bien sûr mais aussi les programmes portés par deux offices internationaux – l’Office franco-allemand pour la jeunesse (OFAJ) et l’Office franco-québécois pour la jeunesse (OFQJ) – ainsi que par l’agence Erasmus + Jeunesse  & Sports. Les jeunes les plus éloignés de la mobilité et de manière générale les jeunes issus de milieux défavorisés constituent des publics prioritaires pour l’ensemble des opérateurs impliqués dans cette politique. Cela suppose de développer des mesures spécifiques pour mettre tous les jeunes en situation de bénéficier d’une telle expérience et d’en titrer tous les bénéfices. À titre d’exemple, depuis 1963, l'OFAJ a permis à près de 9 millions de jeunes Français et Allemands de participer à environ 360 000 programmes d’échanges.
 
@@ -3068,7 +2982,6 @@ En 2020, le service civique continuera de se développer en s’appuyant sur se
 Le Service Civique est le principal dispositif du programme, 508 M€, soit 76,5 % des crédits, lui étant consacrés pour permettre l’accueil de 145 000 volontaires en 2020.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Le service civique s’articulera avec le Service national universel. En effet, bien que de nature différente (l’un est volontaire, l’autre deviendra obligatoire) ils seront menés en complémentarité dans un parcours civique et citoyen.
 
@@ -3100,7 +3013,6 @@ Enfin, dans tous les domaines d’intervention évoqués précédemment, la ques
 ### OBJECTIF Soutenir le développement de la vie associative
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Jeunesse et vie associative Programme n° 163 101 -->
 
 ### INDICATEUR Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA
 
@@ -3109,7 +3021,6 @@ Enfin, dans tous les domaines d’intervention évoqués précédemment, la ques
 ### INDICATEUR Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 103 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3142,7 +3053,6 @@ L’agence Erasmus+Jeunesse & Sport, l’Office franco-allemand pour la Jeunesse
 L’indicateur 1.2 vise à déterminer la part de jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires des dispositifs de mobilité européenne ou internationale, afin de répondre à l’objectif de diversification des profils.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR mission Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
@@ -3197,7 +3107,6 @@ La part de la population des jeunes issus des Quartiers Politique de la Ville (Q
 La prévision 2019 est actualisée à 14 % pour prendre en compte la stagnation entre 2017 et 2018 à 13 % (source : indicateurs du contrat d'objectif et de performance de l'Agence du service civique).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 105 -->
 
 La prévision 2020 est conforme à la cible, fixée à 15 %.
 
@@ -3232,7 +3141,6 @@ Permettre aux associations de pérenniser leurs actions en s’appuyant sur des 
 Par ailleurs, il est indispensable d’assurer la formation des bénévoles afin qu'ils maîtrisent les compétences techniques nécessaires pour leur permettre de mettre en œuvre, dans de bonnes conditions, le projet associatif (notamment pour les associations dont l’activité repose principalement sur le bénévolat). Un objectif de ciblage des subventions du Fonds pour le développement de la vie associative (FDVA), financeur de projets de formation, vers des associations faiblement dotées en personnel salarié est donc privilégié (sous indicateur 2.1.2).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Un nouveau volet du FDVA a été mis en place, depuis 2018, visant à permettre le financement global du fonctionnement d’une association ou la mise en œuvre de projets ou d’activités qu’elle a créés dans le cadre du développement de nouveaux services à la population (25 M€). Du fait de l'objectif de soutien au tissu associatif local, le même indicateur de ciblage des subventions vers des associations faiblement dotées en personnel salarié est donc privilégié (sous indicateur 2.1.3).
 
@@ -3283,7 +3191,6 @@ Il traduit les actions menées pour soutenir prioritairement la formation des b�
 La prévision 2020 (52 %) est en forte progression par rapport à la cible (+6 points), afin de prendre en considération une réalisation de l'objectif plus rapide qu'attendu (52 % dès 2018).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 107 -->
 
 S'agissant du sous-indicateur 2.1.3 :
 
@@ -3328,7 +3235,6 @@ Les accueils avec hébergement prennent en compte les séjours de vacances et le
 Il est prévu de renforcer les contrôles effectués sur les accueils de mineurs avec hébergement pour atteindre, en 2020, 12 % d’établissements contrôlés. Plusieurs leviers d’action seront utilisés à cette fin, tels que le plan départemental de protection des mineurs en accueils collectifs, ainsi que la mobilisation de l’ensemble des fonctionnaires des services déconcentrés chargés de la jeunesse pour accomplir cette action prioritaire. Par ailleurs, ces contrôles sont priorisés de manière à ce qu’ils portent sur les organisations les plus à risques.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3359,7 +3265,6 @@ Il est prévu de renforcer les contrôles effectués sur les accueils de mineurs
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 109 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3386,7 +3291,6 @@ Il est prévu de renforcer les contrôles effectués sur les accueils de mineurs
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p110-t226 pages=110 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3403,7 +3307,6 @@ Il est prévu de renforcer les contrôles effectués sur les accueils de mineurs
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 111 -->
 
 ### DÉPENSES FISCALES
 
@@ -3440,10 +3343,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 113 -->
 
 <!-- tableau id=p113-t150 pages=113 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -3456,7 +3357,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3473,7 +3373,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -3496,7 +3395,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 117 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3540,7 +3438,6 @@ Le FDVA est un fonds destiné à accompagner le secteur associatif, aux plans na
 Le décret n° 2018-460 du 8 juin 2018 relatif au fonds pour le développement de la vie associative élargit les missions du FDVA ainsi que son périmètre d’intervention et refond sa gouvernance.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le FDVA a désormais plusieurs objets :
 
@@ -3569,7 +3466,6 @@ L’éducation populaire constitue une démarche qui vise à développer les cap
 Le ministère soutient, par le versement de subventions, les associations bénéficiant d’un agrément national de jeunesse et d’éducation populaire qui ont vocation à intervenir en direction de la jeunesse et/ou à développer des actions intergénérationnelles. Leur champ d’intervention est très large (loisirs, insertion, handicap, environnement, citoyenneté, etc.) et leur action d’éducation populaire concerne toutes les classes d’âge. Elles constituent un secteur déterminant au sein de la société civile, notamment pour répondre aux exigences de cohésion et d’insertion sociale, d’engagement des jeunes et de valorisation des actions de volontariat. Leurs relations avec les services de l’État doivent concilier leur autonomie et leur force d’innovation avec les grandes orientations de la politique ministérielle.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 119 -->
 
 Les financements sont accordés aux associations par le biais de conventions annuelles ou pluriannuelles  : ces dernières, dans un souci de rationalisation et de visibilité pour les acteurs sur le terrain, représentent l’immense majorité de l’enveloppe allouée.
 
@@ -3607,7 +3503,6 @@ Pour favoriser l’information des jeunes, le ministère soutient la structurati
 Outre le rôle d’autorité nationale qu’il assure vis-à-vis de l’Agence Erasmus+ Jeunesse & Sport (Agence intégrée au sein de l’Agence du service civique), le ministère encourage les échanges interculturels et la mobilité des jeunes en s’appuyant principalement sur l’Office franco-allemand pour la jeunesse (OFAJ) et l’Office franco-québécois pour la jeunesse (OFQJ). Il contribue également au dialogue et à la coopération internationale dans ce domaine par sa participation à la conférence des ministres de la jeunesse et des sports des pays ayant le français en partage (CONFEJES).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’accès aux loisirs constitue, en particulier pour les enfants et les jeunes qui en sont socialement ou géographiquement éloignés, un complément indispensable à l’éducation reçue en milieu scolaire. Le ministère intervient, en liaison avec d’autres acteurs, pour rendre accessibles aux enfants d’âge scolaire et aux jeunes des loisirs de qualité dans une perspective de mixité sociale. Il participe ainsi à l’élaboration et au financement d’actions conduites dans les territoires prioritaires (zones rurales enclavées et quartiers défavorisés), notamment dans le cadre des projets éducatifs territoriaux (PEDT) élaborés par les collectivités locales.
 
@@ -3647,7 +3542,6 @@ Les subventions versées par l’intermédiaire du FONJEP ont pour objectif de s
 Le montant de la subvention annuelle pour un «poste» s’élève à 7 164 €.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 121 -->
 
 Les moyens consacrés à ce dispositif seront en progression de 3,4 M€ en 2020 pour atteindre 34,7 M€ permettant ainsi la création de près de 500 postes FONJEP supplémentaires.
 
@@ -3676,7 +3570,6 @@ Depuis plus de 50 ans, l’OFAJ favorise les échanges entre la France et l’Al
 Depuis 1963, l'OFAJ a permis à près de 9 millions de jeunes Français et Allemands de participer à environ 360 000 programmes d’échanges.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’Office franco-québécois pour la jeunesse, acteur majeur de la coopération franco-québécoise depuis 50 ans, contribue au renforcement des liens entre les jeunesses des deux pays. Il est composé d’une section française et d’une section québécoise, indépendantes l’une de l’autre. Plus de 175 000 jeunes Français et Québécois ont participé à des programmes depuis la création de l’OFQJ en 1968. L‘OFQJ promeut, développe et accompagne la mobilité des jeunes (18-35 ans). Les programmes de l’Office proposent des stages individuels ou des missions collectives permettant une formation qualifiante, l’acquisition de compétences professionnelles et transversales, avec pour objectif de favoriser l’accès à un emploi ou la création d’entreprise. C’est un organisme co-présidé par la ministre québécoise des Relations internationales et de la Francophonie et le ministre français en charge des questions de jeunesse.
 
@@ -3699,7 +3592,6 @@ Pour permettre aux enfants et aux jeunes de faire l’apprentissage du « vivre
 La prise en compte des besoins des enfants se traduit aussi par une aide aux fédérations nationales d’éducation populaire qui accompagnent les collectivités dans la mise en œuvre du Plan mercredi qui vise à permettre à tous les enfants d’accéder à des activités éducatives de qualité, inclusives, et organisées en lien avec le temps scolaire. Cet appui se traduit par la conception d’outils pédagogiques innovants et ouverts à tous et par un accompagnement de structures du milieu rural.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 123 -->
 
 ### Les métiers de l’animation : 1 355 935 € (AE=CP)
 
@@ -3728,7 +3620,6 @@ Ces crédits seront consacrés à diverses dépenses liées aux achats nécessai
 Les dépenses de soutien aux activités JEP sont inscrites en dépenses de fonctionnement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 04 76,6%
 
@@ -3772,7 +3663,6 @@ Une subvention pour charge de service public de 508 M€ est destinée à l’Ag
 Des éléments complémentaires figurent dans la partie « Opérateurs » du présent projet annuel de performances
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 125 -->
 
 ### ACTION n° 06 4,5%
 
@@ -3812,7 +3702,6 @@ Ces crédits permettent notamment la rémunération des encadrants ainsi que la 
 Sous réserve de l’évolution des modalités d’organisation du service national universel, le déploiement du dispositif à l’ensemble des départements métropolitains et ultramarins en 2020, s’appuiera sur une forte dimension partenariale avec le monde associatif.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3859,7 +3748,6 @@ En 2020, les ETPT inscrits au programme 163 sont tous destinés à l’Agence du
 Le plafond d’emplois de l’ASC pour l’année 2020 progresse, sous l’effet d’un schéma d’emploi visant à prendre en considération l’évolution de l’organisation de la présidence et de la direction de l’Agence.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 127 -->
 
 Au total, l’ASC disposera en 2020 de 91,5 ETPT se décomposant en 54 ETPT sous plafond et 37,5 ETPT hors plafond (dont 1 contrat aidé). Ces 37,5 ETPT hors plafond sont à rattacher à l’activité liée à la mise en œuvre des programmes européens Erasmus+ jeunesse & sports et Corps européen de solidarité au sein de l’Agence et sont intégralement financés par la subvention de l’Union européenne.
 
@@ -3881,7 +3769,6 @@ Au total, l’ASC disposera en 2020 de 91,5 ETPT se décomposant en 54 ETPT sous
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Jeunesse et vie associative Programme n° 163 129 -->
 
 ## OPÉRATEURS
 
@@ -3904,7 +3791,6 @@ Le contrat d’objectifs et de performance pour la période 2018-2020, conclu en
 Fin juillet 2019, près de 375 000 volontaires ont réalisé une mission d’engagement de service civique depuis la création du programme. Le dispositif bénéficie d’une notoriété générale très bien installée. 94 % des personnes interrogées déclarent en avoir entendu parler. Il est également bien perçu : 82 % des connaisseurs déclarent qu’ils pourraient recommander à une personne de réaliser une mission de service civique (sources : rapport d’activité 2018 Agence du service civique, baromètre connaissance, représentations et potentiel d’attractivité du service civique
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2020 -->
 
 IFOP  2018). Pour eux, le Service civique est avant tout un moyen d’acquérir une expérience professionnelle, un temps de découverte et de rencontres, l’occasion de faire un point sur sa vie et un moyen de se sentir utile.
 
@@ -3944,7 +3830,6 @@ Le plafond d’emplois de l’ASC pour l’année 2020 progresse, sous l’effet
 Au total, l’ASC disposera en 2020 de 91,5 ETPT se décomposant en 54 ETPT sous plafond et 37,5 ETPT hors plafond (dont 1 contrat aidé). Ces 37,5 ETPT hors plafond sont à rattacher à l’activité liée à la mise en œuvre des programmes européens Erasmus+ jeunesse & sports et Corps européen de solidarité au sein de l’Agence et sont intégralement financés par la subvention de l’Union européenne.
 
 <!-- p. 131 -->
-<!-- entete-page: PROGRAMME 350 -->
 
 # Jeux olympiques et paralympiques 2024
 
@@ -3963,7 +3848,6 @@ Au total, l’ASC disposera en 2020 de 91,5 ETPT se décomposant en 54 ETPT sous
 <!-- /sommaire -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Jeux olympiques et paralympiques 2024 Programme n° 350 133 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4000,7 +3884,6 @@ La première concerne les infrastructures sportives.
 Le dossier de candidature a privilégié l’utilisation de nombreux équipements prestigieux existants (Stade de France, Parc des Princes, stade Roland Garros), d’infrastructures nouvelles livrées lors de ces dernières années ou de ces derniers mois (vélodrome de Saint-Quentin-en-Yvelines, La Défense Arena à Nanterre, base nautique de Vaires-sur-Marne) ou encore fortement rénovées au cours de l’actuelle décennie (stade Jean Bouin, Accorhôtels Arena).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Jeux olympiques et paralympiques 2024 Programme n° 350 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Seuls deux équipements sportifs devront être construits spécifiquement pour les Jeux de 2024 : d’une part, un centre aquatique olympique à Saint-Denis comportant un bassin de plongeon et une piscine de water-polo pérennes, d’autre part, une salle omnisport de jauge intermédiaire (7 500 places).
 
@@ -4027,7 +3910,6 @@ Enfin, le budget de la SOLIDEO prévoit un certain nombre de dépenses transvers
 ### INDICATEUR Taux d’opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeux olympiques et paralympiques 2024 Programme n° 350 135 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4075,7 +3957,6 @@ Source des données : SOLIDEO
 Mode de calcul  : pourcentage calculé à partir du nombre de marchés notifiés (cas des marchés globaux) ou d’avant-projets détaillés validés (loi MOP) et nombre de chantiers où les travaux ont été lancés rapporté aux nombres correspondants de marchés à notifier, d’avant-projets détaillés à valider ou de travaux à lancer.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Jeux olympiques et paralympiques 2024 Programme n° 350 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4086,7 +3967,6 @@ Dans cette perspective, l’essentiel des marchés doivent être notifiés avant
 Le jalon suivant dans le processus de livraison des ouvrages olympiques, à savoir le lancement des travaux, est un autre objectif pertinent pour les deux années qui viennent. Les cibles retenues relatives aux chantiers dont les travaux doivent avoir démarré sont fixées à 30 % en 2020 et à 90 % en 2021.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeux olympiques et paralympiques 2024 Programme n° 350 137 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4117,7 +3997,6 @@ Le jalon suivant dans le processus de livraison des ouvrages olympiques, à savo
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Jeux olympiques et paralympiques 2024 Programme n° 350 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4140,7 +4019,6 @@ Le jalon suivant dans le processus de livraison des ouvrages olympiques, à savo
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeux olympiques et paralympiques 2024 Programme n° 350 139 -->
 
 <!-- tableau id=p139-t226 pages=139 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4157,7 +4035,6 @@ Le jalon suivant dans le processus de livraison des ouvrages olympiques, à savo
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 141 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4190,7 +4067,6 @@ La contribution aux dépenses du COJO, destinée à l'organisation des Jeux para
 Enfin les dépenses liées à l'héritage des Jeux sont pour la première fois inscrites en PLF, à l'action 4, pour un montant de 1,7 M€ en AE uniquement, destiné à ce stade à préparer le déménagement du laboratoire d'analyse de l'Agence française de lutte contre le dopage (AFLD) sur le campus d'Orsay.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -4234,7 +4110,6 @@ Compte tenu de l'inscription des AE de façon anticipée, il n'y a pas de clé d
 S'agissant de l'opération de déménagement du laboratoire de l'AFLD, les AE ouvertes en 2020 ont vocation à être complétées en 2021, alors que les paiements devraient s'échelonner sur 2021 et 2022.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 143 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4283,7 +4158,6 @@ L’Etat, dont la subvention à la SOLIDEO sur l’ensemble de la période 2018-
 Il est prévu une subvention de 8,0 M€ en AE = CP pour 2020 (soit la reconduction du montant inscrit en 2019), principalement consacrée à financer la masse salariale de l’établissement – dont le plafond d’emplois est arrêté à 90 ETPT pour 2020 (soit + 20 par rapport au plafond fixé en LFI 2019).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Cette subvention de fonctionnement constitue une subvention pour charges de service public, la SOLIDEO étant un opérateur de l'Etat.
 
@@ -4323,7 +4197,6 @@ Le COJO est une association loi 1901, dont les statuts ont été déposés le 22
 Le financement public résiduel, de 100 millions d’€ (80 M€ à la charge de l’Etat, 10 M€ pour la Région d’Ile de France et 10 M€ pour la Ville de Paris), est destiné aux besoins de fonctionnement des Jeux paralympiques.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 145 -->
 
 Le COJO a pour rôle principal de planifier, d’organiser, de financer – pour ce qui relève du fonctionnement - et de livrer les Jeux olympiques et paralympiques (JOP) de Paris 2024 ainsi que de financer les dépenses organisationnelles ou de structures provisoires et non pérennes.
 
@@ -4376,7 +4249,6 @@ Un plan "héritage" de l'Etat dans la perspective des Jeux olympiques et paralym
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ces premières dépenses liées à l'héritage des Jeux concernent la préparation du déménagement du laboratoire d'analyse de l'Agence française de lutte contre le dopage (AFLD) sur le campus d'Orsay.
 
@@ -4385,7 +4257,6 @@ En effet, le département des analyses de l’AFLD, actuellement implanté à Ch
 Le coût total de cette opération est évalué à 11,10 M€ TTC selon les conclusions d'une mission conduite par l'Inspection générale de la jeunesse et des sports et l'Inspection générale des finances. Une dotation de 1,7 M€, en AE uniquement, est ouverte en PLF 2020 afin d'engager le financement des phases "études" et "curage désamiantage." Le solde, destiné essentiellement à l'engagement de a phase "travaux", sera ouvert à compter de 2021, la couverture en CP de l'ensemble de  l'opération devant être assurée en principe sur les années 2021-2022.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 147 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -4428,7 +4299,6 @@ Le plafond d'emplois de la SOLIDEO est arrêté à 90 ETPT (hors apprentis) pour
 Ces 20 créations d'emplois traduisent une forte montée en charge des effectifs pour assurer non seulement la conception des opérations d'aménagement mais aussi le lancement de toutes les consultations sur les marchés de travaux afférents, ainsi que pour répondre au très fort volume d'activité sur les opérations foncières et sur les revues de projet.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p148-t164 pages=148 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -4448,7 +4318,6 @@ Ces 20 créations d'emplois traduisent une forte montée en charge des effectifs
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 Jeux olympiques et paralympiques 2024 OPÉRATEURS Programme n° 350 149 -->
 
 ## OPÉRATEURS
 
@@ -4480,7 +4349,6 @@ La dotation en crédits de paiement de la SOLIDEO est fixée à 129,25 M€ en P
 Ce budget en forte croissance permettra d'engager les premiers travaux sur les zones du village olympique et paralympique ainsi que du cluster des médias et d'initier la construction et la rénovation de plusieurs grands équipements sportifs dont le centre aquatique olympique.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Jeux olympiques et paralympiques 2024 Programme n° 350 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

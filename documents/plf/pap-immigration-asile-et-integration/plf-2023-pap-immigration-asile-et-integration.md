@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -125,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Immigration, asile et intégration
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration, asile et intégration Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -152,7 +150,6 @@ La signature par un étranger d’un contrat d’intégration républicaine (CIR
 Parallèlement, et en complément du CIR, les services de l’État, au niveau local, déclinent les orientations stratégiques adressées aux préfets chaque année par le ministre de l’Intérieur pour mettre en œuvre les parcours d’intégration républicaine adaptés aux besoins des étrangers primo-arrivants. Les actions conduites dans les territoires visent principalement l’approfondissement de l’apprentissage de la langue française, l’insertion sociale et professionnelle ainsi que l’accès aux droits, à la formation professionnelle et à l’emploi. L’intégration des femmes, en particulier par leur insertion professionnelle, constitue une priorité.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Immigration, asile et intégration Mission 9 -->
 
 Le comité interministériel à l’intégration (C2I) du 5 juin 2018 a posé les bases d’une politique d’intégration plus ambitieuse. Dans cette optique, le Gouvernement a décidé le doublement des forfaits de formation linguistique prescrits, qui sont passés respectivement à 100, 200 et 400 heures. Les stagiaires non-lecteurs, non-scripteurs bénéficient d’un module de formation spécifique de 600 heures. La formation civique est passée de deux jours à quatre jours avec un contenu pédagogique rénové et renforcé sur les valeurs de la République.
 
@@ -173,7 +170,6 @@ La France a une tradition républicaine ancienne d’accueil des demandeurs d’
 Depuis 2015, la France, comme l’ensemble de l’Europe, a été confrontée à une augmentation rapide de la demande d’asile. Dans l’urgence, notre dispositif d’accueil des demandeurs d’asile a dû s’adapter pour enregistrer le plus rapidement possible les nouveaux arrivants et en héberger le maximum. La hausse de la demande d’asile constatée depuis 2015 s’est poursuivie au cours des années suivantes. Ainsi, en 2019, l’OFPRA a reçu plus de 132  800 demandes. Ce chiffre sans précédent a confirmé la position de la France comme deuxième pays d’accueil en Europe derrière l’Allemagne. La réduction conjoncturelle de la demande d’asile en 2020 dans le contexte de la crise sanitaire (en recul de 27 % avec près de 96 500 demandes) n’a pas remis pas en cause ce dynamisme. En effet, les contextes migratoire et géopolitique (évolution de la situation politique en Afghanistan, impact économique de la crise sanitaire dans les pays du Sud, effet de rattrapage des migrations stoppées par la crise sanitaire) permettent de penser que la tendance observée historiquement va se poursuivre. La demande d’asile a ainsi continué de progresser en 2021 (+7  % avec 103 164 demandes).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration, asile et intégration Mission Présentation stratégique de la mission PLF 2023 -->
 
 Dans ce contexte, les délais d’instruction des demandes d’asile, très impactés par la crise sanitaire, s’améliorent nettement depuis le début de l’année 2021, mais restent éloignés de l’objectif de 6 mois fixé par le Président de la République. Accompagné par la mise en œuvre de l’orientation directive, le renforcement des capacités d’hébergement a contribué à faire progresser la part des demandeurs d’asile hébergés à titre gratuit de 45 % en 2017 à 73 % à fin 2022.
 
@@ -204,7 +200,6 @@ Enfin, l’année 2022 a été marquée par l’arrivée massive de personnes fu
 Afin de renforcer nos dispositifs pour répondre à la pression migratoire, un plan d’actions « garantir le droit d’asile et mieux maîtriser les flux migratoires » a été présenté en Conseil des ministres le 12 juillet 2017. Ce plan d’actions reflète la volonté de conduire une politique migratoire équilibrée, reposant sur une meilleure maîtrise des flux au niveau européen, un traitement plus rapide des demandes d’asile et une politique assumée de lutte contre l’immigration irrégulière. Les mesures engagées en 2021 ont été poursuivies en 2022 pour améliorer le traitement de la demande d’asile avec l’objectif d’atteindre un délai moyen de six mois. L’OFPRA qui devrait approcher un délai de traitement de 100 jours à la fin de l’année 2022 a retrouvé le niveau constaté de 2018. En complément du renforcement de notre dispositif d’hébergement dédié aux demandeurs d’asile, sa réorganisation et son optimisation se poursuivent pour en renforcer la fluidité et ainsi améliorer la part des demandeurs d’asile hébergés.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Immigration, asile et intégration Mission 11 -->
 
 Prévu par la loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie, le nouveau schéma d’accueil des demandeurs d’asile et d’intégration des réfugiés pour 2021-2023 propose un plan d’action pour améliorer les conditions d’accueil et d’intégration et rééquilibrer la prise en charge des demandeurs d’asile sur l’ensemble du territoire métropolitain. L’objectif est de mieux héberger, mieux accompagner et de prendre en charge chacun selon sa situation administrative. Le dispositif d’orientation régionale, déployé en métropole depuis 2021, y contribue pour remédier à la concentration de la demande d’asile en Île-de-France. Des actions spécifiques sont enfin mises en place en outre-mer, où les tensions pesant sur le foncier et l’habitat sont importantes.
 
@@ -221,7 +216,6 @@ Le premier objectif, « réduire les délais de traitement de la demande d’as
 Le deuxième objectif retenu au niveau de la mission est « améliorer les conditions d’accueil et d’intégration des étrangers ». La maîtrise de la langue française et l’accès à l’emploi sont des facteurs d’intégration essentiels pour les étrangers dans notre société. Une attention particulière est portée au public des bénéficiaires de la protection internationale, plus vulnérables et porteurs de besoins spécifiques auxquels il convient de répondre de manière globale et rapide afin qu’ils accèdent aux dispositifs de droit commun et progressivement à l’autonomie.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration, asile et intégration Mission Présentation stratégique de la mission PLF 2023 -->
 
 La mesure de l’objectif s’appuie sur quatre indicateurs :
 
@@ -260,7 +254,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Immigration, asile et intégration Mission 13 -->
 
 ##### OBJECTIF 2 : Améliorer les conditions d'accueil et d'intégration des étrangers (P104)
 
@@ -290,7 +283,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Immigration, asile et intégration Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -326,7 +318,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Immigration, asile et intégration Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -371,7 +362,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Immigration, asile et intégration Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -407,7 +397,6 @@ Seul le premier indicateur est retenu au niveau de la mission.
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration et asile Programme n° 303 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -432,7 +421,6 @@ Le renforcement des moyens dédiés à l’accueil des demandeurs d’asile et a
 Le délai moyen de traitement de l’OFPRA s’élève à 140 jours en août 2022. Un tel niveau n’avait plus été constaté depuis 2018. Ce résultat, qui devrait permettre à l’Office de se rapprocher du seuil des 100 jours à la fin de l’année, est le fruit du renforcement de ses moyens en 2020 (200 ETPT dont 150 dédiés à l’instruction des demandes d’asile). Si ces résultats ont tardé à arriver en raison de la crise sanitaire de 2020, l’Office a atteint un niveau de décisions sans précédent en 2021 avec près de 140 000 décisions, en hausse de 55 % par rapport à 2020 et de 16 % par rapport à 2019. Ce niveau d’activité – qui, d’après les données diffusées par Eurostat, place la France au premier rang européen en matière de décisions rendues sur des demandes d’asile - a permis une réduction massive du stock de dossiers pendants, qui est passé de près de 84 000 dossiers au 31 décembre 2020 à un peu plus de 49 000 au 31 décembre
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Immigration et asile Programme n° 303 19 -->
 
 2021, soit une baisse de 42 %. Par ailleurs, grâce à la priorisation du traitement des dossiers les plus anciens, la part des dossiers de plus d’un an, qui était de près de 30 % au début 2021, a été ramenée à 17 % au 31 décembre, tandis que, sur la même période, la part des dossiers de moins de deux mois est passée de 15 % à 38 %. Ainsi, l’âge moyen du stock s’établissait à 5,8 mois (176 jours) au 31 décembre 2021. Au 31 août 2022, le stock est composé d’un peu plus de 40 000 dossiers, âgés de moins de deux mois dans 45 % des cas, et l’OFPRA statue en 140 jours. Cette diminution du nombre et de l’âge des dossiers en stock a permis de réunir les conditions pour envisager une baisse importante du délai de traitement en 2022 et viser l’objectif des 60 jours en 2023.
 
@@ -447,7 +435,6 @@ L’amélioration des performances de l’OFPRA et la stabilité des résultats 
 La création de nouvelles places d’hébergement, l’augmentation de la fluidité du parc et le rééquilibrage au niveau national de la prise en charge des demandeurs d’asile sur le territoire sont des mesures du schéma national d’accueil des demandeurs d’asile et d’intégration des réfugiés 2021-2023, lequel est articulé autour de deux exigence majeures  : mieux héberger et mieux accompagner les demandeurs d’asile et les réfugiés, conformément aux exigences de la directive « Accueil » n° 2013/33/UE du 26 juin 2013. Améliorer l’accès à l’hébergement dans un contexte de quasi-saturation du parc d’hébergement des demandeurs d’asile implique d’actionner conjointement plusieurs leviers : outre la réduction des délais de traitement des demandes et l’accroissement du parc d’hébergement, des marges de manœuvre sont mobilisées pour simplifier les modalités de gestion de ce parc. Les contrats pluriannuels de performance d’objectifs et de moyens, qui permettent aux opérateurs d’asseoir leur action et leur gestion du parc dans le temps, sont développés sur l’ensemble du territoire. Les conventions pluriannuelles des HUDA et des CAES, qui sont un vecteur de confiance entre l’État et les opérateurs chargés de l’hébergement et de l’accompagnement des demandeurs d’asile, seront renouvelées pour 3 ans en 2023.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 Présentation stratégique PLF 2023 -->
 
 À cet égard, le secteur associatif est un partenaire incontournable. Le Premier ministre a annoncé le 18 février 2022 lors de la conférence des métiers de l’accompagnement social et médico-social une revalorisation des métiers de la filière socio-éducative du secteur sanitaire, médico-social et social et un vaste plan de mobilisation pour l’attractivité du travail social afin de donner des perspectives de rénovation en profondeur du secteur pour garantir dans la durée la qualité des accompagnements dus aux publics les plus fragiles. Ces mesures de revalorisation salariale représenteront 33,8 M€ pour les dispositifs d’hébergement des demandeurs d’asile. Au même titre que les autres acteurs économiques, les opérateurs chargés de l’hébergement des demandeurs d’asile, qui relèvent en grande majorité du secteur associatif, sont également exposés aux conséquences de l’inflation. Les coûts journaliers des dispositifs d’hébergement de l’asile prendront en compte ces conséquences pour un coût total de 26 M€.
 
@@ -462,7 +449,6 @@ La politique d’asile s’inscrit par ailleurs dans un cadre européen en évol
 Enfin, l’année 2022 a été marquée par l’arrivée massive de personnes fuyant le conflit en Ukraine, auxquelles les États membres de l’Union européenne ont accordé le statut de bénéficiaire de la protection temporaire. À la fin de l’été, plus de 100 000 personnes avaient obtenu ce statut en France. Les bénéficiaires de la protection temporaire sont également éligibles à l’allocation pour demandeurs d’asile et des places d’hébergement collectif ont été financées par le programme en 2022. Compte tenu des incertitudes qui entourent le conflit et l’évolution des flux, les dépenses prévisionnelles correspondantes pour 2023 ne sont pas présentées ici.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Immigration et asile Programme n° 303 21 -->
 
 ##### Une politique d’immigration adaptée au contexte économique et social constitue le second axe du programme 303.
 
@@ -487,7 +473,6 @@ Enfin, de multiples facteurs politiques, économiques et sociaux, aussi bien en 
 - au niveau national : des moyens mobilisables dans la lutte contre l’immigration irrégulière dans un contexte marqué notamment par le rétablissement des contrôles aux frontières depuis novembre 2015 en raison de la menace terroriste.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -510,7 +495,6 @@ Enfin, de multiples facteurs politiques, économiques et sociaux, aussi bien en 
 ##### INDICATEUR 3.2 : Nombre d'éloignements et de départs aidés exécutés
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Immigration et asile Programme n° 303 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -553,7 +537,6 @@ Numérateur : nombre de demandeurs d’asile hébergés au 31 décembre (en CAD
 Dénominateur : nombre de demandeurs d’asile en cours de procédure au 31 décembre ayant demandé à être hébergés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le dénominateur correspond, en réalisation, au nombre de personnes bénéficiant des conditions matérielles d’accueil (CMA) au 31 décembre de l’année observée. En prévision, le dénominateur correspond à une estimation des bénéficiaires des conditions matérielles d’accueil (CMA) en décembre obtenu de la façon suivante : au nombre de bénéficiaires constaté en fin d’année précédente sont ajoutés les flux prévisionnels de demandes à l’OFPRA et d’enregistrements sous procédure Dublin, puis soustraites les prévisions de décisions définitives statuant sur les demandes d’asile et de décisions mettant fin aux CMA (transferts effectifs vers l’État membre responsable de la demande d’asile en particulier).
 
@@ -606,7 +589,6 @@ Modalités d’interprétation :
 Cet indicateur permet d’apprécier si les places d’hébergement (en CADA et en HUDA) sont occupées par des demandeurs d’asile et par les personnes autorisées à y séjourner (c’est-à-dire par les bénéficiaires d’une protection dans un délai de six mois maximum après notification de la décision et les déboutés dans un délai d’un mois maximum après notification de la décision, selon l’article R. 552-13 du CESEDA). Ce faisant, cet indicateur évalue le taux de présence indue des bénéficiaires de la protection internationale et des déboutés qui sont présents au-delà du délai réglementaire qui les autorise à y séjourner. Une évolution à la hausse de l’indicateur traduit une diminution de la présence indue dans ces lieux d’hébergement. Les objectifs de présence indue ayant été fixés à 4 % pour les déboutés et à 3 % pour les réfugiés, le résultat ne serait supérieur à 93 % que si ces objectifs étaient dépassés en réalité. Cet indicateur prend en compte l’impact du taux de vacance entre les entrées et les sorties.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Immigration et asile Programme n° 303 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -625,7 +607,6 @@ Ces moyens permettent d’envisager une augmentation progressive de la cible qui
 L’asile est un droit imprescriptible. Pour garantir sa mise en œuvre dans de bonnes conditions sans amoindrir le niveau de la protection, le délai de traitement des demandes d’asile doit être réduit. La réduction des délais est également un levier important pour maîtriser les dépenses d’accueil et d’hébergement des demandeurs d’asile. L’objectif de délai global de la procédure devant l’OFPRA et la CNDA a été fixé à six mois.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR mission
 
@@ -674,7 +655,6 @@ Le 3e indicateur traduit le délai moyen de traitement d’une demande d’asil
 La prévision de délai est ramenée à 100 jours au lieu de 75 pour tenir compte de la trajectoire constatée. Entre décembre 2021 (230 jours) et août 2022 (140 jours), le délai a diminué de 90 jours. Ce niveau de délai à 140 jours, qui n’avait plus été constaté depuis 2018, est le résultat du niveau de décisions sans précédent rendu par l’Office en 2021 (140 000 décisions, en hausse de 55 % par rapport à 2020 et de 16 % par rapport à 2019). Ce niveau d’activité – qui, d’après les données diffusées par Eurostat, place la France au premier rang européen en matière de décisions rendues sur des demandes d’asile en 2021- a permis une réduction massive du stock de dossiers, qui est passé de près de 84 000 dossiers au 31 décembre 2020 à un peu plus de 49 000 au 31 décembre 2021, soit une baisse de 42 %. Par ailleurs, la priorisation du traitement des dossiers les plus anciens a permis de rajeunir considérablement le stock de dossiers pendants dont l’âge moyen a été ramené à 176 jours en 2021 (5,8 mois). En août 2022, le stock est composé d’un peu plus de 40 000 dossiers avec une ancienneté moyenne qui continue de diminuer (111 jours, soit 3,7 mois). Les conditions sont aujourd’hui réunies pour atteindre le délai de 60 jours courant 2023. La prévision de délai révisée à 100 jours pour 2022 ne remet pas en cause l’atteinte de l’objectif courant 2023 mais prend acte de la trajectoire constatée en août. Cette révision s’explique en particulier par le caractère difficilement prédictible de l’évolution de l’ancienneté du stock dans la mesure où la priorisation des dossiers anciens se confronte tout au long de l’année à celle de dossiers récents considérés comme urgents car relatifs à des opérations d’accueil spéciales, comme la réinstallation ou l’évacuation de ressortissants afghans (opération APAGAN).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Immigration et asile Programme n° 303 27 -->
 
 Dans le même temps, et c’est un autre motif d’explication de cette révision, la cible de décisions est revue à 150  000 en 2022 au lieu de 170 000 prévus en PAP 2022. Plusieurs facteurs ont en effet freiné la performance de l’Office : même si les effets de la crise sanitaire se sont considérablement atténués, des officiers de protection sont encore régulièrement contaminés ou doivent s’isoler en cas de suspicions de contamination au covid. Par ailleurs, les dossiers complexes se multiplient, qui nécessitent une expertise approfondie et un délai d’instruction adapté. L’Office doit en outre faire réaliser une enquête administrative concernant certains profils présentant des risques particuliers en matière de trouble à l’ordre public préalablement à toute décision d’octroi de protection internationale. Enfin, l’Office est confronté depuis plusieurs années à un taux de rotation important des officiers de protection, qui s’est amplifié avec la hausse très importante des effectifs en 2020. L’instabilité de ces effectifs peut entraîner des vacances de postes du fait des délais inhérents à tout recrutement que ce soit par contrat ou par concours. Lorsque les nouveaux officiers de protection sont recrutés, ils doivent encore être formés par des agents expérimentés, dont la productivité est de ce fait amoindrie, et ne parviennent pas à pleine productivité avant plusieurs mois.
 
@@ -709,7 +689,6 @@ Modalités d’interprétation :
 Cet indicateur permet d’apprécier la part des demandeurs d’asile sous procédure « Dublin » transférés vers d’autres États membres. Il est directement lié au délai de traitement de la demande d’asile et au bon fonctionnement du système d’asile européen qui prévoit que chaque demandeur ait la garantie d’un examen de sa demande mais dans un seul État-membre. Il fait l’objet d’un suivi régulier par les pôles régionaux Dublin et préfectures franciliennes chargées de l’application de la procédure « Dublin ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’indicateur est limité par plusieurs biais. Tout d’abord, les accords reçus des États membres ne permettent pas de réaliser immédiatement un transfert « Dublin ». En effet, tous les accords « Dublin » sont déclinés en décisions de transfert individuelles notifiées aux personnes placées sous procédure « Dublin » et susceptibles de recours, et donc d’annulations. De plus, une part des personnes placées sous procédure «  Dublin » par la France quitte le territoire national pendant la mise en œuvre de la procédure vers un autre État membre. En conséquence, la responsabilité française est dégagée mais aucun transfert n’est comptabilisé. Par ailleurs, la réalisation de transferts est conditionnée par les capacités d’accueil des États membres partenaires (dont fermetures saisonnières en été ou pendant les fêtes de fin d’année) et la disponibilité de l’offre aérienne commerciale (quota des compagnies aériennes…). Enfin, l’indicateur ne peut atteindre 100 %, en raison de la multiplicité des requêtes de transfert adressées aux États membres, qui peuvent donner lieu à plusieurs accords pour un même individu. Les empreintes d’un demandeur enregistré sous procédure «  Dublin » peuvent en effet être enregistrées dans la base de données Eurodac dans plusieurs États membres et la France adresser une requête de reprise en charge à tout ou partie de ces États membres. À titre de comparaison, le taux de transfert moyen dans l’Union européenne s’établissait pour 2019 à 25 %.
 
@@ -744,7 +723,6 @@ Deux indicateurs relatifs aux retours permettent d’appréhender l’activité 
 - des éloignements et des départs aidés exécutés.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Immigration et asile Programme n° 303 29 -->
 
 La directive 2008/115/CE dite directive « Retour » fixe comme principe, pour les ressortissants de pays tiers, le retour hors de l’Union européenne et de l’espace Schengen. Pour cette raison, il est défini un sous-indicateur «  Nombre de retours forcés de ressortissants de pays tiers (RPT) vers pays tiers (PT) ». Ce sous-indicateur est le plus représentatif de l’efficacité de l’action des services contre l’immigration irrégulière de ressortissants non européens. En effet, l’accomplissement de ces retours comporte plus d’aléas (notamment lorsque doit être obtenu un laissez-passer auprès des consulats) et ils présentent un caractère plus durable que les renvois au sein de l’UE, espace de libre circulation. C’est la raison pour laquelle sont seulement prises en compte les obligations de quitter le territoire (OQTF) visant des ressortissants de pays tiers exécutées à destination de pays tiers.
 
@@ -785,7 +763,6 @@ Le « taux d’éloignement à l’issue d’un placement en CRA » comptabili
 En 2022, les conséquences de la crise sanitaire liée à la COVID 19 impactent plus faiblement les éloignements. Un certain nombre de pays exigent encore la production d’un test négatif pour réadmettre leurs ressortissants. Toutefois, le refus de test par l’étranger en situation irrégulière qui fait l’objet d’une mesure d’éloignement exécutable peut être sanctionné depuis la loi n° 2021-1040 du 5 août 2021. La prévision relative au taux d’éloignement à partir des CRA s’établit à 55 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### Prévision 2023
 
@@ -824,7 +801,6 @@ En 2022, la crise sanitaire liée à la COVID 19 impacte plus faiblement les él
 Pour 2023, la prévision est établie à 7200, confortant la reprise des retours et renvois aidés et des départs volontaires prévue en 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Immigration et asile Programme n° 303 31 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -865,7 +841,6 @@ Pour 2023, la prévision est établie à 7200, confortant la reprise des retours
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p032-t211 pages=32 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -918,7 +893,6 @@ Pour 2023, la prévision est établie à 7200, confortant la reprise des retours
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 33 -->
 
 ## Justification au premier euro
 
@@ -937,7 +911,6 @@ Pour 2023, la prévision est établie à 7200, confortant la reprise des retours
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -968,7 +941,6 @@ Pour 2023, la prévision est établie à 7200, confortant la reprise des retours
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 35 -->
 
 ### Justification par action
 
@@ -1008,7 +980,6 @@ Dans le domaine des visas, le FSI 2014-2020 permet de financer en 2023 une parti
 En raison de la simultanéité de la fin de gestion de la programmation 2014-2020 et du lancement de la programmation 2021-2027, les effets de ces deux procédures pourront se cumuler durant les années 2022 à 2025.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p036-t156 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1044,7 +1015,6 @@ Les crédits augmentent de 36 % en AE par rapport à la LFI 2022 (+502,9 M€)
 En 2023, l’enjeu continuera de porter sur l’amélioration du délai de traitement afin de maîtriser l’évolution des dépenses de l’allocation pour demandeur d’asile. L’OFPRA, qui est le principal acteur de l’instruction des demandes, bénéficiera de nouveaux moyens, en particulier pour réduire le taux de rotation des officiers de protection chargés d’instruire les demandes d’asile, qui pèse sur sa productivité depuis plusieurs années, et pour améliorer les délais de délivrance des premiers documents d’état civil aux bénéficiaires d’une protection internationale.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 37 -->
 
 Par ailleurs, le renforcement du parc d’hébergement pour demandeurs d’asile se poursuivra afin de soutenir les régions saturées avec la création de 4 900 places d’hébergement et la pérennisation des 986 places d’hébergement financées dans le cadre du plan de relance de 2021 à 2022.
 
@@ -1077,7 +1047,6 @@ La réduction du délai d’instruction des demandes continue de constituer le p
 La rotation des effectifs affecte également les résultats de la division de la protection chargée de reconstituer les états-civils des bénéficiaires d’une protection internationale. L’augmentation du nombre de décisions de l’OFPRA en 2021 et en 2022 a eu pour conséquence une augmentation de la population des personnes protégées et donc du nombre d’actes d’état-civil à établir par ces services. Face à ce constat, en complément des mesures de réorganisation interne, l’OFPRA bénéficiera de 8 ETPT en 2023 afin d’accélérer la délivrance des premiers documents d’état civil et de réduire le stock de dossiers en instance. Le plafond d’emplois de l’établissement sera relevé de 1 003 à 1 011 ETPT.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 Enfin, la dotation de l’OFPRA tient compte d’une économie sur les frais postaux grâce à la dématérialisation, qui a été généralisée cette année, des convocations des demandeurs d’asile à leurs entretiens et des décisions statuant sur leur demande d’asile.
 
@@ -1110,7 +1079,6 @@ Cette dotation s’appuie sur l’hypothèse d’une poursuite de la reprise du 
 Cette dotation de 314,7 M€, qui suppose que la Cour nationale du droit d’asile maîtrise son stock et ses délais de traitement, se rapproche du niveau des dépenses de 2016 (313,7 M€). Au cours de cette année, l’OFPRA avait enregistré 85 276 demandes d’asile. La baisse des besoins pour l’ADA en 2023 montre l’impact de l’accélération du traitement des demandes d’asile, en particulier grâce aux renforts des effectifs de l’établissement en 2020  : alors que les demandes d’asile déposées à l’OFPRA seront une fois et demie supérieure en 2023 à celles de 2016, la dépense d’ADA devrait être quasiment identique.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 39 -->
 
 L’OFII, en lien étroit avec la DGEF, poursuivra son pilotage de l’allocation grâce, en particulier, à l’intensification de ses dispositifs de contrôle, notamment s’agissant de lutte contre les fraudes. L’opérateur est engagé dans un plan de maîtrise des risques liés à la dépense de l’ADA. La loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie a donné à l’OFII les moyens de mieux maîtriser l’évolution de l’allocation. Depuis 2019, l’OFII en applique les dispositions relatives aux conditions matérielles d’accueil visant à en simplifier et en rationaliser les modalités de délivrance, à clarifier la fin du droit au maintien sur le territoire et mettant fin au caractère automatiquement suspensif du recours devant la CNDA contre la décision de rejet de l’OFPRA pour certaines catégories de demandeurs d’asile placés en procédure accélérée, et en particulier pour ceux qui proviennent de pays d’origine sûrs. De même, les échanges d’informations entre les dispositifs d’hébergement généralistes et le dispositif national d’accueil permettent de mettre fin au versement du montant additionnel aux demandeurs d’asile déjà hébergés par l’État
 
@@ -1137,7 +1105,6 @@ Tout d’abord, les crédits de la mission « Plan de relance » inscrits en l
 986 places de centres d’accueil et d’examen de la situation (CAES) sont financées à ce titre jusqu’au 31 décembre 2022. Ces centres constituent un sas d’entrée dans l’hébergement et assurent une mission d’orientation vers d’autres dispositifs d’hébergement plus adaptés aux profils des demandeurs d’asile. Ils limitent la reconstitution régulière de campements dans les territoires les plus en tension. En 2021, 408 places de centres provisoires d’hébergement (CPH) destinés aux réfugiés les plus vulnérables ont également été financées par le plan de relance jusqu’au 31 décembre 2022. Ces places qui constituent des sas de sortie pour les demandeurs d’asile ayant reçu une protection améliorent la fluidité de l’hébergement en amont dans un contexte de quasi-saturation du dispositif national d’accueil (DNA). En 2022, 800 places de centres provisoires d’hébergement (CPH) supplémentaires ont été financées jusqu’au 31 décembre 2022 pour pallier l’augmentation sensible du nombre de réfugiés reconnus par les décisions de l’OFPRA et de la CNDA.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 Au total, ce sont 2 194 places qui ont été financées par le plan de relance jusqu’au 31 décembre 2022 et qui seront pérennisées en 2023 dans le cadre de la mission « Immigration, asile et intégration ».
 
@@ -1164,7 +1131,6 @@ Le dispositif national d’accueil des demandeurs d’asile, dispositif spécifi
 En raison de l’augmentation des besoins résultant de la forte croissance de la demande d’asile ces dernières années, l’État a engagé des efforts sans précédent de développement de la capacité d’hébergement des demandeurs d’asile, avec pour objectif de généraliser le modèle des CADA comme principal mode d’hébergement. Plus de 23  000 places ont ainsi été créées depuis 2013.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 41 -->
 
 Les CADA sont des structures dont l’hétérogénéité entraîne des différences de coûts, notamment en fonction des publics accueillis : personnes isolées, couples avec enfants, parents seuls avec enfants, victimes de violence ou de la traite des êtres humains. Les centres sont de taille variable. Certains sont des structures collectives d’hébergement alors que d’autres regroupent un ensemble d’appartements diffus. La gestion des CADA relève de diverses conventions collectives, dont l’évolution a des incidences sur les charges de personnel. La composition des effectifs dépend en outre des caractéristiques de l’établissement : par exemple, les structures collectives doivent disposer d’animateurs, de personnels d’entretien, d’une animation des espaces collectifs et de veilleurs de nuit, ce qui n’est pas le cas des structures dispersées. En outre, les frais d’interprétariat sont variables selon que l’établissement dispose ou non de bénévoles compétents ou qu’il accueille des personnes parlant des langues rares.
 
@@ -1191,7 +1157,6 @@ Le dispositif d’hébergement d’urgence comprend :
 Il peut s’agir de places en structures collectives, en diffus ou en hôtel. Ces places comprennent les places du dispositif anciennement appelé « accueil temporaire – service de l’asile » (AT-SA), dont la gestion a été confiée aux préfectures en 2019, ainsi que les anciennes places de centres d’hébergement d’urgence pour migrants (CHUM) qui ont été transformées en HUDA en 2019 à la suite de leur transfert du programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables » au programme 303 « Immigration et asile ». Elles comprennent aussi d’anciennes places de centres d’accueil et d’orientation (CAO) qui ont également été transformées en HUDA local à la suite de leur transfert entre les programmes 177 et 303 en 2017. Elles comprennent enfin des places de « halte de nuit » créées à Paris en 2019 pour des familles en demande d’asile. Certaines places d’HUDA sont spécialisées pour prendre en charge des femmes victimes de violence ou de la traite des êtres humains ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 - des places du « programme d’accueil et d’hébergement des demandeurs d’asile » (PRAHDA).
 
@@ -1216,7 +1181,6 @@ Dans le domaine de l’asile, le FAMI permet de contribuer au financement de l�
 En 2023, le FAMI permettra de financer en particulier des projets portés par des associations et collectivités territoriales (hébergement, accueil, accompagnement, protection des demandeurs d’asile) et des administrations d’État (système Eurodac, interprétariat à l’OFPRA).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 43 -->
 
 En raison de la simultanéité de la fin de gestion de la programmation 2014-2020 et du lancement de la programmation 2021-2027, les effets de ces deux procédures pourront se cumuler durant les années 2022 à 2025.
 
@@ -1261,7 +1225,6 @@ Crédits de paiement : 52 186 201 €
 Ces dépenses concernent le fonctionnement courant des 26 centres de rétention administrative (CRA) déjà ouverts et des locaux de rétention administrative (LRA) ainsi que la zone d’attente des personnes en instance (ZAPI) de Roissy.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 Elles regroupent l’ensemble des prestations (restauration, blanchisserie, maintenance préventive et curative des locaux, sécurité incendie) et des autres contrats nécessaires au fonctionnement des structures, y compris l’entretien immobilier des lieux de rétention. Elles recouvrent également les frais d’interprétariat, dans le cadre de marchés de traduction physique ou téléphonique, de délivrance des laissez-passer consulaires, mais aussi d’assignation à résidence dès lors que cette mesure n’est pas liée à une mesure d’expulsion au titre de l’ordre public (articles L. 731-3 et L. 731-4 du code de séjour et de l’entrée des étrangers et du droit d’asile - CESEDA).
 
@@ -1296,7 +1259,6 @@ Ce poste de dépenses couvre :
 - les frais de billetterie centrale (avion de ligne commerciale, train ou bateau) pour 27,7 M€ en AE et CP (+5, 3 M€ par rapport à la LFI 2022).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 45 -->
 
 - le coût de l’aéronef de type Beechcraft, avion de 19 places, du Dash de la direction générale de la sécurité civile et de la gestion des crises (DGSCGC), et des affrètements (AVICO) mobilisés pour des opérations d’éloignements, notamment vers les régions des Balkans et du Caucase, est en augmentation (9,5 M€ en AE et CP contre 8,2 M€ en LFI 2022).
 
@@ -1333,7 +1295,6 @@ Les crédits sollicités pour 2023 comprennent 26,2 M€ de CP. Ils permettront
 Des travaux de maintenance et d’entretiens lourds sont également programmés et notamment des opérations de mise aux normes, de sécurisation et de vidéo audiences. Les travaux menés pour améliorer le cadre de vie au sein des CRA, consistant en des aménagements d’espaces pour les activités occupationnelles, se poursuivent en 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses d’intervention
 
@@ -1380,7 +1341,6 @@ Les crédits sont en augmentation par rapport à la LFI 2022 (+4 %) pour prendr
 La programmation du fonds asile, migration et intégration (FAMI) et de l’instrument de gestion aux frontières et visas (IGFV) a débuté le 1er janvier 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 47 -->
 
 Dans la continuité du cadre financier pluriannuel 2014-2020, le FAMI et l’IGFV permettent de financer des projets d’assistance juridique en CRA, d’amélioration de l’accueil en CRA, ainsi que le financement du retour et des aides au retour.
 
@@ -1427,7 +1387,6 @@ Ces moyens permettent de poursuivre deux objectifs principaux :
 La programmation du fonds asile, migration et intégration (FAMI) et de l’instrument de gestion aux frontières et visas (IGFV) a débuté le 1er janvier 2021.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 Dans la continuité du cadre financier pluriannuel 2014-2020, le FAMI et l’IGFV permettent de financer le développement de systèmes d’information, notamment pour leur interopérabilité avec les systèmes d’information européens.
 
@@ -1480,7 +1439,6 @@ Autorisation d’engagement : 3 814 733 €
 Crédits de paiement : 3 814 733 €
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 49 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1511,7 +1469,6 @@ EURODAC permet la gestion commune européenne des demandeurs d’asile. Des évo
 Le programme France Visas, conduit conjointement par le ministère de l’Intérieur et des Outre-mer et le ministère de l’Europe et des Affaires étrangères, vise à remplacer l’application vieillissante actuelle par un système d’information intégré, permettant de dématérialiser le processus d’acquisition et d’instruction de demandes de visas adressées à la France. Les investissements importants réalisés en 2021 et en 2022 ont permis son déploiement dans l’ensemble des postes consulaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 Une part des développements de France Visas prévus en 2023 visent la création de modules spécifiques pour l’accueil des étrangers (sportifs, délégations, presse, public) pour les Jeux olympiques et paralympiques de Paris 2024. D’autres investissements sont nécessaires pour répondre aux enjeux d’interopérabilité avec les systèmes d’information européens et les évolutions réglementaires européennes en matière de visas.
 
@@ -1530,7 +1487,6 @@ Enfin, les crédits du P.303 financent les dépenses dites de « sac à dos num
 Les prévisions de rattachement par voie de fonds de concours concernent des fonds européens à hauteur de 3,3 M€ principalement au titre du Fonds de sécurité intérieure (FSI) pour les programmes des systèmes d’information.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Immigration et asile Programme n° 303 51 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1565,7 +1521,6 @@ Les prévisions de rattachement par voie de fonds de concours concernent des fon
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Immigration et asile Programme n° 303 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p052-t140 pages=52 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1593,7 +1548,6 @@ Entre 2019 et 2021, le nombre de dossiers à traiter par les services du pôle p
 Afin de pouvoir traiter cette demande, le ministère de l’intérieur a autorisé le recrutement de 8  ETPT supplémentaires sous plafond affectés au sein des divisions en charge de la protection juridique et administrative en 2023.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Opérateurs Immigration et asile Programme n° 303 53 -->
 
 ## Opérateurs
 
@@ -1622,7 +1576,6 @@ L’OFPRA exerce trois missions principales :
 Conformément à l’article L. 121-13 du CESEDA, l’OFPRA est administré par un conseil d’administration composé de 10 représentants de l’État, 4 parlementaires nationaux, 2 parlementaires européens, 1 représentant du personnel, le délégué du Haut-Commissaire des Nations Unies pour les réfugiés et 3 personnalités qualifiées représentant notamment les organismes participant à l’accueil et à la prise en charge des demandeurs d’asile et des réfugiés.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Immigration et asile Programme n° 303 Opérateurs PLF 2023 -->
 
 Ce conseil d’administration détermine les orientations générales de l’établissement, dont la gestion est confiée à un directeur général. Ce dernier dirige des services chargés de l’instruction des demandes d’asile et de la protection juridique et administrative des réfugiés, ainsi que des services d’appui, compétents pour apporter un soutien juridique et documentaire aux services traitants les demandes des usagers. Des services administratifs, techniques et financiers interviennent par ailleurs pour garantir le bon fonctionnement de l’établissement.
 
@@ -1655,7 +1608,6 @@ Pour atteindre ces objectifs, l’OFPRA a engagé des travaux structurants qui d
 La subvention pour charges de service public est en progression de 10,2 M€ (+11 %) par rapport à la LFI 2022. La SCSP permettra de financer principalement le relèvement du plafond d’emploi (+8 ETPT), la remise à niveau de certaines postes de dépenses qui ont progressé ces dernières années, les conséquences de l’inflation (dépenses pour les loyers, l’interprétariat et les fluides) ainsi que des mesures pour réduire le taux de rotation des officiers de protection qui grève la performance de l’établissement.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Opérateurs Immigration et asile Programme n° 303 55 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1685,7 +1637,6 @@ Au titre de l’exercice 2023 et pour pouvoir traiter une demande d’actes d’
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Intégration et accès à la nationalité française Programme n° 104 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1722,7 +1673,6 @@ Les mesures suivantes ont été prises :
 - doublement du nombre d’heures de formation en français pour permettre aux primo-arrivants d’atteindre un niveau qui leur donne les moyens de leur autonomie sociale ; mise en place d’un module spécifique de 600 heures dédié aux signataires non lecteurs, non scripteurs ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Présentation stratégique Programme n° 104 59 -->
 
 - doublement de la formation civique avec un contenu revu pour une meilleure transmission des valeurs de la République et des messages clés ;
 
@@ -1751,7 +1701,6 @@ Le partenariat avec les collectivités territoriales a été renforcé, avec la 
 En 2022, cette approche plus intégrée des publics franchit une nouvelle étape avec le déploiement du programme d’accompagnement global et individualisé des réfugiés (AGIR) dans 27 premiers départements. La constitution d’un guichet unique départemental pour l’accompagnement des réfugiés présentant des difficultés spécifiques pour l’accès à l’emploi et au logement dans les territoires vise à améliorer la coordination dans les territoires des acteurs de droit commun et spécialisés dans un objectif d’intégration plus rapide.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Intégration et accès à la nationalité française Programme n° 104 Présentation stratégique PLF 2023 -->
 
 Le programme AGIR repose sur trois piliers :
 
@@ -1774,7 +1723,6 @@ Par ailleurs, en matière d’évolution des modes opératoires de l’administr
 Enfin, le programme 104 soutient le fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF) de la DIAN, qui assure le pilotage « métier » des plateformes départementales et interdépartementales d’instruction des demandes d’accès à la nationalité. En 2020, l’épidémie de Covid-19 a en grande partie suspendu le traitement des dossiers en cours et l’accueil des postulants à la nationalité française dans les préfectures, tant pour le dépôt de leur demande que pour les entretiens d’assimilation, pierre angulaire de l’instruction. L’année 2021 a été consacrée à la reprise d’un rythme soutenu d’instruction des demandes d’accès à la nationalité, notamment dans le cadre du dispositif d’accélération du traitement des demandes d’accès à la nationalité des travailleurs étrangers « de première ligne » engagés pendant l’état d’urgence sanitaire. Pour 2022, la priorité a été donnée à la généralisation du déploiement du système d’information NATALI, composante du programme ANEF (Administration numérique pour les étrangers en France) et qui consiste en la dématérialisation du traitement des demandes d’accès à la nationalité par voie de décret afin de fluidifier le processus et de renforcer la prise en compte, centrale, de l’assimilation.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Présentation stratégique Programme n° 104 61 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1793,7 +1741,6 @@ Enfin, le programme 104 soutient le fonctionnement de la sous-direction de l’a
 ##### INDICATEUR 2.1 : Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Intégration et accès à la nationalité française Programme n° 104 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1812,7 +1759,6 @@ La mesure de l’efficience de la formation linguistique est réalisée depuis 2
 Suite à la mise en place d’un conseil et d’une orientation professionnels dans le cadre du CIR, un nouvel indicateur, visant à rendre compte de l’efficacité des dispositions prévues pour favoriser l’insertion professionnelle des étrangers primo-arrivants dans le cadre de leur parcours d’intégration républicaine, a été créé en 2020. En 2021, la répartition par genre est précisée.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Intégration et accès à la nationalité française Programme n° 104 63 -->
 
 #### INDICATEUR mission
 
@@ -1858,7 +1804,6 @@ En 2022, la stabilisation recherchée du taux d’atteinte du niveau A1 s’est 
 Sous-indicateur 2 : Après une baisse intervenue en 2021 compte tenu de la professionnalisation des audits conduite cette année-là ayant eu pour effet de moins bonnes notations, le taux de conformité des organismes audités a progressé de 6 points en 2022, dans le contexte de mise en place des nouveaux marchés qui doit permettre une amélioration progressive du taux de conformité. Il est prévu que le niveau antérieur (90  %) soit de nouveau atteint en 2024, et stabilisé en 2025.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1913,7 +1858,6 @@ Précisions méthodologiques
 Le taux de sortie positive en emploi ou en formation des bénéficiaires de la protection internationale (BPI) est établi sur les résultats de suivi de cohortes. Chaque cohorte est constituée de BPI ayant bénéficié d’un accompagnement vers l’emploi ou la formation professionnelle ou d’un accompagnement global.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Intégration et accès à la nationalité française Programme n° 104 65 -->
 
 Périmètre
 
@@ -1967,7 +1911,6 @@ Source des données
 Direction de l’intégration des étrangers et de l’accès à la nationalité via la remontée et le suivi des indicateurs du programme AGIR.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1988,7 +1931,6 @@ L’animation du réseau des sites d’instruction au niveau des plateformes int
 Dès lors que les décisions défavorables sont traitées au niveau local, tandis que les décisions favorables sont prononcées au niveau central et donnent lieu notamment à la reconstitution de l’état-civil du demandeur, il est apparu pertinent, en termes de performance, de distinguer les délais des décisions favorables et ceux de décisions défavorables. En effet, en présence d’un indicateur unique, une augmentation du taux de décisions favorables se traduira mécaniquement par une augmentation du délai constaté, sans que cela reflète nécessairement une perte d’efficience.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Intégration et accès à la nationalité française Programme n° 104 67 -->
 
 #### INDICATEUR
 
@@ -2032,7 +1974,6 @@ Ces indicateurs rendent compte du niveau de performance de la chaîne de traitem
 L’effet combiné de la dématérialisation (déploiement de NATALI), de la réingénierie des process et de l’augmentation des ratios d’efficience de certains partenaires permet d’envisager une réduction progressive des délais de traitement des décisions favorables en 2022 et l’atteinte de la cible définie pour 2023, dans la perspective d’une amélioration continue les deux années suivantes. La réduction des délais de traitement des décisions défavorables se poursuit et des mesures ont par ailleurs été prises pour réduire les délais de traitement des décisions défavorables.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2077,7 +2018,6 @@ L’effet combiné de la dématérialisation (déploiement de NATALI), de la ré
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Intégration et accès à la nationalité française Programme n° 104 69 -->
 
 <!-- tableau id=p069-t191 pages=69 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2128,7 +2068,6 @@ L’effet combiné de la dématérialisation (déploiement de NATALI), de la ré
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -2148,7 +2087,6 @@ L’effet combiné de la dématérialisation (déploiement de NATALI), de la ré
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 71 -->
 
 ### Dépenses pluriannuelles
 
@@ -2179,7 +2117,6 @@ L’effet combiné de la dématérialisation (déploiement de NATALI), de la ré
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -2207,7 +2144,6 @@ En 2022, les marchés de formations civique et linguistique ainsi que le marché
 La loi n° 2016-274 du 7 mars 2016 relative au droit des étrangers en France a institué le contrat d’intégration républicaine (CIR) en prévoyant une mise en œuvre progressive et une adaptation de ces dispositions à Mayotte à compter du 1er janvier 2018. La date de sa mise en œuvre a été repoussée au 1er janvier 2022 (article 240 de la loi de finances pour 2020).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 73 -->
 
 La prise en compte du contexte social et migratoire mahorais et les contraintes logistiques et budgétaires liées à l’insularité ont conduit à retenir un dispositif adapté comportant, depuis janvier 2022 :
 
@@ -2251,7 +2187,6 @@ En raison de la simultanéité de la fin de gestion de la programmation 2014-202
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLF 2023 -->
 
 #### ACTION (24,9 %)
 
@@ -2283,7 +2218,6 @@ L’appui aux territoires pour une meilleure prise en compte de cette politique 
 L’enveloppe dédiée aux projets portés par les collectivités permet de créer un effet levier pour dynamiser une coopération préexistante, ou créer de nouvelles actions communes. La dynamique initiée en 2020 dans le contexte de crise sanitaire se poursuit depuis lors grâce aux moyens reconduits et optimisés par la mise en place conjointe par la direction de l’intégration, de l’accueil et de la nationalité et la délégation interministérielle à l’accueil et à l’intégration des réfugiés des « territoires d’intégration », appellation sous laquelle sont regroupés désormais l’ensemble des projets menés avec les collectivités territoriales en faveur de l’intégration des étrangers primo-arrivants.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 75 -->
 
 Au-delà de ces orientations qui concernent l’ensemble des étrangers primo-arrivants, les réfugiés constituent une population particulièrement vulnérable, avec des besoins spécifiques auxquels il convient de répondre. Cela suppose d’accompagner de manière globale et rapide les réfugiés afin qu’ils accèdent aux dispositifs de droit commun et progressivement à l’autonomie (santé, logement, linguistique, formation, emploi, etc.).
 
@@ -2310,7 +2244,6 @@ Dans la continuité du cadre financier pluriannuel 2014-2020, cette nouvelle pro
 Dans le domaine de l’intégration, le FAMI 2021-2027 permettra le financement de l’accompagnement des primo-arrivants, au volet « migration légale et intégration » en faveur des protégés internationaux, pour des dépenses d’accompagnement vers le logement autonome et l’emploi ou la formation (associations, collectivités). Des projets d’accompagnement global et individualisé des réfugiés (AGIR) pourront également être cofinancés.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLF 2023 -->
 
 En raison de la simultanéité de la fin de gestion de la programmation 2014-2020 et du lancement de la programmation 2021-2027, les effets de ces deux procédures pourront se cumuler durant les années 2022 à 2025.
 
@@ -2352,7 +2285,6 @@ Plusieurs catégories d’usagers sont concernées par cette action dont notamme
 Au côté de la sous-direction de l’accès à la nationalité et des plateformes, la mise en œuvre de l’action mobilise les services préfectoraux, les consulats ainsi que le service central d’état civil du ministère de l’Europe et des Affaires étrangères.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 77 -->
 
 ##### Éléments de la dépense par nature
 
@@ -2396,7 +2328,6 @@ En France, priorité est donnée à l’intégration des personnes ayant obtenu 
 La France s’est engagée auprès du Haut-commissariat des Nations Unies pour les réfugiés (HCR) à accueillir 10 000 réfugiés réinstallés entre 2020 et 2021. Si, en raison du contexte sanitaire, cet objectif a été ramené à 5  000 réinstallés, cette politique est poursuivie en 2022. L’intégration des bénéficiaires de la protection internationale constitue un enjeu très spécifique pour ce public majoritairement non francophone, souvent vulnérable car issu de zones en guerre (Afghanistan, Syrie, Libye, ...) et ayant un niveau de qualification inférieur au niveau moyen des étrangers primo-arrivants. Malgré ces fragilités, les bénéficiaires de la protection internationale font preuve d’une grande capacité d’intégration en France.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLF 2023 -->
 
 Les crédits de l’action 15 « Accompagnement des réfugiés » soutiennent les mesures d’accompagnement vers l’intégration, principalement à travers des dispositifs d’hébergement destinés aux bénéficiaires de la protection internationale. Ces mesures s’inscrivent dans les objectifs du plan d’action « Garantir le droit d’asile, mieux maîtriser les flux migratoires » du 12 juillet 2017 et ceux de la stratégie nationale pour l’accueil et l’intégration des réfugiés présentés lors du C2I du 5 juin 2018 afin d’accueillir, héberger et accompagner les réfugiés les plus vulnérables.
 
@@ -2426,7 +2357,6 @@ En raison de la simultanéité de la fin de gestion de la programmation 2014-202
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 79 -->
 
 #### ACTION (2,1 %)
 
@@ -2478,7 +2408,6 @@ Pour faciliter la transformation des foyers en résidences sociales et favoriser
 - équiper certains logements en mobilier adapté aux personnes âgées de plus de 60 ans.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLF 2023 -->
 
 Le PLF 2023 prévoit une augmentation significative des crédits du P104 au titre de cette action, visant à mieux concourir à la mise en œuvre du plan de traitement des FTM et l’accompagnement de leurs résidents.
 
@@ -2493,7 +2422,6 @@ Le PLF 2023 prévoit une augmentation significative des crédits du P104 au titr
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 81 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2537,7 +2465,6 @@ Par ailleurs, 8 M€ sont versés à l’OFII sur l’action 12 au titre de la 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p082-t140 pages=82 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2561,7 +2488,6 @@ Le plafond d’emploi de l’OFII va augmenter de +9 ETPT par rapport à la LFI
 Cette évolution correspond à la montée en puissance de la généralisation du rendez-vous santé (RVS) dont l’expérimentation a débuté en 2022.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Opérateurs Programme n° 104 83 -->
 
 ## Opérateurs
 
@@ -2592,7 +2518,6 @@ Ainsi :
 - s’agissant de l’aide au retour et à la réinsertion, les objectifs de l’opérateur ont été réévalués dans le contexte de la crise sanitaire pour s’établir à 6 000 retours volontaires en 2022 dont 30 % de ressortissants issus de pays soumis à visa, hors Kosovo. L’OFII a renforcé la mise en place d’actions de coopérations avec ses homologues européens dans le but de contribuer à une harmonisation des politiques de retour et d’identifier de nouvelles modalités d’intervention pour les représentations de l’OFII à l’étranger.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Intégration et accès à la nationalité française Programme n° 104 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2617,7 +2542,6 @@ L’année 2022 a permis de continuer l’expérimentation du rendez-vous santé
 Enfin, l’OFII continuera à participer activement à l’accueil de la population étrangère issue de la crise ukrainienne, notamment par la dispense de formations linguistiques dédiées à destination des bénéficiaires de la protection temporaire.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Intégration et accès à la nationalité française Opérateurs Programme n° 104 85 -->
 
 <!-- tableau id=p085-t150 pages=85 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2659,7 +2583,6 @@ Le tableau de financement au titre de l’année 2022 et le BI 2022 présentent 
 - Le transfert prévu au titre du P303 est traité en compte de tiers dans le budget de l’établissement ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Intégration et accès à la nationalité française Programme n° 104 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

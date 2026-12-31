@@ -98,7 +98,6 @@ La masse des crédits et de reports de fonds de concours rattachés à la missio
 La soutenabilité du titre 2 du programme 217 - Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer était incertaine dès le début de l’exécution. Elle n’a été acquise que par la baisse de la contribution du programme au CAS Pensions. Sans cette mesure, le montant des dépenses de personnel aurait excédé le montant des crédits de cette nature votés en LFI ou rattachés par la voie des fonds de concours. Dans ce contexte tendu, le ministère a pourtant procédé à davantage de recrutements (dont 42 ouvriers des parcs et ateliers) pour compenser un nombre de départs en retraite plus important que celui attendu. Enfin, il n’a pas retenu la possibilité de moduler le montant de ses enveloppes de crédits dédiées au financement des mesures catégorielles et de restructuration.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 5 -->
 
 Les dépenses fiscales sont en diminution et représentent 22 % des crédits votés de la mission. Toutefois, l’estimation de leur montant lors du PLF est peu fiable, et était globalement sous-évaluée en 2013. Enfin, la Cour souligne à nouveau que 25% de ces dépenses sont sans lien ou en contradiction avec les objectifs de la mission.
 
@@ -115,7 +114,6 @@ Deux irrégularités qui concernent le programme 203 - Infrastructures et servic
 a. La qualité de la programmation n’est toujours pas satisfaisante au regard des principes d’universalité et de sincérité budgétaire. Les documents de programmation budgétaire du programme 203 ne font apparaître ni la totalité des engagements annuels et pluriannuels pris par l’AFITF, ni la répartition des engagements pris par l’AFITF pour le compte de l’État et pour son propre compte.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 b. Le programme a versé une subvention de 5 M€, non prévue en
 
@@ -134,7 +132,6 @@ Au regard de ces observations, la Cour porte de nouveau une appréciation d’en
 -la soutenabilité des dépenses de la mission est fragilisée par le niveau élevé et croissant des restes à payer de l’AFITF, le peu de visibilité sur les recettes de cet établissement pour 2014 et les années suivantes ;
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 7 -->
 
 -concernant la régularité de l’exécution budgétaire, les modalités de suivi de certains fonds de concours ne permettent pas de s’assurer de la sincérité des reports.
 
@@ -147,12 +144,10 @@ La Cour avait formulé en 2012 deux recommandations et maintenu six recommandati
 Par ailleurs la Cour recommande :
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 \8.  D’utiliser tous les leviers disponibles pour maîtriser l’exécution de la masse salariale.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 9 -->
 
 # Introduction et présentation de la mission
 
@@ -167,7 +162,6 @@ Les programmes de la mission sont les suivants :
 La création des ministères de l’Écologie, du développement durable et de l’énergie (MEDDE) et de l’Égalité des territoires et du logement (METL) en 2012 s’est accompagnée dans le projet de loi de finance 2013 d’un ajustement du périmètre de la mission aux nouvelles attributions ministérielles. Aussi, à compter de 2013, le programme 207 - Sécurité et circulation routières, précédemment rattaché à la mission EDAD, est rattaché à la mission Sécurité. Les politiques d’urbanisme portées par le programme 113 - Urbanisme, paysages, eau et biodiversité relèvent à présent du programme 135 - Urbanisme, territoires et amélioration de l’habitat de la mission Égalité des territoires, ville et logement. Avec le rattachement de la politique de la pêche au MEDDE, le programme 205 - Sécurité et affaires maritimes devient en 2013 Sécurité et affaires maritimes, pêche et aquaculture, avec l’intégration du programme d’une nouvelle action « Gestion durable des pêches et de l’aquaculture ». Le programme support 217 - Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer est adapté : il ne porte plus en LFI les moyens en personnels du METL (qui sont néanmoins transférés en gestion à la mission EDAD) ; une partie des moyens en personnel œuvrant pour la sécurité routière a été rattachée à la mission Sécurité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 2 - Les masses budgétaires en jeu
 
@@ -192,7 +186,6 @@ En loi de finances initiale, les crédits de la mission ont diminué de - 12,86 
 Concernant les crédits ouverts en AE, les mouvements doivent être analysés hors programme 203 - Infrastructures et services de transports, dont les importants rattachements de fonds de concours masquent la tendance réelle. Ainsi, les crédits de la mission (hors titre 2 et hors programme 203) connaissent une baisse entre 2012 et 2013 d’apparence très forte en AE (- 24,57 %). Toutefois, si l’effet lié à l’abondement exceptionnel fin 2012 de 542 M€ du programme 217 - Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer pour la prise à bail d’un nouvel immeuble à la Défense, est neutralisé, la baisse en AE s’établit à - 4,95 %.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 11 -->
 
 Hors titre 2, la situation est cependant contrastée selon les programmes :
 
@@ -205,7 +198,6 @@ Hors titre 2, la situation est cependant contrastée selon les programmes :
 - les autres programmes connaissent tous une baisse de leurs ressources en LFI et en crédits ouverts en AE et en CP (excepté le programme 217 - Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer qui connait une stabilisation de ses CP en LFI). Ces baisses ne sont pas toutes d’égale importance. Après une hausse importante entre 2011 et 2012 de ses crédits, le programme 159 - Information géographique et cartographique connait plus une quasi-stabilité qu’une réelle baisse. Le programme 113 - Paysages, eau et biodiversité voit ses ressources diminuer en raison du changement de périmètre de sa mission. Le programme 217 - Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer affiche une baisse importante en crédits ouverts en AE (- 66,80 %) mais qui est nettement modérée si l’effet des engagements liés aux projets immobiliers de 2012 sont neutralisés (-8,76 %). Le programme 181 - Prévention des risques connait une baisse des ressources liée notamment à la baisse de la subvention à l’ADEME et à la prise en charge de diverses actions sur le fonds de prévention des risques naturels majeurs.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’ensemble des reports est conforme à l’article 15 de la LOLF.
 
@@ -222,7 +214,6 @@ Les crédits de la mission EDAD sont concentrés essentiellement sur le programm
 Le programme 203 a des caractéristiques particulières. Hors titre 2, il mobilise 65,90 % des AE ouvertes en loi de finances initiale (66,36 % en CP) et 83,47 % des AE disponibles (72,93 % en CP). Cette part est relativement stable entre 2012 et 2013, eu égard à l’importance de la part des concours financiers à RFF dans le volume des crédits initiaux. La part du programme s’est encore accrue en exécution en AE du fait de l’engagement du contrat de partenariat de la liaison autoroutière L2 à Marseille. Compte tenu de la nature des dépenses, destinées majoritairement à des investissements pluriannuels, les reports sont très importants : les reports hors crédits budgétaires et les ouvertures en fonds de concours et attributions de produits représentent 152,37 % des crédits de la LFI en AE et 42,89 % en CP.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 13 -->
 
 Les investissements pluriannuels de ce programme ont un effet structurant pour la mission :
 
@@ -243,7 +234,6 @@ La mission a connu les évolutions de périmètre suivantes :
 -les dépenses du programme 113 - Paysages, eau et biodiversité relatives à l’urbanisme, l’aménagement, aux sites et à la planification ont été prises en compte par le programme 135 - Urbanisme, territoires et amélioration de l’habitat de la mission Égalité des territoires, logement et ville ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 -le transfert à Voies navigables de France (VNF) des services de la navigation et la compensation de la taxe sur les salaires de VNF.
 
@@ -256,7 +246,6 @@ Outre l’intégration de la nouvelle action liée à la gestion durable des pê
 En 2012, le programme 174 - Énergie, climat et après-mines avait consenti une avance à l’ASP au titre du bonus-malus automobile, qui avait fait l’objet d’un remboursement en fin d’exercice, suivi d’une annulation partielle. En 2013, l’abondement de la trésorerie de l’ASP en charge du paiement des bonus du dispositif, prévue en LFI à hauteur de 50 M€, a été majoré de 30 M€ en fin d’année par une levée de réserve. Cette augmentation n’avait pas été budgétisée.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 15 -->
 
 La programmation 2013 du programme 203 - Infrastructures et services de transports a pris en compte, par transfert en base de crédits de titre 2 en crédits de titre 3 du programme 217 au programme 203, le transfert à Voies navigables de France (VNF), à compter du 1er janvier 2013, des services de navigation de l’État jusqu’alors mis à disposition de l’établissement. Le programme a transféré 4,60 M€ en AE=CP pour le remboursement de la masse salariale des grands ports maritimes d’outre-mer sans débasage symétrique du programme 217 - Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer. En outre, afin de contribuer à la couverture en AE du financement des aides à l’ostréiculture, le programme a effectué un virement en AE de 3,88 M€ vers le programme 205 - Sécurité et affaires maritimes, pêche et aquaculture évoqué supra. Enfin, hors fonds de concours, les principales inflexions de la programmation concernent des diminutions de la subvention à l’AFITF (697 M€ en 2013 contre 1 030 M€ en 2012), des concours RFF, des tarifs sociaux SNCF et des aides aux transports combinés.
 
@@ -271,7 +260,6 @@ Bien que les programmes aient des dispositifs, hors contrats de type partenariat
 La mission est confrontée à des risques contentieux non négligeables. Ainsi, le programme 203 - Infrastructures et services de transports a dû assurer le règlement du contentieux des services régionaux de voyageurs dans la région Nord-Pas-de-Calais (3 M€), alors qu’il n’était pas budgétisé. De plus, lorsque la décision de justice est rendue en première instance, certains programmes ne procèdent pas immédiatement au versement des sommes auxquelles ils sont condamnés.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le paiement trop tardif des condamnations engendre une accumulation d’intérêts de retard. Afin d’éviter la répétition de tels dysfonctionnements, les responsables de programmes concernés par des contentieux devraient effectuer un recensement exhaustif des contentieux pour lesquels une décision de justice a été rendue mais non exécutée, des contentieux en cours et probables, et s’attacher à régler les sommes dues dans les délais.
 
@@ -288,7 +276,6 @@ L’exécution 2013 a été marquée dès le mois de février par un surgel de l
 La mission a été le contributeur principal à l’effort d’annulation hors titre 2 inscrit dans le décret d’avance, à hauteur de 62,5 % en AE et de 34,4 % en CP. Hors titre 2, les crédits annulés par le décret d’avance, la LFR, et les différents transferts et virements en gestion (hors intra mission) s’élèvent à 650,42 M€ en AE et 598,52 M€ en CP soit 10,58 % en AE et 9,74 % en CP de la LFI. Ce sont les programmes 203 - Infrastructures et services de transports et 181 - Prévention des risques qui ont été les plus affectés. Le programme 203 a assumé 66,55 % des annulations d’AE et 73,26 % des annulations de CP de la mission, représentant presque 11 % de sa LFI. Proportionnellement, le programme 181 a été le plus affecté,  avec des annulations correspondant à 18,65 % des AE et 9,43 % des CP.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 17 -->
 
 Les ouvertures de crédits sont intervenues presque exclusivement sur le titre 2. En effet, 8,9 M€ de crédits de titre 2 ont été ouverts par le décret d’avance sur le programme 217 - Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de la mer. Même si cet abondement reste relativement faible au regard des crédits totaux du programme en titre 2 (0,4 % de la LFI), les ouvertures de crédits par décret d’avance sur le titre 2 sur ce programme sont récurrentes depuis trois ans (17,6 M€ en 2011, 19,7 M€ en 2012, 8,9 M€ en 2013).
 
@@ -299,7 +286,6 @@ La mise en réserve initiale s’élève, hors titre 2, à 329,88 M€ en AE et 
 La mise en réserve a pesé plus lourdement que les années précédentes. En effet l’effort a été accru dès le début d’année avec la mise en place d’un surgel, qui a augmenté de 80,45 % la mise en réserve en AE (portée à 595,28 M€) et de 78,75 % celle des CP (portée à 589,05 M€). En outre, peu de crédits ont fait l’objet d’une libération (7,08 % en AE et 6,23 % en CP). Pour la mission, la réserve annulée ou restant gelée représente environ 9 % de la LFI. L’effort est inégalement réparti, la réserve annulée et restant gelée représente jusqu’à 18,19 % de la LFI en AE et 12,66 % en CP pour le programme 181 - Prévention des risques, environ 11 % en AE et CP pour les programmes 203 - Infrastructures et services de transports et 113 - Paysages, eau et biodiversité alors qu’elle est inférieure à 3 % pour les programmes 170 - Météorologie, 174 - Énergie, climat et après-mines et 159 - Information géographique et cartographique.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La réserve hors titre 2 des programmes 113 - Paysages, eau et biodiversité, 159 - Information géographique et cartographique, 170 - Météorologie et 181 - Prévention des risques a été annulée à hauteur de 92,92 % en AE et 94,77 % en CP (595,28 M€ en AE et 589,04 M€ en CP). Le programme 217 - Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer a été épargné de tout surgel afin de garantir sa soutenabilité budgétaire. Néanmoins, l’intégralité des AE mis en réserve a fait l’objet d’une annulation, tandis que les CP ont été annulés partiellement, (6 M€ libérés afin de permettre au programme de ne pas accroître le montant du report de charges). L’intégralité des crédits des subventions pour charges de service public mis en réserve a été annulée pour ces programmes (IGN, Météo France, ADEME, ONC, ONCFS, etc.).
 
@@ -312,7 +298,6 @@ Concernant le programme 174 - Énergie, climat et après-mines, la réserve de p
 Seul le programme 181 - Prévention des risques a mis en œuvre une unique mesure de fongibilité asymétrique en ce qui concerne l’Autorité de sûreté nucléaire (ASN). L’ASN bénéficie de la mise à disposition d’agents d’établissements publics qui s’effectue contre remboursement. Les crédits correspondants sont budgétés sur le titre 2 du programme 181 mais exécutés en gestion sur le titre 3, ce qui explique le mouvement de fongibilité asymétrique d’un montant de 8 M€. Comme la Cour l’avait précédemment fait remarquer, la sincérité de la programmation voudrait que les crédits soient inscrits en titre 3 dès la programmation budgétaire.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 19 -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -331,7 +316,6 @@ Les crédits de personnel et les emplois des deux missions sont regroupés en ge
 [^1]: 1 Ce programme ne porte que les moyens en crédits et en personnels qui étaient supportés par le programme support 217 avant que n’intervienne la nouvelle répartition des compétences entre le MEDDE et le METL. 2 Personnels œuvrant pour le programme 190 – Recherche dans les domaines de l’énergie, du développement et de l’aménagement durable.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 (ACNUSA), certains personnels œuvrant dans les secteurs du transport aérien, ainsi que des personnels transférés aux collectivités territoriales.
 
@@ -356,7 +340,6 @@ Le schéma d’emploi et de recrutement ministériel (SERM) prévoit la suppress
 Cette légère sur-exécution s’explique par des flux sortants plus importants (3 410 ETP) que ceux initialement estimés (3 130 ETP). En effet, ce sont les hypothèses basses de départs pour retraite et pour mobilité interministérielle qui ont servi à la construction du SERM, afin de garantir son exécution dans le respect de la norme définie, contrairement à ce qui s'était produit lors de la gestion 2012.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 21 -->
 
 La connaissance des départs supplémentaires s’est affinée progressivement en cours de gestion. Pour les compenser, le MEDDE a pu compter sur un nombre plus important de réintégrations d’agents (après disponibilité, congé parental, congé longue durée pour maladie, etc. : 836 ETP réalisés contre 663 prévus) et a recouru à davantage de recrutements, en mobilité interministérielle (398 ETP réalisés, 317 prévus) et en recrutement externe (801 ETP réalisés, 793 prévus).
 
@@ -383,7 +366,6 @@ Le CBCM a estimé à cette occasion une insuffisance de crédits de titre 2 de 2
 [^3]: 3 Référé de la Cour des comptes n° 68139 du 24 octobre 2013.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Cette insuffisance prévisionnelle de crédits a entraîné le dégel d’une partie de la réserve de précaution (11,4 M€), une ouverture de crédits sur le titre 2 hors CAS par décret d’avance (8,92 M€) et la mise à disposition de 26,7 M€ d’économies de constatation générées par la diminution du taux employeur au CAS Pensions de 30 points intervenue en décembre.
 
@@ -400,7 +382,6 @@ Dans un contexte de tension sur le titre 2, connu dès le début de gestion, le 
 [^4]: 4 Le MEDDE et le METL indiquent : 11,3 M€ de dépenses non budgétisées ; 6,1 M€ d’écart entre budgétisation et dépenses ; 6,25 M€ de « facteurs techniques ». 5 Reports de charges de 2012 non compensés par des ressources, sous-estimation des facteurs d’évolution de la masse salariale (solde du GVT, montant de certaines indemnités, débasages supérieurs à la réalité de l’exécution, impact du schéma d’emploi).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 23 -->
 
 -il a consommé quasi intégralement l’enveloppe pour mesures catégorielles (18 M€) et l’enveloppe des mesures d’accompagnement des restructurations (6 M€).
 
@@ -423,7 +404,6 @@ La loi n° 2009-1291 du 26 octobre 2009 impose un décret en Conseil d’État p
 [^6]: 6 Les conseils généraux de la Martinique et de la Guadeloupe refusent systématiquement de contribuer au fonds de concours.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### B - Les autres dépenses de fonctionnement
 
@@ -444,7 +424,6 @@ Les crédits votés de titre 6 représentaient en 2013 4,45 Md€ en AE et 4,38 
 En raison du large champ couvert par la mission, la nature des dispositifs d’intervention est très diverse. Toutefois, trois mesures concentrent 85 % des crédits d’intervention initiaux : les subventions à l’AFITF (697,61 M€ soit 16 % des AE) et à RFF (2,53 Md€ soit 57 % des AE) sur le programme 203, et les dispositifs sociaux en faveur des mineurs sur le programme 174 (prestations de l’ANGDM (513 M€) et de la CANSSM (28,1 M€), soit 12 % des AE).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 25 -->
 
 #### 1- Des dépenses d’intervention en baisse et peu flexibles
 
@@ -457,7 +436,6 @@ Le soutien au transport combiné ferroviaire fait l’objet depuis 2011 de repor
 Par ailleurs, la sous-action dédiée aux grands ports maritimes a versé une subvention de 5 M€ en AE=CP, non prévue en LFI 2013, à un organisme d’assurance au titre d’une contribution au dispositif de cessation anticipée d’activité du compartiment « manutention » prévu par l’annexe 3 de la convention collective nationale unifiée (CCNU) « Ports et manutention ». Un protocole d’accord, signé en novembre 2013 entre l’État, l’UNIM et la société gestionnaire du fonds, prévoit un engagement forfaitaire de l’État de 50 M€ sur 10 ans. Le CBCM, à qui le protocole n’avait pas été préalablement soumis pour visa, a visé la décision attributive de subvention pour 2013.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Sur le programme 205 - Sécurité et affaires maritimes, pêche et aquaculture, la subvention au titre du complément de retraite de la Compagnie générale maritime et financière, est en décroissance depuis 2007 (de 15,01 M€ en 2007 à 12,86 M€ en 2013, soit - 14 % sur la période). En effet, le dispositif ne compte aucun nouvel ayant-droit direct hormis les éventuels bénéficiaires de pensions de réversion.
 
@@ -474,7 +452,6 @@ Sur le programme 181 - Prévention des risques, l’évolution des dépenses d�
 Le financement par l’État des mesures foncières décidées dans le cadre des PPRT a évolué de la manière suivante :
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 27 -->
 
 <!-- tableau id=p027-t192 pages=27 -->
 - **Titre** : Programmation et exécution des dépenses de titre 6 pour les PPRT
@@ -499,7 +476,6 @@ Sur le programme 174 – Énergie, climat et après-mines, les dépenses d’int
 [^7]: 7 Risques naturels, prévention des inondations, plan grands fleuves et après-mine. 8 En moyenne de 6 % par an entre 2008 et 2011, pour un montant total de 141,03 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Enfin, le programme a porté cette année une nouvelle dépense de 80 M€ (50 M€ prévus en LFI exonérés de mise en réserve, et 30 M€ provenant du dégel de la réserve de précaution) au titre du dispositif de bonus-malus écologique porté par le CAS Aide à l’acquisition de véhicules propres, afin de contribuer à l’équilibre budgétaire du dispositif. En 2012, le programme avait d’ores et déjà supporté en titre 6 une avance de trésorerie de 74,99 M€ faite à l’ASP destinée à la reprise des paiements sur le bonus écologique.
 
@@ -520,7 +496,6 @@ Cette baisse ne correspond pas à des économies pérennes :
 [^9]: 9 100 M€ non versés à l’AFITF en 2013 et 173 M€ des autoroutes ferroviaires.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 29 -->
 
 ### D - Les dépenses d’investissement
 
@@ -537,7 +512,6 @@ Les dépenses d’investissement exécutées par le programme 203 - Infrastructu
 Les ressources des dépenses d’investissement exécutées au programme 203 - Infrastructures et services de transports sont minoritairement issues de crédits votés en LFI. Elles ne représentent que 17 % des CP de titre 5 exécutés et sont complétées par des crédits de fonds de concours10, issus principalement de l’AFITF et, dans une moindre mesure, des collectivités territoriales.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Ce mode de financement, finalement peu dépendant des ressources de la LFI, a permis de préserver globalement le volume de dépenses d’investissement allouées au mode routier et de neutraliser l’incidence des mesures d’annulation et de régulation en gestion.  Cette évolution masque la crise de ressources en 2013 du principal financeur de ces crédits – l’AFITF – qui a été affecté par l’absence de produit de l’écotaxe poids lourds et par la minoration en gestion de la subvention versée par le budget général à l’Agence.
 
@@ -546,7 +520,6 @@ Les opérations de développement des infrastructures routières représentent 1
 Malgré la stabilité du niveau des engagements en 2013, la consommation des crédits de paiement destinés à l’entretien routier est globalement en retrait de 25,46 M€, avec des évolutions nuancées selon la 10 À hauteur de 1 943,90 M€ en AE et de 1 521,74 M€ en CP. Les dépenses de l’AFITF rattachées par voie de fonds de concours au budget général s’élèvent à 1 176 M€ en CP en 2013.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 31 -->
 
 destination de la dépense. Si les dépenses en matière d’entretien préventif des chaussées et de régénération sont en nette hausse (respectivement + 24 % et + 17 % en CP), les dépenses d’investissement affectées à la mise en sécurité des tunnels sont en baisse de 25 % en 2013.
 
@@ -563,7 +536,6 @@ Le financement de deux partenariats public-privé du programme 203 repose sur l�
 La décision de « suspension » de l’écotaxe poids lourds a mis sous tension la capacité de financement de l’AFITF en 2013 et hypothèque la soutenabilité de sa trajectoire financière à partir de 2014.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le projet a été engagé à hauteur de 823 M€ en 2011, correspondant à l’intégralité des loyers d’investissement TTC courants sur la période d’exécution (13 ans et 3 mois). Le montant total des loyers s’élève à 3 247 M€, payés par l’État et financés par voie de fonds de concours par l’AFITF qui est affectataire du produit de l’écotaxe. Jusqu’à la décision de « suspension », et avant le constat de difficultés techniques dans le système, le contrat prévoyait les premiers paiements en 2013 ; aucun paiement n’a été constaté en 2013, hormis un versement de 0,04 M€ correspondant au paiement d’une garantie bancaire. La décision de « suspension » du contrat de partenariat relatif à la mise en œuvre de l’écotaxe poids lourds est de nature à faire courir un sérieux risque contentieux et financier à l’État si les discussions en cours avec le partenaire privé conduisent soit à une renégociation des stipulations contractuelles, soit à une résiliation du contrat.
 
@@ -578,7 +550,6 @@ Une compensation budgétaire du manque à gagner de l’écotaxe poids lourds, t
 [^11]: 11 Eu égard au poids des concours de l’État à RFF au sein du programme 203, le mouvement de fongibilité de crédits hors titre 2 au profit des transferts à l’AFITF se fait, pour l’essentiel, au détriment de ces concours à RFF.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 33 -->
 
 ### E - Les opérateurs
 
@@ -607,7 +578,6 @@ encore appliquées aussi strictement
 Les subventions pour charges de service public versées à l’ensemble des opérateurs de la mission s’élèvent à 864,92 M€ (+ 30,5 %), en ce compris l’incidence du transfert à VNF de 4 076 ETPT
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 (199 M€ selon le responsable de programme). Hors cette mesure, les SCSP totales de la mission augmentent de + 0,5 % en 2013.
 
@@ -628,7 +598,6 @@ contraignants pour la plupart des opérateurs
 14 opérateurs de la mission EDAD perçoivent des impôts et taxes affectés, pour un total cumulé de 3,7 Md€ (36 % des taxes affectées à l’ensemble des opérateurs de l’État), très supérieur aux subventions versées par l’État. Huit d’entre eux ne perçoivent aucune ressource budgétaire de l’État, la totalité de leurs ressources étant constituées de ressources affectées : les six agences de l’eau, l’ONEMA et l’EPSF.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 35 -->
 
 Le jeu du plafonnement des taxes et impôts affectés a généré une ressource pour l’État limitée à 4,8 M€, le plafonnement étant en 2013 encore peu contraignant. Seules les recettes de taxes de l’EPSF, de VNF et du CELRL ont dépassé les plafonds et donné lieu à reversement.
 
@@ -645,7 +614,6 @@ Le plafonnement à 610 M€ de la part reversée à l’AFITF de la taxe d’am�
 Les opérateurs de la mission EDAD sont globalement bien associés à la stratégie de performance. Certains opérateurs ne contribuent cependant à aucun indicateur de leurs programmes de rattachement : c’est notamment le cas de l’ANDRA, l’établissement du marais poitevin, l’ENPC, l’ENTPE, et l’INERIS. L’INERIS, pour sa part, contribue cependant à l’objectif n° 112 du programme 190 - Recherche dans les domaines de l'énergie, du développement et de l'aménagement durables de la mission Recherche et enseignement supérieur. A contrario, deux programmes, dont les crédits sont exclusivement destinés aux opérateurs qui en portent les actions, intègrent parfaitement les opérateurs dans leur stratégie de performance. L’IGN (programme 159) et Météo France (programme 170) renseignent la plus grande partie des indicateurs de performance de leur programme. Les indicateurs sont également déclinés dans les contrats d'objectifs et de performance des établissements.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Rares sont les opérateurs qui ne sont pas dotés de contrat d’objectifs et de performance : l’AFITF (s’agissant d’un opérateur transparent, instrument financier, le ministère n’a pas jugé utile de doter l’AFITF d’un COP), l’ANGDM (un COP couvrira la période 2014-2016), ainsi que l’ENSM et l’établissement du marais poitevin qui, de création plus récente, n’en sont pas encore pourvus.
 
@@ -658,7 +626,6 @@ Les ressources affectées de l’établissement demeurent encore insuffisantes p
 [^12]: 12 Programme 190, objectif n° 1 : Développer l’excellence des instituts de recherche au niveau européen et international et assurer l’efficience de la recherche.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 37 -->
 
 a) Des ressources globalement en baisse et affectées par la
 
@@ -695,7 +662,6 @@ Les trois décisions modificatives en cours d’exercice 2013 ont ajusté la tra
 [^13]: 13 L’évaluation initiale du produit brut de l’écotaxe poids lourds en budget prévisionnel était fondée sur une mise en application pendant trois mois en 2013. La DM2, adoptée le 4 juillet 2013, ramenait le produit brut attendu à 76 M€ correspondant à un mois de mise en œuvre.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t258 pages=38 -->
 - **Titre** : Compte de résultat simplifié de l’AFITF 2012 – BP 2013 – 2013
@@ -724,7 +690,6 @@ Le volume d’engagements nouveaux pris en 2013 excède de 779 M€ le volume de
 [^14]: 14 La baisse du niveau des engagements 2013 par rapport à 2012 est principalement technique, en raison de l’engagement du projet du contournement ferroviaire de Nîmes et Montpellier en 2012 à hauteur de 2 376 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 39 -->
 
 Les restes à payer à fin 2013 s’établissent à 16,43 Md€. Depuis la création de l’AFITF en 2005, les restes à payer sont en croissance annuelle moyenne de 28 %.
 
@@ -753,7 +718,6 @@ de la trajectoire 2015-2017 de l’AFITF
 Le budget prévisionnel initial 2014 de l’établissement reflète une très nette modération et une sélectivité des engagements nouveaux
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 (597 M€), qui devraient permettre de réduire le niveau des restes à payer de 1,17 Md€. Les paiements resteraient cependant à un niveau élevé (1 765 M€), traduisant la rigidité des engagements antérieurs de l’AFITF.
 
@@ -772,7 +736,6 @@ L’AFITF est également un outil de débudgétisation massive, dont les engagem
 Le recours à la technique des fonds de concours pour abonder les ressources du programme 203 - Infrastructures et services de transports en gestion paraît en outre excessif et dilue la portée de l’autorisation parlementaire : 83 % des crédits d’investissement consommés sur le programme 203 ne sont pas issus de crédits votés.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 41 -->
 
 L’ampleur du recours à cette technique permet au ministère de disposer d’une masse de crédits de fonds de concours qui est reportable de droit et sans limite, et qui échappe, au moins directement, aux mesures de pilotage de la dépense publique en gestion.
 
@@ -791,7 +754,6 @@ En 2013, toutes les dépenses fiscales existantes ont été reconduites, et une 
 [^15]: 15 TICPE : taxe intérieure de consommation pour les produits énergétiques.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 403 M€ par rapport à l’exercice précédent. Les dépenses fiscales représentent 22 % des crédits de la mission votés en 2013.
 
@@ -810,7 +772,6 @@ Les évaluations a priori des dépenses fiscales dans le projet de loi de financ
 En 2013, les écarts cumulés s’élèvent en valeur absolue à 341 M€, soit 22 % de la prévision initiale, entre les dépenses fiscales prévues dans les documents budgétaires annexés au PLF, et leur mise à jour en annexe du PLF 2014. Il s’agit dans la majorité des cas d’une sous-estimation de la dépense fiscale au PLF, qui conduit à une dépense supplémentaire de 333 M€ (selon les estimations figurant au PLF 2014). Ces écarts sont à peine moins importants que ceux constatés en 2012. Les ajustements portent sur quelques dépenses, pour des montants importants :
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 43 -->
 
 -remboursement d’une fraction de taxe intérieure de consommation sur le gazole vu supra : + 50 M€, la modulation par les collectivités n’ayant pas été prise en compte dans l’évaluation du PLF 2013 ;
 
@@ -827,7 +788,6 @@ Omission de nouvelles dispositions réglementaires, changement de références, 
 Quatre dépenses fiscales principales du programme 203 - Infrastructures et services de transports sont des remboursements ou des taux réduits de taxe intérieure de consommation sur les produits énergétiques pour des véhicules utilisant de l’essence ou du gazole, pour le transport routier (380 M€ en 2013), les taxis (21 M€ en 2013), les véhicules à l’arrêt du secteur du BTP, certains aéronefs et le transport en commun de voyageurs (40 M€ en 2013). Ces mesures sectorielles attribuent un avantage fiscal à certains acteurs économiques (transport routier, taxis et BTP), mais n’ont pas de liens directs avec les objectifs du programme 203. En outre, les avantages fiscaux en faveur du transport routier et des taxis sont en contradiction avec l’objectif n°4 du programme, « développer la part des modes alternatifs à la route dans les déplacements des personnes et le transport de marchandises ». L’ensemble de ces mesures vont par ailleurs à l’encontre des objectifs environnementaux portés notamment par le programme 174 - Énergie et après-mines en matière d’énergie (réduction de la consommation énergétique, développement des énergies renouvelables, amélioration de la qualité de l’air) et issus du Grenelle de l’environnement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le coût total de ces quatre dépenses fiscales, dont les objectifs sont sans lien ou en contradiction avec des objectifs des programmes de la mission, est de 464 M€, soit 25 % des dépenses fiscales de la mission.
 
@@ -842,7 +802,6 @@ De même, sur le programme 174, plusieurs mesures de réduction de taxe intérie
 -La qualité de la programmation n’est toujours pas satisfaisante au regard des principes d’universalité et de sincérité budgétaires. Les documents de programmation budgétaire ne font toujours pas apparaître la totalité des engagements annuels et pluriannuels pris par l’AFITF. Il est également impossible de distinguer au niveau de la programmation les engagements pris par l’AFITF pour le compte de l’État  et les engagements pris par l’agence pour son propre compte. Les deux sont votés par le conseil d’administration de l’agence, mais seuls les premiers relèvent du budget de l’État en gestion.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 45 -->
 
 -La subvention de 5 M€ en AE=CP supportée par la sous-action dédiée aux grands ports maritimes et versée au titre de la contribution financière forfaitaire de l’État au dispositif de cessation anticipée d’activité du compartiment « manutention » a fait l’objet d’un engagement de la dépense contraire à la LOLF : le protocole d’accord précité prévoit un financement du dispositif de 50 M€ versé en tranches annuelles sur 10 années. Le programme 203 aurait donc dû engager les 50 M€ à la signature du protocole en 2013 et verser les CP correspondants aux tranches annuelles (5 M€ par an).
 
@@ -857,7 +816,6 @@ Par ailleurs, certaines pratiques budgétaires, sans être considérées comme i
 En effet, tous les programmes suivent les dépenses afférentes aux fonds de concours sur des outils bureautiques ou sur un système d'information particulier, pour le programme 203 - Infrastructures et services de transports (SAFIR 3, qui gère l’investissement routier depuis le milieu des années 1970, assure le suivi des fonds de concours relevant de l’action 01 - Développement des infrastructures routières). La reconstitution de la dépense opérée en fin d’année par les services reste de ce fait peu précise. Ainsi, Safir 3 établit le lien avec Chorus sur les tranches fonctionnelles : toute dépense qui n’est pas saisie sur une tranche fonctionnelle sur l’action 01, ne sera pas considérée comme une dépense sur fonds de concours et de facto pourra conduire à des remboursements indus. L’État risque ainsi de consommer des crédits budgétaires au-delà des rattachements ou d’avoir à reverser indûment une partie du montant du fonds à la partie versante.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Même si ce suivi hors du SIFE reste encore nécessaire pour assurer
 
@@ -868,7 +826,6 @@ Sans constituer une irrégularité formelle au regard de l’article 17 de la LO
 - Sur le programme 174, 80 M€ versés à l’Agence de services et de paiement étaient destinés à rééquilibrer le dispositif de bonus-malus automobile. Selon l’article 21 de la LOLF, des versements du budget général ne peuvent compléter les recettes d'un compte d'affectation spéciale que dans la limite de 10 % des crédits initiaux de ce compte. Le versement direct de 80 M€ à l’ASP, et non au CAS, permet d’échapper à cette contrainte. Il représente 20 % des crédits initiaux du CAS (403,6 M€) et s’assimile à un contournement de l’article 21 de la LOLF.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 47 -->
 
 ### B - La démarche de performance
 
@@ -889,7 +846,6 @@ Ces objectifs ont guidé le choix des quatre indicateurs de mission :
 - L'indicateur 181-2.1 « collecte sélective et recyclage des déchets ménagers » est issu de l'objectif 181.2 « réduire l'impact des déchets et des produits sur les personnes, les biens et l'environnement ». Il comprend deux sous-indicateurs : le taux de recyclage des déchets d'emballages ménagers et le taux de collecte sélective de déchets d'équipements électriques et électroniques ménagers. Ceux-ci permettent de suivre la mise en œuvre des objectifs du Grenelle et du plan déchets (objectif d'atteindre en 2012 un taux national de recyclage des déchets d'emballages ménagers de 75 %). Le financement de cette politique relève largement des collectivités territoriales.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - L'indicateur 217-1. 1 : « mise en œuvre de la stratégie nationale de développement durable » répond à l'objectif 217.1 « mobiliser les pouvoirs publics et la société civile en faveur du développement durable». À cet effet, il mesure le développement des projets territoriaux de développement durable, qui doivent suivre une procédure de reconnaissance pour être acceptés au regard des critères des agendas 21.
 
@@ -906,7 +862,6 @@ b) Les indicateurs sont stables en 2013
 En revanche, en raison de l'intégration de la direction des pêches maritimes et aquaculture, deux indicateurs du programme 154 - Économie et développement durable de l'agriculture, de la pêche et des territoires ont été intégrés à l'objectif 3 du programme 205 - Sécurité et affaires maritimes, pêche et aquaculture (« contrôles menés dans le cadre de la politique commune des pêches » et « quota de capture rapporté à la capacité de pêche »).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 49 -->
 
 Le taux de couverture des crédits par les indicateurs de programmes varie de 37 à 100 % selon les programmes. Pour l'ensemble de la mission, le taux de couverture est de 87,6 %.
 
@@ -931,7 +886,6 @@ b) La mesure de la performance éclaire les politiques publiques.
 On peut en revanche constater plusieurs cas où un lien est établi entre l'évolution des indicateurs et des mesures de redressement prises en matière administrative, juridique, etc.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Depuis plusieurs années, la Cour avait relevé, pour le programme 159, que les objectifs du « pourcentage du territoire où la BD parcellaire et le plan cadastral ont des géométries communes » étaient, depuis 2009, de 11 à 12 % (en 2013, l'objectif était de 12 %) alors que la réalisation a toujours été de 0 % depuis 2009. La Cour avait souligné le caractère préjudiciable de l'absence de cet instrument essentiel à la lutte contre l'étalement urbain. En 2013, l’IGN et la DGFIP ont défini un processus partagé de production de la représentation parcellaire cadastrale unique (RPCU). Celle-ci remplacera le plan cadastral informatisé de la DGFIP et la BD parcellaire de l'IGN. Un comité de pilotage associant le MEDDE, les géomètres experts, les collectivités territoriales et la DGFIP doit suivre cette production.
 
@@ -944,7 +898,6 @@ Dans le programme 174, l'agence nationale pour la garantie des droits des mineur
 En 2013, le ministère a engagé une simplification en supprimant deux indicateurs (relatifs aux routes et à la pêche). 11 sous indicateurs ont été supprimés, dans les domaines des routes, du trafic maritime et des risques naturels.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 51 -->
 
 Le ministère chargé de l'écologie maintient sa position de principe sur l'impossibilité de créer un lien entre les objectifs de performance et la construction budgétaire. Les indicateurs éclairent les politiques publiques volontaristes, comme celles relatives à l'élimination des déchets et aux PPRT. Ils favorisent des mesures de redressement (plan cadastral unique, déchets). Cependant, la construction budgétaire paraît très peu sensible aux évolutions des indicateurs, à la hausse comme à la baisse de ceux-ci, quelle qu'en soit l'évolution, a fortiori en période de contrainte.
 
@@ -963,7 +916,6 @@ La soutenabilité s’analyse à travers la structure particulière de la missio
 [^16]: 16 Y compris les reports du programme 203 - Infrastructures et services de transports de tranches fonctionnelles sur fonds de concours.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 -3 176 tranches fonctionnelles sont ouvertes pour la mission dont 2 713 concernent le programme 203 - Infrastructures et services de transports. Elles représentent 2,26 Md€ de crédits en AE (dont 2,22 Md€ pour le programme 203). 733 tranches fonctionnelles sont antérieures aux années 2000, la plus ancienne date de 1973. Le travail qu’a effectué en 2012 le programme 203 pour nettoyer ses tranches fonctionnelles doit être poursuivi. De plus, le choix d’une maille moins fine permettrait d’en assurer un meilleur suivi et de réaliser un nettoyage, sans trahir l’esprit de l’article 8 de la LOLF. En tout état de cause, la circulaire n° 76-117 du 24 août 1976 relative à la gestion et au contrôle financier des investissements routiers, qui semble encore prévaloir à la construction des tranches fonctionnelles du programme 203 devrait être actualisée. L’application de l’article 158 du décret GBCP17 devrait permettre de mieux estimer les crédits ayant un objet réel et de mieux apprécier ainsi la soutenabilité de la mission.
 
@@ -980,7 +932,6 @@ La mission Écologie, développement et aménagement durables est en apparence s
 [^17]: 17 Décret n° 2012-1246 du 7 novembre 2012, article 158 : « Si, pendant une période de deux ans, aucune consommation d’autorisation d’engagement n’intervient au titre d’une opération d’investissement […] les autorisations d’engagement correspondantes ne sont pas reportées, à l’exception de celles provenant, le cas échéant, de fonds de concours et devant faire l’objet d’un remboursement à la partie versante ».
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 53 -->
 
 -le programme 205 - Sécurité et affaires maritimes, pêche et aquaculture a fait le choix d’apurer les CP résiduels reportés chez l’opérateur ASP. L’ASP a des restes à payer très élevés sur des cofinancements à des dispositifs mis en place dans le cadre du FEP. Les risques que font peser ces restes à payer sur la soutenabilité du programme font l’objet d’une étude particulière menée par le ministère, qui devrait aboutir en 2014 ;
 
@@ -995,7 +946,6 @@ La mission Écologie, développement et aménagement durables est en apparence s
 La Cour avait formulé en 2012 deux recommandations et maintenu six recommandations antérieures. L’analyse des suites données conduisent à maintenir et à préciser les recommandations suivantes. En outre, une nouvelle recommandation est ajoutée.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### B - Récapitulatif des recommandations de la Cour formulées au titre de la gestion 2013
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -76,7 +75,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Crédits non répartis
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Crédits non répartis Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Crédits non répartis Mission 9 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -145,7 +142,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -174,7 +170,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
 <!-- tableau id=p013-t226 pages=13 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -205,7 +200,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -233,7 +227,6 @@ S’agissant du FMD, l’estimation des crédits nécessaires est difficile car 
 S’agissant de la réforme de la haute fonction publique, celle-ci touche environ 5  600 ETPT. La dotation ne peut être déterminée avec précision car les règles de reclassement de la seconde vague d’intégration dans le corps des AE et le nouveau régime indemnitaire qui en découlerait, ne sont pas encore définitivement fixées.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Provision relative aux rémunérations publiques Justification au premier euro Programme n° 551 15 -->
 
 ### Justification par action
 
@@ -267,7 +260,6 @@ S’agissant de la réforme de la haute fonction publique, celle-ci touche envir
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -296,7 +288,6 @@ S’agissant de la réforme de la haute fonction publique, celle-ci touche envir
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
 <!-- tableau id=p019-t226 pages=19 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -327,7 +318,6 @@ S’agissant de la réforme de la haute fonction publique, celle-ci touche envir
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -347,7 +337,6 @@ L’article 7-I-1° de la loi organique relative aux lois de finances (LOLF) pr�
 La différence de 300 M€ entre AE et CP est liée à la constitution d’une provision spécifique en AE uniquement destinée à faire face à des besoins d’engagements imprévisibles non encore connus et donc non intégrés aux demandes de crédits des programmes du budget général. Cette provision peut, par exemple, être mobilisée lors des éventuelles prises à bail privées des administrations centrales et déconcentrées. De telles situations, non prévisibles dès lors qu’elles peuvent résulter des décisions urgentes de relocalisation de certaines administrations, à l’initiative des bailleurs ou de l’administration, lorsqu’une opportunité plus efficiente de localisation se présente, ont été constatées à plusieurs reprises sur la période récente. La signature d’un bail privé nécessite, dans ce cas, de disposer rapidement d’AE couvrant la totalité de la durée de ce bail, soit généralement six ou neuf ans, et dans certains cas 10, voire 25 ans.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ### Justification par action
 

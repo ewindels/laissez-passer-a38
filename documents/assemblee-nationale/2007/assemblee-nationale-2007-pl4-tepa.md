@@ -48,7 +48,6 @@ Premier ministre,
 PAR MME CHRISTINE LAGARDE, ministre de l’économie, des finances et de l’emploi.
 
 <!-- p. 3 -->
-<!-- entete-page: – 3 – -->
 
 ## EXPOSÉ DES MOTIFS
 
@@ -67,7 +66,6 @@ Pour parvenir à cet objectif, il faut jouer à la fois sur l’offre et sur la 
 Cet article prévoit pour les entreprises un allègement de cotisations sociales qui les incitera à accroître leur offre de travail. Cet allégement sera majoré pour les PME de 20 salariés au plus, pour tenir compte de leur besoin important en heures supplémentaires et pour leur permettre de mieux répondre aux sautes d’activité, face auxquelles leur taille réduite constitue un handicap.
 
 <!-- p. 4 -->
-<!-- entete-page: – 4 – -->
 
 Par ailleurs, les heures supplémentaires n’entraîneront plus une diminution du taux d’exonération de l’allègement général sur les bas salaires. En effet, les salariés les moins rémunérés sont les plus nombreux à effectuer des heures supplémentaires. Or, l’effet dissuasif lié au surcoût qu’elles occasionnent pour l’employeur est plus important lorsque le salaire est peu élevé, et serait encore aggravé si l’augmentation du nombre d’heures effectuées avait pour effet de réduire les allégements de charges consentis à l’employeur.
 
@@ -80,7 +78,6 @@ L’ensemble des heures supplémentaires sera pris en compte, qu’il s’agisse
 Les heures complémentaires effectuées par les salariés à temps partiel bénéficieront aussi de l’exonération fiscale et sociale salariale. En revanche, la rémunération de ces heures n’ouvrira pas droit à l’allégement des cotisations des employeurs. Il convient, en effet, de ne pas les inciter à recourir davantage au temps partiel en contradiction avec l’objectif général d’augmen-tation de la durée moyenne du travail, et d’éviter en outre le maintien artificiel d’une durée de travail réduite qui serait suscep-tible de préjudicier aux intérêts des salariés à temps partiel.
 
 <!-- p. 5 -->
-<!-- entete-page: – 5 – -->
 
 Plus généralement, des dispositions sont bien entendu prévues pour prévenir les effets d’optimisation, afin d’éviter l’artifice consistant à limiter ou à réduire la durée du travail pour faire fictivement apparaître des heures supplémentaires ou complémentaires.
 
@@ -99,7 +96,6 @@ Afin d’améliorer la situation des étudiants qui doivent travailler pour fina
 Ainsi, l’exonération, actuellement limitée aux rémunérations perçues par les jeunes gens âgés de vingt et un ans au plus pour les emplois qu’ils occupent pendant les seules vacances scolaires ou universitaires (« jobs d’été »), est étendue aux salaires perçus par les élèves ou étudiants (« étudiants salariés ») en contrepartie d’une activité exercée durant l’année scolaire ou universitaire.
 
 <!-- p. 6 -->
-<!-- entete-page: – 6 – -->
 
 La limite d’âge, appréciée au 1er janvier, est relevée de vingt et un ans à vingt-cinq ans au plus.
 
@@ -120,7 +116,6 @@ Ainsi, les droits de succession sont supprimés au profit du conjoint survivant 
 L’abattement personnel de 50 000 € applicable pour les donations et successions sur la part de chacun des ascendants et de chacun des enfants vivants ou représentés est porté à 150 000 €. Corrélativement, l’abattement global de 50 000 € applicable sur l’actif net successoral est supprimé. Un abattement spécifique de 5 000 € est également institué pour les successions dévolues aux neveux et nièces.
 
 <!-- p. 7 -->
-<!-- entete-page: – 7 – -->
 
 Les transmissions entre vifs sont facilitées par la création d’une exonération de droits de mutation applicable aux dons en numéraire dans la limite de 20 000 € au profit d’un enfant, un petit-enfant, un arrière-petit-enfant ou, à défaut d’une telle descendance, d’un neveu ou d’une nièce. Le donateur ne pourra en bénéficier qu’une fois au titre de chaque donataire.
 
@@ -143,7 +138,6 @@ Par ailleurs, plusieurs aménagements techniques sont apportés afin de tenir co
 Les petites et moyennes entreprises françaises et euro-péennes font face à des difficultés de financement.
 
 <!-- p. 8 -->
-<!-- entete-page: – 8 – -->
 
 Or, ces entreprises constituent un segment essentiel du tissu économique, notamment en termes de créations d’emplois et d’innovation.
 
@@ -162,7 +156,6 @@ Depuis la loi de confiance et de modernisation de l’éco-nomie du 26 juillet 2
 Ce dispositif apparaît aujourd’hui insuffisant notamment lorsque l’ampleur de la rémunération différée apparaît, au moment de son versement, sans commune mesure avec la performance du dirigeant ou la situation de l’entreprise.
 
 <!-- p. 9 -->
-<!-- entete-page: – 9 – -->
 
 Afin de mettre un terme à de telles situations, l’article 7 prévoit :
 
@@ -177,7 +170,6 @@ Afin de mettre un terme à de telles situations, l’article 7 prévoit :
 Les expérimentations proposées du revenu de solidarité active complètent et élargissent le champ d’habilitation de l’article 142 de la loi de finances pour 2007, qui permet de déroger à titre expérimental à certaines règles d’intéressement du revenu minimum d’insertion (RMI).
 
 <!-- p. 10 -->
-<!-- entete-page: – 10 – -->
 
 Sur la base de cette habilitation, près d’une quinzaine de conseils généraux ont déjà manifesté leur souhait de mettre en œuvre un revenu de solidarité active pour les bénéficiaires du RMI sur tout ou partie de leur territoire. Ils doivent compléter officiellement leur candidature avant le 30 juin 2007. Comme le prévoit la loi organique du 1er août 2003, un décret confirmera la liste des départements autorisés à déroger au droit national.
 
@@ -198,7 +190,6 @@ Une partie du coût de cette expérimentation sera prise en charge par l’État
 S’agissant des bénéficiaires de l’allocation de parent isolé (API), l’article 10 permet à l’État, sur le fondement de l’arti-cle 37-1 de la Constitution, dans les départements ou les territoires dans lesquels est conduite l’expérimentation RMI, de conduire une expérimentation équivalente à celle conduite par les conseils généraux pour les bénéficiaires de l’API. Les modalités de l’expérimentation seront fixées par décret. Son coût sera pris en charge par l’État.
 
 <!-- p. 11 -->
-<!-- entete-page: – 11 – -->
 
 L’article 11 détermine les conditions d’entrée en vigueur de l’expérimentation. Les départements qui seront habilités à conduire des expérimentations sont :
 
@@ -207,7 +198,6 @@ L’article 11 détermine les conditions d’entrée en vigueur de l’expérime
 - ainsi que dix départements supplémentaires qui se seront portés candidats avant le 30 septembre 2007.
 
 <!-- p. 12 -->
-<!-- entete-page: – 12 – -->
 
 PROJET DE LOI
 
@@ -240,7 +230,6 @@ I. – Après l’article 81 ter du code général des impôts, il est inséré 
 « L’exonération mentionnée au premier alinéa est également applicable à la majoration de salaire versée, dans le cadre des conventions de forfait annuel en jours mentionnées au III de l’article L. 212-15-3 du code du travail, en contrepartie de la renonciation par les salariés, au-delà du plafond de deux cent dix-huit jours mentionné au premier alinéa du III du même article, à des jours de repos dans les conditions prévues à ce même alinéa ;
 
 <!-- p. 13 -->
-<!-- entete-page: – 13 – -->
 
 # 5
 
@@ -279,7 +268,6 @@ I. – Après l’article 81 ter du code général des impôts, il est inséré 
 « b) À défaut d’une telle convention ou d’un tel accord :
 
 <!-- p. 14 -->
-<!-- entete-page: – 14 – -->
 
 # 14
 
@@ -320,7 +308,6 @@ I. – Après l’article 81 ter du code général des impôts, il est inséré 
 « IV. – Pour les salaires mentionnés aux 3, 4 et 6 du I, ainsi que pour ceux pour lesquels il est fait usage des dispositifs mentionnés aux articles L. 133-5-1 à L. 133-5-3, L. 133-5-5,
 
 <!-- p. 15 -->
-<!-- entete-page: – 15 – -->
 
 L. 133-8, L. 133-8-3 et L. 531-8 du code de la sécurité sociale et L. 812-1 du code du travail, l’exonération est subordonnée à l’accomplissement de formalités déclaratives dont les modalités sont fixées par décret. »
 
@@ -357,7 +344,6 @@ IV. – Après l’article L. 241-16 du code de la sécurité sociale, sont ins�
 « III. – Le cumul de cette réduction avec l’application de taux réduits en matière de cotisations salariales, d’assiettes ou de montants forfaitaires de cotisations ou avec l’application d’une autre exonération, totale ou partielle, de cotisations salariales de sécurité sociale ne peut être autorisé que dans des conditions fixées par décret. Ce décret tient compte du niveau des avantages sociaux octroyés aux salariés concernés.
 
 <!-- p. 16 -->
-<!-- entete-page: – 16 – -->
 
 # 32
 
@@ -376,7 +362,6 @@ IV. – Après l’article L. 241-16 du code de la sécurité sociale, sont ins�
 « III. – Le montant mentionné aux I et II est cumulable avec les autres dispositifs d’exonérations de cotisations patronales de sécurité sociale dans la limite des cotisations patronales de sécurité sociale, ainsi que des contributions patronales recou-vrées suivant les mêmes règles, restant dues par l’employeur, et, pour le reliquat éventuel, dans la limite des cotisations salariales de sécurité sociale précomptées, au titre de l’ensemble de la rémunération du salarié concerné.
 
 <!-- p. 17 -->
-<!-- entete-page: – 17 – -->
 
 # 36
 
@@ -427,7 +412,6 @@ VI. – Le livre VII du code rural est ainsi modifié :
 1° À l’article L. 741-4, les mots : « et L. 241-13 » sont remplacés par les mots : « , L. 241-13 et L. 241-18 » ;
 
 <!-- p. 18 -->
-<!-- entete-page: – 18 – -->
 
 # 49
 
@@ -470,7 +454,6 @@ II. – Les dispositions du I sont applicables à compter de l’imposition des 
 I. – Après l’article 200 terdecies du code général des impôts, il est inséré un article 200 quaterdecies ainsi rédigé :
 
 <!-- p. 19 -->
-<!-- entete-page: – 19 – -->
 
 # 2
 
@@ -501,7 +484,6 @@ I. – Après l’article 200 terdecies du code général des impôts, il est in
 « III. – Ouvrent droit au crédit d’impôt les intérêts payés au titre des cinq premières annuités de remboursement des prêts mentionnés au I, à l’exclusion des frais d’emprunt et des cotisations d’assurances contractées en vue de garantir le remboursement des prêts.
 
 <!-- p. 20 -->
-<!-- entete-page: – 20 – -->
 
 # 9
 
@@ -532,7 +514,6 @@ I. – Après l’article 200 terdecies du code général des impôts, il est in
 « VII. – Le crédit d’impôt mentionné au I est imputé sur l’impôt sur le revenu après imputation des réductions d’impôt mentionnées aux articles 199 quater B à 200 bis, 200 octies et 200 decies A, des crédits d’impôt et des prélèvements ou retenues non libératoires. S’il excède l’impôt dû, l’excédent est restitué.
 
 <!-- p. 21 -->
-<!-- entete-page: – 21 – -->
 
 # 16
 
@@ -581,7 +562,6 @@ IV. – L’article 779 du même code est ainsi modifié :
 4° Il est ajouté un V ainsi rédigé :
 
 <!-- p. 22 -->
-<!-- entete-page: – 22 – -->
 
 # 10
 
@@ -624,7 +604,6 @@ VIII. – Après l’article 790 D du même code, sont insérés les articles 79
 « Cette exonération est subordonnée au respect des conditions suivantes :
 
 <!-- p. 23 -->
-<!-- entete-page: – 23 – -->
 
 « 1° Le donateur est âgé de moins de soixante-cinq ans au jour de la transmission ;
 
@@ -675,7 +654,6 @@ XIII. – Dans le troisième alinéa du I de l’article 990 I du même code, le
 # 31
 
 <!-- p. 24 -->
-<!-- entete-page: – 24 – -->
 
 # 32
 
@@ -726,7 +704,6 @@ XIX. – Le 6 de l’article 200 A du même code est ainsi modifié :
 4° Après le troisième alinéa, il est inséré un alinéa ainsi rédigé :
 
 <!-- p. 25 -->
-<!-- entete-page: – 25 – -->
 
 # 46
 
@@ -775,7 +752,6 @@ a) Le premier alinéa est ainsi rédigé :
 « Sous réserve qu’elles aient été payées en France et, d’une part, pour les impositions autres que celles mentionnées aux e et f, qu’elles ne soient pas déductibles d’un revenu catégoriel de l’impôt sur le revenu, d’autre part, pour les impositions mention- nées aux a, b et e, qu’elles aient été régulièrement déclarées, les impositions à prendre en compte pour la détermination du droit à restitution sont : » ;
 
 <!-- p. 26 -->
-<!-- entete-page: – 26 – -->
 
 # 9
 
@@ -814,7 +790,6 @@ f) Il est complété par un e et un f ainsi rédigés :
 a) Dans le premier alinéa, les mots : « au titre de l’année qui précède celle du paiement des impositions » sont supprimés ;
 
 <!-- p. 27 -->
-<!-- entete-page: – 27 – -->
 
 # 19 20
 
@@ -847,7 +822,6 @@ III. – Les dispositions des I et II s’appliquent pour la déter-mination du 
 I. – Le I de l’article 885 I ter du code général des impôts est ainsi modifié :
 
 <!-- p. 28 -->
-<!-- entete-page: – 28 – -->
 
 # 2 3
 
@@ -888,7 +862,6 @@ II. – Après l’article 885 V du même code, il est inséré un article 885-0
 « Art. 885-0 V bis. – I. – 1° Le redevable peut imputer sur l’impôt de solidarité sur la fortune 75 % des versements effec-tués au titre de souscriptions au capital de sociétés, en numéraire ou en nature par apport de biens nécessaires à l’exercice de l’activité, à l’exception des actifs immobiliers et des valeurs mobilières. Cet avantage fiscal ne peut être supérieur à 50 000 €.
 
 <!-- p. 29 -->
-<!-- entete-page: – 29 – -->
 
 # 13
 
@@ -931,7 +904,6 @@ II. – Après l’article 885 V du même code, il est inséré un article 885-0
 « Au numérateur, le montant des versements effectués au titre de la souscription au capital dans des sociétés vérifiant l’en- semble des conditions prévues au 1° par la société mentionnée au premier alinéa du présent 2°, avant le 1er janvier de l’année suivant celle au cours de laquelle le redevable a procédé au versement. Ces versements sont ceux effectués avec les capitaux reçus au cours de l’année civile lors de la constitution du capital initial ou au titre de l’augmentation de capital auquel le contribuable a souscrit ;
 
 <!-- p. 30 -->
-<!-- entete-page: – 30 – -->
 
 # 23
 
@@ -962,7 +934,6 @@ II. – Après l’article 885 V du même code, il est inséré un article 885-0
 « L’avantage fiscal prévu au présent article est exclusif de l’application des dispositions de l’article 885-0 V bis A.
 
 <!-- p. 31 -->
-<!-- entete-page: – 31 – -->
 
 # 30
 
@@ -1013,7 +984,6 @@ III. – Après l’article 885-0 V bis du même code, il est inséré un articl
 « IV. – Le bénéfice de l’avantage fiscal prévu au I est subor-donné, s’il y a lieu, au respect des dispositions du règlement (CE) n° 1998/2006 de la Commission du 15 décembre 2006 concernant l’application des articles 87 et 88 du traité aux aides de minimis et à la condition que soient jointes à la déclaration d’impôt de solidarité sur la fortune des pièces justificatives attestant le total du montant et la date des versements ainsi que l’identité des bénéficiaires.
 
 <!-- p. 32 -->
-<!-- entete-page: – 32 – -->
 
 # 42
 
@@ -1050,7 +1020,6 @@ I. – L’article L. 225-42-1 du code de commerce est complété par cinq alin�
 « Les engagements correspondant à des indemnités en contrepartie d’une clause interdisant au bénéficiaire, après la cessation de ses fonctions dans la société, l’exercice d’une activité professionnelle concurrente portant atteinte aux intérêts de la société, ne sont soumis qu’aux dispositions du premier alinéa. Il en va de même des engagements de retraite à prestations définies répondant aux caractéristiques des régimes mentionnés à l’article L. 137-11 du code de la sécurité sociale »
 
 <!-- p. 33 -->
-<!-- entete-page: – 33 – -->
 
 # 7
 
@@ -1085,7 +1054,6 @@ III. – L’article L. 225-90-1 du même code est complété par cinq alinéas 
 IV. – Dans l’article L. 225-79-1 du même code, les mots : « aux dispositions des articles L. 225-86 et L. 225-88 à L. 225-90 » sont remplacés par les mots : « au régime prévu par l’article L. 225-90-1 ».
 
 <!-- p. 34 -->
-<!-- entete-page: – 34 – -->
 
 # 15
 
@@ -1110,7 +1078,6 @@ Le revenu de solidarité active a pour objectif d’assurer l’augmentation des
 À titre expérimental, le revenu de solidarité active est mis en œuvre simultanément dans les conditions définies aux articles 9 et 10 de la présente loi pour les bénéficiaires du revenu minimum d’insertion et de l’allocation de parent isolé.
 
 <!-- p. 35 -->
-<!-- entete-page: – 35 – -->
 
 ## Article 9
 
@@ -1141,7 +1108,6 @@ Le revenu de solidarité active peut être mis en œuvre, à titre expérimental
 I. – Le revenu de solidarité active est expérimenté dans les conditions prévues au présent article en faveur des personnes bénéficiaires de l’allocation de parent isolé et de la prime forfaitaire instituée par l’article L. 524-5 du code de la sécurité sociale et résidant ou ayant élu domicile dans les départements ou territoires dans lesquels sont conduites les expérimentations prévues à l’article 9.
 
 <!-- p. 36 -->
-<!-- entete-page: – 36 – -->
 
 # 2
 
@@ -1168,7 +1134,6 @@ V. – Les engagements réciproques au regard de l’emploi du bénéficiaire et
 VI. – Lorsque les personnes mentionnées au I cessent de remplir les conditions d’ouverture de droit aux prestations men-tionnées au 8° de l’article L. 511-1 du code de la sécurité sociale, le droit au revenu de solidarité active est maintenu pendant une durée d’un an sans pouvoir excéder la limite de la durée de l’expérimentation. La situation familiale retenue pour le calcul du montant de la garantie de ressources mentionnée au II est celle applicable le mois civil précédant celui au cours duquel les conditions d’ouverture du droit aux prestations mentionnées au 8° de l’article L. 511-1 du code de la sécurité sociale cessent d’être réunies.
 
 <!-- p. 37 -->
-<!-- entete-page: – 37 – -->
 
 # 8
 
@@ -1197,7 +1162,6 @@ II. – Dans la limite de dix candidatures supplémentaires, les départements v
 Dans le cas où le nombre des candidatures reçues en application du précédent alinéa excède dix, les dix départements remplissant les conditions légales autorisés à participer à l’expé-rimentation sont ceux dont le dernier potentiel fiscal connu tel que mentionné à l’article L. 3334-6 du code général des collectivités territoriales est le plus faible.
 
 <!-- p. 38 -->
-<!-- entete-page: – 38 – -->
 
 Fait à Paris, le 20 juin 2007.
 

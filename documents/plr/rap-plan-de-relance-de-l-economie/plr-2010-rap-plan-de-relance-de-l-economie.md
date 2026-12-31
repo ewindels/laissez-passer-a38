@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -83,7 +82,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Plan de relance de l’économie Mission 7 -->
 
 ### MISSION
 
@@ -94,7 +92,6 @@ Bilan de la deuxième année de la programmation pluriannuelle 8
 Récapitulation des crédits 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan de relance de l’économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -113,12 +110,10 @@ La mission « Plan de relance de l’économie » a été créée par la loi n°
 - un soutien ciblé au pouvoir d’achat et donc à la consommation, via des financements (prime de solidarité active, prime familles modestes) pour partie reconduits en 2010 (revenu supplémentaire temporaire d’activité pour les salariés d’outre-mer), dont l’efficacité en termes de soutien à l’activité est garantie par leur caractère redistributif et par la forte propension marginale à consommer des bénéficiaires (programme 317). La gouvernance spécifique du plan de relance, mise en place en 2009, associant un ministère chargé spécifiquement de la relance ainsi que l’ensemble des administrations et opérateurs concernés, a permis en 2010 une délégation rapide des crédits et l’achèvement de la très grande majorité des projets lancés en 2009. Ainsi, sur un volume global de crédits ouverts, sur deux ans, de 15,94 milliards d’euros en autorisations d’engagement et de 16,66 milliards d’euros en crédits de paiement, 99,9% des AE et 99,6% des crédits de paiement ont été soit consommés (« gestion directe ») soit transférés à d’autres programmes du budget général. Globalement, les crédits non consommés sur la mission Plan de relance de l’économie et sur les missions bénéficiaires de transferts de crédits en provenance de cette mission ont été limités à 0,3 milliard d’euros à fin 2010. Comme en 2009, l’existence de trois programmes spécifiques dans une mission dédiée a rendu possible en 2010 la réalisation de redéploiements au sein de chacun des programmes, mais également au sein de la mission, pour assurer la meilleure allocation possible des moyens alloués à la relance au vu des ajustements de besoins constatés en cours d’année. L’adaptation du cadre usuel des rapports annuels de performances, pour rendre compte dans le présent document, non seulement des crédits exécutés sur les programmes de la mission, mais aussi de l’exécution des crédits transférés sur d’autres programmes témoigne, par l’exhaustivité recherchée, de cette volonté d’information et de transparence. S’agissant du volet performance des trois programmes de la mission, il convient de souligner, comme l’année dernière, le caractère très particulier de cette mission temporaire. Cette spécificité rend plus complexe la démarche de performance, qui a normalement vocation à se préciser dans la durée, pour apprécier la trajectoire jusqu’à la cible et bénéficier du recul des premiers résultats, démarche non applicable à la logique d’exécution rapide et temporaire du plan de relance.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Plan de relance de l’économie 9 -->
 
 Au-delà de la situation particulière de la mission, il y a lieu de rappeler que le premier objectif du plan de relance était d’avoir un impact, rapide, sur l’économie, pour favoriser la reprise. Cet objectif cohérent avec la philosophie du plan de relance dans son ensemble justifie que de nombreux objectifs et indicateurs du plan de relance portent sur l’exécution de la dépense (à une échéance donnée) et sur la réalisation des opérations, afin d’appréhender l’injection effective dans l’économie des dotations du plan de relance. Il faut par ailleurs souligner qu’une part importante des crédits ouverts sur les trois programmes du plan de relance de l’économie a été transférée sur des programmes de politiques publiques. Ces dotations ont permis d’abonder les actions conduites sur ces programmes, auxquels sont associés des objectifs et des indicateurs spécifiques à ces politiques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan de relance de l’économie Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -149,7 +144,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS Mission Plan de relance de l’économie 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -192,7 +186,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Plan de relance de l’économie Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -232,7 +225,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 315
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public Programme n° 315 15 -->
 
 ### PROGRAMME 315
 
@@ -249,7 +241,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Programme exceptionnel d’investissement public Programme n° 315 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -262,7 +253,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Le programme n°315 a pour finalité de porter l’ensemble des actions du plan de relance de l’économie relatives à l’accélération et à l’augmentation exceptionnelles de l’effort d’investissement réalisé par l’État et ses opérateurs, à l’exception des investissements afférents au domaine du logement qui sont portés par le programme n°317 « Effort exceptionnel en faveur du logement et de la solidarité ». Conformément à la philosophie retenue pour ce volet du plan de relance de l’économie, les investissements financés par le programme n°315 concernaient des projets pour lesquels l’ensemble des autorisations d’engagement avaient vocation à être consommées au cours de l’exercice 2009. Cet objectif a été atteint, puisque le report d’AE de 2009 sur 2010 s’est limité à moins de 21 millions d’euros sur 4,1 milliards d’euros ouverts. Aucune AE n’a été ouverte en LFI pour 2010. Quant aux crédits de paiement, les crédits reportés de 2009 sur 2010 s’élevaient à 245 millions d’euros et 1,454 milliard d’euros ont été ouverts en LFI pour 2010. La quasi-totalité de ces crédits a été consommée ou transférée à d’autres missions du budget général. Globalement, les opérations d’investissement financées en 2009 et 2010 sur ce programme ont été menées à leur terme, le rapport de performances illustrant les réalisations permises par le plan de relance au niveau de chaque sous-action. En 2010, les crédits ont principalement financé les actions 1 (infrastructures et équipements civils) et 3 (équipements de défense et de sécurité). Les objectifs assignés au programme déclinent les principes du plan de relance. Le premier d’entre eux mesure la rapidité de la mise en œuvre ; la rapidité de mise en œuvre est la condition de l’efficacité du plan de relance de l’économie pour contrebalancer l’impact de la conjoncture et éviter que les mesures de relance n’interviennent à contretemps, ne jouant pas leur rôle contra-cyclique. La quasi-totalité des opérations a été engagée à fin 2009. Les paiements ont été, logiquement, répartis entre les deux années. Le deuxième des objectifs est relatif à l’effet d’entraînement sur l’économie, mesuré par l’estimation du nombre d’emplois créés ou sauvegardés grâce aux mesures financées par le programme. Il convient de souligner la difficulté de cette démarche, notamment dans le cadre d’une acception globale, mais qui présente un intérêt réel pour apprécier l’impact du plan de relance par thématique. Le troisième des objectifs reflète l’impact des mesures du plan de relance en matière d’amélioration de la qualité des infrastructures et du patrimoine publics, notamment pour la mise en sécurité. Il permet d’apprécier les réalisations concrètes du plan de relance. Enfin, le quatrième objectif évalue le succès de la mesure relative au remboursement anticipé en 2010 du fonds de compensation pour la taxe à la valeur ajoutée au bénéfice des collectivités territoriales qui s’engagent à accroître leur effort d’investissement en 2010, sans l’avoir fait en 2009, par rapport à la moyenne de la période 2004-2007. Cette mesure a poursuivi les mêmes finalités que le programme n°315 – le soutien à l’investissement public, en l’occurrence local. Il est intéressant d’apprécier la complémentarité des deux actions, même si les crédits assurant le financement de cette mesure n’ont pas été ouverts sur le programme n°315, mais par prélèvement sur recettes. Peu de collectivités ont finalement adhéré au dispositif en 2010, compte tenu de l’ampleur du succès de la mesure en 2009.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 315 Programme exceptionnel d’investissement public 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -295,7 +285,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 ### INDICATEUR 4.1 Part des collectivités s’étant engagées à augmenter leurs dépenses d’investissement au cours de l’année
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Programme exceptionnel d’investissement public Programme n° 315 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -346,10 +335,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public CRÉDITS DU PROGRAMME Programme n° 315 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Programme exceptionnel d’investissement public Programme n° 315 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p020-t254 pages=20-21 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -408,10 +395,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public CRÉDITS DU PROGRAMME Programme n° 315 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Programme exceptionnel d’investissement public Programme n° 315 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -444,7 +429,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public CRÉDITS DU PROGRAMME Programme n° 315 23 -->
 
 <!-- tableau id=p023-t113 pages=23 -->
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
@@ -484,7 +468,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Programme exceptionnel d’investissement public Programme n° 315 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p024-t236 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -508,7 +491,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 (*) y.c. FDC et ADP
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public CRÉDITS DU PROGRAMME Programme n° 315 25 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -565,7 +547,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Programme exceptionnel d’investissement public Programme n° 315 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p026-t230 pages=26 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -576,7 +557,6 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 315 Programme exceptionnel d’investissement public 27 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -603,7 +583,6 @@ Action n°03 (0,00%)
 Action n°04 (0,00%)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Programme exceptionnel d’investissement public Programme n° 315 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -618,7 +597,6 @@ ACTION n° 03 : Equipements de défense et de sécurité
 ACTION n° 04 : Patrimoine
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 315 Programme exceptionnel d’investissement public 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -669,7 +647,6 @@ Pour le programme 315, les crédits du programme se sont élevés en CP à 1 699
 En 2009, le ratio avait été calculé en considérant les crédits consommés par l’Etat et les opérateurs et en prenant pour source Viziaprog qui n’a plus été renseigné à partir de la fin du mois de novembre 2010. Les données 2009 et 2010 ne sont donc pas comparables. A titre indicatif, le taux de consommation des CP pour l’Etat et les opérateurs atteignait 45 % au 30 septembre 2009.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Programme exceptionnel d’investissement public Programme n° 315 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### INDICATEUR 1.3 : Taux de consommation des AE pour les opérateurs
 
@@ -730,7 +707,6 @@ Pour ce qui concerne le programme 315, la méthode dite des ratios similaire à 
 L’application de ces ratios aboutit à deux fois moins de créations d’emplois en 2010 par rapport à 2009. Ce constat est à mettre en relation avec le volume beaucoup plus réduit des crédits versés en 2010 par rapport à 2009, notamment sur les actions « Infrastructures et équipements civils » « Enseignement supérieur et recherche ». Les crédits de paiement en faveur des contrats de projets Etat-régions ferroviaires, la santé et les hôpitaux psychiatriques sont deux fois moindres en 2010 et trois fois moindres en 2010 pour les études opération Campus et les contrats de partenariat public-privé par rapport à 2009. Aucun versement n’a été effectué en 2010 en faveur de certaines sous-actions dont notamment les « Très grandes infrastructures de recherche, flotte océanographique et fonds démonstrateurs ».
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 315 Programme exceptionnel d’investissement public 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -751,7 +727,6 @@ Infrastructures et équipements civils (action n°1) L’impact sur l’emploi d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Programme exceptionnel d’investissement public Programme n° 315 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Enseignement supérieur et recherche (action n°2) L’impact sur l’emploi de cette action est estimé à environ 1 607 emplois en 2010. Ces chiffres ont été calculés à partir des ratios répertoriés ci-dessous par famille :
 
@@ -778,7 +753,6 @@ Equipements de défense et de sécurité (action n°3) L’impact sur l’emploi
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 315 Programme exceptionnel d’investissement public 33 -->
 
 <!-- tableau id=p033-t177 pages=33 -->
 - **Titre** : Patrimoine (action n°4) L’impact sur l’emploi de cette action est estimé à environ 1 871 emplois en 2010. Ces chiffres ont été calculés à partir des ratios répertoriés ci-dessous par famille :
@@ -816,7 +790,6 @@ Source des données : Direction interdépartementale des routes (DIR).
 Cet indicateur reflète l’exécution réelle du linéaire de voies routières ayant fait l’objet de grosses réparations de chaussées ou d’opérations d’entretien préventif (renouvellement de la couche de surface) dans le cadre des crédits mis en place au titre du plan de relance.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Programme exceptionnel d’investissement public Programme n° 315 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### INDICATEUR 3.2 : Kilomètres de voies rénovés grâce aux crédits du plan de relance (volet ferroviaire)
 
@@ -871,7 +844,6 @@ Mode de calcul : Un recensement conduit par le MEDDTL a permis de collecter envi
 L’évaluation de l’indicateur est réalisée à partir de l’enquête précitée dans laquelle les  responsables de BOP devaient préciser le nombre de bâtiments auditables et audités ainsi que les surfaces concernées, en distinguant les contrôles réalisés sur le programme 309 de ceux faits à partir d’autres programmes.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 315 Programme exceptionnel d’investissement public 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -882,7 +854,6 @@ Compte tenu de leur nature et des contraintes d’exploitation, ces travaux de c
 -DIR Atlantique : 32,8 km - DIR Centre Est : 45,8 km - DIR Centre Ouest : 42 km - DIR Est : 54,4 km - DIR Île-de-France : 30 km - DIR Massif Central : 41,4 km - DIR Méditerranée : 20,8 km - DIR Nord : 18,6 km - DIR Nord-Ouest : 57,1 km - DIR Ouest : 71,1 km - DIR Sud-Ouest : 33 km S’agissant des kilomètres de routes rénovés grâce aux crédits du plan relance (volet ferroviaire) Sur le linéaire total initialement prévu de 770 km environ de voies ferrées faisant l’objet de travaux de régénération dans le cadre des crédits du plan de relance, 195 km ont été réalisés en 2009 (soit environ 25 %). La proportion plus réduite de travaux finalisés dès 2009 par rapport aux rénovations effectuées sur les routes s’explique en particulier par la nature des travaux plus complexes et plus longs à réaliser sous contraintes d’exploitation ferroviaires. Par ailleurs, les marchés afférents aux travaux ferroviaires ont été notifiés plus tardivement (courant 2009) par rapport aux marchés mis en place dans le secteur routier (dont les appels d’offres sont plus classiques et standards). Au titre de l’année 2010, 445 km environ de voies ont été rénovées dans le cadre du plan de relance. Au total, fin 2010, un linéaire de 640 km environ aura fait l’objet de rénovation grâce aux crédits du plan de relance. La réalisation effective des travaux de rénovation sur la période 2009-2010, plus faible que le nombre prévisionnel de 770 km initialement envisagé, résulte d’un report dans le temps de l’achèvement des travaux de rénovation sur les trois opérations suivantes : Serqueux-Gisors (50 km), dont seules les études avaient été inscrites compte-tenu de l'avancement du projet. Ces études seront finalisées en 2011 pour un engagement des travaux dés la fin d’année ; Beillant-Angoulème (45 km) : comme prévu les travaux ont été engagés en septembre 2010 pour un achèvement au premier semestre 2011 ; Pau-Oloron (35 km) : les travaux ont démarré plus tardivement qu’initialement prévu d'où une mise en service décalée de fin 2010 à début 2011. Toutefois, le redéploiement des crédits de paiement entre opérations a permis une optimisation de l’utilisation des ressources tenant compte de ces décalages, compte tenu de l’exécution réelle des travaux et des paiements effectifs aux entreprises.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Programme exceptionnel d’investissement public Programme n° 315 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### S’agissant de la contribution du programme à la réalisation de diagnostics énergétiques sur les bâtiments de l’État
 
@@ -909,7 +880,6 @@ Mode de calcul : Le réalisé 2010 a été calculé en tenant compte du pourcent
 Le faible nombre de collectivités engagées dans le Plan de relance de l'économie en 2010 s'explique par le très grand succès remporté par ce dispositif en 2009. Ainsi, au total, ce sont 53 % des communes, 91 % des départements et 88 % des régions qui se sont engagées à augmenter leurs dépenses d'investissement en 2009 ou en 2010. Le soutien apporté par l'Etat, à travers le fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA), à cet effort exceptionnel d'investissement local s'est élevé à 3,853 Md€ en 2009 et à 0,138 Md€ en 2010.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -970,12 +940,10 @@ Le faible nombre de collectivités engagées dans le Plan de relance de l'écono
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 39 -->
 
 <!-- tableau id=p039-t184 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1015,7 +983,6 @@ Le faible nombre de collectivités engagées dans le Plan de relance de l'écono
 La totalité des autorisations d’engagement a été soldée.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1052,7 +1019,6 @@ Les crédits ouverts sur cette action ont été transférés à hauteur de 1 500
 Ces crédits financent le plan de performance énergétique des exploitations (PPE), qui vise à accroître la maîtrise énergétique des exploitations agricoles. L’objectif est d’atteindre un taux de 30 % d’exploitations agricoles à faible dépendance énergétique d’ici 2013. En 2009, 29,29 M€ d’AE ont été engagées permettant de financer des unités de méthanisation pour 17,1 M€, des bancs d’essais moteurs pour 0,9 M€ et des investissements permettant de réaliser des économies d’énergies ou de produire de l’énergie renouvelable dans les entreprises agricoles  pour 11,29 M€. Le décret n° 2010-1213 du 13 octobre 2010 a transféré du programme 315 «  Programme exceptionnel d’investissement public » au programme 154, le solde de crédits de paiement restant à couvrir, soit 15,4 M€ suite au décret n° 2009-203 du 19 février 2009 qui avait transféré 30 M€ d’autorisations d’engagement et 14,6 M€ de crédits de paiement. Les crédits transférés au programme 154 ont été versés à l’Agence de services et de paiement (ASP) qui paie les dépenses. L'agence n’a en revanche pas soldé les paiements en 2010 : 0,3 M€ d'AE n'ont pas encore été engagées et ont été reportées de 2010 sur 2011, de même pour 21,3 M€ de crédits de paiement. L'ASP prévoit une consommation 2011 des crédits de paiement à hauteur de 10,5 M€. En 2010, 8,246 M€ ont été payés contre 0,403 M€ en 2009.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 41 -->
 
 <!-- tableau id=p041-t153 pages=41 -->
 - **Titre** : Programme 203 « Infrastructures et services de transport »
@@ -1091,7 +1057,6 @@ construction d’un établissement pour personnes âgées à Saint Barthélémy,
 - l’accélération du désenclavement des territoires ultra-marins (réalisation et réfection d’infrastructures routières (6,3 M€ de CP), réalisation de l’appontement du bac international en Guyane par exemple). A ce titre, l’opération nouvelle de la rue des Fontaines sur la ZAC Saint-Maurice à Saint-Laurent du Maroni en Guyane a fait l’objet d’engagements à hauteur de 2 M€ ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - la promotion du développement durable et des énergies renouvelables : elle se poursuit au travers des opérations engagées en 2009 (pose de chauffe-eau solaire dans les crèches de Martinique, mise en place de centrales photovoltaïques en Martinique et en Polynésie, projets relatifs à l’énergie thermique et à la pression houlomotrice à La Réunion, isolation des logements dans les TAAF par exemple) ;
 
@@ -1118,7 +1083,6 @@ construction d’un établissement pour personnes âgées à Saint Barthélémy,
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 43 -->
 
 En dépit d’une consommation très satisfaisante au regard de l’avancement des opérations du plan de relance, les mandatements 2010 s’étant élevés à 35,7 M€, les 85 M€ de crédits de paiement transférés sur l’action 1 se sont avérés excédentaires.
 
@@ -1172,7 +1136,6 @@ En 2010, une dotation de 19,1 M€ en CP a été déployée (dont 2,1 M€ au ti
 Au terme de l’opération, 6 775 projets ont été réalisés.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p044-t135 pages=44 -->
 - **Titre** : Programme 192 « Recherche et enseignement supérieur en matière économique et industrielle »
@@ -1225,7 +1188,6 @@ Ces crédits ont permis de lancer des secteurs de pointe, comme celui du jeu vid
 Le plan de relance a permis de financer en 2009 et 2010 des appels d’offre visant à accélérer l’accès aux nouvelles technologies. Par transfert sur le programme 172 « recherches scientifiques et technologiques pluridisciplinaires », 15 M€ en AE et CP ont été affectés à la délégation aux usages de l’internet « DUI » (15 M€ en AE et 1 M€ de CP en 2009).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 45 -->
 
 En 2010, deux décrets de transferts pour un montant total de 14 M€ de CP sont intervenus :
 
@@ -1273,7 +1235,6 @@ Les crédits ouverts sur cette action ont été transférés à hauteur de 6 800
 Par ailleurs, sur décision du Premier ministre en date du 12 octobre 2010, une programmation exceptionnelle sur le plan de relance a permis d’engager 2,1 M€ supplémentaires pour financer 6 opérations relevant de la section générale du fonds national d’aménagement du territoire (FNADT).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p046-t143 pages=46 -->
 - **Titre** : GESTION DIRECTE
@@ -1309,7 +1270,6 @@ Un montant total de 705 M€ en autorisations d’engagement et crédits de paie
 La mise en place de ces ressources a fait l’objet du dispositif de contractualisation suivant une convention passée entre les ministères chargés du plan de relance, de l’Écologie et l’AFITF. Le CIACT du 2 février 2009 a précisé la liste des opérations individualisées retenues, pour les différents modes de transport, dans le cadre du plan de relance. Conformément à l’objectif de celui-ci, l’état d’avancement de ces opérations devait permettre l’engagement des commandes et marchés aux entreprises en 2009, les crédits de paiement s’étalant sur 2009 et 2010. Dans l’hypothèse où des opérations retenues au CIACT se heurtaient à des difficultés empêchant leur engagement en 2009, les ressources afférentes ont été redéployées vers d’autres opérations du plan de relance ou de nouvelles opérations, en privilégiant autant que possible un redéploiement au sein de la même région afin de ne pas modifier l’équilibre fixé au CIACT. Ces redéploiements, actés dans le cadre du comité de pilotage du plan de relance, se sont avérés très limités et ont respecté la répartition régionale. Les tableaux suivants précisent, au titre du développement du réseau routier national et du volet ferroviaire, la liste des opérations individualisées financées en 2009 et en 2010 au titre du plan de relance. Ces tableaux tiennent compte des redéploiements intervenus (en AE ou en CP) ainsi que l’exécution comptable finale, fin 2010, en termes d’autorisations d’engagement affectées, engagées et de crédits de paiement mandatés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 47 -->
 
 Il convient de noter que compte tenu du critère même de choix des opérations, qui devaient être prêtes afin de permettre l’engagement des marchés en 2009, le plan de relance a essentiellement contribué à anticiper et à accélérer la réalisation de projets, mais n’a pas eu pour effet de contribuer au lancement d’opérations qui n’auraient pas été retenues dans d’autres circonstances.
 
@@ -1366,12 +1326,10 @@ Il convient de noter que compte tenu du critère même de choix des opérations,
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Dans le cadre du plan de relance, le montant total des engagements (marchés notifiés) sur l’ensemble du volet routier relevant de l’AFITF s’établit fin 2010 à 332,79 M€ (dont 244,12 M€ au titre des programmes de modernisation des itinéraires routiers (PDMI) et 88,67 M€ au titre de la sécurisation des tunnels routiers en Île-de-France) pour une prévision d’exécution fin 2010 de 334,31 M€, soit un taux d’engagement de plus de 99 %. La différence s’explique par les économies réalisées sur les marchés engagés. Le montant des mandatements cumulés fin 2010 sur le volet PDMI s’élève à 226,76 M€ (Cf. tableaux ci-dessus) et correspond aux prévisions d’exécution réalisées début 2010 par les services, compte tenu des délais contractuels fixés dans les marchés de travaux. Le solde de crédits de paiement (17,4 M€) sera mandaté courant 2011. Concernant la sécurisation des tunnels routiers, le montant total des mandatements au titre des crédits du plan de relance s’élève à 49,29 M€. Compte tenu des contraintes d’exploitation sur le réseau autoroutier d’Île-de-France et des délais de travaux en découlant, la réalisation des travaux se poursuivra au delà de 2010. Le comité de pilotage du plan de relance, informé mi 2010, a donné son accord pour l’utilisation des crédits de paiement disponibles pour les travaux de sécurisation des tunnels d’Île-de-France financés hors plan de relance (le montant CP totaux 2010 plan de relance et hors plan de relance s’établissant à 130,4 M€). L’intégralité des crédits de paiement ‘plan de relance’ afférents à la sécurisation des tunnels routiers d’Île-de-France a donc été utilisé fin 2010 dans le cadre du programme 203.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 49 -->
 
 ### 2. Volet ferroviaire
 
@@ -1405,7 +1363,6 @@ Le volet ferroviaire se décompose en trois grandes natures d’opérations :
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p050-t144 pages=50 -->
 - **Titre** : 2.2 Les opérations de régénération
@@ -1446,7 +1403,6 @@ Le volet ferroviaire se décompose en trois grandes natures d’opérations :
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 51 -->
 
 <!-- tableau id=p051-t131 pages=51 -->
 - **Titre** : 2.3 Les grands projets ferroviaires
@@ -1482,7 +1438,6 @@ L’intégralité des ressources a été affectée et engagée. Le total des man
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p052-t126 pages=52-53 -->
 - **Titre** : Voies navigables de France (VNF)
@@ -1522,7 +1477,6 @@ L’intégralité des ressources a été affectée et engagée. Le total des man
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 53 -->
 
 Un montant total de 100 M€ en autorisations d’engagement et crédits de paiements issus du programme 315 a été versé à VNF sur la période 2009-2010. Les crédits de paiement ont été versés sur deux années (50 M€ en 2009 et 50 M€ en 2010). Ces crédits ont pour objectif de mener des actions d’entretien et de reconstruction de barrages. Comme le montre le tableau ci-dessus, l’objectif final de mandatement de 100 M€ à fin 2010 a été atteint par VNF. La plus grande partie des opérations retenues dans le cadre du plan de relance a bénéficié d’une anticipation de réalisation grâce à celui-ci. Toutefois, pour certaines d’entre elles (renseignées A/R) dans le tableau ci-dessus, le plan de relance a permis incontestablement la réalisation d’un programme d’action plus complet grâce aux ressources supplémentaires ainsi mobilisées. Enfin, pour l’opération du canal Seine-Nord Europe, faisant l’objet d’un conventionnement direct entre l’AFITF et VNF, le montant mandaté s’établit fin 2010 à 13,81 M€ au lieu de 20 M€ de ressources mobilisées au plan de relance compte tenu du moindre avancement des travaux préparatoires. Le solde des versements interviendra courant 2011.
 
@@ -1535,7 +1489,6 @@ Le Centre national pour le développement du sport (CNDS), établissement public
 L’ACSE a bénéficié en 2010 d'une subvention de 2 M€ au titre du programme 315 "Programme exceptionnel d'investissements publics", complétant les 2 M€ déjà versés en 2009. Rappel du dispositif mis en place et critères de sélection des projets Ces crédits ont abondé le fonds interministériel de prévention de la délinquance (FIPD), fonds créé par l'article 5 de la loi n°2007-297 et dédié au financement de la vidéoprotection. Ils étaient en particulier fléchés sur le financement de la vidéoprotection, qui constitue, depuis 2010 l'une des priorités du fonds. Ils complètent ainsi l'enveloppe de 30 M€ affectée pour 2010 à ce dispositif, en vue de la réalisation du programme gouvernemental d'installation de 60 000 caméras d'ici la fin de l'année 2011, conformément aux orientations fixées par le Président de la République. L'ACSE ne délègue les crédits de vidéoprotection qu'après examen attentif, en lien avec le Secrétariat général du Comité interministériel de prévention de la délinquance qui détermine les orientations chaque année du FIPD, des demandes de financement des préfectures.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### Fonds de modernisation des établissements de santé publics et privés (FMESPP)
 
@@ -1573,7 +1526,6 @@ Les quatre UMD sont en construction et seront en service début 2012. En janvier
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 55 -->
 
 Les crédits ouverts en LFI et par reports sur cette action ont été transférés à hauteur de 121 820 000 et 24 510 000 en crédits de paiement par deux décrets de transfert, qui ont permis d’abonder les trois programmes suivants :
 
@@ -1602,7 +1554,6 @@ Désamiantage et mise en sécurité du campus de Jussieu : 10 M€ en CP 10 M€
 Dévolution du patrimoine : 20 M€ en AE et en CP En 2009, une expérimentation a été mise en œuvre par le MESR pour la dizaine d’universités candidates à la dévolution dont cinq ont bénéficié de crédits de mise en sécurité préalable (Avignon, Clermont 1, Marne-la-Vallée, Poitiers et Toulouse 1) pour un total de 20 M€ en AE et 11,5 M€ en CP en 2009 auquel s’ajoute 8,5 M€ de CP en 2010.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Schémas directeurs de mise en sécurité : 10 M€ en AE et CP 134 établissements d’enseignement supérieur par le MESR ont bénéficié en 2009 d’une participation au financement de schémas directeurs de mise en sécurité représentant un montant total de 10 M€ en AE et en CP.
 
@@ -1629,7 +1580,6 @@ Actuellement en dépôt à l’ANR, elle est exclusivement destinée aux opérat
 - Dans le cadre du plan de relance de l’économie, des crédits budgétaires du programme 315 ont été affectés aux frais d’ingénierie de l’opération Campus. Ce sont des crédits qui ont été délégués en AE et CP aux établissements.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 57 -->
 
 L’enveloppe de 75 M€ comportait une part de 2,5 M€ destinés au plan d’accompagnement de l’administration centrale. Les 72,50M€ restant sont gérés directement sur le programme 315 au bénéfice des sites eux-même pour le financement de l’ingénierie des projets. Il s’agit :
 
@@ -1651,7 +1601,6 @@ L’enveloppe de 75 M€ comportait une part de 2,5 M€ destinés au plan d’a
 Pour l’enseignement supérieur, l’enveloppe globale prévue au titre du plan de relance était de 445 M€ en AE et 485 M€ en CP. Elle a pour objet le financement d’opérations prêtes à démarrer et l’accélération de travaux déjà en cours dont l’urgence est avérée. Sur ce montant, ont été transférés sur le programme 231 un montant de 20,9 M€ d’AE en 2009 et de 14,27 M€ de CP dont 11,45 M€ en 2009 et 2,82 M€ en 2010 pour permettre le financement d’opérations de construction et réhabilitation de logements étudiants, majoritairement inscrites aux CPER. Le montant de crédits de paiement ayant fait l’objet d’un transfert du programme 315 vers le programme 231 en 2010 est de 2,82 M€ qui étaient initialement prévus pour l’opération hors CPER de transformation de la caserne Vauban à Versailles en logements pour étudiants. Constructions et réhabilitations de logements étudiants inscrites aux CPER : Les autorisations d’engagement programmées lors de CIACT de février 2009 pour les opérations de logements étudiants inscrites dans les CPER, soit 17,024 M€, ont totalement été engagées en 2009. Elles ont permis d’accélérer l’exécution d’opérations inscrites aux contrats de projet Etat-régions 2007-2013 comme la modernisation des résidences étudiantes à Brest ou la restructuration de résidences étudiantes à Grenoble, Lyon et Orléans-la Source. L’enveloppe de crédits de paiement répartie lors du CIACT de février 2009 s’élevait à 11,45 M€ qui avaient été mandatés au 31 décembre 2009. Sur le montant de CP transférés en 2010 sur le programme 231 de 2,82 M€, une somme de 2,523 M€ a contribué au financement des opérations de logements étudiantes inscrites au CPER. Logements étudiants hors CPER : 3,07 M€ en AE transférés sur le programme 231 en 2009. 30 M€ en AE et en CP ont permis d’accélérer la construction et la réhabilitation de logements étudiants hors CPER (CNOUS). Sur cette enveloppe, seuls les crédits de l’opération de transformation de la caserne Vauban à Versailles en logements étudiants ont fait l’objet d’une gestion sur le P231 pour un montant en AE de 3,07 M€ versé en 2009 et  de 0,297 M€ de CP mis en place en 2010. Le solde a fait l’objet d’une gestion directe sur le programme 315.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p058-t135 pages=58 -->
 - **Titre** : Programme 144 « Environnement et prospective de la prospective de défense »
@@ -1685,7 +1634,6 @@ Crédits transférés par la mission Relance vers le programme 144 de la mission
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 59 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1727,7 +1675,6 @@ Les crédits ont été transférés ou redéployés.
 [^1]: 1 Aix en Provence, Bordeaux, Caen, Clermont- Ferrand, Lille, Limoges, Montpellier, Nantes, Rennes,Toulouse, Poitiers 2 Créteil, Poitiers, Rouen, Versailles.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1755,7 +1702,6 @@ Par ailleurs, dans le cadre du plan de relance de l’économie, des crédits bu
 - sous condition, des primes versées aux candidats écartés qui ont remis une offre valide à l’issue de la procédure de souscription d’un contrat de partenariat.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 61 -->
 
 Sur ces 72,5 M€, 56,5 M€ ont été versés en 2009 et 16,0 M€ en 2010 directement aux opérateurs par le programme 315. Le tableau ci-dessous retrace la situation et l’affectation de l’ensemble des moyens aux sites Campus :
 
@@ -1855,7 +1801,6 @@ Toulouse
 Valenciennes
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p062-t147 pages=62 -->
 - **Titre** : ACTION n° 03 : Equipements de défense et de sécurité
@@ -1897,7 +1842,6 @@ Les paiements à ce titre sont élevés à 567 M€ en 2010. Les factures non ho
 Dans le cadre du plan de relance de l’économie, les actions lancées en 2009 ont porté sur des acquisitions anticipées de nouveaux systèmes planifiés en grande partie sur la prochaine loi de programmation militaire et des accélérations de cadences de production. C’est ainsi qu’ont été commandés un bâtiment de projection et de commandement (BPC « Dixmude »), 5 hélicoptères EC725 CARACAL, des munitions, des moyens de protection des forces terrestres tels que des véhicules blindés de transport de troupes (PVP, ARAVIS, VBCI), des moyens de vision nocturne, des moyens de communication (stations sol SYRACUSE III), des équipements pour l’avion Rafale, 4 engins de débarquement amphibie rapides, différents bâtiments de soutien et de servitude pour la marine, 2 avions de surveillance maritime, différents équipements d’autodéfense pour hélicoptères, des données numériques de géographie, des moyens d’essais pour les opérations d’armement, des groupes électrogènes, des nacelles de désignation laser DAMOCLES et des drones tactiques.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 63 -->
 
 De plus, le plan de relance de l’économie a permis de lancer par anticipation des travaux de développement sur le programme satellitaire MUSIS et a donné les moyens de maintenir la cadence de production des avions Rafale. Après les livraisons de tapis de poser pour hélicoptères dès 2009, les livraisons liées aux opérations relance se sont poursuivies en 2010 avec plus de 18 000 munitions de différents types, 15 véhicules ARAVIS, 3 drones SDTI de nouvelle génération, 6 canons dans le cadre de l’opération relative à l’autodéfense des hélicoptères de manœuvre, un kit de blindage pour hélicoptère PUMA. Enfin, en septembre 2010, la mise à flot du BPC « Dixmude » a eu lieu conformément au calendrier prévu, pour une livraison du bâtiment initialement programmée en 2012. Certains de ces matériels ont déjà été projetés sur les théâtres d’opérations extérieures.
 
@@ -1940,7 +1884,6 @@ Au 31 décembre 2010, les dépenses s’établissent à 187 M€ au titre des op
 - la structure intégrée du maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense (SIMMAD). Le remboursement des crédits transférés au programme, qui intervient en déduction de ce qui est programmé au titre de la LPM, s’échelonne sur les budgets 2011 et 2012. Bilan au 31 décembre 2010 194 M€ d’AE au titre du plan de relance de l’économie ont été engagés en 2009 et 194 M€ de CP ont été mis en place et consommés sur les années 2009 et 2010. Au terme de la gestion 2010, 100 % de la dotation transférée au programme a été programmée.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p064-t156 pages=64 -->
 - **Titre** : GESTION DIRECTE
@@ -1993,7 +1936,6 @@ Les crédits ouverts sur cette action ont été transférés à hauteur de 1 410
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 65 -->
 
 Au titre du plan de relance de l’économie par l’investissement, la direction de l’administration pénitentiaire (DAP) s’est vue transférer 50 millions d’euros d’AE dont 33,5 millions d’euros de crédits de paiement ont été mandatés en 2009. Une enveloppe de 16 millions d’euros de crédits de paiement a par ailleurs été déléguée en 2010. L’enveloppe accordée à la DAP, soit 49,5 M€ après redéploiement de 0,5 M€ vers le programme 166 destinés à des opérations d’accessibilité de palais de justice, se subdivise en trois types d’opérations bien spécifiques :
 
@@ -2026,7 +1968,6 @@ Sécurité lutte contre les violences
 9,5 M€). Ce poste a permis d’améliorer la sécurité incendie des établissements pénitentiaires, de mettre à niveau des réseaux d’eau, de réaliser des opérations de câblage et de mise en conformité des installations électriques et des cuisines.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p066-t155 pages=66 -->
 - **Titre** : S’agissant plus spécifiquement de l’outre-mer, ce sont plus de 4,7 M€ qui ont été affectés à la rénovation des établissements pénitentiaires.  Le tableau ci-dessous présente le détail par zone :
@@ -2079,7 +2020,6 @@ Conformément à la décision prise conjointement par l’administration pénite
 Cette action s’inscrit dans la logique du plan de relance qui consiste à accélérer et intensifier à très court terme l’effort d’équipement de l’État. Les projets retenus pouvaient être très rapidement mis en place. Leur « maturité » était suffisante pour générer des décaissements immédiats, conditions qui n’étaient pas remplies pour les QNC.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 67 -->
 
 Au total 7,9 M€ de CP ont été réalisés sur ce volet en 2010. Pour mémoire les AE correspondantes à ses opérations ont été maintenues sur le budget général du BOP DAC 107.
 
@@ -2122,7 +2062,6 @@ Le volet investissement du plan de relance de l’économie, représente pour l�
 En 2009, 20,6 M€ de crédits de paiement ont été consommés sur une ressource de 20,75 M€. En 2010, le montant des crédits de paiement consommés à l’issue de la gestion s’est élevé à 8,17 M€ au regard d’une ressource disponible de 9,9 M€, soit un taux d’exécution global 2009-2010 du plan de relance judiciaire s’élevant à 94,3 %. En 2011, au regard d’un solde non consommé de crédits de paiements 2010 de 1,73 M€ sur le plan de relance, le besoin de CP destiné à achever ce programme d’investissement s’élève à 1,19 M€, en raison de la réduction du coût de certaines opérations, due à des résultats d’appel d’offres avantageux. Parmi ces opérations, il faut distinguer d’une part, une opération d’acquisition suivie de travaux visant à restructurer la cité judiciaire de Brest (4,1 M€) dont le bâtiment a été réceptionné en septembre 2010 et, d’autre part, 46 opérations de rénovation, réparties géographiquement sur 20 régions métropolitaines et 37 départements.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les opérations de restructuration les plus importantes, dont le montant est supérieur à 1 M€, concernent :
 
@@ -2160,7 +2099,6 @@ En complément du décret de transfert du 26 mai 2010 (0,5 M€ en AE et 1,88 M�
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 69 -->
 
 Les AE du plan de relance ont été ouvertes en totalité et consommées dans leur quasi-intégralité en 2009. Les CP prévus en 2009 avaient également été consommés en totalité. Le solde de CP, soit 20 % du plan de relance, a été versé en 2010 et consommé à hauteur de 67,1%. Les crédits de paiement ont été ouverts sur le programme Patrimoines par deux décrets de transfert. Les crédits issus du second décret de transfert étaient destinés aux grands projets d’investissement. Ils ont été exécutés à hauteur de 1M€ de CP pour le chantier de Pierrefitte-sur-Seine et 1,4 M€ pour le Musée des civilisations de l'Europe et de la Méditerranée (fort Saint-Jean et construction du bâtiment Ricciotti). Un complément d'AE a été ouvert par le premier décret de transfert, à hauteur de 0,55 M€, accompagné des CP correspondants, destinés au financement du musée Soulages (Midi-Pyrénées) pour 0,4 M€, et à la rénovation des Tours de Vitré (Bretagne) pour 0,15 M€. En ce qui concerne les monuments historiques, les crédits destinés aux cathédrales ont été consommés dans leur intégralité sur la période 2009-2010 (23,14 M€ en AE et 20,64 M€ en CP). Parmi les opérations les plus significatives, on relève notamment :
 
@@ -2193,7 +2131,6 @@ Cité internationale de la danse à Montpellier (0,13 M€ en CP 2010, pour un m
 En 2010, le taux de consommation des crédits du Plan de relance de l’économie sur le programme 224 est de 100 % en AE et 94 % en CP par rapport aux prévisions d’exécution. Les opérations menées concernent les services déconcentrés et plus particulièrement la DRAC Provence Alpes Côte d’Azur.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En 2010, sur l’action 4 “ accès à la culture ”, 1,99 M€ de CP ont été exécutés pour la poursuite des travaux de modernisation et d’embellissement du Palais des festivals de Cannes et 0,63 M€ pour la rénovation du Théâtre d’Antibes. Le calendrier des travaux relatifs à la banque numérique du patrimoine martiniquais ayant pris du retard, la collectivité territoriale n’a pas été en mesure de consommer les derniers CP (ce sera fait en 2011). Sur l’action 1 “ soutien aux établissements d’enseignement supérieur et insertion professionnelle ”, les opérations des trois écoles ont été clôturées. Ces trois écoles (le conservatoire national supérieur de musique et danse de Lyon (CNSMDL) et les écoles nationales supérieures d’architecture de Rouen et de Bordeaux) avaient bénéficié des crédits du plan de relance pour réaliser des travaux de mise aux normes de sécurité. En titre 5, au titre du Plan de relance, ont également été clôturées les deux opérations pour les travaux culturels pour deux écoles nationales d’art : la Villa Arson à Nice (travaux d’étanchéité des terrasses intermédiaires et basses) ainsi que l’école nationale de la photographie d’Arles (réhabilitation et extension).
 
@@ -2234,7 +2171,6 @@ La dotation de 320 000€ en AE et 100 320 000 € en CP se décompose comme sui
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 71 -->
 
 <!-- tableau id=p071-t143 pages=71 -->
 - **Titre** : GESTION DIRECTE
@@ -2272,7 +2208,6 @@ En 2009, les trois établissements publics susvisés ont bénéficié de crédit
 # PROGRAMME 316
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 73 -->
 
 ### PROGRAMME 316
 
@@ -2289,7 +2224,6 @@ En 2009, les trois établissements publics susvisés ont bénéficié de crédit
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2302,7 +2236,6 @@ En 2009, les trois établissements publics susvisés ont bénéficié de crédit
 Le programme « soutien exceptionnel à l’activité économique et à l’emploi » n’était doté en loi de finances initiale que pour trois de ses sept actions : l’aide au remplacement des véhicules anciens, l’aide à l’embauche dans les très petites entreprises et les politiques actives de l’emploi. L’année 2010 devait à la fois permettre le financement de dispositifs de relance qui étaient montés en puissance au deuxième semestre de l’année 2009, tout en prévoyant graduellement leur retrait ou non reconduction. L’année 2010 s’est traduite par un très fort dynamisme de l’aide au remplacement des véhicules anciens, dont les versements ont atteint 670 M€ (contre 240 M€ inscrits en loi de finances initiale), pour partie financés par redéploiement depuis l’action 4 aide à l’embauche dans les TPE, dispositif qui, tout en connaissant un succès notable, s’exécute en dessous de la prévision initiale. Les crédits de l’action 5, politiques actives de l’emploi auront permis de prendre en charge environ 700 M€ en gestion directe, principalement au titre de l’AER et de l’AFDEF (233 M€), des dispositifs en faveur de l’apprentissage et des mesures en faveur de la jeunesse (120 M€). Des transferts de crédits ont été opérés, pour un montant total de 1.182 M€ permettant principalement de financer un volume plus important de contrats aidés, dans le cadre du plan « Rebond vers l’emploi », financé par l’Etat à un taux majoré de 90%. L’année 2010 se traduit aussi par la non reconduction des dispositifs portés par ce programme. L’aide à l’embauche dans les très petites entreprises a ainsi été prorogée jusqu’au 30 juin 2010, l’aide étant désormais versée sur douze mois, quelle que soit la date d’embauche. La prime au renouvellement des véhicules anciens est passée de 1.000 € en 2009 à 700 € au 1er janvier 2010 puis 500 € au 1er juillet, avant d’être supprimée fin 2010. La plupart des dispositifs relevant des politiques actives de l’emploi ont également expiré fin 2010 : il s’agit des mesures liées à l’apprentissage (prime pour l’embauche d’un apprenti supplémentaire, prime pour l’embauche d’un jeune en contrat de professionnalisation, dispositif « zéro charge » dans les entreprises de plus de 10 salariés), mais également des CAE passerelle ou encore du contrat d’accompagnement formation. Certains versements avaient un caractère ponctuel, strictement limité à l’année 2010, c’est le cas notamment du plan « agir pour la jeunesse ». Enfin, certains des dispositifs qui existaient avant le plan de relance seront en revanche reconduits (allocation de fin de formation, par exemple). Les indicateurs disponibles confirment que les principales mesures portées par ce programme ont bien produit l’effet de soutien ponctuel qui en était attendu : capacité à mettre en place de manière rapide des outils adaptés dans le domaine de la politique de l’emploi, maintien à un niveau élevé du nombre d’immatriculations de véhicules particuliers en 2010, ou encore nombre important de petites entreprises (près de 23.000) ayant bénéficié du fonds de sécurisation du crédit interentreprises.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi RAPPORT ANNUEL DE PERFORMANCES Programme n° 316 75 -->
 
 <!-- tableau id=p075-t189 pages=75 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2333,7 +2266,6 @@ Le programme « soutien exceptionnel à l’activité économique et à l’empl
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2362,7 +2294,6 @@ Le programme « soutien exceptionnel à l’activité économique et à l’empl
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi CRÉDITS DU PROGRAMME Programme n° 316 77 -->
 
 <!-- tableau id=p077-t254 pages=77 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -2387,7 +2318,6 @@ Le programme « soutien exceptionnel à l’activité économique et à l’empl
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2438,7 +2368,6 @@ Le programme « soutien exceptionnel à l’activité économique et à l’empl
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi CRÉDITS DU PROGRAMME Programme n° 316 79 -->
 
 <!-- tableau id=p079-t236 pages=79 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2460,7 +2389,6 @@ Le programme « soutien exceptionnel à l’activité économique et à l’empl
 (*) y.c. FDC et ADP
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2504,7 +2432,6 @@ Le programme « soutien exceptionnel à l’activité économique et à l’empl
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi CRÉDITS DU PROGRAMME Programme n° 316 81 -->
 
 <!-- tableau id=p081-t137 pages=81 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2515,7 +2442,6 @@ Le programme « soutien exceptionnel à l’activité économique et à l’empl
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2551,7 +2477,6 @@ Action n°06 (0,00%)
 Action n°07 (-4,49%)
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 83 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2572,7 +2497,6 @@ ACTION n° 06 : Fonds stratégique d’investissement
 ACTION n° 07 : Distribution de chèques emploi-services universels préfinancés par l’Etat
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2619,7 +2543,6 @@ Mode de calcul : Le taux est égal au ratio des crédits transférés ou consomm
 En 2009, le ratio avait été calculé en considérant les crédits consommés par l’Etat et les opérateurs et en prenant pour source Viziaprog qui n’a plus été renseigné à partir de la fin du mois de novembre 2010. Les données 2009 et 2010 ne sont donc pas comparables. A titre indicatif, le taux de consommation des CP pour l’Etat et les opérateurs atteignait 25,3 % au 30 septembre 2009.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 85 -->
 
 ### INDICATEUR 1.3 : Taux de consommation des AE pour les opérateurs
 
@@ -2678,7 +2601,6 @@ Commentaires techniques
 Mode de calcul : Le programme 316 comporte des actions diverses en faveur d’un soutien exceptionnel à l’activité économique et à l’emploi. De ce fait, le calcul de l’effet d’entraînement sur l’emploi s’est appuyé sur différentes méthodes qui reflètent la nature variée des interventions du plan de relance. Un total synthétique est néanmoins difficile à obtenir pour l’ensemble des mesures du programme 316.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2717,7 +2639,6 @@ Du fait de la diversité des dispositifs, l’impact sur l’emploi a été illu
 concernées par la mesure – 1 600 heures de travail par an – aboutit à un ordre de grandeur de 30 000 emplois sauvegardés en 2010 ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 87 -->
 
 - concernant les contrats aidés marchands, le plan de relance a permis de financer la hausse du nombre de contrats en 2010, passés de 50.000 prévus en LFI à 115.000 réalisés. Cette hausse de 65.000 contrats représente un effet net de 4.550 emplois créés selon la DARES, qui estime qu’un contrat aidé marchand crée en moyenne 0,07 emplois hors effets d’aubaine. Il convient de souligner que ces contrats ont également un effet positif sur l’insertion dans le marché du travail, les statistiques de la DARES montrant qu'ils constituent un "sas" vers l'emploi marchand ;
 
@@ -2747,7 +2668,6 @@ En 2009, les chiffres de l’indicateur concernaient les dispositifs OSEO qui n�
 En 2010, les garanties étaient accordées sur crédits 2010 par le fonds de sécurisation du crédit interentreprises (FSCIE). Pour comparaison, en 2009, le FSCIE avait accordé 1,1 Md€ de garantie pour 4 764 bénéficiaires. La procédure CAP + interne, garantie par le Fonds de sécurisation du crédit interentreprises, a été mise en place au début de l’été 2009. Cette procédure a eu du succès : la production jusqu’au 31 décembre 2010 s’est élevée au total à plus de 4,4 Md€ de garanties CAP+ délivrées. En fin d’année 2010, plus de 6 000 assurés bénéficiaient encore de cette couverture, afin de vendre leur production auprès de 55 000 acheteurs. Cela représentait un montant moyen de près de 13 000 € pour l’opération de crédit interentreprises qui a pu être conservée du fait de l’existence du fonds. Il s’agissait donc d’une procédure qui avait l’intérêt d’irriguer un tissu de PME, voire de très petites entreprises. Le montant de primes correspondant pour le fonds s’est élevé en 2009 à 6,0 M€ net de commissions, et en 2010 à 13,0 M€.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 4 : Contribuer à améliorer la situation de trésorerie des entreprises et plus spécialement des PME
 
@@ -2798,7 +2718,6 @@ Le nombre d’immatriculations en 2009 a été de 2 268 000 et de 2 199 000 en 2
 579 417 « primes à la casse » ont été versées en 2010. L’extinction progressive de la prime a permis au marché automobile de résister et de ne connaître qu’une faible baisse par rapport à 2009.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 316 Soutien exceptionnel à l’activité économique et à l’emploi 89 -->
 
 ### OBJECTIF n° 6 : Favoriser l’emploi dans les très petites entreprises
 
@@ -2847,7 +2766,6 @@ Commentaires techniques
 Il s’agit des seuls dispositifs financés dans le cadre du FISO (Fonds d’investissement social). Il n’est pas tenu compte pour cet indicateur de l’impact de l’aide à l’embauche dans les très petites entreprises (dite « zéro charge TPE ») dont le suivi est assuré par l’indicateur 6.1. En revanche, la réalisation 2010 intègre les données du chômage partiel qui n’avaient pu être intégrées lors du RAP 2009 repris ici. La donnée réalisation 2010 correspond, pour plusieurs des dispositifs financés dans le cadre du FISO, à une estimation du nombre de bénéficiaires. Le tableau ci-dessous donne le détail des entrées dans les différents dispositifs en 2010.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 <!-- tableau id=p090-t125 pages=90 -->
 |  | Réalisation 2010 |
@@ -2896,7 +2814,6 @@ Source des données : Agence des participations de l’Etat.
 Les investissements décidés en 2010 par le FSI et les fonds qu’il finance ont concerné 426 entreprises, pour un montant total de 2,4 Md€. En particulier, 1,7 Md€ ont été investis en direct par le FSI dans 21 entreprises, aussi bien des grandes entreprises (notamment Vallourec, Limagrain, Alcan EP, ST Miroelectronics), que des entreprises de taille intermédiaire (comme Gruau, Cylande, Siclaé, Parisot) ou encore des PME (Inside Contact Less, Cerenis, Nexway et Ludendo par exemple). Parallèlement, 65 entreprises ont bénéficié, pour 200 M€ d’investissement, des fonds créés par le FSI : le Fonds de modernisation des équipementiers automobiles (FMEA), Innobio, le Fonds de consolidation et de developpement des entreprises (FCDE), et le fonds bois (dispositifs créés en 2009) ainsi, depuis 2010, que le FMEA rang 2 et les fonds d’obligations convertibles OC+. Le FMEA rang 2 est un fonds commun de placement doté de 50 M€ et détenu par les équipementiers de rang 1 (Bosch, Faurecia, Hutchinson, Plastic Omnium et Valéo), aux côtés du FSI et du FMEA, qui a vocation à intervenir en fonds propres ou quasi-fonds propres dans les fournisseurs de rangs 2 et plus de la filière automobile. Le dispositif OC+ apporte une réponse adaptée aux entrepreneurs qui ont besoin de fonds propres mais qui ne sont pas prêts à ouvrir le capital de leur entreprise à un moment où sa valorisation est  dégradée. Avec les OC+, le chef d’entreprise a le choix, à l’échéance de l’obligation, entre le remboursement en numéraire et la conversion. Enfin, 500 M€ ont été investis dans les 340 entreprises financées par les 190 fonds partenaires, nationaux ou régionaux, dans le cadre du dispositif FSI-France Investissement. Ainsi, depuis sa création et jusqu’au 31 décembre 2010, le FSI a investi plus de 3,5 Md€, dont 2,4 Md€ en direct, et 1,1 Md€ via des fonds et des fonds de fonds généralistes ou thématiques. Par ailleurs, le FSI a entamé en 2010 la cession d’une partie des titres apportés en juillet 2009, notamment la participation dans Edenred pour environ 200 M€.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2925,7 +2842,6 @@ Les investissements décidés en 2010 par le FSI et les fonds qu’il finance on
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 93 -->
 
 <!-- tableau id=p093-t184 pages=93 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2965,7 +2881,6 @@ Les investissements décidés en 2010 par le FSI et les fonds qu’il finance on
 La totalité des autorisations d’engagement a été soldée.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3002,7 +2917,6 @@ La totalité des autorisations d’engagement a été soldée.
 Le fonds a été créé par l’article 21 de la LFR du 20 avril 2009. Ce fonds doté de 200 M€ est destiné à couvrir, selon les termes de cet article, « le risque de non paiement des encours de crédit client qu’une entreprise a consentis à une PME ou à une entreprise de taille intermédiaire » assuré par des entreprises d’assurance crédit interne agissant dans le cadre de conventions de réassurance conclues à cet effet avec la Caisse centrale de réassurance (CCR). La CCR est par ailleurs chargée de la gestion comptable et financière du fonds. Il s’agit de la procédure dite "CAP+" interne, procédure qui permet de rétablir le crédit interentreprises pour les entreprises dont les assureurs crédits refusent totalement de couvrir le risque. Il existe par ailleurs une procédure "CAP interne", mise en place par l’article 125 de la LFR du 30 décembre 2008, elle aussi gérée par la CCR, où le risque de non paiement est partagé entre la CCR garantie par l’État et l’entreprise d’assurance crédit assureur primaire. Deux procédures similaires dédiées à l’export gérées par la CCR et la Coface, cette dernière agissant également avec la garantie de l’État, ont été par ailleurs mises en place dans le cadre des mesures relance. Les prises en garanties concernant la procédure CAP+ interne pouvaient, aux termes de l’article 120 de la LFI 2010, intervenir jusqu’au 31 décembre 2010. Cette procédure n’a pas été renouvelée en 2011. La procédure CAP + interne, garantie par le Fonds de sécurisation du crédit interentreprises, a été mise en place au début de l’été 2009. Cette procédure a rencontré un certain succès : la production jusqu’au 31 décembre 2010 s’est élevée au total à plus de 4,4 Md€ de garanties CAP+ délivrées. En fin d’année 2010, plus de 6 000 assurés bénéficiaient encore de cette couverture, afin de vendre leur production auprès de 55 000 acheteurs. Cela représentait un montant moyen de près de 13 000 € pour l’opération de crédit interentreprises qui a pu être conservée du fait de l’existence du fonds. Il s’agissait donc d’une procédure qui avait l’intérêt d’irriguer un tissu de PME, voire de très petites entreprises. Le montant de primes correspondant pour le fonds s’est élevé en 2009 à 6,0 M€ net de commissions, et en 2010 à 13,0 M€. Compte tenu du délai qui existe entre la souscription de la garantie et la déclaration des sinistres (trois mois de délai de paiement plus environ un mois de délai de déclaration, voire plus si l’assureur primaire essaye de faire ses meilleurs efforts de récupération lors de difficultés qu’il considère comme passagères), il est encore aujourd’hui difficile de connaître avec précision la sinistralité de cette procédure. ACTION n° 02 : Avances versées sur les marchés publics de l’Etat
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 95 -->
 
 <!-- tableau id=p095-t296 pages=95 -->
 |  | Prévision LFI | Prévision LFI | Prévision LFI | Réalisation | Réalisation | Réalisation |
@@ -3041,7 +2955,6 @@ Le total des crédits ouverts au titre de la gestion 2010 en faveur de la « pri
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les crédits ont été versés à l’ASP qui est chargé d’assurer le suivi et la mise en œuvre de la mesure aménageant le « super bonus » instaurée par le décret du 26 décembre 2007 dans le cadre du dispositif d’aide à l’acquisition de véhicules propres. Cette mesure prend la forme du versement d’une prime :
 
@@ -3082,7 +2995,6 @@ Les crédits ont été versés à l’ASP qui est chargé d’assurer le suivi e
 Les frais de fonctionnement facturés par Pôle emploi pour la gestion de l’ATPE s’établissent pour 2010 à 5,09 M€ en autorisations d’engagement et en crédits de paiement. A cette dépense doivent être ajoutés de manière indicative les 2,57 M€ en autorisations d’engagement et en crédits de paiement qui ont été facturés par Pôle emploi pour la gestion de l’ATPE suite au transfert de la gestion du dispositif au programme 103, transfert qui s’est effectué en septembre 2010.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 97 -->
 
 <!-- tableau id=p097-t150 pages=97 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3110,7 +3022,6 @@ En 2010 l’opérateur a ainsi versé 529,9 M€ aux TPE en 2010 au titre de cet
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p098-t143 pages=98 -->
 - **Titre** : CRÉDITS TRANSFÉRÉS
@@ -3157,7 +3068,6 @@ A ces transferts s’ajoutent les crédits reportés au titre du plan de relance
 Par les décrets n° 2010-1076, 2010-1339 et 2010-1498 des 10 septembre, 8 novembre et 7 décembre 2010, des crédits de l’action 5, Politiques actives de l’emploi, du programme 316 ont été transférés vers le programme 102, à hauteur de 989 M€ en autorisations d’engagement et en crédits de paiement, pour le financement des dépenses réalisées au titre des contrats aidés résultant du plan de relance. Le financement a porté notamment sur la majoration du taux de prise en charge par l'État des contrats aidés souscrits dans le secteur non marchand. La majoration du taux de prise en charge des contrats aidés du secteur non marchand avait déjà fait l'objet d'un financement du Plan de relance en 2009. En effet, du fait de la crise, le secteur associatif, principal utilisateur des contrats aidés non-marchands, se trouvait dans l'incapacité d'embaucher dans les conditions de prise en charge initialement prévues en LFI pour 2009. La tenue des objectifs de placement en volume justifiait une mesure temporaire de renforcement de l’aide apportée par l'Etat pour chaque contrat.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 99 -->
 
 Ainsi, à compter du 1er avril 2009, instruction avait été donnée pour que les nouveaux CAE signés soient subventionnés en moyenne à 90% du SMIC horaire brut au lieu des 70% usuels, cette majoration devant être financée par le Plan de relance. Le marché de l'emploi ne donnant pas de signaux de reprise durable en 2010, cette mesure a été reconduite pour toutes les embauches réalisées en contrat aidé non marchand (contrat unique d'insertion du secteur non marchand et contrat d'accompagnement dans l'emploi dans les DOM) au cours de l'exercice 2010. Pour éviter une gestion trop complexe des contrats aidés, le financement de la majoration du taux d’aide n’a pas été effectué directement depuis la mission Plan de relance, ce qui aurait supposé une double imputation budgétaire des aides apportées et rendu très complexe la procédure de prescription, alors que l’objet de cette mesure était de faciliter l’entrée en contrats aidés. Le choix a donc été fait de transférer les crédits afférents sur le programme 102 « Accès et retour à l’emploi » relevant du ministère chargé de l’emploi. Afin d’en simplifier le calcul, la mesure est conçue comme un financement forfaitaire complémentaire accordé par mois travaillé quelle que soit la durée hebdomadaire de travail effective ou le taux de financement, ces décisions relevant in fine du prescripteur du contrat aidé, qui peut moduler l’un et l’autre. Le montant forfaitaire s’établit à 20% du SMIC pour 20 heures hebdomadaires (plancher légal du temps de travail en contrat aidé), ce qui correspond à la majoration du taux d’aide d’un contrat non-marchand de 70% (taux moyen prévu en temps normal) à 90%. En 2010, 374 667 CUI-CAE et 28 101 CAE dans les DOM ont été signés. La durée moyenne de ces contrats signés en 2010 est de 8,62 mois. Les moyens transférés depuis le programme 316 vers le programme 102 pour le financement de cette mesure ont en outre servi à la couverture du coût de la majoration des contrats prescrits entre le 1er avril et le 31 décembre 2009.
 
@@ -3191,7 +3101,6 @@ Par ailleurs, dans le cadre du Plan « Rebond vers l'emploi » à destination de
 Ces contrats supplémentaires destinés à lutter contre les effets de la crise sur l’emploi ont été financés pour partie par le plan de relance de l’économie selon les mêmes modalités de décrets de transfert depuis le programme 316.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En définitive, la prise en charge par le Plan de relance des mesures au titre des contrats aidés s'établit en 2010 à 1005 M€ en AE et en CP. Les crédits reportés au titre du plan de relance ont été intégralement consommés (22,5 M€) au profit des contrats aidés au taux majoré.
 
@@ -3216,7 +3125,6 @@ Par les décrets n°2010-557 et 2010-1076 des 26 mai et 10 septembre 2010, des c
 Dans le cadre du Plan « Agir pour la jeunesse » annoncé par le Président de la République le 29 septembre 2009, une dotation de 120 M€, inscrite sur le programme 316 de la Mission Plan de relance de l’économie, était initialement prévue afin de renforcer les moyens alloués aux politiques en faveur de l’insertion des jeunes déployées sur le programme 102.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 101 -->
 
 Les mesures ayant bénéficié d’un abondement par voie de décret de transfert depuis le programme 316 vers le programme 102 à hauteur de 120 M€ sont les suivantes :
 
@@ -3252,7 +3160,6 @@ Dans le cadre du Plan « Agir pour la jeunesse », une dotation de 35 M€ en au
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 A ce transfert, s’ajoutent les crédits reportés de 2009 vers 2010 (122,6 M€). La gestion du plan de relance sur le programme 103 s’est faite en deux étapes. 1/ La LFI des programmes 316 et 103 prévoyait un transfert en gestion de 51 M€ du P316 vers le P103 afin de financer la part du financement du contrat de transition professionnelle (CTP) destinée à être versée à Transitio, filiale de l’AFPA, chargée de le mise en place du CTP dans les sept premiers bassins d’emploi (Charleville-Mézières, Montbéliard, Morlaix, Saint-Dié, Toulon, Valenciennes et Vitré). 2/ En cours de gestion, une partie des dispositifs initialement gérés en direct depuis le P316 ont été transférés au P103 en anticipation de la gestion 2011. Il s’agit des dispositifs de contrat d’accompagnement formation (CAF), CTP, convention de reclassement personnalisée (CRP), prime apprenti supplémentaire, prime contrat de professionnalisation, et zéro charges apprenti. Les autres dispositifs ont été gérés en direct depuis le P316 jusqu’à la fin de l’année 2010. La gestion de ces dispositifs est expliquée dans la partie « gestion directe » du présent document.
 
@@ -3278,7 +3185,6 @@ Les versements ont bénéficié d’un double financement par le programme 103 e
 1,175 M€ en AE et CP ont contribué à la mise en place d’une infrastructure interministérielle de suivi des jeunes en situation de décrochage scolaire dans le cadre du plan « Agir pour la jeunesse ».
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 103 -->
 
 Les publics concernés :
 
@@ -3323,7 +3229,6 @@ Le plan « Agir pour la jeunesse » pour la période 2010-2013 prévoit un dispo
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3367,7 +3272,6 @@ Le reste des dépenses de fonctionnement a couvert essentiellement les frais de 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 105 -->
 
 ### Fonds d’expérimentation pour la jeunesse (FEJ)
 
@@ -3406,7 +3310,6 @@ En 2010, le nombre d’entrées dans le dispositif s’établit à 21 000. Au to
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Un engagement total de 220 M€ a été effectué en 2010. Les versements à Pôle Emploi ont atteint 177,5 M€ auxquels il convient d’ajouter un trop versé 2009 de 11,1 M€.  Cette mesure a été intégralement payée depuis le programme 316
 
@@ -3445,7 +3348,6 @@ Pôle Emploi a versé 69 M€ en 2010 au titre de la part État de l’AFDEF. En
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 107 -->
 
 <!-- tableau id=p107-t128 pages=107 -->
 - **Titre** : AFDEF : coût 2010 des entrées 2010 – AE = CP
@@ -3484,7 +3386,6 @@ Annoncée par le Président de la République le 24 avril 2009 et créée par le
 En 2010, 87 555 embauches ont bénéficié de la prime à l’embauche en contrat de professionnalisation. Parmi ces dossiers, 30,5% concernent des jeunes ayant un niveau d’études inférieur au bac.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les versements effectués par Pôle emploi aux entreprises bénéficiaires atteignent le montant total de 80,89 M€. Ce montant regroupe les versements relatifs à la prise en charge des nouvelles entrées 2010 ainsi que la liquidation des 10 816 dossiers d’embauches 2009.
 
@@ -3519,7 +3420,6 @@ Le dépassement de l’enveloppe budgétaire initiale est du au dynamisme de la 
 La consommation excédentaire des crédits qui en résulte a pu être couverte tout d’abord par l’existence d’un solde de trésorerie positif de Pôle emploi à l’issue de l’année 2009. En effet, un versement de 32,3 M€ avait été effectué à Pôle emploi en 2009, sur lequel l’opérateur a versé aux entreprises bénéficiaires de l’aide 6,8 M€. Ce sont ensuite des opérations de redéploiement des crédits entre les mesures du plan de relance en faveur de l’apprentissage qui ont permis de couvrir les besoins de financement identifiés sur le dispositif.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 109 -->
 
 Cette dépense a été réalisée à hauteur de 74,43 M€ en autorisations d’engagement et en crédits de paiement depuis le programme 103 et 87,83 M€ en autorisations d’engagement et 88,65 M€ en crédits de paiement depuis le programme 316.
 
@@ -3558,7 +3458,6 @@ L’aide est versée par l’Agence de services et de paiement (ASP), avec laque
 3,7 M€ ont été versés à l’ASP en 2010, sachant que l’écart entre l’avance versée en 2009 et les primes versées part l’ASP en 2009 ont fait apparaître une trésorerie de 12,2 M€. La totalité de cette dépense a été versée depuis le programme 316.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Cette dépense constitue un transfert aux entreprises. Contrats initiative emploi pour des jeunes dans des secteurs prioritaires
 
@@ -3603,7 +3502,6 @@ Cette dépense a été intégralement financée depuis le programme 316.
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 111 -->
 
 ### Contrat d’accompagnement formation (CAF)
 
@@ -3638,7 +3536,6 @@ En 2009, 3 846 médiateurs ont été recrutés (3 208 en CAE et 638 en CaV) sur 
 Cette dépense a été intégralement prise en charge par le programme 316 en 2010.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p112-t147 pages=112 -->
 - **Titre** : ACTION n° 06 : Fonds stratégique d’investissement
@@ -3687,7 +3584,6 @@ Afin de soutenir la demande dans le secteur des services à la personne, une aid
 - des bénéficiaires au titre des mois de janvier février ou mars 2009 du complément de libre choix du mode de garde de la prestation d’accueil du jeune enfant mentionné au 4e de l’article L. 531-1 du code de la sécurité sociale (CMG) sous certaines conditions de ressources.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 113 -->
 
 Par ailleurs, sur prescription de Pôle emploi, une aide exceptionnelle pouvait être versée sous forme de CESU à des demandeurs d’emploi ayant des enfants à charge lorsqu’ils reprennent une activité ou à l’occasion d’une entrée en formation.
 
@@ -3702,7 +3598,6 @@ Du fait d'un coût de la mesure inférieur aux prévisions, un rétablissement d
 # PROGRAMME 317
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 115 -->
 
 ### PROGRAMME 317
 
@@ -3719,7 +3614,6 @@ Du fait d'un coût de la mesure inférieur aux prévisions, un rétablissement d
 <!-- /sommaire -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3732,7 +3626,6 @@ Du fait d'un coût de la mesure inférieur aux prévisions, un rétablissement d
 Le programme « Effort exceptionnel en faveur du logement et de la solidarité » a mobilisé près de 3 milliards d’euros sur 2009 et 2010 en faveur de mesures de relance ciblées d’une part sur le secteur du logement et de la rénovation urbaine, et d’autre part sur le soutien au pouvoir d’achat en faveur des ménages les plus modestes. Dans le secteur du logement, les crédits transférés en 2010 vers les programmes 135 « Développement et amélioration de l’offre de logement » et 123 « Conditions de vie outre-mer » ont permis de soutenir la construction de logements locatifs sociaux, aussi bien outre-mer qu’en métropole et en mettant l’accent sur les zones tendues, de développer l’accession sociale à la propriété, de financer de nouvelles places d’hébergement et de procéder à des opérations d’aménagement foncier outre-mer. Les crédits relance ont permis de financer plus de 21.000 logements en 2010, et le nombre total de logements sociaux financés aura dépassé 131.000, un niveau inégalé depuis plusieurs décennies. Compte tenu des délais inhérents à la mise en œuvre de tels programmes d’investissements, le financement des opérations de construction de logements sociaux liées au plan de relance se poursuivra en 2011 et au-delà, grâce au report des crédits relance et aux crédits ordinaires de la mission « Ville et logement ». Par ailleurs, des paiements à l’ANRU à hauteur de 150 M€ et à l’ANAH à hauteur de 67 M€ ont permis de solder les engagements pris en 2009 vis-à-vis de ces deux opérateurs. Au total, sur 2009 et 2010, les 350 M€ du plan de relance versés à l’ANRU lui auront permis d’accélérer la rénovation urbaine en déclenchant de l’ordre de 4 milliards d’euros de travaux. Le fonds exceptionnel de 200 M€ géré par l’ANAH aura permis de rénover en deux ans près de 90.000 logements dans le cadre d’opérations de lutte contre l’habitat indigne et de rénovation thermique du parc privé. En matière de soutien au pouvoir d’achat des ménages les plus modestes, le revenu supplémentaire temporaire d’activité (RSTA), mis en place outre-mer en 2009, a été prorogé en 2010, mais la dépense a été nettement inférieure aux crédits ouverts en loi de finances car les versements à la CNAV opérés en 2009 ont permis de couvrir une part importante des prestations versées en 2010. Cette faible consommation sur le RSTA a permis des redéploiements de crédits vers d’autres actions prioritaires du plan de relance sur lesquelles la dépense s’est avérée plus dynamique (prime à la casse et mesures de politique active de l’emploi).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité RAPPORT ANNUEL DE PERFORMANCES Programme n° 317 117 -->
 
 <!-- tableau id=p117-t189 pages=117 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -3754,7 +3647,6 @@ Le programme « Effort exceptionnel en faveur du logement et de la solidarité �
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3781,7 +3673,6 @@ Le programme « Effort exceptionnel en faveur du logement et de la solidarité �
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité CRÉDITS DU PROGRAMME Programme n° 317 119 -->
 
 <!-- tableau id=p119-t254 pages=119 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -3806,7 +3697,6 @@ Le programme « Effort exceptionnel en faveur du logement et de la solidarité �
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3857,7 +3747,6 @@ Le programme « Effort exceptionnel en faveur du logement et de la solidarité �
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité CRÉDITS DU PROGRAMME Programme n° 317 121 -->
 
 <!-- tableau id=p121-t236 pages=121 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3879,7 +3768,6 @@ Le programme « Effort exceptionnel en faveur du logement et de la solidarité �
 (*) y.c. FDC et ADP
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3928,7 +3816,6 @@ Le programme « Effort exceptionnel en faveur du logement et de la solidarité �
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité CRÉDITS DU PROGRAMME Programme n° 317 123 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3954,7 +3841,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3990,7 +3876,6 @@ Action n°06 (0,02%)
 Action n°07 (94,05%)
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 125 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4011,7 +3896,6 @@ ACTION n° 06 : Prime aux familles modestes ayant des enfants scolarisés
 ACTION n° 07 : Revenu supplémentaire temporaire d’activité
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4080,7 +3964,6 @@ En 2009, le ratio avait été calculé en considérant les crédits consommés p
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 127 -->
 
 <!-- tableau id=p127-t199 pages=127 -->
 - **Titre** : Commentaires techniques
@@ -4133,7 +4016,6 @@ Pour les autres mesures, le ratio utilisé est généralement de 11,6 emplois po
 Les emplois sont indiqués en quantité de travail, l’unité étant l’équivalent temps plein (ETP) an.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Les ratios utilisés intègrent les emplois directs (personnes sur le chantier) et les emplois indirects dans la filière concernée. Ils n’incluent pas les emplois indirects en dehors de la filière.
 
@@ -4156,7 +4038,6 @@ Etant donné la variété des travaux financés (construction, réhabilitation, 
 L’Anah octroie des subventions pour des travaux de rénovation. Ces subventions ne représentent qu’une partie des travaux financés, avec un effet de levier estimé à 3. Il s’agit d’une moyenne dans la mesure où le taux de subvention (inverse de l’effet de levier) varie pour les trois sous actions concernées par le plan de relance. Cette estimation est approximative car le périmètre des travaux pouvant faire l’objet de subvention peut différer du montant exact des travaux. Le ratio utilisé est celui de la rénovation de bâtiment, soit 18,2, plus élevé que celui utilisé pour la construction neuve. En terme de calendrier, en dehors des avances, les subventions sont notifiées aux propriétaires et payées sur présentation des factures. Leur paiement intervient donc après la réalisation des travaux. Le ratio a été appliqué aux paiements effectivement réalisés par l’agence, d’où une minoration des emplois effectivement créés ou sauvegardés en 2010. Le résultat est de 1 219 emplois en 2010.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 129 -->
 
 ### Modernisation des centres d'hébergement
 
@@ -4199,7 +4080,6 @@ Commentaires techniques
 Source des données : Services déconcentrés du MEDDTL
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Mode de calcul : La comptabilisation du nombre de logements liée au plan de relance a été validée et évaluée par un cabinet indépendant à partir des renseignements indiqués par les services déconcentrés lors de l’instruction des dossiers de demande d’aide de l’Anah dans l’application Op@l (application de suivi des aides de l’Anah). Selon le type de demandeur le fléchage sur les financements des crédits du plan de relance était effectué comme suit :
 
@@ -4224,7 +4104,6 @@ En 2009, dans le cadre du plan de relance de l'économie, l'Agence nationale de 
 - 28 M€ ont été affectés à des travaux d’humanisation des centres d'hébergement d’urgence. En 2009, 220 M€ d’AE et 153 M€ de CP ont été versés à l’Anah et 8 M€ d’AE et 75 M€ de CP en 2010. Les financements du plan de relance ont permis l’amélioration de 79 886 logements au bénéfice de propriétaires bailleurs, occupants et de copropriétés en 2009 et de 9 303 logements de propriétaires occupants modestes en 2010 soit au total 89 189 logements traités pour une cible de 80 000. Ainsi, l’objectif affecté à l’Anah a largement été atteint. Cette réussite a pour partie conduit à la création, dans le cadre du grand emprunt, du Fonds d’aide à la rénovation thermique (FART) afin de poursuivre la lutte contre la précarité énergétique. Désormais ce sont 500 M€ qui sont prévus sur 8 ans pour poursuivre le travail initié avec près de 100 M€ de crédits du plan de relance affectés à l’aide des propriétaires occupants les plus modestes.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 131 -->
 
 ### OBJECTIF n° 4 : Soutenir le secteur du bâtiment en accélérant l’effort de rénovation urbaine
 
@@ -4251,7 +4130,6 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 13 000 constructions de logements sociaux ; 31 500 logements réhabilités ; 19 500 logements résidentialisés ; 200 opérations d’aménagements ; 150 équipements publics ; 15 opérations d’accession sociale ; 20 opérations commerciales ; 90 opérations d’ingénierie. La mise en œuvre de ces opérations s’est poursuivie en 2010 et 51 millions d’euros ont été payés par l’agence aux maîtres d’ouvrage, ce qui porte le montant cumulé des paiements à 185 millions d’euros fin 2010. Les paiements suivants interviendront au fur et à mesure de l’avancement des chantiers et s’échelonneront jusqu’en 2012.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4280,7 +4158,6 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 133 -->
 
 <!-- tableau id=p133-t184 pages=133 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4320,7 +4197,6 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 La totalité des autorisations d’engagement a été soldée.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4364,7 +4240,6 @@ En 2010, 162 M€ en AE et 166,33 M€ en CP ont été transférés du programme
 - 15 000 logements sociaux et très sociaux bénéficiant de prêts locatifs à usage social (PLUS) ou de prêts locatifs aidés d’intégration (PLAI), repartis à parts égales, - 15 000 logements sociaux neufs financés en prêt locatif social (PLS) réalisés par des promoteurs privés pour des investisseurs privés, dits « PLS privés ».
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 135 -->
 
 Un total de 21 439 logements a été financé au titre du plan de relance en 2010 : 7 591 PLUS et 7 505 PLAI, ainsi que 6 343 PLS privés. L’intégralité des capacités d’engagement du plan de relance a été mobilisée (150 M€), à laquelle il a fallu ajouter près de 22 M€ des crédits du programme 135 pour financer le surcoût engendré par la construction en zone tendue, ce qui représente un total de près de 172 M€ votés en loi de finances initiale. Au total, grâce au soutien du plan de relance, 131 509 logements locatifs sociaux auront été financés en 2010, un niveau inégalé depuis plusieurs décennies. Le plan de relance a donc fortement contribué à la construction de logements locatifs sociaux en France, permettant de répondre aux besoins et de soutenir au mieux l’emploi. Le plan de relance a en outre eu un effet d’accélération sur les dépôts de dossier tout au long de l’année 2010 grâce à la mise en place d’une prime pour les logements locatifs sociaux neufs financés en zones A et B1 avant le 30 juin 2010, à hauteur de 1 000 € pour les PLAI et de 500 € pour les PLUS. La méthodologie retenue pour distinguer les logements financés au titre du plan de relance de l’économie des logements financés par des crédits de droit commun a été la suivante :
 
@@ -4379,7 +4254,6 @@ PLUS et 7 500 PLAI, ont été considérés comme des logements « relance » ; l
 Le tableau suivant récapitule les taux de consommation des crédits disponibles au titre du plan de relance de l’économie en 2010 en rapportant la consommation, d’une part aux crédits prévus dans l’action 1 « Soutien à la construction et à l’accession sociale » du programme 317 « Effort exceptionnel en faveur du logement et de la solidarité », d’autre part, aux crédits effectivement transférés vers le programme 135 « Développement et amélioration de l’offre de logement ». La différence n’est effective qu’en crédits de paiement dans la mesure où, par construction, les crédits transférés ou reportés, ne pouvaient être consommés dans l’année 2010 en raison du caractère pluriannuel des paiements pour les opérations de logement locatif social et d’hébergement.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p136-t113 pages=136 -->
 |  | Logement locatif social | Hébergement | Pass-foncier | Total |
@@ -4418,7 +4292,6 @@ Le tableau suivant récapitule les taux de consommation des crédits disponibles
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 137 -->
 
 <!-- tableau id=p137-t135 pages=137 -->
 - **Titre** : Programme 123 « Conditions de vie outre-mer »
@@ -4445,7 +4318,6 @@ Sur les 30 M€ prévus au titre du plan de relance logement en 2010, 30 M€ d�
 - En matière de résorption de l’habitat insalubre, deux opérations ont été financées, engagée pour l’une et poursuivie par une tranche complémentaire pour l’autre, pour 2,62 M€ : la première en Guyane, en faveur de 155 logements sur la commune de Apatou, et la seconde à Mayotte, sur la commune de Chiconi. Aménagement foncier réalisé via l’agence des « 50 pas » et l’EPAG : Sur les 9,32 M€ engagés en 2009, 5,34 M€ de paiements ont été effectués en 2010 au titre de l’agence des 50 pas et de l’EPAG, chargés de l’aménagement de quartiers en Guadeloupe, en Martinique et en Guyane. Dans ces trois départements, les aménagements sont coûteux du fait des conditions de sols et d’urbanisation dans des secteurs loin des équipements existants. Les plans de financement actuellement envisagés font appel, de manière importante, aux communes dont les ressources de financement sont faibles, ce qui ralentit le rythme des opérations d’aménagement malgré les études réalisées. Le plan de relance, par un allègement de la part des communes, avait permis de lancer en 2009 plusieurs opérations prêtes à démarrer et leur réalisation se poursuit en 2010. Aménagement foncier urbain : Au titre de l’aménagement foncier, 9,58 M€ ont été engagés en 2010, dans la continuation des opérations ouvertes en 2009. L’objectif est de financer les travaux d’aménagement d’opérations par un abondement du FRAFU ou le remboursement de la surcharge foncière afin de faciliter le lancement des programmes de logements sociaux en allégeant la participation financière des collectivités. Dans ce cadre, ce sont plus de 1800 logements qui sont concernés en Guadeloupe (275), en Guyane (476) et en Martinique (1109).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p138-t143 pages=138 -->
 - **Titre** : En 2010, les engagements et mandatements se sont répartis comme suit :
@@ -4499,7 +4371,6 @@ Sur les 30 M€ prévus au titre du plan de relance logement en 2010, 30 M€ d�
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 139 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4550,7 +4421,6 @@ L’objectif principal des crédits du Plan de relance était de débloquer en 2
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4596,7 +4466,6 @@ Les crédits ouverts sur cette action ont été transférés à hauteur de 12 00
 Hébergement 0,92 M€ en AE et 13,33 M€ en CP ont été reportés de 2009 en 2010 et 12 M€ en AE et 18,67 M€ en CP ont été transférés en 2010 du programme 317 « Effort exceptionnel en faveur du logement et de la solidarité » vers le programme 135 « Développement et amélioration de l’offre de logement ». Ces crédits avaient pour objet de financer de nouvelles places d’hébergement, dans le but notamment de diminuer le nombre de personnes par chambre (« desserrement » des places existantes). Une subvention spécifique, dite « produit spécifique hébergement », finançant la création de places d’hébergement selon des modalités codifiées dans le code de la construction et de l’habitation afin d’en faciliter la production et d’en maîtriser les coûts de fonctionnement, a été créée par le décret n° 2009-1293 du 26 octobre 2009 relatif au financement des résidences hôtelières à vocation sociale et à la création d’établissements d’hébergement. Les taux pour cette subvention sont les mêmes que ceux qui sont applicables aux logements mentionnés pour les PLAI, mais peuvent être portés à 50 % du prix de revient pour les dossiers instruits dans le cadre du plan de relance de l’économie, afin d’accélérer leur réalisation. En outre, une dérogation à ce taux maximum de la subvention peut être autorisée par le préfet de région. Le taux de subvention est alors décidé par le préfet de département en fonction de l’optimisation des coûts de fonctionnement dans la limite de 80 %. Au titre du plan de relance, 358 logements dans 19 structures ont été financés en 2010. 1,457 M€ ont été mandatés en 2010. GESTION DIRECTE
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 141 -->
 
 <!-- tableau id=p141-t328 pages=141 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -4630,7 +4499,6 @@ Dans le cadre du plan de relance de l'économie, l'Agence nationale de l’habit
 Adoma 25 millions d’euros ont été versés à Adoma en 2010 en deux tranches de 18 M€ et 7 M€. Grâce à ces fonds, Adoma a contribué à la réalisation de solutions d’hébergement, à la création de places en maisons-relais, à la réalisation d’opérations de traitement de l’habitat, à la réhabilitation de foyers de travailleurs migrants et à la création de résidences sociales. ACTION n° 05 : Prime de solidarité active
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p142-t198 pages=142 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -4677,7 +4545,6 @@ Les paiements réalisés en 2010 (1,9 M€) ont été constitués par des régul
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 143 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4722,7 +4589,6 @@ Les paiements réalisés en 2010 (1,9 M€) ont été constitués par des régul
 La gestion du revenu supplémentaire temporaire d’activité (RSTA) a été confiée par l’État à la CNAV et à la caisse de prévoyance sociale de Saint-Pierre-et-Miquelon par une convention de gestion en date du 10 juillet 2009, et les relations financières avec l’État ont été fixées pour 2010 par une convention en date du 26 février 2010. Conformément à cette convention, un versement de 10 M€ en autorisations d’engagement et en crédit de paiement, correspondant aux frais de gestion du dispositif, a été effectué au profit de la CNAV le 1er mars 2010.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p144-t150 pages=144 -->
 - **Titre** : DÉPENSES D’INTERVENTION

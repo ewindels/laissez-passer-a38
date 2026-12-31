@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Publications officielles et information administrative
 
@@ -112,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -135,7 +132,6 @@ Avec l’arrêt de l’impression du Journal officiel(JO) le 1er janvier 2016, l
 En 2016, la DILA a mené une réflexion sur l’évolution des modes de production de ses publications. Une étude a permis de finaliser un projet d’acquisition d’une plate-forme éditoriale. Le chantier de convergence entre les logiciels de gestion Chorus et Oracle s’est accéléré en 2016 en vue de l’intégration dans l’outil Chorus des dépenses et dans le PGI Oracle des recettes de la DILA. En 2016, les travaux de montée de version de l’outil ORACLE EBS ont été conduits pour une mise en production en mars 2017. Sur le plan immobilier, en raison de la vente des locaux du quai Voltaire et de l’installation d’une partie des agents du secrétariat général au sein du centre de gouvernement de Ségur, une importante opération de restructuration des locaux situés rue Desaix a été lancée pour permettre, par la création de nouveaux bureaux et la redistribution des locaux, l’accueil en 2018 des agents du quai Voltaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 9 -->
 
 L’exercice 2016 affiche des réductions de dépenses importantes qui permettent à la DILA, de respecter l’objectif de maîtrise des finances publiques sans pour autant négliger d’investir pour moderniser ses activités. Ces efforts d’économies ont porté sur les dépenses de fonctionnement et de personnel. La DILA a ainsi internalisé certaines activités générant des économies substantielles.
 
@@ -146,7 +142,6 @@ L’effort de maîtrise des dépenses a également concerné la gestion des effe
 Parallèlement à ce dispositif, le plan de réduction des personnels de la Société anonyme de composition et d’impression du Journal officiel (SACI-JO) relatif à la « mutualisation, la mutation et la modernisation » de la SACI-JO (plan 3M), mis en œuvre en août 2016 pour une durée de 6 ans, a concerné 28 salariés en 2016.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission PRÉSENTATION BUDGÉTAIRE PLR 2016 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -178,7 +173,6 @@ Parallèlement à ce dispositif, le plan de réduction des personnels de la Soci
 [^1]: 1 FDC (fonds de concours), ADP (attribution de produits)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Publications officielles et information administrative RECETTES CONSTATÉES Mission 11 -->
 
 ## RECETTES CONSTATÉES
 
@@ -237,7 +231,6 @@ Total des recettes nettes du budget annexe 197 000 000 192 134 745 -4 865 255
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission RECETTES CONSTATÉES PLR 2016 -->
 
 Initialement fixées à 197 M€ au PLF pour 2016, les prévisions de recettes ont été révisées en début de gestion 2016 à 184 M€. Cet ajustement de la programmation s’explique par les récentes mesures réglementaires relatives à l’achat public susceptibles d’affecter le niveau des recettes d’annonces publiées au bulletin officiel des annonces des marchés publics (BOAMP). De plus, des incertitudes liées au recouvrement des factures relatives aux annonces publiées au bulletin officiel des annonces civiles et commerciales (BODACC) – dont les travaux de collecte, facturation et recouvrement assurés par l’Office spécialisé de publicité (OSP) depuis 1910 ont été internalisés en 2016 – ont incité à la prudence. En cours d’exécution, si la baisse des recettes du BOAMP s’est confirmée, les encaissements des factures BODACC n’ont quant à eux pas subi de tensions et ont même été supérieurs à 2015. La prévision a ainsi été révisée à 192 M€ en cours d’année. L’exécution s’établit à 192,1 M€, soit 100 % de la prévision ajustée en cours d’exercice mais en recul par rapport à 2015 (2 %). Pour l’analyse de cette exécution, il convient de distinguer les recettes d’annonces des recettes hors annonces. Recettes annonces
 
@@ -258,7 +251,6 @@ Concernant les travaux d’imprimerie, la dématérialisation intégrale du Jour
 Enfin, les recettes diverses ont été plus importantes en 2016 qu’en 2015 pour atteindre 2,8 M€. Elles concernent les recettes non liées aux activités de la DILA telles que les remboursements de la direction des services administratifs et financiers (DSAF) pour l’occupation des locaux de la tour Mirabeau, la régie de recette de la restauration de Desaix ou encore la constatation en recettes exceptionnelles des encaissements liés aux avoirs des administrations.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -286,7 +278,6 @@ Enfin, les recettes diverses ont été plus importantes en 2016 qu’en 2015 pou
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -310,7 +301,6 @@ Enfin, les recettes diverses ont été plus importantes en 2016 qu’en 2015 pou
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -335,7 +325,6 @@ Enfin, les recettes diverses ont été plus importantes en 2016 qu’en 2015 pou
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -368,7 +357,6 @@ Enfin, les recettes diverses ont été plus importantes en 2016 qu’en 2015 pou
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 Publications officielles et information administrative ANALYSE DES COÛTS Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -389,7 +377,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 La ventilation des dépenses indirectes au sein d’un même programme ne concerne que le programme 623 «Édition et diffusion ». Elle s’effectue de l’action 02 « Information administrative, édition publique et promotion » au profit de l’action 01 « Diffusion légale » pour 7,8 M€. Elle ne concerne que les dépenses  « hors production » de l’action 02 qui se chiffrent à 21,5 M€ dont 36 % se déversent ainsi sur l'action1.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission ANALYSE DES COÛTS PLR 2016 -->
 
 La ventilation entre programmes s'effectue exclusivement depuis le programme 624 « Pilotage et ressources humaines »au profit du programme 623 « Édition et diffusion » qui porte les dépenses « Métiers » du budget annexe Publications officielles et information administrative (BAPOIA),pour un total de 90,2 M€. Le programme 623 est alimenté à hauteur de 23,4 M€ sur l'action 1 et 66,8 M€ sur l'action 2.
 
@@ -406,7 +393,6 @@ Enfin, l’action 04 regroupe les dépenses relatives aux prestations assurées 
 La consommation totale des dépenses complètes 2016 du présent projet de loi de règlement est de 14,9 M€ inférieure au projet de loi de finance (PLF) pour 2016 soit une variation de -8,2 %. Cette variation à la baisse est principalement le fait des dépenses constatées sur le programme 623 « Édition et diffusion » puisqu’elles sont inférieures de 13,7 M€ (-8,7 %) quand elles varient de 1,2 M€ (-4,9 %) sur le programme 624.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 Publications officielles et information administrative ANALYSE DES COÛTS Mission 19 -->
 
 La ventilation des dépenses indirectes au sein d’un même programme n’implique que le programme 623. Elle s’effectue de l’action 02 « Information administrative, édition publique et promotion » au profit de l’action 01 « Diffusion légale » pour 7,8 M€. En LFI 2016, la ventilation prévue était de 3,9 M€. Cette différence s’explique par le poids du coût de production de l’action 01 : 36 % au RAP contre 26 % au PLF. À cela s’ajoute le montant des dépenses hors production de l’action 02 qui était prévu à 15,1 M€ au PLF 2016 contre une exécution de 21,5 M€ au RAP 2016.
 
@@ -442,7 +428,6 @@ Compte tenu de ces éléments, les dépenses complètes sont inférieures de 8,2
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Publications officielles et information administrative Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -464,7 +449,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 En 2016, l’écart constaté entre les coûts directs et les dépenses directes est de 3,4 M€. Sur le programme 623 « Édition et diffusion », l’écart est de 3,3 M€. Les coûts directs sont inférieurs aux dépenses directes en raison des dépenses d’investissements qui figurent dans les dépenses directes pour 14,6 M€ et ne sont pas intégrés dans les coûts directs du programme 623. Les dotations aux amortissements sont quant à elles intégrées dans les coûts directs pour 11,1 M€. L’écart constaté sur le programme 624 « Pilotage et ressources humaines » est de 0,1 M€. Il s’explique par la différence entre les charges à payer au 31 décembre 2015, soldées en 2016 et les charges à payer constatées au 31 décembre 2016.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 623 -->
 
 # Édition et diffusion
 
@@ -480,7 +464,6 @@ En 2016, l’écart constaté entre les coûts directs et les dépenses directes
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -525,7 +508,6 @@ Outre ces mesures inscrites en LFI 2016, la DILA a décidé de procéder à la m
 Tout en réalisant ces économies, la DILA a poursuivi sa politique volontariste et innovante en matière d’investissements amorcée fin 2014. Ses dépenses d’investissement ont été de 12,2 M€  en AE (soit 95 % des AE prévues au PLF 2016) et 14,6 M€ en CP soit  (101 % des CP prévus). En 2015, la DILA avait consacré à ses investissements 15 M€ en AE et 11 M€ en CP. La modernisation du site service.public.fr s’est poursuivie afin de l’adapter aux pratiques de consultation des usagers et leur permettre de réaliser auprès des administrations et des collectivités publiques un grand nombre de démarches simplifiées en ligne.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Édition et diffusion Programme n° 623 23 -->
 
 La DILA a aussi bénéficié pour ses travaux de recherche et d’innovation dans le domaine du numérique d’un financement du programme d’investissements d’avenir (PIA). Le projet JOLoc, qui consiste en la création et le développement d’un portail d’accès aux textes légaux au moyen de fonctionnalités de recherche et de consultation des textes en fonction d’indications de géolocalisation, est en cours d’achèvement.
 
@@ -552,7 +534,6 @@ Dans l’optique de regrouper ses services sur les deux implantations parisienne
 ### INDICATEUR 2.4 Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -591,7 +572,6 @@ Commentaires techniques
 Source des données : l’indicateur de satisfaction des visiteurs du portail internet de l’administration française « service-public.fr » associe deux éléments significatifs : le taux de satisfaction des usagers, mesuré à partir d’un questionnaire qualitatif détaillé, et le nombre annuel des visites, pour déterminer le nombre total de « visites satisfaites ». C’est à la fois un indicateur de performance par la progression du nombre de visites, et un indicateur de qualité par le taux de satisfaction (qui sert de coefficient). Le taux de satisfaction des visiteurs du site a été mesuré lors d ’une nouvelle enquête statistique externe (menée par Opinionway) réalisée sur la période du 12 octobre au 3 novembre 2016 (pour mémoire la précédente enquête datait de l’été 2014). Le nombre de visites est mesuré mensuellement avec l’application de « marquage » Xiti. Mode de calcul : pour déterminer le nombre de visites satisfaites, le nombre annuel de visites est multiplié par le taux de satisfaction des usagers. Commentaires : l’enquête statistique auprès des usagers a été menée sur l’ensemble des sites de la DILA et a collecté 5 717 réponses. Le nombre de répondants à l’enquête sur le site « service-public.fr » est de 1 672 réponses contre 1 566 en 2014. l’échantillon interrogé garantit une bonne représentation de la variété des profils de visiteurs. L’enquête a été menée au moyen d’un questionnaire auto-administré en ligne. L’enquête comprend également des questions portant sur des éléments prospectifs, utiles pour faire évoluer le site.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -614,7 +594,6 @@ INDICATEUR 1.2 : Satisfaction des visiteurs du portail « service-public.fr » E
 La nouvelle enquête de satisfaction d’octobre 2016 réalisée auprès des utilisateurs du site montre que 90 % d’entre eux sont satisfaits, score qui demeure très élevé. La comparaison des taux de satisfaction entre 2014 et 2016 doit être relativisée au regard de certains biais comme la méthodologie, l’échantillon ou la saisonnalité qui diffèrent. La refonte du site, menée depuis 2015, et ses évolutions successives, ont également pu perturber ponctuellement les repères habituels de navigation des usagers. Sur la durée, la qualité du site reste reconnue et appréciée pour la richesse de son contenu, la rapidité du temps de réponse, le graphisme et la facilité à trouver l’information. L’intention de revisite est très élevée (8,9/10).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 La baisse de la fréquentation est liée à plusieurs facteurs comme la fermeture de la version mobile, un incident du plan de marquage concernant l'annuaire, la fermeture des sites « mon.service-public.fr », « votre compte association » et « votre compte pro » (les fonctionnalités des sites « mon.service-public.fr », « votre compte association » et « votre compte pro » ont été intégrées dans le site unique « service-public.fr » ; leurs consultations, comptabilisées auparavant distinctement, correspondent désormais à une seule visite). La consultation de l’annuaire de l’administration accuse une baisse importante due à la forte concurrence de « Google » qui développe des contenus éditoriaux sur les coordonnées des collectivités. Ce constat ne doit pas occulter la création de 1 900 000 comptes particuliers et 131 000 comptes association de mars à décembre 2016.
 
@@ -654,7 +633,6 @@ Commentaires techniques
 Source des données : le coût unitaire de la visite sur chaque site est établi à partir des données détaillées de la comptabilité analytique, hors contributions aux contenus pouvant provenir d’autres départements ministériels. Mode de calcul : au numérateur : coûts complets de production et de diffusion des différentes rubriques du site, extraits de la comptabilité analytique, intégrant notamment les coûts de développement et de gestion (outils logiciels, par exemple), les coûts de consultation (hébergement), ainsi que les coûts de personnel imputables à la gestion et à la consultation du portail. Depuis 2010, les coûts de production et mise en forme des contenus du Journal officiel sont partagés entre les produits imprimés et les produits numériques pour le site Légifrance. Au dénominateur : nombre annuel de visites sur chaque site, mesuré via l’application « Xiti ». Commentaires : les améliorations apportées aux sites avec de nouvelles fonctionnalités ou rubriques et les mises aux normes techniques (accessibilité notamment) sont susceptibles d’augmenter les charges.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 27 -->
 
 Comme pour le RAP 2015, les indicateurs de coût unitaire de la visite sur les sites « Légifrance » et « service-public.fr » ne peuvent pas être renseignés. Dans le cadre du projet « CONCORDe », prévoyant l’intégration du budget annexe dans Chorus, la DILA a en effet décidé de suspendre les activités de la comptabilité analytique (département des affaires financières) jusqu’à l’intégration d’une nouvelle comptabilité analytique dans le module Chorus prévu à cet effet et qui devrait être opérationnel avant 2020. Ces indicateurs ne figurent donc plus dans le PAP 2017.
 
@@ -699,7 +677,6 @@ Source des données : les données sont issues de la comptabilité analytique de
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -718,7 +695,6 @@ Les bons résultats enregistrés par la Documentation photographique, les Conven
 La DILA a entrepris de redéfinir son offre éditoriale et sa commercialisation, en poursuivant l’externalisation de certaines actions engagées en 2014 en vue d’une réduction des coûts de diffusion notamment. Une offre de publications resserrée, autour des thématiques relatives aux politiques publiques, est mise en œuvre pour les années 2017 à 2020, s’accompagnant d’une meilleure interaction avec les publications des administrations.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 29 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -761,7 +737,6 @@ La DILA a entrepris de redéfinir son offre éditoriale et sa commercialisation,
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2016 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -786,7 +761,6 @@ La DILA a entrepris de redéfinir son offre éditoriale et sa commercialisation,
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 31 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -811,7 +785,6 @@ La DILA a entrepris de redéfinir son offre éditoriale et sa commercialisation,
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2016 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -841,7 +814,6 @@ La DILA a entrepris de redéfinir son offre éditoriale et sa commercialisation,
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 33 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -875,7 +847,6 @@ La DILA a entrepris de redéfinir son offre éditoriale et sa commercialisation,
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -913,7 +884,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -924,7 +894,6 @@ Le montant des restes à payer au 31 décembre 2016 (33,5 M€) est inférieur �
 En outre, les restes à payer sur investissement se chiffrent à 6,4 M€ et sont en nette baisse par rapport à 2015 (13,3 M€). Cela s’explique par l'importance des paiements réalisés en 2016 mais aussi par la clôture de l’EJ relatif au projet SCOP. Ce projet engagé en 2013 avait été arrêté en 2015 mais, en raison du litige avec ATOS, le RAP d’un montant de 2,5 M€ avait été maintenu.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -957,7 +926,6 @@ Les crédits consommés pour les autres charges de gestion ordinaire consistent 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -988,7 +956,6 @@ Les dépenses relatives au secteur des impressions sont de 3 267 994 € en AE e
 - diverses dépenses à hauteur de 105 786 € en AE et 380 789 € en CP dont la location de matériels et machines (10 181 € en AE et 18 875 € en CP), le traitement des déchets (75 972 € en CP) et les autres charges (divers transports, achats stockés de petites fournitures, autres prestations de services : 10 160 € en AE et 59 906 € en CP).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 En 2016, les consommations de fluides sont de 471 216 € en AE et 623 625 € en CP. Les dépenses relatives à l’achat d’électricité sont de 80 559 € en CP. Les autres dépenses de fluides concernent l’eau (89 399 € en AE et 75 928 € en CP), le gaz (70 488 € en AE et 77 213 € en CP), le chauffage urbain (208 047 € en AE et 196 280 € en CP), la fourniture d’énergie frigorifique (81 317 € en AE et 174 604 € CP), l’air comprimé et l’air liquide (21 965 € en AE et 19 041 € en CP). Prévues pour 1 420 000 € en AE et en CP, les consommations ont été moindres du fait d’engagements pluriannuels pris en 2015 pour l’électricité et des difficultés rencontrées pour la liquidation des factures EDF dans le cadre du nouveau marché mutualisé pour les CP.
 
@@ -1025,7 +992,6 @@ La consommation de l’activité gestion logistique des ventes s’élève en 20
 Le coût de fonctionnement des centres documentaires est de 144 800 € en AE et 153 448 € en CP dont 139 538 € en AE et 147 220 € en CP d’achats de documentation générale et technique.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 39 -->
 
 ### AUTRES CHARGES DE GESTION ORDINAIRE
 
@@ -1060,7 +1026,6 @@ En matière d’information administrative, en 2016, l’amélioration du site �
 En matière d’information économique, le projet de refonte du BOAMP web a été finalisé en 2016 pour 459 307 € en AE et 586 358 € en CP ainsi que l’internalisation des travaux assurés par l’OSP pour 40 808 € en AE et 334 375 € en CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Concernant la diffusion de la norme juridique, les travaux de fiabilisation de la publication des textes du Journal officiel ont rendu nécessaire la migration technique et fonctionnelle de la solution de traitement de l’information légale (STILA) afin qu’elle puisse supporter des publications plus nombreuses. Le coût de cette opération a été de 588 606 € en AE et 166 120 € CP.
 
@@ -1121,10 +1086,8 @@ En outre, des travaux de mise aux normes environnementales et pour la sécurité
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 41 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME 624 -->
 
 # Pilotage et ressources humaines
 
@@ -1140,7 +1103,6 @@ En outre, des travaux de mise aux normes environnementales et pour la sécurité
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1171,7 +1133,6 @@ Les autres dépenses qui représentent environ 6 % du programme 624 continuent d
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1210,7 +1171,6 @@ Commentaires techniques
 Source des données : département des ressources humaines et données RH de l’application de gestion Pléiades. Mode de calcul : au numérateur, les effectifs gérants et au dénominateur les effectifs gérés. Commentaires : il est tenu compte de la moyenne du nombre de fiches de paie établi chaque mois pour l’effectif géré. Le ratio interministériel d’efficience de la gestion des ressources humaines rapporte les effectifs gérants (en ETPT), consacrant la majeure partie de leur temps à la gestion des RH (pilotage, recrutements, administration, formation, paye, conditions de travail…), aux effectifs gérés soit l’effectif physique moyen rémunéré, y compris les personnels temporaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.3 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
@@ -1241,7 +1201,6 @@ INDICATEUR 1.3 : Part des bénéficiaires de l’obligation d’emploi prévue p
 Cet indicateur augmente en 2016 par rapport à 2015 du fait de la reconnaissance de la qualité de travailleur handicapé (RQTH) d’un agent déjà en poste et d’une augmentation des commandes effectuées auprès d’établissements d’aide par le travail (ESAT), en proportion de la poursuite de la baisse globale des effectifs.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 47 -->
 
 ### OBJECTIF N° 2
 
@@ -1274,7 +1233,6 @@ Le ratio d’entretien courant / surface utile brute (SUB) a sensiblement diminu
 Le ratio d’entretien lourd / SUB passe de 16,82 euros en 2015 à 20,51 euros en 2016. Néanmoins, une meilleure programmation a permis de budgéter davantage de dépenses immobilières en opérations d’investissements imputées en titre 5. L’augmentation par rapport à 2015 se justifie essentiellement, par les travaux de rénovation immobilière dans la continuité de l’aménagement du site « Desaix » visant à optimiser l’occupation des locaux, mais également par le traitement du réseau d’eau et les mises en conformité de sécurité.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1319,7 +1277,6 @@ Le ratio d’entretien lourd / SUB passe de 16,82 euros en 2015 à 20,51 euros e
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 49 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1346,7 +1303,6 @@ Le ratio d’entretien lourd / SUB passe de 16,82 euros en 2015 à 20,51 euros e
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1373,7 +1329,6 @@ Le ratio d’entretien lourd / SUB passe de 16,82 euros en 2015 à 20,51 euros e
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 51 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1403,7 +1358,6 @@ Le ratio d’entretien lourd / SUB passe de 16,82 euros en 2015 à 20,51 euros e
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1434,7 +1388,6 @@ Le ratio d’entretien lourd / SUB passe de 16,82 euros en 2015 à 20,51 euros e
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 <!-- tableau id=p053-t127 pages=53 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1477,7 +1430,6 @@ L’effectif réalisé de la mission s’élève à 703,44 ETPT, en recul de 27,
 - 4 420 741 € de contribution au CAS Pensions.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p054-t150 pages=54 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1524,7 +1476,6 @@ L’entrée en application du dispositif CAVA fin 2016 applicable aux personnels
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 <!-- tableau id=p055-t136 pages=55 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1581,7 +1532,6 @@ Les autres variations des dépenses de personnel s’élèvent à 194 024 € et
 - 10 603 € au titre des collaborateurs extérieurs ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - -64 496 € au titre des tuteurs ;
 
@@ -1649,7 +1599,6 @@ Au titre de l’action sociale, la DILA a subventionné les associations suivant
 De plus, la participation de la DILA aux frais de restauration des agents des sites Mirabeau et du quai Voltaire s’est élevée à 152 558 € en AE et 162 666 € en CP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 57 -->
 
 <!-- tableau id=p057-t161 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1685,7 +1634,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1694,7 +1642,6 @@ Le programme 624 regroupe les activités dites « support », les dépenses de p
 Ce programme présente peu d'engagements pluriannuels générant des restes à payer. Le montant des engagements juridiques (EJ) non couverts par des paiements au 31 décembre 2016 est de près de 3 M€. La quasi-totalité de ces EJ devrait être soldée en 2017. En effet, il subsiste peu d'engagements pluriannuels. Le bail relatif à l'occupation des locaux de la Tour Mirabeau se termine au 31 décembre 2017 de même que les marchés forfaitaires les plus importants (restauration, nettoyage...) qui seront renouvelés en 2017. Compte tenu de ces éléments, le montant maximal des CP nécessaires après 2017 à la couverture des restes à payer au 31 décembre 2016 sera inférieur à 0,2 M€.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1734,7 +1681,6 @@ Les éléments constitutifs des autres charges externes portent sur :
 - la location mobilière et immobilière et charges connexes pour 71 657 € en AE et 1 511 892 € en CP pour une prévision initiale de 315 000 € en AE et 1 365 000 € en CP. Ces dépenses comprennent notamment le loyer du site Mirabeau (1 242 237 € de CP), la location de parkings (49 263 € en AE et 49 557 € en CP), le parc photocopieurs (18 034 € en AE et 85 638 € en CP), la location maintenance du système d’adressage et de mise sous plis (109 742 € en CP) ou encore des locations diverses telles que des fontaines à eau (4 360 € en AE et 24 718 € en CP);
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - le nettoyage des locaux pour 71 649 € en AE et 679 133 € en CP pour une prévision initiale de 100 000 € en AE et 450 000 € en CP ;
 
@@ -1781,7 +1727,6 @@ Les éléments constitutifs des autres charges externes portent sur :
 - des dépenses liées à la mise en place d’un schéma directeur de sécurité incendie pour 24 175 € en AE et en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 61 -->
 
 ### AUTRES CHARGES DE GESTION ORDINAIRE
 
@@ -1823,7 +1768,6 @@ D’un montant de 4 600€ en AE et en CP, elles représentent les sommes versé
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p062-t162 pages=62 -->
 - **Titre** : ACTION N° 04 Convention Etat - Société anonyme de composition et d'impression des journaux officiels

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -85,7 +84,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Développement agricole et rural Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -100,7 +98,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2010 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -120,7 +117,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Développement agricole et rural 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -139,7 +135,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 Le déséquilibre entre recettes et dépenses, soit 5 M€, résulte de l’ouverture en LFI 2009 de CP supplémentaires qui proviennent de recettes d’années antérieures n’ayant pas donné lieu à ouverture de CP à due concurrence.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -157,7 +152,6 @@ Le déséquilibre entre recettes et dépenses, soit 5 M€, résulte de l’ouve
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 RÉCAPITULATION DES CRÉDITS Mission Développement agricole et rural 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -177,7 +171,6 @@ Le déséquilibre entre recettes et dépenses, soit 5 M€, résulte de l’ouve
 # PROGRAMME 775
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 Développement et transfert en agriculture Programme n° 775 13 -->
 
 ### PROGRAMME 775
 
@@ -194,7 +187,6 @@ Le déséquilibre entre recettes et dépenses, soit 5 M€, résulte de l’ouve
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -224,7 +216,6 @@ Le présent programme est la traduction financière du soutien aux actions de d�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 775 Développement et transfert en agriculture 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -251,7 +242,6 @@ Le présent programme est la traduction financière du soutien aux actions de d�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -276,7 +266,6 @@ Le présent programme est la traduction financière du soutien aux actions de d�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 775 Développement et transfert en agriculture 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -291,7 +280,6 @@ Le présent programme est la traduction financière du soutien aux actions de d�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -312,7 +300,6 @@ Action n°01 (99,81%)
 Action n°02 (0,19%)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 775 Développement et transfert en agriculture 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -331,7 +318,6 @@ ACTION n° 01 : Développement et transfert
 ACTION n° 02 : Fonction support
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -378,7 +364,6 @@ Cette action porte les crédits de fonctionnement afférents à l’action préc
 Ils concernent notamment les frais de fonctionnement du comité d’évaluation des projets (frais de déplacements…) et les frais liés aux contrôles.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 775 Développement et transfert en agriculture 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -413,7 +398,6 @@ Pour comptabiliser le nombre d’engagements formalisés dans une démarche de d
 Sources des données : Direction générale des politiques agricole, agro-alimentaire et des territoires (DGPAAT) – Ministère de l’alimentation, de l’agriculture et de la pêche, Agence Bio, Forum de l’agriculture raisonnée respectueuse de l’environnement (FARRE).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -428,7 +412,6 @@ Sources des données : Direction générale des politiques agricole, agro-alimen
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 23 -->
 
 <!-- tableau id=p023-t173 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -451,7 +434,6 @@ Sources des données : Direction générale des politiques agricole, agro-alimen
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -485,7 +467,6 @@ Le programme « Développement et transfert en agriculture » a pour objectif la
 La présidence de chacun de ces comités a été confiée à une personnalité scientifique désignée par le ministre. Chaque comité est composé d’experts de la recherche et de l’enseignement supérieur, d’organismes de développement agricole ou rural, de collectivités, désignés intuitu personae. Ces comités ont un rôle d’évaluation ; ils examinent les projets de programmes sur lesquels ils émettent un avis extérieur et indépendant. Cet avis est transmis à l’organisme concerné et au ministère de l'agriculture.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 25 -->
 
 Le programme « Développement et transfert en agriculture » est mis en œuvre par : 1/ Le financement des programmes pluriannuels (47 M€), qui se décomposent comme suit :
 
@@ -521,7 +502,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique inhé
 # PROGRAMME 776
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 Recherche appliquée et innovation en agriculture Programme n° 776 27 -->
 
 ### PROGRAMME 776
 
@@ -538,7 +518,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique inhé
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche appliquée et innovation en agriculture Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -553,7 +532,6 @@ L’innovation technologique est un facteur essentiel de la modernisation de l�
 1) L'agronomie comme source d'innovation : de la parcelle aux groupes d'exploitations ; 2) Les produits : créer ou conserver de la valeur ajoutée ; 3) Favoriser l'émergence de projets territoriaux ; 4) Innover dans l'exercice des métiers. Pour les programmes pluriannuels des instituts techniques (2009-2013), un contrat d'objectifs a été signé en 2008 entre l'association de coordination technique agricole (ACTA) et le ministère de l’alimentation, de l’agriculture et de la pêche (MAAP). Ce contrat précise les thématiques des activités de recherche, parmi lesquelles trois sont considérées comme étant prioritaires : améliorer l’efficience des intrants, concevoir des systèmes de production optimisant les ressources propres de l’exploitation, développer l’agriculture biologique. La direction générale de l’enseignement et de la recherche (DGER) du ministère veille au respect des objectifs et se prononce sur le choix des thématiques. Elle incite également les structures à mettre en commun leurs connaissances et leurs moyens en s’appuyant notamment sur les réseaux mixtes thématiques (RMT). Les thèmes de l’appel à projets 2010 seront déclinés à partir des thématiques du PNDAR et du Grenelle de l’environnement. Les projets devront s’inscrire dans les trois thèmes suivants : la réduction des impacts sur l’environnement et le maintien de la biodiversité, les démarches respectueuses de l’environnement et le développement de marchés rémunérateurs pour les exploitants (avec une attention particulière pour l’agriculture biologique), l’adaptation de la qualité des produits au marché, y compris pour les circuits courts. Pour la mise en œuvre de ces priorités, le programme « Recherche appliquée et innovation en agriculture » cherche à développer la mise en commun des connaissances et des moyens. C’est pourquoi le programme est suivi par un indicateur permettant de mesurer l’extension du travail en réseau parmi les projets financés.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 776 Recherche appliquée et innovation en agriculture 29 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -562,7 +540,6 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT), rapportés aux financements de l’appel à projets.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -589,7 +566,6 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 776 Recherche appliquée et innovation en agriculture 31 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -614,7 +590,6 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -629,7 +604,6 @@ INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou u
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 776 Recherche appliquée et innovation en agriculture 33 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -650,7 +624,6 @@ Action n°01 (99,36%)
 Action n°02 (0,64%)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -669,7 +642,6 @@ ACTION n° 01 : Recherche appliquée et innovation
 ACTION n° 02 : Fonction support
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 776 Recherche appliquée et innovation en agriculture 35 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -698,7 +670,6 @@ Cette action porte les crédits de fonctionnement afférents à l’action préc
 - des frais de développement d’une base de données informatique permettant la préparation et la gestion des programmes de développement agricole et rural.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -713,7 +684,6 @@ L'UMT doit permettre, par une mixité de compétences en matière de recherche e
 Le RMT doit, quant à lui, inciter les acteurs du développement à mutualiser leur expertise et leurs compétences afin de répondre à des questions transversales et d'intérêt commun, partagées par des filières et des territoires. Porté par un organisme de développement (chambre d'agriculture, institut ou centre technique, autre organisme national), impliquant au minimum cinq organismes et associant nécessairement des partenaires de la recherche et de la formation, le RMT a pour objet un thème transversal, dépassant les préoccupations d’une filière ou d’un territoire. D’une durée de trois à cinq ans, son programme de travail, réactualisé régulièrement, doit notamment définir les outils à élaborer par les organismes du développement et leur diffusion auprès des acteurs socio-économiques, ainsi que les modalités de construction collective de projets de recherche et développement, de programmes de formation, d'actions de communication (colloques, ouvrages, etc.) et d'outils de gestion des connaissances (bases de données, observatoires, outils d'aide à l'expertise ou à la décision, etc.). L’objectif retenu pour le pilotage du programme vise à apprécier la cohérence entre le dispositif d’appels à projets du CAS DAR et le développement des unités ou réseaux mixtes technologiques. En 2009, la réorganisation du CAS DAR a conduit à intégrer dans le programme 776 le financement pluriannuel des centres et instituts techniques. Des travaux sont en cours pour compléter le dispositif de suivi de la performance par un indicateur concernant ce volet du programme.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 776 Recherche appliquée et innovation en agriculture 37 -->
 
 ### INDICATEUR 1.1 : Financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT), rapportés aux financements de l’appel à projets.
 
@@ -732,7 +702,6 @@ Avec l’agrément des 12 premiers RMT en 2007, plusieurs projets impliquant un 
 Définition de l’indicateur : le pourcentage exprimé rapporte le montant des financements de projets impliquant une UMT ou un RMT au montant total des financements de l’appel à projets.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -747,7 +716,6 @@ Définition de l’indicateur : le pourcentage exprimé rapporte le montant des 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
 
 <!-- tableau id=p039-t173 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -772,7 +740,6 @@ Définition de l’indicateur : le pourcentage exprimé rapporte le montant des 
 Un changement de périmètre est intervenu entre les programmes 775 et 776 du CAS DAR en 2009. Les dossiers restant à payer sont positionnés en majorité sur le programme 776. Le montant des CP demandés en 2010 tient compte de cette répartition des restes à payer entre les programmes 775 et 776.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -822,7 +789,6 @@ Ce mode de financement concerne les projets de recherche à moyen et long terme,
 - développer l’agriculture biologique et organiser ses filières.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 - Projets portant sur des thématiques émergentes en accompagnement des programmes annuels des instituts : AE : 5,00 M€ ; CP : 5,00 M€ :
 
@@ -851,7 +817,6 @@ Cet appel à projets est par ailleurs ouvert aux projets présentés par les ré
 Le montant prévu en 2010 pour le financement des appels à projets, conformément à ce qui était prévu sur le tendanciel, est en progression de 1 M€ par rapport à 2009.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - Plan de professionnalisation personnalisé (PPP) relatif à l’installation des jeunes agriculteurs : AE : 3,00 M€ ; CP : 3,00 M€
 

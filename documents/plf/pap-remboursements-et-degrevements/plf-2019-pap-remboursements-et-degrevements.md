@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Remboursements et dégrèvements
 
@@ -97,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -120,7 +117,6 @@ De manière générale, les autres pays membres de l’OCDE apprécient l’effi
 En tout état de cause, ces indicateurs font souvent partie de batteries de critères visant à apprécier la performance des politiques publiques, un faisceau d’indicateurs quantitatifs et/ou qualitatifs permettant de  mesurer l’atteinte des objectifs assignés en fonction des orientations stratégiques souhaitées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Remboursements et dégrèvements Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -141,7 +137,6 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -159,7 +154,6 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME 200 -->
 
 # Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
@@ -177,7 +171,6 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -208,7 +201,6 @@ Les dépenses énumérées ci-dessus peuvent dans un certain nombre de cas être
 L’objectif du programme est de permettre aux usagers de bénéficier de leurs droits en matière de remboursements et dégrèvements d’impôts d’État le plus rapidement possible, tout en garantissant le bien fondé des dépenses au regard de la législation. Cette amélioration de la qualité du service public se traduit notamment pour les usagers et les professionnels, par une gestion plus souple de leur trésorerie qui améliore leur compétitivité. Les trois indicateurs du programme ont été définis en cohérence avec ce double objectif de qualité et de rapidité. Au sein du programme, les dépenses sont distinguées selon qu’elles relèvent de la mécanique du recouvrement de l’impôt, de certaines politiques publiques ou de la gestion de l’impôt.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PROJET ANNUEL DE PERFORMANCES Programme n° 200 13 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -221,7 +213,6 @@ INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des resti
 ### INDICATEUR 1.3 Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -256,7 +247,6 @@ Sources des données : Les résultats de l’indicateur sont collectés à parti
 À fin décembre 2017, le niveau national de l'indicateur en situation cumulée s'élève à 89,93 %, contre 88,86 % à fin décembre 2016 (soit une hausse de 1,07 point). Sa valeur reste très supérieure à l'objectif de 80 %. Globalement, le respect de cet indicateur de performance dont la finalité est de permettre aux usagers de bénéficier de leurs droits le plus rapidement possible afin de ne pas pénaliser leur trésorerie, tout en garantissant le bien fondé de la dépense, est assuré. À fin décembre 2017, le niveau national de l'indicateur relatif aux remboursements de crédit de TVA en situation cumulée s'élève à 89,96 % contre 88,98 % à fin décembre 2016 (soit une hausse de 0,98 point). L'indicateur annuel progresse par rapport à 2016 malgré une hausse de 0,82 % du nombre de demandes de remboursement de crédit de TVA traitées (1 635 683 demandes en 2017 contre 1 622 326 demandes en 2016). Compte tenu du niveau atteint, il témoigne de la maîtrise du processus de remboursement de crédit de TVA par les services de la DGFiP.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 15 -->
 
 À fin décembre 2017 le niveau national de l’indicateur relatif aux demandes de restitutions d’excédent d'IS s’élève à 89,81 %, contre 88,28 % à fin décembre 2016. Il convient de souligner la poursuite de l'amélioration des résultats par rapport à la situation de fin 2015 (87,87 %). Ces résultats témoignent de la réactivité des services malgré le nombre élevé de demandes de restitution dues à l'imputation du CICE sur l'IS. L'année 2017 a également été marquée par l'arrivée à échéance des CICE 2013 pour les entreprises ne bénéficiant par de la restitution de la créance de CICE dès la première année d'imputation. Ces demandes de remboursement s'ajoutent aux demandes de remboursement des PME qui sont déposées simultanément avec les demandes de restitution d'excédent.
 
@@ -289,7 +279,6 @@ L'ancienneté des demandes de remboursement de crédit de TVA non imputable qui 
 La répartition des demandes de remboursement de crédit de TVA traitées par tranche de nombre de jours ne présente pas de dégradation manifeste.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 L’action concertée des services de contrôle et de gestion a permis le maintien à un niveau satisfaisant des délais de traitement des demandes déposées permettant de concilier la sécurisation des demandes de remboursement de crédit de TVA et la restitution rapide aux entreprises de leurs créances.
 
@@ -322,7 +311,6 @@ Depuis 2017, il est proposé d’abaisser la cible de l'indicateur avec pour obj
 Enfin, il est proposé de stabiliser les cibles 2019 et 2020 au niveau de 2018, de manière à permettre une évaluation de l'incidence des baisses des cibles sur la qualité du traitement des dossiers.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -361,7 +349,6 @@ Enfin, il est proposé de stabiliser les cibles 2019 et 2020 au niveau de 2018, 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -396,7 +383,6 @@ Enfin, il est proposé de stabiliser les cibles 2019 et 2020 au niveau de 2018, 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -412,7 +398,6 @@ Enfin, il est proposé de stabiliser les cibles 2019 et 2020 au niveau de 2018, 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -448,7 +433,6 @@ Enfin, il est proposé de stabiliser les cibles 2019 et 2020 au niveau de 2018, 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 21 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -481,7 +465,6 @@ Enfin, il est proposé de stabiliser les cibles 2019 et 2020 au niveau de 2018, 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -511,7 +494,6 @@ Conformément aux dispositions de l’article 1668 du code général des impôts
 Ce type d’opérations, bien que ne constituant pas un remboursement relatif à une dépense fiscale donnée, correspond à un mode de détermination de la contribution totale maximale pouvant être mise à la charge d’un contribuable.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 23 -->
 
 ### Autres remboursements et dégrèvements liés à la mécanique de l’impôt
 
@@ -557,7 +539,6 @@ En 2019, les crédits de la sous-action sont prévus à 16,5 Md€. La baisse pr
 - de la diminution des imputations de créances de CICE induites par la baisse d'un point du taux pour 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SOUS-ACTION N° 11-02 : TVA
 
@@ -582,7 +563,6 @@ Dans le cadre de la suppression du dispositif dit du « bouclier fiscal », l’
 La créance étant supposée intégralement imputée en 2018, la dépense est prévue nulle en 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 25 -->
 
 ### SOUS-ACTION N° 11-04 : AUTRES REMBOURSEMENTS ET DÉGRÈVEMENTS LIÉS À LA MÉCANIQUE DE L’IMPÔT
 
@@ -631,7 +611,6 @@ L’article 28 de la seconde loi de finances rectificative pour 2014 (loi n° 20
 Seule la part donnant lieu à un remboursement est comptabilisée dans la sous-action, cette part étant prévue nulle en 2018 et 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SOUS-ACTION N° 12-02 : IMPÔT SUR LE REVENU
 
@@ -670,7 +649,6 @@ Cette sous-action regroupe essentiellement :
 - les remboursements forfaitaires aux exploitants agricoles non assujettis à la TVA.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 Le montant des remboursements attendus est de 1,50 Md€ pour 2018 et de 2,10 Md€ pour 2019.
 
@@ -718,7 +696,6 @@ Cette action retrace principalement les dégrèvements liés à la gestion des p
 Ces opérations concernent également, le cas échéant, les dégrèvements de rôles émis au titre de la contribution sur les revenus locatifs ou des contributions sociales.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Sont enfin retracés les versements au titre de l’accord frontalier avec la confédération helvétique du 11 avril 1986, de l’avenant à la convention fiscale franco-marocaine signé le 18 août 1989, ainsi que de l’avenant du 12 décembre 2008 à la convention fiscale franco-belge du 10 mars 1964 modifiée.
 
@@ -756,7 +733,6 @@ Cette sous-action correspond à des transferts aux ménages.
 Elle retrace, notamment, les dégrèvements d’impôt sur le revenu prononcés pour rectifier des erreurs constatées sur les impositions initiales (erreurs commises par les contribuables ou par les services) et les dégrèvements prononcés dans le cadre des réclamations contentieuses et gracieuses. Les versements au titre des conventions fiscales bilatérales (convention franco-suisse, convention franco-marocaine et franco-belge) sont également retranscrits dans cette sous-action.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 Dans ces conditions, le montant des dégrèvements de la sous-action est prévu à 2,2 Md€ pour 2018 et à 1,8 Md€ pour 2019, ces prévisions étant établies à partir de l’évolution des émissions des trois années susceptibles de donner lieu à des réclamations contentieuses. En raison de la mise en place du prélèvement à la source, le nombre de contentieux consécutifs à l'émission des impositions initiales est attendu à la baisse. La faible progression de la dépense entre 2017 (2,0 Md€) et 2018 est vérifiée au vu de la dépense constatée au 31 août (1,04 Md€ au 31 août 2017 contre 1,19 Md€ au 31 août 2018).
 
@@ -793,7 +769,6 @@ Cette sous-action comptabilise, outre les dégrèvements de TVA, les versements 
 Les dépenses liées à la sous-action sont estimées à 2,4 Md€ pour 2018 et 2019, soit le niveau de l'exécution 2017.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SOUS-ACTION N° 13-05 : ENREGISTREMENTS, TIMBRES ET AUTRES CONTRIBUTIONS
 
@@ -836,7 +811,6 @@ Cette sous-action concerne :
 Au 31 août 2018, l’exécution de la sous-action était de 1,07 Md€ (contre 1,15 Md€ au 31 août 2017). Dans ce total de 1,07 Md€, les ANV relatives à la TVA représentaient globalement 0,65 Md€, celles afférentes à l’impôt sur le revenu correspondaient à 0,16 Md€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 ### SOUS-ACTION N° 13-08 : AUTRES REMBOURSEMENTS ET DÉGRÈVEMENTS LIÉS À LA GESTION DES PRODUITS DE L’ÉTAT - DATIONS EN PAIEMENT, INTÉRÊTS MORATOIRES, REMISES DE DÉBETS
 
@@ -853,7 +827,6 @@ Au 31 août 2018, l’exécution de la sous-action est de 0,91 Md€ contre 0,51
 Cette sous-action retrace les dégrèvements de PAS suite à contentieux avant émission des rôles. La cible est prévue à 0,1 Md€ pour 2019.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 201 -->
 
 # Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
@@ -871,7 +844,6 @@ Cette sous-action retrace les dégrèvements de PAS suite à contentieux avant �
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -900,7 +872,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 ### INDICATEUR 1.1 Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -935,7 +906,6 @@ En 2017, la réalisation de l’indicateur (98,2 %) est demeurée élevée, trè
 Depuis 2017, il est proposé d’abaisser la cible avec pour objectif d’améliorer la qualité du service rendu aux usagers, sous l’angle de la qualité de traitement du dossier, en leur donnant davantage de temps pour fournir les justificatifs nécessaires à l’appui de leurs réclamations et en leur permettant de clarifier, si nécessaire, les termes de leurs demandes. Dans ce contexte, à politique fiscale inchangée, l’infléchissement de la cible se poursuit en 2018 par un abaissement de la cible de l’indicateur de -0,50 point par rapport à celle mentionnée dans le projet de loi de finances pour 2018, à 95,50 %. Enfin, il est proposé de stabiliser les cibles 2019 et 2020 au niveau de 2018, de manière à permettre une évaluation de l'incidence des baisses des cibles sur la qualité du traitement des dossiers.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -979,7 +949,6 @@ Depuis 2017, il est proposé d’abaisser la cible avec pour objectif d’améli
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -996,7 +965,6 @@ Depuis 2017, il est proposé d’abaisser la cible avec pour objectif d’améli
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1029,7 +997,6 @@ Depuis 2017, il est proposé d’abaisser la cible avec pour objectif d’améli
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1065,7 +1032,6 @@ Les redevables peuvent demander un dégrèvement partiel de leur impôt en cas d
 Sont concernés les redevables de la CFE et les entreprises temporairement exonérées de cet impôt. Le crédit d’impôt s’élève à 750 € par salarié employé depuis plus d’un an au 1 er janvier de l’année d’imposition dans l’établissement au titre duquel le crédit d’impôt est demandé. Ce crédit s’applique pour une durée de trois ans à compter de l’année où la zone de restructuration de la défense est définie, dès lors que l’établissement relève d’une micro-entreprise, réalise, à titre principal, une activité commerciale ou artisanale, et qu’au 1er janvier de l’année au titre de laquelle le crédit d’impôt est demandé pour la première fois, il est situé dans une commune localisée dans une zone de restructuration de la défense.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - Le dégrèvement barémique (article 1586 quater du CGI)
 
@@ -1100,7 +1066,6 @@ La prévision pour 2019 (6,30 Md€) s’inscrit en sensible baisse par rapport 
 Pour mémoire, l’exécution de la sous-action était de 2,01 Md€ au 31 août 2018.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 41 -->
 
 ACTION N° 02 8,0 %
 
@@ -1146,7 +1111,6 @@ Figurent également dans cette action les dégrèvements en matière de taxe fon
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les dégrèvements en matière de taxe foncière correspondent à des transferts aux collectivités locales.
 
@@ -1190,7 +1154,6 @@ Par ailleurs, l'action prend en compte le dégrèvement prévu à l’article 7 
 Figurent également dans cette action les dégrèvements en matière de taxe d’habitation destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à un des dispositifs énumérés ci-dessus.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 43 -->
 
 <!-- tableau id=p043-t169 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1234,7 +1197,6 @@ L’action retrace les dépenses consécutives aux constats d’irrecouvrabilit�
 - l’absence de gage du Trésor réalisable Le patrimoine constitue le gage que le Trésor public peut réaliser de manière forcée lorsque le redevable ne paie pas l’impôt.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Ce patrimoine du redevable peut être constitué de biens immobiliers ou mobiliers et d’avoirs (comptes courants bancaires, valeurs mobilières).
 

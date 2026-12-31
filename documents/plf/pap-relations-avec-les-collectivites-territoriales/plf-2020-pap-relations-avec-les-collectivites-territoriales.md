@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -101,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Relations avec les collectivités territoriales
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -145,7 +142,6 @@ En 2020, le Gouvernement reconduit le soutien apporté à l’investissement loc
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 9 -->
 
 <!-- tableau id=p009-t150 pages=9 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -184,7 +180,6 @@ Le montant de CP prévu pour 2020, renseigné de façon prévisionnelle dans le 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### OBJECTIF: Assurer la péréquation des ressources entre collectivités
 
@@ -213,7 +208,6 @@ Le montant de CP prévu pour 2020, renseigné de façon prévisionnelle dans le 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -238,7 +232,6 @@ Le montant de CP prévu pour 2020, renseigné de façon prévisionnelle dans le 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p012-t140 pages=12 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -259,7 +252,6 @@ Le montant de CP prévu pour 2020, renseigné de façon prévisionnelle dans le 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -294,7 +286,6 @@ Le montant de CP prévu pour 2020, renseigné de façon prévisionnelle dans le 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 119 -->
 
 # Concours financiers aux collectivités territoriales et à leurs groupements
 
@@ -312,7 +303,6 @@ Le montant de CP prévu pour 2020, renseigné de façon prévisionnelle dans le 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -343,7 +333,6 @@ OBJECTIF Promouvoir les projets de développement local, en assurant un équilib
 ### INDICATEUR Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -374,7 +363,6 @@ Pour illustrer cet objectif, cinq indicateurs ont été retenus pour 2020 :
 - le délai séparant la décision de subvention DETR de la fin de réalisation du projet, qui mesure la capacité des services de l’État à identifier des projets suffisamment mûrs pour être réalisés rapidement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Effet de levier de la DSIL
 
@@ -431,7 +419,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accor
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 19 -->
 
 Précisions méthodologiques
 
@@ -480,7 +467,6 @@ Dans le cadre de l'axe « accélération de la transition écologique », sont
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -497,7 +483,6 @@ L’objectif de limiter la durée des opérations à deux ans nécessite un effo
 Les prévisions 2019 et 2020, ainsi que la cible de cet indicateur pour 2020 (délai moyen inférieur à 24 mois) sont stables par rapport aux années précédentes. L'indicateur a toujours respecté la cible ; il s'est même amélioré en 2018 (15,9 mois contre 17,5 mois en 2017).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -532,7 +517,6 @@ Les prévisions 2019 et 2020, ainsi que la cible de cet indicateur pour 2020 (d�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -565,7 +549,6 @@ Les prévisions 2019 et 2020, ainsi que la cible de cet indicateur pour 2020 (d�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -578,7 +561,6 @@ Les prévisions 2019 et 2020, ainsi que la cible de cet indicateur pour 2020 (d�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -613,7 +595,6 @@ La somme de 40 571 € en AE et en CP correspond à un transfert de crédits rel
 Il s'agit du montant annuel du droit à compensation financière résultant du transfert du domaine public fluvial "Eure et Andelle" à la communauté d'agglomération Seine-Eure à compter du 1er janvier 2020, en application de la circulaire du 24 avril 2006 relative à la mise en oeuvre du tranfert du domaine public fluvial de l'Etat vers les collectivités territoriales ou leurs groupements (la compensation est calculée sur la moyenne des charges sur les trois années avant le transfert -2016, 2017 et 2018- de laquelle sont déduites les recettes représentées par les redevances d’occupation et les baux).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 25 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -661,14 +642,12 @@ Quatre dotations d'investissement du programme 119, figurant dans les actions n�
 - la part « projets » de la DSID depuis 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les AE sont notifiées et engagées lors de l’octroi de la subvention, tandis que les CP ne sont mandatés qu’au fur et à mesure de l’avancement des travaux sur plusieurs années.
 
 La couverture des engagements antérieurs et nouveaux en 2020 sera réalisée selon le rythme indiqué ci-dessous selon les échéanciers bâtis par la DGCL en fonction des historiques de consommation :
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -706,7 +685,6 @@ L’instauration d’une dotation unique, répartie par enveloppes départementa
 L'ouverture des autorisations d'engagement (AE) pour la DETR s'est élevée à 815 M€ en 2015 puis 996 M€ en 2017 et 1,046 Md€ en 2018 et 2019 (l'augmentation de 50 M€ en 2018 visant à compenser partiellement la suppression de la réserve parlementaire, votée dans la loi du 15 septembre 2017 pour la confiance dans la vie politique). En 2020, c'est la stabilité qui est proposée pour les AE ouvertes au titre de la DETR. La confirmation de ce niveau élevé de crédits vise à poursuivre l’effort engagé par le Gouvernement depuis 2015 dans le soutien à l’investissement public local. En conséquence, les crédits de paiement (CP) s'élèvent à 901 M€, contre 807 M€ ouverts en 2019, afin de tenir compte de l'augmentation des engagements depuis 2015 et de leur maintien en 2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DPV - Dotation politique de la ville (150 M€ en AE et 124 M€ en CP)
 
@@ -737,7 +715,6 @@ Les CP proposés pour 2020, de 527 M€, augmentent de 23 M€ par rapport à l'
 La dotation forfaitaire relative à la délivrance des titres sécurisés a pour objet l’indemnisation des communes qui ont sollicité l’installation de stations de recueil des demandes de passeports biométriques et de cartes nationales d'identité.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 En 2019, 2 292 communes (+ 135) sont bénéficiaires de la dotation pour le déploiement de 4 023 stations (+ 190). Pour 2020, les modalités sont les mêmes qu'en 2019. Le montant proposé est majoré de 6 M€ par rapport à la LFI 2019 afin de couvrir le coût du déploiement de nouvelles stations d’enregistrement des demandes de passeports et de cartes nationales dans les communes.
 
@@ -773,7 +750,6 @@ La DSIL contribue en effet au GPI via des dépenses d'intervention (titre 6), da
 Le montant des CP prévu pour 2020, renseigné de façon indicative dans le tableau ci-dessus, est calculé selon le modèle de l'échéancier global de la DSIL. Il comprend les CP à décaisser sur les engagements juridiques notifiés en 2018 au titre du GPI (206,17 M€) ainsi que les CP à décaisser sur les AE prévues en 2019 (200 M€) et 2020 (200 M€).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 02 3,6%
 
@@ -819,7 +795,6 @@ Ainsi, pour les communes, les transferts de compétences ont été compensés da
 - au titre de l’entretien de la voirie nationale de la ville de Paris (15,4 M€) ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 - au titre des transferts des monuments historiques (0,6 M€) ;
 
@@ -857,7 +832,6 @@ L’architecture de la DSID en deux « fractions » est maintenue :
 En 2020, des crédits à hauteur de 212 M€ sont prévus au titre de la DSID, au même niveau que la DGE jusqu’en 2018 (le montant était de 296 M€ en 2019 afin de provisionner les restes à charge de la DGE au titre de 2018, qui ont bien été soldés en début d’exécution 2019).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 04 7,4%
 
@@ -908,7 +882,6 @@ La DGD des départements prend également en compte les mouvements financiers r�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 L’action n° 05 regroupe la dotation générale de décentralisation (DGD) attribuée aux régions, visant à assurer la compensation financière des charges qui leur sont transférées.
 
@@ -925,7 +898,6 @@ Elle comprend notamment :
 - la prise en compte, pour les seules régions d’outre-mer, de la compensation de certains transferts de compétences. En effet, la régionalisation en 2006 de l’assiette de TICPE, préalable à la modulation de cette taxe par les régions en 2007, ne permet plus d’attribuer une part de TICPE aux régions d’outre-mer. En revanche, depuis la LFI 2016, les régions d’outre-mer peuvent percevoir une fraction de TICPE allouée en compensation des charges transférées par la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles du 27 janvier 2014 et la loi portant nouvelle organisation territoriale de la République du 7 août 2015 (TICPE dite « MAPTAM-NOTRe »). Seules les mesures compensées en métropole sous forme de TICPE non régionalisable (hors « MAPTAM-NOTRe ») sont donc compensées sous forme de DGD et sont retracées dans l’action n° 05 du programme 119.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 06 6,6%
 
@@ -971,7 +943,6 @@ Depuis 2008, ce concours est doté de 80,4 M€ en raison de l’absence d’ind
 Ce concours particulier de la DGD ne s'apparente pas à une compensation financière figée et pérenne mais correspond à un système de concours incitatif par l'attribution de subventions d'investissement aux collectivités territoriales qui ont décidé de développer et moderniser le réseau des bibliothèques de lecture, afin de répondre au mieux aux besoins de la population.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 35 -->
 
 Le concours particulier de la DGD relatif aux bibliothèques comprend désormais deux fractions  :
 
@@ -986,7 +957,6 @@ Ce concours a été créé en 2012 afin de compenser le transfert des voies d’
 A partir de 2020, le montant est majoré de de 0,04 M€ en raison du transfert de crédits vers le programme 119 au titre du transfert du domaine public fluvial "Eure et Andelle".
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 122 -->
 
 # Concours spécifiques et administration
 
@@ -1006,7 +976,6 @@ A partir de 2020, le montant est majoré de de 0,04 M€ en raison du transfert 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours spécifiques et administration Programme n° 122 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1027,7 +996,6 @@ Le programme 122 dispose d’un unique objectif visant à mesurer la réactivit�
 INDICATEUR Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1062,7 +1030,6 @@ Par ailleurs, plusieurs préfectures ont fait part de leurs difficultés à mett
 Pour 2020, les perspectives sont meilleures, notamment en raison de la mise en œuvre d’une nouvelle procédure d’examen des dossiers au niveau de l’administration centrale.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1091,7 +1058,6 @@ Pour 2020, les perspectives sont meilleures, notamment en raison de la mise en �
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 41 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1118,7 +1084,6 @@ Pour 2020, les perspectives sont meilleures, notamment en raison de la mise en �
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 <!-- tableau id=p042-t226 pages=42 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1135,7 +1100,6 @@ Pour 2020, les perspectives sont meilleures, notamment en raison de la mise en �
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1164,7 +1128,6 @@ Pour 2020, les perspectives sont meilleures, notamment en raison de la mise en �
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1200,7 +1163,6 @@ Pour 2020, les perspectives sont meilleures, notamment en raison de la mise en �
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1242,7 +1204,6 @@ Le montant des autorisations d’engagement et des crédits de paiement ouverts 
 En 2020, aucun crédit nouveau n’est ouvert au titre de cette subvention. Pour financer les communes subissant les conséquences des dissolutions et transferts d’unités intervenus de 2011 à 2020, des redéploiements internes de crédits seront effectués en fin de gestion.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p046-t152 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1292,7 +1253,6 @@ Les crédits de titre 3 de l’action « Administration des relations avec les 
 Enfin il est à noter, pour assurer le fonctionnement du comité des finances locales (CFL) et du Conseil national d’évaluation des normes (CNEN), un préciput est prélevé sur la Dotation globale de fonctionnement (DGF) et est rattaché par fonds de concours à l’action 2 du programme 122, pour un montant prévisionnel de 86 150 € en 2019.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 47 -->
 
 ### Dépenses d’informatique (85 000 € en AE – 175 200 € en CP)
 
@@ -1336,7 +1296,6 @@ Aux termes de l’article 55 de la loi organique n°99-209 du 19 mars 1999, la d
 À compter de 2010, en application de l'article 55 de la loi organique n°99-209 du 19 mars 1999 relative à la Nouvelle-Calédonie dans sa rédaction issue de l'article 7 de la loi organique n°2009-969 du 3 août 2009, cette dotation évolue chaque année comme le taux prévisionnel de la moyenne annuelle de l'indice des prix à la consommation (hors tabac)
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 et de la moitié du taux d'évolution du PIB en volume de l'année en cours, sous réserve que celui-ci soit positif (1,70% en 2020).
 
@@ -1357,7 +1316,6 @@ Le montant est inchangé en 2019 par rapport à 2018.
 Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Martin visent à compenser, d’une part, des transferts de charges opérés par la loi organique n° 2007-223 du 21 février 2007 non couverts par des transferts d’impôts et, d’autre part, les charges résultant de la généralisation à compter du 1er janvier 2011 du revenu de solidarité active (RSA) prévue par l’ordonnance n° 2010-686 du 24 juin 2010. Son montant reste stable par rapport à l’année précédente.
 
 <!-- p. 49 -->
-<!-- entete-page: ANNEXE 1 -->
 
 # Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1366,7 +1324,6 @@ Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Mart
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE
 
@@ -1387,7 +1344,6 @@ La loi de finances pour 2019 a institué pour deux exercices un fonds interdépa
 En 2020 cette dynamique de développement de la péréquation assise sur les ressources des collectivités locales est stabilisée à un niveau élevé, avec notamment la reconduction des ressources du FPIC à 1 milliard d’euros.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 51 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -1437,7 +1393,6 @@ La prévision pour 2019 reste stable et correspond à la cible fixée pour 2020�
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -1484,7 +1439,6 @@ Par exemple, le premier sous-indicateur traduit l’effort spécifique fourni en
 Il s’agit donc de mesurer par le biais de ce sous-indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 53 -->
 
 Explications sur la construction de l’indicateur :
 
@@ -1523,7 +1477,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -1558,7 +1511,6 @@ Il s’agit de veiller à ce que les groupements à fiscalité propre soient eff
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 55 -->
 
 Précisions méthodologiques
 
@@ -1571,7 +1523,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 La progression pour 2020, 2021 et 2022 a été projetée en cumulant chaque année la progression constatée entre 2018 et 2019.
 
 <!-- p. 57 -->
-<!-- entete-page: ANNEXE 2 -->
 
 # Concours financiers de l'État aux collectivités territoriales
 
@@ -1580,7 +1531,6 @@ La progression pour 2020, 2021 et 2022 a été projetée en cumulant chaque ann�
 ### CONCOURS FINANCIERS DE L'ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours financiers de l'État aux collectivités territoriales Annexe 2 PLF 2020 -->
 
 Avertissement
 
@@ -1617,7 +1567,6 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 Concours financiers de l'État aux collectivités territoriales Annexe 2 59 -->
 
 <!-- tableau id=p059-t138 pages=59 -->
 | En millions d’euros ; en autorisations d’engagement (AE) | LFI 2019 | PLF 2020 à périmètre constant | Évolution PLF constant / LFI 2019 | Mesures de transfert et de périmètre en PLF 2020 | PLF 2020 à périmètre courant |

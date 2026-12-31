@@ -32,7 +32,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Avant-propos
 
@@ -41,7 +40,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 3 -->
 
 # Contrôle de la circulation et du stationnement routiers
 
@@ -84,7 +82,6 @@ Source : Cour des comptes
 [^1]: 1 0 000
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 5 -->
 
 # Synthèse
 
@@ -103,7 +100,6 @@ La Cour souligne depuis plusieurs années la complexité et le manque de lisibil
 [^1]: 1 Loi n°2014-58 du 27 janvier 2014 modifiée de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM) 2 Document de politique transversale 2021 « sécurité routière » : total des crédits en AE consacrés à la politique transversale au PLF 2021.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Des recettes impactées par la crise sanitaire et des prévisions trop ambitieuses
 
@@ -120,14 +116,12 @@ L’ANTAI a connu une activité soutenue, marquée parun niveau de dépenses en 
 [^3]: 3 Loi n°2021-1549 du 1er décembre 2021 de finances rectificative pour 2021
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 7 -->
 
 # Recommandation
 
 \1. Supprimer le CAS et présenter dans une annexe budgétaire unique l’ensemble des dépenses de sécurité routière et les recettes issues des amendes de sécurité routière. (recommandation reconduite) (DB-DSR-DGCL)
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Sommaire
 
@@ -162,7 +156,6 @@ L’ANTAI a connu une activité soutenue, marquée parun niveau de dépenses en 
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 9 -->
 
 <!-- sommaire -->
   - A - L’exercice de la tutelle de l’agence — p. 40
@@ -175,7 +168,6 @@ L’ANTAI a connu une activité soutenue, marquée parun niveau de dépenses en 
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 11 -->
 
 # Introduction
 
@@ -194,7 +186,6 @@ Après une présentation du CAS et des raisons pour lesquelles son existence ne 
 [^4]: 4 Article 49 de la loi n°2005-1719 du 30 décembre 2005 5 Couvre-feu national de décembre 2020 à juin 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -211,7 +202,6 @@ Les nombreuses modifications apportées au CAS depuis sa création ont complexif
 [^6]: 6 Loi organique n°2001-692 du 1er août 2001 relative aux lois de finances
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 13 -->
 
 ###### Graphique 2 : CAS « Contrôle de la circulation et du stationnement routiers » - Exécution 2021 (CP, en M€)
 
@@ -228,7 +218,6 @@ La loi de modernisation de l’action publique territoriale et d’affirmation d
 [^7]: 7 Article 62 loi n°2010-1657 du 29 décembre 2010 de finances pour 2011. 8 Article 63 loi n°2014-58 du 27 janvier 2014 modifiée de modernisation de l’action publique territoriale et d’affirmation des métropoles.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La loi de finances pour 20169 organise la compensation des pertes de l’Etat par un prélèvement sur la fraction du produit des amendes forfaitaires radars, qui est réparti dans la section 2.
 
@@ -249,7 +238,6 @@ Le CAS se compose de deux sections et quatre programmes :
 [^9]: 9 Article 45 loi n°2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 15 -->
 
 Seul le programme 751 – Structures et dispositifs de sécurité routière fait l’objet d’une évaluation des dépenses et des recettes en lien avec une prévision d’activité.
 
@@ -266,7 +254,6 @@ Le programme 755 n’a par ailleurs auncun lien avec la sécurité routière. Il
 La préoccupation qui était à l’origine de la création du CAS était de rendre acceptable la politique de contrôle automatisé. Il fallait donner au public la preuve que le produit des amendes issu du contrôle automatisé était bien affecté à la politique de sécurité routière. La délégation à la sécurité routière (DSR), chargée de cette politique particulièrement sensible, effectue des sondages périodiques sur son acceptation par la population. Malgré son efficacité, cette politique suscite une méfiance récurrente.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le degré de complexité atteint par le CAS ne permet plus d’atteindre l’objectif initialement poursuivi.
 
@@ -285,7 +272,6 @@ En 2020, la création d’une amende pour non respect des règles sanitaires de 
 La volonté du Président de la République de généraliser les amendes forfaitaires délictuelles pour les délits sanctionnés par des peines inférieures à un an de prison10 va accentuer ce phénomène, alors que peu de ces infractions relèvent de la sécurité routière.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 17 -->
 
 Le projet de loi relatif à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (3DS)11 prévoit la possibilité pour les collectivités d’acquérir et de mettre en œuvre des équipements de contrôle automatisé. La question de la perception et de l’affectation des recettes engendrées par ces systèmes ne semble pas être tranchée, ni faire l’objet d’un consensus.
 
@@ -306,7 +292,6 @@ D’une part, les chiffres suggèrent à tort que les dépenses de sécurité ro
 [^10]: 10 Discours de Nice du 10 janvier 2022 11 Projet de loi définitivement adopté par le Parlement le 9 février 2022.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le CAS ne respecte pas les termes de l’article 21 de la LOLF, qui prévoit que les comptes d’affectation spéciale retracent des opérations budgétaires financées au moyen de recettes particulières qui sont, par nature, en relation directe avec les dépenses concernées.
 
@@ -325,7 +310,6 @@ Ce document a disparu de l’annexe au projet de loi de finances pour 2022.
 Les critiques exprimées les années précédentes restent d’actualité quant à l’usage des crédits de l’AFITF et des collectivités territoriales. L’annexe au projet de loi de finances pour 2022 relatif à l’utilisation par l’AFITF et par les collectivités territoriales des recettes issues du CAS apporte de nouvelles précisions dans son annexe 412 sur les dépenses d’investissements majeurs réalisées en 2019 et 2020 et dans son annexe 513 sur les montants par article.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 19 -->
 
 La communication de ces données est saluée comme un effort accompli par la délégation à la sécurité routière (DSR) pour parfaire l’information sur l’usage des crédits de l’AFITF et des collectivités territoriales. Les données demeurent toutefois peu détaillées et restent éloignées des demandes de la Cour, car elles ne permettent pas d’évaluer la part des crédits effectivement alloués à la sécurité routière.
 
@@ -342,7 +326,6 @@ Pendant plusieurs années, la Cour a recommandé des évolutions significatives 
 [^12]: 12 « Dépenses d’investissement 2020 réalisées par Ile-de-France Mobilités » 13 « Dépenses détaillées par la région Ile-de-France en 2020 à partir de la recette amendes de police »
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La délégation à la sécurité routière (DSR) est défavorable à la suppression proposée, qui nuirait selon elle à la lisibilité des recettes et à l’acceptation des systèmes automatiques de contrôle et sanction. Elle souhaite procéder à la fusion des programmes 751 et 753, après celle opérée avec le programme 752 en 2017.
 
@@ -357,7 +340,6 @@ La direction générale des collectivités locales n’a pas de position tranch�
 [^14]: 14 Article 86 loi 2019-1428 du 24 décembre 2019 d’orientation des mobilités
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 21 -->
 
 # Chapitre II
 
@@ -374,7 +356,6 @@ Ce décalage s’explique par la hausse de 11% des prévisions de recettes issue
 Les évolutions des prévisions concernant le produit des amendes forfaitaires issues du contrôle automatisé affectent l’AFITF, à la hausse comme à la baisse, et non le FMIS qui n’en est pas le dernier affectataire et qui perçoit un montant forfaitaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### A - Des prévisions en forte hausse pour les recettes issues des amendes forfaitaires non majorées
 
@@ -405,7 +386,6 @@ Le tableau n°1 retrace les éléments qui concourent aux hypothèses de prévis
 Ces prévisions n’ont en principe que peu d’effet sur le CAS, puisque, selon la loi, c’est l’ATITF qui sert de variable d’ajustement. Toutefois, en 2019, 2020 et 2021, une loi de finances rectificative est intervenue pour déroger à cette clé de répartition. Les 71 M€ normalement versés au programme 754 sur le produit des amendes radars ont ainsi été minorés de 60 M€ en 2019, 71 M€ en 2020 et 35 M€ en 2021, au profit de l’AFITF.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 23 -->
 
 #### B - Une augmentation modérée des recettes pour les autres amendes
 
@@ -435,7 +415,6 @@ Les recettes prévues en LFI 2021 s’élevaient à 1960 M€, dont 809 M€ pou
 Comme dans le cadre de la LFI 2020, qui avait sur-estimé de 27% le montant de recettes, les recettes réellement encaissées en 2021 ont été inférieures de 13% à la prévision de la LFI.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Cette baisse a principalement impacté le CAS en préservant les dotations du FMIS, du budget général et de l’AFITF (ce dernier voit toutefois sa dotation légèrement baisser).
 
@@ -462,7 +441,6 @@ Ainsi, pour la deuxième année consécutive, les objectifs de déploiement d’
 Le taux de disponibilité des radars a oscillé entre 84% et 89%, avec une moyenne annuelle de 87%. Si ce résultat est nettement meilleur qu’en 2020, il reste en deçà des 93% affichés, qui ont servi de base pour la prévision de recettes.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 25 -->
 
 Les taux de paiement des amendes n’ont pas été atteints et sont en retrait par rapport à 2020. Seule la transformation des messages d’infraction (MIF) en avis de contravention (ACO) est globalement conforme à la prévision.
 
@@ -481,7 +459,6 @@ Le taux de paiement par famille d’infractions varie fortement. Ainsi, pour les
 L’augmentation des amendes forfaitaires majorées, qu’elles soient issues du contrôle automatisé ou des Pve, traduit un recul de l’acceptation des amendes par les contrevenants, recul d’autant plus marqué lorsque ce sont des amendes qui sortent du périmètre routier comme les amendes COVID.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### B - Des ajustements en lois de finances rectificative et en fin de gestion
 
@@ -504,7 +481,6 @@ Les difficultés à évaluer avec précision les recettes du CAS ont également 
 La baisse des recettes a conduit à une situation critique en Ile-de-France, seule région qui bénéficie d’un accord financier prévu en loi de finances15 sur le partage des recettes des amendes de la circulation entre les collectivités du bloc communal d’une part, et la région Ile-de-France (RIF) et Ile-de-France Mobilités (IDFM) d’autre part. Ainsi, en 2021, 117 collectivités ont dû faire l’objet de prélèvements sur douzième de fiscalité à hauteur de 95 M€ dans le cadre du versement forfaitaire à la RIF et IDFM, dépassant les recettes qu’elles avaient perçues (hors forfait post-stationnement).
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 27 -->
 
 ###### Graphique n° 2 : De la LFI à l’exécution (CP, en M€)
 
@@ -513,7 +489,6 @@ Ce graphique fait partie des infographies transmises par l’équipe de synthès
 [^15]: 15 Article 45 loi n°2015-1785 du 29 décembre 2015 de finances pour 2016
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -534,7 +509,6 @@ La hausse de 34% des crédits du P755 ne parvient pas à compenser la baisse glo
 Source : Cour des comptes
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 29 -->
 
 <!-- tableau id=p029-t208 pages=29 -->
 - **Titre** : Tableau n° 3 : Evolution des dépenses du CAS par programme 2019- 2021 (CP en M€)
@@ -572,7 +546,6 @@ Le solde budgétaire est redevenu positif en 2021, après trois années en terri
 Le solde comptable reste très élevé compte tenu de l’écart important entre recettes et dépenses jusqu’en 2017.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Perspectives associées à la trajectoire budgétaire
 
@@ -597,7 +570,6 @@ Le niveau très variable de ces reports est lié au mode de gestion du programme
 Les mécanismes de compensation prévus pour sécuriser les niveaux de répartition des recettes issues des amendes constatées par les dispositifs de contrôle automatisé ont été conçus suite aux évolutions du CAS.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 31 -->
 
 La décentralisation du stationnement payant a eu pour effet de retirer le produit des amendes pour stationnement payant du montant des recettes à répartir, ce produit étant désormais directement perçu par les collectivités sans transiter par le CAS.
 
@@ -614,7 +586,6 @@ De tels prélèvements pèsent de façon récurrente sur le budget des communes,
 [^16]: 16 Ce prélèvement correspond à la part du produit perçu par l’Etat au titre des amendes dressées en 2017 (évalué à 95 M€ en LFI 2018 et actualisé à 99 M€ depuis 2019). 17 Loi n°2014-58 du 27 janvier 2014 modifiée de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 # Chapitre III
 
@@ -633,7 +604,6 @@ Les dépenses du programme 751 – Structures et dispositifs de sécurité routi
 [^18]: 18 Arrêté du 15 février 2021 portant report de crédits sur le programme 751 à hauteur de 19,08 M€ AE et 46,71 M€ CP.
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 33 -->
 
 <!-- tableau id=p033-t196 pages=33 -->
 - **Titre** : Tableau n° 5 : LFI / Consommation (2021)
@@ -672,7 +642,6 @@ Les dépenses de l’action 1 « dispositifs de contrôle » sont consacrées au
 Ces dépenses augmentent régulièrement depuis plusieurs années. Ces augmentations sont liées au déploiement des nouveaux dispositifs et à la modernisation des radars les plus anciens. En 2021, 204 nouveaux radars tourelles ont été déployés, dont 184 radars tourelle vitesse et 20 radars tourelle franchissement. Le déploiement de l’externalisation de la conduite des voitures radars à quatre nouvelles régions en 2021 a conduit à augmenter le volume du parc, grâce à 81 nouveaux véhicules.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t269 pages=34 -->
 - **Titre** : Tableau n° 7 : Nombre de radars par type et évolution 2020-2021
@@ -701,7 +670,6 @@ Les crédits 2021 ont également permis d’achever la remise en état des radar
 Les actes de vandalisme continuent à se situer à un niveau élevé, mais l’efficacité des mâts renforcés en réduit les coûts de réparation. 77% des actes de vandalisme à l’encontre des radars tourelles sont classés en 2021 en vandalisme léger ou vandalisme lourd réparable, à la différence des années 2018-2019, pour lesquelles de nombreux radars subissaient des actes de vandalisme nécessitant leur remplacement.
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 35 -->
 
 <!-- tableau id=p035-t208 pages=35 -->
 - **Titre** : Tableau n° 8 : Coûts moyens de maintenance par type de radars en € (2020-2021)
@@ -735,7 +703,6 @@ La généralisation à l’ensemble des régions du territoire national de l’e
 Les dépenses de l’action 2 « Centre national de traitement » portent l’ensemble des crédits consacrés au traitement des messages d’infractions constatés par un dispositif de contrôle automatisé et à leur transformation en contraventions. Ces crédits sont versés à l’Agence nationale de traitement automatisé des infractions (ANTAI).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 La prévision 2021 était stable par rapport à l’année précédente, malgré la sous-exécution de 26% des crédits en 2020. La subvention de fonctionnement avait été réduite dans le cadre des budgets rectificatifs, compte tenu de la baisse d’activité sur l’éditique, liée à la crise sanitaire.
 
@@ -756,7 +723,6 @@ Si l’année 2020 n’avait pas permis de consommer l’intégralité des créd
 Le fonds spécial « innovation » pour les nouvelles technologies, créé en 2019 et partagé avec le programme 207, finance plusieurs projets novateurs. Le premier vise à développer des appareils portables de détection de stupéfiants, destinés aux forces de sécurité pour des contrôles en bord de route. Le second est un nouveau dispositif capable de mesurer le taux d’alcoolémie d’un conducteur par l’installation de capteurs dans le volant.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 37 -->
 
 #### D - Un changement d’appellation qui marque une évolution des fonctionnalités du système d’information
 
@@ -775,7 +741,6 @@ Pour ces trois années, il s’agit essentiellement de restes à payer sur l’a
 Les dépenses en AE des années 2019 à 2021 sont supérieures à la consommation de CP et viennent mécaniquement augmenter le reste à payer. La prévision du programme 751 en AE=CP sur des dépenses d’investissement pour des marchés pluriannuels traduit une prévision approximative qui ne reflète pas précisément l’expression du besoin en LFI.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## II - Programme n°754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières
 
@@ -790,7 +755,6 @@ Plusieurs répartitions de crédits sont mises en œuvre au cours d’un même e
 [^19]: 19 La loi de finances du 30 décembre 2015 prévoit une dotation d’au moins la moyenne des trois dernières années pour les départements et d’une distribution spécifique à l’Ile-de-France (50% pour le syndicat des transports d’Ile-de-France, 25% pour la région Ile-de-France et 25% aux communes d’Ile-de-France).
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 39 -->
 
 <!-- tableau id=p039-t196 pages=39 -->
 - **Titre** : Tableau n° 9 : Dépenses 2021 du programme 754
@@ -832,7 +796,6 @@ Au 31 décembre 2021, les crédits non consommés et dus aux collectivités loca
 Le montant des reports est en forte hausse par rapport à l’année 2020. Les reliquats de crédits non consommés des années 2015-2019 sont dus à l’absence de projets des collectivités d’Outre-mer. En Guyane, le préfet a utilisé son pouvoir de substitution, permettant la consommation des crédits des années 2016 à 2020. Les reliquats encore constatés concernent le département de Mayotte, dont la collectivité ne présente aucun projet à la préfecture. La DGCL a indiqué vouloir œuvrer en 2022 avec le préfet de Mayotte pour qu’il mette en œuvre son pouvoir de substitution.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Ces crédits ont fait l’objet d’une demande de report pour 2022.
 
@@ -855,7 +818,6 @@ La délégation à la sécurité routière a exercé, comme les années précéd
 - Axe 4 : Garantir l’exemplarité budgétaire et opérationnelle de l’agence.
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 41 -->
 
 #### B - Subventions versées à l’opérateur et poids de l’opérateur dans la mission
 
@@ -885,7 +847,6 @@ Les subventions versées à l’agence représentent 8 % de l’ensemble des dé
 [^20]: 20 Dans les 9 jours suivant la date d’envoi de l’« avis de paiement », le FPS est proposé à tarif minoré (- 30 %)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 L’exécution des dépenses s’élève à 134,5 M€, en forte hausse par rapport à 2020 et en rupture par rapport aux constats effectués les années passées. Cette hausse est liée à une augmentation des dépenses de fonctionnement (+ 21 %) et des dépenses d’investissement (+ 285 %).
 
@@ -914,7 +875,6 @@ Elles sont cependant en hausse par rapport aux années précédentes. Deux raiso
 - Les dépenses d’évolutions et de développements informatiques pour un montant de 15,3 M€ (9,3 M€ en 2020). Ces dépenses intègrent les différentes évolutions réalisées dans le cadre des projets relatifs à la sécurisation et à la modernisation de la chaîne de traitement mais également des projets nouveaux (intégration de nouveaux délits forfaitisés et mise en place d’une nouvelle chaîne d’éditique pour les avis de mise en fourrière).
 
 <!-- p. 43 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 43 -->
 
 - L’aboutissement de l’acquisition du site du CNT à Rennes, la vente ayant été réalisée le 31 mars 2021, dans le cadre de la mise en œuvre de la clause d’option d’achat du nouveau bail conclu en 2018. Le rachat du site est conforme à la stratégie immobilière 2018-2022 de l’Agence. A ce titre, le budget initial de 2021 intégrait la dépense exceptionnelle de 24,1 M€.
 
@@ -931,7 +891,6 @@ La masse salariale (dépenses de personnel et dépenses de fonctionnement pour l
 [^21]: 21 Le dernier recrutement ayant été confirmé en toute fin d’année 2021, la prise de poste sera effective au cours du premier trimestre 2022. 22 Ces recrutements interviennent dans le cadre du renouvellement et de l’extension du périmètre des conventions avec les transporteurs (SNCF et TRANSDEV) et avec les collectivités en ce qui concerne le forfait post-stationnement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### D - Un fonds de roulement en baisse sensible mais qui reste à un niveau élevé
 
@@ -957,7 +916,6 @@ Le CAS comprend cinq indicateurs, portés par les programmes 751 pour les quatre
 [^23]: 23 Après écritures d’inventaire.
 
 <!-- p. 45 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 45 -->
 
 Ces indicateurs sont majoritairement inclus dans le COP de l’ANTAI.
 
@@ -974,7 +932,6 @@ L’année 2020 marque une transition par rapport à 2019, en raison d’une par
 [^24]: 24 Le prestataire procède à une collecte automatisée de données sur 135 points de mesure (215 auparavant), lesquelles sont enregistrées par des appareils de mesure qui restent une semaine minimum sur les bords de voies. Ce nouveau protocole permet d’obtenir des données beaucoup plus exhaustives qu’avec l’ancien.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Evolution de la vitesse moyenne des véhicules de tourisme de jour 2009-2020
 
@@ -1035,7 +992,6 @@ Le ratio avis de contravention/dossiers d’infraction (ACO/DIF) du contrôle au
 Le ratio ACO/DIF du contrôle automatisé des vitesses pour les immatriculations des pays partenaires s’élève à 69,8 % sur l’année 2021, proprtion inférieure de deux points à celui de 2020 (71,7 %), également du fait de l’allongement des délais de traitement au second semestre 2021, mais supérieur à ceux de 2018 (67,2 %) et 2019 (67,5 %), ce qui est également lié à la réhabilitation du parc des radars. Depuis janvier 2021, après le Brexit et l’arrêt du partenariat, il n’est plus possible d’envoyer un avis de contravention au titulaire d’un véhicule immatriculé au Royaume-Uni, qui compte le plus grand volume de véhicules flashés par les radars en France.
 
 <!-- p. 47 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 47 -->
 
 ##### 3 - Disponibilité des radars
 
@@ -1058,7 +1014,6 @@ S’agissant de l’envoi de lettres de retrait de points, l’écart entre la p
 L’envoi des lettres de restitution de points est conditionné à l’absence d’infractions constatées pendant un délai déterminé et intervient donc de manière décalée. Ainsi, l’impact des mesures du confinement a fortement produit ses effets pendant l’année 2021.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### 5 - Taux de transformation des messages d’infraction émis par les
 
@@ -1073,7 +1028,6 @@ Ce ratio élevé indique que le contexte de crise sanitaire durable n’a pas eu
 Au sein des indicateurs du COP de l’ANTAI, après la forte baisse des années précédentes, une stabilisation des coûts de traitement unitaire de production des avis de contravention peut être relevée. Le coût unitaire d’un avis de contravention pour infraction relevée par un radar (ACO CA) s’élève à 0,36 € pour 2021 (0,39 € en 2020). Celui d’un ACO Pve est de 0,17 € (0,18 € en 2020). Ce résultat s’explique par les progrès de la dématérialisation, matérialisée par une augmentation du nombre d’e-ACO envoyés par l’ANTAI.
 
 <!-- p. 49 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 49 -->
 
 ### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -172,7 +171,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sécurités
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -199,7 +197,6 @@ Au-delà de la gestion de crises ou d’événements stratégiques, les forces d
 Autre priorité gouvernementale, l’accompagnement des victimes de violences sexuelles et sexistes (VSS) et de violences intrafamiliales (VIF) a été amélioré. La gendarmerie a notamment mis en place quatre-vingt-une maisons de protection des familles, des réformes dans les formations initiales et continues et a renforcé son dispositif d’intervenants sociaux. De plus, le portail de signalement des violences sexuelles et sexistes a pris en charge un nombre de sollicitations en constante hausse. La police expérimente également la prise de plaintes des victimes de violences conjugales et sexuelles hors des services de police (domicile, local associatif ou municipal, hôpital, etc.).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Sécurités Mission 9 -->
 
 Cette offre de protection sur mesure se décline également en direction des plus exposés, et notamment des élus. Via son opération nationale #presentspourleselus, la gendarmerie a développé de nouveaux outils pour mieux les accompagner : le recueil des plaintes en mairie, la mise en œuvre d’un dispositif d’alerte SMS et l’application smartphone « Gend'Elus » ou encore le dispositif de consultation et d’amélioration du service (DCAS). Cette stratégie de prévention a notamment été développée en lien avec les associations partenaires (AMF, ACYMA, etc.).
 
@@ -222,7 +219,6 @@ Enfin, pour préparer l’avenir dès à présent, les deux forces continuent de
 En 2021, la direction générale de la sécurité civile et la gestion des crises (DGSCGC) s’est engagée résolument dans la lutte contre la Covid-19, en participant notamment aux campagnes de vaccination sur tout le territoire et aux campagnes de dépistage dans les ports et aéroports. Elle a, par ailleurs, vu ses moyens nationaux largement déployés, en France comme à l’étranger, dans le cadre de la lutte contre les feux de forêts et le réchauffement climatique. En matière de moyens aériens, elle a notamment bénéficié de la mise en service d’un nouveau DASH.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Cette politique volontariste se poursuivra par des livraisons d’hélicoptères dans le cadre d’un ambitieux plan de renouvellement.
 
@@ -253,7 +249,6 @@ Depuis fin 2019, la sécurité routière a ainsi adopté une nouvelle signature 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Sécurités Mission 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -308,7 +303,6 @@ Depuis fin 2019, la sécurité routière a ainsi adopté une nouvelle signature 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIF 4 : Assurer la disponibilité des moyens aériens et leur conformité aux besoins opérationnels (P161)
 
@@ -336,7 +330,6 @@ Depuis fin 2019, la sécurité routière a ainsi adopté une nouvelle signature 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Sécurités Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -382,7 +375,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -436,7 +428,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Sécurités Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -512,7 +503,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 17 -->
 
@@ -521,7 +511,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 176 : Police nationale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Police nationale Programme n° 176 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -546,7 +535,6 @@ Depuis janvier 2021, la plate-forme Moncommissariat.fr, un guichet unique tourn�
 Parallèlement, des efforts sont poursuivis pour mieux accueillir les victimes. Ainsi, la plateforme de signalement des violences sexuelles et sexistes (PSVSS) « #NeRienLaisserPasser » mène un travail exemplaire en ce domaine. Cet outil numérique propose aux victimes qui n’osent pas franchir la porte d’un service de police un autre moyen de libérer leur parole. De cette façon, les victimes peuvent, en toute confidentialité, échanger, 7 jours sur 7 et 24 heures sur 24, avec l’un des 30 policiers spécialement formés, grâce à un outil de discussion en ligne. Cette structure permet ainsi une meilleure prise en charge des victimes de violences sexuelles et sexistes et un accompagnement adapté à chaque situation. La direction centrale de la sécurité publique (DCSP) expérimente depuis le 15 novembre dernier la prise de plainte des victimes de violences conjugales et sexuelles hors des services de police (domicile, local associatif, municipal, hôpital, etc.).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Police nationale Programme n° 176 19 -->
 
 La plateforme d’harmonisation, d’analyse, de recoupement et d’orientation des signalements (PHAROS), qui fonctionne H24, a permis de détecter sur la seule année 2021 près de 264 000 contenus illicites sur internet, dont 141 778 signalements pour escroqueries (53,7 %), 29 814 pour atteintes aux mineurs (11,3 %), 15 102 liés à des discriminations (5,7 %) et 7 894 liés au terrorisme (3 %).
 
@@ -565,7 +553,6 @@ Autre réforme structurelle, le 1er janvier 2021, le service central de la polic
 Depuis décembre 2021, le futur service de la transformation numérique de la police nationale est en cours de préfiguration. Cette structure, rattachée au directeur général de la police nationale a pour objectif d’accélérer la mise à disposition de nouveaux services numériques auprès des citoyens, la dotation pour les agents d’outils qui leur permettent de disposer de postes de travail adaptés mais aussi de stimuler la capacité d’innovation de la police nationale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 Bilan stratégique PLR 2021 -->
 
 ##### Un effort budgétaire poursuivi
 
@@ -606,7 +593,6 @@ Enfin, l’année 2021 a été marquée par les travaux préparatoires à la loi
 ##### INDICATEUR 3.1 : Engagement des forces mobiles
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Police nationale Programme n° 176 21 -->
 
 ##### OBJECTIF 4 : Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
@@ -623,7 +609,6 @@ Enfin, l’année 2021 a été marquée par les travaux préparatoires à la loi
 ##### INDICATEUR 5.2 : Taux d'obtention d'un rendez-vous dans les 10 jours après une pré-plainte en ligne
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -657,7 +642,6 @@ Mode de calcul :
 Nombre de victimes : Les données correspondent au nombre de victimes de faits commis en zone police nationale. Les données (nature d'infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d'une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente la base STIC-FCE 4001. Les taux sont calculés sur l’ensemble des personnes habitant en zone police nationale (France métropolitaine). Le ministère de la justice ne participe pas à l'alimentation du STIC-FCE mais communique des décisions quant à la destination d'un individu mis en cause dans une procédure (laissé libre ou écroué). Les indicateurs sont construits sur la base du lieu d'enregistrement des infractions. Les données concernent la France entière, DOM COM compris.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Police nationale Programme n° 176 23 -->
 
 #### INDICATEUR
 
@@ -700,7 +684,6 @@ Le nombre de victimes de violences intrafamiliales a également augmenté. Cette
 Le nombre de crimes et délits en matière d’atteintes aux biens constatés a légèrement augmenté en 2021 de 1,12  %. Mais, il est cependant inférieur à 2019, dont le nombre de faits enregistrés s’élevait à 1 457 815. Les cambriolages de logements (résidences principales et secondaires) enregistrés par les services de sécurité sont globalement stables en 2021. Cette stabilité fait suite à une très forte baisse (-40 %) en 2020, année marquée par deux confinements sanitaires de la population, et à une année de stabilité en 2019. À Paris, territoire particulièrement impacté par ce phénomène, ils sont en baisse de -7 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2021 -->
 
 Outre les restrictions sanitaires appliquées au cours de l’année 2021 (couvre-feu et confinement), ces résultats sont principalement dus à l'application de la police de sécurité du quotidien (PSQ) et la mise en place de stratégies locales adaptées au particularisme de chaque territoire (occupation planifiée de la voie publique par les services de police, protection des commerces les plus exposés, développement de partenariats notamment avec les bailleurs, dispositif des citoyens vigilants, opérations tranquillité vacances).
 
@@ -745,7 +728,6 @@ La collecte des données, réalisée au niveau de chaque direction active de la 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Police nationale Programme n° 176 25 -->
 
 Commentaires techniques
 
@@ -810,7 +792,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -867,7 +848,6 @@ Sources des données  : DCSP et préfecture de police de Paris (PP). L’indica
 Mode de calcul  : Somme des délais d’interventions / Nombre d’interventions effectuées.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Police nationale Programme n° 176 27 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -898,7 +878,6 @@ La pression migratoire aux frontières extérieures de l’Union Européenne est
 Le nombre de non-admissions prononcées progressent sur tout le territoire en 2021  : 133 835 (125 516 en métropole et 8 319 en outre-mer), soit une augmentation de 56 % par rapport à 2020. Cette très forte hausse est liée à l’augmentation de la pression migratoire ainsi qu’aux contrôles sanitaires aux frontières. En outre-mer, la hausse résulte de la reprise des vols internationaux après les restrictions de l’année précédente.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les procédures pour étrangers en situation irrégulière (ESI) engagées en 2021 progressent sans retrouver le niveau de 2019 : 120 908 en 2021, 107 515 en 2020 et 124 983 en 2019.
 
@@ -927,7 +906,6 @@ FNAEG : 3 672 162 individus dans la base, 93 845 traces insérées en 2021.
 Après avoir baissé en 2020, le taux de missions périphériques augmente d’un point (notamment les missions au profit du ministère de la justice). De nombreux policiers demeurent engagés dans des missions qui, bien qu’entrant dans la sphère élargie de la sécurité, ne relèvent pas des missions prioritaires de la police nationale. Ces missions périphériques, ou «tâches indues», déstabilisent l’organisation des services, sont coûteuses et démotivantes. Elles détournent les policiers de leurs véritables missions opérationnelles (lutte contre les trafics de stupéfiants et trafics d’armes, le terrorisme, les violences, etc.). Il convient de les transférer à d’autres services de l’État ou de les externaliser à des acteurs privés ou publics. Il s’agit d’une démarche d’autant plus importante qu’elle permet de redonner du sens au travail des policiers. La police nationale a également intensifié la politique de substitution des personnels actifs par des personnels administratifs. L’objectif fixé pour la période 2018-2022 est de 2 500 substitutions, soit 500 par an. Les substitutions réalisées entre 2018 et 2021 s’élèvent à 2 035.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Police nationale Programme n° 176 29 -->
 
 ##### Indicateur 2.5 « Taux d'engagement des effectifs sur le terrain »
 
@@ -973,7 +951,6 @@ Indicateur 3.1.1 : Part d'engagement des forces mobiles en prévention de proxim
 Indicateur 3.1.2 : Part d'engagement des forces mobiles en maintien de l'ordre public (nombre de compagnies employées (en unités /jour) en MO/SO sur le mois / nombre de compagnies (en unités / jour) employées au total sur le mois) *100.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1020,7 +997,6 @@ Mode de calcul  : Nombre de tués consolidé à 30 jours sur l’année N - Mé
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Police nationale Programme n° 176 31 -->
 
 Commentaires techniques
 
@@ -1069,7 +1045,6 @@ La baisse de la mortalité s’accompagne d’une baisse de tous les autres indi
 La mortalité des cyclistes et des utilisateurs d’engins de déplacement personnes motorisés (EDPm) a fortement augmenté en 2021. L’engouement pour les modes de déplacement individuels, à commencer par le vélo et les EDPm surcroît l’exposition au risque.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Indicateur 4.2 « Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool »
 
@@ -1120,7 +1095,6 @@ Commentaires techniques
 Le délai entre la pré-déclaration et la finalisation de la plainte n'est pas exclusivement dépendant des services de police. Il est, en effet, fortement influencé par les disponibilités des victimes pour se déplacer au commissariat.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Police nationale Programme n° 176 33 -->
 
 Sources des données : Extraction du logiciel de rédaction des procédures LRPPN.
 
@@ -1143,7 +1117,6 @@ Le taux d’obtention d’un rendez-vous dans les 10 jours après la préplainte
 La police nationale s’adapte à l’utilisation croissante des outils numériques par la population. Pour répondre aux besoins formulés par les usagers, plusieurs téléservices ont été développés ces dernières années : préplainte en ligne, signalement des comportements radicalisés ou encore fraudes aux cartes bancaires. Il en est de même pour la plateforme d'accueil de moncommissariat.fr sur laquelle 123 252 conversations ont été enregistrées en 2021, dont 15 614 pour infractions, plaintes, suivi de plaintes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1206,7 +1179,6 @@ La police nationale s’adapte à l’utilisation croissante des outils numériq
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 35 -->
 
 <!-- tableau id=p035-t457 pages=35-36 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1265,10 +1237,8 @@ La police nationale s’adapte à l’utilisation croissante des outils numériq
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 37 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1326,7 +1296,6 @@ La police nationale s’adapte à l’utilisation croissante des outils numériq
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p038-t342 pages=38-39 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1382,10 +1351,8 @@ La police nationale s’adapte à l’utilisation croissante des outils numériq
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p040-t222 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1428,7 +1395,6 @@ La police nationale s’adapte à l’utilisation croissante des outils numériq
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 41 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1473,7 +1439,6 @@ La police nationale s’adapte à l’utilisation croissante des outils numériq
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p042-t136 pages=42 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -1521,7 +1486,6 @@ La police nationale s’adapte à l’utilisation croissante des outils numériq
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1564,7 +1528,6 @@ La police nationale s’adapte à l’utilisation croissante des outils numériq
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1592,7 +1555,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 45 -->
 
 ## Justification au premier euro
 
@@ -1657,7 +1619,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 87 000 000 €.
 
@@ -1684,7 +1645,6 @@ En hors titre 2, le projet de loi de finances pour l’exercice 2021 prévoyait
 Compte tenu de cet amendement, les crédits hors titre 2 ouverts en LFI s’élèvent à 1 067 942 442 € en AE et 998 477 631 € en CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 47 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1733,7 +1693,6 @@ Les crédits hors titre 2 du programme 176 « Police nationale » ont été m
 - en provenance du programme 216 « Conduite et pilotage des politiques de l’intérieur » destiné au financement de la subvention aux organisations syndicales pour un montant de 70 000 € en AE et CP ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 - en provenance du programme 354 « Administration territoriale de l’État » destiné au financement d’un pôle interdépartemental d’instruction Dublin pour 8 937 € en AE et CP ;
 
@@ -1784,7 +1743,6 @@ Les crédits hors titre 2 du programme 176 « Police nationale » ont été m
 - le financement du SIRH ministériel Dialogue 2 à hauteur de 780 522 € en AE et en CP ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 49 -->
 
 - le coût sac à dos du chef de la section achat de la police scientifique au sein du service de l’achat, de l’innovation et de la logistique du ministère de l’intérieur (SAIMI) pour 2 500 € en AE et en CP ;
 
@@ -1835,7 +1793,6 @@ L’essentiel des crédits perçus en 2021 provient de trois fonds de concours. 
 - la participation au financement de divers travaux d’équipement (7,36 M€).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 Les principales sommes perçues sur ces fonds de concours en 2021 sont les suivantes :
 
@@ -1883,7 +1840,6 @@ Concernant le titre 2, la réserve de précaution s’est élevée à 50 775 1
 Le décret n° 2021-1620 du 10 décembre 2021 portant répartition des crédits ouverts et annulés par la loi n°  2021-1549 du 1er décembre 2021 de finances rectificatives, a annulé la totalité des crédits hors CAS Pensions de la réserve de précaution auxquels s’est ajoutée une annulation complémentaire pour un montant de 10  020 991 € hors CAS Pensions au titre de la solidarité ministérielle. Au total, les annulations de crédits se sont ainsi élevées à 44  352 777 € hors CAS Pensions.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 51 -->
 
 Compte tenu des besoins complémentaires en dépenses de hors titre 2, le responsable de programme a réalisé une fongibilité asymétrique pour un montant de 87 M€ hors CAS Pensions. Ces crédits sont issus d'une maîtrise de la masse salariale en 2021, à hauteur de 57 M€, et de la mobilisation de 30 M€ de rétablissements de crédits supplémentaires.
 
@@ -1933,7 +1889,6 @@ En 2021, les crédits d’investissement et de fonctionnement ont été abondés
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 La consommation ETPT de l'année 2021 s'élève à 147 283 ETPT pour un plafond d'emplois établit à 148 571 ETPT en LFI pour 2021, soit un écart au plafond de -1 288 ETPT après prise en compte des transferts en gestion (+17,3 ETPT).
 
@@ -1956,7 +1911,6 @@ Les corrections techniques concernent des transferts d'ETPT par décret de virem
 - Par décret n°2021-830 du 28 juin 2021 portant virement de crédits, 3 ETPT associés aux crédits de titre 2 d'un montant de 99 464 € de titre 2 en AE et CP ont été transférés du programme 354 « Administration territoriale de l'État » à destination du programme 176 « Police nationale », destinés au financement d'un pôle interdépartemental d'instruction DUBLIN en Île-de-France.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 53 -->
 
 <!-- tableau id=p053-t149 pages=53 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1997,7 +1951,6 @@ Dans le tableau de l'évolution des emplois à périmètre constant, les entrée
 Les sorties recensent, au-delà des 2 563 départs à la retraite, les fin de contrats, les démissions des policiers adjoints et autres contractuels, les décès, les sorties des agents du programme « Police nationale » vers d'autres programmes du ministère de l'intérieur ou vers un autre ministère ainsi que les fins de stage, licenciements, révocations et radiations.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 Les objectifs fixés dans le cadre de la politique de substitution des personnels actifs affectés en administration centrale par des personnels administratifs et techniques à hauteur de 500 ont été dépassés avec 558 substitutions réalisées en 2021.
 
@@ -2041,7 +1994,6 @@ La catégorie « Service à l'étranger » regroupe les effectifs de la directio
 Les directions départementales de la sécurité publique et de la police aux frontières (DDSP et DDPAF), les secrétariats généraux pour l'administration de la police outre-mer, ainsi que la direction de la sécurité de proximité de l'agglomération parisienne (DSPAP) et la direction de l'ordre public et de la circulation de la préfecture de police de Paris figurent dans la catégorie « Services départementaux ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 55 -->
 
 Sont regroupés dans la catégorie « Autres », les compagnies républicaines de sécurité (CRS) dont la compétence est nationale, le centre automatisé de constatation des infractions routières (CACIR), le centre national d'information routière (CNIR), la musique de la police nationale, l'office central pour la répression de l'immigration irrégulière et de l'emploi d'étrangers sans titre (OCRIEST) et les offices centraux de la police judiciaire. Cette catégorie compte aussi le service des forces d'interventions de la police nationale (FIPN) regroupant les GIPN et le RAID.
 
@@ -2087,7 +2039,6 @@ Le programme compte en moyenne 261 apprentis sur l'année scolaire 2020/2021. Le
 L'indicateur de gestion des ressources humaines du programme est porté par le programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p056-t164 pages=56 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2159,7 +2110,6 @@ Le nombre de bénéficiaires identifiés par pôle emploi en 2021 s’est élev�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 57 -->
 
 - Les mesures de transfert correspondent aux transferts mis en œuvre en LFI 2021 et en gestion 2021.
 
@@ -2198,7 +2148,6 @@ Elle correspond au rebasage de certaines dépenses ou recettes exécutées en 20
 - -34,8 M€ HCAS au titre des rétablissements de crédits.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 - La catégorie « Autres variations de dépenses de personnel »
 
@@ -2225,7 +2174,6 @@ Le montant de cette ligne s’élève à -3,4 M€ HCAS, correspondant aux vari
 - les économies résultant de la politique de substitution de personnels actifs par des personnels administratifs et techniques s’élèvent à 4 M€ et concernent 558 postes (pour un objectif de 500).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 59 -->
 
 <!-- tableau id=p059-t136 pages=59 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2307,7 +2255,6 @@ Les dépenses et réductions de recettes suivantes sont exclues du calcul des co
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 61 -->
 
 Les mesures catégorielles se sont élevées à 50,4 M€ hors CAS Pensions en 2021 dont 19,8 M€ HCAS au titre de la poursuite de la mise en œuvre des protocoles de la police nationale :
 
@@ -2339,7 +2286,6 @@ Les deux principaux axes de la politique du logement ont enregistré une hausse 
 - Sur le volet offre de logements, à la faveur de nombreuses opportunités, 445 nouveaux logements ont été réservés et 317 logements livrés en Île-de-France (+54 logements réservés et +116 logements livrés par rapport à 2020) pour un montant de 20,64 M€ en AE et 18,78 M€ en CP. 1346 agents du ministère de l’intérieur affectés en Île-de-France ont été logés dans le parc social ministériel.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 - Concernant le dispositif du prêt à taux zéro du ministère de l’intérieur (PTZMI), l’année 2021 a vu une reprise sensible du nombre de demandes et ce sont 271 nouveaux prêts et 323 dossiers d’assurance qui ont été financés dans le cadre de ce dispositif, pour un montant total de 0,45 M€ en CP.
 
@@ -2378,7 +2324,6 @@ En 2021, la police nationale a exécuté 18,32 M€ en AE et 18,28 M€ en CP,
 - 96 actions dédiées à l’aide à l’insertion des personnes handicapées pour un montant de 0,15 M€ en AE et 0,13 M€ en CP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 63 -->
 
 ### Dépenses pluriannuelles
 
@@ -2433,7 +2378,6 @@ Ce projet poursuit les objectifs suivants :
 L'évolution du coût et de la durée du projet s'expliquent par la réussite de l'expérimentation conduite et par la décision de poursuivre le projet et de doubler le nombre d'équipements mis à la disposition des policiers.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 A la suite de la réussite du premier marché, l’accord cadre NEO a donc été renouvelé. Ce nouveau support juridique prévoyait que l’ensemble des crédits d’engagement réservés à la location des terminaux soient engagés dès 2021 pour toute la durée du marché (31,7 M€).
 
@@ -2474,7 +2418,6 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 65 -->
 
 ##### AOT-LOA / SAINT LOUIS
 
@@ -2519,7 +2462,6 @@ L’opération de Château-Thierry concerne la construction d’un commissariat 
 L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la construction d’un commissariat de police de 1 590 m² de SHON, pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
@@ -2552,7 +2494,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond �
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 67 -->
 
 <!-- tableau id=p067-t164 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2586,12 +2527,10 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond �
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2021 concernent le domaine immobilier pour près de 60 % du total, à peu près également partagés entre investissement et fonctionnement (loyers et fluides). Les équipements et moyens mobiles représentent un peu moins de 20 %. Le solde est réparti entre informatique (10 %), fonctionnement courant (10 %) et action sociale (2 % environ).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 69 -->
 
 ### Justification par action
 
@@ -2631,7 +2570,6 @@ Les effectifs compagnies républicaines de sécurité (CRS), sécurité publique
 La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI) et du service national des enquêtes administratives de sécurité (SNEAS). Cependant, à Paris et dans les départements de la petite couronne, la fonction « renseignement » est assurée par une partie des effectifs de la direction du renseignement de la préfecture de police. Dans le reste du territoire, les effectifs des services du renseignement territorial de la sécurité publique y concourent également.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p070-t172 pages=70 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2676,7 +2614,6 @@ L’action 02 « Sécurité et paix publiques » regroupe :
 - les fonctions d’accueil et de contact avec les usagers (et en particulier celui des victimes) intègrent les forces de sécurité publique et de la préfecture de police ainsi que les compagnies de service général des CRS.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 71 -->
 
 L’action 02 « Sécurité et paix publiques » regroupe 47 594 ETP sur des fonctions de lutte contre la délinquance générale et d'accueil des citoyens. Ces effectifs sont composés de :
 
@@ -2722,7 +2659,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 L’action 03 « Sécurité routière », dont l’objectif est d’améliorer la sûreté des déplacements routiers par la prévention des conduites à risque et le respect des règles applicables aux déplacements routiers, porte sur :
 
@@ -2765,7 +2701,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 73 -->
 
 <!-- tableau id=p073-t161 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Police des étrangers et sûreté des transports internationaux
@@ -2811,7 +2746,6 @@ Par convention, la totalité des effectifs de la police aux frontières (PAF) es
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p074-t416 pages=74 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Missions de police judiciaire et concours à la justice
@@ -2841,7 +2775,6 @@ L’action 05 « Missions de police judiciaire et concours à la justice » regr
 Par convention, la totalité des effectifs de la direction centrale de la police judiciaire (DCPJ) et de la direction de la police judiciaire de la préfecture de police sont affectés à cette action. Une partie des effectifs de la direction centrale de la sécurité publique (37 % de son activité), de la direction de la sécurité de proximité de l’agglomération parisienne, de la direction de l'ordre public et de la circulation et des directions territoriales de la police nationale contribue également à cette action, sur la base des restitutions de la main courante informatisée. Figurent également sur cette action, les effectifs affectés au Service National de Police Scientifique (SNPS).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 75 -->
 
 <!-- tableau id=p075-t152 pages=75 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2885,7 +2818,6 @@ Par convention, la totalité des effectifs de la direction centrale de la police
 L’action 6 « Commandement, ressources humaines et logistique » (14 916 ETP) comprend l’ensemble des fonctions de soutien qui ont pour finalité de contribuer à la réalisation des autres actions du programme et s'organise autour de trois pôles : Commandement, études et coopération internationale ; Gestion des ressources humaines, formation et soutien des personnels et Gestion des moyens.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 L’ensemble des moyens de fonctionnement et d’équipement mutualisés entre les actions du programme figurent au sein de cette action : crédits immobiliers, crédits informatiques, programmes logistiques nationaux, formation, gestion des ressources humaines et financières, action sociale et en faveur de l’accompagnement des personnels.
 
@@ -2952,7 +2884,6 @@ La sous-action « Gestion des moyens » concerne les activités centrées sur le
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 77 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2971,7 +2902,6 @@ Ce poste de dépense regroupe :
 - les achats courants hors immobilier et dépenses opérationnelles (matériel de bureau, téléphonie, reprographie, affranchissement, dépenses de cohésion et de représentation) représentant 33,61 M€ en AE et 39,59 M€ en CP ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 - les frais médicaux liés aux maladies professionnelles et accidents de service, lorsqu’ils sont réglés directement au praticien pour 14,22 M€ en AE et 14,19 M€ en CP ;
 
@@ -3010,7 +2940,6 @@ Ces dépenses sont légèrement inférieures au montant affiché en PAP (18,16 �
 Ce montant est en légère hausse par rapport au PAP (0,2 M€) du fait de l’augmentation du nombre de mesures de protection permanentes de témoins et d’informateurs.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 79 -->
 
 - DÉPENSES RELATIVES AUX MOYENS MOBILES : 120,79 M€ EN AE et 116,89 M€ EN CP
 
@@ -3065,7 +2994,6 @@ La répartition des dépenses d’habillement est la suivante :
 - 0,4 M€ en pour près de 5 900 paires de menottes ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 - 1,1 M€ en AE pour un peu plus de 30 000 diffuseurs lacrymogènes, 8 950 paires de bouchons auriculaires et 2 500 masques à gaz utilisés dans le cadre du maintien de l’ordre ;
 
@@ -3128,7 +3056,6 @@ En ce qui concerne les munitions des forces de police, 14,25 M€ en AE et 10,3
 - 21 657 € en AE et 19 655 € en CP pour les dépenses liées aux munitions par les services déconcentrés.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 81 -->
 
 L’écart entre la LFI et l’exécution constatée (+5,01 M€ en AE et +1,13 M€ en CP) s’explique par :
 
@@ -3179,7 +3106,6 @@ Ces dépenses comprennent :
 L’écart entre la prévision et l’exécution s’explique principalement en AE (-17,25 M€) par la diminution importante des coûts du marché Néo 2 au regard des prévisions. En CP, cet écart (+22,86 M€) s’explique d’une part par la réception des équipements acquis en avance de phase sur les crédits de la fin de l’année 2020 et par l’augmentation du coût d’acquisition des caméras piétons.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 - DÉPENSES IMMOBILIÈRES : 273,88 M€ EN AE ET 236,2 M€ EN CP
 
@@ -3228,7 +3154,6 @@ En 2021, le programme police nationale a porté dans le cadre de ses investissem
 - le développement des systèmes d’informations de la police pour 1,53 M€ en AE et 5,84 M€ en CP ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 83 -->
 
 - le financement en investissement des équipements et projets informatiques et technologiques de la police pour 10,80 M€ en AE et 5,69 M€ en CP (LAD, IMSI, Kiosk) ;
 
@@ -3305,7 +3230,6 @@ Les autorisations d’engagement et les crédits de paiement affectés au titre 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 - ACQUISITION DE MOYENS MOBILES : 103,17 M€ EN AE ET 89,15 M€ EN CP
 
@@ -3332,7 +3256,6 @@ Enfin, 7,86 M€ en AE et 6,30 M€ en CP ont été imputés sur ces activité
 L’écart entre les données du PAP et du RAP (29,89 M€ en AE et 43,9 M€ en CP) s’explique en partie par les erreurs d’imputation de titre. Pour les AE, cet écart s’explique par l’absence de certains marchés de véhicules (marché des véhicules d’occasion, de certains segments des motocyclettes). En CP, la sous-consommation s’explique par l’allongement des délais de livraison des véhicules en raison de la pénurie mondiale de semi-conducteurs.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 85 -->
 
 - DÉPENSES D’ÉQUIPEMENTS : 10,88 M€ EN AE ET 8,22 M€ EN CP
 
@@ -3383,7 +3306,6 @@ Les dépenses d’opérations financières exécutées à hauteur de 1,71 M€ 
 Les autres montants relèvent d’erreurs d’imputation ou d’opérations ponctuelles.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Police nationale Programme n° 176 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3434,7 +3356,6 @@ La réalisation 2021 en hausse comparée à 2020 traduit le besoin de financemen
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Police nationale Programme n° 176 87 -->
 
 L’ENSP continue d’améliorer l’exécution de son plafond d’emplois LFI, qui est passé de 92,3  % en 2019 à 94,3 % en 2020 et à 96,8 % en 2021 (277,8 ETPT pour un plafond d’emplois de 287 ETPT).
 
@@ -3457,7 +3378,6 @@ L’ENSP continue d’améliorer l’exécution de son plafond d’emplois LFI, 
 Le plafond d'emploi LFI de l'ENSP est passé de 281 en 2020 à 287 en 2021. Cette augmentation est conforme aux engagements pris par le DGPN en septembre 2018 de créer 32 ETPT à l’ENSP entre 2019 et 2023 pour répondre à l'augmentation du nombre d'élèves à l'ENSP (soit une augmentation des ETPT de 12  % entre 2019 et 2023 pour une augmentation des élèves de 234 % sur la même période). En 2021, la consommation de l'ENSP est de 278 ETPT sous plafond, toute catégorie d'emplois confondus (titulaires et contractuels), avec un niveau de consommation 2021 en progression par rapport à 2020, résultant majoritairement de recrutements de contractuels de courte durée.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Police nationale Programme n° 176 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -3496,7 +3416,6 @@ Un amphithéâtre et les résidences des élèves officiers et stagiaires ont é
 - Sur le site de Saint-Cyr-au-Mont-d’Or, deux niveaux de bureaux ont été entièrement rénovés.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Opérateurs Police nationale Programme n° 176 89 -->
 
 <!-- tableau id=p089-t188 pages=89 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3523,7 +3442,6 @@ La réalisation 2021 en hausse comparée à 2020 traduit le besoin de financemen
 Au titre des fonds propres, le responsable du programme 0176 a doté l’établissement de la somme de 570  000 € pour couvrir le programme d’investissement dédié au financement de la fin des travaux de réfection des salles d’eau collectives des six résidences de Cannes Écluse, la fin du financement de la rénovation des locaux de la division de la formation et de la recherche de Saint-Cyr ainsi qu’à l’achat de matériel informatique. Ces travaux sont achevés pour les premiers et devraient être finalisés avant la fin avril 2022 pour les seconds. Elle a été versée en une seule fois en avril 2021.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Police nationale Programme n° 176 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -3575,7 +3493,6 @@ L'augmentation des dépenses est étroitement corrélée à la forte hausse du n
 Toutefois, du fait du remboursement de taxes sur les salaires obtenu de la DGFIP suite à la réclamation contentieuse engagée en 2020, l’équilibre général 2021 se réalise par un résultat bénéficiaire et une augmentation du fonds de roulement. La capacité d'autofinancement de 4,4 M€ indique la capacité de l'ENSP à dégager un flux de trésorerie à partir de son activité.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Opérateurs Police nationale Programme n° 176 91 -->
 
 <!-- tableau id=p091-t201 pages=91 -->
 - **Titre** : TRÉSORERIE
@@ -3627,7 +3544,6 @@ Le niveau du solde budgétaire et de la trésorerie est la conséquence de l’e
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Police nationale Programme n° 176 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p092-t141 pages=92 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3691,7 +3607,6 @@ Les recettes des taxes sur les salaires ont un impact très positif sur les prin
 L’ENSP a réalisé 3 BR pendant l’année 2021, ce qui traduit sa difficulté à mesurer correctement toutes les conséquences budgétaires de l’augmentation de son activité, et l’échelonnement des paiements liés à cette augmentation, comme pour le remboursement des frais de stage par exemple qui s’échelonne sur 2 exercices. A ce titre, il convient de noter que le taux d’exécution budgétaire global de l’ENSP s’établit, au regard du BI 2021,  à 108 % en AE et à 107 % en CP.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Opérateurs Police nationale Programme n° 176 93 -->
 
 <!-- tableau id=p093-t186 pages=93 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3741,7 +3656,6 @@ L'INPS a fusionné avec le SCPTS pour devenir un SCN à compter du 1er janvier 2
 # PROGRAMME 152 : Gendarmerie nationale
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3766,7 +3680,6 @@ Souhaitant durcir sa capacité à anticiper les facteurs d’adversité, à orga
 Pour autant la mise en place d’un tel dispositif ne saurait avoir de véritable efficience opérationnelle sans la montée en puissance des capacités critiques et l’accroissement de la réactivité de notre organisation en cas de crise majeure. Ainsi, dès janvier 2021, la gendarmerie a mis en œuvre une capacité d’intervention d’urgence afin de faire face en tous lieux à des troubles graves ou à des menaces de haute intensité. Baptisé « dispositif d’intervention augmenté de la gendarmerie » (DIAG), il permet de déployer en moins de deux heures et sur n’importe quel point du territoire national un état-major tactique (groupement tactique de gendarmerie – GTG) et un escadron de gendarmerie mobile (EGM), pouvant être renforcés en tant que de besoin par des éléments blindés, des capacités aériennes et d’intervention spécialisée (GIGN) ou des moyens spéciaux (intervention en milieu contaminé -F2NRBC-, observation et imagerie légale -CNOEIL-, appui à la mobilité -CNAMO-). Ce dispositif robuste et réactif, engagé à neuf reprises en 2021, a notamment fait preuve de sa pertinence, de sa robustesse et de son efficacité opérationnelles dans la résolution des épisodes de recherche d’individus dangereux ou de maintien de l’ordre particulièrement violent, tant en métropole (Les Plantiers, etc.) qu’en outre-mer (Antilles).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Gendarmerie nationale Programme n° 152 97 -->
 
 Dans le cadre de sa mission de maintien de l’ordre, la gendarmerie mobile, s’appuyant sur sa disponibilité, sa réactivité et sa résilience, a pu gérer simultanément des missions récurrentes, comme le maintien de l’ordre, et des événements stratégiques et d’ampleur, à l’image du référendum en Nouvelle-Calédonie (15 EGM, une centaine de membres du GIGN, des militaires d’unités spécialisées et 30 blindés) ou de la crise sociale aux Antilles (1 000 personnels envoyés en renfort) où les violences ont été importantes. Ces actions ont montré la pertinence de notre capacité de projection et de manœuvre dans un contexte dégradé difficile et témoignent de l’importance des moyens lourds dont le renouvellement pluriannuel en cours (972 véhicules de maintien de l’ordre, 90 blindés) constitue dès lors une nécessité opérationnelle dont le principe a été validé dans les travaux du «  Beauvau de la sécurité » et étayé dans le cadre de la loi d’orientation et de programmation du ministère de l’Intérieur (LOPMI).
 
@@ -3785,7 +3698,6 @@ Face à l’augmentation des VSS et des VIF, qui ont représenté 165 000 solli
 Cette offre de protection sur mesure se décline également pour les élus, partenaires principaux de la gendarmerie, qui représentent également un public particulièrement exposé. Pour répondre présent face à cette menace, la gendarmerie a lancé, en novembre 2021, une opération nationale de contact, de proximité et de confiance afin de mieux répondre à leurs attentes : #presentspourleselus. Elle s’est notamment traduite par le recueil des plaintes en mairie ou dans tout autre lieu à leur convenance, la mise en œuvre d’un dispositif d’alerte SMS pour les informer des faits commis dans leur commune et par le lancement de l’application smartphone « Gend’Elus », développée en lien avec l’Association des maires de France, qui facilite le contact et la diffusion d’informations concrètes vers les maires. En complément, des immersions d’élus ont été organisées dans les unités de gendarmerie afin d’approfondir leurs connaissances dans le champ de la sécurité. La formation M.A.I.R.E.S, action de sensibilisation aux risques particuliers auxquels ils sont confrontés, a été dispensée au profit de plus de 13 000 élus.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 Bilan stratégique PLR 2021 -->
 
 Consciente que les frontières de la délinquance s’étendent au-delà des contentieux traditionnels, repoussées sous la pression des évolutions technologiques et sociétales, la gendarmerie continue à anticiper les enjeux et investir ces nouvelles frontières de la sécurité, pour qu’elles ne deviennent pas des angles morts.
 
@@ -3804,7 +3716,6 @@ De même, facteurs de fragilisation de la cohésion nationale, les discriminatio
 La gendarmerie s’applique à bâtir une offre de protection sur mesure avec l’ambition de toujours mieux protéger l’ensemble de la population. Dans cette stratégie, la proximité, le contact et les relations de confiance avec les élus et la population sont privilégiés, tirant tous les avantages de la densité du maillage territorial. Ce dernier, complété par la vie en caserne qui garantit l’expression optimale des valeurs militaires de disponibilité et réactivité, permet au gendarme, « médecin généraliste de la société », et à sa famille de vivre au cœur du territoire qu’il surveille et au milieu de la population qu’il protège.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Gendarmerie nationale Programme n° 152 99 -->
 
 Grâce à cette communauté de vie et de destin, le lien de confiance naturel qui unit le gendarme à ses concitoyens, facilite les échanges avec les usagers vis-à-vis de son offre de sécurité. Les citoyens, devenus «  consommateurs » de sécurité, exigent en effet des réponses rapides et parfaitement adaptées à leurs besoins spécifiques où qu’ils se trouvent sur le territoire (physique et numérique).
 
@@ -3821,7 +3732,6 @@ Cette stratégie est avant tout sous-tendue par une philosophie de service et de
 L’amélioration du service rendu aux usagers passe également par celle des conditions de vie et d’exercice des gendarmes : il s’agit d’un facteur clé du succès de cette stratégie. C’est pourquoi, outre le renouvellement inédit du parc automobile, un effort particulier a été porté sur le parc immobilier, à l’image du nouveau plan « poignées de porte » reconduit en 2021 à hauteur de 5 M€ pour exécuter des travaux ayant un impact positif immédiat ou de la sécurisation des casernes (15 M€) pour intégrer la réalité des menaces pesant sur les militaires de la gendarmerie et leur famille.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 Bilan stratégique PLR 2021 -->
 
 Pour préparer l’avenir dès à présent, cette politique de transformation et d’innovation, reflet d’un équilibre entre créativité et adaptation au terrain, s’appuie sur une politique de recrutement ambitieuse résolument orientée vers le monde scientifique (52 % des officiers recrutés) et une formation initiale repensée (création de e-compagnies à destination des sous-officiers). Inhérente à l’identité du gendarme, elle constitue un écosystème reposant avant tout sur l’humain et la prise en compte du terrain pour faire se rencontrer des besoins et des idées. En s’appuyant sur les fondamentaux militaires et sur un plan stratégique, elle permet à l’institution d’anticiper les défis et les attentes des citoyens en matière de sécurité et de protection. Elle s’est ainsi concrétisée par la mise en place de nouvelles mesures de simplification des démarches de l’usager (magendarmerie.fr, nouveau site de recrutement, etc) ou d’allègement des contraintes (GEND et Vous, DGGN Agile, etc). Au regard des résultats déjà obtenus, elle sera poursuivie, voire amplifiée, dans les mois et les années futures. Cette démarche d’innovation est complétée par un encouragement et un accompagnement de l’innovation participative interne. Plus largement, la création du service de la transformation a permis à la gendarmerie nationale d’inscrire et de pérenniser de manière naturelle et native son évolution et sa modernisation.
 
@@ -3866,7 +3776,6 @@ Pour préparer l’avenir dès à présent, cette politique de transformation et
 ##### INDICATEUR 5.2 : Efficacité de la brigade numérique
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 101 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3908,7 +3817,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -3957,7 +3865,6 @@ Le nombre de victimes de violences intrafamiliales (VIF) a augmenté de 13,4 % 
 L'impulsion donnée pour lutter contre les violences sexuelles a également favorisé la libération de la parole contribuant à la révélation d'un nombre croissant de victimes. Ainsi près de 34 682 infractions de natures sexuelles ont été enregistrées en 2021 (soit +31,3 %). On remarque que l'exposition des femmes (8 victimes /10) et des mineurs (6 victimes /10) reste particulièrement élevée.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 103 -->
 
 Malgré une levée progressive des restrictions de circulation liées à la crise sanitaire, le nombre de victimes de violences physiques crapuleuses a connu une baisse de 3,8 % en 2021.
 
@@ -4006,7 +3913,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -4075,7 +3981,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 105 -->
 
 #### INDICATEUR
 
@@ -4156,7 +4061,6 @@ Source de données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4191,7 +4095,6 @@ Dans la lutte contre les trafics de produits stupéfiants, la gendarmerie poursu
 En 2021, la gendarmerie nationale a interpellé 72 560 étrangers en situation irrégulière (ESI) en métropole (+44  %) et 22 592 en territoire ultramarin (+129 %), soit un total au niveau national de 95 152 ESI (contre 60 268 en 2020). 21 % des personnes interpellées (soit 19 899 individus) ont fait l’objet d’une procédure administrative (données PAFISA).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 107 -->
 
 En corrélation avec la hausse des ESI interpellés, 416 procédures ont été initiées en matière d'aide à l'entrée, à la circulation et au séjour irrégulier des étrangers (index 70 de l’état 4001), contre 408 en 2020, correspondant à une hausse de 2 % pour 2021. 456 passeurs ont été interpellés en 2021, contre 449 en 2020.
 
@@ -4222,7 +4125,6 @@ En 2021, le taux de couverture des cambriolages par les opérations de PTS s’�
 Le taux de signalisation au fichier national automatisé des empreintes génétiques (FNAEG) s’élève à 75,4  %, du fait d’un ralentissement global du processus de prélèvement ADN pour respecter les mesures sanitaires. Son évolution peut s’expliquer par le recours en hausse à la mise à jour du FNAEG par état civil (ie les signalisations des auteurs sans prélèvement de leurs empreintes génétiques par les enquêteurs, par simple ajout au fichier de leurs données d’état civil).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le taux de signalisation papillaire au fichier automatisé des empreintes digitales (FAED) s’élève à 72,7  %. Cette baisse s’explique en partie par  :
 
@@ -4253,7 +4155,6 @@ Cette année encore, il convient de mettre en exergue les conséquences des cont
 Comparé à 2019, cet engagement accru au profit de la protection de la population et du respect des règles sanitaires n’a pas compensé les effets des mesures barrières mises en œuvre par le personnel des unités. En effet, ceux-ci ont été amenés à travailler par « rotation », afin d' éviter une trop grande concentration de personnels dans les locaux ou les véhicules.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 109 -->
 
 ##### Indicateur 2.6 : Délai moyen d’intervention
 
@@ -4301,7 +4202,6 @@ L’année 2021 a été marquée par un regain de la mission de maintien de l’
 En outre, les unités de GM ont poursuivi leur contribution en 2021 au profit des unités de la gendarmerie départementale (GD), notamment dans le cadre de la mise en œuvre de la police de sécurité du quotidien, avec le déploiement des dispositifs estivaux et hivernaux de protection des populations (DEPP et DHPP) ou encore avec les contrôles des flux migratoires.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### Indicateurs n°3.1 Engagement des forces mobiles
 
@@ -4350,7 +4250,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 111 -->
 
 #### INDICATEUR
 
@@ -4415,7 +4314,6 @@ Dans la lutte contre l’insécurité routière, la gendarmerie continue d’opt
 En zone gendarmerie, le bilan de la mortalité routière pour l’année 2021 s’établit à 2 176 tués contre 1 906 en 2020. Cette augmentation de 14,17 % du nombre de tués trouve sa justification par une année 2020 marquée par des périodes successives de confinements restreignant les mouvements de flux sur les axes routiers.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les actions mises en œuvre par les unités de gendarmerie, et malgré une reprise du trafic à ses niveaux antérieurs, ont participé à la limitation du nombre de tués si l’on compare à 2019 (- 11 % du nombre de tués); année plus représentative que l’année 2020.
 
@@ -4467,7 +4365,6 @@ Sous-indicateur 5.11 = Mesure globale de la satisfaction des usagers/victimes q
 Sous-indicateur 5.12 = Mesure de la satisfaction des usagers/victimes sur le traitement de leur demande (plainte, main courante ou tout autre renseignement). Données extraites des résultats du sondage piloté par l’IGGN dans le cadre de la campagne d’évaluation annuelle de l’accueil.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 113 -->
 
 Source des données
 
@@ -4519,7 +4416,6 @@ A l’instar de la qualité de l’accueil, le taux de satisfaction des usagers 
 Ces deux indicateurs sont issus des 3345 enquêtes réalisées en 2021.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLR 2021 -->
 
 Dans le cadre des campagnes d’évaluation de la qualité de l’accueil, l’inspection générale de la gendarmerie nationale poursuit les enquêtes de satisfaction dans les départements et territoires d’outre-mer.
 
@@ -4542,7 +4438,6 @@ Quant au délai de prise en charge des demandes par la brigade numérique, il re
 Afin de modérer le temps de prise en charge, il a été proposé d’afficher à l’attention des usagers de l’unité, les périodes d’affluence par journée. Cette proposition n’a pu être mise en œuvre du fait de contraintes techniques et au regard du délai rapide de prise en charge, la plus-value d’un tel dispositif n’apparaît pas comme significative.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 115 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4591,7 +4486,6 @@ Afin de modérer le temps de prise en charge, il a été proposé d’afficher �
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p116-t237 pages=116 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -4636,7 +4530,6 @@ Afin de modérer le temps de prise en charge, il a été proposé d’afficher �
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 117 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4680,7 +4573,6 @@ Afin de modérer le temps de prise en charge, il a été proposé d’afficher �
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p118-t136 pages=118 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -4722,7 +4614,6 @@ Afin de modérer le temps de prise en charge, il a été proposé d’afficher �
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 119 -->
 
 <!-- tableau id=p119-t222 pages=119 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4765,7 +4656,6 @@ Afin de modérer le temps de prise en charge, il a été proposé d’afficher �
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4818,7 +4708,6 @@ Afin de modérer le temps de prise en charge, il a été proposé d’afficher �
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 121 -->
 
 <!-- tableau id=p121-t164 pages=121 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -4869,7 +4758,6 @@ Afin de modérer le temps de prise en charge, il a été proposé d’afficher �
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p122-t164 pages=122 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4880,7 +4768,6 @@ Afin de modérer le temps de prise en charge, il a été proposé d’afficher �
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 123 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4910,7 +4797,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -4961,7 +4847,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5018,7 +4903,6 @@ Par arrêté du 3 novembre 2021 portant répartition de crédits :
 Par la loi n°2021-1549 du 1er décembre de finances rectificative pour 2021, 11 324 270 € CAS Pensions compris ont été annulés.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 ###### Pour le hors titre 2 :
 
@@ -5073,7 +4957,6 @@ Par la loi n°2021-1549 du 1er décembre de finances rectificative pour 2021, 1
 - report d’autorisations d’engagement issus de la gestion 2020 afin d’offrir au P152 la possibilité de lancer les opérations d’investissement relatives au renouvellement des véhicules blindés ainsi que les véhicules de maintien de l’ordre de la gendarmerie 202 M€ en AE.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 127 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -5129,7 +5012,6 @@ La réserve de précaution a fait l’objet des mouvements suivants :
 - le dégel anticipé de 24 000 000 € en AE/CP intervenu le 25 août 2021 ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 - l’annulation de crédits à hauteur de 10 128 036 € en AE et en CP (La loi 2021-953 du 19 juillet 2021 de finances rectificative pour 2021) ;
 
@@ -5177,7 +5059,6 @@ La réserve de précaution a fait l’objet des mouvements suivants :
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 129 -->
 
 La catégorie d’emplois « officiers » comprend également les officiers des armées.
 
@@ -5222,7 +5103,6 @@ Pour un schéma d’emplois réalisé 2021 de + 351,48 ETPT, son impact en ETPT 
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 Le tableau de l’évolution des emplois retrace l’ensemble des flux d’entrée et de sortie sur les différentes catégories d’emplois du programme, y compris les flux internes, à l’exception des transferts.
 
@@ -5261,7 +5141,6 @@ Les départs plus importants des sous-officiers, des volontaires et des personne
 Il est à préciser que le réalisé compte 200 ETP de flux internes liés au recrutement des officiers «  semi-direct » et « issus du rang » par voie de concours interne (depuis la sous-catégorie « sous-officiers »).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 131 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5317,7 +5196,6 @@ Dans la ligne « Autres » relative à la réalisation 2021 exprimée en ETPT fi
 - des apprentis : 304 ETPT.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p132-t136 pages=132 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -5376,7 +5254,6 @@ Rh-Management  =  14 %
 Les derniers 10 % sont répartis entre droit, sécurité-défense (stratégie, relations internationales, géopolitique, etc.), criminologie, budget, domaine artistique, secrétariat, etc.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 133 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -5453,7 +5330,6 @@ Dans la rubrique « Cotisations et contributions sociales », les taux appliqué
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 Le montant affiché dans la ligne « Impact des mesures de transferts et de périmètre » correspond aux transferts budgétaires 2021.
 
@@ -5492,7 +5368,6 @@ La ligne « Autres variations » de la catégorie « Autres variations des d�
 - la mise en œuvre de l'indemnité spécifique de haute responsabilité (+ 0,21 M€).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 135 -->
 
 S’agissant des dépenses sous enveloppe :
 
@@ -5538,7 +5413,6 @@ Les coûts de la catégorie « ouvriers d’État » comprennent la cotisation
 Les coûts moyens des personnels civils présentés supra concernent exclusivement les fonctionnaires titulaires, y compris les effectifs de la police nationale relevant budgétairement du P152.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p136-t136 pages=136 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5576,7 +5450,6 @@ Les coûts moyens des personnels civils présentés supra concernent exclusiveme
 L’écart entre la prévision inscrite dans le PAP pour 2021 et l’exécution découle de l’adoption d’un amendement au PLF 2021 (IMGM, NBI CEGN, astreintes des personnels civils, revalorisation de la majoration  OPJ) et de l’exécution de mesures sous plafond (IJAT, IMGM, revalorisation de la majoration OPJ,…).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 137 -->
 
 <!-- tableau id=p137-t136 pages=137 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -5590,7 +5463,6 @@ L’écart entre la prévision inscrite dans le PAP pour 2021 et l’exécution 
 Ces crédits correspondent au montant annuel versé au titre de la convention pluriannuelle d’objectifs et de moyens conclue entre la Gendarmerie nationale et la Fondation Maison de la Gendarmerie en novembre 2020 pour 3 ans (2020-2022). Cette convention s’inscrit dans le cadre de la politique sociale mise en œuvre par le ministère des Armées.  Elle permet de contribuer à l’action sociale de la fondation. Les crédits sont notamment employés pour les stages de reconstruction des blessés par le sport et pour le financement de prestations sociales diverses telles que l’aide à l’hébergement et l’aide financière.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -5649,7 +5521,6 @@ Le projet initial NEOGEND était prévu sur la période 2016 à 2020, il est auj
 - de développer des passerelles d'interopérabilité entre les réseaux bas débit (RUBIS et INPT) et les "bulles tactiques 4G".
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 139 -->
 
 Le coût du projet initial était de 62,4 M€. Le coût complémentaire du projet est de 159,6 M€ permettant de prendre en charge le coût de NEO sur les années 2021 à 2024, un passage à un forfait 4G contenant plus de data, et une extension du périmètre des gendarmes bénéficiaires de NEOGEND (de 60 000 à 100 000 environ). S'ajoute également le coût, pour 2023 et 2024, du déploiement de PC Storm. Au total, le coût réactualisé du projet étendu est de 222 M€.
 
@@ -5701,7 +5572,6 @@ Partenaire : DEXIA ;
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p140-t126 pages=140 lignes=AE|CP -->
 |  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
@@ -5758,7 +5628,6 @@ Partenaire : Centor 36 SNC.
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 141 -->
 
 <!-- tableau id=p141-t126 pages=141 lignes=AE|CP -->
 |  |  | 2019 et avant › Prévision | 2019 et avant › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2023 › Prévision | 2024 et après › Prévision |
@@ -5803,7 +5672,6 @@ Partenaire : SAS Auréa ;
 Cette AOT concerne un ensemble immobilier au profit du nouveau pôle régional de la gendarmerie sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Cet ensemble comprend des zones de bureaux, de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), des logements (422 logements et 102 hébergements pour les gendarmes adjoints volontaires) et des locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 Date de signature des documents contractuels : 27 mai 2009.
 
@@ -5829,7 +5697,6 @@ Partenaire : Sathonay Camp Services SAS ;
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 143 -->
 
 <!-- tableau id=p143-t164 pages=143 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5863,7 +5730,6 @@ Partenaire : Sathonay Camp Services SAS ;
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 Au reste à payer de 2 272 M€ apparaissant dans le schéma ci-dessus, il faut ajouter les bascules d’engagements juridiques relatives aux partenariats publics/privés qui ont été exécutés en 2021 sur le programme budgétaire 363. Ainsi le montant du reste à payer s'élève à 2 448,3 M€ et est constitué comme suit :
 
@@ -5890,7 +5756,6 @@ Par unité de budgétisation, la répartition est la suivante :
 Entre fin 2020 et fin 2021, le reste à payer du programme évolue à la hausse de 609 M€. Une partie de cette évolution s'explique notamment par la mécanique des AE pluriannuelles et le fait que les baux soient encore en cours de «  pluri-annualisation ».
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 145 -->
 
 ### Justification par action
 
@@ -5935,7 +5800,6 @@ Entre fin 2020 et fin 2021, le reste à payer du programme évolue à la hausse 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p146-t180 pages=146 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Sécurité routière
@@ -5975,7 +5839,6 @@ Entre fin 2020 et fin 2021, le reste à payer du programme évolue à la hausse 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 147 -->
 
 <!-- tableau id=p147-t161 pages=147 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Missions de police judiciaire et concours à la justice
@@ -6013,7 +5876,6 @@ Entre fin 2020 et fin 2021, le reste à payer du programme évolue à la hausse 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p148-t161 pages=148 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Commandement, ressources humaines et logistique
@@ -6079,7 +5941,6 @@ Des crédits ont été transférés en 2021 depuis le programme 363 « Compéti
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 149 -->
 
 #### SOUS-ACTION
 
@@ -6100,7 +5961,6 @@ Le fonctionnement courant lié à l'agent résulte de l'activité quotidienne et
 Les dotations de fonctionnement courant regroupent notamment les postes suivants : les fournitures de bureau, la papeterie, la documentation, les consommables, la reprographie, la téléphonie, l'affranchissement, la communication, les frais de représentation et de relations publiques, la dotation de fonctionnement des unités élémentaires et les frais de santé. Par rapport à la prévision du projet annuel de performances de 42,3 M€ en AE et 48,0 M€ en CP, la dépense s'élève à 38,9 M€ en AE et 46,4 M€ en CP. Cet écart de - 3,4 M€ en AE et - 1,6 M€ en CP s’explique principalement par une baisse tendancielle des dépenses de téléphonie fixe au profit des abonnements pour téléphone mobile.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 ###### Formation (17,0 M€ en AE et 15,4 M€ en CP)
 
@@ -6139,7 +5999,6 @@ Ce poste concerne les frais directement liés à l’enquête et non rattachés 
 Le fonctionnement des moyens mobiles est lié à l'emploi des véhicules du parc de la gendarmerie. Il en dimensionne sa capacité d'intervention et de surveillance. La prévision du projet annuel de performances était de 74,1  M€ en AE et en CP. La consommation s’est élevée à 84,6 M€ en AE et 85,9 M€ en CP. Cette hausse de 10,5 M€ en AE et de 11,8 M€ en CP s’explique par le très fort engagement des militaires, en lien avec la crise sanitaire, ainsi que par la volonté de maintenir une très haute disponibilité des moyens mobiles. La combinaison de ces deux éléments ainsi que la hausse des coûts des carburants expliquent la surconsommation par rapport à la LFI. Les surcoûts ont été entièrement financés par la mobilisation de recettes non fiscales.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 151 -->
 
 ###### Entretien et réparation de véhicules (28,9 M€ en AE et 29,3 M€ en CP)
 
@@ -6180,7 +6039,6 @@ La prévision du projet annuel de performances était de 0 M€ en AE et 33,1 
 La prévision du projet annuel de performances était de 3,2 M€ en AE et 8,6 M€ en CP. L’écart entre la LFI et l’exécution s’explique notamment par le durcissement des moyens de protection destinés aux gendarmes ainsi que, encore une fois, par le fait que les dépenses d’équipement sont pour partie financées par le recours aux recettes non fiscales.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 ###### Dépenses pour la PTS (3,9 M€ en AE et 4,1 M€ en CP)
 
@@ -6225,7 +6083,6 @@ La prévision du projet annuel de performances était de 878,2 M€ en AE et de
 Cette dépense couvre l’entretien du casernement (réfections, entretien léger des locaux, mise en peinture, plomberie,etc.), ainsi que le nettoyage et l’entretien ménager. La prévision du projet annuel de performances était de
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 153 -->
 
 20,0 M€ en AE et 18,2 M€ en CP. L'écart de +34 M€ en AE et +33,8 M€ en CP s’explique par un redéploiement depuis les crédits prévus pour les frais de fonctionnement et de financement des opérations immobilières PPP (17,1 M€ en AE et 19,4 M€ en CP), des subventions au bénéfice des collectivités territoriales (en 10 M€ en AE et 14,4 M€ en CP). En effet ces dépenses ont été réalisées sur les crédits du P363 (plan de relance). Le complément de 6,9  M€ en AE est financé par le recours aux recettes non fiscales.
 
@@ -6268,7 +6125,6 @@ Les dépenses d’investissement concernent principalement les moyens mobiles et
 La prévision du projet annuel de performances était de 97,8 M€ en AE et 101,6 M€ en CP. L’écart par rapport à la prévision (-11,4 M€ en AE et -7,4 M€ en CP) est lié au retard pris concernant le programme véhicules de maintien de l’ordre.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Gendarmerie nationale Programme n° 152 Justification au premier euro PLR 2021 -->
 
 ##### ÉQUIPEMENT (3,1 M€ en AE et 2,4 M€ en CP)
 
@@ -6309,7 +6165,6 @@ Cette consommation s’explique par l’acquisition de véhicules dronistes et d
 Ces dépenses s'élèvent à -8,7 M€ en AE et 0 M€ en CP pour une prévision de consommation de 10 M€ en AE et 14,4 M€ en CP. L’écart s’explique par une exécution des dépenses sur le P363. La consommation négative s’explique par des recyclages d’engagements juridiques basculés.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Gendarmerie nationale Programme n° 152 155 -->
 
 <!-- tableau id=p155-t161 pages=155 -->
 - **Titre** : ACTION 05 – Exercice des missions militaires
@@ -6345,7 +6200,6 @@ Ces dépenses s'élèvent à -8,7 M€ en AE et 0 M€ en CP pour une prévisi
 # PROGRAMME 207 : Sécurité et éducation routières
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et éducation routières Programme n° 207 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6386,7 +6240,6 @@ Cette politique volontariste a permis d’obtenir des résultats sensibles dès 
 En 2018, 3 488 personnes ont perdu la vie sur les routes de France dont 3 248 en France métropolitaine et 240 dans les Outre-mer. C’était le nombre de décès le moins élevé jamais enregistré, soit sept de moins qu’en 2013, année jusque-là record. En 2019, la tendance se confirmait en France métropolitaine, avec 3 244 personnes ayant perdu la vie, définissant une nouvelle année de référence.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Sécurité et éducation routières Programme n° 207 159 -->
 
 En 2020, la mortalité routière a atteint le niveau le plus bas depuis 1924 avec 2 541 personnes décédées sur les routes de France métropolitaine, soit 694 personnes de moins qu’en 2019. Le taux de mortalité équivalait à celui relevé en 1925, quand le parc automobile était 50 fois moins important. Ces chiffres historiquement bas sont néanmoins à mettre en relation avec la crise sanitaire, laquelle a profondément modifié les déplacements des Français et par conséquent l’accidentalité routière.
 
@@ -6417,7 +6270,6 @@ Ainsi, lors de la réouverture des bars et restaurants, la DSR a décidé de lan
 Depuis fin 2019, la sécurité routière adopte une nouvelle signature de communication qui se veut bienveillante et fraternelle. Dans le contexte de la crise sanitaire où il convient de se protéger les uns les autres, cette signature « vivre, ensemble » acquiert une signification particulière.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et éducation routières Programme n° 207 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6430,7 +6282,6 @@ Depuis fin 2019, la sécurité routière adopte une nouvelle signature de commun
 ##### INDICATEUR 2.1 : Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Sécurité et éducation routières Programme n° 207 161 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6470,7 +6321,6 @@ Les données fournies pour 2021 sont des estimations, considérées comme des r�
 Pour mémoire, les résultats définitifs seront connus en mai 2022 à l’issue de la phase de consolidation de la base de données de l’ONISR.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et éducation routières Programme n° 207 Objectifs et indicateurs de performance PLR 2021 -->
 
 - sous-indicateur « Nombre annuel des tués en France métropolitaine »
 
@@ -6499,7 +6349,6 @@ D’après les résultats provisoires, 182 personnes seraient décédées sur le
 La mortalité en deux-roues motorisés (cyclomoteur et motocyclette) s’établit au niveau le plus haut depuis 2011 (71 tués), représentant 39 % des tués en 2021. La mortalité des piétons baisse entre 2019 et 2021, passant de 43 à 37 tués. Le nombre de cyclistes tués augmente pour atteindre 11 usagers en 2021.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Sécurité et éducation routières Programme n° 207 163 -->
 
 #### OBJECTIF
 
@@ -6551,7 +6400,6 @@ Le dénominateur (nombre de permis) correspond au nombre de permis de catégorie
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et éducation routières Programme n° 207 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -6580,7 +6428,6 @@ En 2021, le nombre de permis délivrés est en hausse par rapport à 2020 (+74,6
 Par ailleurs, le montant des dépenses prises en compte pour 2021 est en hausse par rapport à 2020 (+73,06 %) notamment en raison du remboursement des salaires de 48 examinateurs de la catégorie B mis à disposition par La Poste (cohortes 2015 (3), cohorte 2019 (21) et cohorte 2021(24) et les coûts de formation initiale de 55 IPCSR, 15 DPCSR et 59 examinateurs B (promotions mars 2021 et janvier 2022).
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Sécurité et éducation routières Programme n° 207 165 -->
 
 ## Présentation des crédits
 
@@ -6623,7 +6470,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2021 est en hausse 
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et éducation routières Programme n° 207 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6660,7 +6506,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2021 est en hausse 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Sécurité et éducation routières Programme n° 207 167 -->
 
 <!-- tableau id=p167-t222 pages=167 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6698,7 +6543,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2021 est en hausse 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et éducation routières Programme n° 207 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6740,7 +6584,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2021 est en hausse 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Sécurité et éducation routières Programme n° 207 169 -->
 
 <!-- tableau id=p169-t136 pages=169 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -6770,7 +6613,6 @@ Par ailleurs, le montant des dépenses prises en compte pour 2021 est en hausse 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -6816,7 +6658,6 @@ Lors de l’examen du projet de loi de finances 2021 par le Parlement, le progra
 Le montant des crédits hors titre 2 votés en loi de finances initiale a ainsi atteint la somme de 40  975 120 € en AE et en CP.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 171 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -6864,7 +6705,6 @@ Les crédits de la réserve de précaution initiale se sont élevés à 1,64 M
 Les crédits de la réserve de précaution ont été annulés par le décret n° 2021-1008 du 30 juillet 2021 portant répartition des crédits ouverts et annulés par la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 et par le décret n° 2021-1620 du 310 décembre 2021 portant répartition des crédits ouverts et annulés par la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p172-t164 pages=172 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6898,7 +6738,6 @@ Les crédits de la réserve de précaution ont été annulés par le décret n°
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 173 -->
 
 Les engagements non couverts par des paiements fin 2021 sont estimés à 7,81 M€. Ils étaient de 8,43 M€ fin 2020.
 
@@ -6919,7 +6758,6 @@ Ces restes à payer se ventilent ainsi :
 Ils seront réglés en 2022.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -6952,7 +6790,6 @@ Après correction de ces éléments, le montant des dépenses relevant en réali
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 175 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6985,7 +6822,6 @@ Ces crédits permettent de financer les frais de fonctionnement de l’ONISR, au
 Des enveloppes spécifiques sont dédiées à l’ONISR pour assurer ses missions (cf.infra).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 ##### - Les études et recherches menées pour le compte de la DSR : 190 897 € en AE et 166 778 € en CP
 
@@ -7032,7 +6868,6 @@ L’ONISR confie à des partenaires publics et privés la conduite d’études p
 Le principal poste de dépenses concerne le financement annuel du conventionnement avec l’Union Technique de l’Automobile, du Motocycle et du Cycle (UTAC-CERAM) prévoyant la réalisation de travaux et études pré-réglementaires relatifs à la sécurité des véhicules et de leurs équipements, conformément aux réglementations européennes et internationales. Ce programme comprend des travaux sur les procédures de réception et l'exploitation des données, des études sur les véhicules et leurs équipements en matière de sécurités primaire et secondaire ainsi que la participation de la France au programme européen des nouveaux véhicules (Euro NCAP).
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 177 -->
 
 Cette convention intègre depuis 2017 les travaux conduits annuellement par l’UTAC, la transmission des données CNIT (code national d’identification du type d’un véhicule), afin de compléter les données BAAC des véhicules impliqués dans un accident corporel.
 
@@ -7065,7 +6900,6 @@ Après correction, le montant des dépenses d’investissement relevant de l’a
 Ce montant correspond à l'acquisition de véhicules par la Délégation à la sécurité routière.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p178-t161 pages=178 -->
 - **Titre** : ACTION 02 – Démarches interministérielles et communication
@@ -7100,7 +6934,6 @@ Après correction, le montant des dépenses relevant en réalité de l’action 
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 179 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -7131,7 +6964,6 @@ Le mois de juin a été l’occasion de célébrer le centenaire du Code de la r
 L’été 2021 a été le moment de déploiement d’une campagne radio sur les grands trajets, ré-interprétant la chanson de Michel Fugain, « Sur l’autoroute des vacances ».
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 En septembre a été lancée une campagne digitale pour faire connaître dans les départements concernés les nouvelles règles de l’expérimentation de la circulation interfiles.
 
@@ -7182,7 +7014,6 @@ Les autres dépenses liées à la communication nationale correspondent aux opé
 - études ou sondages en appui des actions de communication.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 181 -->
 
 ##### 2. Actions locales et partenariats : 5 376 842 € en AE et 5 379 976 € en CP
 
@@ -7213,7 +7044,6 @@ Saint-Pierre et Miquelon a bénéficié pour la troisième année d’un soutien
 Des services déconcentrés ou régionaux sont chargés par la DSR de promouvoir la sécurité routière dans le cadre de manifestations à portée nationale et bénéficient à ce titre de délégations de crédits. La tenue de ces événements en 2021 a permis de déléguer des crédits sensiblement identiques à 2019.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 En 2021, l’effort de la DSR a porté ainsi sur les Francofolies de la Rochelle, à hauteur de 41  000 € en AE et CP, et sur le Printemps de Bourges, à la programmation réduite compte tenu du contexte sanitaire, pour un montant de 6  000 € en AE et CP, soit une baisse de 10,5 % dans la dotation.
 
@@ -7248,7 +7078,6 @@ Ont été ainsi subventionnées localement :
 Parmi les actions menées par les associations localement, il convient de noter une offre enrichie en faveur des jeunes, à l’occasion du retour en présentiel dans les établissements d’enseignement supérieur. Cyclistes et utilisateurs d’engin de déplacement personnel motorisé ont ainsi pu être accompagnés dans leur reprise du guidon « post confinement ».
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 183 -->
 
 ##### 2. Financement d’actions dans les collectivités d’outre-mer : 42 110 € en AE et en CP
 
@@ -7282,7 +7111,6 @@ Les données ci-dessus ne tiennent pas compte, hors titre 2, des erreurs d’imp
 Après correction, le montant des dépenses relevant en réalité de l’action 03 est de 17 513 048 € en AE et de 16 926 422 € en CP.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p184-t405 pages=184 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7312,7 +7140,6 @@ Après corrections et hors AENE, le montant des dépenses de fonctionnement rele
 - Organisation des examens du permis de conduire : 10 066 485 € en AE et 9 945 190 € en CP
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 185 -->
 
 Ces dépenses couvrent :
 
@@ -7353,7 +7180,6 @@ Il s’agit des dépenses relatives à la formation initiale post-concours des D
 En 2021, 15 DPCSR, 55 IPCSR et 59 examinateurs B ont suivi une formation initiale.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 Le coût moyen de la formation initiale pour un DPCSR est de 35 081 € et pour un IPCSR de 34 486 €. Ces coûts n’intègrent pas les frais de déplacement des stagiaires qui sont comptabilisés ci-dessus dans les frais de déplacement des cellules éducation routière des services déconcentrés d’affectation.
 
@@ -7402,7 +7228,6 @@ Après corrections et hors AENE, le montant des dépenses d’investissement con
 ##### - 54 032 € en AE et 127 605 CP au titre des dépenses pour immobilisations incorporelles de l’État.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 187 -->
 
 ##### - Fonctionnement des cellules éducation routière : 56 672 € en AE et 46 751 € en CP
 
@@ -7435,7 +7260,6 @@ La rémunération des organismes bancaires partenaires varie en fonction du taux
 Depuis 2010, l’État peut se porter caution des prêts souscrits dans le cadre du « permis à un euro par jour » afin de faciliter l’accès au dispositif à un plus grand nombre, notamment aux jeunes exclus des crédits du système bancaire et inscrits dans une démarche de formation ou d’accès à l’emploi. Cette mesure est financée sur le programme 207 «Sécurité et éducation routières» et gérée par la Caisse des dépôts et consignations (CDC) via le Fonds de cohésion sociale (FCS). Les crédits versés à la Caisse des dépôts et consignations ont été transférés en 2019 à la Banque publique d’investissement (BPI).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLR 2021 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -7448,7 +7272,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 Les centres concernés par les dépenses présentées ci-dessus figurent dans le tableau ci-après :
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 189 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7481,7 +7304,6 @@ Les centres concernés par les dépenses présentées ci-dessus figurent dans le
 # PROGRAMME 161 : Sécurité civile
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité civile Programme n° 161 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7510,7 +7332,6 @@ Dans le domaine de l’élaboration et de l’application des textes régissant 
 - la mise en place des premières mesures de simplification de la gestion statutaire des officiers de sapeurs-pompiers professionnels.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 161 Sécurité civile 193 -->
 
 S’agissant plus spécifiquement des sapeur-pompiers volontaires, les actions conduites ont notamment permis :
 
@@ -7539,7 +7360,6 @@ La DGSCGC poursuit, par ailleurs, une action internationale renforcée, d’un v
 - en intervenant à l’étranger dans la gestion des crises multiformes pour faire face aux catastrophes et crises de toutes natures dans un contexte de dérèglement climatique et de situations complexes, ainsi qu’en participant à divers projets et exercices européens ou internationaux permettant de préparer la réponse à ces crises.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité civile Programme n° 161 Bilan stratégique PLR 2021 -->
 
 En parallèle de ces réalisations au profit des différents acteurs de la sécurité civile, la DGSCGC poursuit ses réflexions et ses travaux dans le champ des politiques d’anticipation, de préparation et de gestion des crises.
 
@@ -7562,7 +7382,6 @@ En 2021, la DGSCGC a assuré l’instruction de 8 552 demandes communales de re
 Durant toute l’année 2021, la DGSCGC a organisé et mis en œuvre de multiples opérations dans le cadre des actions pour lutter contre la propagation de la Covid-19 sur le territoire national, en métropole comme dans les Outre-mer et à l’étranger.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 161 Sécurité civile 195 -->
 
 Directement sollicitées par le centre interministériel de crise, sous l’autorité du Premier ministre et en lien avec le ministère des Solidarités et de la santé, ces actions qui perdurent aujourd’hui, ont pour objet, d’une part, de participer à la détection des infections à la Covid-19, par le biais de dépistage (tests antigéniques) sur les personnes arrivant sur le territoire national (ports et aéroports), ou sur des populations ciblées (établissements scolaires, EHPAD, etc.) et, d’autre part, de participer à l’effort de vaccination de la population générale.
 
@@ -7583,7 +7402,6 @@ La flotte des hélicoptères « Dragons » a été renforcée, d’une part, p
 S’agissant du groupement d’intervention du déminage (GID), ses capacités ont continué d’être renforcées avec le remplacement et la formation des agents spécialisés au sein des centres proches des grandes agglomérations. Ces centres doivent notamment être capables de répondre à la fois aux demandes d’interventions en matière de lutte contre le terrorisme (aux côtés des forces de sécurité, lors d’interpellations ou de perquisitions judiciaires ou sur des colis suspects) tout en conservant la capacité d’enlèvement et de destruction des restes explosifs de guerre.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité civile Programme n° 161 Bilan stratégique PLR 2021 -->
 
 Le groupement d’intervention du déminage a maintenu son activité opérationnelle en 2021. Ainsi, il a réalisé :
 
@@ -7630,7 +7448,6 @@ En 2021, les FORMISC ont également renforcé la préparation opérationnelle de
 ##### INDICATEUR 4.1 : Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 197 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7684,7 +7501,6 @@ En 2021, l’essentiel de l’activité opérationnelle concerne principalement 
 A l’inverse des deux années précédentes, on recense peu de feux d’espaces agricoles (environ 500 ha) en raison des conditions météorologiques estivales défavorables sur la moitié nord. Pour mémoire, ces données ne sont pas intégrées dans le calcul des indicateurs.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLR 2021 -->
 
 ###### INDICATEUR 1.12 – Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne « saison feux »
 
@@ -7735,7 +7551,6 @@ Commentaires techniques
 Source des données  : Groupement des Moyens Aériens, sous-direction des moyens nationaux :
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 199 -->
 
 Mode de calcul :
 
@@ -7782,7 +7597,6 @@ Commentaires techniques
 Source des données : Les données sont collectées par le biais d’un compte rendu mensuel de l'activité de recherche, d'identification, de collecte et de destruction des munitions anciennes, y compris chimiques, des centres et antennes de déminage.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLR 2021 -->
 
 Mode de calcul :
 
@@ -7846,7 +7660,6 @@ Le résultat atteint par les équipes prépositionnées dans les aéroports pari
 Sur les 2 048 interventions, hors aéroports parisiens, réalisées en 2021, seules 41 l’ont été dans un délai supérieur à deux heures. Le respect de la cible montre le maintien de la performance atteinte jusque-là.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 201 -->
 
 #### OBJECTIF 4 – Harmoniser les moyens des services départementaux d'incendie et de secours
 
@@ -7877,7 +7690,6 @@ Numérateur : nombre de sapeurs-pompiers exploitant l’infrastructure Acropole/
 Au 31 décembre 2021, 99 SIS sont raccordés à l'INPT, pour un taux d'adhésion de 98,01 %. Le déploiement en métropole est désormais figé et n'évoluera plus.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7924,7 +7736,6 @@ Au 31 décembre 2021, 99 SIS sont raccordés à l'INPT, pour un taux d'adhésion
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 203 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7963,7 +7774,6 @@ Au 31 décembre 2021, 99 SIS sont raccordés à l'INPT, pour un taux d'adhésion
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p204-t222 pages=204 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8006,7 +7816,6 @@ Au 31 décembre 2021, 99 SIS sont raccordés à l'INPT, pour un taux d'adhésion
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 205 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8053,7 +7862,6 @@ Au 31 décembre 2021, 99 SIS sont raccordés à l'INPT, pour un taux d'adhésion
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p206-t136 pages=206 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -8104,7 +7912,6 @@ Au 31 décembre 2021, 99 SIS sont raccordés à l'INPT, pour un taux d'adhésion
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 207 -->
 
 <!-- tableau id=p207-t136 pages=207 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -8125,7 +7932,6 @@ Au 31 décembre 2021, 99 SIS sont raccordés à l'INPT, pour un taux d'adhésion
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8163,7 +7969,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 209 -->
 
 ## Justification au premier euro
 
@@ -8216,7 +8021,6 @@ L'amendement n°1237, destiné à tenir compte des votes dans le cadre de l'exam
 - -400 000 € en AE et en CP sur le titre 5.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -8267,7 +8071,6 @@ D’autre part, d’autres mouvements de crédits sont venus abonder les crédit
 - 28 690 510 € en AE et de 24 669 578€ en CP ouverts en loi de finances rectificative de fin d’année, LFR N° 2.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 211 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -8319,7 +8122,6 @@ Le reste de la réserve de précaution soit 4 382 604 € en AE et 8 595 822 
 Les crédits de paiement ont permis de payer une partie des dépenses opérationnelles (MCO des aéronefs, colonnes de renfort de la saison feux, produits retardants) et ont permis d’honorer les restes à payer issus de la subvention d’investissement au territoire de Nouvelle Calédonie à hauteur de 2 136 296 €.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 Pour les AE, en plus des lignes de dépenses évoquées ci-dessus, une partie a été consacrée à l’engagement des dépenses pour le financement de la BSPP et la contribution du P161 au financement des hélicoptères dits «  dauphins polynésiens ».
 
@@ -8363,7 +8165,6 @@ Deux fongibilités asymétriques pour un montant total de 2 400 000 € ont ét
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 213 -->
 
 Précisions méthodologiques
 
@@ -8419,7 +8220,6 @@ La répartition des départs à la retraite par rapport aux prévisions est la s
 S’agissant des primo recrutements, 253 personnels sont concernés, principalement des personnels militaires au titre des recrutements des volontaires de l’armée de terre. Pour les personnels administratifs et techniques, ces recrutements correspondent aux entrées suite à la réussite d’un concours ou des recrutements de contractuels.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -8468,7 +8268,6 @@ La répartition par catégorie d’emplois au sein de chaque action est la suiva
 - l’action 12 « Préparation et interventions spécialisées des moyens nationaux » comprend 2 239 ETPT dont 18 personnels administratifs de catégorie A, 13 personnels administratifs de catégorie B, 24 de personnels administratifs de catégorie C, 464 personnels techniques, 1 299 personnels militaires, 60 ouvriers et ouvrières d’État, 66 personnels de la catégorie « Hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale et 295 personnels du corps d’encadrement et d’application de la police nationale ;
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 215 -->
 
 - l’action 13 « Soutien aux acteurs de la sécurité civile » comprend 33 ETPT dont 10 personnels administratifs de catégorie A, 15 personnels administratifs de catégorie B, 7 de personnels administratifs de catégorie C et 1 personnel technique ;
 
@@ -8519,7 +8318,6 @@ Pour mémoire, les taux de cotisations et de contributions sociales appliqués e
 Le montant de l’allocation pour le retour à l’emploi exécuté au titre de l’année 2021 est de 67 375  € pour 13 personnels bénéficiaires.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p216-t175 pages=216 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8575,7 +8373,6 @@ La ligne « Autres » de la rubrique « débasage de dépenses au profil atyp
 - de rétablissement de crédits à hauteur de 0,21 M€ ;
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 217 -->
 
 - le remboursement au ministère des armées de - 0,17 M€ au titre du protocole relatif à la participation des armées à la prévention et à la lutte contre les feux de forêts dans la zone Méditerranée (protocole Héphaïstos) ;
 
@@ -8639,7 +8436,6 @@ La ligne « dont autres » de la rubrique « Autres variations des dépenses 
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 Les coûts moyens d’entrée et de sortie ont été calculés, pour les personnels civils, à partir des données anonymisées de l’infocentre des rémunérations INDIA Rému, et, pour les personnels militaires, d’après des données disponibles dans le SIRH de l’armée de terre CONCERTO.
 
@@ -8675,7 +8471,6 @@ Le coût moyen global hors CAS pensions du programme, toutes catégories d’emp
 L’enveloppe catégorielle exécutée en 2021, représente pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires, 302 975 € en hors CAS pensions. L’enveloppe en LFI était de 48 666 € soit une différence de +254 309 €. Cet écart est essentiellement lié à l'entrée en vigueur de la nouvelle politique de rémunération des personnels militaires (NPRM) et de l'indemnité de mobilité géographique des militaires qui n'avait pas pu être anticipée en PLF 2021.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 219 -->
 
 Les mesures concernant les personnels administratifs et techniques et gérés par la direction des ressources humaines du ministère sont présentées dans le rapport annuel de performance du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’Etat ». Pour 2021, ces mesures catégorielles exécutées s’élèvent à 20 683 € pour les personnels affectés sur le programme 161 « Sécurité civile ».
 
@@ -8706,7 +8501,6 @@ Une seule mesure à l’initiative du responsable de programme a été mise en �
 Aucune dépense sociale en hors titre 2 n'a été effectuée en 2021 sur le programme 161, les crédits étant supportés par le programme 216 "Conduite et pilotage des politiques de l'Intérieur".
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p220-t164 pages=220 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8740,7 +8534,6 @@ Aucune dépense sociale en hors titre 2 n'a été effectuée en 2021 sur le prog
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 221 -->
 
 La réduction des restes à payer se poursuit avec notamment l'avancement des marchés d'acquisitions des DASH et du MCO des aéronefs.
 
@@ -8753,7 +8546,6 @@ La baisse ralentit toutefois en 2021 sous l'effet conjugué des restes à payer 
 - de l'engagement du marché de MCO des cellules des hélicoptères.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -8800,7 +8592,6 @@ Bien que l'ensemble des crédits transférés aient initialement été ouverts e
 - les dépenses non-immobilisables du projet.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 223 -->
 
 <!-- tableau id=p223-t152 pages=223 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8851,7 +8642,6 @@ Par ailleurs, la DGSCGC a financé sur les crédits 2021 la mobilisation des moy
 Ces dépenses sont budgétées en titre 6, ce titre supportant l'essentiel des coûts. Toutefois, ponctuellement, la DGSCGC effectue directement des dépenses de fonctionnement au titre des colonnes de renfort.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 ##### Entretien du réseau d'alerte (57 868€ en AE et 1 736€ en CP)
 
@@ -8893,7 +8683,6 @@ La DGSCGC, conformément aux recommandations du Livre blanc sur la défense et l
 La doctrine interministérielle en la matière se base sur 6 situations-types du plan gouvernemental NRBC, prévoyant des crises de nature nucléaire, radiologique, biologique et chimique. Ces situations déterminent le dimensionnement des capacités de la DGSCGC au sein du contrat capacitaire interministériel NRBC (2021/2024) validé en juillet 2021 qui repose sur un objectif de 26,77 M € de dépenses pluriannuelles (T3 et T5).
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 225 -->
 
 L’écart de consommation résulte de cet objectif validé à la mi année et non connu lors de l’inscription des crédits en LFI. Les crédits ont en outre été abondés par voie de décret de transfert en provenance du programme 129.
 
@@ -8932,7 +8721,6 @@ Comme pour les dépenses de fonctionnement, les investissements en matière de N
 Les dépenses d’investissement du projet SAIP couvrent essentiellement l’achat de matériels ainsi que le déploiement du système d’alerte et d’information des populations par l’installation et le raccordement de nouvelles sirènes d’alerte des populations sur les zones prioritaires. En 2021, eu égard au contexte sanitaire et à la proximité de l’achèvement de la première vague de déploiement, 75 sirènes ont été installées et recettées, dont 23 sur le département de Mayotte.Le nombre de sirènes installées et raccordées au SAIP atteint aujourd’hui 2127. En 2021, le budget du projet SAIP a été abondé de crédits du plan de relance par voie de décret de transfert en provenance du P363.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D'INTERVENTION
 
@@ -8975,7 +8763,6 @@ Immédiatement après une catastrophe d’une ampleur considérable, afin de ré
 Ces crédits non pilotables du fait de leur objet, aide d'urgence aux sinistrés de catastrophes, ont été mobilisés en 2021 pour aider notamment les sinistrés du Gars lors des inondations du 14 septembre 2021 ou du Var lors de deux évènements (feu de forêt de Gafaron et inondations d’octobre).
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 227 -->
 
 ##### Subvention aux organismes de recherche et acteurs de la gestion des crises (379 000€ en AE et 359 000€ en CP)
 
@@ -9007,7 +8794,6 @@ L’État, à travers la DGSCGC, a pourvu au maintien en condition opérationnel
 La sous-action 2 " Préparation et intervention des moyens nationaux terrestres " englobe l’ensemble du spectre des missions des formations militaires de la sécurité civile (ForMiSC) et des établissements de soutiens opérationnel et logistique (ESOL) Nord et Sud. L’état-major du COMFORMISC, les trois unités d’instruction et d’intervention de la sécurité civile (UIISC) et le matériel de la Réserve Nationale (RN) constituent les renforts nationaux terrestres de la sécurité civile. Ils maintiennent chaque jour 262 militaires en astreinte immédiate. Ils sont engagés sur tout type de catastrophes (feux de forêt, catastrophes naturelles et technologiques, crises sanitaires, assistance aux populations et participation à la gestion de crise) en France ou à l’étranger. A titre d’illustration, en 2021, les FORMISC ont effectué 159 missions opérationnelles hors campagne feux de forêts dont 9 à l’étranger et 7 sur le territoire national ultra-marin. En période estivale, de fin juin à fin septembre, les FORMISC déploient plus de 550 sapeurs sauveteurs dans le cadre de la campagne de lutte contre les feux de forêt annuelle en mettant en œuvre un groupement opérationnel de lutte contre les feux de forêts (GOLFF) tout en maintenant une réponse opérationnelle pour tout autre événement national ou international. Lors de la campagne de lutte contre les feux de forêts, les FORMISC ont réalisé 57 missions et ont été engagés 45 fois sur feux. Cette capacité de réaction immédiate est complétée par un deuxième échelon d’intervention qui mobilise jusqu’à 600 sapeurs sauveteurs en 72h00 pour un mois sans relève. Les FORMISC participent également au dispositif permanent de veille et de gestion de crise aux niveaux zonaux et nationaux en armant les centres opérationnels zonaux hors IDF, sur le territoire métropolitain et outre-mer (Guyane, La Réunion, La Martinique). Elles ont participé à 94 exercices/entraînements majeurs et conduit 37 actions de coopérations internationales. Les ESOL ont effectué 500 missions de livraisons soit 4586 m³ de matériel transporté soit plus de 75 semi-remorques. Les acquisitions de matériels majeurs ont été: 9 camions de lutte contre les feux de forêts (CCF), 4 embarcations, 1 remorque de dépannage, 1 tracto-niveleur.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 La sous-action 3 " Préparation et intervention des moyens nationaux aériens " :
 
@@ -9022,7 +8808,6 @@ La sous-action 4 " Préparation et intervention des moyens nationaux du déminag
 La sous-action 5 " Préparation et intervention des moyens nationaux de soutien " regroupe l’ensemble des moyens mis en œuvre mutualisés au sein des moyens nationaux. Il s’agit d’apporter une réponse adaptée lors du déroulement de crises, tout en maximisant le recours aux synergies internes aux moyens nationaux. Cette sous-action porte notamment les dépenses relatives à l’immobilier et la réserve nationale.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 229 -->
 
 <!-- tableau id=p229-t152 pages=229 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -9067,7 +8852,6 @@ Il s’agit d’une erreur d’imputation, cette dépense a vocation à s’impu
 Il s'agit presque intégralement du remboursement de l'ensemble des sommes dues dans le cadre des "dauphins polynésiens". Un accord sur le montant de la contribution du ministère de l'intérieur à l'entretien de ces hélicoptères positionnés en Polynésie par le ministère des armées est intervenu en 2021. 2 889 970 € en AE et en CP ont été consacrés pour rembourser les coûts de fonctionnement. Cette dépense, qui n'était pas budgétée, couvre la contribution du P161 jusqu'à la fin de l'année 2020 (la dépense 2021 est exigible en 2022).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 ##### Entretien courant des bâtiments (1 146 272€ en AE et 1 103 235€ en CP)
 
@@ -9116,7 +8900,6 @@ Ces crédits ont principalement été utilisés pour :
 - des achats d’équipements de protection individuelle pour les préleveurs des centres de test dans les ports et aéroports (248 735 € en AE et 360 745 € en CP) ;
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 231 -->
 
 - la mission d’appui des formations militaires de la sécurité civile dans le cadre du référendum en Nouvelle-Calédonie (339 485 € en AE et 144 200 € en CP) ;
 
@@ -9163,7 +8946,6 @@ L'exécution budgétaire s'avère supérieure aux crédits ouverts en LFI sur le
 - Pour le marché de MCO des avions, l’utilisation des nouveaux appareils de type DASH, beaucoup plus lourds et plus puissants que les Trackers dont le retrait a été anticipé, entraîne par effet de substitution une augmentation du coût à l'heure de vol plus rapide que prévu.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 ##### MCO des véhicules et matériels majeurs (2 269 443€ en AE et 2 155 258€ en CP)
 
@@ -9208,7 +8990,6 @@ A contrario, le lancement, sur crédits ouverts en LFR, de l'achat de 2 hélico
 Les autres engagements ont été réalisés avec des crédits affectés sur tranche fonctionnelle.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 233 -->
 
 ##### ESCRIM investissement (346 802€ en AE et 200 144€ en CP)
 
@@ -9265,7 +9046,6 @@ Les crédits alloués ont permis de procéder au renouvellement et au complémen
 Ces montants correspondent à des montants réguliers de consommation budgétaire pour ce type de dépense. Il est à noter un besoin de recomplètement en matériels suite à l’aide apportée à la Lituanie à l’été 2021.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p234-t161 pages=234 -->
 - **Titre** : ACTION 13 – Soutien aux acteurs de la sécurité civile
@@ -9322,7 +9102,6 @@ La coordination des autres acteurs de la sécurité civile comprend :
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 235 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -9361,7 +9140,6 @@ Une convention de mandat entre l'État (Ministère de l'intérieur) et la CDC es
 Une dotation destinée à appuyer les équipements structurants des services d’incendie et de secours a été créée par l’article 17 de la loi n° 2016-1867 du 27 décembre 2016 relative aux sapeurs-pompiers professionnels et aux sapeurs-pompiers volontaires.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 En 2021, les dépenses ont été liées à la continuité du financement des projets suivants :
 
@@ -9390,7 +9168,6 @@ Un régime d’indemnisation spécifique aux sapeurs-pompiers volontaires (RISP)
 A cela s'ajoutent 62 013 € de secours versés aux ascendants.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 237 -->
 
 ##### Prestation de fidélisation et de reconnaissance (4 300 000 € en AE et 4 300 000 € en CP)
 
@@ -9447,7 +9224,6 @@ Défini par le projet de loi de finances 2021, la DGSCGC accorde une subvention 
 Cette subvention a été versée en 3 acomptes en mars, juillet et novembre 2021.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 ##### Dotation en fonds propres au profit de l'ENSOSP (2 273 520 € en AE et 2 273 520 € en CP)
 
@@ -9495,7 +9271,6 @@ Elle comporte également la veille des événements de sécurité civile et la m
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 239 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -9554,7 +9329,6 @@ Cette ligne budgétaire est destinée au renouvellement du parc automobile des s
 Ces dépenses sont en ligne avec les prévisions du projet annuel de performances.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 ##### Dépenses informatiques et télécom mutualisées (sac à dos numérique) (44 472 € en AE)
 
@@ -9575,7 +9349,6 @@ Il s’agit d’une dépense à caractère exceptionnel non prévue en budgétis
 - à la lutte contre les discriminations et pour l'insertion du handicap dans l'univers de la sécurité civile.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 161 Sécurité civile 241 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9625,7 +9398,6 @@ Les contributions versés aux autres opérateurs entrent dans la catégorie des 
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Sécurité civile Programme n° 161 Justification au premier euro PLR 2021 -->
 
 Le niveau des emplois est conforme à la prévision.
 
@@ -9646,7 +9418,6 @@ Le niveau des emplois est conforme à la prévision.
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 161 Sécurité civile 243 -->
 
 ## Opérateurs
 
@@ -9671,7 +9442,6 @@ L’ANSC s’est mobilisée en vue de la notification du marché SECOURIR relati
 Enfin, les élections locales ont conduit à renouveler la gouvernance de l’agence  avec l’élection du nouveau président de conseil d’administration et la désignation de nouveaux représentants des associations représentatives d’élus des collectivités territoriales (Assemblée des départements de France et Association des maires de France).
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Sécurité civile Programme n° 161 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p244-t202 pages=244 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9715,7 +9485,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 161 Sécurité civile 245 -->
 
 <!-- tableau id=p245-t164 pages=245 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9758,7 +9527,6 @@ Malgré une exécution budgétaire proche de 95 %, le montant de la trésorerie
 La différence entre le niveau de trésorerie à fin 2021 et celui présenté en BI est principalement expliquée par un surcroît de ressources des SDIS (+953 K€) et une sous-consommation des crédits de paiements en investissement selon le budget rectificatif n° 2 (200 K€).
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Sécurité civile Programme n° 161 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p246-t144 pages=246 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9815,7 +9583,6 @@ La différence entre le niveau de trésorerie à fin 2021 et celui présenté en
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2021 Opérateurs Programme n° 161 Sécurité civile 247 -->
 
 <!-- tableau id=p247-t141 pages=247 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9859,7 +9626,6 @@ L’agence présente un déficit budgétaire d’un montant de 1,52 M€, suite
 Le tableau des équilibres financiers traduit la situation décrite relative au financement du déficit budgétaire (1,52  M€) par un prélèvement sur la trésorerie d’un montant de 1,45 M€.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Sécurité civile Programme n° 161 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p248-t161 pages=248 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

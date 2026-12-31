@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # PRÉSENTATION GÉNÉRALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Opérateurs de l’État PRÉSENTATION GÉNÉRALE PLF 2021 -->
 
 ### NOTION D'OPÉRATEURS DE L’ÉTAT
 
@@ -137,7 +135,6 @@ Il est également possible de qualifier d’opérateur de l’État un organisme
 C’est sur la base de l’ensemble de ces critères permettant de caractériser la proximité de l’établissement par rapport au budget et aux missions de l’État qu’un organisme est qualifié d’opérateur de l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION GÉNÉRALE Opérateurs de l’État 9 -->
 
 ### EFFETS DE LA QUALIFICATION EN OPÉRATEUR
 
@@ -164,14 +161,12 @@ Pour rappel, le Règlement (CE) nº 2223/96 du conseil du 25 juin 1996 relatif a
 Les APU ont pour fonction principale de produire des services non marchands et leurs ressources principales proviennent des prélèvements obligatoires. En leur sein, les organismes divers d’administration centrale (ODAC) sont les entités auxquelles l’État a donné une compétence fonctionnelle spécialisée au niveau national, contrôlées et financées majoritairement par l’État et ayant une activité principalement non marchande. La liste des ODAC est publiée chaque année par l’INSEE.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Opérateurs de l’État PRÉSENTATION GÉNÉRALE PLF 2021 -->
 
 Si les notions d’opérateur de l’État et d’ODAC sont proches, tous les opérateurs de l’État ne relèvent cependant pas de la liste des ODAC, dans la mesure où il est possible de qualifier d’opérateur de l’État des entités ne répondant pas à tous les critères de qualification, notamment celui relatif au financement majoritairement assuré par l’État. A titre d’exemple, l’office national des forêts (ONF) ne relève pas de la liste des ODAC mais a néanmoins la qualité d’opérateur de l’État.
 
 Le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique («  décret GBCP ») a créé la notion d’ « organismes ». Entités relevant du champ d’application des titres I et III de ce décret, les « organismes » ont été l’objet d’une refonte de leur régime budgétaire et comptable, avec pour objectif de garantir une meilleure maîtrise de leurs dépenses et la modernisation de leur gestion. Le champ du décret GBCP est adossé à la notion d’APU, mettant ainsi en œuvre les principes de régularité et de sincérité des comptes des APU posé à l’article 47-2 de la Constitution et permettant la mise en œuvre de la stratégie pluriannuelle des finances publiques portant sur ce même périmètre.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION GÉNÉRALE Opérateurs de l’État 11 -->
 
 ### PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -210,7 +205,6 @@ L'université Paris-Saclay issue de la fusion de l’université Paris XI et de 
 L’université Paris sciences et lettres dont les établissements-composantes sont : le conservatoire national supérieur d’art dramatique, la fondation de coopération scientifique Paris sciences et lettres-quartier latin, l’école nationale des Chartes, l’école nationale supérieure de chimie de Paris, l’école nationale supérieure des mines de Paris, l’école normale supérieure, l’école pratique des hautes études, l’école supérieure de physique et de chimie industrielle de la ville de Paris, l’observatoire de Paris et l’université Paris-Dauphine.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Opérateurs de l’État PRÉSENTATION GÉNÉRALE PLF 2021 -->
 
 L'institut national des sciences appliquées Hauts-de-France créé par l’article 5 du décret n° 2019-942 du 9 septembre 2019 portant création de l'Université Polytechnique Hauts-de-France et de l'Institut national des sciences appliquées Hauts-de-France et approbation des statuts de l'établissement expérimental.
 
@@ -241,7 +235,6 @@ L'institut national des sciences appliquées Hauts-de-France créé par l’arti
 - L’institut supérieur des sciences agronomiques, agroalimentaires, horticoles et du paysage qui fusionne avec l’institut national d’études supérieures agronomiques de Montpellier pour créer l'Institut national d'enseignement supérieur pour l'agriculture, l'alimentation et l'environnement.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION GÉNÉRALE Opérateurs de l’État 13 -->
 
 ### DIVERSITÉ ET HÉTÉROGÉNÉITÉ DU PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -266,7 +259,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Opérateurs de l’État PRÉSENTATION GÉNÉRALE PLF 2021 -->
 
 <!-- tableau id=p014-t128 pages=14 -->
 | Opérateurs (hors catégories d'opérateurs) dont les effectifs sont les plus élevés | Opérateurs (hors catégories d'opérateurs) dont les effectifs sont les plus élevés | Opérateurs (hors catégories d'opérateurs) dont les effectifs sont les plus élevés |
@@ -305,14 +297,12 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION GÉNÉRALE Opérateurs de l’État 15 -->
 
 ### Une diversité de politiques publiques mises en œuvre
 
 Le champ des opérateurs de l’État se caractérise également par une grande variété de politiques publiques mises en œuvre, couvrant la quasi-totalité du périmètre d’intervention de l’État. Les 437 opérateurs de l’État du PLF 2021 sont rattachés à 58 programmes relevant de 25 missions différentes du budget général.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérateurs de l’État PRÉSENTATION GÉNÉRALE PLF 2021 -->
 
 ### Certaines politiques publiques sont exclusivement mises en œuvre par des opérateurs
 
@@ -356,7 +346,6 @@ Certains programmes dépendent très largement des opérateurs pour conduire leu
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION GÉNÉRALE Opérateurs de l’État 19 -->
 
 ### Des financements révélateurs de la diversité des missions des opérateurs
 
@@ -385,7 +374,6 @@ La diversité des missions confiées aux opérateurs est illustrée par la multi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérateurs de l’État PRÉSENTATION GÉNÉRALE PLF 2021 -->
 
 ### DÉMARCHES DE RATIONALISATION DU PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -404,7 +392,6 @@ Par ailleurs, le nombre des opérateurs peut varier en fonction de la nouvelle o
 Enfin, la création de l’Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris, ne prévoit pas une clause spécifique de limitation dans le temps, cependant le champ de ses missions ayant une fin prévisible, il peut s’entendre que l’Établissement sera dissout passé la livraison des différents chantiers.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### FINANCEMENTS DE L’ÉTAT ET EMPLOIS DES OPÉRATEURS DE L’ÉTAT
 
@@ -434,7 +421,6 @@ Par rapport à la LFI 2020, les subventions pour charges de service public (SCSP
 Par rapport à la LFI 2020, les crédits de transferts augmentent de 2 063 M€ en CP (+15,51 %) et représentent, en PLF 2021, 24,3 % de l’effort financier de l’État en faveur des opérateurs. Les plus importantes augmentations concernent : l’agence de service et de paiement (ASP) qui est dans une période charnière marquée par la préparation de la nouvelle Politique agricole commune 2021-2027 (PAC), l’actualisation de nombreux dispositifs d’aides notamment dans le domaine de l’emploi, la transformation de l’action publique et la construction d’un nouvel environnement numérique et l’Agence nationale de recherche (ANR) pour partie impactée par la loi de programmation pluriannuelle de la recherche. Ces hausses sont, notamment, partiellement compensées par la diminution des crédits au profit du Centre national d’étude spatial (CNES) qui a apuré sa dette auprès de l’Agence spatiale européenne (ESA) ou encore de l’Agence nationale pour la garantie des mineurs (ANGDM) en raison de la diminution de ses ayants-droits.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 23 -->
 
 ### Les taxes affectées aux opérateurs
 
@@ -465,7 +451,6 @@ Le tableau relatif aux taxes affectées présenté en annexe ne présente qu’u
 Par rapport à la LFI 2020, les dotations en fonds propres baissent de 91,5 M€ (-14 %) et représentent, en PLF 2021, moins de 1 % de l’effort financier de l’État en faveur des opérateurs. La plus importante baisse concerne le Centre national d'études spatiales (CNES).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### FINANCEMENT DE L’ÉTAT AUX OPÉRATEURS DE L’ÉTAT À PÉRIMÈTRE CONSTANT
 
@@ -514,7 +499,6 @@ Par rapport à la LFI 2020, les dotations en fonds propres baissent de 91,5 M�
 En Euros. Sources : PAP 2021 et annexe du PLF 2021 « Evaluations des moyens et moyens » - Tome 1 – Les évaluations de recettes
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 25 -->
 
 <!-- tableau id=p025-t154 pages=25 -->
 - **Titre** : Evolution des financements de l’État à ses opérateurs en PLF 2021 à champ constant
@@ -562,7 +546,6 @@ L’évolution courante des autorisations d’emplois des opérateurs entre la l
 - la suppression de 146 emplois en équivalents temps plein (ETP), avec un impact de - 68 ETPT sur le plafond d’emplois. Ces suppressions sont la contractions de mouvements divers : mise en œuvre de la loi de programmation pluriannuelle de la recherche (+ 669 ETP) et accompagnement des ARS dans leur lutte contre la Covid (+ 50 ETP) ; en parallèle de ces hausses d’effectifs, les réformes engagées se poursuivent et se traduisent par une diminution des emplois des opérateurs du ministère du travail (- 275) principalement liée au recentrage de l’AFPA sur son cœur de métier engagé depuis deux ans, des ministères de la transition écologique et solidaire (- 168 ETP, dont + 250 ETP pour la Société du Grand Paris et - 99 ETP sur Voies navigables de France qui poursuit une politique de modernisation visant notamment l’automatisation des écluses, - 87 ETP sur le Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement qui met en œuvre son projet stratégique 2015-2020 de transformation et - 95 ETP pour Météo France dans le cadre de son engagement de modernisation dans la démarche « Action publique 2022 »), du ministère de l’agriculture et de l'alimentation (- 190 ETP) et du ministère de l’éducation nationale, de la jeunesse et des sports (- 82 ETP) ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 - des mesures de périmètre, pour 102 ETPT, qui s’expliquent principalement par l’entrée dans le périmètre des opérateurs de l’établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris et de l’agence de gestion et de recouvrement des avoirs saisis et confisqués et à l’inverse de la sortie de la société du canal Seine Nord Europe ;
 
@@ -597,7 +580,6 @@ Dans le cadre du plan de relance, les opérateurs de l'État seront mobilisés. 
 # ANNEXES
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérateurs de l’État ANNEXES PLF 2021 -->
 
 ### LISTE DES OPÉRATEURS OU CATÉGORIES D'OPÉRATEURS DE L’ÉTAT AU TITRE DU PLF 2021
 
@@ -801,7 +783,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérateurs de l’État ANNEXES PLF 2021 -->
 
 ### DÉTAIL DES CATÉGORIES D'OPÉRATEURS PAR ORDRE ALPHABÉTIQUE
 
@@ -844,7 +825,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXES 37 -->
 
 <!-- tableau id=p037-t310 pages=37 -->
 - **Titre** : CATÉGORIE : Associations de coordination technique agricole et des industries agroalimentaires (rattachée au programme 142 "Enseignement supérieur et recherche agricoles" de la mission "Recherche et enseignement supérieur")
@@ -900,7 +880,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérateurs de l’État ANNEXES PLF 2021 -->
 
 <!-- tableau id=p038-t399 pages=38 -->
 - **Titre** : CATÉGORIE : Communautés d'universités et d'établissements (rattachée au programme 150 "Formations supérieures et recherche universitaire" de la mission "Recherche et enseignement supérieur")
@@ -945,7 +924,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXES 39 -->
 
 <!-- tableau id=p039-t325 pages=39 -->
 - **Titre** : CATÉGORIE : Ecoles d'art en Région (rattachée au programme 361 "Transmission des savoirs et démocratisation de la culture" de la mission "Culture")
@@ -980,7 +958,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérateurs de l’État ANNEXES PLF 2021 -->
 
 <!-- tableau id=p040-t160 pages=40 -->
 - **Titre** : CATÉGORIE : Ecoles et formations d'ingénieurs (rattachée au programme 150 "Formations supérieures et recherche universitaire" de la mission "Recherche et enseignement supérieur")
@@ -1032,7 +1009,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXES 41 -->
 
 <!-- tableau id=p041-t160 pages=41 -->
 - **Titre** : CATÉGORIE : Groupe Mines Télécom (rattachée au programme 192 "Recherche et enseignement supérieur en matière économique et industrielle" de la mission "Recherche et enseignement supérieur")
@@ -1093,7 +1069,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérateurs de l’État ANNEXES PLF 2021 -->
 
 <!-- tableau id=p042-t298 pages=42 -->
 - **Titre** : CATÉGORIE : Réseau des œuvres universitaires et scolaires (rattachée au programme 231 "Vie étudiante" de la mission "Recherche et enseignement supérieur")
@@ -1130,7 +1105,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXES 43 -->
 
 <!-- tableau id=p043-t160 pages=43-44 -->
 - **Titre** : CATÉGORIE : Universités et assimilés (rattachée au programme 150 "Formations supérieures et recherche universitaire" de la mission "Recherche et enseignement supérieur")
@@ -1210,10 +1184,8 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérateurs de l’État ANNEXES PLF 2021 -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXES 45 -->
 
 ### FINANCEMENT LFI 2020 ET PLF 2021 DES OPÉRATEURS DE L'ÉTAT PAR LE BUDGET DE L'ÉTAT
 
@@ -1860,10 +1832,8 @@ Les financements prévisionnels apportés par le budget de l'État aux opérateu
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXES 63 -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Opérateurs de l’État ANNEXES PLF 2021 -->
 
 ### FINANCEMENT LFI 2020 ET PLF 2021 DES OPÉRATEURS DE L'ÉTAT PAR LES TAXES AFFECTÉES
 
@@ -1900,10 +1870,8 @@ Les financements prévisionnels apportés par le budget de l'État aux opérateu
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### LES EMPLOIS DES OPÉRATEURS DE L'ÉTAT EN EN LFI 2020 ET EN PLF 2021
 
@@ -2098,12 +2066,10 @@ Les financements prévisionnels apportés par le budget de l'État aux opérateu
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 73 -->
 
 « (1) Emplois pris en compte dans le T2 du ministère de rattachement (ce programme) ou sur la T2 d’un autre ministère (d’autres programmes). Concrètement, il s’agit du personnel mis à disposition (avec ou sans remboursement) de l’opérateur par un ministère »
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### LES DETTES ET ENGAGEMENTS HORS BILAN DES OPÉRATEURS DE L'ÉTAT
 
@@ -2128,7 +2094,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 75 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2161,7 +2126,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2197,7 +2161,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 77 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2235,7 +2198,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2268,7 +2230,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 79 -->
 
 ### ASC - AGENCE DU SERVICE CIVIQUE
 
@@ -2299,7 +2260,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### BRGM - BUREAU DE RECHERCHES GÉOLOGIQUES ET MINIÈRES
 
@@ -2332,7 +2292,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 81 -->
 
 ### BUSINESS FRANCE
 
@@ -2370,7 +2329,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2392,7 +2350,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 83 -->
 
 ### CIRAD - CENTRE DE COOPÉRATION INTERNATIONALE EN RECHERCHE AGRONOMIQUE POUR LE DÉVELOPPEMENT
 
@@ -2428,7 +2385,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### CNES - CENTRE NATIONAL D'ÉTUDES SPATIALES
 
@@ -2467,7 +2423,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 85 -->
 
 ### COMMUNAUTÉS D'UNIVERSITÉS ET D'ÉTABLISSEMENTS
 
@@ -2504,7 +2459,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2535,7 +2489,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 87 -->
 
 ### ENM - ECOLE NATIONALE DE LA MAGISTRATURE
 
@@ -2575,7 +2528,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ENTPE - ECOLE NATIONALE DES TRAVAUX PUBLICS DE L'ÉTAT
 
@@ -2611,7 +2563,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 89 -->
 
 ### FNAP - FONDS NATIONAL DES AIDES À LA PIERRE
 
@@ -2653,7 +2604,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2684,7 +2634,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 91 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2718,7 +2667,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### INED - INSTITUT NATIONAL D'ÉTUDES DÉMOGRAPHIQUES
 
@@ -2755,7 +2703,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 93 -->
 
 ### INSERM - INSTITUT NATIONAL DE LA SANTÉ ET DE LA RECHERCHE MÉDICALE
 
@@ -2794,7 +2741,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2828,7 +2774,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 95 -->
 
 ### MUSÉE DU LOUVRE
 
@@ -2861,7 +2806,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ONERA - OFFICE NATIONAL D'ÉTUDES ET DE RECHERCHES AÉROSPATIALES
 
@@ -2897,7 +2841,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 97 -->
 
 ### ONF - OFFICE NATIONAL DES FORÊTS
 
@@ -2927,7 +2870,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2963,7 +2905,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 99 -->
 
 ### PARCS NATIONAUX
 
@@ -2996,7 +2937,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### RMN-GP - RÉUNION DES MUSÉES NATIONAUX - GRAND PALAIS
 
@@ -3025,7 +2965,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 101 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -3065,7 +3004,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -3091,7 +3029,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 103 -->
 
 ### FINANCEMENT (2017 - 2019) DES OPÉRATEURS DE L'ÉTAT PAR LE BUDGET DE L'ÉTAT
 
@@ -3585,10 +3522,8 @@ Les financements apportés par le budget de l'État aux opérateurs de l'État e
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 119 -->
 
 <!-- tableau id=p119-t119 pages=119 -->
 | Opérateurs ou catégorie d'opérateurs / Programmes budgétaires financeurs / Titres et catégories de financement | Exécution 2017 › Autorisations d'engagement | Exécution 2017 › Crédits de paiement | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | (en milliers d'euros) Exécution 2019 › Autorisations d'engagement | (en milliers d'euros) Exécution 2019 › Crédits de paiement |
@@ -3870,10 +3805,8 @@ Les financements apportés par le budget de l'État aux opérateurs de l'État e
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 127 -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### FINANCEMENT (2017 - 2019) DES OPÉRATEURS DE L'ÉTAT PAR LES TAXES AFFECTÉES
 
@@ -3911,7 +3844,6 @@ Les financements apportés par le budget de l'État aux opérateurs de l'État e
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 129 -->
 
 ### LES RESSOURCES PROPRES (2017 - 2019) DES OPÉRATEURS DE L'ÉTAT
 
@@ -4079,10 +4011,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 133 -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### LES EMPLOIS (2017 - 2019) DES OPÉRATEURS DE L'ÉTAT
 
@@ -4264,10 +4194,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 Opérateurs de l’État ANNEXE 141 -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 ### LA MASSE SALARIALE (2017 - 2019) DES OPÉRATEURS DE L'ÉTAT
 
@@ -4434,10 +4362,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Opérateurs de l’État ANNEXE PLF 2021 -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 147 -->
 
 <!-- tableau id=p147-t177 pages=147-150 -->
 - **Titre** : LA TRÉSORERIE (2017 - 2019) DES OPÉRATEURS DE L'ÉTAT
@@ -4606,10 +4532,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 151 -->
 
 ### LES DONNÉES IMMOBILIÈRES DES OPÉRATEURS DE L'ÉTAT
 
@@ -4697,10 +4621,8 @@ Les opérateurs de l’État occupent à 62 % de surfaces qui sont la propriét
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 153 -->
 
 ### LA SOMMES DES DIX PLUS HAUTES RÉMUNÉRATIONS AU SEIN DES OPÉRATEURS DE L'ÉTAT (2017 - 2019)
 
@@ -4724,7 +4646,6 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p154-t132 pages=154 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -4741,7 +4662,6 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 155 -->
 
 <!-- tableau id=p155-t132 pages=155 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -4764,7 +4684,6 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p156-t132 pages=156 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -4781,7 +4700,6 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 157 -->
 
 <!-- tableau id=p157-t132 pages=157-162 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -4891,10 +4809,8 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 163 -->
 
 <!-- tableau id=p163-t132 pages=163 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -4920,7 +4836,6 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p164-t132 pages=164-167 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -4983,10 +4898,8 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 167 -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p168-t132 pages=168-169 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -5029,10 +4942,8 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 169 -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p170-t132 pages=170 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -5059,7 +4970,6 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 171 -->
 
 <!-- tableau id=p171-t132 pages=171 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -5077,7 +4987,6 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p172-t132 pages=172 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -5100,7 +5009,6 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 173 -->
 
 <!-- tableau id=p173-t132 pages=173-182 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -5269,10 +5177,8 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 183 -->
 
 <!-- tableau id=p183-t163 pages=183-192 -->
 - **Titre** : LISTE DES OPÉRATEURS DE L'ÉTAT CONSIDÉRÉS OU NON COMME ODAC
@@ -5719,10 +5625,8 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Opérateurs de l’État TRÉSORERIE 2021 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 193 -->
 
 ### BUDGET INITIAUX 2020 DES OPÉRATEURS DE L'ÉTAT
 
@@ -5757,7 +5661,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p194-t150 pages=194 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5807,7 +5710,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 195 -->
 
 ### ADEME - AGENCE DE L'ENVIRONNEMENT ET DE LA MAÎTRISE DE L'ÉNERGIE
 
@@ -5853,7 +5755,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 196 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p196-t150 pages=196 -->
 - **Unité** : en milliers d'euros
@@ -5906,7 +5807,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 197 -->
 
 ### AEFE - AGENCE POUR L'ENSEIGNEMENT FRANÇAIS À L'ÉTRANGER
 
@@ -5952,7 +5852,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 198 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p198-t150 pages=198 -->
 - **Unité** : en milliers d'euros
@@ -6001,7 +5900,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 199 -->
 
 ### AFA - AGENCE FRANÇAISE DE L'ADOPTION
 
@@ -6047,7 +5945,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 200 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p200-t150 pages=200 -->
 - **Unité** : en milliers d'euros
@@ -6096,7 +5993,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 201 -->
 
 ### AFITF - AGENCE DE FINANCEMENT DES INFRASTRUCTURES DE TRANSPORT DE FRANCE
 
@@ -6141,7 +6037,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 202 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p202-t150 pages=202 -->
 - **Unité** : en milliers d'euros
@@ -6188,7 +6083,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 203 -->
 
 ### AFPA - AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES
 
@@ -6234,7 +6128,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -6279,7 +6172,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 205 -->
 
 <!-- tableau id=p205-t150 pages=205 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6320,7 +6212,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### AGENCES DE L'EAU
 
@@ -6366,7 +6257,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 207 -->
 
 <!-- tableau id=p207-t150 pages=207 -->
 - **Unité** : en milliers d'euros
@@ -6420,7 +6310,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### AGRASC - AGENCE DE GESTION ET DE RECOUVREMENT DES AVOIRS SAISIS ET CONFISQUÉS
 
@@ -6451,7 +6340,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 209 -->
 
 <!-- tableau id=p209-t150 pages=209 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6501,7 +6389,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -6549,7 +6436,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 211 -->
 
 <!-- tableau id=p211-t150 pages=211 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6601,7 +6487,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -6648,7 +6533,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 213 -->
 
 <!-- tableau id=p213-t150 pages=213 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6698,7 +6582,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -6743,7 +6626,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 215 -->
 
 <!-- tableau id=p215-t150 pages=215 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6794,7 +6676,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -6839,7 +6720,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 217 -->
 
 <!-- tableau id=p217-t150 pages=217 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6890,7 +6770,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -6933,7 +6812,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 219 -->
 
 <!-- tableau id=p219-t150 pages=219 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6967,7 +6845,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ANFR - AGENCE NATIONALE DES FRÉQUENCES
 
@@ -7013,7 +6890,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 221 -->
 
 <!-- tableau id=p221-t150 pages=221 -->
 - **Unité** : en milliers d'euros
@@ -7065,7 +6941,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ANGDM - AGENCE NATIONALE POUR LA GARANTIE DES DROITS DES MINEURS
 
@@ -7111,7 +6986,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 223 -->
 
 <!-- tableau id=p223-t150 pages=223 -->
 - **Unité** : en milliers d'euros
@@ -7164,7 +7038,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ANR - AGENCE NATIONALE DE LA RECHERCHE
 
@@ -7210,7 +7083,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 225 -->
 
 <!-- tableau id=p225-t150 pages=225 -->
 - **Unité** : en milliers d'euros
@@ -7265,7 +7137,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ANS - AGENCE NATIONALE DU SPORT
 
@@ -7310,7 +7181,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 227 -->
 
 <!-- tableau id=p227-t150 pages=227 -->
 - **Unité** : en milliers d'euros
@@ -7359,7 +7229,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ANSC - AGENCE DU NUMÉRIQUE DE LA SÉCURITÉ CIVILE
 
@@ -7405,7 +7274,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 229 -->
 
 <!-- tableau id=p229-t150 pages=229 -->
 - **Unité** : en milliers d'euros
@@ -7453,7 +7321,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ANSÉS - AGENCE NATIONALE DE SÉCURITÉ SANITAIRE, DE L'ALIMENTATION, DE L'ENVIRONNEMENT ET DU TRAVAIL
 
@@ -7499,7 +7366,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 231 -->
 
 <!-- tableau id=p231-t150 pages=231 -->
 - **Unité** : en milliers d'euros
@@ -7548,7 +7414,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ANTAI - AGENCE NATIONALE DE TRAITEMENT AUTOMATISÉ DES INFRACTIONS
 
@@ -7594,7 +7459,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 233 -->
 
 <!-- tableau id=p233-t150 pages=233 -->
 - **Unité** : en milliers d'euros
@@ -7647,7 +7511,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ANTS - AGENCE NATIONALE DES TITRES SÉCURISÉS
 
@@ -7693,7 +7556,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 235 -->
 
 <!-- tableau id=p235-t150 pages=235 -->
 - **Unité** : en milliers d'euros
@@ -7754,7 +7616,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### APIJ - AGENCE PUBLIQUE POUR L'IMMOBILIER DE LA JUSTICE
 
@@ -7785,7 +7646,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 237 -->
 
 <!-- tableau id=p237-t150 pages=237 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7835,7 +7695,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -7880,7 +7739,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 239 -->
 
 <!-- tableau id=p239-t150 pages=239 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7931,7 +7789,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -7974,7 +7831,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 241 -->
 
 <!-- tableau id=p241-t150 pages=241 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8025,7 +7881,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8078,7 +7933,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 243 -->
 
 <!-- tableau id=p243-t176 pages=243 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8132,7 +7986,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8182,7 +8035,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 245 -->
 
 <!-- tableau id=p245-t150 pages=245 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8228,7 +8080,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p246-t150 pages=246 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8263,7 +8114,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 247 -->
 
 ### AUTRES OPÉRATEURS D'ENSEIGNEMENT SUPÉRIEUR ET DE RECHERCHE
 
@@ -8309,7 +8159,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 248 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p248-t150 pages=248 -->
 - **Unité** : en milliers d'euros
@@ -8348,7 +8197,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 249 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8378,7 +8226,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### BNF - BIBLIOTHÈQUE NATIONALE DE FRANCE
 
@@ -8424,7 +8271,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 251 -->
 
 <!-- tableau id=p251-t150 pages=251 -->
 - **Unité** : en milliers d'euros
@@ -8478,7 +8324,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### BPI - BIBLIOTHÈQUE PUBLIQUE D'INFORMATION
 
@@ -8524,7 +8369,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 253 -->
 
 <!-- tableau id=p253-t150 pages=253 -->
 - **Unité** : en milliers d'euros
@@ -8576,7 +8420,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### BRGM - BUREAU DE RECHERCHES GÉOLOGIQUES ET MINIÈRES
 
@@ -8622,7 +8465,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 255 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8669,7 +8511,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p256-t150 pages=256 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8721,7 +8562,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 257 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8767,7 +8607,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p258-t150 pages=258 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8821,7 +8660,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 259 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8868,7 +8706,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p260-t150 pages=260 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8919,7 +8756,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 261 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8967,7 +8803,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p262-t150 pages=262 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9012,7 +8847,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 263 -->
 
 <!-- tableau id=p263-t150 pages=263 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9066,7 +8900,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -9112,7 +8945,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 265 -->
 
 <!-- tableau id=p265-t150 pages=265 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9142,7 +8974,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### CEREMA - CENTRE D'ÉTUDES ET D'EXPERTISE SUR LES RISQUES, L'ENVIRONNEMENT, LA MOBILITÉ ET L'AMÉNAGEMENT
 
@@ -9188,7 +9019,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 267 -->
 
 <!-- tableau id=p267-t150 pages=267 -->
 - **Unité** : en milliers d'euros
@@ -9247,7 +9077,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### CEREQ - CENTRE D'ETUDES ET DE RECHERCHES SUR LES QUALIFICATIONS
 
@@ -9278,7 +9107,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 269 -->
 
 <!-- tableau id=p269-t150 pages=269 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9330,7 +9158,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -9375,7 +9202,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 271 -->
 
 <!-- tableau id=p271-t150 pages=271 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9426,7 +9252,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -9474,7 +9299,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 273 -->
 
 <!-- tableau id=p273-t150 pages=273 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9519,7 +9343,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p274-t150 pages=274 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9565,7 +9388,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 275 -->
 
 <!-- tableau id=p275-t150 pages=275 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9600,7 +9422,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### CMN - CENTRE DES MONUMENTS NATIONAUX
 
@@ -9646,7 +9467,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 277 -->
 
 <!-- tableau id=p277-t150 pages=277 -->
 - **Unité** : en milliers d'euros
@@ -9699,7 +9519,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### CNAC - CENTRE NATIONAL DES ARTS DU CIRQUE
 
@@ -9744,7 +9563,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 279 -->
 
 ### CNAC-GP - CENTRE NATIONAL D'ART ET DE CULTURE - GEORGES POMPIDOU
 
@@ -9790,7 +9608,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 280 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p280-t150 pages=280 -->
 - **Unité** : en milliers d'euros
@@ -9841,7 +9658,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 281 -->
 
 ### CNAP - CENTRE NATIONAL DES ARTS PLASTIQUES
 
@@ -9886,7 +9702,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 282 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p282-t150 pages=282 -->
 - **Unité** : en milliers d'euros
@@ -9912,7 +9727,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 283 -->
 
 ### CNAPS - CONSEIL NATIONAL DES ACTIVITÉS PRIVÉES DE SÉCURITÉ
 
@@ -9958,7 +9772,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 284 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p284-t150 pages=284 -->
 - **Unité** : en milliers d'euros
@@ -10008,7 +9821,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 285 -->
 
 ### CNC - CENTRE NATIONAL DU CINÉMA ET DE L'IMAGE ANIMÉE
 
@@ -10054,7 +9866,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 286 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p286-t150 pages=286 -->
 - **Unité** : en milliers d'euros
@@ -10107,7 +9918,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 287 -->
 
 ### CND - CENTRE NATIONAL DE LA DANSE
 
@@ -10152,7 +9962,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 288 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p288-t150 pages=288 -->
 - **Unité** : en milliers d'euros
@@ -10178,7 +9987,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 289 -->
 
 ### CNED - CENTRE NATIONAL D'ENSEIGNEMENT À DISTANCE
 
@@ -10224,7 +10032,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 290 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p290-t150 pages=290 -->
 - **Unité** : en milliers d'euros
@@ -10276,7 +10083,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 291 -->
 
 ### CNES - CENTRE NATIONAL D'ÉTUDES SPATIALES
 
@@ -10322,7 +10128,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 292 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p292-t150 pages=292 -->
 - **Unité** : en milliers d'euros
@@ -10358,7 +10163,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 293 -->
 
 ### CNL - CENTRE NATIONAL DU LIVRE
 
@@ -10404,7 +10208,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 294 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p294-t150 pages=294 -->
 - **Unité** : en milliers d'euros
@@ -10454,7 +10257,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 295 -->
 
 ### CNM - CENTRE NATIONAL DE LA MUSIQUE
 
@@ -10500,7 +10302,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 296 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p296-t150 pages=296 -->
 - **Unité** : en milliers d'euros
@@ -10535,7 +10336,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 297 -->
 
 ### CNPF - CENTRE NATIONAL DE LA PROPRIÉTÉ FORESTIÈRE
 
@@ -10581,7 +10381,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 298 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p298-t150 pages=298 -->
 - **Unité** : en milliers d'euros
@@ -10631,7 +10430,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 299 -->
 
 ### CNRS - CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE
 
@@ -10677,7 +10475,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p300-t150 pages=300 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10731,7 +10528,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 301 -->
 
 ### CNSAD - CONSERVATOIRE NATIONAL SUPÉRIEUR D'ART DRAMATIQUE
 
@@ -10776,7 +10572,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 302 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p302-t150 pages=302 -->
 - **Unité** : en milliers d'euros
@@ -10802,7 +10597,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 303 -->
 
 ### CNSMD LYON - CONSERVATOIRE NATIONAL SUPÉRIEUR DE MUSIQUE ET DE DANSE DE LYON
 
@@ -10848,7 +10642,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 304 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p304-t150 pages=304 -->
 - **Unité** : en milliers d'euros
@@ -10902,7 +10695,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 305 -->
 
 ### CNSMD PARIS - CONSERVATOIRE NATIONAL SUPÉRIEUR DE MUSIQUE ET DE DANSE DE PARIS
 
@@ -10948,7 +10740,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 306 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p306-t150 pages=306 -->
 - **Unité** : en milliers d'euros
@@ -11002,7 +10793,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 307 -->
 
 ### COMÉDIE FRANÇAISE
 
@@ -11048,7 +10838,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 308 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p308-t150 pages=308 -->
 - **Unité** : en milliers d'euros
@@ -11102,7 +10891,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 309 -->
 
 ### COMMUNAUTÉS D'UNIVERSITÉS ET D'ÉTABLISSEMENTS
 
@@ -11148,7 +10936,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 310 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p310-t150 pages=310 -->
 - **Unité** : en milliers d'euros
@@ -11187,7 +10974,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 311 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -11217,7 +11003,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### CONSEIL NATIONAL DES COMMUNES « COMPAGNON DE LA LIBÉRATION »
 
@@ -11263,7 +11048,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 313 -->
 
 <!-- tableau id=p313-t150 pages=313 -->
 - **Unité** : en milliers d'euros
@@ -11311,7 +11095,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ECOLE DE L'AIR
 
@@ -11357,7 +11140,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 315 -->
 
 <!-- tableau id=p315-t150 pages=315 -->
 - **Unité** : en milliers d'euros
@@ -11408,7 +11190,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ECOLE DU LOUVRE
 
@@ -11453,7 +11234,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 317 -->
 
 <!-- tableau id=p317-t150 pages=317 -->
 - **Unité** : en milliers d'euros
@@ -11479,7 +11259,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ECOLE NAVALE
 
@@ -11525,7 +11304,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 319 -->
 
 <!-- tableau id=p319-t150 pages=319 -->
 - **Unité** : en milliers d'euros
@@ -11580,7 +11358,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ECOLES D'ARCHITECTURE - ECOLES NATIONALES SUPÉRIEURES D'ARCHITECTURE
 
@@ -11626,7 +11403,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 321 -->
 
 <!-- tableau id=p321-t150 pages=321 -->
 - **Unité** : en milliers d'euros
@@ -11676,7 +11452,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ECOLES D'ART EN RÉGION
 
@@ -11721,7 +11496,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 323 -->
 
 <!-- tableau id=p323-t150 pages=323 -->
 - **Unité** : en milliers d'euros
@@ -11747,7 +11521,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ECOLES D'ENSEIGNEMENT SUPÉRIEUR AGRICOLE ET VÉTÉRINAIRE
 
@@ -11793,7 +11566,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 325 -->
 
 <!-- tableau id=p325-t150 pages=325 -->
 - **Unité** : en milliers d'euros
@@ -11844,7 +11616,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ECOLES ET FORMATIONS D'INGÉNIEURS
 
@@ -11890,7 +11661,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 327 -->
 
 <!-- tableau id=p327-t150 pages=327 -->
 - **Unité** : en milliers d'euros
@@ -11929,7 +11699,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -11960,7 +11729,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 329 -->
 
 ### ECOLES NATIONALES DES SPORTS
 
@@ -12006,7 +11774,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 330 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p330-t150 pages=330 -->
 - **Unité** : en milliers d'euros
@@ -12054,7 +11821,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 331 -->
 
 ### ECPAD - ÉTABLISSEMENT DE COMMUNICATION ET DE PRODUCTION AUDIOVISUELLE DE LA DÉFENSE
 
@@ -12100,7 +11866,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 332 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p332-t150 pages=332 -->
 - **Unité** : en milliers d'euros
@@ -12151,7 +11916,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 333 -->
 
 ### ENA - ECOLE NATIONALE D'ADMINISTRATION
 
@@ -12197,7 +11961,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 334 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p334-t150 pages=334 -->
 - **Unité** : en milliers d'euros
@@ -12251,7 +12014,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 335 -->
 
 ### ENAC - ECOLE NATIONALE DE L'AVIATION CIVILE
 
@@ -12297,7 +12059,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 336 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p336-t150 pages=336 -->
 - **Unité** : en milliers d'euros
@@ -12346,7 +12107,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 337 -->
 
 ### ENAP - ECOLE NATIONALE DE L'ADMINISTRATION PÉNITENTIAIRE
 
@@ -12391,7 +12151,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 338 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p338-t150 pages=338 -->
 - **Unité** : en milliers d'euros
@@ -12442,7 +12201,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 339 -->
 
 ### ENIM - ÉTABLISSEMENT NATIONAL DES INVALIDES DE LA MARINE
 
@@ -12488,7 +12246,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 340 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p340-t150 pages=340 -->
 - **Unité** : en milliers d'euros
@@ -12540,7 +12297,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 341 -->
 
 ### ENM - ECOLE NATIONALE DE LA MAGISTRATURE
 
@@ -12586,7 +12342,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 342 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p342-t150 pages=342 -->
 - **Unité** : en milliers d'euros
@@ -12639,7 +12394,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 343 -->
 
 ### ENPC - ECOLE NATIONALE DES PONTS ET CHAUSSÉES
 
@@ -12685,7 +12439,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 344 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p344-t150 pages=344 -->
 - **Unité** : en milliers d'euros
@@ -12738,7 +12491,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 345 -->
 
 ### ENSAD - ECOLE NATIONALE SUPÉRIEURE DES ARTS DÉCORATIFS
 
@@ -12783,7 +12535,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 346 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p346-t150 pages=346 -->
 - **Unité** : en milliers d'euros
@@ -12809,7 +12560,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 347 -->
 
 ### ENSBA - ECOLE NATIONALE SUPÉRIEURE DES BEAUX-ARTS
 
@@ -12855,7 +12605,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 348 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p348-t150 pages=348 -->
 - **Unité** : en milliers d'euros
@@ -12905,7 +12654,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 349 -->
 
 ### ENSCI - ECOLE NATIONALE SUPÉRIEURE DE CRÉATION INDUSTRIELLE
 
@@ -12950,7 +12698,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 350 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p350-t150 pages=350 -->
 - **Unité** : en milliers d'euros
@@ -12976,7 +12723,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 351 -->
 
 ### ENSEMBLE INTERCONTEMPORAIN
 
@@ -13021,7 +12767,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ENSM - ECOLE NATIONALE SUPÉRIEURE MARITIME
 
@@ -13067,7 +12812,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 353 -->
 
 <!-- tableau id=p353-t150 pages=353 -->
 - **Unité** : en milliers d'euros
@@ -13120,7 +12864,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ENSMIS - ECOLE NATIONALE SUPÉRIEURE DES MÉTIERS DE L'IMAGE ET DU SON
 
@@ -13165,7 +12908,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 355 -->
 
 <!-- tableau id=p355-t150 pages=355 -->
 - **Unité** : en milliers d'euros
@@ -13191,7 +12933,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ENSPOLICE - ECOLE NATIONALE SUPÉRIEURE DE LA POLICE
 
@@ -13237,7 +12978,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 357 -->
 
 <!-- tableau id=p357-t150 pages=357 -->
 - **Unité** : en milliers d'euros
@@ -13287,7 +13027,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ENSTA BRETAGNE - ECOLE NATIONALE SUPÉRIEURE DE TECHNIQUES AVANCÉES BRETAGNE
 
@@ -13333,7 +13072,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 359 -->
 
 <!-- tableau id=p359-t150 pages=359 -->
 - **Unité** : en milliers d'euros
@@ -13386,7 +13124,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ENSTA PARISTECH - ECOLE NATIONALE SUPÉRIEURE DE TECHNIQUES AVANCÉES PARISTECH
 
@@ -13432,7 +13169,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 361 -->
 
 <!-- tableau id=p361-t150 pages=361 -->
 - **Unité** : en milliers d'euros
@@ -13482,7 +13218,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ENTPE - ECOLE NATIONALE DES TRAVAUX PUBLICS DE L'ÉTAT
 
@@ -13528,7 +13263,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 363 -->
 
 <!-- tableau id=p363-t150 pages=363 -->
 - **Unité** : en milliers d'euros
@@ -13582,7 +13316,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPAURIF - ÉTABLISSEMENT PUBLIC D'AMÉNAGEMENT UNIVERSITAIRE DE LA RÉGION ILE-DE-FRANCE
 
@@ -13627,7 +13360,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 365 -->
 
 <!-- tableau id=p365-t150 pages=365 -->
 - **Unité** : en milliers d'euros
@@ -13662,7 +13394,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPCCSL - ÉTABLISSEMENT PUBLIC CITÉ DE LA CÉRAMIQUE - SÈVRES ET LIMOGES
 
@@ -13708,7 +13439,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 367 -->
 
 <!-- tableau id=p367-t150 pages=367 -->
 - **Unité** : en milliers d'euros
@@ -13763,7 +13493,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPCMPP - ÉTABLISSEMENT PUBLIC DE LA CITÉ DE LA MUSIQUE - PHILHARMONIE DE PARIS
 
@@ -13809,7 +13538,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 369 -->
 
 <!-- tableau id=p369-t150 pages=369 -->
 - **Unité** : en milliers d'euros
@@ -13864,7 +13592,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPIDE - ÉTABLISSEMENT POUR L'INSERTION DANS L'EMPLOI
 
@@ -13910,7 +13637,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 371 -->
 
 <!-- tableau id=p371-t150 pages=371 -->
 - **Unité** : en milliers d'euros
@@ -13962,7 +13688,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPMQB - ÉTABLISSEMENT PUBLIC DU MUSÉE DU QUAI BRANLY
 
@@ -14008,7 +13733,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 373 -->
 
 <!-- tableau id=p373-t150 pages=373 -->
 - **Unité** : en milliers d'euros
@@ -14059,7 +13783,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPPD - ÉTABLISSEMENT PUBLIC DU PALAIS DE LA PORTE DORÉE
 
@@ -14105,7 +13828,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 375 -->
 
 <!-- tableau id=p375-t150 pages=375 -->
 - **Unité** : en milliers d'euros
@@ -14160,7 +13882,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPPGHV - ÉTABLISSEMENT PUBLIC DU PARC ET DE LA GRANDE HALLE DE LA VILLETTE
 
@@ -14206,7 +13927,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 377 -->
 
 <!-- tableau id=p377-t150 pages=377 -->
 - **Unité** : en milliers d'euros
@@ -14257,7 +13977,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPRNDP - ÉTABLISSEMENT PUBLIC CHARGÉ DE LA CONSERVATION ET DE LA RESTAURATION DE LA CATHÉDRALE NOTRE-DAME DE PARIS
 
@@ -14302,7 +14021,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 379 -->
 
 <!-- tableau id=p379-t150 pages=379 -->
 - **Unité** : en milliers d'euros
@@ -14328,7 +14046,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPSF - ÉTABLISSEMENT PUBLIC DE SÉCURITÉ FERROVIAIRE
 
@@ -14374,7 +14091,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 381 -->
 
 <!-- tableau id=p381-t150 pages=381 -->
 - **Unité** : en milliers d'euros
@@ -14425,7 +14141,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### EPV - ÉTABLISSEMENT PUBLIC DU MUSÉE ET DU DOMAINE NATIONAL DE VERSAILLES
 
@@ -14471,7 +14186,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 383 -->
 
 <!-- tableau id=p383-t150 pages=383 -->
 - **Unité** : en milliers d'euros
@@ -14524,7 +14238,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ÉTABLISSEMENT PUBLIC DU CHÂTEAU DE FONTAINEBLEAU
 
@@ -14570,7 +14283,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 385 -->
 
 <!-- tableau id=p385-t150 pages=385 -->
 - **Unité** : en milliers d'euros
@@ -14624,7 +14336,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ÉTABLISSEMENT PUBLIC DU MARAIS POITEVIN
 
@@ -14670,7 +14381,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 387 -->
 
 <!-- tableau id=p387-t150 pages=387 -->
 - **Unité** : en milliers d'euros
@@ -14720,7 +14430,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### FEI – FRANCE ÉDUCATION INTERNATIONAL
 
@@ -14765,7 +14474,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 389 -->
 
 <!-- tableau id=p389-t150 pages=389 -->
 - **Unité** : en milliers d'euros
@@ -14816,7 +14524,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### FNAP - FONDS NATIONAL DES AIDES À LA PIERRE
 
@@ -14861,7 +14568,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 391 -->
 
 <!-- tableau id=p391-t150 pages=391 -->
 - **Unité** : en milliers d'euros
@@ -14907,7 +14613,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### FRANCE COMPÉTENCES
 
@@ -14952,7 +14657,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 393 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -14995,7 +14699,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p394-t150 pages=394 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15047,7 +14750,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 395 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -15098,7 +14800,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p396-t150 pages=396 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15150,7 +14851,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 397 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -15197,7 +14897,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p398-t150 pages=398 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15236,7 +14935,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 399 -->
 
 ### GEODERIS
 
@@ -15282,7 +14980,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -15325,7 +15022,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 401 -->
 
 <!-- tableau id=p401-t150 pages=401 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15379,7 +15075,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -15425,7 +15120,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 403 -->
 
 <!-- tableau id=p403-t150 pages=403 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15456,7 +15150,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### GROUPE MINES TÉLÉCOM
 
@@ -15502,7 +15195,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 405 -->
 
 <!-- tableau id=p405-t150 pages=405 -->
 - **Unité** : en milliers d'euros
@@ -15556,7 +15248,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### IFCE - INSTITUT FRANÇAIS DU CHEVAL ET DE L'ÉQUITATION
 
@@ -15602,7 +15293,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 407 -->
 
 <!-- tableau id=p407-t150 pages=407 -->
 - **Unité** : en milliers d'euros
@@ -15661,7 +15351,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### IFPEN - IFP ENERGIES NOUVELLES
 
@@ -15692,7 +15381,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 409 -->
 
 <!-- tableau id=p409-t150 pages=409 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15728,7 +15416,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### IFREMER - INSTITUT FRANÇAIS DE RECHERCHE POUR L'EXPLOITATION DE LA MER
 
@@ -15774,7 +15461,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 411 -->
 
 <!-- tableau id=p411-t150 pages=411 -->
 - **Unité** : en milliers d'euros
@@ -15824,7 +15510,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### IGN - INSTITUT NATIONAL DE L'INFORMATION GÉOGRAPHIQUE ET FORESTIÈRE
 
@@ -15870,7 +15555,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 413 -->
 
 <!-- tableau id=p413-t150 pages=413 -->
 - **Unité** : en milliers d'euros
@@ -15922,7 +15606,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### IHEDN - INSTITUT DES HAUTES ÉTUDES DE DÉFENSE NATIONALE
 
@@ -15968,7 +15651,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 415 -->
 
 <!-- tableau id=p415-t150 pages=415 -->
 - **Unité** : en milliers d'euros
@@ -16017,7 +15699,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### IHEST - INSTITUT DES HAUTES ETUDES POUR LA SCIENCE ET LA TECHNOLOGIE
 
@@ -16062,7 +15743,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 417 -->
 
 <!-- tableau id=p417-t150 pages=417 -->
 - **Unité** : en milliers d'euros
@@ -16111,7 +15791,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### INAO - INSTITUT NATIONAL DE L'ORIGINE ET DE LA QUALITÉ
 
@@ -16157,7 +15836,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 419 -->
 
 <!-- tableau id=p419-t150 pages=419 -->
 - **Unité** : en milliers d'euros
@@ -16214,7 +15892,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### INCA - INSTITUT NATIONAL DU CANCER
 
@@ -16245,7 +15922,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 421 -->
 
 <!-- tableau id=p421-t150 pages=421 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16297,7 +15973,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -16349,7 +16024,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 423 -->
 
 <!-- tableau id=p423-t150 pages=423 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16405,7 +16079,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p424-t150 pages=424 -->
 - **Titre** : RECETTES DE L'EPST
@@ -16449,7 +16122,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 425 -->
 
 <!-- tableau id=p425-t150 pages=425 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16500,7 +16172,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -16548,7 +16219,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 427 -->
 
 <!-- tableau id=p427-t150 pages=427 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16599,7 +16269,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -16645,7 +16314,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 429 -->
 
 <!-- tableau id=p429-t150 pages=429 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16697,7 +16365,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -16743,7 +16410,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 431 -->
 
 <!-- tableau id=p431-t150 pages=431 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16784,7 +16450,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -16826,7 +16491,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 433 -->
 
 <!-- tableau id=p433-t150 pages=433 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16877,7 +16541,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -16923,7 +16586,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 435 -->
 
 <!-- tableau id=p435-t150 pages=435 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16974,7 +16636,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -17020,7 +16681,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 437 -->
 
 <!-- tableau id=p437-t150 pages=437 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17076,7 +16736,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p438-t150 pages=438 -->
 - **Titre** : RECETTES DE L'EPST
@@ -17120,7 +16779,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 439 -->
 
 <!-- tableau id=p439-t150 pages=439 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17171,7 +16829,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -17217,7 +16874,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 441 -->
 
 <!-- tableau id=p441-t150 pages=441 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17275,7 +16931,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p442-t150 pages=442 -->
 - **Titre** : RECETTES DE L'EPST
@@ -17319,7 +16974,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 443 -->
 
 <!-- tableau id=p443-t150 pages=443 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17370,7 +17024,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -17397,7 +17050,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 445 -->
 
 ### INSERM - INSTITUT NATIONAL DE LA SANTÉ ET DE LA RECHERCHE MÉDICALE
 
@@ -17443,7 +17095,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p446-t150 pages=446 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17497,7 +17148,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 447 -->
 
 ### INSTITUT FRANÇAIS
 
@@ -17543,7 +17193,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 448 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p448-t150 pages=448 -->
 - **Unité** : en milliers d'euros
@@ -17595,7 +17244,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 449 -->
 
 ### INTEFP - INSTITUT NATIONAL DU TRAVAIL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE
 
@@ -17640,7 +17288,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 450 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p450-t150 pages=450 -->
 - **Unité** : en milliers d'euros
@@ -17690,7 +17337,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 451 -->
 
 ### IPEV - INSTITUT POLAIRE FRANÇAIS PAUL-EMILE VICTOR
 
@@ -17736,7 +17382,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 452 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p452-t150 pages=452 -->
 - **Unité** : en milliers d'euros
@@ -17787,7 +17432,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 453 -->
 
 ### IPP - INSTITUT POLYTECHNIQUE DE PARIS
 
@@ -17833,7 +17477,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 454 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p454-t150 pages=454 -->
 - **Unité** : en milliers d'euros
@@ -17888,7 +17531,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 455 -->
 
 ### IRA - INSTITUTS RÉGIONAUX D'ADMINISTRATION
 
@@ -17934,7 +17576,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 456 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p456-t150 pages=456 -->
 - **Unité** : en milliers d'euros
@@ -17983,7 +17624,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 457 -->
 
 ### IRD - INSTITUT DE RECHERCHE POUR LE DÉVELOPPEMENT
 
@@ -18029,7 +17669,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p458-t150 pages=458 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -18086,7 +17725,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 459 -->
 
 ### IRSN - INSTITUT DE RADIOPROTECTION ET DE SÛRETÉ NUCLÉAIRE
 
@@ -18132,7 +17770,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 460 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p460-t150 pages=460 -->
 - **Unité** : en milliers d'euros
@@ -18191,7 +17828,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 461 -->
 
 ### ISAE - INSTITUT SUPÉRIEUR DE L'AÉRONAUTIQUE ET DE L'ESPACE
 
@@ -18222,7 +17858,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p462-t150 pages=462 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18276,7 +17911,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 463 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18322,7 +17956,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p464-t150 pages=464 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18373,7 +18006,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 465 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18418,7 +18050,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p466-t150 pages=466 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18450,7 +18081,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 467 -->
 
 ### MÉTÉO-FRANCE
 
@@ -18496,7 +18126,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 468 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p468-t150 pages=468 -->
 - **Unité** : en milliers d'euros
@@ -18552,7 +18181,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 469 -->
 
 ### MISSION DE RECHERCHE "DROIT ET JUSTICE"
 
@@ -18597,7 +18225,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18645,7 +18272,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 471 -->
 
 <!-- tableau id=p471-t150 pages=471 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18697,7 +18323,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18740,7 +18365,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 473 -->
 
 <!-- tableau id=p473-t150 pages=473 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18794,7 +18418,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18841,7 +18464,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 475 -->
 
 <!-- tableau id=p475-t150 pages=475 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18893,7 +18515,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18940,7 +18561,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 477 -->
 
 <!-- tableau id=p477-t150 pages=477 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18991,7 +18611,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -19037,7 +18656,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 479 -->
 
 <!-- tableau id=p479-t150 pages=479 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19092,7 +18710,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -19128,7 +18745,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 481 -->
 
 ### MUSÉE DES ARTS DÉCORATIFS
 
@@ -19173,7 +18789,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### MUSÉE DU LOUVRE
 
@@ -19219,7 +18834,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 483 -->
 
 <!-- tableau id=p483-t150 pages=483 -->
 - **Unité** : en milliers d'euros
@@ -19273,7 +18887,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### MUSÉE GUIMET
 
@@ -19318,7 +18931,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 485 -->
 
 <!-- tableau id=p485-t150 pages=485 -->
 - **Unité** : en milliers d'euros
@@ -19344,7 +18956,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### MUSÉE HENNER-MOREAU
 
@@ -19389,7 +19000,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 487 -->
 
 <!-- tableau id=p487-t150 pages=487 -->
 - **Unité** : en milliers d'euros
@@ -19415,7 +19025,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### MUSÉE NATIONAL DE LA MARINE
 
@@ -19461,7 +19070,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 489 -->
 
 <!-- tableau id=p489-t150 pages=489 -->
 - **Unité** : en milliers d'euros
@@ -19522,7 +19130,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### MUSÉE PICASSO
 
@@ -19553,7 +19160,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 491 -->
 
 <!-- tableau id=p491-t150 pages=491 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19594,7 +19200,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ODEADOM - OFFICE DE DÉVELOPPEMENT DE L'ÉCONOMIE AGRICOLE D'OUTRE-MER
 
@@ -19640,7 +19245,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 493 -->
 
 <!-- tableau id=p493-t150 pages=493 -->
 - **Unité** : en milliers d'euros
@@ -19691,7 +19295,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### OFB - OFFICE FRANÇAIS DE LA BIODIVERSITÉ
 
@@ -19737,7 +19340,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 495 -->
 
 <!-- tableau id=p495-t150 pages=495 -->
 - **Unité** : en milliers d'euros
@@ -19792,7 +19394,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### OFDT - OBSERVATOIRE FRANÇAIS DES DROGUES ET DES TOXICOMANIES
 
@@ -19837,7 +19438,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 497 -->
 
 <!-- tableau id=p497-t150 pages=497 -->
 - **Unité** : en milliers d'euros
@@ -19886,7 +19486,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### OFII - OFFICE FRANÇAIS DE L'IMMIGRATION ET DE L'INTÉGRATION
 
@@ -19932,7 +19531,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 499 -->
 
 <!-- tableau id=p499-t150 pages=499 -->
 - **Unité** : en milliers d'euros
@@ -19983,7 +19581,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### OFPRA - OFFICE FRANÇAIS DE PROTECTION DES RÉFUGIÉS ET APATRIDES
 
@@ -20028,7 +19625,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 501 -->
 
 <!-- tableau id=p501-t150 pages=501 -->
 - **Unité** : en milliers d'euros
@@ -20069,7 +19665,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ONAC-VG - OFFICE NATIONAL DES ANCIENS COMBATTANTS ET VICTIMES DE GUERRE
 
@@ -20115,7 +19710,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 503 -->
 
 <!-- tableau id=p503-t150 pages=503 -->
 - **Unité** : en milliers d'euros
@@ -20171,7 +19765,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ONERA - OFFICE NATIONAL D'ÉTUDES ET DE RECHERCHES AÉROSPATIALES
 
@@ -20217,7 +19810,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 505 -->
 
 <!-- tableau id=p505-t150 pages=505 -->
 - **Unité** : en milliers d'euros
@@ -20266,7 +19858,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### ONF - OFFICE NATIONAL DES FORÊTS
 
@@ -20312,7 +19903,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 507 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20356,7 +19946,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p508-t150 pages=508 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20408,7 +19997,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 509 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20455,7 +20043,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p510-t150 pages=510 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20506,7 +20093,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 511 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20553,7 +20139,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p512-t150 pages=512 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20604,7 +20189,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 513 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20650,7 +20234,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p514-t150 pages=514 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20705,7 +20288,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 515 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20755,7 +20337,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p516-t150 pages=516 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20806,7 +20387,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 517 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20852,7 +20432,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p518-t150 pages=518 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20907,7 +20486,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 519 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20955,7 +20533,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- tableau id=p520-t150 pages=520 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20985,7 +20562,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 521 -->
 
 ### RÉSEAU CANOPÉ
 
@@ -21031,7 +20607,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 522 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p522-t150 pages=522 -->
 - **Unité** : en milliers d'euros
@@ -21085,7 +20660,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 523 -->
 
 ### RÉSEAU DES ŒUVRES UNIVERSITAIRES ET SCOLAIRES
 
@@ -21131,7 +20705,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 524 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p524-t150 pages=524 -->
 - **Unité** : en milliers d'euros
@@ -21170,7 +20743,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 525 -->
 
 ### RMN-GP - RÉUNION DES MUSÉES NATIONAUX - GRAND PALAIS
 
@@ -21216,7 +20788,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### SGP - SOCIÉTÉ DU GRAND PARIS
 
@@ -21262,7 +20833,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 527 -->
 
 <!-- tableau id=p527-t150 pages=527 -->
 - **Unité** : en milliers d'euros
@@ -21320,7 +20890,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### SHOM - SERVICE HYDROGRAPHIQUE ET OCÉANOGRAPHIQUE DE LA MARINE
 
@@ -21351,7 +20920,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 529 -->
 
 <!-- tableau id=p529-t150 pages=529 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21402,7 +20970,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21451,7 +21018,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 531 -->
 
 <!-- tableau id=p531-t150 pages=531 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21483,7 +21049,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### TNC - THÉÂTRE NATIONAL DE CHAILLOT
 
@@ -21528,7 +21093,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 533 -->
 
 <!-- tableau id=p533-t150 pages=533 -->
 - **Unité** : en milliers d'euros
@@ -21554,7 +21118,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### TNC - THÉÂTRE NATIONAL DE LA COLLINE
 
@@ -21599,7 +21162,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 535 -->
 
 <!-- tableau id=p535-t150 pages=535 -->
 - **Unité** : en milliers d'euros
@@ -21625,7 +21187,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### TNO - THÉÂTRE NATIONAL DE L'ODÉON
 
@@ -21670,7 +21231,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 537 -->
 
 <!-- tableau id=p537-t150 pages=537 -->
 - **Unité** : en milliers d'euros
@@ -21696,7 +21256,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### TNS - THÉÂTRE NATIONAL DE STRASBOURG
 
@@ -21741,7 +21300,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 539 -->
 
 <!-- tableau id=p539-t150 pages=539 -->
 - **Unité** : en milliers d'euros
@@ -21767,7 +21325,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### UNIVERSCIENCE
 
@@ -21813,7 +21370,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 541 -->
 
 <!-- tableau id=p541-t150 pages=541 -->
 - **Unité** : en milliers d'euros
@@ -21866,7 +21422,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 ### UNIVERSITÉS ET ASSIMILÉS
 
@@ -21912,7 +21467,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 543 -->
 
 <!-- tableau id=p543-t150 pages=543 -->
 - **Unité** : en milliers d'euros
@@ -21979,10 +21533,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 545 -->
 
 ### VNF - VOIES NAVIGABLES DE FRANCE
 
@@ -22028,7 +21580,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 546 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p546-t150 pages=546 -->
 - **Unité** : en milliers d'euros
@@ -22080,7 +21631,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 547 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 547 -->
 
 ### X - ECOLE POLYTECHNIQUE
 
@@ -22126,7 +21676,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 548 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p548-t150 pages=548 -->
 - **Unité** : en milliers d'euros
@@ -22179,7 +21728,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 549 -->
 
 ### GOUVERNANCE DES OPÉRATEURS DE L'ÉTAT
 
@@ -22626,4 +22174,3 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 567 -->
-<!-- entete-page: PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État 567 -->

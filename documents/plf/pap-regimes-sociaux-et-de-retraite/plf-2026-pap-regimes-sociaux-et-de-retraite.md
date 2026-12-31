@@ -117,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Régimes sociaux et de retraite
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -144,7 +143,6 @@ Ainsi, le besoin de financement des régimes équilibrés par la CNAV est, pour 
 Depuis le 1er janvier 2024, les régimes de retraite de la culture (Comédie-Française et Opéra de Paris) sont subventionnés à partir du programme 195 de la Mission « régimes sociaux et de retraite ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Les régimes de retraite de la mission RSR ne sont pas gérés directement par l’État mais par des organismes de sécurité sociale ou, s’agissant du régime des marins, par un établissement public, l’Établissement National des Invalides de la Marine (ENIM).
 
@@ -173,7 +171,6 @@ Précisions méthodologiques
 Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation de pensions de retraite pour les régimes subventionnés par la mission Régimes sociaux et de retraite(régimes des mines, des marins, des agents de la SNCF et de la RATP - voir le détail dans les programmes concernés). Cet indicateur permet de suivre l’amélioration de la performance des régimes à travers l’évolution des coûts de gestion administrative des caisses relativement au nombre de primo-liquidations effectuées dans l’année.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -215,7 +212,6 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -261,7 +257,6 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -298,7 +293,6 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 # PROGRAMME 198 : Régimes sociaux et de retraite des transports terrestres
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -321,7 +315,6 @@ Le décret constitutif de la caisse de retraite de la RATP a prévu l’élabora
 - Accompagner les mutations de l’entreprise auprès des collaborateurs. Les prévisions de dépenses pour 2026 reposent sur absence de revalorisation des pensions de vieillesse et d’invalidité en 2026.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -342,7 +335,6 @@ Le décret constitutif de la caisse de retraite de la RATP a prévu l’élabora
 ##### INDICATEUR 2.3 : Taux de récupération des "indus"
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -387,7 +379,6 @@ Sources des données : Caisse de prévoyance et de retraite du personnel ferrovi
 Mode de calcul : Cet indicateur rapporte les seuls frais de personnels (coûts directs) liés au processus de liquidation au nombre de liquidations effectuées sur l’année
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 #### INDICATEUR
 
@@ -447,7 +438,6 @@ Mode de calcul : Cet indicateur rapporte le coût de gestion (a), c’est-à-dir
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -477,7 +467,6 @@ Précisions méthodologiques
 Source des données : Caisse de retraites du personnel de la RATP. Mode de calcul : Il s’agit du pourcentage du montant des indus constatés et recouvrés au terme de 18 mois glissants (en montants financiers) jusqu’en 2021 et au terme de 24 mois glissants (en montants financiers) depuis 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -514,7 +503,6 @@ Source des données : Caisse de retraites du personnel de la RATP. Mode de calcu
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p020-t209 pages=20 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -547,7 +535,6 @@ Source des données : Caisse de retraites du personnel de la RATP. Mode de calcu
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ## Justification au premier euro
 
@@ -571,7 +558,6 @@ Source des données : Caisse de retraites du personnel de la RATP. Mode de calcu
 Le programme 198 n’a pas subi d’évolution de maquette.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -607,7 +593,6 @@ Totaux 4 122 679 786 0 0 0
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ### Justification par action
 
@@ -648,7 +633,6 @@ La CPRPF compte 110 846 cotisants pour 229 329 pensionnés en 2023, année pour 
 ##### Financement de la CPR PF :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 Les ressources de la caisse se composent des cotisations des salariés et de l’employeur ainsi que depuis 2025, d’une subvention de la CNAV, compensée à ce titre partiellement par l’État par crédits budgétaires. . Des crédits du programme 198 compensent ainsi la CNAV au titre de son rôle d’équilibreur en dernier ressort. Cette compensation est calculée sur la base du besoin de financement estimé du régime, compte tenu d’une absence de revalorisation des pensions de vieillesse et d’invalidité en 2026. Afin d’assurer la neutralité financière de cette compensation, il est rétracté de ce besoin de financement :
 
@@ -697,7 +681,6 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 En millions d’euros.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 #### ACTION (21,5 %)
 
@@ -740,7 +723,6 @@ Enfin la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la s�
 Les ressources du régime se composent des cotisations des salariés affiliés et des leurs employeurs ainsi que, depuis 2025, d’une subvention de la CNAV, compensée à ce titre partiellement par l’État par crédits budgétaires. Des crédits du programme 198 compensent ainsi la CNAV au titre de son rôle d’équilibreur en dernier ressort. Cette compensation est calculée sur la base du besoin de financement estimé du régime, compte tenu d’une absence de revalorisation des pensions de vieillesse et d’invalidité en 2026. Afin d’assurer la neutralité financière de cette compensation, il est rétracté de ce besoin de financement :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 - La compensation démographique qu’aurait versé le régime avant son agrégation avec le régime général pour le calcul de cette compensation. Elle est estimée à 17 M€ en 2026.
 
@@ -803,7 +785,6 @@ Des crédits du programme 198 compensent la CNAV au titre de ce rôle.
 # PROGRAMME 197 : Régimes de retraite et de sécurité sociale des marins
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -830,7 +811,6 @@ La démographie très déséquilibrée de la profession des marins et les droits
 L’Énim verse des dépenses obligatoires (prestations d’assurance maladie, d’accident du travail et maladie professionnelle, de pensions de retraite, de dépendance et d’invalidité, participations au budget de dotation globale hospitalière et financement de divers fonds de protection sociale). A l’instar des autres services publics, l’Énim doit optimiser les moyens dont il dispose afin d’assurer une qualité de service optimale à l’usager avec un coût pour le contribuable aussi réduit que possible. La nature même de ces dépenses et leur caractère obligatoire ne permettent pas d’en contrôler directement ou indirectement l’évolution, celles-ci dépendant des tendances et de l’évolution de la population des actifs et des ayants droits, ainsi que de facteurs extérieurs tel que le taux de revalorisation des pensions (+2,2 % au 1er janvier 2025).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Dans le cadre de traitements de masse et de coûts obligatoires, l’optimisation de la performance reste le principal objectif vis-à vis des bénéficiaires et cotisants, tout en garantissant la sécurité comptable des opérations et un raccourcissement des délais de paiement et de remboursement. L’adaptation des outils et des procédures suivies, ainsi que la sensibilisation et la qualification des personnels, sont les principaux leviers qu’il est possible d’actionner pour atteindre ces objectifs. Depuis 2012, l’Énim s’est engagé dans la maîtrise de la qualité des prestations de services et de l’efficience de ses dépenses de prestations. La troisième convention d’objectifs et de gestion (COG) pour 2022-2026 a notamment pour ambition de consolider la qualité de service aux assurés avec la mise en place d’un service public simple et accessible afin de réduire le risque de non recours aux droits des marins. Par ailleurs, la digitalisation de l’offre de service, en lien avec le retour d’expérience de la crise sanitaire, constitue l’engagement métier majeur avec le développement de service en ligne plus intuitifs. En 2026, la quatrième COG de l’établissement sera renégociée avec l’État. Elle permettra de projeter les orientations stratégiques et les leviers d’action de l’Énim sur la période 2027-2031.
 
@@ -845,7 +825,6 @@ Dans le cadre de traitements de masse et de coûts obligatoires, l’optimisatio
 ##### INDICATEUR 1.3 : Taux de recouvrement périmètre COM
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -882,7 +861,6 @@ Précisions méthodologiques
 Source des données : ENIM
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Mode de calcul :
 
@@ -937,7 +915,6 @@ Les projections sont issues d’un outil de projection démographique qui intèg
 L’évolution du ratio en 2024 est conjoncturelle et résulte d’une progression plus forte des dépenses de gestion par rapport au volume de prestations. Les projections pour les années 2025 et suivantes prévoient une légère diminution des dépenses de gestion, qui, associée à une projection en baisse du volume de prestations servies, induit une tendance à la hausse du ratio.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -976,7 +953,6 @@ Des informations complémentaires relatives au recouvrement des cotisations de l
 Les cibles ont été déterminées sur la base de la moyenne constatée de recouvrement sur les 5 années précédentes. Eu égard au volume modeste des cotisations COM (entre 5 et 6 M€ par an), une défaillance d’entreprise peut suffire à la non-atteinte des objectifs. C’est la raison pour laquelle le niveau de cible est défini de manière constante dans le temps.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1024,7 +1000,6 @@ Les cibles ont été déterminées sur la base de la moyenne constatée de recou
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t209 pages=36 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -1046,7 +1021,6 @@ Les cibles ont été déterminées sur la base de la moyenne constatée de recou
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ## Justification au premier euro
 
@@ -1072,7 +1046,6 @@ Le périmètre du P197 n’a pas évolué.
 Le programme 197 n’a pas subi d’évolution de maquette.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1110,7 +1083,6 @@ Totaux 801 946 399 0 0 0
 L’ensemble des crédits du P197 en AE et en CP sont transférés en gestion à l’ENIM, unique opérateur du programme. Ce schéma de consommation des crédits du programme ne permet pas de créer au 31/12/N des restes-à-payer sur les exercices suivants.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ### Justification par action
 
@@ -1145,7 +1117,6 @@ La subvention pour charges de service public (SCSP) versée par le programme, à
 La SCSP doit couvrir les charges limitatives des dépenses de gestion de la branche, ces charges sont :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 - La masse salariale des personnels pour 7,3 M€, qui représente le poste de dépenses le plus élevé de la branche ;
 
@@ -1166,7 +1137,6 @@ Ces prévisions reposent sur l’examen des données depuis 2007, et permettent 
 Les prévisions budgétaires sont basées sur les hypothèses d’évolution du nombre des actifs, des retraités et du niveau moyen des pensions. La prévision pour 2025 est un montant moyen de pension de droit direct de 12 516 €, contre 12 288 € pour 2024. Pour les pensions de réversion, les montants sont respectivement de 6 648 € en 2025 et 6 564 € en 2024. Source : Projection Budget Triannuel, traitement 27 août 2025.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 L’augmentation du montant brut moyen annuel entre 2024 et 2025 (p) est expliquée par la revalorisation de 2,2 % intervenue le 1er janvier 2025, par l’augmentation des salaires forfaitaires de 1,7 % qui a eu lieu le 1er avril 2025 et par une baisse de la proportion des pensions spéciales concédées de droit direct. Les dépenses de la branche vieillesse sont principalement couvertes par la subvention versée par le programme au titre de la solidarité nationale, après intervention de la solidarité interprofessionnelle (compensation inter-régimes). La subvention en provenance du programme devrait ainsi couvrir les dépenses d’intervention vieillesse à hauteur de 788,4 M€ en 2026.
 
@@ -1185,7 +1155,6 @@ Au-delà des prestations légales versées à ses affiliés, l’Énim met en œ
 Le budget de l’action sanitaire et sociale de l’Énim s’élèvera à 2,15 M€ en 2026.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1218,7 +1187,6 @@ Les crédits perçus par l’ÉNIM via le programme 197 d’un montant de 802 M�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t151 pages=43 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -1240,7 +1208,6 @@ Les crédits perçus par l’ÉNIM via le programme 197 d’un montant de 802 M�
 Une diminution du nombre d’ETPT en 2026 de moins -3 par rapport à 2025 au regard de la sous-exécution du schéma d’emploi constatée depuis le début de la convention d’objectifs et de gestion (COG) conclue avec l’État.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -1263,7 +1230,6 @@ En dépenses, la branche « vieillesse » représente environ 2/3 du total des c
 Il convient d’insister sur le rôle de plus en plus important d’information et de conseil vis-à-vis des affiliés, part non négligeable de l’activité au département des politiques sociales maritimes de retraite.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Participation de l’opérateur au plan de relance Sans objet
 
@@ -1295,7 +1261,6 @@ L’ÉNIM étant un régime déséquilibré démographiquement, le régime de re
 Ces crédits correspondent aux financements permettant d’équilibrer la branche vieillesse du régime des marins.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -1322,7 +1287,6 @@ Ces crédits correspondent aux financements permettant d’équilibrer la branch
 # PROGRAMME 195 : Régimes de retraite des mines, de la SEITA, et divers
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1359,7 +1323,6 @@ Les prévisions de dépenses pour 2025 reposent sur une absence de revalorisatio
 ##### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1411,7 +1374,6 @@ Précisions méthodologiques
 Source des données : Caisse des dépôts
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul : cet indicateur rapporte le montant de la rémunération de la Caisse des dépôts au montant des prestations légales qu’elle verse aux anciens mineurs. Les frais de gestion pour 2022 et 2023 correspondent au montant prévu par la COG.
 
@@ -1468,7 +1430,6 @@ Mode de calcul : cet indicateur rapporte le montant des charges administratives 
 L’indicateur 1.4 permet de comparer le coût de la gestion rapporté à 100 euros de prestations versés. Il vise une amélioration de l’efficience de gestion par la maîtrise des coûts de fonctionnement. Les cibles sont définies sur la base du dialogue de gestion entre l’État et la caisse. En l’espèce, on observe une tendance baissière, en particulier grâce à des efforts de mutualisations inter-régimes. A ce titre, la CROPÉRA a signé plusieurs conventions avec des régimes spéciaux, notamment avec avec la CIPAV pour l’utilisation d’une salle à l’occasion du conseil d’administration et avec la CAVIMAC dans le domaine de l’expertise juridique.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 #### INDICATEUR
 
@@ -1505,7 +1466,6 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 - à long terme, elles peuvent faire l’objet de remises gracieuses ou d’admissions en non-valeur, inscrites comme charges au budget du régime, ce qui, mécaniquement, accroît également le besoin de subvention. Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés ou ne disposant que de très peu de cotisants actifs, l’optimisation du taux de recouvrement des cotisations ne constitue pas un enjeu aussi fort que pour d’autres régimes. En revanche, dès lors que ces régimes ont pour activité principale de verser des prestations et que cette activité est potentiellement génératrice d’indus et de trop versés aux assurés, il importe de mesurer l’efficience du régime dans la récupération des sommes qui auraient pu, pour diverses raisons, être liquidées et versées à tort.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1537,7 +1497,6 @@ Pour le Régime SEITA Retraite, le solde total des indus au 31 décembre 2024 s�
 Les cibles sont définies sur la base de la COG / convention des caisses.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1590,7 +1549,6 @@ Les cibles sont définies sur la base de la COG / convention des caisses.
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t209 pages=54 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1631,7 +1589,6 @@ Les cibles sont définies sur la base de la COG / convention des caisses.
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ## Justification au premier euro
 
@@ -1659,7 +1616,6 @@ Les cibles sont définies sur la base de la COG / convention des caisses.
 Le programme 195 n’a pas subi d’évolution de maquette.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1695,7 +1651,6 @@ Totaux 1 059 391 129 0 0 0
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ### Justification par action
 
@@ -1724,7 +1679,6 @@ Au titre de l’exercice 2025, le régime devrait compter en moyenne près de 16
 En 2024, l’âge moyen des bénéficiaires (hors droits dérivés enfants) d’une pension de retraite s’élève à 79,3 ans, contre 79,2 ans en 2023. Avec les hypothèses arrêtées au 31 décembre 2024 et toutes choses égales par ailleurs, le régime devrait s’éteindre complètement vers 2100. La valeur du « besoin de financement cumulé et actualisé » à horizon 2124 (couvrant donc toute la phase d’extinction du régime) relatif à la CANSSM est estimée à 13,1 milliards d’euros au 31 décembre 2024. Les détails sont présentés dans le compte général de l’État annexé au projet de loi de règlement pour 2024.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (12,1 %)
 
@@ -1765,7 +1719,6 @@ Total 571 903 571 903 0 0
 Le service des pensions du régime de la Caisse des retraites des régies ferroviaires d’outre-mer est assuré par la Caisse des dépôts. Elle verse chaque mois les pensions de droits directs et dérivés, et assure la liquidation des pensions de réversion et d’orphelins. Le fonds est alimenté par une subvention de la Caisse nationale d’assurance vieillesse compensée par l’État et par une contribution de la SNCF. En effet, depuis 2025, la Caisse nationale d’assurance vieillesse assure l’équilibrage de la CRRFOM.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 Les bénéficiaires sont les agents permanents ayant appartenu au statut du personnel de coopération technique ferroviaire entré en vigueur le 1er juillet 1963, ou au statut du personnel des régies ferroviaires d’outre-mer ; certains anciens agents permanents SNCF, leurs conjoints survivants et leurs orphelins relèvent de ce régime.
 
@@ -1797,7 +1750,6 @@ Le régime est financé par trois types de recettes :
 \1. Un droit spécial provenant du « droit sur places vendues » versé par la CF en faveur de la CRPCF. Celui-ci correspond à une part de 0.2 % du tarif d’une place au tarif orchestre multiplié par le nombre total de places vendues durant la saison précédente. En 2023, 51 566 € ont été recouvrés à ce titre contre 46 858 € en 2022 et 14 698 € en 2021 dans un contexte de crise sanitaire.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (2,3 %)
 
@@ -1828,7 +1780,6 @@ Le régime est financé par trois types de recettes :
 \1. Un droit spécial provenant du « droit sur places vendues » correspondant à la perception d’un droit sur les places occupées à l’Opéra national de Paris. Son montant est égal à 1,271 % des produits de billetterie, ce qui représente, en 2023, un montant de 870 k€ soit une augmentation de 4 % par rapport à 2022.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 #### ACTION (0,0 %)
 
@@ -1873,7 +1824,6 @@ Le régime d’allocations viagères des gérants de débit de tabac (RAVGDT), r
 En 2022, le régime comptait 25 078 cotisants et 37 696 pensionnés, soit un ratio démographique cotisants/retraités de 0,67.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Financement du régime :
 

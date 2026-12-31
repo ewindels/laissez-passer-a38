@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Conjoncture française -->
 
 # Prime de partage de la valeur : des versements massifs fin 2022, avec de potentiels effets d’aubaine
 
@@ -88,7 +87,6 @@ Les montants massifs de PPV versés ont contribué à l’accélération du sala
 Note : les rectangles de couleur délimitent les fenêtres de versement des primes ; pour en savoir plus sur les différents changements des modalités des dispositifs, ► encadré. Lecture : au second semestre 2022, 4,1 milliards d’euros de PPV ont été versés aux salariés. Champ : branches marchandes non agricoles. Source : DSN données provisoires, traitements Insee.
 
 <!-- p. 2 -->
-<!-- entete-page: Conjoncture française -->
 
 prévues par un accord salarial ou par le contrat de travail. Cependant, l’analyse des dispositifs passés du même type montre qu’en l’absence de cette mesure, des employeurs auraient sans doute versé, sous une forme différente, une partie au moins du montant de la prime à leurs salariés. L’impact du dispositif sur la hausse des salaires au quatrième trimestre 2022 est donc sans doute inférieur au montant versé par les entreprises au titre de cette prime (« effet d’aubaine »). C’est ce que suggère par exemple le faible dynamisme, au regard des trimestres précédents et du contexte de forte inflation, du salaire mensuel de base (SMB) en fin d’année ; celui-ci reflète l’évolution sous-jacente des salaires et, en particulier, il ne contient ni la PPV, ni les autres primes versées aux salariés. Et de fait, il a augmenté de 0,8 % au quatrième trimestre 2022, après +1,0 % au trimestre précédent.
 
@@ -128,7 +126,6 @@ L’ampleur des versements de PPV qui auront lieu en 2023, ainsi que le potentie
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: Conjoncture française -->
 
 # Les dispositifs de Pepa et de PPV
 

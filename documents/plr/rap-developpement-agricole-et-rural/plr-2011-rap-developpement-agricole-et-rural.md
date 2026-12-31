@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -94,7 +93,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -105,7 +103,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -138,7 +135,6 @@ Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -151,7 +147,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -173,7 +168,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -189,7 +183,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -209,7 +202,6 @@ Ce compte d’affectation spéciale retrace :
 # PROGRAMME 775
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Développement et transfert en agriculture Programme n° 775 15 -->
 
 ### PROGRAMME 775
 
@@ -226,7 +218,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -261,7 +252,6 @@ Pour le programme 775, chacune des trois principales familles d'acteurs (chambre
 L’augmentation du nombre d’ETP consacrés par les organismes bénéficiaires du programme 775 aux trois actions prioritaires du PNDAR contribuant directement au développement durable, constatée en 2010 et qui s’est poursuivie en 2011, conforte la dynamique de soutien mise en œuvre par le ministère de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire (MAAPRAT).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 775 Développement et transfert en agriculture 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -270,7 +260,6 @@ L’augmentation du nombre d’ETP consacrés par les organismes bénéficiaires
 ### INDICATEUR 1.1 Part d’ETP consacrée aux 3 actions prioritaires du PNDAR contribuant directement au développement durable, par les organismes bénéficiaires du programme 775
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -309,7 +298,6 @@ L’augmentation du nombre d’ETP consacrés par les organismes bénéficiaires
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Développement et transfert en agriculture CRÉDITS DU PROGRAMME Programme n° 775 19 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -340,7 +328,6 @@ L’augmentation du nombre d’ETP consacrés par les organismes bénéficiaires
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -360,7 +347,6 @@ L’augmentation du nombre d’ETP consacrés par les organismes bénéficiaires
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 Développement et transfert en agriculture CRÉDITS DU PROGRAMME Programme n° 775 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -381,7 +367,6 @@ L’augmentation du nombre d’ETP consacrés par les organismes bénéficiaires
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -402,7 +387,6 @@ Action n°01 (99,90 %)
 Action n°02 (0,10 %)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 775 Développement et transfert en agriculture 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -437,7 +421,6 @@ Cette action regroupe les dépenses d’intervention du programme 775 en faveur 
 - les projets de développement agricole et rural sur des thématiques innovantes : ces projets permettent de lancer des actions rapides de diffusion des innovations ou des campagnes d’information pour répondre à des situations d’urgence.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### Action 02 : Fonction support
 
@@ -462,7 +445,6 @@ ACTION n° 01 : Développement et transfert
 ACTION n° 02 : Fonction support
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 775 Développement et transfert en agriculture 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -491,7 +473,6 @@ L’objectif principal du programme consiste à fournir aux agriculteurs les él
 Les réalisations 2011 ne seront connues qu’en fin mai 2012 dans les comptes-rendus qui sont adressés à l'administration à l’issue des sessions de chambres et assemblées générales de mars et avril tenues par les organismes bénéficiaires des fonds du CAS DAR. Les prévisions actualisées de 2011 témoignent toutefois de l’augmentation constante depuis 2009 du nombre d’ETP consacrés aux 3 actions prioritaires du PNDAR contribuant directement au développement durable par les organismes bénéficiaires du programme 775, parmi les chambres d'agriculture et les ONVAR. Ce résultat conforte la dynamique de soutien mise en œuvre par le ministère chargé de l’agriculture.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -514,7 +495,6 @@ Les réalisations 2011 ne seront connues qu’en fin mai 2012 dans les comptes-r
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 27 -->
 
 <!-- tableau id=p027-t170 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -550,14 +530,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La majorité des dossiers financés par le CAS DAR sont payés en deux ans : 80 % l’année d’engagement et 20 % l’année suivante.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -605,7 +583,6 @@ Enfin, les organismes nationaux à vocation agricole et rurale (ONVAR) ont bén�
 Ces dépenses sont conformes aux prévisions.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Le financement des « thématiques innovantes » (1 444 213 €) :
 
@@ -647,7 +624,6 @@ Ces dépenses sont conformes aux prévisions.
 Des retraits d’engagements et des erreurs d’imputation sont venus perturber la restitution relative à la consommation de l’action 02. La vraie consommation est de 85 563,64 € en AE et de 77 631,36 € en CP.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 31 -->
 
 La fonction support du programme 775 couvre :
 
@@ -668,7 +644,6 @@ Les 100 000 € programmés en 2011 au titre de la fonction support du programme
 # PROGRAMME 776
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Recherche appliquée et innovation en agriculture Programme n° 776 33 -->
 
 ### PROGRAMME 776
 
@@ -690,7 +665,6 @@ Les 100 000 € programmés en 2011 au titre de la fonction support du programme
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -721,7 +695,6 @@ La baisse observée en 2010, concernant l’indicateur de pilotage, s’est pour
 Concernant les programmes pluriannuels des instituts techniques agricoles, dans la mesure où les travaux de recherche s’inscrivent nécessairement dans le cadre pluriannuel du contrat d’objectifs 2009-2013, l’évolution d’une année sur l’autre ne peut être que progressive. De ce fait, entre 2009 et 2011, cet indicateur ne progresse que de 0,2 point.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 776 Recherche appliquée et innovation en agriculture 35 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -730,7 +703,6 @@ Concernant les programmes pluriannuels des instituts techniques agricoles, dans 
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l’évolution qualitative
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -769,7 +741,6 @@ Concernant les programmes pluriannuels des instituts techniques agricoles, dans 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 Recherche appliquée et innovation en agriculture CRÉDITS DU PROGRAMME Programme n° 776 37 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -800,7 +771,6 @@ Concernant les programmes pluriannuels des instituts techniques agricoles, dans 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p038-t236 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -821,7 +791,6 @@ Concernant les programmes pluriannuels des instituts techniques agricoles, dans 
 (*) y.c. FDC et ADP
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 Recherche appliquée et innovation en agriculture CRÉDITS DU PROGRAMME Programme n° 776 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -842,7 +811,6 @@ Concernant les programmes pluriannuels des instituts techniques agricoles, dans 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -863,7 +831,6 @@ Action n°01 (99,31 %)
 Action n°02 (0,69 %)
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 776 Recherche appliquée et innovation en agriculture 41 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -892,7 +859,6 @@ ACTION n° 01 : Recherche appliquée et innovation
 ACTION n° 02 : Fonction support
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -930,12 +896,10 @@ Toutefois, le nombre total de projets retenus dans le cadre de l’appel à proj
 C’est pourquoi on observe un repositionnement de la valeur de l’indicateur autour d’une proportion de l’ordre de 45 % de projets sélectionnés en lien avec des RMT ou des UMT.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 776 Recherche appliquée et innovation en agriculture 43 -->
 
 Pour les programmes pluriannuels des instituts techniques agricoles, l’axe principal retenu pour l’évolution qualitative de la recherche appliquée consiste à encourager la prise en compte des problématiques de développement durable pour la compétitivité de l’agriculture. Les thèmes de travail ont été arrêtés dans le contrat d’objectifs 2009-2013 avec l’ACTA et comme les travaux de recherche s’inscrivent nécessairement dans ce cadre pluriannuel, l’évolution d’une année sur l’autre ne peut être que progressive. Entre 2009 et 2011, cet indicateur progresse de 0,2 point.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -958,7 +922,6 @@ Pour les programmes pluriannuels des instituts techniques agricoles, l’axe pri
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 <!-- tableau id=p045-t170 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -994,7 +957,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1027,7 +989,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2011 se déclin
 2 878 300 € (action 01 - Recherche appliquée et innovation en agriculture) sur des dossiers engagés avant le 1er janvier 2010 et qui ne seront vraisemblablement pas couverts par des crédits de paiements (projets non intégralement réalisés dans les conditions prévues par les conventions financières).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1073,7 +1034,6 @@ Les programmes de développement agricole et rural des instituts techniques agri
 - enfin, un investissement significatif a été réalisé sur l’action « Développer l’agriculture biologique » qui mobilise 6,7 % du financement des ITA provenant du CAS DAR.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 L’action « Mobiliser les ressources génétiques animales et végétales » a permis d’évaluer et d’intégrer les innovations génétiques pour améliorer les productions, que ce soit d’un point de vue sanitaire, de production ou de qualité.
 
@@ -1113,7 +1073,6 @@ Quatre appels à projets ont été organisés en 2011 sur la base de cahiers des
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 49 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1151,7 +1110,6 @@ Les crédits de fonctionnement du programme couvrent :
 L’observation de l’exécution 2011 fait apparaître des anomalies quant à l’imputation des dépenses par catégorie. Ainsi, 110 321 € en AE et 71 427 € en CP ont été imputées sur le titre 6 au lieu du titre 3.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recherche appliquée et innovation en agriculture Programme n° 776 OPÉRATEURS PLR 2011 -->
 
 ## OPÉRATEURS
 

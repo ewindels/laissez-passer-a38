@@ -82,7 +82,6 @@ La croissance des remboursements et dégrèvements d’impôts d’État trouve 
 Les restitutions d’excédents d’IS augmentent aussi tandis que le coût des crédits d’impôt sur les sociétés diminue sous l’effet de la disparition progressive des créances de CICE. Le coût des crédits d’impôt sur le revenu augmente légèrement avec la généralisation de la contemporanéisation du crédit d’impôt pour les services à la personne.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Concernant les impôts locaux, le dégrèvement barémique de CVAE disparaît, conséquence de la diminution de la CVAE et de son affectation au budget général de l’État à compter de 2023.
 
@@ -121,7 +120,6 @@ Le dernier indicateur s’améliore légèrement, sous l’effet de la dispariti
 Le dépassement important et persistant de certaines cibles et l’obsolescence de certains indicateurs liés à des impôts supprimés appellent une rénovation de la mesure de la performance de la mission, laquelle n’a pas encore été menée à bien.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Récapitulatif des recommandations
 
@@ -158,7 +156,6 @@ Cette dernière catégorie gestion de l’impôt rassemble également les situat
 - les « dations en paiement » qui dispensent un contribuable du paiement en numéraire de son impôt.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le programme 201, qui recense des opérations de même nature que celles du programme 200 mais relatives aux impôts locaux, conserve à l’inverse une ventilation des dépenses par imposition (contribution économique territoriale, taxes foncières, taxe d’habitation) ainsi qu’une action retraçant les admissions en non-valeur.
 
@@ -308,7 +305,6 @@ L’écart constaté entre prévisions et dépenses résulte essentiellement des
 L’action mécanique de l’impôt porte des révisions importantes de restitutions de TVA, revues progressivement en hausse (+7,2 Md€ entre la LFG et la LFI) pour tenir compte de la hausse des demandes de remboursement constatée dans les données disponibles à l’été 2023. L’impact budgétaire des remboursements de TVA est finalement inférieur de 2 Md€ aux dernières prévisions de LFG, mais en raison d’un rythme de traitement des demandes moins rapide qu’anticipé (l’estimation de la TVA en comptabilité nationale n’est pas affectée par ces décalages).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Tableau n° 2 : prévisions et exécution des dépenses de l’action « mécanique de l’impôt »
 
@@ -379,7 +375,6 @@ Enfin, au cours des débats parlementaires sur la PLF 2023, une admission en non
 Les révisions en cours d’année des prévisions de remboursements et dégrèvements d’impôts locaux ont quant à elle été plus modestes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t151 pages=16 -->
 - **Titre** : Tableau n° 5 :  prévisions et exécution des dépenses du programme 201 – Remboursements et dégrèvements d’impôts locaux (Md€)
@@ -440,7 +435,6 @@ Cette hausse concerne les remboursements et dégrèvements d’impôts d’État
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### I - Après une forte diminution en 2021, puis une croissance modérée en 2022, des remboursements et dégrèvements d’impôts d’État en forte hausse
 
@@ -464,7 +458,6 @@ La hausse remboursements et dégrèvements d’impôts d’État entre 2022 et 2
 Les dépenses de l’action 200-11-01 - mécanique de l’impôt sur les sociétés croissent de plus de 6 Md€ entre 2022 et 2023 (17,9 Md€ après 11,8 Md€ en 2022). Cette hausse s’explique tout d’abord par l’évolution du bénéfice fiscal des entreprises entre 2021 et 2022 : si ce dernier croît de +3 % au total pour l’ensemble des entreprises ce qui induit un solde net positif (et donc devrait en théorie conduire à une baisse des restitutions d’excédents d’IS), la disparité des situations économiques implique que sont concomitamment constatés un solde à payer important et des remboursements d’excédents d’acomptes dynamiques. La sous-action 200-11-01 - mécanique de l’impôt sur les sociétés retrace également les restitutions de reports en arrière de déficit : après une augmentation massive en 2021 suite aux mesures d’assouplissements adoptées pendant la crise, elles avaient diminué en 2022 et aucun mouvement d’ampleur n’a été constaté en 2023.
 
 <!-- p. 21 -->
-<!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 21 -->
 
 <!-- tableau id=p021-t138 pages=21 -->
 - **Titre** : Tableau n° 8 :   dépenses de l’action « mécanique de l’impôt » du programme 200
@@ -519,7 +512,6 @@ Source : documents budgétaires et DGFiP
 Enfin, les restitutions de trop-versés de prélèvement à la source d’IR sont en hausse de +1,7 Md€. La revalorisation de 5,4 % du barème de l’IR prévue par la LFI 2023 a en effet permis d’aligner les taux de taxation d’IR avec la croissance des revenus, davantage qu’en sortie de crise covid, pendant laquelle l’évolution des revenus s’était avérée plus dynamique que la revalorisation du barème : ainsi par rapport à 2022, les restitutions de trop-perçus de prélèvement à la source sont plus élevées. En dehors de l’impact de la revalorisation du barème, d’autres facteurs difficilement prévisibles (comme le comportement des foyers face à la mécanique de modulation de PAS offerte) peuvent influer sur le niveau de ces restitutions : l’ampleur des modulations peut varier, en fonction des variations de revenus au niveau individuel, parfois décorrélés du niveau global de revenus.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La hausse des autres dégrèvements s’explique par un effet de périmètre : à compter de 2023, les remboursements de prélèvement de solidarité (+0,5 Md€) sont en effet isolés dans une ligne spécifique alors qu’ils étaient intégrés aux remboursements d’IR les années précédentes.
 
@@ -548,7 +540,6 @@ Les remboursements de crédits d’impôt à l’IR ont crû modérément entre 
 Le coût du crédit d’IR services à la personne augmente sous l’effet de la montée en puissance de sa contemporanéisation. De premières expérimentations avaient été mises en œuvre dès 2021, mais la montée en charge est progressive, au fur et à mesure que davantage de contribuables optent pour le dispositif.
 
 <!-- p. 23 -->
-<!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 23 -->
 
 Les restitutions de crédits d’impôt sur les sociétés diminuent fortement (-4,0 Md€), principalement en raison de l’extinction progressive du CICE suite à sa suppression en 2019 (-4,3 Md€), seulement partiellement compensée par une hausse des restitutions de crédit d’impôt recherche (+0,25 Md€). À compter 2024, seuls des reliquats liés aux engagements fiscaux de CICE devraient être observés.
 
@@ -577,7 +568,6 @@ Des informations plus complètes pourraient néanmoins figurer dans les document
 Après une augmentation en 2022 (+7,3 %), les remboursements et dégrèvements de l’action gestion des produits de l’État ont diminué en 2023 (-6,8 % soit -1,0 Md€) pour atteindre 14,0 Md€ après 15,0 Md€ en 2022.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Tableau n° 11 : dépenses de l’action « gestion des produits de l’État » du programme
 
@@ -621,7 +611,6 @@ Source : documents budgétaires
 Après une baisse importante en 2022, conséquence du contrecoup de l’octroi en 2021 de dégrèvements exceptionnels pour corriger des erreurs déclaratives, les remboursements et dégrèvements d’IR se sont stabilisés. Les dépenses liées à des contentieux sur l’IS sont en baisse en raison de moindres dégrèvements d’origine contentieuse. Les dégrèvements de TVA diminuent : une erreur déclarative avait conduit à comptabiliser en 2022 une écriture d’ordre en recette et en dépense, et donc induit un contrecoup négatif en 2023. La baisse des « autres remboursements et dégrèvements liés à la gestion de l’impôt » (-0,4 Md€) résulte du contrecoup de l’annulation en 2022 d’une amende de l’Autorité de la concurrence, qui avait conduit à une hausse de +0,7 Md€ des dépenses.
 
 <!-- p. 25 -->
-<!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 25 -->
 
 Enfin, les admissions en non-valeur évoluent peu, de même que le coût des contentieux, enregistré en remboursements et dégrèvements liés à la gestion d’autres impôts directs et en intérêts moratoires.
 
@@ -636,7 +625,6 @@ Un seul nouveau contentieux de série a été identifié en 2023 mais les enjeux
 [^3]: 3 Le contentieux précompte comporte un volet fiscal et un volet indemnitaire. Le volet fiscal correspond aux contestations des contribuables sur le dispositif fiscal en lui-même. Les risques associés sont enregistrés en provisions pour litiges fiscaux. Le volet indemnitaire résulte de la responsabilité pour faute de l’État. 4 Contentieux CEDH Waldner- coef 1,25 non adhérent d’OGA : la Cour européenne des droits de l’Homme (CEDH) a en effet jugé en décembre 2023 que l’application d’une majoration, en cas de non-adhésion à un organisme agréé, des revenus passibles d’IR dont les titulaires sont soumis à un régime réel d’imposition, procédait d’une violation du premier protocole à la Convention européenne de sauvegarde des droits de l’Homme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 TEOM 5 (provision de 0,06 Md€ fin 2023) et le contentieux IFER (provision de 0,6 Md€)6. Le traitement des réclamations au titre du contentieux IFER avait été suspendu dans l’attente de la décision du Tribunal administratif de Poitiers, désigné par le Conseil d’État comme juridiction pilote pour l’une des affaires. L’instruction du dossier a été clôturée en décembre 2023 et la décision de la juridiction devrait intervenir au cours du premier semestre 2024, puis être sans doute portée devant le Conseil d’État par les entreprises ou par l’administration, selon le sens du jugement du Tribunal.
 
@@ -653,7 +641,6 @@ Les remboursements et dégrèvements d’impôts locaux ont atteint 5,1 Md€ en
 [^5]: 5 De nombreux recours individuels et collectifs ont été formulés ces dernières années pour dénoncer les taux « disproportionnés » de TEOM par rapport aux montants des dépenses exposés par les collectivités territoriales pour assurer l’enlèvement et le traitement des déchets : pour les impositions antérieures à 2018, les dégrèvements résultant de décisions de justice favorables aux contribuables sont à la charge de l’État. Après 2019, ils sont à la charge des collectivités locales. 6 Ce contentieux conteste la conformité de l’imposition forfaitaire sur les entreprises de réseaux (IFER) appliquée aux stations radioélectriques, au regard de directives européennes.
 
 <!-- p. 27 -->
-<!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 27 -->
 
 <!-- tableau id=p027-t151 pages=27 -->
 - **Titre** : Tableau n° 12 :  dépenses du programme 201 - Remboursements et dégrèvements d’impôts locaux
@@ -690,15 +677,12 @@ Après une chute de -13,6 Md€ en 2021 compte-tenu des nouvelles modalités de 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- p. 27 -->
-<!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 27 -->
 
 [^7]: 7 Cette suppression devait initialement s’achever en 2024 : elle est finalement repoussée à 2027. 8 Dégrèvement de CVAE versé aux collectivités locales jusqu’en 2022 pour compenser l’écart entre 1,5 % de la valeur ajoutée et la CVAE réellement payée par les entreprises dont le chiffre d’affaire hors taxe est inférieur à 50 M€ et qui bénéficient de taux réduits de CVAE.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source : DGFiP
 
@@ -717,7 +701,6 @@ Sur longue période, les dépenses de la mission ont très fortement progressé.
 Les nouvelles modalités de financement des collectivités locales en 2020 ont porté un coût d’arrêt à cette tendance. En 2023, les dépenses de la mission représentent 5,1 % du PIB et 31,0 % des recettes fiscales brutes.
 
 <!-- p. 29 -->
-<!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 29 -->
 
 ###### Graphique n° 5 : croissance comparée des remboursements et dégrèvements, des recettes fiscales brutes et du PIB (base 100 en 2006)
 
@@ -756,7 +739,6 @@ En 2023, les dépenses ont nettement augmenté, sous l’effet essentiellement d
 [^9]: 9 Sous l’effet d’un bon taux de recouvrement du prélèvement à la source et parce que les acomptes versés ne prennent pas en compte l’intégralité des réductions et crédits d’impôts.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Des dépenses qui pourraient s’accroître en 2024
 
@@ -783,7 +765,6 @@ Les remboursements faisant suite à décision contentieuse devraient aussi augme
 [^10]: 10 Le contentieux précompte comporte un volet fiscal et un volet indemnitaire. Le volet fiscal correspond aux contestations des contribuables sur le dispositif fiscal en lui-même. Les risques associés sont enregistrés en provisions pour litiges fiscaux. Sur le plan indemnitaire, des entreprises ont introduit des recours devant le juge administratif mettant en cause la responsabilité de l’État à raison de l’activité des juridictions. C’est ce second volet qui devrait faire l’objet de l’essentiel des décaissements en 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 31 -->
 
 <!-- tableau id=p031-t186 pages=31 -->
 - **Titre** : Tableau n° 15 :  provisions pour litiges fiscaux (en M€)
@@ -801,7 +782,6 @@ Enfin, les remboursements et dégrèvements d’impôts locaux, en particulier c
 Les dépenses de dégrèvements de taxe d’habitation devraient continuer à diminuer progressivement, suite à la suppression de la taxe d’habitation sur les résidences principales et à l’amélioration du processus GMBI. Il en serait de même dans une moindre mesure pour les dégrèvements de taxes foncières qui devraient être impactées à la baisse sous l’effet de la réforme des impôts de production.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -834,7 +814,6 @@ L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de cr�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : part des restitutions de crédit de TVA et de trop-versé d’IS ayant reçu une suite favorable ou partiellement favorable traitées dans un délai égal ou inférieur à 30 jours
 
@@ -889,7 +868,6 @@ Compte-tenu de la suppression de la taxe d’habitation sur les résidences prin
 La suppression de la contribution à l’audiovisuel public et de l’essentiel de la taxe d’habitation rend largement caduque la matrice de performance actuelle de la mission, en ayant une incidence sur deux des quatre indicateurs. Le dernier indicateur sur la taxe d’habitation pourrait être remplacé par un indicateur relatif aux impôts fonciers, qui constituent le principal poste de dépenses du programme. En outre, le dépassement important et persistant des cibles pour certains indicateurs interroge sur le niveau de ces objectifs : en particulier les cibles des indicateurs n°1 et n°2, qui sont soit systématiquement dépassées s’agissant de l’indicateur n°1 soit jamais atteinte s’agissant de l’indicateur n°2, devraient être revues. Si l’administration estime pertinent d’attendre que le projet « Gérer mes biens immobiliers » (GMBI) ait atteint son rythme de croisière avant toute refonte des indicateurs de performance de la mission, la Cour recommande d’engager dès à présent une réflexion sur la pertinence des différents indicateurs ou le niveau des cibles à atteindre.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -902,7 +880,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -926,7 +903,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t096 pages=40 -->
 |  |  | déchargés, montants admis en non-valeur, montants des intérêts moratoires versés). Il n'est pas non à portée, sans de nouveaux développements applicatifs également non soutenables pour le budget de la DGFiP, de délivrer une information exhaustive sur les montants contestés à travers les réclamations contentieuses, ni d'anticiper le quantum qui fera l'objet d'un dégrèvement. Au surplus, il paraît extrêmement délicat d’établir un calendrier détaillant les périodes au cours desquelles les dégrèvements seraient exécutés » ; |  |  |

@@ -83,7 +83,6 @@ Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes,
 Le président de la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale a saisi le Premier président le 23 juin 2020, en application du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001, d’une demande d’enquête sur les aides publiques à l’innovation des entreprises.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Cette demande a été acceptée par le Premier président de la Cour des comptes, par une lettre
 
@@ -132,7 +131,6 @@ Les moyens financiers ont progressé de façon continue, passant de 3 Md€ en 2
 Il est toutefois difficile d’avoir une vision exhaustive des crédits publics affectés au soutien à l’innovation et de leur cohérence : les dépenses des collectivités territoriales et notamment des régions sont mal connues et les simplifications apportées par le PIA 4 ne vont pas à leur terme avec le maintien du Fonds pour l’innovation et l’industrie (FII) qui finance des actions très proches des investissements d’avenir.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 La désignation d’un acteur pivot, Bpifrance, pour faciliter
 
@@ -177,7 +175,6 @@ Des efforts à poursuivre face aux progrès plus rapides d’autres pays
 La position de la France un peu au-dessus de la moyenne européenne ne saurait satisfaire alors même que la position de l’Union Européenne s’érode par rapport à ses compétiteurs et notamment la Chine. Les efforts doivent être poursuivis face à certaines limites qui persistent en France en matière de coopération public/privé et de retombées économiques de l’innovation. Avec une faiblesse relative des dépenses des entreprises en innovation hors R&D, les retombées économiques de l’innovation sont en effet moins importantes que dans d’autres pays, que ce soit sur les ventes de produits nouveaux ou l’emploi.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La France se situe seulement au 26ème rang mondial en matière de synergies entre recherche académique et entreprises, ce qui pénalise ses performances globales sur les résultats de la recherche : les performances en matière de propriété intellectuelle sont nettement moins bonnes que celles de nos partenaires en dépit de résultats proches sur la qualité de la recherche scientifique (la France dépose deux fois et demi moins de brevets que l’Allemagne par exemple) et nous fragilisent face aux progrès accomplis par certains pays d’Asie.
 
@@ -266,7 +263,6 @@ Le soutien public combine des aides indirectes de nature fiscale, des aides fina
 [^4]: 4 L’innovation n’est pas la recherche : elle s’en nourrit mais s’en distingue par des exigences de production et de rencontre avec un marché et s’appuie sur des innovations d’usage qui ne sont pas purement scientifiques ou technologiques. L’OCDE la définit comme « un produit ou un processus (ou une combinaison des deux) nouveau ou amélioré qui diffère sensiblement des produits ou processus précédents d’une unité et a été mis à la disposition d’utilisateurs potentiels (produit) ou mis en œuvre par l’unité (processus) » (manuel d’Oslo 2018). 5 Sandrine Firquet, Le numérique stimule l’innovation dans le secteur tertiaire, Insee Première, n°1811, août 2020. 6 Notamment les évaluations du crédit d’impôt recherche menées par France Stratégie dans le cadre de la Commission nationale d’évaluation des politiques d’innovation (Cnepi).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’État a en effet fait évoluer l’organisation de son intervention en confiant l’essentiel des missions à Bpifrance et en mettant en place en juillet 2018 un conseil de l’innovation et de l’industrie qui fixe des priorités stratégiques et sélectionne des Grands défis7. Le rapport examine également l’articulation des interventions de l’État et de celles des régions, qui pilotent depuis la loi NOTRé de 2015 le développement économique au niveau local et définissent leurs priorités dans un schéma régional de développement économique, d’innovation et d’internationalisation. Enfin, le rapport analyse les actions conduites au niveau européen et les moyens de mieux articuler politiques nationale et européenne : s’inscrivant dans les objectifs de Lisbonne de 3 % du PIB affecté à la recherche, l’Union européenne a renforcé son action en faveur de la recherche innovation avec le programme cadre Horizon 2020 sur la période 2014-2020. Pour la période qui s’ouvre, le programme Horizon Europe et le plan de relance font une part importante à l’innovation et au numérique.
 
@@ -295,7 +291,6 @@ La gouvernance de cette politique publique s’est progressivement structurée a
 L’appui à l’innovation des entreprises a été placé au cœur de la stratégie de compétitivité économique et a fait l’objet d’un soutien constant des pouvoirs publics à partir de 2010, avec les programmes d’investissement d’avenir (PIA) et le renforcement du crédit d’impôt recherche. La période récente a été marquée par la volonté d’identifier, au-delà du soutien transversal, un nombre limité de priorités stratégiques. Les moyens financiers consacrés par l’État à ce soutien ont été multipliés par plus de trois sur la période 2010-2018, dont les deux tiers sont consacrés au crédit d’impôt recherche.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 1 - Un large panel d’outils
 
@@ -325,7 +320,6 @@ Le crédit d’impôt innovation (CII) a été instauré le 1er janvier 2013 pou
 [^8]: 8 Les entreprises réalisent en effet 65 % des travaux de R&D et six chercheurs sur 10 exercent en entreprise. 9 France Stratégie, « Chapitre 5 - Les soutiens à l’innovation », in Les politiques industrielle en France, novembre 2020. 10 Les petites et moyennes entreprises au sens communautaire, ayant un effectif inférieur à 250 salariés et un chiffre d’affaires n’excédant pas 50 M€ ou un total de bilan n’excédant pas 43 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 21 -->
 
 CIR et CII : des entreprises bénéficiaires aux caractéristiques complémentaires
 
@@ -340,7 +334,6 @@ Le dispositif en faveur des jeunes entreprises innovantes a été prolongé, ren
 [^11]: 11 Cour des comptes, L’évolution et les conditions de maîtrise du crédit d’impôt en faveur de la recherche, septembre 2013. 12 O. Marleix, T. Michels, L’évaluation de la politique industrielle, rapport d’information, comité d’évaluation et de contrôle des politiques publiques, Assemblée nationale, n° 3794 (XVe législature), 21 janvier 2021. 13 La loi de finances pour 2020 a par ailleurs mis en place un plafonnement de la prise en charge par le budget de l’État de l’exonération de cotisations sociales remboursée à l’ACOSS, plafonnement reconduit dans le PLF 2021 (203,2 M€), sans qu’il n’y ait de modification des paramètres du dispositif. Le coût supplémentaire reste donc à la charge de la sécurité sociale. Ce plafonnement était justifié en 2020 par la volonté de ne pas impacter les autres actions du programme 192, notamment les aides à l’innovation de Bpifrance, en cas de dynamique plus importante que prévu. À partir de 2021, les aides à l’innovation de Bpifrance ne relèvent plus du programme 192 mais le remboursement forfaitaire à la sécurité sociale a été maintenu.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 b) Un foisonnement des aides directes aux entreprises
 
@@ -359,7 +352,6 @@ La direction générale des entreprises (DGE) gère le régime d’appui à l’
 [^14]: 14 Jacques Lewiner, Ronan Stephan, Stéphane Distinguin, Julien Dubertret, Les aides à l’innovation, La documentation française, mars 2018. 15 Huit opérateurs pour les aides du régime 40391 qui représentent 1,5 Md€ par an. Les aides sont essentiellement prévues dans le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle porté par le directeur général des entreprises, au sein de la mission Recherche et enseignement supérieur mais également dans le programme 144 (DGA/ANR), le programme 172 (ANRT), le programme 190 (DGAC) et le PIA. 16 Cf. Insee Première n° 1811.
 
 <!-- p. 23 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 23 -->
 
 L’Agence nationale de la recherche (ANR), orientée vers la recherche fondamentale, consacre un tiers de son budget à des projets collaboratifs entre organismes de recherche publics et entreprises, principalement au travers du Projet de Recherche Collaborative-Entreprises (PRCE) : le taux d’aide consenti aux entreprises associées à un organisme de recherche public est dégressif selon la taille de l’entreprise de 45 % à 25 %. Entre 2006 et 2019, plus de 3 400 projets ont bénéficié de 2,3 Md€ d’aides dont plus de 30 % destinées à des entreprises.
 
@@ -376,7 +368,6 @@ Compte tenu de leur rôle moteur dans l’innovation et face au manque de capita
 [^17]: 17 Programme PSPC Région de 120 M€ avec 60 M€ de l’État et 60 M€ des régions, comportant un volet d’aides directes aux PME et un volet filières. 18 Le rapport de France Stratégie pour la Cnepi, « Quinze ans de politiques d’innovation en France », estimait en janvier 2016 qu’il y avait 89 dispositifs de R&D pilotés par les régions. Le rapport d’octobre 2020 sur les aides à la RDI relevant du régime SA 40391 (cf. infra) estime que les régions consacrent environ 100 M€ par an sur leurs ressources propres, hors co-financements nationaux. 19 Steve Blank, entrepreneur de la Silicon Valley, définit la start-up comme une « organisation temporaire à la recherche d'un business model industrialisable, rentable et permettant la croissance ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : chaîne de financement des entreprises innovantes
 
@@ -387,7 +378,6 @@ Dix-sept fonds (sept fonds de fonds, sept fonds d’investissement directs et tr
 [^20]: 20 Sur ces 17 fonds, six ont une thèse d’investissement thématique, 11 sont généralistes ou multithématiques. Le montant total de ces fonds est de 5,545 Md€. 21 Sur les trois premiers PIA, le volet investissement en fonds propres s’élève à 9,3 Md€ (9,0 Md€ si l’on retranche les 300 M€ du Fonds Ambition Numérique – FAN – apportés par l’État à Bpifrance), dont 5,3 Md€ sur les 47 Md€ des deux premiers PIA et 3,8 Md€ sur les 10 Md€ du PIA 3. Ces enveloppes sont gérées par trois opérateurs : la CDC, Bpifrance et l’Ademe. Le PIA 4 prévoit 2,5 Md€ supplémentaires sur la période 2021-2025 dont 500 M€ dès 2021. 22 Les retours financiers associés aux fonds d’investissements soutenus par le PIA sont estimés à 5,1 Md€ à horizon 2035.
 
 <!-- p. 25 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 25 -->
 
 Les fonds de fonds sont centrés sur l’amorçage et la croissance (late stage) :
 
@@ -404,7 +394,6 @@ Des fonds d’investissement direct ont été créés pour pallier les insuffisa
 [^23]: 23 Le Fonds ambition numérique porté par le PIA jusqu’à 300 M€ en 2016 a été racheté par Bpifrance en 2019, le Fonds Écotechnologies levé en 2012 à 150 M€ a été porté à 225 M€ en 2018. 24 Le Fonds Innobio a une taille portée à 173 M€ en 2014, le FABS levé à 200 M€. 25 Le Fonds Biothérapies Innovantes et Maladies rares (2013-50 M€), le Fonds Ville de Demain (2015-50 M€), le Fonds Ambition Amorçage Angels (2016-50 M€), le Fonds French Tech Accélération (2015-200 M€), le Fonds French Tech Seed (2019-100 M€, taille augmentée à 250 M€ en 2020) et le Fonds Tech & Touch (2020-125 M€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Bpifrance intervient par ailleurs sur ses fonds propres, notamment par le fonds Large Venture, créé en 2013, qui prend des participations de long terme de 10 à 30 M€ dans des start-ups technologiques en phase de croissance26, toujours en co-investissement avec des fonds privés. Plus de 3 Md€ d’actifs sont ainsi gérés par les différents fonds innovation de Bpifrance en 2020, complétant les 940 M€ de fonds directs du PIA.
 
@@ -425,7 +414,6 @@ Le programme French Tech 120 est un dispositif d’accompagnement renforcé à d
 [^26]: 26 Notamment Ynsect (110 M€ en février 2019), Doctolib (150 M€ en mars 2019), ManoMano (125 M€ en janvier 2020). 27 Ghizlane Kettani, Alain Villemeur, « Le capital-risque : un financement efficace de l’innovation sur le long terme », Revue d’économie financière, 2012. 28 Cour des comptes, La politique des pôles de compétitivité, référé adressé au Premier ministre, juillet 2016.
 
 <!-- p. 27 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 27 -->
 
 ###### Le soutien au transfert de technologie et aux partenariats entre la recherche publique et les entreprises
 
@@ -438,7 +426,6 @@ Le dispositif Cifre participe au processus d’innovation des entreprises franç
 [^29]: 29 Positionnés sur des secteurs industriels stratégiques, ils ont été dotés d’un financement du PIA de 1,4 Md€ sur 10 ans, récemment prorogé jusqu’au 30 juin 2025. 30 Financé par le ministère chargé de la recherche via l’association nationale recherche technologie (ANRT), le Cifre permet aux entreprises de bénéficier pendant trois ans d’une aide financière d'un montant de 14 000 € par an pour recruter un jeune doctorant dont les travaux, encadrés par un laboratoire public de recherche, conduiront à la soutenance d’une thèse. 31 Cour des comptes, Les outils du PIA consacrés à la valorisation de la recherche publique : une forte ambition stratégique, des réalisations en retrait, rapport public thématique, mars 2018.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### 2 - Une volonté plus récente de renforcer le soutien à l’innovation de rupture et de fixer des axes prioritaires
 
@@ -457,7 +444,6 @@ Alors qu’une stratégie transversale de soutien à l’innovation s’est dév
 [^32]: 32 Jacques Lewiner, Ronan Stephan, Stéphane Distinguin, Julien Dubertret, Les aides à l’innovation, La Documentation française, mars 2018. 33 Philippe Tibi, Financer la quatrième révolution industrielle, rapport au ministre de l’économie et des finances, juillet 2019. 34 Rapport d’évaluation du premier volet du programme d’investissement d’avenir du comité de surveillance des investissements d’avenir, sous la présidence de Mme Patricia Barbizet, novembre 2019. 35 La Chine en 2015 avec Made in China 2025, la Corée du Sud, l’Allemagne (New High-Tech Strategy) concentrent leurs efforts sur un nombre restreint de secteurs stratégiques.
 
 <!-- p. 29 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 29 -->
 
 Le rapport Potier : une volonté d’identifier 10 marchés clefs pour l’innovation
 
@@ -476,7 +462,6 @@ Les engagements financiers publics consacrés au soutien à l’innovation des e
 [^36]: 36 Dossier de presse du quatrième programme d’investissements d’avenir du 8 janvier 2021. 37 Huit stratégies parmi les dix marchés prioritaires du rapport Potier et trois stratégies (enseignement et numérique, recyclage et réincorporation de matériaux recyclés, produits biosourcés et biotechnologies industrielles) parmi les marchés émergents du rapport.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Il est difficile d’avoir une vision exhaustive des crédits publics affectés au soutien à l’innovation compte tenu de leur éclatement entre acteurs (État, régions, Union européenne) mais également pour l’État entre opérateurs et programmes budgétaires (mission interministérielle recherche et enseignement supérieur, programme des investissements d’avenir, fonds sans personnalité juridique).
 
@@ -489,7 +474,6 @@ Le CIR représente plus de 65 % du total des aides : en 2017, la France était a
 * Données sur les aides fiscales non disponibles ** Données sur les aides fiscales infranationales non disponibles Source : OCDE
 
 <!-- p. 31 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 31 -->
 
 Les aides publiques représentent 28 % de la dépense de R&D des entreprises en 2017 contre 10 % aux États-Unis et moins de 5 % en Allemagne. La répartition sectorielle des aides est hétérogène, de 23 % pour l’industrie automobile, secteur le moins aidé, à près de 40 % pour l’aéronautique, naval et ferroviaire. Les aides directes se concentrent sur les secteurs aéronautiques, navals et ferroviaires ainsi que dans les secteurs de l’électronique et de l’industrie électrique alors que les aides indirectes sont réparties plus uniformément entre les secteurs.
 
@@ -500,7 +484,6 @@ Les aides publiques représentent 28 % de la dépense de R&D des entreprises en 
 La vérification du caractère innovant du projet ou de l’entreprise soutenu n’est pas évidente : les innovations de rupture s’appuient parfois sur des travaux très longs de recherche ou profitent de découvertes voire d’échecs dans des domaines connexes ; des innovations incrémentales apparemment mineures peuvent s’avérer des réussites ; à l’inverse, les projets qui ne rencontrent pas de besoin ou de demande ne se transforment pas en innovation viable. La stratégie de soutien public a fluctué au cours des dernières années en termes de priorités entre d’une part un soutien transversal, qui encourage la dépense de recherche et innovation des entreprises, en constatant ex post leurs investissement et favorise un environnement propice au développement des projets et d’autre part une stratégie plus ciblée sur certains secteurs ou thématiques, avec régulièrement la volonté de cibler un nombre restreint de priorités sans toutefois réellement évaluer et arrêter les soutiens moins efficaces. Ces hésitations, et cette coexistence, entre soutien transversal et ciblé se retrouvent dans d’autres pays.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### B - Un pilotage du soutien à l’innovation récemment consolidé, réactif face à la crise
 
@@ -525,7 +508,6 @@ Installé en juillet 2018 et co-présidé par le ministre de l’économie et de
 [^38]: 38 Le décret d’attribution n° 2020-880 du 15 juillet 2020 relatif aux attributions du ministre de l'enseignement supérieur, de la recherche et de l'innovation précise qu’il « est compétent, en lien avec les autres ministres intéressés, pour la définition et le suivi de la politique en matière d'innovation ». 39 Un rapport de l’IGF de mars 2018 relayait une perception du monde de l’entreprise sur « l’absence réelle d’une fonction économique chargée de l’innovation et de la compétitivité suffisamment bien structurée, complète et influente au sein de Bercy » et appelait à s’inspirer des organisations des principales économies développées pour constituer une capacité de pilotage économique, complémentaire des rôles du MESRI et du SGPI. 40 Les ministères chargés des grandes transitions économiques et sociétales (MESRI, MEF, MAA, MSS, MENJ, MTES) et les autres ministères chargés de questions transversales aux politiques d’innovation (Ministère de la cohésion des territoires, Ministère des armées, Travail, Outre-mer, budget).
 
 <!-- p. 33 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 33 -->
 
 Ce conseil n’est pas réservé aux administrations de l’État : un conseil consultatif associe des personnalités externes ; un comité exécutif, placé sous la présidence du SGPI, doit associer trimestriellement les directions d’administration centrale concernées ainsi que les opérateurs. Des personnalités qualifiées en matière d’innovation sont par ailleurs membres du comité de surveillance des investissements d’avenir, chargé d’éclairer le CII et de donner un avis sur les priorités d’investissement. Ainsi, les stratégies d’investissement du volet dirigé du soutien à l’innovation (cf. supra) devraient être préparées par le comité exécutif41 avec une instruction associant des personnalités qualifiées puis soumises au comité de surveillance composé de huit parlementaires et de dix personnalités qualifiées dont un représentant des régions, des représentants d’entreprises et de la recherche.
 
@@ -538,7 +520,6 @@ En janvier 2021, le CII a identifié, au-delà des quatre premières stratégies
 [^41]: 41 Cette organisation ne concernerait pas les financements structurels des écosystèmes d’innovation : les aides à l’innovation structurelles relèveraient d’un comité de pilotage interministériel des aides à l’innovation, remplaçant les comités par action du PIA, présidé par le ministère de l’économie avec un secrétariat assuré par Bpifrance. 42 Par exemple, stratégie pour les industries culturelles et créatives du 18 décembre 2020 au 18 janvier 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 b) Une rationalisation des moyens budgétaires incomplète
 
@@ -553,7 +534,6 @@ La stabilité et la pérennité dans le temps des aides à l’innovation des en
 [^43]: 43 Projet annuel de performance pour 2021 de la mission Investissement d’avenir, programme 425, p 100 : l’articulation entre le budget général et le FII pour atteindre un financement moyen de 650 M€ par an n’est pas immédiate car en cas de production du FII supérieure aux attentes, les autorisations d’engagement du programme 425 rendues inutiles sont annulées ex post. 44 Ainsi l’action 2 sur la « maturation de technologies », opérée par l’ANR et Bpifrance et dotée de 1,5 Md€ sur 5 ans, pourra soutenir « des programmes d’innovation de rupture sur le modèle des "grands défis" financés par le Fonds pour l’innovation et l’industrie » (projet annuel de performance du PLF 2021). 45 Les Grands défis seront financés par les crédits du PIA à partir de 2021 ce qui limitera le nombre de conventions conclues par l’EPIC.
 
 <!-- p. 35 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 35 -->
 
 À partir de 2021, les informations trimestrielles transmises au Parlement sur les investissements d’avenir intégreront les aides « bottom up » aux entreprises et les concours d’innovation, mais ces bilans financiers restent peu détaillés, sans répartition des financements par secteurs, types d’entreprises ou territoires et l’analyse d’impact ne tient pas compte des autres dispositifs (notamment fiscaux). En dépit d’un « jaune budgétaire » très complet sur les investissements d’avenir47 et des informations trimestrielles, le Parlement n’a aujourd’hui pas de vision synthétique et globale sur la politique de soutien à l’innovation, sur l’impact de ses différents leviers (fiscal, budgétaire) et intégrant les aspects non financiers de cette politique de soutien ainsi que la dimension territoriale de ces actions.
 
@@ -570,7 +550,6 @@ La Commission européenne intervient de manière indirecte au travers de l’enc
 [^46]: 46 Rapport sur le budget de l’État en 2018, concernant l’intégration souhaitable du FII au budget général de l’État. La recommandation était alors de reporter les crédits correspondants au sein du programme 192 – Recherche et enseignement supérieur en matière économique et industrielle. La recommandation de suppression du FII est réitérée dans le rapport sur le budget de l’État en 2019 et reconduite dans le rapport sur le budget de l’État en 2020, publié en avril 2021. 47 Rapport relatif à la mise en œuvre et au suivi des investissements d’avenir, PLF 2021. 48 Cour des comptes, La mobilisation des investissements d’avenir pour le développement numérique des entreprises, observations définitives, avril 2020. 49 Règlement N°651/2014 du 17 juin 2014 sur le régime général d’exemption par catégorie ou RGEC.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le statut de projet important d’intérêt européen commun (PIIEC) permet aux États membres de combler conjointement le déficit des initiatives privées compte tenu des risques importants et de la coopération transnationale que ces projets d’intérêt stratégique impliquent : d’abord limité aux domaines de la recherche et de l’environnement, ce dispositif, soumis à l’autorisation de la Commission, a été étendu en 2014 à l’ensemble des secteurs de l’économie et la gamme des aides publiques élargie (avances récupérables, prêts, garanties ou subventions). En décembre 2019, la Commission a ainsi autorisé le projet de recherche et d’innovation dans le secteur des batteries, porté par sept pays, dont la France et l’Allemagne, pour 3,2 Md€ d’aides s’ajoutant aux 5 Md€ d’investissements privés.
 
@@ -583,7 +562,6 @@ Sur la période 2014-2020, l’Union européenne a également renforcé son acti
 [^50]: 50 Le volet du PIE en faveur des ETI et PME innovantes pour les prêts Innovfin représentait 20 % de l’enveloppe des financements obtenus par la France. 51 1,9 Md€ pour renforcer la recherche, le développement technologique et l’innovation. 52 Plus de 2 Md€ de crédits garantis entre 2014 et 2021 par Bpifrance avec le soutien de la Banque européenne d’investissement. 53 Cour des comptes, La mise en œuvre, en France, du plan d’investissement pour l’Europe, référé au Premier ministre, décembre 2019. 54 Horizon 2020 comporte trois grands « Piliers » dont le 1er est plus orienté sur la recherche fondamentale : les piliers 2 (« Primauté industrielle ») et 3 (« Défis sociétaux ») sont orientés plus applicatifs, essentiellement avec des projets collaboratifs et plus récemment des aides individuelles aux PME innovantes. 55 Avec 5,2 Md€ soit 11,1 % des financements alloués, la France se situe derrière l’Allemagne (14,8 %) et le Royaume-Uni (13,1 %).
 
 <!-- p. 37 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 37 -->
 
 Un plan d’action national d’amélioration de la participation française aux dispositifs européens de financement de la recherche et innovation a été mis en place par le MESRI en 2018, suite à un rapport des inspections générales56. 14 mesures ont été identifiées selon trois axes : inciter les acteurs français à participer, accompagner mieux au niveau national, régional et local et renforcer les capacités d’influence française en recherche et innovation57. Ces travaux s’appuient sur une coordinatrice dédiée au sein du MESRI et associent l’ensemble des parties prenantes, avec une dynamique saluée par les interlocuteurs rencontrés par la Cour, au sein des administrations comme des partenaires.
 
@@ -602,7 +580,6 @@ La crise sanitaire a contraint de nombreuses entreprises à innover et accélér
 [^56]: 56 IGF, IGAENR, CGE, La participation française au programme-cadre européen pour la recherche et l’innovation, février 2016. 57 Notamment mesure 4 « mener des actions de communication ciblées et adaptées », mesure 7 « accompagner le secteur privé » qui vise à définir une offre d’accompagnement ciblée après identification des freins auprès des entreprises et mesure 6 « rôle affirmé du niveau régional ». 58 Une étude de l’OCDE de janvier 2021 pointe ainsi la particularité de cette crise et les incertitudes sur l’impact des projets de R&D et d’innovation. Au Royaume-Uni, 2/3 des entreprises bénéficiaires d’Innovate UK déclarent maintenir leurs projets et investissements de R&D. 59 OCDE, « Policy responses to the economic crisis: investing in innovation for long-term growth », OECD Digital Economy Papers, n° 159, 2009. 60 Insee Première, octobre 2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Face à l’urgence en matière d’équipements et traitements médicaux, de transports, de travail à distance, l’État a lancé plusieurs initiatives (appels à projets, appels à mobilisation, plate-forme de ressources…) afin de soutenir les entrepreneurs et chercheurs. Un site internet61 a été mis en place pour identifier les aides publiques les plus appropriées. Les délais des appels à projet récurrents ont été prolongés et de nouveaux appels à projets ont été lancés62. Un régime cadre temporaire pour les aides d’État à la RDI a été mis en place pour financer des projets liés à la pandémie63.
 
@@ -615,7 +592,6 @@ Dans le cadre du plan d’urgence, le soutien à la trésorerie des entreprises 
 [^61]: 61 https://www.gouvernement.fr/info-coronavirus/soutien-a-l-innovation, en plus du site qui présente les dispositifs de soutien aux entreprises https://www.economie.gouv.fr/covid19-soutien-entreprises# 62 Un appel à projets spécifique à la crise sanitaire a été lancé en mars 2020 afin de soutenir les entreprises et les partenaires publics qui proposent des solutions thérapeutiques contre la covid 19, en finançant des essais cliniques sur le sol français. Sept lauréats ont été sélectionnés pour 78 M€ d’aides en septembre 2020. Il a été complété par un appel à manifestation d’intérêt sur les capacités de production avec 120 M€ d’avances récupérables financées par le PIA. Ces appels à projets comportaient des droits d’accès préférentiels aux produits pour l’État. 63 Régime cadre temporaire 57367. 64 Prêt sans sûreté réelle de l’entreprise avec un taux de 2,5 % (pour les PME/ETI avec une note Banque de France de 3++ à 4) à 5 % (pour les entreprises avec une note inférieure à 4). 65 Prêts de développement territorial pour les petites entreprises de plus d’un an, mis en place avant la crise sanitaire dans la plupart des régions. 66 Prêt à taux zéro pour les entreprises avec un différé d’amortissement puis un taux d’intérêt moyen de 1,8 % pour les PME à 2,7 % pour les ETI. 67 Entreprise de moins de 5 000 salariés réalisant un chiffre d’affaires de moins de 1,5 Md€ qui au cours des cinq dernières années a reçu un soutien public à l’innovation, levé des fonds (amorçage, capital-risque ou croissance) ou a été accompagnée par un incubateur. 68 Enveloppe supplémentaire de 30 M€ dans le programme 192 portant le total à 81 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 39 -->
 
 <!-- tableau id=p039-t138 pages=39 -->
 - **Titre** : Tableau n° 2 : dispositifs d’urgence pour les entreprises innovantes en 2020
@@ -644,7 +620,6 @@ Le plan de relance présenté en septembre 2020 a notamment vocation à soutenir
 [^69]: 69 7,7 Md€ alloués à 1 050 start-ups, PME et ETI, soit plus que la moyenne semestrielle depuis 2017 (941 entreprises) selon France Invest. 70 Lancée fin 2018, la plate-forme France Num sensibilise et accompagne les entreprises dans leurs projets de numérisation en s’appuyant sur un réseau d’activateurs (experts comptables, membres des chambres de commerce) qui connaissent les écosystèmes territoriaux. 71 Ce dispositif se substitue au mécanisme de suramortissement fiscal et complète les prêts French Fab « technologies et usages du futur » de Bpifrance.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les plans sectoriels (plan automobile, plan aéronautique, plan secteurs critiques) ont intégré des volets de soutien à l’innovation et aux investissements de modernisation, avec un soutien à la recherche et innovation dans près d’un tiers des projets72. Le soutien aux projets industriels (fonds de 400 M€ dont 150 M€ dès 2020) dans les 148 « territoires d’industrie » a intégré une dimension innovation, tout en étant centré sur l’aide aux projets industriels de relocalisation.
 
@@ -661,7 +636,6 @@ La création de Bpifrance, par la loi du 31 décembre 2012, a permis de réunir 
 [^72]: 72 Appels à manifestation d’intérêt dans les secteurs automobile et aéronautique lancés en juin 2020 et appels à projets « plan de modernisation » dans ces deux secteurs lancés fin août 2020. 73 Article 1 A de l’ordonnance du 29 juin 2005 relative à la banque publique d’investissement. 74 Doctrine d’intervention de Bpifrance en date du 14 avril 2014.
 
 <!-- p. 41 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 41 -->
 
 La direction de l’innovation de Bpifrance, transversale aux deux métiers, est chargée de concevoir et d’évaluer les outils d’aide à l’innovation, de gérer des concours et appels à projets nationaux et de piloter des fonds d’investissement direct. Dotée d’un effectif de 128 équivalents temps plein au niveau national, elle comprend notamment 30 experts sectoriels, qui ont été renforcés à partir de 2019 par une direction Deep tech sur l’innovation technologique de rupture (cf. infra). Elle s’appuie sur un réseau de délégations à l’innovation présentes dans chacune des 45 implantations régionales (les délégués et chargés d’affaire innovation représentent 182 équivalents temps plein) pour la gestion des aides transversales à l’innovation : l’essentiel de ces aides bottom up (subventions, avances, prêts) sont décidées au niveau local75 mais ces équipes dédiées à l’innovation n’interviennent pas sur les investissements en fonds propres qui sont gérés au niveau national76.
 
@@ -674,7 +648,6 @@ Un comité innovation, présidé par un membre du conseil d’administration78 e
 [^75]: 75 Les délégations en matière de subventions, avances récupérables et prêts R&D prévoient que le directeur régional et le délégué à l’innovation décident des demandes jusqu’à respectivement 750 k€ et 500 k€ dans la limite d’un encours de 3 M€ et de 2,5 M€. Pour les prêts à l’innovation, prêts rebond et soutien innovation, ces encours sont portés à 4 M€ pour le directeur régional comme le délégué à l’innovation. 76 Seul le dispositif des obligations convertibles « French tech seed » (montants de 50 k€ à 800 k€) est décidé au niveau des délégations à l’innovation avec un avis de la direction nationale de 250 à 500 k€ et un avis du comité de pilotage French tech seed de 500 à 800 k€. 77 Les délais ont été divisés par trois pour les programmes collaboratifs et réduits d’environ 40 % pour les aides à l’innovation entre 2014 et 2015. 78 Pierre Prieux, Directeur général d’Alcen.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Bpifrance, un modèle intégré pour le soutien à l’innovation encore atypique en Europe
 
@@ -695,7 +668,6 @@ Jusqu’en 2020, les entreprises pouvaient avoir comme interlocuteur l’Ademe p
 [^79]: 79 Le programme de 450 M€ qui s’étale sur 10 ans comprend 150 M€ de subventions et 300 M€ de fonds propres.
 
 <!-- p. 43 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 43 -->
 
 À compter de 2021, Bpifrance devient l’opérateur unique du volet structurel du PIA 4, associant en tant que de besoin les autres opérateurs pour solliciter leur expertise, tandis que l’Ademe continuera de jouer le rôle d’opérateur dans le cadre du volet dirigé, dont dépendent notamment le « plan hydrogène » et les actions rattachées aux stratégies d’accélération.
 
@@ -718,7 +690,6 @@ Les premières aides peuvent intervenir dès la création d’une entreprise inn
 [^80]: 80 Contrairement à une logique top-down, descendante, où un projet doit répondre à un objectif défini.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : subventions, avances récupérables et prêts Bpifrance au différents stades de maturité d’un projet d’innovation
 
@@ -733,7 +704,6 @@ Les principaux prêts distribués par Bpifrance sont le « prêt d’amorçage82
 [^81]: 81 Le Fonds européen d’investissement est une filiale de la Banque européen d’investissement, dédiée au financement des PME notamment par une activité de garantie de prêts bancaires. 82 La phase d’amorçage désigne le passage d’un capital restreint, essentiellement autofinancé ou levé auprès des proches (love money), à l’entrée de fonds extérieurs qui serviront à financer les premières dépenses de développement d’une innovation. Cette étape est cruciale dans l’approfondissement d’un projet et constitue une zone de danger pour beaucoup d’entreprises.
 
 <!-- p. 45 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 45 -->
 
 Les dépenses de développement, d’industrialisation et de commercialisation de l’innovation peuvent être financées par une avance récupérable, un « prêt innovation R&D » ou encore un « prêt innovation FEI », en particulier pour les dépenses immatérielles83.
 
@@ -763,7 +733,6 @@ Bpifrance proposent également des aides non financières, sous forme de conseil
 [^83]: 83 Dépenses liées à la conception du produit ou du processus de fabrication, mise en œuvre de normes, protection de la propriété intellectuelle, marketing… 84 Récompensé par une subvention de 20 000 € pour les personnes physiques et 42 000 € pour les entreprises, le concours est réservé aux projets portés par des personnes ou des jeunes entreprises dont la majorité des fondateurs remplissant une des conditions d’éligibilité : bénéficiaires de minimas sociaux (revenu de solidarité active, allocation de solidarité spécifique, allocation d’adulte handicapé), résidant d’un quartier de la politique de la ville, étudiant bénéficiaire d’une bourse d’enseignement supérieur sur critères sociaux, réfugié dont le statut est reconnu par l’office français de protection des réfugiés et apatrides.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 En 2020, Bpifrance a financé plus de 800 diagnostics au profit d’entreprises, dont la moitié de « diagnostics innovation » ciblant plus particulièrement les primo-innovants. Si la mise en œuvre de ces diagnostics n’implique pas d’obligation de suites pour les entreprises bénéficiaires, l’opérateur considère cependant que ces dispositifs atteignent globalement leur cible : à titre d’illustration, les entreprises accompagnées dans le cadre du « diagnostic Europe » ont 2,1 fois plus de chance d’obtenir un financement européen que les autres (17 % de candidats retenus contre 5 % pour l’ensemble des candidatures françaises). Les 204 entreprises accompagnées par Bpifrance dans le cadre du « diagnostic Europe » sur la période 2018-2020 pour un soutien public national total de 2,7 M€ ont obtenu 72 M€ de subventions européennes.
 
@@ -788,7 +757,6 @@ En 2019, Bpifrance a versé 78 M€ à des consortiums dans le cadre de projets 
 [^85]: 85 Eureka est une initiative inter-gouvernementale lancée en 1985 par 18 pays pour renforcer la compétitivité et l’intégration européennes et encourager la coopération en matière de recherche et développement. Elle compte aujourd’hui 41 États membres et 4 membres associés.
 
 <!-- p. 47 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 47 -->
 
 <!-- tableau id=p047-t138 pages=47 -->
 - **Titre** : Tableau n° 4 : aides aux projets structurants pour la compétitivité (2016−2019)
@@ -814,7 +782,6 @@ Le concours mondial d’innovation trouve quant à lui son origine dans le progr
 [^86]: 86 Les autres thématiques, opérées par l’Ademe, sont économie circulaire, performance environnementale des bâtiments, adaptation des territoires au changement climatique et métrologie des expositions environnementales et hydrogène. 87 Anne Lauvergeon, Un principe et sept ambitions pour l’innovation, La documentation française, octobre 2013. 88 1. Stockage d’énergie ; 2. Collecte, tri et recyclage des matières ; 3. Valorisation des ressources marines : métaux et dessalement de l’eau de mer ; 4. Développement de produits alimentaires à base de protéines végétales et de projets de chimie du végétal visant à développer de nouveaux matériaux ; 5. Médecine individualisée, ciblage individualisé des interventions thérapeutiques s’appuyant par exemple sur la génomique, les dispositifs médicaux et/ou l’imagerie à haute résolution ; 6. Silver Economie, réponses aux besoins des seniors ; 7. Big Data, meilleure exploitation des données massives et définition de nouveaux usages, modèles d’analyse et de valorisation de celles-ci ; 8. Projet d’innovation en matière de sécurité collective et de protection contre les actions malveillantes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Trois exemples de projets lauréats du concours mondial d’innovation
 
@@ -835,7 +802,6 @@ En janvier 2019, Bpifrance a annoncé le lancement d’un « plan deep tech », 
 [^89]: 89 Cédric Villani, Donner un sens à l’intelligence artificielle, La Documentation française, mars 2018. 90 Jacques Lewiner, Ronan Stephan, Stéphane Distinguin, Julien Dubertret, Les aides à l’innovation, La Documentation française, mars 2018. 91 François Jamet, Le transfert de technologie aux start-ups, rapport remis à la ministre de l’enseignement supérieur, de la recherche et de l’innovation, mars 2019.
 
 <!-- p. 49 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 49 -->
 
 La deep tech : de quoi parle-t-on ?
 
@@ -860,7 +826,6 @@ Afin de ne pas fragiliser le bilan de start-ups qui doivent réaliser des invest
 [^92]: 92 Enquête mondiale Wavestone sur les investissements Deep Tech, 2017.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : aides de Bpifrance aux entreprises deep tech
 
@@ -881,7 +846,6 @@ Sur la période 2016-2019, les 15 613 bénéficiaires d’aides à l’innovatio
 [^93]: 93 PhD, pour philosophiae doctor, est le sigle international désignant le doctorat. 94 Sont ici concernées l’ensemble des aides à l’innovation évoquées plus haut, à l’exception notamment des activités de Bpifrance Investissement.
 
 <!-- p. 51 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 51 -->
 
 - 50 % ont aussi bénéficié d’une aide fiscale (crédit impôt recherche ou crédit impôt innovation) ou sociale (dispositif « jeunes entreprises innovantes ») ;
 
@@ -911,7 +875,6 @@ Le montant moyen par bénéficiaire de chacune de ces catégories varie de mani�
 [^95]: 95 Sont ici considérées comme aides régionales toutes les subventions de fonctionnement et d’investissement versées par une région à une entreprise ayant bénéficié d’une aide à l’innovation de Bpifrance sur la période.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t151 pages=52 -->
 - **Titre** : Tableau n° 6 : répartition des bénéficiaires selon le nombre de catégories d’aides cumulées avec les aides de Bpifrance (2016-2019)
@@ -935,7 +898,6 @@ Source : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe Lec
 Les aides fiscales et sociales sont donc les plus sollicitées par des bénéficiaires d’aides de Bpifrance, avec une nette prépondérance du crédit d’impôt recherche (CIR), sollicité par 42 % des opérateurs étudiés.
 
 <!-- p. 53 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 53 -->
 
 ###### Graphique n° 5 : cumul des aides BPI et des aides fiscales et sociales (en nombre de bénéficiaires)
 
@@ -961,7 +923,6 @@ Sur les 717 opérateurs soutenus par l’Ademe sur la période 2016-2019 (dans l
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 a) Les entreprises ou projets ayant bénéficié des seules aides de Bpifrance sur la période
 
@@ -978,7 +939,6 @@ b) Les entreprises et projets qui cumulent les aides de Bpifrance exclusivement 
 Les aides fiscales et sociales représentent 70 % des 7,1 Md€ d’aides dont ont bénéficié les entreprises qui ont cumulé dispositifs fiscaux et aides de Bpifrance. Les aides de Bpifrance à ces opérateurs sont très majoritairement constituées de prêts et avances récupérables, ce qui correspond au financement de projets plutôt matures. De manière générale, la part relativement faible des subventions dans les aides de Bpifrance aux opérateurs qui bénéficient aussi d’aides fiscales ou sociales (éventuellement avec d’autres aides) tend à montrer que ces dernières profitent essentiellement à des projets ou entreprises ayant atteint un stade avancé de maturité.
 
 <!-- p. 55 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 55 -->
 
 c) Le troisième profil concerne les entreprises et projets ayant bénéficié d’aides
 
@@ -997,7 +957,6 @@ La maturité des projets financés par les divers dispositifs de soutien s’app
 Source : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe Nota : pour chaque ligne, le bord gauche de la « boîte » indique la valeur du premier quartile (valeur en-deçà de laquelle se trouve 25 % de l’effectif) de la distribution et le bord droit indique le troisième quartile (valeur au-delà de laquelle se trouve 25 % de l’effectif). La moitié des bénéficiaires sont donc concentrés dans la « boîte ». La médiane (qui sépare l’effectif en deux) est représentée par le trait noir vertical et la moyenne par le point rouge. Les traits horizontaux de part et d’autre des « boîtes » représentent les valeurs inférieures au premier quartile (à gauche) et supérieures au troisième quartile (à droite), à l’exclusion des valeurs considérées comme atypiques, symbolisées par les points. Lecture : la moitié des bénéficiaires de subventions de Bpifrance avaient une ancienneté comprise entre 4 et 12 années au moment du versement. L’ancienneté médiane de ces bénéficiaires est de 3 années au moment du versement et la moyenne de 10 années.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Les interventions de Bpifrance Investissement et l’exonération JEI sont relativement concentrées (comme l’indique la proximité de la médiane et de la moyenne) et concernent des bénéficiaires relativement récents. À l’opposé, les aides régionales et de l’Ademe arrivent généralement plus tard et touchent un public plus varié en termes d’ancienneté.
 
@@ -1039,7 +998,6 @@ Alors que Bpifrance versait des aides à environ 6 500 bénéficiaires chaque an
 [^96]: 96 Les données fiscales (CIR et CII) pour l’année 2020 ne sont pas disponibles au moment de la rédaction du présent rapport, non plus que les données des aides versées par les régions.
 
 <!-- p. 57 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 57 -->
 
 Au total, Bpifrance a distribué 1,44 Md€ d’aides en 2020 contre 1,17 Md€ en 2018 et 2019,
 
@@ -1062,7 +1020,6 @@ Les écarts sont plus marqués à l’échelle départementale. Au sein de la r�
 [^97]: 97 Créations d’entreprises 2019, source Insee. 98 Emploi salarié 2018, source Insee. 99 Produits intérieurs bruts régionaux 2015, Insee. 100 Dépenses de recherche et développement par région en 2017, Insee.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Hors Île-de-France, les aides de Bpifrance sont relativement concentrées sur un nombre réduit de départements urbains : trois départements101 concentrent ainsi le quart (24 %) du montant total des aides versées par Bpifrance hors Île-de-France alors qu’ils ne représentent que 15 % des créations d’entreprises et 11 % de l’emploi salarié.
 
@@ -1077,7 +1034,6 @@ La répartition en nombre de bénéficiaires est proche de celle en montants : a
 [^101]: 101 Rhône (9 %), Isère (8 %) et Bouches-du-Rhône (7 %). 102 Respectivement 38 % et 16 % des aides de Bpifrance. 103 Respectivement 35 % et 14 % des bénéficiaires. 104 Paris (20 %), Hauts-de-Seine (8 %), Rhône (6 %), Bouches-du-Rhône (5 %) et Nord (4 %). 105 Paris (17 %), Hauts-de-Seine (7 %), Rhône (6 %), Bouches-du-Rhône (4 %) et Nord (3 %).
 
 <!-- p. 59 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 59 -->
 
 ###### Carte n° 2 : répartition des bénéficiaires des aides à l’innovation de Bpifrance (2016−2019)
 
@@ -1092,7 +1048,6 @@ Les écarts observés pour les aides de Bpifrance sont accentués lorsque sont c
 [^106]: 106 Pour mémoire, il s’agit de l’ensemble des bénéficiaires d’aides à l’innovation de Bpifrance sur 2016-2019. 107 31 % des créations d’entreprises, 24 % de l’employé salarié, 41 % de la dépense de recherche et développement en France.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 À l’exception de la région francilienne, la répartition régionale des aides publiques examinées est relativement conforme à l’activité économique, hormis pour les régions Auvergne-Rhône-Alpes et Occitanie qui sont nettement plus bénéficiaires que ce que leur poids dans le PIB pourrait laisser escompter.
 
@@ -1105,7 +1060,6 @@ Source : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe et 
 [^108]: 108 Haute-Garonne (12 % des aides hors Île-de-France), Rhône (10 %) et Isère (8 %).
 
 <!-- p. 61 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 61 -->
 
 ###### Carte n° 3 : répartition de l’ensemble des aides à l’innovation, en Île-de-France et dans les autres départements (2016-2019)
 
@@ -1122,7 +1076,6 @@ La concentration des aides participe par ailleurs au développement de clusters 
 [^109]: 109 Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Le comité de surveillance du PIA a constaté110 que l’absence de prise en compte d’une dimension territoriale « a conduit à renforcer les effets d’agglomération en concentrant ses fonds sur les territoires les mieux dotés en capital scientifique et technologique » et notamment « renforcé les écarts de potentiel scientifique entre régions au profit de l’Île-de-France » qui accueille sept fois plus de chercheurs que la moyenne des régions et a reçu des montants en faveur de l’excellence scientifique 10 fois supérieurs à la moyenne. Le comité note que « les investissements d’avenir réalisés en région sont concentrés sur les métropoles régionales et ne conduisent pas à aménager leurs territoires. Bien au contraire, ils contribuent dans leur ensemble à accroître les disparités territoriales à l’intérieur des régions selon les mêmes mécanismes que ceux qui sont à l’œuvre au niveau national avec la région Île-de-France. »
 
@@ -1139,7 +1092,6 @@ La répartition territoriale des aides, que les données actuelles ne permettent
 [^110]: 110 Patricia Barbizet, Le programme d’investissements d’avenir, un outil à préserver, une ambition à refonder, La Documentation française, décembre 2019.
 
 <!-- p. 63 -->
-<!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 63 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATION ___________________
 
@@ -1172,7 +1124,6 @@ Alors que les moyens financiers mobilisés pour cette politique publique de sout
 La position de la France dans les baromètres internationaux sur l’innovation s’est améliorée au cours des dernières années, avec des points forts sur la qualité de la recherche, renforcés par le dynamisme de l’écosystème des start-ups. L’évaluation des aides publiques atteste de leur efficacité globale pour stimuler la dépense de recherche et innovation des entreprises mais les effets sur la croissance et l’emploi sont moins nets. Ces résultats et ces performances moyennes dans une Union européenne qui progresse moins vite que les pays les plus innovateurs conduisent à s’interroger sur le ciblage de la politique de soutien à l’innovation, sur le champ des entreprises aidées et l’accompagnement de la croissance des start-ups.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 #### A - Une amélioration relative de la situation française
 
@@ -1191,7 +1142,6 @@ Au sein d’une Union européenne qui a consolidé ses performances en matière 
 [^111]: 111 Le Royaume-Uni avait des résultats supérieurs à la moyenne de l’Union européenne et était positionné parmi les champions de l’innovation jusqu’à sa sortie du classement au sein de l’Union européenne en 2020.
 
 <!-- p. 67 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 67 -->
 
 ###### Graphique n° 10 : position de la France sur l’innovation par rapport à l’UE
 
@@ -1204,7 +1154,6 @@ Dans le classement européen, la position de la France est pénalisée par deux 
 Nonobstant les limites de ces baromètres et des indicateurs retenus, les classements internationaux montrent des progrès indéniables, mais aussi des faiblesses persistantes sur le partenariat public/privé dans la recherche et les retombées économiques de l’innovation (cf. infra).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La position de la France – un peu au-dessus de la moyenne européenne – doit être mise en regard des progrès des pays hors Union européenne : si les performances européennes progressent de près de neuf points depuis 2012, c’est à un rythme moins rapide que celui de ses principaux compétiteurs. La Suisse est en tête des innovateurs au sein de la région européenne et plusieurs pays devancent l’Union européenne : la Corée du sud, le Canada, l’Australie et le Japon, alors que les États-Unis et la Chine sont encore derrière en 2019. Entre 2012 et 2019, les écarts se creusent avec les quatre pays qui devancent l’Union européenne et l’avance sur les États-Unis et surtout la Chine fond. La Chine progresse plus rapidement que l’Union européenne depuis 2012 et elle devrait dépasser les États-Unis dans les prochaines années selon les estimations du dernier baromètre de la Commission européenne.
 
@@ -1219,7 +1168,6 @@ Le dispositif d’évaluation des aides publiques à l’innovation a été renf
 [^112]: 112 « Rapport d’évaluation approfondie PIA Ademe 2010-2019 », Planète publique/ In Extenso Innovation Croissance, juin 2020 (enquête en ligne auprès de 420 entreprises et études de cas).
 
 <!-- p. 69 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 69 -->
 
 L’étude réalisée par Roland Berger sur l’impact des aides de Bpifrance
 
@@ -1242,7 +1190,6 @@ Un sondage réalisé auprès de 1080 entreprises représentatives des structures
 [^113]: 113 Le règlement N°651/2014 de la Commission européenne du 17 juin 2014 autorise certaines catégories d’aides compatibles avec le marché intérieur ou régime général d’exemption par catégorie (RGEC), avec une obligation d’évaluation des régimes « de grande ampleur » pour les aides d’État au-delà du seuil de 150 M€. 114 Plan d’évaluation des aides à la recherche, au développement et à l’innovation, Régime cadre d’aide d’État 40391, Rapport final octobre 2020. 115 Évaluation des aides à l’innovation de Bpifrance, du dispositif des JEI, des aides aux projets de R&D, des IRT et ITE, des Cifre.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t138 pages=70 -->
 - **Titre** : Tableau n° 9 : dispositifs (montants et bénéficiaires) évalués
@@ -1271,7 +1218,6 @@ Si ces aides contribuent à l’effort de R&D, leurs effets sur l’innovation s
 [^116]: 116 Effet établi sur un tiers des bénéficiaires des aides soit les TPE/PME déclarant déjà de la R&D avant l’aide. 117 Les brevets ne caractérisent que très partiellement les activités d’innovation. Le manuel d’Oslo reconnaît que « le manque criant de données quantitatives sur les résultats des innovations de processus d’affaires constitue un obstacle de taille à une bonne compréhension du poids des innovations dans la croissance économique ». L’enquête CIS de l’Insee sur la part des produits innovants dans le chiffre d’affaires a un échantillon de taille trop limité. L’enquête EAP sur le nombre de produits (en les assimilant à des produits nouveaux) pourrait être mobilisée. 118 Ces estimations d’impact ont été réalisées sur 30 à 60 % des TPE/PME bénéficiaires, en excluant les ETI compte tenu de la difficulté d’appariement sur ce segment et quasi exclusivement sur les aides individuelles distribuées par le réseau Bpifrance.
 
 <!-- p. 71 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 71 -->
 
 Ces effets mesurés sur une partie des aides directes et indirectes (JEI) sont convergents avec les évaluations réalisées des crédits d’impôt et des pôles de compétitivité. L’évaluation du CIR par la Cnepi confirme l’effet d’additionnalité avec un effet d’entraînement sur la dépense privée de R&D et une hausse des brevets déposés de 5 % pour les entreprises. L’évaluation du CII119 a montré que l’emploi et le chiffre d’affaires des PME bénéficiaires augmentent plus rapidement, cet écart étant plus significatif à partir de 2016 soit trois ans après le démarrage du dispositif ; les PME bénéficiaires ont plus de probabilité de déposer un brevet et créent plus de nouveaux produits que les autres dans l’industrie.
 
@@ -1282,7 +1228,6 @@ Les évaluations réalisées par l’OCDE apportent des éclairages complémenta
 [^119]: 119 Simon Bunel, Benjamin Hadjibeyli, Évaluation du crédit d’impôt innovation : dynamique des bénéficiaires depuis son introduction, Insee Références, 2019. 120 Commission nationale d’évaluation des politiques d’innovation, Avis sur la politique des pôles de compétitivité, février 2017, et France Stratégie/ANCT, Les pôles de compétitivité : quels résultats depuis 2005 ?, 2020. 121 Il est de 2,5 € supplémentaires de dépenses de R&D pour 1 € de subvention pour les PME et l’appartenance à un pôle conduit à une hausse de 1,5 salarié supplémentaire pour une PME. Ces effets ne se vérifient pas pour les ETI et les grandes entreprises pour lesquelles des effets positifs sur les exportations sont en revanche constatés dans les pôles tournés vers les marchés internationaux et sur le secteur TIC. 122 OCDE, How effective are R&D tax incentives? New evidence from the OECD microBeRD project, STI Policy note, septembre 2020. 123 Un plus faible niveau de fiscalité sur les entreprises est aussi associé à plus d’investissement en R&D bien qu’avec un effet d’entraînement plus faible que les mesures de soutien plus ciblées sur la R&D (0,24).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 L’OCDE conclut à un effet d’entraînement analogue entre les incitations fiscales et les dispositifs publics de soutien direct à la R&D (1,4) et à une complémentarité entre les dispositifs de soutien directs et indirects. Les mesures de soutien direct apparaissent plus adaptées pour développer la recherche, les projets risqués ou ayant des externalités positives importantes alors que les incitations fiscales sont principalement associées à un niveau plus élevé de développement expérimental et pour des projets proches du marché. L’OCDE conclut que le « policy mix » entre incitations fiscales et aides directes n’est pas toujours optimal et que la priorité donnée dans la dernière décennie aux aides indirectes pourrait être reconsidérée dans le contexte actuel, lorsqu’il s’agit d’orienter l’innovation vers des besoins sociétaux plus larges et d’inciter à l’investissement dans la connaissance à l’interface entre la recherche fondamentale et les développements de produits. L’organisation va poursuivre avec les États membres les travaux d’analyse comparée des politiques d’innovation et des différents leviers pour mieux comprendre leurs effets et guider les choix de politique publique.
 
@@ -1295,7 +1240,6 @@ Les impacts macro-économiques des aides aux entreprises sur les finances publiq
 [^124]: 124 Ademe, CNES, ANR, prêts amorçage de Bpifrance avec autres aides FIS, ISI, DPAC…, ONERA. 125 À partir de 43 000€ d’aides régime, notamment pour les filiales de groupes, il y a un effet de substitution partielle à l’investissement en R&D par l’entreprise qui reste très faible au début, au maximum de 10 centimes pour un euro d’aide du régime. Pour les 20 % des montants d’aides les plus élevées au titre du régime (200 000€ en moyenne par an), l’effet de substitution s’accroît entre 20 et 70 centimes par euro d’aide sans toutefois excéder l’euro qui serait le signe d’un effet d’éviction. 126 L’analyse par Bpifrance d’un échantillon de 400 dossiers d’aides individuelles à l’innovation de son réseau sur la période 2015-2019 montre qu’en moyenne 30% du montant de l’aide cible des dépenses lié au soutien à l’innovation sans qu’il s’agisse de dépenses de R&D stricto sensu (études de marché par exemple). 127 Une évaluation avait été réalisée en 2010 qui estimait l’impact du CIR entre 0,5 et 0,6 points de PIB avec un retour pour les finances publiques de 0,2 points de recettes additionnelles (à comparer au coût de 0,3 points de PIB du CIR – environ 6 Md€).
 
 <!-- p. 73 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 73 -->
 
 Les analyses sur le montant efficient des aides, compte tenu du risque de substitution à partir d’un certain seuil, et sur le caractère approprié de chaque instrument doivent être poursuivies. Il manque ainsi une analyse comparée des dispositifs de soutien à l’innovation pour identifier les mécanismes plus ou moins efficaces : l’étude transversale du rapport d’octobre 2020 a bien mesuré l’effet du recours commun aux dispositifs d’aide et au CIR mais n’a pas comparé les différents instruments pour juger des plus pertinents aux différents stades de l’innovation. La comparaison s’est limitée aux effets multiplicateurs sur la dépense privée de R&D et entre le CIR d’une part et les 20 aides évaluées d’autre part sans analyser les différents dispositifs, qui ont des publics et finalités distincts, et leurs interactions.
 
@@ -1312,7 +1256,6 @@ Ce niveau comparativement limité s’explique en partie par la répartition sec
 [^128]: 128 France Stratégie, Les politiques industrielles en France : évolutions et comparaisons internationales, novembre 2020.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : effort de R&D observé dans l’industrie et effort de R&D simulé à part de l’industrie dans l’économie inchangée (2001-2017)
 
@@ -1327,7 +1270,6 @@ Source : GII 2020
 [^129]: 129 Analyse DGE/DGRI dans le RESF pour 2019 et France Stratégie novembre 2020.
 
 <!-- p. 75 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 75 -->
 
 Le niveau des dépenses en innovation hors R&D130, qui recouvrent l’investissement en équipement et machine ou l’acquisition de brevets et licences, donne une image moins favorable de la diffusion des innovations, d’une nouvelle technologie ou des idées : même s’il peut y avoir un effet de classement entre les catégories R&D, la part de ces dépenses apparaît relativement faible en France, notamment par rapport à la Suisse, l’Allemagne et le Royaume-Uni.
 
@@ -1344,7 +1286,6 @@ Source : EIS 2020 – indice par rapport à l’UE à 27 sur la part des salari�
 [^130]: 130 En 2018, les entreprises innovantes consacrent 4 % de leur chiffre d’affaire à l’innovation dont un tiers de ces dépenses sont consacrées à des dépenses hors R&D (source Insee première n° 1811 précitée).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### 2 - Pour certaines entreprises, des difficultés persistantes pour innover
 
@@ -1363,7 +1304,6 @@ Alors que 14 % des entreprises innovantes employant plus de 250 salariés décla
 [^131]: 131 Enquête capacité à innover et stratégie (CIS) – Insee Résultats. 132 Source : Insee, enquête capacité à innover et stratégie 2018.
 
 <!-- p. 77 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 77 -->
 
 ###### Graphique n° 17 : obstacles à l’innovation déclarés importants par les sociétés innovantes, par tranche d’effectif
 
@@ -1385,7 +1325,6 @@ Sur la période 2016-2019, Bpifrance a versé plus de 4,6 Md€ d’aides à l�
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### Des aides concentrées sur les petites entreprises et les huit premières années
 
@@ -1415,7 +1354,6 @@ Plus nombreuses, les petites entreprises bénéficient d’un montant moyen d’
 Nota : les calculs sont réalisés sur la base des 9 885 bénéficiaires dont les effectifs sont connus. Source : Bpifrance
 
 <!-- p. 79 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 79 -->
 
 La moitié des aides versées sur la période 2016-2019 a bénéficié à des entreprises créées depuis moins de huit ans et l’ancienneté d’un quart des entreprises soutenues ne dépassait pas trois ans.
 
@@ -1449,7 +1387,6 @@ Cette concentration des aides sur les entreprises de taille réduite et relative
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### Des aides bénéficiant surtout aux secteurs technologiques
 
@@ -1464,7 +1401,6 @@ Source : Bpifrance et Insee
 La moitié (51 %) du montant total va à neuf sous-secteurs essentiellement tournés vers la recherche et la technologie, regroupant 46 % des bénéficiaires. Les montants d’aide traduisent le constat de la répartition par secteur d’activité sur la période 2016-2019 (graphique n° 20) mais ne résultent pas de priorités d’intervention. Ce n’est en effet que très récemment que les pouvoirs publics ont défini leurs priorités en termes de filières stratégiques. La création d’un volet dirigé du PIA 4 a pour objet de financer ces filières prioritaires.
 
 <!-- p. 81 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 81 -->
 
 <!-- tableau id=p081-t151 pages=81 -->
 - **Titre** : Tableau n° 13 : principaux bénéficiaires par sous-secteurs d’activité (montant d’aides et nombre de bénéficiaires sur la période 2016-2019)
@@ -1494,7 +1430,6 @@ Sous l’impulsion des fonds de Bpifrance notamment133, le marché du capital-ri
 [^133]: 133 Bpifrance était le premier investisseur européen en capital-risque par le nombre d’opérations réalisées entre 2016 et 2018 (avec 55 opérations devant le fonds privé britannique Balderton Capital et ses 40 opérations et le fonds français privé Idinvest totalisant 36 opérations sur la période). En 2019, Bpifrance figure toujours dans le groupe de tête des fonds les plus actifs en Europe et se classe en 3ème position par le nombre de participations à un tour de table lors de séries A et B avec 20 opérations (derrière respectivement Idinvest Partners : 23 opérations et Partech Ventures : 20 opérations), et également 3ème pour les participations à des tours de table au-delà de la série C avec 10 investissements (respectivement derrière Idinvest Partners : 12 opérations et Accel : 11 opérations).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t268 pages=82 -->
 - **Titre** : Tableau n° 14 : continuum de financement des jeunes entreprises
@@ -1513,7 +1448,6 @@ Une étude récente de la Commission européenne montre que la France enregistre
 [^134]: 134 Blablacar, Dataiku, Kariba, OVHCloud, Doctolib, Meero, Contentsquare, Ivalua, Voodoo et Mirakl. 233 licornes se trouvent aux États-Unis en 2020 et 227 en Chine. 135 6 à 7 % mais elle risque d’augmenter en 2020 sous l’effet de la crise sanitaire et économique. 136 23,3 % de 2013 à 2015 et 19,7 % de 2016 à 2018.
 
 <!-- p. 83 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 83 -->
 
 ###### Graphique n° 21 : conditions-cadres des entreprises en forte croissance en France
 
@@ -1526,7 +1460,6 @@ La faiblesse du financement en France sur le late stage et les phases de croissa
 [^137]: 137 En 2020, 50% des montants investis l’ont été hors Île-de-France. 138 Le principal fonds late stage européen est britannique, administré par la société Index Ventures avec un montant total collecté d’1 Md€ quand le fonds français privé affichant la taille la plus importante, géré par Partech Ventures, présente un montant collecté de 400 M€. 139 Le baromètre E&Y 2020 du capital risque en France montre ainsi que les opérations supérieures à 50 M€, qui correspondent au segment late stage, représentent en France 2,44 Md€ en 2020 contre 749 M€ en 2018 et 9 opérations de plus de 100 M€ ont même été réalisées en 2020 pour 1,68 Md€. Avec 620 opérations de capital-risque au total représentant 5,39 Md€ en 2020, la France passe devant l’Allemagne (372 opérations pour 5,4 Md€, dont 8 opérations de plus de 100 M€ pour un montant cumulé de 1,4 Md€) et comble une partie du retard avec le Royaume-Uni (1136 opérations pour 12,71 Md€, dont 22 opérations de plus de 100 M€ pour un montant cumulé de 4,52 Md€).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Surtout, le capital-risque européen demeure sensiblement moins développé que le capital-risque américain140 à tous les niveaux, depuis l’incubation jusqu’à la phase de croissance, et plus particulièrement sur ce segment du late stage, avec des montants médians significativement plus élevés outre-Atlantique et des opérations beaucoup plus nombreuses. Les jeunes pousses innovantes sont alors tentées, à des phases clef de leur croissance, de se tourner vers des financements hors Union européenne, ce qui présente des risques de souveraineté ou fait perdre des retombées économiques après des investissements publics parfois importants sur la recherche et le développement.
 
@@ -1543,7 +1476,6 @@ Alors que la collaboration entre les PME innovantes est plutôt supérieure à l
 [^140]: 140 Les start-ups américaines ont en effet bénéficié, en 2018, de 7 fois plus de capitaux investis par le capital-risque que les start-ups européennes.
 
 <!-- p. 85 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 85 -->
 
 <!-- tableau id=p085-t138 pages=85 -->
 - **Titre** : Tableau n° 15 : indicateurs de synergie public/privé sur l’innovation
@@ -1573,7 +1505,6 @@ C’est au travers de projets concrets d’innovation que l’impulsion au parte
 [^141]: 141 Par exemple, l’échelle de TRL n’est pas évaluée de la même façon entre le secteur de la recherche publique et les entreprises.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Les Grands Défis : une tentative de vision intégrée de l’innovation
 
@@ -1592,7 +1523,6 @@ La mise en œuvre s’appuie sur les IRT SystemX (Paris-Saclay) et de Toulouse e
 La démarche, holistique, tirée par un chef de projet ayant une vision transversale et s’appuyant sur un partenariat public-privé fort sans créer de nouvelles structures, est novatrice. Elle s’avère au démarrage assez lourde à mettre en place en s’appuyant sur des conventions multiples et une gestion financière complexe pour de faibles montants pour Bpifrance. Les fonds décaissés sont encore peu importants pour l’ensemble des Grands défis (5,7 M€ à fin 2020 sur les 120 M€ prévus depuis 2018 dont 39,7 M€ engagés) et il est difficile de dresser un bilan de cette démarche mais le pari est intéressant. La méthode a inspiré celle du volet dirigé du PIA 4.
 
 <!-- p. 87 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 87 -->
 
 Un récent rapport de l’association française des entreprises privées (AFEP) sur les enjeux de la recherche privée142 souligne l’intérêt des nombreuses initiatives de partenariat entre recherche publique et entreprises (Instituts Carnot, IRT, ITE, SATT, Cifre…) mais pointe que « ce tissu assez dense de réseaux, chacun avec leurs propres règles, reste peu lisible et surtout complexe, ce qui limite le développement de partenariats nouveaux. » Il appelle à simplifier les réseaux existants en identifiant mieux les pôles majeurs d’expertises mondiaux et à faciliter les partenariats (mandataire unique, standardisation des contrats notamment pour les clauses de propriété intellectuelle). Au Royaume-Uni, les Lambert Toolkit facilitent le transfert d’innovation entre acteurs publics et privés en mettant à disposition des modèles d’accord de collaboration de recherche, de création de consortiums, des guides…L’objectif est d’aider les institutions académiques et leurs partenaires industriels qui souhaitent mettre en place des projets de recherche collaboratifs avec un dispositif simple et opérationnel qui facilite la négociation entre les partenaires, réduit le coût des accords et partage les bonnes pratiques. Diverses démarches sont en cours en France et gagneraient à mettre l’accent sur des outils simples et homogènes. Des « boîtes » à outils des accords de partenariat sont en effet proposées par les instituts Carnot, le réseau Curie, « l’Alliance Aviesan » et depuis octobre 2020 par « l’Alliance PI » de l’Institut national de la propriété industrielle. Un projet de contrat-type pour les biotechnologies produit par le ministère de la recherche en lien avec France Biotech pourrait être étendu à d’autres secteurs en fonction de son impact, notamment sur les délais de négociation. La plateforme « deep tech » en cours de création, incluant des outils pour homogénéiser les pratiques des différents organismes de transfert de technologies (contrats de licences, de prestations…), pourrait être étendue au-delà des segments à forte intensité technologique.
 
@@ -1605,7 +1535,6 @@ Alors que la qualité de son système de recherche est reconnue, les résultats 
 [^142]: 142 AFEP, Les enjeux de la recherche privée : propositions pour conserver un rang mondial, janvier 2021.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### Graphique n° 22 : comparaison sur la propriété intellectuelle
 
@@ -1622,7 +1551,6 @@ L’Asie est en effet devenue un pôle mondial pour l’innovation, au détrimen
 [^143]: 143 https://www.epo.org/about-us/annual-reports-statistics/statistics/2020/patenting-trends_fr.html, mars 2021
 
 <!-- p. 89 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 89 -->
 
 Plusieurs mesures ont été mises en œuvre pour protéger les innovations françaises : ainsi, la loi PACTE du 22 mai 2019 a contribué à renforcer l’arsenal juridique à la disposition des entreprises.
 
@@ -1653,7 +1581,6 @@ Pour autant, le coût de la protection offerte par la propriété intellectuelle
 [^144]: 144 Les PME de moins de 1 000 salariés, les personnes physiques et les organismes à but non lucratif (OBNL) de l’enseignement ou de la recherche bénéficient de 50 % de réduction sur les taxes de l’INPI, soit 318 € pour le dépôt et la délivrance d’un brevet qu’il convient néanmoins de comparer au coût de sa rédaction par le conseil en propriété industrielle évaluée, selon la complexité du brevet, entre 5 000 et 10 000 €. 145 Convention du 2 septembre 2010 entre l'État, l'Agence nationale de la recherche et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « France Brevets »). 146 Mobilité (véhicule connecté et véhicule autonome), batteries pour véhicules électriques et hybrides (batteries liquides ou solides), numérique (infrastructures informatiques et plate-forme de services), banque (infrastructures et services bancaires), santé (dispositifs médicaux et diagnostics). 147 Cour des comptes, La lutte contre les contrefaçons, une organisation et des outils pour mieux protéger les consommateurs et les droits de propriété industrielle, communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, février 2020.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 L’entrée en vigueur très prochaine du brevet unitaire européen devrait constituer une avancée décisive : titre unique valable sur l’ensemble du territoire de l’Union européenne, avec des redevances annuelles de maintien très réduites, il sera accompagné d’une juridiction unifiée, commune aux États membres du brevet unitaire. La Commission européenne a présenté, le 25 novembre 2020, son « plan d’action en faveur de la propriété intellectuelle afin de soutenir la reprise et la résilience dans l’Union européenne »148 qui vise à développer une stratégie européenne globale de promotion de l’utilisation de la PI pour protéger et accompagner l’innovation et met en particulier l’accent sur deux points :
 
@@ -1672,7 +1599,6 @@ Dans ce contexte où des efforts ont d’ores et déjà été entrepris en Franc
 [^148]: 148 Commission européenne, Exploiter au mieux le potentiel d’innovation de l’Union européenne, un plan d’action en faveur de la propriété intellectuelle afin de soutenir la reprise et la résilience dans l’Union européenne, communication COM (2020) 760 final, 25 novembre 2020.
 
 <!-- p. 91 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 91 -->
 
 #### C - Mieux accompagner les entreprises et projets innovants
 
@@ -1689,7 +1615,6 @@ La difficulté d’accès à l’information des chefs d’entreprise et plus g�
 [^149]: 149 Le site aides-entreprises qui existe depuis janvier 2015 est géré pour le compte de la DGE par CMA France depuis fin 2019. 150 La plate-forme aides-territoires, relevant du ministère de la transition écologique et du ministère de la cohésion des territoires et des relations avec les collectivités, rend visibles les dispositifs d’aides européens, nationaux et locaux (12 000 visiteurs par mois). Un lien a été fait pour mettre en visibilité l’appel projet d’Horizon 2020 « Green Deal ».
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Les collectivités territoriales mènent également des actions de proximité, en particulier les régions, le cas échéant via leurs agences régionales d’innovation ou de développement économique, et les métropoles et intercommunalités. Elles s’appuient non seulement sur une bonne visibilité locale mais aussi sur une capacité à agir sur de nombreuses facteurs non-financiers de l’innovation comme l’aménagement, l’organisation des services publics locaux et l’accompagnement dans les démarches administratives.
 
@@ -1710,7 +1635,6 @@ La part des achats auprès d’entreprises innovantes reste cependant stable et 
 [^151]: 151 Cédric Villani, Donner un sens à l’intelligence artificielle – pour une stratégie nationale et européenne, mars 2018. 152 Mesurés comme la part des dépenses annuelles d’achat réalisées par les ministères ou des établissements publics auprès des entreprises dites innovantes car percevant le CIR, le CII ou ayant le statut de JEI.
 
 <!-- p. 93 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 93 -->
 
 Le décret de décembre 2018 sur les expérimentations n’est réellement connu des acheteurs publics que depuis peu, avec la publication par la direction des affaires juridiques d’un « Guide pratique de l’achat public innovant » en mai 2019. L’enquête de l’OECP confirme que ce dispositif est maintenant bien identifié, par 71,6 % des acheteurs publics interrogés. Il est cependant difficile d’assurer un suivi de sa mise en œuvre effective (qui doit être déclarée par les acheteurs, confrontés à la difficulté d’identifier le caractère innovant) : une centaine de procédures expérimentales ont été recensées en juin 2020154. Plus de 40 % des acheteurs déclarent qu’ils n’y auront pas recours mais seule une part très minoritaire indique que le seuil de 100 000 € n’est pas assez élevé.
 
@@ -1721,7 +1645,6 @@ La DAE a ouvert en décembre 2018 le « guichet unique des achats de l’État �
 [^153]: 153 Étude sur les pratiques des acheteurs en matière d’accès des TPE/PME à la commande publique, d’achats innovants et d’achats durables, Observatoire économique de la commande publique (direction des affaires juridiques des ministères économiques et financiers), juin 2020. 154 La majorité des procédures recensées début 2020 concerne les services (53,6 % du total) et les fournitures (39,3 %). Seulement 7 % portent sur des travaux, ce qui peut s’expliquer à la fois par le plafond de 100 000 € et par les délais de ce type d’achat. 155 L’étude de l’OECP précitée montre que seul un tiers des acheteurs est convaincu que les variantes sont un levier d’accès pour les TPE/PME, ce qui est relativement faible et cette réserve avait également été relevée en 2019.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 En 2020, la préparation du plan achat de l’État et de ses opérateurs, qui porte sur 23 Md€ d’achats, a permis de dresser un diagnostic des marges de progrès pour enclencher une mobilisation plus forte et un changement de culture :
 
@@ -1742,7 +1665,6 @@ Si les normes juridiques ne sont pas un des principaux freins à l’innovation 
 [^156]: 156 La plate-forme numérique pour la gestion d’appels à manifestations d’intérêt des acheteurs de l’État que la DAE souhaite mettre en place, avec un dossier de financement présenté au fonds d’appui à la transformation publique, pourrait apporter une réponse. 157 Parmi les 59 % d’entreprises de plus de 10 salariés qui n’ont pas innové, 87 % ne considèrent pas les réglementations comme un obstacle aux activités d’innovation et 19 % d’entre elles estiment que c’est un obstacle. 158 La législation a initié ou facilité les activités d’innovation de 24 % des sociétés innovantes et, au contraire, a empêché ou freiné ces activités pour 32 % d’entre elles (Insee première n° 1811).
 
 <!-- p. 95 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 95 -->
 
 Un premier appel à projets, lancé en mai 2018 en amont de la loi Pacte159, a conduit à 128 demandes dont 69 de projets de niveau législatif ; 5 ont été retenus pour faire l’objet d’une expérimentation dans la loi160. Un second appel à projets thématique de niveau législatif sur les mobilités a été ouvert de septembre à mi-décembre 2018, piloté plus directement par le ministère des transports (DGITM) avec l’appui du secrétariat de France Expérimentation, pour nourrir la loi d’orientation sur les mobilités (LOM) : 45 dossiers ont été déposés dans ce cadre avec un focus principal sur le développement de lignes de co-voiturage destinées à compléter l’offre de transport collectif.
 
@@ -1755,7 +1677,6 @@ Un nouvel appel à projets de niveau législatif (France Expérimentation « Pac
 [^159]: 159 Le courrier du directeur de cabinet du Premier ministre du 18 juin 2018 (6022/SG) a défini les quatre phases d’instruction des projets : 1) les demandes d’expérimentation font, dans les sept jours suivant leur réception, l’objet d’une première analyse par le secrétariat de France Expérimentation, 2) les demandes non écartées sont transmises aux différents directions d’administration centrale concernées qui disposent d’un délai de deux semaines pour procéder à l’instruction (perspective de développement de nouveaux produits ou services à fort contenu innovant, réalité de la contrainte juridique, opportunité de déroger à la réglementation, possibilité de mettre en place une évaluation quantifiée, 3) au regard de l’instruction opérée par les services concernés, le secrétariat de France Expérimentation formule, dans un délai d’une semaine, un avis qu’il transmet au cabinet du Premier ministre, 4) des réunions interministérielles permettant de sélectionner les projets qui feront l’objet d’une expérimentation. 160 Une expérimentation vise à faciliter la valorisation des déchets d’activités de soins à risques infectieux (DASRI) issus de la chaîne de tri post-désinfection : mise en place au printemps 2019, elle a notamment permis depuis la crise covid de recycler les masques usagés. Une expérimentation qui devait porter sur l’autoconsommation électrique collective a finalement été généralisée par la loi Énergie Climat.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 En dehors des appels à projets, le dispositif manque de visibilité avec deux ou trois demandes par mois sur les évolutions réglementaires, pour lesquelles le guichet est ouvert en continu. Le dispositif répond cependant bien à un besoin des très petites entreprises dans le secteur des services, 37 % des demandeurs dans le cadre d’appel à projets Pacte n’ayant pas de salariés et 71 % moins de 10 salariés. En pratique, le guichet France Expérimentation joue aussi un rôle d’orientation pour valider la possibilité de mener un projet sans modification du cadre juridique : dans 30 % des cas, un courrier de l’administration (« rescrit ») permet ainsi de rassurer le porteur de projet sur la faisabilité juridique avec un contact identifié. Le processus, intéressant pour identifier et lever des freins juridiques, s’avère cependant long avec 7-8 mois pour le vote de la loi et des textes d’application et peu adapté aux projets des start-ups.
 
@@ -1774,7 +1695,6 @@ Les métropoles, collectivités dont le statut a été créé en 2010163 et pré
 [^161]: 161 Article L. 4251-13 du code général des collectivités territoriales. 162 Ibid. 163 Loi n° 2010-1563 du 16 décembre 2010 de réforme des collectivités territoriales. 164 Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles. 165 Article L. 4251-15 du code général des collectivités territoriales.
 
 <!-- p. 97 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 97 -->
 
 L’élaboration du SRDEII de la région Grand Est
 
@@ -1795,7 +1715,6 @@ Les fonds régionaux d’innovation (FRI) sont mis en œuvre par Bpifrance dans 
 [^166]: 166 Article L. 214-2 du code de l’éducation. 167 Ministère de l’enseignement supérieur, de la recherche et de l’innovation, Note flash du SIES n° 5, février 2021. 168 Loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale. 169 Le cadre d’exercice de cette compétence a profondément évolué avec la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. 170 Article L. 6123-4-1 du code du travail.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ainsi que les dotations apportées par la région et les co-financements de l’État. L’instruction des dossiers est réalisée par Bpifrance, qui prend la décision d’accorder une aide en concertation avec la région, par ailleurs associée au suivi des projets et régulièrement informée de la consommation du fonds.
 
@@ -1814,7 +1733,6 @@ Afin de promouvoir une approche stratégique et intégrée de l’innovation dan
 [^171]: 171 L’assemblée délibérante est informée dans le cadre des éventuelles délégations accordées et de la convention conclue avec Bpifrance. 172 Convention du 3 avril 2019 portant avenant n° 2 à la convention du 13 octobre 2010 modifiée entre l'État et Bpifrance relative au programme d'investissements d'avenir. 173 Voir notamment la communication COM(2010) 553 de la Commission européenne du 6 octobre 2010.
 
 <!-- p. 99 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 99 -->
 
 L’objectif porté par la Commission européenne est moins de renforcer les secteurs économiques les plus développés que d’accompagner la diversification de l’activité dans les domaines présentant le plus de potentiels socio-économiques. Les stratégies élaborées par les régions doivent s’inscrire dans le cadre des priorités définies par la Commission européenne dans son programme Europe 2020 pour une croissance intelligente, durable et inclusive.
 
@@ -1831,7 +1749,6 @@ En 2013, le rapport Beylat/Tambourin178 constatait que « le moteur le plus effi
 [^174]: 174 Commissariat général à l’égalité des territoires, Synthèse des stratégies régionales de l’innovation en vue de la spécialisation intelligence des régions françaises, mars 2015. 175 Voir notamment le communiqué de presse du 19 juin 2018 de la Commission européenne. 176 Loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral. 177 L’article L 4251-16 du code général des collectivités territoriales prévoit seulement que le préfet de région approuve le SRDEII et s’assure du respect de la procédure d’élaboration et « de la préservation des intérêts nationaux ». 178 Jean-Luc Beylat, Pierre Tambourin, L’innovation : un enjeu majeur pour la France, La Documentation française, avril 2013. 179 Une nouvelle donne pour l’innovation, dossier de presse du 5 novembre 2013.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Conformément à l’évaluation du programme d’investissements d’avenir remise fin 2019 180 qui recommandait de « renforcer la coordination du PIA avec l’action des conseils régionaux pour en renforcer l’impact territorial » afin notamment de « réconcilier excellence et aménagement du territoire », la gouvernance mise en place dans le cadre du PIA 4 va dans le sens d’une meilleure intégration des régions. Celles-ci ont été associées aux réunions techniques pilotées par le SGPI pour définir les paramètres des aides du PIA 4 régionalisé, même si les décisions relèvent toujours d’un conseil interministériel de l’innovation présidé par le Premier ministre et regroupant 11 ministres. Un représentant de Régions de France siège par ailleurs au sein d’un comité de surveillance de 18 membres, dont le rôle est toutefois consultatif et d’évaluation de l’exécution des investissements d’avenir.
 
@@ -1846,7 +1763,6 @@ Une seconde difficulté réside dans la centralisation de certaines procédures 
 [^180]: 180 Patricia Barbizet, Le programme d’investissements d’avenir, un outil à préserver, une ambition à refonder, La Documentation française, décembre 2019. 181 Convention du 3 avril 2019 portant avenant n° 2 à la convention du 13 octobre 2010 modifiée entre l'État et Bpifrance relative au programme d'investissements d'avenir (action « Renforcement des pôles de compétitivité » et volet « Projets de recherche et développement structurants des pôles de compétitivité »).
 
 <!-- p. 101 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 101 -->
 
 Pour le volet territorial, les PSPC-régions s’adressent à des projets de moindre ampleur financière dans le cadre d’un cofinancement État-régions. La sélection est effectuée conjointement par Bpifrance et la région qui cofinance. Pour la part financée par l’État, la décision est ensuite prise par le Premier ministre sur avis du SGPI après instruction par Bpifrance et validation par un comité interministériel auquel est associé un représentant de Régions de France.
 
@@ -1869,7 +1785,6 @@ Dans le cadre du lancement de « France relance » à l’été 2020, le rôle d
 [^182]: 182 Directive 2011/61/UE sur les gestionnaires de fonds d’investissement alternatifs.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Le renforcement du rôle central de Bpifrance dans la mise en œuvre du PIA 4 tire en partie les conséquences de la réforme des services économiques de l’État en région qui a été accompagnée d’une réduction de leurs effectifs dont la Cour a montré183 qu’elle avait essentiellement concerné les pôles en charge des entreprises, de l’emploi et de l’économie (pôles « 3E »). La question de leur capacité à animer le dialogue avec les réseaux économiques, les filières et les collectivités territoriales est donc clairement posée par la plupart des interlocuteurs rencontrés par la Cour qui s’interrogent sur le rôle et l’intervention des Direccte dans un processus qui leur échappe de plus en plus.
 
@@ -1886,7 +1801,6 @@ La gouvernance mise en place prévoit par ailleurs que les préfets de départem
 [^183]: 183 Cour des comptes, Les services déconcentrés de l’État, rapport public thématique, 2017. 184 Décret n° 2020-1555 du 9 décembre 2020 relatif aux délégations régionales académiques à la recherche et à l'innovation. 185 Circulaire du Premier ministre n° 6220/SG du 23/10/2020.
 
 <!-- p. 103 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 103 -->
 
 Enfin, il est fait appel aux « sous-préfets à la relance », rattachés au préfet de département ou au préfet de région selon les cas, pour veiller « à la mobilisation des différents services de l’État et partenaires locaux [afin de s’assurer] de la bonne exécution du plan ».
 
@@ -1903,7 +1817,6 @@ L’efficacité de la politique de soutien à l’innovation est accrue par une 
 [^186]: 186 Article 6 de la loi n° 2012-1559 du 31 décembre 2012 relative à la création de la Banque publique d'investissement. 187 Deux représentants de l'État ; trois de la région ; un de la direction régionale de la Caisse des dépôts et consignations ; cinq représentants des organisations syndicales de salariés les plus représentatives au plan national et interprofessionnel et trois représentants des organisations professionnelles d'employeurs et de travailleurs indépendants représentatives au plan national ; quatre membres du conseil économique, social et environnemental régional choisis pour représenter les entreprises, les acteurs de l'économie sociale et solidaire et les établissements d'enseignement supérieur ; un représentant de la chambre de commerce et d'industrie de région ; un représentant de la chambre des métiers et de l'artisanat de région ; quatre personnalités choisies par le président du comité régional d'orientation en raison de leur compétence dans les domaines du financement, de l'innovation, de l'énergie, des activités industrielles ou activités de services, de l'économie sociale et solidaire, de l'environnement et de la politique de la ville et, dans les régions concernées, du développement économique transfrontalier, en veillant à la bonne représentation des pôles de compétitivité ; un représentant de la délégation régionale de l'Ademe. 188 Loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République. 189 Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 #### A - Mieux articuler la politique française avec les aides européennes
 
@@ -1918,7 +1831,6 @@ L’accompagnement des entreprises vers les dispositifs européens implique d’
 [^190]: 190 Le programme-cadre Horizon Europe est fondé sur quatre piliers : l'excellence scientifique ; les problématiques mondiales et la compétitivité industrielle européenne ; l'Europe innovante ; élargir la participation et renforcer l'espace européen de la recherche. 191 Les entreprises sélectionnées ont le choix entre une subvention jusqu’à 2,5 M€ et couvrant les dépenses de R&D, ou un « financement mixte », combinant une subvention à une prise de participation, pouvant aller jusqu’à 15 M€. Un volet « Transition » est également prévu pour aider les projets de recherche lauréats du Pathfinder et de l’ERC les plus prometteurs à s’engager dans l’accélérateur de manière fluide. 192 Bpifrance est aussi acteur du réseau EEN (réseau Entreprises Europe) en Île-de-France, outil européen dédié à l’innovation et l’internationalisation des PME françaises : présents dans 60 pays, les conseillers de ce réseau apportent aux entreprises un service de conseil en droit européen et d'aide au développement de projets.
 
 <!-- p. 105 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 105 -->
 
 Une meilleure articulation entre les programmes européens et les dispositifs nationaux est également nécessaire pour simplifier les procédures et accroître la lisibilité des soutiens pour les entreprises. La convergence des modalités d’intervention entre l’EIC et le dispositif français offre des opportunités : l’intervention conjointe en subvention et fonds propres de l’EIC s’apparente aux modalités d’action de Bpifrance ; des gestionnaires de programme seront nommés par la Commission européenne pour une période pouvant aller jusqu’à quatre ans sur un modèle proche des directeurs de programme des Grands défis. Un programme « plug-in EIC » (passerelle), expérimenté à partir du second semestre 2021, permettra la labélisation de programmes nationaux de RDI afin de donner aux entreprises accompagnées par l’opérateur national un accès facilité à l’Accélérateur EIC : quatre programmes Bpifrance ont été proposés à la Commission européenne, French Tech Seed, les aides du plan deep tech, le concours I-Nov et le concours I-lab. Cette démarche – qui permet de mieux articuler les actions nationales et européennes en simplifiant l’accès aux entreprises – doit être étendue, notamment pour l’investissement conjoint en fonds propres par l’EIC et Bpifrance afin d’éviter les doubles procédures de due diligence pour les start-ups.
 
@@ -1929,7 +1841,6 @@ Un chantier sur l'accompagnement des entreprises labellisées « seal of excelle
 [^193]: 193 Les programmes européens bénéficient aussi aux pays associés non membres de l’Union européenne qui ont signé un accord sur la base duquel ils participent financièrement au budget d'Horizon 2020. 14 États sont ainsi associés : Albanie, Bosnie-Herzégovine, Îles Féroé, Ancienne république Yougoslave de Macédoine, Islande, Israël, Moldavie, Monténégro, Norvège, Serbie, Suisse, Tunisie, Turquie, Ukraine.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### 2 - Renforcer les écosystèmes d’innovation pour atteindre la taille critique
 
@@ -1948,7 +1859,6 @@ Ces communautés devaient initialement devenir indépendantes financièrement au
 Les communautés de l’EIT ne sont pas toutes au même stade de maturité et n’ont pas encore atteint l’autonomie visée initialement mais il est étonnant que la dimension européenne ne soit pas davantage présente dans les stratégies d’évolution des pôles et écosystèmes nationaux. Si le rapprochement des pôles de compétitivité est affiché comme un des objectifs de la phase IV lancée en 2019, force est de constater que ces articulations restent encore peu importantes. Le bilan intermédiaire produit par l'association française des pôles de compétitivité montre toutefois une progression de 37% des projets européens accompagnés entre 2019 et 2020 par les 30 pôles français répondants (de 281 projets à 385 projets).
 
 <!-- p. 107 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 107 -->
 
 Il conviendrait de définir une stratégie des partenariats de niveau européen en priorisant les thématiques et filières où la recherche et les entreprises françaises ont le plus d’enjeux et d’intérêt à agir au niveau transnational. Cette stratégie devrait être définie conjointement par la DGE et la DGRI, en s’appuyant sur les compétences de l’association des pôles de compétitivité, le réseau des SATT et les IRT/ITE.
 
@@ -1965,7 +1875,6 @@ Les coopérations en matière d’innovation se développent sur la base de prog
 [^194]: 194 La signature conjointe par 23 États-membres, le 17 décembre 2020, d'un manifeste pour le développement d'une chaîne de valeur de l'hydrogène marque le démarrage d’un nouveau Projet important d'intérêt européen commun (PIIEC) qui sera mis en œuvre sur l'année 2021.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 La France est un des membres fondateurs du réseau inter-gouvernemental Eureka, qui rassemble désormais plus de 45 pays en Europe et dans le monde. Ce réseau, piloté par le secrétariat Eureka basé à Bruxelles, a pour objectif d’accompagner et de financer les projets de R&D collaboratifs des PME, laboratoires de recherche et grandes entreprises, via plusieurs instruments (Eureka Network Projects, Eurostars, Eureka Clusters, Invest Horizon…). Le programme Eurostars est le seul dans lequel la Commission européenne intervient pour apporter un abondement aux aides à l’innovation des États membres. Ce programme est destiné à soutenir tout particulièrement les PME innovantes à fort potentiel de croissance (consacrant au moins 10 % de leur chiffre d’affaires ou de leur effectif à la R&D), engagées dans des projets collaboratifs proches du marché195.
 
@@ -1976,7 +1885,6 @@ Les partenariats institutionnels dans le cadre d’Horizon Europe porteront, com
 [^195]: 195 Sur la période 2007-2013, Eurostars était financé conjointement par les États membres (300 M€) et la Commission européenne (100 M€). « Eurostars-2 » sur la période 2014-2020, dans le cadre d’Horizon 2020, avait un budget de 1,14 Md€, financé conjointement par les États membres (850 M€) et par la Commission européenne (287 M€). Eurostar 3 est en cours de négociation pour 2021.
 
 <!-- p. 109 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 109 -->
 
 Bpifrance lance, de façon intégrée à Eureka ou indépendamment, des appels à projets collaboratifs avec Vinnova (Suède), le CDTI (Espagne), Accio (Catalogne) ou encore ZIM (Zentrales Innovationsprogramm Mittlestand, programme de financement des PME en Allemagne). Ces coopérations bilatérales visent à promouvoir les partenariats technologiques entre entreprises françaises et étrangères, chaque agence d’innovation étant responsable du financement de l’innovation pour son entreprise domestique, selon ses propres règles nationales. Elles font l’objet d’actions de promotion via des séminaires en ligne, des ateliers thématiques ou des missions d’immersion à l’étranger. De 2015 à 2020, 81 projets ont ainsi été sélectionnés pour un total d’aides de 10,6 M€196, essentiellement dans les secteurs santé, transport, télécommunications, numérique et électronique. Ces appels à projets communs avec des agences à l’innovation mériteraient d’être poursuivis et intégrés dans une stratégie identifiant les cibles prioritaires (secteurs, type de projet ou d’entreprise, pays partenaires) et permettant de prévoir les co-financements et l’articulation avec les programmes nationaux.
 
@@ -1987,7 +1895,6 @@ Source : Bpifrance
 [^196]: 196 Montants moyens par pays très variables, de 640 000 € pour le Japon et près de 500 000 € pour la Corée du Sud à des montants autour de 200 000 € (Singapour, Luxembourg, Espagne, Catalogne, 180 k€ pour l’Allemagne) ou moins (Canada, Chine, Inde…).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -2004,7 +1911,6 @@ Accroître l’impact de la politique de soutien à l’innovation implique de r
 Le nombre des dispositifs de soutien reflète la diversité des situations et la complexité des phénomènes d’innovation mais la capacité des entreprises à les mobiliser dépend fortement de leur taille et des moyens qu’elles peuvent y consacrer. La communication des opérateurs publics sur leurs dispositifs ne suffit pas à répondre aux difficultés d’accès à l’information des PME. Les partenariats devraient être développés avec des réseaux de proximité (experts comptables, clubs d’entreprises, établissements bancaires…) afin de mieux diffuser l’information auprès des entreprises. L’accès à la commande publique, en offrant des débouchés aux entreprises innovantes, est un levier important qui nécessite une impulsion de haut niveau, un suivi régulier et un accompagnement des acheteurs publics. Enfin, la simplification des normes juridiques peut lever des freins aux projets innovants en donnant une impulsion nouvelle à France expérimentation.
 
 <!-- p. 111 -->
-<!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 111 -->
 
 Les régions exercent des compétences importantes en matière d’innovation, de développement économique, mais aussi de recherche, d’enseignement supérieur et de formation professionnelle. Elles collaborent étroitement avec Bpifrance, en particulier dans le cadre des fonds régionaux d’innovation, et leur action s’inscrit désormais dans des stratégies régionales de spécialisation intelligence coordonnées à l’échelle européenne.
 
@@ -2027,7 +1933,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 \6. pérenniser les modalités de coordination entre l’État et les collectivités territoriales apparues les plus efficaces lors de la mise en œuvre du PIA 4, du plan d’urgence et du plan de relance (SGPI, DGE) ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 \7. poursuivre la simplification des procédures pour les entreprises bénéficiaires d’aides européennes en s’appuyant sur des programmes labellisés des opérateurs nationaux et en appliquant le principe du « dites-le nous une fois » (SGAE, DGE, DGRI) ;
 
@@ -2056,7 +1961,6 @@ Ademe .............. Agence pour le développement et la maîtrise de l’énerg
 <!-- /sommaire -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : échanges de courriers
 
@@ -2120,7 +2024,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 <!-- tableau id=p122-t138 pages=122 -->
 - **Titre** : Ministère de l’enseignement supérieur, de la recherche et de l’innovation
@@ -2215,7 +2118,6 @@ Isabelle Sannie Économiste, chargée de l’évaluation ex post, direction exé
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Ami Reza Tofighi Vice-président en charge de l’innovation, CPME Jérôme Normand Économiste, en charge de la commission innovation de la CPME Pierre Burban Secrétaire général de l’U2P Jean-Luc Beylat Président du pôle de compétitivité Systematic Paris–Région et de l’Association française des pôles de compétitivité Caroline Dreyer Présidente du réseau des sociétés d’accélération du transfert de technologies, présidente de la SATT Conectus Pierre Dufresne Président de la SATT Toulouse tech transfer, trésorier du réseau des SATT
 
@@ -2260,7 +2162,6 @@ Amélie Maillon Déléguée innovation de Bpifrance Paris Florent Genoux Délég
 Vivien Duthoit Directeur général adjoint, développement économique et attractivité, Carene - Saint-Nazaire agglomération Ségolène Hus Responsable de développement à l’agence régionale de développement économique des Pays-de-la-Loire, Solutions&co Valéry Ferber Directeur environnement et innovation de Charier TP et vice-président du cluster Novabuild Steven Peltier Directeur de Cadréan entreprises Anthony Perez Associé, Livli Alexandre Chopin Responsable pôle innovation, Livli
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : classements internationaux sur l’innovation
 
@@ -2301,7 +2202,6 @@ ANNEXES
 Source : EIS 2020 – Indice par rapport à la moyenne de l’Union européenne à 27
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : évaluation des politiques d’aide à l’innovation
 
@@ -2350,7 +2250,6 @@ ANNEXES
 Ces limites sont clairement identifiées dans le rapport remis à la Commission européenne en octobre 2020, concluant à la nécessité de poursuivre et renouveler régulièrement les travaux d’évaluation.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : de l’ANVAR à Bpifrance
 
@@ -2383,7 +2282,6 @@ Nota : la moyenne est calculée sur l’ensemble des bénéficiaires sur la pér
 Cette dynamique est relativement symétrique à l’évolution des montants versés en fonction de l’ancienneté des bénéficiaires, qui progressent fortement sur les premières années et diminuent à partir de trois ans d’ancienneté.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ###### Graphique n° 27 : décomposition du montant des aides versées aux bénéficiaires dont l’ancienneté est inférieure ou égale à 10 ans (2016-2019)
 
@@ -2414,6 +2312,5 @@ Source : Bpifrance Nota : les calculs sont réalisés sur la base des 9 885 bén
 Tandis que les subventions, accordées notamment dans le cadre des programmes collaboratifs, bénéficient beaucoup à des structures importantes intégrées dans des consortiums, la moitié (50 %) des avances récupérables a bénéficié à des opérateurs employant moins de 50 salariés et la moitié (51 %) des prêts a été accordée à des structures de moins de 20 salariés.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ##### Annexe n° 7 : répartition régionale des aides à l’innovation (2016-2019)

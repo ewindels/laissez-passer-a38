@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -151,7 +150,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Plan d'urgence face à la crise sanitaire
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan d'urgence face à la crise sanitaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -166,7 +164,6 @@ Crée en 2020 pour être le vecteur budgétaire central de réponse à la crise 
 - les crédits exceptionnels destinés au soutien en fonds propres, quasi fonds propres et titres de créances des entreprises (P358), dotés de 4,1 Md€ au total sur l’année, solde résultant de 11,7 Md€ au titre des reports de crédits 2020 et de deux annulations de crédits à hauteur de 7,2 Md€ dans le cadre du décret d’avance du 19 mai 2021 et de 0,4 Md€ en LFR de fin de gestion. L’État, à travers l’Agence des Participations de l’État, a pleinement joué son rôle d’actionnaire de long terme en assurant aux entreprises les capitaux dont elles avaient besoin pour améliorer leur situation bilancielle et sécuriser leur capital face aux prises de contrôle inamicales dont elles étaient susceptibles de faire l’objet dans un contexte d’effondrement des valeurs boursières. Ainsi, depuis 2020, 9,0 Md€ ont été décaissés depuis le CAS PFE pour ces opérations de renforcement des participations financières de l’État dont 0,7 Md€ en 2021 au titre de l’augmentation de capital d’Air France-KLM (0,5 Md€), de l’abondement du fonds avenir automobile « FAA2 » (0,1 Md€) et de l’abondement du Fonds France Nucléaire (0,1 Md€) ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Plan d'urgence face à la crise sanitaire Mission 9 -->
 
 - la compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire » (P360) doté de 4,5 Md€ dont 4 Md€ en LFR1 et 0,5 Md€ en LFR2. Face à la poursuite de la crise sanitaire, le Gouvernement a réactivé début 2021 le dispositif d’exonérations et aide au paiement « Covid » au bénéfice des employeurs, travailleurs indépendants et artistes-auteurs (article 9 de la loi de financement de la sécurité sociale pour 2021). Ce dispositif a notamment bénéficié à plus de 497 000 établissements et 248 000 travailleurs indépendants ;
 
@@ -193,7 +190,6 @@ En LFI pour 2022, il a été proposé le maintien de la mission « Plan d’urg
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan d'urgence face à la crise sanitaire Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -242,7 +238,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Plan d'urgence face à la crise sanitaire Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -278,7 +273,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Plan d'urgence face à la crise sanitaire Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -324,7 +318,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 356 : Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -357,7 +350,6 @@ Le dispositif d’activité partielle a poursuivi en 2021 son adaptation pour te
 ##### INDICATEUR 2.3 : Nombre d’heures chômées financées par l’activité partielle
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Objectifs et indicateurs de performance Programme n° 356 15 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -388,7 +380,6 @@ Dans la perspective d'apporter une aide efficace et opérationnelle aux entrepri
 Ainsi, le délai moyen de mise en paiement d'une DI est donc passé de 17 jours avant la crise sanitaire à 13 jours en 2021. L'écart entre le délai moyen de 2020 et celui de 2021 s'explique par le temps de traitement de l'agence comptable qui est repassé à 48h en 2021 contre 24h en 2020.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Contribuer à la pérennité de l'emploi dans les secteurs affectés
 
@@ -447,7 +438,6 @@ Il s'agit du nombre d'heures d'activité partielle ayant fait l'objet de demande
 La donnée est produite par la DGEFP.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Objectifs et indicateurs de performance Programme n° 356 17 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -474,7 +464,6 @@ Au cours de l’année 2021, 829,9 millions d’heures chômées ont été finan
 Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de période d'autorisation pour déposer leur demande d'indemnisation, les résultats présentés sont encore susceptibles d'évoluer.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -517,7 +506,6 @@ Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de p
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Présentation des crédits et des dépenses fiscales Programme n° 356 19 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -550,7 +538,6 @@ Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de p
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p020-t222 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -589,7 +576,6 @@ Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de p
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Présentation des crédits et des dépenses fiscales Programme n° 356 21 -->
 
 <!-- tableau id=p021-t136 pages=21 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -610,7 +596,6 @@ Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de p
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -651,7 +636,6 @@ Plusieurs mouvements réglementaires et législatifs sont également intervenus 
 - l'annulation de 1 412 M€ en autorisations d’engagement et en crédits de paiement dans le cadre de la loi n°1546 de finances rectificative du 1er décembre 2021 afin de tenir compte de la reprise de l’activité économique, plus rapide qu’anticipé, et de la décrue du recours à l’activité partielle de crise.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Justification au premier euro Programme n° 356 23 -->
 
 <!-- tableau id=p023-t164 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -685,12 +669,10 @@ Plusieurs mouvements réglementaires et législatifs sont également intervenus 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Justification au premier euro PLR 2021 -->
 
 Les CP 2022 sur engagements non couverts au 31/12/2021 s'expliquent par la date de mise en paiement de la dernière facture relative à la prime exceptionnelle « permittents » reçue et engagée en fin de gestion 2021, le montant correspondant ayant de fait été décaissé en 2022 (charge à payer 2021 sur 2022).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Justification au premier euro Programme n° 356 25 -->
 
 ### Justification par action
 
@@ -726,7 +708,6 @@ L’activité partielle a ainsi concerné 6,7 millions de salariés en mars 2020
 Dès le mois de juin 2020, le Gouvernement a choisi de recentrer le bénéfice du dispositif sur les entreprises et secteurs les plus en difficulté en instaurant un régime modulé d’activité partielle : le taux d’allocation d’activité partielle de droit commun a été réduit à 60 %, laissant ainsi un reste à charge de 15 % pour les entreprises ; pour les secteurs les plus en difficulté, un taux majoré a été instauré, leur permettant de bénéficier d’un reste à charge nul.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Justification au premier euro PLR 2021 -->
 
 Par ailleurs, à partir du 1er mai 2020, les salariés vulnérables et les salariés contraints de garder leur enfant en raison de la fermeture de l’établissement d’accueil ont été pris en charge par l’activité partielle.
 
@@ -766,7 +747,6 @@ Cette dotation a été complétée en cours de gestion 2021 à hauteur :
 - de 2,62 M€ en autorisations d’engagement et en crédits de paiement de rétablissement de crédits correspondant aux remboursements volontaires d’indemnisations indues.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Justification au premier euro Programme n° 356 27 -->
 
 En complément des crédits ouverts sur le programme 356 et pour faire face à l’aggravation de la situation sanitaire, une dotation de 4 140 M€ en autorisations d’engagement et en crédits de paiement a par ailleurs été mobilisée depuis le programme 364 « Cohésion » de la mission « Plan de relance ».
 
@@ -804,7 +784,6 @@ Aucun crédit n’a été ouvert en LFI 2021 sur ce programme, les dépenses d�
 L’exécution 2021 s’est élevée à 240,7 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p028-t161 pages=28 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Prime exceptionnelle permittents
@@ -838,7 +817,6 @@ L’exécution 2021 a été de 1 308,01 M€ en autorisations d’engagement et
 Cette exécution correspond à un nombre de 470 500 entrées dans le dispositif et environ 270 000 bénéficiaires par mois en moyenne sur la durée de l’aide, pour une aide mensuelle moyenne de 344 €. Elle intègre également les paiements effectués par Pôle emploi au titre des mois de novembre et décembre 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Justification au premier euro Programme n° 356 29 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -862,7 +840,6 @@ Cette exécution correspond à un nombre de 470 500 entrées dans le dispositif
 # PROGRAMME 357 : Fonds de solidarité pour les entreprises à la suite de la crise sanitaire
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -901,7 +878,6 @@ Les conditions d’éligibilité et d’attribution des aides, les montants du d
 Ce décret a été modifié à plusieurs reprises afin d’adapter le dispositif d’aide aux évolutions de la situation économique et sanitaire. Si lors de la mise en place du Fonds de solidarité, la rapidité des paiements a constitué une exigence forte, la prévention de la fraude a bien entendu été une préoccupation constante de la DGFiP. Ainsi, des contrôles du respect par les demandeurs des conditions d’éligibilité ont été mis en place avant le paiement des aides afin d’éviter que des fonds ne soient versés à tort (contrôles a priori). Ces contrôles ont été complétés de contrôles ciblés après le versement des aides (contrôles a posteriori) afin de s’assurer que l’ensemble des critères ouvrant droit à l’aide étaient bien remplis par les bénéficiaires.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Bilan stratégique Programme n° 357 33 -->
 
 Le programme 357 se compose ainsi de plusieurs dispositifs :
 
@@ -930,7 +906,6 @@ En complément des aides du fonds de solidarité et « coûts fixes », certai
 ##### 7. Le décret n° 2021-1295 du 5 octobre 2021 a ouvert le bénéfice du fonds de solidarité aux personnes physiques et morales encadrant des activités sportives en zones de montagne.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Bilan stratégique PLR 2021 -->
 
 \8. L’aide « stocks » prévue par le décret n° 2021-594 du 14 mai 2021 a bénéficié aux entreprises situées dans un territoire ayant fait l’objet d’un confinement en novembre 2020 (métropole et Martinique) et exerçant leur activité principale dans le commerce de détail de l’habillement, de la chaussure, de la maroquinerie et des articles de voyages ou des articles de sports en magasin spécialisé, ou dans le textile, l’habillement et la chaussure sur éventaires et marchés et qui ont bénéficié de l’aide au titre du fonds de solidarité pour le mois de novembre 2020.
 
@@ -959,7 +934,6 @@ L’aide financière accordée au titre du fonds de solidarité a pu s’ajouter
 ##### INDICATEUR 2.3 : Durée du soutien apporté par le fonds de solidarité
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Objectifs et indicateurs de performance Programme n° 357 35 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1007,7 +981,6 @@ Périmètre : l’indicateur mesure le délai entre la date de publication de la
 Modalités de calcul : Nombre de jours séparant les deux dates mentionnées supra.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -1044,7 +1017,6 @@ La mission « Plan d’urgence face à la crise sanitaire » a été créée p
 Le premier texte réglementaire publié pour la mise en œuvre du fonds de solidarité est le décret n° 2020-371 du 30 mars 2020 relatif au fonds de solidarité à destination des entreprises particulièrement touchées par les conséquences économiques, financières et sociales de la propagation de l'épidémie de Covid-19 et des mesures prises pour limiter cette propagation. La première mise en paiement est intervenue le 6 avril 2020. Le délai entre l’adoption des textes réglementaires et le premier versement effectué à une entreprise est de six jours.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Objectifs et indicateurs de performance Programme n° 357 37 -->
 
 #### OBJECTIF 2 – Contribuer à la pérennité des entreprises les plus affectées par la crise sanitaire
 
@@ -1109,7 +1081,6 @@ Périmètre : l’indicateur mesure la durée moyenne de soutien apportée par l
 Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entreprises bénéficiaires de l’aide.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1140,7 +1111,6 @@ A ce titre, plus de 3 000 entreprises pour plus de 2 800 personnes ont fait l
 Sur 2021, il est compté 6 003 521 demandes déposées pour 1 026 000 bénéficiaires. La durée moyenne de soutien s’élève ainsi à 5,85 mois.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Présentation des crédits et des dépenses fiscales Programme n° 357 39 -->
 
 ## Présentation des crédits
 
@@ -1175,7 +1145,6 @@ Sur 2021, il est compté 6 003 521 demandes déposées pour 1 026 000 bénéf
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1220,7 +1189,6 @@ Sur 2021, il est compté 6 003 521 demandes déposées pour 1 026 000 bénéf
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Présentation des crédits et des dépenses fiscales Programme n° 357 41 -->
 
 <!-- tableau id=p041-t185 pages=41 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1261,7 +1229,6 @@ Sur 2021, il est compté 6 003 521 demandes déposées pour 1 026 000 bénéf
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p042-t136 pages=42 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -1310,7 +1277,6 @@ Sur 2021, il est compté 6 003 521 demandes déposées pour 1 026 000 bénéf
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Justification au premier euro Programme n° 357 43 -->
 
 ## Justification au premier euro
 
@@ -1345,7 +1311,6 @@ Sur 2021, il est compté 6 003 521 demandes déposées pour 1 026 000 bénéf
 Un montant de 5,6 Md€ a été ouvert en LFI 2021 par voie d’amendement, afin de tenir compte des nouvelles mesures de restriction d’activité adoptées par le gouvernement à l’automne 2020.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p044-t164 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1379,7 +1344,6 @@ Un montant de 5,6 Md€ a été ouvert en LFI 2021 par voie d’amendement, afi
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Justification au premier euro Programme n° 357 45 -->
 
 ### Justification par action
 
@@ -1418,7 +1382,6 @@ L’exécution 2021 s’est distinguée de l’exécution 2020 à plusieurs titr
 Au titre du plan France Relance, la première LFR pour 2021 a institué un dispositif de soutien aux services publics locaux exploités en régie les plus affectés par la perte de recettes tarifaires. À ce titre, les 200  M€ versés en 2021 ont permis de soutenir directement une grande variété de services de proximité : équipements culturels (cinémas, salles de spectacles), sociaux, sportifs et de loisirs, de transport (parkings, ponts, etc.) ou encore, de soutien à la vie économique locale (marchés, locaux commerciaux, etc.).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p046-t172 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1461,7 +1424,6 @@ Au 31 décembre 2021, exclusion faite du traitement des dernières réclamations
 # PROGRAMME 358 : Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1492,7 +1454,6 @@ Les travaux d’expertise des besoins des entreprises ont été initiés dès le
 Dans ce contexte, une approche « statistique » et systématique a été retenue, sur un périmètre d’entreprises cotées pour lesquelles il était en pratique possible de mettre en œuvre des estimations évolutives dans le temps, au regard notamment des prévisions des analystes financiers et des sociétés comparables. Ces chiffrages ont fait l’objet d’actualisations régulières par l’APE, mais ont eu initialement un caractère conservateur pour permettre, en cas de nécessité, de faire face à tout besoin d’intervention.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Bilan stratégique cadre de la crise sanitaire Programme n° 358 49 -->
 
 C’est ainsi que les mises à jour successives des besoins de recapitalisation ont confirmé dans un premier temps le décalage, sur 2021 et au-delà, de besoins de reconstitution de fonds propres. Ce décalage dans le temps des besoins de recapitalisation s’explique par le fait que les entreprises, notamment les entreprises stratégiques menacées par les conséquences économiques de la crise sanitaire, ont pu bénéficier d’un large éventail de mesures économiques visant à alléger les contraintes de trésorerie, à savoir notamment le recours aux PGE, l’activité partielle ainsi que le report d’échéances fiscales et sociales. Compte tenu de ce constat, le choix a été fait de poursuivre en 2021 les dispositifs de soutien au bénéfice de grandes entreprises stratégiques françaises fragilisées dans le contexte de la crise sanitaire afin d’anticiper d'éventuels besoins de recapitalisation.
 
@@ -1525,7 +1486,6 @@ d) 516,82 M€ ont été versés à l’occasion de la souscription par l’Ét
 e) 105 M€ ont été versés lors de la souscription par l’État au Fonds d’Avenir Automobile 2 intervenue le 18 janvier 2021 à hauteur de 105 M€. Au 31 décembre 2021, un premier appel de fonds est intervenu à hauteur de 31,5 M€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Bilan stratégique PLR 2021 -->
 
 f) 50 M€ ont été versés lors de la souscription par l’État au Fonds France Nucléaire intervenue le 12 octobre 2021 à hauteur de 50 M€. Un premier appel de fonds a donné lieu à un premier décaissement à partir du CAS PFE à hauteur de 10 M€.
 
@@ -1544,7 +1504,6 @@ f) 50 M€ ont été versés lors de la souscription par l’État au Fonds Fra
 ##### INDICATEUR 2.2 : Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres)
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 51 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1590,7 +1549,6 @@ Précision concernant la construction du sous-indicateur n°2 :
 Ratio de Plus-values de cession = (prix de revente ou cession des titres – investissement initial) / investissement initial.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -1635,7 +1593,6 @@ Les opérations de soutien en fonds propres, quasi-fonds propres ou titres de cr
 - Le 14 avril 2021, l’État a souscrit à une augmentation de capital de la société Air France-KLM pour un montant de 593 191 614,84 € (correspondant à 122 560 251 actions au prix unitaire de souscription de 4,84 €). Cette allocation a été confirmée à titre définitif à l’issue des résultats de la centralisation intervenus le 19 avril 2021. La somme de 593 191 614,84 € a été intégralement libérée en numéraire le 22 avril 2021, jour de la livraison des actions allouées. Dans le cadre de cette augmentation de capital, Air France-KLM a émis 213 999 999 actions nouvelles portant la participation directe de l’État à 28,60 %. Cette opération a nécessité un abondement préalable du CAS PFE en recettes à partir des crédits issus du programme 358 à hauteur de 516 821 978,34 €, le solde de recettes nécessaire au financement de l’opération, soit 76 368 636,50 €, ayant été financé à partir du reliquat de recettes versées sur le CAS PFE lors de la souscription de l’État aux OCEANEs d’EDF le 8 septembre 2020 et non consommées.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 53 -->
 
 ##### Concernant EDF :
 
@@ -1662,7 +1619,6 @@ Le fonds de concours a versé à SNCF Réseau 1 645 M€. Ce montant a permis s
 Pour l’ensemble de ces opérations, aucune cession des titres ou OCEANEs n’est intervenue en 2020 ou 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF
 
@@ -1726,7 +1682,6 @@ En règle générale, le résultat de 1 constitue une limite à ne pas dépasser
 Chaque entreprise concernée ne contribuera au calcul de l’indicateur qu’une seule fois au titre de l’année au cours de laquelle a lieu l’intervention.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 55 -->
 
 Modalités d’interprétation de l’indicateur :
 
@@ -1765,7 +1720,6 @@ La crise liée à la Covid-19 a toutefois eu un impact direct sur les activités
 Ces difficultés opérationnelles ont négativement impacté la performance financière d’EDF, avec un effet cumulé de - 1,5 Md€ sur l’EBITDA du Groupe sur la seule année 2020. Cet impact sur l’EBITDA apparaît principalement en lien avec le nucléaire en France (-0,7 Md€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2021 -->
 
 Suite aux difficultés financières du Groupe et de la fragilisation industrielle induite par la crise Covid-19, la notation de son crédit a été abaissée par plusieurs agences de notation. Cette fragilisation de la notation du crédit d’EDF pouvait mettre en péril la capacité du Groupe à lever des financements en dette dans des conditions optimales.
 
@@ -1804,7 +1758,6 @@ Les contreparties assorties à l’aide de l’État sont d’ordre économique 
 - plus spécifiquement concernant Air France, prévoir des réformes structurelles sur la maîtrise des coûts et des efforts de productivité pour l’aligner sur les meilleurs standards internationaux, notamment à travers la négociation de nouveaux accords avec les organisations représentatives du personnel ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 57 -->
 
 - réviser le périmètre du marché domestique avec la réduction des vols régionaux, dès lors qu’il existe une alternative ferroviaire inférieure à 2h30, tout en préservant les correspondances ultramarines et internationales;
 
@@ -1853,7 +1806,6 @@ Les six priorités identifiées consistent pour le groupe public à :
 À noter que cette nouvelle stratégie RSE a été approuvée par le conseil d’administration de SNCF en juin 2021 et fait l’objet d’un suivi en gouvernance.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2021 -->
 
 S’agissant de la réduction des gaz à effet de serre en particulier, le groupe SNCF prépare une déclinaison annuelle et par activités des objectifs cités supra, pour pouvoir engager les différents business units dans leur transformation. Enfin, le groupe SNCF documente l’avancement de sa stratégie RSE dans son rapport annuel 2021.
 
@@ -1874,7 +1826,6 @@ Par ailleurs, le fonds étudie actuellement de nombreuses opportunités d’inve
 - Le 18 janvier 2021, l’État a souscrit à hauteur de 105 000 parts du Fonds d’Avenir Automobile 2 pour un montant total de 105 M€. Il s’agit d’un fonds professionnel spécialisé d’une durée de 15 ans géré par Bpifrance Investissement, ayant pour objet principal d’apporter un soutien en fonds propres aux sous-traitants de la filière automobile ayant subi l’impact de la crise. Il a également vocation à intervenir dans des projets de croissance, d’innovation, de diversification, de consolidation et également dans des fonds de retournement. L’objectif est ainsi d’aider les sous-traitants français à faire face à la crise, et de soutenir l’émergence de futurs leaders à l’échelle européenne ou internationale sur les technologies clés de l’automobile du futur. Afin d’accroître les capacités d’intervention du Fonds, l’État a souhaité y souscrire aux côtés d’autres investisseurs comme
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 59 -->
 
 Bpifrance et des constructeurs automobiles (PSA et Renault). A l’issue d’un premier closing de 330 M€ dans lequel l’État et Bpifrance Participations se sont engagés à hauteur de 180 M€ (respectivement 105 M€ et 75 M€), une seconde tranche de 95 M€ (45 M€ pour l’État et 50 M€ pour Bpifrance Participations) pourra par la suite être activée. Le versement de la tranche initiale d’un montant de 31,5 M€ est intervenu le 5 février 2021. Préalablement à ce versement de 31,5 M€, le CAS « Participations financières de l’État » a bénéficié d’un abondement préalable du programme 358 « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » à hauteur du montant total souscrit, soit 105 M€.
 
@@ -1901,7 +1852,6 @@ Au cours de l’année 2021, comme indiqué au point 2.1, une restauration des f
 - une émission de titres super subordonnés à durée indéterminés (« TSS ») s’apparentant à des quasi-fonds propres résultant de la conversion du prêt d’actionnaire précédemment octroyé par l’État français,
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2021 -->
 
 - une augmentation de capital d’environ 1 Md€, à laquelle l’État Français actionnaire a contribué à hauteur de 593 millions d’euros.
 
@@ -1926,7 +1876,6 @@ L’émission d’obligations à option de conversion et/ou d’échange en acti
 Aucune modification n’est intervenue sur l’exercice 2021.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Présentation des crédits et des dépenses fiscales cadre de la crise sanitaire Programme n° 358 61 -->
 
 ## Présentation des crédits
 
@@ -1961,7 +1910,6 @@ Aucune modification n’est intervenue sur l’exercice 2021.
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2002,7 +1950,6 @@ Aucune modification n’est intervenue sur l’exercice 2021.
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Présentation des crédits et des dépenses fiscales cadre de la crise sanitaire Programme n° 358 63 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2042,7 +1989,6 @@ Aucune modification n’est intervenue sur l’exercice 2021.
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2065,7 +2011,6 @@ Aucune modification n’est intervenue sur l’exercice 2021.
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Justification au premier euro cadre de la crise sanitaire Programme n° 358 65 -->
 
 <!-- tableau id=p065-t164 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2099,7 +2044,6 @@ Aucune modification n’est intervenue sur l’exercice 2021.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2138,7 +2082,6 @@ Chaque versement du programme 358 vers le CAS PFE doit se rapporter à une opér
 Les opérations ainsi visées ont comme objectif de renforcer les ressources des entreprises ou filières présentant un caractère stratégique et jugées vulnérables en raison de la crise sanitaire liée à la Covid-19.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Renforcement exceptionnel des participations financières de l'État dans le Justification au premier euro cadre de la crise sanitaire Programme n° 358 67 -->
 
 C’est ainsi qu’au 31 décembre 2021, 8 975 M€ ont été versés sur le CAS PFE à partir du programme 358 « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » répartis comme suit :
 
@@ -2175,7 +2118,6 @@ f) 50 M€ ont été versés le 19 octobre 2021 lors de la souscription de l’
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Justification au premier euro PLR 2021 -->
 
 Le solde de crédits disponibles sur le programme 358 au 31/12/2021 et reportés sur la gestion 2022 s’élève à 3 395,17 M€ :
 
@@ -2202,7 +2144,6 @@ Pour le Fonds d’Avenir Automobile n°2, un appel de Fonds est intervenu à hau
 # PROGRAMME 360 : Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2229,7 +2170,6 @@ Pour compenser le coût de ce dispositif, le programme 360 a été créé par la
 Des indicateurs de performance ont été instaurés afin de suivre l’accès des employeurs au dispositif et le soutien de l’activité dans les autres secteurs affectés.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Bilan stratégique Programme n° 360 71 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2248,7 +2188,6 @@ Des indicateurs de performance ont été instaurés afin de suivre l’accès de
 ##### INDICATEUR 2.4 : Niveau moyen de l'aide au paiement de cotisations et contributions sociales
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2283,7 +2222,6 @@ Sur l’ensemble des années 2020 et 2021 (données arrêtées à fin février 2
 Par ailleurs, le ratio sur 2020 a évolué depuis la publication du rapport annuel de performance 2020 annexé au projet de loi de règlement du budget et d'approbation des comptes de l'année 2020. En effet, les entreprises et travailleurs indépendants ont pu continuer à déposer des demandes d’exonérations et d’aide au paiement au titre d’une période sur 2020 au cours de l’année 2021, les employeurs disposant d’un délai de trois ans afin d’effectuer ou de rectifier la déclaration.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Objectifs et indicateurs de performance Programme n° 360 73 -->
 
 Toutefois, les dispositifs LFR 3, LFSS 2021 et LFR 2021 étant applicables uniquement au titre de certaines périodes de 2020 et 2021, le montant de l’aide au paiement ne se rattache pas à l’ensemble des périodes d’emploi de ces deux années. Ces périodes d’éligibilité diffèrent du moment de perception de l’aide. Les deux tiers du montant total de l’aide au paiement au titre des périodes d’emploi de février à mai 2020 pour les employeurs relevant des secteurs dits « S1 » et « S1 bis » et de février à avril 2020 pour les employeurs relevant des secteurs dits «  S2 » ont ainsi été déclarés par les employeurs sur la période d’emploi de septembre 2020 (1 360 M€).
 
@@ -2322,7 +2260,6 @@ Mode de calcul :  Les données issues des remontées de l’Acoss corresponden
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -2377,7 +2314,6 @@ En l'absence de données sur l'ensemble des années 2021 et 2021, l'indicateur n
 Pour bénéficier du dispositif d’exonération, l’activité principale des employeurs et des travailleurs indépendants doit relever de l’un des secteurs d’activité éligibles. Le critère d’activité est apprécié au niveau de l’entreprise. Ainsi, si un établissement d'une entreprise relève de l’un des secteurs éligibles, l’ensemble des établissements bénéficie du dispositif, y compris ceux dont l’activité principale ne correspond pas à une activité éligible. Par dérogation, si l'activité principale de l'entreprise ne relève pas des secteurs éligibles aux dispositifs d'exonération, ces dispositifs peuvent néanmoins être appliqués au titre des salariés d'un établissement dont l'activité principale est éligible.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Objectifs et indicateurs de performance Programme n° 360 75 -->
 
 497 816 entreprises ont déclaré l’exonération et/ou l’aide au paiement en 2021. Le nombre d’entreprises ayant déclaré représentait  23 % du nombre total d’établissements tous secteurs confondus en 2020 et 16 % en 2021, l’objectif étant de cibler les secteurs les plus touchés par la crise sanitaire et les TPE/PME qui sont les plus susceptibles de rencontrer des difficultés à faire face à leurs échéances sociales en période de crise. Ce ratio d’établissements bénéficiaires atteste d’une bonne appropriation des dispositifs par les employeurs concernés.
 
@@ -2402,12 +2338,10 @@ Les employeurs étant éligibles à la fois au dispositif d’exonération et au
 Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des années 2020 et 2021 est de 5,58  %. Ce taux est égal au rapport entre le montant de l’aide au paiement déclaré en 2020 et 2021 et la masse salariale des employeurs ayant déclaré cette aide sur l’ensemble des années 2020 et 2021. Or, le montant déclaré correspond à l’application des dispositifs votés en LFR 3 et LFSS 2021 ouvrant droit à une aide au paiement de 20  % pour les périodes d’emploi de février à mai 2020 et de septembre 2020 à avril 2021 pour les employeurs relevant des secteurs dits « S1 », « S1 bis » et « S2 », ainsi que pour des périodes d’emploi ultérieures pour les employeurs dont l’interdiction d’accueil du public a été prolongée, et à l’application du dispositif voté en LFR 2021 correspond à une aide au paiement de 15 % de la masse salariale sur les périodes d’emploi éligibles. Ainsi, le niveau moyen de l’aide au paiement dépend des périodes d’emploi éligibles.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Objectifs et indicateurs de performance PLR 2021 -->
 
 Pour le dispositif LFR 3 pour 2020, le taux moyen indiqué ici correspond environ à un tiers du taux d’aide au paiement dont bénéficient les employeurs, ce qui est cohérent avec le fait que les périodes d’emploi éligibles correspondent pour la majorité des secteurs à 4 mois, soit un tiers de l’année.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Compensation à la sécurité sociale des allègements de prélèvements pour Présentation des crédits et des dépenses fiscales les entreprises les plus touchées par la crise sanitaire Programme n° 360 77 -->
 
 ## Présentation des crédits
 
@@ -2442,7 +2376,6 @@ Pour le dispositif LFR 3 pour 2020, le taux moyen indiqué ici correspond enviro
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2483,7 +2416,6 @@ Pour le dispositif LFR 3 pour 2020, le taux moyen indiqué ici correspond enviro
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Compensation à la sécurité sociale des allègements de prélèvements pour Présentation des crédits et des dépenses fiscales les entreprises les plus touchées par la crise sanitaire Programme n° 360 79 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2506,7 +2438,6 @@ Pour le dispositif LFR 3 pour 2020, le taux moyen indiqué ici correspond enviro
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2533,7 +2464,6 @@ Pour le dispositif LFR 3 pour 2020, le taux moyen indiqué ici correspond enviro
 Le programme 360 n’a pas été abondé par la LFI 2021 mais par la LFR1, à hauteur de 4,0  Md€. Une enveloppe supplémentaire de 0,5 Md€ a été votée en LFR 2 pour tenir compte de l’évolution des prévisions à date et de l’application des nouvelles mesures liées à la quatrième vague de la crise sanitaire. Ces derniers crédits n’ont pu être consommés en 2021 en raison du décalage dans l’application des mesures relatives aux travailleurs indépendants et artistes auteurs dont les déclarations seront transmises au deuxième trimestre de 2022.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Justification au premier euro Programme n° 360 81 -->
 
 <!-- tableau id=p081-t164 pages=81 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2567,7 +2497,6 @@ Le programme 360 n’a pas été abondé par la LFI 2021 mais par la LFR1, à ha
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2601,7 +2530,6 @@ Les modalités de compensation sont distinctes entre l’exonération et la réd
 La compensation s’effectue selon les mêmes modalités que celles applicables aux exonérations ciblées de cotisations et contributions sociales, à savoir, sur le fondement d’une convention. Son champ inclut l’ensemble des parties prenantes (ACOSS, CCMSA, ENIM, Unédic, CADES, FNAL et CNSA). Les reversements à chacun des attributaires sont centralisés et opérés par l’ACOSS.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Justification au premier euro Programme n° 360 83 -->
 
 ##### 2. Versement des crédits dédiés à la compensation du dispositif exceptionnel d’aide au paiement :
 
@@ -2642,7 +2570,6 @@ De même, s’agissant des travailleurs indépendants et des artistes-auteurs, l
 # PROGRAMME 366 : Matériels sanitaires pour faire face à la crise de la Covid-19
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2661,7 +2588,6 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 En 2021, 223,5 millions de masques au total ont été commandés, dont 74 millions pour reconstituer le stock stratégique de l'État au niveau de 120 millions de masques et 149,5 millions pour être distribués aux publics bénéficiaires.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Matériels sanitaires pour faire face à la crise de la covid-19 Présentation des crédits et des dépenses fiscales Programme n° 366 87 -->
 
 ## Présentation des crédits
 
@@ -2700,7 +2626,6 @@ En 2021, 223,5 millions de masques au total ont été commandés, dont 74 mill
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2735,7 +2660,6 @@ En 2021, 223,5 millions de masques au total ont été commandés, dont 74 mill
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Matériels sanitaires pour faire face à la crise de la covid-19 Présentation des crédits et des dépenses fiscales Programme n° 366 89 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2766,7 +2690,6 @@ En 2021, 223,5 millions de masques au total ont été commandés, dont 74 mill
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2811,7 +2734,6 @@ Le programme 366 a été affecté par les mouvements réglementaires suivants :
 - des reports de crédits, hors titre 2, en provenance du programme 134 « Développement des entreprises et régulations » qui se sont élevés à 31 143 264 € en AE et 97 922 616 € en CP et destinés à couvrir le montant des restes à payer (en 2020, le programme 134 portait les crédits relatifs aux achats de masques textiles grand public pour faire face à la crise de la Covid-19).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Matériels sanitaires pour faire face à la crise de la covid-19 Justification au premier euro Programme n° 366 91 -->
 
 <!-- tableau id=p091-t164 pages=91 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2845,7 +2767,6 @@ Le programme 366 a été affecté par les mouvements réglementaires suivants :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2879,7 +2800,6 @@ Au final, le montant des achats de masques a été de 259,93 M€ et un marché
 Les 223,5 millions de masques commandés comprennent 74 millions de masques pour remettre à niveau le stock stratégique de masques et 149,5 millions de masques correspondant au flux de 2021. Ces achats ont permis de répondre aux besoins de l'État "employeur", d'une part, afin d'assurer la protection des agents de l'État dans l’exercice de leurs fonctions et de l'État "protecteur", d'autre part, afin de couvrir les besoins des personnes les plus vulnérables ou pouvant avoir des difficultés à accéder ou acheter des masques, notamment les personnes précaires, les élèves et étudiants boursiers, les résidents d'EHPAD et le monde associatif social.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Matériels sanitaires pour faire face à la crise de la covid-19 Justification au premier euro Programme n° 366 93 -->
 
 <!-- tableau id=p093-t161 pages=93 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Autres matériels

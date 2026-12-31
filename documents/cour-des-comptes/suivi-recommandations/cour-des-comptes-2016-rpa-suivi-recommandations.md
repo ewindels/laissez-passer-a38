@@ -46,7 +46,6 @@ L’examen par la Cour des suites données à ses interventions repose sur l’o
 Cour, en fixant dans le nouvel article L. 143-10-1, introduit dans le code des juridictions financières par la loi de finances rectificative du 29 juillet 2011, des obligations à la charge des destinataires des observations et de la Cour elle-même :
 
 <!-- p. 2 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 - les destinataires des observations définitives de la Cour rendues publiques sont tenus de lui fournir des comptes rendus des suites qu’ils leur ont données ;
 
@@ -85,7 +84,6 @@ Ainsi, le suivi 2015 des recommandations a porté sur 1 792 recommandations.
 Le degré de mise en œuvre des recommandations formulées par la Cour constitue le principal indicateur de performance du programme du budget de l’État (programme 164 – Cour des comptes et autres juridictions financières) relatif aux juridictions financières.
 
 <!-- p. 4 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Cet indicateur synthétique rend compte des suites données par leurs destinataires aux recommandations les plus significatives formulées par la Cour dans ses communications publiées : les rapports publics annuels et thématiques et les rapports sur les finances et les comptes publics prévus par les lois organiques du 1er août 2001 relative aux lois de finances (LOLF) et du 2 août 2005 aux lois de financement de la sécurité sociale (LOLFSS), ainsi que dans ses communications au Parlement, au Premier ministre ou aux ministres (les référés).
 
@@ -106,7 +104,6 @@ L’indicateur de suivi est défini comme la part, dans les recommandations les 
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 151 -->
 
 Après une augmentation significative du nombre de recommandations formulées et suivies par la Cour jusqu’en 2014, ce nombre a baissé en 2015 (1 792 recommandation suivies en 2015, contre 1 924 en 2014). En effet, si les années 2012 et 2013 ont été marquées par un nombre particulièrement élevé de publications, ce qui a eu une forte incidence sur celui des recommandations à suivre en 2014, le nombre de publications a diminué depuis.
 
@@ -125,7 +122,6 @@ Pour la campagne 2015 de suivi des recommandations, la Cour a décidé de mieux 
 Ces deux nouvelles cotations permettent de refléter le plus étroitement possible la réalité du processus de mise en œuvre des recommandations par les administrations concernées et de mieux appréhender le degré de mise en œuvre de chaque recommandation au cours des trois années consécutives de suivi.
 
 <!-- p. 6 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t198 pages=6 -->
 - **Titre** : Tableau n° 22 : cotation des recommandations suivies en 2015
@@ -152,7 +148,6 @@ Si les effets des interventions de la Cour sont généralement progressifs, le s
 Inversement, d’autres recommandations, nécessitant des réformes structurelles, sont plus longues à mettre en œuvre. Deux cas de figure se présentent : certaines recommandations font l’objet d’une mise en œuvre progressive dans le temps, d’autres d’une mise en œuvre incomplète quand leur mise en œuvre n’est que partielle dans son contenu.
 
 <!-- p. 7 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 153 -->
 
 #### 1 - Des recommandations d’amélioration de la gestion souvent rapidement mises en œuvre
 
@@ -171,7 +166,6 @@ Cette recommandation a été totalement suivie. Le décret du 20 mai 2015 a rét
 [^124]: 124 Cour des comptes, Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, Les avoirs bancaires et les contrats d’assurance-vie en déshérence. Juin 2013, 215 p., disponible sur www.ccomptes.fr 125 Cour des comptes, Référé, La gestion de l’École polytechnique. 17 février 2012, 8 p., disponible sur www.ccomptes.fr
 
 <!-- p. 8 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 c) La restructuration du réseau des centres régionaux
 
@@ -190,7 +184,6 @@ Ces recommandations ont été largement appliquées dans la mesure où vingt pr�
 [^126]: 126 Cour des comptes, Rapport public annuel 2014, Tome I, volume 2. Le Centre national de documentation pédagogique et son réseau : un modèle obsolète, une réforme indispensable, p. 47-81. La Documentation française, 417 p, disponible sur www.ccomptes.fr 127 Cour des comptes, Communication à la commission des finances de l’Assemblée nationale : L’organisation du secours en montagne et de la surveillance des plages, novembre 2011, 201 p., disponible sur www.ccomptes.fr
 
 <!-- p. 9 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 155 -->
 
 e) Les frais de gestion des retraites complémentaires des salariés
 
@@ -209,7 +202,6 @@ Le groupement a largement mis en œuvre ces recommandations dans la mesure où s
 [^128]: 128 Cour des comptes, Rapport public thématique : Garantir l’avenir des retraites complémentaires des salariés (AGIRC et ARRCO). La Documentation française, décembre 2014, 188 p., disponible sur www.ccomptes.fr 129 Cour des comptes, Rapport particulier, Groupement d’intérêt économique Dragages-Ports (GIE DP). Exercices 2005 à 2012. Juin 2014, 82 p., disponible sur www.ccomptes.fr
 
 <!-- p. 10 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 g) La réforme du régime de retraite des conseillers membres du
 
@@ -228,7 +220,6 @@ Ainsi, au-delà de l’instantané que donne le calcul d’un taux de mise en œ
 [^130]: 130 Cour des comptes, Rapport public annuel 2015, Tome II. La gestion du Conseil économique, social et environnemental : une volonté de réforme, des efforts à poursuivre, p. 249-264. La Documentation française, février 2015, 435 p., disponible sur www.ccomptes.fr
 
 <!-- p. 11 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 157 -->
 
 Certaines évolutions en cours sont annonciatrices de mesures plus concrètes, d’autres illustrent des mises en œuvre encore incomplètes comme le montrent les sept cas détaillés ci-après.
 
@@ -239,7 +230,6 @@ Quatre des six recommandations contenues dans l’insertion au rapport public an
 [^131]: 131 Cour des comptes, Rapport public annuel 2013. Tome II, Le CNED, un établissement public d’enseignement inadapté à la formation en ligne, p. 419-442. La Documentation française, février 2013, 605 p., disponible sur www.ccomptes.fr
 
 <!-- p. 12 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 b) Le rétablissement du caractère maritime du Mont Saint-Michel :
 
@@ -256,7 +246,6 @@ Par ailleurs, une circulaire du 8 avril 2015 adressée aux préfets de région l
 [^132]: 132 Cour des comptes, Rapport public annuel 2013. Tome I, volume 2. Le rétablissement du caractère maritime du Mont Saint-Michel : un projet mal conduit, p. 253-278. La Documentation française, février 2013, 547 p., disponible sur www.ccomptes.fr 133 Cour des comptes, Rapport public thématique : L’accueil et l’accompagnement des gens du voyage. La Documentation française, octobre 2012, 341 p., disponible sur www.ccomptes.fr 134 La proposition de loi prévoit que, si la commune ou l’établissement public de coopération intercommunale n’a pas pris les mesures nécessaires dans les délais prévus par le calendrier, le représentant de l’État dans le département lui ordonne de consigner les sommes correspondant au montant de ces dépenses. Ces sommes sont restituées au fur et à mesure de l’exécution de ces mesures.
 
 <!-- p. 13 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 159 -->
 
 d) Les impôts et taxes affectés au financement de la sécurité sociale :
 
@@ -273,7 +262,6 @@ En revanche, la plupart des principaux ITAF demeurent répartis entre une plural
 [^135]: 135 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre V : Le financement de la sécurité sociale par l’impôt, p. 135-163. La Documentation française, septembre 2012, 576 p., disponible sur www.ccomptes.fr 136 Branches maladie et vieillesse du régime général, branches maladie des régimes des exploitants et des salariés agricoles, autres régimes d’assurance maladie, régime complémentaire d’assurance vieillesse des exploitants agricole, fonds de financement de la CMU-C, fonds de cessation anticipée d’activité des travailleurs de l’amiante et caisse nationale de solidarité pour l’autonomie (CNSA). 137 Branches famille, maladie et vieillesse du régime général et fonds de solidarité vieillesse (FSV).
 
 <!-- p. 14 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 De surcroît, la répartition des impôts et des taxes continue à connaître des mouvements incessants qui affectent la comparabilité des résultats de leurs affectataires d’une année à l’autre (modification quasi-annuelle de la répartition du droit de consommation sur les tabacs, modalités retenues pour affecter à la branche famille les recettes supplémentaires d’impôt sur le revenu liées à l’abaissement du plafond du quotient familial et pour compenser auprès de cette branche les allègements de cotisations du pacte de responsabilité et de croissance).
 
@@ -292,7 +280,6 @@ Sur la question de l’amélioration de l’organisation de la DGFiP et de la co
 [^138]: 138 Branches maladie et famille du régime général et fonds de financement de la CMU-C. 139 FSV et CNSA. 140 Cour des comptes, Référé, Les services de l’État et la lutte contre la fraude fiscale internationale. 1er août 2013, 15 p., disponible sur www.ccomptes.fr
 
 <!-- p. 15 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 161 -->
 
 #### 3 - Des recommandations qui font l’objet d’un refus de mise en œuvre
 
@@ -313,7 +300,6 @@ Dans sa réponse à la Cour, la direction générale des douanes et droits indir
 [^141]: 141 Cour des comptes, Rapport public annuel 2013. Tome I, volume 1. Le soutien de l’État aux débitants de tabac : des aides injustifiées, p. 583-620. La Documentation française, 657 p., disponible sur www.ccomptes.fr
 
 <!-- p. 16 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 b) L’absence de programmation d’engagements pluriannuels dans le budget de l’État pour le Centre national d’études spatiales (CNES), afin de financer les engagements européens
 
@@ -332,7 +318,6 @@ Dans son rapport public thématique sur les soutiens à la production cinématog
 [^142]: 142 Position réaffirmée par le directeur du budget dans le cadre de la réponse à la contradiction du rapport sur Ariane 6 reçue en août 2015. 143 Cour des comptes, Rapport public thématique : Les soutiens à la production cinématographique et audiovisiuelle : des changements nécessaires. La Documentation française, avril 2014, 273 p., disponible sur www.ccomptes.fr 144 Date à laquelle une nouvelle autorisation de la Commission européenne était nécessaire.
 
 <!-- p. 17 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 163 -->
 
 d) Les liaisons aériennes ministérielles spécifiques
 
@@ -347,7 +332,6 @@ Au stade de sa formulation, dès lors qu’une recommandation vise à réduire l
 [^145]: 145 Cour des comptes, Référé, Le dispositif des liaisons aériennes ministérielles spécifiques au ministère chargé des transports. 22 mars 2012, 8 p., disponible sur www.ccomptes.fr
 
 <!-- p. 18 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 Le suivi annuel permet à la Cour, lorsqu’une recommandation s’y prête, de chiffrer les effets plus ou moins directs de ses interventions antérieures. Dans certains cas, la Cour peut ainsi apprécier les économies potentielles ou effectivement réalisées résultant de la mise en œuvre d’une recommandation qu’elle a formulée. Ces estimations se révèlent difficiles à réaliser et doivent donc être appréciées avec prudence, dans la mesure où un chiffrage fiable suppose souvent un recul de plusieurs années.
 
@@ -362,7 +346,6 @@ En matière hospitalière, la Cour a relevé l’importance des économies qui p
 Le ministère chargé de la santé indique que les campagnes tarifaires 2014 et 2015, dans lesquelles ont été introduites des incitations au développement de la chirurgie ambulatoire, auraient permis de dégager 125 M€ d’économies entre les dépenses de chirurgie constatées sur la période, si l’activité avait été identique, par rapport à celles liées à la campagne 2013, ce qui demeure modeste. Le plan triennal d’économies de l’objectif national de dépenses d’assurance maladie – ONDAM – pour les années 2015-2017146 a rehaussé l’objectif d’augmentation du taux de chirurgie ambulatoire comme le recommandait la Cour (53 % en 2017, contre un objectif antérieur de 50 % en 2016, suivi de 62 % à l’horizon 2020) et y a associé la réalisation d’un montant chiffré d’économies (400 M€ d’ici à 2017), comme la Cour l’avait également préconisé, permises par des regroupements d’unités de soins et des réductions de capacités en hospitalisation complète. Au regard du potentiel qu’offre le développement de la chirurgie ambulatoire, ces mesures conduisent à mobiliser une part encore très partielle des gains d’efficience possibles.
 
 <!-- p. 19 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 165 -->
 
 S’agissant des urgences hospitalières, la Cour a relevé l’importance des passages susceptibles d’être considérés comme relevant en fait d’une consultation en médecine de ville. La réorientation des patients concernés vers des médecins libéraux permettrait une économie potentielle de 500 M€ par an.
 
@@ -375,7 +358,6 @@ La progression des dépenses de soins infirmiers et de masso-kinésithérapie en
 [^146]: 146 Élaboré dans le cadre de la stratégie nationale de santé, ce plan prévoit une diminution du taux d’évolution de l’ONDAM sur la période 2015-2017, il s’articule autour de quatre axes, dont l’un est consacré au « virage ambulatoire et l’adéquation de la prise en charge en établissement de santé ». 147 Médicaments prescrits à l’hôpital et remboursés aux hôpitaux par l’assurance maladie en sus des prestations d’hospitalisation.
 
 <!-- p. 20 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 S’agissant des dépenses de transport de patients à la charge de l’assurance maladie (4,1 Md€ de charges en 2014), tendanciellement très dynamiques, une action ferme sur la prescription, notamment hospitalière, une redéfinition stricte de certaines modalités de prise en charge, un contingentement global de l’offre d’ambulances, de véhicules sanitaires et de taxis conventionnés plus rigoureux, une lutte plus décidée contre les abus et les fraudes et une réorganisation du système de garde permettraient au moins 450 M€ d’économies par an.
 
@@ -384,7 +366,6 @@ Pour ce qui concerne l’insuffisance rénale chronique terminale (3,1 Md€ de 
 En matière de dépenses d’analyses médicales (3,4 Md€ de charges en 2014), la Cour estime qu’une action faisant bénéficier l’assurance maladie de façon beaucoup plus déterminée des gains considérables de productivité du secteur, notamment par un regroupement accru des plateaux techniques, permettrait de dégager rapidement 500 M€ d’économies, également réparties entre les dépenses de ville et les dépenses hospitalières. Cependant, un protocole d’accord sur la biologie médicale conclu entre les syndicats signataires de la convention des directeurs de laboratoires de biologie médicale privée et l’assurance maladie a fixé un objectif d’augmentation de + 0,25 % par an de la dépense remboursée par l’assurance maladie sur la période 2014-2016, ce qui conduit à stabiliser la dépense à un niveau élevé et à prémunir les laboratoires de tout effort réel d’économies.
 
 <!-- p. 21 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 167 -->
 
 Par ailleurs, une gestion directe par l’assurance maladie des tâches de gestion des droits à l’assurance maladie obligatoire de base des fonctionnaires et des étudiants, aujourd’hui assurées dans des conditions de qualité et de coûts insuffisamment rigoureuses par des mutuelles, autoriserait la réalisation d’économies portant sur une part prépondérante des remises de gestion que leur verse l’assurance maladie, soit 270 M€ au total pour l’année 2014.
 
@@ -393,7 +374,6 @@ Les économies ainsi documentées par la Cour illustrent la diversité des levie
 Par ailleurs, un alignement des coûts de gestion des 30 CAF, des 25 CPAM et des 5 URSSAF les moins performantes sur les 30 CAF, 25 CPAM et 5 URSSAF, qui sont les plus efficaces, conduirait à réaliser 390 M€ d’économies par an au total. Les cadrages d’effectifs et de dépenses de gestion administrative fixés par les conventions d’objectifs et de gestion applicables aux branches concernées du régime général pour les années 2013-2014 à 2017 et les objectifs supplémentaires d’économies de frais de gestion fixés par les pouvoirs publics poussent à réduire les écarts de performance entre organismes au sein des branches.
 
 <!-- p. 22 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 #### 2 - La mise en œuvre de certaines recommandations dans le domaine de l’enseignement supérieur a conduit à des économies
 
@@ -410,7 +390,6 @@ Dans un référé de 2013, la Cour recommandait d’analyser les effets d’auba
 [^148]: 148 Cour des comptes, Rapport public annuel 2015, Tome I, volume 1. Le réseau des œuvres universitaires et scolaires : une modernisation indispensable, p. 433-465. La Documentation française, février 2015, 571 p., disponible sur www.ccomptes.fr 149 Dans le cadre des contrôles effectués en 2013 et 2014 sur le CNOUS et sur les CROUS, le taux de recouvrement n’avait pu être appréhendé qu’à travers les rétablissements de crédits effectués sur les budgets des académies, qui correspondent presque uniquement au reversement des bourses. Ces rétablissements de crédits se sont élevés à 7 M€ en 2012 et à 2,2 M€ en 2013. Mais ils ne représentent pas l’intégralité des bourses éventuellement récupérées : si le recouvrement ne se fait pas dans l’année, les montants recouvrés se perdent dans le budget général de l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: LE SUIVI DES RECOMMANDATIONS 169 -->
 
 b) L’amélioration de la gestion de l’office national des forêts (ONF)
 
@@ -421,7 +400,6 @@ Enfin, la cession recommandée par la Cour des participations de l’ONF dans se
 [^150]: 150 L’assurance récolte couvre les aléas climatiques auxquels peuvent être exposés les agriculteurs et constitue une alternative au Fonds national de gestion des risques agricoles (FNGRA), financé en partie par la politique agricole commune (PAC) depuis 2010. Afin d’encourager la souscription de ces contrats, les pouvoirs publics prennent en charge une partie des cotisations d’assurance payées par les exploitants. Dans ce référé de 2013, la Cour a constaté que les taux d’aide correspondants restaient excessifs dans certains secteurs agricoles. Source : Cour des comptes, Référé, L’assurance récolte. 11 avril 2013, 4 p., disponible sur www.ccomptes.fr 151 Cour des comptes, Rapport particulier, Office national des forêts. Exercices 2009 à 2012, juin 2014, 61 p., disponible sur www.ccomptes.fr
 
 <!-- p. 24 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 #### 4 - Les économies permises par l’abandon d’un projet non rentable sur la ligne grande vitesse (LGV) Est
 

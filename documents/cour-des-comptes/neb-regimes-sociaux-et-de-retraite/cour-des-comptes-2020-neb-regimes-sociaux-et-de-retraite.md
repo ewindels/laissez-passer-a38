@@ -48,7 +48,6 @@ MISSION REGIMES SOCIAUX ET DE RETRAITE
 3
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -91,7 +90,6 @@ Ni la maquette de la mission (hormis le retrait du RCO des non-salariés agricol
 5
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le pilotage du programme 198 « Régimes sociaux et de retraite des transports terrestres » reste inadapté dans la mesure où le directeur général des transports, des infrastructures et de la mer (DGTIM), responsable de programme, ne dispose pas de la tutelle sur les organismes financés par ce programme. La Cour a attiré l’attention à de nombreuses reprises sur ce point, sans qu’aucune décision n’ait pu aboutir à ce jour.
 
@@ -118,7 +116,6 @@ Recommandation n° 1 (DB, DGITM) : Pour améliorer l’information du Parlement,
 7
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -137,7 +134,6 @@ Introduction ...................................................................
 3.1 Les dépenses fiscales ............................................................ 37 3.2 Les opérateurs et les taxes affectées ..................................... 37 3.3 Les fonds sans personnalité juridique .................................. 47 3.4 Les programmes d’investissements d’avenir ........................ 47 3.5 L’évolution de la dépense totale sur moyenne période............. 47
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 9 -->
 
 ## Introduction
 
@@ -152,14 +148,12 @@ Le périmètre de la mission a évolué en 2020. La retraite complémentaire obl
 [^1]: 1 Cf. article R.711-1 CSS. 2 La direction du budget (DB) est responsable du programme 195. 3 La direction des affaires maritimes (DAM) est responsable du programme 197 et la direction générale des infrastructures, des transports et de la mer (DGITM) du programme 198.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Cette évolution de périmètre ne répond qu’en partie aux critiques de la Cour formulées lors des exercices précédents. La mission continue à mêler des régimes spéciaux de retraite et un dispositif de soutien sectoriel, le congé de fin d’activité (CFA). Elle ne permet pas en outre d’avoir une vision globale de l’engagement financier de l’État dans le soutien à l’ensemble des régimes spéciaux de retraite. Elle ne s’inscrit dès lors pas dans la définition d’une mission budgétaire, à savoir un « ensemble de programmes qui concourent à une politique publique définie ». Demandée à plusieurs reprises par la Cour, une révision de l’organisation générale de la mission afin d’en clarifier le périmètre et le contenu reste indispensable pour permettre une information renforcée du Parlement dans la perspective de la réforme des retraites.
 
 L’exercice 2020 est marqué par les effets de la crise sanitaire. Pour autant, le dépassement des crédits ouverts en LFI a été contenu (16,8 M€). Il est inférieur au report de crédits de 2019 sur 2020 (22,1 M€) et des crédits ont été annulés en LFR de fin de gestion à hauteur de 4,4 Md€.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 11 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -178,7 +172,6 @@ Quant aux ressources, hormis la subvention de l’État, elles sont constituées
 L’enjeu de budgétisation tient donc à la robustesse des prévisions macro-économiques retenues (inflation, croissance économique, etc.) et à la qualité des informations micro-économiques (comportements de départ à la retraite, niveau des rémunérations, etc.) que peuvent connaitre les caisses. L’exercice de la fonction de responsabilité d’un programme se situe ainsi en large partie dans les échanges avec les caisses visant à apprécier la qualité des prévisions de dépenses et de ressources des régimes (hypothèses retenues, robustesse des modèles, etc.).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Or ces prévisions ont été mises à mal en 2020 par les effets de la crise sanitaire sur les cotisations (moindre masse salariale, exonérations, etc.) et, dans une moindre mesure, sur les dépenses des régimes (surmortalité, modification de comportement de départ à la retraite, etc.).
 
@@ -197,7 +190,6 @@ Même en termes purement budgétaires, la responsabilité effective du programme
 [^4]: 4 Référé n° 2017-2207 relatif aux recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances adressé au Ministre de l’action et comptes publics.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 13 -->
 
 Selon cette dernière, le principal intérêt du maintien de la responsabilité du programme par la DGITM réside dans le fait qu’elle est chargée du suivi des entreprises SNCF et RATP et qu’elle est la plus à même de dialoguer avec les entreprises publiques sur leur politique de gestion des ressources humaines qui pourraient avoir un impact sur la dépense de retraite. Cependant, la direction du budget reconnaît que la fermeture du statut des cheminots depuis le 1er janvier 2020 et la politique de filialisation conduite par la RATP dé-corrèlent progressivement les populations de salariés des deux groupes publics de celle des affiliés des régimes spéciaux, ce qui pourrait à terme justifier de changer la responsabilité du programme 198.
 
@@ -208,7 +200,6 @@ Cette mission intègre en outre un dispositif de soutien sectoriel, le congé de
 [^5]: 5 En 2020, comme en 2019, dans le contexte particulier du projet de réforme des retraites, la DGITM n’a pas souhaité renouveler sa demande de transfert. 6 Protocole d’accord sur les congés de fin d’activité du 19 avril 2017. 7 Lettre du secrétaire général du ministère de l’environnement et de la mer du 15 juin 2016 à l’attention du directeur du budget.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’intégration au sein de la mission, depuis la LFI 2017, d’une subvention au régime complémentaire obligatoire (RCO) des non-salariés agricoles brouillait un peu plus son architecture. Le Gouvernement a finalement décidé au PLF 2020, à compter du 1er janvier 2020, de ne plus financer par des crédits budgétaires le RCO, qui disparait ainsi de la maquette de la mission et est désormais financé par des taxes précédemment affectées à la Mutualité sociale agricole.
 
@@ -221,7 +212,6 @@ Dans la perspective de la réforme des retraites, cette évolution du périmètr
 [^8]: 8 Depuis, lors du printemps de l’évaluation en mai 2019, le ministre de l’action et des comptes publics a indiqué, comme il l’avait déjà fait en 2018, que malgré certains inconvénients, il n’était pas opposé à certains ajustements sur la maquette de la mission.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 15 -->
 
 Recommandation n° 1. (DB, DGITM) Pour améliorer l’information du Parlement, regrouper dès la prochaine loi de finances l’ensemble des régimes spéciaux de retraite subventionnés par l’État au sein de la mission « Régimes sociaux et de retraite » et transférer les crédits relatifs au CFA au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilités durables » (recommandation reformulée).
 
@@ -240,7 +230,6 @@ Par ailleurs, la LPFP avait prévu des revalorisations des pensions sur les prix
 [^9]: 9 Pour les assurés dont le montant total des pensions avant revalorisation est supérieur à 2 000 € et inférieur ou égal à 2 008 €, la revalorisation en 2020 est de 0,8 % ; pour ceux dont ce montant est supérieur à 2 008 € et inférieur ou égal à 2 012 €, elle est de 0,6 % ; pour ceux dont ce montant est supérieur à 2 012 € et inférieur ou égal à 2 014 €, elle est de 0,4 %, contre 1,0 % pour les autres pensions revalorisées selon l’inflation.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -255,7 +244,6 @@ La réserve de précaution n’a pas été levée intégralement si on considèr
 [^10]: 10 La subvention pour charge de service public (SCSP) de l’ENIM permet une mise en réserve de 0,5 % sur la part finançant des dépenses de personnel.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 17 -->
 
 Comme les annulations de crédit ont été faibles, le dégel en gestion a représenté 92,0 % de la réserve du programme 195, 100 % pour le programme 197 et 99,7 % pour le programme 198.
 
@@ -278,7 +266,6 @@ La mise en réserve ainsi effectuée demeure purement faciale pour une mission q
 Interrogée au sujet de la pertinence de cette réserve de précaution, quand bien même elle serait systématiquement utilisée, la direction du budget avait indiqué qu’elle permettait principalement une plus grande vigilance des responsables de programmes et qu’elle ne souhaitait pas faire d’exception sur le principe de mise en réserve. Les responsables des programmes estiment quant à eux que la réserve ayant été levée suffisamment tôt (en novembre de l’année considérée), ce système ne crée pas de danger particulier, mais suppose une certaine prudence en termes de gestion pour assurer la continuité des opérations de versement aux organismes bénéficiaires.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Conformément à l’article 5111 de la LOLF, cette pratique a pour but de sécuriser l’exécution du budget de l’État en disposant d’un outil de régulation budgétaire représentant des masses financières significatives. Or les possibilités de régulation sur la mission sont quasi nulles. L’annulation de crédits en LFR ne présuppose pas leur gel préalable.
 
@@ -293,7 +280,6 @@ Concernant le régime de retraite des marins (ENIM, programme 197), la crise san
 [^11]: 11 Article 51, 4°bis : « des mesures envisagées pour assurer en exécution le respect du plafond global des dépenses […] en particulier […] le taux de mise en réserve ». 12 Par exemple, dépenses nouvelles liées à la mise en œuvre du télétravail et au déploiement des mesures sanitaires, mais diminution des frais de mission ou encore report de dépenses liées à des reports de projets ou de recrutements. 13 Les cotisants sont majoritairement des salariés des établissements de santé Filieris, non éligibles au chômage partiel mis en place dans le cadre de la crise sanitaire. 14 La décision de compenser les effets de l’activité partielle sur les droits à retraite a été prise mais, contrairement aux régimes de retraite de la SNCF et de la RATP, elle n’a pas encore fait l’objet d’un décret.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 19 -->
 
 Sur le programme 198, les effets de la crise sanitaire ont été absorbés sans ouverture complémentaire de crédits en LFR, avec même une annulation de crédit en fin de gestion (577,9 k€), pour plusieurs raisons : un report de crédit de 22,1 M€ de 2019 sur 2020, initialement prévu pour disposer d’une marge de précaution pour les aléas en gestion en l’absence d’indications début 2020 sur la durée du mouvement social lié à la réforme des retraites et ses conséquences financières sur la subvention d’équilibre ; l’existence de réserves à la CPRP SNCF de 26,9 M€ à fin 201915 ; un besoin de financement, hors les effets de la crise, pour la CRP RATP inférieur d’environ 30 M€ aux crédits ouverts à ce titre en LFI, sans que les déterminants de cet écart aient été clairement identifiés et soulignant la fragilité des hypothèses sur lesquelles a été établie la budgétisation initiale.
 
@@ -306,7 +292,6 @@ Dans le cadre de la crise sanitaire, le gouvernement, par une ordonnance 2020-34
 [^15]: 15 En raison du versement supplémentaire de 30 M€ effectué fin 2019 pour couvrir le manque à gagner lié aux grèves de décembre 2020, mais qui aurait dû l’être en 2020 puisque les retenues sur salaires sont intervenues début 2020 (cf. NEB 2019). 16 Le décret n° 2020-1489 du 1er décembre 2020, relatif à la prise en compte des périodes d'activité partielle pour les assurés de certains régimes spéciaux, prévoit les modalités de prise en compte des périodes d’activité partielle au titre des droits à retraite pour les assurés de la SNCF et de la RATP. Il dispose d’une part, que ces périodes seront validées dans la durée de service du régime et dans la durée d’assurance tous régimes et, d’autre part, prévoit la neutralisation du montant de l’allocation d’activité partielle dans le calcul du revenu de référence pris en compte pour le calcul des droits à retraite.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 En pratique, compte tenu de l’inadaptation des SI pour prendre en compte l’activité partielle dans le calcul des cotisations, les deux caisses ont d’abord recouvré l’ensemble des cotisations, malgré les exonérations, et les indus de cotisations ont été régularisés sur les versements de décembre 2020, après un travail d’évolution des SI. En outre, la perte de recettes liée à la crise pour les caisses a été plus importante que la subvention 2020 accordée à cet effet. Début 2021, après clôture de l’exercice, la SNCF et la RATP ont affiné les chiffrages d’activité partielle en 2020, qui auraient respectivement coûté 83,8 M€ (+5,8 M€ par rapport aux sous-jacents de l’exécution budgétaire)17 et 18,8 M€ (+2,8 M€).
 
@@ -317,7 +302,6 @@ Fin novembre 2020, entre la LFR de fin de gestion et l’arrêt des comptes, un 
 [^17]: 17 Hors l’impact de l’activité partielle pendant la vague 2 (de septembre à décembre 2020), évalué à 9 M€, qui devrait impliquer une régularisation des cotisations versées en mars 2021.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 21 -->
 
 ### 1.3 Analyse de l’évolution de la dépense et de ses composantes
 
@@ -326,14 +310,12 @@ Fin novembre 2020, entre la LFR de fin de gestion et l’arrêt des comptes, un 
 ##### Graphique n° 4 : LFI et exécution 2016-2020 (AE, Mds €)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### Graphique n° 5 : LFI et exécution 2016-2020 (CP, Mds €)
 
 ##### Graphique n° 6 : Dépenses 2016-2020 de la mission par titre (CP, en M€)
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 23 -->
 
 ##### Graphique n° 7 : Plafond d’emplois et exécution (en ETPT pour les opérateurs)
 
@@ -356,7 +338,6 @@ Fin novembre 2020, entre la LFR de fin de gestion et l’arrêt des comptes, un 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t193 pages=24 -->
 - **Titre** : Tableau n° 3 :  Crédits autorisés et exécutés en 2020 par action (CP, en M€)
@@ -393,7 +374,6 @@ La hausse en 2020 masque des évolutions contrastées des différents programmes
 [^18]: 18 La subvention au RCO par le programme 195, supprimée à compter de l’exercice 2020, a représenté 55 M€ en 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 25 -->
 
 La hausse des subventions du programme 198 s’explique en partie seulement par les effets de la crise sanitaire puisque les crédits ouverts en LFI pour 2020 étaient supérieurs de 145,6 M€ aux dépenses de 2019.  Ces besoins de crédits supplémentaires en LFI, par rapport à la consommation en 2019, se concentrent sur la CRP RATP et le CFA. La consommation de crédits a été faible en 2019 pour la CRP RATP (-56,3 M€ par rapport à la LFI 2019) en raison d’une chute du nombre des départs à la retraite19, qui reste largement inexpliquée. Pour le CFA, il était anticipé une hausse du nombre de bénéficiaires du CFA en 2020 de l’ordre de 10 %, qui s’est globalement réalisée.
 
@@ -406,7 +386,6 @@ Au final, compte tenu d’un report de crédits non employés en 2019 de 22,1 M�
 [^19]: 19 Environ -30 % par rapport à ce qui était anticipé en 2019. 20 Surconsommation de 2,7 M€. 21 Les effets des départs moins nombreux à la retraite sur les prestations ont compensé les effets de la crise sur les cotisations, et la trésorerie de l’ENIM permet le cas échéant d’absorber les aléas (cf. 1.2.2). 22 Arrêté du 12 février 2020 portant report de crédits.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -428,7 +407,6 @@ Les subventions apportées par l’État contribuent à financer la majeure part
 [^23]: 23 Le régime bénéficie en outre de la compensation démographique inter-régimes.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 27 -->
 
 <!-- tableau id=p027-t198 pages=27 -->
 - **Titre** : Tableau n° 5 :  Part de la subvention de l’État par rapport aux dépenses des principaux régimes de la mission en 2020 (en M€)
@@ -457,7 +435,6 @@ Les régimes spéciaux de retraite ont vu leurs dépenses et leurs recettes affe
 [^24]: 24 Voir le rapport de la Cour remis en juin 2019 à la commission des affaires sociales de l’Assemblée Nationale, Les régimes spéciaux de retraite de la RATP, de la SNCF et des industries électriques et gazières.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 -le décret du 2 juillet 2012 dit « carrières longues », qui assouplit les conditions de départ anticipé de ce dispositif, est également entré en vigueur le 1er janvier 2017 pour les régimes spéciaux de retraite subventionnés par la mission, à l’exception des régimes des marins et de la SNCF, non concernés par ces départs anticipés. Toutefois, le décret, qui a augmenté les cotisations salariales et patronales, a également concerné le régime de la SNCF sur ce plan, mais uniquement pour les cotisations patronales. Les recettes nouvelles pour la CPRP SNCF sont évaluées à 28,8 M€ en 2020, par rapport aux taux de cotisation patronale de 2011 ; - la réforme du 20 janvier 2014 est quant à elle entrée en vigueur en 2014. Elle augmente progressivement la durée d’assurance nécessaire pour bénéficier d’une pension à taux plein, mais sans effets en 2020 pour la CPRP SNCF. Elle a également augmenté les taux de cotisations et décalé la date de revalorisation des pensions, ce qui a comme impact en 2020, pour le régime de la SNCF, 39 M€ de recettes supplémentaires et 2,5 M€ de moindres prestations.
 
@@ -470,7 +447,6 @@ Pour chaque régime, il serait souhaitable d’évaluer annuellement l’inciden
 Les projections des caisses en euros constants mettent en évidence une décroissance au cours des prochaines années de la masse des pensions 25 Dans le cadre de son « audit » des finances publiques (La situation et les perspectives des finances publiques, juin 2017) ou dans son rapport précité de juin 2019. 26 Les subventions venant équilibrer peu ou prou les régimes, une moindre dépense de pensions ou une hausse de cotisations affecte directement le niveau des crédits.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 29 -->
 
 des régimes de retraite dans le champ de la mission du fait notamment de la baisse du nombre de retraités, à l’exception de la CRP RATP pour laquelle le nombre de retraités continuerait à progresser.
 
@@ -497,7 +473,6 @@ Au total, les crédits de la mission devraient continuer à diminuer en euros co
 Selon les dernières projections de la CPRP SNCF prenant en compte le pacte ferroviaire, et donc la fermeture du régime au 1er janvier 2020, le montant de la subvention d’équilibre diminuerait en euros constants jusque vers 2030 car la baisse des pensions liée à la diminution du nombre de retraités serait plus importante que celle des cotisations. Au-delà, ce serait l’inverse et le montant de la subvention d’équilibre augmenterait. La part des pensions financées par la subvention d’équilibre serait ainsi quasiment stable jusque vers 2030, un peu au-dessus de 60 %, puis augmenterait rapidement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t194 pages=30 -->
 - **Titre** : Tableau n° 7 :  Financement de la CPRP SNCF 2020-2050 (en M€ constants)
@@ -520,7 +495,6 @@ L’étude d’impact de la LFSS pour 2020 donne une évaluation des impacts fin
 Ainsi, en 2020, la perte de cotisations pour le régime de la SNCF estimée à 27 M€ serait compensée à hauteur de 19 M€ par les régimes de droit commun, dont 14 M€ au titre de la compensation définie à l’article 15 de la PLFSS pour 2020 et 5 M€ de surcroît de compensation démographique inter-régimes à la charge de la Cnav. Le surcoût net pour le régime de la SNCF serait ainsi de 8 M€, pris en charge par la subvention de l’État.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 31 -->
 
 <!-- tableau id=p031-t198 pages=31 -->
 - **Titre** : Tableau n° 8 :  Surcoût net pour la CPRP SNCF de la fermeture du statut SNCF 2020-2023 (en M€)
@@ -560,7 +534,6 @@ Dans l’attente des chiffrages définitifs, 10,2 M€ ont été inscrits en 202
 [^27]: 27 Coefficient visant à tenir compte de la part estimée des cotisations liées aux recrutements au cadre permanent dans les cotisations relatives à la totalité des recrutements des salariés pris en compte pour l’estimation.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 33 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -581,7 +554,6 @@ S’agissant des pensions, il est constaté une moindre dépense de 22,6 M€ pa
 [^28]: 28 Le taux T1 est déterminé chaque année afin de couvrir, déduction faite du produit des cotisations salariales, les montants qui seraient dus si les agents de la SNCF relevaient des régimes de droit commun des salariés du secteur privé (régime général et régime complémentaire Agirc-Arrco).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 -un écart entre le taux de revalorisation des pensions utilisé en prévision pour la LFI et celui constaté en gestion, soit environ 6 M€ ; - et une correction du niveau des pensions ayant servi de sous-jacent à la LFI, pour un montant non précisé.
 
@@ -604,7 +576,6 @@ L’exécution du CFA s’établit à 123,0 M€, en retrait par rapport à la L
 Le nombre de nouveaux bénéficiaires du CFA est relativement stable depuis 2018. Il a été auparavant très volatil, sans que cette volatilité ne puisse être justifiée par une quelconque évolution réglementaire ou un élément de conjoncture particulier.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 35 -->
 
 <!-- tableau id=p035-t224 pages=35 -->
 - **Titre** : Tableau n° 10 :  Nombre d’entrées en CFA 2011-2020
@@ -629,7 +600,6 @@ S’agissant du programme 197 « Régimes sociaux et de sécurité sociale des m
 [^29]: 29 Un conducteur bénéficie désormais d’une allocation égale en proportion de son ancien salaire brut à 70 % s’il part en CFA entre 57 et 58 ans, 75 % entre 58 et 60 ans et 80 % à 60 ans ou après – contre 75 % dans tous les cas auparavant.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les moindres cotisations liées à la crise sanitaire auraient été plus que compensées par de moindres prestations, en raison notamment d’un nombre de départs à la retraite plus faible (cf. 1.2.2), ce qui a permis au total de maintenir la trésorerie de la branche vieillesse de l’ENIM à un niveau suffisant (34,4 M€ fin 2020).
 
@@ -642,7 +612,6 @@ La baisse des crédits consommés, à périmètre constant, est de 4,0 % en 2020
 À l’inverse, la subvention de l’État au régime de la SEITA (142,0 M€) est supérieure de 2,7 M€ à ce qui était prévu en LFI, mais inférieure de 5,4 M€ à la subvention versée en 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 37 -->
 
 # 3 MOYENS CONSACRÉS PAR L’ÉTAT À CERTAINS RÉGIMES SPÉCIAUX
 
@@ -665,7 +634,6 @@ Il s’agit par exemple de la contribution tarifaire d’acheminement (CTA)30, q
 [^30]: 30 Prévue par l’article 18 de la loi n°2004-803 du 9 août 2004 relative au service public de l’électricité et du gaz et aux entreprises électriques et gazières.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Dérogatoires aux principes d’unité et d’universalité, ces taxes se substituent, pour ces régimes, aux subventions versées par le budget de l’État à l’ensemble des régimes de la mission « Régimes sociaux et de retraite ».
 
@@ -710,7 +678,6 @@ Source : Cour des comptes à partir des données communiquées par la DAM.
 [^31]: 31 Article 3 de la loi du 12 juillet 1937 instituant une caisse de retraite et d'assistance des clercs de notaires. Une décision du Conseil d’État du 3 octobre 2018 (n° 421962, 4°) confirme son statut d’imposition de toute nature. 32 0,8 M€ en 2019, moins en 2020 compte tenu de la crise sanitaire.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 39 -->
 
 Les recettes de la branche vieillesse de l’ENIM proviennent principalement de trois sources :
 
@@ -744,7 +711,6 @@ L’ENIM bénéficie d’une triple tutelle (DAM, DB, DSS). La deuxième convent
 [^33]: 33 Compte tenu du contexte de crise sanitaire, la mission d’évaluation de la COG a été reportée au 1er semestre 2021, décalant en conséquence la mise en œuvre de la prochaine COG. Afin de sécuriser juridiquement l’ENIM en 2021, un avenant à la COG 2016-2020 maintient les moyens et objectifs fixés.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Plusieurs pistes d’économies sont mises en œuvre dans le cadre de la trajectoire fixée par la COG. L’impact pour le budget de l’État ne pourra cependant que rester marginal au regard du montant de la SCSP, qui vise à couvrir l’intégralité des dépenses de l’ENIM pour la gestion de la branche vieillesse.
 
@@ -769,7 +735,6 @@ Le transfert du recouvrement à l’ACOSS avec le passage à la déclaration soc
 Un programme de cessions immobilières a été initié en 2016, mais aucune cession n’a eu lieu en 2020 ; la cession d’un immeuble, initialement prévue en 2020, a été repoussée en raison d’un contentieux en cours relatif à l’occupation de ces locaux. En tout état de cause, les produits de cessions ne conduisent pas à une réduction du besoin de financement de l’ENIM : ils sont prioritairement affectés aux investissements, qui seraient alors autofinancés, ou servent à assurer le coût d’entretien du patrimoine immobilier.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 41 -->
 
 Depuis 2012, l’État a ajusté sa subvention à l’ENIM en faisant appel à la trésorerie de l’opérateur pour verser ses prestations. Dans ce contexte, la subvention publique à l’ENIM a eu tendance à baisser, excepté le ressaut en 2017 et 2018.
 
@@ -797,7 +762,6 @@ Bien que relevant du titre 6, les subventions accordées par cette mission couvr
 [^35]: 35 La CRP RATP conclut périodiquement une COG avec l’État qui détermine notamment ses ressources de gestion. Celles-ci, intégralement prises en charge par la RATP, ne relèvent cependant pas à proprement parler du budget de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t181 pages=42 -->
 - **Titre** : Tableau n° 14 :  Coûts et ratio de gestion 2014-2021
@@ -825,7 +789,6 @@ Les comparaisons des coûts de gestion des caisses sont à manier avec précauti
 [^36]: 36 Hors la prévision pour 2021 qui paraît très fragile.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 43 -->
 
 #### 3.2.4 Une maquette de performance inchangée et toujours perfectible
 
@@ -846,7 +809,6 @@ Les indicateurs de gestion suivis dans le cadre des projets et des rapports annu
 Le PAP présente en effet l’efficience de la gestion et la qualité du service rendu aux bénéficiaires comme les deux objectifs principaux de la mission, mais aucun des indicateurs-type ne mesure vraiment la qualité du service rendu. Deux des trois indicateurs-types de la mission visent l’efficience de la gestion, qu’il s’agisse de la maîtrise des coûts globaux des caisses (à partir de l’indicateur des dépenses de gestion pour 1 € de prestations servies) ou de celle de leurs coûts de gestion technique (à partir du coût unitaire d’une primo-liquidation de pension de retraite). Le troisième indicateur-type, le taux de recouvrement ou de récupération des indus, dépasse 90 % pour la plupart des régimes depuis 201437 ; s’il s’agit évidemment d’une mission essentielle des caisses, le maintien d’un indicateur de performance proche de 100 % conduit à s’interroger sur la pertinence de cet indicateur38. D’ailleurs, le PAP indique bien qu’atteindre 100 % n’aurait pas de sens. Un sous-indicateur relatif à la détection de fraudes pourrait compléter la mesure de la performance des caisses.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 À nombre d’indicateurs constant, l’introduction d’un ou plusieurs indicateurs-types portant sur la qualité de service des caisses, par exemple sur le taux d’erreur dans leur gestion technique ou sur leurs relations avec les affiliés, permettrait une meilleure information sur leur performance. Ces indicateurs « du point de vue de l’usager » gagneraient à être sélectionnés de manière à être aussi comparables que possible entre les différents organismes financés par la mission. Afin de limiter le risque de rupture de série, le suivi des indicateurs précédents pourrait être maintenu durant quelques années, par exemple dans la justification des crédits au premier euro.
 
@@ -855,7 +817,6 @@ Enfin, ces indicateurs permettent difficilement des comparaisons, les caisses de
 À défaut d’harmoniser les cibles, l’harmonisation de leurs modalités de calcul permettrait de renforcer l’information sur ces programmes. Le coût unitaire d’une primo-liquidation de pension de retraite est ainsi mesuré, selon l’organisme, en coûts complets (régime des marins) ou en seules charges de personnel (régimes des mines, de la RATP et de la SNCF), tandis que le coût de gestion pris en compte pour être rapporté à la masse de prestations servies est tantôt calculé sur le fondement du budget de gestion (CPRP SNCF, CRP RATP), tantôt sur celui de la rémunération versée pour cette gestion (à la Caisse des dépôts pour le régime de retraite des mines, à l’Association pour la prévoyance collective – APC – pour celui de la SEITA). Ces indicateurs ne sont en outre pas toujours stabilisés, ce qui peut entraîner des ruptures de série ; ainsi, la CRP RATP exclut 37 La seule exception à ces taux très élevés est la CRP RATP, où le taux de récupération des indus, de 71 % en 2017 (alors que 96 % étaient attendus dans le PAP 2019), s’est élevé à 94 % en 2018 puis 82 % en 2019 (alors que 74 % seulement étaient attendus dans le PAP 2020). La cible est peu ambitieuse à 75 %. 38 A la CPRP SNCF ce taux est proche de 95 % depuis plus de 10 ans. Aux régimes des mines et des marins, il avoisine 98-99 % depuis plusieurs années, excepté en 2019 pour le régime des mines (92 %) – sans explications –, et de 92-93 % au régime de la SEITA.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 45 -->
 
 désormais des modalités de calcul du coût unitaire d’une primo-liquidation ce qui n’en relève pas au sens littéral (mise à jour de dossier, réversion, etc.), faisant passer l’indicateur pour l’année 2019 de 368 € dans le PAP 2020 (prévision) à 55 € dans le PAP 2021 (réalisation). C’est à ce titre que la Cour propose depuis plusieurs années d’introduire un ratio uniforme d’efficience de la gestion entre les différents régimes subventionnés par la mission.
 
@@ -874,7 +835,6 @@ La justification au premier euro gagnerait à être enrichie afin de faire appar
 [^39]: 39 Qui donne lieu chaque année au « rapport annuel sur la performance du service public de la sécurité sociale ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La soutenabilité des régimes représente, comme l’a souligné la Cour à plusieurs reprises, un deuxième domaine dans lequel les indicateurs de performance ne fournissent que peu d’information. Si à la fois la soutenabilité à long terme de ces régimes et l’évolution de la subvention accordée par l’État dépassent le champ de compétence des responsables de programme, elles devraient cependant être présentées de manière claire au sein des PAP. Or, la documentation actuellement fournie dans le cadre de l’élaboration du projet de loi de finances demeure incomplète sur certains points. Par exemple, le PAP ne permet pas d’évaluer l’impact des réformes des retraites précédentes, réformes qui documentent et justifient les montants de crédits inscrits en loi de finances40. Il s’agirait a minima de rappeler les évaluations produites régulièrement par le Conseil d’orientation des retraites.
 
@@ -885,7 +845,6 @@ Recommandation n° 3. (DAM, DB, DGITM) : Présenter les comptes de résultat sim
 [^40]: 40 Le PAP 2021 cite par exemple les réformes qui vont affecter les régimes de retraite de la SNCF et de la RATP mais ne les évalue pas.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 47 -->
 
 ### 3.3 Les fonds sans personnalité juridique
 
@@ -906,7 +865,6 @@ Note : montants exécutés pour la mission RSR et montants prévus pour les autr
 La mission « Régime sociaux et de retraites » ne recouvre pas de politique publique claire ou exhaustive : elle ne regroupe pas toutes les subventions budgétaires directes de l’État aux régimes de retraites (cf. supra), elle ne recouvre pas l’ensemble de la dépense de l’État (budgétaire ou fiscale) aux régimes spéciaux définis à l’article R.711-1 du code de la sécurité sociale (même hors fonctionnaires de l’État), elle ne retrace pas non plus l’ensemble des dépenses fiscales ou taxes et impositions diverses affectées à la politique publique des retraites (mais cela semble, dans ce dernier cas, dépasser son objet).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le schéma présente une vision extensive du financement de l’État, direct ou indirect, des retraites.
 
@@ -945,14 +903,12 @@ Depuis 2014, à l’exception de l’année 2018 qui ressort comme exceptionnell
 [^41]: 41 4° à 10° de l’article.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 49 -->
 
 Selon l’analyse sur moyenne période conduite par la NEB 2018, le début de la période examinée est marqué notamment par une très forte progression des prestations servies par la CPRP SNCF et la CRP RATP, alors que la progression des cotisations n’a pas suivi cette tendance, ce qui s’est traduit par une forte augmentation du taux de couverture des prestations par la subvention de l’État42. Depuis 2014, les actions financées par la mission apparaissent plus stables et les subventions aux régimes fermés, après avoir augmenté, sont désormais en baisse en raison de la diminution du nombre de retraités : entre 2014 et 2021, les crédits diminuent de 27 % pour le régime de retraite des mines et de 19 % pour celui de la SEITA.
 
 [^42]: 42 +10 points pour le régime de retraite de la SNCF et +5 points pour celui de la RATP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -969,7 +925,6 @@ Rapport à la commission des affaires sociales de l’Assemblée nationale, « L
 Rapport sur l’application des lois de financement de la sécurité sociale, chapitre V, « Partir plus tôt à la retraite : des dispositifs nombreux et inégalement justifiés, une redéfinition nécessaire », octobre 2019
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 51 -->
 
 <!-- tableau id=p051-t208 pages=51-52 -->
 - **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
@@ -984,9 +939,7 @@ Rapport sur l’application des lois de financement de la sécurité sociale, ch
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION « REGIMES SOCIAUX ET DE RETRAITE » 53 -->
 
 #### Annexe n° 3 : Schéma n° 1 agrandi

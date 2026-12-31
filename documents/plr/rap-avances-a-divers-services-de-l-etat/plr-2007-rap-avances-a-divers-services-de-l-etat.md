@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -101,7 +100,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 Avances à divers services de l’État ou organismes gérant des services publics PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -116,7 +114,6 @@ Objet : Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l’État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -153,7 +150,6 @@ Il est débité du montant des avances accordées et crédité des remboursement
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 Avances à divers services de l’État ou organismes gérant des services publics PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -180,7 +176,6 @@ Le solde des avances accordées au Fonds de prévention des aléas pour la pêch
 Les recettes constatées en exécution 2007 d’un montant de 11 M€ correspondent au remboursement partiel d’un tirage du BACEA en toute fin d’année 2006. Une ancienne spécification comptable ayant été utilisée pour l’imputation comptable de ces recettes, cela a pour effet d’imputer ces remboursements sur la ligne 03.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l’État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -206,7 +201,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Avances à divers services de l’État ou organismes gérant des services publics PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -223,7 +217,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l’État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -243,7 +236,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 821
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole Programme n° 821 commune 15 -->
 
 ### PROGRAMME 821
 
@@ -260,7 +252,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -277,7 +268,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 - INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole CRÉDITS DU PROGRAMME Programme n° 821 commune 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -310,7 +300,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -339,7 +328,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole CRÉDITS DU PROGRAMME Programme n° 821 commune 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -357,7 +345,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR 2007 -->
 
 <!-- tableau id=p020-t053 pages=20 -->
 | Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole | Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole |
@@ -378,7 +365,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole Programme n° 821 commune 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -407,7 +393,6 @@ La direction générale du Trésor et de la politique économique dispose de moy
 ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de la politique agricole commune
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -444,12 +429,10 @@ La mise en œuvre de l'objectif s’analyse au moyen d'un indicateur portant sur
 La mise en œuvre du principe de neutralité budgétaire passe par l'application d'un taux d'intérêt pour l'avance, au moins égal au coût de la dette d'État de maturité équivalente. Par exemple, une avance de six mois devra faire l'objet d'un taux d'intérêt calculé sur la base du Bon du Trésor à taux fixe et intérêt prépayé (BTF) à échéance de vingt-sept semaines.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 821 commune 23 -->
 
 Un tel principe est conforme au bon usage des deniers publics. Il évite que les avances ne constituent un mécanisme de subvention à travers un financement à coût nul ou très faible et génèrent un coût financier supplémentaire pour l'État. Pour autant, l'application d'un tel taux implique, pour l'institution bénéficiaire, un coût presque systématiquement inférieur à celui qu'aurait représenté le recours à un financement autre, bancaire par exemple. L'avance permet donc de financer sans surcoût pour les deniers publics les urgences ou l'exigence de continuité qui s'imposent à l'action publique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR 2007 -->
 
 <!-- tableau id=p024-t053 pages=24 -->
 | Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole | Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole |
@@ -477,7 +460,6 @@ Un tel principe est conforme au bon usage des deniers publics. Il évite que les
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole JUSTIFICATION AU PREMIER EURO Programme n° 821 commune 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -501,7 +483,6 @@ Un tel principe est conforme au bon usage des deniers publics. Il évite que les
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -531,7 +512,6 @@ Les crédits ouverts en LFI étaient calculés sur la base des exécutions préc
 # PROGRAMME 823
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 29 -->
 
 ### PROGRAMME 823
 
@@ -548,7 +528,6 @@ Les crédits ouverts en LFI étaient calculés sur la base des exécutions préc
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -569,7 +548,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 - INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État - INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Avances à des organismes distincts de l’État et gérant des services publics CRÉDITS DU PROGRAMME Programme n° 823 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -602,7 +580,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -620,7 +597,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 (*) y.c. FDC et ADP
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 33 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -634,7 +610,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -659,7 +634,6 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des services publics
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Avances à des organismes distincts de l’État et gérant des services publics OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 823 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -699,7 +673,6 @@ L'objectif retenu est celui d'un respect des règles d'emploi des avances.
 Ces règles découlent de l’article 24 de la LOLF, qui dispose que « les avances sont accordées pour une durée déterminée ; elles sont assorties d'un taux qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche. Il ne peut être dérogé à cette disposition que par décret en Conseil d'État ». Elles doivent être strictement appliquées. Car l’expérience montre que les avances consenties n’ont pas toujours fait l'objet d’un remboursement certain, dans des délais précisément définis, et sans coût pour l’État.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Les conditions de recours à une avance du Trésor tiennent :
 
@@ -738,7 +711,6 @@ L'indicateur donne le nombre d’avances ayant donné lieu à :
 L'objectif reste celui du strict respect des règles de durée.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -759,7 +731,6 @@ L'objectif reste celui du strict respect des règles de durée.
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p038-t170 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -789,7 +760,6 @@ L'objectif reste celui du strict respect des règles de durée.
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -819,7 +789,6 @@ Répondant soit à des situations d'urgence - qu'il s'agisse d'assurer la contin
 # PROGRAMME 824
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 Avances à des services de l’État Programme n° 824 41 -->
 
 ### PROGRAMME 824
 
@@ -836,7 +805,6 @@ Répondant soit à des situations d'urgence - qu'il s'agisse d'assurer la contin
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l’État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -857,7 +825,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 - INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État - INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 824 Avances à des services de l’État 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -890,7 +857,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à des services de l’État Programme n° 824 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p044-t237 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -908,7 +874,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 824 Avances à des services de l’État 45 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -922,7 +887,6 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à des services de l’État Programme n° 824 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -943,7 +907,6 @@ La direction générale du Trésor et de la politique économique dispose de moy
 ACTION n° 01 : Avances au budget annexe « Contrôle et exploitation aériens »
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 824 Avances à des services de l’État 47 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -981,7 +944,6 @@ L'objectif retenu est celui d'un respect des règles d'emploi des avances.
 Ces règles découlent de l’article 24 de la LOLF, qui dispose que « les avances sont accordées pour une durée déterminée ; elles sont assorties d'un taux qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche. Il ne peut être dérogé à cette disposition que par décret en Conseil d'État ». Elles doivent être strictement appliquées. L’expérience montre en effet que les avances consenties n’ont pas toujours fait l'objet d’un remboursement certain, dans des délais précisément définis, et sans coût pour l’État.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à des services de l’État Programme n° 824 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Les conditions de recours à une avance du Trésor tiennent :
 
@@ -1020,7 +982,6 @@ L'indicateur donne le nombre d’avances ayant donné lieu à :
 L'objectif reste celui du strict respect des règles de durée.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 49 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1041,7 +1002,6 @@ L'objectif reste celui du strict respect des règles de durée.
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à des services de l’État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p050-t170 pages=50 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1071,7 +1031,6 @@ L'objectif reste celui du strict respect des règles de durée.
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 51 -->
 
 ### JUSTIFICATION PAR ACTION
 

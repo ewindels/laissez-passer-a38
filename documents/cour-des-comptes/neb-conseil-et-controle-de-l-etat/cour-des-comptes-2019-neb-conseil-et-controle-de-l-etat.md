@@ -28,7 +28,6 @@ errata: []
 # Note d’analyse de l’exécution budgétaire 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Conseil et contrôle de l’Etat
 
@@ -45,7 +44,6 @@ Programme 126 – Conseil économique, social et environnemental
 Source : CHORUS
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 3 -->
 
 # Synthèse
 
@@ -64,7 +62,6 @@ Le programme 126 dispose d’un nouveau régime financier et comptable depuis 20
 [^1]: 1 Décret n° 2017-934 du 10 mai 2017 relatif au régime administratif et financier du Conseil économique, social et environnemental.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Le programme 164 a consommé plus de CP que ceux prévus en loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 (LFI), grâce aux mouvements effectués en gestion tels que les reports, les fonds de concours ou les attributions de produits. Dès lors la consommation s’élève à 98 % des crédits disponibles.
 
@@ -81,7 +78,6 @@ La soutenabilité budgétaire des perspectives pluriannuelles de la mission est 
 [^2]: 2 Pour autant, ces données existent. Elles sont, par exemple, analysées dans les rapports annuels de performance.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 5 -->
 
 ### Sommaire
 
@@ -100,7 +96,6 @@ La soutenabilité budgétaire des perspectives pluriannuelles de la mission est 
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Introduction
 
@@ -117,7 +112,6 @@ Le programme 340 – Haut conseil des finances publiques, également placé sous
 Les crédits exécutés de la mission se montent à 686,5 M€ en AE et à 685,6 M€ en CP.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 7 -->
 
 # Chapitre I
 
@@ -153,7 +147,6 @@ Les crédits exécutés de la mission se montent à 686,5 M€ en AE et à 685,6
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## I - La programmation initiale
 
@@ -174,7 +167,6 @@ Les crédits hors titre 2 ont été évalués avec une augmentation de 1,2 M€ 
 Ainsi le budget en LFI s’élevait à 420,2 M€ de CP en 2019, contre 406,2 M€ en 2018.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 9 -->
 
 Pour le programme 126, la programmation budgétaire s’est pleinement inscrite dans la continuité des années précédentes. Pour le titre 3, la prévision a été identique à celle de 2018. Pour le titre 2, le CESE a prévu une légère augmentation de la masse salariale (0,2 M€ soit 0,6 %), comparée à 2018.
 
@@ -193,7 +185,6 @@ Pour le programme 340, concernant le titre 2 (2,4 ETPT), la dépense prévisionn
 [^3]: 3 Ce champ réintègre, au titre de l’exercice 2018, les dépenses prévisionnelles d’indemnisation des jours de congé non pris déposés sur les comptes « épargne-temps » (CET) pour 0,33 M€ et les mesures prévisionnelles d’accompagnement des restructurations (0,53 M€) au titre des réformes précitées. 4 « A compter de l'exercice 2019, le plafond des autorisations d'emplois prévu en loi de finances initiale, spécialisé par ministère, conformément à l'article 7 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi de règlement, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Haut conseil des finances publiques. La prévision en LFI 2019 était de 428 302 € en AE et CP, contre 467 481 € en 2018.
 
@@ -212,7 +203,6 @@ Pour les programmes 164 et 340, lors de la budgétisation, la couverture en CP e
 [^5]: 5 Pour le programme 165, s’agissant des dépenses hors titre 2, la CBCM a donné un avis favorable en mentionnant qu’une attention particulière devrait être portée sur l’évolution des AE affectées non engagées (AENE). Pour les programmes 164 et 340, la CBCM a émis un avis favorable avec observations sur le document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) compte tenu de la nécessité d’un arbitrage sur le schéma d’emplois du programme 164. 6 La CBCM n’est pas compétente pour contrôler le programme 126.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 11 -->
 
 ## II - La gestion des crédits
 
@@ -227,7 +217,6 @@ Les mouvements de crédits effectués en 2019 sont faibles. Ils n’ont pas cont
 Pour le programme 165, les mouvements de crédits sont essentiellement dus aux reports. En AE, il est constaté un report de 13,44 M€ entre les gestions 2018 et 2019 ainsi qu’un report d’AE affectées et non engagées de 11,94 M€ (une part concerne l’opération de relogement du tribunal administratif de Marseille, l’acte d’engagement des AE ayant été signé le 29 décembre 2017). En CP, le montant reporté sur 2019 s’élève à 15,48 M€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le programme a également bénéficié d’attributions de produits à hauteur de 243 508 € en AE et CP principalement en provenance de rémunérations pour services rendus par le conseil d’Etat ou les autres juridictions administratives et de valorisation du patrimoine immatériel.
 
@@ -248,7 +237,6 @@ Les quatre programmes ont fait l’objet d’une mise en réserve initiale.
 S’agissant du programme 164, la réserve a été appliquée puis totalement levée le 18 février 2019 sur instruction du ministre de l’action et des comptes publics conformément à l’application du principe d’indépendance des institutions supérieures de contrôle (ISC) posé par l’organisation internationale des ISC des finances publiques (INTOSAI)7. Pour le programme 340, une mise en réserve a été effectuée puis 2 958 € en AE et CP ont été annulés en loi n° 2019-1270 du 2 décembre 2019 de finances rectificative pour 2019 (LFR) sans que ce montant n’ait contraint la gestion 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 13 -->
 
 Pour le programme 126, une réserve de précaution a été constituée à hauteur de 0,33 M€ en AE et CP. En LFR, la réserve a été entièrement levée. De plus, la LFR a octroyé 4,2 M€ supplémentaires en AE et CP au CESE pour l’organisation d’une convention citoyenne sur le climat.
 
@@ -261,7 +249,6 @@ S’agissant du programme 165, la mise en réserve s’élevait à 5,73 M€ en 
 [^7]: 7 Cette position se fonde sur les déclarations de Lima (1977) et de Mexico (2007) de l’INTOSAI et la résolution de l’assemblée générale des Nations Unies A/66/209 du 22 décembre 2011 relative à la promotion d’une administration publique efficace, transparente et sujette à la reddition des comptes en renforçant les institutions supérieures de contrôle. Le principe de l’indépendance des ISC implique notamment qu’elles disposent des ressources humaines et financières nécessaires à l’exercice de leurs missions, sans que l’accès à ces ressources puisse être contrôlé ou encadré par le pouvoir exécutif.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### Graphique n° 4 : évolution de la réserve du programme 165 (CP)
 
@@ -282,7 +269,6 @@ S’agissant des opérations de fin de gestion, elles n’ont pas posé de diffi
 S’agissant du programme 165, pour les AE, les crédits non consommés à fin 2019 se montent à 101,9 M€. Parmi ces crédits, 99,52 M€ hors titre 2 résultent d’une part, d’une sous-consommation de crédits liée notamment à l’engagement partiel de l’extension des locaux de la CNDA et, d’autre part, du stock des AE affectées non engagées disponibles au 31 décembre (79 M€), destinées aux opérations d’investissement pour lesquelles il est prévu d’engager prochainement les travaux.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 15 -->
 
 Pour les CP, l’écart est de 17,1 M€. En titre 2, il s’explique par un niveau de dépenses de personnel en deçà du plafond de masse salariale (1,7 M€) découlant d’une sous consommation du schéma d’emplois. En hors titre 2, 15,40 M€ correspondent d’une part au solde de CP à reporter (11,1 M€) pour l’acquisition des nouveaux locaux du tribunal administratif de Marseille et, d’autre part, au décalage entre la programmation et l’exécution budgétaire des dépenses de fonctionnement et d’investissement (4,33 M€).
 
@@ -293,7 +279,6 @@ Au sein du programme 126, tous les crédits ont été consommés, au sens de la 
 Pour le programme 164, les crédits non consommés en fin d’exercice atteignent 5,6 M€ en AE et 4,5 M€ en CP. S’agissant des dépenses de titre 2, le solde de gestion comprend 2,6 M€ de crédits LFI disponibles et 0,2 M€ de rattachement en 2019 de crédits de fonds de concours non consommés, issus des jumelages avec le Maroc et l’Algérie.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le solde de gestion des crédits hors titre 2 intègre 1,6 M€ en AE et 1,6 M€ en CP, 1,1 M€ en AE au titre des AENE et 0,1 M€ en AE et CP de rattachements 2019 de crédits de fonds de concours non consommés issus du jumelage avec l’Algérie.
 
@@ -316,7 +301,6 @@ Le taux de consommation du programme 164 est de 99,9% en AE et 100,4% en CP8. Po
 [^8]: 8 Le taux de consommation correspond à la consommation totale des crédits quelle que soit leur origine, ramenée au total des crédits ouverts en loi de finances initiale.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 17 -->
 
 LFI). Pour les crédits hors titre 2, le haut conseil des finances publiques HCFP n’a pas eu recours à des prestations d’études pour rendre ses avis en 2019, alors qu’un budget est toujours prévu pour cette dépense.
 
@@ -331,7 +315,6 @@ Les crédits consommés en 2019 ont progressé sur l’ensemble de la mission pa
 L’exécution du budget du programme 165 en 2019 s’élève à 407,3 M€ en AE et à 417,7 M€ en CP, soit une hausse respectivement de 6,3 M€ en AE (1,6 %) et 18,6 M€ en CP (4,6 %) comparé à 2018. Les crédits de rémunération (titre 2) représentent 348,7 M€, dont 91,8 M€ au titre du CAS « Pensions », et sont en progression de 4,5 % par rapport à 2018. Cette progression s’explique notamment par l’impact du schéma d’emplois (création notamment de 122 emplois destinés à renforcer la capacité de jugement de la CNDA) et le GVT.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les crédits de fonctionnement et d’investissement (titres 3 et 5) représentent 58,6 M€ en AE, soit une baisse de 13 % par rapport à 2018 (67,2 M€), et 69 M€ en CP, soit une hausse de 5,6 % en comparaison à 2018 (65,4 M€).
 
@@ -348,7 +331,6 @@ Comme le programme 165, la ventilation des dépenses de personnel soit plus de 1
 [^9]: 9 Le CESE indique poursuivre une réflexion conjointement avec la CBCM pour corriger ce point. 10 Le titre 2 est réparti sur les sept actions du programme, dans le cadre des ventilations internes de la comptabilité d’analyse des coûts, selon les emplois consommés au 31 décembre 2019. Ainsi, les dépenses sont ventilées entre les actions au prorata des effectifs consommés pour chacune d’entre elle. Hors titre 2, à l’exception des crédits qui supportent les marchés d’expertise liés à la certification des comptes de l’État et du régime de la sécurité sociale, ainsi que ceux consacrés aux activités internationales qui sont affectés sur l’action n° 21 « Examen des comptes publics », l’ensemble des crédits est affecté sur l’action n° 27 « Pilotage et soutien des juridictions financières ».
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 19 -->
 
 Pour le programme 340, la consommation s’élève à 0,34 M€ en AE et 0,35 M€ en CP soit des valeurs comparables à 2018.
 
@@ -383,7 +365,6 @@ Les programmes 340 (3 ETPT) et 126 (150 ETPT) ont un plafond d’emplois stables
 En revanche, le plafond d’emplois du programme 165 a continué d’augmenter, passant de 3 953 à 4 125 ETPT. Cet accroissement s’explique par une autorisation du schéma d’emplois 2019 de 132 ETP en LFI. S’y ajoutent 32 reports. Les créations de postes ont essentiellement été destinées à la CNDA, pour faire face à l’accroissement de son activité et réduire les délais de jugement.  En 2019, la CNDA a créé 5 chambres supplémentaires. Elle en possède désormais 22. Après la création de 102 emplois en 2018, ce sont encore 122 nouveaux postes qui ont été ouverts en 2019.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le programme a connu 752 départs, dont 78 pour retraite et 863 recrutements.
 
@@ -400,7 +381,6 @@ Pour le programme 340, le plafond d’emplois était maintenu à 3 ETPT en 2019.
 [^11]: 11 Le plafond d’emplois entre 2018 et 2019 a diminué de 44 ETPT.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 21 -->
 
 #### 1 - La gestion des crédits de titre 2
 
@@ -429,7 +409,6 @@ Pour le programme 165, les crédits ouverts en LFI étaient de 350,4 M€. Aprè
 Pour le programme 126, les crédits ouverts en LFI étaient de 34,9 M€, les attributions de produits ont permis d’obtenir 0,2 M€ supplémentaires tandis que la loi de finances a abondé le programme de
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 4,2 M€ en supplément. Ainsi, la consommation dans CHORUS a été de 39,4 M€, soit une croissance de 3,1 M€ en comparaison à l’année précédente. Les crédits pour la convention citoyenne sur le climat ont été versés en titre 2 de manière à ce que le responsable de programme puisse utiliser la fongibilité asymétrique, la répartition entre titre 2 et titre 3 étant incertaine.
 
@@ -458,7 +437,6 @@ Pour le programme 340, les crédits initiaux étaient de 0,38 M€ puis la LFR a
 En 2019, les dépenses de fonctionnement s’élèvent à 99,1 M€ en AE et 97 M€ en CP, soit respectivement 14 % des AE en CP consommés de la mission. La consommation représente 89 % en AE et 108 % en CP prévus en LFI. Elle augmente de 7,1 M€ (3 %) en AE (8 %) et 7 M€ en CP (8 %) par rapport à 2018 à périmètre constant.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 23 -->
 
 Les responsables des programmes 164, 165 et 340 ont déployé des efforts pour maîtriser leurs dépenses de fonctionnement, notamment par le biais d’une mutualisation de leurs achats, soit en se rattachant aux marchés interministériels portés par la direction des achats de l’Etat (DAE), soit en passant des marchés propres à certaines juridictions. Les trois principaux programmes (126-165-164) utilisent plus de crédits que prévu en LFI. Ils sont bénéficiaires de reports, de fonds de concours ou d’attribution de produits qui leur permettent de répondre à leurs besoins.
 
@@ -475,7 +453,6 @@ L’application Télérecours pour les avocats et les administrations a permis d
 [^12]: 12 La direction du budget rappelle que les reports de crédits ont pour objet le financement de dépenses initialement prévues en 2018 et que 1,1 M€ ont pu être annuls en LFR.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Pour le programme 126, les dépenses de fonctionnement sont passées de 6,2 M€ d’AE et CP en 2018 à 8,7 M€ d’AE et CP en 2019 pour un montant en LFI de 5,3 M€ en AE et CP. L’apport des recettes de valorisation à hauteur de 2,2 M€ sur le titre 3 ainsi que la fongibilité avec le titre 2 a permis de couvrir le surplus de dépenses. Ces chiffres tirés de CHORUS ne correspondent pas à la consommation réelle du CESE en titre 3, qui s’élève à 8 M€ en AE et CP.
 
@@ -492,7 +469,6 @@ Pour le programme 340, la mutualisation de la fonction support du Haut conseil d
 La mission ne compte qu’une dépense d’intervention, sur le programme 164, qui concerne les cotisations d’adhésion des juridictions financières aux organisations internationales d’institutions supérieures de contrôle (EUROSAI et INTOSAI). Il s’agit d’une dépense discrétionnaire, à hauteur de 0,07 M€ en 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 25 -->
 
 ### D - Les dépenses d’investissement et d’opérations financières
 
@@ -528,7 +504,6 @@ En matière d’investissement immobilier, l’année 2019 a été principalemen
 - l’opération relative à l’extension du tribunal administratif de Dijon.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 D’importantes opérations ont été poursuivies : l’opération de relogement de la CNDA, les travaux de mise en accessibilité et de mise en sûreté de l’ensemble du parc immobilier, la phase 2 des travaux de restructuration du tribunal administratif de Paris (amélioration du confort thermique et travaux de couverture et de rénovation de façade), les opérations liées à l’acquisition de nouveaux locaux pour le tribunal administratif de Marseille, l’aménagement des nouveaux locaux du tribunal administratif de Nice, les travaux de restructuration de l’aile Colette du Palais-Royal.
 
@@ -545,7 +520,6 @@ Pour ce qui est de la soutenabilité des investissements, sur le programme 165, 
 [^13]: 13 La répartition pour les opérations de plus de 0,5 M€ est la suivante : le relogement de la CNDA et du tribunal de Montreuil Montreuil pour 58,8 M€, la restructuration des installations techniques et des espaces du bâtiment principal du tribunal administratif (TA) Nice pour 0,5 M€, la surélévation de la salle d'audience, la rénovation des ascenseurs et l’accessibilité du TA Paris pour 5,2 M€, la restructuration de l’aile Colette du Palais royal pour 1,1 M€, l’acquisition et relogement sur site Mazenod pour le TA de Marseille à hauteur de 1,9 M€, le relogement du TA de Guadeloupe pour 0,6 M€, la reprise de structures, l’accessibilité et l’optimisation des espaces du TA d’Amiens pour 0,5 M€, la mise à niveau technique fonctionnelle du palais de justice administrative de Lyon pour 1,3 M€, l’extension de la juridiction du TA de Dijon pour 1,6 M€ et les portails applicatifs dans le domaine du contentieux administratif pour 3,4 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 27 -->
 
 Quant aux restes à payer sur investissement, leur montant s’élève à 14 M€, en baisse par rapport à 2018 (16,2 M€). L’échéancier de paiement s’étale jusqu’en 2022 avec 6,7 M€ prévus en 2019 (hors opération de relocalisation décrite ci-après).
 
@@ -558,7 +532,6 @@ Pour le programme 164, fin 2019, le montant d’AENE s’élève à 1,1 M€, do
 Source : Cour des comptes
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### Graphique n° 8 : plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -575,7 +548,6 @@ Pour le programme 126, les investissements immobiliers concernant l’accessibil
 Pour le programme 164, l’augmentation des restes à payer par rapport aux exercices précédents (15,7 M€ en 2018 et 18,4 M€ en 2017) s’explique essentiellement par l’engagement en 2019 de baux pluriannuels longs (sièges des CRTC Auvergne-Rhône-Alpes, Antilles-
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 29 -->
 
 Guyane, Corse et Polynésie française) et de marchés pluriannuels (les marchés interministériels de distribution d’électricité et de gaz et le marché d’exploitation et maintenance des installations de génie climatique des bâtiments de la Cour des comptes).
 
@@ -590,7 +562,6 @@ Pour le programme 126, le degré de rigidité des dépenses est très important,
 Pour le programme 164, le principal poste budgétaire est également la masse salariale, le titre 2 représentant 88 % des CP consommés en 2019. L’évolution de la structure du personnel (entrées de personnels de catégorie A+ et A et départs de personnels de catégorie B et C) résulte de l’élargissement des missions, de la technicité accrue des métiers des juridictions financières et de la rationalisation des fonctions support. Hors titre 2, le budget présente un caractère contraint en raison du poids des dépenses récurrentes et de leur caractère dynamique (loyers et charges, entretien des bâtiments, frais de mission, formation, action sociale etc.).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour le programme 340, en LFI, la masse salariale représente 96 % et les crédits de fonctionnement 4 % des CP du programme. Il n’existe pas de rigidité particulière sur ces dépenses.
 
@@ -607,7 +578,6 @@ En 2019, le CESE a également obtenu 4,2 M€ en plus pour conduire une nouvelle
 Sans opérer de changement de périmètre sur le budget, la législation en 2015 a également évolué pour élargir, à partir de 2016, les missions des juridictions financières, en prévoyant une expérimentation de la certification des comptes aux collectivités locales et une extension du champ du contrôle aux établissements sociaux, médico-sociaux et de santé privés.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 31 -->
 
 ##### Graphique n° 9 : dépenses budgétaires 2015-2019 (CP en M€)
 
@@ -616,7 +586,6 @@ Sans opérer de changement de périmètre sur le budget, la législation en 2015
 Source : Cour des Comptes
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -637,7 +606,6 @@ La chaîne des dépenses et des recettes repartit les attributions entre chaque 
 L’article 8 du décret précité dans son premier alinéa dispose que « les comptes du Conseil économique, social et environnemental sont tenus par le trésorier, qui n'est pas soumis aux dispositions applicables aux comptables publics telles que définies aux articles 9, 13 à 17 et 19 à 21 du décret du 7 novembre 2012 susvisé mais assume les missions prévues à l'article 18 du même décret », soit les articles portant sur le principe de séparation de l’ordonnateur et du comptable et ceux précisant certaines fonctions et responsabilités des comptables publics. Dès lors, le comptable public « assume les missions prévues à l'article 18 du même décret, à l'exception des poursuites en vue du recouvrement de créances ».
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 33 -->
 
 Enfin, le CESE doit tenir une comptabilité générale, une comptabilité budgétaire en autorisations d'engagement et en crédits de paiement et une comptabilité d'analyse des coûts.
 
@@ -654,7 +622,6 @@ Le délai moyen de traitement des affaires de l’enregistrement à la notificat
 Par ailleurs, tous les objectifs et indicateurs ont un impact direct sur l’élaboration du budget. En effet, les objectifs fixés à la juridiction administrative, notamment en termes de délai de jugement, sont déterminants pour définir les moyens qu’il est nécessaire d’accorder au programme, tant en ETPT qu’en crédits. Enfin, au-delà des indicateurs publiés dans les documents budgétaires, la juridiction administrative dispose d’un nombre important d’indicateurs internes qui permettent d’ajuster la capacité de jugement de chaque juridiction et, le cas échéant, de réorganiser son mode de fonctionnement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le programme 126 a retenu deux objectifs, à savoir « Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation » et « Assurer le bon fonctionnement de l’institution », assortis de six indicateurs. Les principaux d’entre eux reposent sur la production consultative qui est le cœur de métier du CESE. Dans les années à venir, le Conseil souhaite accroître la part des saisines gouvernementales et parlementaires, mettre en valeur les recommandations contenues dans ses avis et suivre leur impact sur la durée et enrichir l’instruction des saisines de l’appui de la parole citoyenne. Ses travaux commencent aussi à se diversifier à travers l’organisation de conventions citoyennes, pour lesquelles il n’existe pas encore d’objectifs et d’indicateurs. Le CESE indique conduire une réflexion à ce sujet mais souhaite attendre que le projet visant à le réformer aboutisse avant de mettre en place un nouveau dispositif.
 
@@ -671,7 +638,6 @@ Pour le programme 165, devant le Conseil d’État, le délai moyen constaté de
 [^14]: 14 Cet indicateur mesure le rapport entre, d’une part, la somme des recommandations ayant conduit à une réforme (totale, partielle ou en cours), parmi à la fois les recommandations publiées par la Cour et les recommandations des CRTC suivies dans le cadre de l’application de l’article L. 243-9 du code des juridictions financières et, d’autre part, la somme des recommandations suivies par les juridictions financières, correspondant à la fois aux recommandations publiées par la Cour au cours des trois années précédentes et ayant pu faire l’objet d’un suivi et aux recommandations des CRTC suivies dans le cadre de l’application de l’article L. 243-9 du code des juridictions financières.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ETAT 35 -->
 
 Le délai prévisible moyen de jugement des affaires en attente a progressé de deux jours par rapport à 2018 dans les cours administratives d’appel, pour s’établir à 10 mois et 25 jours. A l’inverse, il a diminué de cinq jours dans les tribunaux administratifs pour s’établir, en fin d’année, à neuf mois et 10 jours. Le délai moyen constaté global de jugement des affaires diminue de 29 jours en 2019 dans les tribunaux administratifs ; il s’établit à 10 mois et 26 jours dans les cours administratives d'appel. Par ailleurs, le travail de rajeunissement des stocks s’est poursuivi dans les cours administratives d’appel où le stock des dossiers de plus de deux ans a diminué de plus de 3 %. En première instance, le stock des dossiers de plus de deux ans a augmenté de 8,3% mais reste contenu à un niveau satisfaisant de 7,1% du stock total.
 
@@ -686,7 +652,6 @@ Pour les procédures accélérées, il est de trois mois et 29 jours alors qu’
 Le délai moyen constaté global augmente d’un mois et neuf jours (17 %), en passant à six mois et 15 jours fin 2019, contre cinq mois et six jours fin 2018. C’est la première augmentation de ce délai après huit années consécutives de diminution. Il était, en 2010, de 12 mois et 27 jours. Pour autant, ce résultat reste largement en dessous de celui atteint en 2016, avant que la Cour n’enregistre la progression exceptionnelle de ses entrées évoquée ci-dessus (46 %).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les renforcements des effectifs intervenus en 2017 (+ 40) en 2018 (+102) et 2019 (+103) ont commencé à produire des effets puisque les DMC des procédures accélérées ont entamé une décroissance.
 

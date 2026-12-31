@@ -42,7 +42,6 @@ Voir les numéros :
 Assemblée nationale :  391 et 436.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages INTRODUCTION ......................................................................................................... — p. 5
@@ -72,7 +71,6 @@ Assemblée nationale :  391 et 436.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
   - Après l’article 2 .............................................................................................................. — p. 94
@@ -94,7 +92,6 @@ Assemblée nationale :  391 et 436.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # INTRODUCTION
 
@@ -111,14 +108,12 @@ Texte fondateur donc, qui doit être analysé sous deux temporalités : la premi
 (1) Commission des Affaires culturelles et de l’Éducation, rapport d’information n°2951, Dominique Nachury, présidente, Emeric Bréhier, rapporteur, « Les défis du continuum lycées/enseignement supérieur », juillet 2015.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 Président de la République ; le défi, technique et administratif, est réel et toutes les équipes des ministères – de l’éducation nationale et de l’enseignement supérieur – et des rectorats doivent être mobilisées avec un seul objectif : garantir un processus d’affectation efficace et transparent pour la rentrée 2018.
 
 La seconde temporalité est celle du moyen terme : il s’agit de faire profondément évoluer les pratiques et les mentalités en diffusant la culture de l’orientation au lycée, en recentrant sur l’étudiant la pédagogie à l’université et, surtout, en multipliant les passerelles entre ces deux univers.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 I.  UNE RÉFORME INDISPENSABLE
 
@@ -141,7 +136,6 @@ Le groupe de travail a auditionné les services du médiateur de l’Éducation 
 - un manque d’information sur le fonctionnement de l’outil et la manière dont les vœux sont triés qui empêche de comprendre en amont la manière dont ces derniers doivent être classés ;
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 - un outil générateur de stress, notamment parce que les premières réponses « APB » sont publiées pendant le passage des épreuves du baccalauréat ;
 
@@ -164,7 +158,6 @@ Les dernières projections de la direction de l’évaluation, de la prospective
 «  Projections des effectifs dans l’enseignement supérieur pour les rentrées de 2016 à 2025 ».
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Source : Ministère de l’Éducation nationale ; Direction de l’évaluation, de la prospective et de la performance DEPP
 
@@ -183,7 +176,6 @@ Partant de ce constat, le Gouvernement a engagé une importante consultation de 
 - Accès à l’enseignement supérieur (Information et orientation au lycée/ Accès au premier cycle de l’enseignement supérieur) ;
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 - Ingénierie de l’offre de formation (Rythmes de formation en Licence/Des formations pour tous les publics/Diversification et renforcement de la professionnalisation en Licence/La formation tout au long de la vie) ;
 
@@ -198,7 +190,6 @@ L’aboutissement de ce travail remarquable fut la publication, le 19 octobre de
 Le résultat de ce travail de concertation et d’élaboration d’un diagnostic partagé, en cohérence avec la méthode retenue par ce Gouvernement pour conduire les nécessaires réformes, fut l’avis favorable émis par le Conseil national de l'enseignement supérieur et de la recherche (CNESER) lorsqu’il fut saisi, le 13 novembre dernier, sur le projet de loi aujourd’hui en discussion au Parlement.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 II.  LES PILIERS DE LA RÉUSSITE
 
@@ -217,7 +208,6 @@ Le rapport Filâtre décrit parfaitement la situation : « actuellement, l’imp
 De fait, la Direction générale de l’enseignement scolaire (DGESCO) a procédé à une enquête en mai 2017 auprès de l’ensemble des lycées publics sur le bilan du parcours Avenir qui avait vocation à constituer le cadre de l’ensemble des actions portant sur la préparation des choix d’orientation des élèves. Or, ce bilan fait clairement apparaître de nettes marges de progrès : le parcours Avenir n’est pas assez systématiquement inscrit au projet d’établissement (57 % des établissements déclarent l’intégrer à leur projet) et, surtout, le temps consacré à l’aide à l’orientation dans l’accompagnement personnalisé diminue paradoxalement à l’approche des échéances du choix d’orientation post-bac ; la part du travail sur l’orientation est moins importante en première et moins encore en terminale qu’en seconde. Le poids de la préparation du baccalauréat explique très certainement ce phénomène.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 \2.  Un programme ambitieux
 
@@ -242,7 +232,6 @@ En lien avec le premier conseil de classe, la première semaine de l’orientati
 Depuis le 1er décembre, un deuxième professeur principal a normalement été nommé par les chefs d’établissement. Les deux professeurs principaux auront pour mission de soutenir l’action renforcée du conseil de classe, d’assurer un suivi plus individualisé des élèves et de les guider dans l’élaboration de leur projet d’orientation au cours de l’année scolaire. Ils exerceront ces missions en liaison avec les psychologues de l’éducation nationale et en concertation avec les familles.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 Pour atteindre cet objectif, le ministère a choisi de faire un effort budgétaire significatif afin que le deuxième professeur principal perçoive, comme le premier, la part modulable de l’indemnité de suivi et d’orientation des élèves (ISOE).
 
@@ -261,7 +250,6 @@ Dans l’organisation et le déroulement des semaines de l’orientation, ces pe
 Dans le cadre de ces deux temps forts consacrés à l’orientation, les professeurs documentalistes peuvent aussi s’associer étroitement aux actions mises en place, en valorisant, par exemple, auprès des élèves et de leur famille, l’information documentaire disponible au CDI, en organisant des expositions thématiques ou des ateliers de recherche documentaires consacrés à la découverte du monde économique et professionnel et aux formations d’enseignement supérieur.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Enfin, les CPE participent au conseil de classe et peuvent apporter un éclairage supplémentaire sur la situation d’un élève, son environnement familial, son attitude hors la classe. Par le suivi des élèves qu’ils réalisent, par le lien qu’ils peuvent avoir avec certains d’entre eux, ils peuvent ainsi contribuer à la réflexion du conseil de classe sur les vœux d’orientation exprimés par les élèves, proposer des conseils et recommandations  qui pourraient leur être adressés et contribuer à l’avis formulé par le chef d’établissement sur chacun des vœux des élèves.
 
@@ -276,7 +264,6 @@ Par ailleurs, un service de conseil personnalisé renforcé (monorientationenlig
 La modernisation de l’action de l’Onisep est un facteur clé d’une meilleure orientation des élèves dans l’enseignement supérieur. Un changement de nom pourrait permettre une nouvelle popularité pour cet outil indispensable.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 B.  MODERNISER LE PREMIER CYCLE
 
@@ -301,7 +288,6 @@ Un directeur des études sera désigné dans chaque établissement et par champs
 Enfin, et la ministre s’est exprimée à plusieurs reprises sur le sujet, cette évolution de la licence devra s’accompagner d’une reconnaissance accrue de l’engagement pédagogique des enseignants-chercheurs, engagement aujourd’hui sous-estimé pour leur progression de carrière, la priorité étant donné à la recherche.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 C.  DÉGAGER LES MOYENS BUDGÉTAIRES NÉCESSAIRES
 
@@ -320,7 +306,6 @@ Les projets présentés devront proposer une organisation des enseignements perm
 Le rapporteur se réjouit de cet apport du Commissariat général à l’investissement. Deux points de vigilance néanmoins : même s’il ne s’agit pas de remettre en cause la sélection des projets par un jury indépendant, il importe de veiller à ce que les critères de sélection soient cohérents avec la politique du ministère de l’enseignement supérieur, ce qui n’a pas forcément été le cas ces dernières années ; il faudra également s’assurer que les établissements moins portés sur la technique particulière de l’appel à projets ne soient pas totalement exclus du financement de ces nouveaux cursus sauf à provoquer une inégalité des moyens entre étudiants.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 \2.  Améliorer les conditions de vie des étudiants
 
@@ -333,7 +318,6 @@ On constate par ailleurs que « les activités culturelles et sportives contribu
 Cette contribution sera en outre plus que compensée par la suppression du régime de sécurité sociale étudiante et le rattachement des étudiants au régime général. Cela permettra un meilleur accès aux soins des étudiants et des remboursements plus rapides. Cela permet aussi la suppression de la cotisation de 217 euros dont devaient s’acquitter les étudiants entraînant ainsi un gain de pouvoir d’achat de 100 millions d’euros, dès la rentrée 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -358,7 +342,6 @@ Dans le cadre du groupe de travail, nous avons entendu un très grand nombre d�
 Des mesures fortes et structurelles sont donc indispensables pour réorienter notre système. Ce projet de loi ne traite pas uniquement du mode d’affectation dans le supérieur, mais plus largement de la réussite dans le premier cycle. Le plan étudiant porte également sur l’orientation au lycée, sur l’information des lycéens… Autant de sujets qui ne relèvent pas tous de la loi.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Nous ne pouvons pas accepter un taux d’échec en licence de 60 %. Cela témoigne d’un problème d’orientation avant le bac, puis, après le bac, d’un problème d’orientation dans les différentes filières. C’est pourquoi un accompagnement personnalisé sera proposé à chacun.
 
@@ -371,7 +354,6 @@ Je vous proposerai d’abord d’inscrire dans la loi la notion de « cadrage na
 Le deuxième amendement porte sur le périmètre de la nouvelle plate-forme. Toutes les formations de l’enseignement supérieur n’étaient pas présentes sur la plate-forme Admissions post-bac (APB). Cela posait un problème de lisibilité du système pour les jeunes et leurs familles, puisqu’il fallait déposer des candidatures à différents endroits, mais également pour le fonctionnement même du système : en attendant de savoir s’ils étaient acceptés par certaines filières sélectives non répertoriées dans APB, les étudiants retenaient par sécurité une place via APB, afin de disposer d’une corde de rappel pour le cas où ils ne seraient pas retenus dans les filières auxquelles ils avaient postulé. Des places étaient ainsi bloquées en attendant des réponses des premiers établissements. Il me paraît donc important d’inscrire dans la loi que l’ensemble des formations supérieures seront présentes sur cette nouvelle plate-forme.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Mon troisième amendement vise à garantir que les bacheliers en situation de handicap se voient proposer une solution adaptée. Ce texte encourage la mobilité, qui permet de découvrir la France, les autres, parfois le monde ; mais certains bacheliers, dont la situation est particulière, doivent recevoir une réponse particulière.
 
@@ -390,7 +372,6 @@ Ce travail ne s’achève évidemment pas avec l’examen en commission : nous f
 Cette méthode collective, fondée sur l’approfondissement des sujets et sur la mobilisation de l’ensemble des sensibilités de la commission, fait aujourd’hui ses preuves. Les amendements que vous examinerez en témoignent : ils s’éloignent parfois du texte ou de l’intention du Gouvernement, et nous aurons naturellement l’occasion d’en discuter. Mais ils traduisent toujours une compréhension forte des enjeux de ce texte et un souci de l’améliorer. Je tiens donc à remercier l’ensemble des commissaires de s’être pleinement saisis de ce texte, dans des délais, je le redis, très contraints.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Ces délais s’imposent à nous. La crise du tirage au sort que nous avons connue cet été, la mise en demeure de la Commission nationale de l’informatique et des libertés (CNIL) qui nous interdisait de conserver en l’état la plate-forme APB, et enfin le fait que la procédure d’entrée en premier cycle se prépare dès le début de l’année civile nous obligent : une nouvelle procédure doit être mise en place pour 2018, et nous devons préparer la rentrée universitaire le plus tôt possible.
 
@@ -399,7 +380,6 @@ Ces délais s’imposent à nous. La crise du tirage au sort que nous avons conn
 Ces attendus seront désormais au cœur des « parcours de réussite » mis en place par le projet de loi ; ils baliseront la voie des lycéens et futurs étudiants en donnant à tous les points de repère qui restaient jusqu’ici tacites, ce qui créait de fait de profondes inégalités face à l’information. La transparence devient un principe cardinal, puisque tout lycéen aura désormais accès aux attendus, sur la plate-forme, pour chacune des formations de premier cycle. Ainsi, chacun, quel que soit son milieu ou son lycée d’origine, aura le même niveau d’information pour construire son projet et se situer par rapport aux attentes des équipes pédagogiques du supérieur. Ces attendus feront l’objet d’un cadrage national, car si je souhaite bien sûr, dans le respect du principe d’autonomie, que les universités puissent préciser et adapter ces attendus pour refléter les singularités de leur formation, cela ne peut se concevoir que sur la base d’un texte commun national qui fera référence et garantira la cohérence et la lisibilité de l’offre de formation sur l’ensemble du territoire.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Vous avez souhaité, monsieur le rapporteur, que la loi mentionne explicitement ce cadrage national. Je n’y vois bien entendu aucun inconvénient, mais j’ajoute qu’il y aura aussi un texte réglementaire, auquel seront adossés les résultats des travaux que nous avons conduits avec les différentes conférences des doyens, et sur la base desquels je serai amenée, dans le dialogue et avec les présidents d’université, à prendre les arbitrages nécessaires.
 
@@ -412,7 +392,6 @@ Ce texte ne se réduit pas à la mise en place de la plate-forme « Parcoursup �
 Je veux aussi le dire très clairement : la plate-forme est un outil technique ; elle n’a pas de valeur en soi. Sur le strict plan technique, APB fonctionnait parfaitement, ce qui ne l’a pas empêché de tirer au sort plus de 66 000 étudiants et de priver des milliers de jeunes bacheliers d’affectation cet été. C’est ce paradoxe qu’il faut accepter d’affronter : APB n’est pas un échec technique, mais un échec politique. En fait, personne n’a assumé les règles qui gouvernaient la plate-forme : le tirage au sort, bien sûr, mais aussi la priorité absolue donnée aux candidats de l’académie, ce qui interdisait de fait aux nouveaux bacheliers de sortir de leur académie s’ils souhaitaient rejoindre une filière en tension. Plus généralement, une myriade de règles s’était développée au fil du temps, au sein de l’outil lui-même, pour répondre à des besoins spécifiques, comme ceux des étudiants handicapés, pour traiter des problèmes de périmètre ou encore pour régler la situation des candidats issus des lycées français de l’étranger – qui sont passés, année après année, de la priorité absolue à l’absence totale de priorité en passant par toute la gamme intermédiaire…
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Ces règles ont structuré l’entrée dans l’enseignement supérieur de centaines de milliers de jeunes ; elles ont écarté certains bacheliers des formations ; elles ont donné une priorité à d’autres. Pourtant, elles n’avaient jamais été discutées par le Parlement, jamais été publiées dans un décret, jamais été adoptées dans les formes juridiques requises. Dès lors, APB pouvait être considéré comme une « boîte noire » que nul ne pouvait prendre le risque d’ouvrir sans mettre en péril tout le système.
 
@@ -427,7 +406,6 @@ Cet éventail de choix ne peut pas et ne doit pas être abstrait. Il faut mettre
 Remettre de l’humain au cœur de l’entrée en premier cycle, cela veut dire aussi que l’inscription en premier cycle n’est pas une formalité administrative, mais un choix personnel, un moment pédagogique. Ce n’est pas une question de masse, c’est un sujet individuel. Nous vous proposons donc de définir un principe simple : toutes les formations, sans exception, devront proposer des modalités d’accompagnement pédagogique adaptées à la diversité des profils, afin de donner à chacun toutes les chances de réussir. Cela passe par une analyse des acquis, des compétences, des profils, et des projets de chacun.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Ce sont ces choix politiques qui sont au cœur du projet de loi, et notamment de son article premier. Je suis convaincue qu’ils peuvent nous rassembler très largement. Je l’ai constaté tout au long de la concertation que j’ai organisée avec l’ensemble des acteurs de l’enseignement supérieur et de la recherche, comme au cours des échanges que j’ai pu avoir avec nombre d’entre vous : le choix de l’humain rassemble largement.
 
@@ -438,7 +416,6 @@ Ma responsabilité comme ministre, et votre responsabilité comme législateur, 
 Bien entendu, tout ne se fera pas en un jour. Ce projet de loi marque le début d’une transformation qui s’étendra sur tout le quinquennat. Mais dès la rentrée prochaine, la différence sera visible dans les universités, car elles attendaient cette possibilité. Cette différence sera d’abord visible pour les étudiants les plus fragiles et pour ceux dont la réussite ne s’inscrit pas dans des parcours tout tracés, pour ceux qui aujourd’hui ne sont pas accompagnés dans un système qui n’est de toute manière pas conçu pour eux. Si nous voulons accomplir la démocratisation de notre enseignement supérieur, si nous voulons remettre l’université au cœur du progrès individuel comme du progrès collectif, ce sont ces bacheliers que nous devons prioritairement accompagner et épauler. Ils sont au cœur du projet de loi. Ils bénéficieront de parcours adaptés, pourront avancer à leur rythme, et auront ainsi de vraies chances de réussir.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Il y aura des pourcentages minimaux de boursiers dans les formations dont les capacités d’accueil sont inférieures au nombre de candidats. C’est là un vrai progrès social, inscrit dans ce projet de loi, qui garantit l’ouverture sociale des formations les plus demandées.
 
@@ -451,7 +428,6 @@ Au cœur du plan étudiant, il y a une conviction : la réussite n’est pas seu
 Ce n’est pas acceptable. C’est la raison pour laquelle le gouvernement vous propose de supprimer la délégation de gestion afin de permettre aux étudiants de bénéficier du même niveau de services et d’accès aux soins que l’ensemble de la population. Les nouveaux étudiants seront concernés dès la rentrée 2018. C’est une évolution profonde, mais nécessaire. Il est bien entendu essentiel, en parallèle, d’accompagner les personnels et d’être attentifs au devenir des entreprises que sont les mutuelles étudiantes ; c’est la raison pour laquelle l’ensemble des étudiants ne basculera qu’à la rentrée 2019. Le Gouvernement a souhaité garantir la reprise des personnels par les caisses primaires d’assurance maladie (CPAM). Elle interviendra de plein droit. Quant aux mutuelles elles-mêmes, elles poursuivront leur activité d’assurance complémentaire. Elles sauront, j’en suis certaine, trouver une nouvelle place et un nouvel équilibre grâce à leur expertise dans le suivi d’un public singulier, ce qui constitue à l’évidence un avantage compétitif.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 La fin de la délégation de gestion ne signifie en aucun cas un recul de la prise en charge des étudiants ; c’est au contraire l’occasion de revisiter en profondeur et de renforcer nos politiques de prévention et de soins à destination des étudiants. À l’échelle nationale, les fonds de prévention vont dégager des lignes de soutien particulières ; à l’échelle territoriale, nous allons renforcer les services universitaires de médecine préventive et de promotion de la santé (SUMPPS) et créer de nouveaux centres de santé dans les universités, qui interviendront dans un cadre rénové de coopération en matière de santé et de prévention, au service des étudiants. Les organismes complémentaires y auront toute leur place.
 
@@ -462,7 +438,6 @@ Ce nouveau dispositif permettra de rénover en profondeur la vie étudiante, en 
 Enfin, si nous avons souhaité confier aux centres régionaux des œuvres universitaires et sociales (CROUS) le recouvrement de cette contribution, c’est très simplement parce que cette contribution n’est pas un droit d’inscription supplémentaire qui serait dû à un établissement déterminé, mais une contribution au service de la vie étudiante dans son ensemble, demandée à tout étudiant, qu’il soit inscrit à l’université ou dans une école, que l’établissement soit public ou privé. Or, l’interlocuteur naturel ouvert par principe à tout étudiant, c’est le CROUS. Celui-ci jouera au demeurant essentiellement un rôle de collecteur : la très grande majorité du produit de cette contribution sera en effet reversée aux établissements eux-mêmes, afin qu’ils mettent en place leur politique de soin et de vie étudiante.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Je sais, enfin, qu’un certain nombre d’entre vous souhaite que la liste des établissements bénéficiaires du produit de cette contribution soit complétée. Si je ne suis pas hostile par principe à cette idée, j’estime que, là aussi, nous devons nous donner le temps de mesurer les effets concrets d’une telle évolution et d’en avoir une approche globale. Ce travail peut éventuellement être mené d’ici à la séance publique. Je me permets seulement de faire remarquer qu’une fois cette évolution inscrite dans la loi, toute nouvelle modification nécessitera de repasser par la loi : le véhicule législatif n’est donc peut-être pas le plus approprié.
 
@@ -475,7 +450,6 @@ Mieux se soigner, telle est l’ambition affichée par l’un des volets du Plan
 Le régime de sécurité sociale étudiante a en effet montré ses limites au cours des dernières années. Les étudiants cotisaient 217 euros chaque année pour être affiliés au régime général obligatoire, alors même qu’ils n’étaient pas salariés, et sans que cela leur garantisse un accès effectif aux soins.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Plusieurs rapports se sont ému des difficultés rencontrées par les étudiants pour faire valoir leurs droits à la protection sociale. L’association UFC-Que choisir en 2012, puis le Défenseur des droits en 2015, ont recueilli des témoignages accablants : délais de remboursement pouvant atteindre une année, taux de décroché insuffisant, absence de réponse téléphonique aux réclamations dans la plupart des cas…
 
@@ -490,7 +464,6 @@ Quelques avancées ont d’ores et déjà eu lieu, notamment avec la loi de fina
 Par ailleurs, face à d’importantes difficultés financières, la mutuelle LMDE a été mise sous sauvegarde judiciaire et a conclu un partenariat avec la Caisse nationale assurance maladie des travailleurs salariés (CNAMTS) le 1er octobre 2015. Depuis, elle ne gère plus que l’accueil au guichet et les affiliations, et le service offert aux étudiants s’est notablement amélioré selon la CNAMTS et la direction de la sécurité sociale. Le taux de décroché s’élève désormais à 92 % et le délai moyen de remboursement pour les feuilles de soins électroniques est de six jours.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 L’article 3 du projet de loi poursuit cette logique en mettant fin à la délégation de gestion du régime obligatoire d’assurance maladie des étudiants. Les mutuelles pourront continuer à proposer des prestations au titre de la couverture complémentaire et à mettre en œuvre des actions de prévention. Les étudiants relèveront désormais du régime de leurs parents, et leurs conditions d’affiliation seront simplifiées : ils n’auront plus à s’inscrire à une mutuelle au début de chaque année universitaire – ce qui évitera les risques de rupture de droits – ni à opérer de transfert de régime à la fin de leurs études dans la grande majorité des situations.
 
@@ -509,7 +482,6 @@ La médecine préventive n’est pas oubliée, puisqu’une nouvelle contributio
 Telles sont les principales évolutions proposées par ce texte, qui ne pourront que contribuer à améliorer la couverture santé des étudiants, à simplifier leurs démarches administratives et, plus largement, à améliorer leurs conditions de vie.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Mme Anne Brugnera. Madame la ministre, au nom des députés du groupe de La République en Marche, permettez-moi tout d’abord de vous remercier pour le travail de concertation et de co-construction mené pour l’élaboration de ce projet de loi portant sur un sujet qui vous est cher, ainsi que pour la clarté de vos propos.
 
@@ -528,7 +500,6 @@ Nous proposerons au cours de cette commission des amendements cohérents avec l�
 Nous sommes par ailleurs attachés au principe de l’année de césure, à la valorisation de l’engagement des étudiants, ainsi qu’au suivi et à l’évaluation de cette future loi.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 Je conclus en réaffirmant que les députés de La République En marche sont heureux de participer au travail sur ce texte, dans le cadre de l’examen en commission, mais aussi lors de son prochain examen en séance publique. Vous pouvez compter sur notre engagement et sur notre implication. Notre jeunesse a trop souffert des fausses promesses et des dénigrements ; nous voulons aujourd’hui lui apporter la confiance par le pragmatisme.
 
@@ -545,7 +516,6 @@ Nous nous interrogeons également au sujet de la chronologie. Si nous avons bien
 Enfin, de nombreux concepts restent très vagues, notamment celui des « attendus » censés remplacer les prérequis conditionnant l’accès des bacheliers à l’université. Certes, vous nous avez parlé d’arrêtés à venir ; toujours est-il que bien des choses mériteraient d’être précisées. Notre groupe présentera donc plusieurs amendements dans ce sens, et qui s’attacheront également à élever le niveau d’exigence de votre texte afin d’apporter des réponses à la hauteur des attentes de nos concitoyens.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 M. Philippe Berta. Je tiens tout d’abord à remercier notre rapporteur et les administrateurs qui l’accompagnent pour la qualité du travail d’audition mené durant ces dernières semaines.
 
@@ -562,7 +532,6 @@ Dans le domaine de la santé, nous ne pouvons que nous féliciter de la volonté
 Dans la même logique de simplification et d’efficacité, la fusion des diverses contributions « vie étudiante » prévue dans le texte rendra le système plus lisible et beaucoup plus cohérent. Pour atteindre pleinement cet objectif, il nous paraît important que l’ensemble des établissements compétents en ce domaine soient de potentiels bénéficiaires et participent à une programmation commune des actions dites « vie étudiante ».
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Je conclurai sur deux autres apports incontestables du texte : l’élargissement du dispositif « meilleurs bacheliers » à l’ensemble des formations de l’enseignement public constitue un progrès, notamment pour les meilleurs bacheliers des filières professionnelles et technologiques ; le renforcement du droit à l’année de césure va améliorer la professionnalisation, la mobilité internationale et l’épanouissement des étudiants.
 
@@ -577,7 +546,6 @@ Il vise également à personnaliser davantage les parcours en proposant des form
 Il y a urgence à agir pour réformer, à mieux orienter les lycéens avant leur entrée à l’université et à les accompagner davantage tout au long de leur parcours universitaire afin de favoriser leur insertion professionnelle. Notre groupe aborde donc avec bienveillance l’examen de ce projet de loi et examinera favorablement les mesures qui contribuent à replacer l’accompagnement et la réussite de tous au cœur de l’université.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Mme George Pau-Langevin. Si les membres du groupe de la Nouvelle Gauche abordent l’examen de ce projet de loi dans un état d’esprit positif, ils ont le sentiment que l’ambition du texte n’est pas à la hauteur du problème posé. L’afflux massif d’étudiants dans l’enseignement supérieur est une réalité connue de tous : on compte huit fois plus d’inscriptions qu’il y a cinquante ans. Nous devons de surcroît modifier la plate-forme APB afin de répondre aux exigences de la loi sur la République numérique, qui impose que le système et son fonctionnement soient clairs pour tous.
 
@@ -594,7 +562,6 @@ Pour ce qui est de la contribution unique à la vie étudiante, l’idée d’un
 Enfin, la somme de 500 millions d’euros supplémentaires engagés sur cinq ans par le Gouvernement pour créer des places dans les filières en tension et les filières courtes professionnalisantes nous paraît nettement insuffisante pour atteindre les objectifs recherchés.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Mme Marie-George Buffet. Madame la ministre, vous avez, à juste titre, insisté sur le fait qu’il était urgent de sortir du système inhumain du tirage au sort, qui provoquait un véritable gâchis pour les jeunes empêchés de rejoindre telle ou telle filière de l’enseignement supérieur à laquelle ils se destinaient.
 
@@ -609,7 +576,6 @@ C’est la raison pour laquelle notre groupe présentera un certain nombre d’a
 L’intégration des étudiants au régime général de la sécurité sociale me paraît constituer un progrès, tant les dysfonctionnements s’étaient aggravés au cours des dernières années. Par ailleurs, cela va peut-être représenter un gain en termes de pouvoir d’achat pour certains étudiants. Je regrette cependant que des mesures complémentaires n’aient pas été prises pour améliorer l’accès aux soins des étudiants, qui constitue un véritable enjeu de santé publique. Nous présenterons donc également plusieurs amendements visant à améliorer la prise en charge médicale des jeunes en termes de prévention et de suivi.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 Mme Sabine Rubin. Madame la ministre, nous ne pouvons que saluer un texte portant le titre si prometteur : « Projet de loi relatif à l’orientation et à la réussite des étudiants ». Nous partageons la volonté de prodiguer une meilleure orientation et un meilleur accompagnement pour la réussite de l’ensemble des étudiants ; nous saluons enfin la disparition du tirage au sort, ce qui était plus que nécessaire. Mais pourquoi y avait-il besoin d’un tirage au sort ? Pour une raison très simple : parce qu’il manquait des places.
 
@@ -626,7 +592,6 @@ Enfin, nous sommes opposés aux parcours qui contractualisent la réussite des �
 Pour conclure, c’est sur la faisabilité même de ce projet de loi que nous nous interrogeons.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Mme Fabienne Colboc. L’article 5 permet à un étudiant de premier cycle de demander un temps de césure afin de s’engager dans un projet professionnel, entrepreneurial, associatif, civique, linguistique ou personnel dans le cadre d’une convention entre l’étudiant et l’établissement d’inscription.
 
@@ -643,7 +608,6 @@ Mme Sylvie Charrière. Madame la ministre, je tiens tout d’abord à vous féli
 Je me félicite également que vous inscriviez à l’alinéa 8 de l’article 1er du projet de loi la possibilité pour l’autorité académique de fixer, lorsqu’une filière est en tension, un pourcentage minimal de bacheliers bénéficiant d’une bourse nationale ainsi que des pourcentages maximums de bacheliers résidant dans une autre académie. Ces deux dispositions permettront de garantir une plus grande mixité sociale et géographique dans nos établissements.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 S’il est important d’accorder cette autonomie à l’autorité académique, ne serait-il pas judicieux de garantir une plus grande transparence en lui demandant de rendre ces pourcentages publics afin de s’assurer que toutes les académies favorisent bien la mixité sociale que nous souhaitons renforcer ?
 
@@ -658,7 +622,6 @@ L’article 4 prévoit que cette contribution « est instituée au profit des ly
 M. Régis Juanico. Madame la ministre, chacun s’accorde à reconnaître que le tirage au sort est un immense gâchis pour les étudiants qui sont concernés dans les filières en tension. Si nous partageons les inquiétudes du Gouvernement sur les aléas liés à la plate-forme APB, il convient de rappeler que le taux de satisfaction des premiers vœux du candidat s’élève à 93 % pour les premières années concernant les filières de santé, à 76 % pour le droit et à 70 % en psychologie. Il ne faudrait pas laisser croire, comme on a pu l’entendre ces dernières semaines, que tous les étudiants ou presque étaient tirés au sort.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 Aujourd’hui, vous nous proposez une nouvelle plate-forme, « Parcoursup », qui abandonne l’algorithme au profit d’un système plus sélectif. Quels moyens humains et financiers sont prévus pour assurer le bon fonctionnement de cette plate-forme ? Qui dispensera le parcours avec des travaux dirigés et la méthodologie supplémentaires si le bachelier reçoit la fameuse réponse « oui si » évoquée tout à l’heure par Marie-George Buffet ?
 
@@ -677,7 +640,6 @@ La deuxième phrase de l’alinéa 4 de l’article 1er précise que l’inscrip
 Mme Constance Le Grip. Ma question concerne la nouvelle plate-forme « Parcoursup ». Je rappelle que le Conseil d’État s’interroge quant au calendrier extrêmement tendu et contraint dans lequel la réforme doit entrer en vigueur, avec notamment toutes les exigences liées à la législation sur l’informatique et les libertés. Pensez-vous pouvoir finaliser à temps et de manière totalement optimale la mise en place de la nouvelle plate-forme ? Quels bénéfices attendez-vous de la fin de la hiérarchisation des vœux ? Cette non-hiérarchisation des vœux n’est-elle pas susceptible au contraire d’entraîner un allongement du délai d’attente et donc peut-être un certain engorgement des procédures ?
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 M. le rapporteur. La nouvelle procédure en commission amène le rapporteur à s’exprimer avant le Gouvernement, alors que vous vous êtes tous adressés à la ministre pour avoir des réponses à vos questions…
 
@@ -692,7 +654,6 @@ Je remercie Mme Descamps pour son intervention, ainsi que Mme Pau-Langevin qui a
 Madame Buffet, nous ne partageons pas le même point de vue sur cette réforme, mais comme vous, je pense que la santé des jeunes est un sujet très important qu’il convient d’aborder. Vous parlez de l’accès aux soins mais on ne saurait oublier la prévention, car il s’agit d’un public spécifique, dont les problématiques de santé sont particulières. Il est important d’y travailler ensemble, peut-être dans le cadre de la commission, et de réfléchir d’ici à l’examen du texte en séance publique à la façon dont on peut améliorer les choses. J’ai moi-même là-dessus quelques idées : la participation des jeunes à l’élaboration de leur politique de santé, par exemple, pour qu’elle soit plus ciblée et sur-mesure. En tout cas, il serait utile d’avoir un panorama de la santé des jeunes. Vous proposez notamment un amendement qui demande un rapport sur le sujet. Pour ma part, je suis tout à fait prêt à lui donner un avis favorable afin d’avoir d’un état des lieux précis sur la santé des jeunes dans notre pays – cela fait cinq ou six ans que cela n’a pas été fait.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Madame Rubin, vous vous focalisez totalement sur la question des places. Au demeurant, le Gouvernement a annoncé une augmentation de leur nombre, ce qui permettra d’accueillir 130 000 étudiants supplémentaires dans les cinq ans qui viennent. Mais on ne peut considérer que le problème se résume au seul nombre de places, sinon nous n’aurions pas 60 % d’échecs en licence et autant de réorientations. Trop étudiants ont été orientés dans des filières dans lesquelles ils n’ont pas réussi à s’épanouir parce qu’elles n’étaient pas faites pour eux et qu’elles ne correspondaient pas à leurs attentes, parce qu’ils n’avaient pas d’informations sur la maquette pédagogique, parce qu’ils ne savaient pas exactement ce qui y était dispensé.
 
@@ -705,7 +666,6 @@ Madame Le Grip, vous avez considéré qu’il s’agissait d’un texte minimali
 Mme la ministre. Je commencerai par vous rappeler la chronologie de ce texte, qui a fait l’objet d’un long travail intergouvernemental. Il ne vous aura pas échappé que l’objectif est de faire de la formation un outil de progression et d’amélioration de la vie de tout un chacun, qu’il s’agisse d’apprentissage, de formation tout au long de la vie, d’enseignement supérieur ou de la réforme du baccalauréat pour laquelle Jean-Michel Blanquer commence la concertation. Il faut bien se rendre compte que la réforme du baccalauréat se construit sur les trois années du lycée : en admettant que l’on progresse rapidement, le nouveau baccalauréat ne sera pas effectif avant 2021. J’ajoute que ce n’est pas une erreur chronologique que le supérieur définisse ses attendus pour que l’on construise un baccalauréat qui, je vous le rappelle, est le premier diplôme de l’enseignement supérieur. La façon de voir les choses vaut dans un sens comme dans l’autre…
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Comme vous, j’aurais adoré trouver les réponses à vos questions dans un texte de loi ; mais bon nombre ne relèvent pas du domaine législatif. Et l’on ne peut pas prendre des décrets ou des arrêtés avant d’avoir voté la loi… Mais je vais tout de même essayer de vous en donner les orientations.
 
@@ -718,7 +678,6 @@ Le parcours personnalisé, comme son nom l’indique, sera construit par un dire
 Les critères requis pour obtenir une année de césure ne sont pas modifiés ; il est rarissime de refuser une année de césure à l’étudiant. Il s’agit d’un projet d’engagement et de réalisation personnels ou professionnels, qui est travaillé avec l’étudiant et pour lequel il s’engage à rendre un rapport. Vous me demandez si une césure donne lieu à des crédits ECTS. Cela dépend du projet de l’étudiant : certaines années de césure permettent d’obtenir des crédits ECTS, d’autres non. Pour ce qui est du maintien de la bourse, on en reste au droit commun, c’est-à-dire à ce qui s’applique actuellement.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Le projet de loi n’a pas pour objectif d’exclure les étudiants des écoles consulaires des accompagnements prévus. Si la rédaction actuelle pose problème, je suis tout à fait disposé à la modifier.
 
@@ -731,7 +690,6 @@ Pour ma part, j’ai toujours parlé de 30 % d’abandons, de 30 % d’échecs e
 À vous entendre, monsieur Juanico, la fiche « Avenir » stresse les équipes pédagogiques… Mais ce n’est pas nous qui l’avons inventée ! Il n’est absolument pas question de revenir sur l’idée selon laquelle l’orientation doit démarrer le plus tôt possible, y compris dès la sixième. Nous avons mis très rapidement en place ce dispositif afin que les professeurs s’en emparent dès l’année de terminale. Cette construction de l’orientation tout au long des cycles du collège et du lycée est une bonne idée, mais il ne faut pas que cela stresse les équipes pédagogiques. On a aussi le droit d’aborder l’université en souhaitant avoir une formation beaucoup plus pluridisciplinaire pour découvrir aussi ce que sont les disciplines dans l’enseignement supérieur : ce n’est pas toujours la même chose qu’une discipline de terminale.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 En revanche, je ne suis pas d’accord lorsque vous dites qu’il y a eu peu de tirages au sort. Certes, 66 000 tirages au sort représentent moins de 10 % du total, mais on ne peut pas dire que ce n’est pas beaucoup, surtout pour ceux qui n’ont pas eu de chance…
 
@@ -752,12 +710,10 @@ Enfin, madame Faucillon, vous m’interrogez sur la préservation des données p
 M. le rapporteur. Effectivement, il n’y a pas d’inquiétude à avoir dans la mesure où depuis la réforme de la protection universelle maladie (PUMA), le statut d’ayant droit a été supprimé : les jeunes sont dorénavant des assurés autonomes. Par ailleurs, des mesures spécifiques ont été prises l’an dernier pour les mineurs en ce qui concerne les questions spécifiques de la contraception et de l’IVG, afin de les rendre gratuites et anonymes.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 Lors des auditions, nous avons posé à M. Nicolas Revel, le directeur général de la caisse nationale d’assurance maladie, la question des remboursements. Il s’est engagé à ce que des efforts soient faits pour que les jeunes puissent mettre à jour leur compte Ameli, par voie dématérialisée et entrer leurs données bancaires personnelles afin que leurs remboursements arrivent sur leur compte et non plus sur celui de leurs parents. Vous n’avez donc pas d’inquiétude à avoir en la matière.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 # II. EXAMEN DES ARTICLES
 
@@ -778,7 +734,6 @@ Même si une telle affirmation peut surprendre au regard de la chronique médiat
 S’appuyant sur l’expérience acquise par l’Institut national polytechnique (INP) de Toulouse pour la gestion commune de l’ensemble des concours d’entrée dans les écoles d’ingénieurs, le portail admission post-bac (APB), initialement conçu pour les classes préparatoires aux grandes écoles, a fait l’objet d’une généralisation à la quasi-totalité des formations de première année de l’enseignement supérieur français en 2009.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Comme l’explique la Cour des comptes dans son récent et très complet rapport (1), « la mise en place d’APB a permis de rassembler en un même lieu l’ensemble de l’information et des démarches relatives à l’admission dans le premier cycle de l’enseignement supérieur, qu’il s’agisse de filières sélectives ou non sélectives ».
 
@@ -795,7 +750,6 @@ Ce coût limité s’explique par le fait que l’application est conçue pour q
 (1) « Admission post-bac et accès à l’enseignement supérieur – un dispositif contesté à réformer », rapport public thématique, octobre 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 \2. Un dispositif opaque ayant conduit à un tirage au sort inacceptable
 
@@ -814,7 +768,6 @@ Comme l’explique la Cour des comptes, « la sélection des candidats pour tout
 La question de l’opacité des processus d’inscription dans les établissements pourrait donc être posée. Les établissements d’enseignement supérieur sont aujourd’hui libres de déterminer leur processus de sélection, dont les modalités et les critères sont rarement publics, de sorte que les candidats ne savent pas forcément comment leur dossier va être examiné.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 # b. Une incapacité à gérer l’augmentation massive de bacheliers
 
@@ -851,7 +804,6 @@ Source : Cour des comptes. Services APB. Les CPGE incluent les classes préparat
 [^50]: 50 000
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 La plate-forme a donc été amenée à gérer des situations, de plus en plus fréquentes, dans lesquelles le nombre de places dans des filières non-sélectives était insuffisant pour satisfaire toutes les demandes.
 
@@ -870,7 +822,6 @@ Mais, poursuit la Cour, « l’approche quantitative ne peut néanmoins rendre c
 Le rapporteur ne peut que partager ce constat : le recours au tirage au sort pour affecter des bacheliers dans l’enseignement supérieur, au regard de l’impact majeur de son résultat, est tout simplement inacceptable. Les événements de l’été 2017 ont nui à la crédibilité de la parole publique.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 \3. La campagne APB 2017 : quelles données ?
 
@@ -895,7 +846,6 @@ En tenant compte de la procédure complémentaire et des démissions en cours de
 Néanmoins, même si ces taux sont élevés et en progression depuis la mise en place de la plateforme de préinscription, ils ne reflètent pas totalement la satisfaction des vœux prioritairement exprimés par les candidats. Ainsi, en 2017, le nombre de candidats ayant obtenu une proposition d’admission correspondant à leur vœu n° 1 est de 53,4 % pour l’ensemble des candidats, de 62,6 % pour les candidats ayant réussi les épreuves du baccalauréat général, de 49,6 % pour les lauréats du baccalauréat technologique et de 40 % pour les titulaires du baccalauréat professionnel.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 Et le taux de satisfaction (quel que soit le profil du candidat) sur le premier vœu lorsqu’il porte sur la PACES est de 98 %, de 80 % pour le droit, de 75 % en psychologie et de seulement 65 % pour les STAPS.
 
@@ -912,7 +862,6 @@ Insatisfaisante en ce qu’elle conduit à procéder à des tirages au sort, la 
 Comme l’explique la Cour des comptes dans son rapport précité, l’article L. 612-3 du code de l’éducation, qui régit l’accès au premier cycle de l’enseignement supérieur, n’intègre dans sa rédaction actuelle « qu’une allusion à la procédure APB, évoquant un dispositif de " préinscription " : " tout candidat est libre de s’inscrire dans l’établissement de son choix, sous réserve d’avoir, au préalable, sollicité une préinscription ". Cette précision intégrée en 2007 dans le cadre du vote de la loi relative aux libertés et responsabilités des universités, ne prévoit donc pas une procédure centralisée par le ministère, ni ne détermine de périmètre contraignant à la participation des formations publiques ou privées à APB. Une procédure de préinscription mise en place au sein de chaque établissement répondrait parfaitement à l’exigence légale ».
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Par ailleurs, le tirage au sort qui est pratiqué par l’algorithme lorsque les critères légaux sont épuisés s’est pratiqué jusqu’en 2017 sans fondement réglementaire. C’est ce qu’a soulevé un requérant en 2016 devant un tribunal administratif, ce dernier constatant que l’article L. 612-3 prévoyait une réglementation d’application et que celle-ci n’avait jamais été prise. Il en a déduit que le recours au tirage au sort était dépourvu de base juridique et conclu que le refus du recteur de procéder à l’inscription du candidat au motif que son nom n’avait pas été tiré au sort par APB était entaché d’erreur de droit. Cet écart entre la loi d’un côté et l’application concrète d’une plateforme informatique de l’autre, pose une question plus large sur la place des algorithmes dans notre pays, et le risque de dévoiement de la loi.
 
@@ -929,7 +878,6 @@ Même si l’on ne saurait préjuger de la décision finale du Conseil d’État
 Le dispositif APB actuel souffre d’une autre fragilité juridique, cette fois au regard de la loi n° 78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés. Par une décision du 30 août 2017, la Commission nationale de l’informatique et des libertés (CNIL) a en effet mis en demeure le ministère de l’Enseignement Supérieur, de la recherche et de l’innovation, de mettre fin, dans un délai de trois mois (éventuellement prolongeable) aux nombreux manquements constatés au regard de la législation. Et, fait assez rare, le bureau de la CNIL a décidé de rendre publique cette décision compte tenu du nombre de personnes concernées et de la gravité des faits.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 La décision constate en effet de nombreuses infractions à la législation.
 
@@ -946,7 +894,6 @@ Or, ces faits constituent un manquement à l’article 39-I-5 de la loi du 6 jan
 Enfin, il est reproché au dispositif un manquement à l’obligation d’assurer la sécurité et la confidentialité des données gérées par un sous-traitant : en effet, la convention relative au portail APB conclue entre le ministère de l’Éducation Nationale et l’INP de Toulouse ne prévoit pas de clauses relatives aux obligations du sous-traitant en matière de sécurité et de confidentialité des données à caractère personnel.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 Les manquements constatés par la CNIL sont donc nombreux et importants, obligeant ainsi le ministère à revoir sa copie.
 
@@ -963,7 +910,6 @@ Publié en avril 2017, le rapport d’Étalab (2) est très clair sur le cadre j
 (1) Service interministériel rattaché au Premier ministre, la mission Étalab, au sein du Secrétariat général pour la Modernisation de l’Action Publique (SGMAP), est en charge de l’ouverture des données publiques (« open data ») et de la promotion d’une action publique plus transparente et collaborative (« gouvernement ouvert »). (2) https://www.data.gouv.fr/s/resources/rapport-sur-les-conditions-douverture-du-systeme-admission-post- bac/20170421-101632/20170420_Rapport-Etalab-missionAPB-VF.pdf
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Comme le rappelle le rapport, « cette doctrine a été ensuite consacrée par le législateur à l’article 2 de la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique. Ainsi les codes sources, et donc les algorithmes, sont des documents administratifs communicables ».
 
@@ -984,7 +930,6 @@ TIRAGE AU SORT
 L’article premier du projet de loi réécrit quasi-intégralement l’article L. 612-3 du code de l’éducation. Il réaffirme le principe d’ouverture du premier cycle à tous les étudiants titulaires d’un baccalauréat tout en donnant le dernier mot à l’étudiant dans le choix de ses études. Il met fin au tirage au sort dans les filières sous tension en le remplaçant par un classement permettant d’intégrer les élèves ayant le plus de chance de réussir le cursus. Il prévoit enfin une adaptation des enseignements afin de tenir compte de la diversité des étudiants et, ainsi, favoriser la réussite de chacun d’entre eux.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 La nouvelle rédaction de l’article L. 612-3 apporte donc une base juridique solide à la nouvelle plate-forme Parcoursup qui va gérer les inscriptions pour la rentrée 2018.
 
@@ -1005,7 +950,6 @@ Chronologiquement, il est précédé par le II (alinéa 6) qui permet au recteur
 Dans son avis, le Conseil d’État a considéré que cette rédaction impliquait « nécessairement que l’autorité académique a la faculté, pour des motifs justifiés, de s’écarter de la proposition qui lui est transmise. Il estime que ces dispositions sont cohérentes avec la logique d’autonomie des Universités poursuivie par le législateur, principe qui, au demeurant, n’a pas valeur constitutionnelle ».
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 # a. Quelles seront les caractéristiques des formations fournies aux candidats ?
 
@@ -1022,7 +966,6 @@ Dans son avis sur le projet de loi, le Conseil d’État a considéré que le l�
 Les modalités d’élaboration de ces attendus sont donc essentielles à la fois pour le bon fonctionnement du système et pour la sécurité juridique des décisions qui seront prises sur leur fondement.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Selon les annonces du Gouvernement, l’idée est que ces attendus s’appuient sur un cadre national mais que les établissements puissent les adapter en fonction des spécificités de leur formation. Et de fait, entre une licence de psychologie très orientée vers les sciences sociales et une autre plus axée sur les neuro-sciences, on peut comprendre que les attendus soient différents. Mais seulement jusqu’à un certain point. Il est essentiel que, pour chaque formation, la dimension nationale soit prédominante, ne serait-ce qu’en raison du caractère national des diplômes, et afin d’éviter une concurrence exacerbée entre établissements.
 
@@ -1043,7 +986,6 @@ Comme l’explique la Cour des comptes dans son rapport, « les formations priv�
 Le périmètre présente néanmoins deux inconvénients : d’une part, il n’a aujourd’hui pas de base juridique de sorte qu’il n’existe aucune obligation de participer à cette procédure ; d’autre part, toutes les formations publiques ou privées répondant à ce critère ne sont pas sur APB.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Ainsi, ne figurent pas dans APB la majorité des écoles relevant du ministère chargé de la culture, un grand nombre de formations sociales et paramédicales, notamment les formations d’infirmier, une partie des écoles post-bac d’ingénieurs ou de commerce, une partie de l’offre universitaire (certaines licences sélectives notamment), Sciences Po et les Instituts d’études politiques (IEP) en région, ainsi que l’université Paris-Dauphine (dans l’annexe n° 2 de son rapport, la Cour des comptes dresse la liste complète des formations hors APB, liste relativement longue, même si, en termes d’effectifs, cela reste mineur au regard des effectifs universitaires).
 
@@ -1060,7 +1002,6 @@ Il convient de rappeler que l’objectif prioritaire du Gouvernement est de réd
 Pour les filières qui resteront, au moins à court terme, en tension, un dispositif de classement fondé sur la cohérence entre, d’une part, le projet de formation du candidat, les acquis de sa scolarité ou de ses compétences et, d’autre part, les caractéristiques de la formation est substitué au tirage au sort. Cela permettra aux formations non sélectives de faire des propositions d’admission en tenant compte de l’ensemble du parcours et du projet personnel et professionnel du candidat, de vérifier que son profil correspond aux caractéristiques de la formation et de lui offrir un parcours adapté et individualisé.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 # d. Des dispositifs spécifiques d’accès
 
@@ -1077,7 +1018,6 @@ L’étude d’impact illustre ainsi ces dispositifs : « si le nombre de candid
 Dans sa rédaction actuelle, le troisième alinéa de l’article L. 612-3 prévoit déjà la possibilité pour certaines formations d’opérer une sélection, « selon des modalités fixées par le ministre chargé de l’enseignement supérieur ». Les formations pour lesquelles ce droit est ouvert sont les « sections de techniciens supérieurs, instituts, écoles et préparations à celles-ci, grands établissements au sens du titre Ier du livre VII, et tous établissements où l’admission est subordonnée à un concours national ou à un concours de recrutement de la fonction publique. » Comme exemples de grand établissement (tel que prévu à l’article L. 717-1 du code de l’éducation), on peut citer Paris-Dauphine, l’école nationale des Chartes ou encore l’Institut d’études politiques de Paris. Comme, cela a été rappelé, la plate-forme APB a d’ailleurs été initialement conçue pour ces filières sélectives afin d’optimiser la rencontre entre les demandes des élèves et les réponses des établissements.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Le projet de loi ne modifie pas le dispositif existant, le paragraphe V (alinéa 9) du nouvel article reprenant mot pour mot la deuxième phrase du troisième alinéa précité.
 
@@ -1092,7 +1032,6 @@ L’objectif de cette disposition était d’augmenter les taux d’accès des b
 Les données de la session 2017 du portail APB confirment les tendances repérées depuis deux ans et sont révélatrices des actions positives déployées dans les académies avec l’ensemble des acteurs impliqués : alors que le nombre de candidats de terminale professionnelle demandant en premier vœu une formation de brevet de technicien supérieur (BTS) ou de BTS agricole diminue très légèrement (80 346 en 2017 contre 80 725 en 2016), le nombre de propositions des lycées à STS faites à ces candidats progresse : 56 842 en 2017 contre 50 557 en 2016. De plus, le nombre de candidats de terminale technologique demandant en premier vœu un diplôme universitaire de technologie (DUT) croît très légèrement depuis plusieurs années (25 542 en 2017 contre 25 189 en 2016) et l’on constate une légère progression du nombre de propositions faites par les IUT à ces candidats : 16 733 en 2017 contre 16 047 en 2016.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 Le VI (alinéa 10) de l’article premier reprend ce dispositif qui est un des leviers devant permettre une meilleure insertion des bacheliers professionnels et technologiques dans des formations qui leur sont normalement destinées. Il ne s’agit néanmoins pas du seul levier possible. Il convient par exemple de suivre avec attention l’expérimentation (1) qui a été lancée cette année dans trois académies (Bourgogne Franche Comté, Bretagne et Hauts de France) et qui autorise les conseils de classe de terminale des lycées professionnels à décider de l’admission en BTS des titulaires du bac professionnel.
 
@@ -1115,7 +1054,6 @@ Une autre interrogation porte sur le nombre de dossiers que les établissements 
 (1) Arrêté du 10 avril 2017 pris en application de la loi n° 2017-86 du 27 janvier 2017 relative à l’égalité et à la citoyenneté pour fixer les régions académiques dans lesquelles est conduite l’expérimentation de modalités d’admission dans une section de techniciens supérieurs pour les titulaires d’un baccalauréat professionnel.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 par nombre d’acteurs au cours des auditions. L’étude d’impact fait les hypothèses suivantes : « le nombre moyen de vœux par candidat en Licence serait de 5, ce qui correspond à l’ordre de grandeur actuel. 235 000 inscriptions en première année de Licence sont par ailleurs attendues, ce qui correspondrait à près de 1,2 million de candidatures, auquel s’ajouteraient les vœux formulés par les candidats visant principalement une filière sélective et formulant cependant au moins une candidature en Licence.
 
@@ -1132,7 +1070,6 @@ Au terme de ses auditions qui ont permis d’entendre l’ensemble des acteurs d
 Il conviendra ainsi pour les pouvoirs publics d’apporter une communication la plus claire, la plus précise et la plus transparente possible au niveau national, à chacune des étapes de la procédure. La dernière vague de la plateforme APB a considérablement miné la confiance dans la procédure d’affectation dans le supérieur. La première vague de Parcoursup devra permettre de restaurer cette confiance. La transparence sera la clé de ce succès.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 C.  LES PRINCIPALES MOFICATIONS APPORTÉES PAR LA COMMISSION.
 
@@ -1155,7 +1092,6 @@ La commission est saisie de l’amendement AC48 de Mme Marie-George Buffet.
 Mme Marie-George Buffet. Je ne vais pas réitérer les propos que j’ai tenus dans la discussion générale. Nous estimons que la possibilité pour chaque lycéen d’entrer à l’université est une question de moyens, qu’il s’agisse des infrastructures ou de l’encadrement. Nous proposons donc de supprimer l’article 1er, qui vise à instaurer une forme de sélection à l’entrée des universités.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 M. le rapporteur. Avis résolument défavorable. Cet amendement tend, en effet, à supprimer l’article 1er, autrement dit la réforme… Or celle-ci, je le répète, a pour objet de mettre fin à la pratique du tirage au sort et d’amener les jeunes étudiants vers la réussite en leur proposant un accompagnement personnalisé.
 
@@ -1188,7 +1124,6 @@ Puis elle examine l’amendement AC35 de Mme Annie Genevard.
 Mme Constance Le Grip. Nous proposons d’insérer, à la seconde phrase de l’alinéa 4, après le mot : « personnalisé », les mots : « propres aux exigences des formations proposées et ». Pour le groupe Les Républicains, la réussite des futurs étudiants dépend de leur aptitude à satisfaire aux exigences de la formation envisagée ; nous souhaitons le rappeler dans l’article socle du projet de loi.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 M. le rapporteur. Je comprends le sens de votre démarche, mais l’ajout que vous proposez ne semble pas utile. La réforme repose en effet sur le principe de l’individualisation, du sur-mesure : il s’agit de proposer des parcours adaptés à la situation de chacun. Le mot « personnalisé » englobe l’aspect que vous soulignez.
 
@@ -1209,7 +1144,6 @@ Elle en vient ensuite à l’examen de l’amendement AC117 du rapporteur.
 M. le rapporteur. C’est le premier des trois amendements que j’ai évoqués dans mon intervention liminaire. Celui-ci a pour objet de préciser le périmètre de la nouvelle plate-forme. En effet, un certain nombre de formations n’étaient pas présentes sur APB, ce qui nuisait non seulement à la lisibilité du système pour les jeunes et leurs familles, mais aussi à son fonctionnement, puisque l’on observait un phénomène de double inscription. De fait, et on peut le comprendre, ceux qui s’inscrivaient dans une filière sélective, hors APB, s’inscrivaient également sur la plate-forme afin de s’assurer une place dans un établissement au cas où ils n’obtiendraient pas leur premier choix. Nous proposons donc de préciser que l’ensemble des établissements, publics et privés, doivent participer à la plate-forme, sachant que nous fixons la date butoir à 2020 afin de leur laisser le temps de procéder, le cas échéant, aux adaptations nécessaires.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 Mme Anne Brugnera. Notre amendement AC106 a un objet analogue à celui du rapporteur. Nous sommes en effet très attachés à ce que la nouvelle plate-forme présente une information la plus complète possible aux lycéens afin qu’ils puissent s’orienter en toute connaissance de cause. Or cette information exhaustive suppose bien entendu que l’ensemble des établissements participent à la plate-forme. Nous sommes cependant conscients du chemin qui reste à parcourir pour atteindre cet objectif et des contraintes qui pèsent sur nous cette année. C’est pourquoi nous sommes également très favorables au délai proposé par le rapporteur. Nous retirerons donc notre amendement.
 
@@ -1232,7 +1166,6 @@ La commission examine l’amendement AC80 de M. Philippe Berta.
 M. Philippe Berta. Il s’agit de compléter l’information mise à disposition des candidats en portant à leur connaissance les taux de réussite et d’insertion professionnelle des formations. En tant que praticien, je suis très attaché à cet élément.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 M. le rapporteur. Nous abordons là une série d’amendements qui tendent à préciser les informations que les caractéristiques des formations doivent inclure. Je comprends ces propositions qui, pour beaucoup, sont pertinentes. Mais à vouloir dresser une liste exhaustive de ces informations, on risque d’oublier des éléments importants. Au demeurant, Mme la ministre apportera des précisions au niveau réglementaire. Je vous suggère donc de retirer votre amendement.
 
@@ -1253,7 +1186,6 @@ Mme la ministre. Je confirme que cet élément fera effectivement partie des att
 Mme Constance Le Grip. Je maintiens néanmoins mon amendement. Je comprends que les attendus sont en phase d’élaboration et nous nous en réjouissons. Mais nous ne pensions pas qu’inscrire « exigences pédagogiques » dans la loi susciterait tant de désagréments.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 La commission rejette l’amendement.
 
@@ -1286,7 +1218,6 @@ En conséquence, les amendements AC85 de M. Michel Larive, AC51 de M. Jean-Féli
 La commission en vient ensuite à l’examen de l’amendement AC12 de M. Patrick Hetzel.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 Mme Constance Le Grip. Dans son avis, le Conseil d’État a demandé que la rédaction soit précisée s’agissant des dispositifs d’accompagnement pédagogique. Nous proposons donc, par cet amendement, de préciser que ces dispositifs tiennent compte des acquis de formation et des compétences du candidat.
 
@@ -1313,7 +1244,6 @@ M. le rapporteur. En tout état de cause, il ne me paraît pas utile de l’insc
 Mme Constance Le Grip. Je maintiens l’amendement. Je prends acte du fait que, selon vous, ce qui est consacré par la Constitution, à savoir que le français est la langue de la République, ne peut figurer dans un texte de loi sur les parcours de réussite des étudiants. C’est dommage…
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 M. le rapporteur. C’est précisément parce que ce principe est consacré par la Constitution qu’il ne me paraît pas nécessaire de le redire ici.
 
@@ -1342,7 +1272,6 @@ Elle en vient ensuite à l’amendement AC87 de M. Michel Larive.
 Mme Sabine Rubin. Notre amendement tend à préciser que l’accompagnement pédagogique et le parcours de formation personnalisé proposés doivent être compatibles avec l’emploi du temps de la première année de licence de l’étudiant et qu’ils ne sauraient le conduire à suivre une année de formation supplémentaire pour obtenir la licence. Il s’agit de limiter l’augmentation des inégalités scolaires dans le cadre de la suppression de la liberté d’inscription. En effet, une année d’étude supplémentaire coûte environ 10 000 euros à l’étudiant et à sa famille : si son inscription dans la formation de son choix est conditionnée à une année d’études supplémentaire, il est très probable qu’il y renonce. Une telle sélection par l’argent ne serait pas acceptable.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 M. le rapporteur. À vous entendre, on a le sentiment que tous les étudiants obtiennent leur licence en trois ans… Or beaucoup d’étudiants redoublent. Le plan présenté par le Gouvernement et ce texte visent à anticiper les choses et à leur donner les moyens de réussir en leur offrant un accompagnement adapté. L’année de préparation n’est qu’un des outils de la large palette qui leur sera proposée pour favoriser leur réussite. Mieux vaut se préparer de façon à réussir sa licence, quitte à suivre des modules supplémentaires, plutôt que d’être contraint à un redoublement dont on connaît l’impact psychologique désastreux. Avis défavorable.
 
@@ -1359,7 +1288,6 @@ Mme Marie-George Buffet. Cet amendement tend à supprimer l’alinéa 7, qui ins
 M. le rapporteur. Avis défavorable. Vous proposez en fait de supprimer le dispositif qui met fin au tirage au sort. Je rappelle le sens de cette réforme : faire en sorte qu’il y ait le moins possible de filières en tension en renforçant l’orientation et l’information, en créant des places là où c’est nécessaire ; dans les filières qui resteraient en tension, le choix entre les candidats ne se fera plus par tirage au sort, mais en appréciant la cohérence entre leur formation, leur ambition, leurs engagements et la formation proposée. Vous proposez d’en revenir au tirage au sort… Ou alors, il y a une proposition alternative que je ne vois pas dans cet amendement.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 Mme Marie-George Buffet. Pour permettre à chacun et à chacune d’entrer à l’université, il faut y mettre les moyens nécessaires au lieu de chercher à éliminer un certain nombre de jeunes, comme va le faire cette loi !
 
@@ -1384,7 +1312,6 @@ Elle est saisie de l’amendement AC56 de M. Jean-Félix Acquaviva.
 M. Jean-Félix Acquaviva. Cet amendement vise à inclure dans les filières tendues les stages effectués par le lycéen avant le baccalauréat parmi les critères d’accès à la filière universitaire de son choix. Ces stages développent en effet une connaissance du monde du travail, une autonomie, une curiosité qu’il convient de valoriser. Il s’agit là d’un facteur décisif pour l’insertion dans le monde du travail.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 M. le rapporteur. Certes, les stages constituent un enrichissement et peuvent démontrer une motivation particulière pour intégrer telle ou telle filière. Cela étant, il ne me semble pas nécessaire d’en faire mention dans la loi. Le terme de « compétences » qui figure dans le texte recouvre cet aspect. Avis défavorable.
 
@@ -1407,7 +1334,6 @@ M. le rapporteur. Je partage pleinement votre analyse. La transparence est une p
 Cela étant, le droit commun garantit déjà la transparence des décisions administratives. Il ne me semble donc pas nécessaire d’inscrire de nouveau ce principe dans la loi. Cela ne nous empêchera pas cependant de travailler d’ici à la séance publique aux moyens d’améliorer la transparence du dispositif et des informations données a posteriori par les différents acteurs.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 Je vous demanderai donc de retirer votre amendement, monsieur Berta.
 
@@ -1432,7 +1358,6 @@ La commission examine l’amendement AC57 de M. Jean-Félix Acquaviva.
 M. Jean-Félix Acquaviva. À la première phrase de l’alinéa 8, nous proposons de remplacer les mots : « lorsque le nombre de candidatures excède les capacités d’accueil d’une formation donnée, l’autorité académique peut fixer » par : « l’autorité académique fixe ». Pour faciliter l’insertion sociale, il nous semble en effet nécessaire de rendre impérative la fixation d’un pourcentage minimal de bacheliers bénéficiaires d’une bourse nationale de lycée dans telle ou telle formation.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 M. le rapporteur. Je dois dire que je ne comprends pas totalement votre amendement : une telle priorité n’a de sens que pour les filières en tension.
 
@@ -1457,7 +1382,6 @@ Pour assurer la mixité sociale, nous souhaitons donc imposer à l’autorité a
 M. le rapporteur. Madame Rubin, vous posez une question intéressante. Autant on peut comprendre que le choix de recourir à la priorité académique pour telle ou telle formation relève du choix du recteur, autant cela semble moins évident pour les quotas de boursiers. J’attends des précisions de la part du Gouvernement. Je vous proposerai donc de retirer votre amendement pour le redéposer en séance, ce qui nous laissera le temps d’achever cette discussion.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Mme la ministre. Je vais faire étalage de ma nouvelle compétence juridique… Le terme « doit » implique qu’il faut fixer un pourcentage de boursiers alors qu’il peut arriver qu’il n’y ait aucun boursier parmi les candidats – au risque de se retrouver avec des places qu’on ne peut pas pourvoir alors même que la filière est en tension. Il est donc préférable de conserver le terme « peut ». Cela ne nous empêche pas de travailler à une autre formulation de cet alinéa 8 afin de dissiper tout doute.
 
@@ -1484,7 +1408,6 @@ M. Jean-Félix Acquaviva. Cet amendement a pour objet d’ouvrir la possibilité
 M. le rapporteur. Il ne me semble pas pertinent d’étendre le dispositif des quotas aux étudiants étrangers, ni dans un sens ni dans l’autre d’ailleurs. Nous faisons confiance aux chefs d’établissement pour juger de la proportion d’étudiants étrangers qu’ils peuvent accueillir dans leurs formations. Avis défavorable.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 La commission rejette l’amendement.
 
@@ -1507,7 +1430,6 @@ Mme Gisèle Biémouret. Nous proposons de préciser que le pourcentage de bachel
 M. le rapporteur. Nous partageons tous l’objectif qu’il y ait le plus possible de bacheliers technologiques dans les IUT et de bacheliers professionnels dans les BTS. Je ne suis néanmoins pas convaincu qu’instaurer un pourcentage minimal dans la loi soit une bonne solution. Ce type de dispositif a toujours un effet pervers : les autorités académiques pourraient avoir tendance à considérer ce pourcentage comme un plafond dont elles peuvent se contenter, sans avoir à consentir d’efforts supplémentaires. En outre, cela rigidifie le système et empêche de tenir compte de la spécificité de certaines formations. Enfin, il existe d’autres pistes pour aller dans cette direction : des expérimentations très intéressantes ont été menées dans certaines académies cette année pour donner un pouvoir d’affectation important à l’établissement d’origine, qui sont susceptibles, si elles portent leurs fruits, d’être étendues à la quasi-totalité du territoire. Je vous demande donc de retirer votre amendement.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 Mme Gisèle Biémouret. N’oublions pas que lorsque des étudiants quittent des formations universitaires pour rejoindre des IUT et des BTS, ils prennent la place de bacheliers professionnels et technologiques qui aimeraient pouvoir accéder à ces filières.
 
@@ -1530,7 +1452,6 @@ Toutefois, je ne suis pas convaincu par votre rédaction. Nous penchons plutôt 
 Mme la ministre. Je ne vois pas d’inconvénient à ce que les directeurs d’établissements de l’enseignement privé soient intégrés : nous pourrions retenir en effet la formulation plus générale de « chefs d’établissement ». Toutefois, il faut bien avoir à l’esprit l’objectif de ces commissions de concertation : elles doivent permettre aux recteurs de proposer des inscriptions, inscriptions qui ne peuvent se faire que dans les établissements publics. Il s’agit de voir avec les chefs d’établissement si l’on peut proposer aux futurs étudiants des orientations auxquelles ils n’auraient pas forcément pensé, par exemple des BTS dont les intitulés n’auraient pas retenu leur attention alors qu’ils pourraient leur correspondre. Encore faut-il que le recteur soit en capacité de proposer une inscription, ce qui ne sera pas le cas dans un lycée privé.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 Mme Béatrice Piron. Je ne pense pas, en effet, que le recteur puisse imposer une inscription dans un lycée privé, mais si le candidat l’accepte, pourquoi pas ?
 
@@ -1551,7 +1472,6 @@ Mme Cécile Rilhac. Des étudiants m’ont demandé si une aide à la mobilité 
 Mme la ministre. Nous mobiliserons pour cela les aides spécifiques du Centre national des œuvres universitaires et scolaires (CNOUS), mais l’accompagnement ne sera pas systématique comme il l’est pour les aides à la mobilité géographique en master. Nous avons aussi prévu de réserver des places dans les cités universitaires ; elles seront remises dans le pot commun si elles ne sont pas utilisées dans ce cadre.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Mme Marie-George Buffet. Il faut espérer que, grâce à ce texte, on verra moins d’étudiants contraints de s’inscrire dans des filières éloignées de celles auxquelles ils postulaient. Mais la loi doit faire plus que d’afficher des intentions ; elle doit garantir des droits, en l’occurrence celui de se voir proposer au moins une des filières non sélectives de son choix. Par ailleurs, la demande de places en cités universitaires est si forte qu’il faudra faire un effort significatif pour alléger la pression.
 
@@ -1570,7 +1490,6 @@ M. le rapporteur. Mme la ministre a redit de manière limpide ce que je m’éta
 Mme Sabine Rubin. J’ai cru comprendre que le recteur aurait la faculté d’ouvrir de nouvelles places si nécessaire. J’espère donc que les refus opposés à un bachelier qui aura formulé dix choix différents se feront au compte-gouttes, si bien que les recteurs pourront effectivement rouvrir des places propres à satisfaire les choix exprimés.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 Mme la ministre. Cela pourra se faire éventuellement, mais je ne vois pas l’intérêt d’inscrire dans la loi une obligation systématique que par définition on ne pourra satisfaire, dans la mesure où c’est précisément parce que l’on n’y parvient pas que l’on se trouve dans la situation à laquelle on s’efforce de remédier… La rédaction de la loi doit être réaliste.
 
@@ -1597,7 +1516,6 @@ M. le rapporteur. Il se prononçait sur une autre partie du texte. La formulatio
 Mme Cécile Rilhac. Pour tout bachelier resté sans affectation, le chef de l’établissement secondaire dont il est issu poursuit sa recherche avec le groupe de prévention du décrochage scolaire. Si le recteur n’a pas trouvé de place ou que l’étudiant l’a refusée, il y a toujours un accompagnement car il n’est pas question de laisser des bacheliers dans la nature. Aussi, écrire dans la loi qu’un bachelier renonce à suivre des études supérieures serait trop brutal, puisque si des places se libèrent dans l’enseignement supérieur, en BTS par exemple, l’étudiant pourra intégrer une formation en cours d’année, comme cela se produit déjà.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 Mme Sabine Rubin. Je souhaite un éclaircissement. Si un bachelier se voit opposer dix refus à dix souhaits, est-ce en raison de son niveau ou du manque de place ?
 
@@ -1622,7 +1540,6 @@ M. le rapporteur. Même avis que précédemment, pour les mêmes raisons.
 La commission rejette l’amendement.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Elle est ensuite saisie de l’amendement AC126 du rapporteur.
 
@@ -1649,7 +1566,6 @@ M. le rapporteur. Votre amendement est satisfait par le texte, qui prévoit un a
 Mme Constance Le Grip. Je retire l’amendement.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 L’amendement est retiré.
 
@@ -1676,7 +1592,6 @@ L’article L. 612.3-1 du code de l’éducation, issu de la loi n° 2013-660 du
 L’objectif de cette mesure, issue d’une initiative parlementaire, était de réduire l’auto-censure dont font preuve certains très bons bacheliers qui n’osent pas demander telle ou telle filière sélective, considérant, faussement, qu’ils n’ont pas le niveau pour y prétendre. Et cela est particulièrement vrai pour les CPGE dans lesquelles la reproduction sociale est encore trop forte.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 Concrètement, comme l’explique l’étude d’impact, « l’autorité académique réserve un contingent de places dans chaque formation sélective publique de premier cycle de l’enseignement supérieur des établissements relevant du ministre chargé de l’éducation nationale et du ministre chargé de l’enseignement supérieur ». Places que le recteur propose ensuite aux élèves ayant particulièrement brillé lors des épreuves du baccalauréat.
 
@@ -1695,7 +1610,6 @@ L’article 3 ne bouleverse pas fondamentalement le dispositif issu de la loi de
 # La commission adopte l’article 2 sans modification.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 Après l’article 2
 
@@ -1714,7 +1628,6 @@ M. Jean-Luc Fugit. Étant un praticien, comme on dit, je trouve que beaucoup est
 M. Patrick Hetzel. Je ne voudrais pas laisser le monopole du praticien à notre collègue Fugit, car je suis également un universitaire… La situation s’est améliorée depuis quelques années, c’est vrai, mais la marge de progression reste importante. C’est pourquoi je veux vraiment insister : si l’on veut que 100 % de nos étudiants soient sensibilisés, il faut l’inscrire « en dur » dans la loi.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 La commission rejette l’amendement.
 
@@ -1733,7 +1646,6 @@ M. Patrick Hetzel. Mais cela ne figure pas dans la loi, monsieur le rapporteur, 
 M. le rapporteur. Nous avons eu ce débat avant la suspension de nos travaux. Certains éléments ne figurent pas dans le texte du projet de loi, en effet, car il faut être efficace et suivre la procédure la moins lourde possible. Le texte comporte ce qui est strictement nécessaire sur le plan législatif : il apporte la base légale de la réforme proposée dans le cadre du plan « étudiants ». On doit faire confiance à la parole du Gouvernement, à l’étude d’impact et à tous les documents accompagnant la réforme : cette donnée sera bien communiquée à l’ensemble des lycéens.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 La commission rejette l’amendement.
 
@@ -1754,7 +1666,6 @@ Puis elle examine l’amendement AC4 de M. Patrick Hetzel.
 M. Patrick Hetzel. L’amendement vise à placer les bureaux d’aide à l’insertion professionnelle (BAIP) au cœur du processus de qualité de chaque établissement. Créés par la loi relative aux libertés et responsabilités des universités (LRU) du 10 août 2007, ces bureaux doivent prendre toute leur place au sein des établissements pour contribuer à définir la politique suivie en matière d’aide à l’orientation et à l’insertion professionnelle. Dans ce domaine, l’amendement prévoit par ailleurs qu’un rapport quinquennal sera présenté directement en conseil d’administration. Aujourd’hui, le débat n’a lieu qu’en commission de la formation et de la vie universitaire (CFVU), alors qu’il devrait être organisé régulièrement dans l’instance la plus élevée de notre organisation universitaire, à savoir le conseil d’administration. C’est ainsi que tous les acteurs prendront pleinement conscience de l’importance du sujet.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 M. le rapporteur. Selon les éléments dont je dispose, les rapports que les BAIP remettent aux CFVU constituent déjà des outils d’autoévaluation pour les établissements. Que ces rapports soient présentés spécifiquement en conseil d’administration ne garantira pas, en soi, une prise en compte plus forte des résultats observés.
 
@@ -1775,7 +1686,6 @@ La commission est ensuite saisie de l’amendement AC5 de M. Patrick Hetzel.
 M. Patrick Hetzel. Je propose de compléter l’article L. 612-1 du code de l’éducation par l’alinéa suivant : « Les établissements d’enseignement supérieur peuvent décider librement par délibération de leur conseil d’administration d’un tarif spécifique de droits d’inscription pour les étudiants étrangers, hors Union européenne, pouvant aller jusqu’à vingt fois le tarif fixé pour les étudiants français par l’arrêté ministériel annuel. »
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 Un certain nombre de pays, notamment l’Australie, obtiennent des financements grâce à leurs étudiants étrangers. Il y a un vrai sujet sur lequel il faut s’attarder un peu : sur le plan de l’équité, il est tout à fait logique que le contribuable français paie pour les étudiants de notre pays ou pour ceux originaires de l’Union européenne, mais il serait judicieux que le financement du riche étudiant chinois, par exemple, ne leur incombe pas. On peut d’autant moins évacuer cette question que nous nous trouvons dans une situation de rareté budgétaire. Nos universités ont besoin de moyens financiers. Nous avons l’occasion de borner la situation – il ne s’agit pas d’entrer dans un système illimité –, d’augmenter les moyens disponibles et de faire en sorte que le contribuable français ne soit pas amené à payer pour les étudiants étrangers.
 
@@ -1790,7 +1700,6 @@ Article 2 bis Finalités du premier cycle de l’enseignement supérieur
 La commission a adopté, avec un avis favorable du rapporteur, un amendement de Mme Rubin et des membres du groupe La France insoumise visant à compléter l’article L. 612-2 du code de l’éducation relatif aux finalités du premier cycle des études supérieures.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 Ces finalités sont aujourd’hui les suivantes :
 
@@ -1815,7 +1724,6 @@ M. Patrick Hetzel. Les universités doivent avoir la possibilité de proposer en
 L’objectif est de favoriser la réussite de tous les étudiants et la recherche de la solution la plus adaptée à leur capacité d’apprentissage. Il ne s’agit pas d’allonger la durée d’obtention des diplômes, mais on pourrait en revanche autoriser la délivrance de la licence en deux ans au lieu de trois, dans certains cas, grâce à la capitalisation au sein du système européen de transfert et d’accumulation de crédits – European Credit Transfer and Accumulation System (ECTS).
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 M. le rapporteur. Avis défavorable. Cela relève avant tout de l’arrêté relatif à la licence. Je crois d’ailleurs que la ministre souhaite s’exprimer sur ce point.
 
@@ -1836,7 +1744,6 @@ La commission en vient à l’amendement AC84 de Mme Sabine Rubin.
 M. Michel Larive. Notre amendement reconnaît au premier cycle universitaire une finalité supplémentaire au sein du code de l’éducation : l’enseignement supérieur n’a pas pour unique but d’adapter les étudiants aux besoins du marché et des entreprises, mais il a aussi une visée émancipatrice. Dans la continuité de l’enseignement scolaire, le supérieur doit être un vecteur de la construction individuelle et collective de citoyens libres et éclairés, permettant de gommer les déterminismes sociaux. Nous proposons ainsi d’ajouter l’alinéa suivant à l’article L. 612-2 du code de l’éducation : « contribuer à l’émancipation sociale et culturelle des étudiants afin qu’ils soient en mesure de développer un libre arbitre et une pensée critique leur permettant d’exercer leur citoyenneté de façon éclairée ».
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 M. le rapporteur. Il y a là une vraie question. L’article L. 612-2 du code de l’éducation comporte des finalités très tournées vers le marché du travail et les différents secteurs d’activité. L’objectif de l’enseignement supérieur est évidemment d’aider les jeunes à entrer dans la vie active et à trouver un emploi mais aussi, comme vous le soulignez, à s’émanciper. C’est d’ailleurs le sens de la politique que nous menons : il s’agit de permettre à chaque Français, jeune ou moins jeune, de s’émanciper et de s’ouvrir sur le monde. Je donne donc un avis favorable.
 
@@ -1857,7 +1764,6 @@ M. le rapporteur. Avis défavorable. Cet amendement excède le champ du projet d
 La commission rejette l’amendement.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 Puis elle étudie l’amendement AC82 de M. Napole Polutele.
 
@@ -1878,7 +1784,6 @@ Elle est saisie de l’amendement AC40 de Mme Annie Genevard.
 Mme Virginie Duby-Muller. Cet amendement prévoit que le Gouvernement remette un rapport au Parlement afin d’évaluer les effets de la prochaine réforme du baccalauréat sur les attendus définis pour chaque formation et prévus à l’article 1er de la présente loi.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 Dans son projet de loi, le Gouvernement prévoit pour chaque formation des attendus qui seront définis par chaque établissement au sein d’un cadre national. En parallèle, le Gouvernement a annoncé une réforme du baccalauréat pour 2021. Notre collègue Constance Le Grip a d’ailleurs souligné qu’il nous semblait étonnant que vous n’ayez pas prévu l’inverse, à savoir que la réforme du baccalauréat soit le préalable à ce texte.
 
@@ -1897,7 +1802,6 @@ Mme Constance Le Grip. Nous demandons au Gouvernement, dans un délai de six moi
 M. le rapporteur. Le règlement de l’Assemblée nationale prévoit déjà la possibilité de confier à deux députés, l’un de la majorité et l’autre de l’opposition, un rapport d’évaluation de la loi. Votre délai de six mois est de surcroît trop court, nous aurons peu de recul. Par ailleurs, je proposerai, après le dernier article du projet de loi, de demander au Gouvernement un rapport d’évaluation d’ensemble, à remettre dans trois ans, répondant aux questions que vous abordez et traitant en outre les autres volets de la réforme. La multiplication de rapports sur des sujets spécifiques ne favorise pas le travail parlementaire de contrôle.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 M. Régis Juanico. Il est en effet prévu que, six mois après l’entrée en vigueur de la loi, le rapporteur au fond et un rapporteur appartenant à l’opposition rédigent un rapport sur les décrets d’application. En outre, le Règlement de l’Assemblée nationale prévoit que, trois ans après l’entrée en vigueur de la loi, les mêmes auteurs rendent un rapport d’évaluation de la loi – mais c’est un rapport du Parlement et non du Gouvernement. Deux ou trois ans, c’est le bon délai pour dresser un bilan.
 
@@ -1918,7 +1822,6 @@ Ainsi, à compter du 1er septembre 2018, les jeunes qui débutent des études su
 En application de la section 3 du chapitre Ier du titre VIII du livre III du code de la sécurité sociale, section intitulée « Étudiants », la couverture maladie des étudiants, qui conduit au versement de près de 800 millions d’euros de prestations à
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 1,8 million de bénéficiaires en 2016, est actuellement assurée par des mutuelles étudiantes qui gèrent la part obligatoire par délégation du régime général.
 
@@ -1953,7 +1856,6 @@ Assurément, toutes ces difficultés ne relèvent pas de la responsabilité des 
 Par ailleurs, comme le souligne l’étude d’impact du projet de loi, les difficultés « sont de nature structurelle et tiennent, en premier lieu, à la spécificité même du régime étudiant, qui est un régime transitoire générant un nombre de mutations significativement plus élevé que dans tous les autres régimes maladie. Il implique notamment la mutation obligatoire du régime des parents – généralement le régime général – vers le régime étudiant lors de la première inscription universitaire et, inversement, une mutation du régime étudiant vers le nouveau régime – souvent là-aussi le régime général – à l’issue des études. Ce phénomène est aggravé par la forte rotation des étudiants (336 000 nouveaux entrants dans l’enseignement supérieur en 2016-2017) ainsi que par les changements de mutuelle gestionnaire que peuvent demander les étudiants d’une année sur l’autre – il y a en effet réaffiliation chaque année – ou les allers et retours entre régimes en cas d’apprentissage ou d’activités salariées pendant les périodes d’études ».
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 Pour autant, les mutuelles n’ont pas toujours assuré une gestion exemplaire du régime obligatoire de base, ce qui a poussé les pouvoirs publics à adopter des solutions drastiques.
 
@@ -1976,7 +1878,6 @@ La qualité de service de la CNAMTS est indéniable :
 Si un tel système a permis d’améliorer la qualité de service rendu aux étudiants compte tenu de l’extrême défaillance de la LMDE, il ne permet pas d’atteindre l’objectif premier qui est de simplifier la vie des étudiants en limitant les démarches administratives d’affiliation et de réaffiliation. La cotisation annuelle de 217 €, même si elle ne touche pas les boursiers, constitue par ailleurs un coût non-négligable pour nombre d’étudiants.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 \2.  La réforme proposée
 
@@ -1999,7 +1900,6 @@ La nouvelle rédaction de cet article dispose que les « étudiants bénéficien
 Les nouveaux étudiants resteront donc affiliés au sein du régime et auprès de l’organisme qui assuraient auparavant leur couverture, comme assuré à titre personnel ; il en résultera une simplification forte pour l’étudiant qui n’aura plus à gérer de changement de situation administrative lors de son entrée dans l’enseignement supérieur puisqu’il conservera le même organisme gestionnaire et la même carte Vitale.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 De même, la suppression de la cotisation étudiante fait entrer les étudiants dans le droit commun de la PUMA ; ces derniers contribueront au financement de la sécurité sociale en fonction de leur situation et de leurs ressources comme le prévoit l’article L. 380-2 du code. Pour la très grande majorité des étudiants (les inactifs et ceux dont les revenus d’activité sont faibles, inférieurs à 3 860 euros par an), cette contribution sera évidemment nulle.
 
@@ -2028,7 +1928,6 @@ Toute une série de paragraphes viennent également tirer les conséquences de l
 - le V (alinéa 28), enfin, pour les régimes de la fonction publique.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 Enfin, le II de l’article (alinéa 22) modifie l’article L. 111-1 du code de la mutualité qui fixe les différentes missions des mutuelles et dont le 4° du I est en quelque sorte le miroir de l’article L. 160-17 du code de la sécurité sociale. Y est donc supprimée la référence à l’article L. 381-8 de ce même code, désormais abrogé.
 
@@ -2045,7 +1944,6 @@ Le déplacement de cet article L. 262-2 permet de mettre en adéquation l’obje
 Par ailleurs, le projet de loi vient compléter cet article en confiant à l’ensemble des régimes un rôle de prévention en direction de leurs ressortissants âgés de seize à vingt-trois ans.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 Il conviendra de suivre avec attention la mise en œuvre de cette nouvelle instruction.
 
@@ -2064,7 +1962,6 @@ Le dernier alinéa (34) de l’article prévoit, enfin, la possibilité d’une 
 - les contrats et baux en cours, qui seraient résiliés du fait du transfert d’activités à la CNAMTS : un examen au cas par cas devra être fait des locaux (qui pourront dans certains cas être conservés par l’assurance maladie) et des programmes informatiques (domaine dans lequel interviennent généralement de nombreux prestataires).
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 Selon la Direction de la sécurité sociale, « le montant de l’indemnité susceptible d’être versée aux mutuelles étudiantes n’a fait l’objet d’aucun chiffrage à ce jour. Cette indemnisation sera appréciée conformément aux dispositions de l’article 3 du projet de loi, en cohérence avec les principes posés par la jurisprudence administrative ».
 
@@ -2085,7 +1982,6 @@ L’assurance maladie – le régime général en particulier – est par ailleu
 M. Thibault Bazin. Si la loi entre en vigueur en début d’année prochaine, le rattachement des étudiants au régime général aura lieu, en toute logique, dès la prochaine rentrée universitaire. Il aura un impact budgétaire sur une partie de l’année 2018, et il faudra bien intégrer cet impact dans le PLFSS pour qu’il ne soit pas insincère.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 M. le rapporteur. Vous avez bien résumé le calendrier. La seconde partie du PLFSS, qui est l’équivalent du collectif budgétaire pour les comptes sociaux, intégrera tout à fait normalement l’effet de cette réforme sur l’exercice 2018 – mais il s’agira du PLFSS pour 2019.
 
@@ -2106,7 +2002,6 @@ Les auteurs de cet amendement souhaitent donc une coordination des organismes ge
 M. Régis Juanico. Notre amendement vise à intégrer les mutuelles étudiantes dans le nouveau dispositif de prévention prévu à l’article 3 afin qu’elles continuent de mettre leur expertise en matière de prévention et d’éducation au service des étudiants et des jeunes, dans un objectif global de santé publique. La population étudiante est particulièrement fragile au plan de la santé. Elle est d’ailleurs exclue de certains dispositifs, comme la couverture maladie universelle complémentaire (CMU-C) ou l’aide au paiement d’une complémentaire santé (ACS). Elle ne profite donc pas de la généralisation des complémentaires santé. Près de 35 % des étudiants ont renoncé à une consultation médicale au cours des douze derniers mois, et 87 % n’utilisent pas les services de santé de leur université.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 Les mutuelles étudiantes, de par leur expérience et leur savoir-faire, ont une fonction d’alerte. Elles mènent des enquêtes utiles pour mesurer l’état de santé de la population étudiante. Ces mutuelles accompagnent les jeunes dans la transition vers l’âge adulte et ont développé une expertise fine en matière de prévention et d’éducation à la santé. Elles conduisent par exemple des déambulations nocturnes dans les espaces publics lors des pratiques festives des étudiants pour prévenir les risques liés à la consommation d’alcool, ou mènent des actions sur les addictions, sur la vie affective ou sexuelle, ou en matière de sécurité routière. L’objet de l’amendement est de réintégrer cette expertise et ce savoir-faire dans la politique publique voulue par le Gouvernement.
 
@@ -2121,7 +2016,6 @@ M. le rapporteur. Les mutuelles conserveront leur activité en tant que régimes
 M. Régis Juanico. Si le rapporteur s’engage à travailler d’ici à la séance à un dispositif associant les étudiants à l’élaboration des missions de prévention et des politiques de santé qui les concernent directement, je ne m’y opposerai pas.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 M. Philippe Berta. Il est en effet très important d’associer le maximum d’acteurs.
 
@@ -2154,7 +2048,6 @@ Puis elle examine l’amendement AC142 de Mme Christine Cloarec, rapporteure pou
 Mme Christine Cloarec, rapporteure pour avis de la commission des affaires sociales. Cette évolution concernera un nombre important d’étudiants – environ 1,8 million – et nécessitera un transfert de dossiers des mutuelles étudiantes vers les régimes obligatoires d’assurance maladie. À la même période, la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) devra par ailleurs gérer le transfert des assurés du Régime social des indépendants (RSI). Il me semble donc important de pouvoir vérifier la bonne application de cette réforme. Pour ce faire, je propose que le Gouvernement remette au Parlement, au 1er septembre 2020, un rapport présentant le bilan du nouveau dispositif du régime obligatoire de sécurité sociale pour les étudiants, en évaluant notamment la qualité de l’accueil et du service.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 M. le rapporteur. Nous devrons en effet suivre de près l’application aux étudiants de ce nouveau régime. J’ai un doute, néanmoins, quant au calendrier le plus pertinent pour évaluer l’impact de cette réforme qui entrera en vigueur de manière progressive. Je vous propose donc de retirer l’amendement pour que nous en discutions d’ici à l’examen en séance publique.
 
@@ -2177,7 +2070,6 @@ En clair, dès lors que les étudiants précaires bénéficient du tiers payant 
 Mme Elsa Faucillon. C’est dommage, non seulement pour le présent texte, mais aussi parce que cette expérimentation concrète, ne concernant que les étudiants, aurait été un premier jalon en vue de la généralisation du tiers payant que vous avez reportée, alors qu’elle serait bien utile.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 Mme la ministre. Le principe sera naturellement appliqué dans les centres de santé. Nous nous sommes engagés à créer dix centres de santé supplémentaires d’ici à la fin de 2019. Je pourrai donc travailler avec le président de l’université Paris 13 pour qu’il en soit créé un dans son établissement.
 
@@ -2200,7 +2092,6 @@ Mme Elsa Faucillon. Cet amendement consiste à demander au Gouvernement de remet
 (1) Inspection générale de l'administration de l'éducation nationale et de la recherche (IGAENR) et Inspection générale des affaires sociales (IGAS) « La politique de santé en direction des étudiants », novembre 2013.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 M. le rapporteur. J’émets, comme je l’avais annoncé, un avis favorable à votre amendement, car il est important que nous puissions disposer de données sur ce point. S’agissant de l’accès aux droits, je rappelle que la ministre des solidarités et de la santé a créé un groupe de travail chargé de se pencher sur la question du non-recours – hélas trop fréquent – à de nombreux droits sociaux.
 
@@ -2227,7 +2118,6 @@ L’article 4 du projet de loi a pour objet la création d’une contribution de
 L’ensemble des auditions réalisées par le rapporteur ont souligné l’importance de l’environnement associatif, social, culturel, sportif et sanitaire pour l’épanouissement des étudiants de l’enseignement supérieur. La qualité de la vie de campus est donc un facteur déterminant pour la réussite des élèves mais également pour l’attractivité internationale de nos établissements d’enseignement supérieur.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 Malheureusement, on constate encore aujourd’hui une très inégale répartition des ressources culturelles, sportives ou associatives sur le territoire et, en conséquence, un très inégal accès des étudiants à ces activités.
 
@@ -2250,7 +2140,6 @@ L’article 4 du projet de loi institue donc une contribution étudiante afin de
 Le I (alinéas 1 à 3) commence par corriger une anomalie issue de la loi n° 2013-595 du 8 juillet 2013 de refondation de l’école de la République et modifie l’article L. 831-3 du code de l’éducation. Il rend ainsi de nouveau applicable aux étudiants et élèves de l’enseignement supérieur le dernier alinéa de l’article L. 541-1 du même code qui dispose que « les ministres chargés de l’éducation nationale et de la santé déterminent conjointement, par voie réglementaire, pour les visites médicales et les dépistages obligatoires, la périodicité et le contenu de l’examen médical de prévention et de dépistage, ainsi que les modalités de coordination avec les missions particulières des médecins traitants mentionnés au deuxième alinéa de l’article L. 162-5-3 du code de la sécurité sociale. »
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 Il supprime ensuite le droit de médecine préventive qui finance aujourd’hui en partie les services universitaires et interuniversitaires de médecine préventive et de promotion de la santé (SUMPPS).
 
@@ -2267,7 +2156,6 @@ Le second alinéa du I (alinéa 6) précise que les élèves et étudiants sont 
 L’étude d’impact apporte sur ce dernier point des précisions utiles : « une commission réunissant les différents acteurs et notamment les représentants des étudiants sera créée dans chaque établissement afin de proposer une répartition du montant global de la contribution étudiante entre les différents services impliqués dans la vie de campus. La commission veillera à une répartition équilibrée du " fonds " entre les différents services concernés en tenant compte de la politique menée par l’établissement dans les différents domaines de la vie de campus. La répartition sera transmise au conseil d’administration pour adoption après avis de la commission de la formation et de la vie universitaire pour les universités et pour les autres établissements par l’instance compétente qui en tient lieu. »
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 Il est extrêmement important que cette association soit réelle, et pas seulement formelle, afin d’aller vers une co-gestion de cette nouvelle contribution qui est une condition sine qua non de son acceptation par les étudiants qui seront amenés à la payer.
 
@@ -2284,7 +2172,6 @@ Le V (alinéas 15 et 16) fixe les modalités de recouvrement de la nouvelle cont
 Le VI du nouvel article, enfin (alinéas 17 à 19), traite la question importante de la répartition de cette contribution entre les établissements. Les CROUS joueront pour l’essentiel un rôle de collecteur ; même si la contribution pourra servir à financer telle ou telle action des CROUS dans les domaines énumérés au I, l’essentiel de la contribution a vocation à « redescendre » vers les établissements dans lesquels les élèves et les étudiants sont inscrits.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 Un décret viendra préciser les modalités de répartition entre les catégories d’établissement, cette répartition devant tenir compte à la fois des effectifs et du nombre de sites d’implantation.
 
@@ -2303,7 +2190,6 @@ M. Régis Juanico. Par cet amendement, il est proposé d’intégrer les mutuell
 C’est dans cette période d’autonomie et de transition vers l’âge adulte qu’il faut accompagner les jeunes étudiants de manière beaucoup plus soutenue, de sorte qu’ils comprennent bien la complexité de notre système de sécurité sociale. Mme Biémouret, qui a rédigé un rapport du Comité d’évaluation et de contrôle des politiques publiques (CEC) sur l’accès aux droits sociaux – et qui, à ce titre, mériterait de participer aux travaux de la ministre de la santé – est une spécialiste de ces questions. Pour suivre la logique prônée par M. Attal – que je partage – consistant à ce que les politiques de santé et de prévention destinées aux étudiants constituent pour eux un espace d’engagement, il faut préserver ces espaces. Par cet amendement, je réaffirme donc les propos que j’ai tenus à l’article 3 afin que nous élaborions un dispositif intelligent.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 M. le rapporteur. Je vous confirme mon incertitude quant à la portée juridique de l’expression « mutuelles étudiantes », dans la mesure où nous venons de modifier substantiellement le code de la mutualité en adoptant l’article 3. Par ailleurs, je peine à comprendre comment ces mutuelles pourraient bénéficier d’une partie d’une imposition de toute nature. Avis défavorable.
 
@@ -2326,7 +2212,6 @@ Mme Constance Le Grip. Par cet amendement, nous proposons que participent pleine
 M. le rapporteur. Cet amendement me laisse dubitatif. Tout d’abord, la représentation des étudiants dans les différentes structures de gouvernance est certes souvent le fait d’associations qui présentent des listes aux élections, mais toutes les listes n’émanent néanmoins pas d’associations constituées. Votre amendement reviendrait donc à exclure du travail de programmation de l’usage de la contribution destinée à favoriser l’accompagnement social, sanitaire, culturel et sportif un certain nombre de représentants étudiants pourtant élus, qui auraient toute légitimité à prendre part au débat.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 D’autre part, même si je partage l’objectif de ne pas limiter la participation des représentants étudiants à ceux qui siègent dans les conseils d’administration et à l’étendre notamment à ceux qui siègent dans les CFVU, la difficulté que présente votre amendement tient au fait que les CFVU sont des structures de gouvernance propres aux universités, qui n’existent donc pas dans tous les établissements d’enseignement supérieur, à la différence des conseils d’administration. Or, la contribution concernera les étudiants de tous les établissements.
 
@@ -2351,7 +2236,6 @@ Elle en vient à l’amendement AC31 de Mme Constance Le Grip.
 Mme Constance Le Grip. Toujours dans l’objectif d’améliorer la rédaction de l’article 4, nous proposons d’insérer après l’alinéa 6 un alinéa supplémentaire afin de lever tout soupçon éventuel de partialité ou de conflit d’intérêts. Nous proposons donc une règle de bonne conduite selon laquelle une association qui participe à la programmation des activités financées ne peut financer ou subventionner un projet porté par elle-même ou par une association l’ayant soutenue lors des élections universitaires, afin qu’elle ne puisse être juge et partie.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 M. le rapporteur. Je comprends et partage l’objectif de votre amendement mais, s’il s’agit d’une règle de bonne conduite, on peut considérer que les membres siégeant dans les différents conseils l’appliqueront. En pratique, les associations qui siègent dans les conseils prennent directement part à la vie de campus – c’est même à ce titre qu’elles y siègent. Il est donc difficile d’adopter l’amendement. En revanche, rappelons que ces associations ne sont pas les seules décisionnaires ; d’autres acteurs siègent dans les conseils. Avis défavorable.
 
@@ -2368,7 +2252,6 @@ Mme Christine Cloarec, rapporteure de la commission des affaires sociales. Au co
 M. le rapporteur. Nous abordons une série d’amendements qui portent sur le montant de la nouvelle contribution. Le débat est légitime, et nous pourrons l’avoir en séance publique. Je commencerai par indiquer qu’il est impossible de renvoyer la fixation du montant à un décret ; le régime d’imposition de toute nature doit en effet être inscrit dans la loi. Cela me semble au demeurant préférable, car une future majorité mal intentionnée pourrait, si elle avait la possibilité d’augmenter le montant de la contribution par voie réglementaire, le faire subrepticement sans que le législateur en soit saisi. Je suis donc favorable à l’inscription du montant dans la loi, de sorte que son éventuelle augmentation soit soumise au regard aiguisé des parlementaires.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 Ensuite, la question des montants différenciés doit être posée de manière globale, en réfléchissant à toutes les incidences. Il est vrai que tous les étudiants, quel que soit leur niveau d’études, bénéficieront de la même manière des infrastructures financées par cette contribution, ce qui ne semble guère justifier un montant différencié. Je vous propose de renvoyer ce débat à la séance publique.
 
@@ -2397,7 +2280,6 @@ M. le rapporteur. J’ai abordé l’ensemble des amendements relatifs au montan
 La commission rejette l’amendement.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 Elle aborde ensuite l’amendement AC95 de M. Michel Larive.
 
@@ -2418,7 +2300,6 @@ M. Michel Larive. Cet amendement vise à exonérer les élèves et les étudiant
 M. le rapporteur. Encore une fois, je vous propose de réexaminer l’ensemble du dispositif à l’occasion de l’examen du texte en séance publique. Je rappelle, en attendant, que l’ensemble des étudiants, qu’ils travaillent ou non, bénéficieront des services financés par cette contribution – et il ne s’agit pas seulement des services sportifs mais également des services d’animation sociale sur les campus, des services culturels, associatifs…
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 La commission rejette l’amendement.
 
@@ -2447,7 +2328,6 @@ Puis elle adopte successivement les amendements rédactionnels AC138 et AC139 du
 La commission examine ensuite l’amendement AC75 de M. Philippe Berta.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 M. Philippe Berta. La disposition que nous proposons étant tributaire des regroupements éventuels des établissements d’enseignement supérieur et d’organismes de recherche, je retire cet amendement.
 
@@ -2478,7 +2358,6 @@ Après l’article 4
 La commission examine l’amendement AC41 de Mme Annie Genevard.
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 Mme Virginie Duby-Muller. Le présent amendement dispose que le Gouvernement remettra un rapport au Parlement, un an après l’entrée en vigueur de la loi, sur la gestion de la contribution destinée à favoriser l’accompagnement social, sanitaire, culturel et sportif des élèves et des étudiants, et à conforter les actions de prévention et d’éducation à la santé par les CROUS. La perception de la contribution par les CROUS qui doivent ensuite en reverser une part aux établissements d’enseignement supérieur est complexe. Notre objectif est ici de contrôler l’effectivité et l’efficacité d’un tel système.
 
@@ -2495,7 +2374,6 @@ Mme Cécile Rilhac. Pour les élèves des sections de technicien supérieur (STS
 Mme la ministre. Ce sont les CROUS qui percevront la contribution parce qu’ils sont à même de prendre en charge l’ensemble des étudiants de l’enseignement supérieur. C’est leur mission. De nombreuses STS ont d’ores et déjà signé des conventions avec des universités pour avoir accès aux bibliothèques universitaires, aux centres de soins, aux activités sportives, aux activités culturelles. Notre but est que le produit de la contribution bénéficie à l’ensemble des étudiants d’un site donné. Nous verrons comment appliquer ce principe et, en effet, nous en reparlerons.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 La commission rejette l’amendement.
 
@@ -2518,7 +2396,6 @@ Elle a permis de poser un certain nombre de principes que l’on retrouve dans l
 (1) Circulaire n° 2015-122 du 22 juillet 2015 « Mise en œuvre d’une période de césure ».
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 l’accompagne ; maintien de la couverture par le régime étudiant de sécurité sociale ; droit au retour dans la formation.
 
@@ -2541,7 +2418,6 @@ Il s’agit donc d’une application souple des dispositions du code de l’édu
 Réseau des œuvres universitaires et scolaires, très léger.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 Lors de la préparation du projet de loi, le Gouvernement a envisagé un dispositif particulier pour les césures intervenant directement après l’obtention du baccalauréat afin d’exclure ces étudiants du maintien éventuel du bénéfice des bourses. Le Conseil d’État s’est opposé à ce dispositif considérant qu’il s’agissait d’une atteinte au principe constitutionnel d’égalité qui n’était fondé « sur aucune différence de situation en rapport avec l’objet de la loi, ni sur aucun motif d’intérêt général ».
 
@@ -2566,7 +2442,6 @@ Mme Elsa Faucillon. Dans un souci d’égalité, l’amendement AC63 s’inspire
 Mme Constance Le Grip. En ce qui concerne les bourses d’enseignement supérieur, nous souhaitons que, pendant la période de césure, l’appréciation de leur maintien ou non, soit soumise au droit commun résultant des articles L. 821-1 et D. 821-1 du code de l’éducation. Cela va sans doute mieux en le disant.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 M. le rapporteur. Encore une fois, tout est précisé par la circulaire en vigueur sur l’année de césure ; je ne vois donc pas l’intérêt de l’ajouter au texte, au risque de l’alourdir inutilement. Avis défavorable sur ces trois amendements.
 
@@ -2589,7 +2464,6 @@ Certes, nous connaissons tous des étudiants qui souhaitaient faire un stage et 
 Je vous invite à retirer votre amendement, faute de quoi j’émettrai un avis défavorable.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 Mme Virginie Duby-Muller. Je le maintiens par égard pour son premier signataire, M. Viala. Reste en effet un vide à combler.
 
@@ -2612,7 +2486,6 @@ Il s’agirait de prendre le meilleur des classes préparatoires pour l’intég
 M. le rapporteur. Il ne faut pas multiplier les rapports, d’autant qu’ici nous nous éloignons de notre propos qui n’est pas de réfléchir sur une éventuelle fusion des universités et des classes préparatoires. En outre, à la lecture du libellé de votre amendement, il est difficile de bien comprendre l’objet du rapport, et ceux chargés de le rédiger mettraient du temps à savoir comment organiser leur travail… Avis défavorable.
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 Mme Sabine Rubin. C’est en tout cas pour nous l’occasion, puisqu’il est question d’accompagnement, de mentionner la différence de coût, donc de traitement, entre les grandes écoles et les universités.
 
@@ -2641,7 +2514,6 @@ L’article 6 précise l’application du projet de loi outre-mer et modifie le 
 Dans le code actuel, en application du principe de la spécialité législative, des articles spécifiques fixent la liste des articles du code applicables aux différentes collectivités d’outre-mer qui ne sont pas régies par l’article 73 de la Constitution. Il s’agit de l’article L. 681-1 pour les îles Wallis et Futuna, de l’article L. 683-1 pour la Polynésie française et de l’article L. 684-1 pour la Nouvelle-Calédonie. Était ainsi déjà applicable dans ces territoires l’article L. 612-3 du code relatif à l’entrée dans le premier cycle.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 Le I de l’article 6 vient donc modifier ces trois articles pour indiquer que les articles visés s sont applicables dans leur rédaction issue de la loi en discussion et non plus de la loi n° 2016-1828 du 23 décembre 2016 portant adaptation du deuxième cycle de l’enseignement supérieur français au système Licence-Master-Doctorat. Par ailleurs, le I complète la liste des articles pour y inclure le nouvel article L.611-11-1 relatif à la césure.
 
@@ -2666,7 +2538,6 @@ Le Parlement va bien sûr suivre avec une grande vigilance l’application de ce
 Un deuxième rendez-vous aura lieu au printemps 2021, en application de l’alinéa 3 du même article du règlement qui dispose qu’ « à l’issue d’un délai de trois ans suivant l’entrée en vigueur d’une loi, deux députés, dont l’un appartient à un groupe d’opposition, présentent à la commission compétente un rapport d’évaluation sur l’impact de cette loi. Ce rapport fait notamment état des conséquences juridiques, économiques, financières, sociales et environnementales de la loi, le cas échéant au regard des critères d’évaluation définis dans l’étude d’impact préalable, ainsi que des éventuelles difficultés rencontrées lors de la mise en œuvre de ladite loi. »
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 L’idée est de faire précéder cet indispensable travail d’évaluation d’un rapport du Gouvernement qui fournira l’ensemble des données factuelles nécessaires sur les différents sujets traités par la loi, en particulier la nouvelle procédure d’admission dans le supérieur (trois procédure complètes d’inscription auront alors été mises en œuvre, années universitaires 2018-2019, 2019-2020 et 2020-2021, et les dispositifs pédagogiques spécifiques auront été opérationnels pendant deux ans), le rattachement des étudiants au régime général de la sécurité sociale et la mise en place de la nouvelle contribution et des actions qu’elle aura permis de financer.
 
@@ -2683,7 +2554,6 @@ M. Régis Juanico. Le rapporteur Gabriel Attal n’a pas achevé sa mue : il a b
 Il faudrait en revanche, dès à présent, faire en sorte que le texte définisse les critères en fonction desquels nous souhaitons, dans trois ans, évaluer l’efficacité de la loi, et qu’il précise les données qu’il faudra mettre à disposition des chercheurs, des universitaires et des parlementaires.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 J’y insiste : arrêtons de demander des rapports au Gouvernement, qui du reste a déjà trop de travail. Il fera son propre bilan, mais le regard du Parlement est essentiel et doit être indépendant.
 
@@ -2700,7 +2570,6 @@ Puis elle adopte l’ensemble du projet de loi modifié.
 En conséquence, la commission des Affaires culturelles et de l’Éducation demande à l’Assemblée nationale d’adopter le présent projet de loi dans le texte figurant dans le document annexé au présent rapport.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 # ANNEXES
 
@@ -2741,7 +2610,6 @@ président, Mme Fabienne Blaise, vice-présidente, M. Khaled Bouabdallah, vice-p
 conseiller en stratégie pour la mission Étalab
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 # Fédération des associations générales étudiantes (FAGE) – M. Jimmy
 
@@ -2774,7 +2642,6 @@ de l’Insertion professionnelle des Étudiants (COURROIE) – Mme Cécile Lecom
 # Union Nationale des Étudiants de France (UNEF) – Mme Lilâ Le Bas, présidente, et Mme Abdoulaye Diarra, vice-présidente
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
  Table ronde :
 
@@ -2805,7 +2672,6 @@ de l’Insertion professionnelle des Étudiants (COURROIE) – Mme Cécile Lecom
 - Union nationale inter-universitaire (UNI) – M. Clément Armato, délégué national
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 - Fédération Solidaires étudiant-e-s – M. Charlie Passavant et M. Clément Gautier, co-secrétaires
 
@@ -2846,7 +2712,6 @@ Marsollier, délégué général aux relations politiques, M. Jean-Marc Petit, d
 (SNPDEN) – M. Philippe Tournier, secrétaire général, et Mme Christel Boury, secrétaire nationale
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 # Fédération des conseils de parents d’élèves des écoles publique (FCPE) –
 
@@ -2857,7 +2722,6 @@ Mme Françoise Briand, administratrice nationale, Mme Elise Roinel, chargée de 
 Scolaire (DGESCO) – M. Jean-Marc Huart, directeur général
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS
 

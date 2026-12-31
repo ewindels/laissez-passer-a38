@@ -48,7 +48,6 @@ Voir les numéros :
 Sénat : 328 et 479 (2024-2025)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -68,7 +67,6 @@ Sénat : 328 et 479 (2024-2025)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -93,7 +91,6 @@ Nombre et taux de logements du parc locatif privé en copropriété
 classés F ou G
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 Pour limiter les blocages en copropriété, la commission a récemment adopté deux mesures :
 
@@ -114,7 +111,6 @@ Près de trois mois après la date du 1er janvier 2025, un report du calendrier 
 Pour réussir à mettre en œuvre ce calendrier ambitieux, la commission souligne l’impératif de la stabilité du soutien financier public à la rénovation énergétique, tant au niveau de ses montants que dans ses paramètres. Elle avait alerté lors de l’examen du projet de loi de finances pour 2025 sur la nécessité de ne pas répéter les atermoiements de début 2024 qui avaient occasionné des retards dans les rénovations. Après une réduction d’un milliard d’euros en cours d’année 2024 à l’issue d’une tentative de réforme infructueuse, le budget de Ma Prime Rénov’ a encore été amputé d’un milliard d’euros en 2025, pour s’élever à 2,1 milliards d’euros contre 3 milliards en 2024.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 C’est dans ce contexte que la commission a souhaité enrichir la proposition de loi déposée par Amel Gacquerre.
 
@@ -139,7 +135,6 @@ Elle estime que la prise en compte du refus du syndicat de copropriétaires est 
 Partant du constat que les logements individuels sont ceux qui comptent le plus de passoires énergétiques au sein du parc locatif privé, elle a souhaité étendre le champ de la proposition de loi aux logements individuels.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Taux de passoires énergétiques dans les copropriétés de moins de
 
@@ -166,7 +161,6 @@ En outre, la commission a supprimé la disposition faisant persister la réducti
 Enfin, plutôt qu’une demande de rapport sur une révision du calcul du DPE pour y inclure la notion de confort d’été, la commission a souhaité introduire les dispositions votées dans le cadre de la proposition de loi visant à adapter les enjeux de la rénovation énergétique aux spécificités du bâti ancien de Michaël Weber. Notamment, il s’agit de prévoir que le DPE prend en compte les spécificités thermiques du bâti ancien et que des exigences de qualification supplémentaires sont exigées pour les diagnostiqueurs auditant un bâtiment ancien d’intérêt patrimonial. À l’initiative de la rapporteure, la commission a également précisé que le rapport demandé au Gouvernement sur le soutien financier à la rénovation des bâtiments anciens évalue aussi la possibilité de faire évoluer le coefficient de conversion des consommations finales en énergie primaire en ce qui concerne l’électricité.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -197,7 +191,6 @@ Article 1er Clarification des obligations de rénovation énergétique des logem
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 I. La situation actuelle – L’ampleur de la tâche, la diversité des situations et la crise du logement nécessitent d’assouplir les exigences de rénovation énergétique des logements au plus près des contraintes des propriétaires
 
@@ -216,7 +209,6 @@ Source : Ministère de la transition écologique, décembre 2024
 [^1]: 1 Le parc de logements par classe de performance énergétique au 1er janvier 2024, Données et études statistiques du ministère de l’aménagement du territoire et de la transition écologique, publié le 17 décembre 2024.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Les copropriétés sont particulièrement concernées. Alors que 28 % des logements du parc privé appartiennent à une copropriété, c’est le cas de 45 % des passoires énergétiques. En effet, parmi les 1,3 million de passoires énergétiques du parc locatif privé, environ 580 000 sont en copropriété. Parmi elles, celles de moins de 20 logements comprennent davantage de passoires : 23 % contre 14 % pour celles de plus de 80 logements1. En effet, les plus petites copropriétés sont souvent les plus anciennes et les moins bien gérées. Il est fréquent qu’elles n’aient pas de syndic.
 
@@ -233,7 +225,6 @@ Les données du ministère de la transition écologique font état de d’1,6 mi
 [^1]: 1 Les passoires énergétiques du parc locatif privé au 1er janvier 2022, Données et études statistiques du ministère de l’aménagement du territoire et de la transition écologique, publié le 4 mai 2023. 2 Chiffres clés 2024 de l’Agence nationale de l’habitat.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Fin 2024, près de 250 000 logements loués en résidence principale et classés G seraient concernés par l’interdiction de location au 1er janvier 2025 prévue par l’article 6 de la loi de 1989. C’est autant que le nombre de logements mis en chantier en 2024 en France.
 
@@ -256,7 +247,6 @@ Néanmoins, ces exceptions ne prévoient pas que les logements des propriétaire
 [^1]: 1 Loi n° 2024-1039 du 19 novembre 2024 visant à renforcer les outils de régulation des meublés de tourisme à l’échelle locale. 2 Article 160 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. 3 Article 20-1 de la loi n° 86è462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Les propriétaires de bonne foi se heurtant à un refus de leurs copropriétaires ou à des contraintes architecturales et patrimoniales se trouvent donc sanctionnés.
 
@@ -281,7 +271,6 @@ Cet article vise à clarifier l’application des obligations de rénovation én
 [^1]: 1 Loi du 9 avril 2024 visant à l’accélération et à la simplification de la rénovation de l’habitat dégradé et des grandes opérations d’aménagement. 2 Commission d’enquête sur l’efficacité des politiques publiques en matière de rénovation énergétique.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 - il prévoit le même cas de figure – sans condition de délai pour la réalisation des travaux - pour les logements qui ne relèvent pas du statut de la copropriété ;
 
@@ -298,7 +287,6 @@ Compte tenu du calendrier d’examen de la présente loi, près de trois mois ap
 Le soutien financier à la rénovation énergétique, notamment au niveau de Ma Prime Rénov, devrait être stable dans le temps, tant au niveau de ses montants que dans ses paramètres. À ce titre, elle avait alerté, lors de l’examen du projet de loi de finances pour 2025, sur la nécessité de ne pas répéter les atermoiements de début 2024 qui avaient occasionné des retards dans les rénovations. Après une réduction d’un milliard d’euros en cours d’année 2024 à l’issue d’une tentative de réforme infructueuse, le budget de Ma Prime Rénov’ a encore été amputé d’un milliard d’euros en 2025, pour s’élever à 2,1 milliards d’euros contre 3 milliards en 2024.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 La commission a donc décidé d’assouplir autant que possible le champ de la proposition de loi, au plus près des contraintes des propriétaires bailleurs afin de limiter les contentieux et de maintenir autant de logements que possibles dans le parc locatif.
 
@@ -317,14 +305,12 @@ Par ailleurs, consciente que les copropriétés peuvent associer des propriétai
 En outre, la commission a supprimé la disposition, présente dans le texte de MM. Marchive et Echaniz à l’Assemblée nationale, faisant persister la réduction de loyer dans le cas où le propriétaire a exécuté les travaux ordonnés par le juge, mais que la performance énergétique de son logement demeure supérieure à 450 kilowattheures par mètre carré et par an : la commission n’estime pas légitime de pénaliser un propriétaire qui a exécuté tous les travaux demandés par le juge, ceux-ci ayant par ailleurs bien évidemment pour objectif de faire gagner une ou plusieurs classes énergétiques au logement.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 À des fins de clarification, elle a enfin souhaité appliquer toutes les précisions contenues dans cet article aux baux en cours, afin d’éviter qu’un propriétaire dont le bail a été conclu avant le 1er janvier 2025 soit exclu du champ d’application de la loi.
 
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Article 2 Demande de rapport au Gouvernement sur l’opportunité d’une révision du calcul du diagnostic de performance énergétique
 
@@ -349,7 +335,6 @@ Une révision de cet indicateur de confort d’été pourrait avoir lieu dans le
 [^1]: 1 Calcul de la consommation conventionnelle des logements.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 B. LA PROPOSITION DE LOI DE MICHAËL WEBER ADOPTÉE PAR
 
@@ -374,7 +359,6 @@ Pour cette raison, la commission des affaires économiques a adopté le 12 mars 
 [^1]: 1 Rapport d’information de Mme Drexler au nom de la commission de la culture sur le patrimoine et la transition écologique, publié le 28 juin 2023. 2 Rapport de la commission d’enquête sur l’efficacité des politiques publiques en matière de rénovation énergétique, publié le 29 juin 2023.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 - à l’article 3, le renforcement des exigences de formation des auditeurs et des diagnostiqueurs dans le cadre de l’audit énergétique d’un bâtiment ancien présentant un intérêt patrimonial ;
 
@@ -397,7 +381,6 @@ Compte tenu de l’adoption par le Sénat de la proposition de M. Weber, elle es
 - prévoir que le DPE prend en compte les spécificités thermiques du bâti ancien et à veiller à ce que les recommandations de travaux formulées par ce DPE ou par un audit énergétique soient adaptées aux contraintes techniques, architecturales et patrimoniales pesant sur ces bâtiments ainsi qu’aux caractéristiques hygrothermiques des matériaux les composant ;
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 - s’assurer que les exigences de formation à l’égard des professionnels intervenant sur ces bâtis présentant un intérêt patrimonial soient rehaussées ;
 
@@ -406,7 +389,6 @@ Compte tenu de l’adoption par le Sénat de la proposition de M. Weber, elle es
 La commission a adopté l’article ainsi modifié.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -427,7 +409,6 @@ Comme je le disais encore la semaine dernière, nous sommes face à un mur de r�
 Dans le parc locatif privé, les passoires énergétiques représentent près de 16 % des résidences principales. Au total, 1,6 million de passoires énergétiques ont vocation à sortir du parc locatif, privé ou social, d’ici à 2028.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Parmi elles, les copropriétés sont particulièrement représentées. Alors que 28 % des logements du parc privé appartiennent à une copropriété, c’est le cas de 45 % des passoires énergétiques. Sur 1,3 million de passoires énergétiques du parc privé de résidences principales, 580 000 d’entre elles sont en copropriété.
 
@@ -444,7 +425,6 @@ Face à ce constat dramatique, la question de reporter à 2028 l’interdiction 
 Aujourd’hui, soit près de trois mois après la date du 1er janvier 2025, un report du calendrier de décence énergétique a posteriori risquerait de déstabiliser la filière, composée en majorité de petits artisans. Cela compromettrait aussi la pérennité du soutien financier à la rénovation énergétique et, de fait, l’atteinte des objectifs de rénovation à terme, pour un bénéfice en faveur du logement qui n’est pas évident, puisque les biens concernés sont vraisemblablement déjà sortis du parc locatif.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 C’est dans cet esprit que je vous propose d’enrichir la proposition de loi déposée par notre collègue Amel Gacquerre, avec qui j’ai eu de nombreux échanges et que je remercie pour son engagement.
 
@@ -463,7 +443,6 @@ Je vous propose d’opérer des ajustements à cette proposition de loi afin de 
 J’ai déposé des amendements visant à élargir les contraintes prises en compte pour que l’obligation de décence énergétique soit satisfaite : il me semble que les contraintes architecturales ou patrimoniales et celles qui sont liées aux coûts des travaux devraient aussi être prises en considération, au même titre que les contraintes techniques ou juridiques.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Toujours dans une logique d’assouplissement, je vous propose d’élargir le champ de la proposition de loi aux logements individuels. On l’oublie trop souvent, mais les logements individuels sont ceux qui comptent le plus de passoires énergétiques au sein du parc locatif privé : il y a 23 % de passoires énergétiques parmi les maisons individuelles, contre 20 % dans les immeubles en monopropriété et 17 % dans les appartements en copropriété. Il me semble donc justifié d’inclure le locatif individuel.
 
@@ -478,7 +457,6 @@ Dans une logique d’équilibre par rapport à tous ces assouplissements, j’ai
 Par ailleurs, comme je l’évoquais à l’instant, le texte actuel fait persister la réduction de loyer dans le cas où le propriétaire a exécuté tous les travaux ordonnés par le juge, mais que la performance énergétique de son logement demeure celle d’un « G + ». Je ne crois pas légitime de pénaliser de la sorte un propriétaire. Il est d’ailleurs peu probable que, malgré ces travaux, la performance du logement reste aussi mauvaise. Je vous proposerai donc de supprimer cette disposition.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 En outre, je souhaite que toutes ces précisions s’appliquent aux baux en cours, afin d’éviter qu’un propriétaire dont le bail a été conclu avant le 1er janvier 2025 soit exclu du champ d’application de la loi et ne puisse pas bénéficier de ces assouplissements.
 
@@ -497,7 +475,6 @@ Nous sommes également inquiets en ce qui concerne la relation entre le proprié
 Nous avons déposé un amendement visant à préciser que le niveau de performance énergétique retenu pour l’obligation de mise en conformité énergétique est celui qui est exigible au plus tard trois ans après la conclusion du bail. Il tend à éviter qu’en cas de bail long – la loi impose un minimum de six ans pour les locations non meublées par personne morale – le bailleur soit dispensé pendant six ans de toute obligation de rénovation énergétique. Il ne faudrait pas repousser les travaux ad vitam æternam…
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 M. Lucien Stanzione. – La proposition de loi présentée par notre collègue Amel Gacquerre vise un objectif que nous partageons pleinement : clarifier les obligations de rénovation énergétique, tout en respectant les échéances fixées par la loi Climat et résilience, en tenant compte des contraintes bien réelles que rencontrent les propriétaires bailleurs, notamment en copropriété.
 
@@ -514,7 +491,6 @@ Il me revient maintenant de vous donner lecture du périmètre retenu pour juger
 Sont susceptibles de présenter un lien, même indirect, avec le texte déposé, les dispositions relatives : aux caractéristiques d’un logement décent au sens de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, ainsi qu’aux modalités et aux outils de mise en conformité des logements, notamment en copropriété ; aux obligations des bailleurs, des copropriétaires et des locataires en conséquence ; au mode de calcul et d’amélioration de la performance énergétique des bâtiments à usage d’habitation.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Il en est ainsi décidé.
 
@@ -537,7 +513,6 @@ En outre, il faut que nous rendions enfin opposable le DPE collectif. Je propose
 Je propose également de ne pas conserver l’exigence du recours à un maître d’œuvre dans le cadre de l’engagement de travaux.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Par ailleurs, une disposition contenue dans le texte ne me semble pas justifiée : le fait de persister à appliquer une réduction de loyer même dans le cas où un propriétaire a réalisé tous les travaux ordonnés par le juge, dès lors que le logement reste classé « G ». Cette mesure pénaliserait des propriétaires ayant réalisé des travaux souvent coûteux ! Il me semble de surcroît absurde d’imaginer qu’un juge ordonne des travaux totalement inefficaces au point que la classe énergétique du logement ne soit pas du tout améliorée et demeure aussi mauvaise.
 
@@ -564,7 +539,6 @@ L’amendement COM-9 est adopté.
 L’article 2 est ainsi rédigé.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 ## Après l’article 2
 
@@ -596,7 +570,6 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 # RÈGLES RELATIVES À L’APPLICATION DE L’ARTICLE 45 DE
 
@@ -617,7 +590,6 @@ En application des articles 17 bis et 44 bis du Règlement du Sénat, il revient
 [^4]: 4 Décision n° 2020-802 DC du 30 juillet 2020 - Loi organique portant report de l’élection de six sénateurs représentant les Français établis hors de France et des élections partielles pour les députés et les sénateurs représentant les Français établis hors de France.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 En application du vademecum sur l’application des irrecevabilités au titre de l’article 45 de la Constitution, adopté par la Conférence des Présidents, la commission des affaires économiques a arrêté, lors de sa réunion du mercredi 26 mars 2025, le périmètre indicatif de la proposition de loi n° 328 (2024-2025 visant à clarifier les obligations de rénovation énergétique des logements et à sécuriser leur application en copropriété. Sont susceptibles de présenter un lien, même indirect, avec le texte déposé, les dispositions relatives :
 
@@ -628,7 +600,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - au mode de calcul et d’amélioration de la performance énergétique des bâtiments à usage d’habitation.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -653,7 +624,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - Fédération nationale de l'immobilier (Fnaim) : M. Loïc CANTIN, président, et Mme Joëlle GOEPFERT, directrice de cabinet.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 # LISTE DES CONTRIBUTIONS ÉCRITES
 
@@ -664,7 +634,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - Unis
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 # LA LOI EN CONSTRUCTION
 

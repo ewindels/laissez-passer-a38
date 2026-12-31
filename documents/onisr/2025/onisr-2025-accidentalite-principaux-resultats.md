@@ -261,7 +261,6 @@ En dernière étape, on redistribue les blessés estimés selon le sexe grâce �
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 -->
 
 ## Synthèse du bilan définitif 2025 de l’accidentalité routière
 
@@ -348,7 +347,6 @@ Le nombre de décès d’enfants de 0-13 ans (58 tués, soit 12 de plus) et d’
 Presque 8 tués sur 10 sont de sexe masculin. Chez les 0-13 ans, on compte presque autant de filles tuées que de garçons. Mais entre 14 et 17 ans, 9 tués sur 10 sont des garçons. Entre 18 et 44 ans, les hommes sont encore plus de 8 tués sur 10. Et ils représentent encore plus de 6 tués sur 10 chez les personnes âgées de 75 ans ou plus.
 
 <!-- p. 9 -->
-<!-- entete-page: 9 -->
 
 ##### Selon le mode de déplacement
 
@@ -401,7 +399,6 @@ Si 81 % des tués et 75 % des blessés hospitalisés sont des hommes, 91 % des p
 Parmi les 252 personnes décédées, 132 sont décédées dans l’accident qu’elles ont causé et 120 n’étaient pas responsables de l’accident.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 -->
 
 ## Bilan de l’accidentalité en France métropolitaine
 
@@ -544,7 +541,6 @@ En 2025, dans 7 régions la mortalité est stable ou en hausse, il s’agit des 
 Dans les 6 autres régions métropolitaines, la mortalité cumulée est de 1 425 tués, soit une baisse de 67 tués par rapport à 2024.
 
 <!-- p. 11 -->
-<!-- entete-page: 11 -->
 
 ## Les réseaux routiers
 
@@ -665,7 +661,6 @@ Les routes hors agglomération représentent désormais 49 % des blessés graves
 [^1]: 1 543
 
 <!-- p. 12 -->
-<!-- entete-page: 12 -->
 
 ## L’âge et le sexe
 
@@ -759,7 +754,6 @@ Chez les 45-64 ans, avec 799 tués, la mortalité est en hausse en 2025 par rapp
 Ainsi, compte-tenu de l’augmentation de la population senior, les variations qui apparaissaient souvent en hausse sont relativisées à la baisse ou en stabilité. Les jeunes et adolescents de moins de 18 ans présentent désormais les taux de mortalité les plus faibles. Les progrès les plus forts concernant les décès ont été réalisés chez les 0-13 ans (baisse de - 48 % depuis 2010).
 
 <!-- p. 13 -->
-<!-- entete-page: 13 -->
 
 Nombre de tués par classe d’âge en 2019, 2024 et 2025
 
@@ -932,7 +926,6 @@ Les 25-34 ans ont 1,3 fois plus de risque d’être blessés graves que la moyen
 [^1]: 1 000
 
 <!-- p. 14 -->
-<!-- entete-page: 14 -->
 
 ## Les modes de déplacement
 
@@ -1067,7 +1060,6 @@ Par rapport à 2019, le nombre de blessés graves est en hausse de + 3 %, une ha
 [^1]: 1 000
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 ### Matrice de collision
 
@@ -1226,7 +1218,6 @@ Total
 Source : ONISR données définitives 2025
 
 <!-- p. 16 -->
-<!-- entete-page: 16 -->
 
 <!-- tableau id=p016-t111 pages=16 -->
 - **Titre** : Les modes doux (marche, vélo, EDPm) représentent 27 % de la mortalité en 2025, et 35 % des blessés graves.
@@ -1357,7 +1348,6 @@ Un quart des EDPm tués le sont sur des routes hors agglomération où ils sont 
 [^1]: 1 000
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 <!-- tableau id=p017-t105 pages=17 -->
 - **Titre** : En 2025, on enregistre une baisse du nombre de tués en 2RM (- 3 %) et en voiturette (-25 tués) mais une hausse des tués en VT (+ 2 %).
@@ -1465,7 +1455,6 @@ Sur autoroute, le nombre de tués augmente (+ 18 tués), principalement chez les
 [^1]: 1 Les blessés en voiturette sont issus des accidents enregistrés par les forces de l’ordre dans les BAAC car il n’y a pas d’estimation MAIS.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 -->
 
 En 2025, le nombre de personnes tuées dans un accident impliquant un véhicule utilitaire (VU), un poids lourd (PL) ou un TC est de 783 tués (dont 623 tués hors du VU, du PL ou du TC), soit 24 % de la mortalité routière.
 
@@ -1691,7 +1680,6 @@ Parmi ces 46 personnes tuées, 29 sont des usagers vulnérables avec notamment 2
 Parmi ces accidents mortels impliquant un TC, 27 sont en agglomération, 20 sur routes hors agglomération et 8 sur autoroute.
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 ## Les accidents sans tiers
 
@@ -1750,7 +1738,6 @@ En 2025, parmi les 16 751 blessés graves, 7 474 le sont dans un accident sans t
 Les blessés graves en mobilité douce sont souvent blessés dans des accidents sans tiers : 700 blessés graves en EDPm sans tiers contre 400 avec tiers, 1 800 blessés graves à vélo sans tiers contre 1 000 avec tiers, 2 300 blessés graves en 2RM sans tiers contre 2 900 avec tiers et 2 400 blessés graves en VT sans tiers contre 2 700 avec tiers.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 -->
 
 ## Les tués non présumés responsables
 
@@ -1938,7 +1925,6 @@ En 2025, parmi les 1 216 personnes décédées non présumées responsables, 639
 Les personnes non présumées responsables sont tuées à 81 % dans des accidents avec tiers. Ce taux est de 61 % chez les usagers de véhicules carrossés.
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 ## Les présumés responsables d’accidents mortels
 
@@ -2081,7 +2067,6 @@ Les présumés responsables d’accidents mortels sont à 59 % dans un accident 
 [^1]: 1 207
 
 <!-- p. 22 -->
-<!-- entete-page: 22 -->
 
 ## Les Outre-mer
 
@@ -2260,7 +2245,6 @@ Parmi les 252 personnes décédées, 132 sont décédées dans l’accident qu�
 Les principaux facteurs d’accidents mortels sont l’alcool (40 %), la vitesse (34 %) et les stupéfiants (24 %).
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 Évolution du nombre de tués selon certains modes et certaines tranches d’âge outre-mer depuis 2017
 
@@ -2436,7 +2420,6 @@ Alors que la part moyenne représentée par les décès en 2RM est de 36 % sur l
 À l’instar de la France métropolitaine, on observe sur les territoires d’outre-mer un enjeu de sécurité routière hors agglomération (hors autoroute) avec 64 % des tués.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 -->
 
 ## Les départements et régions d’outre-mer
 
@@ -2615,7 +2598,6 @@ En 2025, 61 occupants de véhicules de tourisme (VT) ont été tués, ce nombre 
 Après une baisse en 2023, le nombre de tués à pied repart à la hausse avec 37 tués en 2025. Ce bilan est toutefois inférieur à 2019 (- 6 tués). La part de la marche dans la mortalité est de 21 % en 2025 comme en 2024 et contre 27 % en 2019. En 2025, la part des tués à pied est de 33 % à La Réunion.
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 ## Les collectivités d’outre-mer et la Nouvelle-Calédonie
 
@@ -2812,7 +2794,6 @@ Le nombre de tués à pied est en baisse avec 7 tués en 2025 (- 4 tués par rap
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 -->
 
 ## Auvergne-Rhône-Alpes
 
@@ -2903,7 +2884,6 @@ En agglomération Hors agglomération Autoroute
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 29 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 29 -->
 
 200
 
@@ -3013,7 +2993,6 @@ Nombre de tués
 20
 
 <!-- p. 30 -->
-<!-- entete-page: 30 -->
 
 ## Bourgogne-Franche-Comté
 
@@ -3111,7 +3090,6 @@ En agglomération Hors agglomération Autoroute
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 31 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 31 -->
 
 200
 
@@ -3222,7 +3200,6 @@ Nombre de tués
 20
 
 <!-- p. 32 -->
-<!-- entete-page: 32 -->
 
 ## Bretagne
 
@@ -3314,7 +3291,6 @@ Grand centre urbain Urbain intermédiaire Rural
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 33 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 33 -->
 
 200
 
@@ -3422,7 +3398,6 @@ Nombre de tués
 40
 
 <!-- p. 34 -->
-<!-- entete-page: 34 -->
 
 ## Centre-Val de Loire
 
@@ -3497,7 +3472,6 @@ Part de population
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 35 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 35 -->
 
 100
 
@@ -3610,7 +3584,6 @@ Nombre de tués
 20
 
 <!-- p. 36 -->
-<!-- entete-page: 36 -->
 
 ## Corse
 
@@ -3699,7 +3672,6 @@ En agglomération Hors agglomération Autoroute
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 37 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 37 -->
 
 20
 
@@ -3812,7 +3784,6 @@ Nombre de tués
 20
 
 <!-- p. 38 -->
-<!-- entete-page: 38 -->
 
 ## Grand Est
 
@@ -3893,7 +3864,6 @@ Part de population
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 39 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 39 -->
 
 200
 
@@ -4000,7 +3970,6 @@ Nombre de tués
 20
 
 <!-- p. 40 -->
-<!-- entete-page: 40 -->
 
 ## Hauts-de-France
 
@@ -4084,7 +4053,6 @@ Part de population
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 41 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 41 -->
 
 200
 
@@ -4189,7 +4157,6 @@ Nombre de tués
 40
 
 <!-- p. 42 -->
-<!-- entete-page: 42 -->
 
 ## Île-de-France
 
@@ -4278,7 +4245,6 @@ En agglomération Hors agglomération Autoroute
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 43 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 43 -->
 
 100
 
@@ -4390,7 +4356,6 @@ Nombre de tués
 20
 
 <!-- p. 44 -->
-<!-- entete-page: 44 -->
 
 ## Normandie
 
@@ -4481,7 +4446,6 @@ En agglomération Hors agglomération Autoroute
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 45 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 45 -->
 
 100
 
@@ -4591,7 +4555,6 @@ Nombre de tués
 40
 
 <!-- p. 46 -->
-<!-- entete-page: 46 -->
 
 ## Nouvelle-Aquitaine
 
@@ -4661,7 +4624,6 @@ Part de population
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 47 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 47 -->
 
 250
 
@@ -4773,7 +4735,6 @@ Nombre de tués
 20
 
 <!-- p. 48 -->
-<!-- entete-page: 48 -->
 
 ## Occitanie
 
@@ -4866,7 +4827,6 @@ En agglomération Hors agglomération Autoroute
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 49 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 49 -->
 
 191
 
@@ -4980,7 +4940,6 @@ Nombre de tués
 20
 
 <!-- p. 50 -->
-<!-- entete-page: 50 -->
 
 ## Pays de la Loire
 
@@ -5074,7 +5033,6 @@ En agglomération Hors agglomération Autoroute
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 51 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 51 -->
 
 150
 
@@ -5184,7 +5142,6 @@ Nombre de tués
 40
 
 <!-- p. 52 -->
-<!-- entete-page: 52 -->
 
 ## Provence-Alpes-Côte d'Azur
 
@@ -5283,7 +5240,6 @@ En agglomération Hors agglomération Autoroute
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 53 -->
-<!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 53 -->
 
 100
 
@@ -5396,7 +5352,6 @@ Nombre de tués
 40
 
 <!-- p. 54 -->
-<!-- entete-page: 54 -->
 
 ## Outre-mer
 
@@ -5533,7 +5488,6 @@ En agglomération Hors agglomération Autoroute
 Marche Vélo EDPm 2RM VT
 
 <!-- p. 55 -->
-<!-- entete-page: 55 -->
 
 Répartition des personnes tuées selon le mode et le milieu routier en 2025
 
@@ -5678,7 +5632,6 @@ Population en millier
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 -->
 
 ## La mortalité par région selon le mode de déplacement
 
@@ -5851,7 +5804,6 @@ Source : ONISR données définitives 2025
 [^79]: 79 utilisateurs d’EDPm tués 697 usagers de 2RM tués
 
 <!-- p. 59 -->
-<!-- entete-page: 59 -->
 
 Nombre de tués en voiturette et en quad selon le milieu routier par région en 2025
 
@@ -6064,7 +6016,6 @@ En agglomération Hors agglomération Autoroute
 Source : ONISR données définitives 2025
 
 <!-- p. 60 -->
-<!-- entete-page: 60 -->
 
 <!-- tableau id=p060-t082 pages=60-61 -->
 - **Titre** : Indicateurs départementaux et des territoires d’Outre-mer
@@ -6184,7 +6135,6 @@ Source : ONISR données définitives 2025
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: 61 -->
 
 Ensemble COM -NC*
 
@@ -6203,7 +6153,6 @@ Sources : ONISR données définitives 2021-2025, Insee-Population 2025 estimée 
 [^3]: 3 515 3 432 + 0 % 49 99 63 60 23 % 19 % 31 % 42 % 41 %
 
 <!-- p. 62 -->
-<!-- entete-page: 62 -->
 
 <!-- tableau id=p062-t082 pages=62-63 -->
 - **Titre** : Indicateurs départementaux et des territoires d’Outre-mer
@@ -6326,12 +6275,10 @@ Sources : ONISR données définitives 2021-2025, Insee-Population 2025 estimée 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: 63 -->
 
 Source : ONISR données définitives 2021-2025 Remarques : certains départements ou COM ont un nombre de personnes tuées qui est faible. Les conclusions seront donc à nuancer, notam-ment pour Mayotte, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon et Wallis-et-Futuna. * Données non labellisées concernant la drogue et pour tous les indicateurs sur les COM-NC.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 -->
 
 <!-- tableau id=p064-t066 pages=64 -->
 - **Titre** : Les indicateurs régionaux de sécurité routière
@@ -6371,7 +6318,6 @@ Source : ONISR données définitives 2021-2025 Remarques : certains département
 -sur les années 2021-2025, 9 % des personnes tuées l’ont été sur autoroute ; 61 % des personnes tuées l’ont été sur les routes hors agglomération ; 30 % des personnes tuées l’ont été en agglomération ; - sur les années 2021-2025, 9 % des personnes tuées l’ont été à pied ; - sur les années 2021-2025, 97 % des personnes tuées en 2RM portaient un casque ; - sur les années 2021-2025, 75 % des personnes tuées en VU ou en PL ou en TC avaient leur ceinture attachée ; - il y a eu 395 usagers identifiés par les forces de l’ordre comme présumé responsable d’un accident mortel - sur les années 2021-2025, 56 % des personnes identifiées comme présumées responsables d’un accident mortel conduisaient un véhicule de tourisme.
 
 <!-- p. 65 -->
-<!-- entete-page: 65 -->
 
 ## Évolutions mensuelles de la mortalité et des blessés estimés
 
@@ -6421,7 +6367,6 @@ Source : ONISR données définitives 2021-2025 Remarques : certains département
 [^1]: 1 Calcul de l’estimation détaillé dans la page 4 sur la méthodologie
 
 <!-- p. 66 -->
-<!-- entete-page: 66 -->
 
 ## Les séries statistiques de la mortalité1
 
@@ -6486,7 +6431,6 @@ Source : ONISR données définitives 2021-2025 Remarques : certains département
 [^1]: 1 Données issues du BAAC : Fichier national des accidents corporels enregistrés par les forces de l’ordre
 
 <!-- p. 67 -->
-<!-- entete-page: 67 -->
 
 ### Mortalité dans les départements et régions d’outre-mer (DROM)*
 
@@ -6551,7 +6495,6 @@ Source : ONISR données définitives 2021-2025 Remarques : certains département
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 -->
 
 ### Mortalité dans les autres Outre-mer (COM et NC)**
 
@@ -6614,7 +6557,6 @@ Source : ONISR données définitives 2021-2025 Remarques : certains département
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: 67 69 -->
 
 ### Mortalité dans les Outre-mer***
 
@@ -6677,7 +6619,6 @@ Source : ONISR données définitives 2021-2025 Remarques : certains département
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 -->
 
 ## Les séries statistiques des blessés
 
@@ -6734,7 +6675,6 @@ Source : ONISR données définitives 2021-2025 Remarques : certains département
 [^1]: 1 Calcul de l’estimation détaillé dans la page 4 sur la méthodologie
 
 <!-- p. 71 -->
-<!-- entete-page: 71 -->
 
 <!-- tableau id=p071-t075 pages=71 -->
 - **Titre** : Blessés légers ou modérés (MAIS 1-2) estimés, selon l’âge et le sexe
@@ -6855,7 +6795,6 @@ Femme Homme
 Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
 
 <!-- p. 72 -->
-<!-- entete-page: 72 -->
 
 <!-- tableau id=p072-t075 pages=72 -->
 - **Titre** : Blessés légers ou modérés (MAIS 1-2) estimés, selon le mode de déplacement
@@ -6898,7 +6837,6 @@ Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: 73 -->
 
 ### Les blessés du BAAC dans les Outre-mer***
 
@@ -6959,7 +6897,6 @@ Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 -->
 
 ## Les principaux facteurs des présumés responsables d’accidents mortels
 
@@ -7116,7 +7053,6 @@ en France métropolitaine en 2023-2025
 Source : ONISR données définitives 2023-2025
 
 <!-- p. 75 -->
-<!-- entete-page: 75 -->
 
 ### Outre-mer (DROM et COM-NC1)
 
@@ -7241,7 +7177,6 @@ Source : ONISR données définitives 2021-2025
 [^1]: 1 DROM : Guadeloupe, Martinique, Guyane, La Réunion et Mayotte. COM-NC : Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin, Wallis-et-Futuna, Polynésie française et Nouvelle-Calédonie.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 -->
 
 ## Glossaire et sigles
 
@@ -7306,7 +7241,6 @@ Transport en commun (TC) : véhicule à moteur conçu et construit pour le trans
 TRAxy : système d’information centralisant les fichiers BAAC à l’ONISR.
 
 <!-- p. 77 -->
-<!-- entete-page: 77 -->
 
 ### Sigles
 

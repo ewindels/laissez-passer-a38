@@ -56,7 +56,6 @@ TOME I RAPPORT
 La mission d’information, créée par la conférence des présidents, sur les causes et conséquences de la baisse de la natalité en France, est composée de : Mme Constance de Pélichy, présidente ; M. Jérémie Patrier-Leitus, rapporteur ; M. Thibault Bazin ; Mme Anne Bergantz ; Mme Sandrine Rousseau ; Mme Sophie-Laurence Roy, vice-présidents ; M. Philippe Bonnecarrère  ; M. Louis Boyard ; M. Thierry Frappé ; Mme Joséphine Missoffe, secrétaires ; Mme Lisa Belluco ; M. Édouard Bénard ; M. Élie Califer ; Mme Gabrielle Cathala ; M. Auguste Evrard (jusqu’au 8 décembre 2025) ; Mme Élisabeth de Maistre ; Mme Ayda Hadizadeh  ; Mme Marie Lebec ; Mme Sarah Legrain ; M. Bartolomé Lenoir ; Mme Delphine Lingemann ; Mme Claire Marais-Beuil ; Mme Naïma Moutchou (du 21 juin 2025 jusqu’au 12 novembre 2025) ; M. Serge Muller ; Mme Caroline Parmentier ; Mme Béatrice Piron ; Mme Stéphanie Rist (jusqu’au 12 novembre 2025) ; Mme Anne Sicard (à compter du 9 novembre 2025) ; Mme Prisca Thevenot ; Mme Céline Thiébault-Martinez.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
   - SOMMAIRE ___ Pages AVANT-PROPOS DE LA PRÉSIDENTE — p. 11
@@ -80,7 +79,6 @@ La mission d’information, créée par la conférence des présidents, sur les 
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
     - d. L’écart entre le désir d’enfant et sa réalisation : l’enjeu central de la politique familiale — p. 49
@@ -114,7 +112,6 @@ La mission d’information, créée par la conférence des présidents, sur les 
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
           - ii. Un impact réel mais limité de l’anxiété sur les intentions de fécondité, mis en évidence par les travaux statistiques — p. 82
@@ -148,7 +145,6 @@ La mission d’information, créée par la conférence des présidents, sur les 
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 <!-- sommaire -->
   - 1. Une corrélation positive entre les niveaux de fécondité et les niveaux de dépenses publiques visant à soutenir les familles — p. 100
@@ -182,7 +178,6 @@ La mission d’information, créée par la conférence des présidents, sur les 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 <!-- sommaire -->
           - ii. Les crédits d’impôt familiaux — p. 159
@@ -216,7 +211,6 @@ La mission d’information, créée par la conférence des présidents, sur les 
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 <!-- sommaire -->
         - b. Faire de la naissance d’un enfant un « moment fiscal » — p. 200
@@ -250,7 +244,6 @@ La mission d’information, créée par la conférence des présidents, sur les 
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 <!-- sommaire -->
   - RECOMMANDATIONS DE LA PRÉSIDENTE — p. 259
@@ -265,7 +258,6 @@ La mission d’information, créée par la conférence des présidents, sur les 
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 # AVANT-PROPOS DE LA PRÉSIDENTE
 
@@ -286,7 +278,6 @@ En effet, les travaux de la mission se sont également appuyés sur une large co
 Les enseignements issus de cette consultation apportent un éclairage précieux sur les déterminants du projet parental. Ils montrent que les freins à l’arrivée d’un premier enfant diffèrent sensiblement de ceux qui pèsent sur la décision de l’enfant supplémentaire. Pour le premier enfant, le principal obstacle exprimé tient au contexte général : incertitudes économiques, climat anxiogène et, plus largement, peur de l’avenir. Il s’agit moins d’un renoncement que d’une difficulté à se projeter sereinement.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 À l’inverse, lorsqu’il s’agit d’un enfant supplémentaire, les freins évoqués sont avant tout concrets et matériels. Les questions de logement, de niveau de vie, de coût du quotidien occupent une place centrale pour les familles. Ces constats confirment que le désir d’enfant est bien présent, mais qu’il se heurte à des contraintes différenciées selon les moments de la vie.
 
@@ -305,7 +296,6 @@ Cette organisation renforce les inégalités entre les parents, en particulier e
 Ainsi, l’instauration d’un congé universel de naissance de 38 semaines, ouvert aux deux parents, pouvant être pris séparément ou simultanément répondrait aux attentes identifiées. Ce congé comprendrait des périodes obligatoires autour de la naissance : deux semaines avant la naissance et quatre semaines après pour la mère, ainsi que deux semaines après la naissance pour le père. L’ensemble du congé serait rémunéré à hauteur de 80 %.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 Cette proposition s’inscrit dans la continuité des recommandations internationales soulignant l’importance d’un accompagnement parental renforcé après la naissance, tant pour la santé de l’enfant que pour celle des parents (OMS).
 
@@ -328,7 +318,6 @@ L’instauration de l’universalité des allocations familiales et la simplific
 Une allocation universelle versée dès le premier enfant est par ailleurs indispensable. Il s’agit de rappeler qu’une politique familiale n’est pas une politique sociale. Chaque parent, quel que soit son niveau de revenus, doit sentir que l’État est auprès de lui, que sa fonction de parent est valorisée. D’autres mécanismes de redistribution existent et doivent donc être simplifiés et automatisés en complément de l’allocation familiale pour assurer la levée des freins matériels.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 - Le logement est une condition structurante du projet familial
 
@@ -349,7 +338,6 @@ Pourtant, les auditions ont mis en évidence de fortes inégalités territoriale
 Par conséquent, renforcer les moyens alloués à la recherche, à la prévention et à l’information sur la fertilité, ainsi qu’améliorer la prise en charge médicale permettrait de lever ses contraintes. Il faut d’ailleurs rappeler que ces parcours sont particulièrement éprouvants pour les couples, en particulier lorsque les échecs, parfois inexpliqués, s’accumulent et que les errances de diagnostics sont fréquentes. Améliorer la prise en charge autant que la recherche est autant une exigence morale vis-à-vis des patients qu’une réelle capacité à améliorer les résultats positifs des tentatives de PMA. Ainsi, si nos moyens étaient nettement améliorés, il est tout à fait envisageable de voir le nombre d’enfants issus de PMA augmenter de manière relativement importante à court terme.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Par ailleurs, l’autorisation du diagnostic pré-implantatoire des aneuploïdies (ADPIA) permettrait d’optimiser les parcours de PMA, comme c’est déjà le cas dans plusieurs pays européens.
 
@@ -374,7 +362,6 @@ Enfin, la conciliation entre vie professionnelle et vie familiale est un enjeu c
 Ainsi, une valorisation des entreprises engagées ainsi qu’une concertation régulière entre organisations patronales, syndicales et pouvoirs publics permettrait de créer un environnement professionnel compatible avec les projets familiaux.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # RAPPORT PRÉSENTÉ PAR JÉRÉMIE PATRIER-LEITUS, RAPPORTEUR DE LA MISSION D’INFORMATION
 
@@ -383,7 +370,6 @@ Ainsi, une valorisation des entreprises engagées ainsi qu’une concertation r�
 # ACCOMPAGNER LE DÉSIR D’ENFANT DES FRANÇAIS
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 # LISTE DES PROPOSITIONS DU RAPPORTEUR
 
@@ -416,7 +402,6 @@ Proposition n° 10 : Permettre aux employeurs de verser une prime « naissance �
 Proposition n° 11 : Prévoir une exonération totale de la taxe sur les émissions de dioxyde de carbone (malus CO2) et de la taxe sur la masse en ordre de marche des véhicules de tourisme (malus masse) au profit des familles de trois enfants et plus, pour l’acquisition ou la location longue durée d’un véhicule automobile.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 # Logement
 
@@ -447,7 +432,6 @@ Proposition n° 21 : Rapprocher les financements et les restes à charge des fam
 Proposition n° 22 : Unifier les métiers de la petite enfance afin d’améliorer les parcours professionnels et de garantir la qualité de l’accueil quel que soit le mode de garde choisi.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Proposition n° 23 : Prévoir à échéances régulières des « conférences de la petite enfance » sur le modèle des anciennes « conférences des familles » afin de piloter la mise en œuvre de ces orientations et de la décliner au niveau local à travers le service public de la petite enfance.
 
@@ -478,14 +462,12 @@ Proposition n° 33 : Inscrire dans le code des transports un objectif d’access
 Proposition n° 34 : Généraliser l’aménagement « à hauteur d’enfant » des territoires et des villes en adaptant les zones, les voies, les trottoirs et la signalétique et en créant des espaces ludiques et accessibles.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Proposition n° 35 : Créer un appel à projets « Villes et villages à hauteur d’enfant » destiné aux collectivités locales et financé et piloté par l’Agence nationale de la cohésion des territoires.
 
 Proposition n° 36 : Modifier l’article 225-1 du code pénal pour y intégrer explicitement l’exclusion des mineurs comme forme de discrimination.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 # INTRODUCTION
 
@@ -514,7 +496,6 @@ Ainsi, au-delà du vieillissement des générations issues du baby-boom, la nata
 Dans le même temps, la politique familiale de la France s'est diluée pour devenir une politique de redistribution de revenus, une politique sociale, illisible pour les Français. Elle regroupe une dizaine d'aides financières et fiscales ainsi que des congés aux périmètres et aux niveaux d’indemnisation variables. En comptant les aides directes et indirectes, la France consacre environ 100 milliards d'euros, soit 5 % du PIB, à sa politique familiale mais sans pilotage coordonné sans objectifs clairement définis.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 La société a évolué, la vie des femmes a changé, les couples ont changé. La politique familiale doit s’adapter aux parents et aux familles d’aujourd’hui et être repensée. C’est la condition de son efficacité.
 
@@ -535,7 +516,6 @@ La lisibilité, c’est la simplification de ce maquis d’aides et de dispositi
 La stabilité, enfin, c’est le consensus dont la politique familiale nationale doit faire l’objet – ce qui présuppose aussi sa soutenabilité financière. Avoir un enfant engage les parents pendant deux décennies au moins. La continuité de l’action des pouvoirs publics et de la société en faveur des familles est essentielle pour créer la confiance nécessaire à une telle projection dans l’avenir.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Ce rapport propose par conséquent d’inscrire l’ensemble des mesures qu’il recommande dans un plan sur lequel le gouvernement s’engagerait pour cinq ans au minimum, pour garantir aux familles de la visibilité et de la stabilité.
 
@@ -554,7 +534,6 @@ Le rapporteur, M. Jérémie Patrier-Leitus, tient à remercier chaleureusement s
 Il remercie également la présidente de la mission d’information, Mme Constance de Pélichy, pour son engagement, sa grande disponibilité, sa contribution déterminante aux travaux de la mission, et pour la richesse de ses propositions.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 La mission d’information s’est employée, au fil de ses auditions (1), à traiter le sujet de la baisse de la natalité sous des angles très variés en recevant :
 
@@ -575,7 +554,6 @@ Enfin, une délégation de la mission d’information a effectué du 5 au 9 janv
 (1)  Les comptes rendus de ces auditions sont rassemblés dans le tome II du présent rapport. (2)  Le programme de travail de ce déplacement figure en annexe du présent rapport.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 I.  LA FRANCE FACE AU VERTIGE DÉMOGRAPHIQUE : CONSTATS, CAUSES
 
@@ -600,7 +578,6 @@ i.  La baisse des naissances
 Après avoir augmenté dans les années 1990 en France, puis connu une relative période de stabilité au cours des années 2000, la natalité a entamé une baisse rapide à partir de 2014, ainsi que le retrace le tableau ci-après.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 NAISSANCES VIVANTES – FRANCE
 
@@ -615,7 +592,6 @@ Cette baisse est d’une ampleur comparable à celle enregistrée entre 2023 et 
 Cette évolution marque une rupture avec la trajectoire démographique antérieure de la France, longtemps caractérisée par une fécondité relativement élevée au regard des autres pays européens. La baisse observée depuis le milieu des années 2010 ne s’apparente plus de simples fluctuations conjoncturelles, mais pourrait s’inscrire dans une dynamique durable se traduisant par un affaiblissement du nombre des naissances sur le long terme.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 L’étude du cycle annuel des naissances, qui indique le nombre de naissances par mois, montre la même évolution. L’analyse infra-annuelle confirme que la baisse des naissances ne se limite pas à un effet ponctuel ou exceptionnel, mais qu’elle se manifeste de manière continue tout au long de l’année. La faiblesse des niveaux mensuels observés traduit un recul généralisé des conceptions.
 
@@ -630,7 +606,6 @@ ii.  La baisse de l’indice conjoncturel de fécondité
 La baisse de l’indice conjoncturel de fécondité (ICF), qui mesure le nombre moyen d’enfants qu’une femme aurait au cours de sa vie si les conditions de fécondité observées sur une année donnée se maintenaient, explique la tendance de baisse des naissances. Cet indicateur synthétique permet de distinguer les évolutions conjoncturelles des comportements de fécondité des seuls effets de structure liés à la population féminine en âge de procréer.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 À partir de 1993, l’ICF a augmenté jusqu’à atteindre deux enfants par femme une quinzaine d’années plus tard, niveau du seuil de renouvellement des générations. Cette période correspond à un contexte économique et social relativement favorable à la constitution des familles, ainsi qu’à l’efficacité des dispositifs de politique familiale mis en place à la fin des années 1990. Depuis 2010, date à laquelle il a culminé à 2,02 enfants par femme en France métropolitaine, l’ICF diminue. Après une très légère reprise en 2021, due au rattrapage de naissances dont la conception avait été reportée lors de la première vague de l’épidémie de Covid-19 en 2020, l’indicateur conjoncturel de fécondité a continué sa baisse. Contrairement à ce que beaucoup de commentateurs ont présumé à l’époque, ce rebond de 2021 n’a ni stabilisé ni inversé la dynamique de fond (1). En 2025, l’indicateur conjoncturel de fécondité s’établissait à 1,56 enfant par femme en moyenne, après 1,62 en 2024 et 1,66 en 2023. Il s’agit d’un plancher historique : il faut remonter à la Première Guerre mondiale pour retrouver un ICF aussi bas : il était descendu à 1,23 en 1916. La comparaison historique souligne le caractère exceptionnel du niveau actuel, atteint hors contexte de conflit ou de crise démographique majeure.
 
@@ -645,7 +620,6 @@ Cependant, malgré cette baisse marquée, l’ICF de la France reste haut par ra
 (1) Les hypothèses retenues, dont celles du Conseil d’orientation des retraites, tablaient alors sur une stabilisation à 1,8 enfant par femme.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 relativement élevée, proche de celle des États-Unis, de l’Islande et de l’Irlande, qui l’ont dépassée temporairement au début des années 2000.
 
@@ -662,7 +636,6 @@ L’âge moyen des mères à l’accouchement était de 26,5 en 1977 (point le p
 (1) Christian Dessouroux, Christian Vandermotten, « Baisse massive de la fécondité mondiale en 20 ans, illustrée en cartes », Population et Sociétés n° 618, janvier 2024
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 ÂGE MOYEN DES MÈRES À L’ACCOUCHEMENT – FRANCE MÉTROPOLITAINE
 
@@ -677,7 +650,6 @@ La hausse de l’âge à la première maternité décale logiquement l’âge au
 (1)  V. Jeanne Pointet, « Un premier enfant à 29,1 ans en 2023 : un âge qui continue d’augmenter », INSEE Focus n° 356, juillet 2025.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 déplacé vers des âges plus avancés. Les mères qui accouchent de leur deuxième enfant en 2023 sont âgées de 31,6 ans en moyenne, soit 0,8 an de plus qu’en 2013 et 4,8 ans de plus qu’en 1967. Les mères qui mettent au monde leur troisième bébé en 2023 ont en moyenne 33,1 ans. Ces âges élevés aux rangs supérieurs accentuent mécaniquement les contraintes biologiques et temporelles pesant sur la réalisation des projets familiaux.
 
@@ -690,7 +662,6 @@ La progression de l’âge moyen à la maternité se reflète dans l’analyse d
 (1)  Le taux de fécondité est le rapport entre le nombre de naissances d’une année donnée et la population féminine en âge de procréer cette même année.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 <!-- tableau id=p034-t099 pages=34 -->
 - **Titre** : TAUX DE FÉCONDITÉ PAR GROUPE D’ÂGE DEPUIS 2010 (NOMBRE DE NAISSANCES POUR 100 FEMMES DE CHAQUE GROUPE D’ÂGE)
@@ -724,7 +695,6 @@ Cette observation souligne le rôle déterminant des conditions économiques, so
 (1) Compte-rendu n° 3. (2) Ibid.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 v.  Des différences selon les catégories socio-professionnelles et les territoires
 
@@ -741,7 +711,6 @@ La baisse de la fécondité apparaît comme un phénomène généralisé, indép
 (1) Compte-rendu n° 2. (2) Didier Reynaud, « Fécondité selon le niveau de vie : une nouvelle estimation », INSEE Analyses n° 72, mai 2022. (3) Compte-rendu n° 2.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 FÉCONDITÉ MOYENNE DES FEMMES SELON LE NIVEAU DE VIE SUR LA PÉRIODE 2012-2017
 
@@ -762,7 +731,6 @@ Source : INSEE.
 La carte reproduite ci-après rend compte des différences d’ICF selon les départements français.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 INDICE CONJONCTUREL DE FÉCONDITÉ PAR DÉPARTEMENT EN 2024
 
@@ -775,7 +743,6 @@ Toutefois, les différences observées entre les départements ne reflètent pas
 (1) Compte rendu n° 2. (2) Compte rendu n° 5.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 L’échelle infra-départementale permet une analyse plus fine des dynamiques à l’œuvre en matière de natalité. L’ICF est plus faible dans les communes centres que dans les banlieues et les couronnes. Les disparités sont d’autant plus fortes que l’aire est peuplée, puisque dans les grandes villes il est fréquent de s’éloigner des centres pour fonder une famille ou l’agrandir, et d’emménager là où les prix sont moins élevés. Dans ce type de territoires, l’augmentation du coût du mètre carré contraint les ménages à renoncer à des logements pour accueillir un enfant, ou les expose à des choix contraignants de mobilité subie vers les périphéries. L’exemple de la région parisienne est particulièrement significatif : en 2021, on comptait 1,48 enfant par femme à Paris, 2,16 dans la banlieue (petite couronne) et 2 dans la grande couronne (1).
 
@@ -790,7 +757,6 @@ Source : INSEE.
 (1) « La France et ses territoires », INSEE Références, 29 avril 2021.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 - Des situations contrastées dans les outre-mer
 
@@ -803,7 +769,6 @@ M. Claude-Valentin Marie explique ainsi qu’« aux Antilles, une chute absolume
 (1) Délégation aux outre-mer de l’Assemblée nationale, Rapport d’information sur la situation démographique des outre-mer et le maintien des forces vives dans ces territoires, janvier 2025. (2) Compte rendu n° 45. (3) Ibid.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 ÉVOLUTION DES NAISSANCES, DES DÉCÈS ET DU SOLDE NATUREL EN GUADELOUPE
 
@@ -822,7 +787,6 @@ Au 1er janvier 2026, la population de la France est estimée à 69,1 millions d�
 (1) Ibid.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 une progression de 0,33 %. Cette croissance repose désormais exclusivement sur le solde migratoire, tandis que le solde naturel, devenu négatif à la fin de 2025, ne contribue plus à l’augmentation de la population. Cette évolution marque une rupture avec le modèle démographique français, fondé depuis la Seconde Guerre mondiale sur un large excédent des naissances par rapport aux décès.
 
@@ -835,7 +799,6 @@ La situation apparaît d’autant plus préoccupante qu’elle pourrait se pours
 (1) Compte-rendu n° 2. (2) Ibid.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 PYRAMIDE DES ÂGES DE LA FRANCE (2024)
 
@@ -846,7 +809,6 @@ Les projections de population publiées par l’INED (1) en mars 2025, reproduit
 (1) Gilles Pison, Laurent Toulemon, « La population de la France va-t-elle diminuer ? », Population et Sociétés, n° 631, mars 2025.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Selon le scénario de la figure 1, le solde naturel ne devient négatif qu’à partir de 2027, puis se creuse fortement par la suite avant de se stabiliser à l’horizon 2060. Les naissances pourraient connaître une légère hausse transitoire dans les deux prochaines décennies, liée à l’arrivée aux âges de procréer des générations relativement nombreuses nées autour de 2010, mais ce sursaut ponctuel ne suffirait pas à compenser la faiblesse durable de la fécondité.
 
@@ -861,7 +823,6 @@ Pour autant, ce constat d’une baisse structurelle et largement partagée de la
 En effet, si la fécondité recule, le désir d’enfant demeure élevé en France, y compris parmi les jeunes générations, ce qui distingue encore notre pays de nombreux autres États à basse fécondité et ouvre des marges d’action pour les politiques publiques.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 \2.  Le désir d’enfant empêché
 
@@ -880,7 +841,6 @@ Les analyses démographiques de l’INED corroborent la stabilité du désir d�
 (1) « Typologie des approches de la parentalité chez les 20–35 ans. Enseignements de l’enquête sur les projections des jeunes adultes en matière de parentalité réalisée par Toluna pour le Conseil de la famille du HCFEA », note adoptée par le Conseil de la famille le 16 décembre 2025. (2) Compte rendu n° 20. Voir l’étude Verian/Kantar pour l’UNAF, « Les Français et le désir d’enfant  », décembre 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 # b. La famille idéale : une famille composée de plusieurs enfants pour une majorité de Français
 
@@ -910,7 +870,6 @@ NOMBRE IDÉAL D’ENFANT DANS UNE FAMILLE ET NOMBRE D’ENFANTS SOUHAITÉ
 (1) Milan Bouchet-Valat, Laurent Toulemon, « Les Français.es veulent moins d’enfants », Population et Sociétés, n° 635, juillet-août 2025.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Les éléments issus de la consultation citoyenne viennent renforcer le diagnostic établi par les travaux démographiques et institutionnels. Loin de traduire un affaiblissement des aspirations familiales, la baisse de la natalité s’inscrit dans un contexte où le désir d’enfant demeure élevé, tant au niveau individuel que collectif.
 
@@ -929,7 +888,6 @@ Les discours prônant l’absence de procréation jouissent toutefois d’une vi
 (1) Aziliz Le Corre, L’Enfant est l’avenir de l’homme, Albin Michel, 2024.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 une poubelle. » Quand je l’ai interrogée, cette femme m’a expliqué sans détour qu’elle voulait mettre en avant des idées plutôt féministes d’émancipation à l’égard de la maternité et qu’elle s’était servie de la question écolo comme d’un argument vertueux pour faire progresser sa position dans le débat public avec succès. Son concept est arrivé en Europe par le biais d’une étude scientifique qui expliquait que faire un enfant de moins était l’acte le plus écolo qui soit, qu’il permettait d’économiser 58 tonnes de CO2 par an, ce qui était donc plus écologique que de cesser de prendre l’avion ou de manger de la viande. L’enfant ne serait donc qu’un pollueur supplémentaire (1). » Son analyse mettait ainsi en lumière les ressorts idéologiques de ces discours, ainsi que les stratégies de légitimation mobilisées pour leur diffusion dans le débat public, en particulier par l’usage de références scientifiques ou environnementales.
 
@@ -940,7 +898,6 @@ De même, l’analyse des réponses à la question ouverte de la consultation ci
 (1) Compte rendu n° 30. (2) Fondation pour l’innovation politique, Fondazione Magna Carta, « Le défi de la natalité, une enquête d’opinion franco-italienne », juin 2025.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Sur 483 commentaires ayant évoqué la peur de l’avenir, soit 4,8 % des répondants à cette question ouverte, les inquiétudes environnementales n’ont été citées qu’à 88 reprises.
 
@@ -959,7 +916,6 @@ Dans cette perspective, le rapporteur considère que l’État n’a pas à dire
 (1) Compte rendu n° 20. (2) Compte rendu n° 24.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 l’intervention de l’État sur la levée des contraintes plutôt que sur la stimulation artificielle d’un désir qui relève strictement de la sphère privée.
 
@@ -982,7 +938,6 @@ La baisse de la natalité observée en France ne saurait être expliquée par un
 (1) Compte rendu n° 11.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Les contraintes économiques, le coût du logement, la précarité de l’emploi, le renchérissement et l’illisibilité des modes de garde constituent des freins largement objectivables, qui affectent la capacité des ménages à se projeter dans un projet parental. Ils pèsent tant sur l’entrée dans la parentalité que sur l’agrandissement des familles, en particulier pour les ménages aux revenus intermédiaires, souvent insuffisamment soutenus par les dispositifs existants.
 
@@ -1001,7 +956,6 @@ Les travaux de la mission d’information et les auditions conduites mettent en 
 Trois déterminants économiques majeurs ressortent de manière récurrente. En premier lieu, le coût du logement, dont la hausse rapide et concentrée dans les zones les plus attractives constitue un frein puissant à l’entrée en parentalité et à l’agrandissement des familles. En deuxième lieu, l’évolution du marché du travail, marquée par la montée de la précarité, l’instabilité des trajectoires professionnelles et l’allongement des périodes d’insertion, qui renforce les incertitudes économiques et conduit de nombreux ménages à différer un projet d’enfant, voire à y renoncer. Enfin, le coût des modes de garde, devenu plus élevé et plus difficile à anticiper, agit comme un frein à la réalisation des projets parentaux, en particulier pour les familles aux revenus intermédiaires. Ces trois facteurs sont particulièrement prégnants pour les travailleurs de la classe moyenne.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Pris ensemble, ces facteurs contribuent à accroître le coût perçu et réel de l’enfant. Ils créent un environnement dans lequel le passage à la parentalité apparaît de plus en plus conditionné à la réunion préalable de garanties matérielles, accentuant les inégalités sociales face au désir d’enfant et participant à la baisse de la natalité.
 
@@ -1020,7 +974,6 @@ La hausse est tout aussi marquée sur le marché de l’accession à la proprié
 (1) Compte rendu n° 8.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 INDICES DES PRIX DES LOGEMENTS NEUFS ET ANCIENS EN FRANCE MÉTROPOLITAINE
 
@@ -1035,7 +988,6 @@ ii.  Des effets pluriels sur les trajectoires familiales
 La fécondité des ménages est très sensible à la hausse des prix de l’immobilier. Concrètement, l’augmentation des prix au mètre carré produit plusieurs effets cumulatifs : un frein à l’émancipation résidentielle des jeunes, une baisse de la fécondité des couples locataires et un décalage de l’âge de la maternité lié à une accession plus tardive à la propriété.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 - Les prix de l’immobilier comme frein à l’émancipation des jeunes
 
@@ -1052,7 +1004,6 @@ Les tensions sur le logement sont renforcées par l’allongement de l’espéra
 (1) Compte rendu n° 8. (2) Compte rendu n° 11. (3) Compte rendu n° 9. (4) Ibid. (5) Compte rendu n° 19.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 - L’accession plus tardive à la propriété et le décalage voire l’abandon des projets d’enfant
 
@@ -1067,7 +1018,6 @@ Ces contraintes économiques et normatives se traduisent très concrètement dan
 (1) Compte rendu n° 9. (2) Ibid. (3) Ibid. (4) Compte rendu n° 14.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 tellement saturé partout partout, dès qu’un logement se libère il y a toujours des personnes dites “prioritaires”. Et nous ? Nos bébés ? Notre grande fille ? Quand est-ce qu’on pourra vivre et plus survivre dans ce tout petit appartement où nous sommes 4 dans la même chambre… » Ce témoignage met en lumière l’impossibilité, pour des familles déjà constituées, d’adapter leur logement à l’évolution de leur composition familiale. Il démontre que la contrainte résidentielle ne freine pas seulement l’entrée dans la parentalité, mais peut également enfermer les ménages dans des situations de suroccupation durable, pesant lourdement sur la qualité de vie et la capacité à envisager sereinement une nouvelle naissance.
 
@@ -1082,7 +1032,6 @@ Au cours de son audition, Mme Anne Salles dressait un constat analogue pour la f
 (1) Compte rendu n° 9. (2) Minyoung Kim & Jinyoung Hwang, “Housing Price and the Level and Timing of Fertility in Korea”, Health and Social Welfare Review, mars 2016. (3) Compte rendu n° 28.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Enfin, l’essayiste Maxime Sbaihi rappelait, à partir d’études menées aux États-Unis et au Royaume-Uni, qu’« une hausse de 10 % du prix des logements entraîne une baisse de 4 % des naissances à l’horizon d’un ou deux ans (1) ». Au Royaume-Uni, selon l’Office for National Statistics (ONS), le ratio prix du logement/revenu disponible a fortement augmenté depuis le début des années 2000, tandis que le taux de fécondité est passé de 1,98 enfant par femme en 2010 à environ 1,56 en 2022.
 
@@ -1101,7 +1050,6 @@ Les travaux d’Ariane Pailhé et Arnaud Régnier‑Loilier sur l’effet du ch�
 INED, Documents de travail n° 2018, septembre 2015.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Les salariés en situation précaire retardent fréquemment le premier enfant en raison de l’incertitude sur leur avenir professionnel, qui rend difficiles l’accès à un logement stable et la sécurisation des revenus nécessaires pour mener à bien un projet familial. Cette situation est aggravée par des horaires atypiques ou des conditions de travail instables, qui sont souvent incompatibles avec l’organisation d’une vie de famille, ainsi que par les coûts initiaux élevés liés à l’arrivée d’un enfant, que les salariés précaires ont du mal à assumer. En analysant l’impact des périodes d’emploi instable et du chômage sur la fécondité, Ariane Pailhé et Anne Solaz (1) ont confirmé que, pour les femmes, les emplois non permanents se traduisent principalement par un décalage du premier enfant, retardant ainsi la transition vers la parentalité. Chez les hommes, l’accumulation de périodes de chômage ou d’emplois temporaires peut, au-delà du simple retard, réduire la descendance finale.
 
@@ -1122,7 +1070,6 @@ INED, Documents de travail n° 2018, septembre 2015. (2) Vergauwen, J., Neels, K
 sur la mise en couple en France (1993-2008) selon le niveau d’études », Population, 71(4), 631-658.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 enfant, et à 10,81 euros par heure pour une garde à domicile, sans compter les frais annexes de repas ou de congés payés. Ces coûts ont augmenté avec le temps, rendant la garde formelle de plus en plus coûteuse, y compris après prise en compte des aides publiques ou des dispositifs fiscaux.
 
@@ -1137,7 +1084,6 @@ Les données issues de l’enquête menée en 2024 par l’Union nationale des a
 Ainsi, 67 % des parents déclarent que le coût de l’accueil de leur enfant constitue une préoccupation importante dans leur budget familial et 51 % indiquent avoir réduit le nombre d’heures de garde afin de limiter les dépenses. Plus préoccupant encore, plus d’un tiers des parents interrogés déclarent que le coût actuel du mode d’accueil les contraint à différer ou à renoncer à une autre naissance ou adoption. Ces chiffres confirment que les frais de garde, et l’incapacité à les anticiper, constituent bien un frein direct à la réalisation des projets familiaux.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Cette pression financière est renforcée par l’évolution des barèmes de participation parentale. D’après l’UNAF, la hausse des barèmes de participation des parents pour la garde en crèche entre 2010 et 2022, cumulée à l’inflation, a conduit à une augmentation nette des dépenses d’environ 342 euros par an pour une famille proche du niveau de vie médian, soit l’équivalent d’un mois complet de garde supplémentaire par an. Cette dynamique pénalise particulièrement les classes moyennes, qui ne bénéficient ni des aides maximales ni de marges financières suffisantes pour absorber durablement ces surcoûts.
 
@@ -1154,7 +1100,6 @@ Les coûts élevés amènent plus particulièrement les mères à réduire leur 
 Cette logique est explicitement formulée par plusieurs contributions citoyennes : « Le mode de garde est aussi un problème non négligeable : il n'est pas normal que garder son enfant soit plus intéressant financièrement parlant que de travailler, si tant est qu'on ait le choix car trouver un mode de garde peut s'avérer très compliqué. » De la même façon, un autre témoignage souligne que « les dispositifs de garde restent largement inadaptés : les places en crèche sont rares, les horaires peu flexibles et les coûts très élevés. Malgré les aides existantes, le coût de la garde représente aujourd’hui près d’un cinquième de nos revenus. »
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Ainsi, le coût des modes de garde apparaît non seulement comme un facteur de renoncement ou de report des naissances, mais aussi comme un mécanisme indirect de sortie du marché du travail, renforçant l’insécurité économique des ménages et alimentant, en retour, la baisse de la natalité.
 
@@ -1167,7 +1112,6 @@ Plus largement, l’importance des facteurs économiques dans la réalisation du
 Ces contraintes économiques doivent être appréhendées avec les arbitrages qu’elles imposent dans les trajectoires individuelles et professionnelles. Lorsque l’arrivée d’un enfant se traduit par une fragilisation financière durable, le coût de la parentalité ne se limite plus à une question budgétaire, il engage aussi des choix en matière de carrière professionnelle. L’analyse des facteurs économiques de la baisse de la natalité appelle ainsi à être prolongée par l’examen de l’arbitrage contraint entre carrière et parentalité, qui constitue aujourd’hui un déterminant central des décisions de fécondité.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 \2.  L’arbitrage contraint entre carrière et parentalité : une cause importante de la baisse de la natalité
 
@@ -1186,7 +1130,6 @@ Un des facteurs essentiels de cette dynamique est l’élévation du niveau de d
 (1) Roméo Fontaine, Ariane Pailhé, Delphine Remillon, « Tensions entre vie privée et vie professionnelle : qui sont les plus exposés  ? », Population et Sociétés, n° 637, octobre 2025.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 détiennent un diplôme de l’enseignement supérieur, contre 48 % des hommes. Par ailleurs, les femmes de ces générations sont moins souvent sans diplôme ou faiblement qualifiées que les hommes du même âge. Cette progression du niveau d’éducation se reflète également dans la part de population active hautement qualifiée. En 2024, 30,6 % des femmes âgées de 25 à 64 ans possèdent un diplôme supérieur ou égal à bac + 3, contre 26,5 % des hommes, confirmant une tendance durable à la féminisation des niveaux de qualification élevés (1).
 
@@ -1199,7 +1142,6 @@ L’élévation du niveau d’instruction et l’importance accordée à la réa
 (1) France, Portrait social, édition 2025, INSEE Références, 18 novembre 2025. (2) Compte rendu n° 8. (3) Compte rendu n° 9. (4) Compte rendu n° 12.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 évolution de la hiérarchie implicite des formes de reconnaissance sociale participe à la recomposition des priorités individuelles.
 
@@ -1218,7 +1160,6 @@ La difficulté de concilier vie professionnelle et vie familiale ne se limite pa
 (1) Rapport d'information déposé par la délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes sur la santé mentale des femmes, n° 1522, déposé le mardi 11 juillet 2023. (2) Compte rendu n° 10. (3) Compte rendu n° 26. (4) Ibid.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 n’est pas possible d’avoir un autre enfant parce que les choses ne sont pas adaptées au travail (1). »
 
@@ -1235,7 +1176,6 @@ Les résultats de l’INED mettent également en lumière le rôle déterminant 
 (1) Compte rendu n° 10. (2) Compte rendu n° 18.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 comparables, les horaires extensifs (40 à 44 heures hebdomadaires ou plus de 45 heures) ou atypiques (travail le week-end, de nuit, tôt le matin ou en soirée) rendent significativement plus difficile l’articulation entre vie privée et vie professionnelle. Les tensions sont sans surprise accrues lorsque la charge de travail est élevée, lorsque le travail empiète sur le temps de loisirs, ou lorsque les temps de trajet domicile-travail dépassent une heure.
 
@@ -1248,7 +1188,6 @@ Cette invisibilisation des contraintes familiales s’accompagne, plus largement
 (1) Compte rendu n° 28. (2) Compte rendu n° 49.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 le sentiment d’incompatibilité entre maternité et emploi. Il alimente ainsi les stratégies de report ou de limitation des projets de naissance.
 
@@ -1265,7 +1204,6 @@ Les auditions conduites par la mission et les contributions issues de la consult
 Pris isolément, ces facteurs n’expliquent pas à eux seuls la baisse de la natalité. Toutefois, leur cumul contribue à fragiliser durablement le désir d’enfant et à renforcer les logiques de report, de limitation ou de renoncement aux projets parentaux.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 # a. La valorisation de l’épanouissement personnel et de la réussite individuelle : un changement de paradigme aux effets ambivalents sur la natalité
 
@@ -1286,7 +1224,6 @@ Dans ce contexte, la parentalité tend à être présentée, dans certains disco
 (1) Compte rendu n° 36. (2) Compte rendu n° 8.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 diminuent le temps et l’énergie disponibles pour ce qu’on appelle aujourd’hui l’épanouissement personnel (1) ». Ce positionnement est également présent dans les témoignages recueillis dans le cadre de la contribution citoyenne, « la relation de couple est vécue comme une contrainte à son épanouissement personnel et l'arrivée d'un enfant comme une privation de liberté ».
 
@@ -1303,7 +1240,6 @@ Cette ambivalence se retrouve également dans les travaux empiriques. L’enquê
 (1) Compte rendu n° 32. (2) Compte rendu n° 15.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Cette coexistence de représentations contradictoires renvoie à une tension plus profonde, analysée par le Dr Serge Hefez à partir des travaux du sociologue Alain Ehrenberg. Celui-ci décrit « l’angoisse qui naît, chez les individus contemporains, de l’injonction permanente à choisir d’être soi, à se créer (1) », soulignant le paradoxe d’individus à la fois en quête de liens affectifs et sommés de remettre en question toute forme d’attachement durable. « Ce paradoxe travaille les couples, la façon dont ils se constituent et dont ils se projettent autour du désir d’enfant », et contribue à fragiliser les projets parentaux.
 
@@ -1324,7 +1260,6 @@ Cette pression s’exerce dès l’amont du projet parental. La crainte de mal f
 (1) Compte rendu n° 36. (2) Ibid.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 comme optimales, un sentiment de culpabilité peut émerger et conduire à différer ou à abandonner, le projet de naissance.
 
@@ -1345,7 +1280,6 @@ Mme Stéphanie Chiffoleau, administratrice nationale de l’Association national
 (1) Compte rendu n° 36. (2) Compte rendu n° 12. (3) Ibid.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 réseaux sociaux véhiculent des images de familles et d’enfants supposément parfaits, ce qui renforce le stress des parents (1) ».
 
@@ -1364,7 +1298,6 @@ Au-delà de la décision d’avoir un premier enfant, cette injonction à la per
 (1) Compte rendu n° 49. (2) Compte rendu n° 12. (3) Compte rendu n° 47.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 comme une expérience trop éprouvante, peut conduire à renoncer à une nouvelle naissance.
 
@@ -1383,7 +1316,6 @@ En France, les données de l’INSEE mettent en évidence une instabilité conju
 (1) Compte rendu n° 33.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 Ménages, couples et familles – 1990-2022
 
@@ -1406,7 +1338,6 @@ Comme le soulignait le Dr Serge Hefez lors de son audition, « les transformatio
 (1) Compte rendu n° 36.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 comme Paris, un couple dure en moyenne trois ans. C’est peu pour mener à bien un projet d’enfant. »
 
@@ -1425,7 +1356,6 @@ Les travaux de l’INED montrent également une corrélation entre le fait de vi
 INED, Documents de travail n° 2018, septembre 2015.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 prolongement naturel du couple et comme la résultante on ne peut plus concrète d’une histoire sentimentale. En l’absence de partenaire stable, ces conditions apparaissent difficilement réunies, ce qui conduit à différer, voire à renoncer, au projet parental.
 
@@ -1444,7 +1374,6 @@ Sociétés, n° 464, février 2010. (2)  V. par exemple l’audition de MM. Tris
 saurait trop insister sur l’évolution majeure qu’a constituée, en une poignée d’années autour de 2010, avec l’apparition des réseaux sociaux et la généralisation des smartphones, la disparition de l’ennui et l’ubiquité de l’offre de divertissement. Seule cette explication, d’ailleurs largement inconsciente chez les personnes concernées, est de nature à expliquer la simultanéité du décrochage de la fécondité dans des pays aux structures économiques, familiales et religieuses aussi diverses. »
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 nécessairement plus inefficace que d’autres dispositifs qui bénéficient pourtant de financements (1). »
 
@@ -1463,7 +1392,6 @@ Les difficultés matérielles s’inscrivent plus largement dans une organisatio
 (1)  Compte rendu n° 19. (2) Compte rendu n° 12. (3) Compte rendu n° 31.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 Au-delà des infrastructures, c’est une transformation plus profonde du regard porté sur l’enfant qui se dessine. La société ne se place plus à hauteur d’enfant : l’enfant tend à être perçu comme un « mini-adulte » devant se conformer aux normes de calme et de discrétion propres au monde des adultes. Lorsqu’il n’y parvient pas, sa présence devient problématique, voire illégitime. Cette intolérance diffuse contribue à une exclusion progressive, souvent implicite, des enfants de l’espace public.
 
@@ -1480,7 +1408,6 @@ Ce mouvement suscite d’autant plus d’inquiétude qu’il pourrait s’auto-a
 (1) Compte rendu n° 24. (2) Compte rendu n° 11. (3) Compte rendu n° 39. (4) Compte rendu n° 11.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Les comparaisons internationales renforcent cette inquiétude. Plusieurs intervenants ont cité l’exemple de la Corée du Sud, où l’effondrement démographique s’est accompagné d’un véritable problème culturel d’acceptation des enfants dans l’espace public, contribuant à rendre la parentalité socialement invisible, voire indésirable.
 
@@ -1501,7 +1428,6 @@ Face à ces évolutions, plusieurs intervenants ont rappelé les enjeux juridiqu
 (1) Compte rendu n° 24. (2) Compte rendu n° 31.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 son audition la nécessité de combattre cette forme de discrimination : « Dans un contexte où le fait d’avoir des enfants est déjà perçu comme un facteur de complexité, voire de discrimination, il est impératif de rejeter fermement ce type d’initiative dans nos politiques publiques et même d’envisager des outils juridiques pour les interdire. On ne peut se dire favorable à la natalité tout en tolérant l’essor de tendances aussi délétères. L’invisibilisation des enfants est donc bien réelle, et elle doit être combattue avec détermination (1). »
 
@@ -1520,7 +1446,6 @@ De nombreux interlocuteurs entendus par la mission d’information ont souligné
 (1) Compte rendu n° 37. (2) Compte rendu n° 48.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 Les crises successives récentes comme la pandémie de Covid-19, la guerre en Ukraine, les instabilités géopolitiques, conjuguées à la prise de conscience de plus en plus aiguë des effets du dérèglement climatique et de la chute de la biodiversité, constituent un arrière-plan permanent dans lequel s’inscrivent désormais les décisions de vie. Plusieurs personnes auditionnées ont insisté sur le caractère diffus mais persistant de cette anxiété, qui touche la capacité à se projeter dans l’avenir.
 
@@ -1535,7 +1460,6 @@ Cette inquiétude se cristallise fréquemment autour d’une interrogation centr
 (1) Compte rendu n° 31. (2) Compte rendu n° 24. (3) Ibid. (4) Compte rendu n° 30.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 Cette anxiété apparaît particulièrement marquée chez les jeunes générations, comme en témoigne cette contribution recueillie dans le cadre de la consultation citoyenne : « Je pense que le poids de l'éco-anxiété dans la décision de ne pas avoir d'enfants est très sous-estimé pour ma génération (génération Z). C'est encore plus prégnant chez les femmes, notamment dans les milieux sociaux plutôt favorisés. L'écologie, l'avenir de notre planète, sont un enjeu énorme d'angoisse et un vecteur important dans la prise de décisions de ma génération (secteur d'emploi, produits de consommation, alimentation, loisirs, etc). J'ai autour de moi beaucoup de femmes qui ne souhaitent pas avoir d'enfants parce qu'elles n'ont pas confiance dans le mode de vie que la société est en train de leur préparer, sur le plan du climat. »
 
@@ -1552,7 +1476,6 @@ Ainsi, l’anxiété accrue semble moins produire une rupture franche des compor
 (1) Milan Bouchet-Valat, Laurent Toulemon, « Les Françaisꞏes veulent moins d’enfants », Population et Sociétés n° 635, juillet-août 2025.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 \4.  L’infertilité : un facteur quantitativement limité mais préoccupant dans la baisse de la natalité
 
@@ -1571,7 +1494,6 @@ L’effet de l’infertilité sur la descendance finale apparaît ainsi moins co
 Lorsque l’infertilité est médicalement prise en charge, elle l’est majoritairement dans le cadre de l’assistance médicale à la procréation (AMP). Ces procédures, bien que porteuses d’espoir, sont souvent longues et difficiles à concilier avec une vie professionnelle. Elles constituent pour de nombreux couples une épreuve à la fois physique, psychologique et sociale, comme l’illustrent le parcours de Guillaume et Aurélie Bernet, reçus en audition par la mission d’information, ou encore ce témoignage issu de la consultation citoyenne : « Je suis actuellement en parcours de PMA avec mon conjoint. J’ai 33 ans et lui 35 ans. Nous essayons d’avoir un enfant depuis maintenant 5 ans, et nous sommes suivis en PMA depuis 3 ans. La cause de notre infertilité est d’origine masculine. Nous en sommes aujourd’hui à notre troisième tentative de FIV (1). »
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 Au-delà de la pénibilité des parcours, plusieurs auditions ont mis en évidence les limites de l’offre de soins. De nombreux hôpitaux ne proposent pas de prise en charge de l’AMP, les délais sont parfois longs et les taux de succès demeurent relativement faibles, ne dépassant pas 35 % selon les techniques et les profils des patients. Mme Virginie Rio, cofondatrice du collectif BAMP, soulignait ainsi que « les personnes infertiles veulent des enfants, mais en sont empêchées. Elles le sont évidemment en premier lieu en raison de leur infertilité. Mais elles en sont également empêchées par l’organisation actuelle de l’AMP en France (2). »
 
@@ -1586,7 +1508,6 @@ Ce manque d’information concerne également les causes médicales de l’infer
 (1) Compte rendu n° 23. (2) Ibid. (3) Compte rendu n° 12. (4) Compte rendu n° 21.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 diverses anomalies de l’appareil génital ou des antécédents infectieux. Chez les hommes, certaines études évoquent une baisse marquée de la concentration de spermatozoïdes, sans qu’un consensus scientifique complet ne soit encore établi.
 
@@ -1605,7 +1526,6 @@ Mme Lucie Gonzalez, directrice des statistiques, de la recherche et des études 
 (1) Compte rendu n° 27. (2) Pr Samir Hamamah, Mme Salomé Berlioux, Rapport sur les causes d’infertilité, Vers une stratégie nationale de lutte contre l’infertilité, février 2022. (3) Loi n° 2021-1017 du 2 août 2021 relative à la bioéthique. (4) Compte rendu n° 7.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 une jeune femme ou à un couple qui n’arrive pas à avoir un enfant de procréer. Pour autant, améliorer la PMA ne suffira pas à enrayer la chute de la natalité (1). »
 
@@ -1628,7 +1548,6 @@ La baisse durable de la natalité pourrait provoquer un choc structurel pour l�
 (1) Compte rendu n° 13. (2) Compte rendu n° 43.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 la soutenabilité du modèle social, de la dynamique du marché du travail et plus largement des perspectives de croissance.
 
@@ -1647,7 +1566,6 @@ Sous l’effet conjugué du vieillissement de la population et de la baisse de l
 (1) Compte rendu n° 17.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 chez les femmes et entre 1,2 an et 1,4 an par décennie chez les hommes), cette tendance structurelle continue de peser fortement sur les équilibres financiers.
 
@@ -1670,7 +1588,6 @@ Le financement des retraites constitue le principal problème soulevé lorsque s
 (1) Ibid.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 terme. La sensibilité du système aux hypothèses de fécondité apparaît particulièrement marquée.
 
@@ -1691,7 +1608,6 @@ La baisse de la natalité et le vieillissement de la population produisent des e
 (1) Ibid. (2)  Compte rendu n° 8. (3) Compte rendu n° 42.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 ÉVOLUTION ANNUELLE DE LA POPULATION ACTIVE
 
@@ -1714,7 +1630,6 @@ La contrepartie directe de la baisse structurelle du chômage est la raréfactio
 Plan, octobre 2025. (2) Compte rendu n° 25.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 entreprises ont évolué dans un contexte d’abondance relative de travailleurs, l’économie française entre dans une nouvelle phase. La note d’Antoine Foucher rappelle que la population en âge de travailler augmentait auparavant d’environ 200 000 personnes par an ; cette augmentation annuelle a été divisée par deux depuis 2014 et devrait ralentir encore jusqu’à la stagnation, puis la diminution, à l’horizon 2033-2035.
 
@@ -1733,7 +1648,6 @@ Cette perspective pose un double défi. D’une part, une population active moin
 (1) Compte rendu n° 9. (2) Ibid. (3) Compte rendu n° 8.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 diffusion de l’innovation et l’adaptation aux transformations technologiques, même si ces effets varient selon les secteurs et les conditions d’emploi des seniors.
 
@@ -1754,7 +1668,6 @@ Le Haut-Commissaire au plan M. Clément Beaune résumait ainsi : « Si l’on ve
 (1) Compte rendu n° 6.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 travail (1) », qu’il s’agisse du nombre d’heures travaillées, du taux d’activité ou du nombre d’années passées en emploi.
 
@@ -1777,7 +1690,6 @@ La baisse de la natalité agit comme un révélateur des fragilités structurell
 (1) Ibid. (2) Ibid. (3) Compte rendu n° 8. (4) Compte rendu n° 9.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 croissance, elle impose de repenser les équilibres macroéconomiques hérités de l’après‑guerre. Les leviers identifiés témoignent de l’ampleur des ajustements nécessaires, sans toutefois pouvoir se substituer durablement à une dynamique démographique plus favorable.
 
@@ -1800,7 +1712,6 @@ Entre 2010 et 2024, 1 662 écoles maternelles et 4 227 écoles primaires ont ét
 (1) Compte rendu n° 6. (2) « Des écoles au marché du travail : la marée descendante de la dénatalité », La collection du plan, n° 5, septembre 2025.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 Si le premier degré est aujourd’hui le niveau principalement concerné, la baisse de la natalité affecte déjà le second degré et touchera, à moyen terme, l’enseignement supérieur. Les collèges enregistrent une diminution continue de leurs effectifs depuis 2020, tendance appelée à s’amplifier jusqu’en 2029. Les lycées, dont les effectifs continuent de croître en 2025, devraient à leur tour entrer en phase de déclin dès l’année suivante.
 
@@ -1811,7 +1722,6 @@ Source : ministère de l’éducation nationale, prévisions de 2025 à 2028.
 L’enseignement supérieur sera concerné à partir de 2029, avec une baisse plus marquée à compter de 2033. À comportements constants, les effectifs de néo-bacheliers inscrits en première année dans l’enseignement supérieur devraient diminuer de 8 % à l’horizon 2035 par rapport à aujourd’hui, et de 20 % d’ici à 2042. Cette évolution pose des questions majeures quant à l’organisation, au financement et à l’aménagement territorial de l’offre de formation post-baccalauréat.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 PROJECTION DES NÉO-BACHELIERS ENTRANT DANS L’ENSEIGNEMENT SUPÉRIEUR
 
@@ -1830,7 +1740,6 @@ La dénatalité agit comme un puissant facteur d’amplification des fragilités
 (1) Compte rendu n° 6. (2) Compte rendu n° 45.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 de garde, comme l’expliquait Maxime Sbaihi dans son essai Les balançoires vides, le piège de la dénatalité (1).
 
@@ -1851,7 +1760,6 @@ La réduction des jeunes générations jeunes modifie enfin les fondements du pa
 (1) Maxime Sbaihi, Les balançoires vides, le piège de la dénatalité, Éditions de l’Observatoire, janvier 2025. (2) Compte rendu n° 47. (3) Compte rendu n° 19. (4) Compte rendu n° 25.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 financement des retraites, de la santé, de la dépendance mais aussi pour le maintien de la cohésion sociale et de la solidarité collective.
 
@@ -1870,7 +1778,6 @@ Après avoir établi les causes et les conséquences de la dénatalité, il conv
 (1) « Des écoles au marché du travail : la marée descendante de la dénatalité », La collection du plan, n° 5, septembre 2025.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 II.  QUELLE POLITIQUE FAMILIALE POUR CONCRÉTISER LE DÉSIR
 
@@ -1899,7 +1806,6 @@ Quatre leviers sont couramment mobilisés pour répondre de façon directe aux o
 (1) Compte-rendu n° 36.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 Au regard du constat selon lequel la fécondité réelle est plus basse que les intentions de fécondité, et du postulat selon lequel un niveau de fécondité trop faible n’est pas souhaitable pour une nation, il est indispensable d’évaluer l’impact de ces mesures pour proposer les ajustements les plus efficaces possible.
 
@@ -1926,7 +1832,6 @@ Informations sociales n° 211, juillet 2024. (2)  Bergsvik et al., « Can polici
 literature », Population and Development Review, 2021. Cette analyse traite de l’impact des politiques familiales en Europe, aux États-Unis, au Canada et en Australie.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 les femmes à envisager une naissance ou une naissance supplémentaire lorsque celle-ci suppose une réduction de leur investissement professionnel. Toutefois, l’objectif semble aujourd’hui incontournable dans un contexte de promotion de l’égalité entre les femmes et les hommes.
 
@@ -1949,7 +1854,6 @@ Certains auteurs considèrent à l’inverse que leur impact est limité, voire 
 (1) V. compte rendu n° 8.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 qu’un supplément de seulement 0,2 enfant par femme (1). Pour d’autres, les aides financières inciteraient à avoir ses enfants plus tôt, mais pas à en avoir davantage (2).
 
@@ -1970,7 +1874,6 @@ Les développements qui suivent bénéficient de l’éclairage apporté par le 
 Literature », Population Research and Policy Revue, 2007. (3)  Presque car il convient de tenir compte de la mortalité, heureusement faible, entre 0 et 19 ans.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 i.  Les pays d’Europe du Nord
 
@@ -1981,7 +1884,6 @@ En ce qui concerne la Suède, le pays s’est très tôt distingué par des poli
 Aujourd’hui, la Suède présente donc le paradoxe d’être un pays doté d’une politique familiale avancée, souvent citée en exemple, mais où la natalité connaît une baisse continue, ce qui témoigne de l’importance d’adapter en continu les politiques familiales aux évolutions sociales.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 Des politiques familiales suédoises historiquement favorables à la natalité
 
@@ -2012,7 +1914,6 @@ Pour expliquer ces résultats, plusieurs auteurs soulignent l’instabilité des
 (1) Gilles Le Garrec, « L’état de la fécondité dans l’Union européenne », dans OFCE, L’économie européenne 2025, La Découverte, 2025.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 comme relativement peu fiable dans ces pays, limitant la capacité des ménages à l’intégrer dans leurs projets familiaux.
 
@@ -2057,7 +1958,6 @@ Malgré une amélioration par rapport aux années 2000, la fécondité reste don
 La hausse constatée à partir de 2011 correspond à une période de politiques familiales intensives : allocations, avantages fiscaux, soutien au logement. Face à la stabilisation de l’ICF amorcée en 2021, le gouvernement hongrois a choisi de renforcer encore son dispositif, avec l’adoption de nombreuses mesures en 2024 et 2025 :
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 - une exonération totale d’impôt sur le revenu accordée à vie aux mères de trois enfants dès octobre 2025 et, progressivement, pour celles de deux enfants (l’exonération existait seulement pour les mères de quatre enfants et plus) ;
 
@@ -2082,7 +1982,6 @@ Mme Anne Salles, maître de conférences à Sorbonne Université, a résumé ain
 (1)  Au regard du pourcentage du PIB consacré au soutien financier public des familles et des enfants, la Hongrie se classe actuellement au deuxième rang parmi les pays de l’OCDE, après la France.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 plus élevé – le baby-boom y a été deux fois plus long qu’Outre-Rhin, trente années au lieu de quinze, et avec des valeurs plus fortes – et il l’est toujours aujourd’hui (1). »
 
@@ -2103,7 +2002,6 @@ En ce qui concerne les politiques familiales, Mme Salles a invité à distinguer
 (1) Compte rendu n° 28.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 La première période, qui court jusqu’au milieu des années 2000, se caractérise par deux principales spécificités :
 
@@ -2126,7 +2024,6 @@ Depuis 2007, l’allocation peut être versée jusqu'aux 12 mois de l'enfant, ou
 Depuis 2015, une nouvelle modalité permet également au parent de travailler à temps partiel. Dans ce cas, il ne reçoit plus que la moitié de l’allocation parentale, mais la durée du congé, elle, devient deux fois plus longue, passant à vingt-quatre mois maximum.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 L’Allemagne propose donc désormais un congé parental proche du modèle le modèle suédois dans ses modalités. Ce choix pour le modèle suédois plutôt que français tiendrait à l’image négative qu’ont les Allemands pour la mise en accueil collectif d’enfants de moins de douze mois.
 
@@ -2147,7 +2044,6 @@ Cette situation serait liée d’une part, à des attentes élevées concernant 
 (1)  Ibid..
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 travail au sein de la famille dans ces pays (1). L’objectif nataliste a en outre pu être associé aux dictatures fascistes, et donc abordé avec prudence.
 
@@ -2158,7 +2054,6 @@ travail au sein de la famille dans ces pays (1). L’objectif nataliste a en out
 2002.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 En Espagne, une prise de conscience tardive et partielle de la natalité comme un
 
@@ -2187,7 +2082,6 @@ La loi garantit un maintien de 100 % du salaire brut, à hauteur d’un plafond 
 En moins de vingt ans, l’Espagne est donc passé d’un système de congés quasi inexistant à un système très avancé, en faisant de la « coresponsabilité parentale » une priorité de sa politique (3). En pratique, 90 % des pères prennent l’intégralité des seize semaines de congé, conduisant le Ministère de l’égalité espagnol à qualifier la réforme de « succès retentissant ». Aucune étude n’a en revanche encore été menée pour identifier les effets de cette réforme sur la natalité.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 Au-delà de ce congé égalitaire, il n’existe pas à l’heure actuelle de d’allocation familiale universelle en Espagne (4).
 
@@ -2208,7 +2102,6 @@ L’Italie est un autre pays voisin qui présente un profil démographique proch
 complémentaires pour 50 % de l’impôt. De plus, elles peuvent majorer ou minorer de 10 % les montants du minimum personnel et familial.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 ÉVOLUTION DE L’INDICE DE FÉCONDITÉ EN ITALIE DE 1960 À AUJOURD’HUI
 
@@ -2225,7 +2118,6 @@ Selon l’analyse de la direction générale du Trésor, le renoncement croissan
 En ce qui concerne les politiques de soutien aux familles et à la natalité, elles se sont montrées peu efficaces. Ce constat s’explique en partie par le peu de moyens qui y sont consacrés : 1 % du PIB contre 2,2 % en moyenne dans l’Union européenne.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 La complexité bureaucratique, la modification fréquente des mesures par les gouvernements successifs et le partage des compétences État-collectivités constitueraient les principales entraves à la réussite de la politique nataliste dans un pays marqué par de forts déséquilibres entre le Nord et le Sud.
 
@@ -2244,7 +2136,6 @@ Les principaux dispositifs existants en Italie sont les suivants :
 Selon une analyse de la sociologue italienne Mme Chiara Saraceno paru dans le numéro précité de la revue Informations sociales, le retard avec lequel les questions de politique familiale sont arrivées au premier plan, amoindri l’efficacité de ces politiques. D’une part car elles ont dû rivaliser avec des enjeux financièrement plus établis, et d’autre part du fait de la persistance de valeurs et d’attentes traditionnelles représentant un frein à la natalité, ce qui a produit un ensemble de politiques fragmentaires, parfois incohérentes.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 Afin d’inverser la tendance démographique défavorable en Italie, certains souhaitent des mesures de plus grande ampleur. Ainsi, Alessandro Rosina, professeur de démographie à l’Università Cattolica del Sacro Cuore, préconise un plan structurel sur une durée de 20 à 30 ans, qui combinerait le renforcement des aides financières à l’échelle nationale (assegno unico porté à 200 euros minimum), gratuité des crèches et augmentation à 18 mois de la durée du congé parental.
 
@@ -2265,7 +2156,6 @@ Le manque de logement est justement identifié comme le principal frein à la na
 (1) Le montant maximal est de 666 dollars canadiens par mois pour les enfants de moins de 6 ans, 562 dollars pour les enfants de 6 à 18 ans. Ces montants correspondent à des plafonds de revenus annuels de 37 450 dollars pour le foyer.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 vi.  Les pays du continent asiatique
 
@@ -2278,7 +2168,6 @@ Source : Yen-Hsin Alice Cheng, « Les politiques pro-natalistes à Taïwan et en
 L’inégalité persistante entre les sexes, une culture du travail peu favorable aux mères et une mise en place partielle des politiques sont considérées comme des causes importantes de la baisse des taux de fécondité dans ces pays. D’autres travaux mettent l’accent sur le fait que les aides financières apportées aux parents ne représentent qu’une part relativement faible du coût élevé de l’éducation des enfants dans ces pays.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 Les naissances hors mariage restent par ailleurs très rares : 2 % à 4 % des naissances en Corée du Sud, à Taïwan ou au Japon, contre 57 % en France. Le mariage restant la condition préalable à la procréation, les taux de fécondité sont très sensibles aux variations des taux de mariage.
 
@@ -2295,7 +2184,6 @@ Le 26 février2025, l’Institut national des statistiques de Corée (KOSTAT) an
 (1) Le Figaro, « Le président sud-coréen veut instaurer un ministère pour relancer la natalité », 9 mai 2024. (2) Reuters Daily Briefing Newsletter, « South Korea's policy push springs to life as world's lowest birthrate rises », février 2025, voir également The Times, « How South Korea put its “extinction” birthrate crisis into reverse », février 2025.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 Cette tendance s’est poursuivie puisque le nombre de naissances début 2025 a affiché sa plus forte hausse pour un premier semestre, une dynamique expliquée par la montée récente du nombre de mariages, l’augmentation du nombre des femmes dans la trentaine et l’amélioration de la perception sur la maternité, selon l’Institut (1).
 
@@ -2316,7 +2204,6 @@ Historiquement, le taux de natalité en France, qui approchait les 40 naissances
 (1) Plus de 126 000 bébés sont nés en Corée au premier semestre 2025, soit 7,4 % par rapport à la même période en 2024. (2) En 2024, on compte 9,7 naissances vivantes pour 1 000 habitants. À noter qu’aux alentours de 1740 en France, près d’un nouveau-né sur trois mourait avant d’avoir atteint son premier anniversaire. (3) Les conceptions individualistes des révolutionnaires de la fin du XVIIIe siècle se prêtent mal à l’élaboration d’une politique familiale ambitieuse. Néanmoins quelques mesures témoignent d’un souci de protection familiale. En 1791 une mesure fiscale permet la réduction de la contribution mobilière pour les chefs de famille nombreuse et en 1793, une mesure d’assistance est prise en faveur des familles dans l’indigence au-delà du deuxième enfant.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 Ce faible niveau de fécondité s’est maintenu en France tout au long du XIXe siècle et fut considéré comme un véritable problème de société.
 
@@ -2333,7 +2220,6 @@ La diminution de la natalité fut également à l’origine d’une prise de con
 (1) Virginie De Luca Barrusse, « Des liaisons avantageuses : l'Alliance nationale pour l'accroissement de la population française et les fonctionnaires (1890-1914) », Annales de démographie historique n° 2, 2008, p. 255.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 à la nation française et de provoquer des mesures fiscales ou autres propres à augmenter la natalité (1) ».
 
@@ -2352,7 +2238,6 @@ L’encadré suivant témoigne de la diversité des mesures proposées, allant d
 [^31]: 31 juillet 1920 « réprimant la provocation à l’avortement et à la propagande anticonceptionnelle » qui sanctionnait d’une peine de prison et d’une amende « quiconque […] aura décrit ou divulgué, ou offert de révéler des procédés propres à prévenir la grossesse, ou encore faciliter l’usage de ces procédés » ou « se sera livré à une propagande anticonceptionnelle ou contre la natalité ».
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 Extrait de la revue de l’Alliance nationale pour l’accroissement
 
@@ -2385,7 +2270,6 @@ Ce souci permanent pour les questions démographiques a débouché sur les décr
 S’il n’a pas bouleversé cette orientation, le régime de Vichy l’a inscrite dans un carcan moral rigide, faisant de la baisse de la natalité un des thèmes obsessionnels de sa propagande.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 Par la suite, le décret de 1946 instituant le système français de sécurité sociale a complété cette institutionnalisation en créant la branche famille de la protection sociale.
 
@@ -2404,7 +2288,6 @@ Le décret-loi du 12 novembre 1938 va plus loin en créant des allocations famil
 Un deuxième décret-loi du 29 juillet 1939 institue le code de la famille et de la natalité françaises. Ce texte constitue la première tentative d’une véritable politique familiale en France avec un objectif nataliste clairement affiché, comme en témoignent les extraits regroupés dans l’encadré ci-après.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 Le décret du 29 juillet 1939 relatif à la famille et à la natalité française – Rapport au
 
@@ -2439,7 +2322,6 @@ Le décret-loi de 1939 comporte également une série d’autres dispositions qu
 - création d’un prêt à l’établissement des jeunes ménages pour les couples paysans ;
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 - réforme de l’assistance à la famille pour les familles les plus modestes, non cumulable avec les allocations familiales sauf pour les mères seules de plus de trois enfants ;
 
@@ -2470,7 +2352,6 @@ Fondation pour l’innovation politique, décembre 2024.
 [^5]: 5 % pour une personne à sa charge, de 10 % pour deux personnes, de 20 % pour trois personnes et ainsi de suite, chaque personne au-delà de la troisième donnant droit à une réduction de 10 % sans que la réduction puisse être, au total, supérieur à la moitié de l’impôt ». (3) Gérard-François Dumont, « Pour une renaissance de la politique familiale : liberté, lisibilité et pérennité »,
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 L’auteur rappelle que, sur le plan institutionnel, c’est à cette époque que les différentes composantes des prestations familiales, à savoir les allocations familiales, l’allocation de salaire unique pour les mères au foyer et la prime de naissance, sont intégrées dans le nouveau système de la Sécurité sociale.
 
@@ -2493,7 +2374,6 @@ L’encadré suivant rappelle que les questions familiales ont toujours été pr
 (1) Alain Bayet, « Deux siècles d’évolution des salaires en France », INSEE, 1997. (2) Ordonnance n° 45-2250 du 4 octobre 1945 portant organisation de la sécurité sociale.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 Discours du Général De Gaulle devant l’Assemblée consultative provisoire (extrait)
 
@@ -2520,7 +2400,6 @@ Une seconde innovation fut mise en place par la loi du 22 août 1946. Elle conce
 - les allocations familiales, versées sans condition de ressources à partir du deuxième enfant ;
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 - l’allocation de salaire unique, versée dès le premier enfant ;
 
@@ -2549,7 +2428,6 @@ Ces développements permettront de mettre en exergue dans une seconde partie le 
 (1) Ce chiffre est désormais inférieur à 5, depuis le milieu des années 1990. (2) Claude Martin, art. cit.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 \1.  L’effort total consenti directement en faveur des familles peut être évalué en France à environ 110 milliards d’euros
 
@@ -2572,7 +2450,6 @@ Source : Eurostat.
 (1) Ces comparaisons internationales sur la base des données Eurostat doivent en effet être nuancées, certains pays mobilisant davantage que d’autres le système fiscal (quotient familial en France, exonérations fiscales à hauteur des besoins de l’enfant en Allemagne, etc.). Or ces montants ne sont pas retracés dans les dépenses de prestations. Enfin, le niveau élevé des prestations dans certains pays comme l’Allemagne est en partie lié à une entrée tardive dans le système éducatif, induisant un besoin de financement plus important de la garde des enfants de moins de 5 ans.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 Tout en retenant des dépenses différentes, le périmètre « cœur » utilisé par le compte de l’enfance de la direction de la recherche, des études, de l’évaluation et des statistiques du ministère des affaires sociales (DREES) chiffre également à 63 milliards d’euros (1) les dépenses centrales de la protection sociale en faveur de la famille.
 
@@ -2591,7 +2468,6 @@ Il est enfin possible de se reporter au périmètre retenu par le Haut Conseil d
 (1) Rapport d’évaluation des politiques de sécurité sociale en faveur de la famille, édition 2025. (2) L. Delhaye, P. Y. Le Floch, I. Marchais, A. Massebieau, « Les enjeux économiques de la redistribution vers les familles », Trésor-Éco n° 359, février 2025. (3)  Inspection générale des Finances et inspection générale des affaires sociales, Revue des dépenses socio- fiscales en faveur de la politique familiale, juillet 2021.
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 DÉPENSES SOCIALES ET FISCALES EN FAVEUR DES ENFANTS EN 2017
 
@@ -2612,7 +2488,6 @@ PAR TYPE DE DÉPENSES, EN POURCENTAGE DU PIB, 2021
 Source : dépenses publiques afférentes aux prestations familiales, base de données de l’OCDE sur la famille
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 « Comme souvent en matière de politiques publiques, la France fait tout, balayant l’ensemble du spectre d’intervention, et elle fait beaucoup, n’hésitant pas à dépenser (1) », a pu affirmer M. Stéphane Carcillo dans le cadre de son audition par la mission d’information.
 
@@ -2631,7 +2506,6 @@ Concernant ce recensement, il doit être souligné que les différentes lignes n
 Parlement un rapport récapitulant les dépenses de l'État, des collectivités territoriales, de la branche Famille de la sécurité sociale et d'assurance maternité, ainsi que les dépenses fiscales et les allègements de cotisations et de contributions, concourant à la politique de la famille. Ce rapport comporte également une présentation consolidée de ces dépenses par catégories d'objectifs. Il évalue l'impact et la cohérence d'ensemble des financements apportés par les différents contributeurs. Il est annexé au projet de loi de finances et au projet de loi de financement de la sécurité sociale de l'année. »
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 ESTIMATION DU MONTANT DES DÉPENSES PUBLIQUES DE TOUTE NATURE CONSACRÉ À
 
@@ -2671,7 +2545,6 @@ Plusieurs autres dépenses directement liées à l’aide aux familles, dont les
 (1) Rapport d’évaluation des politiques de sécurité sociale (REPSS) – Famille, édition 2025. (2) Rapport précité du HCEA. (3) Projet annuel de performance 2024, programme 230 Vie de l’élève de la mission Enseignement scolaire. (4) Projet de loi de finances pour 2026. (5) Estimation de la mission d’information sur la base des chiffres du ministère de l’éducation nationale. À la rentrée 2022, le ministère de l’éducation nationale dénombrait 141 136 enfants de deux ans scolarisés en France, et la Cour des comptes estime que la dépense moyenne par élève dans l'enseignement pré-élémentaire s'élève, toutes sections confondues, à 4 680 euros par an. (6) Cour des comptes, rapport d’évaluation des politiques de sécurité sociale (REPSS) – Famille, édition 2025. (7) Sauf en ce qui concerne le quotient conjugal, les données sont issues de la cellule d’évaluation et d’analyse de données de l’Assemblée nationale Leximpact et portent sur l’année 2023. Les 11,8 milliards d’euros de coût du quotient familial pour 2023 correspondent uniquement aux cases F (nombre d’enfants de moins de 18 ans), J (rattachement d’enfants majeurs sans enfant), et T (parent isolé) du formulaire Cerfa n° 2042 de déclaration des revenus. (8) Conseil des prélèvements obligatoire, 2024. (9) Revue des dépenses IGAS/IGF, 2021. (10)Conseil d’orientation des retraites, 2025. (11)Chiffres de la DREES.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 Il s’agit par exemple des différentes aides aux familles vulnérables mises en place au niveau local par les centres communaux d’action sociale ou les départements. Les mairies et la plupart des services périscolaires déterminent également leurs tarifs (cantine, centre de loisirs, etc.) en fonction de la composition familiale des bénéficiaires.
 
@@ -2692,7 +2565,6 @@ Il convient néanmoins de rappeler que la France se caractérise, de manière g�
 (1) On peut citer par exemple les chèques emploi-service universels (CESU) préfinancés proposé par le ministère de la fonction publique pour ses agents. De même, Dans le cadre de sa politique d'action sociale, l’AP-HP propose à ses agents une aide financière pour la garde d'enfants de moins de 4 ans, également versée sous forme de CESU. La mairie de Paris propose également des aides à la garde d’enfants pour ses agents.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 Le HCFEA a procédé à une estimation des dépenses d’éducation et de santé consacrées aux enfants.
 
@@ -2713,7 +2585,6 @@ L’enjeu en matière de lisibilité et de connaissance des mécanismes auxquels
 (1)V. l’analyse des réponses à la consultation citoyenne figurant en annexe du président rapport.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 \2.  Les principaux dispositifs d’aide aux familles révèlent une trop faible lisibilité de la politique familiale
 
@@ -2748,7 +2619,6 @@ Source : DSS, cahier statistique des prestations familiales – édition 2023
 Cette réforme a logiquement entraîné une nouvelle répartition des bénéficiaires en fonction de leur décile de niveau de vie.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 RÉPARTITION DES DÉPENSES AU TITRE DES ALLOCATIONS FAMILIALES EN 2019
 
@@ -2773,7 +2643,6 @@ Depuis le 1er avril 2014, les familles éligibles les plus modestes bénéficien
 (1) Cet avantage a été chiffré par la Cour des comptes à 1,75 milliard d’euros dans son rapport sur « les aides publiques aux familles » publié en 2007. Les documents budgétaires annexés au PLF pour 2025 chiffrent l’exonération des prestations familiales et de l’AAH au sein d‘une même ligne évaluée à 2,1 milliards d’euros. (2) « Dossier statistique des prestations familiales », édition 2023 (dernière édition disponible), Bureau des études et de l’évaluation de la direction de la sécurité sociale.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 montant en vigueur au 1er avril 2013. Le complément familial n’est que partiellement pris en compte dans le calcul de la base ressource du RSA et de la PPA.
 
@@ -2800,7 +2669,6 @@ Il s’agit donc essentiellement d’une majoration d’allocation pour parent i
 (1) Alors que l’âge maximal des enfants ouvrant droit aux allocations familiales est de 20 ans. (2) À noter que l’ASF peut être versée en tant qu'avance sur pension alimentaire impayée (recouvrable lorsque le parent est solvable ou à titre non recouvrable lorsque le parent est insolvable).
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 Quelque 1,3 million d’enfants bénéficiaient de l’ASF en 2021, dont près de 900 000 découlaient de deux situations : le cas dans lequel un parent est hors d’état d’assurer l’entretien de l’enfant ou bien qu’aucune pension alimentaire n’a été fixée, et le cas dans lequel la filiation n’est établie qu’à l’égard d’un seul parent.
 
@@ -2823,7 +2691,6 @@ L’ARS n’est intégrée dans aucune des ressources prises en compte pour le c
 En 2021, 3,1 millions de familles ont bénéficié de l’ARS pour un coût total de 2,1 milliards d’euros.
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 RÉPARTITION DES DÉPENSES DE L'ARS EN 2019 PAR DÉCILE
 
@@ -2850,7 +2717,6 @@ En 2021, 10 700 familles bénéficiaient de l’AJPP pour un montant annuel moye
 Le coût total pour l’État s’établissait en 2022 à 148 millions d’euros, en croissance régulière depuis 2015, date à laquelle son coût s’établissait à 71 millions d’euros.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 - La prime à la naissance et l’allocation de base de la PAJE
 
@@ -2883,7 +2749,6 @@ Le budget 2026 a supprimé la prime de Noël pour les ménages sans enfant, ce q
 Les crédits inscrits en PLF 2026 au titre de la prime exceptionnelle de fin d’année, et qui tiennent compte de ce recentrage, s’élèvent à 261,5 millions d’euros.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 - Les prestations d’aide à la garde des jeunes enfants.
 
@@ -2912,7 +2777,6 @@ Source : Direction de la sécurité sociale sur données de l’enquête « Reve
 (1) Cette condition est néanmoins appréciée de manière souple et étendue à une grande diversité de situations.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 L’article 86 de la loi du 23 décembre 2022 de financement de la sécurité sociale pour l'année 2023 a prévu une importante réforme du mode de calcul du CMG, entrée en vigueur pour l’essentiel au 1er septembre 2025.
 
@@ -2939,7 +2803,6 @@ C’est par une loi du 14 septembre 1941 portant statut général des fonctionna
 (1)  Dans les entreprises relevant du secteur des industries électriques et gazières en France, le sursalaire familial est par exemple encore en vigueur jusqu’en janvier 2028, date à laquelle il sera remplacé par un forfait familial de 500 euros annuels bruts par enfant, imposable. Les salariés de La Poste bénéficient également d’un complément de rémunération à caractère familial.
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 À l’époque, ce « traitement familial » n’était pas un supplément mais il était conçu autour d’un traitement de base, équivalent à celui d’un chargé de famille de deux enfants, auquel s’appliquait une minoration pour les fonctionnaires de plus de trente-cinq ans et n’ayant qu’un seul ou pas d’enfant, et une majoration pour les enfants supplémentaires. Le texte prévoyait explicitement le cumul avec les allocations familiales en vigueur.
 
@@ -2968,7 +2831,6 @@ Pour les dispositifs les plus importants en termes de volumes de prestations ser
 (1) Ordonnance n° 45-14 du 6 janvier 1945 portant réforme des traitements des fonctionnaires de l'État et aménagement des pensions civiles et militaires. (2) IGAS, Bilan qualitatif et perspectives d’évolution du supplément familial de traitement., 2010.
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 - l’exclusion des allocations familiales de la base ressources des prestations considérées ;
 
@@ -3001,7 +2863,6 @@ Ces deux prestations sont dites « familialisées », c’est-à-dire qu’elles
 (1) Projet annuel de performance pour 2026 de la mission « solidarités » (2)  sauf de ceux s’adressant explicitement aux personnes sans conjoint : RSA majoré, allocation veuvage. À noter que pour le calcul des ressources, depuis le 1er octobre 2023, les revenus du conjoint ne sont plus pris en compte pour les demandeurs de l’AAH. Ainsi, dans la situation antérieure, un conjoint gagnant 1 800 euros pouvait réduire l’AAH à 200 euros. Après cette réforme, l’AAH est due à taux plein, soit 1 042,62 euros en 2026, quelle que soit la situation du partenaire
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 Par exemple, alors qu’une personne seule bénéficie de 569 euros de RSA et qu’un couple sans enfant peut percevoir jusqu’à 814 euros, ces montants seront respectivement de 814 et 971 euros dans une situation avec un enfant. Pour les enfants de rang supérieur, le montant de RSA est majoré dans toutes les situations de 258 euros par enfant (1).
 
@@ -3026,7 +2887,6 @@ Les aides au logement sont quant à elles des dispositifs de protection sociale 
 (1) Les montants de base sont majorés lorsque la personne ne bénéficie pas des APL, mais la majoration pour enfant supplémentaire reste identique.
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 Il existe principalement (1) trois types d’aide au logement, non cumulables entre elles :
 
@@ -3051,7 +2911,6 @@ La revue des dépenses effectuées par l’AGAS et l’IGF en 2021 avait actuali
 (1) D’autres aides existent comme l’aide sociale à l’hébergement, le fonds de solidarité logement ou encore l’aide au logement temporaire. (2) Selon le projet annuel de performances de la mission Cohésion des territoires, annexé au PLF pour 2026. (3) Selon les calculs présentés dans France, portrait social 2003 – 2004 et cités dans une étude de la DREES « les transferts sociaux en faveur des familles : une évaluation macro-économique », février 2005.
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 # b. Le système de congés parentaux
 
@@ -3074,7 +2933,6 @@ Par la suite, la loi du 4 janvier 1985 relative aux mesures en faveur des jeunes
 (1) Catherine Collombet, « Histoire des congés parentaux en France, une lente sortie du modèle de rémunération de la mère au foyer », Revue des politiques sociales et familiales, 2016. (2) Mais c’est à cette époque qu’est instituée l’assurance vieillesse des mères au foyer, devenu en 1979 assurance vieillesse des parents aux foyers avec son ouverture aux hommes (dans des conditions plus restrictives toutefois).
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 Cette ouverture de l’APE dès le deuxième enfant a eu un impact significatif sur le taux d’emploi des mères de deux enfants, notamment les moins qualifiées comme le montre le graphique suivant.
 
@@ -3093,7 +2951,6 @@ En ce qui concerne les pères, si un congé de naissance de trois jours est cré
 (1) Article 60 de la loi de financement de la sécurité sociale pour 2004 (2) Loi n° 46-1085 du 18 mai 1946 relatif au congé supplémentaire aux chefs de famille fonctionnaires, salariés ou agents des services publics à l’occasion de chaque naissance au foyer. À noter que l’instauration du congé maternité date de 1909 et répond à des préoccupations sanitaires – lutter contre la mortalité des enfants et des mères, et natalistes. Il s’agissait d’un congé de maternité de huit semaines, sans rupture de contrat de travail mais sans traitement jusqu’en 1913.
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 Aujourd’hui plusieurs dispositifs coexistent, héritage de près de 90 ans d’évolutions sociales visant à mieux concilier vie personnelle et vie familiale et à renforcer l’implication des pères.
 
@@ -3120,7 +2977,6 @@ En matière de rémunération, les travailleuses indépendantes bénéficient d�
 (1)  Le congé prénatal peut être abrégé, sur avis médical favorable, d’au plus 3 semaines, qui se reportent sur la période postnatale.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 indemnités journalières forfaitaires calculées en fonction des revenus cotisés à l’URSSAF, et plafonné à 65,84 euros au 1er janvier 2026.
 
@@ -3145,7 +3001,6 @@ En ce qui concerne les travailleurs indépendants, une durée minimale de congé
 Espagne, en Grèce, en Irlande ou en Norvège fonctionnent selon une logique assurantielle et professionnelle. En Allemagne, à l’inverse, l’indemnisation n’est pas liée à l’activité professionnelle. Elle est prévue pour toute naissance, y compris pour des parents n’ayant jamais travaillé (étudiants, demandeurs d’asile…).
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 Les fonctionnaires bénéficient quant à eux du maintien intégral de leur rémunération.
 
@@ -3168,7 +3023,6 @@ Il ressort de cette étude que si, dans la pratique, le droit à congés couvre 
 Hors fonction publique, la quasi-totalité des congés de paternité (98 %) sont pris par des salariés affiliés au régime général.
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 Sur la période, la progression du recours est particulièrement marquée parmi les indépendants, avec un taux qui passe de 32 % à 46 %, mais les écarts avec les salariés en contrat stable restent très importants.
 
@@ -3189,7 +3043,6 @@ Désormais, un couple ne peut bénéficier de la durée maximale de versement de
 (1) Le congé parental d’éducation est prévu aux articles L. 1225-47 à L. 1225-59 du code du travail. (2) Loi n° 2014-873 du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 Les conditions d’accès à la PREPARE
 
@@ -3226,7 +3079,6 @@ Depuis 2015, le nombre d’allocataires de la PREPARE a chuté de moitié de man
 (1) Guillemette Buisson et Laurie Pinel, « Les bénéficiaires des prestations liées au congé parental », Les Cahiers de la DREES, janvier 2022.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 La durée moyenne de recours à cette prestation s’élève à 13 mois. Selon une étude de l’Observatoire français des conjonctures économiques publiée en 2021 (1) le recours des pères au congé parental n’a presque pas augmenté avec la création de la PREPARE en 2015. L’objectif affiché était pourtant d’encourager au moins 100 000 pères par an à prendre un congé parental.
 
@@ -3247,7 +3099,6 @@ Dans son rapport sur le volet « famille » du projet de loi de financement de l
 (1) Hélène Périvier, Grégory Verdugo, « Cinq ans après la réforme du congé parental (Prepare), les objectifs sont-ils atteints ? », OFCE Policy Brief, 6 avril 2021. (2) Rapport d’évaluation des politiques de sécurité sociale 2024 pour la branche famille annexé au projet de loi d’approbation des comptes de la sécurité sociale (PLACSS). (3)  Inspection générale des affaires sociales, Mission d’évaluation du congé parental d’éducation et de la prestation partagée d’éducation de l’enfant (Prepare), avril 2019.
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 mission d’information, fait ce constat d’un échec de la réforme de 2014, dont elle tire deux grands enseignements :
 
@@ -3278,7 +3129,6 @@ L’étude d’impact associée à l’article 99 du projet de loi de financemen
 À l’instar des indemnités journalières versées au titre du congé de maternité, de paternité ou d’adoption, celle versée au titre du congé supplémentaire de naissance sera plafonnée en référence au plafond annuel de la sécurité sociale et soumise à l’impôt sur le revenu.
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 Le coût de la mesure en année pleine serait de l’ordre de 0,3 milliard d’euros en 2027, 0,4 milliard d’euros en 2028 0,5 milliard d’euros en 2029 et 0,6 milliard d’euros en 2030.
 
@@ -3307,7 +3157,6 @@ Ce chiffrage reflète essentiellement les effets du quotient conjugal et du quot
 Analyses, n° 53, juin 2020
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 Si quotient conjugal est resté inchangé depuis son instauration en 1946 (1) et peut permettre de bénéficier d’un avantage fiscal allant jusqu’à 35 000 euros, le quotient familial a quant à lui été fortement plafonné depuis 1982.
 
@@ -3330,7 +3179,6 @@ Une complexité supplémentaire réside dans l’application de plafonnements di
 (1) le principe du quotient conjugal veut que l’imposition unique due par le foyer est calculée en appliquant le barème de l’IR à la moitié des revenus des deux déclarants et en multipliant l’imposition ainsi obtenue par deux. Selon les calculs du conseil des prélèvements obligatoires détaillés dans une note d’octobre 2024 intitulée « conforter l’égalité des citoyens devant l’impôt », atteint un plafond naturel à 35 355 € lorsque le revenu du premier apporteur de revenus est égal à deux fois le seuil de la tranche supérieure (en tenant compte de la CEHR), c’est-à-dire 1 000 000 d’euros, et que le revenu du second est nul. (2) Le plafonnement du quotient familial n’est pas le même en fonction des dispositifs considérés, ce que la Cour des comptes a critiqué dans le cadre de son rapport précité. (3) Conseil des prélèvements obligatoire, « Conforter l’égalité des citoyens devant l’imposition des revenus », octobre 2024. (4) Ce maintien du quotient conjugal en cas de veuvage est très ancien puisqu’il a été créé en 1929. Cet avantage fiscal bénéficie aujourd’hui à environ 140 000 ménages pour un coût budgétaire d’environ 110 M€, soit un gain moyen d’environ 800 euros. (5) Cet avantage fiscal a été recentré en 2003 et 2009, le coût de cette dépense fiscale, passé de 1,7 milliard d’euros en 2009 (imposition des revenus de 2008) à 684 millions d’euros aujourd’hui, mais elle bénéficie toujours à plus de 1,2 million de ménages et leur assure un gain moyen de presque 500 euros.
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 PLAFONDS DES AVANTAGES PROCURES PAR LES DEMI-PARTS DE QUOTIENT FAMILIAL –
 
@@ -3347,7 +3195,6 @@ En ce qui concerne les prélèvements sociaux (contribution sociale généralis�
 (1) Ainsi, par sa décision n° 2012-662 relative à la loi de finances pour 2013, le Conseil constitutionnel a censuré l’article de loi instituant la contribution exceptionnelle de solidarité sur les très hauts revenus d’activité (dite « taxe à 75 % ») au motif que, s’agissant d’une imposition sur le revenu par personne physique sans prise en considération de l’existence du foyer fiscal, elle a « méconnu l’exigence de prise en compte des facultés contributives » et « le principe d’égalité devant les charges publiques ».
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 Les prélèvements sociaux sont en effet acquittés dès le premier euro et sont en principe proportionnels au revenu. Ce principe est toutefois tempéré par l’existence de taux réduits sur les revenus de remplacement.
 
@@ -3372,7 +3219,6 @@ Le projet de loi de finances pour 2026 prévoit dans son article 5 la suppressio
 Selon les documents annexés au projet de loi de finances pour 2026, 19 540 entreprises bénéficient du CIF pour une dépense totale de 223 millions d’euros.
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 iii.  Les droits de mutation à titre gratuit
 
@@ -3395,7 +3241,6 @@ La politique d’accueil du jeune enfant se situe au carrefour d’enjeux de soc
 (1) La loi TEPA du 21 août 2007 a fait passer l'abattement en ligne directe (enfants) de 50 000 à 150 000 euros, montant actualisé chaque année jusqu'en 2012 (159 325 euros), année où l'abattement a été abaissé à 100 000 euros. (2)  Convention d’objectifs et de gestion (COG) 2023-2027 entre l’État et la caisse nationale des allocations familiales.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 i.  L’offre d’accueil d’enfants de moins de trois ans est globalement peu adaptée par rapport aux besoins des familles
 
@@ -3420,7 +3265,6 @@ L’objectif de création de 100 000 places d’ici à 2027 incluait un solde ne
 (1) Cour des comptes, « La politique d’accueil du jeune enfant », rapport public thématique, décembre 2024. (2) L’accueil formel recouvre l’ensemble des modes de garde subventionnés par les pouvoirs publics : l’accueil en établissement collectif, l’accueil individuel par les assistants familiaux ou les salariés à domicile, et la préscolarisation. (3)  Direction générale du trésor, « Les inégalités d’accès aux crèches et leurs enjeux économiques   », Trésor Éco n° 322, janvier 2023. (4) Plusieurs phénomènes expliquent ce résultat : les difficultés liées au financement des projets éprouvées par les collectivités territoriales, l’insuffisance des terrains mobilisables pour la construction des structures, notamment dans les zones géographiques où la pression immobilière est forte, ou encore l’accentuation de la pénurie de professionnels de la petite enfance.
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 cette période, soit 7 000 par an. Or, ce solde net a été de moins de 2 000 places par an entre 2016 et 2021 et il a été négatif de 156 places en 2023. Pour atteindre un solde net de 65 000 places auprès d’assistantes maternelles d’ici 2027, soit 13 000 par an, le nombre d’assistantes maternelles devrait augmenter de 4 500 chaque année, alors que depuis 10 ans, leur nombre baisse chaque année en moyenne de 10 000 (1). D’ici à 2030, ce sont 40 % des professionnels relevant de cette catégorie qui seront partis en retraite.
 
@@ -3443,7 +3287,6 @@ Des simulations réalisées par la CNAF et la DSS ont permis de montrer qu’en 
 (1) Cour des comptes, rapport précité. (2) DREES, Études et résultats n° 1257, février 2023.
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 maximum 50 % du coût de l’accueil quel que soit le mode de garde considéré, et est inférieure à 34 % pour la garde à domicile partagée, les assistantes maternelles et les EAJE. Elle est même réduite à moins de 13 % pour les parents isolés disposant de revenus équivalents à un Smic pour l’ensemble des modes d’accueil (excepté la garde à domicile non partagée où elle est de 34 %).
 
@@ -3458,7 +3301,6 @@ Source : Fiche 7.2.1 REPSS édition 2025.
 (1) Fiche 1.7.1 REPSS édition 2025 (2) Ces calculs incluent le coût de l’école pré-élémentaire pour les enfants de trois à 6 ans, ainsi que les aides fiscales et le complément libre choix du mode de garde, dont il a été question précédemment
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 Dans le rapport de la commission d’enquête sur le modèle économique des crèches (1), la députée Sarah Tanzilli avançait un chiffre plus élevé concernant les dépenses des collectivités locales.
 
@@ -3481,7 +3323,6 @@ Le code de l’action sociale et des familles confie désormais au bloc communal
 - les communes ou intercommunalités de plus de 3 500 habitants doivent planifier, sur la base des besoins recensés, le développement des modes d’accueil du (1) Rapport de Mme Sarah Tanzilli, fait au nom de la commission d’enquête sur le modèle économique des crèches et sur la qualité de l’accueil des jeunes enfants au sein de leurs établissements, mai 2024. (2) Loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi jeune enfant sur leur territoire (création ou rénovation de places d’accueil, identification de zones prioritaires à couvrir) ;
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 - les communes ou intercommunalités de plus de 3 500 habitants doivent enfin soutenir la qualité des modes d’accueil recensés sur leur territoire, notamment par des actions de sensibilisation ou de formation pédagogique.
 
@@ -3508,7 +3349,6 @@ La dépense publique correspondant aux droits familiaux s’élève en 2024 à 2
 estimatif étant donné les conventions de calculs utilisées par le COR notamment pour articuler les droits familiaux entre eux, et avec les dispositifs de solidarité.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 COÛT DES DROITS FAMILIAUX DE RETRAITE EN 2024
 
@@ -3533,7 +3373,6 @@ Cette bonification est accordée aux pères et aux mères d’au moins trois enf
 (1) Loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites. (2) Loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023.
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 Par ailleurs, plusieurs régimes proposent des majorations supplémentaires à partir du quatrième enfant, généralement dans la limite d’un plafond égal au traitement.
 
@@ -3556,7 +3395,6 @@ Les majorations de durée d’assurance pour enfant permettent d’attribuer des
 (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014.
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 général, elles étaient alors considérées comme un « complément » de l’AVPF, dont la montée en charge a été progressive, tandis que les MDA étaient applicables dès le 1er janvier 1972.
 
@@ -3583,7 +3421,6 @@ L’AVPF a pour but de garantir une continuité dans la constitution des droits 
 (1) Via le coefficient de proratisation régime par régime et le taux de liquidation tous régimes (2) À la suite d’arrêts rendus par la Cour de justice de l’Union européenne et par la Cour de cassation, le droit français a été modifié et a ouvert les dispositifs de majoration de durée d’assurance au bénéfice des hommes en 2003 dans les régimes de la fonction publique, en 2008 dans les autres régimes spéciaux et en 2010 au régime général.
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 Il ne s’agit donc pas de prestations versées à l’allocataire, mais de dispositifs d’affiliation automatique qui permettent de reporter des salaires (au niveau du SMIC) au compte de l’assuré et de lui faire valider des trimestres.
 
@@ -3608,7 +3445,6 @@ En 2024, les travaux du COR indiquent que 7,1 % des pensions de droits directs p
 Les femmes sont en effet particulièrement concernées par ces dispositifs qui bénéficient à près de 75 % des femmes titulaires d’une pension contre 41 % des hommes. Leur part est en outre plus marquée dans la pension des femmes (12 % de leurs pensions de droit direct) que dans celle des hommes (3 %), ces derniers bénéficiant quasi exclusivement de la majoration de pension pour trois enfants ou plus.
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 PART DES DROITS FAMILIAUX DANS LE MONTANT DE PENSION DE DROIT DIRECT EN 2020
 
@@ -3629,7 +3465,6 @@ L’analyse de la politique familiale française réalisée dans les développem
 - depuis les années 1970, les nombreux ajustements et réformes de la politique familiale ont progressivement renforcé sa dimension redistributrice, ce qui a amoindri l’efficacité de la compensation des charges de famille pour une part importante de la population. Cette tendance a été accélérée sous le quinquennat du Président François Hollande ;
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 - le système français génère toujours des surcroîts de revenus pour les familles de trois enfants et plus, même si les aides aux familles nombreuses ont été significativement réduites au fil du temps ;
 
@@ -3656,7 +3491,6 @@ La période récente a d’ailleurs vu une amplification du ciblage de la politi
 (1) Rapport d’information sur la situation démographique des outre-mer et le maintien des forces vives dans ces territoires, MM. Élie Califer, Mikaele Seo et Jiovanny William, délégation aux outre-mer de l’Assemblée nationale, janvier 2025. (2) DREES, Études et résultats n° 303, juin 2024.
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 12 ans de l’enfant pour les seules familles monoparentales. De même en est-il des évolutions structurelles dans l’intervention de la puissance publique en matière de versement des pensions alimentaires, consistant à passer d’une aide au recouvrement en cas d’impayés à une intermédiation préventive et généralisée.
 
@@ -3679,7 +3513,6 @@ Dans ce cas par exemple, une famille monoparentale de deux enfants disposant d�
 Marie-Clémence Le Pape et Clémence Helfter, 2023.
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 Pour les couples biactifs, le soutien lié à la présence d’enfants est d’abord apporté par le RSA, la prime d’activité et les allocations logement et ce soutien différencié s’accroît même un peu lorsque le revenu salarial s’approche de un SMIC, parce que les allocations logement s’éteignent dès ce niveau de ressources lorsque le ménage est sans enfant (et uniquement dans ce cas).
 
@@ -3702,7 +3535,6 @@ Comme il a été étudié, la politique familiale française a toujours cherché
 Le système français se caractérise donc structurellement par un niveau de compensation du coût de l’enfant croissant avec la taille de la famille : les allocations familiales ne sont versées qu’à compter du deuxième enfant et sont majorées à compter du troisième enfant, un complément familial est versé sous condition de ressources aux familles d’au moins 3 enfants, une demi-part supplémentaire de quotient familial est attribuée à compte du troisième enfant ainsi qu’une majoration de pension, le supplément familial de traitement est croissant jusqu’au troisième enfant, etc.
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 Selon les chiffres de la DREES, le revenu disponible d’un ménage augmente davantage en euro pour le troisième enfant que pour le premier ou le deuxième, quels que soient la configuration familiale et les revenus d’activité.
 
@@ -3721,7 +3553,6 @@ Source : INSEE Focus n° 249.
 (1)  CCSS-Fiche éclairage, « La prise en compte des familles nombreuses dans les prestations sociales », septembre 2022
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 Le tableau suivant détaille plus précisément les taux d’activités des hommes et des femmes en fonction de la composition familiale.
 
@@ -3746,7 +3577,6 @@ La Cour des comptes a évalué à 30 milliards d’euros les dépenses publiques
 (1)  Cour des comptes, « Les aides aux familles nombreuses : des dépenses stabilisées, une cohérence à améliorer », RALFSS, mai 2024.
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 comprend la totalité des aides versées aux familles de plus de trois enfants et non le seul surcroît d’aide perçu du fait de la présence d’enfants de rang 3 et supérieurs.
 
@@ -3767,7 +3597,6 @@ L’analyse de l’évolution des bénéficiaires du complément familial – pr
 Le public cible de la politique familiale s’est donc déplacé depuis plusieurs années. Il s’est déplacé à la fois des familles nombreuses vers le jeune enfant quel que soit son rang, mais l’exemple du complément familial montre également que la politique familiale a suivi un objectif prioritaire, voire exclusif, de réduction de la pauvreté au détriment de l’universalité des aides.
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 # c. Une politique familiale de plus en plus sociale qui s’éloigne de sa mission première
 
@@ -3786,7 +3615,6 @@ Source : dossier d’études de la CNAF n° 93
 L’augmentation des dépenses d’assurance maladie et des prestations vieillesse absorbe en effet une part croissante du budget de la Sécurité sociale au détriment des prestations familiales. La volonté de maintenir, malgré les contraintes financières, une politique familiale active a conduit au choix de la sélectivité : prestations ciblées sur des populations les plus vulnérables comme les familles monoparentales, recentrage sur l’aide aux jeunes enfants, modulation des prestations en fonction des ressources, limitation des avantages fiscaux…
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 Cette évolution est la résultante de plusieurs mécanismes et qui se cumulent :
 
@@ -3807,7 +3635,6 @@ Il est très probable que toutes ces évolutions soient défavorablement perçue
 2011-2021, la BMAF a augmenté de 5 %, moins rapidement que les prix (8 %). L’économie permise par cette sous-indexation s’est élevée à 1 milliard d’euros par an.
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 Exemple des réformes menées entre 2013 et 2015 : le ciblage des aides familiales sur
 
@@ -3836,7 +3663,6 @@ mises en œuvre depuis 2013
 Source : DGT Trésor, Lettre n° 145, janvier 2015. Note : Les enfants ont entre 6 et 10 ans. Le second conjoint est supposé travailler au Smic à temps plein. Les pointillés correspondent aux suppléments de transferts publics liés au nombre d'enfants tels qu'ils auraient été si l'abaissement du plafond du quotient familial, la revalorisation de l'allocation de rentrée scolaire en 2013 et l'introduction d'une majoration.
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 Les réformes menées depuis ont toujours contribué à accentuer ce mouvement. Ainsi, en 2022, l’allocation de soutien familial a de nouveau été revalorisée de 50 %. Sous l’effet de la revalorisation, les dépenses annuelles d’ASF ont progressé de moitié, passant de 2 à 3 milliards d’euros.
 
@@ -3849,7 +3675,6 @@ C’est le cas du professeur Gérard-François Dumont, qui, lors de son audition
 (1) La mesure, prévue dans le cadre du projet de loi de financement de la sécurité sociale pour 2026 pourrait rapporter 1 milliard d’euros. (2) Compte rendu n° 50.
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 LA FÉCONDITÉ DE LA FRANCE ET L’IMPACT DES DÉCISIONS POLITIQUES CONCERNANT
 
@@ -3864,7 +3689,6 @@ La transition démographique que la France connaît actuellement nécessite de r
 Le discours public qui accompagnera d’éventuelles mesures de priorisation de certaines dépenses par rapport à d’autres doit veiller à ne pas minorer la confiance des citoyens dans la solidité et la pérennité de la politique familiale.
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 III.  LA FRANCE DOIT REFONDER SA POLITIQUE FAMILIALE ET LUI FIXER
 
@@ -3893,7 +3717,6 @@ i.  La pluralité d’objectifs de la politique familiale a conduit à la diluti
 La politique familiale s’est historiquement construite autour de l’objectif de soutien à la natalité et de reconnaissance de l’effort consenti par les familles qui contribuent au renouvellement des générations. Les allocations familiales, introduites en 1932 et attribuées aux familles des salariés de l’industrie et du commerce ayant au moins deux enfants, puis étendues en 1938 à l’ensemble des familles sans conditions de ressources (1), en constituaient l’expression la plus emblématique.
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 Au fil du temps, et notamment à partir des années 1980, les objectifs assignés à la politique familiale se sont élargis et diversifiés, au point de l’inscrire dans un ensemble plus vaste de politiques sociales (2). Cette évolution a conduit à une dilution de sa finalité première et à une perte de lisibilité pour les familles.
 
@@ -3910,7 +3733,6 @@ Le désir d’enfant demeure élevé mais sa réalisation est de plus en plus en
 2015/3. (2) V. Louise Delhaye, Per Yann Le Floc’h, Inès Marchais, Adrien Massebieau, « Les enjeux économiques de la redistribution vers les familles », Note Trésor Éco n° 359, février 2025. (3) Compte rendu n° 3.
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 Le rapporteur propose d’attribuer à la politique familiale un objectif clair et unique : que les Français qui désirent des enfants puissent en avoir.
 
@@ -3952,7 +3774,6 @@ i.  Sortir de l’éparpillement : la nécessité d’un pilotage stratégique
 L’existence d’un département ministériel consacré à la famille est sporadique dans l’histoire institutionnelle. Dans l’histoire politique récente, la politique familiale a été rattachée successivement aux affaires sociales, à la santé, à la cohésion sociale, ou encore à des délégations ministérielles d’importance variable. Cette instabilité institutionnelle a contribué à affaiblir sa visibilité et son portage politique.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 Aujourd’hui, la conduite de la politique familiale est éclatée entre plusieurs ministères, directions et délégations aux périmètres mouvants. Cette organisation éclatée rend plus difficile l’élaboration d’une stratégie globale cohérente.
 
@@ -3973,7 +3794,6 @@ iii.  Créer un ministère de la famille chargé d’un plan quinquennal pour le
 La réussite d’un tel plan suppose un portage politique fort et clairement identifié. Dans ce contexte, la création d’un ministère en charge de la famille, rattaché directement au Premier ministre, apparaît comme une condition essentielle de sa mise en œuvre effective.
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 Le rattachement du ministère de la famille au Premier ministre répond à une double exigence, politique et opérationnelle. Politique, car il consacre la politique familiale comme un investissement stratégique de long terme, et non comme une composante mal identifiée de la Sécurité sociale, voire une variable d’ajustement des équilibres de la protection sociale. Opérationnelle, en ce qu’il permet d’assurer une autorité effective de coordination et d’arbitrage sur l’ensemble des politiques publiques concourant à la réalisation du projet parental.
 
@@ -3990,7 +3810,6 @@ Enfin, compte tenu du caractère largement partagé du défi démographique au s
 Cette approche, fondée sur l’échange de bonnes pratiques et la production d’analyses communes, viserait à inscrire durablement les enjeux de natalité et de démographie parmi les priorités transversales de l’Union. Elle marquerait ainsi une inflexion par rapport à l’orientation retenue en 2001, lors de la présidence suédoise du Conseil de l’Union européenne, au cours de laquelle les États membres, en l’absence de base juridique explicite et au nom du respect des compétences nationales, avaient fait le choix de ne pas engager l’Union en matière de natalité et de politique familiale.
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 Proposition n° 4 : Porter la question de la natalité à l’échelle de l’Union européenne via des rencontres informelles entre ministres chargés de la famille et une méthode ouverte de coordination.
 
@@ -4005,7 +3824,6 @@ L’établissement est aujourd’hui régi par le décret n° 2023-1321 du 27 d�
 (1)  Article R. 327-1 du code de la recherche.
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 Article R. 327-2 du code de la recherche
 
@@ -4038,7 +3856,6 @@ Sur le modèle du COR, de nouvelles missions de l’INED pourraient être ainsi 
 Une telle évolution permettrait d’inscrire la politique familiale dans un cadre de réflexion de long terme, à la hauteur des enjeux démographiques auxquels la France est confrontée.
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 Proposition n° 5 : Faire de l’INED une instance d’orientation stratégique sur la natalité et la réalisation du désir d’enfant.
 
@@ -4063,7 +3880,6 @@ Ainsi, pour les couples avec trois enfants ou plus par exemple, le rapport inter
 (1)  Autrement dit, au sein des couples avec 3 enfants ou plus, le niveau de vie plancher des 10 % de personnes les plus aisées est 10,1 fois supérieur au niveau de vie plafond des 10 % de personnes les moins aisées.
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 RAPPORT INTERDÉCILE DES DISTRIBUTIONS DE NIVEAUX DE VIE AVANT ET APRÈS
 
@@ -4086,7 +3902,6 @@ Aujourd’hui, les allocations familiales « historiques » sont versées aux fa
 Cette règle connaît toutefois une exception dans les départements d’outre-mer, où les allocations familiales sont versées dès le premier enfant.
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 Dans son rapport sur l’application des lois de financement de la sécurité sociale de septembre 2017 (1), la Cour des comptes indique que « le caractère progressif du niveau de soutien avec le rang de l’enfant, à partir uniquement du deuxième enfant, répond à quatre considérations : favoriser la naissance du troisième enfant dans un objectif nataliste implicite, éviter de répartir sur un trop grand nombre de familles des aides qui, à enveloppe inchangée, seraient alors insuffisantes pour avoir un effet notable sur leur niveau de vie, compenser partiellement la baisse du niveau de vie de la famille liée à l’élargissement de sa taille et remédier à une pauvreté potentiellement plus marquée ».
 
@@ -4103,7 +3918,6 @@ Le versement des allocations familiales au premier enfant figurait d’ailleurs 
 (1) Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017. (2) Nathalie Élimas, Rapport d’information sur l’adaptation de la politique familiale française aux défis de la société du XXIe siècle, Assemblée nationale, XVe législature, n° 3168, 1er juillet 2020.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 ii.  Une aide accessible à tous, sans condition de ressources et non modulée : le rétablissement de l’universalité des prestations familiales
 
@@ -4122,7 +3936,6 @@ Il convient de remarquer que ce graphique, qui met en avant la diminution relati
 Or, comme il a été étudié, ces deniers sont pour une part très concentrés dans les premiers déciles de pensions (AMD et AVPF) et, pour une autre part, proportionnels à la pension (majoration pour enfants) donc plus favorables à mesure que le revenu croît. Il est donc symptomatique de constater que les droits familiaux de retraite, s’ils étaient fictivement rapportés à la situation actuelle de leurs bénéficiaires futurs, aggraveraient probablement cet effet de « cuvette » observable dans les graphiques ci-dessus et qui révèle la difficulté de notre système à soutenir efficacement les classes moyennes.
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 Le VFU, qui ne serait soumis à aucune condition de ressources ni modulé en fonction des revenus permettra d’atténuer fortement ces divers effets de seuils, sources de complexité, d’incompréhensions et d’inéquité.
 
@@ -4145,7 +3958,6 @@ Le rapporteur souligne que cette prestation unique, qui rassemblera une série d
 Aujourd’hui, une personne seule ayant deux enfants à charge – dont un de moins de trois ans, travaillant à temps plein, rémunérée au SMIC qui reformerait un couple avec une personne à temps plein rémunérée deux fois le SMIC perd plus de 600 euros d’aides mensuelles, soit près de la moitié des aides allouées, alors même que cette remise en couple est susceptible d’améliorer le niveau de vie du foyer et de réduire le taux de pauvreté des enfants.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 Il est donc proposé de fusionner a minima les dispositifs suivants au sein du VFU :
 
@@ -4184,7 +3996,6 @@ Selon les données provisoires de l’INSEE, arrêtées fin 2025, la France comp
 (1) Passeport temps libre, aide aux vacances familiales, aide aux vacances enfants, aide extra-légale à la rentrée scolaire, aide aux accueils de loisir, aide à l’équipement mobilier et ménager, aide en cas de naissance multiple,… hors prêts et aides d’urgence.
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 Le coût brut de la mesure se situerait donc entre 35 et 40 milliards d’euros, en fonction des hypothèses d’évolution de la natalité et de l’âge jusqu’auquel serait versé le VFU, soit un coût net d’environ 3 à 8 milliards d’euros.
 
@@ -4207,7 +4018,6 @@ Pour aller plus loin, pourrait être étudiée l’intégration au sein du VFU d
 (1) IGAS/IGF, Revue des dépenses socio-fiscales en faveur de la politique familiale, juillet 2021.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 Intégrer ces éléments clés de notre politique familiale actuelle dans la réflexion visant à créer le VFU entraînerait une refonte totale et inédite de notre système. Il s’agirait d’une remise à plat d’un siècle de stratification dont les effets doivent être précisément mesurés et estimés notamment sur les transferts entre bénéficiaires qu’une telle réforme pourrait générer.
 
@@ -4228,7 +4038,6 @@ Une étude de l’Observatoire français des conjonctures économiques (OFCE) a 
 (1) IGAS/IGF, rapport précité, p. 2. (2) Conseil des prélèvements obligatoires, Conforter l’égalité des citoyens devant l’imposition des revenus, rapport particulier n° 2 La progressivité de l’imposition des revenus des personnes physiques, octobre 2024. (3) Hélène Périvier et Muriel Pucci, « Plafonner le quotient conjugal », OFCE Blog, 2024.
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 Les tableaux suivants illustrent de façon simplifiée le scenario de référence de la réforme visant à créer le VFU.
 
@@ -4259,7 +4068,6 @@ Par exemple aujourd’hui, un couple disposant de 35 000 euros de revenus annuel
 (1)  Par exemple, l’ASF prise en compte dans la base ressources du RSA est écrêtée au pourcentage de BMAF qui prévalait avant la revalorisation mise en œuvre à compter de 2014 dans le cadre du Plan pauvreté : soit 22,5 % de la BMAF pour l’ASF à taux partiel (94,53 euros en 2022) et 30 % de la BMAF pour l’ASF à taux plein (126,05 euros en 2022). La prise en compte du CF dans les ressources des bénéficiaires du RSA et de la PPA présente un mécanisme similaire. À noter que l’AB de la PAJE n’est pas incluse dans la base ressource du RSA.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 Au contraire, dans certains cas, la réforme du VFU conduirait à une baisse du montant des allocations familiales, mais qui serait compensée par une hausse des prestations de solidarité.
 
@@ -4282,7 +4090,6 @@ Cette harmonisation des conditions de versement des aides sociales s’accompagn
 (1) Si les revenus des conjoints sont symétriques, le foyer n’est pas soumis à l’impôt sur le revenu du fait de l’application du quotient familial.
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 sociales versées, ainsi que de leurs droits. Ce compte pourrait aussi permettre de simuler l’effet d’une reprise d’emploi sur les aides perçues.
 
@@ -4308,7 +4115,6 @@ S’il paraît difficile de remettre en cause les modalités de calculs des prin
 - la suppression des taxes malus CO2 et masse pour les familles nombreuses faisant l’acquisition d’un véhicule d’au moins cinq places.
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 La première proposition est donc générale et vise à moduler le plafonnement global des avantages fiscaux en fonction du nombre de personnes composant le foyer fiscal.
 
@@ -4325,7 +4131,6 @@ Dans son rapport sur la prise en compte de la famille dans la fiscalité la Cour
 (1) Selon les simulations réalisées par la cellule Leximpact (Assemblée nationale).
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 Proposition n° 8 : Relever le plafonnement global des avantages fiscaux pour les foyers avec enfants.
 
@@ -4348,7 +4153,6 @@ L’épargne salariale permet aux salariés de se constituer un capital tout en 
 (1) Article 790 G du code général des impôts. (2)  Article 780 (abrogé) du code général des impôts.
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 Dans le cas du placement en épargne, les avoirs sont bloqués pendant au minimum cinq ans. Cependant, les fonds peuvent être liquidés avant l’expiration des délais dans les cas prévus par l'article R. 3324-22 du code du travail. Parmi tous les évènements ouvrant droit au déblocage anticipé des sommes figure « la naissance ou l'arrivée au foyer d'un enfant en vue de son adoption, dès lors que le foyer compte déjà au moins deux enfants à sa charge (1) ». En cohérence avec la proposition de création d’un versement familial unique dès le premier enfant, le rapporteur souhaite que le déblocage anticipé de l’épargne salariale soit possible à l’arrivée (ou l’adoption) du premier enfant, et non plus du troisième comme actuellement. Cela permettrait de soulager le budget des parents, sans coût supplémentaire pour l’État.
 
@@ -4375,7 +4179,6 @@ Le régime social et fiscal de faveur qui accompagnerait ce nouveau dispositif p
 (1) 2° de l’article R.3224-22 du code du travail.
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 Proposition n° 10 : Permettre aux employeurs de verser une prime « naissance » à leurs salariés jusqu’à 5 000 euros exonérée de cotisations et d’impôt.
 
@@ -4386,7 +4189,6 @@ Ce sujet était très présent à l’esprit des quelque 10 000 Français ayant 
 L’accent est mis sur le coût financier lié à l’acquisition d’une voiture familiale, mais également sur l’inadéquation de l’offre des constructeurs, et sur l’incompréhension face aux réglementations environnementales pénalisant les véhicules familiaux. L’encadré suivant recense quelques exemples de commentaires portant sur cette question.
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 Extraits des réponses à la question ouverte de la consultation citoyenne
 
@@ -4421,7 +4223,6 @@ et tarifaires liées à la prise en compte de l’environnement
 - « Quelques difficultés actuelles pour les grandes familles :Acheter une voiture à sa taille. Les voitures sont hors de prix, il faut s'acquitter d'un malus écologique de 70 000 euros pour un spacetourer neuf, meme si celui-ci est remboursé, il faut pouvoir en faire l'avance ce qui dissuasif . Nous ne sommes pas sur une voiture denluxe ou de sport pour se faire plaisir, juste sur un moyen de locomotion. »
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 À la lecture de ces réponses, il semble pertinent de proposer une amélioration de l’aide qui existe aujourd’hui en matière à l’occasion de l’achat d’un véhicule neuf pour les familles de trois enfants et plus.
 
@@ -4450,7 +4251,6 @@ Il convient de mentionner que trois exonérations totales sont d’ores et déj�
 [^2]: 2 500 euros.
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 Proposition n° 11 : Prévoir une exonération totale de la taxe sur les émissions de dioxyde de carbone (malus CO2) et de la taxe sur la masse en ordre de marche des véhicules de tourisme (malus masse) au profit des familles de trois enfants et plus, pour l’acquisition ou la location longue durée d’un véhicule automobile.
 
@@ -4473,7 +4273,6 @@ Il est proposé d’instaurer un PTZ complémentaire, directement conditionné �
 (1) Compte-rendu n° 9.
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 permettant aux familles de financer l’achat ou l’agrandissement de leur résidence principale au moment où le foyer s’agrandit.
 
@@ -4492,7 +4291,6 @@ ii.  La portabilité des crédits immobiliers pour les ménages déjà propriét
 Les couples déjà propriétaires rencontrent parfois des difficultés lorsqu’ils souhaitent acquérir un logement plus spacieux pour accueillir un nouvel enfant.
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 Le rapporteur propose d’établir la portabilité du crédit immobilier. Cette mesure permet aux propriétaires de maintenir les conditions initiales de leur prêt, et notamment le taux d’intérêt, lors de l’achat d’un nouveau bien, sans avoir à solder le prêt existant et à en contracter un nouveau.
 
@@ -4517,7 +4315,6 @@ Pour les ménages ne pouvant accéder à la propriété, le logement social cons
 Il est nécessaire de favoriser la rotation des logements et d’accroître la disponibilité pour les jeunes couples. Pour ce faire, le rapporteur estime que plusieurs mesures, déjà présentes dans le débat public, méritent une attention particulière. Ainsi, l’examen périodique des ressources des locataires pourrait être rendu obligatoire, et le plafond de maintien du logement social pourrait être abaissé de 1,5 à 1,2 fois le revenu maximum de référence. Ces mesures permettraient de libérer des logements pour les familles nouvellement formées, tout en assurant une répartition équitable des ressources.
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 En parallèle, le développement de logements adaptés aux familles doit être une priorité. Une ambition quantitative pourrait être fixée dans le cadre du plan quinquennal relatif à la natalité : produire 400 000 logements par an d’ici 2030, dont au moins 120 000 logements sociaux spécifiquement conçus pour les besoins des foyers avec enfants. Des dispositifs incitatifs et contraignants pourraient également être introduits pour les bailleurs privés afin de garantir la construction de logements familiaux, renforçant ainsi la mixité sociale et l’adaptation de l’offre aux besoins des familles.
 
@@ -4536,7 +4333,6 @@ Cette impression de « tout faire à moitié » pousse certains parents à voulo
 Une récente enquête menée par la Caisse nationale d’allocations familiales a en effet mis en avant que les Français sont de plus en plus nombreux à considérer que la garde par les parents est le meilleur mode de garde dans les six premiers mois de l’enfant. Ils étaient 76 % à le penser en 2015 contre près de 87 % en 2019, un chiffre stable en 2021. Après l’âge d’un an, la crèche et l’assistante maternelle sont en revanche considérées comme étant les modes de garde les plus adaptées, le cadre familial étant moins fréquemment évoqué.
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 MODE D’ACCUEIL JUGÉ LE PLUS ADAPTÉ À L’ENFANT SELON SON ÂGE – ENQUÊTE 2021
 
@@ -4551,7 +4347,6 @@ Enfin, certaines personnes insistent sur l’absence totale d’attractivité du
 Ces attentes se reflètent dans la répartition des modes de garde en fonction de l’âge des enfants. La part des enfants confiés à un mode d’accueil augmente avec l’âge. Alors que seulement 17 % des enfants de moins de 6 mois fréquentent un mode d’accueil, ils sont 67 % à être placé dans un accueil formel parmi les enfants de 24 à 30 mois.
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 Au-delà de la question de l’offre de garde ou des mesures d’adaptation des horaires et de flexibilité des temps de travail, dont il sera question dans la suite de ces propositions, il est indispensable de pouvoir proposer aux parents qui le souhaitent un véritable « temps de l’enfant » qui leur permette de rester auprès de leur bébé suffisamment longtemps lorsque ce dernier est dans les tout premiers âges de sa vie.
 
@@ -4572,7 +4367,6 @@ Il apparaît toutefois que l’ajout de ce nouveau congé complexifie l’archit
 (1)  Rapport IGAS « Les inégalités sociales de santé dans l’enfance », 2011.
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 d’ambition quant à la durée du congé qui s’élève au maximum à deux mois par parent.
 
@@ -4593,7 +4387,6 @@ Supprimer la possibilité pour les familles de recourir à un congé long, même
 (1)  À noter que la concertation sur la création d’un nouveau « congé de naissance », ouvert aux deux parents pour une durée équivalente de trois mois chacun et indemnisée à hauteur de 50 % du salaire antérieur dans la limite de 1 900 euros par mois, avait été lancée par le Gouvernement au printemps 2024 puis interrompue en raison de la tenue des élections législatives.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 parents pour trouver une place d’accueil formel. À l’occasion de la création du congé de naissance, certaines personnes avaient également avancé qu’une telle suppression aurait conduit à réduire le libre choix des parents, en particulier de ceux qui souhaitent pouvoir garder leurs enfants jusqu’à l’entrée à l’école maternelle.
 
@@ -4632,7 +4425,6 @@ Ce droit à congé serait ouvert à l’ensemble des assurés actifs répondant 
 [^1]: 1 500 €
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 Sur la base des informations figurant dans l’étude d’impact de l’article ayant procédé à la mise en place du congé de naissance (1), il est possible d’estimer le taux de recours au CPU, trois ans après son entrée en vigueur.
 
@@ -4663,7 +4455,6 @@ Il n’en reste pas moins que le chiffrage des coûts liés à une réforme des 
 (1) Annexe 9 du PLFSS pour 2026, p. 297.
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 Le coût d’une meilleure indemnisation du congé parental peut tout de même être mis en regard du coût de 3 milliards d’euros que, sous réserve de disposer des ressources en personnel nécessaires, représenterait la création des 200 000 places d’accueil supplémentaires d’ici 2030, conformément à l’objectif retenu par le Gouvernement en 2023 (1).
 
@@ -4686,7 +4477,6 @@ Ce fut le cas notamment de la Commission pour l’avenir des retraites, présid�
 (1)  La Cour va même plus loin en indiquant que si le taux de garde parentale des enfants âgés de moins d’un an passait de 69 %, comme en 2021, à 100 %, près de la moitié des départs à la retraite d’assistantes maternelles d’ici 2030 serait compensée. (2) Cour des comptes, Les droits familiaux de retraite : des dispositifs à simplifier et à harmoniser, RALFSS 2022.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 propositions visant à faire évoluer le système de retraite et dont le rapport a été publié en juin 2013.
 
@@ -4713,7 +4503,6 @@ La complexité du système de retraite et l’empilement des règles et des rég
 (1) Les droits conjugaux de retraite représentent plus de 38 milliards d’euros de droits versés, correspondant au mécanisme de la pension de réversion.
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 relativement longs, le temps que les droits familiaux renforcés montent en charge, et ne concerneraient pas les personnes ayant déjà liquidé leur pension de retraite.
 
@@ -4740,7 +4529,6 @@ Le sondage réalisé par l’institut CSA auprès des familles a fourni les rés
 (1)  Cour des comptes, « La politique d’accueil du jeune enfant », rapport public thématique, décembre 2024.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 Le sondage réalisé par l’institut Ipsos auprès des employeurs a quant à lui montré que les entreprises n’étaient pas forcément opposées aux congés parentaux. En effet, 52 % des dirigeants interrogés sont favorables au développement du congé parental, par exemple en augmentant l’indemnisation de la garde parentale.
 
@@ -4761,7 +4549,6 @@ Cette question de la place des pères est centrale mais ne doit pas être tranch
 En revanche, le rapporteur pense qu’il est aujourd’hui nécessaire d’aller plus loin en matière de présence paternelle dans les tout premiers jours de l’enfant.
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 ii.  Accroître la présence du père dans les premiers moments de la vie de l’enfant
 
@@ -4780,7 +4567,6 @@ L’allongement de la durée obligatoire du congé paternité permettre de lever
 (1)  M. Thibault Bazin et Mme Céline Thiébault-Martinez, Rapport d'information déposé en application de l'article 145 du règlement, par la commission des affaires sociales, en conclusion des travaux d'une mission d'information sur les congés parentaux, Assemblée nationale, n° 1971, octobre 2025. (2)  « Les 1000 premiers jours. Là où tout commence », rapport de la commission des 1000 premiers jours, septembre 2020. (3)  Emmanuelle Auriol, Camille Landais et Nina Roussille, « Égalité hommes-femmes : une question d’équité, un impératif économique », Les notes du Conseil d’analyse économique n° 83, novembre 2024. (4) Mme Sarah Legrain et Mme Delphine Lingemann, Rapport d'information n° 1638 déposé par la délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes sur les politiques d'accompagnement à la parentalité, juin 2025.
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 Les évolutions sociales qui sont à l’œuvre en matière d’égalité hommes-femmes poussent vers cette solution qui serait le prolongement d’une volonté des hommes de s’impliquer davantage dans l’accueil de leur enfant.
 
@@ -4803,7 +4589,6 @@ Les objectifs attendus sont détaillés dans une instruction de la DGOS d’aoû
 (1) Ariane Pailhé, Anne Solaz, Alix Sponton, Maxime Tô « Le congé de paternité, prolongé et modulable, est largement adopté par les pères », Population et Sociétés, INED, n° 640, janvier 2026. (2) Ce solde pourrait toutefois s’avérer moindre que prévu en raison de la non-adoption de la mesure de gel des prestations familiales prévues dans le texte initial. (3) Instruction n° DGOS/P3/2025/118 du 4 août 2025 relative à l’expérimentation visant à mettre en place un parcours de prise en charge de la dépression post-partum.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 - mise en place d’un parcours de repérage et de prise en charge coordonné, gradué et intégré de la dépression post-partum, articulé entre tous les professionnels concernés ;
 
@@ -4834,7 +4619,6 @@ Bien entendu, les grands-parents sont rarement le premier mode de prise en charg
 (1)  Article L. 3142-16 et suivants du code du travail.
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 environ deux tiers des enfants de moins de 6 ans sont gardés au moins occasionnellement par eux (1). Les formes d’aide apportée par les grands-parents viennent plutôt compléter les modes d’accueil existants, souvent dans des situations dans lesquels ils sont les derniers recours pour les parents. Ceux-ci sont ainsi les principaux pourvoyeurs d’aide informelle à la prise en charge des jeunes enfants.
 
@@ -4857,7 +4641,6 @@ Les réformes proposées par le rapporteur en matière de congés parentaux modi
 Études à caractéristiques identiques, les enfants dont les mères sont inactives ou au chômage ont moins de chances d’être gardés par leurs grands-parents (-7 points) que ceux dont la mère travaille et résultats n° 1070, juin 2018.
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 Comme l’avait relevé le rapport de IGAS de 2019 sur l’évaluation du congé parental d’éducation, cette réforme nécessite deux préalables indispensables :
 
@@ -4884,7 +4667,6 @@ Si les objectifs de création de place sont des indicateurs quantitatifs intére
 (1) Loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 L’accent doit être avant tout être mis sur l’accroissement du recrutement des professionnels et donc le renforcement de l’attractivité de leur parcours professionnel, l’amélioration de la qualité de l’offre d’accueil et la mise en place de parcours fluides pour les familles.
 
@@ -4911,7 +4693,6 @@ Le rapporteur invite le Gouvernement à organiser dans les prochains mois la ten
 Les axes proposés par le rapporteur sont les suivants :
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 <!-- tableau id=p226-t071 pages=226 -->
 |  |
@@ -4934,7 +4715,6 @@ Dans le cadre du service public de la petite enfance, l’article 17 de la loi d
 (1) Observatoire national de la petite enfance, « L’accueil des jeunes enfants », Rapport annuel 2025.
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 recensement des besoins d’accueil et de l’offre disponible, l’information et l’accompagnement des familles, et, pour celles de plus de 3 500 habitants, la planification du développement de l’offre et le soutien à la qualité de l’offre.
 
@@ -4955,7 +4735,6 @@ Autre exemple de la très faible planification intégrée dans le domaine de la 
 (1) Il est à noter que cette mesure fait l’objet d’une proposition de loi visant à étendre à toutes les communes la compensation financière prévue pour les communes de plus de 3 500 habitants pour l’exercice de l’ensemble des compétences du service public de la petite enfance, déposée au Sénat le 11 décembre 2025 par Mme Anne-Catherine Loisier. (2) La préscolarisation en école maternelle, en fort recul, représente 5,3 % des places d’accueil formel aujourd’hui. (3) Rapport IGAS 2023-079 et IGF 2023-M-079-02, « Micro-crèches : modèles de financement et qualité d’accueil », janvier 2024.
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 travail et n’a pas non plus diminué le recours au congé parental des mères les plus éloignées du marché du travail (1).
 
@@ -4980,7 +4759,6 @@ La réforme du CMG entrée en vigueur à l’automne 2025 peut être vue comme l
 (1) INSEE Analyse n° 55, « Accroître l’offre de places en crèche : peu d’effet sur l’emploi, une baisse du recours aux autres modes de garde », publié le 7 septembre 2020. Au mieux, grâce aux plans nationaux conduits entre 2000 et 2016, 8 000 mères de jeunes enfants auraient ainsi conservé ou retrouvé une activité professionnelle en 2016, alors qu’elles auraient interrompu leur carrière dans la situation qui prévalait en 2000.
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 financement, centrée sur l’harmonisation des restes à charge pour les familles et la question des restes à charge pour les gestionnaires et les collectivités.
 
@@ -5003,7 +4781,6 @@ Cette évolution imposerait bien entendu d’aligner les compétences requises p
 Les opportunités d’évolution au sein des métiers de la petite enfance devraient en outre être facilitées par la création d’une filière pédagogique dédiée, structurées autour de certifications permettant une progression des qualifications.
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 Proposition n° 24 : Créer une filière pédagogique dédiée aux métiers de la petite enfance, afin notamment de décloisonner les parcours de carrière et d’offrir aux professionnels des perspectives d’évolution.
 
@@ -5026,7 +4803,6 @@ Ce texte prévoit :
 (1)  Compte rendu n° 41. (2)  Proposition de loi n° 979 de M. Stephane Viry visant à protéger les assistantes maternelles contre les impayés et sécuriser leurs revenus, Assemblée nationale, 18 février 2025.
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 - la possibilité d’effectuer le versement du CMG directement auprès du salarié.
 
@@ -5051,7 +4827,6 @@ L’implication des employeurs privés et publics dans la conciliation entre la 
 (1) Assemblée nationale, rapport de Mme Sarah Tanzilli sur le modèle économique des crèches et sur la qualité de l'accueil des jeunes enfants au sein de leurs établissements, n° 2660 rectifié, déposé le lundi 27 mai 2024.
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 de la part d'un collègue dans les 3 ans de l'enfant, l’instauration d’autorisations d’absence pour les temps clés de la scolarité et la création d’un label valorisant les employeurs engagés dans une politique favorable aux familles.
 
@@ -5076,7 +4851,6 @@ Ensuite, le rapporteur estime nécessaire d’explorer de nouveaux leviers de so
 Le droit connaît déjà des mécanismes de don de jours de repos, introduits de manière progressive et ciblée. La loi n° 2014-459 du 9 mai 2014 a ainsi créé l’article L. 1225-65-1 du code du travail, permettant à un salarié de renoncer anonymement et sans contrepartie à des jours de repos non pris au bénéfice d’un parent d’un enfant de moins de vingt ans atteint d’une maladie grave, d’un handicap ou victime d’un accident d’une particulière gravité. Ce dispositif a marqué une évolution en reconnaissant la solidarité entre salariés face à des situations familiales exceptionnelles.
 
 <!-- p. 233 -->
-<!-- entete-page: — 233 — -->
 
 Cette logique a été élargie par la loi n° 2018-84 du 13 février 2018, qui a instauré un mécanisme de don de jours de repos au bénéfice des proches aidants de personnes en perte d’autonomie ou en situation de handicap, désormais codifié à l’article L. 3142-25-1 du code du travail.
 
@@ -5095,7 +4869,6 @@ En pratique, cette proposition s’appuie sur des usages déjà existants. En l�
 (1) Rapport d'information déposé par la délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes sur les politiques d'accompagnement à la parentalité, Mme Sarah Legrain et Mme Delphine Lingemann, n° 1638, déposé le mardi 24 juin 2025.
 
 <!-- p. 234 -->
-<!-- entete-page: — 234 — -->
 
 L’instauration d’autorisations d’absence dédiées constituerait un levier pertinent pour renforcer l’implication des employeurs dans la conciliation des temps de vie.
 
@@ -5116,7 +4889,6 @@ Elle concernerait aussi bien les entreprises que les employeurs publics (minist�
 « L’entreprise doit être appréhendée dans la réalité de la vie des gens, et par conséquent en intégrant la question de la famille. À cet égard, certains secteurs sont très en avance, à l’image du secteur de la banque-assurance, en pointe sur les congés, l’accompagnement et les solutions de garde. La fonction publique, quant à elle, devrait sans doute davantage s’interroger sur la place qu’elle accorde à la famille dans le parcours professionnel de ses agents, notamment au regard des mobilités imposées. L’enjeu, dans le secteur public comme privé, consiste à embarquer les directions des ressources humaines et les directions générales (1). »
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 Le référentiel du label pourrait couvrir l’ensemble des leviers de la politique des ressources humaines : organisation du temps de travail, flexibilité des horaires, possibilité de temps partiel choisi et réversible, prévention des discriminations liées à la parentalité, participation aux frais de garde ou encore formation des managers à la prise en compte des contraintes familiales.
 
@@ -5125,7 +4897,6 @@ Le système allemand de certification, dont la mission d’information a rencont
 (1)  Compte rendu n° 39.
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 Source : Berufundfamilie Service GmbH.
 
@@ -5148,7 +4919,6 @@ Les politiques publiques ont trop longtemps abordé la famille sous l’angle re
 Face à ce constat, il est impératif d’adopter une approche volontariste qui réhabilite la famille, reconnaît la valeur de l’enfant et transforme la société pour qu’elle soit réellement adaptée aux besoins des familles. L’enfant ne doit plus être seulement un projet privé, mais un véritable projet de société.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 \1.  Revaloriser la famille dans le quotidien
 
@@ -5171,7 +4941,6 @@ Certaines entreprises, comme la SNCF, ont développé des services spécifiqueme
 Pourtant, le lancement de l’offre Optimum en janvier 2026 illustre un double discours et un paradoxe persistant. Présentée comme une offre « maximum de confort », Optimum remplace l’ancienne offre Business Première et propose notamment un accès aux salons Grand Voyageur, un repas servi à sa place, des sièges plus larges et un nombre limité de passagers pour garantir un espace calme. Les enfants n’y sont pas acceptés, même munis d’un billet payé au prix fort, et l’accès au tarif « bambin » y est exclu. Cette politique contraste fortement avec les services familiaux développés sur d’autres segments de la SNCF et révèle une hiérarchisation implicite : le confort des adultes passerait par l’exclusion des enfants. Comme le soulignait dans la presse la haute-commissaire à l’enfance Mme Sarah El Haïry, « Lorsqu’on donne le sentiment que le confort des adultes passe par l’absence d’enfant, c’est choquant (1) ». Ce double discours illustre la reconnaissance de la parentalité encore trop partielle dans certains secteurs.
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 L’absence quasi systématique d’espaces spécifiquement adaptés aux enfants dans les trains français contraste avec les pratiques observées dans plusieurs pays européens, où l’accueil des familles fait l’objet d’une politique structurée. Plusieurs opérateurs étrangers ont en effet fait le choix d’intégrer des espaces dédiés aux enfants au sein de leurs trains longue distance. En Suisse, les chemins de fer fédéraux (CFF) ont mis en place, depuis plus de vingt-cinq ans, des voitures-familles dans les trains InterCity à deux niveaux. Ces voitures sont conçues comme des espaces de vie pour les enfants, intégrant des zones de jeux sécurisées, des aménagements ludiques ainsi que des espaces, au premier niveau, permettant le rangement des poussettes, des bagages et des vélos.
 
@@ -5186,7 +4955,6 @@ Dans cette perspective, la mission recommande de rendre obligatoire l’aménage
 commissaire-a-l-enfance-denonce-l-exclusion-des-enfants-de-la-nouvelle-classe-business-de-la-sncf_AN-202601210832.html
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 Proposition n° 31 : Rendre obligatoire l’aménagement d’espaces adaptés aux enfants dans les trains.
 
@@ -5209,7 +4977,6 @@ Proposition n° 32 : Rendre obligatoire, pour les entreprises de transports publ
 Par ailleurs, sur le modèle de ce qui a été fait pour les personnes handicapées et les personnes défavorisées, il pourrait être envisagé de créer un chapitre 3 bis « L’accès aux enfants aux services de transports » dans le titre Ier du livre Ier du code des transports Le nouveau chapitre contiendrait un article rappelant l’objectif d’accueil des enfants dans les services de transports.
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 STRUCTURE DU CODE DES TRANSPORTS AU 1ER JANVIER 2026
 
@@ -5228,7 +4995,6 @@ Proposition n° 33 : Inscrire dans le code des transports un objectif d’access
 La famille doit également être réhabilitée dans la ville. Trop souvent, les espaces urbains restent inadaptés aux besoins des familles, en dehors des seuls établissements scolaires et périscolaires. Les espaces publics sont en effet inadaptés aux enfants comme le montrent les trottoirs étroits, les obstacles, les dénivelés ou la signalisation peu visible. L’invisibilisation croissante des familles pourrait renforcer l’image de la parentalité comme charge ou contrainte.
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 Cette situation invite à repenser les politiques menées par les collectivités locales. Il ne s’agit pas seulement d’améliorer l’accessibilité ou de répondre aux obligations légales relatives aux espaces scolaires ou de petite enfance, mais d’intégrer la question familiale dans un projet de société global, où l’enfant et la parentalité deviennent des priorités de conception urbaine.
 
@@ -5243,7 +5009,6 @@ Plusieurs initiatives existent et pourraient constituer des sources d’inspirat
 Autre initiative qui pourrait servir de modèle, la ville de Rennes a mis en place une politique volontariste avec la nomination d’une conseillère métropolitaine et municipale déléguée à la ville à taille d’enfant, Mme Lucille Koch. Cette démarche se traduit par des aménagements concrets : cartes des transports à hauteur des enfants, conception des trottoirs et abris de bus adaptés, et réflexion sur la visibilité des enfants dans la ville. Comme le rappelle Mme Lucile Koch : « Nous avons aussi réfléchi à une chose toute bête : placer les cartes des réseaux de transports à la hauteur des enfants dans les abribus. Le bus est un mode de transport très rassurant pour eux : depuis les fenêtres, ils voient la ville défiler et ils n’ont pas la même sensation de désorientation lorsqu’ils descendent à un arrêt que lorsqu’ils sortent d’une station de métro (1). » Cette approche simple mais efficace illustre l’importance d’une conception centrée sur l’enfant, capable de rendre la ville accessible dès le plus jeune âge.
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 Dans ce contexte, le rapporteur suggère la création d’un appel à projets national « Villes et villages à hauteur d’enfant », destiné à soutenir les collectivités territoriales souhaitant intégrer de manière plus systématique les besoins des enfants et des familles dans l’aménagement du cadre de vie et l’organisation des services publics locaux. Un tel dispositif permettrait d’encourager l’émergence d’initiatives locales innovantes en matière d’urbanisme, de mobilités, d’espaces publics, de services de proximité ou encore de participation des enfants à la vie locale (offre culturelle, animation).
 
@@ -5262,14 +5027,12 @@ Enfin, le rapporteur appelle à une lutte déterminée contre tous les phénomè
 2024, n° 487 (2023-2024).
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 leur éviction ne peut être admise que lorsqu’elle est strictement justifiée par des impératifs de sécurité ou de protection.
 
 Proposition n° 36 : Modifier l’article 225-1 du code pénal pour y intégrer explicitement l’exclusion des mineurs comme forme de discrimination.
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 # EXAMEN DU RAPPORT
 
@@ -5286,7 +5049,6 @@ M. Jérémie Patrier-Leitus, rapporteur. Notre mission d’information a été �
 Je remercie très chaleureusement les administrateurs. Sans l’engagement de Xavier Tallon, de Raphaëlle Séguin et de Clémence Van Thuan, le rapport n’aurait pas été aussi fourni. La mission doit beaucoup à leur rigueur et à leur travail approfondi. Celles et ceux qui parlent de « petits hommes gris » pourraient assister de temps en temps à nos travaux : ils verraient qu’il y a à l’Assemblée nationale des gens formidables qui contribuent à faire vivre le débat public.
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 Nous sommes parvenus à définir un objectif politique capable de nous rassembler : redonner à la politique familiale, qui a perdu au fil des années sa lisibilité et sa finalité, sa vocation première : permettre aux Français de réaliser leur désir d’enfant. Car tel est le constat majeur, à l’issue de nos travaux : les Français désirent toujours des enfants, et c’est le rôle de l’État de permettre à ceux qui le souhaitent d’en avoir. Nous fixer cet objectif permet de dépasser le clivage stérile qui oppose les tenants d’une politique nataliste faite d’injonctions aux responsables politiques partisans du statu quo, voire la suppression de toute politique familiale.
 
@@ -5301,7 +5063,6 @@ Le deuxième principe, c’est l’universalité. Cette question fait l’objet 
 La lisibilité constitue d’ailleurs le troisième principe. J’ai essayé de simplifier le maquis incompréhensible des quatorze aides budgétaires de notre politique familiale. Je vous propose de tout fusionner pour créer un versement familial universel, ainsi qu’un congé parental unifié et harmonisé, en deux temps – le temps partagé de l’accueil puis le temps libre, fractionnable entre le père et la mère. Je refuse les mesures de bonification ou d’incitation car elles pénaliseraient les familles populaires, chez lesquelles les inégalités de salaire sont les plus fortes.
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 Le dernier principe est la stabilité. Je propose d’inscrire mes trente-sept mesures dans un plan quinquennal. Faire des enfants est une décision qui s’inscrit dans la durée. Une politique familiale qui change ses règles périodiquement n’est plus efficace.
 
@@ -5322,7 +5083,6 @@ En ce qui concerne la proposition n° 11, je regrette que, lors du débat budgé
 Parmi ceux-ci, vous mettez en avant le logement. Dans la proposition n° 15, vous plaidez pour une meilleure rotation du logement social. Compte tenu du rôle des grands-parents dans la garde des enfants, notamment pendant les vacances scolaires, il me semble contradictoire de leur demander de quitter un logement devenu trop grand pour eux seuls, qui leur permet pourtant d’accueillir leurs petits- enfants. Plutôt que d’encourager la rotation, il me semble important d’imposer la construction de T4 ou de T5 pour loger les familles, alors que les promoteurs immobiliers privilégient les appartements plus petits, qui sont plus rentables.
 
 <!-- p. 248 -->
-<!-- entete-page: — 248 — -->
 
 S’agissant du congé parental, si l’on augmente sa durée, il faudrait s’assurer d’une répartition plus égalitaire entre hommes et femmes. En effet, on le sait, quelle que soit sa durée, le congé est majoritairement pris par les femmes. Il faut aussi songer aux répercussions d’un allongement du congé sur leur retraite.
 
@@ -5347,7 +5107,6 @@ Le logement, le mode de garde, les conditions d’accouchement, les contraintes 
 À mon sens, le rapport manque probablement d’une approche féministe. Aussi riche soit-il, il n’évoque pas suffisamment les inégalités entre les femmes et les hommes alors que celles-ci occupent une place centrale. Une femme ayant un enfant subit en moyenne, dans les dix années qui suivent la naissance, une perte de revenus de 38 % par rapport à une femme qui n’a pas eu d’enfant. Le recours au temps partiel est dix fois plus fréquent chez les femmes que chez les hommes. Près de 90 % des inégalités de revenus entre les femmes et les hommes s’expliquent par la pénalité liée à la maternité. La maternité, la naissance, la garde des enfants restent une affaire de femmes et les discours sur les progrès de l’égalité entre les femmes et les hommes ou sur le supposé nombre croissant d’hommes déconstruits n’y changent rien.
 
 <!-- p. 249 -->
-<!-- entete-page: — 249 — -->
 
 Ensuite, le rapport identifie les différents modes de garde, mais il en sous-estime l’impact structurel. Il manque environ 200 000 places d’accueil pour les jeunes enfants, ce qui correspond à l’objectif fixé à la Caisse nationale des allocations familiales dans sa convention d’objectifs et de gestion : cela devrait nous faire réfléchir à la manière dont sont fixés et contrôlés les objectifs. Depuis plus de dix ans, le nombre de places ne progresse absolument pas au rythme nécessaire ; selon le rapport, le solde est même négatif certaines années. La capacité d’accueil couvre à peine 60 % des besoins pour les enfants de moins de 3 ans ; dans certains départements, moins d’un enfant sur deux peut bénéficier d’une place.
 
@@ -5358,7 +5117,6 @@ Enfin, ayant conduit avec Thibault Bazin une mission d’information sur les con
 Quand admettrons-nous que cet écart de droits constitue d’abord une discrimination au travail ? Les salaires sont plus faibles, les perspectives professionnelles amputées ; les femmes sont assignées à des fonctions et des postes où leurs compétences ne sont toujours pas reconnues à leur juste valeur parce qu’elles leur seraient « naturelles ». À la maison aussi, les femmes subissent une discrimination du fait de l’inégale répartition des tâches domestiques. Dès le plus jeune âge, les femmes se voient assignées au soutien gracieux de toute la famille. Enfin, la discrimination vaut également pour la retraite, puisque les droits des femmes sont amoindris, alors qu’elles ont répondu à l’injonction de faire des enfants. Tant que l’on ne regarde pas cette réalité en face, on passe à côté d’un déterminant majeur de la natalité. Tant que l’égalité entre les femmes et les hommes ne sera pas au cœur de nos politiques publiques, particulièrement de celles en faveur de la natalité, les résultats ne pourront être au rendez-vous.
 
 <!-- p. 250 -->
-<!-- entete-page: — 250 — -->
 
 Je ne comprends pas le sens de la partie intitulée : « Un système socio-fiscal qui soutient prioritairement les familles monoparentales ». Personne ne conteste la surreprésentation des enfants pauvres parmi les familles monoparentales. Mais quel intérêt y a-t-il à comparer les avantages fiscaux des familles avec enfants et ceux des foyers fiscaux composés d’une personne seule sans enfant ?
 
@@ -5375,7 +5133,6 @@ J’ai lu dans la presse que « face au défi démographique, le débat politiqu
 Je regrette que vous ne présentiez pas de comparaison du coût des dispositifs actuels et de celui du versement unique que vous proposez d’instaurer. S’agissant du congé parental de trente-huit semaines, je ne suis pas certain de savoir ce qui relève d’un effort de la collectivité nationale et ce qui relève de l’effort de nos entreprises.
 
 <!-- p. 251 -->
-<!-- entete-page: — 251 — -->
 
 Madame la présidente, j’ai été sensible à vos propos. Vous avez parlé d’un sujet sans fin, sur lequel il n’y a pas de solution évidente. Ainsi, s’agissant de la politique très féministe qu’a réclamée à l’instant notre collègue, dont je ne conteste absolument pas le constat, l’exemple de la Suède montre néanmoins que celle-ci ne produit pas les résultats escomptés.
 
@@ -5402,7 +5159,6 @@ Il faut également remettre à plat notre système de congés parentaux : le con
 Notre déplacement en Suède a été pour moi une source d’inspiration très forte : changer le calcul des congés parentaux en partant de l’enfant et non des parents est une idée intéressante. J’ai été étonnée que la parité n’y soit toujours pas atteinte, mais j’ai aussi vu des parents heureux de passer de longs moments avec leurs enfants.
 
 <!-- p. 252 -->
-<!-- entete-page: — 252 — -->
 
 Comme notre rapporteur, je suis convaincue que le partage du congé parental, peut-être avec des obligations minimales, doit être le plus ouvert possible. Le prix de la maternité existe, surtout à partir du deuxième enfant, mais je crois qu’il faut faire le pari du dialogue au sein des couples. Toutefois, on ne peut pas exiger une parité totale : n’oublions pas d’où nous venons ; il y aura des étapes.
 
@@ -5421,7 +5177,6 @@ Quant au congé parental, je propose pour ma part une année avec une aide dégr
 En ce qui concerne les places de garde manquantes, je n’ai pas voulu reprendre l’objectif de 200 000 places supplémentaires, dont les auditions ont montré qu’il était irréaliste. J’ai préféré chercher comment lever les irritants pour renforcer chaque mode de garde afin de tenir dans les années à venir, lesquelles seront difficiles car nous manquons de professionnels de la petite enfance. C’est pourquoi j’ai formulé des propositions sur les métiers : comment les repenser, comment créer des formations ?
 
 <!-- p. 253 -->
-<!-- entete-page: — 253 — -->
 
 Un pilotage politique est indispensable. Je propose donc un plan quinquennal mais aussi la création d’un ministère spécifique, rattaché au Premier ministre, afin de pouvoir peser au mieux sur les arbitrages gouvernementaux en matière de garde d’enfants, de logement, d’égalité hommes-femmes…
 
@@ -5432,7 +5187,6 @@ Enfin, nous avons peu parlé des collectivités locales – sur les questions ul
 À l’unanimité, la mission d’information autorise la publication du rapport.
 
 <!-- p. 255 -->
-<!-- entete-page: — 255 — -->
 
 # SYNTHÈSE DU RAPPORT
 
@@ -5445,7 +5199,6 @@ Les difficultés de conciliation entre vie professionnelle et vie familiale cons
 Au-delà de ces contraintes matérielles, les travaux mettent en évidence des évolutions socioculturelles importantes. La valorisation accrue de l’autonomie individuelle, de l’épanouissement personnel et de la réussite professionnelle modifie la hiérarchie des priorités dans les parcours de vie. La parentalité, autrefois perçue comme une étape attendue, est désormais mise en concurrence avec d’autres aspirations jugées tout aussi légitimes. Parallèlement, la montée d’injonctions à une parentalité dite « parfaite » peut renforcer le sentiment d’insécurité et la crainte de ne pas être en mesure d’assumer pleinement ce rôle. Si ces facteurs ne suffisent pas, pris isolément, à expliquer la baisse de la natalité, leur cumul contribue à fragiliser durablement les projets familiaux.
 
 <!-- p. 256 -->
-<!-- entete-page: — 256 — -->
 
 Cette dynamique démographique emporte des conséquences majeures pour la société française. La baisse durable de la natalité fragilise le renouvellement des générations et pose des enjeux pour la soutenabilité du modèle social, fondé sur la solidarité intergénérationnelle. À moyen et long terme, elle affecte le financement des retraites, de la santé et de la dépendance, dans un contexte où les générations actives sont moins nombreuses. Elle reconfigure également le marché du travail et les perspectives de croissance tout en accentuant les déséquilibres territoriaux, avec la fermeture progressive d’écoles, de maternités et de services publics dans certains territoires. Au-delà de ces effets structurels, la baisse de la natalité influe sur les représentations collectives, la capacité de la société à se projeter dans l’avenir et la confiance dans le pacte intergénérationnel.
 
@@ -5456,7 +5209,6 @@ Le rapport plaide pour une révolution en matière de politique familiale, en r�
 Le rapport propose en particulier de créer un versement familial unique et universel de 250 euros mensuel par enfant quel que soit son rang, qui permettra de renforcer et de simplifier une architecture qui repose aujourd’hui sur plus d’une dizaine d’aides différentes. Il est proposé en outre de créer un congé parental unifié qui donne enfin aux parents une véritable liberté de choix pour rester auprès de leur enfant dans les premiers âges de sa vie s’ils le souhaitent. Le rapport recommande également de lancer un véritable « plan Marshall » de la garde d’enfants, pour développer et coordonner l’offre d’accueil de la petite enfance, condition indispensable à une véritable conciliation des temps de vie. Il s’agira notamment d’unifier les métiers de la petite enfance, d’uniformiser les modes de financements des différents types d’accueil et d’en améliorer la qualité.
 
 <!-- p. 257 -->
-<!-- entete-page: — 257 — -->
 
 Les employeurs privés et publics sont appelés à jouer un rôle accru dans cet effort de conciliation des temps de vie, à travers des organisations du travail plus flexibles et une meilleure reconnaissance des contraintes parentales, qui seraient validées par un label « Familles ».
 
@@ -5467,7 +5219,6 @@ En plaçant la réalisation du désir d’enfant au cœur de la politique famili
 Ces mesures et recommandations apportent des solutions concrètes aux préoccupations qui ont été exprimées par les quelque 30 000 personnes ayant participé à la consultation citoyenne ouverte par la mission d’information entre le 23 octobre et le 4 décembre 2025.
 
 <!-- p. 259 -->
-<!-- entete-page: — 259 — -->
 
 # RECOMMANDATIONS DE LA PRÉSIDENTE
 
@@ -5486,12 +5237,10 @@ Recommandation de la présidente n° 6 : Créer un ministère de la Famille et d
 Recommandation de la présidente n° 7 : Accompagner les familles vers une parentalité heureuse, notamment en promouvant le « Yes kids », en développant les visites à domicile de la PMI, en améliorant la prise en charge des dépressions post-partum et en prévoyant des sessions d’accompagnement à la parentalité, au même titre que les séances de préparation à l’accouchement.
 
 <!-- p. 260 -->
-<!-- entete-page: — 260 — -->
 
 Recommandation de la présidente n° 8 : Favoriser une meilleure articulation entre vie professionnelle et vie personnelle, en encourageant les entreprises à prendre en compte la parentalité dans leurs démarches de responsabilité sociale, en valorisant celles qui s’engagent dans l’accompagnement des jeunes parents, et en mettant en place une concertation régulière entre les organisations patronales, syndicales et le ministère de la Famille.
 
 <!-- p. 261 -->
-<!-- entete-page: — 261 — -->
 
 # LISTE DES PERSONNES AUDITIONNÉES
 
@@ -5528,7 +5277,6 @@ natalite/documents?typeDocument=crc
 [^2]: 2 octobre 2025
 
 <!-- p. 262 -->
-<!-- entete-page: — 262 — -->
 
 9 octobre 2025
 
@@ -5567,7 +5315,6 @@ natalite/documents?typeDocument=crc
 [^23]: 23 octobre 2025
 
 <!-- p. 263 -->
-<!-- entete-page: — 263 — -->
 
 30 octobre 2025
 
@@ -5606,7 +5353,6 @@ natalite/documents?typeDocument=crc
 [^6]: 6 novembre 2025
 
 <!-- p. 264 -->
-<!-- entete-page: — 264 — -->
 
 17 novembre 2025
 
@@ -5647,7 +5393,6 @@ natalite/documents?typeDocument=crc
 [^27]: 27 novembre 2025
 
 <!-- p. 265 -->
-<!-- entete-page: — 265 — -->
 
 27 novembre 2025
 
@@ -5690,7 +5435,6 @@ natalite/documents?typeDocument=crc
 [^11]: 11 décembre 2025
 
 <!-- p. 266 -->
-<!-- entete-page: — 266 — -->
 
 15 décembre 2025
 
@@ -5731,7 +5475,6 @@ natalite/documents?typeDocument=crc
 [^17]: 17 décembre 2025
 
 <!-- p. 267 -->
-<!-- entete-page: — 267 — -->
 
 6 janvier 2026
 
@@ -5748,7 +5491,6 @@ natalite/documents?typeDocument=crc
 * Ces représentants d’intérêts ont procédé à leur inscription sur le registre de la Haute Autorité pour la transparence de la vie publique.
 
 <!-- p. 269 -->
-<!-- entete-page: — 269 — -->
 
 # DÉPLACEMENT EN SUÈDE ET EN ALLEMAGNE D’UNE DÉLÉGATION DE LA MISSION D’INFORMATION
 
@@ -5779,7 +5521,6 @@ Mme Fredrika Järnehall Box, cheffe du bureau des prestations familiales à l’
 M. Kristian Seth, chef du service des analyses à l’Agence des retraites
 
 <!-- p. 270 -->
-<!-- entete-page: — 270 — -->
 
 # Rencontre avec des membres de la commission « Pour un avenir avec enfants » nommée par le gouvernement
 
@@ -5824,7 +5565,6 @@ Mme Regine Schefels, cheffe du bureau de la politique familiale et de la promoti
 M. Yoann Joly-Müller, responsable des affaires européennes et internationales
 
 <!-- p. 271 -->
-<!-- entete-page: — 271 — -->
 
 # Déjeuner avec le Prof. Dr. Katharina Spieß, directrice de l’Institut de recherche démographique
 
@@ -5841,22 +5581,18 @@ Représentants de la BSR, établissement public de la ville de Berlin chargé de
 # Dîner avec Mme Sandra Detzer et M. Wilhelm Gebhard, membres du Bundestag
 
 <!-- p. 273 -->
-<!-- entete-page: — 273 — -->
 
 # CONTRIBUTIONS DES GROUPES ET DES MEMBRES DE LA MISSION D’INFORMATION
 
 <!-- p. 275 -->
-<!-- entete-page: — 275 — -->
 
 CONTRIBUTION DU GROUPE LA FRANCE INSOUMISE – NOUVEAU FRONT POPULAIRE
 
 <!-- p. 291 -->
-<!-- entete-page: — 291 — -->
 
 CONTRIBUTION DU GROUPE RASSEMBLEMENT NATIONAL
 
 <!-- p. 293 -->
-<!-- entete-page: — 293 — -->
 
 CONTRIBUTION DE MME ANNE BERGANTZ, DÉPUTÉE DES YVELINES,
 
@@ -5865,40 +5601,34 @@ VICE-PRÉSIDENTE DE LA MISSION D’INFORMATION
 Contribution de Mme Anne Bergantz, députée des Yvelines, à la mission d’information sur les causes et les conséquences de la baisse de la natalité en France En préambule de cette contribution, je tiens à remercier Mme la Présidente ainsi que M. le Rapporteur pour l’excellente tenue des débats, la pertinence du programme d’auditions réalisées et la richesse de nos échanges. Au terme des travaux de la mission d’information, il apparaît clairement que la baisse de la natalité en France s’inscrit dans une dynamique complexe. Si le choix d’avoir ou non un enfant relève d’une décision intime propre au couple, cette décision est inévitablement influencée par une série de facteurs économiques, sociaux et culturels. Ainsi, un cocktail de facteurs se profile. On citera notamment : la hausse du célibat, l’allongement de la durée des études, l’augmentation de l’âge de la mère au moment de la naissance du premier enfant, la hausse des prix de l’immobilier et la difficulté d’accès au logement social, le coût professionnel de la maternité, l’inégale répartition des tâches domestiques, l’évolution des modèles  familiaux (le déclin des mariages et la multiplication des naissances hors mariages, qui représentant désormais 2/3 du total des naissances, mais aussi la dynamique de séparation et de recomposition des couples, le développement des familles monoparentales et homoparentales…), l’infertilité, l’anxiété à l’égard de l’avenir… A cela s’ajoute une évolution structurelle de la représentation, pour nos concitoyens, de ce que doit être la famille idéale. Longtemps composée « d’au minimum » deux enfants, la famille rêvée comprend plutôt désormais de deux enfants « au maximum ». Certes, les études sur le désir d’enfant indiquent que celui-ci se maintient à 2,27 enfants par couple, faisant apparaitre un écart très marqué avec l’indice conjoncturel de fécondité (ICF) observé de 1,56 enfant par femme en 2025. Cependant, il convient d’observer avec beaucoup de précaution ce nombre d’enfant désiré, tant il s’agit d’une donnée instable qui peut évidemment évoluer après une première maternité ou une séparation. Par ailleurs, l’ICF est un indicateur à l’instant T qui ne présage pas du nombre de descendance finale, qui a l’immense inconvénient de n’être calculable que pour les générations de femmes de plus de 45 ou 50 ans, et se trouve par conséquent en décalage avec les données du présent. Le premier enseignement de cette mission est qu’il faut être plutôt humble dans nos propositions et dans nos objectifs. Pour toutes les raisons évoquées ci-dessus, il me semble assez clair que nos politiques publiques ne permettront probablement pas d’inverser la courbe des naissances et de rétablir un ICF de 1,8 ou 2, mais tout au plus de la stabiliser à son niveau actuel. Loin des politiques natalistes volontaristes du passé, cette mission nous invite plutôt à réinventer notre politique familiale dans la perspective d’accompagner le désir d’enfant, en créant les conditions pour les parents qui le souhaitent de concrétiser leur projet parental.
 
 <!-- p. 294 -->
-<!-- entete-page: — 294 — -->
 
 Il s’agit donc, à travers cette contribution, d’évoquer les pistes qui permettraient de lever les freins à la parentalité. Lorsque le désir d’enfants est présent, il est souvent conditionné à trois interrogations simples et pratiques, résumées par Gérard-François Dumont lors d’une audition : « ai‐je les moyens d’avoir un ou des enfants ? ai‐je un logement assez grand ? puis‐je concilier ma vie professionnelle et ma vie personnelle ? » Pour y répondre, nous ne partons pas d’une feuille blanche. Nous disposons en France d’une politique familiale multiforme, répartie entre prestations monétaires, fiscalité familialisée avec le quotient familial, dépenses publiques consacrées au soutien des modes de garde et enfin des droits familiaux à la retraite. Mais cette politique s’est construite au gré de juxtaposition de dispositifs, la rendant aujourd’hui complexe, illisible et parfois très éloignée des enjeux actuels. Une transformation en profondeur de notre politique familiale devient donc nécessaire, afin de l’adapter aux enjeux du XXIe siècle, pour la mettre au service du bien être des parents et des enfants. Tel est le sens des propositions suivantes, qui prennent appui sur les constats partagés par de nombreux acteurs auditionnés au cours de la mission, ainsi que sur les observations des modèles suédois et allemands appréhendés au cours du déplacement de la mission.
 
 \1. Pour une refonte des prestations familiales, vers un modèle plus universel Réinventer notre politique familiale ne doit pas se limiter à la simple question des moyens budgétaires alloués. La politique familiale, qui représente déjà près de 100 milliards d’euros et 5% du PIB dans sa version élargie, doit en effet être réformée pour devenir plus lisible, plus universelle et accompagner les parents dès le premier enfant. Un premier constat est celui d’une politique devenue illisible : plus d’une dizaine de prestations se sont en effet accumulées depuis la création de la branche Famille de la sécurité sociale : allocations familiales, complément familial, allocation de rentrée scolaire, prime de naissance…Chaque prestation possédant par ailleurs ses propres critères de conditionnalité et de modulation, selon les revenus des parents, l’âge ou le nombre d’enfants, le rang de l’enfant dans la fratrie…. Or, ce manque de lisibilité est préjudiciable à la politique familiale : pour que la solidarité nationale s’exerce pleinement, chaque famille doit savoir à quoi elle a droit. Il convient donc de regrouper certaines aides, et de distinguer clairement les aides relevant de la politique familiale et celles relevant de la politique sociale. La politique familiale doit distinguer la politique de solidarité horizontale, de ceux qui n’ont pas d’enfants vers ceux qui en élèvent, et la politique de solidarité verticale qui vise à aider les familles précaires. C’est pourquoi j’avais porté une proposition de loi (n°839) visant à simpliϐier et réorienter la politique familiale vers le premier enfant, adoptée à l’unanimité en commission des affaires sociales le 19 février 2025. Ce texte proposait ainsi d’établir des allocations familiales pleinement universelles, c’est-à-dire sans modulation liée au revenu des parents, mais également sans modulation liée à l’âge de l’enfant ou à sa place dans la fratrie. Cette simpliϐication serait de nature à garantir que chaque enfant ouvrirait droit aux mêmes prestations, sans que le calcul ne soit complexiϐié par des paramètres multiples.
 
 <!-- p. 295 -->
-<!-- entete-page: — 295 — -->
 
 Ainsi les allocations familiales doivent être ouvertes dès le premier enfant, et non au second comme aujourd’hui, pour s’adapter aux réalités du XXIe siècle. Lors de la création de la branche Famille de la sécurité sociale, au lendemain de la seconde guerre mondiale, on considérait effectivement que le premier enfant « venait tout seul », et que les politiques publiques devaient surtout encourager l’arrivée du second et plus encore du troisième enfant. L’indice conjoncturel de fécondité a ϐluctué entre 2,8 et 3 enfants par femme de 1945 jusqu’en 1965. Néanmoins, pour toutes les raisons constatées dans le présent rapport, il est évident que les freins se sont déplacés au premier enfant et que les familles doivent être accompagnées dès cet instant. On compte par ailleurs 4 millions de familles ne comptant qu’un seul enfant, qui sont aujourd’hui exclue de toute allocation familiale. Cette logique doit aussi être explorée dans le domaine socio-fiscal : il se trouve que le quotient familial valorise également les familles nombreuses, en octroyant une demi-part fiscale pour le premier et le deuxième enfant, contre une part complète pour le troisième enfant et les suivants. Il résulte du cumul des allocations familiales socialisées et du quotient familial une courbe en « U » des bénéficiaires de notre système socio-fiscal : les familles les plus accompagnées, mais aussi celles faisant le plus d’enfant, se trouvent être les familles les plus modestes et les plus aisées. Notre système doit donc être rééquilibré pour accompagner davantage la classe moyenne, et c’est l’universalité qui pourra y concourir. Enfin, il convient de souligner que parmi les 100 milliards de la politique familiale, 23 milliards d’euros sont consacrés aux familles « d’hier », sous la forme de droits familiaux à la retraite. Si les femmes doivent effectivement être accompagnées pour leur engagement dans la maternité, surtout celles des générations précédentes ayant connu un cadre moins égalitaire, il ne faut pas négliger que près d’un quart de notre politique familiale n’est donc pas orienté vers les générations actuelles ou futures, mais plutôt vers les séniors. Et ce, alors que le système de retraites représente 14% du PIB (contre 5% pour la politique familiale), et que la branche Famille subit déjà des « ponctions » de plusieurs milliards d’euros chaque année lors du projet de loi de financement de la sécurité sociale pour contribuer à l’équilibre de la branche vieillesse. Sans remettre totalement en cause ces droits familiaux qui concourent significativement à l’amélioration de la retraite des femmes, il semble pertinent de réfléchir à une évolution de ces droits au regard des nouvelles réformes des retraites et du taux d’emploi des femmes aujourd’hui.
 
 \2. Améliorer les congés parentaux ainsi que leur acceptation dans la culture des entreprises Il est très largement ressorti des auditions qu’au-delà des prestations d’entretien, la conciliation vie personnelle et professionnelle était une attente majeure des familles. Cela passe par l’accès à des congés parentaux facilement mobilisables, bien rémunérés et de longue durée, répartissables entre les deux parents. Il faut ici souligner l’avancée que constitue l’instauration, à partir de juillet 2026, d’un congé supplémentaire de naissance ouvert, pour une durée de 1 ou 2 mois, pour chaque parent dans les neufs premiers mois de l’enfant, en complément du congé de maternité et de paternité, à hauteur de 70% du salaire net le premier mois et 60% le second. Il s’agit d’une première avancée à saluer, inscrite dans le PLFSS 2026 dont j’ai pu rapporter la Branche famille.
 
 <!-- p. 296 -->
-<!-- entete-page: — 296 — -->
 
 Néanmoins, il faudra aller plus loin. D’abord dans un souci de lisibilité, il conviendra d’unifier les congés proposés en France, désormais au nombre de six : congés de maternité, congé de paternité et d’accueil de l’enfant, congé de naissance, congé parental d’éducation, congé d’adoption, congé supplémentaire de naissance. Ces congés revêtent des durées, des rémunérations et des modalités de financement différentes les uns des autres, ce qui contribue au manque de lisibilité de l’offre globale adressée aux parents, en fonction de leur situation. Les efforts en termes de durée devront être poursuivis pour répondre aux attentes de la société, et tendre vers un congé bien rémunéré et plus long. Ici encore la simplification des congés doit être recherchée. L’aspiration des pères comme des mères est en effet de plus en plus affirmée : les parents souhaitent bénéficier d’un temps privilégié pour accueillir leur enfant durant ses premiers mois. Cette évolution est d’ailleurs plébiscitée par les sciences neurocomportementales, et notamment le rapport des 1000 premiers jours de Boris Cyrulnik. Celle-ci est d’ailleurs souhaitable pour accoutumer les parents à un partage plus égalitaire des tâches domestiques, et ainsi qu’un rééquilibrage dès les premiers mois de l’investissement du père et de la mère dans l’éducation de l’enfant. A terme, il faudra certainement tendre vers plus de partage dans les congés parentaux. Si, à ce stade, je considère qu’il convient d’octroyer aux parents la liberté de s’organiser comme ils le souhaitent, certaines règles plus incitatives devront probablement être instaurées pour garantir une répartition plus équilibrée des congés. En effet, les jeunes mères refusent désormais d’être les seules à « sacrifier leur carrière » en raison de leur maternité. Le modèle suédois est particulièrement éclairant et inspirant en la matière, en proposant un congé de 480 jours répartissables entre les deux parents. Ce congé long permet aux entreprises de remplacer facilement le parent en congé parental par un salarié en CDD ou bien en intérim, garantissant la continuité de l’activité malgré son absence. En France, les congés maternité étant fréquemment complétés par des congés payés ou des arrêts maladies a posteriori, l’entreprise ne dispose pas de la lisibilité qui lui permettrait d’organiser sereinement ses effectifs avant le débat de la future mère. Enfin, la Suède associe les droits à congés à l’enfant et non aux parents, réduisant les critères d’éligibilité au fait d’avoir cotisé au système de protection sociale dans le cadre de l’activité professionnelle. Ce système, dont la France gagnerait à s’inspirer, permet aux parents de s’organiser librement en ayant la garantie de bénéficier des droits nécessaires à l’accueil de leur enfant. C’est également un moyen de soulager la pression sur les modes de garde, dans la mesure où l’enfant peut être pris en charge plus longtemps par ses parents. Ces transformations doivent s’accompagner de changements culturels, aussi bien dans les entreprises que dans la société. Les entreprises doivent se saisir de cette évolution et certaines proposent déjà des congés parentaux rémunérés au-delà des congés légaux. C’est un facteur de bien-être de leur salariés et d’attractivité. En définitive, je préconise un système de congé parental reposant sur une quotité de jours (par exemple, 270 jours), répartissables entre les deux parents (sous des conditions d’activité à définir) avec un maximum de 30 jours de congés pris simultanément et un minimum de 45 jours octroyé à chaque parent, tandis que la rémunération du congé serait fixée à 80% du salaire net. La prestation partagée d’éducation de l’enfant (PreParE) pourrait prendre le relais jusqu’au 3 ans de l’enfant. La répartition serait donc totalement discutée au sein des couples.
 
 <!-- p. 297 -->
-<!-- entete-page: — 297 — -->
 
 \3. Revoir le système de garde Au-delà des premiers mois du nouveau-né, les familles doivent pouvoir être rassurées quant à la satisfaction de leur besoin de garde. Et ce, en particulier les familles actives, qui doivent concilier les exigences de la vie familiale et de la vie professionnelle. En effet, comment décider de prendre un congé parental plus long, si l’on n’est pas complètement assuré d’avoir un mode de garde à l’issue ? Notre système se démarque ici encore par sa complexité et son manque de lisibilité. Selon que le mode de garde soit réalisé dans une crèche publique, une micro crèche privée ou bien à travers une assistante maternelle, le coût peut varier significativement et le reste à charge devenir difficile à anticiper. Si le coût du mode de garde n’est généralement pas un frein à la naissance du premier enfant, il peut néanmoins le devenir pour le second, d’autant que l’accès à un mode de garde souhaité peut être difficile. Il est à noter que la création du Service public de la petite enfance va permettre aux communes de mieux évaluer ces besoins et de piloter l’offre. Ce pilotage s’avèrera crucial dans les prochaines années. Entre baisse de la natalité, départ en retraite massif des assistantes maternelles et crise de l’attractivité des métiers de la petite enfance, une approche prospective est plus que jamais nécessaire.
 
 \4. Prendre en compte les besoins des familles dans la politique du logement Il ressort également des travaux de la mission que la difficulté d’accès à un logement approprié est un frein majeur à la construction ou à l’agrandissement des familles. La crise du marché immobilier s’est en effet traduite par une hausse considérable des loyers et des prix des biens immobiliers, en particulier dans les grandes villes et leurs périphéries. Or, c’est bien souvent au sein de ces espaces urbains que les familles se constituent, de très nombreux jeunes étant amenés à vivre en ville en raison de leurs études ou de la recherche d’opportunités professionnelles. On constate dès lors un recul spectaculaire du pouvoir d’achat des jeunes : en 25 ans, un couple aurait perdu entre 20 et 30 mètres carrés de pouvoir d’achat dans une grande ville en France, soit l’équivalent de deux chambres d’enfants. Angle mort de la politique familiale, l’accès au logement est donc un levier essentiel pour permettre la réalisation du désir d’enfant, sur lequel nous nous devons d’agir. Il conviendrait ainsi de faire des familles actives une cible prioritaire de la politique du logement, en introduisant plusieurs mesures fiscales visant à favoriser l’acquisition d’une résidence principale. Le rapporteur a formulé des idées très intéressantes en la matière, sous la forme des propositions 12 à 15 du présent rapport. Pour ma part, il me semble primordial de réviser nos modalités de transmission du patrimoine au sein des familles, pour encourager la transmission vers les plus jeunes générations, en proposant une fiscalité plus avantageuse pour les donations ou héritages des grands-parents vers les petits enfants. Ces orientations doivent également être prises en compte dès la construction de logements, en intégrant la taille des logements comme critère de la loi SRU. On constate en effet que, afin de maximiser les chances de répondre aux exigences de la loi, de nombreux maires encouragent des projets immobiliers comportant de petits logements sociaux, composés de 2 ou 3 pièces seulement. Or, ces logements ne contribuent pas à l’offre de logement recherchée par les familles. A moyen terme, cette situation est également préjudiciable pour la pérennité de la commune elle-même, l’absence d’enfant pouvant provoquer le déclin de l’utilisation de ses propres équipements (comme par exemple, des fermetures de classes). Il devrait être possible d’introduire un « bonus » dans le calcul du taux de logement social pour les communes faisant un effort de construction de logements plus grands.
 
 <!-- p. 298 -->
-<!-- entete-page: — 298 — -->
 
 \5. Mieux sensibiliser aux enjeux de la fertilité : Si la fertilité ne constitue par le cœur de l’explication de la baisse de la natalité en France, elle constitue un drame à l’échelle individuelle, lorsqu’elle entrave le désir d’enfant d’un couple. Il convient ainsi de renforcer l’information des français, dès le plus jeune âge, sur les méthodes disponibles de préservation de la fertilité (ponction et stockage d’ovocytes), sur les risques des grossesses tardives, ou encore sur les parcours de PMA. Tels sont notamment les axes de réflexion du Gouvernement à travers le déploiement d’un plan fertilité : une meilleure information est indispensable pour permettre à chacun de faire des choix éclairés tout au long de son parcours de vie, et ce le plus tôt possible. Il est prévu dans ce plan la diffusion « d’une information portant à la fois sur la santé sexuelle et sur la santé reproductive à destination de l’ensemble des Français et Françaises de 29 ans », ce qui semble à la fois très utile mais relativement tardif. Cette information pourrait être diffusée avant 25 ans. Par ailleurs beaucoup de témoignages confirment les délais anormalement longs et les difficultés pour l’accès au parcours de PMA en France, incitant un nombre de femmes à se rendre en Espagne notamment. Nous devons tout mettre en place pour leur permettre d’y avoir accès sur le territoire français.
 
 ***** En conclusion, notre société doit revoir la place qu’elle accorde aux familles et s’adapter au plus tôt à sa transformation démographique : la baisse de la natalité soulève des enjeux majeurs pour la cohésion sociale et l’équilibre de notre modèle social, en particulier pour le financement de notre système de retraite et la solidarité entre les générations.
 
 <!-- p. 299 -->
-<!-- entete-page: — 299 — -->
 
 CONTRIBUTION DE M. THIBAULT BAZIN, DÉPUTÉ DE MEURTHE-ET-
 
@@ -5917,7 +5647,6 @@ La mission d’information, à travers de nombreuses auditions d’experts, a tr
 Les familles ayant recours à une assistante maternelle peuvent, sous conditions, avoir accès à une aide financière : le complément de libre choix du mode de garde (CMG). Celui-ci a fait l’objet d’une triple réforme, prévue par la loi du 23 décembre 2022 de financement de la sécurité sociale pour l’année 2023. Outre une évolution des modalités de calcul, les familles monoparentales sont désormais éligibles au CMG jusqu’aux 12 ans de l’enfant, contre 6 ans précédemment. Depuis le 1er décembre 2025, cette aide financière est également accordée, sous conditions, à chaque parent lorsque la garde de l’enfant est alternée. Le rapport de la mission d’information salue la pertinence de ces mesures, mais craint une complexification et un sentiment d’instabilité du système. Les familles de classe moyenne ayant deux parents qui ont un revenu chacun juste au-dessus du SMIC ont été nombreuses à être perdantes avec cette réforme. Des corrections devraient être apportées afin de mieux soutenir les parents qui travaillent et ont des enfants à charge.
 
 <!-- p. 300 -->
-<!-- entete-page: — 300 — -->
 
 En juillet 2026, le congé supplémentaire de naissance, qui permet à chaque parent de prendre jusqu’à deux mois supplémentaires rémunérés à 70 % du salaire net le premier mois et à 60 % le second, sera effectif. Ce nouveau dispositif pourrait aller plus loin, si on y consacre davantage de moyens grâce aux excédents constatés de la branche famille, ce que vise à pallier la création d’un congé parental unifié (CPU) (proposition n° 16 du rapport de la mission d’information). Le CPU offre aux parents la possibilité de rester auprès de leur enfant de la naissance à l’entrée en école maternelle, dont douze mois seraient rémunérés en proportion du salaire antérieur. Pour rappel, le rapport de la commission des 1 000 premiers jours, publié en septembre 2020 par le ministère des Solidarités et de la Santé, préconisait un congé « parental » de neuf mois avec une indemnisation d’un montant minimum de 75 % du revenu perçu.
 
@@ -5932,7 +5661,6 @@ Le rapport de la mission d’information est centré sur les dispositifs financi
 La natalité doit être un objectif poursuivi par les pouvoirs publics car il vise à assurer l’avenir de notre Nation. Il permet également de garantir la pérennité de notre système de sécurité sociale, fondée sur la solidarité intergénérationnelle. Il doit surtout s’inscrire dans un objectif plus global de restauration d’une politique familiale de soutien fort aux parents d’enfants, y compris ceux qui ont plus de 3 ans. En soutenant mieux les familles, on consolidera enfin notre cohésion sociale.
 
 <!-- p. 301 -->
-<!-- entete-page: — 301 — -->
 
 # ANNEXE : ANALYSE DES RÉPONSES À LA CONSULTATION CITOYENNE
 
@@ -5951,7 +5679,6 @@ Source : mission d’information à partir des données de la consultation publi
 Les réponses font apparaître une surreprésentation des Français entre 25 et 44 ans, soit les âges dits « féconds » (cf. le graphique ci-dessous, qui retrace la répartition par groupes d’âge de l’ensemble de la population).
 
 <!-- p. 302 -->
-<!-- entete-page: — 302 — -->
 
 Source : mission d’information à partir des données de l’INSEE au 1er janvier 2026. G01Q03 – Quelle est votre situation familiale actuelle ?
 
@@ -5964,7 +5691,6 @@ Pour la population générale, selon les données 2022 de l’INSEE, les couples
 Les ménages en couple avec enfant(s) sont donc largement surreprésentés parmi les répondants à la consultation, environ trois fois plus nombreux que dans l’ensemble de la population française.
 
 <!-- p. 303 -->
-<!-- entete-page: — 303 — -->
 
 G01Q04 – Combien d’enfants, y compris majeurs, avez-vous actuellement ?
 
@@ -5977,7 +5703,6 @@ Concernant la composition des foyers avec enfants, l’INSEE dénombrait en 2020
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 304 -->
-<!-- entete-page: — 304 — -->
 
 Le graphique ci-dessous répartit les répondants à cette question selon leur sexe.
 
@@ -5986,7 +5711,6 @@ Source : mission d’information à partir des données de la consultation publi
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 305 -->
-<!-- entete-page: — 305 — -->
 
 G01Q07 – Quel est votre lieu de résidence ?
 
@@ -5997,7 +5721,6 @@ Source : mission d’information à partir des données de la consultation publi
 L’écart de l’échantillon des répondants à la consultation citoyenne par rapport à la population générale est également marqué.
 
 <!-- p. 306 -->
-<!-- entete-page: — 306 — -->
 
 Le tableau ci-après montre la surreprésentation des classes moyennes et supérieures parmi les répondants à la consultation citoyenne.
 
@@ -6010,7 +5733,6 @@ Source : cellule Leximpact, Assemblée nationale, à partir des données INSEE, 
 À titre indicatif, l’Observatoire des inégalités identifie les seuils de pauvreté et de richesse suivant selon la composition du foyer :
 
 <!-- p. 307 -->
-<!-- entete-page: — 307 — -->
 
 G2 - VOS ASPIRATIONS FAMILIALES G02Q01 – Quel est pour vous le nombre idéal d’enfants dans une famille ?
 
@@ -6019,7 +5741,6 @@ Source : mission d’information à partir des données de la consultation publi
 À titre de comparaison, le tableau ci-après rend compte des résultats de l’enquête Erfi2 (2024) et de ceux de l’enquête Intentions de fécondité (1998).
 
 <!-- p. 308 -->
-<!-- entete-page: — 308 — -->
 
 Source : INED, enquête Intentions de fécondité (1998) ; enquête Erfi 2 (2024). Lecture : en 2024, 65 % des personnes de 18-45 ans considèrent que le nombre idéal d’enfants est de 2. Champ : Femmes et hommes de 18 à 45 ans (1998) ou 18-49 ans (2024) résidant en France hexagonale.
 
@@ -6076,7 +5797,6 @@ Femmes Hommes Total
 Source : mission d’information à partir des données de la consultation publique. Lecture : 37 % des répondantes de sexe féminin affirment que 2 enfants est un nombre idéal, contre 27 % des hommes.
 
 <!-- p. 309 -->
-<!-- entete-page: — 309 — -->
 
 La répartition ci-dessous, issue des données de la consultation publique, met en regard le niveau de revenu et la perception du nombre idéal d’enfants. Si la majorité des répondants affirme que 2 enfants est un nombre idéal, les répondants avec un revenu supérieur à 6 000 euros s’expriment majoritairement en faveur de 3 enfants. Seule la catégorie de revenus de moins de 1 000 euros n’est pas linéaire, avec deux pics de réponses à 2 enfants et 4 enfants ou plus.
 
@@ -6115,7 +5835,6 @@ Source : mission d’information à partir des données de la consultation publi
 Cette question est à mettre en relation avec la précédente et permet une analyse de la différence entre idéal et souhait personnel.
 
 <!-- p. 310 -->
-<!-- entete-page: — 310 — -->
 
 Source : mission d’information à partir des données de la consultation publique.
 
@@ -6174,7 +5893,6 @@ Source : mission d’information à partir des données de la consultation publi
 La répartition ci-après montre la corrélation entre le niveau de revenu et le nombre d’enfants souhaité personnellement.
 
 <!-- p. 311 -->
-<!-- entete-page: — 311 — -->
 
 NOMBRE D'ENFANTS SOUHAITÉ PERSONNELLEMENT EN FONCTION DES
 
@@ -6243,7 +5961,6 @@ Source : mission d’information à partir des données de la consultation publi
 Le graphique ci-après répartit les répondants à cette question selon leur sexe.
 
 <!-- p. 312 -->
-<!-- entete-page: — 312 — -->
 
 Source : mission d’information à partir des données de la consultation publique.
 
@@ -6260,7 +5977,6 @@ Par ailleurs, 29 % des répondants ont déjà reporté ou abandonné un projet d
 Les graphiques ci-après analysent les réponses selon les critères de sexe et de revenu.
 
 <!-- p. 313 -->
-<!-- entete-page: — 313 — -->
 
 AVEZ-VOUS DÉJÀ REPORTÉ OU ABANDONNÉ UN PROJET D’ENFANT ?
 
@@ -6331,7 +6047,6 @@ D'ENFANT, EN FONCTION DE LEURS REVENUS
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 314 -->
-<!-- entete-page: — 314 — -->
 
 PROPORTION DE RÉPONDANTS DÉCLARANT AVOIR DÉJÀ RENONCÉ À UN
 
@@ -6403,7 +6118,6 @@ Ensemble Femmes consultées Hommes consultés
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 315 -->
-<!-- entete-page: — 315 — -->
 
 RAISONS INVOQUÉES EN RANG 1 AYANT CAUSÉ LE REPORT OU L'ABANDON D'UN PROJET
 
@@ -6462,7 +6176,6 @@ La proportion est de 8,8 % des femmes consultées et de 15,5 % des hommes consul
 On constate une forte corrélation entre le renoncement à un premier enfant et le niveau revenu, avec des proportions qui diminuent à mesure que le revenu augmente, sans exception. Environ 5 % des répondants déclarant un revenu supérieur à 6 000 euros indiquent ainsi avoir renoncé à un premier enfant, contre 34 % des répondants déclarant un revenu inférieur à 1 000 euros.
 
 <!-- p. 316 -->
-<!-- entete-page: — 316 — -->
 
 Parmi l’ensemble des répondants, le motif de renoncement placé en rang 1 se répartit comme suit.
 
@@ -6510,7 +6223,6 @@ Ensemble En % des femmes ayant renoncé à un premier enfant En % des hommes aya
 Source : mission d’information à partir des données de la consultation publique. Note de lecture : Concernant les raisons ayant conduit à renoncer à un premier enfant, 26,7 % des femmes ayant répondu à cette question placent en rang 1 l’aspect financier de l’éducation et de l’entretien, y compris à long terme.
 
 <!-- p. 317 -->
-<!-- entete-page: — 317 — -->
 
 Les raisons principales peuvent varier en fonction du sexe du répondant. C’est notamment le cas de la santé, qui est invoquée comme raison principale par 16 % des femmes contre 5 % des hommes. La difficulté à concilier vie professionnelle et vie familiale hors aspect financier est également une inquiétude davantage exprimée par les femmes.
 
@@ -6557,7 +6269,6 @@ Source : mission d’information à partir des données de la consultation publi
 La prévalence de la réponse « L’aspect financier de l’éducation et de l’entretien y compris à long terme » est inversement proportionnelle au niveau de revenu des répondants, à l’exception des personnes déclarant un revenu inférieur à 1 000 euros – ce dernier point pouvant être expliqué par un biais d’âge.
 
 <!-- p. 318 -->
-<!-- entete-page: — 318 — -->
 
 G03 - Q03 : Quels sont les freins ou difficultés vous ayant conduit à renoncer à avoir un enfant supplémentaire ?
 
@@ -6601,7 +6312,6 @@ Les difficultés invoquées sont davantage d’ordre socio-économique que d’o
 Par ailleurs, 4 % des répondants ont cité « d’autres » obstacles au désir d’avoir plus d’enfants. Les facteurs cités sont également d’ordre matériel : difficulté de garde d’enfants, congé parental trop court et mal rémunéré, salaire insuffisant…
 
 <!-- p. 319 -->
-<!-- entete-page: — 319 — -->
 
 Il convient également de noter que taux global de réponses à cette question s’élève à 68,82 % pour les femmes et 55,82 % pour les hommes : plus d’un tiers des répondants féminins et près de la moitié des répondants masculins au questionnaire ne se sentaient donc pas concernés par cette question.
 
@@ -6631,7 +6341,6 @@ Des différences notables apparaissent également selon le niveau de revenu.
 Le tableau ci-après montre que l’aspect financier de l’éducation constitue le premier obstacle pour toutes les catégories – y compris les plus aisées –, avec un pic à 52,33 % pour les revenus entre 1 000 et 1 500 euros.
 
 <!-- p. 320 -->
-<!-- entete-page: — 320 — -->
 
 La réponse « La difficulté à concilier vie professionnelle et familiale » croît proportionnellement aux revenus, passant de 16,67 % pour les revenus inférieurs à 1 000 euros à 32,12 % pour ceux supérieurs à 6 000 euros. On observe également une progression de la problématique de la réduction du temps disponible avec le niveau de revenu (de 2,38 % à 8,22 %), alors que la question de l’absence de soutien familial décroît en fonction des revenus (de 4,76 % à 2,33 %).
 
@@ -6653,7 +6362,6 @@ La réponse « La difficulté à concilier vie professionnelle et familiale » c
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: — 321 — -->
 
 G03Q04 - Pensez-vous que la répartition des tâches domestiques et parentales entre femmes et hommes influence la décision d’avoir des enfants ?
 
@@ -6664,7 +6372,6 @@ G4 – PARCOURS DE PROCREATION ET SANTE
 G04Q01 - Selon vous, les parcours de PMA (procréation médicalement assistée) en France sont-ils suffisamment accessibles et équitables ?
 
 <!-- p. 322 -->
-<!-- entete-page: — 322 — -->
 
 16000
 
@@ -6706,7 +6413,6 @@ G05Q01 - À votre avis les politiques publiques peuvent-elles agir efficacement 
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 323 -->
-<!-- entete-page: — 323 — -->
 
 G05Q02 - Seriez-vous favorable à ce que l’État affirme clairement des objectifs en matière de préservation de la fécondité ou de maintien du seuil de renouvellement des générations ?
 
@@ -6740,7 +6446,6 @@ G05Q03 - Avez-vous personnellement une bonne connaissance des dispositifs d’ai
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 324 -->
-<!-- entete-page: — 324 — -->
 
 <!-- tableau id=p324-t102 pages=324 -->
 - **Titre** : Le tableau ci-après montre la corrélation entre ressources financières et appropriation des dispositifs d’aide à la parentalité.
@@ -6784,7 +6489,6 @@ G5Q04 : Si vous êtes bénéficiaire d’une ou plusieurs de ces aides, quel reg
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 325 -->
-<!-- entete-page: — 325 — -->
 
 G5Q05 : Avez-vous une bonne connaissance des avantages en matière de retraite liés au fait d’avoir élevé des enfants (majorations de durée d’assurance, bonification du montant de la pension, assurance vieillesse des parents au foyer) ?
 
@@ -6831,7 +6535,6 @@ Au total, 27 477 participants ont répondu à cette question.
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: — 326 — -->
 
 G05Q06 – Dans votre situation, quelles mesures seraient les plus efficaces pour vous encourager à avoir un premier enfant ?
 
@@ -6871,7 +6574,6 @@ Le tableau ci-dessous répertorie les proportions de femmes ou d’hommes ayant 
 [^8]: 8 % de l’ensemble des femmes consultées ont répondu à cette question, et 12 % des hommes.
 
 <!-- p. 327 -->
-<!-- entete-page: — 327 — -->
 
 Les congés parentaux mieux rémunérés et plus longs constituent la priorité pour les femmes consultées (32,5 %), tandis que les hommes mettent davantage l’accent sur les places en crèche et les modes de garde plus accessibles (24,4 %).
 
@@ -6923,7 +6625,6 @@ SEXE DES RÉPONDANTS
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 328 -->
-<!-- entete-page: — 328 — -->
 
 <!-- tableau id=p328-t102 pages=328 -->
 - **Titre** : La proportion des répondants à cette question dans chaque catégorie de revenu est la suivante :
@@ -6975,7 +6676,6 @@ Les congés parentaux mieux rémunérés sont la revendication principale des ca
 Les répondants les plus aisés (revenus supérieurs à 6 000 euros par mois par foyer) mettent l’accent sur davantage de places en crèches et sur l’accessibilité des modes de garde (28 % d’entre eux).
 
 <!-- p. 329 -->
-<!-- entete-page: — 329 — -->
 
 G05Q07 - Vous avez déjà un ou plusieurs enfants, quelles mesures ou aides publiques pourraient vous encourager à avoir un enfant supplémentaire ?
 
@@ -7013,7 +6713,6 @@ G05Q07 - Vous avez déjà un ou plusieurs enfants, quelles mesures ou aides publ
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 330 -->
-<!-- entete-page: — 330 — -->
 
 <!-- tableau id=p330-t113 pages=330 -->
 - **Titre** : Le tableau ci-après donne la répartition des réponses de rang 1 entre les répondants féminins et les répondants masculins.
@@ -7050,7 +6749,6 @@ Les hommes évoquent en majorité un soutien financier direct plus important (29
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: — 331 — -->
 
 G05Q08 - Au regard de votre expérience personnelle, les aides que vous percevez (RSA, APL, prime d’activité, allocations familiales…) prennent-elles suffisamment en compte la taille des familles ?
 
@@ -7084,7 +6782,6 @@ Source : mission d’information à partir des données de la consultation publi
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 332 -->
-<!-- entete-page: — 332 — -->
 
 G6 – REGARD SUR L’AVENIR ET NORMES SOCIALES
 
@@ -7097,7 +6794,6 @@ G06Q02 - Les inquiétudes concernant l’évolution de la société et la péren
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 333 -->
-<!-- entete-page: — 333 — -->
 
 G06Q03 - Selon vous, la société valorise-t-elle suffisamment le rôle parental ?
 
@@ -7132,7 +6828,6 @@ G06Q03 - Selon vous, la société valorise-t-elle suffisamment le rôle parental
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- p. 334 -->
-<!-- entete-page: — 334 — -->
 
 QUESTION OUVERTE
 
@@ -7175,7 +6870,6 @@ Dans un deuxième temps, les commentaires ainsi classés ont été contrôlés �
 (1) Cette thématique est diffuse et ne permet pas une comptabilisation précise.
 
 <!-- p. 335 -->
-<!-- entete-page: — 335 — -->
 
 associées à chaque thématique, ainsi que pour répertorier les propositions émises par les participants. Dans le cadre de ce deuxième traitement, l’IA ne s’est pas seulement fondée sur des « mots-clés » spécifiques, mais a interprété les propos afin d’en dégager les enjeux latents. Les résultats obtenus ont ensuite fait l’objet de contrôles manuels.
 
@@ -7212,7 +6906,6 @@ Les couples avec enfants évoquent davantage le modèle socio-fiscal : 14,5 % de
 Les hommes évoquent davantage que les femmes par le système socio-fiscal : 13,7 % d’entre eux abordent le sujet dans leur commentaire, contre 10 % des femmes. Les femmes parlent d’avantage des aides et allocations, tandis que les hommes évoquent davantage le système fiscal et les thèmes liés à la redistribution fiscale.
 
 <!-- p. 336 -->
-<!-- entete-page: — 336 — -->
 
 Toutes les tranches de revenus sont représentées dans les commentaires. Les bas revenus évoquent la dépendance aux aides, le non-recours ou la complexité du recours aux aides, et la crainte de les perdre. Les revenus plus élevés critiquent surtout la fiscalité, perçue comme punitive et inadaptée à la parentalité, avec un sentiment d’injustice contributive.
 
@@ -7243,7 +6936,6 @@ Citation n° 1 – Critique des réformes récentes : modulation des allocations
 - Profil : Homme entre 35 et 44 ans, en couple avec 3 enfants, revenus à plus de 6 000 euros.
 
 <!-- p. 337 -->
-<!-- entete-page: — 337 — -->
 
 <!-- tableau id=p337-t091 pages=337 -->
 - **Titre** : Citation n° 2 – Système fiscal désavantageux
@@ -7272,7 +6964,6 @@ En outre, les données révèlent une corrélation entre le niveau de revenu et 
 Il convient également de noter que 12,71 % des commentaires étaient émis par des répondants qui n’ont pas souhaité renseigner les revenus de leur foyer.
 
 <!-- p. 338 -->
-<!-- entete-page: — 338 — -->
 
 ii. Les grandes tendances dégagées
 
@@ -7303,7 +6994,6 @@ Citation n° 1 – Congés trop faibles et mal rémunérés
 - Profil : Femme entre 35 et 44 ans, en couple avec1 enfant, revenu entre 3 000 et 4 500 euros.
 
 <!-- p. 339 -->
-<!-- entete-page: — 339 — -->
 
 <!-- tableau id=p339-t101 pages=339 -->
 - **Titre** : Citation n° 2 – Classe moyenne pénalisée par la faible rémunération du congé parental
@@ -7320,7 +7010,6 @@ Citation n° 1 – Congés trop faibles et mal rémunérés
 - Profil : Femme entre 25 et 34 ans, en couple avec 1 enfant, revenu de plus de 6 000 euros.
 
 <!-- p. 340 -->
-<!-- entete-page: — 340 — -->
 
 <!-- tableau id=p340-t091 pages=340 -->
 - **Titre** : Citation n° 5 – Profession libérale : maternité sans filet de sécurité
@@ -7345,7 +7034,6 @@ Quelque 2 156 commentaires mentionnent les mots-clés « éducation » ou « éc
 Les données indiquent une répartition relativement homogène de la préoccupation relative à l’éducation entre les différentes catégories de répondants, y compris pour ceux qui n’ont pas encore d’enfants.
 
 <!-- p. 341 -->
-<!-- entete-page: — 341 — -->
 
 ii. Les grandes tendances dégagées
 
@@ -7376,7 +7064,6 @@ Citation n° 1 – Déclin du système éducatif
 - Profil : Femme entre 25 et 34 ans, en couple avec un enfant, revenu entre 3 000 et 4 500 euros.
 
 <!-- p. 342 -->
-<!-- entete-page: — 342 — -->
 
 <!-- tableau id=p342-t091 pages=342 -->
 - **Titre** : Citation n° 2 – Difficultés d’accès aux crèches et développement de l’enfant
@@ -7395,7 +7082,6 @@ Citation n° 1 – Déclin du système éducatif
 - Profil : Femme de 35 et 44 ans, en couple avec 1 enfant, revenu de 4 500 de 6 000 euros.
 
 <!-- p. 343 -->
-<!-- entete-page: — 343 — -->
 
 Citation n° 6 – Incertitudes liées à l’allongement de la durée et du coût des études
 
@@ -7430,7 +7116,6 @@ Environ 9 % des répondants sans enfant citent les questions de santé dans leur
 Les craintes générales sur le système de soin en France sont également exprimées à de nombreuses reprises.
 
 <!-- p. 344 -->
-<!-- entete-page: — 344 — -->
 
 <!-- tableau id=p344-t098 pages=344 -->
 - **Titre** : PRINCIPALES APPRÉHENSIONS LIÉES AUX QUESTIONS DE SANTÉ
@@ -7463,7 +7148,6 @@ Les témoignages sur les parcours de PMA révèlent l’épuisement physique et 
 Enfin, le sous-thème de la GPA regroupe quelque 169 commentaires, soit environ 1,7 % des réponses à la question ouverte, formulées dans leur très grande majorité par des hommes. Parmi ces commentaires, 114 s’expriment en faveur d’une légalisation de la GPA ou d’une meilleure reconnaissance des familles issues de procédures de GPA à l’étranger.
 
 <!-- p. 345 -->
-<!-- entete-page: — 345 — -->
 
 ii. Citations illustratives
 
@@ -7489,7 +7173,6 @@ Peu de moyen à l’hôpital, violences gynécologique, complications qui ne son
 - Profil : Femme célibataire sans enfant, revenus entre 1 500 et 3 000 euros.
 
 <!-- p. 346 -->
-<!-- entete-page: — 346 — -->
 
 Citation n° 3 – Violence du parcours médical et contradictions des injonctions politiques et biologiques
 
@@ -7524,7 +7207,6 @@ Depuis sa naissance, les obstacles se multiplient : refus de la prime de naissan
 - Profil : Homme entre 25 et 34 ans, en couple avec 1 enfant, revenus entre 3 000 et 4 500 euros.
 
 <!-- p. 347 -->
-<!-- entete-page: — 347 — -->
 
 V. Le logement
 
@@ -7564,7 +7246,6 @@ Certains évoquent également un arbitrage géographique entre travail et logeme
 [^50]: 50 % en rang 2.
 
 <!-- p. 348 -->
-<!-- entete-page: — 348 — -->
 
 Citation n° 1 – Accessibilité, manque de place et coût du logement, accès la propriété
 
@@ -7593,7 +7274,6 @@ C’est un constat largement partagé par les économistes et confirmé par de n
 - Profil : Homme entre 45 et 54 ans, en couple avec trois enfants, revenus à plus de 6 000 euros.
 
 <!-- p. 349 -->
-<!-- entete-page: — 349 — -->
 
 <!-- tableau id=p349-t091 pages=349 -->
 - **Titre** : Citation n° 3 – Cherté du logement pour les jeunes actifs
@@ -7623,7 +7303,6 @@ Quelque 483 commentaires mentionnent les mots-clés « futur » et « avenir » 
 Les données révèlent que les préoccupations relatives à l’avenir sont plus élevées chez les répondants sans enfant (3,91 %). En comparaison, les répondants ayant un ou deux enfants font moins fréquemment référence au futur (2,53 % et 2,59 % respectivement). Cette tendance est plus prononcée encore chez les répondants ayant trois enfants (2,16 %) et quatre enfants ou plus (2,21 %).
 
 <!-- p. 350 -->
-<!-- entete-page: — 350 — -->
 
 On observe également une prévalence légèrement supérieure des préoccupations relatives à l’avenir chez les répondants de sexe masculin (environ 3,25 %) comparativement aux répondantes de sexe féminin (environ 2,68 %).
 
@@ -7659,7 +7338,6 @@ iii. Citations illustratives
 - Profil : Femme entre 25 et 34 ans, en couple sans enfant, revenus de plus de 6 000 euros.
 
 <!-- p. 351 -->
-<!-- entete-page: — 351 — -->
 
 Citation n° 3 – Climat d’inquiétude et de crainte de l’avenir
 
@@ -7695,7 +7373,6 @@ Je suis une femme de 27 ans, vivant en France depuis toujours, je vois une Franc
 - Profil : Femme entre 25 et 34 ans, en couple avec 1 enfant, revenu entre 3 000 et 4 500 euros.
 
 <!-- p. 352 -->
-<!-- entete-page: — 352 — -->
 
 Citation n°8 – Inégalités femmes-hommes et charge mentale
 
@@ -7724,7 +7401,6 @@ Les répondants ont également émis des propositions concrètes, en lien avec u
 − augmenter les aides d’État accordées aux familles, notamment en matière de soutien au logement ; − réformer et revaloriser la construction du couple, tout en encourageant le mariage ; − valoriser le rôle des parents au foyer, voire leur accorder une indemnité compensatrice pour le travail domestique fourni.
 
 <!-- p. 353 -->
-<!-- entete-page: — 353 — -->
 
 iii. Citations illustratives
 
@@ -7744,7 +7420,6 @@ iii. Citations illustratives
 - Profil : Femme entre 55 ans et plus, parent seul avec 1 enfant, revenu entre 1 500 et 3 000 euros.
 
 <!-- p. 354 -->
-<!-- entete-page: — 354 — -->
 
 <!-- tableau id=p354-t091 pages=354 -->
 - **Titre** : Citation n° 4 – Préparation au mariage et accompagnement des couples
@@ -7762,7 +7437,6 @@ iii. Citations illustratives
 - Profil : Homme de 55 ans et plus, en couple avec 4 enfants ou plus, revenu de 3 000 à 4 500 euros.
 
 <!-- p. 355 -->
-<!-- entete-page: — 355 — -->
 
 VIII. La valorisation sociétale de la parentalité
 
@@ -7791,7 +7465,6 @@ Citation n° 1 et n° 2 - Individualisme et évolutions sociétales
 - Profil : Femme entre 45 et 54 ans, en couple avec 4 enfants, revenus entre 4 500 et 6 000 euros. (1) En raison de la quantité de réponses et de la difficulté d’isoler des mots-clés récurrents sur ce thème d’analyse, les statistiques utilisées dans cette partie sont issues d’un travail d’extraction de l’IA Claude (Anthropic) à partir de l’ensemble des réponses. Ces analyses quantitatives peuvent donc être entachées de différents biais propres à l’outil informatique. L’analyse qualitative est en revanche issue d’un travail manuel sur les commentaires, ce qui peut induire d’autres types de biais.
 
 <!-- p. 356 -->
-<!-- entete-page: — 356 — -->
 
 « Je rêve d’une société où la norme disparaît, d’une société plus souple, mobile et qui s’adapte aux spécificités de chaque famille. Pour moi la France entretient encore bien trop le carcan du modèle hétéro-patriarcal. Faire famille aujourd’hui devrait s’entendre de manière ouverte et multiple. On nous demande de ""réarmer démographiquement la France"", c’est violent et paternaliste. La moindre des choses serait d’accepter qu’on ""réarme"" comme on veut et de donner des possibilités à toutes celles et ceux qui souhaitent devenir parents d’être accompagnés et soutenus en respectant leurs choix, leurs identités. Je suis hétérosexuelle, blanche, en couple avec le père de mon enfant et cela ne m’empêche pas de chercher à interroger ce modèle sur-valorisé et pressurisant.
 
@@ -7813,7 +7486,6 @@ Citation n° 3 et n° 4 – Place des enfants dans l’organisation spatiale et 
 - Profil : Femme entre 35 et 44 ans, en couple avec 4 enfants, revenus à plus de 6 000 euros
 
 <!-- p. 357 -->
-<!-- entete-page: — 357 — -->
 
 <!-- tableau id=p357-t091 pages=357 -->
 - **Titre** : Citations n° 5 et n° 6 – Poids de la parentalité et épanouissement personnel

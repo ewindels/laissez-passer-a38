@@ -82,7 +82,6 @@ errata:
 ### Programme 410 – Recherche dans le domaine de l’aéronautique
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 3 -->
 
 <!-- tableau id=p003-t181 pages=3 -->
 |  | LFI | Crédits ouverts | Exécution |
@@ -100,7 +99,6 @@ errata:
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -119,7 +117,6 @@ A ces financements s’ajoutent toutefois des crédits extrabudgétaires du prog
 Comme l’année précédente, l’annulation la plus importante concerne les crédits d’intervention de l’ANR, qui s’inscrivaient pourtant en net recul (-11,9 %) par rapport à la LFI 2013. Ce mouvement prolonge celui observé l’année précédente (réduction de 9,6 % des crédits). Depuis 2008, les crédits délégués effectivement à l’ANR ont baissé de 39,6 % en AE et 35,6 % en CP.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 5 -->
 
 ##### 2 - Des sous-budgétisations en LFI conduisent à préempter la réserve de précaution
 
@@ -138,7 +135,6 @@ La mise en place du deuxième programme « investissements d’avenir » s’ins
 Or, parmi les redéploiements intervenus sur le PIA1, deux opérations s’apparentent à une débudgétisation : le financement de la modernisation d’un navire appartenant à la flotte océanographique et le financement de l’A350. Le circuit complexe mis en place pour ce dernier est désormais pérennisé. Les crédits du PIA1, qui étaient venus en substitution partielle pour les années 2011 à 2013 à hauteur de 450 M€, le financent dorénavant entièrement à travers le programme 410 du PIA2. Cette prise en charge totale renforce la soutenabilité sur la durée du financement de l’A350, mais pérennise l’effet de substitution que la Cour avait noté dès 2012.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Un autre effet de substitution a été constaté sur le PIA2 dès l’année de sa mise en place : la LFR1 du 8 août 2014 a annulé 132 M€ sur le programme 191 (69 % des crédits du programme), qui ont été rouverts sur le programme 402. Certains projets du CNES et du CEA financés initialement sur crédits budgétaires sont ainsi pris en charge par le PIA.
 
@@ -159,7 +155,6 @@ La mission n’a pas connu de dépassement en exécution. Le programme 172 conna
 Le risque principal identifié sur le programme 142 réside dans la situation financière de certains opérateurs. Sur le programme 150, le poids prépondérant des dépenses de personnel dans le budget des universités (83,57 % des charges décaissables en moyenne en 2014) et l’état de leur patrimoine immobilier représentent toujours des signes de fragilité.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 7 -->
 
 Enfin, la programmation initiale du programme 191 présente à nouveau les crédits alloués aux deux opérateurs du programme comme des dépenses inéluctables et obligatoires, contrairement à ce que prévoit l’article  95 du décret n° 2012-1246 du 7 décembre 2012.
 
@@ -186,7 +181,6 @@ Recommandation n° 5 : adopter une budgétisation réaliste des contributions au
 ###### Recommandation n° 6 : construire un schéma de résorption des reports de charges récurrents, liés d’une part aux établissements d’enseignement supérieur agricole privé sur le programme 142, d’autre part à la « dette »
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### du MENESR envers les opérateurs du programme 150 au titre de la loi TEPA.
 
@@ -197,7 +191,6 @@ Recommandation n° 7 : intensifier le travail de remontée et de consolidation d
 Recommandation n° 9 : produire un plan de financement des 40 000 logements à construire intégrant les ressources consolidées du MENESR et du ministère du logement - porter une attention particulière au suivi des engagements hors bilan contractés par les CROUS.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 9 -->
 
 ### Table des matières
 
@@ -226,7 +219,6 @@ Recommandation n° 9 : produire un plan de financement des 40 000 logements à c
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -247,7 +239,6 @@ La mise en œuvre de la politique d’enseignement supérieur et de recherche re
 Les crédits votés en loi de finances initiale (LFI) hors PIA2 représentent 25,72 Md€ en AE et 26 Md€ en CP, soit une diminution de - 0,8 % en AE et une augmentation de + 0,3 % en CP par rapport aux crédits votés en LFI 2013. L’exécution laisse apparaître une diminution
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 11 -->
 
 ###### de -0,6 % en AE et -0,9 % en CP (hors PIA2), qui témoigne de la participation de la mission à l’effort de maîtrise de la dépense publique.
 
@@ -270,7 +261,6 @@ En effet, 6,3 M€ d’AE ont fait l’objet d’un retrait sur les unités opé
 1 A l'occasion de la mise à niveau des engagements juridiques (EJ) des marchés en raison du passage du taux de TVA de 19,6 à 20 %.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Chorus, car, lors de leur remontée, la consommation d'AE est immédiatement diminuée du montant total du retrait (soit 6,3 M€). Une partie seulement de ce retrait a été redescendue au niveau des UO et consommée (1,2 M€).
 
@@ -319,7 +309,6 @@ La consommation affichée dans Chorus est minorée, car elle ne tient pas compte
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### B - La programmation des crédits
 
@@ -365,7 +354,6 @@ La sanctuarisation des moyens alloués aux établissements d’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### b) La budgétisation des programmes « enseignement supérieur » du MENESR préempte d’emblée le dégel de la réserve de précaution
 
@@ -382,7 +370,6 @@ Le GVT solde des établissements RCE n’a pas fait l’objet d’une budgétisa
 4 Selon la DGESIP, les aides au passage aux RCE, issues d’une négociation avec les établissements et chiffrées à 49,77 M€ pour les vagues 2009 à 2014, n’ont pas été budgétées en LFI.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 17 -->
 
 ###### Recommandation n°1 : veiller à ce que les notifications de masse salariale aux établissements RCE ne conduisent pas à anticiper le dégel de la réserve de précaution dès le début de l’exercice.
 
@@ -399,7 +386,6 @@ La mise en œuvre de nouvelles règles d’imputation des SCSP des opérateurs a
 5 Le montant appelé s’est finalement établi à 169,21 millions de francs suisses (CHF). Compte tenu du taux de chancellerie en vigueur au moment des versements, cela s’est traduit par une dépense de 138,41 M€, pour 110,04 M€ de crédits disponibles.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 59,61 M€ en AE et 169,75 M€ en CP (respectivement 42,15 M€ et 51,95 M€ pour le programme 193).
 
@@ -416,7 +402,6 @@ Un programme non démarré, ou dont les dépenses peuvent être modulées dans l
 ###### Recommandation n° 2 : appliquer les dispositions de l’article 95 du décret du 7 novembre 2012 sur l’identification des dépenses inéluctables et obligatoires.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 19 -->
 
 ##### 3 - L’articulation AE-CP
 
@@ -431,7 +416,6 @@ L’action 1 du programme 172 est également budgétée en AE=CP, mais est progr
 Recommandation n°3 : s’appuyer sur le travail de fiabilisation des besoins réels en CP de l’Agence nationale de la recherche (ANR) et une programmation effectuée désormais en AE<CP, pour assurer un meilleur calibrage des dotations disponibles et conduire l’apurement rapide des millésimes d’engagements les plus anciens.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### C - La gestion des crédits en cours d’exercice
 
@@ -454,7 +438,6 @@ S’agissant des programmes 187 et 193, on note respectivement l’annulation de
 6 A noter que des décrets d’annulation tardifs (pris entre décembre 2014 et février 2015) ont également impacté l’exécution des programmes 150, 231, 172, 192 et 142 (cf. tableau n°1). 7 Le total des mesures de régulation opérées en gestion a conduit à minorer de de 91,76 M€ en AE (-15,2 %) et de 156,80 M€ en CP (-25,9 %) les dotations de l’agence par rapport à la budgétisation LFI. Cette minoration a été opérée par l’annulation de quelque 133,70 M€ de CP hors réserve de précaution, en LFR puis décret d’avance.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 21 -->
 
 ont été plus importantes que les années précédentes. Elles ont toutefois principalement porté sur des dépenses immobilières, dont 40 M€ de CP liés à la trésorerie excédentaire de l’EPAURIF. La réserve initiale n’a été mobilisée qu’à hauteur de 15 M€. Aucune annulation n’a été opérée sur le programme 231 Vie étudiante, à l’exécution déjà tendue.
 
@@ -477,7 +460,6 @@ Le programme 150 enregistre un mouvement de fongibilité lié à l’ajustement 
 Un autre mouvement a eu lieu sur les programmes 150 et 231, lié au transfert en provenance du programme 230 de la mission Enseignement scolaire relatif à l’impact des mesures indemnitaires sur les personnels administratifs des établissements (3,50 M€ sur le p. 150 et 0,17 M€ sur le p. 231). Les crédits ont été transférés du titre 2 du programme 230 vers le titre 2 des programmes 150 et 231 (ce dernier
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### programme ne comporte normalement pas de titre 2), avant de faire l’objet d’un mouvement de fongibilité vers le titre 3.
 
@@ -514,7 +496,6 @@ Les opérateurs du programme 150 ont bénéficié comme en 2013 d’un traitemen
 8 7 % des crédits du hors titre 2 et 0,5 % des crédits du titre 2.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 23 -->
 
 ###### établissements RCE, ayant vocation à être dégelée en cours de gestion pour couvrir le financement du CAS lié au dispositif Sauvadet9.
 
@@ -533,7 +514,6 @@ S’agissant des programmes 172, 187 et 193, les insuffisances de financement ob
 9 Sur les autres crédits, hors crédits dédiés aux opérations Campus, le taux réglementaire de 7 % a été appliqué. 10 Taux de 0,35 % sur les crédits de masse salariale et de 4,86 % sur les autres crédits pour les EPST et EPIC (contre respectivement 0,25 et 3 % en 2013) et taux dits normés pour les autres opérateurs (ANR notamment). Sur les crédits de fonctionnement et d’intervention (« dispositifs ministériels ») retracés à l’action 1 du programme 172, le taux de 7,0% a été appliqué transversalement, à l’exception de la dotation afférente aux post-doctorants ministériels et aux CIFRE (taux à 0,5 %).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### cinq opérateurs, notamment l’IRSTEA11, pour des montants compris entre 1 et 4 M€ et un total de 11,5 M€12, soit 5 % des mises en réserve initiales.
 
@@ -552,7 +532,6 @@ Dans le cadre des arbitrages de fin de gestion, des reports de dépenses sur l�
 11 2,5% de ses ressources LFI et 2,6% de ses ressources prévisionnelles. 12 3,7 M€ pour l’INSERM (sur 10,55M€ initialement mis en réserve d’après le DPGECP) ; 4 M€ pour le CEA (sur 15,97M€) ; 1,3 M€ pour l’IRSTEA (0,42 M€) ; 1 M€ pour le CIRAD (sur 2,42M€) ; 1,5 M€ pour l’IFREMER (sur 2,97 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 25 -->
 
 <!-- tableau id=p025-t203 pages=25 -->
 - **Titre** : Tableau n° 4 : Reports de CP « pilotés » sur 2015 pour les programmes gérés par le MENESR (en M€)
@@ -582,7 +561,6 @@ Pour les cinq programmes du MENESR, 186,67 M€ de CP sont ainsi « pilotés ».
 13 La loi TEPA prévoyait que les rémunérations d’heures supplémentaires soient exonérées de l’impôt sur le revenu et ouvrent droit à une réduction des cotisations salariales de sécurité sociale. Chaque année, le MENESR a centralisé les déclarations des établissements sur les heures effectuées relevant de ce dispositif complexe. 41,8 M€ ont ainsi été remboursés entre 2010 et 2014. Cette disposition a été abrogée en août 2012, mais une « dette » du ministère de 31,5 M€ demeure.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### d’enseignement supérieur agricole privés : il demeure encore un report de charge de 1,2 M€ à ce titre.
 
@@ -595,7 +573,6 @@ La LFI 2014 s’inscrit dans le cadre du budget triennal 2013-2015 et de la loi 
 Pour le programme 150, le surcoût lié au dispositif Sauvadet (+39 M€) a été plus que compensé par la minoration du CAS Pensions (-57 M€), des subventions à l’EPAURIF (-10 M€) et des dotations du Plan Campus (-13,5 M€). L’annuité est également inférieure pour les programmes 172, 187 et 193, en raison de la baisse des subventions aux opérateurs (-67 M€), de la minoration des contributions internationales (-5 M€) et des crédits destinés au pilotage et à l’animation du programme 172 (-7 M€).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 27 -->
 
 ### II - Les grandes composantes de la dépense
 
@@ -618,7 +595,6 @@ Les ETPT des opérateurs du programme 190 sont en diminution de 2,3 %, conformé
 ###### -l’IMT et SUPELEC disposent de la totalité de leurs effectifs et ressources sur leur budget ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 -les écoles des Mines et le GENES voient une grande partie de leurs effectifs rémunérés par les SCSP du programme 192, respectivement 60 % et 80 %. Par ailleurs, les élèves fonctionnaires des écoles des Mines sont pris en charge sur le programme 134 « développement des entreprises et du tourisme » et ne sont donc pas dans leur schéma d’emploi. A contrario, ceux du GENES (116 ETPT) sont inclus dans le schéma d’emplois du programme 192 alors que ces effectifs ne sont pas pilotés par le responsable du programme mais par celui du programme 220 « statistiques et études économiques ».
 
@@ -645,7 +621,6 @@ Si selon le ministère cette situation ne nuit pas au pilotage des effectifs par
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 29 -->
 
 ##### 2 - Le schéma d’emplois
 
@@ -668,7 +643,6 @@ Faute de pouvoir disposer des flux d’entrées et de sorties des personnels, le
 14 -116 ETPT pour le p. 190, -23 ETPT pour le p. 192 et -30 ETP pour le p. 186.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### taux des cotisations patronales au titre des allocations familiales (passage de 5,40 % en 2013 à 5,25 % en 2014). Le MENESR a également financé la revalorisation du régime indemnitaire des personnels BIATSS.
 
@@ -702,7 +676,6 @@ Sur le programme 231, l’exécution des bourses sur critères sociaux est proch
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 31 -->
 
 ###### Ce constat doit toutefois être nuancé par le report de charges sur 2015, évalué à 56,7 M€, contre 57,5 M€ en 2013 et 33,1 M€ en 2012.
 
@@ -719,7 +692,6 @@ Les dépenses d’intervention du programme 192 comprennent une majorité de dé
 15 Pour la rentrée 2014-2015, extension du bénéfice de l’échelon 0 bis à 77 500 nouveaux étudiants et création de de 1 000 allocations supplémentaires pour les étudiants en situation d’autonomie avérée.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 d’une part, de la suppression de la dégressivité de l’exonération des charges sociales qui pénalisait les entreprises en croissance et d’autre part, de l’élargissement de l’assiette des dépenses éligibles à certaines dépenses d’innovation. L’exécution 2014 s’est avérée légèrement inférieure à la prévision, contrairement à la crainte d’insoutenabilité soulevée par le CBCM en début d’année.
 
@@ -734,7 +706,6 @@ Dès 2013, anticipant la baisse de ses crédits, l’ANR avait modifié son rég
 16 Cf. partie I. C. 1. a) ci-dessus, relative aux annulations de crédits. 17 Contre 352,11 M€ un an plus tôt et 620,49 M€ fin 2012. 18 Le niveau de trésorerie estimé fin 2015, fondé sur une  prévision de décaissements de 724,31 M€, est de 10,35 M€. 19 Modifiant le décret n° 2006-963 du 1er août 2006 portant organisation et fonctionnement de l'Agence nationale de la recherche
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 33 -->
 
 ###### mieux identifier les besoins prévisionnels en décaissements, les prévisions actuelles étant affectées de fortes incertitudes20.
 
@@ -759,7 +730,6 @@ Les crédits de titre 5 sont principalement liés aux opérations immobilières 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les CP sont en diminution depuis 2011 sur le programme 150, qui regroupe l’essentiel des crédits d’investissement, tandis que les AE continuent d’augmenter. Sur le périmètre de la MIRES, 52 projets d'investissement ont été recensés au titre du décret du 23 décembre 2013, pris en application de la LPFP 2012-2017, qui prévoit que les projets d’investissement dont le financement apporté par l'Etat ou ses établissements publics est au moins égal à 20 M€ font l’objet d’une évaluation socio-économique.
 
@@ -789,7 +759,6 @@ Les projets du CPER 2007-2013 ont bénéficié d’une dotation d’AE de 103 M�
 Les crédits ouverts en LFI sur le programme 150 s’appuient sur un échéancier théorique de décaissement sur quatre ans de 10%/25%/45%/20%. L’exécution des projets depuis 2008 s’est faite en réalité plus lentement, sur une durée de cinq ou six ans. En cours d’année, la DGESIP réalise une enquête auprès des rectorats sur les besoins actualisés en CP au titre des opérations CPER, afin de procéder à des ajustements d’enveloppes.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 35 -->
 
 ##### 2 - Les opérations réalisées dans le cadre du Plan Campus
 
@@ -808,7 +777,6 @@ Le périmètre des PPP financés sur crédits budgétaires ne recoupe que partie
 24 Université de Lille et université de Lorraine (Campus), Paris-Est, UEB, Clermont-Ferrand, Nantes, Nice (Campus prometteurs), Cergy-Pontoise, Dijon, Le Havre, Valenciennes (Campus innovants). 25 Paris 4 Clignancourt, Paris VII, Versailles-St-Quentin, MNHN.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 immobilière des établissements d’enseignement supérieur sous sa tutelle »26. Cette action inclut les crédits d’investissement consacrés aux projets CPER et hors CPER (titre 5), les dotations en fonds propres versées aux établissements (titre 7), quelques dépenses de fonctionnement courant (catégorie 31) et les subventions versées au titre de la maintenance et de la logistique immobilière intégrées dans le modèle SYMPA, des crédits de mise en sécurité et de la contribution aux universités bénéficiant de la dévolution du patrimoine (catégorie 32).
 
@@ -823,7 +791,6 @@ La mise en œuvre de la MIRES repose principalement sur des opérateurs. Les dot
 26 Projets annuels de performances de la MIRES. 27 La norme Afnor NF X 60-010 définit cinq « niveaux de maintenance » allant des travaux de réglages simples à des travaux importants de rénovation-reconstruction-réparations.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 37 -->
 
 ##### 1 - La participation à la réduction des dépenses publiques
 
@@ -844,7 +811,6 @@ Pour la plupart des opérateurs des programmes recherche du MENESR, les SCSP ont
 28 Dont 139,30M€ pour l’ensemble CNRS, INSERM, INRIA, INED (P. 172)  et 10,91M€ pour l’ensemble INRA, IRD,  IRSTEA (P. 187). 29 Dont une contraction de 99,74 M€ (-9,2%) pour le CNES et une progression de 123,30 M€ pour le CEA civil.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 laboratoires soient préservés. Des pistes de réflexion concernant les mesures d’économies de fonctionnement figurent au rapport de mai 2014 sur l’implantation territoriale des organismes de recherche et perspectives de mutualisation entre organismes, réalisé par l’IGAENR et l’IGF. Par ailleurs, le suivi des schémas pluriannuels de stratégie immobilière (SPSI) avec l’appui de France Domaine doit également permettre un meilleur pilotage immobilier, porteur d’économies.
 
@@ -865,7 +831,6 @@ Le modèle d’allocation des moyens SYMPA n’a pas été modifié en 2014. A c
 Un nouveau modèle, baptisé MODAL, devrait s’appliquer en 2015 aux écoles d’ingénieur. Ce modèle devrait intégrer la masse salariale. Le mécanisme « d’excédent d’initialisation » et l’enveloppe « pour emplois manquants » devraient être supprimés. 70 % de la masse salariale seront néanmoins sanctuarisés, la critérisation d’activité et de performance ne jouant que sur le solde  « afin de ne pas remettre en cause les différences historiques de dotation entre établissements » selon le ministère. Son application aux universités n’a pas encore été décidée.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 39 -->
 
 La réforme du dispositif de compensation de l’exonération des droits d’inscription des étudiants boursiers a par ailleurs été initiée en 2014. Le ministère vise à compenser l’exonération des droits en fonction du nombre réel d’étudiants concernés, et non plus dans le cadre d’une compensation théorique comme c’était le cas dans le modèle SYMPA. Cette réforme doit s’effectuer progressivement sur quatre ans : en 2014, aucun établissement n’a vu sa subvention baisser, grâce à une dotation exceptionnelle30.
 
@@ -882,7 +847,6 @@ A la suite de la réorganisation du MENESR intervenue en avril 2014, la DGESIP a
 30 Une dotation complémentaire est prévue en 2015 au titre de la compensation des droits de scolarité dont sont exonérés les enseignants stagiaires inscrits dans les écoles supérieures du professorat et de l’éducation (ESPE).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 le MENESR puisse les rattacher à un projet31. L’infocentre déployé par l’ANR depuis 2013 permet de réaliser des synthèses détaillées du PIA par action et par projet. Le MENESR a désormais une bonne vision des versements effectués aux établissements coordinateurs. Il ne dispose pas encore d’une visibilité sur les dépenses effectuées par les bénéficiaires finaux par projet, en raison du choix fait initialement de ne signer de convention qu’avec l’établissement coordinateur, qui a orienté la conception de l’infocentre de l’ANR.
 
@@ -899,7 +863,6 @@ Conformément aux recommandations de la Cour, le PAP 2015 fait apparaître un ta
 Dans le cadre du dispositif de suivi, d’alerte et d’accompagnement lancé à la rentrée 2012, la DGESIP a développé une grille d’alerte 31 A noter que ce recensement a été étendu pour la première fois dans le PAP 2014, aux établissements d’enseignement supérieur du programme 192. 32 Ces tableaux reposent sur deux systèmes d’informations : Cofisup compte financier pour la partie finance et OREMS pour la partie masse salariale. Cofisup est cependant alimenté par le portail EPN, qui pose quelques problèmes de fiabilité des données.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 41 -->
 
 permettant d’identifier les établissements en situation financière préoccupante. Cette grille permet de qualifier les établissements en quatre niveaux de risques, en fonction de six indicateurs principaux (personnel/produits encaissables, taux de personnels permanents, CAF/investissements, évolution de la masse salariale, résultat déficitaire, fonds de roulement inférieur à 30 jours, trésorerie inférieure à 30 jours)33.
 
@@ -920,7 +883,6 @@ Le nombre d’opérateurs RCE ayant accusé un déficit en 2013 s’est réduit 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 établissements en double déficit - en vert, établissements en triple déficit - en rouge, établissements en quadruple déficit.
 
@@ -941,7 +903,6 @@ Les difficultés budgétaires de plusieurs établissements doivent être soulign
 L’ENSP et Vet Agro Sup ont présenté un budget 2014 en déséquilibre de fonctionnement. AgroSup Dijon, l’ENFA, l’ENSP, l’ENVA, Montpellier Sup Agro et ONIRIS ont accusé un déficit en 34 Modalités d’application de la loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, qui prévoit que le MENESR « assure, conjointement avec les autres ministres concernés, la tutelle des établissements d’enseignement supérieur relevant d’un autre département ministériel » et de la loi du 13 octobre 2014 d’avenir pour l’agriculture, l’alimentation et la forêt.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 43 -->
 
 ###### 2013 ; l’ENFA, l’ENSP, l’ENVA, Montpellier Sup Agro et ONIRIS ont même accusé un double déficit en 2012 et 2013. Agro Campus Ouest et ONIRIS présentent un budget 2015 en déséquilibre de fonctionnement.
 
@@ -964,7 +925,6 @@ Trois dépenses fiscales, rattachées à titre principal ou accessoire à la mis
 35 Actualisé à 10,03 Md€ en PAP 2015. L’estimation pour 2015 est de 9,6 Md€. 36 Trois depuis l’entrée en vigueur de la loi, portant sur les programmes 231 (pour deux d’entre elles) et 172, hors CIR.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### 2 - Malgré une consolidation des progrès accomplis, le chiffrage du CIR demeure perfectible
 
@@ -979,7 +939,6 @@ Après avoir relevé, au titre des exercices 2011 à 2012, les incertitudes lié
 37 Rapport sur l’évolution et les conditions de maîtrise du crédit d’impôt recherche (CIR) pour l’Assemblée nationale au titre de l’article 58-2 de la LOLF. 38 Le décalage temporel entre le fait générateur de la créance et son chiffrage définitif constitue une première source d’incertitude dans le calcul et la prévision de la dépense fiscale du CIR, la seconde résidant dans l’estimation du passage de la créance à la dépense fiscale, et notamment dans le chiffrage du dispositif de remboursement immédiat du CIR pérennisé au profit des PME à compter du 1er janvier 2011.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 45 -->
 
 ###### soulevée dans le rapport de synthèse précité de la Cour, qui avait estimé à au moins deux milliards d’euros le ressaut nécessaire en 201439.
 
@@ -994,7 +953,6 @@ Deux études ont néanmoins été finalisées, dont un rapport publié par le ME
 Ainsi, le bilan de l’évolution connue par la dépense intérieure de recherche et développement des entreprises (DIRDE) apparaît contrasté. 39 L’annexe au PLF 2014 a également été enrichie par des précisions méthodologiques relatives à l’indicateur 3.3 du programme 172 « Mesures de l’impact du crédit d’impôt-recherche » et par la création d’un second sous-indicateur. 40 Un rapport de synthèse d’avril 2014, élaboré par la DGRI « Développement et impact du crédit d’impôt recherche : 1983-2011 » et une étude, à laquelle fait notamment référence le rapport de synthèse, de S. Lhuillery, M. Mariano et S. Parotta évaluant de façon globale l’impact des aides à la R&D en France (subventions et CIR) sur la période 1993-2009. 41 Ce qui signifie qu’un euro de CIR reçu par les entreprises est investi dans des dépenses de recherche supplémentaires. 42 Ce qui signifie qu’un euro de CIR reçu par les entreprises est investi dans des dépenses de recherche supplémentaires allant au-delà de la simple addition.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Si l’intensité en R&D des entreprises est dynamique, elle est compensée par l’évolution de la structure de production, en particulier la baisse de la part des secteurs de production de biens manufacturés, structurellement plus intenses en R&D, dans la valeur ajoutée. Cette situation appelle la mise en place d’indicateurs d’impact plus fins que ceux actuellement utilisés pour mesurer l’effet du CIR43.
 
@@ -1011,7 +969,6 @@ L’autre évolution concerne le régime d’exonération fiscale dont bénéfic
 43 L’ajout, à partir du PAP 2014, d’un sous-indicateur rendant compte de la croissance de l’intensité en R&D des secteurs marchands, est de nature à rendre compte de cet effet de structure. Le calcul de l’intensité en R&D des entreprises observée et simulée pour la structure sectorielle moyenne des pays de l’OCDE, en % de la valeur ajoutée, telle qu’il est restitué, pour l’année 2011, p. 39 du rapport de synthèse précité, fournit un éclairage complémentaire utile et qui pourrait être périodiquement actualisé. 44 Actualisés à 608 M€ en PAP 2015 pour cette même année.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 47 -->
 
 ###### Recommandation n°8 : accélérer la production des données d’exécution relatives au CIR, affiner leur analyse et poursuivre, sur données postérieures à 2009, les études d’impact sur le CIR.
 
@@ -1030,7 +987,6 @@ La LFI pour 2014 ouvre 14 programmes budgétaires portant 12 Md€ en AE=CP dans
 Source : Cour des comptes à partir du PAP 2014.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La dotation comprend 850 M€ de subventions, 3 265 M€ de dotations non consommables, 1 120 M€ d’avances remboursables et 100 M€ de prises de participation. Des redéploiements impliquant à la baisse les programmes 409 (129 M€) et 410 (212 M€) ont complété en 2014 les dotations initiales comme indiqué dans l’annexe n°10.
 
@@ -1063,7 +1019,6 @@ L’année 2014 est la première année d’évaluation intermédiaire des actio
 Comme pour le PIA 1, le suivi des crédits du PIA2 sera effectué conjointement par les ministères responsables de programme, le CGI et les opérateurs gestionnaires. Chaque convention passée avec les bénéficiaires sélectionnés dans le cadre des appels à projet devrait faire l’objet d’un suivi propre. Cette condition est d’autant plus nécessaire selon le MENESR que le taux de rémunération des dotations non consommables (2,496 %), qui concernent les actions Equipex et Idex, est plus faible que celui rémunérant les dotations du PIA1 (3,413 %).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 49 -->
 
 L’action IDEX a été dotée de 3,1 Md€ supplémentaires avec des appels à projets prévus pour 2015, sans attendre le premier jalon d’évaluation des IDEX prévu pour l’année 2016. Les réunions de suivi de certains projets ont donné lieu à l’identification de points d’alerte45. La Cour rappelle qu’une vigilance particulière devra être apportée sur la mise en œuvre concrète des engagements pris par les porteurs de projets. Les contrôles ont souligné le risque de décalage entre les projets défendus devant le jury international et leur mise en œuvre effective.
 
@@ -1082,7 +1037,6 @@ En 2012 le programme 190 avait eu une dotation supplémentaire de 100 M€, une 
 45 Le jaune « investissements d’avenir » annexé au PLF 2015 mentionne à ce titre la modification du périmètre de l’IDEX Sorbonne Université, le retard dans le déploiement des projets, les effets de dilution issus de la reformulation des objectifs et, de manière générale, le « risque lié au « mécano institutionnel » qui peut parfois se substituer à la réflexion sur l’ambition réelle pour le site ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Ce schéma a été totalement infirmé car, à partir de 2014, au contraire de ce qui avait été avancé, le PIA fournit désormais, toujours par la voie du fonds de concours, la totalité des ressources pour le financement du programme A350. Ce schéma a été confirmé par le Premier ministre par décision du 25 novembre 2014.
 
@@ -1108,7 +1062,6 @@ L’action « Aéronautique » du PIA, gérée par l’ONERA, a bénéficié d�
 Les 280 M€ en AE et 540 M€ en CP attribués en 2015 et 2016 sont pris sur la deuxième vague des programmes d’investissement 46 (Source : PLF2014, Rapport relatif à la mise en œuvre et au suivi des investissements d’avenir, p. 72) 47 Communication orale du 27 février 2014 de M. F. Rosenfeld (CGI)
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 51 -->
 
 (programme 410). Cette prise en charge totale par les PIA assure la soutenabilité sur la durée contractuelle du financement de l’A350 par le programme 190 en titre 7. L’effet de substitution et non d‘addition des investissements d’avenir, que la Cour avait noté dès 2012 est désormais pérennisé.
 
@@ -1125,7 +1078,6 @@ Le renouvellement éventuel d’une telle annulation en gestion 2015, alors que 
 48 Cette opération, portée par le CNES, a été complétée par un redéploiement interne du même montant au sein de l’action Espace. 49 Une convention « recherche duale » a été signée le 6 octobre 2014 entre le Premier ministre, le ministre de la défense et le CNES et déclinée dans une convention particulière entre le CNES et le CEA.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### III - Appréciation d’ensemble : régularité, performance et soutenabilité budgétaire
 
@@ -1152,7 +1104,6 @@ Alors que cet indicateur figure parmi les principaux de la mission, la Cour a d�
 50 Le tableau supplémentaire apparu en synthèse du PAP 2013 a été supprimé. Il juxtaposait des données non consolidées provenant d’indicateurs et de sous-indicateurs spécifiques à chacun des programmes 150, 192 et 142, calculés selon des méthodologies trop différentes pour permettre une comparaison pertinente à l’échelle de la mission. 51 Référé du 3 novembre 2014 sur l’allocation des moyens de l’État aux universités.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 53 -->
 
 ###### indicateurs du PAP sont certes repris et déclinés par les contrats d’objectifs des opérateurs du programme 150, mais les financements en jeu restent faibles.
 
@@ -1177,7 +1128,6 @@ L'ancien indicateur 2.1 du programme 172, qui existait depuis 2007 et visait à 
 ###### La rédaction d’un rapport annuel de performance pour chaque programme du budget de l’État est prévue par l’article 54 de la LOLF.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Pour les programmes de la MIRES, la tâche est répartie entre six ministères. Au sein du MENESR, la DGESIP et la DGRI rédigent les présentations stratégiques de la mission et des programmes, la présentation des objectifs et indicateurs de performance, la justification au premier euro (JPE) des crédits hors T2 et le volet opérateurs. La JPE du T2 et la comptabilité d’analyse des coûts (CAC) sont du ressort de la DAF.
 
@@ -1194,7 +1144,6 @@ La JPE : pour des programmes dont la majeure partie de crédits est exécutée s
 ###### Huit programmes de la mission génèrent des restes à payer. Leur montant au 31 décembre 2014 est évalué à 3 364 M€, en croissance de 4 % par rapport à l’année précédente.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 55 -->
 
 <!-- tableau id=p055-t197 pages=55 -->
 - **Titre** : Tableau n° 12 : Evolution des restes à payer (en M€)
@@ -1219,7 +1168,6 @@ Sur le programme 190, la soutenabilité du BOP 4 « construction aéronautique c
 52 Le montant des AE non mouvementées depuis 2 ans est en cours d’estimation. Par ailleurs, depuis 2011 environ 2 M€ ont été restitués au titre d’opérations terminées.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### 2 - Les enjeux de soutenabilité
 
@@ -1252,7 +1200,6 @@ Recommandation n°9 : produire un plan de financement des 40 000 logements à co
 Le risque principal identifié sur le programme 142 est celui de la situation financière précaire de certains opérateurs. Deux établissements d’enseignement supérieur agricole sont dans une situation
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 57 -->
 
 ###### particulièrement préoccupante : l’École nationale vétérinaire d'Alfort (ENVA) et Montpellier SupAgro.
 
@@ -1271,7 +1218,6 @@ La France est membre de huit organisations internationales dans le secteur de la
 Suite aux révisions des PMT des programmes du CNES et de l’ESA, une reprogrammation des prévisions de souscriptions françaises a été décidée lors du Conseil ministériel de l’ESA de novembre 2014 au regard, notamment, de la décision de lancement du programme Ariane 6. Après une réduction plus rapide qu’escompté en 2014, le montant de la « dette » ESA devant être négatif en fin d’année (-1,8 M€), cette nouvelle programmation prévoit désormais, dans un objectif de lissage de la contribution française, un apurement repoussé de trois ans, à l’horizon 2024. Elle se traduira par une croissance régulière de l’encours d’arriérés dès 2015 et jusqu’en 2021, suivi d’un reflux rapide au cours des exercices
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### 2022-2024, moyennant une augmentation substantielle de la contribution annuelle française, qui dépasserait alors 900 M€ (cf. détail en annexe n° 12).
 
@@ -1284,14 +1230,12 @@ Pour 2015, ce nouveau schéma repose sur un montant inscrit en LFI de 816,83 M�
 ###### Tableau n° 14 : Programmation présentée au CA du CNES (actualisation 2014-2025 des programmes souscrits par la France)
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 59 -->
 
 Source : DGRI - CA du CNES du 5 décembre 2014.
 
 Les montants d’arriérés repris à la PMT ne semblent pas complètement refléter le niveau de la « dette » ESA. Ainsi, le RAP 2013 indique un montant d’arriérés de 213,30 M€, comptabilisé au bilan du CNES à fin 2013, contre 32,77 M€ repris en « dette antérieure » dans la dernière PMT (cf. ci-dessus). A fin 2014, d’après le CNES, la « dette » de contributions s’élève à 169,77 M€, contre un solde d’arriérés négatif fixé à - 1,80 M€ dans la PMT. Le CNES précise que ce montant de 169,77 M€ correspond aux contributions appelées par l’ESA avant 2010, non payées par la France. Lors de l’adoption du nouveau règlement financier de l’ESA en 2009, la France s’est engagée à apurer cette « dette » avant fin 2015. Une juste appréhension de la soutenabilité de la « dette » ESA suppose donc de prendre en compte les flux de trésorerie ainsi imposés.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ### IV - Les recommandations de la Cour
 
@@ -1313,7 +1257,6 @@ Les montants d’arriérés repris à la PMT ne semblent pas complètement refl�
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 61 -->
 
 #### B - Les recommandations formulées au titre de la gestion 2014
 
@@ -1338,7 +1281,6 @@ Recommandation n° 7 : intensifier le travail de remontée et de consolidation d
 Recommandation n° 9 : Produire un plan de financement des 40 000 logements à construire intégrant les ressources consolidées du MENESR et du ministère du logement - porter une attention particulière au suivi des engagements hors bilan contractés par les CROUS.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Principaux mouvements réalisés par voie réglementaire (reports, transferts, virements)
 
@@ -1367,7 +1309,6 @@ Recommandation n° 9 : Produire un plan de financement des 40 000 logements à c
 -Reports de 40 M€ en CP correspondant à des reports de charge de l’exercice 2013 principalement sur l’ANR, ainsi que 34 186 € en AE et 37 603 € en CP (autres reports).
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 63 -->
 
 ##### d) Programmes 187 et 193
 
@@ -1396,7 +1337,6 @@ Recommandation n° 9 : Produire un plan de financement des 40 000 logements à c
 ###### -Report de 1,74 M€ d’AE et 0,86 M€ de CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### -Virement de 15 000 € en AE=CP.
 
@@ -1456,7 +1396,6 @@ Recommandation n° 9 : Produire un plan de financement des 40 000 logements à c
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 67 -->
 
 <!-- tableau id=p067-t227 pages=67 -->
 - **Titre** : Annexe n° 3 : Evolution des autres dépenses de fonctionnement courant hors PIA (en €)
@@ -1485,7 +1424,6 @@ Recommandation n° 9 : Produire un plan de financement des 40 000 logements à c
 Sur le programme 150, l’exécution des crédits liés aux fonctions support est identique à 2013, soit 27,6 M€ de CP. S’agissant du programme 172, comme en 2012 et 2013, le niveau d’exécution 2014 est supérieur au montant prévu en LFI mais dans des proportions moindres (+ 17 % contre + 50 %). Il s’inscrit surtout en retrait de près de 1 M€ (-5,3%) par rapport aux niveaux d’exécution 2013, traduisant, contrairement à l’année précédente, une contribution du MENESR à la maîtrise des dépenses de fonctionnement, conformément à l’objectif affiché dans la loi de programmation pour 2012-2017.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t198 pages=68 -->
 - **Titre** : Annexe n° 4 : Dépenses d’intervention par catégorie (en €)
@@ -1558,7 +1496,6 @@ Sur le programme 150, l’exécution des crédits liés aux fonctions support es
 ###### Aucun financement n’était programmé en 2014 pour les projets Campus non cités.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t217 pages=70 -->
 - **Titre** : Annexe n° 6 : Tendanciel actualisé des opérations en PPP et en MOP dans le cadre du Plan Campus
@@ -1715,7 +1652,6 @@ Sur le programme 150, l’exécution des crédits liés aux fonctions support es
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 75 -->
 
 ##### Annexe n° 8 : Budget alloué aux opérateurs de recherche
 
@@ -1795,7 +1731,6 @@ OST
 Programme 172, total CP
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Réserve finale
 
@@ -1872,7 +1807,6 @@ Programme 187, total CP
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 77 -->
 
 <!-- tableau id=p077-t200 pages=77 -->
 - **Titre** : 2 – Hors programmes MENESR
@@ -1902,7 +1836,6 @@ Programme 187, total CP
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### Annexe n° 9 : Les dépenses fiscales de la MIRES
 
@@ -1927,7 +1860,6 @@ Parmi les dépenses rattachées à titre principal, six ne sont pas chiffrables 
 53 Exonération des dividendes perçus par l’associé unique d’une société unipersonnelle d’investissement à risque (SUIR)s ; imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance ; exonération des plus-values de cession : - d’actions ou de parts de sociétés agréées pour la recherche scientifique ou technique ; - de titres de sociétés financières d’innovation conventionnées ; exonération des sociétés unipersonnelles d’investissement à risque (SUIR) ; taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets ;  (P192) ; exonération des revenus patrimoniaux des établissements publics scientifiques, d’enseignement et d’assistance pour leurs revenus fonciers agricoles et mobiliers (P142) ; réduction d’impôt pour frais de scolarité dans l’enseignement supérieur (P 231). 54 Viennent ensuite deux dépenses fiscales du programme 231 : l’exonération d’impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires (235 M€ réévalué à 245 M€ en 2014), dont l’abandon avait été envisagé en PAP 2014 avant d’y renoncer en LFI ; et la réduction d’impôt pour frais de scolarité dans l’enseignement supérieur (205 M€ en 2014). La taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets (635 M€ en 2013, ramené à 400 M€ en 2014) n’a pas été chiffrée pour 2015.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 79 -->
 
 2 - Analyse des évolutions de prévision de la dépense fiscale
 
@@ -1954,7 +1886,6 @@ S’agissant des créances, les montants 2010, 2011 et 2012 sont désormais esti
 55 Les créances étaient, jusqu’en PLF 2014, pour les millésimes 2010 et 2011, estimées sur la base des données du MENESR majorées de 3 % pour tenir compte des déclarations déposées en retard et compte tenu des minorations régulièrement observées par le passé. 56 Ainsi, en particulier, les clés de consommation lors de la troisième année suivant celle de constitution de la créance, sont ramenées de 12,2 % à 2,7 % dès les créances de 2010. Cette dernière information apporte un éclairage nouveau sur la consommation des créances : une entreprise qui n’aura pu imputer la totalité de sa créance en 1ère ou 2ème année, imputera une faible proportion en 3ème année et sera restituée en 4ème année. Compte tenu des consommations observées en 5ème année voire au-delà, il est désormais considéré que 95% de la créance est consommée en quatre ans, les 5% restant étant consommés par quart les quatre années suivantes.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t203 pages=80 -->
 - **Titre** : Tableau n° 3 : Evolution de la créance fiscale et de la dépense fiscale du CIR (en M€)
@@ -1968,7 +1899,6 @@ S’agissant des créances, les montants 2010, 2011 et 2012 sont désormais esti
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 81 -->
 
 3 - Etudes relatives aux dépenses fiscales du programme 192
 
@@ -1999,7 +1929,6 @@ S’agissant des créances, les montants 2010, 2011 et 2012 sont désormais esti
 ###### En 2014, trois dépenses fiscales du programme ont fait l’objet d’une évaluation par la DGE et la direction du budget, en application de l’article 1857 de la loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017. La première dépense représente, à elle seule, 93% du montant total.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### a) Taxation au taux réduit des plus-values à long terme provenant des produits de cession et de concession de brevets :
 
@@ -2016,7 +1945,6 @@ Les FCPI ont vocation à investir dans les sociétés innovantes et à soutenir 
 57 Les dépenses fiscales, d'une part, et les réductions, exonérations ou abattements d'assiette s'appliquant aux cotisations et contributions affectées aux régimes obligatoires de base de sécurité sociale ou aux organismes concourant à leur financement, d'autre part, font l'objet d'une évaluation annuelle de leur efficience et de leur efficacité. Ces évaluations sont réalisées chaque année par cinquième des dépenses fiscales, réductions, exonérations ou abattements d'assiette et sur l'ensemble de ceux qui, aux termes du texte qui les a institués, cesseront de s'appliquer dans les douze mois. Ces évaluations sont transmises au Parlement.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 83 -->
 
 L’évaluation réalisée en février 2014 se base sur une étude, de 2013, de l’association française des investissements pour la croissance (AFIC) qui conclut que les entreprises innovantes accompagnées par les FCPI ont connu des performances supérieures aux autres entreprises. Ainsi, les effectifs et le chiffre d’affaires ont augmenté globalement respectivement de 12,5 % et 17 % entre 2010 et 2011. Le capital-risque fait face à des difficultés structurelles liées à son manque de rentabilité, mais surtout à des difficultés conjoncturelles de levée de fonds, en partie du fait des nouvelles contraintes prudentielles pesant sur les investisseurs institutionnels. De manière plus conjoncturelle, le niveau des levées de fonds opérées en 2012 (1 030 M€) et 2013 (1 375 M€) semble toutefois mettre fin à un phénomène de baisse régulière constaté au titre de la période 2007-2011 (1 128 M€ à 451 M€).
 
@@ -2033,7 +1961,6 @@ L’évaluation de juin 2014 relève que « le capital-investissement fait face 
 ###### Le niveau des levées de fonds opérées en 2012 (5 Md€) et 2013 (8,2 Md€) pour le capital investissement reflète surtout quelques grosses levées de fonds et les difficultés de levées persistent et sont en moyenne sur la période 2009-2013 autour de 5,7 Md€ au lieu de 10,5 Md€ levés en moyenne sur la période 2005-2008.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Le ministère s’appuie sur les données de l’AFIC qui, en 2012, montrent que les entreprises accompagnées par le capital investissement ont créé environ 80 000 emplois net, (à comparer avec une perte nette de près de 100 000 emplois dans le secteur marchand) et une croissance de leur CA de 4% (en comparaison avec une croissance du PIB nominal de 1,5%).
 
@@ -2044,14 +1971,12 @@ Les mesures fiscales représentent un montant très proche de celui des crédits
 ###### Il est observé que plusieurs dispositifs fiscaux se cumulent en matière de financement en fonds propres des PME sans qu’il soit aisé de relier l’impact des mesures fiscales aux résultats
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 85 -->
 
 ##### Annexe n° 10 : Redéploiements de crédits des PIA 1 et 2 sur le périmètre de la MIRES en 2014
 
 ###### Source : Cour des comptes, d’après données MENESR pour le programme 409 et MEDDE pour le programme 410.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### Annexe n° 11 : Réagencement du volet performance dans le cadre de la fusion, en 2015, des programmes 172 et 187
 
@@ -2078,7 +2003,6 @@ Si le PAP 2014 ne présente aucun changement quant aux objectifs et indicateurs 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 87 -->
 
 ##### Annexe n° 12 : Flux financiers 2013-2024 prévus par la programmation à moyen terme (PMT) votée par le conseil d’administration du CNES
 

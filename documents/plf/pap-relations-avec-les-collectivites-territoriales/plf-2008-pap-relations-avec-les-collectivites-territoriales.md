@@ -92,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
@@ -112,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2008 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -135,7 +133,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -164,7 +161,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 Concours financiers aux communes et groupements de communes Programme n° 119 11 -->
 
 ## PROGRAMME 119
 
@@ -181,7 +177,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Concours financiers aux communes et groupements de communes Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -198,7 +193,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 - INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35% - INDICATEUR 1.2 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF - INDICATEUR 1.3 : Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 Concours financiers aux communes et groupements de communes CRÉDITS DU PROGRAMME Programme n° 119 13 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -225,7 +219,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Concours financiers aux communes et groupements de communes Programme n° 119 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -250,7 +243,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 Concours financiers aux communes et groupements de communes CRÉDITS DU PROGRAMME Programme n° 119 15 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -275,7 +267,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
@@ -297,7 +288,6 @@ L'indication dans ce tableau d'une consommation d'AE en 2006 sur le titre 3 rés
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 Concours financiers aux communes et groupements de communes PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 119 17 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -318,7 +308,6 @@ Action n°01 (82,67%)
 Action n°02 (17,33%)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux communes et groupements de communes Programme n° 119 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -329,7 +318,6 @@ ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2008 Concours financiers aux communes et groupements de communes PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 119 19 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -360,7 +348,6 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 - le concours particulier “ pavé de Paris ”. Il convient de noter que les crédits du concours particulier de la DGD relatif aux “ autorités organisatrices des transports urbains ” sont depuis 2007 inscrits au programme 122 (Concours spécifiques et administration). Il en va de même des crédits visant à financer les bibliothèques municipales et les bibliothèques départementales de prêt, qui figurent sur le programme 122 et sont inscrits directement sur la mission “ Relations avec les collectivités territoriales ”, alors qu’ils étaient inscrits précédemment sur le programme “ Transmission des savoirs et démocratisation de la culture ” du ministère de la culture et de la communication, et étaient virés en cours d’année sur le budget du ministère en charge des collectivités territoriales, procédure qui ne peut plus être poursuivie car elle ne doit avoir qu’un caractère exceptionnel dans le cadre de la LOLF. Finalité : compensation des charges résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux communes et groupements de communes Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -391,7 +378,6 @@ Celle-ci doit tendre vers une évolution au moins égale à celle des administra
 Précisions méthodologiques : Sources des données : Préfectures. Explications sur la construction de l’indicateur : Les relevés réalisés auprès de chaque préfecture permettent de connaître les montants des projets subventionnés et les montants des subventions accordées. Cet indicateur est renseigné annuellement. Ces données sont connues avec un décalage de 2 ans par rapport au PLF. Ces informations sont établies à partir d’une comptabilisation du nombre de dossiers se situant dans une fourchette de taux de subvention compris entre 25% et 35%. L’objectif fixé est adressé aux préfectures. L’article 140 de la loi de finances pour 2006 a créé une seconde part au sein de la DDR destinée à financer les opérations de maintien et de développement des services publics et des services au public en milieu rural. L’indicateur 1.1 tient compte désormais de la distinction entre les deux parts de la DDR.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2008 Concours financiers aux communes et groupements de communes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 21 -->
 
 ## INDICATEUR 1.2 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF
 
@@ -426,7 +412,6 @@ Précisions méthodologiques : Sources des données : Préfectures. Explications
 Précisions méthodologiques : Sources des données : Préfectures. Explications sur la construction de l’indicateur : L’indicateur représente le délai moyen écoulé entre l’année d’attribution de la subvention et l’année de clôture correspondant au versement du solde du paiement. L’article 140 de la loi de finances pour 2006 a créé une seconde part au sein de la DDR destinée à financer les opérations de maintien et de développement des services publics et des services au public en milieu rural. L’indicateur 1.3 tient compte désormais de la distinction entre les deux parts de la DDR.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -447,7 +432,6 @@ Précisions méthodologiques : Sources des données : Préfectures. Explications
 A compter de 2008, l’ensemble des effectifs et des crédits du titre 2 de la mission « relations avec les collectivités territoriales » sont regroupés sur l’action n°4 du programme « conduite et pilotage des politiques de l’intérieur » (programme 216) de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 23 -->
 
 <!-- tableau id=p023-t173 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -470,7 +454,6 @@ A compter de 2008, l’ensemble des effectifs et des crédits du titre 2 de la m
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -500,7 +483,6 @@ L'action n°01 regroupe les crédits de la dotation globale d’équipement des 
 La DGE est attribuée aux communes, à leurs groupements, sous forme de subventions pour une opération réalisée. Elle est répartie sous la forme d’enveloppes départementales de subventions déléguées aux préfets. La répartition entre les départements se fait en fonction de critères physiques et financiers. Les critères pris en compte pour la répartition de la DGE des communes et EPCI sont la population, le potentiel fiscal, les dépenses réelles d'investissement des EPCI, la longueur de la voirie. Une fois réparties entre les départements, les enveloppes sont gérées de manière totalement déconcentrée. Le préfet attribue les subventions après avis d’une commission d’élus chargée de déterminer les catégories d’opérations prioritaires, ce qui permet de mettre l'accent sur les investissements les plus importants localement. La commission fixe également les fourchettes de taux applicables à chaque catégorie d’opérations, dans la limite de 20 % à 60 % du montant hors taxe de l’investissement. En 2006, sur les 35 790 communes éligibles à cette dotation (dont les 103 communes des collectivités d’outre-mer), 12 589 ont été bénéficiaires d’une ou plusieurs subventions au titre de la DGE des communes. Quant aux EPCI, sur les 14 326 éligibles, 1 357 ont bénéficié d’au moins une subvention au titre de la DGE des communes. Le taux moyen de subvention était de 25,64%. En 2007, 35 780 communes sont éligibles à cette dotation. Les EPCI éligibles sont quant à eux déterminés directement par les préfectures. Le nombre de communes bénéficiaires en 2008 sera déterminé en fin d’année 2007. Conformément aux dispositions de l'article L. 2334-32 du code général des collectivités territoriales, le montant de la DGE inscrit en loi de finances est déterminé chaque année par application au montant de l’année précédente du taux de croissance de la formation brute de capital fixe des administration publiques prévu pour l'année à venir, tel qu'il est estimé dans le rapport économique présenté en annexe au projet de loi de finances. Le montant des autorisations d’engagement pour 2008 est donc obtenu en appliquant au montant des autorisations d’engagement inscrites en loi de finances pour 2007 un taux d’indexation de 2,6%. Le montant des CP a pour sa part été calculé à partir d’une clé d’ouverture renvoyant aux AE ouvertes en 2006, 2007 et 2008.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 25 -->
 
 <!-- tableau id=p025-t131 pages=25 -->
 | DGE des communes et des EPCI | Titre 6 – catégorie 3 |
@@ -527,7 +509,6 @@ La LFI 2006 a créé deux parts au sein de la DDR. La première part est destin�
 L'article 102 de la LFR pour 2004 prévoit que les communes et groupements de communes auprès desquels le préfet a créé une régie de recettes pour percevoir le produit de certaines contraventions sont tenues de verser au nom et pour le compte de l'État une indemnité de responsabilité aux régisseurs des polices municipales destinée notamment à compenser leurs charges de cautionnement. Ce versement fait l'objet d'un remboursement par l'État dans des conditions qui ont été fixées par un arrêté du 17 juin 2005. La première ouverture de crédits, en LFR 2004, concernait les exercices 2002 à 2004. En l'absence de données, une première estimation des crédits budgétaires nécessaires avait été réalisée. Les montants prévus (1 700 000 euros) se sont révélés très supérieurs au besoin réel qui dépend du montant des encaisses perçues par le régisseur, mais aussi de la date de création de la régie. La prévision budgétaire inscrite en loi de finances pour 2006 a également été surestimée, du fait du non achèvement du recensement au moment de la préparation budgétaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 La prévision pour 2007 (500 000 euros en AE et en CP) tenait compte du montant réellement versé en 2005 (550 000 euros environ pour des périodes allant de quelques mois à trois années) et du dynamisme attendu des recettes des amendes perçues par les régisseurs. La prévision pour 2007 est strictement reconduite en 2008, compte tenu de l’essor des recettes perçues par les plus grosses régies mais également des incitations à dissoudre les régies “ inactives ”, pour lesquelles l’indemnité minimale de 110 euros est versée malgré l’absence d’encaissement. Les crédits prévus pour 2008 s’élèvent ainsi à 500 000 euros en AE et en CP, selon des prévisions identiques à celles de 2007. ACTION n° 02 : Dotation générale de décentralisation
 
@@ -563,7 +544,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 - au titre des autorisations d’utilisation du sol (4,88 M€) : en vue de se garantir contre les risques de recours contentieux liés à l’exercice de cette nouvelle compétence, les communes peuvent, si elles le souhaitent, contracter à cet effet une police d’assurance complémentaire. Les frais supportés au titre des primes d’assurance font l’objet d’une compensation de l’État ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 - au titre du financement des services communaux d’hygiène et de santé (90,6 M€) : les communes qui assurent cette compétence reçoivent une compensation financière ;
 
@@ -578,7 +558,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 Concours financiers aux départements Programme n° 120 29 -->
 
 ## PROGRAMME 120
 
@@ -594,7 +573,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux départements Programme n° 120 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -607,7 +585,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux communes et à le
 Parallèlement à l’effort effectué en vue de garantir leur autonomie financière et d’assurer le financement des nouveaux transferts de compétences autant que possible par l’affectation de ressources fiscales, l’effort financier de l’État en faveur des collectivités territoriales constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. A ce titre, l’État s’est efforcé en 2006 de clarifier les règles de versement de ses dotations aux collectivités territoriales, par le biais d’une circulaire conjointe du ministre de l’intérieur et de l’aménagement du territoire et du ministre de l’économie, des finances et de l’industrie du 21 novembre 2006. Cette disposition devrait notamment permettre d’améliorer la gestion de trésorerie des collectivités locales. Par ailleurs, une grande partie des crédits affectés aux collectivités territoriales obéissent à des règles de calcul et d’évolution qui constituent pour elles autant de garanties. L’État poursuit à travers son effort financier en faveur des collectivités locales trois objectifs principaux : celui de compenser les charges transférées dans le cadre de la décentralisation ou les pertes de produit fiscal induit par des réformes des impôts locaux, celui d’accompagner l’investissement, notamment, en milieu rural, dans une logique de projet et d’effet de levier et celui enfin de renforcer la péréquation, dans le cadre d’un intercommunalité plus intégrée et de dotations de péréquation plus efficaces. 1 - Pour les dotations établies pour la compensation des compétences transférées comme, par exemple, les différentes composantes de la dotation générale de décentralisation, l’État ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Pour les mêmes motifs, il n’est pas possible d’apprécier la performance de la politique menée par le biais de la dotation générale de décentralisation (DGD) qui obéit uniquement à une logique de compensation. Par ailleurs, à compter de 2008, la dotation départementale d’équipement des collèges (DDEC) sera transformée en profondeur avec, d'une part, la transformation de cette dotation en prélèvement sur les recettes de l’État et d'autre part, la simplification des règles de calcul qui se traduit par la cristallisation de la part de chaque département au sein du montant global de la DDEC. 2 - La dotation globale d’équipement (DGE) des départements a été recentrée en 2006 sur sa seule seconde part, destinée à soutenir la résiliation de travaux d’aménagement foncier et d’équipement rural. Le programme 120 regroupe désormais des crédits pour lesquels le directeur général des collectivités locales, responsable de programme, ne dispose d’aucune marge de manœuvre. Dès lors, des objectifs et des indicateurs de performance n’ont guère de sens. Par conséquent, conformément aux recommandations de la Cour des Comptes et du Parlement, l’indicateur « évolution du volume des investissements des départements soutenus par la seconde part de la DGE des départements » du programme 120 a été supprimé. 3 - Le renforcement de la péréquation emprunte pour l’essentiel le canal de la DGF financée par un prélèvement sur recettes, et non par des crédits budgétaires. Le présent programme ne comprend donc pas d’indicateurs afférents à cet objectif stratégique qui est plus spécifiquement retracé dans l’annexe à la mission Relation avec les collectivités locales.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 120 Concours financiers aux départements 31 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -634,7 +611,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux départements Programme n° 120 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -659,7 +635,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 120 Concours financiers aux départements 33 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -684,7 +659,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux départements Programme n° 120 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
@@ -705,7 +679,6 @@ L'indication dans ce tableau d'une consommation d'AE en 2006 sur le titre 3 rés
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 120 Concours financiers aux départements 35 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -726,7 +699,6 @@ Action n°01 (46,49%)
 Action n°02 (53,51%)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux départements Programme n° 120 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -737,14 +709,12 @@ Le ministère de l’intérieur, de l’outre-mer et des collectivités territor
 -la simplification des règles de calcul de ces deux dotations, avec notamment une répartition de la DDEC effectuée directement au niveau départemental ; - la simplification des règles de gestion des crédits par la transformation de ces deux dotations en prélèvement sur recettes ; - la préservation des intérêts des collectivités territoriales par la garantie d’une évolution positive de leur dotation ; - une meilleure visibilité et une plus grande prévisibilité pour l’État et les collectivités territoriales dans la détermination des montants de crédits alloués. En outre, compte tenu de l’évolution quasi-linéaire des dotations de chaque département et de la stabilité de leur part au sein des critères de répartition, cette réforme consiste à cristalliser la part de chaque collectivité au sein du montant total de la DDEC. La part de chaque département est calculée à partir de la moyenne actualisée des dotations reçues ces dix dernières années afin de refléter l’effort d’investissement consenti par les départements et l’évolution des effectifs des collèges constatée ces dernières années. En 2008, une dotation de base pour chaque collectivité territoriale est arrêtée en appliquant au montant des crédits de paiement ouverts par la LFI (328,6M€) la part forfaitaire fixée selon les modalités décrites ci-dessus. A compter de 2009, cette dotation de base évoluera en appliquant le taux de croissance de formation brute de capital fixe des administrations publiques. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 120 Concours financiers aux départements 37 -->
 
 ACTION n° 01 : Aides à l’équipement des départements
 
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux départements Programme n° 120 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -763,7 +733,6 @@ Activités concernées : Investissements réalisés par les départements faisan
 Cette action reprend une partie des dotations destinées à compenser les charges globales de fonctionnement des départements résultant d’un transfert, d’une création ou d’une extension de compétences. Conformément au principe de libre administration, c’est une dotation libre d’emploi. Si la quasi-totalité des crédits affectés aux départements pour la compensation financière des transferts de compétences ont été versés dans la DGF des départements en 2004, 5 % de la DGD “ générale ” restent versés en crédits budgétaires en vue de procéder aux ajustements de gestion nécessaires. L’ensemble de ces crédits concourt plus globalement à l’objectif de prévisibilité et de stabilité des budgets locaux. Activités concernées : opérations de la section “fonctionnement” du budget des départements. Finalité : compenser les charges globales de fonctionnement des départements résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 39 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -784,7 +753,6 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 L’ensemble des effectifs et des crédits de titre 2 de la mission « relations avec les collectivités territoriales » sont regroupés sur l’action 04 du programme « conduite et pilotage des politiques de l’intérieur » (programme 216) de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p040-t170 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -821,7 +789,6 @@ non couverts par des paiements au 31/12/2006
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2008 ; de même, les crédits de la DGE des départements sont répartis et délégués en AE = CP et consommés sur l’année : le montant des CP constitue donc la limite supérieure des engagements annuels effectués au niveau local. Concernant la DDEC, les AE au titre d’une année sont couvertes par des CP selon un échéancier qui s’étale sur trois ans (42% la première année ; 35% la deuxième et 23% la troisième), conformément à l’article R3334-20 du Code général des collectivités territoriales dans la rédaction antérieure à la promulgation de la loi de finances pour 2008. La prévision du solde des engagements non couverts par des CP au 31/12/2008 correspond par conséquent aux seules AE de la DDEC restant à couvrir au titre de 2006 et 2007. Compte tenu du basculement de la DDEC à compter de 2008 en prélèvement sur les recettes de l’Etat, les AE restant à couvrir au titre de 2006 et 2007 deviennent ainsi sans objet et seront supprimées ; les engagements correspondants seront repris par le prélèvement sur recettes.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 41 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -855,7 +822,6 @@ L'action 01 regroupe les crédits affectés à la dotation globale d’équipeme
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p042-t151 pages=42 -->
 - **Titre** : ACTION n° 02 : Dotation générale de décentralisation
@@ -883,7 +849,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 -Les modalités de prise en compte des crédits de DGD relatifs aux transferts de compétences intervenus dans le domaine de la culture, au profit des départements ont évolué en 2007. Depuis 1997, ces crédits étaient inscrits au budget du ministère de la culture et de la communication. La gestion était en revanche assurée par le ministère de l’intérieur, de l’outre-mer et des collectivités territoriales, ces crédits étant transférés en cours d’année. Ils sont désormais directement inscrits sur le programme 120 de la mission “ Relations avec les collectivités territoriales ” pour un montant total de 90 100 631 euros en 2008. - Un concours particulier, qui figurait en 2006 sur le programme 120, a été transféré en 2007 sur le programme 122 (“ Concours spécifiques et administration ”) pour lequel la catégorie de collectivité territoriale bénéficiaire n’est pas spécifiée. Il s’agit du concours en faveur des ports maritimes. Conformément aux dispositions de la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, ce concours a été modifié pour permettre aux nouvelles collectivités bénéficiaires du transfert d’un port (toute collectivité territoriale ou groupement de collectivités territoriales) de bénéficier du versement du concours particulier (investissement et fonctionnement) créé au sein de la DGD au titre des ports maritimes de commerce et de pêche. Son montant est en progression sensible par rapport à 2007 (26,7 M€ contre 14,54 M€ en LFI 2007) puisque ce concours finance à compter de 2008 les dépenses de fonctionnement des ports transférés en application de la loi du 13 août 2004. - La DGD prend également en compte à compter du PLF 2008 les crédits relatifs à la DGD fluviale en faveur de la Guyane, due au titre des dépenses engagées par le département pour le transport scolaire par voie fluviale. Cette DGD est calculée sur la base des dépenses engagées par le département durant l'année précédant la publication de la loi n° 2007-224 du 21 février 2007 portant dispositions statutaires et institutionnelles relatives à l'outre-mer (soit 1,47M€). La dotation générale de décentralisation (AE et CP) progresse annuellement comme la DGF. Pour 2008, l’hypothèse de croissance de la DGF s’établit à + 2,08%.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 43 -->
 
 <!-- tableau id=p043-t303 pages=43 -->
 | Dotation globale de décentralisation | Titre 6 – catégorie 3 |
@@ -894,7 +859,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2008 Concours financiers aux régions Programme n° 121 45 -->
 
 ## PROGRAMME 121
 
@@ -910,7 +874,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours financiers aux régions Programme n° 121 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -923,7 +886,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 Parallèlement à l’effort effectué en vue de garantir leur autonomie financière et d’assurer le financement des nouveaux transferts de compétences autant que possible par l’affectation de ressources fiscales, l’effort financier de l’État en faveur des collectivités territoriales constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Une grande partie des crédits affectés aux collectivités territoriales obéissent à des règles de calcul et d’évolution qui constituent pour elles autant de garanties. C’est en particulier le cas des différentes dotations établies pour la compensation des compétences transférées, qu’il s’agisse, notamment, des différentes composantes de la dotation générale de décentralisation ou de la dotation régionale d’équipement scolaire (DRES). Pour ces dotations, l’État ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Par ailleurs, à compter de 2008, la DRES sera transformée en profondeur avec d'une part, la transformation de cette dotation en prélèvement sur recettes et d'autre part, la simplification des règles de calcul qui se traduit par la cristallisation de la part de chaque région au sein du montant global de la DRES. De ce fait, l’action 01 « Aide à l’équipement des régions », qui n’est composée que de cette seule dotation, disparaît.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 121 Concours financiers aux régions 47 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -948,7 +910,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours financiers aux régions Programme n° 121 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -973,7 +934,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 121 Concours financiers aux régions 49 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -998,7 +958,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours financiers aux régions Programme n° 121 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p050-t237 pages=50 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1014,7 +973,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 121 Concours financiers aux régions 51 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1028,7 +986,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours financiers aux régions Programme n° 121 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1039,14 +996,12 @@ Le ministère de l’intérieur, de l’outre-mer et des collectivités territor
 -la simplification des règles de calcul de ces deux dotations ; - la simplification des règles de gestion des crédits par la transformation des deux dotations en prélèvement sur recettes ; - la préservation des intérêts des collectivités territoriales par l’octroi d’une évolution positive de leur dotation qui soit garantie ; - une meilleure visibilité et une plus grande prévisibilité pour l’État et les collectivités territoriales dans la détermination des montants de crédits alloués.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 121 Concours financiers aux régions 53 -->
 
 En outre, compte tenu de l’évolution quasi-linéaire des dotations de chaque région, la réforme consiste à cristalliser la part de chaque région au sein du montant total de la dotation. Cette part est calculée à partir de la dotation versée par l’État en 2007. Cette méthode de répartition a été retenue afin d’éviter des transferts importants entre régions. En 2008, une dotation de base pour chaque collectivité territoriale sera arrêtée en appliquant au montant des crédits ouverts par la LFI (661,8M€) la part forfaitaire fixée selon les modalités décrites ci-dessus. A compter de 2009, cette dotation de base évoluera en appliquant le taux de croissance de formation brute de capital fixe des administrations publiques. RÉCAPITULATION DES ACTIONS
 
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours financiers aux régions Programme n° 121 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1055,7 +1010,6 @@ ACTION n° 02 : Dotation générale de décentralisation
 Cette action reprend une partie des dotations destinées à compenser les charges globales de fonctionnement des régions résultant d’un transfert, d’une création ou d’une extension de compétences. Conformément au principe de libre d’administration, elle constitue une dotation libre d’emploi. Si la quasi-totalité des crédits affectés aux régions pour la compensation financière des transferts de compétences ont été versés dans la DGF des régions en 2004, 5 % de la DGD “ générale ” restent versés en crédits budgétaires en vue de procéder aux ajustements de gestion nécessaires. L’ensemble de ces crédits concourt plus généralement à l’objectif de prévisibilité et de stabilité des budgets locaux. Activités concernées : opérations de la section “ fonctionnement ” des budgets régionaux. Finalité : compenser les charges globales de fonctionnement des régions résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 55 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1075,7 +1029,6 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 L’ensemble des effectifs et des crédits de titre 2 de la mission « relations avec les collectivités territoriales » est regroupés sur l’action 04 du programme « conduite et pilotage des politiques de l’intérieur » (programme 216) de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p056-t173 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1098,7 +1051,6 @@ L’ensemble des effectifs et des crédits de titre 2 de la mission « relations
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 57 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1128,7 +1080,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux régions, visant 
 -la DGD Corse qui correspond à une partie de la compensation des charges résultant des transferts de compétences inscrits dans la loi n°2002-92 du 22 janvier 2002 relative à la Corse (276,88 M€) ; - la DGD versée au STIF en compensation du transfert des charges exposées au titre des transports scolaires en Ile-de-France, par la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales (droit à compensation établi, en valeur 2004, à 114,019 M€ soit 126,59 M€ en 2008) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 -la prise en compte, pour les seules régions d’Outre-mer, de la compensation des transferts de compétences aux régions prévues par la loi précitée du 13 août 2004. En effet, la régionalisation en 2006 de l’assiette de TIPP, préalable à la modulation de cette taxe par les régions en 2007, ne permet plus d’attribuer une part de TIPP aux régions d’Outre-mer puisque celles-ci ne reçoivent pas de TIPP sur leur territoire (soit 36,8 M€ en 2008). La DGD prend en compte les mouvements financiers résultant de l’application de la loi n° 85-1098 du 11 octobre 1985 dont l’objet vise à mettre en œuvre le transfert des personnels lié aux transferts de compétences prévus par les lois relatives à la décentralisation opérée en 1983. La DGD tient également compte des crédits de DGD relatifs aux transferts de compétences intervenus dans le domaine de la culture, au profit des régions et de la collectivité territoriale de Corse. Depuis 1997, ces crédits étaient inscrits au budget du ministère de la culture et de la communication. La gestion était en revanche assurée par le ministère de l’intérieur, de l’outre-mer et des collectivités territoriales, ces crédits étant transférés en cours d’année. Ils sont désormais directement inscrits sur le programme 121 de la mission “ Relations avec les collectivités territoriales ” pour un montant de 12,389 M€ en 2008. La DGD progresse annuellement comme la DGF. Pour 2008, l’hypothèse de croissance de la DGF s’établit à + 2,08%. Ce dispositif constitue un transfert aux collectivités territoriales.
 
@@ -1141,7 +1092,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux régions, visant 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2008 Concours spécifiques et administration Programme n° 122 61 -->
 
 ## PROGRAMME 122
 
@@ -1161,7 +1111,6 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux régions, visant 
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Concours spécifiques et administration Programme n° 122 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1190,7 +1139,6 @@ Au-delà des dotations versées de manière régulière, l’État assume une mi
 - INDICATEUR 4.1 : Réponses aux pouvoirs publics (Parlement, Cour des comptes, préfectures…) - INDICATEUR 4.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute et du nombre moyen de mises en lignes par semaine
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 63 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1219,7 +1167,6 @@ Au-delà des dotations versées de manière régulière, l’État assume une mi
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Concours spécifiques et administration Programme n° 122 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1246,7 +1193,6 @@ Au-delà des dotations versées de manière régulière, l’État assume une mi
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 65 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1271,7 +1217,6 @@ Au-delà des dotations versées de manière régulière, l’État assume une mi
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Concours spécifiques et administration Programme n° 122 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
@@ -1305,7 +1250,6 @@ L’indication, au sein du titre 6, de montants correspondant à des transferts 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 122 Concours spécifiques et administration 67 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1329,7 +1273,6 @@ Action n°02 (1,08%)
 Action n°03 (93,66%)
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1342,7 +1285,6 @@ ACTION n° 02 : Administration des relations avec les collectivités territorial
 ACTION n° 03 : Dotation générale de décentralisation
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 122 Concours spécifiques et administration 69 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1375,7 +1317,6 @@ Compétente pour l’ensemble des questions de nature économique et financière
 Organisée autour de quatre bureaux, elle élabore les règles juridiques relatives au fonctionnement et aux compétences des institutions locales. A ce titre, elle assure notamment le secrétariat du conseil national des opérations funéraires (CNOF). Particulièrement investie dans la mise en œuvre de l’intercommunalité, la sous-direction CIL anime le réseau des préfectures sur le contrôle de légalité notamment dans le cadre du pôle interrégional de Lyon travaillant sous son autorité. Le projet de dématérialisation du contrôle de légalité se développe sous son contrôle. La sous-direction est par ailleurs investie dans le champ interministériel dès lors que les collectivités locales se trouvent concernées. Il en va de même pour le champ communautaire. Enfin, elle intervient dans les domaines de la coopération transfrontalière et de la coopération décentralisée.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Elle comprend :
 
@@ -1416,7 +1357,6 @@ Organisé autour du cabinet du directeur général, ce pôle regroupe les foncti
 - la garantie d’une gestion des dotations adaptée aux contraintes des collectivités locales. Activités concernées : activité normative, activité d’information, activité de gestion et de répartition des dotations. Objectif recherché : il s’agit de maximiser l’exactitude des montants de dotations notifiés aux collectivités locales, d’améliorer l’information à destination des collectivités locales et des citoyens, ainsi que la qualité du travail normatif. Les crédits de rémunération de la DGCL, inclus dans cette action jusqu’en 2007, sont transférés à compter de 2008 sur le programme « Conduite et pilotage des politiques de l’intérieur » qui rassemble l’ensemble des personnels de l’administration centrale du ministère.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 122 Concours spécifiques et administration 71 -->
 
 ## ACTION n° 03 Dotation générale de décentralisation
 
@@ -1433,7 +1373,6 @@ Cette action inclut les dotations destinées à compenser les charges globales d
 - les crédits du concours aérodromes visant à financer le transfert des 150 aérodromes civils appartenant à l’État, à toute collectivité territoriale ou groupement de collectivités territoriales, en application de l’article 28 de la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. Finalité : compensation des charges résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1467,7 +1406,6 @@ La qualité du travail normatif conduit par la DGCL dépend notamment de sa capa
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 122 Concours spécifiques et administration 73 -->
 
 Précisions méthodologiques : Cet indicateur est renseigné annuellement par élaboration de tableaux de suivi et de synthèse par la DGCL. La valeur cible de 6 mois doit être regardée comme une référence vers laquelle il convient de tendre et qui doit permettre d’identifier les difficultés éventuelles de la DGCL à produire dans des délais raisonnables les textes réglementaires dont elle a la charge. La valeur mentionnée, qui ne comprend ni les textes portant nomination ni les textes réglementaires auxquels la DGCL a participé sans en être pilote, doit être analysée en lien avec le nombre de textes réglementaires relevant de la responsabilité de la DGCL parus dans l’année. Les valeurs indiquées pour les années 2005 et 2006 correspondent uniquement aux délais relatifs aux décrets. A compter de 2007, elles incluent également les arrêtés. OBJECTIF n° 3 : Garantir une gestion des dotations adaptée aux contraintes des collectivités locales
 
@@ -1506,7 +1444,6 @@ Précisions méthodologiques : cet indicateur prend en compte les rectifications
 Précisions méthodologiques : Sources des données : cet indicateur est renseigné annuellement par la DGCL. Explications sur la construction de l’indicateur : pour les principaux critères de répartition utilisés, il indique le nombre de rectifications opérées en cours de gestion à la suite de la prise en compte erronée du critère.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## INDICATEUR 3.3 : Dates de communication des dotations
 
@@ -1539,7 +1476,6 @@ La qualité du droit passe également par son accessibilité et sa visibilité. 
 Précisions méthodologiques : Sources des données : mode de collecte des données de base : à partir du système automatisé “ portail et système d'informations ” (PSI). Cet indicateur est renseigné annuellement. A compter du 1er janvier 2007, sont inclues les réponses aux pouvoirs publics (principalement aux préfectures et aux sous-préfectures) élaborées par le Pôle interrégional d’appui au contrôle de légalité de Lyon.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 122 Concours spécifiques et administration 75 -->
 
 ## INDICATEUR 4.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute et du nombre moyen de mises en lignes par semaine
 
@@ -1556,7 +1492,6 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 Précisions méthodologiques : Sources des données : mode de collecte des données de base : à partir du logiciel Webtrend. Cet indicateur est renseigné mensuellement.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1591,7 +1526,6 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 A compter de 2008, l’ensemble des effectifs et des crédits de titre 2 de la mission « Relations avec les collectivités territoriales » est transféré sur l’action 04 du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 77 -->
 
 ## GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1619,7 +1553,6 @@ L’article 141 de la loi du 30 décembre 2005 portant loi de finances pour 2006
 -une première fraction dédiée aux projets de petite et moyenne importance (la gestion de cette première part sera déconcentrée au niveau régional) ; - une seconde fraction, plafonnée à 15 % du montant du concours particulier, qui sera mobilisable pour les projets structurant d’intérêt national ou régional d’ores et déjà lancés succédant ainsi aux bibliothèques municipales à vocations régionale ("BMVR"). Le ministre en charge des collectivités locales et le ministre en charge de la culture ont conjointement retenu le principe d’un subventionnement à hauteur de 35% sur cinq exercices budgétaires pour la construction et de 30% sur quatre exercices pour l’équipements a été retenu. C’est dans le cadre de cette seconde fraction que s’insère le financement de certaines opérations inscrites dans les contrats de plan Etat-Région 2007-2013 (CPER), à savoir des projets de construction de bibliothèques. Ont notamment été retenus les projets présentés pour les villes de Strasbourg et Clermont-Ferrand. Ainsi, en 2007, 2,12 millions d’euros ont été consacrés à la construction de la bibliothèque communautaire de port Austerlitz à Strasbourg. L’enveloppe affectée au financement des projets éligibles à ce dispositif au titre de l'exercice 2008 est estimé à ce stade à 11,14 millions d’euros. Ce montant sera précisé au cours de l’année 2008 par arrêté conjoint du ministre en charge de l’intérieur et du ministre de la culture.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p078-t170 pages=78 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1656,7 +1589,6 @@ non couverts par des paiements au 31/12/2006
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD faisant l’objet d’une consommation annuelle, ils n’induisent donc pas de besoins de crédits de paiement au-delà de 2008. Par ailleurs, il convient de souligner le caractère incomplet du présent échéancier, le programme 122 “ Concours spécifiques et administration ” portant les crédits de la réserve parlementaire, traditionnellement ouverts non au stade du PLF mais au cours de la discussion budgétaire au Parlement : les cases (1), (2) et (3) comprennent donc les crédits ouverts à ce titre au cours des années antérieures, alors que les cases relatives à l’exercice 2008 sont hors réserve parlementaire.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 79 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1690,7 +1622,6 @@ Les communes minières des bassins houillers bénéficient d'une aide au fonctio
 Des subventions exceptionnelles de fonctionnement peuvent être accordées par l'État aux communes en difficultés financières particulièrement graves à la suite de circonstances anormales. Ces aides attribuées sur arrêté conjoint des ministres de l'intérieur de l’outre-mer et des collectivités territoriales et du budget, des comptes publics et de la fonction publique ont vocation à favoriser la mise en place d'un plan de redressement et sont soumises à des conditions d'attribution prévues à l’article L. 2335-2 du code général des collectivités territoriales (CGCT). 12 communes ont bénéficié de cette aide en 2006 pour un montant total de 1 593 682 € en autorisation d’engagement et en crédits de paiement. Le montant des crédits pour 2008 est estimé à 1,5 millions d’euros en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## Reconstruction de ponts détruits par faits de guerre (0,4 M€ en CP)
 
@@ -1726,7 +1657,6 @@ L’action 01 du programme “ concours spécifiques et administration ” porte
 Jusqu’en 2007, par convention, l’action “ Administration des relations avec les collectivités territoriales ” du programme “ Concours spécifiques et administration “ portait l’ensemble des effectifs de la direction générale des collectivités locales, la gestion des trois premiers programmes (“ Concours financiers aux communes et aux groupements de communes ”, “ Concours financiers aux départements ”, “ Concours financiers aux régions ”) de la mission “ Relations avec les collectivités territoriales ” étant assurée par un nombre d’agents particulièrement restreint (moins de 3% des effectifs de la DGCL). A compter du 1er janvier 2008, l’ensemble des effectifs de la DGCL précédemment compris dans le programme “ Concours spécifiques et administration “ est transféré sur le programme “ Conduite et pilotage des politiques de l’intérieur “ de la mission “ Administration générale et territoriale de l’État “. Cette mesure technique vise à simplifier la gestion des effectifs et des crédits de personnel du ministère de l’intérieur, de l’outre-mer et des collectivités territoriales, l’expérience d’une année de gestion en mode LOLF ayant mis en lumière les difficultés induites par un éclatement trop marqué des effectifs entre des unités n’atteignant pas toujours la taille critique pour une gestion efficace de la ressource. Les consommations de crédits de personnel et de plafond d’emplois de la DGCL continueront à faire l’objet d’un suivi particulier, sur le programme “ Conduite et pilotage des politiques de l’intérieur “, grâce à la création d’articles d’exécution spécifiques.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 81 -->
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1769,7 +1699,6 @@ Les crédits de titre 3 de l’action “ Administration des relations avec les 
 - du conseil national des opérations funéraires. Par ailleurs, est rattaché par fonds de concours à la DGCL, le fonctionnement du comité des finances locales (CFL) et celui de la commission consultative sur l’évaluation des charges (CCEC), soit un budget de 95 000 € en 2008 (en augmentation en raison de l’organisation du renouvellement des membres du CFL par élection). 4. La direction générale des collectivités locales a notamment pour mission de diffuser de la documentation, des études et des statistiques portant sur les collectivités locales. La collection statistiques et finances locales, publiée par la DGCL, est composée de 13 titres. Dix présentent des analyses des budgets primitifs et des comptes administratifs des régions, départements, communes et de leurs groupements. Le guide budgétaire communal, départemental et régional actualisé à partir des dispositions de la loi de finances initiale la plus récente est publié en début d’année. Les autres publications viennent compléter l’information des élus locaux sur des thématiques ponctuelles ou des synthèses d’actualité. Ce programme est chiffré, pour 2008, à 233 700 € et recouvre l’ensemble des coûts de réalisation de ces publications (édition, tirage à plusieurs milliers d’exemplaires et frais de routage). Dépenses d’équipement (0,1 M€ en AE = CP)
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Pour le site de la direction générale des collectivités locales, hors pôle de Lyon, l’équipement courant des agents (travaux de rénovation des bureaux, matériels, bureautique, …) s’élève à 106 000 €, soit en moyenne environ 561 € par agent travaillant au quotidien pour la DGCL. Dépenses d’informatique (1,1 M€ en AE et 0,7 M€ en CP)
 
@@ -1794,7 +1723,6 @@ Pour le site de la direction générale des collectivités locales, hors pôle d
 - dépenses de matériels destinées à accroître la capacité d’accueil de la plate-forme (100 000 € en titre 3) ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 83 -->
 
 Est également prévue l’élaboration d’un module expert de contrôle budgétaire. Ce projet, installé à terme dans les préfectures, sera opérationnel en 2010. Il s’agit tout d’abord de capitaliser sur les expériences de transmission dématérialisée des documents nécessaires au contrôle de légalité (projet ACTES) et aux relations entre ordonnateurs et comptables (programme HELIOS). Avec ce module, les documents budgétaires des collectivités locales pourront être transmis simultanément au comptable (système HELIOS) et sous le même format aux agents en charge du contrôle budgétaire dans les préfectures (système ACTES). Le module expert vise, à partir d’un site de stockage (infocentre) des documents budgétaires, à analyser systématiquement et en masse, à partir d’un système de ratios et d’écarts-type d’une année sur l’autre, les grands agrégats et postes d’équilibre des budgets locaux. Ce contrôle, pratiqué automatiquement sur requête, permettra aux agents des préfectures et sous-préfectures de se concentrer sur les budgets repérés par ailleurs avec des difficultés et qui réclament une approche individualisée. Le marché, qui comprend la réalisation de l’application informatique (infocentre, modules de requête et expert), devrait être notifié à l’automne 2007 pour une mise en œuvre opérationnelle en 2010. En 2008, 250 000 € de crédits de titre 5 sont prévus en AE et 170 000 € en CP au titre du second lot du marché. 4. Le ministère de l’intérieur, de l’outre-mer et des collectivités territoriales est responsable de près de 45 milliards d’euros versés par prélèvement sur recettes (essentiellement DGF dans toutes ses composantes mais aussi amendes de police, dotation élu local, dotation spéciale instituteurs, etc…) dont la répartition est enserrée dans des délais très contraints et obéit à des règles complexes. 40 000 collectivités bénéficient de ces dotations. Le recensement des données ainsi qu’une partie des calculs s’appuient sur le système “ Colbert ”. Les applications “ Colbert ” et “ Colbert 2 départemental ”, applications informatiques essentielles de la DGCL, mises en œuvre dès 1994, permettent d’assurer la répartition annuelle des dotations de l’État aux collectivités locales et de réaliser l’ensemble des études sur la fiscalité ou les finances locales. 120 000 € sont prévus en AE et en CP sur le titre 3 pour l’acquisition de licences et des dépenses de maintenance. Le projet "Colbert 2 départemental" vise à assurer une plus grande fiabilité des échanges de données entre les préfectures et la DGCL grâce à un système garantissant l'absence de ruptures dans la chaîne informatique. Il permet également d’assurer la mise à disposition des préfectures, sous un format dématérialisé, de toutes les données utilisées pour la répartition de la DGF. Lancée en mai 2005, la réalisation de Colbert 2 départemental est en phase de finalisation. S’agissant de la collecte des données nécessaires à la répartition de la DGF, Colbert départemental est désormais opérationnel. S’agissant de la notification et de la liquidation des dotations, 10 préfectures-pilotes vont utiliser la nouvelle application dès fin 2007, avant une généralisation à l’ensemble du territoire fin 2008, début 2009. Colbert départemental permettra alors aux préfectures de disposer d’un infocentre, contenant les données nécessaires à la répartition des dotations pour les collectivités de leur département. En prévision du lancement en 2008 d’un marché d’évolutions fonctionnelles, 450 000 € sont provisionnés en AE et 50 000 € en CP, en titre 5.
 
@@ -1809,7 +1737,6 @@ Est également prévue l’élaboration d’un module expert de contrôle budgé
 Les crédits d’investissement de l’action sont destinés à couvrir des dépenses informatiques. Ils sont présentés ci-dessus avec les crédits de fonctionnement, en raison du caractère mixte des dépenses à réaliser sur chaque projet.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p084-t151 pages=84 -->
 - **Titre** : ACTION n° 03 : Dotation générale de décentralisation
@@ -1841,7 +1768,6 @@ Ce concours vise à financer le transfert de l’organisation et du financement 
 Inscrits jusqu’en 2006 sur le programme 120 (“ concours financiers aux départements ”), les crédits du concours ports visaient à financer le transfert des ports maritimes de commerce et de pêche, à l’exception des ports autonomes, transférés, le 1er janvier 1984, aux départements. A ce titre, les départements concernés bénéficiaient d’une compensation financière de ce transfert au travers d’un concours particulier identifié au sein de la DGD (9M€ en valeur 2008). Depuis 2007, ce concours vise également à financer le transfert des ports à toute collectivité territoriale ou groupement de collectivités territoriales désigné par le représentant de l’État dans la région, en application de l’article 30 de la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. Dans ce contexte, les crédits de ce concours ont été inscrits sur le programme 122 puisqu’ils sont versés non à un seul niveau de collectivités mais aux collectivités ou groupements de collectivités territoriales bénéficiaires du transfert d’un port. En 2007, ont été inscrits sur ce programme une compensation financière provisionnelle de ce transfert correspondant uniquement au transfert des dépenses  d’investissement (5,66 M€), la compensation provisionnelle des dépenses de fonctionnement étant versée directement, sous forme de crédits budgétaires, par le ministère en charge des ports aux collectivités territoriales, ou groupements bénéficiaires du transfert de ports. A partir de 2008, un montant de 26,75 M€ est inscrit sur le programme 122 ; il correspond d’une part aux crédits dus par l’État en contrepartie du transfert des ports maritimes de commerce et de pêche depuis 1984, indexés chaque année comme la DGF, dont la répartition a été réformée par l’article 153 de la loi de finances rectificatives pour 2006. Il intègre d’autre part le montant définitif, fixé par arrêté en date du 2 mai 2007, du droit à compensation des dépenses d’investissement et de fonctionnement des 18 nouveaux ports transférés, indexés chaque année comme la DGF (soit 1 959 855 € en valeur 2005 pour les ports transférés en 2006 et 14 874 338 € en valeur 2006 pour les ports transférés en 2007).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 85 -->
 
 ## DGD - Le concours particulier en faveur des aérodromes (2,4 M€ en AE = CP)
 
@@ -1852,7 +1778,6 @@ A compter de 2008, sont inscrits sur l’action 03 du programme 122, les crédit
 Depuis 1997, les crédits du concours particulier étaient inscrits au budget du ministère de la culture et de la communication. La gestion de ces crédits était en revanche assurée par le ministère de l’intérieur, de l’outre-mer et des collectivités territoriales, ces crédits étant transférés en cours d’année. Or, dans le cadre de la LOLF la procédure du décret de transfert doit rester exceptionnelle et ne peut être renouvelée chaque année. Les crédits de ce concours particulier, pour un montant total de 78 780 694 € en 2007, ont donc été inscrits à compter de la loi de finances pour 2007 directement sur le programme 122 de la mission “ Relations avec les collectivités territoriales ”. Ces crédits regroupent les crédits du concours particulier de la DGD pour les bibliothèques municipales et départementales de prêt, réformés en 2006, en application de l’article 141 de la loi n°2005-1719 du 30 décembre 2005 portant loi de finances pour 2006. Cet article prévoit la création d’un concours particulier unique, regroupant dans une seule enveloppe toutes les aides à l’investissement destinées aux bibliothèques municipales et départementales de prêt.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1907,7 +1832,6 @@ DE L’INTÉRIEUR
 DE L’INTÉRIEUR
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2008 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 87 -->
 
 <!-- tableau id=p087-t171 pages=87 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1951,21 +1875,18 @@ Le ministère de l’intérieur, de l’outre-mer et des collectivités territor
 A la marge, l’action “ Commandement, ressources humaines et logistique ” du programme “ Police nationale ” exerce des fonctions de soutien pour l’ensemble du ministère, en matière d’action sociale. Le programme “Concours spécifiques et administration ” en bénéficie pour la part qui lui revient.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2008 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 89 -->
 
 ## ANNEXE 1
 
 ## OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE
 
 Parallèlement à l’effort effectué par l’État en vue de garantir l’autonomie financière et le financement des nouveaux transferts de compétences aux collectivités locales (par l’affectation autant que possible de ressources fiscales), l’effort consacré par l’État aux collectivités territoriales sous forme de prélèvements sur recettes constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Les concours financiers de l'État s'élèvent en 2007 à près de 69,7 milliards d'euros, dont les trois quarts sont gérés par le ministère de l'intérieur, de l’outre-mer et des collectivités territoriales. La majeure partie de ces dotations (près de 49,368 Mds €, soit 71%) est constituée de prélèvements sur recettes au profit des collectivités locales. La loi organique relative aux lois de finances ne fait pas l’obligation de leur fixer des objectifs et indicateurs dans des conditions identiques à celles qui s’appliquent aux crédits budgétaires. Pour autant, au vu des montants en jeu, sont joints aux projets annuels de performances de la mission “ relations avec les collectivités territoriales ” les objectifs et indicateurs associés aux prélèvements sur recettes.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2008 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 91 -->
 
 # CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES
 
@@ -1992,7 +1913,6 @@ Il s’agit, parallèlement à l’achèvement de la couverture du territoire pa
 Précisions méthodologiques : Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration d’un établissement public de coopération intercommunale (EPCI) à travers le rapport entre la fiscalité qu’il lève et la totalité de la fiscalité levée sur son territoire par les communes et leurs groupements. Compris entre 0 et 1, il constitue un indicateur de la part des compétences exercées au niveau du groupement et permet de mesurer l’intégration réelle des EPCI ; plus il tend vers 1, plus l’EPCI est intégré. C’est à ce titre un paramètre essentiel du calcul de la dotation d’intercommunalité des EPCI puisqu’il intervient à la fois dans leur dotation de base et dans leur dotation de péréquation. Après une forte baisse des CIF moyens des communautés de communes à TPU et des CA en 2006 due à l’impact de la loi de finances pour 2005 qui a prévu de prendre en compte 100% des dépenses de transferts dans le calcul du CIF en 2006 (contre seulement 70% prévu pour 2006 avant la réforme), l’intégration des différentes catégories d’EPCI progresse ces dernières années de manière continue, mais moins soutenue qu’on ne le prévoyait. Cette évolution, moins rapide que prévue, s’explique par un niveau d’intégration déjà élevé des groupements les plus anciens. Dans le PAP 2007, il était aussi prévu que les CIF moyens des communautés d’agglomérations (CA), des communautés de communes (CC) à taxe professionnelle unique (TPU) et des CC à fiscalité additionnelle, s’établiraient respectivement à 0,30, 0,29 et 0,31. La cible a été atteinte pour le CIF moyen des CC à taxe professionnelle unique qui s’est bien établi à 0,29 tandis que le CIF moyen constaté en 2007 s’est établi en réalité à 0,29 et à 0,30 pour les CC à fiscalité additionnelle.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2008 -->
 
 ## INDICATEUR 1.2 : Rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI
 
@@ -2024,7 +1944,6 @@ Précisions méthodologiques : cet indicateur est renseigné annuellement. En 20
 L’objectif de péréquation des ressources financières des collectivités locales sous-tend de nombreuses dispositions relatives aux dotations de l’État et à la fiscalité locale, dont les mécanismes visent à aider les collectivités considérées comme défavorisées compte tenu de leur niveau de ressources et de charges. La révision constitutionnelle du 28 mars 2003 consacre la péréquation comme une exigence constitutionnelle, en disposant que “ la loi prévoit des dispositifs de péréquation destinés à favoriser l’égalité entre les collectivités territoriales ”. La péréquation communale est plus particulièrement organisée autour d’une dotation nationale de péréquation (DNP) permettant de comparer toutes les communes entre elles quel que soit leur caractère, urbain ou rural, et deux composantes visant à comparer les communes au sein de groupes homogènes, la dotation de solidarité urbaine (DSU) et la dotation de solidarité rurale (DSR). L’intercommunalité supposant la mutualisation des charges et des moyens, la dotation d’intercommunalité concourt, elle aussi, à la péréquation entre communes. Enfin, le Fonds de solidarité des communes de la région Ile-de-France (FSRIF) est spécifique à cette région. Au-delà de ces dotations de péréquation, il apparaît que quasiment tous les concours financiers (hors compensations fiscales) concourent à cet objectif et comportent des mécanismes prévus en conséquence.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2008 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 93 -->
 
 Pour illustrer cet objectif, deux indicateurs ont été retenus :
 
@@ -2057,7 +1976,6 @@ Précisions méthodologiques : L’indicateur traduit l’effort spécifique fou
 Précisions méthodologiques : La méthodologie appliquée est celle retenue par le Commissariat Général du Plan (CGP) en 2001 dans ses études relatives à la péréquation. Il s'agit de mesurer le taux de correction, grâce aux dotations de l'État, des inégalités de ressources des collectivités corrigées en fonction de leurs charges. Le taux de correction global des inégalités sera complété par une mesure de l'efficacité de chaque dotation et de sa contribution à la réduction des écarts entre collectivités. Une actualisation de cette étude sur une base quinquennale permettrait d’apprécier avec le recul nécessaire l’efficacité des politiques conduites. Une convention d’acquisition du modèle économétrique et d’actualisation des enquêtes antérieures a été signée en novembre 2006 avec le CNRS et les professeurs Gilbert et Guengant. Les premiers résultats ne sont pas encore connus au moment de l’élaboration du présent PAP. Le taux de correction global des inégalités s’établissait à 40% en 2001. Dans l’attente de la nouvelle étude des professeurs Gilbert et Guengant, et faute d’autres expertises, il a été décidé de tabler en 2006, sur le maintien du niveau de correction global des inégalités constatées en 2001. En effet, la DGF a connu depuis 2001 de nombreuses réformes (neutralisation des contingents communaux d’aide sociale, intégration de la compensation part « salaires ») dont l’impact sur le taux de correction des inégalités est difficile à ce stade à apprécier en dépit du renforcement de la péréquation opérée par ailleurs.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2008 -->
 
 # CONCOURS FINANCIERS AUX DÉPARTEMENTS
 
@@ -2090,12 +2008,10 @@ Précisions méthodologiques : L’indicateur traduit l’effort spécifique fou
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2008 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 95 -->
 
 Précisions méthodologiques : La méthodologie appliquée est celle retenue par le Commissariat Général du Plan (CGP) en 2001 dans ses études relatives à la péréquation. Il s'agit de mesurer le taux de correction, grâce aux dotations de l'État, des inégalités de ressources des collectivités corrigées en fonction de leurs charges. Le taux de correction global des inégalités sera complété par une mesure de l'efficacité de chaque dotation et de sa contribution à la réduction des écarts entre collectivités. Une actualisation de cette étude sur une base quinquennale permettrait d’apprécier avec le recul nécessaire l’efficacité des politiques conduites. Une convention d’acquisition du modèle économétrique et d’actualisation des enquêtes antérieures a été signée en novembre 2006 avec le CNRS et les professeurs Gilbert et Guengant. Les premiers résultats ne sont pas encore connus au moment de l’élaboration du présent PAP. Le taux de correction global des inégalités s’établissait à 51% en 2001. Dans l’attente de la nouvelle étude des professeurs Gilbert et Guengant, et faute de d’autres expertises, il a été décidé de tabler en 2006, sur le maintien du niveau de correction global des inégalités constatées en 2001. En effet, la DGF a connu depuis 2001 de nombreuses réformes (neutralisation des contingents communaux d’aide sociale, intégration de la DGD, intégration de la compensation part-salaires) dont l’impact sur le taux de correction des inégalités est difficile à ce stade à apprécier en dépit du renforcement de la péréquation opérée par ailleurs.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2008 -->
 
 # CONCOURS FINANCIERS AUX RÉGIONS
 
@@ -2132,14 +2048,12 @@ Précisions méthodologiques : L’indicateur traduit l’effort spécifique fou
 Précisions méthodologiques : La méthodologie appliquée est celle retenue par le Commissariat Général du Plan (CGP) en 2001 dans ses études relatives à la péréquation. Il s'agit de mesurer le taux de correction, grâce aux dotations de l'État, des inégalités de ressources des collectivités corrigées en fonction de leurs charges. Le taux de correction global des inégalités sera complété par une mesure de l'efficacité de chaque dotation et de sa contribution à la réduction des écarts entre collectivités. Une actualisation de cette étude sur une base quinquennale permettrait d’apprécier avec le recul nécessaire l’efficacité des politiques conduites. Une convention d’acquisition du modèle économétrique et d’actualisation des enquêtes antérieures a été signée en novembre 2006 avec le CNRS et les professeurs Gilbert et Guengant. Les premiers résultats ne sont pas encore connus au moment de l’élaboration du présent PAP. Le taux de correction global des inégalités s’établissait à 54% en 2001. Dans l’attente de la nouvelle étude des professeurs Gilbert et Guengant, et faute de disposer d’autres expertises, il a été décidé de tabler en 2006, sur le maintien du niveau de correction global des inégalités constatées en 2001. En effet, les dotations allouées par l’État aux régions ont connu depuis 2001 de nombreuses réformes (création de la DGF, intégration de la DGD dans la DGF, intégration de la compensation « part salaires ») dont l’impact sur le taux de correction des inégalités est difficile à ce stade à apprécier en dépit du renforcement de la péréquation opérée par ailleurs.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2008 Collectivités locales et collectivité territoriale de Corse Annexe 2 99 -->
 
 ## Annexe 2
 
 ## COLLECTIVITÉS LOCALES ET COLLECTIVITÉ TERRITORIALE DE CORSE
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLF 2008 -->
 
 ## DÉPENSES INCOMBANT ANTÉRIEUREMENT AUX COLLECTIVITÉS LOCALES ET PRISES EN CHARGE PAR L’ÉTAT SOUS FORME D’AJUSTEMENT DE LA DOTATION GÉNÉRALE DE DÉCENTRALISATION (DGD)
 
@@ -2173,7 +2087,6 @@ Ce tableau retrace des mouvements impactant les relations financières entre l'�
 -soit le département continue à exercer les responsabilités qu'il assumait précédemment à l'égard des ex-écoles normales et de leurs écoles annexes ; - soit l'État bénéficie de cette mise à disposition car le département renonce à cette responsabilité. Le règlement du partage des biens des IUFM est intervenu par mouvements successifs entre 1992 et 2007. Ce transfert de biens d'un département vers l'État, dénommé usuellement recentralisation des IUFM, se traduit par l'application d'une réfaction sur la DGD du département, calculée à partir des dépenses de fonctionnement et d'investissement dédiées à l'IUFM, et un abondement à due concurrence du budget du MENESR. Les montants diffèrent donc d'une année sur l'autre en fonction des décisions de Conseil généraux de renoncer à exercer les responsabilités qu'ils assumaient à l'égard de ces instituts de formations. Ce tableau vise également à préciser les dépenses incombant précédemment aux collectivités territoriales et prise en charge désormais par l'État dans le cadre de l'application de la loi n°85-1098 du 11 octobre 1985 relative aux transferts de personnels. Ces dépenses varient chaque année en fonction des décisions individuelles des agents sachant que de moins en moins d'agents sont concernés par ces dispositifs. Pour ce qui est de l’année 2007, le ministère en charge de l’équipement et le ministère en charge des personnels des DDASS ont transmis trop tardivement les données requises pour qu’elles puissent être intégrées à la LFI 2007. Pour le PLF 2008, les montants transférés ne sont pas encore connus et devraient être intégrés par amendement au projet de loi de finances.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLF 2008 -->
 
 ## EFFORT FINANCIER DE L’ÉTAT EN FAVEUR DES COLLECTIVITÉS LOCALES
 
@@ -2227,7 +2140,6 @@ Ce tableau retrace des mouvements impactant les relations financières entre l'�
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2008 Collectivités locales et collectivité territoriale de Corse Annexe 2 103 -->
 
 <!-- tableau id=p103-t169 pages=103 -->
 - **Titre** : Crédits de paiement (en milliers d’euros)
@@ -2247,7 +2159,6 @@ Ce tableau retrace des mouvements impactant les relations financières entre l'�
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLF 2008 -->
 
 ## RESSOURCES SPÉCIFIQUES ATTRIBUÉES À LA COLLECTIVITÉ TERRITORIALE DE CORSE
 
@@ -2274,7 +2185,6 @@ Ce tableau retrace des mouvements impactant les relations financières entre l'�
 [^1]: 1 En application de l’article L4425-1 4° du Code général des collectivités territoriales (CGCT), la collectivité territoriale de Corse (CTC) bénéficie d’une fraction prélevée sur le produit de la taxe intérieur sur les produits pétroliers mis à la consommation en Corse (TIPP). L’article 29-III de la loi du 21 décembre 2006 de finances pour 2007 a porté de 18% à 26% le montant de TIPP prélevé au profit de la CTC, montant estimé à 37,9 millions € au titre de 2007. L’article 5 de la loi du 27 décembre 1994 portant statut fiscal de la Corse a également institué un prélèvement sur les recettes de l’État égal à 1,5 % du produit de la TIPP mis à la consommation en Corse pour chacun des deux départements de Corse. Le prélèvement total (départements et CTC) effectué sur la TIPP Corse au titre de 2007 s’élève ainsi à 42,25 millions € (cf. tableau « effort financier de l’État en faveur des collectivités territoriales »)
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2008 Collectivités locales et collectivité territoriale de Corse Annexe 2 105 -->
 
 ## PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS
 
@@ -2321,15 +2231,12 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLF 2008 -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2008 Collectivités locales et collectivité territoriale de Corse Annexe 2 105 -->
 
 [^2]: 2 Pour mémoire, la taxe différentielle sur les véhicules à moteur, communément dénommée « vignette », a été transférée aux départements à compter du 1er janvier 1984 (loi de finances pour 1984). Cette recette a néanmoins été supprimée par l’article 14-II de la loi de finances pour 2006. La perte de ressource fiscale consécutive à cette suppression a été compensée par une inscription de DGD au profit de la collectivité territoriale de Corse et par un transfert de taxe sur les conventions d’assurance (TSCA) au profit des départements. 3 Source : DGCL et Préfectures. Le montant de la taxe perçu au titre de 2006 reste prévisionnel car les données relatives à 8 régions ne sont pas définitives.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2008 Collectivités locales et collectivité territoriale de Corse Annexe 2 107 -->
 
 <!-- tableau id=p107-t186 pages=107 -->
 - **Titre** : TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE, AU TITRE DE L’ANNÉE 2006 4
@@ -2432,7 +2339,6 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 [^4]: 4 Source : DGCL et DGI.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLF 2008 -->
 
 <!-- tableau id=p108-t113 pages=108 -->
 | Département | Rendement effectif | Département | Rendement effectif |
@@ -2451,7 +2357,6 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2008 Collectivités locales et collectivité territoriale de Corse Annexe 2 109 -->
 
 <!-- tableau id=p109-t182 pages=109 -->
 - **Titre** : TABLEAU 3 MONTANT PRÉVISIONNEL POUR 2007 DU PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS LOCALES

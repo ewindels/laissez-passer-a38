@@ -53,7 +53,6 @@ errata: []
 1 Le montant de 822 M€ d’exonération de dépenses fiscales et sociales n’est pas exhaustif : il n’intègre pas les exonérations d’IR, de droit de mutation, de droits de succession, de prélèvements sociaux et d’ISF. En revanche, il tient compte de 147 M€ d’exonération de prélèvements sociaux sur la retraite du combattant et les rentes mutualistes.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 3 -->
 
 ## Synthèse
 
@@ -74,7 +73,6 @@ Pour le programme 158, en 2014, le niveau des crédits inscrits en LFI a été r
 La gestion des programmes 167 et 169 appelle peu de remarques et les enveloppes budgétaires ont été respectées. Si les deux programmes subissent quelques mesures de régulation, ils ne bénéficient pas d’ouverture de crédits supplémentaires en gestion. Le montant des dotations budgétaires est déterminé de façon satisfaisante, ce que confirment les taux de consommation des crédits.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Pour le programme 169, les besoins nouveaux liés aux actions en faveur des rapatriés ont été pris en charge par le ministère de la défense, conformément aux prévisions. S’agissant des dépenses de la dette viagère, notamment les PMI, la poursuite de la baisse démographique des ayants droit a permis de dégager quelques marges de manœuvres qui ont couvert une partie de la contribution du ministère aux financement de dépenses interministérielles urgentes non prévues en LFI, dans le cadre du décret d’avance et des économies nouvelles demandées dans le collectif budgétaire du mois d’août. Elles ont également couvert la surconsommation de crédits concernant la retraite du combattant. Comme l’année dernière, le ministère a eu recours à son avoir sur le CAS « pensions » sans que cette donnée financière figure dans les documents de prévision budgétaire.
 
@@ -91,7 +89,6 @@ L’exécution des programmes 158, 167 et 169 s’est faite dans le respect des 
 Pour l’ensemble des programmes, les dispositifs de performance sont reconduits pour 2014. Ils sont partiellement dissociés des travaux de budgétisation et n’appellent pas de commentaire particulier. En revanche, alors que la prévision du délai moyen de traitement d’un dossier de PMI est fixée à 350 jours depuis 2013, il atteint, au 31 décembre 2014, 645 jours,  dont 257 jours tant imputables à l’administration, selon le ministère de la défense.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 5 -->
 
 ##### Soutenabilité budgétaire
 
@@ -116,7 +113,6 @@ Ce transfert est confirmé par le ministère pour 2015.
 [^2]: 2 Les rappels des constatations faites à l’occasion du contrôle de l’exercice 2013 sont également en italique dans les quatre paragraphes suivants.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### 3 - Les dépenses fiscales
 
@@ -137,7 +133,6 @@ Selon la DSAF, il n’est pas possible de faire évoluer le dispositif de mesure
 Les rentes versées en application du décret n°2000-657 du 13 juillet 2000 et du décret n°2004-751 du 27 juillet 2004 connaissent une revalorisation annuelle de 2,5 % depuis 2009. Ce taux ne correspond pas à l’évolution de l’évolution du PIB et, dans le contexte actuel, doit être considéré comme très favorable. Il serait souhaitable que les documents budgétaires fassent figurer la justification d’un tel taux.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 7 -->
 
 Les documents budgétaires de 2014 ne faisant pas apparaître la justification du taux de 2,5 %, la recommandation est reconduite.
 
@@ -162,7 +157,6 @@ La Cour recommande que :
 - le CBCM tienne compte de la trésorerie du CAS « pensions » pour majorer toute mise en réserve complémentaire et, si nécessaire, pour envisager des annulations de crédits en cours de gestion.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### 2 - Les dépenses fiscales
 
@@ -189,12 +183,10 @@ La Cour recommande de :
 Les rentes versées en application des décrets n°2000-657 du 13 juillet 2000 et n°2004-751 du 27 juillet 2004 connaissent une revalorisation annuelle de 2,5 % depuis 2009. Ce taux ne correspond pas à l’évolution du PIB et, dans le contexte actuel, doit être considéré comme très favorable. Pour 2014, il a entrainé une dépense de 2 M€.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 9 -->
 
 La Cour recommande que les documents budgétaires fassent figurer la justification d’un tel taux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -221,7 +213,6 @@ La Cour recommande que les documents budgétaires fassent figurer la justificati
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 11 -->
 
 ## Introduction
 
@@ -240,7 +231,6 @@ Il est destiné à financer trois dispositifs d’indemnisation mis en place par
 3 Novembre 2011.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - le décret n°99-778 du 10 septembre 1999 instituant une commission pour l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’occupation (7,75 M€ de CP en 2014). Ce dispositif, préconisé par le rapport de la « mission Mattéoli » de 1999, conduit à indemniser les victimes de spoliations ou leurs ayants droit, sur la base d’une estimation du préjudice subi ;
 
@@ -259,7 +249,6 @@ Les décisions accordant les mesures de réparation financière sont prises par 
 Il recouvre les politiques concourant à l’esprit de défense et à la relation entre la nation et les forces armées. Il s’articule autour de deux grands domaines que sont l’organisation de la « journée défense et citoyenneté » (JDC) destinée à sensibiliser les jeunes aux nouveaux enjeux de défense et de sécurité, et la mise en œuvre d’une politique de mémoire particulièrement forte en 2014 dans le contexte de la commémoration du 70ème anniversaire de la libération du territoire national.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 13 -->
 
 ##### Le programme 169
 
@@ -280,7 +269,6 @@ b) Programmes 167 et 169
 Les crédits inscrits en LFI 2014 s'élèvent à 2 860,7 M€ en AE et à 2 864,7 M€ en CP. La LFI du programme 169 intègre les crédits (17,8 M€) de l’action en faveur des rapatriés, transférés par le programme 177 relevant du Premier ministre.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les mouvements intervenus en gestion de nature législative et réglementaire ont réduit la ressource ouverte en LFI de 27,7 M€ en AE et de 9,7 M€ en CP et les crédits disponibles pour 2014 sont de 2 833 M€ en AE et 2 855 M€ en CP parce ce que :
 
@@ -311,7 +299,6 @@ b) Le programme 167
 Les dépenses de fonctionnement prévues correspondent au coût estimé de l’organisation de la JDC (783 266 jeunes), et aux dépenses relatives à la politique de mémoire, qui comprennent :
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 15 -->
 
 - les actions commémoratives : organisation des cérémonies inscrites au calendrier commémoratif national et mise en place de saisons mémorielles autour des grands anniversaires événementiels ;
 
@@ -340,7 +327,6 @@ Les hypothèses de budgétisation ont été réalisées à partir d’un nombre 
 4 Le coût moyen par recommandation émise par la CIVS, calculé sur l’ensemble des indemnités allouées en quatorze années de campagne, varie selon la
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### La sous-action 01 « indemnisation des orphelins de victimes de persécutions antisémites »
 
@@ -361,7 +347,6 @@ De manière plus générale, les nouveaux dossiers pris en compte dans la constr
 nature des indemnités accordées chaque année, tant à la hausse (patrimoines importants), qu’à la baisse (levée de parts réservées). Sa représentativité se heurte à la très grande diversité des patrimoines spoliés et aux fortes  disparités entre les indemnités accordées.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 17 -->
 
 compte de la revalorisation de 2,5 % des rentes qui a lieu chaque année, depuis le 1er janvier 2009. Le taux de revalorisation retenu découle de l’application de la réglementation qui n’est pas reliée aux indicateurs économiques. Pour 2014, il a entraîné une dépense supplémentaire de 2 M€. Il est particulièrement élevé au regard de l’évolution du PIB. La DSAF partage ce constat et propose de faire figurer systématiquement la référence des décrets n°2000-657 du 13 juillet 2000 et n°2004-751 du 27 juillet 2004 afin d’éclairer le Parlement sur les modalités de revalorisation de la rente.
 
@@ -386,7 +371,6 @@ Le montant de la retraite du combattant est évalué sur la base :
 - de la valeur du point PMI.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### C - La gestion des crédits en cours d’exercice
 
@@ -417,7 +401,6 @@ Une autre décision du 19 novembre 2014 a diminué la réserve du titre 2 (de la
 Sur le titre 2, seul un excédent de crédits CAS « pensions » a été maintenu gelé. Les crédits ont été annulés dans le cadre d’un décret de régularisation n°2015-39 du 19 janvier 2015.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 19 -->
 
 Sur les autres titres de la mission, le décret d’avance a annulé le reliquat des crédits maintenus gelés :
 
@@ -444,7 +427,6 @@ Comme lors des exercices précédents, les dépenses obligatoires à fin 2014 co
 5 Il s’agit d’annulations de crédits au titre de la participation à la solidarité interministérielle afin de pallier les surcoûts des opérations extérieures supportées par le programme 178 « préparation et emploi de forces ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 est une dépense obligatoire au sens de l’article 95 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
@@ -463,7 +445,6 @@ Les rentes des orphelins sont revalorisées annuellement de 2,5% ; cet indice qu
 Concernant les programmes 167 et 169, globalement, la prévision budgétaire a été bien réalisée et est cohérente avec l’exécution. Les deux programmes ne font pas l’objet de mesures de régulation d’importance ni d’ouverture de crédits supplémentaires en gestion grâce aux redéploiements de crédits au sein du titre 6. La présentation du programme 169 montre l’importance des transferts financiers réalisés au profit de la population des anciens combattants et des invalides de guerre. La masse des sommes en jeu implique la justification de fond de ces dispositifs.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 21 -->
 
 Enfin, à l’avenir, le CBCM devra envisager de tenir compte de la trésorerie du CAS « pensions » pour majorer toute mise en réserve complémentaire et pour estimer toute annulation de crédits.
 
@@ -492,7 +473,6 @@ Concernant la masse salariale, les dépenses de titre 2 sont supérieures de 0,3
 A compter du 1er janvier 2015, les crédits de personnel et les effectifs associés du programme 167 rejoignent l’ensemble des crédits de personnel et effectifs du ministère de la défense, désormais regroupés au sein du programme 212 « soutien de la politique de la défense ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - Les autres dépenses de fonctionnement
 
@@ -513,7 +493,6 @@ Les prévisions d’indemnisation des victimes de spoliations (10,7 M€) ont é
 Les prévisions d’indemnisation des orphelins ont été revues à la hausse par rapport au PAP 2014 et à la ressource disponible. Concernant l’indemnisation des orphelins de victimes de persécutions antisémites, elles ont été estimées supérieures de 10,15 % aux crédits disponibles hors réserve. Concernant l’indemnisation des orphelins de victimes d’actes de barbarie durant la Seconde guerre mondiale, elles ont été estimées supérieures de 9,82 %. Elles prévoyaient donc un défaut de financement des indemnisations des orphelins.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 23 -->
 
 L’exécution s’est révélée être inférieure aux prévisions (-2,21 % pour les indemnisations aux orphelins de victimes de persécutions antisémites et -7,79 % pour les indemnisations aux orphelins de victimes d’actes de barbarie durant la Seconde guerre mondiale) mais supérieure aux crédits disponibles (+7,71 % pour les indemnisations aux orphelins de victimes de persécutions antisémites et +1,26 % pour les indemnisations aux orphelins de victimes d’actes de barbarie durant la Seconde guerre mondiale). Des redéploiements de crédits des indemnisations des victimes de spoliations ont donc dû être réalisés pour couvrir les consommations réelles.
 
@@ -528,7 +507,6 @@ crédits
 Le nombre d’entrées dans les dispositifs d’indemnisation des orphelins et de dossiers traités par la CIVS au profit des victimes de spoliations ne cesse de baisser. Il faut donc signaler un ralentissement global des nouveaux ayants droit même si les dispositifs continuent de porter leurs effets.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 2 - Le programme 169
 
@@ -563,7 +541,6 @@ Les dépenses de titre 6 du programme 169 ont été estimées à 2 373 M€ en A
 Les CP consommés en titre 6 en fin d’exercice sont de 2 660,3 M€ soit 97,3 % des CP du programme 169. L’essentiel des dépenses vient des PMI (51,6 %), de la retraite du combattant (31 %), et des rentes mutualistes (9,4 %).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 25 -->
 
 ###### Les PMIVG
 
@@ -591,7 +568,6 @@ A l’avenir, il est impératif que les prévisions soient plus fiables. Ce cons
 6 Il s’agit d’annulations de crédits au titre de la participation à la solidarité interministérielle afin de pallier les surcoûts des opérations extérieures supportées par le programme 178 « préparation et emploi de forces ». Le programme 169 a enregistré des annulations de crédits de 8,3 M€ en AE et de 8,5 en CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 puis l’élaboration du PLF 2015, permettant de disposer de prévisions plus précises ».
 
@@ -628,7 +604,6 @@ A ce sujet, la direction du budget signale que la nouvelle méthode a été mise
 La dotation LFI 2014 s’élève à 807,9 M€. L’exécution a été de 824,9 M€ et le reliquat de dépense du CAS « pensions » a été couvert par 7 Hors utilisation de l’avoir du CAS « pensions » estimé à 17,2 M€ au titre de la retraite du combattant.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 27 -->
 
 un avoir détenu par le programme 169 auprès de ce CAS. En début de gestion, le montant de l’avoir était estimé à 4,6 M€
 
@@ -655,7 +630,6 @@ Par ailleurs, pour éviter que cette dépense augmente de manière non maîtris�
 La LFI 2014 prévoyait une dépense de 265 M€. L’exécution est de 250,5 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Depuis 2008, les bénéficiaires de majoration de rentes mutualistes voient leur nombre baisser.
 
@@ -700,7 +674,6 @@ Les SCPS sont restées stables en 2012 et 2013. La PBT 2013-2015 prévoyait qu�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 29 -->
 
 Source : DAF
 
@@ -725,7 +698,6 @@ Il existe une seule dépense fiscale rattachée à titre subsidiaire au programm
 Cette dépense fiscale n’est pas suivie par les services du Premier ministre. Le ministère chargé de l’économie et des finances l’a estimée, pour 2014, à 3,5 % de la dépense totale sans la justifier.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le régime fiscal applicable aux différents dispositifs fait apparaître une exonération d’IR des diverses rentes et pensions versées par l’ONAC-VG aux orphelins des victimes de la barbarie ou d’actes d’antisémitisme pendant la Seconde guerre mondiale. Cette exonération serait justifiée par l’article 81-4-a du CGI qui prévoit que sont affranchis de l'impôt : « Les pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre ainsi que la retraite du combattant mentionnée aux articles L.255 et L.257 de ce même code. ». Elle a été confirmée par la direction de la législation fiscale à l’agent comptable de l’ONAC-VG par une note en date du 6 octobre 2006.
 
@@ -746,7 +718,6 @@ Les dépenses fiscales de la mission « anciens combattants, mémoire et liens a
 - la dépense n°100101 (IR) : la déduction des versements effectués en vue de la retraite mutualiste du combattant (36 M€ en 2014) ;
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 31 -->
 
 - la dépense n°120143 (IR) : l’exonération des indemnités versées aux victimes des essais nucléaires français et à leurs ayants droit (dépenses inférieures à 0,5 M€ en 2014).
 
@@ -773,7 +744,6 @@ Le PAP ne fait pas figurer :
 8 Ce pourcentage n’intègre pas les exonérations de prélèvements sociaux appliquées aux retraites mutualistes et à la retraite du combattant.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - l’exonération d’IR des PMI reversées aux ayants droit des militaires et anciens combattants décédés, en vertu des dispositions du CPMIVG :
 
@@ -802,7 +772,6 @@ Le PAP ne fait pas figurer les dispositifs suivant qui sont exonérés d’ISF :
 - pendant la période de constitution de la rente mutualiste, sa valeur de capitalisation n’est pas imposable ;
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 33 -->
 
 - l’ensemble des aides financières versées aux orphelins et aux victimes de spoliations n’entre pas dans le champ de l’ISF ;
 
@@ -827,7 +796,6 @@ Les dépenses fiscales du programme 158 doivent lui être rattachées.
 9 Ce pourcentage n’intègre pas les exonérations de prélèvements sociaux appliquées aux retraites mutualistes et à la retraite du combattant.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Enfin, concernant le fondement légal de ces dernières exonérations, le code des pensions militaires d’invalidité et des victimes de guerre ne fait pas figurer les différents dispositifs d’indemnisation des orphelins financés par le programme 158 ce qui les exclut, de jure, du champ d’application de l’article 81 du CGI. Pour accorder le droit avec les pratiques du SGG en matière de fiscalité, il faudrait qu’il soit modifié afin de les intégrer.
 
@@ -848,7 +816,6 @@ La mesure de la performance pour le programme 158 peut être considérée comme 
 Le PAP 2014 a reconduit le dispositif de performance de 2014 du programme 167 et 169. S’il ne semble pas directement associé à la budgétisation, un indicateur retient l’attention. Ainsi, la prévision du délai moyen de traitement d’un dossier de PMI est fixée à 350 jours depuis 2013. Au 31 décembre 2014, son exécution était de 645 jours (contre 500 au 31 décembre 2013) ce qui montre que la gestion des PMI est perfectible même si, selon le ministère de la défense, sur ce délai, 257 jours ne sont pas imputables à l’activité du service des pensions.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 35 -->
 
 #### C - La soutenabilité budgétaire
 
@@ -880,7 +847,6 @@ Deux LFR du 8 août 2014 et du 29 décembre 2014 et le décret d’avance du 2 d
 10 Les 42 475 € correspondent à un abattement sur les cotisations familiales sur le titre 2 hors CAS pensions décidé en réunion interministérielle le 3 septembre 2013. 11 Pour exemple, le transfert au programme 129 de 10 M€ correspondant aux crédits d’indemnisation des victimes d’essais nucléaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Tableau n°7 : Modification de la ressource des programmes 167 et
 
@@ -916,7 +882,6 @@ Enfin, le délai moyen de traitement d’un dossier de PMI a atteint  , au 31 d�
 L’effort de prévision budgétaire a été poursuivi. Cependant, pour le programme 158, le dispositif d’indemnisation a été sous-exécuté par rapport à la loi de finances. Ce poste de dépenses doit faire l’objet d’un suivi particulier en liaison avec la direction du budget. Concernant le programme 169, les documents budgétaires, dans le cadre de la « justification au premier euro », doivent développer les modalités et les hypothèses de construction des dotations des principales mesures d’intervention. Enfin, si la gestion 2013 s’est déroulée de manière correcte, il faut relever que l’avoir du ministère sur le CAS « pensions » a été entièrement consommé au profit de la retraite du combattant. En 2014, il est à craindre la disparition de toute marge de manœuvre financière pouvant être affectée aux PMIVG ou à la retraite du combattant.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 37 -->
 
 Selon la DSAF, un suivi attentif du programme 158, conjointement avec le bureau de la défense et de la mémoire de la 5ème sous-direction de la direction du budget est réalisé. Au cours d’un exercice, différents rendez-vous tels que les comptes rendus de gestion sont l’occasion de faire le point sur le déroulement de la gestion avec les acteurs du programme 158. En outre, la DSAF assure pour le responsable du programme 158 (le SGG) un suivi régulier des consommations du programme.
 
@@ -935,7 +900,6 @@ La plupart des emplois a été transférée au programme de soutien du ministèr
 Ce transfert est confirmé par le ministère pour 2015.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### 3 - Les dépenses fiscales
 
@@ -958,7 +922,6 @@ Le pilotage de l’activité des services est peu lié au dispositif de performa
 Selon la DSAF, il n’est pas possible de faire évoluer le dispositif de mesure de la performance. Devant ce constat, et dans la mesure où les dispositifs sont parvenus à maturité, cette recommandation n’est pas reconduite.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 39 -->
 
 ##### 5 - Le taux d’actualisation des rentes du programme 158 :
 
@@ -977,7 +940,6 @@ La Cour recommande que :
 - les services gestionnaires fassent figurer dans les documents budgétaires la trésorerie du CAS « pensions » concernant les
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 PMIVG et la retraite du combattant ainsi que la destination qu’ils réservent à ces crédits ;
 
@@ -1000,7 +962,6 @@ Enfin, concernant le fondement légal de ces dernières exonérations, le CPMIVG
 La Cour recommande de :
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 41 -->
 
 - faire figurer dans les documents budgétaires l’ensemble des exonérations de charges fiscales et sociales et d’en évaluer le montant associé ;
 

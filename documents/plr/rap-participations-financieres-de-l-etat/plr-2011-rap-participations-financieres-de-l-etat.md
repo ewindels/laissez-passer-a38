@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -93,7 +92,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -108,7 +106,6 @@ a) tout produit des cessions par l’État de titres, parts ou droits de sociét
 a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les dotations au Fonds de réserve pour les retraites ; c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; d) les achats et souscriptions de titres, parts ou droits de sociétés ; e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a du 1° (recettes) ainsi qu’aux b et au c du 2° (dépenses).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -140,7 +137,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -175,7 +171,6 @@ Le Commissaire aux participations de l’État, à ce titre directeur général 
 \5. Les remboursements de créances résultant d’autres interventions financières de nature patrimoniale de l’État (telles que les retours sur investissement des fonds de capital risque).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 #### 6. Les versements du budget général.
 
@@ -224,7 +219,6 @@ Ligne 06 :
 Aucun versement du budget général n’a été effectué en 2011.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -246,7 +240,6 @@ Aucun versement du budget général n’a été effectué en 2011.
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -265,7 +258,6 @@ Aucun versement du budget général n’a été effectué en 2011.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -284,7 +276,6 @@ Aucun versement du budget général n’a été effectué en 2011.
 # PROGRAMME 731
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Opérations en capital intéressant les participations financières de l’État Programme n° 731 15 -->
 
 ### PROGRAMME 731
 
@@ -301,7 +292,6 @@ Aucun versement du budget général n’a été effectué en 2011.
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -348,7 +338,6 @@ En 2011, le compte d’affectation spéciale a enregistré 635 M€ de recettes.
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -395,7 +384,6 @@ En 2011, le compte d’affectation spéciale a enregistré 635 M€ de recettes.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -434,7 +422,6 @@ En 2011, le compte d’affectation spéciale a enregistré 635 M€ de recettes.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -455,7 +442,6 @@ En 2011, le compte d’affectation spéciale a enregistré 635 M€ de recettes.
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -476,7 +462,6 @@ En 2011, le compte d’affectation spéciale a enregistré 635 M€ de recettes.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 Opérations en capital intéressant les participations financières de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 731 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -503,7 +488,6 @@ Action n°04 (1,40 %)
 Action n°05 (0,00 %)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -534,7 +518,6 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -587,7 +570,6 @@ La marge opérationnelle se dégrade de manière moins forte que l’indicateur 
 * indicateur donné à titre d’estimation, les comptes combinés 2011 de l’Agence des participations de l’État de l’année 2011 étant établis à fin juin 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 1.4 : Soutenabilité de l’endettement
 
@@ -643,7 +625,6 @@ L’écart par rapport à la prévision mi-2011 s’explique par la baisse du r�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
 Commentaires techniques
 
@@ -689,7 +670,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 - pour 2011 : aucune cession n’a été effectuée en 2011 en raison des conditions de marché.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -716,7 +696,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 <!-- tableau id=p027-t170 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -752,7 +731,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -793,7 +771,6 @@ Les opérations de l’année 2011 intéressent principalement les entreprises s
 - Aéroports de Strasbourg et La Réunion : souscription de l’État aux augmentations de capital de ses deux aéroports (0,18 M€) dans le cadre du changement de statut des aéroports de province.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 <!-- tableau id=p029-t160 pages=29 -->
 - **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
@@ -838,7 +815,6 @@ Le 11 avril 2005, dans le cadre de la mise en œuvre de l’article 51 II de la 
 L’État a versé la somme de 10 M€ au Fonds de fonds technologique 3 (FFT3), qui a vocation à investir dans les fonds de capital risque qui participent au financement de la création et du développement des PME innovantes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p030-t185 pages=30 -->
 - **Titre** : ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
@@ -866,7 +842,6 @@ Suite aux attributions gratuites d’actions dans le cadre des ORS de France Té
 # PROGRAMME 732
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 33 -->
 
 ### PROGRAMME 732
 
@@ -883,7 +858,6 @@ Suite aux attributions gratuites d’actions dans le cadre des ORS de France Té
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -908,7 +882,6 @@ Aucune opération n’a été enregistrée en 2011 sur ce programme.
 ### INDICATEUR 1.2 Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -941,7 +914,6 @@ Aucune opération n’a été enregistrée en 2011 sur ce programme.
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -970,7 +942,6 @@ Aucune opération n’a été enregistrée en 2011 sur ce programme.
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 37 -->
 
 <!-- tableau id=p037-t236 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -987,7 +958,6 @@ Aucune opération n’a été enregistrée en 2011 sur ce programme.
 (*) y.c. FDC et ADP
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1008,7 +978,6 @@ Aucune opération n’a été enregistrée en 2011 sur ce programme.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 Désendettement de l’État et d’établissements publics de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 732 39 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1022,7 +991,6 @@ Aucune opération n’a été enregistrée en 2011 sur ce programme.
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1035,7 +1003,6 @@ Le responsable du programme est le Commissaire aux participations de l’État, 
 ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1088,14 +1055,12 @@ L’indicateur donne l’impact sur la charge d’intérêt de l’État de l’
 Sources des données : Bloomberg, Consensus Forecast et Agence France Trésor (AFT).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 En l’absence d’opérations de désendettement, les réalisations 2011 des deux indicateurs sont nulles.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1115,7 +1080,6 @@ En l’absence d’opérations de désendettement, les réalisations 2011 des de
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1228,7 +1192,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 0
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 45 -->
 
 ### JUSTIFICATION PAR ACTION
 

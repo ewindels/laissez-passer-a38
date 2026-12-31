@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Ville
 
@@ -92,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### VILLE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Ville DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -139,10 +136,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 LA POLITIQUE TRANSVERSALE Ville DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Ville DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -167,7 +162,6 @@ La politique de la ville intervient de manière territorialisée et mobilise aut
 S’agissant des moyens affectés aux QPV, la priorité est donnée à la mobilisation du droit commun, qu’ils relèvent de l’État, des collectivités territoriales et des organismes partenaires, selon une logique d’équité territoriale et de concentration des moyens publics sur les territoires les plus en difficulté. Ainsi, sont sollicitées en premier lieu les politiques sectorielles et moyens de droit commun des différents services publics.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Ville DPT 11 -->
 
 En sus du droit commun, la politique de la ville mobilise des crédits d’intervention, regroupés sur le programme 147 et les crédits de l’ANRU. Ils sont destinés à compléter les actions menées par les politiques de droit commun et à jouer un effet de levier sur ces dernières. Ces crédits spécifiques du programme 147 permettent d’améliorer la territorialisation des politiques sectorielles, de favoriser leur mise en synergie ou soutiennent le développement d’actions à caractère innovant. Ils constituent un complément nécessaire à l’intervention de droit commun.
 
@@ -196,7 +190,6 @@ La politique de la ville étant, par essence, une politique transversale, le chi
 Cependant, des mesures ont été prises pour pallier les difficultés d’ordre technique et mieux recenser les dispositifs de droit commun à un échelon infra-communal. La convergence des zonages prioritaires constitue en ce sens une avancée  majeure, en matière d’éducation prioritaire ou s’agissant des zones de sécurité prioritaire (ZSP) et des quartiers de reconquête républicaine, avec une efficacité accrue des services de police et de gendarmerie et des moyens supplémentaires pour la prévention de la délinquance.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Ville DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Le renforcement de la territorialisation des politiques publiques se traduit également par l’adaptation des systèmes d’information afin d’intégrer la géographie prioritaire aux dispositifs de pilotage mis en œuvre par les services, notamment grâce au déploiement d’un outil de géo-référencement déployé par l’Agence nationale de la cohésion des territoires (ANCT). Il vise à identifier, parmi les bénéficiaires de dispositifs, la part de ceux qui résident dans les quartiers de la politique de la ville, permet d’améliorer la qualité des données physico-financières du DPT renseignées par les ministères à l’échelle infra-communale. C’est le cas aujourd’hui pour les dispositifs à destination de personnes bénéficiant d’une aide de l’État (dispositifs d’insertion professionnelle, Garantie Jeunes, Service Civique, etc.).
 
@@ -253,7 +246,6 @@ artistique et culturelle
 OBJECTIF DPT-3055 : Favoriser l’engagement et la mobilité des jeunes
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 13 -->
 
 ## AXE 1 : AMÉLIORER L'HABITAT ET LE CADRE DE VIE
 
@@ -274,7 +266,6 @@ En 2018, le conseil d’administration de l’ANRU a approuvé la mise en place 
 La loi prévoit par ailleurs sur les territoires communaux et intercommunaux concernés par la géographie prioritaire de la politique de la ville, un contrat de ville unique qui traite dans un même cadre des enjeux de cohésion sociale, de renouvellement urbain et de développement économique, et permet la mobilisation de l’ensemble des politiques publiques d’éducation, d’emploi, de justice, de sécurité, de transport, de santé pour rétablir l’égalité républicaine dans les quartiers prioritaires de la politique de la ville.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2022 -->
 
 S’agissant des transports plus spécifiquement, s’il est primordial d’intervenir au sein des quartiers pour en restructurer le bâti, il est également nécessaire d’agir sur une échelle plus large pour favoriser leur désenclavement. En effet, les quartiers de la politique de la ville sont souvent très éloignés des centres-villes et des bassins d’emploi, mais également mal desservis par les transports en commun, alors même que leurs habitants sont souvent dépendants des transports publics. Face à ces enjeux, le ministre de la ville et le ministre des transports ont signé, le 8 février 2017, une convention d'objectifs pour la période 2016-2020. Elle vise à poursuivre et amplifier les efforts de la précédente convention afin de réduire les inégalités de mobilité touchant les habitants des QPV. Elle vise :
 
@@ -299,7 +290,6 @@ Parallèlement, l’ANRU participe au financement d’études stratégiques et d
 Enfin, dans le cadre des contrats de ville, des conventions ont été signées entre les bailleurs sociaux, l’État et les collectivités (commune et EPCI) prévoyant un abattement de 30% de la taxe foncière sur les propriétés bâties (TFPB) en QPV. Elles définissent précisément les contreparties attachées en matière de renforcement de la qualité de service menée dans ces quartiers (actions de médiation, sur-entretien, soutien aux associations de quartier, sécurisation renforcée, etc). Ces conventions font l’objet de bilans annuels complets qui ont vocation à être présentés dans les instances de pilotage des contrats de ville qui réunissent l’ensemble des acteurs impliqués dans la politique de la ville, y compris les conseils citoyens représentants d’habitants. Cet abattement est prorogé jusqu’en 2022.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 15 -->
 
 Le coût total de l’abattement de TFPB est estimé à environ 170 M€ pour 2019 et s’accompagne d’un mécanisme de compensation des moins-values de recettes fiscales à hauteur de 40 % pour les collectivités concernées.
 
@@ -326,7 +316,6 @@ L’application de ce dispositif, renforcé au fil des lois précitées et stabi
 Au-delà de la conduite du bilan triennal et de la procédure de carence, les préfets et leurs services doivent rester pleinement mobilisés sur sa mise en œuvre, exhaustive, homogène et transparente, et s’engager auprès de toutes les communes déficitaires en parc de logement à destination des ménages modestes, et a fortiori les plus réfractaires et les carencées, pour enclencher des dynamiques vertueuses, en recourant à l’ensemble des outils et moyens à leur disposition (détaillés par l’instruction du 30 juin 2015 visant à renforcer la mise en œuvre des obligations SRU dans les communes en déficit de logements sociaux). En particulier, les contrats de mixité sociale constituent un outil permettant à la commune signataire d’engager une démarche volontaire et partenariale, phasée dans le temps, pour atteindre ses obligations légales en matière de mixité.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2022 -->
 
 En parallèle de la mise en œuvre de l'article 55 de la loi SRU, la limitation du développement de l'offre de logements sociaux financés par les crédits du programme 135 dans les quartiers prioritaires de la politique de la ville, tout autant que la reconstitution hors de ces quartiers, du parc de logements sociaux qui y est démoli dans le cadre des opérations de renouvellement urbain, participe de la meilleure répartition du parc à destination des ménages modestes sur le territoire, et donc du renforcement nécessaire de la mixité sociale.
 
@@ -349,7 +338,6 @@ b) Au sein des quartiers, une diversification de l’habitat
 A l’échelle des QPV, la politique de la ville et le renouvellement urbain ont comme objectif la diversification de l’habitat, ce qui passe notamment par les démolitions-reconstructions de logements sociaux. A cet égard, le bilan du PNRU montre que le taux de logements sociaux a diminué de 3,4 points de pourcentage en dix ans, au sein des quartiers en rénovation urbaine. Cela s’explique par la démolition d’environ 15 % du parc de logements sociaux et par la construction d’environ 40 000 logements privés. Le NPNRU devrait amplifier ces tendances, avec notamment l’obligation, inscrite dans le nouveau règlement général de l’ANRU, de reconstruire entièrement les logements sociaux démolis hors site, sauf dérogation. Les modifications du règlement général de l’ANRU, approuvées le 25 mai 2018 par son conseil d’administration, engendreront une accélération et une amplification des projets en matière de mixité de l’habitat, en finançant davantage les démolitions et les reconstructions de logements sociaux hors des quartiers, qui bénéficient d’un taux de réduit de TVA à 5,5 %.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 17 -->
 
 L’application d’une TVA à taux réduit pour les opérations d’accession à la propriété contribue à la mixité sociale dans les QPV. Cet avantage permet de réduire les prix de vente des logements au bénéfice des acquéreurs. Elle rend attractive la construction de logements dans les quartiers et permet des parcours résidentiels positifs pour certains ménages des QPV.
 
@@ -380,7 +368,6 @@ La loi « égalité citoyenneté » a étendu cette obligation à tous les ter
 Ainsi la mise en œuvre des orientations de la CIL approuvées par l'établissement public de coopération intercommunale, la commune de Paris ou l'établissement public territorial de la métropole du Grand Paris et par le représentant de l’État dans le département fait l'objet d'une convention intercommunale d'attribution ou, pour la commune de Paris, d'une convention d'attribution signée entre l'établissement public de coopération intercommunale, la commune de Paris ou l'établissement public territorial de la métropole du Grand Paris, les bailleurs de logements sociaux possédant ou gérant du patrimoine sur le territoire concerné, les titulaires des droits de réservation sur ce patrimoine et, le cas échéant, d'autres collectivités territoriales ou d'autres personnes morales intéressées.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2022 -->
 
 La loi ALUR a également rendu obligatoire sur ces territoires l’élaboration d’un plan partenarial de gestion de la demande de logement social et d'information des demandeurs qui définit les orientations destinées à assurer la gestion partagée des demandes de logement social et à satisfaire le droit à l'information du demandeur en fonction des besoins en logement social et des circonstances locales. Le plan fixe également le délai maximal dans lequel tout demandeur qui le souhaite doit être reçu après l'enregistrement de sa demande de logement social. Le plan peut contenir un système de cotation de la demande de logement social, ainsi qu’un système de location choisie.
 
@@ -409,7 +396,6 @@ Afin, notamment, de faciliter l’atteinte de l’objectif de 25 % des attribut
 La loi Élan rend également obligatoire la gestion en flux des droits de réservation, jusqu’alors gérés soit en «  stock » soit en flux. La gestion en stock consiste à identifier, pour chaque contingent de réservation, des logements mis à disposition du réservataire à leur livraison ou libération. La gestion en flux rompt le lien entre un logement physiquement identifié et un contingent de réservation, et s’exerce sur un flux annuel de logements mis à disposition du réservataire. Le bailleur dispose donc de plus de souplesse pour affecter le logement disponible à un réservataire et permettre une meilleure allocation de l’offre de logements à la demande exprimée. Cette évolution vers une gestion plus qualitative des réservations doit améliorer l’accès des ménages prioritaires au logement social tout en recherchant la mixité et une plus grande fluidité des parcours résidentiels, dans le respect des obligations légales et des conventions de réservation.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 19 -->
 
 La loi ALUR a également modernisé le système national d’enregistrement des demandes de logement social (SNE). Ce système, accessible à tous les bailleurs et réservataires, est géré par un groupement d’intérêt public rassemblant l’État, l’Union sociale pour l’habitat, la fédération des entreprises publiques locales et les représentants des réservataires. Il vise à faciliter le dépôt d’une demande de logement social, possible désormais en ligne, et à améliorer l’information du public et des demandeurs de logement social. Il continue de s’adapter aux évolutions législatives et proposera notamment à titre gracieux un module de cotation aux EPCI qui le souhaiteront.
 
@@ -442,7 +428,6 @@ Enfin, le titre II de la loi ALUR, « lutter contre l’habitat indigne et les c
 - mettre en place un cadre d’intervention global pour les quartiers accueillant de nombreuses copropriétés en difficulté et permettre une intervention de l’État à travers la mise en œuvre d’opérations de requalification des copropriétés dégradées ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2022 -->
 
 - développer des outils permettant un démembrement de propriété ciblé par la réforme du bail à réhabilitation et du bail conclu dans le cadre de la convention d’usufruit ;
 
@@ -467,7 +452,6 @@ Les mesures suivantes ont donc été adoptées :
 - renforcement de la procédure de carence pour en améliorer la sécurité juridique alors que l’ANAH est autorisée à financer les opérations de résorption d'une copropriété dont l'état de carence a été déclaré.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 21 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -509,7 +493,6 @@ Le décalage entre la réalisation 2020 et la cible 2021 s’explique notamment 
 Pour le taux de reconstitution du logement social, sur les agglomérations tendues, les projets et les opérations des agglomérations tendues s'engagent plus tardivement. Or, le risque d’avoir une part plus élevée de reconstitutions en QPV est plus important dans ces territoires, du fait de la rareté du foncier notamment et de certaines opportunités offertes par des opérations d’aménagement importantes, comme les gares du Grand Paris en Île-de-France. L’impact de ces projets sur le taux de reconstitution hors QPV (qui évoluera donc à la baisse) se fera donc sentir plus tardivement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2022 -->
 
 ### OBJECTIF DPT-132
 
@@ -530,7 +513,6 @@ La loi relative à l’égalité et à la citoyenneté du 27 janvier 2017 vise �
 Toutefois, une majorité des 1 111 communes encore soumises en 2021 à des obligations de rattrapage (dont 806 communes soumises à 25% et 305 communes soumises à 20%) ne pourra satisfaire à l’obligation de disposer du taux légal de logements locatif sociaux à l’échéance de 2025.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 23 -->
 
 Face à ce constat, le Gouvernement propose, au travers du projet de loi 3DS (différenciation, décentralisation, déconcentration et diverses mesures de simplification de l'action publique locale), de prolonger le dispositif SRU afin de maintenir l’ambition de développement et de rééquilibrage de l’offre de logements sociaux sur les territoires en fixant les objectifs suivants :
 
@@ -568,7 +550,6 @@ Le décret n° 2019-1577 du 30 décembre 2019 a conduit à l’exemption de 232 
 Les prévisions du tableau intègrent les effets de ce décret, ainsi que la mise à jour des prévisions des taux de logements sociaux dans les communes SRU pour 2020, 2021 et 2022, calculées à partir de la réalisation 2020 et selon la méthode indiquée ci-dessus.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2022 -->
 
 ### INDICATEUR P135-1006-2593
 
@@ -631,7 +612,6 @@ Numérateur : ensemble des demandes de logement social cumulant les conditions s
 - en mutation et hors mutation
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 25 -->
 
 - pour des personnes physiques
 
@@ -678,7 +658,6 @@ La loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renou
 La prévention et le redressement des copropriétés dégradées constituent également un enjeu majeur de la politique d’amélioration du parc privé et une préoccupation croissante des politiques de l’habitat qui suppose d’agir sur la gouvernance et la santé financière de ces ensembles. C’est notamment l’un des objectifs poursuivis par la loi ELAN. Elle suppose également d’accompagner et d’aider les copropriétaires dans la réalisation des travaux nécessaires pour remédier aux dysfonctionnements et dégradations de leurs immeubles.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Ville DPT AMÉLIORER L'HABITAT ET LE CADRE DE VIE PLF 2022 -->
 
 En diminuant le coût des travaux restant à la charge des propriétaires, les aides accordées par l’Agence nationale de l'habitat (Anah) aux propriétaires occupants, aux bailleurs et aux syndicats de copropriétaires jouent un rôle déterminant dans la décision de réaliser les travaux. Les aides apportées par l’Agence sont prioritairement ciblées vers les trois axes d’interventions stratégiques précités. L’articulation de ces interventions avec celles des collectivités territoriales est également fondamentale, compte tenu de l’importance de la synergie des actions conduites et des moyens financiers qu’elles apportent en complément de ceux de l’Anah, ainsi que du rôle joué par leurs services sociaux et/ou de santé. Dans le cadre du Plan Initiative copropriétés, cette complémentarité des aides entre l’Anah et les autres partenaires (Banque des territoires, réseau Procivis, Action Logement) est essentielle pour couvrir l’ensemble des volets financiers nécessaires au redressement des copropriétés : diminution du reste à charge, résorption des dettes fournisseurs, appui au portage de lot ou encore solution de pré-financement des travaux.
 
@@ -708,7 +687,6 @@ Sous-indicateur « Taux de logements financés au titre d’opérations programm
 Source des données  : les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. Module contrat et classeur statistique sous Infocentre.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 27 -->
 
 Mode de calcul : l’indicateur est calculé par le ratio suivant :
 
@@ -743,7 +721,6 @@ Concernant la lutte contre l’habitat indigne, les taux prévisionnels tiennent
 Les interventions de l’Anah se font très majoritairement en habitat individuel. Jusqu’à présent, les aides aux syndicats de copropriétaires permettaient principalement de réaliser des travaux de lutte contre l’habitat indigne notamment en OPAH-copropriété dégradée et en plan de sauvegarde. L'aide de l’Anah en faveur de la rénovation énergétique des copropriétés fragiles mise en œuvre à partir de 2017 permet d’accroître la part des aides aux syndicats dans l’activité de l’Anah.  A partir de 2021, la mise en place de MPR copropriétés élargit le dispositif d’aides à la rénovation énergétique à l’ensemble des copropriétés avec un objectif de 31 000 logements financés. En parallèle, la montée en puissance du Plan Initiatives copropriétés a conduit à porter les objectifs sur les copropriétés en difficulté à 35 500. La stabilité du pourcentage masque une augmentation quantitative du nombre de logements aidés en copropriétés.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Ville DPT FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI PLF 2022 -->
 
 ## AXE 2 : FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI
 
@@ -774,7 +751,6 @@ Au-delà de la mobilisation de l’ensemble des dispositifs portés par la missi
 Destinés aux personnes rencontrant des difficultés sociales et professionnelles d’accès à l’emploi, les emplois aidés proposent un parcours d’insertion dans l’emploi qui allie mise en situation professionnelle et actions de formation. En 2020, les efforts se poursuivront pour pérenniser la transformation qualitative des contrats aidés en parcours emploi compétences. Le pilotage des contrats aidés est en effet désormais recentré sur l’objectif premier d’insertion professionnelle, en ciblant les bénéficiaires les plus éloignés du marché du travail.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI Ville DPT 29 -->
 
 La réforme se concrétise par la mise en place d’un triptyque emploi-accompagnement-formation  : accompagnement renforcé du bénéficiaire,  sélection des employeurs en fonction de leurs capacités à proposer les conditions d’un parcours insérant, à travers la formation et l’engagement à développer des compétences et les qualités professionnelles du salarié.
 
@@ -799,7 +775,6 @@ En 2018, 3 046 jeunes ont été intégrés dans les 19 centres de l’établisse
 Cette action de mobilisation des dispositifs de droit commun de l’emploi en faveur des QPV se voit renforcée par la nouvelle impulsion donnée à la politique de la ville par la Mobilisation nationale pour les habitants des quartiers, adoptée en conseil des ministres le 18 juillet 2018. Celle-ci fixe des objectifs ambitieux pour les quartiers   en matière d’emploi, notamment à travers la mobilisation du Plan d’Investissement dans les Compétences (PIC).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Ville DPT FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI PLF 2022 -->
 
 Doté de 15 Md€ de budget sur 5 ans, le PIC est composé de programmes nationaux et de pactes régionaux négociés entre l’État et les Régions, et associant les partenaires sociaux. Il constitue une opportunité pour développer l’approche compétences dans les parcours de qualification des jeunes et demandeurs d’emploi peu qualifiés. de formation.
 
@@ -822,7 +797,6 @@ L’enjeu est de revitaliser les quartiers prioritaires de la politique de la vi
 Les régimes spécifiques d’exonérations fiscales et sociales applicables dans les zones franches urbaines territoires entrepreneurs (ZFU-TE) visent à favoriser le maintien et le développement des activités économiques et de l’emploi dans des quartiers urbains très défavorisés connaissant les niveaux les plus élevés de handicaps économiques et sociaux.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET L'ACCÈS À L'EMPLOI Ville DPT 31 -->
 
 ### OBJECTIF DPT-143
 
@@ -843,7 +817,6 @@ Les régimes spécifiques d’exonérations fiscales et sociales applicables dan
 Les orientations et actions stratégiques de Pôle emploi telles que prévues dans la convention 2019-2022, ainsi que les objectifs et cibles associés, doivent être adaptés afin de tenir compte des conséquences de la crise sanitaire et économique. À ce stade, les cibles pour 2022 et 2023 n'ont pas été définies par le Comité de pilotage national de la convention tripartite.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2022 -->
 
 ## AXE 3 : PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ
 
@@ -866,7 +839,6 @@ La prévention de la délinquance passe également par la transmission des valeu
 En outre, un accord-cadre entre les directions de la protection judiciaire et de la jeunesse (DPJJ), de l’administration pénitentiaire (DAP) et la DSNJ, portant sur l’organisation de la JDC pour les publics relevant de la justice et les mineurs sous protection judiciaire, a été signé le 1er mars 2016. Ce partenariat a pour objectif de sensibiliser les jeunes concernés au respect des obligations du service national et de favoriser l’organisation des JDC au profit des mineurs et des jeunes majeurs au sein des établissements pénitentiaires.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 33 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -889,7 +861,6 @@ Une cellule de coordination opérationnelle du partenariat (CCOP) conduit des ac
 Depuis septembre 2018, les ZSP trouvent leur prolongement avec la mise en place de 47 quartiers de reconquête républicaines (QRR) : 37 sont situés en zone DCSP, 6 en métropole parisienne et 4 en zone gendarmerie nationale. Chacun de ces QRR dispose d’une stratégie de sécurité spécifique qui engage les partenaires des quartiers ciblés afin de faciliter la résolution des problèmes locaux. Composés de 10 à 35 policiers, les QRR intègrent une cellule de lutte contre les trafics (CLCT) ainsi qu’une cellule du renseignement opérationnel sur les stupéfiants (CROSS). La CROSS alimente en informations la CLCT et lui propose une cartographie des réseaux. Les CROSS se mettent en place progressivement dans les départements qui disposent d’un QRR (30 CROSS au 1er juillet 2019). D’ici 2022, 60 QRR seront mis en place. Dès 2018, 13 circonscriptions de Sécurité Publique bénéficiaient de la création des QRR correspondants pour lesquels 276 policiers étaient affectés en renfort conformément aux engagements ministériels. La seconde vague de 24 nouveaux QRR, lancée en 2019, sera progressivement abondée en effectifs de police au gré des mouvements de personnels entre septembre et décembre 2019.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2022 -->
 
 ### INDICATEUR DPT-146-5235
 
@@ -943,7 +914,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 - l’amélioration de l’information et de l’accueil du public, favorisée, s’agissant des personnes les plus vulnérables, par l’action des brigades de protection des familles (101 brigades de protection des familles (BPF) et 45 brigades de prévention de la délinquance juvénile (BPDJ)), constituées des correspondants territoriaux de prévention de la délinquance (CTP) qui ont pour mission d’apporter aux unités territoriales une expertise dans la gestion des interventions au sein des familles et dans l’orientation sociale qui peut être proposée ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 35 -->
 
 - la facilitation des dispositifs d’aide aux victimes comme le déploiement des intervenants sociaux en gendarmerie et les partenariats avec les associations de prise en charge des victimes137 intervenants sociaux en gendarmerie (ISG), saisis par les unités de gendarmerie pour les sollicitations pressentant un caractère social avéré) ;
 
@@ -1003,7 +973,6 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 [^43]: 43 et 62 a 68).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2022 -->
 
 - développe les partenariats opérationnels de coproduction de sécurité avec les polices municipales ;
 
@@ -1058,7 +1027,6 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages, outr
 - la généralisation du recours aux services de la police technique et scientifique (PTS) ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 37 -->
 
 - la lutte contre les réseaux et le blanchiment (offices centraux, services locaux et groupes d'intervention régionaux – GIR).
 
@@ -1103,7 +1071,6 @@ Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuell
 - le déploiement de dispositifs d’accompagnement des victimes avec, notamment, la mise en place d’une plateforme de signalement des violences sexuelles et sexistes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2022 -->
 
 ### OBJECTIF DPT-192
 
@@ -1136,7 +1103,6 @@ L’indicateur retenu permet de retracer l’évolution des manifestations de vi
 Les multi-victimations, caractérisées à partir des déclarations des collégiens lors d’enquêtes périodiques réalisées par la DEPP, complètent les données de l’enquête SIVIS. En 2017, le taux des multi-victimations fortes dans les collèges des réseaux REP+ a baissé de façon sensible par rapport à 2013 (5,8 % en REP+ en 2017, contre 8,7 % pour les collèges alors classés ECLAIR), plus que dans l'ensemble des collèges publics et privés (5,8  % en 2017 contre 6,9 % en 2013).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 39 -->
 
 ### INDICATEUR P230-11408-347
 
@@ -1179,7 +1145,6 @@ Les équipes académiques « Valeurs de la République » dispensent des conseil
 L’éducation au respect d’autrui, à la citoyenneté et à la culture civique engage l’ensemble des enseignements dispensés, en particulier l’enseignement moral et civique, ainsi que l’éducation aux médias et à l’information, qui est renforcée. Les actions éducatives, inscrites dans le projet d’école ou d’établissement, favorisent une culture de l’engagement et une dynamique d’inclusion de chacun dans le collectif. L’interdiction de l’utilisation du téléphone portable dans les écoles et les collèges de l’enseignement public, depuis la rentrée 2018, excepté dans le cadre d’un usage pédagogique encadré par les professeurs, favorise la vie sociale et les échanges entre élèves.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Ville DPT PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ PLF 2022 -->
 
 Les équipes d’établissement qui s’engagent dans une démarche globale d’amélioration du climat scolaire peuvent fonder leur action sur un diagnostic établi à l’issue d’une enquête locale de climat scolaire. Les équipes académiques dédiées au climat scolaire les accompagnent dans la mise en place de cette enquête. La relation pédagogique et éducative instaurée entre professionnels et élèves contribue à la qualité du climat scolaire, ainsi que les démarches pédagogiques qui permettent d’assurer l’engagement, l’implication et la responsabilisation de l’élève, de donner sens aux apprentissages et de favoriser des interactions positives entre les élèves. La lutte contre le cyber-harcèlement et contre les violences à caractère sexuel et sexiste reste une priorité et fait l’objet d'actions de prévention ciblées.
 
@@ -1214,7 +1179,6 @@ Selon le code du travail, les missions qui peuvent être confiées à l’adulte
 Les adultes-relais ne peuvent pas intervenir pour exercer des fonctions d’animation ou d’encadrement, ou des actes relevant du maintien de l’ordre public. Ils ne peuvent être embauchés pour exercer l’activité normale d’un service public.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PRÉVENIR LA DÉLINQUANCE ET DÉVELOPPER LA CITOYENNETÉ Ville DPT 41 -->
 
 ### OBJECTIF DPT-162
 
@@ -1227,7 +1191,6 @@ Les maisons de justice et du droit (MJD) ont été conçues comme des sites priv
 Par ailleurs, les Conseils départementaux de l'accès au droit (CDAD), que subventionne pour partie le ministère de la justice, animent un réseau de 1 632 points et relais d’accès au droit (PAD et RAD) couvrant l’ensemble du territoire et l’ensemble des publics. Certains PAD sont adaptés à un type de public particulier (jeunes, personnes isolées, détenus, patients hospitalisés sous contrainte, étrangers, etc.). Depuis 2020, l’État poursuit la démarche d’optimisation du maillage territorial des lieux d’accès au droit. Il s'agit à la fois d’accompagner la transformation numérique du service public de la justice par un soutien aux publics les plus en difficulté, et de coordonner le réseau des PAD et des RAD avec la constitution du réseau des maisons France Service que la circulaire du Premier ministre du 1er juillet 2019 a engagée. Ainsi les CDAD sont associés au développement des maisons France services, qui délivrent en un même lieu une offre de proximité à l’ensemble des usagers et au sein desquelles sont créées des permanences d’accès au droit.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2022 -->
 
 ## AXE 4 : PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES
 
@@ -1258,7 +1221,6 @@ En cohérence avec les dispositifs développés par les ministères en charge de
 Dans 80 grands quartiers sans mixité sociale, des « cités éducatives » sont mises en place à la rentrée 2019 grâce à la mobilisation de tous autour de l’école. L’équipe à la tête de ces « cités éducatives » élaborera et animera une stratégie pour améliorer les conditions d’éducation dans les quartiers : accueil petite enfance, santé et action sociale, temps péri-et extrascolaires, PRE, etc. En outre, ces cités veilleront à garantir la continuité éducative : implication des parents, enseignants, éducateurs, travailleurs sociaux, mentors, etc.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 43 -->
 
 ### 2. Favoriser l’intégration par la lutte contre les discriminations sociales et culturelles
 
@@ -1291,7 +1253,6 @@ La mobilisation nationale pour les habitants des quartiers du 18 juillet 2018 pr
 - la pratique collective d’un instrument en formation orchestrale est développée en s’appuyant, en particulier, sur l’expérience de deux structures : Démos et Orchestre à l’école. Le nombre de pupitres de Démos passera de 30 à 75 à l’horizon 2021, et le nombre d’orchestres à l’école s’élèvera à 1 480 contre 1 230 actuellement. À terme, 7 500 enfants seront bénéficiaires de la méthodologie de Démos, et 36 500 élèves participeront à un orchestre à l’école. Sur l’année scolaire 2018/2019, l’association Orchestre à l’école a déployé 88 nouveaux projets, dont 18 en QPV représentant au total 226 classes, soit 5 650 élèves de QPV concernés. De même, la Philharmonie de Paris avec « Démos » a permis l’installation en 2018/2019 de 32 orchestres, soit près de 3 000 musiciens, dont 2 500 vivent en QPV.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2022 -->
 
 La mobilisation renforcée des bibliothèques et des médiathèques est également prévue, y compris dans la dimension civique et citoyenne de leurs activités : en 2017, plus de 35 % des contrats territoire-lecture ont porté sur un territoire intégrant majoritairement des quartiers prioritaires.
 
@@ -1312,7 +1273,6 @@ Le programme de réussite éducative est considéré par les acteurs locaux comm
 Les collèges des réseaux de l’éducation prioritaire (REP+ et REP) bénéficient de moyens supplémentaires importants pour accompagner cette politique, qui vise à réduire les écarts de réussite entre les élèves scolarisés dans ces réseaux et les autres élèves, notamment en ce qui concerne l’obtention du diplôme national du brevet (DNB). En 2018-2019, 40 % des collégiens des réseaux d’éducation prioritaire renforcés (REP+) ont, en outre, bénéficié du dispositif « devoirs faits », temps d’étude accompagné après la classe, proposé aux collégiens volontaires depuis l’automne 2017 et gratuit pour les familles, pour 29 % de l’ensemble des collégiens.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 45 -->
 
 ### INDICATEUR 1.3
 
@@ -1362,7 +1322,6 @@ Les écarts observés entre les taux de réussite des élèves de l’éducation
 Dans un contexte de baisse des taux de réussite au diplôme national du brevet en 2019 (-0,8 point en REP+, -1,1 point en REP et -0,7 point hors éducation prioritaire), les « écarts de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP » (indicateur 1.3) ont été caractérisés par une relative stabilité : l’écart entre REP+ et hors EP est resté sans changement par rapport à 2018 (-11,7 points), mais se situait en-deçà de la prévision 2019 actualisée au PAP 2020, soit -10,5 points ; pour sa part, l’écart entre REP et hors EP était en légère augmentation à -7,7 points (contre -7,3 points en 2018), là encore en retrait par rapport à la prévision 2019 actualisée, fixée à -6 points.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2022 -->
 
 La prévision pour 2020 est maintenue : elle traduit une réduction attendue des écarts du même ordre de grandeur entre REP et hors EP d’une part (de -7,7 points en 2019 à -5 points pour 2020), et entre REP+ et hors EP d’autre part (de -11,7 points en 2019 à -9 points pour 2020). Les cibles fixées pour 2023 s’appuient sur les dispositifs permettant d’accompagner de façon plus personnalisée les élèves qui en ont le plus besoin, notamment à travers l’amplification du dispositif « Devoirs faits », dont les effets doivent permettre d’anticiper une réduction encore plus marquée des écarts de réussite selon le secteur d’enseignement. Un passage de -9 points à -8 points pour l’écart entre REP+ et hors EP, et de -5 points à -4 points pour l’écart entre REP et hors EP est ainsi attendu.
 
@@ -1403,7 +1362,6 @@ En 2015, sont entrées simultanément en vigueur la réforme de la géographie d
 La réalisation 2020 relative au taux de réussite au diplôme national du brevet présente une évolution positive. De 2019 à 2020, la différence de taux de réussite au brevet des collèges des élèves scolarisés en collège REP +, par rapport aux élèves scolarisés hors QPV, est passée de -13,2 points à -8,0 points soit une diminution de l’écart de 5,2 points. Il est à noter qu’à la session 2020 le diplôme national du brevet (DNB) a été décerné uniquement en prenant en compte les notes obtenues au contrôle continu en raison du Covid-19 et des restrictions sanitaires imposées pour limiter la propagation du virus. Au niveau global, le taux de réussite à l’examen avait progressé de quatre points à 90,5 %. Ainsi, la comparaison des résultats de la session 2020 du DNB avec ceux des sessions antérieures doit être réalisée avec prudence.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 47 -->
 
 Un des objectifs de la loi Refondation pour l’école est de réduire à moins de 10 % les écarts de réussite scolaire entre les écoles et établissements en éducation prioritaire et les autres.
 
@@ -1453,7 +1411,6 @@ Compte-tenu de la crise sanitaire, les épreuves écrites et orale ont été sup
 Les écarts observés entre les taux de réussite des élèves de l’éducation prioritaire (EP) et ceux des élèves scolarisés hors EP montrent que l’origine sociale pèse sur la réussite au DNB et que le collège ne parvient pas à enrayer complètement les conséquences scolaires des inégalités sociales. C’est pourquoi l’accompagnement des élèves, notamment les plus fragiles, est primordial : la mesure « devoirs faits », qui a vocation à être renforcée pour les élèves qui en ont le plus besoin, constitue de ce point de vue un levier majeur de réduction des écarts de performance.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2022 -->
 
 Les résultats de la session 2020 sont marqués par une réduction sensible de l'écart entre les taux de réussite des élèves de l'EP et ceux des élèves hors EP. Le taux de réussite a en effet augmenté de 5,9 points entre 2019 et 2020 pour les élèves scolarisés en REP ; de 7,9 points pour ceux scolarisés en REP+ ; et de 1,2 point pour les élèves hors EP. L'écart de taux de réussite entre REP+ et hors EP est donc passé de -11,7 points en 2019 à -7,3 points en 2020 ; l'écart entre REP et hors EP passant de -7,7 points à -5,2 points dans le même temps.
 
@@ -1487,7 +1444,6 @@ Source des données  : MENJS – DEPP.
 Champ  : enseignement public, France métropolitaine + DROM.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 49 -->
 
 Mode de calcul :
 
@@ -1532,7 +1488,6 @@ Aux niveaux national et académique, des actions ont été engagées depuis la r
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1571,7 +1526,6 @@ En 2017, 2018 et 2019, l’effort en faveur de l’éducation prioritaire s’es
 Deux nouvelles mesures, annoncées par le Président de la République en 2019, sont progressivement mises en place : d’une part, le dédoublement des classes de grande section de maternelle en REP+ et en REP, qui a pour effet d’accroître les écarts de taux d’encadrement entre EP et hors EP ; d’autre part, la limitation à 24 élèves de l’effectif des classes de grande section de maternelle, de CP et de CE1 hors EP, une mesure dont l'impact est  inverse à celui de la précédente et tend à limiter les écarts de taux d’encadrement entre EP et hors EP, comme en témoignent les réalisations 2020 : l’écart entre REP+ et hors EP s’établit à -4,98, celui entre REP et hors EP à -4,78.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 51 -->
 
 Ainsi, les prévisions 2021 actualisées ainsi que les prévisions 2022 sont ajustées pour tenir compte des réalisations 2020 : les écarts entre REP+ et hors REP+/REP sont fixés respectivement à -5,4 et -5,6, ceux entre REP et hors REP+/REP à -4,9 et -5,4.
 
@@ -1590,7 +1544,6 @@ Un des enjeux majeurs de la politique sportive est de développer la pratique du
 En revanche, pour 2020, avec la généralisation des Projets Sportifs Fédéraux (PSF) à l’ensemble des fédérations, la lecture des objectifs et indicateurs prévisionnels doit être appréciée avec prudence.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2022 -->
 
 ### INDICATEUR DPT-165-8653
 
@@ -1642,7 +1595,6 @@ La définition des territoires prioritaires s’appuie sur :
 - La géographie de la ruralité ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES Ville DPT 53 -->
 
 - Les territoires intégrés dans les programmes de l’Agence nationale de la cohésion des territoires (ANCT) : Action Cœur de ville et Petites villes de demain (ou autre dispositif défini par le gouvernement comme prioritaire) ;
 
@@ -1697,7 +1649,6 @@ Source des données : les données sont issues de la base de données « Elisa
 Mode de calcul : nombre de missions démarrant en année n, réalisées par des volontaires bénéficiant de l’indemnité complémentaire /nombre de missions démarrant en année n.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ville DPT PROMOUVOIR LA RÉUSSITE ÉDUCATIVE ET L'ÉGALITÉ DES CHANCES PLF 2022 -->
 
 L’indemnité complémentaire est attribuée aux boursiers de l’échelon V ou +, aux bénéficiaires du RSA et aux membres d’un foyer bénéficiaire du RSA.
 
@@ -1726,7 +1677,6 @@ La part de la population des jeunes issus des Quartiers Politique de la Ville (Q
 Là encore la prévision 2021 est limitée à hauteur de la réalisation 2019 soit 13 % et   la prévision pour 2022 de 14 % identique à la prévision initiale pour 2021.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 55 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1810,10 +1760,8 @@ Là encore la prévision 2021 est limitée à hauteur de la réalisation 2019 so
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 57 -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1840,7 +1788,6 @@ La géographie prioritaire, les contrats de ville 2014-2020 et les diverses disp
 Le plan de mobilisation nationale en faveur des habitants des quartiers se décline depuis 2019 dans tous les champs de l’action publique, notamment, au titre du programme 147, à travers l’amplification du nouveau programme de rénovation urbaine (NPNRU) désormais doté de 12 Md€, le lancement des 80 cités éducatives, le financement de 44 associations pour essaimer des actions innovantes à travers l’appel à manifestation d’intérêt « Tremplin Asso », le déploiement de 1 000 nouveaux postes d’adultes relais et de 760 nouveaux postes FONJEP ou encore le développement d’une plate-forme destinée à faciliter l’accès aux stages de 3ème.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 59 -->
 
 Ces mesures ont permis de s’appuyer sur des acteurs et des dispositifs réactifs pour répondre aux enjeux éducatifs, de santé, d’emploi et de lien social dans les quartiers au moment de la crise sanitaire de la COVID-19 en 2020, notamment par le déploiement de crédits exceptionnels pour financer l’achat de tablettes et lutter contre la fracture numérique, par le soutien aux petites associations de proximité essentielles au maintien du lien social ou au travers du programme « Vacances Apprenantes » décliné dans « Quartiers d’Eté », dont les actions ont touché près d’un jeune sur trois dans les quartiers.
 
@@ -1867,7 +1814,6 @@ Prévus à l’article 6 de la loi n° 2014-173 du 21 février 2014 de programma
 - un pilier « développement de l’activité économique et de l’emploi », avec pour objectif la réduction de moitié sur la durée du contrat des écarts de taux de chômage entre les territoires prioritaires et l’agglomération de référence, en particulier au bénéfice des jeunes.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Trois priorités transversales sont déclinées dans chacun des trois piliers du contrat : la jeunesse, l’égalité femmes/hommes et la lutte contre les discriminations liées à l’origine et à l’adresse.
 
@@ -1892,7 +1838,6 @@ L’action 3 comprenait également certains crédits de fonctionnement spécifiq
 Les crédits relatifs aux dépenses locales portant sur les études, les formations ou encore les évaluations sont repris dans l’action 1 pilotage et ingénierie.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 61 -->
 
 ### Action 4 : Rénovation urbaine et amélioration du cadre de vie
 
@@ -1935,7 +1880,6 @@ Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction 
 Les préfets, représentants de l’État, sont également les délégués territoriaux de l’agence nationale pour la rénovation urbaine (ANRU) et de l’ANCT.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p062-t172 pages=62 -->
 - **Titre** : P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
@@ -1966,7 +1910,6 @@ Cependant, des interventions complémentaires sont apparues nécessaires pour po
 C'est à cet effet que la loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine a lancé un nouveau programme national de renouvellement urbain (NPNRU) dans les quartiers situés dans la nouvelle géographie prioritaire de la politique de la ville, laquelle englobe des sites insuffisamment ou non encore traités par PNRU initial, au sein desquels la pauvreté et les dysfonctionnements urbains s'accumulent. Ce programme, qui couvre la période 2014-2024, est désormais doté de 12 Md€.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 63 -->
 
 En 2018, le conseil d’administration de l’ANRU a approuvé la mise en place de nouveaux dispositifs pour faciliter la contractualisation et le démarrage des projets : pré-conventionnement pour un démarrage rapide des opérations les plus urgentes avant la signature de la convention globale ; possibilité pour les EPCI comportant un nombre important de quartiers en renouvellement urbain de réaliser une convention-cadre à compléter au fur et à mesure par des conventions de projet ; possibilité d’accorder un « mandat » au délégué territorial de l’ANRU pour la finalisation d’un projet.
 
@@ -1995,7 +1938,6 @@ L’État a décidé de mobiliser des moyens substantiels pour développer des i
 Hors Île-de-France, deux appels à projets organisés en 2009 et en 2010, ont été dotés respectivement de 800 M€ (dont 260 M€ au titre de la dynamique « Espoir Banlieues ») et 590 M€. Ils ont respectivement permis de contribuer au financement de 52 projets dont 37 concourent au désenclavement des quartiers sensibles et de 78 projets, dont 51 au bénéfice des quartiers prioritaires. Un troisième appel à projets, doté de 450 M€, a été lancé en mai 2013, pour soutenir les projets de transports collectifs et de mobilité durable portés par les collectivités locales. Une majoration du taux de subvention pouvant aller jusqu'à 10 % s'appliquera pour les projets qui contribueront à l'amélioration de la desserte des quartiers prioritaires de la politique de la ville. L'ensemble des projets a été examiné par un comité technique fin 2013.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En Île-de-France, une convention spécifique a été conclue en octobre 2008, mobilisant une enveloppe de 220 M€ au bénéfice de quatre projets structurants : le débranchement du tramway T4 vers Clichy-Montfermeil, la tangentielle Nord entre Sartrouville et Noisy-le-Sec, le tram-train Massy-Evry et la liaison RER D/RER B dite « barreau de Gonesse ». Ces projets sont désormais intégrés dans le nouveau protocole spécifique « transport » signé le 19 juillet 2013 entre l'État et la région Île-de-France. Ce protocole comprend d'une part la réalisation du plan de mobilisation pour les transports collectifs qui regroupe l'ensemble des projets de modernisation et de développement du réseau existant, et d'autre part la réalisation du « Grand Paris Express » qui comporte 72 nouvelles gares, dont 30 sont situées à proximité immédiate de quartiers en rénovation urbaine.
 
@@ -2014,7 +1956,6 @@ Enfin, dans le cadre des contrats de ville, des conventions ont été signées e
 L’abattement de TFPB s’accompagne d’un mécanisme de compensation des moins-values de recettes fiscales à hauteur de 40% pour les collectivités concernées.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 65 -->
 
 ### 3. La recherche de l’équilibre de l’offre de logements et du peuplement au sein des agglomérations
 
@@ -2043,7 +1984,6 @@ Si l’effort des communes, à l’échelle nationale, pour construire plus de l
 La loi relative à l’égalité et à la citoyenneté du 27 janvier 2017 vise à favoriser une application homogène du dispositif SRU, à mieux articuler l’action de l’État vis-à-vis des communes en retard de développement de l’offre de logements sociaux et à préciser les conditions de mobilisation des outils devant permettre leur production effective. En outre, ces dispositions ont pour effet de recentrer l’application du dispositif SRU sur les territoires où la pression sur la demande de logement social le justifie réellement et d’éviter qu’il ne trouve à s’appliquer dans des communes éloignées des bassins de vie et d’emploi par une desserte insuffisante en transport en commun. Ainsi, en améliorant l’opérationnalité des dispositifs existants, la mise en œuvre de ces dispositions favorisera une meilleure répartition de l’effort national, dans le cadre d’un dispositif SRU cohérent avec les contextes locaux.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Toutefois, une majorité des 1 111 communes encore soumises en 2021 à des obligations de rattrapage (dont 806 communes soumises à 25 % et 305 communes soumises à 20 %) ne pourra satisfaire à l’obligation de disposer du taux légal de logements locatif sociaux à l’échéance de 2025.
 
@@ -2070,7 +2010,6 @@ Les projets de rénovation / renouvellement urbain (PRU) participent au rééqui
 Véritable outil d’accompagnement, le PLH permet de définir les modalités de reconstitution de l’offre locative et de diversification de l’offre de logements dans et principalement hors, des QPV. Il donne également l’occasion de s’interroger sur les politiques de peuplement au sein du parc social et d’offrir des possibilités de parcours résidentiels ascendants aux ménages relogés. Depuis la loi ELAN, le PLH doit également contenir des éléments de réflexion sur le logement intermédiaire.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 67 -->
 
 Dans le cadre du PNRU, les PRU ont été signés par les communes, mais la loi de programmation pour la ville et la cohésion urbaine a prévu des contrats de ville et des projets de renouvellement urbain impliquant plus fortement les EPCI, qui sont amenés à devenir le périmètre de mise en œuvre au niveau local de la politique de l’habitat et du logement.
 
@@ -2097,7 +2036,6 @@ L’article 97 de la loi « ALUR » rétablit notamment les conférences interco
 Ces conférences, qui, depuis la loi « Égalité-citoyenneté » sont créées sur le ressort territorial des EPCI tenus d’élaborer un programme local de l’habitat, des EPCI compétents « habitat » comportant au moins un QPV sur leur territoire, de la métropole de Lyon, des établissements publics territoriaux (EPT) de la Métropole du Grand Paris (MGP) et de la Ville de Paris – qui établit, elle, une conférence du logement-, adoptent, en tenant compte de l'objectif de mixité sociale des villes et des quartiers, des orientations concernant notamment :
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - les objectifs en matière d'attributions de logements et de mutations sur le patrimoine locatif social présent ou prévu sur le ressort territorial de l'EPCI ;
 
@@ -2132,7 +2070,6 @@ Au 31 décembre 2019 la part des EPCI ayant créée leur conférence intercommun
 Elle a réformé les procédures de demande d’un logement social en introduisant plus de lisibilité, de simplicité, de transparence et d’efficacité dans les processus d’attribution des logements sociaux par la mise en place au niveau intercommunal d’un système partagé de gestion de la demande.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 69 -->
 
 Les mesures de la loi Égalité et Citoyenneté, entrée en vigueur le 27 janvier 2017, n’ont pas complètement produit leurs effets : ainsi, et notamment, la part des ménages appartenant au 1er quartile des demandeurs aux ressources les plus faibles est passée de 14, 60 % des attributions hors QPV au 31/12/2016 à 19 % au 31/12/2017, cette part représente 15 % au 31/12/2019.
 
@@ -2149,7 +2086,6 @@ L’État intervient sur l’habitat privé dans certains secteurs prioritaires 
 L'article 3 de la loi de programmation pour la ville et la cohésion urbaine modifie la loi du 1 er août 2003 d'orientation pour la ville et la rénovation urbaine afin de permettre l'articulation des actions menées par l'ANRU avec d'autres acteurs pour prévenir la dégradation des copropriétés dégradées et favoriser le traitement de l'habitat indigne. Une convention a été signée entre l’Agence nationale de l’habitat et l’ANRU le 4 mai 2015 pour mieux coordonner les interventions des deux agences dans les quartiers présentant de forts enjeux en matière d’habitat dégradé ou de copropriétés en difficulté. Cette convention est en cours d’actualisation entre les deux agences, pour améliorer et renforcer l’articulation de leurs interventions sur les copropriétés dégradées dans le cadre du Plan Initiative Copropriétés. Pour rappel, ce plan lancé en 2018 prévoit la mobilisation de 2,7Md€ sur 10 ans (2018-2028) pour le redressement des copropriétés les plus en difficultés sur le territoire. Il associe l’Anah (principal financeur avec 2Md€), Action Logement, le réseau Procivis, la Banque des Territoires, CDC Habitat et l’ANRU.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Enfin, le titre II de la loi ALUR, « lutter contre l’habitat indigne et les copropriétés dégradées », renforcé par plusieurs dispositions de la loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté, permet de compléter les dispositifs existants pour une intervention plus efficace. Les mesures s’articulent autour de deux volets :
 
@@ -2188,7 +2124,6 @@ D’autres ORCOD IN ont été engagées depuis :
 - Le décret n° 2021-638 du 20 mai 2021 a déclaré d'intérêt national l'opération de requalification de copropriétés dégradées du quartier du « parc de la Noue » à Villepinte, la convention étant en cours de signature.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 71 -->
 
 Une ORCOD-IN supplémentaire est à l’étude dans le sud-est de la France sur la commune de Nîmes autour du quartier Pissevin.
 
@@ -2229,7 +2164,6 @@ Le programme « Infrastructures et services de transport » porte à la fois sur
 En matière de transports collectifs urbains, l’État contribue financièrement, via l’Agence pour le financement des infrastructures de transport de France (AFITF), au développement des infrastructures de transport. Pour la région Île-de-France les financements s’inscrivent dans le cadre des contrats de plan État-Région (CPER) ; hors Île de France via des appels à projets sur les transports urbains.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La Société du Grand Paris (SGP), opérateur rattaché au P203 au même titre que l’AFITF, participe également à cette politique publique dans le cadre du projet du Nouveau Grand Paris.
 
@@ -2258,7 +2192,6 @@ Parmi les 99 projets du troisième appel à projets de 2013 doté de 450 M€, 
 Un quatrième appel à projets en faveur des transports collectifs en site propre et pôles d’échanges multimodaux a été lancé en décembre 2020 pour la période 2021-2025. L’annonce des lauréats a eu lieu début octobre 2021, récompensant 162 projets qui bénéficieront d’une enveloppe totale de 900 M€ (dont 450 M€ au titre du plan France Relance). Son cahier des charges prévoit un bonus de subvention lié à la desserte des quartiers prioritaires de la politique de la ville. Ainsi, comme en Île-de-France, la politique d’aide de l’État a donc connu une continuité dans le temps.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 73 -->
 
 En dehors des aides à ces grands projets, l’État a notamment travaillé sur l’élaboration d’un outil de mesure de l’enclavement des quartiers afin d’améliorer la connaissance des conditions de desserte de ces quartiers en transport en commun.
 
@@ -2303,7 +2236,6 @@ La finalité de ce programme est d’améliorer les conditions de vie des popula
 - L’accès au logement des ultramarins ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - La promotion d’un habitat décent, adapté et sûr aux résidents ultramarins et notamment aux plus modestes d’entre eux par des mesures spécifiques en faveur de la construction et de l’amélioration de logements sociaux et par une action forte de lutte contre l’habitat insalubre et indigne.
 
@@ -2340,7 +2272,6 @@ En 2020, le nombre de logements sociaux neufs (LLS et LLTS) financés est passé
 - 1 531 logements locatifs très sociaux (LLTS) contre 2 036 en 2019.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 75 -->
 
 Les logements locatifs sociaux font également l’objet d’une politique volontariste de réhabilitation. En 2020, 1 687 logements ont été subventionnés dans le cadre de la politique de rénovation du parc locatif social. Les réhabilitations sont néanmoins rendues plus coûteuses du fait la présence d’amiante dans les immeubles anciens, et des contraintes de mise aux normes parasismiques.
 
@@ -2363,7 +2294,6 @@ Un an après la publication du Livre bleu outre-mer, qui traduit l’ensemble de
 - aux partenariats au-delà du niveau régional, en incluant le niveau départemental et surtout les établissements publics de coopération intercommunale (EPCI) ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - avec la prise en compte de façon transversale des 17 objectifs de développement durable, et plus particulièrement des besoins spécifiques des personnes en situation de handicap et l’approche intégrée de l’égalité femmes-hommes.
 
@@ -2408,7 +2338,6 @@ La crise sanitaire et ses conséquences sur la situation économique ont particu
 L’exercice 2022 sera par ailleurs marqué par la poursuite et l’amélioration des mesures déployées dans le champ de l’emploi et de la formation des jeunes. Ces actions permettront, en cette période marquée par de nombreuses mutations, de donner à chaque jeune l’opportunité de trouver un emploi, une formation ou un accompagnement vers l’emploi adapté à ses besoins. La politique en faveur des jeunes reposera sur la poursuite de l’effort engagé en 2020 et en 2021 en faveur de l’insertion des jeunes dans le cadre du plan #1jeune1solution. Si la situation économique s’améliore, il subsiste en effet un grand nombre de jeunes ni en études, ni en emploi, ni en formation touchés par une inactivité de longue durée. Cette tendance de fond se conjugue à un risque d’afflux de jeunes sur le marché du travail compte-tenu du nombre élevé de jeunes étudiants ayant poursuivi leurs études l’année dernière.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 77 -->
 
 #### Animation du service public de l’emploi
 
@@ -2429,7 +2358,6 @@ La convention quinquapartite entre l’État, Pôle emploi, Chéops, l’Agefiph
 Les travaux menés dans le cadre du SPE en 2022 viseront également à cibler les actions d’accompagnement sur les personnes rencontrant les difficultés d’insertion les plus importantes à l’issue de la crise.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ainsi, il est prévu d’améliorer et adapter l’offre de service de Pôle emploi en direction d’une part des demandeurs d’emploi (diagnostic approfondi et actualisé des besoins du demandeur d’emploi, offre personnalisée et différenciée en fonction des besoins, notamment pour les personnes les plus éloignées de l’emploi avec un effort accru vers l’accompagnement global et à destination des jeunes, mutation vers une approche de compétence) et d’autre part des entreprises (mobilisation renforcée en faveur des entreprises et des secteurs qui connaissent des difficultés de recrutement) afin de faire face aux conséquences de la crise.
 
@@ -2446,7 +2374,6 @@ Le programme 102 continuera également, comme les années précédentes, à port
 Dans la continuité des exercices précédents, la mise en place du Fonds d’inclusion dans l’emploi (FIE) sera confortée en 2022. Le FIE regroupe au niveau régional les moyens d’interventions relatifs aux parcours emploi compétences, à l’insertion par l’activité économique et aux entreprises adaptées. Ce fonds permet de donner aux préfets de région des marges de manœuvre pour favoriser une meilleure articulation des outils de parcours individualisés d’accès à l’emploi et pour s’adapter au plus près aux problématiques territoriales. Depuis le début de l’année 2018, il est possible de mobiliser des moyens du Fonds d’inclusion dans l’emploi (FIE) au bénéfice d’initiatives territoriales à caractère innovant en matière de création ou d‘accès à l’emploi. Cette possibilité est maintenue pour 2022 afin de consolider la territorialisation des politiques d’insertion permise par la globalisation des moyens au sein du FIE.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 79 -->
 
 Contrats aidés et renforcement des compétences
 
@@ -2467,7 +2394,6 @@ La loi du 14 décembre 2020 relative au renforcement de l'inclusion dans l'emp
 Afin de soutenir la stratégie de croissance de l’IAE, les moyens déployés par l’État ont été significativement augmentés dès l’année 2019 et intensifiés en 2020 et 2021 avec plus d'un milliard d'euros de crédits budgétaires. Le PLF 2022 conforte cette dynamique en assurant le financement de l’IAE à hauteur de 1,3 Md € en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le Plan d'investissement dans les compétences (PIC) constitue, avec un budget dédié, un levier supplémentaire pour enrichir le contenu en formation des parcours en IAE. La signature en mai 2018 d’un accord-cadre entre le secteur et les organismes paritaires collecteurs agréés (OPCA) – devenus depuis les opérateurs de compétences (OPCO) – a engagé une mobilisation à plus grande échelle de la dynamique de formation pour les salariés en IAE à hauteur de 260 M€. Cet effort se poursuit en 2022 pour conforter cette dynamique.
 
@@ -2504,7 +2430,6 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2022 s’inscri
 - plusieurs programmes du PIC renforcent l’efficacité des démarches d’amélioration et de territorialisation en faveur de l’accès des jeunes à l’emploi. Ainsi, les actions prévues pour le repérage des jeunes les plus en difficulté engagées en 2019 se poursuivent en 2022 dans le cadre d’une 2nde vague d’appels à projets dotés de 40 M€. En complément de la dimension territoriale de cet appel à projets, un volet national vise à « aller vers » les publics dits « invisibles » à travers des « maraudes » dans l’espace numérique, afin de prendre en compte la présence plus importante des jeunes dans l’espace numérique, amplifiée par la crise. Le plan finance également des parcours supplémentaires au sein du réseau des écoles de la 2 ème chance (E2C) ou de l’Établissement pour l'insertion dans l'emploi (EPIDE) ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 81 -->
 
 - un ensemble de mesures d’ampleur à destination des jeunes a été mis en œuvre dans le cadre du plan #1jeune1solution pour faire face aux crises sanitaire et économique traversées depuis mars 2020. Le plan renforce plusieurs dispositifs mis en œuvre grâce aux crédits portés dans le programme 102. En 2021, les moyens supplémentaires alloués aux missions locales ont porté l’ambition du renforcement des entrées en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) et en Garantie jeunes. Cette ambition sera poursuivie en 2022 et assurée par le déploiement d’une enveloppe de 689,26 M€ en autorisations d’engagement et 596,78 M€ en crédits de paiements à destination des missions locales permettant notamment l’accompagnement de 200 000 nouveaux bénéficiaires en Garantie jeunes ;
 
@@ -2533,7 +2458,6 @@ Le programme 103 comporte plusieurs objectifs :
 - le soutien de la dynamique de l’alternance au service de l’insertion dans l’emploi.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Dans le cadre de la sortie de crise progressive anticipée en 2022, la priorité du programme est d’accompagner les entreprises dans la transformation de leur activité et les actifs dans le développement de leurs compétences, pour s’adapter aux évolutions des différents pans de notre économie.
 
@@ -2552,7 +2476,6 @@ En juin 2020 a été lancé un accompagnement des branches professionnelles en t
 Le programme conforte également les TPE/PME dans leur processus de recrutement, d’optimisation de leur démarche de gestion prévisionnelle des emplois et des compétences et de professionnalisation de leur fonction RH, via notamment la prestation « conseil en ressources humaines des TPE/PME », cofinancée par l’État. L’instruction du 8 mars 2016 relative à cette prestation a été remplacée par l’instruction du 4 juin 2020 permettant ainsi d’actualiser les thèmes d’intervention dans le contexte de crise sanitaire pour soutenir et organiser la reprise de l’activité. Fin juin 2021, soit un an après la mise en œuvre de cette nouvelle instruction, plus de 4  000 entreprises ont pu bénéficier de cet accompagnement avec un objectif de près de 8 000 entreprises d’ici la fin de l’année 2021. Cette ambition est maintenue en 2022.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 83 -->
 
 ### Édifier une société de compétences
 
@@ -2579,7 +2502,6 @@ L’action de l’État en direction des habitants des quartiers prioritaires de
 Après un démarrage en 2020, suivi d’une phase de ralentissement pendant les premiers mois de la crise sanitaire, le dispositif a retrouvé une forte dynamique au troisième trimestre, permettant d’atteindre la cible annuelle. L’année 2020 a également été marquée par l’entrée en vigueur à compter du 15 octobre des « Emplois francs+ », revalorisation temporaire du montant de l’aide versée pour le recrutement d’un jeune de moins de 26 ans dans le cadre du Plan 1 jeune 1 solution jusqu’au 31 mai 2021. Ainsi, en 2020, 22 544 emplois francs ont été signés dont 716 emplois francs+.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’effort s’amplifie en 2021 avec un objectif de 29 200 emplois francs signés. Au total, depuis le lancement de l’expérimentation et à fin juillet 2021, 57 699 emplois francs avaient été conclus, dont 80 % sous forme de CDI.
 
@@ -2604,7 +2526,6 @@ L’année 2020 s’est donc caractérisée par une augmentation sans précéden
 Les résultats exceptionnels constatés en matière d’apprentissage doivent s’intégrer dans une logique de soutenabilité financière du système créé par la loi du 5 septembre 2018. Afin de donner de la visibilité aux acteurs de l’apprentissage dans cette période de crise, la ministre du travail s’est engagée à maintenir les niveaux de prise en charge des contrats d’apprentissage pour l’année 2021. Toutefois, l’accroissement du nombre de contrats conclus dans notre pays ne doit pas conduire à la mise en péril de la soutenabilité de la politique de soutien à l’alternance.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 85 -->
 
 Aussi, des travaux ont été lancés par le Gouvernement et France compétences, et notamment l’analyse de la comptabilité analytique des CFA, dont la transmission annuelle à l’opérateur est désormais obligatoire. Les résultats obtenus viendront éclairer les pouvoirs publics sur le niveau de prise en charge pertinent par les branches, et ainsi renforcer le pouvoir de recommandation détenu par France compétences dans cet exercice de positionnement, qui vise à assurer la convergence interbranches, garantie de l’harmonisation et de la soutenabilité du modèle de financement.
 
@@ -2637,7 +2558,6 @@ Les actions en faveur du commerce de proximité et de l’artisanat s’inscriva
 La loi de finances pour 2019 a acté la mise en « gestion extinctive » du dispositif. La trésorerie de l’ASP, en charge des paiements du FISAC, couvre depuis le besoin de décaissement du fonds. Suite à la liquidation du FISAC, aucun crédit n’a été prévu en LFI 2021 et ne l'est en PLF 2022.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Des dispositifs ont pris le relais du FISAC, notamment développés par les régions, financeurs de premier niveau des entreprises.
 
@@ -2669,7 +2589,6 @@ Cette action s’appuie à la fois sur :
 - le dispositif mis en place par les 101 conseils départementaux de l’accès au droit – CDAD – et par le conseil de l’accès au droit de Saint-Martin et de Saint-Barthélemy – CAD -, qui sont des groupements d’intérêt public présidés par le président du tribunal judiciaire du chef-lieu du département. Les CDAD et le CAD sont chargés de mettre en place un système structuré d’information générale des personnes, d’aide dans l’accomplissement de toute démarche, d’assistance à la rédaction et de consultations juridiques, à destination des publics les plus en difficulté, et notamment des habitants des territoires défavorisés objets de la politique de la ville. Le dispositif bâti par les CDAD et le CAD comportait, fin 2019, 1 831 point-justice, situés au plus près des populations fragilisées (jeunes, personnes âgées, femmes victimes de violences conjugales, étrangers, personnes démunies, etc.), en particulier dans les territoires relevant de la politique de la ville. En 2020, près de 391 800 personnes ont été reçues dans les point-justice pour une information ou une consultation juridique gratuite. Depuis 2016, le ministère de la justice a développé un dispositif de consultations et d’informations juridiques préalables ou alternatives à la saisine du juge qui sont dispensées au sein des tribunaux judiciaires par des avocats et par des associations afin d’orienter vers les modes alternatifs de règlement des différends et de fluidifier, le cas échéant, le circuit de l’aide juridictionnelle. Les CDAD et le CAD développent aussi des actions de sensibilisation du public en matière de lutte contre les discriminations et contre le racisme, l'antisémitisme et la xénophobie ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 87 -->
 
 - les 148 maisons de justice et du droit – MJD – existant en juin 2021 qui assurent une présence judiciaire de proximité en milieu urbain comme en milieu rural. Ces structures permettent d’apporter des réponses de proximité aux habitants des quartiers en difficulté des grandes agglomérations, concourent à la prévention de la délinquance et à l’aide aux victimes, garantissent aux citoyens un accès au droit et favorisent les modes alternatifs de règlement des litiges du quotidien. Les MJD ont reçu plus de 728 000 personnes en 2020 dont environ 304 000 personnes pour une information juridique de premier niveau délivrée par le personnel permanent et près de 220 000 personnes pour l’accès au droit.
 
@@ -2704,7 +2623,6 @@ En outre, le programme 101 finance quatre dispositifs :
 - les mesures de « justice restaurative ». En réaffirmant la place de la victime et en recherchant des solutions d’apaisement social, les mesures de justice restaurative cherchent à responsabiliser l’auteur de l’infraction, dans un but de lutte contre la récidive.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les associations ont également conduit dans les quartiers de la politique de la ville des actions spécifiques en matière de lutte contre les violences intrafamiliales et les discriminations, le racisme, les discriminations entre les femmes et les hommes, qui constituent des axes prioritaires de la politique de la ville formalisés parfois dans le cadre des contrats de ville.
 
@@ -2748,7 +2666,6 @@ Conseils départementaux de l’accès au doit
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 89 -->
 
 PRESENTATION DU PROGRAMME A LA POLITIQUE DE LA VILLE
 
@@ -2783,7 +2700,6 @@ Elle a pris part aux travaux conduits par le secrétariat général du comité i
 Parallèlement, la DPJJ s’est investie sur des ateliers relatifs à l’éducation, à l'insertion sociale et professionnelle, à la citoyenneté et à la sécurité[6] et collabore régulièrement  avec le SG-CIPDR et l’agence nationale de la cohésion des territoires (ANCT) dans le cadre d’une cellule nationale particulièrement investie sur les actions de rapprochement entre les forces de sécurité de l’État et la population (et tout particulièrement les jeunes).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 À ce titre, elle bénéficie des engagements réciproques issus de la convention entre les ministères de la ville et de la justice, signée en juillet 2013, qui prévoit notamment :
 
@@ -2808,7 +2724,6 @@ Le rôle central des missions locales, renforcé en matière d'insertion sociale
 Par ailleurs, la DPJJ a été impliquée dans le déploiement de l’expérimentation de la garantie jeunes, mise en œuvre par les missions locales et coordonnée par la délégation générale à l'emploi et à la formation professionnelle (DGEFP). Un suivi régulier de cette mise en œuvre (réalisation de bilans nationaux qui ont fait l’objet d’échanges avec la DGEFP) a été réalisé tout au long de l’expérimentation par la DPJJ. Les services déconcentrés ont été également tenus informés des déclinaisons territoriales de cette mesure. Cette implication des services de la PJJ dans la mise en œuvre est d’autant plus importante que suite à la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, dite « loi Travail », la garantie jeunes est désormais un droit inscrit dans le code du travail ouvert aux jeunes de 16 à 25 ans sous réserve de conditions dans le cadre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 91 -->
 
 En outre, en déclinaison de la stratégie nationale de prévention et de lutte contre la pauvreté, une obligation de formation jusqu’à 18 ans, dans le prolongement de l’obligation d’instruction jusqu’à 16 ans a été introduite par l’article 15 de la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance, dans le code de l’éducation (article L114-1 du code de l’éducation). La DPJJ a été associée aux travaux interministériels pilotés par la délégation interministérielle à la prévention et à la lutte contre la pauvreté en lien avec le ministère de l’éducation nationale et le ministère du travail, de l’emploi et de l’insertion, pour porter au mieux les enjeux du public sous protection judiciaire et mineurs détenus de 16 à 18 ans dans le cadre de la mise en œuvre de cette nouvelle obligation (contribution au décret de mise en œuvre, à l’instruction interministérielle et aux outils de déploiement ainsi qu’aux instances de gouvernance mises en place pour suivre la mise en œuvre). Elle a par ailleurs, dans une note dédiée, sensibilisé l’ensemble des professionnels sur cette nouvelle obligation à l’appui de l’identification des enjeux pour le public suivi par les établissements et services PJJ. L’association de la DPJJ et de ses services déconcentrés à l’accompagnement de la mise en œuvre de l’obligation de formation doit se poursuivre à travers notamment la participation de l’ensemble des échelons aux instances de gouvernance et de manière plus opérationnelle par la participation des professionnels aux plateformes de suivi et d’appui aux décrocheurs (PSAD).
 
@@ -2833,7 +2748,6 @@ Dans le cadre de la gestion de l’épidémie de la covid-19, à partir des cons
 La politique de santé est intégrée dans la note relative aux modalités d’inscription de la PJJ au sein des politiques publiques de novembre 2017, qui précise la participation de la DPJJ aux politiques publiques dans l’objectif de répondre aux besoins des mineurs pris en charge. Les ateliers santé ville (ASV) sont des partenaires de la DPJJ repérés depuis longtemps. Ce lien entre le volet « santé » de la politique de la ville et les services déconcentrés de la DPJJ est révélateur de la dynamique engagée au plus près des territoires. Les équipes de la DPJJ, par leur savoir- faire, peuvent constituer des référents éducatifs au sein des ASV et réciproquement elles peuvent y trouver des ressources de proximité pour mieux prendre en compte la dimension santé dans l’action éducative et contribuer ainsi à la réduction des inégalités sociales de santé.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 #### 4. à la coordination des dispositifs et acteurs de la politique de la ville : mises à disposition de professionnels de la DPJJ en tant que délégués du préfet (plan espoir banlieues)
 
@@ -2860,7 +2774,6 @@ La ministre de la justice a signé un accord-cadre le 12 novembre 2019 avec 34 p
 De nouveaux accords-cadres ont été signés en 2020, avec l’ASPTT[7], l’association Entreprises-Collectivités territoriales-Insertion (ECTI), Wake Up Café[8] et l’Îlot[9]. D’autres accords-cadres sont en cours d’élaboration.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 93 -->
 
 En outre, la DPJJ participe, avec les autres directions du ministère de la justice, au déploiement de la justice restaurative (JR), pratique consistant à proposer à des personnes, victimes et auteurs d’infractions, un espace d’échange afin d’accéder à la restauration de soi, à la réparation, à la responsabilisation et à la réhabilitation sociale.
 
@@ -2881,7 +2794,6 @@ L’intégration sociale par l’insertion scolaire et professionnelle des mineu
 Ainsi, le dispositif VVV, programme partenarial entre les villes, les caisses d’allocations familiales et l’État permet aux jeunes en difficultés, éloignés de l’accès aux loisirs et aux vacances, de bénéficier d’activités culturelles, civiques, sportives et de loisirs mais également d’un soutien social et éducatif pendant les vacances scolaires. Par ailleurs, le recours au FIPDR permet aux mineurs pris en charge de bénéficier d’actions de lutte contre la radicalisation violente et les filières terroristes, mais également d’actions de prévention de la récidive. Ces dernières sont proposées à l’intention des jeunes exposés à la délinquance et visent à éviter le basculement ou l’enracinement dans la délinquance, notamment au travers de parcours personnalisés d’insertion sociale et professionnelle.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 #### 7. à la politique de lutte contre le terrorisme et de prévention de la radicalisation
 
@@ -2900,7 +2812,6 @@ D’autre part, l’accord-cadre tripartite datant de 2016 entre la DPJJ, la DAP
 Ce partenariat a pour objectif de sensibiliser les PPSMJ de la tranche d’âge des 16-25 au respect des obligations du service national et de favoriser l’organisation de sessions de JDC au profit des mineurs et des jeunes majeurs au sein des établissements pénitentiaires. A l’issue de la JDC, un certificat de participation est remis à chaque jeune. Pour rappel, ce certificat est obligatoire pour l'inscription aux examens et concours soumis au contrôle de l'autorité publique (ex : pour l’examen du permis de conduire).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 95 -->
 
 Par ailleurs, la DPJJ œuvre au côté de la mission du service national universel (SNU) en qualité de membre du comité de pilotage interservices SNU. Particulièrement sollicitée sur le module citoyenneté, elle a mis à disposition, durant la phase expérimentale, un outil d’éducation à la citoyenneté qui favorise la connaissance des institutions, des droits et des devoirs des citoyens. « Exposition 13-18 - Ado et Citoyen ». Face au succès de cet outil très apprécié des jeunes et des professionnels encadrants et grâce à sa version numérique nouvellement produite, son déploiement massif sur l’ensemble des centres départementaux dans le cadre des séjours de cohésion est envisagé.
 
@@ -2944,7 +2855,6 @@ Elle est l'une des cinq directions du ministère de la justice. En 2021, le budg
 [^10]: [10] https://www.legifrance.gouv.fr/download/pdf/circ?id=42000
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Outre l'administration centrale, 187 établissements pénitentiaires et une centaine de services pénitentiaires d'insertion et de probation constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte également deux services à compétence nationale (service national du renseignement pénitentiaire (SNRP) et l’agence du travail d’intérêt général et de l’insertion professionnelle (ATIGIP), ainsi qu’une école de formation (ENAP). Au 1 er janvier 2021, l’administration pénitentiaire a en charge 237 183 personnes, dont 162 162 en milieu ouvert et 75 021 sous écrou (62 673 personnes détenues et 12 348 sous placement ou surveillance électronique).
 
@@ -2969,7 +2879,6 @@ L’administration pénitentiaire, notamment par l’action de ses services déc
 - à développer les partenariats et les formaliser par la signature de conventions en matière d’aménagements de peine (sur le plan de l’hébergement, de l’emploi et de la formation ou encore des mesures de placements à l’extérieur), d’alternatives à l’incarcération (telles que les travaux d’intérêt général), de programmes et dispositifs de prise en charge notamment des courtes peines, d’insertion et de prévention de la récidive spécifiques[1] (dispositifs de justice restaurative, modules de responsabilisation et de citoyenneté, groupes de paroles de responsabilisation pour la prévention et la lutte des violences au sein du couple et sexistes, aide à la parentalité, éducation à la santé dont la prévention des addictions etc.) et de préparation à la sortie des personnes détenues (plateformes d’accès aux droits par exemple). Pour illustration, le programme de prise en charge « ADERES » est constitué de deux programmes collectifs : le programme REPERES, généraliste à visée criminologique, il a pour objectif de développer les compétences d’auto-observation et d’autorégulation des personnes et, le programme ADAPT utilisé pour aider les participants à développer les compétences et savoirs nécessaires pour vivre de façon adaptée en collectivité ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 97 -->
 
 - à mettre en œuvre les mesures préconisées par le Comité interministériel à l’égalité et à la citoyenneté (CIEC) du 6 mars 2015, qui donne une visibilité interministérielle aux axes de politiques publiques évoqués ci-dessus. Ces actions s’inscrivent dans une collaboration étroite avec le ministère de l’éducation nationale, principal acteur des actions du CIEC (par le biais, notamment, de la mise en place de modules de citoyenneté, tant en milieu ouvert qu’en milieu fermé) ; elles permettent également de favoriser le développement des activités d’insertion, socio-culturelles, socio-éducatives, culturelles et sportives dans les établissements pénitentiaires.
 
@@ -3004,7 +2913,6 @@ D’une part, en 2022, l’évaluation de la contribution financière du program
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 D’autre part, le tableau ci-dessous détaille les dépenses de fonctionnement concourant à la formation de la 12 ème promotion de classe préparatoire intégrée (CPI) de l’École nationale d’administration pénitentiaire :
 
@@ -3045,7 +2953,6 @@ La police nationale a pour mission d’assurer la sécurité des personnes et de
 La sécurité du quotidien est une réforme majeure de la police nationale. Elle a vocation à replacer le citoyen au cœur de l’action des forces de sécurité intérieure. Il s’agit de porter une nouvelle vision des missions de police visant à renforcer les partenariats locaux, adapter les modes d’action aux enjeux locaux et resserrer le lien avec les citoyens. Elle est mise en œuvre sur l’ensemble du territoire national pour que chaque ville et quartier puisse bénéficier des effets de cette police sur mesure.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 99 -->
 
 C’est dans ce cadre que dans chaque circonscription de sécurité publique ont été identifiés des secteurs, piloté chacun par un policier connu et reconnu. Cette méthodologie suppose une adaptation spécifique au contexte local. Pour ce faire, des groupes de partenariat opérationnel (GPO) ont été créés. Points de contact et de dialogue, ces instances, réunies à échéance régulière par les responsables territoriaux des forces de sécurité, permettent de recueillir les attentes de sécurité et de définir collectivement des solutions concrètes à apporter aux problèmes identifiés.
 
@@ -3060,7 +2967,6 @@ En 2012 et antérieurement aux quartiers de reconquête républicaine, qui ne le
 Le dispositif des zones de sécurité prioritaires (ZSP) consiste à adapter une stratégie policière à la physionomie de la délinquance dans des secteurs identifiés comme étant particulièrement criminogènes et mobilise l’ensemble des services de police. En 2020, la préfecture de police compte neuf zones de sécurité prioritaire. Cette collaboration est coordonnée localement au sein de la cellule de coordination opérationnelle des forces de sécurité intérieure (CCOFSI) qui se réunit mensuellement sous l’autorité du préfet. La cellule de coordination opérationnelle du partenariat (CCOP) conduit les actions de prévention de la délinquance. Le partenariat existant avant la création des ZSP (mairies, bailleurs, éducation nationale, transporteurs publics, associations…) a été renforcé afin d’optimiser le traitement des problématiques locales de sécurité, en s’appuyant le plus souvent sur les structures existantes (groupes locaux de traitement de la délinquance (GLTD), conseils locaux/intercommunaux de sécurité et de la prévention de la délinquance (CSLPD)…).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les quartiers prioritaires de la politique de la ville (QPV) font face à une délinquance en moyenne plus intense que sur le reste du territoire, notamment pour les atteintes aux personnes et aux biens. En effet, le nombre de faits enregistrés rapporté au nombre d’habitants est nettement plus élevé dans les QPV que dans les autres quartiers des mêmes agglomérations concernant les violences physiques (intrafamiliales ou non), les vols violents, les dégradations graves et les violences sexuelles. Il est également relevé que les ratios de personnes mises en cause sont systématiquement plus élevés parmi les habitants des QPV que parmi ceux qui résident hors QPV, notamment pour les vols violents, avec ou sans arme, les vols portants sur les véhicules, les homicides, les cambriolages, les coups et blessures volontaires et les vols simples. Les ZSP contenant au moins un quartier prioritaire de la politique de la ville (QPV) ont connu en 2020 une baisse des atteintes aux biens (vols et dégradations volontaires) de 29,8 % par rapport à 2019 (892 123 faits constatés en 2020 – 1 270 721 faits constatés en 2019). Les atteintes volontaires à l’intégrité des personnes (violences physiques crapuleuses ou non, violences sexuelles, menaces et chantages) ont également baissé de 14,1 % entre 2020 et 2019 (2020 : 338 196 faits constatés, 2019 : 393 837 faits constatés).
 
@@ -3087,7 +2993,6 @@ La police nationale contribue à la politique de la ville dans le domaine de la 
 - la réserve citoyenne de la police nationale, instituée par la loi égalité et citoyenneté du 27 janvier 2017 en lieu et place du service volontaire citoyen. Elle permet à des volontaires bénévoles souhaitant exprimer d’une manière active un engagement civique et solidaire au bénéfice de la collectivité et de chacun, de se mobiliser dans des missions de solidarité, de communication avec la population et de prévention de la délinquance. Elle a pour but essentiel de contribuer au renforcement du lien entre la police et la population. Au 31 décembre 2020, on recensait 73 citoyens engagés dans ce dispositif ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 101 DPT -->
 
 - le dispositif du service civique, créé par la loi du 10 mars 2010, poursuit l’objectif de permettre à des jeunes de 18 à 25 ans de s’engager dans une démarche citoyenne et de donner de leur temps à la collectivité. Ces engagés ont ainsi naturellement vocation à participer à l’action menée par les services de police dans le champ de la prévention de la délinquance. Cet engagement aux côtés des forces de sécurité de l’État se concrétise par la signature d’un contrat d’une durée de huit mois non renouvelable et au versement d’une indemnité par l’agence du service civique ainsi que par le ministère de l’Intérieur. Entre le 1 er janvier et le 31 décembre 2020, la direction centrale de la sécurité publique a recruté 106 engagés du service civique ;
 
@@ -3112,7 +3017,6 @@ Les crédits liés à l’appel à projets immobiliers permettant l’installati
 Les crédits inscrits au programme compétitivité (P363) du plan de relance permettent l’acquisition d’équipements spécialisés pour les policiers (pistolets à impulsion électrique, gilets par balle, lampes dans le cadre de l’action sur le travail de nuit et caméras piétons) et le financement de travaux immobiliers.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p102-t152 pages=102 -->
 - **Titre** : P152 GENDARMERIE NATIONALE
@@ -3159,7 +3063,6 @@ La gendarmerie s’est appuyée, pour créer ses QRR, sur les ZSP détenant une 
 La gendarmerie nationale place la population au cœur de son action en assurant un service de proximité adapté et réactif. Au sein des communes situées en zone de gendarmerie nationale et intégrées à la nouvelle géographie prioritaire, elle concentre ses efforts visibles à travers les quatre axes de la stratégie nationale de prévention de la délinquance 2020-2024.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 103 DPT -->
 
 Il s’agit d’abord de prévenir la délinquance chez les jeunes. Les 79 Maisons de Protection des Familles (MPF) interviennent dans les établissements scolaires et auprès des associations de quartiers implantés dans les communes prioritaires, au profit des jeunes en difficulté. Ce dispositif des MPF a vocation à se renforcer avec l’objectif de doter chaque département d’au moins une structure. Dans les établissements scolaires prioritaires, le dispositif SAGES (Sanctuarisation globale de l’espace scolaire) vise à rassurer la communauté scolaire et à entraver la liberté d'action des délinquants ou fauteurs de troubles en les interpellant, le cas échéant. Par ailleurs, un ensemble d’actions de prévention de la délinquance (formations, sensibilisations) sont réalisées au profit des jeunes des quartiers pour lutter contre le harcèlement et les violences commises en milieu scolaire, les conduites addictives, et l'insécurité routière. Enfin, des « points écoute » sont tenus dans certains établissements afin de permettre, aux élèves et enseignants qui le souhaitent, d’échanger directement, en discrétion, dans un cadre plus propice à la libération de la parole, avec des gendarmes rompus aux enjeux de l’enfance.
 
@@ -3178,7 +3081,6 @@ En 2015, dans le cadre de la circulaire des ministères de l'Intérieur et de la
 Concomitamment, l'accueil du public et l'assistance aux victimes sont évaluées chaque année. La gendarmerie s’engage désormais dans un souci de redevabilité, c’est-à-dire la faculté à rendre des comptes à la population. Concrètement les attentes des élus et des citoyens sont captées à l’aide de sondages (DCAS, Vox usagers) pour orienter, expliquer et communiquer sur l’action de la gendarmerie. Le service civique permet à des jeunes volontaires d'exécuter un contrat de six ou sept mois en appui des militaires chargés des missions de prévention de la délinquance sur le terrain. Enfin le recrutement est diversifié par la mise en place de dispositifs tels que la classe préparatoire intégrée (CPI) ouverte aux jeunes de moins de 26 ans issus de milieux modestes.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### 4 - L'accès au droit et à la justice, la création du lien social
 
@@ -3217,7 +3119,6 @@ La valorisation financière « droit commun de base » est calculée au prorat
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 105 DPT -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3250,7 +3151,6 @@ Une instruction signée entre les deux ministères le 24 octobre 2019 en précis
 - Le développement de partenariats entre les structures culturelles et artistiques et les quartiers de la politique de la ville (QPV). Ces structures agissent déjà̀ dans les QPV, soit au titre de leur « action culturelle » dans le cadre ou non de conventions avec les collectivités, soit au titre des actions menées dans le cadre des appels à projets du ministère de la Culture. Il s’agit d’amplifier leur mobilisation, et en priorité́ les structures labellisées et/ou conventionnées par le ministère de la Culture et cofinancées avec les collectivités. En 2020, malgré la fermeture des structures culturelles et artistiques pendant les périodes de confinement dues à la crise sanitaire, près de 81% des QPV ont bénéficié́ d’une convention (en majorité des Contrats locaux d’éducation artistique et culturelle/CLEA et des Contrats territoire lecture/CTL) et/ou d’un ou plusieurs dispositifs (ex. : C’est mon patrimoine !, Passeurs d’images, Résidences de journaliste, orchestre DEMOS, Micro-Folie...) et/ou d’un partenariat avec une structure culturelle ou artistique. Celles-ci sont de différents types : scènes labellisées ou conventionnées (scène nationale, centre dramatique national, scène de musique actuelle...), bibliothèques-médiathèques, musées ou compagnies (théâtre, cirque, danse...).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - Le déploiement de Micro-Folies sur l’ensemble du territoire national privilégiant notamment les territoires prioritaires de la politique de la ville. Le ministère de la Culture s’est fixé comme objectif de création de 500 Micro-Folies à l’horizon fin 2022 dont 300 dans des communes intégrant au moins un quartier de la politique de la ville (QPV). Cette amplification du réseau des Micro-Folies se poursuit dans le cadre d’un partenariat interministériel avec le MCTRCT (ANCT). Ainsi, les collectivités candidates à une implantation de Micro-Folie peuvent solliciter les dotations du MCTRCT lorsqu’elles y sont éligibles. Espaces modulables de démocratie culturelle, les Micro-Folies facilitent l’accès à une offre artistique et culturelle, grâce au Musée numérique, cœur du dispositif, composé d’œuvres de 24 grands établissements publics nationaux. Elles peuvent également accueillir un FabLab, une scène ou encore un espace de convivialité. L’enrichissement du musée numérique par des collections régionales a été mis en œuvre dès 2018 dans trois Micro-Folies du Bassin minier. Les projets de Micro-Folies s’ancrent dans une dynamique locale, en assurant une synergie avec les acteurs culturels et artistiques du territoire. La Micro-Folie s’adapte en effet aux besoins de chaque territoire et peut s’implanter dans une structure déjà̀ existante (médiathèque, centre culturel et social, lieu patrimonial...) ou être intégrée à un programme neuf. Si au début du déploiement, les lieux d’implantation ont été́ en majorité́ des médiathèques, ils se sont beaucoup diversifiés. A titre d’exemple, à Sainte-Livrade-sur-Lot, la Micro-Folie s’est installée dans une ancienne trésorerie reconvertie en lieu numérique et culturel, tandis qu’à Châlons-en-Champagne, elle s’est installée au sein du Centre national des arts du cirque (CNAC). Les Micro-Folies peuvent être également mobiles comme en Guadeloupe où la Micro-Folie est portée par la structure Ciné́ Woulé. A ce jour, 427 Micro-Folies sont en cours de déploiement (hors international) dont 158 concernent des territoires de la politique de la ville. Sur les 130 Micro-Folies ouvertes actuellement sur le territoire hexagonal, ultramarin et à l’international, 85 sont dans des territoires de la politique de la ville.
 
@@ -3273,7 +3173,6 @@ Dans ce cadre, les DRAC/DAC se sont particulièrement mobilisées afin qu’une 
 Les jeunes et les familles ont été les principaux bénéficiaires de ces actions qui se sont déroulées dans de nombreux quartiers. De plus, les personnes âgées ou en situation de fragilité ont pu partager des propositions artistiques variées ou au sein des établissements de soin ou en EPHAD. Les opérateurs culturels ont également contribué à l’ « Été culturel » en offrant des interventions « hors les murs » notamment dans les quartiers politique de la ville.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 107 DPT -->
 
 ### CONTRIBUTION À LA POLITIQUE TRANSVERSALE
 
@@ -3306,7 +3205,6 @@ Les structures labellisées ou conventionnées dont la mobilisation concourt à 
 S’agissant des opérateurs et services ministériels participant à la politique de la ville, les DRAC DAC, ainsi que le MENJS et le MCTRCL notamment à travers l’ANCT sont les principaux partenaires du ministère de la Culture.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p108-t152 pages=108 -->
 - **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
@@ -3344,7 +3242,6 @@ Les actions décrites ci-après illustrent l’importance et la diversité des c
 - les classes de défense et de sécurité globales (CDSG), en partenariat étroit au niveau local, entre un établissement scolaire en réseau éducation prioritaire REP le plus souvent et une unité militaire opérationnelle marraine ; les élèves suivent les évènements et la vie de l’unité par le biais de correspondances électroniques. Support concret utilisé pour l’acquisition de connaissances, interdisciplinaires en raison du concept « défense et sécurité globales », les apprentissages améliorent la motivation et le comportement des jeunes, sensibilisés à la résilience et à la défense (territoire, populations, environnement, économie, patrimoine) ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 109 DPT -->
 
 - les préparations militaires d’initiation ou de perfectionnement (PMI/PMP) offrent aux jeunes (16-30 ans), une première expérience militaire et une formation ; mixité sociale, parité, effort collectif et dépassement de soi sont valorisés, favorisant l’insertion professionnelle et sociale ;
 
@@ -3381,7 +3278,6 @@ Le programme regroupe l’ensemble des crédits de personnel (T2) du Ministère 
 Dans le cadre de la politique de la ville, notamment du plan Égalité des chances (PEC), ce sont majoritairement des cadres d’active et de réserve, qui permettent l’organisation des activités au profit de la jeunesse, contribuant ainsi à l’éducation civique et citoyenne des jeunes, gage de cohésion nationale.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 A ce titre, la contribution du programme 212 à la politique de la Ville se traduit principalement par les moyens humains (équivalent à environ 17 M€ de titre 2) engagés par les armées, directions et services au titre de la mise en place de l’animation et de l’encadrement des dispositifs relatifs au plan « Égalité des chances » (PEC) et à l’organisation de la journée défense et citoyenneté (JDC), pilotés par la direction du service national et de la jeunesse (DSNJ) relevant du secrétariat général pour l’administration.
 
@@ -3426,7 +3322,6 @@ Animée par un secrétariat général permanent chargé de l’organisation et d
 Concrètement, chaque année, plus de 500 stages et contrats armées-jeunesse sont proposés dans le but de concourir au renforcement du lien armées-nation, de mettre en contact des étudiants avec le milieu de la Défense par l'intermédiaire de l'industrie de l'armement, des états-majors, des unités militaires et des différents services des armées.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 111 DPT -->
 
 Les contrats armées-jeunesse sont des contrats de travail à durée déterminée d’un à trois mois maximum, proposés aux étudiants âgés de moins de 27 ans diplômés titulaires d’une licence au minimum. Cette première expérience professionnelle est offerte aux étudiants en fin d’études et rémunérée à hauteur du SMIC.
 
@@ -3475,7 +3370,6 @@ A noter que le soutien apporté aux élèves des lycées de la défense est assu
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3504,7 +3398,6 @@ Les élèves scolarisés dans les écoles de l’éducation prioritaire bénéfi
 La contribution du programme 140 « Enseignement scolaire public du premier degré » correspond très largement à la politique d’éducation prioritaire menée par le ministère de l’éducation nationale, de la jeunesse et des sports (MENJS).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 113 DPT -->
 
 En effet, la plupart des jeunes résidant dans les quartiers prioritaires de la politique de la ville sont scolarisés dans une école relevant de l’éducation prioritaire. Les élèves fréquentant ces écoles sont relativement plus fragiles face aux exigences scolaires et leurs résultats sont inférieurs aux moyennes nationales.
 
@@ -3535,7 +3428,6 @@ Les modalités de calcul de la contribution de l’éducation nationale à la po
 - de crédits de personnels liés à un meilleur taux d’encadrement dans les établissements relevant de l’éducation prioritaire ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - d'indemnités spécifiques ;
 
@@ -3570,7 +3462,6 @@ Mobilisées autour d’un projet commun, les équipes pédagogiques s’appuient
 Le programme 141 contribue aussi à la politique de la ville à travers la décision de territorialiser les politiques de droit commun face à des inégalités fortes de réussite scolaire affectant les quartiers de la politique de la ville. Cette politique est mobilisée pour réduire les inégalités territoriales, encourager la cohésion sociale et favoriser la réussite éducative des enfants des quartiers en liaison avec la politique d’éducation prioritaire. Les réseaux de l’éducation prioritaire travaillent ainsi avec les partenaires locaux et veillent à la cohérence des actions engagées dans le temps scolaire et hors temps scolaire. L’éducation prioritaire s’appuie notamment sur une coopération forte avec les dispositifs de réussite éducative partout où ils existent et travaille en cohérence avec la politique de la ville partout où elle est présente. C’est d’ailleurs un des axes forts affirmés dans le référentiel de l’éducation prioritaire.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 115 DPT -->
 
 Par ailleurs, le ministère de l’éducation nationale, de la jeunesse et des sports contribue également à la politique de la ville à travers l’élaboration de certaines mesures qui concourent aux objectifs suivants :
 
@@ -3613,7 +3504,6 @@ Les modalités de calcul de la contribution du MENJS à la politique de la ville
 Le programme « Enseignement privé du premier et du second degrés » regroupe les moyens accordés aux établissements privés sous contrat, qui couvrent la rémunération des enseignants et les dépenses de fonctionnement des classes sous contrat ; en contrepartie, ils mettent en place les structures pédagogiques et les programmes d’enseignement existant dans l’enseignement public.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les établissements d’enseignement privés peuvent souscrire avec l’État, sous certaines conditions, en vertu des articles L 442-5 et L 442-12 du code de l’éducation, à un contrat simple (premier degré et enseignement adapté) ou d’association (écoles, collèges et lycées).
 
@@ -3642,7 +3532,6 @@ Depuis la rentrée 2021, l’enseignement privé sous contrat est associé à l�
 Le programme 230 « Vie de l’élève » décrit l’ensemble des actions et moyens mis en œuvre par le ministère de l’éducation nationale en vue de contribuer, en complément des enseignements, à la réussite scolaire des élèves ainsi que les dispositifs destinés à assurer des conditions de scolarisation les plus satisfaisantes. L’école veille à offrir à tous les mêmes chances de réussite dans un climat de sérénité favorable aux apprentissages.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 117 DPT -->
 
 L’objectif de réussite éducative, qui englobe la réussite scolaire, est fixé dans le code de l’éducation. Le pacte pour la réussite éducative du 15 octobre 2013 a posé un cadre partenarial dans lequel sont reconnus la place, le rôle et l’utilité de chaque type d’acteurs. Celui-ci permet, à différents niveaux, la coproduction d’actions éducatives, une approche pluridisciplinaire et pluri-professionnelle des interventions et un pilotage coordonné.
 
@@ -3663,7 +3552,6 @@ En réponse à la crise sanitaire, le dispositif « vacances apprenantes » a 
 Dans ce cadre, un appel à projets spécifique à l’été 2021 a permis de recenser les activités proposées aux élèves du CP à la terminale, avec une attention particulière accordée au premier degré et aux lycéens professionnels. Le dispositif « école ouverte » a été fortement renforcé et complété par le dispositif « parcours buissonniers » pour les jeunes de l’éducation prioritaire et des quartiers prioritaires de la ville, leur permettant une immersion de plusieurs jours dans un environnement différent de celui de leur quotidien, avec une sensibilisation au développement durable. En 2021, une nouvelle opération « Mon patrimoine à vélo » propose aux élèves de primaire et secondaire de découvrir à vélo leur patrimoine de proximité (matériel, immatériel, naturel). Ce projet associe donc activité physique et sportive, éducation artistique et culturelle et éducation au développement durable. L’opération se décline au niveau local, en lien avec les associations sportives et socio-sportives, mais également avec les secteurs touristique et culturel et les collectivités territoriales.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Afin d’intensifier les prises en charges des élèves et des jeunes de 0 à 25 ans, un label d’excellence «  Cités éducatives » a été mis en place en 2019 pour accompagner au mieux chaque parcours éducatif individuel, depuis la petite enfance à l’insertion professionnelle. Dans ce cadre, le ministère contribue en moyens humains de coordination et aussi au titre des fonds des cités éducatives. Chaque cité est dotée annuellement de 15 000 € sur le programme 230 et 15 000 € sur le programme 147 « politique de la ville », conformément à la RIM du 29 janvier 2021.
 
@@ -3694,7 +3582,6 @@ Les modalités de calcul de la contribution de l'éducation nationale à la poli
 - de dépenses pédagogiques et éducatives plus importantes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 119 DPT -->
 
 <!-- tableau id=p119-t172 pages=119 -->
 - **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
@@ -3740,7 +3627,6 @@ La contribution du programme 214 à la politique transversale se traduit princip
 Dans le cadre du déploiement du dispositif « devoirs faits », le CNED a développé, via la plateforme D’COL, un outil numérique, susceptible d’aider les élèves dans la compréhension des consignes, de leur donner des outils et des méthodes pour construire leurs connaissances, développer leurs compétences.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p120-t152 pages=120 -->
 - **Titre** : P231 VIE ÉTUDIANTE
@@ -3776,7 +3662,6 @@ La contribution du ministère de l’enseignement supérieur, de la recherche et
 - L’accompagnement vers le supérieur : c’est l’enjeu même des cordées de la réussite (cf. infra point c) : informer, donner de l’envie, de l’ambition, réduire l’autocensure, démystifier, accompagner la création d’un projet d’études pour chacun, donner les codes, développer les compétences attendues. C’est la dimension orientation et égalité des chances dans l’accès aux études supérieures dans leur ensemble. La loi du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 (LPR) permet aux établissements de l’enseignement supérieur de tenir compte de la participation aux cordées de la réussite dans les critères pris en compte pour l’examen des candidatures sur Parcoursup.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 121 DPT -->
 
 - Le recrutement : au-delà des taux mis en place par la loi ORE du 8 mars 2018 (cf. infra point b) pour augmenter les opportunités des candidats issus de milieu populaire d’intégrer les formations de l’enseignement supérieur, en particulier les formations sélectives et notamment les classes préparatoires aux grandes écoles, des dispositifs visant à augmenter les chances de réussite de ces étudiants sont mis en place par les établissements eux-mêmes : programmes d’accompagnement visant à expliciter les attendus du supérieur, préparation aux épreuves d’admission. Il peut également s’agir de dispositifs (concours, dossiers, voies parallèles) ou de dispositions spécifiques (financement des concours, adaptations à certains publics). C’est la dimension orientation et diversité sociale développée notamment depuis les années 2000 par des grandes écoles.
 
@@ -3807,7 +3692,6 @@ L’accès des jeunes à un premier véritable « logement » (où les jeunes 
 Le résultat de l’enquête 2021 indique 35 926 nouvelles places du parc HLM et des CROUS livrées de 2018 à 2022 inclus, se répartissant entre 16 394 pour l’Île-de-France et 19 532 pour les autres régions.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### b) Une plus grande ouverture sociale des formations sélectives, notamment les CPGE
 
@@ -3834,7 +3718,6 @@ Par ailleurs, si l’on compare avec APB, les données du MESRI confirment que l
 Afin de promouvoir l’égalité des chances et la réussite des jeunes dans l’enseignement supérieur, le ministère de l’enseignement supérieur, de la recherche et de l’innovation poursuit le renforcement de dispositifs destinés à lever les freins, notamment l’autocensure dans les milieux sociaux d’origine modeste. Pour accompagner les transformations que constituent la réforme du lycée d’enseignement général et technologique et la revalorisation de la voie professionnelle ainsi que la loi relative à l’orientation et la réussite des étudiants (ORE) et la création de la plateforme Parcoursup, les dispositifs en faveur de l’égalité des chances doivent en effet être davantage mobilisés, et ce d’autant plus que la crise sanitaire liée au Covid-19 a encore creusé les inégalités sociales et scolaires.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 123 DPT -->
 
 Parmi les dispositifs déployés, les « Cordées de la réussite » et les « Parcours d’excellence » avaient été mis en place respectivement en 2008 et en 2016 par les ministères chargés de l’enseignement supérieur, de la politique de la ville et de l’éducation nationale.
 
@@ -3869,7 +3752,6 @@ Afin de valoriser le parcours de ces élèves qui participent au dispositif Cord
 Par ailleurs, la promotion de l’égalité des chances dans l’enseignement supérieur passe aussi par le développement dans les établissements d’enseignement supérieur de la vie culturelle, sportive et associative qui représente un facteur d’aide à la réussite. La création de la contribution de vie étudiante et de campus par la loi sur l’orientation et la réussite des étudiants du 8 mars 2018 a généré une augmentation significative des ressources des établissements, ce qui leur permet de développer et améliorer leur offre dans ces domaines.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### d) Une nouvelle dynamique pour l’ouverture sociale
 
@@ -3894,7 +3776,6 @@ Deux remarques pour conclure sur ce volet :
 \1. dans la suite des travaux de la Direction générale de l’administration et de la fonction publique (DGAFP) sur le concours de l’ENA, les critères mis en place visent la diversité reposant sur le seul critère des bourses sur critères sociaux. C’est le critère disponible le plus robuste pour les dispositions relatives aux concours mais la diversité géographique constitue aussi une préoccupation ministérielle. A ce jour, le dispositif des Cordées de la réussite, amplifié par le plan de relance (200.000 jeunes visés), peut contribuer à cette diversité géographique ; les lycéens qui en bénéficient sont repérables dans le cadre de la procédure Parcoursup ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 125 DPT -->
 
 \2. s’agissant des ENS comme de l’École polytechnique, le statut des élèves fonctionnaires stagiaires et des militaires constitue une incertitude sur le cadre législatif ou constitutionnel applicable. C’est pourquoi le gouvernement a demandé un avis au Conseil d’État non seulement sur le cadre juridique applicable mais aussi sur les mesures envisagées sur les concours des ENS.
 
@@ -3928,7 +3809,6 @@ Le Plan Étudiants et la loi ORE visent à mieux accompagner les jeunes dans la 
 - réformer le premier cycle universitaire afin de proposer la personnalisation des parcours en fonction des profils des bacheliers (modularisation des parcours et de leur durée), des dispositifs d’accompagnement pédagogiques rénovés dès l’entrée en première année pour soutenir les étudiants qui auraient un profil ou un niveau un peu juste pour la formation visée et tout au long du cursus licence, mais aussi l’instauration d’un contrat de réussite pédagogique entre les étudiants et l’établissement d’accueil pour améliorer leurs chances de réussite ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - faire évoluer les conditions de vie des étudiants en vue de lutter contre la précarité et de soutenir leur réussite.
 
@@ -3971,7 +3851,6 @@ Les résultats positifs des taux de boursiers sur l’accès à l’enseignement
 2/ Les recteurs fixent des pourcentages minimaux d’accès en STS et IUT pour les bacheliers issus respectivement des baccalauréats professionnels et technologiques visant à favoriser leur accès à ces formations. Les pourcentages sont fixés en concertation avec les chefs d’établissement et les recteurs publient des arrêtés fixant pour chacune des formations publiques concernées les pourcentages minimaux cibles. Cette mesure a permis d’obtenir les résultats ci-dessous en 2020 :
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 127 DPT -->
 
 - 104 144 bacheliers professionnels ont confirmé au moins un vœu en STS, soit une progression de + 8% par rapport à 2019 ;
 
@@ -4008,7 +3887,6 @@ La mobilité géographique progresse nettement en 2019 et se renforce encore en 
 - le nombre de lycéens boursiers qui ont accepté une proposition d’admission d’une formation située dans une autre académie et étaient à ce titre éligibles à l’aide à la mobilité est de 29 610, soit 46% d’entre eux et une progression de + 39,4% par rapport à 2019 (21 326 en 2019 et 18 403 en 2018).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, une sectorisation unique en Île-de-France au service de la mobilité a été mise en place dès la session 2019 de Parcoursup. Tous les futurs étudiants franciliens ont ainsi exactement les mêmes chances d’accéder à n’importe quelle formation d’Île-de-France, sans distinction entre les trois académies concernées.
 
@@ -4041,7 +3919,6 @@ Sur ce pourcentage des bacheliers professionnels ayant au moins un avis favorabl
 À compter de la rentrée 2018, dans le cadre de l’amélioration de la réussite des bacheliers professionnels dans l’enseignement supérieur, un nouveau dispositif spécifique leur est proposé pour l’accès en STS. Il s’agit d’une classe passerelle, ayant pour objectif d’augmenter le taux de passage de 1ère en 2ème année de STS et de limiter le décrochage au cours de la 1ère année de STS.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 129 DPT -->
 
 La classe passerelle est destinée aux bacheliers professionnels de l’année pour l’essentiel, mais aussi à des bacheliers technologiques. D’une durée d’une année scolaire, elle vise la consolidation des acquis afin de permettre à ces élèves de réussir leurs études supérieures au regard des attendus des différentes spécialités de STS.
 
@@ -4074,7 +3951,6 @@ La personnalisation des parcours de formation permettra :
 - d'articuler et d'ajuster de façon spécifique les contenus de formation lorsque l'étudiant poursuit un projet personnel ou professionnel particulier qui le justifie.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Elle est confiée aux directeurs d'études qui seront chargés du suivi personnalisé des étudiants et des contrats pédagogiques pour la réussite des étudiants. Établis et adaptés dans un dialogue régulier entre la direction d'études et l'étudiant, ces contrats, de nature non juridique, ont vocation à accompagner l'étudiant tout au long de son parcours, que ce soit au moment de son inscription afin de lui proposer le parcours personnalisé qui lui convienne le mieux ou tout au long de son cursus afin de prendre en considération l'évolution de son projet.
 
@@ -4117,7 +3993,6 @@ Outre celles qui régissent l’ensemble des licences professionnelles, la LP-BU
 - les spécialités doivent accueillir 50% de bacheliers technologiques ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 131 DPT -->
 
 - les programmes nationaux comprennent 2 000 heures d’enseignement encadré pour les spécialités "production" et 1 800 heures d’enseignement encadré pour les spécialités "services" (heures auxquelles s’ajoutent des activités dirigées, au total 600 heures de projets tutorés et entre 22 et 26 semaines de stages) ;
 
@@ -4142,7 +4017,6 @@ Pour ceux qui passent à l’acte entrepreneurial, le statut d’étudiant entre
 A cet effet, un appel à projets a été lancé destiné à financer, pour les années 2021-2022, les projets de développement des PEPITE de France Métropolitaine et d'Outre-mer les plus ambitieux et les mieux maîtrisés pour atteindre les objectifs du plan "Esprit d’Entreprendre". Il vise notamment à mobiliser un maximum d'établissements d'enseignement supérieur à travers leur PEPITE afin qu'ils réussissent, avec leurs partenaires sur le territoire, un passage à l'échelle significatif en nombre d'étudiants sensibilisés et initiés à l'entrepreneuriat. Pour appuyer le développement de cette politique en faveur de l’entrepreneuriat-étudiant, le MESRI apporte un soutien financier. Il était de 1 M€ en 2018, est passé à 1,6 M€ en 2019.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les structures universitaires d’aide à l’insertion professionnelle sont des partenaires et relais naturels de ces 33 Pôles situés au niveau des anciennes régions.
 
@@ -4171,7 +4045,6 @@ La redéfinition de deux filières de formation (design et métiers d’art et d
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 133 DPT -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4210,7 +4083,6 @@ Ce plan est articulé autour de deux objectifs :
 Le plan Talents du service public comprend plusieurs mesures pour tous les jeunes dans toute la France.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### 1. Les Cordées du service public
 
@@ -4241,7 +4113,6 @@ Ce dispositif renforce en le transformant le précédent dispositif  des CPI, q
 Les structures hébergeant Prépas Talents qui ont répondu à l’appel à manifestation d’intérêt au titre de l’année 2021 (AMI 2021) et ont été sélectionnées reçoivent au titre du programme 148 une subvention de 6  500 euros par place offerte ou nouvellement offerte. Ont ainsi été subventionnées 1 157 places pour l’année 2021, chiffre qui sera porté à 1 479 pour l’année 2022, toujours au titre de l’AMI 2021.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 135 DPT -->
 
 Pour rappel, certaines structures n’ayant pas encore répondu à l’appel à manifestation d’intérêt ont tout de même été labellisées Prépas Talents, sans recevoir la subvention à la place ; il s’agit de certaines anciennes classes préparatoires intégrées qui sont en cours de transformation.
 
@@ -4276,7 +4147,6 @@ Dans chacune de ces deux situations, le bénéfice de la bourse Talents ne peut 
 Le bénéficiaire d’une bourse Talents est assujetti à une obligation d’assiduité à la préparation pour laquelle elle a été accordée et est tenu de se présenter aux épreuves d’admissibilité du concours préparé.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2021, les bourses Talents représentent 7 588 000 euros en AE, dont : 6 468 000 euros en autorisations d’engagement, pour 1617 bourses à 4 000 euros en Prépa Talents ; hors Prépas Talents, les bourses Talents représentent en autorisations d’engagement 1 120 000 euros pour 560 bourses à 2 000 euros. Elles s’élèveront à 7 877 008 euros en autorisations d’engagement en 2022, à raison de 1 879 bourses à 4 000 euros en Prépa Talents, et 560 bourses à 2 000 euros hors Prépa Talents.
 
@@ -4304,7 +4174,6 @@ En outre, 500 000 euros sont alloués au soutien à la préparation aux concour
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 137 DPT -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4339,7 +4208,6 @@ Les orientations stratégiques pour l’année 2022, visant à poursuivre la str
 - encourager les citoyens européens à découvrir et explorer le patrimoine et renforcer le sentiment d’appartenance à un espace européen commun. Les directions régionales des affaires culturelles (DRAC) jouent, dans ce cadre, un rôle central pour valoriser des projets et événements dans tous les secteurs du patrimoine.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### CONTRIBUTION À LA POLITIQUE TRANSVERSALE
 
@@ -4378,7 +4246,6 @@ Le ministère a le souci d’accompagner les collectivités territoriales dans l
 La promotion de la qualité de la construction et de l’architecture dans les territoires est recherchée dans la déclinaison de la stratégie nationale pour l’architecture qui doit jouer un rôle majeur pour l’amélioration du cadre de vie, la définition de la ville de demain, la transition énergétique, le logement et la création architecturale. Elle passe par le développement des expérimentations du « permis de faire » soutenant des initiatives novatrices de projets d’aménagement par l’architecture.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 139 DPT -->
 
 Les politiques portées par le ministère en faveur du patrimoine et de l'architecture s’inscrivent aussi dans l’accompagnement des politiques d’État relatives aux centres-bourgs, villes moyennes et centres anciens patrimoniaux. Faisant suite au rapport d’Yves Dauge (Plan national en faveur des nouveaux espaces protégés, septembre 2016), une expérimentation « villes patrimoniales » a été lancée par l’État en 2017 avec pour objectif de mettre en valeur les quartiers anciens pour favoriser la revitalisation des territoires, la mixité sociale et la lutte contre l’étalement urbain. Ainsi, 17 villes situées dans les trois régions Grand-Est, Centre Val-de-Loire et Occitanie ont bénéficié d’un appui en ingénierie supplémentaire afin d’élaborer un projet de revitalisation de leur centre-ville, conçu comme l’élément central d’une démarche plus globale de renforcement de leur attractivité. Cofinancée par la direction de l’habitat, de l’urbanisme et des paysages (DHUP), l’Agence nationale pour la cohésion des territoires (ANCT) et le ministère de la Culture (à hauteur de 25 %), cette expérimentation a donné lieu à une publication « Réinventer la ville centre – le patrimoine en jeu ».
 
@@ -4397,7 +4264,6 @@ Le ministère chargé de la culture s’attache à exercer son action en partena
 Enfin, une circulaire ministérielle en date du 6 juin 2018, adressée à l’ensemble des préfets de région, et des directeurs régionaux des affaires culturelles précise les modalités de concertation et d’échanges. Trois axes ont été définis pour permettre aux ABF de prioriser leurs missions afin qu’ils puissent accompagner pleinement des politiques de revitalisation des cœurs de villes, de restauration des quartiers anciens et de mise en valeur des sites protégés, notamment les sites patrimoniaux remarquables et les abords de monuments historiques.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 2 . Favoriser la connaissance de l’architecture et diffuser la culture architecturale, paysagère et urbaine
 
@@ -4430,7 +4296,6 @@ Le ministère chargé de la culture poursuit une politique active dans ce domain
 - un souci constant de proposer une offre adaptée aux différents publics, particulièrement les personnes en situation d’exclusion ou d’éloignement de la culture en veillant à l’amélioration des conditions de visite des lieux patrimoniaux et architecturaux, notamment pour les personnes handicapées ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 141 DPT -->
 
 - une offre de médiation faisant appel aux nouvelles technologies de la communication (réalisation de sites internet dédiés, développement de la numérisation des collections et leur mise en ligne, développement d’instruments de recherche à distance et des outils d’aide à la visite téléchargeables, ou encore utilisation des réseaux sociaux comme moyen de médiation) ;
 
@@ -4463,7 +4328,6 @@ Dans le cadre du comité interministériel des villes (CIV) du 29 janvier 2021, 
 En collaboration avec l’agence nationale de la cohésion des territoires (ANCT), le ministère de l’éducation nationale de la jeunesse et des sports (MENJS) a proposé un cycle de 3 webinaires aux fédérations et aux acteurs socio-sportifs au premier semestre 2021, intitulé « Susciter et réussir des projets sportifs et socio-sportifs en QPV ». Ce cycle a sensibilisé les fédérations ainsi que des acteurs socio-sportifs à l’intérêt de développer leur offre dans les QPV. Il a renforcé l'ingénierie de projet sur cette thématique, en développant leur capacité à porter les priorités des politiques publiques du sport et de la politique de la ville, à des fins d’inclusion sociale. Les évolutions et priorités des politiques nationales ont été partagées, et les expériences locales valorisées.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### 2. Le sport au service de la réussite des élèves des QPV
 
@@ -4488,7 +4352,6 @@ Pour promouvoir le déploiement de SESAME, une campagne de communication a été
 Considérant les preuves apportées quant aux bienfaits et bénéfices de la pratique d’activité physique et sportive (APS) pour la santé, l’objectif de développement de l’APS est notamment de s’adresser et d’accompagner par la mise en réseau des professionnels de la santé et du sport des publics éloignés de la pratique d’activité physique et sportive et d’accueillir / prendre en charge ou orienter les personnes atteintes de maladies chroniques et d’affection de longue durée dont l’activité physique adaptée est intégrée à leur parcours de soin. Le programme des Maisons Sport-Santé (MSS) permet à ce public prioritaire d’être pris en charge et accompagné par des professionnels de la santé et du sport afin de suivre un programme sport-santé personnalisé susceptible de répondre à leurs besoins particuliers et ainsi leur permettre de s’inscrire dans une pratique d’activité physique et sportive durable.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 143 DPT -->
 
 L’appel à projets pour la reconnaissance des MSS 2020 a porté une attention particulière aux structures ayant une intervention sur les territoires en géographie prioritaire et personnes fragiles. Parmi les 240 candidatures 40 % proposent des actions en QPV. 67 % des structures proposant des actions en QPV ont reçu un avis favorable. En 2021, les MSS sont accompagnées pour renforcer leur implantation sur les territoires fragiles. La moitié des allocations financières, sera attribué à des MSS en QPV ou en ZRR en 2021 et 50 nouvelles MSS seront identifiées dans ces territoires au terme du 3ème appel à projet.
 
@@ -4519,7 +4382,6 @@ L’Agence est aussi, à compter de 2020, le financeur des conventions d'objecti
 Pour 2020, avec la généralisation des projets sportifs fédéraux à l’ensemble des fédérations, la lecture des objectifs et indicateurs prévisionnels doit être appréciée avec prudence. S’agissant cependant des crédits liés aux projets sportifs territoriaux (emploi, apprentissage, dispositifs « J’apprends à nager » et « Aisance aquatique, lutte contre les violences sexuelles dans le sport), l’Agence maintient sa priorité sur cet axe.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p144-t175 pages=144 -->
 - **Titre** : P163 JEUNESSE ET VIE ASSOCIATIVE
@@ -4558,7 +4420,6 @@ L’action 1 « développement de la vie associative » du programme 163 « jeun
 Plus spécifiquement l’engagement des bénévoles, qui contribue à l’inclusion sociale, est soutenu et valorisé. A ce titre, la formation est un outil indispensable pour appuyer les initiatives associatives, les engagements citoyens et contribuer au renouvellement des dirigeants. La formation des bénévoles est donc un levier de professionnalisation, de fidélisation et de reconnaissance particulièrement important. L'outil financier utilisé pour le soutien à la formation des bénévoles est le Fonds de développement de la vie associative (FDVA). Ce fonds rassemble sous la présidence du préfet et du conseil régional les diverses autorités administratives qui soutiennent les engagements citoyens et associatifs.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 145 DPT -->
 
 En outre, le FDVA s’est vu confier, par la LFI 2018, la responsabilité d’attribuer aux associations sur les territoires une part (25 M€) des fonds anciennement versés au titre de la réserve parlementaire. Le FDVA doit permettre le financement global du fonctionnement d’une association ou la mise en œuvre de projets ou d’activités qu’elle a créées dans le cadre du développement de nouveaux services à la population. Les associations de tous les secteurs, peuvent en bénéficier. Les projets retenus sont destinés à irriguer le tissu associatif local.
 
@@ -4589,7 +4450,6 @@ Le service civique a notamment pour objectif d’assurer une mixité sociale dan
 Le service national universel (SNU) est un projet de société visant à affirmer les valeurs de la République pour renforcer la cohésion sociale et nationale, susciter une culture de l'engagement et prendre conscience des grands enjeux sociaux et sociétaux.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Il s’adresse, après la classe de 3ème, aux jeunes filles et garçons âgés de 15 à 16 ans, et notamment aux jeunes issus des quartiers relevant de la politique de la ville. Le SNU comporte obligatoirement un séjour de cohésion, en hébergement collectif et hors de son département de résidence de deux semaines et une mission d’intérêt général auprès d’une association, d’une collectivité, d’une structure publique ou d’un corps en uniforme, de deux semaines également. Chaque jeune peut ensuite poursuivre une période d’engagement de trois mois minimum.
 
@@ -4621,7 +4481,6 @@ Fondée sur les principes d’égalité de traitement, d’inconditionnalité de
 - assurer une orientation efficace des personnes sans domicile et prévenir les ruptures de prise en charge, dans une logique de continuité de parcours, en s’appuyant sur les dispositifs de veille sociale (Services intégrés d’accueil et d’orientation – qui est notamment l’opérateur départemental du 115 –, équipes mobiles et accueils de jour).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 147 DPT -->
 
 ### CONTRIBUTION À LA POLITIQUE TRANSVERSALE
 
@@ -4642,7 +4501,6 @@ Les efforts en faveur d’un meilleur accès au logement des ménages sans domic
 Si les quartiers de la politique de la ville comptent parmi leurs habitants un nombre important de personnes en situation de précarité et souvent d’exclusion sociale, il est malaisé de distinguer au sein du programme 177 « Hébergement, parcours vers le logement et insertion des personnes » les crédits portant spécifiquement sur ces quartiers. L’évaluation des crédits dédiés à la politique de la ville sur le programme 177 n’est donc pas possible.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p148-t152 pages=148 -->
 - **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
@@ -4686,7 +4544,6 @@ Le montant inscrit en PLF 2022 pour le soutien aux associations s’établit à 
 L’action 19 du programme 304, dédiée au financement de mesures de la Stratégie nationale de prévention et de lutte contre la pauvreté, prévoit par ailleurs un soutien à des actions de prévention spécialisée.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 149 DPT -->
 
 Alors qu’elle constitue un maillon essentiel du lien avec la jeunesse en voie de désocialisation, le maillage territorial de la prévention spécialisée, compétence des conseils départementaux, est en fort recul. En 2018, 17 départements ne disposaient plus d’équipe de prévention spécialisée et près de la moitié des QPV.
 
@@ -4732,7 +4589,6 @@ Depuis 2018 et par souci de lisibilité, la nomenclature budgétaire du programm
 Établissements médico-sociaux, les ESAT accueillent, sur orientation de la commission des droits et de l'autonomie des personnes handicapées (CDAPH), des adultes handicapés ayant une capacité de travail inférieure à un tiers de la capacité normale, et qui, de ce fait, ne peuvent momentanément ou durablement exercer une activité professionnelle en milieu ordinaire.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ils constituent un outil original à double vocation :
 
@@ -4759,7 +4615,6 @@ Dans le même temps, l’Association de gestion du fonds pour l’insertion prof
 Les effets de la crise sanitaire ont pu conduire à une majoration des troubles chez les personnes en situation de handicap rendant nécessaire un accompagnement particulier à la reprise du travail et le maintien d’une dynamique d’insertion dans l’emploi de ces personnes éloignées du marché du travail, dans un contexte de tension économique. Il est donc indispensable de se doter d’outils d’inclusion efficaces. Pour cela, un des principaux leviers est la simplification de l’accès à l’offre d’accompagnement renforcé, qui permet à la fois de fluidifier les parcours et de privilégier des circuits courts en limitant les risques de rupture de trajectoire pour les personnes, et dans le même temps accompagner un plus grand nombre d’entre elles.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 151 DPT -->
 
 Pour atteindre ces objectifs, il convient de faire évoluer les dispositifs d’emploi accompagné afin qu’ils fonctionnent sous la forme de plateformes départementales de services intégrés mutualisant les moyens et savoir-faire des acteurs du médico-social et de l’emploi, sur un même territoire, pour l’accompagnement des personnes handicapées vers l’emploi ordinaire. Cette mutualisation s’inscrit dans la philosophie de la coopération « 360 ». Cette évolution, combinée à l’extension au service public de l’emploi de la possibilité de prescrire le dispositif emploi accompagné, doit permettre d’atteindre un double objectif à horizon 2022 :
 
@@ -4796,7 +4651,6 @@ La promotion de la bientraitance comme le renforcement de la lutte contre la mal
 Ces crédits sont consacrés au dispositif national d’écoute téléphonique et de traitement des signalements des situations de maltraitance envers les personnes âgées et les adultes handicapés. Il s’agit d’une plate-forme nationale d’accueil téléphonique à laquelle toute personne peut accéder à partir d’un numéro national unique (le 3977, créé en février 2008). Cette plate-forme est articulée avec un réseau de proximité constitué d'antennes départementales. L’ensemble de ce dispositif est géré par la Fédération 3977 contre la maltraitance.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ces antennes locales sont chargées, selon la nature des appels reçus, de prendre en charge les situations qui leur sont signalées (écoute approfondie et échanges téléphoniques, analyse des situations et participation à leur traitement en relation avec les acteurs locaux). Elles sont saisies principalement par la plate-forme nationale (appels au 3977 pour, selon les cas, ouverture de dossiers pour la prise en charge au niveau local des situations signalées) via le logiciel de suivi commun mais aussi directement sur leur numéro d’appel local (notamment pour le suivi des situations déjà connues). La Fédération 3977 est chargée d'animer, de coordonner et de développer le réseau d’antennes locales. Elle mène également, au plan national ou local, des actions de sensibilisation du grand public et de formation des professionnels.
 
@@ -4838,7 +4692,6 @@ Cette hausse des moyens a permis un renforcement significatif des moyens attribu
 - l’augmentation des crédits attribués aux associations intervenant directement auprès des femmes victimes de violences afin de répondre à l’accroissement des besoins identifiés lors et après l’urgence sanitaire.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 153 DPT -->
 
 - L'égalité professionnelle, l’autonomie économique des femmes et la création d'entreprise par les femmes.
 
@@ -4869,7 +4722,6 @@ Par ailleurs, s’agissant du domaine de la santé, il convient de souligner l�
 La politique en la matière vise à améliorer le repérage, la prise en charge et la réponse aux femmes victimes de violences, quelles qu’elles soient (violences au sein du couple, harcèlement sexuel, viol, agressions sexuelles, mariages forcés, prostitution…), sur l’ensemble du territoire, notamment dans les quartiers prioritaires de la politique de la ville, à l’instar de la poursuite de la démarche des « marches exploratoires » dans tous les territoires volontaires de la politique de la ville.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le programme 137 contribue également à des actions en direction des jeunes visant à prévenir le risque prostitutionnel.
 
@@ -4894,7 +4746,6 @@ Lancé en août 2013, le plan Entrepreneuriat des femmes a pour objectif de fair
 En effet, un des enjeux pour l’État est d’augmenter le nombre d'entreprises créées par des femmes, de valoriser la contribution des femmes au développement économique et de permettre à certaines femmes d’acquérir une autonomie financière en créant leur propre emploi. Pour cela, un nouvel accord-cadre en faveur de l’entrepreneuriat des femmes
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 155 DPT -->
 
 2021-2023 a été contractualisé entre le ministère chargé de l’égalité entre les femmes et les hommes, de la diversité et de l’égalité des chances et Bpifrance. Les deux réseaux bancaires BNP Paribas et les Caisses d’Épargne ont adhéré à cet accord-cadre à travers la signature de deux chartes d’engagements.
 
@@ -4931,7 +4782,6 @@ De plus, le 5ème axe « S’orienter vers une plus grande mixité des filière
 Le SDFE, les DRDFE et DDDFE s’appuient sur tous les partenaires pour développer et mettre en œuvre les actions qui permettent la réalisation des objectifs fixés dans le cadre des conventions, des EDEC et des plans mixités. Tous les acteurs au niveau national, régional, territorial et local des secteurs concernés sont mobilisés pour concevoir, piloter, mettre en œuvre, suivre, évaluer et financer les EDEC et plans mixité engagés.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 De plus, afin de favoriser l’insertion des femmes et d’agir pour l’égalité professionnelle tout au long de la vie, des dispositifs de garde d’enfants sur des horaires atypiques, à des coûts accessibles, sont développés pour répondre aux mesures annoncées lors du Comité interministériel aux droits des femmes et l’égalité entre les femmes et les hommes du 9 mars 2018 visant à créer de nouvelles solutions d’accueil des jeunes enfants sur tout le territoire.
 
@@ -4952,7 +4802,6 @@ Par extraction de l’outil EGATIV, qui permet au réseau des droits des femmes 
 Pour l’année 2020, 20 projets ont été déclarés à ce stade pour un montant prévisionnel s’élevant à la mi-août, à 61 700 €. Ces actions se poursuivront en 2021.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 157 DPT -->
 
 En outre, le portefeuille du ministère en charge de l’égalité entre les femmes et les hommes comportant également l’égalité des chances, des dispositifs ou dispositions prévus dans le programme 137 seront développés en 2021 afin de prendre en compte ces deux dimensions, notamment sur l’exercice des droits et les apports à la vie sociale, économique et culturelle, en lien avec les différents ministères concernés.
 
@@ -4996,7 +4845,6 @@ C’est pourquoi les actions menées en faveur de la santé des publics des quar
 [^1]: [1] 2014 : EDEC des métiers de l’autonomie, plan sectoriel pour la mixité des métiers dans les transports
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2019, 10 M€ sont programmés en faveur d’actions de santé et d’accès aux soins au bénéfice des habitants et quartiers prioritaires de la politique de la ville (programme 147). Ces crédits sont alloués dans le cadre des contrats de ville et du partenariat national du CGET (associations tête-de réseau). Outre ces crédits, des actions en santé à destination des jeunes et de leurs familles ont été menées dans le cadre des 550 programmes de réussite éducative (PRE). La moitié des PRE actifs ont ainsi inscrit la santé parmi les 3 axes prioritaires de leur action et 55 % d’entre eux ont développé un partenariat privilégié avec une structure de soins de premier recours ou médico-sociale. Ainsi, à côté de thèmes généraux sur lesquels les intervenants peuvent agir (questions de bien-être, de nutrition, de sommeil, etc.), les PRE permettent la mobilisation effective des centres médico-psychologiques et des associations de professionnels de santé spécialisés.
 
@@ -5011,7 +4859,6 @@ Les chartes « collectivités territoriales actives du Programme national nutri
 En outre, les démarches territoriales de santé principalement déployées dans les territoires en contrat de ville (ASV, CLSM) ont vocation à prioriser un déploiement de leurs actions dans les quartiers carencés en offre de soins de premier recours. Ainsi, sur 17 régions, le CGET a identifié 824 quartiers prioritaires classés en zone d’intervention prioritaire (ZIP) ou zone d’action complémentaire (ZAC) telles que définies par l’arrêté du 13 novembre 2017 du ministère des Solidarités et de la Santé rassemblant 3 millions d’habitants. Parmi les QPV classés dans les zonages les plus carencés (394 en ZIP), 325 QPV (dont 50 de 5 000 habitants) n’ont accès ni à une maison de santé pluri- professionnelle (MSP) ni à un centre de santé mono ou pluri-professionnel dans le périmètre du quartier (soit 1 million d’habitants concernés).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 159 DPT -->
 
 Parmi les QPV classés dans les zonages les plus carencés (402 en ZIP), 324 QPV, soit environ 1,1 M d’habitants, n’ont accès ni à une maison de santé pluri professionnelle (MSP) ni à un centre de santé mono ou pluri-professionnel dans le périmètre du quartier.
 
@@ -5044,7 +4891,6 @@ Les effectifs sous plafond, hors opérateurs, de la mission « Solidarité, inse
 Au sein des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) jusqu’au 31 mars 2021, puis des nouvelles directions (régionales) de l’économie de l’emploi du travail et des solidarités (DREETS) mises en place à compter du 1er avril 2021,  , des agents sont affectés à des fonctions concernant la politique de la ville.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les crédits de rémunération de ces personnels sont inscrits sur l’action 21 « personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement » du programme 124.
 
@@ -5077,7 +4923,6 @@ Le responsable du programme 124 est Francis LE GALLOU, directeur des finances, d
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 161 DPT -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5100,7 +4945,6 @@ Dans ce contexte, la MILDECA a réévalué depuis 2019 la part des crédits conc
 La MILDECA et l’Agence nationale de cohésion des territoires (ANCT) poursuivent des échanges réguliers, afin d’assurer la cohérence de leur action territoriale, en particulier par l’appui proposé aux préfectures et aux collectivités territoriales en vue de la mise en œuvre d’actions locales de prévention des conduites addictives. Le cadre des cités éducatives apparaît comme particulièrement pertinent pour organiser des actions concertées en faveur des enfants et adolescents : développement de programmes de renforcement des compétences parentales et des compétences psycho-sociales des enfants ; mise en place d’actions conjointes visant à prévenir la participation des adolescents aux trafics de stupéfiants.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p162-t172 pages=162 -->
 - **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
@@ -5139,7 +4983,6 @@ Renforçant l’accessibilité physique à une vaste gamme de services à l’at
 Au 31 août 2021, 228 structures avaient été labellisées France Services dans les quartiers prioritaires politiques de la ville en France.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 163 DPT -->
 
 Le pilotage des fonctions support de l’ANCT émarge sur les crédits de l’action 13  « Soutien aux opérateurs » depuis la loi de finances initiale pour 2020. Le programme 112 porte ainsi la masse salariale et les dépenses de fonctionnement dédiées au sein de l’ANCT à la politique de la ville (immobilier, logistique, informatique, déplacements, frais automobiles, etc.).
 
@@ -5173,7 +5016,6 @@ Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opér
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Depuis le 1er janvier 2017, la gestion des crédits FIPD relève du programme 216 « Conduite et pilotage des politiques de l’Intérieur »
 
@@ -5210,7 +5052,6 @@ Elle s’articule autour de quatre objectifs :
 - Les jeunes, agir plus tôt et aller plus loin dans la prévention : la prévention de la délinquance dès le plus jeune âge (moins de 12 ans) par la mobilisation plus systématique des familles et la mise en œuvre d’actions de sensibilisation et d’éducation sur des nouvelles formes de délinquance comme notamment la cyber-délinquance, l’éducation aux médias et à la citoyenneté.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 165 DPT -->
 
 - Aller vers les personnes vulnérables pour mieux les protéger : la protection, le plus en amont possible, des personnes vulnérables, les personnes âgées, les personnes en situation de handicap, les femmes victimes de violences, les mineurs. Leur accompagnement sera en particulier renforcé par le déploiement des postes d’intervenants sociaux en commissariat et en gendarmerie.
 
@@ -5247,7 +5088,6 @@ Le programme 354 « Administration territoriale de l’État », dont le secrét
 Depuis le 1er janvier 2020, le programme 307 « Administration territoriale » du ministère de l’Intérieur a fusionné avec le programme 333 « Moyens mutualisés des administrations déconcentrées » des services du Premier ministre au sein du programme 354 « Administration territoriale de l’État », sous la responsabilité du ministère de l’Intérieur.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le programme 354 regroupe :
 
@@ -5284,7 +5124,6 @@ L'évaluation financière effectuée repose sur les dépenses de personnel :
 Depuis la création du programme 354 en 2020, les moyens de fonctionnement courant (à l’exception des dépenses immobilières) sont isolés au sein de l’action 5 du programme.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 167 DPT -->
 
 L'ensemble des dépenses de hors titre 2 afférentes à ces agents sont intégrées dans l'évaluation financière, sur la base du calcul d'un coût moyen de fonctionnement et de structure par agent et de l'intégration des frais de représentation propres à chaque profil des fonctions du corps préfectoral, au prorata du temps respectif qu'ils consacrent à la politique de la ville.
 
@@ -5324,7 +5163,6 @@ La DSNJ est depuis 2009 engagée dans la lutte contre le décrochage scolaire. L
 La JDC concourt également à la promotion des différentes formes d’engagement, notamment du service civique  : en 2020, 54 505 jeunes (dont 3 321 outre-mer) ont manifesté un intérêt pour ce dispositif, soit 7,5 % des jeunes présents (contre 6,9 % en 2019 et 8 % en 2018). Outre le transfert des fichiers relatifs aux jeunes ayant manifesté un intérêt pour les métiers de la défense, la DSNJ transmet à la délégation aux réserves de l’armée de Terre le fichier des jeunes désireux d’avoir une information complémentaire sur la réserve opérationnelle, dans le cadre de la création de la garde nationale. En 2020, 4,5 % des jeunes ont manifesté leur intérêt pour la réserve. En outre, la direction du service national et de la jeunesse, au sein des centres du service national et de la jeunesse en métropole et outre-mer, et des régiments et centres du Service militaire volontaire (SMV), a accueilli 60 volontaires du service civique afin d’accompagner, notamment, les jeunes qui ont été détectés en difficulté dans leurs démarches, mais également afin de mener des actions en faveur du renforcement du lien armées-Nation.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Enfin, le Service militaire volontaire (SMV), service à compétence nationale rattaché au directeur du service national et de la jeunesse depuis mai 2017 et organisme militaire ayant pour mission spécifique l’insertion socio-professionnelle de la jeunesse française métropolitaine éloignée de l’emploi, est porté par le programme 169.
 
@@ -5347,14 +5185,12 @@ Concomitamment, l’initiation aux premiers secours a été remplacée par un mo
 Par ailleurs, 24 496 jeunes « décrocheurs » (sans diplôme scolaire ou professionnel et sans emploi), reçus en entretien en 2020 au cours de la JDC, ont été orientés vers les EPIDe (3666 jeunes) et vers le SMA (2 068 jeunes). 2 696 jeunes ont également été orientés vers les régiments et centres du SMV en métropole (donnée DSNJ)  ; ce service à compétence nationale du Ministère des armées accueille depuis fin 2015 des jeunes volontaires très éloignés de l’emploi et contribue, par la formation délivrée en lien avec les organismes spécialisés et les entreprises, à leur insertion socio-professionnelle. Par sa connaissance des jeunes au quotidien, il participe également utilement aux travaux interministériels conduits par le comité interministériel de prévention de la délinquance et de la radicalisation (CIPDR).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 169 DPT -->
 
 Si la prévention de la délinquance contribue à la promotion de la citoyenneté, cette dernière passe également par la transmission des valeurs de la République à la jeunesse, notamment par le développement du service civique, dispositif présenté aux jeunes lors de la JDC.
 
 En outre, un accord-cadre passé entre les directions de la protection judiciaire et de la jeunesse (DPJJ) et de l’administration pénitentiaire (DAP) du ministère de la Justice et la DSNJ, portant sur l’organisation de la JDC pour les publics relevant de la justice et les mineurs sous protection judiciaire, a été signé le 1 er mars 2016. Ce partenariat a pour objectif de sensibiliser les jeunes concernés au respect des obligations du service national et de favoriser l’organisation des JDC au profit des mineurs et des jeunes majeurs au sein des établissements pénitentiaires
 
 <!-- p. 171 -->
-<!-- entete-page: ANNEXES -->
 
 # Ville
 
@@ -5363,7 +5199,6 @@ En outre, un accord-cadre passé entre les directions de la protection judiciair
 ### VILLE
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Ville DPT ANNEXES PLF 2022 -->
 
 ### ALLÈGEMENTS D'IMPÔTS ET DE COTISATIONS SOCIALES DANS LES ZONES FRANCHES URBAINES - TERRITOIRES ENTREPRENEURS (ZFU-TE)
 
@@ -5392,7 +5227,6 @@ Dans les ZFU-TE, les régimes dérogatoires d’exonérations fiscales en vigueu
 La loi pour l’égalité des chances du 31 mars 2006, dans le cadre des mesures d’urgence prises par le Gouvernement, a créé 15 nouvelles ZFU-TE et a prolongé la durée des 85 zones franches déjà existantes jusqu’au 31 décembre 2011, tout en unifiant à l’article 44 octies A du code général des impôts (CGI) le régime fiscal applicable aux entreprises qui, sous certaines conditions, exercent leur activité dans ces zones. La loi n° 2007-290 du 5 mars 2007, instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale, étend le bénéfice de ce nouveau régime fiscal aux entreprises et établissements existant au 1er janvier 2007 dans les parties des communes incluses dans les extensions des ZFU-TE dites de première et deuxième générations, résultant des modifications des limites de ces zones intervenues en 2007.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 173 DPT -->
 
 L’article 157 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 a prorogé le dispositif d’allègements fiscaux applicables dans les trois générations de ZFU-TE pour une durée de trois ans, soit jusqu’au 31 décembre 2014, tout en subordonnant l’octroi de l’exonération d’impôt sur les bénéfices à une nouvelle condition d’application.
 
@@ -5435,7 +5269,6 @@ En application des III et V de l’article 1586 nonies du CGI, la valeur ajout
 Il est précisé que les entreprises qui ont bénéficié d’une exonération de taxe professionnelle en 2009 bénéficient d’un maintien de l’exonération en cours tant en CFE qu’en CVAE pour la durée de la période d'exonération restant à courir, sous réserve que les conditions fixées, selon le cas, par les articles 1466 A I quater à 1466 A I sexies du CGI dans leur rédaction en vigueur au 31 décembre 2009 demeurent satisfaites.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Ville DPT ANNEXES PLF 2022 -->
 
 En outre, le bénéfice de ces exonérations est subordonné au respect du règlement communautaire relatif aux aides de minimis dans les cas suivants :
 
@@ -5478,7 +5311,6 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 - 1 M€ au titre de la CET (CVAE et CFE).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 175 DPT -->
 
 <!-- tableau id=p175-t140 pages=175 -->
 - **Titre** : Régime des différentes aides ainsi que les montants estimés des exonérations
@@ -5529,7 +5361,6 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Ville DPT ANNEXES PLF 2022 -->
 
 - Pour la CVAE : sur un total de 1 113 entreprises bénéficiaires représentant un coût de 758 k€, les principales activités concernées sont les suivantes2 :
 
@@ -5578,7 +5409,6 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 177 DPT -->
 
 - Pour l’article 44 octies A du CGI (DFI n° 220102)2 :
 
@@ -5618,7 +5448,6 @@ Le dispositif est également ouvert aux associations des ZFU-TE et des zones de 
 A compter de 2009, une plus grande efficience des dépenses de l’État a été recherchée par un recentrage de ce dispositif d’exonération sur les publics les plus éloignés de l’emploi, souvent moins qualifiés et moins rémunérés, afin d’inciter les entreprises à recruter ces personnes en priorité.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Ville DPT ANNEXES PLF 2022 -->
 
 Dans les ZFU-TE, les régimes dérogatoires d’exonérations sociales en vigueur tirent leur origine de la loi n° 96-987 du 14 novembre 1996 modifiée, relative à la mise en œuvre du pacte de relance pour la ville. Des changements importants ont été apportés par la loi n° 2002-1576 de finances rectificative pour 2002, qui a rouvert les 44 ZFU-TE dites de première génération pour une durée de cinq ans et par la loi n° 2003-710 du 1er août 2003 d'orientation et de programmation pour la ville et la rénovation urbaine qui a créé 41 nouvelles zones franches urbaines et ouvert l’exonération aux associations, qu’elles appartiennent ou non au secteur marchand.
 
@@ -5643,7 +5472,6 @@ Deux autres facteurs peuvent également être invoqués :
 - D’autre part, la conjoncture économique en forte dégradation en 2009 a peut-être entraîné une importante disparition d’entreprises dans les ZFU-TE.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 179 DPT -->
 
 Entreprises bénéficiaires
 
@@ -5700,7 +5528,6 @@ Ces règles prévoient de ne pas communiquer une donnée agrégée dès lors qu�
 [^2]: [2] Il est fait application des règles du secret statistique qui découlent de l'obligation de secret professionnel visée à l'article L.103 du Livre des Procédures Fiscales (LPF).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Ville DPT ANNEXES PLF 2022 -->
 
 ### CONTRIBUTION DE LA CAISSE DES DÉPÔTS ET CONSIGNATIONS À LA POLITIQUE DE LA VILLE
 
@@ -5740,7 +5567,6 @@ La Banque des Territoires apporte son expertise et des moyens d’ingénierie co
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 181 DPT -->
 
 ### 2 – Investissements en faveur du développement économique et de la cohésion sociale
 
@@ -5785,7 +5611,6 @@ Concernant les bailleurs sociaux, l’ensemble de la gamme des prêts sur fonds 
 Hors du champ du logement social, les financements sur fonds d’épargne pour la politique de la ville et la rénovation urbaine se concentrent sur les prêts renouvellement urbain et aménagement (PRU AM) mobilisables sur tous les QPV et les prêts projets urbains (PPU) mobilisables sur les quartiers de veille active (article 13 de la loi n°2014-173 du 21 février 2014). Dans leurs périmètres respectifs, les PRU AM et les PPU permettent de financer les mêmes types d’opérations, à savoir :
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Ville DPT ANNEXES PLF 2022 -->
 
 - Les équipements publics : construction, acquisition ou réhabilitation de bâtiments publics ainsi que d’établissements d’enseignements ;
 
@@ -5815,7 +5640,6 @@ Parmi les premières actions identifiées concernant tout particulièrement les
 Afin de renforcer notre capacité collective à agir dans les quartiers, la Banque des Territoires agit dans le cadre d’interventions coordonnées avec l’ensemble des acteurs impliqués, au niveau national et local.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 183 DPT -->
 
 ### L’EFFORT FINANCIER DE L’ÉTAT EN DIRECTION DES COLLECTIVITÉS TERRITORIALES / LA DOTATION DE SOLIDARITÉ URBAINE ET DE COHÉSION SOCIALE / LA DOTATION POLITIQUE DE LA VILLE / LE FONDS DE SOLIDARITÉ DES COMMUNES DE LA RÉGION ÎLE-DE-FRANCE
 
@@ -5854,7 +5678,6 @@ Les communes nouvellement éligibles bénéficient d’une attribution calculée
 - la valeur de leur indice synthétique de ressources et de charges,
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Ville DPT ANNEXES PLF 2022 -->
 
 - un coefficient multiplicateur variant de 0,5 à 4 calculé selon leur rang de classement,
 
@@ -5895,7 +5718,6 @@ Sur les 684 communes éligibles à la progression de la DSU en 2021, 629 commune
 Enfin, l’augmentation des montants répartis en faveur des 250 premières communes de cette strate – anciennement éligibles à la part « cible » de la DSU – demeure relativement soutenue bien que, désormais, la progression de la DSU concerne toutes les communes éligibles l’ayant déjà été l’année passée.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 185 DPT -->
 
 Celle-ci atteint en effet en 2021 1 543 028 139 €, soit une hausse moyenne de 3,28 % par rapport aux montants perçus par les 250ères communes de 10 000 habitants et plus éligibles à la DSU en 2020. L’an passé, cette hausse moyenne s’élevait à 3,72%.
 
@@ -5926,7 +5748,6 @@ Sur les 121 communes éligibles à la progression de la DSU en 2021, 95 communes
 Enfin, l’augmentation des montants répartis en faveur des 30 premières communes de cette strate – anciennement éligibles à la part « cible » – demeure relativement soutenue bien que, désormais, la progression de la DSU concerne toutes les communes éligibles l’ayant déjà été l’année passée. Celle-ci atteint en effet 1 537 022 €, représentant une hausse de 2,66 % des montants perçus par ces communes par rapport aux montants alloués en 2020.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Ville DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p186-t136 pages=186 -->
 - **Titre** : LA DOTATION POLITIQUE DE LA VILLE (DPV) EN 2021
@@ -5966,7 +5787,6 @@ La LFI 2019 a précisé les trois critères de pré-éligibilité :
 - le zonage politique de la ville est étendu aux nouveaux quartiers politique d’intérêt régional. Ces nouveaux quartiers sont déterminés dans l’arrêté du 20 novembre 2018 relatif à la liste des quartiers prioritaires de la politique de la ville présentant les dysfonctionnements urbains les plus importants et visés à titre complémentaire par le nouveau programme national de renouvellement urbain.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 187 DPT -->
 
 La LFI 2019 a supprimé le seuil de 180 communes éligibles à la DPV : le nombre de communes éligibles à la DPV sont désormais toutes celles qui répondent aux trois critères de pré-éligibilité.
 
@@ -5993,7 +5813,6 @@ Une quote-part prélevée sur la masse totale des crédits de la DPV est calcul�
 Au titre de 2021, 172 communes de métropole et 17 communes d’outre-mer sont éligibles à la DPV, soit au total 189 communes.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Ville DPT ANNEXES PLF 2022 -->
 
 ### LE FONDS DE SOLIDARITÉ DES COMMUNES DE LA RÉGION ÎLE-DE-FRANCE (FSRIF) EN 2021
 
@@ -6026,7 +5845,6 @@ Ce dispositif s’ajoute aux différents mécanismes de plafonnement et d’exon
 Au total, la contribution des communes au titre du prélèvement FSRIF s'élève en 2021 à 350 M€.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 189 DPT -->
 
 ### Détermination des communes bénéficiaires
 
@@ -6053,7 +5871,6 @@ Afin de garantir aux communes éligibles avant la réforme du FSRIF une certaine
 En 2021, 7 communes sont à la fois contributrices et bénéficiaires. Parmi ces sept communes, six sont, in fine, bénéficiaires nettes du FSRIF en 2021.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Ville DPT ANNEXES PLF 2022 -->
 
 ### SUIVI DES MESURES DU PLAN DE MOBILISATION NATIONALE EN FAVEUR DES QUARTIERS, DU COMITÉ INTERMINISTÉRIEL DES VILLES ET DES MESURES DE FRANCE RELANCE AYANT UN IMPACT EN QPV
 
@@ -6086,7 +5903,6 @@ En janvier 2021, 352 copropriétés sont en cours de traitement dans le cadre du
 A la suite des annonces du CIV, France Relance a prévu un abondement de 50M€ en faveur de la rénovation des copropriétés dégradées inscrites dans le plan national initiative copropriété. Ces 50 M€ soutiennent la montée en puissance du programme sur 2021 et 2022. D'ores et déjà pour l'année 2021, dans le cadre d'une délibération du conseil d'administration de l'Anah relative à la copropriété du quartier de Grigny II, 24,7M€ sont mobilisés pour soutenir l'opération de rénovation de cette copropriété, la plus grande du plan national.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 191 DPT -->
 
 2 Md€ d’abondement du nouveau programme national de rénovation urbaine
 
@@ -6119,7 +5935,6 @@ Ministère de l’Éducation nationale, de la Jeunesse et des Sports – Minist�
 Alors que 80 cités éducatives avaient été mises en place en 2019, dans le cadre de la Mobilisation nationale pour les habitants des quartiers, 46 nouvelles cités éducatives ont été labellisées en janvier 2021. Le comité interministériel des villes a également annoncé le déploiement de 200 « Cités éducatives » d’ici 2022. Un appel à manifestation d’intérêt a été publié le 28 juin 2021 pour sélectionner les 74 derniers projets qui permettront d’atteindre cet objectif.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Ville DPT ANNEXES PLF 2022 -->
 
 Doubler les bénéficiaires des Cordées de la Réussite
 
@@ -6150,7 +5965,6 @@ Ministère du travail, de l’emploi et de l’insertion professionnelle – Min
 Après le lancement expérimentales de 24 cités en 2020, les Cités de l’emploi ont été déployées en 2021, avec 60 nouvelles Cités de l’emploi annoncées à l’été.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 193 DPT -->
 
 ### RENFORCER LE LIEN SOCIAL
 
@@ -6169,7 +5983,6 @@ Les ministres de la Culture et de la Cohésion des territoires ont encouragé le
 Le 17 juin 2019, le ministère de la culture a annoncé le déploiement en France de 1 000 « Micro-Folies » d’ici la fin du quinquennat. Un bilan d’étape, établi en juillet 2021, fait état de l’ouverture de 130 Micro-Folies ouvertes dont 85 dans des communes intégrant au moins un QPV.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Ville DPT ANNEXES PLF 2022 -->
 
 ### CONCOURS DES FINANCEMENTS DE L'UNION EUROPÉENNE
 
@@ -6204,7 +6017,6 @@ Le montant des enveloppes allouées dans le cadre des ITI s’élève à 473 mil
 Au 31 mars 2021, le taux de programmation s’élève à 74 % en coût UE (cf. tableau ci-dessous).
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 ANNEXES Ville 195 DPT -->
 
 <!-- tableau id=p195-t140 pages=195 -->
 - **Titre** : État d’avancement de la programmation par programme opérationnel au 31 mars 2021

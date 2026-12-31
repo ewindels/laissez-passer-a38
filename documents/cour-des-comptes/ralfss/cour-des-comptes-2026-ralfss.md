@@ -60,7 +60,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - III - La nécessité d’une trajectoire plus exigeante de l’ONDAM — p. 106
@@ -121,7 +120,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Chapitre VII Les transports de patients
 
@@ -201,7 +199,6 @@ Il comprend notamment une analyse de l’ensemble des comptes des organismes de 
 La préparation du rapport est assurée, au sein de la Cour, par la chambre chargée du contrôle de la sécurité sociale. Les chambres régionales des comptes y contribuent pour certains sujets relatifs à la gestion hospitalière. En tant que de besoin, il est fait appel au concours d’experts extérieurs ; des consultations et des auditions sont organisées pour bénéficier d’éclairages larges et variés. Trois principes fondamentaux gouvernent l’organisation et l’activité de la Cour ainsi que des chambres régionales et territoriales des comptes, donc aussi bien l’exécution de leurs contrôles et enquêtes que l’élaboration des rapports publics : l’indépendance, la contradiction et la collégialité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’indépendance institutionnelle des juridictions financières et
 
@@ -248,7 +245,6 @@ Cour des comptes, composé de Mme Camby, doyenne des présidents de chambre, M. 
 Cour des comptes composé de Mme Camby, doyenne des présidents de chambre, M. Hayez, rapporteur général, M. Meddah, Mme Mercereau, M. Lejeune, Mme Thibault, M. Cazé, présidentes et présidents de chambre de la Cour, M. Glimet, président par intérim de la chambre du contentieux, M. Albertini, M. Vught, Mme Daussin-Charpantier, Mme Renet, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - le 12 mai 2026 par le comité du rapport public et des programmes de la
 
@@ -281,7 +277,6 @@ Ont participé au délibéré : Mme Camby, M. Rolland, Mme Mercereau, MM. Lejeun
 Mme Wisnia-Weill, membre de la chambre du conseil, n’a pas pris part à la délibération.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En application de l’article L. 120-12 du code des juridictions financières, Mme de Montchalin, Première présidente, n’a pas participé au délibéré.
 
@@ -306,7 +301,6 @@ nécessaire et à renforcer
 \4. Anticiper, avant le dépôt du projet de loi de financement de la sécurité sociale, la présentation de l’avis du comité d’alerte sur la prévision d’ONDAM incluse dans ce projet, et communiquer cet avis au Haut Conseil des finances publiques (ministère de la santé, des familles, de l’autonomie et des personnes handicapées, ministère de l’action et des comptes publics).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Chapitre IV - Vingt ans de certification des comptes de la sécurité sociale : une exigence reconnue, des leviers d’amélioration à mobiliser
 
@@ -351,7 +345,6 @@ des acteurs à davantage responsabiliser
 \16. D’ici 2027, réformer le cadre réglementaire de prise en charge des transports de patients (motifs de prise en charge, étendue des cas d’exonération du ticket modérateur, règles de prescription) (ministère de la santé, des familles, de l’autonomie et des personnes handicapées, caisse nationale de l’assurance maladie).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 \17. D’ici 2027, réformer et unifier le dispositif d’encadrement de l’offre de transport non urgent (quotas de véhicules, autorisations de mise en service et conventionnement) (ministère de la santé, des familles, de l’autonomie et des personnes handicapées, caisse nationale de l’assurance maladie).
 
@@ -396,7 +389,6 @@ Chapitre X - Le compte professionnel de prévention de l’usure professionnelle
 \29. Faire évoluer le compte professionnel de prévention en prenant en compte l’ensemble des salariés exposés à un métier ou à des conditions de travail pénibles figurant sur une liste à établir et en réduisant la part des financements alloués à la réparation, au bénéfice de celle allouée à la prévention des risques (ministère du travail et des solidarités).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 \30. Parallèlement, confier aux partenaires sociaux la gouvernance et le pilotage du C2P placé sous contrainte du strict respect d’un budget annuel limitatif défini par le produit des cotisations patronales (ministère du travail et des solidarités).
 
@@ -439,7 +431,6 @@ des marges de manœuvre à reconstituer
 En 2025, le déficit des régimes obligatoires de base de la sécurité sociale s’est élevé à 21,6 Md€. Ce montant est inférieur de 0,5 Md€ à celui prévu par la loi de financement initiale en raison essentiellement d’une modération de la dépense en exécution. La progression du déficit est forte (il a doublé en deux ans) et le niveau atteint est le plus élevé depuis 2012, hors années exceptionnelles de la pandémie de covid 19.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La loi de financement pour 2026 prévoit de rompre avec cette tendance et de ramener le déficit à 19,4 Md€. Pour cela, elle recourt toutefois davantage à une augmentation des recettes et des transferts de l’État qu’à des économies en dépenses. Par ailleurs, des mesures en trésorerie devraient permettre d’éviter une trop forte hausse de la dette sociale portée par l’agence centrale des organismes de sécurité sociale (ACOSS) : cette dette devrait augmenter de 9 Md€ pour atteindre 68 Md€ fin 2026.
 
@@ -474,7 +465,6 @@ Les comptes des branches et des caisses nationales du régime général de la s�
 Toutefois, les caisses nationales restent tributaires d’une réglementation toujours plus évolutive et complexe, et des faiblesses de leurs systèmes d’information, souvent anciens. La progression du nombre et du volume d’anomalies détectées à la branche famille a conduit à ce que ses comptes ne soient plus certifiés entre 2022 et 2024. En 2025, la généralisation du dispositif relatif aux ressources mensuelles a permis de sécuriser les déclarations de ressources des allocataires de la prime d’activité et du revenu de solidarité active (RSA) et à la Cour de certifier les comptes de la branche famille. Au-delà de ce progrès ponctuel, les caisses doivent renforcer leur mobilisation pour le contrôle interne afin d’ajuster leurs outils de prévention, mieux lutter contre la fraude et assurer le paiement des prestations à bon droit dans un processus d’amélioration continue.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### Partie II - Des réformes nécessaires pour un redressement pérenne des comptes sociaux
 
@@ -511,7 +501,6 @@ Les transports de patients terrestres programmés hors urgence peuvent être ass
 Un renforcement de la régulation est nécessaire. Du côté de la demande, les motifs de prise en charge devraient être redéfinis dans un sens plus restrictif et le transport partagé systématisé pour les soins itératifs, grâce aux plates-formes hospitalières de réservation. Du côté de l’offre, les contingentements départementaux de véhicules devraient être réformés et unifiés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La recherche de gains d’efficience requiert la responsabilisation des acteurs. La sécurisation de la facturation pourrait être encore améliorée, notamment en développant la dématérialisation des prescriptions et des demandes d’accords préalables. Enfin, les hôpitaux devraient supporter, avec une compensation à prévoir, une plus grande part de la charge des transports qu’ils prescrivent, en priorité de ceux liés aux sorties d’hospitalisation et aux soins itératifs.
 
@@ -550,7 +539,6 @@ Le compte professionnel de prévention permet à des salariés exposés à des f
 Atypique par rapport aux outils appliqués dans les autres pays européens, le dispositif français présente des défauts majeurs. Son champ est étroit, excluant les assurés exposés à des risques ergonomiques depuis sa réforme en 2017. Instable et complexe, il est insuffisamment contrôlé malgré un nombre élevé d’erreurs déclaratives et de fraudes. Son coût, actuellement limité, devrait fortement augmenter avec la montée en charge du dispositif, pour dépasser 1 Md€ par an, hors inflation, en 2060. Une révision en profondeur est donc nécessaire pour le simplifier et le sécuriser, conforter son orientation vers la prévention au lieu de la réparation, et mieux maîtriser la progression des dépenses à venir.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Chapitre XI – La fréquence des réformes à la CNAF et à la CNAV :
 
@@ -589,7 +577,6 @@ Pour 2026, la LFSS prévoit d’abaisser le déficit à 19,4 Md€, principaleme
 Le chapitre analyse les raisons du creusement du déficit 2025 (I) et les incertitudes pesant sur sa réduction, prévue par la LFSS pour 2026 (II). Dans le contexte du conflit au Moyen-Orient, il expose les risques macroéconomiques pesant sur le financement de la sécurité sociale à moyen terme et présente comment le retour à l’équilibre pourrait être durablement garanti (III).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### A - Un déficit qui a doublé en deux ans
 
@@ -622,7 +609,6 @@ Les soldes par branches ont une signification relative, du fait de l’importanc
 [^1]: 1 Les principales mesures portent sur une hausse des cotisations de la CNRACL, un reprofilage du barème des allégements généraux de cotisations sociales pour en réduire le coût, l’intégration de la prime de partage de la valeur dans l’assiette des réductions générales dégressives de cotisations sociales et la hausse du prélèvement social sur les attributions gratuites d’actions. 2 Pour plus de développements sur l’ONDAM, voir le chapitre II du présent rapport « Un ONDAM tenu en 2025 mais une trajectoire qui reste à infléchir » et le chapitre III « L’ONDAM, un outil de régulation des dépenses de santé nécessaire et à renforcer ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t210 pages=36 -->
 - **Titre** : Tableau n° 1 : soldes des régimes obligatoires de base de la sécurité sociale et du fonds de solidarité vieillesse (en Md€)
@@ -669,7 +655,6 @@ En 2025, la croissance des recettes sociales a été de 2,6 %, moins élevée qu
 [^4]: 4 Depuis 2024, elle bénéficie de la réaffectation de 0,15 point de CSG, antérieurement affecté à la CADES, pour compenser la progression rapide de ses charges.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t198 pages=38 -->
 - **Titre** : Tableau n° 2 : produits nets par nature de recette (en Md€)
@@ -716,7 +701,6 @@ Au total, par rapport à la loi de financement, la moins-value sur ces recettes 
 Les recettes se répartissent entre les différentes branches comme suit :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t198 pages=40 -->
 - **Titre** : Tableau n° 3 : produits nets par branches (en Md€)
@@ -786,7 +770,6 @@ Les charges nettes de la branche maladie s’élèvent à 262,6 Md€ en 2025 (+
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En 2025, 88,5 % des charges nettes de la branche maladie étaient comprises dans l’objectif national de dépenses d’assurance-maladie (ONDAM), 39,7 % pour celles de la branche AT-MP6. Les prestations sous ONDAM des branches maladie et AT-MP ont respectivement augmenté de 3,6 % et 7,8 % en 2025 (chiffres provisoires).
 
@@ -845,7 +828,6 @@ Les dépenses couvertes par l’ONDAM en représentent 78,7 %. Elles corresponde
 [^9]: 9 L’ONDAM concerne aussi la branche autonomie à travers son 5ème sous-objectif (investissements au bénéfice des établissements sociaux et médico-sociaux), qui ne représente qu’une part marginale de ses charges.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La hausse de ces dépenses est plus soutenue en 2025 qu’en 2024 dans les établissements pour personnes âgées (7,6 % contre 5 %) en raison notamment de la fusion des sections « soins » et « dépendance » des établissements et services médico-sociaux pour 23 départements expérimentateurs et du soutien exceptionnel à des établissements et services médico-sociaux en difficulté10. Les charges liées aux établissements pour personnes handicapées progressent moins rapidement qu’en 2024 (2,9 % contre 3,7 %).
 
@@ -891,7 +873,6 @@ Les charges nettes de la branche famille s’établissent à 58,5 Md€ en 2025,
 [^13]: 13 Cf. chapitre IX du présent rapport, « Les petites pensions de retraite : des revalorisations ciblées, mal maîtrisées ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t196 pages=46 -->
 - **Titre** : Tableau n° 9 : prestations versées par la branche famille (en Md€)
@@ -941,7 +922,6 @@ Partant d’un déficit tendanciel estimé à 28,7 Md€, le montant des mesures
 Source : LFSS 2026, calculs Cour des comptes
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 L’équilibre de la loi de financement a été substantiellement modifié au cours de la discussion parlementaire. Le PLFSS, selon la lettre rectificative transmise au Parlement le 23 octobre 2025, comportait 80 % d’économies en dépenses, part ramenée à 30 % dans le texte voté16.
 
@@ -980,7 +960,6 @@ La Cour a critiqué la non-compensation intégrale par l’État d’exonératio
 [^20]: 20 Décret n° 2026-138 du 27 février 2026. 21 « Le cumul emploi-retraite : un coût élevé, une cohérence à établir », rapport sur l’application des lois de financement de la sécurité sociale 2025, chapitre VII. 22 Pas d’économies en 2026 mais 0,4 Md€ en 2027 et 1,9 Md€ en 2030 sur le périmètre des ROBSS selon l’annexe n° 9 au PLFSS.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### d) Une prévision qui n’intègre pas des surcoûts déjà certains, mais qui inclut des économies en partie peu assurées
 
@@ -1023,7 +1002,6 @@ Enfin, la dette de l’État envers la sécurité sociale au titre du remboursem
 [^25]: 25 Article 48 de la LFSS pour 2026 et décret du 30 mars 2026 relatifs au transfert à la CADES des déficits du régime général à effectuer en 2026. 26 Prestations de l’aide médicale d’État, aides au logement, prises en charge d’exonérations de cotisations ciblées ou décidées pendant la crise sanitaire, etc.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### b) Le financement de la sécurité sociale sans solution durable à moyen terme.
 
@@ -1058,7 +1036,6 @@ Or les comptes de la sécurité sociale ont déjà subi les répercussions de la
 L’impact économique de la crise dépendra de sa durée. Face à l’incertitude, les instituts de prévisions ont réalisé deux types de scénarios. Selon le premier, le conflit serait résolu rapidement, les prix du pétrole et du gaz reflueraient au second semestre 2026. La hausse de l’inflation serait temporaire et le ralentissement de l’activité modéré.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Dans le second scénario, la crise s’aggraverait, le ressaut de l’inflation serait plus marqué et persistant, entraînant une réaction de la politique monétaire et une hausse des taux préjudiciable à l’investissement. Dans un tel scénario, des comportements attentistes ou de précaution en matière de consommation, d’emploi et d’investissement accentueraient le ralentissement de l’activité.
 
@@ -1095,7 +1072,6 @@ Le Gouvernement a annoncé le 21 avril 2026, lors de la réunion du comité d’
 [^30]: 30 La fusion de l’ensemble des dispositifs en 2026 dans la réduction générale dégressive unique va modifier la sensibilité des allégements généraux à une hausse du SMIC, ce qui va nécessiter de nouvelles analyses. La Cour s’est appuyée sur les travaux disponibles (cf. « Dynamique récente des allégements généraux de cotisations sociales » du rapport à la commission des comptes de la sécurité sociale de mai 2024), qui avaient estimé à 4 l’élasticité de la réduction générale dégressive (hors bandeaux famille et maladie) à une hausse du SMIC sur la période récente. 31 Cour des comptes, « Maîtriser la dynamique des allègements généraux de cotisations sociales, contribuer à l’équilibre financier de la sécurité sociale », rapport d’application sur les lois de financement de la sécurité sociale 2025, chapitre III.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Cette dégradation survient dans un contexte où le déficit de la sécurité sociale est annoncé dans les perspectives pluriannuelles de la LFSS pour 2026, à politique constante, à un niveau durablement élevé à partir de 2027, à plus de 20 Md€. Comme l’ont montré les effets de la guerre en Ukraine entre 2022 et 2024, les comptes sociaux sont vulnérables aux chocs macroéconomiques, notamment inflationnistes, qui affectent à la fois les recettes et les prestations sociales. Dans ce contexte, il est urgent de retrouver des marges de manœuvre.
 
@@ -1126,7 +1102,6 @@ La première serait une inflexion durable de la progression des dépenses d’as
 [^32]: 32 Cour des comptes, L’objectif national de dépenses d’assurance maladie (ONDAM) - Maîtriser sa progression en veillant à la qualité des soins, avril 2025. 33 Cf. par exemple dans ce rapport, « Les soins dentaires : des réformes aux effets incertains, un pilotage à renforcer », chapitre VI et « Les transports de patients à la charge de l’assurance maladie : une dépense à réguler plus efficacement, des acteurs à davantage responsabiliser », chapitre VII. 34 Cf. dans ce rapport, « L’ONDAM, un outil de régulation des dépenses de santé nécessaire et à renforcer », chapitre III.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La deuxième composante vise les recettes sociales. Des marges peuvent être mobilisées en matière de réduction des niches sociales, notamment en vue de compléter l’assiette des prélèvements sociaux de revenus jusqu’alors exemptés et d’éviter les phénomènes de substitution entre les revenus salariaux et d’autres formes de revenus moins taxés37. Il convient en outre de poursuivre le reprofilage des allégements généraux pour optimiser leur efficacité et pour produire des économies. Enfin la neutralité des relations entre l’État et la sécurité sociale devrait être recherchée en compensant intégralement les allégements et les exonérations de cotisations sociales. Ces apports de recettes supplémentaires devraient aller en priorité au comblement du déficit de l’assurance maladie, qui résulte pour partie de l’absence de financement des mesures pérennes du Ségur de la santé mis en œuvre à partir de 2020, à hauteur de 12 Md€.
 
@@ -1155,7 +1130,6 @@ La CADES est dotée de ressources40 qui lui permettent d’amortir un montant de
 [^39]: 39 Cf. Haut conseil du financement de la protection sociale, Note sur l’état des lieux du financement de la protection sociale, janvier 2026. 40 La contribution au remboursement de la dette sociale (CRDS), une fraction de la CSG et un versement en provenance du fonds de réserve pour les retraites. 41 Soit 10 Md€ pour le déficit résiduel des branches maladies et vieillesse du régime général entre 2020 et 2024, auquel s’ajoutent 8 Md€ correspondant à la situation nette de la CNRACL fin 2024, et un montant de 70 à 80 Md€ couvrant le déficit accumulé entre 2025 et 2030.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### ______________________ CONCLUSION ______________________
 
@@ -1202,7 +1176,6 @@ Malgré les observations portant sur leur réalisation, sur leur présentation e
 [^42]: 42 La combinaison désigne la consolidation des comptes d’entités sans lien en capital entre elles, mais entretenant des relations suffisamment étroites pour justifier que soient établis des comptes communs dans lesquels sont éliminées leurs opérations réciproques.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### A - Avis de la Cour sur la cohérence des tableaux d’équilibre pour l’exercice 2025
 
@@ -1237,7 +1210,6 @@ Au total, l’ensemble constitué par les régimes obligatoires de base de sécu
 [^46]: 46 Selon les données du projet de loi d’approbation des comptes de la sécurité sociale pour 2024, déposé le 23 mai 2025 et non adopté par le Parlement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t208 pages=66 -->
 - **Titre** : Tableau n° 11 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale au titre de 2025 (en Md€)
@@ -1292,7 +1264,6 @@ En application de l’article LO. 111-4-6 du code de la sécurité sociale, auqu
 [^48]: 48 Sur cette question, voir C- 1 infra.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### 3 - Motivations détaillées de l’avis de la Cour
 
@@ -1325,7 +1296,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 [^51]: 51 Mentionnés dans la liste figurant en annexe 1 au PLFSS pour 2026. 52 Régimes gérés par la Caisse des dépôts et consignations, à l’exception de la CNRACL, ainsi que le régime de retraite de la Banque de France.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t220 pages=70 -->
 - **Titre** : Tableau n° 13 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2025 des régimes obligatoires de base et du FSV
@@ -1381,7 +1351,6 @@ De ce fait, elles minorent les montants des produits et des charges par rapport 
 Toutes les conséquences du nouveau calendrier d’approbation des tableaux d’équilibre déterminé par la loi organique n° 2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale, prévoyant notamment le dépôt du PLACSS avant le 1er juin, n’ont pas été suffisamment tirées en matière de production des comptes.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Les dates d’établissement des annexes aux comptes des organismes de sécurité sociale54 ont été modifiées et avancées afin de faciliter l’instruction de la Cour. Toutefois, les dates relatives à la production des comptes provisoires et définitifs de certification des comptes des organismes de sécurité sociale sont restées inchangées. Le délai d’examen des comptes par la Cour a, en conséquence, été sensiblement réduit.
 
@@ -1414,7 +1383,6 @@ Le tableau de situation patrimoniale présente une dégradation des fonds propre
 [^56]: 56 Caisses de retraites des députés et du personnel de l’Assemblée nationale. 57 Annexe prévue au 2°) de l’article LO. 111-4-4 du code de la sécurité sociale.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t208 pages=74 -->
 - **Titre** : Tableau n° 14 : tableau de situation patrimoniale au 31 décembre 2025 (en Md€)
@@ -1487,7 +1455,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Par analogie avec la présentation du compte général de l’État, le montant des fonds propres (- 99,7 Md€ au 31 décembre 2025, contre - 93,4 Md€ fin 2024) pourrait être assimilé à la situation nette consolidée des entités entrant dans le champ des LFSS.
 
@@ -1528,7 +1495,6 @@ En application du 2° de l'article LO. 111-4-6 du code de la sécurité sociale,
 À l’issue de ces vérifications, limitées par les délais contraints d’examen des comptes (cf. C- 2 infra), la Cour estime que le tableau de situation patrimoniale précité fournit une représentation cohérente de la situation patrimoniale de la sécurité sociale au 31 décembre 2025 qui en découle au regard des comptes arrêtés par les entités dans leurs périmètres respectifs. Elle formule à cet égard l’observation suivante.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 La fiabilité des données comptables intégrées au tableau de situation
 
@@ -1559,7 +1525,6 @@ en contrepartie du transfert à cette caisse, décidé par le conseil général 
 66 Les actifs ainsi transférés à compter du 1er janvier 2018 comprenaient l’avance initiale de 2 Md€ de titres de placement et 0,9 Md€ de trésorerie adossée à la réserve spéciale, complétés par deux dotations complémentaires en trésorerie de 0,7 Md€ et de 1,0 Md€. La contrepartie de la réduction de l’avance consentie par la Banque de France est comptabilisée dans les produits de gestion technique de la caisse de réserve. En 2025, cette avance a été réduite, au total, de 0,4 Md€ à la suite du paiement des pensions réglementaires non couvertes par les revenus des portefeuilles titres (0,2 Md€) et à la distribution, au profit de l’État, de la sur-couverture des engagements de retraite (0,2 Md€). 67 Ces titres, essentiellement détenus par les régimes autres que le régime général, sont principalement portés par la CNAVPL (3,5 Md€) et la MSA (1,6 Md€). 68 Le plan comptable général (PCG) définit les valeurs de placement comme étant des titres acquis en vue de réaliser un gain à brève échéance, tandis que les titres de participation sont détenus de façon durable et permettent d’exercer une influence sur la société émettrice des titres ou d’en assurer le contrôle. 69 L’article 1er de la loi du 7 août 2020 relative à la dette sociale et à l'autonomie prévoit un plafond de versements de la CADES de 13 Md€ dans la limite de 5 Md€ annuels, tandis que la CNAM verse des dotations aux hôpitaux sur une durée maximale de dix ans (art. 50 de la LFSS pour 2021).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 - les créances et dettes à l’égard de la caisse de sécurité sociale (CSS)
 
@@ -1590,7 +1555,6 @@ Les dates d’établissement des annexes aux comptes des organismes de sécurit�
 [^72]: 72 Arrêté du 2 février 2024 modifiant le calendrier d’établissement et de transmission des comptes annuels des organismes de sécurité sociale qui avance la date de production des annexes provisoires (entre le 8 et le 22 mars contre le 31 mars auparavant) ainsi que celle des annexes définitives (et états financiers) au 5 avril (contre le 15 avril auparavant).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### ______________________ CONCLUSION ______________________
 
@@ -1646,7 +1610,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Note : les tableaux reposent sur la notion de branche et non de risque. Par conséquent, les prestations prises en charge peuvent varier entre les régimes identifiés comme disposant d’une même branche. Il en résulte aussi que le risque invalidité est conventionnellement inclus dans la branche maladie pour les personnes avant l’âge légal de départ à la retraite et dans la branche vieillesse après. Certains régimes d’assurance vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluses dans les comptes de la branche, il est indiqué *. Source : tableau 1 - Les différents régimes de base de sécurité sociale en 2024, Annexe 1 PLFSS pour 2026
 
@@ -1673,7 +1636,6 @@ Certaines mesures ont une portée structurelle mais une part trop importante dem
 Le chapitre revient sur les conditions et actions qui ont permis la tenue de l’ONDAM en 2025 (I), examine les enjeux d’exécution des différents sous-objectifs (II) et analyse la construction de l’ONDAM et les risques pour 2026 et au-delà (III).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### L’ONDAM, un outil de pilotage
 
@@ -1708,7 +1670,6 @@ L’ONDAM 2025 s’établit légèrement au-dessous de la cible votée en LFSS m
 À la clôture des comptes des régimes obligatoires de base de la sécurité sociale (ROBSS), l’ONDAM 2025 s’établit à 265,4 Md€ (comptes provisoires) pour un objectif fixé à 265,9 Md€ dans la LFSS pour 2025, inchangé dans la LFSS pour 2026. Pour la première fois depuis la crise sanitaire, l’ONDAM voté en LFSS a ainsi été respecté, en légère sous-exécution, de 0,5 Md€ par rapport à l’objectif.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 <!-- tableau id=p090-t198 pages=90 -->
 - **Titre** : Tableau n° 15 : exécution de l’ONDAM 2025 par sous-objectif (en Md€)
@@ -1757,7 +1718,6 @@ Ces mesures devaient être partiellement financées par 4,3 Md€ d’économies
 [^75]: 75 L’ONDAM 2024 ayant été sous-exécuté de 0,6 Md€ par rapport à son niveau rectifié en LFSS pour 2025, l’objectif de 2025 correspondait à une évolution de 3,6 %. 76 En utilisant l’indice des prix à la consommation hors tabac. Celui-ci ne reflète pas correctement les prix sous-jacents à l’ONDAM, mais il est utilisé en l’absence d’un indicateur exact de ces prix. 77 Le PIB a augmenté de 2,1 % en valeur en 2025, hors correction de jours ouvrés (estimation provisoire au 30 avril 2026). 78 Pour les personnels de la fonction publique hospitalière relevant de ce régime spécial, toute hausse des cotisations alourdit les charges des établissements publics de santé. Une compensation de ces charges a été décidée en LFSS par un abondement spécifique de l’ONDAM.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 L’hypothèse de progression spontanée (2,8 %) intégrait 0,9 Md€ d’économies au titre de la maîtrise médicalisée des pratiques des professionnels de santé et de la lutte contre la fraude. Ce montant, identique à celui inscrit dans la LFSS 2024, était, comme chaque année, peu documenté. La réalisation effective des économies, notamment dans les produits de santé, était incertaine.
 
@@ -1788,7 +1748,6 @@ Avec la mise en œuvre du plan, les économies constatées in fine en 2025 se so
 Pour les produits de santé, les économies réalisées ont été moindres que prévu (1,8 Md€ contre 2,3 Md€). Le plan annoncé à l’été n’a pas été mis en œuvre en totalité, notamment pour ce qui relevait des baisses de prix (écart de 0,3 Md€).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Pour les établissements de santé et médico-sociaux, les mesures de régulation infra-annuelle ont induit 1,2 Md€ d’économies supplémentaires, dont notamment 0,7 Md€ d’annulations de dotations qui avaient été mises en réserve et 0,4 Md€ de non-dégel du coefficient prudentiel81. Ces mesures ont contribué à la tenue de l’objectif mais les économies ainsi obtenues peuvent augmenter les déficits des établissements, ce qui constitue un point de fuite de l’ONDAM, ou entraîner le report de projets qui devaient être financés par les dotations annulées.
 
@@ -1842,7 +1801,6 @@ Hors produits de santé, la croissance des soins de ville a atteint 4,0 % (4,6 %
 À l'inverse, les dépenses de transport des patients remboursées par l’assurance maladie ont été maîtrisées, affichant une augmentation de 0,6 % en 2025 (3,8 % en 2024). Cette inflexion résulte des mesures prises en 2025 (protocole transport sanitaire, convention-cadre sur les taxis, développement du transport partagé82), qui ont fait baisser la dépense de 1,8 %. Le report au 1er novembre 2025 de l’entrée en vigueur de la nouvelle convention-cadre applicable aux taxis a toutefois réduit le rendement de ces mesures en 2025.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Enfin, les dépenses de biologie médicale ont diminué grâce à des baisses tarifaires prévues par le protocole 2024‑202683.
 
@@ -1873,7 +1831,6 @@ Pour réduire la fraude à la production de faux arrêts de travail et donc frei
 [^86]: 86 La réduction du plafond s’applique aux nouveaux arrêts de travail.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ### B - Produits de santé : des dépenses en hausse, des leviers de régulation à rééquilibrer
 
@@ -1908,7 +1865,6 @@ Non anticipé, le ralentissement brutal de la croissance des remises a conduit �
 [^93]: 93 Données provisoires, le montant définitif sera connu en novembre 2026.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### Analyse de l’erreur de prévision des remises dues pour 2024
 
@@ -1959,7 +1915,6 @@ En 2025, les dépenses du sous-objectif des établissements de santé se sont é
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 #### 1 - Une activité hospitalière plus dynamique que prévue, contenue par des mesures de régulation
 
@@ -1998,7 +1953,6 @@ En conséquence, il a été décidé le versement en 2026 par l’assurance mala
 [^99]: 99 Les hôpitaux publics constituent des administrations publiques au sens de la comptabilité nationale et leur déficit contribue au déficit public dans son ensemble. 100 Cf. le chapitre IV de ce rapport, « Vingt ans de certification des comptes de la sécurité sociale : une exigence reconnue, des leviers d’amélioration à mobiliser ».
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ### D - Secteur médico-social : des moyens réduits en cours d’année au détriment de la transformation de l’offre
 
@@ -2045,7 +1999,6 @@ Le cinquième sous-objectif de l’ONDAM regroupe le fonds d'intervention régio
 [^101]: 101 Voir le chapitre X « Une branche autonomie aux leviers insuffisants pour faire face à des enjeux démographiques cruciaux » du rapport 2025 sur l’application des lois de financement de la Sécurité sociale, Cour des comptes. 102 Article 90 de la loi de financement de la sécurité sociale pour 2026.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Le sixième sous-objectif, qui regroupe principalement des dépenses pour les Français à l'étranger ainsi que les dépenses médico-sociales non couvertes par la CNSA, affiche une légère sous-exécution103 de 0,1 Md€.
 
@@ -2095,7 +2048,6 @@ Les économies prévues dans la LFSS (4,4 Md€) sont de deux ordres. D’une pa
 Comme le souligne le comité d’alerte dans son avis du 20 avril 2026, les économies qui reposent sur la poursuite d’efforts continus (bon usage des médicaments, efficience dans les établissements de santé et médico-sociaux, maîtrise médicalisée, lutte contre la fraude, etc.) demeurent incertaines et sont, pour une part d’entre elles, mal ou pas mesurées ex post.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 D’autres mesures soulèvent des interrogations. L’objectif concernant les transports de patients, fixé à 300 M€ sur la période 2025‑2027107, repose sur la mise en œuvre de protocoles de régulation, le développement du transport partagé et l’amélioration de la pertinence des prescriptions. Le rendement de cette mesure en 2026 dépendra des négociations prévues entre le CNAM et les transporteurs. Par ailleurs, le comité d’alerte a identifié 250 M€ d’économies à risque en raison de l’abandon de mesures sur les rémunérations de professionnels de santé, de retards dans l’application du plan de bon usage des médicaments, et du report au 1er octobre 2026 de l’entrée en vigueur de l’instauration d’un ticket modérateur de 15 %108 sur les médicaments à service médical rendu faible utilisés par les assurés en affection longue durée.
 
@@ -2132,7 +2084,6 @@ Des marges de progression existent pour maîtriser les dépenses incluses dans l
 [^110]: 110 La plupart des établissements ont des contrats d’approvisionnement en énergie qui ne s’ajustent pas en cours d’année sur les prix de marché. 111 Cour des comptes, L’ONDAM - Maîtriser sa progression en veillant à la qualité des soins, avril 2025, op. cité.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ##### ______________________ CONCLUSION ______________________
 
@@ -2167,7 +2118,6 @@ Depuis 2020, l’ONDAM n’a plus permis une maîtrise suffisante des dépenses 
 [^113]: 113 Rapport du groupe de travail sur le pilotage des dépenses d’assurance maladie, dirigé par M. R. Briet, mai 2010. 114 Cour des comptes, « Des dérives continues dans l’exécution de l’ONDAM, un pilotage efficace à retrouver », rapport sur l’application des lois de financement de la sécurité sociale 2025, chapitre II. 115 Cour des comptes, L’objectif national de dépenses d’assurance maladie (ONDAM) : maîtriser sa progression en veillant à la qualité des soins, avril 2025. 116 Pour une analyse du périmètre de l’ONDAM, voir Cour des comptes, « Les dépenses d’assurance maladie, une régulation à rénover », rapport sur l’application des lois de financement de la sécurité sociale 2021, chapitre III.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ##### Définition de l’ONDAM
 
@@ -2202,7 +2152,6 @@ Après 2019 et jusqu’en 2025, les évolutions annuelles sont devenues plus dif
 [^119]: 119 Accords signés par l’État avec les représentants syndicaux et professionnels du secteur de la santé et des EHPAD le 13 juillet 2020. Les 33 mesures consacrent notamment des hausses de rémunérations et un plan d’investissement dans le système de santé.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Sur une telle période, les conséquences des transferts entre sous-objectifs ou des modifications du périmètre de l’ONDAM120 doivent être neutralisées pour des comparaisons homogènes, ce qui a été fait dans le graphique ci-dessous.
 
@@ -2237,7 +2186,6 @@ La progression des dépenses du sous-objectif des établissements de santé (3,6
 [^121]: 121 Le solde s’explique par des écarts en recettes de ces branches et, dans une moindre mesure, par des écarts en dépenses hors ONDAM. 122 PLFSS pour 2026, annexe n°5 ONDAM et dépenses de santé. Le Ségur de la santé inclut aussi en 2024 1 Md€ de dépenses d’investissement immobilier et numérique, non pérennes.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Les dépenses de santé sont aussi tirées par le progrès technique, notamment pour les médicaments. Les dépenses nettes de médicaments anti-cancéreux après remises passeraient de 2,4 Md€ en 2022 à 7 Md€ en 2028, soit un rythme de croissance de 20 % par an, du fait du développement rapide de nouveaux traitements innovants mais coûteux124. À cela s’ajoutent les conséquences des efforts de sécurisation des approvisionnements, qui visent à lutter contre le phénomène de délocalisation observé ces dernières années mais qui peuvent renchérir le coût des produits.
 
@@ -2268,7 +2216,6 @@ Comme le montre le graphique ci-dessous, les dépassements de l’ONDAM sont pri
 [^129]: 129 Rapport d’information au nom de la mission d'évaluation et de contrôle de la sécurité sociale de la commission des affaires sociales du Sénat sur Les évolutions envisageables du financement de la protection sociale, septembre 2025.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ##### Graphique n° 11 : progression cumulée de l’ONDAM exécuté par rapport à son niveau 2021, hors crise sanitaire* (en Md€)
 
@@ -2301,7 +2248,6 @@ Dans les LPFP, l’ONDAM pluriannuel figure au sein du sous-secteur des administ
 [^130]: 130 Article 1-B-3° de la loi organique relative aux lois de finances, résultant de la loi organique du 28 décembre 2021. 131 Loi n°2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 Les trajectoires formulées dans la LPFP et dans la loi de financement de la sécurité sociale pour 2024 étaient cohérentes à la date de leur vote mais elles ont rapidement divergé. Dès la première année d’application de la LPFP, l’ONDAM 2024 rectifié dans le PLFSS 2025 était prévu en dépassement de 2 Md€. La trajectoire pluriannuelle de la LFSS a été modifiée sur cette nouvelle base, rendant caduc l’objectif fixé. En outre, la progression de l’ONDAM prévue dans les lois de financement pour 2025 et 2026 est plus élevée que celle envisagée en LPFP : l’écart cumulé avec l’objectif initial de la LPFP atteint 4,3 Md€ en 2026.
 
@@ -2336,7 +2282,6 @@ La présentation des objectifs de l’ONDAM ne permet pas de correctement appré
 L’ONDAM est présenté chaque année, dans l’annexe n°5 du projet de loi de financement, en trois blocs. Le premier ((1) dans le tableau ci-dessous) décrit l’évolution spontanée des dépenses, en l’absence de toute mesure additionnelle. Il inclut un objectif de rendement annuel de mesures de maîtrise médicalisée des dépenses et de lutte contre la fraude (cf. infra), fixé à 900 M€ ces dernières années. Le deuxième (2) recense les dépenses additionnelles qui sont la conséquence de décisions telles que les mesures catégorielles en faveur des professionnels de santé ou le financement d’actions comme la création de places dans les établissements médico-sociaux. Ce deuxième bloc inclut les mesures nouvelles proposées au vote du Parlement mais aussi l’effet pour l’année à venir de mesures décidées antérieurement. Les deux blocs constituent l’enveloppe globale des soins à financer et son évolution dite tendancielle. Le troisième bloc (3) est constitué des économies à réaliser pour atteindre la cible d’ONDAM fixée en loi de financement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 <!-- tableau id=p124-t208 pages=124 -->
 - **Titre** : Tableau n° 20 : construction de l’ONDAM hors covid en LFSS (montants en Md€, évolutions en %)
@@ -2382,7 +2327,6 @@ Les documents méthodologiques sont absents au ministère de la santé et à la 
 [^133]: 133 Annexe du projet de loi d’approbation des comptes de la sécurité sociale relative à l’ONDAM, rapports à la commission des comptes de la Sécurité sociale. 134 Établissements médico-sociaux, subventions du fonds d’intervention régional par les agences régionales de santé (cinquième sous-objectif). 135 Honoraires médicaux et dentaires, honoraires paramédicaux, laboratoires, transports, indemnités journalières, produits de santé (médicaments et dispositifs médicaux), prise en charge des cotisations.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ##### La prévision de l’évolution spontanée des soins de ville
 
@@ -2419,7 +2363,6 @@ Il est donc nécessaire de revoir en profondeur la teneur des informations fourn
 [^138]: 138 Effet de l’évolution de la masse salariale d’une administration publique lié au vieillissement des agents et à l’avancement de leur carrière. 139 Médecine-chirurgie-obstétrique, soins médicaux et de réadaptation, psychiatrie.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ### C - Une régulation infra-annuelle insuffisante avant 2025
 
@@ -2460,7 +2403,6 @@ En 2025, face à la poursuite du dérapage des dépenses de soins de ville, le c
 [^142]: 142 Avis du comité d’alerte n° 2020-2 du 30 mai 2020 et n° 2020-3 du 15 octobre 2020. 143 Selon l’avis du comité d’alerte n° 2023-3 du 13 octobre 2023, ces dotations ont compensé l’accélération de l’inflation (2,3 Md€, dont 1,5 Md€ de mesures salariales générales), la majoration des heures de nuit et de garde pour les services d’urgence (0,7 Md€) et des mesures catégorielles pour la filière socio-éducative (0,4 Md€).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 #### 2 - Des moyens de suivi et de régulation insuffisants
 
@@ -2497,7 +2439,6 @@ Face aux enjeux sanitaires et financiers dans les années à venir, le cadre plu
 [^151]: 151 Avis n°2025-3 du 17 septembre 2025.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 #### 1 - Ancrer la trajectoire financière à moyen terme
 
@@ -2536,7 +2477,6 @@ Un tel cadre de régulation pluriannuelle offrirait des leviers d’action plus 
 [^154]: 154 L’obligation porte actuellement sur la présentation des écarts avec l’ensemble des dépenses des régimes obligatoires de base de la sécurité sociale mais pas spécifiquement pour l’ONDAM. 155 Plans de santé publique, plan cancer, plan de santé mentale, création de places en établissements pour les personnes âgées, solutions pour les personnes en situation de handicap, etc.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Enfin, la prévisibilité pour les acteurs est un élément essentiel à l’appropriation des objectifs : un nouveau cycle d’élaboration d’un protocole avec le secteur hospitalier et le secteur médico-social serait souhaitable, ainsi qu’une mise en cohérence du cadre conventionnel des professionnels de santé avec les objectifs pluriannuels (cf. infra).
 
@@ -2569,7 +2509,6 @@ La régulation des prix des produits de santé est devenue moins efficace et plu
 [^158]: 158 Cour des comptes, L’avenir de l’assurance maladie, rapport public thématique, novembre 2017. 159 Cour des comptes, « L’ONDAM : une dynamique de croissance toujours soutenue en 2014, une trajectoire de ralentissement conditionnée par la réalisation d’économies structurelles », rapport sur l’application des lois de financement de la sécurité sociale 2015, chapitre III. 160 II de l’article L. 162-14-1-1 du code de la sécurité sociale. Un avenant à la convention peut fixer une nouvelle date d’entrée en vigueur des revalorisations. 161 L’article 28 de la LFSS pour 2026 prévoit une validation pour les contentieux liés à la clause de sauvegarde n’ayant pas fait l’objet de décisions de justice passées en force de chose jugée.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 D’autres mesures permettant de maîtriser le coût des produits de santé pour l’assurance maladie ont été proposées par la Cour, en particulier en avril 2025, dans sa contribution précitée à la revue des dépenses publiques163. La Cour a par ailleurs recommandé la mise en place d’un sous-objectif spécifique de l’ONDAM, distinct de celui des soins de ville, pour le champ des produits de santé164.
 
@@ -2608,7 +2547,6 @@ La mise en œuvre d’une trajectoire pluriannuelle nécessiterait une articulat
 [^168]: 168 Cour des comptes, La tarification à l’activité, 2023. 169 Parlementaires, partenaires sociaux, représentants des organismes de sécurité sociale et des collectivités territoriales.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 #### 2 - Élargir le rôle du comité d’alerte
 
@@ -2673,7 +2611,6 @@ L’utilité de la certification est reconnue au regard de ses apports (I). Elle
 [^172]: 172 Cour des comptes, Certification des comptes du régime général de sécurité sociale, mai 2026. 173 Cour des comptes, « La certification des comptes des régimes de base de sécurité sociale : une première étape réussie, de nouveaux enjeux », rapport sur l’application des lois de financement de la sécurité sociale 2016, chapitre X.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ##### Chiffres clés
 
@@ -2720,7 +2657,6 @@ Le certificateur atteste la correcte application des principes et méthodes de l
 [^177]: 177 Décret n° 93-1004 du 10 août 1993 modifiant les dispositions du code de la sécurité sociale relatives à la gestion financière des organismes de sécurité sociale du régime général. Obligation généralisée par la loi et codifiée par la suite pour tous les régimes de base à l’article L. 114-5 du code de la sécurité sociale.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Ces règles ont été adaptées aux organismes de sécurité sociale à travers un plan comptable spécifique, dont le champ d’application a été progressivement étendu à tous les régimes de base et complémentaires.
 
@@ -2755,7 +2691,6 @@ La Cour recommandait déjà en 2016 une avancée du calendrier d’arrêté des 
 [^181]: 181 Régimes agricoles, militaire, des cultes, des marins, des mines, des clercs et employés de notaire, des personnels ferroviaires et de la RATP pour 9,6 Md€ en 2025. 182 Les grands groupes du secteur privé comme du secteur public (SNCF, EDF) publient en juillet des comptes semestriels, accompagnés d’un premier rapport des commissaires aux comptes, et arrêtent leurs comptes annuels complets consolidés fin février.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Prévus par les dispositions organiques à destination du Gouvernement et du Parlement, les rapports de certification sont également présentés lors des conseils des caisses nationales de sécurité sociale approuvant les comptes de l’exercice écoulé183. Cette présentation contribue à faire de la certification un exercice reconnu.
 
@@ -2794,7 +2729,6 @@ Au-delà de son champ strict, deux activités d’audit financier interne contri
 [^185]: 185 À la différence des honoraires de commissaires aux comptes, ce montant n’intègre pas les coûts indirects (coûts de structure et de fonctionnement courant). 186 Mutualité sociale agricole, caisses des fonctionnaires territoriaux et hospitaliers, des marins, des militaires, des industries électriques et gazières, des mines, des cultes, des professions libérales, des agents ferroviaires, de la RATP, des avocats, et des clercs et employés de notaires. En 2014, seules les neuf premières avaient été décomptées, plus celle des indépendants.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ##### Deux activités en lien étroit avec la certification
 
@@ -2837,7 +2771,6 @@ La principale, qui affecte plusieurs branches, porte sur le montant des impôts 
 [^189]: 189 Parmi les anomalies significatives résolues sur la période récente, on peut relever, en 2022, le classement par la CNAM en provisions de 4,3 Md€ de charges à payer grâce à une évolution de son système d’information ; en 2025, l’arrêt des sauts de numérotation des écritures affectant le logiciel comptable de la CNSA, qui doit être remplacé en 2026.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 L’autre anomalie significative relève de la CNAM, au titre des deux branches dont elle assure la gestion : maladie et accidents du travail – maladies professionnelles. D’une part, la procédure d’enregistrement des produits attendus du recours contre les tiers responsables de dommages corporels surévalue ces montants, de 234 M€ en 2025, ce qui constitue un manquement au principe de prudence ; d’autre part, la CNAM n’enregistre aucune provision pour les dépenses de séjours hospitaliers en cours au 31 décembre, alors que les établissements enregistrent le produit à recevoir correspondant, ce qui constitue un manquement au principe des droits constatés. La CNAM engagera en 2026 des chantiers pour résoudre ces anomalies.
 
@@ -2874,7 +2807,6 @@ Les contrôles a posteriori, restitués par les indicateurs de l’ordonnateur e
 [^192]: 192 Les cotisations et contributions sociales des travailleurs indépendants ont été appelées et comptabilisées en 2020 sur la base de la moitié du dernier revenu professionnel connu. À la suite des régularisations intervenues en 2021 de ces appels provisionnels, 5 Md€ de recettes de 2020 ont été enregistrées en 2021 pour le régime général.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ##### Les indicateurs de risque financier résiduel
 
@@ -2913,7 +2845,6 @@ S’agissant des produits, des indicateurs portant sur les erreurs des URSSAF, s
 Les organismes nationaux disposent d’une certaine liberté pour calculer les indicateurs. Néanmoins, l’article D. 114-4-7 du code de la sécurité sociale impose de mesurer la fiabilité des données entrantes. Cet objectif n’est pas pleinement rempli, notamment par la CNAM, qui exclut de ses indicateurs l’incidence financière des prises en charge de frais de santé dont une pièce justificative est absente, ce qui constitue une irrégularité comptable et empêche le contrôle du bien-fondé de la dépense. La Cour a évalué le montant de ces dossiers à 720 M€ en 2025.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 De manière générale, dans un contexte de complexité grandissante de la règlementation et d’évolution de la structure des prestations, les indicateurs se dégradent en valeur financière, ce qui indique que les moyens de réduire les anomalies sont insuffisamment identifiés et mobilisés au sein des organismes, en dépit des démarches engagées en ce sens : la CNAM a réalisé une première analyse approfondie en 2025 ; la CNAV développe une approche du ciblage des contrôles de plus en plus fondée sur l’analyse des risques. Ces orientations doivent être poursuivies : alors que les moyens mis en œuvre pour calculer les indicateurs de risque résiduel sont importants, il importe que les causes des erreurs relevées soient plus clairement identifiées et que les financeurs des prestations puissent en tirer les conséquences dans la détermination des règles applicables aux différentes prestations.
 
@@ -3002,7 +2933,6 @@ Source : Cour des comptes, rapports de certification des comptes
 En 2020, du fait de l’allégement des prélèvements et des contrôles durant la crise covid et des incertitudes et désaccords comptables engendrés, la Cour s’est trouvée dans l’impossibilité de certifier l’activité de recouvrement. Le désaccord s’est trouvé confirmé par un refus de certification en 2021, lorsque l’ACOSS a enregistré sur cet exercice les produits de cotisations se rattachant à l’année précédente, pour une incidence affectant à hauteur de 5 Md€ le solde du régime général. Le Parlement avait alors suivi l’opinion de la Cour et corrigé, dans le vote de la loi de financement pour 2023, le solde 2021 de la sécurité sociale.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Depuis 2022, les comptes de la branche famille n’étaient plus certifiés en raison du niveau excessif atteint par ses indicateurs de risque résiduel. En 2025, la branche a bénéficié de la généralisation, à partir de mars, du dispositif relatif aux ressources mensuelles (DRM), qui sécurise les déclarations de ressources des allocataires de la prime d’activité et du revenu de solidarité active (RSA). L’amélioration qui en résulte pour la fiabilité des prestations versées en 2025 a permis à la Cour de certifier les comptes de cet exercice, tout en maintenant une vigilance sur la trajectoire des indicateurs et sur les efforts à réaliser pour renforcer les contrôles.
 
@@ -3037,7 +2967,6 @@ La CNAF et l’ACOSS disposent de leurs propres systèmes d’information compta
 [^195]: 195 En service depuis 2012, Chorus est un progiciel de gestion intégré (ERP) conçu pour le pilotage des recettes et des dépenses de tous les ministères et des grands opérateurs de l’État. Il assure à la fois la gestion budgétaire et la comptabilité générale, la traçabilité du contrôle interne, la gestion des comptes de tiers et la facturation.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 L’absence de logiciel mutualisé induit des traitements manuels et latences dans les échanges d’informations. Elle ne facilite pas en outre la production de comptes infra annuels. Pour répondre à une obligation européenne196, la commission des comptes de la sécurité sociale publie trimestriellement sur son site des « comptes mensuels » mais ces travaux sont produits avec un délai de trois mois, qui est excessif. Enfin, les échanges entre organismes en vue des opérations de clôture manquent d’automatisation, ce qui allonge le calendrier d’arrêté des comptes de la sécurité sociale (voir supra I – B).
 
@@ -3066,7 +2995,6 @@ Ainsi, comme l’illustre le schéma ci-après, les processus de la sécurité s
 [^198]: 198 Cour des comptes, « Les prestations sociales versées en fonction des ressources de leurs bénéficiaires : simplifier pour mieux gérer », rapport sur l’application des lois de financement de la sécurité sociale 2022, chapitre IX, octobre 2022. 199 Cour des comptes, Le répertoire de gestion des carrières unique : un projet ambitieux, un suivi des coûts peu transparent, observations définitives, décembre 2024.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ##### Schéma n° 1 : organismes de sécurité sociale, flux et partenaires200
 
@@ -3101,7 +3029,6 @@ S’agissant du contrôle externe, un rapport de l’union des caisses nationale
 S’agissant de l’effectif spécialisé dans la maîtrise des risques internes, il s’élève à 3 % du total. En 2024, le contrôle interne mobilisait 6 467 ETP au sein de la CNAM, en y incluant la lutte contre la fraude et le service du contrôle médical. Ce nombre a crû de 5 % en trois ans pour atteindre 9 % de l’effectif total. L’incidence financière du contrôle interne a augmenté grâce à de nouveaux contrôles, reposant en grande partie sur des automates, qui permettent d’éviter des préjudices.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 La CNAF et la CNAV ont réorienté leur stratégie au cours des dernières années, en valorisant l’incidence financière des contrôles plutôt que leur quantité. Ainsi, les montants de résultats financiers des contrôles augmentent, tandis que le nombre de contrôles diminue. Par exemple, grâce au forage des données (data mining), les contrôles sur place de la branche famille ont baissé de 27 % en quatre ans pour un rendement accru de 41 %.
 
@@ -3132,7 +3059,6 @@ Les conventions d’objectifs et de gestion 2023-2027 ont fixé aux organismes d
 [^202]: 202 Cour des comptes, La lutte contre les fraudes aux prestations sociales, septembre 2020. 203 Commission d’enquête relative à la lutte contre les fraudes aux prestations sociales, septembre 2020. 204 Voir aussi Cour des comptes, La fraude aux prélèvements sociaux liés au travail dissimulé, communication à l’Assemblée nationale, avril 2026. 205 Hors champ des travailleurs indépendants et sans le travail totalement dissimulé. La fraude totale est estimée par la Cour à plus de 8,5 Md€ (cf. note précédente).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 ##### Graphique n° 15 : résultats de la lutte contre la fraude par rapport aux cibles des conventions d’objectif et de gestion 2023-2027 (en M€)
 
@@ -3159,7 +3085,6 @@ Dans son exercice de certification, la Cour prête une attention particulière �
 [^206]: 206 Cour des comptes, « La gestion des indus par les caisses de sécurité sociale du régime général : une détection à renforcer, un recouvrement à optimiser », rapport sur l’application des lois de financement de la sécurité sociale 2025, chapitre IX, mai 2025.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ##### Des mesures mises en œuvre sans cadre de contrôle préalablement adapté
 
@@ -3226,7 +3151,6 @@ De telles évolutions appellent un réexamen de la pertinence et de l’adéquat
 En effet, si ces dispositifs présentent un rendement significatif, leur effet de responsabilisation des patients est incertain du fait de la complexité et de la faible lisibilité de leur cadre juridique et de gestion (I). Au-delà d’une optimisation de leurs paramètres et de leur gestion, des pistes d’évolution de moyen terme sont envisageables pour en renforcer la lisibilité, l’équité et, potentiellement, le rendement (II).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 ##### Chiffres-clés
 
@@ -3271,7 +3195,6 @@ Les montants unitaires et les plafonds de ces dispositifs relèvent du domaine r
 [^208]: 208 II de l’article L. 160-13 du code de la sécurité sociale. 209 Exposé des motifs du projet de loi. Dans sa décision n° 2004-504 DC du 12 août 2004, le Conseil constitutionnel n’évoque pas cet objectif, mais « l’exigence de valeur constitutionnelle qui s’attache à l’équilibre financier de la sécurité sociale ». 210 III de l’article L. 160-13 du code de la sécurité sociale. 211 Annexe n°9 du projet de loi de financement de la sécurité sociale pour 2008, citant le financement de la recherche contre la maladie d’Alzheimer, des soins palliatifs et du plan cancer. Dans sa décision n°2007-558 DC du 13 décembre 2007, le Conseil constitutionnel a repris la même formule que celle citée dans la note n° 2. 212 Les transports sanitaires font, quant à eux, l’objet du chapitre VII du présent rapport : Cour des comptes, Les transports de patients à la charge de l’assurance maladie : une dépense à réguler, des acteurs à mieux responsabiliser. 213 L’UNCAM regroupe les représentants du régime général et du régime agricole (MSA) ; son directeur général est également celui de la CNAM. 214 Cet écrêtement n’existe pas pour les participations forfaitaires du fait de leur mode de comptabilisation, en nombre ; en outre, leur montant a toujours été, jusqu’à présent, inférieur à celui remboursé pour les actes et consultations.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 ##### Le cas des médicaments dont le prix est inférieur à la franchise
 
@@ -3302,7 +3225,6 @@ Les franchises et participations s’appliquent aux soins de ville et, dans les 
 [^216]: 216 La C2S est une couverture complémentaire financée par l’État, destinée aux personnes disposant de ressources modestes. Elle est attribuée soit gratuitement (en cas de ressources annuelles inférieures à 10 339 € en 2025), soit en contrepartie d’une cotisation minime (1 € par jour et par personne au maximum si les ressources annuelles s’établissent entre 10 339 et 13 957 € en 2025). 217 Elles ne relèvent pas de l’assurance maladie mais de l’assurance maternité, laquelle ne prévoit pas ces dispositifs. 218 Vaccinations, tests rapides d’orientation diagnostique pour les angines et les cystites, bilans de médication, autres missions d’accompagnement etc. 219 Pansements, prothèses physiques ou auditives, optique, aides techniques, dispositifs de traitement de l’apnée du sommeil, de contrôle du diabète, etc.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 <!-- tableau id=p180-t197 pages=180 -->
 - **Titre** : Tableau n° 23 : périmètres des franchises et participations forfaitaires
@@ -3375,7 +3297,6 @@ Ce doublement a contribué en 2024 à une augmentation du reste à charge des pa
 [^220]: 220 DREES, Dépenses de la santé 2024, édition 2025.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 100 % santé221. Le taux de reste à charge en France demeure l’un des plus faibles des pays de l’Organisation de coopération et de développement économiques (OCDE), après la Croatie et le Luxembourg.
 
@@ -3408,7 +3329,6 @@ L’article L. 160-13 du code de la sécurité sociale ouvre trois voies de reco
 D’après une circulaire de mai 2009, le prélèvement sur les flux ultérieurs de prestations concerne l’ensemble des prestations, en nature comme en espèces, de la branche maladie. Toutefois, contrairement aux indus de prestations, les créances de franchises et participations des organismes du régime général ne bénéficient pas du mécanisme de fongibilité interbranches, qui permet à un organisme des branches famille, vieillesse et maladie de demander le recouvrement de ses créances par compensation sur les prestations versées par une autre branche224.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Lorsque l’assuré bénéficie du tiers-payant225 et ne reçoit aucun versement de l’assurance maladie, ou des versements insuffisants par rapport aux sommes dues, l’assurance maladie communique à l’assuré un avis de sommes à payer annuel. Cette situation est devenue plus fréquente avec la montée en puissance du tiers-payant, qui représentait 62 % des actes pris en charge en 2023 contre 47 % en 2017. Or le recouvrement par avis de sommes à payer est peu efficient car, d’une part, les assurés ne peuvent pas être contraints à payer leurs dettes et, d’autre part, l’assurance maladie avait fixé des critères restrictifs pour leur envoi (cf. infra). On observe ainsi une baisse du taux de recouvrement, passé de 90 % pour la période 2010-2014 à 78 % pour la période 2020-2024226.
 
@@ -3435,7 +3355,6 @@ La logique de responsabilisation des assurés a longtemps reposé principalement
 [^229]: 229 Concernant les assurés ayant plusieurs années de franchises et participations à payer, notamment du fait de l’arrêt des recouvrements durant la crise sanitaire. 230 « La gestion des indus par les caisses de sécurité sociale du régime général : une détection à renforcer, un recouvrement à optimiser », rapport sur l’application des lois de financement de la sécurité sociale 2025, chapitre IX. 231 L’abaissement du plancher et l’augmentation du plafond devraient concerner respectivement 1,5 million et 1 million d’assurés supplémentaires, pour des montants respectifs de près de 70 M€ et de près de 300 M€, d’après l’estimation de la CNAM. 232 Le ticket modérateur est la part des dépenses de santé qui n’est pas prise en charge par la sécurité sociale. 233 Qui peuvent être des mutuelles, des institutions de prévoyance ou des assureurs.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ##### Une faible évaluation des effets de responsabilisation
 
@@ -3470,7 +3389,6 @@ Lorsque l’assuré reçoit un avis de sommes à payer, celui-ci mentionne un mo
 [^238]: 238 Open medic : base complète sur les dépenses de médicaments - 2014 à 2024 |l'assurance maladie 239 En France, 78 % des consultations chez le médecin généraliste se concluent par une prescription médicale, contre 53 % au Royaume-Uni ou 30 % en Suède. DREES, « Comparaisons internationales des dépenses pharmaceutiques », Les dépenses de santé en 2023, édition 2024. 240 https://www.ameli.fr/assure/remboursements/reste-charge/participation-forfaitaire-2-euros, https://www.ameli.fr/assure/remboursements/reste-charge/franchise-medicale. 241 84 % des assurés majeurs disposent d’un tel compte. 242 Le rapport Charges et produits de l’assurance maladie de juillet 2025 invitait à une « intensification de l’information des assurés ».
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 Enfin, un relevé de compteur des franchises et participations, alimenté au fil de l’eau, est accessible sur l’espace AMELI de chaque assuré. Il permet notamment de suivre l’atteinte des plafonds annuels.
 
@@ -3509,7 +3427,6 @@ Des projets de décrets ont été présentés aux conseils des caisses nationale
 [^244]: 244 Premier ministre, conférence de presse du gouvernement relative aux grandes orientations du budget pour 2026, le 15 juillet 2025.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 En outre, le projet de loi de financement de la sécurité sociale pour 2026
 
@@ -3542,7 +3459,6 @@ Or l’accès à la santé est un principe de valeur constitutionnelle. Toute r�
 [^247]: 247 Études précitées supra et projet de loi d’approbation des comptes de la sécurité sociale de 2024, annexe rapport d'évaluation des politiques de sécurité sociale maladie. 248 Rapport d’évaluation des politiques de sécurité sociale, annexe 1 – Maladie, 2024. 249 DREES, Dépenses de santé : un taux d’effort progressif chez les actifs, plus faible chez les retraités aisés et très élevé pour certains ménages modestes, juillet 2025. 250 DSS, Rapport annuel 2024 sur la C2S, 2024, données reprises d’une estimation de 2021. 251 Décisions précitées du Conseil constitutionnel dans lesquelles il considère que « le montant [de la participation et de la franchise] et le niveau des plafonds devront être fixés de façon telle que ne soient pas remises en cause les exigences du onzième alinéa du Préambule de la Constitution de 1946 », et décision n° 493450 du Conseil d’État, 25 février 2025, faisant suite à une précédente décision du 6 mai 2009.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ### B - Consolider les franchises et participations pour plus de simplicité, d’équité et de rendement
 
@@ -3581,7 +3497,6 @@ En troisième lieu, la lisibilité du dispositif pourrait être améliorée. L�
 [^254]: 254 Cour des comptes, chapitre sur les indus du RALFSS 2025, op. cit. 255 Sous réserve d’une étude sur les conséquences concrètes d’une telle extension au regard de l’offre de soins locale. 256 Inspection générale des affaires sociales, Revue de dépenses relative aux affections de longue durée - Pour un dispositif plus efficient et équitable, septembre 2024. 257 Voir dans ce rapport le chapitre VI, « Les soins dentaires : des réformes aux effets incertains, un pilotage à renforcer ». 258 Dont au moins 300 M€ pour les dentistes (source : projet de loi de financement de la sécurité sociale 2026 si la participation forfaitaire était fixée à 4 €) et 300 M€ pour les dispositifs médicaux (même source, si la franchise était fixée à 2 €).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 L’assurance maladie a déjà engagé des travaux pour améliorer l’information des assurés259. En complément, le relevé annuel de prestations, mis à disposition en juin de l’année n+1 sur le compte AMELI, pourrait indiquer les montants de franchises et de participations versés, en miroir de ces prestations.
 
@@ -3620,7 +3535,6 @@ Parmi sept pays de l’OCDE ayant des systèmes de santé proches de la France, 
 [^261]: 261 Inspection générale des affaires sociales, Revue de dépenses relative aux affections de longue durée – Pour un dispositif plus efficient et équitable, juin 2024.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 - d’une franchise en pourcentage du coût comme en Espagne (copaiement, notamment pour les médicaments) ou en Suède ;
 
@@ -3651,7 +3565,6 @@ Toutefois, pour mettre en œuvre une telle réforme, l’assurance maladie devra
 [^262]: 262 Le DRM, utilisé pour les demandes de C2S depuis 2022, permet aux organismes de sécurité sociale d’obtenir directement auprès d’autres administrations ou organismes des informations sur la nature et le montant des revenus d’activité salariée, des pensions de retraite et allocation chômage, ainsi que des aides et prestations sociales versées aux assurés, sans que ceux-ci doivent en faire la déclaration.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3696,7 +3609,6 @@ Ces réformes ont des effets encore incertains (I). Elles s’accompagnent, dans
 [^263]: 263 Cour des Comptes, « Les soins dentaires », RALFSS 2010, chapitre XIII. 264 Cour des Comptes, « Les soins bucco-dentaires : une action publique à restaurer, une prise en charge à refonder », RALFSS 2016 chapitre VI.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 ##### Dépenses de soins dentaires : notions et chiffres clés
 
@@ -3743,7 +3655,6 @@ Le dernier objectif d’amélioration de la santé bucco-dentaire, qui visait un
 [^265]: 265 Oral health country profile France, 2022 (données 2019). 266 Inflammations répétées des tissus dentaires pouvant aller jusqu’à une perte de la dent. 267 Déclaration de Bangkok, pas de santé sans santé bucco-dentaire, 29 novembre 2024. 268 Direction de la recherche, des études, de l’évaluation et des statistiques (DREES), Études et résultats, juillet 2013. 269 Ministère de la santé, des familles de l’autonomie et des personnes handicapées, Les inégalités de santé bucco-dentaires. 270 Objectif de la loi du 9 août 2004 relative à la politique de santé publique, décliné dans le plan national de prévention bucco-dentaire 2006-2009. 271 HCSP, La santé bucco-dentaire en France, juin 2005.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 Par ailleurs, certaines données cliniques ne sont plus disponibles : les dernières valeurs de l’indice CAO, qui comptabilise le nombre de dents cariées, absentes ou obturées, et permet des comparaisons internationales, datent de 2006. Les travaux de la direction de la recherche, des études, de l’évaluation et des statistiques du ministère chargé de la santé (DREES) de 2022272 relatifs à l’amélioration de la santé bucco-dentaire ne portaient que sur les adolescents. Ils montraient qu’en 2017, 68 % des adolescents avaient des dents indemnes de carie, contre 59 % en 2009.
 
@@ -3778,7 +3689,6 @@ Le retard au démarrage s’explique notamment par un ajustement chaotique des l
 [^275]: 275 L’actualisation de l’évaluation des stratégies de prévention de la carie dentaire de mars 2010 a été demandée par la CNAM en juin 2024 avec pour objectif « d’aider le décideur public dans la prise de décisions et notamment sur l’opportunité et la pertinence d’amender ou ajuster certaines mesures du programme « Génération sans caries » mis en place ». 276 L’indicateur de la convention d’objectifs et de gestion de la CNAM relatif à la prévention bucco-dentaire n’a, par ailleurs, pas été actualisé à la suite de l’adoption de l’annualisation de l’examen bucco-dentaire. Il ne vise toujours qu’une classe d’âge sur trois et la cible n’a pas été rehaussée (taux de recours de 53 % en 2025 et de 55 % en 2027). La cible était de 65 % dans la convention d’objectifs et de gestion précédente pour l’année 2022. 277 L’assurance maladie obligatoire continue à prendre en charge 100 % du remboursement si le jeune patient ne dispose pas d’organisme complémentaire.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 Une autre difficulté a résulté du refus, par une partie de la profession, de ce tiers-payant à double flux d’informations, certains praticiens ne souhaitant pas disposer d’autre interlocuteur que l’assurance maladie. Entre avril et novembre 2025, 9 % des patients ont ainsi dû avancer les frais pour la part complémentaire. Par ailleurs, sur la même période, l’assurance maladie obligatoire a dû prendre en charge la totalité du tiers-payant pour 13 % des examens, alors même que les assurés disposaient d’une complémentaire. La CNAM mettra prochainement en place un traitement automatisé de récupération auprès des praticiens des indus ainsi supportés. À la rentrée 2025, environ 5 000 praticiens n’avaient toujours pas mis en œuvre le tiers-payant avec les organismes complémentaires.
 
@@ -3821,7 +3731,6 @@ Les soins prothétiques sont moins remboursés par l’assurance maladie que les
 Pour les autres actes prothétiques (panier libre), le praticien reste libre du montant de dépassements d’honoraires facturable. Les matériaux ont une qualité esthétique différente dans chacun des trois paniers selon que la dent soignée est visible ou non. Les techniques innovantes ou les exigences esthétiques particulières relèvent du panier libre.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 Cette réforme a été mise en œuvre avec succès à compter de 2019. Le nombre de patients recourant à des soins prothétiques a augmenté de 14 % entre 2018 et 2024. Les paniers sans reste à charge et à reste à charge modéré représentent respectivement 55 % et 22 % des soins prothétiques en 2024. La part du reste à charge moyen des ménages n’est plus que de 12 % en 2024 pour l’ensemble des paniers, alors qu’elle était en 2018 de 25 %.
 
@@ -3858,7 +3767,6 @@ La convention de 2023 a poursuivi dans cette voie avec la prise en charge d’un
 [^283]: 283 Conseil de l’Union nationale des caisses de l’assurance maladie, 29 mars 2023, propositions d’orientation pour l’ouverture de négociations conventionnelles avec les chirurgiens-dentistes libéraux. 284 Consultation préparatoire entre le patient et le praticien (appropriation de l'espace, du matériel, reconnaissance des personnes) ou consultation au cours de laquelle les soins prévus n'ont pas pu être réalisés compte tenu du handicap du patient. 285 Actions d’« aller-vers » notamment en milieu scolaire, centre d’hébergement, établissement pénitentiaire (minimum de trois actions réalisées dans une année).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 #### 3 - Des territoires délaissés : l’échec des dispositifs d’aide à l’installation dans les territoires très sous-dotés
 
@@ -3901,7 +3809,6 @@ Faute de dispositif conventionnel de maîtrise des dépenses de soins dentaires,
 [^289]: 289 Six nouvelles unités de formation et de recherche d'odontologie ont été créées depuis 2022. Une autre ouvrira d’ici 2027. 290 Réunion de la commission paritaire nationale du 21 juin 2024.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 ### A - Une augmentation continue des dépenses et des honoraires perçus
 
@@ -3945,7 +3852,6 @@ Une autre approche distingue, dans les honoraires totaux, la base de rembourseme
 [^291]: 291 Éclaircissements, implants, orthodontie adulte, traitements parodontaux. Ces actes font l’objet d’honoraires totalement libres, ils ne sont pas remboursés par la sécurité sociale mais peuvent l’être en partie par certains organismes complémentaires. 292 La DREES prend en compte les nomenclatures de soins dont l’objet est d’améliorer, de maintenir ou de prévenir la détérioration de l’état de santé des individus. Dans une approche différente, la Cour compare le chiffre d’affaires des praticiens libéraux déclaré à la DGFiP et leurs honoraires recensés par la CNAM. 293 Les 10 % restants concernent les consultations, la radiologie et les soins chirurgicaux. 294 CNAM, Data AMELI professionnels de santé libéraux.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 #### 3 - Des honoraires de praticiens en hausse
 
@@ -3982,7 +3888,6 @@ En premier lieu, le déploiement du 100 % santé les sollicite fortement depuis 
 [^295]: 295 DREES, Les dépenses de santé en 2024 -édition 2025, octobre 2025.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 En second lieu, une augmentation du ticket modérateur des soins dentaires298 de 30 % à 40 % a été décidée dans le cadre des économies de la loi de financement de la sécurité sociale pour 2023. Appliquée au 15 octobre 2023, elle a conduit à une augmentation de deux points de la part des organismes complémentaires dans le financement des soins dentaires. Elle a permis corrélativement une économie pour l’assurance maladie de 525 M€ d’octobre 2023 à décembre 2024.
 
@@ -4021,7 +3926,6 @@ Au plan financier, la programmation prévisionnelle n’est pas davantage satisf
 [^301]: 301 DREES, Réforme du 100 % santé : quels effets attendre sur les primes des contrats des complémentaires santé ?, avril 2025. 302 Cour des comptes, Les conventions entre les professionnels de santé de ville et l’assurance maladie : une contribution à l’efficience des dépenses à renforcer, chapitre III, RALFSS 2022.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 #### 2 - Un pilotage en exécution défaillant
 
@@ -4060,7 +3964,6 @@ La Haute Autorité de santé (HAS) produit des évaluations d’actes et des rec
 De même, la HAS tarde souvent à formaliser ou à actualiser ses recommandations de bonnes pratiques, ce qui est préjudiciable pour les chirurgiens-dentistes conseils de l’assurance maladie pour apprécier la pertinence des soins lors de leurs contrôles. Saisie en 2020 sur un référentiel de bonnes pratiques en matière d’implantologie orale et sur la prise en charge implanto-prothétique dans deux types d’édentements, elle n’a rendu ses trois rapports que le 17 octobre 2024. La CNAM lui a demandé en juin 2024 une actualisation des recommandations portant sur la « stratégie de prévention de la carie dentaire » de mars 2010, dont la publication est prévue pour le second semestre 2026. Enfin, la mise à jour des recommandations relatives à la prescription des antibiotiques en bucco- dentaire de 2011, demandée en mars 2022, était prévue pour juin 2025 mais ne sera probablement finalisée qu’au premier semestre 2026.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 Selon la HAS, ces délais résultent pour partie de la crise sanitaire, pour partie de la complexité de certains dossiers (implantologie) et de la présence d’un seul chef de projet chirurgien-dentiste.
 
@@ -4107,7 +4010,6 @@ Des campagnes visent à sensibiliser les plus importants prescripteurs de certai
 [^304]: 304 Échanges entre praticiens de la même profession (au cas d’espèce, entre les chirurgiens-dentistes conseils de l’assurance-maladie et les chirurgiens-dentistes libéraux).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 Les campagnes devraient être poursuivies par des contrôles pour les situations atypiques les plus importantes et par la mise à disposition d’outils d’aide à la prescription et de positionnement du prescripteur par rapport à sa pratique.
 
@@ -4142,7 +4044,6 @@ Enfin, des requêtes permettent aux CPAM de détecter des actes et des facturati
 Durant cette période de trois ans et demi, l’assurance maladie a engagé 109 actions contentieuses à l’encontre de centres dentaires et 291 à l’égard de chirurgiens-dentistes libéraux. Ces actions ont conduit à 103 saisines de l’Ordre pour les praticiens libéraux, aucune pour les salariés des centres. Ces derniers peuvent donc continuer leurs agissements sans aucune sanction conventionnelle ni disciplinaire. 23 actions conventionnelles ont été engagées contre des centres dentaires et seulement 5 contre des chirurgiens-dentistes libéraux.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 À compter de 2018, à la suite d’affaires de fraude médiatisées305 , la CNAM a lancé des programmes nationaux de contrôle des centres dentaires.
 
@@ -4179,7 +4080,6 @@ Les dépassements d’honoraires ou le contournement de l’acte global devraien
 [^306]: 306 Des dispositions en ce sens figurent dans la loi de lutte contre les fraudes sociales et fiscales, votée dans les mêmes termes par les deux chambres du Parlement le 11 mai 2026. 307 Les dépassements les plus élevés atteignent 400 000 € dans les Hauts-de-Seine, 350 000 € en Seine-et-Marne et 800 000 € à Paris. 308 Pas de division autorisée de l’acte dentaire concerné en plusieurs actes facturés.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 À cet effet, et afin de mieux détecter les fraudes et de mieux apprécier la pertinence et la qualité des soins, la Cour avait recommandé en 2016 « d’instituer par une disposition législative une obligation de transmission à l’assurance maladie obligatoire et aux assureurs complémentaires des informations relatives à l’ensemble des actes, y compris non remboursables, en conditionnant les prises en charge de cotisations sociales au respect de cette obligation ». Cette recommandation n’a pas été mise en œuvre.
 
@@ -4230,7 +4130,6 @@ La dépense de transports de patients, en forte croissance, reste mal suivie et 
 [^309]: 309 Dans ce chapitre, sont traités les seuls transports non urgents. Le transport urgent préhospitalier a fait l’objet d’un récent rapport de la Cour des comptes : « Les SAMU et les SMUR, des évolutions en cours à poursuivre », rapport sur l’application des lois de financement de la sécurité sociale 2023, chapitre V. 310 La Cour a concentré ses travaux sur les transports terrestres, même si l’assurance maladie règle également des dépenses de transports aériens et maritimes, pour un montant de l’ordre de 100 M€. 311 Cour des comptes, « Les transports de patients à la charge de l’assurance maladie », rapport sur l’application des lois de financement de la sécurité sociale 2012, chapitre XI ; « Les transports programmés dans les secteurs sanitaire et médico-social », rapport sur l’application des lois de financement de la sécurité sociale 2019, chapitre IV.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 ##### Chiffres clés
 
@@ -4275,7 +4174,6 @@ Les caisses primaires d’assurance maladie assurent le paiement en réglant les
 [^314]: 314 L’agrégat des dépenses de transports de patients usuellement présenté par la caisse nationale de l’assurance maladie atteint 6,45 Md€ en 2024 car il inclut les dépenses relevant du transport urgent préhospitalier, effectué en ambulance pour 0,65 Md€. 315 On parle de transports en série lorsque le nombre de transports prescrits au titre d’un même traitement est au moins égal à quatre au cours d’une période de deux mois et que chaque transport est effectué vers un lieu distant de plus de 50 km.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Le niveau de prise en charge de la dépense de transport de patients imputée sur l’enveloppe des soins de ville est élevé (94 %). Ce taux de remboursement s’explique par le fait que les patients en ALD, intégralement remboursés, concentrent 90 % des dépenses de transport sanitaire, contre 67 % pour les dépenses de santé316. Le ticket modérateur acquitté par les assurés est ainsi de moins de 0,4 Md€ en 2024, dont un peu plus de 0,2 Md€ leur sont remboursés par les organismes complémentaires. La France fait partie des pays européens où le poids de la dépense de transport de patient, en pourcentage de PIB, est le plus fort, et le niveau de financement public de cette dépense le plus élevé.
 
@@ -4308,7 +4206,6 @@ La dépense de transport est largement imputable à certaines catégories de pat
 [^317]: 317 Pour déterminer l’évolution de la dépense en volume, la CNAM calcule un indice de prix spécifique au transport de patients et en déduit, sans les distinguer, les effets volume (kilométrage, nombre de courses) et de structure (longueur des trajets, répartition entre modes de transport). 318 Direction de la recherche, des études, de l’évaluation et des statistiques (DREES), comptes de la santé 2024.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 #### 1 - Une dépense concentrée sur quelques pathologies et majoritairement induite par des prescriptions à l’hôpital
 
@@ -4343,7 +4240,6 @@ La dépense de transport à la charge des établissements de santé est aujourd�
 Les versements de l’assurance-maladie aux hôpitaux pour couvrir cette dépense ne sont pas non plus aisément retraçables. Ils prennent principalement la forme de suppléments pour chaque transport effectué, pour un montant total de 0,35 Md€ en 2024. Toutefois, certains transports sont intégrés dans les tarifs des séjours pour des montants qui ne peuvent être isolés.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 ##### Schéma n° 2 : financement du transport non urgent de patients relevant des critères de prise en charge par l’assurance maladie en 2024
 
@@ -4378,7 +4274,6 @@ La demande de transport est aussi tributaire de l’échelonnement des soins, qu
 [^322]: 322 Supérieurs à 150 kilomètres, itératifs (pour des séances), liés à une entrée ou à une sortie d’hospitalisation.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 ## II - Une régulation à renforcer
 
@@ -4413,7 +4308,6 @@ La maîtrise de la demande de transport nécessite de redéfinir les motifs de p
 [^325]: 325 La part de l’ambulance dans les trajets et les dépenses varie fortement d’un département à l’autre : 6 % des trajets et 17 % des dépenses en Lozère, contre 72 % des trajets et 87 % des dépenses dans le Val-de-Marne en 2024. 326 La prescription doit mentionner le numéro de répertoire partagé du professionnel mais les données transmises par la direction régionale de la gestion du risque d’Occitanie montrent que dans deux tiers des cas, il est mal renseigné, ou omis. 327 Pour les patients en ALD, les séances de soins (dialyses, chimiothérapies et radiothérapies) sont assimilées à des hospitalisations, ce qui fait que le droit à la prise en charge n’est pas conditionné à l’état de santé, comme cela est le cas pour les autres traitements et examens. 328 La sortie des urgences d’un patient non-hospitalisé n’ouvre pas droit à un transport sanitaire même si le patient a été amené en urgence, à moins que cette sortie ne soit effectuée en ambulance, soit le mode de transport le plus coûteux.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 La CNAM a engagé des réflexions en ce sens et proposera, courant 2026, des modifications du cadre réglementaire de prise en charge et de ses modalités d’application. Ces pistes pourront être examinées dans le cadre du groupe de travail « pertinence de la prescription médicale du transport », piloté par la direction de la sécurité sociale.
 
@@ -4448,7 +4342,6 @@ L’analyse économique du secteur, présentée dans le rapport Charges et produ
 Le nombre d’ambulances et de VSL est soumis à des quotas départementaux depuis 1995, sans distinction de leur nature. Ces quotas, fixés par les agences régionales de santé (ARS) en référence à un indice national populationnel, ne prennent pas en compte les facteurs spécifiques de la demande de transport sanitaire (cf. supra). Une marge de 10 % est supposée permettre d’ajuster l’offre sur certains territoires. Les directeurs d’ARS peuvent s’opposer à des transferts d’autorisations de mise en service de véhicules mais ils exercent peu ce pouvoir en pratique. Ils n’ont pas les moyens juridiques de résorber les surcapacités.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 En conséquence, les quotas sont dépassés dans la plupart des départements, parfois de manière significative. Les chiffres encore partiels, transmis par la direction générale de l’offre de soins à partir d’une récente enquête déclarative des ARS, montrent que dans 80 % des départements, le nombre réel d’autorisations de mise en service égalerait ou dépasserait le quota qui résulterait de l’application de la marge de 10 %, donc a fortiori les quotas fixés.
 
@@ -4481,7 +4374,6 @@ Dans le cadre de cette réforme, un nouveau partage des compétences entre ARS e
 [^333]: 333 Transport de personnes en situation d’obésité, qui nécessitent des véhicules adaptés et un équipage renforcé pour assurer la manipulation des patients.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 ### C - Des évolutions tarifaires à mieux maîtriser
 
@@ -4518,7 +4410,6 @@ Le cadre tarifaire des taxis était fixé par des conventions locales négociée
 [^336]: 336 La CNAM escomptait une augmentation progressive du taux d’entreprises certifiées (60 % en 2025, 70 % en 2026, 85 % en 2027). 337 Facturation au distancier ou au compteur, prise en compte de l’attente, forfaits pour les trajets courte distance ou dans certaines zones ou agglomérations, forfaits « accompagnement », minimum de perception etc.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 Afin de mieux maîtriser la dépense, l’assurance maladie a négocié en 2024-2025, puis a imposé unilatéralement, en juillet 2025, une nouvelle convention-cadre nationale. Celle-ci a mis fin à la grande diversité des conventions locales et a harmonisé les conditions tarifaires. La structure tarifaire, désormais nationale, est fondée sur un forfait de prise en charge de 13 €, porté à 28 € dans les treize plus grandes agglomérations, incluant les quatre premiers kilomètres, et sur un tarif kilométrique, variable selon les départements, allant de 1,07 € à 1,27 €.
 
@@ -4547,7 +4438,6 @@ Des établissements n’ont pas reçu d’offres pour certains lots, restés inf
 [^341]: 341 Elles portent aussi sur l’accès aux voies réservées, le standing des véhicules, les qualifications requises, etc. 342 La convention du transport sanitaire de 2003 prévoyait, dans son article 15, que les dispositions relatives aux VSL ne perdureraient que tant qu’une convention nationale encadrant l’ensemble du transport assis professionnalisé ne serait pas applicable.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 ## III - Responsabiliser davantage les acteurs
 
@@ -4590,7 +4480,6 @@ Il serait nécessaire de définir le champ et le rythme de la poursuite du trans
 [^345]: 345 Ces logiciels produisent des codes-barres pour chaque prescription, ce qui est plus sécurisé qu’une simple numérisation des prescriptions papier.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 Quels que soient le périmètre et le phasage retenus, la poursuite du transfert aux hôpitaux du financement des transports qu’ils prescrivent devra être préparée et accompagnée afin de prévenir les difficultés opérationnelles et les résistances qui sont apparues en 2018. En particulier, les moyens de la compensation de cette nouvelle charge devront faire l’objet d’une concertation en amont. Dans une première phase, seuls pourraient être concernés les établissements publics et privés volontaires ou ceux présentant les prérequis nécessaires, notamment la gestion des commandes de transport par une plate-forme.
 
@@ -4621,7 +4510,6 @@ Concernant l’échelon territorial de déploiement approprié, le niveau des gr
 Dans son rapport Charges et produits pour 2026, la CNAM a émis l’idée de déployer d’ici 2027 une plate-forme nationale, complémentaire de celles des établissements. Elle gérerait tous les transports liés à des soins de ville et, pour partie, entre la ville et l’hôpital. Une feuille de route esquisse ce projet sous la forme d’une plate-forme centralisant la demande des assurés et celle issue des plates-formes hospitalières, en l’appariant à l’offre des transporteurs. Son déploiement pourrait soulever des questions juridiques relatives à la qualification de mission de service public, au respect du droit de la concurrence et de l’autonomie des hôpitaux, qui devront être expertisées.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 ### B - Responsabiliser financièrement les assurés
 
@@ -4656,7 +4544,6 @@ En 2018, la CNAM a estimé à 180 M€ le coût de la fraude imputable aux trans
 [^353]: 353 Un contrôle obligatoire porte sur le respect de l’exigence de demande d’accord préalable pour les transports de plus de 150 km. Les taxis en sont exemptés en raison du manque de fiabilité des données kilométriques dans le système de facturation. 354 Contrôle des transporteurs ou des professionnels de santé aux montants de remboursement atypiques. 355 Les trois premiers motifs sont la complémentaire santé solidaire, les facturations des infirmiers libéraux et celles des masseurs-kinésithérapeutes.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 Les contrôles doivent être renforcés et mieux coordonnés avec les autres acteurs (ARS, URSSAF). Ils sont toutefois chronophages, car ils supposent la reconstitution des journées des transporteurs et le recueil de témoignages des assurés. La priorité doit être de mieux fiabiliser le processus de facturation.
 
@@ -4685,7 +4572,6 @@ Il serait utile, pour les transporteurs sanitaires, d’assortir cette obligatio
 [^357]: 357 Cela rendra obsolète l’utilisation d’un distancier conventionnel par certaines CPAM pour le contrôle des distances parcourues, source de surfacturations et de litiges avec les transporteurs.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4734,7 +4620,6 @@ Une meilleure maîtrise des hospitalisations inadéquates suppose, en interne, d
 Les hospitalisations inadéquates sont un phénomène ancien, lié notamment à la précarité et à l’âge, que les données permettent désormais de mieux connaître (I). Leur diminution constitue un impératif de qualité et de bonne gestion, et appelle un changement d’échelle (II).
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 ##### Données et chiffres clés
 
@@ -4785,7 +4670,6 @@ Le premier indicateur est relatif au nombre d’hospitalisations potentiellement
 [^358]: 358 Mode de financement des établissements de santé publics et privés dans lequel l’allocation de leurs ressources est fondée sur la nature et le volume de leurs activités. 359 Ces six pathologies sont l’asthme (> 18 ans), l’insuffisance cardiaque (> 40 ans), la bronchopneumopathie chronique obstructive (>18 ans), la déshydratation (> 65 ans), les complications du diabète à court terme (> 40 ans) et l’angine de poitrine sans infarctus du myocarde avec entrée par les urgences (> 40 ans). 360 DGOS et ATIH, Les hospitalisations potentiellement évitables, guide méthodologique de calcul de l’indicateur et présentation des principaux résultats, dernière mise à jour du 8 août 2025.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 279 000 séjours, dont plus de la moitié pour insuffisance cardiaque. Dans une comparaison internationale OCDE pour cette pathologie en 2019, la France se situait au 29ème rang sur 36 pays361.
 
@@ -4820,7 +4704,6 @@ L’ATIH a mis en place un indicateur standardisé de mesure des hospitalisation
 [^366]: 366 Coupe transversale un jour donné et analyse de la nécessité de soins médicaux de réadaptation justifiant le maintien en SMR. Source : ARS Bretagne, Enquête sur la pertinence des journées d’hospitalisation en MCO et en SMR, en Bretagne – Restitution des résultats, 25 septembre 2025. 367 ARS Pays-de-la-Loire, Les impacts du vieillissement de la population sur le système de santé en Loire-Atlantique, 16 septembre 2024. 368 Pour les états végétatifs chroniques et pauci-relationnels, la durée moyenne de séjour (DMS) est de 350 jours. Pour les lésions médullaires avec tétraplégie, 99 jours. Les coronaropathies (21 jours) et diabètes (24 jours) ont des DMS bien inférieures. La Cour a considéré que les journées sont considérées comme inadéquates quand elles dépassent 2,5 fois la durée moyenne pour le groupe considéré, selon une méthode analogue à celle du court séjour.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 Une étude sur un jour donné, portant sur 13 établissements de santé mentale des quatre départements bretons en 2024372, indique qu’un quart des patients, présentant principalement des diagnostics de schizophrénie ou des troubles associés, ne nécessitaient plus d’hospitalisation à temps plein. Une étude similaire de l’ARS Bourgogne-Franche-Comté en 2023373 fait état d’une immobilisation de 14 % des lits d’hospitalisation complète par des patients relevant d’une prise en charge différente. Ce pourcentage est encore plus élevé dans les unités psychiatriques en charge de la réhabilitation psycho-sociale après la phase aiguë des soins : un établissement sollicité par la Cour compte ainsi 43 % d’hospitalisations inadéquates, contre moins de 5 % dans son unité de court séjour.
 
@@ -4858,7 +4741,6 @@ Un coût net peut être estimé en déduisant l’effort financier à déployer 
 [^375]: 375 Hors montants éventuellement pris en charge par l’assuré, le coût moyen journalier d’une hospitalisation à domicile est de 263 €, celui d’un hébergement dans le secteur médico-social du handicap de 276 €, celui dans un foyer d’hébergement ou de vie de 141 €, celui dans un EHPAD de 72 € et celui dans un centre d’hébergement et de réadaptation sociale de 44 €. 376 Coût calculé pour les établissements de santé publics et privés non lucratifs, incluant la rémunération des médecins.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 Pour réaliser ces économies potentielles, un travail important de développement de filières alternatives et une réorganisation de l’offre hospitalière et extrahospitalière seraient nécessaires. Ces transformations requerraient une composition différente des équipes soignantes ou socio-éducatives, avec une proportion plus forte de temps médical, d’infirmiers, de sages-femmes et de psychologues cliniciens. Elle est plus délicate à réaliser dans certains territoires377, compte tenu de la démographie médicale et paramédicale. Enfin, certaines alternatives pour les patients en psychiatrie, comme les foyers d’hébergement, relèvent des compétences et des finances des départements, ce qui nécessiterait une programmation territoriale associant le département et l’ARS.
 
@@ -4891,7 +4773,6 @@ Le cumul d’un code FSE et d’une attente de placement concerne plus de 80 % d
 [^379]: 379 N. Dubré-Chirat, S. Saint-Pasteur, Rapport fait au nom de la commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap, et les coûts de ces défaillances pour la société, Assemblée nationale, décembre 2025. 380 Le code FSE ne mesure pas au sens strict la précarité mais évalue le contexte du patient ayant un impact sur sa prise en charge en hospitalisation. Il compte une dizaine de variables telles que la faiblesse du revenu, l’absence de couverture-maladie ou l’insalubrité du logement. 381 ATIH, Étude sur les profils des patients sortant de soins médicaux et de réadaptation et entrant dans un établissement médico-social pour personnes âgées, avril 2024.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 Un troisième facteur est lié à l’incidence de l’activité non programmée, résultant notamment du passage par les urgences, sur le fonctionnement des structures hospitalières. Ces difficultés sont plus marquées dans les territoires qui souffrent de carences de l’offre de soins de premier recours. Or, l’admission du patient par les urgences présente un risque accru de séjours longs car le non-programmé ne permet pas d’anticiper sa sortie. C’est particulièrement vrai pour les personnes âgées382, difficulté bien identifiée par le ministère chargé de la santé383.
 
@@ -4922,7 +4803,6 @@ L’admission par les urgences est unanimement reconnue comme délétère pour l
 [^387]: 387 Le taux de journées potentiellement inadéquates - au-delà de 90 jours - pour les enfants de moins de trois ans atteint 17 % des journées. 388 Cour des comptes, La réduction du nombre de lits à l’hôpital, entre stratégie et contraintes, op. cit.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 Les établissements d’hébergement pour personnes âgées dépendantes (EHPAD), qui rencontrent des difficultés financières et de recrutement de personnels qualifiés, refusent, pour 61 % d’entre eux, des admissions de publics fragiles392. Cela peut concerner des personnes âgées à l’issue de leur hospitalisation. Par ailleurs, 5 100 résidents d’EHPAD ont été hospitalisés en moyenne chaque jour en 2024 (5 800 en 2019)393. Des modes d’organisation permettent d’observer un moindre recours aux urgences pour les résidents des EHPAD, tels que l’existence d’une astreinte d’infirmiers de nuit (- 6,6 % dans les EHPAD qui la partagent) ou la présence d’un médecin coordinateur (- 2,7 %)394.
 
@@ -4951,7 +4831,6 @@ Une circulaire du 28 mars 2007 a mis en place des filières de soins gériatriqu
 [^396]: 396 Référentiel issu du rapport Un programme pour la gériatrie, C. Jeandel, P. Pfitzenmeier, P. Vigouroux, avril 2006. 397 Cour des comptes, Démographie et finances publiques, rapport public thématique, décembre 2025. 398 Matières grises, Décennie 2020-2030, l’explosion des 75-85 ans, septembre 2020.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ## II - Réduire les hospitalisations inadéquates :
 
@@ -4990,7 +4869,6 @@ Le recours à l’hospitalisation à domicile pourrait aussi être plus importan
 [^400]: 400 Patients lourdement dépendants du fait de leur âge, d’une grande précarité ou de leurs pathologies. Le chapitre du RALFSS 2024 précité relatif à la réduction des lits mentionnait que ces patients « représentaient plus de 7 % des lits aux hospices civils de Lyon et près de 5 % des lits à l’assistance publique des hôpitaux de Marseille en 2021. » 401 La proportion est de 88 % en Guadeloupe, de 57 % dans le Gard et en Indre-et-Loire contre moins de 1 % en Ariège ou dans le Cantal.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 ##### Carte n° 3 : part des hospitalisations à temps plein réalisées à domicile pour les résidents d’EHPAD en 2023 (en %)
 
@@ -5023,7 +4901,6 @@ L’ANAP a réalisé une revue de l’utilisation des pratiques de gestion des l
 [^403]: 403 Indice de performance des durées moyennes de séjour, calculées pour des situations médicalement analogues. 404 Dans sa collaboration aux travaux de la Cour pour ce rapport, l’ANAP a élaboré un tableau de bord pour l’analyse des hospitalisations potentiellement inadéquates en court séjour et en soins médicaux de réadaptation.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 Enfin, dans le cadre de la gestion du risque, la CNAM a mis en place un programme d’accompagnement des établissements de santé à la réduction des hospitalisations potentiellement évitables, déployé par les caisses primaires.
 
@@ -5058,7 +4935,6 @@ Si elle est compréhensible, cette préférence statutaire rencontre des limites
 La diminution des séjours longs évitables requiert d’équilibrer l’effet de préférence statutaire par une solidarité territoriale plus structurée, régulée par les ARS, avec le concours des préfets et des départements pour l’implication du secteur social et de l’urgence sociale.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 #### 2 - Un engagement important des ARS dans la régulation, la mobilisation et l’innovation organisationnelles
 
@@ -5091,7 +4967,6 @@ Les départements et les préfets peuvent contribuer à la résolution des tensi
 [^414]: 414 Cour des comptes, Prévention et prise en charge des accidents vasculaires cérébraux, rapport public thématique, octobre 2025. 415 Codifié au 3° de l’article L.1434-2 du code de la santé publique.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 ### C - Des initiatives nationales à amplifier
 
@@ -5130,7 +5005,6 @@ Pour les 145 000 séjours les plus lourds en 2024 (sévérité dite de niveau 4)
 [^417]: 417 Les situations les plus complexes, comme les demandes pour les victimes d’accidents vasculaires cérébraux, ont une issue moins favorable, de l’ordre de 70 %. 418 Mis en place en 2006 par l’article D. 6124-25 du code de la santé publique dans le cadre du réseau des urgences, il est défini dans sa forme actuelle par une instruction interministérielle du 21 juillet 2022 et par un décret du 17 novembre 2023. 419 Cour des comptes, L’accueil et le traitement des urgences à l’hôpital, communication à la commission des affaires sociales de l’Assemblée nationale, novembre 2024. 420 Les principales affections concernées sont les maladies de l’appareil circulatoire (17 %), du rein et des voies urinaires (14 %), respiratoires (14 %) et du tube digestif (12 %).
 
 <!-- p. 284 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 Les délais d’intervention des infirmiers libéraux sont plus courts : 67 % des patients sortant d’un séjour critique ont bénéficié d’une intervention sous trois jours après leur sortie d’hospitalisation, 75 % sous sept jours. Leur accès rapide à un binôme médecin traitant-infirmier doit donc être sécurisé, en mobilisant le télé-soin chaque fois que nécessaire pour limiter les délais (infirmier auprès du patient, médecin à distance).
 
@@ -5167,7 +5041,6 @@ Dans ces situations, quand des solutions de sortie adaptées ont été proposée
 [^423]: 423 Cour administrative d’appel de Lyon, sixième chambre, 31/01/2013. Elle se fonde sur l’article R. 1112-11 du code de la santé publique, qui dispose que l’admission et la sortie sont prononcées par le directeur de l’établissement de santé, après avis médical.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -5224,7 +5097,6 @@ Avant la mise œuvre de la réforme des retraites de 2023, les retraités percev
 [^424]: 424 Compte tenu des revalorisations du SMIC, ce seuil est passé à 1 226,64 € au 1er janvier 2026.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 ##### Chiffres clés
 
@@ -5257,7 +5129,6 @@ Le champ retenu dans ce chapitre se limite aux retraités résidant en France, d
 [^427]: 427 L’échantillon est renouvelé tous les quatre ans. Le plus récent, non encore exploitable, porte sur la situation au 31 décembre 2024. 428 Ces retraités peuvent en outre percevoir des pensions de réversion à la suite du décès de leur conjoint, dont il n’est pas tenu compte dans les analyses qui suivent.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 ##### Le cas des bénéficiaires de réversion seule et des résidents à l’étranger
 
@@ -5288,7 +5159,6 @@ Les retraités touchant une petite pension se caractérisent par des durées val
 [^431]: 431 La durée validée prend en compte les trimestres cotisés au titre du travail ainsi que les trimestres attribués au titre de la solidarité pour maladie, chômage, invalidité, enfant, etc. 432 La décote est une pénalité financière sur le montant de la pension en cas de carrière incomplète. Elle s’annule lorsque la personne liquide sa pension tardivement, à 67 ans (65 ans pour les personnes nées avant le 1er juillet 1951).
 
 <!-- p. 296 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Plus de 90 % des retraités principalement affiliés au régime des non-salariés agricoles percevaient fin 2020 une pension de droit direct inférieure à 1 200 € par mois, contre près de 50 % des retraités du régime général à titre principal et seulement 10 % des anciens fonctionnaires.
 
@@ -5329,7 +5199,6 @@ Trois dispositifs principaux couvrent le plus grand nombre de bénéficiaires et
 Les chefs d’exploitation agricole peuvent aussi bénéficier d’un minimum au titre de leur pension complémentaire, le complément différentiel de retraite complémentaire obligatoire, qui permet de porter leur pension totale à 1 200,26 € par mois en 2026 après une carrière complète comme chef d’exploitation agricole.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 Pour bénéficier des minima de pension, il faut remplir les conditions d’une pension à taux plein, au titre d’une carrière complète ou pour un autre motif (liquidation de la pension à 67 ans, inaptitude, handicap). Leur montant est proportionnel à la durée validée par l’assuré. Une complexité du minimum contributif est liée à la mise en œuvre d’une majoration créée en 2004, qui dépend du nombre de trimestres cotisés au titre des périodes d’activité et qui exclut donc les trimestres attribués au titre de la solidarité.
 
@@ -5360,7 +5229,6 @@ Le montant servi à 100 % du minimum contributif du régime général et des sal
 [^434]: 434 Plafond d’écrêtement, règles de priorité pour le calcul des minima, nouveaux flux d’échanges de données entre les caisses, etc. 435 Cour des comptes, « Les minima de pension de retraite : un système complexe à la logique devenue incertaine », RALFSS 2020, chapitre VII. 436 Y compris la majoration liée aux trimestres cotisés (voir l’encadré précédent).
 
 <!-- p. 300 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Hormis l’alignement progressif de la pension majorée de référence sur le minimum contributif (cf. II-A.3), les écarts de règles entre les trois minima de pension, que la Cour avait appelé à corriger en 2020, persistent.
 
@@ -5410,7 +5278,6 @@ Les minima ne bénéficient pas à tous les retraités titulaires d’une petite
 Fin 2020, 27 % des bénéficiaires de minima de pension avaient ainsi une pension totale supérieure à 1 200 €. Autrement dit, 73 % des bénéficiaires de minima avaient une petite pension. Cette part est plus élevée parmi les générations les plus jeunes, compte tenu de l’introduction de la condition d’écrêtement.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 #### 3 - Une diversité de situations en termes de niveau de vie
 
@@ -5449,7 +5316,6 @@ Fin 2020, 28 % des retraités de droit direct résidant en France percevaient un
 La réforme des retraites de 2023 a reporté l’âge d’ouverture des droits à la retraite de 62 à 64 ans et a augmenté le nombre de trimestres nécessaires pour bénéficier d’une retraite à taux plein. Dans le même temps, elle a introduit des mesures de revalorisation des petites pensions. Ces mesures ont été ciblées sur les minima de pension pour les nouveaux retraités et étendues aux personnes déjà retraitées par le biais d’un dispositif inspiré du minimum contributif. Des mesures spécifiques, dont certaines antérieures à 2023, ont concerné les non-salariés agricoles. Toutes ces mesures, complexes, se sont révélées difficiles à mettre en œuvre et à faire comprendre aux assurés, pour des coûts, certes ciblés, mais non maîtrisés.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 ### A - Des mesures ciblées particulièrement complexes
 
@@ -5484,7 +5350,6 @@ Les revalorisations du minimum contributif au 1er septembre 2023 ont permis au m
 [^439]: 439 Cour des comptes, « Les minima de pension de retraite : un système complexe à la logique devenue incertaine », déjà cité. 440 Selon l’exposé du projet de loi, il s’agissait de « valoriser la carrière des assurés qui, bien qu’ayant travaillé un grand nombre d’années, n’ont acquis, en contrepartie de salaires faibles, qu’une pension inférieure au montant actuel du minimum vieillesse ».
 
 <!-- p. 306 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 ##### Graphique n° 26 : évolution en euros courants des seuils du minimum contributif, de l’ASPA et du SMIC (base 100 en 2000)
 
@@ -5512,7 +5377,6 @@ LES PETITES PENSIONS DE RETRAITE : DES REVALORISATIONS CIBLÉES, MAL MAÎTRISÉE
 (1) : avant réforme, la pension de base (781 €) est supérieure au minimum contributif majoré (748 €) et, après réforme, elle est augmentée de 66 € pour atteindre le nouveau barème du minimum (848 €) – montants arrondis à l’euro le plus proche. (2) : avant réforme, la pension de base (718 €) est inférieure au minimum contributif majoré proratisé (730 €, dont 684 € de minimum contributif de base et 46 € de majoration, soit (748-684) x 120/168 où 168 est le nombre de trimestres requis pour le taux plein), ce qui conduit à verser 12 € de minimum contributif. Après réforme, ce dernier est revalorisé de 25 € au titre du minimum contributif de base et de 53 € au titre de la majoration (75 x 120/169, la durée requise ayant augmenté d’un trimestre), pour atteindre un total de 90 € (12+25+53). Note : la pension complémentaire augmente avec le recul de l’âge de départ à la retraite, sauf dans le cas du salarié qui est au chômage non indemnisé juste avant son départ à la retraite. Source : Rapport sur les objectifs et les effets du projet de réforme des retraites
 
 <!-- p. 308 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 Tous les nouveaux retraités ayant une petite pension ne bénéficient pas de cette revalorisation, qui ne concerne que ceux éligibles au minimum contributif. Pour ceux qui en bénéficient, la revalorisation est en général inférieure à 100 € par mois en raison notamment de l’effet de la proratisation.
 
@@ -5549,7 +5413,6 @@ La loi Chassaigne 2 du 17 décembre 2021, entrée en vigueur le 1er janvier 2022
 [^442]: 442 DREES, « Les bénéficiaires d’un minimum de pension », Les retraités et les retraites, Fiche 08, édition 2025. 443 Le SMIC net agricole est inférieur de l’ordre de 14 € par mois au SMIC net en raison des écarts de taux de cotisation. 444 Le CD-RCO intervient après l’écrêtement de la pension majorée de référence.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 Parallèlement à la revalorisation du minimum contributif, la réforme des retraites de 2023 a revalorisé au 1er septembre 2023 la pension majorée de référence pour les nouveaux retraités445, qui est proratisée en fonction du nombre de trimestres validés, d’un montant maximum de 100 € par mois. Le montant de la pension majorée de référence reste ainsi aligné sur celui du minimum contributif majoré et le restera à l’avenir puisque, désormais, il évolue aussi comme le SMIC. En outre, la réforme a assoupli les conditions d’accès au CD-RCO pour en ouvrir le bénéfice aux assurés qui liquident leur retraite à taux plein quelle qu’en soit la raison : y compris au titre de l’inaptitude, du handicap ou de l’âge, et plus seulement après une carrière complète.
 
@@ -5595,7 +5458,6 @@ Les deux premières vagues, en 2023, ont concerné majoritairement les salariés
 [^447]: 447 Sur les conditions de réussite des réformes, voir dans le présent rapport, le chapitre XI : Des réformes incessantes conduisant à des difficultés de mise en œuvre par la CNAF et la CNAV.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 Concernant les anciens artisans et commerçants, la réforme a été appliquée en deux vagues, en décembre 2024 puis en octobre 2025 (150 000 retraités au total). D’autres seront nécessaires, sans qu’un horizon d’achèvement de ces travaux ait pu, à la date de rédaction de ce chapitre, être fixé.
 
@@ -5628,7 +5490,6 @@ Or, la communication gouvernementale a manqué de clarté et a engendré de la c
 [^451]: 451 Selon la caisse nationale d’assurance vieillesse , le dispositif de ressources mensuelles, qui centralise les revenus de tous les assurés sociaux, ne pourrait pas pallier toutes les insuffisances de l’EIRR. 452 Cour des comptes, « Les minima de pension de retraite : un système complexe à la logique devenue incertaine », déjà cité. 453 Le nombre de dossiers en attente de calcul atteignait près de 640 000 fin novembre 2025, sur le champ plus large des salariés et indépendants du régime général ainsi que des salariés agricoles. 454 Dès que l’assuré remplit la condition de subsidiarité, si le montant théorique du minimum contributif dépasse 15 % du total du minimum majoré (135,58 € par mois au 1er janvier 2026), une avance est versée. Ce dispositif n’existe pas pour la pension majorée de référence, dont les montants versés aux retraités sont plus faibles.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 En raison de la complexité des modalités de revalorisation, les caisses de retraite ont dû multiplier les actions de communication auprès de leurs assurés pour les aider à comprendre la réforme. Dès janvier 2023, l’Union retraite455 a mis en ligne l’outil Suis-je concerné ? et le simulateur Mon estimation retraite a été actualisé en juin. La caisse nationale d’assurance vieillesse et la mutualité sociale agricole ont également mené de nombreuses actions : mise en ligne par la caisse nationale d’assurance vieillesse du simulateur Augmentation de la retraite minimale, envoi de courriers personnalisés aux retraités concernés par la majoration exceptionnelle, conception de guides d’information, etc.
 
@@ -5665,7 +5526,6 @@ En revanche, les dépenses liées aux revalorisations du minimum contributif et 
 [^456]: 456 Pour la pension majorée de référence, les interactions avec le complément différentiel de retraite complémentaire obligatoire complexifient l’estimation du coût net de sa revalorisation. 457 DREES, « En 2024, la réforme du minimum contributif augmente la pension de 185 000 nouveaux retraités », Études et Résultats, février 2024, n° 1297.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 <!-- tableau id=p316-t222 pages=316 -->
 - **Titre** : Tableau n° 32 : nombre de retraités bénéficiaires et montants associés à la majoration exceptionnelle et à la revalorisation du minimum contributif en 2024
@@ -5726,7 +5586,6 @@ La prise en compte de l’usure professionnelle a beaucoup évolué dans le temp
 Outil atypique au regard des mesures mises en place dans les autres pays européens pour prendre en compte la pénibilité du travail, le C2P présente deux difficultés majeures : l’exclusion de son champ d’un nombre important d’assurés depuis 2017 et les risques opérationnels importants de sa gestion (I). Il demeure par ailleurs davantage un outil de réparation que de prévention de l’usure professionnelle (II). Enfin, le niveau actuel des dépenses demeure limité en raison de la jeunesse du C2P mais il est appelé à croître fortement. Une révision en profondeur des modalités du dispositif est nécessaire pour le simplifier, conforter son orientation vers la prévention et assurer la maîtrise des dépenses à venir (III).
 
 <!-- p. 322 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 ##### Chiffres clés
 
@@ -5765,7 +5624,6 @@ Certains pays définissent à l’échelle nationale des listes d’emplois, de 
 [^460]: 460 Dans la fonction publique et les régimes spéciaux, d’autres dispositifs existent pour prendre en compte les conditions d’exercice de certains métiers comme ceux relevant des catégories actives et des services actifs. 461 Article L. 4161-1 du code du travail. Dix facteurs de pénibilité ont d’abord été identifiés : travail de nuit, travail en équipes successives alternantes, travail en milieu hyperbare, travail répétitif, bruit, températures extrêmes, agents chimiques dangereux, manutentions manuelles de charges, postures pénibles et vibrations mécaniques. 462 Annie Jolivet, Pénibilité du travail et retraite : une comparaison internationale des dispositifs existants, 2023.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 Qu’il existe ou non un dispositif national de prise en compte de la pénibilité pour la retraite, des accords de branche ou d’entreprise peuvent définir, comme en Allemagne ou en Suède par exemple, les modalités et le financement de dispositifs de reconversion ou d’aménagement du temps de travail, allant de l’attribution de jours de congés supplémentaires à la retraite progressive, permettant une réduction du temps de travail avant la retraite définitive.
 
@@ -5798,7 +5656,6 @@ La définition des facteurs de risques et des seuils d’exposition excluait dé
 [^466]: 466 Jusqu’en 2023, le nombre total de points acquis était limité à 100.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 In fine, l’effectif des bénéficiaires du C2P est concentré à 72 % sur deux principaux facteurs de risques, le travail de nuit et le travail posté (en équipes successives alternantes, comme les 3×8). Le C2P concerne principalement un public ouvrier (67 % des bénéficiaires en 2024) et masculin (76 %). En sus du C2P, les travailleurs de nuit bénéficient de contreparties sous forme de repos compensateurs, voire de compensations salariales.
 
@@ -5835,7 +5692,6 @@ La convention d’objectif et de gestion (COG) de la branche AT-MP 2018-2022 de 
 [^469]: 469 Inspection générale des affaires sociales, Évaluation de la convention d’objectifs et de gestion 2018-2022 de la branche accidents du travail maladies professionnelles, 2022.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 Dans l’intervalle, la CNAV a continué à maintenir le système d’information du C2P selon ses propres priorités. L’obsolescence technique s’est accumulée, les risques en termes de sécurité ont augmenté et les modifications exigées par la réforme des retraites ont pris du retard. Les moyens humains étant limités, des erreurs techniques ont subsisté.
 
@@ -5870,7 +5726,6 @@ Quant à l’inspection du travail, elle n’est pas compétente pour contrôler
 [^471]: 471 Cour des comptes, Les politiques publiques de prévention en santé au travail dans les entreprises, 2022.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 Le cadre juridique actuel du C2P ne prévoit ni les moyens d’investigation ni les sanctions adaptées pour lutter contre la fraude. La loi relative à la lutte contre les fraudes sociales et fiscales, votée définitivement par l’Assemblée nationale et le Sénat le 11 mai 2026, donnera les moyens aux caisses d’« objectiver leurs constats de faute, fraude et abus en élargissant le périmètre soumis au contrôle des agents et en rendant leurs constats opposables ». Elle ajoute à l’agrément des agents de contrôle la capacité à constater les fraudes et d’instaurer des pénalités susceptibles d’être prononcées par les CARSAT.
 
@@ -5905,7 +5760,6 @@ Il est possible de répartir la quotité de travail librement, par exemple pour 
 [^472]: 472 En 2024, plus du tiers des départs à la retraite ont eu lieu de manière anticipée, avant l’âge d’ouverture des droits du droit commun. 473 La retraite progressive facilite la transition vers la retraite en donnant la possibilité de cumuler le revenu d’une activité professionnelle à temps partiel avec une fraction de sa pension de retraite. 474 Le calcul est réalisé selon les principes du rachat de trimestres, avec certaines hypothèses conventionnelles de simplification.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 ##### Graphique n° 28 : âge des salariés ayant bénéficié d’un temps partiel au titre du C2P en 2025
 
@@ -5942,7 +5796,6 @@ Le développement de la prévention est entravé par des modalités de gestion c
 Le C2P a permis à 4 155 salariés seulement de se former en 2025, pour une dépense de 4,3 M€. Les 20 premiers points sont réservés à la formation (sauf pour les personnes nées avant 1963) mais ils sont, en pratique, peu mobilisés. Les points non utilisés sont perdus. Le public visé, plutôt peu qualifié, peut être peu réceptif aux opportunités de formation ou de reconversion. En outre, 18 % des salariés bénéficiaires de points de C2P sont nés à l’étranger, avec de possibles difficultés linguistiques à suivre une formation. Se former n’est utile que s’il est possible de trouver un nouvel emploi permettant de valoriser la formation suivie, ce qui n’est pas toujours aisé au niveau du bassin d’emploi local. Enfin, le compte personnel de formation (CPF) est un outil mieux connu des salariés et plus simple pour financer des formations, puisqu’il s’agit de son unique objet. Il est possible de convertir des points de C2P en abondement de CPF mais cette modalité semble mal connue et elle implique une procédure administrative complexe pour la validation de la formation et son paiement.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 Du point de vue de la prévention, le recours aux points de C2P pour se former n’a pas prouvé son utilité dans tous les cas puisque toute formation peut être financée par ce biais, y compris celles sans aucune visée de réduction de la pénibilité de l’emploi.
 
@@ -5979,7 +5832,6 @@ En outre, les taux de prise en charge et les plafonds auxquels une entreprise es
 [^475]: 475 Il n'existe pas de nomenclature obligatoire généralisée pour l’établissement des fiches de paie, ni pour les déclarations d’accident du travail. 476 Un préventeur est un expert en prévention des risques professionnels.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 Le taux de rejet des dossiers de demande par les caisses est en baisse mais demeurait élevé fin 2025 (36 %), avec des différences significatives d’une caisse à l’autre (25 % à 47 %). Certains motifs de rejet sont liés à la complexité de la procédure, en particulier les exigences techniques pour l’achat de matériel, dont le respect peut être apprécié diversement selon les caisses. Les demandes portant sur des achats antérieurs à l’année en cours sont également rejetées.
 
@@ -6010,7 +5862,6 @@ Les dépenses imputables au C2P sont financées par une majoration dite M4 des c
 Depuis 2018, la majoration M4 est applicable à toutes les entreprises, même celles qui n’ont pas de salariés exposés. Cette mutualisation complète n’incite pas les employeurs à réduire la pénibilité. La majoration est calculée selon un taux uniforme, fixé annuellement par arrêté interministériel en vue de couvrir les dépenses de la RAIP et du C2P de l’année précédente. En 2025, son taux était de 0,03 %, pour un rendement estimé à 190 M€.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 ## III - Revoir le dispositif pour en assurer la soutenabilité et l’équité
 
@@ -6043,7 +5894,6 @@ Entre 2018 et 2025, les dépenses ont été multipliées par dix (neuf en tenant
 Aucun document budgétaire ne présente le détail des dépenses supportées par la branche AT-MP au titre du C2P. Le rapport d'évaluation des politiques de sécurité sociale pour la branche AT-MP ne comporte que des éléments statistiques factuels sur le C2P, mais aucun détail financier sur ses dépenses ni, plus globalement, sur les dépenses de prévention et de réparation de l’usure professionnelle.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 ##### Graphique n° 31 : dépenses assumées par la branche AT-MP au titre du C2P de 2018 à 2025 par types d’utilisation (en M€)
 
@@ -6080,7 +5930,6 @@ Source : direction de la sécurité sociale, projections CNAV, calculs Cour des 
 [^477]: 477 La majoration M4 est une composante de la cotisation totale acquittée par les employeurs à la branche AT-MP, dont le taux moyen s’est élevé à 2,08 % en 2025. Les règles actuelles ajustent la M4 pour que l’équilibre soit assuré.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 Les projections de la CNAV, qui font état d’une augmentation importante des dépenses, reposent toutefois sur l’hypothèse que seule une partie minoritaire des points acquis sera liquidée, du fait des conditions posées à leur utilisation. Seuls 40 % des points accumulés seraient consommés, principalement parce que les bénéficiaires ne consommeraient pas les 20 points bloqués pour la formation et que les groupes de points de C2P ne constituant pas une tranche de 10 permettant leur conversion en trimestres de retraite ou en temps partiel seraient également perdus.
 
@@ -6117,7 +5966,6 @@ Les partenaires sociaux seraient compétents pour décider de l’emploi de ce b
 [^478]: 478 L’accumulation durable de contraintes liées à la manutention de charge lourdes ou, à des efforts physiques et posturaux peut engendrer à long terme une usure précoce ou une morbidité irréversible touchant l’appareil moteur. 479 Composés de partenaires sociaux, ils sont chargés de définir des priorités en matière de prévention et d’élaborer des recommandations par grand secteur d’activité.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 #### 3 - Donner la priorité à la prévention
 
@@ -6180,7 +6028,6 @@ La Cour a évalué les perturbations sur la qualité du service rendu aux usager
 Les réformes, fréquentes et complexes, dégradent parfois la qualité de service et obèrent la capacité d’évolution des systèmes d’information de la CNAV et de la CNAF (I). Les délais de mise en œuvre devraient être mieux adaptés aux contraintes opérationnelles des deux organismes ; ceux-ci ont ajusté leur organisation pour devenir plus réactifs mais ils devraient aussi renforcer la relation avec les usagers (II).
 
 <!-- p. 350 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 <!-- tableau id=p350-t196 pages=350 -->
 - **Titre** : Tableau n° 33 : les chiffres clés en 2024
@@ -6232,7 +6079,6 @@ Dans le champ de la famille : mise en place de la prestation partagée d’éduc
 [^481]: 481 Aide de 200 € à 350 € pour colonies de vacances des enfants de 11 ans. 482 Aide exceptionnelle de solidarité pour les plus modestes, aide spécifique pour les crèches fermées, aide individuelle d’urgence.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 COUR DES COMPTES -->
 
 Dans le champ de l’insertion : création de la prime d’activité (2016),
 
@@ -6271,7 +6117,6 @@ Les réformes récentes mises en œuvre par la CNAF ont reposé sur un accès ac
 [^485]: 485 Dispositif qui garantit une pension de retraite minimale sous certaines conditions, voir chapitre IX du présent rapport, « Les petites pensions de retraite : des revalorisations ciblées, mal maîtrisées ». 486 Issu d’un amendement parlementaire à la loi n° 2019-1480 du 28 décembre 2019 visant à agir contre les violences au sein de la famille.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 La généralisation, en 2022, de l’intermédiation des pensions alimentaires487 illustre les difficultés liées à l’accès aux données. La transmission aux CAF des jugements de divorce par les tribunaux judiciaires reste incomplète et hétérogène selon les juridictions. Les notaires et avocats, concernés en cas de divorce par consentement mutuel, de rupture de pacte civil de solidarité (PACS) et d’union libre, sont peu mobilisés. L’Agence de recouvrement et d’intermédiation des pensions alimentaires, service spécialisé de la CNAF, a pourtant développé une interface numérique, par le biais de laquelle, depuis le 1er janvier 2021, les greffes des tribunaux doivent lui transmettre, dans un délai de sept jours, un extrait de la décision du juge ou la convention homologuée fixant le montant de la pension alimentaire, ainsi que les éléments nécessaires à la mise en œuvre de l’intermédiation financière. Le déploiement complet de ce dispositif reste tributaire de la mobilisation, incertaine, des juridictions, des avocats et des notaires.
 
@@ -6298,7 +6143,6 @@ La revalorisation différenciée des pensions comportait cinq taux de revalorisa
 [^488]: 488 Le taux était de 1 % pour les pensions mensuelles brutes inférieures à 2 000 €, de 0,8 % entre 2 000 et 2 008 €, de 0,6 % entre 2 008 et 2 012 €, de 0,4 % entre 2 012 et 2 014 € et de 0,3 % au-delà.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 COUR DES COMPTES -->
 
 La majoration exceptionnelle des petites pensions a été la mesure de la réforme des retraites de 2023 la plus complexe à mettre en œuvre.
 
@@ -6337,7 +6181,6 @@ Au-delà de ces difficultés de mise en œuvre communes aux deux caisses nationa
 [^491]: 491 Cour des comptes : « Le cumul emploi-retraite : un coût élevé, une cohérence à établir », Rapport sur l’application des lois de financement de la sécurité sociale, chapitre VII, mai 2025. 492 La base ressources regroupe les ressources prises en compte pour le calcul d’une prestation. 493 Cour des comptes : « Les prestations sociales versées en fonction des ressources de leurs bénéficiaires : simplifier pour mieux gérer », Rapport sur l’application des lois de financement de la sécurité sociale, chapitre IX, octobre 2022.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 Cette situation complique les démarches des allocataires et leur traitement par les CAF, avec une moindre fiabilité des données et des risques accrus d’indus et de fraudes495.
 
@@ -6376,7 +6219,6 @@ Parallèlement, craignant que son système d’information Cristal ne puisse abs
 [^496]: 496 Le dispositif de ressources mensuelles centralise les informations déclarées via la déclaration sociale nominative et le prélèvement à la source pour les autres revenus. 497 Les ressources des travailleurs indépendants en activité depuis moins de deux ans, les pensions alimentaires, les frais professionnels, les salaires perçus à l’étranger.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 Le projet a été lancé sans une évaluation suffisante de sa complexité.
 
@@ -6415,7 +6257,6 @@ En perturbant les circuits d’instruction, une mesure nouvelle peut aussi allon
 [^499]: 499 Cf. l’encadré au I. B.2. 500 À la CAF de la Charente, le délai de traitement des déclarations trimestrielles en mars 2025 a été sept fois supérieur à la normale, en raison des anomalies constatées et de la nécessité de réactualiser les déclarations des allocataires.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 En général, les délais de traitement reviennent à la normale après une dégradation temporaire. Dans les CAF, le délai moyen de traitement des demandes de minima sociaux est redescendu à 12,1 jours en 2024, après avoir atteint 14,2 jours en 2023, année de la déconjugalisation de l’allocation adulte handicapé. La réforme des retraites de 2023 semble avoir perturbé plus longuement la trajectoire, orientée à la hausse depuis 2018, de la part des pensions de droit direct notifiées avant la retraite, laquelle est redescendue, en 2023 et 2024, au niveau bas de 2018501.
 
@@ -6454,7 +6295,6 @@ Les évolutions des métiers, liées ou non aux réformes, sont pilotées par pr
 [^505]: 505 Entre 2014 et 2024, cinq fois, pour un coût total de 1,55 M€. 506 Généralement, la direction du réseau, la direction des statistiques, des études et de la recherche, la direction comptable et financière et la direction de l’évaluation et de la stratégie.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 Les cabinets de conseil jouent un rôle important dans la maîtrise d’ouvrage des projets. Pour la déconjugalisation de l’allocation adulte handicapé en 2023, le cabinet retenu a participé à l’ensemble du processus et a fourni de nombreuses prestations507. Depuis 2023, la CNAF a renouvelé cette assistance pour chaque réforme d’envergure, le coût cumulé dépassant 6,7 M€, versés au même prestataire entre 2023 et mi-2025.
 
@@ -6489,7 +6329,6 @@ Le coût d’implantation des réformes509, faible au regard des montants des pr
 [^509]: 509 Développements informatiques, aide à la maîtrise d’ouvrage, communication et renforts de personnel temporaires.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 <!-- tableau id=p366-t208 pages=366 -->
 - **Titre** : Tableau n° 34 : coûts pour la CNAV et la CNAF de réformes importantes (en M€)
@@ -6537,7 +6376,6 @@ La multiplication et la simultanéité des réformes, combinées à des délais 
 [^510]: 510 Dont le dispositif de ressources mensuelles qui collecte les revenus d’activité et les revenus de remplacement des assurés et le répertoire de gestion des carrières unique qui centralise les données sur les carrières des pensionnés des différents régimes de retraite. 511Les dépenses informatiques comprennent les dépenses d’investissement, de fonctionnement et de personnel. 512 La CNAV a notifié, fin 2024, 18 marchés de prestations intellectuelles de service informatique avec un plafond de 188 M€ sur quatre ans. À la CNAF, l’exécution de l’ensemble des marchés informatiques entre 2020 et 2024 a atteint 338 M€. La CNAF recourt également à des marchés-cadres pluriannuels mono-attributaires.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 ##### Schéma n° 7 : des réformes d’envergure simultanées à la CNAF (2015-2025)
 
@@ -6570,7 +6408,6 @@ En revanche, des mesures qui n’ont pas fait l’objet d’une concertation pr�
 [^515]: 515 La déconjugalisation de l’allocation aux adultes handicapés a été votée en 2022 (article 10 de la loi n° 2022-1158 du 16 août 2022) après que le Gouvernement s’est opposé à des mesures similaires en 2018 et en 2021.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 Les études d’impact des projets de loi rendent insuffisamment compte de la faisabilité informatique et opérationnelle des réformes d’envergure présentées par le Gouvernement, alors qu’elle est une condition essentielle de leur réussite. L’impact sur les services administratifs devrait être davantage approfondi. A posteriori, la représentation nationale devrait être informée des conditions de mise en œuvre des réformes adoptées par l’ajout d’un bilan à l’annexe 6 du projet de loi d’approbation des comptes de la sécurité sociale.
 
@@ -6613,7 +6450,6 @@ La gestion du changement s’est développée à la CNAV à l’occasion de l’
 Elle repose dans les deux réseaux sur des formations soutenues : en 2023, plus de 80 % des agents du réseau de la CNAV et 73,5 % de celui de la CNAF ont bénéficié d’une formation. Des présentations des mesures nouvelles et les modifications de procédures sont diffusées aux agents (séminaires en ligne, vidéos, plates-formes de documents, canaux de discussion, etc.). À la CNAF, dès les modalités de la réforme connues, un dossier-repère518 est élaboré.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 Dans les caisses locales des deux réseaux, des experts519 analysent les réformes, assurent les formations et appuient les gestionnaires dans la mise en œuvre des mesures nouvelles.
 
@@ -6652,7 +6488,6 @@ Le nombre de réclamations à l’égard de l’assurance retraite a doublé dep
 [^524]: 524 Sur les appels adressés à l’organisme, pourcentage d’appels décrochés par une personne physique ou aboutissant à une information délivrée par un serveur vocal. Les appels abandonnés à l’initiative de l’usager ne sont pas comptabilisés dans les appels adressés à l’organisme. 525 Dans les 7 jours pour les réclamations urgentes, les 30 jours pour les réclamations « standard » et les 60 jours pour les réclamations complexes.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 Le niveau de satisfaction des allocataires dépend de la qualité de service, de la relation aux usagers mais aussi de l’appréciation du fond de la réforme. Le taux de satisfaction s’est dégradé pour les usagers de la CNAV entre 2022 et 2024, à la suite de la réforme des retraites. À la CNAF, il a subi le contre-coup des difficultés de la réforme des aides au logement.
 
@@ -6691,7 +6526,6 @@ La Cour formule les recommandations suivantes :
 AAH ............. Allocation adulte handicapé ACOSS ......... Agence centrale des organismes de sécurité sociale AEEH ........... Allocation d’éducation de l’enfant handicapé AF ................ Allocations familiales AJPA ............ Allocation journalière du proche aidant ALD ............. Affection longue durée ANAP ........... Agence nationale d'appui à la performance des établissements de santé et médico-sociaux APA .............. Allocation personnalisée d'autonomie AP-HP .......... Assistance publique – Hôpitaux de Paris ARS .............. Agences régionales de santé ASPA ........... Allocation de solidarité aux personnes âgées ATIH ............ Agence technique de l'information sur l'hospitalisation AT-MP ......... Accidents du travail – maladies professionnelles AT-Pro ......... Association Transition Pro C2P ............... Compte professionnel de prévention C2S ............... Complémentaire santé solidaire C3P ............... Compte personnel de prévention de la pénibilité CADES ........ Caisse d'amortissement de la dette sociale CAF .............. Caisses d'allocation familiale (réseau) CANMSS ..... Régime spécial de sécurité sociale dans les mines CAQES ........ Contrats d’amélioration de la qualité et de l’efficience des soins CARSAT ...... Caisse d’assurance retraite et de la santé au travail CCAM .......... Classification commune des actes médicaux CD-RCO....... Complément différentiel de retraite complémentaire obligatoire CMG ............ Complément de libre choix du mode de garde CNAF ........... Caisse nationale des allocations familiales CNAM .......... Caisse nationale de l'assurance maladie CNAV .......... Caisse nationale d'assurance vieillesse CNIEG ......... Régime spécial des industries électriques et gazières CNRACL ..... Caisse nationale de retraite des agents des collectivités locales
 
 <!-- p. 378 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 CNSA ........... Caisse nationale de solidarité pour l'autonomie COG ............. Convention d’objectif et de gestion CPAM .......... Caisses primaires d'assurance maladie CPF .............. Compte personnel de formation CPIR ............. Commission paritaire interprofessionnelle régionale CPIR ............. Commission paritaire interprofessionnelle régionale CPTS ............ Communautés professionnelles territoriales de santé CRPCEN ...... Régime de retraite et de prévoyance des clercs et employés de notaires CRPCF ......... Caisse de retraites du personnel de la Comédie Française CRCFE ......... Caisse de Retraite des Chemins de fer Franco-Ethiopiens CROPERA ... Caisse de retraites des personnels de l'Opéra national de Paris CRRFOM ..... Agents des chemins de fer d'outre-mer CSG .............. Contribution sociale généralisée DDETS ......... Directions départementales de l'emploi, du travail et des solidarités DGFiP .......... Direction générale des finances publiques DGOS ........... Direction générale de l'offre de soins DMS ............. Durée moyenne de séjour DREESS ....... Direction de la recherche, des études, de l’évaluation et des statistiques DRM ............ Dispositif relatif aux ressources mensuelles DSN .............. Déclaration sociale nominative DSS .............. Direction de la sécurité sociale EHPAD ........ Établissements d'hébergement pour personnes âgées dépendantes EIR ............... Répertoire des échanges inter-régimes de retraite ENIM ........... Établissement national des invalides de la marine ERFS ............ Enquête Revenus fiscaux et sociaux ETP .............. Équivalent temps plein FATIACL ..... Fonds d'allocation temporaire d'invalidité des collectivités locales FIPU ............. Fonds d'investissement dans la prévention de l'usure professionnelle FIR ............... Fonds d’investissement régional FMIS ............ Fonds de modernisation des établissements de santé FRR .............. Fonds de réserve pour les retraites FSE ............... Facteurs socio-économiques FSPOEIE ...... Fonds spécial des pensions d'ouvriers des établissements industriels de l'État FSV .............. Fonds de solidarité vieillesse
 
@@ -6704,7 +6538,6 @@ LISTE DES ABRÉVIATIONS
 GHT ............. Groupements hospitaliers de territoire GVT ............. Glissement-vieillesse-technicité HAD ............. Hospitalisation à domicile HAS .............. Haute Autorité de santé HCFP ............ Haut Conseil des finances publiques HCSP ............ Haut Conseil de la santé publique IGAS ............ Inspection générale des affaires sociales IGF ............... Inspection générale des finances INSEE .......... Institut national de la statistique et des études économiques INSERM....... Institut national de la santé et de la recherche médicale IP-DMS ........ Indice de performance des durées moyennes de séjour ISA ............... Normes internationales d'audit (International Standards on Auditing) LACSS ......... Loi d’approbation des comptes de la sécurité sociale LFSS ............ Loi de financement de la sécurité sociale LPFP ............ Loi de programmation des finances publiques MCO ............ Médecine-chirurgie-obstétrique MDPH .......... Maisons départementales des personnes handicapées MICO ........... Minimum contributif MSA ............. Mutualité sociale agricole NGAP ........... Nomenclature générale des actes professionnels OCDE ........... Organisation de coopération et de développement économiques OMS ............. Organisation mondiale de la santé ONDAM....... Objectif national des dépenses d'assurance maladie OPPBTP ....... Organisme professionnel de prévention du BTP PA ................ Prime d'activité PCH .............. Prestation de compensation du handicap PIB ............... Produit intérieur brut PLACSS ....... Projet de loi d'approbation des comptes de la sécurité sociale PLFSS .......... Projet de loi de financement de la sécurité sociale PMA ............. Panier modéré (dans le contexte dentaire, souvent associé au panier sans reste à charge et panier libre) PMSI ............ Programme de médicalisation des systèmes d'information des hôpitaux PRAPS ......... Programmes régionaux d'accès à la prévention et aux soins PREPARE .... Prestation partagée d'éducation de l'enfant PUMA .......... Protection universelle maladie RAIP ............ Retraite anticipée pour incapacité permanente
 
 <!-- p. 380 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 RALFSS ....... Rapport annuel sur l’application des lois de financement de la sécurité sociale RATOCEM .. Rentes accidents du travail des ouvriers civils des établissements militaires RGCU .......... Répertoire de gestion de carrières unique RISP ............. Régime d'indemnisation des sapeurs-pompiers communaux non professionnels ROBSS ......... Régimes obligatoires de base de la sécurité sociale ROR ............. Référentiel national de l’offre des ressources en santé et médico-social RSA .............. Revenu de solidarité active RSI ............... Régime social des indépendants SAAD ........... Services d'aide et d'accompagnement à domicile SAMU .......... Service d'aide médicale urgente SASPA ......... Service de l'allocation spéciale aux personnes âgées SEFI ............. Système électronique de facturation intégrée SMIC ............ Salaire minimum interprofessionnel de croissance SMR ............. Soins médicaux de réadaptation SNI ............... Soutien national à l’investissement SNIIRAM ..... Système national d'information inter-régimes de l'assurance maladie SPEI ............. Service de prescription électronique intégré SRE .............. Service des retraites de l’État TE-TP ........... Tableaux d'équilibre / Tableau de situation patrimoniale TVA ............. Taxe sur la valeur ajoutée UE ................ Union européenne UNCAM ....... Union nationale des caisses d’assurance maladie URSSAF....... Union de recouvrement des cotisations de sécurité sociale et d'allocations familiales USLD ........... Unités de soins de longue durée VSL .............. Véhicules sanitaires légers VTC .............. Voitures de transport avec chauffeurs
 

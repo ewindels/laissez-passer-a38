@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l'État
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLF 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -170,7 +167,6 @@ e) les remboursements de créances résultant d’autres interventions financiè
 f) les versements du budget général.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DU COMPTE Participations financières de l'État Mission 9 -->
 
 2° en dépenses  :
 
@@ -199,7 +195,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -218,7 +213,6 @@ Le Commissaire aux participations de l’État, directeur général du service �
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Participations financières de l'État Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -251,7 +245,6 @@ Comme les années précédentes, la prévision de recettes est une prévision no
 Aucun reversement de produits résultant des cessions de titres, parts et droits de sociétés détenus indirectement par l’État n’est prévu pour 2020 à la date de l’élaboration du présent document.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 #### Ligne n° 03 :
 
@@ -296,7 +289,6 @@ c) 1,021 M€ seront versés depuis le programme 123 « Conditions de vie en ou
 Les recettes du compte ne font pas l’objet d’une affectation entre les deux programmes (731 et 732) qui composent la mission.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Participations financières de l'État Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -331,7 +323,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -362,7 +353,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l'État
 
@@ -380,7 +370,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -415,7 +404,6 @@ Dans ce but, l’État actionnaire poursuit plus précisément deux objectifs :
 - assurer le succès des opérations de cession de certaines de ses participations financières.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION STRATÉGIQUE Programme n° 731 17 -->
 
 Outre ces objectifs, l’APE assure un suivi renforcé des résultats et des perspectives des entreprises, de leur stratégie, et notamment de leurs opérations de croissance externe sous des aspects économiques, industriels et sociaux. Les activités correspondantes sont décrites dans le rapport annuel sur l’État actionnaire, rédigé chaque année par l’APE, en application de l’article 142 de la loi n° 2001-420 du 15 mai 2001 sur les nouvelles régulations économiques (NRE).
 
@@ -438,7 +426,6 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 ### INDICATEUR Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -471,7 +458,6 @@ Au-delà de la création de valeur et des performances financières des entrepri
 Les entreprises relevant du portefeuille de l’APE sont particulièrement incitées à œuvrer en faveur d’une plus grande féminisation des conseils d’administration et de surveillance. L’évolution du taux de féminisation des administrateurs des organes de gouvernance sera désormais présentée dans le projet annuel de performances à titre d’information.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 <!-- tableau id=p019-t173 pages=19 -->
 - **Titre** : Parité dans les conseils d’administration et de surveillance des entreprises du périmètre de l’APE (hors administrateurs salariés) :
@@ -525,7 +511,6 @@ L’augmentation des capitaux employés est liée à l’augmentation de l’end
 La prévision 2019, portant sur les comptes combinés 2019, comporte encore de nombreuses incertitudes à la date d'élaboration du PAP 2020. Il est par ailleurs difficile de fixer une cible deux années à l'avance, s'agissant d'un portefeuille très divers composé de sociétés soumises de manière très hétérogène aux conditions économiques futures.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Suivi et maîtrise de l'endettement
 
@@ -588,7 +573,6 @@ Explications de l’évolution :
 Le taux de rendement de l’actionnaire (TSR) représente l’enrichissement lié à la détention d’actions sur une période donnée : plus-value potentielle ou réalisée et perception de dividendes sur la période. En prévision, l’indicateur est traditionnellement calculé sur la base d’une hausse de cours normative comprise entre 2 % et 3 %, donnée conservatrice qui traduit, au-delà des fluctuations annuelles, le minimum qu’un investisseur peut attendre sur une longue période d’évolution des marchés actions.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 En 2018, l’appréciation de la valeur du portefeuille coté de l’État, par nature peu prévisible et dépendant de l’évolution des cours de bourse, a été très supérieure à cette norme de moyen terme. Ainsi, le portefeuille coté de l’État s’est apprécié de +10,5 % en 2018 alors que l’indice CAC 40 – indice boursier regroupant les 40 plus importantes capitalisations boursières françaises cotées à la bourse de Paris, indicateur de l’évolution économique des grandes entreprises françaises – a, pour sa part, enregistré une baisse de près de 11% (-10,95 %) sur la même période. Outre cette sur-performance du portefeuille coté de l’État, il convient d’ajouter un rendement des dividendes perçus en numéraire de 2,4 % en 2018, générant un taux de rendement total de +12,9 % (= +10,5 % + 2,4 %) pour l’année.
 
@@ -625,7 +609,6 @@ La réalisation de ce second objectif rend compte des conditions dans lesquelles
 La recherche de la meilleure valorisation possible est particulièrement importante pour les transactions les plus significatives et son analyse peut être réalisée en s’appuyant sur une analyse multicritères, notamment sur des éléments objectifs que sont la valeur d’entreprise, fixée par une commission indépendante (la Commission des participations et des transferts - CPT), et sa valeur de marché. Les conditions de cession des participations sont détaillées dans la première partie du rapport sur l’État actionnaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La recherche du meilleur coût repose sur une sélection, après une mise en concurrence transparente et objective des prestataires dont l’État souhaite s’entourer pour mener à bien une opération de cession. Cet objectif est apprécié pour les opérations sur des participations cotées et différemment selon que la cession est opérée par un placement accéléré de titres auprès d’investisseurs institutionnels (opération dite d’Accelerated Bookbuilding - ABB), qui est conduite dans un délai très bref, ou par la voie des placements plus traditionnels, auprès des investisseurs institutionnels ou de particuliers.
 
@@ -673,14 +656,12 @@ Analyse des résultats :
 L’écart entre les recettes de cessions et la valeur boursière sur les 6 mois de bourse précédant et suivant chaque opération révèle une excellente performance de l’indicateur de +123 M€ en 2018, résultante de la seule transaction de cession par l’État de titres Safran réalisée par voie de placement accéléré en octobre 2018.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Concernant l’indicateur relatif à l'écart entre les recettes de cessions et la valeur boursière des participations cédées, l’écart entre les recettes de cessions et la valeur boursière moyenne sur les 6 mois de bourse précédant et suivant chaque opération ne peut être anticipée pour 2019 et les années suivantes.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux des commissions versées par l'État à ses conseils
 
@@ -731,7 +712,6 @@ Concernant l’indicateur relatif au taux de commissions versés par l’État �
 De plus, une information portant sur les taux de commissions ne pourrait être communiquée sans porter préjudice aux intérêts patrimoniaux de l’État.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -764,7 +744,6 @@ De plus, une information portant sur les taux de commissions ne pourrait être c
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -791,7 +770,6 @@ De plus, une information portant sur les taux de commissions ne pourrait être c
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 27 -->
 
 <!-- tableau id=p027-t226 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -806,7 +784,6 @@ De plus, une information portant sur les taux de commissions ne pourrait être c
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -824,7 +801,6 @@ De plus, une information portant sur les taux de commissions ne pourrait être c
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -861,7 +837,6 @@ De plus, une information portant sur les taux de commissions ne pourrait être c
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -909,7 +884,6 @@ Certaines opérations retracées sur cette action pour 2020 sont d’ores et dé
 En 2015, l’État a souscrit au capital de la SLI à hauteur de 750 M€ afin de permettre la création de 13  000 logements intermédiaires d'ici 2020. Entre 2015 et mi-2019 (soit à la date d'élaboration du présent document), 15 libérations de capital sont intervenues à hauteur de 217,05 M€. Les prochains versements en 2020 seront réalisés en fonction des besoins de la SLI, évalués à la date de rédaction du PAP 2020 à 110 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 ### - Augmentation de capital de France Télévisions : 34 M€
 
@@ -958,7 +932,6 @@ Par ailleurs, la France a également décidé de participer :
 - à l’augmentation de capital de la Banque Internationale pour la Reconstruction et le Développement (BIRD) d’une part et de la Société Financière d’Investissement (SFI) d’autre part, pour un montant global de 545 MUSD sur cinq ans (2019-2023), soit près de 492 M€ avec une actualisation du taux de conversion dollar-euro au 29 août 2019. Il en résulte des échéances de 98,40 M€ par an (soit 51,22 M€ au titre de la BIRD et 47,18 M€ au titre de la SFI).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Globalement, le montant prévu pour 2020 au titre des banques multilatérales de développement s'élève à près de 103,8 M€.
 
@@ -992,7 +965,6 @@ Les instruments qui sont ici visés sont des valeurs mobilières au sens de l’
 L’État peut acquérir ces instruments dans le cadre d’une prise de participation dans une entité qui est sans impact sur le niveau de ses capitaux propres mais qui va traduire la naissance d’un lien durable, de nature patrimoniale et financière, avec cette entité.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 Il peut réaliser ce type d’opérations en tant qu’investisseur, mais, le plus souvent, l’opération a pour but de restructurer une entreprise, préalablement à la cession partielle ou totale du capital détenu par l’État, en lui apportant une participation d’un autre groupe public.
 
@@ -1030,7 +1002,6 @@ Afin d’accompagner la croissance et de soutenir l’ancrage français des PME 
 L’ensemble du dispositif s’inscrivant dans le cadre d’opérations patrimoniales, les libérations successives du capital auquel l’État a souscrit le 11 mai 2018 seront réalisées via le CAS « Participations financières de l’État » après abondement préalable à due concurrence en recettes en provenance du programme 144 « Environnement et prospective de la politique de défense ». A ce titre, après trois appels de fonds intervenus en 2018 pour un montant total de 10 M€, puis un quatrième appel de fonds intervenu en 2019 pour un montant de 10 M€, un nouvel appel de fonds de 10 M€ est attendu en 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 05 2,0%
 
@@ -1074,7 +1045,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 Par ailleurs, cette action retrace le versement par l’État de la taxe sur les transactions financières, qui s’élève à 0,3 % du prix d’acquisition, conformément à l’article 235 ter ZD du code général des impôts (pour toute acquisition à titre onéreux d’un titre de capital émis par une société dont le siège social est situé en France et dont la capitalisation boursière dépasse 1 Md€ selon la liste publiée annuellement au Bulletin officiel des Finances publiques).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
 ### ACTION n° 06 0,0%
 
@@ -1088,7 +1058,6 @@ Par ailleurs, cette action retrace le versement par l’État de la taxe sur les
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l'État et d'établissements publics de l'État
 
@@ -1108,7 +1077,6 @@ Par ailleurs, cette action retrace le versement par l’État de la taxe sur les
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1133,7 +1101,6 @@ Les cessions des participations permises par la loi n° 2019-486 du 22 mai 2019
 ### INDICATEUR Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1178,7 +1145,6 @@ Le volume de cessions stricto sensu prévu dans le cadre du PLF 2020 s’établi
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -1191,7 +1157,6 @@ En 2020, un volume de cessions stricto sensu de près de 11 Md€ (Ligne 01, hor
 La réalisation en 2020 de l'objectif de désendettement sera notamment liée aux conditions de marché.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1216,7 +1181,6 @@ La réalisation en 2020 de l'objectif de désendettement sera notamment liée au
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1239,7 +1203,6 @@ La réalisation en 2020 de l'objectif de désendettement sera notamment liée au
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 43 -->
 
 <!-- tableau id=p043-t226 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1252,7 +1215,6 @@ La réalisation en 2020 de l'objectif de désendettement sera notamment liée au
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1266,7 +1228,6 @@ La réalisation en 2020 de l'objectif de désendettement sera notamment liée au
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 45 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1298,7 +1259,6 @@ La réalisation en 2020 de l'objectif de désendettement sera notamment liée au
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 

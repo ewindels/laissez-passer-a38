@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 3 -->
 
 <!-- tableau id=p001-t155 pages=1 -->
 - **Titre** : Table des matières
@@ -42,19 +41,16 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 5 -->
 
 ## Les dépenses fiscales
 
 <!-- p. 5 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 7 -->
 
 En application de l'article 32 de la loi de finances pour 1980, les dépenses fiscales sont publiées chaque année dans le fascicule budgétaire des « Voies et moyens » annexé au projet de loi de finances. Ce document destiné au Parlement et à l'ensemble des citoyens indique la nature et le coût des dispositions dérogatoires en matière fiscale qui impliquent un coût pour le budget de l'Etat. Le présent fascicule recense les dépenses fiscales et comporte :  une présentation générale ;  une liste des dépenses fiscales par nature d'impôt ;  un regroupement synthétique des dépenses fiscales :
 
  par mission et programme concernés ;  par catégorie de bénéficiaires : ménages et/ou entreprises
 
 <!-- p. 6 -->
-<!-- entete-page: P.L.F. 2006 8 -->
 
 ### 1. Présentation générale
 
@@ -75,7 +71,6 @@ La notion de dépense fiscale doit être distinguée de celles de « rembourseme
 A titre d’exemple, la dépense fiscale « Prime pour l’emploi », qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’IR au regard de l’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. La PPE donne d’autre part lieu, pour la part de crédit d’impôt excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’Etat, constitue une « dépense en atténuation de recette » imputée sur les recettes fiscales brutes de l’Etat. Le coût de la dépense fiscale constitue la somme de ces deux composantes.
 
 <!-- p. 7 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 9 -->
 
 ###### La mise à jour de la liste des dépenses fiscales
 
@@ -100,7 +95,6 @@ Une mise à jour de la liste des dépenses fiscales a été opérée et a permis
 Ces mesures, qui ne figureront plus dans le fascicule à compter de l’édition correspondant au PLF 2007, sont détaillées à la fin du rapport avec le chiffrage de leurs coûts dans un souci d’information.
 
 <!-- p. 8 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 10 -->
 
 #### La présentation des dépenses fiscales
 
@@ -143,7 +137,6 @@ De plus, conformément à l'article 32 de la loi de finances pour 1980, les mesu
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 11 -->
 
 <!-- tableau id=p009-t114 pages=9-10 -->
 | Missions Programmes |
@@ -216,10 +209,8 @@ De plus, conformément à l'article 32 de la loi de finances pour 1980, les mesu
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: P.L.F 2006 12 -->
 
 <!-- p. 11 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 13 -->
 
 ###### 9. La codification des dépenses fiscales
 
@@ -758,15 +749,12 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: P.L.F. 2006 -->
 
 <!-- p. 23 -->
-<!-- entete-page: Voies et moyens II 25 -->
 
 ## Dépenses fiscales classées par nature d'impôt
 
 <!-- p. 25 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 27 -->
 
 #### Classement des dépenses fiscales par nature d'impôt
 
@@ -831,7 +819,6 @@ Dispositions communes aux mutations à titre gratuit et à titre onéreux 51
 Mutations à titre gratuit 52
 
 <!-- p. 26 -->
-<!-- entete-page: P.L.F 28 2006 -->
 
 #### Classement des dépenses fiscales par nature d'impôt
 
@@ -880,8 +867,6 @@ Taxe spéciale sur certains véhicules routiers 93
 Droit annuel de francisation et de navigation 94
 
 <!-- p. 27 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 29 -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ### Impôt sur le revenu
 
@@ -967,9 +952,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 28 -->
-<!-- entete-page: P.L.F 2006 30 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 10 01 08 Déduction des pertes en capital subies par les créateurs d'entreprises
 
@@ -1070,9 +1052,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 29 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 31 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 10 02 02 Abattement en faveur des contribuables ayant des enfants mariés à charge du fait de leur rattachement au foyer fiscal
 
@@ -1094,9 +1073,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 30 -->
-<!-- entete-page: P.L.F 2006 32 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Calcul de l'impôt
 
@@ -1179,9 +1155,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 31 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 33 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 11 01 09 Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge ou par personne rattachée au foyer fiscal, titulaires de la carte d'invalidité
 
@@ -1264,9 +1237,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 32 -->
-<!-- entete-page: P.L.F 2006 34 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 11 02 03 Réduction d'impôt pour frais de garde des enfants âgés de moins de 6 ans
 
@@ -1347,9 +1317,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 33 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 35 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 11 02 11 Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés
 
@@ -1430,9 +1397,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 34 -->
-<!-- entete-page: P.L.F 2006 36 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 11 02 16 Réduction d'impôt au titre de l'ensemble des souscriptions en numéraire au capital initial ou aux augmentations de capital de sociétés
 
@@ -1512,9 +1476,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 35 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 37 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 11 02 23 Réduction d'impôt au titre de la prestation compensatoire versée exclusivement sous forme de capital
 
@@ -1612,9 +1573,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 36 -->
-<!-- entete-page: P.L.F 2006 38 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 11 02 28 Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP)
 
@@ -1693,9 +1651,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 37 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 39 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 11 02 32 Crédit d'impôt sur certains revenus distribués de sociétés françaises ou étrangères
 
@@ -1793,9 +1748,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 38 -->
-<!-- entete-page: P.L.F 2006 40 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Traitements, salaires, pensions et rentes viagères
 
@@ -1877,9 +1829,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 39 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 41 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 12 01 10 Exonération des indemnités de stage en entreprise versées aux élèves et étudiants
 
@@ -1960,9 +1909,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 40 -->
-<!-- entete-page: P.L.F 2006 42 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 12 01 14 Exonération des majorations de retraite ou de pension des personnes ayant eu ou élevé au moins trois enfants
 
@@ -2060,9 +2006,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 41 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 43 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 12 01 23 Exonération des vacations horaires et de l'allocation de vétérance versées aux sapeurs pompiers volontaires
 
@@ -2142,9 +2085,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 42 -->
-<!-- entete-page: P.L.F 2006 44 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 12 01 27 Exonération des indemnités versées aux réservistes en période d'instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale
 
@@ -2224,9 +2164,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 43 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 45 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 12 01 31 Exonération des suppléments de rémunération versés aux salariés et mandataires sociaux au titre de l'exercice temporaire d'une activité professionnelle en France ( "primes d'impatriation" )
 
@@ -2308,9 +2245,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 44 -->
-<!-- entete-page: P.L.F 2006 46 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 12 02 02 Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin, de l'aide à la famille pour l'emploi d'une assistante maternelle agréée et de l'allocation de garde d'enfant à domicile, et, à compter du 1er janvier 2004, la prestation d'accueil du jeune enfant
 
@@ -2390,9 +2324,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 45 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 47 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 12 02 06 Exonération de la prestation de compensation servie aux personnes handicapées en application de l'article L. 245-1 du code de l'action sociale et des familles
 
@@ -2488,9 +2419,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 46 -->
-<!-- entete-page: P.L.F 2006 48 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Abattements
 
@@ -2588,9 +2516,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 47 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 49 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 12 05 06 Application du régime fiscal des plus-values de cession de valeurs mobilières aux gains issus d'actions gratuites
 
@@ -2610,9 +2535,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 48 -->
-<!-- entete-page: P.L.F 2006 50 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Revenus fonciers
 
@@ -2699,9 +2621,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 49 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 51 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 13 02 04 Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale (sous conditions de loyer et de ressources du locataire à compter du 01/01/1999) : dispositif PERISSOL
 
@@ -2778,9 +2697,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 50 -->
-<!-- entete-page: P.L.F 2006 52 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 13 02 08 Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés à compter du 3 avril 2003
 
@@ -2841,9 +2757,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 51 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 53 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Revenus de capitaux mobiliers
 
@@ -2946,9 +2859,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 52 -->
-<!-- entete-page: P.L.F 2006 54 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 14 01 06 Exonération des intérêts du livret jeune
 
@@ -3044,9 +2954,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 53 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 55 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 14 01 13 Exonération de retenue à la source pour les dividendes et autres produits distribués par les sociétés immobilières d'investissement et par les sociétés immobilières de gestion
 
@@ -3141,9 +3048,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 54 -->
-<!-- entete-page: P.L.F 2006 56 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 14 01 22 Exonération, sous certaines conditions, des revenus des parts de fonds communs de placement à risques (FCPR) et des produits distribués des sociétés de capital risque (SCR)
 
@@ -3241,9 +3145,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 55 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 57 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 14 02 03 Abattement de 50% sur certains revenus distribués de sociétés françaises ou étrangères
 
@@ -3343,9 +3244,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 56 -->
-<!-- entete-page: P.L.F 2006 58 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Plus-values des particuliers
 
@@ -3445,9 +3343,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 57 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 59 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 15 01 18 Exonération des plus-values immobilières des particuliers pour les cessions d'immeubles réalisées avant le 31 décembre 2007 à des organismes HLM ou des SEM gérant des logements sociaux
 
@@ -3546,9 +3441,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 58 -->
-<!-- entete-page: P.L.F 2006 60 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Plus-values réalisées lors de la cession de biens meubles, de droits sociaux ou gains de cession de valeurs mobilières : modalités de calcul
 
@@ -3645,9 +3537,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 59 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 61 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Gains de cessions de valeurs mobilières : Exonérations
 
@@ -3756,9 +3645,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 60 -->
-<!-- entete-page: P.L.F 2006 62 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 15 07 08 Exonération des gains de cessions de valeurs mobilières réalisés dans le cadre d'un plan d'épargne en actions
 
@@ -3798,9 +3684,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 61 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 63 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Bénéfices non commerciaux
 
@@ -3895,9 +3778,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 62 -->
-<!-- entete-page: P.L.F 2006 64 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 16 02 03 Exonération dans la limite de 1 550 € des rémunérations perçues par l'ancien chef d'entreprise individuelle pour la formation du repreneur
 
@@ -3996,9 +3876,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 63 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 65 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 16 04 05 Paiement fractionné de l'impôt correspondant aux créances acquises des contribuables qui deviennent associés d'une société
 
@@ -4019,9 +3896,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 64 -->
-<!-- entete-page: P.L.F 2006 66 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Bénéfices agricoles
 
@@ -4109,9 +3983,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 65 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 67 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Régimes spéciaux d'imposition
 
@@ -4135,9 +4006,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 66 -->
-<!-- entete-page: P.L.F 2006 68 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Bénéfices industriels et commerciaux
 
@@ -4235,9 +4103,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 69 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 18 03 05 Imputation sur le revenu global, sur agrément, des déficits industriels et commerciaux non professionnels provenant de la location d'un hôtel, d'une résidence de tourisme ou d'un village de vacances classé, situé dans les DOM, et ayant fait l'objet de travaux de rénovation ou de réhabilitation
 
@@ -4296,9 +4161,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: P.L.F 2006 70 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux
 
@@ -4365,9 +4227,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 71 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 19 02 05 Report d'imposition des plus-values d'apport réalisées par une société civile professionnelle à l'occasion d'une fusion et d'opérations assimilées, et régime spécial d'imposition des plus-values constatées lors de l'apport d'une entreprise individuelle
 
@@ -4425,8 +4284,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: P.L.F 2006 72 -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ### Impôt sur le revenu et impôt sur les sociétés
 
@@ -4529,9 +4386,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 73 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 20 02 12 Amortissement exceptionnel des véhicules fonctionnant exclusivement ou non au moyen de l'électricité, de gaz de pétrole liquéfié (GPL) ou de gaz naturel (GNV) ainsi que des batteries et des équipements spécifiques
 
@@ -4611,9 +4465,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: P.L.F 2006 74 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Dispositions diverses
 
@@ -4709,9 +4560,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 75 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 20 03 06 Option des SARL de famille pour le régime fiscal des sociétés de personnes
 
@@ -4768,9 +4616,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: P.L.F 2006 76 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -4852,9 +4697,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 77 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 21 01 07 Amortissement exceptionnel des installations de sécurité destinées à assurer la sécurité de l'entreprise ou la protection du personnel
 
@@ -4934,9 +4776,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: P.L.F 2006 78 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Dispositions diverses
 
@@ -5035,9 +4874,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 79 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 21 03 07 Exonération des dons reçus par une entreprise ayant subi un sinistre survenu à la suite d'une catastrophe naturelle ou d'un événement ayant des conséquences dommageables
 
@@ -5115,9 +4951,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: P.L.F 2006 80 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 21 03 11 Crédit d'impôt en faveur de l'apprentissage
 
@@ -5213,9 +5046,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 81 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -5264,9 +5094,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: P.L.F 2006 82 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés
 
@@ -5347,9 +5174,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 83 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Amortissements
 
@@ -5436,9 +5260,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: P.L.F 2006 84 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 23 04 05 Provision pour reconstitution des gisements de substances minérales solides
 
@@ -5519,9 +5340,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 85 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Plus-values
 
@@ -5617,9 +5435,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: P.L.F 2006 86 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 23 05 08 Report d'imposition des plus-values réalisées lors de l'échange de titres participatifs, certificats d'investissement ou certificats pétroliers contre des actions de sociétés privatisées
 
@@ -5700,9 +5515,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 87 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 23 06 03 Etalement de l'imposition de certaines subventions afférentes à des dépenses de recherche immobilisées
 
@@ -5742,9 +5554,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: P.L.F 2006 88 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Contribution représentative du droit de bail et contribution sur les revenus locatifs
 
@@ -5769,8 +5578,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 89 -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ### Impôt sur les sociétés
 
@@ -5870,9 +5677,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: P.L.F 2006 90 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 30 01 08 Exonération des droits d'adhésion perçus par les sociétés d'assurance mutuelles
 
@@ -5951,9 +5755,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 91 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Exonérations de produits
 
@@ -6045,9 +5846,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: P.L.F 2006 92 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 30 02 06 Exonérations des produits retirés par les sociétés d'investissements immobiliers cotées et provenant de la location d'immeubles et de certaines plus-values de cession, sous conditions de distribution
 
@@ -6145,9 +5943,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 93 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Provisions et amortissements
 
@@ -6234,9 +6029,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: P.L.F 2006 94 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 31 02 04 Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de parts de sociétés d'épargne forestière
 
@@ -6277,9 +6069,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 95 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Modalités particulières d'imposition
 
@@ -6359,9 +6148,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: P.L.F 2006 96 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 32 01 07 Abattement de 50 000 € puis exonération totale en matière d'impôt sur les sociétés pour les fondations reconnues d'utilité publique
 
@@ -6457,9 +6243,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 97 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 32 01 15 Taxation au taux réduit des associations conventionnées (art L 322-4-16-3 du code du travail) et des associations agréées de services aux personnes (art L 129-1 du code du travail)
 
@@ -6538,9 +6321,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: P.L.F 2006 98 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 32 01 20 Imposition au taux réduit de 16,5 % de la plus-value nette afférente à la réévaluation des immeubles et des titres de sociétés à prépondérance immobilière, réalisée du 1er janvier 2004 au 31 décembre 2007
 
@@ -6618,9 +6398,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 99 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 32 01 24 Réduction d'impôt au titre des versements faits au profit d'établissements, d'organismes sans but lucratif de recherche et de petites et moyennes entreprises innovantes
 
@@ -6661,9 +6438,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: P.L.F 2006 100 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Régimes spéciaux
 
@@ -6687,9 +6461,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 101 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Dispositions relatives à l'imposition forfaitaire annuelle
 
@@ -6750,8 +6521,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: P.L.F 2006 102 -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ### Autres impôts directs
 
@@ -6851,9 +6620,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 103 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 40 01 11 Exonération partielle des parts ou actions de sociétés objet d'un engagement collectif de conservation
 
@@ -6915,9 +6681,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: P.L.F 2006 104 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Taxe sur les salaires
 
@@ -7000,9 +6763,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 105 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 41 01 05 Exonération des rémunérations versées au personnel recruté pour les manifestations annuelles de bienfaisance exonérées de TVA
 
@@ -7097,9 +6857,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: P.L.F 2006 106 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 41 01 12 Exonération des rémunérations versées dans le cadre des contrats emploi-solidarité, emploi-consolidé, emploi-jeune et de celles versées dans le cadre des contrats d'insertion par l'activité conclus avec les personnes titulaires dans les départements d'Outre-mer du revenu minimum d'insertion
 
@@ -7179,9 +6936,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 107 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Autres
 
@@ -7224,8 +6978,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: P.L.F 2006 108 -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ### Droits d'enregistrement et de timbre
 
@@ -7268,9 +7020,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 109 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Dispositions communes aux mutations à titre gratuit et à titre onéreux
 
@@ -7294,9 +7043,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: P.L.F 2006 110 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Mutations à titre gratuit
 
@@ -7391,9 +7137,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 111 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 52 01 09 Exonération partielle des bois et forêts et des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA
 
@@ -7492,9 +7235,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: P.L.F 2006 112 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 52 01 15 Exonération totale des dons de sommes d'argent dans la limite de 30 000 € consentis au profit d'un enfant ou d'un petit enfant entre le 1er juin 2004 et le 31 décembre 2005
 
@@ -7592,9 +7332,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 113 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 52 02 03 Abattement sur les donations consenties au profit des petits-enfants
 
@@ -7676,9 +7413,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: P.L.F 2006 114 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 52 03 05 Réduction de droits pour les donations
 
@@ -7700,9 +7434,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 115 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Mutations à titre onéreux - Taxe de publicité foncière
 
@@ -7802,9 +7533,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: P.L.F 2006 116 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 53 02 05 Réduction de taux pour les mutations à titre onéreux de débits de boissons de 3e ou 4e catégorie qui se transforment en 1re ou 2e catégorie (taux de 2 %)
 
@@ -7902,9 +7630,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 117 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 53 02 10 Exonération des droits de mutation à titre onéreux sur les cessions de branche complète d'activité et réalisées entre le 16 juin 2004 et le 31 décembre 2005 pour une valeur taxable inférieure à 300 000 €
 
@@ -7927,9 +7652,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: P.L.F 2006 118 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Actes soumis à un droit fixe d'enregistrement ou à une taxe fixe de publicité foncière
 
@@ -7953,9 +7675,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 119 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Partages et opérations assimilées
 
@@ -7999,9 +7718,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: P.L.F 2006 120 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Taxe sur les conventions d'assurances
 
@@ -8040,9 +7756,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 121 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Droits dus par les sociétés
 
@@ -8119,9 +7832,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: P.L.F 2006 122 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Impôt sur les opérations de bourse
 
@@ -8143,8 +7853,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 123 -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ### Taxe sur la valeur ajoutée
 
@@ -8222,9 +7930,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: P.L.F 2006 124 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Régimes des départements d'Outre-Mer
 
@@ -8304,9 +8009,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 125 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Exonérations
 
@@ -8384,9 +8086,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: P.L.F 2006 126 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 72 01 06 Exonération des associations intermédiaires conventionnées, visées à l'article L. 322-4-16-3 du code du travail dont la gestion est désintéressée
 
@@ -8465,9 +8164,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 127 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 72 02 03 Exonération des publications des collectivités publiques et des organismes à but non lucratif
 
@@ -8558,9 +8254,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: P.L.F 2006 128 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Assiette et taux
 
@@ -8644,9 +8337,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 129 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 73 02 06 Taux de 5,5 % sur l'hébergement en campings classés
 
@@ -8726,9 +8416,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: P.L.F 2006 130 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 73 02 10 Taux de 5,5% pour les livraisons à soi-même d'opérations de construction de logements sociaux à usage locatif ou destinés à la location-accession ; pour les livraisons à soi-même de travaux d'amélioration, de transformation, d'aménagement et d'entretien de logements sociaux à usage locatif ; pour la vente de logements sociaux neufs à usage locatif ou destinés à la location-accession
 
@@ -8809,9 +8496,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 131 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 73 02 15 Taux de 5,5% pour les travaux sylvicoles et d'exploitation forestière réalisés au profit d'exploitants agricoles
 
@@ -8911,9 +8595,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: P.L.F 2006 132 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 73 03 05 Taux de 2,10 % applicable aux publications de presse
 
@@ -8954,9 +8635,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 133 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Régimes particuliers
 
@@ -9019,8 +8697,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: P.L.F 2006 134 -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ### Taxe intérieure de consommation sur les produits pétroliers
 
@@ -9108,9 +8784,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 135 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 80 01 05 Exonération du gaz naturel utilisé pour le chauffage des immeubles à usage principal d'habitation
 
@@ -9190,9 +8863,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: P.L.F 2006 136 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 80 01 09 Exonération de TIPP pour les carburéacteurs utilisés à bord des aéronefs
 
@@ -9292,9 +8962,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 137 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 80 02 06 Taux réduit de TIPP applicable aux émulsions d'eau dans du gazole utilisé sous conditions d'emploi
 
@@ -9378,9 +9045,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: P.L.F 2006 138 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### 80 04 03 Remboursement d'une fraction de TIPP sur le gazole utilisé par certains véhicules routiers
 
@@ -9421,8 +9085,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 139 -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ### Autres droits indirects
 
@@ -9447,7 +9109,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: P.L.F 2006 140 -->
 
 <!-- tableau id=p138-t139 pages=138 -->
 - **Titre** : Autres droits indirects
@@ -9458,9 +9119,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 141 -->
-<!-- entete-page: Autres droits indirects -->
-<!-- entete-page: Numéro Résultat Evaluation Evaluation de la Mesure estimé pour 2005 pour 2006 mesure pour 2004 (en M€) (en M€) (en M€) -->
 
 ###### Droit annuel de francisation et de navigation
 
@@ -9520,12 +9178,10 @@ Droit annuel de francisation et de navigation 94
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: Voies et moyens II 143 -->
 
 ## Dépenses fiscales par missions et programmes concernés
 
 <!-- p. 143 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 145 -->
 
 <!-- tableau id=p143-t140 pages=143-160 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -10035,15 +9691,12 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: P.L.F 162 2006 -->
 
 <!-- p. 161 -->
-<!-- entete-page: Voies et moyens II 163 -->
 
 ## Dépenses fiscales classées par bénéficiaires
 
 <!-- p. 163 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 165 -->
 
 <!-- tableau id=p163-t138 pages=163 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -10081,7 +9734,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: P.L.F 2006 166 -->
 
 <!-- tableau id=p164-t138 pages=164 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -10121,7 +9773,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 167 -->
 
 <!-- tableau id=p165-t138 pages=165 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -10160,7 +9811,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: P.L.F 2006 168 -->
 
 <!-- tableau id=p166-t138 pages=166 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -10196,7 +9846,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 169 -->
 
 <!-- tableau id=p167-t138 pages=167 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -10232,7 +9881,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: P.L.F 2006 170 -->
 
 <!-- tableau id=p168-t138 pages=168 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -10268,7 +9916,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 171 -->
 
 <!-- tableau id=p169-t138 pages=169 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -10308,7 +9955,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: P.L.F 2006 172 -->
 
 <!-- tableau id=p170-t138 pages=170 -->
 - **Titre** : Bénéficiaires : Entreprises, Ménages
@@ -10344,7 +9990,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 173 -->
 
 <!-- tableau id=p171-t138 pages=171 -->
 - **Titre** : Bénéficiaires : Entreprises,Ménages
@@ -10366,7 +10011,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: P.L.F 2006 174 -->
 
 <!-- tableau id=p172-t138 pages=172 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -10405,7 +10049,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 175 -->
 
 <!-- tableau id=p173-t140 pages=173 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -10480,7 +10123,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 176 -->
 
 ### Bénéficiaires : Ménages
 
@@ -10519,7 +10161,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 177 -->
 
 <!-- tableau id=p175-t138 pages=175 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -10559,7 +10200,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: P.L.F 2006 178 -->
 
 <!-- tableau id=p176-t138 pages=176 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -10597,7 +10237,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 179 -->
 
 <!-- tableau id=p177-t138 pages=177 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -10636,7 +10275,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: P.L.F 2006 180 -->
 
 <!-- tableau id=p178-t138 pages=178 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -10657,12 +10295,10 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: Voies et moyens II 181 -->
 
 ## Mesures constituant des modalités particulières de calcul de l’impôt
 
 <!-- p. 181 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 183 -->
 
 <!-- tableau id=p181-t138 pages=181 -->
 - **Titre** : Mesures constituant des modalités particulières de calcul de l'impôt
@@ -10690,7 +10326,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: P.L.F 184 2006 -->
 
 <!-- tableau id=p182-t138 pages=182 -->
 - **Titre** : Mesures constituant des modalités particulières de calcul de l'impôt
@@ -10715,7 +10350,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: P.L.F 2006 Voies et Moyens II 185 -->
 
 <!-- tableau id=p183-t138 pages=183 -->
 - **Titre** : Mesures constituant des modalités particulières de calcul de l'impôt
@@ -10742,7 +10376,6 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: P.L.F 186 2006 -->
 
 <!-- tableau id=p184-t138 pages=184 -->
 - **Titre** : Mesures constituant des modalités particulières de calcul de l'impôt
@@ -10757,12 +10390,10 @@ Droit annuel de francisation et de navigation 94
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 187 -->
 
 # Les résultats du contrôle fiscal
 
 <!-- p. 186 -->
-<!-- entete-page: P.L.F. 2006 188 -->
 
 # Les résultats du contrôle fiscal
 
@@ -10777,7 +10408,6 @@ L'article 66 de la loi de finances pour 1976 prévoit que les résultats du cont
 - des procédures d’opposition à fonction.
 
 <!-- p. 187 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 189 -->
 
 ### I. Résultats des opérations de contrôle.
 
@@ -10841,7 +10471,6 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 (1) Les chiffres indiqués sont nets pour l'impôt sur les sociétés et l'impôt sur le revenu des réductions de déficits. (2) Contrôle sur pièces de TVA immobilière et prélèvement sur les profits immobiliers.
 
 <!-- p. 188 -->
-<!-- entete-page: P.L.F. 2006 190 -->
 
 Le contrôle fiscal continue de progresser dans l'orientation de qualité définie par le contrat de performance de la direction générale des impôts. Les finalités de la politique du contrôle fiscal sont bien intégrées : la finalité dissuasive, pour couvrir de manière proportionnée aux enjeux les différentes catégories de contribuables, la finalité budgétaire, pour collecter au profit du budget de l'Etat et des collectivités locales les impôts et taxes éludés, et la finalité répressive, pour sanctionner sévèrement les comportements les plus frauduleux.
 
@@ -10882,7 +10511,6 @@ La DGI s'est engagée dans son contrat de performance à accroître la proportio
 L’action de plus en plus marquée de la DGI sur le terrain des circuits frauduleux se traduit également par une hausse continue sur plusieurs années du taux de sanctions fiscales après contrôle (ratio pénalités/droits rappelés). Ce taux, qui était de 31 % en 1996, atteint 43 % en 2004.
 
 <!-- p. 189 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 191 -->
 
 - Un maintien de l’orientation vers les enjeux budgétaires les plus importants
 
@@ -10942,7 +10570,6 @@ La part des directions nationales, qui contrôlent les grandes entreprises et le
 (2) Il s’agit du total tous impôts confondus, y compris les impositions directes locales, les droits d’enregistrement et les autres impôts.
 
 <!-- p. 190 -->
-<!-- entete-page: P.L.F. 2006 192 3. Le contrôle sur pièces -->
 
 Comme pour le contrôle fiscal externe, le contrôle sur pièces poursuit une politique de sélectivité accrue des dossiers à contrôler. L'objectif n'est pas nécessairement de réaliser plus de rappels, mais plutôt de mieux détecter les dossiers présentant des enjeux importants. Cette tendance se retrouve pour tous les grands impôts.
 
@@ -10963,7 +10590,6 @@ Les droits rappelés en matière immobilière ont progressé de près de 6 %.
 Confirmant la tendance régulièrement observée, le contrôle des patrimoines à l'origine de près des trois quart du nombre des rappels, représente 85 % du montant des droits. Ces résultats proviennent pour une large part de la relance effectuée pour faire déposer les déclarations de succession.
 
 <!-- p. 191 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 193 -->
 
 ###### 4. Résultats du contrôle fiscal par compétence territoriale des services fiscaux
 
@@ -11038,7 +10664,6 @@ Le contrôle fiscal externe est organisé depuis 2000 par interrégions, dans le
 (1) Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
 <!-- p. 192 -->
-<!-- entete-page: P.L.F. 2006 194 -->
 
 <!-- tableau id=p192-t134 pages=192 -->
 - **Titre** : 5. Résultats du contrôle fiscal par compétence départementale des services fiscaux (départements de plus de 1 million d'habitants)
@@ -11066,7 +10691,6 @@ Le contrôle fiscal externe est organisé depuis 2000 par interrégions, dans le
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 195 -->
 
 ### II. Recouvrement des impositions de contrôle fiscal sur place.
 
@@ -11090,7 +10714,8 @@ Deux années après la prise en charge des créances de contrôle fiscal, le niv
 [^1]: 1 DGCP : impôt sur le revenu et impôt sur les sociétés ( jusqu’au 30/09/2004) DGI : TVA et autres impôts (droits d’enregistrement, ISF, …), ainsi que l’IS (à compter du 01/11/2004) et la TS depuis le 01/01/2004 2 Suite à la constitution de l’interlocuteur fiscal unique pour toutes les entreprises en 2004, les impôts recouvrés par la DGCP pris en charge à la Direction des Grandes Entreprises sont désormais inclus dans ces montants, contrairement aux années précédentes.
 
 <!-- p. 194 -->
-<!-- entete-page: P.L.F. 2006 B. Impôts directs dont le recouvrement incombe à la Direction générale de la comptabilité publique 196 -->
+
+##### B. Impôts directs dont le recouvrement incombe à la Direction générale de la comptabilité publique
 
 <!-- tableau id=p194-t145 pages=194 -->
 - **Titre** : Ensemble des émissions effectuées au cours des années antérieures (2000-2002) Evolution 2003-2004.
@@ -11123,7 +10748,6 @@ Au cours de l'année 2004, le taux de recouvrement brut sur les émissions des a
 - de 5,20 points globalement (72,36 % contre 67,16 %).
 
 <!-- p. 195 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 197 -->
 
 Le taux de recouvrement net des suspensions légales de poursuite, sur les mêmes émissions, a augmenté par rapport à 2003 :
 
@@ -11162,7 +10786,6 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 - pour l'impôt sur les sociétés 17 % des cotes, en montant, restent à recouvrer ce qui représente 15 % du nombre des émissions.
 
 <!-- p. 196 -->
-<!-- entete-page: P.L.F. 2006 198 -->
 
 ###### Les émissions effectuées au cours des années 2003 et 2004.
 
@@ -11192,7 +10815,6 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 Le taux brut, apprécié au 31/12/N+1, a globalement augmenté de 32,26 points par rapport au 31/12/N : + 25,71 points pour l’impôt sur le revenu et + 37,27 points pour l’impôt sur les sociétés. Le taux de recouvrement effectif a globalement augmenté de 14,92 points entre le 31/12/N et le 31/12/N+1 : + 12,86 points pour l’impôt sur le revenu et + 16,58 points pour l’impôt sur les sociétés. Le taux net des suspensions légales de poursuite, apprécié au 31/12/N+1, a globalement augmenté de 49,55 points par rapport au 31/12/N : + 41,29 points pour l’impôt sur le revenu et + 55,51 points pour l’impôt sur les sociétés. La proportion du montant des suspensions légales de poursuites représente près de 31 % des prises en charge globales, soit environ 33 % des émissions d’impôt sur le revenu et environ 30 % des émissions d’impôt sur les sociétés. Ceci explique le niveau élevé des taux de recouvrement nets.
 
 <!-- p. 197 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 199 -->
 
 <!-- tableau id=p197-t094 pages=197 -->
 - **Titre** : Les émissions de 2004
@@ -11222,7 +10844,6 @@ Le taux brut, apprécié au 31/12/N+1, a globalement augmenté de 32,26 points p
 Les prises en charge d’impôt sur le revenu, en 2004, ont progressé par rapport à celles de 2003 : 1 457 M€ contre 1 322 M€, soit une hausse de 10 % environ. Les taux de recouvrement ont diminué pour l’impôt sur le revenu : - 1,13 point pour le taux brut,       - 3,75   point pour le taux de recouvrement effectif et - 2,26 points pour le taux net des suspensions légales de poursuites. Pour ce qui concerne l’impôt société, les taux de recouvrement ont augmenté : + 7,5 points pour le taux brut, + 4,36 points pour le taux de recouvrement effectif et + 19 points pour le taux net des suspensions légales de poursuites.
 
 <!-- p. 198 -->
-<!-- entete-page: P.L.F. 2006 200 -->
 
 ANNEXE I
 
@@ -11260,7 +10881,6 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 201 -->
 
 ANNEXE II
 
@@ -11290,7 +10910,8 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: P.L.F. 2006 C. Impôts dont le recouvrement est assuré par la Direction générale des impôts 202 -->
+
+##### C. Impôts dont le recouvrement est assuré par la Direction générale des impôts
 
 ###### Recouvrement selon l'année de mise en recouvrement des rappels de taxes sur le chiffre d'affaires faisant suite à des vérifications (droits simples et pénalités).
 
@@ -11313,7 +10934,6 @@ Les créances concernées sont globales (brutes), contrairement à celles prése
 A la fin 2004, les sommes prises en charge au cours de cette même année sont recouvrées à hauteur d’environ 27 %. Par ailleurs, 40,24 % des rappels de 2003 sont recouvrés au 31 décembre 2003. Quant aux créances plus anciennes, elles sont, au 31 décembre 2003, recouvrées à concurrence de 41,68 % pour les prises en charge de 2001 et 41,88 % pour celles de 2002.
 
 <!-- p. 201 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 203 -->
 
 ### III. Poursuites pénales pour fraude fiscale.
 
@@ -11356,7 +10976,6 @@ La commission des infractions fiscales a examiné, au cours de l'année 2004, 10
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: P.L.F. 2006 B. Décisions de justice rendues depuis 1998 204 -->
 
 <!-- tableau id=p202-t107 pages=202 -->
 - **Titre** : La répartition des décisions de justice est présentée dans le tableau ci-dessous :
@@ -11378,7 +10997,6 @@ La commission des infractions fiscales a examiné, au cours de l'année 2004, 10
 (1) Peines complémentaires, rendues par application de l'article 1750 du code général des impôts.
 
 <!-- p. 203 -->
-<!-- entete-page: P.L.F. 2006 Voies et Moyens II 205 -->
 
 ### IV. Plaintes pour escroquerie fiscale.
 
@@ -11423,7 +11041,6 @@ La commission des infractions fiscales a examiné, au cours de l'année 2004, 10
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: P.L.F. 2006 206 -->
 
 ### V. Procédures d’opposition à fonction (1).
 

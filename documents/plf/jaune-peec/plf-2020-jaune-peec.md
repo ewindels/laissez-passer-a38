@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -80,7 +79,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 7 -->
 
 # I. ORGANISATION D’ACTION LOGEMENT
 
@@ -113,7 +111,6 @@ La présence de l’État auprès de l’UESL est renforcée par la nomination d
 Depuis le 31 décembre 2016 et en application de l’ordonnance n° 2016-1408 du 20 octobre 2016 relatif à la réorganisation de la collecte de la PEEC qui prévoit la réforme d’Action Logement, les CIL et l’UESL ont été dissous et remplacés par un nouveau groupe Action Logement.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 Association pour l’accès aux garanties locatives (APAGL)
 
@@ -148,7 +145,6 @@ L’agence est par ailleurs chargée de la gestion des suites des contrôles, qu
 Enfin, l’ANCOLS a pour compétence d’assurer la production de données statistiques et financières concernant la PEEC. Dans son rapport relatif à l’exercice 2017, qui constituait le premier exercice d’existence du nouveau groupe Action Logement, l’ANCOLS a relevé la non-exhaustivité des données collectées auprès des entités du groupe, notamment concernant le respect du principe de non-discrimination, liée au changement des systèmes d’informations qui a eu pour conséquence une rupture dans le suivi régulier de certaines données opérationnelles.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 9 -->
 
 ### e. Mesures de regroupement et de simplification des organismes collecteurs de la PEEC jusqu’en 2016
 
@@ -181,7 +177,6 @@ Réduction des coûts de fonctionnement du réseau
 La réforme instaurée par la loi du 25 mars 2009 (dite MOLLE) poursuivait l’objectif de dégager des économies de gestion substantielles, de l’ordre de 100 M€ dès 2011. Dans le prolongement du protocole national interprofessionnel des partenaires sociaux signé le 17 septembre 2008, l’UESL a fixé en novembre 2010 un objectif de réduction des coûts de gestion des organismes collecteurs de l’ordre de 10 %. Pour assurer le suivi des coûts de gestion du réseau, quatre indicateurs ont été mis en place par l’Agence nationale de la participation des employeurs à l’effort de construction, dont un sur le coût opérationnel, indicateur qui permet d’apprécier le coût réel global de fonctionnement des collecteurs, sans prise en compte des éléments exceptionnels et financiers (indicateurs différents de ceux utilisés par l’UESL, cf. supra).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 Cette démarche a produit des résultats limités :
 
@@ -210,7 +205,6 @@ L’ordonnance n° 2016-1408 du 20 octobre 2016 relative à la réorganisation d
 - d’un « pôle service » dit « Action Logement Services » (ALS) qui assure la collecte et la distribution des aides et services aux entreprises. Des délégations régionales sont rattachées à ce pôle afin d’assurer la présence d’Action Logement dans les territoires. ALS interviendra de façon équitable et non discriminatoire aussi bien auprès des offices publics de l’habitat (OPH) que des entreprises sociales de l’habitat (ESH), contrôlées ou non par Action Logement. Action Logement Services est réputée agréée en tant que société de financement ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 11 -->
 
 - d’un « pôle immobilier » dit « Action Logement Immobilier » (ALI) qui détient l’ensemble des participations dans des sociétés immobilières (notamment ESH). Cette entité est chargée de veiller à la mise en œuvre par ses filiales immobilières de la politique immobilière définie par ALG, tout en respectant l’ancrage local et l’autonomie de gestion de celles-ci ;
 
@@ -239,7 +233,6 @@ Enfin, l’ordonnance prévoit diverses mesures permettant le passage de l’org
 Outre une meilleure connaissance et un meilleur contrôle des aides distribuées, cette réforme devrait améliorer l’équité de l’emploi des ressources, en particulier afin de rendre les salariés des PME davantage bénéficiaires des aides. Elle doit également permettre de réduire les frais de fonctionnement et de dégager des marges de manœuvre, par une rationalisation des moyens et par l’économie d’échelle que représente la fusion de 20 entités.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 Plusieurs textes réglementaires sont nécessaires en application de l’ordonnance portant la réforme d’Action Logement :
 
@@ -256,7 +249,6 @@ Plusieurs textes réglementaires sont nécessaires en application de l’ordonna
 Le règlement comptable n° 2017-02 du 5 juillet 2017 relatif aux comptes annuels et consolidés du groupe Action Logement a été élaboré par l’autorité des normes comptables (ANC) : il définit les règles comptables applicables aux entités du groupe Action Logement, notamment la manière de consolider les comptes de ce nouvel ensemble
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 13 -->
 
 # II. RESSOURCES ET EMPLOIS D’ACTION LOGEMENT
 
@@ -283,7 +275,6 @@ Afin d’atteindre cet objectif, l’État et Action Logement s’engagent à re
 La réduction significative et durable des frais de fonctionnement du réseau étant un des objectifs importants de la réforme d’Action Logement, cette nouvelle convention quinquennale fixe en outre un objectif de réduction de 10 % des frais de fonctionnement en euros constants sur la durée de la convention
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 La convention du 16 janvier 2018 précise les enveloppes minimales et maximales pour chaque catégorie d’emploi :
 
@@ -339,7 +330,6 @@ La convention du 16 janvier 2018 précise les enveloppes minimales et maximales 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 15 -->
 
 ## 2. Le plan d’investissement volontaire 2019-2022 du 25 avril 2019
 
@@ -398,7 +388,6 @@ Une contribution exceptionnelle au Fonds national des aides à la pierre (FNAP),
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 Le financement du Plan d’investissement volontaire (PIV) est réalisé sur la période 2019-2022 par Action Logement Services, à partir de trois instruments :
 
@@ -411,7 +400,6 @@ Le financement du Plan d’investissement volontaire (PIV) est réalisé sur la 
 Enfin, la distribution de nouvelles aides dans le cadre du PIV induisant des coûts complémentaires estimés à 287 M€ sur la période 2019-2022, le montant cumulé des charges nécessaires au fonctionnement et à l’amortissement des investissements sur la période 2018-2022 est porté de 1552 M€ à 1830 M€. Le montant 2022 est porté à 340 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 17 -->
 
 Ce financement a nécessité une actualisation du tableau emploi – ressources de la convention quinquennale 2018-2022 :
 
@@ -486,7 +474,6 @@ Ce financement a nécessité une actualisation du tableau emploi – ressources 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 ## 3. Exécution 2018
 
@@ -516,7 +503,6 @@ Pour le premier exercice d’exécution, les ressources s’élèvent à 2 805 M
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 19 -->
 
 S’agissant des emplois, le total des emplois s’élève à 2 648,5 M€, un montant en diminution de 22 % (soit -743, 5M€) par rapport à 2017, la convention quinquennale 2018-2022 prévoyant une réduction des engagements en faveur des personnes morales et des personnes physiques, et une baisse du financement des politiques publiques :
 
@@ -548,7 +534,6 @@ Source Action Logement (bilan 2018) – valeurs en décaissement
 - Les aides en faveur des personnes physiques s’élèvent à 655,3 M€ et atteignent 81 % de l’objectif de la convention quinquennale. Les résultats traduisent une certaine instabilité des dispositifs concernés : les retards pris dans le déploiement des dispositifs Louer pour l’Emploi et le programme de rénovation énergétique du parc privé ont conduit à un report de 30 M€ en 2019. Le recul des dispositifs de prêts Accession et Travaux (-41 % par rapport à 2017) conduit le groupe à envisager leur réforme.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 <!-- tableau id=p020-t114 pages=20 -->
 | Emplois PEEC Personnes physiques (M€) | 2018 › Objectif | 2018 › Réalisé | Atteinte de l’objectif | Écart 2017 (%) |
@@ -599,7 +584,6 @@ De 2008 à 2015, le résultat net des collecteurs est demeuré toujours positif,
 En 2016, le résultat net comptable des collecteurs atteint 31,6 M€. En 2017, le résultat net d’Action Logement Services s’élève à 248,1 M€. Les fonds PEEC, PEAEC et PSEEC ont respectivement des résultats bénéficiaires de 256,0 M€, 23,3 M€ et 17,1 M€. Le fonds de fonctionnement a quant à lui un résultat nul fin 2017, les ressources de ce dernier étant issues de prélèvements effectués sur les quatre autres fonds destinés à couvrir ses emplois. Le résultat du fonds de garantie est l’unique fonds déficitaire à hauteur de 48,3 millions d’euros : celui-ci est structurellement déficitaire car il ne dispose pas de ressources.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 21 -->
 
 En 2018, le résultat d’Action Logement Services s’élève à 438 M€. Les fonds PEEC, et PEAEC ont respectivement des résultats bénéficiaires de 554 M€ et 7M€. Les fonds de garantie et fonds PSEEC ont respectivement des résultats déficitaires de 30 M€ et 93 M€.
 
@@ -624,7 +608,6 @@ En 2018, la trésorerie de l’ensemble des fonds s’élève à 4,01 Md€, don
 3 1,7 Md€ de trésorerie en 2015, composé de 1,2 M€ de trésorerie pour l’ensemble des CIL et 0,5 M€ pour l’UESL.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 # III. CONTRIBUTION DE LA PEEC AU FINANCEMENT DES POLITIQUES NATIONALES
 
@@ -649,7 +632,6 @@ Depuis 2009, en application de la loi du 25 mars 2009 de mobilisation pour le lo
 A partir de 2009, le montant des contributions financières d’Action Logement à l’ANRU s’est accru sensiblement par rapport à la période pré-réforme, avec une contribution totale sur le triennal 2009-2011 de 2 310 M€ soit 770 M€ par an.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 23 -->
 
 Les interventions d’Action Logement au titre de la rénovation urbaine sont reprises dans le schéma d’emploi arrêté en mars 2012 à l’exception de celle relative au financement d’opérations de démolition de copropriétés dégradées en plan de sauvegarde hors ANRU ; ainsi 810 M€ ont été versés à l’ANRU en 2012.
 
@@ -678,7 +660,6 @@ Une convention a été signée le 1er octobre 2009 et reconduite en 2012 entre l
 Le préambule de cette convention rappelle que l’État accorde aux associés collecteurs d’Action Logement un contingent de réservation de 10 % des logements locatifs sociaux reconstruits ou réhabilités dans le cadre du PNRU pris sur le contingent préfectoral (soit 40 % des 25 % des logements réservés au préfet, hors les 5 % prévus au bénéfice des agents civils et militaires de l’État, tels que mentionnés à l’article R. 441-2-5 du code de la construction et de l’habitation).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 La circulaire du 23 octobre 2009, complétée par la circulaire du 20 janvier 2012 relative à la mobilisation des attributions des associés collecteurs de l'UESL en faveur du DALO et aux contreparties de la participation d'Action Logement au budget de l'ANRU, prévoit notamment que la rétrocession doit faire l’objet d’une convention entre le préfet et le ou les associés collecteurs. Pour ce faire, un modèle-type de convention établi en lien avec l’UESL est proposé aux services déconcentrés.
 
@@ -705,7 +686,6 @@ En outre, conformément à ce plan d’actions, l’AFL a engagé en 2018 la ces
 Enfin, le financement des nouvelles opérations de l’AFL repose sur les prêts de l’UESL (ALS désormais), la trésorerie disponible consolidée de l’AFL, y compris les produits de cession de logements RU, des crédits bancaires et des prêts locatifs intermédiaires (PLI) sur fonds d’épargne dans des conditions d’accès de droit commun.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 25 -->
 
 Le plan de financement des investissements au titre du « programme du milliard » a fait l’objet d’une révision. Le schéma initial pour ces investissements était de 400 M€ de prêt UESL, 400 M€ de prêt PLI et 200 M€ d’emprunts bancaires. Toutefois, à l’été 2014, la CDC a considéré que les conditions de l’emprunt PLI n’étaient pas toutes réunies, notamment du fait des incertitudes sur le calendrier de cessions servant à constituer des fonds propres pour le financement de nouvelles opérations de ce programme. La CDC a finalement décidé de concentrer les financements PLI4 uniquement sur des opérations dites « équilibrées », soit un montant de 276 M€ au lieu des 400 M€ prévus initialement. Afin de respecter l’engagement d’investissement de 1 Md€, il a été décidé que l’UESL mobiliserait un prêt complémentaire consenti à l’AFL de 124 M€ auprès de la CDC, garanti par l’État5.
 
@@ -730,7 +710,6 @@ La réforme des emplois de la PEEC de 2009 incluait, en ce qui concerne la réha
 4 Ouverts à l’AFL par le décret n° 2015-16 du 8 janvier 2015 5 La garantie de l’État pour cet emprunt complémentaire est prévue par l’article 112 de la LFR pour 2014.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2020 -->
 
 - des prêts ou subventions en faveur du traitement de logements indignes avec une enveloppe annuelle augmentant progressivement jusqu’à 100 M€ environ en 2011 avaient été instaurés. Ces aides étaient accordées à des opérateurs liés à Action Logement et sous conditions de conventionnement des logements et de destination, principalement, au logement de salariés. Compte tenu des difficultés à mettre en œuvre cet emploi spécifiquement dédié au logement indigne, à compter de 2012, ces aides sont désormais finançables sur l’enveloppe « de droit commun » affectée aux prêts locatifs sociaux. Par ailleurs, à partir de 2013, Action Logement oriente les prêts aux travaux sur les logements sociaux sur le financement d’opérations de restructuration lourde, permettant notamment une mise aux normes actuelles des logements.
 

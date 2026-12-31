@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBABAN91.doc 30/09/05 10:29 -->
 
 # Projet de loi de finances
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 <!-- tableau id=p005-t150 pages=5 -->
 - **Titre** : Tableau d’équilibre
@@ -134,14 +132,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Résultat d’exploitation et dotation aux amortissements
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 # Récapitulations des évaluations des recettes
 
 7
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 ### Évaluation des recettes
 
@@ -195,7 +191,6 @@ S'agissant du BODACC, les prévisions de recettes restent stables, les tarifs é
 8 comme la publication des comptes trimestriels des sociétés cotées. C’est pourquoi, les prévisions de recettes restent stables à 20 millions d’euros.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 La baisse des prévisions d'abonnement résulte de la concurrence de la diffusion gratuite sur site Internet.
 
@@ -237,7 +232,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 9
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 <!-- tableau id=p010-t097 pages=10 -->
 - **Titre** : Tableau des estimations de recettes 2005 et 2006 des annonces officielles
@@ -268,14 +262,12 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 10
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 11
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 <!-- tableau id=p012-t153 pages=12 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -300,7 +292,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 12
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 ### Récapitulation des crédits par programme et action
 
@@ -317,7 +308,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 <!-- tableau id=p015-t181 pages=15 -->
 - **Titre** : Section des opérations en capital
@@ -332,7 +322,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 ### Présentation des crédits selon la nomenclature comptable
 
@@ -356,7 +345,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
 <!-- tableau id=p017-t192 pages=17 -->
 - **Titre** : Section des opérations en capital
@@ -373,14 +361,12 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 # Programme 621 :
 
 # Journaux officiels
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -409,7 +395,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 #### Présentation des crédits, par action et compte,
 
@@ -441,7 +426,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p022-t134 pages=22 -->
 - **Titre** : Action n° 02 : Diffusion des données
@@ -469,7 +453,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p023-t134 pages=23 -->
 - **Titre** : Action n° 03 : Soutien technique, administratif et commercial
@@ -500,7 +483,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 #### Présentation des crédits selon la nomenclature comptable
 
@@ -523,7 +505,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p025-t182 pages=25 -->
 - **Titre** : Section des opérations en capital
@@ -537,7 +518,6 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -561,7 +541,6 @@ Action n°02 (35,40%)
 Action n°03 (27,97%)
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ### Présentation du programme
 
@@ -596,7 +575,6 @@ Le découpage du programme s'appuie sur les métiers exercés en distinguant les
 Les activités de soutien à la production sont regroupées dans une troisième action.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ### Présentation des actions
 
@@ -643,7 +621,6 @@ l’intelligibilité de la loi comme objectif de valeur constitutionnelle. Elle 
 Une étape essentielle a été franchie  le 2 juin 2004, avec la réforme de la diffusion du Journal officiel Lois et décrets, dont la version électronique authentifiée fait foi au même titre que l’édition papier dont le contenu a par ailleurs été limité aux textes les plus importants, ce qui permet aussi une réduction des coûts d'impression.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 L’année 2005 a été marquée par la dématérialisation de la diffusion du BALO, dont la version électronique disponible sur le site journal-officiel.gouv.fr, fait foi depuis le 1er juillet, ce qui a permis l’arrêt de l’impression de ce bulletin dont la diffusion papier avait considérablement décru.
 
@@ -685,7 +662,6 @@ Cet objectif vise à mesurer la performance de la DJO en phase de production amo
 - Cet indicateur d'efficacité socio économique est significatif des efforts déployés pour favoriser la prise en charge de données sans ressaisie par la DJO (ou la SACI JO). Le développement de cette modalité est gage de gains de temps et d'économie globale de moyens en évitant des erreurs de saisie par des personnels n'ayant pas nécessairement connaissance de la matière technique qu'ils exploitent.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 - Mode de calcul : par catégorie de produits, numérateur = nombre total de pages pré-saisies, dénominateur = nombre de pages publiées.
 
@@ -738,7 +714,6 @@ Il s'agit de mesurer la pertinence des supports choisis au travers de l'audience
 Il s'agit également d'offrir l'éventail le plus large de support aux citoyens et donc de faciliter ou permettre à tous l'accès à l'information juridique et légale même en sachant que la diffusion papier sera de plus en plus concurrencée par l'Internet.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 S'agissant de la pertinence et de la qualité des outils de diffusion dématérialisée, deux indicateurs sont proposés :
 
@@ -787,7 +762,6 @@ S'agissant de la pertinence et de la qualité des outils de diffusion dématéri
 - Mode de calcul : sondage effectué auprès d’un échantillon de population compris entre 200 et 1000 prospects (% de visiteurs accordant une note de satisfaction comprise entre 8 et 10 pour le site JO).
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p032-t097 pages=32 -->
 - **Titre** : Indicateur n° 3 : nombre de publications diffusées
@@ -847,7 +821,6 @@ S'agissant de la pertinence et de la qualité des outils de diffusion dématéri
 - Mode de calcul : ensemble des coûts de fabrication, d’expédition et de distribution pour la période (en euros).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ###### Objectif n° 3 (du point de vue du contribuable) : Assurer à moindre coût le soutien.
 
@@ -868,7 +841,6 @@ Les premières conclusions d’un audit en cours seront formulées en fin d’an
 - Mode de calcul : ensemble des coûts des services transverses et des frais généraux non imputables à une des deux actions de production diffusion.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ## Projet annuel de performances :
 
@@ -912,7 +884,6 @@ A fin 2005 les effectifs réalisés prévus à la Direction des Journaux officie
 A fin 2006 (cf. tableau ci-dessus) il est prévu un effectif réalisé de 574, soit une baisse nette de 16 ETPT. Cette hypothèse intègre le départ total de 20 ETPT.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ##### HYPOTHÈSE D’ENTRÉE
 
@@ -946,7 +917,6 @@ En 2006 les crédits de personnel hors titulaires connaîtront une augmentation 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p036-t103 pages=36 -->
 - **Titre** : PERSONNEL NON FONCTIONNAIRE
@@ -1000,7 +970,6 @@ En 2006 les crédits de personnel hors titulaires connaîtront une augmentation 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p037-t108 pages=37 -->
 - **Titre** : C/ PERSONNELS D'EXECUTION
@@ -1065,7 +1034,6 @@ Un montant de 20 400 € a été reconduit en 2006. Il se répartit comme suit :
 -Aide aux mères : 9 600€
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 4/ Caisse des pensions
 
@@ -1112,7 +1080,6 @@ Le montant de 137 600 € correspond à 0,45% de la masse salariale.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 Achats : 47 646 000 € 6041000 "sous-traitance travaux impression" : marchés Corlet, Lafontaine et PLB L’internalisation prévue du traitement prépresse du BALO à la DJO doit permettre une économie évaluée à 0,9 M€ Enregistrement des dépenses de la SACIJO sur ce paragraphe à hauteur de 41,29 M€ soit une économie de 5,85 M€ sur le réel 2004 Comptabilisation des reversements effectués aux greffes en dépenses et non en réduction de recettes : montant estimés à 2M€
 
@@ -1167,7 +1134,6 @@ Autres services extérieurs : 4 069 740 € 6228100 "collaborations diverses" : 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p040-t108 pages=40 -->
 - **Titre** : 6282100 "travaux à façon" : Reconduction des prévisions 2005 . Ces dépenses concernent la base INCA
@@ -1223,7 +1189,6 @@ L’enjeu du projet consiste à fournir une application performante, moderne et 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1269,7 +1234,6 @@ Premiers effets du plan de réduction de la gâche papier Suppression de l'édit
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 6022300"fournitures d'atelier" L'impact des rénovations entreprises devraient se faire sentir malgré une augmentation du parc de machines d'impression. Avec le démarrage de la presse numérique et la baisse de production de 3%, on peut estimer la diminution des fournitures d'atelier à 2,7%
 
@@ -1318,7 +1282,6 @@ Une étude visant à rationaliser le système d’air comprimé est lancée et u
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 60170C "achats de marchandises revendues en l'état" Stabilité pour les documents du Sénat Diminution des documents de l'Assemblée nationale": - 10 000€  et de ceux de l'OPOCE : -120 000€ Augmentation des ouvrages vendus en librairie (Imprimerie nationale, Documentation française et autres). La DJO souhaite élargir cette diffusion à de nouvelles institutions et des conventions sont en cours de signature dont la Réunion des musées nationaux.
 
@@ -1366,7 +1329,6 @@ Autres services extérieurs = 18 218 000 € 6228100 "collaborations diverses" :
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ###### 6231000"publicité ", 6233000 "foires et expositions", 6242100"affranchissements journaux", 6242200 "collecte du courrier"
 
@@ -1405,7 +1367,6 @@ Autres charges de gestion courante = 62 500 € 6516000 "redevances pour concess
 Charges locatives : elles concernant les locaux de la rue Finlay et restent stables à 82 000€
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ##### DÉPENSES D’INFORMATIQUE
 
@@ -1455,7 +1416,6 @@ LFI 2005 1,25 0,75 Proposition 2006 : 0,50 0,50 dont : décisions antérieures d
 économies moyens nouveaux 0,50 0,50 0,50 0,50
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p046-t078 pages=46 -->
 |  | Dépenses d’immobilier liées à la diffusion | Titre 5 |
@@ -1509,7 +1469,6 @@ AE CP
 6022600 "fournitures pour le parc automobile" : dépense stable à 13 000€ (parc de 10 véhicules)
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 6022800 "autres fournitures consommables" :dépense stable à 37 000 € se décomposant en 7 000€ pour le papier toilette, 3 000€ pour la vaisselle jetable, 25 000 pour les essuie mains; 2 000€ pour diverses fournitures.
 
@@ -1562,7 +1521,6 @@ AE CP
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ###### 61155Y "travaux entretien et réparations sur biens mobiliers"
 
@@ -1622,7 +1580,6 @@ pour 90 000€) + sous-traitance d’une partie de gardiennage (loge Desaix pour
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ###### 6248000"divers transports"
 
@@ -1677,7 +1634,6 @@ Déclaration annuelle des salaires 2004 : 30 332 880 € x prévision augmentati
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ###### Autres dépenses
 
@@ -1726,7 +1682,6 @@ Blanchissage : 1 000€
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p051-t134 pages=51 -->
 - **Titre** : CHARGES EXCEPTIONNELLES : 426 500€ 67-00 : corrections sur ventes  pénalités sur marchés, pertes sur créances (426 500 €)
@@ -1766,7 +1721,6 @@ Blanchissage : 1 000€
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 ##### DÉPENSES D’INFORMATIQUE
 
@@ -1813,7 +1767,6 @@ DÉPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
 
 <!-- tableau id=p053-t102 pages=53 -->
 - **Titre** : DÉPENSES D’IMMOBILIER

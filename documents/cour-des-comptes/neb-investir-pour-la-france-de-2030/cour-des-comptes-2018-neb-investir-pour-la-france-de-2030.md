@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 3 -->
 
 ## Mission Investissements d’avenir
 
@@ -86,7 +84,6 @@ T3 T6 T7
 Source : Cour des comptes d’après les données de la LFI 2018 et de Chorus. Note : la totalité des AE a été votée en LFI 2017. Note : le total des crédits est restitué en étiquettes de données.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -110,7 +107,6 @@ Source : Cour des comptes d’après les données de la LFI 2018 et de Chorus. N
 La mission Investissements d’avenir, créée en loi de finances initiale (LFI) pour 2017 afin de mettre en œuvre le troisième programme d’investissements d’avenir (PIA 3), est composée de trois programmes et dotée de 10 Md€ d’AE destinées à être couvertes par des crédits de paiements (CP) selon un calendrier prévisionnel d’ouverture jusqu’en 2022 au moins. Le secrétariat général pour l’investissement (SGPI) assure la fonction de responsable des trois programmes (Rprog). Alors que les crédits ouverts en 2017 étaient uniquement en AE, le vote et le versement des premiers CP est intervenu en gestion 2018, pour un peu plus de 1 Md€. Avec 5,08 Md€ d’AE consommées à fin 2017 et 9,05 Md€ fin 2018, les restes à payer sont importants et la soutenabilité de la mission dépendra des ouvertures effectives de CP au cours des prochains exercices. Il convient toutefois d’observer que les conventions entre l’État et les opérateurs chargés de la mise en œuvre des actions prévoient des mécanismes d’adaptation du calendrier de versement des fonds, voire de réduction globale de leur montant, ce qui est de nature à garantir la soutenabilité des engagements.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 5 -->
 
 ##### Une normalisation budgétaire partielle, des risques inhérents aux instruments financiers choisis
 
@@ -123,7 +119,6 @@ En premier lieu, sur le choix d’architecture budgétaire, l’existence de cet
 En deuxième lieu, au regard du principe d’unité budgétaire, la complexité d’un suivi extrabudgétaire demeure pour le Parlement. Les crédits sont en effet, à l’instar des PIA 1 et 2, gérés en dehors des règles encadrant la gestion budgétaire (limitation des reports, régulation annuelle sous forme d’une réserve de précaution) et avec une souplesse particulière (redéploiements de crédits entre actions et programmes, voire entre PIA). Cette gestion est effectuée par les opérateurs sur instruction et pour le compte de l’État, via les comptes qu’ils ouvrent auprès du Trésor pour chaque action concernée. Ce point peut être illustré par l’important décalage observé entre les montants de CP exécutés à fin 2018 (1,1 Md€) et les montants réellement décaissés à destination des projets soutenus (113 M€). À cet égard, si le Parlement conserve un pouvoir de décision sur les CP votés chaque année, ce pouvoir souffre d’un dispositif d’information dispersé, par rapport aux ambitions affichées lors du lancement du premier PIA, en mars 2010.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Une gestion budgétaire en progrès dont la professionnalisation doit se poursuivre
 
@@ -138,7 +133,6 @@ Par ailleurs, l’organisation de conférences de budgétisation, ébauchée en 
 S’agissant des risques associés à la construction de la mission, le fait qu’une part importante des actions prévues prenne la forme de prises de participation, opérations réputées « financières » au sens de la comptabilité nationale, induit deux points d’attention : quant au fond, tout d’abord, les opérations réalisées doivent rester celles d’un investisseur avisé, faute de quoi elles s’apparenteraient à des aides budgétaires ; quant à la procédure de gestion des crédits ensuite, le transit requis par le programme 731 avant versement sur les comptes au Trésor des opérateurs, induit un deuxième « écran », après le choix d’une mission spécifique, à une vue d’ensemble de la politique publique conduite en faveur de l’enseignement, de la recherche et de l’innovation.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 7 -->
 
 Le choix de soutenir certains projets apparaît discutable au regard des principes à l’origine des PIA (additionnalité et excellence notamment) et pourrait relever d’effets de substitution entre budget de l’État et PIA. Il en va notamment ainsi de l’action Nano 2022, qui poursuit la pratique, critiquée par la Cour, de soutien du PIA 2 au programme Nano, historiquement soutenu sur crédits budgétaires et aujourd’hui financé par au moins trois canaux différents, dont le fonds pour l’innovation et le PIA3.
 
@@ -176,7 +170,6 @@ Au demeurant, devant la grande diversité des opérations financées par le PIA 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Recommandations
 
@@ -185,7 +178,6 @@ Recommandation n° 1 : (2017, SGPI en lien avec les services du Premier ministre
 Recommandation n° 2 : (2017, SGPI en liaison avec la direction du budget) : Poursuivre en PLF 2020 l’effort de documentation méthodologique et de justification des indicateurs de performance de la mission.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 11 -->
 
 ## Sommaire
 
@@ -204,7 +196,6 @@ Introduction ...................................................................
 3.1 Les opérateurs et les taxes affectées ..................................... 41 3.2 Les fonds sans personnalité juridique .................................. 43 3.3 L’évolution de la dépense totale sur moyenne période ........ 46 3.4 L’analyse de la performance ................................................ 47
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -215,7 +206,6 @@ Ce troisième programme d’investissement d’avenir (PIA) entend « faire la p
 [^1]: 1 Projet de loi de finances (PLF) pour 2017, annexe relative au projet annuel de performance (PAP) de la mission Investissements d’avenir, « présentation stratégique de la mission », p. 8. 2 Idem. 3 Idem.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 13 -->
 
 Cette mission pluriannuelle (la consommation des crédits sur le budget de l’État devrait courir jusqu’en 2022 au moins) est donc créée spécifiquement pour suivre les moyens mobilisés, ce qui diffère des modalités d’ouverture et de suivi des crédits des PIA1 et 2. Pour ces derniers, des programmes budgétaires avaient été ouverts et fermés la même année (respectivement 2010 et 2014) au sein de missions préexistantes, afin de transférer vers les opérateurs chargés de la mise en œuvre opérationnelle des programmes, la totalité des autorisations d’engagement (AE) et crédits de paiement (CP) prévus pour financer les actions (respectivement 35 et 12 Md€4).
 
@@ -226,7 +216,6 @@ Si aucun CP n’avait été ouvert en 2017, ce qui minimisait l’impact du PIA 
 [^4]: 4 Montants qu’il convient toutefois de relativiser compte tenu de la part des crédits non consommables qu’ils comprennent. Ces derniers n’engendrent des ressources décaissables qu’à proportion de la rémunération que produit leur placement auprès du Trésor. On peut estimer ainsi à environ 34 Md €, dont 10 Md€ pour le PIA 2, le montant des moyens réellement disponibles ainsi fléchés sur les actions des deux premiers PIA. 5 La liste des conventions figure en annexe.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -249,7 +238,6 @@ Ces différentes modalités, qui sont illustrées par des schémas en annexe, ne
 On relève l’importance des prises de participation, instruments réputés « non maastrichtiens ». Le PIA 3 fait ainsi le choix explicite d’opérer, pour près de la moitié (40 % des AE votées en LFI 2017) des moyens budgétaires, par le biais de prises de participation, dans une logique de partage des risques entre fonds publics et privés, et de valorisation économique des investissements consentis dans le cadre des PIA 1 et 2.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 15 -->
 
 En effet les prises de participation, dès lors que ces opérations sont celles d’un investisseur avisé, ne pèsent pas sur le déficit au sens des critères dits de Maastricht6, lors du décaissement des fonds. À cet égard, on relève la part plus importante prise, lors de la LFI 2018, par ces instruments dans les CP votés, tandis que la LFI 2019 correspond mieux à la répartition des AE. Cela résulte principalement de la nécessité de rendre plus rapidement disponibles les fonds nécessaires aux prises de participation, mais aussi de l’échelonnement plus progressif dans le temps de l’attribution des subventions. Les prévisions pluriannuelles indicatives de répartition des CP entre instruments « maastrichtiens » et « non maastrichtiens » figurent en annexe.
 
@@ -289,7 +277,6 @@ On peut regretter la complexité du mécanisme budgétaire des prises de partici
 [^6]: 6 Critères d’endettement public et de déficit public, permettant d’apprécier, par rapport à des valeurs de référence, le caractère soutenable de la situation des finances publiques.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 1.1.1.2 Le choix d’une mission budgétaire pérenne ne dispense pas d’un suivi extrabudgétaire
 
@@ -302,7 +289,6 @@ En premier lieu, malgré l’existence de cette mission du budget général, un 
 [^7]: 7 Cour des comptes, Le programme des investissements d’avenir, une démarche exceptionnelle, des dérives à corriger, rapport public thématique, p. 98. La Documentation française, décembre 2015, 187 p., disponible sur www.ccomptes.fr. Le rapport ajoutait qu’une telle gestion extrabudgétaire revenait à « priver le Parlement d’une partie de son pouvoir de décision sur des montants de dépenses publiques très importants, malgré les dispositions particulières prévues pour son information » (idem, p. 67). 8 Voir Cour des comptes, Le budget de l’État en 2017 (résultats et gestion), p. 147, La Documentation française, mai 2018, 224 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 17 -->
 
 En deuxième lieu, le pouvoir de contrôle du Parlement dans le cadre des lois de finances est circonscrit, au-delà de la LFI 2017, aux seuls CP dont l’ouverture est annoncée sur au moins cinq LFI successives. En effet, les AE ont été votées en totalité et consommées pour moitié dès la première année d’exécution des programmes.
 
@@ -319,7 +305,6 @@ Il ressort de ces différents documents, une dispersion excessive des modalités
 [^9]: 9 Par l’article 8, point VI, de la loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010 (LFR 2010). 10 Rapport prévu par l’article 8, point V de la LFR 2010 précitée. 11 Idem, article 8, point IV.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Enfin et pour mémoire, la Cour avait examiné, dans la NEB 2017, le choix de créer une mission nouvelle plutôt que de rattacher les crédits du PIA 3 aux missions existantes du budget général portant les crédits destinés à l’enseignement scolaire, à la recherche et à l’enseignement supérieur ainsi qu’au soutien à l’économie, missions auxquelles peuvent être rattachées la plupart des actions du PIA 3. Le Rprog et la direction du budget considèrent que cette mission se justifie par l’existence d’une spécialité budgétaire d’augmentation de la croissance potentielle et par le fait que, si l’intégration des programmes PIA à des missions déjà existantes aurait été possible, comme ce fut le cas des PIA 1 et 2, cela aurait pu rendre plus difficile le suivi des crédits, des retours financiers et la lisibilité du programme pour le Parlement.
 
@@ -330,7 +315,6 @@ La Cour avait pris note de ce choix et de ces arguments, tout en se réservant d
 Le programme 421 - Soutien des progrès de l’enseignement et de la recherche vise à prolonger les premières orientations et transformations rendues possibles par la mise en œuvre des initiatives d’excellence (IDEX), laboratoires d’excellence (LABEX), Équipements d’excellence (EQUIPEX), et initiatives d’excellence en formations innovantes (IDEFI et IDEFI numériques) financés dans le cadre du PIA. Doté de 2,9 Md€, il s’appuie sur la Caisse des dépôts et consignations (CDC) pour 900 M€ et l’Agence nationale de la recherche (ANR) pour 2 Md€.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 19 -->
 
 Trois objectifs sont fixés au programme : « développer l'innovation pédagogique » ; « intégrer et soutenir l'excellence de la recherche et enseignement supérieur » ; « ouvrir les établissements à de nouveaux modes de gestion ». Ces objectifs se traduisent d’un point de vue opérationnel par le lancement de sept actions présentées synthétiquement en annexe.
 
@@ -351,7 +335,6 @@ La programmation initiale comporte une part majoritaire de crédits destinés à
 [^12]: 12 Projet annuel de performances 2017 de la mission Investissements d’avenir.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les circuits financiers associés à ces différents types de dépenses ont été analysés et présentés dans l’analyse de l’exécution budgétaire 2017. Les schémas de présentation, ainsi que le contenu des actions du programme, sont présentés pour mémoire en annexe.
 
@@ -374,7 +357,6 @@ Une série de graphiques en annexe présente la répartition détaillée des cr�
 Alors que le PLF 2018 a proposé le maintien du PIA3 et son intégration au sein du grand plan d’investissement (GPI), les montants de CP inscrits en 2018 ont été revus à la baisse par rapport aux prévisions publiées en PLF 2017 (de 2 à 1,08 Md€). Les CP votés, conformes au PLF, représentent 10,8 % des AE votées en LFI 2017 et couvrent un peu plus de 20 % des AE engagées à fin 2017, étant précisé que le solde d’AE non consommées cette année-là n’a été que partiellement engagé en 2018 (90,5 % des 10 Md€ de l’enveloppe sont consommés au 31/12/2018). Dans ces conditions, la mission est porteuse, par construction, de restes à payer proportionnellement très importants.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 21 -->
 
 Lors de l’examen du document prévisionnel de gestion (DPG) des programmes de la mission, le CBCM a émis un avis favorable sur la programmation initiale des crédits. L’analyse précise toutefois, en cohérence avec la position exprimée dès la gestion 2017, que la soutenabilité budgétaire de la mission ne peut être établie sur la seule gestion 2018, et que c’est la cohérence entre les échéanciers de paiement intégrés aux conventions entre l’État et les « opérateurs » du PIA3 et les ouvertures de CP des prochaines lois de finances, qui conditionnera cette soutenabilité.
 
@@ -385,7 +367,6 @@ Pour autant, ces modalités, qui ont l’avantage de préserver le pouvoir de d�
 [^13]: 13 Par exemple 12 ans pour les conventions relatives aux actions « équipements structurants de recherche », « nouveaux cursus à l’université » ou « écoles universitaires de recherche », 15 ans pour l’action « Fonds national post-maturation « Frontier venture ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -410,7 +391,6 @@ Aussi, en dehors des reports d’AE effectués en début de gestion, les seuls m
 [^14]: 14 Dont 250 M€ sur le programme 421 au titre de l’action « Territoires d’innovation pédagogique » et 700 M€ sur le programme 423 au titre de l’action « Grands défis ».
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 23 -->
 
 ###### Tableau n° 2 : Redéploiements effectués en LFR 2018 au titre de l’ensemble du PIA (1, 2 et 3)
 
@@ -427,7 +407,6 @@ Les mouvements sont principalement effectués en AE et CP, exception faite des m
 S’agissant des AE, la gestion 2018 se caractérise par une consommation concentrée sur le premier trimestre, en lien avec les reports anticipés induits par la publication tardive fin 2017 de conventions qui n’avaient pas fait l’objet d’une consommation des crédits dans Chorus au titre de cet exercice. Des AE ont ensuite été consommées en cours d’année, notamment en lien avec la convention « French tech » du programme 423, puis en fin d’année à hauteur de
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 708,5 M€, notamment au titre des actions 1 et surtout 515 du programme 422 ainsi que sur l’action 5 du programme 42316.
 
@@ -468,7 +447,6 @@ De même s’agissant des CP 2018, une concentration de la consommation est obse
 [^15]: 15 Respectivement « Intégration des SATT, incubateurs et accélérateurs » et « Accélération du développement des écosystèmes d'innovation performants ». 16 « Concours d’innovation », consommation de 33,5 M€ d’AE redéployées en LFR.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 25 -->
 
 ###### 1.2.2.2 Une surconsommation des crédits votés induites par les redéploiements de la LFR
 
@@ -506,7 +484,6 @@ Les reports d’AE et les redéploiements se traduisent par un écart entre cré
 Source : Cour des comptes d’après la LFI, des données issues de Chorus et du Rprog.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### 1.2.3 La formalisation du contrôle interne et la régularité des opérations
 
@@ -521,7 +498,6 @@ La Cour prend acte des actions entreprises et engage le SGPI à conclure rapidem
 [^17]: 17 Notamment en matière de compte-rendu d’exécution au CBCM en cours de gestion, mais aussi en terme d’imputation des dépenses sur le compte budgétaire adéquat ou, ce qui était le plus gênant, en terme de respect des règles de consommation des AE, notamment de visa préalable du CBCM.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 27 -->
 
 L’existence de ce guide et l’amélioration apparente de la régularité des opérations en gestion 2018, ne sauraient pour autant suffire à garantir un véritable système de contrôle interne. Il convient en effet d’adjoindre au guide précité, un appareil documentaire et procédural de nature à offrir les garanties nécessaires et suffisantes pour sécuriser la gestion budgétaire. Des documents de type organigramme fonctionnel ou des plans d’actions de contrôle de premier niveau définis selon un rythme au moins annuel, peuvent participer de cette logique visant à assurer une meilleure maîtrise des risques pour la fonction de Rprog du SGPI.
 
@@ -538,7 +514,6 @@ Les deux graphiques suivants présentent l’évolution de la dépense pour la m
 CP 2018, du fait des redéploiements intervenus en LFR et du transfert de reliquats de crédits des PIA 1 et 2 vers les concours d’innovation du PIA 3.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : Exécution 2017-2018 (en M€)
 
@@ -595,7 +570,6 @@ Source : Cour des comptes d’après données de Chorus
 La représentation des dépenses de la mission par titre figure ci-après, étant rappelé que les dépenses de fonctionnement correspondent à des prises de participation via le CAS PFE et les dépenses d’opérations financières à des avances remboursables.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 29 -->
 
 ###### Graphique n° 7 : dépenses de la mission par titre (% des CP)
 
@@ -622,7 +596,6 @@ Alors que la Cour avait recommandé d’afficher davantage de détails sur les q
 Le Rprog ainsi que la direction du budget considèrent qu’il ne serait pas justifié de traiter de façon particulière la mission Investissements d’avenir, par rapport aux autres missions du budget général, pour lesquelles la présentation des décaissements de CP inclut des échéanciers sur un nombre d’années cohérent avec la période de programmation à la mission fixée dans la loi de programmation des finances publiques en vigueur au moment où le PAP est rédigé. Le Rprog ajoute que les conventions signées pour chaque action entre État et opérateur agrègent également les crédits à ouvrir à compter de 2021.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : échéancier des CP à inscrire en LFI (en M€)
 
@@ -649,7 +622,6 @@ Il est relevé en outre que l’information relative aux CP prévisionnels 2021 
 Par ailleurs, la répartition des échéanciers entre crédits de type « maastrichtien » ou non (voir chronique de CP en annexe et graphique ci-après) est une information complémentaire utile afin d’apprécier l’effet potentiel des dépenses de la mission sur les niveaux de déficit et d’endettement publics.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 31 -->
 
 ###### Graphique n° 9 : Montant (en M€) et répartition (en %) des dépenses maastrichtiennes et non-maastrichtiennes dans la trajectoire prévisionnelle des CP de la mission
 
@@ -684,7 +656,6 @@ Dépenses prises en compte au titre des critères de Maastricht
 Source : chronique prévisionnelle des CP du PIA 3 transmise par le SGPI (n’incluant pas l’augmentation de 33,5M€ en exécution, depuis les PIA 1 et 2), calculs de la Cour. Note : la répartition se lit sur l’échelle de gauche, les montants en M€ sont indiqués directement sur l’histogramme en étiquettes de données.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -709,7 +680,6 @@ On observe toutefois, s’agissant des appels à projets relatifs à l’action 
 [^18]: 18 Voir détails en annexe.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 33 -->
 
 Certains des appels à projets lancés semblent en effet cibler davantage les acteurs de l’enseignement supérieur, alors que cette action du programme, d’après sa description figurant en partie JPE du PAP, porte les crédits du PIA 3 spécifiquement destinés à soutenir l’enseignement scolaire. En mars 2019, le SGPI a toutefois indiqué à la Cour qu’aucun redéploiement n’est à signaler sur cette action. La Cour prend note de cette précision technique, tout en soulignant qu’au-delà de l’absence de redéploiement de crédits ayant affecté la dotation de l’action, c’est le contenu et l’orientation des appels à projets qui suggèrent une forme de réorientation des moyens vers le monde de l’enseignement supérieur, ce que la Cour vérifiera à l’occasion de l’examen des prochaines analyses de l’exécution budgétaire du programme.
 
@@ -726,7 +696,6 @@ Les 227 M€ votés en LFI ont été régulièrement et intégralement consommé
 Le programme a en effet bénéficié en LFR d’une forte augmentation des crédits au titre du financement du plan Nano 2022 : ouverture de
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 250 M€ d'AE à partir des actions « Filières » (50 M€) et « Industrie du futur - Fonds de garantie » (200 M€) du programme 423.
 
@@ -745,7 +714,6 @@ Certains des projets concrets que le programme envisage de financer peuvent fair
 Il est à noter que le financement du programme Nano à partir des crédits du PIA a déjà été identifié par la Cour20 comme relevant d’une forme de débudgétisation (substitution entre les crédits du PIA et ceux du budget général) pour le plan Nano 2017, précédent le plan Nano 2022. La poursuite de ce mécanisme dans le cadre du PIA 3, augmenté des redéploiements de 250 M€ opérés en LFR 2018, appelle donc la même réserve. Il est par ailleurs observé la discrétion du Rprog, dans les PAP successifs de la mission, quant au soutien du PIA 3 à ce plan Nano, puisqu’aussi bien, la justification au premier euro de l’action 5 (accélération du développement des écosystèmes d’innovation performants) chargée de porter ces financements, se contente d’indiquer : « Le deuxième volet repose non pas sur les structures mais sur le soutien de projets ambitieux portés par les équipes de recherche publique et privée. […] Les projets de R&D dans le domaine de la nanoélectronique et des supercalculateurs présentent de tels enjeux. […] Sur la base des actifs que 19 Labellisation « apporteur d’affaires French Tech Seed », ERA-Net Smart Energy Systems - spécificités françaises et Transports et mobilité durable. 20 Voir Note d’exécution budgétaire de la mission MIRES au titre de la gestion 2017, à propos du plan Nano 2017, financé par des crédits du PIA 2, via le fonds de concours n°1-2-00339 « Participation de la CDC au financement du programme Nano 2017 »
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 35 -->
 
 les programmes de recherche des instituts et laboratoires publics de recherche auront permis de générer, des développements de grande ampleur pourront être soutenus21 ».
 
@@ -764,7 +732,6 @@ Positionné le plus en aval de la chaîne de valeur au sein de la mission Invest
 [^21]: 21 PAP 2019 de la mission Investissements d’avenir, p. 49. Les mêmes mentions figurent dans les PAP précédents.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Sur cet exercice, deux actions, concernant des fonds d’investissements22, concentrent à elles seules 60 % des dépenses du programme. À l’inverse, deux autres actions relatives à l’ « Industrie du futur » et aux « Grands défis » n’ont fait l’objet d’aucune consommation de CP ni d’AE en 2018, et aucun crédit n’a été budgété pour 2019.
 
@@ -787,7 +754,6 @@ Par ailleurs, trois nouveaux AAP, pilotés par Bpifrance, ont été lancés en j
 [^22]: 22 Le fonds national d’amorçage n° 2 et le fonds de fonds « Multicap Croissance », présentés infra, dans la section 3.2 du présent rapport. 23 À cette fin, ceux-ci ont fait l’objet d’un rétablissement de crédits sur les programmes 192 « Recherche et enseignement supérieur en matière économique et industrielle » (20,5 M€) et 343 « Plan France très haut débit » (13 M€).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 37 -->
 
 ###### Une articulation à clarifier avec d’autres aides à l’innovation
 
@@ -804,7 +770,6 @@ Si les moyens des PIA devaient s’additionner aux crédits du budget de l’Ét
 [^24]: 24 Deux AAP lancés en 2017 sur l’accompagnement et la transformation des filières (volet aides d’État et mutualisation des moyens au services des filières et plateformes numériques) dans le cadre de l’action 2 du programme 423, et un AAP relatif au soutien à l’innovation collaborative (septième vague des PSPC), au titre de l’action n° 1. 25 Voir panorama de ces aides présenté en annexe. 26 Ordonnance n° 2005-722 du 29 juin 2005 relative à BPI. 27 Dans le RBDE 2016, publié en mai 2017, la Cour estimait ces actions de substitution ou hors doctrine d’emploi des PIA à 23 % des enveloppes des PIA 1 et 2 et, à fin 2016, 36 % des décaissements effectués.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 -s’agissant des concours d’innovation, qui ont bénéficié d’un abondement complémentaire de 33,5 M€ en 2018, il existe un autre concours national d’aide à la création de technologiques innovants, dénommé « i-Lab », qui depuis 2014 a accompagné près de 2000 entreprises technologiques ; or, si ce concours a été financé jusqu’en 2018 par deux programmes budgétaires, 192 (à hauteur de 2 M€ par an) et 172, il n’y aura plus de budget en 2019 au titre du programme 192 ;
 
@@ -815,7 +780,6 @@ Si le principe d’une contribution du PIA 3 à ces travaux a été annoncé à 
 [^28]: 28 Action n° 3 du programme 192 « Recherche et enseignement supérieur en matière économique et industrielle ». 29 Avis n° 148 de la Commission des affaires économiques du Sénat, sur le PLF pour 2019, mission Recherche et enseignement supérieur, déposé le 22 novembre 2018. 30 Avec 128 M€ de financements sur crédits budgétaires, 150 M€ d’emprunt bancaire contracté par la RMN-GP et garanti par l’État, 160 M€ financés par dotation de l’État au titre du PIA 3, 25 M€ de mécénat et 3 M€ de mécénat et partenariat pour Universcience (muséographie et dépenses annexes du Palais de la découverte). À cette enveloppe s’ajoute un montant de 22 M€ HT, financé par le ministère de l’Intérieur, pour la rénovation du commissariat de police du VIIIe arrondissement, situé dans les murs du Grand Palais, portant le coût total de l’opération à 488 M€. 31 Il y était toutefois indiqué que « dans l’hypothèse où le caractère avisé de cette dotation ne serait pas démontré de façon certaine, d’autres modalités de financement, notamment un redéploiement des différentes enveloppes du PIA 3 pourrait alors être envisagées ».
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 39 -->
 
 Ce manque de transparence vis-à-vis des parlementaires est d’autant plus regrettable que le principe d’une contribution du PIA 3 à ces travaux de rénovation et d’aménagement, comme ses modalités, soulèvent de multiples interrogations. La Cour s’est exprimée sur ce point, dans les précédentes notes d’exécution budgétaire (NEB) relatives à la mission Culture32.
 
@@ -830,12 +794,10 @@ Il convient à cet égard de préciser que, selon les informations recueillies a
 [^32]: 32 Les NEB 2015 et 2016 relevaient que le choix du financement sur le PIA 3 appelait à la réflexion, ce dernier n’ayant pas vocation à financer des travaux de rénovation et d’aménagement, mais plutôt l’enseignement, la formation et la recherche publique, la valorisation de la recherche, ainsi que l’innovation et le développement des entreprises. La NEB 2017 soulignait que « la contribution du PIA 3, ramenée à 160 M€ et non plus 200, qui devrait prendre la forme d’un échéancier de subventions, a été confirmée, avec l’accord de la direction du budget. Si cela ne fait pas disparaître les interrogations que soulève le recours à cet instrument, c’est le choix qui a été retenu pour parvenir à l’enveloppe globale de 488 M€, subvention du ministère de l’Intérieur comprise ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En mars 2019, le Rprog a toutefois indiqué « que l’option d’intégrer un volet subventionnel à l’action « Grands défis » du programme 423, dotée de 700 M€ en fonds propres, est réinterrogée ». La Cour prend note de cette information dont elle vérifiera les suites au cours de la prochaine analyse de l’exécution budgétaire.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 41 -->
 
 # 3 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -850,7 +812,6 @@ Les tableaux ci-après rappellent le nombre d’actions et les moyens dévolus �
 [^33]: 33 Ainsi, les actions « Fonds national post maturation – Frontier Venture » du programme 422, dotée de 500 M€, et « Adaptation et qualification de la main d'œuvre -French Tech tickets et diversité » du programme 423, dotée de 15 M€, sont finalement opérées par Bpifrance et non par la Caisse des dépôts et consignations, initialement envisagée.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t206 pages=42 -->
 - **Titre** : Tableau n° 4 : répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs du PIA 3 au 1er janvier 2019
@@ -881,7 +842,6 @@ Les tableaux ci-après rappellent le nombre d’actions et les moyens dévolus �
 Par rapport aux précédents PIA (voir tableau ci-dessous), on relève le poids accru de la CDC et de Bpifrance, ces deux opérateurs étant chargés de gérer plus de la moitié des enveloppes.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 43 -->
 
 <!-- tableau id=p043-t207 pages=43 -->
 - **Titre** : Tableau n° 6 : répartition des actions et des crédits entre les mêmes opérateurs au titre des PIA précédents
@@ -912,7 +872,6 @@ Les fonds d’investissements souscrits dans le cadre de la mise en œuvre du PI
 - le fonds national d’amorçage n°2 créé en juin 2018, géré par Bpifrance Investissement et constitué sous la forme d’un fonds professionnel de capital investissement (FPCI), d’un montant de 500 M€. Ce fonds de fonds a pour objet d’investir dans des fonds de capital-amorçage non encore constitués et en cours de levée de fonds ou, à titre exceptionnel, dans des fonds de capital-amorçage déjà constitués et ayant pour objet d'investir dans des entreprises non cotées à fort potentiel de croissance et innovantes, notamment celles qui se créent dans les secteurs de la santé, du numérique et des écotechnologies ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - le fonds Frontier Venture constitué sous la forme d’un fonds d’investissement direct d’un montant de 500 M€, dont 400 M€ font l’objet d’un AMI (« French Tech Seed »), créé en juin 2018 et géré par Bpifrance. Il a vocation à soutenir les start-ups technologiques en phase de post-maturation, notamment des start-ups de la « Deep Tech » de moins de trois ans. Il repose sur un mécanisme d’apporteurs d’affaires labellisés et un mode de financement industrialisé. Le fonds investira sous forme d’obligations convertibles ;
 
@@ -925,7 +884,6 @@ Les fonds d’investissements souscrits dans le cadre de la mise en œuvre du PI
 Dans son rapport sur le budget de l’État en 2017, la Cour a analysé les problématiques soulevées par l’existence de fonds sans personnalité juridique (FSPJ), dont un grand nombre ont été créés pour exécuter les dépenses des programmes d’investissements d’avenir. Critiquant les entorses que de tels fonds induisent par rapport aux principes d’universalité, de spécialité et d’annualité budgétaire, la Cour relevait que les fonds sont affranchis de la plupart des contraintes inhérentes à la gestion budgétaire, par exemple les mesures de régulation infra-annuelles (réserve de précaution) ou bien l’encadrement des reports.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 45 -->
 
 De façon générale, la Cour estimait nécessaire une remise en ordre des FSPJ. En vue d’un retour éventuel vers le budget de l’État, la Cour indiquait en particulier que les conventions relatives aux FSPJ créés pour les PIA et le plan très haut débit devraient désormais s’inscrire dans le cadre créé par la loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises. Celle-ci a considérablement élargi la possibilité de confier, par des conventions, à un organisme tiers, public ou privé, l'encaissement de recettes ou le paiement de dépenses. Conclues après avis conforme du comptable public, ces conventions doivent prévoir la réintégration dans sa comptabilité des opérations effectuées sous mandat.
 
@@ -938,7 +896,6 @@ De façon générale, une revue d’ensemble des FSPJ doit être menée pour cla
 Au demeurant, la Cour estime au terme de l’analyse de l’exécution budgétaire de la mission Investissements d’avenir pour 2018, qu’une réflexion sur une éventuelle rebudgétisation de certains des FSPJ lancés par les PIA ne saurait exclure a priori les crédits ainsi gérés au titre du PIA 3.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### 3.3 L’évolution de la dépense totale sur moyenne période
 
@@ -949,7 +906,6 @@ Il est à noter que les montants contractualisés au titre du programme 422 sont
 [^34]: 34 Aux termes de l’article 8 de la loi du 9 mars 2010 précitée (LFR), « Les commissions chargées des finances de l'Assemblée nationale et du Sénat sont informées trimestriellement de la situation et des mouvements des comptes des organismes gestionnaires sur lesquels sont déposés les fonds ». 35 Il s’agit des montants attribués par décision du Premier ministre ou par décision de l’opérateur selon le processus de sélection de l’action. S’agissant des fonds, les engagements correspondent aux fonds souscrits par l’opérateur. 36 Soit les montants conventionnés entre l’opérateur et les bénéficiaires. Pour les fonds, tels que le Fonds national d’amorçage n° 2 et le fonds Mullticap Croissance, les montants contractualisés correspondent aux participations des fonds souscrits par l’opérateur. 37 En mars 2019, le SGPI a indiqué à la Cour qu’à fin 2018, 1,6 Md€ du Md€ du PIA 3 ont été engagés sur le périmètre de la mission, 687 M€ contractualisés et 113 M€ décaissés.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 47 -->
 
 ###### Graphique n° 10 : Enveloppes, engagements et décaissements au titre du PIA 3 depuis janvier 2017 (en M€)
 
@@ -998,7 +954,6 @@ Source : Cour, d’après les données du SGPI (compte rendu trimestriel au Parl
 En 2018 comme l’année précédente, la documentation budgétaire associée au PIA 3 ne comporte pas d’élément de synthèse sur la nature et la ventilation des prévisions de retours financiers associés aux prises de participation et avances remboursables portées par les crédits des trois programmes, notamment le 423. Il convient de se reporter à la partie du jaune budgétaire relatif à la mise en œuvre et au suivi des investissements d’avenir présentant les retours financiers prévisionnels et réalisés par nature de retours (rémunération d’actifs ou remboursement du principal), étant toutefois observé que ne sont pas isolés à ce stade les actions du PIA3, le document étant centré sur les PIA 1 et 2. Par ailleurs, le document signale les limites qui s’attachent aux données prévisionnelles présentées, soulignant qu’il est « particulièrement difficile d’établir des prévisions globales de retours financiers par actions », ceux-ci dépendant « des conditions particulières propres à chaque projet ». On relève également que sur une prévision globale de 6,7 Md€ de retours financiers cumulés sur les PIA 1 et 2, seuls 0,3 Md€ étaient anticipés pour 2018 et 1,2 Md€ de plus d’ici fin 2020. L’essentiel des retours des PIA 1 et 2 est donc renvoyé à un moyen terme, plus de dix ans après le lancement des programmes. À cet égard et pour mémoire, dans sa NEB relative aux recettes non fiscales (RNF), à la version 2018 de laquelle il est ici renvoyé pour plus de précisions, la Cour avait recommandé d’organiser le suivi des retours financiers du PIA en définissant clairement le rôle des différents intervenants et de restituer ces retours selon la terminologie budgétaire en vigueur dans l’ensemble des documents budgétaires appropriés.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Si une information de cette nature est encore prématurée pour le PIA 3, elle a néanmoins vocation à être présentée lors des prochains exercices, dès lors que ceux-ci se caractérisent désormais par des versements de fonds aux organismes chargés de mettre en œuvre les actions. La Cour maintiendra son attention à ce que cette documentation, nécessaire à l’information du Parlement, soit établie.
 
@@ -1011,7 +966,6 @@ Dans son analyse de l’exécution 2017, la Cour avait souligné le caractère e
 S’agissant du programme 423, la démarche de performance retracée dans la documentation budgétaire était enfin jugée encore peu mature (présence d’indicateurs de contexte, mentionnés « pour information », un seul indicateur comportant à la fois une cible, des précisions méthodologiques et une documentation de la cible, bien que ces deux dernières rubriques soient peu développées). La Cour estimait ainsi qu’il pourrait être utile de redéfinir, autour des deux objectifs du programme, des indicateurs moins nombreux mais aux résultats plus facilement mesurables et mieux corrélés à l’impact des actions financées.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 49 -->
 
 #### 3.4.3 La révision du dispositif en PLF 2019
 
@@ -1026,7 +980,6 @@ Par exemple, concernant le programme 422, l’indicateur 1.1 vise la part des br
 Par ailleurs, sans méconnaître la complexité inhérente à la construction de tels instruments de mesure, des indicateurs d’impact de ces outils du PIA sur le tissu économique et social, capables d’appréhender les effets externes positifs de l’investissement public, auraient été mieux à même de mesurer l’efficacité de la politique publique qui justifie l’existence même de la mission, au regard du principe de spécialité budgétaire : l’augmentation de la croissance potentielle de l’économie française. Ce n’est pas tant l’équilibre économique des structures concernées, même s’il est important et affiché en tant que critère de réussite de l’action, que leur capacité à stimuler la croissance et l’emploi, qui peut renseigner sur le bon emploi des deniers publics dans ces investissements en faveur de la recherche et de l’innovation. À cet égard, le Rprog signale les travaux entrepris en liaison avec l’ANR38, pour faire suite aux recommandations et indications méthodologiques formulée par la Cour dans son rapport public thématique d’avril 2018 relatif aux outils du PIA consacrés à la valorisation de la recherche publique. Des perspectives pourraient donc être ouvertes en ce sens, ce que la Cour s’attachera à vérifier à l’occasion de l’examen des prochains exercices budgétaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 S’agissant du programme 423, il est à noter que, dans le sens des observations de la Cour (supra), des indicateurs moins nombreux ont été redéfinis autour des deux objectifs du programme concernant, d’une part, l’accélération de la croissance des PME et des ETI et, d’autre part, le soutien de la modernisation des entreprises françaises. Ainsi, sur les six indicateurs retenus dans le PAP du programme pour 2018, quatre ont été supprimés dont un indicateur « pour information39 » et un nouvel indicateur a été créé sur l’innovation collaborative40. En outre, comme pour les programmes 421 et 422, des fiches de documentation ont été établies, les objectifs et indicateurs ayant été discutés lors de la première conférence de performance organisée, en présentiel, en 2018.
 
@@ -1035,7 +988,6 @@ Cependant, si le nombre d’indicateurs a été réduit de moitié (de six à tr
 [^38]: 38 Une étude économétrique menée par l’ANR sur la performance des SATT, avec un volet socio-économique. Le Rprog précise que cette étude est encore à un stade préliminaire pour pouvoir constituer de véritables indicateurs de performance fiables au-delà des aspects financiers, mais pourra participer à l’amélioration continue des indicateurs dans ce périmètre. 39 Il s’agit de l’ancien indicateur 1.4 « Pour information : progression de la part des entreprises innovantes en France ». Les trois autres indicateurs supprimés portaient sur le chiffre d’affaires à l’export des entreprises soutenues par rapport à celui des entreprises françaises (1.2), l’écart de taux de numérisation des entreprises innovantes par rapport au taux de numérisation des entreprises françaises (2.1) et le taux de croissance de la valeur ajoutée des éco-activités soutenues par le PIA par rapport au taux de croissance de la valeur ajoutée des éco-activités en France. 40 Indicateur 2.2 « Évolution du nombre de partenaires privés impliqués dans des projets d’innovation collaborative »
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 51 -->
 
 Pourtant, comme le souligne le guide de la performance annexé à la circulaire de la direction du budget en date du 4 avril 2018, cette partie relative à la présentation des prévisions et de la cible constitue « le cœur du volet performance des PAP », en ce qu’elle permet de « présenter les leviers d’action mobilisés et les résultats attendus ».
 
@@ -1048,7 +1000,6 @@ Nonobstant les spécificités des PIA, qui s’inscrivent notamment dans une per
 [^41]: 41 Guide de la performance annexé à la circulaire du 4 avril 2018 de la direction du budget (2PERF-3070) relative à la préparation des volets « performance » des PAP du projet de loi de finances pour 2019. 42 Le SGPI a indiqué sur ce point, dans sa réponse au questionnaire adressé par la Cour, que « La cible de cet indicateur a été fixée en 2017, pour une durée triennale, avant que soit connue la réalisation 2017. Par ailleurs, pour cet indicateur, l’atteinte de l’objectif une année donnée ne signifie pas que l’objectif puisse être atteint tous les ans.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La Cour estime donc que l’effort de documentation et de justification de l’appareil de performance entrepris doit être poursuivi et les ajustements marginaux éventuels être apportés à la maquette des PAP et RAP.
 
@@ -1057,7 +1008,6 @@ Pour autant, devant le nombre et l’hétérogénéité des projets soutenus par
 Recommandation n° 2 (2017, SGPI en liaison avec la direction du budget) : Poursuivre en PLF 2020 l’effort de documentation méthodologique et de justification des indicateurs de performance de la mission.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 53 -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1126,7 +1076,6 @@ Cour des comptes, Le budget de l’État en 2017, rapport annuel prévu par le 4
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 55 -->
 
 <!-- tableau id=p055-t215 pages=55 -->
 - **Titre** : Annexe n° 3 : Enveloppes des actions PIA 3 au 1er janvier 2019 et détail de la budgétisation 2018
@@ -1168,7 +1117,6 @@ Cour des comptes, Le budget de l’État en 2017, rapport annuel prévu par le 4
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t145 pages=56 -->
 |  |
@@ -1222,7 +1170,6 @@ Dépenses d'opérations financières (T7, avances remboursables) - 50 M€
 Source : LFI pour 2018
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 57 -->
 
 ###### Graphique n° 12 : Répartition par type de financement des AE et CP prévus en LFI (montant en M€ et répartition en %)
 
@@ -1270,7 +1217,6 @@ Prises de participation (T3)
 Source : LFI 2018 et PAP 2019 de la mission. La répartition en % se lit sur l’échelle de gauche, les montants sont resitués en M€ en étiquettes de données.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### Annexe n° 4 : Contenu des actions composant les programmes de la mission Investissements d’avenir
 
@@ -1291,7 +1237,6 @@ Le contenu et les modalités de financement retenues pour les différentes actio
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après les projets annuels de performance (PAP) du programme 421
 
@@ -1310,12 +1255,10 @@ Source : Cour des comptes d’après les projets annuels de performance (PAP) du
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 63 -->
 
 Source : Cour des comptes d’après les projets annuels de performance (PAP) du programme 422. Note : les montants des enveloppes sont indiqués avant redéploiement, notamment celui intervenu fin 2018, portant sur 250 M€ d’AE du programme 423, annulées pour abonder le financement PIA3 du programme Nano 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t194 pages=64-67 -->
 - **Titre** : Tableau n° 3 :  Présentation synthétique des neuf actions du P. 423
@@ -1334,12 +1277,10 @@ Source : Cour des comptes d’après les projets annuels de performance (PAP) du
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 67 -->
 
 Source : Cour des comptes d’après les projets annuels de performance (PAP) du programme 423. Note : les montants des enveloppes sont indiqués avant redéploiement, notamment celui intervenu fin 2018, portant sur 250 M€ d’AE du programme 423, annulées pour abonder le financement PIA3 du programme Nano 2022.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### Annexe n° 5 : Illustration des circuits de dépenses des crédits de la mission Investissements d’avenir
 
@@ -1356,7 +1297,6 @@ Notes : (1) CAS PFE = compte d'affectation spéciale « Opérations en capital i
 (2) les conventions entre État et opérateurs chargés de mettre en œuvre les actions dotées en fonds propres pour prises de participation, précisent les modalités budgétaires et comptables de versement des fonds et d’enregistrement des opérations. Ainsi, deux exemples peuvent être considérés.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 69 -->
 
 En premier lieu, l’action 6 du programme 421 destinée à la création et au financement de « sociétés universitaires de recherche », pour laquelle la convention avec la Caisse des dépôts et consignations précise que les crédits ouverts sur le programme sont destinés à être versés au CAS PFE pour être employés en fonds propres ou quasi fonds propres. Pour la réalisation des opérations, l'opérateur dispose d'un compte de correspondant ouvert à son nom dans les écritures du CBCM auprès des ministères économique et financiers. Le versement des crédits de paiement ouverts en loi de finances sur le compte de l'opérateur doit intervenir dans les meilleurs délais selon l'échéancier prévu par la convention. Le secrétaire général pour l'investissement, responsable du programme, organise le versement des crédits ouverts en loi de finances vers le programme 731 (CAS PFE). Le Commissaire aux participations de l'État, responsable du programme 731, ainsi que le comptable ministériel prennent ensuite toutes les mesures nécessaires pour un versement dans les meilleurs délais des crédits de paiement sur le compte de l'opérateur. Au fur et à mesure des versements des dotations de crédits de paiement du programme 421 au crédit du compte au Trésor précité, l'État est titulaire à l'encontre de l'opérateur d'une créance de restitution globale d'un montant équivalent, résultant de la mise à disposition desdites sommes (la « créance de restitution »), étant précisé que (i) la valeur de la créance de restitution est ajustée chaque année, et (ii) la créance de restitution devient exigible au terme de la convention concomitamment au transfert des actifs à l'État.
 
@@ -1367,7 +1307,6 @@ Le schéma ci-après illustre le mécanisme de versement des crédits de titres 
 La mission porte des crédits de titre 7 couvrant des dépenses d’opérations financières qui correspondent en pratique à des avances remboursables. Ces crédits sont principalement positionnés sur le programme 423 (700 M€ d’AE sur un total de 950 M€), ce dernier étant le seul bénéficiaire d’ouvertures de tels CP (50 M€) en 2018.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Le schéma ci-après illustre le mécanisme de versement des crédits de titres 6 et 7 aux organismes chargés de la mise en œuvre des actions.
 
@@ -1378,12 +1317,10 @@ subventions avances
 Source : Cour des comptes d’après SGPI. Note : s’agissant des subventions et avances remboursables, les précisions sur les modalités budgétaires et comptables de versement des fonds et d’enregistrement des opérations sont précisées par chaque convention entre l’État et l’opérateur chargé de mettre en œuvre l’action porteuse des crédits. À titre d’illustration, la convention du 15 décembre 2017 entre l'État et l'ADEME relative à l’action « Accélération du développement des écosystèmes d'innovation performants » volet « transports et mobilité durable » du programme 422, qui porte à la fois des subventions et des avances remboursables, apporte les précisions suivantes. Pour la réalisation des opérations visées par la convention, est utilisé le compte ouvert au nom de l'ADEME dans les écritures du directeur départemental des finances publiques du Maine-et-Loire intitulé « ADEME - investissements d'avenir ». Le Financement PIA, dont la gestion est confiée à l’opérateur, ayant vocation à être redistribués dans le cadre d'appels à projets sous forme de subventions sont comptabilisés en comptes de tiers et de trésorerie, dans les comptes de l'opérateur lors de la notification de leur versement par l'État. Lorsque l'opérateur redistribue ces fonds aux bénéficiaires finaux, il solde les comptes de tiers et de trésorerie initialement mouvementés.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 71 -->
 
 L'opérateur prend toutes les dispositions nécessaires pour suivre individuellement la gestion du Financement PIA qui lui est confié dans le cadre de la convention, notamment en créant les subdivisions dans les comptes de classe 5 nécessaires pour suivre les mouvements de trésorerie et en organisant un suivi analytique dédié. En particulier, il crée les subdivisions afférentes aux crédits dont la gestion lui est confiée par l'État, afin d'assurer le respect des obligations d'information relatives au PIA, fixées par les dispositions modifiées de la LFR de mars 2010 ayant lancé le PIA 1. L'opérateur communique à la DGFiP, avant le 15 janvier de chaque exercice, les informations nécessaires à l'inscription dans les comptes de l'État des opérations qu'il a réalisées pour son compte. Ces informations comportent notamment l'intégralité des conventions signées et l'indication des montants reversés aux bénéficiaires finaux au cours de chaque exercice.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 #### Annexe n° 6 : Liste des conventions signées entre État et « opérateurs » au titre du PIA 3
 
@@ -1408,7 +1345,6 @@ L’année 2017 a été consacrée à la préparation des conventions et avenant
 - Convention du 14 février 2017 entre l'État et l'Agence nationale de la recherche relative au Programme d'investissements d'avenir (action « Écoles universitaires de recherche »)
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 73 -->
 
 - Convention du 14 février 2017 entre l'État et l'Agence nationale de la recherche relative au Programme d'investissements d'avenir (action « Nouveaux cursus à l'université »)
 
@@ -1435,7 +1371,6 @@ L’année 2017 a été consacrée à la préparation des conventions et avenant
 - Convention du 29 décembre 2017 entre l'État et Bpifrance relative au programme d'investissements d'avenir (Action : « Industrie du futur » - volet « Industrie du futur - développement de l'offre »)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 - Convention du 28 décembre 2017 entre l'État et Bpifrance relative au programme d'investissements d'avenir (action « Multicap Croissance n° 2 [MC2] »)
 
@@ -1460,7 +1395,6 @@ Programme d'investissements d'avenir (action « Accélération du développement
 - Convention du 29 décembre 2017 entre l'État et l'ADEME relative au programme d'investissements d'avenir (action « Démonstrateurs et territoires d'innovation de grande ambition »)
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 75 -->
 
 #### Annexe n° 7 : État d’avancement des appels à projets du PIA 3 clôturés et lancés en 2018
 
@@ -1479,7 +1413,6 @@ Focus sur certains appels à projets du PIA 3 - programme 421
 En premier lieu, le financement de projets de recherche de haut niveau pour faire face aux changements climatiques et planétaires, dans le contexte de l'Accord de Paris sur le climat de décembre 2015. Ces projets sont destinés à des chercheurs, ne résidant pas sur le territoire national, désirant développer en France et en collaboration avec des partenaires français de tels projets de recherche, d'une durée comprise entre 3 et 5 ans qui sera mené avec un laboratoire français pour, respectivement, un coût complet visé de 1 million d’euros et 1,5 millions d’euros. Le montant de l’aide maximum financée par le présent appel à projets est de 500 k€ pour les Juniors et de 750 k€ pour les Séniors.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Par ailleurs, l’AMI relatif à la création d’instituts interdisciplinaires d’intelligence artificielle (3IA) a permis d’identifier les sites potentiels (pôles de recherche, de formation et d’innovation) susceptibles d’être labellisés 3IA. Quatre projets respectivement coordonnés par l’INRIA, l’université fédérale Toulouse Midi-Pyrénées, l’université Grenoble-Alpes et l’université Côte d'Azur, ont ainsi été proposés pour la seconde phase. À terme, chaque 3IA labellisé pourrait, d’après le texte de l’AMI, impliquer entre 100 et 200 personnels avec un budget cible consolidé (hors ressources issues des appels à projets compétitifs ANR ou Union Européenne) se situant, à titre indicatif, entre 10 et 20 M€ par an.
 
@@ -1503,7 +1436,6 @@ Dans le domaine du numérique, En 2019, les AAP suivants devraient être lancés
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 77 -->
 
 <!-- tableau id=p077-t178 pages=77 -->
 | Statut Clos | Action Programmes prioritaires de recherche › Soutien à | AAP AMI AAP | Intitulé Make our planet great again › Projets de recherche et | Programmes LOLF 421 | Opérateur ANR | Lancement (publication JO) 27/09/2017 | Clôture (intermédiaire ou finale) 15/01/2018 | Nombre de dossiers sélectionnés 14 |
@@ -1524,7 +1456,6 @@ Dans le domaine du numérique, En 2019, les AAP suivants devraient être lancés
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t177 pages=78 -->
 | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Ecoles En Ecoles universitaires de recherche universitaires de Aap 421 ANR 07/12/2018 19//03/2019 ligne (2e vague) recherche | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Ecoles En Ecoles universitaires de recherche universitaires de Aap 421 ANR 07/12/2018 19//03/2019 ligne (2e vague) recherche | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Ecoles En Ecoles universitaires de recherche universitaires de Aap 421 ANR 07/12/2018 19//03/2019 ligne (2e vague) recherche | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Ecoles En Ecoles universitaires de recherche universitaires de Aap 421 ANR 07/12/2018 19//03/2019 ligne (2e vague) recherche | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Ecoles En Ecoles universitaires de recherche universitaires de Aap 421 ANR 07/12/2018 19//03/2019 ligne (2e vague) recherche | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Ecoles En Ecoles universitaires de recherche universitaires de Aap 421 ANR 07/12/2018 19//03/2019 ligne (2e vague) recherche | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Ecoles En Ecoles universitaires de recherche universitaires de Aap 421 ANR 07/12/2018 19//03/2019 ligne (2e vague) recherche | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Ecoles En Ecoles universitaires de recherche universitaires de Aap 421 ANR 07/12/2018 19//03/2019 ligne (2e vague) recherche | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Ecoles En Ecoles universitaires de recherche universitaires de Aap 421 ANR 07/12/2018 19//03/2019 ligne (2e vague) recherche |
@@ -1545,7 +1476,6 @@ Dans le domaine du numérique, En 2019, les AAP suivants devraient être lancés
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 79 -->
 
 <!-- tableau id=p079-t178 pages=79 -->
 | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières |
@@ -1556,7 +1486,6 @@ Dans le domaine du numérique, En 2019, les AAP suivants devraient être lancés
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 #### Annexe n° 8 : Redéploiements de crédits intervenus en gestion 2018
 
@@ -1589,7 +1518,6 @@ Par ailleurs, les reliquats de crédits des PIA 1 et 2 affectés à l’action �
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 81 -->
 
 <!-- tableau id=p081-t209 pages=81 -->
 - **Titre** : Tableau n° 6 : Redéploiements PIA 3 sur AE non consommées
@@ -1604,7 +1532,6 @@ Par ailleurs, les reliquats de crédits des PIA 1 et 2 affectés à l’action �
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 #### Annexe n° 9 : Panoramas des dispositifs nationaux et internationaux de soutien à l’innovation
 
@@ -1619,6 +1546,5 @@ S’agissant du PIA 3, ce rapport relève qu’il comprend un concours national 
 Une étude comparative internationale a par ailleurs été réalisée par la direction générale du Trésor. Ce parangonnage a été réalisé par les services économiques du réseau international de la DG Trésor en Allemagne, au Canada, en Corée du Sud, aux États-Unis, en Finlande, en Israël, au Japon et au Royaume-Uni. L’étude a été publiée en 2018 sur le site internet de la direction générale du Trésor.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 83 -->
 
 ###### Schéma n° 3 : Panorama des dispositifs nationaux de soutien à l’innovation en 2014-2015 (CNEPI, 2015)

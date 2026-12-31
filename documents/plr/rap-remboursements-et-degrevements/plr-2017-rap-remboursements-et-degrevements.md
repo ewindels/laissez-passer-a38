@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Remboursements et dégrèvements
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -131,7 +128,6 @@ Les principales évolutions entre l’exécution 2016 et 2017 ont été les suiv
 De manière similaire, le programme « Remboursements et dégrèvements d’impôts locaux » recense les dépenses correspondant aux dégrèvements d’impôts locaux, ainsi que celles liées à des opérations comptables (remises gracieuses, annulations, admissions en non-valeur de recettes).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Remboursements et dégrèvements Mission 9 -->
 
 En 2017, la cible de l’indicateur 1.1 « taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux » a été nettement dépassée.
 
@@ -146,7 +142,6 @@ Les principales évolutions entre l’exécution 2016 et 2017 ont été les suiv
 - une diminution des remboursements de TH (- 0,3 Md€), l’exécution 2016 ayant été marquée par une augmentation de la dépense (+0,3 Md€) conséquence des dispositions de l’article 75 de la loi de finances pour 2016.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -170,7 +165,6 @@ Les principales évolutions entre l’exécution 2016 et 2017 ont été les suiv
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Remboursements et dégrèvements Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -198,7 +192,6 @@ Les principales évolutions entre l’exécution 2016 et 2017 ont été les suiv
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -225,7 +218,6 @@ Les principales évolutions entre l’exécution 2016 et 2017 ont été les suiv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 200 -->
 
 # Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
@@ -241,7 +233,6 @@ Les principales évolutions entre l’exécution 2016 et 2017 ont été les suiv
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -266,7 +257,6 @@ INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des resti
 ### INDICATEUR 1.3 Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -313,7 +303,6 @@ Mode de calcul : Exprimé en jours, cet indicateur mesure l’ancienneté moyenn
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Commentaires techniques
 
@@ -356,7 +345,6 @@ Au 31 décembre 2017, cette composante s’établit à 89,81 %, contre 88,28 % �
 La campagne 2017 a été marquée par l'arrivée à échéance des CICE 2013 non intégralement imputés sur l'IS dû et restituables pour les entreprises hors PME ne bénéficiant pas de la restitution immédiate du CICE.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 17 -->
 
 Le volume supplémentaire de demandes de remboursement en procédure contentieuse n'a pas eu d’incidence négative sur le traitement des restitutions d'excédent d'impôt sur les sociétés, témoignant de la forte implication des services en la matière.
 
@@ -411,7 +399,6 @@ Au titre de l'année 2017, l'ancienneté des demandes de remboursement de crédi
 Cette dégradation est à relativiser car, dans le contexte d'augmentation du nombre de demandes de remboursement de crédit de TVA (+2,9 % entre 2015 et 2016, +0,82 % entre 2016 et 2017), le nombre de demandes traitées en plus de 30 jours diminue fortement de plus de 10 % (137 668 demandes en 2016 contre 123 151 demandes en 2017). C'est dire que la charge supplémentaire a été absorbée par les services dans les délais respectant l'objectif.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Au total, l’action concertée des services de contrôle et de gestion a permis le maintien à un niveau satisfaisant des délais de traitement des demandes déposées, permettant de concilier la sécurisation des demandes de remboursements de crédits de TVA et la restitution rapide aux entreprises de leurs créances.
 
@@ -432,7 +419,6 @@ Le contentieux lié à la prime pour l’emploi est désormais très marginal (m
 Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2016 pour cette contribution, est stable (9 514 dégrèvements prononcés en 2017 sans intervention du service contre 7 215 en 2016). La non-détention de poste reste le premier motif de dégrèvement en nombre d’affaires et en montants dégrevés (hors télécorrection, respectivement 52,6 % et 52,9 %).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -494,10 +480,8 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 21 -->
 
 <!-- tableau id=p021-t256 pages=21-22 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -555,10 +539,8 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 23 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -615,10 +597,8 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 25 -->
 
 <!-- tableau id=p025-t256 pages=25-26 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -673,10 +653,8 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -700,7 +678,6 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 (*) y.c. FDC et ADP
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -723,7 +700,6 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -782,7 +758,6 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
@@ -799,7 +774,6 @@ Pour la CAP, le recours à la procédure de télécorrection, mise en place en 2
 La prévision de la LFI 2017 tient compte de l'amendement qui annule la hausse de 1€ de contribution à l'audiovisuel public (estimée à 4 M€).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 <!-- tableau id=p031-t161 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -835,7 +809,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -869,7 +842,6 @@ Chaque année, à partir d’hypothèses macro-économiques, une prévision de l
 - des REIS (restitutions d’excédents d’impôt sur les sociétés), pour les entreprises créditrices au moment de la liquidation de leur exercice.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 33 -->
 
 Les dépenses comptabilisées dans la sous-action 200-11-01 correspondent aux REIS budgétaires de l’année concernée. Lors de l’établissement du PAP 2017, la croissance du bénéfice fiscal des entreprises au titre de 2016 n’étant pas encore connue, elle était alors estimée à +3,7 %. Le PAP 2018 intègre une connaissance plus fine de l’évolution du bénéfice fiscal en 2016, estimée à partir des recouvrements d’acomptes et de la majeure partie du solde, à +6,4 %. Cette révision a un impact substantiel sur la sous-action 200-11-01 en induisant moins de dépenses que prévu dans le PAP 2017 pour près de 1,0 Md€.
 
@@ -904,7 +876,6 @@ La prévision a été augmentée dans le cadre du PLFR 2017 sur la base de la d�
 In fine, l’exécution est conforme à la prévision inscrite en PLFR 2017.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p034-t150 pages=34 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -953,7 +924,6 @@ La prévision a été revue à la hausse dans le cadre du PLFR pour 2017 pour te
 In fine, l’exécution s’inscrit en sensible plus-value par rapport à la prévision du PLFR 2017 (+478 M€), cette plus-value s’expliquant par de moindres restitutions de créances de CICE, notamment près de 200 M€ concernant le millésime 2013.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 35 -->
 
 Pour mémoire, l’exécution 2017 se décompose de la façon suivante :
 
@@ -1008,7 +978,6 @@ Dans le cadre du PLFR 2017, la hausse de la cible prend en compte l’actualisat
 In fine, l’exécution est quasi égale à la prévision du PLFR 2017.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p036-t150 pages=36 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1061,7 +1030,6 @@ La dépense 2017 se décompose de la façon suivante :
 - dépense de 966 M€ au titre des dépenses autres que celles afférentes aux contentieux susvisés.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 37 -->
 
 ### Sous-action 13-04 : Taxe sur la valeur ajoutée : dégrèvements et restitutions
 
@@ -1116,7 +1084,6 @@ In fine, l’exécution s’inscrit en plus-value par rapport à la cible révis
 Dans la dépense 2017, les admissions en non-valeur afférentes à la TVA représentent 1 158 M€ (1 243 M€ en 2016) ; celles relatives à l’impôt sur les sociétés s’élèvent au total à 211 M€ (267 M€ en 2016).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Sous-action 13-08 : Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Dations en paiement, intérêts moratoires, remises de débets
 
@@ -1151,7 +1118,6 @@ La dépense comprend notamment 545 M€ au titre des intérêts moratoires relat
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 201 -->
 
 # Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
@@ -1167,7 +1133,6 @@ La dépense comprend notamment 545 M€ au titre des intérêts moratoires relat
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1192,7 +1157,6 @@ Enfin, l’exécution de l’action 04 s'inscrit en baisse entre 2016 et 2017 (-
 ### INDICATEUR 1.1 Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1231,7 +1195,6 @@ Ce bon résultat atteste de la mobilisation et de la réactivité des services l
 Le premier motif de dégrèvement demeure celui des erreurs d’affectation à la suite d’une non-déclaration ou d’une mauvaise gestion des déménagements (52,8 % en nombre d’affaires et 54,2 % en montants dégrevés).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1278,7 +1241,6 @@ Le premier motif de dégrèvement demeure celui des erreurs d’affectation à l
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 43 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1317,7 +1279,6 @@ Le premier motif de dégrèvement demeure celui des erreurs d’affectation à l
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p044-t237 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1338,7 +1299,6 @@ Le premier motif de dégrèvement demeure celui des erreurs d’affectation à l
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 45 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1361,7 +1321,6 @@ Le premier motif de dégrèvement demeure celui des erreurs d’affectation à l
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1398,7 +1357,6 @@ Le premier motif de dégrèvement demeure celui des erreurs d’affectation à l
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
 <!-- tableau id=p047-t161 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1434,14 +1392,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant négatif de 19 842 euros de restes à payer, non significatif, provient d'une difficulté de gestion informatique du programme qui ne peut être corrigée à temps pour l'élaboration du RAP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1484,7 +1440,6 @@ In fine, l’exécution s’inscrit en ligne (+28 M€) par rapport au PLFR pour
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p050-t162 pages=50 -->
 - **Titre** : ACTION N° 02 Taxes foncières
@@ -1533,7 +1488,6 @@ La caractéristique de cette action est le poids d’un seul dispositif, le plaf
 Le coût de l’action 3 prévu dans le cadre de la LFI pour 2017 est de 3,707 Md€.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 51 -->
 
 La prévision de la LFI pour 2017 (3,70 Md€) a été établie à partir de l’estimation actualisée de la dépense 2016 (3,97 Md€), en retenant les hypothèses suivantes :
 

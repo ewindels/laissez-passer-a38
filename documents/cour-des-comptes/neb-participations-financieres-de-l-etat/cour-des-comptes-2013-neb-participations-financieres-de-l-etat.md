@@ -85,7 +85,6 @@ En dépenses, en 2013, la plus grande part des crédits votés en LFI était dé
 Afin de permettre à l’APE de reporter en 2014 le solde du CAS PFE sur le programme 731 et non sur le programme 732 implicitement en sommeil, la LFR a ouvert 2,1 Md€ de crédits supplémentaires sur le programme 731 et en a annulé 4 Md€ sur le programme 732.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### 2 - Une exécution budgétaire 2013 marquée par des recettes de cession élevées et des dépenses importantes financées par des dotations budgétaires
 
@@ -104,7 +103,6 @@ D’autres dépenses transitant par le CAS PFE ont également financé des entit
 S’agissant de ces dernières, le caractère patrimonial des dotations en capital de 49 M€ de l’action « Prêts numériques » et de 21 M€ de l’action « Prêts à l’industrialisation des projets de R&D issus des pôles de compétitivité » (dont l’objet est de garantir Bpifrance Financement contre les risques de défaillance sur leurs prêts) n’est pas établi. Le financement par le CAS PFE suppose en effet que l’État reçoive un actif financier (titres ou créance) dont il peut raisonnablement espérer un retour futur (augmentation de la valeur de sa participation, dividendes, intérêts…). Or les conventions entre l’État et BPI-Groupe ne prévoient comme retour sur investissement pour l’État qu’un éventuel reversement par l’opérateur du solde disponible sur le fonds de garantie après extinction des risques sur les prêts consentis.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 7 -->
 
 Ces versements au Programme d’investissements d’avenir d’un montant total de 70 M€ ne paraissent pas par conséquent ressortir du CAS PFE. De même, si l’article 48 de la loi de finances pour 2006 n’exclut pas la possibilité de souscrire à des titres émis par une association, le versement de 110 M€ à l’AFPA est discutable au regard de sa situation financière structurellement déficitaire.
 
@@ -119,7 +117,6 @@ En raison de l’incapacité à réduire les dépenses budgétaires d’un monta
 Cette solution est toutefois conforme à la jurisprudence du Conseil constitutionnel qui, dans sa décision 2006-538 DC du 13 juillet 2006, a précisé « que les reprises par l'État de dettes d'organismes publics ou privés constituent des opérations de trésorerie ».  Par ailleurs, elle est neutre sur le montant de la dette publique, l’EPFR étant une administration publique.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### 4 - Appréciation de la Cour sur la gestion de la mission en 2013
 
@@ -136,7 +133,6 @@ Les indicateurs de l’objectif 2 montrent que les cessions ont été réalisée
 En 2013, les recettes de cession (2 751 M€) ont été supérieures au montant des dépenses non couvertes par des dotations budgétaires (1 531 M€). L’accroissement de 1,2 Md€ du solde reporté à la fin de l’exercice 2013 (2 787 M€) a amélioré la soutenabilité du CAS PFE au regard des engagements de l’État. Les marges de manœuvre sont néanmoins limitées, dans l’hypothèse où l’État devrait remplir des engagements non prévus à ce stade.
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 9 -->
 
 ##### _________ LES PRINCIPALES RECOMMANDATIONS ________
 
@@ -157,7 +153,6 @@ Le périmètre de l’APE est défini limitativement2 et ne concerne que les ent
 [^1]: 1 « Les opérations de nature patrimoniale liées à la gestion des participations financières de l’Etat, à l’exclusion de toute opération de gestion courante, sont, de droit, retracées sur un unique compte d’affectation spéciale. » 2 Le décret n° 2004-963 du 9 septembre 2004, portant création de l’APE, modifié par les décrets du 31 janvier 2011 et du 5 juin 2013 comporte une annexe définissant le périmètre de l’APE.
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 11 -->
 
 La politique de l’État actionnaire est exercé par le Commissaire aux participations de l’État3 rattaché directement au ministre chargé de l’économie, et depuis 2012 sous l’autorité conjointe du ministre de l’Économie et des Finances et du ministre du Redressement productif sur l’Agence des participations de l’État selon des modalités d’exercice précisées par l’arrêté du Premier ministre du 29 juin 20124.
 
@@ -174,7 +169,6 @@ Institué par l’article 21 de la loi organique du 1er août 2001 relative aux 
 [^3]: 3 David Azema a été nommé à compter du 1er septembre 2012. 4 « Le service à compétence nationale Agence des participations de l’État agit sous l’autorité conjointe du ministre de l’Économie et des Finances et du ministre du Redressement productif : - pour toute question relevant de la stratégie industrielle d’une entreprise ou d’un organisme figurant sur la liste annexée au décret du 9 septembre 2004 susvisé, à l’exception des entreprises relevant du secteur bancaire ou des assurances ; - pour l’ensemble des questions recouvrant des enjeux de politique industrielle et dont la portée excède le périmètre d’une seule des entreprises et organismes figurant sur la liste annexée au décret du 9 septembre 2004 susvisé. » 5 Selon les termes du rapport relatif à l’Etat actionnaire, « La politique conduite par l’État actionnaire a connu une évolution profonde, consistant à mettre au premier plan la vision industrielle du pilotage de ses participations et à affirmer pour les entreprises concernées une stratégie de développement industriel et économique claire de long terme, dans le respect des intérêts patrimoniaux de l’État et de l’objet social de chacune de ses participations. »
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 \1. en recettes, tout produit des cessions par l’État de titres, parts ou droits de sociétés qu’il détient directement, les produits des cessions de titres, parts ou droits de sociétés détenus indirectement par l’État qui lui sont reversés, les reversements de dotations en capital, produits de réduction de capital ou de liquidation, les remboursements des avances d’actionnaires et créances assimilées, les remboursements de créances résultant d’autres interventions financières de nature patrimoniale de l’État et les versements du budget général. 2. en dépenses, les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État, les dotations au Fonds de réserve pour les retraites, les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements, financiers, de nature patrimoniale de l’État, les achats et souscriptions de titres, parts ou droits de sociétés et les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées.
 
@@ -189,7 +183,6 @@ Le texte organique exclut explicitement toute opération de gestion courante qui
 [^6]: 6 Loi de finances du 30 décembre 2005 pour 2006.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 13 -->
 
 En recettes, ce compte peut, par exception prévue à l’article 21 de la LOLF, être alimenté sans limite par des versements du budget général.
 
@@ -208,7 +201,6 @@ Cette dernière inscription de 4 Md€ pouvait cependant paraître théorique co
 [^7]: 7 Y compris remboursement. 8 Le portefeuille de participations cotées de l’État représentait 60 Md€ de capitalisation boursière au 31 août 2012. 9 La législation impose notamment à l’Etat de détenir plus de 70 % du capital d'Electricité de France, la majorité du capital d’ADP et plus du tiers du capital de Gaz de France.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t191 pages=14 -->
 - **Titre** : Prévisions de recettes et de crédits en 2013 (en €)
@@ -234,7 +226,6 @@ Dans la perspective d’une dépense nulle au profit du désendettement de l’�
 Parallèlement à l’annulation de 4 000 M€ dédiés au désendettement de l’État et de ses établissements publics, la LFR organisait la reprise de la dette de l’EPFR par l’État pour un montant de 4 480 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 15 -->
 
 <!-- tableau id=p015-t191 pages=15 -->
 - **Titre** : Prévisions de recettes et de crédits en 2013 (en €)
@@ -269,7 +260,6 @@ Parallèlement à l’annulation de 4 000 M€ dédiés au désendettement de l�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Sur l’exercice 2013, le CAS PFE affiche un solde positif de 1 220 M€. Le solde cumulé, d’un montant de 2 787 M€, fait à nouveau l’objet d’un report intégral sur 2014.
 
@@ -306,7 +296,6 @@ Le montant des recettes s’est élevé au total à 11 091 M€ pour une prévis
 Ces 11 091 M€ de recettes provenaient de produits de cession pour 2 751 M€ et de versement du budget général pour 8 340 M€ d’autre part.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 17 -->
 
 ##### Produits de cession (2 751 M€) :
 
@@ -333,7 +322,6 @@ L’exercice 2013 a été marqué par 3 opérations de cession significatives me
 − Cession de la totalité des titres SNPE détenue par l'État pour 3 M€ au GIAT ; 10 Un versement de dividende par la SOGEPA aurait alimenté le budget général. L’option de la réduction de capital a permis d’abonder le CAS PFE. La SOGEPA a par ailleurs payé un impôt de 319 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 − Produit de cession des 300 000 actions GARDEL détenues par l'AFD pour le compte de l'État pour 2,5 M€
 
@@ -360,7 +348,6 @@ Les dépenses se sont élevées à 9 871 M€ sur le programme 731 pour une pré
 [^11]: 11 Mais 2 900 M€ de cessions sur le seul programme 731 (LFI et LFR). 12 Y compris le paiement par la SOGEPA d’un impôt de 319 M€. 13 A comparer à une augmentation du CAC sur la même période de 17,99 %.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 19 -->
 
 <!-- tableau id=p019-t191 pages=19 -->
 - **Titre** : Répartition des dépenses et des recettes (en €)
@@ -390,7 +377,6 @@ Les dépenses du programme 731 ne répondant pas à des engagements internationa
 − Le solde de l’augmentation de capital de La Poste a été versé en 2013. Conformément à la décision du Ministre du 4 avril 2011 relative à la souscription de l’État à l’augmentation de capital de La Poste, l’intégralité des 155 555 554 bons de souscription d’actions attachés aux actions assorties de bons de souscription d’actions précédemment libérées a été exercée, entraînant la souscription des 44 444 444 actions sous-jacentes d’une valeur unitaire de 6 euros. Un montant de 266 M€ a été versé à La Poste le 15 avril 2013, et les actions ordinaires nouvelles ainsi souscrites et détenues par l’État ont été dès lors entièrement libérées ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 − Les fonds propres de l’EPIC BPI-Groupe ont été augmentés d’un montant de 383,3 M€ afin de lui permettre de souscrire à l’augmentation de capital de BPI-Groupe SA ;
 
@@ -407,7 +393,6 @@ Les entités suivantes dans lesquelles l’État a investi ne ressortent pas du 
 − Il a été décidé de souscrire à l’émission de titres subordonnés à durée indéterminée de la Société d’Initiatives et de Coopération Agricoles Développement (SICA Développement) Saint-Pol-de-Léon, pour un montant de 75 M€, représentant 750 000 titres subordonnés à durée indéterminée de 100 € de valeur nominale. Les TSDI étant assimilés à des quasi fonds propres dans le bilan de la société, cette dépense paraît répondre aux dispositions de l’article 48 de la loi de finances pour 2006 qui le CAS PFE retrace en dépenses « d) les achats et souscriptions de titres, parts ou droits de sociétés » ;
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 21 -->
 
 − L’État a souscrit à l’émission de titres associatifs de l’Association nationale pour la Formation Professionnelle des Adultes (AFPA) pour un montant de 110 000 000 €, représentant 1 100 obligations de 100 000 euros chacune. Si ces titres obligataires peuvent pour une association être assimilés à des fonds propres, leur souscription par l’État dans le cadre du CAS PFE suscite des interrogations. Si l’article 48 de la loi de finances pour 2006 n’exclut pas la possibilité pour le CAS PFE de souscrire à des titres d’association, il n’en demeure pas moins qu’en application de son alinéa 2 c), l’investissement doit être de nature patrimoniale. Or l’AFPA qui a bénéficié pour son financement de subventions de l’État assimilables à des fonds propres et dont le montant est désormais limité par les règles de la concurrence est dans une situation financière structurellement déficitaire14. Aussi, la souscription de titres associatifs de l’AFPA peut-elle apparaître dans ces conditions comme un substitut au versement d’une subvention d’exploitation par le budget général ;
 
@@ -420,7 +405,6 @@ Les entités suivantes dans lesquelles l’État a investi ne ressortent pas du 
 Les dépenses du Programme d’investissements d’avenir ressortent du champ du CAS PFE pour autant qu’elles constituent des opérations patrimoniales. 14 Rapport sur l’AFPA de la Cour des comptes en application de l’article 58-2° de la loi organique du 1er août 2001 relative aux lois de finances (LOLF).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 − Dans le cadre du redéploiement des investissements d’avenir et conformément à deux décisions du Premier ministre en date du 26novembre 2013, 200 M€ ont été redéployés depuis l’action « Développement des réseaux à très haut débit » et 94,7 M€ depuis l’action « Augmentation des fonds propres d’OSEO » vers l’action « Capital risque- Capital développement technologique » soit une dépense totale de 294,7 M€ ;
 
@@ -429,7 +413,6 @@ Les dépenses du Programme d’investissements d’avenir ressortent du champ du
 [^15]: 15 Convention du 3 décembre 2013 entre l’Etat et BPI-groupe relative au programme d’investissements d’avenir, JORF du 5 décembre 2013. 16 Note pour les Ministres du DB et du DG de l’APE du 18 juillet 2006. 17 Article 2.6 de la Convention précitée.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 23 -->
 
 − Frais, commissions et taxes liés aux opérations en capital concernant Dexia (95 200 €), Safran (108 390 €), ADP (2 195 760,32 €), Areva (750 €) et Dassault Aviation (1 501,79 €) pour un total de 2,4 M€ ;
 
@@ -446,7 +429,6 @@ Les dépenses du Programme d’investissements d’avenir ressortent du champ du
 − Suite aux décisions prises dans le cadre du G20 de Londres (avril 2009), la France s’est engagée à participer à la recapitalisation sur 5 ans du système des banques multilatérales de développement. En 2013, 54,1 M€ ont été appelés dans le cadre du versement de la 18 L’article 3.6 de la Convention du 15 octobre 2013 prévoit le retour sur investissement pour l’Etat du solde éventuellement disponible sur le fonds de garantie. 19 L’Etat est redevable à la taxe sur les transactions financières.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 contribution française aux augmentations de capital des banques multilatérales de développement - Banque asiatique de développement (12 173 449,93 €), Banque africaine de développement (14 240 296,04 €), Banque interaméricaine de développement (4 770 263,04 €) et la Banque internationale pour la reconstruction et le développement (22 903 127,16 €).
 
@@ -467,7 +449,6 @@ Depuis 2007, aucun remboursement n’avait été réalisé en raison de l’insu
 Selon l’exposé des motifs de la LFR, cette solution a été retenue car un versement du budget général aurait affecté la norme de dépense de l’État et qu’il apparaissait impossible de compenser un tel versement par 20 Dissoute depuis par le décret n° 2010-1271 du 25 octobre 2010.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 25 -->
 
 des efforts symétriques sur le périmètre de la norme de dépense, qui auraient dû reposer sur des économies pérennes pour couvrir une dépenses exceptionnelle.
 
@@ -488,7 +469,6 @@ Il convient d’être vigilant à l’égard d’une interprétation extensive d
 La souscription par l’État pour un montant de 110 M€ à l’émission de titres associatifs de l’Association nationale pour la Formation Professionnelle des Adultes (AFPA) en présente formellement les 21 La LFR pour 2013 n’a pas fait l’objet d’un recours sur ce motif devant le Conseil constitutionnel qui par ailleurs n’a pas soulevé le moyen d’office dans sa décision n° 2013-684 DC du 29 décembre 2013.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 caractéristiques, tout en suscitant des interrogations, au regard de la situation financière structurellement déficitaire de l’AFPA.
 
@@ -501,7 +481,6 @@ Le premier objectif des indicateurs de performance associés au programme 731 es
 Ils ne sont liés que marginalement aux mouvements effectués sur le CAS PFE et ne couvrent pas les participations financières de l’État hors champ de l’APE qui ont pourtant fait l’objet ces dernières années des plus importantes dotations financières (MES, BEI). La mesure de la performance des politiques ainsi financées devrait plutôt être recherchée dans le cadre des programmes budgétaires qui les ont initiées.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 27 -->
 
 <!-- tableau id=p027-t203 pages=27 -->
 - **Titre** : Indicateurs de performance de l’objectif 1 du programme 731
@@ -521,7 +500,6 @@ Les données définitives relatives aux comptes combinés 2013 ne seront disponi
 Le deuxième indicateur de performance a pour objet d’évaluer si les cessions ont été réalisées dans des conditions optimales et dans les meilleures conditions de coût pour l’État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t191 pages=28 -->
 - **Titre** : Indicateurs de performance de l’objectif 2 du programme 731
@@ -547,7 +525,6 @@ Hors engagements financés par des dotations en provenance du budget général (
 [^22]: 22 Les cessions de la SOGEPA remontées au CAS PFE ont représenté 31 % des produits de cession. La cession par la SOGEPA d’actions EADS à EADS le 14 avril 2013 a été réalisée avec un écart de -7,94 % par rapport à la valeur boursière moyenne sur les 30 jours précédents l’opération et n’est donc pas intégrée dans les indicateurs de performance.
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 29 -->
 
 - EPIC BPI-Groupe : 1,15 Md€ à verser d’ici juillet 2018, sans échéancier connu à ce stade ;
 
@@ -572,7 +549,6 @@ L’APE a fait le choix, de manière constante, de retenir un montant « notionn
 [^23]: 23 La souscription à l’augmentation de capital de Peugeot par exemple.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 L’APE estime que la proposition de mettre en cohérence les crédits du CAS PFE soit avec le niveau des cessions constatées lors des précédentes lois de règlement, soit avec la valeur du portefeuille de participations cotées de l’État n’apporteraient pas le supplément de lisibilité souhaitée car elle présenterait le risque à terme de minorer les capacités d’action du programme.
 
@@ -593,7 +569,6 @@ Compte tenu du choix retenu d’une reprise par la dette par l’État intervenu
 Les recommandations formulées au titre de l’exercice 2013 sont les suivantes :
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 31 -->
 
 Recommandation n°1 : N’utiliser le CAS PFE que pour des opérations de nature patrimoniale, notamment pour ce qui concerne les versements de fonds au Programme d’investissements d’avenir ;
 

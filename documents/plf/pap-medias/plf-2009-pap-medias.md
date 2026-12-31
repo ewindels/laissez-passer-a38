@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -94,7 +93,6 @@ Sauf indication contraire, les montants de crédits figurant dans les tableaux d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Mission Médias 7 -->
 
 ### MISSION
 
@@ -105,7 +103,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2009 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -128,7 +125,6 @@ Les crédits alloués à la mission « Médias » s’élèvent à 1 012,2 M€ 
 - les crédits alloués au programme 312 « Soutien à l’expression radiophonique locale » s’établiront à 26,5 M€ en 2009 afin de maintenir le niveau d’aide 2008, tout en tenant compte des besoins nouveaux liés au lancement de la radio numérique, dont le déploiement progressif nécessite une augmentation des crédits en 2010 (+ 0,5 M€), puis en 2011 (+ 0,5 M€) ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Médias 9 -->
 
 - les crédits alloués au programme 313 « Contribution au financement de l’audiovisuel public » s’élèvent à 473 M€ (TTC) en 2009, soient 450 M€ (TTC) pour France Télévisions et 23 M€ (TTC) pour Radio France. La compensation versée à France Télévisions progressera ensuite de + 1,75% en 2010 et 2011, entraînant une hausse de 7,9 M€ en 2010 puis 8,1 M€ en 2011 des crédits du programme.
 
@@ -137,7 +133,6 @@ Les crédits alloués à la mission « Médias » s’élèvent à 1 012,2 M€ 
 La mission « Médias » sera marquée par des réformes ambitieuses sur la période 2009-2011. Le programme 115 « Audiovisuel extérieur de la France », qui réunit les crédits destinés aux différentes entreprises de l’audiovisuel extérieur de la France, à savoir la holding Audiovisuel Extérieur de la France (AEF) et les sociétés France 24, RFI et TV5 Monde, permet de regrouper les crédits nécessaires à la mise en œuvre de la réforme de l’audiovisuel extérieur de la France, décidée par le Président de la République. Cette réforme vise à améliorer la cohérence, la lisibilité et l’efficacité de la politique audiovisuelle extérieure française. Elle a également pour objectif de moderniser et mieux coordonner les actions des sociétés France 24, RFI et TV5 Monde, en particulier à travers la mise en place de synergies entre ces trois opérateurs. Le programme 180 « Presse » permet à l’État de respecter les engagements souscrits dans le cadre des différentes conventions conclues, et notamment, l’accord avec La Poste et les éditeurs de presse sur le transport postal de presse, signé le 23 juillet 2008, et le contrat d’objectif et de moyens avec l’AFP, actuellement en cours de finalisation. Par ailleurs, il permettra de financer les évolutions qui seront dégagées des travaux conduits dans le cadre des prochains états généraux de la presse afin d’accompagner le secteur au plus près de ses nouvelles contingences. Le programme 312 « Soutien à l’expression radiophonique locale » connaîtra également une réforme importante afin de créer des aides spécifiques destinées aux radios associatives qui seront diffusées en mode numérique, afin de garantir leur présence dans le futur paysage radiophonique. Enfin, la création du programme 313 « Contribution au financement de l’audiovisuel public » participe de la mise en œuvre de la réforme de la télévision publique avec la suppression de la publicité sur les antennes de France Télévisions à partir de 2009. En outre, et dans une moindre mesure, le programme 313 supporte la compensation que l’État versera à Radio France en lien avec la modification de son régime publicitaire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -163,7 +158,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES CRÉDITS Mission Médias 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -183,7 +177,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -211,7 +204,6 @@ Avertissement
 # PROGRAMME 180
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 Programme n° 180 Presse 15 -->
 
 ### PROGRAMME 180
 
@@ -229,7 +221,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Presse Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -248,7 +239,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 - Objectif n° 1 : Contribuer au développement de l’Agence France-Presse - Objectif n° 2 : Veiller à l’efficacité de la gestion de l’AFP Le premier indicateur de l’objectif n° 1 été rénové afin de s’adapter à la politique commerciale de l’Agence pour développer les produits et les marchés à plus fort potentiel et permettra de mesurer le degré de réalisation des objectifs fixés dans le COM. Les autres indicateurs, tout en demeurant inchangés, tiendront compte pour la période couverte jusqu’en 2012 des perspectives de croissance dynamique que l’Agence s’est engagée à atteindre.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 180 Presse 17 -->
 
 ### Par ailleurs, l’année 2009 pourrait voir évoluer certains dispositifs d’aides publiques existants, à la lumière des travaux qui seront conduits dans le cadre des Etats généraux de la presse, au cours du dernier trimestre 2008. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -283,7 +273,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 ### INDICATEUR 5.2 Part de l’aide publique globale accordée à la presse quotidienne d’information politique et générale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -310,7 +299,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 19 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -335,7 +323,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -351,7 +338,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 21 -->
 
 ### DÉPENSES FISCALES1
 
@@ -384,7 +370,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p022-t137 pages=22 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -400,7 +385,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 180 Presse 23 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -421,7 +405,6 @@ Action n°01 (39,14%)
 Action n°02 (60,86%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -432,7 +415,6 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 ACTION n° 02 : Aides à la presse
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 180 Presse 25 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -447,7 +429,6 @@ Sont présentés dans cette action les abonnements souscrits par les administrat
 Cette action regroupe les crédits du programme consacrés aux aides directes à la presse écrite. Elle vise à favoriser l’information du citoyen et à conforter les conditions du pluralisme du débat démocratique, auquel la presse écrite apporte une contribution essentielle. Les leviers d’intervention dont dispose la direction du développement des médias, en charge de cette action, prennent la forme d’aides à la diffusion, d’aides au pluralisme et d’aides à la modernisation du secteur, chacune de ces aides faisant l’objet d’une présentation détaillée dans la partie du PAP consacrée à la justification des crédits. L’existence de dispositifs ciblés permet d’apporter une réponse adaptée à chacun des besoins du secteur. Les aides à la diffusion comprennent une aide au transport postal de la presse, une aide à la SNCF pour le transport de presse, une aide à la distribution et à la promotion de la presse française à l’étranger et une aide au portage. L’essentiel de ces dispositifs ont été révisés au cours des dernières années afin d’assurer un meilleur ciblage et une plus grande efficacité des aides (concentration de l’aide à la SNCF sur les seuls quotidiens d’information politique et générale ; détermination de pays prioritaires et de seuils d’éligibilité pour l’aide à la distribution et à la promotion de la presse française à l’étranger). En 2008, ce mouvement a été poursuivi avec le ciblage de la première section de cette dernière aide sur la presse d’information politique et générale. Les aides au pluralisme comprennent une aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires et une aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces. Outre les subventions versées dans ce cadre, les titres éligibles à ces aides bénéficient également d’une majoration de l’aide postale et, depuis 2005, de taux de subvention majorés dans le cadre du fonds d’aide à la modernisation (cf. infra) et de seuils spécifiques dans le cadre du fonds d’aide à la distribution et à la promotion de la presse française à l’étranger. Se range également dans la catégorie des aides au pluralisme, l’aide à la presse hebdomadaire régionale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 A ces instruments traditionnels, ont été récemment ajoutés de nouveaux dispositifs destinés à favoriser la modernisation du secteur pour répondre à ses faiblesses structurelles (importance excessive des coûts de fabrication, déficiences du circuit de distribution, problèmes économiques et sociaux affectant le réseau des diffuseurs) :
 
@@ -462,7 +443,6 @@ A ces instruments traditionnels, ont été récemment ajoutés de nouveaux dispo
 - l’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale qui permet le soutien des projets de développement du secteur notamment ceux concernant la mutation vers le numérique.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -499,7 +479,6 @@ Précisions méthodologiques : Les marchés à fort potentiel de croissance comp
 Précisions méthodologiques : Les chiffres sur le réalisé sont donnés au taux de change réel. Les prévisions sont données au taux de change du COM et ressortent du budget prévisionnel de l’Agence.  NB : Le montant des abonnements de l’État diffère de l’inscription en loi de finances dans la mesure où il est ici exprimé hors taxes. Sources des données : AFP, données certifiées par le commissaire aux comptes s’agissant du réalisé.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 2 : Veiller à l’efficacité de la gestion de l’AFP
 
@@ -532,7 +511,6 @@ Précisions méthodologiques : Les chiffres sur le réalisé sont donnés au tau
 Cet objectif est décliné à travers deux indicateurs qui visent à mesurer concrètement l’impact des aides directes à la presse. D’une part, l’évolution de la diffusion des titres les plus aidés, pris dans leur ensemble ; d’autre part, l’évolution de la diffusion des titres aidés à faibles ressources publicitaires et de petites annonces qui constituent le « cœur de cible » du dispositif d’aides publiques en faveur de la diffusion de la presse. La cible retenue pour ces deux indicateurs, à savoir la stabilité de la diffusion des titres concernés, constitue un véritable critère de performance compte tenu de la tendance lourde, observable depuis plusieurs années, d’une forte érosion des ventes. Si la tendance s’inverse en 2007, année marquée par des échéances électorales majeures, l’économie de la presse reste toutefois fragile et son redressement très sensible ne pourrait être que provisoire. Plus précisément, s’agissant du premier indicateur, il permet d’observer que la diffusion des titres les plus aidés en 2007 progresse de près de 3,5 % entre 2006 et 2007 quand la progression de la diffusion (en volume) qui touche l’ensemble de la presse écrite payante progresse sur cette même période de 1,7 % d’après l’enquête réalisée en août
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 29 -->
 
 2008 par le département des statistiques, des études et de la documentation de la direction du développement des médias. S’agissant du deuxième indicateur, son évolution sur la période 2006-2007 permet d’observer une érosion des ventes des titres bénéficiant des aides au pluralisme d’environ 4 %. Toutefois, cette évolution est nettement moins marquée (-0,5 %) si l’on exclut la situation particulière d’un des titres de Play bac presse, Quoti, dont la parution s’est arrêtée en juin 2007. On observe ainsi que la presse aidée bénéficie plus largement que ses concurrentes de la légère embellie des ventes en 2007.
 
@@ -563,7 +541,6 @@ Précisions méthodologiques : L’indicateur présente l’évolution de la dif
 Ce deuxième objectif assigné à la politique publique des aides directes à la presse est décliné à travers deux indicateurs qui visent à faire apparaître la diversité des titres de presse contribuant le plus significativement à l’information du citoyen et au débat démocratique. Sont ainsi observées : d’une part, l’évolution du nombre total de titres nationaux et locaux d’information politique et générale (IPG), toutes périodicités confondues (dits titres ciblés) ; d’autre part, l’évolution du nombre de quotidiens nationaux et locaux d’information politique et générale. Le rôle de l’État en la matière ne saurait être d’agir sur la création de titres nouveaux, et se limite par conséquent à préserver les conditions actuelles d’expression du pluralisme en luttant contre les disparitions de titres. C’est pourquoi la cible assignée aux deux indicateurs retenus est la stabilité par rapport au dernier réalisé. Les résultats détaillés ci-après démontrent qu’effectivement, le dispositif de ciblage n’a pas d’impact mesurable sur les créations de titres d’IPG (celles-ci dépendant largement du contexte économique du secteur) mais contribuent à maintenir le nombre de titres d’IPG et ont un impact qualitatif en incitant la presse d’information à enrichir son contenu relevant du caractère d’IPG. La progression favorable des deux indicateurs constatée depuis 2005, s’est poursuivie en 2007, bien au-delà des prévisions initiales pour ce qui concerne le premier indicateur. Plus précisément, le solde positif de 9 titres d’information politique et générale supplémentaires s’explique par le ciblage nouvellement accordé à 18 titres, dont la plupart correspond à des titres précédemment admis au bénéfice du régime économique de la presse de droit commun et dont le contenu éditorial a évolué dans un sens conforme au caractère d’IPG, tandis que 9 perdaient leur ciblage (suite à des fusions, à une cessation de parution ou a un changement de périodicité). D’une manière générale, la presse hebdomadaire régionale reste en 2007 la famille de presse qui rassemble le plus de titres ciblés (63 % du total) et qui évolue le plus d’une année sur l’autre (en ciblages et déciblages), tandis que la presse magazine d’information enregistre une évolution positive. Pour ce qui concerne les quotidiens d’information politique et générale, l’évolution provient exclusivement de la presse quotidienne locale, le nombre de quotidiens nationaux d’information politique et générale demeurant inchangé. La presse quotidienne d’IPG demeure cette année encore la deuxième famille la plus représentée au sein de la presse ciblée. Ainsi, les indicateurs relatifs à la presse d’IPG reflètent l’évolution du secteur lui-même, notamment la relative vitalité de la presse hebdomadaire régionale et de la presse magazine.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 4.1 : Nombre de titres d’information politique et générale
 
@@ -592,7 +569,6 @@ Sources des données : Enquête réalisée par le département des statistiques,
 Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides publiques à la presse est au cœur de la démarche du programme 180. Deux indicateurs s’efforcent de mesurer le degré d’atteinte de cet objectif. Le premier mesure l’effet de levier des principales aides au projet accordées dans le cadre du programme presse : l’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale, l’aide au développement des services en ligne des entreprises de presse, l’aide à la modernisation des diffuseurs de presse. On constate ainsi qu’avec un euro d’argent public, on finance des projets d’un montant quatre fois supérieur avec un impact déterminant sur la capacité du secteur à mettre en œuvre les réformes nécessaires de ses processus de production et de son cycle de distribution et plus récemment à franchir le saut technologique vers le numérique. Ainsi, les projets permettant le passage au numérique des titres de presse font l’objet d’un soutien marqué dans le cadre du fonds d’aide à la modernisation de la presse et bien sûr du fonds d’aide au développement des services en ligne dont c’est la mission première. Par ailleurs, les projets de modernisation informatique des points de vente des diffuseurs de presse concernent une part toujours plus importante (70 %) de l’ensemble des subventions accordées à ce titre.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 31 -->
 
 Le second indicateur mesure la part des aides attribuées chaque année aux quotidiens d’information politique et générale sur l’ensemble des aides. Faisant l’objet d’une adaptation constante afin de donner une vue plus complète de la politique de soutien à la presse, l’indicateur distingue aujourd’hui les aides directes et les aides indirectes. S’agissant des aides directes, du fait du resserrement progressif des dispositifs d’aide sur cette catégorie de titres conduit depuis ces dernières années (réforme en ce sens de l’aide à la SNCF, en 2008, de la 1ère section de l’aide à la distribution et à la promotion de la presse française à l’étranger), ce taux s’établit désormais à un niveau de 91 %, en nette augmentation par rapport à 2006. Ce chiffre atteint près de 98 % si l’on exclut l’aide postale, destinée au financement de l’ensemble de la presse d’information politique et générale, qui comprend donc les hebdomadaires nationaux. Avec un taux stable d’environ 37 %, le bénéfice des aides indirectes est en revanche moins concentré sur la presse quotidienne d’information politique et générale.
 
@@ -623,7 +599,6 @@ Précisions méthodologiques : L’effet de levier des aides à l’investisseme
 Précisions méthodologiques : En application de l’article 39 bis A du code général des impôts, sont assimilées aux quotidiens d’information politique et générale les publications hebdomadaires régionales. Dans un premier temps, l’indicateur relatif aux aides indirectes retrace les données concernant le taux « super-réduit » de TVA. Il sera progressivement étendu à l’ensemble des aides indirectes. L’indicateur est mesuré par le rapport entre le montant des aides accordées à la presse quotidienne d’information politique et générale et le montant total des aides. Sources des données : aides directes : DDM ; aides indirectes : DGI, retraitement DDM à partir de l’enquête statistique de la DDM
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -638,7 +613,6 @@ Précisions méthodologiques : En application de l’article 39 bis A du code g�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 33 -->
 
 <!-- tableau id=p033-t173 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -661,7 +635,6 @@ Précisions méthodologiques : En application de l’article 39 bis A du code g�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -711,7 +684,6 @@ Le nouveau contrat d’objectifs et de moyens (COM), qui doit lier l’État et 
 Le protocole d’accord signé le 23 juillet 2008 entre l’État, la presse et La Poste fixe le cadre des relations entre la presse et La Poste pour le transport et la distribution de la presse jusqu’en 2015. L’État y confirme la mission de service public du transport et de la distribution de la presse confiée à La Poste et pérennise son engagement financier pour une durée, historiquement longue, de sept ans. L’État souhaite ainsi continuer à garantir le pluralisme de la presse et sa diffusion postale sur l’ensemble du territoire, à des tarifs compatibles avec les équilibres économiques des acteurs. Les éditeurs de presse acceptent pour leur part une revalorisation importante des tarifs de transport et de distribution de la presse par la Poste pendant les sept prochaines années, dans un contexte économique tendu pour l’ensemble du secteur. Tout en proposant la création d’un tarif de service universel pour les éditeurs qui le souhaitent, le nouvel accord prévoit des tarifs différenciés pour la presse d’information politique et générale, qui contribue à la vitalité du débat démocratique dans notre pays. Afin de permettre la mise en œuvre de ce dispositif, l’État s’engage à apporter à La Poste une contribution annuelle qui sera de 242 M€ en 2009, 2010 et 2011, et évoluera ensuite selon la séquence suivante : 232 M€ en 2012, 217 M€ en 2013, 200 M€ en 2014, 180 M€ en 2015. Cette contribution continuera de faire l’objet d’une répartition des crédits entre le programme « Presse » et le programme « Développement des entreprises » de la mission « Développement et régulation économique ». Pour 2009, l’aide au transport postal, qui prévoit une contribution budgétaire de 242 M€, est répartie sur le programme « Presse » à hauteur de 83 M€ et sur le programme « Développement des entreprises » à hauteur de 159 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 35 -->
 
 - Sous action n° 1-2 : Réduction du tarif SNCF pour le transport de presse
 
@@ -726,7 +698,6 @@ Compte tenu des bouleversements que connaît actuellement le secteur de l’impr
 L’aide à la distribution et à la promotion de la presse française à l’étranger est destinée à faciliter la diffusion, hors de France, des quotidiens et des publications périodiques français qui apportent une contribution significative au rayonnement de la pensée et de la culture françaises. Les règles régissant le fonds d’aide à la distribution et à la promotion de la presse française à l’étranger sont fixées par le décret n° 2004-1311 du 26 novembre 2004. Ce fonds est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias. La 1ère section est destinée à encourager la réduction du coût du transport à l’étranger des titres diffusés par vente au numéro. Les crédits alloués au titre de cette 1ère section sont déterminés en fonction de la diffusion des titres concernés et de son évolution sur des zones géographiques prioritaires. Depuis 2008, cette section est recentrée sur la seule presse d’information politique et générale. La 2nde section est destinée à soutenir les actions de promotion de la presse française à l’étranger. L’aide de l’État prend la forme de remboursements partiels de frais liés au manque à gagner dû à la baisse des prix de vente, ainsi que ceux liés à la prospection et à la promotion des titres à l’étranger. Le montant total de crédits nécessaires pour financer cette aide en 2009 atteint 1 950 000 €.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### - Sous-action n° 1-5 : Aide au portage de la presse
 
@@ -741,7 +712,6 @@ L’aide aux quotidiens nationaux d’information politique et générale à fai
 L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés. Les règles régissant le fonds d’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces sont fixées par le décret n° 89-528 du 28 juillet 1989 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 37 -->
 
 L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens locaux répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales. L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la 1ère section mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal. Le total des crédits nécessaires pour financer l’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces est, pour 2009, de 1 400 000 €.
 
@@ -754,7 +724,6 @@ L’aide à la presse hebdomadaire régionale est destinée à conforter les tit
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004 a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé par la presse quotidienne nationale, régionale et départementale, destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. S’agissant de la presse quotidienne nationale, le décret n° 2005-1096 du 2 septembre 2005 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse parisienne. La convention cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et la branche a été signée le 30 septembre 2005. S’agissant de la presse quotidienne en régions, le décret n° 2006-657 du 2 juin 2006 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse quotidienne régionale et départementale. Les conventions cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et les branches ont été signées le 1er août 2006. En 2009, la participation de l’État au coût des départs anticipés pour la presse quotidienne nationale et la presse quotidienne en régions devrait atteindre 24 703 989 €.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse quotidienne nationale
 
@@ -765,7 +734,6 @@ Les coûts propres à la distribution des quotidiens vendus au numéro sont actu
 L’aide à la modernisation de la diffusion a pour objet d’accompagner le réseau des diffuseurs de presse dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro. Initialement centré sur les projets de rénovation de l’espace de vente (mobilier et équipements directement liés à la présentation de la presse), le dispositif a été élargi en décembre 2005 afin de soutenir également les projets de modernisation informatique, à travers l’installation ou la mise à jour de matériels et de logiciels permettant d’optimiser la gestion des produits de presse. Cette extension du dispositif aux projets d’informatisation des points de vente est apparue particulièrement nécessaire dans un contexte où l’informatisation constitue un critère déterminant dans le cadre du plan de revalorisation des rémunérations actuellement mis en place par la profession et constitue la majorité (70 %) des projets d’investissement aidés. Le montant de crédits nécessaires pour financer l’aide à la modernisation de la diffusion en 2009 est estimé à 2 000 000 €.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 39 -->
 
 ### - Sous-action n° 3-4 : Aide au développement des services en ligne des entreprises de presse
 
@@ -776,7 +744,6 @@ L’aide au développement des services en ligne a pour objet de soutenir les pr
 Créé en 1998, le fonds d’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale permet d’accorder des subventions aux entreprises et agences de presse pour la réalisation de projets de modernisation. Depuis sa création jusqu’au 31 décembre 2005, le fonds était adossé à un compte spécial du trésor (compte d’affectation spéciale n° 902-32 – 1ère section) lui-même alimenté par une taxe de 1 % sur certaines dépenses de publicité hors médias. Dans le cadre de la loi de finances initiale pour 2006, il a été procédé à la budgétisation de ce fonds, par ailleurs préconisée dans un rapport effectué par M. Loridant en 2004 au nom de la Commission des finances du Sénat. Dans ce contexte, la dotation budgétaire nécessaire, compte tenu des besoins de modernisation du secteur, notamment les projets d’investissement permettant le passage au numérique, s’élève, en 2009, à 25 000 000 € en autorisations d’engagement, dont 3 500 000 € seront spécifiquement consacrés aux projets liés au développement de la lecture de la presse par les jeunes. S’agissant des crédits de paiement, 20 000 000 € seront nécessaires à la couverture des engagements passés sur ce fonds.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse Programme n° 180 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -830,7 +797,6 @@ Aides à la presse
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 180 Presse 41 -->
 
 ### OBSERVATIONS
 
@@ -841,7 +807,6 @@ Les crédits du programme « Presse » comprennent des crédits de fonctionnemen
 # PROGRAMME 312
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2009 Soutien à l’expression radiophonique locale Programme n° 312 43 -->
 
 ### PROGRAMME 312
 
@@ -858,7 +823,6 @@ Les crédits du programme « Presse » comprennent des crédits de fonctionnemen
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Soutien à l’expression radiophonique locale Programme n° 312 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -871,7 +835,6 @@ Les crédits du programme « Presse » comprennent des crédits de fonctionnemen
 Créé en 1982, comme un élément essentiel de la politique de libéralisation des ondes radiophoniques, le fonds de soutien à l’expression radiophonique locale (FSER) est chargé de la gestion de l'aide publique aux radios locales associatives accomplissant une mission de communication sociale de proximité. Les radios associatives ont une place particulière dans le paysage radiophonique français. Seul média de proximité qui couvre l’ensemble du territoire national, elles s’adressent en priorité à des populations isolées et ont un rôle social primordial. Elles interviennent en effet comme un élément unificateur, animant la vie locale et réservant une large part de leur programmation à des cultures minoritaires, de nouveaux talents artistiques ou encore à des campagnes d’intérêt général. Elles remplissent également des missions d’intégration et de formation et emploient près de 2 000 personnes. Au regard des différentes subventions distribuées par le FSER, l’objectif poursuivi dans le cadre du programme de soutien à l’expression radiophonique locale est de contribuer à la pérennité d’un secteur radiophonique de proximité non concurrentiel qui participe au pluralisme, à l’équilibre du paysage radiophonique français et au maintien du lien social. L’année 2009 sera marquée par la budgétisation des crédits du programme qui étaient, jusqu’au 31 décembre 2008, retracés au sein d’un compte d’affectation spéciale (« cinéma, audiovisuel et expression radiophonique locale »). Le montant de ces crédits correspondait au produit d’une taxe sur les recettes publicitaires des radios et télévisions, selon une logique de redistribution des produits du marché publicitaire auquel les radios associatives n’ont que très peu accès. Ce changement est justifié par deux raisons. D’une part, le compte d’affectation spéciale qui abrite jusque fin 2008 le programme du FSER et ceux gérés par le Centre national de la cinématographie (CNC) doit disparaître à partir de 2009, du fait de la sortie des programmes du CNC du compte d’affectation et de l’impossibilité pour un compte d’affectation de ne comporter qu’un seul programme. D’autre part, cette budgétisation se justifie par la nécessité de compléter par des crédits budgétaires le montant de la taxe sur la publicité radio et télévisée. En effet, à partir de l’exercice 2009, le produit de la taxe sur les recettes publicitaires des radios et des télévisions devrait diminuer fortement par rapport aux années précédentes du fait principalement de l’arrêt progressif de la publicité sur les chaînes du groupe France Télévisions, qui est un contributeur important de la taxe alimentant le FSER. Ainsi, le seul produit de la taxe en 2009 n’aurait pas permis d’assurer au FSER le montant de crédits nécessaire au maintien des aides destinées aux radios associatives, prévues par la loi du 30 septembre 1986 relative à la liberté de communication, ainsi que la prise en compte des besoins nouveaux liés à la radio numérique. Ces raisons expliquent que les crédits destinés à l’aide aux radios associatives font désormais l’objet du programme 312 au sein de la mission « Médias ». La performance du programme « Soutien à l’expression radiophonique locale » s’articule autour de deux objectifs : « Soutenir les efforts des radios associatives dans leurs missions sociales de proximité » et « Diversifier les ressources des radios locales associatives ». Ces objectifs, et les indicateurs qui y sont associés, permettent, d’une part, d’engager les radios associatives à amplifier leurs efforts qualitatifs dans des domaines sensibles, particulièrement essentiels au maintien de la cohésion nationale, et, d’autre part, d’inciter les associations bénéficiaires de l’aide, environ 600, à développer leurs ressources propres et de circonscrire ainsi le niveau de subvention publique attribuée par le FSER.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 312 Soutien à l’expression radiophonique locale 45 -->
 
 Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 25 août 2006 portant réforme de la gestion du fonds, les services de radio peuvent se voir accorder trois subventions à caractère automatique (subvention d’installation, subvention d’exploitation et subvention d’équipement) ainsi qu’une subvention à caractère sélectif (subvention sélective à l’action radiophonique). Cette nouvelle subvention a pour principal objectif d’inciter les radios à s’engager dans des domaines particulièrement essentiels pour l’intérêt général. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -886,7 +849,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 ### INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Soutien à l’expression radiophonique locale Programme n° 312 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -913,7 +875,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 312 Soutien à l’expression radiophonique locale 47 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -938,7 +899,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Soutien à l’expression radiophonique locale Programme n° 312 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p048-t237 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -954,7 +914,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 312 Soutien à l’expression radiophonique locale 49 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -975,7 +934,6 @@ Action n°01 (99,60%)
 Action n°02 (0,40%)
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Soutien à l’expression radiophonique locale Programme n° 312 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -992,7 +950,6 @@ ACTION n° 01 : Soutien à l’expression radiophonique locale
 ACTION n° 02 : Fonction support
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 312 Soutien à l’expression radiophonique locale 51 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1007,7 +964,6 @@ Cette action constitue la quasi-totalité du périmètre du programme. La prése
 Cette action correspond aux dépenses de fonctionnement du FSER, principalement les remboursements des frais de déplacement des membres de la commission consultative chargée, à l’issue de ses délibérations, de proposer au ministre chargé de la communication, l’attribution de la subvention sélective.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Soutien à l’expression radiophonique locale Programme n° 312 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1040,7 +996,6 @@ Précisions méthodologiques : jusqu’en 2006 inclus, l’indicateur représent
 Précisions méthodologiques : jusqu’en 2006 inclus, l’indicateur est calculé en rapportant le montant total des majorations attribuées sur le montant total des subventions de fonctionnement du FSER. A partir de 2007, il est calculé en rapportant le montant total des subventions sélectives à l’action radiophonique sur le montant total des subventions de fonctionnement du FSER. Source des données : DDM, Secrétariat général du FSER.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 312 Soutien à l’expression radiophonique locale 53 -->
 
 ### OBJECTIF n° 2 : Diversifier les ressources des radios locales associatives
 
@@ -1059,7 +1014,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 Précisions méthodologiques : l’indicateur est calculé en rapportant le montant du chiffre d’affaires hors subventions du FSER sur le montant total du chiffre d’affaires. Source des données : DDM, Secrétariat général du FSER.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Soutien à l’expression radiophonique locale Programme n° 312 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1074,7 +1028,6 @@ Précisions méthodologiques : l’indicateur est calculé en rapportant le mont
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 312 Soutien à l’expression radiophonique locale 55 -->
 
 <!-- tableau id=p055-t173 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1097,7 +1050,6 @@ Précisions méthodologiques : l’indicateur est calculé en rapportant le mont
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Soutien à l’expression radiophonique locale Programme n° 312 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1137,7 +1089,6 @@ Depuis sa création, en 1982, le FSER a permis la consolidation d’un secteur a
 - 4,38 M€ au titre de la subvention sélective à l’action radiophonique (en faveur de 543 radios), contre 4,18 M€ au titre de la majoration de la subvention de fonctionnement en 2006 pour 457 radios.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 312 Soutien à l’expression radiophonique locale 57 -->
 
 <!-- tableau id=p057-t177 pages=57 -->
 - **Titre** : ACTION n° 02 : Fonction support
@@ -1165,7 +1116,6 @@ Le montant des frais de fonctionnement de la commission du FSER s’établit à 
 # PROGRAMME 313
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2009 Contribution au financement de l’audiovisuel public Programme n° 313 59 -->
 
 ### PROGRAMME 313
 
@@ -1181,7 +1131,6 @@ Le montant des frais de fonctionnement de la commission du FSER s’établit à 
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contribution au financement de l’audiovisuel public Programme n° 313 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1202,7 +1151,6 @@ Les crédits du programme permettent ainsi de financer :
 Les objectifs et indicateurs de performance relatifs aux sociétés France Télévisions et Radio France sont décrits respectivement au sein des programmes 841 « France Télévisions » et 843 « Radio France » de la mission « Avances à l’audiovisuel ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 313 Contribution au financement de l’audiovisuel public 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1227,7 +1175,6 @@ Les objectifs et indicateurs de performance relatifs aux sociétés France Tél�
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contribution au financement de l’audiovisuel public Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p062-t237 pages=62 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1240,7 +1187,6 @@ Les objectifs et indicateurs de performance relatifs aux sociétés France Tél�
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 Contribution au financement de l’audiovisuel public 63 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1254,7 +1200,6 @@ Les objectifs et indicateurs de performance relatifs aux sociétés France Tél�
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contribution au financement de l’audiovisuel public Programme n° 313 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1287,7 +1232,6 @@ Enfin, Radio France est un acteur culturel de premier plan, du fait de la progra
 ACTION n° 01 : Contribution au financement de l’audiovisuel public
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 Contribution au financement de l’audiovisuel public 65 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1300,7 +1244,6 @@ La dotation budgétaire accordée à France Télévisions correspond à la mise 
 La dotation budgétaire accordée à Radio France est liée à la révision de son régime publicitaire en 2009.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contribution au financement de l’audiovisuel public Programme n° 313 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1314,7 +1257,6 @@ La dotation budgétaire accordée à Radio France est liée à la révision de s
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2009 Contribution au financement de l’audiovisuel public JUSTIFICATION AU PREMIER EURO Programme n° 313 67 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1379,7 +1321,6 @@ engagements non couverts au 31/12/2009 **
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contribution au financement de l’audiovisuel public Programme n° 313 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1413,7 +1354,6 @@ La dotation publique allouée au programme 313 pour 2009 s’élève à 473 mill
 # PROGRAMME 115
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2009 Audiovisuel extérieur de la France Programme n° 115 71 -->
 
 ### PROGRAMME 115
 
@@ -1431,7 +1371,6 @@ La dotation publique allouée au programme 313 pour 2009 s’élève à 473 mill
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Audiovisuel extérieur de la France Programme n° 115 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1462,7 +1401,6 @@ La France doit promouvoir plus efficacement ses valeurs et celles de la Francoph
 ### INDICATEUR 1.2 Nombre de visiteurs uniques du ou des sites Internet
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 115 Audiovisuel extérieur de la France 73 -->
 
 ### OBJECTIF 2 Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -1475,7 +1413,6 @@ La France doit promouvoir plus efficacement ses valeurs et celles de la Francoph
 ### INDICATEUR 2.4 Frais généraux rapportés aux dépenses totales
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Audiovisuel extérieur de la France Programme n° 115 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1500,7 +1437,6 @@ La France doit promouvoir plus efficacement ses valeurs et celles de la Francoph
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 115 Audiovisuel extérieur de la France 75 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -1523,7 +1459,6 @@ La France doit promouvoir plus efficacement ses valeurs et celles de la Francoph
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Audiovisuel extérieur de la France Programme n° 115 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p076-t237 pages=76 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1536,7 +1471,6 @@ La France doit promouvoir plus efficacement ses valeurs et celles de la Francoph
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 115 Audiovisuel extérieur de la France 77 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1550,7 +1484,6 @@ La France doit promouvoir plus efficacement ses valeurs et celles de la Francoph
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Audiovisuel extérieur de la France Programme n° 115 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1585,7 +1518,6 @@ Créée en 1984, la chaîne généraliste francophone est l’expression d’un 
 Définie dans la charte de la chaîne, adoptée lors de la 19ème conférence des ministres responsables de TV5 Monde du 19 septembre 2005, la mission générale de service public de TV5 Monde consiste à assurer le rayonnement mondial du patrimoine audiovisuel francophone dans toute sa diversité en reflétant la dimension multilatérale de la Francophonie.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 115 Audiovisuel extérieur de la France 79 -->
 
 Plus particulièrement, TV5 Monde cherche à atteindre la plus grande audience, à la fidéliser, à conquérir de nouveaux publics, francophones ou non francophones, et à promouvoir la diffusion de programmes de qualité, produits en langue française, à l’échelle mondiale.
 
@@ -1596,7 +1528,6 @@ Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Int
 ACTION n° 01 : Audiovisuel extérieur de la France
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Audiovisuel extérieur de la France Programme n° 115 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1631,7 +1562,6 @@ RFI (qui a notamment comme filiale Monte Carlo Doualiya, ex-RMC Moyen-Orient) as
 Dans le cadre de la réforme de l’audiovisuel extérieur et de la redéfinition des missions de RFI par rapport aux autres acteurs de l’audiovisuel extérieur, la stratégie de diffusion de la société, tant du point de vue des publics visés que des zones géographiques prioritaires et des langues choisies, sera repensée.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 115 Audiovisuel extérieur de la France 81 -->
 
 ### TV5 Monde
 
@@ -1646,7 +1576,6 @@ Afin de contribuer à la diversité culturelle en aidant les pays du Sud à cons
 Radio généraliste bilingue (français - arabe), d'information internationale, de service et de divertissement, Médi1 est diffusée en FM au Maroc et en ondes longues sur l’ensemble du Maghreb.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Audiovisuel extérieur de la France Programme n° 115 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1659,7 +1588,6 @@ Certains indicateurs de performance ont été complétés, lorsque cela a été 
 Dans le cadre de la réforme de l’audiovisuel extérieur, les dotations publiques ne sont plus attribuées société par société, à l’exception de la contribution au financement de Médi1. Une enveloppe globale est prévue, qui fera l’objet d’une répartition, par la holding Audiovisuel Extérieur de la France, entre les différentes entreprises concernées. Les budgets prévisionnels 2009 des différentes sociétés ne sont donc pas arrêtés de façon définitive. En conséquence, ce sont souvent des prévisions 2009 et des cibles 2010 non chiffrées qui sont présentées ci-après.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Audiovisuel extérieur de la France 83 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1694,7 +1622,6 @@ Cet indicateur rend compte de la notoriété de France 24 et de TV5 Monde dans c
 Dans le contexte de mutations technologiques et d’évolution des modes de consommation des médias, le développement multimédia est une priorité pour les opérateurs de l’audiovisuel extérieur. Il constitue en effet un moyen efficient de toucher des publics divers dans le monde entier et de lutter contre la concurrence des médias locaux ou nationaux. L’indicateur retenu mesure l’audience des sociétés sur Internet, via la comptabilisation du nombre de visiteurs uniques moyen mensuel (France 24) ou du nombre de visites annuelles (RFI et TV5 Monde).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Audiovisuel extérieur de la France Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 1.1 : Audience réelle
 
@@ -1733,7 +1660,6 @@ Dans le contexte de mutations technologiques et d’évolution des modes de cons
 Précisions méthodologiques : Les chiffres fournis par l’étude EMS 2008, réalisée dans 16 pays auprès d’un échantillon de 16 000 Européens appartenant aux 20% des foyers les plus riches, correspondent au pourcentage de personnes interrogées affirmant avoir regardé la chaîne durant les 30 jours précédant le sondage. Pour France 24, les chiffres d’audience au Maghreb, Moyen-Orient et en Afrique francophone sont issus d’un sondage effectué en janvier 2008 par TNS Sofres sur commande de France 24, auprès d’un panel global de 1200 leaders d’opinion (cadres d’entreprise, élus et hauts fonctionnaires, journalistes, universitaires, artistes et intellectuels) dans sept pays d’Afrique. Ils correspondent au pourcentage de répondants déclarant avoir regardé France 24 au moins deux minutes au cours des trente jours précédant le sondage. Pour RFI, les pourcentages d’audience veille correspondent aux pourcentages de personnes interrogées déclarant avoir écouté la station la veille. Pour TV5 Monde, les chiffres d’audience en Afrique francophone sont issus d’études menées par TNS Sofres et par l’institut IMMAR (Kinshasa 2006 et Kinshasa 2007). Ils indiquent le pourcentage de personnes interrogées qui déclarent avoir regardé la chaîne au cours des 7 jours précédant le sondage. En 2009 et 2010, les chiffres d’audience des opérateurs devront être en augmentation par rapport à la prévision actualisée 2008. Sources des données : EMS 2008, TNS Sofres, IMMAR et Ipsos-Stat.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Audiovisuel extérieur de la France 85 -->
 
 <!-- tableau id=p085-t126 pages=85 -->
 - **Titre** : Indicateur de contexte 1-1-1 : Pour France 24, notoriété totale :
@@ -1781,7 +1707,6 @@ Précisions méthodologiques : Le pourcentage de notoriété totale est obtenu e
 Précisions méthodologiques : Pour France 24 : la chaîne n’ayant commencé à émettre qu’en décembre 2006, cet indicateur n’est disponible qu’à partir de 2007. Les chiffres fournis, correspondant à un nombre de visiteurs uniques, sont issus d’un sondage Nielsen Netratings réalisés dans dix pays cibles (Allemagne, Australie, Brésil, Espagne, Etats-Unis, France, Grande Bretagne, Italie, Japon, Suisse). Il s’agit d’une mesure « user centric » (côté utilisateur). Les chiffres fournis correspondent à un nombre de visiteurs uniques moyen mensuel. Pour RFI : les chiffres présentés correspondent à une comptabilisation des visites et non des visiteurs uniques du site de RFI. Les visites du site sont dénombrées sur une base mondiale. Les chiffres de la réalisation 2006 et de la prévision PAP 2008 correspondent à un nombre annuel de visites fourni par l’outil Cyberestat édité par Médiamétrie. En revanche, à la suite d’un changement de l’outil de mesure de Cyberestat à Xiti, la réalisation 2007 et la prévision actualisée 2008 ont été évaluées selon une méthodologie différente. En particulier, les visites des différentes parties du site sont comptabilisées comme visites multiples, dites visites dupliquées. Les chiffres de la réalisation 2006 et de prévision 2008 du PAP 2008 d’une part, et ceux de la réalisation 2007 et de la prévision actualisée 2008 ne sont donc pas directement comparables. Cyberestat et Xiti sont des outils de mesure « site centric » (côté site) dénombrant le nombre de connexions au site web. Pour TV5 Monde, les chiffres fournis correspondent à un nombre de visites annuelles calculé à partir des mesures « site centric » de l’outil Médiamétrie E-stat. En 2009 et 2010, le nombre de visiteurs uniques ou de visites des sites Internet des opérateurs devra être en augmentation par rapport à la prévision actualisée 2008. Sources de données : France 24 (à partir du sondage Nielsen Netratings), RFI (à partir des données de Cyberestat pour la réalisation 2006 et la prévision 2008 du PAP 2008, et de Xiti pour la réalisation 2007 et la prévision actualisée 2008) et TV5 Monde (E-stat, outil de Médiamétrie).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Audiovisuel extérieur de la France Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 2 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -1832,7 +1757,6 @@ L’objectif est de limiter le poids des frais généraux dans les dépenses tot
 Précisions méthodologiques : La part des ressources propres dans les ressources totales est égale au total des ressources propres, incluant les échanges marchandises et échanges médias, hors dotations publiques, divisé par les ressources totales. S’agissant de France 24, la prévision 2009 est calculée sur la base du budget prévisionnel hors développement (renforcement de la diffusion en arabe et extension de la diffusion à l’Amérique du Nord, du Sud et à l’Asie) figurant dans la convention de subvention.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Audiovisuel extérieur de la France 87 -->
 
 S’agissant de TV5 Monde, le PAP se plaçant du point de vue du contribuable français, les financements belges, suisses, canadiens et québécois ont été intégrés aux ressources propres. Les échanges ne sont pas inclus dans le total des ressources propres. La baisse prévue de la réalisation 2008 par rapport à la réalisation 2007 s’explique par la baisse du chiffre d’affaires publicitaire en France. En effet, la commercialisation des espaces publicitaires du signal France Belgique Suisse de TV5 Monde est assurée par France Télévisions Publicité, dont le chiffre d’affaires a été affecté par l’annonce de la suppression de la publicité sur les antennes de France Télévisions. En 2009 et 2010, la part des ressources propres dégagées par les opérateurs devra être en augmentation par rapport à la prévision actualisée 2008. Cet indicateur n’a pas été retenu pour la société Audiovisuel Extérieur de la France qui, en tant que holding, ne dégage pas de ressources propres. Sources de données : France 24, RFI et TV5 Monde
 
@@ -1877,7 +1801,6 @@ Précisions méthodologiques : La part de l’emploi non permanent dans l’empl
 Précisions méthodologiques : La part des dépenses de programme dans les dépenses totales est égale au coût de grille (coûts d’antenne et d’exploitation, hors coûts de diffusion) sur les dépenses totales. Pour France 24, l’indicateur figure dans la convention de subvention signée entre France 24 et l’Etat. Celle-ci indique que le coût de la grille de programmes doit être supérieur à 50% des dépenses totales. En 2009, France 24 prévoit le maintien de ses dépenses de programmes au niveau de 2008, soit 70 millions €. Pour RFI, en raison du traitement comptable de la société, certains coûts de diffusion sont inclus dans les dépenses de programmes. La prévision actualisée 2008 prend en compte, dans le total des dépenses de RFI, la subvention du MAE versée à RFI mais destinée à sa filiale Monte Carlo
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Audiovisuel extérieur de la France Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Doualiya. Pour les années 2006 et 2007, cette subvention était versée directement à Monte Carlo Doualiya et n’était donc pas intégrée au total des dépenses de RFI, d’où la baisse apparente du ratio entre les réalisations 2006 et 2007 d’une part et la prévision 2008 d’autre part. Pour TV5 Monde, la part des dépenses de programme inclut les postes de dépenses antenne et programmes, production, information et contribution au CIRTEF, déduction faite des dépenses de loyer et des frais de fonctionnement. Par ailleurs, les chiffres fournis sont à apprécier en tenant compte du fait que 50% des programmes diffusés sont fournis gratuitement à la chaîne et ne sont donc pas valorisés dans le budget. Pour RFI et TV5 Monde, la part des dépenses de programme dans les dépenses totales devra être en augmentation en 2009 et 2010 par rapport au niveau de la prévision actualisée 2008. Cet indicateur n’a pas été retenu pour la société Audiovisuel Extérieur de la France qui, en tant que holding, ne finance pas de programmes. Sources de données : Audiovisuel Extérieur de la France, France 24, RFI et TV5 Monde Indicateur de contexte 2-3-1 : Pour RFI, volume d’heures produites pour la diffusion sur RFI, rapporté au total des effectifs permanents :
 
@@ -1904,7 +1827,6 @@ Précisions méthodologiques : le total des effectifs permanents prend uniquemen
 Précisions méthodologiques : Le montant des frais généraux comprend les charges suivantes : location immobilière, communication institutionnelle, frais de gestion, taxes et contributions, frais de personnel administratif et de la direction générale. Le ratio présenté par l’indicateur est égal à la somme de ces derniers divisée par les dépenses totales. Pour France 24, l’indicateur figure dans la convention de subvention signée entre France 24 et l’Etat. Celle-ci indique que le ratio des frais généraux rapportés aux dépenses totales doit être inférieur à 15%, obligation à laquelle France 24 prévoit de se conformer en 2009 et en 2010. Pour RFI et TV5 Monde, la part des frais généraux dans les dépenses totales devra être en diminution en 2009 et 2010 par rapport au niveau de la prévision actualisée 2008. Sources des données : Audiovisuel Extérieur de la France, France 24, RFI et TV5 Monde
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 115 Audiovisuel extérieur de la France 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1918,7 +1840,6 @@ Précisions méthodologiques : Le montant des frais généraux comprend les char
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Audiovisuel extérieur de la France Programme n° 115 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p090-t173 pages=90 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1941,7 +1862,6 @@ Précisions méthodologiques : Le montant des frais généraux comprend les char
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 115 Audiovisuel extérieur de la France 91 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1989,7 +1909,6 @@ Mise en place en avril 2008 avec pour vocation de regrouper les participations d
 -rechercher et mettre en œuvre les synergies et avantages liés au regroupement des différents opérateurs ; - définir une stratégie globale et cohérente, donnant des priorités stratégiques claires en termes de publics visés et d’objectifs géographiques, ainsi qu’en termes de moyens de diffusion pour chaque zone géographique ; - créer les conditions de la nécessaire modernisation de l’audiovisuel public français, dans un contexte international compétitif et extrêmement changeant, notamment sur le plan des nouvelles technologies.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Audiovisuel extérieur de la France Programme n° 115 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 A cet effet, un projet de contrat d’objectifs et de moyens pluriannuel liant Audiovisuel Extérieur de la France à l’Etat pourrait être mis en place courant 2009.
 
@@ -2016,7 +1935,6 @@ Dans le cadre de son nouveau plan d’action stratégique 2009-2012, TV5 Monde a
 Au titre de la coopération franco-marocaine, une subvention de 1,07 millions € est versée à la CIRT afin de financer les salaires et les charges sociales afférentes de la vingtaine de journalistes français, salariés de la CIRT, travaillant au sein de Médi1 et assurant 50 % de l’antenne de la radio.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 115 Audiovisuel extérieur de la France 93 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2071,7 +1989,6 @@ Ce schéma représente les liens entre les actions du programme et avec des acti
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Audiovisuel extérieur de la France Programme n° 115 ANALYSE DES COÛTS PLF 2009 -->
 
 ### OBSERVATIONS
 

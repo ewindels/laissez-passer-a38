@@ -122,7 +122,6 @@ En choisissant de certifier les comptes des exercices 2006 et 2007 avec respecti
 En revanche, s'agissant des autres domaines, elle ne manquerait pas de tirer les conséquences de l'absence d'une dynamique dans laquelle elle a choisi de s'inscrire.
 
 <!-- p. 10 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ##### 1 - La mission de certification
 
@@ -155,7 +154,6 @@ La comptabilité des dépenses et des recettes budgétaires, la seule qui exista
 La comptabilité générale de l’ensemble des opérations de l’Etat, qui s’y ajoute depuis l’entrée en vigueur de la LOLF au 1er janvier 2006, a une portée plus large. Elle reflète ainsi la position de l’Etat face aux tiers (par exemple ses dettes), l’état de son patrimoine (son inventaire, sa valorisation), l’évolution de ses stocks, la couverture de risques identifiés par des provisions, le rattachement des opérations à l’exercice au cours duquel elles sont intervenues, quand bien même celles-ci ne se seraient pas traduites par un décaissement ou un encaissement.
 
 <!-- p. 12 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Elle doit à présent être utilisée pour piloter la gestion des administrations. Elle doit aussi servir à apprécier la soutenabilité des finances publiques et à assurer plus efficacement la préparation des lois de programmation des finances publiques, des lois de programmation sectorielles et des lois de finances. Elle est enfin la condition d’une mesure adéquate et d’une analyse du coût complet des actions et politiques mises en œuvre par l’Etat.
 
@@ -190,7 +188,6 @@ caractérisée si un élément indépendant de la volonté du certificateur l’
 \5. Au terme de ses vérifications dont elle rend compte à la fin du présent acte, la Cour estime avoir collecté les éléments probants nécessaires pour fonder sa position sur les comptes de l’exercice 2008.
 
 <!-- p. 14 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ### B - Position sur le compte général de l’État
 
@@ -229,7 +226,6 @@ c) Désaccords et incertitudes
 \16. La faiblesse des procédures d’inventaire et la mise en œuvre incorrecte des normes comptables entraînent de multiples incertitudes et désaccords concernant la comptabilisation des immobilisations et stocks des ministères civils (près de 30 Md€), des logiciels produits en interne par l’administration (1,1 Md€) et des cofinancements d’investissements routiers dont elle bénéficie (2,2 Md€) (motivation n°8).
 
 <!-- p. 16 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 \17. La Cour constate un désaccord lié à l’absence de reclassement de la Caisse d’amortissement de la dette sociale en entité contrôlée, tout en prenant acte de l’engagement du ministre du budget, des comptes publics et de la fonction publique, à régler ce problème au cours de l’exercice 2009. Ce reclassement, que justifierait une stricte application des critères de la norme comptable n°7, aurait eu pour effet de dégrader la situation nette d’environ 80 Md€ (motivation n°9).
 
@@ -272,7 +268,6 @@ a) Le compte des procédures publiques gérées par la Coface
 \27. Sans s’engager à requalifier en « fiducie » la nature du dispositif avant le terme de la convention en vigueur entre l’Etat et la Coface, l’administration a accepté la création, au sein du compte des participations de l’Etat, de la catégorie des « entités ad hoc ». Le compte des procédures publiques géré par la Coface y figure. La valeur initiale est évaluée sur la base des fonds propres du compte au 31 décembre 2007, soit 8,9 Md€. L’Etat a accepté le retraitement comptable du prélèvement qu’il opère sur ce compte. Le désaccord est donc levé au 31 décembre 2008.
 
 <!-- p. 18 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 b) La section des fonds d’épargne centralisés à la Caisse des dépôts et consignations
 
@@ -341,7 +336,6 @@ a) La fiabilisation des systèmes existants
 \44. La poursuite de ces efforts est d’autant plus nécessaire que le calendrier de déploiement du futur système d’information financière et comptable de l’Etat demeure soumis à de fortes incertitudes.
 
 <!-- p. 22 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 b) L’insuffisante intégration des systèmes d’information
 
@@ -386,7 +380,6 @@ d) L’absence de comptabilité auxiliaire des fournisseurs
 \54. La mise en paiement des dettes fournisseurs s’effectue selon des modalités qui n’en garantissent pas la correcte traçabilité.
 
 <!-- p. 24 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 \55. La procédure de circularisation mise en œuvre par le producteur des comptes depuis 2006 reste limitée aux opérations concernant les opérateurs de l’Etat et les organismes de sécurité sociale.
 
@@ -457,7 +450,6 @@ a) Le contrôle interne
 \75. La consolidation du pilotage du contrôle interne autour des secrétaires généraux a permis une articulation plus pertinente entre l’analyse des risques et la définition des actions. Elle s’est également traduite par une couverture plus étendue des processus comptables auxquels prennent part les gestionnaires :
 
 <!-- p. 28 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 − Les ministères « financiers » combinent ainsi un pilotage à haut
 
@@ -524,7 +516,6 @@ a) Le recensement des opérateurs
 \94. Le partage des responsabilités entre les services compétents de l’Etat conduit, bien que ceux-ci appartiennent au même ministère, à ce que le producteur des comptes contrôle peu la méthodologie et les résultats du recensement réalisé par la direction du budget.
 
 <!-- p. 32 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 \95. Faute d’une modification pourtant recommandée par la Cour, la rédaction actuelle de la norme n°7 laisse pendantes plusieurs ambiguïtés qui s’attachent aux critères de classement. C’est notamment le cas du critère de financement majoritaire par l’Etat, dont la formulation est trop elliptique pour dissiper les incertitudes qui résultent de la diversité des formes d’apport dont bénéficient les opérateurs. Les critères en vigueur ne règlent pas plus le cas des financements conjoints, des opérateurs tête de groupe ou des formes juridiques telles que les groupements d’intérêt public, les associations, etc.
 
@@ -557,7 +548,6 @@ comptables intervenues en 2008 demeurent modestes et la qualité comptable des p
 [^1]: 1 Un dispositif d'intervention est qualifié de transparent si : la procédure fait intervenir l'Etat, l'opérateur et le bénéficiaire final ; l'opérateur dispose d'une marge d’autonomie restreinte dans la prise de décision ; le financement du dispositif est assuré en tout ou partie par des transferts de l'Etat ; l’Etat se trouve lié par des obligations vis-à-vis du bénéficiaire final.
 
 <!-- p. 34 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 \104. Si les opérateurs sont désormais sensibilisés au contrôle interne comptable et si les outils dont ils disposent se perfectionnent, peu ont dépassé le stade de l’appropriation et mis en œuvre des dispositifs opérationnels efficaces. Dans ces conditions, l’effet global sur leurs comptes de la généralisation du contrôle interne comptable ne sera pas sensible avant plusieurs exercices.
 
@@ -596,7 +586,6 @@ a) Améliorations constatées en 2008
 \116. La méthode d’analyse des marchés a été étendue à la plupart des opérations d’armement en cours, conformément aux engagements pris. La mise en œuvre de procédures comptables visant à améliorer la comptabilisation de ces opérations et celle des matériels mis en service a été poursuivie. L’effet sur les comptes de ces nouvelles procédures ne pourra être mesuré qu’au fur et à mesure de l’avancement des marchés.
 
 <!-- p. 36 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 b) Des lacunes persistantes
 
@@ -639,7 +628,6 @@ développements en cours pour 12 Md€ ;
 \127. De nombreux systèmes de gestion ne permettent pas d’évaluer les stocks selon la méthode du coût moyen unitaire pondéré ou selon celle du premier entré - premier sorti. Or seules ces deux méthodes sont autorisées par la norme n° 8.
 
 <!-- p. 38 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 \128. Enfin, si des progrès ont été réalisés pour ajuster les durées d’amortissement sur les durées d’utilisation probable des équipements, les dépréciations des immobilisations corporelles et des stocks demeurent rarement inventoriées et comptabilisées. Près de 70% des valeurs brutes des immobilisations corporelles et plus de 80% des valeurs brutes des stocks demeurent non fiabilisées.
 
@@ -698,7 +686,6 @@ b) Le rattachement des produits à l’exercice
 \146. L’évaluation des produits à recevoir reste, pour une large part, fondée sur le constat des flux d’encaissement et non sur le fait générateur, comme l’impose le référentiel comptable. Il en résulte des erreurs de rattachement, elles-mêmes sources de surévaluations ou de défauts d’exhaustivité. A ce seul titre, le montant des corrections estimé par le certificateur s’élève à 1,6 Md€.
 
 <!-- p. 42 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 \147. Le rattachement systématique à l’exercice des produits au comptant comptabilisés au cours du mois de janvier de l’année suivante ne constitue pas une méthode pertinente. Celle-ci doit, en revanche, s’attacher à tenir davantage compte de la très grande diversité de nature des produits afin de déterminer, pour chacun d’eux, l’exercice auquel se rattache le fait générateur de leur comptabilisation.
 
@@ -733,7 +720,6 @@ d) La présentation de l’information financière
 \157. En raison des limites des systèmes d’information, les montants de ces impôts et taxes affectés ont été reconstitués manuellement et recensés à partir des seules données de caisse pour 75% des contributions. Les éléments présentés ne fournissent pas une information exhaustive. En outre, les données comparatives nécessaires à la compréhension de l’évolution des impositions collectées pour le compte de tiers ne sont pas produites. L’information présentée en annexe reste donc insuffisante pour rendre compte, en droits constatés, de la répartition de l’affectation des recettes brutes entre le budget de l’Etat et le financement des tiers attributaires.
 
 <!-- p. 44 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 e) Les provisions pour litiges fiscaux
 
@@ -774,7 +760,6 @@ contrôle interne
 \169. D’une part, la bonne application par l’ensemble des services gestionnaires des méthodes de recensement définies par l’administration centrale est insuffisamment contrôlée. Ainsi, des défauts d’exhaustivité ou d’exactitude significatifs ont encore été relevés par la Cour sur certains dispositifs gérés par les services déconcentrés (subventions de l’Etat aux organismes de logement social, bourses et primes de lycées, dotations globales d’équipement des communes et de développement rural, subventions pour travaux divers d’intérêt local). Ils ont entraîné des corrections pour un montant de plus d’1 Md€.
 
 <!-- p. 46 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 \170. D’autre part, la procédure de réconciliation des dettes et créances réciproques mise en œuvre par le producteur des comptes en 2008 n’est pas encore satisfaisante. Les écarts qui en résultent ne sont ni justifiés ni exploitables. La procédure de réconciliation ne concerne en outre que les organismes de sécurité sociale et les opérateurs à enjeux, ce qui exclut des tiers significatifs comme les organismes internationaux ou les bénéficiaires d’interventions directes (RFF, SNCF, RATP).
 
@@ -805,7 +790,6 @@ RESERVE N° 6 - LES PASSIFS D’INTERVENTION 39
 \180. L’ensemble des conditions nécessaires au provisionnement de l’engagement pluriannuel de l’Etat vis-à-vis de RFF sont donc, en l’espèce, réunies au 31 décembre 2008. L’absence de prise en compte par l’administration des propositions d’ajustement formulées par la Cour en corrections d’erreur pour tenir compte de l’antériorité des engagements de l’Etat entraîne le constat d’un désaccord.
 
 <!-- p. 48 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 c) Le recensement des autres passifs d’intervention
 
@@ -836,7 +820,6 @@ d) L’application des normes comptables
 \190. Les engagements de l’Etat relatifs à un grand nombre de mesures d’aides sociales gérées par les organismes de sécurité sociale, ne sont pas retranscrits. Certains dispositifs (allocation aux adultes handicapés, aides au logement, allocation spécifique de solidarité, allocation équivalent retraite) relèvent de décisions individuelles, susceptibles de porter sur plusieurs exercices, soumises à une révision périodique. La Cour estime qu’ils devraient, selon les cas, donner lieu à l’enregistrement de provisions pour charges ou d’engagements hors bilan.
 
 <!-- p. 50 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 e) Conclusion
 
@@ -867,7 +850,6 @@ a) La qualité des outils de comptabilisation du parc
 \199. Le nombre limité des contrôles automatisés et l’absence d’interface avec les outils de dépense et de comptabilité générale nécessitent la mise en œuvre de multiples retraitements et contrôles manuels très difficilement auditables dont il résulte une incertitude.
 
 <!-- p. 52 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La variation annuelle des actifs non amortissables est comptabilisée sous la forme d’un écart de réévaluation, qui vient améliorer la situation nette de l’Etat. La Cour n’a été en mesure de valider aucun des retraitements dont font l’objet les données issues du STGPE pour établir cet écart de réévaluation comptabilisé pour un montant de 2,4 Md€.
 
@@ -900,7 +882,6 @@ d) Le respect des normes comptables
 \208. Selon la norme comptable de l’Etat n°6, les dépenses ultérieures (réparations ou dépenses d’entretien visant à restaurer ou à maintenir le potentiel de services attendus d’un bien), doivent être comptabilisées en charges, sauf dans le cas où une perte de valeur, liée à la baisse du potentiel de service, a été préalablement constatée. Quoique les dispositions de la norme appellent à être clarifiées pour en faciliter la mise en œuvre, le comité des normes de comptabilité publique en a confirmé l’applicabilité en 2008. L’administration n’appliquant pas le principe de comptabilisation d’une charge pour perte de valeur liée à la baisse du potentiel de service, une part importante des travaux est immobilisée à tort, pour des montants significatifs, au 31 décembre 2008.
 
 <!-- p. 54 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 \209. La norme comptable de l’Etat n°6 prévoit la comptabilisation annuelle d’une charge représentative de la mesure d’utilisation du potentiel de service du parc immobilier. Cette charge s’élève, dans les comptes de l’Etat, à 2,2 Md€ au 31 décembre 2008. La Cour ne peut valider le schéma comptable adopté par le producteur des comptes, qui conduit à annuler cette charge par le biais d’un compte de situation nette. La charge est ainsi neutralisée dans le report à nouveau de chaque exercice, contrairement aux principes fondamentaux de la comptabilité d’exercice. Par ailleurs, son mode de calcul est hétérogène. Pour une part, la charge d’utilisation est calculée comme un coût de détention (assis sur le rendement des obligations d’Etat). Lorsqu’en revanche le bien considéré est inclus dans le périmètre des loyers budgétaires, c’est le mode d’évaluation de ces derniers qui est retenu. . Il en résulte des incohérences dans l’application de la norme sur ce point.
 
@@ -945,7 +926,6 @@ a) L’inventaire des immobilisations et stocks des ministères civils
 \218. Ni les soldes ni les flux enregistrés dans l’application de comptabilité générale CGL ne peuvent être rapprochés des mouvements et des données inventoriées dans la base CISIS. Les flux comptables sont supérieurs aux acquisitions partiellement recensées dans CISIS. Les cessions partielles de lots, renseignées dans les données d’inventaires, ne sont pas traduites en comptabilité. Les retraitements effectués dans CGL, ne donnent pas lieu à une correction concomitante de la base d’inventaire.
 
 <!-- p. 56 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 \219. Les écarts qui en résultent (0,6 Md€) sont significatifs au regard des soldes considérés (4,7 Md€). Ils ne sont pas justifiés dans le dossier de clôture remis par le producteur des comptes.
 
@@ -986,7 +966,6 @@ d) Les cofinancements d’immobilisations
 \232. Les « cofinancements d’immobilisation » dont bénéficie l’Etat désignent principalement les fonds de concours relatifs à la construction, à l’équipement et à l’exploitation du réseau routier national. La norme comptable n°6 prévoit qu’ils soient comptabilisés en produits constatés d’avance. Leur montant doit être repris au compte de résultat au même rythme et sur la même durée que l’amortissement de l’immobilisation à laquelle ils se rattachent ou, à défaut, sur une période dix ans. Les produits constatés d’avance comptabilisés à ce titre au passif du bilan de l’Etat à la clôture 2008 s’élèvent à 2,2 Md€.
 
 <!-- p. 58 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 \233. En 2008, le traitement appliqué à ces passifs et à leur reprise en résultat est resté contraire à la norme. Les produits constatés d’avance sont enregistrés sur une base dénuée de lien avec la date de mise en service des immobilisations. Il en résulte une sous-évaluation non chiffrable des passifs correspondants.
 
@@ -1027,7 +1006,6 @@ b) Critères relatifs au pouvoir de contrôle
 \244. A travers ses représentants, l’Etat est en mesure de réunir la majorité des droits de vote lors des réunions du conseil d’administration.
 
 <!-- p. 60 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 \245. Enfin, l’Etat détient un pouvoir de contrôle sur la CADES en vertu de dispositions explicites. En effet, l’établissement public est placé sous sa tutelle. Ses emprunts, dont le programme est décidé par le conseil d’administration, sont soumis à l’approbation du ministre chargé de l’économie et des finances.
 
@@ -1060,7 +1038,6 @@ d) Eléments de contexte
 \254. Pour les marchés comme pour les agences de notation, la CADES est classée AAA au moins autant parce que l’Etat la soutient et garantit sa solvabilité que parce qu’elle bénéficie d’une garantie de ressources fiscales affectées. La crise financière renforce la responsabilité de l’Etat, prêteur, assureur et garant implicite en dernier ressort.
 
 <!-- p. 62 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 \255. Le législateur organique a placé les règles de fonctionnement de la CADES dans le champ des lois de financement de la sécurité sociale, tout en la différenciant des organismes de financement et en la qualifiant d’organisme d’amortissement de la dette sociale. Il ne l’a pas cependant incluse dans le périmètre de consolidation des branches du régime général de la sécurité sociale. L’arrêté interministériel du 27 novembre 2006 qui a fixé les règles de combinaison en vue de l’établissement des comptes combinés de ce régime général a exclu la CADES.
 
@@ -1095,7 +1072,6 @@ a) Les disponibilités des collectivités et établissements publics locaux ne d
 \264. La formalisation systématique de ces états de rapprochement constitue, en effet, un élément probant nécessaire à la justification des soldes comptables et des éventuelles discordances constatées à la clôture de l’exercice, pour le producteur des comptes comme pour le certificateur.
 
 <!-- p. 64 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 \265. Les vérifications menées par la Cour sur un échantillon représentatif de trésoreries générales ont révélé l’absence de formalisation systématique des contrôles opérés et des ajustements réalisés. Faute de disposer d’un état de rapprochement chiffré et documenté, la capacité du certificateur à se prononcer sur la concordance entre la trésorerie des collectivités territoriales et la comptabilité de l’Etat est limitée.
 
@@ -1138,7 +1114,6 @@ d) Les enregistrements comptables infra annuels
 \278. Aucune amélioration n’a, en revanche, été constatée au titre des écritures enregistrées au débit ou au crédit du compte de banque sur lequel s’imputent les opérations des comptables des administrations financières (douanes et services des impôts des entreprises). Ce compte enregistre annuellement des flux d’une valeur cumulée de 415 Md€.
 
 <!-- p. 66 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 \279. Contrairement aux prescriptions du référentiel comptable applicable, les relevés bancaires ne sont pas systématiquement saisis en intégralité dès leur réception. Ainsi, les écritures passées en date comptable J au compte de banque retracent soit les opérations du relevé du jour J, soit les opérations du relevé du jour J-1. Elles peuvent aussi concerner des opérations plus anciennes. La chronologie des opérations n’est donc pas respectée. L'absence de prise en compte, au jour le jour, des évènements affectant la situation financière de l'Etat entraîne une distorsion, en cours d’année, entre cette réalité et l'image qu'en donne la comptabilité.
 
@@ -1177,7 +1152,6 @@ a) La revue des participations dans les organismes internationaux
 \290. La DGTPE reconnaît qu’environ 10% (soit 2,5 Md€) du montant immobilisé serait assimilable à des dons qui auraient dû être comptabilisés en charges d’intervention. Cette imputation incorrecte compromet en outre le provisionnement exhaustif des engagements pluriannuels de l’Etat vis-à-vis des organismes internationaux. Un montant d’1,6 Md€ de « restes à verser » au 31 décembre 2008 n’a pas fait l’objet d’une analyse permettant de distinguer les dotations en capital des dotations à fonds perdus.
 
 <!-- p. 68 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 b) Les faiblesses du traitement comptable de la quote-part de la
 
@@ -1246,7 +1220,6 @@ du bilan de l’Etat
 \309. L’absence de comptabilisation concerne plus largement les actifs sous-jacents des contrats de concession par lesquels l’Etat confie à une personne physique ou morale, l’exécution d’un service public, à ses risques et périls, pour une durée déterminée et, bien souvent, moyennant le droit de percevoir des redevances sur les usagers.
 
 <!-- p. 72 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 \310. Or, l’analyse des contrats de concession recensés en annexe des comptes fait apparaître un niveau élevé de contrôle de l’Etat sur le patrimoine concédé durant toute la durée de la convention.
 
@@ -1283,7 +1256,6 @@ COMPTE RENDU DES VERIFICATIONS SUR LES COMPTES DE 2008 65
 \321. Le choix des thèmes de vérification et des sites de contrôle s’effectue lors d’une phase de programmation qui précède chacune des séries de vérification. Celle-ci permet l’actualisation ou, le cas échéant, l’identification des risques d’anomalies significatives pesant sur les comptes. L’analyse est menée par sous-ensemble homogène des états financiers ou « sous-cycle d’audit » et se traduit par la description des risques identifiés à ce stade, et des vérifications y afférentes, ainsi que la liste des sites à auditer lors de la phase intermédiaire.
 
 <!-- p. 74 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### 2 - Le calendrier des vérifications
 
@@ -1320,7 +1292,6 @@ a) Le contenu des missions intermédiaires
 \333. En ce qui concerne les relations avec la sécurité sociale, les vérifications effectuées auprès du ministère du budget, des comptes publics et de la fonction publique ont porté sur les impôts et taxes affectés et les procédures d’inventaires comptables. L’examen du contrôle interne des opérations gérées par des organismes de sécurité sociale pour le compte de l’Etat, traduites dans les charges de transfert et d’intervention, s’est appuyé sur les vérifications effectuées par la Cour dans le cadre de la certification des comptes du régime général de sécurité sociale, en complément de celles effectuées auprès des services de l’Etat.
 
 <!-- p. 76 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 \334. Une enquête sur l’organisation du système comptable et financier et la qualité des comptes a été réalisée sur 52 opérateurs de l’Etat, valorisés au bilan pour 6,9 Md€. La Cour s’est également appuyée sur les audits réalisés par la Mission d’Audit de la DGFiP (55 opérateurs valorisés pour 3,3 Md€) et par l’inspection générale de l'administration, de l'éducation nationale et de la recherche (20 universités accédant à l’autonomie au 1er janvier 2009, valorisées pour 2,9 Md€), ainsi que sur les observations des missions de contrôle du contrôle général économique et financier (portant sur 99 opérateurs).
 
@@ -1353,7 +1324,6 @@ COMPTE RENDU DES VERIFICATIONS SUR LES COMPTES DE 2008 69
 \343. Des analyses informatisées des données issues de la comptabilité générale ont été conduites sur la totalité des comptes de gestion des 158 postes comptables centralisateurs. L’objectif de ces travaux est de collecter des éléments probants permettant d'obtenir une assurance raisonnable quant à la qualité et à l'intégrité de l'information issue de l'application CGL.
 
 <!-- p. 78 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 \344. Par ailleurs, des travaux d’audit spécifiques ont été réalisés afin de vérifier sur un échantillon représentatif d’opérations de dépenses la validité du taux d’erreur d’imputation comptable engendrée par le dispositif de contrôle hiérarchisé de la dépense et d’identifier le poids spécifique des erreurs significatives susceptibles de fausser les comptes, telles que définies par le pôle gestion publique de la direction générale des finances publiques.
 
@@ -1406,7 +1376,6 @@ Seuls le bilan, le compte de résultat et le tableau des flux de trésorerie son
 Le jeu complet des états financiers composant le compte général de l’Etat, arrêté par le directeur général des finances publiques le 1er mai 2009 et ayant fait l’objet d’une attestation par le ministre du budget, des comptes publics et de la fonction publique le 20 mai 2009 est joint au projet de loi portant règlement définitif du budget de 2008, avec le présent acte de certification.
 
 <!-- p. 82 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t191 pages=82 -->
 - **Titre** : 352. Le bilan au 31 décembre 2008.
@@ -1503,7 +1472,6 @@ ANNEXE : ETATS FINANCIERS DE L’ETAT EN 2008 75
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t203 pages=84 -->
 - **Titre** : 354. Le compte de résultat de 2008 : Tableau des produits régaliens net.

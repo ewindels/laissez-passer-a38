@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à divers services de l’État ou organismes gérant des services publics
 
@@ -118,7 +116,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l’État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -142,7 +139,6 @@ Il est débité du montant des avances accordées et crédité des remboursement
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 Avances à divers services de l’État ou organismes gérant des services publics ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -165,7 +161,6 @@ Ligne n°1 : Les recettes enregistrées sur la ligne 1 correspondent au rembours
 - le remboursement d’une partie des avances octroyées en 2012 et 2013 à l’AEFE (Agence pour l’enseignement français à l’étranger) pour 1,9 M€ conformément à l’échéancier établi. Par ailleurs, afin de répondre à des besoins imprévus et urgents, il est proposé d’ouvrir 50 M€ de crédits de paiements (voir infra). Par hypothèse, il est supposé que les avances correspondantes seront remboursées dans l’année. Ligne n°4 : Depuis 2005, le BACEA (budget annexe « Contrôle et exploitation aériens ») bénéficie d’avances du Trésor. Le remboursement du capital des avances est étalé sur plusieurs années selon des échéanciers établis chaque année. Le montant des recettes prévues en 2014 correspond au remboursement par le BACEA d’une partie des avances octroyées depuis 2005 :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l’État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 <!-- tableau id=p010-t113 pages=10 -->
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
@@ -175,7 +170,6 @@ Ligne n°1 : Les recettes enregistrées sur la ligne 1 correspondent au rembours
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 Avances à divers services de l’État ou organismes gérant des services publics RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -195,7 +189,6 @@ Ligne n°1 : Les recettes enregistrées sur la ligne 1 correspondent au rembours
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l’État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -213,7 +206,6 @@ Ligne n°1 : Les recettes enregistrées sur la ligne 1 correspondent au rembours
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 821 -->
 
 # Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
@@ -231,7 +223,6 @@ Ligne n°1 : Les recettes enregistrées sur la ligne 1 correspondent au rembours
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -248,7 +239,6 @@ L'objet du programme est de permettre à l'État d’accorder des avances à l�
 Les avances font l'objet de décisions du ministre chargé de l’économie. Chaque décision prévoit le bénéficiaire, le taux de l'avance, sa durée maximale et le montant des sommes avancées. L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances décidées par le ministre en charge de l’économie. Dans le cadre des règles applicables en matière d’avances, fixées par la loi organique relative aux lois de
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PROJET ANNUEL DE PERFORMANCES agricole commune Programme n° 821 15 -->
 
 ### finances (art. 24), le respect des conditions de financement constitue la mesure essentielle de la performance de ce programme. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -257,7 +247,6 @@ Les avances font l'objet de décisions du ministre chargé de l’économie. Cha
 ### INDICATEUR 1.1 Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -294,7 +283,6 @@ Source des données : Direction générale du Trésor.
 La règle de neutralité budgétaire instaurée par la LOLF a toujours été respectée par les avances octroyées au titre du programme 821 ainsi que, par anticipation, par celles du 2003, 2004 et 2005. La même cible est conservée pour l’exercice 2014.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agricole commune Programme n° 821 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -319,7 +307,6 @@ La règle de neutralité budgétaire instaurée par la LOLF a toujours été res
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -342,7 +329,6 @@ La règle de neutralité budgétaire instaurée par la LOLF a toujours été res
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agricole commune Programme n° 821 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -355,7 +341,6 @@ La règle de neutralité budgétaire instaurée par la LOLF a toujours été res
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -369,7 +354,6 @@ La règle de neutralité budgétaire instaurée par la LOLF a toujours été res
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique JUSTIFICATION AU PREMIER EURO agricole commune Programme n° 821 21 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -454,7 +438,6 @@ Totaux 7 200 000 000
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -480,7 +463,6 @@ Le montant de crédits ouverts pour l’exercice 2014 afin de préfinancer les a
 Compte tenu des besoins constatés les années précédentes, 7,2 milliards d’euros de crédits ouverts apparaissent suffisants pour répondre aux incertitudes inhérentes au préfinancement des aides agricoles communautaires. Ces incertitudes portent essentiellement sur les modalités de remboursement des aides par la Commission et sur le volume mobilisable d’autres ressources pour préfinancer les aides agricoles communautaires. En 2014 débutera la nouvelle programmation 2014-2020 des dépenses FEADER dont le remboursement par la Commission européenne est conditionné par l’approbation des plans de développement rural.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 823 -->
 
 # Avances à des organismes distincts de l’État et gérant des services publics
 
@@ -498,7 +480,6 @@ Compte tenu des besoins constatés les années précédentes, 7,2 milliards d’
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -513,7 +494,6 @@ L'objet du programme est de permettre à l'État d’octroyer des avances à div
 - au caractère certain de la ressource financière permettant le remboursement de l’avance, qu’il s’agisse de son montant comme de la possibilité juridique et technique de la mobiliser. Cette condition de dénouement certain est déterminante pour les avances aux organismes tiers qui n’ont pas vocation à recevoir leur trésorerie de l’État et à obérer cette dernière : une avance qui ne serait pas faite en anticipation d'autres ressources équivaut, en effet, à une affectation directe et exclusive d'une partie de la dette de l'État. Ce type de mécanisme, totalement étranger à la gestion financière de l'État, emporte deux risques liés, de contagion (y compris à des organismes tiers) et de négation de la discipline budgétaire ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 Avances à des organismes distincts de l’État et gérant des services publics PROJET ANNUEL DE PERFORMANCES Programme n° 823 25 -->
 
 - à la neutralité financière de l’avance, pour l’État, cette neutralité étant assurée par la facturation d’un taux d’intérêt au moins égal à celui du titre de dette de l’État de même échéance ;
 
@@ -530,7 +510,6 @@ Les avances font l'objet de décisions du ministre chargé de l’économie. Cha
 ### INDICATEUR 1.2 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -581,7 +560,6 @@ L'article 24 de la LOLF prévoit que la dérogation à la règle de neutralité 
 Source des données : Direction générale du Trésor.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 Avances à des organismes distincts de l’État et gérant des services publics OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 823 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -609,7 +587,6 @@ Précisions méthodologiques
 Les avances de ce programme respectent l’échéancier de remboursement dont elles ont fait l’objet initialement ou lors d’un rééchelonnement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -634,7 +611,6 @@ Les avances de ce programme respectent l’échéancier de remboursement dont el
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 29 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -657,7 +633,6 @@ Les avances de ce programme respectent l’échéancier de remboursement dont el
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -670,7 +645,6 @@ Les avances de ce programme respectent l’échéancier de remboursement dont el
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -684,7 +658,6 @@ Les avances de ce programme respectent l’échéancier de remboursement dont el
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p032-t170 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -715,7 +688,6 @@ Les avances de ce programme respectent l’échéancier de remboursement dont el
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -743,7 +715,6 @@ En outre, l’article 12 de la loi n°2010-1645 du 28 décembre 2010 de programm
 Une avance de moyen terme plafonnée à 9,5 M€ (contre 12,5 M€ en 2013) devrait être accordée à l’Agence pour l’enseignement français à l’étranger (AEFE), qui a le statut d’ODAC afin de pouvoir financer des investissements dans les établissements français à l’étranger. Depuis 2012, cette avance se substitue aux emprunts bancaires auparavant réalisés par l’AEFE en vertu de l’article 12 de la loi n°2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014 qui interdit aux ODAC de s’endetter auprès d’un établissement bancaire pour une durée supérieure à 12 mois. D’autre part, Il est proposé d’ouvrir des crédits pour un montant plafonné à 50 M€ sur ce programme, afin d’être en capacité de répondre à des besoins de trésorerie imprévus et limités susceptibles d’apparaître ultérieurement. Ce montant correspond à celui retenu depuis 2011.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 824 -->
 
 # Avances à des services de l’État
 
@@ -761,7 +732,6 @@ Une avance de moyen terme plafonnée à 9,5 M€ (contre 12,5 M€ en 2013) devr
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des services de l’État Programme n° 824 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -784,7 +754,6 @@ L’objet du programme est de permettre à l’État d’octroyer des avances à
 Les avances font l'objet de décisions du ministre chargé de l’économie. Chaque décision prévoit le bénéficiaire, le taux de l'avance, sa durée maximale et le montant des sommes avancées, ainsi que, le cas échéant, les modalités pluriannuelles d’un retour à l’équilibre financier. L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances décidées par le ministre en charge de l’économie. Elle dispose de moyens limités pour contraindre un service bénéficiaire au remboursement de l’avance. Aussi, le volet performance ne retrace que la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par la loi organique relative aux lois de finances (art. 24). Le respect des conditions de financement et de durée des avances constitue la mesure essentielle de la performance de ce programme.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 824 Avances à des services de l’État 37 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -795,7 +764,6 @@ Les avances font l'objet de décisions du ministre chargé de l’économie. Cha
 ### INDICATEUR 1.2 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des services de l’État Programme n° 824 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -850,7 +818,6 @@ Source des données : Direction générale du Trésor.
 Toutes les avances accordées au titre du programme 824 ont satisfait à la règle de neutralité budgétaire. La même cible est conservée pour l’exercice 2014.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 824 Avances à des services de l’État 39 -->
 
 ### INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
@@ -897,7 +864,6 @@ Précisions méthodologiques (a) Les avances successivement accordées permetten
 Toutes les avances accordées au titre du programme 824 ont satisfait le respect des conditions de durée. La même cible est conservée pour l’exercice 2014.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des services de l’État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -924,7 +890,6 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 824 Avances à des services de l’État 41 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -949,7 +914,6 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l’État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p042-t237 pages=42 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -962,7 +926,6 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -976,7 +939,6 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à des services de l’État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p044-t170 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1007,7 +969,6 @@ Toutes les avances accordées au titre du programme 824 ont satisfait le respect
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1033,7 +994,6 @@ Le BACEA perçoit essentiellement en recettes des redevances de navigation aéri
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 825 -->
 
 # Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex
 
@@ -1049,7 +1009,6 @@ Le BACEA perçoit essentiellement en recettes des redevances de navigation aéri
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1082,7 +1041,6 @@ Les avances font l'objet de décisions du ministre chargé de l’économie. Cha
 L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances décidées par le ministre en charge de l’économie. Le volet performance ne retrace que la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par la LOLF (art. 24). Le respect des conditions de durée des avances constitue la mesure essentielle de la performance de ce programme.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex PROJET ANNUEL DE PERFORMANCES Programme n° 825 49 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1091,7 +1049,6 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 ### INDICATEUR 1.1 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1137,7 +1094,6 @@ Précisions méthodologiques
 Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque les premières décisions de justice seront connues.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2014 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1164,7 +1120,6 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1189,7 +1144,6 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 53 -->
 
 <!-- tableau id=p053-t237 pages=53 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1202,7 +1156,6 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1216,7 +1169,6 @@ Le remboursement des avances à l’ONIAM aura lieu à partir de 2016, lorsque l
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex JUSTIFICATION AU PREMIER EURO Programme n° 825 55 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1279,7 +1231,6 @@ Totaux 15 000 000
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -151,7 +151,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Agriculture, alimentation, forêt et affaires rurales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -176,7 +175,6 @@ Enfin, la Stratégie nationale pour l’alimentation, la nutrition et le climat 
 La compétitivité du secteur agricole, agroalimentaire et forestier reste une condition indispensable de la souveraineté. Le programme 149 P Compétitivité et durabilité de l’agriculture, de l’agroalimentaire et de la forêt Q incarne cette ambition. Il finance à la fois des interventions nationales et cofinance les actions soutenues par les fonds européens (fonds européen agricole de garantie (FEAGA), fonds européen agricole pour le développement rural (FEADER)), afin de renforcer le revenu des agriculteurs et de soutenir des pratiques plus durables.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Dans le secteur forestier, le Programme national de la forêt et du bois (2016-2026) constitue la feuille de route. Les actions portent sur la défense contre les incendies, le renouvellement forestier et la structuration de la filière bois. La forêt est à la fois une ressource économique et un outil de résilience climatique.
 
@@ -197,7 +195,6 @@ La planification écologique, initiée en 2024 et poursuivie en 2026, constitue 
 Le programme 215 P Conduite et pilotage des politiques de l’agriculture Q apporte un soutien transversal à l’ensemble des politiques agricoles et alimentaires. Il met l’accent sur trois chantiers majeurs :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 a) Amélioration des services aux usagers par la généralisation de la dématérialisation (ex. : Telepac pour les aides PAC, signature électronique, plateforme P Aides Agri Q) ; l’accessibilité renforcée, notamment pour les personnes présentant un handicap ; la simplification des démarches administratives avec le principe H Dites-le-nous une fois I.
 
@@ -212,7 +209,6 @@ Ces réformes traduisent une volonté d’efficience administrative et d’innov
 Le programme 381 répond à cet enjeu à travers le dispositif TO-DE : exonération partielle de charges patronales pour l’embauche de travailleurs occasionnels et demandeurs d’emploi. Pérennisé par la loi de financement de la Sécurité sociale (LFSS) 2025, ce mécanisme bénéficie à plus de 66 000 entreprises agricoles et allège significativement le coût de la main-d’œuvre pour sécuriser la compétitivité des exploitations, en particulier celles les plus exposées à la concurrence internationale et aux aléas climatiques. Ce soutien social et économique s’inscrit dans une logique de maintien de l’emploi agricole, indispensable à la vitalité des territoires ruraux. Les programmes 149, 206, 215 et 381 constituent ainsi un ensemble cohérent qui vise à répondre aux grands défis de l’agriculture, de l’alimentation et de la forêt françaises. Ils traduisent une stratégie reposant sur six piliers : sécurité et souveraineté alimentaires comme priorités nationale et européenne ; compétitivité et durabilité pour maintenir la place de la France dans les échanges internationaux ; résilience face aux risques climatiques et sanitaires, condition de la pérennité des filières ; transition durable, alliant adaptation climatique, innovation et attentes sociales ; modernisation de l’action publique grâce au numérique, à la gestion RH et à la rationalisation des moyens ; soutien social et économique par l’allègement du coût du travail et la valorisation des filières intensives en emploi.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -253,7 +249,6 @@ Le programme 381 répond à cet enjeu à travers le dispositif TO-DE : exonérat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -317,10 +312,8 @@ Le programme 381 répond à cet enjeu à travers le dispositif TO-DE : exonérat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -401,10 +394,8 @@ Le programme 381 répond à cet enjeu à travers le dispositif TO-DE : exonérat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -452,7 +443,6 @@ Le programme 381 répond à cet enjeu à travers le dispositif TO-DE : exonérat
 # l'agroalimentaire et de la forêt
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -469,7 +459,6 @@ Depuis 2023, un nouveau partage des compétences intervient entre l’État et l
 Dans le même temps, l’agriculture et la forêt métropolitaines comme ultramarines sont exposées à de nombreux risques et subissent de plus en plus souvent et durement les effets du changement climatique. La succession de nombreux événements climatiques depuis 2018 (canicules, épisodes de gel, de grêle, de tempêtes), les épizooties (maladie hémorragique épizootique, fièvre catarrhale ovine), le renforcement de la pression des maladies sur les végétaux et les nombreux incendies de forêts, ainsi que la fragilisation des glaciers en zone de montagne en sont une preuve manifeste et préoccupante. Dans ces conditions, les activités agricoles et forestières ne pourront pas assurer leur compétitivité durablement sans gagner en résilience et en autonomie. Le programme 149 P Compétitivité et durabilité de l’agriculture, de l’agroalimentaire et de la forêt Q contribue à ces objectifs.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 En 2026, le ministère de l’Agriculture et de la Souveraineté alimentaire poursuivra son soutien à la sécurisation de la ressource en eau pour les usages agricoles : 20 M€ sont inscrits à cet effet pour la préparation et le lancement en 2026 d’un troisième appel à projets sur l’hydraulique agricole. Ce soutien s’inscrit dans le cadre du plan d’action pour une gestion résiliente et concertée de l’eau. Ces moyens s’ajoutent à ceux consacrés aux appels à projets lancés en 2024 et 2025.
 
@@ -500,7 +489,6 @@ Pour le secteur forêt-bois, les actions financées par le programme 149 s’ins
 ##### INDICATEUR 3.1 : Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -527,7 +515,6 @@ De plus, la promotion d’une politique de la qualité des produits agricoles co
 Le lancement du Programme Ambition Bio 2027 le 24 avril 2024, élaboré en concertation avec l’ensemble des professionnels du secteur (de l’amont à l’aval, secteur biologique et conventionnel, acteurs de la recherche, autres ministères…) a donné une impulsion nouvelle afin de poursuivre collectivement l’objectif national de 18 % des surfaces agricoles biologiques d’ici à 2027.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 Cet enjeu est évalué par l’indicateur P Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée Q.
 
@@ -582,7 +569,6 @@ L’année 2025, dans la continuité de 2024, est marquée par diverses crises (
 Les concours publics sont constitués pour l’essentiel des aides directes à l’agriculture. Ils sont versés dans le cadre de la PAC. L’objectif des pouvoirs publics à travers ces aides est notamment de soutenir la compétitivité des entreprises agricoles, avec toutefois pour finalité de minimiser progressivement leur impact dans la valeur ajoutée des entreprises.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 L’indicateur P part des concours publics à l’agriculture / Excédent brut d’exploitation des entreprises agricoles Q mesure ainsi le poids des aides publiques sur la richesse créée par les entreprises agricoles. Le sens d’évolution souhaité est la baisse du résultat de l’indicateur.
 
@@ -617,7 +603,6 @@ L’indicateur évalue la dynamique de l’agriculture biologique sur le territo
 La SAU française cultivée en production biologique en 2024 est de 2,7 millions d’ha. Au niveau européen, la France est le second contributeur à la SAU bio européenne, après l’Espagne. Elle a perdu son leadership puisque l’Espagne a désormais trois millions d’hectares (soit 12,5 % de sa surface agricole) en bio. A l’échelle internationale, la France est le septième pays avec la plus grande SAU bio, après l’Espagne (2,99 M ha), la Chine (3,42 M ha), l’Uruguay (3,57 M ha), l’Argentine (4,05 M ha), l’Inde (4,48 M ha) et l’Australie (53,02 M ha) (données du FIBL, 2024).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 L’année 2024 montre toutefois une dynamique positive pour le secteur de l’agriculture biologique. La consommation des ménages en bio gagne 0,8 % en valeur par rapport à 2023. A noter également une hausse des exportations de produits bio, tels que le vin, les fromages ou encore les pommes
 
@@ -652,7 +637,6 @@ Les parts de marché françaises à l’international pour les produits agricole
 Fin avril 2025, la balance commerciale des produits agricoles et agroalimentaires français recule de nouveau par rapport à l’excédent enregistré en avril 2024 (+7 % pour les importations +5 % pour les exportations). A ce stade, malgré les tensions commerciales avec certains partenaires, l’objectif de stabilisation des parts de marché (PDM d’une année à l’autre en "≥ 0 Q) reste maintenu en 2026.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Dans un contexte de déstabilisation du commerce la France poursuit une politique de promotion et d’accompagnement à l’export, avec pour objectif principal de maintenir ou, si possible, d’accroître ses parts de marché dans les secteurs de l’agriculture, de l’agroalimentaire et de la forêt d’une année sur l’autre. Cet objectif relativement prudent est lié à la forte incertitude du comportement des marchés internationaux, accentuée par les effets globaux de la guerre en Ukraine (perturbations dans les flux, volatilité des cours des denrées et des matières premières, inflation) et la multiplication des tensions commerciales (enquêtes chinoises, rehaussement des droits de douanes américains). Cette prudence se justifie d’autant plus que les tensions commerciales émanent de partenaires qui représentent des marchés d’exportations importants pour les producteurs français.
 
@@ -690,7 +674,6 @@ Les politiques forestières ont aujourd’hui pour but principal d’adapter la 
 Les impacts du changement climatique se sont amplifiés ces dernières années sur la forêt française. Ils se traduisent par une baisse de croissance des arbres, notamment suite aux sécheresses et canicules répétées, induisant une hausse très sensible des phénomènes de dépérissement, allant jusqu’à la mortalité des arbres en forêt (crises sanitaires, incendies…).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 L’indicateur P Volume de bois rapportée à la production naturelle Q, déduction faite de la mortalité biologique, traduit la capacité de la filière forêt-bois à valoriser la ressource forestière dans une démarche de gestion durable et dans le respect du caractère renouvelable de la ressource. C’est l’un des indicateurs clefs du programme national de la forêt et du bois 2016-2026, avec un objectif d’augmentation au regard de la ressource théoriquement disponible.
 
@@ -721,7 +704,6 @@ A ce titre, trois enjeux majeurs sont identifiés :
 - Le P taux de bois façonnés en forêt domaniale Q.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -752,7 +734,6 @@ L’indicateur représente le rapport entre le nombre de bénéficiaires d’ICH
 Le dispositif est stable au cours de la programmation 2023-2027. Le niveau de cible change peu en 2026 (32,9 %), 2027 (32,6 %) et 2028 (32,5 %) du fait d’un nombre de bénéficiaires PAC en recul face à une relative stabilité du nombre de bénéficiaire d’ICHN.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 #### INDICATEUR
 
@@ -792,7 +773,6 @@ Le sous-indicateur H Part des surfaces des forêts des collectivités relevant d
 En 2025, la cible de l’indicateur est restée inchangée. En raison de la difficulté de prévoir le nombre d’aménagements qui pourront être réalisés en cours d’année. Le dénominateur est appelé à augmenter en application du contrat
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 État-ONF 2021-2025, qui prévoit la mise sous régime forestier d’une surface supplémentaire de 30 000 ha sous DGD chaque année.
 
@@ -829,7 +809,6 @@ Source : Volumes vendus collectés mensuellement par la direction générale de 
 L’indicateur permet de suivre l’évolution de la part des volumes de bois issus des forêts domaniales vendus sous forme de contrats d’approvisionnement par rapport à l’ensemble des volumes de bois des forêts domaniales vendus par l’ONF (y compris la part des bois vendus sur pied). Le plan d’action élaboré début 2022 par l’État, et mis en œuvre par l’ONF dans le cadre du contrat État-ONF 2021-2025, a pour l’objectif d’atteindre 75 % des bois issus des forêts domaniales vendus en contrat d’approvisionnement dès 2025. La mise en œuvre de ce plan permet la progression continue du taux de contractualisation des bois issus des forêts domaniales et l’atteinte voire le dépassement des objectifs intermédiaires fixés en la matière. La Direction commerciale bois et service de l’ONF a mis en place une stratégie commerciale permettant la réalisation de cet objectif. Il doit également contribuer à l’atteinte des engagements pris par l’État, l’ONF mais aussi la Fédération nationale des communes forestières (FNCOFOR), dans le cadre de l’accord de filière chêne signé en février 2022 par l’ensemble des acteurs de la filière.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Cette stratégie a permis de dépasser les objectifs intermédiaires de 2022 et 2023 (65 %), et de poursuivre la progression en 2024 (68,26 %). En 2025, la cible initialement fixée de 75 % a été revue à la baisse à 67 %, compte tenu des conditions d’exploitation difficiles pendant l’hiver 2025 et du contexte d’atonie du marché du bois construction et du secteur du bâtiment en général.
 
@@ -870,7 +849,6 @@ Construction de l’indicateur : L’indicateur P Taux de dossiers (1er pilier, 
 Mode de calcul  : L’indicateur rapporte le nombre de dossiers d’aides découplées, aides couplées animales et ICHN de la campagne N payés avant le 31 décembre de l’année N et les dossiers MAEC et aides à l’agriculture biologique de la campagne N payés avant le 31 décembre N+1 sur le total des dossiers à payer au titre de ces aides pour la campagne N. La comptabilisation est faite en nombre de dossiers (ie : un demandeur peut être comptabilisé plusieurs fois s’il est demandeur de plusieurs aides).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 NB : la date limite de paiement des aides directes de la campagne N prévue dans le règlement européen est la date du 30/06 de l’année N+1.
 
@@ -889,7 +867,6 @@ La transition entre programmations PAC n’a cependant pas remis en cause les ca
 - anticiper l’instrumentation des outils de déclaration, d’instruction et de contrôles.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -946,7 +923,6 @@ La transition entre programmations PAC n’a cependant pas remis en cause les ca
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t223 pages=34 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1010,10 +986,8 @@ La transition entre programmations PAC n’a cependant pas remis en cause les ca
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t236 pages=36 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -1047,7 +1021,6 @@ La transition entre programmations PAC n’a cependant pas remis en cause les ca
 - La taxe pour frais de chambres d’agriculture (TFCA), dite taxe additionnelle sur le foncier non bâti (TATFNB), est perçue au profit du réseau des chambres d’agriculture. La taxe est due par toutes les personnes assujetties à la taxe foncière sur les propriétés non bâties (TFPNB) et constitue une taxe annexe à cet impôt. Le plafond de cette taxe s’élevait à 292 M€ par an depuis 2015, elle a été rehaussée 3 fois entre 2023 à 2025 pour atteindre 334,72 M€ en 2025. Le plafond 2025 est reconduit en 2026.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 - La taxe pour le développement de l’industrie de la conservation des produits agricoles permet au centre technique de la conservation des produits agricoles (CTCPA) d’assurer une mission d’intérêt général - R&D, support technico-réglementaire, transfert des résultats de recherche - pour la profession P conserve, produits déshydratés et légumes surgelés Q. Cette taxe est versée par les fabricants français de produits en conserve et déshydratés. Plafonnée en loi de finances initiales pour 2012, son plafond est de 2,9 M€ depuis 2013.
 
@@ -1056,7 +1029,6 @@ La transition entre programmations PAC n’a cependant pas remis en cause les ca
 - Les droits sur les produits bénéficiant d’une appellation d’origine ou d’une indication géographique protégée (INAO) financent principalement les activités liées à la protection, au contrôle et à la valorisation des signes officiels de qualité et d’origine en France. Ils permettent à l’INAO de mener à bien sa mission de garantir la qualité et l’origine des produits.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1114,7 +1086,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t511 pages=41-42 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1132,7 +1103,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t329 pages=42 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1150,7 +1120,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ## Justification au premier euro
 
@@ -1191,7 +1160,6 @@ En 2026, le programme 149 n’est pas concerné par les transferts en ETPT.
 Les 20 000 € correspondent aux dépenses de fonctionnement associés aux 5 ETPT transférés en PLF 2025 du programme 218 vers l’opérateur FranceAgriMer, en contrepartie du transfert partiel de la mission de réalisation des contrôles ex post de la PAC. Ce transfert de missions est justifié par la forte réduction du nombre de ces contrôles dans le cadre de la nouvelle PAC. La mission de contrôle des opérations du secteur agricole du contrôle général économique et financier (MCOSA) cessera ses activités fin 2026.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ### Dépenses pluriannuelles
 
@@ -1242,7 +1210,6 @@ Les 20 000 € correspondent aux dépenses de fonctionnement associés aux 5 ETP
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1278,7 +1245,6 @@ Totaux 2 057 407 002 517 615 412 442 301 019 276 233 621
 L’échéancier de crédits de paiement est effectué sur la base d’une moyenne historique constatée
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 ### Justification par action
 
@@ -1322,7 +1288,6 @@ Outre la valorisation et la promotion des produits, le volet international de la
 - la reconnaissance hors de nos frontières de la conception française de l’agriculture et du développement rural ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 - la promotion de la coopération et les partenariats en matière agricole et alimentaire.
 
@@ -1367,7 +1332,6 @@ Le dispositif repose sur cinq aides :
 - complément à l’aide forfaitaire du Programme d’options spécifiques à l’éloignement et l’insularité (POSEI) ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 - complément à l’aide complémentaire à la filière pour compenser la fin des quotas sucriers aide visant à compenser les surcoûts de production agricole de la canne destinée à la production de sucre ;
 
@@ -1404,7 +1368,6 @@ Pays et territoires d’outre-mer (PTOM) : cette enveloppe permet de financer l�
 ##### Soutien à la production de sucre dans les départements et régions d’Outre-Mer : AE = 3 472 000 € CP = 3 472 000 €
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 Dans le cadre de l’aide aux planteurs (56 M€), la convention canne 2022-2027 prévoit le versement d’une partie du reliquat de l’enveloppe accordée à La Réunion au Centre Technique Interprofessionnel de la Canne à Sucre (CTICS).
 
@@ -1450,7 +1413,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES : AE = 109 600 000 € CP = 109 600 000 �
 ##### Fonds national de gestion des risques en agriculture (FNGRA) - calamités : AE = 109 600 000 € CP = 109 600 000 €
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 Cette sous-action finance les dépenses du fonds national de gestion des risques en agriculture (FNGRA). Suite à la réforme de l’assurance récolte de 2022, le nouveau régime repose sur la solidarité nationale et le partage du risque entre l’État, les agriculteurs et les assureurs. Depuis 2023, les aléas exceptionnels bénéficient d’une intervention de l’État, via la solidarité nationale, y compris pour les agriculteurs non-assurés.
 
@@ -1486,7 +1448,6 @@ Les sous-action P Dotation aux Jeunes agriculteurs Q et P Modernisation des expl
 Ces crédits financent les frais de gestion du Fonds européen d’investissement (FEI) dans le cadre de l’Initiative nationale pour l’agriculture française (INAF) développée en collaboration avec le ministère de l’agriculture et de la souveraineté alimentaire. Ce dispositif consiste en un portefeuille de prêts garantis à destination des jeunes agriculteurs nouvellement installés pour les aider à renforcer leur compétitivité. La gestion de cette garantie est assurée par le FEI.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INTERVENTION : AE = 104 640 000 € CP = 104 760 272 €
 
@@ -1525,7 +1486,6 @@ Cette sous-action finance le plan de compétitivité des exploitations agricoles
 L’enveloppe AE=CP doit permettre l’engagement et le paiement des dossiers relevant de ces deux territoires.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 ##### TRANSFERT AUX COLLECTIVITES TERRITORIALES AE = 100 000 000 € CP = 100 000 000 €
 
@@ -1561,7 +1521,6 @@ Amélioration des pratiques agricoles en faveur de l’environnement, préservat
 - Le soutien à l’agriculture biologique est mis en œuvre dans le cadre du second pilier de la PAC depuis 2015 et nécessite de ce fait un cofinancement national (à hauteur de 20 %) ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 - Les indemnités compensatoires de handicap naturel (ICHN) assurent le maintien de l’activité agricole dans les zones à handicaps naturels ou défavorisées. Cette aide est versée dans les zones de montagne et les autres zones défavorisées afin de compenser les surcoûts liés aux handicaps.
 
@@ -1586,7 +1545,6 @@ Ces crédits participent au financement du réseau national agricultures et rura
 ##### Indemnités compensatoires de handicaps naturels (ICHN) : AE = 378 453 € CP = 378 453 €
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 Ces crédits assurent le financement d’un marché passé entre le Ministère et l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE). Cette dépense assure le développement d’un outil informatique pour permettre le calcul du handicap pente-altitude des exploitations agricoles se situant en zones défavorisées.
 
@@ -1619,7 +1577,6 @@ Ces crédits financent pour l’essentiel des aides à la filière pour encourag
 Ces actions sont également destinées à soutenir l’amélioration, le développement et la promotion de l’élevage français d’équidés et le développement des activités équestres et d’insertion par le cheval. Ces aides permettent aussi l’attribution de subventions aux organisateurs de concours d’élevage pour des épreuves d’importance participant à l’amélioration des races ou d’autres manifestations équestres d’envergure. Ils accompagnent en outre quelques opérations de vulgarisation ou d’actions ciblées autour des différentes fonctions du cheval et des activités socio-économiques qui lui sont associées, y compris la veille juridique dans le domaine du cheval.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 La dotation permet enfin de soutenir des actions de recherche et développement dans les domaines scientifique et économique, et d’aider à la diffusion des résultats de ces travaux aux acteurs de la filière en vue, notamment, d’améliorer leur connaissance micro et macroéconomique de cette dernière.
 
@@ -1644,7 +1601,6 @@ Par ailleurs, depuis 2023, cette sous-action 24-08 finance l’accompagnement de
 Aides à l’agriculture biologique : Ces crédits financent le soutien à la conversion et au maintien des exploitations agricoles en agriculture biologique. Dans le cadre de la nouvelle programmation PAC 2023-2027, la France s’est fixée l’objectif d’atteindre 18 % de SAU en bio d’ici 2027. A ce titre, les financements de l’État sont maintenus sur les aides à la conversion en agriculture biologique afin d’accompagner efficacement cette dynamique de conversion.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 Les MAEC et les aides à l’agriculture biologique sont cofinancées par le FEADER. Ces dispositifs sont payés par l’ASP, et, en Corse, par l’ODARC.
 
@@ -1677,7 +1633,6 @@ Ces crédits financent le P Plan cabane Q à destination des conseils régionaux
 ##### Foncier : AE = 35 000 € CP = 35 000 €
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 Ces crédits participent au financement des travaux de l’Observatoire national des espaces naturels, agricoles et forestiers (OENAF) chargé de mesurer le changement de destination des espaces naturels, agricoles et forestiers, d’évaluer la consommation de ces espaces et d’apporter son appui méthodologique aux collectivités territoriales. Ils financent également un marché de prestation intellectuel sur les usages des baux ruraux en France métropolitaine.
 
@@ -1718,7 +1673,6 @@ Ces crédits visent à améliorer la prévention des risques professionnels des 
 Ces crédits permettent en effet de subventionner des organismes liés à la normalisation en matière d’équipements de travail agricoles (AFNOR, UNM, Eurogip, BNITH) et à l’homologation des tracteurs (UTAC) qui apportent leur appui technique et juridique au SG MASA (BRCTA), à cofinancer des études destinées à la prévention des risques professionnels et à exercer les missions régaliennes de surveillance du marché des équipements de travail et des équipements de protection individuelle spécifiques au secteur agricole.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ##### Exonérations de charges sociales : AE = 142 550 000 € CP = 142 550 000 €
 
@@ -1737,7 +1691,6 @@ Toutefois, le dispositif transitoire mis en place temporairement pour les année
 Le coût de la mesure est compensé intégralement, à la MSA et à l’UNEDIC au poids des cotisations, par le MASA à hauteur de 592 M€ pour 2026 dont 142,5 M€ sur ce programme.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (14,6 %)
 
@@ -1773,7 +1726,6 @@ La politique forestière doit également s’articuler avec les politiques écon
 - L’office national des forêts (ONF), établissement public à caractère industriel et commercial (EPIC), est le gestionnaire des forêts publiques (État et collectivités territoriales principalement) et joue un rôle central en matière d’application de la politique forestière de l’État par le biais d’un régime spécifique - le régime forestier - qui assure à la fois la protection et la valorisation des forêts publiques, selon des principes de gestion durable. Il vise également à assurer, selon les enjeux et les potentialités de chaque forêt, les fonctions économiques, sociales et environnementales de ces espaces. L’ONF est chargé de la gestion foncière, de l’établissement et de l’application des documents de gestion (les documents d’aménagement), de la réalisation des programmes de travaux et de coupes en forêts domaniales, et de la surveillance. En forêts de collectivités, l’ONF est chargé de proposer au propriétaire un programme annuel de coupes et travaux. Il assure également, pour le compte de l’État, l’entretien et les travaux en forêt domaniale et certaines missions d’intérêt général (MIG). Il fournit en outre des prestations dans le domaine concurrentiel (travaux pour les collectivités, prestations pour les grands comptes, études écologiques entre autres). L’ONF fait l’objet d’un financement lui permettant d’assurer ses missions dans un cadre pérenne.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 - Les forêts privées représentent la grande majorité des forêts françaises métropolitaines, avec 75 % des surfaces mais seulement 60 % de l’approvisionnement en bois de la filière. La forêt privée, qui appartient à plus de trois millions de propriétaires, est très morcelée. Dans ce contexte, les missions du Centre national de la propriété forestière (CNPF), établissement public administratif (EPA), sont primordiales. Elles consistent à développer, orienter et améliorer la gestion des forêts privées pour dynamiser la mobilisation du bois dans le respect des conditions de gestion durable et adapter les forêts au changement climatique. L’établissement fait l’objet d’un financement lui permettant d’assurer ses missions.
 
@@ -1794,7 +1746,6 @@ Au-delà des soutiens financiers aux activités des établissements cités ci-de
 - la recherche, le développement et l’innovation. Le fonds stratégique de la forêt et du bois (FSFB) vise à améliorer la gestion durable et multifonctionnelle de la forêt par la dynamisation de la gestion sylvicole (en favorisant la mobilisation du bois, indispensable pour conforter la compétitivité de la filière industrielle de transformation), ainsi qu’à préserver la ressource en bois et les ressources forestières des aléas, notamment du risque incendie (ajout consécutif à la loi n° 2023-580 du 10 juillet 2023 visant à renforcer la prévention et la lutte contre l’intensification et l’extension du risque incendie). Les crédits sont traditionnellement destinés au financement de projets d’investissements, prioritairement en forêt, d’animation et d’actions de recherche, de développement et d’innovation qui s’inscrivent dans le cadre des orientations stratégiques du programme national de la forêt et du bois 2016-2026 (PNFB) et des priorités arrêtées dans les programmes régionaux de la forêt et du bois (PRFB). Il concourt également à la mise en œuvre des actions prioritaires identifiées dans le cadre des Assises de la forêt et du bois (mars 2022). Aussi, ce fonds intervient notamment pour l’appui aux investissements immatériels structurants, notamment collectifs, rassemblant des entreprises qui ne peuvent assurer seules leur développement, l’appui à l’exploitation et à la transformation des bois, le soutien d’itinéraires sylvicoles augmentant la résilience des forêts face au changement climatique, ou encore la préservation de la santé des forêts (actions préventives vis-à-vis des risques sanitaires). Le fonds finance également des actions d’animation, études, recherche et innovation destinées à favoriser l’évolution et l’adaptation de la production forestière face au changement climatique et face aux demandes du marché. L’utilisation des crédits affectés à ce fonds tient compte du décroisement, depuis 2023, des compétences État/Régions acté dans le cadre de la gestion du FEADER qui, à l’exception de Mayotte où il n’a pas eu lieu, a mis fin au financement de projets d’investissement par le FSFB.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1821,7 +1772,6 @@ L’action de l’ONF est guidée par un contrat État-ONF quinquennal qui forma
 Le CNPF est un établissement public national à caractère administratif institué par l’ordonnance n° 2009-1369 du 6 novembre 2009 et le décret n° 2010-326 du 22 mars 2010 relatifs au regroupement du Centre national professionnel de la propriété forestière et des centres régionaux de la propriété forestière. Le COP pour la période 2022-2026, signé le 4 mars 2022 par le ministère chargé des forêts et le CNPF, forme un projet ambitieux qui intègre les orientations du Programme national de la forêt et du bois (PNFB) 2016-2026.L’établissement a pour mission le développement de la gestion forestière des forêts privées. Une description plus détaillée de ses missions figure dans la partie P Opérateurs Q du PAP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 DÉPENSES D’INVESTISSEMENT : AE = 7 200 000 € CP = 8 283 000 €
 
@@ -1854,7 +1804,6 @@ Les crédits de DFCI subventionnent également des porteurs de projets pour des 
 - de prévention, dont prioritairement la mise en œuvre des moyens de surveillance terrestre des massifs pendant la saison estivale à risque, la prévision et la connaissance de l’aléa (acquisition de données météo, gestion d’une base de données sur les feux avérés), la mutualisation de données cartographiques au niveau zonal, la création des équipements de DFCI, l’information du public et la formation des forestiers ou des pompiers à des techniques de prévention des feux ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 - de recherche et d’expérimentation. Les crédits permettent notamment de consacrer des moyens à la surveillance en région méditerranéenne (augmentation du risque), à l’acculturation au risque feux de forêt dans les zones nouvellement exposées au risque (augmentation du périmètre notamment en région Occitanie) et à la modernisation du dispositif de surveillance et d’animation des acteurs de la DFCI Nouvelle-Aquitaine auprès des propriétaires privés.
 
@@ -1877,7 +1826,6 @@ Ce dispositif finance principalement des mesures de soutien aux acteurs de la fi
 Institut technologique Forêt cellulose bois-construction ameublement (FCBA) : AE = 6 500 000 € CP = 6 531 018 € L’institut technologique Forêt cellulose bois construction (FCBA) est le centre technique de la filière forêt-bois placé sous la double tutelle des ministères chargés des forêts et de l’industrie. Il conjugue des actions de recherche, d’assistance technique, d’essai, de formation et de conseil dans le domaine du bois et de sa mise en valeur. Issu de la fusion du Centre technique du bois et de l’ameublement (CTBA) et de l’Association forêt cellulose (AFOCEL), cet institut technologique a une activité stratégique pour la filière forêt-bois française. Il permet la mise en œuvre de synergies entre les acteurs de la forêt, de l’industrie et des territoires. Les actions aidées sont collectives et concernent la recherche, le développement, la normalisation, la veille et la diffusion de l’information.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 #### ACTION (24,4 %)
 
@@ -1924,7 +1872,6 @@ Provision pour aléas – Apurement communautaire préfinancement PAC : AE = 120
 ##### IFCE : AE = 31 290 000 € et CP = 31 290 000 €
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 L’IFCE, établissement public administratif placé sous les tutelles des ministres chargés de l’agriculture et des sports, est l’opérateur unique de l’État pour la filière équine. Issu de la fusion des Haras nationaux avec l’École nationale d’équitation (ENE) en 2010, l’IFCE a vocation à procéder au recentrage des activités issues des Haras nationaux sur les seules missions régaliennes. Ces crédits sont destinés à assurer le financement des dépenses de personnel et de fonctionnement de l’institut. ASP : AE = 140 554 578 € CP = 140 554 578 €
 
@@ -1955,7 +1902,6 @@ Ces crédits financent les dépenses d’investissement de l’ASP. Ils particip
 Ces crédits financent les dépenses d’investissement de FranceAgriMer.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 ##### DÉPENSES D’INTERVENTIONS : AE = 12 695 000 € CP = 12 695 000 €
 
@@ -1998,12 +1944,10 @@ Le volet agricole de la planification écologique est doté de 40,8 M€ d’aut
 La forêt, dotée d’une enveloppe de 97,7 M€ d’AE, est un des chantiers prioritaires de la planification écologique compte tenu de ses répercussions sur la production du bois, de stockage de carbone et de préservation des écosystèmes. Les actions sont donc nombreuses : amplification des actions de prévention contre les incendies, reconstitution et adaptation des forêts identifiées comme vulnérables face aux effets du changement climatique ou encore amélioration de la qualité des peuplements forestiers pour améliorer leur potentiel de puits de carbone.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, la filière forêt-bois reste très peu développée dans les territoires ultra marins. Les crédits financent des actions structurantes telles que le soutien à des projets de boisement/reboisement sur les territoires ultra- marins.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2051,7 +1995,6 @@ Le programme 149 verse des subventions pour charges de service public à l’ens
 - ASP Les crédits de transfert du programme 149 permettent notamment de financer :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 - les aides à la filière sucre dans les DOM ;
 
@@ -2100,7 +2043,6 @@ Sur le programme 149, les transferts versés à l’ONF correspondent à :
 - la planification écologique, et, plus spécifiquement, le renouvellement forestier des forêts domaniales non chiffrées ci-dessus.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 Business France Les transferts depuis le programme 149 correspondent à des actions de promotion vis à vis des marchés extérieurs des productions agroalimentaires françaises, principalement celles bénéficiant d’un signe de qualité officiel.
 
@@ -2146,12 +2088,10 @@ Les transferts depuis le programme 149 correspondent aux restes à payer versés
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 Le plafond d’emplois des opérateurs du programme passe de 11 959 à 11 897 sous l’effet notamment de l’application d’un schéma d’emplois de -80 ETP en 2026.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ## Opérateurs
 
@@ -2196,7 +2136,6 @@ L’ASP participe aux aides relatives au plan de relance réparties en :
 - aides cofinancées par du FEADER sur la programmation RDR 3 (2014-2020) dont des paiements interviendront en 2026 : mesures P plantons des haies Q, mesures P BBEA Biosécurité et bien-être animal Q, mesures P aides aux investissements de protection face aux aléas climatiques Q.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t151 pages=74 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2252,7 +2191,6 @@ L’ASP participe aux aides relatives au plan de relance réparties en :
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 La subvention pour charges de service public allouée par le programme 149 à l’ASP est en diminution de 1,7 M€ en 2026 pour tenir compte du schéma d’emplois négatif de -11 ETP en 2025 et -16 ETP en 2026. La subvention pour charges d’investissement est quant à elle revalorisée de 4,0 M€ pour permettre à l’Agence de sécuriser ses projets de systèmes d’information, en particulier dans la mise en œuvre de la nouvelle programmation de la Politique agricole commune. Les crédits de transfert du programme 149 permettent notamment de financer :
 
@@ -2279,7 +2217,6 @@ Les crédits du programme 775 ont été engagés dans le cadre suivant :
 - des appels à projets notamment pour l’animation des groupements d’intérêt économique et environnemental (GIEE) pour un montant de 10,8 M€.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2327,7 +2264,6 @@ Le CNPF est administré par un conseil d’administration de trente membres. Il 
 Le COP 2022-2026, signé par le ministre le 4 mars 2022, s’organise autour de 5 grands objectifs :
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 1) Renforcer la mission de service public du CNPF, responsable de l’élaboration du cadre et de l’agrément des documents garantissant la gestion durable des forêts privées ;
 
@@ -2372,7 +2308,6 @@ Par ailleurs, le volume des documents de gestion durable à traiter augmente en 
 En 2026, la subvention pour charges de service public allouée au CNPF par le programme 149 P compétitivité et durabilité de l’agriculture, de l’agroalimentaire et de la forêt Q, destinée à couvrir ses dépenses de fonctionnement et de personnel, diminue de 420 k€.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits de transfert du programme 206 P Sécurité et qualité sanitaires de l’alimentation Q, financent la participation du CNPF au dispositif de surveillance sanitaire des forêts.
 
@@ -2410,7 +2345,6 @@ FranceAgriMer a pour missions :
 - d’organiser le dialogue, la concertation et la mise en œuvre des politiques publiques en s’appuyant sur une gouvernance plurielle. Au titre de ses missions, FranceAgriMer intervient dans de nombreux domaines : animaux d’élevage, lait et produits laitiers, fruits et légumes, productions spécialisées, produits de l’horticulture, vins, céréales, oléagineux, protéagineux et cultures textiles, sucre, plantes à parfum, aromatiques et médicinales et produits de la mer et de l’aquaculture.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 FranceAgriMer intervient également dans la mise en œuvre du fonds européen d’aide aux plus démunis (FEAD), désormais intégré au FSE+, sous le contrôle de la direction générale de la cohésion sociale (ministère chargé des solidarités). L’établissement a en outre été sollicité en 2024 pour mettre en œuvre de nouveaux programmes opérationnels dans le cadre de la gestion du Fonds européen agricole de garantie (FEAGA) et a vu son périmètre d’intervention étendu au titre du fonds européen pour les affaires maritimes, la pêche et l’aquaculture (FEAMPA).
 
@@ -2447,7 +2381,6 @@ L’année 2026 sera marquée par la poursuite des activités suivantes :
 La participation de l’opérateur à la mise en œuvre du plan de relance s’est poursuivie en 2025 par la mise en paiement de dossiers engagés précédemment.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t151 pages=80 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2501,7 +2434,6 @@ Les financements apportés à FAM par le programme 149 sont constitués d’une 
 - Les crédits de transfert financent des actions en faveur des filières agricoles et agroalimentaires, notamment : les aides à l’amélioration de l’organisation économique des filières ; les aides à l’amélioration de la connaissance des marchés (études, panels) ; le financement de la planification écologique ; et, le cas échéant, des mesures de crise (comme celles gérées ces dernières années dans le contexte du gel, de la sécheresse, de la grippe aviaire). Concernant les crédits de transfert du PLF 2025, les montants corrects à retenir sont les suivants : AE = 21 066 834 € et CP = 21 150 000 €, soit un total pour l’opérateur de AE = 124 943 061 € et CP = 125 026 227 €.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 Les financements du programme 205 seront stables en 2026, avec la reconduction de la SCSP 2025 pour un montant de 3,6 M€ en AE et en CP. Cette dotation permet de régler les frais de masse salariale et de fonctionnement de 32 ETPT affectés à des missions relatives à la pêche au sein de FranceAgriMer.
 
@@ -2520,7 +2452,6 @@ Le programme 775 finance le programme P génétique animale Q qui tend à favori
 Dans le cadre du programme pluriannuel de recherche et développement agricole et rural 2022-2027, les transferts alloués à FranceAgriMer au titre du programme 776 concernent la mise en œuvre de trois appels à projets : P Connaissance Q, P Co-innovation Q et P Démultiplication Q, ainsi que la mise en œuvre d’appels à projets spécifiques dans le cadre de plans ou de projets commissionnés. En 2026, il s’agira notamment de la mise en œuvre des appels à projet du PARSADA, auxquels contribuera le programme 776. Pour tous ces dispositifs, l’opérateur bénéficiera de 45,9M € en AE et 39 M€ en CP.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2558,7 +2489,6 @@ Ce nouveau COP s’articule autour des objectifs suivants :
 - informer : les citoyens pour qu’il fassent des choix éclairés et faire entrer le bio à l’école ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 - analyser : renforcer la position centrale de l’Observatoire National pour l’Agriculture Biologique, mieux comprendre le marché et les consommateurs et connaître l’amont agricole et les filières bio ;
 
@@ -2601,7 +2531,6 @@ La SCSP versée par le programme 149 du Ministère de l’Agriculture et de la S
 Les transferts depuis le programme 149 alimentent le fonds Avenir Bio qui a vocation à financer la structuration des filières issues de l’agriculture biologique. Il permet d’accompagner financièrement des acteurs économiques via des projets pluriannuels impliquant des partenaires à divers stades des filières de production et de transformation.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2635,7 +2564,6 @@ L’IFCE est placé sous la tutelle conjointe des ministres chargés de l’agri
 Il bénéficie de l’appui de six comités issus du conseil d’administration : le conseil scientifique, le conseil de l’emploi et de la formation, le comité filière, le comité culture, patrimoine et UNESCO, la commission génétique équine et asine et le comité SIRE (système d’identification et de référencement des équidés). Les orientations stratégiques de l’établissement sont définies dans son contrat d’objectifs et de performance (COP) 2023-2027. Il consolide son positionnement envers la filière et accorde une grande importance aux missions d’identification, de contrôle et de traçabilité sanitaire des équidés ainsi qu’au soutien au sport de haut niveau. Enfin, il invite l’établissement à s’engager dans une gestion exemplaire de ses ressources humaines et de ses moyens matériels, notamment par la mise en place d’une stratégie RH garantissant le maintien des compétences, l’accompagnement des agents au changement et l’amélioration de leurs conditions de travail. Les actions nationales en faveur du cheval permettent de maintenir un tissu d’associations de races françaises, l’organisation des circuits de promotion ainsi que des dispositifs d’appui à la recherche et développement et au transfert de connaissances. Perspectives 2026
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 En 2026, certaines évolutions majeures portées dans le cadre du projet de modernisation du P système d’information relatif aux équidés Q (SIRE) deviendront pleinement opérationnelles. Elles permettront de renforcer la dématérialisation et de simplifier les démarches des détenteurs d’équidés, notamment en déclinant le principe du P Dites-le nous une fois Q, tout en améliorant la traçabilité sanitaire et zootechnique des équidés. Dans une logique de rationalisation des moyens et d’augmentation des recettes propres, une stratégie sera déployée pour améliorer l’efficience des activités de promotion de l’équitation de tradition française, notamment par le biais du Cadre noir de Saumur, et de soutien à la performance sportive. Enfin, l’établissement déploiera son nouveau schéma pluriannuel de stratégie immobilière (SPSI).
 
@@ -2667,7 +2595,6 @@ Participation de l’opérateur au plan de relance L’IFCE ne participe pas au 
 La subvention pour charges de service public allouée à l’IFCE sur le programme 149 est en baisse, passant de 32,4 M€ en 2025 à 31,3 M€ pour 2026. Cette baisse s’explique notamment par la prise en compte du schéma d’emplois. Les transferts du MASA financent les actions en faveur de la filière équine, à savoir la promotion, la formation, le transfert d’information, l’appui à la recherche, le développement et le transfert de connaissances. Ils seront de 2,1 M€ en 2026.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 Le montant de la subvention pour charges de service public versée sur le programme 219 en 2026 reste identique à celui de l’année précédente, soit 7 127 741 euros en AE et en CP. Ce montant est destiné à couvrir prioritairement des dépenses de masse salariale.
 
@@ -2703,7 +2630,6 @@ L’institut national de l’origine et de la qualité (INAO) est un établissem
 L’établissement se caractérise par une gouvernance mixte qui associe les pouvoirs publics et plus de 200 professionnels réunis au sein de ses instances. Cette organisation originale permet la co-construction des règles que s’imposent volontairement des professionnels pour différencier, valoriser leur production et protéger leur savoir-faire. L’INAO est doté d’un conseil permanent chargé de définir la politique de l’institut et de voter le budget. Par ailleurs, cinq comités nationaux ont pour mission de proposer la reconnaissance d’un produit sous signe de qualité et d’origine, d’examiner le contenu des cahiers des charges, la conformité à la définition du signe, la définition des points à contrôler et leurs méthodes d’évaluation. Ils étudient et proposent toute mesure de nature à favoriser l’amélioration de la qualité et des caractères des produits.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 L’institut, dont le siège est situé à Montreuil (93), s’appuie sur 21 sites et 1 antenne, dans 8 délégations territoriales réparties sur le territoire métropolitain. Les orientations stratégiques de l’établissement sont fixées par le contrat d’objectifs et de performance (COP), dont le dernier couvrant la période 2024-2028 a été signé le 27 février 2024.
 
@@ -2734,7 +2660,6 @@ L’INAO prévoit également de renforcer ses partenariats avec le monde de la r
 En 2026, la subvention pour charges de service public allouée par le programme 149 pour financer les dépenses de fonctionnement et de personnel de l’INAO s’établit à 16,98 M€. Cette allocation enregistre une diminution par rapport à 2025 qui s’explique notamment par la prise en compte du schéma d’emplois.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2784,7 +2709,6 @@ L’année 2026 sera marquée par la poursuite des travaux suivants :
 - la mise en place d’une gestion prévisionnelle de l’emploi et des compétences (GPEC).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 ##### Participation de l’opérateur au plan de relance
 
@@ -2824,7 +2748,6 @@ La subvention pour charges de service public versée par le programme 149 pour f
 Le programme 123 se compose des crédits d’orientation territorialisés provenant du Ministère en charge des Outre-mer.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2864,7 +2787,6 @@ L’Office national des forêts (ONF) est un établissement public à caractère
 L’ONF est administré par un conseil d’administration composé de 30 membres. Son champ d’action est défini par le Code forestier (articles D.222-5 à D.222-10). Le pilotage stratégique de l’établissement repose sur un contrat État-ONF couvrant la période 2021-2025 articulé autour des axes suivants :
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 - L’ONF, gestionnaire unique du régime forestier, au service de la gestion durable, multifonctionnelle et du renouvellement des forêts publiques face aux défis du changement climatique ;
 
@@ -2920,7 +2842,6 @@ L’année 2026 sera marquée par le début de la mise en œuvre du nouveau Cont
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 Au titre du programme 149 P compétitivité et durabilité de l’agriculture, de l’agroalimentaire et de la forêt Q, les financements apportés à l’ONF sont constitués d’une subvention pour charges de service public (SCSP) et de transferts de crédits. En 2026, le montant de SCSP reste stable. Les crédits de transfert financent les missions d’intérêt général (MIG)
 
@@ -2957,7 +2878,6 @@ Au titre du programme 174 P énergie, climat et après-mines Q, les dépenses re
 Au titre du programme 206 P Sécurité et qualité sanitaires de l’alimentation Q, les crédits de transfert financent la participation de l’ONF au dispositif de surveillance sanitaire des forêts.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2983,7 +2903,6 @@ Concernant la prévision d’emplois hors plafond 2026 de l’ONF, elle est de 4
 # PROGRAMME 206 : Sécurité et qualité sanitaires de l'alimentation
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3000,7 +2919,6 @@ Dans ce contexte et dans l’objectif de renforcer la souveraineté alimentaire,
 Tout d’abord, l’année 2026 sera marquée par le déploiement des Assises du sanitaire animal, initiative clef engagée en 2025 pour refonder notre politique sanitaire en matière animale et renforcer la coopération entre les filières d’élevage et les autorités sanitaires afin de faire face aux défis actuels des épizooties qui s’accélèrent et s’intensifient.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 Cette démarche ambitieuse visant à structurer des engagements communs pour améliorer la prévention, la surveillance et la gestion des risques sanitaires, tout en réunissant l’ensemble des acteurs autour d’une organisation et d’une doctrine renouvelées, se traduira par la signature de contrats sanitaires de filières. Les responsabilités des différents acteurs en termes de prévention, de surveillance, de lutte ou d’anticipation seront redéfinies, ce qui nécessitera, tout au long de l’année 2026, un accompagnement des filières et une adaptation de l’activité des services. A la suite du transfert de compétences de la DGCCRF, le ministère poursuivra le déploiement de la police sanitaire unique en sécurité sanitaire des aliments. Renforcée par 190 ETP supplémentaires en 2024 et par la délégation d’une partie des contrôles à des organismes tiers, il a accru sa capacité d’inspections, particulièrement dans les établissements de remise directe aux consommateurs. En 2026, la capacité d’inspection sera optimisée afin de renforcer également les contrôles dans les industries agro-alimentaires.
 
@@ -3013,7 +2931,6 @@ En 2026, la déclinaison territoriale d’Écophyto 2030 qui avait démarré en 
 Le ministère demeure ainsi engagé au service de la santé humaine, animale et végétale pour une alimentation saine, sûre et durable.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3036,7 +2953,6 @@ Le ministère demeure ainsi engagé au service de la santé humaine, animale et 
 ##### INDICATEUR 3.2 : Efficacité des services de contrôle sanitaire
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3061,7 +2977,6 @@ C’est en réponse à ces plans d’action validés que par la suite, les porte
 L’un des objectifs prioritaires du programme 206 est de favoriser le changement de pratiques agricoles et alimentaires afin de préserver la santé publique et l’environnement. Cette politique concerne la réduction de l’usage des produits phytosanitaires, à travers le plan Écophyto, ainsi que des antibiotiques à usage vétérinaire, avec le plan Écoantibio. Elle vise également à la promotion de comportements favorables à une alimentation diversifiée et équilibrée, avec le programme national pour l’alimentation (PNA) et les projets alimentaires territoriaux (PAT), outils au service des territoires.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 Le premier indicateur, portant sur la maîtrise de l’utilisation des produits phytosanitaires et des antibiotiques, comporte trois sous-indicateurs. Le premier sous-indicateur porte sur le plan Écophyto qui vise à réduire l’utilisation des produits phytopharmaceutiques en France tant en zone agricole qu’en zone non agricole. L’enjeu est de concilier performances écologique et économique tout en préservant la santé publique. Son indicateur, le P HRI1 Q (indicateur de risque harmonisé 1, ou Harmonized Risks Indicator 1), est calculé sur la base des quantités de substances actives vendues pour une année donnée, pondéré par leur dangerosité pour la santé. Le plan Écophyto II+ réaffirme l’objectif de réduction du recours aux produits phytopharmaceutiques de 50 % d’ici 2025 et prévoit la mise en place d’autres indicateurs portant notamment sur la pression parasitaire, la recherche-innovation, le conseil-développement, les risques et impacts, le diagnostic agro-écologique et l’évolution des pratiques agricoles.
 
@@ -3094,7 +3009,6 @@ Mise en œuvre de la stratégie Écophyto (HRI1)
 L’indicateur Harmonized Risks Indicator 1 (HRI1) est calculé par Eurostat, pour une publication de l’année N au 30 août de l’année N+2. En effet, la classification des substances actives de l’année N est transmise par la Commission européenne aux États membres lors du premier semestre de l’année N+2. Les contraintes de traitement des données de l’indicateur HRI1 conduisent à une publication du résultat avec deux années de décalage dans le PAP. Ainsi, le résultat associé à l’année N correspond aux résultats de l’année N-2. Les données sur les ventes de produits phytopharmaceutiques peuvent être modifiées par les distributeurs durant les 3 ans qui suivent leur collecte initiale : les résultats peuvent ainsi être consolidés a posteriori. De plus, le HRI1 est rétropolé chaque année pour tenir compte des changements dans la classification des substances actives, ce qui peut entraîner une modification des données historiques.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 Nombre de plans d’actions validés dans le cadre du PARSADA
 
@@ -3109,7 +3023,6 @@ Pendant la période du plan Écoantibio 1, entre 2011 et 2016, la filière des a
 L’objectif est de retrouver une dynamique positive. Ainsi, le plan Écoantibio 3, lancé le 18 novembre 2023, vise à réduire de 15 % l’exposition des chiens et des chats aux antibiotiques d’ici 5 ans. Plusieurs actions du plan ciblent spécifiquement les animaux de compagnie, comme l’action 12 qui vise à P Sensibiliser les détenteurs d’animaux de compagnie et d’équidés aux risques de la résistance aux antimicrobiens et aux antiparasitaires, et communiquer sur les risques de l’automédication Q. Parmi les 18 projets financés en 2024 au titre du plan Écoantibio 3, six d’entre eux ciblent spécifiquement la filière des animaux de compagnie, et six sont transverses à l’ensemble des filières animales. Pour pallier les variations annuelles de l’indicateur, la référence est la moyenne du triennal 2020-2022 (soit un indicateur ALEA de 72,0 et l’objectif devra être atteint au triennal 2026-2028 (ALEA cible de 61,2, fixé par défaut sur l’ensemble de la période). Les cibles 2024 et 2025 sont calculées en utilisant une régression linéaire à partir de la dernière année connue (2023). Entre 2022 et 2023, l’exposition des animaux de compagnie aux antibiotiques a diminué de 5 %. Cette diminution est de 4 % à partir du triennal 2020-2022. Cette tendance à la baisse doit être analysée avec précaution, dans la mesure où la méthodologie de calcul de la masse de chiens et de chat traitée a évolué entre 2022 et 2023. Cette évolution devra donc être confirmée lorsque les données 2024 seront disponibles.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Mise en œuvre de la stratégie Écophyto (HRI1)
 
@@ -3136,7 +3049,6 @@ Couverture géographique des projets alimentaires territoriaux :
 - Source des données : Le calcul est réalisé à partir des résultats des appels à projet nationaux du programme national pour l’alimentation (nombre de PAT lauréats) et des données remontées à la Direction générale de l’alimentation par chacune des directions régionales qui effectue l’instruction des demandes de reconnaissance des projets alimentaires territoriaux sur son territoire. Si plusieurs PAT financés ou reconnus existent au sein d’un même département, un seul PAT est retenu pour le calcul.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 - Mode de calcul de l’indicateur :
 
@@ -3172,7 +3084,6 @@ Le taux d’inspections non conformes ayant donné lieu à une suite administrat
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -3227,7 +3138,6 @@ Taux d’inspections non conformes ayant donné lieu à une suite administrative
 - Mode de calcul de l’indicateur :
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 - numérateur : nombre d’inspections validées au cours de l’exercice dont la note globale est P non-conformité moyenne Q ou P non-conformité majeure Q et qui ont une suite associée ;
 
@@ -3250,7 +3160,6 @@ L’objectif n° 3 du programme 206 vise à s’assurer de la réactivité et de
 Par ailleurs, le deuxième sous-indicateur mesure le délai moyen de transmission des rapports d’inspection aux professionnels. Ce suivi constitue un indicateur de qualité du service de la DGAL vis-à-vis des professionnels inspectés. L’indicateur couvre l’ensemble des domaines de compétence de la DGAL, soit la protection des végétaux, la sécurité sanitaire des denrées alimentaires et la santé et protection animales. Il s’applique aussi bien aux inspections réalisées en propre par les services déconcentrés qu’aux inspections déléguées à un organisme tiers.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, un troisième sous-indicateur porte sur le P taux de prélèvements disposant des données nécessaires à leur exploitation en cas de résultat non conforme Q. Il vise à rendre compte de l’évolution de la qualité des données associées aux prélèvements réalisés par les services placés sous l’autorité de la DGAL dans le cadre de ses plans de contrôle et de surveillance. Il mesure plus précisément la complétude et la cohérence des données collectées, notamment celles qui permettent d’identifier l’échantillon, de retrouver son origine ou sa provenance (traçabilité ascendante) et d’exploiter le résultat. Il porte sur les données à renseigner à la fois lors du prélèvement et lors de l’analyse.
 
@@ -3287,7 +3196,6 @@ Au titre du Projet Annuel de Performance, l’objectif est la réalisation, pour
 La cible du taux de réalisation des exercices interministériels de préparation à la gestion de crises sanitaires programmée pour 2025 sera atteinte. Dans le contexte actuel il n’y a pas lieu de modifier la programmation pour 2026 ou 2027, un travail conjoint avec le Service du Haut Fonctionnaire de Défense et Sécurité du MASA et la Direction Générale de la Sécurité Civile et de la Gestion de Crises (DGSCGC) poursuit la diffusion d’information relative à l’intérêt pour les autorités préfectorales de la réalisation d’exercices ORSEC épizootie. Pour la cible 2028 à 20 % correspond au démarrage d’un nouveau cycle 2028-2030
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 #### INDICATEUR
 
@@ -3337,12 +3245,10 @@ Certains délais restent cependant incompressibles à ce stade, comme ceux relat
 Depuis 2024, le déploiement de la police sanitaire unique s’est accompagné de la délégation d’une partie des contrôles à des organismes tiers. Dans un premier temps, l’indicateur continuera de calculer les délais sans prendre en compte les résultats des délégataires, l’objectif étant d’analyser spécifiquement les performances des services déconcentrés. Les données des délégataires feront néanmoins l’objet d’un suivi interne distinct pour s’assurer de la qualité et de l’homogénéité des délais de traitement. La cible est donc maintenue à 18 jours pour 2026 et reste stable pour les trois prochaines années.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Taux de prélèvements dont l’analyse est exploitable
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3399,10 +3305,8 @@ Depuis 2024, le déploiement de la police sanitaire unique s’est accompagné d
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 <!-- tableau id=p111-t236 pages=111 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -3469,10 +3373,8 @@ Depuis 2024, le déploiement de la police sanitaire unique s’est accompagné d
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t236 pages=113 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -3502,7 +3404,6 @@ Depuis 2024, le déploiement de la police sanitaire unique s’est accompagné d
 - Les taxes relatives à la mise sur le marché des produits phytopharmaceutiques et de leurs adjuvants et les redevances biocides financent l’évaluation et l’autorisation de ces produits.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3539,7 +3440,6 @@ Depuis 2024, le déploiement de la police sanitaire unique s’est accompagné d
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -3584,7 +3484,6 @@ Le plafond d’emplois du programme pour 2026 est fixé à 5096 ETPT. Ce plafond
 Pour 2026, 894 départs sont anticipés, dont 100 liés aux prévisions de départs en retraite. Les autres sorties incluent des mobilités, des fins de contrat, ainsi que des départs en détachement, en disponibilité, en congé parental, en congé de longue durée, etc.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Hypothèses d’entrées :
 
@@ -3632,7 +3531,6 @@ Le programme prévoit également 844 entrées, dont 36 primo-recrutements. Cette
 Les effectifs du programme sont concentrés au sein de l’action 06, intitulée P Mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation Q. Les agents concernés sont affectés aux services responsables de la mise en œuvre de cette politique au sein des directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), ainsi que dans les directions départementales de la protection des populations (DDPP) et les directions départementales de l’emploi, du travail, des solidarités et de la protection des populations (DDETS-PP).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t136 pages=117 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -3709,7 +3607,6 @@ La ligne P Prestations sociales et allocations diverses Q intègre une prévisio
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 Les dépenses de personnel du programme 206 sont fixées pour le PLF 2026 à 281,13 M€. Le glissement vieillesse technicité (GVT) positif est estimé à 2,96 M€. L’économie générée par l’écart entre le coût des départs et le coût des arrivées (GVT négatif) est évaluée à -2,21 M€.
 
@@ -3734,12 +3631,10 @@ Les dépenses de personnel du programme 206 sont fixées pour le PLF 2026 à 281
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 Aucune mesure catégorielle n’est prévue pour le programme 206. Le montant de 0,3 M€ concerne la réforme de la haute fonction publique pour les ingénieurs des ponts, des eaux et des forêts (IPEF) du ministère de l’Agriculture mise en place en 2025.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3779,7 +3674,6 @@ Totaux 501 496 909 152 837 953 54 342 621 113 664 272
 Les restes à payer correspondent notamment à des dépenses relevant des crédits spécifiques pour la gestion de foyers de maladies animales et végétales, dont certains n’ont pu être délégués fin 2024 ou bien payés par les services déconcentrés aux tiers concernés ; à des dépenses de laboratoires et de frais vétérinaires ; à des conventions pluriannuelles (dont les paiements sont étalés sur plusieurs années) ; à des prestations engagées en toute fin de gestion et qui feront l’objet d’un paiement sur les exercices suivants ; à des intérêts moratoires.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 Au 31/12/2024, les restes à payer étaient de 294,3 M€ (contre 101,6 M€ au 31/12/2023) sur le programme 206 répartis entre l’administration centrale (192,2 M€) et les services déconcentrés (102 M€). Par rapport au 31/12/2023, il est constaté une augmentation très significative des restes à payer à hauteur de 192,7 M€ soit une évolution de +289 %. Cette évolution s’explique principalement par les restes à payer générés par les nouveaux dispositifs récemment déployés par le programme 206 à l’instar de la police sanitaire unique, les mandats SIEG relatifs à la réalisation des analyses et autres activités officielles par les laboratoires agréés ou encore la planification écologique (cette dernière explique 73 % de l’évolution entre le 2023 et 2024). De manière plus conjoncturelle, l’évolution s’explique aussi par les dépenses de vaccinations IAHP, FCO et MHE. Sur le rythme de paiement des restes à payer au 31/12/2024 à savoir 294,3 M€, le RPROG avait estimé dans le RAP de l’exercice 2024 le calendrier d’extinction comme suit :
 
@@ -3798,7 +3692,6 @@ Pour 2026, toutes choses égales par ailleurs, le volume de restes à payer au 3
 Comme susmentionné, cet échéancier est à analyser avec prudence au regard de la volatilité en termes de pilotage des dépenses du P206 au regard du contexte sanitaire nécessitant de reporter les paiements. En outre, la mise en œuvre de la planification écologique a pour conséquence d’étaler les restes à payer sur une période de 7 à 8 ans alors qu’historiquement, le programme 206 exécute des dépenses régaliennes dont les restes à payer sont éteints sur une période de trois ans maximums. Cet élément est traduit par la répartition des restes à payer projetés en termes d’imputation. Ainsi, au 31/12/2025 ces derniers seraient répartis entre des dépenses de fonctionnement pour 37 % et des dépenses d’intervention pour 63 % (alors qu’historiquement, ce ratio étaient inversés). A noter qu’une partie assez faible relèveraient des dépenses d’investissement pour les dépenses informatiques.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3830,7 +3723,6 @@ Les fonds de concours perçus par le programme 206 sont des remboursements de d�
 Les mesures de prévention et de lutte contre les organismes nuisibles sont majoritairement imposées par la réglementation européenne et répondent aux exigences de la Convention internationale pour la protection des végétaux (CIPV), adoptée en 1951 et ratifiée par la France en 1958. Elles correspondent, notamment à des mesures de surveillance de ces organismes afin de détecter le plus précocement possible les foyers. Elles consistent également à inspecter les végétaux les plus sensibles en vue de la délivrance du passeport phytosanitaire européen (PPE) qui permet à ces végétaux d’être mis librement sur le marché de l’Union européenne. A noter que le règlement européen (UE) 2016/2031, entré en vigueur en décembre 2019, définit une liste d’organismes de quarantaine prioritaires. La surveillance de ces organismes est renforcée par la mise en place obligatoire de programmes de surveillance annuels, voire la mise en œuvre de plans d’urgence en cas de détection.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 Concernant la bactérie phytopathogène Xylella fastidiosa, à la suite de l’apparition de foyers en 2015 en Corse, puis en région Provence-Alpes-Côte d’Azur, et dans le département de l’Aude (Occitanie) en septembre 2020, le renforcement des mesures de surveillance de cet organisme nuisible est maintenu.
 
@@ -3855,7 +3747,6 @@ Des analyses de recherche d’organismes génétiquement modifiés (OGM) dans le
 Les crédits sont en progression par rapport à 2025 permettant ainsi la montée en puissance progressive de la mise en œuvre du règlement européen (UE) 2016/2031 relatif à la santé des végétaux.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 Promotion des modes de production respectueux de l’environnement et de la santé
 
@@ -3882,7 +3773,6 @@ Gestion des risques pour la santé des végétaux 634 532 € en AE et 634 532 �
 Pour l’essentiel, ces dépenses correspondent, d’une part, à un partenariat entre la DGAL et le Centre de coopération internationale en recherche agronomique pour le développement (CIRAD) en matière de santé végétale dans le cadre de la plate-forme d’épidémiosurveillance ; d’autre part, aux dépenses d’indemnisation faisant suite à la détection de foyers au niveau régional (0,39 M€ AE=CP).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 ###### Transfert aux autres collectivités (catégorie 64) : 22 476 960 € en AE et 22 347 815 € en CP
 
@@ -3905,7 +3795,6 @@ Contrôle des pratiques agricoles de la production des végétaux 244 422 € en
 L’essentiel des crédits permettront de financer le fonctionnement du laboratoire national de référence en santé des végétaux, porté par le Groupe d’étude et de contrôle des variétés et des semences (GEVES), et la recherche, par le GEVES également, d’organismes génétiquement modifiés dans le cadre du plan de contrôle des semences à l’importation. Ce financement est stable par rapport à la LFI 2025.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 Promotion des modes de production respectueux de l’environnement et de la santé
 
@@ -3941,7 +3830,6 @@ De plus, les dépenses d’intervention de cette activité permettront d’appor
 Gestion des maladies animales (hors encéphalopathies spongiformes subaiguës transmissibles, ESST)
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 58 206 480 € en AE et 57 773 087 € en CP
 
@@ -3986,7 +3874,6 @@ La surveillance de l’ESB s’appuie sur trois dispositifs :
 - Surveillance clinique par les éleveurs et les vétérinaires pour détecter l’apparition de cas cliniques en élevage ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 - Tests systématiques à l’abattoir sur les bovins à risque (accidentés ou présentant des signes cliniques à l’inspection ante mortem) de plus de 48 mois, conformément aux dispositions européennes, et sur les bovins sains nés avant le 1er janvier 2002, c’est-à-dire avant l’interdiction totale des farines animales dans l’alimentation des bovins ;
 
@@ -4019,7 +3906,6 @@ Le ministère de l’agriculture a passé deux marchés pour assainir les foyers
 - La formation obligatoire des vétérinaires sanitaires : 1,7 M€ en AE et 1,3 M€ en CP.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 Protection des animaux
 
@@ -4050,7 +3936,6 @@ Une subvention pour charge de service public est attribuée à FranceAgriMer pou
 Transfert aux entreprises (catégorie 62) : 18 573 143 € en AE et 19 011 260 € en CP Gestion des maladies animales (hors ESST)
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 18 572 143 € en AE et 19 010 260 € en CP
 
@@ -4077,7 +3962,6 @@ Identification et traçabilité des animaux vivants
 - Une convention de subvention avec l’Institut de l’élevage relative à l’identification et à la traçabilité des animaux : 1,2 M€ ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 - Les subventions aux établissements départementaux de l’élevage (EdE), dont la mission de service public est de mettre à jour la base de données nationale d’identification animale (BDNI) afin d’identifier et d’enregistrer les mouvements d’animaux d’élevage pour 3,2 M€ en AE=CP ;
 
@@ -4117,7 +4001,6 @@ Cette ligne porte les crédits relatifs à l’appel à projets du plan ÉcoAnti
 ##### ACTION 3 DÉPENSES DE FONCTIONNEMENT : AE = 92 815 500 € CP = 92 809 788 € Dépenses de fonctionnement autres que personnel (catégorie 31) : 90 015 500 en AE et 90 009 788 € en CP
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 Inspection sanitaire dans les établissements du secteur alimentaire
 
@@ -4148,7 +4031,6 @@ Lutte contre les zoonoses dans la chaîne alimentaire 3 140 000 € en AE et en 
 Les zoonoses concernées sont les maladies animales transmissibles à l’Homme par voie alimentaire. À ce titre, les toxi-infections alimentaires collectives (TIAC) dues à la contamination par Salmonella Enteritidis et Salmonella Typhimurium de produits alimentaires à base d’œufs de consommation sont un phénomène préoccupant en santé humaine. C’est la raison pour laquelle la prophylaxie sanitaire des salmonelles dans les élevages avicoles par dépistage et élimination des troupeaux infectés constitue une priorité s’inscrivant dans les objectifs du règlement européen P zoonoses Q qui prévoit une généralisation, ainsi qu’une extension progressive de ces mesures.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 Les dépenses de fonctionnement concernant les salmonelloses sont des dépenses de surveillance, via le dépistage officiel des salmonelles en élevage, et les aides au dépistage réglementaire des salmonelles pour les adhérents à la charte sanitaire. Les dépenses de fonctionnement couvrent aussi les frais de prélèvements et d’analyses exécutés par les services déconcentrés en cas de suspicion de foyer de salmonellose aviaire.
 
@@ -4179,7 +4061,6 @@ Enfin, 0,1 M€ sont prévus sur cette activité au titre du transfert en base v
 Appui à la gestion des risques sanitaires liés aux aliments
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 155 000 € en AE et 156 288 € en CP
 
@@ -4210,7 +4091,6 @@ La dotation de cette activité pour les dépenses d’intervention est en baisse
 Appui à la gestion des risques sanitaires liés aux aliments 842 000 € en AE et 840 712 € en CP
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 La forte baisse des crédits de fonctionnement courant pour cette activité (-69 % en AE et -68 % en CP par rapport au PAP 2025) résulte principalement du changement d’imputation budgétaire de la subvention annuelle octroyée à l’IFREMER.
 
@@ -4254,7 +4134,6 @@ Autres moyens scientifiques et techniques
 - à des actions transversales.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 Système d’information de l’alimentation (SIAL)
 
@@ -4285,7 +4164,6 @@ Les enquêteurs de la BNEVP travaillent en étroite collaboration avec les autor
 Lorsqu’ils agissent dans le cadre d’une enquête judiciaire (cas le plus fréquent), ils le font sous l’autorité du magistrat compétent et de l’Officier de police judiciaire ou Officier de douane judiciaire directeur de l’enquête. Lorsqu’ils agissent en matière de police administrative, ils le font en collaboration avec le chef des services déconcentrés : DRAAF, DAAF et DDETSPP.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 Inspection vétérinaire et phytosanitaire aux frontières
 
@@ -4310,7 +4188,6 @@ Dépenses pour immobilisations incorporelles de l’État (catégorie 52) 21 380
 21 380 000 € en AE et 11 600 000 € en CP
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 Deux projets d’investissements sont prévus en 2026 : SINEMA et SIGAL Le projet SINEMA (Système Informatique National d’Enregistrement des Mouvements des Animaux) dont le coût total est estimé à 13,2 M€ concerne la refonte de la base de données nationale d’identification (BDNI), système d’information historique de traçabilité des animaux de la DGAL. La BDNI a été conçue et déployée au début des années 2000. Ce SI est interfacé avec SIGAL et RESYTAL, et les SI des filières animales prises en charge par la BDNI (bovins, porcins, ovins et caprins). Outre que la BDNI est opérée dans des technologies anciennes ne permettant plus de réaliser les évolutions nécessaires aux besoins des équipes métiers de la DGAL et sur lesquelles l’expertise technique au sein du MASA s’est étiolée, la BDNI ne remplit pas totalement les obligations de la réglementation européenne et n’accepte pas l’ensemble des filières animales (équidés et volaille notamment). La DGAL a donc décidé de construire un nouveau SI (SINEMA) permettant d’intégrer les données relatives à l’ensemble des filières et de remplir les besoins réglementaires. Suite à la validation du projet par la DINUM, une tranche fonctionnelle a été créée. En 2026, les dépenses sont prévues à hauteur de 5,4 M€ en AE (sans impact sur les AE PLF 2026 étant donné la tranche fonctionnelle qui reportera automatiquement les crédits affectés en 2025) et 5 M€ en CP.
 
@@ -4329,7 +4206,6 @@ Moyens de fonctionnement de l’ANSES 4 700 000 € en AE et 300 000 € en CP
 La SCSP versée par le programme 206 du Ministère de l’Agriculture et de la Souveraineté alimentaire présente un écart par rapport à la LFI 2025 s’expliquant par une réduction de crédits liée à l’effet du schéma d’emploi 2026. Le montant de la SCSP de l’Agence pour 2026 est de 75 M€ en AE et en CP. Elle bénéficie également à compter de 2026 d’une SCI pour financer un projet immobilier de rénovation de ses laboratoires. Celle-ci s’établit à 4,7 M € en AE et 0,3 M € en CP.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 ##### DÉPENSES D’INTERVENTION 3 874 230 € en AE et 3 895 954 € en CP
 
@@ -4358,7 +4234,6 @@ La DGAL participe au financement des activités de plusieurs laboratoires nation
 - Financement de l’ANSES pour la participation du MASA au programme national de recherche environnement-santé-travail pour 0,13 M€ AE=CP.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,5 %)
 
@@ -4388,7 +4263,6 @@ S’ajoute un troisième type d’intervention, qui ne relève pas directement d
 Le MASA a délégué à FranceAgriMer la gestion du SPE au travers du décret n° 2006-877 du 13 juillet 2006. L’opérateur est donc chargé de conclure et d’exécuter le marché du SPE. Depuis la libéralisation du SPE, il gère à la fois le marché SPE et le marché d’équarrissage financé par les filières. Quatre entreprises sont titulaires du marché d’intérêt général et interviennent de manière complémentaire dans les départements de la métropole. Le montant annuel de ces dépenses est maintenu à hauteur de 4 M€ AE=CP même si l’opérateur subi les variations d’une année sur l’autre.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 #### ACTION (44,1 %)
 
@@ -4423,7 +4297,6 @@ Actions d’information et de communication
 Un fonds de concours est attendu en 2026 de l’Office français de la biodiversité qui finance des actions de communication dans le cadre du plan Écophyto.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,7 %)
 
@@ -4455,7 +4328,6 @@ Enfin, par rapport aux exercices précédents, il n’y a plus d’engagements p
 ##### Transferts aux entreprises (catégorie 62) 770 000 € en AE et 277 629 € en CP Transferts aux autres collectivités (catégorie 64) 4 617 280 € en AE et 4 366 921 € en CP
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 Le 4e programme national pour l’alimentation (PNA) établi pour cinq ans déclinera et rendra opérationnelles les orientations de la SNANC, notamment liées aux environnements alimentaires, dont la Politique prioritaire du gouvernement visant à atteindre 50 % de produits durables et de qualité dont 20 % de bio en restauration collective, mais aussi à travers des engagements ambitieux de l’industrie agroalimentaire, la grande distribution et la restauration commerciale, ainsi qu’à l’information et l’éducation à l’alimentation, afin d’accompagner la transition vers une alimentation saine et durable pour tous, en soutien de la souveraineté alimentaire.
 
@@ -4472,7 +4344,6 @@ Transferts aux collectivités territoriales (catégorie 63) 0 € en AE et 530 0
 Pour autant, en 2024, une dépense relative à la cité de la gastronomie a été engagée par la DRIAAF. Une convention a ainsi été signée avec le syndicat mixte ouvert de la cité de la gastronomie Paris-Rungis. En 2025, l’exécution affichera une consommation de 1,3 M€ correspondant au deuxième versement prévu par la convention. Un troisième versement est prévu en 2026 à hauteur de 0,53 M€. Le solde est prévu à hauteur de 0,8 M€ en 2027. Le financement de cette convention a été fait sous enveloppe sans dotation sollicitée dans les LFI des années correspondantes (2024 à 2027).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (3,0 %)
 
@@ -4519,7 +4390,6 @@ La protection phytosanitaire repose encore trop souvent sur la réalisation de t
 - le développement ou l’actualisation de modèles épidémiologiques prédictifs dans le contexte du réchauffement climatique, pour les couples bio-agresseurs/cultures les plus consommateurs de produits phytopharmaceutiques au sein de chaque filière de production, avec pour objectif d’optimiser les stratégies de protection des cultures.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 Ces activités doivent conforter et renforcer les travaux déjà engagés sur le Bulletin de santé du végétal (BSV 2.0), pour en faire un outil d’aide à la décision essentiel du système de conseil agricole.
 
@@ -4554,7 +4424,6 @@ Cette activité avait pour objectif la mise en place d’un programme d’aide d
 Les dépenses 2026 visent à poursuivre les paiements sur les engagements effectués par l’État en 2024. Comme en 2025, il n’est pas prévu de nouvel engagement de crédits en 2026.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 Accompagnement des utilisateurs de produits phytopharmaceutiques
 
@@ -4575,7 +4444,6 @@ Les dépenses sont exclusivement exécutées par les services déconcentrés. Le
 En 2025, les crédits alloués ont permis d’accompagner les PAT existants dans leur passage en phase opérationnelle, pour répondre aux enjeux d’approvisionnement de la restauration collective en produits locaux, durables et de qualité, de rapprochement de l’offre de production aux consommateurs, de lutte contre la précarité alimentaire, de lutte contre le gaspillage alimentaire et plus largement, aux enjeux de résilience environnementale et économique, d’accélération des transitions alimentaire et agroécologique, et de participation à la souveraineté alimentaire de la France (ceintures maraichères, etc.). Il n’est pas prévu de nouvel engagement de crédits en 2026. Les dépenses sont exclusivement exécutées par les services déconcentrés. Les dépenses 2026 visent à poursuivre les paiements sur les engagements effectués par l’État en 2025.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4625,7 +4493,6 @@ En 2025, les crédits alloués ont permis d’accompagner les PAT existants dans
 Hors subvention pour charges de service public (SCSP) de l’ANSES, le programme 206 versera aux opérateurs 46 M€ en AE et 52,6 M€ en CP, dont 25 M€ en AE et 31,7 M€ en CP au titre de la planification écologique en 2025.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 Hors SCSP de l’ANSES, le RPROG distingue dans les crédits susmentionnés ceux fléchés en SCSP (historique et nouvelles à partir de 2026) et les autres crédits fléchés aux opérateurs (hors SCSP).
 
@@ -4656,7 +4523,6 @@ Concernant les autres transferts de crédits aux opérateurs, ils sont décompos
 - 0,1 M€ AE=CP pour l’ANSES au titre de son action de coordination du programme national de recherche environnement-santé-travail.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4689,7 +4555,6 @@ Concernant les autres transferts de crédits aux opérateurs, ils sont décompos
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -4732,7 +4597,6 @@ Dans un contexte marqué par de profondes transformations environnementales et s
 - Accompagner les besoins auxquels font face les acteurs de la gouvernance des risques.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 Participation de l’opérateur au plan de relance Non concerné.
 
@@ -4779,7 +4643,6 @@ La SCSP versée par le programme 206 du Ministère de l’Agriculture et de la S
 Au titre du programme 113, il est versé 0,1 M€ dans le cadre de la mise en œuvre de la DCSMM (Directive Cadre Stratégie pour le Milieu Marin) sur laquelle l’ANSES apporte son expertise sur les questions sanitaires.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 Au titre du programme 181 P Prévention des risques Q, 9,38 M€ sont versés à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail pour l’évaluation des risques liés notamment aux pollutions chimiques et biologiques, ainsi qu’au bruit et aux champs électromagnétiques, et la transmission d’informations sur ces risques ainsi que l’expertise et l’appui scientifique et technique nécessaires à l’élaboration des dispositions législatives et réglementaires et à la mise en œuvre des mesures de gestion de ces risques.
 
@@ -4813,7 +4676,6 @@ Au titre du programme 204 P Prévention, sécurité sanitaire et offre de soins 
 # PROGRAMME 215 : Conduite et pilotage des politiques de l'agriculture
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4838,7 +4700,6 @@ L’année 2026 verra des évolutions sensibles de la fonction de gestion des re
 En matière de gestion prévisionnelle des emplois, des effectifs et des compétences (GPEEC), l’analyse des 21 familles de métiers au sein du ministère engagée il y a deux ans sera finalisée pour s’assurer que la structure d’emplois projetée en 2028 est conforme quantitativement et qualitativement aux besoins et au regard des évolutions escomptées des missions du ministère.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 Les travaux menés dans les premières familles professionnelles ont donné lieu à des plans d’action dont les premières actions ont consisté, par exemple, à redéfinir le contenu de certains métiers, identifier des besoins de formation, adapter le nombre de places aux concours, notamment de techniciens, et faire évoluer les conditions pour concourir.
 
@@ -4871,7 +4732,6 @@ Ce deuxième objectif se traduit par des actions de :
 - Préparation à la mise en œuvre des nouvelles technologies prescrites par la direction interministérielle du numérique (conteneurisation, APIsation pour faciliter les échanges de données, Cloud au centre, etc.). c) Améliorer la performance économique et énergétique des bâtiments et des sites informatiques.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
 Le ministère s’est engagé dans la rationalisation et la densification des implantations de ses services d’administration centrale. Le travail engagé pour les quatre sites parisiens du ministère permettra de regrouper la quasi-totalité de ses effectifs d’administration centrale dans des bâtiments domaniaux. A ce titre, les travaux de rénovation et de densification du site de Varenne ont été terminés fin 2023.
 
@@ -4900,7 +4760,6 @@ Enfin, afin de renforcer l’efficience de la fonction achats, génératrice de 
 ##### INDICATEUR 2.3 : Efficience de la fonction informatique
 
 <!-- p. 159 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4948,7 +4807,6 @@ Les sept téléprocédures relatives aux aides et au déclarations obligatoires 
 Concernant les autres téléprocédures, dont le recours est plus conjoncturel, le taux d’utilisation est moindre :
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 \1. AléaNat : démarches pour demander une indemnisation des pertes en agriculture causées par un ou des aléas climatiques ;
 
@@ -4987,7 +4845,6 @@ L’indicateur vise à mesurer les avancées de la dématérialisation des enqu�
 Concernant la dématérialisation des enquêtes auprès des exploitants agricoles, elle a été mise en œuvre à grande échelle pour la première fois avec la collecte du recensement agricole qui s’est déroulée par internet entre octobre 2020 et mai 2021. Cette dématérialisation a été proposée à 392 000 exploitations agricoles. Le taux de réponse par internet a été de 78 %, ce qui est extrêmement élevé et encourageant. Cependant, il a été obtenu grâce à un outillage ergonomique et à la mise en place d’un dispositif d’assistance et de relance performant mis en œuvre par des prestataires spécialistes de la conduite de ce type d’opération. S’agissant d’une enquête non périodique, ayant lieu tous les 10 ans, ses résultats n’entrent pas dans le calcul de l’indicateur.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 Concernant le secteur forestier, une enquête dématérialisée a été conduite en 2020 auprès des groupements forestiers visant à améliorer l’univers de l’enquête sur les exploitations forestières qui, sur ce périmètre, semblait incomplet.
 
@@ -5028,7 +4885,6 @@ La politique achat et les fonctions immobilière et informatique répondent à u
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -5071,7 +4927,6 @@ Concernant le ratio entretien lourd/SUB : L’année 2026 verra ce ratio forteme
 Concernant le taux d’écart budgétaire et calendaire : Le taux d’écart calendaire s’explique par une mise à jour du planning des travaux de Maine dû au dépôt de bilan de l’assistance à maîtrise d’ouvrage en charge de l’élaboration du programme de l’opération engendrant un retard dans le recrutement de la maîtrise d’œuvre relative à la réhabilitation du bâtiment d’AgroParistech à Maine, ainsi qu’à la reprise du programme en cours d’études afin d’adapter ce dernier aux nouveaux modes de travail. Il s’explique également par l’allongement du calendrier prévisionnel des travaux de restauration des façades du site de Varenne, compte tenu des interventions conséquentes à réaliser, identifiée lors du diagnostic évoqué ci-dessous.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 ##### Taux d’écart budgétaire agrégé des projets d’infrastructure
 
@@ -5135,7 +4990,6 @@ Cette cible a été déterminée au regard :
 - des gains potentiels sur les procédures non encore estimées financièrement.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 Cette cible doit être appréhendée avec précaution compte tenu de l’application, depuis le 1er janvier 2025, d’un nouveau référentiel de calcul des gains qui limite la visibilité sur le potentiel d’économies pouvant être réalisé. Pour les exercices ultérieurs, le contexte de dégradation des comptes publics nécessitant un effort de réduction des dépenses constitue un facteur d’incertitude sur l’assiette ministérielle des achats déterminant le potentiel d’économies pouvant être réalisé.
 
@@ -5167,7 +5021,6 @@ Les durées et budgets prévus initialement sont estimés par rapport à la date
 Un seul projet du TOP 50 des grands projets numériques de l’État est désormais pris en compte (Expadon 2).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -5208,7 +5061,6 @@ Un seul projet du TOP 50 des grands projets numériques de l’État est désorm
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t236 pages=166 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -5271,10 +5123,8 @@ Un seul projet du TOP 50 des grands projets numériques de l’État est désorm
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5317,7 +5167,6 @@ Un seul projet du TOP 50 des grands projets numériques de l’État est désorm
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 <!-- tableau id=p169-t241 pages=169 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -5357,7 +5206,6 @@ Le projet de loi de finances 2026 prévoit des mesures de transfert concernant l
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 Le plafond d’emplois du programme pour 2026 est fixé à 6 462,50 ETPT, intégrant les éléments suivants :
 
@@ -5385,7 +5233,6 @@ Hypothèses de Sorties : Pour 2026, 955 départs sont anticipés, dont 168 liés
 Le programme prévoit également 905 entrées, dont 76 primo-recrutements. Cette dernière hypothèse sera ajustée en cours d’exécution en fonction de la réalisation effective des sorties et des volumes des autres types d’entrées, tels que les détachements, les positions normales d’activité entrantes, les retours de congés, de disponibilité, etc.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5437,7 +5284,6 @@ La catégorie H Autres I regroupe les agents mis à disposition, ainsi que les �
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 L’action 01 concerne l’administration centrale, incluant le secrétariat général, le bureau du cabinet, le conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER), le contrôle budgétaire et comptable ministériel, ainsi que le service du haut fonctionnaire de défense et de sécurité. Elle couvre également les équipes des hauts fonctionnaires missionnés auprès du ministre, la brigade nationale d’enquête vétérinaire, la direction générale de l’alimentation, la direction générale de l’enseignement et de la recherche, et la direction générale de la performance économique et environnementale des entreprises. L’action 02 regroupe les personnels de l’Institut national de la statistique et des études économiques (INSEE) affectés aux services du ministère de l’agriculture et de la souveraineté alimentaire. Ces agents sont répartis entre l’administration centrale et les services déconcentrés, avec un peu moins de la moitié travaillant en administration centrale. L’action 03 inclut les personnels affectés dans les directions régionales de l’alimentation, de l’agriculture et de la forêt (à l’exception de ceux rémunérés sur le programme 206), ainsi que dans les directions départementales des territoires et les directions compétentes dans les Outre-mer. L’action 04 concerne les personnels des services à l’étranger, les agents mis à disposition par le ministère (auprès d’autres ministères ou organismes d’utilité publique, etc.), ainsi que les élèves et stagiaires en école ou en centre de formation, et les apprentis.
 
@@ -5472,7 +5318,6 @@ Pour le cycle 2025-2026, les objectifs de recrutement ont été réajustés dans
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
 La ligne P Prestations sociales et allocations diverses Q intègre les dépenses au titre du versement de l’allocation d’aides au retour à l’emploi.
 
@@ -5525,7 +5370,6 @@ L’économie générée par l’écart entre le coût des départs et le coût 
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p174-t177 pages=174 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5566,7 +5410,6 @@ Les chiffres présentés concernent les agents relevant des programmes 215, 142 
 - répondre aux situations sociales d’urgence ou les plus difficiles.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 ### Dépenses pluriannuelles
 
@@ -5608,14 +5451,12 @@ Le montant estimé des engagements non couverts au 31 décembre 2025 est de 50,8
 - les projets pluriannuels informatiques (15,31 M€) ;
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLF – PAP – Budget général / Budget annexe -->
 
 - les marchés de logistique, de fluides et les baux des bâtiments d’administration centrale (10,48 M€) ;
 
 - les conventions RICA en services déconcentrés (4,59 M€). Par ailleurs, le montant des autorisations d’engagement affectées non engagées devrait atteindre 51,94 M€ au 31/12/2025, dont 36,92 M€ au titre de la politique informatique, et 15,02 M€ au titre de l’immobilier.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 177 -->
 
 ### Justification par action
 
@@ -5664,7 +5505,6 @@ L’action regroupe les sous-actions suivantes :
 Les crédits hors titre 2 de l’action 1 sont en diminution de 10,5 % en AE et en hausse de 1,2 % en CP par rapport à la LFI 2025. Cette variation, soit -2,37 M€ en AE et +0,28 M€, s’explique principalement par le caractère pluriannuel des dépenses immobilières. Par ailleurs, les ressources dédiées à la formation continue sont remises à niveau (+1,07 M€ en AE=CP par rapport à la LFI 2025) afin de garantir un maintien du niveau de formation des agents du ministère, indispensable au maintien et au renouvellement des compétences du ministère. Pour mémoire, les moyens relatifs à la formation continue ont fait l’objet d’une réduction de 1,12 M€ lors du passage du PLF à la LFI 2025. En LFI 2024, les moyens ouverts étaient de 2,81 M€ en AE=CP. DÉPENSES DE FONCTIONNEMENT COURANT : AE = 20 287 360 € CP = 24 293 902 €
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Actions sanitaires et sociales : AE = 5 721 764 € CP = 5 721 764 €
 
@@ -5699,7 +5539,6 @@ Cette action couvre l’ensemble des moyens budgétaires alloués aux actions na
 - le déploiement et l’adaptation de l’offre de formation nationale sur les politiques publiques (PAC 2023-2027, sécurité sanitaire des aliments, etc.) ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 - la formation en matière d’hygiène et de sécurité en matière de prévention et d’action face aux situations à risques, dans les différents environnements professionnels dont les établissements publics locaux d’enseignement et de formation professionnelle agricole (EPLEFPA) ;
 
@@ -5757,7 +5596,6 @@ Par ailleurs, compte tenu de la prise en gestion de la DRIAAF par le secrétaria
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Dépenses de fonctionnement courant : AE = 9 101 172 € CP = 8 901 172 €
 
@@ -5806,7 +5644,6 @@ L’action intègre :
 - les études, le plus souvent à caractère prospectif, qui servent à éclairer la réflexion et la décision politique.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 La statistique agricole produit, traite, analyse et diffuse les données statistiques relatives à l’agriculture, la forêt, l’aquaculture, la pêche, les industries agricoles, alimentaires et l’occupation du territoire. Le service statistique ministériel (SSM) en charge de la statistique agricole est composé d’un service central (le service de la statistique et de la prospective), dont une partie des équipes est localisée à Toulouse, ainsi que de services déconcentrés, positionnés au sein des directions régionales de l’alimentation, de l’agriculture et de la forêt (métropole et DOM). L’opération phare menée par le service statistique ministériel est la conduite, tous les dix ans, du recensement agricole. Le dernier a été collecté fin 2020 et début 2021. Entre octobre 2023 et février 2024, un échantillon d’exploitations a fait l’objet d’une enquête sur les structures des exploitations agricoles : cette opération, réalisée 3 ans après le dernier recensement, a permis de mesurer les principales évolutions intervenues depuis 2020 dans la Ferme France, et d’approfondir quelques domaines en particulier (machinisme, équipements, vergers, irrigation). Le SSM conçoit et conduit des enquêtes auprès des exploitants agricoles (structure des exploitations agricoles et aquacoles, productions animales et végétales, pratiques culturales et environnementales) et forestiers, ainsi qu’auprès des entreprises agroalimentaires (production, commercialisation, résultats économiques) et des scieries. Il réalise également des opérations de synthèse, telles que des diagnostics conjoncturels, ainsi que des prévisions à court terme, dans diverses filières, mais également la statistique agricole annuelle. Les données sont collectées soit par internet (auprès des entreprises notamment), soit par téléphone, soit en face à face par des enquêteurs du réseau de la statistique agricole. Pour les données comptables, la collecte auprès d’offices comptables est nécessaire. Le service exploite, à des fins statistiques, des documents administratifs comme, par exemple, la base de données nationale d’identification (BDNI) ou les données des aides de la PAC. Il étudie la possibilité de recourir également à des données figurant dans des logiciels privés de conduite des parcelles agricoles (projet PROPHYL). Il établit, en liaison avec l’institut national de la statistique et des études économiques (INSEE), les comptes de l’agriculture et un grand nombre d’indices économiques (indice des prix à la production, indice des prix d’achat des moyens de production). La statistique agricole est une composante de la statistique publique française et tous ses travaux sont réalisés en concertation avec les partenaires économiques et sociaux dans le cadre du conseil national de l’information statistique (CNIS).
 
@@ -5823,7 +5660,6 @@ Ces études couvrent les différents domaines de compétence du ministère et so
 Dans un contexte économique, sanitaire, social et environnemental complexe et évolutif, l’élaboration des politiques agricoles bénéficie des apports d’exercices de prospective et d’analyse stratégique.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 Les études menées dans le cadre du programme ministériel d’études établi annuellement permettent d’approfondir les problématiques liées à la mise en œuvre des politiques agricoles et de mettre au point les outils d’intervention adaptés. Certaines consistent en des évaluations ex-ante, in itinere ou ex-post des effets des décisions en matière de politique agricole.
 
@@ -5844,7 +5680,6 @@ Le réseau d’information comptable agricole (RICA) correspond à la plus impor
 Le programme ministériel d’études est établi chaque année par le comité de programmation des études du ministère présidé par le ministre ou son représentant, sur proposition du secrétariat général (SSP / centre d’études et de prospective), après recensement préalable des besoins des directions d’administration centrale et des directions régionales, et en association avec le conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER).
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 Les études, une fois inscrites au programme, sont confiées à des maîtres d’œuvre externes sélectionnés sur appels d’offres. Elles font souvent l’objet de cofinancements par les partenaires du ministère (organisations professionnelles, interprofessions, autres ministères).
 
@@ -5881,7 +5716,6 @@ Au niveau départemental :
 - les directions départementales des territoires (DDT ou DDTM) mettent en œuvre l’ensemble des aides destinées aux exploitants agricoles, assurent le suivi et l’orientation des politiques agricoles départementales, et mettent en œuvre les actions du programme 149 relatives au développement rural et à la politique forestière ;
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 - les directions départementales de la protection des populations (DDPP) et les directions départementales de l’emploi, du travail, des solidarités et de la protection des populations (DDETSPP) assurent l’ensemble des missions conduites dans le cadre de la politique de sécurité sanitaire des produits agricoles et de l’alimentation. Elles assurent également, de façon partagée avec le ministère en charge de l’écologie, les missions relatives aux installations classées pour la protection de l’environnement (ICPE) dans le domaine agricole. Dans les territoires ultramarins :
 
@@ -5914,7 +5748,6 @@ Pour mémoire :
 - les crédits de restauration collective des DAAF, de la DGTM, des DDT(M) et des DD(ETS)PP sont portés par le programme 216 du ministère en charge de l’intérieur depuis 2022. Au niveau national, le secrétariat général du ministère assure le pilotage stratégique de cette action. En concertation avec les autres responsables de programme, il répartit les moyens entre les régions dans le cadre d’un dialogue de gestion mené avec le préfet de région, responsable du budget opérationnel de programme (RBOP) et le directeur régional de l’alimentation, de l’agriculture et de la forêt, ou le directeur régional et interdépartemental de l’alimentation, de l’agriculture et de la forêt en Île-de-France, responsable délégué.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 Au niveau régional, le préfet et, par délégation de celui-ci, le DRAAF ou le DRIAAF en Île-de-France répartissent les moyens entre les unités opérationnelles concernées (DRAAF et DDT(M) pour l’essentiel).
 
@@ -5943,7 +5776,6 @@ Dans ce cadre, parmi les principaux objectifs de la formation professionnelle po
 - la mise en œuvre des actions de formation de l’enseignement agricole.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 Ces besoins sont identifiés et programmés dans le document régional de formation que les DRAAF et la DRIAAF présentent chaque année et qui sert de support au dialogue de gestion. Ce document s’inscrit dans une démarche plus globale de gestion prévisionnelle des effectifs, des emplois et des compétences (GPEEC) et dans le cadre des orientations pluriannuelles ministérielles visant à accompagner les agents dans l’évolution de leurs métiers et la mise en place des priorités politiques du MASA. Si les formations en ligne sont une opportunité pour développer l’accès à la formation P métier Q, leur coût d’ingénierie est néanmoins plus élevé. La priorité sera ainsi donnée à l’accompagnement des évolutions importantes que connaissent les politiques du ministère telles que la mise en œuvre de la nouvelle programmation de la PAC et la mobilisation demandée par le Gouvernement pour la transformation du secteur agricole.
 
@@ -5964,7 +5796,6 @@ En 2017, les moyens de fonctionnement courant des DRAAF et de la DRIAAF ont ét�
 Pour ce poste de dépense, il est prévu en AE une stabilité des dotations en moyens de fonctionnement des services déconcentrés par rapport à la LFI 2025. En CP, il est prévu ajustement technique de -0,51 M€ par rapport à la LFI 2025.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 187 -->
 
 #### ACTION (13,0 %)
 
@@ -6011,7 +5842,6 @@ L’action comporte les postes suivants :
 - les moyens de fonctionnement de l’INFOMA, établissement d’application exclusivement consacré à la formation des fonctionnaires. Les moyens des autres écoles de formation sont inscrits dans le programme P Enseignement supérieur et recherche agricoles Q, dans la mesure où leur vocation première est de former des personnels civils, formations sanctionnées par la délivrance d’un titre ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 - les crédits relatifs à la politique informatique qui participent à la réalisation des objectifs ministériels, c’est-à-dire plus particulièrement au développement des projets informatiques structurants et à l’hébergement des infrastructures techniques ;
 
@@ -6042,7 +5872,6 @@ En 2026, les actions spécifiques suivantes sont également prévues :
 - l’organisation de conférences de la souveraineté alimentaire, à Paris et en régions, en application de la loi d’orientation pour la souveraineté alimentaire et le renouvellement des générations en agriculture (LOSARGA).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 189 -->
 
 ##### Frais judiciaires et réparations civiles : AE = 937 583 € CP = 937 583 €
 
@@ -6075,7 +5904,6 @@ A cette fin, les projets soutenus doivent s’inscrire dans un des axes priorita
 Ces dépenses concernent les dépenses de fonctionnement relatives aux chantiers détaillés ci-après dans la rubrique P Dépenses d’investissement Q - Politique immobilière – rénovation. Elles incluent notamment les études préparatoires aux travaux.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Fonctionnement de l’INFOMA : AE = 975 069 € CP = 975 069 €
 
@@ -6110,7 +5938,6 @@ Le programme 215 regroupe les dépenses permettant d’assurer le fonctionnement
 Cette rubrique recouvre les dépenses afférentes aux postes de travail, solutions d’impression et télécommunication individuelles, qu’il s’agisse de renouvellement de matériels ou, de fonctionnement (maintenance et consommations).
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 En 2026, l’activité portera sur des dépenses de téléphonie fixe et mobile pour sécuriser le paramétrage d’applications sur les téléphones et assurer l’effectivité des mises à jour de sécurité. S’agissant des dépenses liées au poste de travail de l’agent, elles permettront de sécuriser les serveurs afin d’assurer la continuité du service public et de développer la portabilité de la téléphonie pour accompagner le déploiement du flex office au sein du ministère.
 
@@ -6139,7 +5966,6 @@ L’essentiel des dépenses informatiques de cette activité du programme 215 po
 - SI Économie agricole : poursuite des chantiers de refonte des SI Forêt (SYLVANAT/ AULNE) et le MCO pour les outils LOGICS et IFT. Si LOGICS facilite les démarches administratives liées au contrôle des structures agricoles en proposant une téléprocédure pour l’autorisation d’exploiter, l’Atelier de calcul de l’IFT quant à lui, aide les exploitants et conseillers à suivre et réduire l’usage des produits phytosanitaires. Par ailleurs, la
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 DGPE mobilise ses crédits propres (P149) pour soutenir l’ensemble des dépenses liées au maintien et à l’évolution des systèmes d’information de l’économie agricole ;
 
@@ -6168,7 +5994,6 @@ DÉPENSES D’INVESTISSEMENT : AE = 10 748 187 € CP = 22 139 041 €
 ##### Politique immobilière – rénovation : AE = 7 313 997 € CP = 17 725 496 €
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 Le MASA est engagé dans la mise en œuvre de sa stratégie immobilière déclinée dans le cadre de ses schémas pluriannuels de stratégie immobilière (SPSI) de son administration centrale 2014-2018, puis 2019-2023. Le SPSI 2025-2029 est en cours d’élaboration.
 
@@ -6191,7 +6016,6 @@ Dans le cadre du plan de sobriété énergétique, le MASA souhaite récupérer 
 Le MASA contribue à hauteur de 1,67 M€ en AE en 2024 avec un déclinement des CP jusqu’en 2028. La contribution s’élève à 572 k€ en CP en 2026.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 - Concernant le centre administratif départemental de Nanterre :
 
@@ -6228,7 +6052,6 @@ Les dépenses d’investissement concerneront principalement les développements
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6276,7 +6099,6 @@ Le montant indiqué au titre de 2025 correspond au PLF 2025 et non à la LFI 202
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 ## Opérateurs
 
@@ -6305,7 +6127,6 @@ L’année 2026 se poursuivra dans la continuité de 2025 sur les trois spécial
 L’INFOMA ne participe pas au plan de relance.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p198-t151 pages=198 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6358,7 +6179,6 @@ Les emplois permanents de l’Institut sont rémunérés par l’État via le pr
 # AG)
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -6381,7 +6201,6 @@ Le programme 381 P Allègements du coût du travail en agriculture Q permet de c
 ##### INDICATEUR 1.1 : Impact des exonérations de cotisations et contributions sociales patronales sur l’emploi de la main-d’œuvre saisonnière agricole
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6416,7 +6235,6 @@ Construction de l’indicateur : l’indicateur rapporte le nombre d’heures so
 Source des données : Caisse centrale de la Mutualité sociale agricole (CCMSA).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -6425,7 +6243,6 @@ L’exonération de cotisations et de contributions sociales patronales vise à 
 En 2024, la réalisation est de 30 % pour une cible de 31 %. En moyenne sur ces 5 dernières années, les contrats bénéficiant de l’exonération couvrent un nombre d’heures qui est de 30,6 % du nombre total d’heures salariées dans la production agricole. Le principal déterminant du dispositif TO-DE est l’évolution du SMIC. Ainsi, quelle que soit la conjoncture économique, le nombre d’heures travaillées est stable, d’où une cible prévisionnelle pour 2025 et 2026 de 31 %.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -6454,7 +6271,6 @@ En 2024, la réalisation est de 30 % pour une cible de 31 %. En moyenne sur ces 
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p206-t236 pages=206 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -6485,7 +6301,6 @@ En 2024, la réalisation est de 30 % pour une cible de 31 %. En moyenne sur ces 
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
 ## Justification au premier euro
 
@@ -6507,7 +6322,6 @@ La loi de financement de la sécurité sociale pour 2019 avait acté la suppress
 Ce dispositif transitoire a été prolongé à deux reprises par les LFSS 2021 (années 2021 et 2022) et 2023 (années 2023 à 2025), puis la LFSS 2025 a acté la pérennisation du dispositif TO-DE en prévoyant également le relèvement du plateau d’exonération totale de 1,2 à 1,25 SMIC pour les cotisations dues à partir de mai 2024. À compter de 2023, une re-budgétisation intégrale du dispositif sur crédits budgétaires du MASA a été décidée, tout en créant un programme dédié visant initialement à porter la compensation réalisée jusqu’alors par affectation d’une fraction de TVA. Il en ressort que la compensation du TO-DE à la MSA et à l’UNEDIC, bien que financée intégralement par le MASA, est portée par 2 programmes budgétaires : le programme 381 qui porte désormais depuis 2024 prioritairement la compensation de l’UNEDIC, et le programme 149 avec lequel est partagée la compensation de la Caisse Centrale de la Mutualité Sociale Agricole.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -6543,7 +6357,6 @@ Totaux 449 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 209 -->
 
 ### Justification par action
 
@@ -6574,7 +6387,6 @@ La LFSS pour 2023 a de nouveau prolongé ce dispositif jusqu’au 31 décembre 2
 Les crédits de cette action (complétés de la compensation prévue au programme 149) correspondent à la compensation, par l’État, des moindres recettes perçues par la caisse centrale de la mutualité sociale agricole (CCMSA) et par l’UNEDIC au titre des mesures d’exonération de charges sociales ciblées en faveur du secteur agricole, à savoir l’exonération de charges patronales pour l’embauche de travailleurs occasionnels.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLF – PAP – Budget général / Budget annexe -->
 
 Le coût de la mesure est compensé intégralement, à la MSA et à l’UNEDIC au poids des cotisations, par le MASA à hauteur de 612 M€ pour 2026 dont 449 M€ sur ce programme.
 

@@ -64,7 +64,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE IV UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS — p. 77
@@ -99,7 +98,6 @@ L’enquête a été confiée à la 6ème chambre. Elle a été notifiée au sec
 [^1]: 1 Ces courriers figurent en annexe n° 1.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Des notifications complémentaires ont été adressées à la direction générale des douanes et des
 
@@ -132,7 +130,6 @@ Source : OCDE (2018), Health Statistics 2018 (données 2016 ou année la plus pr
 [^2]: 2 Cf. définitions annexe n° 2. 3 La prévalence d’une maladie se définit comme le nombre de cas de maladies enregistrés pour une population déterminée et englobant aussi bien les nouveaux cas que les anciens cas.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Une stabilisation globale de l’obésité, mais de fortes disparités sociales
 
@@ -169,7 +166,6 @@ Pour tenter de relever le défi de l’obésité, véritable enjeu de santé pub
 [^5]: 5 Le diabète est une maladie qui se caractérise par un excès de sucre dans le sang, son niveau étant normalement régulé par la production d’insuline par le pancréas. On distingue principalement deux types de diabète : le diabète de type 1, rare, et le diabète de type 2. Le diabète de type 1 touche des personnes jeunes et résulte de la disparition de cellules du pancréas entraînant une carence totale en insuline. Le diabète de type 2, le plus fréquent (92 % des cas), apparaît généralement chez les personnes plus âgées, en lien avec le surpoids, l’obésité, et des facteurs génétiques favorisants. Il résulte d’une insuffisante production d’insuline ou d’une insulino-résistance. 6 La nutrition au sens de l’OMS (définition reprise par le programme national nutrition santé) englobe les questions relatives à l’alimentation (nutriments, aliments, déterminants sociaux, culturels, économiques, sensoriels et cognitifs des comportements alimentaires) et à l’activité physique. 7 American Institute of Cancer Research (AICR) et World Cancer Research Fund UK (WCRF UK) 2018. 8 Annexe n° 4. 9 Public Health England, NHS, Health matters, obesity and the food environment, 31 mars 2017.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le ministère de la santé a ainsi mis en œuvre une politique nutritionnelle construite sur trois programmes nationaux nutrition santé (PNNS) successifs, placés sous le pilotage de la direction générale de la santé (DGS). De 2010 à 2013, s’y est ajouté un plan obésité (PO) axé sur l’amélioration des soins. Le programme national nutrition santé 3 (2011-2015) et le plan obésité ont été déclinés en direction des populations d’outre-mer, avec des mesures spécifiques à chacun des départements concernés. Initialement prévu pour se terminer en 2015, le PNNS 3 s’est prolongé jusqu’en 2019, englobant le plan obésité à compter de 2013. Le programme national nutrition santé 4 (2019-2023)10 a été présenté par la ministre de la santé et des solidarités le 20 septembre 2019. Il fixe comme objectif d’atteindre en 5 ans les objectifs déterminés par le Haut Conseil de la santé publique (HCSP), parmi lesquels figurent la diminution de 15 % de la prévalence de l’obésité chez les adultes et la diminution de 20 % de la prévalence du surpoids et de l’obésité chez les enfants et les adolescents. Un volet spécifique en direction de l’outre-mer est aussi prévu.
 
@@ -204,7 +200,6 @@ De actions de communication ont été mises en place le 22 octobre 2019 pour ass
 [^12]: 12 On distingue la prévention primaire qui agit en amont de la maladie et permet d’éviter sa survenue (par exemple vaccination et action sur les facteurs de risque), la prévention secondaire qui agit à un stade précoce (dépistage) et la prévention tertiaire qui agit sur les complications et les risques de récidive.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’impact de actions d’information et de communication est cependant difficile à mesurer avec précision et ce pour plusieurs raisons. D’une part, l’efficacité de ces actions n’est mesurable qu’à long terme, d’autre part, l’impact d’une mesure particulière par rapport à une autre est difficile à évaluer et les changements de comportements sont difficilement mesurables. Dans ces conditions, les indicateurs d’impact sont rares.
 
@@ -251,7 +246,6 @@ La difficulté à suivre un nombre important et croissant de patients devrait co
 [^14]: 14 Loi du 20 novembre 2012 relative à la régulation économique outre-mer et portant diverses dispositions relatives aux outre-mer, dite « loi Lurel ». 15 « Bariatrique » est un adjectif qui se rapporte à la bariatrie, domaine de médecine spécialisé dans le soin aux personnes souffrant d'obésité. Il est utilisé en particulier pour désigner la chirurgie de l’obésité (chirurgie bariatrique) et les transports sanitaires des personnes atteintes d’obésité sévère (transports bariatriques).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’amélioration de l’accès aux soins et de la prise en charge précoce de l’obésité nécessiterait d’intégrer des interventions pluridisciplinaires dans le parcours de soins : consultations de diététiciens et de psychologues, qui interviennent en complément de la prise en charge médicale, et accompagnement à l’activité physique adaptée.
 
@@ -294,7 +288,6 @@ Si l’obésité est une maladie en soi, elle est également associée à de nom
 [^16]: 16 Cf. annexe n° 2. 17 Le diabète est une maladie qui se caractérise par un excès de sucre dans le sang, son niveau étant normalement régulé par la production d’insuline par le pancréas. On distingue principalement deux types de diabète : le diabète de type 1, rare, et le diabète de type 2. Le diabète de type 1 touche des personnes jeunes et résulte de la disparition de cellules du pancréas entraînant une carence totale en insuline. Le diabète de type 2, le plus fréquent (92 % des cas), apparaît généralement chez les personnes plus âgées, en lien avec le surpoids, l’obésité, et des facteurs génétiques favorisants. Il résulte d’une insuffisante production d’insuline ou d’une insulino-résistance. 18 American Institute of Cancer Research (AICR) et World Cancer Research Fund UK (WCRF UK) 2018.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’obésité concerne aujourd’hui la quasi-totalité de la planète, y compris de nombreux pays émergents. La part de l’obésité et de la sédentarité est ainsi déterminante dans la « charge mondiale de morbidité »19, selon laquelle 63 % du total des décès dans le monde sont liés à quatre principaux facteurs de risque : tabac, alcool, surpoids et sédentarité. La prévalence de l’obésité a doublé depuis 1980, ce que l’Organisation mondiale de la santé (OMS) qualifie d’« épidémie mondiale », et est à l’origine d’une augmentation considérable des maladies chroniques associées, responsables de 2,8 millions de décès chaque année. Parmi les adultes, en 2016, 1,9 milliard de personnes étaient en surpoids, dont 650 millions d’obèses. Parmi les enfants, 41 millions des moins de 5 ans étaient en surpoids ou obèses, ainsi que plus de 340 millions d’enfants et d’adolescents âgés de 5 à 19 ans.  L’organisation estime qu’en 2015 le surpoids a contribué à 4 millions de décès dans le monde.
 
@@ -351,7 +344,6 @@ La première, l’étude nationale nutrition santé (ENNS), réalisée en 2006 p
 [^24]: 24 La prévalence correspond au nombre de cas d’une maladie dans une population à un moment donné, englobant aussi bien les cas nouveaux (définis par l’incidence) que les cas anciens. 25 Sources : enquête ObEpi 1997 et enquête nationale nutrition santé 2006.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La seconde, l’Étude de SanTé sur l’Environnement, la Biosurveillance, l’Activité physique et la Nutrition (Esteban), conduite dix ans plus tard dans le cadre de l’évaluation du PNNS 2, a porté sur les mêmes tranches d’âge et associé trois thématiques de santé : l’exposition à certaines substances de l’environnement ; la nutrition et l’activité physique et la sédentarité ; l’étude de plusieurs maladies chroniques ou facteurs de risque de santé.
 
@@ -398,7 +390,6 @@ Si le dispositif de surveillance a permis d’apprécier une tendance nationale 
 [^26]: 26 Les enquêtes INCA sont avant tout des enquêtes de consommation alimentaire. Elles comportent néanmoins également des indicateurs de corpulence, fondés dans 90 % des cas sur des mesures relevées par l’enquêteur. Les tranches d’âge de recueil de l’IMC ont été modifiées entre INCA 2 et INCA 3, en vue d’une harmonisation européenne des enquêtes de consommation, ce qui rend les comparaisons difficiles. C’est pourquoi les enquêtes ENNS/Esteban restent la référence (même méthodologie entre les deux enquêtes, 100 % de mesures). 27 Haut Conseil de santé publique, Pour une politique nationale nutrition santé en France : PNNS 2017-2021.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les enquêtes nationales présentent deux inconvénients majeurs : elles ne permettent pas d’analyses régionales ou infrarégionales, bien que l’enquête INCA 3 comporte des données agrégées par groupes de régions28, et les départements ultramarins – particulièrement touchés – en sont exclus.
 
@@ -435,7 +426,6 @@ L’enquête a été étendue au périmètre de l’ensemble de la région Bourg
 [^34]: 34 « La santé des élèves de grande section de maternelle en 2013 : des inégalités sociales dès le plus jeune âge », DREES, Etudes et résultats n° 0920, juin 2015. « La santé des élèves de CM2 en 2015 : un bilan contrasté selon l’origine sociale », Etudes et résultats n° 0993, DREES, février 2017. 35 Cf. annexe n° 9. 36 « En 2017, des adolescents plutôt en meilleure santé physique mais plus souvent en surcharge pondérale », Études et résultats n° 1122, DREES, août 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Au niveau de l’enseignement secondaire, il existe une enquête européenne, « Health Behaviour in School-aged Children »37, menée tous les trois ans et déclarative.
 
@@ -476,7 +466,6 @@ Les dernières enquêtes biennales réalisées en milieu scolaire montrent, elle
 [^39]: 39 ORS Île-de-France, INPES, InVS, Alimentation et état nutritionnel des bénéficiaires de l’aide alimentaire, Etude Abena 2011-2012 et évolutions depuis 2004-2005, mars 2013. Cette étude renseigne également sur les modes d’approvisionnement et les pratiques alimentaires des personnes en situation de précarité ayant recours à l’aide alimentaire. 40 « La santé des élèves de grande section de maternelle en 2013 : des inégalités sociales dès le plus jeune âge », Études et résultats, n° 0920, juin 2015, DREES. 41 Déterminants, santé populationnelle et pathologies spécifiques, Chapitre VI « État de santé de la population en 2017 », DREES et Santé Publique France.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Ces différences s’accompagnent de temps de présence devant les écrans également très dépendants du niveau socio-économique des parents : ils ont augmenté entre deux enquêtes en grande section (2005-2006 et 2012-2013), la proportion d’enfants passant plus d’une heure devant un écran les jours sans classe croissant de 78 % à 83 %. Mais les temps passés devant les écrans varient considérablement : 9 % d’enfants de cadres ont un écran dans leur chambre, contre 33 % parmi les enfants d’ouvriers ; 25 % des enfants de cadres passent plus d’une heure devant un écran les jours de classe, contre 59 % d’enfants d’ouvriers.
 
@@ -526,7 +515,6 @@ L’association entre l’implantation des fast food et la précarité est en re
 [^43]: 43 « Constances : une cohorte française pour la recherche et la santé publique », BEH 35-36, 25 octobre 2016. 44 Etudes INCA et ABENA précitées. Egalement : Inégalités sociales de santé en lien avec l’alimentation et l’activité physique, expertise collective, éditions INSERM, 2014. 45 Inserm, Inégalités sociales de santé en lien avec l’alimentation et l’activité physique, expertise collective, 2014. 46 CHENNAKESAVALU M. et GANGEMI A., « Exploring the Relationship between the Fast Food Environment and Obesity Rates in the US vs. Abroad: A Systematic Review Division of General, Minimally Invasive & Robotic Surgery », University of Illinois at Chicago, Illinois, Etats-Unis, J Obes Weight Loss Ther 2018, 8:1.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En France, une étude a recensé les méthodes possibles pour mesurer l’implantation des fast
 
@@ -577,7 +565,6 @@ Le surpoids et l’obésité sont à l’origine de coûts importants pour le sy
 [^51]: 51 La nutrition santé à La Réunion. Tableau de bord, observatoire régional de la santé Océan indien, 2018. 52 La nutrition santé à Mayotte. Tableau de bord, Observatoire régional de la santé Océan indien, mars 2019. 53 Enquête « Ununo wa maore » : menée par Santé Publique France, elle s’apparente à un Baromètre santé. 54 Cf. annexe n° 4.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 L’unique référence disponible est une étude réalisée par la direction générale du Trésor en 2016, à partir de données de l’année 2012. Elle faisait état d’un coût social de la surcharge pondérale avoisinant 20 Md€, soit 1 % du produit intérieur brut (PIB). L’actualisation de ces données pour l’année 2014 porte ce coût à 21,9 Md€55. Reposant pour l’essentiel sur un modèle de calcul des surcoûts générés par les patients obèses datant de 2002, ses conclusions doivent toutefois être prises avec prudence. Elles donnent cependant un ordre de grandeur de l’importance du coût de l’épidémie.
 
@@ -646,7 +633,6 @@ Conçu sur le même format que le premier programme, il présentait de nouvelles
 [^62]: 62 Voir annexe n° 3. 63 InVS, Enquête nationale nutrition santé 2005-2006. BOYER Valérie, Rapport d’information n° 1131 sur la prévention de l’obésité, commission des affaires culturelles, familiales et sociales, Assemblée nationale, 2008.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Selon les données de l’étude nationale nutrition santé de 2006, parues au démarrage du deuxième PNNS, plusieurs objectifs ont été atteints, comme la réduction de la prévalence du surpoids et de l’obésité chez l’enfant, la réduction de la consommation de sel ou de sucre et l’augmentation de la consommation de fruits chez l’adulte. Ces améliorations n’ont cependant pas concerné toutes les populations et tous les territoires de manière uniforme. De plus, le plan, malgré un volet portant sur le dépistage et la prise en charge de l’obésité infantile, adolescente et adulte, comportait peu de mesures relatives aux soins, comme le soulignait l’évaluation conduite par l’inspection générale des affaires sociales et le Conseil général de l’alimentation, de l’agriculture et des espaces ruraux64.
 
@@ -695,7 +681,6 @@ Le quatrième et dernier plan en date, le PNNS 4 (2019-2023), a été présenté
 [^66]: 66 Arnaud BASDEVANT, Propositions d’actions pour l’amélioration des conditions de prise en charge des personnes obèses dans les établissements de santé, avril 2009. 67 Arnaud BASDEVANT, Mesures concernant la prise en charge des maladies liées à la nutrition, novembre 2013. 68 Cf. chapitre IV. 69 Haut Conseil de santé publique (HCSP), Pour une politique nationale nutrition santé en France : PNNS 2017-2021, septembre 2017. 70 https://solidarites-sante.gouv.fr/IMG/pdf/pnns4_2019-2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En complément du PNNS, le dernier plan cancer (2014-2019) a également prévu des actions de prévention touchant à l’alimentation et à la promotion de l’activité physique.
 
@@ -734,7 +719,6 @@ Néanmoins, dans le premier degré, si les élèves doivent en théorie bénéfi
 [^72]: 72 Mesure du comité interministériel aux ruralités (session du 20 mai 2016). 73 Circulaire DGAl/SDPAl/2017-294 relative au dispositif de reconnaissance des projets alimentaires territoriaux (PAT) en date du 30 mars 2017. La procédure de reconnaissance est ouverte depuis le 1er avril 2017. 74 Réponse de la DGAl au questionnaire de la Cour, reçue en date du 2 avril 2019. 75 Présentation de la DGAl lors du séminaire de lancement de la session 2 du Réseau national des PAT le 4 décembre 2018. 76 Présentation du ministère de l’Agriculture et de l’Alimentation au forum final de la saison 1 du Réseau national des PAT le 2 juillet 2018. 77 Atelier 9, fiche action 1 des États-généraux de l’alimentation : « Améliorer la qualité nutritionnelle des aliments bruts : produire mieux ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 À cela s’ajoutent d’autres facteurs compromettant l’atteinte des objectifs du PES en matière
 
@@ -779,7 +763,6 @@ L’évaluation prévue à la fin du plan a été réalisée par l’IGAS, qui a
 [^83]: 83 CIS du 25 mars 2019, dossier de presse. 84 IGAS, Évaluation du PNNS 2011-2015 et du Plan obésité 2010-2013, juillet 2016.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Du point de vue épidémiologique, l’enquête Esteban a permis néanmoins de mesurer l’impact du programme sur la prévalence du surpoids et de l’obésité, grâce à la mesure de l’évolution de la prévalence survenue entre 2005-2006 (enquête ENNS à la fin du PNNS 1) et la fin du PNNS 3 (2015).
 
@@ -842,7 +825,6 @@ Le ministère des sports a consacré, en 2018, au titre de la part territoriale 
 [^85]: 85 Le fonds d’intervention régional (FIR) a été créé le 1er mars 2012, en application de l’article 65 de la loi de financement de la sécurité sociale (LFSS)pour 2012, avec pour ambition de regrouper au sein d’une même enveloppe, globale et fongible asymétriquement, des crédits à la main des ARS auparavant dispersés. 86 DREES, « La prévention institutionnelle », in Les dépenses de santé en 2017, 2018. 87 Fonds d’intervention régional, rapport d’activité 2017. Le montant total du FIR pour 2017 est de 3,370 Md€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le programme national pour l’alimentation du ministère de l’agriculture, de l’alimentation et de la forêt a bénéficié de 4,5 à 5 M€ par an au niveau national et de 2 M€ pour des actions déconcentrées. Du côté de l’éducation nationale, depuis 2017, le programme « Un fruit pour la récré » étendu aux produits laitiers bénéficie de financements européens à hauteur de 35 M€ chaque année.
 
@@ -889,7 +871,6 @@ La DGS a diffusé une instruction précisant la marche à suivre90 pour les ARS 
 [^90]: 90 Instruction N° DGS/EA3/DGOS/2011/380 du 29 juillet 2011 relative à la mise en œuvre du programme national nutrition santé (PNNS 3) et du plan obésité (PO) par les Agences Régionales de Santé (ARS). 91 Ouvert en décembre 2012, il a été complété en 2017 par un tutoriel en ligne. À ce jour cet outil semble insuffisamment utilisé selon les ARS, bien que la fréquentation du site soit de l’ordre de 4 à 5 000 visiteurs par an (32 000 depuis son ouverture). 92 FNORS, Harmoniser les études en nutrition : bonnes pratiques pour les études régionales et locales, 2009.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les actions engagées présentent une importante hétérogénéité qui résulte de la diversité des parties prenantes. La mobilisation des ARS dépend du degré de priorité qu’elles ont accordé à la prévention du surpoids et de l’obésité dans leurs projets régionaux de santé (PRS), des ressources humaines affectées à ce programme (très inégales d’une agence à l’autre) et de l’engagement des autres partenaires, qu’il s’agisse des services déconcentrés d’autres ministères, des collectivités territoriales, ou des opérateurs de projet, le plus souvent associatifs. La plupart des ARS ont en effet mis en œuvre des projets nombreux et divers, le plus souvent en partenariat avec d’autres acteurs. La multiplicité de ces derniers, le fait qu’ils portent souvent sur plusieurs thèmes en même temps (par exemple prévention et diabète, ou surpoids et sur santé des jeunes, ou surpoids et précarité), explique l’absence de lisibilité et de suivi au niveau national.
 
@@ -918,7 +899,6 @@ Cet objectif a été rempli de manière inégale97 : à La Réunion, l’intégr
 [^95]: 95 Ces contrats reposent depuis la loi HPST de 2009 sur l’article L. 1434-17 du Code de la santé publique qui dispose que « la mise en œuvre du projet régional de santé peut faire l’objet de contrats locaux de santé conclus par l’agence, notamment avec les collectivités territoriales et leurs groupements, portant sur la promotion de la santé, la prévention, les politiques de soins et l’accompagnement médico-social ». 96 Cf. annexe n° 5. 97 La mission d’évaluation du PNNS/PO confiée à l’IGAS en 2016 ne couvrait pas les DOM. Les éléments disponibles pour apprécier la mise en œuvre de ce volet des plans s’appuient sur des bilans produits par la DGS et les ARS et sur les visites de terrain faites dans le cadre de l’enquête. Les bilans produits par les administrations sont succincts et limités, dans l’ensemble, au recensement des actions mises en place. 98 Programme régional nutrition santé Martinique 2015-2018. 99 Arrêté n° 78/2013/ARS OI du 8 avril 2013.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les investigations effectuées par la Cour à La Réunion dans le cadre de l’enquête100 ont permis
 
@@ -977,7 +957,6 @@ Pour mieux protéger la population de la consommation de produits alimentaires d
 [^107]: 107 Pour l’année 2016, l’OCDE l’estime à 2 %, contre 3 % en moyenne pour les autres pays. Selon la DREES, cette part a légèrement augmenté en 2017, s’établissant à 2,2 % (6 Md€, pour une dépense courante de santé de 270,8 Md€). 108 Estimation DREES 2018.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### I - Une politique de promotion de la santé nutritionnelle mieux ciblée
 
@@ -1014,7 +993,6 @@ Intégré au service internet Santé Active et accessible à tous les assurés, 
 [^112]: 112 Ministère des affaires sociales et de la santé, Bilan du PNNS 3, 27 juillet 2016. 113 Cf. annexe n° 2. 114 https://www.santepubliquefrance.fr/presse/2019/commencez-par-ameliorer-un-plat-que-vous-aimez-deja 115 Groupe Quotidien du médecin le 23 octobre 2019. 116 Crée sur la base de l'article L. 262-1 du Code de la sécurité sociale, le FNPEIS est géré par la CNAMTS et permet aux centres de sécurité sociale de financer des actions de prévention.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Si l’objectif initial était de deux millions d’utilisateurs (avec un coût individuel de 2 €), le coût
 
@@ -1059,7 +1037,6 @@ Alors que les campagnes nationales de communication ont rarement été évaluée
 [^119]: 119 Le même constat était fait par la Cour dans le cadre de l’enquête sur les consommations nocives d’alcool. 120 Un focus group correspond à une étude qualitative réalisée au sein d’un groupe spécifique, culturel, sociétal ou idéologique afin de déterminer la réponse de ce groupe et l’attitude qu’il développe au regard d’un produit, d’un service, d’un concept ou de notices. Santé publique France a fourni la liste de ces évaluations dans sa réponse à la Cour.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Des actions probantes et évaluées
 
@@ -1100,7 +1077,6 @@ D’autre part, ses procédures internes de validation des données sont longues
 [^124]: 124 Loi n° 2010-874 de modernisation de l’agriculture et de la pêche du 27 juillet 2010. 125 Cet observatoire doit éclairer les pouvoirs publics et les acteurs économiques sur les évolutions de l’offre et de la consommation alimentaires. Il comprend trois sections dont une section nutritionnelle, offre et caractéristiques des aliments – l’observatoire de la qualité des aliments (OQALI) – ayant pour mission de suivre l’évolution de la qualité nutritionnelle des produits alimentaires transformés disponibles sur le marché français. 126 L’OQALI recueille la quasi-totalité des informations disponibles sur les emballages et en particulier les valeurs nutritionnelles, l’étiquetage nutritionnel simplifié, les allégations nutritionnelles, de santé ou d’intérêt et les données socio-économiques comme les prix et les parts de marchés. Entre 2013 et 2018, le nombre de produits référencés dans la base de données OQALI est passé de 26 000 à plus de 52 000, correspondant à la quasi-totalité des produits vendus en moyennes et grandes surfaces. 127 La société Kantar.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Enfin, s’agissant de l’exploitation des données sur la composition des produits, l’OQALI rencontrait jusqu’à présent des difficultés de nature juridique. Ces informations lui étaient adressées par les industriels aux termes d’une convention stipulant que leur diffusion était subordonnée à leur anonymisation par effacement des marques, limitant ainsi la qualité de l’information fournie aux consommateurs. Avec le soutien de ses ministères de tutelle, l’OQALI s’efforce d’améliorer l’accès aux informations en les « dés-anonymisant ». Une décision de son comité de pilotage en date du 5 juillet 2019 a disposé qu’à l’avenir, les données reçues seraient considérées comme publiques et diffusées sur le site Internet dans le cadre d’une mise à jour annuelle128. La « dés-anonymisation » des données de l’OQALI a été présentée aux industriels les 20 juin 2019 (FCD) et 12 juillet 2019 (Ania). À la date de l’instruction, les industriels étaient favorables à cette décision. Si celle-ci est confirmée, tous les produits et toutes les informations accessibles sur l’étiquetage seront « dés-anonymisés ».
 
@@ -1131,7 +1107,6 @@ Les accords collectifs sont validés après avis de deux comités d’experts in
 131 Par des entreprises comme Casino, Brossard, Fleury-Michon, Herta, Orangina notamment. La liste des entreprises est librement accessible sur https://solidarites-sante.gouv.fr/prevention-en-sante/preserver-sa-sante/le-programme-national-nutrition-sante/article/les-signataires-des-chartes-d-engagements-de-progres-nutritionnels. 132 Cette étude souligne aussi que les efforts fournis par les signataires sont globalement importants, mais qu’il existe des marges d’amélioration pour de nombreux aliments. Les volumes de sucres, de lipides, d’AGS, d’acides gras trans (ce sont des acides gras insaturés qui proviennent d’un processus industriel de solidification des matières grasses végétales, ils sont des facteurs de risques cardio-vasculaires) ou de sodium retirés du marché représentent une part importante des volumes initialement mis sur le marché par les produits couverts par une charte. Chaque année, à marché constant, sont retirés 1660 tonnes de sel, 15 000 tonnes de sucres, 8500 tonnes de lipides, 220 tonnes d’acides gras trans alors que 308 tonnes de fibres et 704 tonnes d’acides gras omega 3 sont ajoutés. 133 Ils ont tendance à être plus faibles pour les hommes adultes (-0,3kcal/jour ; -0,1 %), les filles de 11 à 17 ans (-0,5kcal/jour; -0,1 %) et les filles et les garçons de 3 à 10 ans (respectivement -1,0kcal/jour ; -0,2 % et -0,4kcal/jour ; -0,1 %). À l’inverse, ils ont tendance à augmenter pour les femmes adultes (+0,4kcal/jour ; +0,1 %) et les garçons de 11 à 17 ans (+0,8kcal/jour ; +0,1 %). 134 Par exemple le 6 juillet 2016, une entreprise s’est engagée à réduire de 3 % le taux de sucre dans ses desserts avant fin 2018. Or, en mai 2019 elle n’indiquait nulle part sur son site qu’elle avait atteint cet objectif. En revanche, sur sa page d’accueil, à côté de la mise en exergue de l’accord collectif signé en 2016, figurait en bonne place une publicité pour deux nouveaux produits, etc. 135 Les signataires de l’accord collectif (Refresco Gerber France, Orangina Schweppes France, Coca-Cola Entreprise, Coca cola France et Pepsico France) représentent plus de 80 % du marché français des boissons rafraîchissantes sans alcool (BRSA) en valeur et en volume.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 de la charcuterie, du secteur de la boulangerie artisanale, ou encore l’accord collectif Herta. À la différence du suivi des chartes d’engagement volontaire de progrès nutritionnel, le référentiel ne prévoit pas explicitement de suivi de l’impact des accords volontaires sur la composition nutritionnelle des produits.
 
@@ -1168,7 +1143,6 @@ L’impact des stratégies de distribution consistant par exemple à augmenter l
 [^139]: 139 INRA (dir.), Évolutions des consommations, pratiques alimentaires et recommandations nutritionnelles, Comportements alimentaires, éditions Quæ, 2012, pp. 5-26. 140 POURCHEZ, Laurence, « Comportements alimentaires, petite enfance et grande distribution. Incorporation de nouvelles normes à l’île de La Réunion », Journal des anthropologues, vol. 106-107, no. 3, 2006, pp. 145-167. 141 BREVILLE, Benoît, « L'obésité indexée sur le PIB », Manière de voir, vol. 142, no. 8, 2015, pp. 54-58.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 18 janvier 2017 relatif à l'interdiction de la mise à disposition de boissons à volonté, gratuites ou pour un prix forfaitaire, avec ajout de sucres ou d'édulcorants de synthèse. Il s’agit d’éviter les fontaines à sodas, qui contribuent, à l’instar de la stratégie du supersize, à inciter à la surconsommation de produits de mauvaise qualité nutritionnelle.
 
@@ -1205,7 +1179,6 @@ La seule disposition législative qui encadre la distribution automatique de pro
 Une expérimentation avait été tentée par le secteur de la distribution automatique avec des « produits sains », notamment dans les gares, par le leader Selecta, en 2016 - 2017.  Selon la chambre syndicale nationale de vente et services automatiques (NAVSA), cette expérimentation, qui prévoyait des distributeurs automatiques proposant des fruits et des légumes dans les principales gares parisiennes, a été « un échec commercial et, par ailleurs, une catastrophe en termes de rebus et de déchets ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### 2 - La distribution alimentaire devrait être mieux encadrée
 
@@ -1244,7 +1217,6 @@ Il est néanmoins prévu, depuis l’adoption de l’arrêté du 27 février 200
 [^149]: 149 Organisation mondiale de la santé, Ending Childhood Obesity, 2017. PAHO, Recommendations from PAHO expert consultation on the marketing of food and non-alcoholic beverages to Children in the Americas, 2012. Commission européenne, EU Action Plan on Childhood Obesity 2014-2020, 2014. Obesity update 2017. 150 La densité nutritionnelle d'un aliment est un indice qui mesure le contenu de cet aliment en micronutriments indispensables à la santé (vitamines et minéraux), par rapport à son contenu énergétique (calories). Plus l’indice est élevé et plus un aliment est intéressant pour la santé pour un nombre de calories donné. Les aliments dont la densité calorique est forte ont généralement une densité nutritionnelle faible (produits transformés gras et sucrés).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Le dispositif législatif est complété par des mesures d’autorégulation qui résultent de l’adoption de la  « Charte d’engagement visant à promouvoir une alimentation et une activité physique favorables à la santé dans les programmes et les publicités diffusés à la télévision » signée le 18 février 2009, sous l’égide du conseil supérieur de l’audiovisuel (CSA) par les ministres de la santé et des sports, la ministre de la culture et de la communication, et par les professionnels des médias télévisés et de l’industrie agroalimentaire et renouvelée en 2014 : la deuxième version est un peu plus exigeante que la première puisque les engagements ont été légèrement accrus en volume (davantage d’heures d’émissions, évaluation de l’impact des missions diffusées par les chaines, extension de la charte aux sites internet relayant les émissions de télévision) mais son efficacité est jugée faible par l’ensemble des associations de consommateurs.
 
@@ -1277,7 +1249,6 @@ La publicité en direction des enfants est interdite en Suède depuis 1991, en N
 En Australie, il est interdit de faire de la publicité à la télévision sur les programmes destinés aux enfants d’âge préscolaire. Par ailleurs la répétition des publicités chez les enfants plus grands et l’usage de personnages appréciés des enfants – mascottes – sont limités.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 En Grande Bretagne, l’Office of communications (Ofcom), autorité régulatrice dont les
 
@@ -1314,7 +1285,6 @@ Selon un sondage mené par Santé publique France sur des échantillons allant d
 [^152]: 152 Santé Publique France, NUTRI-SCORE, dossier pédagogique, février 2018. 153 Les principaux dirigeants des chaînes de télévision avaient pour leur part adressé, le 10 mai, une lettre au gouvernement et à plusieurs députés, pour s’opposer fermement aux « restrictions relatives à la publicité alimentaire dans les médias », estimant que cette « simple mention nutritionnelle » risquerait de faire fuir leurs annonceurs.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### 2 - L’enjeu de l’obligation de l’étiquetage nutritionnel
 
@@ -1349,7 +1319,6 @@ Actuellement, la question de l’information du consommateur sur les boissons al
 [^156]: 156 Rapport de la Commission au Parlement européen et au Conseil concernant la mention obligatoire de la liste des ingrédients et de la déclaration nutritionnelle sur l’étiquetage des boissons alcoolisées, COM (2017) 58 final/2, 7.7.2017. 157 OMS Europe, Plan d’action européen visant à réduire l’usage nocif de l’alcool 2012-2020. 158 Créé en 1962, et placé sous la tutelle de l’Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) et de l’Organisation mondiale pour la Santé (OMS), le Codex Alimentarius recueille les lignes directrices et les codes d'usages relatifs à l’alimentation.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 #### B - La généralisation des outils numériques, une perspective prometteuse pour mieux protéger le consommateur
 
@@ -1388,7 +1357,6 @@ Selon la revue de la littérature effectuée par le HCSP en préparation du PNNS
 [^160]: 160 BERARDI, N., SEVESTRE, P., TEPAUT, M. and VIGNERON, A., the impact of a soda tax on prices. Evidence from French micro data, document de travail 415, Banque de France, 2012. 161 MAZZOCCHI, M., The impact of the French soda tax on prices, purchases and tastes: an ex-post evaluation, Seminar, Toulouse school of economics, 2017. 162 BLOUIN C., Les taxes et les subventions pour favoriser la saine alimentation, Institut national de santé publique du Québec, 2017. 163 Yichen ZHONG et al. « The Short-Term Impacts of the Philadelphia Beverage Tax on Beverage Consumption », American Journal of preventive medicine, 2018;55 (1):26–34. Cf. également annexe n° 8. 164 Cf. annexe n° 8.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Si la taxation de produits très ciblés tels que les sodas semble avoir fait ses preuves et pourrait
 
@@ -1441,7 +1409,6 @@ En 2010, le plan obésité a défini dans son axe 1165 trois niveaux de recours 
 [^165]: 165 Les trois autres axes étant consacrés respectivement à la prévention, à la prise en compte des situations de vulnérabilité et à la recherche.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 #### A - La prise en charge des enfants a fait l’objet d’un effort d’organisation
 
@@ -1476,7 +1443,6 @@ Il convient par ailleurs de veiller à l’amélioration de la diffusion des rec
 [^170]: 170 Enquête SNMSU-UNSA Éducation. Activités des médecins au cours de l’année 2017-2018. 171 REP : réseau d'éducation prioritaire. 172 Contribution à l’évaluation de la médecine scolaire. https://www.ccomptes.fr/fr/publications/contribution-levaluation-de-la-medecine-scolaire. 173 « La médecine scolaire en France », Bull. Acad. Natle Méd., 2017, 201, n0S 7-8-9, 957-972, séance du 24 octobre 2017. 174 Loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé. Les dispositions relatives à la ROSP sont contenues dans l’avenant 1 à la convention de 2016. Celui-ci prévoyait l’extension du forfait médecin traitant aux moins de 16 ans à partir du 1er janvier 2018 (6 € par an pour les 0-6 ans, 5 € par an pour les 6-16 ans). 175 Soit 20 points supplémentaires pour la ROSP correspondant à 140 €. 176 Assurance maladie. Évaluation de l’action surpoids chez les jeunes auprès des médecins traitants, avril 2014.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Une autre mesure introduite en janvier 2017 incite au suivi des enfants à risque d’obésité. La consultation de suivi de l’obésité, dont le tarif conventionnel est de 46 €, peut être utilisée deux fois par an par le médecin traitant pour tout enfant à risque d’obésité âgé de 3 à 12 ans. La consultation est prise en charge par l’assurance maladie dans les conditions de droit commun. Ces mesures étant très récentes, il est encore difficile d’en mesurer l’impact. Dans sa réponse à la Cour, la CNAM indique qu’en 2018, près de 22 700 consultations de suivi de l’obésité ont été remboursées, pour un total de 756 000 € ; elles ont été effectuées par près de 4 700 médecins (73 % de médecins généralistes et 27 % de pédiatres), ce qui est limité au regard des données épidémiologiques. Concernant la rémunération sur objectifs de santé publique (ROSP), dans le cas des médecins traitants de l’enfant, 90,7 % des généralistes et 94,9 % des pédiatres déclarent avoir renseigné au moins une fois par an, dans leur carnet de santé, l’IMC des enfants de moins de 16 ans suivis, pour un objectif cible fixé par la CNAM à 95 % des praticiens.
 
@@ -1511,7 +1477,6 @@ Si les réseaux ont permis de promouvoir une prise en charge plus intégrée, il
 [^179]: 179 Cadrage relatif aux prestations dérogatoires des réseaux de santé, HAS, mai 2015. 180 Cadrage relatif aux prestations dérogatoires et rémunérations spécifiques versées par les réseaux de santé, ARS Île-de-France, janvier 2019. 181 En Bourgogne-Franche-Comté, en 2017, le réseau prenait en charge 3 389 enfants sur la tranche d’âge 2-18 ans (sur un total de 36 000 enfants en surpoids, soit environ 9,4 %). En Auvergne-Rhône-Alpes, les 3 REPOP suivaient 1 818 enfants sur cette même période (les données de prévalence n’étaient toutefois pas disponibles au niveau régional). En Guadeloupe, la situation est moins favorable puisque la file active du réseau GRANDIR (qui comprend également les interventions réalisées par ce réseau pour les troubles de l’apprentissage) était de 76 enfants (alors que près de 10 % des enfants de 3 à 15 ans sont obèses et 22 % en surpoids).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Les prises en charge spécialisées, dites « de 3ème recours » ont, comme pour les adultes, bénéficié des apports du plan obésité et de la mise en place des centres spécialisés de l’obésité pédiatriques. Ceux-ci peinent cependant à faire face aux besoins, avec des délais de première consultation souvent très longs, et l’impossibilité de traiter l’ensemble des demandes. Dans ces conditions, la plupart des centres spécialisés de l’obésité priorisent les cas sévères et essayent de réorienter les autres cas vers les réseaux.
 
@@ -1562,7 +1527,6 @@ Les principaux types d’intervention pratiqués sont au nombre de trois :
 Ces interventions, pour efficaces qu’elles soient, comportent des risques opératoires, ainsi que des conséquences sur la fonction digestive et sur le plan psychique. Chaque technique a des effets indésirables et nécessite un suivi ainsi qu’une réadaptation du comportement alimentaire : en particulier, l’intervention peut avoir pour conséquences une mauvaise absorption des aliments et des carences en vitamines.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 La HAS a initié au second semestre 2019 un état des lieux des nouvelles techniques de chirurgie
 
@@ -1614,7 +1578,6 @@ Dans sa réponse à la Cour, la DGOS déclare qu’elle s’attache à mettre en
 [^189]: 189 CNAM, charges et produits 2017. 190 Académie de médecine, Améliorer le suivi des patients après chirurgie bariatrique, décembre 2017. 191 Source : ATIH / PMSI-MCO. 192 Réponse de la CNAM au questionnaire complémentaire adressé par la Cour des comptes en date du 7 juin 2019.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 La CNAM, pour sa part, estime que la mise en place de son nouveau dispositif de gestion des demandes d’accord préalable (DAP) devrait permettre d’améliorer la conformité des indications aux bonnes pratiques.
 
@@ -1649,7 +1612,6 @@ Les missions dévolues aux centres spécialisés de l’obésité ont été déf
 [^196]: 196 Cette circulaire (DGOS/R n°2010-201 du 15 juin 2010) définit la « frontière » entre ce qui peut donner lieu à la facturation d’un séjour d’hospitalisation de jour par opposition à des actes pratiqués en ambulatoire, facturés en tant qu’actes et consultations externes. Cf. annexe n° 6. 197 L’article 79 de la loi de financement de la sécurité sociale pour 2017 a créé un forfait « prestation intermédiaire » (FPI), à compter du 1er mars 2017, qui constitue, dans le modèle de financement des établissements de santé, un niveau intermédiaire de tarification entre hospitalisation de jour et prise en charge externe. Il se déploie lentement. 198 Les cinq CIO sont situés à Lille, Toulouse, Lyon, et Paris (2 CIO portés par l’AP HP). 199 Instruction DGS/EA3/DGOS n°2011-380 du 29 juillet 2011 relative à la mise en œuvre du programme national nutrition santé (PNNS 3) et du plan obésité (PO) par les agences régionales de santé (ARS).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Les centres spécialisés de l’obésité (CSO)
 
@@ -1688,7 +1650,6 @@ Surtout, ces programmes restent, à de rares exceptions près, très difficiles 
 [^201]: 201 Articles L. 1161-1 et suivants du code de la santé publique (article 84 de la loi du 21 juillet 2009 dite loi HPST). 202 MARGAT, Aurore, Étude de l’évaluation quadriennale des programmes d’éducation thérapeutique autorisés en Île-de-France, université Paris 13, rapport final, janvier 2017.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 #### E - Des délégations de tâches à encourager davantage
 
@@ -1723,7 +1684,6 @@ Malgré les améliorations apportées en matière de dépistage et de prise en c
 [^208]: 208 BARBELANNE, Alexia, WOLF, Sylvie, FOIRY, Anne Françoise et al., « Coopération professionnelle dans le suivi des patients opérés de chirurgie bariatrique : retour d’expérience d’un protocole de transfert de tache aux infirmières », revue Soins, n° 811, décembre 2016. 209 Coopérations entre professionnels de santé. Bilan de cinq ans de mise en œuvre du dispositif en Île-de-France, ARS Île-de-France, 2016. 210 Celle-ci instaure notamment dans son article 66, à côté des protocoles locaux qui subsistent, la possibilité de protocoles nationaux. Elle instaure d’autre part pour les personnels hospitaliers une incitation financière (prime de coopération de 100 € bruts par mois). 211 Prévues par loi de modernisation de notre système de santé (articles L. 4301-1 et R. 4301-2 du code de la santé publique et décret n° 2018-633 du 18 juillet 2018 relatif au diplôme d’État d’infirmier en pratique avancée). 212 Décret n° 2018-629 du 18 juillet 2018 relatif à l'exercice infirmier en pratique avancée.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 #### A - Un accompagnement diététique, psychologique et à l’activité physique adaptée peu accessible aux patients
 
@@ -1764,7 +1724,6 @@ Récemment, la loi de modernisation de notre système de santé219 a donné un c
 [^214]: 214 Les expérimentations portent sur la prise en charge de consultations de psychologues pour les enfants et les jeunes en souffrance, pour les troubles mentaux d’intensité modérée, pour l’aide aux victimes. Sont par ailleurs déjà prises en charge, sous forme de forfait, les consultations pour les victimes d’attentat et envisagées, dans le cadre du nouveau plan autisme, les interventions précoces (également sous forme de forfait). 215 Inserm, Activité physique : expertise collective, 2008. ANSES, Actualisation des repères du plan national nutrition santé relatifs à l’AP et à la sédentarité, 2016. 216 Sport santé sur ordonnance, programme passerelle, EFFORMIP, Prescri’forme, Precri’Mouv’. 217 HAS, Développement de la prescription des thérapeutiques non médicamenteuses validées, avril 2011. 218 10,86 % des actions au profit des dispositifs de proximité (quartiers prioritaires de la ville) en 2013, 11,7 % en 2014, 7,2 % en 2015 et 17 % des actions au profit des obèses en 2013 – Source Direction des sports. 219 Loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé – art.144.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Les critiques tiennent tout d’abord à l’absence de prise en charge financière, à la fois de la dispensation mais également de la consultation médicale spécifique nécessaire pour réaliser un bilan médico-sportif. Elles portent ensuite sur le manque de formation du médecin, alors que la présentation des aides à la prescription par phénotype fonctionnel222 n’est familière qu’aux éducateurs sportifs. Enfin, les praticiens manquent d’information sur la mesure elle-même et surtout sur l’offre de sport santé existante dans leur périmètre d’intervention. Ces facteurs ont freiné le développement des activités physiques et sportives dans un but de santé publique223.
 
@@ -1803,7 +1762,6 @@ L’expérimentation « Mission retrouve ton cap » vise à dépister des enfant
 [^227]: 227 Note d’information n° DGS/EA3/DS/2018/176 du 13 juillet 2018. 228 Recommandation portée par l’Inserm dans son expertise collective sur l’activité physique de 2019.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Seine-Saint-Denis pour l’Île-de-France, et département/région de La Réunion), elle est désormais intégrée aux expérimentations sur la base de l’article 51 de la LFSS 2018229.
 
@@ -1842,7 +1800,6 @@ Face au retentissement psychique fréquent de l’obésité chez l’enfant, la 
 [^231]: 231 Haute autorité de santé, Surpoids et obésité de l’enfant et de l’adolescent. Recommandations de bonne pratique, septembre 2011. 232 National Institute of Clinical Excellency Lifestyle, Changes for children and young people who are overweight or obese, juin 2019 ; Lifestyle weight management services for overweight or obese children and young people, octobre 2017.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ###### OBEPEDIA
 
@@ -1883,7 +1840,6 @@ D’autres projets d’expérimentation régionale concernant l’obésité ont 
 [^237]: 237 Cf. annexe n° 6.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 L’approche retenue, qui vise à évaluer l’opportunité d’une meilleure coordination entre les intervenants et de prestations qui ne font pas encore l’objet d’une prise en charge (psychologue, diététicien), mais sont pourtant déjà intégrées aux recommandations de bonne pratique de la HAS comme de celles d’autres pays, soulève les mêmes objections que celles exposées dans les développements précédents. Le ministère reconnaît à cet égard que « les résultats ne seront visibles que de manière différée dans le temps et largement au-delà de la durée maximale d’une expérimentation »238, ce qui imposera le recours à des indicateurs qualitatifs et intermédiaires dont l’interprétation restera dans tous les cas difficiles.
 
@@ -1940,7 +1896,6 @@ L’action sur l’offre et la demande alimentaire constitue le second volet, es
 Ces limites ont de longue date été soulignées par les études internationales et par l’OMS, qui privilégie une approche de régulation plus normative. Nul ne conteste, aujourd’hui, la nécessité d’améliorer la qualité nutritionnelle des aliments, de réduire l’accessibilité des enfants aux aliments peu sains et de mieux informer le consommateur pour l’aider à choisir les produits les moins nocifs pour sa santé. Au vu des résultats encourageants mais encore insuffisants de la politique de prévention et de lutte contre l’obésité, les pouvoirs publics devraient travailler à l’adoption d’une régulation plus contraignante, en application des recommandations de l’OMS et de la littérature scientifique internationale.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 En matière de prise en charge des patients, l’amélioration de l’accès à des soins spécialisés, un meilleur encadrement de la chirurgie bariatrique et la mise en place, encore expérimentale, des parcours de soins offrent des perspectives de progrès bien identifiées. À cet égard, dès lors que les parcours reposent sur des prestations, reconnues internationalement pour leur efficacité, notamment pour les enfants à risque, la Cour préconise leur généralisation et leur prise en charge rapides sans attendre la fin des expérimentations. Le surcoût potentiel, limité, pourrait être partiellement compensé par la réduction des interventions de chirurgie bariatrique, sans compter les gains importants à long terme de la prévention et de la réduction de l’obésité, notamment chez les jeunes.
 
@@ -1953,7 +1908,6 @@ L’obésité, qualifiée d’épidémie mondiale par l’OMS, est à l’origin
 AFFSA :  ....... Agence française de sécurité sanitaire des aliments ALD :  ........... Affection de longue durée ANSES : ........ Agence nationale de sécurité sanitaire, alimentation, environnement, travail APA :  ............ Activité physique adaptée APOP :   ........ Association pour la prise en charge et la prévention de l’obésité en pédiatrie ARH :  ........... Agence régionale d’hospitalisation ARS :  ............ Agence régionale de santé ASALEE :  .... Actions de santé libérales en équipe santé CCMSA :  ...... Caisse centrale de la mutualité sociale agricole CCPP :  .......... Commissions de coordination des politiques publiques de santé CIO :  ............. Centre intégré de l’obésité CIS :  ............. Comité interministériel pour la santé CLS :  ............ Contrats locaux de santé CNAM :  ........ Caisse nationale d’assurance maladie CPAM :  ........ Caisse primaire d’assurance maladie CRALIM :  .... Comité régional pour l’alimentation CSA :  ............ Conseil supérieur de l'audiovisuel CSP :  ............ Catégorie socio-professionnelle CSO :  ............ Centres spécialisés de l’obésité DAAF :  ......... Direction de l’agriculture, de l’alimentation et de la forêt DAP :  ............ Demande d’accord préalable DGCCRF :  .... Direction générale de la concurrence, de la consommation et de la répression des fraudes DGS :  ............ Direction générale de la santé DGOS :  ......... Direction générale de l'offre de soins DOM :  .......... Département d’outre-mer DMP :  ........... Dossier médical partagé DREES :   ...... Direction de la recherche, des études, de l'évaluation et des statistiques DSS :  ............ Direction de la sécurité sociale DRJSCS :  ..... Direction de la jeunesse, des sports et de la cohésion sociale ENNS :  ......... Étude nationale nutrition santé EPS :  ............. Éducation physique et sportive ESPS :  .......... État de santé des français et facteurs de risque Esteban :  ....... Étude de SanTé sur l’Environnement, la Biosurveillance, l’Activité physique et la Nutrition FIR :  ............. Fonds d’intervention régional HAS :  ............ Haute autorité de santé HCSP :  .......... Haut Conseil de la santé publique.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 HPST :  .......... Loi hôpital, patient, santé et territoires IMC :  ............ Indice de masse corporelle INCA :  .......... Enquêtes individuelle nationale des consommations alimentaires INCA :  .......... Institut du cancer INPES : ......... Institut de prévention et d’éducation pour la santé Inserm : ......... Institut national de la santé et de la recherche médicale InVS :  ........... Institut national de veille sanitaire IPA :  ............. Infirmière de pratique avancée IQSS :  ........... Indicateurs de qualité et de sécurité des soins LFSS :  .......... Loi de financement de la sécurité sociale MSAP :  ......... Mise sous accord préalable OQALI :  ....... Observatoire de la qualité des aliments OMS :  ........... Organisation mondiale de la santé OCDE :  ......... Organisation de coopération et de développement économique OTSS :  .......... Loi d’organisation et de transformation du système de santé PAT :  ............ Programme d’alimentation territorial PES :  ............. Parcours éducatif de santé PLFSS :  ........ Projet de loi de financement de la sécurité sociale PMI :  ............ Protection maternelle et infantile PMIPNSE :  ... Plan national santé environnement PNA :  ............ Programme national pour l’alimentation PNAN :  ......... Programme national alimentation nutrition PNNS :   ........ Programmes national nutrition santé PNSSBE :  ..... Plan national sport, santé, bien-être PRSSBE :  ..... Plan régional sport, santé, bien-être PO :  .............. Plan obésité PMSI :  .......... Programme de médicalisation des systèmes d'information médicalisé REPOP :  ....... Réseau pédiatrique de prévention, dépistage et prise en charge de l’obésité en pédiatrie SG MAS :  ..... Secrétariat général des ministères chargés des affaires sociales SPF :  ............. Santé publique France SSR :  ............ Soins de suite et de réadaptation UNSS :  ......... Union nationale du sport scolaire
 
@@ -1975,12 +1929,10 @@ HPST :  .......... Loi hôpital, patient, santé et territoires IMC :  .........
 <!-- /sommaire -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : échanges de courriers avec l’Assemblée nationale
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : définitions et concepts
 
@@ -2013,7 +1965,6 @@ La prévalence est le nombre de cas d’une maladie dans une population à un mo
 [^241]: 241 International Obesity Task Force (IOTF). L’IOTF a élaboré en 2000 une définition du surpoids et de l’obésité chez l’enfant : les seuils du surpoids et de l’obésité sont constitués par les courbes de centiles atteignant respectivement les valeurs 25 et 30 kg/m² à 18 ans (les valeurs 25 et 30 étant les seuils définissant le surpoids et l’obésité chez l’adulte). Selon la définition de l’IOTF, on parle de surpoids (dont obésité) pour un IMC supérieur au centile IOTF-25, de surpoids (non obèse) entre le centile IOTF-25 et le centile IOTF-30, et d’obésité pour un IMC supérieur au centile IOTF-30.
 
 <!-- p. 111 -->
-<!-- entete-page: ANNEXES 111 -->
 
 ###### L’ACTIVITÉ PHYSIQUE
 
@@ -2030,7 +1981,6 @@ La sédentarité n’est pas seulement l’absence d’activité physique : elle
 [^242]: 242 Dietz, WH, « The role of lifestyle in health: the epidemiology and consequences of inactivity », Proc Nutr Soc 1996, 55 : 829-840.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### LES NOUVELLES RECOMMANDATIONS NUTRITIONNELLES
 
@@ -2057,7 +2007,6 @@ Les produits salés La charcuterie La viande Le temps passé assis (marcher un p
 Ces recommandations ne portent pas seulement sur les consommations alimentaires, elles intègrent la consommation d’alcool, l’activité physique et la réduction de la sédentarité. L’ensemble de ces recommandations pour les adultes doit faire l’objet d’un dispositif de communication et de marketing social au cours de l’année 2019.
 
 <!-- p. 113 -->
-<!-- entete-page: ANNEXES 113 -->
 
 ##### Annexe n° 3 : les PNNS et les autres plans nationaux
 
@@ -2092,7 +2041,6 @@ Le PNNS 2 reprenait les objectifs du PNNS 1 en y ajoutant des objectifs relatifs
 Il instaurait d’autre part de nouvelles modalités de gouvernance nationale (associant au comité de pilotage un Comité interministériel de la politique nutritionnelle) et régionale (comité régional de pilotage du Programme national nutrition santé).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### Le PNNS 3
 
@@ -2129,7 +2077,6 @@ Il comportait 4 volets, portant sur l’organisation des soins, la prévention e
 \4. Investir dans la recherche, en créant une fondation de coopération scientifique. L’Alliance nationale pour les sciences de la vie et de la santé (AVIESAN) devait se charger de développer ce projet avec les partenaires publics et privés.
 
 <!-- p. 115 -->
-<!-- entete-page: ANNEXES 115 -->
 
 Le plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale (PPLPIS), adopté le 21 janvier 2013 par le comité interministériel de lutte contre l’exclusion à la suite du rapport 2012 de l’UNICEF, a comporté plusieurs leviers en lien avec l’éducation alimentaire dans un cadre scolaire : accès à la restauration scolaire, aide alimentaire, démarches d’insertion sociale. La ministre de la santé a présenté le 13 mars 2018 le futur plan pauvreté 2018. Il s’est concentré sur les jeunes à qui il s’agissait de donner dès le plus jeune âge toutes les chances de s’en sortir par l’éducation et l’accès aux droits essentiels comme la santé ou une alimentation saine.
 
@@ -2142,7 +2089,6 @@ Des petits déjeuners dans les territoires fragiles, des tarifs de cantines plus
 Plus récemment, dans le cadre du plan pauvreté, l’État va financer à hauteur de 6 M€ en 2019 et 12 M€ en année pleine, soit dès 2020, les petits déjeuners gratuits à l’école. Ce dispositif déjà déployé dans huit académies tests (Amiens, La Réunion, Lille, Montpellier, Nantes, Reims, Toulouse, Versailles) doit être généralisé au mois de septembre à l’ensemble du territoire français. Il concernera à terme 100 000 enfants dans les territoires prioritaires, selon le ministre de l’éducation nationale et de la jeunesse et la secrétaire d’État auprès de la ministre des solidarités et de la santé. Les écoles doivent être volontaires et appartenir à une zone REP (réseau d’éducation prioritaire), REP+ ou quartiers politique de la ville ou encore certaines zones rurales où le besoin social est identifié.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : les coûts de l’obésité
 
@@ -2169,7 +2115,6 @@ Parmi les coûts externes, les plus importants sont liés à la perte de product
 [^243]: 243 DG Trésor (2016), « Obésité : quelles conséquences pour l'économie et comment les limiter ? », Lettre Trésor-éco n° 179. 244 Cette enquête était menée tous les deux ans jusqu’en 2014, et appariée avec l'échantillon permanent des assurés sociaux (EPAS) de la CNAM. « État de santé des Français et facteurs de risque », IRDES, Questions d'économie de la santé n° 223. 245 France Stratégie (2013), L'évaluation socioéconomique des investissements publics. 246 Selon l’étude Enquête Santé et Itinéraire Professionnel de la DREES et de la DARES (2006 et 2010), le taux d’emploi des femmes obèses est inférieur de 10 %.
 
 <!-- p. 117 -->
-<!-- entete-page: ANNEXES 117 -->
 
 Une actualisation de l’étude du Trésor de 2016, basée sur des données plus récentes (données de l’ESPS 2014 contre celles de 2012 pour l’étude de la DG Trésor), mais prenant en compte exactement les mêmes variables, conduit à des résultats proches de ceux de 2012, avec un coût social de 21,9 Md€.
 
@@ -2203,7 +2148,6 @@ Ces estimations (pour les années 2012 et 2014) sont les seules qui ont été fa
 [^247]: 247 Pierre KOPP, Le coût social des drogues en France, OFDT, 2015. La méthodologie utilisée par Pierre KOPP diffère notamment en ce qu’elle repose notamment sur la prise en compte des années de vie en bonne santé perdues et que les calculs prennent en compte les fractions attribuables aux facteurs d’exposition dans les différentes pathologies pour lesquelles un lien a été établi.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ###### L’estimation des dépenses de soins fait l’objet de nombreuses approximations et sont probablement sous évaluées
 
@@ -2224,14 +2168,12 @@ L’estimation des coûts évités grâce aux retraites économisées du fait de
 [^248]: 248 IRDES (2007), cf. supra. 249 Cf. annexe n° 7.
 
 <!-- p. 119 -->
-<!-- entete-page: ANNEXES 119 -->
 
 Les pertes de production liées à l’obésité sont estimées en supposant l’exclusion d’une partie de la population obèse du marché du travail (dont l’existence semble corroborée pour les femmes par les données de l’enquête Santé et itinéraire professionnel250) et l’absentéisme plus important des personnes obèses. Sur cette base, l’estimation repose sur l’hypothèse d’un trouvent un emploi payé au SMIC, nécessairement réductrice.
 
 [^250]: 250 DREES et DARES (Direction de l'animation de la recherche, des études et des statistiques), 2006 et 2010, « Enquête Santé et Itinéraire Professionnel ». E. Coudin et A. Souletie (2015), « Obésité et discrimination sur le marché du travail »
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : synthèses régionales
 
@@ -2254,7 +2196,6 @@ Chez les jeunes de 17 ans, en 2017, la prévalence de l’excès de poids (surpo
 [^251]: 251 ObEpi-Roche 2012 : enquête nationale sur l’obésité et le surpoids. 252 Enquête Escapad de 2014 portant sur les jeunes lors de la Journée de défense et de citoyenneté. 253 Bilan obésité Île-de-France 2012-2017, ARS IDF.
 
 <!-- p. 121 -->
-<!-- entete-page: ANNEXES 121 -->
 
 ###### Graphique n° 4 : prévalences du surpoids et de l’obésité chez les jeunes de 17 ans en 2014 (en %)
 
@@ -2267,7 +2208,6 @@ Le Plan régional santé 2013-2018 (PRS 1) reposait sur trois objectifs généra
 En matière de prévention, le schéma régional de prévention citait l’obésité dans les priorités thématiques, sans pour autant détailler les mesures qui seraient mises en œuvre. Dans le bilan qui en a été fait, on relève que 113 actions de prévention ont été financées en 2015 sur la thématique nutrition, comprenant la thématique de lutte contre l’obésité, pour un montant total de 1 543 000 €. Elles étaient situées principalement sur les départements 77 et 91, dans la logique de lutter contre les inégalités territoriales. Les types d’interventions se sont répartis en 68 % de prévention collective, 18 % d’actions globales de prévention, 9 % d’actions d’accompagnement-orientation, à destination des adultes pour 29 % des actions, des enfants pour 28 % des actions, et plus particulièrement des familles en situation de précarité et de vulnérabilité sociale pour 33 % et les personnes en situation d’obésité, de diabète pour 18 %.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 Une partie des actions déployées passe par les contrats locaux de santé. Une logique de priorisation adossée à l’indice de développement humain 2 (IDH2)254 des communes a été mise en place, les contrats ayant d’abord été réservés aux communes à faible IDH2, en coordination avec la politique de la ville. Sur les 63 CLS en cours fin 2018, 43 comportent un volet nutrition. Des populations très précaires sont prioritairement visées, notamment les enfants en situation de pauvreté : l’ARS a soutenu, pour mieux connaitre cette population, une étude sur les familles et enfants hébergés en hôtels, menée par l’Observatoire du Samu Social (environ 40 000 nuitées payées par l’État chaque nuit).
 
@@ -2286,7 +2226,6 @@ Plus récemment, l’expérimentation « mission retrouve ton cap » (MRTC), fin
 [^254]: 254 L’IDH 2 reprend les trois dimensions de l’IDH (santé, éducation, niveau de vie) mais avec des indicateurs mieux adaptés à la situation française.
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXES 123 -->
 
 Le troisième recours est organisé autour des centres spécialisés de l’obésité franciliens, au nombre de 4, dont 3 portés par l’APHP, tous créés en 2012.
 
@@ -2303,7 +2242,6 @@ Sur le plan des financements, l’ARS d’Île-de-France finance, à l’aide du
 Pour la période du projet régional de santé (PRS) 2018-2022 qui vient de débuter, la priorité affichée est de cibler les inégalités territoriales d’accès à la santé, et des priorités thématiques telles que les enfants et jeunes adultes. À l’image du PRS 1, le PRS 2 ne cible pas non plus spécifiquement l’obésité, mais associe des actions de prévention de l’ensemble des maladies chroniques (au diabète, à l’hypertension, aux maladies cardio-vasculaires et à d’autres maladies), ainsi que l’amélioration des parcours de prise en charge.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ###### Hauts-de-France (HDF)
 
@@ -2318,7 +2256,6 @@ Chez les enfants, l’enquête menée auprès des élèves de cours préparatoir
 ###### Graphique n° 5 : évolutions de la corpulence selon l’âge, le genre et le niveau scolaire
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXES 125 -->
 
 ###### Prévention et prise en charge
 
@@ -2337,7 +2274,6 @@ L’ARS a mobilisé les têtes de réseaux comme les fédérations des centres s
 Parmi les contrats locaux de santé, celui de la communauté urbaine d’Arras permet, entre autres, un repérage et une prise en charge individualisée de personnes en grande précarité sociale et présentant des problèmes d’obésité : elle se fait dans un premier temps avec des interventions à domicile par une médiatrice de santé.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 <!-- tableau id=p126-t165 pages=126 -->
 - **Titre** : Tableau n° 9 : actions de prévention nutrition (dotation FIR en €) hors éducation thérapeutique et hors actions PRAPS et santé des enfants et des jeunes
@@ -2363,7 +2299,6 @@ Les Hauts-de-France disposent de 5 centres spécialisés obésité (CSO) situés
 Depuis juin 2013, sur proposition des centres intégrés obésité, les centres spécialisés de l’obésité se sont associés dans le cadre d’une convention de partenariat sur un projet de coordination régionale dans le but de créer une véritable dynamique régionale permettant de faciliter la mise en œuvre de leurs missions et d’initier des projets communs. Une part des financements a été mise en commun pour ce projet et un médecin coordinateur régional a été recruté (0,3 équivalent temps plein) ainsi qu’un temps de secrétariat.
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXES 127 -->
 
 En ce qui concerne le bilan d’activité des centres spécialisés de l’obésité, celui-ci est d’analyse difficile car certains résultats ne sont pas répertoriés selon les sites et un centre spécialisé de l’obésité n’avait pas transmis ses éléments. Il n’y avait pas de comparaison possible avec les relevés des années antérieures du fait de la modification de certains items des comptes rendus. Toutefois, on pouvait noter que l’activité de consultations était très conséquente en médecine et en chirurgie avec un nombre de plus en plus important de patients obèses avec un IMC > 50. Les séjours privilégiaient la prise en charge en hôpital de jour et à moindre titre en semaine. L’activité chirurgicale était en légère augmentation de 5 % avec une baisse de la pose d’anneaux gastriques. Enfin, en pédiatrie, on observait une progression de 8 % de l’activité de suivi des enfants obèses.
 
@@ -2382,7 +2317,6 @@ Chez les enfants, les taux de surpoids sont plus élevés que les taux nationaux
 [^255]: 255 Les données sont issues principalement du tableau de bord La nutrition-santé à La Réunion publié en décembre 2018 par l’Observatoire régional de La Réunion. 256 Pourchez, Laurence, « Comportements alimentaires, petite enfance et grande distribution. Incorporation de nouvelles normes à l’île de La Réunion », Journal des anthropologues, vol. 106-107, no. 3, 2006, pp. 145-167.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Le taux régional de l’obésité (3,5 % en 2013) est plus élevé que le taux national chez les élèves de grande section maternelle, et en 6ème, les dernières données de 2012-2013 indiquent que 8 % des élèves présentent une obésité (3,6 % des élèves de CM2 au niveau national en 2015). Ces taux coexistent avec des situations de maigreur plus fréquentes qu’en métropole chez les enfants (10 % des enfants de 5-6 ans) et surtout les personnes âgées (14 % des personnes de 65 ans).
 
@@ -2403,7 +2337,6 @@ Parmi les dispositifs visités par les rapporteurs de la Cour, le contrat local 
 [^257]: 257 Le Moullec N., Fianu A., Chazelle E., Gérardin P., Chaurand G., Charles M.-A., et al., « Diabète gestationnel et risque de surpoids chez l’enfant de 5-7 ans à La Réunion (Obegest) : Des différences selon le sexe de l’enfant ? », Diabetes & Metabolism, 2012;38 (Suppl 2) : A46.
 
 <!-- p. 129 -->
-<!-- entete-page: ANNEXES 129 -->
 
 C’est également à Saint Paul qu’est expérimenté un dispositif sport sur ordonnance. La commune fait partie du réseau national des villes « sport santé sur ordonnance » des villes santé de l’Organisation Mondiale de la Santé (OMS). Le dispositif, financé par la commune, l’ARS Océan Indien, la DJSCS, le CNDS, la Fondation de France et le Fond Muta, permet de proposer à des patients de bénéficier d’une activité physique modérée, adaptée et régulière, sur prescription médicale. Gratuit la 1ère année, l’accès est soumis à une cotisation annuelle forfaitaire de 10 € depuis la 2ème année. Près de 800 bénéficiaires ont été accompagnés sur 3 ans.
 
@@ -2426,7 +2359,6 @@ Dans le domaine de la prise en charge de 3ème recours, La Réunion dispose d’
 La recours aux soins pour les patients en état d’obésité sévère, longtemps moins bon qu’en métropole, a commencé à s’améliorer : La Réunion était notamment en sous-recours pour la chirurgie, mais l’écart se réduit. Le taux de recours standardisé de la chirurgie bariatrique, qui était de moitié inférieur à celui de la métropole en 2014 (4,14 vs. 8,55 / 10 000 hab. / an), a augmenté (6,29 en 2017 vs. 8,60). Au total, avec 500 actes de chirurgie bariatrique en 2017, la chirurgie de l’obésité a augmenté de 74 % en 5 ans.  L’activité se concentre sur 4 établissements, deux cliniques privées assurant la majeure partie des interventions. Comme en métropole, a surreprésentation des femmes est nette (83 % en 2017). On relève une surspécialisation sur la technique du sleeve à La Réunion, des profils de prise en charge plus sévères au CHU, et des patients dans l’ensemble plus jeunes qu’en métropole. Les séjours en médecine ont également augmenté au cours des dernières années.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 ###### La situation particulière de Mayotte
 
@@ -2439,7 +2371,6 @@ En effet, alors que la population adulte a connu des évolutions vers le surpoid
 [^258]: 258 La nutrition santé à Mayotte. Tableau de bord, observatoire régional de la santé Océan indien, mars 2019. 259 Enquête « Ununo wa maore ».
 
 <!-- p. 131 -->
-<!-- entete-page: ANNEXES 131 -->
 
 ##### Annexe n° 6 : les données hospitalières
 
@@ -2460,7 +2391,6 @@ L’interprétation de ces différences dans les taux de recours est toutefois d
 [^260]: 260 Réactualisation des données du rapport IGAS, Situation de la chirurgie de l’obésité, rapport n°2017-059R, janvier 2018. L’analyse des rapporteurs présentée dans cette partie rejoint en grande partie les constats de la mission. 261 Haute Autorité de Santé, Obésité : prise en charge chirurgicale de l’adulte, recommandations de bonne pratique (janvier 2009). 262 International Federation for the Surgery of Obesity and Metabolic Diseases, 2013. 263 British Obesity & Metabolic Surgery Society & Royal College of Surgeons, Patient access to bariatric surgery, mars 2017.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : taux annuels bruts d’interventions de chirurgie bariatrique pour 10 000 habitants (2013)
 
@@ -2506,7 +2436,6 @@ Source : PMSI / ATIH
 [^264]: 264 Angrisani, L. et al. (2015), « Bariatric Surgery Worldwide 2013 », Obesity Surgery, 25, 1822-1832, avril 2015. 265 DREES (2018), « Chirurgie de l’obésité : 20 fois plus d’interventions depuis 1997 », Etudes & Résultats, numéro 1051.
 
 <!-- p. 133 -->
-<!-- entete-page: ANNEXES 133 -->
 
 De 2010 à 2017, des évolutions majeures sont observées dans le choix des techniques opératoires : le nombre d’interventions pour la pose d’un anneau gastrique connaît une diminution continue (de 32,1 % du total annuel des interventions de chirurgie bariatrique, à 3,0 % en 2017), de même que le recours au bypass dans une moindre mesure (de 32,4 % en 2010 à 28,4 % en 2017), au profit de la sleeve gastrectomie (de 6,3 % en 2010 à 67,5 % en 2017). L’activité de chirurgie bariatrique est essentiellement réalisée dans le secteur privé à but lucratif
 
@@ -2547,7 +2476,6 @@ La récente diminution du nombre de séjours observée entre 2016 et 2017 est es
 Au titre de l’année 2017, les tarifs des groupes homogènes de séjours (GHS) comportant un acte de chirurgie bariatrique ont représenté un coût total pour l’Assurance maladie de 211,1 M€ (contre 234,8 M€ en 2016 et 208,9 M€ en 2013). Ces montants ne comprennent toutefois pas les frais annexes liés au séjour (forfaits hospitaliers ; honoraires médicaux et actes de biologie dans le secteur privé à but lucratif – ex- objectif quantifié national).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ###### De nombreux établissements réalisent des actes de chirurgie bariatrique mais seuls ceux où sont réalisées plus de 200 interventions sont responsables de la croissance de l’activité
 
@@ -2564,7 +2492,6 @@ L’analyse des taux standardisés de recours à la chirurgie bariatrique fait a
 [^266]: 266 CNAMTS, Rapport au ministre chargé de la Sécurité sociale et au Parlement sur l’évolution des charges et produits de l’Assurance maladie au titre de 2018, juillet 2017, p. 130.
 
 <!-- p. 135 -->
-<!-- entete-page: ANNEXES 135 -->
 
 ###### Carte n° 1 : taux de recours départemental standardisé (par sexe et âge)
 
@@ -2587,7 +2514,6 @@ Dans les établissements de santé privés, les données fournies par l’ATIH a
 [^267]: 267 Réponse de la CNAMTS au questionnaire adressé par la Cour en date du 1er avril 2019. 268 CNAMTS, Rapport au ministre chargé de la sécurité sociale et au Parlement sur l’évolution des charges et des produits de l’Assurance maladie au titre de 2019, juillet 2018, p. 76.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ###### L’activité de médecine
 
@@ -2606,7 +2532,6 @@ Cette condition n’est remplie que dans un nombre restreint de situations, et e
 [^269]: 269 Les données sur l’activité d’hospitalisation en MCO des personnes obèses proviennent de l’analyse des bases du programme de médicalisation des systèmes d’information (PMSI-MCO), réalisée par la Cour avec l’outil DIAMANT sur les années 2013 à 2017 270 La valorisation des séjours la valorisation des séjours en secteur dont le secteur n’est pas renseigné dans DIAMANT a été réalisée sur la base de la moyenne du tarif du groupe homogène de séjour (GHS) pondérée de la répartition observée entre les secteurs pour l’année donnée.
 
 <!-- p. 137 -->
-<!-- entete-page: ANNEXES 137 -->
 
 Une difficulté d’analyse supplémentaire est liée à l’incertitude sur les modalités de facturation de l’activité réalisée en hôpital de jour résultant de la circulaire « frontière » 271 et à l’interprétation divergente par les caisses locales d’assurance maladie. Cette incertitudes a été soulignées par plusieurs missions d’inspection272, dont, récemment, la mission IGAS sur la chirurgie bariatrique, qui souligne la « situation empreinte d’incertitudes et de tensions », suite aux contrôles de l’assurance maladie ayant conduit au déclassement des facturations de GHS établies par certains services, ainsi que les risques créés par cette situation (moindre qualité du suivi, réalisation d’interventions de chirurgie bariatrique qui auraient pu être évitées, détournement vers des modalités alternatives moins performantes et plus coûteuses – par exemple l’hospitalisation complète). Elle avait conclu que les « établissements qui accueillent des personnes obèses doivent pouvoir assurer la prise en charge des patients qui en ont besoin en hôpital de jour et recevoir les financements correspondants sans risquer de voir ces derniers remis en cause lors des contrôles de l’assurance maladie » et recommandé par ailleurs un moratoire sur ces contrôles dans les centres spécialisés de l’obésité afin de leur permettre d’assurer leur mission de prise en charge de recours. Ce moratoire est toujours en cours, dans l’attente de l’aboutissement des travaux menées par la DGOS sur la refonte de la circulaire.
 
@@ -2621,7 +2546,6 @@ Les séjours de médecine chirurgie obésité pour lesquels l’obésité appara
 [^271]: 271 La circulaire DGOS/R n° 2010-201 du 15 juin 2010 autorise la facturation d’un GHS dans deux cas particuliers: les prises en charge nécessitant pour des raisons de sécurité liées à la pratique des actes « un environnement respectant les conditions de fonctionnement relatives à la pratique de l’anesthésie » et les bilans diagnostiques et thérapeutiques justifiant le recours à une « équipe paramédicale et médicale dont la coordination est assurée par un médecin ». Dans ce dernier cas, un GHS ne peut être facturé que si la prise en charge comporte plusieurs examens réalisés par des professionnels médicaux et paramédicaux différents sur des plateaux techniques hospitaliers, et qu’une synthèse diagnostique ou thérapeutique est réalisée par un médecin. 272 Rapport IGF n°2015-M-053 et IGAS n°2015-117 R, Développement des prises en charge hospitalières ambulatoires de médecine, février 2016, p. 24.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 2017, versus 108 603 en 2013). En excluant les séjours de chirurgie bariatrique, près de 70 % sont réalisés dans le secteur ex-DGF dont plus de la moitié (42,0 % du total en 2017) étaient réalisés en centre hospitalo-universitaire.
 
@@ -2644,7 +2568,6 @@ Le nombre de séjours en soins de suite et de réadaptation pour obésité affic
 [^273]: 273 Séjours sans nuitée pour lesquels un diagnostic principal ou relié d’obésité a été codé et classés au sein de la Catégorie majeure de diagnostic (CMD) 23 ou de la racine 10M13 des groupes homogènes de malades (GHM). 274 Les données sur les hospitalisations en SSR proviennent de l’analyse des bases du PMSI-SSR, réalisée par la Cour avec l’outil DIAMANT, sur les années 2013 à 2017. Il est cependant à noter que les séjours correspondant à une prise en charge post-chirurgie bariatrique sont exclus de ce périmètre en raison d’un codage différent. Le nombre de ces derniers est toutefois faible : en 2017, seuls 2,1 % des séjours de chirurgie bariatrique ont été directement suivis d’un séjour en SSR (1 170 séjours), dont 70 % avaient eu lieu en Martinique et en Bourgogne-Franche-Comté.
 
 <!-- p. 139 -->
-<!-- entete-page: ANNEXES 139 -->
 
 Toutefois, le nombre total de journées reste stable sur la période (+ 0,4 %). En 2017, il représentait 2,4 % du nombre total de journées en SSR.
 
@@ -2683,7 +2606,6 @@ Source : Cour des comptes / PMSI-SSR. Note de lecture : nombre de séjours (lign
 Le recours au SSR pour obésité présente par ailleurs des variations régionales importantes, qui ne semblent pas s’expliquer uniquement par les variations régionales dans la prévalence de l’obésité.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : répartition des séjours de SSR pour obésité par région (2017)
 
@@ -2723,7 +2645,6 @@ L’activité est fortement concentrée sur un nombre limité d’établissement
 Parmi les différents actes codés, une bonne partie des patients bénéficient d’actes d’éducation et d’information (22 % des actes) codés en 2017, 68 % correspondant à de l’éducation thérapeutique.
 
 <!-- p. 141 -->
-<!-- entete-page: ANNEXES 141 -->
 
 ###### Graphique n° 11 : répartition des séjours par modalité et par type d’établissement (2013-2017)
 
@@ -2770,7 +2691,6 @@ L’activité d’hospitalisation complète en SSR pour obésité diminue de man
 La distribution de l’activité de SSR pour obésité montre là aussi une concentration dans certaines régions. Ainsi, en 2017, la région PACA concentrait 26 % des journées à l’échelon national (12 % des séjours), suivie par l’Occitanie (23 % des journées, 21 % des séjours).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ###### Conclusion
 
@@ -2783,7 +2703,6 @@ La place du SSR dans le parcours de soins mérité d’être mieux définie, not
 [^275]: 275 La mission IGAS avait recommandé pour un seuil minimum entre 50 et 100 interventions par an. 276 Dossier de presse du Comité interministériel pour la santé du 25 mars 2019. 277 Le cahier des charges des CSO/CIO avait prévu qu’un partenariat devait être établi et formalisé avec un établissement autorisé en SSR. L’action 9 du plan prévoyait d’assurer l’accès à des prises en charge adaptées en SSR pour les patients atteints d’obésité sévère et/ou compliquée. Enfin, l’action 25 prévoyait la réalisation d’un appel d’offres national en vue de la sélection de 2 SSR pédiatriques pour la prise en charge des jeunes atteints d’obésité syndromique et du syndrome de Prader Willi. 278 En préparation depuis le début des années 2000, la réforme du mode de financement des SSR a été introduite par la loi de financement de la sécurité sociale pour 2016 et est entrée en vigueur, de manière transitoire, à partir de mars 2017.
 
 <!-- p. 143 -->
-<!-- entete-page: ANNEXES 143 -->
 
 ##### Annexe n° 7 : les taux de taxation des boissons sucrées
 
@@ -2829,7 +2748,6 @@ La place du SSR dans le parcours de soins mérité d’être mieux définie, not
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Les autres taxes nutritionnelles
 
@@ -2865,7 +2783,6 @@ Les prévisions établies lors de l’étude d’impact, préalable à l’entr�
 [^279]: 279 Red Bull a déposé une question prioritaire de constitutionnalité (QPC) auprès du Conseil constitutionnel afin de contester la légalité de cette taxe. L’appellation « énergisante" a été jugée discriminatoire, en septembre 2014, pour la société Red Bull, mais le principe de la taxe n’a pas été remis en cause par le Conseil constitutionnel.
 
 <!-- p. 145 -->
-<!-- entete-page: ANNEXES 145 -->
 
 En effet, le principal redevable de la contribution sur les boissons en contenant, RED BULL, a informé les services des douanes que la recette de leurs boissons avait été modifiée afin qu’elles ne soient pas assujetties à la contribution. Les boissons commercialisées par RED BULL contiennent désormais 210 mg de caféine pour 1000 ml. La taxation s’appliquait sur les boissons à partir de 220 mg de caféine pour 1000 ml.
 
@@ -2884,7 +2801,6 @@ La taxe a donc eu un effet positif sur la consommation, car le taux de caféine 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ##### Annexe n° 8 : la fiscalité des produits alimentaires au niveau international
 
@@ -2907,7 +2823,6 @@ Taxes existantes
 Des droits spécifiques existent au Danemark sur le chocolat et les confiseries. Ils touchent également les matières premières telles que les amandes, les noix, les céréales et produits assimilés. Des droits sont également dus sur les glaces. Pour le chocolat et les confiseries, les taux de ces droits sont de 25,97 couronnes danoises (CD) par kg, soit 3,48 €/kg, pour les produits dans lesquels la quantité de sucre ajouté est supérieure à 0,5 gramme pour 100 grammes et de 22,08 CD (2,96 €/kg) pour les autres produits. Pour les matières premières, les taux varient de 4,87 CD / kg (0,65 €/kg) (noisettes en coques et cacahuètes sans coque) à 17,44 CD / kg (2,34 €/kg) (noix de cajou transformées, amandes transformées, noyaux d’abricots et de pêches transformés, et noix de cajou transformées). Les accises sur les glaces s’élèvent à 5,58 CD / l (0,75 €/l) pour celles contenant moins de 0,5 g / 100 ml de sucre et de 6,98 CD/L (0.94 €/L) pour les autres.
 
 <!-- p. 147 -->
-<!-- entete-page: ANNEXES 147 -->
 
 Taxes abandonnées
 
@@ -2930,7 +2845,6 @@ Depuis le 1er avril 2018, l’Irlande applique une taxe sur les boissons non alc
 Le Portugal a instauré à compter du 1er janvier 2017 des droits d’accise sur les boissons non alcoolisées sucrées. Le taux de ces droits s’élève à 0,16 €/l pour les boissons non alcoolisées contenant plus de 80 g de sucre par litre et à 0,082 €/l pour celles contenant moins de 80 g/l.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ###### Royaume-Uni
 
@@ -2943,7 +2857,6 @@ Les États-Unis se distinguent par une situation préoccupante, au regard de leu
 [^280]: 280 C.A. Roberto et al., JAMA, volume 321, n°18, 1800, 14 mai 2019.
 
 <!-- p. 149 -->
-<!-- entete-page: ANNEXES 149 -->
 
 ##### Annexe n° 9 : les comparaisons internationales
 
@@ -2958,7 +2871,6 @@ Source : OCDE (2018), Health Statistics 2018 (données 2016 ou année la plus pr
 [^281]: 281 Ducharme, J. Obesity Shaved Almost a Year Off U.S. Life Expectancy, Study Says, 5 janvier 2018 (http://time.com/5100737/obesity-lowering-life-expectancy-united-states).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ###### Royaume-Uni
 
@@ -2979,7 +2891,6 @@ Les données sont renseignées par voie informatique (via le système d’inform
 [^282]: 282 Ng, M. et al. (2014), « Global, regional and national prevalence of overweight and obesity in children and adults during 1980-2013: a systematic analysis for the Global Burden of Disease Study 2013 », Lancet, 384(9945), pp. 766-781. 283 NHS Digital, Health Survey for England, 2017: Adult and Child overweight and obesity. 284 NHS Digital, National Child Measurement Programme, England, 2017/18 School Year.
 
 <!-- p. 151 -->
-<!-- entete-page: ANNEXES 151 -->
 
 Les données sont traitées par PHE qui produit des analyses nationales, régionales, et locales : ces dernières sont restituées aux autorités locales qui peuvent disposer de données par école, afin de mettre en place le cas échéant des actions ciblées sur un établissement. Ces analyses se doublent d’analyses menées par groupe ethnique, ces données étant jugées indispensables pour repérer les groupes d’enfants les plus à risque (en l’occurrence les enfants issus des communautés noires (Caraïbes et Afrique) qui présentent des taux de surpoids et d’obésité très supérieurs aux enfants blancs. Les données sont également analysées en fonction d’un score de pauvreté (deprivation) qui met en évidence des taux très supérieurs pour les indices de pauvreté les plus élevés, tant pour le surpoids que pour l’obésité285.
 
@@ -2992,7 +2903,6 @@ La situation épidémiologique de l’obésité infantile au Royaume-Uni a justi
 [^285]: 285 L’ensemble des données sont accessibles sur https://fingertips.phe.org.uk/profile/national-child-measurement-programme. 286 HM Government, Childhood Obesity: a Plan for Action, Août 2016. 287 HM Government, Childhood Obesity: a Plan for Action, chapter 2, Juin 2018. 288 Public Health England, Sugar Reduction: Achieving the 20 %. A technical report outlining progress to date, guidelines for industry, 2015 baseline levels in key foods and next steps. 289 Notamment céréales, yaourts, biscuits, gâteaux, pâtisseries, glaces, confitures. 290 À titre d’exemple, Kellogg’s a diminué le contenu en sucre des céréales petit-déjeuner les plus consommées par les enfants de 20-40 % et Yoplait a diminué celui de ses confiseries de 13,2 %.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Une campagne marketing, « Change4Life », a été lancée en 2009 afin d’améliorer les comportements alimentaires. Ciblant principalement les familles avec un enfant à l’école primaire, elle a fait l’objet d’une déclinaison à l’ensemble des médias (télévision, presse, y compris internet et les réseaux sociaux, affichage dans les espaces publics) et associe les autorités et les partenaires locaux (notamment les écoles). Elle met principalement l’accent sur l’objectif de réduction de la consommation de sucre en encourageant la substitution par des produits moins sucrés ; la campagne 2019 (« Sugar Swap ») utilise des représentations concrètes du contenu en sucre des aliments. Des outils digitaux (les applications ont fait l’objet de plus de 5 millions de téléchargements) ont été développées, dont une application « sucre » permettant de visualiser la charge en sucre en scannant le code barre des produits. L’évaluation des campagnes en conditions réelles montre des résultats encourageants.
 
@@ -3029,7 +2939,6 @@ Les coûts des soins médicaux liés à l’obésité et à ses complications on
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: ANNEXES 155 -->
 
 <!-- tableau id=p155-t114 pages=155 -->
 - **Titre** : Tableau n° 15 : crédits du PNNS engagés au niveau central pour la période 2015-2017
@@ -3052,7 +2961,6 @@ Les coûts des soins médicaux liés à l’obésité et à ses complications on
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 <!-- tableau id=p156-t114 pages=156 -->
 - **Titre** : Tableau n° 16 : crédits du fonds régional d’intervention consacrés à la nutrition de 2012 à 2017

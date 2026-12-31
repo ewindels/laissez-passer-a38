@@ -20,7 +20,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: L’ESSENTIEL SUR… -->
 
 # … la proposition de loi visant à CLARIFIER LES OBLIGATIONS DE RÉNOVATION ÉNERGÉTIQUE DES LOGEMENTS ET SÉCURISER
 

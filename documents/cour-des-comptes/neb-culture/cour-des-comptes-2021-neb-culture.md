@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission Culture
 
@@ -92,7 +91,6 @@ culturelle
 Source : Chorus – retraitement Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CULTURE 3 -->
 
 # Synthèse
 
@@ -111,7 +109,6 @@ Des crédits d’urgence ont été transférés par décrets ou ouverts par deux
 [^1]: 1 Par rapport à 2020, la LFI 2021 de la mission Culture a augmenté de 110,58 M€ en AE et 109,9 M€ en CP en raison du rattachement au programme 361 Transmission des savoirs et démocratisation culturelle des actions de l’ancien programme 186 Recherche culturelle et Culture scientifique qui ne relèvent plus de la mission interministérielle MIRES Recherche et Enseignement Supérieur depuis le 1er janvier 2021.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 La mise en œuvre des crédits d’urgence via le fonds de solidarité conjuguée à des contributions du programme PIA3 et PIA 4, du Plan de relance délégué au ministère pour son volet culturel, amènent au constat d’une fragmentation budgétaire beaucoup plus marquée que dans les années précédentes. Le versement en une seule fois de 160 M€ depuis le PIA 3 pour le schéma directeur de restauration et d’aménagement du Grand Palais relève à cet égard d’un contournement de la norme budgétaire.
 
@@ -128,7 +125,6 @@ Indépendamment de la croissance des crédits, on remarque que la programmation 
 [^2]: 2 L’École Nationale d’Architecture de Versailles est financée à la fois dans le cadre de l’action 5 du P 363 (Petite écurie du Roi) et de l’action 1 du P 362 - rénovation énergétique des bâtiments publics (Grandes écuries financées à hauteur de 7,96 M€) et du P 361 (crédits ministériels).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CULTURE 5 -->
 
 De même, on remarque une sur-exécution très élevée du titre 7 (l’exécution des dotations en fonds propres est plus de trois fois supérieure au niveau des crédits votés) laissant penser que l’investissement conduit par les DRAC ou l’OPPIC est en perte de vitesse par rapport à celui des opérateurs, qui choisissent de plus en plus d’être leur propre maître d’ouvrage, dès lors qu’ils en ont la possibilité. Ce report sur le titre 7 aggrave par ailleurs les risques sur la maîtrise à long terme du programme de grands travaux par le ministère.
 
@@ -139,7 +135,6 @@ Si la prévision des crédits de personnel est globalement satisfaisante, il n�
 Depuis plusieurs années, la Cour attire l’attention du ministère de la culture sur le niveau particulièrement élevé du programme de grands travaux. Celui-ci a atteint des proportions inédites avec le plan de relance (plan cathédrales, monuments du Centre des Monuments Nationaux et MH n’appartenant pas à l’État en régions, Cité internationale de la Langue Française de Villers-Cotterêts), et l’avancement de plusieurs grands projets tels que la restauration du Grand-Palais, la rénovation de Centre National d’Art Contemporain Georges Pompidou, la poursuite des schémas directeurs de Versailles, de Fontainebleau, l’extension du site des Archives Nationales de Pierrefitte etc. Ce niveau de commande publique est problématique dans la mesure où la mission voit son niveau de restes à payer progresser continûment depuis plusieurs années jusqu’à dépasser le milliard d’euros. La question des disponibilités budgétaires de crédits de paiement va se poser nécessairement quand les grands projets arriveront à maturité en 2022, 24 ou 2026 dans un calendrier de livraison de chantiers très resserré et jugé impératif pour plusieurs d’entre eux (Villers-Cotterêts, Grand Palais, Beaubourg) en raison d’échéances extérieures à la mission.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Si le projet de Notre-Dame ne pèse pas en termes de besoins de crédits de paiement futurs en raison du niveau élevé de la souscription dont les engagements ont été sécurisées dans leur quasi-intégralité, il contribue cependant tout comme l’impulsion donnée à la conservation du patrimoine depuis cinq ans, à influer sur la disponibilité des matières premières, celle des équipes architecturales et des corps d’état spécialisés dans la conservation-restauration et a fortiori sur le niveau des prix. Le contexte conjoncturel reste par ailleurs marqué par de nombreux chantiers publics à l’approche des Jeux Olympiques.
 
@@ -156,7 +151,6 @@ Le Pass Culture crée un effet paramétrique de grande ampleur qui ne sera pas d
 La dépense fiscale enfin a été faiblement mobilisée sans aucun changement notable, sinon la création annoncée en PLF et entérinée par la LFI 2021 d’un nouveau crédit d’impôt en faveur des représentations théâtrales, 2021 correspondant à la première année du fait générateur. On note que le travail d’analyse des effets sectoriels de la dépense fiscale et de son articulation à la dépense budgétaire n’est pas mené de façon interministérielle, ce qui n’entraîne au final que très peu d’évolutions.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CULTURE 7 -->
 
 # Recommandations
 
@@ -169,7 +163,6 @@ La dépense fiscale enfin a été faiblement mobilisée sans aucun changement no
 \4. Élaborer et mettre en œuvre des outils d’analyse et de documentation des effets des dépenses fiscales et de leur lien avec les objectifs des politiques culturelles, par un travail interministériel en continu. (Ministère de l’Économie et des Finances et ministère de la Culture), (Recommandation maintenue).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -198,7 +191,6 @@ La dépense fiscale enfin a été faiblement mobilisée sans aucun changement no
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CULTURE 9 -->
 
 # Introduction
 
@@ -217,7 +209,6 @@ Elle comprenait les quatre programmes suivants :
 [^3]: 3 Cette proportion était de 81 % en 2020. En LFI 2021 les crédits budgétaires (en CP) destinés au ministère de la culture et de la Communication s’élèvent à 3,8 Md€ (dont 3,2 Mds pour la Mission Culture et 604 M€ pour la mission Médias, livres et industries culturelles). En 2015 la mission Culture ne représentait que 76% des crédits destinés au ministère.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 23,5 % des CP de la mission. Ce programme assure la mutualisation des fonctions « supports » du ministère (logistique, systèmes d’information, ressources humaines). Depuis 2011, il regroupe l’ensemble des crédits de personnel du ministère, sur titre 2 de la mission Culture soit 665,2 M€.
 
@@ -232,7 +223,6 @@ Fin 2021, la mission Culture comptait 72 opérateurs6, qui ont dépensé 1 625 M
 [^4]: 4 Chiffrages RAP 2019, RAP 2020 et PLF Évaluation des Voies et moyens tome 2 - liste des dépenses fiscales PLF 2022. 5 Quatre dispositifs de TVA à taux réduits existants ont été rattachés à la mission Culture à partir du PLF 2020. 6 PAP 2022 et PAP 2021.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CULTURE 11 -->
 
 # Chapitre I
 
@@ -283,7 +273,6 @@ Abondement du Pass Culture
 À cette croissance exceptionnelle viennent se conjuguer (hors budget de la mission) les effets du plan de relance qui s’exerce sur les mêmes secteurs, à hauteur de crédits votés de 943 M€ en AE=CP pour les années 2021-2022, et dont l’exécution s’élève à 717 M€ en AE et 535,1 M€ en CP en 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## I - La programmation initiale
 
@@ -334,7 +323,6 @@ La préparation du PLF 2021, conduite sur l’ensemble du périmètre ministéri
 La lettre-plafond adressée à la ministre de la culture et de la communication par le premier ministre le 31 juillet 2020 fixait les grandes priorités de la mission :
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CULTURE 13 -->
 
 -Un plafond de crédits de paiement fixé à 3211,4 M€ en 2021 au lieu de 3 071 M€ en 2020, soit une progression de près de 4,6%.
 
@@ -357,7 +345,6 @@ Le PLF 2021 tient compte de la réorganisation du ministère, c’est-à-dire de
 [^7]: 7 Ce programme donne une suite au premier Plan Artistes-auteurs présenté en février 2020, à la suite du rapport de Bruno Racine portant sur « l’auteur et l’acte de création ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### 3 - Les amendements parlementaires votés lors de l’examen du PLF 2020.
 
@@ -380,7 +367,6 @@ Ce programme est né de la réorganisation ministérielle qui a créé la Délé
 [^8]: 8 Cette minoration est répartie de la façon suivante : - 3,3 M€ sur le P 175 Patrimoines, - 1,6 M€ sur le P 131 Création, - 2,2 M€ sur le P 361 Transmission des savoirs et démocratisation de la culture et - 0,9 M€ sur le P 224 Soutien aux politiques du ministère de la culture (en AE=CP).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CULTURE 15 -->
 
 Le secrétariat général est recentré sur ses missions d’appui aux politiques du ministère, tandis que la nouvelle délégation a vocation à porter toutes les actions ayant trait à l’éducation artistique et culturelle, y compris scientifique, sur tous les territoires.
 
@@ -399,7 +385,6 @@ Les autres transferts intervenus en gestion entrants et sortants vis-à-vis de p
 [^9]: 9 Le programme 186 finançait principalement la Cité des Sciences et le Palais de la Découverte regroupé sous la dénomination d’Universcience. 10 MIRES : Mission Interministérielle Recherche et Enseignement Supérieur.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 2 - Les transferts liés à la crise sanitaire (voir infra § 1213)
 
@@ -420,7 +405,6 @@ Il a pris acte de l’information communiquée par le directeur général de la 
 [^11]: 11 Les taux différenciés ont été précisés par la circulaire DF-1BE-20-3927 du 10 novembre 2020.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CULTURE 17 -->
 
 Il s’est félicité qu’à la faveur de la création du programme 224 soutien aux politiques du ministère de la culture, les montants alloués aux crédits de fonctionnement du ministère aient été revalorisés de 12 M€ afin d’être davantage conformes à leur niveau d’exécution des années antérieures.
 
@@ -439,7 +423,6 @@ Le plafond prévisionnel en gestion (9566 ETPT) tenait compte des mises à dispo
 Toutefois le contrôleur notait que la prévision d’exécution largement inférieure au plafond (9 370 ETPT prévus par le ministère, 9378 ETPE relevés par une restitution des rémunérations de janvier 2021) ne comptabilisait pas la prévision de contrats infra-annuels, dits « hors schéma d’emplois », correspondant à certains contrats temporaires et aux apprentis.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les flux correspondant à ces emplois impactent pourtant le niveau de consommation annuelle d’ETPT.
 
@@ -460,7 +443,6 @@ Comme en 2020 le CBCM s’interrogeait sur la possibilité de pouvoir disposer d
 S’agissant du programme 131 Création, l’avis du CBCM était favorable avec réserve en raison du positionnement de la réserve de précaution sur des aides « contraintes » aux structures conventionnées et labellisées, contrairement à ce qui avait été annoncé par le DGCA lors de l’établissement du DRICE. Le CBCM faisait part de sa préoccupation sur la progression très rapide des dépenses sociales, ce qui est avéré exact en cours d’exercice (FONPEPS, Caisses de retraite de l’Opéra national de Paris et de la Comédie Française).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CULTURE 19 -->
 
 Le suivi des opérations d’investissement du programme Création méritait également d’être renforcé, dans la mesure où des cofinancements nouveaux sont apparus, le CBCM prenant pour exemple le soutien apporté par le plan de relance (P 362 Écologie) au théâtre de Chaillot au titre de la rénovation énergétique, hors le cadre de la délégation de gestion accordée au ministère de la culture pour le P 363 Compétitivité.
 
@@ -473,7 +455,6 @@ L’avis sur le programme 361 Transmission des savoirs et démocratisation cultu
 De même, 27 M€ de crédits nouveaux ont été ouverts en LFR2 afin d’assumer la généralisation du Pass Culture à tout le territoire ; les arbitrages étaient en cours au moment de la rédaction de l’avis. Le CBCM pointait également un financement de l’été culturel non stabilisé.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ## II - La gestion des crédits et sa régularité
 
@@ -488,7 +469,6 @@ Source : Chorus – retraitement Cour des comptes
 Les reports de crédits de 2020 sur 2021 sont élevés pour la troisième année consécutive et s’établissent à 142,1 M€ en AE et 71,4 M€ en CP (contre respectivement 139,9 M€ en AE et 85 M€ en CP l’année précédente). Ces reports concernent pour l’essentiel le programme
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CULTURE 21 -->
 
 Patrimoines 175 (112,6 M€ en AE et 46,4 M€ en CP) en particulier le report de :
 
@@ -505,7 +485,6 @@ Les attributions de produits sont d’un niveau modeste et s’élèvent à 2,18
 [^12]: 12 Arrêté du 21 janvier 2021
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 3 - Les mesures de soutien face à la crise sanitaire par voie législative ou réglementaire
 
@@ -548,7 +527,6 @@ Les mesures d’urgence ont emprunté le canal des LFR de juillet et décembre e
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CULTURE 23 -->
 
 Le ministère convient que la réflexion a varié sur les modalités des soutiens d’urgence à apporter au monde de la culture au cours de l’année. Le choix du bon vecteur a été long à déterminer entre les LFR, les décrets de transfert depuis le fonds de solidarité et le PLF de 2022.
 
@@ -563,7 +541,6 @@ La LFR 2 du 1er décembre fait également apparaitre des crédits supplémentair
 Conformément à la circulaire du 10 novembre 2020 le taux de mise en réserve des crédits hors T2 a été fixé à 4 % en 2021. Cette mesure a eu pour conséquences, selon le ministère de contraindre fortement la gestion des programmes de la mission Culture dans un contexte de crise. La même circulaire prévoyait un taux de gel pondéré pour les opérateurs prenant en compte les dépenses de personnel supportées par les organismes (0,5 % pour la part de la SCSP assimilée à la couverture des dépenses de personnel, 4 % pour le reste de la subvention). Ce calcul a également été respecté par Universcience nouvellement rattaché au Programme 361.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t200 pages=24 -->
 - **Titre** : Tableau n° 2 :  Évolution de la réserve de précaution au cours de l’année (en M€)
@@ -588,7 +565,6 @@ Dans le cadre des arbitrages de fin de gestion, les crédits du Programme 361 Tr
 En 2021, la réserve de précaution HT2 du Programme 224 Soutien aux politiques du ministère de la culture a fait l’objet d’une annulation intégrale en LFR de juillet et de fin d’année pour un montant de 3 280 091 € en AE et 3 129 924 € en CP. S’agissant des crédits de titre 2 (dépenses de personnel), 1 795 746 € en AE et en CP ont été annulés portant sur le montant de la réserve HCAS. En revanche, la réserve portant sur le CAS a été dégelée à hauteur de 930 321 € de même que 600 000 € de reliquat de la réserve HCAS, pour un montant total de 1 530 321 € en AE = CP.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CULTURE 25 -->
 
 Ces derniers mouvements avaient été anticipés par le CBCM dans son visa sur le document prévisionnel de gestion des emplois et des crédits de personnel en mars 2021, au regard de la sous-budgétisation du CAS.
 
@@ -609,7 +585,6 @@ Selon le contrôleur, des marges de manœuvre ont été dégagées afin de finan
 -La SACD a bénéficié de 500 000€ complémentaires sur la dépense non réalisée d’un fonds expérimental devant soutenir les élèves et jeunes diplômés des écoles de la création artistique (P131).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les crédits prévus au PLF 2021 n’ont pas tous été consommés pendant la gestion et font l’objet de demandes de reports :
 
@@ -630,7 +605,6 @@ La Direction du budget estime de son côté que ce transfert « a pour seul obje
 [^13]: 13 15M€ en AE et de 10M€ en CP ont été arbitrés au titre des travaux supplémentaires qui règle le litige avec le cabinet d’architecture. L’écart avec la LFR a été financé par redéploiements des crédits des aides à l’emploi.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CULTURE 27 -->
 
 Participant d’un contournement de la norme pilotable de la dépense budgétaire ministérielle, ce mode de financement (comme celui de la Cité Internationale de la Langue Française à Villers-Cotterêts qui avait donné lieu à un transfert de 30 M€ en 2020) ne correspond pas aux objectifs du PIA3[1] ; il vient accroître la fragmentation du financement de la Mission Culture et il est dommageable pour la transparence budgétaire qu’il n’ait pas figuré explicitement dans le PAP 2021 Investissements d’avenir ni même été évoqué par le PAP de la Mission Culture.
 
@@ -649,7 +623,6 @@ Aucun avis défavorable sur des actes d’engagement de dépense n’a été ém
 [^1]: [1] Les trois objectifs du PIA 3 : 1 - Soutenir les progrès de l’enseignement supérieur et de la recherche, 2 – Valoriser la recherche, 3 – Moderniser les entreprises (jaune budgétaire PIA-PLF 2020).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le CBCM précise que « l’essentiel des observations formulées par à l’adresse des gestionnaires ministériels a porté sur des demandes de pièces justificatives complémentaires et sur des appréciations d’imputation budgétaire d’actes HT2 ou de niveau de rémunération d’actes de personnel, dans le but de faire corriger les insuffisances ou anomalies constatées avant leur visa par le contrôle ». Le CBCM a parfois rencontré des difficultés à identifier l’exécution de certaines mesures d’urgence COVID quand celles-ci ont été ajoutées à des engagements de dispositifs pérennes.
 
@@ -668,7 +641,6 @@ Le CMR est chargé d’examiner, de valider et de veiller au suivi de la cartogr
 [^14]: 14 L’avancement du projet reste toujours conditionné à l’acquisition d’une parcelle par l’État auprès la mairie de Paris.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CULTURE 29 -->
 
 Le CMR du 16 novembre 2021 a permis de valider la cartographie des risques métier et financier de niveau stratégique ainsi que la feuille de route en matière de contrôle interne pour l’administration centrale, les services déconcentrés et les organismes sous tutelle du ministère.
 
@@ -685,7 +657,6 @@ Depuis janvier 2021 le périmètre de la mission Culture s’est agrandi en rais
 [^15]: 15 Présidé par le secrétaire général en sa qualité de responsable de la fonction financière ministérielle, le COPROG réunit les délégué et directeurs généraux et le centre national du cinéma et de l’image animée. Il constituait jusqu’alors l’instance de pilotage stratégique du dispositif ministériel du contrôle financier, en se prononçant une fois par an sur la stratégie ministérielle de contrôle interne (validation à cet effet de la cartographie stratégique des risques ministériels et le plan d’action associé).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Du fait des mesures budgétaires de soutien prises en cours d’année pour remédier aux effets de la crise sanitaire, l’exécution 2021, tant en AE et en CP, a excédé encore plus nettement qu’en 2020 les crédits ouverts en début d’année, et ce, nonobstant la mise en œuvre, par ailleurs, du plan de relance. En 2021, les crédits exécutés sont supérieurs de 19,8 % aux crédits votés en LFI (en CP).
 
@@ -731,7 +702,6 @@ LFI Exécution
 Source : RAP 2020 et Chorus
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CULTURE 31 -->
 
 Les dépenses exécutées de la mission Culture ont progressé de 32,9 % en AE et de 34,6 % en CP depuis 2017. Si la plus grande part de cette évolution est imputable à l’intervention, en cours d’exercice, des mesures de soutien liées à la crise sanitaire, il n’en reste pas moins que la tendance de ces dernières années était à l’augmentation du budget de la mission après les années de diminution du début de la décennie 2010.
 
@@ -752,7 +722,6 @@ La très forte hausse des crédits exécutés tient bien entendu à celle des cr
 Ces soldes croissants entre crédits disponibles et crédits votés depuis 2018 constituent un renversement de tendance par rapport aux années 2016 et 2017 où les taux de gel élevés (8 %) avaient pesé sur les crédits disponibles.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t188 pages=32 -->
 - **Titre** : Tableau n° 3 :  Crédits votés en LFI et crédits disponibles (en M€)
@@ -788,7 +757,6 @@ Source : restitution Chorus INF/BUD 45 « suivi des rétablissements de crédits
 [^16]: 16 Les rétablissements de crédits ne donnent lieu à aucun acte réglementaire ou disposition législative, mais annulant une dépense, ils ont pour conséquence d’augmenter non pas le montant des crédits disponibles mais le solde restant disponible de chaque programme.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CULTURE 33 -->
 
 En 2020, les rétablissements de crédits étaient sensiblement plus élevés (23,1 M€). Les montants de plus de 500 000 € portent en 2021 sur :
 
@@ -822,7 +790,6 @@ Ces taux d’exécution sont observés dans un contexte de crise sanitaire qui a
 [^17]: 17 Réponse au questionnaire de la Cour.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### B - Les composantes de la dépense : analyse par titre
 
@@ -870,7 +837,6 @@ Chorus-Cour des comptes
 Deux titres représentent une part prépondérante des crédits consommés, les dépenses de fonctionnement (dont les subventions pour charge de service public des 72 opérateurs du ministère) et les dépenses d’intervention. En 2020, les dépenses de fonctionnement représentaient
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CULTURE 35 -->
 
 34 % de dépenses exécutées. Le poids des opérateurs s’étant encore accentué, cette part est passée à 36 % des dépenses exécutées.
 
@@ -907,7 +873,6 @@ Les dépenses de personnel (titre 2) ne représentent plus que 17 % des CP de la
 Aucun transfert n’a été réalisé en 2021, mais au 1er janvier 2022, 16 ETPT pour le Centre national du Livre et 20 ETPT pour l’INP sont transférés sur le budget propre de ces établissements. Le ministère précise que « le chantier de transfert des emplois, qui a vocation à se poursuivre au PLF 2023, fait l’objet de travaux préparatoires afin d’identifier les prochains établissements remplissant les conditions pour bénéficier de la délégation de pouvoir ». Le ministère dresse un bilan positif des transferts intervenus sans tension sociale, la délégation de gestion permettant d’améliorer la politique de recrutement et la gestion quotidienne des emplois des établissements.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Plafond d’emplois autorisés et exécutés
 
@@ -949,7 +914,6 @@ Le plafond d’emplois ministériels autorisé par la LFI était de 9 578 ETPT, 
 Toutefois le plafond exécuté présente une situation comparable à celle des trois années précédentes de sous-exécution de l’objectif législatif, l’écart étant de - 202 ETPT. La sous-exécution en ETPT est la conséquence comme en 2020 de la sur-exécution du schéma d’emplois, correspondant à un contingentement des entrées en début d’année et à des sorties plus précoces.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CULTURE 37 -->
 
 ###### Graphique n° 10 : Plafond d’emplois opérateurs - prévision et exécution en ETPT
 
@@ -998,7 +962,6 @@ Depuis plusieurs années, la Cour rappelle qu’il est indispensable que le mini
 Le secrétariat général avait admis l’an passé qu’une marge de progression existait dans la coordination entre les services du CBCM, les services comptables des opérateurs et ses propres services ; cette « marge » n’a cependant pas été exploitée pour mettre en place un suivi actualisé en cours d’exercice de l’exécution du plafond d’emplois des opérateurs.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Le suivi de la transmission par les opérateurs des documents prévisionnels de gestion des emplois et des crédits de personnel (DPGECP) a été identifié, au sein de la cartographie des risques du ministère, comme une action corrective à mettre en œuvre dès 2022. Le secrétariat général indique avoir relancé les travaux d’élaboration d’un SI relatif aux opérateurs dans lequel le suivi des autorisations d’emplois et de la gestion des emplois et des crédits de personnel serait identifié comme prioritaire.
 
@@ -1024,7 +987,6 @@ Le ministère connaît des difficultés pour recruter sur les filières de surve
 Le ministère précise cependant qu’« à l’exception des enseignants contractuels qui font partie de la filière technique et d’enseignement, tous les contractuels du ministère de la Culture sont comptabilisés sur la filière administrative, selon le mode de répartition des effectifs par filière LOLF, imposé par les documents budgétaires ». La sous-exécution du schéma d’emplois résulte ainsi des retards pris dans les embauches de titulaires par concours ou par mutation depuis d’autres ministères.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION CULTURE 39 -->
 
 Ce choix de présentation par filières du schéma d’emplois est ancien et remonte à une option donnée par la LOLF à partir de 2006 de présenter ces flux soit par catégories (A, B, C) soit par filière.
 
@@ -1053,7 +1015,6 @@ Au vu de ces constats, nonobstant les efforts déjà accomplis, il paraît indis
 -d’améliorer le pilotage du plafond d’emplois ministériels par une prévision d’exécution en début d’année incluant les emplois temporaires dits « hors schéma d’emplois » et un suivi infra-annuel de ces flux.18
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 -de perfectionner la lisibilité « métiers » du schéma d’emplois ministériels
 
@@ -1080,7 +1041,6 @@ Cette année, la prévision du T2 (CAS + hors-CAS) a été sous-exécutée en ra
 [^18]: 18 Le ministère, dans sa réponse, précise qu’il poursuit ses travaux d’amélioration du pilotage des emplois ministériels et qu’il a été en capacité en 2021 de produire en cours d’année une prévision de consommation des emplois tenant compte des flux hors schéma d’emplois.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION CULTURE 41 -->
 
 ###### Graphique n° 11 : Facteurs d'évolution de la masse salariale hors CAS Pensions de 2020 à 2021 (CP, M€)
 
@@ -1091,7 +1051,6 @@ L’incidence de l’exécution du « schéma d’emplois » se conjugue aussi �
 Les mesures catégorielles ont été exécutées en revanche comme leur prévision à hauteur de + 9 M€ correspondant à 1,9 % des crédits exécutés du T2 hors CAS Pensions. Ce montant respecte l’enveloppe prévu par la lettre-plafond de juillet 2020. Pour l’essentiel, ces mesures ont concerné un plan de rattrapage indemnitaire RIFSEEP à hauteur de + 8 M€ pour toutes catégories d’emplois (A, B, C). Les mesures statutaires sont restées très limitées, représentant 0,9 M€, l’augmentation des ratio promus/promouvables des catégories A, B, C entraînant par exemple un coût de 0,1 M€ et les revalorisations exceptionnelles des parts variables une dépense supplémentaire de 0,375 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 L’effet d’extension en année pleine des mesures statutaires et indemnitaires concourt cependant à une augmentation pérenne de la masse salariale de 3,4 M€ dont il devra être tenu compte pour 2022 et les années suivantes.
 
@@ -1124,7 +1083,6 @@ Bien que les crédits de fonctionnement (catégorie 31) aient été revalorisés
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION CULTURE 43 -->
 
 La catégorie 31 comprend également beaucoup de dépenses « métier » qui ne relèvent pas des moyens généraux du ministère (dépenses d’entretien sur les monuments historiques de l’État, soutien aux archives nationales, dépenses de fonctionnement des services à compétences nationales…). Il faut regretter que le budget 2021 à l’échelle de la mission ait laissé perdurer la nécessité de redéploiements internes pour assurer le financement de l’ensemble des dépenses de fonctionnement.
 
@@ -1139,7 +1097,6 @@ La hausse en 2021 prévue au PLF (à hauteur de 12 M€) s’explique principale
 La moindre activité a également engendré des économies notamment sur les frais de formation. La direction interministérielle à la transformation publique (DITP) accompagne le ministère dans la transformation des méthodes de travail : la « démarche usager » en lien avec la dématérialisation va engendrer des redéploiements en DRAC notamment. Le ministère est aussi engagé dans la recherche d’économies à travers son adhésion au Plan Achat de l’État. Enfin le ministère voit son budget de fonctionnement 2022 revu à la baisse d’1 M€ par amendement afin de contribuer à un plan global d’économies.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### 4 - Les dépenses d’intervention (titre 6)
 
@@ -1176,7 +1133,6 @@ La présentation retenue par le ministère ne classe pas le Pass Culture parmi l
 On note également une progression élevée en 2021 des dépenses discrétionnaires, en raison de la crise sanitaire : ce sont des crédits d’intervention qui ont permis de verser des aides en direction des structures subventionnées (labels et réseaux) votés en LFR par exemple, ou encore d’attribuer des soutiens exceptionnels au théâtre privé.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION CULTURE 45 -->
 
 Une analyse plus précise de la progression observée est proposée en partie 2. Selon le ministère « ces dépenses jouent également un rôle économique déterminant, en soutenant des acteurs diversifiés au sein de secteurs à la structure économique particulière caractérisés par de faibles économies d’échelle, des coûts fixes prépondérants relevant d’une économie dite « prototypique », mais qui sont pour autant facteurs de croissance et d’emploi. C’est pour l’ensemble de ces raisons qu’il n’a pas été envisagé de réaliser des économies sur ces dépenses 19».
 
@@ -1189,7 +1145,6 @@ L’investissement ministériel (sur titre 5), notamment celui des DRAC, pâtit 
 [^19]: 19 Réponse au questionnaire de la Cour.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t200 pages=46 -->
 - **Titre** : Tableau n° 12 :  Une sous-exécution élevée de l’investissement ministériel (en M€)
@@ -1222,7 +1177,6 @@ La Cour ne peut que regretter l’importance du décalage constaté, entre la pr
 Se prévalant du caractère réglementaire et conforme au principe de fongibilité, le ministère n’apporte pas de réponse satisfaisante à ces différences très sensibles entre la programmation et l’exécution des titres 5 et 7. La Cour a relevé en effet des opérations de fongibilité entre titres intervenant dès les étapes du DRICE et de la programmation et qui se sont poursuivies au cours de l’exercice : elles peuvent traduire tant la difficulté pour les DRAC à conduire de multiples opérations de maîtrise d’ouvrage, que l’insistance des opérateurs à conduire eux-mêmes les opérations initialement programmées sous la maîtrise d’ouvrage du ministère. La sur-exécution particulièrement élevée du titre 7 en 2021 peut être expliquée par ailleurs par des versements en avance de phase de la trésorerie fléchée aux grands opérateurs, pour leur programme pluriannuel d’investissement.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION CULTURE 47 -->
 
 Non seulement le financement en avance de la réalisation effective des travaux et des besoins comporte un risque de gestion, mais l’utilisation du titre 7 pour conforter la trésorerie de fonctionnement des opérateurs nuit à la sincérité des opérations budgétaires.
 
@@ -1233,7 +1187,6 @@ Le tableau ci-dessous recense les opérations d’investissement des programmes 
 636 M€ de CP restent à verser sur des opérations engagées parfois depuis 2014, pour une participation globale du ministère de 1,1 Md€. La capacité à réaliser ce programme de grands travaux dans les six années à venir mérite d’être examinée quand, dans le même temps, le plan de relance (P 363) prévoit sur le seul périmètre de la mission Culture 461,7 M€ d’investissement pour les années 2021 à 2023, dont la maîtrise d’ouvrage a été confiée aux DRAC (Plan cathédrales), aux établissements culturels, notamment le CMN ou à l’OPPIC.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t188 pages=48 -->
 - **Titre** : Tableau n° 14 : Programmation des grands travaux (>20 M€ HT)
@@ -1280,7 +1233,6 @@ On relève un certain nombre de retards dans les calendriers prévus : chantier 
 De plus, les consultations actuelles de marché se soldent par des propositions qui ne tiennent pas dans les enveloppes prévues. C’est notamment le cas pour le Pôle de conservation et de création du Centre Pompidou de Massy, pour la Cité du Théâtre dans les anciens ateliers Berthier. Le niveau de la subvention annuelle afin de financer le schéma directeur du château de Versailles est également passé de 15 à 18 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION CULTURE 49 -->
 
 Des surcoûts supplémentaires sont à prévoir du fait du renchérissement du coût des matières premières, de leur disponibilité aléatoire et des délais très courts imposés à plusieurs chantiers (dans un contexte de forte demande de travaux publics en Ile-de-France lié aux Jeux Olympiques de 2024)
 
@@ -1299,7 +1251,6 @@ L’exécution 2021 fait apparaître un niveau faible des intérêts moratoires 
 En fin de gestion 2021, 8,5 M€ en AE = CP ont été versés au Centre national des œuvres universitaires et scolaires (CNOUS) depuis le programme 361 Transmission des savoirs et démocratisation de la culture pour les bourses sur critère sociaux. Ce montant correspond au versement des trois premiers mois du premier trimestre par anticipation, conformément à la convention de mandat de gestion liant le CNOUS au ministère de la Culture. L’année précédente c’était 6,25 M€ qui avaient été versés par avance afin de couvrir les versements des deux premiers mois de 2020. Aucune autre dépense 2021 n’a été anticipée et financée en 2020 sur les autres programmes.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### 2 - Les charges à payer (CAP)
 
@@ -1329,7 +1280,6 @@ Fin 2021, les restes à payer (RAP)20qui correspondent au solde des engagements 
 [^20]: 20 « Les restes à payer correspondent à la différence entre, d’une part, les engagements juridiques réalisés et matérialisés par une consommation d’autorisations d’engagement et, d’autre part, les paiements opérés qui se sont traduits par une consommation de crédits de paiement » (circulaire Direction du Budget pour la préparation du PLF 2021)
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION CULTURE 51 -->
 
 <!-- tableau id=p051-t200 pages=51 -->
 - **Titre** : Tableau n° 16 :  Évolution des restes à payer depuis 2015 (CP, en M€)
@@ -1355,7 +1305,6 @@ Le ministère a indiqué avoir produit un document soumis pour avis à la Direct
 En réponse à la Cour, la Direction du budget précise de son côté qu’elle « a souhaité mettre en place avec le ministère de la Culture un « comité financier des investissements immobiliers ». Les échanges sont initiés avec le secrétariat général du ministère pour aboutir à la signature d’un protocole visant à instituer ce comité. Ce comité aura pour objectif d’assurer une meilleure visibilité sur le suivi de l’exécution et la trajectoire pluriannuelle des investissements immobiliers, en couvrant à la fois les projets exécutés en administration centrale, en service déconcentrés ou mis en œuvre par l’OPPIC ou les opérateurs. En articulation avec la procédure budgétaire, il visera aussi à améliorer la programmation, tout particulièrement sur l’enjeu du suivi des autorisations d’engagement ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La complexité de gestion des tranches fonctionnelles est d’autant plus grande qu’interviennent désormais des participations élevées du P 362 Écologie - un programme du Plan de relance qui n’est pas délégué au ministère de la Culture - et surtout du programme P 363 Compétitivité également afférent au Plan de relance, pour les travaux d’établissements culturels de premier plan. Le P 362 va financer par exemple les travaux du Palais de la Porte Dorée, de l’École nationale supérieure d’architecture de Versailles, du Palais de Chaillot tandis que le P 363 finance des travaux du Domaine de Chambord, de l’Établissement Public de Versailles le CNAC-Georges Pompidou etc.
 
@@ -1374,7 +1323,6 @@ L’arrêté de report sur les AENE (autorisations d’engagement affectées mai
 - 18 000 € en AE=CP au titre des reports sur fonds de concours ;
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION CULTURE 53 -->
 
 - 5 014 989 € en AE et 9 094 989 € en CP au titre des reports de droit commun.
 
@@ -1407,7 +1355,6 @@ L’arrêté de report sur les AENE (autorisations d’engagement affectées mai
 Compte tenu de l’importance des mesures de soutien que la crise sanitaire a conduit à prendre, auxquelles il faut ajouter le transfert de
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 160 M€ de crédits au titre du PIA 3 en 2021, il est devenu très difficile de se référer à la loi de programmation des finances publiques pour apprécier l’exécution de la mission en 2021.
 
@@ -1438,7 +1385,6 @@ On doit par ailleurs noter que l’exécution des crédits de personnels est inf
 À quoi s’ajoute à ce stade la généralisation du Pass Culture qui crée un effet de périmètre de l’ordre de 200 M€ par an.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION CULTURE 55 -->
 
 ##### 2 - Une trajectoire pluriannuelle fortement marquée par les effets de la crise sanitaire.
 
@@ -1459,7 +1405,6 @@ Aucun changement de périmètre sur aucun programme n’est intervenu dans le ca
 Des modifications d’intitulés apparaissent pour le programme 175 : l’action 02 Architecture et espaces protégés a été renommée en Architecture et sites patrimoniaux, une dénomination qui précise l’action ministérielle sur les périmètres délimités des abords, les sites patrimoniaux remarquables et les sites protégés au titre du paysage et l’action 04 Patrimoine archivistique et célébrations nationales a été renommée Patrimoine archivistique.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ## V - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -1476,7 +1421,6 @@ L’estimation n’a pas été perfectionnée à la faveur du PLF 2022.
 [^21]: 21 Rapport sur l’impact environnemental du budget de l’État, PLF 2021 22 Dépense fiscale n°110 249 « Nouveau Malraux » de réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR) ou les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU).
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION CULTURE 57 -->
 
 # Chapitre II
 
@@ -1489,7 +1433,6 @@ L’exécution en différentes phases des crédits d’urgence en parallèle du 
 #### A - Des organismes payeurs très sollicités au risque de la confusion
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t200 pages=58 -->
 - **Titre** : Tableau n° 18 :  Recours aux organismes payeurs pour les dispositifs de guichet (P 175, P 131 et P 361 et plan de relance 2021)
@@ -1522,7 +1465,6 @@ L’ASTP a mis en œuvre grâce au soutien du ministère plusieurs fonds assorti
 L’ASTP ayant dû surseoir « au financement des crédits relance », le ministère confirme qu’il « a fait le choix de verser dans les meilleurs délais les crédits dus à ces structures sans préjuger de leur calendrier de décaissement. L’essentiel étant pour des raisons de lisibilité et de fluidité de la gestion, de permettre à ces établissements de consommer ces crédits dans les meilleures conditions. Les 10 M€ sont en attente du lancement des opérations du plan de relance qui doit intervenir dans les prochaines semaines ». Tant que les mesures ne sont pas activement initiées et mises en œuvre par les maitres d’œuvre choisis par le ministère, considérer que des crédits leurs sont dus reste hasardeux.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION CULTURE 59 -->
 
 La Cour constate que cette procédure de versement anticipé de fonds destinés à couvrir le financement de mesures non encore arrêtées contrevient au principe de sincérité de l’exécution budgétaire.
 
@@ -1545,7 +1487,6 @@ L’année 2021 a été d’une gestion particulièrement complexe dans le champ
 Le ministère a souhaité abonder le fonds d’urgence et de solidarité pour soutenir les artistes et les techniciens du spectacle vivant exclus du dispositif de l’année blanche pour les intermittents (FUSSAT géré par le groupe Audiens) : 10 M€ ont été ouverts sous la forme de crédits d’urgence par décret de transfert en juin 2021(cf. infra), maigrement consommés malgré l’urgence puisqu’il restait un reliquat de 8,4 M€ non consommé en fin d’exercice (qui sera utilisé finalement pour financer des travaux à la Philharmonie de Paris).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 En parallèle la mesure du plan de relance action 5 « soutien des artistes fragilisés par la crise et non pris en compte dans les dispositifs transversaux » est venue abonder également le FUSSAT et a été légèrement sur-exécutée (13,6 M€ sur 13 € dont 7 M€ totalement utilisés pour les intermittents non couverts par le dispositif de l’année blanche).
 
@@ -1560,7 +1501,6 @@ Au regard d’une exécution très contrastée selon les types de mesures, le so
 [^23]: 23 Décret n° 2021-1057 du 06/08/2021 et décret n° 2021-1066 du 09/08/2021
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION CULTURE 61 -->
 
 ##### 2 - La rénovation des écoles nationales supérieures d’art et d’architecture et du spectacle vivant est financée davantage par le plan de relance que par les crédits ordinaires.
 
@@ -1573,7 +1513,6 @@ Le plan de relance a suscité une impulsion salutaire en faveur des écoles nati
 Qu’il s’agisse d’aides à l’emploi, aux structures et aux équipes artistiques ou de soutien à l’investissement l’année 2021 reste marquée par une primauté accordée au plan de relance, ce qui a permis de moduler l’exécution des crédits ordinaires et des crédits d’urgence sans que la nécessité en soit avérée.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ## II - Le modèle économique des grands opérateurs à l’épreuve de la durée de la crise sanitaire
 
@@ -1590,7 +1529,6 @@ Cela amenait à un renflouement situé entre 50 et 120 M€ pour les opérateurs
 Pour les opérateurs relevant du programme 131 Créations comme pour Universcience, les crédits supplémentaires qui ont été ouverts sont proches de la prévision de la direction du budget soit 41,9 M€ pour les grands opérateurs du spectacle vivant et 23 M€ pour Universcience au titre du programme 361 Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION CULTURE 63 -->
 
 ###### Tableau n° 19 : Soutiens exceptionnels aux opérateurs (2020/2022)
 
@@ -1635,7 +1573,6 @@ Pour les opérateurs relevant du programme 131 Créations comme pour Universcien
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 #### B - Les risques que fait peser la situation des opérateurs sur la programmation future des crédits qui leur seront alloués.
 
@@ -1650,7 +1587,6 @@ La question du modèle économique est donc plus que jamais d’actualité pour 
 [^24]: 24 C’est le cas du chantier de Notre-Dame de Paris comme dont par ailleurs le financement ne soulève pas de difficultés au regard des engagements fermes des donateurs (831,7 M€ soit 98 % des financements promis sont contractualisés). 25 La maîtrise d’œuvre retirée à l’équipe d’architecture LAN a été financée sur aléas de gestion. Un projet beaucoup plus modeste de restauration du monument historique verra le jour dont la maîtrise d’œuvre a été confiée à l’ACMH François Chatillon, sous la maîtrise d’ouvrage directe de l’Établissement public
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION CULTURE 65 -->
 
 La crise a en effet conduit à des niveaux de soutien tout à fait exceptionnels qui ne peuvent être aisément pérennisés. Quatre opérateurs, le château de Versailles, Le Louvre, L’Opéra de Paris et le CMN (hors le projet de Villers-Cotterêts) ont totalisé par exemple un soutien entre 2020 et 2022 de 465,1 M€ au titre des crédits d’urgence et de relance, dont 385,1 M€ en fonctionnement. Il parait indispensable en conséquence que ces établissements s’engagent dans un réexamen de leurs plans d’affaires.
 
@@ -1667,7 +1603,6 @@ La réalisation d’une salle modulable a par ailleurs été reportée et le pro
 L’analyse de la performance dans le champ de la Mission Culture est rendue délicate tant le secteur a été affecté par la crise sanitaire. À telle enseigne que la direction du budget propose sur son site, de façon ironique, à la rubrique « l’indicateur de performance du mois », la courbe en chute libre de la fréquentation des institutions patrimoniales et architecturales26, qui constitue l’un des indicateurs suivis par le programme Patrimoines.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Tous les niveaux d’atteinte ont dû être réactualisés pour les quatre programmes de la mission, les valeurs cibles perdant de leur pertinence. Il est difficile dès lors de mener une analyse sur moyenne période qui mesure des évolutions fiables, dès lors que manquent des bases de référence.
 
@@ -1682,7 +1617,6 @@ Les niveaux d’atteinte des indicateurs du programme P 131 Créations sont enco
 [^26]: 26 https://www.budget.gouv.fr/
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION CULTURE 67 -->
 
 La commission des finances de l’Assemblée Nationale dans son rapport sur la mission au PLF 2022 regrette la faible ambition de la valeur cible associée au taux d’insertion professionnelle des diplômés en arts plastiques de l’enseignement supérieur (66% en 2023) alors que la réalisation était de 73 % en 2020. Il faut surtout retenir que seuls 55% de ces enquêtés détenaient un emploi dans le champ de leur diplôme. Mais là encore, il parait raisonnable de reconstituer des séries longues avant de se prononcer sur leurs chances d’insertion. Elles ont pu être particulièrement délicates à la rentrée 2020 et 2021, pour des jeunes artistes tant du spectacle vivant (qui n’ont pas pu se produire lors de festivals à l’issue de leur cycle d’études et faire valoir leurs talents) que des arts plastiques, du fait de l’absence de visibilité sur les mois qui allaient suivre. Les autres indicateurs du programme 361 ont également été fortement impactés par la pandémie qu’il s’agisse des ressources propres, de la fréquentation physique et du taux de satisfaction des visiteurs d’Universcience (Cité des Sciences et Palais de la Découverte) ou de la part des enfants ayant bénéficié d’une action d’éducation artistique et culturelle en temps scolaire, ou même de l’atteinte des territoires prioritaires en ce domaine. Quant au Pass Culture, l’année 2022 sera la première suivie au titre de l’indicateur choisi, correspondant à la part des jeunes s’étant inscrits afin d’en bénéficier.
 
@@ -1695,7 +1629,6 @@ Portée par une importante campagne de communication, la généralisation a entr
 [^27]: 27 Le Pass Culture compte 1 338 402 inscrits au 9 février 2022
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Les réservations se concentrent en volume autour du livre (81,6%), du cinéma (5,5%) et de la musique (4,6%) et en termes de montant dépensé autour du livre (52,8% dont 35 % de mangas), du cinéma (16,4%) et des instruments de musique ou de matériel de beaux-arts (13,3%). Près de 87 M€ ont été dépensés en 2021 à destination des acteurs culturels. Les réservations de spectacles et de musées ont été en retrait cependant.
 
@@ -1708,7 +1641,6 @@ Cette extension qui confère au dispositif une dimension d’éducation artistiq
 [^28]: 28 10 M€ ont fait l’objet d’un remboursement de l’avance consentie au dispositif de l’été culturel, le besoin net était donc de 17 M€ 29 Le total de 200 € par jeune de moins de 18 ans est obtenu par l’addition du volet individuel (80€) et de 4 participation annuelle à hauteur de 20€ et d’une participation annuelle à hauteur de 30€ par élève pour les projets de classe de la 4ème à la terminale.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION CULTURE 69 -->
 
 Culture en 2022 (pour une enveloppe globale de 199 M€ consacrée au Pass Culture) complété par un cofinancement de 45 M€ du ministère de l’Éducation Nationale, de la Jeunesse et des Sports.
 
@@ -1731,7 +1663,6 @@ Il paraitrait pourtant souhaitable, si une case particulière peut être introdu
 Le ministère précise que « l’objectif du législateur s’agissant des réductions d’impôt en faveur du mécénat est d’encourager les dons effectués au profit des organismes d’intérêt général, ce qui explique le rattachement de l’ensemble du dispositif à la Mission Sport, Jeunesse et Vie associative. Toutefois, les nouvelles obligations déclaratives qui ont été récemment introduites dans le régime fiscal du mécénat devraient permettre de disposer prochainement de nouvelles données, notamment dans le secteur culturel ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 À cet égard, dès lors que l’information sur les montants destinés au mécénat culturel existe depuis 2019 pour les dons d’entreprises supérieurs à 10 000€30, il est regrettable, pour la parfaite information du Parlement, que le ministère de la culture et le ministère des finances ne la mentionne pas dans le RAP de la mission culture et dans le tome 2 Voies et Moyens Dépenses fiscales du PLF.
 
@@ -1772,7 +1703,6 @@ En 2021, 23 dispositifs de dépenses fiscales relèvent à titre principal de la
 [^30]: 30 L’article 149 de la loi n° 2018-1317 du 28 décembre 2018 prévoit que les entreprises effectuant des dons d’un montant de plus de 10 000 € ouvrant droit à la réduction d’impôt doivent les déclarer à compter du 1er janvier 2019. L’article 19 de la loi 2021-1109 du 24 août 2021 prévoit également une nouvelle obligation qui s’impose aux organismes qui délivrent des reçus fiscaux de déclarer annuellement le montant cumulé des dons et versements ainsi que le nombre de reçus délivrés. Cette obligation s’applique aux documents délivrés pour des dons et des versements reçus, à compter du 1er janvier 2021. 31 Chiffrages PLF 2022 Évaluation des Voies et moyens tome 2 - dépenses fiscales.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION CULTURE 71 -->
 
 Les chiffrages demeurent imprécis et font l’objet d’évaluations révisées d’un document sur l’autre qui diffèrent entre le PAP de la mission et le tome 2 Voies et Moyens du PLF. En 2021 l’évaluation a été cependant revue à la baisse sous l’effet de la crise sanitaire. Le PLF 2021 estimait à 1 068 M€ le montant des dépenses fiscales, dans le PLF 2022 cette estimation a été ramenée à 886 M€ pour 2021.
 
@@ -1787,7 +1717,6 @@ Ainsi par exemple la dépense fiscale n°520105 conduisant à une exonération d
 [^32]: 32 Quatre dispositifs de TVA à taux réduits existants ont été rattachés à la mission Culture à partir du PAP 2020. La mesure 730330 autorise l’application d’un taux de 10 % aux foires, salons, jeux et manèges forains, visites de parcs à décor et, depuis la fusion en 2020 avec l’ancienne dépense fiscale 730229, aux parcs botaniques, musées, monuments, grottes, sites et expositions culturelles. La mesure 730231 autorise l’application d’un taux de 5,5 % aux théâtres, cirques, concerts, spectacles de variété, salles de cinéma et parcs zoologiques.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t200 pages=72 -->
 - **Titre** : Tableau n° 20 :  Hiérarchie des dépenses fiscales par montant (en M€)
@@ -1814,7 +1743,6 @@ Sont éligibles, les spectacles qui répondent aux critères suivants : présent
 Le coût de cette mesure a été évalué à titre conservatoire à environ 10 M€ de dépense fiscale.  L’année 2021 étant celle du début du fait générateur, les résultats seront mesurables à partir de 2022 et ce nouveau crédit d’impôt est borné aux dépenses engagées jusqu'au 31 décembre 2024.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION CULTURE 73 -->
 
 #### C - Les évolutions des dépenses fiscales entérinées par la loi de finances de 2022
 
@@ -1831,7 +1759,6 @@ Le secrétariat général estime que la création de la mission fiscalité au mi
 La faiblesse du travail interministériel tient cependant à la non-association du ministère de la Culture au chiffrage des dépenses fiscales dans les documents budgétaires, produit par les services de la DLF (bureau A) et de la DGFIP (bureau GF-3C) compte tenu des délais de bouclage des documents annexés au PLF.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 On peut regretter en particulier qu’aucun travail de révision des taxes de faibles montants n’ait été engagé de façon partenariale avant la tenue de la conférence fiscale au printemps 2021.
 
@@ -1854,7 +1781,6 @@ Fin 2021, la Mission Culture compte 72 opérateurs dont :
 -18 rattachés au programme 175 Patrimoine - 15 rattachés au programme 131 Créations
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION CULTURE 75 -->
 
 -38 rattachés au programme 361 Transmission des savoirs et démocratisation de la Culture (dont 20 écoles nationales supérieures d’architecture et 7 écoles nationales d’art) - 1 établissement rattaché au programme de Soutien aux politiques du ministère de la Culture : l’opérateur du patrimoine et des projets immobiliers de la Culture (OPPIC)
 
@@ -1873,7 +1799,6 @@ La progression de leurs crédits budgétaires exécutés est de + 61,08 % depuis
 [^33]: 33 La conservation et la restauration de la Cathédrale Notre-Dame de Paris, Premier bilan - Rapport public thématique publié en septembre 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p076-t201 pages=76 -->
 - **Titre** : Tableau n° 21 :  Évolution des moyens alloués aux Opérateurs de la mission Culture, à périmètre courant en 2021 (CP en M€)
@@ -1905,7 +1830,6 @@ La progression des crédits dédiés aux opérateurs, corrigée de ces évolutio
 L’Association pour le Soutien du Théâtre Privé (ASTP), bénéficie du produit d’une taxe sur les spectacles, dont le plafond 2021, comme pour les autres années, a été fixé à 8 M€. Cependant cette association n’est pas un opérateur de l’État.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION CULTURE 77 -->
 
 ## III - Les programmes d’investissements d’avenir
 
@@ -1920,7 +1844,6 @@ Le PIA 4 prévoit 400 M€ pour les industries culturelles et créatives. Les pr
 Les deux derniers items relèvent davantage de la mission Médias, Livres et Industries Culturelles mais un fonds a cependant été créé auprès de l’Institut pour le Financement du Cinéma et des Industries Culturelles (IFCIC) afin de soutenir sous forme de prêts ou de garantie de prêts, les entreprises et acteurs du secteur économique du patrimoine (entreprises MH, architectes, guides conférenciers, restaurateurs …) touchés par la crise sanitaire, ce qui soulève la question du contrôle de ces mesures. On observe aussi un recouvrement entre l’action de soutien à l’IFCIC inscrite dans le plan de relance (14 M€) et celle portée par le PIA 4. Interrogé sur ce point le secrétariat général du ministère distingue une mesure visant le renforcement financier (14 M€ du plan de relance) du financement d’innovations sur projets (25 M€ apportés par le PIA 4), un argumentaire qui ne convainc pas, dans la mesure où le réarmement financier est en principe destiné à de nouveaux concours.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Les 4 appels à projets et à manifestation d’intérêt portent encore plus sur le périmètre de la mission Culture. Ils participent à la fragmentation budgétaire et font perdre de la lisibilité à l’action de l’État.
 
@@ -1954,7 +1877,6 @@ Le soutien apporté au secteur culturel apparait dans le plan de relance au trav
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION CULTURE 79 -->
 
 Source : Ministère de la Culture, retraitement Cour des comptes
 
@@ -1965,7 +1887,6 @@ Dès 2021, le plan de relance prévoyait le versement de la totalité des AE et 
 Ce constat mérite cependant une modulation, le plan de relance a bien été consommé en AE en 2021, moins en CP en réalité (il en va ainsi de versements par avance sécurisés à des organismes payeurs ou à de grands établissements pour la conduite de leurs travaux). La direction du budget a insisté de façon inédite sur une exécution très rapide des crédits afin de susciter un effet de levier sur la relance économique.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ## V - L’évolution de la dépense totale sur moyenne période
 
@@ -1986,14 +1907,12 @@ Le ministère de la Culture s’est également engagé dans un soutien spécifiq
 Enfin, il demeure une incertitude sur les soutiens qui seront apportés dans les prochains mois et années aux grands opérateurs du patrimoine et aux grandes établissements du spectacle vivant dont les chiffres de fréquentation se sont affaissés durablement depuis 2020.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION CULTURE 81 -->
 
 ###### Schéma n° 1 : Cadre de dépenses du budget (périmètre de la mission Culture)
 
 Source : ministère de la Culture, PLF 2022 – tome 2 Voies et moyens
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 # Annexes
 
@@ -2007,7 +1926,6 @@ Source : ministère de la Culture, PLF 2022 – tome 2 Voies et moyens
 <!-- /sommaire -->
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION CULTURE 83 -->
 
 ### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -2063,7 +1981,6 @@ https://www.ccomptes.fr/system/files/2019-06/20190612-rapport-valorisation-ingen
 * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION CULTURE 87 -->
 
 <!-- tableau id=p087-t214 pages=87 -->
 - **Titre** : Annexe n° 3 :  : montant des crédits ouverts et consommés 2021
@@ -2095,7 +2012,6 @@ https://www.ccomptes.fr/system/files/2019-06/20190612-rapport-valorisation-ingen
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ### Annexe n° 4 : : Dépenses d’intervention 2021 par catégories (CP, en M€)
 
@@ -2120,7 +2036,6 @@ https://www.ccomptes.fr/system/files/2019-06/20190612-rapport-valorisation-ingen
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION CULTURE 89 -->
 
 ### Annexe n° 5 : : Bilan détaillé et commenté de plusieurs grandes opérations d’investissement
 
@@ -2155,7 +2070,6 @@ L'enveloppe globale du projet s'élève à 466 M€ HT TDC dont 44 M€ correspo
 -Mécénat Rmn-GP : 25 M€ ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 -Partenariats et ressources propres Universcience : 8 M€
 
@@ -2180,7 +2094,6 @@ Une première phase de travaux (phase 0) correspondant aux travaux de restaurati
 Pour répondre à l’impératif d’ouverture d’une partie du site pour les JOP de Paris 2024, le ministère a proposé un nouveau scénario de rénovation et d’aménagement du Grand Palais, respectant la double contrainte calendaire et financière. Ce nouveau projet, validé en réunion interministérielle (RIM) du 31 juillet 2020, reste constitué de deux volets majeurs :
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION CULTURE 91 -->
 
 - un volet patrimonial visant la restauration du monument historique ;
 
@@ -2209,7 +2122,6 @@ Le projet « Centre Pompidou Francilien – Fabrique de l’Art – pôle de con
 Pour ce faire, le choix a été fait, suite à un appel à projet, de recourir à un marché de partenariat. Ce mode de commande publique doit permettre (via le transfert des risques au partenaire privé contre le paiement d’une partie du coût de l’investissement, puis le paiement sur longue période d’une redevance) une meilleure garantie du respect des délais de construction, des conditions optimisées de conservation des œuvres et plus de performance en phase d'exploitation en évitant une succession d’exploitants.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ##### a- Bilan chiffré, détaillé et commenté
 
@@ -2226,7 +2138,6 @@ Tout recours à un marché de partenariat comme mode de financement de projet do
 Le CNAC-GP a fait réaliser en complément une étude de soutenabilité budgétaire (ESB) démontrant, qu’avec une participation des collectivités territoriales de 42 M€, le Centre était en mesure de financer le loyer du marché de partenariat et de prendre en charge les surcoûts liés à la nouvelle installation par, notamment, la densification de son administration et un recyclage des loyers actuels de réserves ainsi économisés.
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION CULTURE 93 -->
 
 Pour ce projet, l’EPMR et l’ESB ont fait office d’évaluation socio-économique. Ce projet a, par ailleurs, obtenu les avis favorables des ministres de l’Économie et des Finances, le 14/10/2019, et de l’Action et des Comptes publics, le 22/11/2019.
 
@@ -2243,7 +2154,6 @@ Le CNAC-GP, par ailleurs, revoit actuellement les exigences de son programme : u
 Un point de vigilance demeure concernant l'acquisition du terrain à la Ville de Massy : la cession doit se faire avant la remise des offres finales, sous peine de devoir payer des indemnités au titulaire du marché de partenariat. Le terrain devra être affecté au CNAC-GP avant mise à disposition au titulaire du contrat. Il est actuellement occupé par un équipement sportif qui doit être déplacé. La révision du PLU de la ville de Massy a été approuvée au Conseil municipal du 16 décembre 2021.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### La reconversion des ateliers Berthier en Cité du théâtre
 
@@ -2270,7 +2180,6 @@ Le plan de financement initial du projet était assuré en majorité par le prog
 À ce jour, 5,8 M€ de dépenses ont été réalisées pour le projet (5,4 M€ pour des dépenses d'investissement, 0,4 M€ pour le fonctionnement du GIP).
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION CULTURE 95 -->
 
 ##### b- Soutenabilité du projet et évaluation socio-économique
 
@@ -2293,7 +2202,6 @@ Le « projet Bastille » traduit les perspectives de développement de l’Opér
 Le projet Bastille comporte ainsi la construction d’ateliers sur le site de l’Opéra Bastille : cette opération, estimée à ce stade à 14 M€, consiste à rapatrier dans les espaces disponibles au sein de l’Opéra Bastille les fonctionnalités aujourd’hui assurées par les Ateliers Berthier, qui pourront être libérés ensuite pour la Cité du théâtre (une salle de répétition, une salle de peinture à l’italienne, des stockages de costumes et d’accessoires, une zone logistique de vérification et de réparation de décors).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Suite à la mission confiée à Georges-François Hirsch, ancien administrateur de l’Opéra national de Paris, et à Christophe Tardieu, ancien directeur adjoint de l'établissement, le projet de salle modulable a été reporté pour le moment. Les crédits prévus pour celui-ci (50 M€) ont été réaffectés pour le rapatriement des activités de Berthier à Bastille et le plan de transformation de l’Opéra, qui débutera en 2022.
 
@@ -2322,7 +2230,6 @@ Le CNAP enrichit et gère pour le compte de l’État un ensemble d’œuvres re
 Le CNAP dispose actuellement d'un parc immobilier de 16 000 m² réparti en 4 sites entre la Défense et Saint Ouen l'Aumône. Il exprime un besoin de 26 600 m² avec un accroissement de ses collections annuel de 350 à 500 m². En 2017, le ministère a acquis un bâtiment à Pantin de plus de 30 000 m² pour 13 M€ nets de charges, bénéficiant d'une structure porteuse en béton et de volumes adéquats. Cette acquisition a été financée par des crédits du programme 131 ainsi que par un prélèvement sur trésorerie de 5,7 M€. L’objectif est d’y regrouper la totalité du CNAP (réserves et administration) en un unique site et de permettre l'accueil d'une partie des réserves du Mobilier National (MN).
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION CULTURE 97 -->
 
 L'OPPIC assure la maîtrise d'ouvrage déléguée par convention de mandat.
 
@@ -2349,7 +2256,6 @@ L'opération proprement dite (études et travaux) se déroule jusqu'en 2024 suiv
 -publication du dossier de consultation des entreprises (DCE) le 30 septembre 2021. Après une première phase de remise des offres (Mapa) le 29 novembre 2021 pour les lots 5, 8, 11, 12 et 13a, l’analyse de la maîtrise d’œuvre et de l’OPPIC fin décembre, les lots 8, 11 et 12 ont été relancés pour une remise des offres le 26 janvier prochain, les lots 5 et 13a sont en phase de négociation ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 -la remise des offres pour les lots les plus importants était attendue le 13 décembre dernier, l’Oppic a accordé un report de délai pour le 7 janvier à la demande des entreprises, un seul lot le lot 3 (façades) a bénéficié d’un report pour le 21 janvier prochain en raison de la complexité du dossier et du délai de réponse des sous-traitants ;
 
@@ -2376,7 +2282,6 @@ Afin de donner au Château de Fontainebleau les moyens d’assurer la conservati
 Ce projet de travaux s’étend à l’ensemble du domaine national et traite de sujets divers et complexes, tels que la sécurité incendie, la remise à niveau de la sûreté et des installations techniques, l’amélioration de l’accessibilité aux personnes en situation de handicap et la restructuration de l’accueil et des services aux publics, ainsi que la restauration et la remise en valeur des ouvrages patrimoniaux : bâtiments, jardins, grand parc et ouvrages hydrauliques.
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION CULTURE 99 -->
 
 ##### b- Soutenabilité du projet et état d’avancement du projet
 
@@ -2391,7 +2296,6 @@ Approuvé à l’été 2014, il est constitué de 2 tranches distinctes comprena
 Afin de garantir la soutenabilité financière du projet tout au long du déroulement du schéma directeur, un comité de pilotage se réunit à intervalles réguliers et une subvention dédiée est prévue chaque année par le programme 175.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### c- L’évaluation socio-économique (ESE) du projet
 
@@ -2412,7 +2316,6 @@ Les opérations de la phase 2, lancée fin 2011, sont en cours. Ces travaux conc
 Initialement prévus pour 2021, ces travaux de mise en sécurité du reste du corps central (centre/nord), estimés à 135 M€, devraient être lancés fin 2022 ou début 2023 (études de maîtrise d’œuvre en cours). Cette opération devrait être découpée en 6 tranches, afin de limiter autant que possible la fermeture au public de ces espaces prestigieux (chambre du Roi) et de lisser son financement. Il s’agit d’une opération complexe et essentielle pour la mise en sécurité du monument. Les travaux de restauration des grands décors qui seront réalisés pendant cette opération sont pour le moment évalués à 25 M€, que l’EPV financera par ressources propres, notamment issues du mécénat.  La phase 2 du schéma directeur pourrait ainsi se prolonger.
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION CULTURE 101 -->
 
 ##### b- Soutenabilité du projet
 
@@ -2437,7 +2340,6 @@ L’opération dans son ensemble répond à quatre objectifs :
 -rénover et étendre les services offerts aux publics ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 -faciliter le travail des chercheurs ;
 
@@ -2464,7 +2366,6 @@ La cathédrale Notre-Dame-de-Paris a été en partie détruite par un incendie l
 Devant l’ampleur et l’enjeu du projet de restauration, le gouvernement a souhaité confier la maîtrise d’ouvrage de l’opération à un nouvel établissement public (EP-RNDP) créé à cet effet par le décret n° 2019-1250 du 28 novembre 2019. L’EP-RNDP est en charge de la conservation et de la restauration de la cathédrale Notre-Dame de Paris. Le premier conseil d’administration s’est tenu le 3 décembre 2019.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION CULTURE 103 -->
 
 Les travaux de sécurisation et de consolidation ont démarré au lendemain de l’incendie et se sont achevés en août 2021. Les études préalables à la restauration définitive de la cathédrale ont été commandées en mai 2020. Elles ont permis d’établir le programme de l’opération de restauration qui démarrera début 2022.
 
@@ -2483,7 +2384,6 @@ L’avancement des travaux de l’opération de sécurisation et des études pr�
 Une première estimation du budget de restauration a été présentée lors du conseil d’administration du 8 juin 2021. Le coût d’objectif sera rendu public à la fin du premier semestre 2022 à l’issue des consultations des entreprises. Il apparait d’ores et déjà que le montant total de l’opération (sécurisation et restauration) sera inférieur au montant de la souscription nationale.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 À la réouverture de la cathédrale, il restera encore à mener d’importantes opérations de restauration des extérieurs de l’édifice : transept, chœur et nef. Une partie de ces travaux, quoique déjà programmés avant l’incendie, porte sur des ouvrages dont le sinistre a accentué la dégradation.
 
@@ -2514,7 +2414,6 @@ Le Président de la République a choisi en 2017 d'implanter la future Cité int
 Le projet concerne :
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION CULTURE 105 -->
 
 -la restauration et l’aménagement du « logis royal » et du « jeu de paume » pour le déploiement du projet culturel et scientifique avec notamment, un parcours de visite permanent, des zones d’expositions temporaires, un espace permettant d’accueillir la programmation culturelle et les grands rendez-vous francophones ; - la restauration du clos et du couvert des autres parties du château (ailes des communs, séchoir et cuisines de l'ancienne maison de retraite), pour pouvoir y accueillir des activités diverses (restaurant, hôtel, espaces de réserves, etc.). Après une préouverture à l’occasion de la semaine de la francophonie du 12 au 20 mars 2022, la cité internationale de la langue française ouvrira ses portes au public à l’automne 2022. L’achèvement de l’opération de restauration et d’aménagement du château est attendu pour le printemps 2023.
 
@@ -2527,7 +2426,6 @@ La réunion interministérielle du 31 janvier 2019 avait acté les financements 
 L'évaluation socio-économique du projet a été réalisée en juillet 2019 et conclut à une VAN socio-économique positive. La nature des gains reflète à la fois la restauration d’un monument historique majeur en déshérence, l’attractivité du projet culturel, les fruits du développement territorial et les synergies souhaitées entre des acteurs du monde académique, artistique et entrepreneurial.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 <!-- tableau id=p106-t214 pages=106 -->
 - **Titre** : Annexe n° 6 :  : Dépenses fiscales 2021 relevant à titre principal de la Mission Culture
@@ -2546,7 +2444,6 @@ L'évaluation socio-économique du projet a été réalisée en juillet 2019 et 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION CULTURE 107 -->
 
 <!-- tableau id=p107-t170 pages=107 -->
 |  |  |  |  |  |  |  |
@@ -2580,14 +2477,11 @@ L'évaluation socio-économique du projet a été réalisée en juillet 2019 et 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION CULTURE 107 -->
 
 [^34]: 34 Article 22 de la loi n°2020-1721 du 29 décembre 2020 de finances pour 2021
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Source : Évaluation voies et moyens T2 - PLF 2021 et PLF 2022. Retraitement Cour des comptes * Total publié des bénéficiaires par l’administration fiscale **Estimation des bénéficiaires à partir des chiffres 2020 Légende pour le chiffrage :  - = aucun effet budgétaire ; ε = montant inférieur à 0,5 M€ ; nc = non calculé ou non communiqué

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -114,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Remboursements et dégrèvements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -141,7 +139,6 @@ La taxe d’habitation étant un impôt pour lequel le seul équivalent étrange
 En tout état de cause, ces indicateurs font souvent partie de batteries de critères visant à apprécier la performance des politiques publiques, un faisceau d’indicateurs quantitatifs et/ou qualitatifs permettant de mesurer l’atteinte des objectifs assignés en fonction des orientations stratégiques souhaitées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Remboursements et dégrèvements Mission 9 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -226,10 +223,8 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Remboursements et dégrèvements Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -263,7 +258,6 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -289,7 +283,6 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -328,7 +321,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 Au sein du programme, les dépenses sont distinguées selon qu’elles relèvent de la mécanique du recouvrement de l’impôt (action 11), de certaines politiques publiques (action 12) ou de la gestion de l’impôt (action 13).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation stratégique Programme n° 200 15 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -343,7 +335,6 @@ INDICATEUR 1.1 : Part des demandes de remboursement de crédit de TVA et des res
 ##### INDICATEUR 1.3 : Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -386,7 +377,6 @@ Son niveau particulièrement élevé en 2020 témoigne des mesures d’accélér
 À fin décembre 2021, le niveau national de l’indicateur relatif aux remboursements des seuls crédits de TVA s’élève à 91,9 % en situation cumulée, en légère baisse par rapport à celui constaté à fin décembre 2020, soit 92,7 %.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 200 17 -->
 
 Le niveau atteint par cet indicateur témoigne de la maîtrise du processus de remboursements de crédits de TVA par les services de la DGFiP avec la préoccupation permanente de la maîtrise des risques (topage des demandes frauduleuses notamment).
 
@@ -427,7 +417,6 @@ Grâce à cette légère diminution du délai par rapport à 2020, l’anciennet
 Dans ce contexte, la cible de l’indicateur 1.2 des exercices 2022 à 2024 demeure raisonnablement fixée à 60 jours. Cette cible ambitieuse vise à inciter les services à revenir aux résultats antérieurs à 2017 sans dégrader les investigations nécessaires à la vérification des demandes de remboursement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -464,7 +453,6 @@ Pour les années suivantes, il est proposé d’abaisser la cible afin de tenir 
 Il est donc proposé de porter la cible de l’indicateur 1.3 du programme 200 à 94,0 % pour les années 2023 et 2024.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 19 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -532,7 +520,6 @@ Il est donc proposé de porter la cible de l’indicateur 1.3 du programme 200 �
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p020-t314 pages=20-21 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -596,10 +583,8 @@ Il est donc proposé de porter la cible de l’indicateur 1.3 du programme 200 �
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p022-t226 pages=22 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -642,7 +627,6 @@ Il est donc proposé de porter la cible de l’indicateur 1.3 du programme 200 �
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 23 -->
 
 ## Justification au premier euro
 
@@ -684,10 +668,8 @@ Il est donc proposé de porter la cible de l’indicateur 1.3 du programme 200 �
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLF 2023 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 25 -->
 
 ### Dépenses pluriannuelles
 
@@ -723,7 +705,6 @@ Il est donc proposé de porter la cible de l’indicateur 1.3 du programme 200 �
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -767,7 +748,6 @@ Cette sous-action concerne les remboursements et dégrèvements de contribution 
 Cette sous-action, créée en 2019, concerne essentiellement les remboursements d’excédents de versements de prélèvement à la source.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 27 -->
 
 ##### Restitutions de prélèvement de solidarité (Nouveau)
 
@@ -803,7 +783,6 @@ En 2023, le niveau des dépenses est attendu à hauteur de 14,2 Md€, en hauss
 Les remboursements de taxe sur la valeur ajoutée correspondent à des transferts aux entreprises.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLF 2023 -->
 
 L’évolution des demandes de remboursements de taxe déposées par les entreprises au sein des services de la direction générale des finances publiques est liée à celle de certains agrégats macroéconomiques. Par exemple, l’accroissement de leurs investissements et/ou de leurs consommations intermédiaires conduit les entreprises à être davantage en situation de crédit. Des facteurs d’ordre comportemental viennent en outre influer sur le niveau des demandes déposées. La propension des contribuables à demander en remboursement le crédit dont ils disposent au titre d’une année d’affaires peut en effet varier au cours du temps (arbitrage entre report du crédit ou demande de remboursement).
 
@@ -840,7 +819,6 @@ En 2022, la dépense est estimée à 9,9 Md€ dont 9,4 Md€ pour les restitu
 En 2023, la dépense est prévue à 10,3 Md€, et ne concerne que le seul impôt sur le revenu.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 29 -->
 
 #### SOUS-ACTION
 
@@ -886,7 +864,6 @@ Elle retrace la part restituée des crédits d’impôts (crédit d’impôt au 
 La dépense est estimée à 1,9 Md€ pour 2022 et à 2,1 Md€ pour 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -929,7 +906,6 @@ Cette sous-action retrace les remboursements de la taxe intérieure sur la conso
 La dépense est estimée à 3 M€ en 2022 et en 2023.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 31 -->
 
 #### SOUS-ACTION
 
@@ -968,7 +944,6 @@ La dépense est estimée à 1,7 Md€ en 2022 après un exécuté à 0,2 Md€
 La dépense 2023 est estimée à 0,05 Md€. La baisse de la TICFE due à la mise en place du bouclier tarifaire en 2022 induit de faibles remboursements en 2023.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -1006,7 +981,6 @@ Cette action retrace principalement les dégrèvements liés à la gestion des p
 - en sous-action 4, les dégrèvements liés à la TVA, quel que soit le réseau (DGFiP ou DGDDI), et les versements de TVA en application de la convention franco-monégasque du 18 mai 1963.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 33 -->
 
 - en sous-action 5, la part dégrevée ou restituée des opérations d’enregistrement, de timbre et de contributions indirectes. Il s’agit de dégrèvements, de remboursements et de rectifications suite à erreur d’imputation remettant en cause le produit initialement constaté. Ces opérations concernent la DGFiP et la DGDDI et s’adressent aux particuliers comme aux entreprises.
 
@@ -1042,7 +1016,6 @@ Elle retrace, notamment, les dégrèvements d’impôt sur le revenu prononcés 
 La dépense est prévue à 2,6 Md€ pour 2022 et 2,4 Md€ pour 2023.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -1085,7 +1058,6 @@ Elle concerne notamment les restitutions opérées en matière de droits de succ
 La dépense est prévue à 0,7 Md€ pour 2022 et 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 35 -->
 
 #### SOUS-ACTION
 
@@ -1142,7 +1114,6 @@ La dépense est prévue à 1,1 Md€ pour 2022 et 0,7 Md€ pour 2023. La bais
 Cette sous-action retrace les dégrèvements de PAS suite à contentieux avant émission des rôles.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLF 2023 -->
 
 Préalablement à une émission du rôle d’imposition au titre des revenus de l’année N qui intervient en (N+1), les contribuables peuvent déposer des réclamations contentieuses notamment dans les cas suivants :
 
@@ -1165,7 +1136,6 @@ La dépense est estimée à 0,1 Md€ pour 2022 et 2023.
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1198,7 +1168,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 ##### INDICATEUR 1.1 : Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 201 39 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1239,7 +1208,6 @@ Compte tenu de la suppression programmée de la TH sur les résidences principal
 Dans ce contexte, il est donc envisagé de renoncer au suivi de l’indicateur 1.1 du programme 201 à compter de 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1296,7 +1264,6 @@ Dans ce contexte, il est donc envisagé de renoncer au suivi de l’indicateur 1
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 201 41 -->
 
 <!-- tableau id=p041-t226 pages=41 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1329,7 +1296,6 @@ Dans ce contexte, il est donc envisagé de renoncer au suivi de l’indicateur 1
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1352,7 +1318,6 @@ Dans ce contexte, il est donc envisagé de renoncer au suivi de l’indicateur 1
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 43 -->
 
 ### Dépenses pluriannuelles
 
@@ -1388,7 +1353,6 @@ Dans ce contexte, il est donc envisagé de renoncer au suivi de l’indicateur 1
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1428,7 +1392,6 @@ L’action comprend en particulier :
 Sur demande du redevable, la CET de chaque entreprise est plafonnée en fonction de sa valeur ajoutée. La loi de finances pour 2021 a abaissé ce plafond à 2 % (contre 3 % auparavant). Le plafonnement s’applique sur la CET diminuée de l’ensemble des réductions et dégrèvements dont cette contribution peut faire l’objet, à l’exception du crédit d’impôt en faveur des entreprises implantées dans les zones de restructuration de la défense et du dégrèvement transitoire (cf. Infra). Ce plafonnement ne s’applique pas aux taxes visées aux articles 1600 à 1601 B (chambres consulaires) du CGI ni aux prélèvements opérés par l’État sur ces taxes en application de l’article 1641 du CGI. Ce plafonnement ne peut avoir pour effet de ramener la CET à un montant inférieur à la cotisation minimum de la cotisation foncière des entreprises (CFE, article 1647 D du CGI).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 45 -->
 
 - Le dégrèvement barémique (article 1586 quater du CGI).
 
@@ -1460,7 +1423,6 @@ La CVAE est supprimée par moitié en 2023 et 2024, avec budgétisation des rece
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p046-t156 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1502,7 +1464,6 @@ La dépense de l’action 02 s’est élevée à 1,9 Md€ en 2021. Elle est pr
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 47 -->
 
 #### SOUS-ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -153,7 +152,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PLAN D'URGENCE FACE À LA CRISE SANITAIRE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan d'urgence face à la crise sanitaire Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -172,7 +170,6 @@ Enfin, le programme 366 « Matériels sanitaires face à la crise de la Covid-1
 Comme indiqué dans l’exposé général des motifs du premier PLFR de 2020, cette mission a vocation à être temporaire, afin de couvrir les conséquences économiques durant toute la période de la crise sanitaire que connaît le pays. Il est proposé son maintien en 2022 afin d’assurer le financement des restes-à-payer au titre de 2021 et d’éventuelles dépenses complémentaires. Les restes à payer au titre de 2021 seront financés par reports de crédits ouverts en 2021.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Plan d'urgence face à la crise sanitaire Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -202,7 +199,6 @@ Comme indiqué dans l’exposé général des motifs du premier PLFR de 2020, ce
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan d'urgence face à la crise sanitaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -226,7 +222,6 @@ Comme indiqué dans l’exposé général des motifs du premier PLFR de 2020, ce
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Plan d'urgence face à la crise sanitaire Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -256,7 +251,6 @@ Comme indiqué dans l’exposé général des motifs du premier PLFR de 2020, ce
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -300,7 +294,6 @@ Le financement sera mis en œuvre par un report des crédits non utilisés de l�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 356 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -347,7 +340,6 @@ La prise en charge à 100 % jusqu'à 4,5 SMIC doit permettre un large recours d
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -393,7 +385,6 @@ La période retenue correspond à celle du confinement (mars-mai).
 La donnée est produite par le système d'information de l'ASP. Elle fait ensuite l'objet d'un retraitement par le ministère du travail.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 356 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -440,7 +431,6 @@ La donnée est produite par le système d'information de l'ASP. Elle fait ensuit
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -460,7 +450,6 @@ La donnée est produite par le système d'information de l'ASP. Elle fait ensuit
 Aucun crédit n'est prévu en 2022. Les éventuels restes à payer observés en 2022, au titre de l'activité partielle de 2021, seront couverts par report de crédits ouverts en 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 356 19 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -498,7 +487,6 @@ Totaux 0 0 0 0
 L'indemnité d'activité partielle versée aux entreprises étant en AE=CP, tous les engagements (AE) sont couverts par des crédits de paiement (CP). Toutefois, les entreprises ayant six mois pour formuler leur demande d'indemnisation, des restes à payer pourront être observés en 2022, au titre de l'activité partielle 2021. Ces restes à payer seront couverts par report de crédits ouverts en 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -552,7 +540,6 @@ Aucun crédit n'est prévu en 2022 sur l'action n°03.
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -579,7 +566,6 @@ Le programme 357 se compose de plusieurs dispositifs :
 - l'un destiné à compenser mensuellement les pertes de chiffre d'affaires subies par les entreprises du fait de la crise sanitaire (articles 3 à 3-9 du décret n° 2020-371 du 30 mars 2020). Cette aide, versée par la DGFiP, est égale à la perte de chiffre d'affaires déclarée par l'entreprise, dans la limite de 1 500 euros (pouvant aller jusqu’à 3 000 euros pour Mayotte et Guyane pour les pertes de juillet à octobre 2020) ; A compter du mois d’octobre 2020 le plafond mensuel de cette aide est passé à 10 000 €, puis à 200 000 € depuis décembre 2020 ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire PRÉSENTATION STRATÉGIQUE Programme n° 357 23 -->
 
 - le second sous forme d’aide complémentaire unique, à destination des entreprises les plus en difficulté, est instruite par les services des conseils régionaux et plafonnée à 10 000 euros pour les entreprises ayant au moins un salarié et appartenant aux secteurs particulièrement touchés par la crise (article 9 du décret n° 2020-757 du 20 juin 2020). Cette aide a pu aller certains mois jusqu’à 15 000 euros par mois pour le secteur du monde de la nuit avant d’être supprimé en décembre 2020.
 
@@ -623,7 +609,6 @@ Enfin, l’extinction du fonds de solidarité à compter du 30 septembre 2021 ex
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -675,7 +660,6 @@ Modalités de calcul : Nombre de jours séparant les deux dates mentionnées sup
 La mission « Plan d’urgence face à la crise sanitaire » a été créée par la loi n° 2020-289 du 23 mars 2020 de finances rectificative pour 2020. Le premier texte réglementaire publié pour la mise en œuvre du fonds de solidarité est le décret n° 2020-371 du 30 mars 2020 relatif au fonds de solidarité à destination des entreprises particulièrement touchées par les conséquences économiques, financières et sociales de la propagation de l'épidémie de Covid-19 et des mesures prises pour limiter cette propagation. Un délai de huit jours a été comptabilisé entre la publication de la loi de finances ouvrant les premiers crédits destinés au fonds de solidarité et la publication du premier texte réglementaire.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 357 25 -->
 
 ### INDICATEUR 1.3 – Délai entre l’adoption des textes réglementaires et le premier versement effectué à une entreprise
 
@@ -722,7 +706,6 @@ Périmètre : l’indicateur mesure le nombre d’entreprises ayant bénéficié
 Modalités de calcul : Nombre d’entreprises ayant bénéficié d’une ou plusieurs aides du fonds de solidarité.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -769,7 +752,6 @@ Périmètre : l’indicateur mesure la durée moyenne de soutien apportée par l
 Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entreprises bénéficiaires de l’aide.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 357 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -814,7 +796,6 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p028-t226 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -827,7 +808,6 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 357 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -843,7 +823,6 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -870,7 +849,6 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 357 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -898,7 +876,6 @@ Aucune ouverture de crédits n'est prévue en PLF 2022, le dispositif étant arr
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -939,7 +916,6 @@ Les dépenses prévues sur ce programme présentent les caractéristiques suivan
 - les crédits ainsi ouverts sont précisément destinés au soutien en fonds propres, quasi-fonds propres et titres de créances d’entreprises stratégiques affectées par les conséquences de la crise sanitaire. Il ne peut s’agir de crédits « fongibles » avec des crédits ouverts sur d’autres missions du budget général, et qui permettraient de financer des dépenses ou des dispositifs déjà existants.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Renforcement exceptionnel des participations financières de l'État dans le PRÉSENTATION STRATÉGIQUE cadre de la crise sanitaire Programme n° 358 35 -->
 
 Ce programme complète ainsi, pour les entreprises bénéficiaires, les autres mesures de soutien à l’économie que le Gouvernement a mis en œuvre en réponse à la crise économique. Ainsi la loi n°2021-953 du 19 juillet 2021 de finances rectificative pour 2021 a depuis ouvert 6,7 Mds€ et 0,5 Md€ respectivement sur les programmes « Fonds de solidarité pour les entreprises à la suite de la crise sanitaire » et « Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire », gagés par des annulations à hauteur de 7,2 Mds€ sur le programme « Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire », au sein de la mission « Plan d’urgence face à la crise sanitaire ».
 
@@ -974,7 +950,6 @@ INDICATEUR 2.1 Nombre d'entreprises bénéficiaires d'une opération de renforce
 INDICATEUR 2.2 Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1024,7 +999,6 @@ En effet, les cessions post-intervention via le Programme 358 et le CAS PFE ont 
 Lorsque le Programme 358 sera supprimé, le suivi de cet indicateur pourra être repris dans le Programme 731 relatif aux interventions du CAS PFE.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Renforcement exceptionnel des participations financières de l'État dans le OBJECTIFS ET INDICATEURS DE PERFORMANCE cadre de la crise sanitaire Programme n° 358 37 -->
 
 ### INDICATEUR 1.2 – Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis.
 
@@ -1075,7 +1049,6 @@ Au-delà de l’indicateur lui-même, pourront être précisés :
 - les engagements éventuels pris par l’entreprise bénéficiaire.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.2 – Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres)
 
@@ -1127,7 +1100,6 @@ A travers le CAS PFE, l’objectif de l’État est intervenir en tant qu’inve
 Fortement impacté par la crise du Covid-19 qui a provoqué un arrêt presque total de son activité de transport aérien, le Groupe Air France-KLM s’est dès lors trouvé dans une situation de liquidité particulièrement délicate impliquant le recours à des financements extérieurs massifs. Excluant toute augmentation de capital de la Société en 2020 compte tenu de l’absence totale de visibilité sur les paramètres économiques de la reprise du trafic aérien, le dispositif de soutien mis en place à l’attention du Groupe Air France-KLM et, à travers elle, à la société Air France repose à la fois :
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Renforcement exceptionnel des participations financières de l'État dans le OBJECTIFS ET INDICATEURS DE PERFORMANCE cadre de la crise sanitaire Programme n° 358 39 -->
 
 - sur un Prêt Garanti par l’État (« PGE ») d’un montant de 4 Mds€ octroyé par un syndicat de six banques à Air France-KLM et Air France. Ce prêt bénéficie d’une garantie de l’État à hauteur de 90 % et d’une maturité de 12 mois, avec deux options d’extension d’un an consécutives ;
 
@@ -1160,7 +1132,6 @@ Les effets des opérations avec l’État ont été, par simplification, calcul�
 La dette nette du Groupe Air France-KLM se serait élevée au 30 juin 2021 à 16,1 Mds€ (soit 12,1 Mds€ + 3 Mds€ de dettes transformées en TSDI + 1 Md€ d’augmentation de capital dont 0,593 Md€ de l’État).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 #### Après l’opération
 
@@ -1207,7 +1178,6 @@ La dette nette du Groupe SNCF s’élève au 30 juin 2021 à 38,4 Mds€. Les c
 Au 30 juin 2021, l’indicateur dette nette sur capitaux propres est donc de 3,05 ; en l’absence de cette opération il aurait été de 3,17.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Renforcement exceptionnel des participations financières de l'État dans le PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES cadre de la crise sanitaire Programme n° 358 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1250,7 +1220,6 @@ Au 30 juin 2021, l’indicateur dette nette sur capitaux propres est donc de 3,0
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1266,7 +1235,6 @@ Au 30 juin 2021, l’indicateur dette nette sur capitaux propres est donc de 3,0
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Renforcement exceptionnel des participations financières de l'État dans le JUSTIFICATION AU PREMIER EURO cadre de la crise sanitaire Programme n° 358 43 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1302,7 +1270,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1338,7 +1305,6 @@ Aucune ouverture de crédits supplémentaires n’a été demandée au titre de 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1361,7 +1327,6 @@ Pour compenser le coût de ce dispositif, le programme 360 a été créé par la
 Des indicateurs de performance ont été instaurés afin de suivre l’accès des employeurs au dispositif et le soutien de l’activité dans les autres secteurs affectés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire PRÉSENTATION STRATÉGIQUE Programme n° 360 47 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1380,7 +1345,6 @@ Des indicateurs de performance ont été instaurés afin de suivre l’accès de
 ### INDICATEUR 2.4 Niveau moyen de l'aide au paiement de cotisations et contributions sociales
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1415,7 +1379,6 @@ Par ailleurs, le ratio sur 2020 a évolué depuis la publication du rapport annu
 Toutefois, les dispositifs LFR 3 et LFSS 2021 étant applicables uniquement sur certaines périodes d’emploi de 2020 et 2021, le montant de l’aide au paiement ne se rattache pas à l’ensemble des périodes d’emploi de ces deux années. En effet, l’aide au paiement est déclarée en une seule fois, la période de rattachement étant alors le mois principal au cours duquel l’aide est déclarée en DSN. Les deux tiers du montant total de l’aide au paiement au titre des périodes d’emploi de février à mai 2020 pour les employeurs relevant des secteurs dits « S1 » et « S1 bis » et de février à avril 2020 pour les employeurs relevant des secteurs dits « S2 » ont ainsi été déclarés par les employeurs sur la période d’emploi de septembre (1 360 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 360 49 -->
 
 ### OBJECTIF
 
@@ -1456,7 +1419,6 @@ Le nombre de travailleurs indépendants ayant bénéficié de la réduction est 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1497,7 +1459,6 @@ Mode de calcul  :  Les données issues des remontées de l’Acoss corresponde
 Les employeurs étant éligibles à la fois au dispositif d’exonération et au dispositif d’aide au paiement, le nombre d’employeurs bénéficiaires est en principe le même, à l’exception des périodes d’emploi situés entre mai et juillet 2021 où seul le dispositif d’aide au paiement de 15 % s’applique pour les secteurs S1 et S1 bis. L’analyse pour l’indicateur 2.1 correspond ainsi également à l’indicateur 2.3.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 360 51 -->
 
 ### INDICATEUR 2.4 – Niveau moyen de l'aide au paiement de cotisations et contributions sociales
 
@@ -1522,7 +1483,6 @@ En l’absence de données sur l’ensemble des années 2020 et 2021, l’indica
 Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des années 2020 et 2021 est de 6,58  %. Ce taux est égal au rapport entre le montant de l’aide au paiement déclaré en 2020 et 2021 et la masse salariale des employeurs ayant déclaré cette aide sur l’ensemble des années 2020 et 2021. Or, le montant déclaré correspond à l’application du dispositif voté en LFR 3 et LFSS 2021 ouvrant droit à une exonération des cotisations sociales dues pour les périodes d’emploi de février à mai 2020 et de septembre 2020 à avril 2021 pour les employeurs relevant des secteurs dits « S1 », « S1 bis » et « S2 », ainsi que pour des périodes d’emploi ultérieures pour les employeurs dont l’interdiction d’accueil du public a été prolongée. Ainsi, le niveau moyen de l’aide au paiement dépend des périodes d’emploi éligibles.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1565,7 +1525,6 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 360 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1581,7 +1540,6 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1608,7 +1566,6 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 360 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1646,7 +1603,6 @@ Il convient de relever que les URSSAF déploient également des dispositifs comp
 3) En troisième lieu, les artistes-auteurs peuvent également bénéficier d'une mesure exceptionnelle d’exonération de cotisations et contributions de sécurité sociale dues par l'octroi d’un montant forfaitaire d’exonération des cotisations et contributions dues par ces assurés au titre de 2020 en fonction de leur niveau de revenu.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Compte tenu de la levée progressive des mesures de restriction, ce dispositif de soutien a été adapté par l’article 25 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021, ce qui a conduit à supprimer l’exonération de cotisations patronales et à maintenir une aide au paiement de 15 % de la masse salariale des mois considérés pour les employeurs et une réduction forfaitaire de 250 euros par mois pour les travailleurs indépendants.
 
@@ -1661,7 +1617,6 @@ Compte tenu de la levée progressive des mesures de restriction, ce dispositif d
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1680,7 +1635,6 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 ### Pour le projet de loi de finances 2022, une provision de 200 M€ est inscrite sur le programme afin de couvrir l’éventuel besoin d’achat de masques grand public lavables 50 fois pour l’État protecteur et l’État employeur
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1707,7 +1661,6 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1742,7 +1695,6 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Matériels sanitaires pour faire face à la crise de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 366 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1759,7 +1711,6 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1786,7 +1737,6 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Matériels sanitaires pour faire face à la crise de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 366 63 -->
 
 ### JUSTIFICATION PAR ACTION
 

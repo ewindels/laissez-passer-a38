@@ -121,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Relations avec les collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -156,7 +155,6 @@ Cet indicateur mesure la part des subventions accordées au titre de la DETR, la
 En 2025, plus d’un euro sur trois accordé par l’État au titre de la DETR, de la DSIL et de la DSID concourt au financement de la transition écologique. Le ratio le plus élevé concerne la DSIL. Au stade de la rédaction des RAP, ces données sont estimées à partir des données transmises par un échantillon de préfectures de départements et de régions. Elles seront fiabilisées, consolidées et publiées dans les bilans annuels des dotations d’investissement publiés chaque année par la DGCL.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 ##### OBJECTIF 2 : Assurer la péréquation des ressources entre collectivités
 
@@ -198,7 +196,6 @@ Cet indicateur a été introduit pour les communes à compter de 2021 pour les d
 S’agissant des communes, on constate une baisse de l’indicateur en 2024 et 2025, en raison d’une rupture statistique depuis 2023 dans son calcul (cf. note méthodologique). Au-delà de cette question de méthode, la relative baisse de cet indicateur depuis 2023 s’explique notamment par le choix de cibler la majorité de la hausse de la péréquation communale vers la fraction péréquation de la dotation de solidarité rurale (DSR). Outil de péréquation verticale aux critères d’éligibilité relativement larges, cette fraction de la DSR bénéficie à la quasi-totalité des communes de moins de 10 000 habitants : plus de 33 000 d’entre elles y étaient éligibles en 2025. Ainsi, si cette répartition garantit une augmentation de la péréquation pour la majorité des communes en France, elle se traduit par une efficacité péréquatrice légèrement plus faible à l’échelle de chaque commune.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 S’agissant des indicateurs départementaux, on constate une progression des indicateurs, qui peut être liée à des évolutions du potentiel financier de certains départements par rapport à la moyenne nationale et à une efficacité du soutien de l’État à travers la péréquation verticale (progression de 10 M€ en 2025).
 
@@ -238,7 +235,6 @@ Par exemple, le sous-indicateur correspondant au poids de la péréquation verti
 ##### Ces sous-indicateurs sont en progression, le législateur[1] ayant décidé, en loi de finances pour 2025, de renforcer de 390 M€ la péréquation verticale au sein de la DGF du bloc communal, dont 150 M€ ont été financés par un
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 abondement exceptionnel de l’État, et de 10 M€ au sein de la DGF des départements (par redéploiement depuis la dotation forfaitaire des départements).
 
@@ -275,7 +271,6 @@ Au niveau départemental, le volume relatif consacré à la péréquation horizo
 Au niveau régional, les modalités de la péréquation ont été revues à compter de 2022 : le FPRR a été remplacé par un nouveau fonds de solidarité dont le montant est assis sur la dynamique de la fiscalité régionale. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR).
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -309,7 +304,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -343,7 +337,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -379,7 +372,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 119 : Concours financiers aux collectivités territoriales et à leurs groupements
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -410,7 +402,6 @@ Le programme 119 assure ensuite la compensation des charges supportées par les 
 [1] Sur Chorus, la consommation d’autorisations d’engagements s’élève à 3 464 M€. Ce montant sur Chorus est net des minorations enregistrées sur certains engagements juridiques pris par l’État au titre des dotations d’investissement avant 2025. Ces minorations traduisent l’abandon ou la diminution du coût final de certains projets d’investissements.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -423,7 +414,6 @@ Le programme 119 assure ensuite la compensation des charges supportées par les 
 ##### INDICATEUR 1.3 : Effet de levier des dotations de soutien à l'investissement des collectivités territoriales
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -455,7 +445,6 @@ Source des données : préfectures
 Explications sur la construction de l’indicateur : Pour chaque dotation d’investissement, l’indicateur est égal au rapport entre le nombre d’opérations dont le taux de subvention est compris entre 20 % et 50 % du montant total du projet et le nombre d’opérations total. L’indicateur a été calculé à partir de l’ensemble des bilans des projets complétés par les préfectures de département ou de région et fiabilisés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -492,7 +481,6 @@ Les articles R. 2334-28 et R. 2334-29 du code général des collectivités terri
 L’indicateur 1.2 (délai moyen entre la décision de subvention et le versement du solde de la subvention, qui intervient lorsque l’opération est achevée) donne une indication sur la durée de liquidation moyenne des subventions accordées au titre de la DETR. En 2025, ce délai s’établit à 24,9 mois, contre 23,2 mois en 2024. Le délai moyen s’établit légèrement au-dessus de la cible fixée à 24 mois, l’État restant ainsi en capacité de sélectionner des projets d’investissement mûrs parmi ceux qui sont présentés et portés par les collectivités locales.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -524,7 +512,6 @@ Les indicateurs 1.1 et 1.3 ont été calculés sur la base des bilans annuels 20
 INDICATEUR 1.1 – Pourcentage de projets financés par les dotations d’investissement bénéficiant d’un taux de subvention optimisé (du point de vue du contribuable)
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t113 pages=23 -->
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
@@ -563,7 +550,6 @@ Explications sur la construction de l’indicateur :
 L’indicateur représente le délai moyen écoulé entre la date d’attribution de la subvention (avant le commencement des travaux) et la date de clôture qui correspond au versement du solde de la subvention (après achèvement des travaux) pour les opérations soldées durant l’année au titre de la DETR. L’indicateur a été calculé à partir des données communiquées et fiabilisées par 36 préfectures de départements.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 Les articles R. 2334-28 et R. 2334-29 du code général des collectivités territoriales prévoient que le bénéficiaire d’une subvention dispose d’un délai de deux ans, qui peut être prorogé d’un an par le préfet, pour commencer l’opération à compter de la notification de la subvention (pour des opérations pouvant être réalisées à brève échéance, le préfet peut cependant fixer un délai inférieur) et d’un délai de quatre ans à compter de la déclaration de commencement des travaux pour réaliser l’opération (exceptionnellement, ce délai peut être prorogé de deux ans par décision du préfet).
 
@@ -591,7 +577,6 @@ Explications sur la construction de l’indicateur : Pour chaque dotation d’in
 L’indicateur 1.3 mesure l’effet de levier de la DSIL, de la DPV, de la DSID et de la DETR. Il est calculé en rapportant le coût total des opérations subventionnées par chacune de ces quatre dotations au montant total des subventions attribuées. En 2025, 1 € de subvention accordé par l’État au titre de l’une de ces quatre dotations correspond ainsi à l’investissement de 3,6 € à 7,2 € par les collectivités bénéficiaires. L’effet de levier progresse pour la DSIL et la DSID avec un niveau au-dessus des cibles fixées dans le RAP 2024. Pour la DPV et la DETR, l’effet de levier est très proche du niveau réalisé en 2024.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 ## Présentation des crédits
 
@@ -650,7 +635,6 @@ L’indicateur 1.3 mesure l’effet de levier de la DSIL, de la DPV, de la DSID 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -701,7 +685,6 @@ L’indicateur 1.3 mesure l’effet de levier de la DSIL, de la DPV, de la DSID 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t343 pages=27 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -734,7 +717,6 @@ L’indicateur 1.3 mesure l’effet de levier de la DSIL, de la DPV, de la DSID 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t136 pages=28 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -781,7 +763,6 @@ L’indicateur 1.3 mesure l’effet de levier de la DSIL, de la DPV, de la DSID 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ## Justification au premier euro
 
@@ -830,7 +811,6 @@ L’amendement n° CMP-51, adopté en commission mixte paritaire, est venu minor
 L’amendement n° II-7, adopté en première lecture au Sénat, est venu abonder la dotation aménités rurales à hauteur de 10 M€ en AE=CP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 L’amendement n° II-975, également adopté par le Sénat en première lecture, a opéré plusieurs ajustements sur les compensations financières versées aux collectivités au titre des dotations générales de décentralisation (DGD), à hauteur de 2 170 030 € en AE=CP.
 
@@ -862,7 +842,6 @@ o La « Dotation de compensation des frais de gestion CVAE versés aux régions 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 ### Dépenses pluriannuelles
 
@@ -898,7 +877,6 @@ o La « Dotation de compensation des frais de gestion CVAE versés aux régions 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 Les engagements non couverts par des paiements à la fin de l’année 2025 s’élèvent à 5 555,6 M €. Les dispositifs concernés par les restes à payer au 31 décembre 2025 sont pour l’essentiel les dotations de soutien à l’investissement des collectivités territoriales, dont les AE peuvent générer des CP jusqu’à neuf années après l’engagement juridique initial :
 
@@ -925,7 +903,6 @@ Les engagements non couverts par des paiements à la fin de l’année 2025 s’
 - La DSID de 212 M € depuis 2022, dont 54,7 M€ de crédits mis en réserve ont été annulés en cours de gestion 2025. En outre, l’intégralité des AE au titre du volet « écoles » du plan « Marseille en grand » ouvertes en LFI 2022 ont été engagées au 31 décembre 2023, tandis que 108 M € de CP ont été consommés entre 2023 et 2025. Le stock de restes à payer s’élève donc à 145,2 M € au 31 décembre 2025. Il a vocation à diminuer au fur et à mesure de l’avancée des opérations de rénovation du bâti scolaire, qui doivent s’échelonner sur plusieurs années.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ### Justification par action
 
@@ -959,7 +936,6 @@ En AE, les crédits ouverts ont été exonérés de gel afin de traduire l’eng
 En CP, 7,1 M€ ont été placés en réserve de précaution initiale sur 123 M€ de CP ouverts par la LFI 2025. Les CP mis en réserve ont été définitivement annulés par la loi de finances de fin de gestion pour un montant de 3,4 M€. Enfin, une fongibilité a été opérée en fin de gestion depuis la DSID, pour 0,7 M€. Au 31 décembre 2025, la consommation s’est établie à 120,33 M€ soit 99,97 % de CP disponibles.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 3. Dotation de soutien à l’investissement local des communes et de leurs groupements (DSIL) hors abondement exceptionnel
 
@@ -996,7 +972,6 @@ La LFI 2025 a ouvert 56,8 M€ en CP au titre du plan de rénovation pour les é
 -13,3 M€ correspondant au solde du premier marché subséquent ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 -3,3 M€ correspondant au reliquat de la première avance au titre du troisième marché subséquent ;
 
@@ -1036,7 +1011,6 @@ La LFI 2025 a ouvert 56,8 M€ en CP au titre du plan de rénovation pour les é
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 L’action n° 2 regroupe les crédits de la DGD versée au bloc communal. Elle est affectée :
 
@@ -1075,7 +1049,6 @@ A l’issue de la gestion budgétaire 2024, 390 900 € en AE et 553 150 € en 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t157 pages=37 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1106,7 +1079,6 @@ En CP, la réserve initiale de 9,2 M€ a été intégralement annulée dont 8 M
 Au 31 décembre 2025, 141,1 M€ en CP ont été consommés, soit 99,97 % des crédits disponibles.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t157 pages=38 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1141,7 +1113,6 @@ Au 31 décembre 2025, 141,1 M€ en CP ont été consommés, soit 99,97 % des cr
 L’action n° 4 du programme 119 regroupe les crédits affectés en 2025 à la dotation générale de décentralisation (DGD) de droit commun des départements (265,5 M€) ainsi que le concours spécifique versé à la collectivité territoriale de Guyane au titre du financement du transport scolaire par voie fluviale (1,5 M€). Par rapport à 2024, la DGD des départements fait l’objet d’une majoration de 88 611 € en AE=CP en application des dispositions prévues aux articles 6 et 7 de la loi n° 85-1098 du 11 octobre 1985 relative à la prise en charge par l’État, les départements et les régions des dépenses de personnel, de fonctionnement et d’équipement des services placés sous leur autorité. Au titre de ces mêmes dispositions, une minoration de 11 517 € en AE=CP a été effectuée au titre de la non reconduction d’un ajustement de compensation à ne verser qu’en 2024. En cours de gestion, cette dotation a fait l’objet d’un abondement de 2 550 € en AE=CP en provenance du programme 215 « Conduite et pilotage des politiques de l’agriculture » au titre de la compensation par voie de crédits budgétaires de la tranche annuelle de compensation du transfert de la compétence de gestion de certaines aides du FEADER revenant au département de La Réunion (cf. infra).
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 En 2025, l’intégralité crédits ouverts en AE=CP ont été consommés.
 
@@ -1187,7 +1158,6 @@ Les crédits de la DGD des régions de droit commun ont fait l’objet de plusie
 - dans le cadre de l’élaboration du PAP 2025, un transfert entrant pérenne de 793 966 € en AE=CP en provenance du programme 107 « Administration pénitentiaire » au titre de la compétence dont disposent les régions en matière de formation professionnelle des personnes placées sous main de justice ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 - dans le cadre de la gestion budgétaire 2025 :
 
@@ -1227,7 +1197,6 @@ En outre, le document de répartition initiale des crédits et des emplois (DRIC
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ##### La DGD concours particuliers comprend :
 
@@ -1264,7 +1233,6 @@ Concernant la compensation de suppression de la taxe GEMAPI assis sur la taxe d�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t157 pages=42 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1294,7 +1262,6 @@ La LFI 2025 a ouvert 108,2 M€ de CP, dont 12,3 M€ ont été mis en réserve 
 Au 31 décembre 2025, 106,8 M€ en CP ont été consommés, soit 99,94 % des CP disponibles (si l’on ne tient pas compte des 6 M€ de CP prévus pour le transfert sortant).
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t157 pages=43 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1320,7 +1287,6 @@ Au 31 décembre 2025, 106,8 M€ en CP ont été consommés, soit 99,94 % des CP
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1356,7 +1322,6 @@ Au 31 décembre 2025, 106,8 M€ en CP ont été consommés, soit 99,94 % des CP
 # PROGRAMME 122 : Concours spécifiques et administration
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1381,7 +1346,6 @@ L’action n° 04 « Dotations Outre-mer » reprend les dotations initialement i
 ##### INDICATEUR 1.1 : Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1420,12 +1384,10 @@ Quarante-cinq demandes de subvention, concernant 32 départements, ont été tra
 L’année 2025 a vu la multiplication par deux des demandes de subvention DSEC dont les montants des dégâts éligibles étaient compris entre 150 k€ et 1 M€. Dans la mesure où les services déconcentrés de l’État ne disposent pas toujours des compétences techniques requises pour expertiser les demandes de DSEC, notamment dans les départements peu touchés habituellement par les fortes intempéries climatiques, l’instruction par le contrôle de premier niveau prend généralement un peu plus de temps par rapport aux dossiers où un contrôle de second niveau est obligatoire. Par exemple, parmi les demandes de DSEC qui ont fait l’objet d’un versement de subvention en 2025, cinq dossiers concernaient des intempéries survenues en 2023, et dont le montant total des dégâts s’élevait entre 150 k€ et 1 M€. En outre, bien que cet indicateur ne prenne pas en compte le versement des avances, il convient de noter qu’une demande d’avance avait été versée en gestion 2024 et que le solde a été versé en gestion 2025 au titre des intempéries d’octobre 2024 pour le département de la Haute-Loire.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 De nouvelles mesures sont à l’étude pour poursuivre la simplification et l’accélération de l’instruction des dossiers relevant de la DSEC. Il convient, toutefois, de souligner que les délais d’instruction n’empêchent pas le versement d’avances en amont de la décision d’attribution, lorsque la situation des collectivités concernées le justifie.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 ## Présentation des crédits
 
@@ -1468,7 +1430,6 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1503,7 +1464,6 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t152 pages=51 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1547,7 +1507,6 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -1595,7 +1554,6 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t136 pages=53 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -1634,7 +1592,6 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1671,7 +1628,6 @@ Au 31 décembre 2025, la consommation réelle d’AE s’est établie à 352,65 
 - Au reliquat important (45,2 M€ en CP) concernant les dispositifs spécifiques de soutien aux vallées touchées par la tempête Alex survenue dans les Alpes-Maritimes en octobre 2020 (DSEC, Fonds de solidarité de l’Union européenne (FSUE) via un fonds de concours, fonds de reconstruction exceptionnel), qui n’ont pas pu être intégralement consommés et dont le solde est en partie reporté en 2026.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 - Au solde de 7,9 M€ en AE et 71,4 M€ en CP concernant les dispositifs spécifiques de soutien aux collectivités touchées par la tempête Ciaran (DSEC, avance du Fonds de solidarité de l’Union européenne (FSUE) via un fonds de concours, fonds exceptionnel d’accompagnement des collectivités (FEAC)), qui n’ont pas pu être intégralement consommés et dont le solde est intégralement reporté en 2026.
 
@@ -1706,7 +1662,6 @@ Ces crédits reportés doivent notamment permettre le financement de dispositifs
 Au regard des évolutions induites par la LFI 2025, ainsi que par la gestion 2025, la nomenclature budgétaire a connu une évolution de l’action n° 01 « Aides exceptionnelles aux collectivités territoriales » avec la création de la sous-action 0122-01-32 « Fonds exceptionnels pour les collectivités départementales » sur laquelle est notamment rattaché la dotation de continuité territoriale de la Corse, qui émargeait auparavant sur la sous-action 0122-01-10 : « Fonds d’urgence aux collectivités territoriales » et qui avait été supprimée en 2024.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -1735,7 +1690,6 @@ Au regard des évolutions induites par la LFI 2025, ainsi que par la gestion 202
 - 381 211 € en CP pour les centres municipaux de santé (CMS), correspondant au reliquat des crédits reportés et non consommées en 2024, provenant d’une ouverture sur le programme 122 par la loi du 30 novembre 2023 de finances de fin de gestion pour 2023, afin de contribuer à la revalorisation exceptionnelle des personnels employés dans les centres municipaux de santé (CMS). Le reliquat non consommé fin 2024 a été intégralement reporté en 2025, afin de solder les derniers AE engagées.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 - 38 237 191 € en AE au titre du fonds « violences urbaines », créé à la suite des violences urbaines survenues entre le 27 juin et le 5 juillet 2023 qui ont conduit à des dégradations importantes des biens publics et notamment des biens des collectivités. Ce fonds de soutien de l’État a été mis en place pour contribuer à la prise en charge financière de la réparation des dégâts causés, après versement des indemnités par les assureurs.
 
@@ -1762,7 +1716,6 @@ Au regard des évolutions induites par la LFI 2025, ainsi que par la gestion 202
 Les crédits ouverts pour le financement des dépenses de fonctionnement du CFL, du CNEN et de l’OFGPL correspondent à une attribution de produits issue d’un préciput porté sur la dotation globale de fonctionnement (prélèvement sur recettes).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 Un fonds de concours avait été créé en 2021 afin de rattacher la contribution financière du FSUE sur le programme 122 pour financer des actions d’urgence, de première nécessité et de remise en état à la suite d’intempéries de très grande ampleur. Des aides financières en provenance du FSUE ont ainsi pu être versées via ce fonds de concours au titre :
 
@@ -1804,7 +1757,6 @@ Quatre tamponnés de dégel ont cependant permis de minorer le montant mis en r�
 Le montant actualisé de l’ensemble des crédits mis en réserve sur le programme 122, une fois prises en compte les mesures de surgel et de dégel s’élève ainsi à 25 243 035 € en CP, soit 7,12 % des CP prévus en LFI 2025. Parmi les crédits ayant fait l’objet d’un dégel, 5 000 000 € en AE et 22 356 965 € en CP ont ensuite été annulés.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 Le montant gelé actualisé a ensuite été débloqué en début de gestion 2026 en vue de la campagne des reports généraux de 2026.
 
@@ -1829,7 +1781,6 @@ Compte-tenu de l’ampleur des intempéries climatiques ayant fait l’objet de 
 - Enfin, en raison d’une double comptabilisation pour un centre municipal de santé (CMS) qui fera l’objet régularisation, 23 269 € en AE et en CP ont été mobilisés depuis les crédits de la ligne du fonds violences-urbaines.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1865,14 +1816,12 @@ Compte-tenu de l’ampleur des intempéries climatiques ayant fait l’objet de 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 Les dispositifs comportant des restes à payer au 31 décembre 2025 sur le programme sont : la dotation « catastrophes naturelle » (DSEC), les reliquats des travaux divers d’intérêt local (TDIL - ancienne réserve parlementaire dont les engagements passés sont désormais soldés), les fonds de concours du FSUE – tempête Alex et tempête Ciaran, le fonds de reconstruction exceptionnel à la suite de la tempête Alex, le fonds exceptionnel d’accompagnement des collectivités à la suite de la tempête Ciaran (FEAC), le fonds d’aide au relogement d’urgence (FARU), les centres municipaux de santé (CMS), le fonds « violences urbaines », les projets informatiques structurants de la DGCL assurés par la DNUM et le dispositif de carte des maires. Les restes à payer des TDIL sont établis par le bureau des cabinets du ministère de l’intérieur, qui gère l’extinction progressive du dispositif prévue en 2025. Les restes à payer découlant des autres dispositifs sont suivis par la DGCL.
 
 Un important travail de fiabilisation des restes à payer de la DSEC a été réalisé en 2019 et poursuivi depuis. Un recensement exhaustif de l’ensemble des événements pour lesquels des engagements non couverts subsistent est actualisé chaque année dans un échéancier.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1916,7 +1865,6 @@ En CP, 306 599 063 € au total ont été ouverts dont :
 - 25 243 035 € restant gelés en fin de gestion 2025. La consommation effective des crédits s’est élevée à 194 546 491 € en AE, soit un écart de +11 870 917 € par rapport aux montants constatés dans Chorus. Cet écart correspond à la prise en compte des minorations d’AE au titre des exercices antérieurs qui viennent, dans Chorus, réduire artificiellement la consommation en AE de l’année. En CP, la consommation effective est égale à la consommation figurant dans Chorus, avec un écart de 256 € en CP dû à une erreur d’imputation en AE et en CP entre la ligne des TDIL et la ligne des dépenses de fonctionnement de la DGCL.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t157 pages=63 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1954,7 +1902,6 @@ Des subventions exceptionnelles de fonctionnement peuvent être accordées par l
 Le solde des crédits non consommés s’élève à 3 039 621 € en AE et 4 215 321 € en CP et est ventilé comme suit :
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 - 1 545 600 € en AE et 2 721 300 € en CP afin d’honorer les subventions réparties en 2025 qui n’ont pas pu être consommées en gestion 2025.
 
@@ -1991,7 +1938,6 @@ En 2025, les 46 505 446 € de crédits ouverts en AE sur la ligne « dotation d
 L’année 2025 a été marquée par un nombre important d’intempéries, dont certaines de très grande ampleur, notamment en octobre 2024 avec 20 465 770 € de subventions déléguées aux préfectures. Les montant de crédits engagés s’est élevé à 37 580 806 €.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 Ces crédits ont notamment permis de verser en 2025 les subventions suivantes :
 
@@ -2034,7 +1980,6 @@ Cette sous-action, dotée de 300 000 € en AE et en CP en LFI 2025 compte-tenu 
 En 2025, 1 M€ en AE et en CP ont été ouverts en LFI 2025 et versés à 176 communes et 24 syndicats forestiers qui ont rencontré des difficultés financières particulières à la suite de circonstances anormales affectant les conditions de gestion des forêts soumises à l’article L. 211-1 du code forestier. Ces crédits ont été intégralement consommés en 2025.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### SUBVENTIONS POUR TRAVAUX D’INTERET LOCAL
 
@@ -2065,7 +2010,6 @@ En CP :
 - 2,64 M€ de crédits restant en réserve en fin de gestion.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 Le montant du reliquat de l’exercice 2024 a été partiellement reporté en CP en 2025 à hauteur 46,8 M€ en CP, un surgel de 20 M€ en CP a été appliqué dans un premier temps, dont 17,4 M€ ont ensuite fait l’objet d’un dégel afin d’être annulés, dans le cadre de la loi de finances de fin de gestion. Un montant de 17,4 M€ a donc été mobilisé par un mouvement de fongibilité entrant depuis la ligne DSEC – Tempête Alex afin de compenser cette annulation de crédits. En 2025, la consommation s’élève à 19 998 107 € en AE et 11 068 890 € en CP. Une partie des crédits non consommés, ainsi que le montant débloqué en début d’année 2026 en vue de la campagne des reports généraux pour les crédits restant en réserve pour cette ligne, est reportée en CP en 2026, afin de permettre le financement des restes payer.
 
@@ -2088,7 +2032,6 @@ La loi de finances de fin de gestion pour 2023 avait ouvert 8 M€ en AE et en C
 Ces crédits n’ayant pu être exécutés en fin de gestion 2023, ils avaient fait l’objet d’un report en 2024. Cependant, dans la mesure où certaines préfectures n’étaient pas parvenues à procéder à l’exécution de l’ensemble des versements au profit des collectivités bénéficiaires, le solde non consommé à la fin de l’exercice 2024 avait fait l’objet d’un report en 2025 à hauteur de 381 211 €. Le montant exécuté en 2025 s’élève à 23 269 € en AE et 404 480 € en CP, correspondant d’une part au montant des crédits demandés en report pour les CP, permettant de solder les restes à payer, et d’autre part à une double comptabilisation pour un centre de santé à hauteur de 23 269 € en AE et en CP et dont le reversement aura lieu en 2026.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 La loi de finances de fin de gestion du 8 décembre 2025 a prévu 8 M€ en AE et en CP sur le programme 122 pour ce même dispositif. La répartition de ces crédits restant à définir sur la base des effectifs de ces centres recensés par l’agence technique de l’information sur l’hospitalisation (ATIH), ils n’ont pas pu être exécutés en 2025 et sont intégralement reportés en 2026.
 
@@ -2123,7 +2066,6 @@ Aucun financement sur le programme 122 n’est prévu au titre de ce dispositif 
 La LFI 2024 avait ouvert 5 M€ en AE et en CP pour la mise en place d’un plan de lutte contre les violences faites aux élus. Ce nouveau plan annoncé par le Gouvernement se décline en douze mesures de soutien aux élus locaux, dont quatre sont financées par le programme 122 (accompagnement psychologique, boutons d’appel, sécurisation ponctuelle des locaux, dotation aux forces de sécurité de caméras judiciaires).
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 Une partie des crédits avaient été transférés en gestion 2024 à hauteur de 1,2 M€ en AE et en CP vers les programmes 101 (Secrétariat général du ministère de la justice), 152 (Direction générale de la gendarmerie nationale) et 176 (Direction générale de la police nationale) pour la mise en œuvre de mesures relevant de leur périmètre.
 
@@ -2151,7 +2093,6 @@ Le reliquat en fin d’année 2024, soit 3 584 305 € en AE et en CP, avait ét
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t157 pages=70 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2189,7 +2130,6 @@ Les crédits informatiques relevant des dépenses d’investissement et non de f
 - 5 887 550 € en AE et 6 930 846 € en CP ont été exécutés afin d’assurer le financement des refontes des systèmes d’information existants et celui de nouveaux outils informatiques structurants et nécessaires à l’administration, à l’amélioration et à la simplification des relations avec les collectivités, en lien avec la direction de la transformation numérique (DTNUM) du ministère de l’intérieur.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 <!-- tableau id=p071-t180 pages=71 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Dotations Outre-Mer
@@ -2227,7 +2167,6 @@ En outre, 68 124 € en AE et en CP ont fait l’objet d’un virement de crédi
 La quasi-totalité des crédits en AE et CP a été consommée en 2025. Cette action comprend la DGF des provinces de Nouvelle-Calédonie (82 747 941 € consommés en AE = CP), la dotation globale de compensation (DGC) de Nouvelle-Calédonie (exécutée à hauteur de 61 399 634 € en AE=CP), la DGC de Polynésie française (exécutée à hauteur de 2 346 923 € en AE = CP) et la DGC de Saint-Martin (4 747 251 € consommés en AE = CP).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2249,7 +2188,6 @@ La quasi-totalité des crédits en AE et CP a été consommée en 2025. Cette ac
 # ANNEXES
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -2274,7 +2212,6 @@ La péréquation horizontale des ressources départementales est quant à elle m
 - Le fonds de solidarité des départements de la région d’Île-de-France (FSDRIF) est fixé à un montant de 60 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 S’agissant de la péréquation au niveau régional, afin d’accompagner la réforme portant suppression de la CVAE perçue par les régions, la loi de finances pour 2022 a remplacé le fonds national de péréquation des ressources perçues par les régions (FPRR) par un nouveau fonds de solidarité régional (FSR) dont le montant est assis sur la dynamique de la fiscalité régionale. Ce fonds, ciblé en direction des régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les enveloppes précédemment attribuées au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR). Le fonds de solidarité régional (FSR) a ainsi redistribué 26,7 M€ en 2025. Enfin, au-delà de la péréquation verticale assurée par l’État via les différentes composantes de la DGF et par les collectivités territoriales entre elles (péréquation horizontale), la péréquation des départements a récemment été renforcée par le versement d’une fraction du produit de la taxe sur la valeur ajoutée (TVA), institué par les articles 16 et 208 de la loi de finances pour 2020. Ce versement s’inscrit dans le cadre de la réforme de la fiscalité locale et a pour objectif d’assurer un soutien aux départements les plus fragiles. Il s’apparente à une compensation complémentaire du transfert de la taxe foncière sur les propriétés bâties aux communes par l’affectation aux départements d’une part supplémentaire de la TVA à compter de 2021. Cette fraction de TVA, d’un montant de 250 M€, est répartie entre les départements qui cumulent fragilité sociale et insuffisance de ressources, en fonction de critères de ressources et de charges.
 
@@ -2283,7 +2220,6 @@ En raison de leurs spécificités, la loi organique relative aux lois de finance
 [1] Conformément à l’article L. 2334-13 du code général des collectivités territoriales (CGCT), le comité des finances locales peut décider d’augmenter les montants de certaines dotations de péréquation, alors financées par écrêtement de la dotation forfaitaire et de la dotation de compensation des EPCI. Lors de la séance du 4 mars 2025, le CFL a augmenté le montant de DSU prévu par la LFI pour 2025 (140 M€) de 10 M€ supplémentaires, la portant ainsi à 150 M€.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Concours financiers de l'État aux collectivités territoriales
 
@@ -2327,7 +2263,6 @@ Mode de calcul : Les dates indiquées correspondent à la date de mise en ligne 
 Le nombre et le montant moyen des rectifications opérées en 2025 sur la DGF et les fonds de péréquation horizontaux sont inférieurs aux objectifs assignés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 S’agissant de la date de mise en ligne, l’objectif est aussi respecté. Pour mémoire, en cas de mise en ligne plus tardive des montants de DGF, les collectivités disposent d’un délai complémentaire pour l’adoption de leur budget.
 
@@ -2362,7 +2297,6 @@ Au sein de la DGF des départements, la péréquation verticale est assurée par
 Les départements sont également concernés par des dispositifs de péréquation horizontale : le fonds de péréquation des droits de mutation à titre onéreux des départements (réformé en 2020, il regroupe l’ancien fonds DMTO, le fonds de solidarité des départements et le fonds de soutien interdépartemental, pour un montant total reversé en 2025 de 1,52 Md€) et le fonds de solidarité des départements de la région d’Île-de-France (pour un montant de 60 M€) sont destinés à répartir les ressources de manière plus équitable.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, la péréquation en faveur des départements a récemment été renforcée par la loi de finances pour 2020, qui a institué le versement d’une fraction du produit de la taxe sur la valeur ajoutée (TVA) répartie en fonction d’indicateurs de ressources et de charges. Ce versement s’inscrit dans le cadre de la réforme de la fiscalité locale et a pour objectif d’assurer un soutien aux départements les plus fragiles. Il s’apparente à une compensation complémentaire du transfert de la taxe foncière sur les propriétés bâties aux communes par l’affectation aux départements d’une part supplémentaire de la TVA à compter de 2021. Cette fraction de TVA, d’un montant de 250 M€ chaque année, est répartie entre les départements qui cumulent fragilité sociale et insuffisance de ressources, en fonction de critères de ressources et de charges (produits de DMTO par habitant, taux de pauvreté, proportion de bénéficiaires des allocations individuelles de solidarité).
 
@@ -2398,7 +2332,6 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 INDICATEUR 2.2 : Contribution de la péréquation à la réduction des écarts de richesses mission (du point de vue du citoyen)
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 <!-- tableau id=p079-t127 pages=79 -->
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2025 réalisation |
@@ -2444,7 +2377,6 @@ Le sous-indicateur relatif à la péréquation horizontale départementale corre
 L’introduction d’un sous-indicateur relatif à la péréquation horizontale régionale s’explique par la création en LFI 2013 d’un fonds national de péréquation des ressources des régions et de la collectivité territoriale de Corse. Dans la mesure où il n’est pas calculé de potentiel financier pour les régions, ce sous-indicateur est calculé par rapport aux ressources post taxe professionnelle des régions (TVA remplaçant la CVAE, IFER, FNGIR, produit de la taxe d’immatriculation), qui constituent l’assiette du fonds. Ce fonds était en voie d’extinction en 2021 et donc d’un montant réduit. Il est remplacé à compter de 2022 par un fonds de solidarité régional au montant sensiblement réduit. Le volume financier consacré à la péréquation horizontale des régions est donc égal, à compter de 2022, au montant redistribué par le FSR auquel s’ajoutent les ressources redistribuées par le FPRR en 2020 et 2021 et qui ont été intégrées dans la fraction de TVA attribuée aux régions en remplacement de la CVAE.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2461,7 +2393,6 @@ S’agissant des indicateurs départementaux, on constate une hausse des indicat
 S’agissant des volumes financiers consacrés à la péréquation horizontale, l’indicateur 2.3 correspond, au niveau communal, au rapport entre le montant du fonds de solidarité des communes de la région Île-de-France (FSRIF) et du fonds national de péréquation des ressources communales et intercommunales (FPIC) et celui de la somme des potentiels financiers agrégés. Cet indicateur tend à baisser depuis 2018 : le FPIC a, en effet, été stabilisé alors que le potentiel financier agrégé des collectivités continue de croître tendanciellement. Au niveau départemental, le volume relatif consacré à la péréquation horizontale correspond au rapport entre le montant versé au titre du fonds de péréquation des droits de mutation à titre onéreux (DMTO) et du FSDRIF et la somme des potentiels financiers des départements. La baisse de cet indicateur est expliquée par la diminution des montants répartis au titre du FNP DMTO, compte tenu de la baisse des DMTO perçus au niveau national (1,52 Md€ réparti en 2025 contre 1,89 Md€ en 2024).
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 Au niveau régional, les modalités de la péréquation ont été revues à compter de 2022 : le FPRR a été remplacé par un nouveau fonds de solidarité dont le montant est assis sur la dynamique de la fiscalité régionale. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR). Après un montant initial prélevé au titre de ce nouveau fonds en 2022, égal à 0,1 % de la fraction de TVA attribuée aux régions en 2021 (soit 9,7 M€), le montant du fonds augmente chaque année de 1,5 % de la dynamique de la fraction de TVA attribuée aux régions. En 2023, le montant du fonds a été de 23,8 M€ puis de 26,8 M€ en 2024. En 2025, il n’augmente pas du fait d’un léger recul de la TVA-CVAE perçue par les régions (-0,01 %) entre 2023 et 2024, et reste au même niveau de 2024 soit 26,7 M€.
 
@@ -2491,7 +2422,6 @@ Précisions méthodologiques
 Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration d’un établissement public de coopération intercommunale (EPCI) à travers le rapport entre la fiscalité qu’il lève et la totalité de la fiscalité levée sur son territoire par les communes et leurs groupements. Compris entre 0 et 1, ce ratio constitue un indicateur de la part des compétences exercées au niveau du groupement et permet de mesurer l’intégration réelle des EPCI ; plus il tend vers 1, plus l’EPCI est intégré. Il s’agit ainsi d’un paramètre essentiel du calcul de la dotation d’intercommunalité des EPCI puisqu’il intervient à la fois dans leur dotation de base et dans leur dotation de péréquation. Le CIF moyen des communautés urbaines et métropoles ne tient pas compte de la Métropole du Grand Paris, en raison de sa structure fiscale spécifique.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 

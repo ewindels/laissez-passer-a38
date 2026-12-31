@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -106,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à l’audiovisuel public
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À L’AUDIOVISUEL PUBLIC
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l’audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -140,7 +137,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 - le programme 845 : « Institut national de l’audiovisuel » retrace les crédits alloués à l’Institut national de l’audiovisuel.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Avances à l’audiovisuel public 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -166,7 +162,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l’audiovisuel public Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -199,7 +194,6 @@ Enfin, les dégrèvements de contribution à l’audiovisuel public prise en cha
 Au total, les recettes s’élèvent à 3 290,4 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Avances à l’audiovisuel public 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -238,7 +232,6 @@ Au total, les recettes s’élèvent à 3 290,4 M€.
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l’audiovisuel public Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -258,7 +251,6 @@ Au total, les recettes s’élèvent à 3 290,4 M€.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Avances à l’audiovisuel public 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -278,7 +270,6 @@ Au total, les recettes s’élèvent à 3 290,4 M€.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 841 -->
 
 # France Télévisions
 
@@ -296,7 +287,6 @@ Au total, les recettes s’élèvent à 3 290,4 M€.
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -325,7 +315,6 @@ Depuis janvier 2009, l’activité de France Télévisions est marquée par la m
 - faire de l’entreprise unique un modèle d’organisation responsable et efficace. 2012 est donc le premier exercice complet de mise en œuvre de ce nouveau COM. Les résultats contenus dans le présent rapport annuel de performance doivent donc être analysés à l'aune de ce nouveau contexte et de ces nouveaux objectifs. France Télévisions a ainsi continué à jouer pleinement son rôle de moteur du financement de la création audiovisuelle française et européenne, en atteignant en 2012 un niveau record de contribution à la production audiovisuelle. Par ailleurs, après plusieurs années de baisse, l'entreprise est parvenue à stabiliser les audiences de France 2 et de France 3, qui ont notamment bénéficié d'actualités politique et sportive (Jeux Olympiques) intenses, et même à faire progresser celles du groupe, grâce au dynamisme de France 5 et de France 4. Dans un contexte concurrentiel de plus en plus difficile du fait de la forte croissance des audiences des chaînes TNT, le groupe public parvient également à faire progresser son audience cumulée hebdomadaire, témoignant de sa capacité à s'adresser à une large part de la population, En revanche, la structure d'âge de l’audience de France Télévisions reste déséquilibrée au profit des plus de 50 ans, bien que France 4 contribue à atténuer ce déséquilibre. Le taux de pénétration des sites internet du groupe progresse également, traduisant le succès de la nouvelle stratégie numérique de l'entreprise, portée notamment par la plate-forme d’information « France TV Info ». France Télévisions assure depuis février 2010 le sous-titrage de l'intégralité de ses programmes nationaux, hors publicité et habillage antenne. La société développe désormais le service d'audiodescription des programmes et elle a nettement dépassé en 2012 l'objectif fixé par le COM 2011-2015 en la matière. Les indicateurs de gestion, dont les données correspondent à la dernière reprévision budgétaire 2012, dans l'attente de la clôture définitive des comptes sociaux, traduisent :
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 841 France Télévisions 17 -->
 
 - un respect du plafond de part des charges de personnel dans les charges d’exploitation mais avec une tension sur les effectifs et la masse salariale qui serait due à la surcharge de travail liée à l'accélération des chantiers de convergence des systèmes d'information mais aussi au développement pas toujours bien maîtrisé des programmes régionaux en métropole et en outre-mer ;
 
@@ -354,7 +343,6 @@ Depuis janvier 2009, l’activité de France Télévisions est marquée par la m
 ### INDICATEUR 3.2 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -394,7 +382,6 @@ Commentaires techniques A compter de 2011, cet indicateur est assis sur la réal
 Commentaires techniques Part des programmes de création française dans les programmes de création (fiction, cinéma, documentaire, animation, spectacle vivant) diffusés entre 7 h et 25 h. A noter la mise à jour du périmètre horaire pour France 3 à compter de 2012 qui était jusque là (2011 inclus) 7h-23h. Sources des données : France Télévisions.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 19 -->
 
 ### INDICATEUR 1.2 : Part des dépenses de programmes dans les dépenses totales
 
@@ -439,7 +426,6 @@ Commentaires techniques
 Le COM 2011-2015 ne fixe plus d'objectif en nombre de programmes audio-décrits diffusés en soirée, mais sur l’ensemble de la diffusion. Dès lors,  le périmètre de l’indicateur 1.4 est modifié en ce sens à compter de l’année 2011 (ensemble de la journée). Néanmoins, pour permettre d’apprécier l’évolution 2010-2011, le nombre de programmes audio-décrits diffusé en soirée est également mentionné en 2011. Sources de données : France Télévisions et COM 2011-2015.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -456,7 +442,6 @@ Les dépenses de programmes occupent en 2012 une part plus importante des dépen
 L’indicateur relatif à la part de l’offre proposée en délinéarisé correspond à l’article 48 de la loi du 30 septembre 1986 qui prévoit que France Télévisions, à compter de l’extinction de la diffusion par voie hertzienne terrestre en mode analogique des services de télévision sur l'ensemble du territoire métropolitain, mette à disposition gratuite du public l'ensemble des programmes qu'elle diffuse, à l'exception des œuvres cinématographiques et, le cas échéant, des programmes sportifs, pendant une période minimale de sept jours à compter de leur première diffusion à l'antenne. Cet indicateur est également suivi dans le COM 2011-2015 de France Télévisions (indicateur 1.3.4.b). Le résultat 2012 montre que l'effort de France Télévisions doit se poursuivre dans ce domaine, même si des considérations méthodologiques doivent également être prises en compte. En effet, pour le COM 2011-2015, un travail de redéfinition méthodologique a été mené par France Télévisions pour fiabiliser l’indicateur et le suivi de son évolution sur la période du COM. Le réalisé 2012 exclut ainsi certains programmes dont les droits sont et resteront inaccessibles pour France Télévisions (principalement le cinéma et les magazines sportifs) et les rediffusions. L’analyse du réalisé 2012 doit ainsi tenir compte à la fois de cette redéfinition de l’assiette et des limites méthodologiques et juridiques exposées supra.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 21 -->
 
 ### NOMBRE DE PROGRAMMES AUDIO-DÉCRITS DIFFUSÉS EN SOIRÉE
 
@@ -496,7 +481,6 @@ Commentaires techniques Pour France 2 et France 3, la part d’audience de chacu
 - depuis 2011 : afin de travailler sur le même indicateur que le COM 2011-2015, la part d'audience de chacune des deux chaînes est rapportée à la part d'audience des nouveaux entrants de la TNT (nouvel indicateur « Chaînes TNT hors Médiamat Nat Historique 2012 » disponible dans les outils d'audience mis à disposition par Médiamétrie), à laquelle s’ajoute la part d’audience de France 5. Le second chiffre pour 2010 renvoie à la nouvelle méthode afin de permettre une comparaison à 2011. A noter : rectification d’erreurs matérielles figurant dans le RAP 2011 sur les données 2010 et 2011 pour France 4 et France 5. Sources des données : Médiamétrie, France Télévisions et COM 2011-2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 <!-- tableau id=p022-t138 pages=22 -->
 - **Titre** : Indicateur de suivi 2-1-2 : Structure de l’audience du groupe France Télévisions
@@ -533,7 +517,6 @@ Portées par des événements importants, tels que les élections présidentiell
 - Record également pour France 5, qui de 0,2 point, à 3,5 %. La chaîne dépasse W9 et devient la 6e chaîne nationale (elle était 7e en 2011), à seulement 0,1 point de TMC. Elle renforce tout particulièrement ses performances en avant soirée et en première partie de soirée. La structure d'âges des audiences de France Télévisions reste déséquilibrée au profit des seniors, même si ce déséquilibre a été légèrement réduit en 2012, grâce à de meilleures performances de France 2, France 3 et, surtout, à la progression de France 4 chez les publics de moins de 35 ans. Il s’agit néanmoins d’un phénomène classique pour un bouquet de service public d’avoir une audience plus âgée que les concurrents privés, uniquement orientés sur les cibles publicitaires, donc plus jeunes.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 23 -->
 
 ### TAUX DE PÉNÉTRATION DES SITES INTERNET
 
@@ -568,7 +551,6 @@ Dans l'attente de la clôture définitive des comptes sociaux 2012, qui est en c
 Commentaires techniques La fusion-absorption des antennes par la holding conduit à modifier le périmètre de référence, qui est désormais celui de l’entreprise commune. Le second chiffre indiqué pour 2008 correspond à ce changement. A compter de 2009, le périmètre retenu est uniquement celui de l’entreprise commune. Toutes les catégories de personnel non permanent sont prises en compte : contrats à durée déterminée (CDD) de droit commun, intermittents, cachetiers et pigistes. Sources des données : Télévisions et COM 2011-2015.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 3.2 : Part des ressources propres rapportées aux ressources totales
 
@@ -601,7 +583,6 @@ Les charges de personnel de l’entreprise commune ont progressé fortement en 2
 - une activité particulièrement intense des rédactions liée à la couverture des élections présidentielles et législatives.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 25 -->
 
 ### PART DES RESSOURCES PROPRES RAPPORTÉES AUX RESSOURCES TOTALES
 
@@ -618,7 +599,6 @@ La part des ressources propres dans les ressources totales (13,6 %) est en-deç�
 L’évolution à la baisse (- 9,5 M€ par rapport à 2011) des ressources propres hors publicité de France Télévisions résulte pour l’essentiel du recul de plus de 5,5 M€ des recettes de parrainage (61,8 M€ contre 67,3 M€ en 2011). Outre la dégradation du marché publicitaire déjà évoquée, la Charte du parrainage continue de produire ses effets. Pour éviter de donner aux téléspectateurs l'impression d’une présence commerciale excessive sur ses antennes, la société  avait décidé fin 2010, en en informant son conseil d'administration, alors que ses écrans de publicité classique connaissaient un fort remplissage, d’encadrer la diffusion de ces messages après 20h, quitte à renoncer à de potentielles recettes. La Charte du parrainage a ainsi été mise en œuvre le 1er janvier 2011. La dégradation du marché publicitaire a conduit la direction de l'entreprise à décider, en en informant son conseil d’administration, de suspendre les mesures d’auto-limitation mi-2012. On observe par ailleurs une diminution des recettes diverses (- 2,6 M€ par rapport à 2011), liée à une réduction du volume des échanges réalisés en outre-mer, ainsi qu’à une baisse du résultat du producteur (- 2,9 M€ par rapport à 2011), et au retour des filiales cinéma à l'équilibre en 2012 après un exercice 2011 qui avait été marqué par un résultat bénéficiaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -653,7 +633,6 @@ L’évolution à la baisse (- 9,5 M€ par rapport à 2011) des ressources prop
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 841 France Télévisions 27 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -680,7 +659,6 @@ L’évolution à la baisse (- 9,5 M€ par rapport à 2011) des ressources prop
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p028-t236 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -698,7 +676,6 @@ L’évolution à la baisse (- 9,5 M€ par rapport à 2011) des ressources prop
 (*) y.c. FDC et ADP
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 841 France Télévisions 29 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -719,7 +696,6 @@ L’évolution à la baisse (- 9,5 M€ par rapport à 2011) des ressources prop
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -760,7 +736,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -795,7 +770,6 @@ Dans le cadre du plan d’économies mis en place lors de la première loi de fi
 Il n’y a pas de réserve de précaution sur ce programme qui ne comporte qu’une action, « France Télévisions ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -912,14 +886,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^2]: 2 135 483 421 2 135 483 421 0
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31 décembre 2012.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -961,7 +933,6 @@ La loi n° 2009-258 du 5 mars 2009 relative à la communication audiovisuelle et
 Il est accompagné d’un plan d'affaires qui prévoyait sur l’ensemble de la période une croissance moyenne de 2,2 % par an de la ressource publique, une hausse modérée des recettes publicitaires des chaînes et une progression ambitieuse des recettes de diversification, tout en restant en cohérence avec les missions de service public du groupe. Cette trajectoire devait permettre de financer une croissance moyenne du coût des programmes de 2,8 % par an sur la période et une évolution mesurée des autres dépenses du diffuseur (0,4 % par an en moyenne). Cette trajectoire financière dégageait sur l’ensemble de la période un résultat d’exploitation positif et un résultat avant impôts à l’équilibre. Un certain nombre d’événements successifs ont toutefois sensiblement modifié ce modèle.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 35 -->
 
 - en tout premier lieu, France Télévisions a enregistré en 2012 une très nette dégradation de ses recettes publicitaires de l'ordre de 50 M€ par rapport aux prévisions du COM et de son budget ;
 
@@ -974,7 +945,6 @@ Il est accompagné d’un plan d'affaires qui prévoyait sur l’ensemble de la 
 Note importante : à la date de rédaction du présent rapport, les comptes de l’année 2012 n’ont pas encore été arrêtés par le conseil d’administration de France Télévisions. Les données financières présentées ici correspondent donc à la dernière prévision soumise au conseil d’administration du 21 décembre 2012. Le bilan n’est pas disponible, pour cette même raison. Depuis 2009, la dotation issue du présent programme est complétée par une dotation complémentaire, issue du programme 313 « Contribution à l’audiovisuel et à la diversité radiophonique » de la mission « Médias, livre et industries culturelles » du budget général, afin de compenser l'augmentation du coût net de service public consécutive à la suppression de la publicité après 20 heures. Le conseil d'administration de France Télévisions a adopté le budget 2012 le 5 janvier 2012. France Télévisions est désormais une entreprise très largement financée par des ressources publiques. Ces dernières s’élèvent en 2012 à 2 527,4 M€ HT (+ 2,5% par rapport à 2011), dont 2 091,6 M€ HT au titre du présent programme (2 135,5 M€ TTC) et 435,9 M€ HT au titre de la dotation complémentaire issue du budget général de l’État. A noter que cette progression est principalement due à un report de 28 M€ de crédits 2011 sur l'exercice 2012. Elles représentent ainsi plus de 87 % des recettes brutes du diffuseur (contre 85% en 2011). Par rapport au budget initial, un écart net de - 12 M€ est constaté. Cette réduction de la dotation publique de France Télévisions est liée aux impacts des annulations de crédits décidées courant 2012.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les recettes de publicité et de parrainage s’établissent à 371 M€, en baisse de 52,7 M€ par rapport à 2011, et de 54 M€ par rapport au budget initial. Par rapport à l’année précédente, la baisse des recettes publicitaires sur les chaînes du groupe (- 12,7 %) apparaît plus importante que la baisse globale du marché sur l’année 2012 (- 4,5 % selon IREP – France Pub). Les données du marché indiquent par ailleurs un recul des investissements 2012 sur les chaînes historiques, qui augmenteraient en revanche sur la TNT ; la baisse des recettes de FTV reste plus importante que celle des chaînes historiques (de l’ordre de - 7%). Au-delà de la dégradation sensible de la conjoncture économique, partagée par tous les acteurs, cette moindre performance de FTV peut être en partie expliquée par un phénomène de concentration des investissements des annonceurs sur un nombre de plus en plus réduit de diffuseurs (la part des groupes d'annonceurs n'ayant recours qu'à un seul diffuseur historique a augmenté en 2012 de 3,6 points, à 38,6 %), et surtout sur les soirées. Ainsi, pour les chaînes historiques, la part de la journée a diminué en 2012 respectivement de - 1,6 point en investissement brut (48,5 %) et de 1,7 point en volume horaire des messages (77 %). Les prélèvements (commission de régies, versement au compte de soutien, versement aux sociétés d’auteurs et taxe sur les salaires) sont en baisse à 345,4 M€, du fait de la baisse des ressources brutes. Les recettes nettes disponibles s’établissent donc à 2 555,1 M€, en hausse de 9,0 M€ (+ 0,4 %) par rapport à 2011, mais en retrait de 52,5 M€ (- 2,0 %) par rapport au budget. Face à cette baisse de plus de 50 M€ de ses ressources nettes disponibles, liée principalement à la très forte diminution de ses recettes publicitaires, l'entreprise n'est parvenue à ajuster ses charges opérationnelle que de - 20,4 M€ par rapport au budget. Par ailleurs, il est à noter que ces économies ont principalement porté sur le programme national, c'est à dire sur les achats de programmes, tandis que les autres charges du diffuseur, qui correspondent à des coûts de structure, continuaient à progresser.
 
@@ -989,12 +959,10 @@ Le coût des programmes est de 2 112,6 M€, en hausse de 36,2 M€ (+ 1,7 %) pa
 - Programme régional : 574,1 M€ (+ 5,1 M€ / budget, soit + 0,9 % ; + 30,5 M€ / 2011, soit + 5,6 %) Le coût de grille du programme régional s’établit à 574,1 M€, en progression de 5,6 % par rapport à 2011, en raison du développement du volume de programmes régionaux sur France 3 et du renforcement des Outre-mer Première. Alors que des économies étaient prévues en cours d’année pour 4 M€, le débord de 5,1 M€ par rapport au budget (569,0 M€) est imputable au coût des grilles des Outre-mer 1res, lié notamment aux difficultés rencontrées dans la mise en œuvre progressive de la politique de circulation des programmes prévue au profit des chaînes 1res, et surtout à l’impact de l’harmonisation des méthodes comptables au sein de l’entreprise unique, qui a conduit à faire converger vers les normes communes au reste du groupe les durées d’amortissements des équipements de l’outre-mer.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 37 -->
 
 Au stade de la prévision, la masse salariale de l’entreprise unique (c'est-à-dire sans les filiales) issue des comptes consolidés, s'établit à 915,8 M€ en 2012. Elle est globalement en ligne (+ 0,1 %) avec le budget 2012 (914,9 M€) et progresse de 55,7 M€ (+ 6,5 %) par rapport à 2011 (859,2 M€), notamment en raison des charges liées à la révision des accords collectifs (coûts de transposition dans la nouvelle grille de rémunération et coûts d'harmonisation). L'année 2012 a été marquée par une forte dérive des effectifs au 1er semestre, corrigée au cours du 2e semestre, avec un passage de 10 652 ETP (équivalents temps plein) en moyenne sur le premier semestre à 10 329 ETP en moyenne sur le second semestre, contre un budget à 10 404 ETP. Cette inflexion commencée en période estivale s'est poursuivie à la rentrée de septembre par la mise en œuvre des premières mesures de précaution, en particulier avec l'arrêt de plusieurs programmes sur certaines antennes régionales des France 3. Par rapport à 2011, les effectifs moyens sur l’année progressent ainsi de +87 ETP (+ 0,8 %) pour s’établir à 10 484 ETP. Les coûts techniques de diffusion sont en économie de 8,5 M€ par rapport au budget. Cet écart favorable correspond principalement à une révision à la baisse des coûts initialement budgétés sur la diffusion terrestre en métropole (- 3,9 M€ dont - 2,8 M€ au titre du seul multiplexe GR1 et - 0,5 M€ sur le multiplexe R5), à une économie de 1,6 M€ liée à l’arrêt des GIP, à un boni estimé à 0,7 M€ sur le transport et les capacités satellitaires Outre-mer concernant, pour l’essentiel, les satellites Atlantique et Indien. Le solde correspondant pour l’essentiel à des annulations de charges provisionnées en 2011. Les autres résultats opérationnels liés aux activités de diversification de France Télévisions (producteur, gestion de droit, régie…) s’établissent à 33,4 M€, en retrait de 8,3 M€ par rapport à 2011 (- 19,9 %) et de 6,4 M€ par rapport au budget 2012 (38,2 M€). Cette évolution est essentiellement liée à la révision à la baisse du chiffre d’affaires publicitaire qui se traduit par une diminution significative de la commission de régie de FTP. Le résultat financier s’élève à - 4 M€, en légère amélioration par rapport à la prévision initiale (- 5 M€). Compte tenu de la mise en œuvre limitée du plan d’économies (cf. supra), le résultat avant impôt est déficitaire à hauteur de 34,5 M€. Il faut toutefois souligner que le décalage éventuel sur 2013 de dépenses exceptionnelles et non reconductibles, prévues au budget 2012 pour financer les coûts de transition vers l’entreprise unique, pourrait en définitive techniquement rapprocher France Télévisions de l’équilibre en 2012.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p038-t125 pages=38 -->
 | Compte de résultat métier prévisionnel de France Télévisions › (en millions d’euros Hors Taxes) | Réel 2011 | Budget 2012 › CA 5/01/2013 | Prévision › 2012 › CA › 21/12/2012 | Évolution 2012/2011 › Écart | Évolution 2012/2011 › Évolution | Évolution prév/budget 2012 › Écart | Évolution prév/budget 2012 › Évolution |
@@ -1059,7 +1027,6 @@ Au stade de la prévision, la masse salariale de l’entreprise unique (c'est-à
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 842 -->
 
 # ARTE France
 
@@ -1077,7 +1044,6 @@ Au stade de la prévision, la masse salariale de l’entreprise unique (c'est-à
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1106,7 +1072,6 @@ Conformément aux dispositions de l'article 53 de la loi n° 86-1067 du 30 septe
 Le présent rapport analyse la performance (RAP) d’ARTE France relativement aux trois objectifs identifiés dans le projet de performance 2012, cohérents avec les engagements du COM. Toutefois, certains des indicateurs, définis avant la signature du COM 2012-2016, ont dû être revus à l’occasion du projet annuel de performance 2013 afin de mieux correspondre aux objectifs stratégiques de l’entreprise retenus pour le COM 2012-2016.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 842 ARTE France 41 -->
 
 L’année 2012 constitue la première année d’application du COM 2012-2016 et de la mise en œuvre de la stratégie définie dans ce cadre. Le bilan est positif et l'ensemble des objectifs fixés atteint. Les investissements dans les œuvres audiovisuelles et cinématographiques, considérés comme une priorité pour ARTE France, sont à la hauteur des ambitions. Confirmant son statut de média de référence pour la culture et la création européenne, ARTE France a investi plus de 124 M€ dans les programmes en 2012 (contre 107,7 M€ en 2011), dont 70 % en production d’œuvres de fiction, cinéma, documentaire et spectacle. La mise en ligne, en janvier 2012, de la nouvelle grille de programmes a permis à la chaîne de renouer avec les audiences, tout en restant fidèle à son exigence de qualité des programmes, et à ses missions et valeurs culturelles et européennes. Dans un contexte de concurrence accrue (avec notamment l'arrivée de six nouvelles chaînes sur la TNT), ARTE enregistre ainsi une progression de 20 % de son audience, avec 1,8 % de part d’audience en 2012 sur la tranche horaire 3h-27h contre 1,5 % en 2011. ARTE a poursuivi ses développements numériques et veillé à enrichir fortement son offre sur Internet, confirmant ainsi son rôle de pionnier dans le domaine. En 2012, ARTE s'est notamment attachée à renforcer la télévision de rattrapage (Arte +7), favoriser la montée en charge des plateformes web existantes (Arte Live web et Arte Créative) et à venir (Arte Future), et proposer des formes innovantes de programmes hybrides. Il en a résulté une forte progression de l'audience Internet : + 28 % par rapport à 2011 avec 8,3 millions de visites en moyenne mensuelle en 2012. Enfin, en 2012, ARTE France a poursuivi ses efforts pour optimiser sa gestion et maîtriser ses dépenses notamment en ce qui concerne les charges de personnel et les frais de structures et de fonctionnement. Les objectifs en la matière sont atteints, permettant à ARTE de consacrer l'ensemble des marges de manœuvre possibles aux investissements dans les programmes. ARTE France fait partie d’une structure tripolaire comprenant la société anonyme (SA) ARTE France, la société allemande ARTE Deutschland et le groupement européen d'intérêt économique (GEIE) constitué par les deux sociétés précédentes et dont le siège se trouve à Strasbourg. ARTE France et ARTE Deutschland sont chargées de fournir les programmes que diffuse ARTE GEIE. Note : La clôture des comptes d'ARTE France n'est pas définitive à la date de rédaction de ce RAP 2012 et les chiffres présentés ci-dessous n'ont pas été validés par les commissaires aux comptes de la société. L’année 2012 est la première année d'exécution du COM 2012-2016). Certains des indicateurs présentés dans le rapport annuel de performance (RAP) ci-dessous ont été revus à l’occasion du projet annuel de performance 2013 afin de mieux correspondre aux objectifs stratégiques de l’entreprise retenus pour le COM 2012-2016. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1123,7 +1088,6 @@ L’année 2012 constitue la première année d’application du COM 2012-2016 e
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ### INDICATEUR 2.2 Audience multimédia d’Arte : nombre de visites du site Internet par jour
 
@@ -1134,7 +1098,6 @@ L’année 2012 constitue la première année d’application du COM 2012-2016 e
 ### INDICATEUR 3.2 Part des frais de structures dans les ressources
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1179,7 +1142,6 @@ Commentaires techniques Part des investissements dans la création audiovisuelle
 Commentaires techniques Part des œuvres de création européenne (fiction, cinéma, animation, documentaire, spectacle vivant) dans les œuvres diffusées. Pour des raisons techniques, le calcul de ce quota est légèrement différent de celui prévu par la réglementation française, à laquelle ARTE n’est pas soumise : le volume horaire des œuvres est approché en retirant l’information et les magazines d’information, mais pas les autres magazines. Réalisation 2012 : La part des œuvres de création européenne dans les œuvres diffusées se maintient à un niveau important conformément aux missions d’ARTE et à son objectif de demeurer un média de référence dans le domaine de la culture européenne (indicateur 6 du COM). Sources des données : ARTE France.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 1.2 : Part des dépenses de programmes dans les dépenses totales
 
@@ -1234,7 +1196,6 @@ S'agissant de la réalisation 2010, la valeur du réalisé 2010 a été actualis
 Jusqu’en 2011, un certain nombre de programmes non éligibles au sous-titrage, tels que des la retransmission de concerts de musique classique, étaient pris en compte au dénominateur dans le calcul de cet indicateur. À partir de 2012, ne sont pris en compte dans la cible que les programmes éligibles à l'obligation de sous-titrage pour les sourds et malentendants. Dans son COM pour 2012-2016, ARTE France réaffirme l'objectif de sous-titrage à qualité constante de 100% des programmes éligibles et définit précisément le périmètre des programmes éligibles. Sources des données : ARTE GEIE.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 45 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1279,7 +1240,6 @@ Commentaires techniques
 Pourcentage des téléspectateurs de 15 ans et plus ayant regardé la chaîne pendant au moins quinze minutes non consécutives dans la semaine. Ce pourcentage est calculé sur la base du panel de Médiamétrie, qui a évolué pour prendre en compte l’équipement croissant des foyers en exclusif TNT et en réception ADSL. Sources des données : Médiamétrie.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 <!-- tableau id=p046-t127 pages=46 -->
 - **Titre** : Indicateur de contexte 2-1-1 : Structure de l’audience d’ARTE en France
@@ -1326,7 +1286,6 @@ Le poids des 25-49 ans dans le public d’ARTE reste inférieur à la moyenne de
 Sur Internet, l’audience d’ARTE a progressé de +28 % par rapport à 2011, confirmant le positionnement d'ARTE comme acteur culturel majeur sur Internet, tant sur la télévision de rattrapage, la vidéo à la demande, les plate-formes (ARTE Live Web, ARTE Créative) qu’en web création.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 47 -->
 
 En 2012, le trafic mensuel sur les sites de la chaîne  (Arte.tv, arte live web, arte radio, arte pro, arte creative, arte vod, arte boutique) s’est élevé à 8,3 millions de visites, et 29,2 millions de pages vues. En novembre 2012, l’offre d’ARTE Web a enregistré une audience record de 11 millions de visites et 35,5 millions de pages vues. 47,7 % de l’audience web d’ARTE est réalisée côté francophone et 42,5 % côté germanophone.
 
@@ -1373,7 +1332,6 @@ Pour l’année 2012, et dans la continuité des résultats des années antérie
 Les dépenses de personnel d’ARTE France sont relativement maîtrisées. La part des charges de personnel dans les dépenses totales (7,3 %) diminue sensiblement en 2012 (- 0,8 point) et retrouve le niveau constaté deux ans auparavant
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 (2010) en raison d’une gestion rigoureuse des vacances de postes et de la politique de remplacement. Des dépassements sur les charges de personnel ont été observés en 2011 mais correspondent à une situation exceptionnelle en raison de la période de transition liée au renouvellement de l'équipe dirigeante. Les effectifs en équivalent temps plein diminuent légèrement en 2012 et s’élèvent à 235,6 ETP contre 239,5 ETP en 2011.
 
@@ -1382,7 +1340,6 @@ Les dépenses de personnel d’ARTE France sont relativement maîtrisées. La pa
 Les frais de structure sont en diminution sensible. ARTE France a notamment procédé, sans attendre l'échéance, à une renégociation de son bail immobilier auprès du propriétaire. Cette démarche a abouti à une baisse annuelle par rapport à la trajectoire de charges locatives du précédant contrat, dès 2012, de 0,46 M€. En 2012, cela représente une baisse globale de 7,3 % par rapport à 2011 sur les postes services communs et administration générale. Les dépenses hors programmes font ainsi l’objet d’une gestion rigoureuse au sein d’ARTE France. Les résultats 2012 attestent de l’efficacité de cette démarche dont la finalité est de consacrer toutes les marges de manœuvres possibles aux investissements dans les programmes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1417,7 +1374,6 @@ Les frais de structure sont en diminution sensible. ARTE France a notamment proc
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1444,7 +1400,6 @@ Les frais de structure sont en diminution sensible. ARTE France a notamment proc
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 51 -->
 
 <!-- tableau id=p051-t236 pages=51 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1462,7 +1417,6 @@ Les frais de structure sont en diminution sensible. ARTE France a notamment proc
 (*) y.c. FDC et ADP
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1483,7 +1437,6 @@ Les frais de structure sont en diminution sensible. ARTE France a notamment proc
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1516,7 +1469,6 @@ Dans le cadre du plan d’économies mis en place lors de la première loi de fi
 Il n’y a pas de réserve de précaution sur ce programme qui ne comporte qu’une action, « ARTE France ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1633,14 +1585,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^268]: 268 145 230 268 145 230 0
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 55 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31 décembre 2012.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1678,7 +1628,6 @@ Cela s’est traduit en 2012 par :
 Cette nouvelle politique éditoriale connaît un premier bilan positif. La part d’audience en 2012 s’établit à 1,8 % en nette hausse de 20 % par rapport à 2011 (1,5 %). Elle a progressé régulièrement tout au long de l’année, dans un contexte de concurrence accrue (avec l'arrivée notamment de 6 nouvelles chaînes de la TNT gratuites).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 57 -->
 
 ### B. Le renforcement de l’offre numérique d’ARTE qui devient un média antenne-web.
 
@@ -1699,7 +1648,6 @@ La réussite de cette stratégie suppose en outre :
 En 2012, une dotation publique de 262,63 M€ HT (268,15 M€ TTC) a été allouée à ARTE France, ce qui correspond à une progression de 16,0 M€ HT (+ 6,5 %) par rapport à 2011. Elle est inférieure de 2,0 M€ à la dotation prévue par la trajectoire financière du COM 2012-2016 (264,63 M€ HT / 270,18 M€ TTC). Dans le détail, la dotation de LFI 2012 est inférieure de 1,0 M€ HT par rapport à l’annuité 2012 du COM, car ARTE France a contribué à cette hauteur à l’effort prévu sur l’audiovisuel public par le plan de retour à l’équilibre des finances publiques dans le cadre de l’examen du PLF 2012. En LFR du 14 mars 2012, la dotation a été à nouveau réduite de 1,0 M€ en AE=CP. À l’issue d’une année 2012 particulièrement active du point de vue éditorial, la société affiche au titre de l’exercice 2012 un résultat budgétaire équilibré. Le résultat courant avant impôt est de 1,3 M€ et un résultat net comptable de 0,7 M€ après impôts. La société s’est efforcée, en cours d’année, de rechercher des économies sur la partie hors programmes pour maintenir une trajectoire d’investissements dans les programmes conforme aux obligations d’investissement dans la création et aux engagements du COM accompagnant la nouvelle stratégie d’ARTE France. Ces économies atteignent, à fin 2012, un niveau de 4,6 M€ (répartis comme suit : 3,4 M€ sur les dépenses liées aux programmes, essentiellement sur les coûts de diffusion ; 0,07 M€ sur la subvention au GEIE ; 0,59 M€ sur les frais de personnel ; 0,57 M€ sur les frais de structure) pour maintenir une trajectoire d’investissements dans les programmes conforme aux obligations d’investissement dans la création et aux engagements du COM accompagnant la nouvelle stratégie d’ARTE France. Ces économies ont été orientées prioritairement vers les investissements dans les programmes (+ 1,1 M€ par rapport au budget initial 2012) et ont permis de compenser à hauteur de 0,14 M€ des recettes non réalisées en 2012. En 2012, un prélèvement sur fond de roulement à hauteur de 3,38 M€ était initialement prévu, mais ces économies ont permis de limiter ce montant à 0,09 M€. La masse salariale s'élève à 21,5 M€ pour un effectif de 235,6 équivalents temps plein (ETP) à fin 2012 contre 239,5 ETP au 31 décembre 2011. Cet écart s'explique par le remplacement en cours de plusieurs postes vacants en 2012.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p058-t165 pages=58 -->
 - **Titre** : Les comptes sociaux ne seront définitivement approuvés qu'en juin 2013. En voici la version provisoire, d’abord sous forme de tableau budgétaire, puis sous forme de compte de résultat par natures :
@@ -1736,7 +1684,6 @@ En 2012, une dotation publique de 262,63 M€ HT (268,15 M€ TTC) a été allou
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 59 -->
 
 <!-- tableau id=p059-t123 pages=59 -->
 | C O M P T E D E R E S U L T A T › E X P L O I T A T I O N | C O M P T E D E R E S U L T A T | C O M P T E D E R E S U L T A T | C O M P T E D E R E S U L T A T | EXERCICE 2012 › FRANCE | EXERCICE 2012 › EXPORT | EXERCICE 2012 › TOTAL | 2011 › TOTAL |
@@ -1791,7 +1738,6 @@ En 2012, une dotation publique de 262,63 M€ HT (268,15 M€ TTC) a été allou
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p060-t113 pages=60 -->
 | COMPTE DE RESULTAT ( SUITE ) | + | 2012 | 2011 |
@@ -1815,7 +1761,6 @@ En 2012, une dotation publique de 262,63 M€ HT (268,15 M€ TTC) a été allou
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 61 -->
 
 <!-- tableau id=p061-t113 pages=61 -->
 | A C T I F 2012 › A C T I F I M M O B I L I S E | A C T I F 2012 | A C T I F 2012 › BRUT | A C T I F 2012 › AMORT. ET PROV. | A C T I F 2012 › NET | 2011 › NET |
@@ -1874,7 +1819,6 @@ En 2012, une dotation publique de 262,63 M€ HT (268,15 M€ TTC) a été allou
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p062-t113 pages=62 -->
 | P A S S I F | + | 2012 | 2011 |
@@ -1916,7 +1860,6 @@ En 2012, une dotation publique de 262,63 M€ HT (268,15 M€ TTC) a été allou
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 843 -->
 
 # Radio France
 
@@ -1934,7 +1877,6 @@ En 2012, une dotation publique de 262,63 M€ HT (268,15 M€ TTC) a été allou
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1969,7 +1911,6 @@ Comme le prévoit l’article 53-I de la loi n° 86-1067 du 30 septembre 1986 re
 - la maîtrise de l’emploi et de la masse salariale, et l’optimisation de la gestion. En 2012, Radio France a confirmé sa capacité à proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global. La démarche de renforcement de l’identité des antennes du groupe prévue au COM 2010-2014 s'est poursuivie et a porté ses fruits en matière d'audiences. Radio France a enregistré, en 2012, une hausse de son audience cumulée de 0,8 point (à 26,8 %), gagné 480 000 auditeurs par rapport à 2011 et touche chaque jour 14,1 millions de personnes. Le groupe a poursuivi sa stratégie de déploiement sur autres supports d'écoute et, en 2012, le nombre de téléchargements de podcasts a dépassé 8,3 millions, en hausse de 14,6 % sur un an. La situation financière de Radio France demeure maîtrisée en 2012. La part des charges de personnel dans les charges d'exploitation est maintenue à un niveau conforme aux objectifs. La part des ressources propres dans les ressources totales respecte également les prévisions mais affiche une baisse continue depuis 2009. Enfin, les travaux du chantier de réhabilitation, engagés en juin 2008, se sont poursuivis en 2012 avec l'engagement des travaux sur la phase 2 du chantier (réhabilitation de la partie du bâtiment recevant du public) - avec 4 mois de retard cependant - tandis que se poursuit la construction de l'auditorium engagée fin 2011. La réouverture au public de la Maison de Radio France est prévue à l’automne 2014. Premier groupe radiophonique français, Radio France produit et diffuse sept chaînes généralistes, thématiques et de proximité : France Inter, France Info, France Culture, France Musique, France Bleu, Le Mouv’ et FIP. Le positionnement de ces chaînes répond à chacune des missions énoncées à l’article 25 du cahier des missions et des charges de Radio France. Par ailleurs, Radio France développe fortement son offre dans l'environnement numérique. Enfin, Radio France est un acteur culturel de premier plan, du fait de la programmation de ses chaînes, mais aussi grâce à ses quatre formations musicales et à ses activités d'édition. Note : Les éléments donnés ici sont issus des projets de comptes et rapport de gestion 2012. A la date d’élaboration du RAP 2012, la clôture des comptes de Radio France n'est pas effective. Ces éléments n’ont pas encore été présentés ni approuvés par les organes sociaux de Radio France, et doivent donc être considérés comme provisoires. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 843 Radio France 65 -->
 
 ### OBJECTIF 1 Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global
 
@@ -1992,7 +1933,6 @@ Comme le prévoit l’article 53-I de la loi n° 86-1067 du 30 septembre 1986 re
 ### INDICATEUR 3.2 Part des ressources propres dans les ressources totales
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2036,7 +1976,6 @@ La méthodologie de calcul du volume d’heures produites et diffusées a été 
 Sources des données : Radio France, rapports de gestion pour les données 2010 et 2011, COM 2010-2014 (qui ne comporte toutefois pas de cibles pour cet indicateur).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 67 -->
 
 ### INDICATEUR 1.3 : Part de l’offre des antennes proposée en délinéarisé
 
@@ -2082,7 +2021,6 @@ En 2012, le « volume d’heures produites et diffusées, rapporté au total des
 En 2012, la « part de l’offre des antennes proposée en délinéarisé » affiche une performance supérieure à 2011. L’offre de programmes en « podcast » s'élargit (+ 46 % sur un an) ; elle est très supérieure à la cible 2014. L’offre de programmes en écoute à la demande est en légère augmentation (+ 3,5 %), et permet à Radio France d’atteindre la cible pour 2014.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Cette progression est la conséquence de la signature d’accords avec les Société civile des Producteurs Phonographiques (SCPP) et Société des Producteurs de Phonogrammes en France (SPPF). Ces accords ont pris effet au 1er janvier 2012 pour une durée de 3 ans. Ils permettent à Radio France de développer une offre multimédia globale, enrichie des émissions musicales dans le respect des droits des auteurs et des droits voisins des artistes interprètes et des producteurs. Grâce à ces accords, Radio France peut mettre en ligne ses émissions préalablement diffusées contenant des phonogrammes des membres de la SCPP ainsi que ceux produits ou représentés par des labels indépendants. Le public est ainsi en mesure d’écouter ces émissions à la demande de manière illimitée, de les télécharger et de les « podcaster » pendant une durée d'un an à compter de leur diffusion à la radio. OBJECTIF n° 2 : S’adresser au public le plus large dans un environnement numérique
 
@@ -2130,7 +2068,6 @@ Sources des données : Médiamétrie (étude 126 000 radio pour France Inter, Fr
 Commentaires techniques Part de l’audience de France Inter et de France Bleu au sein de l’audience des stations généralistes (RTL, France Inter, Europe 1, France Bleu, RMC et Sud Radio)  sur un jour moyen (sur les 13 ans et plus, de 5h à 24h, du lundi au vendredi). La période de référence est de janvier à décembre.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 69 -->
 
 <!-- tableau id=p069-t143 pages=69 -->
 - **Titre** : Sources des données : Médiamétrie étude 126 000 radio et rapports d’exécution des COM 2006-2009 et COM 2010-2014. Indicateur de contexte 2-1-2 : Structure de l’audience
@@ -2162,7 +2099,6 @@ Le nombre de téléchargements comptabilise le nombre de fois où l’appel à u
 L’audience cumulée de France Inter progresse de 0,4 point à 10,9 %, celle de FIP de 0,3 point à 2,3 % et celle de France Bleu de 0,2 point à 7,3 %. France Info cède 0,1 point à 8,9 %, de même que le Mouv’ à 0,4 %. L’auditoire sur 3 semaines de France Culture (8,6 %) et celui de France Musique (10,7 %) demeurent stables. France Musique et le Mouv’ n’atteignent pas les cibles fixées. À la suite de la modification de la grille, France Musique est néanmoins en phase de progression et de fidélisation de nouveaux auditeurs. Depuis la vague de sondages d'avril-juin 2012, les audiences de la chaîne sont en hausse et ont atteint 1,7 % d'audience cumulée quotidienne en novembre-décembre 2012. Avec 0,4 % d'audience cumulée en 2012, les résultats du Mouv’ sont très en deçà de la cible du PAP (1,5 %) et de l'ambition affichée par le COM 2010-2014. Ils confirment le recul d'audience continu observé sur 3 ans (- 0,2 point en 2010 et - 0,2 point en 2011). Le changement de positionnement de la station, opéré depuis 2010, et les changements sur les grilles de rentrée 2010 et 2011 ne sont pas marqués par un succès d'audience à ce jour. Radio France explique cette situation par le fait que Le Mouv’ se situe toujours dans une logique de recrutement d’auditeurs et d’affirmation de sa nouvelle identité, ce qui nécessite du temps. Par ailleurs, la chaîne cible en priorité un public jeune, naturellement tourné vers les nouvelles technologies dont les indicateurs sont, eux, à la hausse. L’audience cumulée des 35-49 ans est stable en 2012 par rapport à 2011, bien qu'en baisse de 6 % par rapport en 2008. L'audience des 13-34 ans subit une érosion progressive plus marquée depuis 2008 (- 12 % en 4 ans) du fait notamment des nouveaux modes d’écoute de cette tranche d’âge. Afin de s’adapter à cette évolution de la consommation du média radio, Radio France a fait des nouveaux médias l’axe prioritaire de son développement, notamment en direction de publics plus jeunes. La stratégie mise en place en 2011 commence à porter ses fruits et les audiences des chaînes sur les nouveaux supports sont en progression constante.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### NOMBRE DE PODCASTS TÉLÉCHARGÉS
 
@@ -2205,7 +2141,6 @@ Sources des données : Radio France, comptes 2010 et 2011 et projet de comptes 2
 La situation financière de Radio France demeure maîtrisée en 2012, avec des indicateurs de performance conformes aux cibles fixées, et ce en dépit d’un marché publicitaire difficile. Ils traduisent la volonté de l’entreprise de maîtriser ses différents postes de charges, en particulier sa masse salariale.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 71 -->
 
 ### PART DES CHARGES DE PERSONNEL DANS LES CHARGES D’EXPLOITATION
 
@@ -2226,7 +2161,6 @@ Ce résultat est cependant légèrement inférieur à 2011 (- 0,1 pt) car les re
 Il est toutefois à noter que, malgré une diminution des recettes publicitaires (- 2,1 %) et des recettes immobilières (-4,9 %), la croissance des ressources propres est nettement plus forte en 2012 (+ 1,7 %) qu'en 2011 (+ 0,05 %). Ceci s'explique grâce à un affinement de la méthodologie de comptabilisation des recettes. En effet, jusqu'à 2011, les recettes de contractants dans le cadre des tournées des orchestres étaient comptabilisées globalement dans les transferts de charges et ne rentraient pas dans le calcul du chiffre d'affaires. À partir de la clôture 2012, seules les recettes pouvant être justifiées par des factures de charges équivalentes sont comptabilisées en transfert de charges, les autres recettes passant dorénavant en participations forfaitaires et donc incluse dans le chiffre d'affaires.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2261,7 +2195,6 @@ Il est toutefois à noter que, malgré une diminution des recettes publicitaires
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 73 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2288,7 +2221,6 @@ Il est toutefois à noter que, malgré une diminution des recettes publicitaires
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p074-t236 pages=74 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2306,7 +2238,6 @@ Il est toutefois à noter que, malgré une diminution des recettes publicitaires
 (*) y.c. FDC et ADP
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 75 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2335,7 +2266,6 @@ Il est toutefois à noter que, malgré une diminution des recettes publicitaires
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2361,7 +2291,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 77 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2394,7 +2323,6 @@ Dans le cadre du plan d’économies mis en place lors de la première loi de fi
 Il n’y a pas de réserve de précaution sur ce programme qui ne comporte qu’une action, « Radio France ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2511,14 +2439,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^622]: 622 973 360 622 973 360 0
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 79 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31 décembre 2012.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2546,7 +2472,6 @@ L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’es
 Dans un contexte de forte actualité politique nationale, le média radio a enregistré en 2012 une audience cumulée de 82,3 %, gagnant ainsi 500 000 auditeurs. Radio France a participé à cette progression puisqu’elle a rassemblé autour de ses antennes 14,1 millions de personnes, soit 480 000 de plus qu’en 2011. L'audience cumulée s'établit à 26,8 %, en hausse de 0,8 point sur un an. La part d’audience du groupe s’élève à 23,5 %, la meilleure depuis 2003. Cette dynamique a été particulièrement marquée pour France Inter et France Bleu, mais elle a également bénéficié à France Culture et France Musique, les autres chaînes - notamment France Info, qui fêtait son 25e anniversaire en 2012 - stabilisant globalement leur audience. Ce succès traduit le travail opéré de façon permanente sur l’adaptation des grilles de programmes, leur diversité et leur cohérence ainsi que sur la réactivité de l’antenne et sa proximité des auditeurs, l’accent étant mis sur des opérations de décentralisation porteuses en termes de visibilité, qu’elles aient lieu à l’occasion de festivals, d’une actualité ou de façon plus régulière  (tour de France de France Inter, « 24 heures » de France Culture, décentralisations de France Musique à Madrid ou à Lille). En ce qui concerne les nouveaux médias, les orientations impulsées en 2011 ont été développées autour des quatre pôles créés à la direction des nouveaux médias  (éditorial, projets, production technique et marketing) , permettant d’une part la mise en ligne de nouveaux sites (notamment sur les concerts des formations musicales et une webradio étudiante pour France Culture) ainsi que la livraison du nouveau site web pour le réseau France Bleu, et d’autre part le développement de productions documentaires destinées spécifiquement aux sites. Ces développements ont été accompagnés, en termes de gestion des ressources humaines, par la poursuite des négociations d’un nouvel accord collectif pour les personnels techniques et administratifs, interrompues par la négociation d’un protocole de déroulement des élections professionnelles. En parallèle la direction et les représentants du personnel ont travaillé sur les conséquences du développement des nouveaux médias en matière de définition des  nouveaux métiers, d’évolution de métiers historiquement au cœur de l’activité de l’entreprise, des besoins de formation et d’équipements qu’ils impliquent. Si un accord n’a pas pu être signé sur ces différents points, la direction de la société a néanmoins mis en place les moyens nécessaires au développement de cette activité. Pour optimiser ses achats, la société a mis en place une direction des achats, dont le travail et la montée en puissance sur 2012 ont commencé à porter leurs fruits en fin d’année. Ils devraient permettre d’enregistrer à moyen terme des économies liées notamment aux renégociations et la mise en place de nouvelles stratégies d’achats. Enfin, en ce qui concerne le chantier de réhabilitation, Radio France a assuré le suivi des ouvrages des premières phases livrées en 2011 (parking, tour, radiale et petite couronne), avec la levée de la grande majorité des réserves pendant l’année de garantie de parfait achèvement. Elle a négocié une évolution du marché de maîtrise d’œuvre qui s’avérait indispensable au regard de l’évolution de l’opération et des difficultés rencontrées depuis deux ans. Elle a fait le point avec l’ensemble des entreprises sur leurs réclamations et le calendrier de leurs interventions. Dans le même temps, les travaux sur l'auditorium, engagés fin 2011, se sont poursuivis. La phase 2 du chantier (construction de l’auditorium et réhabilitation de la partie du bâtiment recevant du public) a été engagée, à plein régime, en mai 2012, avec quatre mois de retard. L'établissement recevant du public devrait pouvoir être mis en service en 2013 tandis que la réouverture au public de la Maison de Radio France est prévue à l’automne 2014.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 81 -->
 
 ### 2. LES COMPTES DE RADIO FRANCE EN 2012 : UN EXERCICE MARQUÉ PAR LA CONTRIBUTION DE RADIO FRANCE AU PLAN DE RETOUR À L’ÉQUILIBRE DES FINANCES PUBLIQUES ET À UN EFFORT ACCRU DE MAÎTRISE DE SES CHARGES.
 
@@ -2557,7 +2482,6 @@ Note : les éléments donnés ici sont issus des projets de comptes et rapport d
 - une diminution de 0,1 M€ des dotations aux amortissements et aux provisions, nettes des reprises de provisions et des subventions d’investissement virées au compte de résultat. En effet, les dotations sont en hausse de 2,7 M€ en raison de l'effet en année pleine de la mise en service intervenue courant 2011 des immobilisations du parking et de la phase 1 des travaux de la réhabilitation. Les reprises et subventions d’investissement virées au compte de résultat connaissent pour leur part une hausse de 2,8 M€ par rapport à 2011. Le résultat financier 2012 s’élève à 2,0 M€, en baisse significative par rapport à 2011 (- 2,7 M€). Cette diminution est principalement à mettre en lien avec la cession en 2011 de placements financiers, arrivés à échéance, ayant généré une plus-value de 3,1 M€. Toutefois le niveau reste élevé en raison du volume important des placements, permis par les retards de décaissements sur le chantier de réhabilitation. Le résultat exceptionnel (déduction faite des subventions virées au compte de résultat réintégrées dans les produits d’exploitation) s’élève à - 1,0 M€. Il était positif à 0,5 M€ en 2011. Après déduction de l’impôt sur les sociétés, pour 4,3 M€, l’entreprise dégage sur l’exercice un résultat net de 3,1 M€. La trésorerie nette au 31 décembre 2012 s'établit à 61,8 M€ contre 64,7 M€ au 31 décembre 2011.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p082-t338 pages=82 -->
 - **Titre** : Les principales données financières issues du projet de comptes 2012 sont présentées ci-après :
@@ -2589,7 +2513,6 @@ Note : les éléments donnés ici sont issus des projets de comptes et rapport d
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 83 -->
 
 Les investissements hors réhabilitation se sont élevés à 20,3 M€ en 2012 (en ligne avec le budget).
 
@@ -2612,7 +2535,6 @@ Les investissements hors réhabilitation se sont élevés à 20,3 M€ en 2012 (
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p084-t142 pages=84 -->
 - **Titre** : BILAN - ACTIF
@@ -2667,7 +2589,6 @@ Les investissements hors réhabilitation se sont élevés à 20,3 M€ en 2012 (
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 844 -->
 
 # Contribution au financement de l’action audiovisuelle extérieure
 
@@ -2684,7 +2605,6 @@ Les investissements hors réhabilitation se sont élevés à 20,3 M€ en 2012 (
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2703,7 +2623,6 @@ Le programme 844 « Contribution au financement de l’action audiovisuelle ext�
 - enfin, la mise en œuvre du plan stratégique de TV5 Monde a permis de renforcer la distribution de la chaîne, de consolider ses audiences et de proposer une offre média global riche et nourrie.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 Contribution au financement de l’action audiovisuelle extérieure 87 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2738,7 +2657,6 @@ Le programme 844 « Contribution au financement de l’action audiovisuelle ext�
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2765,7 +2683,6 @@ Le programme 844 « Contribution au financement de l’action audiovisuelle ext�
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 Contribution au financement de l’action audiovisuelle extérieure 89 -->
 
 <!-- tableau id=p089-t236 pages=89 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2783,7 +2700,6 @@ Le programme 844 « Contribution au financement de l’action audiovisuelle ext�
 (*) y.c. FDC et ADP
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2804,7 +2720,6 @@ Le programme 844 « Contribution au financement de l’action audiovisuelle ext�
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 91 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2837,7 +2752,6 @@ Un virement de 2,2 M€ TTC a été effectué au sein de la mission « Avances �
 Il n’y a pas de réserve de précaution sur ce programme qui ne comporte qu’une action, « Contribution au financement de l’action audiovisuelle extérieure ».
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2954,14 +2868,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^171]: 171 438 329 171 438 329 0
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 93 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31 décembre 2012.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3001,7 +2913,6 @@ En 2012, les ressources du programme 844 « Contribution au financement de l'act
 - dans le même temps un virement de 2,2 M€ TTC a été effectué au sein de la mission « Avances à l’audiovisuel public » du programme 842 « Radio France » au programme 844 « Action audiovisuelle extérieure », à titre de compensation des doubles loyers payés par l’Audiovisuel extérieur de la France en raison du retard du déménagement de RFI des bâtiments de Radio France aux nouveaux locaux.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 95 -->
 
 ### 1. L’ACTIVITE EN 2012
 
@@ -3036,7 +2947,6 @@ En 2012, TV5 Monde a poursuivi la mise en œuvre du plan stratégique 2009-2012.
 - la poursuite des projets adaptés aux nouveaux modes de consommation : La chaîne a notamment développé et amélioré son site Internet, ses outils en faveur de l’apprentissage du français, ses WebTV, ses offres de Vidéo à la Demande (VAD), sa plate-forme de télévision de rattrapage, ses sites et applications mobiles, ses offres pour téléviseurs connectés ainsi que sa présence sur les réseaux sociaux. Fin 2012, le nombre total d’abonnés TV5 Monde sur Facebook dépassait le million de fans, dont plus de 500 000 sur le compte principal de la chaîne. Près de 41,7 Millions de vidéos ont été vues en 2012 sur les sites de TV5 Monde, les réseaux sociaux et les plateformes vidéo (YouTube, Dailymotion).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La stratégie de développement de la distribution de la chaîne a ainsi permis notamment d’augmenter les ressources de distribution, représentant 63 % des ressources propres de la chaîne, qui ont progressé de 14 % entre 2011 et 2012, et de 52 % depuis le début du plan stratégique en 2009.
 
@@ -3069,7 +2979,6 @@ Enfin, les charges sont affectées par le coût exceptionnel des départs dans l
 Malgré la mise en œuvre d’un plan de départ volontaire, le nombre d’ETP est stable (1 679 ETP en 2012 contre 1 673 ETP en 2011), et la masse salariale augmente de 4,5 % (+ 5,5 M€) en 2012 par rapport à 2011. Cette progression s'explique, pour une partie, par une augmentation exceptionnelle de la masse salariale due à certains départs négociés en fin d’année dans le cadre du changement de direction générale et de la réorganisation des directions.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 97 -->
 
 <!-- tableau id=p097-t134 pages=97 -->
 | Compte de résultat prévisionnel de l’AEF (hors TV5) › (en millions d’euros Hors Taxes) |  | Réalisé |  | 2011 | 2011 | Budget › CA 21/12/2011 | 2012 › CA 21/12/2011 | Actualisation 2012 › CA 22/11/2012 | Actualisation 2012 › CA 22/11/2012 |  | Évolution 2012/2011 | Évolution 2012/2011 › Écart | Évolution 2012/2011 › Évolution | Évolution actua/budget 2012 › Écart | Évolution actua/budget 2012 › Évolution |
@@ -3125,7 +3034,6 @@ Malgré la mise en œuvre d’un plan de départ volontaire, le nombre d’ETP e
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### TV5 Monde
 
@@ -3160,7 +3068,6 @@ Les comptes de la SA TV5 Monde dégagent un résultat net comptable positif de 3
 Le budget 2012 consolidé de TV5 Monde, incluant les filiales TV5 USA et TV5 Argentina, qui s’élevait à 109,3 M€ a été exécuté à l’équilibre.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 99 -->
 
 <!-- tableau id=p099-t113 pages=99 -->
 | Compte de résultat par métier de TV5 Monde › (en millions d’euros Hors Taxes) | Réalisé 2011 | Budget 2012 | Réalisé 2012 | Évolution 2012/2011 › Écart | Évolution 2012/2011 › Évolution | Évolution réalisé/budget 2012 › Écart | Évolution réalisé/budget 2012 › Évolution |
@@ -3189,7 +3096,6 @@ Le budget 2012 consolidé de TV5 Monde, incluant les filiales TV5 USA et TV5 Arg
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p100-t124 pages=100 -->
 |  | Compte de résultat par natures de TV5 Monde › (en millions d’euros Hors Taxes) | Réalisé 2011 | Réalisé 2012 | Évolution 2012/2011 › Écart | Évolution 2012/2011 › Évolution |
@@ -3244,7 +3150,6 @@ Le budget 2012 consolidé de TV5 Monde, incluant les filiales TV5 USA et TV5 Arg
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2012 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 101 -->
 
 <!-- tableau id=p101-t113 pages=101 -->
 |  |  |  |  |  |
@@ -3264,7 +3169,6 @@ Le budget 2012 consolidé de TV5 Monde, incluant les filiales TV5 USA et TV5 Arg
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 845 -->
 
 # Institut national de l’audiovisuel
 
@@ -3282,7 +3186,6 @@ Le budget 2012 consolidé de TV5 Monde, incluant les filiales TV5 USA et TV5 Arg
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3313,7 +3216,6 @@ Ces priorités sont ici regroupées en trois objectifs.
 En ce qui concerne la conservation et la valorisation du patrimoine audiovisuel, l'INA avance de façon satisfaisante dans le projet de sauvegarde numérique (PSN) intégrale des fonds menacés, initié en 1999 et qui doit durer jusqu'en 2015. Selon les dernières estimations, 80 % des fonds de l'INA menacés de dégradation ont déjà été numérisés. L’effort de mise à disposition des fonds auprès du grand public se poursuit également, avec une progression du volume horaire mis en ligne sur le site ina.fr supérieure aux prévisions.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 845 Institut national de l’audiovisuel 105 -->
 
 S'agissant de la valorisation des savoirs et des compétences, l'INA a mené depuis 2011 un travail de redéfinition du catalogue de formation, afin de renforcer la pertinence de l'offre et de développer les ressources propres issues de cette activité. En matière de gestion, l'INA a connu une forte augmentation de ses charges d'exploitation, même si les frais généraux sont maîtrisés. Par ailleurs, si les ressources propres connaissent une progression inférieure aux prévisions du PAP, elles augmentent toutefois de 6 %. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3340,7 +3242,6 @@ S'agissant de la valorisation des savoirs et des compétences, l'INA a mené dep
 ### INDICATEUR 3.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l’audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3395,7 +3296,6 @@ Nombre d’heures disponibles sur Internet pour les particuliers. Le volume hora
 Sources des données : INA, COM 2010-2014.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 107 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3436,7 +3336,6 @@ Nombre de doctorants sous contrat effectivement présents dans l’année en éq
 Sources des données : INA, COM 2010-2014.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l’audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3487,7 +3386,6 @@ Sources des données : INA,  rapport d'exécution du COM 2010-2014.
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 109 -->
 
 Commentaires techniques
 
@@ -3500,7 +3398,6 @@ Sources des données : INA, rapport d'exécution du COM 2010-2014. ANALYSE DES R
 Le taux des frais de personnels rapportés aux dépenses totales réalisé en 2012 est inférieur de 3,1 % par rapport aux prévisions du PAP 2012 et de 2,9 % par rapport à l'année 2011. Les charges de personnel permanent s'élèvent pourtant à 61,2 M€ en réalisé 2012, contre 61,5 M€ dans le budget 2012 et 59,7 M€ en 2011. La forte diminution du ratio par rapport à 2011 s’explique par une hausse plus rapide des charges totales que des frais de personnel et un effectif total de l'lNA inférieur de 5,4 % par rapport aux prévisions du COM permettant à l'INA de dépasser son objectif de 0,3 %. Le rapport des frais généraux sur le total des charges d'exploitation s'améliore de 0,8 % par rapport à la prévision du PAP 2012, et de 0,6 % par rapport à 2011. Les frais généraux ont ainsi diminué de 0,4 M€ entre 2011 et 2012. Les économies réalisées portent principalement sur les charges locatives et sur les services de téléphonie. Enfin, la part des ressources propres dans les ressources totales s’élève à 32,9 % en hausse de 0,4 point par rapport à 2011 mais  inférieur de 0,3 point à l'objectif du PAP 2012. Les ressources propres de l'INA augmentent toutefois de 4 % entre 2011 et 2012, passant de 39,3 M€ en 2011 à 40,9 M€ en 2012. Cette amélioration s'explique par une reprise d’activité dans le domaine de la vente d'extraits et par le dynamisme du pôle de formation depuis le renouvellement de l'offre proposé en septembre 2011.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3535,7 +3432,6 @@ Le taux des frais de personnels rapportés aux dépenses totales réalisé en 20
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 845 Institut national de l’audiovisuel 111 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3562,7 +3458,6 @@ Le taux des frais de personnels rapportés aux dépenses totales réalisé en 20
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p112-t236 pages=112 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3580,7 +3475,6 @@ Le taux des frais de personnels rapportés aux dépenses totales réalisé en 20
 (*) y.c. FDC et ADP
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 845 Institut national de l’audiovisuel 113 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3601,7 +3495,6 @@ Le taux des frais de personnels rapportés aux dépenses totales réalisé en 20
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -3627,7 +3520,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3660,7 +3552,6 @@ Dans le cadre du plan d’économies mis en place lors de la première loi de fi
 Il n’y a pas de réserve de précaution sur ce programme qui ne comporte qu’une action, « Institut national de l’audiovisuel ».
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3777,14 +3668,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^92]: 92 359 660 92 359 660 0
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 117 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31 décembre 2012.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3818,7 +3707,6 @@ L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’es
 - pour les professionnels, le volume d'heures de programmes accessibles en ligne (inamediapro.com) atteint 942 000 heures avec une progression de 98 000 heures en 2012.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 119 -->
 
 - pour le grand public, le site ina.fr propose plus de 36 000 heures d'archives de télévision et de radio, en progression de 4 200 heures par rapport à 2011. En moyenne sur l’année 2012, 2,9 millions de media ont été vus chaque mois sur le site Ina.fr. A la suite d'une étude du marché national et international concernant la tarification des cessions de droits réalisé en 2011, l'INA a profondément modifié sa grille tarifaire, afin de l’adapter aux évolutions des exigences de commercialisation des droits, permettant ainsi de développer la circulation des œuvres. Dans cet exercice, la valeur économique de cession de droits de l’INA est préservée mais les archives deviennent plus accessibles en s’adaptant plus étroitement aux besoins économiques et éditoriaux des clients producteurs de documentaires comme d’émissions de flux. Sur le plan de la production, l’INA a produit ou coproduit en 2012, 63 documentaires représentant un volume horaire de 63 x 52’ aussi bien pour France Télévisions, Arte, Public Sénat ou encore Histoire, Ciné+, et coproduits avec presque 40 coproducteurs indépendants. Au cours de cette même année, l’équivalent de 79 x 52’ auront été diffusés pour la première fois sur une chaîne de télévision. Parmi ceux-ci, 75 % des diffusions auront été effectuées sur une chaîne « historique ». L’INA marque son choix de diversifier les canaux de diffusion de ses productions en s’adressant à tous les diffuseurs. Par ailleurs, 75 % des productions auront été diffusées en 2012 sur au moins deux écrans marquant les synergies entre productions, Ina.fr et Ina Éditions. En complément du Plan de sauvegarde et de numérisation, l’INA a poursuivi en 2012 la mise en place du plan de reprise d'activité, un projet stratégique qui s’étend sur plusieurs années. Il doit assurer la continuité d’exploitation des activités de l’Institut en cas d’incident grave du système d’information. Il s’appuie sur la mise en œuvre d’un site informatique de secours et s’accompagne d’un protocole de « gestion de désastre » - cellule de crise, procédures ad hoc - permettant une sécurisation optimale de l’activité. L’INA bénéficie en outre depuis 2012 des Investissements d’Avenir pour enrichir ses fonds en :
 
@@ -3829,7 +3717,6 @@ L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’es
 Une première tranche d'investissement (15,9 M€) représentant la numérisation de 221 000 heures, a été validée. Cette première tranche d'investissement est financée à hauteur d'1/3 par une subvention, 1/3 par prêt et 1/3 par autofinancement de l'INA, soit 5,3 M€ pour chaque part. Dans le cadre des relations sociales, l'INA a conclu avec les partenaires sociaux un nouvel accord d’entreprise. L’INA veille à valoriser les qualifications et les compétences de ses collaborateurs et à maintenir la souplesse et la réactivité de son organisation interne. L’INA a travaillé sur la modification de son projet immobilier situé à Bry-sur-Marne prévu dans le cadre du troisième COM, visant notamment à sécuriser la conservation des données. Elle a par ailleurs recherché des surfaces complémentaires dans l’Ouest parisien afin de renforcer ses activités de formation à partir de 2013. 2. LES COMPTES DE L’INA EN 2012 : une exécution satisfaisante et un exercice marqué par la contribution de l’INA au plan de retour à l’équilibre des finances publiques. La LFI 2012 prévoyait une ressource publique issue du présent programme de 92,9 M€ TTC, soit 91,0 M€ HT, un niveau inférieur de 1,0 M€ à la dotation prévue dans le contrat d’objectifs et de moyens (COM) 2010-2014, au titre de la contribution demandée à l’INA dans le cadre du plan national de retour à l’équilibre des finances publiques. La dotation du programme 845 a été ensuite réduite en LFR du 14 mars 2012 de 0,5 M€ en AE=CP par rapport à la LFI au titre d’une contribution supplémentaire dans le cadre du plan national de retour à l’équilibre des finances publiques. La dotation publique allouée à l’INA via ce programme s’élève donc en 2012 à 92,4 M€ TTC soit 90,5 M€ HT, en progression de 0,46 % (+ 0,4 M€) par rapport au réalisé 2011. Elle est inférieure de 1,5 M€ par rapport à la prévision du COM 2010-2014. Malgré un contexte économique contraint, l’INA réussit à augmenter son niveau de chiffre d’affaires (le plus élevé depuis 2008 : 41,9 M€), maintenir son résultat à l’équilibre et à conserver des investissements ambitieux mais maîtrisés. En 2012, l'INA a procédé à un changement de méthodologie en intégrant les accords d'échange à ses ressources propres et à ses charges d'exploitation dans l'affichage de son compte de résultat. L'analyse suivante s'appuie donc sur les comptes modifiés de l'INA présentés ci-dessous. Par souci de cohérence et de continuité,  les données 2010 et 2011 ont été retraitées pour intégrer les accords d’échange. A.  Le chiffre d’affaires de l'INA est en progression de 4,1% entre 2011 et 2012. En 2012, le chiffre d’affaires de l’INA est supérieur de 2,2 M€ au réalisé 2011 (hors accords d’échange).Ce résultat est conforme à la prévision budgétaire de 2012. La tendance à la hausse du chiffre d’affaires porte sur les trois directions opérationnelles :
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les recettes de la direction déléguée aux collections progressent de 4 % par rapport à 2011. La signature d'une nouvelle convention avec France Télévisions et la bonne performance du premier semestre sur les cessions d’archives permettent 0,2 M€ d’augmentation. L’opération sur les fonds RFO dans le cadre des Investissements d’Avenir génère une subvention de 0,1 M€ équivalente aux charges engagées. Enfin, un nouveau contrat concernant la numérisation des fonds de RFI signé en 2012 a permis 0,1 M€ de recettes supplémentaires.
 
@@ -3848,7 +3735,6 @@ Ainsi, l'excédent brut d’exploitation de l’INA s'élève à 11,1 M€, en r
 Au final, le résultat net de l’INA avant impôt et intéressement s’élève à 2,6 M€.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 121 -->
 
 <!-- tableau id=p121-t141 pages=121 -->
 - **Titre** : Compte de résultat

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -87,7 +86,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Avances au fonds d’aide à l’acquisition de véhicules propres Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -100,7 +98,6 @@ Textes constitutifs : Loi de finances rectificative pour 2007, art. 63. Objet : 
 - en recettes : les remboursements d’avances correspondant au produit de la taxe instituée à l’article 1011 bis du code général des impôts, déduction faite des frais d’assiette et de recouvrement et du montant des intérêts sur les avances.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances au fonds d’aide à l’acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2009 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -120,7 +117,6 @@ Textes constitutifs : Loi de finances rectificative pour 2007, art. 63. Objet : 
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances au fonds d’aide à l’acquisition de véhicules propres 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -144,7 +140,6 @@ Il résulte de cette estimation un montant prévisionnel de recettes de 328 mill
 Il faut rappeler que la mise en œuvre très récente du dispositif a pour conséquence un manque de recul suffisant pour pouvoir estimer l’impact réel du système de bonus/malus en rythme de fonctionnement normal sur 2009.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances au fonds d’aide à l’acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -160,7 +155,6 @@ Il faut rappeler que la mise en œuvre très récente du dispositif a pour cons�
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 Avances au fonds d’aide à l’acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -178,7 +172,6 @@ Il faut rappeler que la mise en œuvre très récente du dispositif a pour cons�
 # PROGRAMME 871
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 13 -->
 
 ### PROGRAMME 871
 
@@ -193,7 +186,6 @@ AVANCES AU TITRE DU PAIEMENT DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRE
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -224,7 +216,6 @@ Pour la mise en œuvre du dispositif de bonus-malus, a été créé le Fonds d�
 Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne les véhicules dont les émissions de CO2 sont proches de la moyenne des émissions actuelles. Pour l’année 2008, cette zone s’applique aux émissions comprises entre 130 et 160 g de CO2/km, soit 44 % des acquisitions nouvelles (base 2006). Le dispositif sera progressivement durci, par abaissement des seuils d’éligibilité au bonus et de déclenchement du malus selon un rythme permettant aux constructeurs d’adapter leur outil de production.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PROJET ANNUEL DE PERFORMANCES Programme n° 871 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -235,7 +226,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -260,7 +250,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 871 17 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -283,7 +272,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -296,7 +284,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 871 19 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -310,7 +297,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -319,7 +305,6 @@ Le programme 871 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 871 21 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -328,7 +313,6 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 Les finalités de cette action recoupent intégralement l’objet du programme 871 décrit à la page précédente.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -365,7 +349,6 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio indiqué correspond à 
 Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part des voitures particulières neuves émettant moins de 130 g de CO2/km dans les immatriculations totales, s’élevant respectivement à 2 000 549 unités en 2006 et 2 064 543 en 2007 (source : MEEDDAT / CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles) Pour 2008, le ratio indiqué correspond à la part de marché des voitures particulières émettant moins de 130 g, en s’appuyant notamment sur les ventes observées sur les 8 premiers mois de l’année. Le volume total des ventes annuelles est supposé constant et estimé à 2 100 000 véhicules en 2008 et 2009.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -379,7 +362,6 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p024-t125 pages=24 -->
 | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS |  |  |  |  |  |
@@ -402,7 +384,6 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -440,7 +421,6 @@ Il faut préciser que la mise en œuvre très récente du dispositif implique qu
 # PROGRAMME 872
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 27 -->
 
 ### PROGRAMME 872
 
@@ -455,7 +435,6 @@ AVANCES AU TITRE DU PAIEMENT DE LA MAJORATION DE L’AIDE À L’ACQUISITION DE 
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -486,7 +465,6 @@ Pour la mise en œuvre du dispositif de bonus-malus, a été créé le Fonds d�
 Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne les véhicules dont les émissions de CO2 sont proches de la moyenne des émissions actuelles. Pour l’année 2008, cette zone s’applique aux émissions comprises entre 130 et 160 g CO2/km, soit 44 % des acquisitions nouvelles (base 2006). Le dispositif sera progressivement durci par abaissement des seuils d’éligibilité au bonus et de déclenchement du malus selon un rythme permettant aux constructeurs d’adapter leur outil de production.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PROJET ANNUEL DE PERFORMANCES simultanée d’un véhicule de plus de quinze ans Programme n° 872 29 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -495,7 +473,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -520,7 +497,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES simultanée d’un véhicule de plus de quinze ans Programme n° 872 31 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -543,7 +519,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -556,7 +531,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DU PROGRAMME ET DES ACTIONS simultanée d’un véhicule de plus de quinze ans Programme n° 872 33 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -570,7 +544,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -579,7 +552,6 @@ Le programme 872 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DU PROGRAMME ET DES ACTIONS simultanée d’un véhicule de plus de quinze ans Programme n° 872 35 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -588,7 +560,6 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 Les finalités de cette action recoupent intégralement l’objet du programme 872 décrit à la page précédente.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -607,7 +578,6 @@ Les finalités de cette action recoupent intégralement l’objet du programme 8
 Mode de calcul : Pour l’année 2008, on peut estimer le nombre des véhicules concernés à environ 20 000. Pour l'année 2009, la prévision est faite en tenant compte du volume des voitures concernées par le « bonus » et en appliquant un ratio correspondant au pourcentage d’acheteurs possédant une voiture de plus de 15 ans. Le chiffre obtenu est majoré afin de prendre en compte l’effet incitatif de la mesure. Source des données : CNASEA.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -621,7 +591,6 @@ Mode de calcul : Pour l’année 2008, on peut estimer le nombre des véhicules 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p038-t125 pages=38 -->
 | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS |  |  |  |  |  |
@@ -644,7 +613,6 @@ Mode de calcul : Pour l’année 2008, on peut estimer le nombre des véhicules 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 39 -->
 
 ### JUSTIFICATION PAR ACTION
 

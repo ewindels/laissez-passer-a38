@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -110,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Participation de la France au désendettement de la Grèce
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission Présentation du compte PLR 2021 -->
 
 ## Présentation du compte
 
@@ -127,7 +125,6 @@ Ce compte retrace :
 - des rétrocessions de trop-perçus à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Participation de la France au désendettement de la Grèce Bilan de la programmation pluriannuelle Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -140,7 +137,6 @@ Le programme 795 retrace les versements de la France au compte intermédiaire du
 Le programme 796 est le support à l’éventuelle rétrocession à la Banque de France des revenus tirés de la détention de titres grecs, dans l’hypothèse où la Grèce ne remplirait pas les conditions posées par les programmes d’aide financière. Aucun mouvement, ni en AE ni en CP, n’a été observé sur ce programme jusqu’à présent.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission Équilibre du compte et recettes PLR 2021 -->
 
 ## Équilibre du compte et recettes
 
@@ -172,7 +168,6 @@ En 2021, le solde réalisé (-76,53 M€) est inférieur au solde prévu (+14,82
 Ce surcroît de dépenses a été financé par le report de crédits de paiement 2020 en 2021.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Participation de la France au désendettement de la Grèce Équilibre du compte et recettes Mission 11 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -184,7 +179,6 @@ Ce surcroît de dépenses a été financé par le report de crédits de paiement
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -217,7 +211,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Participation de la France au désendettement de la Grèce Récapitulation des crédits et des emplois Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -235,7 +228,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participation de la France au désendettement de la Grèce Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -261,7 +253,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 795 : Versement de la France à la Grèce au titre de la restitutionà cet État des revenus perçus sur les titres grecs
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -288,7 +279,6 @@ Ce dispositif a été réactivé par l’accord de l’Eurogroupe du 22 juin 201
 Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, depuis décembre 2018 et jusqu'en juin 2022. Les versements sont effectués depuis le compte dédié du MES par tranches d’égal montant, sous réserve que la Grèce remplisse les conditions fixées sur la période post-programme. La mise en œuvre de ces conditions est vérifiée dans le cadre du régime de surveillance renforcée qui s’applique depuis le 31 août 2018. L’Eurogroupe a pour le moment autorisé le déboursement des six premières tranches de rétrocession respectivement en avril 2019, décembre 2019, juin 2020, novembre 2020, juin 2021 et novembre 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Versement de la France à la Grèce au titre de la restitution à cet État des Présentation des crédits et des dépenses fiscales revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 ## Présentation des crédits
 
@@ -326,7 +316,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -369,7 +358,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Versement de la France à la Grèce au titre de la restitution à cet État des Présentation des crédits et des dépenses fiscales revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -391,7 +379,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -430,7 +417,6 @@ Ces revenus sont reversés à la Grèce deux fois par an, en juin et décembre, 
 Le programme a bénéficié en 2021 de 125,22 M€ de reports de crédits de paiement pour financer les dépenses engagées antérieurement sur l’action 1 et sur l'action 2.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Versement de la France à la Grèce au titre de la restitution à cet État des Justification au premier euro revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 <!-- tableau id=p021-t164 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -464,14 +450,12 @@ Le programme a bénéficié en 2021 de 125,22 M€ de reports de crédits de pa
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Justification au premier euro PLR 2021 -->
 
 Concernant la restitution des revenus sur les titres grecs détenus en compte propre, les 8,3 M€ d’engagements restant à payer à fin 2020 ont été payés en 2021.
 
 Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres, sur les 480,6 M€ engagés en 2020 et correspondant à l’ensemble des revenus restant à restituer, 333,8 M€ restaient à payer fin 2020 : 201,0 M€ ont été versés en 2021, le solde de 132,8 M€ devant être versé en 2022.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Versement de la France à la Grèce au titre de la restitution à cet État des Justification au premier euro revenus perçus sur les titres grecs Programme n° 795 23 -->
 
 ### Justification par action
 
@@ -508,7 +492,6 @@ L’accord de l’Eurogroupe du 22 juin 2018 a réactivé le dispositif. Il conf
 Au titre de l'action 01, les montants restituables sous condition à la Grèce au titre des années 2017 (30 M€) et 2018 (11 M€) avaient été versés sur le compte dédié auprès du MES respectivement en juillet 2019 et en septembre 2020. Les montants restituables sous condition à la Grèce au titre de l’année 2019 (4,3 M€) et 2020 (4 M€) ont été versés sur le compte dédié auprès du MES en mars et juillet 2021 respectivement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 Justification au premier euro PLR 2021 -->
 
 #### ACTION
 
@@ -547,7 +530,6 @@ Au titre de l'action 02, les revenus perçus sur les titres grecs détenus au ti
 # PROGRAMME 796 : Rétrocessions de trop-perçus à la Banque de France
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -568,7 +550,6 @@ Les conventions du 3 mai 2012 et du 26 juin 2013 ont été révisées par un ave
 Au 31 décembre 2021, aucun mouvement en AE ni en CP n’a été constaté sur ce programme depuis sa création.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Rétrocessions de trop-perçus à la Banque de France Programme n° 796 27 -->
 
 ## Présentation des crédits
 
@@ -601,7 +582,6 @@ Au 31 décembre 2021, aucun mouvement en AE ni en CP n’a été constaté su
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -633,7 +613,6 @@ Au 31 décembre 2021, aucun mouvement en AE ni en CP n’a été constaté su
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Rétrocessions de trop-perçus à la Banque de France Justification au premier euro Programme n° 796 29 -->
 
 ## Justification au premier euro
 
@@ -666,7 +645,6 @@ Au 31 décembre 2021, aucun mouvement en AE ni en CP n’a été constaté su
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p030-t164 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -700,7 +678,6 @@ Au 31 décembre 2021, aucun mouvement en AE ni en CP n’a été constaté su
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Rétrocessions de trop-perçus à la Banque de France Justification au premier euro Programme n° 796 31 -->
 
 ### Justification par action
 

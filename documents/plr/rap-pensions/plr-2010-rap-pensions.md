@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -97,7 +96,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Pensions 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -140,7 +138,6 @@ La première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financées par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -183,7 +180,6 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Pensions 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -266,7 +262,6 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Pensions 11 -->
 
 ### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1 :
 
@@ -285,7 +280,6 @@ Contributions des autres employeurs publics (ligne 23+24+25) :
 Les recettes imputées sur ces trois lignes sont supérieures de 54 M€ aux prévisions initiales (+ 1,3 %). L'écart à la prévision s'est nettement réduit par rapport à l'exercice précédent 2009 (écart de + 22,7 % au RAP 2009 sur ces lignes). Cette amélioration tient à une stabilisation des imputations comptables depuis 2009 et un suivi régulier opéré par le SRE des versements des 20 établissements publics les plus importants.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 Cotisations salariales et contributions de l’employeur France Télécom hors versement de la soulte (lignes 06+26) :
 
@@ -324,7 +318,6 @@ Transferts de compensation inter-régime (lignes 65+66) :
 Les recettes relatives à la compensation démographique généralisée et à la compensation spécifique (surcompensation) s'élèvent à 260 M€ en 2010 pour 204 M€ prévus. L'excédent de recette s'élève donc à 56 M€. Cela tient principalement au fait que la régularisation pour l’année N-1 (2009) a, pour la première fois, été encaissée en N (2010), en même temps que la régularisation pour N-2 (2008). Jusqu’ici, les régularisations des années N-2 étaient payées en N. Par ailleurs, de manière structurelle, seuls les premiers travaux de la commission de compensation relatifs aux acomptes sont connus lors de la préparation de la loi de finances, les montants définitifs étant publiés en décembre.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Pensions 13 -->
 
 Autres recettes diverses (ligne 69) :
 
@@ -349,7 +342,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 - la subvention d’équilibre (1 089,38 M€) : l’ensemble des ressources précédentes ne permet pas d’équilibrer le régime, qui est affecté par un fort déséquilibre démographique (0,4 cotisant pour un retraité). En conséquence, conformément aux dispositions de l’article 2 du décret n°2004-1056 du 5 octobre 2004, l’État assure l’équilibre du régime par le versement d’une subvention. La répartition de cette subvention est réalisée au prorata des effectifs des pensionnés de chaque programme considéré. Cette subvention s’est élevée, en loi de finance initiale pour 2009, à 1 082,74 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 Ligne n°73 : Cette ligne de recettes correspond aux transferts de compensation entre régimes obligatoires de base de sécurité sociale. Ces mécanismes visent à corriger les effets financiers des déséquilibres démographiques, en organisant des transferts des régimes en situation démographique plus favorable vers les régimes en situation démographique dégradée. S’agissant des personnels ouvriers, la recette a été de 85,57 M€ en 2010.
 
@@ -382,7 +374,6 @@ Les recettes inscrites sur la ligne 89 correspondent à des versements inscrits 
 Les recettes inscrites sur la ligne 90 ne proviennent pas de versements du budget général.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Pensions 15 -->
 
 Ligne 91 :
 
@@ -405,7 +396,6 @@ Cette recette se trouve inscrite en dépenses du programme du budget général n
 Ces recettes ne proviennent pas de versements du budget général.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -434,7 +424,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Pensions 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -465,7 +454,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -492,7 +480,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 741
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 21 -->
 
 ### PROGRAMME 741
 
@@ -507,7 +494,6 @@ PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALI
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -551,7 +537,6 @@ Une forte évolution des dépenses de compensation tant civiles que militaires e
 LFI n’incluait pas cet apurement. En effet, jusqu'en 2009 les transferts définitifs étaient réglés avec deux ans de décalage. En 2010, ce décalage a été réduit d'un an, conformément au souhait exprimé par la Cour des comptes. Ainsi, les transferts définitifs 2008 comme 2009 ont été réglés sur la gestion 2010.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité RAPPORT ANNUEL DE PERFORMANCES Programme n° 741 23 -->
 
 Les dépenses d'affiliations rétroactives ont été supérieures de près de 77 M€ à la LFI (soit + 29 %). Cet écart est principalement dû aux versements forfaitaires réglés à l'ACOSS au titre des militaires partis en 2008 et 2009. L'intégralité des affiliations rétroactives des militaires partis en 2009 a été réglée en 2010 alors que seul un acompte sur l'année précédente était réglé jusqu'à fin 2009.
 
@@ -586,7 +571,6 @@ L’âge moyen de départ à la retraite augmente en 2010 pour les personnels ci
 La part des agents concernés par la décote est de 17 % en 2010 pour une prévision à 21 % ; la part des agents concernés par la surcote s’établit à 28 %, proche de la prévision à 29 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 En matière d’optimisation de la prévision de dépenses, la performance est évaluée, depuis 2007, à travers l’indicateur mesurant l’écart entre la prévision et l’exécution des dépenses de pensions civiles et militaires de retraite et d’allocations temporaires d’invalidité. L'écart observé en 2010 (0,9 %) est significatif mais reste dans la limite de la prévision inscrite dans le projet annuel de performance. Il est dû pour partie au changement de coefficient de revalorisation, et pour partie à une modification importante des comportements de départ en retraite.
 
@@ -621,7 +605,6 @@ La restructuration du réseau des centres payeurs des pensions s'est poursuivie 
 ### INDICATEUR 3.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité CRÉDITS DU PROGRAMME Programme n° 741 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -664,7 +647,6 @@ La restructuration du réseau des centres payeurs des pensions s'est poursuivie 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -699,7 +681,6 @@ La restructuration du réseau des centres payeurs des pensions s'est poursuivie 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité CRÉDITS DU PROGRAMME Programme n° 741 27 -->
 
 <!-- tableau id=p027-t236 pages=27 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -720,7 +701,6 @@ La restructuration du réseau des centres payeurs des pensions s'est poursuivie 
 (*) y.c. FDC et ADP
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -753,7 +733,6 @@ La restructuration du réseau des centres payeurs des pensions s'est poursuivie 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 741 29 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -777,7 +756,6 @@ Action n°02 (20,05%)
 Action n°03 (0,30%)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -800,7 +778,6 @@ En retraçant totalement et directement au CAS Pensions les flux relatifs au fin
 Jusqu’au projet de loi de finances pour 2006, la budgétisation des dépenses de pensions conduisait à ce que le coût lié aux droits à retraite générés par l’activité des agents fonctionnaires n’ait aucun impact en gestion dans les budgets des ministères. Ainsi, le coût d’emploi de ces agents était minoré d’environ un tiers puisque la quote-part employeur finançant les pensions en paiement n’était pas retracée dans les budgets ministériels. Toutes les études comparatives étaient donc biaisées d’autant ; l’appréciation des coûts et de la performance ainsi que les arbitrages de gestion étaient donc faussés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 741 31 -->
 
 Depuis l’entrée en application du CAS Pensions le 1er janvier 2006, une « contribution employeur » inscrite sur les programmes du budget général et des budgets annexes qui portent la rémunération principale des agents relevant du code des PCMR abonde, en recettes, la section « PCMR et  ATI ». Cette contribution employeur est imputée au titre 2 (Dépenses de personnel), catégorie 2 (Cotisations et contributions sociales) des différents programmes.
 
@@ -825,7 +802,6 @@ Les contributions employeur sont calculées à partir de taux distincts selon qu
 Il est par conséquent possible d’imputer budgétairement les recettes issues de ces contributions employeurs sur chacune des trois actions spécifiques du programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 En matière de gestion des retraites de la fonction publique d’État, interviennent principalement les acteurs suivants :
 
@@ -866,7 +842,6 @@ ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires d
 ACTION n° 03 : Allocations temporaires d’invalidité
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -901,7 +876,6 @@ Comme cela était prévu (cf. le projet annuel de performances 2011), les coûts
 La différence entre la valeur affichée dans le PAP 2010 (730 €) et le réalisé provisoire 2010 (804 €) s'explique également par la baisse du nombre de primo-liquidants (- 7,2 % entre la prévision et le réalisé), et par la hausse prévisionnelle des coûts du paiement des pensions par le réseau des CRP (+ 10 % par rapport à l’estimation établie pour le PAP 2010). Cette dernière est à relier à l’augmentation des charges calculées de ce réseau.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 2 : Maîtriser le besoin de financement du programme
 
@@ -971,7 +945,6 @@ Cet indicateur est établi sur la base de l'ensemble des départs en retraite. L
 Source des données : Service des retraites de l'État : base provisoire pour 2010.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1008,7 +981,6 @@ L’âge moyen de radiation des cadres des militaires a poursuivi son augmentati
 L’article 95 du statut général des militaires du 24 mars 2005 a modifié les modalités de mise à la retraite pour invalidité (article L. 6 du code des pensions civiles et militaires de retraite). Dorénavant, le droit à pension est ouvert sans condition de durée et pour tous les militaires officiers et non officiers radiés des cadres par suite d’infirmités alors qu’antérieurement seuls les officiers et les militaires non officiers possédant le statut de militaire de carrière pouvaient prétendre au bénéfice d’une telle pension. Cette mesure s’est traduite par un accroissement du flux des pensionnés militaires n’ayant pas atteint 15 ans de services et qui, pour l’essentiel, ont des âges de radiation moyens très inférieurs aux autres militaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 De ce fait, en 2006, l'âge de départ moyen et les durées moyennes de services et bonifications sont nettement inférieurs à ceux observés en 2005 puis progressent légèrement par la suite. En 2007 et 2008, la progression de l'âge moyen à la radiation des cadres a été peu perceptible ; en revanche l'année 2009 a connu une forte accélération de l’âge à la radiation des cadres des liquidant pour ancienneté, avec près de 8 mois de report. Ce mouvement se poursuit en s'atténuant en 2010 (+ 4,5 mois). Cette progression est beaucoup plus importante chez les officiers (+ 8,0 mois) que chez les non-officiers (+ 2,8 mois) en 2010.
 
@@ -1041,7 +1013,6 @@ Le ralentissement des durées de service est totalement imputable à une moindre
 Parmi les sédentaires, le ralentissement est plus visible chez les hommes, pour lesquels la durée de services acquis (avant écrêtement) est même en très légère régression. Ce recul touche principalement les hommes sédentaires de catégories B et C des ministères de l'éducation nationale et de l'équipement - développement durable. Il n'est pas aisé à ce stade d'expliquer ce mouvement.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 37 -->
 
 #### Militaires
 
@@ -1078,7 +1049,6 @@ Le montant moyen mensuel de la surcote était de 37 € mensuels en 2004, de 85 
 En 2010, comme en 2009, 17 % des nouveaux retraités civils voient leur pension réduite par la décote. Ce chiffre ne prend pas en compte les pensions qui basculent en dessous du seuil du minimum garanti du fait de la décote. La perte mensuelle moyenne de pension est de l’ordre de 67 € pour les retraités concernés. La décote touche nettement plus les catégories actives (30 %) que les catégories sédentaires (13 %). L’économie globale induite par la décote, hors effet des reports de départ, est estimée à 10 M€ en 2010.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 3 : Optimiser la prévision de dépenses et recettes des pensions
 
@@ -1108,7 +1078,6 @@ L’autre facteur majeur de la sous-exécution de la dépense de pension reste l
 Ainsi, le niveau élevé de l’indicateur d’écart entre prévision LFI et exécution de dépense de pension en 2009 matérialise deux aléas importants qui pèsent sur cette prévision, à savoir un aléa économique et réglementaire sur la revalorisation et un aléa de comportements de départ à la retraite des fonctionnaires.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1140,7 +1109,6 @@ Ainsi, le niveau élevé de l’indicateur d’écart entre prévision LFI et ex
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p040-t184 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1178,7 +1146,6 @@ Ainsi, le niveau élevé de l’indicateur d’écart entre prévision LFI et ex
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1223,7 +1190,6 @@ En outre, les dépenses de rappels suite à une révision de pension sont en for
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1269,7 +1235,6 @@ Contrairement aux effectifs civils, les effectifs de nouveaux retraités militai
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 43 -->
 
 <!-- tableau id=p043-t150 pages=43 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -1297,7 +1262,6 @@ La prévision des dépenses d'allocations temporaires d'invalidité pour 2010 es
 # PROGRAMME 742
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Ouvriers des établissements industriels de l’État Programme n° 742 45 -->
 
 ### PROGRAMME 742
 
@@ -1314,7 +1278,6 @@ La prévision des dépenses d'allocations temporaires d'invalidité pour 2010 es
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1359,7 +1322,6 @@ La performance du programme met en évidence une progression positive des indica
 ### INDICATEUR 3.1 Taux de récupération des indus et trop-versés
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Ouvriers des établissements industriels de l’État CRÉDITS DU PROGRAMME Programme n° 742 47 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1408,7 +1370,6 @@ La performance du programme met en évidence une progression positive des indica
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ouvriers des établissements industriels de l’État Programme n° 742 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1449,7 +1410,6 @@ La performance du programme met en évidence une progression positive des indica
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 Ouvriers des établissements industriels de l’État CRÉDITS DU PROGRAMME Programme n° 742 49 -->
 
 <!-- tableau id=p049-t236 pages=49 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1470,7 +1430,6 @@ La performance du programme met en évidence une progression positive des indica
 (*) y.c. FDC et ADP
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l’État Programme n° 742 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1503,7 +1462,6 @@ La performance du programme met en évidence une progression positive des indica
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 742 Ouvriers des établissements industriels de l’État 51 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1533,7 +1491,6 @@ Action n°04 (0,52%)
 Action n°05 (3,16%)
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1572,7 +1529,6 @@ ACTION n° 04 : Gestion du régime
 ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1619,7 +1575,6 @@ L’indicateur 1.2 présente un résultat supérieur à la prévision initiale, 
 Sur la période 2008-2010, l'âge moyen a progressé, passant de 59,2 ans en 2008 à 60 ans en 2010, âge légèrement supérieur à la prévision. Quant à la durée moyenne de cotisation, après une hausse de 1,4 an entre 2008 et 2009, elle a reculé de 0,6 an en 2010 pour s’élever à 32,4 ans.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 2 : Maîtriser les coûts de la gestion administrative inclus dans la dépense totale
 
@@ -1666,7 +1621,6 @@ Une augmentation du coût de contrôle d’une liquidation (indicateur 2-1) a é
 S’agissant du rapport entre la rémunération versée par l’État et le montant des prestations servies (indicateur 2-2), la forte baisse des frais de gestion en 2009 s’expliquait par la prise en compte de frais de gestion trop versés en 2008 remboursés en 2009 pour un montant de 540 k€. Les frais de gestion 2010 ressortent à 7,8 M€ en ligne avec la prévision en tenant compte du relèvement du taux de contribution retraite employeur pour les fonctionnaires d'État (de 60,5 % à 62,5 %). L’effet conjugué de la maîtrise des frais de gestion et de la progression du montant des prestations permet d’améliorer le ratio à 0,45 %.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 55 -->
 
 ### OBJECTIF n° 3 : Optimiser le taux de recouvrement
 
@@ -1691,7 +1645,6 @@ Source des données : CDC.
 Malgré une augmentation de plus de 3 % du montant recouvré, le taux de recouvrement 2010 est en baisse par rapport à 2009, en raison du montant des créances abandonnées. Cette évolution est essentiellement due au passage en créance irrécouvrable, en 2010, d’un dossier pour un montant de 121 128,43 €. Dans ce dossier, la débitrice n’avait pas d’actif successoral et les deux héritiers avaient de faibles revenus. La procédure judiciaire n’aurait donc eu aucune chance d’aboutir.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1736,7 +1689,6 @@ Le nombre total de pensionnés, hors pensions payées sans d’avance, s’étab
 Les dépenses retracées sur cette action incluent la part correspondant à la contribution du secteur de la défense au financement des différents dispositifs de cessations anticipées d’activité mis en place depuis 1993 dans le cadre de plans de restructurations (Giat-Industries, DCN), notamment les surcoûts générés par ces départs anticipés pour le régime des ouvriers de l’État.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 57 -->
 
 Le montant versé au titre de ces cessations anticipées d’activité s’établit en 2010 à 17,92 M€ ; ce montant est en baisse de 20 % par rapport à 2009, où il s’établissait à 22,53 M€. Il est en revanche supérieur de 2,8 % à la LFI 2010 (prévision initiale à 17,4 M€) en raison d’un versement par GIAT plus important que prévu.
 
@@ -1751,7 +1703,6 @@ Le montant des crédits consommés s’élève à 0,7 M€ (prestations diverses
 Les crédits consommés au titre de cette action correspondent aux dépenses des rentes accidents du travail des ouvriers civils des établissements militaires. Sur un total de 57,0 M€ de dépenses, 83 % correspondent à des versements de rentes et le reste à des capitaux. Au 31 décembre 2010, le nombre total de bénéficiaires de rentes s’est élevé à 9 939.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p058-t180 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1786,7 +1737,6 @@ Les crédits consommés au titre de cette action correspondent aux dépenses des
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1815,7 +1765,6 @@ Les crédits consommés au titre de cette action correspondent aux dépenses des
 Les dépenses inscrites sous cette action s’imputent en totalité sur le titre 2. Leur justification est développée plus haut.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p060-t173 pages=60 -->
 - **Titre** : ACTION n° 03 : Autres dépenses spécifiques
@@ -1860,7 +1809,6 @@ Cette action regroupe les prestations diverses et les allocations supplémentair
 Les crédits demandés au titre de cette action correspondent aux dépenses dévolues à la gestion administrative du régime et engagées par la Caisse des dépôts et consignations.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 61 -->
 
 <!-- tableau id=p061-t147 pages=61 -->
 - **Titre** : ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
@@ -1888,7 +1836,6 @@ Les dépenses inscrites sous cette action s’imputent en quasi-totalité sur le
 # PROGRAMME 743
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 63 -->
 
 ### PROGRAMME 743
 
@@ -1901,7 +1848,6 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1934,7 +1880,6 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions CRÉDITS DU PROGRAMME Programme n° 743 65 -->
 
 <!-- tableau id=p065-t254 pages=65 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -1963,7 +1908,6 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2014,7 +1958,6 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions CRÉDITS DU PROGRAMME Programme n° 743 67 -->
 
 <!-- tableau id=p067-t236 pages=67 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2037,7 +1980,6 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 (*) y.c. FDC et ADP
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2070,7 +2012,6 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 743 69 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2106,7 +2047,6 @@ Action n°06 (0,47%)
 Action n°07 (0,02%)
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2145,7 +2085,6 @@ Ce programme fait intervenir divers gestionnaires et comptables et en particulie
 Objectifs et indicateurs : Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs. Les crédits finançant les actions dont il est composé sont issus des crédits de divers programmes du budget général, ces crédits-source s’inscrivent dans les objectifs et indicateurs des programmes en question. Les références au programme et à l’action source sont signalées dans le cadre de la présentation de chacune des actions, ainsi que dans le cadre de la justification au premier euro de leurs crédits.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 743 71 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -2164,7 +2103,6 @@ ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense p
 ACTION n° 07 : Pensions de l’ORTF
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2203,7 +2141,6 @@ ACTION n° 07 : Pensions de l’ORTF
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
 <!-- tableau id=p073-t184 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2241,7 +2178,6 @@ ACTION n° 07 : Pensions de l’ORTF
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2291,7 +2227,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 « Coordination du travail gouvernemental », relevant de la mission « Direction de l'action du Gouvernement ».
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 75 -->
 
 <!-- tableau id=p075-t147 pages=75 -->
 - **Titre** : ACTION n° 02 : Réparation
@@ -2338,7 +2273,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### TITRE 2
 
@@ -2385,7 +2319,6 @@ Les allocations de reconnaissance des anciens supplétifs sont consommées tant 
 Ces dépenses ont été en 2010 supérieures de plus de 64 % aux prévisions votées en LFI. L’écart à la prévision initiale résulte principalement du versement de capitaux à 419 nouveaux entrants dont 231 au seul titre de la jurisprudence du Conseil d’État qui, par arrêt du 7 avril 2007, a supprimé la condition de nationalité des critères d’éligibilité. Ce supplément de dépenses a pu être couvert par les reports.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 77 -->
 
 Le schéma de paiement de ces dépenses est tout à fait particulier dans la mesure où le responsable du programme 743 n’intervient à aucun moment de la procédure, les dépenses étant évaluées par la MIR avec l'appui du Service Central des Rapatriés, lui même en lien avec les services départementaux de l'ONAC, puis mandatées par les préfectures de département.
 
@@ -2427,7 +2360,6 @@ Ces dépenses correspondent strictement aux pensions des anciens agents du chemi
 Les crédits inscrits à cette action sont retracés au programme du budget général n° 198 : « Régimes sociaux et de retraite des transports terrestres » relevant de la mission interministérielle « Régimes sociaux et de retraite ». La justification des crédits consommés relatifs à la présente action est développée au sein de ce programme du budget général.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p078-t204 pages=78 -->
 - **Titre** : ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
@@ -2472,7 +2404,6 @@ Les crédits consommés à cette action sont retracés au programme du budget g�
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 79 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

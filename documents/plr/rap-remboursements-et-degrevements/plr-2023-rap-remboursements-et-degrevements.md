@@ -112,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Remboursements et dégrèvements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -137,14 +136,12 @@ Pour ce programme, la cible de l’indicateur 1.1 « Part des demandes de rembou
 Le programme 201 « Remboursements et dégrèvements d’impôts locaux » recense les dépenses correspondant aux dégrèvements d’impôts locaux, ainsi que celles liées à des opérations comptables (remises gracieuses, annulations, admissions en non-valeur de recettes). L’indicateur 1.1 « taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux » couvre près du tiers du contentieux traité par les services locaux de la Direction Générale des Finances publiques. En 2023, cet indicateur a atteint sa cible, comme en 2022, et s’est encore amélioré, attestant de la réactivité et de la mobilisation constante des services locaux de la Direction générale des Finances publiques sur le traitement du contentieux de masse.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 L’exécution 2023 des dépenses du programme 201 s’est soldée par un niveau de remboursements et de dégrèvements supérieur de 11,7 % au montant prévisionnel inscrit en LFI et de 11,3 % au montant prévisionnel inscrit en LFG. In fine, l’exécution des dépenses du programme 201 est inférieure de 26,6 % à l’exécution 2022, après déjà deux années de baisse (-13,8 % en 2022, -64,7 % en 2021).
 
 Cette évolution de -1,9 Md€ entre 2022 et 2023 résulte essentiellement de la baisse des remboursements liés à la contribution économique territoriale, l’action 1 expliquant la contraction des dépenses du programme (-2,0 Md€). Cette baisse provient principalement de la suppression du dégrèvement barémique, dans le cadre de la budgétisation de la cotisation sur la valeur ajoutée des entreprises (CVAE) avant la suppression de cet impôt.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -178,7 +175,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -206,7 +202,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -246,7 +241,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 200 : Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -281,7 +275,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 ##### et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -316,7 +309,6 @@ A fin 2023, 89,1 % des demandes de RCTVA et de restitutions de trop versé d’I
 Pour les RCTVA, l’indicateur de performance est largement respecté, assurant aux usagers le bénéfice de leurs droits le plus rapidement possible afin de ne pas pénaliser leur trésorerie. La proportion de demandes ayant reçu une suite favorable ou partiellement favorable en moins de 30 jours s’établit en effet à 89,1 % en 2023 (après 90,9 % en 2022). L’indicateur est ainsi en légère baisse, pour la deuxième année consécutive, après des résultats records enregistrés en 2020 et 2021 (respectivement 92,7 % et 91,9 %), les deux années de crise sanitaire ayant été marquées par la décision temporaire de traiter les demandes de RCTVA de manière prioritaire.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 La hausse de 4,6 %, constatée en 2023, du nombre total de demandes de remboursement traitées (1 977 190 en 2023 contre 1 890 421 en 2022) confirme que les services se sont pleinement approprié les modalités d’exécution comptable des RCTVA introduites depuis 2015, qui ont permis la rationalisation du circuit de la dépense et un traitement plus rapide sur des volumes croissants.
 
@@ -349,7 +341,6 @@ Cet indicateur mesure la durée moyenne pour que les demandes de remboursement d
 La cible, ambitieuse, de l’indicateur, avait été arrêtée à 60 jours, et n’a pas été atteinte depuis l’année 2017. En 2023, l’indicateur s’améliore toutefois, avec un délai moyen de traitement qui s’établit à 64,0 jours, contre 65,4 jours en 2022. Cette amélioration s’observe en dépit d’un contexte de forte hausse du nombre de demandes traitées en circuit long (160 057 demandes en 2023 contre 130 966 en 2022). Si l’objectif fixé à 60 jours n’est pas atteint, le niveau actuel de 64,0 jours permet cependant de limiter les risques sur les RCTVA les plus significatifs et les plus complexes tout en permettant une restitution rapide aux entreprises de leurs créances. En effet, l’évolution de cet indicateur s’explique surtout par les demandes orientées en circuit long qui, par définition, nécessitent une analyse approfondie de la part des services de contrôle.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 #### INDICATEUR
 
@@ -384,7 +375,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 11
 Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures aux niveaux cibles inscrits dans le projet annuel de performance (PAP) alors que l’indicateur 1.2 n’a pas atteint la cible fixée, malgré une nette amélioration par rapport à l’année précédente.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -457,7 +447,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 <!-- tableau id=p019-t410 pages=19-20 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -526,7 +515,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -594,10 +582,8 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p022-t190 pages=22-23 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -663,7 +649,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t372 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -686,7 +671,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -708,7 +692,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 ## Justification au premier euro
 
@@ -783,7 +766,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p026-t514 pages=26 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -804,7 +786,6 @@ Deux modifications sont intervenues sur le programme, avec effet au 1er janvier 
 - la suppression pour obsolescence de la sous-action 200-12-01 « Prime pour l’emploi ». Les autres éléments d’architecture, de nomenclature et de périmètre du programme demeurent inchangés.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t171 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -838,7 +819,6 @@ Deux modifications sont intervenues sur le programme, avec effet au 1er janvier 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -883,7 +863,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 #### SOUS-ACTION
 
@@ -920,7 +899,6 @@ Cette sous-action a été créée en 2013 afin de couvrir les remboursements et 
 L’exécution 2023 de cette sous-action, à 0,4 Md€, est en ligne avec celle de la sous-action 11-01 : les remboursements d’IS ont augmenté de 51 % et ceux liés à la CSB de 109 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -957,7 +935,6 @@ L’exécution 2023 s’établit à 0,5 Md€ et correspond à la prévision ins
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t306 pages=31 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -998,7 +975,6 @@ L’exécution 2023 s’inscrit en ligne avec la prévision de la LFI, à 2,1 Md
 L’augmentation de la dépense de +0,1 Md€ entre 2022 et 2023 est essentiellement due à la hausse du plafond du crédit d’impôt pour frais de garde de jeunes enfants, qui est passé de 2 300 € à 3 500 €.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 Ces montants concernent la seule part restituée de ces crédits d’impôt et ne représentent donc pas le coût total de ces avantages fiscaux.
 
@@ -1030,7 +1006,6 @@ Ces montants concernent la seule part restituée de ces crédits d’impôt et n
 Cette sous-action correspondait aux montants de dégrèvements de contribution à l’audiovisuel public (CAP) compensés par l’État auprès des affectataires de la CAP, c’est-à-dire les sociétés audiovisuelles publiques. L’article 6 de la première loi de finances rectificative pour 2022 du 16 août 2022 a supprimé la CAP due par les particuliers et les professionnels à compter de 2022. Dès lors, l’exécution 2023 de la sous-action est nulle, et les dispositifs de dégrèvements ne devraient plus trouver à s’appliquer.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 #### SOUS-ACTION
 
@@ -1061,7 +1036,6 @@ Cette sous-action a été créée en 2021 pour suivre les dépenses du crédit d
 En raison de l’élargissement du dispositif, la dépense de cette sous-action était prévue à 2,5 Md€ en loi de finances initiale pour 2023. La prise en compte de son adoption progressive par les contribuables éligibles a conduit à la révision de cette dépense à 1,0 Md€ en loi de finances de fin de gestion. L’exécution 2023 s’établit à 0,8 Md€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t192 pages=34 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État
@@ -1130,10 +1104,8 @@ En raison de l’élargissement du dispositif, la dépense de cette sous-action 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1180,7 +1152,6 @@ La prévision de la LFI pour 2023 (1,9 Md€) a été revue à la hausse dans le
 Cette sous-action concerne des dégrèvements et restitutions concernant la TVA, à destination des entreprises. Elle comptabilise également les versements effectués au titre de la convention bilatérale franco-monégasque du 18 mai 1963 (0,1 M€ en 2023).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 La prévision de la LFI pour 2023 (2,4 Md€) avait été établie au regard des dépenses constatées les années précédentes. Elle a été sensiblement revue à la hausse dans le cadre de la LFG (à 4,0 Md€) sur la base des dépenses alors constatées. L’exécution 2023 (3,6 Md€) est inférieure de 0,4 Md€ à la prévision de la LFG, et proche de l’exécution 2022 (3,8 Md€).
 
@@ -1225,7 +1196,6 @@ Cette sous-action concerne essentiellement les admissions en non-valeurs relativ
 La prévision de la LFI 2023 (2,8 Md€) a été revue à la baisse en LFG (2,6 Md€) sur la base des dépenses exécutées en début d’année. L’exécution 2023 de la sous-action, de 2,2 Md€, marque une croissance modérée par rapport à 2022 (2,0 Md€). L’écart à la LFI est essentiellement dû à la prise en compte dans la prévision d’une non-valeur de 0,7 Md€ faisant suite à une décision de justice encore non définitive, qui n’a finalement pas encore donné lieu à dégrèvement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1242,7 +1212,6 @@ La prévision de la LFI pour 2023 (0,7 Md€) a été revue à la baisse dans le
 Cette sous-action retrace les dégrèvements de prélèvement à la source faisant suite à des contentieux avant émission des rôles. L’exécution de la sous-action est de 0,1 Md€ et correspond à la prévision de la LFI pour 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1272,7 +1241,6 @@ Cette sous-action retrace les dégrèvements de prélèvement à la source faisa
 # PROGRAMME 201 : Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1299,7 +1267,6 @@ Les dépenses des autres actions sont marquées par une grande stabilité : les 
 ##### INDICATEUR 1.1 : Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1332,7 +1299,6 @@ En dépit de la suppression de la taxe d’habitation sur les résidences princi
 La cible de l’unique indicateur du programme est atteinte.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -1395,7 +1361,6 @@ La cible de l’unique indicateur du programme est atteinte.
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1425,7 +1390,6 @@ La cible de l’unique indicateur du programme est atteinte.
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t136 pages=46 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1470,7 +1434,6 @@ La cible de l’unique indicateur du programme est atteinte.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1492,7 +1455,6 @@ La cible de l’unique indicateur du programme est atteinte.
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1539,14 +1501,12 @@ La cible de l’unique indicateur du programme est atteinte.
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
 Une seule modification est intervenue sur le programme, avec effet au 1er janvier 2023 : le changement de libellé de l’action 201-01 (en « Contribution économique territoriale et autres impôts économiques »). Les autres éléments d’architecture, de nomenclature et de périmètre de la mission Remboursements et dégrèvements demeurent inchangés.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t171 pages=50 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1580,7 +1540,6 @@ Une seule modification est intervenue sur le programme, avec effet au 1er janvie
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 ### Justification par action
 
@@ -1618,7 +1577,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Entre 2022 et 2023, l’action a connu une baisse d’exécution de 2,0 Md€, passant de 3,9 Md€ à 1,9 Md€. C’est cette baisse qui explique presque entièrement la variation de dépense du programme.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 La budgétisation de la CVAE à compter du 1er janvier 2023 s’est accompagnée de la suppression du dégrèvement barémique, ce qui a entraîné une diminution de 2,5 Md€ de l’action en 2023. En parallèle, les restitutions, qui étaient préalablement comptabilisées en moindre recettes du compte d’avance aux collectivités territoriales et sont désormais budgétisées, augmentent la dépense de l’action de 0,5 Md€.
 
@@ -1651,7 +1609,6 @@ La budgétisation de la CVAE à compter du 1er janvier 2023 s’est accompagnée
 La dépense totale a cru de 1,9 Md€ en 2022 à 2,1 Md€ en 2023, au même rythme que la revalorisation forfaitaire de la valeur locative des locaux d’habitation.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t167 pages=53 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Taxe d'habitation
@@ -1684,7 +1641,6 @@ La dépense de l’action est restée stable, à 0,7 Md€ en 2023 comme en 2022
 Cette augmentation s’explique par la mise en œuvre d’un nouveau processus : les traitements de taxation sont désormais liés à la qualité des éléments déclarés par les propriétaires (déclarations d’occupation) et des locataires (déclarations d’impôt sur le revenu). Dans les cas de défaillances ou d’erreurs déclaratives, la Direction générale des Finances publiques a été amenée à rectifier des taxations de locaux à la taxe d’habitation sur les résidences secondaires.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t167 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Admission en non-valeur d'impôts locaux

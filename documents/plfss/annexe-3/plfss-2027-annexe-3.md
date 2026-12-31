@@ -135,7 +135,6 @@ Comme chaque année, cette trajectoire est construite sur la base de deux source
 [^1]: 1 https://www.securite-sociale.fr/la-secu-en-detail/comptes-de-la-securite-sociale/rapports-de-la-commission
 
 <!-- p. 9 -->
-<!-- entete-page: Les prévisions rectifiées pour l’exercice 2026 -->
 
 ## PARTIE 1 - Les prévisions rectifiées pour l’exercice 2026
 
@@ -166,7 +165,6 @@ Les cotisations sociales nettes resteraient dynamiques (+6,0%) pour quasiment to
 [^1]: 1 Incluant celui du Fonds de Solidarité Vieillesse (FSV) avant sa suppression en 2026. 2 2 Ce transfert introduit en 2026 relatif à la prise en charge du congé de naissance, est neutre sur le solde des ROBSS et sera dans les comptes clos 2026, consolidé et donc neutralisé.
 
 <!-- p. 10 -->
-<!-- entete-page: Les prévisions rectifiées pour l’exercice 2026 -->
 
 1er janvier 2026, avec une régularisation portant sur l’exercice 2025, de la réforme de leur assiette qui se traduit par une réduction de l’assiette de CSG compensée par une hausse du barème des cotisations (avec un effet net de -1,3Md€ en 2026 sur les produits des ROBSS). Les cotisations des salariés seraient également en progression à un rythme soutenu (+5,3%), sous l’effet notamment de la réforme des allègements généraux (AG) entrée en vigueur en 2026, qui a réduit leur coût pour le régime général (-11,7%). Ainsi, les cotisations des salariés du secteur privé, principalement concernés par les AG et à représentent environ deux tiers des cotisations des salariés, progresseraient nettement plus vite que la masse salariale privée (+5,9%, contre +1,6%).
 
@@ -189,7 +187,6 @@ Pour ce qui est des dépenses, l’ONDAM 2026 est attendu en sous-exécution de 
 Voici les principaux écarts des soldes des régimes de base 2025 et 2026 par rapport à leur prévision établie lors de la LFSS 2026. Le solde de 2025 a été revu de façon définitive à l’occasion du  projet de loi d’approbation des comptes de la Sécurité sociale de 2025.
 
 <!-- p. 11 -->
-<!-- entete-page: Les prévisions rectifiées pour l’exercice 2026 -->
 
 <!-- tableau id=p011-t072 pages=11 -->
 - **Titre** : Tableau 2 ● Principaux écarts à la LFSS pour 2026 (Md€)
@@ -232,7 +229,6 @@ Voici les principaux écarts des soldes des régimes de base 2025 et 2026 par ra
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: Les prévisions pour l’exercice 2027 -->
 
 ## PARTIE 2 - Les prévisions pour l’exercice 2027
 
@@ -274,7 +270,6 @@ Hors du champ de l’ONDAM, le PLFSS pour 2027 prévoit une dérogation exceptio
 Le PLFSS prévoit également un gel des prestations familiales, qui représenterait une économie de 0,5 Md€, et intègre les effets d’une baisse de 0,6 Md€ de la dépense au titre de l’allocation de rentrée scolaire. Il anticipe par ailleurs un ralentissement des dépenses du Fonds national d’action sociale (FNAS), =à hauteur de 0,5 Md€, portant à 1,6 Md€ l’économie totale attendue pour la branche famille.
 
 <!-- p. 13 -->
-<!-- entete-page: Les prévisions pour l’exercice 2027 -->
 
 La trajectoire du PLFSS retient par ailleurs qu’à compter de 2027, une fraction des recettes de CSG de la branche autonomie serait affectée au financement des départements, à hauteur de 0,3 Md€, en contrepartie d’une diminution du même montant des concours versés pour les prestations liées au handicap et à l’autonomie. La réforme de l’allocation personnalisée d’autonomie contribuerait également à réduire de 0,1 Md€ les concours destinés aux personnes âgées.
 
@@ -293,7 +288,6 @@ S’agissant des transferts entre l’État et la sécurité sociale, le rendeme
 Le tableau d’équilibre financier pour 2027 tient compte par ailleurs de l’impact sur la TVA affecté à la CNAM des mesures portées par le projet de loi de finances (PLF), soit 0,2 Md€, ainsi que les rendements attendus du renforcement des mesures de lutte contre la fraude et de régularisation, estimés à 0,3 Md€.
 
 <!-- p. 14 -->
-<!-- entete-page: Les prévisions pour l’exercice 2027 -->
 
 <!-- tableau id=p014-t071 pages=14 -->
 | Tableau 5 ● Tableau d’équilibre financier pour 2027 (en Md€) | - Tableau 5<br>- Tableau d’équilibre financier pour 2027 (en Md€) | - Tableau 5<br>- Tableau d’équilibre financier pour 2027 (en Md€) |
@@ -317,7 +311,6 @@ Le tableau d’équilibre financier pour 2027 tient compte par ailleurs de l’i
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Les prévisions pour l’exercice 2027 -->
 
 #### 2.2. Prévisions de recettes et de dépenses de l’ensemble des régimes de base pour 2027
 
@@ -340,7 +333,6 @@ Le déficit de la branche ATMP atteindrait -1,5 Md€ en 2027. Il serait dégrad
 Le solde de la branche autonomie continuerait d’être négatif (-0,2 Md€, après -0,3 Md€ en 2026), les charges nettes progressant de +2,5% et les produits nets de +2,8%. Les mesures auraient un impact quasiment nul sur la trajectoire de la branche (-0,05 Md€), l’augmentation de l’OGD (-0,2 Md€ d’impact solde) étant quasi-compensée par la réduction des concours versés aux départements de 0,1 Md sous l’effet de la mesure d’économie sur les dépenses d’APA des départements et le rendement de la hausse de la CSG remplacement sur les IJ maladie (+0,1 Md€). Le versement d’une partie des recettes de CSG de la branche de façon directe aux départements pour un montant de 0,3 Md€ sera compensé par une diminution d’autant des dépenses de la branche au titre des concours versés à ces collectivités pour financer les prestations liées au handicap et à l’autonomie.
 
 <!-- p. 16 -->
-<!-- entete-page: Les prévisions pour l’exercice 2027 -->
 
 <!-- tableau id=p016-t069 pages=16 -->
 - **Titre** : Tableau 6 ● Charges et produits nets des régimes de base, par branche, en 2027 (en milliards d’euros)
@@ -385,7 +377,6 @@ Le solde de la branche autonomie continuerait d’être négatif (-0,2 Md€, ap
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ## PARTIE 3 - La dynamique des recettes et des dépenses
 
@@ -432,7 +423,6 @@ La CSG sur les revenus d’activité et de remplacement est prélevée à la sou
 [^1]: 1 Articles L.136-1-1 et L. 242-1 du code de la sécurité sociale. 2 En application de l’article 24 de la LFSS pour 2025, le FSV a été supprimé au 1er janvier 2026 et la CNAV s’est vu remettre ses missions et son financement, dont les parts de CSG antérieurement affectées au FSV.
 
 <!-- p. 18 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ##### 1.1.3. Les autres contributions, impôts et taxes
 
@@ -485,7 +475,6 @@ La structure par branche des recettes des régimes de base et du FSV en 2025 est
 En 2025, les recettes nettes affectées aux régimes de base et au FSV ont ralenti (+2,6% après +4,6%), pour atteindre 644,5 Md€, en raison d’une croissance modérée du PIB en valeur (+2,0%) et d’un ralentissement de la masse salariale (+1,8% après +3,3% pour le secteur privé). En 2026, la croissance des produits se maintiendrait à 2,6%. La croissance économique en valeur serait identique à l’année précédente (+2,0%) et la masse salariale du secteur privé augmenterait à rythme légèrement inférieur (+1,6% après +1,8%). En 2027, les recettes nettes accélèreraient modérément (+3,4% après +2,6%). La croissance économique s’améliorerait (évolution attendue du PIB en valeur à +2,8% après +2,0%), alors que la masse salariale du secteur privé progresserait davantage que l’année précédente (+2,4% après +1,6%). Les mesures du PLFSS pour 2027 procuraient un gain supplémentaire de recettes de 4,7 Md€ pour l’ensemble des régimes obligatoires de base. Les principaux facteurs explicatifs de ces évolutions sont détaillés par grandes catégories de recettes ci-après.
 
 <!-- p. 19 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Tableau 8 ● Détail des montants et de l’évolution des produits nets consolidés, par type de recette (champ ROBSS +FSV)
 
@@ -512,7 +501,6 @@ En 2026, les cotisations sociales – avant consolidation entre régimes des cot
 La hausse des cotisations des salariés (+5,3%) serait notamment tirée par la refonte des dispositifs d’allègements généraux des salariés du secteur privé et du régime agricole décidée en LFSS pour 2025, qui se traduit par la suppression au 1er janvier 2026 des réductions proportionnelles des taux de cotisations patronales d'assurance maladie et famille (maintenues pour les bénéficiaires d’exonérations spécifiques dégressives et le personnel statutaire des régimes spéciaux), au profit d’une réduction générale dégressive unique (RGDU), qui réduirait significativement le coût des allègements généraux sur le champ des régimes de base, qui évoluerait de -11,7%. Il est à noter que des mesures de réaffectation de recettes fiscales ont été prises en LFSS 2026, afin de d’assurer la neutralité des effets de la création de la RGDU sur le solde des branches. La mesure de gel du barème de la RGDU contribue aussi à cette baisse de -11,7%, procurant un gain de cotisations estimé à 2,1 Md€ sur le champ des cotisations des régimes de base (et un effet global sur le solde des régimes de base de +2,8 Md€, y compris les effets indirects du gel du barème sur la compensation des AG à l’UNEDIC et à l’AGIRC-ARRCO). En conséquence, les cotisations du secteur privé sont attendues en hausse de +5,8%, soit une hausse supérieure à celle de la masse salariale de ce secteur (+1,6%). La refonte des dispositifs d’allègements généraux et le gel du barème de la RGDU affecteraient également l’évolution des cotisations des salariés du régime agricole, qui afficheraient ainsi une forte croissance en 2026 (+8,6%). Par ailleurs, les cotisations du secteur public seraient de nouveau dynamiques (+4,4% après +4,6% en 2025). Cette dynamique serait soutenue par l’accélération de la masse salariale du secteur public (+1,8% après +0,8%). De plus, la progression des recettes serait portée par une nouvelle augmentation de 3 points du taux de cotisation vieillesse des employeurs des agents affiliés à la CNRACL, appelée à se reproduire en 2027 et en 2028 (+12 points au total sur les quatre années 2025 à 2028 ; +13 points en prenant en compte la hausse de 2024), avec un rendement supplémentaire chaque année de 1,8 Md€. Enfin, la nouvelle hausse de 4 points du taux de cotisations patronales de l’Etat employeur affectées au compte d’affectation spéciale (CAS) pour les pensions civiles prévue par le projet de loi de finances pour 2026 engendrerait 0,3 Md€ de recettes supplémentaires.
 
 <!-- p. 20 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 Par ailleurs, la croissance des cotisations des non-salariés serait très élevée (+10,3% après +2,6%), à la suite de l’entrée en vigueur au 1er janvier 2026, avec une régularisation portant sur l’exercice 2025, de la réforme de leur assiette sociale. Celle-ci a réduit l’assiette de CSG et révisé à la hausse les taux de cotisations, permettant notamment d’augmenter la part de cotisations contributives dans le total des prélèvements tout en conservant un niveau de prélèvements équivalent sur le champ global de la protection sociale (y compris vieillesse complémentaire). Sur le champ de l’ensemble des ROBSS, cette réforme engendrerait une hausse de cotisations des travailleurs indépendants non agricoles de 1,2 Md€ et une baisse de la CSG de 1,9 Md€, soit une perte nette de 0,6 Md€ de recettes, accrue de 0,5 Md€ en 2026 du fait de la régularisation au titre de 2025 pour les travailleurs indépendants classiques. Cette réforme expliquerait ainsi la nette augmentation attendue des cotisations des travailleurs indépendants en 2026 (+12,6%). Pour les exploitants agricoles, il est attendu une hausse de cotisation de 0,1 Md€ et une baisse de CSG de 0,2 Md€. En revanche, les cotisations des exploitants sont attendues à la baisse (-6,7%), en raison d’un nouveau recul de leur assiette moyenne.
 
@@ -545,7 +533,6 @@ Le rendement de la CSG relevant du champ des régimes de base et du FSV (cf. tab
 En 2026, les recettes de CSG diminueraient (-0,3%), après une croissance de 2,2% en 2025. Cette baisse serait principalement imputable à l’entrée en vigueur en 2026 de la réforme de l’assiette des travailleurs non-salariés.
 
 <!-- p. 21 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 La CSG sur les revenus d’activité diminuerait de 2,9% en 2026, pour atteindre 84,6 Md€. La CSG sur les revenus d’activité apporterait une croissance de -2,0 point à l’évolution des recettes de CSG en 2026. La CSG versée par les salariés du secteur privé évoluerait de 1,5% alors, que le rendement de la CSG des travailleurs indépendants chuterait de 34,8%, en raison de la mise en œuvre de la réforme de leur assiette. Cette réforme réduit l’assiette de CSG en l’alignant sur l’assiette de cotisations, et compense cette perte de recettes par une hausse du barème des cotisations, permettant notamment d’accroître la part des cotisations contributives dans le total des prélèvements, tout en conservant un niveau de prélèvements équivalent sur le champ de l’ensemble des cotisations et contributions des régimes de base et complémentaires obligatoires. Le secteur des exploitants agricoles serait également touché par cette réforme, mais aussi par un fort repli de leur assiette sociale (-8,8%). Enfin, la CSG sur les revenus d’activité du secteur public progresserait de 1,5%.
 
@@ -587,7 +574,6 @@ Enfin, la CSG sur les jeux afficherait une croissance de 2,7% en 2027.
 En complément des cotisations et de la CSG, les organismes de sécurité sociale bénéficient d’autres contributions assises sur des revenus spécifiques (totalement ou partiellement exclus de l’assiette des cotisations sociales) et d’impôts et taxes qui se distinguent de la CSG et des autres prélèvements sociaux en ce qu’ils reposent sur des assiettes autres que les revenus des ménages (consommation, chiffre d’affaires, bénéfices, etc.).
 
 <!-- p. 22 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 En 2026, après prise en compte des mesures rectificatives du présent PLFSS, les impôts, taxes et contributions sociales diverses (hors CSG) diminueraient de 4,3%. Une évolution de cette nature, inédite depuis plusieurs années, est essentiellement imputable à la diminution globale de la TVA affectée à la branche maladie. D’une part, la fraction de TVA affectée à la CNAM est nettement réduite au profit de l’ACOSS afin de compenser la hausse du coût des allègements généraux pour les cotisations de l’UNEDIC et de l’AGIRC-ARRCO consécutive à l’entrée en vigueur de la RGDU (-6,1 Md€). La part des recettes de TVA affectée à la CNAM qui avait été augmentée par la LFSS pour 2026 de +1,1 Md€, notamment pour affecter à la sécurité sociale le rendement attendu à 0,7 Md€ de la fiscalisation des IJ ALD à 100%, mesure finalement abandonnée, serait réduite de 0,7 Md€ en partie rectificative du présent PLFSS pour restituer à l’Etat ce montant. De plus, une mesure réglementaire a abaissé les taux de contribution tarifaire d’acheminement (CTA) due à la CNIEG pour un coût de 0,5 Md€. À l’inverse, la LFSS pour 2026 a porté de 0,4 Md€ à 1,5 Md€ le montant de la contribution due par les organismes complémentaires (+1,1 Md€) pour 2026. De même, la hausse du taux de contribution sur les indemnités de rupture conventionnelles prévue dans le texte procurerait +0,3 Md€ de recettes supplémentaires. Sur le champ des impôts, taxes, et contributions diverses des régimes de base, l’évolution spontanée des recettes serait de -0,2% (après +2,0% en 2025) dans un contexte de croissance économique stable en valeur à +2,0% et d’une prévision d’inflation de 1,2 point supérieure à celle de 2025 (+2,1%).
 
@@ -625,7 +611,6 @@ En 2027, les impôts, taxes et contributions sociales diverses (hors CSG) enregi
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 #### 1.4. Schéma de la répartition des impositions affectées à la sécurité sociale en 2026
 
@@ -634,7 +619,6 @@ En 2027, les impôts, taxes et contributions sociales diverses (hors CSG) enregi
 Ce schéma illustre en synthèse l’ensemble des recettes affectées aux organismes de sécurité sociale (autres que les cotisations directement affectées) pour 2027 conformément au projet de loi déposé. Le tableau présenté en partie 6 de la présente le détail de l’évolution de ces affectations depuis 2019 (cf. ci-après).
 
 <!-- p. 24 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 66 % du solde après v ersement
 
@@ -891,7 +875,6 @@ non salariés Cotisation sur les alcools de plus de 18° 701
 [^22]: 22 • PLFSS 2027- Annexe 3
 
 <!-- p. 25 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 * Le RCO désigne le régime de retraite complémentaire obligatoire (RCO) des non-salariés agricoles.
 
@@ -900,7 +883,6 @@ non salariés Cotisation sur les alcools de plus de 18° 701
 *** A partir du 1er février 2026, les taux de la CTA sur l'électricité sont abaissés, ce qui diminue le rendement de la contribution de 500 millions d'euros par rapport aux prévisions du tableau en appendice à l'annexe du PLFSS pour 2026
 
 <!-- p. 26 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ### 2. Dépenses
 
@@ -942,7 +924,6 @@ Les autres charges recouvrent des dépenses de nature diverse, notamment les cha
 Après une augmentation moyenne annuelle modérée entre 2012 et 2019 (+1,7%), les dépenses des régimes de base et du FSV ont connu entre 2020 et 2022 une accélération marquée avec une croissance annuelle autour de 5%. Ce dynamisme résultait de plusieurs facteurs : la crise sanitaire liée à la Covid-19, les revalorisations salariales décidées dans le cadre du « Ségur de la santé », la création de la 5ème branche en 2021 (qui a élargi le périmètre des dépenses), ainsi que la forte inflation de 2022 et 2023, qui a renchéri le coût des prestations. La hausse des dépenses a nettement ralenti en 2023 (+3,1%), avec la quasi-disparition des dépenses exceptionnelles liées à la crise, qui a partiellement compensé les effets de la forte inflation. En 2024, les dépenses ont toutefois de nouveau accéléré (+5,3%), sous l’effet notamment d’importantes revalorisations légales des prestations, sous l’effet de l’inflation de l’année précédente (+4,8% en moyenne annuelle au sens de l’indice des prix à la consommation hors tabac, IPCHT, en 2023). En 2025, une nouvelle décélération est observée (hausse des dépenses de +3,6%), reflétant la normalisation progressive de l’inflation (+1,8% en 2024) et le dynamisme de l’ONDAM (+3,4%). Ce ralentissement se poursuivrait en 2026, avec une croissance limitée à +2,7% sous l’effet de la poursuite de la désinflation observée en 2025 (+0,9% après +1,4% en 2025) puis en 2027 qui permettrait de revenir à une croissance contenue à +2,0% sous l’effet des mesures proposées dans le présent PLFSS, soit une progression identique à celle antérieure à la crise sanitaire. Ces mesures en dépenses consistent essentiellement en 4,5 Md€ de ralentissement des dépenses de pensions de retraite dans l’attente d’une potentielle revalorisation par voie réglementaire des pensions supérieures à un seuil (3,0 Md€ nets des effets en recettes via les mécanismes d’équilibrage, et de l’effet retour négatif sur le rendement de CSG remplacement), en 1,6 Md€ d’économies concernant les dépenses de la branche famille et en 3,9 Md€ d’économies (nettes des mesures nouvelles en dépense) pour les dépenses sous ONDAM.
 
 <!-- p. 27 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 #### 2.2. Les prestations légales sont le principal déterminant de l’évolution de l’ensemble des dépenses
 
@@ -957,7 +938,6 @@ En 2027, les dépenses ralentiraient encore (+2,0% après +2,6% en 2026), princi
 Source : Direction de la Sécurité sociale (SDEPF/6A).
 
 <!-- p. 28 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 <!-- tableau id=p028-t086 pages=28 -->
 - **Titre** : Tableau 14 ● Répartition des prestations légales par branche (Md€)
@@ -994,7 +974,6 @@ En 2027, les prestations sociales ralentiraient encore (+1,8% après +2,3%, soit
 Pour davantage d’informations sur l’évolution spontanée des dépenses de prestations vieillesse et la réforme des retraites, se référer à la fiche relative aux prestations de retraites du rapport de la CCSS.
 
 <!-- p. 29 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ##### 2.2.2. Les prestations de la branche maladie
 
@@ -1027,7 +1006,6 @@ En dehors du champ des prestations légales, et au vu de l’importance de la so
 [^1]: 1 Il convient toutefois de noter que l’ONDAM n’est pas uniquement composé de prestations : il inclut aussi des transferts aux fonds ou opérateurs (6ème sous-objectif), notamment à santé publique France dont les dotations ont dépassé les 5 Md€ durant la crise sanitaire), mais aussi des recettes dites « atténuatives » (taxe sur le organismes complémentaires, remises conventionnelles et clause de sauvegarde). Aussi, l’évolution des prestations du champ de l’ONDAM peut s’éloigner du taux d’évolution globale. Pour plus de détails sur la construction de l’ONDAM, se référer à l’annexe 5 du PLFSS pour 2023
 
 <!-- p. 30 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 Pour davantage d’informations sur l’évolution spontanée des dépenses de prestations famille, il convient de se référer à la fiche relative aux prestations famille du rapport de la CCSS.
 
@@ -1060,7 +1038,6 @@ Ces transferts repartiraient à la hausse en 2027 (+3,8%), reflétant la prise e
 [^1]: 1 Pour plus de détails sur les transferts financés par la CNSA au titre de la prise en charge de la perte d’autonomie, se référer à l’annexe 7 au PLFSS pour 2027 2 Ces transferts relatifs au financement des IJ maternité, de même que le transfert introduit en 2026 relatif à la prise en charge du congé de naissance, sont neutres sur le solde des ROBSS et seront dans les comptes clos 2026 et 2027, consolidés et donc neutralisés.
 
 <!-- p. 31 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 ## PARTIE 4 - Les relations financières entre la sécurité sociale et les autres administrations publiques
 
@@ -1089,7 +1066,6 @@ Après une augmentation entre 2023 et 2024 de 3,7% du montant des prestations ve
 L’augmentation enregistrée en 2025 est principalement portée par la progression des versements au titre de l’AAH et du FNAL. Les dépenses d’AAH augmentent ainsi de 0,7 Md€, passant de 13,8 Md€ en 2024 à 14,5 Md€ en 2025, soit une progression de + 5,1 %. Les dépenses au titre du FNAL progressent quant à elles de 0,5 Md€, passant de 16,3 Md€ à 16,8 Md€, soit une hausse de 3,1 %. Les dépenses relatives à la prime d’activité augmentent également de 0,2 Md€, soit une hausse de 1,9 %, tandis que les dépenses d’aide médicale de l’État (AME) restent stables à 1,3 Md€.
 
 <!-- p. 32 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 <!-- tableau id=p032-t099 pages=32 -->
 - **Titre** : Tableau 16 ● Évolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
@@ -1131,7 +1107,6 @@ Avant 2025, seule la subvention versée à la SNCF était mentionnée dans l’�
 [^1]: 1 Décret n° 2007-1056 du 28 juin 2007 relatif aux ressources de la caisse de prévoyance et de retraite du personnel de la Société nationale des chemins de fer français.
 
 <!-- p. 33 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 ###### Tableau 17 ● Subventions d’équilibre de l’État versées ou à verser aux régimes spéciaux par la CNAV entre 2017 et 2027 (en M€)
 
@@ -1170,7 +1145,6 @@ Grâce aux mécanismes mis en place afin d’assurer la neutralité des flux fin
 [^1]: 1 Fiches 2.3.1 à 2.3.3 des REPSS financement.
 
 <!-- p. 34 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 En 2025, le montant des remboursements de l’État prévus en LFI permettait de couvrir 98 % du coût des prestations gérées par la sécurité sociale pour le compte de l’État. Le « taux de couverture final » est calculé postérieurement à l’adoption de la loi de finances de fin de gestion (LFG), et tient compte des annulations ou des ouvertures éventuelles de crédits supplémentaires en décret d’avance ou en LFG afin de financer les dépenses de l’exercice. Ce taux s’établit à 99 % au 31 décembre 2025. Autrement dit, les versements de l’État en fin d’exercice n’ont pas permis une couverture totale des coûts supportés par la sécurité sociale, ce qui alimente la dette de l’État à hauteur de 683,3 M€ au titre des prestations. Cette dette a ainsi augmenté par rapport à 2024, où elle s’élevait à 249,5 M€, soit une hausse de 433,8 M€.
 
@@ -1195,7 +1169,6 @@ Il est établi sur la base des données comptables communiquées par les différ
 Dans cette perspective, l’état des sommes restant dues par l'État à la sécurité sociale compare, d’une part, le coût supporté par les régimes au titre des mesures faisant l’objet d’une compensation, et d’autre part, les financements – uniquement budgétaires désormais – effectivement mobilisés pour la couverture de ce coût. Ce document donne le détail, au sens de la comptabilité budgétaire, des dettes et créances réciproques entre l’État et les régimes obligatoires de base de sécurité sociale à la date du 31 décembre d’un exercice donné.
 
 <!-- p. 35 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 ###### 1.2.4.1. La situation nette de l’État arrêtée au 31 décembre 2025
 
@@ -1208,7 +1181,6 @@ Plus précisément, le niveau de dette cumulée résulte de la situation nette p
 ₋ Prestations : 683,4 M€ ; ₋ Exonérations compensées par des crédits budgétaires : 1 095,2 M€ ; ₋ Autres dispositifs : - 110,3 M€ ; ₋ Dispositifs « résiduels », c'est-à-dire des dispositifs non reconduits mais donnant encore lieu à des flux financiers : - 18, 8 M€. Tableau 20 ● Situation arrêtée au 31 décembre 2025 au titre des exercices 2025 et antérieurs, par caisse ou régime (en €)
 
 <!-- p. 36 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 Note de lecture : Les montants positifs désignent une dette de l’État vis-à-vis des organismes de sécurité sociale. À l’inverse, les montants négatifs désignent une créance de l’État.
 
@@ -1217,7 +1189,6 @@ Note de lecture : Les montants positifs désignent une dette de l’État vis-à
 ###### Tableau 21 ● Situation arrêtée au 31 décembre 2025 au titre des exercices 2025 et antérieurs, par dispositif (en €)
 
 <!-- p. 41 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 ### 2. Les relations financières entre la sécurité sociale et les autres collectivités publiques
 
@@ -1258,7 +1229,6 @@ La nouvelle convention type mise en place en 2024, tout comme celle de 2016, pr�
 L’écart en trésorerie est par ailleurs mesuré annuellement par l’indicateur de neutralité des relations financières de la sécurité sociale et de ses partenaires dans le cadre des rapports d’évaluation et de performance, annexés à la loi d’approbation des comptes de la sécurité sociale. Au 31 décembre 2025, l’État a un reste à compenser à la sécurité sociale de 3,5 M€ (cf. encadré 1). Concernant les départements, un remboursement doit être opéré chaque mois aux CAF au titre des droits versés par ces dernières le 5 de chaque mois.
 
 <!-- p. 42 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 Encadré 1 ● La recentralisation du financement du RSA Les recentralisations pour les départements d’outre-mer Les compétences relatives à l’attribution, à l’orientation et au financement du revenu de solidarité active (RSA) ont tout d’abord été recentralisées pour la collectivité territoriale de Guyane et le département de Mayotte depuis le 1er janvier 2019. La compétence relative à l’attribution et au financement du RSA a également été recentralisée pour la collectivité territoriale de La Réunion depuis le 1er janvier 2020. La compétence d’orientation est recentralisée depuis le 1er décembre 2020. Comme pour la recentralisation du RSA en Guyane et à Mayotte, les modalités de financement de ce transfert ont été arrêtées, pour La Réunion, conformément au principe de neutralité budgétaire prévu à l’article 72-2 de la Constitution, qui dispose que : « tout transfert de compétence entre l’État et les collectivités territoriales s’accompagne de l’attribution de ressources équivalentes à celles qui étaient consacrées à leur exercice ». Les dépenses liées à la reprise de la compétence ont été estimées sur la base de leurs moyennes sur les trois années précédant le transfert. Les dépenses de prestations et de frais de gestion liées au RSA recentralisé (Guyane, Mayotte et La Réunion) sont financés par les crédits de l’action 11 du programme 304 « Inclusion sociale et protection des personnes ». Ces versements à la sécurité sociale viennent en remboursement des montants effectivement versés aux bénéficiaires.  Au 31 décembre 2025, le solde des relations financières au titre de cette prestation s’établit à - 7,7 M€, traduisant un excédent des versements de l’État par rapport aux dépenses restant à compenser.
 
@@ -1276,7 +1246,6 @@ Les organismes de recouvrement du régime général et de la MSA assurent la col
 - des cotisations d’assurance maladie des professions libérales et des VRP (depuis 2017) ;
 
 <!-- p. 43 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 - des cotisations de la caisse de prévoyance et de retraite du personnel ferroviaire (l’URSSAF Provence-Alpes–Côte-d’Azur assurant pour le compte de cette dernière les missions de recouvrement des cotisations de prévoyance et de retraite depuis 2019) ;
 - de l’ensemble des cotisations des artistes-auteurs (depuis 2020 ; les cotisations sur les droits d’auteurs l’étaient déjà depuis le 1er janvier 2019) ;
@@ -1308,7 +1277,6 @@ L’article 118 de la loi de finances pour 2025 prévoit la mise en place d’un
 [^1]: 1 Intégrant le versement mobilité, le versement mobilité additionnel et le versement mobilité régional et rural
 
 <!-- p. 44 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 -les contributions à la formation professionnelle (CFP) des commerçants, des professionnels libéraux et des artisans depuis 2018 ainsi que des chefs d’entreprise artisanale affiliés au régime général de sécurité sociale jusqu’au 31 décembre
 
@@ -1325,7 +1293,6 @@ o dont 0,23 Md€ résulte, en 2025, des montants versés par les micro-entrepre
 [^2]: 2 Ont transféré aux Urssaf : - le recouvrement de la contribution conventionnelle relative au développement de la formation professionnelle, les 7 branches professionnelles suivantes : industrie cartonnage, boulangerie pâtisserie artisanale, charcuterie de détail, pâtisserie, détaillants détaillants-fabricants artisans de la confiserie chocolaterie biscuiterie, optique-lunetterie de détail, hôtels cafés restaurants ; Le recouvrement de la contribution au dialogue social les 2 branches professionnelles suivantes : hôtels cafés restaurants, personnels de la sécurité sociale.
 
 <!-- p. 46 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ## PARTIE 5 - Le recours à l’emprunt
 
@@ -1348,7 +1315,6 @@ Le chapitre du code de la sécurité sociale relatif à la gestion des risques f
 Le recours à ces ressources externes vient en complément des avances ou prêts pouvant être consentis par voie conventionnelle entre divers régimes ou organismes du champ de la protection sociale dans le cadre d’une politique de mutualisation des trésoreries publiques qui permet une gestion plus efficiente de la trésorerie, notamment sociale, et limite les coûts et risques associés à l’endettement sur les marchés pour les administrations publiques dans leur ensemble. Le recours à des ressources non permanentes est autorisé en tant que moyen subsidiaire.
 
 <!-- p. 47 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ##### 1.1.3. Le recours à des ressources non permanentes est autorisé en tant que moyen subsidiaire
 
@@ -1367,7 +1333,6 @@ En cas de besoin, il peut être nécessaire de couvrir un besoin de trésorerie 
 Le recours des caisses de sécurité sociale concernées aux instruments bancaires permet de constituer un socle de financement plus long que le dispositif actuel de mutualisation entre caisses qui est limité aux avances infra-mensuelles (à l’exception de la CCMSA et de la caisse autonome nationale de la sécurité sociale dans les mines (CANSSM) qui ne sont pas concernées par cette limite temporelle de financement auprès de l’ACOSS, en application des dispositions de l’article L. 225-1-4). Toutefois, au regard des conditions potentiellement coûteuses de ces financements, le principe est de n’y avoir recours qu’en complément des capacités de l’ACOSS, les avances de cette dernière devant constituer le socle de financement.
 
 <!-- p. 48 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 Encadré 4 ● La gestion de trésorerie de l’ACOSS La trésorerie des différentes branches du régime général est gérée par l’ACOSS. Elle est affectée non seulement par les opérations d’encaissement et de décaissement au profit des branches, mais également par un certain nombre d’opérations pour compte de tiers dont le volume a fortement crû au cours de la dernière décennie, notamment du fait des transferts de recouvrement aux URSSAF. L’intégralité de cette gestion de trésorerie s’opère via un compte courant ouvert auprès de la Caisse des dépôts et consignations (CDC). Depuis 2010, le financement des besoins de trésorerie du régime général se caractérise par la diversification de ses instruments de financement et le recours accru aux instruments de marché que sont les Negotiable European Commercial Papers (Neu CP – ex-BT) et les Euro Commercial Papers (ECP). En effet, alors qu’en 2010 la part des concours bancaires via la Caisse des dépôts et consignations représentait encore 72 % du financement des besoins de l’ACOSS, elle n’y a plus recours depuis 2021. À l’inverse, les instruments de marché contribuent à couvrir les besoins de trésorerie à hauteur de 97 % en 2026. En outre, le marché des ECP offre davantage de profondeur avec des possibilités en devises, plus adaptées à la volumétrie d’emprunt de l’ACOSS. Depuis la LFSS pour 2025, l’ACOSS est autorisée à émettre sur le marché des titres de moyen terme (NeuMTN) jusqu’à 24 mois.  Cet allongement de la durée maximale des emprunts de l’ACOSS, dans la limite d’un encours total de dette dont la durée moyenne pondérée est inférieure à un an, avait pour objectif de diversifier ses sources de financement, dans un contexte d’augmentation de son besoin de financement en raison des déficits cumulés portés par l’Agence. Tirant parti de l’intérêt démontré par les investisseurs à la suite du lancement de ce premier programme d’émissions de moyen-terme dont l’encours atteint plus de 11 Md€ en septembre 2026, le PLFSS pour 2027 prévoit de permettre à l’ACOSS d’accéder au marché des Euro Medium Term Notes (EMTN), un produit financier similaire aux NeuMTN mais à l’envergure plus internationale. L’évolution des montants moyens des concours par type d’instrument, ainsi que celle du coût de financement (taux d’intérêts, frais financiers, etc.), sont détaillées dans le cadre de l’indicateur « Veiller à l’efficience de la gestion financière de l’ACOSS » du rapport d’évaluation des politiques de sécurité sociale (REPSS), annexé au PLACSS pour 2025.
 
@@ -1380,7 +1345,6 @@ En pratique, la stratégie mise en œuvre consiste à sécuriser suffisamment en
 Afin de limiter ses charges financières nettes, l’ACOSS est également autorisée à déposer des fonds sur un compte ouvert à la Banque de France. Elle réalise cependant la majorité de ses placements sur le compte courant qu’elle détient à la Caisse des Dépôts et consignations ou via des pensions livrées réalisées sur les marchés financiers.
 
 <!-- p. 49 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 Encadré 5 ● La gestion du risque de liquidité par l’ACOSS En application de l’article L. 139-5 du code de la sécurité sociale, introduit en LFSS pour 2012, l’ACOSS est tenue de se soumettre chaque année à un audit contractuel sur la politique de gestion du risque de liquidité, notamment dans le cadre de ses opérations d’émissions de titres de créances négociables et de placement de ses excédents. Par conséquent, dès 2012, l’ACOSS a formalisé sa stratégie de gestion du risque de liquidité dans un document soumis à sa tutelle. Dans ce cadre, l’agence s’est inspirée du règlement CRBF n°97-02 relatif au contrôle interne des établissements de crédit et des entreprises d’investissement afin de définir les principes en matière de contrôle interne applicables aux neuf risques retenus par l’ACOSS (informatique, juridique, taux d’intérêt global, intermédiation, règlement, crédit, marché, opérationnel, liquidité). Le risque de liquidité est ainsi défini sur la base du règlement n° 97-02 comme le risque de ne pas pouvoir faire face à ses engagements ou de ne pas pouvoir dénouer ou compenser une position en raison de la situation du marché, « dans un délai déterminé et à un coût raisonnable ». La gestion du risque de liquidité de l’ACOSS a ainsi comme objectif premier de s’assurer de sa capacité à faire face à ses engagements quotidiens en termes de trésorerie, sachant que le solde du compte de l’ACOSS ne peut être débiteur en fin de journée. L’audit, dont la première version a été réalisée à la fin de l’année 2012 conformément aux dispositions de l’article L. 139-5 précité, a permis d’évaluer le dispositif de gestion et de limitation du risque de liquidité mis en place par l’ACOSS dans la gestion de ses flux opérationnels et du déroulement des opérations de marché. Plus précisément, l’audit passe en revue les quatre domaines d’activités suivants :
 
@@ -1407,7 +1371,6 @@ Le point bas annuel évalué en « brut », qui prend en compte les financements
 En Md€ 2016 2017 2018 2019 2020 2021 2022 2024 2025 2026
 
 <!-- p. 50 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 <!-- tableau id=p050-t054 pages=50 -->
 |  |  |  |  |  |  |  |  | 2023 |  |  |  |
@@ -1421,7 +1384,6 @@ En Md€ 2016 2017 2018 2019 2020 2021 2022 2024 2025 2026
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ##### 1.3.1. Les instruments financiers mobilisés par l’ACOSS confirment la tendance du recours quasi exclusif au financement sur les marchés financiers
 
@@ -1450,7 +1412,6 @@ En 2025, les Neu CP souscrits sur les marchés et les ECP constituent la premiè
 Depuis le début l’année 2026, l’encours maximal des financements a été atteint le 30 janvier pour 73,1 Md€, dont 52,4 Md€ en ECP,18,1 Md€ en Neu CP et 2,8 Md€ en NeuMTN.
 
 <!-- p. 52 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### 1.3.1.3. Autres concours publics
 
@@ -1473,7 +1434,6 @@ Le plafond d’emprunt de l’ACOSS avait été considérablement relevé durant
 Source : ACOSS/DSS
 
 <!-- p. 53 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 5 ● Profil de trésorerie prévisionnel 2027 du régime général (net et brut)
 
@@ -1508,7 +1468,6 @@ Pour l’exercice 2027, le solde moyen prévisionnel de trésorerie de la CANSSM
 En conséquence, il est proposé pour 2027 d’habiliter la CANSSM, comme en 2025, à recourir à des ressources non permanentes dans la limite de 440 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Tableau 23 ● Plafonds de trésorerie du régime depuis 2019
 
@@ -1543,7 +1502,6 @@ En 2027, le solde moyen de trésorerie s’élèverait à -202M€, tandis que l
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 7 ● Évolution du profil de trésorerie de la SNCF 2026-2027 (en M€)
 
@@ -1568,7 +1526,6 @@ En 2027, le solde prévisionnel moyen de trésorerie s’élèverait à -14 009 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 8 ● Évolution du profil de trésorerie de la CNRACL 2026-2027 (en M€)
 
@@ -1591,7 +1548,6 @@ Depuis 1996, 411,4 Md€ de dettes ont été transférés à la CADES. Fin 2026,
 ###### Graphique 9 ● Amortissement des précédents transferts de dettes à la CADES
 
 <!-- p. 57 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 #### 3.2. En diminution depuis l’année 2025, les versements annuels du Fonds de réserve des retraites à la CADES participent annuellement à l’amortissement de la dette sociale
 
@@ -1616,12 +1572,10 @@ Ce rendement permet, d’autre part, d’investir dans d’autres actifs financi
 La valeur de marché des actifs du FRR au 31 décembre 2025 était de 20,7 Md€, après déduction du versement de 1,45 Md€ à la CADES. Davantage que la valeur du portefeuille d’actifs, la marge de couverture du passif, qui se définit comme la différence entre l’actif et le passif, représente de manière optimale la situation patrimoniale du FRR. Elle s’établit à 10,2 Md€ à la fin de l’année 2025 (contre 8,8 Md€ fin 2024).
 
 <!-- p. 59 -->
-<!-- entete-page: Appendices -->
 
 ## PARTIE 6 - Appendices
 
 <!-- p. 60 -->
-<!-- entete-page: Appendices -->
 
 ### 1. Évolution de la répartition des impositions affectées à la sécurité sociale
 
@@ -1656,10 +1610,8 @@ La valeur de marché des actifs du FRR au 31 décembre 2025 était de 20,7 Md€
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: Appendices -->
 
 <!-- p. 62 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p062-t079 pages=62 -->
 |  | NATURE IMPOSITION › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Organisme en charge du recouvrement | Montants prévisions 2027 | Montants prévisions 2026 | 2027 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 |
@@ -1670,7 +1622,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2025 était de 20,7 Md€
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p063-t073 pages=63-64 -->
 | NATURE IMPOSITION | Organisme en charge du recouvremen t | Montants prévisions › 2027 | Montants prévisions › 2026 | 2027 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 |
@@ -1737,7 +1688,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2025 était de 20,7 Md€
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: Appendices -->
 
 <!-- p. 67 -->
 

@@ -179,7 +179,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Investir pour la France de 2030
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -220,7 +219,6 @@ L’innovation est un axe majeur des politiques publiques d’investissement. Po
 - Investir le champ des fonds marins. Ces dix objectifs s’accompagnent de conditions indispensables à leur réalisation :
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 - Sécuriser, autant que possible, l’accès aux matériaux (métaux, plastiques, bois,…) ainsi qu’aux composants stratégiques, notamment électronique, robotique et machines intelligentes ;
 
@@ -249,7 +247,6 @@ Les 10 Md€ du PIA 3 répondent à trois priorités : soutenir les progrès de 
 Pour mémoire, à la différence des premiers PIA, dont les objectifs et les enveloppes étaient définis ab initio, France 2030 fait le choix de la souplesse, pour permettre à l’État de déployer ses outils financiers au service de stratégies d’investissement et d’objectifs de long terme, à travers une gouvernance interministérielle simplifiée. De même, son architecture juridique repose dorénavant sur un nombre restreint de conventions État-Opérateurs prises en application de l’article 8 de la loi précitée et publiées au Journal officiel de la République française. Là où les 3 précédents programmes étaient régis par plus de 110 conventions et presque autant de comités de pilotage, France 2030 repose sur une dizaine de textes juridiques. A cette date, l’ensemble du cadre juridique permettant la mise en œuvre des projets de France 2030 a été adopté pour la partie subventionnelle. Les conventions plus spécifiques encadrant les fonds propres sont élaborées au fur et à mesure de la définition des instruments d’intervention. Enfin, les conventions financières par opérateur permettant de les rémunérer pour leurs activités ont été finalisées. Ce cadre plus souple et plus simple a permis de rendre le PIA 4 opérationnel dès le printemps 2021 et de faire toutes les adaptations nécessaires début 2022 pour France 2030.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 S’agissant du déploiement opérationnel du plan, ce sont 364 appels à projets ou appels à manifestations d’intérêt lancés depuis le lancement de France 2030, dont 37 publiés en 2025. Au 31 décembre 2025, 43 Md€ ont fait l’objet d’un engagement formel auprès de plus de 8 700 projets (hors projets abandonnés, hors aides guichet, projets soutenus sur le volet régionalisé et fonds propres inclus), 17,4 Md€ ont été décaissés auprès de bénéficiaires finaux.
 
@@ -282,7 +279,6 @@ S’agissant du déploiement opérationnel du plan, ce sont 364 appels à projet
 France 2030, dans la continuité du programme d’investissement d’avenir (PIA), est un instrument exceptionnel, proposant une nouvelle logique d’investissement autour de trois grands défis sociétaux : mieux vivre, mieux produire et mieux comprendre le monde. D’une ampleur inédite de 54 Md€, il permet de poursuivre la transformation des secteurs clés de notre économie par l’innovation et de faire émerger de nouvelles filières stratégiques. Largement engagée à la fin 2024 (37,5 Md€ engagés), la mise en œuvre de France 2030 se poursuit à un rythme soutenu pour atteindre 43 M€ engagés auprès des bénéficiaires finaux au 31 décembre 2025. Les nouveaux investissements ont été engagés dans les secteurs désignés comme prioritaires lors du Comité interministériel de l’innovation du 10 avril
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 2025, à savoir : l’intelligence artificielle, le quantique, le secteur spatial et aéronautique, et plus généralement dans les technologies présentant un potentiel d’usage dual en réponse aux tensions géopolitiques.
 
@@ -313,7 +309,6 @@ Mode de calcul : Montant des cofinancements privés sur le périmètre des proje
 Dans leur conception, les actions du PIA et de France 2030 visent à financer des dépenses de R&D et requièrent de la part des bénéficiaires un co-investissement de leurs projets. Compte tenu de la disponibilité des données, l’indicateur 2024 porte sur l’année 2023. Le montant de l’ensemble des cofinancements privés des bénéficiaires des PIA 3, 4 et France 2030 hors fonds propres s’élève à environ 7 Md€. Sur la même période, l’enquête R&D fait état de 8,28 Md€ de cofinancements privés, soit un ratio de 84 %.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -362,7 +357,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -428,10 +422,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -491,7 +483,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 421 : Soutien des progrès de l'enseignement et de la recherche
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -516,7 +507,6 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 Au 31 décembre 2025, la mise en œuvre des actions engagées depuis 2018 s’est poursuivie : à la fin de l’exercice, sur une enveloppe d’AE consommées de 2,4 Md€, 93 % de l’enveloppe disponible avait fait l’objet d’un engagement du Premier ministre et 64 % avait été décaissée auprès de bénéficiaires.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -529,7 +519,6 @@ Au 31 décembre 2025, la mise en œuvre des actions engagées depuis 2018 s’es
 ##### INDICATEUR 2.1 : Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -569,7 +558,6 @@ Cet indicateur vise avant à témoigner du fait que les actions du PIA 3 orient�
 La réalisation 2025 traduit une nette amélioration même si le deuxième sous-indicateur n’a pas atteint sa cible. Le nombre d’élèves impliqués dans les projets portés par le PIA atteignent, en valeur absolue, près de 2,5 millions et environ 75000 enseignants pour le périmètre de TIP (donnée non connue pour les NCU).
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 #### OBJECTIF 2 – Ouvrir les établissements à de nouveaux modes de gestion
 
@@ -596,7 +584,6 @@ Montant des cofinancements (publics et privés) rapporté au montant du financem
 Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA rapporté à leur financement total (montant contractualisé en dotations consommables au titre des équipements +cofinancements). Ils se stabilisent désormais autour de 38 % (619 M€ de cofinancements pour 1 Md€ contractualisés). L’ensemble des projets étant à présent contractualisés, la cible devrait se maintenir sur la durée du PIA 3.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -654,7 +641,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### 2024 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -705,7 +691,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t343 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -732,7 +717,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 <!-- tableau id=p025-t136 pages=25 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -752,7 +736,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -797,7 +780,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -819,12 +801,10 @@ Les mouvements réglementaires et de LFR au titre de l’exercice 2025 ont port�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t171 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -860,7 +840,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont été ouvertes en 2017, soit 10 Md€ (10,5 Md€ après redéploiements depuis les PIA 1 et 2 et/ou transferts). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Depuis 2018, 2,4 Md€ ont été engagés et, à fin 2025, il restait un montant de 663,7 M€ à couvrir sur l’enveloppe des actions du P421. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 ### Justification par action
 
@@ -882,7 +861,6 @@ L’appel à projets intitulé « Hybridation des formations de l’enseignement
 Au total, fin 2025, 261,7 M€ avaient été engagés sur l’action et 179 M€ décaissés aux bénéficiaires.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t157 pages=32 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -924,7 +902,6 @@ La convention du 21 septembre 2017 entre l’État et l’ANR encadre la mise en
 Deux vagues d’appels à projets ont été effectuées en 2017 et en 2018 sur la thématique « Make our planet great again » qui s’inscrit dans la lignée de l’accord de Paris de décembre 2015 sur le climat.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 Ils s’adressent à des chercheurs qui ne résident pas sur le territoire national mais qui souhaitent développer en France, et au sein de laboratoires français, des projets de recherche de haut niveau pour faire face au changement climatique. Trois grands domaines de recherche figurent au rang des priorités : les sciences du système terrestre, les sciences du changement climatique et de la durabilité et la transition énergétique.
 
@@ -955,7 +932,6 @@ Dans le cadre du programme national pour l’intelligence artificielle (IA) anno
 - Deux appels à projets et un appel à manifestation d’intérêt dans le domaine de la Santé : un premier appel à projets sur l’antibiorésistance a donné lieu au financement de 20 projets pour un financement de 30 M€ dont 22,5 M€ ont d’ores et déjà été décaissés au 31 décembre 2025. Le second PPR « Autonomie : vieillissement et situations de handicap » doté de 30 M€ se déclinera en plusieurs AAP pour répondre à 4 grands défis : 1/ définition, périmètre et mesures de l’autonomie ; 2/ politiques publiques en matière d’autonomie ; 3/ situations et expériences d’autonomisation et de réduction de l’autonomie et 4/ conception, réception et usages des dispositifs et expérimentations innovants. Au total, au 31 décembre
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 2025, 11 projets ont été financés à hauteur de 24,7 M€ dont 11 M€ ont déjà été décaissés. Un appel à manifestation d’intérêt (AMI) « Maladies rares » a pour ambition d’accélérer la recherche sur les maladies rares en mettant en œuvre des programmes de recherche s’appuyant sur le recueil et le partage de données de qualité, accessibles, interopérables et réutilisables sur les maladies rares, avec l’obligation d’intégrer avant la fin des projets les bases de données dans la plateforme « France Cohortes » (Inserm). L’AMI a permis de sélectionner 12 projets pour un montant d’aide octroyé de 16 M€ dans le but d’accélérer la recherche dans ce domaine en mettant en œuvre des programmes de recherche ambitieux s’appuyant sur le recueil et le partage de données sur les maladies rares. Au 31 décembre 2025, 9,8 M€ étaient décaissés.
 
@@ -986,7 +962,6 @@ Dans le cadre du programme national pour l’intelligence artificielle (IA) anno
 L’exécution a été inférieure à la prévision initiale afin d’alimenter la trésorerie d’autres actions en besoin telles que les « Équipements structurants » et « Grandes universités de recherche », et répartir les efforts liés aux annulations sur les actions offrant à l’opérateur davantage de marge en termes de décaissements appelés.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t192 pages=35 -->
 - **Titre** : ACTION 03 – Équipements structurants de recherche
@@ -1006,7 +981,6 @@ Il s’articule autour de deux axes : un premier axe « numérique » (services 
 Cette action finance également le projet « Collecteur et analyseur de données » (CAD) à hauteur de 80 M€. Le CAD a pour ambition de fournir une infrastructure de collecte des données génomiques et de mise à disposition de services, en premier lieu sur le volet du soin pour aider les praticiens à interpréter ces données et en faire bénéficier leurs patients, ensuite sur le volet de la recherche pour offrir à la communauté́ de chercheurs la possibilité́ de mener un large panel d’études sur les données collectées. Le CAD sera le portail de valorisation et d’accès aux données du plan France Médecine Génomique. Ce projet ciblé est porté par l’INSERM. Une convention attributive d’aide a été signée le 22 juillet 2021. Enfin, il finance également le projet de coacquisition avec EuroHPC d’un supercalculateur de classe Exascale à hauteur de 80 M€, infrastructure indispensable pour poursuivre le développement de solutions d’intelligence artificielle souveraines. Ce projet poursuit l’ambition du supercalculateur Jean Zay, qui s’est imposé comme une infrastructure clé, ayant accompagné plus de 1400 projets en IA en 2024 et servi de socle à de nombreux travaux de recherche et de développement, du biomédical à la modélisation linguistique.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 Au 31 décembre 2025, la totalité de l’enveloppé disponible était engagée et 321 M€ ont été versés aux bénéficiaires.
 
@@ -1046,7 +1020,6 @@ L’action « Grandes universités de recherche », encadrée par la convention 
 Le PIA a permis de faire émerger 10 IDEX et 9 I-SITE, universités de recherche pluridisciplinaires ou concentrées sur un nombre plus limité de thématiques. Elles ont été sélectionnées par un jury international qui a retenu les projets les plus dynamiques pour doter la France d’universités de rang mondial, tant sur le plan de leur niveau académique que sur celui de leur organisation. L’effort des établissements, permis et soutenu par les PIA 1 et 2, a permis l’émergence réussie d’ensembles de taille internationale. Dans le cadre du PIA 3, il s’agit maintenant d’accompagner la deuxième étape de la transformation de ces ensembles par le soutien à deux axes prioritaires :
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 - la transformation organisationnelle des structures de recherche
 
@@ -1087,7 +1060,6 @@ Dans le cadre du PIA 3, la France a décidé d’appuyer cette initiative europ�
 L’exécution est supérieure à la prévision initiale afin de subvenir aux besoins accrus de décaissements sur l’action.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t206 pages=38 -->
 - **Titre** : ACTION 05 – Constitution d'écoles universitaires de recherche
@@ -1117,7 +1089,6 @@ Pour 295 M€ engagés sur 53 projets, 196 M€ avaient été versés aux béné
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t157 pages=39 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1155,7 +1126,6 @@ Cette action avait notamment vocation à soutenir un nombre limité de projets d
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t161 pages=40 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1185,7 +1155,6 @@ Après redéploiements et transferts, elle est à ce jour dotée de 295 M€ (19
 - « MOOC – solutions numériques pour l’orientation vers les études supérieures », doté de 10 M€. Il vise à développer à l’échelle nationale des outils et des ressources numériques de qualité destinés à améliorer la transition « bac-3/bac 3 », à aider les futurs étudiants à s’orienter vers les filières les plus adaptées à leur profil et à leur projet, et à augmenter ainsi leurs chances de réussite dans les formations supérieures. Les 2 vagues ont permis de sélectionner 14 lauréats pour un montant total d’aide d’environ 6 M€. 2. La formation initiale et continue des enseignants et de la recherche pour l’éducation : par la création d’un nombre limité de pôles de formation d’excellence chargés de développer une formation des professeurs fondée sur les acquis de la recherche et les meilleures pratiques, de proposer une formation personnalisée, en adéquation avec les parcours et les besoins des professeurs. L’AAP dédié, doté de 30 M€, avait été lancé fin décembre 2018. Sur un total de 13 candidatures reçues, 3 projets lauréats bénéficieront d’un montant s’élevant à 29,25 M€ (et 28,7 M€ décaissés). Il s’agit du projet PEGASE (porté par l’université de Grenoble, du projet 100 %), du projet « Inclusion, un Défi, un Territoire » (porté par l’université de Picardie Jules Verne) et enfin du projet AMPIRIC porté par Aix-Marseille université.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 \3. Le soutien des campus des métiers et des qualifications d’excellence (CMQ) les plus innovants pour leur donner les moyens de conforter leur rôle d’accélérateur pour répondre aux besoins de compétences des territoires et des entreprises, en articulant étroitement formation initiale et continue, emploi, innovation et recherche. L’enveloppe dédiée aux CMQ a été revue à la hausse pour atteindre une dotation de 80 M€ au total. Au terme des trois vagues prévues, la totalité de l’enveloppe réservée a été octroyée à 32 lauréats. Au 31 décembre 2025, l’ensemble des 33 dossiers était conventionné et 35 M€ ont été versés aux bénéficiaires. 4. L’appel à projets « Campus connectés » avait pour ambition de rapprocher l’enseignement supérieur dans tous les territoires et vise à soutenir financièrement des tiers-lieux dont les modalités d’enseignement à distance et de tutorat permettront aux étudiants de dépasser les difficultés de mobilité auxquels ils peuvent être confrontés, de réussir des études qu’ils n’auraient pas forcément entreprises et/ou de leur servir de tremplin pour la poursuite d’études sur un site universitaire. L’objectif est de réduire l’impact négatif des barrières géographiques ou urbaines sur l’égalité des chances en matière d’accès à l’enseignement supérieur, et ce, grâce aux opportunités offertes par les nouvelles technologies de l’information et les possibilités qu’elles apportent d’apprendre et d’enseigner à distance. Après 3 vagues, ce sont 89 campus financés à hauteur de 25 M€. Ils pourront accueillir jusqu’à 5 000 étudiants par an, sur les 5 prochaines années, répartis sur l’ensemble du territoire. Les subventions individuelles sont en très grande majorité comprises entre 250 000 et 300 000 €. L’appel à projets a suscité un vif intérêt de la part des collectivités territoriales et bénéficié d’un large soutien des établissements de l’enseignement supérieur. L’objectif initial d’ouvrir au moins 30 % des campus en zone rurale est largement atteint. 5. Les « Territoires numériques éducatifs ».  L’ambition des « Territoires numériques éducatifs » (TNE) consiste à actionner de manière concertée et immédiate, dans une approche intégrée, l’ensemble des leviers de l’éducation au et par le numérique, avec la mise à disposition d’équipements, d’un accompagnement, de formations adaptées et de ressources pédagogiques. Ils se sont traduits par une expérimentation visant à créer un démonstrateur numérique de proximité sur le numérique éducatif.
 
@@ -1198,7 +1167,6 @@ Dans le cadre des mesures prises en réponse à la crise sanitaire, l’action a
 Au total, 33 projets portés par 17 lauréats (10 académies, 6 collectivités territoriales et 1 DRAAF) mobilisent un soutien de 6 M€ (enveloppe totalement consommée) dont 3,1 M€ ont déjà été versés au 31 décembre 2025. Plusieurs dispositifs ont été mis en place ou sont en cours d’élaboration pour les lauréats, dont un webinaire pour aider dans la rédaction des conventions de financement et un dispositif d’animation du réseau des lauréats « Espaces services jeunesse ». Tous les appels à projets et procédures prévus pour cette action sont à présent clôturés et les projets sélectionnés en cours de mise en œuvre : au total, au 31 décembre 2025, 196 projets sont suivis mobilisant des engagements à hauteur de 278 M€, dont 149 M€ ont été décaissés.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t183 pages=42 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1223,7 +1191,6 @@ Au total, 33 projets portés par 17 lauréats (10 académies, 6 collectivités t
 L’exécution est conforme à la prévision initiale.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1245,7 +1212,6 @@ L’exécution est conforme à la prévision initiale.
 # PROGRAMME 422 : Valorisation de la recherche
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1276,7 +1242,6 @@ Au 31 décembre 2025, d’un point de vue opérationnel, 90 % de l’enveloppe d
 ##### INDICATEUR 2.1 : Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1313,7 +1278,6 @@ S’agissant du premier indicateur, il vise à établir un lien entre la partici
 La cible est atteinte en 2025. A titre d’illustration, les dernières données disponibles représentent 1310 pour les IHU et 151 pour les RHU en cumul.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1347,7 +1311,6 @@ Les dépenses totales sont les charges facturées dans l’année au sens compta
 S’agissant des indicateurs relatifs aux SATT, e premier sous-indicateur a pour objectif de déterminer la capacité des SATT à parvenir à l’équilibre de leurs comptes, voire à dégager des bénéfices à partir des diverses sources de financement dont elles bénéficient, notamment les revenus tirés de la propriété intellectuelle. Ce taux de couverture permet donc de mesurer l’évolution de l’atteinte de cet objectif et de suivre les efforts d’optimisation de l’activité de ces structures, en termes d’efficacité opérationnelle et commerciale à hauteur de 50 %. Il dépasse même la cible en 2025. Le deuxième sous-indicateur vise à fournir une mesure de l’impact des SATT dans l’accompagnement des start-ups sur le long terme, objectif recherché par le volet « Accélération » de l’action prévue dans le PIA 3. La cible est presque atteinte.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 #### OBJECTIF 2 – Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
@@ -1378,7 +1341,6 @@ Formule de calcul = Cumul avances remboursables remboursées au 31-12-N / Cumul 
 Un retour cumulé de 210 M€ a été déclaré à fin 2025 pour les actions « Démonstrateurs » pour les 3 PIA ainsi que « Véhicules du futur » des PIA 1 et 2 et « Transports et mobilité durable » du PIA 3 pour un montant d’avances versées cumulées de 776 M€. On constate une stabilité par rapport aux années précédentes.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -1428,7 +1390,6 @@ Un retour cumulé de 210 M€ a été déclaré à fin 2025 pour les actions « 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 ##### 2024 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1487,7 +1448,6 @@ Un retour cumulé de 210 M€ a été déclaré à fin 2025 pour les actions « 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS (HORS DÉCRET DE SERVICES VOTÉS)
 
@@ -1518,7 +1478,6 @@ Un retour cumulé de 210 M€ a été déclaré à fin 2025 pour les actions « 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1565,7 +1524,6 @@ Les mouvements réglementaires et de LFR au titre de l’exercice 2025 ont port�
 - au titre du décret n° 2025-374 du 25 avril 2025, une annulation de 1 422 231 € ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 - au titre de la loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion, une annulation de 9 955 618 € en CP.
 
@@ -1581,12 +1539,10 @@ Les mouvements réglementaires et de LFR au titre de l’exercice 2025 ont port�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t171 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1622,12 +1578,10 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont été ouvertes en 2017, soit 10,5 Md€ après redéploiements et transferts. Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 Pour couvrir les autorisations d’engagement consommées dans le cadre du programme 422, au 31/12/2025, 106,8 M€ restaient à payer pour couvrir l’enveloppe des actions du P422. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions telle que retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ### Justification par action
 
@@ -1649,7 +1603,6 @@ L’action « Intégration des SATT, incubateurs et accélérateurs », encadré
 Tous les CP ont déjà été versés sur cette action.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t170 pages=60 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1683,7 +1636,6 @@ Cette action, encadrée par la convention du 28 décembre 2017 modifiée entre l
 Le fonds « French Tech Seed » constitué sous la forme d’un fonds d’investissement direct a été créé en juin 2018 et est géré par Bpifrance. La phase 1 a eu pour objectif d’amplifier la levée de fonds de jeunes entreprises à forte intensité technologiques, sélectionnées et adressées par les prescripteurs labellisés French Tech Seed tandis que la phase 2 intervient en investisseur avisé dans les entreprises bénéficiaires de la Phase 1, en convertissant la créance obligataire issue de la phase 1 et en réinvestissant éventuellement jusqu’à 1 M€. Il intervient toujours en co-investissement. La phase 1 a engagé 193 M€ au 31 décembre 2025 et 182 M€ ont été décaissés à ce jour, la phase 2 respectivement 48 M€ et 46 M€. En outre, en réponse à la crise sanitaire et ses conséquences, des mesures exceptionnelles de soutien ont été mises en place dans le cadre de cette action avec l’introduction d’un nouvel volet « French Tech Bridge » (ou phase 3) doté d’une enveloppe maximale de 160 M€. Ce dispositif d’investissement relais vise à assurer un relais de quelques mois aux start-ups à fort potentiel qui rencontrent des difficultés de levées de fonds pendant la période de ralentissement économique. Il mobilise des instruments de marché (fonds propres et quasi fonds propres) et a vocation à être provisoire. Depuis la mise en place du dispositif en avril 2020, 109 dossiers sont actifs pour un montant de 120,8 M€. Ce dispositif est clos depuis le 31 janvier 2021, puisqu’il avait été mis en place pour faire face à la crise sanitaire. La phase 3 a engagé 120 M€ au 31 décembre 2025, dont 108 M€ ont été décaissés à ce jour.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 Parmi les investissements récents du fonds, on pourra noter par exemple la société bordelaise HyPrSpace, qui développe une technologie de propulsion hybride à destination des micro-lanceurs spatiaux, ou Biomemory, pionnier du stockage de données sur ADN.
 
@@ -1721,7 +1673,6 @@ La dernière tranche de 100 M€ en CP a été versé à l’opérateur en 2025 
 Cette action, initialement dotée de 1 500 M€ – soit 1 788,9 M€ après redéploiements (cf. infra) –, comporte trois volets : territoires d’innovation, démonstrateurs et nucléaire de demain. Elle est encadrée respectivement par la convention du 10 mai 2017 modifiée entre l’État et la Caisse des dépôts et consignations relative au volet « Territoires d’innovation de grande ambition », la convention du 29 décembre 2017 entre l’État et l’Agence de l’environnement et de la maîtrise de l’énergie relative au volet « Démonstrateurs » et la convention du 29 décembre 2017 entre l’État et l’Agence nationale de la recherche relative au volet « Nucléaire de demain ».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 A la suite des redéploiements opérés jusqu’en 2023, les programmes sont respectivement dotés de 519,9 M€ pour le volet « Territoires d’innovation » (219,9 M€ en subventions et 300 M€ en fonds propres), 650 M€ (400 M€ en fonds propres, 111 M€ en avances remboursables et 139 M€ en subventions) pour le volet « Démonstrateurs » et 618,98 M€ de subventions pour le volet « Nucléaire de demain ».
 
@@ -1746,7 +1697,6 @@ Ce volet s’inscrit par ailleurs dans un objectif de neutralité carbone à l�
 Pour atteindre ces objectifs, un accompagnement financier est proposé à des projets de démonstrateurs innovants, portés par une ou plusieurs entreprises, pour développer de nouvelles solutions dans le cadre de la transition écologique et énergétique. Les solutions proposées doivent apporter une plus-value environnementale étayée, répondre à la demande d’un marché (le niveau de maturité doit permettre une commercialisation ou industrialisation à l’issue du projet), être reproductible rendant ainsi possible leur diffusion dans des contextes similaires.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 Tous les dispositifs sont désormais clôturés, les nouveaux appels à projets étant à présent lancés dans le cadre de France 2030.
 
@@ -1769,7 +1719,6 @@ Un soutien en fonds propres est également prévu dans ce volet « Démonstrateu
 Ce volet de l’action vise à terminer la construction du réacteur Jules Horowitz et des maquettes critiques et équipements structurants dans le domaine du nucléaire, soit en appui au parc existant, soit pour le développement des réacteurs innovants (petits réacteurs modulaires pour des phases ou des infrastructures de test très en amont). Il s’inscrit dans la continuité de l’action « Nucléaire de demain » du premier PIA et de l’objectif du plan France 2030, mais doit également permettre d’amplifier les travaux en la matière. L’action recherchera des cofinancements extérieurs en inscrivant la réalisation de ces opérations dans une logique économique recherchant, tant dans les phases d’investissements que de fonctionnement, à maximiser les recettes externes, à rechercher les valorisations hors du domaine nucléaire et à inscrire ces équipements et infrastructures dans une logique de coopérations internationales. A la suite des redéploiements opérés depuis 2019, ce volet a été porté à 619 M€. La convention attributive de l’aide a été signée avec le CEA à la mi-décembre 2019 pour un montant de 599 M€ (dont 1 M€ est consacré aux frais de gestion et d’évaluation de l’action). Le dernier versement à l’ANR dans le cadre de cette action s’est élevé à 84 M€ en 2022 conformément à la trajectoire définie pour la mise en œuvre du projet. Au 30 juin 2025, ce projet est décaissé à hauteur de 599,2 M€.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t157 pages=64 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1807,7 +1756,6 @@ L’action « Nouveaux écosystèmes d’innovation » vise à poursuivre le fin
 S’agissant du volet « IHU », la convention du 21 mars 2017 entre l’État et l’ANR, qui prévoit 65 M€ après redéploiements en 2021 (38 M€ de dotations décennales et 27 M€ de subventions), a donné lieu au lancement d’un appel à projets à l’automne 2017 pour sélectionner de nouveaux IHU, pôles d’excellence en matière de recherche, de soin, de formation et de transfert de technologies dans le domaine de la Santé. De tels pôles d’excellence doivent renforcer la compétitivité scientifique internationale de la recherche française, son attractivité pour les industriels de la pharmacie, des biotechnologies et des technologies pour la Santé, ainsi que son potentiel de valorisation et de transfert des résultats de la recherche vers le patient et la population.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 A l’issue du processus de sélection, les 65 M€ sont mobilisés pour cette action :
 
@@ -1840,7 +1788,6 @@ Il n’y a plus de CP versés sur cette action.
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t161 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1872,7 +1819,6 @@ Cette action a permis de financer la vague 4 et une partie de la vague 5 (l’au
 - la partie « Technologies numériques », régie par la convention du 29 décembre 2017 entre l’État et la CDC, qui est à présent dotée de 390 M€ (aides d’État) après redéploiements en 2018 et 2019 pour soutenir des projets ambitieux portés par les équipes de recherche privée et publique. Les projets de R&D dans les domaines technologiques du numérique, tels que la nanoélectronique, les supercalculateurs ou l’intelligence artificielle, présentent de tels enjeux. Dans ce cadre, 22 M€ sont consacrés au projet « calculateurs » dans le prolongement de l’action « calcul intensif du PIA 2 » et 368 M€ au financement du plan « Nano 2022 ». Les modifications ont été formalisées dans la convention portant avenant n° 2 du 31 décembre 2019 relative à ce volet ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 - la clôture du financement du plan « Nano 2017 » pour la période 2018-2020 d’un montant de 98 M€ régie par l’avenant n° 1 du 28 décembre 2017 à la convention du 22 décembre 2014 entre l’État et la CDC relative à l’action « Nano 2017 ».
 
@@ -1906,10 +1852,8 @@ Un avenant n° 1 du 27 juillet 2020 à la convention permet (i) d’élargir les
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1933,7 +1877,6 @@ Un avenant n° 1 du 27 juillet 2020 à la convention permet (i) d’élargir les
 # PROGRAMME 423 : Accélération de la modernisation des entreprises
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1962,7 +1905,6 @@ Les priorités stratégiques poursuivies par les PIA 1 et 2 ne sont pas remises 
 ##### INDICATEUR 2.1 : Évolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC et I-DEMO)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2017,7 +1959,6 @@ Les informations contenues en matière de capital-innovation proviennent des don
 https ://www.franceinvest.eu/activite-du-capital-investissement-francais-au-1er-semestre-2025/ Données au S1 2025 extrapolées pour l’année.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2050,7 +1991,6 @@ Les décisions du Premier ministre mentionnent tous les partenaires qui sont li�
 L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des activités commerciales dans les projets collaboratifs afin d’accentuer les potentialités de mise sur le marché des innovations financées. Depuis 2024, le périmètre est élargi à l’action 425.2. 41 nouveaux partenaires privés supplémentaires ont été sélectionnés dans le cadre des « i-demo » en 2025 (333 à 2025 vs 292 en 2024).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -2117,7 +2057,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 ##### 2024 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2149,7 +2088,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t136 pages=78 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CRÉDITS DE PAIEMENT
@@ -2198,7 +2136,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS (HORS DÉCRET DE SERVICES VOTÉS)
 
@@ -2229,7 +2166,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2278,7 +2214,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -2310,12 +2245,10 @@ Le solde des crédits ouverts et annulés en 2025 s’élève à 36,18 M€ et a
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t171 pages=83 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2351,7 +2284,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont été ouvertes en 2017, soit 10,5 Md€ après redéploiements depuis les PIA 1 et 2 et/ou transferts). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Sur les 4,4 Md€ engagés depuis 2018 sur l’enveloppe des actions du P423, il restait à la fin 2024 un montant de 154,8 M€ à couvrir en crédits de paiement. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 ### Justification par action
 
@@ -2379,7 +2311,6 @@ Au 31 décembre 2025, la totalité de cette enveloppe a été engagée auprès d
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t157 pages=86 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2413,7 +2344,6 @@ Elle comprend tout d’abord une partie subventionnelle dotée de 693,3 M€ (50
 (i) « Structuration » avec un financement en subventions et avances remboursables de projets de mutualisation d’outils communs au sein d’une filière. L’objectif est de favoriser l’intégration et le travail collaboratif au sein d’une filière, en renforçant leur compétitivité et en partageant des outils matériels ou immatériels que chaque entreprise, seule, n’aurait pas les moyens d’acquérir. Ce volet est en partie régionalisé. Au 31 décembre 2025, près de 170 projets portés par des entreprises, des pôles de compétitivité et des organismes de recherche ont été soutenus pour un montant total d’aide décidé (part État, une part des conseils régionaux venant s’y ajouter) de 43 M€. (ii) « Modernisation » avec un financement en subventions de programmes d’accompagnement de PME et ETI. L’objectif est de faire bénéficier à 10 000 PME ou ETI industrielles d’un accompagnement par un consultant externe sur l’adoption d’une technologie « Industrie du Futur » (numérisation des procédés, impression 3D, automatisation de la production…). Le financement PIA, octroyé en partenariat avec les Conseils régionaux, permet de réduire le coût d’accès à ces accompagnements pour les entreprises avec une répartition cible des coûts entre l’entreprise
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 (~50 %), le Conseil régional (~25 %) et l’État (~25 %). Ce second volet de la doctrine d’action a été formalisé par un l’avenant n° 1 du 16 janvier 2019 à la convention du 7 avril 2017 entre l’État et Bpifrance.
 
@@ -2448,7 +2378,6 @@ Au 31 décembre 2025, le Fonds avait permis d’effectuer 26 versements pour un 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 Un redéploiement de 22,5 M€ en AE à destination des aides nationales du programme 425 a été effectué en loi de fin de gestion.
 
@@ -2482,7 +2411,6 @@ L’action « Industrie du futur » était initialement dotée en LFI pour 2017 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t167 pages=89 -->
 - **Titre** : ACTION 04 – Adaptation et qualification de la main d'œuvre
@@ -2510,7 +2438,6 @@ Le volet « French Tech ticket et diversité », rebaptisé « tremplin » dans 
 Au terme des trois éditions, 609 projets ont été accompagnés pour un engagement de 21,7 M€ dont la quasi-totalité a été décaissée (20,8 M€) au 31 décembre 2025. Les CP ont d’ores et déjà été entièrement versés pour ce volet.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t197 pages=90 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2549,7 +2476,6 @@ L’action « Concours d’innovation » est dotée de 386 M€ à la suite des 
 Le Concours d’innovation vise à favoriser l’émergence accélérée d’entreprises leaders sur leur domaine et pouvant prétendre à une envergure mondiale. L’expérience du Concours mondial d’innovation (complété par l’appel à projets Initiative PME, le Concours d’innovation numérique et les Initiatives innovantes dans l’agriculture et l’agroalimentaire) a montré tout l’intérêt d’un accompagnement dans la durée des start-ups et PME. Cette approche est ici pérennisée et étendue à d’autres secteurs.
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 L’action a vocation à accompagner des start-ups et PME dans leurs projets d’innovation en élargissant les champs proposés par les actions des précédents PIA. Par ailleurs, la part de l’action « Concours d’innovation » opérée par Bpifrance est ouverte à la territorialisation sous la dénomination de « Projets d’innovation ». Dans ce cadre, l’octroi des financements est co-décidé : 124,8 M€ (après redéploiements) sont dédiés à la création de guichets, à parité avec les Conseils régionaux, pour financer les projets demandant moins de 500 k€ d’aide et s’inscrivant dans les priorités des SRDEII (schémas régionaux de développement économique, d’innovation et d’internationalisation).
 
@@ -2584,7 +2510,6 @@ Le concours national finance des projets allant jusqu’à 2 M€ d’aide. Au t
 Un redéploiement de 6 M€ a été effectué en fin de gestion en faveur des aides nationales à l’innovation sur le programme 425.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t167 pages=92 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Fonds national d'amorçage n° 2
@@ -2620,7 +2545,6 @@ On pourra noter que les 24 fonds concernés ont levé au total 1 602 M€ qui se
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t206 pages=93 -->
 - **Titre** : ACTION 07 – Fonds à l'internationalisation des PME
@@ -2654,7 +2578,6 @@ Pour la mise en œuvre de cette action, il a été créé le Fonds pour la crois
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t167 pages=94 -->
 - **Titre** : ACTION 08 – Fonds de fonds "Multicap Croissance" n° 2
@@ -2682,7 +2605,6 @@ Au 31 décembre 2025, le MC3 a souscrit 587 M€ dans 22 fonds. Il est totalemen
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t161 pages=95 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2708,7 +2630,6 @@ L’action « Grands défis » est à présent dotée de deux volets :
 - Un volet dédié à la souveraineté technologique a été introduit en 2020 dans la convention à la suite du redéploiement de 150 M€ en AE autorisé dans la loi du 30 juillet 2020 de finances rectificative pour 2020 (LFR n° 3). Le dispositif « French Tech souveraineté (FTS) » est encadré par la convention entre l’État et Bpifrance du 11 décembre 2020 modifiée. Il a pour objectif de renforcer l’autonomie de la France sur des technologies d’avenir et de sécuriser le développement de futurs leaders technologiques de rang mondial en capacité de renforcer la souveraineté française. Pour mémoire, cette enveloppe, a atteint un volume cible de 650 M€, comprenant une première tranche de 150 M€ mobilisée dès 2020 en préfiguration par ce volet et 500 M€ au titre des crédits issus de France 2030. Tous les CP du programme 423 ont été versés et consommés dans le cadre de la part PIA 3. Au 31 décembre 2025, la dotation apportée par le programme 423 au fonds French Tech Souveraineté a été totalement engagée et les nouveaux engagements sont réalisés grâce à la « recharge » du fonds apportée par l’intermédiaire du programme 424.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t170 pages=96 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2735,7 +2656,6 @@ L’action « Grands défis » est à présent dotée de deux volets :
 # PROGRAMME 424 : Financement des investissements stratégiques
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2758,7 +2678,6 @@ Enfin, l’unification des dispositifs sous une seule et même gouvernance « Fr
 - Sur le plan budgétaire : au total, 38,7 Md€ des 40,2 Md€ des AE ouvertes en lois de finances (PIA 4 et France 2030 ; après transferts et redéploiements) ont été consommés et confiés aux opérateurs de France 2030. Le total des AE ouvertes tient compte du redéploiement de 90,5 M€ en AE opéré en 2025 vers le programme 425 afin de renforcer le financement des aides structurelles à l’innovation. En CP, 2,1 Md€ ont été soit versés aux opérateurs de France 2030, soit payés directement aux bénéficiaires dans le cadre de délégations de gestion entre le SGPI et des administrations d’État ; ces dernières ayant payé 349 M€ en 2025.
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 - Sur le plan opérationnel : plus de 220 procédures de sélection ont été lancés depuis 2021, au titre du présent programme. Au 31 décembre 2025 (vision cumulée depuis le printemps 2021), 31,1 Md€ ont été formellement engagés et 10,5 Md€ décaissés auprès des porteurs de projets. En 2025, les nouveaux investissements ont ciblé les secteurs désignés comme prioritaires à l’issue du Comité interministériel de l’innovation tenu en avril 2025 : l’intelligence artificielle, le quantique, le secteur spatial et l’aéronautique.
 
@@ -2783,7 +2702,6 @@ Enfin, l’unification des dispositifs sous une seule et même gouvernance « Fr
 ##### INDICATEUR 4.1 : Emplois industriels
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2828,7 +2746,6 @@ Commentaires techniques
 Source : objectif France 2030 de 1 169 310 apprenants d’ici 2030 / ANR et CDC pour les apprenants formés aux métiers d’avenir. Le périmètre de calcul a été restreint à un objectif de 400 000 formations diplômantes.
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2859,7 +2776,6 @@ Source : Next-sise (brique évaluation)
 En moyenne 0,2 dépôts de brevet sont envisagés par million d’euros investi par France 2030 à travers le programme 424.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Accélérer les démonstrateurs et le déploiement des innovations technologiques
 
@@ -2897,7 +2813,6 @@ Mode de calcul : (Nombre des projets terminés à fin année N-1 ayant atteint l
 Les projets soutenus par des avances remboursables du plan France 2030 n’ont pas atteint la maturité suffisante pour que puissent être constatés des remboursements. Le taux est aujourd’hui de 0,3 % (228 k€ remboursés vs 75 M€ décaissés en avances). Concernant les TRL cible, le périmètre est encore restreint puisqu’il porte uniquement sur 27 projets terminés et résiliés. Sur ces projets, 20 ont atteint leur TRL cible.
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 #### OBJECTIF 4 – Soutenir l'industrialisation dans les filières d'avenir
 
@@ -2924,7 +2839,6 @@ Mode de calcul : Variation d’emplois des lauréats sur un périmètre « indus
 Compte tenu de la disponibilité des données, l’indicateur 2025 porte la variation entre les années 2022 et 2023 : ainsi, en 2023, la variation de l’emploi industriel des lauréats 2022 du plan représente 56 % de la variation totale du secteur.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -2979,7 +2893,6 @@ Compte tenu de la disponibilité des données, l’indicateur 2025 porte la vari
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 ##### 2024 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3026,7 +2939,6 @@ Compte tenu de la disponibilité des données, l’indicateur 2025 porte la vari
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t152 pages=106 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3070,7 +2982,6 @@ Compte tenu de la disponibilité des données, l’indicateur 2025 porte la vari
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 <!-- tableau id=p107-t136 pages=107 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -3099,7 +3010,6 @@ Compte tenu de la disponibilité des données, l’indicateur 2025 porte la vari
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3148,7 +3058,6 @@ Les mouvements réglementaires et de LFR au titre de l’exercice 2025 ont été
 - 2 061 M€ en AE par arrêté du 7 mars 2025 portant report de crédits ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 - Annulation de 216 M€ au titre du décret n° 2025-374 du 25 avril 2025 ;
 
@@ -3178,12 +3087,10 @@ En CP, une réserve de précaution d’un montant de 218 M€ a été appliquée
 - 211 M€ en date du 6 novembre 2025 Les CP annulés, nets de la réserve restante (200 M€), s’élèvent à 1 635 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 <!-- tableau id=p111-t171 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3219,14 +3126,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 A la suite du lancement de France 2030, les AE du programme 424 ont été abondées de 28 Md€ et se sont ajoutées au 12,5 Md€ du volet « innovation dirigée » du PIA 4 pour atteindre au total 40,3 Md€ d’AE disponibles (après transferts et redéploiements). Les CP destinés à couvrir les AE sont ouverts depuis la LFI 2021 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 4 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation annuelle en AE a été de 10,5 Md € en 2021, 22,6 Md€ en 2022, 4,9 Md € en 2023, 392 M€ en 2024, puis 321 M€ en 2025, pour totaliser à 38,7 Md€ à fin 2025. Les 1,6 Md€ restant à engager à la fin de l’exercice 2025 ont été demandés au report.
 
 En CP, après des versements de près de 15,75 Md € de CP (1,5 Md € en 2021, 4 Md € en 2022, 3,5 Md € en 2023, 4,6 Md € en 2024, 2,1 Md € en 2025), 23 Md€ restent à verser pour couvrir l’enveloppe des actions du programme 424, déjà consommées.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 ### Justification par action
 
@@ -3254,7 +3159,6 @@ Les PEPR sont mis en œuvre à 3 niveaux :
 \1. Le président de la République a annoncé la création d’agences de programmes, pour poursuivre la transformation de la recherche et de son organisation en France. Les agences de programme, confiées aux organismes nationaux de recherche, sur le modèle de fonctionnement du CNES, ont pour mission un rôle de cartographie et de prospective sur leurs domaines particuliers (énergie, Santé, numérique composants et logiciel, société durable, agriculture-alimentation-environnement). Elles signaleront à l’État les secteurs sur lesquels il peut être essentiel d’engager de nouveaux programmes de recherche stratégiques et porteurs d’enjeux de souveraineté. L’avenant à la convention État/ANR sur les PEPR du 14 août 2025 ouvre la voie à un nouveau type de PEPR proposé par les agences de programmes. Ces agences ont vocation à jouer leur rôle dans la gouvernance des PEPR déjà lancés. Ainsi, ces dernières ont proposé à l’État le financement de 15 projets de recherche : 300 M€ ont été engagés au 31 décembre 2025.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p114-t217 pages=114 -->
 - **Titre** : Au titre des PEPR stratégiques (1) et des agences de programme, 1 648 M€ avaient été engagés au 31 décembre 2025, comme suit :
@@ -3290,7 +3194,6 @@ Au 31 décembre 2025, 2 698 M€ ont donc été engagés, et 799 M€ décaissé
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 <!-- tableau id=p115-t170 pages=115 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3324,7 +3227,6 @@ Cette action, dotée initialement dotée d’1,5 Md€, a été portée à 3 Md�
 Au 31 décembre 2025, des projets de maturation ont été engagés à hauteur de 2 210 M€ et ont atteint des montants significatifs dans le cadre de la stratégie nucléaire (600 M€), du domaine numérique (566 M€), de la santé (375 M€), de l’agriculture (177 M€), de la stratégie spatiale (lanceurs réutilisables et nano-satellites : 167 M€), et les grands fonds marins (90 M€).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 En outre, un appel à projets générique transverse, piloté par l’ANR, a été lancé en décembre 2021 jusqu’au 28 février 2022 afin de :
 
@@ -3369,7 +3271,6 @@ Les engagements se répartissent comme suit par opérateur, sachant que l’enve
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t237 pages=117 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -3406,7 +3307,6 @@ Les AE disponibles à l’action sont issues des reports de 2024 sur 2025. La co
 En CP, l’exécution s’est élevée à 70 M€, soit 44 M€ de moins que la prévision initiale, en raison de l’adaptation de l’exécution aux annulations ayant réduit la ressource programmable.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t167 pages=118 -->
 - **Titre** : ACTION 03 – Démonstration en conditions réelles, amorçage et premières commerciales
@@ -3447,7 +3347,6 @@ Avec France 2030, en plus des stratégies nationales déjà lancées, l’action
 En outre, la DGAC et la DGOS se voient allouer respectivement 1 540 M€ d’AE et 25 M€ d’AE dans le cadre de délégations de gestion signées avec le SGPI pour la mise en œuvre spécifique d’objectifs (« Avion bas carbone » et « achats innovants en santé »). Au total, le montant des AE consommées s’élève à 7 079,96 M€.
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 Un montant de 3 020 M€ en crédits de paiement a été versé depuis 2021 et se répartit comme suit : 379 M€ à l’ADEME, 150 M€ à l’ANR, 1 417 M€ à Bpifrance, 401 M€ à la CDC et 668 M€ payés par la DGAC et 5 M€ à la DGOS.
 
@@ -3487,7 +3386,6 @@ En 2025, certains dispositifs ont notamment permis d’engager les montants suiv
 Au 31 décembre 2025, 2 254 M€ avaient été décaissés, dont 668 M€ payés par la DGAC qui met en œuvre une partie de l’objectif « Avion bas carbone ».
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t157 pages=120 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -3524,7 +3422,6 @@ En CP, l’exécution 2025 en transferts aux entreprises est composée de 287,4 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 La dotation de l’action « Soutien au déploiement », initialement fixée à 3 Md€ sur 5 ans, a été portée à 10,5 Md€ lors du lancement du plan « Investir pour la France de 2030 ». Elle est encadrée par la Convention du 4 juin 2021 entre l’État, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Soutien au déploiement »).
 
@@ -3556,7 +3453,6 @@ Par ailleurs, cette action vise aussi à doter l’agriculture et le secteur agr
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t139 pages=122 -->
 - **Titre** : Par opérateur, les engagements se répartissent comme suit avec l’enveloppe d’AE affectée à chacun des opérateurs à ce jour :
@@ -3600,7 +3496,6 @@ Enfin, deux délégations de gestion avec l’ANSSI qui s’est clôturée en 20
 26,5 M€ en AE ont été consommés en exécution 2025, dont 25 M€ pour l’ANR et 1,5 M€ engagés par les délégations de gestion (ANSSI et DGA pour l’espace et le quantique). Les enveloppes d’AE ouvertes par opérateur, soit 9 535 M€ au total, sont intégralement consommées.
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 En CP, l’exécution 2025 est 99 M€ inférieure à la prévision initiale. Cet écart à la baisse correspond à la modulation des versements de CP aux opérateurs pour tenir compte des annulations opérées sur le programme 424, soit 1 635 M€ auxquels s’ajoutent 14 M€ de transferts et 200 M€ en réserve disponible en fin de schéma, soit une réduction globale de 1 849 M€ sur la ressource programmable.
 
@@ -3624,7 +3519,6 @@ L’enveloppe des fonds propres de France 2030 se compose des instruments suivan
 - La recharge du dispositif « French tech Souveraineté » initié dans le PIA 3. Le volume cible du dispositif s’élève aujourd’hui à 1,05 Md€. 900 M€ sont engagés, dont 458 M€ décaissés au 31 décembre 2025. Un montant de 200 M€ de CP a été versé en 2025 pour couvrir les souscriptions complémentaires.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 - Le fonds SPI-Société de projets industriels n° 2. Il est encadré par la convention en date du 31 mars 2022 entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »). Le volume cible d’investissement est de 1 Md€, dont 715 M€ au titre du PIA 3 et 300 M€ au titre du présent programme. Le montant de 300 M€ de CP a été couvert pour moitié en 2025 avec 150 M€ versés afin de couvrir la tranche de souscription correspondante. Le fonds a toujours pour objet d’accompagner des entreprises dans des projets d’industrialisation de technologies innovantes, caractérisés par un changement d’échelle important, qui œuvrent directement ou indirectement en faveur de la transition écologique et énergétique. Il a à date engagé l’intégralité de son enveloppe (300 M€), et investi dans 16 projets (à mi-2025), dont par exemple dans MagREEsource qui développe une filière souveraine de fabrication d’aimants bas carbone, économes en terres rares, sur son site industriel de Grenoble.
 
@@ -3639,7 +3533,6 @@ L’enveloppe des fonds propres de France 2030 se compose des instruments suivan
 - Le fonds SPI-Société de projets industriels n° 2. Il est encadré par la convention en date du 31 mars 2022 entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »). Le volume cible d’investissement est de 1 Md€, dont 715 M€ au titre du PIA 3 et 300 M€ au titre du présent programme. Le montant de 300 M€ de CP est couvert pour partie en 2025 avec 150 M€ versés afin de couvrir la tranche de souscription correspondante. Le fonds a toujours pour objet d’accompagner des entreprises dans des projets d’industrialisation de technologies innovantes, caractérisés par un changement d’échelle important, qui œuvrent directement ou indirectement en faveur de la transition écologique et énergétique. Il a à date appelé 284 M€, et investi dans 16 projets, dont par exemple MagREEsource pour développer une filière souveraine de fabrication d’aimants bas carbone, économes en terres rares, sur son site industriel de Grenoble.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 - Le « Fonds national de venture industriel – FNVI » doté de 350 M€ en AE et en CP et encadré par la convention du 2 décembre 2022 signée entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Fonds national de venture industriel – FNVI »). L’objectif est de favoriser l’émergence et la structuration du marché des fonds de capital-risque à vocation industrielle à même d’accompagner en fonds propres et quasi fonds propres des entreprises françaises dans leurs projets industriels. Tous les CP ont été versés pour couvrir la souscription. Au 30 juin 2025, 350 M€ ont été engagés dans 5 fonds.
 
@@ -3660,7 +3553,6 @@ Au total, au 31 décembre 2025, les engagements en fonds propres s’élevaient 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t157 pages=126 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3694,7 +3586,6 @@ Cette action vise en particulier à soutenir la décarbonation de l’industrie,
 Au 31 décembre 2025, 1120 projets sont soutenus pour un montant total d’engagements s’élevant à près de 10,8 Md€ sous la forme de subventions et d’avances remboursables, dont 2,5 Md€ décaissés, soit une hausse de 0,9 Md€ par rapport au 31 décembre 2024.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t140 pages=127 -->
 - **Titre** : Les engagements se répartissent comme suit par objectif et leviers :
@@ -3735,7 +3626,6 @@ L’action « Industrialisation et déploiement » porte le financement des proj
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p128-t157 pages=128 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3753,7 +3643,6 @@ L’exécution 2025 en CP est inférieure de près d’1 Md€ par rapport à la
 L’exécution de -100 M€ en transferts aux collectivités territoriales correspond au rétablissement de crédits opéré par la Caisse des dépôts et consignations afin d’exécuter le prélèvement sur trésorerie prévu en LFI 2025.
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3797,7 +3686,6 @@ L’exécution de -100 M€ en transferts aux collectivités territoriales corre
 # PROGRAMME 425 : Financement structurel des écosystèmes d'innovation
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3820,7 +3708,6 @@ D’une façon comparable, les intérêts du fonds pour l’innovation et l’in
 S’agissant du volet subventionnel, toutes les conventions entre l’État et les opérateurs chargés de la mise en œuvre des 2 actions et de leurs différents volets, ont été publiées au Journal officiel de la République française et ont été ajustées en fonction des besoins avec la mise en place des mesures pour France 2030. Les dotations correspondantes ont été consommées en 2021 lors de la mise en place du cadre juridique. En sus, les 262,5 M€ ouverts en AE en 2023 pour compenser la mise en extinction du FII ont été intégralement consommés au profit des aides structurelles à l’innovation déployées par le réseau de la BPI.
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 Au total, après les transferts, les annulations, le report croisé pour 120 M€ du P425 vers le P424 opéré en 2024 ainsi que les redéploiements de fin de gestion, le programme 425 est doté d’une enveloppe de 10 225 M€ en AE. L’enveloppe d’AE disponible est intégralement consommée.
 
@@ -3841,7 +3728,6 @@ S’agissant des crédits de paiement, un montant cumulé au 31/12/2025 de 6 376
 ##### INDICATEUR 2.2 : Performance des start-ups lauréates de France 2030
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3892,7 +3778,6 @@ Les 10 premiers établissements d’enseignement supérieur français et leur cl
 - Université Strasbourg : 354
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 #### OBJECTIF 2 – Soutenir l'émergence et le développement des start-ups et nouveaux sites industriels
 
@@ -3947,14 +3832,12 @@ Périmètre : secteurs visés par France 2030 : ensemble de la NAF, hors Section
 Mode de calcul : variation du CA des bénéficiaires France 2030 dont le secteur NAF fait partie du périmètre ’secteurs FR30’ / variation du CA des entreprises dont le secteur NAF fait partie du périmètre ’secteurs FR30’*
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
 La croissance du CA des startups financées par France2030 représente 130 % de celle des secteurs visés et non financées par le plan.
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 ## Présentation des crédits
 
@@ -3997,7 +3880,6 @@ La croissance du CA des startups financées par France2030 représente 130 % de 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4047,7 +3929,6 @@ La croissance du CA des startups financées par France2030 représente 130 % de 
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t113 pages=139 -->
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2024 | Autorisations d'engagement › Ouvertes Consommées* en 2025 en 2025 | Crédits de paiement › Consommés* en 2024 | Crédits de paiement › Ouverts Consommés* en 2025 en 2025 +40 175 124 |
@@ -4087,7 +3968,6 @@ La croissance du CA des startups financées par France2030 représente 130 % de 
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -4126,7 +4006,6 @@ En CP, la ressource du programme 425 a évolué au cours de l’exécution 2025,
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -4150,12 +4029,10 @@ Les mouvements réglementaires et de LFR au titre de l’exercice 2025 ont été
 La mise en réserve initiale sur ce programme s’élevait à 42,8 M€. Elle a été réduite à 37,5 M€ sous l’effet du décret d’annulation d’avril 2025. La réserve de précaution a été intégralement dégelée afin d’abonder les aides à l’innovation mises en œuvre par Bpifrance.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t171 pages=143 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4191,7 +4068,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 A la suite du lancement de France 2030, les AE du programme 425 ont été abondées de 6 Md€ en 2022 et se sont ajoutés au volet structurel du PIA 4 et aux AE nouvelles ouvertes en 2023 pour un montant de 262,5 M€ pour atteindre un montant de 9,98 Mds € d’AE sur le P425 (après report croisé en faveur du programme 424). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2021 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 4 et de France 2030 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). En AE, la consommation en cumulée, depuis 2021 à la fin 2025, est de de 10 225 M€ (après reports, transferts, annulations et redéploiements), l’enveloppe est intégralement consommée. Aucun report n’est demandé. En CP, la consommation cumulée s’élève de 6 376 M€ (0,5 M€ en 2021 et 1,4 Md€ en 2022, 2,1 Md€ en 2023, 1,4 Md€ en 2024, et 819 M€ en 2025), 3 962 M€ restaient à payer pour couvrir l’enveloppe des actions du programme 425, déjà engagée.
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 ### Justification par action
 
@@ -4219,7 +4095,6 @@ L’action « Financements de l’écosystème ESRI et valorisation » est encad
 Au titre de la présente mission, les dispositifs en cours de mise en œuvre sont les suivants :
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 - L’AAP « ExcellencES » a pour objectif de soutenir les projets ambitieux de transformation des établissements d’enseignement supérieur, pour les aider à atteindre, à l’échelle de leur site et à travers la mise en œuvre de la stratégie qu’ils ont choisie, les meilleurs standards internationaux. L’objectif est de conforter et renforcer les communautés académiques françaises dans toutes leurs diversités et quelle que soit la forme d’ambition qu’elles se donnent. La moitié de cette enveloppe environ sera consacrée aux projets portés par des établissements qui ne sont pas parties prenantes d’une initiative d’excellence labellisée IdEx ou ISITE. L’AAP dispose d’une enveloppe de 800 M€ sur 5 ans et a été presque totalement engagée (788 M€) pour soutenir 45 projets pour lesquels 281 M€ ont déjà été décaissés au 31 décembre 2025.
 
@@ -4240,7 +4115,6 @@ Au titre de la présente mission, les dispositifs en cours de mise en œuvre son
 - 6 « programmes de recherche en sciences humaines et sociales » ont été soutenus par un engagement à hauteur de 54 M€. L’Appel à Manifestation d’Intérêt « Programmes de Recherche en Sciences Humaines et
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 Sociales » souhaite renforcer les SHS pour qu’elles se positionnent sur des programmes ambitieux autour de thématiques scientifiques prioritaires d’intérêt majeur pour l’État. Grâce à ces programmes d’excellence associant recherche, innovation et rayonnement international, les savoirs produits par les SHS pourront ainsi être pleinement mobilisés pour éclairer les décisions publiques ou privées et pour accompagner l’innovation de rupture. Ils contribueront à répondre aux grandes questions sociétales, géopolitiques, climatiques ou culturelles : un véritable effet levier sur le plan national, et un rayonnement scientifique accru au niveau international, doivent être obtenus grâce à la structuration d’un consortium de recherche adapté associant un établissement porteur, d’autres Établissements, des Organismes Nationaux de Recherche et des partenaires socio-économiques. Les programmes financés s’insèreront dans la stratégie scientifique de l’Établissement porteur, s’appuieront sur les forces en recherche présentes et favoriseront l’émergence de signatures scientifiques parfaitement identifiées.
 
@@ -4269,7 +4143,6 @@ En CP, 278,4 M€ ont été versés à l’ANR et 20 M€ à la Caisse des dép�
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 En AE, la consommation négative s’explique par deux redéploiements depuis les enveloppes confiées à l’ANR et la CDC, respectivement de 50 M€ et 95 M€. L’action bénéficiaire est l’action 425.2, confiée à Bpifrance pour assurer à cet opérateur les crédits nécessaires à la poursuite du déploiement des aides structurelles aux entreprises innovantes via son réseau territorial. En CP, il est constaté un écart d’exécution de 178,4 M€. Ces crédits supplémentaires proviennent d’une fongibilité réalisée entre actions du programme 425 : afin de couvrir les besoins supplémentaires en trésorerie de l’ANR, la consommation prévue en faveur de l’instrument en fonds propres « Entrepreneurs du vivant » (action 425.3) à hauteur de 185 M€, a été reportée et les crédits ainsi libérés ont été versés à l’ANR.
 
@@ -4285,7 +4158,6 @@ En AE, la consommation négative s’explique par deux redéploiements depuis le
 Le soutien structurel apporté par le PIA4 et France 2030 vise les entreprises innovantes qui, individuellement ou dans le cadre de programmes collaboratifs, ont besoin d’accéder à des sources de financement pour couvrir le risque inhérent à leurs projets de R&D et d’innovation. La présente action permet de simplifier le paysage des aides à l’innovation en les regroupant au sein d’une enveloppe unifiée et d’une architecture juridique plus lisible. Autrefois portées par de nombreux dispositifs (i-nov, i-lab, iPhd, PSPC...) et financées depuis plusieurs sources différentes (PIA, budgets ministériels, FII), elles sont aujourd’hui rassemblées en trois grands volets pour une enveloppe initiale de 3,25 Md€, portée à 4,25 Md€ avec le lancement de France 2030 en 2022. Avec la suppression du FII, l’enveloppe au titre de la présente action s’élevait à 3 996 M€ à fin 2024 (en comptant 114 M€ redéployés depuis les PIA 1 et 2 par rétablissement de crédits). Les financements supplémentaires seront plus particulièrement ciblés vers l’émergence et le développement de start-ups technologiques, l’accompagnement renforcé des start-ups notamment industrielles et la transformation structurelle des filières. Ces nouvelles actions sont aujourd’hui mises en œuvre dans le cadre des conventions existantes et se déclinent via des concours d’innovation et du soutien aux projets structurants de R&D (« i-Demo ») présentées infra. Les redéploiements effectués en 2025, 145 M€ hors loi de fin de gestion et 242 M€ en loi de fin de gestion, viennent redonner une capacité d’enveloppe supplémentaire de 387 M€ pour les aides guichet à l’innovation (point 2 infra). Au 31/12/2025, l’enveloppe des aides à l’innovation « bottom-up » s’élève à 4 383 M€. 1. Les aides à l’innovation de Bpifrance dites « aides guichet » encadrées par la convention du 8 avril 2021 entre l’État, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Aides à l’innovation bottom-up », volet « Aides guichet »). Ces aides s’adressent aux start-ups et PME et leur permettent de financer des études de faisabilité, des travaux de recherche industrielle et/ou de développement expérimental, en vue de mettre au point des produits, procédés ou services innovants présentant des perspectives concrètes d’industrialisation et de commercialisation, et d’accompagner les entreprises innovantes dans leur croissance et développement en France et à l’international.
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 Ce volet a été financé à la fois par les crédits du présent programme et, jusqu’en 2023, par des intérêts du FII pour un volume cible d’aide de 280 M€/an. En 2023, 262,5 M€ d’AE nouvelles ont été ouvertes et consommées afin de compenser la fin du financement par les intérêts du FII évalués à 87,5 M€ par an. L’enveloppe d’AE consommées sur ce volet de l’action 425-2 s’élève à 1 492 M€.
 
@@ -4300,7 +4172,6 @@ Ce volet a été financé à la fois par les crédits du présent programme et, 
 - un appel à projets Pôles Universitaires d’Innovation, visant à accélérer les dynamiques territoriales d’innovation, a été lancé en décembre 2022. Doté d’un montant maximal de 166 M€, il est co-opéré par Bpifrance (141 M€) et par l’Agence nationale de la recherche (25 M€). Sur cette action, le financement en provenance du SGPI s’élève à 101 M€, dont 26 M€ étant une réaffectation en provenance de l’action « Intégration des SATT, incubateurs, accélérateurs » (SIA) du troisième programme d’investissements d’avenir (PIA 3). 29 projets sont lauréats, pour des financements par projet allant de 3 M € à 11 M€ et pour un montant total d’engagement de 74 M€. Un accompagnement, d’un montant maximal de 3 M€ sur la durée du programme, est réalisé par Bpifrance. Sans création de nouvelle structure, le PUI permet à un consortium d’acteurs de la recherche et de l’innovation à l’échelle d’un écosystème local de capitaliser sur l’existant et de co-construire une ambition d’innovation commune et cohérente afin d’optimiser le rendement de la chaîne de l’innovation. Il s’agit d’accroître l’efficacité et l’efficience des actions de soutien à l’innovation (recherche partenariale, transfert de technologie, entreprenariat) au sein du site ainsi que d’augmenter et accélérer le flux de projets d’innovation émergeant des laboratoires de recherche tout en améliorant le taux de conversion vers l’innovation de ces projets. Ainsi, au 31 décembre 2025, 1 906 M€ ont été engagés sur les aides nationales.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 \3. Les aides régionales régies par la Convention du 13 août 2021 entre l’État, l’EPIC Bpifrance, la société anonyme Bpifrance et la Caisse des dépôts et consignations relative au programme d’investissements d’avenir (action « Aides à l’innovation « Bottom-up » », volet « PIA régionalisé »). Ce volet vise à renouveler les principes qui ont fait le succès du PIA régionalisé initié dans le PIA 3 dans un seul et même dispositif (contre une répartition au sein des 4 actions du programme 423 dans le PIA 3) : chaque région choisit, dans un pilotage commun avec l’État, une déclinaison régionale spécifique autour de quatre axes d’intervention (les projets de filières, les projets d’innovation, les projets collaboratifs de R&D et les projets de formation professionnelle). Le soutien de l’État est par ailleurs amplifié à hauteur de 500 M€, toujours à parité avec les régions. 425 M€ seront gérés par Bpifrance et 75 M€ par la Caisse des dépôts et consignations, ce qui porte l’enveloppe du volet régionalisé de France 2030 à 1 milliard d’euros (500 M€ de part État et 500 M€ de part régionale). Le cadre juridique général se décline sous forme de conventions tripartites entre l’État, l’opérateur en charge de la mise en œuvre et chacune des Régions. En 2025, les dernières conventions régionales ont été signées (Nouvelle-Aquitaine et Mayotte) ce qui permet au volet régionalisé de France 2030 d’être déployé dans l’ensemble des territoires métropolitains et ultra-marins. Au 31 décembre 2025, 429 M€ ont été engagés.
 
@@ -4329,7 +4200,6 @@ Au total, l’ensemble des dispositifs couverts par l’action ont permis d’en
 L’exécution est conforme à la prévision initiale.
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t167 pages=151 -->
 - **Titre** : ACTION 03 – Aides à l’innovation « bottom-up » (fonds propres)
@@ -4353,7 +4223,6 @@ Les fonds propres de France 2030 sont souscrits par tranche et les CP transitent
 - Un fonds « Entrepreneurs du vivant », doté de 395 M€ et encadré par la convention du 12 avril 2024 avec la Caisse des dépôts et consignations. Il a pour objectif d’avoir un effet levier pour accélérer la transition vers l’agroécologie des exploitations agricoles et des filières agricoles, dans un contexte de renouvellement des générations. Au 31 décembre 2025, l’intégralité de l’enveloppe a été engagée et 17,5 M€ ont été décaissés. Aucun CP n’a été versé en 2025.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p152-t157 pages=152 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -4378,7 +4247,6 @@ Les fonds propres de France 2030 sont souscrits par tranche et les CP transitent
 Les crédits prévus en paiement ont été mis en réserve au titre de la réserve de précaution et fongibilisés pour couvrir les besoins accrus de trésorerie de l’ANR (financement ESRI - action 425.1).
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

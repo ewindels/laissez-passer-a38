@@ -40,7 +40,6 @@ Ce Focus, réalisé en partenariat avec le Crédit Mutuel Alliance Fédérale, v
 Ce Focus est publié sous la responsabilité des auteurs et n’engage qu’eux.
 
 <!-- p. 2 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 prédiction de la performance énergétique des logements par la nouvelle méthode de calcul du DPE ? Quels sont les facteurs à mieux prendre en compte dans la modélisation de la performance ?
 
@@ -63,7 +62,6 @@ Premièrement, parce que le DPE fait l’hypothèse que la demande de confort th
 [^1]: 1 Le diagnostic de performance énergétique (DPE global) renseigne sur la performance énergétique et climatique d’un logement ou d’un bâtiment (étiquettes A à G), en évaluant sa consommation d’énergie (DPE « énergie ») et son impact en termes d’émissions de gaz à effet de serre (DPE « climat »). Il s’inscrit dans le cadre de la politique énergétique définie au niveau européen afin de réduire la consommation d’énergie des bâtiments et de limiter les émissions de gaz à effet de serre, et sert notamment à identifier les passoires énergétiques (étiquettes F et G du DPE), c’est-à-dire les logements qui consomment le plus d’énergie et/ou émettent le plus de gaz à effet de serre. Il a pour objectif d’informer l’acquéreur ou le locataire sur la « valeur verte » du logement, de recommander des travaux à réaliser pour l’améliorer et d’estimer ses charges énergétiques.
 
 <!-- p. 3 -->
-<!-- entete-page: Performance énergétique du logement et consommation d'énergie -->
 
 Deuxièmement, parce que le DPE peut modéliser imparfaitement la performance énergétique. Le modèle 3CL s'appuie sur la performance énergétique conventionnelle des caractéristiques physiques du logement (bâti, isolation, chauffage, ouvertures, etc.) pour estimer une consommation énergétique au m². Or, la performance conventionnelle attribuée au bâti et aux équipements peut surestimer leur performance réelle, notamment en raison de malfaçon technique, comme le suggèrent certaines études2. De plus, la performance énergétique peut être difficile à évaluer lorsque les caractéris-tiques physiques du logement ne sont pas homogènes du fait de différentes phases de rénovation. Enfin, la méthode 3CL conduit à noter différemment deux logements aux caractéristiques semblables mais de superficie différente. En effet, comme les besoins énergétiques sont calculés en fonction de la surface déperditive du logement (sol+murs exté-rieurs), puis rapportés à la surface au sol, cela produit mécaniquement une étiquette DPE plus faible pour les petites superficies où le rapport surface déperditive/surface au sol est plus élevé. On peut donc penser que la précision de ce diagnostic varie selon la superficie.
 
@@ -80,7 +78,6 @@ Pour comprendre le lien entre consommation prédite par le DPE et consommation r
 [^2]: 2 Notamment Allibe (2012). 3 Que choisir (2022): « Diagnostics de performance énergétique : du grand n’importe quoi, encore et toujours », novembre. 4 Girard et Abdelouadoud (2022). Cette manipulation s’opère par exemple en modifiant la surface habitable lorsque le DPE est réalisé grâce à la méthode 3CL. 5 En particulier, l’élasticité réelle de consommation énergétique liée à la performance des chauffages semble moins élevée que l’élasticité conventionnelle utilisée dans les paramètres du DPE. Un des facteurs avancés étant l’écart entre performance théorique et performance réelle des chauffages, l’autre étant l’effet rebond, soit l’augmentation de l’intensité d’utilisation lorsque le prix de service baisse. 6 voir par exemple : www.centre-cired.fr/wp-content/uploads/2021/05/res-irf_synthesefinale_20181221-2.pdf
 
 <!-- p. 4 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 ### Réforme du DPE par la loi Elan de juillet 2021
 
@@ -103,7 +100,6 @@ Pour dériver de la dépense énergétique la quantité d’énergie consommée 
 [^7]: 7 Exploitation réalisée au sein des structures informatiques sécurisées et hébergées en France de Crédit Mutuel Alliance Fédérale. Seules des données agrégées ont été mises à disposition du CAE. 8 Ménages ayant reçu au moins un virement ou un chèque externe entrant compris entre 600 € et 10 000 € de mars 2022 à février 2023. 9 Si la grande majorité des dépenses de gaz et d’électricité sont acquittées par prélèvement, il n’en est pas autant pour les dépenses de fioul ou de bois, dont le paiement est plutôt effectué par chèque, espèces ou virements. Pour cette raison, il n’est pas possible de mesurer la dépense pour ce type d’énergie et donc nous excluons de notre analyse les logements dont le chauffage principal est au fioul ou au bois. 10 Hypothèse centrale retenue, le coût de l’abonnement variant en fonction de la puissance souscrite et du nombre d’abonnements (électricité seule, électricité + gaz). Sources : Grille_prix_Tarif_Bleu.pdf (edf.fr) Grille_prix_Avantage_Gaz.pdf (edf.fr)
 
 <!-- p. 5 -->
-<!-- entete-page: Performance énergétique du logement et consommation d'énergie -->
 
 consommation énergie primaire = (dépense finale.CE)/[CE πi.PG+(1-πi ).PE ]
 
@@ -124,7 +120,6 @@ Après appariement des données Crédit Mutuel Alliance Fédérale et Ademe, nou
 [^11]: 11 Service des données et études statistiques du ministère de l’Écologie 12 Les prix du chauffage par réseau urbain étant plus hétérogènes (prix locaux), nous retirons les foyers avec ce mode de chauffage principal (≈8% des foyers). 13 Historiquement à 2,58, le coefficient d’énergie primaire de l’électricité est passé à 2,3 à l’occasion de la réglementation thermique RE2020. 14 Opération réalisée par des informaticiens de Crédit Mutuel Alliance Fédérale au sein des structures informatiques sécurisées du Groupe et hébergées en France. Les données Ademe ont été extraites le 20 mars 2023. 15 Adresses issues de la base Adresse nationale. 16 Une analyse de l’intégralité des DPE post juillet 2021 montre que, dans un cas sur deux, plusieurs logements à une même adresse et à une même date présentent un même DPE. L’écart type moyen étant de 0.26 écart de note. 17 Seuls les DPE 3CL de type logement et, pour les types de bâtiment (données Ademe), appartement et maison sont retenus (exclusion des DPE immeuble).
 
 <!-- p. 6 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 La figure 1 représente la consommation théorique à chaque étiquette dans notre échantillon. Le DPE prédit ainsi une hausse de consommation de 560 % entre les classes AB18 et G.
 
@@ -174,7 +169,6 @@ i désigne chaque ménage de l'échantillon et n la classe de performance énerg
 [^18]: 18 On regroupe les classes A et B qui sont considérées comme « bâtiment basse consommation ». 19 La fonction indicatrice 1(DPE=n) prend la valeur 1 si le DPE est égal à n et 0 sinon.
 
 <!-- p. 7 -->
-<!-- entete-page: Performance énergétique du logement et consommation d'énergie -->
 
 Nous introduisons ensuite trois séries de variables de contrôle relatives au climat, au logement et aux occupants. Les variables climatiques sont issues de la base de données de l’Ademe : l'une concerne la zone climatique20 et l'autre l’alti-tude. Nous incluons également une indicatrice pour les logements en zone urbaine, déterminée à partir de l’adresse du logement, car les dépenses d’énergie y sont en moyenne plus élevées qu'en zone rurale. Nous contrôlons ensuite pour les caractéristiques propres au logement : sa superficie (variable catégorielle avec différentes tranches : moins de 30 m², entre 30 et 80 m², entre 80 et 100 m², plus de 100 m²), le type d’énergie utilisée pour le chauffage (gaz ou électri-cité), la situation de l’occupant (locataire ou propriétaire), le type de bâtiment (appartement dans un immeuble ou mai-son individuelle) et la période de construction (qui peut être corrélée de manière positive à la qualité du diagnostic du fait d’une meilleure traçabilité de la construction et des rénovations). Enfin, les variables du ménage visent à contrôler pour les caractéristiques des occupants du logement : la taille du ménage (c’est-à-dire le nombre de membres majeurs et mineurs), son niveau de revenus (variable de position dans la distribution des revenus en vingtiles), l’âge du chef de ménage21 (variable catégorielle comprenant quatre tranches d’âge : moins de 25 ans, de 25 à 49 ans, de 50 à 64 ans, 65 ans et plus) et, enfin, la détention par le ménage d’une résidence secondaire (variable indicatrice).
 
@@ -193,7 +187,6 @@ La qualité de l’appariement et le caractère récent du DPE peuvent varier se
 [^20]: 20 Huit zones climatiques sont définies sur la France métropolitaine par l’Ademe. 21 On considère comme « chef de ménage » l’individu le plus âgé du ménage. 22 Le risque d’obsolescence du DPE après une rénovation est plus probable pour les propriétaires. A contrario, l’obligation faite aux bailleurs de fournir un DPE valable (durée de validité de 10 ans) à chaque nouveau contrat de location réduit le risque d’obsolescence du DPE.
 
 <!-- p. 8 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 # Présentation des résultats
 
@@ -245,7 +238,6 @@ On cherche ensuite à savoir si cette relation est homogène au sein de chaque t
 Le tableau en annexe 4 présente les coefficients pour les variables de contrôle du modèle. Il est intéressant de noter que des facteurs sociodémographiques, comme le revenu ou l’âge, expliquent autant, voire davantage les variations de dépenses énergétiques que la performance énergétique prédite par le DPE. Ainsi, la dépense énergétique varie du simple au double entre un ménage à revenu médian (10e vingtile) et un ménage du dernier vingtile. Elle est 40 % plus élevée entre un ménage de moins de 25 ans (12,44 €/m2/an en AB) et un ménage de plus de 65 ans (17,35 €/m2/an en AB).
 
 <!-- p. 9 -->
-<!-- entete-page: Performance énergétique du logement et consommation d'énergie -->
 
 ### Le DPE « énergie » prédit-il correctement la consommation primaire effective des ménages ?
 
@@ -318,7 +310,6 @@ Notes : En haut, comparaison entre les résultats de la régression de la cons
 La progressivité ne change pas sensiblement lorsqu’on examine cette relation (Figure 3) : elle est similaire à celle de la dépense finale, à la fois pour l’échantillon total et par catégorie de surface, avec toujours un effet estompé à mesure que les logements s'agrandissent. Pour l'échantillon « toute surface », la hausse de consommation par m² est de 86 % entre les logements les plus performants (classes A et B) et les moins performants (classe G), soit un taux près de 6 fois plus faible que celui prédit par le DPE. On observe à nouveau que la progressivité s'atténue à mesure que la superficie du logement augmente.
 
 <!-- p. 10 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 L'atténuation de la progressivité réelle provient du fait que les consommations prédites du DPE sont inférieures aux consommations réelles pour les classes performantes (A à C) et supérieures dans les classes peu performantes (D à G) (voir figure 3). Si l’on considère que la mesure de la consommation réelle dans les données bancaires est juste, on peut donc affirmer que le DPE surestime la consommation des classes peu performantes (à partir de D). Ajoutons en outre que cet écart entre consommation réelle et consommation théorique, soit l'energy performance gap, semble très supé-rieur aux paramètres retenus actuellement pour en tenir compte dans les modèles de simulation utilisés pour projeter les réductions de consommation d'énergie et d'émissions de CO2 : globalement, nos données reflètent une intensité d'utilisation d'environ 1/6 contre environ 1/2 dans ces modèles (voir supra).
 
@@ -331,7 +322,6 @@ On peut également penser que la prédiction de la performance énergétique s'a
 Nous menons ensuite une analyse par sous-échantillon (individuel vs collectif) pour vérifier que la possible erreur d'ap-pariement n'atténue pas la progressivité de la consommation. En comparant les échantillons « individuel » (Figure 4a) et « collectif » (Figure 4b), on constate une progressivité plus faible dans l'échantillon minimisant le risque d'apparie-ment (+27 % dans l'individuel vs +110 % dans le collectif entre AB et G). Cela peut refléter trois choses : les effets com-portementaux sont potentiellement plus importants dans l'individuel (plus grande maîtrise des usages) ; l'erreur de modélisation est peut-être plus forte dans l'individuel du fait d'une qualité de rénovation plus hétérogène ; l'échantillon collectif augmente certes le risque d'appariement mais limite le risque d'erreur de diagnostic puisque le fait d'avoir plu-sieurs DPE à une même adresse et de choisir la valeur modale nous rapproche de la véritable mesure de performance énergétique.
 
 <!-- p. 11 -->
-<!-- entete-page: Performance énergétique du logement et consommation d'énergie -->
 
 #### Figure 4. Consommation d’énergie primaire par m² et par intervalle de superficie expliquée par le DPE « énergie »
 
@@ -506,7 +496,6 @@ Nous cherchons ensuite à quantifier le poids respectif de l’ajustement compor
 L’ajustement comportemental, c'est-à-dire la manière dont l'usager adapte son confort énergétique en fonction de son coût, peut s'assimiler à la relation entre la demande et le prix énergétique. Cette relation n’est pas directement observable dans les données de consommation énergétique à un temps donné puisqu’elle nécessite d'observer des variations de prix dans le temps. En revanche, la littérature empirique donne de nombreuses estimations de ce qu’on appelle l’elasticité-prix de l’énergie. Csereklyei (2019) estime une élasticité-prix pour le secteur résidentiel en Europe, qui s’avère assez rigide à court terme (une hausse de 1 % du prix induit une variation de la demande de -0,08 %) mais plus souple de long terme (-0,56 %). On peut considérer que l’élasticité à considérer est celle à long terme, qui modélise mieux les changements de comportement lorsque les prix changent de manière permanente. Or la performance éner-gétique d’un logement détermine durablement le coût du confort énergétique : par exemple, l’isolation va permettre de limiter les déperditions d’énergie sur plusieurs années.
 
 <!-- p. 12 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 À partir de cette élasticité, on peut déduire la réponse comportementale à une variation de performance énergétique et donc du coût du confort énergétique. Or le coût de ce confort en lien avec la performance n’est pas aisé à quantifier en l’absence de mesure objective du confort énergétique dans des logements aux performances différentes. On peut néanmoins faire l’hypothèse que le DPE propose une borne haute du coût énergétique nécessaire à chaque classe pour un confort énergétique fixe. On a ainsi :
 
@@ -557,7 +546,6 @@ D E F G
 Notes : Variation de la consommation réelle, théorique et prédite par le DPE, en calibrant l’effet d’ajustement sur une élasticité-prix de -0,56 et un prix du confort énergétique tel qu’indiqué par le DPE. La variation de consommation réelle est donnée par les coefficients estimés dans ce Focus. La variation de consommation théorique est calculée comme la différence entre consommation réelle et ajustement comportemental, et l’erreur de mesure comme la différence entre consommation théorique prédite par le DPE et consommation théorique. Les résultats sont présentés dans le tableau en annexe 5. Source : Crédit Mutuel Alliance Fédérale, Ademe et calculs auteurs.
 
 <!-- p. 13 -->
-<!-- entete-page: Performance énergétique du logement et consommation d'énergie -->
 
 L’ajustement comportemental explique une part prépondérante de l’écart soit les 2/3, le 1/3 restant étant lié à l’erreur de modélisation de la consommation théorique du DPE. On trouve ainsi une consommation théorique dont la progressi-vité est moins forte (hausse de consommation de 400 % entre les classes AB et G) que celle prédite par le DPE (560 %).
 
@@ -574,7 +562,6 @@ Malgré les différentes limites de l’étude précédemment évoquées (erreur
 Ces résultats incitent à chercher des pistes d’amélioration et d’homogénéisation du DPE pour en faire un indicateur plus fiable de la qualité énergétique des logements. Ils mettent également en lumière des effets comportementaux qu’il est important de mieux étudier pour bien évaluer les économies d’énergie associés aux rénovations énergétiques. En effet, si la rénovation permet d’améliorer la qualité énergétique des bâtiments, avec des bénéfices importants en termes de confort énergétique et de santé, la réduction des émissions de gaz à effet de serre associées dépend étroitement de la façon dont les ménages ajustent leur consommation à la suite des rénovations. Mieux connaître les comportements de consommation des ménages permettra de les accompagner dans leurs efforts de sobriété énergétique, afin que la rénovation énergétique conduise également à une baisse significative des émissions.
 
 <!-- p. 14 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 # Annexe
 
@@ -620,7 +607,6 @@ Nous présentons ici la consommation primaire réelle et théorique en kWh/m2/an
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Performance énergétique du logement et consommation d'énergie -->
 
 ### Annexe 2. Dérivation de la consommation primaire
 
@@ -724,12 +710,10 @@ Nous présentons ici la répartition des logements selon l'étiquette DPE « �
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 Sources : Crédit Mutuel Alliance Fédérale, Ademe et calculs des auteurs
 
 <!-- p. 17 -->
-<!-- entete-page: Performance énergétique du logement et consommation d'énergie -->
 
 ### Annexe 4. Table de régression pour l’ensemble des logements collectifs et individuels, propriétaires et locataires
 
@@ -751,7 +735,6 @@ spécification 2 par tranche de surface
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 spécification 1
 
@@ -777,7 +760,6 @@ spécification 2 par tranche de surface
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: Performance énergétique du logement et consommation d'énergie -->
 
 spécification 1
 
@@ -846,7 +828,6 @@ G
 Sources : Crédit Mutuel Alliance Fédérale, Ademe et calculs des auteurs
 
 <!-- p. 20 -->
-<!-- entete-page: Focus, no 103, janvier 2024 -->
 
 # Bibliographie
 

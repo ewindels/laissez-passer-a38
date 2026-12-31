@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Transition énergétique
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transition énergétique Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -142,7 +139,6 @@ f) des versements au profit du budget général correspondant aux montants des r
 g) des versements au profit de la Caisse des dépôts et consignations correspondant à des demandes de remboursement partiel au titre des consommations, jusqu'au 31 décembre 2017, approuvées par la Commission de régulation de l'énergie, des industriels bénéficiaires du plafonnement de la contribution au service public de l'électricité prévu à l'article L. 121-21 du code de l'énergie, dans sa rédaction antérieure à la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Transition énergétique Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -175,7 +171,6 @@ Ainsi, les 27,9 M€ de recettes supérieures aux prévisions et les 269,5 M€ 
 Il convient de noter que les 269,5 M€ ont été reportés et versés dès janvier 2017.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transition énergétique Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -194,7 +189,6 @@ On constate -140 M€ de recettes au total par rapport aux prévisions LFI 2016,
 Les moindres recettes de CSPE sont notamment dues à l’extension du régime de taux réduits de CSPE aux consommateurs consommant moins de 7 GWh par an, nécessaire pour assurer la compatibilité du régime de CSPE au cadre réglementaire européen. Cette extension n’avait pas pu être prise en compte au moment de l’élaboration de la loi de finances.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS Transition énergétique Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -218,7 +212,6 @@ Les moindres recettes de CSPE sont notamment dues à l’extension du régime de
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transition énergétique Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -236,7 +229,6 @@ Les moindres recettes de CSPE sont notamment dues à l’extension du régime de
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS Transition énergétique Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -250,7 +242,6 @@ Les moindres recettes de CSPE sont notamment dues à l’extension du régime de
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 764 -->
 
 # Soutien à la transition énergétique
 
@@ -265,7 +256,6 @@ Les moindres recettes de CSPE sont notamment dues à l’extension du régime de
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -290,7 +280,6 @@ En outre, ils contribuent à la transition énergétique et accompagnent le dév
 La loi de transition énergétique pour la croissance verte prévoit que des appels d’offre réguliers seront organisés pour développer les capacités d’effacement. Ces appels d’offres seront organisés à partir de 2018.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -331,7 +320,6 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -349,7 +337,6 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -370,7 +357,6 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -404,7 +390,6 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 21 -->
 
 <!-- tableau id=p021-t161 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -439,7 +424,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -448,7 +432,6 @@ Le programme 764 a été doté de crédits en 2016 lui permettant d’assurer le
 Afin de mettre en cohérence le niveau des dépenses et celui des recettes prévisionnelles, une fraction des charges au titre de l’année N est donc compensée en année N+1, conformément aux dispositions du code de l'énergie, qui prévoit que les charges au titre de l’année N sont compensées par un douzième versement, réalisé au mois de février N+1, dans la limite des recettes constatées sur le compte.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -495,7 +478,6 @@ Dans sa délibération du 15 octobre 2015, la Commission de régulation de l’�
 Compte tenu des régularisations de charges 2014, les charges de soutien aux énergies renouvelables au titre de 2016 sont de 4 673 M€, dont 3 558 M€ de charges prévisionnelles ont été payées au cours de l’année budgétaire 2016.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p024-t193 pages=24 -->
 - **Titre** : ACTION N° 03 Soutien à l'injection de bio-méthane
@@ -525,7 +507,6 @@ Dans sa délibération du 15 octobre 2015, la Commission de régulation de l’�
 21,1 M€ de charges prévisionnelles 2016 ont été payées au cours de l’année budgétaire 2016. Le solde a été payé par un versement effectué en février 2017, conformément au code de l’énergie.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 765 -->
 
 # Engagements financiers liés à la transition énergétique
 
@@ -540,7 +521,6 @@ Dans sa délibération du 15 octobre 2015, la Commission de régulation de l’�
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Engagements financiers liés à la transition énergétique Programme n° 765 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -581,7 +561,6 @@ Le programme 765 retrace également deux autres dépenses :
 En 2016, 357 M€ de remboursements ont été pris en charge par les deux programmes du CAS.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 Engagements financiers liés à la transition énergétique RAPPORT ANNUEL DE PERFORMANCES Programme n° 765 27 -->
 
 ### Focus sur la réforme du financement des charges de service public de l’énergie.
 
@@ -622,7 +601,6 @@ Certaines dépenses telles que le budget du Médiateur national de l’énergie,
 Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont été payées en 2016.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -663,7 +641,6 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -681,7 +658,6 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -702,7 +678,6 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -736,7 +711,6 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p032-t161 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -771,14 +745,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les crédits du programme 765 ont permis de payer l’intégralité de l’annuité de remboursement à EDF du déficit de compensation accumulé au 31/12/2015 par le dispositif avant réforme, soit 194 M€ sur 199 M€ de désendettement global versé aux opérateurs, ainsi que les remboursements liés aux régimes d’exonération de l’ancienne CSPE à hauteur de 157,6 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -821,7 +793,6 @@ Cette dépense vise à compenser au budget général de l’État le montant des
 Aucun versement du CAS vers le budget général n'a été effectué en 2016 pour abonder la mission « Remboursements et dégrèvements » du budget général.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 35 -->
 
 <!-- tableau id=p035-t162 pages=35 -->
 - **Titre** : ACTION N° 03 Versements au profit de la CDC correspondant à des remboursements partiels de CSPE

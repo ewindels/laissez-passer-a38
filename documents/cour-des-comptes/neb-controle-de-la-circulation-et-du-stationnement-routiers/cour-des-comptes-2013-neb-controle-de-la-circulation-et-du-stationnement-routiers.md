@@ -102,7 +102,6 @@ Le CAS a reçu en recettes 86,6 % du produit des amendes. Ces recettes sont rép
 Près de la moitié des dépenses du CAS, destinée à la partie automatisée du dispositif de contrôle, est une subvention à l’agence nationale de traitement automatisé des infractions (ANTAI) pour le fonctionnement du centre national de traitement à Rennes et le système de verbalisation électronique. L’autre moitié sert au remplacement et à la maintenance des radars et à la gestion du fichier national du permis de conduire et à sa modernisation.
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 5 -->
 
 Ces dépenses imputées sur le CAS ne représentent qu’une petite fraction des dépenses de l’Etat pour le contrôle des infractions au code de la route et 10% de celles qu’il consacre à la politique de sécurité routière telles que récapitulées dans le document de politique transversale éponyme1.
 
@@ -119,7 +118,6 @@ Au regard des exigences de soutenabilité, la mission dispose des crédits néce
 [^1]: 1 Les dépenses imputées sur le CAS ne comprennent pas celles du titre 2 des programmes 176-Police nationale et 152-Gendarmerie nationale concourant au fonctionnement du dispositif. Au-delà, selon le document de politique transversale « Sécurité routière » annexé au projet de loi de finances pour 2013, le total des crédits ouverts par la LFI 2012 pour des actions de sécurité routière était de 2 689 122 341 €. 2 Correspondant aux crédits ouverts sur les trois programmes opérationnels du CAS 751, 752 et 753.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le budget de l’opérateur, fonction de son activité, doit continuer à faire l’objet d’un suivi attentif. Il participe significativement à la performance et les objectifs de performance attachés aux programmes qui en disposent sont suffisants et adéquats.
 
@@ -152,7 +150,6 @@ La LFI pour 20134 a affecté 409 M€ du produit des AF radars au CAS. Elle a re
 [^3]: 3 Créé par l’article 49 de la loi n°2005-1719 du 30 décembre 2005 de finances pour 2006. 4 Article 47 de la loi n°2012-1509 du 29 décembre 2012 de finances pour 2013. 5 En application du même article 47. 6 Idem.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### 2 - Les AF et AFM
 
@@ -173,7 +170,6 @@ Le CBCM compétent pour les programmes 752, 753 et 754 est celui du ministère d
 [^7]: 7 Idem. 8 Dans le cadre d’une délégation de gestion consentie par le ministère de l’intérieur au ministère de l’écologie.
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 9 -->
 
 Enfin, le programme 755-Désendettement de l’État vise au reversement sur le budget général d’une partie du produit des amendes. Le sous-directeur de la cinquième sous-direction à la direction du budget en est le responsable.
 
@@ -192,7 +188,6 @@ Il en résulte que le produit des « amendes de la police de la circulation et d
 [^9]: 9 Etat A (article 61 de la loi). Voies et moyens. Partie I- budget général, de la loi de finances pour 2013.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### D - Les évolutions administratives
 
@@ -217,7 +212,6 @@ Sont plafonnés par le seul montant des recettes constatées, et non pas par des
 -le solde des AF et des AFM affecté au programme 754-Collectivités territoriales.
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 11 -->
 
 Le montant des AF radars affecté au programme 754-collectivités territoriales est certes plafonné en loi de finances. Toutefois, dans le contexte actuel des finances publiques, toutes les dépenses financées par le produit des amendes devraient être plafonnées, le surplus éventuel étant à affecter au budget général, c’est-à-dire, dans l’architecture du compte, au programme 755-État.
 
@@ -236,7 +230,6 @@ L’affectation à l’ACSé/FIPD pose question. Certes, elle ne pourrait pas pr
 Selon le I de l’article 21 de la LOLF « Les comptes d'affectation spéciale retracent, dans les conditions prévues par une loi de finances, des opérations budgétaires financées au moyen de recettes particulières qui sont, par nature, en relation directe avec les dépenses concernées... » Au regard de cette définition, l’objet du compte 755-Désendettement de l’État fait question, même si le Conseil constitutionnel ne l’a pas soulevée lors de son examen des lois de finances. L’affectation au « désendettement de l’Etat », autorisée par une disposition de la loi de finances, prend la forme d’un versement au budget général, et donc d’une désaffectation, contraire à la raison d’être d’un compte d’affectation spéciale10.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 En outre, l’intitulé peut laisser accroire que l’un des objectifs des sanctions pécuniaires des infractions au code de la route est de procurer un surplus de ressources à l’Etat pour qu’il se désendette. Or tel n’est pas leur objet ; elles visent essentiellement à dissuader les automobilistes d’enfreindre les règles de circulation et de stationnement routiers. Au demeurant, comme susdit, le coût de la politique de sécurité routière11, et même du seul contrôle des infractions au code de la route, est bien supérieur aux dépenses imputées sur le CAS.
 
@@ -249,7 +242,6 @@ En 2013, le contexte ne justifie plus autant l’existence d’un CAS : d’une 
 [^10]: 10 Cette situation n’est certes pas propre à ce CAS. C’est celle aussi des CAS Gestion du patrimoine immobilier de l’Etat, Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l’Etat et Participations financières de l’Etat. 11 En 2012, selon le document de politique transversale « Sécurité routière », annexé au projet de loi de finances pour 2014, le coût de cette politique est estimé à 2 655 M€ pour l’État,. 12 La loi n°2014-58 du 27 janvier 2014 de modernisation de l'action publique territoriale et d'affirmation des métropoles a dépénalisé, à compter de 2016, les amendes dues en cas de non-respect des règles du stationnement payant. En ce cas, sera dû un « forfait de post-stationnement », institué par les collectivités territoriales.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 13 -->
 
 En toute hypothèse, l’affectation directe de certaines recettes à certaines dépenses prévue à l’article 16 de la LOLF reste une exception au principe d’universalité budgétaire, rappelé à son article 613, qui se doit d’être pleinement justifiée. Au cas d’espèce, d’une part, un septième des recettes procurées par les amendes ne sont pas affectées au CAS, d’autre part, parmi celle affectées, un tiers revient au budget général. La justification de ce compte d’affectation spéciale fait donc question.
 
@@ -280,7 +272,6 @@ En LFI, le compte d’affectation spéciale représente près de 2 % du volume d
 [^13]: 13 « L'ensemble des recettes assurant l'exécution de l'ensemble des dépenses, toutes les recettes et toutes les dépenses sont retracées sur un compte unique, intitulé budget général. »
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 1 - Les recettes
 
@@ -311,7 +302,6 @@ b) Le produit des amendes affecté au CAS et à ses programmes
 En LFI, la prévision de recettes affectées au CAS s’établissait à 1 417 M€. En exécution, le montant n’atteint que 1 382 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 15 -->
 
 <!-- tableau id=p015-t191 pages=15 -->
 - **Titre** : Produit des amendes affecté au CAS– prévision et exécution (M€)
@@ -343,7 +333,6 @@ L’action 1 supporte le financement du déploiement, du remplacement et de la m
 L’action 2 finance à hauteur de 92,34 M€ la première subvention pour charges de service public (SCSP) versée à l’agence pour le traitement automatisé des infractions (ANTAI), afin d’assurer le fonctionnement du centre national de traitement situé à Rennes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’action 3 finance notamment des dépenses de communication visant à limiter la vitesse sur les routes.
 
@@ -368,7 +357,6 @@ d) Le programme 754-Collectivités territoriales
 La part des recettes des AF radars revenant aux collectivités territoriales est plafonnée par la LFI à 170 M€. Ce n’est pas le cas de celle des recettes d’AF et d’AFM, dont le montant est calculé comme précisé supra.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 17 -->
 
 La part des amendes revenant aux collectivités territoriales doit financer des opérations en matière de transports en commun, de sécurité et de circulation routières14. Cette obligation est toutefois dépourvue de contrôle et il n’y pas d’informations précises sur les travaux ainsi financés, réalisés par les communes et groupements de communes bénéficiaires.
 
@@ -391,7 +379,6 @@ En LFI, 458,49 M€ de crédits, de titre 3, ont été programmés en AE et CP.
 [^14]: 14 Article R 2334-25 du code général des collectivités territoriales (CGCT).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 1,8 M€ de crédits ont été ajoutés, issus de la répartition à hauteur de 47 % des 3,8 M€ de crédits annulés sur le programme 753-PVe.
 
@@ -404,7 +391,6 @@ En 2012, les recettes du programme avaient été exceptionnellement majorées pa
 [^15]: 15 Les modalités de dépenses sur ce programme prévoient le versement au budget général des recettes des dix premiers mois de l’année et des deux derniers mois de l’année précédente. Le reliquat de recettes de novembre-décembre 2012 non versé en 2012 figure au solde du CAS et n’est pas formellement demandé en reports de crédits. Les montants ouverts en LFI sont suffisants pour couvrir le versement en 2013.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 19 -->
 
 <!-- tableau id=p019-t209 pages=19 -->
 - **Titre** : Autorisations d’engagement (M€)
@@ -437,7 +423,6 @@ En 2012, les recettes du programme avaient été exceptionnellement majorées pa
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 3 - Le solde du compte
 
@@ -464,7 +449,6 @@ Les dispositions des articles 48 à 56 de la loi organique relative aux lois de 
 [^16]: 16 Fraction destinée aux départements et répartie par le comité des finances locales du mois de novembre de l’année en cours.
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 21 -->
 
 ### B - La programmation des crédits : une évaluation trop optimiste des recettes
 
@@ -481,7 +465,6 @@ Le produit des AF et AFM, estimé à 1 053 M€ avant prélèvement au profit du
 S’agissant des AF hors radars, le nombre total d’amendes émises en 2013 et le montant de la recette ont été moins importants que prévu19. 17 Projet annuel de performances annexé au projet de loi de finances pour 2013. 18 Taux de disponibilité de 84,8% mesuré entre janvier et novembre 2013 contre un taux de 94,7% relevé sur la même période en 2012. 19 Le nombre d’amendes de police émises par timbre amende en 2013 sera recensé en 2014 par la DGCL et ne sera connu qu’en février 2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les raisons pourraient en être l’approche des élections municipales et le projet de dépénalisation des amendes de stationnement payant qui a freiné le mouvement d’équipement des collectivités locales en matériel de verbalisation électronique20.
 
@@ -504,7 +487,6 @@ S’agissant du programme 752-FNPC, les hypothèses de dépenses étaient fondé
 [^20]: 20 17 millions d’amendes forfaitaires ont été relevées par PVe contre une prévision initiale de 21,6 millions par l’ANTAI.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 23 -->
 
 Les hypothèses de dépenses du programme 753-PVe prenaient en compte l’achèvement du programme d’acquisition des matériels nomades « personal digital assistant » (PDA) pour la gendarmerie nationale, le maintien en condition opérationnelle des appareils diffusés et l’éditique et l’affranchissement de 21,6 millions d’avis de contravention.
 
@@ -521,7 +503,6 @@ Les CP non consommés sur ce programme s’élèvent en 2013 à 64,44 M€. Ils 
 Lors de la création du programme, la DSCR avait envisagé un montant régulier de 35 à 40 M€ de CP non consommés. Afin de vérifier que la dotation du programme n’est pas structurellement trop importante, ce que n’exclut pas le CBCM du ministère de l’écologie, il est prévu de procéder en 2014 à une étude précise du rythme de consommation des CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 2 - Et sur le programme 754-Collectivités territoriales
 
@@ -546,7 +527,6 @@ L’agence bénéficie de subventions des programmes 751-Radars et 753-PVe. Les 
 [^21]: 21 Contrat d’objectifs et de performance de l’agence.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 25 -->
 
 Depuis octobre 2013, le DSCR assure la tutelle de l’agence en tant que responsable du programme 753-PVe. Le suivi se traduit par la participation de la direction métier de la tutelle (département du contrôle automatisé, DCA) au conseil d’administration, qui se réunit trois fois par an, ainsi qu’au pré-conseil d’administration. La direction de l’évaluation de la performance et des affaires immobilières et financières du ministère de l’intérieur (DEPAFI) et la direction du budget y participent également. Des réunions ponctuelles complètent le dispositif. Depuis la reprise de la tutelle de l’agence par la DSCR, ces réunions ont lieu de façon bi-mensuelle.
 
@@ -569,7 +549,6 @@ En CP, la consommation est marquée comme susdit par des reports importants sur 
 Par rapport à l’exécution 2012, la renégociation du marché de maintenance qui couvre 80 % du parc de radars (dépenses imputées sur le titre 3) a permis de réorienter, sur l’action 1, une part des crédits pour financer le déploiement de nouveaux radars (dépenses de titre 5). Le nombre total de radars déployés fin 2013 est de 4 097 (contre une prévision de 4 200) : 245 équipements ont été installés et 169 retirés, notamment pour moderniser le parc en place.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Afin de prendre en charge les dépenses de fonctionnement de la trésorerie du contrôle automatisé à hauteur de 4,2 M€, non programmées en LFI, des crédits ont été redéployés des actions 1 et 2 vers l’action 3.
 
@@ -584,7 +563,6 @@ L’exécution des crédits est en-deçà de la programmation, en raison des ret
 La programmation s’est également avérée supérieure à l’exécution en matière de dépenses d’édition et d’affranchissement des courriers de retraits ou de restitution de points, lesquels ont été moins nombreux qu’en 2012 (15,16 millions contre 15,78 millions). En AE, la programmation initiale était de 16,25 M€ et l’exécution a atteint 14,93 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 27 -->
 
 #### 3 - Programme 753-PVe
 
@@ -617,7 +595,6 @@ Comme expliqué ci-dessus, la fongibilité entre titres a été, en 2013, largem
 [^22]: 22 Loi de finances rectificative pour 2013 du 29 décembre 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### C - Le poids de l’opérateur dans la mission
 
@@ -646,7 +623,6 @@ Le programme 751-Radars bénéficie régulièrement de reports d’AE « déseng
 Il est donc souhaitable que cette dérogation au régime de caducité des autorisations d’engagement institué par la LOLF puisse entrer dans le champ des exceptions prévues par arrêté du ministre chargé du budget. En effet, ne pas admettre le recyclage de ces AE reviendrait à accumuler une trésorerie sur le CAS qui ne serait pas utilisable.
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 29 -->
 
 ### B - Une démarche de performance utile
 
@@ -671,7 +647,6 @@ Pour 2014, deux sous-indicateurs doivent distinguer le ratio des immatriculation
 - Indicateur 1.4 - Taux de disponibilité des radars Il représente le rapport entre le nombre d’équipements en état de fonctionnement et le nombre d’équipements en service. La cible de ce taux était de 92 %, niveau atteint depuis 2010. Après plusieurs mois difficiles (cf supra), ce taux est remonté à 88 % en décembre 2013 ; il se situe à 86,5 % pour l’ensemble de l’année. L’indicateur contractuel opposable au prestataire est le taux de maintenance, fixé à 3 % pour 2013, et le délai d’intervention établi à 5 jours ouvrables. Les pénalités appliquées au prestataire en 2013 s’élèvent à 1,2 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 b) Les programmes 752-FNPC et 753-PVe
 
@@ -694,7 +669,6 @@ L’opérateur participe à la démarche de performance de la mission, au traver
 Le nombre d’amendes relevées par PVe en 2013 a été inférieur à la prévision (17 millions au lieu de 21,6 millions), ce qui n’a pas permis d’atteindre l’objectif du programme 753-PVe. De façon cohérente, une partie de la subvention supportée par ce programme a été annulée en LFR, à hauteur de 3,8 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 31 -->
 
 b) Pour partie liés à l’activité
 
@@ -717,7 +691,6 @@ Dans ce cadre général, la soutenabilité de la mission est à examiner selon d
 -moyen, en se limitant au seul périmètre du CAS ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 -étroit en réduisant ce périmètre aux seules dépenses du CAS dont le montant est au cœur du dispositif de création des recettes.
 
@@ -734,7 +707,6 @@ Une baisse éventuelle des recettes de plus de 15 % pourrait remettre en cause l
 [^23]: 23 0,7 million d’avis de contraventions ont été adressés à des contrevenants immatriculés à l’étranger en 2013.
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 33 -->
 
 ## IV - Les recommandations de la Cour
 
@@ -755,7 +727,6 @@ La seconde recommandation n’a pas été suivie. Seules les dépenses des progr
 La troisième recommandation n’a pas non plus été suivie. Toutefois, la DSCR estime qu’elle permettrait de réduire le nombre d'actes à produire24 et rendrait plus lisible le soutien apporté par l'Etat à l'ANTAI qui bénéficie actuellement de dotations des programmes 751-Radars et 753-PVe, mais qu’elle doit être soigneusement pesée et préparée. La DSCR et la direction du budget considèrent que la dépénalisation des amendes de stationnement payant à compter de 2016 pourrait avoir un impact sur les modalités de partage des recettes de la section 2 et que la réforme de l'architecture du CAS semble très probable en PLF 2016.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### B - Récapitulatif des recommandations formulées au titre de la gestion 2013
 

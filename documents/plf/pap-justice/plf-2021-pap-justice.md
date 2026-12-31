@@ -28,7 +28,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -205,7 +204,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## JUSTICE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -236,7 +234,6 @@ En 2021, le ministère bénéficiera de la création de 1 500 emplois, qui s'ajo
 Les crédits hors masse salariale, transferts et mesures de périmètre inclus, progressent de 12,7 % par rapport à la LFI 2020, pour atteindre 4 110,1 M€. Cette évolution traduit notamment le renforcement de la justice de proximité, la mise en œuvre du plan de construction de 15 000 places de prison supplémentaires (+164 M€ de crédits immobiliers pénitentiaires), la montée en puissance du plan de transformation numérique du ministère (+21,5  M€). Les crédits de l’aide juridictionnelle sont rehaussés de 49,7 M€ compte tenu notamment de la nécessité de prévoir un financement des premiers effets de la réforme de la justice pénale des mineurs, ainsi que les diverses mesures affectant l'aide juridictionnelle que retiendra le gouvernement à la suite de la mission confiée au printemps 2020 à M. Dominique Perben au sujet de l'avenir de la profession d'avocat.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Justice Mission 11 -->
 
 Le ministère poursuit par ailleurs la montée en charge de la plate-forme nationale d'interceptions judiciaires (PNIJ) conjuguée à l’harmonisation des tarifs de géolocalisation pour les prestataires hors PNIJ dans l’attente de l’entier déploiement de la géolocalisation sur cette plate- forme (-16,70 M€) et la baisse des coûts de traduction par l'acquisition et la mise en œuvre d'un logiciel de traduction automatique (-4 M€).
 
@@ -263,7 +260,6 @@ L’objectif est de renforcer l’action des juridictions dans la promotion et l
 De même, dans un souci de favoriser la mise en place de mesures alternatives aux poursuites, perçues comme des réponses pénales particulièrement adaptées aux infractions du quotidien, le recours aux délégués du procureur de la République sera accru pour l’année 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 A cette fin, des moyens supplémentaires seront mobilisés afin de pouvoir répondre au mieux à l’ensemble des objectifs fixés. Ainsi, chaque tribunal judiciaire ou de proximité devra pouvoir disposer de permanences de délégués du procureur et offrir ainsi une plus grande rapidité dans la réponse pénale apportée à des faits de délinquance du quotidien.
 
@@ -286,7 +282,6 @@ Le programme de construction adossé à la loi de programmation prévoit la cré
 La loi de programmation et de réforme pour la justice porte également des évolutions substantielles en matière de sécurisation des établissements pénitentiaires. Face à l’évolution des publics hébergés (violences, radicalisation) et dans le cadre de la lutte contre les évasions, l’administration pénitentiaire poursuivra en 2021 l’amélioration de la sécurisation des établissements : déploiement des dispositifs anti-projections, renouvellement des systèmes de radiocommunication, remise à niveau de la vidéosurveillance et des portiques de détection, déploiement de dispositifs anti-drones. En outre, afin de lutter contre l’utilisation des moyens de communication illicites en détention, le déploiement de dispositifs de neutralisation par brouillage des téléphones portables, engagé en 2018, en ciblant les structures sécuritaires et sensibles, sera poursuivi à raison de 15 établissements supplémentaires en 2021  ; cette mesure accompagne l’élargissement effectif des conditions d’accès des détenus à la téléphonie légale grâce à l’installation de la téléphonie fixe en cellule, qui doit s’achever en 2021.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Justice Mission 13 -->
 
 ### 3- Diversifier la prise en charge des mineurs délinquants et réformer la justice pénale des mineurs
 
@@ -309,7 +304,6 @@ La justice s’inscrira également dans le développement des maisons France ser
 Enfin, l'aide aux victimes d’infractions pénales bénéficie en 2021 d’un budget en hausse de 11 %. Les crédits supplémentaires permettront notamment de renforcer l'accompagnement des personnes bénéficiant d'un téléphone grave danger et de celles dont le conjoint violent se voit imposer un bracelet anti-rapprochement (BAR).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -350,7 +344,6 @@ Enfin, l'aide aux victimes d’infractions pénales bénéficie en 2021 d’un b
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Justice Mission 15 -->
 
 ### OBJECTIF 3 : Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de travail des personnels pénitentiaires (P107)
 
@@ -400,7 +393,6 @@ Enfin, l'aide aux victimes d’infractions pénales bénéficie en 2021 d’un b
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -446,7 +438,6 @@ Enfin, l'aide aux victimes d’infractions pénales bénéficie en 2021 d’un b
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -463,7 +454,6 @@ Enfin, l'aide aux victimes d’infractions pénales bénéficie en 2021 d’un b
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -505,7 +495,6 @@ Enfin, l'aide aux victimes d’infractions pénales bénéficie en 2021 d’un b
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 19 -->
 
 <!-- tableau id=p019-t150 pages=19 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -545,7 +534,6 @@ Enfin, l'aide aux victimes d’infractions pénales bénéficie en 2021 d’un b
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -592,7 +580,6 @@ Enfin, l'aide aux victimes d’infractions pénales bénéficie en 2021 d’un b
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 21 -->
 
 <!-- tableau id=p021-t212 pages=21 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -647,7 +634,6 @@ Enfin, l'aide aux victimes d’infractions pénales bénéficie en 2021 d’un b
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice judiciaire Programme n° 166 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -676,7 +662,6 @@ L’année 2021 sera donc celle de la poursuite de la mise en œuvre des disposi
 L’année 2021 sera enfin celle de la justice pénale de proximité dont la promotion et le développement constituent une priorité afin de répondre au mieux aux attentes des justiciables, conformément aux orientations définies par le Premier ministre lors de son discours de politique générale du 15 juillet 2020 et par le garde des sceaux dans un courrier du 31 juillet aux premiers présidents et procureurs généraux.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Justice judiciaire Programme n° 166 25 -->
 
 ### 1. PRINCIPALES REFORMES CONDUITES EN 2021
 
@@ -715,7 +700,6 @@ La réforme vise une simplification de la procédure pénale pour :
 - apporter une réponse plus rapide aux victimes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Il s’agit de disposer d’une procédure souple pouvant répondre aux situations les plus simples comme les plus graves et qui raccourcit considérablement les délais de jugement et d’indemnisation des victimes.
 
@@ -742,7 +726,6 @@ La dotation du programme 166 tient compte notamment de l’augmentation des cré
 Les crédits de rémunération (hors CAS pensions) s’élèvent à 1 732,3 M€ (+ 3 %), permettant notamment de financer outre la création de 168 emplois comme prévu en quinquennal, 150 recrutements supplémentaires dédiés au renforcement de la justice de proximité.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Justice judiciaire Programme n° 166 27 -->
 
 Les crédits hors masse salariale s’élèvent à 1 269,1 M€, en progression de 14 % par rapport à 2020.
 
@@ -773,7 +756,6 @@ La DSJ propose une méthode rigoureuse permettant d’analyser l’organisation 
 S’appuyant sur les nombreux déplacements du bureau au sein des juridictions de toutes tailles (25 juridictions ont ainsi été visitées en 2019 et 3 nouvelles juridictions ont saisi le bureau en 2020), le bureau AccOr.J s’emploie à cartographier les organisations rencontrées en juridiction et de modéliser une organisation standard permettant de répondre aux besoins des acteurs (magistrats, fonctionnaires, auxiliaires de justice, partenaires institutionnels et justiciables), dans l’objectif de nourrir un référentiel de structures et processus adaptés aux enjeux de l’institution judiciaire. Des structures organisationnelles clefs ont été identifiées modélisables selon la taille de l’organisation et la volumétrie de l’activité. Le bureau a mené à bien ses travaux de modélisation du traitement judiciaire des affaires de violences conjugales, dont la restitution a été mise en ligne début 2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### 3.2. Développement de nouveaux outils au service des juridictions
 
@@ -828,7 +810,6 @@ Enfin et pour soutenir cette transformation numérique, un plan massif de dotati
 ### INDICATEUR 3.4 Satisfaction sur la qualité de l'accueil dans les tribunaux
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -875,7 +856,6 @@ La mesure de l’indicateur est annuelle. Une mesure évaluative est faite en f�
 L’évolution de la durée moyenne des affaires terminées doit s’interpréter en parallèle avec l’évolution du stock (en âge et en volume). Une durée moyenne en baisse alors que le stock augmente signifie que la juridiction s’attache à évacuer les affaires simples au détriment des affaires complexes. Inversement, une hausse de la durée  de traitement accompagnée d’une baisse de l’âge moyen du stock indique que la juridiction traite en priorité les affaires les plus anciennes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### 1.1.1. Cour de cassation
 
@@ -900,7 +880,6 @@ Les circonstances exceptionnelles d'état d'urgence sanitaire que nous avons con
 Compte tenu de ces éléments, il apparaît prudent de porter la prévision 2020 à 16,8 mois. La prévision 2021 marque la mobilisation des chambres civiles afin de contenir l’impact de la crise sanitaire.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 31 -->
 
 ### 1.1.2. Cours d’appel
 
@@ -937,7 +916,6 @@ D’autres facteurs, plus positifs, sont à intégrer comme permettant une prise
 - La loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice (LPJ) dont les objectifs visent à rendre la justice plus efficace, plus simple et plus accessible pour le justiciable, notamment grâce à la simplification des procédures civiles et pénales et à la transformation numérique, va constituer un levier important pour un traitement rationalisé des affaires, notamment avec un recours de plus en plus large à la dématérialisation des procédures.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - En matière civile, la simplification de la procédure s’est manifestée, en particulier, par le développement progressif des modes de règlement amiable des différends (conciliation, médiation, procédure participative par avocats), par l’extension de la représentation obligatoire, par l’accélération de la procédure de divorce (suppression de la phase de conciliation obligatoire), par le recentrage des contrôles du juge sur des points de vigilance en matière des majeurs protégés (allègement des contrôles pour des actes faisant déjà intervenir un professionnel du droit ou de la finance, adaptation des contrôles en matière de comptes de gestion), par le transfert de tâches non contentieuses (comme l’attribution aux notaires d’une compétence exclusive pour recueillir le consentement à une procréation médicalement assistée).
 
@@ -976,7 +954,6 @@ Autre signe encourageant, les stocks ont été réduits de 88 500 affaires entr
 Et l’âge moyen du stock est également en recul constant, même s’il reste élevé, passant de 14,9 mois à 14,5 mois.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 33 -->
 
 La forte diminution des affaires nouvelles portées devant les conseils de prud’hommes explique largement cette nette amélioration de leur situation.
 
@@ -1030,7 +1007,6 @@ Le délai à partir duquel les juridictions sont estimées en difficulté et doi
 Une mesure provisoire est disponible en février n+1, et une mesure définitive pour les cours d’appel
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1075,7 +1051,6 @@ Enfin la réorganisation de l’activité judiciaire autour d’un Tribunal judi
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 35 -->
 
 Précisions méthodologiques
 
@@ -1122,7 +1097,6 @@ La mise en place de ces cours criminelles a pour objectif principal de contribue
 La cible 2023 tient compte du gain attendu des cours départementales. La cible reste toutefois prudente, sachant que l’année 2020 subira les effets de la crise sanitaire, sachant qu’elle avait commencé par une grève des avocats qui a perturbé le fonctionnement habituel des assises.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### 1.3.2. Convocation par officier de police judiciaire devant le tribunal correctionnel
 
@@ -1161,7 +1135,6 @@ Le strict encadrement des délais doit permettre une meilleure prise en charge c
 Le meilleur encadrement du volet pénal de la justice des mineurs doit également avoir une conséquence positive sur le volet civil de l’assistance éducative, en permettant une moindre dispersion des juges entre les deux activités.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 37 -->
 
 Néanmoins il faut rester prudent sur la cible à court terme, car l’assistance éducative reste l’activité majeure, et elle ne cesse d’augmenter chaque année (+26 % d’affaires nouvelles entre 2015 et 2019 et +23 % de mineurs vus par les juges). L’activité concernant les mineurs isolés est également en forte augmentation ces dernières années, et elle demande également des temps de traitement non négligeables.
 
@@ -1217,7 +1190,6 @@ A l’heure actuelle le délai théorique d’écoulement du stock est encore ca
 La dynamique pour les tribunaux judiciaires est inverse de celle des cours d’appel. Les tribunaux voient leur stock d’affaires (numérateur du délai) augmenter fortement ces dernières années, notamment du fait d’une baisse du niveau de traitement des affaires, ce qui se traduit par une hausse mécanique du délai théorique d’écoulement, et indique une criticité sans cesse accrue du volume du stock des tribunaux au regard de leur capacité actuelle de traitement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les créations de postes de magistrats récentes, combinées avec l’apport important   des juristes assistants, des magistrats à titre temporaires ou des magistrats honoraires juridictionnels, la nouvelle organisation judiciaire recentrée autour des tribunaux judiciaires, avec les possibilités de transferts de compétence vers des juridictions de proximité moins chargées, sont des éléments importants pour fluidifier le traitement des affaires et réduire efficacement le niveau des stocks d’affaires. L’effort cependant se fera sur du moyen terme au regard de l’augmentation significative des stocks sur les dernières années.
 
@@ -1263,7 +1235,6 @@ Pour le numérateur, les données sont issues :
 - et du répertoire général civil pour les autres juridictions.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 39 -->
 
 Pour le dénominateur :
 
@@ -1308,7 +1279,6 @@ Dans ce contexte particulier, et compte-tenu du caractère prioritaire de l’ac
 La cible 2023 prend en compte l’effort particulier engagé par rapport à l’activité des juges des enfants, avec des créations de postes qui se combinent avec la réforme engagée concernant l’ordonnance de 1945, sur son volet pénal, qui va rendre le suivi des dossiers plus lisible pour les juges et améliorera leur temps de prise en charge des dossiers, permettant de reporter de l’ETPT sur le volet civil.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### 1.5.3 Tribunaux judiciaires
 
@@ -1365,7 +1335,6 @@ Tribunaux judiciaires parquets :
 Activité pénale des anciens TGI = Système Information Décisionnel (SID)
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 41 -->
 
 Activité pénale des anciens TI : = données transmises par les services statistiques du Ministère. Source : Minos
 
@@ -1404,7 +1373,6 @@ La cible 2023 reste ambitieuse, l’année 2020 sera marquée par la situation d
 Reste que les mouvements répétés de grèves des avocats (2018, 2019), ainsi que la situation de crise sanitaire larvée, sont autant de phénomènes qui rendent plus difficile l’atteinte de meilleurs résultats, notamment du fait d’un taux de renvoi des affaires de plus en plus important et qui perturbent le bon fonctionnement de la filière correctionnelle.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### 1.6.5. Tribunaux judiciaires (parquet)
 
@@ -1458,7 +1426,6 @@ Pour les tribunaux judiciaires : le ratio affiché est une agrégation ds donn�
 L’évolution baissière du contentieux porté devant la juridiction depuis 2018 a mécaniquement dégradé la réalisation de l’indicateur 2019 avec une réalisation de 271 affaires traitées par fonctionnaire au civil contre 296 en 2018. Une réorganisation des agents affectés au pôle civil a permis d’atteindre une réalisation supérieure à la prévision actualisée lors du projet annuel de performance 2020. Pour le pénal, la hausse des pourvois enregistrés en 2019 a contribué à atteindre une réalisation de 277 pourvois traités par fonctionnaire pour une prévision actualisée de 280.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 43 -->
 
 Le contexte de crise sanitaire que nous avons connu sur le premier semestre corrélé à une baisse des pourvois portés devant la Cour de cassation justifient une baisse de l’indicateur. En ce sens, la prévision 2020 peut être actualisée à 226 affaires traitées par fonctionnaire au civil, soit une baisse de 16,7 % par rapport à la réalisation 2019 alors que la projection en matière pénale pourra être fixée à 245 représentant une diminution de 11,5 % à mettre au regard de la réalisation 2019 de 277 affaires.
 
@@ -1502,7 +1469,6 @@ Mode de calcul :
 Il s’agit du nombre d’affaires civiles et pénales faisant l’objet d’une cassation partielle ou totale, avec ou sans renvoi, rapporté au nombre total de décisions rendues par les cours d’appel en matière civile et pénale et non plus rapporté aux seuls pourvois portés devant la Cour de cassation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1554,7 +1520,6 @@ Mode de calcul :
 Le taux d’alternatives aux poursuites permet de mesurer la part des affaires faisant l’objet d’une mesure alternative correctement exécutée et validée auprès du parquet ou d’une composition pénale, sur l’ensemble des affaires poursuivables.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 45 -->
 
 Le taux d’alternatives aux poursuites, hors mesures de rappel à la loi, permet de mesurer la part des affaires faisant l’objet d’une mesure alternative réussie ou d’une composition pénale, en excluant les affaires ayant fait l’objet d’un rappel à la loi.
 
@@ -1605,7 +1570,6 @@ Source des données  :
 Système d’Information décisionnel (SID).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Mode de calcul :
 
@@ -1647,7 +1611,6 @@ Numérateur à 6 mois année N : Nombre de peines devenues exécutoires entre j
 Dénominateur à 6 mois année N : Nombre de peines devenues exécutoires entre juillet N-1 et juin N.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 47 -->
 
 Numérateur à 1 an année N : Nombre de peines devenues exécutoires en N-1, mises à exécution dans les 12 premiers mois suivant la date à laquelle la peine est devenue exécutoire.
 
@@ -1701,7 +1664,6 @@ Disponibilité de l’indicateur :    Février de N+1 (provisoire à et avril N+
 Cet indicateur complète la lecture de l’indicateur précédent présentant les taux de mise à exécution.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1741,7 +1703,6 @@ La récidive mesurée à partir des condamnations inscrites au Casier judiciaire
 On définit deux notions distinctes au sujet de la récidive: la récidive légale et la réitération. Il y a récidive légale en matière délictuelle, quand, après une première condamnation pour un délit, suit dans un délai de cinq ans une nouvelle condamnation pour le même délit, ou un délit assimilé par la loi.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 49 -->
 
 En matière criminelle, il y a récidive légale quand, après une première condamnation pour un crime ou un délit puni de 10 ans d’emprisonnement, suit une nouvelle condamnation pour un crime (art. 132-8 du Code pénal), sans limite de délai. Dans tous les cas, la récidive fait encourir le double des peines prévues (ou la perpétuité pour un crime puni de 20 ou 30 ans de réclusion). La récidive est inscrite au casier judiciaire.Il y a réitération d’infractions pénales lorsqu’une personne a déjà été condamnée définitivement pour un crime ou un délit et commet une nouvelle infraction qui ne répond pas aux conditions de la récidive légale (art. 132-16-7 al.1 du Code pénal).
 
@@ -1786,7 +1747,6 @@ En comparaison d’une valeur prévisionnelle à 315 € pour 2019 et 300 € 
 Pour autant, l'évolution à la hausse de certains segments de la dépense (notamment les analyses génétiques et toxicologiques, expertises psychologiques et psychiatriques, frais d'interprétariat et de traduction, honoraires d'enquêtes sociales) est partiellement atténuée par des économies générées par la mise en œuvre de la PNIJ, notamment sur les loueurs.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 D’autre part, la modernisation des techniques d’enquêtes peut justifier d’un recours accru aux analyses génétiques. Ainsi, l'instauration de l'analyse salivaire en lieu et place de l'analyse sanguine dans le cadre de la caractérisation de l'infraction de conduite sous l'emprise de stupéfiant, favorise une multiplication des contrôles et donc une augmentation des frais d'analyses toxicologiques. Il en est de même de la revalorisation des tarifs intervenus au profit des psychologues et psychiatres (décret n° 2017-248 du 27 février 2017) qui augmente mécaniquement les frais inhérents à ce segment de dépense.
 
@@ -1819,7 +1779,6 @@ Cependant, l'effet de ces actions est susceptible d'être freiné par des tendan
 Au regard d’une dépense en frais de justice liée à l’évolution de la délinquance et aux politiques pénales mises en œuvre pour y répondre, les leviers d’action envisagés permettent d’établir une prévision d’un ratio par affaire de l’ordre de 330 € à l’horizon 2023. Dans ce contexte, la maîtrise des frais de justice demeure un enjeu stratégique du ministère, et s’inscrit dans une responsabilisation collective, par l’appropriation d’une culture économique au profit de chaque magistrat ou fonctionnaire concerné par ces dépenses.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 51 -->
 
 ### INDICATEUR 3.2 – Transformation numérique de la justice
 
@@ -1878,7 +1837,6 @@ Les résultats de l’enquête sur les conciliations pour 2019 ne seront pas dis
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -1893,7 +1851,6 @@ Disponibilité :  Juin N+1.
 Les évènements du début d’année ont impacté les mesures et l’exploitation des données statistiques. En l’espèce, il est délicat de mesurer les indicateurs 3.2, 3.3 et 3.4 car il est impossible non seulement de prévoir si les difficultés de 2020 pourront être lissées sur l’année 2021 ou si les répercussions de la crise sanitaire et des mouvements sociaux (notamment la grève des avocats) s’étaleront sur plusieurs années.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1930,7 +1887,6 @@ Les évènements du début d’année ont impacté les mesures et l’exploitati
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1965,7 +1921,6 @@ Les évènements du début d’année ont impacté les mesures et l’exploitati
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 55 -->
 
 <!-- tableau id=p055-t226 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1987,7 +1942,6 @@ Les évènements du début d’année ont impacté les mesures et l’exploitati
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2031,7 +1985,6 @@ Les crédits de titre 2 hors CAS pensions s'élèvent à 1 732,3 M€ et progre
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 57 -->
 
 ### Dépenses de fonctionnement (1 050,6 M€ en AE et 1 040,6 M€ en CP)
 
@@ -2076,7 +2029,6 @@ Les crédits de titre 6 programmés ont pour vocation de couvrir la subvention a
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -2111,7 +2063,6 @@ Les crédits de titre 6 programmés ont pour vocation de couvrir la subvention a
 S'agissant du hors titre 2 : un transfert sortant de 4 600 € au profit du service technique national de captation judiciaire (STNCJ).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 59 -->
 
 ### Concernant le titre 2 :
 
@@ -2158,7 +2109,6 @@ A l’instar des deux exercices précédents, en complément du transfert prévu
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2197,7 +2147,6 @@ Les mesures de transferts et de périmètre sont détaillées dans la partie év
 Hormis les 150 créations (100 emplois d’assistants de greffe de niveau B administratif, 15 assistants spécialisés et 35 juristes assistants) supplémentaires obtenues sur 2021 au titre du renforcement de la justice de proximité, le schéma d'emplois demeure conforme à celui figurant dans la loi de programmation et de réforme pour la justice.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 61 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2255,7 +2204,6 @@ Pour l'année 2020-2021, il est prévu d'employer 70 apprentis au sein des servi
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Effectifs gérants
 
@@ -2304,7 +2252,6 @@ La prévision d'effectifs gérés au titre de l'année 2021 s'élève à 33 018 
 Les effectifs gérés sont en augmentation régulière. Les recrutements significatifs de magistrats et de fonctionnaires des dernières années produisent leurs effets. Toutefois, si les effectifs augmentent, le ratio gérants/gérés demeure stable car les ressources créées sont majoritairement localisées dans les juridictions et non pas sur les fonctions soutien dévolues aux ressources humaines.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 63 -->
 
 <!-- tableau id=p063-t200 pages=63 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2364,7 +2311,6 @@ Au sein des crédits relatifs aux prestations sociales, la prévision de consomm
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le socle d'exécution repose sur la prévision d'exécution 2020 retraitée de l'impact des mesures de transferts et de périmètre représentant un montant HCAS de 11,9 M€ .
 
@@ -2409,7 +2355,6 @@ En outre, la ligne « Autres » (14,03 M€) comprend :
 - Une nouvelle économie liée à l’adaptation des temps de formation de certains lauréats des concours d’accès à la magistrature (-0,11 M€ - décret n° 2020-440 du 17 avril 2020).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 65 -->
 
 Enfin, les autres variations des dépenses de personnel (17,57 M€) comprennent la baisse du montant de l’allocation de retour à l’emploi à la suite de la prise en compte sur 2020 de la hausse liée à la prolongation des droits des allocataires pendant la crise sanitaire (- 0,27 M€) ;
 
@@ -2450,7 +2395,6 @@ Les coûts moyens (stock) pour ces emplois sont les suivants :
 - Juristes assistants : 38 352 €
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p066-t136 pages=66 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2488,7 +2432,6 @@ L'enveloppe catégorielle 2021 d'un montant de 10,39 M€ est destinée au fina
 Ces dernières mesures vont contribuer utilement au renforcement de la justice de proximité.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 67 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2537,7 +2480,6 @@ L’augmentation de la SUN globale par rapport à 2019 (+ 9 235 m²) découle de
 Les prévisions de dépenses relatives à l’entretien lourd traduisent l’effort réalisé afin d’assurer la pérennité du patrimoine. Ces dépenses intègrent, outre le gros entretien renouvellement des bâtiments, des opérations de mise en sécurité et de mise aux normes réglementaires y compris celles liées au Grenelle de l’environnement et à la mise en accessibilité auxquelles est soumis le patrimoine judiciaire. Elles intègrent également le plan de rénovation du câblage des juridictions, nécessaire à la mise en œuvre du plan de transformation numérique du ministère. Elles s’établissent à 54,4 M€ en AE et 67,1 M€ en CP, ce qui est stable par rapport au PAP 2020 (55,6 M€ en AE et 66,5 M€ en CP).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ENTRETIEN COURANT
 
@@ -2546,7 +2488,6 @@ Les activités suivantes sont intégrées dans le périmètre de l'entretien cou
 Les dépenses propres à l'entretien courant prennent en compte l'exécution 2019 ainsi que les perspectives 2020 pour atteindre une programmation de 52,87 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 69 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2577,7 +2518,6 @@ S’agissant des coûts de fonctionnement et de financement, les sommes correspo
 Au total, le loyer PPP pour Caen s'élèvera en 2021 à 4,1 M€ en CP.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p070-t164 pages=70 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
@@ -2606,7 +2546,6 @@ S’agissant des coûts de fonctionnement et de financement, les sommes correspo
 Au total, le loyer PPP du tribunal de Paris s'élèvera en 2021 à 73,2 M€ en CP contre 72,5 M€ en 2020.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 71 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2635,7 +2574,6 @@ Au total, le loyer PPP du tribunal de Paris s'élèvera en 2021 à 73,2 M€ en
 Le montant estimé des engagements juridiques en cours non couverts par des crédits de paiement fin 2020 s'élève à 1 899,72 M€. Le niveau de ces restes à payer est en hausse de 17 % par rapport à celui estimé dans le projet annuel de performance 2020 (1 625,01 M€), principalement du fait de la prévision d'engagement sur la brique "immobilier propriétaire".
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p072-t147 pages=72 -->
 - **Titre** : L'estimation des engagements non soldés au 31 décembre 2020 se répartit comme suit :
@@ -2678,7 +2616,6 @@ Il convient de souligner qu’une partie des engagements restant à couvrir en C
 Le palais de justice de Caen a été livré le 16 juillet 2015. Le montant des restes à payer au 31 décembre 2020 sur le contrat de Caen est de 35,9 M€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 73 -->
 
 La livraison du tribunal de Paris initialement prévue le 30 juin 2017, est effective depuis le 11 août 2017. La mise en service est intervenue le 16 avril 2018. Le montant des restes à payer au 31 décembre 2020 sur le contrat de Paris est de 894,1 M€.
 
@@ -2727,7 +2664,6 @@ Le montant des crédits de paiement 2021 nécessaires à la couverture des engag
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Immobilier occupant et fonctionnement courant
 
@@ -2742,7 +2678,6 @@ S'agissant des opérations d'investissement, elles représentent 180,17 M€ de 
 L'évaluation des CP 2021 sur AE consommées les années antérieures s'élève à 8,55 M€. Ce montant correspond à l'estimation des restes à payer au 31 décembre 2020.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2778,7 +2713,6 @@ La part de l'action civile dans la dotation globale dédiée aux frais de justic
 L'écart entre la prévision 2021 (48,40 M€) et la dépense 2019 (51,59 M€) est sous-tendu par la mise en place du recouvrement des frais de justice commerciale et civile prévu par les articles R.91 et R.93 I du code de procédure pénale, en application des préconisations du rapport rendu en avril 2015 par l'inspection générale des services judiciaires et le contrôle général économique et financier dans le cadre de la revue des dépenses de frais de justice, devant générer 3 M d'économies.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 35,9 %
 
@@ -2822,7 +2756,6 @@ L'essentiel de la dépense est engagé par les officiers de police judiciaire et
 Pour l'année 2021, la prévision de dépenses affectées à l'action n°2 représente 92 % de la dotation globale en frais de justice, pour un montant de 569,83 M€. Les moyens de l'action pénale sont ainsi fortement renforcés (+30 % par rapport à la LFI 2020 de 440,0 M€) compte-tenu du dynamisme de l'exécution constaté d'année en année sur ce poste mais également des mesures nouvelles prévues dans le cadre du  renforcement de la justice de proximité. Des moyens supplémentaires seront également consacrés au financement d'actions en lien avec la lutte contre les violences faites aux femmes.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 77 -->
 
 Le rythme soutenu de la dépense s'appuie notamment sur les sous-jacents suivants :
 
@@ -2868,7 +2801,6 @@ L'action couvre :
 - Les moyens de fonctionnement de la cour de cassation sont inscrits sur l'action support du programme (action n° 6).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p078-t162 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2923,7 +2855,6 @@ Ses moyens sont constitués de crédits de rémunération. Ses dépenses de fonc
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 79 -->
 
 L'action couvre l'ensemble des moyens humains et budgétaires permettant à la direction des services judiciaires de mettre en œuvre ses objectifs stratégiques.
 
@@ -2970,7 +2901,6 @@ En outre, 4 M€ seront dédiés au remboursement à la CNAM des dépenses aff�
 En termes de mesure nouvelle, des enseignements sont tirés de la crise sanitaire qui aura eu un fort impact sur la gestion 2020. En effet, a été mise en exergue la nécessité de diversifier les outils juridictionnels afin de garantir la continuité de l'activité. Dès 2021, un dispositif de télé-audiences sera mis en œuvre afin de permettre, dans certaines procédures, la participation à distance d'un grand nombre d'acteurs extérieurs à la juridiction. Le besoin pour la justice civile et pénale est estimé à 1,5 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En outre, dans un contexte de promotion du règlement amiable des litiges civils de faible enjeu financier, il est prévu d'améliorer l'attractivité des fonctions de conciliateurs de justice. Une enveloppe de 0,45 M€ est ainsi prévue permettant de porter le niveau de l'indemnité pour frais et menues dépenses à 650 € (contre 464 € ).
 
@@ -3009,7 +2939,6 @@ S'agissant des opérations déconcentrées (75 M€) :
 - 10 M€ financeront la poursuite des opérations de mise en accessibilité des bâtiments telles que définies dans l’agenda d’accessibilité programmée.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 81 -->
 
 S'agissant des opérations confiées à l'APIJ (186 M€) :
 
@@ -3052,7 +2981,6 @@ S'agissant des contrats de partenariat (52,9 M€) :
 - 3 M€ sont également prévus en vue du financement des travaux modificatifs dans le cadre du contrat de partenariat du tribunal de Paris.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 4,2 %
 
@@ -3101,7 +3029,6 @@ Les dépenses de fonctionnement sont programmées à hauteur de 9,05 M€, en h
 - 2,33 M€ au titre de la formation dispensée par l'ENG pour les dépenses de formation et de frais de déplacement qui y sont strictement liées (les dépenses de fonctionnement courant de l'école, hors formation, sont imputées sur l'action n°6). Cette évaluation correspond aux besoins exprimés par l'ENG qui dépendent de la politique dynamique de recrutement portée par la DSJ. La succession et le chevauchement des promotions à forte volumétrie conduisent notamment l'école à recourir à l'hébergement hôtelier afin d'assurer l'accueil des stagiaires. L'impact est également significatif sur les frais de déplacement, qui pèsent à hauteur de 80 % sur l'évaluation du besoin et qui expliquent principalement la hausse prévue au titre de la formation (+40 % par rapport à une LFI 2020 de 1,67 M€). La progression des dépenses d'hébergement est ici induite par la crise sanitaire qui a conduit, pour deux promotions de greffiers, au démarrage des formations statutaires de 2020 par la période de stage. Le report des périodes de scolarités pèse alors sur l'hébergement prévu en 2021.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 83 -->
 
 - 6,72 M€ au titre de la formation régionalisée.
 
@@ -3133,7 +3060,6 @@ Depuis 2007, les personnels du service de l'accès au droit et à la justice (SA
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3166,7 +3092,6 @@ Depuis 2007, les personnels du service de l'accès au droit et à la justice (SA
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 85 -->
 
 <!-- tableau id=p085-t140 pages=85 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -3188,7 +3113,6 @@ Depuis 2007, les personnels du service de l'accès au droit et à la justice (SA
 Les 45 ETPT supplémentaires pour l'AGRASC décrits en mesure de périmètre correspondent à l'entrée de l'entité comme opérateur.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Justice judiciaire Programme n° 166 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -3230,7 +3154,6 @@ L’Agrasc est essentiellement financée d’une part par une fraction du produi
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Justice judiciaire Programme n° 166 87 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3272,7 +3195,6 @@ Cette réflexion stratégique menée avec l’ensemble de l’établissement a c
 La trajectoire que l’ENM se fixe dans les années à venir va ainsi dans le sens d’une amélioration permanente des méthodes pédagogiques pour tous publics, via une veille sur les meilleures pratiques rencontrées au niveau de l’enseignement tant en termes d’outils que de méthodes. Elle va également vers une ouverture plus grande vers l’interprofessionnalité et la diversité des recrutements, ainsi qu’un suivi approfondi des contingents de magistrats tout au long de leur vie, pour leur permettre de se former aux nouveaux savoirs et compétences techniques dans un contexte en forte mutation.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Justice judiciaire Programme n° 166 OPÉRATEURS PLF 2021 -->
 
 Elle vise aussi à partager ses valeurs à travers l’expertise de son capital humain tant en interne qu’au niveau de tous les publics qu’elle aura formés. Cet investissement immatériel dans une justice de qualité sert la transmission et les échanges que l’ENM opère avec ses nombreux partenaires nationaux et internationaux.
 
@@ -3333,7 +3255,6 @@ Pour mémoire, 2 emplois ont été créés en 2020 afin de tenir compte du déve
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Administration pénitentiaire Programme n° 107 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3360,7 +3281,6 @@ En PLF 2021, au format courant, la direction de l’administration pénitentiair
 L’augmentation des crédits hors masse salariale correspond à titre principal à la montée en puissance du programme immobilier de 7000 places et l’investissement dans la maintenance du parc existant (+ 163,1 M€).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Administration pénitentiaire Programme n° 107 91 -->
 
 Dans ce contexte, les crédits prévus pour l’année 2021 soutiendront la mise en œuvre des trois priorités fixées depuis 2014 :
 
@@ -3387,7 +3307,6 @@ En outre, de nouvelles équipes locales de sécurité pénitentiaire (ELSP) sero
 Enfin, structuré en service à compétence nationale depuis le 15 juin 2019, le service national du renseignement pénitentiaire (SNRP) confirmera sa montée en charge en 2021 avec la poursuite de la professionnalisation des agents du renseignement pénitentiaire, la création du département de formation du renseignement pénitentiaire au sein de l’École nationale d’administration pénitentiaire (ENAP), le renforcement de l’action du SNRP au service de la sécurité pénitentiaire, la consolidation des liens opérationnels tant avec les entités dédiées à la sécurité pénitentiaire au sein de l’administration pénitentiaire qu’avec les partenaires de la communauté du renseignement, une politique de fidélisation des agents du SNRP, et la modernisation de ses systèmes d’information spécifiques.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Administration pénitentiaire Programme n° 107 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### 2. Favoriser la réinsertion des personnes placées sous-main de justice
 
@@ -3406,7 +3325,6 @@ La création en 2021 d’une juridiction chargée de réprimer les délits et in
 Dans un autre registre, afin de favoriser la participation citoyenne des personnes détenues dont l’enjeu est essentiel dans leur parcours de réinsertion sociale, l’article 87 de la loi de programmation et de réforme pour la justice a prévu la mise en place d’un dispositif de vote par correspondance sous pli fermé pour l’élection des représentants au Parlement européen du 26 mai 2019. En effet, les modalités offertes jusqu’alors aux détenus, à savoir le vote par procuration ou à l'occasion d'une permission de sortir, s’avéraient souvent inaccessibles pour des raisons tant pratiques que juridiques.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Administration pénitentiaire Programme n° 107 93 -->
 
 Dans le cadre de cette élection, 5 184 personnes détenues ont été admises à voter par correspondance, pour un taux de participation de 85,1 %. C’est pourquoi l’article 112 de la loi n°2019-1461 du 27 décembre 2019 relative à l’engagement dans la vie locale et à la proximité de l’action publique emporte des dispositions nouvelles, qui seront applicables pour les élections de 2021 : l’inscription systématique des personnes détenues à leur arrivée en détention et élargissement des communes sur les listes électorales desquelles elles peuvent s’inscrire (nouvel article L. 12-1 du code électoral) ; l’assouplissement du régime des procurations de vote en permettant à un électeur de confier une procuration à tout électeur, y compris s’il est inscrit dans une autre commune ; l’instauration pérenne du vote par correspondance sous pli fermé des personnes détenues au sein des établissements pénitentiaires  à condition que les personnes détenues soient inscrites dans la commune chef-lieu du département ou de la collectivité d'implantation de l'établissement pénitentiaire.
 
@@ -3429,7 +3347,6 @@ Ce programme de construction de 15 000 places, porté par la loi de programmati
 En parallèle, l’année 2020 a permis le lancement de l’expérimentation du portail famille du numérique en détention (NED), permettant aux proches des détenus de prendre des rendez-vous parloirs directement depuis internet. L’expérimentation a été réalisée sur 3 établissements : Meaux, Dijon et Nantes. Fin juin 2020, près de 50 % des réservations ont été faites depuis le portail. Suite à ce retour positif, son déploiement à l’ensemble des établissements est en cours et sera finalisé en 2021.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Administration pénitentiaire Programme n° 107 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Aussi, l’année 2021 sera marquée par le lancement de l’expérimentation du portail détenu et agent. Il permettra notamment aux détenus de « cantiner », de faire des demandes à l’administration pénitentiaire (requêtes) ou de se former directement depuis sa cellule, sur un écran mis à disposition.
 
@@ -3465,7 +3382,6 @@ La rénovation du cadre législatif permet une modernisation du service public p
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 95 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3504,7 +3420,6 @@ Enfin, l’action de l’administration pénitentiaire s’inscrit désormais da
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -3545,7 +3460,6 @@ Les prévisions actualisées pour 2020, prudentes, et les tendances en progressi
 En effet, si les dispositions de la LPJ entrées en vigueur en 2019 ont commencé à produire leurs effets (LSC), les dispositions, entrées en vigueur en mars 2020 et prévoyant que l’aménagement de peine est de principe pour les peines de moins de 6 mois et que son prononcé doit être fait dès l’audience, nécessitent un temps d'adaptation pour les associations et les SPIP (nouveau format d’enquête) ainsi que pour le tribunal correctionnel. Il convient également de noter que l’entrée en vigueur de ces dispositions s’est faite  au moment du confinement lié à la crise sanitaire du Covid-19.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 97 -->
 
 De la même manière, la DDSE peine autonome, qui vise à se substituer aux peines d’emprisonnement de moins de 6 mois, constitue une nouvelle peine et nécessite donc une appropriation par les tribunaux.
 
@@ -3585,7 +3499,6 @@ Par ailleurs, l’évolution législative consacrant la mesure de TIG comme mesu
 En revanche, la crise sanitaire et les mesures de confinement ont eu un effet défavorable sur l’offre de postes. De fait, la fermeture momentanée de nombreux organismes d’accueil et la reprise très progressive de l’activité de ces mêmes structures (lorsqu’elles n’ont pas disparu) aboutissent à la suspension d’un volume conséquent de postes actifs, annihilant une part importante de l’accroissement enregistré depuis la création de l’ATIGIP. Ainsi, le nombre de postes actifs, qui avait cru de 18 000 (fin 2018) à environ 21 000 (début 2020), est repassé à l’issue de la période de confinement nettement en dessous de la barre des 20 000. La prise en compte de ces facteurs exogènes explique la révision à la baisse des cibles inhérentes au rythme d’accroissement de l’offre de postes.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.3 – Mesure de l'activité des services pénitentiaires d'insertion et de probation
 
@@ -3629,7 +3542,6 @@ De manière générale, la procédure issue de l’article 741-1 du CPP est mise
 Dans ce cadre, les cibles ont été fixées sur la base des taux et tendances satisfaisants constatés les années précédentes.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 99 -->
 
 S'agissant du pourcentage de PPSMJ ayant bénéficié d'une prise en charge collective, celui-ci s’est maintenu malgré la crise sanitaire liée au Covid-19 et doit augmenter dans le cadre des dispositifs de prise en charge des courtes peines, tels que les programmes en milieu ouvert destinés notamment aux personnes bénéficiant d’une sortie encadrée.
 
@@ -3670,7 +3582,6 @@ Fréquence : annuelle
 La formation professionnelle est une compétence transférée aux régions depuis la loi n°2014-288 du 5 mars 2014 ; effective depuis le 1er janvier 2015 dans les établissements en gestion publique, la décentralisation de cette compétence s’est progressivement concrétisée dans les établissements en gestion déléguée entre le 1er janvier 2016 et le 1er janvier 2018.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 La convention nationale signée entre la direction de l’administration pénitentiaire et Régions de France le 20 avril 2018 fixe un cadre opérationnel pour l’élaboration et la mise en œuvre de cette politique publique : l’enjeu consiste désormais, pour les régions, à proposer des formations adaptées aux publics pénitentiaires. Par ailleurs, la direction de l’administration pénitentiaire est mobilisée pour que les publics pris en charge bénéficient également de dispositifs portés au titre du plan d’investissement des compétences (PIC) devant être décliné régionalement sur la période 2019-2022. Sur les 14 pactes régionaux d’investissement des compétences (PRIC) qui ont été signés, 10 intègrent le public relevant du ministère de la justice dans leur dispositif. Ainsi, les cibles 2020 et 2021 avaient été fixées à la hausse. Malheureusement le contexte sanitaire a nécessité de revoir les objectifs 2020 et de reporter leur réalisation à 2021.
 
@@ -3713,7 +3624,6 @@ Ainsi, la prévision actualisée pour 2020 du pourcentage de détenus travaillan
 La direction de l’administration pénitentiaire reste néanmoins pleinement mobilisée pour dynamiser le travail en détention dans un contexte difficile de reprise économique. Pour cela, elle s’appuie sur l'ATIGIP, notamment compétente pour piloter les politiques publiques de la formation professionnelle et du travail en milieu fermé.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 101 -->
 
 ### INDICATEUR 1.6 – Part des prévenus en attente de jugement sur l'ensemble de la population pénale
 
@@ -3765,7 +3675,6 @@ Source des données : les données sont extraites de l’infocentre pénitentiai
 Fréquence : annuelle
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3805,7 +3714,6 @@ Taux d'occupation des places en centre de détention et quartiers centre de dét
 Mode de calcul : le taux d’occupation prend en compte, au numérateur, le nombre de détenus en centre de détention et quartiers centre de détention au 1er janvier de l’année N augmenté du nombre de détenus en centre de détention et quartiers centre de détention au 1er janvier de l’année N +1 et, au dénominateur, le nombre de places (capacité opérationnelle) en centre de détention et quartiers centre de détention au 1er  janvier de l’année N, augmenté du nombre de places en centre de détention et quartiers centre de détention au 1er janvier de l’année N+1.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 103 -->
 
 Source des données : agrégation de données mensuelles du bureau de l’immobilier et du bureau dela donnée
 
@@ -3842,7 +3750,6 @@ Le développement de l’encellulement individuel, que mesure le rapport entre l
 La fixation de prévisions sur la période 2020-2021 est rendue particulièrement délicate par la baisse importante de l’effectif carcéral consécutive à la situation exceptionnelle connue à partir de mars 2020, conduisant mécaniquement à une nette amélioration de la proportion d’encellulement individuel (46,1 % en avril 2020) pour une période très courte. Si le point de départ au augmenté, en revanche, l'évaluation des effets escomptés de la loi de programmation et de réforme pour la justice (LPJ) demeure difficile à établir.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Par ailleurs, le retard de livraison de quelques mois des nouveaux établissements de Lutterbach et de Koné consécutif à la suspension des chantiers lors du confinement, à l’inertie de la reprise de l’activité du BTP et aux mesures d’hygiène strictes imposées sur les chantiers, a conduit l'administration pénitentiaire à retenir une prévision 2021-2023 relativement prudente.
 
@@ -3892,7 +3799,6 @@ Sources de données : agrégation de données de la sous-direction de l'insertio
 Fréquence : annuelle (au 31 décembre de l’année n)
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 105 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3933,7 +3839,6 @@ La qualité et l’efficacité des dispositifs de sécurité dans les établisse
 Il est donc essentiel de mesurer l’efficacité des dispositifs nouvellement mis en place pour adapter la sécurité au niveau de dangerosité de la population détenue. En ce sens, un nouvel indicateur portant sur le taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente (3.3) a été mis en œuvre à compter de 2019.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 3.1 – Nombre d'évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l'établissement)
 
@@ -3977,7 +3882,6 @@ Le taux d’évasion lors d’une extraction judiciaire est résiduel et démont
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 107 -->
 
 Précisions méthodologiques
 
@@ -4018,7 +3922,6 @@ Les mesures du plan national de prévention de la radicalisation (PNPR) du 23 f�
 La crise sanitaire liée au Covid-19 a contraint à la suspension et à la reprogrammation des PPRV sur la période du 18 mars au 23 juin 2020. Leur reprise au mois de septembre seulement fait envisager une diminution des cibles initialement envisagées pour l’année 2020. Les prévisions et cibles à plus long terme sont données dans le cadre d’un fonctionnement normal des établissements pénitentiaires, donc sous réserve de l’absence d'une nouvelle crise sanitaire.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4047,7 +3950,6 @@ La crise sanitaire liée au Covid-19 a contraint à la suspension et à la repro
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 109 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4074,7 +3976,6 @@ La crise sanitaire liée au Covid-19 a contraint à la suspension et à la repro
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p110-t226 pages=110 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4097,7 +3998,6 @@ La crise sanitaire liée au Covid-19 a contraint à la suspension et à la repro
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 111 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4142,7 +4042,6 @@ Cette progression est liée notamment à la poursuite de la programmation immobi
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Pour 2021, 3 ETPT (dont 2 catégorie 1043 "Métiers du greffe et du commandement" et 1 catégorie 1040 "C administratifs et techniques") sont transférés depuis le plafond d'emplois ministériel du programme 107 vers le plafond d'emplois de l'École nationale d'administration pénitentiaire (ENAP) afin de permettre la création d'un département de formation dédié au renseignement pénitentiaire.
 
@@ -4184,7 +4083,6 @@ Filière technique : la réforme statutaire prévoit un plan de requalification 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 113 -->
 
 <!-- tableau id=p113-t178 pages=113 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -4225,7 +4123,6 @@ HYPOTHESES D'ENTREES
 Toutes catégories confondues, 4 095 entrées sont prévues, dont 2 660 au titre des recrutements.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4281,7 +4178,6 @@ Nombre d'apprentis pour l'année scolaire 2020-2021 :  150
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 115 -->
 
 <!-- tableau id=p115-t164 pages=115 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4343,7 +4239,6 @@ Le montant des ARE prévu pour 2021 est de 3,6 M€ pour un nombre de bénéfic
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La rubrique « Débasage de dépenses au profil atypique », d'un montant de -48,4 M€ hors CAS comprend notamment le versement des jours de CET (-5,5 M€) et le paiement de mesures de restructuration ayant eu lieu en 2020 (-0,8 M€). La ligne « Autres », d’un montant de -42 M€ hors CAS Pensions, comprend les rappels 2019 des avancements au grade de surveillant brigadiers (-0,7 M€), la prise en compte d'un transfert en gestion (-0,6 M€) ; le paiement de la prime exceptionnelle liée à la Covid-19 (-22,8 M€), le débasage du coût du financement des contrats d’apprentissage (-2 M€), les congés de longue durée (-5,1 M€), des cotisations employeurs : principalement le versement transport employeur (-13,92 M€) ainsi que le remboursement opéré par la RIEP et les indus de paye (+3,0 M€).
 
@@ -4384,7 +4279,6 @@ Il est prévu de verser au titre de l’indemnité dite de garantie individuelle
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 117 -->
 
 Les coûts figurant dans le tableau ci-dessus ne prennent pas en compte le coût des agents contractuels ventilés dans les catégories d’emplois.
 
@@ -4416,7 +4310,6 @@ Le coût d’entrée chargé des agents contractuels hors aumôniers est estimé
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les mesures catégorielles intègrent :
 
@@ -4457,7 +4350,6 @@ Filière technique : la réforme statutaire prévoit un plan de requalification 
 L'action sociale de la mission "Justice" est entièrement financée par le programme 310 " Conduite et pilotage de la politique de la justice".
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 119 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -4491,7 +4383,6 @@ Explications suivant les repères du tableau ci-dessus :
 7) Les dépenses d’entretien courant et d’entretien lourd ont été estimées sur la base du périmètre du document de politique transversale relatif à la politique immobilière de l’État.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4540,7 +4431,6 @@ Les établissements du NPI ont atteint leur rythme normal de consommation en 201
 La direction de l'administration pénitentiaire (DAP) a engagé une démarche volontariste pour profiter des conditions favorables proposées par les marchés financiers afin de refinancer les emprunts bancaires privés initiaux adossés à deux contrats de partenariat (PPP), dont les maturités sont alignées sur la durée de la phase d’exploitation des sites (25 ans, soit jusqu’en 2040). Le principal enjeu de ces opérations consiste à optimiser les loyers « investissement-financement » payés par l’État, en réduisant les marges bancaires. Le refinancement permet également d’améliorer la structure financière issue de la période de construction. Les négociations menées par la DAP ont permis d’augmenter significativement les réductions de loyers revenant à l’État, pour les porter plus de 30 M€ d’économies cumulées entre 2019 et 2040.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 121 -->
 
 En 2019, ce refinancement opéré sur les lots A et B a fortement impacté la consommation des AE des contrats « NPI ». Les consommations négatives en T3, résultent notamment des désengagements observés sur les centres pénitentiaires de Riom, Valence et Beauvais, puisque les comptables assignataires avaient imposé un engagement pluriannuel au moment de l'engagement initial en 2012.
 
@@ -4597,7 +4487,6 @@ Le lot 3, réalisé dans le cadre d'un contrat de partenariat conclu en applicat
 - maison d’arrêt de 510 places à Nantes (site du Bel), livré en décembre 2011 et quartier courtes peines de 60 places.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ce dernier lot inclut dans le contrat de partenariat, outre l’exploitation et la maintenance immobilière des bâtiments, les services à la personne pour une durée de 27 ans (contrat conclu en « full » PPP).
 
@@ -4633,7 +4522,6 @@ Pour 2020, une enveloppe de 103 M€ en AE=CP est prévue pour les loyers de ti
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 123 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4674,7 +4562,6 @@ La prévision du solde des engagements non couverts par des CP au 31 décembre 2
 - la couverture des marchés pluriannuels passées par les établissements de gestion publique et par la DAE (notamment pour les fluides) pour 77 M€.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 S'agissant des marchés de gestion déléguée (MGD), les engagements restant à couvrir au 31 décembre 2020 concernent les MGD 2015, MGD 2016, MGD 2017, MGD-2019 et la rénovation du PCI de Fleury-Mérogis. Les AE positionnées ont vocation à être couvertes par des CP au fur et à mesure du déroulement du marché, soit jusque fin 2021 et 2024 selon les marchés. Le montant des AE inscrites au PLF (1 620  M€) correspond à l’engagement qui sera réalisé dans le cadre du renouvellement du MGD 2021 avant le 31 décembre 2021.
 
@@ -4683,7 +4570,6 @@ S’agissant des PPP, la part investissement et les intérêts intercalaires des
 S'agissant des opérations immobilières, la programmation immobilière prévoit d’engager 1 214 M€ d'AE en 2021, à partir des AE ouvertes dans ce PLF.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 125 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4725,7 +4611,6 @@ Globalement, l'étude d'impact de la loi de programmation et de réforme pour la
 La répartition des crédits pour cette action est la suivante :
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p126-t120 pages=126 -->
 |  | AE | CP |
@@ -4771,7 +4656,6 @@ La surveillance électronique constitue la première mesure prononcée en matiè
 La loi de programmation 2018-2022 et de réforme pour la justice du 23 mars 2019 a pour objectif de développer la surveillance électronique, devenue la détention à domicile sous surveillance électronique, en permettant son prononcé en peine, sans référence à l’emprisonnement, c’est-à-dire sans écrou de la personne placée sous surveillance électronique. La capacité du système d’information a été renforcée sur la base d’une projection de 18  000 mesures de surveillance électronique fixes.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 127 -->
 
 En 2021, 5 M€ en AE et CP supplémentaires sont alloués pour accroître les capacités de placement sous surveillance électronique, notamment dans le cadre du développement de la justice de proximité.
 
@@ -4812,7 +4696,6 @@ Les autres financements dédiés à la sécurisation des établissements pénite
 - la poursuite de la sécurisation périmétrique des établissements pénitentiaires pour 1 M€ en AE=CP.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ÉTABLISSEMENTS CONSTRUITS ET GÉRÉS EN AOT-LOA ET EN PPP (155,2 M€ en AE et en CP)
 
@@ -4857,7 +4740,6 @@ Le budget immobilier pénitentiaire finance deux types d’opérations :
 - les opérations menées par l’Agence publique pour l’immobilier de la justice (APIJ) : il s’agit notamment de la mise en œuvre du programme "15 000" prévoyant, dans un premier temps, la livraison de 7 000 places nettes et le lancement de 8 000 places supplémentaires, livrées quant à elles à horizon 2027. L’APIJ mène également de grands programmes de réhabilitation tels que ceux concernant les établissements de Paris-La-Santé ou Marseille - les Baumettes ainsi que des schémas directeurs de rénovation du centre pénitentiaire de Fresnes et de l’établissement de Poissy.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 129 -->
 
 #### 1 – LES OPÉRATIONS MENÉES PAR LES SERVICES DÉCONCENTRES (AE : 127,7 M€ et CP : 150,2 M€)
 
@@ -4886,7 +4768,6 @@ Une deuxième phase visant à construire 8 000 places supplémentaires sera ég
 Les recherches foncières et études pour la dernière vague, regroupant au total 5 nouveaux établissements, se poursuivront en 2021. Cette vague concerne des établissements situés dans les régions ou la tension foncière est la plus forte à savoir l’Alsace, la Bretagne, l’Île-de-France et la région Provence-Alpes-Côte d’Azur.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Les acquisitions foncières (CP : 11,5 M€).
 
@@ -4932,7 +4813,6 @@ Les crédits de paiement correspondant à la part des loyers relative aux coûts
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 131 -->
 
 <!-- tableau id=p131-t114 pages=131 -->
 |  |  |
@@ -4974,7 +4854,6 @@ L’administration pénitentiaire développe des actions de lutte contre l’ill
 L’enseignement en milieu pénitentiaire est assuré essentiellement par des enseignants de l’éducation nationale au sein d’une unité pédagogique implantée dans chaque région pénitentiaire sous l’autorité des recteurs. L’administration pénitentiaire doit veiller aux conditions matérielles de l’accès à l’enseignement.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le transfert de la formation professionnelle des personnes détenues aux régions depuis le 1 er janvier 2015 a réduit la compétence de l’administration pénitentiaire en ce domaine, qui reste toutefois en charge des missions suivantes :
 
@@ -5026,7 +4905,6 @@ L’administration pénitentiaire met également en application le « parcours 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 133 -->
 
 ### ▬ DEPENSES DE FONCTIONNEMENT
 
@@ -5073,7 +4951,6 @@ Le marché « B » est un marché multi-services qui concerne 7 établissement
 Pour 2021, les crédits de paiement destinés à assurer le fonctionnement de ce marché s’élèvent à 40,2 M€.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le marché « C » est un marché multi-services et multi-techniques qui concerne, pour ses lots 1 et 2, le CP de Saint-Denis de la Réunion et la restauration du CD du Port, également à la Réunion.
 
@@ -5116,7 +4993,6 @@ Hébergement et restauration : 67 M€ en AE et en CP
 Ce poste de dépenses comprend notamment l’alimentation, l’habillement et le couchage, les produits d’hygiène et de propreté ainsi que la blanchisserie. Les dépenses d’alimentation constituent la part prépondérante de la dotation puisqu’elles représentent 58,5 M€ en AE et en CP.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 135 -->
 
 En outre, est incluse dans ce poste de dépenses une enveloppe de 1,1 M€ en AE et en CP destinée à financer la compensation vers le compte de commerce 912 « Cantine et travail des détenus dans le cadre pénitentiaire  » de la prestation de télévision pour les indigents arrivants et mineurs.
 
@@ -5157,7 +5033,6 @@ Formation professionnelle des personnes détenues :16,5 M€ en AE et en CP
 En application de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale, une partie de la dépense consacrée à la formation professionnelle a fait l’objet d’un transfert aux régions, à l’occasion de la reprise de cette compétence par ces dernières. L’accueil et l’accompagnement des détenus ainsi que l’acquisition de plateaux techniques de formation demeurent à la charge du programme 107.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Enseignement  : 1,2 M€ en AE et en CP
 
@@ -5188,7 +5063,6 @@ Subventions aux associations – Politiques d’insertion en faveur des personne
 Ce poste de dépenses finance les activités culturelles et sportives des personnes détenues, dans les établissements en gestion publique et en gestion déléguée. Il est en progression de 2 % par rapport à 2020. Le développement et la diversification du réseau partenarial de l’administration pénitentiaire, tant au niveau national que local, demeure un outil privilégié des services d’insertion et de probation. Le partenariat avec les services de l’État et les collectivités territoriales doit être particulièrement soutenu, tout comme le travail avec les partenaires privés, qu’ils soient de type associatif ou non. Ces subventions permettent de nouer des partenariats avec de nombreuses associations, favorisant par exemple le maintien des liens familiaux, le développement des activités sportives et les actions à but culturel.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 137 -->
 
 ### ACTION 6,3 %
 
@@ -5241,7 +5115,6 @@ Les crédits dévolus à l’administration centrale permettent de financer, out
 9,5 M€ en AE et CP sont affectés aux dépenses courantes de l’administration centrale.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Dans le cadre de la transformation numérique du ministère, portée par un schéma directeur défini pour les années 2018 à 2022, d’importants projets informatiques (numérique en détention, plateformes de l’agence du travail d’intérêt général et de l'insertion professionnelle, surveillance électronique, bracelet anti-rapprochement, évolution des applications existantes…) seront poursuivis en vue de rendre plus accessibles les services de l’administration pénitentiaire, développer de nouvelles prestations, faciliter la gestion de la détention et moderniser les outils existants. Ainsi, 3,9 M€ en AE et 4,2 M€ en CP sont inscrits en  2021 au titre du développement des systèmes d’information ou des applicatifs informatiques propres à l’administration pénitentiaire.
 
@@ -5276,7 +5149,6 @@ L’ENAP assure la formation initiale de l’ensemble des personnels pénitentia
 L’établissement, opérateur de l’État, reçoit une subvention pour charges de service public afin de couvrir ses dépenses de fonctionnement et de personnel, qui s’élèvent à 33,2 M€ en 2021. Cette dotation prend en compte un transfert d’emplois prévu pour la création d'un département de formation pour le renseignement : 3 ETPT (2 officiers et un adjoint administratif) sont transférés du programme 107 vers le plafond d'emplois de l'école.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 139 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5308,7 +5180,6 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p140-t140 pages=140 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -5328,7 +5199,6 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Administration pénitentiaire Programme n° 107 141 -->
 
 ## OPÉRATEURS
 
@@ -5369,7 +5239,6 @@ Afin d’accueillir dans de bonnes conditions les différentes promotions d’é
 La subvention pour charges de service public couvre les dépenses de fonctionnement et de personnel. La dotation prévue à ce titre pour 2020 est de 33,2 M€ en AE et en CP. Le plafond d’emplois de l’école est de 264 ETPT.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p142-t150 pages=142 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -5415,7 +5284,6 @@ Le plafond d’emplois de l’école fixé à 267 ETPT, prend en compte le trans
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5452,7 +5320,6 @@ La stratégie nationale s’articule autour de trois axes concourant à la missi
 La réforme de l’ordonnance de 1945 va permettre de se doter d’un cadre d’intervention rénové.  Le code de justice pénal des mineurs (CJPM) réorganise les étapes d’intervention des juges des enfants pour plus d’efficacité : elle permettra une prise de décision plus rapide et compréhensible pour le mineur, sa famille et la victime, tout en améliorant l’intervention éducative. Ainsi, un jugement sera rendu en moins de 3 mois sur la culpabilité et l’indemnisation des victimes, contre 18 mois en moyenne actuellement. Il sera suivi d’une phase de mise à l’épreuve éducative de 6 à 9 mois, à l’issue de laquelle interviendra le jugement sur la sanction. Les efforts ou les échecs du mineur pourront ainsi être pris en compte par ce second jugement qui ouvrira sur une possibilité d’intervention éducative au long cours.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Protection judiciaire de la jeunesse Programme n° 182 145 -->
 
 Cette réorganisation traduit la mise en œuvre des exigences du Conseil constitutionnel en matière d’impartialité du juge des enfants tout en permettant la nécessaire continuité de l’intervention de celui-ci. Dans le projet en effet, le même juge des enfants, n’intervenant plus en phase d’instruction, se prononce sur la culpabilité et sur la peine et suit ainsi l’intégralité de la procédure, jusqu’à l’exécution de la sanction.
 
@@ -5485,7 +5352,6 @@ La loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme po
 Afin de développer les alternatives à l’incarcération, de répondre aux attentes des magistrats, de proposer davantage de places en CEF et de préparer la mise en œuvre du code de la justice pénale des mineurs, la DPJJ a lancé la construction de 20 nouveaux centres éducatifs fermés sur le quinquennat (5 pour le secteur public et 15 pour le secteur associatif habilité). La loi de programmation pour la justice donne à la DPJJ le budget nécessaire pour lancer ce programme, qui s’adosse à une rénovation des conditions de prise en charge : le programme cadre immobilier a été adapté pour favoriser l’association des familles à l’action éducative en CEF, les appels à projet exigent que les nouveaux CEF se situent à proximité des bassins d’insertion et des axes de transport.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### AXE 2 : Des méthodes éducatives portées par l'institution, adaptées aux besoins des jeunes et aux enjeux de la société
 
@@ -5523,7 +5389,6 @@ Enfin, la direction, consciente de la nécessité de valoriser pleinement l’ac
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 147 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5544,7 +5409,6 @@ L'indicateur, à travers l’évolution du taux d’inscription dans un disposit
 La loi n° 2019-222 de programmation 2018-2022 et de réforme pour la justice, votée le 23 mars 2019, prévoit un aménagement de la fin de placement en CEF qui constitue un moment délicat. En effet, la sortie du CEF peut être déstabilisante et nécessite la préparation de la sortie, le cadre très contenant et contraignant du placement laissant place à un cadre plus souple.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 C’est pourquoi une disposition visant la possibilité d’organiser des accueils temporaires dans d’autres lieux (établissements éducatifs plus ouverts, familles d’accueil, foyers de jeunes travailleurs ou encore hébergement autonome en appartement) a été intégrée au projet de loi de programmation pour la justice. Cette disposition permet d’organiser un accompagnement renforcé pour les mineurs sortant de CEF. Elle participe in fine à l’amélioration de la qualité de la prise en charge éducative.
 
@@ -5582,7 +5446,6 @@ Source des données  : Infocentre PJJ alimenté avec les données des logiciels
 Cet indicateur mesure la réactivité dans la mise en œuvre des décisions judiciaires tant pour le secteur public que pour le secteur associatif.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 149 -->
 
 L'intégration dans le logiciel PARCOURS des mesures confiées au SAH donnera une vision globale de l'activité en temps réel, facilitant ainsi sa régulation.
 
@@ -5613,7 +5476,6 @@ TIG : travaux d’intérêt général
 Source des données  : GAME 2010.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5636,7 +5498,6 @@ Enfin, conservant sa compétence pour préparer les jeunes les plus éloignés d
 Les relations régulières s’organisent actuellement autour d’une réflexion sur le public multi exclu.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 151 -->
 
 Concernant la formation et l’insertion professionnelle des jeunes pris en charge, les interlocuteurs privilégiés sont notamment les conseils régionaux dans le cadre de la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. La DPJJ s’investit en explicitant notamment aux conseils régionaux le rôle préparatoire, de « sas », proposé par les UEAJ et les relais tissés avec les dispositifs d’insertion et de formation professionnelle.
 
@@ -5672,7 +5533,6 @@ CEF : centre éducatif fermé
 UEHC : unité éducative d’hébergement collectif
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Sources des données : Infocentre PJJ alimenté avec les données des logiciels métier GAME 2010 pour le secteur public et IMAGES 7 pour le secteur associatif habilité.
 
@@ -5701,7 +5561,6 @@ La note DPJJ du 22 mai 2020 concernant les dispositions transitoires relatives a
 Les UEHC peuvent désormais, à titre expérimental, proposer des modalités d’accueils différenciés (dans la limite de 4 places maximum sur 12) avec du placement éducatif avec présence à domicile (PEPAD), des places en logement autonome, en FJT, en résidences sociales ou bien encore en famille d’accueil. Ces modalités d’accueils doivent permettre d’allonger la durée des placements, en assurant la prévention et la gestion des incidents, en permettant au placement d’évoluer pour s’adapter aux changements dans la situation du jeune, et en garantissant une meilleure préparation de la fin du placement.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 153 -->
 
 Les "états généraux du placement" lancés au début de l’année 2020 s'inscrivent dans la poursuite de ces orientations. Cette démarche résolument transversale impliquant les niveaux de pilotage et opérationnels a pour objectif de remédier aux difficultés actuelles en associant l’ensemble des acteurs (secteur public, secteur associatif habilité, magistrats et partenaires) aux évolutions qualitatives attendues. À partir d’un diagnostic partagé, la réflexion sur le placement judiciaire sera conduite dans le cadre posé par la loi de programmation pour la justice et la réforme de l’ordonnance de 1945. Piloté par le DIR Sud-Est, elle associe largement les professionnels de terrain, et aborde de manière transversale tous les aspects de cette problématique : recrutement et formation, méthodes éducatives et diversification des modes d’accueil, organisation du temps de travail, management et pilotage, politique de contrôle, aspects immobiliers, critères d’allocation des moyens. Une évaluation de la crise sanitaire viendra compléter la réflexion.
 
@@ -5737,7 +5596,6 @@ Mode de calcul : croisement des journées réalisées avec les journées théor
 Sources des données : Infocentre PJJ alimenté avec les données des logiciels métier GAME 2010 pour le secteur public et IMAGES 7 pour le secteur associatif habilité et remontées des directions interrégionales de la protection judiciaire de la jeunesse.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5752,7 +5610,6 @@ Le contexte sanitaire 2020 avec le retour à domicile des mineurs pendant plusie
 Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer la gouvernance de ses établissements, à assurer la cohérence des parcours en amont et en aval du placement et à étendre les bonnes pratiques de prise en charge développées par ses professionnels.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 155 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5781,7 +5638,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5808,7 +5664,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 157 -->
 
 <!-- tableau id=p157-t226 pages=157 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5830,7 +5685,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5873,7 +5727,6 @@ COÛTS DU PLACEMENT ÉDUCATIF PAR TYPE DE STRUCTURE DU SECTEUR PUBLIC
 Le coût moyen présenté ici n’intègre pas les dépenses lourdes d’investissement immobilier qui ne concernent chaque année que quelques établissements. Le périmètre des dépenses retenues pour établir ce coût moyen correspond dans la nomenclature comptable du secteur associatif habilité aux dépenses de groupe 1 (achats et charges constantes) et de groupe 2 (dépenses de personnels).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 159 -->
 
 Les centres éducatifs fermés, les centres éducatifs renforcés et les établissements d’hébergement collectifs comptent 90 structures au sein du secteur public. Le coût budgétaire comprend la masse salariale (titre 2) à hauteur de 84  % en moyenne et les dépenses du hors titre 2 à hauteur de 16 % en moyenne. Sur le hors titre 2 les dépenses éducatives représentent la part la plus importante dont en moyenne 36 % au titre des dépenses alimentaires.
 
@@ -5919,7 +5772,6 @@ La DPJJ dispose de 17 CEF relevant du secteur public. Pour chacun d'entre eux, 2
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 CENTRES ÉDUCATIFS RENFORCÉS
 
@@ -5961,7 +5813,6 @@ La DPJJ dispose de 4 CER relevant du secteur public. Pour chacun d'entre eux, 11
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 161 -->
 
 UNITÉS ÉDUCATIVES D’HÉBERGEMENT COLLECTIF
 
@@ -6003,7 +5854,6 @@ La DPJJ dispose de 69 UEHC relevant du secteur public. Pour chacun d'entre eux, 
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 PRIX D’UNE PLACE PAR JOUR ET PAR TYPE DE STRUCTURE DU SECTEUR PUBLIC
 
@@ -6037,7 +5887,6 @@ La méthode de calcul consiste à obtenir le prix d’une place par jour en divi
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 163 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -6090,7 +5939,6 @@ Le schéma d’emploi du programme 182 s’établit à +40 ETP. Ces créations d
 - et -83 emplois au titre des redéploiements permis par la restructuration des dispositifs de prise en charge.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 HYPOTHESE DE SORTIES
 
@@ -6139,7 +5987,6 @@ Les effectifs régionaux comprennent les services éducatifs des 9 directions in
 Nombre d'apprentis pour l'année scolaire 2020-2021 :  70
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 165 -->
 
 <!-- tableau id=p165-t184 pages=165 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -6183,7 +6030,6 @@ Nombre d'apprentis pour l'année scolaire 2020-2021 :  70
 Il est prévu de verser au titre des allocations d’aide au retour à l’emploi (ARE) un montant de 4,6  M€ au bénéfice de 427 bénéficiaires.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p166-t141 pages=166 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -6241,7 +6087,6 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de pe
 - l’indemnité de fin de contrat prévue par l’article 23 de la loi n°2019-828 du 6 août 2019 de transformation de la fonction publique et applicable aux contrats d’une durée inférieure ou égale à un an et conclus à partir du 1er janvier 2021 (2,8 M€).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 167 -->
 
 Le taux de GVT positif est estimé à 2,1 %, ce qui représente une augmentation de la masse salariale de 4,7 M€ hors CAS pensions soit 1,17 % de cette dernière.
 
@@ -6275,7 +6120,6 @@ Les mesures catégorielles 2021 comprennent la poursuite de la mise en œuvre du
 Ces revalorisations indemnitaires prévoient enfin notamment l'augmentation de certaines primes et indemnités liées à la prise en charge spécifique des mineurs placés dans les établissements de la PJJ (indemnité de travail de dimanche et de jours fériés, prime d’encadrement éducatif de nuit et indemnité exceptionnelle d’encadrement éducatif hors des structures PJJ).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -6321,7 +6165,6 @@ La DPJJ consacre une part importante de sa ressource à la mise aux normes, auss
 La mission de la DPJJ nécessite des moyens immobiliers de natures très variées : immeubles de bureau pour les directions déconcentrées ; bureaux et salles utilisés pour recevoir, aider et orienter les mineurs et leurs familles dans les services de milieu ouvert (accueil, attente, entretien) ; ateliers et salles de classe pour les activités de jour et d’insertion ; locaux à sommeil, salles d’activité et de restauration pour les établissements de placement ; salles de cours pour l’École nationale de protection judiciaire de la jeunesse. Hormis pour les directions déconcentrées (Action 3), il s’agit d’établissement recevant du public (ERP) pour lesquels il est peu pertinent d’appliquer les ratios théoriques fixés par la direction de l’immobilier de l’État. Ainsi, le ratio théorique SUN/SUB peut-il difficilement s’appliquer à un établissement de placement dans lequel l’essentiel des surfaces ne sert pas à des bureaux d’agents de l’État mais à accueillir les mineurs placés (chambres, salles à manger, salles d’activités, sanitaires…) ou des personnes extérieures comme les familles. Les unités éducatives comprenant des surfaces dédiées aux mineurs pris en charge ou aux stagiaires, telles que les chambres, ateliers ou salles de cours, n’ont pas vocation à respecter les 20 m ² par poste de travail.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 169 -->
 
 La DPJJ s’inscrit également dans une démarche d’amélioration constante de la connaissance de l’état de son parc immobilier. C’est pourquoi, sur proposition du service de l’immobilier ministériel du Secrétariat général du ministère de la Justice, l’application PATRIMMO, outil d'aide à la gestion du patrimoine immobilier, a commencé à être déployée en 2019.
 
@@ -6332,7 +6175,6 @@ Dans le cadre de son agenda d’accessibilité programmé (Ad’AP), la DPJJ pou
 Enfin, les conditions de santé et de sécurité au travail (SST) restent une préoccupation majeure et leur amélioration continue doit être un objectif permanent. Les directions interrégionales assurent une surveillance constante de l’état bâtimentaire de leurs locaux, notamment ceux accueillants du public (ERP), veillent à la mise à jour des contrôles obligatoires (amiante, radon) et à effectuer les travaux qui s’imposent.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6364,7 +6206,6 @@ Enfin, les conditions de santé et de sécurité au travail (SST) restent une pr
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 171 -->
 
 L’évaluation des engagements non couverts par des paiements au 31 décembre 2020 s’élève à 125,2 M€ répartis comme suit :
 
@@ -6425,7 +6266,6 @@ Pour l’année 2023, il restera à couvrir 13,2 M€ d’AE par des CP comme s
 Au-delà de 2023, il restera 22,9 M€ de restes à payer en matière immobilière pour couvrir des engagements au titre des baux pluriannuels (dépenses de l’occupant).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6459,7 +6299,6 @@ La MJIE est mise en œuvre par les services du secteur public comme ceux du sect
 La mise en œuvre interdisciplinaire de l’investigation est assurée par des éducateurs, des assistants de service social et des psychologues. Le respect du principe du débat contradictoire s’impose dans l’exercice de la mesure d’investigation.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 173 -->
 
 <!-- tableau id=p173-t150 pages=173 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6513,7 +6352,6 @@ La justification au premier euro est présentée en cinq blocs de dépenses corr
 S’agissant du secteur public, les dépenses hors titre 2 de l’action 1 concernent pour 43 % les structures d’hébergement et pour 48 % le milieu ouvert, les 9 % restant correspondent aux actions éducatives et de prises en charge expérimentales conduites par l'administration centrale et les directions interrégionales en partenariat avec les associations.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Par type de structure, les coûts hors titre 2, tous titres confondus, du secteur public de cette action se répartissent comme suit :
 
@@ -6536,7 +6374,6 @@ Le reste des crédits couvre :
 Les autorisations d’engagement tiennent compte des marchés pluriannuels passés les années précédentes et ceux devant être passés en 2021.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 175 -->
 
 ### CRÉDITS IMMOBILIERS - DÉPENSES DU PROPRIETAIRE : 19,6 M€ EN AE ET 21,9 M€ EN CP
 
@@ -6565,7 +6402,6 @@ Il s’agit de dépenses de fonctionnement (titre 3) estimées à 29,6 M€ en 
 - les autres dépenses directes pour les jeunes relevant du titre 3 : 4,5 M€ en AE et CP incluant les actions de promotion de la citoyenneté et de la laïcité ainsi que les actions culturelles et sportives dans le cadre de la prévention contre le risque de radicalisation ;
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - les déplacements autres que ceux liés à la formation, qui comprennent à la fois les déplacements des éducateurs et des jeunes pris en charge par la DPJJ : 3,8 M€ en AE et CP ;
 
@@ -6600,7 +6436,6 @@ Le coût de ces prestations recouvre pour chaque établissement et service l’e
 En matière de prise en charge en milieu ouvert (mesure d’activité de jour, réparation pénale…) ou d’investigation éducative, cette charge financière est sensible à la variation de l’activité. C’est également le cas des placements dans les établissements habilités conjointement avec les conseils départementaux : il s’agit de places mobilisables en fonction des ordonnances de placement des magistrats, donnant lieu à facturation.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 177 -->
 
 En revanche, les structures d’hébergement habilitées et financées exclusivement par l’État présentent une part importante de coûts fixes (masse salariale, dépenses de fonctionnement…), peu sensibles aux variations d’activité. Les rapporter aux journées effectivement réalisées, selon le principe de l’indicateur précédemment utilisé, ne permet dès lors pas d’analyser l’évolution réelle des coûts. Il s’agit en effet d’un prix de revient, qui peut doubler si l’activité est divisée par deux. Par conséquent, il a été choisi de faire évoluer l’indicateur afin de rendre plus lisibles les évolutions structurelles des dépenses d’hébergement. L’unité devient la place de prise en charge, par jour, qu’elle soit ou non occupée.
 
@@ -6611,7 +6446,6 @@ Les dépenses rattachées à l’exercice sont donc présentées ci-après selon
 - un prix de revient, correspondant à la charge financière par journée en hébergement « conjoint », par mesure effectivement réalisée pour les réparations pénales et par jeune effectivement suivi pour les services d’investigation.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le volume programmé correspond au financement des établissements et services suivants en 2021 :
 
@@ -6636,7 +6470,6 @@ L’application du calendrier programmant le lancement de la construction de 5 C
 - coût annuel de fonctionnement de 2,1 M€/an/établissement (coûts actualisés à partir de la deuxième année de fonctionnement).
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 179 -->
 
 La mise en œuvre des mesures judiciaires d’investigation éducative (MJIE) fait l’objet de mesures nouvelles. La dynamique de complémentarité accrue entre le secteur public et le SAH en matière de MJIE implique une augmentation de capacité des services d’investigation éducative (SIE) associatifs. Ces augmentations se traduisent par des extensions de SIE existants, mais aussi par des créations. Pour rappel, l’expérimentation mesure éducative d'accueil de jour (MEAJ) n’a pas vocation à donner lieu au versement de moyens nouveaux.
 
@@ -6663,7 +6496,6 @@ En fonction des types de prise en charge et de la nature des établissements, la
 - les dépenses afférentes à la structure (groupe 3).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Répartition indicative des dépenses autorisées au sein des budgets 2018
 
@@ -6699,7 +6531,6 @@ Les directions territoriales pilotent la mise en œuvre des orientations, assure
 Les services déconcentrés jouent un rôle important dans le domaine des politiques publiques : cela concerne les dispositifs départementaux (Cellule justice ville, Conseil départemental de prévention de la délinquance, Comité départemental de sécurité, opération ville-vie-vacances, Plan départemental de prévention de la délinquance) et les dispositifs locaux (Conseil local de sécurité et prévention de la délinquance, Contrat local de sécurité, Cellule de veille éducative, Comité d’éducation à la santé et à la citoyenneté, Contrat urbain de cohésion sociale, Programme de réussite éducative, etc.). Les services déconcentrés s’inscrivent dans les politiques publiques utiles aux prises en charge conformément à la note du 24 novembre 2017 (Santé, insertion scolaire et professionnelle, prévention de la radicalisation, logement).
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 181 -->
 
 <!-- tableau id=p181-t150 pages=181 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6755,7 +6586,6 @@ Ces montants tiennent compte des marchés pluriannuels passés les années préc
 Ces crédits regroupent les autres dépenses des directions interrégionales, des directions territoriales et de l’administration centrale.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Il s’agit des dépenses de fonctionnement estimées à 12,8 M€ en AE et en CP destinées à couvrir les principales dépenses liées aux :
 
@@ -6797,7 +6627,6 @@ L’ENPJJ propose aux professionnels de la PJJ :
 - une formation d’adaptation à l’emploi pour les catégories A (directeurs territoriaux et leurs adjoints, attachés, psychologues, responsables d'unités éducatives, cadres intégrés aux lignes fonctionnelles de la PJJ et attendus sur des fonctions d'expertise et de conseil...), pour les catégories B (secrétaires administratifs, assistants de service social et infirmiers), et pour les catégories C (adjoints administratifs et adjoints techniques) ;
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 183 -->
 
 - une formation continue ouverte à l’ensemble des personnels, titulaires et non titulaires.
 
@@ -6844,7 +6673,6 @@ L'ENPJJ assure enfin une politique éditoriale avec plusieurs revues spécialis�
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p184-t147 pages=184 -->
 - **Titre** : Les crédits hors titre 2 de l'action 4 sont détaillés dans le tableau ci-dessous par titre et par brique de budgétisation :
@@ -6901,7 +6729,6 @@ Ces crédits de titre 5 permettront de financer des travaux concernant le bâtim
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Accès au droit et à la justice Programme n° 101 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6922,7 +6749,6 @@ Les crédits budgétaires consacrés à l'aide juridictionnelle dans le projet d
 L'année 2021 sera la première année pleine pendant laquelle seront mises en œuvre les différentes composantes de la réforme de l’aide juridictionnelle introduite par l'article 243 de la loi de finances pour 2020 : adoption du revenu fiscal de référence comme critère principal d’éligibilité à l’aide juridictionnelle, introduction d’une possibilité de demander en ligne l’aide juridictionnelle (avec un indicateur de performance associé), réorganisation à venir des bureaux d’aide juridictionnelle (avec deux indicateurs de performance associés). En effet, en raison de la crise sanitaire, le décret d’application de cette réforme – dont la rédaction a mobilisé en 2020 plusieurs groupes de travail réunissant magistrats et avocats – entrera en vigueur le 1er janvier 2021.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Accès au droit et à la justice Programme n° 101 187 -->
 
 La simplification des modalités de contractualisation entre les barreaux et les juridictions, annoncée en 2019, s’est traduite en 2020 par la création d’une nouvelle « convention locale relative à l’aide juridique », fruit d’un travail de concertation approfondi entre les juridictions et les barreaux. La mise à disposition d’un modèle de convention simplifié, qui rend de plus en plus lisibles les critères de qualité pris en compte dans la fixation de la dotation complémentaire, a porté ses fruits : le nombre de barreaux signataires s’élève à 105 (sur 164 barreaux), alors que les dispositifs précédents ne concernaient qu’une soixantaine de barreaux. De nouveaux barreaux pourraient s'adjoindre en 2021.
 
@@ -6935,7 +6761,6 @@ L'aide aux victimes d'infractions pénales est une composante majeure de l'actio
 L'aide aux victimes d’infractions pénales bénéficie en 2021 d’un budget de 32,1 millions d'euros, en hausse de 3,3 millions d’euros (+ 11,4 %) en un an.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Accès au droit et à la justice Programme n° 101 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Grâce à cette ressource budgétaire, le réseau associatif demeurera capable de se mobiliser en urgence et de prendre en charge des victimes ou leurs proches, notamment en cas d’événement de grande ampleur, ce qui implique une grande disponibilité des associations et le développement en leur sein de compétences spécialisées pour les victimes particulièrement vulnérables ou les plus durement touchées.
 
@@ -6966,7 +6791,6 @@ En 2021, les crédits atteignent 9,7 millions d’euros, soit une progression de
 ### INDICATEUR 3.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 189 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7012,7 +6836,6 @@ Moyenne des délais de traitement constatés sur l’ensemble des demandes d’a
 Rapport du nombre de demandes d’aide juridictionnelle dont le traitement est inférieur à 45 jours sur le nombre total de demandes.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7057,7 +6880,6 @@ Ministère de la justice, secrétariat général, sous-direction de la statistiq
 Ministère de la justice, secrétariat général, service de l'accès au droit et à la justice et de l'aide aux victimes pour la localisation des LAD
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 191 -->
 
 Mode de calcul :
 
@@ -7106,7 +6928,6 @@ Rapport de la masse salariale annuelle des BAJ au nombre annuel de décisions re
 Le coût moyen d’une décision de traitement en 2019, encore inférieur à celui de 2018, s’explique par une raison conjoncturelle. Le nombre d’admissions à l’aide juridictionnelle a connu une hausse significative en 2019, de l’ordre de 4 %, en raison d’un effet de rattrapage en matière de divorce. Cela se traduit mécaniquement par un coût de traitement moyen inférieur. S’agissant de l’année 2020, en raison de la période du confinement pendant laquelle le nombre de décisions rendues s’est très fortement réduit, ce coût devrait augmenter de manière automatique.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.2 – Taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle
 
@@ -7153,7 +6974,6 @@ Le taux de mise en recouvrement des frais avancés par l’État observé en 201
 Pour mettre en œuvre la politique publique d’aide aux victimes, le ministère de la justice a implanté des bureaux d’aide aux victimes (BAV), dans les tribunaux judiciaires. Leur existence a été officialisée par la loi n° 2012-409 du 27 mars 2012 et son décret d’application n° 2012-681 du 7 mai 2012. La circulaire du 28 janvier 2020 de la garde des Sceaux présentant les dispositions de la loi n° 2019-1480 du 28 décembre 2019 visant à agir contre les violences au sein de la famille incite à la mise en œuvre de « filières d’urgence » au sein des juridictions ; elle recommande de donner une dimension plus proactive aux BAV afin qu’ils se rendent à la rencontre des victimes pour favoriser leur dépôt de plainte, et leur protection immédiate. Ces structures ont pour mission d’offrir aux victimes un accueil personnalisé, de leur apporter des informations non seulement sur le fonctionnement judiciaire en général mais également sur l’état d’avancement des procédures les concernant et sur les modalités pratiques de recouvrement des dommages et intérêts après jugement, de les accompagner lors des audiences, de les orienter vers d’autres structures et de les aider lors de la saisine des services d’aide au recouvrement des sommes qui leur sont dues ou des commissions d’indemnisation des victimes d’infractions. Elles constituent ainsi le point de contact au sein de la juridiction où la victime peut être renseignée et accompagnée depuis le dépôt de la plainte jusqu’à l’exécution des décisions de justice. Le rôle des BAV est étendu aux victimes en cause d’appel ou parties à un procès d’assises, afin d’éviter toute rupture de la prise en charge ; des permanences spécifiques sont parfois organisées pour les victimes mineures, et les victimes de violences conjugales.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 193 -->
 
 Interviennent dans les BAV une ou plusieurs associations d’aide aux victimes agréées par le ministère de la justice et subventionnées par les cours d’appel. Au cours de l’année 2019, les 166 BAV ont accueilli un peu plus de 120  000 victimes d’infractions pénales (soit une augmentation de 11 % par rapport à 2018).
 
@@ -7191,14 +7011,12 @@ La prévision pour 2021 est établie au regard de l’augmentation régulière d
 Concernant le premier sous-indicateur, la cible pour l’année 2020 figurant dans le PAP 2020 (> 58  %) a été dépassée en 2019. La prévision actualisée pour 2020 et la prévision pour 2021 traduisent une poursuite de la progression du taux en raison de l'augmentation progressive du nombre de victimes accueillies dans les BAV, que laisse espérer une meilleure orientation en amont par le réseau associatif, et la proactivité de ces structures en faveur d’une protection accrue des victimes. Les BAV devraient également pouvoir bénéficier des effets des actions de communication menées au plan national et territorial à l’occasion de la journée européenne de l’aide aux victimes du 21 février 2020, et de la modernisation des supports d'information. De plus, la publication du taux de fréquentation des BAV, dans le cadre du programme transparence suivi par la direction interministérielle de la transformation publique (DITP), devrait permettre une meilleure visibilité de ce sous-indicateur.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Concernant le second sous-indicateur, la valeur observée en 2019 est meilleure que la prévision actualisée pour 2019 figurant dans le PAP pour 2020, grâce à la mise en œuvre des changements organisationnels évoqués supra et à la meilleure implication des BAV dans certains dispositifs déployés en juridiction tels que les filières d’urgence en faveur des victimes de violences conjugales.
 
 Toutefois, comme, d'une part, l'amélioration de la fréquentation requiert des actions volontaristes et régulières en matière de conduite du changement et que, d'autre part, la mise en œuvre des transformations organisationnelles, soumise à des aléas comme la crise sanitaire en 2020, pourrait demander davantage de temps que prévu, la prévision actualisée pour 2020, la prévision pour 2021 et la cible correspondent à une progression modérée.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 195 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7231,7 +7049,6 @@ Toutefois, comme, d'une part, l'amélioration de la fréquentation requiert des 
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7274,7 +7091,6 @@ Toutefois, comme, d'une part, l'amélioration de la fréquentation requiert des 
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 197 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7304,7 +7120,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p198-t150 pages=198 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -7327,7 +7142,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 199 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7369,7 +7183,6 @@ Le programme 101 ne comporte pas de crédits pour les dépenses de personnel (ti
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7406,7 +7219,6 @@ Le programme 101 ne comporte pas de crédits pour les dépenses de personnel (ti
 Les CP 2021 et 2022 sur engagements antérieurs à 2021 concernent le numéro d'appel téléphonique « 116 006 » ouvert aux victimes et le dispositif de télé-assistance grave danger (TGD).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 201 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7432,7 +7244,6 @@ Les sommes revenant aux auxiliaires de justice sont réglées sur production d�
 Le montant de la contribution de l’État à la rétribution des auxiliaires de justice est fixé par le décret n° 91-1266 du 19 décembre 1991. Pour les avocats des justiciables, la contribution de l’État résulte du produit d’une unité de valeur par un coefficient qui diffère selon la nature de la procédure. En cas d’aide partielle, la rétribution de l’avocat versée par l’État décroît avec les ressources du bénéficiaire de l’aide ; elle est complétée par des honoraires librement négociés entre l’avocat et le bénéficiaire de l’aide partielle. Pour les aides à l’intervention de l’avocat dans les autres cas prévus par la loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique, la rétribution est fixée forfaitairement par le décret précité. Les sommes revenant aux experts et aux médiateurs sont fixées par ordonnance du magistrat taxateur (sous réserve d'un plafond dans le cas des médiateurs) au vu de la justification de l'exécution de leur mission. Les autres auxiliaires sont rétribués au forfait.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La loi du 10 juillet 1991 a dévolu aux barreaux la gestion des fonds versés par l’État pour rétribuer les avocats effectuant des missions d’aide juridictionnelle ou des missions relatives aux autres types d’intervention. L’État attribue à chaque barreau une dotation annuelle correspondant à la participation de ses membres. Cette dotation est versée à la caisse des règlements pécuniaires des avocats (CARPA) qui est placée près du barreau et qui assure le règlement des rétributions dues aux avocats prêtant leur concours aux bénéficiaires de l’aide juridictionnelle. Le versement, jusque-là effectué directement par l'État, le sera via l'union nationale des CARPA (UNCA) à partir de 2021.
 
@@ -7489,7 +7300,6 @@ Les dépenses d'intervention portent sur : 1 – les rétributions des avocats v
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 203 -->
 
 L’accroissement des admissions observé en 2016 s’explique par les relèvements annuels du seuil d’admission à l’aide juridictionnelle. La hausse constatée en 2019 est liée à un effet de rattrapage issu de la réforme du divorce et à une hausse des demandes en matière de droit des étrangers.
 
@@ -7538,7 +7348,6 @@ Jusqu'en 2019, la contractualisation a reposé sur deux dispositifs :
 Les discussions menées depuis 2018 entre le ministère de la justice, les représentants de la profession d’avocat et les représentants des chefs de cour et de juridiction ont ouvert la voie à la fusion, à partir du 1 er janvier 2020, des deux dispositifs existants en un instrument unique reposant sur des critères de qualité plus pertinents et homogènes. Ce nouvel instrument a déjà permis d’étendre la couverture territoriale de la contractualisation. Un peu plus de 60 barreaux disposaient en 2019 d’un protocole et/ ou d’une convention. En 2020, 105 barreaux sont signataires de la nouvelle convention locale relative à l’aide juridique.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 4 – SUBVENTION VERSÉE À l'UNCA POUR L'AMÉLIORATION DES OUTILS DE GESTION DE L'AIDE JURIDICTIONNELLE (0,9 M€)
 
@@ -7566,7 +7375,6 @@ Dans un contexte où les demandes d’accès au droit se développent et concern
 Les CDAD ont pour objectif de développer, au plus près de l’usager, l’accès à l’information juridique dans tous types de lieux d’accès au droit. Tous les publics sont concernés, en particulier les personnes les plus vulnérables souvent confrontées à un cumul de difficultés juridiques et sociales nécessitant de maîtriser différents domaines du droit. Les crédits qui sont consacrés aux CDAD en 2021, supérieurs de 840 000 € à ceux de 2020 (soit une progression de 10,0 %), permettent de développer le réseau des points d'accès au droit en réduisant les insuffisances du maillage territorial, de continuer à dispenser, au sein de juridictions, des consultations et des informations juridiques préalables ou alternatives à la saisine du juge et d’accompagner la transformation numérique du service public de la justice par le soutien aux publics les plus en difficulté. En particulier, les CDAD harmoniseront les permanences qu'ils financent avec le dispositif des France services, dont la création a été annoncée par le président de la République le 25 avril 2019, et, le cas échéant, ils créeront de nouvelles permanences au sein de France Services.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 205 -->
 
 Les MJD assurent une présence judiciaire de proximité et concourent à la prévention de la délinquance, à l’aide aux victimes et à l'accès au droit. Les mesures alternatives aux poursuites et les actions tendant à la résolution amiable des conflits peuvent y prendre place.
 
@@ -7607,7 +7415,6 @@ Cette dotation servira à maintenir, voire à améliorer, la qualité du service
 - le développement des consultations juridiques et des informations juridiques, préalables ou alternatives à la saisine du juge, délivrées au sein de 111 juridictions à la fin de l’année 2019. Ces consultations données par des professionnels du droit et ces informations données par des associations spécialisées ont commencé à être mises en place en 2016 afin d’analyser le bien-fondé de la demande du citoyen, de faciliter, le cas échéant, l’instruction de la prise en charge par l'aide juridictionnelle et de proposer, si nécessaire, une orientation vers d’autres intervenants, par exemple un médiateur ou un conciliateur ;
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - le maintien et le développement des consultations juridiques dispensées par les professions juridiques et judiciaires pour des publics particuliers, dans divers lieux de proximité, dans des établissements pénitentiaires et dans les France Services ;
 
@@ -7641,7 +7448,6 @@ La politique d’aide aux victimes d'infractions pénales s’appuie sur :
 - des fédérations d’associations d’aide aux victimes ainsi que des associations nationales d’aide aux victimes et des associations de victimes.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 207 -->
 
 Les crédits alloués en 2021 (32,05 M€) progressent de 3,28 M€ (+ 11,4 %) par rapport à la LFI pour 2020. Ils permettront de pérenniser l’action des associations locales, d'augmenter le nombre de victimes accueillies, d'élargir leur accompagnement (d'une part, en développant les consultations réalisées par des juristes et des psychologues et, d'autre part, en mettant en place, le cas échéant, un suivi social et administratif effectué par des travailleurs sociaux), d'améliorer le service rendu aux victimes mineures et de poursuivre la création d’unités d’accueil enfants en danger (UAPED). Le renforcement du secteur associatif œuvrant à l'aide aux victimes, engagé en 2015, sera poursuivi en 2021. En effet, au-delà d’une information à caractère général sur leurs droits, il importe que les victimes les plus gravement traumatisées, et en premier lieu les victimes d'attentat, aient accès à une prise en charge pluridisciplinaire sur la durée.
 
@@ -7656,7 +7462,6 @@ Ainsi un des axes prioritaires consiste à repérer le plus tôt possible ces si
 De plus, l’article 41-3-1 du code de procédure pénale offre au procureur de la République la possibilité d’attribuer un téléphone portable d’alerte aux personnes victimes de violences en cas de grave danger (violences de la part du conjoint ou ex-conjoint, partenaire ou ex-partenaire lié par un pacte civil de solidarité, concubin ou ex-concubin, viol). Ce téléphone est accordé pour une période de six mois renouvelable. En cas de danger, grâce à ce téléphone, la victime peut alerter immédiatement, via une plate-forme de téléassistance, les forces de police et bénéficier d’interventions prioritaires. À la suite du Grenelle de la lutte contre les violences conjugales, la loi n° 2019-1480 du 28 décembre 2019 visant à agir contre les violences au sein de la famille en a élargi les conditions d’attribution, en autorisant les procureurs de la République à recourir davantage à ce dispositif, sans attendre le prononcé d’une interdiction d’entrer en contact, afin de faire face aux réalités de terrain et de protéger les victimes en situation de grave danger. En 2019, le téléassisteur a reçu 18 101 appels dont 727 ont nécessité une intervention des forces de police. Le nombre de TGD déployés n’a cessé d'augmenter : 892 le 26 juillet 2019,1 216 fin 2019, 1 511 le 5 juillet. En 2021, ce nombre se stabilisera en raison de l'entrée en service d'un équipement complémentaire, le bracelet anti-rapprochement (BAR). Outre le fait de recevoir un téléphone, les personnes bénéficiant du TGD sont régulièrement suivies par une association d'aide aux victimes. Il en sera de même pour les personnes dont le conjoint violent se verra imposer un BAR.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Pour optimiser la protection et l'accompagnement des victimes, la coordination entre les associations d'aide aux victimes et les structures prenant en charge les auteurs sera encouragée, notamment pour préparer une sortie de détention de l'auteur de violences. Enfin, les interventions des associations d'aide aux victimes au sein des établissements scolaires autour des valeurs de respect et de lutte contre les discriminations liées au sexe seront poursuivies, afin de contribuer à la prévention des violences.
 
@@ -7692,7 +7497,6 @@ Les dépenses de fonctionnement de l’action n°03 concernent :
 - les cérémonies au cours desquelles il est rendu hommage aux victimes d'acte de terrorisme ;
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 209 -->
 
 - diverses autres dépenses (loyer d’un local pour l’accueil de victimes, contribution du ministère de la justice au fonctionnement de la cellule interministérielle d'information du public et d’aide aux victimes, etc).
 
@@ -7745,7 +7549,6 @@ Il s'agira :
 - qui participent à des instances de concertation ou à des groupes de travail chargés de faire des propositions d’amélioration de l'aide aux victimes, dont l’aide aux victimes d’attentat ;
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - ou qui animent des réseaux locaux d’associations et contribuent ainsi à la diffusion des savoirs indispensables à la prise en charge des victimes d’acte de terrorisme ;
 
@@ -7787,7 +7590,6 @@ Les crédits couvriront la hausse tendancielle de la dépense ainsi que l'accroi
 Les articles 373-2-1 et 373-2-9 du code civil fondent le recours du juge aux espaces de rencontre. Aux termes du décret n° 2012-1153 du 15 octobre 2012 relatif aux espaces de rencontre destinés au maintien des liens entre un enfant et ses parents ou un tiers, « l'espace de rencontre est un lieu permettant à un enfant de rencontrer l'un de ses parents ou un tiers, ou de faire l'objet d'une remise à un parent ou à un tiers. Il contribue au maintien des relations entre un enfant et ses parents ou un tiers, notamment en assurant la sécurité physique et morale et la qualité d'accueil des enfants, des parents et des tiers. » Le décret n° 2012-1312 du 27 novembre 2012 précise de quelle manière le juge fixe l'exercice du droit de visite dans un espace de rencontre.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 211 -->
 
 La convention d’objectifs et de gestion liant l'État et la CNAF pour la période 2018-2022 a renouvelé la prestation de service de 30 %, mise en place par la précédente convention d’objectifs et de gestion. Le ministère de la justice soutient financièrement les espaces de rencontre qui, en 2018, ont accueilli environ 156 000 rencontres dans le cadre d’une mesure judiciaire. Le nombre de rencontres entre 2011 et 2018 a progressé de 5,4 % en moyenne.
 
@@ -7836,7 +7638,6 @@ Les dépenses ont une double finalité :
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7863,7 +7664,6 @@ Au titre de l’axe 1 relatif à l’adaptation du socle technique et des outils
 Concernant l’axe 2 (les évolutions applicatives), les grands projets sont consolidés, principalement : pour le programme PORTALIS la refonte des outils permettant d’instruire les dossiers du juge aux affaires familiales et l’initialisation du portail des auxiliaires de justice (Avocats), pour le programme « procédure pénale numérique » (PPN) la dématérialisation des procédures « petits x » (terme juridique désignant les procédures sans poursuites) et de la filière correctionnelle. Dans le domaine pénitentiaire, le projet expérimental de numérique en détention (NED) devrait être finalisé et un retour d'expérience organisé avant une éventuelle généralisation. La plateforme du travail d’intérêt général (TIG-360) devrait être achevée. Le module « palier 2 » pour les personnes morales de l’application du casier judiciaire (ASTREA) devrait être finalisé ainsi que  la dématérialisation de l’aide juridictionnelle (SIAJ). La brique d’archivage électronique (PROJAE-AXONE) sera mise en service.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice PRÉSENTATION STRATÉGIQUE Programme n° 310 215 -->
 
 Pour l’axe 3 (soutien aux utilisateurs), le programme de transformation de la chaîne du soutien s’inscrit pleinement dans le changement de paradigme initié par l’implémentation du PTN au sein du ministère. En 2021, la chaîne de soutien sera renforcée et un nouvel acte de la gouvernance des systèmes d'information sera défini et mis en œuvre pour renforcer la capacité d’arbitrage stratégique, notamment via la mise en place du pilotage par portefeuilles qui s’appuiera sur un outillage adéquat et la mise en place d’une organisation adaptée .
 
@@ -7894,7 +7694,6 @@ La médecine de prévention est également une priorité pour le ministère de l
 - un plan ministériel d’action santé mettant l’accent sur les actions de prévention est en cours de finalisation. Trois axes ont été retenus : la promotion de la santé individuelle, la prévention primaire et le développement de la qualité de vie au travail, le renforcement des services médicaux de prévention.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -7913,7 +7712,6 @@ La médecine de prévention est également une priorité pour le ministère de l
 ### INDICATEUR 1.6 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 217 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7963,7 +7761,6 @@ Calcul du taux d'écart budgétaire:
 Source des données  : APIJ et service immobilier ministériel du secrétariat général.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8010,7 +7807,6 @@ Les opérations de Bourgoin-Jallieu et Vienne ont quant à elles pris du retard 
 Cependant, la prévision de l’indicateur est en baisse du fait de l’intégration de nouvelles opérations passées en commande au conseil d’administration de l’APIJ ou confiées aux départements immobiliers des directions interrégionales du secrétariat général.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 219 -->
 
 - Opérations pénitentiaires :
 
@@ -8062,7 +7858,6 @@ Malgré la commande en conseil d’administration de nouvelles opérations (SAS 
 Enfin, des aléas sur les opérations de Baie-Mahault (concertation publique), Bordeaux-Gradignan (désamiantage et géotechnique) et Lille-Loos (exigences nouvelles liées à la proximité d’un site SEVESO) entraînent un retard supplémentaire, faisant augmenter la prévision de l’indicateur.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### Liste des projets concernés pour 2021
 
@@ -8110,7 +7905,6 @@ La sortie du champ de calcul de l’opération de Lisieux qui accusait un retard
 Les prévisions 2021 sont les mêmes que les prévisions actualisées de 2020.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 221 -->
 
 ### INDICATEUR transversal *
 
@@ -8170,7 +7964,6 @@ Les indicateurs rendent compte des dépassements (respectivement de coûts et de
 Source des données : secrétariat général, service du numérique (SNum).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8216,7 +8009,6 @@ Les données pour l’année 2019 sont celles issues de l’enquête de satisfac
 Source des données : secrétariat général, service du Numérique (SNum)
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 223 -->
 
 - Proportion de sollicitations résolues au niveau 1 (périmètre CSI)
 
@@ -8259,7 +8051,6 @@ La part de sollicitations résolues au niveau 1 s’élève à 50 % reflétant 
 Plusieurs actions de communication, d’outillage ou d’organisation augmentent progressivement la visibilité du CSI vis à vis des agents et la capacité de la structure à monter en puissance sur les actions de niveau 1 pour la totalité du système d’informations.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 De même, s’agissant des applications métier les intervenants de cette entité sont progressivement formés et informés pour permettre leur montée en compétence sur l’ensemble des applicatifs du ministère, qui est un cible 2020/2021.
 
@@ -8300,7 +8091,6 @@ La poursuite des créations d'emplois au sein du programme 310 et des autres pro
 L'objectif d'efficience de la gestion des ressources humaines pour 2021 est donc fixé à 2,68  % pour une cible à 2,5 % en 2023.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 225 -->
 
 ### INDICATEUR transversal *
 
@@ -8345,7 +8135,6 @@ La convention triennale sera renouvelée en 2021 pour 3 ans. Les montants allou�
 La cible 2021 est la cible légale prévue par la loi n°87-517 du 10 juillet 1987 relative à l'obligation d'emploi de personnel en situation d'handicap.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8380,7 +8169,6 @@ La cible 2021 est la cible légale prévue par la loi n°87-517 du 10 juillet 19
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 227 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8413,7 +8201,6 @@ La cible 2021 est la cible légale prévue par la loi n°87-517 du 10 juillet 19
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p228-t226 pages=228 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8436,7 +8223,6 @@ La cible 2021 est la cible légale prévue par la loi n°87-517 du 10 juillet 19
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 229 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8484,7 +8270,6 @@ L'augmentation du besoin en crédits de paiement concerne plus particulièrement
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p230-t289 pages=230 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -8523,7 +8308,6 @@ Transferts sortants : - 11 ETPT correspondant à un montant total de crédits T2
 - 1 ETPT en catégorie "magistrat" pour un montant de – 0,12 M€ au titre de la mise en place de la mission de service national universel (programme 163 « Soutien de la politique de l’éducation nationale ») ;
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 231 -->
 
 - 1 ETPT en catégorie "personnels d’encadrement" pour un montant de -0,08 M€ dans le cadre de l’adoption du scénario de durcissement du RIE notamment le soclage du transfert en gestion 2020 (programme 129 « Coordination du travail gouvernemental ») ;
 
@@ -8575,7 +8359,6 @@ La répartition des 2 554 ETPT s’établit comme suit :
 Les ETPT de contractuels pour l’année 2020 représentent 32,5 % des ETPT du programme (49 % pour les personnels d’encadrement concernant surtout les emplois au titre du plan de transformation numérique du ministère  ; 12 % pour les emplois de métiers du social, de l’insertion et de l’éducatif, 37 % pour les personnels administratifs équivalents à la catégorie B et C).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p232-t150 pages=232 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -8632,7 +8415,6 @@ Les effectifs des 9 délégations interrégionales du secrétariat général son
 La répartition du PAE à hauteur de 2554 ETPT prend en compte les créations et transferts prévus en 2021.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 233 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -8688,7 +8470,6 @@ Effectifs gérés: Les effectifs sont conformes au plafond d'autorisation d'empl
 Le montant prévu des allocations de retour à l'emploi (ARE) s'établit à 853 770 € pour 68 bénéficiaires.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p234-t166 pages=234 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8754,7 +8535,6 @@ La ligne « Autres » (0,44 M€) de la rubrique " Autres variations des dé
 - l’indemnité de fin de contrat à durée déterminée (0,50 M€).
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 235 -->
 
 Le taux de GVT positif est estimé à 3,04 %, ce qui représente une augmentation de la masse salariale de 1,39 M€ hors CAS pensions soit 0,94 % de cette dernière.
 
@@ -8798,7 +8578,6 @@ Les mesures catégorielles concernent :
 - la mise en œuvre et la modification de la circulaire IFSE applicable aux corps à statut interministériel s'agissant de la vie du dispositif et de la hausse des socles de rémunération.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p236-t136 pages=236 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -8846,7 +8625,6 @@ Le coût de l'entretien courant correspond aux dépenses d'exploitation et de ma
 Le coût de l'entretien lourd comprend les travaux de rénovation, de réhabilitation ou de sécurisation prévus pour les sites domaniaux ou en quasi-propriété (site Olympe de Gouges financé par crédit-bail immobilier). Ce coût est en augmentation sur un an. En effet, la crise sanitaire liée à l’épidémie de COVID 19 survenue au cours du trimestre 2020, a retardé les livraisons et entraîné un décalage de 2 à 3 mois pour l’ensemble des travaux lourds prévus. Les conséquences liées au décalage de ces travaux structurants génèrent un report de charges qui sera financé par un report de crédits de 2020 sur 2021.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 237 -->
 
 <!-- tableau id=p237-t136 pages=237 -->
 - **Titre** : RATIO D'EFFICIENCE BUREAUTIQUE
@@ -8878,7 +8656,6 @@ Le parc des PC unités portables du ministère a été étendu à 25 000 UP ent
 La politique de remplacement des PC fixes de faible coût par des PC portables (x2 à x3 le coût d’un PC fixe) ainsi que la mise en œuvre généralisée de la web-conférence individuelle sur ces PC contribuera à l’augmentation du ratio d’efficience bureautique en 2021.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -8905,7 +8682,6 @@ Cette plateforme numérique dénommée TIG 360° doit permettre de :
 Elle constitue un outil partagé entre les différentes directions concernées : DAP, DPJJ, DSJ et de nombreux acteurs devront pouvoir accéder à cette plateforme à savoir magistrats, greffiers, avocats, personnels des services pénitentiaires d’insertion et de probation (CPIP et DPIP), personnels des directions territoriales de la PJJ (directeurs et éducateurs PJJ), PPSMJ, organismes d’accueil (collectivités territoriales, associations, personnes morales de droit public, personnes morales de droit privé exerçant une mission de service public, sociétés commerciales de l’économie sociale et solidaire, tuteurs, etc.). Le déploiement de cet outil doit être particulièrement accompagné compte tenu de la multitude des parties prenantes internes au ministère de la justice mais aussi externes à celui-ci, les pratiques de chacun des utilisateurs ayant potentiellement un impact sur celles des autres parties prenantes.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 239 -->
 
 En 2020 le premier palier du TIG permet la visualisation des offres de postes TIG de manière géo localisée ainsi que la dématérialisation de la procédure d’habilitation des partenaires.
 
@@ -8956,7 +8732,6 @@ Le numérique en détention (NED) poursuit trois objectifs majeurs :
 Il consiste à créer un portail numérique composé de divers services à destination de différents publics de l’administration pénitentiaire (personnel pénitentiaire, personnes détenues et leurs familles). Le portail à destination des agents pénitentiaires ambitionne de mieux contrôler et de mieux garantir le respect du cadre réglementaire de la détention. Le grand public, accédera au NED au moyen d’une application mobile et d’un site internet (services de prise rendez-vous parloir en ligne et d’envoi d’argent à leur proche en détention). Le portail à destination des personnes détenues proposera, pour sa part, les services suivants : saisine par voie électronique de l’administration pénitentiaire, gestion de la cantine numérique, environnement numérique de travail (accès à des services existants d’enseignement et de formation).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Une première phase expérimentale aura lieu dans trois établissements pénitentiaires pilotes : Nantes, Meaux et Dijon. Cette phase d’expérimentation doit notamment permettre de définir les conditions de généralisation du NED.
 
@@ -9007,7 +8782,6 @@ Le projet PARCOURS vise à refondre GAME, dans une approche individus et non plu
 PARCOURS permettra d’avoir une vision consolidée du parcours des mineurs.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 241 -->
 
 Les enjeux consistent donc à :
 
@@ -9068,7 +8842,6 @@ Le programme PORTALIS est un programme de modernisation qui s’appuie sur le le
 La mise en service de Justice.fr s’est faite en 2016. Celui-ci accompagne le citoyen dans ses démarches judiciaires en mettant à sa disposition l’ensemble des informations relatives aux procédures civiles et pénales.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les années 2018/2019 ont vu la mise en service du portail du service d'accueil unique du justiciable (SAUJ) et le portail du justiciable :
 
@@ -9110,7 +8883,6 @@ Une nouvelle demande politique est incluse dans la feuille de route 2021 du proj
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 243 -->
 
 <!-- tableau id=p243-t130 pages=243 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9161,7 +8933,6 @@ La PPN facilitera la relation avec le justiciable à toutes les étapes du proce
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p244-t143 pages=244 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9208,7 +8979,6 @@ PROJAE (PROgramme de la Justice pour l’Archivage Électronique), a débuté en
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 245 -->
 
 <!-- tableau id=p245-t130 pages=245 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9261,7 +9031,6 @@ Un portail Agent pour les BAJ Bureaux d’Aide Juridictionnelle complète le dis
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p246-t143 pages=246 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9313,7 +9082,6 @@ En complément du tour d’horizon effectué lors des RFI de 2019, le travail de
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 247 -->
 
 En 2020, un arrêté tarifaire portant sur la géolocalisation produira à terme 20 M€ d'économies par an (dès 2021) , le cumul des économies générées par la PNIJ sur les frais de justice devrait alors atteindre 85 M€ (hors coût PNIJ).
 
@@ -9362,7 +9130,6 @@ L’enjeu 2021 pour le programme est la mise en production du lot 1, produit min
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Concernant les gains des projets, ceux-ci sont en cours de développement.
 
@@ -9398,7 +9165,6 @@ Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose co
 - 5 M€ correspondant à un complément d'avance preneur.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 249 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -9425,7 +9191,6 @@ Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose co
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9471,7 +9236,6 @@ DEPENSES D'INTERVENTION
 Ce poste de dépense recouvre le soutien financier du garde des sceaux aux associations par l'allocation de subventions pour les action de portée nationale, en lien avec les activités et politiques publiques portée par le ministère de la justice.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 251 -->
 
 ### ACTION 5,9 %
 
@@ -9520,7 +9284,6 @@ Outre la direction des affaires civiles et du sceau (DACS) et la direction des a
 L'activité de recherche est menée, en lien avec le Centre national de la recherche scientifique (CNRS), par plusieurs organismes attributaires de subventions dont le groupement d'intérêt public « Mission de recherche droit et justice » (GIP MRDJ) opérateur de l’État à ce titre.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les moyens de l'action sont constitués de crédits de personnel (notamment de l'INSEE), de crédits de fonctionnement dont une partie constitue la dotation des structures de recherche, ainsi que des crédits d’intervention destinés notamment à la mise en place de projets européens et aux versements des cotisations et contributions aux organismes internationaux.
 
@@ -9566,7 +9329,6 @@ Les dépenses d’intervention regroupent l’essentiel des crédits alloués au
 - du GIP MRDJ, pour soutenir son programme de recherche scientifique sur le droit et la justice en lien avec les travaux de la SDSE.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 253 -->
 
 ### ACTION 33,8 %
 
@@ -9600,7 +9362,6 @@ EFFECTIFS
 Les personnels de l’action 4 représentent 1124 ETPT qui se répartissent entre le SADJAV (50 ETPT) et les agents du secrétariat général (1074 ETPT - hors le service des systèmes d’information et de communication, la sous-direction de la statistique et des études, et le bureau de l’action sociale).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p254-t150 pages=254 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9640,7 +9401,6 @@ Au titre de l’année 2021 la redevance annuelle du crédit-bail immobilier pou
 Par ailleurs, la crise sanitaire liée à l’épidémie de COVID 19, a retardé l’évolution de la manœuvre immobilière. En effet, l’installation progressive d’une partie des effectifs dans le bâtiment du Millénaire 2 (Paris 19 e) s’effectuera au cours du premier semestre 2021. Cette opération s’inscrira dans la continuité de la rationalisation de la politique immobilière du ministère par le rapprochement des services centraux et leur implantation sur deux pôles parisiens principaux : Vendôme et le parc du Millénaire.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 255 -->
 
 ### 3. Les subventions pour charges de service public (13,4 M€ en AE / CP)
 
@@ -9682,7 +9442,6 @@ EFFECTIFS
 Les personnels de l'action 9 exercent leur activité au sein du service de l'informatique dont font partie les départements informatique et télécommunications des délégations interrégionales du secrétariat général, soit 557 ETPT.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p256-t150 pages=256 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9727,7 +9486,6 @@ Il s’agit de toutes les dépenses d’acquisition et de prestations d’infog�
 Les projets de modernisation de la téléphonie des directions métier (migration de la téléphonie «  traditionnelle » vers la téléphonie « sur IP ») vont être poursuivis en cohérence avec le caractère centralisé et mutualisé de l’infrastructure.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 257 -->
 
 Concernant la téléphonie mobile, le ministère a réussi une migration exceptionnelle du marché de l’UGAP vers la DAE apportant des gains sensibles de tarification.
 
@@ -9762,7 +9520,6 @@ Les chantiers de sécurité des systèmes d'information (SSI) visent à augmente
 En liaison avec le fonctionnaire de sécurité des systèmes d'information (FSSI), le SNum doit se doter d’un outillage permettant d’assurer la veille des bulletins de sécurité, la gestion des incidents et leur remédiation, le pilotage des plans d’action SSI et les études de sécurité.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Pour améliorer la protection des données métier, les travaux consisteront à renforcer le contrôle du cycle de vie des comptes d’accès applicatif, à offrir des capacités d’anonymisation et de chiffrement pour les informations issues des systèmes métier.
 
@@ -9799,7 +9556,6 @@ Les dépenses d’investissement concernent principalement les dépenses pour im
 Outre les services décrits ci-dessous, l'action intègre les dépenses relatives au projet de la PNIJ de nouvelle génération (V2) qui sont décrites dans le paragraphe relatif aux grands projets informatiques.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 259 -->
 
 ### a) le domaine des personnes placées sous main de justice
 
@@ -9852,7 +9608,6 @@ Les LMP (Logiciels Métier Parquet) sont trois outils mis à disposition du parq
 LMP s’enrichit au fil des besoins fonctionnels et réglementaires.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### d) le domaine du casier judiciaire
 
@@ -9899,7 +9654,6 @@ Comme en 2020, différents développements seront également réalisés en 2021 
 L’application FIJAIS v1 datant de juin 2005, fera l’objet fin 2020 de la mise en service de sa refonte technique complète (FIJAIS v2) pour être en adéquation avec les nouvelles technologies, en se basant sur une architecture en micro-services (Zull, Angular, Eureka, etc.). Après ce passage à FIJAIS v2 en 2020, l’année 2021 doit principalement porter le remplacement du système actuel de gestion de document par une véritable GED FIJAIS pour la conservation des justificatifs papier, de réaliser des petites évolutions réglementaires si nécessaire, d’intégrer de nouveaux partenaires et de migrer vers le marché Domaine (changement de prestataire).
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 261 -->
 
 Quant à FIJAIT, l’année 2021 permettra de terminer et de mettre en service sa refonte technique FIJAIT v2 avec les mêmes technologies que FIJAIS V2, de réaliser de petites évolutions, de traiter le volet SSI de l’application et de migrer vers le marché Domaine (changement de prestataire).
 
@@ -9946,7 +9700,6 @@ De nouveaux périmètre de données ont été intégrés dans l’infocentre Pé
 Techniquement, des chantiers de mise à jour majeure des plates-formes décisionnelles SAP BI sont prévus en 2021 afin d’assurer l’harmonisation des architectures et de bénéficier des nouvelles fonctionnalités offertes et de nouveaux périmètres devront être intégrés dans le domaine décisionnel permettant d’explorer les données de Portalis, Parcours, OMP, SIAJ, BEJIC, ….
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Enfin les briques communes permettant de garantir un haut niveau de confiance, notamment pour les procédures totalement dématérialisées devront être développées. Il s’agit notamment des travaux dans le domaine de l’archivage électronique, de la signature électronique ou de la gestion des identités et des accès. Ces travaux font l’objet d’une grande accélération, plus particulièrement dans le contexte de la justice civile et de la justice pénale.
 
@@ -9979,7 +9732,6 @@ Le projet évolue et devient le Système d'information des techniques d'enquête
 Pour rappel, de nouveaux grands projets informatiques viennent de voir le jour. Il s’agit notamment des projets suivants qui comportent par ailleurs de forts enjeux politiques : PPN, PARCOURS, NED, TIG-360, SIAJ, SIVAC ( cf. section « Grands projets informatiques »).
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 263 -->
 
 ### ACTION 11,0 %
 
@@ -10031,7 +9783,6 @@ Ces crédits permettront de financer :
 - le subventionnement des repas sous forme du versement des prestations ministérielles et interministérielles. Ce poste de dépense est en augmentation en raison du nombre de recrutements depuis trois ans et du nombre important de conventions conclues sur le territoire national et dans les outre-mer ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - l’harmonisation des grilles indiciaires de restauration collective et la réduction des écarts des restes à charge sur les différents territoires, dont l’expérimentation a été entamée fin 2019, trouvera pleinement son essor en 2021 ;
 
@@ -10070,7 +9821,6 @@ Une contribution est versée au titre de la protection complémentaire santé et
 La mutuelle Intériale a été référencée en 2017 pour une période de 7 ans. La convention liant le ministère de la justice et Intériale plafonne le montant de la subvention annuelle à 2,5 M€ pour les années 2017 à 2024. Au regard des calculs de transferts de solidarité de l’année 2020 et du nombre croissant d’agents adhérents à Intériale ce plafond devrait à nouveau être atteint en 2021.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 265 -->
 
 ### Les œuvres et organismes à caractère social
 
@@ -10105,7 +9855,6 @@ DÉPENSES D'INTERVENTION
 Le périmètre de l'action intègre désormais des dépenses d'intervention correspondant aux  subventions versées par le ministère de la justice aux organisations syndicales (0,25 M€ en A et CP).
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -10143,7 +9892,6 @@ Deux éléments sont à noter dans le cadre du PLF 2020 : une baisse de la SCSP 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 267 -->
 
 <!-- tableau id=p267-t140 pages=267 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -10164,7 +9912,6 @@ Deux éléments sont à noter dans le cadre du PLF 2020 : une baisse de la SCSP 
 Le total des ETPT sous plafond en PLF 2021 reste stable à 137 en comparaison avec la LFI 2020.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -10201,7 +9948,6 @@ Le plan de charge de l'APIJ pour la période 2018-2020 a été marqué par un no
 L’activité de l’agence  poursuivra  sa progression à la hausse par de nouvelles demandes au cours de l’année 2021, alors même qu’elle n’aura livré qu’une seule opération en 2020, et que celles en cours vont massivement entrer dans des phases de travaux très mobilisatrices en suivi de maîtrise d’ouvrage.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 269 -->
 
 La poursuite de la mise en œuvre du programme 15 000 places doit conduire à lancer  les projets de 5 maisons d’arrêt supplémentaires en 2021, les annonces du gouvernement sur la situation judiciaire du tribunal judiciaire de Bobigny conduiront à la commande d’un projet immobilier d’extension et la direction de l’immobilier de l’État a demandé le recours à l’APIJ pour la conduite du projet de construction de la cité administrative et judiciaire de Saint-Martin.
 
@@ -10239,7 +9985,6 @@ Les faits marquants et démarches de progrès mis en œuvre par l'APIJ portent s
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2021 -->
 
 La baisse de la SCSP de l'APIJ pour 2021 correspond à la prise en compte d'économies au titre de la rationalisation des méthodes et des procédures sur la période 2020-2022.
 
@@ -10272,7 +10017,6 @@ Le soutien - scientifique, technique, administratif et budgétaire - du GIP est 
 La programmation scientifique 2021 sera arrêtée fin 2020 par l'assemblée générale après avis du conseil scientifique.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 271 -->
 
 <!-- tableau id=p271-t150 pages=271 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -10323,7 +10067,6 @@ Depuis l'exercice 2019, le GIP recrute et rémunère directement l'ETPT inscrit 
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -10358,7 +10101,6 @@ Ces dernières années ont fait apparaître la nécessité d’assurer une plus 
 Depuis la réforme constitutionnelle de 2008, le Conseil peut être directement saisi par un justiciable. L’examen des plaintes est assuré par des commissions d’admission des requêtes internes au Conseil, chargées de se prononcer sur leur recevabilité. Cette mission requiert une mobilisation importante de ressources, 324 requêtes des justiciables ayant été enregistrées en 2019. Une part significative des saisines fait apparaître la méconnaissance du dispositif par les justiciables. Il s'ensuit un fort taux de rejet. Seules 11 plaintes ont ainsi été déclarées recevables durant la période de référence. Une plainte a donné lieu à renvoi devant l’une des formations disciplinaires du Conseil.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Conseil supérieur de la magistrature Programme n° 335 275 -->
 
 Ce phénomène démontre la nécessité d’une meilleure information du public, afin de limiter les erreurs manifestes d’orientation. La refonte des outils de communication du Conseil entend répondre à ce besoin.
 
@@ -10387,7 +10129,6 @@ Le Conseil supérieur de la magistrature conduira ses actions, en 2021, en maint
 L’activité nominations, qui recouvre les nominations de l’ensemble des magistrats mais également les magistrats à titre temporaire et les magistrats honoraires exerçant des fonctions juridictionnelles, est de loin l’activité du Conseil la plus importante en termes de temps consacré à son traitement. Le changement de mandature en 2019 a conduit à de nouveaux projets, et plus spécifiquement un projet d’ampleur s’agissant des postes relevant de la compétence de la formation du Conseil compétente à l’égard des magistrats du siège. En regroupant en deux grandes transparences annuelles ces propositions de nomination en lieu et place de nombreuses transparences diffusées au fil de l’eau lors de la précédente mandature, le Conseil a accru la lisibilité du processus de nomination tout en rationalisant ses méthodes de travail.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 S’inscrivant dans une démarche réflexive par rapport aux évolutions structurelles de la magistrature, le Conseil a pris part en 2019 à plusieurs débats, notamment sur l’évaluation des magistrats et sur la réforme de l’accès à la haute fonction publique. Plusieurs groupes de travail en interne ou associant des personnalités extérieures ont ainsi vu le jour ou sont en cours de constitution pour la période 2020-2021. Parallèlement, le Conseil a accru la fréquence de ses réunions générales (une fois par mois) afin de renforcer les échanges et de renforcer la communication.
 
@@ -10402,7 +10143,6 @@ Les crédits demandés au titre de 2021 s’élèvent à 4 427 992 € en AE et
 ### INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil supérieur de la magistrature Programme n° 335 277 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10440,7 +10180,6 @@ L’indicateur retenu traduit la durée moyenne en jours d’examen par le Conse
 L’année 2019 a été marquée par le maintien d’une activité soutenue en matière de nomination, le Conseil ayant eu à examiner 3090 propositions de nomination du garde des Sceaux.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conseil supérieur de la magistrature Programme n° 335 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 L’importance de ces saisines n’a pas empêché le maintien de délais de traitement particulièrement performants, grâce à la mobilisation des membres et du secrétariat général. Le temps moyen d’examen des propositions du garde des Sceaux s’est ainsi établi, durant la période de référence, à 30 jours pour la formation compétente à l’égard des magistrats du siège et 28 jours pour celle compétente à l’égard des magistrats du parquet.
 
@@ -10449,7 +10188,6 @@ Ces valeurs, légèrement supérieures à celles de l’année précédente, son
 Compte tenu de ces éléments plus conjoncturels que structurels, les prévisions pour 2020 et 2021 sont fixées à des niveaux plus élevés, l’épidémie de Covid-19 n’ayant pas fait obstacle au traitement par le Conseil des propositions de nomination du garde des Sceaux.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil supérieur de la magistrature Programme n° 335 279 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -10474,7 +10212,6 @@ Compte tenu de ces éléments plus conjoncturels que structurels, les prévision
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -10511,7 +10248,6 @@ Compte tenu de ces éléments plus conjoncturels que structurels, les prévision
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 281 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10549,7 +10285,6 @@ Compte tenu de ces éléments plus conjoncturels que structurels, les prévision
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -10580,7 +10315,6 @@ La situation des emplois de catégorie B nécessite un ajustement entre le plafo
 En effet, eu égard à la politique de gestion des ressources humaines qui recentre les greffiers sur leurs missions essentielles pour la modernisation des juridictions, le poste de greffier gestionnaire budgétaire sortant en 2019 a été proposé au corps des secrétaires administratifs. Cette situation, qui a vocation désormais à perdurer, entraîne une sous consommation du plafond d’emplois des « B métiers du greffe » et un dépassement du plafond du personnel « B administratifs et techniques ».
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 283 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -10631,7 +10365,6 @@ En effet, eu égard à la politique de gestion des ressources humaines qui recen
 Les crédits prévus pour 2021 correspondent aux besoins nécessaires à couvrir, d’une part, la rémunération des membres du Conseil supérieur de la magistrature, fixée par le décret n° 2011-2061 du 30 décembre 2011 modifiant le décret n° 95-735 du 10 mai 1995 et, d’autre part, celle des effectifs du secrétariat général.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p284-t141 pages=284 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -10671,7 +10404,6 @@ Les crédits prévus pour 2021 correspondent aux besoins nécessaires à couvrir
 Les montants de la rubrique « autres variations de dépenses de personnel » correspondent à une provision pour aléas liés à la possibilité offerte aux membres du CSM de demander un détachement ou une évolution de leurs décharges d’activités (0,27 M€)
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 285 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -10707,7 +10439,6 @@ Totaux 2 124 777 521 847 8 857 131
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le montant des autorisations d’engagement non couvertes par des paiements au 31 décembre 2020 devrait s’élever à : 1 369 834,64 euros.
 
@@ -10768,7 +10499,6 @@ Ils correspondent aux dépenses suivantes à réaliser en 2023 :
 - au-delà de 2023, les crédits de paiement prévus (130,80 euros) correspondent à la couverture du coût de la location de la machine à affranchir pour la dernière année du marché Quadient.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 287 -->
 
 Les restes à payer qui seront générés en 2022 sur des autorisations d’engagement nouvelles de l’année 2021 sont estimés à 130 086,78 euros.
 
@@ -10787,7 +10517,6 @@ Ils correspondent aux soldes des engagements 2021 suivants :
 - projets informatiques : 64 108,78 euros.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10833,7 +10562,6 @@ L’emménagement du Conseil sur l’Île de la Cité n’a pu intervenir au 31 
 En toute hypothèse, aucune solution de relogement ne sera possible au sein du palais de justice de l’Île de la cité à l’échéance du contrat de bail. Les locaux actuels correspondant parfaitement aux besoins spécifiques du Conseil supérieur de la magistrature, la renégociation du contrat de bail est privilégiée et des démarches sont d’ores et déjà en cours.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 289 -->
 
 En 2019, faute d’autorisations d’engagement suffisantes pour couvrir le bail jusqu’à son échéance, un engagement a été réalisé pour couvrir une nouvelle période d’un an, soit jusqu’au 30 mai 2020.
 
@@ -10882,7 +10610,6 @@ Elles correspondent aux postes suivants :
 - Documentation – abonnements – codes – livres : 10 000 euros en AE et en CP ;
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Télécommunications : 23 000 euros en AE et en CP (comprenant le renouvellement des téléphones portables de travail et la création d’une ligne téléphonique pour connexion d’un nouveau matériel de visioconférence) ;
 
@@ -10915,7 +10642,6 @@ Elles recouvrent les postes suivants :
 - Achat de mobilier : 15 000 euros en AE et en CP. Ces prévisions de dépenses correspondent à l’achat de mobiliers de stockage pour le bureau de l’huissier, des mobiliers de bureau nécessaires à l’installation du nouveau secrétaire général adjoint et du webmestre/informaticien, ainsi qu’au remplacement de fauteuils de travail usagés ;
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 291 -->
 
 - Achat de matériel technique (petits matériels divers) : 1 000 euros en AE et en CP ;
 
@@ -10950,7 +10676,6 @@ Ces dépenses se répartissent entre les postes suivants :
 - Tierce maintenance des sites Internet, Intranet, d’un espace privé virtuel sécurisé et des logiciels métiers (LODAM) du Conseil : ces prestations sont assurées via un marché UGAP (Sopra Steria), donnant lieu à un engagement annuel. Le montant de l’engagement pour 2021 est estimé à 45 000 euros, en légère augmentation par rapport à 2020 (coût
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 2020 : 39 597,36 euros) ; la mise en place des projets informatiques décrits ci-dessous impactera en effet la prestation de tierce maintenance ;
 

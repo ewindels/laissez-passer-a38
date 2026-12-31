@@ -103,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Action extérieure de l’État 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -146,7 +145,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -176,7 +174,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Action extérieure de l’État 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -213,7 +210,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Action de la France en Europe et dans le monde Programme n° 105 11 -->
 
 ## PROGRAMME 105
 
@@ -231,7 +227,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action de la France en Europe et dans le monde Programme n° 105 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -244,7 +239,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Le programme 105 « Action de la France en Europe et dans le monde » a dû répondre en 2006 à plusieurs crises politiques majeures : Liban, Iran, Palestine, Corée du Nord, Soudan, Côte d’Ivoire, Somalie… Pour ne reprendre que la crise au Liban, qui a mobilisé plusieurs centaines de personnes au cours de l’été, à Beyrouth, Nicosie, Paris ou New-York, le bilan que peut faire le programme de son action est positif, le travail patient de nos diplomates ayant contribué à dresser un cadre cohérent de sortie de crise, symbolisé par l’adoption de la résolution 1701 du Conseil de Sécurité tenant compte de l’ensemble des positions des partenaires en jeu. Le document budgétaire établi au cours de l’été 2005 (PAP 2006) avait de fait retenu ces nombreuses crises régionales, mais aussi leurs perspectives de résolution au travers des mécanismes multilatéraux, comme objectifs de performance. Ce premier Rapport Annuel de Performance du programme 105 reflète cependant le caractère encore inabouti en 2005 des réflexions politico-budgétaires introduites par la LOLF. Pour autant, l’année 2006 a permis d’améliorer la définition et la présentation des indicateurs mesurant la réalisation de ces objectifs, en s’appuyant notamment sur les rapports, tant des commissions parlementaires, que du CIAP (Comité interministériel d’audit des programmes) ou de la Cour des Comptes. Le programme 105 s’est par ailleurs livré à une analyse en profondeur des expériences en la matière de plusieurs grands partenaires diplomatiques. L’ensemble de ces réflexions a conduit, dans le PAP 2007, à une présentation très enrichie de la diplomatie française et de ses objectifs, ainsi qu’à des indicateurs de performance en mesurant plus précisément les résultats. L’année 2006 a vu une autre évolution majeure résultant tant des rapports sur le pilotage politique du programme 105, que d’une modification de la pratique administrative : l’introduction pour le PAP 2007 d’une action réseau, l’action 7, permet de mieux distinguer ce qui dans l’ancienne action 1 (« coordination de l’action diplomatique ») était confondu avec les moyens de fonctionnement de l’administration centrale. Les modes de gouvernance en la matière ont fortement évolué depuis la rédaction du PAP 2006 pour trois raisons : réunion par le Premier Ministre le 12 juillet 2006 du « Comité interministériel sur les moyens de l’État à l’étranger » (CIMEE), constitution en interne d’un « Comité stratégique des réseaux », animé par le programme 105, et coordination avec les autres programmes participant à l’action extérieure de l’État du premier « document de politique transversale » (DPT). Ces trois directions se rejoignent pour permettre un meilleur suivi du réseau à l’étranger. Relevant de ce même travail d’adaptation de nos moyens budgétaires à nos objectifs politiques, le suivi plus systématique de l’évolution, de la justification et de la pertinence de nos contributions internationales, et notamment des « opérations de maintien de la paix » (OMP), a de même amené en 2006 à prévoir trois réformes de fond au sein du programme 105 : la fusion des anciennes actions budgétaires 3 («régulation de la mondialisation») et 4 («contribution à la sécurité internationale») en une unique action « contributions internationales » (dans le PAP pour 2007) ; la mise en place d’un comité de pilotage des contributions obligatoires, faisant suite à la rédaction de deux rapports internes sur le suivi de notre présence dans les organisations internationales ; l’inscription dans le contrat de modernisation signé en avril 2006 avec le Ministère du Budget et de la Réforme de l’Etat d’un « accord de gestion » qui vise notamment à rebaser budgétairement ces dotations nécessaires. La  partie « justification au premier euro » (JPE) de ce RAP permet notamment de mesurer le besoin de financement de 137 M d’euros au-delà des crédits votés pour les contributions internationales sur les actions 2, 3 et 4. Les abondements effectués en gestion (décret d’avance de 80 M d’euros et loi de finances rectificative pour 45,7 M d’euros) ont été complétés en fin d’exercice par une opération de fongibilité asymétrique (4 M d’euros) et par des redéploiements de crédits (7,3 M d’euros), au moment où les charges s’alourdissaient sur le réseau (ouverture d’une ambassade au Monténégro et d’un bureau d’ambassade à Juba au Soudan et renforcement dans les pays émergents, conformément aux instructions du CIMEE).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 105 Action de la France en Europe et dans le monde 13 -->
 
 Avec l’application de la réserve de précaution de 5 % (hors titre 2), conduisant mécaniquement à des variations importantes entre prévisions et dépenses sur certaines actions, il s’agit là de la principale justification des écarts sur la partie JPE de ce RAP, la consommation des crédits étant donc globalement conforme aux prévisions. Avec en 2006 une consommation de plus de 1,5 Mds d’euros, le programme 105 représente donc à peu près un tiers du budget du ministère des Affaires étrangères et un quart de l’action extérieure de l’État telle que recensée dans le document de politique transversale adopté à l’automne 2005. L’analyse des coûts pour ce premier exercice permet de clarifier, au travers de l’évaluation des dépenses complètes et de l’établissement de coûts complets (1,7 Mds d’euros pour le P105) par action après ventilation des actions de conduite et soutien, le rôle du programme 105 dans l’action extérieure de l’État. Avec près d’un tiers de sa substance reventilé vers les autres programmes du MAE, le programme 105 confirme ainsi son rôle de « soutien ». L’amélioration progressive de la CAC, et notamment le suivi du bilan de l’État et l’appropriation progressive de la comptabilité générale, devrait permettre de disposer dès le RAP 2007 d’une analyse plus fine des coûts complets des politiques publiques. Cette introduction progressive dans le pilotage de l’action extérieure de l’État est confirmée par la généralisation en 2006 du contrôle de gestion à l’ensemble des services du programme 105, et notamment aux directions politiques. La recherche d’une réelle modernisation des procédures et d’une plus grande efficacité des structures constitue en effet l’un des objectifs de fond que le programme 105 tente de réaliser au travers de la LOLF. La signature le 18 avril 2006 du premier « contrat de modernisation » entre le MAE et le ministère du Budget et de la Réforme de l’État en témoigne, de même que l’amorce d’un pilotage conjoint du CIMEE et des DPT, ainsi que l’amélioration du suivi des contributions internationales. La poursuite des efforts de modernisation et la préparation de la présidence française de l’Union Européenne au deuxième semestre 2008 constitueront deux axes supplémentaires de travail au cours des prochains mois pour le programme 105, dont l’action doit de plus toujours tenir compte des réalités changeantes de l’actualité internationale. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -277,7 +271,6 @@ France.
 - INDICATEUR 5.2 : Dispersion immobilière.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -328,7 +321,6 @@ France.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 Action de la France en Europe et dans le monde CRÉDITS DU PROGRAMME Programme n° 105 15 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -361,7 +353,6 @@ France.
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -382,7 +373,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 Action de la France en Europe et dans le monde CRÉDITS DU PROGRAMME Programme n° 105 17 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -403,7 +393,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -442,7 +431,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 Action de la France en Europe et dans le monde CRÉDITS DU PROGRAMME Programme n° 105 19 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -508,7 +496,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p020-t365 pages=20 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -519,7 +506,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 105 Action de la France en Europe et dans le monde 21 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -552,14 +538,12 @@ Action n°05 (6,93%)
 Action n°06 (24,68%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
 Placé sous la responsabilité du Directeur général des affaires politiques et de sécurité, membre de la «direction collégiale» du Ministère des affaires étrangères, le programme 105, « Action de la France en Europe et dans le monde », comprend une large partie de l’action diplomatique de l’État, laquelle se poursuit à travers les deux autres programmes de la mission ministérielle « Action extérieure de l’État » (151 « Français à l’étranger et étrangers en France » et 185 « Rayonnement culturel et scientifique »). Cette action diplomatique trouve sa continuité dans les missions interministérielles « Aide publique au développement » (laquelle comprend le programme 209 « Solidarité à l’égard des pays en développement » et un programme placé sous la responsabilité du Ministre de l’économie, des finances et de l’industrie, le 110 « Aide économique et financière au développement ») et « Médias » (qui comprend notamment le cinquième programme du MAE, le 115, « Audiovisuel extérieur », créé lors du débat budgétaire de l’automne 2005). Le programme rassemble les moyens des services qui assurent la conduite de notre action diplomatique, y compris quand celle-ci est mise en œuvre par les autres programmes du MAE. Sont notamment inscrits au programme les crédits de rémunération et de fonctionnement de l’ensemble des services d’état-major du ministère, des directions dédiées à la conduite d’ensemble de notre diplomatie et des services qui ont vocation à soutenir l’action diplomatique, notamment la Direction générale de l’administration qui gère pour le compte commun les ressources humaines et les moyens du Ministère des affaires étrangères. Enfin, c’est au programme que sont inscrits les crédits correspondant aux contributions obligatoires de la France  aux organisations internationales et aux opérations de maintien de la paix (OMP) décidées par l’ONU, ainsi que les crédits de la coopération militaire et de défense. Il avait donc été décidé en 2004, dans la perspective du PAP 2006, de le décliner en six actions : ACTION n° 01 : Coordination de l’action diplomatique, qui regroupait l’ensemble des moyens contribuant à la préparation et à la mise en œuvre de l’action diplomatique, au niveau de l’administration centrale, comme dans la plupart des postes diplomatiques, y compris le fonctionnement des services consulaires et de coopération ; ACTION n° 02 : Action européenne, qui comprenait les crédits de fonctionnement et d’intervention des services et des postes très directement liés à l’activité des institutions de l’Union européenne et du Conseil de l’Europe ; ACTION n° 03 : Régulation de la mondialisation, qui reprenait le versement des contributions obligatoires au budget des organisations du système des Nations Unies et des autres enceintes de discussion et de négociation en charge de la régulation mondiale ; ACTION n° 04 : Contribution à la sécurité internationale, qui correspondait à la participation aux opérations de maintien de la paix (OMP), décidées par les Nations Unies, mais aussi à la mise en œuvre de la politique européenne de sécurité et de défense (PESD, dans ses différents volets et dans ses relations avec l’OTAN) , ainsi qu’à la prévention des crises et la lutte contre le terrorisme et la criminalité organisée transnationale ; ACTION n° 05 : Coopération militaire et de défense, qui recouvrait la mise en œuvre par les affaires étrangères de cette coopération, décidée en lien avec le Ministère de la défense ; ACTION n° 06 : Soutien, qui regroupait l’ensemble des crédits support des programmes du Ministère des affaires étrangères, dans un souci d’assurer la rationalité de la gestion et de maintenir la cohérence du fonctionnement. Ces six actions sont celles retenues pour l’analyse effectuée dans le cadre de ce RAP. Cependant, pour tenir compte des rapports parlementaires de l’automne 2005, comme des remarques du Comité Interministériel d’Audit des Programmes (CIAP) lors de son audit rendu public en avril 2006, les travaux d’élaboration du Projet de loi de finances 2007 menés en 2006 ont conduit à modifier pour 2007 l’architecture budgétaire. S’est ainsi ajoutée dans le PAP 2007 une nouvelle action budgétaire « réseau diplomatique », la septième, pour donner plus de visibilité budgétaire et politique au réseau des ambassades, consulats et autres services du programme qui contribuent à la réalisation des objectifs décrits dans le projet de performance. Elle a donc amené à diminuer en 2007 les crédits placés dans l’action 1. S’inscrivant dans le cadre d’un suivi plus fin et systématique du coût, de la justification et des évolutions de nos contributions internationales, la fusion des anciennes actions 3 et 4 en une nouvelle action 4 « contributions internationales » devait par ailleurs permettre de regrouper dans une seule masse budgétaire la quasi-totalité des crédits du programme consacrés à l’action multilatérale. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 105 Action de la France en Europe et dans le monde 23 -->
 
 ACTION n° 01 : Coordination de l’action diplomatique
 
@@ -574,7 +558,6 @@ ACTION n° 05 : Coopération militaire et de défense
 ACTION n° 06 : Soutien
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -619,7 +602,6 @@ Parallèlement à cette planification, la France a présenté un candidat à la 
 [^7]: 7 de ces 8 élections ont été remportées (échec à l'Organisation internationale de contrôle des stupéfiants).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 25 -->
 
 Taux d'encadrement ONU :
 
@@ -650,7 +632,6 @@ La présence de Français et l’usage du français dans les instances de décis
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -669,7 +650,6 @@ La France continue à jouer le rôle déterminant qu’elle a toujours tenu pour
 Le monde est aujourd’hui confronté à des menaces qui sont plus variées et moins prévisibles : terrorisme, prolifération des armes de destruction massive, conflits régionaux, déliquescence de certains États, criminalité organisée… Pour répondre à toutes ces menaces et ainsi contribuer au renforcement de la sécurité internationale, notre action s’appuie sur une large palette d’activités, tant au niveau national que régional (Union Européenne, Alliance Atlantique, OSCE, Conseil de l’Europe) et universel (ONU). Afin de tenir compte de l’actualité internationale et de l’action de la diplomatie française, les foyers de crise jugés les plus significatifs sont passés de 9 dans le PAP 2006 à 11 dans le PAP 2007. Ainsi un sous-indicateur sur le processus de Paix au Proche-Orient a complété celui sur la Syrie et le Liban. Un sous-indicateur sur le Haut Karabakh a également été créé, afin de souligner notre contribution à la relance des négociations entre l’Arménie et l’Azerbaïdjan. Les Projets annuels de performance du programme 105 fournissent des bilans détaillés par sous-indicateur des réalisations passées.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 27 -->
 
 ## OBJECTIF n° 4 : Promouvoir le multilatéralisme (du point de vue du citoyen)
 
@@ -694,7 +674,6 @@ Le monde est aujourd’hui confronté à des menaces qui sont plus variées et m
 Conformément à un engagement ancien et profond, la France souhaite contribuer activement à l’avènement d’un monde multipolaire, fondé sur le droit et la justice. Membre fondateur de l’Organisation des Nations Unies (ONU) et de toutes les organisations et agences qui forment la famille des Nations Unies, membre fondateur de l’Union Européenne et de toutes les organisations internationales européennes, notamment le Conseil de l’Europe et l’OSCE, membre fondateur de l’Alliance atlantique et de l’OCDE mais aussi du G7/G8, notre pays a toujours défendu l’idée que la vie internationale doit être organisée de telle sorte que tous les États mais aussi les organisations non-gouvernementales et la société civile puissent participer à l’édification d’un monde sûr, juste et prospère. Dans cette perspective, l’action diplomatique de la France vise notamment à participer activement à toute grande négociation internationale dans quelque domaine que ce soit (politique, économique ou technique) de l’activité internationale, mais aussi à contribuer, par ses propositions et son action diplomatique, à ce que les organisations internationales dont notre pays est membre sachent répondre aux défis de notre temps. Afin de compléter l’évaluation de la performance du programme 105, un sous-indicateur a été ajouté dans chacun des deux indicateurs de l’objectif. Le premier porte sur la lutte contre la prolifération des armes de destruction massive (biologiques, chimiques et nucléaires) et de leurs vecteurs (missiles) qu’il était essentiel de faire figurer, en complément du sous-indicateur sur la dissémination des armes classiques. Le deuxième traite de la réforme de l'OCDE. Il a été ajouté en raison de l’intérêt porté par la France à l’aboutissement de cette réforme comme aux réflexions sur un élargissement à d’autres membres. Les Projets annuels de performance du programme 105 fournissent des bilans détaillés par sous-indicateur des réalisations passées.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 5 : Assurer un service diplomatique de qualité (du point de vue du contribuable)
 
@@ -730,12 +709,10 @@ La ligne concernant la dispersion immobilière des autres ministères, non rempl
 L’amélioration de la qualité et de l’efficacité de l’outil diplomatique, dans un souci de coûts maîtrisés, constitue une préoccupation constante du Ministère des Affaires étrangères. Le « contrat de modernisation » 2006-2008, signé le 18 avril 2006 par les ministres des Affaires étrangères et du Budget, a concrétisé ce souci en prévoyant seize réformes structurelles touchant principalement le personnel, le réseau à l’étranger, le suivi des opérateurs, les procédures comptables et la politique immobilière, ainsi que quatre axes de développement concernant la gestion des carrières et la rémunération des agents, le plan informatique, l’attractivité de la France dans les domaines universitaire et scientifique et sa présence dans les institutions européennes. De plus, ce contrat comprend quatre accords de gestion relatifs aux variations de change, au traitement budgétaire des contributions obligatoires aux organisations internationales, au produit des cessions immobilières et aux recettes issues des visas. Par ailleurs, la mise en place effective du contrôle de gestion depuis le 1er janvier 2006, en administration centrale et progressivement dans le réseau des postes à l’étranger, permettra d’améliorer la gestion de l’ensemble du programme tout en développant le dialogue de gestion.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 29 -->
 
 Le coefficient de gestion devrait notamment permettre d’établir une base de comparaison avec les programmes ayant également retenu un indicateur de ce type. Le pourcentage actuel s’établit à un niveau jugé satisfaisant. Le MAE est par ailleurs résolument engagé dans un processus de rationalisation et de réduction du nombre de ses emprises, en cohérence avec les directives arrêtées par le CIMEE : projet de regroupement immobilier à Paris ; mise en œuvre d’opérations de regroupement  à l’étranger (Madrid, Vienne, Londres, Athènes, Tokyo, Jakarta, Séoul, etc.), tant pour des raisons de fonctionnalité et de minoration des coûts immobiliers à l’étranger que pour des raisons de sécurité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -766,7 +743,6 @@ Le coefficient de gestion devrait notamment permettre d’établir une base de c
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 31 -->
 
 <!-- tableau id=p031-t131 pages=31 -->
 - **Titre** : CONSOMMATION
@@ -812,7 +788,6 @@ Le coefficient de gestion devrait notamment permettre d’établir une base de c
 La consommation du plafond d'emploi ministériel s'est élevée à 16.664 ETPT en moyenne annuelle, soit 99,67% du plafond voté par le Parlement (16.720 ETP). Le rythme de consommation du plafond d'emploi montre d'une part, un pic au début de l'été (lié aux tuilages au moment du mouvement annuel), d'autre part une consommation moyenne en fin d'année 2006 nettement inférieure à celle du début de l'année 2006. Ce rythme de consommation permet d'aborder les engagements de l'année 2007 dans de bonnes conditions. La répartition par catégorie ou par programme ne montre pas de décalage significatif entre le plafond d'emploi défini pour la première année en mode LOLF et la réalité de la consommation des effectifs du Ministère des affaires étrangères. Ce constat doit être mis en regard d'une structure d'emploi atypique, caractérisée par une faible proportion d'agents titulaires (38% à l'échelle du ministère des affaires étrangères, entre 51% du programme 151 et 12% du programme 209) et par une forte proportion de contractuels (de droit français ou de droit local) ; ces caractéristiques donnent également leur spécificité aux outils de suivi du plafond d'emploi. La moyenne annuelle de consommation dans les catégories G1 et G2 (titulaires et CDI, respectivement en administration centrale et à l'étranger) a été légèrement supérieure à la répartition initiale du plafond (101,4% de consommation). La consommation moyenne de la catégorie G3 (CDD) était en revanche inférieure au plafond (94,2%), du fait de l'anticipation des mouvements en gestion, et particulièrement de l'anticipation des transferts d'assistants techniques à l'AFD. La catégorie G4 (militaires hors budget) a également consommé moins que la dotation initiale (96,9%), en raison notamment de la requalification de contrats de la catégorie 4 vers la catégorie 3 (et donc d’une dotation non consommable de 17 ETP de cette catégorie), ainsi que de l’anticipation de la rationalisation du réseau des gendarmes gardes de sécurité. Les recrutés locaux (catégorie G5) étaient également légèrement plus nombreux que la répartition initiale du plafond d'emploi (102,1%), en raison en particulier d'une surévaluation initiale de l'impact du temps partiel ; cette surconsommation est depuis en voie de résorption. Les flux détaillés d’entrés et de sorties des effectifs ne sont pas disponibles à la date de la publication du rapport annuel de performance.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## Crédits de personnel
 
@@ -837,7 +812,6 @@ Bien que le périmètre budgétaire du titre 2 ait été correctement défini au
 -G5 - Recrutés locaux des services diplomatiques et consulaires : 17.141 € Toutefois, de fortes dispersions entre les coûts réels par programme (notamment pour les contractuels et les recrutés locaux) ont abouti à d’importants déséquilibres notamment sur les programmes 209 (40 M€ de crédits manquants) et
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 33 -->
 
 105 (sur-doté). Ainsi, le coût moyen réel des contractuels du programme 209 est près de deux fois supérieur à celui du programme 105 car leur indice de rémunération (experts) et l’indemnité de résidence (pays difficiles) qui leur est attribuée sont plus élevés que pour le reste du ministère. L’effet est accentué par la proportion des contractuels en poste à l’étranger, nettement plus importante au sein du programme 209. De même le coût moyen des recrutés locaux du programme 185 (pays OCDE, agents qualifiés) est supérieur à celui du programme 105 (qui regroupe les emplois de service non qualifiés). Le budget 2007 a pris en compte ces différences de coûts moyens pour les catégories G3 et G5, qui sont désormais différenciés par programme. Par ailleurs, les éléments suivants ont contribué à aggraver les déséquilibres observés :
 
@@ -870,7 +844,6 @@ La consommation moyenne annuelle, soit 8.745 ETP, s'est élevée à 99,25% de la
 Le solde en fin de gestion, avant opération de fongibilité asymétrique, est de 6,9M€. Une partie de ce solde (4 039 837,98 €) a été affecté au paiement des contributions internationales obligatoires par fongibilité asymétrique. Le solde net en fin de gestion s’établit par conséquent à 2,8M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Le taux de consommation en titre 2 par rapport aux crédits ouverts en LFI n’est pas pertinent pour les raisons évoquées supra. Le taux de consommation en titre 2 par rapport à la totalité des crédits ouverts (LFI ajustée des ouvertures et annulations) est de 98,7%. Compte tenu de ces éléments, les coûts moyens d’emploi du programme (hors prestations sociales) sont les suivants :
 
@@ -915,7 +888,6 @@ Le montant de la contribution du programme 105 au compte d’affectation des pen
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 35 -->
 
 ## DÉPENSES HORS PERSONNEL
 
@@ -944,7 +916,6 @@ La mise en œuvre hors titre 2 du programme 105 aura globalement été conforme 
 Bien que le programme 105 soit construit en AE différents de CP, les éléments détaillés relatifs à la consommation des AE ne sont pas disponibles à la date de la publication du rapport annuel de performance.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p036-t170 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -973,7 +944,6 @@ Bien que le programme 105 soit construit en AE différents de CP, les éléments
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 37 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1020,7 +990,6 @@ On observe une importante sous-consommation des crédits de titre 3 de l’actio
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les éléments ci-après concernent des dépenses non ventilées dans les sous-actions : Les dépenses de fonctionnement (frais de représentation et frais de mission) des directions et services d’administration centrale de l’action (Commission Nationale pour l’Élimination des Mines Antipersonnel incluse) se montent à 3 060 268 €, soit 313 632 € de moins que prévu. Sous-action 11 : Etat major
 
@@ -1041,7 +1010,6 @@ Une partie importante des dépenses de la sous-action a été imputée sur l’a
 -une partie des dépenses de fonctionnement courant et de structure (loyers réels, entretien immobilier et travaux, charges immobilières) des postes à l’étranger ont été exécutées sur l’action 6 titre 3 et titre 5. Les crédits de fonctionnement des postes diplomatiques ont en effet été délégués de manière globale, sans distinction selon les actions.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 39 -->
 
 Au total, les moyens des postes à l’étranger (dépenses de fonctionnement courant et de structure) étaient budgétés sur l’action 1 pour 95 345 939 €. Or seuls 74 385 029 € ont été exécutés sur l’action 1 titre 3. Les principaux postes de dépenses se décomposent de la manière suivante :
 
@@ -1083,7 +1051,6 @@ La LFI est supérieure de 640 000 € au PAP 2006. Cette différence est due :
 -à un amendement parlementaire augmentant de 600 000 € la dotation du programme d’invitation des personnalités d’avenir du Centre d’Analyse et de Prévisions (CAP) ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 -à 40 000 € de réserve parlementaire du Sénat au profit de la société des Cincinnati de France (20 000 €) et des sinistrés de Louisiane (20 000 €). Interventions du Ministre des Affaires étrangères :
 
@@ -1113,7 +1080,6 @@ Elles sont constituées d’une contribution au budget du CAPE (Centre d’accue
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 41 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1155,7 +1121,6 @@ Alors que rien n’était budgété en titre 5 en LFI 2006, une consommation de 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les 320 500 € de différence entre le PAP et la LFI 2006 correspondent à la réserve parlementaire de l’Assemblée Nationale au profit de 8 associations, dont l’Association pour la Démocratie en Europe (150 000 €), la Fondation Robert Schuman (100 000 €) et Paneurope France (40 000 €). Les crédits d’intervention de cette action se décomposent de la manière suivante :
 
@@ -1197,7 +1162,6 @@ Les 320 500 € de différence entre le PAP et la LFI 2006 correspondent à la r
 La dotation 2006 s’est élevée à 259 814 803 € dont 150 000 € de réserve parlementaire : 100 000 € ont été octroyés à l’Institut du Monde Arabe par l’Assemblée Nationale et 50 000 € par le Sénat.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 43 -->
 
 L’exécution de la dépense est supérieure de 4,15 % à la prévision en LFI. Sous-action 31 : Contributions en euros
 
@@ -1247,7 +1211,6 @@ Certaines dépenses ont été moins importantes que prévues. S’agissant de l�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1294,7 +1257,6 @@ Les 6 principales opérations représentent 244,3 M€ des 270,9 M€, soit 90,2
 La dotation en début d’année s’est élevée à 66 487 015 €. Le budget exécuté n’a représenté que 56 169 204 €, soit 84,5% de ce total.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 45 -->
 
 Le programme n’a en effet payé que 16,67 M€ pour l’OTAN au lieu des 24,21 M€ prévus car, compte tenu des besoins des OMP, la partie des contributions portant sur le début de l’année 2007 n’a pas été versée, comme cela se faisait auparavant.
 
@@ -1336,7 +1298,6 @@ Le montant total de ces contributions s’élève à 21 M€ (20 984 642 €). L
 225 000 € étaient inscrits en LFI en titre 3 afin de couvrir les frais de fonctionnement de la Direction de la Coopération Militaire et de Défense (DCMD) qui se sont élevés à 199 606 € (4 621 € de frais de réception et 194 985 € de frais de mission). A la demande de la comptabilité publique, 6 664 736 € initialement budgétés en titre 6 ont été exécutés sur le titre 3. Il s’agit, en particulier, des dépenses d’appui logistique à l’assistance technique (transport et changement de résidence des coopérants militaires techniques et de leurs familles). Le comptable a en effet estimé que cette imputation résultait du lien juridique entre les assistants techniques et l’État français.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Compte tenu de ces règles comptables, les dépenses afférentes au titre 3 ont été logiquement plus élevées que prévu mais l’accroissement des dépenses d’appui logistique à l’assistance technique a été très modéré (+0,17 M€).
 
@@ -1372,7 +1333,6 @@ En Afrique subsaharienne, la DCMD accompagne la montée en puissance des brigade
 S’agissant des ENVR, un séminaire a été organisé en mai 2006 afin d’identifier les évolutions envisageables pour améliorer le réseau actuel. Les discussions ont mis en évidence 4 modes d’action à privilégier pour obtenir un système cohérent de formation : mise en valeur de pôles d’excellence dans le domaine du soutien de la paix, développement d’un cursus complet et cohérent de formation des cadres militaires francophones, adaptation des ENVR qui dispensent des formations de spécialité, recherche de complémentarité entre ces écoles et les autres centres de formation en Afrique.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 47 -->
 
 Par ailleurs, la DCMD développe un nouveau type de coopération fondée sur la mutualisation et la participation de nos partenaires européens ainsi que nord et sud-américains à nos « produits » de coopération (exemple de l’EMP de Bamako). L’objectif à terme est d’implanter sur le continent africain des pôles de formation multinationaux et plurilingues à forte visibilité et plus grande efficacité.
 
@@ -1398,7 +1358,6 @@ La Police d'Intervention Rapide a joué un rôle prépondérant dans le conflit 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1441,7 +1400,6 @@ La consommation de crédits de titre 3 est supérieure de 10,27 % (+ 10 753 080 
 -frais de mission et de réception des services de soutien : 2 399 242 €.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 49 -->
 
 ## Sous-action 61 : administration centrale (frais de justice)
 
@@ -1472,7 +1430,6 @@ Les dépenses d’immobilier de titre 3 correspondent :
 -aux crédits relatifs à l’expérimentation des loyers budgétaires à Paris (5 171 200 €) et à Nantes (1 431 142 €) ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 -aux coûts de structure de l’administration centrale à Paris et à Nantes : locations et taxes immobilières (2 744 900 €), énergie et fluides (1 780 657 €), maintenance des installations (3 022 238 €), crédits de fonctionnement des services nantais (3 539 981 €).
 
@@ -1510,7 +1467,6 @@ Or, les dépenses correspondantes ont en partie été exécutées sur l’action
 Le montant des dépenses d’investissement a été substantiellement augmenté par rapport à celui initialement prévu afin de se conformer aux nouvelles règles édictées par la comptabilité publique cf. supra). C’est la raison pour laquelle le montant des dépenses informatiques de titre 5 a crû de 9 864 239 € par rapport à la prévision avec une consommation de 13 283 240 €.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 51 -->
 
 ## Dépenses d’équipement
 
@@ -1519,7 +1475,6 @@ Les dépenses relatives au parc automobile à l’administration centrale ont é
 Les achats de véhicules blindés imputés sur cette action se sont élevés à 587 617 €.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1598,7 +1553,6 @@ SOLIDARITÉ À L’ÉGARD DES PAYS EN DÉVELOPPEMENT
 SOLIDARITÉ À L’ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 53 -->
 
 <!-- tableau id=p053-t147 pages=53 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1637,7 +1591,6 @@ Les mêmes règles de déversement ont été appliquées sur la LFI et son exéc
 -les dépenses relatives au réseau de communication, au chiffre et à l’informatique sont réparties au prorata des dépenses estimées des programmes puis, au sein de ces programmes d’une part, et pour la partie non ventilée d’autre part, en fonction des ETP de chaque action ; - celles consacrées à la gestion des ressources humaines et à la formation sont ventilées sur toutes les actions politiques au prorata des ETP ; - les dépenses d’investissement et d’équipement immobilier sont réparties en fonction des projets en cours. La répartition par programme est fonction de la destination de ces projets. Lorsque ceux-ci concernent plusieurs actions, la répartition est réalisée au prorata des effectifs. Ainsi, la proportion attribuable aux projets immobiliers relatifs à des résidences est affectée à l’action « Coordination de l’action diplomatique » du programme « Action de la France en Europe et dans le monde », celle concernant la construction d’antennes consulaires est ventilée sur l’ensemble des actions du programme « Français à l’étranger et étrangers en France ». La proportion relative aux  projets communs est répartie sur l’ensemble des programmes ; - les autres dépenses de soutien sont ventilées au poids budgétaire de chaque action politique des cinq programmes du Ministère des Affaires Etrangères. Par ailleurs, les dépenses d’animation du réseau logées dans l’action  « coordination de l’action diplomatique »  ont été réparties au prorata des ETP sur chaque action politique des cinq programmes du MAE. Les hypothèses de déversement ont été revues lors de la construction du PLF 2007 suite aux changements budgétaires décidés et aux recommandations du comité interministériel d’audit des programmes. Les travaux d’analyse des coûts en seront plus fins et plus précis, moins approximatifs, notamment avec la création de l’action « réseau » au sein du programme, qui permettra de différencier les dépenses dédiées au réseau de celles du soutien en centrale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -1674,7 +1627,6 @@ L’écart total de 86,2 M€ entre la prévision LFI 2006 (1,43 Mds d’€) et
 - la mise en réserve de 5 % des crédits ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 55 -->
 
 - l’imputation sur le titre 3 d’un certain nombre de dépenses afférentes au soutien des coopérants (cf. supra)
 
@@ -1719,7 +1671,6 @@ L’écart total de 86,2 M€ entre la prévision LFI 2006 (1,43 Mds d’€) et
 Les mêmes règles de déversement ont été appliquées sur la LFI et son exécution. Le programme « Action de la France en Europe et dans le monde », par ses actions « Coordination de l’action diplomatique » et « soutien », se déverse dans les quatre autres programmes gérés par le MAE.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -1730,7 +1681,6 @@ Les dépenses du programme contribuent à hauteur de 469,3 M€ au fonctionnemen
 -action « soutien » : 60%. Les dépenses par action, notamment leur lien avec l’activité et la performance, font l’objet de commentaires détaillés dans la partie JPE du présent document. On note une hausse de 124,3 M€ de la dépense complète du programme en exécution budgétaire par rapport à la LFI. L’écart entre prévision et exécution en dépense complète (après ventilation interne et externe) est dû au déversement interne (voir dans la partie précédente) et au déversement externe vers les programmes « Audiovisuel extérieur », « Rayonnement culturel et scientifique », « Français à l’étranger et étrangers en France » et « Solidarité à l’égard des pays en développement », qui est passé globalement de 507,3 M€ en LFI à 469,3 M€ en exécution complète, soit une baisse de 38,1 M€, en plus des explications déjà fournies dans la partie dépenses exécutées après ventilation interne (analyse des résultats). La baisse du déversement du programme s’explique par le fait que les hypothèses de déversement (clefs de répartition) sont restées figées. En effet, les dépenses exécutées en 2006 à répartir, soit celles de l’action « coordination de l’action diplomatique » et de l’action « soutien », sont globalement inférieures aux crédits votés en LFI (comme vu ci-avant), générant ainsi ces variations dans les déversements. Le déversement externe de l’action « coordination de l’action diplomatique » du programme passe de 238,1 M€ en LFI à 189,4 M€ en exécution et le déversement externe de l’action « soutien » du programme passe de 269,2 M€ en LFI à 279,8 M€ en exécution, soit une diminution globale de 38,1 M€ en terme d’impact du déversement du programme sur les autres programmes.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 57 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1769,7 +1719,6 @@ Les coûts directs du programme comprennent les charges décaissées (personnel,
 -511 M€ de charges de personnel (hors frais de mission) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2006 -->
 
 -194 M€ de dotations aux amortissements (dont principalement de la charge d’utilisation du parc immobilier non spécifique) et aux provisions pour risques et charges ;
 
@@ -1780,7 +1729,6 @@ Les coûts directs du programme comprennent les charges décaissées (personnel,
 -23 M€ de charges de gestion ordinaire. L’analyse des coûts directs par action se calque sur l’analyse des dépenses directes par action détaillée dans la partie JPE du présent document, à laquelle se rajoute les écritures comptables de fin d’exercice. Les mêmes règles de déversement ont été utilisées pour la LFI, en dépenses exécutées après ventilation et en coûts complets. Aussi, en termes de répartition des charges entre programmes, les pourcentages de répartition de l’action « soutien » du programme « Action de la France en Europe et dans le monde » vers les autres programmes sont-ils identiques. Par rapport aux dépenses complètes (1,047 Mds d’€), les coûts complets, qui représentent 1,085 Mds d’€ après ventilation interne et externe pour l’ensemble du programme, intègrent la quote-part des charges non décaissées. Cela induit mécaniquement une hausse du déversement externe, les clefs de répartition étant restées figées.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 Rayonnement culturel et scientifique Programme n° 185 61 -->
 
 ## PROGRAMME 185
 
@@ -1799,7 +1747,6 @@ Les coûts directs du programme comprennent les charges décaissées (personnel,
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Rayonnement culturel et scientifique Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1816,7 +1763,6 @@ En cette première année de mise en œuvre de la LOLF, le programme 185 a été
 - renforcer le français comme langue européenne et internationale : L’accroissement du nombre d’élèves inscrits aux sessions de cours de langue dans les établissements culturels (72 695 en 2006 contre 69 098 en 2005 selon l’indicateur 1.3), atteste de l’attrait continu qu’exerce la langue française. Cette augmentation n’a pas empêché la poursuite de la rationalisation de notre réseau culturel qui a conduit à la fermeture de plusieurs instituts ou centres culturels en Europe (notamment Séville). Parmi les cinq initiatives lancées en faveur du français en 2006 dans le cadre d’un Plan de relance pour le français présenté par M. Douste-Blazy et Mme Girardin, l’une porte plus spécifiquement sur la promotion du plurilinguisme dans les systèmes éducatifs européens. Par ailleurs, les actions de formation au français des fonctionnaires, diplomates, journalistes et traducteurs des États membres de l’Union européenne (UE) ont été poursuivies en 2006, en complément de l’action menée par l’Organisation internationale de la Francophonie (OIF), dans le cadre du Plan pluriannuel pour le renforcement du français. Le XIème Sommet des chefs d’État et de gouvernement de la Francophonie a été organisé à Bucarest en septembre 2006, pour la première fois dans cette région du monde, mettant ainsi en valeur la Roumanie, pôle francophone en Europe - promouvoir la création artistique et intellectuelle française :
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 185 Rayonnement culturel et scientifique 63 -->
 
 En 2006, la fusion de l’Association française pour l’action artistique (AFAA) et de l’Association pour la diffusion de la pensée française (ADPF) a donné naissance à un nouvel opérateur au service du rayonnement culturel de la France à l’étranger, CulturesFrance, doté d’un budget de plus de 30 M€. L’organisation de la saison « Francoffonies » a souligné la créativité des artistes francophones et des écrivains de langue française.
 
@@ -1841,7 +1787,6 @@ En 2006, la fusion de l’Association française pour l’action artistique (AFA
 - INDICATEUR 4.1 : Qualité des projets éligibles aux programmes conjoints de recherche - INDICATEUR 4.2 : Taux d’appels d’offres européens remportés par l’expertise française
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Rayonnement culturel et scientifique Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## OBJECTIF 5 : Assurer un service culturel et de coopération efficient et de qualité
 
@@ -1856,7 +1801,6 @@ En 2006, la fusion de l’Association française pour l’action artistique (AFA
 - INDICATEUR 6.3 : Coût pour l’Etat, par élève et par catégorie d’élèves - INDICATEUR 6.4 : Part des ressources propres dans les ressources des établissements français à l’étranger.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 185 Rayonnement culturel et scientifique 65 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1903,7 +1847,6 @@ En 2006, la fusion de l’Association française pour l’action artistique (AFA
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1932,7 +1875,6 @@ En 2006, la fusion de l’Association française pour l’action artistique (AFA
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 185 Rayonnement culturel et scientifique 67 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1951,7 +1893,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1970,7 +1911,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 185 Rayonnement culturel et scientifique 69 -->
 
 <!-- tableau id=p069-t237 pages=69 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2011,7 +1951,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2059,7 +1998,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 185 Rayonnement culturel et scientifique 71 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2086,7 +2024,6 @@ Action n°04 (6,71%)
 Action n°05 (61,99%)
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Rayonnement culturel et scientifique Programme n° 185 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2113,7 +2050,6 @@ Le document de politique transversale sur l’action extérieure de l’État pr
 [^1]: 1 L’action n°3 consacrée à l’audiovisuel extérieur a été retirée du programme 185 sur proposition parlementaire, pour constituer le programme 115.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 185 Rayonnement culturel et scientifique 73 -->
 
 ## 3 - Services et opérateurs
 
@@ -2132,7 +2068,6 @@ ACTION n° 05 : Service public d’enseignement à l’étranger
 [^1]: 1 L’AFAA a en 2006 fusionné avec l’ADPF (fusion-absorption de l’ADPF par l’AFAA). Les nouveaux statuts de l’association « CulturesFrance » (ex-AFAA) sont en cours d’approbation. 2 EDUFRANCE est en cours de transformation et deviendra le GIP « CampusFrance » auquel EGIDE adhérera.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2173,7 +2108,6 @@ Les données consolidées concernant l’exécution 2006 devraient être connues
 Entre 2004 et 2006, le périmètre pris en considération pour le recensement des filières a évolué : en 2004, le nombre des filières était plus restreint (58 filières mentionnées dans le PAP 2006), mais prenant en compte l’Université de Galatasaray à Istanbul et ses 2 500 étudiants, ce qui accroissait considérablement leur nombre. Le périmètre est désormais circonscrit aux filières universitaires stricto sensu, aujourd’hui plus nombreuses qu’en 2004 La modification de la mesure de l’indicateur dans le PAP 2007 nécessite de corriger les valeurs inscrites dans le PAP 2006 (56 et 6209) afin de garder une certaine cohérence dans la mesure de la performance.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 75 -->
 
 <!-- tableau id=p075-t154 pages=75 -->
 - **Titre** : INDICATEUR 1.3 : Nombre d’élèves et d’étudiants inscrits dans les établissements culturels
@@ -2226,7 +2160,6 @@ Par ailleurs, les chiffres recueillis fin janvier 2006 (hors Suisse qui, jusqu�
 -CCIP (Diplômes de spécialité) : 6.606
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 -Alliance Française : 2.163
 
@@ -2235,7 +2168,6 @@ Par ailleurs, les chiffres recueillis fin janvier 2006 (hors Suisse qui, jusqu�
 L’objectif 1 « Promouvoir la langue française » a pour but de développer les demandes de langue française, d’y répondre de façon toujours plus adéquate et de promouvoir le plurilinguisme. Les indicateurs choisis permettent de mesurer l’attrait exercé par la langue française auprès de publics variés. Ainsi, le développement des sections bilingues (indicateur 1) constitue une des priorités du MAE en matière de promotion de la langue française, car ces dispositifs permettent la formation d’une élite francophone. Les bons résultats constatés reflètent la forte mobilisation des agents de notre réseau culturel et linguistique et l’intérêt marqué par les responsables éducatifs des pays concernés pour la démarche. Ces efforts portent d’une part, sur la formation des enseignants de ces sections et d’autre part, sur les négociations avec les autorités éducatives des pays concernés. Le nombre de sections bilingues et d’élèves inscrits est plus élevé que prévu. En effet, le réseau des sections bilingues s’est étendu au sein de pays qui avaient déjà mis en place cette modalité d’enseignement du français et en français. Ainsi, la variation observée est la suivante : Espagne : +23 sections ; Allemagne : +18 ; Bulgarie : +4 ; Pologne : +3. Par ailleurs, ont été systématiquement prises en compte les sections où une seule matière est enseignée en français : Roumanie : + 59 sections ; Suisse : +17 ; Portugal : +16. La définition de l’enseignement bilingue demeurera inchangée à l’avenir. La promotion de la langue française cible naturellement celui des étudiants, public à haut potentiel. Les « filières francophones d’enseignement supérieur » constituent un puissant levier de l’influence française Elles contribuent, par la qualité des formations qu’elles dispensent, à fidéliser sur le long terme des étudiants de bon niveau académique, pour la plupart issus du réseau des lycées français. Le Département travaille actuellement au renforcement de ce dispositif en élaborant avec le Ministère de l’Éducation Nationale, de l’Enseignement supérieur et de la recherche (MENESR), une « Charte de qualité pour l’enseignement supérieur français à l’étranger » qui permettra, par une série d’indicateurs, de faire émerger un guide de « bonne conduite » pour l’ensemble des acteurs concernés par ce type de montage : administrations centrales (MAE, MENSR), ambassades, établissements d’accueil). En 2006 : le périmètre est désormais circonscrit aux filières universitaires stricto sensu, aujourd’hui plus nombreuses qu’en 2004. Naturellement, le réseau des établissements culturels est un puissant instrument au service du rayonnement de la langue française. L’ensemble du réseau a été incité à concentrer ses efforts sur 4 objectifs : le français de spécialité, la promotion des études en France et du débat d’idées, le partenariat dans le domaine de l’ingénierie culturelle et la diffusion de la création culturelle française. Ce recentrage, conjointement aux efforts demandés aux établissements pour mieux promouvoir leurs actions (marketing plus dynamique des cours et campagne visant de nouveaux publics) et pour accroître leur taux d’autofinancement (52,21 % en 2006) et de cofinancement par des sources extérieures, explique  les bons résultats obtenus (+ 3.660 inscrits dans les établissements culturels en 2006 par rapport à la prévision). Le Département s’efforce de maintenir un équilibre entre l’objectif qualitatif de développement de cours de spécialité, souvent à effectifs réduits, et les cours généralistes à fort effectif, dont le taux d’autofinancement est plus élevé. Il est à signaler que dans les pays relevant du programme 185, six établissements culturels ont été fermés, (instituts français ou centres culturels de Cologne, Dresde, Gênes, Gand, Graz et Séville). Par ailleurs, la démarche de certification participe aussi de cet effort de promotion de la langue française. En effet, les certifications permettent de valider par un diplôme national du ministère de l’Éducation nationale des compétences en français langue étrangère, selon l’échelle du Cadre européen commun de référence pour les langues. Elles impliquent les centres d’examen dans une démarche qualité. Surtout, ces diplômes constituent un élément de motivation pour les apprenants. Ce sont enfin des outils de politique éducative et linguistique lisibles et reconnus qui représentent un point d'appui important à nos partenariats avec les autorités éducatives étrangères en charge de l’enseignement du français.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 77 -->
 
 ## OBJECTIF n° 2 : Promouvoir les idées, expressions artistiques et productions audiovisuelles françaises (du point de vue du contribuable)
 
@@ -2256,7 +2188,6 @@ L’exportation des biens culturels (musique, cinéma, documentaire, livres, pro
 Le dernier chiffre d’affaires relatif à la vente des programmes de télévision à l’étranger (annoncé en septembre 2006) porte sur l’année 2005. Il est de 112,5 M€ en augmentation de 4% par rapport au montant 2004. Les éléments qui ont favorisé cette augmentation sont, outre la situation du marché international, le bon état de la production française dans les trois grands genres de programmes que sont l’animation, le documentaire et la fiction avec un dynamisme particulier pour cette dernière catégorie grâce à des formats et des contenus mieux adaptés à l’international. Longtemps réfractaires à la production française, les États-Unis se sont imposés en 2005 comme le 3ème débouché des programmes français après l’Italie et l’Allemagne. L'augmentation constatée des exportations de livres, en 2005 par rapport à 2004 (+5% : 541 millions d'euros en 2004 pour 570 en 2005) tient à un bon chiffre pour les pays francophones du nord (première zone d'exportation représentant plus de la moitié du volume) que la profession analyse comme résultant notamment d'une politique commerciale d'ouverture de comptes (relations commerciales directes des distributeurs français avec les libraires de Belgique et du Luxembourg). On constate par ailleurs un tassement des exportations dans les pays de l'Europe non francophone, à l'exception des pays nouveaux entrants dans l'Union Européenne : de façon contrastée d'un pays à l'autre, globalement de + 19,4% (3,9 millions d'euros en 2004 et 4,9 en 2005). Jusqu’en 2005, seul le volume de copies de disque vendues à l'étranger était connu et non le chiffre d’affaires des ventes. En 2005, 28,8 millions d'albums ont été vendus pour un chiffre d’affaires estimé de 183,3 millions d'Euros. S’il n’est pas possible d’inscrire une cible (il n’existe pas de critère objectif permettant d’établir rigoureusement une telle cible) cet indicateur n’en est pas moins pertinent a posteriori : dégageant une tendance il permet d’élaborer une stratégie mieux ciblée. Il est à noter qu’aucune comparaison ne peut être établie avec la valeur 2003 inscrite dans le PAP 2006 (57,7 M€) car les éléments de calcul étaient différents. Les chiffres 2006 fournis par les statistiques du Centre nationale de la cinématographie - CNC ne peuvent pas être commentés car ils ne seront publiés qu'en septembre/octobre 2007. Pour 2005, les recettes cinématographiques générées par l'exportation des films français représentaient 153,2 millions d’euros, soit une augmentation de 8,4% par rapport à 2004. Avec 60,5 millions d’euros, l'Europe de l'Ouest reste le premier marché pour l'exportation des films français récents, suivi de l'Amérique du Nord (25,3M€) et de l'Asie (20,6M€). Comme les années précédentes, les 3 premiers pays acheteurs de films français sont l'Italie, le Japon et l'Allemagne. Ces trois pays totalisent 35,8% de l'ensemble des recettes. La zone États-Unis – Canada anglophone reste le 5ème acheteur et la CEI constitue un marché en hausse depuis 2 ans. OBJECTIF n° 3 : Renforcer le rôle de la France dans la formation des élites (du point de vue du citoyen)
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p078-t270 pages=78 -->
 - **Titre** : INDICATEUR 3.1 : Nombre d’étudiants étrangers inscrits dans les 2e et 3e cycles de l’enseignement supérieur
@@ -2273,7 +2204,6 @@ Les données 2004 correspondent au nombre consolidé des étudiants étrangers e
 Par la formation de leurs futurs dirigeants et cadres, la France entend tisser des liens durables et privilégiés avec les pays concernés par le programme et, ainsi, renforcer son influence. Dans cette perspective, le MAE travaille en étroite relation avec le MENESR. L’indicateur « Nombre d’étudiants étrangers inscrits dans les 2e et 3e cycles de l’enseignement supérieur » mesure l’importance quantitative et qualitative de nos programmes visant à la formation des élites. Il évalue aussi l’attractivité de la France pour les futures élites étrangères. Les données pour 2006 devraient être connues au mois de juin prochain. Toutefois, l’évolution prévue en 2006 s’appuie sur une prévision d’augmentation de 3% des effectifs pour le niveau M et de 2 % pour le niveau D, et devrait donc atteindre le chiffre de 30 395 étudiants. Elle correspond à la croissance des flux attendue dans les niveaux retenus comme prioritaires dans la politique d’attractivité mise en œuvre par le gouvernement (Master et Doctorat). En 2005 ces niveaux totalisaient 52 % des effectifs d’étudiants étrangers. La politique mise en place depuis 2001 pour renforcer l’attractivité de la France dans les disciplines (économie, gestion, sciences) et les niveaux (Master et Doctorat) retenus comme prioritaires ont concouru aux résultats affichés. Les principales mesures engagées sont l’augmentation du nombre des bourses octroyées dans les niveaux et filières prioritaires, la mise en place de programmes d’excellence (Bourses Major, Eiffel et Eiffel doctorat), la création de collèges doctoraux avec le Japon, le Brésil, le Chili et la  Chine, la mise en place d’un guichet unique dès 2005 dans cinq pays, le Centre pour les Études en France (CEF), afin de conseiller et orienter les étudiants souhaitant poursuivre leurs études supérieures en France, l’ouverture de vitrines d’excellence de l’enseignement supérieur français à l’étranger.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 79 -->
 
 Les mesures adoptées plus récemment, l’adoption de la charte de qualité pour l’accueil des boursiers du gouvernement français, l’allègement des mesures administratives liées à l’entrée au séjour et à l’emploi des étudiants étrangers en France, introduit par la loi du 24 juillet 2006 et enfin le lancement de CampusFrance, agence pour la mobilité internationale universitaire et scientifique ne devraient produire leurs effets qu’à partir de 2008. OBJECTIF n° 4 : Développer les partenariats universitaires, techniques et scientifiques (du point de vue du citoyen)
 
@@ -2306,7 +2236,6 @@ La part de la France dans les jumelages institutionnels proposés par la Commiss
 Le partenariat est un outil privilégié pour renforcer l’influence de la France en matière universitaire, technique et scientifique. Il constitue le socle de la promotion de la recherche française sur le plan international, du renforcement des échanges entre les chercheurs français et leurs homologues étrangers, et du renforcement de l’attractivité de la France aux yeux des étudiants et des chercheurs. La réalisation 2006 de l’indicateur 4.1 « Qualité des projets éligibles aux programmes conjoints de recherche » traduit la qualité des programmes de recherche. Au regard du réalisé 2006 et des objectifs assignés, il conviendra de revoir à la hausse la valeur cible.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Le succès des jumelages institutionnels réside dans le fait que cet outil a permis aux pays demandeurs d’acquérir les instruments nécessaires pour assumer l’acquis communautaires à travers 4 programmes essentiels : PHARE (pays d’Europe centrale et orientale), CARDS (Balkans), TACIS (anciens pays de la CEI) et MEDA (pays de la Méditerranée). Face à l’élargissement de l’Union européenne à 27 membres, au renforcement de l’Europe sur la scène internationale, il a fallu opérer une réforme des instruments d’assistance communautaire : la totalité des anciens instruments ont été regroupés au 1er janvier 2007 en deux programmes : l’Instrument Pré Adhésion (IPA) se rapporte aux programmes PHARE, CARDS et l’Instrument Européen de Voisinage et de Partenariat regroupe les programmes MEDA et TACIS ce qui ne modifie en rien les indications chiffrées sur les jumelages. OBJECTIF n° 5 : Assurer un service culturel et de coopération efficient et de qualité (du point de vue du citoyen et du contribuable)
 
@@ -2338,7 +2267,6 @@ Les prévisions sont données à production constante d'informations des service
 Commentaires techniques : Ce taux inclut les rémunérations des expatriés affectés dans les établissements. Le sous-indicateur « recettes propres des établissements » n’a pas été repris dans le PAP 2007.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 81 -->
 
 <!-- tableau id=p081-t154 pages=81 -->
 - **Titre** : INDICATEUR 5.3 : Ratio d’efficience du réseau de coopération et d’action culturelle
@@ -2364,7 +2292,6 @@ L’objectif 5 « Assurer un service culturel et de coopération efficient et de
 -enfin, en raison d’une visibilité accrue des services scientifiques (perception nouvelle des enjeux de la R&D dans l’internationalisation des entreprises). Le développement de l’ADIT sur le marché de l’intelligence économique améliore l’indexation du site par les moteurs de recherche et sert l’image du service public de la veille. Mais cette évolution est fragile et tributaire de la performance de la base de connaissances et des cofinancements du Département et du MENESR pour mobiliser notamment les acteurs des pôles de compétitivité et d’excellence. Les bons résultats obtenus en 2006 en matière d’inscriptions aux cours de langue ont pour effet d’améliorer le taux d’autofinancement de nos établissements en l’amenant 1,1 point au-dessus de la prévision inscrite dans le PAP 2006 (voir le commentaire relatif à l’indicateur 1.3 « nombre d’élèves et d’étudiants inscrits dans les établissements culturels » dans l’analyse de l’objectif n°1).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 6 : Faciliter l’accès des jeunes Français de l’étranger et des élèves étrangers à l’enseignement français (du point de vue du citoyen et du contribuable)
 
@@ -2403,7 +2330,6 @@ L’évolution de l’effectif d’élèves du réseau à la rentrée 2006 (+ de
 Sources des données : AEFE (statistiques et ratios, publication annuelle - données au 1er octobre de l’année de publication) - DCCF, cellule contrôle de gestion. Les raisons de l’écart 2005/2006 du coût pour l’État d’un élève sont multiples : - accroissement du nombre d’élèves ; - augmentation des frais de scolarité ; - diminution de la subvention de l’État en exécution budgétaire de 8 M€ au titre de la régulation.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 83 -->
 
 Commentaires techniques :
 
@@ -2449,12 +2375,10 @@ Formule de calcul (PAP 2007) : Ressources propres / (Subvention de fonctionnemen
 Le nombre d’élèves scolarisés dans les établissements d’enseignement français relevant de l’AEFE est de 163.545 élèves au premier octobre 2006, soit près de 20.000 élèves de plus qu’en 1990 (144.320). Cette progression sensible, l’est encore plus s’agissant des élèves français, au nombre de 75.435 en 2005 quand ils étaient 55.836 en 1990 (45,1% des élèves en 2006 contre 38,7% en 1990). Il faut noter une augmentation de presque 4.600 élèves à la rentrée 2006 par rapport à la rentrée 2005. Cette croissance de la population scolarisée met d’autant plus en évidence l’attractivité de ce réseau que le nombre d’établissements conventionnés est en décroissance : l’agence avait signé une convention avec 195 établissements en 2002-2003, ils ne sont plus que 180 en 2006-2007.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rayonnement culturel et scientifique Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Le taux de réussite au baccalauréat atteint 93,9% soit un niveau supérieur à celui du taux national. L’écart est de 8 points pour la série ES, de 10 points pour la série L et de 4 points pour la série S. Ce taux moyen recouvre des pointes à 97,4% en Amérique et 94,9% en Europe. L’AEFE souhaite favoriser l’accès à la classe de terminale du plus grand nombre d’élèves. Toutes les séries du baccalauréat sont concernées y compris le baccalauréat international (OIB) et les baccalauréats binationaux. En 2006, 130 établissements en gestion directe et conventionnés disposent de classe(s) terminale (35 EGD et 95 conventionnés). Le nombre d’élèves (hors CNED) inscrits en classe de terminale est en progression : 8.467 en 2006 contre 8.217 en 2005. L’évolution 2006/2005 du coût moyen par élève (-108 euros/élève) répond à l’effet conjugué de la variation de la subvention de l’État (-8 M€ en exécution 2006) et du nombre d’élèves (+ 4.600 élèves entre 2005 et 2006). L’augmentation constante de la part des ressources propres dans les ressources des établissements français à l’étranger en est le corolaire, elle est non négligeable puisque de +2,4 % entre 2005 et 2006 et de +9% sur la période 2003/2006. La progression du nombre d’élèves et l’augmentation des droits de scolarité aboutissent à une participation toujours croissante des familles dans le cofinancement des établissements d’enseignement français à l’étranger et des services centraux de l’AEFE. L’extension du réseau est le signe de l’attractivité du dispositif d’enseignement français à l’étranger de l’AEFE. Cette extension est réalisée grâce aux contributions financières partagées des familles et de l’État, soutenues par un effort de rationalisation de la gestion des établissements.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 85 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2496,7 +2420,6 @@ Le taux de réussite au baccalauréat atteint 93,9% soit un niveau supérieur à
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p086-t156 pages=86 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -2530,7 +2453,6 @@ Le rythme de consommation du plafond d'emploi montre d'une part, un pic au débu
 La répartition par catégorie ou par programme ne montre pas de décalage significatif entre le plafond d'emploi défini pour la première année en mode LOLF et la réalité de la consommation des effectifs du Ministère des affaires étrangères. Ce constat doit être mis en regard d'une structure d'emploi atypique, caractérisée par une faible proportion d'agents titulaires (38% à l'échelle du ministère des affaires étrangères, entre 51% du programme 151 et 12% du programme 209) et par une forte proportion de contractuels (de droit français ou de droit local) ; ces caractéristiques donnent également leur spécificité aux outils de suivi du plafond d'emploi. La moyenne annuelle de consommation dans les catégories G1 et G2 (titulaires et CDI, respectivement en administration centrale et à l'étranger) a été légèrement supérieure à la répartition initiale du plafond (101,4% de consommation). La consommation moyenne de la catégorie G3 (CDD) était en revanche inférieure au plafond (94,2%), du fait de l'anticipation des mouvements en gestion, et particulièrement de l'anticipation des transferts d'assistants techniques à l'AFD. La catégorie G4 (militaires hors budget) a également consommé moins que la dotation initiale (96,9%), en raison notamment de la requalification de contrats de la catégorie 4 vers la catégorie 3 (et donc d’une dotation non consommable de 17 ETP de cette catégorie), ainsi que de l’anticipation de la rationalisation du réseau des gendarmes gardes de sécurité.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 87 -->
 
 Les recrutés locaux (catégorie G5) étaient également légèrement plus nombreux que la répartition initiale du plafond d'emploi (102,1%), en raison en particulier d'une sur-évaluation initiale de l'impact du temps partiel ; cette surconsommation est depuis en voie de résorption. Les flux détaillés d’entrés et de sorties des effectifs ne sont pas disponibles à la date de la publication du rapport annuel de performance.
 
@@ -2553,7 +2475,6 @@ Bien que le périmètre budgétaire du titre 2 ait été correctement défini au
 -une mauvaise ventilation du CAS pension civile, la dotation des programmes 185 et 209 ayant été amputée de la contribution CAS pension des titulaires détachés sur contrat de ces programmes (catégorie G3 cotisant à la pension civile). PROGRAMME 185
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 La consommation moyenne annuelle, soit 1 301 ETP, s'est élevée à 95,80% de la répartition initiale pour ce programme du plafond d'emploi ministériel. La surconsommation des catégories G1 et G2 (titulaires et CDI, respectivement en centrale et à l'étranger, soit 120,01% et 118,82%) est d'autant plus visible que les effectifs sont réduits (G1 : 113 ETPT consommés pour 94 autorisés ; G2 : 71 consommés pour 60 autorisés), et s'explique notamment par le développement de parcours de carrière des agents titulaires qui intègrent plus souvent les métiers culturels.
 
@@ -2582,7 +2503,6 @@ Le solde en fin de gestion avant opération de fongibilité asymétrique est de 
 -G1 - Titulaires et CDI à l’administration centrale : 71.883 € - G2 - Titulaires et CDI à l’étranger : 115.776 € - G3 - CDD et volontaires internationaux : 75.363 € - G4 - Militaires : sans objet - G5 - Recrutés locaux des services diplomatiques et consulaires : 32.072 € Le coût moyen de la catégorie G3 est supérieur de 12% au coût budgétaire du PAP 2006. Le coût moyen de la catégorie G5 est deux fois plus élevé que le coût budgétaire ministériel 2006, ces agents occupant des emplois de bureau dans des pays de l’OCDE.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 89 -->
 
 ## MESURES GÉNÉRALES
 
@@ -2609,7 +2529,6 @@ Le montant de la contribution du programme 185 au compte d’affectation des pen
 Le programme a bénéficié d’un mouvement interne dans le cadre de la fongibilité asymétrique: 1 128 840 € ont été transférés du titre 2 au titre 6 afin de financer le dernier appel de fonds d’Egide en fin d’année. Dans son calcul des crédits ouverts pour 2006, le ministère des affaires étrangères a pris en compte ces mouvements de crédits afin d’expliquer au mieux les écarts entre les crédits ouverts et la consommation. La restitution des consommations AE en 2006 ne reflétant pas le montant des consommations dont le ministère des affaires étrangères dispose, il a été jugé plus pertinent de s’appuyer sur les chiffres de ce dernier pour expliquer les écarts entre la prévision et la consommation 2006.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p090-t170 pages=90 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2638,7 +2557,6 @@ Le programme a bénéficié d’un mouvement interne dans le cadre de la fongibi
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 91 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2682,7 +2600,6 @@ Initialement, il était prévu dans le PAP d’inscrire les frais de voyage pour
 Les chiffres qui apparaissent en « consommés » sont dus à une erreur d’imputation, qu’il n’a pas été possible de redresser dans l’application comptable.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p092-t150 pages=92 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2718,7 +2635,6 @@ Début 2006, une partie des Bourses, Missions et Invitations a été imputée en
 A la suite de contraintes techniques liées à l'existence d'un seul compte de liaison de titre 3 pour la dotation de fonctionnement des Etablissements à Autonomie Financière (EAF) culturels, les crédits d’intervention qui leur étaient destinés, fléchés sur le titre 6 dans le PAP, ont été imputés en gestion sur le titre 3, à hauteur de 6 820 236 €. Les autres dotations de fonctionnement aux EAF ont représenté 17 329 143 € (AE = CP). 6 688 262 € (AE = CP) ont été réservés à la subvention pour charge de service public à l’AFAA et 845 500 € à l’ADPF, avant la fusion de ces deux organismes au sein de l’ensemble « CulturesFrance ». Par ailleurs, il était initialement prévu dans le PAP d’inscrire les frais de voyage pour installation, les indemnités de changement de résidence, les frais de voyage pour congés annuels, ainsi que pour ruptures d’établissement des assistants techniques (AT) et personnels expatriés des alliances françaises et de leurs ayants-droit sur l’action 2, mais ces frais ont ensuite été regroupés en gestion dans l'action 1 pour un montant de 1 415 175 €.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 93 -->
 
 <!-- tableau id=p093-t150 pages=93 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2758,7 +2674,6 @@ Une partie des écarts (à hauteur de 3 535 452 €) s’explique par le transfe
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2805,7 +2720,6 @@ Une partie des écarts (à hauteur de 939 804 €) s’explique par le transfert
 -Appui à la Fondation nationale des sciences politiques : 957 000 € ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 95 -->
 
 -Commission Fulbright : 426 900 € ;
 
@@ -2839,7 +2753,6 @@ Une partie des écarts (à hauteur de 939 804 €) s’explique par le transfert
 La différence entre les crédits de consommation et ceux de prévision provient du gel de crédits opéré sur la dotation initiale. En effet, la subvention de l’Etat à l’AEFE a été diminuée du montant de la réserve légale de 5%, soit 16 M€, dont une partie, 8 M€, a été dégelée en fin d’exercice 2006. La différence a été couverte par un prélèvement sur le fonds de roulement de l’agence.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -2865,7 +2778,6 @@ La différence entre les crédits de consommation et ceux de prévision provient
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 97 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2910,7 +2822,6 @@ Les crédits de bourses scolaires ont été consommées à 100%.
 Les crédits de fonctionnement non consommés concernent les frais de mission et de déplacement (conséquence d'emplois non pourvus) et des crédits d'urgence non utilisés.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLR 2006 -->
 
 Les frais de missions et de déplacement ont été inférieurs aux prévisions pour plus de 1 M€ en raison d'une sous-consommation sur les postes de mutations et de congés des expatriés (moindre retour au Liban à la rentrée de septembre notamment).
 
@@ -2962,7 +2873,6 @@ Les produits au titre des « autres subventions et dotations » sont en baisse �
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 99 -->
 
 <!-- tableau id=p099-t141 pages=99 -->
 - **Titre** : Exécution (En milliers d’euros)
@@ -3013,7 +2923,6 @@ On note, par rapport au budget initial, un accroissement des dépenses d’activ
 (*) Les chiffres indiqués sont provisoires et ne sont pas encore validés par le commissaire aux comptes de l’opérateur. L’écart existant entre le budget primitif et sa réalisation au niveau des ressources propres et des dépenses de fonctionnement provient principalement de la chute très importante du nombre d’étudiants.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p100-t141 pages=100 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3025,7 +2934,6 @@ On note, par rapport au budget initial, un accroissement des dépenses d’activ
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 185 Rayonnement culturel et scientifique 101 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3076,7 +2984,6 @@ AUDIOVISUEL EXTERIEUR Service public d’enseignement à l’étranger
 AUDIOVISUEL EXTERIEUR Service public d’enseignement à l’étranger
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Rayonnement culturel et scientifique Programme n° 185 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p102-t147 pages=102 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3115,7 +3022,6 @@ Au global sur le programme« Rayonnement culturel et scientifique », l’écart
 -des mouvements de crédits en gestion, y compris les fonds de concours, tout au long de l’exercice qui s’élèvent à 9,8 M€ ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 185 Rayonnement culturel et scientifique 103 -->
 
 -de la non consommation de crédits centraux (factures non parvenues avant la clôture de gestion) pour 0,83 M€ ;
 
@@ -3146,14 +3052,12 @@ Les mêmes règles de déversement ont été appliquées en LFI et en exécution
 -Les dépenses d’investissement et d’équipement immobilier sont réparties en fonction des projets en cours. La répartition par programme est fonction de la destination de ces projets. Lorsque ceux-ci concernent plusieurs actions, la répartition est réalisée au prorata des effectifs. Ainsi, la proportion attribuable aux projets immobiliers relatifs à des résidences est affectée à l’action « Coordination de l’action diplomatique » du programme « Action de la France en Europe et dans le monde », celle concernant la construction d’antennes consulaires est ventilée sur l’ensemble des actions du programme « Français à l’étranger et étrangers en France ». La proportion relative aux  projets communs est répartie sur l’ensemble des programmes.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rayonnement culturel et scientifique Programme n° 185 ANALYSE DES COÛTS PLR 2006 -->
 
 -Les autres dépenses de soutien sont ventilées au poids budgétaire de chaque action politique des cinq programmes du Ministère des Affaires Etrangères. Par ailleurs, les dépenses d’animation du réseau logées dans l’action  « coordination de l’action diplomatique »  ont été réparties au prorata des ETP sur chaque action politique des cinq programmes du MAE. ANALYSE DES RÉSULTATS
 
 Les dépenses par action, notamment leur lien avec l’activité et la performance, font l’objet de commentaires détaillés dans la partie JPE du présent document. On note que la dépense complète du programme « Rayonnement culturel et scientifique » est inférieure de 29,2 M€ par rapport à la LFI. Cet écart entre la prévision et l’exécution 2006 du programme est notamment lié au déversement externe reçu du programme « Action de la France en Europe et dans le monde » qui est passé de 87,4 M€ en LFI à 79,4 M€ en exécution, soit une baisse de 8 M€ et au déversement du  programme «Rayonnement culturel et scientifique » vers le programme « Audiovisuel extérieur » qui est passé de 4,8 M€ en LFI à 15,2 M€ en exécution, soit une hausse de 10,4 M€. Cette  hausse s’explique de façon mécanique, les clefs de répartition étant figées. En effet, les dépenses exécutées en 2006 à repartir, soit celles du programme «Rayonnement culturel et scientifique », action « animation du réseau », sont supérieures aux crédits votés en LFI, générant ainsi des variations dans les déversements. Le détail relatif à ce déversement est indiqué dans la partie JPE du présent document. De même, la baisse du déversement externe reçu du programme « Action de la France en Europe et dans le monde » répond à cette même logique. En effet, les dépenses exécutées en 2006 à repartir, soit celles émanant du  programme « Action de la France en Europe et dans le monde », action « coordination de l’action diplomatique » et action « soutien », sont inférieures aux crédits votés en LFI, générant ainsi des variations dans les déversements.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 185 Rayonnement culturel et scientifique 105 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3185,7 +3089,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts directs du programme comprennent les charges décaissées (personnel, fonctionnement, subventions, transferts) auxquelles ont été rajoutées les opérations de fin d’exercice (dotations aux amortissements et provisions, les charges à payer, les charges constatées d’avance, etc. ).. Le périmètre des coûts complets diffère de celui des dépenses complètes car le premier intègre les dotations aux amortissements et aux provisions dans l’action « Animation du réseau » ainsi qu’une partie des charges des établissements à autonomie financière (EAF) dans l’action « Langue et culture française, diversité linguistique et culturelle »et l’action « Service public d’enseignement à l’étranger ». Les charges directes du programme s’élèvent à 551,8 M€ et intègrent environ 35 M€ de charges provenant des EAF (subvention du MAE déduite).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Rayonnement culturel et scientifique Programme n° 185 ANALYSE DES COÛTS PLR 2006 -->
 
 L’analyse par nature des principaux postes de charges se décompose comme suit :
 
@@ -3204,7 +3107,6 @@ L’analyse par nature des principaux postes de charges se décompose comme suit
 -Dotations aux amortissements et aux provisions : 1,9 M€ L’analyse des coûts directs par action se calque sur l’analyse des dépenses directes par action qui est détaillée dans la partie JPE du présent document, à laquelle se rajoutent des écritures comptables de fin d’exercice. Par rapport aux dépenses complètes (573,1 M€), les coûts complets (639,4 M€) intègrent notamment les déversements du programme « Action de la France en Europe et dans le monde » avec leur propre quote-part de charges non décaissées et une partie des charges provenant des Etablissements à autonomie financière (EAF). Les clefs de répartition étant restées figées, cela induit mécaniquement un poids supérieur en terme de coûts (103 M€) au déversement externe reçu des actions « coordination de l’action diplomatique » et « soutien » du programme « Action de la France en Europe et dans le monde ». Le programme récupère en coûts complets une quote-part de charges de gestion chiffrée à 87,6 M€ qui est due en grande partie à la hausse mécanique du déversement venant du programme « Action de la France en Europe et dans le monde » Les mêmes règles de déversement ont été utilisées pour la LFI, les dépenses exécutées et le calcul en coûts complets.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 Français à l’étranger et étrangers en France Programme n° 151 109 -->
 
 ## PROGRAMME 151
 
@@ -3223,7 +3125,6 @@ L’analyse par nature des principaux postes de charges se décompose comme suit
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Français à l’étranger et étrangers en France Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3244,7 +3145,6 @@ Le programme 151, principalement chargé d’animer les quelque 230 postes et se
 -la mise en service du passeport électronique, d’un coût plus élevé que le passeport Delphine, qui aura mobilisé 2,4 M€ de crédits,
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 151 Français à l’étranger et étrangers en France 111 -->
 
 -les investissements informatiques lourds (3,1 M€) nécessaires à la mise en service en 2007 du logiciel Racine et du guichet électronique ainsi qu’à divers développements informatiques, notamment relatifs à la biométrie,
 
@@ -3259,7 +3159,6 @@ Le programme 151, principalement chargé d’animer les quelque 230 postes et se
 -Les dépenses importantes consenties en 2006 au titre de l’entretien des cimetières civils français à l’étranger (743.591 €, pour une dotation initiale de 200.000 €). Cet effort s’explique par les directives du Président de la République lors de sa visite à Alger en ce qui concerne les travaux urgents à entreprendre dans les cimetières français en Algérie laissés à l’abandon. Parmi les dépenses mentionnées ci-dessus, plusieurs étaient imprévisibles (crise libanaise notamment) ou n’avaient pas fait l’objet, pour diverses raisons, d’une budgétisation initiale suffisante. Pour les financer, le programme a bénéficié de dégels et de dotations supplémentaires à hauteur de 12,4 M€ (1,4 M€ de report de crédits de 2005 sur 2006 ; 9,3 M€ par la voie du décret pour dépenses accidentelles et imprévisibles pour le Liban ; 1,7 M€ par la voie du décret de virement pour la biométrie). Mais il a dû financer le reste grâce à des redéploiements de crédits, ou en utilisant le disponible en trésorerie (environ 8 M€) sur les comptes de dépôt de fonds particuliers (CCPAS et CCPEFP) ouverts dans les livres du Trésor public, qu’il était nécessaire de solder avant le 31 décembre 2006. Cette opportunité ne se représentera évidemment pas en 2007. Enfin, en ce qui concerne l’analyse de la performance, les trois objectifs du programme 151  - Veiller à la sécurité des Français à l’étranger - Assurer un service consulaire de qualité - Garantir l’examen des demandes d’asile conformément aux textes en vigueur - et les indicateurs de performance qui leur sont associés ont été choisis pour guider l’action du ministère des Affaires étrangères et de son opérateur dans cet esprit et rendre compte de la qualité des services offerts au public. Certes, les activités analysées à cette occasion ne reflètent pas la totalité de l’offre de ce programme. Elles en représentent cependant des aspects significatifs, tant en termes d’attente du public qu’en termes d’effort financier consenti par le contribuable. C’est la raison pour laquelle les indicateurs retenus sont principalement des indicateurs d’efficience et de qualité, témoins de l’esprit du programme et mesure de l’efficacité des réformes qui auront été menées.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Français à l’étranger et étrangers en France Programme n° 151 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3286,7 +3185,6 @@ délai de traitement d’une demande de visa.
 - INDICATEUR 3.4 : Coût de traitement d’un dossier de recours par la commission de recours des réfugiés.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 Français à l’étranger et étrangers en France CRÉDITS DU PROGRAMME Programme n° 151 113 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3331,7 +3229,6 @@ délai de traitement d’une demande de visa.
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Français à l’étranger et étrangers en France Programme n° 151 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -3358,7 +3255,6 @@ délai de traitement d’une demande de visa.
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2006 Français à l’étranger et étrangers en France CRÉDITS DU PROGRAMME Programme n° 151 115 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3376,7 +3272,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Français à l’étranger et étrangers en France Programme n° 151 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -3394,7 +3289,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2006 Français à l’étranger et étrangers en France CRÉDITS DU PROGRAMME Programme n° 151 117 -->
 
 <!-- tableau id=p117-t237 pages=117 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3433,7 +3327,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Français à l’étranger et étrangers en France Programme n° 151 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3481,7 +3374,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 Français à l’étranger et étrangers en France CRÉDITS DU PROGRAMME Programme n° 151 119 -->
 
 <!-- tableau id=p119-t137 pages=119 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -3504,7 +3396,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Français à l’étranger et étrangers en France Programme n° 151 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3528,7 +3419,6 @@ Action n°03 (17,09%)
 Action n°04 (17,60%)
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 151 Français à l’étranger et étrangers en France 121 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -3567,7 +3457,6 @@ L'OFPRA, établissement public administratif placé sous la tutelle du MAE, a po
 Le responsable du programme est le Directeur des Français à l'étranger et des étrangers en France.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Français à l’étranger et étrangers en France Programme n° 151 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## Trois actions composent le programme
 
@@ -3586,7 +3475,6 @@ ACTION n° 03 : Instruction des demandes de visa
 ACTION n° 04 : Garantie de l’exercice du droit d’asile
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 123 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3613,7 +3501,6 @@ Soumise à une obligation de moyens, la veille sur la sécurité des Français e
 Il convient également de maintenir une capacité opérationnelle suffisante en cas de crise. Avec, d’une part une équipe d’experts sachant agir, réagir et pouvant être projetée lors des crises (18 sessions des formation de missionnaires de soutien en situation de crise ont été organisées en 2006). D’autre part, la mise à jour régulière des plans de sécurité de chaque pays est un enjeu majeur suivi avec attention ; 47 plans de sécurité ont été mis à jour cette année (soit 1/4), et 10 missions d’appui à l’actualisation ont été réalisées.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Français à l’étranger et étrangers en France Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 2 : Assurer un service consulaire de qualité (du point de vue du citoyen, de l’usager et du contribuable)
 
@@ -3660,7 +3547,6 @@ En 2006, les postes pilotes couvrent 29% des délivrances de passeports, 32% des
 Ces prestations sont donc calculées en coût direct réseau, c’est à dire avec les seules charges de personnel, sans prise en compte des coûts immobiliers ou de fonctionnement tant du programme 105 que du programme 151.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 125 -->
 
 Les éléments liés à la comptabilité d’analyse des coûts ne sont pas pris en compte.
 
@@ -3709,7 +3595,6 @@ La procédure de délivrance des passeports mise en place depuis octobre 2003 s�
 Les postes consulaires instruisent les demandes qui sont ensuite adressées, par l’intermédiaire du CTDS, au centre de fabrication du ministère de l’intérieur à Limoges. En 2006, 78.393 cartes d’identité sécurisées ont été délivrées (+ 52% par rapport à 2004 : 51.694), le niveau de la demande est stable par rapport à 2005 (78.635). L’enquête réalisée sur deux périodes en 2006, met en avant un délai moyen de 46 jours pour la délivrance d’une CNIS à l’étranger en 2006 (contre 45 jours en 2005). Le délai moyen de délivrance, relativement long, semble être stabilisé. Il s’explique par le processus de traitement de la demande, qui fait appel à plusieurs intervenants : le poste consulaire, le CTDS, le ministère de l’intérieur à Limoges. Ce processus a été dicté par des contraintes de sécurisation du traitement des CNIS : eu égard à cet élément, le délai de délivrance à l’étranger est satisfaisant. Le seul moyen de raccourcir ce délai serait de développer une procédure de télé-administration sur un modèle similaire à celui  qui existe pour les passeports électroniques. Cependant, le ministère de l’intérieur n’envisage pas de mettre en place ce mode de transmission des données avant la mise en place des cartes nationales d’identité électroniques.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Français à l’étranger et étrangers en France Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## Etat civil
 
@@ -3732,7 +3617,6 @@ Le coût d’instruction d’une demande de passeport -réseau- (dans les postes
 Les coûts pour les actes d’état civil sont calculés en coûts directs à l’administration centrale sans prise en compte des coûts des fonctions support. Le coût d’exploitation d’un acte d’état civil (copies, mentions …) : Le service central d’état civil a traité en 2005 plus de 1.787.000 demandes d’exploitation d’actes, traitées par 190 ETP.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 127 -->
 
 En 2006, on observe une diminution du coût direct moyen de la copie à 5 €  contre 5,45 € en 2005. La demande s’établit à 1.921.418 actes exploités, soit une augmentation de 7,5% alors que, sur la même période, les équivalents temps plein sont en légère diminution (-2%).
 
@@ -3753,7 +3637,6 @@ Dans tous les cas, l'objectif premier des services consulaires est la qualité d
 Les volumes en jeu justifient la création d'un outil de suivi des coûts, de manière à faire des comparaisons pertinentes et à mesurer plus finement les options de réorganisation éventuelles. A cet effet, le programme déploie progressivement le contrôle de gestion dans ces postes, l’outil permet de suivre les coûts de prestations. Les coûts sont renseignés sur la base des postes pilotes du contrôle de gestion. Les premiers résultats menés sur les années 2005 et 2006 permettent de constater un relatif maintien des coûts moyens et ce malgré l’élargissement du nombre de postes pilotes. Au regard des diverses contraintes, des objectifs politiques de qualité du service et de proximité avec les Français, les coûts sont relativement bien maîtrisés.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Français à l’étranger et étrangers en France Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 La mise en place progressive du contrôle de gestion dans des postes pilotes en 2005 puis en 2006, permet à la DFAE d’avoir une première indication sur la valeur des indicateurs de coût. Cette expérimentation permet de définir une moyenne pondérée des coûts des différentes prestations réalisées par les consulats. La poursuite de l’extension des postes pilotes semble nécessaire dans l’attente d’un système automatique d’extraction des données. OBJECTIF n° 3 : Garantir l’examen des demandes d’asile conformément aux textes en vigueur (du point de vue de l’usager et du contribuable)
 
@@ -3802,7 +3685,6 @@ La prévision de 2006 concernant le traitement des délais à la CRR correspond 
 A la CRR, la baisse des recours constatée en 2005 se confirme en 2006 avec 30.477 recours enregistrés, contre 38.563 l’année précédente, soit une diminution de 21%, répercutant ainsi la baisse globale de la demande d’asile.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 129 -->
 
 On constate en revanche une division par 2 du nombre de décisions rendues par la juridiction, celui-ci s’établissant à 29.938 en 2006 contre 62.262 en 2005 (-52%). Cette baisse s’explique par la diminution de la capacité de jugement de la juridiction, due au départ, en décembre 2005, de 125 agents contractuels recrutés pour un an à la Commission pour résorber le stock des dossiers en instance. Cette baisse de l’effectif des rapporteurs explique également des délais de traitement supérieurs en 2006 (314 jours contre 283 en 2005). En dépit du départ des 125 agents temporaires, le nombre de dossiers en instance de traitement a diminué légèrement, passant de 21.300 au 31 décembre 2005 à 20.389 au 31 décembre 2006. Il représente à cette date 5 mois d’activité.
 
@@ -3835,7 +3717,6 @@ Pour la réalisation de l’objectif « Garantir l’examen des demandes d’asi
 3) Réduction du délai moyen de traitement : Le délai moyen de traitement reste supérieur à 3 mois avec 110 jours en 2006 contre 108 en 2005. Le traitement prioritaire des dossiers les plus anciens dans l’opération de déstockage conduite en 2006 n’a pas permis de réduire le délai moyen de traitement. Un traitement limité aux dossiers les plus récents au cours de l’année 2006 aurait significativement réduit ce délai, mais de manière artificielle. Avec un coût moyen par dossier traité de 663 € en 2006, l’estimation de ce coût d’examen d’une demande d’asile à l’OFPRA, faite dans le PAP 2007 (532 €), a été dépassée en raison d’un nombre de décisions sensiblement inférieur, résultant d’une part de la chute considérable des demandes d’asile au cours de l’année 2006 et d’autre part de la résorption du stock qui a impliqué un traitement des dossiers les plus anciens, particulièrement long et complexe. La mise en œuvre de la réforme de l’asile depuis 2004 vise à faciliter l’accès au statut de réfugié ou au bénéfice de la protection subsidiaire pour les personnes en attente légitime d’une protection de la France. Les dossiers de demandes doivent faire l’objet d’un traitement rapide, pour des raisons de qualité de service aussi bien que de dignité des personnes ; c’était l’un des objectifs de la loi du 10 décembre 2003 relative au droit d’asile.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Français à l’étranger et étrangers en France Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Un effort budgétaire significatif a été consenti à cet effet en 2005 et poursuivi en 2006. Toutefois, après avoir atteint un point haut en 2005 avec 51,2M€, les dépenses de l’établissement public ont enregistré, pour la première fois en cinq ans, une diminution sensible en 2006 (43,6M€).
 
@@ -3850,7 +3731,6 @@ Dans la perspective d’améliorer les indicateurs de l’opérateur, le program
 Concernant la CRR, les décisions prises sont en nette diminution, et expliquent pour partie la dégradation des deux indicateurs de cette juridiction.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 131 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3890,7 +3770,6 @@ Concernant la CRR, les décisions prises sont en nette diminution, et expliquent
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p132-t143 pages=132 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -3922,7 +3801,6 @@ La consommation du plafond d'emploi ministériel s'est élevée à 16.664 ETPT e
 La répartition par catégorie ou par programme ne montre pas de décalage significatif entre le plafond d'emploi défini pour la première année en mode LOLF et la réalité de la consommation des effectifs du Ministère des affaires étrangères. Ce constat doit être mis en regard d'une structure d'emploi atypique, caractérisée par une faible proportion d'agents titulaires (38% à l'échelle du ministère des affaires étrangères, entre 51% du programme 151 et 12% du programme 209) et par une forte proportion de contractuels (de droit français ou de droit local) ; ces caractéristiques donnent également leur spécificité aux outils de suivi du plafond d'emploi. La moyenne annuelle de consommation dans les catégories G1 et G2 (titulaires et CDI, respectivement en administration centrale et à l'étranger) a été légèrement supérieure à la répartition initiale du plafond (101,4% de consommation). La consommation moyenne de la catégorie G3 (CDD) était en revanche inférieure au plafond (94,2%), du fait de l'anticipation des mouvements en gestion, et particulièrement de l'anticipation des transferts d'assistants techniques à l'AFD. La catégorie G4 (militaires hors budget) a également consommé moins que la dotation initiale (96,9%), en raison notamment de la requalification de contrats de la catégorie 4 vers la catégorie 3 (et donc d’une dotation non consommable de 17 ETP de cette catégorie), ainsi que de l’anticipation de la rationalisation du réseau des gendarmes gardes de sécurité.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 133 -->
 
 Les recrutés locaux (catégorie G5) étaient également légèrement plus nombreux que la répartition initiale du plafond d'emploi (102,1%), en raison en particulier d'une surévaluation initiale de l'impact du temps partiel ; cette surconsommation est depuis en voie de résorption. Les flux détaillés d’entrés et de sorties des effectifs ne sont pas disponibles à la date de la publication du rapport annuel de performance.
 
@@ -3959,7 +3837,6 @@ Par ailleurs les éléments suivants ont contribué à aggraver les déséquilib
 -une mauvaise ventilation du CAS pension civile, la dotation des programmes 185 et 209 ayant été amputée de la contribution CAS pension des titulaires détachés sur contrat de ces programmes (catégorie G3 cotisant à la pension civile).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## PROGRAMME 151
 
@@ -3993,7 +3870,6 @@ Le montant de la cotisation employeur à la Caisse d’allocations familiales et
 Les mesures d’accompagnement financier de la fusion des corps de catégorie C ont eu une incidence sur l’année 2006 de 0,68 M€ sur l’ensemble du ministère, dont 0,19 M€ au titre du programme 151. Le montant exécuté en 2006 est inférieur à celui budgété, ces mesures ayant connu un léger retard dans leur mise en œuvre.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 135 -->
 
 ## CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
@@ -4010,7 +3886,6 @@ Le montant de la contribution du programme 151 au compte d’affectation des pen
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p136-t170 pages=136 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4039,7 +3914,6 @@ Le montant de la contribution du programme 151 au compte d’affectation des pen
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 137 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -4072,7 +3946,6 @@ Dotation : 9 291 598 € Consommation : 9 292 764 € 9 292 764 euros ont été 
 Dotation : 5 315 794 €  (dont 259 572 € de crédits de reports) Consommation : 8 427 789 € Service central d’Etat civil (SCEC) Dotation : 1 640 070 € Consommation : 1 520 956 € Malgré un report de charges de 200 600 €, ces dépenses d’état-civil (mise en place de documents sécurisés, fournitures de bureau, entretien mobilier, abonnements et documentations diverses, affranchissement, contrat de location de machines à mettre sous pli) ont pu être contenues, permettant de dégager un excédent fongibilisé vers d’autres postes de dépenses. Vote électronique pour les élection de l’AFE Dotation :              0 € Consommation : 2 390 151 € Cette expérience, qui n’avait pas été budgétée dans la programmation initiale 2006, a été mise en œuvre par redéploiement de crédits pour la première fois le 18 juin 2006 à l’occasion de  l’élection des élus à l’Assemblée des Français de l’étranger. La dépense représente un montant de 2 390 151 €  (dont : 919 455 € délégués aux postes consulaires pour leurs frais de papeterie et de tournées ; 1 470 696 € dépensés en centrale pour la mise en place du vote électronique sur internet). Cimetières civils Dotation : 210 000 €  dont 50 000 € de transfert Consommation : 743 591 € Les dépenses se sont élevées à 743 591 € pour une dotation initiale de 200 000 €. L’écart programmation / consommation s’explique par les directives du Président de la République lors de sa visite à Alger quant à la réalisation effective des rénovations nécessaires et urgentes des cimetières français en Algérie laissés à l’abandon depuis de nombreuses années. Agences consulaires Dotation : 1 281 463 € Consommation : 1 293 185 € Les dépenses de fonctionnement des agences consulaires s’élèvent à 1 293 185 €. Elles ont permis la prise en charge des dépenses d’électricité, d’énergie. Ces dépenses ont été conformes à la programmation initiale. Maison des Français de l’étranger (MFE) Dotation : 249 900 € Consommation : 237 800 € La petite économie sur les dépenses de fonctionnement de la Maison des Français de l’étranger a été redéployée. Assemblée des Français de l’étranger (AFE) Dotation : 1 914 942 € Consommation : 2 242 106 € L’augmentation de l’indemnité mensuelle fixe des élus à 800€ à compter du 1er juillet 2006, s’est traduite par un surcoût de 731 000 € qui a été compensé par une révision à la baisse des besoins en matière de développement du site Internet et du report de certaines prestations, comme la saisie informatique des archives.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## Sous-action 14 – Animation et gestion du réseau / administration centrale
 
@@ -4085,7 +3958,6 @@ Par ailleurs, la mise en service du passeport électronique, d’un coût nettem
 En outre, 900 000 € ont été nécessaires pour faire face aux besoins de la DFAE en administration centrale, dont 700 000 euros pour des voyages et missions. Ce dépassement par rapport à la dotation initiale (502 000 €) s’explique par les différentes crises intervenues en 2006 (Liban, Yémen, Népal, Venezuela…) et des études confiées à des prestataires de service (Insee notamment).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 139 -->
 
 ### Aspect Informatique :
 
@@ -4117,7 +3989,6 @@ Dotation : 1 697 167 €  (décret de virement en provenance du programme 115) C
 En 2006, 20 postes ont été équipés. Ils s’ajoutent aux 5 postes de l’expérimentation BIODEV 2005, douze postes ont été rendus opérationnels le 14 novembre 2006 (Bombay, Casablanca, Chisinau, Cotonou, Douala, Islamabad, Le
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Caire, Marrakech, Nouakchott, Rabat, Tbilissi et Yaoundé) et 8 autres le 28 décembre 2006 (Agadir, Fès, Lagos, Lomé, Moroni, Niamey, Ouagadougou et Tanger).
 
@@ -4154,7 +4025,6 @@ Dotation : 21 917 392 €  (dont 825 823 € de crédits de reports) Consommatio
 L’année 2006 a constitué une année exceptionnelle et transitoire durant laquelle les dépenses sociales ont été satisfaites en soldant le disponible en trésorerie sur les comptes de dépôts de fonds particuliers ouverts dans les livres du Trésor public, pour un montant d’environ 8 M€, puis des crédits inscrits en loi de finances à hauteur de 7 550 267 €.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 141 -->
 
 ### Rapatriements
 
@@ -4186,7 +4056,6 @@ L’écart entre le montant de la prévision au PAP 2006 et la consommation rée
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## INSTRUCTION DES DEMANDES DE VISAS BIOMETRIQUES
 
@@ -4217,7 +4086,6 @@ Il convient de signaler également qu’à l’initiative du ministère des Affa
 Les crédits inscrits à l’action 4, dépenses de fonctionnement, consistent en une subvention pour charge de service public à l’OFPRA.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 143 -->
 
 L’analyse de l’exécution figure donc à la rubrique « opérateurs ».
 
@@ -4235,7 +4103,6 @@ L’analyse de l’exécution figure donc à la rubrique « opérateurs ».
 Dotation : 158 359 € Consommation : 364 033 € Les allocations, versées à des réfugiés originaires du Maroc et de la Tunisie et divers cas particuliers de personnes d’origine marocaine et tunisienne résidant en France envers lesquelles notre pays a reconnu une dette pour services rendus, représentent  en 2006 une dépense de 327 033 €. D’autre part le programme 151 a subventionné trois organismes œuvrant dans le domaine de l’assistance aux réfugiés pour un montant de 37 000 €.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Français à l’étranger et étrangers en France Programme n° 151 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -4261,7 +4128,6 @@ Dotation : 158 359 € Consommation : 364 033 € Les allocations, versées à d
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2006 Français à l’étranger et étrangers en France OPÉRATEURS Programme n° 151 145 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -4307,14 +4173,12 @@ Dotation : 158 359 € Consommation : 364 033 € Les allocations, versées à d
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Français à l’étranger et étrangers en France Programme n° 151 OPÉRATEURS PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
 La subvention initiale allouée par le ministère des Affaires étrangères pour le fonctionnement de l’établissement public (OFPRA-CRR) pour l’année 2006 s’élevait à 49 000 000 €. Après mise en réserve des crédits au titre de la régulation (5% des crédits) et la réduction de 160 000 € au titre du plan banlieue, la subvention pour charge de service public versée à l’OFPRA a été de 46 000 000 €. L’OFPRA a par ailleurs disposé de ressources propres d’un montant de 490 000 €. L’écart entre les ressources (46 490 000 €) et le budget exécuté 2006 (43 550 000 €) soit 2 940 000 €- a été affecté aux réserves de l’établissement et viendra en déduction des moyens alloués à l’OFPRA en gestion 2007. La consommation constatée en 2006 s’explique par un gel des recrutements imposé à titre de précaution par le contrôleur financier dès le mois de mars 2006. En effet, 35 officiers de protection contractuels (25 à l’OFPRA et 10 à la CRR) n’ont pas été remplacés. Un dégel de 15 emplois est intervenu le 31 août 2006 à la suite des déclarations du Président de la République le 14 juillet 2006, soulignant l’importance de réduire les délais de traitement des demandes d’asile. Cette limitation des dépenses s’inscrit également dans un contexte d’activité en baisse. Le nombre de décisions prises par l’OFPRA en 2006 a marqué une décrue de 25,9%, avec 37 986 décisions contre 51 272 en 2005. Cette baisse résulte principalement de la chute considérable des demandes d’asile au cours de l’année 2006 et d’un accent mis sur la qualité des décisions. Le délai moyen de traitement à l’OFPRA reste néanmoins supérieur à 3 mois, 110 jours en 2006 contre 108 en 2005. On constate également une érosion sensible du nombre de décisions rendues par la CRR, celui-ci s’établissant à 29 938 en 2006 contre 62 262 en 2005 (-52%). Cette évolution s’explique par la diminution de la capacité de jugement de la juridiction, due au départ, en décembre 2005, de 125 agents contractuels recrutés pour un an à la Commission pour résorber le stock des dossiers en instance. Cette baisse de l’effectif des rapporteurs, cumulée avec la baisse de la demande d’asile, explique également des délais de traitement supérieurs en 2006 (314 jours contre 283 en 2005), de même que l’augmentation du coût moyen d’un dossier traité à la CRR : 421 € en 2005, 614 € en 2006.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2006 Français à l’étranger et étrangers en France ANALYSE DES COÛTS Programme n° 151 147 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4371,7 +4235,6 @@ Garantie de l’exercice du droit d’asile
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Français à l’étranger et étrangers en France Programme n° 151 ANALYSE DES COÛTS PLR 2006 -->
 
 ## DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -4394,7 +4257,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Les dépenses par action, notamment leur lien avec l’activité et la performance, font l’objet de commentaires dans la partie JPE du présent document. Ainsi, pour l’action « Offre d’un service public de qualité aux français à l’étranger », la hausse de 11 M€ du titre 3 est en partie compensée par la baisse du titre 2 de 6 M€. Concernant les autres titres, on note que l’expérimentation du vote électronique (2,4 M€) n’a pas été budgétée ainsi que l’investissement lié à la biométrie qui s’élève à environ 3 M€ (Cf. JPE). La baisse du titre 2 sur l’action « Offre d’un service public de qualité aux français à l’étranger » est notamment liée au rééquilibrage des crédits entre les programmes (décrets d’avance – Cf. la partie JPE). Concernant l’action « Instruction des demandes de visa », l’écart entre la prévision et l’exécution est lié à l’expérience de Biodev. Par ailleurs, on note une baisse de 4 M€ sur l’action « Garantie de l’exercice du droit d’asile » qui est essentiellement lié aux autres titres (dépense de fonctionnement : subvention pour charges de service public à l’OFPRA). L’écart de 322 485 € entre la prévision et l’exécution résulte des différents mouvements de crédits en gestion durant l’année 2006 qui s’élèvent à 5,46 M€ au profit du programme, diminués de 5,14 M€ de crédits qui n’ont pas été consommés.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2006 Français à l’étranger et étrangers en France ANALYSE DES COÛTS Programme n° 151 149 -->
 
 <!-- tableau id=p149-t143 pages=149 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -4434,7 +4296,6 @@ Les dépenses par action et leur lien avec l’activité et la performance font 
 -de la non consommation à hauteur de 5,14 M€ de crédits. Le moindre déversement du programme « Action de la France en Europe et dans le monde » vers le programme « Français à l’étranger et étrangers en France » par rapport aux prévisions s’explique mécaniquement. En effet, les clefs de déversement étant restées inchangées, les dépenses du  programme « Action de la France en Europe et dans le monde » (action « coordination de l’action diplomatique » et action « soutien ») à partir desquelles se sont effectués les déversements, sont moins élevées que les crédits votés en LFI. C’est ainsi que le déversement de l’action « coordination de l’action diplomatique » du programme « Action de la France en Europe et dans le monde » s’établit à 77,9 M€ en exécution pour 94,8 M€ en LFI, et que le déversement de l’action « soutien » de ce même programme s’élève à 58,5 M€ en exécution pour 53,7 M€ en LFI.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2006 Français à l’étranger et étrangers en France ANALYSE DES COÛTS Programme n° 151 151 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4472,14 +4333,12 @@ Les coûts directs du programme comprennent des charges décaissées (personnel,
 -10,4 M€ de charges d’intervention (transferts directs aux organisations internationales et aux autres collectivités et de transferts indirects),
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Français à l’étranger et étrangers en France Programme n° 151 ANALYSE DES COÛTS PLR 2006 -->
 
 -6,6 M€ d’achats non stockés,
 
 -2,8 M€ de charges de gestion ordinaire. Les mêmes règles de déversement ont été utilisées pour les dépenses complètes (LFI 2006 et exécution) et le calcul en coûts complets. Par rapport aux dépenses complètes (418,5 M€), les coûts complets, qui représentent pour l’ensemble du programme 450,2 M€, intègrent notamment les déversements du programme « Action de la France en Europe et dans le monde » avec leur propre quote-part de charges non décaissées. Les clefs de répartition étant restées figées, cela induit mécaniquement un poids supérieur en terme de coûts (171,2 M€) au déversement externe reçu des actions « coordination de l’action diplomatique » et « soutien »du programme « Action de la France en Europe et dans le monde ». Les hypothèses de déversement ont été revues lors de la construction du PLF 2007 suite aux changements budgétaires décidés et aux recommandations du CIAP. Les travaux d’analyse des coûts en seront plus fins et plus précis, notamment avec la création de l’action « réseau » au sein du programme « Action de la France en Europe et dans le monde » qui permettra de différencier les dépenses dédiées au réseau de celles du soutien en centrale.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2006 Audiovisuel extérieur Programme n° 115 155 -->
 
 ## PROGRAMME 115
 
@@ -4497,7 +4356,6 @@ Les coûts directs du programme comprennent des charges décaissées (personnel,
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Audiovisuel extérieur Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4518,7 +4376,6 @@ Les coûts directs du programme comprennent des charges décaissées (personnel,
 Les enjeux de l’audiovisuel extérieur se sont fortement accrus dans un paysage médiatique mondial qui devient chaque année plus complexe et concurrentiel. Les évolutions politiques, la libéralisation des marchés et la révolution numérique ont densifié et complexifié ce paysage et ont totalement bouleversé les habitudes et les attentes des publics que nous visons : le modèle traditionnel de la radio internationale est déclinant ; des centaines de chaînes de télévision, locales, nationales ou transnationales sont partout disponibles ; l’internet est devenu un troisième média de masse qui joue un rôle croissant dans l’information comme dans la distraction des publics du monde entier ; seuls quelques pays restent totalement fermés aux médias extérieurs. Dans ce contexte, notre dispositif s’est renforcé et professionnalisé mais il a perdu l’avance relative qu’il avait acquise il y a dix ans, ne jouant de fait qu’un rôle marginal dans la plupart des régions du monde à l’exception de l’Afrique subsaharienne francophone et du Maghreb. La volonté du Gouvernement de dynamiser l’audiovisuel extérieur français, qui s’est traduite par la décision fin 2005 de lancer une nouvelle chaîne internationale d’information, a inversé globalement la tendance qui marquait depuis 2002 l’évolution des crédits de l’audiovisuel extérieur, avec une progression de 11,5 % entre 2005 et 2006. Cependant, cette progression importante est totalement concentrée sur le nouveau projet France 24 et occulte le fait que les opérateurs traditionnels, TV5 Monde et RFI, connaissent depuis plusieurs années une stabilisation de leurs moyens. La radio, média relativement déclinant dans les pays développés et émergents, reste en revanche un vecteur puissant dans les pays en développement, en Afrique subsaharienne notamment, et joue un rôle de premier plan dans les pays en situation de crise ou de post-crise. Encore largement organisée selon un modèle traditionnel dépassé, RFI va devoir mener un effort sans précédent dans les trois prochaines années pour s’adapter aux attentes de publics beaucoup plus exigeants qu’auparavant dans le contexte d’une offre médiatique sans cesse croissante. RFI devra notamment rechercher des partenariats locaux pour se rapprocher de ses publics et évoluer vers un rôle de « bimédia », dans lequel l’internet jouera un rôle au moins aussi important que la radio hertzienne classique. Pour la première année en 2007, la France consacrera davantage de crédits publics à la télévision qu’à la radio extérieure. Cette évolution ne fait que refléter le constat que chacun peut faire : à l’exception, pour quelques années encore, de l’Afrique subsaharienne, c’est la télévision qui est partout devenue le média dominant, sur lequel nous devons aujourd’hui concentrer nos efforts. La France assume aujourd’hui plus de 80% des dotations publiques à TV5 Monde, alors que les principes fondateurs de la chaîne francophone prévoyaient qu’elle en supporterait les deux tiers. Malgré une progression très faible de notre dotation depuis trois ans (+1,7% entre 2003 et 2006), TV5 Monde a réussi jusqu’ici à préserver ses positions et à autofinancer son déménagement sans subvention exceptionnelle. Cependant, après plusieurs années de rationalisation et de redéploiements, le développement futur de TV5, et même le maintien de ses positions actuelles dans de nombreux pays, nécessiteront d’autres moyens dont la France devra demander à ses partenaires d’assumer une part plus équitable. En touchant plus d’un milliard d’internautes fin 2006, l’internet est devenu un mass média mondial qui n’est plus réservé aux pays très développés d’Amérique du nord et d’Europe. Force est pourtant de constater que l’audiovisuel extérieur français ne dispose pas, à ce jour, d’une visibilité suffisante sur ce nouveau média, malgré une progression constante des sites de nos opérateurs : entre mai 2005 et mai 2006, TV5.org a enregistré une progression de 2,2 à 4 millions de visites mensuelles, le nombre mensuel de vidéos consultées passant de 1,1 à près de 2 millions. Pour sa part, le nombre moyen de visites mensuelles sur le site rfi.fr est passé de 1,9 à 2,8 millions entre 2005 et 2006.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 115 Audiovisuel extérieur 157 -->
 
 ## B - Le soutien à la modernisation des médias du Sud
 
@@ -4531,7 +4388,6 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 - INDICATEUR 1.3 : Coût annuel par téléspectateur (TV5) et coût de l’heure de première diffusion (RFI)
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Audiovisuel extérieur Programme n° 115 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4568,7 +4424,6 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 115 Audiovisuel extérieur 159 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -4591,7 +4446,6 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Audiovisuel extérieur Programme n° 115 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4607,7 +4461,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 115 Audiovisuel extérieur 161 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -4623,7 +4476,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Audiovisuel extérieur Programme n° 115 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p162-t237 pages=162 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4652,7 +4504,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 115 Audiovisuel extérieur 163 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4675,7 +4526,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Audiovisuel extérieur Programme n° 115 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4689,7 +4539,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 115 Audiovisuel extérieur 165 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -4728,7 +4577,6 @@ L’action audiovisuelle extérieure est, par nature, interministérielle. Au de
 Faute de structures formalisées, ce pilotage ne fonctionne pas aujourd’hui de façon satisfaisante. Le CAEF (Conseil de l’audiovisuel extérieur de la France), dispositif trop lourd, n’a plus été réuni depuis 1996. Des réunions interministérielles ponctuelles, des consultations fréquentes entre services, ne suffisent pas à assurer une coordination apte à anticiper sur les problèmes et à impulser une véritable stratégie. Le MAE s’est donc fixé comme objectif des prochains mois la réactivation, sous une forme plus souple et opérationnelle, du CAEF.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Audiovisuel extérieur Programme n° 115 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 Au delà de la coordination entre opérateurs et du pilotage politique, il est nécessaire que les différentes administrations chargées d’engager la dépense publique en matière d’audiovisuel extérieur travaillent à l’avenir de façon plus concertée. A cet égard, le MAE estime que la création d’une mission interministérielle regroupant le programme 115 (sorti de la mission « Action extérieure de l’État ») et la mission « Médias » (programmes 116 et 180), constitue la réponse la plus appropriée, se traduisant par :
 
@@ -4761,7 +4609,6 @@ Dans le cadre de ce programme, le MAE s'appuie sur les acteurs suivants :
 ACTION n° 01 : Audiovisuel extérieur
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Audiovisuel extérieur 167 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4808,7 +4655,6 @@ Commentaires techniques :
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Audiovisuel extérieur Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Commentaires techniques :
 
@@ -4823,7 +4669,6 @@ Il est à noter une forte hausse du trafic sur le site Internet de RFI. L’obje
 Les actions conduites en vue de la consolidation de l’audience se sont accompagnées également d’une attention marquée sur le contrôle des coûts de production. Pour tenir compte de la régulation, CFI a fait porter la majeure partie des économies sur la banque de programmes, soit une réduction de 10,5% des moyens programmés. Au total, 1.100 heures de programmes français ont été supprimées. Les zones les plus touchées ont été l’Asie et le Monde Arabe.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 115 Audiovisuel extérieur 169 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -4859,7 +4704,6 @@ Les actions conduites en vue de la consolidation de l’audience se sont accompa
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Audiovisuel extérieur Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p170-t170 pages=170 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4889,7 +4733,6 @@ Les actions conduites en vue de la consolidation de l’audience se sont accompa
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 115 Audiovisuel extérieur 171 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -4920,7 +4763,6 @@ Le montant de la subvention du MAE inscrit au projet de loi de finances initiale
 -la réorganisation des activités de diffusion et de production désormais séparées. Au sein de la production, 8 pôles distincts ont été créés. S’agissant de la diffusion, on distingue à présent une antenne Monde, une antenne Afrique et une antenne multimédia ; - la mise en place de la réforme des langues étrangères avec le renforcement de la diffusion par Internet, en particulier pour les langues dont la diffusion en ondes courtes s’est révélée peu porteuse d’audience ; - l’aboutissement de la mise en place de la numérisation : l’ensemble du processus de captation, fabrication et diffusion est désormais intégralement réalisé en numérique.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Audiovisuel extérieur Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Par ailleurs, malgré des marges de manœuvre restreintes, RFI est parvenue à réaliser les développements suivants :
 
@@ -4931,19 +4773,16 @@ Par ailleurs, malgré des marges de manœuvre restreintes, RFI est parvenue à r
 En première approche, la diminution de la subvention du MAE en 2006 par rapport à 2005 (-0,23 M€) pouvait conduire à estimer que la société ne puisse pas faire face aux augmentations inéluctables qui affectent chaque année les charges de l’entreprise, au surcoût exceptionnel que représentait le déménagement de ses locaux et le changement de prestataire technique en juin 2006 (qui, en dépassement par rapport aux prévisions, a représenté au final près de 3,5% de son budget). A fortiori, la mise en œuvre du nouveau plan d’entreprise de TV5 Monde, approuvé par les ministres francophones à l’automne 2005, apparaissait également comme impossible. En outre, si certaines économies pouvaient être réalisées par la chaîne (non reconduction de la location du satellite Palapa sur l’Asie du sud-est, arrêt de la production de certains programmes) pour faire face à cette situation, la mise en réserve initiale de crédits à hauteur de 2 950 000 € semblait rendre l’équation budgétaire insoluble de prime abord. Sur proposition du Président-directeur général de la chaîne, le conseil d’administration adoptait donc un budget en équilibre qui faisait abstraction de la réserve de précaution. La société se déclarait par ailleurs dans l’incapacité de constituer une réserve budgétaire face à ce gel, compte tenu de la structure de son budget dont l’essentiel est constitué de coûts incompressibles et liés à des contrats pluriannuels. Le gel ayant été levé à hauteur de 2 000 000 € en août, TV5 Monde en a tenu compte pour la première fois lors de son conseil d’administration d’octobre en l’inscrivant en réduction de crédits à hauteur de 950 000 euros. La projection budgétaire qui en découlait présentait un résultat déficitaire correspondant sensiblement au montant de ce gel résiduel. La seconde levée de gel à hauteur de 570 000 € conduisait au final à porter la subvention du MAE au titre de 2006 à 62,11 M€, soit une moindre ressource de 380 000 € en provenance du MAE. Des prévisions de recettes publicitaires à la hausse et une économie supplémentaire sur les dépenses ont permis à la société d’absorber ce manque de moyens et de présenter à son dernier conseil d’administration de l’année un budget rectifié 2006 en équilibre. Pour ce qui est de la trésorerie, son niveau s’est considérablement dégradé en 2006, en raison du montant important des investissements auxquels l’entreprise a dû faire face dans le cadre de l’aménagement de ses nouveaux locaux, sans subvention d’investissement pour les financer. Ainsi, le solde de trésorerie au 31 décembre, qui varie habituellement entre 15,1 et 15,5 M€ et permet de faire face aux décaissements de l’année N+1, dans l’attente du premier versement du MAE, est descendu au 31 décembre 2006 à 8,3 M€.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 115 Audiovisuel extérieur 173 -->
 
 ## Canal France International – Subvention MAE 2006 : 18 928 616 €
 
 La subvention inscrite en PLF 2006, reconduite à hauteur de 19 500 000 €, a été ramenée à 18 590 590 €. Par ailleurs, un avenant complémentaire de 338.026 €, représentant un complément de financement destiné à couvrir les charges relatives à la fermeture du portail internet « Idées de France », a porté la subvention 2006 à 18 928 616 €. Or, après trois années de restructuration qui ont réduit son budget de 15%, CFI a désormais réalisé la totalité des économies structurelles que permettaient l’abandon des activités de diffuseur et son recentrage sur la coopération. Dans ces conditions, le budget 2006 avait été construit à l’équilibre sur la base d’une subvention reconduite à 19 500 000 €, et ce, sous contrainte de frais de siège très difficilement compressibles et de dépenses techniques contractuelles. Pour absorber la diminution de la subvention, CFI n’a donc pas eu d’autre choix que de réduire son activité. Aussi, afin de ne pas freiner les actions de coopération dont le développement est vivement encouragé par l’État et le conseil d’administration de l’entreprise, la majeure partie des économies a porté sur la banque de programmes, soit 850 000 € (10,5 % des moyens programmés pour cette mission). En conséquence, 1 100 heures de programmes français (sur 6 560 heures en 2005) ont été supprimées, soit la totalité des journaux d’information sur la zone Asie et 80 heures de programmes sportifs sur le monde arabe. Il faut pourtant rappeler que la banque de programmes de CFI est un instrument indispensable pour le rayonnement des images françaises à travers le monde, par le biais d’une offre de films de cinéma, de téléfilms, de séries, de documentaires, d’émissions sportives, de magazines d’information et d’émissions pour la jeunesse qui alimentent plus de 100 télévisions financièrement incapables d’accéder à ces programmes sur le marché. A cet égard, une nouvelle réduction de l’offre de programmes français amènerait progressivement les télévisions partenaires de CFI à s’alimenter auprès d’autres partenaires puissants et organisés, comme les États-Unis ou le Brésil, et que nous perdrions là des positions qui contribuent au maintien d’un minimum de diversité sur les écrans de télévision des pays du Sud. Malgré cette politique de rigueur, CFI n’a pu absorber complètement la réduction de la subvention et devrait (sous réserve de l’établissement des comptes 2006) enregistrer un déficit d’exploitation de 157 000 € sur 2006.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Audiovisuel extérieur Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Autres sociétés audiovisuelles extérieures – Subvention MAE 2006 : 5 649 428 € Somera : La subvention inscrite en LFI 2006, reconduite à hauteur de 4 270 000 €, a été ramenée à 4 070 000 € du fait de la réserve légale. Ces crédits ont été consommés dans leur totalité par RMC-MO. CIRT : Médi Sat : La subvention inscrite en LFI 2006 (500 000 €) a été exonérée de la réserve légale par le responsable de programme. Ces crédits ont été consommés dans leur totalité. Médi 1 : La subvention inscrite en LFI 2006, reconduite à hauteur de 1 070 000 €, a été ramenée à 1 013 906 € du fait de la réserve légale. Compte tenu du montant de l’annulation de ces crédits mis en réserve, la Direction de l’Audiovisuel extérieur (DAE) a été en mesure de procéder en décembre 2006 au versement complémentaire de 65 522 €, portant ainsi la subvention 2006 à 1 079 428 €.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 115 Audiovisuel extérieur 175 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4980,7 +4819,6 @@ Audiovisuel extérieur
 ## SCIENTIFIQUE
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Audiovisuel extérieur Programme n° 115 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p176-t184 pages=176 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5013,7 +4851,6 @@ Le programme « Audiovisuel extérieur »  regroupe l’ensemble des crédits co
 -favoriser la diversité culturelle et la démocratisation des pays du Sud en soutenant la modernisation de leurs médias. Les dépenses par action, notamment leur lien avec l’activité et la performance, font l’objet de commentaires détaillés dans la partie JPE du présent document. On note une baisse de 2,8 M€ de l’exécution au regard de la LFI après ventilation interne. L’écart constaté entre la prévision LFI 2006 (160,1 M€) et l’exécution 2006 (157,3 M€) est la résultante des mouvements de crédits tout au long de l’exercice. En effet, deux mouvements sont venus diminuer les crédits ouverts du programme : une annulation de 1,12 M€ de crédits par deux décrets d’avance et une annulation de 1,69 M€ de crédits par un décret de virement.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 115 Audiovisuel extérieur 177 -->
 
 <!-- tableau id=p177-t143 pages=177 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5041,7 +4878,6 @@ Les dépenses par action, notamment leur lien avec l’activité et la performan
 -le déversement de l’action « coordination de l’action diplomatique » du programme « Action de la France en Europe et dans le monde » passe de 1,5 M€ en LFI à 0,85 M€ en exécution et le déversement de l’action « soutien » du même programme passe de 10,5 M€ en LFI à 10,86 M€ en exécution, soit une diminution globale de 12 M€ à 11,7 M€. Les hypothèses de déversement ont été revues lors de la construction du PLF 2007 suite aux changements budgétaires décidés et aux recommandations du CIAP. Les travaux d’analyse des coûts en seront plus fins et plus précis, notamment avec la création de l’action réseau au sein du programme « Action de la France en Europe et dans le monde »qui permettra de différencier les dépenses dédiées au réseau de celles du soutien en centrale.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Audiovisuel extérieur Programme n° 115 ANALYSE DES COÛTS PLR 2006 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5069,6 +4905,5 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts directs du programme comprennent des charges décaissées (interventions) auxquelles ont été rajoutées les charges calculées en fin d’exercice (dotations aux amortissements, charges à payer, charges constatées d’avance, etc.). Le programme « Audiovisuel extérieur » n’est constitué en charges directes que de charges de transfert aux entreprises privées. Comme pour les dépenses complètes, les coûts complets, qui représentent pour l’ensemble du programme 187,1 M€, intègrent des déversements externes issus des programmes « Rayonnement culturel et scientifique » et « Action de la France en Europe et dans le monde », les clefs de répartition étant identiques. En effet, les charges constatées en 2006 émanant du programme « Action de la France en Europe et dans le monde », actions « coordination de l’action diplomatique » et « soutien », ainsi que celles de l’action « animation du réseau » du programme « Rayonnement culturel et scientifique », sont supérieures à celles de l’exécution budgétaire puisqu’elles intègrent les charges non décaissées calculées en fin d’exercice comme les dotations aux amortissements et provisions.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 115 Audiovisuel extérieur 179 -->
 
 Le programme récupère en coûts complets une quote-part de charges de gestion chiffrée à 29,8 M€ dont 14,46 M€ provenant du programme « Action de la France en Europe et dans le monde » et 15,36 M€ du programme « Rayonnement culturel et scientifique ».

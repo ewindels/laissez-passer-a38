@@ -78,12 +78,10 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 5 -->
 
 # EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 7 -->
 
 ## I. LA SITUATION ÉCONOMIQUE (1)
 
@@ -102,7 +100,6 @@ Au Japon, l’activité a rebondi en 2012 (+ 2,0 % après - 0,6 % en 2011) et a 
 La croissance au sein des économies émergentes et en développement s’est essoufflée en 2012 (+ 5,1 % après + 6,4 % en 2011). Ce ralentissement de l’activité a concerné l’ensemble des principales régions (+ 6,6 % après + 8,1 % en Asie émergente, +3,0 % après +4,6 % en Amérique Latine), mais de manière toutefois plus prononcée en Europe centrale et de l’Est (+ 1,6 % après + 5,2 %) en raison de sa plus grande proximité économique et financière à la zone euro. La moindre croissance des économies émergentes et en développement en 2012 s’explique en large partie par deux facteurs : i) une moindre demande extérieure, laquelle a pesé sur les exportations, et ii) les effets retardés du durcissement de la politique monétaire engagé en 2010/2011 afin de se prémunir des risques de surchauffe de l’époque, lesquels ont conduit à un ralentissement de la demande domestique.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. LA SITUATION EN FRANCE
 
@@ -117,7 +114,6 @@ Malgré le très net ralentissement du commerce international, les échanges ext
 1 Le déflateur des dépenses de consommation des ménages est traditionnellement préféré à l’indice des prix à la consommation (IPC) pour calculer le pouvoir d’achat du revenu disponible brut des ménages. A la différence de l’IPC, le déflateur de la consommation intègre notamment le prix des services d’intermédiation financière indirectement mesurés (SIFIM). Il a été moins dynamique que l’IPC en 2012 (+1,9% contre +2,0%)
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 9 -->
 
 ## II. ÉLÉMENTS CARACTERISTIQUES DE L’EXERCICE 2012
 
@@ -134,7 +130,6 @@ En 2012, le déficit budgétaire de l’Etat (hors FMI) s’est élevé à - 87,
 [^2]: 2 Seul l’écart au solde structurel de la loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017 (ci-après « LPFP ») est ici présenté, les lois de finances adoptées en 2012 n’ayant pas comporté
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Conformément à l’article 23 de la loi organique, le Haut Conseil des finances publiques (HCFP) s’est prononcé sur le respect des objectifs fixés pour l’année 2012 par la loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques. Le HCFP a pris acte du fait que l’ajustement structurel 2012 avait été en ligne avec les prévisions. Les principaux écarts par rapport aux prévisions de la dernière loi de finances rectificative du 28 décembre 2012 sont les suivants : S’agissant du budget général :
 
@@ -155,14 +150,12 @@ Le solde des comptes spéciaux hors FMI, arrêté en collectif à + 0,6 milliard
 [^3]: 3 Ce périmètre comprend les dépenses du budget général nettes des remboursements et dégrèvements d’impôts, des fonds de concours et des attributions de produits, augmentées des prélèvements sur recettes (à l’exception des effets transitoires de la réforme de la taxe professionnelle), desquelles on soustrait les dépenses au titre de la charge de la dette et les contributions de
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 11 -->
 
 ##### SYNTHÈSE DE LA PRÉVISION À L’EXÉCUTION
 
 (En millions €)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### RECETTES DU BUDGET GÉNÉRAL DE LA PRÉVISION À L’EXÉCUTION
 
@@ -173,7 +166,6 @@ Le solde des comptes spéciaux hors FMI, arrêté en collectif à + 0,6 milliard
 (En millions d’€)
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 13 -->
 
 #### 2. SYNTHÈSE PATRIMONIALE DE L’EXERCICE 2012
 
@@ -188,7 +180,6 @@ Les faits majeurs de l’année 2012 sont marqués par les actions de soutien de
 - la mise en place du Mécanisme européen de stabilité (MES) en 2012 Initialement prévue pour l’exercice 2013, l’entrée en vigueur du MES a été accélérée depuis 2011. Le 2 février 2012, le traité instituant cette organisation internationale a été signé par l’ensemble des chefs d’État membres de la zone euro et ratifié par la loi n° 2012-324 du 7 mars 2012. Le MES a été inauguré officiellement le 8 octobre 2012 lors de la première réunion du conseil des gouverneurs du MES. Sa capacité d’action repose sur un capital effectivement constitué. La France est, après l’Allemagne, le second contributeur au MES (20,39 %) : 142,7 milliards € au total dont 16,3 milliards € libérés, conformément à la loi de finances rectificative n° 2012-354 du 14 mars 2012. Le versement de la dotation en capital est réparti en 5 tranches dont 2 en 2012 pour un montant total de 6,5 milliards € venant en augmentation des participations financières de l’Etat.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### COMPTE DE RÉSULTAT 2012
 
@@ -244,7 +235,6 @@ Les faits majeurs de l’année 2012 sont marqués par les actions de soutien de
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 15 -->
 
 #### 3. ÉLÉMENTS D’APPRÉCIATION SUR LES FINANCES PUBLIQUES
 
@@ -309,7 +299,6 @@ Les faits majeurs de l’année 2012 sont marqués par les actions de soutien de
 (1) Dette notifiée Source : Insee, Comptes Nationaux publiés le 15 mai 2013
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p016-t087 pages=16 -->
 | III. LA SITUATION BUDGÉTAIRE |
@@ -341,7 +330,6 @@ Cette loi a notamment procédé à la rectification des prévisions de recettes 
 S’agissant des comptes spéciaux, les recettes sont diminuées de 7 154 millions € essentiellement en raison de l’abandon de la TVA dite « sociale » qui rend inutile le compte de concours financiers « Avances aux organismes de sécurité sociale » et l’absence de cessions de participations destinée au désendettement de l’Etat.
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 17 -->
 
 ##### 1.3 La loi de finances rectificative n° 2012-1510 du 29 décembre 2012
 
@@ -383,7 +371,6 @@ Le total général des recettes y compris fonds de concours a été réajusté �
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 2- ÉVOLUTION DES CRÉDITS
 
@@ -398,7 +385,6 @@ Les ouvertures de crédits supplémentaires ont porté sur un total de 16 647 mi
 Cette loi de finances rectificative met en œuvre les engagements du Président de la République en ouvrant 89,5 millions € de crédits (AE et CP) au profit de la mission « Enseignement scolaire » destinés à assurer le financement des mesures d’urgence prises pour la rentrée scolaire 2012. Ces ouvertures ont été gagées au sein de la norme de dépenses par des annulations à due concurrence réparties sur les autres missions. Au total et y compris l’abondement des remboursements et dégrèvements d’impôts de 483 millions € en AE et en CP, la loi de finances rectificative du 16 août 2012 ouvre sur le budget général 572 millions € de crédits supplémentaires et annule 789 millions € de crédits en AE et en CP, dont 700 millions € d’annulations supplémentaires sur la charge de la dette.
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 19 -->
 
 S’agissant des comptes spéciaux, la mise en œuvre des accords de l’Eurogroupe des 20 février et 12 mars 2012 se traduit par deux mesures :
 
@@ -425,14 +411,12 @@ La loi de finances rectificative du 29 décembre 2012 a procédé à la ratifica
 Ces ouvertures ont été entièrement compensées par des annulations de crédits imputées sur le budget général et sur le CAS « Pensions » (programme 741).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 3- EVOLUTION DES SOLDES
 
 (En millions €)
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 21 -->
 
 <!-- tableau id=p021-t103 pages=21 -->
 | B - LES MESURES RÉGLEMENTAIRES |
@@ -466,19 +450,16 @@ Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’a
 [^4]: 4 Article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011 : « II. – Le solde du Fonds d’amortissement des charges d’électrification, prévu à l’article 108 de la loi du 31 décembre 1936 portant fixation du budget général de l’exercice 1937, tel que résultant de l’exécution des opérations autorisées au titre de l’année 2011, est porté en
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 23 -->
 
 ##### RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
 
 (En millions €)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. ANALYSE DE L’EXÉCUTION A – LE DÉFICIT BUDGÉTAIRE 2012 EST PROCHE DE CELUI PRÉVU PAR LA LOI
 
@@ -526,7 +507,6 @@ Pour leur part, les recettes de fonds de concours et d’attributions de produit
 (1) Recettes nettes des remboursements et des dégrèvements (2) IR net = IR brut – remboursements et dégrèvements d’IR et restitutions relatives à la prime pour l’emploi (PPE) (3) Hors IS par voie de rôle et CSB
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 25 -->
 
 L’impôt sur le revenu net varie de 51,5 milliards € en 2011 à 59,5 milliards € en 2012, soit une augmentation de 15,6 %.
 
@@ -549,7 +529,6 @@ Les recettes non fiscales s’élèvent à 14,1 milliards €, inférieures de 2
 - les produits des participations de l’État dans les entreprises non financières et les établissements publics non financiers : 3,2 milliards € au lieu de 4,4 milliards € en 2011 du fait des versements à hauteur de 1,4 milliard € de GDF-SUEZ et du Fonds stratégique d’investissement sous forme de titres et donc non inscrits en recettes budgétaires (mais avec un effet neutre dans le solde au sens de Maastricht) alors qu’ils s’étaient élevés à 1,2 milliard en 2011. Les versements de EDF (1,8 milliard €), de France Télécom (0,5 milliard €) sont pour leur part de montants équivalents à ceux de 2011. Les produits du domaine de l’État s’établissent à 3,2 milliards € contre 1,7 milliard € en 2011. Cette augmentation provient d’une recette exceptionnelle de 1,3 milliard € enregistrée sur la ligne « redevances d’usage des fréquences radioélectriques » relative à la procédure d’attribution d’autorisations pour l’utilisation de fréquences de la bande 800 MHz dite « 4G ». Le paiement par les administrations de leurs loyers budgétaires (1,1 milliard € en 2012), que l’on retrouve également en dépense, constitue le second poste le plus important des produits du domaine de l’Etat. Les produits de la vente de biens et services s’élèvent à 1,2 milliard € en 2012, stables par rapport à 2011. Les remboursements et intérêts des prêts, avances et autres immobilisations financières s’élèvent en 2012 à 0,7 milliard € contre 1,2 milliard € en 2011. Pour 2012, ce poste enregistre essentiellement des intérêts sur prêts à des banques ou à des États étrangers (0,3 milliard €), et des avances remboursables sous condition (0,1 milliard €). Les intérêts des autres prêts et avances (0,1 milliard €) sont en baisse de 0,2 milliard € par rapport à 2011 (0,3 milliard €) du fait du remboursement anticipé en 2011 des prêts accordés à la filière automobile.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le produit des amendes, sanctions, pénalités et frais de poursuites s’élève à 1,3 milliard € contre 1,1 milliard € en 2011. Depuis 2011, les recettes de la ligne correspondant aux amendes forfaitaires de police de la circulation (0,5 milliard € au lieu de 0,4 milliard € en 2011) proviennent du versement émanant du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routier ». La mise en place de ce CAS implique que le produit des amendes forfaitaires majorées n’est plus enregistré depuis le 1er janvier 2011 sur la ligne « Autres amendes et condamnations pécuniaires », dont le produit s’élève à 0,3 milliard € comme en 2011. Le poste « Divers » s’élève à 3,2 milliards € (3,4 milliards € en 2011). Outre le poste « Recettes accidentelles » d’un montant de 0,7 milliard € qui a enregistré une recette exceptionnelle au titre du culot d’émission des anciens billets en francs de 0,5 milliard €, il comprend notamment :
 
@@ -579,7 +558,6 @@ Le produit des amendes, sanctions, pénalités et frais de poursuites s’élèv
 Les dépenses sous norme « 0 valeur » s’élèvent à 273,65 milliards €, contre un objectif de norme de 273,72 milliards €, signe d’une parfaite maîtrise de la dépense de l’Etat, et ce, en dépit d’un objectif de norme « 0 valeur » durci à hauteur de 2,4 milliards € depuis le dépôt du projet de loi de finances pour 2012 à l’automne 2011. A périmètre comparable, en retraitant notamment des modifications intervenues dans les versements de subventions aux universités suite à l’accès aux responsabilités et compétences élargies, la dépense exécutée sous norme « 0 valeur » diminue entre 2011 et 2012 de près de 2,2 milliards €, baisse historique sur le cœ ur des dépenses de l’Etat, et le signe de la gestion extrêmement rigoureuse en 2012.
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 27 -->
 
 L’analyse en pourcentage de l’exécution totale des dépenses du budget général par mission (299,5 milliards € hors R&D) met en relief les dépenses suivantes :
 
@@ -667,7 +645,6 @@ supérieur
 0
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les dotations aux pouvoirs publics (titre 1) se sont établies à 1 milliard € dont 0,5 milliard € pour l’Assemblée Nationale et 0,3 milliard € pour le Sénat.
 
@@ -702,7 +679,6 @@ Les fonds de concours rattachés s’élèvent à 3,5 milliards €, en diminuti
 Les rattachements de fonds de concours ont bénéficié en premier lieu au ministère de l’écologie, du développement durable et de l’énergie (2,1 milliards €), et pour une moindre part au ministère de la défense (0,7 milliard €).
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 29 -->
 
 ##### 2.3 Les prélèvements sur recettes (PSR)
 
@@ -739,7 +715,6 @@ Les opérations des comptes de commerce sont concentrées sur le compte « Gesti
 Les comptes d’opérations monétaires sont en déficit de 0,4 milliard € imputable aux opérations réalisées avec le FMI. Hors FMI, ces comptes n’enregistrent aucune évolution significative.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### STRUCTURE DES SOLDES DES COMPTES SPÉCIAUX (HORS F.M.I.)
 
@@ -780,7 +755,6 @@ dont :
 En 2012, le budget de l’État compte deux budgets annexes : « Contrôle et exploitation aériens » (BACEA) et « Publications officielles et information administrative » (BAPOIA). En ce qui concerne la mission « Publications officielles et information administrative », sa gestion est assurée depuis 2010 par la direction de l’information légale et administrative issue de la fusion de la direction des Journaux officiels et la direction de la Documentation française. Le montant des recettes courantes de ce budget annexe s’élève à 211 millions € pour une dépense de 162 millions € soit un excédent d’exploitation de 49 millions € constaté en fin de gestion au lieu de 60 millions € en 2011 du fait d’une diminution du produit des ventes de 6,3 % (210 millions € en 2012 au lieu de 224 millions € en 2011). S’agissant de la mission « Contrôle et exploitation aériens », l’exercice 2012 s’achève sur un déficit budgétaire de 30 millions € au lieu de 12 millions € en 2011. Cette évolution provient principalement de l’augmentation des dépenses de 1,2 % (1 838 millions € au lieu de 1 818 millions € en 2011), les recettes étant restées à un niveau comparable (1 808 millions € au lieu de 1 806 millions € en 2011).
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 31 -->
 
 <!-- tableau id=p031-t134 pages=31 -->
 - **Titre** : E - LES EFFECTIFS
@@ -834,7 +808,6 @@ Schémas d'emplois réalisés en 2012 (ETP)
 -32.005 -27.182 Le plafond des autorisations d’emplois en loi de finances initiale pour 2012 s’établissait à 1 934 490 équivalents temps plein travaillés (ETPT), y compris les budgets annexes. Il a été porté à 1 936 014 ETPT par la loi de finances rectificative du 16 août 2012, qui a rehaussé les plafonds d’emplois des ministères de l’éducation nationale (+ 1 507 ETPT) et de l'agriculture, de l'agro-alimentaire et de la forêt (+ 17 ETPT), afin de permettre la mise en œ uvre des mesures suivantes, qui ont été gagées en crédits par des annulations sur les dépenses hors titre 2 d’autres ministères : - le recrutement de 1 000 professeurs des écoles (soit 333 ETPT) et de 100 conseillers principaux d’éducation (soit 33 ETPT) ; - le recrutement de 1 500 auxiliaires de vie scolaire individualisés (soit 500 ETPT) pour le renforcement de l’accompagnement des élèves handicapés ; - des aménagements de service en faveur des jeunes enseignants stagiaires en première année d’exercice dans le 1er degré et dans le 2nd degré (641 ETPT) ; - la création de 50 emplois supplémentaires dans l’enseignement technique agricole (soit 17 ETPT). La consommation d’emplois constatée au cours de l’année 2012 s’établit à 1 908 739 ETPT y compris les budgets annexes. Elle est inférieure de 27 275 ETPT au maximum autorisé par la loi de finances rectificative du 16 août 2012 et en diminution de 40 838 ETPT par rapport à la consommation constatée en 2011. La diminution des effectifs par rapport à 2011 s’explique : - par l’impact des transferts d’emplois et des mesures de périmètre, évalué à – 9 336 ETPT en loi de finances initiale et – 11 453 ETPT en exécution. Ces transferts concernent principalement le ministère de l’enseignement supérieur et de la recherche (impact du passage des universités aux responsabilités et compétences élargies pour un total au niveau ministériel de – 9 804 ETPT) ; - par des corrections techniques à hauteur de – 405 ETPT. Celles-ci n’ont pas d’impact sur les effectifs ; - par les conséquences des suppressions d’emplois à hauteur de – 28 980 ETPT. Il s’agit de l’impact des 32 005 suppressions d’emplois réalisées en 2011 et des 27 182 suppressions d’emplois réalisées en 2012. Ces dernières sont légèrement supérieures aux 26 123 suppressions prévues à l’issue de la LFR d’août 2012, du fait principalement de suppressions d’emplois plus importantes au ministère de la Défense et en dépit de moindres départs en retraite au ministère de l’Education nationale. Par ailleurs, tous les ministères ont respecté leur plafond. L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de manière détaillée, programme par programme, dans les rapports annuels de performances.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## IV. LA SITUATION PATRIMONIALE
 
@@ -865,7 +838,6 @@ La situation nette, différence entre actif et passif, s’établit donc à – 
 - la trésorerie active s’est améliorée de 2,2 milliards € sous l’effet principalement de la progression des fonds bancaires et fonds en caisse représentatifs de la position du compte courant du Trésor à la Banque de France (1 milliard €) et de l’augmentation des équivalents de trésorerie au titre notamment des opérations de placements sur billets ACOSS (0,8 milliard €).
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 33 -->
 
 ÉVOLUTION DE LA STRUCTURE DE L’ACTIF ET DU PASSIF DE L’ÉTAT
 
@@ -936,7 +908,6 @@ Les charges de fonctionnement nettes (173,2 milliards € au lieu de 166,8 milli
 -le maintien du gel du point d’indice de la fonction publique en 2012.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le total des produits régaliens nets atteint 269 milliards € soit une augmentation de 1,6 milliard € par rapport à 2011 (267,4 milliards €) après déduction des ressources propres du budget de l’Union européenne basées sur le produit national brut et la taxe sur la valeur ajoutée (19 milliards € au lieu de 18,2 milliards € en 2011).
 
@@ -967,22 +938,18 @@ charges de fonctionnement nettes charges d'intervention nettes charges financiè
 [^164]: 164 349 165 350 31 469 253 992 -107 175
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 35 -->
 
 DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001 La loi organique n°2012-1558 du 31 décembre 2012 relative à la programmation et à la gouvernance des finances publiques a modifié les disposition de la loi organique relative aux lois de finances du 1er août 2001 en ce qu’elles concernent la loi de règlement dans ses articles 37 et 54 Articles du projet de loi : Conformément à l’article 37 modifié de la loi organique relative aux lois de finances du 1er août 2001, la loi de règlement : I A. – comprend l’article liminaire mentionné à l’article 8 de la loi organique n°2012-1558 du 31 décembre 2012 précitée. I – […] arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle : article 1er II – […] arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante, présenté dans un tableau de financement : article 2 III – […] approuve le compte de résultat de l’exercice, établi à partir des ressources et des charges constatées dans les conditions prévues par l’article 30. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que ses annexes : article 3 IV – Le cas échéant, la loi de règlement : 1° Ratifie les modifications apportées par décret d’avance aux crédits ouverts par la dernière loi de finances afférente à cette année : sans objet cette année ; 2° Ouvre, pour chaque programme ou dotation concerné, les crédits nécessaires pour régulariser les dépassements constatés résultant de circonstances de force majeure dûment justifiées et procède à l’annulation des crédits n’ayant été ni consommés ni reportés : articles 4 (budget général), 5 (budgets annexes), 6 (comptes spéciaux - comptes à crédits) ; 3° Majore, pour chaque compte spécial concerné, le montant du découvert autorisé au niveau du découvert constaté : article 6 (comptes spéciaux non dotés de crédits – comptes à découverts) ; 4° Arrête les soldes des comptes spéciaux non reportés sur l’exercice suivant : article 7 ; 5° Apure les profits et pertes survenus sur chaque compte spécial : sans objet cette année ; V – […] peut également comporter toutes dispositions relatives à l’information et au contrôle du Parlement sur la gestion des finances publiques, ainsi qu’à la comptabilité de l’État et au régime de la responsabilité pécuniaire des agents des services publics : articles 8 et 9. Annexes au projet de loi : L’article 54 de la LOLF modifié établit la liste des annexes au projet de loi de règlement : 1er – Le développement des recettes du budget général et des dépenses fiscales ; 2 – Des annexes explicatives, développant, par programme ou par dotation, le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications de crédits demandées. Elles présentent également l’écart entre les estimations et les réalisations au titre des fonds de concours : développement des crédits ouverts et des dépenses constatées au budget général ; 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et comportant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures ; d) La présentation des emplois effectivement rémunérés par les organismes bénéficiaires d'une subvention pour charges de service public prévue au II de l'article 5 ; e) Le montant des dépenses fiscales ; 5 - Des annexes explicatives développant, par programme ou par dotation, pour chaque budget annexe et chaque compte spécial, le montant définitif des recettes et des dépenses constatées, des crédits ouverts ou du découvert autorisé, ainsi que les modifications de crédits ou de découvert demandées. Ces annexes sont accompagnées du rapport annuel de performances de chacun d’entre eux, dans les conditions prévues au 4° : comptes des recettes et dépenses des budgets annexes ; développement des opérations constatées aux comptes spéciaux ; 6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performances ; 7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, ainsi qu’une évaluation des engagements hors bilan de l’État ainsi que la liste des contrats de partenariat et des baux emphytéotiques avec leurs montants et leurs dates d’échéance. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice 8 - L'avis du Haut Conseil des finances publiques mentionné au I de l'article 23 de la loi organique n° 2012-1403 du 17 décembre 2012 précitée.
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 37 -->
 
 # ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 39 -->
 
 # PROJET DE LOI
 
@@ -1001,7 +968,6 @@ DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001
 Le présent projet de loi de règlement du budget et d’approbation des comptes de l’année 2012, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l’économie et des finances et le ministre délégué auprès du ministre de l’économie et des finances, chargé du budget qui seront chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 41 -->
 
 #### Article liminaire :
 
@@ -1027,7 +993,6 @@ Le solde structurel et le solde effectif de l’ensemble des administrations pub
 Exposé des motifs : L’article 8 de la loi organique n°2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques dispose que « la loi de règlement comprend un article liminaire présentant un tableau de synthèse retraçant le solde structurel et le solde effectif de l’ensemble des administrations publiques résultant de l’exécution de l’année à laquelle elle se rapporte. Le cas échéant, l’écart aux soldes prévus par la loi de finances de l’année et par la loi de programmation des finances publiques est indiqué. Il est également indiqué, dans l’exposé des motifs du projet de loi de règlement, si les hypothèses ayant permis le calcul du solde structurel sont les mêmes que celles ayant permis de le calculer pour cette même année dans le cadre de la loi de finances de l’année et dans le cadre de la loi de programmation des finances publiques ». Seul l’écart au solde prévu dans la loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017 (ci-après « LPFP ») est ici présenté, s’agissant de l’unique objectif présenté par le présent Gouvernement et de l’unique référence possible : les lois de finances adoptées en 2012 n’ont pas comporté d’article liminaire, la loi organique précitée n’étant pas encore en vigueur. En 2012, le solde public s’est amélioré de ½ point de PIB (- 4,8% après - 5,3% en 2011) malgré une stabilité de l’activité (croissance de 0,0 %). Ce redressement est le résultat d’un important ajustement structurel (+ 1,1 point) qui contrebalance les effets d’un contexte économique très défavorable qui a induit un creusement de - 0,5 point de PIB du déficit conjoncturel, et des éléments exceptionnels (- 0,2 point par rapport à 2011, représentant la recapitalisation de Dexia et le contrecoup de l’enregistrement en 2011 en comptabilité nationale d’une amende payée par France Télécom).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 L’ajustement structurel de 2012 (1,1 point de PIB d’écart entre le solde structurel 2012 et le solde structurel de 2011) a été quasiment en ligne avec l’ajustement prévu (1,2 point de PIB en LPFP). Le solde structurel de 2011 a été revu à la baisse depuis la LPFP, suite aux résultats publiés par l’INSEE, de 0,3 point de PIB au total (0,1 point au titre de la révision à la baisse du déficit public 2011 et 0,2 point au titre de la révision à la hausse de la croissance 2011). En conséquence, le solde structurel s’est établi à -3,9% du PIB en 2012, contre -3,6% prévu dans la LPFP. L’écart de - 0,3 point de PIB entre le solde effectif 2012 notifié par l’Insee (- 4,8 % du PIB) et la prévision de - 4,5 % du PIB présentée dans la LPFP s’explique notamment par :
 
@@ -1043,7 +1008,6 @@ L’ajustement structurel de 2012 (1,1 point de PIB d’écart entre le solde st
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 43 -->
 
 #### Article 1er :
 
@@ -1095,12 +1059,10 @@ I – Le résultat budgétaire de l’État en 2012 est arrêté à la somme de 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Le I de l’article 37 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances dispose que « la loi de règlement arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle ». Les résultats définitifs de l’exécution de la loi de finances de l’année 2012 présentés dans le présent article sont à rapprocher de l’article 64 de la loi de finances initiale « Dispositions relatives à l’équilibre des ressources et des charges ».
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 45 -->
 
 #### Article 2
 
@@ -1132,12 +1094,10 @@ Le montant définitif des ressources et des charges de trésorerie ayant concour
 Exposé des motifs : Conformément au II de l’article 37 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la loi de règlement arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante, présenté dans un tableau de financement. Tel est l’objet du présent article. Le tableau de financement évalue le besoin de financement de l’État et les ressources mobilisées pour y répondre. Il retrace donc les flux de trésorerie ayant concouru à l'équilibre financier de l'État et non son équilibre comptable tel qu'il ressort de la comptabilité générale et budgétaire de l'État. Le besoin de financement de l’Etat s’établit in fine à 188,6 milliards € en 2012, avec un impact en trésorerie du solde de la gestion 2012 évalué dans le tableau de financement à 89,2 milliards €. Du côté des ressources de financement, les émissions de titres à moyen et long terme, nettes des rachats, se sont établies à 177,9 milliards €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 L’année 2012 a été marquée par la hausse des dépôts des correspondants (+11,1 milliards €), qui s’explique par le versement sur le compte du Trésor de disponibilités de nouvelles entités (Oséo, Unédic), pour 5,8 milliards €, et de sommes placées auparavant par des entités publiques en OPCVM (1 milliard €), par la hausse des dépôts des collectivités locales (5,3 milliards €) et des banques centrales africaines (1 milliard €). En sens inverse, 2,2 milliards € ont été décaissés des comptes des opérateurs bénéficiaires des investissements d’avenir. Par ailleurs, les autres ressources de trésorerie ont atteint 12,8 milliards €, dont l’essentiel provient des primes et décotes à l’émission et au rachat (8,4 milliards €), de la compensation de la provision pour charges d’indexation qui ne donne lieu à aucun décaissement (3,6 milliards €) et des suppléments d’indexation perçus à l’émission (0,8 milliard €). Le solde du compte en fin d’année a quant à lui augmenté de 2 milliards €. En conséquence de ces éléments, l’encours de titres à court terme a pu être réduit de 11,2 milliards € en 2012. Au final, l’augmentation de la dette à plus d’un an, appréciée en fin d’année, s’est établie à 79,9 milliards €, en deçà du plafond de 80,1 milliards € fixé par la loi n°2012-1510 du 29 décembre 2012 de finances rectificative pour 2012.
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 47 -->
 
 #### Article 3
 
@@ -1154,7 +1114,6 @@ Charges nettes
 2
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Produits régaliens nets
 
@@ -1165,7 +1124,6 @@ II. – Le résultat comptable de l’exercice 2012 est affecté au bilan à la 
 3
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 49 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1174,7 +1132,6 @@ III - Le bilan, après affectation du résultat comptable, s’établit comme su
 5
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 6
 
@@ -1193,7 +1150,6 @@ Exposé des motifs : Conformément au III de l’article 37 de la loi organique 
 - le passif constitué des obligations à l’égard des tiers qui existent à la date de clôture : dettes financières, dettes non financières, provisions pour risques et charges, trésorerie passive. En outre, le tableau de la situation nette présente deux particularités. Il isole le poste « trésorerie » à l’actif et au passif et il comporte un poste « situation nette » qui ne peut pas être rapproché des capitaux propres d’une entreprise puisqu’il ne comporte ni capital initial ni équivalent de ce dernier. Le compte de résultat et le bilan font l’objet d’analyses détaillées dans le compte général de l’État annexé à la présente loi, et dans le rapport de présentation qui l’accompagne. Le compte général de l’État, défini au 7° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, comprend des états financiers dont les données antérieures sont retraitées des changements de méthodes comptables et de corrections d’erreurs intervenus pendant l’exercice afin d’assurer leur comparabilité.
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 51 -->
 
 #### Article 4
 
@@ -1235,7 +1191,6 @@ Le montant des autorisations d’engagement engagées sur le budget général au
 2
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p052-t091 pages=52-54 -->
 | Désignation des missions et des programmes | + | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -1321,10 +1276,8 @@ Le montant des autorisations d’engagement engagées sur le budget général au
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 55 -->
 
 <!-- tableau id=p055-t100 pages=55 -->
 | Désignation des missions et des programmes | + | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées (en euros) |
@@ -1374,7 +1327,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p056-t091 pages=56-59 -->
 | Désignation des missions et des programmes | + | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
@@ -1494,10 +1446,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 59 -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Les mouvements de crédits afférents à la fongibilité asymétrique sont désormais intégrés depuis 2008 dans les mouvements de crédits de l’année (le détail de ces mouvements, ventilés entre titre de personnel et autres titres, est développé dans l’annexe « Développement des crédits ouverts et des dépenses constatées au budget général » jointe à la présente loi, conformément au 2° de l’article 54 de loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances). Dès lors, les montants d’ouvertures et d’annulations complémentaires présentés en loi de règlement sont « nettés » des mouvements liés à la fongibilité asymétrique. Il est rappelé que ces mouvements consistent en une annulation sur le titre 2 (dépenses de personnel) et une ouverture sur les autres titres (autres dépenses). Outre les dépassements de centimes (13,29 € en crédits de paiement) relevés sur diverses missions et justifiés par le fait que les dépenses sont arrêtées en centimes tandis que les crédits le sont en euros, les ouvertures complémentaires s’expliquent comme suit :
 
@@ -1511,7 +1461,6 @@ Exposé des motifs : Les mouvements de crédits afférents à la fongibilité as
 La présente loi contient des données relatives aux autorisations d'engagement consommées durant l'année qui peuvent différer de celles contenues dans les rapports annuels de performance. Le montant figurant dans la loi de règlement retrace en effet le montant global des AE consommées, minoré des retraits d'engagement sur années antérieures. Les rapports annuels de performance détaillent le montant des AE consommés par action et sous-action. Or, ce niveau d'exécution n'existait pas préalablement au 1er janvier 2006. Il n'a donc par construction pas été possible d'imputer rétrospectivement ces retraits d'engagement, que ce soit par destination (action et sous action) ou par nature (titre et catégorie). Il en résulte mécaniquement un écart entre le montant global des AE consommées figurant dans la loi de règlement et le montant des AE consommées par programme, action et sous action présentées dans les rapports annuels de performance annexés à la présente loi.
 
 <!-- p. 61 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 61 -->
 
 #### Article 5
 
@@ -1558,7 +1507,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2012 sont
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : L’origine des ouvertures complémentaires par programme est détaillée ci-dessous. En ce qui concerne les budgets annexes et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
@@ -1574,7 +1522,6 @@ Exposé des motifs : L’origine des ouvertures complémentaires par programme e
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 63 -->
 
 #### Article 6
 
@@ -1673,12 +1620,10 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 2
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 65 -->
 
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2013 sont arrêtés, au 31 décembre 2012, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -1763,15 +1708,12 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 
 
 <!-- p. 67 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 67 -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p068-t088 pages=68 -->
 | Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Majorationsdu découvert › (en euros) |
@@ -1846,7 +1788,6 @@ III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 201
 6
 
 <!-- p. 69 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 69 -->
 
 IV. Les soldes arrêtés au III sont reportés à la gestion 2013 à l’exception :
 
@@ -1872,7 +1813,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2013 à l’excepti
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Le solde débiteur relatif aux comptes de concours financiers s’élevant à 656 209 527,48 € se répartit ainsi :
 
@@ -1891,7 +1831,6 @@ Le solde débiteur relatif aux comptes de concours financiers s’élevant à 65
 - 375 568,86 € concernant le compte de concours financiers « Prêts et avances à des particuliers ou à des organismes privés » au titre d’admissions en non valeur et de remises gracieuses (342 026,33 €) et à des pertes de recettes au titre de la prise en location de logement d’agents à l’étranger (33 542,53 €). Le solde débiteur de 792 316,54 € concernant le compte de commerce « Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes» correspond à des pertes sur avances remboursables sous conditions et à des admissions en non valeur. Enfin, le solde débiteur de 9 637 411,73 € concernant le compte d’opérations monétaires « Pertes et bénéfices de change » n’est pas repris en balance d’entrée 2013. Il est soldé au 31 décembre de chaque année en application de l’article 20 de la loi n°49-310 du 8 mars 1949 relative aux comptes spéciaux du Trésor. Par ailleurs, en ce qui concerne les comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 71 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 71 -->
 
 #### Article 7
 
@@ -1910,7 +1849,6 @@ L’entrée en vigueur de ces dispositions a été fixée au 1er janvier 2012, i
 Conformément au 4° du IV de l’article 37 de la loi organique relative aux lois de finances, le présent article arrête le solde débiteur du compte de concours financiers « Avances au Fonds d’aide à l’acquisition de véhicules propres » à un montant de 1 458 342 981,34 €, apuré par la présente loi.
 
 <!-- p. 73 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 73 -->
 
 #### Article 8
 
@@ -1929,7 +1867,6 @@ II. – Il est inséré après le premier alinéa de l'article L. 140 du livre d
 « Les dispositions du dernier alinéa de l’article L.141-5 du même code relatives aux experts désignés par la Cour des comptes sont également applicables. » Exposé des motifs : Pour l'accomplissement de la mission de certification des comptes de l'État prévue par l'article 58 5° de la loi organique n° 2001-692 modifiée du 1er août 2001 relative aux lois de finances et de la mission de certification des comptes des branches et des caisses nationales du régime général de la sécurité sociale dans les conditions prévues par l'article LO. 111-3 VIII du code de la sécurité sociale et LO. 132-2-1 du code des juridictions financières, la Cour des comptes a recours à l'assistance d'experts issus du secteur privé comme l'y autorise l'article L. 141-4 du code des juridictions financières. Bien que ces experts issus du secteur privé soient tenus à l'obligation du secret professionnel, il est apparu que l'administration fiscale ne pouvait, sans ·modification de l'article L. 140 du livre des procédures fiscales, permettre à ces experts l'accès à des données protégées par le secret fiscal. L'administration fiscale a été confrontée à la même difficulté. Pouvant, elle-même, avoir besoin d•une assistance extérieure, tant pour des raisons tenant à la technique fiscale, qu'aux  nécessités  tenant  à l'établissement  des comptes  de l'État, elle a obtenu de la représentation nationale l'introduction d'un article L. 103 A dans le Livre des procédures fiscales lui permettant, sans méconnaître le secret professionnel, de communiquer aux experts qu'elle  missionne, les données protégées par le secret fiscal nécessaires à l'accomplissement de leurs travaux. Le II du présent projet complète l'article L. 140 du livre des procédures fiscales en ajoutant les experts recrutés par la Cour des· comptes à la liste des personnels de contrôle des Juridictions financières pour lesquels les agents des services financiers sont déliés du secret professionnel. Le I est un amendement de coordination avec le code des juridictions financières.
 
 <!-- p. 75 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 75 -->
 
 #### Article 9
 
@@ -1942,7 +1879,6 @@ I. – L’article L. 211-2 du code des juridictions financières n’est pas ap
 2
 
 <!-- p. 77 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 77 -->
 
 Fait à Paris, le 29 mai 2013
 

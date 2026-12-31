@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Publications officielles et information administrative
 
@@ -112,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -133,7 +130,6 @@ Pour répondre aux attentes des usagers, des investissements ont été réalisé
 Enfin, dans le cadre du regroupement d’une partie des services du Premier ministre au sein du Centre de Gouvernement, les services informatiques, financiers et de ressources humaines de la DILA se sont installés dans les locaux situés avenue de Ségur. Cette opération de déménagement vise à rationaliser les espaces en regroupant les services sur deux sites parisiens.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 9 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -172,7 +168,6 @@ Mode de calcul : pour les visites sur le site, il s’agit du total annuel. Pour
 Le nombre de visites sur le site « service-public.fr »de l'année 2017 est supérieur à la prévision actualisée et à la réalisation 2016. En 2017, « service-public.fr » a reçu 282,6 millions de visites, en prenant en compte les consultations directes et indirectes du site. Les visites indirectes (22 millions) sont celles qui concernent les démarches réalisées sur l’ancienne plateforme MDEL (à ce jour fermée) et le contenu « Vos droits et démarches », diffusé sur les sites locaux ou nationaux, adhérents au co-marquage proposé par « service-public.fr ». L’année 2017 est marquée par la mise en place de nouveaux dispositifs de personnalisation de l’information qui permettent grâce à un système de filtres et/ou de réponses à des questions préalables, d’accéder à une information adaptée à chaque situation personnelle tout en respectant l'anonymat de l'utilisateur. Ces dispositifs ont d’abord été mis en production sur le sujet de la « carte grise », un des plus consultés et complexes de « service-public.fr », puis sur l’événement de vie « comment faire si je déménage ? ». Ces dispositifs  avaient  été proposés et « validés par des utilisateurs » lors des enquêtes de 2016 au moment de la phase de conception, puis à nouveau confrontés aux utilisateurs lors des enquêtes de 2017 pour amélioration. Ce principe de personnalisation sera appliqué à d’autres domaines durant l’année 2018.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 La personnalisation de l’information a également été affirmée avec la mise à disposition de nouveaux simulateurs de calcul : droits de succession, pensions alimentaires, zones tendues, zonage abc, barème fiscal usufruits (particuliers), barème indemnités prud’homales, frais imputables au locataire. La personnalisation et la réponse aux attentes et aux usages des publics passent aussi par une meilleure utilisation des réseaux sociaux. L’activité de « service-public.fr » sur les réseaux sociaux (RS) s'est accentuée en 2017 avec le lancement d'une page Facebook (12 800 abonnés) et le renforcement et la professionnalisation de l’activité sur le compte twitter (51 800 abonnés). Un « community manager » interne a été formé et dédié à cette activité.
 
@@ -197,7 +192,6 @@ Le retour permanent des usagers reste un levier d’action majeur. Ainsi, une en
 L’enquête utilisateurs a pour objectifs d’évaluer auprès d’utilisateurs du site la compréhension et la pertinence des fonctionnalités de personnalisation de l’information et des démarches récemment développées ou en cours de développement. Elle a permis également d’identifier des axes d’optimisations comme la refonte de l’annuaire, le compte particulier et les passerelles d’échange entre les usagers et le site. Les conclusions de la dernière enquête ont confirmé la forte attente des usagers en matière de personnalisation et d’interaction avec le site.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 11 -->
 
 ### INDICATEUR 1.2 : Diffusion de la norme juridique
 
@@ -220,7 +214,6 @@ Des API (interface de programme applicative – application programming interfac
 Le nombre d'abonnés au sommaire électronique du Journal officiel (JO) est de 80 085 et dépasse la prévision actualisée de 6,8 % mais reste inférieur (-11 %) au résultat de l’année 2016. En effet, en juin 2017, cet indicateur avait été « réinitialisé », chutant ainsi de 89 656 à 72 108 abonnés, à la suite d’actions de nettoyage des comptes inactifs. In fine, des actions de communication ciblées pour faire connaître ce service ont été mises en place au second semestre, permettant une progression significative des abonnements et dépassant ainsi les attentes initiales (octobre : message d'autopromotion d'abonnement au sommaire intégré sur chacune des pages statiques du site « legifrance.gouv.fr » ; novembre : e-mailings à l'attention de la sphère administrative).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission PRÉSENTATION BUDGÉTAIRE PLR 2017 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -252,7 +245,6 @@ Le nombre d'abonnés au sommaire électronique du Journal officiel (JO) est de 8
 [^1]: 1 FDC (fonds de concours), ADP (attribution de produits)
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 Publications officielles et information administrative RECETTES CONSTATÉES Mission 13 -->
 
 ## RECETTES CONSTATÉES
 
@@ -299,7 +291,6 @@ Le nombre d'abonnés au sommaire électronique du Journal officiel (JO) est de 8
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RECETTES CONSTATÉES PLR 2017 -->
 
 Initialement fixées à 193 M€ au PLF pour 2017, les prévisions de recettes ont été révisées en début de gestion à 189 M€ pour tirer les enseignements de l’exécution de l’année 2016. Les recettes d’annonces publiées au bulletin officiel des annonces des marchés publics (BOAMP) ont ainsi été ajustées à 79,2 M€. De plus, bien que l’internalisation des travaux de collecte, facturation et recouvrement (assurés par l’Office spécialisé de publicité (OSP) depuis 1910) n’ait pas engendré d’impacts négatifs sur les encaissements en 2016, la prévision de recettes relatives aux annonces publiées au bulletin officiel des annonces civiles et commerciales (BODACC) a été révisée légèrement à la baisse au regard de l’exécution en baisse de 5 % au premier trimestre 2017. Les recettes hors annonces ont également été ajustées à un niveau conforme à la tendance baissière de ces dernières années.
 
@@ -312,7 +303,6 @@ En revanche, l’année 2017 est marquée par la relance des recettes liées au 
 Enfin, la baisse globale des recettes s’explique également par la moins bonne tenue des autres recettes (-1,1 M€ soit -13 %) en particulier les ventes de publications et d’abonnements qui sont en chute de 37 % par rapport à 2016. Les travaux, études et prestations de services sont quant à eux en nette progression en raison des demandes d’impression initiées à l’été 2016 et dont l’impact budgétaire est constaté en année pleine en 2017. Les autres produits sont stables et concernent principalement les remboursements perçus (loyers et charges Mirabeau, avoirs de la librairie et SACI, régie du restaurant Desaix, GIP PPLE…).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -340,7 +330,6 @@ Enfin, la baisse globale des recettes s’explique également par la moins bonne
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -364,7 +353,6 @@ Enfin, la baisse globale des recettes s’explique également par la moins bonne
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -389,7 +377,6 @@ Enfin, la baisse globale des recettes s’explique également par la moins bonne
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -422,7 +409,6 @@ Enfin, la baisse globale des recettes s’explique également par la moins bonne
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Publications officielles et information administrative ANALYSE DES COÛTS Mission 19 -->
 
 ## ANALYSE DES COÛTS
 
@@ -443,7 +429,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 La ventilation des dépenses indirectes au sein d’un même programme ne concerne que le programme 623 « Édition et diffusion ». Elle s’effectue de l’action 02 « Information administrative, édition publique et promotion » au profit de l’action 01 « Diffusion légale » pour 7,1 M€. Elle ne concerne que les dépenses  « hors production » de l’action 02 qui se chiffrent à 19,9 M€ dont 36 % se déversent ainsi sur l'action 01.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Publications officielles et information administrative Mission ANALYSE DES COÛTS PLR 2017 -->
 
 La ventilation entre programmes s'effectue exclusivement depuis le programme 624 « Pilotage et ressources humaines »au profit du programme 623 qui porte les dépenses « Métiers » du budget annexe Publications officielles et information administrative (BAPOIA)pour un total de 86,7 M€. Le programme 623 est alimenté à hauteur de 22,6 M€ sur l'action 01 et 64,1 M€ sur l'action 02.
 
@@ -456,7 +441,6 @@ Enfin, l’action 04 regroupe les dépenses relatives aux prestations assurées 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 Publications officielles et information administrative ANALYSE DES COÛTS Mission 21 -->
 
 ### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -477,7 +461,6 @@ Enfin, l’action 04 du programme 624 regroupe les dépenses relatives aux prest
 Compte tenu de ces éléments, les dépenses complètes de la mission sont inférieures de 12,8 % par rapport aux crédits complets inscrits en LFI 2017. La variation est de -12,6 % sur le programme 623 et s’explique principalement par des dépenses complètes inférieures sur l’action 02 de 20,3 M€ (-17,5 %) par rapport aux crédits complets tandis que l’action 01 est supérieure de 1,5 M€ (+4,7 %). L’importance du déversement, cité plus haut, au sein même de ce programme justifie ces écarts.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Publications officielles et information administrative Mission ANALYSE DES COÛTS PLR 2017 -->
 
 <!-- tableau id=p022-t212 pages=22 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -518,7 +501,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 En 2017, l’écart constaté entre les coûts directs et les dépenses directes est de 1,1 M€. Sur le programme 623 « Édition et diffusion », l’écart est de 0,9 M€. L’écart entre les coûts directs et les dépenses directes, moins important que les années précédentes, s’explique par la différence entre les charges à payer au 31 décembre 2016, soldées en 2017, et les charges à payer constatées au 31 décembre 2017. De plus, les dépenses d’investissement qui figurent dans les dépenses directes pour 10,2 M€ ne sont pas intégrées dans les coûts directs du programme 623. Les dotations aux amortissements sont quant à elles intégrées dans les coûts directs pour 11,6 M€. L’écart constaté sur le programme 624 « Pilotage et ressources humaines » est de 0,2 M€. Il s’explique par la différence entre les charges à payer au 31 décembre 2016, soldées en 2017, et les charges à payer constatées au 31 décembre 2017.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 623 -->
 
 # Édition et diffusion
 
@@ -534,7 +516,6 @@ En 2017, l’écart constaté entre les coûts directs et les dépenses directes
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -579,7 +560,6 @@ Enfin, le déménagement du Datacenter de la DILA à Nogent-sur-Marne, sur le si
 La DILA a pour autant maintenu sa politique volontariste et innovante en matière d’investissements. Ces investissements, nécessaires pour mener à bien les chantiers annoncés dans le plan stratégique 2016-2020, permettent à la DILA d’assurer un service public de qualité répondant aux attentes des usagers dans les domaines de la diffusion légale et de l’information administrative.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Édition et diffusion Programme n° 623 25 -->
 
 Le projet de modernisation du site service-public.fra été mené à son terme en 2017, désormais totalement adapté aux pratiques de consultation des usagers. Il permet également aux usagers de réaliser un grand nombre de démarches simplifiées en ligne, contribuant au développement de l’administration numérique et à la modernisation de l’État. De plus, les contenus du site BOAMP.front également été améliorés pour faciliter l’accès des petites et moyennes entreprises (PME) à la commande publique. Enfin, la refonte du site legifrance.gouv.fr a été initiée pour une mise en production en 2018 afin d’améliorer l’accessibilité auprès des usagers.
 
@@ -598,7 +578,6 @@ Par ailleurs, les travaux réalisés dans le cadre du projet CONCORDe se sont po
 ### INDICATEUR 1.4 Développer l'édition numérique des publications de la DILA
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -645,7 +624,6 @@ Mode de calcul : le nombre de rectificatifs publiés au Journal officiel imputab
 Commentaires : les rectificatifs imputables à la DILA sont à mettre en relation avec le nombre total de textes publiés (35 667 en 2017) et au regard de l’urgence avec laquelle il faut les publier (du jour au lendemain, ce qui correspond au délai de rigueur). À noter qu’un rectificatif peut être « mixte », c’est-à-dire correspondre à plusieurs erreurs imputables à la DILA et aux ministères ; dans ce cas, ces erreurs sont également prises en compte. STILA est la plate-forme de production du système de l’information légale et administrative. Cet outil vise à améliorer l’accès au droit, notamment par la production sécurisée et la diffusion du JO Lois et décrets sur le site « legifrance.gouv.fr » dans les délais impartis.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 27 -->
 
 ### INDICATEUR 1.3 Ouverture des données publiques de la DILA
 
@@ -686,7 +664,6 @@ L’activité éditoriale numérique de la marque « les Éditions du JO» s’e
 Par ailleurs, la DILA continue à encourager les administrations à éditer davantage sous un format numérique.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -711,7 +688,6 @@ INDICATEUR 1.3 : Ouverture des données publiques de la DILA
 Le nombre de jeux de données publiques sous licence ouverte (API) s’élève fin 2017 à 40 jeux de données et une API. La majorité des jeux de données  sont mis à disposition au format XML, deux jeux de données sont au format RDF et un fichier EXCEL. C’est donc 10 jeux de données supplémentaires qui ont été ouverts depuis fin 2016 (accords d’entreprise et simulateurs issus du site service-public.fr notamment). La stratégie de la DILA est en effet d’ouvrir en « open data » et de valoriser les données publiques de son patrimoine en facilitant la réutilisation et le développement de services autour des données qu’elle produit et diffuse. Déjà accessibles depuis 2014, les principaux jeux de données de la DILA se sont enrichis de nouveaux jeux sur « data.gouv.fr ». Ainsi depuis octobre 2016, la DILA a ouvert les sept simulateurs qu’elle a développés, dont cinq pour son site « service-public.fr » et deux pour le site « boamp.fr » ; elle a également mis à disposition de nouveaux jeux de données, notamment le protocole du Gouvernement, le protocole des institutions publiant au BODACC et la liste des greffes BODACC. La DILA a ouvert en janvier 2017 l’API BOAMP, référencée sur le site « api.gouv.fr » et sur le site institutionnel de la DILA via un bouton dédié. Cette interface de programmation d’applications permet d’accéder directement aux données et annonces du BOAMP en fonction de critères de sélection prédéfinis avec une qualité de service équivalente à celle du site web. L’accès à cette API s’enrichira de pages d’information et de support destinées aux développeurs.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 29 -->
 
 La création par décret du service public de la donnée de référence, en mars 2017, a par ailleurs entériné le référentiel de l’organisation administrative de l’État, issu de l’annuaire de « service-public.fr », produit et actualisé par la DILA par collecte de diverses données, comme «donnée de référence» parmi huit autres jeux de données.
 
@@ -722,7 +698,6 @@ Le résultat de cet indicateur est en phase avec le réajustement de la prévisi
 Par ailleurs, la DILA continue à encourager les administrations à éditer davantage sous un format numérique.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -765,7 +740,6 @@ Par ailleurs, la DILA continue à encourager les administrations à éditer dava
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 31 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -790,7 +764,6 @@ Par ailleurs, la DILA continue à encourager les administrations à éditer dava
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -815,7 +788,6 @@ Par ailleurs, la DILA continue à encourager les administrations à éditer dava
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 33 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -845,7 +817,6 @@ Par ailleurs, la DILA continue à encourager les administrations à éditer dava
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -876,7 +847,6 @@ Par ailleurs, la DILA continue à encourager les administrations à éditer dava
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -914,7 +884,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -947,7 +916,6 @@ La DILA a également versé 3 054 664 € en AE et 2 818 246 € en CP aux greff
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -982,7 +950,6 @@ Le budget alloué au département de la maintenance et travaux pour assurer prin
 - la gestion des fluides est également assurée par ce département. La prévision était fixée pour 2017 à 3 070 000 € en AE et 1 420 000 € en CP en raison notamment du renouvellement du marché interministériel de fourniture d’électricité à hauteur de 2 000 000 €. Or, ce marché ayant été engagé dans le cadre de la gestion anticipée sur les crédits 2018 (puisque la prestation démarre au 1 er janvier 2018), les consommations s’établissent à 533 618 € en AE et 1 441028 € en CP. Outre l’électricité pour 95 148 € en AE et 931 500 € en CP, les autres dépenses de fluides concernent l’eau pour 65 109 € en AE et 60 252 € en CP, le gaz à hauteur de 4 161 € en AE et 16 827 € en CP, le chauffage urbain pour 270 235 € en AE et 252 115 € en CP, la fourniture d’eau glacée pour 85 761 € en AE et 167 153 € CP et enfin l’air comprimé et l’air liquide pour 13 204 € en AE et 13 181 € en CP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 A ces dépenses, s’ajoutent les achats de diverses fournitures, divers honoraires et la collecte des déchets pour 62 816€ en AE et 145 419 € en CP et la maintenance des applications relatives aux outils de production pour 144 657 € en AE et 88 582 € en CP. Enfin, il convient de préciser que les travaux de démontage de la rotative encre noire pour lesquels 500 000 € étaient prévus en AE et en CP n’ont pas été réalisés, aucun acquéreur ne s’étant manifesté.
 
@@ -1007,7 +974,6 @@ Le département de l’édition a utilisé sa dotation de 470 000 € en AE et 3
 Le centre d’appels interministériel (CAI) de Metz a consommé son budget de 404 300 € en AE et en CP à hauteur de 216 847 € en AE et 219 680 € en CP. Ses dépenses de fluides ont été de 18 936 € en AE et 29 667 € en CP pour une prévision de 70 000 € en AE et en CP ; celles d’achats documentaires, estimées à 120 000 € en AE et en CP, de 126 954 € en AE et 118 969€ en CP ; celles de nettoyage des locaux, évaluées à 79 300 € en AE et en CP, de 63 320 € en AE et 62 754 € en CP. Enfin, diverses dépenses gérées par le CAIM telles que les frais postaux, le transport ou les charges externes ont été de 7 637 € en AE et 8 291 € en CP). Programmé au PLF, le loyer budgétaire de 135 000 € n’a pas pu être réglé par la DILA.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 39 -->
 
 Le département de la promotion et de la diffusion a consommé son budget de 2 550 000€ en AE et 1 900 000 € en CP à hauteur de 1 946 327 € en AE et 1 658 644 € en CP pour mener à bien ses activités logistiques et commerciales. Ce budget porte sur des dépenses de distribution, externalisée depuis 2012, des ouvrages de la DILA (637 006 € en AE et 709 750 € en CP) et la vente d’ouvrages DILA dans le réseau des libraires, externalisée et assurée par Flammarion (217 232 € en AE et 166 404 € en CP). De plus, les coûts de sous-traitance relatifs à la gestion des abonnements des publications sous la marque « la Documentation française » s’élèvent à 307 158 € en AE et 77 193 € en CP et la quote-part relative aux frais de fonctionnement de l'ex-librairie de Lyon versée à la direction immobilière de l’État est de 6 737 € en AE et en CP). Les activités commerciales portent sur les actions promotionnelles et campagnes publicitaires qui se chiffrent à 506 875 € en AE et 429 652 € en CP. Il s’agit de la sous-traitance des activités de promotion et de diffusion destinées à promouvoir les publications de la DILA. De plus, le coût du placement en kiosque des publications de la DILA et les achats d’espace publicitaire sur des sites s’établit à 21 782 € en AE et 37 112 € en CP. Enfin, les achats d’ouvrages destinés à la revente à la librairie du Quai Voltaire, estimés en 2017 à 100 000 € en AE et 70 000 € en CP ont consommé 154 030 € en AE et 136 289 € en CP et la rémunération des attachés commerciaux, prévue pour 170 000 € en AE et 150 000 € en CP, a coûté 95 507 € en AE et en CP.
 
@@ -1034,7 +1000,6 @@ Depuis 2014, la DILA finance, en collaboration avec les greffiers des tribunaux 
 Les charges financières portent sur les frais financiers à hauteur de 58 € en AE et en CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### DÉPENSES D'INVESTISSEMENT
 
@@ -1071,7 +1036,6 @@ Le projet CONCORDe, de convergence entre Chorus et Oracle pour la DILA, s’est 
 Du fait de l’installation d’agents de la DILA au centre du gouvernement, le réseau local du site de Ségur-Fontenoy a été créé et interconnecté avec les autres sites de la DILA (notamment les deux datacenters de Nogent et Rosny) pour 198 417 € en AE et 140 850 € en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 41 -->
 
 #### En matière de travaux immobiliers
 
@@ -1118,7 +1082,6 @@ Sur les 250 000 € en AE et en CP prévus, 192 638 € en AE et 4 370 € en CP
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME 624 -->
 
 # Pilotage et ressources humaines
 
@@ -1134,7 +1097,6 @@ Sur les 250 000 € en AE et en CP prévus, 192 638 € en AE et 4 370 € en CP
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1166,7 +1128,6 @@ Les autres dépenses qui représentent environ 6 % du programme 624 continuent d
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1221,7 +1182,6 @@ Commentaires : il est tenu compte de la moyenne du nombre de fiches de paie éta
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Commentaires techniques
 
@@ -1256,7 +1216,6 @@ La baisse de cet indicateur en 2017 par rapport à 2016 s’explique par les fai
 Cependant, la DILA s’est engagée en 2017 dans une politique volontariste en faveur de l’accueil et de l’intégration des personnes en situation de handicap. Deux agents ont été recrutés au cours de cette année dans ce cadre.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 47 -->
 
 ### OBJECTIF N° 2
 
@@ -1293,7 +1252,6 @@ Le ratio d’entretien courant diminue, lui, très sensiblement suite aux effort
 Le ratio d’entretien lourd baisse également ; la DILA n’a en effet pas subi de sinistres coûteux en réparation comme les deux années précédentes et les travaux les plus importants de rénovation immobilière ont été réalisés antérieurement à 2017. Une meilleure programmation budgétaire des dépenses immobilières a également été réalisée en titre 5 (investissement).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1338,7 +1296,6 @@ Le ratio d’entretien lourd baisse également ; la DILA n’a en effet pas subi
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 49 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1365,7 +1322,6 @@ Le ratio d’entretien lourd baisse également ; la DILA n’a en effet pas subi
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1392,7 +1348,6 @@ Le ratio d’entretien lourd baisse également ; la DILA n’a en effet pas subi
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 51 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1422,7 +1377,6 @@ Le ratio d’entretien lourd baisse également ; la DILA n’a en effet pas subi
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1443,7 +1397,6 @@ Le ratio d’entretien lourd baisse également ; la DILA n’a en effet pas subi
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 <!-- tableau id=p053-t127 pages=53 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1497,7 +1450,6 @@ Le ratio d’entretien lourd baisse également ; la DILA n’a en effet pas subi
 Les flux enregistrés en ETP (206,35 sorties et 138,65 entrées) intègrent l’ensemble des mouvements intervenus au cours de l’année, y compris ceux des personnels contractuels de courte durée et saisonniers, qui représentent la majeure partie des mouvements.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L’effectif réalisé de la mission s’élève à 652,55 ETPT, en recul de 50,89 ETPT par rapport à l’exercice 2016 (703,44 ETPT).
 
@@ -1545,7 +1497,6 @@ Le dispositif de cessation anticipée et volontaire d’activité (CAVA), applic
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 <!-- tableau id=p055-t141 pages=55 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1593,7 +1544,6 @@ Le poste de dépense du dispositif de cessation anticipée et volontaire d’act
 Le GVT négatif s'élève à -52 194 €, (-0,08 % de la masse salariale hors CAS pensions) et le GVT positif s'élève à 215 654 € (0,33 % de la masse salariale hors CAS pensions) pour un GVT solde de 163 460 € (0,25 % de la masse salariale hors CAS pension).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1649,7 +1599,6 @@ Le montant des allocations pour perte d'emploi est en augmentation (0,356 M€ e
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 57 -->
 
 Au titre de l’action sociale, la DILA a subventionné les associations suivantes pour un 288 518 € en AE et CP :
 
@@ -1664,7 +1613,6 @@ Au titre de l’action sociale, la DILA a subventionné les associations suivant
 De plus, la participation de la DILA aux frais de restauration des agents des sites Mirabeau et du quai Voltaire s’est élevée a 183 467 € en AE et 123 991 € en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p058-t161 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1700,7 +1648,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1730,7 +1677,6 @@ Les autres charges externes constituent plus de 80 % des dépenses de l’action
 Le taux de consommation élevé en AE s’explique par l’engagement complémentaire nécessaire à la couverture des dépenses de location des bureaux de la tour Mirabeau situé quai André Citroën. Le bail avait fait l’objet d’un engagement estimatif pour 4 ans de 4 000 000 € à la signature en 2013 qui ne couvrait pas l’ensemble des coûts, en particulier les taxes qui auraient dû faire l’objet d’un engagement distinct. L’intégralité des dépenses (loyers, charges, taxes) ayant été réglée sur cet EJ initial estimatif, un engagement complémentaire a été nécessaire pour couvrir l’année 2017. Le coût loyer pour 2017 est ainsi de 1 191 888 € en AE et 1 120 696 € en CP et les charges connexes à la location (sécurité, contrôle d’accès, taxes…) ont généré des dépenses de 216 024 € en AE et 289 939 € en CP. Par ailleurs, la DILA a payé des loyers de 68 057 € en AE et 62 676 € en CP pour des emplacements de parking estimés à 50 000 €.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Le nettoyage des locaux des sites Desaix et Mirabeau, estimé à 620 000 € en AE et 450 000 € en CP et pour lequel les marchés ont été renouvelés en 2017, a été de 1 117 349 € en AE et 471 800 € en CP. L’écart sur l’exécution en AE porte sur la durée d’engagement du nouveau marché de nettoyage des locaux du site de Desaix. L’engagement couvre en effet les 4 années du marché pour 916 247 € alors qu’il était prévu pour 2 ans.
 
@@ -1761,7 +1707,6 @@ Les dépenses relatives aux rémunérations d’intermédiaires et d’honoraire
 - les contrôles médicaux 675 € en AE et 8 518 € en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 61 -->
 
 Par ailleurs, les crédits alloués, pour un montant de 400 000 € en AE et en CP, au financement du déménagement en vue de l’installation de certains agents de la DILA au Centre de gouvernement de Ségur-Fontenoy ont été consommés à hauteur de 271 887 € en AE et 75 141 € en CP. Les frais de manutention et de stockage, prévus à hauteur de 100 000 € en AE et en CP, ont atteint 23 423 € en AE et 20 862 € en CP.
 
@@ -1796,7 +1741,6 @@ Les diverses autres charges de gestion ordinaire sont de 10 487 € en AE et 10 
 Il s’agit du financement d’un congé solidaire pour 2 300 € en AE et en CP et de la subvention de l’association sportive de la direction de l’information légale et administrative (ASDILA) à hauteur de 11 000 € en AE et en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p062-t162 pages=62 -->
 - **Titre** : ACTION N° 02 Promotion et distribution des publications
@@ -1841,7 +1785,6 @@ Les salaires et charges des agents de la SACI-JO mis à disposition de la DILA o
 Le financement des dispositifs de retraite de la SACI-JO a consommé en 2017 9 665 103 € en AE et en CP pour une estimation de  9 796 000 €.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 63 -->
 
 #### Plans de sauvegarde d’emplois
 

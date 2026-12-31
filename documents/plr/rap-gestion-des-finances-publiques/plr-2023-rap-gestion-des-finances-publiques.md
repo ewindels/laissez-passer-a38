@@ -148,7 +148,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion des finances publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -179,7 +178,6 @@ L’offre de conseil à destination des collectivités locales a également ét�
 ##### Le transfert des missions fiscales s’est par ailleurs poursuivi en 2023 avec la reprise par la DGFIP de la taxe acquittée par les employeurs de main d’œuvre étrangère, les amendes douanières prononcées par les juridictions et le
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 traitement des premières demandes de remboursement des accises sur l’électricité, le gaz naturel et le charbon pour les consommateurs d’énergie.
 
@@ -200,7 +198,6 @@ Au global, l’année 2023 marque un nouvel élan dans la lutte contre la fraude
 La DGFiP maintient de son côté ses efforts pour mener à bien sa transformation numérique. Elle a accéléré la résorption de sa dette technique en y consacrant un niveau de moyens inédit de près de 67 M€ (contre 30 M€ en 2020 et 62 M€ en 2022), tout en consolidant ses projets les plus complexes et en mettant en service de nouvelles applications pour ses usagers. L’année 2023 se caractérise ainsi par l’accélération du déploiement de l’application « gérer mes biens immobiliers » (GMBI), la première campagne de collecte des déclarations d’occupation des propriétaires dans l’application ayant permis de recueillir les déclarations de plus de 80 % des propriétaires de biens immobiliers bâtis tout en engageant la fiabilisation des bases détenues par la DGFiP. Enfin, elle a poursuivi sa politique de valorisation de ses données : une douzaine d’applications déversent désormais les leurs dans le « lac de données ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 La DGDDI continue son programme de valorisation des données qui atteint en 2023 quatorze cas d’usages déployés. Ces nouveaux outils, construits autour de la donnée, ont vocation notamment à simplifier les tâches à accomplir, moderniser les téléservices existants ou permettre de réaliser les contrôles en mobilité.
 
@@ -235,7 +232,6 @@ En déclinaison de la démarche interministérielle de contrôle de gestion port
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 Commentaires techniques
 
@@ -278,7 +274,6 @@ Le dénominateur correspond à la somme des réponses apportées par la DGDDI et
 Le taux de réponse de la DGDDI et de la DGFiP aux demandes de rescrits dans les délais réglementaires s’établit pour 2023 à 95,17 %, soit bien au-dessus de la cible de 88 %, en progression par rapport à 2022 (94,1 %). Cette hausse par rapport à l’an passé s’explique par une baisse du nombre de demandes de rescrits reçues (-260), alors que le nombre de dossiers traités reste relativement stable (17 360 toutes directions confondues, soit -60 dossiers par rapport à 2022). C’est à la DGDDI que la baisse du nombre de dossiers reçus est la plus importante (-169 dossiers contre -91 dossiers pour la DGFiP).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 OBJECTIF 2 : Améliorer l'efficacité de la lutte contre la fraude fiscale et du traitement des dépenses publiques,
 
@@ -351,7 +346,6 @@ Remarques :
 - par construction, ce sous-indicateur ne peut faire l’objet d’aucun rétrocalcul.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 - à compter du PAP 2022, de manière à suivre l’évolution du taux de recouvrement sur les cycles suivants de recouvrement complet, ce sous-indicateur est remplacé par le « Taux brut de recouvrement des prélèvements sur les revenus de N-2 des particuliers en mode PAS (prélèvement à la source) ».
 
@@ -408,7 +402,6 @@ Le taux d’usagers particuliers respectant leurs obligations déclaratives est 
 Le taux de respect des obligations déclaratives pour la sphère professionnelle s’élève à 97,58 %, au-dessus de la cible (95 %), mais en très léger retrait par rapport à 2022 (97,74 %). Cette baisse concerne principalement les déclarations de TVA, qui passent de 98,85 % en 2022 à 98,74 % en 2023, et les déclarations de résultats (96,46 % en 2023 contre 96,64 % en 2022), dont le taux suit une trajectoire baissière depuis 2020. En ce qui concerne la TVA, la performance reste bonne, car la très légère baisse s’inscrit dans un contexte d’augmentation de +6,5 % du nombre de dépôts. Des problèmes techniques liés à la mise en place d’une nouvelle application (Topad-Cible) survenus au cours de la campagne déclarative expliquent la tendance sur les déclarations de résultats, ainsi que des difficultés pour les entreprises et certains cabinets comptables à clôturer leurs comptes pour déposer dans les délais.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 En matière de recouvrement, le taux brut des prélèvements sur les revenus de N-2 des particuliers en mode PAS (prélèvement à la source) est de 97,58 % en 2023, en très légère baisse par rapport à 2022 (97,74 %). Cette baisse s’explique par une augmentation significative en 2022 du nombre des soldes d’impôt mis en recouvrement qui ont un taux de recouvrement inférieur à celui des acomptes contemporains (c’est à dire les montants prélevés chaque mois).
 
@@ -419,7 +412,6 @@ Concernant les usagers professionnels, le taux brut de recouvrement (hors contr�
 Le taux de paiement des amendes s’établit en 2023 à 67,26 %, soit une augmentation par rapport à 2022 (65,23 %), même s’il reste en dessous de la cible (68 %). La mission amendes est une priorité gouvernementale, portant l’objectif d’augmenter chaque année les recettes d’amendes encaissées pour atteindre en 2027 + 20 % par rapport à 2022. Néanmoins, les montants appelés sont constitués par une part croissante d’amendes forfaitaires majorées délictuelles plus difficiles à recouvrer, ce qui impacte négativement le taux global de recouvrement, et explique la difficulté à atteindre la cible. Avec un résultat de 97,99 %, la cible de 98 % est quasi-atteinte en 2023 pour le taux de recouvrement des produits locaux (hors fiscalité et dotations) de l’exercice N-1. On constate également une légère augmentation par rapport au résultat de 2022 (97,92 %), expliqué par un meilleur taux de recouvrement pour les paieries régionales, qui compense un résultat en baisse pour les départements.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -461,7 +453,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -517,7 +508,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -579,14 +569,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 19 -->
 
 # PROGRAMME 156 : Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -607,7 +595,6 @@ S’agissant de la gestion et du recouvrement des recettes publiques, de nouvell
 Par ailleurs, la DGFiP a démontré à nouveau sa réactivité pour gérer les dispositifs de soutien à l’activité économique. L’année 2023 a été l’occasion de consolider les processus d’instruction des demandes de versement d’aides sur le gaz et l’électricité (plus de 54 000 dossiers déposés et 1,1 Md€ d’aides versés) et de gérer le versement de l’indemnité carburant créée pour accompagner les Françaises et les Français les plus modestes qui utilisent un véhicule pour travailler (quatre millions de bénéficiaires pour un montant total de 435 M€). En parallèle, en cohérence avec les chantiers prioritaires ministériels et gouvernementaux en matière de transition écologique et de sobriété, la DGFiP a réaffirmé ses ambitions écoresponsables dans son cadre d’objectifs et de moyens, dans le cadre de sa démarche « ÉcoFiP ». Elle a ainsi publié son plan de transition le 25 mai 2023, puis a assuré sa déclinaison au niveau local.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 La DGFiP poursuit enfin ses efforts pour mener à bien sa transformation numérique. Elle a accéléré la résorption de sa dette technique en y consacrant un niveau de moyens inédit de près de 67 M€ (contre 30 M€ en 2020 et 62 M€ en 2022), tout en consolidant ses projets les plus complexes. Elle a mis en service de nouvelles applications pour ses usagers, et poursuivi sa politique de valorisation de ses données : une douzaine d’applications déversent désormais les leurs dans le « lac de données ». II/ Comme en 2022, les objectifs fixés dans le PAP 2023 du programme 156 ont été atteints pour les trois quarts des indicateurs
 
@@ -624,7 +611,6 @@ En matière de clarté et d’accessibilité de la norme fiscale, les efforts r�
 La DGFiP a été particulièrement attentive au maintien à un haut niveau de la qualité du service rendu à ses usagers, avec le maintien à un niveau très élevé de l’indicateur de qualité de service (80,43 %) et le dépassement de la cible pour l’indice de satisfaction des usagers vis-à-vis des applications utilisées pour leurs démarches auprès de la DGFiP (8,17/10 pour une cible de 8/10). La mise en place du « nouveau réseau de proximité » (NRP) a été menée à son terme en 2023 (sauf à Paris intramuros). Cette nouvelle organisation permet de renforcer la présence des services de la DGFiP sur tout le territoire tout en développant son rôle de conseil auprès des collectivités locales. Désormais, plus de 3 000 communes disposent d’un point d’accueil de la DGFiP (centres des finances publiques et accueil de premier niveau en espaces France services et en permanences en mairie), soit une augmentation de plus de 50 % par rapport à l’année 2019 (cible du COM 2020-2022 dépassée). L’offre de conseil à destination des collectivités locales a également été renforcée grâce à la nomination de nouveaux conseillers et conseillères aux décideurs locaux. Les prestations délivrées par ceux-ci sont très largement appréciées, avec un taux de satisfaction de 90,6 % (pour une cible de 80 %) en progression par rapport à 2022 (88,26 %). En parallèle, la troisième vague de relocalisation des services de la DGFiP a conduit au redéploiement de plus de 600 emplois supplémentaires dans quinze communes. Au total, ce sont plus de 1.800 emplois qui ont été implantés dans soixante-quatre services relocalisés depuis 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 La relation de confiance développée par la DGFiP avec les contribuables dans le cadre de la loi n° 2018-727 dite ESSOC est désormais bien établie, comme l’attestent les bons résultats obtenus en la matière. Ainsi, le taux de réponse aux demandes de rescrit dans un délai de trois mois se maintient à haut niveau (93,89 % pour une cible de 85 %), participant au renforcement de la sécurité juridique pour les contribuables. En matière d’accompagnement, le niveau de satisfaction des entreprises bénéficiant d’un partenariat fiscal a également largement atteint les objectifs fixés (88,1 % pour une cible de 80 %). Vis-à-vis des contribuables ayant commis des erreurs de bonne foi, l’action de la DGFiP se traduit par une hausse de la part des contrôles se concluant par acceptation du contribuable, qui s’établit à 42,46 % (40,79 % en 2022). Dans son rôle de teneur des comptes publics, la DGFiP s’attache à améliorer la qualité comptable. L’indicateur de pilotage comptable (IPC), qui évalue la qualité de la comptabilité dans le secteur public local, progresse en 2023 pour atteindre sa cible (81,17/100 contre 80,15/100 en 2022).
 
@@ -661,7 +647,6 @@ Dans un contexte de hausse de l’activité (notamment en matière d’amendes, 
 ##### INDICATEUR 3.1 : Taux d'intervention et d'évolution de la productivité
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -713,7 +698,6 @@ Mode de calcul :
 Il comprend, au dénominateur, le montant des créances nettes issues du contrôle fiscal externe (CFE) ou sur pièces (CSP) au titre d’une année (en principal, soit droits et pénalités d’assiette : intérêts de retard, amendes et majorations, mais hors pénalités de recouvrement) et, au numérateur, les encaissements effectifs sur lesdites créances, total arrêté au 31 décembre de la première année suivant celle de la prise en charge.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 Il exclut les créances de contrôle fiscal sur lesquelles les comptables ne peuvent pas agir (créances en procédures collectives et contestées avec sursis de paiement) ainsi que les créances relatives aux impôts locaux et à « l’exit tax ».
 
@@ -742,7 +726,6 @@ L’objectif de taux de recouvrement de 69 % concernant « les droits et pénali
 - avant l’envoi de l’avis de vérification et au cours du contrôle : prise de mesures conservatoires demandées au juge de l’exécution, suspension des demandes de remboursement de crédits de TVA ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 - en conclusion du contrôle, et si le cas de fraude s’y prête, mise en œuvre de la solidarité de paiement prévue à l’article 283-4 bis du CGI.
 
@@ -795,7 +778,6 @@ Mode de calcul :
 Il correspond au rapport entre le coût constaté en PLF n+2 des dépenses fiscales réalisées en année n (réalisation) et le coût prévisionnel des dépenses fiscales estimé pour cette même année n en PLF n+1 (prévision).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 Remarque : compte tenu du calendrier de disponibilité des données composantes de l’indicateur (cf. ci-avant : PLF n+2), la réalisation définitive 2023 sera disponible et analysée dans le cadre du volet Voies et moyens annexé au projet de loi de finances 2025.
 
@@ -849,7 +831,6 @@ Le résultat de l’année N est calculé courant mars N+1 afin de pouvoir figur
 Les résultats du sous-indicateur « Pourcentage des textes réglementaires publiés dans le délai de 3 ou 6 mois, selon leur nature, après l’entrée en vigueur du texte auquel ils se rapportent » ne sont pas encore connus, à date d’écriture du RAP 2023. Le sous-indicateur « Pourcentage des instructions fiscales publiées dans le délai de six mois après l’entrée en vigueur du texte appliqué » mesure l’accessibilité et la clarté de la norme fiscale. Pour 2023, le résultat de cet indicateur est de 73,7 %, très légèrement inférieur à la cible de 75 %, mais en forte augmentation par rapport à 2022 (+7 points pour un résultat 2022 de 66,7 %, déjà en progrès de +5,6 points par rapport à 2021).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 Le bon résultat de 2023 a été obtenu notamment par l’absence de loi de finances rectificative en 2023, qui a rendu possible un meilleur respect du calendrier des publications par l’administration. Toutefois, celle-ci a été fortement mobilisée lors du premier semestre par la préparation d’un projet de loi de finances très volumineux (23 articles concernant la DLF en 2023 contre 11 en 2022) et porteur d’enjeux complexes, comme la transposition de la directive européenne « Pilier 2 » sur l’imposition minimale des entreprises multinationales.
 
@@ -893,7 +874,6 @@ Mode de calcul :
 Ce sous-indicateur mesure la part des contrôles (sur pièces et sur place) se concluant de façon consensuelle et rapide par une acceptation formalisée du contribuable des rappels (régularisation en cours de contrôle (article L 62 du LPF), transaction...).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 - Sous-indicateur : « Taux de réponse de la DGFiP aux demandes de rescrit dans le délai de trois mois (rescrit général) »
 
@@ -978,7 +958,6 @@ Mode de calcul :
 Ce sous-indicateur adopte pour périmètre les dossiers réglementaires hors délais négociés ou non contraints. Exprimé en taux, il mesure le pourcentage de ces dossiers traités au cours de l’année dans le délai d’un mois.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -995,7 +974,6 @@ Dans le domaine du conseil de proximité aux élus locaux, l’indice de satisfa
 La DGFiP met en œuvre des moyens importants pour garantir aux usagers le meilleur accès à ses services et aux informations qui les concernent, ainsi que pour répondre à leurs besoins. L’indicateur de qualité de service mesure le taux de satisfaction des usagers au regard des moyens mis en œuvre, quel que soit le canal de communication utilisé (accueil physique, messagerie électronique, ou téléphone). Son résultat pour 2023 est de 80,43 %, très proche du niveau de sa cible de 80,8 %, mais en légère baisse par rapport à 2022 (81,69 %). L’année 2023 a été marquée par une forte augmentation des flux, notamment en raison du déploiement de l’application « Gérer mes biens immobiliers » (GMBI), du versement de l’indemnité carburant aux travailleurs les plus modestes, et aux difficultés rencontrées lors de la campagne de taxe d’habitation sur les résidences secondaires. A titre d’illustration, les agents ont répondu à plus d’un million d’appels téléphoniques supplémentaires par rapport à l’an dernier, et ont reçu à l’accueil des services près de 1,5 millions de personnes supplémentaires. Dans ce contexte tendu, le résultat du sous-indicateur en léger retrait par rapport à la cible et à l’année précédente témoigne de la capacité d’adaptation des services face à un surplus d’activité, d’une part, et de l’efficacité des dispositifs de formation et de sensibilisation à la relation usagers, d’autre part.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 Les usagers sont aussi sollicités pour exprimer leur avis concernant les applications informatiques mises à leur disposition pour gérer leurs différentes demandes. En 2023, l’indice de satisfaction des applications informatiques évaluées par les usagers est de 8,17/10, au-dessus de la cible de 8/10, et quasi stable par rapport au résultat 2022 qui était de 8,23/10. Globalement, l’appréciation des applications informatiques de la DGFiP est bonne, avec cependant de moins bons résultats pour les outils mis à disposition des professionnels que pour ceux destinés aux particuliers. Le taux de réponse dans le délai d’un mois hors délai négocié aux demandes d’évaluations réglementaires adressées aux services du domaine s’établit pour 2023 à 92,79 %, soit au-dessus de sa cible de 92 % et légèrement au-delà du résultat 2022 (92,51 %). Cette hausse intervient dans un contexte de diminution délibérée du nombre de dossiers reçus et traités par les pôles d’évaluation domaniales (-1,3 % de dossiers traités en 2023 par rapport à 2022) afin de recentrer les évaluations sur les dossiers complexes et à enjeux.
 
@@ -1026,7 +1004,6 @@ Cet indicateur vise à évaluer la qualité de la comptabilité sur une période
 Le résultat national de l’indice de pilotage comptable (IPC) s’établit à 81,17/100 en 2023, en progression de 1,02 point par rapport à 2022 (80,15/100) et est conforme à la cible. L’IPC est établi sur la base d’un panier de contrôles comptables automatisés (CCA). Sa progression est notamment due à l’appropriation par les comptables et les directions locales de ces nouveaux outils, renforcée par des évolutions applicatives pour aider à la lecture des comptes et à la comparabilité des exercices. Son évolution à la hausse est à souligner dans un contexte 2022 – 2023 marqué par la poursuite de chantiers comptables structurants (notamment le déploiement puis la généralisation du référentiel M57 et l’expérimentation du compte financier unique).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 #### INDICATEUR
 
@@ -1066,7 +1043,6 @@ Le délai de paiement des dépenses de l’État toutes dépenses confondues pou
 Pour ce qui concerne le secteur local, le délai de paiement par les comptables est de 5,75 jours en 2023, stable par rapport à 2022, pour une cible fixée à 7 jours et des délais réglementaires de 10 jours pour les collectivités territoriales et 15 jours pour les établissements publics de santé. Le maintien de ces excellents résultats s’explique par des efforts d’amélioration significatifs et continus des applications métier (notamment la mise en place de l’option « paiement en masse » sur plusieurs collectivités dans l’application Hélios) et la poursuite des actions engagées en faveur de la modernisation de la gestion publique locale (dématérialisation des pièces comptables de la dépense, déploiement de nouveaux services facturiers et promotion du contrôle allégé en partenariat).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1117,7 +1093,6 @@ Cet indicateur a été supprimé à compter du PAP 2024.
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 Commentaires techniques
 
@@ -1172,7 +1147,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 - le recouvrement des amendes (+5,65 %), en raison de l’augmentation des amendes forfaitaires majorées (AFM) contraventionnelles résultant essentiellement des contrôles routiers ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 - le nombre de dépenses publiques centrales et déconcentrées (+3,81 %) impactées par la hausse des remboursements des frais de déplacement ;
 
@@ -1183,7 +1157,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 - le nombre d’entreprises imposées (+6 %), notamment en raison de la forte augmentation des micro-entrepreneurs (+9 %).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1250,7 +1223,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1282,7 +1254,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t136 pages=37 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1339,7 +1310,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t299 pages=38 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1374,7 +1344,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1424,7 +1393,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1465,7 +1433,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1494,7 +1461,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 La dépense fiscale n° 110211 « Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés » constitue l’unique dépense fiscale rattachée au programme 156 « Gestion fiscale et financière de l’État et du secteur public local ». Le coût constaté de cette dépense fiscale est de 122 M€ pour 2022 et estimé à 126 M€ pour 2023, soit une hausse anticipée de la dépense fiscale de 4 M€, représentant une augmentation de 3 %. Cette augmentation prévisionnelle provient de données partielles recueillies au titre des revenus 2023 pour lesquelles il est possible de constater une augmentation des montants pour frais de comptabilité et d’adhésion à un organisme agréé par rapport aux données recueillies pour l’année 2022 à la même période.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1545,7 +1511,6 @@ La dépense fiscale n° 110211 « Réduction d’impôt pour frais de comptabili
 Aucun amendement n’a modifié les crédits du programme prévus en PLF.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1576,7 +1541,6 @@ Les reports de crédits T2 de la gestion 2022 sur la gestion 2023 concernent uni
 - Le décret n° 2023-1060 du 20 novembre 2023 portant virement de crédits de titre 2 a viré 1 090 975 € en AE et CP, en provenance du programme 156 à destination du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques », destinés à l’AIFE (facturation électronique).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 - Le décret n° 2023-1159 du 9 décembre 2023 portant virement de crédits de titre 2 a viré 16 357 846 € en AE et CP, en provenance du programme 156 à destination du programme 302 « Facilitation et sécurisation des échanges » de la mission « Gestion des finances publiques ».
 
@@ -1614,7 +1578,6 @@ Un surgel de 1,02 % en mai 2023 pour un montant de 14,97 M€ en AE et 12,28 M�
 La réserve de précaution a été partiellement dégelée en fin de gestion pour un montant de 47,09 M€ en AE et 28,99 M€ en CP. La loi de finances 2023-1114 de fin de gestion du 30/11/2023 a annulé le solde de la réserve pour un montant de 42,75 M€ en AE et 44,72 M€ en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 En 2023, le programme a bénéficié de deux mouvements de fongibilité asymétrique pour un montant total de 54,87 M€ en AE et CP.
 
@@ -1652,7 +1615,6 @@ Au terme de la gestion, la consommation moyenne annuelle du plafond d’emplois 
 Cette consommation d’emplois a fait l’objet de retraitements afin de tenir compte des règles particulières de décompte des emplois par Chorus. Ces retraitements ont essentiellement concerné les agents en congé de formation professionnelle, les agents « Berkanis » de droit privé ainsi que les personnels, primo-entrant notamment, payés par acomptes. La structure des emplois du programme 156 se caractérise en gestion par une prédominance des agents de catégorie B (40,3 %).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 La ventilation des autres catégories est la suivante :
 
@@ -1705,7 +1667,6 @@ Le volume de départs constatés en 2023 est plus important que celui indiqué d
 - la réalisation 2023 des départs en retraite est inférieure de -110 ETP à la prévision. Cette baisse s’explique notamment par les premiers effets de la réforme des retraites introduite par la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 entrée en vigueur en cours d’exécution. Par rapport à l’année 2022 (4 237 ETP), les départs en retraite ont diminué de 5,8 %.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 - une exécution en 2023 des autres sorties définitives légèrement supérieure (+52 ETP) à la prévision, qui résulte de la progression des fins de contrat à mettre en lien avec les volumes croissants de recrutements de contractuels.
 
@@ -1729,7 +1690,6 @@ L’arrivée de ces 1 418 ETP d’agents contractuels toutes catégories confond
 Les autres entrées, au nombre de 1 484 ETP pour 1 510 prévus, sont constituées des détachements entrants en provenance d’une autre administration, collectivité ou établissement public ou de l’accueil d’agents du ministère dans le cadre d’une mobilité impliquant un changement de programme, des retours de détachements, des réintégrations de CLD, des retours de congé de formation professionnelle, de congé parental et de disponibilité.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1781,7 +1741,6 @@ La ligne « Autres » correspond aux directions et services dits « hors réseau
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 Le programme comprend 91 797 ETPT :
 
@@ -1819,7 +1778,6 @@ Les trois principales filières d’emplois des apprentis sont la gestion fiscal
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Unités de mesure
 
@@ -1873,7 +1831,6 @@ Périmètre retenu pour les effectifs gérés Le périmètre retenu intègre :
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 La dépense relative à l’allocation d’aide au retour à l’emploi (ARE), s’élève à 9,6 M€ pour 1084 bénéficiaires.
 
@@ -1917,7 +1874,6 @@ L’exécution des crédits du titre 2 hors CAS Pensions s’est élevée à 4 6
 - Le socle d’exécution définitif retraité de 2022 s’élève à 4 510,9 M€, soit un écart de −31,5 M€ par rapport à celui élaboré en LFI. Cette économie est liée à une exécution 2022 inférieure de −29,8 M€ à celle prévue en LFI et à des retraitements relatifs aux événements exceptionnels 2022 inférieurs de −1,8 M€ par rapport à la LFI.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 Le schéma d’emplois qui prévoyait une économie de −23,1 M€ en LFI s’élève en définitive à −78,5 M€ une partie de l’écart provenant de l’EAP 2022 sur 2023 (−6,2 M€) et une autre de l’exécution 2023. Cette dernière est inférieure de −49,2 M€ à celle affichée en LFI en raison notamment de la sur-exécution du schéma d’emplois, de départs à la retraite en début d’année plus importants que prévu et de l’évolution des dates d’entrées plus tardives qu’initialement prévu pour les recrutements de contractuels.
 
@@ -1940,7 +1896,6 @@ Le schéma d’emplois qui prévoyait une économie de −23,1 M€ en LFI s’�
 - Le poste « Autres variations des dépenses de personnel » s’élève à −5,5 M€, en baisse de −21,2 M€ par rapport à la LFI.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 Au sein de ce poste, la rubrique « Prestations sociales » présente une hausse de +1,1 M€ par rapport à la LFI. L’augmentation plus forte que prévu des remboursements d’abonnements de transports en commun (+2,4 M€) (en lien avec la hausse du coût des abonnements de transport et au rehaussement à compter du 1er septembre 2023 du taux de remboursement de 50 à 75 %), l’EAP de la liquidation à compter du 1er novembre 2023 du forfait social (application non prévue d’une cotisation patronale de 8 % assise sur la dépense de financement de la protection sociale complémentaire des agents publics) pour +1,0 M€ et la hausse sur le forfait mobilité durable (+0,3 M€) sont partiellement compensées par une diminution de la dépense de capitaux décès (-1,1 M€), et par une augmentation moindre que prévue en LFI de l’allocation de retour à l’emploi (−1,4 M€) et par des économies sur diverses prestations sociales pour −0,1 M€. La rubrique « Autres » du poste « Autres variations des dépenses de personnel » affiche une économie de −22,3 M€ par rapport à la LFI. Cette variation est liée notamment à des fins de garanties indemnitaires (−6,5 M€), aux vacances d’emplois sur des missions transférées à la DGFiP dans le cadre de la LFI (−3,2 M€), à une baisse de l’indemnisation du télétravail (−1,3 M€), de la dépense de CLD (−1,0 M€) et une augmentation plus faible qu’attendue de la prime de précarité versée à certains contractuels (−0,8 M€), ainsi qu’à la redistribution de l’enveloppe de 8,5 M€ prévue en LFI pour financer l’accompagnement des transformations, sur différents postes de catégoriel ou d’éléments exceptionnels et à des économies de constatation (-1 M€) sur divers postes tels que l’indemnité dégressive.
 
@@ -1962,7 +1917,6 @@ Ces coûts s’entendent charges patronales incluses (catégorie 22 hors CAS Pen
 Les écarts de coûts entre les données du PAP et du RAP, peu significatifs, proviennent pour l’essentiel d’une variation de la consistance de différents flux. Ainsi sur la catégorie A, une répartition différente de la typologie des entrées (notamment par concours, retours de positions, recrutements de contractuels) entre la prévision et l’exécution engendre une baisse du coût des entrées.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2006,7 +1960,6 @@ Cette enveloppe a permis de couvrir l’effet extension année pleine des promot
 - la mise en place de ce même CIA pour les agents de catégorie B et C de statut central.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
@@ -2023,7 +1976,6 @@ Le ratio moyen d’efficience bureautique (REB) pour la DGFiP rapporte la somme 
 Pour la DGFiP, le nombre de postes de travail en 2023 s’élève à 117 061 (contre 122 274 en 2022), d’anciens matériels n’ayant pas été remplacés, à l’instar de l’année précédente (133 259 postes de travail en 2021). La réalisation 2023 s’établit à 704 € de coût bureautique par poste, soit un recul de l’ordre de 5 % par rapport à la réalisation 2022, après un recul de près de 14 % entre 2021 et 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2076,7 +2028,6 @@ L’année 2023 est marquée par le report du déploiement de la facturation él
 - Au 1er septembre 2027 pour les petites et moyennes entreprises ainsi que pour les micro-entreprises.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 Toutes les entreprises seront tenues de recevoir les factures dès le 1er septembre 2026, quelle que soit leur taille. Pour accompagner le changement induit par cette réforme, un nouveau groupe de travail est créé avec les fédérations professionnelles afin de les associer à la définition du dispositif d’assistance téléphonique des usagers. Parallèlement, les travaux de sensibilisation des entreprises se poursuivent grâce à une communauté des relais et au réseau des référents « Facturation électronique » de la DGFiP, de même que des travaux techniques avec les éditeurs de logiciels. Par ailleurs, le service d’immatriculation des plateformes de dématérialisation partenaires, créé le 2 mai 2023, a commencé l’instruction des dossiers des opérateurs candidats. Une première liste des entreprises candidates à l’immatriculation a été publiée sur le site impots.gouv.fr en janvier 2023. Cette publication, qui ne préjuge pas de l’immatriculation des opérateurs, répond aux préoccupations de l’écosystème, soucieux de disposer de la visibilité sur ses futurs partenaires.
 
@@ -2108,7 +2059,6 @@ Le Fichier des Comptes Bancaires et assimilés (FICOBA) permet de fournir aux pe
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -2142,7 +2092,6 @@ Afin de garantir une meilleure fiabilité des bases de la fiscalité directe loc
 Concrètement, les algorithmes permettent d’extraire des images aériennes publiques de l’IGN (consultables sur le site internet www.geoportail.gouv.fr), les contours des immeubles bâtis ainsi que des piscines. Un traitement informatique vérifie ensuite, à partir notamment des déclarations des propriétaires effectuées auprès des services de l’urbanisme et de l’administration fiscale, si les éléments ainsi détectés sur les images sont correctement imposés aux impôts directs locaux (taxe foncière notamment). Un agent de l’administration fiscale vérifie systématiquement chaque anomalie détectée avant toute opération de relance du propriétaire du bien et in fine de taxation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 S’agissant de la détection des piscines non fiscalisées, après l’expérimentation sur 9 départements à l’automne 2021, la généralisation France entière (hors DROM) s’est déroulée à l’automne 2022. Par suite, plus de 120 000 propriétaires ont été contactés en juin 2023 afin de régulariser leur situation déclarative.
 
@@ -2189,7 +2138,6 @@ En effet, les objectifs du projet GMBI consistent à :
 -moderniser les processus de gestion et de taxation actuels, tout en fiabilisant davantage les bases de la fiscalité directe locale.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 Ce projet apporte depuis 2021 une vision d’ensemble des propriétés bâties sur lesquelles le propriétaire détient un droit de propriété ainsi que les caractéristiques de chacun de ses locaux (adresse et descriptif du local, nature du local, lots de copropriété…).
 
@@ -2234,7 +2182,6 @@ Le coût complet du projet GMBI (volet foncier et occupation) est réévalué à
 Par ailleurs, le chiffrage de certains composants métiers, qui n’avaient pas encore fait l’objet d’une estimation faute d’étude finalisée (réforme de la taxe d’habitation pour 2023 et 2024 en particulier), ainsi que certains composants transverses en attente d’un arbitrage (communication et formations notamment), sont intégrés au coût complet du projet. Le projet est sorti du panorama des projets suivis par la DINUM en novembre 2023. Il entre désormais dans une phase de maintenance visant à tenir compte des retours des agents et des usagers.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ##### NRP - NOUVEAU RÉSEAU DGFIP
 
@@ -2277,7 +2224,6 @@ L’évolution nécessaire a conduit à d’importants travaux de fiabilisation 
 Le coût complet s’établit à 39,85 M€.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 ##### PAYSAGE
 
@@ -2328,7 +2274,6 @@ Les 3 premiers lots de PAYSAGE sont en production. Ils permettent notamment les 
 Par conséquent, le coût et la durée du projet sont réévalués pour prendre en compte l’allongement du projet, dû aux impératifs réglementaires.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 ##### PILOTAGE ET ANALYSE DU CONTROLE - PILAT
 
@@ -2373,7 +2318,6 @@ Ce projet permettra de moderniser et de simplifier les travaux de tous les acteu
 L’ex-DINSIC (DINUM) avait rendu un avis conforme pour le projet en 2019 (cf. procédure article 3 du décret n° 2014-879 du 1er août 2014) et avait souligné la nécessité d’approfondir certains aspects du projet, dont son calendrier et l’estimation des coûts d’accompagnement du changement. Le projet a déjà livré des applications (Portail CF, Galaxie, Vue 360), mais pas encore de mise en service sur le cœur du projet (« PILOT CF »). Le premier module de PILOT CF ainsi que deux nouvelles applications (ALERTES CF et ALTO 3) font actuellement l’objet de tests et devraient être mises à disposition des utilisateurs au 1er semestre 2024, les autres livraisons sont actuellement planifiées jusqu’à fin 2027.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 La DGFiP a bénéficié d’un accompagnement de la DINUM au titre de l’article 4 du décret 2019-1088. Il a permis d’identifier les propositions d’actions pour sécuriser le plan projet, en complément des actions déjà engagées par la DGFiP. Les travaux futurs ont été priorisés en fonction de la valeur apportée aux agents, en articulation avec la présentation d’un nouvel article 3 au 1er trimestre 2024 sur le périmètre restant à couvrir. La reprise du cœur des activités de contrôle fiscal, de la programmation au contrôle et à leur mise en recouvrement, est planifiée en lots successifs sur l’année 2025.
 
@@ -2414,7 +2358,6 @@ Le projet ROCSP s’inscrit dans la réforme du recouvrement fiscal et social. I
 Pour le volet du recouvrement des particuliers, de premiers modules sur la gestion des créances des particuliers ont été expérimentés depuis 2021. L’analyse de ces expérimentations rend nécessaires des travaux d’adaptation et d’amélioration des outils. Compte-tenu de la complexité du projet, la DGFiP a sollicité un appui de la DINUM au titre de l’article 4 du décret 2019-1088. Les conclusions ont été rendues fin 2023. Elles permettront de décrire le plan d’action à conduire pour achever le projet dans les meilleures conditions.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 Par ailleurs, pour le volet du recouvrement des amendes, dont la partie applicative est d’ores-et-déjà scindée de l’outil existant, la DGFiP soumettra le plan projet à la DINUM au titre de l’article 3 du décret 2019-1088 au début de l’année 2024. Un avis favorable permettra d’engager les travaux.
 
@@ -2425,7 +2368,6 @@ Les données de l’exécution 2023 ne comprennent plus que les dépenses du vol
 En raison de cette reconfiguration du projet, la durée est comprise entre 50 et 60 mois maximum et le coût est inférieur au coût du lancement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t171 pages=66 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2459,7 +2401,6 @@ En raison de cette reconfiguration du projet, la durée est comprise entre 50 et
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 Au 31 décembre 2023, les restes à payer du programme 156 (corrigés des avances à récupérer) s’établissent à 943,54 M€, en nette hausse par rapport à ceux enregistrés en fin de gestion 2022 (753,49 M€ en RAP 2022).
 
@@ -2470,7 +2411,6 @@ Cette évolution s’explique :
 - par la part importante des engagements informatiques enregistrés en 2023. Ainsi, les dépenses informatiques enregistrées sur l’UO de centrale dédiée représentent 97,65 % des dépenses de l’administration centrale et 80,22 % de l’ensemble des charges à payer automatiques toutes UO confondues au 31/12/2023.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2516,7 +2456,6 @@ Ainsi, par rapport au RAP 2022, les effectifs de l’action 01 augmentent de 70 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t157 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2562,7 +2501,6 @@ Ces dépenses permettent la mise en conformité du restaurant administratif de S
 L’augmentation entre 2022 et 2023 du nombre des établissements recensés par la DGE est en phase avec celle du nombre des entreprises relevant de son périmètre de gestion (+4,5 % entre 2022 et 2023).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t140 pages=70 -->
 - **Titre** : Évolution du coût direct (en €) de gestion d’un dossier d’une grande entreprise :
@@ -2602,7 +2540,6 @@ Les effectifs consacrés à l’action n° 02 « Fiscalité des PME » correspon
 - à une part des effectifs des services des impôts des entreprises (SIE), des services des impôts des particuliers et services des impôts des entreprises (SIP-SIE), des pôles de contrôle et d’expertise (PCE), des pôles de recouvrement spécialisé (PRS), des pôles TVA e-commerce, du service national des quitus (SNQUIT), des DiRCOFi, de la DNEF, de la DNVSF, des brigades départementales de vérification (BDV), du service départemental de l’enregistrement (SDE), des brigades de contrôle et de recherche (BCR) et la direction des impôts des non-résidents (DINR) ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 - aux personnels contribuant à la mise en œuvre de cette action au sein des services centraux, des ESI, des centres des impôts fonciers (CDIF), des centres de contact (CDC), des équipes départementales de renfort (EDR), des directions régionales et départementales des finances publiques (DR/DFiP), des pôles de contrôle revenus/patrimoine (PCRP) et de la direction des créances spéciales du Trésor (DCST).
 
@@ -2656,7 +2593,6 @@ Ces dépenses sont inférieures de 61,93 M€ en AE et 14,94 M€ en CP à la pr
 - fonctionnement courant : 2,63 M€ en AE et 2,54 M€ en CP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 2- les remises diverses versées aux buralistes pour la vente de timbres fiscaux de 23,75 M€ en AE et en CP, sont en augmentation de 2,7 M€ en AE et en CP par rapport à la prévision initiale (20 M€ en AE et en CP).
 
@@ -2685,7 +2621,6 @@ Il s’est agi de poursuivre la modernisation de l’application MEDOC - qui ass
 - le contrôle fiscal et contentieux (3,9 M€ en AE et 1,6 M€ en CP), pour le projet PILOT_CF (module de suivi et de pilotage de l’activité du contrôle fiscal dans son ensemble). L’écart avec la prévision s’explique essentiellement par les retards pris sur certains grands projets, comme la réécriture de Médoc (traitement de la dette technique) ou Pilat.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -2737,7 +2672,6 @@ Le coût direct de gestion d’un dossier d’une PME établit le rapport entre 
 Le coût direct de gestion d’un dossier PME prend en compte l’ensemble des effectifs de l’action 02 rattachés en JPE aux fonctions d’assiette, de contentieux et de recouvrement, soit ceux des structures infra-départementales, des directions nationales spécialisées (DNS) et une quote-part des effectifs des ESI et des services centraux œuvrant directement à la fiscalité des PME.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t167 pages=74 -->
 - **Titre** : ACTION 03 – Fiscalité des particuliers et fiscalité directe locale
@@ -2789,7 +2723,6 @@ Par rapport au RAP 2022, les effectifs de l’action 03 diminuent de 1 243 ETPT 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t152 pages=75 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2835,7 +2768,6 @@ Ces dépenses, inférieures de 4,45 M€ en AE et de 8,42 M€ en CP par rapport
 4- les frais de justice (0,48 M€ en AE et 0,47 M€ en CP).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INVESTISSEMENT : 21,20 M€ EN AE ET 18,39 M€ EN CP
 
@@ -2886,7 +2818,6 @@ Le nombre d’appels augmente particulièrement en lien avec la campagne GMBI.
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 Le coût de gestion d’un foyer fiscal représente le rapport entre les dépenses directes associées à l’ensemble des effectifs de la DGFiP exerçant des activités d’assiette, de contentieux et de recouvrement sur les impôts des usagers particuliers – y compris ceux des services informatiques –, et le nombre de foyers fiscaux. Les dépenses directes correspondent aux dépenses de personnel (hors contribution au CAS pensions), de fonctionnement et d’équipement. Le coût direct de gestion d’un foyer fiscal baisse de 8 % entre 2022 et 2023, en raison de la baisse de -6 % des dépenses T2/HT2 engagées par la DGFiP conjuguée à une augmentation de +1,1 % du nombre de foyers fiscaux.
 
@@ -2932,7 +2863,6 @@ S’y ajoutent également les personnels des services de contrôle budgétaire e
 En 2023, les effectifs de l’action 05 augmentent de 1 254 ETPT, soit de +11,1 %, par rapport au RAP précédent (11 253 ETPT au RAP 2022).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 Cette tendance s’explique par le renforcement de certains métiers :
 
@@ -2981,7 +2911,6 @@ Cette tendance s’explique par le renforcement de certains métiers :
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 23,19 M€ EN AE ET 21,89 M€ EN CP
 
@@ -3020,7 +2949,6 @@ Elles correspondent aux dépenses réalisées au titre du projet PAYSAGE ainsi q
 Cette exécution, supérieure à la prévision en AE (5,5 M€ contre 3,1 M€), s’explique par le changement de périmètre du projet Rocamendes (NARA), initialement prévu sur l’action n° 02.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -3080,7 +3008,6 @@ Ce coût direct du visa et du paiement d’une dépense de l’État après ordo
 Ce coût est en augmentation par rapport à 2022 suite à une hausse des dépenses de +10,9 % accompagnée d’une évolution de +3,8 % du nombre de factures payées.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t167 pages=81 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Gestion des pensions
@@ -3123,7 +3050,6 @@ Ils correspondent aux effectifs du service des retraites de l’État (SRE), de 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t152 pages=82 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3166,7 +3092,6 @@ Les projets informatiques les plus stratégiques sont :
 - l’adaptation du système d’information aux nouveaux services en ligne proposés par le portail commun inter-régime tout particulièrement utiles pour les assurés poly-pensionnés. Les autres dépenses de fonctionnement du SRE constituent des charges courantes liées à son activité au service de l’usager.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 ##### 2- l’affranchissement (hors SRE) (0,38 M€ en AE et CP).
 
@@ -3213,7 +3138,6 @@ Non budgétées en LFI 2023, ces dépenses correspondent à la facturation émis
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 Les effectifs affectés à l’action n° 07 « Gestion financière du secteur public local hors fiscalité » correspondent à :
 
@@ -3257,7 +3181,6 @@ Proches de la prévision initiale (37,47 M€ en AE et 33,82 M€ en CP), elles 
 2- la part des dépenses informatiques de centrale (9,83 M€ en AE et 9,33 M€ en CP), est proche de la prévision initiale (9,6 M€ en AE et 7,7 M€ en CP).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 Ces dépenses de fonctionnement permettent de financer les applications destinées aux collectivités locales, en particulier HELIOS (application informatique de gestion comptable et financière des collectivités locales et d’établissements publics locaux), PayFIP (application d’encaissement des titres payables par Internet), DVP (dématérialisation des virements/prélèvements) et CDG-D SPL (dématérialisation du compte de gestion des comptables du secteur local). 3- l’affranchissement pour le compte des collectivités locales et celui des directions locales (27,05 M€ en AE et 27,07 M€ en CP). Cette dépense excède d’environ 3 M€ AE/CP la prévision initiale (24 M€ AE/CP), en raison notamment de l’augmentation tarifaire des envois postaux.
 
@@ -3294,7 +3217,6 @@ Une augmentation significative du nombre de payes EPS/ESMS (+25 %) est à noter.
 Le coût moyen du contrôle et du paiement d’une dépense du secteur public local représente le rapport entre les dépenses directes (personnel, fonctionnement et équipement) des services de la DGFiP en charge de la gestion de la dépense du secteur public local, calculées hors contribution au CAS pensions, et le nombre de paiements effectués. Ce coût est en baisse entre 2022 et 2023, sous l’effet d’une hausse des dépenses de la DGFiP (+0.3 %) moins importante que le nombre de paiements effectués (+3,5 %).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t167 pages=86 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Gestion des fonds déposés
@@ -3349,7 +3271,6 @@ L’action n° 08 « Gestion des fonds déposés » est articulée autour de deu
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 2,20 M€ en AE et 2,05 M€ en CP
 
@@ -3396,7 +3317,6 @@ A l’instar des exercices précédents, l’augmentation du nombre de compte DF
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 Les effectifs affectés à l’action « Soutien » comprennent : les personnels positionnés sur des fonctions transversales et de support (RH, formation, gestion du budget, contrôle de gestion, …) en DR/DFiP, directions nationales et spécialisées et au sein de l’administration centrale. Il s’agit de l’ensemble des activités de la DGFiP permettant aux autres acteurs du programme de réaliser leurs missions. Cette action inclut également les effectifs ne pouvant être rattachés directement à des fonctions « métiers » (stagiaires des écoles, agents à disposition d’autres programmes, apprentis, etc…). Le périmètre de l’action est donc plus large que la notion de fonction support.
 
@@ -3429,7 +3349,6 @@ Les effectifs de l’action 09 baissent de 1 350 ETPT entre 2022 et 2023, soit d
 Ces dépenses sont en baisse en AE de 92,96 M€ par rapport à la prévision initiale. Cet écart porte principalement sur les dépenses immobilières et plus particulièrement sur les dépenses de l’occupant. Les autres postes de dépenses affichent une consommation excédentaire.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 Ces dépenses regroupent :
 
@@ -3464,7 +3383,6 @@ Enfin, plusieurs facteurs contribuent à limiter la hausse des dépenses comme l
 - des frais de déplacement nécessaires aux missions (hors frais de déplacement liés à la formation) (37,67 M€ en AE et 37,63 en CP) ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 - des travaux d’impression y compris les frais de maintenance, imprimés et brochures (36,95 M€ en AE et 25,33 M€ en CP), en hausse par rapport à la prévision sous l’effet de l’augmentation des besoins en matières premières.
 
@@ -3509,7 +3427,6 @@ L’année 2023 est marquée par :
 4) les dépenses de fonctionnement courant (95,02 M€ en AE et 88,33 M€ en CP), en hausse de 17,18 M€ en AE et 12,48 M€ en CP par rapport à la prévision initiale, couvrent les frais suivants : 1. La formation (27,31 M€ en AE et 23,42 M€ en CP), soit une consommation supérieure à la prévision initiale arrêtée à 19,35 M€ en AE et en CP, traduisant un retour à la normale des formations en présentiel au cours de la gestion 2023.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 \2. Les achats, locations et l’entretien de matériels (17,93 M€ en AE et 16,54 M€ en CP), soit une exécution supérieure de près de 3,43 M€ en AE et 2,04 en CP par rapport à leur prévision initiale.
 
@@ -3540,7 +3457,6 @@ Les dépenses de titre 5 ont principalement concerné :
 Les dépenses d’investissement immobilier viennent en complément des financements du compte d’affectation spéciale immobilier. Elles ont d’abord participé à la forte évolution des structures et implantations de la DGFIP dans le cadre de la mise en place du NRP des finances publiques et de la relocalisation de certains services. La réalisation de ces investissements nécessite des opérations immobilières dans les sites concernés.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 L’analyse des projets immobiliers prend en compte la transition écologique et tout particulièrement la possibilité d’améliorer la performance énergétique des bâtiments et ainsi de réaliser des économies d’énergie dans la perspective d’atteindre les objectifs fixés par la loi ELAN.
 
@@ -3576,7 +3492,6 @@ Ces dépenses correspondent pour partie au remboursement de dépenses supportée
 Les effectifs de l’action 10 comprennent uniquement les emplois de la Direction de la Législation Fiscale. Ils sont en augmentation de 2 ETPT par rapport au RAP 2022 (198 ETPT).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t157 pages=93 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3609,7 +3524,6 @@ Elle a par ailleurs participé aux travaux du Forum mondial sur la transparence 
 Au niveau de l’UE, la DGFIP a participé activement aux groupes de travail ainsi qu’aux groupes de haut niveau en matière fiscale. Elle a également pris part aux travaux du Conseil de l’UE portant sur la liste fiscale européenne des États et territoires non-coopératifs. En 2023, la DGFiP a maintenu un haut niveau d’investissement dans les négociations internationales en vue d’obtenir des avancées concrètes sur l’ensemble des thèmes évoqués.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3633,7 +3547,6 @@ Dans le cadre de la convention financière du 2 juillet 2018 régissant les rela
 # PROGRAMME 218 : Conduite et pilotage des politiques économiques et financières
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3672,7 +3585,6 @@ En 2023, les principaux travaux ont concerné :
 - la poursuite des chantiers de la transformation de la commande publique destinés à faciliter l’accès des marchés publics aux entreprises ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 - le renforcement de la sécurité des systèmes d’information dans le contexte d’accroissement des risques de cyberattaque.
 
@@ -3717,7 +3629,6 @@ La mise en œuvre des actions engagées dans le cadre de la loi n° 2019-828 du 
 - la poursuite du déploiement des actions visant à renforcer l’encadrement supérieur du ministère : dispositif d’évaluation régulière et d’accompagnement de ses cadres supérieurs, engagé au titre de la réforme de l’encadrement supérieur de la fonction publique, qui s’est traduit par le renforcement des moyens alloués à la délégation à l’encadrement supérieur et au service des ressources humaines ; plan managérial ministériel, qui vise à mieux accompagner les cadres supérieurs tout au long de leurs parcours professionnels et encourager la mobilité pour développer la transversalité et la mixité des cultures professionnelles.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 Enfin, en 2023, le renforcement des moyens alloués à l’IGPDE concernant la prise en charge de la formation des apprentis en administration centrale a permis de financer plus d’une centaine de nouvelles conventions de formation, dont près de la moitié portent sur une période allant au-delà d’un an.
 
@@ -3760,7 +3671,6 @@ c) L’amélioration de l’efficience des fonctions support, en poursuivant le 
 ##### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3799,7 +3709,6 @@ Le taux de satisfaction agrégé rapporte à l’ensemble des participants le no
 Les résultats de 2023 sont l’ensemble des résultats analysés avant le 29 février. Ils sont donc pour l’instant partiels et concernent uniquement le Parlement. Les réponses des ministères et de la Cour des comptes seront connues d’ici avril 2024. La réalisation 2023 sera actualisée lors des travaux du PAP 2025. A ce stade, la réalisation 2023 est en retrait par rapport à 2022 et très en-deçà de la cible, bien que le taux de satisfaction se maintienne à un niveau élevé.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3856,7 +3765,6 @@ En 2023, 27 000 utilisateurs des produits et services de l’AIFE ont répondu �
 L’indice global de satisfaction s’établit à 6,41 en repli par rapport à 6,52 réalisé en 2022. Cette diminution globale de l’indice provient de l’application Chorus DT, solution interministérielle de gestion dématérialisée des ordres de missions, des indemnités de changement de résidence et des états de frais, d’achat de prestations (transport, hôtellerie…), de facturation et de paiement de ces prestations (passage de 5,6 à 5,0), dont les résultats s’étaient déjà dégradés en 2022. Une première analyse des plus de 3 000 verbatim issus de l’enquête sur cet outil met en évidence plusieurs raisons à la diminution de la satisfaction des utilisateurs : ergonomie de l’outil ; organisation interne au sein des ministères (support de niveau 1, accompagnement au déploiement, formation des agents) ; procédures administratives encadrant les déplacements temporaires.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 Pour les autres solutions applicatives, les indices de satisfactions progressent ou se stabilisent :
 
@@ -3903,7 +3811,6 @@ Source des données : association éducation plein air finances (EPAF).
 Mode de calcul : rapport entre le nombre de familles bénéficiaires inscrites dans le logiciel Prométhée (gestion automatisée des inscriptions en colonies de vacances) ayant un quotient familial fiscal mensuel inférieur ou égal à 1 000 euros, en euros 2006, et le nombre total de familles bénéficiaires.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3942,7 +3849,6 @@ Les règles appliquées pour la mesure des économies achats se déclinent de la
 L’économie achat ainsi calculée en base 12 mois est comptabilisée une seule fois, à la notification du marché, puis répartie prorata temporis sur deux années civiles à compter de cette date ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 - sur les achats de projets bien identifiés, non récurrents (opération de travaux, projet informatique, mission de conseil forfaitaire), elles sont calculées sur la globalité de l’économie réalisée sur la durée totale du marché en une seule fois l’année de sa notification, en respectant la règle du prorata temporis sur deux années civiles en fonction de la date de notification. Ainsi, pour l’année N, sont pris en compte pour le calcul du résultat le prorata temporis sur N des projets achats N-1 et le prorata temporis N des projets achats N ;
 
@@ -3997,7 +3903,6 @@ Source des données (pour les trois sous-indicateurs) : secrétariat général d
 Périmètre (pour les trois sous-indicateurs) : administration centrale du MEFSIN (immeubles de bureaux domaniaux et locatifs).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 Sous-indicateur « Ratio SUN / Poste de travail » :
 
@@ -4022,7 +3927,6 @@ Le ratio entretien courant / SUB a légèrement augmenté en 2023 par rapport à
 Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieur à 2022, demeure à un niveau important en raison, principalement, d’un vieillissement du parc domanial. Dans ce contexte, des travaux de mise en conformité (sécurité incendie, ascenseurs, rénovation de réseaux électriques…) et d’amélioration de la performance énergétique des bâtiments ont été engagés, expliquant en particulier l’écart à la cible.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 ## Présentation des crédits
 
@@ -4073,7 +3977,6 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4116,7 +4019,6 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 <!-- tableau id=p107-t223 pages=107 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4160,7 +4062,6 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4201,7 +4102,6 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t136 pages=109 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -4253,7 +4153,6 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t136 pages=110 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4273,7 +4172,6 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 ## Justification au premier euro
 
@@ -4316,7 +4214,6 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 Aucun amendement n’est intervenu. Les crédits LFI sont donc identiques aux crédits PLF.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4355,7 +4252,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi�
 - du fonctionnement du produit RESANA, plateforme interministérielle de travail collaboratif ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 - de l’application Audioconference permettant l’organisation de conférences à distance ;
 
@@ -4398,7 +4294,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi�
 - d’un emploi dédié aux missions liées à l’empreinte environnementale du numérique à l’autorité de régulation des communications électroniques et des postes ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 - de quinze emplois dédiés à la constitution d’une brigade de l’influence commerciale à la direction générale de la concurrence, de la consommation et de la répression des fraudes ;
 
@@ -4441,7 +4336,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi�
 - Sortant de 1 540 000 € en AE et en CP à destination du programme 156 « Gestion fiscale et financière de l’État et du secteur public local » de la mission « Gestion des finances publiques » et destiné au financement du fonds pour le télétravail (FDAT) de la direction générale des finances publiques (DGFiP) ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 - Sortant de 233 183 € en AE et CP à destination du programme 156 « Gestion fiscale et financière de l’État et du secteur public local » de la mission « Gestion des finances publiques », destiné au financement de la participation au coût du support d’un logiciel de visualisation des données ;
 
@@ -4474,7 +4368,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi�
 - Rattachement de 155 058 € en AE et en CP sur l’ADP 2-2-00252 « Recettes provenant de la rémunération pour services rendus au titre de certaines prestations du SG » ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 - Rattachement de 1 371 185 € en AE et en CP sur l’ADP 2-2-00373 « Rémunération de prestations fournies par l’IGPDE » ;
 
@@ -4515,7 +4408,6 @@ En hors titre 2, le taux de réserve total appliqué au programme a été en 202
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t127 pages=117 -->
 - **Unité** : (en ETPT)
@@ -4557,7 +4449,6 @@ Le schéma d’emplois réalisé en 2023 s’élève à +54,7 ETP à comparer à
 - de la méthode de traitement de l’exécution du schéma d’emplois qui s’appuie sur des données financières conduisant à compter sur l’année n+1 les recrutements réalisés en toute fin d’année N.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t167 pages=118 -->
 - **Titre** : Pour l’année 2023, l’évolution des effectifs est retracée dans les tableaux ci-après : SORTIES RÉALISÉES EN 2023
@@ -4614,7 +4505,6 @@ La ligne « Autres » porte principalement sur les effectifs :
 - le SCL (Service commun des laboratoires) 366,6 ETPT ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 - TRACFIN (service de Traitement du renseignement et action contre les circuits financiers clandestins) 181,8 ETPT ;
 
@@ -4684,7 +4574,6 @@ Le nombre d’apprentis représente les apprentis présents pendant l’année s
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t164 pages=120 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4746,7 +4635,6 @@ Le montant des prestations sociales relatives aux allocations pour retour à l�
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 L’exécution des crédits de titre 2 hors CAS « Pensions » du programme 218 s’est élevée en 2023 à 360,0 M€, soit une exécution inférieure de 9,1 M€ à la LFI, retraitée des transferts en gestion et des fonds de concours.
 
@@ -4775,7 +4663,6 @@ L’écart à la LFI s’explique par :
 - le poste « Autres variations » des « autres variations des dépenses de personnel » en baisse de -3,38 M€ par rapport à la prévision, qui regroupe principalement la variation des rétablissements de crédits (-1,01 M€), les remboursements de personnels mis à disposition (-0,76 M€), les indemnités de fin de contrat (-0,29 M€), les indemnités de commission (-0,26 M€) et la rémunération des apprentis (-0,10 M€).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t136 pages=122 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4819,7 +4706,6 @@ Les coûts liés aux rémunérations d’activité s’entendent hors charges pa
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 Les mesures catégorielles prévues en 2023 (4,7 M€) ont été exécutées à hauteur de 4,3 M€ en Hors CAS « Pensions » sur le programme 218 (soit -0,4 M€ par rapport à la LFI), dont :
 
@@ -4863,7 +4749,6 @@ Périmètre : les chiffres mentionnés concernent le périmètre des immeubles, 
 (8) Le périmètre du ratio entretien lourd / SUB s’applique au parc domanial stricto sensu, et diffère de celui retenu pour l’indicateur immobilier du volet performance de ce programme, qui s’applique à l’ensemble du parc.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -4912,7 +4797,6 @@ La mise en production de la nouvelle version est prévue pour mai 2024. La duré
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 <!-- tableau id=p125-t130 pages=125 -->
 - **Titre** : Évolution du coût et de la durée
@@ -4953,7 +4837,6 @@ La Mission France recouvrement (MFR), rattachée au Secrétariat général des m
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t130 pages=126 -->
 - **Titre** : Évolution du coût et de la durée
@@ -4994,7 +4877,6 @@ Ainsi le Secrétariat général du ministère, en coordination avec la DGDDI, a 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t130 pages=127 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5034,7 +4916,6 @@ En dépit du surcoût constaté, l’opération reste vertueuse en termes de ret
 Le projet SIRANO concerne la rénovation du système d’information décisionnel de TRACFIN, la cellule de lutte contre le blanchiment de capitaux et le financement du terrorisme. Dans un contexte marqué par l’augmentation des informations entrantes et la multiplication des catégories et des sources d’information, il vise à améliorer l’efficacité opérationnelle du service. Les applications développées dans le cadre du projet permettront d’exploiter de manière plus efficace les volumes de données dont TRACFIN dispose, en offrant des fonctions d’analyse, de recherche, de croisement de données, de visualisation et de recommandation.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p128-t117 pages=128 -->
 | Année de lancement du projet | 2014 |
@@ -5077,7 +4958,6 @@ Le projet de Transformation numérique de la commande publique (TNCP), porté co
 À terme, il devrait permettre de développer une nouvelle économie des marchés publics, devenue entièrement numérique, capitalisant sur la donnée, plus sûre et plus performante en matière d’achats. Les possibilités d’interopérabilité des profils d’acheteurs avec les autres systèmes d’information, initialement prévues sur l’ensemble de la chaîne de la dépense publique, ont dû être limitées à la diffusion des consultations entre ces profils. En effet, les difficultés mentionnées ci-après ont conduit la DAE et l’AIFE à privilégier l’atteinte des objectifs induits par les obligations réglementaires.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 Ses objectifs sont plus précisément :
 
@@ -5126,7 +5006,6 @@ Le retard pris s’explique par :
 ° lors de la migration de son infrastructure informatique globale ; ° suite à un changement de prestataire TMA pour sa plateforme Chorus Pro qui hébergera les services TNCP ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Budget général / Budget annexe -->
 
 ° lors des changements d’infrastructure de PLACE qui ont préempté des créneaux d’intervention, aux dépends du déploiement des services TNCP ;
 
@@ -5139,7 +5018,6 @@ Par conséquent, certains chantiers ont dû être abandonnés, afin de privilég
 En permettant la diffusion d’un grand nombre de données ouvertes de la commande publique, le projet TNCP améliore la transparence en la matière et favorise le développement de nouveaux services en faveur des acheteurs publics et des entreprises qui candidatent à des marchés publics.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t171 pages=131 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5173,7 +5051,6 @@ En permettant la diffusion d’un grand nombre de données ouvertes de la comman
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant des engagements non couverts par des crédits de paiement au 31/12/2023 s’élève à 301,84 M€. Il est en augmentation de 25 M€ par rapport aux engagements non couverts par des crédits de paiement au 31/12/2022 et correspond pour les montants les plus importants :
 
@@ -5182,7 +5059,6 @@ Le montant des engagements non couverts par des crédits de paiement au 31/12/20
 -aux dépenses relatives à l’action sociale ministérielle (13,22 M€)
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 ### Justification par action
 
@@ -5226,7 +5102,6 @@ L’exécution de la masse salariale de l’action 02 (161,18 M€) est inférie
 Les dépenses de l’Inspection générale des finances (IGF) (0,43 M€ en AE et 0,39 M€ en CP) ont permis de financer la réalisation des missions conduites par l’IGF, en particulier d’assurer le paiement des frais engagés dans le cadre de ses missions, des dépenses de formation, de documentation, d’études, d’abonnement ainsi que le développement de l’accès aux bases de données.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t140 pages=134 -->
 - **Titre** : L’AGENCE FRANÇAISE ANTICORRUPTION (AFA) : 0,44 € en AE et 1,28 M€ en CP
@@ -5283,7 +5158,6 @@ Les dépenses de fonctionnement de Tracfin concernent notamment :
 - les frais récurrents nécessaires au bon fonctionnement du système d’information, tels que la maintenance des équipements (serveurs (1,63 M€), baies de stockage (0,05 M€) équipement réseau (0,22 M€)) et la souscription de licences logicielles (1,62 M€) ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 - les frais afférents au séminaire Égmont (0,28 M€), un forum d’échange opérationnel regroupant 170 cellules de renseignement financier (CRF) qui sera organisé du 1er au 7 juin 2024 à Paris, et dont Tracfin est un membre fondateur ;
 
@@ -5327,7 +5201,6 @@ A ces dépenses liées au contentieux, s’ajoute la prise en charge des frais d
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 Dépenses de fonctionnement (8,36 M€ en AE et 7,17 M€ en CP) Elles concernent notamment :
 
@@ -5365,7 +5238,6 @@ Les dépenses diverses de fonctionnement de l’action 02 concernent essentielle
 L’exécution de la masse salariale de l’action 05 (211,29 M€) est inférieure de 4,91 M€ à la prévision de LFI (216,20 M€), en lien, notamment, avec la sous-exécution des schéma et plafond d’emplois (1 945 ETPT pour 1 983 ETPT en LFI).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t157 pages=137 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5410,7 +5282,6 @@ A l’inverse, le SNUM a été amené à passer un avenant de 5 mois pour le mar
 - Services infrastructures (6,2 M€ en AE et 5,8 M€ en CP) La dépense constatée est en augmentation par rapport à la prévision (+460 k€ en AE). Des dépenses non identifiées lors de l’élaboration du PAP (dispositif de supervision cyberdéfence du SHFDS et des prestations anti dénis de service) impactent la consommation à hauteur de 224 k€ Cette hausse est également due au renforcement de la stratégie de sauvegarde des données, à l’accroissement du prix des licences et à l’impact sur le parc de serveurs à exploiter.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 - Services applicatifs (4,4 M€ en AE et 4,6 M€ en CP) L’écart à la prévision est documenté par une moindre dépense au titre de la contribution financière SIRHIUS versée à la Direction Générale des Finances Publiques, de la maintenance des applications de l’Agence France Trésor et d’un changement de périmètre lié à la bascule du coût de la maintenance Rossignol, carte agent sécurisée ministérielle (500 k€), dans la rubrique « Services Mutualisés ».
 
@@ -5439,7 +5310,6 @@ L’application de gestion de parc n’étant plus à la hauteur des enjeux de m
 - Projets applicatifs lancés en cours d’année 2023 (1,1 M€ en AE et 0,4 M€ en CP), parmi lesquels : le projet POLARHIS qui a pour objet la mise en place d’un système décisionnel RH-Paie commun à l’ensemble des directions du MEFSIN, l’étude de l’organisation des CSRH qui a pour but l’harmonisation des processus RH et la refonte de l’application METEORES qui vise à gérer le marché interministériel de maintenance des ascenseurs.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t140 pages=139 -->
 - **Titre** : L’IMMOBILIER DES SERVICES CENTRAUX (SIEP) : 110,13 M€ en AE et 111,25 M€ en CP
@@ -5485,7 +5355,6 @@ Les dépenses de travaux s’élèvent à 13,59 M€ en AE et 14,67 M€ en CP, 
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 L’écart en AE et en CP s’explique essentiellement par le report de l’opération immobilière Vincent Auriol (travaux structurants). La consommation 2023 sur les travaux correspond en AE et en CP à des dépenses engagées et payées dans le cadre de la sobriété énergétique. Les dépenses d’investissements payées sur l’activité Exploitation et sécurité des locaux relèvent de charges à payer pour des dépenses liées à la sécurité des bâtiments (achat fin 2022 d’une armoire VigiClé).
 
@@ -5535,7 +5404,6 @@ L’écart à la prévision résulte de l’accélération, en 2023, du renouvel
 L’écart à la prévision de +0,36 M€ en AE et de +0,12 M€ en CP correspond au renouvellement de la convention de partenariat « abeille, sentinelle de l’environnement » pour l’entretien des ruchers installés sur le site de Bercy.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 <!-- tableau id=p141-t153 pages=141 -->
 - **Titre** : INSTITUT DE LA GESTION PUBLIQUE ET DU DÉVELOPPEMENT ÉCONOMIQUE (IGPDE) : 4,89 M€ en AE et 4,54 M€ en CP
@@ -5592,7 +5460,6 @@ Les dépenses de fonctionnement ont financé :
 - les dépenses diverses du services des ressources humaines (419 k€ en AE et 407 k€ en CP) ;
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 - les gratifications des stagiaires (731 k€ en AE et 656 k€ en CP) ;
 
@@ -5645,7 +5512,6 @@ Les dépenses diverses de fonctionnement (T3) de l’action 05 concernent essent
 Ces dépenses concernent le versement d’une subvention accordée à la Fondation nationale pour la mémoire de l’esclavage ainsi qu’au Groupement d’intérêt public « Mission du 80e anniversaire des débarquements, de la Libération de la France et de la Victoire ».
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t180 pages=143 -->
 - **Titre** : ACTION 07 – Pilotage des finances publiques et projets interministériels
@@ -5695,7 +5561,6 @@ L’exécution de la masse salariale de l’action 07 (64,7 M€) est supérieur
 L’exécution 2023 a été globalement conforme aux prévisions en CP et légèrement supérieure en AE (85,32 M€ en AE et 77,98 M€ en CP).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 La ventilation entre dépenses de fonctionnement et dépenses d’investissement a été revue, notamment pour tenir compte d’un niveau de renouvellement et d’acquisition d’infrastructure plus élevé que celui prévu initialement afin de sécuriser la capacité des environnements à supporter la montée en charge des nouveaux projets (S/4 Hana et début des commandes relatives au portail public de facturation électronique), et du déménagement du site de secours de l’AIFE à l’été 2023. Dépenses de fonctionnement (65,11 M€ EN AE ET 58,46 M€ EN CP)
 
@@ -5745,7 +5610,6 @@ Les dépenses d’investissement ont porté principalement sur :
 - les travaux de migration du progiciel de gestion intégrée SAP, cœur de la solution Chorus pour la gestion budgétaire et comptable de l’État, vers une version de 4e génération dite S/4 Hana, conformément à la trajectoire budgétaire et calendaire définie ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 - l’avancement des chantiers de dématérialisation, et notamment, la poursuite de la conception de la plateforme publique de facturation électronique ;
 
@@ -5797,7 +5661,6 @@ Ces dépenses recouvrent dans leur grande majorité le financement de projets in
 Le budget de la direction a également financé en 2023 plusieurs projets liés à la communication (maintenance et hébergement du site internet) et dans une moindre mesure, des dépenses en matière de ressources humaines (formation, souscription à la plateforme de diffusion d’offres d’emploi et de viviers de recrutements LinkedIn, etc).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 Les importants écarts à la prévision (2,4 M€ en AE et 2,3 M€ en CP, soit -1,7 M€ et -1,6 M€) proviennent essentiellement des retards importants pris sur le développement de projets informatiques dont la direction du budget est maîtrise d’ouvrage (notamment UNISSON et INDIA Rému) mais aussi du déroulé de projets auxquels la direction contribue, comme l’accompagnement de prestations sur Chorus 2025.
 
@@ -5833,7 +5696,6 @@ La consommation de la DAE s’élève à 8 M€ en AE et 5,5 M€ en CP et a per
 L’exécution de la masse salariale de l’action 08 (2,28 M€) est inférieure de 0,83 M€ à la prévision de LFI (3,11 M€), en lien, notamment, avec la sous-exécution des schéma et plafond d’emplois (25 ETPT pour 28 ETPT en LFI).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 <!-- tableau id=p147-t157 pages=147 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5873,7 +5735,6 @@ En 2023, le FTM a fait l’objet d’un appel à projets axés prioritairement s
 Le FTM a également contribué à la mise en place du Centre de Cyberdéfense des ministères économiques et financiers, projet porté par le service du HFDS. D’autres projets visant le renforcement de la sécurité des systèmes d’information ont également été soutenus (DGDDI, INSEE, DG Trésor…). Par ailleurs, des projets innovants ont été financés par le FTM dans le domaine des datasciences (INSEE, DGFiP, SG/SNUM, etc.), du traitement d’images appliqué à la lutte contre la fraude (DGDDI), de l’internet des objets (IOT) appliqué à la gestion bâtimentaire (SG/SNUM), de l’intelligence artificielle générative (DGDDI).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 Enfin, le FTM a financé le déploiement des bonnes pratiques, faisant suite aux 88 projets retenus l’année précédente dans le cadre de « Tous acteurs de Bercy vert », lui permettant d’entrer dans une seconde phase en dupliquant les expérimentations vertueuses et de poursuivre ainsi l’accélération de la transition écologique grâce aux agents porteurs de projets.
 
@@ -5914,7 +5775,6 @@ Les dépenses diverses de fonctionnement de l’action 08 concernent essentielle
 - des erreurs d’imputation (0,02 € M€ en AE et 0,4 M€ en CP).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 Les dépenses diverses d’investissement de l’action 08 concernent celles de SIEP pour le Datacenter de Toulouse (0,02 M€ en AE et en CP).
 
@@ -5963,7 +5823,6 @@ L’exécution de la masse salariale de l’action 09 (59,17 M€) est inférieu
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT (114,45 M€ en AE et 114,87 M€ en CP)
 
@@ -5998,7 +5857,6 @@ Les dépenses de fonctionnement de l’action sociale ministérielle, concertée
 - La protection sociale complémentaire : dans le cadre du dispositif de protection sociale complémentaire (décret n° 2007-1373 du 19 septembre 2007), la participation de l’État employeur à la mutuelle référente (MGEFI) s’est élevée à 4 M€ AE/CP ce qui est conforme à la prévision.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 - Les associations socio-culturelles : les subventions allouées aux associations socioculturelles et sportives du MEFSIN, mais également à la coopérative, affichent une dépense nette de 5,4 M€ en AE et 5,9 M€ en CP, pour une prévision de 6,9 M€ en AE et en CP. Hors mise en réserve, l’exécution est conforme à la prévision.
 
@@ -6025,7 +5883,6 @@ L’écart par rapport à la prévision (17,07 M€ en AE et en CP, soit -3,04 M
 -une sous-consommation des crédits, notamment du fait du retard de la mise en place des instances de dialogue social.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6075,7 +5932,6 @@ L’écart par rapport à la prévision (17,07 M€ en AE et en CP, soit -3,04 M
 # PROGRAMME 302 : Facilitation et sécurisation des échanges
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6098,7 +5954,6 @@ La mobilisation douanière a également permis d’accroître le nombre de conte
 Enfin, dans le domaine de la fiscalité, la situation apparaît plus contrastée. La douane a redressé 316 M€ en 2023, enregistrant ainsi une baisse d’environ 10 % par rapport à 2022. Les baisses les plus importantes concernent la TVA à l’importation et la TICFE (-85 M€), taxes dont la gestion et le recouvrement ont été transférés à la DGFIP. Ces baisses importantes sont toutefois en partie compensées par une augmentation sensible des redressements liés aux droits de douanes (+6,5 M€) et des redressements en matière de TIC et de droits de consommation sur les alcools (+50 M€).
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 ##### La douane s’est mobilisée en faveur de la protection des intérêts financiers de l’Union européenne (UE)
 
@@ -6113,7 +5968,6 @@ Avec 2 166 entretiens personnalisés menés auprès d’entreprises dont 94 % en
 En 2023, le programme valorisation des données s’est poursuivi, pour atteindre 14 cas d’usage déployés. Ces nouveaux outils, construits autour de la donnée, ont vocation à améliorer et sécuriser les conditions de travail des douaniers, notamment par une simplification des tâches à accomplir, la modernisation de téléservices existants ou via la possibilité de réaliser leur travail en mobilité. La mobilisation de la douane dans ce domaine s’est par ailleurs traduite par la mise en place du prix Jules Verne, un prix de l’innovation récompensant les pratiques innovantes mises en œuvre au sein des services et qui peuvent être généralisées à l’ensemble des agents.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6134,7 +5988,6 @@ En 2023, le programme valorisation des données s’est poursuivi, pour atteindr
 ##### INDICATEUR 3.1 : Faire de la donnée un outil central de la douane
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6185,7 +6038,6 @@ Source des données :
 Dispositif fiabilisé de collecte interne au service des enquêtes judiciaires des finances et à la direction nationale du renseignement et des enquêtes douanières.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -6226,7 +6078,6 @@ Source des données :
 Système d’information de la DGDDI
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 Mode de calcul :
 
@@ -6267,7 +6118,6 @@ Nombre de contentieux à enjeu en matière de contrefaçons Le nombre de content
 Avec 29 534 constatations en 2023, la cible inscrite au PAP 2023 a été atteinte. Ce nombre est stable par rapport à 2022 (-3,1 %) et en baisse par rapport à 2021 (-16,2 %). Toutefois, les très bons résultats atteints en 2021 résultaient du redéploiement d’unités de la branche surveillance sur le fret express et postal en raison de la pandémie de Covid-19.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Optimiser et moderniser le traitement des flux de marchandises en frontière et consolider l'accompagnement des entreprises
 
@@ -6326,7 +6176,6 @@ Source des données :
 Enquête annuelle via un formulaire en ligne (une partie est consacrée aux engagements de qualité de service de la démarche « Services Publics + »), dont les réponses sont graduées en cinq niveaux (de « pas du tout satisfait » à « très satisfait »).
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 Mode de calcul :
 
@@ -6376,7 +6225,6 @@ Source des données :
 Système d’informations de la délégation à la stratégie (DGDDI).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -6397,7 +6245,6 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 14 cas d’usage sont désormais déployés dans le cadre du programme valorisation des données, conformément à la cible. Ainsi, deux nouveaux cas d’usage ont été mis en service en 2023 : l’outil « CARTOTABAC », proposant aux services en charge de la gestion du monopole des tabacs une application unifiée de visualisation des données d’implantation des débits de tabac et des points de revente ;; le téléservice « Suivi de l’activité et de la performance », qui s’inscrit dans le cadre de la refonte de l’informatique décisionnelle de la douane et qui permet de disposer de tableaux de bord ergonomiques, avec des données actualisées quotidiennement destinées à faciliter le pilotage des services.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6452,7 +6299,6 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6499,7 +6345,6 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 165 -->
 
 <!-- tableau id=p165-t364 pages=165 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6529,7 +6374,6 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t182 pages=166 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -6564,7 +6408,6 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 <!-- tableau id=p167-t136 pages=167 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -6611,7 +6454,6 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p168-t136 pages=168 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -6662,7 +6504,6 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 169 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6689,7 +6530,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -6734,7 +6574,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits du programme 302 votés en LFI correspondent aux crédits inscrits dans le projet de loi de finances pour 2023. Ils s’élèvent à 1 610 782 301 € en AE et 1 602 525 405 € en CP.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -6771,7 +6610,6 @@ Décret n° 2023-511 du 27 juin 2023 portant transfert de crédits en titre 2 d�
 - un transfert sortant de crédits hors titre 2 d’un montant de 5 434 € en AE et en CP, à destination du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » et destinés au financement du fonctionnement du produit RESANA, plateforme interministérielle de travail collaboratif ;
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 - un transfert sortant de crédits hors titre 2 d’un montant de 2 453 € en AE et en CP, à destination du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » et destinés au financement de l’application Audioconférence permettant l’organisation de conférences à distance ;
 
@@ -6801,7 +6639,6 @@ Décret n° 2023-511 du 27 juin 2023 portant transfert de crédits en titre 2 d�
 - un transfert de crédits hors titre 2 d’un montant de 24 949 € en AE et CP en provenance du programme 164 « Cour des comptes et autres juridictions financières » de la mission « Conseil et contrôle de l’État » ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 Décrets n° 2023-1061 et n° 2023-1062 du 20 novembre 2023 portant transfert de crédits en titre 2 d’un montant de 30 000 € en AE et CP et en hors titre 2 d’un montant de – 1 662 215 € en AE et 347 785 € en CP. Ces montants comprennent :
 
@@ -6828,7 +6665,6 @@ Décret n° 2023-510 du 27 juin 2023 portant virement de crédits hors titre 2 d
 - un virement de crédits hors titre 2 d’un montant de 129 001 € en AE et CP en provenance du programme 220 « Statistiques et études économiques » de la mission « Économie » pour le compte de l’Institut national de la statistique et des études économiques (INSEE).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 - un virement sortant de crédits hors titre 2 d’un montant de 22 102 € en AE et CP, à destination du programme 156 « Gestion fiscale et financière de l’État et du secteur public local » de la mission « Gestion des finances publiques » et destinés au financement de fournitures de services d’hébergement sur le cloud interministériel Nubo ;
 
@@ -6853,7 +6689,6 @@ Décret n° 2023-1060 du 20 novembre 2023 portant virement de crédits de titre 
 - Un virement entrant de crédits hors titre 2 d’un montant de 175 030 € en AE et CP, en provenance du programme 156 « Gestion fiscale et financière de l’État et du secteur public local » de la mission « Gestion des finances publiques », et destiné au financement des frais de fonctionnement relatifs aux officiers fiscaux judiciaires affectés au Service d’Enquêtes Judiciaires des Finances (SEJF).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 175 -->
 
 Décret n° 2023-1159 du 9 décembre 2023 portant virement de crédits de titre 2 d’un montant de 24 426 957 € en AE et CP. Ces montants comprennent :
 
@@ -6894,7 +6729,6 @@ Les ouvertures d’attributions de produits s’élèvent à 3 M€ en AE et en 
 La consommation 2023 des attributions de produits s’élèvent à 2 M€ en AE et 1,3 M€ en CP.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p176-t151 pages=176 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -6945,7 +6779,6 @@ La réserve a été dégelée en intégralité en AE et partiellement en CP pour
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 En LFI 2023 le plafond autorisé d’emploi s’élevait à 16 490 équivalents temps plein travaillés (ETPT). L’écart entre le PAP 2023 (16 572 ETPT) et la LFI 2023 correspond à l’application de l’article 12 de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027 qui prévoit l’encadrement du plafond d’emplois des ministères, soit une réduction de 82 ETPT. Au terme de la gestion, la consommation moyenne annuelle du plafond d’emploi s’établit à 16 243 ETPT dont 2 % de catégorie A+, 25 % de catégorie A, 44 % de catégorie B et 29 % de catégorie C. Le taux de consommation se situe à 98,50 %. L’écart entre la réalisation et la LFI 2023 s’explique notamment par des recrutements plus tardifs que prévu.
 
@@ -6984,7 +6817,6 @@ A périmètre courant, les flux d’entrée et de sorties intègrent les transfe
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 Les 929 départs réalisés en 2023 se décomposent comme suit :
 
@@ -7038,7 +6870,6 @@ Les 883 entrées se décomposent comme suit :
 - Les effectifs repris dans la rubrique « administration centrale » comprennent le personnel des services centraux de l’administration des douanes.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 - Les « services régionaux » correspondent aux agents en fonction au sein des directions interrégionales et régionales de la douane.
 
@@ -7083,7 +6914,6 @@ En 2023, le programme a réalisé 16 243 ETPT :
 Au titre de l’année scolaire 2022-2023, la direction générale des douanes et droits indirects a recruté 67 apprentis essentiellement sur des fonctions support (logistique, formation, ressources humaines) pour un coût de 0,85 M€ en titre 2 et de 0,48 M€ en hors titre 2.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p180-t151 pages=180 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -7147,7 +6977,6 @@ Effectifs consacrés aux conditions de travail : Cette rubrique comprend les act
 - Analyser les besoins et prévoir les évolutions quantitatives et qualitatives ;
 
 <!-- p. 181 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 181 -->
 
 - Déterminer les emplois-type ;
 
@@ -7214,7 +7043,6 @@ Le périmètre retenu intègre les agents :
 Les prestations relatives aux allocations pour perte d’emplois s’élèvent à 1,28 M€ pour 37 bénéficiaires.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p182-t165 pages=182 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -7269,7 +7097,6 @@ L’exécution 2023 s’est élevée à 904,4 M€ hors CAS « Pensions », soit
 - Les mesures bas salaires pour 0,7 M€ ;
 
 <!-- p. 183 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 183 -->
 
 - Le rebasage de dépenses au profil atypique :
 
@@ -7330,7 +7157,6 @@ Le tableau ci-dessus détaille par catégorie les coûts moyens d’entrée et d
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant des mesures catégorielles en exécution 2023 s’élève à 9,63 M€, soit +0,88 M€ par rapport aux crédits inscrits en LFI. L’enveloppe de 8,75 M€ prévue en PLF 2023 a permis principalement le financement, à hauteur de 7,09 M€, de la poursuite du protocole social signé avec les organisations syndicales le 4 avril 2022, qui comprend : les revalorisations de l’indemnité mensuelle de technicité (IMT), de l’indemnité mensuelle de technicité (IRTI), de l’allocation complémentaire de fonctions (ACF) et de l’indemnité de fonctions, de sujétions et d’expertise (IFSE).
 
@@ -7341,7 +7167,6 @@ Les écarts à la baisse et à la hausse portent principalement sur :
 -la mise en place de diverses mesures indemnitaires (+0,22 M€) telles que la réforme du statut d’emplois des chefs de service comptable, administratif et de surveillance, de la poursuite de la modernisation des moyens de la garde-côtes, de la revalorisation de la fonction de chef de groupe (ODJ), de l’adaptation du régime indemnitaire des élèves stagiaires durant leur période de formation, du renforcement de l’attractivité de la filière SI et de l’accompagnement à la transformation numérique de la Douane.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 185 -->
 
 ### Dépenses pluriannuelles
 
@@ -7388,7 +7213,6 @@ L’évolution de la durée tient essentiellement à la crise sanitaire, qui a r
 - d’assurer la maintenance en condition opérationnelle des infrastructures.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 ##### FRANCE SESAME
 
@@ -7427,7 +7251,6 @@ Au niveau de l’offre fonctionnelle, le déploiement de FRANCE SESAME ayant ét
 S’agissant de la couverture géographique de la plateforme, deux vagues d’ouverture à de nouveaux sites éligibles se sont déroulées respectivement en novembre 2022 puis en juillet 2023. Au total, FRANCE SESAME est déployé en 2023 sur 16 ports (7 grands ports maritimes et 9 décentralisés) et 14 aéroports. 45 services administratifs de la DGAL et de la DGDDI gérant 50 postes de contrôles frontaliers (PCF) sont désormais connectés à l’application. Le déploiement géographique de FRANCE SESAME s’est réalisé concomitamment avec le transfert des missions de contrôles sanitaires et de qualité des aliments à l’importation de la DGCCRF vers la DGDDI, finalisé en juin 2023. Ce télescopage des deux calendriers a entraîné des retards dans la connexion de la totalité des sites géographiques programmés en 2023 (notamment les principaux aéroports), expliquant l’allongement de la durée du projet sur 2023. En termes de déroulement du projet, l’année 2023 a ainsi marqué l’amorçage de la fin du mode projet pour FRANCE SESAME.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 <!-- tableau id=p187-t166 pages=187 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7461,7 +7284,6 @@ S’agissant de la couverture géographique de la plateforme, deux vagues d’ou
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLR – RAP – Budget général / Budget annexe -->
 
 Les engagements non couverts par des CP au 31 décembre 2023 s’élèvent à 208,8 M€, en hausse de 23,5 M€ par rapport au montant de l’exercice précédent (185,3 M€ au 31 décembre 2022).
 
@@ -7476,7 +7298,6 @@ Dans le détail, les restes à payer au 31 décembre 2023 concernent principalem
 -Les moyens de la surveillance : 46,9 M€.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 189 -->
 
 ### Justification par action
 
@@ -7523,7 +7344,6 @@ Les effectifs correspondant à cette action sont ceux des brigades de surveillan
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 1. DÉPENSES DE FONCTIONNEMENT : 16,5 M€ EN AE ET 20,5 M€ CP
 
@@ -7550,7 +7370,6 @@ Les crédits d’investissement exécutés sur l’action 1 correspondent princi
 L’écart entre les crédits d’investissement inscrits sur l’action 1 du PAP 2023 et les dépenses réalisées en 2023 s’explique par le décalage au 1er trimestre 2024 de l’acquisition de camionnettes scanners dont la procédure de passation du marché, démarrée en 2023, a fait l’objet de retard en raison de son niveau de complexité.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 <!-- tableau id=p191-t167 pages=191 -->
 - **Titre** : ACTION 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen
@@ -7582,7 +7401,6 @@ En mer, la direction nationale garde-côtes des douanes (DNGCD) met en œuvre un
 Les effectifs correspondent aux services de pilotage opérationnel des contrôles, des brigades de surveillance maritime, aéroterrestre et aéromaritime et à une partie des brigades de surveillance terrestre (brigades de surveillance intérieures - BSI).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p192-t157 pages=192 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7630,7 +7448,6 @@ Les crédits d’investissements correspondent aux opérations suivantes :
 L’écart entre les crédits d’investissement inscrits sur l’action 03 du PAP et les dépenses réalisées en 2023 s’explique par le report en 2025 de la modernisation à mi-vie des hélicoptères EC-135 afin de consolider et sécuriser la procédure d’achat. Par ailleurs, les dépenses relatives au traitement de l’obsolescence des Beechcrafts rattachées aux crédits de titre 5 dans le PAP 2023 ont été réparties en gestion entre le titre 3 et le titre 5 en fonction de la nature des dépenses réalisées.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 <!-- tableau id=p193-t180 pages=193 -->
 - **Titre** : ACTION 04 – Promotion des échanges internationaux et qualité du dédouanement
@@ -7674,7 +7491,6 @@ L’action s’inscrit dans un mouvement encouragé par de l’Organisation mond
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 1. DÉPENSES DE FONCTIONNEMENT : 6,7 M€ EN AE ET 6,8 M€ CP
 
@@ -7711,7 +7527,6 @@ Les crédits d’investissement ont permis la mise œuvre des projets suivants :
 L’année 2023 a aussi été l’occasion d’offrir un nouveau service en mobilité sur la base de DELTA H7 et ainsi permettre aux douaniers d’assurer des libérations de marchandises sous contrôle depuis un téléphone portable.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 <!-- tableau id=p195-t167 pages=195 -->
 - **Titre** : ACTION 05 – Fiscalité douanière, énergétique et environnementale
@@ -7757,7 +7572,6 @@ Les lois de finances 2019, 2020, 2021, 2022 et 2023 ont acté les transferts de 
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 1. DÉPENSES DE FONCTIONNEMENT : 1,8 M€ en AE et 1,7 M€ en CP
 
@@ -7784,7 +7598,6 @@ Elles concernent les aides versées aux ménages via le dispositif des secours f
 L’écart par rapport à la prévision du PAP 2023 s’explique principalement par la diminution du nombre de bénéficiaires pris en charge (478 bénéficiaires de moins par rapport à l’exercice 2022).
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 <!-- tableau id=p197-t167 pages=197 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Soutien des services opérationnels
@@ -7831,7 +7644,6 @@ Cette action regroupe les services dont les activités de soutien permettent l�
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 1. DÉPENSES DE FONCTIONNEMENT : 175,5 M€ EN AE ET 169 M€ EN CP
 
@@ -7878,7 +7690,6 @@ o le solde (3,8 M€ et 3,6 M€) correspond aux autres dépenses de fonctionnem
 - 0,3 M€ en AE et en CP concernant diverses dépenses d’entretiens et de réparation.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 199 -->
 
 ##### D) Mises à disposition tardives de droits de douanes : 0,2 M€ en AE et en CP
 
@@ -7915,7 +7726,6 @@ L’année 2023 a permis d’effectuer un important renouvellement des infrastru
 -la gestion centralisée des accès et des habilitations afin de mieux maîtriser l’accès à l’information ; - la surveillance de notre système d’information par un tiers (Société ORANGE) afin de bénéficier de techniques de détection plus avancées ; - un travail de fond sur les homologations de sécurité en douane afin de répondre aux exigences du SHFDS.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLR – RAP – Budget général / Budget annexe -->
 
 ##### C) Investissement « métier » : 5,3 M€ en AE et CP
 
@@ -7954,7 +7764,6 @@ Cette action regroupe l’ensemble des dépenses d’intervention pour le soutie
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 201 -->
 
 ##### DÉPENSES D’INTERVENTION : 70 M€ EN AE ET 63,7 M€ en CP
 

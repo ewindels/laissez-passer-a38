@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -131,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## SANTÉ
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -154,7 +152,6 @@ La prévention et l’éducation pour la santé sont ainsi au cœur des politiqu
 Les agences sanitaires apportent par ailleurs leur concours à la réalisation des objectifs de santé publique. A ce titre, le programme 204 a versé à deux d’entre elles (Anses et INCa) une subvention pour charges de service public.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 Le programme 183 « Protection maladie » assure la protection face à la maladie dans des situations relevant de la solidarité nationale. Il vise essentiellement à financer l’aide médicale de l’État (AME) avec un double objectif, humanitaire et sanitaire. D’une part, l’AME protège la santé des personnes étrangères en situation irrégulière résidant en France de manière ininterrompue depuis plus de trois mois et dont les ressources sont inférieures au plafond de la couverture maladie universelle complémentaire. D’autre part, elle joue un rôle en matière de santé publique en permettant de détecter et de soigner les affections contagieuses, et d’éviter leur diffusion dans le reste de la population.
 
@@ -193,7 +190,6 @@ En raison de la crise sanitaire, le calendrier de certains dispositifs relevant 
 [^2]: [2] . La mise en œuvre du PNSP présente plusieurs défis : mettre en place des services et des outils répondant efficacement aux enjeux de promotion de la santé et de prévention, tout en donnant davantage de cohérence aux actions du gouvernement et aux services de santé.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 En ce qui concerne spécifiquement les opérateurs, la réflexion s’est poursuivie en 2020 en lien avec chacun des opérateurs, dans le respect des missions qui leur sont confiées, afin d’améliorer leur pilotage et de favoriser leur pleine contribution aux efforts requis dans le cadre de la programmation pluriannuelle des finances publiques pour le quinquennat 2018-2022.
 
@@ -238,7 +234,6 @@ Proportion de personnes se déclarant en très bon ou bon État de santé.
 Cet indicateur est basé sur des données auto-déclarées et peut donc être affecté par la perception subjective des répondants, ainsi que par leur origine sociale et culturelle.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 11 -->
 
 L’enquête EU-SILC/SRCV ne couvre pas les personnes placées dans des institutions, par exemple, les personnes résidant dans des établissements de soins de santé et de services sociaux qui sont plus susceptibles d’être en mauvais État de santé perçue que les personnes vivant dans des ménages privés. Il est donc probable que, dans une certaine mesure, cette source de données surestime le pourcentage de la population en très bon ou bon État de santé.
 
@@ -291,7 +286,6 @@ En 2019, 66,6 % des 16 ans et plus déclarent être en bonne ou très bonne san
 En 2019, l’espérance de vie en bonne santé à la naissance est de 64,6 ans pour les femmes et 63,7 ans pour les hommes. Elles sont toutes deux en légère progression par rapport à 2018. Ce point est important à souligner. On observe également que l’écart entre les femmes et les hommes est nettement moins important qu’en ce qui concerne l’espérance de vie à la naissance. Ce faible écart se retrouve aussi au niveau de l’espérance de vie en bonne santé à 65 ans (pour 2018 : 11,3 ans pour les femmes et 10,2 ans pour les hommes). En moyenne, une personne ayant la chance d’être en bonne santé à 65 ans, pourra espérer le rester jusqu’à 75 ans.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -325,7 +319,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Santé 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -357,7 +350,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -405,7 +397,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention sécurité sanitaire et offre de soins Programme n° 204 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -434,7 +425,6 @@ Pour 2020, outre l’aboutissement de la redéfinition des missions de l’Insti
 ### Mise en place en mars 2020, la cellule interministérielle recherche rassemble des agents du ministère des solidarités et de la santé et du ministère d’enseignement supérieur et de la recherche
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins BILAN STRATÉGIQUE Programme n° 204 17 -->
 
 ### Les missions confiées à la cellule recherche interministérielle le 08/04/2020 par le Cabinet du Premier ministre sont les suivantes
 
@@ -485,7 +475,6 @@ La gestion de l’épidémie de Covid-19 en 2020 a mobilisé de nombreux acteurs
 Par ailleurs, le développement de systèmes d’information (SI) sécurisés et accessibles, y compris en situation de mobilité, a été poursuivi afin de renforcer l’information et la sécurité des patients. Dans un contexte de menace terroriste renforcée, le travail de définition des doctrines sanitaires de préparation et d’intervention adaptées aux différentes menaces (attaques par arme de guerre, nucléaires, radiologiques, biologiques, chimiques (NRBC), etc.) a été poursuivi, en lien avec les travaux interministériels.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention sécurité sanitaire et offre de soins Programme n° 204 BILAN STRATÉGIQUE PLR 2020 -->
 
 Cet axe a été accompagné par la mise en place de moyens adaptés et par le renforcement du dispositif de formation de l’ensemble des acteurs de crise sanitaire. Les efforts en ce domaine ont pu être poursuivis en dépit de la gestion de l’épidémie de Covid-19. Une attention particulière a été accordée aux mesures d’accompagnement et de suivi des victimes, autour du renforcement du réseau des cellules d’urgences médico-psychologiques et du système de gestion sanitaire des victimes d’attentats ou de situations sanitaires exceptionnelles, dont le déploiement a été poursuivi en lien avec celui des SAMU pour permettre une identification rapide des victimes et le suivi de leur parcours de soins.
 
@@ -504,7 +493,6 @@ Une attention particulière est également prêtée aux spécificités des outre
 La crise sanitaire liée à la pandémie de la Covid-19 a fortement mobilisé l’ensemble des acteurs du système de santé durant l’année 2020, mais a aussi contribué à accélérer le déploiement de la télémédecine dans les territoires. Les crédits mobilisés par le fonds de concours « Participations diverses aux politiques de prévention, sécurité sanitaire et d’offre de soins » sur le programme 204 ont permis d’organiser une partie de la réponse à la crise sanitaire notamment sur le territoire de Wallis-et-Futuna.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins BILAN STRATÉGIQUE Programme n° 204 19 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -525,7 +513,6 @@ La crise sanitaire liée à la pandémie de la Covid-19 a fortement mobilisé l�
 ### INDICATEUR 2.3 Délai de traitement des autorisations de mise sur le marché (AMM)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -576,7 +563,6 @@ Source des données  :
 ANSP pour le traitement, à partir des données fournies par les structures de gestion des programmes de dépistage des cancers.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 21 -->
 
 Mode de calcul de l’indicateur :
 
@@ -625,7 +611,6 @@ Les données 2020 seront disponibles au cours du 2ème trimestre 2021.
 On observe une très légère hausse (+1 point) de la couverture vaccinale contre la grippe saisonnière des personnes âgées de 65 ans et plus pour la saison 2019/2020. Cette augmentation peut être imputée notamment à la simplification du parcours vaccinal par la généralisation de la vaccination contre la grippe saisonnière des publics cibles par les pharmaciens, par rapport à la saison précédente. Ces chiffres restent toutefois insuffisants au regard de la cible.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### TAUX DE PARTICIPATION AU DÉPISTAGE ORGANISÉ DU CANCER COLORECTAL POUR LES PERSONNES DE 50 ANS À 74 ANS
 
@@ -666,7 +651,6 @@ Les résultats du baromètre 2018 font État d’une baisse de la prévalence du
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 Commentaires techniques
 
@@ -730,7 +714,6 @@ La donnée 2019 a été actualisée. Elle n'était pas définitive lors du PAP 2
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -753,7 +736,6 @@ Depuis le 27 janvier 2020, le centre de crise sanitaire est activé pour répond
 La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion de ces événements. En revanche, les activités connexes, notamment celles visant à évaluer les procédures définies dans la démarche qualité du CORRUSS ont été suspendues.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -816,7 +798,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -839,7 +820,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 <!-- tableau id=p027-t136 pages=27 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -885,7 +865,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p028-t185 pages=28 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -928,7 +907,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 <!-- tableau id=p029-t136 pages=29 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -970,7 +948,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1003,10 +980,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1055,7 +1030,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 33 -->
 
 <!-- tableau id=p033-t147 pages=33 -->
 - **Titre** : Le montant des crédits prévus en PLF a été modifié par les amendements suivants :
@@ -1113,7 +1087,6 @@ Au 31/12/2020 la consommation en AE s’élevait à 659,2M € en AE et 621,9M�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces crédits ont plus précisément permis :
 
@@ -1157,7 +1130,6 @@ Les crédits du programme 204 ont fait l'objet d'une mise en réserve initiale �
 La réserve de précaution initiale (T2 compris) à hauteur de - 6,4 M€ en AE et - 6, 53 M€ en CP a été dégelée à hauteur de 6,40 M€ en AE et 6,53 M€ en CP. La réserve résiduelle de 7211€ en AE et CP a été annulée par la loi de finances rectificatives n° 2020-1473 du 30 novembre 2020.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 35 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1194,7 +1166,6 @@ La réserve de précaution initiale (T2 compris) à hauteur de - 6,4 M€ en AE
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1234,7 +1205,6 @@ Actions de pilotage, de soutien et de partenariats pour relayer la politique de 
 Par nature très transversale, cette sous-action regroupe notamment une partie du subventionnement associatif, le financement d’études et recherches en santé publique, ainsi que le financement d’actions internationales et de communication.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 37 -->
 
 Les principales dépenses effectuées en 2020 sont les suivantes :
 
@@ -1271,7 +1241,6 @@ La France a assuré le financement de la contribution obligatoire à l’organis
 Des crédits du Fonds européen sont venus alimenter le P204 pour des projets «  innovation dans le domaine de la santé » et ont permis la prise en charge d’actions européennes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La France s’est également engagée sur 5 ans à financer l’installation et les premières étapes du développement de l’Académie OMS. L’engagement, à hauteur de 10 M€ en AE, a été acté en gestion 2020, avec un premier versement de 2 M€ en CP.
 
@@ -1320,7 +1289,6 @@ La survenance de la crise sanitaire aura participé à l’accélération de la 
 Le ministère a continué à prendre part autant que possible, dans ce contexte de crise sanitaire, au chantier « objectif 100 % de démarches dématérialisées d’ici 2022 » avec :
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 39 -->
 
 - la poursuite de la mise en œuvre d’avancées simples et rapides, avec le déploiement d’outils comme « démarches simplifiés » mis à disposition par la DiNUM, avec par exemple la conception et le déploiement fin 2020 d’un formulaire dématérialisé pour la déclaration par les ARS des « programme d’éducation thérapeutique du patient » ;
 
@@ -1349,7 +1317,6 @@ Par ailleurs, la DGS a poursuivi la modernisation de nombreux systèmes d’info
 Concernant les SI nés de la crise - dédiés, développés ou initiés en lien direct avec la crise Covid-19 par le ministère - le pilotage en a progressivement et principalement été confié à la DGS, singulièrement pour ceux d’entre eux appelés à être pérennisés (du fait notamment de la responsabilité de traitement des données personnelles). Cela s’est traduit par la prise en charge par la DGS de plusieurs centaines de requêtes individuelles d’accès aux données au titre du RGPD (essentiellement sur SIDEP et sur VAC-SI).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Actions juridiques et contentieuses (25,11 M€ en AE et CP)
 
@@ -1379,7 +1346,6 @@ En outre, l'État verse une dotation à l'Office national d'indemnisation des ac
 Corriger les inégalités et garantir pour tous les meilleures chances face à la maladie sont des enjeux essentiels pour la politique de santé publique qui vise à apporter au grand public et particulièrement aux plus fragiles l’information et l’éducation en santé dont ils ont besoin. Les actions menées concourent à la mise en œuvre de la Stratégie nationale de santé (SNS) 2018-2022 et du Plan « priorité prévention » qui visent à créer un environnement favorable à la santé tout au long de la vie, avec une politique de promotion de la santé incluant la prévention dans tous les milieux et tout au long de la vie et la lutte contre les inégalités sociales et territoriales d’accès à la santé, en particulier pour les populations en situation de précarité, les gens du voyage ou les personnes migrantes, ainsi que les personnes placées sous main de justice.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 41 -->
 
 <!-- tableau id=p041-t155 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1415,7 +1381,6 @@ Enfin, une subvention a été versée à l’Institut national de la santé et d
 L’exécution est conforme aux prévisions. Un soutien a été apporté aux associations jouant un rôle de centre de ressources au bénéfice des publics confrontés à des violences et discriminations ayant un impact sur la santé physique et psychologique, d’une part, et des professionnels amenés à repérer et prendre en charge ces situations, d’autre part. Des financements ont servi à soutenir des actions en faveur de la lutte contre les violences faites aux femmes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1462,7 +1427,6 @@ Les écarts entre la prévision initiale et l’exécution s’expliquent par de
 Ces crédits ont permis de soutenir des acteurs œuvrant dans le champ de la prévention des addictions, en appui des priorités fixées par la stratégie nationale de santé, le plan « Priorité prévention » lancé en mars 2018 et les programmes thématiques de lutte contre les addictions.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 43 -->
 
 Ils ont en particulier permis de subventionner :
 
@@ -1499,7 +1463,6 @@ Les autres dépenses (0,85 M€ en AE/CP) ont concerné le soutien à des assoc
 Ces crédits ont soutenu la mise en œuvre de la stratégie nationale de santé sexuelle et sa feuille de route 2018-2020. Ils concernent les actions d’envergure nationale, d’information, de prévention, de dépistage et d’accompagnement des associations « têtes de réseaux », en direction des personnes atteintes, des publics clés les plus exposés et de la population générale, articulant les interventions des professionnels, services et établissements d’un territoire autour de parcours dans lesquels la personne est un acteur de sa santé.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Près de trente associations ainsi soutenues chaque année participent à la mise en œuvre de la stratégie nationale de santé sexuelle, incluant outre les actions de lutte contre le VIH, les hépatites et les IST, la prévention des grossesses non désirées et l’amélioration de l’accès à l’interruption volontaire de grossesse.
 
@@ -1535,7 +1498,6 @@ Ces crédits regroupent principalement des dépenses d’intervention sous forme
 Ils sont constitués, dans une moindre mesure, de dépenses de fonctionnement destinées essentiellement au développement de normes et de référentiels techniques et à la réalisation de mesures ou d’études prévues par certains plans et réglementations (plan radon, plan national santé environnement 3, plan d’action interministériel amiante).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 45 -->
 
 <!-- tableau id=p045-t155 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1584,7 +1546,6 @@ Ces crédits ont permis de financer les actions suivantes :
 - la maintenance du système d’information actuel de la toxicovigilance (SICAP) ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - les études pour améliorer les connaissances sur les expositions et les impacts sanitaires des pesticides dont la chlordécone (EAT Antilles et EAT3) ;
 
@@ -1624,7 +1585,6 @@ Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » pe
 Une attention particulière est également apportée à la démarche qualité du centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS) et à la base de données du système d’alerte des établissements de santé.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 47 -->
 
 <!-- tableau id=p047-t145 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1664,7 +1624,6 @@ Enfin, la DGS a été certifiée ISO9001 en 2015 sur ses activités de réceptio
 La présentation des dépenses imputées au fonds de concours dédié à la gestion de crise de la Covid-19 figure dans les éléments transversaux.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1710,7 +1669,6 @@ Le financement alloué au comités de protection des personnes (CPP) a permis à
 L’année 2020 a été marquée par le report des dates d’application des règlements européens sur les médicaments et les dispositifs médicaux du fait de la crise sanitaire. Elle est marquée également par la préparation des CPP au respect des futures échéances en matière de délai de rendu des avis et d’amélioration de l’organisation et des conditions de fonctionnement des comités.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 49 -->
 
 ### Autres actions (0,04 M€ en AE / CP)
 
@@ -1757,7 +1715,6 @@ Pour ce faire, l’État doit veiller à ce que l’offre de soins soit accessib
 Il se doit donc de porter son attention sur l’amélioration constante des performances de soins ainsi que sur la sécurité, la qualité et l’adaptation de la prise en charge sanitaire. Il doit, par ailleurs, anticiper et aider à la diffusion des innovations diagnostiques et thérapeutiques et favoriser le progrès médical (bonnes pratiques, techniques, etc.). Ces objectifs doivent être poursuivis dans le souci d’une allocation optimisée des moyens et dans la recherche constante d’une amélioration de l’efficience des établissements de santé et des opérateurs.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Cette action, qui finance notamment l’Agence de santé du territoire des îles de Wallis-et-Futuna et le Groupement d’intérêt public « Agence du numérique en santé » (ANS, ex GIP-ASIP Santé), participe ainsi à la réalisation de ces divers objectifs, lesquels sont essentiellement portés par des crédits inscrits dans la loi de financement de la sécurité sociale (LFSS).
 
@@ -1792,7 +1749,6 @@ Le calendrier de mise en œuvre du programme PHARE ayant été retardé du fait 
 Par ailleurs, l’appui financier de prestations concourant à l’amélioration continue du système de santé s’est poursuivi en 2020. Il s’agit notamment de prestations d’accompagnement pour favoriser l’évolution des compétences, promouvoir la télémédecine et renforcer les outils de pilotage dans le champ de l’offre de soins.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 51 -->
 
 ### Les frais de jury de certification des diplômes sanitaires (1,31 € en AE / CP)
 
@@ -1823,7 +1779,6 @@ L’Agence de santé de Wallis-et-Futuna a bénéficié d’une augmentation de 
 Toutefois, afin de couvrir les surcoûts de dépenses liées à la gestion de la crise sanitaire de la Covid-19, deux délégations spécifiques de crédits d’un montant total de 1 322 449 € ont été effectuées au cours de l’exercice 2020 à l’Agence de santé. Il s’agit de crédits issus du fonds de concours « Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins » créé pour financer des dépenses rendues nécessaires par la crise sanitaire de la Covid et alimenté par des crédits de l’assurance maladie versés, en 2020, sur le programme 204 par Santé publique France. Ces crédits supplémentaires ont permis, dès le mois de mars 2020, à l’Agence de santé de Wallis-et-Futuna de se doter des moyens nécessaires pour prévenir tout risque de diffusion de l’épidémie sur le territoire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### L’Agence du Numérique en santé (ANS) (0,48 M€ en AE et CP)
 
@@ -1840,7 +1795,6 @@ Ces crédits ont permis notamment de financer des fédérations de professionnel
 Par ailleurs, des crédits issus du fonds de concours du programme 204 ont permis d’organiser une partie de la réponse à cette pandémie en particulier par le financement notamment de travaux d’étude et de recherche.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 53 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1876,7 +1830,6 @@ Par ailleurs, des crédits issus du fonds de concours du programme 204 ont permi
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -1916,7 +1869,6 @@ La trajectoire 2020 passe de 137 à 134 emplois sous plafond. Les 10 emplois hor
 Le schéma d’emplois de l’INCa s’est traduit par la réduction de 3 ETPT sous plafond par rapport au BI 2019.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 55 -->
 
 ## OPÉRATEURS
 
@@ -1951,7 +1903,6 @@ Parallèlement à la mise en œuvre de cette stratégie qui sera fixée par déc
 Le contrat d’objectifs et de performance (COP) de l’Institut National du Cancer a été prorogé jusqu’en 2020. Il sera renouvelé en tenant compte des futures orientations portées par la stratégie décennale.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -1997,7 +1948,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 57 -->
 
 <!-- tableau id=p057-t142 pages=57 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2057,7 +2007,6 @@ Le dernier budget rectificatif (BR) de 2020 prévoyait un solde de 1,6 M€ (d�
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p058-t142 pages=58 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2111,7 +2060,6 @@ Le dernier budget rectificatif (BR) de 2020 prévoyait un solde de 1,6 M€ (d�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 59 -->
 
 <!-- tableau id=p059-t128 pages=59 -->
 - **Unité** : (en milliers d'euros)
@@ -2177,7 +2125,6 @@ Les emplois hors plafond correspondent à des CDD, leur coût est couvert par de
 ## PROTECTION MALADIE
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Protection maladie Programme n° 183 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2204,7 +2151,6 @@ Concernant l’AME, le délai moyen d’instruction des demandes s’établit à
 Le second indicateur du programme porte sur les actions de contrôle menées sur les dossiers AME. Il a été recentré depuis 2018 sur les contrôles effectués par les services de l’agent comptable, qui représentent à la fois le volume de contrôles le plus élevé et les actions ciblées sur le principal « risque » du dispositif que constituerait une attribution des droits à tort. Ainsi, un échantillon significatif de dossiers déjà instruits est soumis à un contrôle aléatoire et approfondi des services de l’agent comptable, portant sur l’ensemble des conditions d’octroi de l’AME. Même si l’activité de contrôle par les services de l’agent comptable a pu être perturbée en raison de la crise sanitaire, le taux de dossiers contrôlés en 2020 s’établit à 13 % et dépasse donc l’objectif fixé à 12 %.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Protection maladie Programme n° 183 63 -->
 
 D’autres actions de contrôle sont également effectuées sur les bénéficiaires de l’AME, non renseignées au sein de l’indicateur mais détaillées dans le cadre de ce rapport annuel.
 
@@ -2233,7 +2179,6 @@ Parallèlement, le délai moyen de présentation des décisions s’est situé, 
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2282,7 +2227,6 @@ L’indicateur mesure le pourcentage de dossiers de demande d’AME attribués 
 Le délai moyen d’instruction des dossiers de demande d’AME s’établit à 30 jours sur l’ensemble de l’année 2020. Ce résultat, en décalage par rapport à la cible attendue de 20 jours, s’explique  par plusieurs facteurs. En raison des réorganisations nécessaires à la centralisation de l’instruction des demandes d’AME en métropole dans les trois caisses d’assurance maladie de Paris, Bobigny et Marseille et des grèves de l'hiver 2019-2020, l’instruction des demandes d’AME a pris du retard à la fin de l’année 2019, ce qui a conduit à augmenter le volume de dossiers à traiter au début de l’année 2020. La conjonction de ces évènements ainsi que le ralentissement de l’activité des caisses, lié à l’épidémie de la Covid-19 et à la mise en œuvre des plans de continuité d’activité au sein des caisses, ont conduit à l’allongement du délai moyen d’instruction des demandes d’AME.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 65 -->
 
 A la fin de l’année 2020, un renforcement des équipes dédiées à l’instruction des demandes d’AME a dû être opéré au regard du volume de dossiers à traiter et du temps nécessaire pour instruire ceux-ci, compte tenu notamment des nouveaux contrôles induits par les mesures de lutte contre les détournements, entrées en vigueur en 2020. Ainsi, un quatrième pôle d'instruction des demandes d'AME a été mis en place au sein de la caisse de Poitiers et le transfert des caisses vers ce nouveau pôle a été achevé au cours du mois de janvier 2021.
 
@@ -2311,7 +2255,6 @@ En outre, les bénéficiaires de l’AME sont inclus dans les programmes nationa
 - Sur la stabilité de la résidence, un nouveau programme national de contrôle contentieux PUMA a été lancé le 12 juin 2019 et concerne l’ensemble des assurés et les bénéficiaires de l’AME. Les dossiers à étudier dans le cadre de ce programme sont issus d’une sélection sur la base d’une requête « multi-hébergeurs », de l’exploitation des signalements externes (CAF, Pôle Emploi, DGFIP, Consulats) et internes (centre national des soins à l’étranger). Les dossiers sont également issus des échanges avec les consulats : en 2019, 187 signalements ont été traités contre 82 en 2018. Ce programme sur la stabilité de résidence a permis de détecter et de stopper plus de 0,5 M€ sur le dernier trimestre 2019, concernant les assurés et les bénéficiaires de l’AME.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 - S’agissant de la consommation de soins, les bénéficiaires de l’AME sont inclus dans le programme « méga-consommant », qui consiste à contrôler les assurés qui demandent le remboursement de quantités importantes de médicaments ou de dispositifs médicaux. Ce programme est mis en œuvre en parallèle de contrôles effectués auprès des professionnels de santé pour déceler les fraudes lors des prescriptions ou facturations, notamment pour des traitements de substitution aux opiacés. Il importe en effet d’articuler ces deux types de contrôles car la mise en évidence lors des investigations d’un réseau se livrant à un trafic implique potentiellement des assurés mais également le prescripteur et celui qui délivre les médicaments.
 
@@ -2359,7 +2302,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais de paiement en moi
 Les offres « payées » correspondent aux offres acceptées par le demandeur, validées par l’agence comptable et versées à la victime.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 67 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2380,7 +2322,6 @@ En dehors de ces éléments conjoncturels, il convient de rappeler l’existenc
 L’organisation mise en place entre les services d'indemnisation et financier, s’appuyant sur l’évolution du logiciel métier SICOF, a permis de généraliser, en 2020, un processus entièrement numérique de prise en charge des quittances valant acceptation des offres proposées par le Fonds. Il en résulte une grande maîtrise du délai moyen global de paiement, qui malgré la crise sanitaire, est resté en deçà du délai réglementaire, soit en moyenne 1 mois et 2 semaines sur l’année.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2419,7 +2360,6 @@ L’organisation mise en place entre les services d'indemnisation et financier, 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 69 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2450,7 +2390,6 @@ L’organisation mise en place entre les services d'indemnisation et financier, 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p070-t225 pages=70 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2491,7 +2430,6 @@ L’organisation mise en place entre les services d'indemnisation et financier, 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 71 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2520,7 +2458,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2559,7 +2496,6 @@ Les crédits votés en LFI à hauteur de 927,4 M€ sont inférieurs de 15 M�
 Cette diminution issue d'un amendement parlementaire tire les conséquences des mesures prises en faveur d’une politique d’immigration maîtrisée. Il s’agit de prendre en compte les effets sur les crédits de l’AME des mesures visant à renforcer les exigences de juste accès à ce droit tout en luttant contre les détournements abusifs (alignement des règles de prise en charge des frais de santé des demandeurs d’asile sur le droit commun, conditionnement de la prise en charge de certaines prestations programmées et non urgentes des bénéficiaires majeurs de l’AME à un délai d’ancienneté dans le dispositif, clarification des dispositions d’ouverture de droit à l’AME). Par ailleurs, une participation transversale à l’effort sur les finances publiques a été retenue pour 39 841 €.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 73 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2579,7 +2515,6 @@ Ce tendanciel de dépenses a été mis à jour en septembre 2020 afin d’intég
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2616,7 +2551,6 @@ Ce tendanciel de dépenses a été mis à jour en septembre 2020 afin d’intég
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2658,7 +2592,6 @@ Les crédits de l’action « Aide médicale de l’État » (AME) recouvrent 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’exécution des crédits pour 2020 est en baisse de - 1 % (soit – 11 M€) et s’élève à 928 368 888 €. Elle intègre l'actualisation du tendanciel de dépenses d’AME de droit commun, effectuée en septembre 2020 sur la base des dernières données relatives au niveau de dépenses. Elle prend également en compte l’effet des deux mesures de périmètre, entrées en vigueur au 1er janvier 2020, qui ont directement impacté le programme 183 :
 
@@ -2681,7 +2614,6 @@ Les prestations de ville constituent 32 % des dépenses en 2020, dont 46 % de 
 En 2018, les bénéficiaires de l’AME sont ainsi soignés à l’hôpital pour des pathologies relevant majoritairement de l’hépatogastro-entérologie, pneumologie, neurologie médicale, diabète-maladies métaboliques-endocrinologie ainsi que des affections cardio-vasculaires, s’agissant des séjours en médecine qui représentent près de la moitié des séjours des patients AME. L’obstétrique représente 27 % des séjours hospitaliers, et la chirurgie 18 %. Quant aux séances, 54 % concernent la dialyse, 28 % la chimiothérapie et 16 % sont des séances de radiothérapie. Ces dépenses des établissements publics et publics à but non lucratif en médecine, chirurgie, obstétrique représentent les deux tiers des dépenses hospitalières de l’AME en 2019 (345 M€). Viennent ensuite les soins de suite et de réadaptation pour 14 % (77 M€), la psychiatrie (11 %, 61 M€), les soins en cliniques hors hospitalisation (9 %, 49 M€) et l’hospitalisation à domicile (2 %, 13 M€).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 77 -->
 
 S’agissant des caractéristiques de la population bénéficiaire de l’AME, celle-ci est majoritairement jeune : 69 % des bénéficiaires ont moins de 40 ans ; 21 % sont des mineurs. Les hommes représentent 55,5 % de l’effectif total. 79 % des bénéficiaires de l’AME sont des personnes seules, 9,5 % sont des foyers constitués de 2 personnes, 5 % de 3 personnes et 6 % de 4 personnes et plus (données au 30 septembre 2020).
 
@@ -2710,7 +2642,6 @@ Dans ce contexte, il convient de rappeler qu’en parallèle, la mesure de rédu
 En poursuivant les mêmes objectifs de solidarité nationale et de santé publique que l’AME, le dispositif des « soins urgents » permet la prise en charge ponctuelle des frais hospitaliers de personnes en situation irrégulière, qui ne peuvent bénéficier de l’AME notamment parce qu’elles résident en France depuis moins de 3 mois ou ne sont pas en capacité de justifier de leur résidence. En outre, les demandeurs d’asile majeurs soumis depuis le 1 er janvier 2020 à un délai de carence de trois mois pour l’accès à la prise en charge de leurs frais de santé, peuvent le cas échéant voir leur frais de santé pris en charge dans le cadre des soins urgents.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces soins ont un périmètre restreint, et concernent les soins dont l'absence mettrait en jeu le pronostic vital ou pourrait conduire à une altération grave et durable de l’État de santé, les soins destinés à éviter la propagation d’une maladie ainsi que les soins des femmes enceintes ou des nouveau-nés, dispensés exclusivement en établissement hospitalier.
 
@@ -2737,7 +2668,6 @@ Un premier niveau de contrôle est ainsi effectué au moment de la demande préa
 Un second niveau de contrôle est effectué au moment de la liquidation des factures de « soins urgents ». Un renforcement de ces contrôles est d’ores et déjà mis en œuvre dans le cadre de la centralisation du traitement de ces factures. Les services de l’agent comptable des CNSU ont mis en place un plan de contrôle des frais remboursés au titre des « soins urgents » sur le périmètre actuel de reprise. Les supervisions a priori de l’ordonnateur et les contrôles du directeur comptable et financier (à la fois ex-ante et ex-post) portent sur la vérification « administrative » de la conformité des paiements, tant sur l’absence de droits autres de la personne, la présence des pièces au dossier, l’absence de paiements multiples ou encore la vérification de l’annulation de la facture de l’hôpital pour les prises en charge aux « soins urgents » refusées. 10 % des dossiers sont ainsi contrôlés, en aléatoire ou ciblés sur les plus forts montants.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 79 -->
 
 D’après les dernières données de facturation de 2019, la dépense sur les soins urgents s’élève à 66,4 M€. Depuis 2004, une dotation forfaitaire est versée par l’État à la CNAM au titre de ces dépenses. Compte-tenu de l'entrée en vigueur des mesures de périmètre pré-citées, elle a été réévaluée pour s’établir à 70  M€. Les données de facturation pour l’ensemble de l’année 2020 ne sont pas encore connues.
 
@@ -2773,7 +2703,6 @@ Les crédits consommés correspondent au remboursement direct et ponctuel de pri
 La dotation de l’État au FIVA s’élevait à 8 M€ en  LFI. La réserve de précaution de 0,3 M€ a été redéployée vers l’action n°02 « Aide médicale de l’État ». L’ensemble des crédits a été consommé à hauteur de 7,68 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p080-t126 pages=80 -->
 - **Titre** : Comptes du FIVA :
@@ -2828,7 +2757,6 @@ Le fonds de roulement, qui était de 94,9 M€ fin 2019, s’élève à 142,6 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 81 -->
 
 Les effets de la crise sanitaire, en particulier le confinement total de la population au printemps 2020, ont eu un fort impact sur l’enregistrement des formulaires, expliquant un recul de la demande globale enregistrée de près de 14 % par rapport à 2019 ainsi qu'un recul plus important du nombre de dossiers nouveaux (près de 27 %). En effet, si les dossiers de victimes vivantes ont été enregistrés en flux, le stock restant de formulaires d’ayant droit au 31 décembre 2020 (près de 1 200 unités) n’a pas permis de comptabiliser l’intégralité des dossiers de victimes décédées dont l’établissement prend connaissance via ces formulaires.
 

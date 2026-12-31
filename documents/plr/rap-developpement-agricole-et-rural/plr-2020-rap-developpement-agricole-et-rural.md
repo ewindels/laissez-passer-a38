@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -120,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -131,7 +129,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Développement agricole et rural Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -160,7 +157,6 @@ Le programme 776 finance quant à lui des programmes annuels de développement a
 S'agissant des dépenses, l'exécution budgétaire 2020 du CAS DAR est conforme à la programmation effectuée en début d'année, avec 97,2 % de consommation des AE ouvertes, y compris reports 2019 et ouverture de crédits complémentaires en fin de gestion 2020. La consommation en CP représente 62,2% des crédits ouverts . Malgré le contexte de crise sanitaire et la forte mobilisation des équipes pour la mise en place du plan de relance, l’impact sur la consommation des AE et CP est resté limité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Des mesures d’adaptation ont été prises par la DGER et la DGPE dans le traitement des dossiers «  CASDAR » (décalage des dates des appels à projets, traitement à distance des engagements, versements et avenants, notamment de prolongation). La crise sanitaire de la COVID-19 a eu pour conséquences principales :
 
@@ -191,7 +187,6 @@ En 2020, deux projets ont été engagés en lien avec la réduction de l’utili
 Pour ce qui concerne la recette effective du CAS DAR, pour 2020, elle s’élève à 140 309 316 €, soit +4,3 M€ par rapport à la prévision fixée en loi de finances initiale. La taxe qui alimente le CAS DAR est calculée en fonction du chiffre d'affaires de l'année N-1 des exploitations agricoles. Le chiffre d'affaires de l'agriculture de l'année N, par essence volatile, n'est estimé par l'INSEE qu'au mois de décembre de l'année N, soit très tardivement par rapport au calendrier d'élaboration du projet de loi de finances, ce qui explique les différences qui peuvent être constatées entre la prévision retenue en loi de finances initiale et la réalisation. Afin de prendre en compte cet excédent de recettes 2 M€ de crédits complémentaires ont été ouverts en fin de gestion 2020.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Développement agricole et rural Mission 11 -->
 
 <!-- tableau id=p011-t150 pages=11 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -225,7 +220,6 @@ L'objectif principal de la mission est ainsi décliné par programme :
 - s'agissant des appels à projets, la « part des financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT) » s'établit à 80 %.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -262,7 +256,6 @@ Les recettes perçues en 2020 excèdent de 4,3 M€ la prévision de loi de fina
 En raison d’une conjoncture économique favorable aux exploitations agricoles en 2019, le montant de recettes perçu en 2020 s’élève à 140,3 M€, dépassant de 4,3 M€ la prévision fixée en loi de finances initiale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Développement agricole et rural Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -296,7 +289,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -351,7 +343,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -378,7 +369,6 @@ Pour la programmation 2014-2020, l’objectif stratégique poursuivi par le pro
 A cet objectif est associé l’indicateur unique suivant : « Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie » et « anticipation et adaptation aux dynamiques globales de changement » du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 ».
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Développement et transfert en agriculture BILAN STRATÉGIQUE Programme n° 775 17 -->
 
 Il faut noter :
 
@@ -397,7 +387,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le
 INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -428,7 +417,6 @@ La prévision 2020 (72,07%) de l'indicateur a été permise par les données com
 L’objectif d’affecter plus de 70% des effectifs financés par le programme 775 à des actions en faveur de l’agro-écologie traduit la volonté du ministre en charge de l’agriculture et de l'alimentation, de mobiliser les moyens du programme au service du projet agro-écologique pour la France.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 19 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -467,7 +455,6 @@ L’objectif d’affecter plus de 70% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -517,7 +504,6 @@ L’objectif d’affecter plus de 70% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -548,7 +534,6 @@ L’objectif d’affecter plus de 70% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -591,7 +576,6 @@ Les crédits de la LFI 2020 (65 M€ en AE et en CP) ont été impactés, en ges
 - reports de crédits 2019 sur 2020 d’un montant de 124 343 € en AE et 16 553 294 € en CP (arrêté du 10 février 2020).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 23 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -628,12 +612,10 @@ Les crédits de la LFI 2020 (65 M€ en AE et en CP) ont été impactés, en ges
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La majorité des dossiers financés par le programme 775 est payée en deux ans, à hauteur de 85 % l'année d'engagement et de 15 % l'année suivante.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -685,7 +667,6 @@ Le total des interventions 2020 (aides aux programmes, appels à projets et acti
 L’exécution des autorisations d'engagement est conforme à la LFI.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -716,7 +697,6 @@ Les crédits de cette sous-action financent les frais de logistique afférents �
 Les engagements effectués en 2020 sur la fonction support du programme 775 s’élèvent à 47 479 €, soit moins de la moitié du montant programmé en début d'année. L'écart, entre prévision et réalisation s'explique par la non mobilisation de "provisions pour imprévus" et l'impact de la crise sanitaire de la Covid-19 sur les frais de déplacement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 27 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -749,7 +729,6 @@ Les engagements effectués en 2020 sur la fonction support du programme 775 s’
 ## RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -782,7 +761,6 @@ De façon détaillée, en 2020, la programmation a financé des actions de reche
 - pour 8 % des dépenses, des actions thématiques transversales (ATT), nouvelle modalité prévue par le PNDAR 2014-2021, visant à mieux coordonner les travaux conduits pour certaines thématiques prioritaires d’intérêt commun, et mise en œuvre pour la première fois en 2015.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Recherche appliquée et innovation en agriculture BILAN STRATÉGIQUE Programme n° 776 31 -->
 
 - En 2020, trois ATT ont été conduites :
 
@@ -813,7 +791,6 @@ En 2020, sept appels à projets ont ainsi été financés, à hauteur de 99 %de 
 Le programme 776 est piloté avec un objectif de rigueur et de transparence.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 BILAN STRATÉGIQUE PLR 2020 -->
 
 La conduite du programme est assurée dans le cadre de la commission technique spécialisée du conseil supérieur d'orientation et de coordination de l'économie agricole et alimentaire. Les échanges contribuent notamment à arrêter les orientations pour les programmes annuels et pour les thématiques des appels à projets. Les travaux d’évaluation font l’objet d’une présentation devant cette commission.
 
@@ -828,7 +805,6 @@ Les évaluations sont conduites par le CGAAER et par des consultants extérieurs
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -860,7 +836,6 @@ Pour les travaux financés par les appels à projets, l’amélioration de la qu
 - le RMT est porté par un organisme de développement (chambre d'agriculture, institut ou centre technique, autre organisme national) et implique au minimum cinq organismes parmi lesquels figurent nécessairement des partenaires de la recherche et de la formation. Il a pour objet un thème transversal, et doit inciter ses membres à mutualiser leur expertise et leurs compétences afin de répondre à des questions d'intérêt commun. D’une durée de trois à cinq ans, pouvant être prorogée, son programme de travail, réactualisé régulièrement, doit notamment définir les outils à élaborer (bases de données, observatoires, outils d'aide à l'expertise ou à la décision, etc.) et les modalités de construction collective pour les projets de recherche, les programmes de formation, les actions de diffusion et transfert.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Les RMT actifs en 2020 ont été agréés fin 2019 pour la période 2020-2024, suite à un appel à propositions lancés fin 2018.
 
@@ -879,7 +854,6 @@ L’axe principal retenu pour l’évolution qualitative de la recherche appliqu
 De nouveaux indicateurs seront proposés dans le cadre du prochain PNDAR, à partir du RAP 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 35 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -918,7 +892,6 @@ De nouveaux indicateurs seront proposés dans le cadre du prochain PNDAR, à par
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -968,7 +941,6 @@ De nouveaux indicateurs seront proposés dans le cadre du prochain PNDAR, à par
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1008,7 +980,6 @@ De nouveaux indicateurs seront proposés dans le cadre du prochain PNDAR, à par
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1055,7 +1026,6 @@ Les crédits de la LFI 2020 (71 M€ en AE et en CP) ont été complétés, en g
 Le montant des crédits ouverts au titre de la gestion 2020 s'élève au total à 76,97 M€ en AE et à 122,71 M€ en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1092,7 +1062,6 @@ Le montant des crédits ouverts au titre de la gestion 2020 s'élève au total �
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des restes à payer à fin 2020 (54,6 M€) représente une augmentation de 10 % par rapport au reste à payer constaté fin 20219 (49,6 M€). Il s'agit de projets de recherche appliquée en cours (pour la majorité) ou terminés mais dont la finalisation est en cours d’instruction (les projets de recherche se déroulent sur 3,5 ans et peuvent faire l’objet d’avenant de prolongation ; les porteurs ont un an pour remonter les documents permettant de solder le projet, ces documents pouvant ensuite faire l’objet de demandes de compléments par l’administration). .L'évolution correspond principalement :
 
@@ -1105,7 +1074,6 @@ Le montant des restes à payer à fin 2020 (54,6 M€) représente une augmentat
 - au report de solde de 0,42 M€ de 2020 sur 2021 de l’action thématique transversale (ATT) 2019 « Biodiversité et bio-contrôle, Économie circulaire, SYPPRE menée par l’ACTA, et de 0,19 M€ du programme annuel de l’ITAB, les bénéficiaire n’ayant pas pu réunir à temps les justificatifs dans le contexte de crise sanitaire.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1149,7 +1117,6 @@ Les AE non exécutées avant la clôture budgétaire (3,5 M€) correspondent à
 La sous-consommation des CP s'explique par le caractère pluriannuel des projets de recherche, les crédits étant engagés l'année où les projets sont déclarés lauréats, les crédits de paiement se répartissant ensuite sur la durée du projet jusqu'au paiement du solde.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La sous-consommation a été accentuée en 2020, le contexte sanitaire ayant conduit à des retards dans l'exécution ou l'engagement de certains projets.
 
@@ -1188,7 +1155,6 @@ Un premier groupe de 5 ATT a été mis en place depuis 2015 au sein du réseau d
 - « Biodiversité et bio-contrôle » en partenariat avec l’Institut technique du végétal (ARVALIS), l’institut technique de l’horticulture (ASTREDHOR), l’institut français des productions cidricoles (IFPC), l’institut français de la vigne et du vin (IFV) et l’institut technique de l’agriculture biologique (ITAB) ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 - « Économie circulaire » en partenariat avec ASTREDHOR, l’institut français du porc (IFIP), IFV, l’institut de l’élevage (IDELE), l’institut technique des filières avicole, cunicole et piscicole (ITAVI) et l’institut technique de la betterave (ITB) ;
 
@@ -1215,7 +1181,6 @@ En 2020, les appels à projets suivants ont été financés :
 - « recherche technologique pour la compétitivité et la durabilité des filières, de la production à la transformation » : il constitue une évolution de l’appel à projets « recherche finalisée » en ce qui concerne, d’une part, les thématiques, du fait d’une orientation plus marquée sur les questions technologiques (capteurs,outils d’aide à la décision, mesures, etc.) et d’autre part, une ouverture au partenariat avec les instituts techniques agro-industriels afin de favoriser le décloisonnement des activités de recherche des instituts techniques agricoles et des instituts techniques agro-industriels. 11 projets ont été engagés en 2020 pour 2,58 M€ (engagements réels) : les 10 projets lauréats 2020 et 1 projet lauréat d'années antérieures. Les CP (6,09 M€) correspondent aux premiers paiements des projets engagés en 2020, aux seconds versements et soldes de projets lauréats des années antérieures.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - « semences et sélection végétale » : il vise à rapprocher, dans le domaine des semences et de la sélection végétale, la recherche publique et des professionnels du secteur des semences, pour fournir aux entreprises et aux exploitations agricoles un accès rapide aux produits de la recherche en matière d’amélioration variétale. 7 projets ont été financés en 2020 à hauteur de 0,97 M€ en AE (engagements réels). Les CP (0,66 M€) correspondent aux premiers paiements des projets engagés en 2020 et aux seconds versements et soldes de projets lauréats des années antérieures.
 
@@ -1239,7 +1204,6 @@ En 2020, les appels à projets suivants ont été financés :
 Les appels à projets "Innovation et partenariat", "Recherche technologique", "Expérimentation", "Semences et sélection végétale" "Réseaux mixtes technologiques" et "Lutte contre le dépérissement du vignoble", financés par le CAS DAR, s’inscrivent dans le cadre de l’action 3.2 "Soutien aux projets d’innovations collaboratives et territoriales" du volet agricole du grand plan d’investissement (GPI) visant à accompagner le développement des filières de produits agricoles, agroalimentaires, de l’aquaculture et de la pêche et accélérer la transformation de ces secteurs. Dans le prolongement des États généraux de l’alimentation, cette partie du GPI contribue à faciliter l’innovation et accélérer la transformation des secteurs agricole et de l’aquaculture, en réponse aux attentes sociétales, à l’échelle des exploitations et des entreprises, des filières et des territoires.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 L'écart entre la consommation des AE et  la LFI s'explique par le fait que des enveloppes spécifiques ont été réservées à la mise en place de programmes ou projets spécifiques répondant à des thématiques prioritaires, en particulier : 2 M€ pour un programme de recherche et innovation en appui au Plan national de lutte contre les viroses de la betterave, 0,5 M€ pour un projet visant à valider les moyens techniques de la réduction de la dérive, 0,3 M€ pour un projet sur les techniques d'ovosexage. Les crédits de paiement correspondent à 30 % des AE pour les appels à projets « Innovation et Partenariat » et « Recherche Technologique » et "Réseaux mixtes technologiques"qui sont gérés directement par la DGER, « Semences et sélection végétale » gérés par la DGAL (conventionnement direct avec chaque chef de file et premier versement de 30 % des AE) et à 80 % pour les appels à projets "Expérimentation" et "Lutte contre le dépérissement du vignoble" dont la gestion est déléguée à FranceAgriMer.
 
@@ -1278,7 +1242,6 @@ La gestion de la fonction support du programme 776 est réalisée par la DGER.
 Par rapport à la LFI, la prévision des dépenses a fait l'objet d'une nouvelle programmation en cours de gestion et a été établie à 200 000 € pour 2020.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’exécution de 106 561 € en AE et 83 977 € en CP couvrent :
 
@@ -1299,7 +1262,6 @@ Le reliquat de 93 439 € en AE et de 116 023 € en CP est principalement dû :
 - au report de la démarche de refonte du SI en appui des programmes, dans un contexte de crisde la Covid et retard des négociations sur la PAC qui a conduit à décaler le cadrage des orientations du prochain PNDAR.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 47 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 

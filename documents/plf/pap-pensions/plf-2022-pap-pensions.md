@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -130,7 +129,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PENSIONS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -185,7 +183,6 @@ La section n° 1 retrace principalement :
 La section n° 3 retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Pensions Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -206,7 +203,6 @@ Le programme 742, « Ouvriers des établissements industriels de l’État »,
 Le programme 743, « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les dépenses et recettes consacrées aux pensions militaires d’invalidité et des victimes de guerre et à d’autres allocations viagères. En 2020, la dépense du programme représentait 2,8 % de la dépense totale du CAS « Pensions ». Ce taux est décroissant : en 2016, il était de 3,5 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Programme 741
 
@@ -231,7 +227,6 @@ Ces dépenses sont intégralement financées par des recettes propres, provenant
 Trois taux de contribution de l’État-employeur sont distingués, en lien avec les trois actions du programme : un taux « civil », un taux « militaire » et un taux « allocations temporaires d’invalidité ». Les contributions des autres employeurs de fonctionnaires et militaires de l’État, prévues à l’article 46 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’État, à l’article L. 4138-8 du code de la défense et à l’article R. 81 du code des pensions civiles et militaires de retraite, sont réalisées selon un taux aligné depuis 2009 sur le taux
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Pensions Mission 11 -->
 
 « civil » à la charge de l’État. Enfin, les contributions de La Poste et Orange SA pour les fonctionnaires que ces entreprises emploient sont calculées sur la base d’un taux d’équité concurrentiel (TEC).
 
@@ -258,7 +253,6 @@ Au-delà, l’équilibre du FSPOEIE est assuré par une subvention du budget gé
 ### Graphique : Ventilation des dépenses et des recettes du programme 742 en 2020 (M€)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Programme 743
 
@@ -279,7 +273,6 @@ Aux termes de la LOLF, un CAS doit être équilibré à tout instant : l’arti
 L’obligation d’équilibre porte sur l’ensemble du compte. Toutefois, les dépenses de chacun des trois programmes correspondent à des prestations différenciées par la population qu’elles concernent, par leur logique contributive et redistributive et même par leur gestion. De ce fait, les contributions et subventions qui leur sont affectées visent un équilibre pour chaque programme en budgétisation. Les taux de contribution des employeurs du régime de retraite des fonctionnaires de l’État (programme 741) et les subventions des programmes 742 et 743 sont ou peuvent être ajustés chaque année en loi de finances.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Pensions Mission 13 -->
 
 ### Graphique : Montant des dépenses du CAS « Pensions » depuis 2006 (M€ courants)
 
@@ -304,7 +297,6 @@ Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Graphique : Progression des dépenses de pensions civiles et militaires de l’État et du régime des ouvriers d’État entre 1990 et 2020 (et en moyenne par an)
 
@@ -337,7 +329,6 @@ Outre la subvention, la participation de l’État au financement des dépenses 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Pensions Mission 15 -->
 
 Depuis 2015, les taux tiennent compte de la combinaison des augmentations prévues par le décret n°  2012-847 du 2 juillet 2012 (financement de l’élargissement des départs anticipés pour carrière longue), par la réforme des retraites de 2013-2014 (décrets n°2013-1290 du 27 décembre 2013 et n° 2014-1531 du 17 décembre 2014 concrétisant l’augmentation de la cotisation déplafonnée à la Cnav de 0,05 point prévue pour 2015, 2016 et 2017) et par les accords Agirc-Arrco du 13 mars 2013 et du 30 octobre 2015.
 
@@ -358,7 +349,6 @@ La loi de finances initiale pour 2006 a doté le CAS Pensions, à sa création, 
 Le solde cumulé du CAS Pensions prévu en fin d'année 2021 permet ainsi d'assurer formellement le respect de l'obligation d'équilibre fixée par l'article 21-II de la LOLF, son niveau étant situé au-dessus du seuil minimal mentionné dans les recommandations de la Cour des comptes et des rapports parlementaires. L’écart de progression des dépenses de pensions et des recettes de cotisations mettra fin à l’augmentation du solde cumulé du CAS Pensions à moyen terme, les premières étant plus dynamiques que les secondes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -379,7 +369,6 @@ Le solde cumulé du CAS Pensions prévu en fin d'année 2021 permet ainsi d'assu
 (+ : excédent ; - : charge)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Pensions Mission 17 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -464,7 +453,6 @@ Le solde cumulé du CAS Pensions prévu en fin d'année 2021 permet ainsi d'assu
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Pensions Mission 19 -->
 
 ### Justification des recettes affectées à la section n° 1 (programme 741) :
 
@@ -489,7 +477,6 @@ A l'issue de la période de convergence prévue à l'article 42 de la loi n° 20
 Les différentes lignes 1, 2, 3, 4, 5, 10, 11 et 14 précisent l’origine des recettes selon l’employeur des agents. Leur montant tient compte de l’exonération de cotisation salariale des rémunérations d’heures supplémentaires, en application de la loi n° 2018-1213 du 24 décembre 2018 portant mesures d'urgence économiques et sociales et du décret n° 2019-133 du 25 février 2019 portant application aux agents publics de la réduction de cotisations salariales et de l'exonération d'impôt sur le revenu au titre des rémunérations des heures supplémentaires ou du temps de travail additionnel effectif.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 La recette de la ligne 7 correspond au surplus de retenues pour pensions acquittées en raison des primes et indemnités ouvrant droit à pension (ce surplus correspond à l’application d’un taux de cotisation majoré aux primes mais aussi à la rémunération indiciaire des agents concernés).
 
@@ -520,7 +507,6 @@ La ligne 6 correspond aux cotisations salariales des fonctionnaires d’Orange S
 La ligne 26 retrace le versement par Orange de sa contribution employeur libératoire, prévue à l’article 30 de la loi n° 90-568 du 2 juillet 1990 relative à l’organisation du service public de La Poste et à France Télécom. La population de fonctionnaires de ces deux anciens monopoles est fermée, les cotisations et les contributions pour pensions sont décroissantes.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Pensions Mission 21 -->
 
 Le taux d'équité concurrentielle (TEC) est établi selon les règles définies à l’article 3 du décret n° 97-139 du 13 février 1997 relatif aux modalités de détermination et de versement de la contribution employeur à caractère libératoire mise à la charge de France Télécom. Ce taux, calculé sur la base des masses salariales et prestations sociales déclarées par Orange, inclut désormais les risques non communs, en application du c de l’article 30 de la loi n°  90-568 du 2 juillet 1990 modifié par l’article 20 de la loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012. Après 47,70  % en 2019 et 48,85 % en 2020, le TEC s'est établi 50,60 % en 2021, ce niveau est également retenu pour l’estimation des recettes 2022.
 
@@ -551,7 +537,6 @@ La recette de la ligne 47 correspond aux retenues pour pensions supplémentaires
 Ces lignes correspondent aux contributions de l’État employeur pour les militaires (essentiellement les ministères des Armées et de l’Intérieur). La contribution dont doit s’acquitter l’État employeur au titre des militaires est prévue par l’article L. 61 du code des pensions civiles et militaires de retraite. Son taux est stable depuis 2013, à 126,07  % de la solde indiciaire brute pour les militaires.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 Les prévisions de recettes pour 2022 s'établissent à 10 260 M€, contre 10 111 M€ en loi de finances pour 2021 et 10 134 M€ en exécution 2020.
 
@@ -582,7 +567,6 @@ La prévision de recettes pour 2022 s'établit à 450 M€, contre 488 M€ en l
 Ces lignes correspondent depuis 2011 aux versements du Fonds de solidarité vieillesse (FSV), créé par la loi n° 93-936 du 22 juillet 1993. Cet établissement public de l’État à caractère administratif, qui a pour mission de financer les avantages vieillesse à caractère non contributif relevant de la solidarité nationale, prend en charge les dépenses liées à diverses allocations, dont l’allocation de solidarité aux personnes âgées (ASPA, ex-minimum vieillesse). La recette venant du FSV est marginale, de l’ordre de 1,2 M€ par an.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Pensions Mission 23 -->
 
 #### Transferts de compensation inter-régimes (lignes 65+66) :
 
@@ -619,7 +603,6 @@ En 2022, les cotisations salariales devraient s’élever à 75 M€, contre 82
 La contribution employeur est assise sur les mêmes éléments de rémunération que la cotisation salariale. Depuis le 1er janvier 2012, son taux progresse au même rythme que le taux global de cotisation dans les régimes de droit commun, pour un salarié non cadre dont les revenus sont inférieurs au plafond de la première tranche Arrco, conformément à l’article 1er du décret n° 2008-1328 modifié du 15 décembre 2008. Ainsi, ce taux est passé de 33 % au 1er janvier 2011 à 35,01 % en 2019. Pour 2022, il devrait rester fixé à 35,01 %, et le montant des contributions employeurs devrait être de 238 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 #### Contributions de l’État au programme 742 (ligne n° 72) :
 
@@ -658,7 +641,6 @@ Les recettes inscrites sur les lignes 83 et 85 correspondent à des versements i
 Il n’y a pas de recette inscrite sur la ligne 84 car cette ligne correspond à d’éventuels indus de pension qui ne proviendront pas de versements du budget général. Les montants attendus pour 2022 s'élèvent à près de 0,8 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Pensions Mission 25 -->
 
 #### Financement des pensions des cultes d’Alsace-Moselle (lignes 89 à 90) :
 
@@ -681,7 +663,6 @@ La recette inscrite en ligne 93 correspond à un versement inscrit en dépenses 
 La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses du programme du budget général n° 195 « Régimes de retraite des mines, de la Seita et divers » de la mission « Régimes sociaux et de retraite ». Une recette de 0,09 M€ est attendue pour 2022.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -711,7 +692,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Pensions Mission 27 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -739,7 +719,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -778,7 +757,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -807,7 +785,6 @@ La gestion budgétaire du CAS Pensions fait l’objet d’un examen annuel par l
 La mise en place du CAS Pensions permet d’identifier les engagements viagers qui ne figurent pas au bilan de l’État. Ils sont indiqués, chaque année, en annexe au projet de loi de règlement, dans le compte général de l’État, au titre des engagements hors bilan. Le calcul des engagements de l’État et du besoin de financement actualisé est réalisé par le modèle Pablo de projection à long terme du régime des retraites de l’État qui a fait l’objet d’un examen spécifique par la Cour des comptes dans le cadre de la certification des comptes de l’État.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION STRATÉGIQUE Programme n° 741 d'invalidité 31 -->
 
 L’efficience de la gestion des retraites et de la qualité du service rendu aux agents en activité ou retraités sont les principaux objectifs de progrès. Aujourd'hui, toutes les pensions sont liquidées par le SRE sur la base des comptes individuels de retraite (CIR), mis à jour par les employeurs. D'où des gains d’emplois importants sur le traitement global des pensions, en rendant inutile la reconstitution systématique des carrières au moment du départ en retraite, et en améliorant la qualité et la disponibilité des informations utilisées dans le cadre du droit à l’information retraite des usagers. Les dispositifs permettant de libérer les employeurs des activités retraite sont totalement déployés : l’offre employeur apporte l’appui nécessaire aux ministères pour conduire leurs activités RH, en particulier l'alimentation et la fiabilisation des CIR ou la radiation des cadres. Les employeurs peuvent s'appuyer sur l'offre de services aux employeurs (OSE) développée par le SRE depuis 2019 pour les accompagner dans leur démarche de qualité des comptes. L’OSE propose ainsi aux responsables et gestionnaires RH et pensions un accompagnement réglementaire et technique, décliné en six axes : formation, appui réglementaire, besoins informatiques, qualité des comptes, restitution de données et animation de la communauté de travail.
 
@@ -822,7 +799,6 @@ Le périmètre métier des services accompagnés a été élargi en 2020. Si les
 Le SRE participe à l’accroissement et à l’amélioration des services proposés par l’ensemble des régimes de retraites sur info-retraite.fr dont les versions successives du simulateur M@rel qui couvrira progressivement les populations spécifiques de la fonction publique de l’État. Le dernier lot, mis en service en juillet 2020, offre désormais la possibilité de demander en ligne la pension de réversion pour l’ensemble des régimes. Cette fonctionnalité a été développée par le SRE en association avec la Caisse des dépôts et consignations (CDC).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Dans une logique de rationalisation des infrastructures informatiques et de coopération inter-régimes, un projet de mutualisation des systèmes d’information concernant la tenue des comptes individuels, la liquidation et le paiement des pensions a été lancé avec la CDC en 2019.
 
@@ -849,7 +825,6 @@ Les ministères employeurs assurent la gestion de leurs crédits de personnel (t
 ### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -888,7 +863,6 @@ Le résultat correspond au coût moyen d’un ressortissant du régime, exprimé
 Le sous-indicateur « coût de gestion global d’un ressortissant du régime des PCMR » prend en compte, outre les données retenues dans le sous-indicateur, les données d’effectifs dédiés dans chacun des ministères et organismes employeurs. Ces données sont obtenues annuellement par le SRE auprès des employeurs, avec une validation des valeurs à haut niveau au sein de chaque administration. Ainsi, un coût complet de gestion du régime des PCMR peut être déterminé. Il est établi comme suit :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 dépenses complètes du SRE au titre des PCMR + dépenses complètes des CGR au titre des PCMR + dépenses en amont au titre des PCMR
 
@@ -932,7 +906,6 @@ A compter du PAP 2019, la part annuelle des effectifs et des coûts salariaux de
 En raison de la suppression de l’exercice de comptabilité d’analyse des coûts des Rapports Annuels de Performance (RAP) par modification du décret GBCP du 24/09/2018, les déversements externes du programme 218 « Conduite et pilotage des politiques économiques et financières » vers le programme 156 cessent à partir des résultats de l’année 2018.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 35 -->
 
 À compter de 2014, les coûts exposés par les employeurs pour préparer les dossiers de retraite puis, avec la progression de la réforme de la gestion des pensions, consacrer des effectifs à des activités en rapport avec la retraite des fonctionnaires au sein de l’État, sont inclus dans un sous-indicateur, conformément à la demande parlementaire, mais avec le risque d’instabilité propre à une procédure récente.
 
@@ -977,7 +950,6 @@ La comparaison avec des coûts de gestion qui seraient construits de manière si
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1008,7 +980,6 @@ L’action sur les coûts du SRE est étroitement liée à la mise en œuvre de 
 La concentration du réseau, prévue aux 1er janvier 2022 et 2023, qui ramènera le nombre de Centre de gestion des retraites de 17 à 5 avec 3 antennes, et le nombre de Centre de service retraite de 2 à 1, ainsi que les efforts réguliers de simplification des procédures devrait également permettre de réduire les coûts de gestion des retraites de l'État.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 37 -->
 
 ### OBJECTIF
 
@@ -1045,7 +1016,6 @@ Source des données : direction du budget / DGFiP - Service des retraites de l'�
 La dégradation des indicateurs de performance liés à la prévision des dépenses de pensions, observée à partir de 2020, est due aux impacts de la crise sanitaire notamment la surmortalité constatée depuis mars 2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1074,7 +1044,6 @@ La dégradation des indicateurs de performance liés à la prévision des dépen
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 39 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1101,7 +1070,6 @@ La dégradation des indicateurs de performance liés à la prévision des dépen
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p040-t226 pages=40 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1120,7 +1088,6 @@ La dégradation des indicateurs de performance liés à la prévision des dépen
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1138,7 +1105,6 @@ La dégradation des indicateurs de performance liés à la prévision des dépen
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1165,7 +1131,6 @@ La dégradation des indicateurs de performance liés à la prévision des dépen
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1214,7 +1179,6 @@ Cette augmentation s’explique par les éléments suivants :
 - +492 M€ au titre des révisions et des revalorisations de pensions de retraite au 1 er janvier et des pensions d’invalidité au 1er avril 2022.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p044-t120 pages=44 -->
 | Civils, en M€ | N=2020 › Exécution | N=2021 › Prévision actualisée | N=2022 › PAP |
@@ -1248,7 +1212,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) correspondent aux c
 Enfin, les autres dépenses correspondent, entre autres, aux remboursements aux agents des cotisations salariales acquittées à tort, remboursements aux employeurs des contributions acquittées à tort, frais de justice et intérêts moratoires. Elles sont prévues à 7 M€ pour 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 45 -->
 
 <!-- tableau id=p045-t151 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1303,7 +1266,6 @@ Les dépenses de pensions militaires sont estimées à 9 774 M€ pour 2021 co
 - effets des révisions et des revalorisations de pensions de retraite au 1er janvier et d’invalidité au 1er avril 2022. : +117 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p046-t114 pages=46 -->
 | Militaires, en M€ | N=2020 › Exécution | N=2021 › Prévision actualisée | N=2022 › PAP |
@@ -1350,7 +1312,6 @@ Enfin, les autres dépenses sont prévues à 0,55 M€ pour 2022.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 47 -->
 
 ### ACTION 0,2 %
 
@@ -1394,7 +1355,6 @@ La charge liée aux allocations temporaires d’invalidité (ATI) est attendue �
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1437,7 +1397,6 @@ Ce programme est structuré en 4 actions (l’action 2 ayant été supprimée à
 Action n° 5 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 51 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1456,7 +1415,6 @@ Action n° 5 : Rentes accidents du travail des ouvriers civils des établisseme
 ### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1499,7 +1457,6 @@ Les prévisions de coûts du processus de contrôle liquidation sont établies �
 Les prévisions 2021 et 2022 du coût unitaire d’un contrôle de liquidation à 332 € sont supposées stables et en deçà de 2020 compte tenu de l’ajustement des moyens au vu de la baisse pour ces deux années des prévisions de départs (1 939 départs annuels en 2021 et 1 906 en 2022 contre 1 979 en 2020).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 53 -->
 
 ### INDICATEUR 1.2 – Dépenses de gestion pour 100€ de pension
 
@@ -1544,7 +1501,6 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 - à long terme, elles peuvent faire l’objet de remises gracieuses ou d’admissions en non-valeur, inscrites comme charges au budget du régime, ce qui, mécaniquement, accroît également le besoin de subvention.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.1 – Taux de récupération des indus et trop-versés
 
@@ -1589,7 +1545,6 @@ Ce contexte implique donc une connaissance fine de l’évolution des dépenses 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 55 -->
 
 Précisions méthodologiques
 
@@ -1606,7 +1561,6 @@ L'écart de prévision pour 2021 tient principalement à une révision à la bai
 Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-2 370 entre 2021 et 2023), la chronique des dépenses de pension présentée sur la période 2021-2023, est en hausse sous l'effet notamment de l'augmentation pour la même période du niveau de la pension moyenne, pour les pensions de droit direct d'une part (+77 € mensuels) et, pour les pensions de droit dérivé d'autre part (+36 € mensuels).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1637,7 +1591,6 @@ Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-2 37
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 57 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1666,7 +1619,6 @@ Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-2 37
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p058-t226 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1681,7 +1633,6 @@ Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-2 37
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1700,7 +1651,6 @@ Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-2 37
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1727,7 +1677,6 @@ Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-2 37
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1776,7 +1725,6 @@ En 2022, les dépenses de pension devraient s’élever à 1 869,5 M€ :
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p062-t160 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1827,7 +1775,6 @@ Ces dépenses sont retracées dans le compte prévisionnel pour 2022 du FSPOEIE 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 63 -->
 
 Cette action retrace les dépenses de gestion administrative du FSPOEIE, c’est-à-dire les frais facturés par la Caisse des dépôts et consignations au titre de sa gestion du FSPOEIE. Les frais engagés sont évalués à partir des données prévisionnelles d’activité qui servent à déterminer les moyens nécessaires à la gestion. Les charges sont estimées sur la base d’hypothèses dont l’inflation (08 % en 2022), et les taux de contribution employeur au CAS Pensions (stables à 74,28 % pour la retraite et 0,32 % pour l’ATI).
 
@@ -1873,7 +1820,6 @@ Pour 2022, le montant total de la dépense est prévu à 53 647 940 €, dont 53
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p064-t173 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1898,7 +1844,6 @@ Pour 2022, le montant total de la dépense est prévu à 53 647 940 €, dont 53
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1935,7 +1880,6 @@ Ce programme fait intervenir plusieurs gestionnaires et comptables :
 - l’Association pour la prévoyance collective (APC), qui assure la gestion, pour le compte de l’État, des allocations sur-complémentaires de retraite versées à certains anciens agents de l’ORTF non-journalistes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION STRATÉGIQUE Programme n° 743 67 -->
 
 ### Structuration en actions
 
@@ -1960,7 +1904,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 Les deux premières actions représentent 98 % des crédits du programme. La dépense du programme est en diminution tendancielle en raison de la baisse des effectifs des populations bénéficiaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1997,7 +1940,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 69 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2032,7 +1974,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p070-t226 pages=70 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2049,7 +1990,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 71 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2071,7 +2011,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2102,7 +2041,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2136,7 +2074,6 @@ De même, l’article R. 150 du code précité prévoit que la concession de la
 Au 31 décembre 2020, 119 415 légionnaires et médaillés militaires perçoivent un traitement. Un grand nombre d’ayants droit de la Légion d’honneur ne demandent pas leur traitement et, parmi ceux qui le font, nombreux sont ceux qui le reversent à la société d’entraide des membres de la Légion d’honneur. Pour 2022, la prévision de dépense s’établit à 0,8 M€, montant stable depuis plusieurs années.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le programme n° 129 Coordination du travail gouvernemental, placé sous la responsabilité du Premier ministre, prévoit les crédits nécessaires au financement de ces traitements.
 
@@ -2174,7 +2111,6 @@ Le programme n° 169 Reconnaissance et réparation en faveur du monde combattan
 Le montant inscrit en dépenses de fonctionnement, 0,1 M€, correspond aux intérêts moratoires payés par l’État en cas de condamnation judiciaire et pris en charge directement par le programme 743.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 75 -->
 
 <!-- tableau id=p075-t173 pages=75 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2218,7 +2154,6 @@ Ce régime bénéficie, au 31 décembre 2020, à 885 personnes. Pour 2022, la pr
 Le programme n° 216 Conduite et pilotage des politiques intérieures placé sous la responsabilité du ministre de l’Intérieur et inscrit au sein de la mission Administration générale et territoriale de l’État, prévoit les crédits nécessaires au financement de ces pensions.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p076-t126 pages=76 -->
 | ÉLÉMENTS DE LA DÉPENSE PAR NATURE › Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
@@ -2258,7 +2193,6 @@ Au 30 juin 2021, 5 439 allocations sont en paiement  par l’Office national de
 Le programme n° 169 Reconnaissance et réparation en faveur du monde combattant, placé sous la responsabilité du ministre des armées, intègre les crédits nécessaires au financement de ces dépenses et l’ONAC prend en charge le paiement des allocations, pour le compte de l’État.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 77 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2309,7 +2243,6 @@ Afin de financer ces pensions, l’État verse à la CDC une subvention. Le prog
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cette action retrace les dépenses de pensions d’invalidité et de réversion, les allocations et rentes d’invalidité, les rentes de réversion et de pensions temporaires d’orphelins, dues au titre du régime d’indemnisation spécifique des sapeurs-pompiers volontaires et garanties par la loi n° 91-1389 du 31 décembre 1991 relative à la protection sociale des sapeurs-pompiers volontaires en cas d’accident survenu ou de maladie contractée en service.
 
@@ -2351,7 +2284,6 @@ Depuis le 1er janvier 2014, le programme n° 161 Sécurité civile relevant de 
 Le financement de ces deux catégories de pensions s’effectue à partir de crédits inscrits au programme n° 195 Régime de retraite des mines, de la SEITA et divers de la mission Régimes sociaux et de retraite.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 79 -->
 
 <!-- tableau id=p079-t150 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

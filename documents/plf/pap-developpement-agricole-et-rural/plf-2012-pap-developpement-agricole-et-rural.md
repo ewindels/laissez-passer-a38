@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -85,7 +84,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Développement agricole et rural Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -100,7 +98,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -120,7 +117,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Développement agricole et rural 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -137,7 +133,6 @@ La taxe due par les agriculteurs au titre de l’article 302 bis MB du code gén
 Le niveau de collecte de la taxe constaté annuellement est étroitement lié à l'évolution de l'activité économique du secteur agricole.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -155,7 +150,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Développement agricole et rural 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -175,7 +169,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 # PROGRAMME 775
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 Développement et transfert en agriculture Programme n° 775 13 -->
 
 ### PROGRAMME 775
 
@@ -192,7 +185,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -223,7 +215,6 @@ Cet objectif se décline dans les cinq axes prioritaires suivants :
 - promouvoir un développement rural basé sur des coopérations inter-organismes et inter-réseaux (projets rassemblant des organismes techniques agricoles et des organismes à vocation territoriale, innovation dans les méthodes de développement, etc.).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 775 Développement et transfert en agriculture 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -232,7 +223,6 @@ Cet objectif se décline dans les cinq axes prioritaires suivants :
 ### INDICATEUR 1.1 Part d’ETP consacrée aux 3 actions prioritaires du PNDAR contribuant directement au développement durable, par les organismes bénéficiaires du programme 775
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -259,7 +249,6 @@ Cet objectif se décline dans les cinq axes prioritaires suivants :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 775 Développement et transfert en agriculture 17 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -284,7 +273,6 @@ Cet objectif se décline dans les cinq axes prioritaires suivants :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -299,7 +287,6 @@ Cet objectif se décline dans les cinq axes prioritaires suivants :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 775 Développement et transfert en agriculture 19 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -320,7 +307,6 @@ Action n° 01 (99,82 %)
 Action n° 02 (0,18 %)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -361,7 +347,6 @@ Le ministre de l’Agriculture, de l’alimentation, de la pêche, de la ruralit
 - les services du ministère qui élaborent la politique de développement agricole et rural et contrôlent la pertinence des projets au regard des orientations définies.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 775 Développement et transfert en agriculture 21 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -370,7 +355,6 @@ ACTION n° 01 : Développement et transfert
 ACTION n° 02 : Fonction support
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -399,7 +383,6 @@ Cette action est structurée en quatre dispositifs :
 Cette action porte les crédits de fonctionnement afférents à l’action précédente. Ces crédits financent la logistique de fonctionnement (déplacements, réunions, stages, formations, communication) ainsi que l’ensemble des frais engagés pour les travaux d’évaluation des programmes et des projets (comités scientifiques, …) ou pour le contrôle de l’utilisation des crédits par les corps de contrôle de l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 775 Développement et transfert en agriculture 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -422,7 +405,6 @@ Précisions méthodologiques
 Mode de calcul : Part d’ETP consacrée aux trois actions prioritaires du PNDAR rapportée au nombre total d’ETP consacrés à la mise en œuvre des programmes de développement agricole et rural (PDAR). Le numérateur tient compte du nombre d’ETP consacrés par les organismes bénéficiaires du programme 775 aux trois actions suivantes du PNDAR : « Améliorer l’efficience des intrants dans les productions animales et végétales », « Concevoir des systèmes optimisant les ressources propres des exploitations (eau, sol, biodiversité) » et « Développer l’agriculture biologique et organiser ses filières ». Le dénominateur comptabilise le nombre total d’ETP consacrés à la mise en œuvre des programmes de développement agricole et rural par les organismes bénéficiaires du programme 775. Cet indicateur a été introduit en PLF 2011. Sources des données : Direction générale des politiques agricole, agro-alimentaire et des territoires (DGPAAT) – Ministère de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l'aménagement du territoire. Les données sont issues du logiciel DARWIN dans lequel les organismes exécutant des programmes pluriannuels cofinancés par le programme 775 inscrivent annuellement les informations concernant leurs programmes prévisionnels et réalisés. Les chambres d’agriculture, l’APCA, Coop de France et les ONVAR renseignent le logiciel DARWIN depuis 2009 sous le contrôle de la DGPAAT – Service de la forêt, de la ruralité et du cheval. Les données enregistrées sur la base de données DARWIN permettent au service de calculer le ratio correspondant à l’indicateur. Explication des prévisions : La hausse prévue de la valeur de l’indicateur fera suite à la montée en charge des priorités du MAAPRAT consacrées à la réduction des intrants et au développement de l’agriculture biologique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -437,7 +419,6 @@ Mode de calcul : Part d’ETP consacrée aux trois actions prioritaires du PNDAR
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -479,7 +460,6 @@ Les crédits de l’action 2 sont engagés et payés la même année.
 Dans l’évaluation des restes à payer, il est fait l’hypothèse que la totalité des crédits de paiement disponibles en 2011 sera consommée, sachant que le rythme de la gestion des programmes d’actions implique vraisemblablement la présence d’un report de crédits de paiement à caractère frictionnel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -523,7 +503,6 @@ Le programme « Développement et transfert en agriculture » est mis en œuvre 
 - les programmes pluriannuels établis par les chambres régionales d'agriculture (39 616 750 €), coordonnés par l'association permanente des chambres d’agriculture (APCA) : les chambres d’agriculture doivent, sur des thématiques resserrées, assurer le pilotage de projets territoriaux permettant de développer des pratiques collectives et nouvelles d'appropriation des innovations et en assurer une diffusion auprès des agriculteurs ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 27 -->
 
 - les programmes pluriannuels de Coop de France, qui coordonne l'action des fédérations régionales des coopératives et des organismes nationaux à vocation agricole et rurale (ONVAR), doivent veiller à la détection des pratiques innovantes des agriculteurs et à leur diffusion au sein de leurs réseaux (6 000 000 €).
 
@@ -570,7 +549,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 # PROGRAMME 776
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 Recherche appliquée et innovation en agriculture Programme n° 776 29 -->
 
 ### PROGRAMME 776
 
@@ -587,7 +565,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -614,7 +591,6 @@ Ces travaux se dérouleront parallèlement à l’axe de pilotage qualitatif ret
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l’évolution qualitative
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 776 Recherche appliquée et innovation en agriculture 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -641,7 +617,6 @@ Ces travaux se dérouleront parallèlement à l’axe de pilotage qualitatif ret
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -666,7 +641,6 @@ Ces travaux se dérouleront parallèlement à l’axe de pilotage qualitatif ret
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 776 Recherche appliquée et innovation en agriculture 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -681,7 +655,6 @@ Ces travaux se dérouleront parallèlement à l’axe de pilotage qualitatif ret
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -702,7 +675,6 @@ Action n° 01 (99,28 %)
 Action n° 02 (0,72 %)
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 776 Recherche appliquée et innovation en agriculture 35 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -731,7 +703,6 @@ ACTION n° 01 : Recherche appliquée et innovation
 ACTION n° 02 : Fonction support
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -782,7 +753,6 @@ Pour la mise en œuvre des programmes pluriannuels des instituts techniques agri
 - Développer les nouvelles techniques d’information et de communication et les outils d’aide à la décision.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 776 Recherche appliquée et innovation en agriculture 37 -->
 
 Dans le prolongement du contrat d’objectifs, les ITA ont établi chacun un programme pluriannuel donnant les grands axes des travaux à conduire sur la période considérée. Soumis à l’avis d’un comité scientifique et technique constitué d’experts indépendants, et à l’approbation de la direction générale de l’enseignement et de la recherche, ils ont été arrêtés après examen et prise en compte des observations.
 
@@ -805,7 +775,6 @@ Cette action porte les crédits de fonctionnement afférents aux actions précé
 - des frais permettant la préparation et le suivi des programmes de développement agricole et rural, dont notamment la maintenance d’une base de données informatique pour la gestion des dossiers.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -839,7 +808,6 @@ Précisions méthodologiques
 Sources des données : Sous-indicateur sur les appels à projets : DGER.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 776 Recherche appliquée et innovation en agriculture 39 -->
 
 Sous-indicateur sur les programmes pluriannuels : base de données de suivi du CAS-DAR.
 
@@ -848,7 +816,6 @@ Définition de l’indicateur : Sous-indicateur sur les appels à projets : le p
 Explication des prévisions : Sous-indicateur sur les appels à projets : le calcul des prévisions et cible correspond à un projet supplémentaire par an, en lien avec un RMT ou une UMT, retenu au titre des appels à projets, à montant moyen par projet constant. La cible 2013 a été revue par rapport aux prévisions initiales (62 % au lieu de 75 %) pour tenir compte de la réalisation 2010. Sous-indicateur sur les programmes pluriannuels : l’augmentation de la valeur du sous-indicateur intervient du fait d’actions nouvelles, ou du renforcement d’actions existantes, qui prennent principalement en compte les problématiques de développement durable ; leur financement est alors comptabilisé au numérateur du sous-indicateur. Les prévisions et cibles correspondent à un transfert au sein des programmes pluriannuels, et sur la durée du contrat d’objectif, d’un million d’euros en faveur de ces actions, soit une évolution annuelle du sous-indicateur de + 0,5pt (deux cent mille euros par an).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -863,7 +830,6 @@ Explication des prévisions : Sous-indicateur sur les appels à projets : le cal
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 <!-- tableau id=p041-t173 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -901,12 +867,10 @@ Explication des prévisions : Sous-indicateur sur les appels à projets : le cal
 Le montant des engagements non couverts par des CP au 31/12/2011 correspond aux programmes de développement agricole et rural des instituts techniques agricoles et à leurs actions d’accompagnement ainsi qu’aux projets pluriannuels sélectionnés dans le cadre d’appel à projets. Ce montant diminue de 8 348 717 €, grâce à la mise en œuvre d’un agenda des appels à projets plus resserré.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Il est fait dans cette évaluation l’hypothèse que la totalité des crédits de paiement disponibles en 2011 sera consommée, sachant que le rythme de la gestion des appels à projets et des programmes d’actions implique vraisemblablement la présence d’un report de crédits de paiement à caractère frictionnel.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -968,7 +932,6 @@ En complément des programmes pluriannuels, le CAS DAR soutient des actions corr
 ### environnementales ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### - la nécessité d'adapter rapidement les structures et les activités de production à une évolution technologique ou
 
@@ -995,7 +958,6 @@ L’objectif est de favoriser l'innovation en vue de répondre aux enjeux de per
 - agriculture et changements climatiques. Cet appel à projets est, par ailleurs, ouvert aux projets présentés par les réseaux mixtes technologiques (RMT) pour des thématiques innovantes en cohérence avec leurs objectifs. Les opérations financées sont choisies après évaluation par un jury.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 <!-- tableau id=p045-t183 pages=45 -->
 - **Titre** : ACTION n° 02 : Fonction support

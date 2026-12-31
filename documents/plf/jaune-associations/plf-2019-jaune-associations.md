@@ -60,7 +60,6 @@ errata: []
 # Présentation générale s associations
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2019 5 -->
 
 PRESENTATION GENERALE
 
@@ -77,7 +76,6 @@ Cette annexe « jaune » est constituée de deux documents , le présent documen
 # Orientations stratégiques
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 ORIENTATIONS STRATEGIQUES 7 -->
 
 ### POLITIQUE NATIONALE EN FAVEUR DU SECTEUR ASSOCIATIF
 
@@ -112,7 +110,6 @@ Bâtir une politique la vie associative.
 Enfin, libérer les énergies associatives à travers des propositions facilitant la mission et les activités des associations tant par la simplification que par de nouveaux leviers.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 ORIENTATIONS STRATEGIQUES PLF 2019 -->
 
 ANALYSE STATISTIQUE FINANCIER ÉTAT EN FAVEUR DES ASSOCIATIONS
 
@@ -139,7 +136,6 @@ professionnelle des adultes (AFPA1).
 [^1]: 1 L'association nationale pour la formation professionnelle est devenue l'Agence nationale pour la formation professionnelle au 1er
 
 <!-- p. 10 -->
-<!-- entete-page: 10 ORIENTATIONS STRATEGIQUES PLF 2019 -->
 
 #### REPARTITION DES MONTANTS VERSES PAR POLITIQUE PUBLIQUE
 
@@ -156,7 +152,6 @@ Les missions "Sport, jeunesse et vie associative", "Culture" et "Politique des t
 Le montant moyen par versement à une association ou à un de ses établissements au niveau des programmes varie considérablement selon les missions, all routier" à plus de 777 100 enseignement supérieur troisième montants moyens les plus élevés, tandis que les missions "Anciens combattants, mémoire et liens avec la nation Conseil et contrôle de l'état les plus faibles après la mission "contrôle de la circulation et du stationnement routier".
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 ORIENTATIONS STRATEGIQUES 11 -->
 
 #### REPARTITION GEOGRAPHIQUE DES ASSOCIATIONS OU DE LEURS ETABLISSEMENTS BENENFICIAIRES
 
@@ -231,7 +226,6 @@ Non calculé Non déterminé (entreprises)
 à la consommation, hors tabac)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 ORIENTATIONS STRATEGIQUES PLF 2019 -->
 
 <!-- tableau id=p012-t113 pages=12 -->
 | Numéro | Impôt | Dépense fiscale | Prévision PLF 2018 | Nombre de bénéficiaires de la mesure |
@@ -258,7 +252,6 @@ Non calculé Non déterminé (entreprises)
 # Politiques ministérielles de subventionnement
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT 15 -->
 
 ### TOUS MINISTERES : ACTION SOCIALE EN FAVEUR DES PERSONNELS
 
@@ -297,7 +290,6 @@ Les programmes 167 et 169, relevant de la mission « Anciens combattants, mémoi
 La direction des patrimoines, de la mémoire et des archives (DPMA) verse des subventions aux associations dans le e programme a ainsi versé 662 subventions en 2017, pour un total 2,2 parlementaire.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT PLF 2019 -->
 
 sont de nature très diverse : cérémonies commémoratives, représentations théâtrales, expositions, projets
 
@@ -336,7 +328,6 @@ En 2017, 134 subventions ont été versées pour un montant total de 3,6
 -de-s marins de Lorient et de la mission laïque française pour un montant total de 0,05 Société nationale de sauvetage en mer à hauteur de 1 u total, le programme a versé 1370 subventions en 2017.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT 17 -->
 
 ### MINISTERE DE LA COHESION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITES TERRITORIALES
 
@@ -379,7 +370,6 @@ La simplification des procédures administratives, notamment pour les associatio
 guichet unique instruction et programmation partagée référent unique 2018-727 du 10 août 2018 pour un État
 
 <!-- p. 18 -->
-<!-- entete-page: 18 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT PLF 2019 -->
 
 #### Soutien aux associations des QPV
 
@@ -422,7 +412,6 @@ financements.
 2
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT 19 -->
 
 70 % ont au moins un bénévole et 50 % ont 10 bénévoles ;
 
@@ -461,7 +450,6 @@ ales agréées, et disposant parfois de leur propre agrément, délivré au nive
 [^3]: 3 Rapport d'information de M. Daniel RAOUL, fait au nom de la commission des finances n° 128 (2016-2017) - 17 novembre 2016 « Le contrat adultes-relais, un dispositif de la politique de la ville à préserver »
 
 <!-- p. 20 -->
-<!-- entete-page: 20 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT PLF 2019 -->
 
 #### Présentation des associations de consommateurs agréées
 
@@ -502,7 +490,6 @@ Une majorité de ces subventions est destinée au fonctionnement des restaurants
 -culturels ectifs et de moyens définissant pour chaque association les objectifs et les indicateurs ainsi que les moyens financiers humains et matériels qui leur sont accordés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT 21 -->
 
 ### MINISTERE DE L'ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
@@ -537,7 +524,6 @@ Il soutient aussi des associations au service de la coopér le domaine de la gou
 iation étudiante car leurs responsables et gestionnaires sont étudiants, leurs objectifs visent à animer la vie étudiante, leur action est destinée aux étudiants (réalisation de projets civiques, culturels ou de solidarité).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT PLF 2019 -->
 
 Les relations partenariales en
 
@@ -570,7 +556,6 @@ Par ailleurs, en 2017
 érieur (AFI).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT 23 -->
 
 ### MINISTERE DE LA JUSTICE
 
@@ -613,7 +598,6 @@ domaines de la prévention, de la promotion de la santé, de la qualité et de l
 la politique nationale de santé dans le but de
 
 <!-- p. 24 -->
-<!-- entete-page: 24 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT PLF 2019 -->
 
 La DGS finance essentiellement des actions de prévention des risques et des maladies chroniques. Le subventionnement de la DGS est m , notamment pour la réalisation
 
@@ -646,7 +630,6 @@ Par ailleurs, le CNDS, établissement public bénéficiant de ressources affect�
 sportive (en 2017, un montant de attribué au total aux associations sportives nationales et locales).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 POLITIQUES MINISTERIELLES DE SUBVENTIONNEMENT 25 -->
 
 ### MINISTERE DE LA TRANSITION ECOLOGIQUE ET SOLIDAIRE
 
@@ -679,7 +662,6 @@ Dans le cadre de ses missions de soutien État et conformément au titre 1er du 
 # Description de la liste des associations subventionnées
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 27 -->
 
 DESCRIPTION DE LA LISTE DES ASSOCIATIONS SUBVENTIONNEES
 
@@ -710,7 +692,6 @@ répertoire des établissements), pour des associa 4 au répertoire des entrepri
 [^4]: 4 Les établissements situés dans les collectivités des outre-
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF 2019 -->
 
 DESCRIPTION DE LA LISTE DES ASSOCIATIONS SUBVENTIONNEES
 
@@ -760,7 +741,6 @@ DESCRIPTION DE LA LISTE DES ASSOCIATIONS SUBVENTIONNEES
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 29 -->
 
 DESCRIPTION DE LA LISTE DES ASSOCIATIONS SUBVENTIONNEES
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLF 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -161,7 +158,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 La troisième section comporte une unique action : « Prêts à la société concessionnaire de la liaison express entre Paris et l’aéroport Paris-Charles de Gaulle ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -188,7 +184,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 (+ : excédent ; - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -208,7 +203,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -243,7 +237,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -276,7 +269,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l'État
 
@@ -293,7 +285,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -306,7 +297,6 @@ Responsable du programme n° 861 : Prêts et avances pour le logement des agent
 Afin de faciliter la prise de fonctions des agents de l’État servant à l’étranger, un dispositif d’avances a été créé par l’article 65 de la loi de finances initiale pour 1979, facilitant les démarches relatives à la location d’un logements à proximité du poste d’affectation, Le programme « Prêts et avances pour le logement des agents de l’État » porte les crédits permettant le financement de ces avances.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Prêts et avances pour le logement des agents de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -331,7 +321,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -354,7 +343,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Prêts et avances pour le logement des agents de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 17 -->
 
 <!-- tableau id=p017-t226 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -367,7 +355,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -381,7 +368,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 19 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -417,7 +403,6 @@ Totaux 50 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -451,7 +436,6 @@ Les dossiers sont présentés par les administrations gestionnaires des agents e
 Compte tenu du nombre de dossiers constaté ces dernières années, le montant des crédits prévus pour l’exercice 2020 est reconduit à 50 000 €.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -469,7 +453,6 @@ Compte tenu du nombre de dossiers constaté ces dernières années, le montant d
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -494,7 +477,6 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 ### INDICATEUR Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -537,7 +519,6 @@ Au premier semestre 2019, un prêt de 16 M€ a été engagé et intégralement 
 L’objectif pour 2020 et les années à venir demeure un effet de levier d’une valeur de 5.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
@@ -572,7 +553,6 @@ Pour 2019, la prévision est de 75 %, un prêt sur les quatre accordés ayant co
 Pour 2020, la  prévision est de 0 %, dans la mesure où un seul prêt de 0,13 M€ a été octroyé par un CODEFI   en 2017, à une société qui a par la suite fait l'objet d'une procédure de redressement judiciaire, laquelle a abouti à un plan de cession.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -597,7 +577,6 @@ Pour 2020, la  prévision est de 0 %, dans la mesure où un seul prêt de 0,13
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -620,7 +599,6 @@ Pour 2020, la  prévision est de 0 %, dans la mesure où un seul prêt de 0,13
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 27 -->
 
 <!-- tableau id=p027-t226 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -633,7 +611,6 @@ Pour 2020, la  prévision est de 0 %, dans la mesure où un seul prêt de 0,13
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -647,7 +624,6 @@ Pour 2020, la  prévision est de 0 %, dans la mesure où un seul prêt de 0,13
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 29 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -685,7 +661,6 @@ Totaux 75 000 000 0 0 0
 Les prêts du FDES sont soumis au décret n° 60-703 du 15 juillet 1960 portant organisation du compte spécial "Prêts pour le développement économique et social". Ils peuvent se composer de plusieurs tranches dont le paiement peut être prévu sur plusieurs années. Ce paiement peut être conditionné à la réalisation d’événements en fonction du plan de restructuration envisagé. Le versement de l’intégralité du montant peut être suspendu si l’entreprise a trouvé une solution à ses difficultés (cession d’actifs, nouveaux actionnaires…) ou si elle est entrée en procédure collective. Ainsi, certaines tranches ne sont pas encore tirées par les entreprises alors qu’elles ont été engagées.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -721,14 +696,12 @@ Le prêt du FDES est rémunéré à un taux égal ou supérieur à celui du marc
 Le recours à des prêts du FDES permet d’éviter des situations de sinistre industriel majeures plus coûteuses pour la puissance publique. Cet outil de prêt a donc généralement un rendement économique positif.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 31 -->
 
 L’État souhaite maintenir son outil d’accompagnement de la restructuration financière et commerciale d’entreprises en difficultés. En effet, si le niveau de consommation des crédits n’est pas nécessairement élevé chaque année, une capacité d’intervention substantielle reste nécessaire. Le CIRI a ainsi eu l’occasion de mettre en place dans l’urgence des prêts du FDES de montants unitaires très élevés (jusqu’à 70 M€).
 
 Une dotation budgétaire de 75 M€ est prévue pour 2020.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 868 -->
 
 # Prêts et avances pour le développement du commerce avec l'Iran
 
@@ -745,7 +718,6 @@ Une dotation budgétaire de 75 M€ est prévue pour 2020.
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -758,7 +730,6 @@ Responsable du programme n° 868 : Prêts et avances pour le développement du 
 Ce programme a pour objectif de fournir les crédits nécessaires à l’amorçage d’un outil de financement souverain des échanges commerciaux avec l’Iran, alors que les canaux de paiements et les financements privés à destination de cet Etat sont de plus en plus incertains.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Prêts et avances pour le développement du commerce avec l'Iran PRÉSENTATION STRATÉGIQUE Programme n° 868 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -783,7 +754,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -804,7 +774,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Prêts et avances pour le développement du commerce avec l'Iran PRÉSENTATION STRATÉGIQUE Programme n° 868 37 -->
 
 <!-- tableau id=p037-t226 pages=37 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -815,7 +784,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -829,7 +797,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Prêts et avances pour le développement du commerce avec l'Iran JUSTIFICATION AU PREMIER EURO Programme n° 868 39 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -861,7 +828,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 868 -->
 
 # Prêts et avances pour le développement du commerce avec l'Iran
 
@@ -878,7 +844,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -903,7 +868,6 @@ A ce stade, les coûts d’investissement connus et présentés dans ce PAP corr
 Les coûts d’investissement, correspondant au coût de construction de l’infrastructure, sont de 1,4 Md€ (conditions économiques de 2014) soit 1,8 Md€ en euros courants incluant des provisions pour aléas tenant compte notamment des conditions de réalisation des travaux, auxquels s’ajoutent 0,2 Md€ de frais financiers et de gestion de la société. Une part substantielle des investissements, d’environ 530 M€, contribuera directement à l’amélioration de l’infrastructure existante, notamment parcourue par le RER B, le transilien K et les TER Paris-Laon. Le RER B verra par ailleurs sa fréquentation allégée d’une partie de sa clientèle, notamment aux heures de pointe, grâce à la création de la liaison CDG Express.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Prêts à la société concessionnaire de la liaison express entre Paris et PRÉSENTATION STRATÉGIQUE l'aéroport Paris-Charles de Gaulle Programme n° 869 43 -->
 
 Le besoin de financement, de 2 Md€, est couvert :
 
@@ -928,7 +892,6 @@ De plus, la constitution d’une société dédiée à la gestion d’un actif p
 Dès lors, compte tenu des spécificités de ce projet et à titre très exceptionnel, étant donné son caractère hors normes, un prêt de l’État à la société de projet, porté par une nouvelle section du compte de concours financier «  Prêts et avances à des particuliers ou à des organismes privés », permettra d’optimiser le coût global du projet pour la sphère publique notamment via l’économie des diverses commissions bancaires (de l’ordre de 70 M€) et de respecter le cadre juridique applicable à un ODAC.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -953,7 +916,6 @@ Dès lors, compte tenu des spécificités de ce projet et à titre très excepti
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Prêts à la société concessionnaire de la liaison express entre Paris et PRÉSENTATION STRATÉGIQUE l'aéroport Paris-Charles de Gaulle Programme n° 869 45 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -976,7 +938,6 @@ Dès lors, compte tenu des spécificités de ce projet et à titre très excepti
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 <!-- tableau id=p046-t226 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -989,7 +950,6 @@ Dès lors, compte tenu des spécificités de ce projet et à titre très excepti
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1003,7 +963,6 @@ Dès lors, compte tenu des spécificités de ce projet et à titre très excepti
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1039,7 +998,6 @@ Dès lors, compte tenu des spécificités de ce projet et à titre très excepti
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Prêts à la société concessionnaire de la liaison express entre Paris et JUSTIFICATION AU PREMIER EURO l'aéroport Paris-Charles de Gaulle Programme n° 869 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1075,6 +1033,5 @@ De nouvelles dépenses du compte de concours financier correspondant aux tirages
 L’article 24 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances dispose que les prêts et avances sont accordés pour une durée déterminée et assortis d’un taux d’intérêt qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche. Il ne peut être dérogé à ce principe que par décret en Conseil d’État. La convention de prêt signée par l’État prévoit un taux fixe de 3,2  % par an, nettement supérieur au taux actuel des obligations du Trésor. Néanmoins, étant donné que les tirages sur le prêt s’étaleront jusqu’en 2026, et à titre de précaution, un décret en Conseil d'État a ainsi été publié (décret n° 2018-668 relatif au taux d'intérêt du prêt accordé par l'État à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris - Charles-de-Gaulle) qui permet à l’État de déroger à cette règle.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 À terme, les recettes du concessionnaire (notamment perception de la taxe aéroportuaire et des péages liés à l’utilisation de l’infrastructure) permettront les remboursements du prêt. Les remboursements s’inscriront en recettes du compte de concours financier, selon un échéancier qui a été défini lors de la signature de la convention de prêt. Le remboursement de ce prêt assurera la neutralité financière de ce projet pour l’État. Par ailleurs, le paiement des intérêts constituera quant à lui une recette non fiscale du budget général.

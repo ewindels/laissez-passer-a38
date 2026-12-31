@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # PROJET DE LOI DE FINANCES POUR 2015
 
@@ -82,7 +81,6 @@ errata: []
 # Introduction
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2015 Les innovations du PLF 2015 Voies et Moyens I 5 -->
 
 Le présent Voies et moyens annexé au PLF 2015 renforce l’effort de lisibilité des informations délivrées qui avait été entamé dans les précédents PLF, grâce à la fois à l’approfondissement de l’effort d’explication du contenu, et à une nomenclature stabilisée. Pour la première fois, des encadrés présentant les modalités de prévision des principales recettes fiscales sont introduits dans le document.
 
@@ -109,7 +107,6 @@ Pour le PLF 2015, la ligne de recettes 1714 désignée comme « Taxe spéciale s
 # Évaluation des recettes du budget général
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2015 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Voies et Moyens I Évaluation des recettes du budget général 7 -->
 
 ### PRÉVISION DES RECETTES FISCALES ET NON FISCALES
 
@@ -153,7 +150,6 @@ L’élasticité des recettes fiscales, qui correspond à leur évolution à lé
 Cette révision est fondée sur les éléments d’information actuellement disponibles et qui ne l’étaient pas au moment de la préparation de la loi de finances pour 2014.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2015 -->
 
 Il s’agit essentiellement :
 
@@ -190,7 +186,6 @@ En 2014, les recettes non fiscales sont révisées à la baisse de 0,3 Md€ par
 Par rapport au révisé 2014, les recettes fiscales nettes sont en hausse de 5,6 Md€, soit une croissance de + 2,1 %. L’évolution à législation constante des recettes fiscales nettes en 2015 (+ 4,8 Md€, soit 1,7 %) est principalement imputable au rebond de l’évolution spontanée de l’impôt sur le revenu (+ 1,8 Md€) et au rétablissement de la croissance spontanée de la TVA (+ 1,9 Md€). L’impact total des mesures nouvelles s’établit à + 0,9 Md€, porté par l’effet positif des mesures déjà votées (+ 2,6 Md€) et des mesures de périmètre et de transfert (+ 1,3 Md€), qui est compensé par l’impact des mesures intégrées dans le présent PLF (- 2,3 Md€) et par - 0,8 Md€ lié à la hausse du coût des contentieux.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Voies et Moyens I Évaluation des recettes du budget général 9 -->
 
 L’effet à la baisse de - 2,3 Md€ des mesures nouvelles du présent projet de loi, hors mesures de périmètre et de transfert, inclut essentiellement l’impact de la baisse pérenne d’impôt sur le revenu pour les ménages à revenus modestes et moyens. Le gain de cette mesure pour les ménages est de 3,2 Md€. Par ailleurs, le relèvement du tarif de taxe intérieure de consommation (TIC) sur le carburant gazole a un impact sur les recettes de TICPE et de TVA (+ 0,8 Md€), le rendement total de la mesure étant toutefois transféré à l’Agence de financement des infrastructures de transport de France (AFITF) d’où un impact nul de la mesure pour les recettes de l’État.
 
@@ -216,7 +211,6 @@ Enfin, la prévision de recettes pour 2015 intègre 1,7 Md€ de recettes État 
 En 2015, le produit des recettes non fiscales diminuerait de 0,3 Md€ par rapport à 2014. Cette évolution résulte principalement du fléchissement des dividendes des sociétés non financières (-0,5 Md€) et financières (-0,2 Md€), ainsi que d’un reversement de la COFACE prévu à 0,2 Md€, en-deçà du niveau de 2014 au vu du contexte international. Ces éléments sont partiellement compensés par l’augmentation de 0,5 Md€ du produit des prêts aux États étrangers.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2015 -->
 
 ###### Évolution spontanée des recettes
 
@@ -263,7 +257,6 @@ Les autres mesures antérieures qui contribuent à l’évolution des recettes f
 - de l’impact en impôt sur le revenu de la loi garantissant l’avenir et la justice du système de retraites, votée début 2014 (- 0,3 Md€) ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Voies et Moyens I Évaluation des recettes du budget général 11 -->
 
 - du contrecoup du maintien transitoire du taux de TVA de 7 % sous certaines conditions pour les travaux de rénovation des logements autres que de rénovation énergétique, adopté en LFR pour 2013 (+0,3 Md€) ;
 
@@ -310,7 +303,6 @@ D’autre part, plusieurs transferts plus spécifiques sont prévus par le prés
 [^1]: 1 Ce total de mesures nouvelles au sens du Voies et moyens diffère de celui présenté plus haut (+2,3 Md€) et qui permet d’évaluer l’évolution spontanée des recettes fiscales. Les retraitements ainsi effectués entre les deux périmètres sont exposés p. 17-18 à la suite du tableau « Évolution des recettes du budget général ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2015 -->
 
 ##### RELATIONS ENTRE L’ÉTAT ET LES ORGANISMES DE SÉCURITÉ SOCIALE
 
@@ -355,14 +347,12 @@ Les modifications de périmètre relatives aux recettes fiscales du budget gén�
 Aucune modification des traitements comptables n’est envisagée pour 2015.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2015 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Voies et Moyens I Évaluation des recettes du budget général 13 -->
 
 ##### MODIFICATIONS DE LA NOMENCLATURE
 
 Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’intitulé par rapport au précédent Voies et moyens (auparavant « Taxe spéciale sur les conventions d’assurance ») et se nomme « Prélèvement sur les sommes versées par les organismes d’assurance et assimilés à raison des contrats d’assurance en cas de décès ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Évaluation des recettes du budget général Voies et Moyens I TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT PLF 2015 -->
 
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
@@ -414,7 +404,6 @@ Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’int
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT Voies et Moyens I Évaluation des recettes du budget général 15 -->
 
 <!-- tableau id=p015-t125 pages=15 -->
 - **Unité** : (en milliers d’euros)
@@ -434,7 +423,6 @@ Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’int
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Évaluation des recettes du budget général Voies et Moyens I TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES DU PRÉSENT PLF PLF 2015 -->
 
 ### TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES DU PRÉSENT PLF
 
@@ -463,7 +451,6 @@ Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’int
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL Voies et Moyens I Évaluation des recettes du budget général 17 -->
 
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
@@ -505,7 +492,6 @@ Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’int
 L’évolution spontanée des recettes (+4,8 Md€) ne correspond pas au niveau d’évolution spontanée présentée dans le présent Voies et Moyens (+5,1 Md€), car le niveau de 4,8 Md€ corrige l’effet de certains évènements exceptionnels (contentieux par exemple) et de certaines mesures qui ne constituent pas des mesures nouvelles au sens du présent Voies et moyens (par exemple, mesures prises par voie réglementaire).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Évaluation des recettes du budget général Voies et Moyens I ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL PLF 2015 -->
 
 Le mouvement de -0,3 Md€ permettant de passer de l’évolution spontanée au sens du Voies et moyens à l’évolution spontanée effective des recettes fiscales nettes se décompose de la manière suivante :
 
@@ -524,7 +510,6 @@ Le mouvement de -0,3 Md€ permettant de passer de l’évolution spontanée au 
 # Recettes fiscales nettes
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 IMPÔT SUR LE REVENU Voies et Moyens I Recettes fiscales 21 -->
 
 ### IMPÔT NET SUR LE REVENU
 
@@ -580,7 +565,6 @@ Un barème spécifique est appliqué aux plus-values immobilières, qui sont imp
 - le régime optionnel correspond au prélèvement mensuel, majoritaire à l’heure actuelle (70 % des contribuables environ). Dix versements égaux au dixième de l’impôt acquitté l’année précédente sont effectués. Le solde de l’impôt s’effectue par réajustement des dernières mensualités, après réception de l’avis d’imposition. 1.4. Composition des recettes d’impôt sur le revenu L’impôt sur le revenu étant un impôt sur rôles, il convient de distinguer l’émission des rôles du recouvrement effectif. La majeure partie des recettes brutes d’impôt sur le revenu est composée de recouvrements sur exercice courant, c’est-à-dire sur des émissions effectuées l’année N : l’année N, un avis d’imposition est envoyé aux contribuables sur la base de sa déclaration de revenus de l’année N-1 (hormis contrôle fiscal sur revenus antérieurs à N-1), envoi auquel doit faire suite le recouvrement. Ces avis sont répartis en quatre groupes, correspondant aux quatre émissions ayant lieu au cours de l’année. Les autres postes constituant les recettes brutes d’impôt sur le revenu sont :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2015 -->
 
 - Les recouvrements sur exercice précédent, c’est-à-dire sur des émissions effectuées en N-1 n’ayant pas donné lieu à recouvrement. Cette catégorie correspond notamment à des contribuables bénéficiant d’un délai de paiement ou pour lesquels un échéancier a été mis en place ;
 
@@ -615,7 +599,6 @@ La prévision de recouvrement nécessite une hypothèse de taux de recouvrement 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 IMPÔT SUR LE REVENU Voies et Moyens I Recettes fiscales 23 -->
 
 2.4. Autres postes - La prévision en matière d’imposition des plus-values immobilières s’effectue sur la base d’une prévision de l’évolution du marché immobilier ;
 
@@ -658,7 +641,6 @@ Les recettes d’impôt sur le revenu net étaient estimées à 74,4 Md€ en LF
 - le rebasage des prévisions 2014 compte-tenu des moins-values constatées en exécution 2013 par rapport aux prévisions de la LFR pour 2013 (-1,8 Md€) ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2015 -->
 
 - l’impact de la mesure de réduction exceptionnelle d’impôt sur le revenu en faveur des ménages modestes adoptée en LFR 1 2014 (estimé à -1,2 Md€ initialement) ;
 
@@ -691,7 +673,6 @@ Les recouvrements nets d’impôt sur le revenu prévus pour 2015 sont estimés 
 Cette prévision s’appuie sur des hypothèses de croissance des revenus assujettis à l’impôt sur le revenu en rebond par rapport aux sous-jacents de la prévision révisée pour 2014, conduisant à une évolution spontanée de 2,6 %. Celle-ci s’explique par le retour à une évolution des revenus catégoriels plus proche des tendances constatées par le passé, notamment concernant les revenus de capitaux mobiliers.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 IMPÔT SUR LE REVENU Voies et Moyens I Recettes fiscales 25 -->
 
 Les mesures nouvelles antérieures au présent PLF viennent par ailleurs majorer le produit net de l’impôt sur le revenu de 1,5 Md€. Les principaux effets sont les suivants :
 
@@ -722,7 +703,6 @@ Note : l’évolution spontanée de +2,6 % en 2015 tient compte du retraitement 
 Le coût du quotient familial (QF) au titre des revenus 2012 avec la législation associée, obtenu en neutralisant les demi-parts supplémentaires au titre des enfants à charge, est estimé à 12,2 Md€ et concerne 7 773 070 foyers fiscaux. Afin de simplifier l’analyse, le périmètre retenu comporte les demi-parts attribuées au titre des enfants mineurs à charge exclusive ou partagée, et celles au titre des enfants majeurs rattachés, y compris la majoration supplémentaire à compter du 3ème enfant et la majoration de 0,5 part dont bénéficie le parent isolé. L’incidence des demi-parts plus spécifiques, notamment au titre de l’invalidité des enfants, n’est pas prise en compte. Les tableaux suivants permettent d’apprécier la répartition du coût du quotient familial selon les revenus fiscaux de référence (RFR) des foyers bénéficiaires, ainsi que selon leur taux marginal d’imposition et le nombre d’enfants à charge déclarés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2015 -->
 
 <!-- tableau id=p026-t146 pages=26 -->
 - **Titre** : Répartition du coût du QF selon les RFR correspondant aux déciles de foyers fiscaux bénéficiaires
@@ -876,10 +856,8 @@ Le coût du quotient familial (QF) au titre des revenus 2012 avec la législatio
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 IMPÔT SUR LE REVENU Voies et Moyens I Recettes fiscales 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2015 -->
 
 taux est fixé à 4% au titre de l’année civile 2013, puis à 6%. La créance est utilisée pour le paiement de l’impôt dû au titre des trois années suivant celle au titre de laquelle elle est constatée. La fraction non utilisée est remboursée à l’expiration de cette période. La créance est immédiatement remboursée aux PME et aux entreprises nouvelles. Création des articles 244 quater C, 220 C et 199 ter C du CGI. Dispositions applicables aux rémunérations versées à compter du 1er janvier 2013
 
@@ -912,7 +890,6 @@ taux est fixé à 4% au titre de l’année civile 2013, puis à 6%. La créance
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2015 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 33 -->
 
 ### IMPÔT NET SUR LES SOCIÉTÉS
 
@@ -955,7 +932,6 @@ Si la liquidation de l’impôt faite par l’entreprise fait apparaître un imp
 Depuis 2005, les sociétés dont le chiffre d’affaires est supérieur à un certain seuil doivent appuyer le calcul de leur dernier acompte sur leur résultat fiscal estimé pour l’année en cours, les modalités de ce « cinquième acompte » (qui représente la majoration du dernier versement due au titre de cette règle de calcul) ayant été modifiées en LFI 2013. Ainsi en l’état actuel de la législation, pour les sociétés réalisant plus de 250 M€ de chiffre d’affaires et dont le bénéfice augmente au-delà d’un certain seuil, le dernier acompte doit représenter un certain pourcentage de l’impôt total dû au titre de l’année en cours, net des trois acomptes déjà versés, sous peine de pénalités. En sens inverse, les entreprises ont la possibilité de moduler à la baisse leurs acomptes lorsque leur bénéfice diminue (autolimitation).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recettes fiscales Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2015 -->
 
 <!-- tableau id=p034-t146 pages=34 -->
 | Chiffre d’affaires N-1 | ème acompte à verser Montant minimum du 5 | « Croissance plancher » du bénéfice fiscal correspondante |
@@ -1004,7 +980,6 @@ La variable déterminante dans la prévision des recettes d’impôt sur les soc
 - Enfin, le bénéfice fiscal 2015, lui aussi projeté à partir d’indicateurs macro-économiques, permet d’estimer le cinquième acompte net de l’autolimitation qui sera versé en 2015.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 35 -->
 
 ###### 2.2. Estimation de l’évolution du bénéfice fiscal
 
@@ -1049,7 +1024,6 @@ La loi de finances initiale pour 2014 évaluait l’impôt net sur les société
 Cette prévision a été revue à la baisse de 2,9 Md€ à l’occasion de la LFR 1 2014, afin de tenir compte de la dégradation de la conjoncture pour les entreprises, signalée par la moins-value constatée fin 2013. L’évolution du bénéfice fiscal 2013, anticipée par les entreprises en fin d’année 2013, a ainsi été revue à la baisse.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recettes fiscales Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2015 -->
 
 Dans le présent PLF, une prévision de 35,4 Md€ est retenue pour l’année 2014, soit une baisse de 0,5 Md€ par rapport à la LFR 1 2014. Cette révision tient notamment compte d’une connaissance plus fine de la croissance du bénéfice fiscal en 2013, estimée à partir des recouvrements d’acomptes et d’une grande partie du solde, et qui s’établirait à -3 % environ. Cette moins-value porte en partie (pour environ 1 Md€) sur la contribution exceptionnelle à l’impôt sur les sociétés. La prévision révisée intègre également une dégradation de l’évolution du bénéfice fiscal 2014, ce qui affecte la prévision des recettes de cinquième acompte qui seront perçues en fin d’année 2014. La révision à la baisse de la croissance du bénéfice fiscal en 2013 et 2014 est toutefois compensée par des restitutions et imputations de créances de CICE plus faibles que prévu initialement (impact de +3,4 Md€ en recettes budgétaires).
 
@@ -1119,14 +1093,12 @@ Elle tient compte des mesures votées avant le PLF 2015 (les mesures proposées 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 37 -->
 
 - Création d’une taxe exceptionnelle de solidarité sur les hautes rémunérations versées par les entreprises.La taxe est assise sur la fraction supérieure à 1 million d’euros des rémunérations versées aux dirigeants et salariés. Son taux est fixé à 50%. La taxe est plafonnée à 5% du chiffre d’affaires.Taxe
 
 -90 000 due sur les rémunérations 2013 et 2014.Impact en impôt sur les sociétés
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recettes fiscales Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2015 -->
 
 <!-- tableau id=p038-t130 pages=38 -->
 |  |  |  |
@@ -1151,7 +1123,6 @@ Elle tient compte des mesures votées avant le PLF 2015 (les mesures proposées 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2015 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 39 -->
 
 <!-- tableau id=p039-t130 pages=39-40 -->
 - **Titre** : presse.Modification du 1 de l’article 39 bis A du CGI
@@ -1192,10 +1163,8 @@ Elle tient compte des mesures votées avant le PLF 2015 (les mesures proposées 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recettes fiscales Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2015 -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2015 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 41 -->
 
 Mesures de la loi de finances pour 2005
 
@@ -1246,7 +1215,6 @@ Mesures de la loi de finances pour 2005
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recettes fiscales Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2015 -->
 
 ### Remboursements et dégrèvements liés à la gestion des produits de l’État
 
@@ -1261,7 +1229,6 @@ Mesures de la loi de finances pour 2005
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2015 CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS Voies et Moyens I Recettes fiscales 43 -->
 
 ### CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
@@ -1302,7 +1269,6 @@ Une hypothèse d’évolution spontanée de + 0,7 % est prise en compte dans le 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recettes fiscales Voies et Moyens I CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS PLF 2015 -->
 
 ### Remboursements et restitutions liés à la mécanique de l’impôt
 
@@ -1311,7 +1277,6 @@ Une hypothèse d’évolution spontanée de + 0,7 % est prise en compte dans le 
 Effet de l'évolution spontanée 29 000
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2015 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Voies et Moyens I Recettes fiscales 45 -->
 
 ### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -1363,7 +1328,6 @@ C’est sur la TICPE totale (avant transferts aux collectivités territoriales) 
 - Des hypothèses sont faites quant aux effets de structure qui conduisent à déformer la répartition des consommations entre les divers produits, taxés à des taux différents. Le principal effet de structure observé correspond à la diésélisation du parc de voitures particulières, bénéficiant d’un tarif plus bas.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recettes fiscales Voies et Moyens I TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2015 -->
 
 Pour la prévision de l’année en cours, il est également tenu compte des recouvrements constatés à la date la plus récente.
 
@@ -1406,7 +1370,6 @@ Le produit attendu de TICPE brute pour 2015 s’établit à 14,6 Md€. La prév
 - le relèvement de 2 centimes du tarif de TIC sur le carburant gazole. Cette mesure est cependant neutre pour l’État, les recettes en résultant (+0,8 Md€) étant transférées à l’agence de financement des infrastructures de transport de France (AFITF) ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2015 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Voies et Moyens I Recettes fiscales 47 -->
 
 - l’affectation d’une part du produit de la TICPE en vue de la constitution de la ressource régionale pour l’apprentissage et l’actualisation de la fraction du tarif de la TICPE relative à la compensation financière des primes d’apprentissage (0,3 Md€ de recettes transférées au-delà montant du prévu en LFI 2014).
 
@@ -1439,7 +1402,6 @@ L’évolution spontanée de la TICPE devrait ainsi s’établir à +1,6 % en 20
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recettes fiscales Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2015 -->
 
 ### TAXE NETTE SUR LA VALEUR AJOUTÉE
 
@@ -1484,7 +1446,6 @@ Dans le cas où le solde est créditeur, l’entreprise dispose d’un nouveau c
 Les recettes budgétaires nettes de taxe sur la valeur ajoutée sont le résultat de la différence entre recettes budgétaires brutes et remboursements et dégrèvements de TVA (dans une très grande majorité remboursements et restitutions liés à la mécanique de l’impôt – il n’existe pas de poste de remboursements et dégrèvements liés à des politiques publiques en matière de TVA). Une fraction de la TVA nette budgétaire totale est par ailleurs transférée aux administrations de sécurité sociale (8,33% en 2014).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2015 TAXE SUR LA VALEUR AJOUTÉE Voies et Moyens I Recettes fiscales 49 -->
 
 ###### Méthode de prévision
 
@@ -1529,7 +1490,6 @@ Il est proposé dans le cadre du présent PLF de réviser la cible à 137,8 Md�
 - d’une nouvelle dégradation de la conjoncture en 2014 : la croissance des emplois taxables est revue à la baisse pour s’établir à -0,2 %, du fait notamment du fort recul de l’investissement des ménages et de la faiblesse de l’inflation. Des effets de structure jouent par ailleurs pour -0,4 %. Cette révision des emplois taxables y compris effets de structure dégrade de 2 Md€ environ la prévision de LFR 1 pour 2014, sous l’hypothèse d’une élasticité de la TVA en comptabilité nationale aux emplois taxables (y compris effets de structure) unitaire ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recettes fiscales Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2015 -->
 
 - d’une révision des mesures de changements de taux au 1er janvier 2014 au vu de l’environnement macro- économique, pour -0,2 Md€.
 
@@ -1603,7 +1563,6 @@ La prévision intègre par ailleurs l’impact des mesures nouvelles du présent
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recettes fiscales Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2015 -->
 
 ### Remboursements et restitutions liés à la mécanique de l’impôt
 
@@ -1628,7 +1587,6 @@ La prévision intègre par ailleurs l’impact des mesures nouvelles du présent
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2015 AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES Voies et Moyens I Recettes fiscales 53 -->
 
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES
 
@@ -1673,10 +1631,8 @@ L’impact de la réforme de la taxe professionnelle sur les recettes de la lign
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES PLF 2015 -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2015 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Voies et Moyens I Recettes fiscales 55 -->
 
 ### AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
@@ -1706,7 +1662,6 @@ L’impact de la réforme de la taxe professionnelle sur les recettes de la lign
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2015 -->
 
 ### Retenues à la source sur certains bénéfices non commerciaux et de l’impôt sur le revenu (ligne 1401)
 
@@ -1754,7 +1709,6 @@ Dans le cadre du présent PLF, il est proposé de maintenir la prévision à 3,2
 En 2015, une évolution spontanée de +5,1 % de la recette par rapport à 2014 a été retenue, sur la base d’un fort dynamisme des retenues à la source sur les revenus des non-résidents, selon la tendance constatée les années passées. La prévision s’élève ainsi à 3,4 Md€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2015 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Voies et Moyens I Recettes fiscales 57 -->
 
 <!-- tableau id=p057-t115 pages=57 -->
 - **Unité** : (en milliers d'euros)
@@ -1804,7 +1758,6 @@ La loi de finances initiale pour 2014 prévoyait une recette de 4,7 Md€, fond�
 Dans le cadre du présent PLF, cette prévision est révisée à la baisse par rapport à la LFR 1 2014, à 5,0 Md€, afin de tenir compte d’une part des informations issues de l’exploitation des déclarations et d’autre part des informations liées aux recettes d’impôt de solidarité sur la fortune déjà recouvrés. L’évolution spontanée de l’impôt s’établirait ainsi à +1,2 %.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2015 -->
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2015
 
@@ -1851,7 +1804,6 @@ Cette prévision a été réévaluée à 0,03 Md€ lors de la LFR 1 2014, puis 
 En 2015, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2014.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2015 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Voies et Moyens I Recettes fiscales 59 -->
 
 <!-- tableau id=p059-t115 pages=59 -->
 - **Unité** : (en milliers d'euros)
@@ -1908,7 +1860,6 @@ Les prévisions initiales de recettes étaient nulles. Dans le cadre du présent
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2015 -->
 
 ### Cotisation nationale de péréquation de taxe professionnelle (ligne 1421)
 
@@ -1956,7 +1907,6 @@ En LFI 2014, les recouvrements du millésime 2010 affectés à l’État étaien
 En 2015, les recouvrements devraient être nuls, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2014.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2015 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Voies et Moyens I Recettes fiscales 61 -->
 
 <!-- tableau id=p061-t131 pages=61 -->
 - **Unité** : (en milliers d'euros)
@@ -2013,7 +1963,6 @@ L’estimation pour 2015 est de 4,2 Md€ et tient notamment compte des élémen
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2015 -->
 
 vers les contrats ou supports permettant un meilleur financement de l’économie mais pour lesquels le prélèvement des prélèvements sociaux au couru est impossible.
 
@@ -2028,7 +1977,6 @@ Mesures de loi de finances initiale pour 2013
 19 000
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2015 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 63 -->
 
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
@@ -2079,7 +2027,6 @@ Mesures de loi de finances initiale pour 2013
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2015 -->
 
 ### Droits de mutations à titre onéreux (lignes 1701-1704)
 
@@ -2098,7 +2045,6 @@ La loi de finances initiale pour 2014 estimait le montant des DMTO à 0,73 Md€
 En 2015, une prévision de 0,62 Md€ est retenue, un retour aux tendances constatées avant 2014 étant escompté. Cette prévision correspond à une évolution spontanée de près de +12 % par rapport à 2014.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2015 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 65 -->
 
 ### Mutations à titre gratuit entre vifs (donations) (ligne 1705)
 
@@ -2142,7 +2088,6 @@ En 2015, les droits de mutations à titre gratuit par décès s’élèveraient 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2015 -->
 
 ### Contribution de sécurité immobilière (ligne 1707)
 
@@ -2206,7 +2151,6 @@ Les recouvrements sont estimés à 0,13 Md€ pour 2015, cette prévision tenant
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2015 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 67 -->
 
 et taux de la tranche marginale (31,25% au lieu de 25%) du même prélèvement. Dispositions applicables aux contrats dénoués par décès intervenus à compter du 1er janvier 2014.
 
@@ -2261,7 +2205,6 @@ Cette révision, qui s’appuie sur les recouvrements constatés en cours d’an
 L’évaluation pour 2015 s’établit à 1,03 Md€. Elle tient notamment compte de l’impact en 2015 de la mesure de LFI 2014 évoquée plus haut, qui modifie les tarifs de TICGN et TICC et supprime l’exonération de TICGN pour les ménages (+0,7 Md€). Elle intègre également l’effet de la trimestrialisation des déclarations de TICGN, TICC et TICFE (+0,05 Md€). L’évolution spontanée serait négative, afin de tenir compte d’une tendance baissière de long terme de l’assiette sur laquelle porte la TICGN.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2015 -->
 
 <!-- tableau id=p068-t115 pages=68 -->
 - **Unité** : (en milliers d'euros)
@@ -2317,7 +2260,6 @@ L’évaluation initiale pour 2014, d’un montant de 0,04 Md€ soit le niveau 
 En 2015, les recouvrements d’autres droits et recettes accessoires seraient stables par rapport à 2014 et s’élèveraient à 0,04 Md€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2015 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 69 -->
 
 ### Taxe générale sur les activités polluantes (ligne 1756)
 
@@ -2364,7 +2306,6 @@ La prévision initiale pour 2014 s’élevait à 2,1 Md€. Dans le cadre du pr�
 En 2015, le produit des jeux exploités par la Française des jeux est attendu en légère augmentation par rapport à 2014 et s’établirait à 2,0 Md€, soit une évolution spontanée de +1,7 % par rapport à 2014 correspondant à une légère hausse des mises. La prévision intègre l’impact en mesures nouvelles de la fixation du plafond 2015 des ressources affectées au Centre national pour le développement du sport (CNDS).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2015 -->
 
 <!-- tableau id=p070-t127 pages=70 -->
 - **Unité** : (en milliers d'euros)
@@ -2423,7 +2364,6 @@ Mesures de la loi de finances rectificative pour 2013
 - Relèvement du taux du prélèvement sur le produit brut des paris hippiques. Le taux est fixé par décret entre 4,6% et 5,7%. Modification de l’article 302 bis ZG du code général des impôts.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2015 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 71 -->
 
 ### Prélèvement sur les paris sportifs (ligne 1788)
 
@@ -2476,7 +2416,6 @@ Des recettes de 0,09 Md€ ont été constatées sur cette ligne en 2013, en moi
 La loi de finances rectificative pour 2013 a prévu l’affectation du produit de la redevance sur les paris hippiques en ligne aux sociétés de course. La prévision de recettes revenant à l’État est ainsi nulle pour 2014 et 2015.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2015 -->
 
 ### Taxe sur les transactions financières (ligne 1797)
 
@@ -2528,7 +2467,6 @@ En loi de finances pour 2014, il avait été fait l’hypothèse de recouvrement
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2015 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 73 -->
 
 ### Autres taxes (ligne 1799)
 
@@ -2565,7 +2503,6 @@ En 2015, les recouvrements devraient s’élever à 0,18 Md€. La prévision ti
 # Remboursements et dégrèvements
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS Voies et Moyens I Remboursements et dégrèvements 75 -->
 
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
@@ -2609,10 +2546,8 @@ En 2015, les recouvrements devraient s’élever à 0,18 Md€. La prévision ti
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Remboursements et dégrèvements Voies et Moyens I RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS PLF 2015 -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2015 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Voies et Moyens I Remboursements et dégrèvements 77 -->
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT
 
@@ -2629,7 +2564,6 @@ Des crédits inscrits au programme « Remboursements et dégrèvements d’impô
 Les remboursements et dégrèvements d’impôts d’État seraient en hausse de 12,3 % en 2014, après une baisse de 5,7 % en 2013, une hausse de 8,4 % en 2012 et une quasi-stabilité entre 2010 et 2011. L’augmentation escomptée en 2014 est en majeure partie la conséquence de la mise en place du crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE) qui impacte notamment les remboursements et dégrèvements liés à des politiques publiques. Cette hausse des remboursements et dégrèvements d’impôts d’Etat devrait se poursuivre en 2015 (+4,7 %), portée par la montée en charge du CICE mais également par l’augmentation du coût des contentieux. La majeure partie des remboursements et dégrèvements est liée à la mécanique de l’impôt (cf. graphique 1 ci-dessous). Il s’agit majoritairement de remboursements et dégrèvements d’impôt sur les sociétés et de taxe sur la valeur ajoutée (cf. graphique 2 ci-dessous). Ces RetD sont particulièrement erratiques, étant affectés par la conjoncture et par le comportement des entreprises (+3,8 % en 2011, +8,8 % en 2012, -6,4 % en 2013, +7,3% et +2,1% en prévisions respectivement pour 2014 et 2015). Les remboursements et dégrèvements liés à des politiques publiques (crédits d’impôt notamment) ont été en net recul depuis 2010 et jusqu’en 2013, d’une part compte tenu du contrecoup positif des mesures du plan de relance 2009, et d’autre part compte tenu des efforts de réduction de niches fiscales engagés. L’exécution 2013 a ainsi été en évolution de - 14,2 %par rapport à 2012, suite à une évolution de -23,6 % en 2012. L’évaluation proposée pour 2014 prévoit au contraire une très forte hausse (+70%), due majoritairement à la mise en place du crédit d’impôt en faveur de la compétitivité et de l’emploi. La montée en charge du CICE se poursuivant en 2015, l’évolution est prévue à +12,9 % pour 2015.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2015 -->
 
 Les autres remboursements et dégrèvements (cf. graphique 4) sont liés à la gestion de l’impôt. Il s’agit d’opérations diverses telles que notamment les restitutions des sommes indûment perçues, les remboursements et rectifications de produits d'État encaissés les années antérieures, l’apurement des créances (remises de débet et admissions en non-valeur). C’est dans cette catégorie que sont notamment comptabilisées les dépenses de contentieux. Graphique 1. La nature des remboursements et dégrèvements
 
@@ -2690,7 +2624,6 @@ Exécution
 Graphique 3. Remboursements et dégrèvements liés à des politiques publiques
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2015 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Voies et Moyens I Remboursements et dégrèvements 79 -->
 
 100%
 
@@ -2769,7 +2702,6 @@ Les remboursements et dégrèvements autres que ceux concernant l’IR, l’IS e
 La loi de finances initiale  pour 2014 prévoyait par rapport aux prévisions révisées pour 2013 une augmentation de l’ensemble des remboursements et dégrèvements d’impôts d’État de 14,5 Md€ principalement imputable à l’impact du crédit d’impôt en faveur de la compétitivité et de l’emploi (+5,5 Md€), à la hausse des remboursements et dégrèvements liés à la mécanique de l’impôt (du fait d’une hausse de la TVA nette et d’une évolution défavorable du bénéfice fiscal des entreprises) et enfin à la hausse du coût des contentieux OPCVM et précompte (alors prévue à +1,5 Md€ environ).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2015 -->
 
 La prévision 2014 a été une première fois revue dans le cadre de la LFR 1 2014, la révision à la baisse à 86,3 Md€ portant notamment sur les remboursements liés à la mécanique de l’impôt, et dans une moindre mesure sur ceux liés à la gestion des produits de l’État du fait d’un moindre coût anticipé des contentieux (-1,6 Md€, dont -1,3 Md€ au titre du contentieux OPCVM).
 
@@ -2809,7 +2741,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 Au total, la prévision 2015 de remboursements et dégrèvements liés à la gestion des produits de l’État intègre 2,1 Md€ de dépenses prévisionnelles de contentieux, dont 1,8 Md€ au titre du contentieux OPCVM.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2015 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Voies et Moyens I Remboursements et dégrèvements 81 -->
 
 ### Remboursements et restitutions liés à la mécanique de l’impôt
 
@@ -2842,7 +2773,6 @@ Au total, la prévision 2015 de remboursements et dégrèvements liés à la ges
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2015 -->
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
@@ -2916,10 +2846,8 @@ Au total, la prévision 2015 de remboursements et dégrèvements liés à la ges
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2015 -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2015 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Voies et Moyens I Remboursements et dégrèvements 85 -->
 
 ### Remboursements et dégrèvements liés à la gestion des produits de l’État
 
@@ -3004,7 +2932,6 @@ Au total, la prévision 2015 de remboursements et dégrèvements liés à la ges
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX PLF 2015 -->
 
 ### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX
 
@@ -3037,7 +2964,6 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2015 
 D’une part, les dégrèvements de taxe professionnelle diminueraient de 0,2 Md€, du fait notamment de la baisse anticipée des restitutions de CVAE et de taxe additionnelle à la CVAE, et de la baisse du coût du dégrèvement transitoire. D’autre part, les dégrèvements de taxe d’habitation (TH) augmenteraient au contraire de 0,2 Md€, du fait notamment du contrecoup de l’exonération de TH en 2014 pour les personnes de condition modeste âgées de plus de 60 ans ou veuves ayant bénéficié au titre de 2013 d’une exonération de la taxe d’habitation.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2015 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX Voies et Moyens I Remboursements et dégrèvements 87 -->
 
 ### Taxe professionnelle
 
@@ -3102,7 +3028,6 @@ D’une part, les dégrèvements de taxe professionnelle diminueraient de 0,2 Md
 # Recettes non fiscales
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2015 Recettes non fiscales Voies et Moyens I 89 -->
 
 <!-- tableau id=p089-t186 pages=89 -->
 - **Titre** : TABLEAU RÉCAPITULATIF
@@ -3126,7 +3051,6 @@ En 2014, les recettes non fiscales s’établissent à 14,1 Md€, en baisse de 
 Le produit des recettes non fiscales augmenterait de 0,4 Md€ par rapport à 2013 (13,7 Md€), du fait principalement de la perception en 2014 de prélèvements sur les fonds d’épargne de la Caisse des Dépôts et Consignations (CDC) (0,7Md€) et d’un dividende de la CDC (0,4 Md€) alors qu’aucune recette n’avait été perçue sur ces deux lignes en 2013. Cette hausse est partiellement compensée par la baisse de la contribution représentative de l’impôt sur les sociétés versée par la CDC (-0,3 Md€) ainsi que par la diminution des dividendes perçus de la part des sociétés non financières (-0,3 Md€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Recettes non fiscales Voies et Moyens I PLF 2015 -->
 
 ##### PRÉVISIONS POUR 2015
 
@@ -3174,7 +3098,6 @@ Toutefois, l’objet principal de ces prélèvements n’est pas de produire une
 Les prélèvements sur les Chambres de commerce et d’industrie s’effectuent directement sur les ressources fiscales qui leur sont affectées et sont donc comptabilisés en recettes fiscales du budget de l’Etat.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2015 Recettes non fiscales Voies et Moyens I 91 -->
 
 <!-- tableau id=p091-t166 pages=91 -->
 - **Titre** : Le tableau ci-dessous récapitule les principaux mouvements de recettes non fiscales en 2014 et en 2015.
@@ -3208,7 +3131,6 @@ Les prélèvements sur les Chambres de commerce et d’industrie s’effectuent 
 ##### * cf. tableau récapitulatif supra.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Recettes non fiscales Voies et Moyens I DIVIDENDES ET RECETTES ASSIMILÉES PLF 2015 -->
 
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
@@ -3238,7 +3160,6 @@ En 2015, la prévision de produit des participations de l’Etat dans des entrep
 Le dividende attendu de la Banque de France en 2015 (0,9 Md€) s’établit en baisse par rapport à celui perçu en 2014 en raison d’une diminution du résultat de la Banque après deux années où les banques centrales avaient enregistré des résultats exceptionnels dus aux mesures de politique monétaire décidées par l’Eurosystème. Cette diminution, qui traduit une anticipation d’un meilleur fonctionnement du marché monétaire, a trois raisons principales : la réduction du volume des liquidités fournies aux banques, la baisse du taux de facilité des dépôts qui s’établit désormais à 25 points de base contre 75 points de base au 1er janvier 2013 et la baisse de rendement des portefeuilles d’investissement liée à la baisse des taux obligataires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF2015 DIVIDENDES ET RECETTES ASSIMILÉES Voies et Moyens I Recettes non fiscales 93 -->
 
 <!-- tableau id=p093-t153 pages=93 -->
 - **Unité** : (en milliers d'euros)
@@ -3285,7 +3206,6 @@ Il est fait également l’hypothèse qu’aucun versement de dividendes ne se f
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L’ÉTAT PLF 2015 -->
 
 ### PRODUITS DU DOMAINE DE L’ÉTAT
 
@@ -3318,7 +3238,6 @@ Le montant des recettes attendues au titre de 2014 est maintenu au niveau de la 
 Cette ligne intègre des recettes issues notamment des produits des locations et affectations provisoires de biens meublés, des produits des ventes de meubles (objets mobiliers de l’État, épaves, biens vacants), des produits des affectations définitives d’immeubles, des legs et donations sans affectation spéciale, ainsi que les autres recettes (dont l’argent trouvé sur la voie publique). Elle intègre également les produits des biens dévolus à l’État suite à confiscation, ainsi que les sommes et valeurs attribuées à l’État, ou encore les redevances sur concessions de logements dont l’État est propriétaire ou locataire. Elle intègre enfin, les produits des extractions de matériaux sur le domaine public maritime ou non maritime et en mer territoriale.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF2015 PRODUITS DU DOMAINE DE L’ÉTAT Voies et Moyens I Recettes non fiscales 95 -->
 
 Le montant des recettes attendues au titre de 2014 est revu à la hausse. Elle s’établit à 210 M€, contre 122 M€ en LFI, du fait de la perception cette année d’une recette exceptionnelle non anticipée liée à l’apurement par l'AGRASC des soldes des greffes des tribunaux ouverts auprès de la Caisse des Dépôts et Consignations.
 
@@ -3359,7 +3278,6 @@ Les prévisions intègrent une hypothèse de décroissance des redevances issues
 Le montant des recettes attendues au titre de 2014, initialement prévu à 250 M€ en LFI, est légèrement révisé à la hausse à 252 M€, du fait d’une baisse moindre qu’anticipée du produit de la part variable des redevances acquittées par les opérateurs de télécommunications.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L’ÉTAT PLF 2015 -->
 
 La prévision pour cette ligne s’établit à 240 M€ en 2015, du fait de la légère baisse anticipée du produit de la part variable des redevances acquittée par les opérateurs de télécommunications dans un contexte de concurrence sur les prix sur un marché mature.
 
@@ -3406,7 +3324,6 @@ Ce taux de 15 % en 2011 est majoré à 20% en 2012, 25 % en 2013 et 30 % à part
 L’évaluation pour 2014 est maintenue au niveau de la LFI à 88 M€.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF2015 PRODUITS DU DOMAINE DE L’ÉTAT Voies et Moyens I Recettes non fiscales 97 -->
 
 Le montant prévisionnel retenu pour 2015 de 108 M€ correspond à la fraction des produits de cessions  sujette à reversement en RNF au titre du désendettement de l’État (Programme 721). Les recettes brutes de cessions d’éléments de patrimoine immobilier sont estimées à près de 512 M€ en 2015 en tenant compte des prévisions de cessions faites par chacun des ministères.
 
@@ -3441,7 +3358,6 @@ La prévision pour 2015 est fixée à 15 M€, au vu des exécutions des années
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2015 -->
 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
@@ -3478,7 +3394,6 @@ Pour 2015, le montant des remboursements prévu est fixé à 506 M€ à partir 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF2015 PRODUITS DE LA VENTE DE BIENS ET SERVICES Voies et Moyens I Recettes non fiscales 99 -->
 
 ### Autres frais d’assiette et de recouvrement (ligne 2303)
 
@@ -3515,7 +3430,6 @@ Le montant attendu en LFI est maintenu pour 2014 et reconduit pour 2015 (2 M€)
 Cette ligne recueille notamment le produit des recettes des transports aériens par moyens militaires et celui des rémunérations des prestations rendues par divers services ministériels : recettes résultant de prestations d'ingénierie, comme par exemple celles assurées par les laboratoires régionaux des Ponts et chaussées (LRPC) ou des centres d’études techniques de l’Équipement (CETE) au MEEDDTL, des services rendus par le ministère de l'agriculture lors de la délivrance de certificats capacitaires relatifs au dressage des chiens au mordant et à l'exercice d'activités liées aux animaux d'espèces domestiques. La redevance pour service rendu relative aux coûts de traitement d'une demande d'autorisation d'exploitation de fréquence à des systèmes satellitaire s’impute également sur la ligne, ainsi que le produit des recettes perçues en cas de concours à un huissier de la police nationale et le produit des vacations prévues en cas d'intervention de la police nationale.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2015 -->
 
 Le niveau des recettes enregistré sur cette ligne était affecté notamment par la réorientation des prestations d’ingénierie concurrentielle opérée par l’État et en considération des règles européennes. La prestation d’ingénierie dite « concurrentielle », qui s’exerçait dans le cadre des marchés publics, est définitivement supprimée au 1er janvier 2012. Cela conduit par exemple les collectivités territoriales à un moindre recours aux services de l’État pour se faire assister dans la maîtrise d’ouvrage de leurs travaux de voirie.
 
@@ -3530,7 +3444,6 @@ La ligne 2399 accueille également les produits issus des attributions de tonnag
 La prévision de LFI de 15 M€ pour 2014 est maintenue et reconduite pour 2015.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF2015 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Voies et Moyens I Recettes non fiscales 101 -->
 
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
@@ -3565,7 +3478,6 @@ Cette ligne enregistre les intérêts des prêts retracés par le compte de conc
 Le montant des intérêts des programmes 851 et 853 est relativement stable dans le temps. En revanche, les intérêts liés au programme 852 sont plus volatils car dépendants des calendriers et du résultat de négociations multilatérales relatives aux rééchelonnements de dettes. Les intérêts du programme 854 étant liés aux prêts bilatéraux accordés à la Grèce avant l’instauration du mécanisme européen de stabilité financière, ils fluctuent en fonction du taux de l’Euribor.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2015 -->
 
 Pour 2014, il est prévu une recette sur cette ligne de 172 M€, contre 589 M€ en LFI. Cette révision à la baisse est principalement liée au report de l’opération de refinancement de dette d’un Etat étranger. Elle est également liée à l’impact de la baisse du taux directeur de la Banque centrale européenne sur les intérêts des prêts bilatéraux à la Grèce.
 
@@ -3612,7 +3524,6 @@ Pour 2015, le montant prévisionnel s’élèverait à 44 M€.
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF2015 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Voies et Moyens I Recettes non fiscales 103 -->
 
 ### Intérêts des autres prêts et avances (ligne 2409)
 
@@ -3645,7 +3556,6 @@ La prévision pour 2014 est maintenue au niveau de la LFI (13 M€).
 Pour 2015, la prévision s’établit également à 13 M€.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2015 -->
 
 ### Autres remboursements d’avances, de prêts et d’autres créances immobilisées (ligne 2499)
 
@@ -3656,7 +3566,6 @@ Il s'agira ainsi (de façon non limitative) de remboursements relatifs aux prêt
 La prévision de 21 M€ de LFI pour 2014 est maintenue et reconduite pour 2015.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF2015 AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES Voies et Moyens I Recettes non fiscales 105 -->
 
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
@@ -3697,7 +3606,6 @@ Du fait de cette nouvelle configuration, cette ligne ne retrace désormais que l
 Les recettes enregistrées sur cette ligne sont constituées par les diverses sanctions prononcées, dans le domaine de la concurrence, par des autorités nationales ou communautaires.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Recettes non fiscales Voies et Moyens I AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES PLF 2015 -->
 
 La prévision de LFI de 420 M€ est révisée à la baisse au vu des recouvrements effectués à ce stade de l’année et des dernières informations relatives aux procédures à enjeux financiers en cours. La nouvelle prévision pour 2014 s’établit à 200 M€. Ce chiffre est reconduit pour 2015.
 
@@ -3726,7 +3634,6 @@ En raison de la mise en place, depuis le 1er janvier 2011, du compte d’affecta
 Le produit de cette ligne intègre en 2014 le reversement par l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) d’une fraction des sommes saisies dans le cadre d’affaires pénales en cours (116 M€).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF2015 AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES Voies et Moyens I Recettes non fiscales 107 -->
 
 Le montant des recettes attendues au titre de 2014 est maintenu au niveau de la LFI (423 M€). Ce montant est porté à 330 M€ pour 2015, la baisse s’expliquant principalement par le contrecoup du versement exceptionnel de l’AGRASC en 2014.
 
@@ -3761,14 +3668,12 @@ La prévision de LFI de 2 M€ pour 2014 est maintenue. Cette prévision est rec
 ### Pénalités (ligne 2513)
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Recettes non fiscales Voies et Moyens I AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES PLF 2015 -->
 
 Cette ligne a vocation à enregistrer l’imputation de pénalités très diverses. De façon non limitative, il pourra par exemple s’agir de pénalités pour défaut d’emploi obligatoire des travailleurs handicapés et des mutilés de guerre, de pénalités sur cautions relevant d'opérations communautaires, de diverses pénalités relatives au Domaine, de pénalités relatives au dispositif des certificats d'économie d'énergie.
 
 La prévision pour 2014 est maintenue au niveau de la LFI (1 M€) et reconduite pour 2015.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF2015 DIVERS Voies et Moyens I Recettes non fiscales 109 -->
 
 ### DIVERS
 
@@ -3804,7 +3709,6 @@ La prévision pour 2014 est maintenue au niveau de la LFI (1 M€) et reconduite
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Recettes non fiscales Voies et Moyens I DIVERS PLF 2015 -->
 
 ### Reversements de Natixis (ligne 2601)
 
@@ -3849,7 +3753,6 @@ Cette ligne intègre le produit des rémunérations versées par les entités b�
 Elle retrace notamment la rémunération des garanties octroyées à la banque Dexia, au Crédit immobilier de France (CIF) ou à la Banque PSA Finances.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF2015 DIVERS Voies et Moyens I Recettes non fiscales 111 -->
 
 Pour 2014, la prévision de LFI de 158 M€ est révisée à 116 M€. Cette révision à la baisse est notamment liée au fait que le programme d’émissions de PSA a favorisé les produits de marché sans garantie de l’Etat.
 
@@ -3890,7 +3793,6 @@ Dans le cadre de la réforme des conservations des hypothèques et de leur trans
 Cette ligne devrait percevoir des montants quasi-nuls en 2014 et en 2015.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Recettes non fiscales Voies et Moyens I DIVERS PLF 2015 -->
 
 ### Prélèvements effectués dans le cadre de la directive épargne (ligne 2614)
 
@@ -3919,7 +3821,6 @@ Cette ligne est notamment alimentée par les reversements provenant des droits d
 ##### La prévision de LFI de 14 M€ pour 2014 et maintenue et reconduite pour 2015.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF2015 DIVERS Voies et Moyens I Recettes non fiscales 113 -->
 
 ### Recouvrement des indemnisations versées par l’État au titre des expulsions locatives (ligne 2617)
 
@@ -3950,7 +3851,6 @@ Les recettes enregistrées sur cette ligne correspondent aux recouvrements spont
 La prévision de LFI de 210 M€ pour 2014 est maintenue et reconduite pour 2015.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Recettes non fiscales Voies et Moyens I DIVERS PLF 2015 -->
 
 ### Divers versements de l’Union européenne (ligne 2622)
 
@@ -3979,7 +3879,6 @@ La prévision pour 2014 est maintenue à 34 M€, et reportée pour 2015.
 Les opérations enregistrées sur cette ligne correspondent à des recettes en provenance d’États étrangers ou  d’organismes internationaux, à l’exclusion des produits émanant des instances communautaires de l’Union européenne ou des produits issus des chancelleries diplomatiques et consulaires, pour lesquels existent des lignes d’imputations spécifiques (il s’agit plus particulièrement des lignes de recettes non fiscales 2301, 2611, 2614, 2622).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF2015 DIVERS Voies et Moyens I Recettes non fiscales 115 -->
 
 L’évaluation pour 2014 est maintenue au niveau de la LFI (3 M€) et reconduite à ce même montant pour 2015.
 
@@ -4006,7 +3905,6 @@ Au vu du niveau des encaissements et de l’exécution 2013, la prévision de re
 La prévision de recettes accidentelles est fixée pour 2015 à un montant de 210 M€.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Recettes non fiscales Voies et Moyens I DIVERS PLF 2015 -->
 
 <!-- tableau id=p116-t114 pages=116 -->
 - **Unité** : (en milliers d'euros)
@@ -4054,7 +3952,6 @@ La prévision d’autres produits divers pour 2014, fixée à 230 M€ en LFI, a
 # Prélèvements sur les recettes de l'État
 
 <!-- p. 119 -->
-<!-- entete-page: PLF2015 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 119 -->
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
@@ -4089,7 +3986,6 @@ La prévision d’autres produits divers pour 2014, fixée à 230 M€ en LFI, a
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2015 -->
 
 La nomenclature des prélèvements sur recettes tient compte dans le présent Voies et Moyens, de la suppression de six lignes (3102, 3110, 3115, 3119, 3125, 3127) correspondant à six anciennes dotations ou compensations ne donnant plus lieu à des prélèvements sur recettes.
 
@@ -4112,7 +4008,6 @@ Ce montant est ensuite minoré de 7,5 M€ pour deux raisons :
 Ainsi, en projet de loi de finances pour 2015, la DGF s’élève à 36 558 M€.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF2015 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 121 -->
 
 <!-- tableau id=p121-t115 pages=121 -->
 - **Unité** : (en milliers d'euros)
@@ -4154,7 +4049,6 @@ Concernant le PLF 2015, ce prélèvement sur recettes s’élève à 5 935 M€ 
 Cette prévision est établie en tenant compte du montant des investissements 2013, 2014 (prévision) et 2015 (prévision) des différentes catégories de bénéficiaires du FCTVA.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2015 -->
 
 En effet, les dépenses réelles d'investissement prises en considération pour déterminer le montant prévisionnel de FCTVA sont, en principe, celles afférentes à la pénultième année (2012), mais ce principe tend désormais à devenir l’exception:
 
@@ -4195,7 +4089,6 @@ Le révisé 2014 s’établit au même montant que la LFI. Le montant ouvert en 
 - abattement de 50 % de réduction pour création d’établissement. (iv) Contribution économique territoriale (CFE et CVAE) :
 
 <!-- p. 123 -->
-<!-- entete-page: PLF2015 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 123 -->
 
 - exonération dans les zones franches urbaines ;
 
@@ -4236,7 +4129,6 @@ Les crédits du fonds seront répartis, comme depuis 2010, en trois parts :
 - une troisième part au titre de l’insertion, dont le montant est égal à 30 % du fonds, et qui vise à accompagner les politiques de retour à l’emploi (intéressements, contrats d’avenir, RMA notamment).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2015 -->
 
 ### Dotation départementale d’équipement des collèges (ligne 3112)
 
@@ -4267,7 +4159,6 @@ Le révisé 2014 s’établit au même montant que la LFI. Au titre du PLF 2015,
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF2015 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 125 -->
 
 ### Dotation globale de construction et d’équipement scolaire (ligne 3118)
 
@@ -4296,7 +4187,6 @@ Concernant le PLF 2015, le montant global de ces dotations s’élève à 632 M�
 Les composantes de ces dotations concernées par les ajustements sont celles relatives aux anciens dispositifs d’allègement de fiscalité suivants :
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2015 -->
 
 (i) Taxe foncière sur les propriétés bâties des régions :
 
@@ -4347,7 +4237,6 @@ Le révisé 2014 s’établit au même montant que la LFI. Le montant ouvert en 
 La dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP) a été créée par l’article 51 de la loi de finances pour 2011 (n° 2010-1657 du 29 décembre 2010) afin d’accroître la lisibilité des concours de l’État aux collectivités. En 2011, cette dotation était financée par le PSR au titre de la dotation de compensation de la taxe professionnelle désormais supprimée (ex ligne 3105), et par la compensation d’exonération au titre de la réduction de la fraction des recettes prises en compte dans les bases de taxe professionnelle des titulaires de bénéfices non commerciaux également supprimée (ex ligne 3114). Depuis 2012, le PSR correspondant à la DUCSTP regroupe la fraction des anciens PSR de compensation de la taxe professionnelle hors réduction pour création d’établissement et de compensation de l’abaissement de la fraction des recettes des titulaires de bénéfices non-commerciaux qui revenait aux communes et à leur groupements à fiscalité propre.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF2015 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 127 -->
 
 Dans le PLF 2015, le montant de cette dotation s’élève à 167 M€. Ce montant tient compte de l’évolution spontanée des dotations de compensation d’exonération de la fiscalité directe locale d’une part (ligne 3107), et de l’autre des ajustements nécessaires à satisfaire l’objectif global de réduction de 3,67 Md€ des concours financiers de l’État aux collectivités territoriales  par rapport à la LFI 2014.
 
@@ -4380,7 +4269,6 @@ Ce PSR complémentaire au PSR mentionné à la ligne 3124 supra a été instaur�
 Il n’est pas prévu de dotation au titre de 2015.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2015 -->
 
 ### Dotation de compensation de la réforme de la taxe sur les logements vacants pour les communes et les établissements publics de coopération intercommunale percevant la taxe d’habitation sur les logements vacants (ligne 3130)
 
@@ -4411,7 +4299,6 @@ La dotation exceptionnelle de correction des calculs de la dotation de compensat
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF2015 PRÉLÈVEMENT SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE Voies et Moyens I Prélèvements sur les recettes de l'État 129 -->
 
 ### PRÉLÈVEMENT SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE
 
@@ -4439,7 +4326,6 @@ Des ressources supplémentaires viennent toutefois minorer ce besoin de paiement
 Par ailleurs, le montant des bases RPT, TVA et RNB pour 2014, ainsi que du chèque britannique 2013 payé en 2014 ont été révisés par la Commission en mai 2014. L’actualisation de ces bases devrait avoir un impact à la hausse sur le PSR-UE. En effet, les prévisions de la LFI 2014 ont été construites sur la base de prévisions de la Commission faites en mai 2013 qui se sont révélées optimistes au moment de leur révision, notamment en ce qui concerne les ressources propres traditionnelles.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENT SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE PLF 2015 -->
 
 Enfin, un aléa pèse encore sur la prévision du PSR-UE 2014 lié aux corrections d’assiettes TVA et RNB sur les exercices antérieurs à 2014. Le montant définitif de ces corrections sera communiqué par la Commission dans la deuxième quinzaine de novembre et la régularisation interviendra le 1er décembre 2014.
 
@@ -4490,7 +4376,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Fonds de concours
 
 <!-- p. 133 -->
-<!-- entete-page: PLF2015 FONDS DE CONCOURS ET RECETTES ASSIMILÉES Voies et Moyens I Fonds de concours 133 -->
 
 ### FONDS DE CONCOURS ET RECETTES ASSIMILÉES
 
@@ -4616,7 +4501,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Fonds de concours Voies et Moyens I FONDS DE CONCOURS ET RECETTES ASSIMILÉES PLF 2015 -->
 
 <!-- p. 138 -->
 
@@ -4625,7 +4509,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 139 -->
 
 L’article 51-1° de la loi organique relative aux lois de finances du 1er août 2001 impose de faire figurer en annexe au projet de loi de finances de l’année la liste et l’évaluation par bénéficiaire ou catégorie de bénéficiaires des impositions de toutes natures affectées à des personnes morales autres que l’État.
 
@@ -4658,7 +4541,6 @@ L’impact de la réforme des relations financières entre l’Etat et la Sécur
 - Une affectation à la Caisse nationale de l’assurance maladie des travailleurs salariés de la part du prélèvement de solidarité précédemment affectée au FNAL, au FNSA et au fonds de solidarité (2534 M€);
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2015 -->
 
 - Une affectation au FNSA d’une fraction de la contribution exceptionnelle de solidarité (200 M€), aujourd’hui affectée au fonds de solidarité, afin de contribuer notamment au financement de la revalorisation exceptionnelle du revenu de solidarité active (RSA) sur cinq ans ; Sont également prévues des mesures touchant des affectations qui transitaient jusqu’en 2014 sur le compte de concours financier dédié aux avances aux organismes de Sécurité sociale :
 
@@ -4697,7 +4579,6 @@ Les symboles ou abréviations suivants signifient :
 -PLFSS : projet de loi de financement de la Sécurité sociale
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 141 -->
 
 ##### PRINCIPES DU PLAFONNEMENT DES TAXES AFFECTÉES
 
@@ -4726,7 +4607,6 @@ En loi de finances initiale pour 2012, le principe du plafonnement a été mis e
 [^2]: 2 Alors que l’État prévoyait de stabiliser en valeur ses dépenses sur les trois prochaines années dans le cadre de la loi de programmation des finances publiques pour 2012-2017, le rapport de l’Inspection générale des finances sur l’État et ses agences, publié en septembre 2012, a mis en évidence que, sur un périmètre constant entre 2007 et 2012, les effectifs des opérateurs (430 000 emplois au total) ont crû de 6 % et leurs moyens financiers provenant de crédits budgétaires ou de taxes affectées (50 Md€ au total) de 15 %
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2015 -->
 
 A l’occasion de la loi de finances initiale pour 2013, le champ du plafonnement a été élargi à 12 nouvelles taxes affectées bénéficiant à 12 nouveaux bénéficiaires ou groupes de bénéficiaires. Cet élargissement a porté principalement sur les ressources affectées aux organismes consulaires (chambres de commerce et d’industrie, chambres de métiers et de l’artisanat, chambres d’agriculture, dont les ressources représentent près de 84 % du montant global des nouvelles ressources plafonnées) conduisant à faire passer le périmètre des ressources plafonnées de 3,0 Md€ en 2012 à 5,1 Md€ en 2013. Une mesure complémentaire d’extension de périmètre des ressources affectées plafonnées a également été adoptée en loi de finances rectificative pour 2012 du 29 décembre 2012, portant le périmètre 2013 des ressources plafonnées à 5,2 Md€.
 
@@ -4755,7 +4635,6 @@ Cette logique se poursuit dans le projet de loi de programmation des finances pu
 - Troisièmement, l’ensemble des taxes affectées seront soit plafonnées à compter du 1er janvier 2016, soit réintégrées, pour celles qui n’auraient pas été plafonnées, au sein du budget de l’État à compter du 1er janvier 2017, toute dérogation à ce principe devant faire l’objet d’une justification dans une annexe du projet de loi de finances.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 143 -->
 
 ##### AMÉNAGEMENTS DU PLAFONNEMENT PROPOSÉS POUR 2015
 
@@ -4784,7 +4663,6 @@ concernent principalement trois taxes, affectées à l’Agence nationale de l�
 - Le plafond d’affectation de la fraction affectée à la Société du Grand Paris de la taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux, perçue dans la région Île-de-France qui sera relevé de 350 à 375 M€ en 2015, en cohérence avec les besoins financiers de l’établissement conformément à la volonté du Gouvernement de réaliser les projets d’infrastructures de transport nouvelles du Grand Paris.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2015 -->
 
 L’ensemble des mesures d’évolution des plafonnements pour 2015 présentées dans le projet de loi de finances pour 2015, conjuguées aux contributions exceptionnelles de divers opérateurs proposés dans le même projet de loi, représentent une économie sur la norme de dépense de 1,1 Md€ (cf. encadré ci-dessous).
 
@@ -4858,7 +4736,6 @@ La mise en œuvre du plafonnement en 2013 a permis de respecter le niveau d’af
 - Le prélèvement sur les jeux exploités par la Française des Jeux hors paris sportifs, affecté au Centre national de Développement du Sport, pour 15 M€.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 145 -->
 
 Les objectifs de renforcement de la gouvernance et du contrôle d’affectation des ressources des opérateurs par l’État et le Parlement sont ainsi atteints. Les révisions 2015 des plafonds proposées par le Gouvernement tiennent compte des données d’exécution 2013 notamment en cas d’écart significatif entre le niveau de plafond et le rendement réel de la taxe.
 
@@ -4877,7 +4754,6 @@ Le tableau ci-après présente :
 PLF.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2015 -->
 
 <!-- tableau id=p146-t113 pages=146-149 -->
 - **Unité** : En milliers d'euros
@@ -4977,10 +4853,8 @@ PLF.
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 149 -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2015 -->
 
 ##### TABLEAU RÉCAPITULATIF
 
@@ -5026,7 +4900,6 @@ L’organisation du classement par catégorie du Secteur local et en différents
 Le classement retenu pouvant ainsi varier selon le champ d’application de l’imposition ou encore les organismes bénéficiaires des taxes, une analyse des récapitulations présentées dans le tableau devra donc tenir compte de cette convention d’organisation.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État ORGANISMES D’ADMINISTRATION CENTRALE Voies et Moyens I 151 -->
 
 ### ORGANISMES D’ADMINISTRATION CENTRALE
 
@@ -5152,10 +5025,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I ORGANISMES D’ADMINISTRATION CENTRALE PLF 2015 (Recettes nettes en millions d’euros) -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État SECTEUR SOCIAL Voies et Moyens I 163 -->
 
 ### SECTEUR SOCIAL
 
@@ -5224,10 +5095,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État SECTEUR SOCIAL (Recettes nettes en millions d’euros) Voies et Moyens I 169 -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I SECTEUR LOCAL PLF 2015 -->
 
 ### SECTEUR LOCAL
 
@@ -5343,10 +5212,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I SECTEUR LOCAL PLF 2015 (Recettes nettes en millions d’euros) -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État DIVERS Voies et Moyens I 181 -->
 
 ### DIVERS
 
@@ -5447,7 +5314,6 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2015 Produit des impôts affectés à des personnes morales autres que l’État DIVERS (Recettes nettes en millions d’euros) Voies et Moyens I 187 -->
 
 <!-- p. 188 -->
 
@@ -5456,7 +5322,6 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 # Mesures fiscales adoptées depuis le dépôt du précédent PLF
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2015 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I 189 -->
 
 Conformément à l’article 12 de la loi de règlement pour 2007, sont présentées dans le présent fascicule les dispositions relatives aux règles concernant l’assiette, le taux et les modalités de recouvrement des impositions de toute nature, adoptées depuis le dépôt du projet de loi de finances de l’année précédente.
 
@@ -5522,7 +5387,6 @@ Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2015 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I 191 -->
 
 <!-- p. 192 -->
 
@@ -5531,7 +5395,6 @@ Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son
 # Résultats du contrôle fiscal
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 193 -->
 
 L'article 66 de la loi de finances pour 1976 prévoit que les résultats du contrôle fiscal seront publiés en annexe du fascicule des voies et moyens.
 
@@ -5548,7 +5411,6 @@ Comme les années précédentes, le bilan de l'action menée par les services en
 - des procédures d’opposition à fonction.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
 
 ### RÉSULTATS DES OPÉRATIONS DE CONTRÔLE
 
@@ -5563,7 +5425,6 @@ Il est précisé que :
 ##### 1. RÉSULTATS DU CONTRÔLE FISCAL
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 195 -->
 
 La direction générale des finances publiques (DGFiP) garantit l’égalité des citoyens devant l’impôt en s’assurant, dans le cadre de sa mission de contrôle fiscal, du respect de leurs obligations fiscales.
 
@@ -5602,7 +5463,6 @@ Les droits nets rappelés sont en retrait et atteignent 8,47 milliards d’euros
 Dans le même temps, les montants recouvrés (droits et pénalités) s’élèvent à près de 2,49 milliards d’euros au 31 décembre 2013 pour les créances de l’année.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
 
 La répartition des résultats entre les différents impôts traduit cette année encore une présence toujours marquée sur l’impôt sur les sociétés, avec des droits qui s’élèvent à près de 3 milliards d’euros soit 35 % du total de ceux issus du contrôle externe (contre 3,6 milliards d’euros en 2012 et 39 % du total de ceux issus du contrôle externe).
 
@@ -5656,7 +5516,6 @@ La part des directions nationales, qui contrôlent les grandes entreprises et le
 (1) Dégrèvement résultant, pour l’essentiel, de compensation entre l’impôt sur le revenu et l’impôt sur les sociétés. (2) Il s’agit du total tous impôts confondus, y compris les impositions directes locales, les droits d’enregistrement et les autres impôts.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 197 -->
 
 - Des délais de contrôle en diminution
 
@@ -5699,7 +5558,6 @@ La déclaration pré-remplie, enrichie des revenus de capitaux mobiliers en 2008
 Le montant des droits supplémentaires issus du contrôle d’initiative est à la hausse ce qui démontre les progrès en termes de sélectivité des dossiers.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
 
 Le contrôle corrélé des revenus et du patrimoine des dossiers à fort enjeu (DFE) est organisé sur une période triennale (2013-2015) dont l’année 2013 est la première année de contrôle. Une modification des seuils est intervenue au 1er janvier 2013 : désormais, un foyer fiscal est considéré comme DFE si son revenu brut est supérieur à 270 000 euros (au lieu de 220 000), ce seuil étant porté à 500 000 euros dans l'hypothèse où le cumul des revenus issus des traitements et salaires et des pensions de retraite représente au moins 75 % du revenu brut, et/ou s'il possède un actif brut ISF supérieur à 3 millions (seuil inchangé).
 
@@ -5751,7 +5609,6 @@ Les tableaux ci-après présentent les résultats par interrégion. Les résulta
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 199 -->
 
 <!-- tableau id=p199-t154 pages=199 -->
 - **Titre** : (Nombres en unités et montants en millions d'euros)
@@ -5789,7 +5646,6 @@ Les tableaux ci-après présentent les résultats par interrégion. Les résulta
 (1) Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
 
 <!-- tableau id=p200-t161 pages=200 -->
 - **Titre** : 5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
@@ -5822,7 +5678,6 @@ Les tableaux ci-après présentent les résultats par interrégion. Les résulta
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 201 -->
 
 ### RECOUVREMENT DES IMPOSITIONS DE CONTRÔLE FISCAL SUR PLACE
 
@@ -5873,7 +5728,6 @@ Au cours de l'année 2013, le taux de recouvrement brut sur les émissions des a
 - de 3,06 points pour les autres impôts d’État (87,00 % contre 83,94 %) ;
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
 
 - de 8,89 points globalement (63,50 % contre 54,61 %).
 
@@ -5922,7 +5776,6 @@ Pour l'impôt sur le revenu et les prélèvements sociaux, le poids des restes �
 Pour les autres impôts d’État, le poids des restes à recouvrer dans les émissions est plus important en montant qu'en nombre : 13 % des cotes, en montant, restent à recouvrer, ce qui représente 11,5 % du nombre des émissions.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 203 -->
 
 ##### LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2012 ET 2013.
 
@@ -5960,7 +5813,6 @@ Le taux net des suspensions légales de poursuite, apprécié au 31/12/N+1, a gl
 Les suspensions légales de poursuites représentent 39,8 % du montant total des prises en charge, soit 40,3 % du montant des émissions d’impôt sur le revenu et de prélèvements sociaux et 8,7 % du montant des émissions d'autres impôts d'État.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
 
 <!-- tableau id=p204-t138 pages=204 -->
 - **Titre** : ♦ Les émissions de 2013 Situation au 31/12/2013 Total
@@ -5992,7 +5844,6 @@ Pour l’impôt sur le revenu et les prélèvements sociaux, les taux de recouvr
 Pour les autres impôts d’État, les taux de recouvrement ont aussi baissé : -19,34 points pour le taux de recouvrement brut, -19,46 points pour le taux de recouvrement net des suspensions légales de poursuites et -18,84 points pour le taux de recouvrement effectif.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 205 -->
 
 #### ANNEXE I
 
@@ -6050,7 +5901,6 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
 
 ##### 3. IMPÔTS DONT LE RECOUVREMENT EST ASSURÉ PAR L’EX DIRECTION GÉNÉRALE DES IMPÔTS
 
@@ -6100,7 +5950,6 @@ A la fin 2013, les sommes à recouvrer sont encaissées à hauteur de 19,6 % pou
 A la fin 2013, les sommes à recouvrer sont encaissées à hauteur de 48,2% pour les créances mises en recouvrement au cours de cette même année. Les créances de l’année 2011, qui sont exceptionnellement élevées, sont recouvrées à hauteur de 72,5 %. Les créances des millésimes 2010 et 2012 sont, pour leur part, recouvrées respectivement à hauteur de 68 % et de 65 %.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 207 -->
 
 ### POURSUITES PÉNALES POUR FRAUDE FISCALE
 
@@ -6147,7 +5996,6 @@ La commission des infractions fiscales a examiné, au cours de l'année 2013, 1 
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
 
 ### PLAINTES POUR ESCROQUERIE FISCALE
 
@@ -6164,7 +6012,6 @@ La commission des infractions fiscales a examiné, au cours de l'année 2013, 1 
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 209 -->
 
 ### PROCÉDURES D’OPPOSITION À FONCTIONS (1)
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -119,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Remboursements et dégrèvements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -146,7 +144,6 @@ Les principales évolutions de l'exécution ont été les suivantes, entre 2020 
 - L'exécution de l'action 13 (gestion de l'impôt) a baissé d’environ 5,5 Md€ entre les deux années. Cette diminution s’explique à hauteur de 1,3 Md€ par de moindres dégrèvements d’impôt sur le revenu liés à des erreurs déclaratives en 2021, à hauteur de 2,0 Md€ par le fait qu’un contentieux exceptionnel avait été payé en 2020.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Remboursements et dégrèvements Mission 9 -->
 
 De manière similaire, le programme 201 « remboursements et dégrèvements d'impôts locaux » recense les dépenses correspondant aux dégrèvements d'impôts locaux, ainsi que celles liées à des opérations comptables (remises gracieuses, annulations, admissions en non-valeur de recettes).
 
@@ -157,7 +154,6 @@ Par ailleurs, l'exécution 2021 des dépenses du programme 201 s'est soldée par
 In fine, l'exécution des dépenses du programme 201 est très sensiblement inférieure à celle de 2020 (- 64,7 %). Cette évolution résulte essentiellement de la réforme de la TH. La suppression de la TH a pris la forme d’un dégrèvement progressif pour les foyers les plus modestes jusqu’en 2020. A partir de 2021, ce dégrèvement a été remplacé par une exonération, d’où la baisse de 13,7 Md€ des dégrèvements de TH entre 2020 et 2021. La suppression de la part régionale de CVAE a également impacté à la baisse les dépenses du programme 201 par la diminution de moitié du dégrèvement barémique entre 2020 et 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -191,7 +187,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Remboursements et dégrèvements Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -219,7 +214,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -257,7 +251,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 200 : Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -290,7 +283,6 @@ INDICATEUR 1.1 : Part des demandes de remboursement de crédit de TVA et des res
 ##### INDICATEUR 1.3 : Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 200 15 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -333,7 +325,6 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 Sources des données : Les résultats de l’indicateur sont collectés à partir des applications informatiques de la DGFiP. Les sources sont les mêmes que celles servant au calcul de l’indicateur n°1 du présent programme.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -370,7 +361,6 @@ L'objectif prioritaire de traiter, dans un délai inférieur ou égal à 30 jour
 À fin 2021, 91,92 % des demandes de RCTVA et des restitutions de trop versé d'IS avaient été remboursées en moins de 30 jours, proportion légèrement inférieure à celle observée en 2020 (92,47 %), qui s’expliquait par les mesures d’accélération mises en œuvre durant la crise sanitaire.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 200 17 -->
 
 ###### La composante TVA de l'indicateur
 
@@ -416,7 +406,6 @@ Les taux indiqués correspondent aux parts de crédits de TVA ayant eu un impact
 - en restitution au titre des excédents remboursés (figurant au programme 200).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Objectifs et indicateurs de performance PLR 2021 -->
 
 <!-- tableau id=p018-t158 pages=18 -->
 - **Titre** : Pour mémoire, la chronique des recouvrements des soldes bruts d’impôt sur les sociétés est mentionnée dans le tableau suivant.
@@ -458,7 +447,6 @@ Au 31 décembre 2021, 95,4 % des réclamations avaient été traitées dans le 
 En matière d’IR, près de 707 000 décisions (hors contrôle fiscal externe) ont été prononcées par les services locaux en 2021 (contre plus de 758 000 en 2020) dont environ 595 000 ont donné lieu à un dégrèvement. Les motifs de dégrèvements les plus fréquents concernent les réclamations afférentes aux charges ouvrant droit à crédit ou réduction d’impôts (près de 128 000 en 2021), aux traitements, salaires et pensions (plus de 98 000 en 2021) et aux changements de situation des foyers fiscaux (plus de 69 000 en 2021).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 200 19 -->
 
 En matière de contribution à l’audiovisuel public, près de 394 000 décisions ont été prononcées par les services locaux en 2021 (contre 376 000 en 2020) dont environ 372 000 ont donné lieu à un dégrèvement (contre 362 000 en 2020). Dans la moitié des cas (185 000 affaires), le dégrèvement prononcé fait suite à une réclamation pour non-détention de poste.
 
@@ -467,7 +455,6 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 1 Hors réclamations portant sur le PAS
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -540,7 +527,6 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 21 -->
 
 <!-- tableau id=p021-t412 pages=21-22 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -609,10 +595,8 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 23 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -659,7 +643,6 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p024-t334 pages=24-25 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -708,7 +691,6 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 25 -->
 
 <!-- tableau id=p025-t492 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -733,7 +715,6 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -756,7 +737,6 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 27 -->
 
 ## Justification au premier euro
 
@@ -831,7 +811,6 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p028-t546 pages=28 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -844,7 +823,6 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 29 -->
 
 <!-- tableau id=p029-t164 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -878,7 +856,6 @@ Enfin, la nouvelle composante portant sur le prélèvement à la source a repré
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -920,7 +897,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 31 -->
 
 #### SOUS-ACTION
 
@@ -961,7 +937,6 @@ Cette sous-action n’a quasiment pas été mouvementée au cours de l’année.
 La sous-action a été créée en 2013 afin d’accueillir les remboursements et dégrèvements de contribution sociale sur les bénéfices (CSB). L’évolution des recettes et des dépenses de CSB est corrélée à celle de l’impôt sur les sociétés. La prévision de la dépense a été légèrement ajustée au fil de l’année en fonction des dépenses constatées comptablement. Sans surprise, l’exécution est quasiment en ligne avec la prévision telle qu’elle figurait au PLFR2.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2021 -->
 
 #### SOUS-ACTION
 
@@ -1005,7 +980,6 @@ In fine, la dépense de la sous-action s’élève à 10,8 Md€ en 2021, dont 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 33 -->
 
 <!-- tableau id=p033-t152 pages=33 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1058,7 +1032,6 @@ Pour mémoire, ces montants concernent la seule part restituée de ces crédits 
 In fine, l’exécution 2021 de 1,7 Md€ est très proche du montant inscrit dans au PLF pour 2021 (1,6 Md€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2021 -->
 
 #### SOUS-ACTION
 
@@ -1105,7 +1078,6 @@ La sous-action 12-06 correspond aux montants de dégrèvements de contribution �
 L’écart entre les montants dégrevés au titre des personnes de condition modeste et des droits acquis, et les montants effectivement compensés pour les sociétés audiovisuelles publiques, s’explique par le mécanisme de garantie de ressources de la CAP. En effet, chaque année, un article du PLF prévoit que si les encaissements de CAP en fin d’année sont inférieurs au montant de la prévision, l’État compense cet écart, en accroissant le montant des dégrèvements compensés à due concurrence. Le mécanisme de garantie des ressources a ainsi été activé pour la dernière fois en 2016.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 35 -->
 
 A l’inverse, lorsque les encaissements de CAP sont suffisants pour que la dotation versée aux sociétés audiovisuelles publiques corresponde à l’engagement de la LFI, les dégrèvements ne sont pas nécessairement compensés dans leur intégralité.
 
@@ -1146,7 +1118,6 @@ La dépense était difficile à évaluer pour l’année 2021 en raison de la mi
 En raison de l’élargissement du dispositif en 2022, la dépense de cette sous-action devrait fortement augmenter au cours des prochaines années.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p036-t161 pages=36 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat
@@ -1217,10 +1188,8 @@ En raison de l’élargissement du dispositif en 2022, la dépense de cette sous
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2021 -->
 
 #### SOUS-ACTION
 
@@ -1265,7 +1234,6 @@ Pour mémoire, les versements effectués au titre de la convention bilatérale f
 In fine, l’exécution est en ligne avec la prévision de LFI 2021 (2,4 Md€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 39 -->
 
 #### SOUS-ACTION
 
@@ -1320,7 +1288,6 @@ La prévision a été revue à 0,8 Md€ dans le cadre du PLFR1, afin de prendr
 In fine, l’exécution à 0,8 Md€ comprend notamment une dépense de 0,4 Md€ au titre des intérêts moratoires relatifs à des contentieux de série et une dépense de 0,1 Md€ afférente à une dation exceptionnelle.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2021 -->
 
 #### SOUS-ACTION
 
@@ -1333,7 +1300,6 @@ La prévision a été revue à la baisse à 0,2 Md€ dans le cadre du PLFR1 po
 In fine, l’exécution s’inscrit à 0,1 Md€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 41 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1361,7 +1327,6 @@ In fine, l’exécution s’inscrit à 0,1 Md€.
 # PROGRAMME 201 : Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1394,7 +1359,6 @@ Enfin, la dépense de l’action 04 (admission en non-valeur) est stable entre 2
 ##### INDICATEUR 1.1 : Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 201 45 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1429,7 +1393,6 @@ Au 31 décembre 2021, l’indicateur affiche un taux de 96,5 %, dépassant ains
 La stabilisation du nombre de redevables de la TH sur les résidences principales en 2021 (80  % des foyers fiscaux aux revenus les plus modestes bénéficient d’une exonération totale de la taxe d’habitation depuis 2020) permet de maintenir le nombre de réclamations traitées par les services locaux à un niveau très proche (+ 0,7 %) de celui observé en 2020.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1465,7 +1428,6 @@ La stabilisation du nombre de redevables de la TH sur les résidences principale
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 201 47 -->
 
 <!-- tableau id=p047-t164 pages=47 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1497,7 +1459,6 @@ La stabilisation du nombre de redevables de la TH sur les résidences principale
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1552,7 +1513,6 @@ La stabilisation du nombre de redevables de la TH sur les résidences principale
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 201 49 -->
 
 <!-- tableau id=p049-t225 pages=49 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1592,7 +1552,6 @@ La stabilisation du nombre de redevables de la TH sur les résidences principale
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1640,7 +1599,6 @@ La stabilisation du nombre de redevables de la TH sur les résidences principale
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 51 -->
 
 <!-- tableau id=p051-t164 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1674,7 +1632,6 @@ La stabilisation du nombre de redevables de la TH sur les résidences principale
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1708,7 +1665,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 53 -->
 
 #### SOUS-ACTION
 
@@ -1751,7 +1707,6 @@ Enfin, la valeur ajoutée ayant fortement diminué entre 2019 et 2020, le nombre
 La dépense totale apparaît quasiment stable entre 2020 et 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p054-t161 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Taxe d'habitation
@@ -1795,7 +1750,6 @@ Dans ce contexte, l’action concerne en 2021 les seules dépenses consécutives
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 55 -->
 
 <!-- tableau id=p055-t186 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

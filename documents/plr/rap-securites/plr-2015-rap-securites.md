@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sécurités
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -143,7 +140,6 @@ Le nombre de tués sur les routes s'inscrit à la hausse alors même que les acc
 ### Pour passer sous le seuil des 2 000 personnes tuées sur les routes par an à l'horizon 2020, le Gouvernement a édicté vingt-six mesures, qui s’articulent autour de quatre axes majeurs : sensibiliser, prévenir et former ; protéger les plus
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 9 -->
 
 vulnérables ; lutter contre les infractions graves et améliorer la sécurité des véhicules et des infrastructures. La plupart de ces mesures sont effectives depuis le 31 décembre 2015, tel l'abaissement de la limite autorisée du taux d'alcoolémie pour les titulaires d'un permis probatoire ou les conducteurs en apprentissage.
 
@@ -172,7 +168,6 @@ La rénovation du cadre statistique pour une information complète du citoyen s'
 Enfin, dans le domaine du soutien non opérationnel, la mise en place des secrétariats généraux pour l'administration du ministère de l’Intérieur (SGAMI) s'achèvera en 2016 par l'Île-de-France. Le secrétariat général du ministère s'est doté en 2015 d'outils de pilotage et d'évaluation sous la forme d'un tableau de bord de chacune de ces structures mutualisées au niveau zonal, en charge des fonctions support des deux forces de sécurité intérieure et de la sécurité civile.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -227,7 +222,6 @@ Enfin, dans le domaine du soutien non opérationnel, la mise en place des secré
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 11 -->
 
 ### OBJECTIF MSB.4 (P152.1) : Evaluer objectivement la prévention de la délinquance
 
@@ -280,7 +274,6 @@ Enfin, dans le domaine du soutien non opérationnel, la mise en place des secré
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ### OBJECTIF MSB.7 (P161.2) : Assurer l'efficacité et l'efficience des opérations de secours aux personnes en hélicoptère en milieux difficiles
 
@@ -325,7 +318,6 @@ Enfin, dans le domaine du soutien non opérationnel, la mise en place des secré
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -371,7 +363,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -425,7 +416,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -499,10 +489,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Sécurités Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -523,7 +511,6 @@ Les programmes de la mission « Sécurités » font l’objet de plusieurs déve
 Pour mener à bien les politiques publiques qui lui incombent en matière de sécurité et d’éducation routières, le programme 207 « Sécurité et éducation routières » nécessite la participation active des fonctions support des programmes 216 « Conduite et pilotage des politiques de l’intérieur » du ministère de l’intérieur et 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » du ministère de l’écologie, du développement durable et de l’énergie. Il bénéficie à ce titre d’un déversement de crédits en provenance de ces programmes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurités Mission ANALYSE DES COÛTS PLR 2015 -->
 
 En matière de sécurité civile, l’activité des programmes 176 « Police nationale » de la mission « Sécurités » et 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État », ainsi que celle du programme 309 « Entretien des bâtiments de l’État » du ministère de l’économie et des finances, concourent aux actions de politiques publiques du programme 161 « Sécurité civile ».
 
@@ -548,7 +535,6 @@ Ainsi, le montant du programme 176 « Police nationale » en dépenses complète
 Le montant total des dépenses complètes exécutées en 2015 de la mission « Sécurités » s’établit à 19 089 M€ contre un montant direct de 18 313 M€, variant peu par rapport à celui du RAP 2014 de 18 630 M€ (+ 2,4 %).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Sécurités Mission 19 -->
 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -565,7 +551,6 @@ En titre 2, les évolutions par action sont très disparates entre prévision et
 Enfin, l’action support 06 « Commandement, ressources humaines et logistique », ventilée entre les cinq autres actions, connaît également une diminution des crédits consommés par rapport au prévisionnel, ce qui illustre le redéploiement des crédits au profit des actions opérationnelles dédiées à la sécurité et à la protection des personnes, dans un contexte de menace terroriste.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurités Mission ANALYSE DES COÛTS PLR 2015 -->
 
 <!-- tableau id=p020-t209 pages=20 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -614,7 +599,6 @@ Enfin, l’action support 06 « Commandement, ressources humaines et logistique 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Sécurités Mission 21 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -666,7 +650,6 @@ L’écart de près de 6 M€ entre les coûts directs et les dépenses directes
 Le programme 207 ne comprend plus depuis le 1er janvier 2015 de crédits de rémunération, transférés au programme 216 « Conduite des politiques de l’intérieur ». Les dépenses d’investissement s’établissent pour ce programme à 1,4 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 176 -->
 
 # Police nationale
 
@@ -685,7 +668,6 @@ Le programme 207 ne comprend plus depuis le 1er janvier 2015 de crédits de rém
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -706,7 +688,6 @@ Promulguée le 24 juillet 2015, la loi sur le renseignement avait déjà amorcé
 Par ailleurs, face à cette menace terroriste élevée, l’échange d’informations opérationnelles entre les structures nationales de renseignement a été conforté. Outre le bureau de liaison entre la DGSI et le SCRT (au plan central et au plan territorial), l’unité de coordination de la lutte antiterroriste (UCLAT), grâce à son département de lutte contre la radicalisation, assure l’échange d’information et la détection des signaux faibles. Le centre national d’assistance et de prévention de la radicalisation (CNAPR), rattaché à l’UCLAT, a décliné le plan gouvernemental de lutte contre la radicalisation. En juin 2015, un État-major opérationnel de prévention du terrorisme (EMOPT) a ainsi été créé afin d’assurer le contrôle du suivi effectif des individus signalés pour radicalisation. Cette entité regroupe des représentants de l’ensemble des forces et des services concernés dans une logique de transversalité et de partage de l’information. La prévention est également un axe majeur de la lutte contre le terrorisme. À ce titre, le fonds interministériel de prévention de la délinquance (FIPD) s’est vu doté de ressources complémentaires pour poursuivre ses actions. Au total, 61,5 M€ de crédits de hors titre 2 ont été prévus en 2015. Le plan de renforcement des moyens de lutte contre le terrorisme prévoit également des mesures visant à accroître la protection individuelle des fonctionnaires de police. Ainsi, des gilets pare-balles et des casques d’intervention viendront équiper les personnels des unités spécialisées et des services de voie publique.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Police nationale Programme n° 176 25 -->
 
 ### Crise migratoire : un enjeu national de lutte contre l’immigration irrégulière ancrée dans une coopération européenne
 
@@ -723,7 +704,6 @@ Les ZSP illustrent, avec succès, la démarche partenariale de lutte contre l’
 Par ailleurs, en matière de sécurité et de paix publiques, la police nationale a renforcé son action de lutte contre les cambriolages et les vols à main armée, notamment ceux réalisés au préjudice des résidences principales et secondaires. L’objectif principal a été de diminuer les violences crapuleuses et de contribuer à la révélation, ainsi qu’à une meilleure appréhension, des violences non crapuleuses. Le plan d’actions relatif à la lutte contre les vols par effraction et les vols à main armée a été reconduit et un plan d’action relatif aux vols de véhicules et de deux roues motorisés a été mis en œuvre. En 2015, les taux d’élucidation des vols avec violence et des cambriolages sont en légère hausse et témoignent d’un engagement constant des services sur le terrain (avec 37,84 % en 2015). À noter également sur l’agglomération parisienne : d’une part la mise en œuvre d’un plan particulier de protection des touristes, principales victimes des vols à la tire, prévoyant des campagnes de communication et sensibilisation en partenariat principalement avec les ambassades asiatiques. D’autre part, le démantèlement de plusieurs réseaux de traite des êtres humains, de vols (à la tire et de téléphones portables), grâce aux investigations menées par les services de police parisiens depuis 4 ans, en collaboration avec les forces de sécurité européennes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 Enfin, la police nationale a poursuivi ses efforts pour développer le volet patrimonial des enquêtes et faire progresser la saisie des avoirs criminels. En 2015, la valeur des avoirs criminels saisis s’est élevée à 421 291 450 €.
 
@@ -746,7 +726,6 @@ L’année 2015 a été la première année de fonctionnement concomitant de la 
 - au plan zonal, des secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI), créés le 1er mai 2014).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Police nationale Programme n° 176 27 -->
 
 L’enjeu de cette nouvelle chaîne est d’intégrer et d’optimiser les ressources et moyens de la police, de la gendarmerie, de la sécurité civile et, pour partie des préfectures, notamment en s’appuyant au niveau zonal sur des structures mutualisées : ateliers mécaniques communs, gestion des moyens territoriaux, notamment la logistique, les achats et les opérations immobilières. Dans le cadre de la réforme territoriale instaurant une nouvelle cartographie des régions, un chantier de réorganisation zonale des services est engagé depuis fin 2015, avec notamment la mise en œuvre du rattachement de l’ancienne région Midi-Pyrénées à la zone Sud de Marseille. L’année 2015 a également été marquée par la reprise du transfert à l’administration pénitentiaire des extractions judiciaires qui devra s’achever en 2019. Trois nouvelles régions ont été reprises au cours de l’année 2015 permettant aux policiers de se concentrer sur leurs missions essentielles.
 
@@ -784,7 +763,6 @@ Le programme « Police nationale » assure la tutelle de deux opérateurs. L’�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ### INDICATEUR 2.5 Recentrage des forces sur leur coeur de métier
 
@@ -813,7 +791,6 @@ Le programme « Police nationale » assure la tutelle de deux opérateurs. L’�
 ### INDICATEUR 5.1 Taux de disponibilité technique des véhicules
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -845,7 +822,6 @@ Les forces de police ont obtenu des résultats satisfaisants avec une diminution
 En zone de sécurité publique, la rubrique « violences physiques non crapuleuses » est particulièrement touchée par l’évolution des faits d’homicides à l’encontre de mineurs de moins de 15 ans (+172 %), de violences à l’égard des enfants - violences, mauvais traitements et abandons d’enfants - (+ 3 367 faits).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 1.2 mission
 
@@ -897,7 +873,6 @@ Enfin, les destructions et dégradations de véhicules privés sont en très net
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 31 -->
 
 Commentaires techniques
 
@@ -937,7 +912,6 @@ En revanche, le nombre de procédures en matière d'aide à l'entrée, à la cir
 Le nombre de facilitateurs interpellés est en hausse de 13 % en métropole, dans un contexte de crise migratoire européenne et une augmentation massive des flux migratoires, notamment aux frontières avec l'Allemagne, l'Italie et la Grande-Bretagne. Ces flux multiplient les possibilités de trafic de migrants. Face à cette crise migratoire, les unités spécialisées de la police aux frontières sont fortement mobilisées dans les zones sensibles, appuyées par les unités des forces mobiles déployées dans le cadre de la mise en oeuvre d'un plan national de lutte contre l'immigration clandestine.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 2.3 Bilan des avoirs criminels saisis
 
@@ -986,7 +960,6 @@ Le taux de signalisations biologiques a progressé en 2015, les services de poli
 Le taux de signalisations papillaires a également augmenté entre 2014 et 2015, les services de police technique et scientifique ont signalisé 624 496 personnes en 2015 contre 605 277 en 2014.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 33 -->
 
 ### INDICATEUR 2.5 Recentrage des forces sur leur coeur de métier
 
@@ -1036,7 +1009,6 @@ Mode de calcul : Nombre d’heures consacrées aux activités hors des locaux de
 Analyse des résultats Le taux d’engagement des effectifs sur le terrain connaît une intensité comparable aux années précédentes. Si le taux réalisé en 2015 est en deçà de la cible fixée, il démontre cependant la capacité qu’ont eu les services de police à maintenir leur présence auprès du public, dans le cadre de la lutte contre le terrorisme, la délinquance quotidienne et la grande criminalité, tout en faisant face aux contraintes liées à la multiplication des investigations conduites et des procédures engagées, ainsi qu’aux servitudes des missions périphériques. Par ailleurs, le plan d’urgence et les dispositifs VIGIPIRATE ont eu un impact sur l’activité des services de la sécurité publique. En conséquence , les actions de prévention et de dissuasion de la délinquance ont progressé d’un point, ce qui représente une variation de 1 181 449 d’heures fonctionnaires (HF). Le volume horaire consacré aux opérations de sécurisation de type VIGIPIRATE en 2015 représente plus de trois fois la valeur de 2014, passant de 651 619 HF à 2 360 837 HF. Idem dans la capitale, où 749 395 HF ont été effectuées en 2015 au titre des dispositifs VIGIPIRATE contre 72 519 HF en 2014.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 2.7 Délai moyen d'intervention de nuit
 
@@ -1083,7 +1055,6 @@ Mode de calcul : (Nombre d’heures fonctionnaires réalisées par les compagnie
 Commentaires : un résultat stable, ou en hausse, démontre une efficacité accrue car l'activité de renfort des unités est rapportée aux heures réalisées, toutes missions confondues.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 35 -->
 
 Analyse des résultats L'indice d'engagement des forces mobiles en prévention de proximité s'établit à 0,57, en deçà de la valeur cible du PAP 2015 (>1). Ce résultat s'explique par le niveau historiquement bas de compagnies déployées en sécurité générale (en diminution de 7 unités/jour par rapport à 2014) au sein d'un emploi général qui s'est accru entre les deux exercices de référence (+ 0,13 unité/jour). Cette configuration d'emploi résulte d'abord des événements terroristes qui ont frappé le territoire national aux mois de janvier et de novembre 2015 et du volume subséquent d'unités dédiées aux missions VIGIPIRATE (8,18 u/j). Elle est ensuite la conséquence de la montée en puissance continue du contingent d'unités employées sur les missions de renfort de police aux frontières (5,35 u/j) dans le Calaisis ainsi qu'à la frontière franco-italienne. Elle s'explique enfin par des événements d'ampleur comme l'organisation de la 21e conférence des parties à Paris sur le changement climatique (COP 21).
 
@@ -1132,7 +1103,6 @@ Analyse des résultats
 Le nombre de tués, en zone police, reste stable (-1 mort) en 2015. Sur l'agglomération parisienne, on observe toutefois une hausse du nombre des tués, avec près de 10 victimes en plus en 2015. Il est à noter que les piétons représentent 44,7 % des victimes et les conducteurs de deux et trois roues motorisées près de 18%. Cela s'explique par le fait que 58% des ménages de la capitale ne possèdent pas de voiture, faisant de la marche à pied le principal mode de déplacement des parisiens. Cette sur-représentation des piétons et 2 roues et les nombreux conflits d'usage qu'ils génèrent, expliquent ce particularisme. C’est pourquoi, en 2016, les opérations de lutte contre l’insécurité routière et des actions de sensibilisation seront organisées avec un accent particulier sur la priorité due aux piétons et la circulation inter-files des deux roues.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 4.2 Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool
 
@@ -1171,7 +1141,6 @@ Sources des données : DCSP, DCCRS et PP.
 Analyse des résultats En 2015,l’indice d’efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiants est meilleur qu’en 2014 grâce à l’action soutenue des forces de police. Ainsi, on constate une augmentation de 35 % du nombre d’infractions relatives aux stupéfiants sur la route. Malgré ces actions préventives et répressives, on observe également une augmentation du nombre de dépistages positifs aux stupéfiants à la suite d’un accident mortel.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 37 -->
 
 ### INDICATEUR 4.4 Indice d'efficacité des opérations de contrôle de vitesse
 
@@ -1220,7 +1189,6 @@ Sources des données : SAELSI
 Analyse des résultats On constate entre 2014 et 2015 une légère amélioration du taux de disponibilité des véhicules de police. Ce résultat s’explique par une activité de soutien en atelier performante, en termes de délais et de prestations rendues, ainsi que la poursuite de la mutualisation avec les ateliers garages de la gendarmerie nationale, qui permet de bénéficier d’un maillage territorial important et ainsi de réduire les délais d’immobilisation.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1275,7 +1243,6 @@ Analyse des résultats On constate entre 2014 et 2015 une légère amélioration
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 39 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1326,7 +1293,6 @@ Consommations sur le titre 4 : 615
 Consommations sur le titre 4 : 615
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1371,7 +1337,6 @@ Consommations sur le titre 4 : 615
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 41 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1416,7 +1381,6 @@ Consommations sur le titre 4 : 615
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p042-t138 pages=42 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -1476,7 +1440,6 @@ Consommations sur le titre 4 : 615
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 43 -->
 
 <!-- tableau id=p043-t221 pages=43 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1495,7 +1458,6 @@ Consommations sur le titre 4 : 615
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1518,7 +1480,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1577,7 +1538,6 @@ Pour le titre 2, le montant initial du PLF 2015 est de 8 718 418 488 € (en AE 
 [^250]: 250 000
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Le montant ouvert en LFI hors titre 2 s’élève à 937 725 829  € en AE et 971 746 114 € en CP, soit une évolution de -1 % en AE et en CP.
 
@@ -1620,7 +1580,6 @@ Pour les mouvements sortants :
 - le décret n° 2015-1560 du 30 novembre 2015 portant transfert de crédits à l’attention du ministère des affaires étrangères d’un montant de 85 168 € en AE et en CP dans le cadre de la COP 21 au titre de la participation du programme au financement du poste de commandement opérationnel au Bourget ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 47 -->
 
 - le décret n° 2015-1561 du 30 novembre 2015 portant virement de crédits vers le programme 216 au titre d’une contribution à un projet immobilier d’administration centrale pour 612 213 € en CP. Les mouvements réglementaires de crédits intervenus en gestion 2015 en hors titre 2 ont permis d’abonder le programme de 137 M€ en AE et de 72,16 M€ en CP.
 
@@ -1645,7 +1604,6 @@ Cependant, la contribution du CRIF est dépendante de la réalisation d’opéra
 Enfin, s’agissant du titre 2, aucune attribution de produits ni aucun fonds de concours n’ont été rattachés au programme.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p048-t150 pages=48 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1685,7 +1643,6 @@ Pour le titre 2, la réserve de précaution s’élevait à 43 592 093 € en d�
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 49 -->
 
 <!-- tableau id=p049-t269 pages=49 -->
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2015 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2014 sur 2015 (9) | dont impact des schémas d’emplois 2015 sur 2015 (10) |
@@ -1727,7 +1684,6 @@ Les corrections techniques apportées en colonne 8 tiennent compte du mode de ca
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1775,7 +1731,6 @@ La consommation ETPT de l’année 2015 s’élève à 143 982, pour un plafond 
 18 ETPT ont été transférés en gestion sur le programme 176 « Police nationale » par décret n° 2015-1596 du 7 décembre 2015 portant transfert de crédits, au titre de la compensation des délégués du préfet.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 51 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1810,7 +1765,6 @@ La ligne « Autres » comprend principalement les directions zonales des compagn
 Depuis le 1er janvier 2014, la catégorie « Autres » compte aussi le nouveau service des forces d'interventions de la police nationale (FIPN) regroupant les GIPN et le RAID (315 ETPT).Les GIPN étaient auparavant comptabilisés au niveau inter-régional ou départemental au sein de la direction centrale de la sécurité publique (DCSP).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1892,7 +1846,6 @@ Les taux appliqués en 2015 ont été les suivants :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 53 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » d’un montant de -32,5 M€ comprend :
 
@@ -1943,7 +1896,6 @@ La consommation de masse salariale hors CAS pensions en 2015 s’est élevée à
 - des prévisions sous-estimées à hauteur de 16,5 M€, dont 5,2 M€ de GVT solde.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2002,7 +1954,6 @@ Le SMIC a été revalorisé le 1er janvier 2015 de 0,8 %. Le coût des mesures b
 Le montant dépensé en 2015 au titre de l’indemnité de garantie individuelle du pouvoir d’achat (GIPA) s’est élevé à 3,1 M€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 55 -->
 
 <!-- tableau id=p055-t135 pages=55 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2052,7 +2003,6 @@ Au total le GVT solde est supérieur de 5,2 M€ à la prévision, et s’établ
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Par rapport à la prévision, la différence de dépense relative aux accidents de service, de travail et maladies professionnelles (-1,8 M€) s’explique par une prévision basée sur une dépense 2014 marquée par des régularisations de retards.
 
@@ -2103,7 +2053,6 @@ Dépenses d’action sociale (24,96 M€ en AE et 31,57 M€ en CP) Les fonction
 - les aides à l’insertion des personnes handicapées (57 bénéficiaires en 2015). Dont dépenses de logement (14,94 M€ en AE et 21,51 M€ en CP) La fonction « logement » correspond à la politique de réservation de logements, en particulier en région Île-de-France. Elle a pour objet d'accroître l'offre de logements au bénéfice de l’ensemble des personnels du ministère de l’intérieur. La compétence « logement » au sein du ministère est entièrement dévolue à la sous-direction de l’action sociale de la direction des ressources et des compétences de la police nationale. La politique innovante de prêts bonifiés d’accession à la propriété en Île-de-France constitue le deuxième volet de cette fonction. En 2015, 508 agents ont bénéficié de cette politique avec la réservation de 220 logements nouveaux et le financement de 288 nouveaux prêts à taux zéro.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 57 -->
 
 ### GRANDS PROJETS INFORMATIQUES
 
@@ -2144,7 +2093,6 @@ Le premier loyer a été versé en 2012. En 2015, le loyer a représenté 12,6 M
 Par ailleurs, la préfecture de police s'est vue allouer, dans le cadre du plan de renforcement des moyens de la lutte contre le terrorisme, un montant de 0,2 M€ en 2015. Ces crédits, provenant initialement de l'enveloppe du fonds interministériel de prévention de la délinquance (FIPD) au titre du plan de renforcement des moyens de lutte contre le terrorisme, ont financé les études relatives à la densification dans Paris des caméras pour porter à 10 % la surface vidéoprotégée. Il s'agit d'ajouter sur des mats du plan de vidéoprotection pour Paris existants de nouvelles caméras numériques mobiles.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### LA MODERNISATION DES CENTRES D'INFORMATION ET DE COMMANDEMENT
 
@@ -2173,7 +2121,6 @@ Le projet DIALOGUE, dans son ensemble, représente un montant global pour 2015, 
 Les grands fichiers de police dédiés à l’identification et à l’investigation poursuivent leur modernisation majoritairement dans le cadre d’une mutualisation poussée entre police et gendarmerie. Le fichier national des empreintes génétiques (FNAEG) a fortement évolué en 2014 avec une refonte des technologies utilisées et, en particulier, celle du moteur de rapprochement et une industrialisation de son interopérabilité avec les pays signataires du traité de Prüm grâce à la prise en compte de nouveaux marqueurs biologiques. En 2015, ces évolutions ont été mises en service ainsi que des développements nouveaux, étudiés et lancés en vue de compléter les fonctionnalités de l'outil, notamment pour assurer une meilleure gestion de l'identité. 0,2 M€ en AE et 0,23 M€ en CP ont été consacrés et correspondent globalement à la prévision budgétaire Dans le cadre de sa reprise de maîtrise d’œuvre, la composante alphanumérique du fichier automatisé des empreintes digitales (FAED) a été modernisée. Un nouveau logiciel d'enregistrement des empreintes est aussi en cours de développement afin de permettre notamment une réduction des coûts d'équipement des différents services. Le nouveau système permettra de prendre en compte l’ensemble des évolutions juridiques. Dans le cadre de la maîtrise des coûts, certains investissements ont été poursuivis en 2015 pour pouvoir ré-internaliser par la suite certaines prestations. 4,35 M€ en AE et 2,9 M€ en CP ont été consacrés à ce projet en 2015, soit une exécution globalement conforme aux prévisions. Dans le cadre du projet de nouveau système d’information d’investigation (NSII), différents fichiers seront modernisés. En 2013, le traitement des antécédents judiciaires (TAJ) a été mis en service. Un nouveau marché de maintien en condition opérationnelle portant des travaux d'évolution afin de conserver à niveau les technologies et de transférer les compétences en vue d'une plus grande internalisation du MCO a été notifié en 2014. Cette même année a vu le fichier consacré aux objets signalés et volés (FOVeS) prendre en compte les véhicules volés.L'alimentation des deux systèmes (TAJ et FOVeS) est assurée par le logiciel de rédaction des procédures de la police nationale (LRPPN) dont le déploiement a été achevé à la fin de l'année 2014. Le LRPPN fournit également les données au système de statistiques en cours de refonte pour intégrer les nouveaux indicateurs et incrémenter une cartographie opérationnelle de la délinquance. L’interopérabilité entre le NSII et le système du ministère de la justice pour s’assurer de la prise en compte de la réponse pénale a été assurée en 2014 pour permettre l'alimentation du logiciel CASIOPEE.  Dans la continuité, en 2015, la première phase de réalisation du nouveau FPR a débuté. 2,8 M€ en AE et 2,2 M€ en CP ont été consommés en 2015 dans le cadre du NSII. Un décalage d'1 M€ dans les engagements programmés est dû au délai d'optimisation du FPR. Enfin, la nouvelle main courante informatisée (N-MCI), qui elle aussi participe aux nouveaux indicateurs statistiques, est entrée dans une phase de déploiement dans les services de sécurité publique en 2014. La généralisation de cet outil s'est poursuivi en 2015 tout en prenant en compte de nouvelles fonctionnalités.Un retard de déploiement repoussant la consommation des budgets à 2016 a conduit à un engagement de 0,1 M€ en AE et à une consommation de 0,39 M€ en CP, soit le double de la programmation en CP.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 59 -->
 
 ### PARTENARIATS PUBLIC-PRIVÉ ET CONTRATS DE CRÉDIT-BAIL
 
@@ -2195,7 +2142,6 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### AOT-LOA / SAINT LOUIS
 
@@ -2242,7 +2188,6 @@ L’opération de Voiron, pour un montant total de 15,7 M€ TTC, comprend la co
 L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 17,6 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 61 -->
 
 <!-- tableau id=p061-t123 pages=61 lignes=AE|CP -->
 - **Unité** : (en euros)
@@ -2292,7 +2237,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p062-t165 pages=62 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2312,7 +2256,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 63 -->
 
 <!-- tableau id=p063-t161 pages=63 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2348,14 +2291,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le solde des engagements non couverts par des CP au 31/12/2015 est de 733,3 M€ contre 727 M€ au 31 décembre 2014 Cette stabilité correspond principalement à l’annuité 2015 du projet Batignolles et de la convention passée entre la DGPN et le STIF compensée par des restes à payer au titre du plan de lutte contre le terrorisme. En 2015, les CP consommés sur AE antérieures à 2015 s’élèvent à 147,9 M€ soit une exécution globalement conforme à la prévision. Ces dépenses concernent pour la majorité le titre 5 de l’immobilier de la Police nationale (101,8 M€), les investissements d’informatique et de télécommunications (26,9 M€ dont le PVPP) et les baux simples de titre 3 ayant donné lieu à des AE de couverture pluriannuelle (19,15 M€). De la même manière, les estimations de CP 2016 et au-delà sur engagements non couverts au 31/12/2015 concernent l’immobilier titre 3 et 5 (dont le projet Batignolles), l’informatique et les réseaux de télécommunications (dont le Plan de vidéo-protection de la ville de Paris).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2402,7 +2343,6 @@ Le solde des engagements non couverts par des CP au 31/12/2015 est de 733,3 M€
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p066-t162 pages=66 -->
 - **Titre** : ACTION N° 03 Sécurité routière
@@ -2448,7 +2388,6 @@ Le solde des engagements non couverts par des CP au 31/12/2015 est de 733,3 M€
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 67 -->
 
 <!-- tableau id=p067-t150 pages=67 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -2492,7 +2431,6 @@ Elles comprennent :
 - les dépenses de fonctionnement courant des services pour 63,5 M€ en AE et 57,56 M€ en CP Le budget de fonctionnement courant des services recouvre principalement les dépenses de fournitures de bureau, de papier, de communication, de téléphonie. La réduction de ces dépenses participe à l’effort transversal d’économie.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Ces dépenses de fonctionnement comprennent également les dépenses liées à l’indemnisation des gardiens de fourrières pour un total de 11 M€ en AE et CP.
 
@@ -2507,7 +2445,6 @@ Ces dépenses de fonctionnement comprennent également les dépenses liées à l
 Les dépenses de fonctionnement relatives aux moyens mobiles s'établissent à 10 M€ en deçà du montant prévu en LFI. Cet écart s'explique notamment par le niveau d'exécution sur le poste des dépenses de carburant. Grâce à la poursuite de la baisse du prix du carburant à la pompe, au tarif du vrac négocié par le service des essences des armées et aux consignes d’amélioration de la conduite en zone urbaine, les dépenses de carburant se sont ainsi élevées en 2015 à 43,93 M€ en AE et 43,91 M€ en CP soit une nouvelle diminution de 6 M€ en AE et de 7,3 M€ en CP par rapport aux dépenses de 2014.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 69 -->
 
 Les dépenses consacrées aux frais de péage, à l’entretien et aux réparations des 28 000 véhicules de la police nationale ont été exécutées à hauteur de 41,46 M€ en 2015, soit un niveau de dépenses en reconduction par rapport à 2014 et très proche de la budgétisation.
 
@@ -2518,7 +2455,6 @@ Les dépenses consacrées aux frais de péage, à l’entretien et aux réparati
 - 36,4 M€ en AE et 35,4 M€ en CP ont été consacrés à l’achat, la location et l’entretien des matériels ainsi qu’à la police technique et scientifique (PTS) Il s’agit de l’acquisition des mobiliers et matériels et de leur entretien, de l’acquisition de matériels d’analyse et de contrôle (matériels de sécurité, d’analyse et de contrôle routier, tests et kits réactifs) et de l’acquisition d’équipements et de fournitures destinés à la PTS.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 En matière de sécurité routière, 20 éthylomètres et 20 cinémomètres ont pu être renouvelés en 2015. 307 000 kits ADN et 60 000 kits salivaires de dépistage stupéfiants ont été mis en place dans les services. Plus de 8,5 M€ ont par ailleurs été consacrés à l’aménagement des moyens mobiles, dont notamment les véhicules de reconnaissance et de commandement des CRS acquis en 2014 et 2015 ainsi que tous les véhicules spécifiques de police (véhicules canins notamment).
 
@@ -2535,7 +2471,6 @@ Grâce à la poursuite des efforts de renégociation des baux entrepris par les 
 En matière familiale, plusieurs prestations sociales sont offertes aux agents du ministère : Le stock des berceaux a pu être maintenu par redéploiement des berceaux vacants. La négociation exceptionnelle des tarifs à la baisse obtenue dans le cadre de la procédure de marché public visant à proposer des places de crèche aux agents emménageant sur le site de Garance a permis de réserver 19 nouvelles places. Le parc de berceaux s’élève, au 31 décembre 2015, à 892 places. La consommation des crédits relatifs aux 2 dispositifs CESU a également progressé de 12,4 %. Le CESU monoparental 0-12 ans, étendu à tout le territoire métropolitain au 1er janvier 2015, a connu un succès sans précédent avec 1  874 carnets CESU délivrés, soit une augmentation de 53,4 % d’enfants bénéficiaires. Le CESU couples 6-12 ans enregistre, quant à lui, une légère baisse de 4,2 % avec 2 139 carnets attribués. Par ailleurs, les dépenses d’aide à l’insertion des personnes handicapées sont en nette progression en raison de la nature même des demandes dont le coût est variable (transport domicile-travail, auxiliaire de vie, aménagement du poste de travail). L’arbre de Noël a bénéficié par ailleurs à 39 778 agents. Dépenses de logement : 14,26 M€ en AE ET 20,81 M€ EN CP
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 71 -->
 
 La politique de logement du ministère de l’intérieur comporte deux volets : la réservation de logements locatifs sociaux, en particulier en Île-de-France, et la mise en œuvre d’un prêt à taux zéro en faveur de l’accession à la propriété des personnels affectés en Île-de-France et dans certains départements de province. Concernant la réservation de logements, la consommation des crédits est en augmentation en raison de la réservation de nouveaux logements dont la livraison est intervenue la même année. Au total, en 2015, 220 nouveaux logements ont été réservés, principalement en Île-de-France. Concernant le prêt à taux zéro du ministère de l’intérieur, la consommation est en légère augmentation. Elle est notamment liée à l’extension, au 1er janvier 2015, pour les agents affectés en l’île de France, de la zone d’achat aux 8 départements limitrophes à cette région. Par ailleurs, le taux de bonification du prêt supporté par l’administration est resté historiquement bas en 2015 (il a été compris entre 1,19 % et 1,22 %).En 2015, 288 prêts à taux zéro du ministère de l’intérieur ont été financés. Par ailleurs, le solde des dépenses de fonctionnement correspond à des erreurs d’imputation et notamment la subvention à la fédération sportive de la police nationale pour 3,8 M€.
 
@@ -2565,7 +2500,6 @@ Les dépenses d’investissement du programme « Police nationale » s’élève
 Les dépenses d’investissement pour les réseaux radio s’élèvent à 4,5 M€ en AE et 5,1 M€ en CP. Elles concernent essentiellement le déploiement du réseau radio numérique aux Antilles dans un cadre interministériel. Le remplacement de 2 340 postes radio portables, notamment dans le cadre du plan de lutte anti-terroriste, a conduit à l'investissement de 5,7 M€ en AE et de 3,7 M€ en CP. Les crédits de titre 5 consacrés aux systèmes d’information et de communication hors ACROPOL sont principalement consacrés au paiement du loyer du plan de vidéo-protection de Paris, pour 6 M€ de CP relatifs à l’infrastructure. Les crédits restants permettent d’assurer les évolutions importantes et obligatoires des fichiers existants (partie alphanumérique du fichier automatisé des empreintes digitales, amélioration du fichier national des empreintes génétiques, fichier des personnes recherchées, système d'information Schengen) et le développement des évolutions nécessaires de certaines applications spécialisées pour le renseignement, l’investigation ou la lutte anti-terroriste (fichier de traitement des signalisations pour la prévention de la radicalisation à caractère terroriste [FSPRT], plate-forme d'harmonisation, d'analyse, de recoupement et d'orientation des signalements [PHAROS], système européen de traitement des données d'enregistrement et de réservation [SETRADER]).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Enfin, 4 M€ en AE et CP ont été consacrés à l’amélioration de l’aide à l’investigation technique, comme les logiciels et matériels d’aide à l’investigation en matière de cybercriminalité ainsi qu’au développement de logiciels et matériels destinés à faciliter les actes d’investigation en matière de téléphonie ou d'analyse sémantique.
 
@@ -2592,7 +2526,6 @@ En AE, les principales opérations lancées ont été les suivantes :
 Les acquisitions de véhicules légers et lourds prennent en compte la taille du parc de véhicules de la police nationale et les critères techniques de renouvellement. Les critères techniques de réforme du parc léger sont le kilométrage (170 000 km) ou l’âge du véhicule (8 ans). Le critère prépondérant est le roulage : ainsi, un véhicule de patrouille atteint ses limites en termes de roulage entre 5 et 6 ans. Pour le parc lourd, les critères sont de 220 000 km ou de 11 ans. Le besoin de renouvellement est donc régulier et important. Les crédits exécutés au titre du plan de renforcement des moyens de lutte contre le terrorisme (16 M€) ont permis de réaliser des dépenses de renouvellement automobile  proches des crédits de la LFI. Au total, 2 339 véhicules ont été commandés en 2015 dont 60 véhicules de reconnaissance, 30 véhicules de commandement et de transmission, 3 poids lourds et 3 engins lanceurs d’eau au titre du parc lourd des CRS. 3 véhicules blindés d’intervention (appelés PVP) et 20 véhicules rapides (10 utilitaires et 10 légers) ont été acquis également pour les unités spécialisées du RAID/FIPN. 2 véhicules blindés « autorités » ont par ailleurs été commandés pour le service de la protection (SDLP). En fin de gestion, la commande de 121 véhicules légers a pu être engagée au titre du plan BAC.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 73 -->
 
 Le parc automobile de la police nationale a continué de diminuer entre 2014 et 2015 passant de 28 190 à 27 889 véhicules. Pour mémoire, celui-ci était de 29 563 véhicules en 2010.
 
@@ -2635,7 +2568,6 @@ Les dépenses d’intervention ont été exécutées à hauteur de 55,62 M€ en
 La dépense constatée provient d’une erreur d’imputation.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 OPÉRATEURS PLR 2015 -->
 
 ## OPÉRATEURS
 
@@ -2671,7 +2603,6 @@ La direction générale de la police nationale, qui assure la tutelle de l’ENS
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Police nationale Programme n° 176 75 -->
 
 <!-- tableau id=p075-t138 pages=75 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2691,7 +2622,6 @@ La direction générale de la police nationale, qui assure la tutelle de l’ENS
 Rappel du schéma d’emplois 2015 en ETP -5
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 OPÉRATEURS PLR 2015 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2732,7 +2662,6 @@ Depuis le 1er janvier 2013, date de la création du nouvel établissement public
 - d’un conseil scientifique, chargé de proposer des orientations de la recherche sous la présidence de Mme Catherine BRECHIGNAC, Secrétaire perpétuel de l’Académie des Sciences.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Police nationale Programme n° 176 77 -->
 
 A- Les cinq orientations stratégiques de l’ENSP, telles qu’elles sont déclinées dans le COP actuel, sont les suivantes :
 
@@ -2767,7 +2696,6 @@ Par rapport à ces objectifs, les résultats atteints en 2015 sont les suivants 
 L’individualisation de la formation initiale des commissaires et des lieutenants sera généralisée à l’ensemble des élèves, notamment ceux issus du concours interne. Cela permettra de diminuer à terme le coût de la formation initiale par élève et de répondre à une exigence de professionnalisation. Le gain financier (50 000 €) porte sur la part des indemnités de stage non versées durant les deux mois de formation non effectués. Une première décision adoptée en mai 2014 par la Direction Générale de la Police Nationale aura pour effet de réduire la durée de la formation initiale des commissaires de police de 24 à 22 mois. Cette mesure attendait la publication de l’arrêté interministériel qui concernera la 68e promotion en septembre 2016. Dans le même contexte de décision, un processus de formation faisant très largement appel aux technologies et à l'e-formation sera proposé aux élèves volontaires de la 68e promotion issus des voies internes de recrutement. Ce dispositif permettra de rendre compatible les acquisitions théoriques liées aux épreuves communes de la scolarité avec une présence efficiente des élèves en situation opérationnelle, toute formation dispensée à distance permettant de réduire la durée des stages réalisés en école et par conséquence une plus grande présence des stagiaires sur le terrain.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 OPÉRATEURS PLR 2015 -->
 
 - La rationalisation des coûts de gestion de l’établissement
 
@@ -2805,7 +2733,6 @@ Enfin, le schéma pluriannuel de stratégie immobilière (SPSI) de l’ENSP a é
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Police nationale Programme n° 176 79 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -2856,7 +2783,6 @@ Parallèlement, l'établissement a enregistré une forte augmentation de ses rec
 Le flux régulier des mouvements de personnel de l'établissement en entrées (21) et en sorties (27) s'est soldé par 12,25 ETPT vacants. Il en résulte une masse salariale réduite de 17,3 M€ au budget initial 2015 à 16,1 M€ au compte financier 2015.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 OPÉRATEURS PLR 2015 -->
 
 Dans le même temps, les dépenses de fonctionnement ont été maîtrisées au profit des actions pédagogiques. L’année 2015 a été consacrée au renouvellement des formations managériales et au développement des premières applications de l’e-formation.
 
@@ -2903,7 +2829,6 @@ Avertissement
 - Les traces génétiques : les efforts déployés ont permis de porter à 77 750 le nombre de dossiers traités, avec l’envoi de 43 500 profils génétiques envoyés au FNAEG, soit 78 % de l’alimentation en provenance des laboratoires publics. Néanmoins, la hausse très importante des saisines (+21%) a provoqué un allongement des délais, et une reconstitution progressive d’un stock.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Police nationale Programme n° 176 81 -->
 
 - Le génotypage des mis en cause et des condamnés : le délai de traitement est maîtrisé. Cette mission a continué à augmenter avec 220 295 cartes FTA traitées (+8 %). La question des doublons a fait l’objet d’échanges soutenus avec la tutelle et une sensibilisation des services d’enquête a été menée, en lien avec le service gestionnaire du fichier et le cabinet du DGPN. Toutefois, le nombre de profils déjà connus traités par l’INPS reste à un niveau très élevé.
 
@@ -2942,7 +2867,6 @@ L'INPS est confronté à une progression soutenue de son activité à laquelle l
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Police nationale Programme n° 176 OPÉRATEURS PLR 2015 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -2987,7 +2911,6 @@ La subvention pour charges de service public a été maintenue par le responsabl
 Par ailleurs, des remboursements du ministère de la justice en contrepartie des prestations assurées par l'établissement, représentent des encaissements sensiblement différés par rapport à l'engagement de la dépense. Au 31 décembre 2015, les créances justice s'élevaient à 3,4 M€ dont 0,067 M€ au titre de 2012, 0,185 M€ au titre de 2013, 0,508 M€ au titre de 2014 et 2,64 M€ au titre de 2015.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Police nationale Programme n° 176 83 -->
 
 Au plan opérationnel, l'établissement doit faire face au risque d'une reconstitution importante du stock de dossiers qu'il avait réussi à résorber et, en corollaire, le rallongement des délais de traitement.
 
@@ -3024,7 +2947,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Police nationale Programme n° 176 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p084-t138 pages=84 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3044,7 +2966,6 @@ Avertissement
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015.
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 152 -->
 
 # Gendarmerie nationale
 
@@ -3062,7 +2983,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3087,7 +3007,6 @@ Après les événements de novembre et le pacte de sécurité décidé par le Go
 La crise migratoire demeure un sujet préoccupant en termes d'ordre public et très consommateur en forces mobiles engagées pour renforcer le contrôle aux frontières, des flux ainsi que des sites de Calais et de Dunkerque où ont été employés jusqu'à dix escadrons de gendarmerie mobile (EGM) simultanément. En matière d'ordre public, face à la montée en puissance des mouvements contestataires de type « zadistes » et dans la perspective des grands événements prévisibles (Euro 2016), la centralisation renforcée de l'emploi des unités de forces mobiles (escadrons de gendarmerie mobile et compagnies républicaines de sécurité) par l'UCFM (unité de coordination des forces mobiles) rénovée et le renforcement de la gendarmerie mobile (création d'un EGM et de 22 pelotons supplémentaires) notamment prévu par le pacte de sécurité devraient garantir dans le temps une nouvelle liberté d'action.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Gendarmerie nationale Programme n° 152 87 -->
 
 ### Une capacité de manœuvre qui a permis de faire baisser la délinquance
 
@@ -3132,7 +3051,6 @@ Des marges de progrès sont identifiées :
 - elle poursuit sa démarche participative de simplification – la Feuille de route – destinée à recentrer les gendarmes sur leur cœur de métier en dégageant du temps ou des marges de manœuvre. Au terme de la 6e phase semestrielle lancée en décembre 2015, ce sont déjà 342 mesures concrètes qui ont été décidées et mises en œuvre pour améliorer la qualité du service des unités.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3189,7 +3107,6 @@ Des marges de progrès sont identifiées :
 ### INDICATEUR 6.2 Nombre de jours OPEX
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 89 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3232,7 +3149,6 @@ Source des données Direction générale de la gendarmerie nationale (DGGN), mis
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Commentaires techniques
 
@@ -3259,7 +3175,6 @@ En 2015, après quatre années de hausses consécutives, les atteintes aux biens
 Ces résultats probants traduisent le succès de la déclinaison du plan de lutte contre les cambriolages, ou encore du plan de lutte contre les vols de véhicules et d'accessoires. L'occupation marquée des territoires les plus sensibles a été décidée en cohérence avec les mesures de prévention qui se sont intensifiées en 2015, telles que l'utilisation des réseaux sociaux et d'Internet au profit des professions et établissements commerciaux les plus exposés et l'accompagnement des dispositifs de participation citoyenne. Enfin, la mobilisation des gendarmes référents et des correspondants sûreté dans le domaine de la prévention technique de la malveillance a également été renforcée en 2015, ces derniers ayant réalisé des consultations, des diagnostics et des audits de sûreté auprès de 14 333 sites ou personnes (industriels, commerces, collectivités territoriales, professions exposées ou particuliers) exposés à des risques accrus d'atteintes aux biens.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 91 -->
 
 ### OBJECTIF N° 2
 
@@ -3305,7 +3220,6 @@ Mode de calcul Sous-indicateur 2.21 = nombre annuel de personnes mises en cause,
 Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 2.3 Bilan des avoirs criminels saisis
 
@@ -3357,7 +3271,6 @@ Source des données Pôle Judiciaire de la Gendarmerie Nationale (PJGN)
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 93 -->
 
 Commentaires techniques
 
@@ -3420,7 +3333,6 @@ Mode de calcul Somme des délais des interventions nocturnes de l’année, rapp
 Source de données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3446,7 +3358,6 @@ Déterminée à agir efficacement contre les profits illicites des délinquants,
 La gendarmerie est parvenue à atteindre sa cible avec un taux de 95,3 % de scènes d’infractions couvertes par les opérations de police technique et scientifique (PTS), grâce aux nouveaux progrès réalisés en matière de traitement des scènes de cambriolages. Celles-ci sont désormais systématiquement mises en œuvre en ce domaine. Le taux de signalisation au fichier national automatisé des empreintes génétiques (FNAEG) a progressé d'un peu plus de 15 points en 2015. L’optimisation des chaînes logistiques d’approvisionnement en kits génétiques conduite avec le service de l’achat, de l’équipement et de la logistique de la sécurité intérieure (SAELSI), et le recours systématique à la signalisation par simple mise à jour (sans prélèvement biologique, la personne mise en cause étant déjà connue au FNAEG) à chaque fois que cela est possible, expliquent ce bon résultat. Le taux de signalisation papillaire au fichier automatisé des empreintes digitales (FAED) a également connu une amélioration notable (+9 points), notamment grâce à la définition d'un schéma directeur de simplification du traitement des relevés décadactylaires réalisés par les unités élémentaires.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 95 -->
 
 La gendarmerie a privilégié la mise en œuvre d'une PTS de proximité via la formation de nouveaux techniciens en identification criminelle de proximité (TICP) dès la scolarité pour les sous-officiers.
 
@@ -3487,7 +3398,6 @@ Mode de calcul Evolution annuelle du volume horaire consacré par la gendarmerie
 Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 3.2 Nombre de jours de déplacements de longue distance
 
@@ -3526,7 +3436,6 @@ L'indice d'engagement des forces mobiles en prévention de proximité se situe �
 Malgré une activité d'ordre public importante, la GM demeure une ressource précieuse et manœuvrable, particulièrement appréciée dans les zones de sécurité prioritaires (ZSP) et les SZAS, comme dans la lutte quotidienne contre les cambriolages. Son action a été déterminante, notamment dans les 12 groupements les plus impactés par ce type de délinquance.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 97 -->
 
 ### Indicateur n°3.2
 
@@ -3573,7 +3482,6 @@ Mode de calcul Evolution annuelle du nombre d’infractions d’alcoolémie rele
 Sources des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 4.3 Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
@@ -3622,7 +3530,6 @@ Le programme 152 est l'un des acteurs de la sécurité routière. À ce titre, u
 Dans un contexte de hausse permanente des flux de circulation et malgré une présence renforcée sur les axes, le nombre de tués enregistrés sur les routes a augmenté de 2,9 % en 2015. A lui seul, l'accident dramatique survenu près de Libourne en octobre 2015 (43 tués) a alourdi le bilan de fin d'année même si, dans le même temps, le nombre de blessés s'inscrit en légère baisse (-0,7 %) avec 148 victimes de moins que l'année passée.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 99 -->
 
 Malgré une activité particulièrement soutenue, la gendarmerie a mis en œuvre de nombreuses mesures ciblées pour :
 
@@ -3663,7 +3570,6 @@ L'indice d'efficacité des opérations de contrôle de vitesse avec système emb
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Commentaires techniques
 
@@ -3714,7 +3620,6 @@ Source des données Direction générale de la gendarmerie nationale (DGGN), dir
 En 2015, les ressources mises à la disposition de la gendarmerie lui ont permis de ménager les axes d'effort opérationnel primordiaux.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 101 -->
 
 ### Indicateur 5.1
 
@@ -3755,7 +3660,6 @@ Il s’agit d’un nouvel indicateur.
 Périmètre Unités de gendarmerie départementale, de gendarmerie mobile, de la garde républicaine, de la gendarmerie des transports aériens, en métropole et en outre-mer.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Mode de calcul Volume horaire annuel d’activités consacrées à des missions militaires rapporté au volume horaire annuel total.
 
@@ -3804,7 +3708,6 @@ Le nombre de jours OPEX se contracte pour atteindre 52 938 jours-gendarme en 201
 - en renforçant la sécurité de la diplomatie française dans 15 États, singulièrement au Mali, au Burundi, en Tunisie, et en République Centrafricaine. Cet investissement significatif traduit le concours apporté par la gendarmerie nationale à l'action extérieure de la France en matière de stabilisation de pays en crise, de retour à l’État de droit, de respect des droits de l'Homme, de sécurité des représentants et ressortissants, et de défense des intérêts économiques. Si les priorités opérationnelles quotidiennes ne se situent pas hors du territoire national, la sécurité intérieure se bâtit également à l'extérieur de nos frontières.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 103 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3857,7 +3760,6 @@ Le nombre de jours OPEX se contracte pour atteindre 52 938 jours-gendarme en 201
 Consommations sur le titre 4 : -1 217
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3904,7 +3806,6 @@ Consommations sur le titre 4 : 803
 Consommations sur le titre 4 : 803
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 105 -->
 
 <!-- tableau id=p105-t237 pages=105 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3946,7 +3847,6 @@ Consommations sur le titre 4 : 803
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3990,7 +3890,6 @@ Consommations sur le titre 4 : 803
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 107 -->
 
 <!-- tableau id=p107-t138 pages=107 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -4044,7 +3943,6 @@ Consommations sur le titre 4 : 803
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p108-t138 pages=108 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4063,7 +3961,6 @@ Consommations sur le titre 4 : 803
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 109 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4087,7 +3984,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4136,7 +4032,6 @@ Le PLF 2015 n'a pas été amendé en titre 2. En hors titre 2, le PLF 2015 a ét
 Pour le titre 2 : Par décret n° 2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d'avance, 11 998 813 € ont abondé le programme 152 au titre du plan de lutte anti-terroriste (PLAT). 2 000 000 € de crédits mis en réserve ont été annulés par décret n° 2015-639 du 9 juin 2015. Par décret n° 2015-1596 du 7 décembre 2015, 48 600 € ont été transférés du programme 147 vers le programme 152 au titre des délégués du préfet.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 111 -->
 
 8 824 096 € ont été annulés par la loi de finances rectificative n° 2015-1786 du 29 décembre 2015.
 
@@ -4185,7 +4080,6 @@ concernant le paiement du dédit sur le marché hélicoptères EC 135 ;
 Le titre 2 a perçu 77,3 M€ d'attributions de produits liées au remboursement des prestations fournies à divers organismes externes qui ne participent pas directement à la performance du programme 152 (EDF, Banque de France, SNCF...).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p112-t150 pages=112 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4235,7 +4129,6 @@ Le programme 152 a obtenu le dégel de 73,0 M€ AE et 71,7 M€ CP : 38,0 M€ 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 113 -->
 
 <!-- tableau id=p113-t114 pages=113 -->
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2015 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2014 sur 2015 (9) | dont impact des schémas d’emplois 2015 sur 2015 (10) |
@@ -4283,7 +4176,6 @@ Le total des transferts est conforme à la LFI.
 Les entrées, excepté celle des volontaires, ont augmenté en 2015 par rapport aux prévisions indiquées dans le PAP. En effet, dans le cadre de la gestion dynamique des emplois, le volume des recrutements 2015 a été augmenté en cours d'année pour compenser l'augmentation des départs et au titre des effectifs supplémentaires du PLAT.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 En ce qui concerne les volontaires, la diminution des entrées s'explique par une atténuation des sorties sur l'année 2015.
 
@@ -4340,7 +4232,6 @@ Dans la ligne « Autres » relative à la réalisation 2015 exprimées en ETPT, 
 Cette répartition prend en compte les règles suivantes. Pour les unités dont l'activité est exclusivement dédiée à une action (exemple : section de recherches pour l'action 3), l'intégralité des ETPT alimente l'action concernée. Pour les unités multi-actions (exemple : brigades territoriales), une ventilation des ETPT est effectuée en fonction de la répartition horaire des activités des unités dans chacune des cinq actions.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 115 -->
 
 <!-- tableau id=p115-t138 pages=115 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4407,7 +4298,6 @@ Les taux appliqués en 2015 ont été les suivants :
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Le montant affiché dans la ligne « Impact des mesures de transferts et de périmètre » (2,6 M€) correspond aux transferts budgétaires 2015. Le solde des transferts est de -117 ETP mais l'impact budgétaire est positif car le coût des personnels entrants est supérieur au coût des personnels sortant du programme.
 
@@ -4450,7 +4340,6 @@ COÛTS MOYENS
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 117 -->
 
 - Coûts de sortie :
 
@@ -4506,7 +4395,6 @@ L’indemnité dite de garantie du pouvoir d’achat (GIPA), prévue par le déc
 La revalorisation de l'IJAT, intervenue au 1 er juillet 2015 pour la gendarmerie et la police nationales, n'était pas prévue lors de l'élaboration de la LFI 2015.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Deux mesures initialement prévues sur deux années (2014 et 2015) ont été mises en œuvre en une seule fois :
 
@@ -4549,7 +4437,6 @@ Le GVT solde est valorisé à 1,8 M€.
 La ligne "Autres" comprend la dépense correspondant aux comptes PCE de la catégorie 23 autre que celle mentionnée dans les autres lignes du tableau (allocation de rentrée scolaire, allocation de cessation d'activité…).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 119 -->
 
 ### GRANDS PROJETS INFORMATIQUES
 
@@ -4574,7 +4461,6 @@ Le fichier automatisé des empreintes digitales (FAED) nécessite son maintien e
 Le système d’information de gestion des ressources humaines (SIRH) Agorha constitue l'une des briques de base du système d'information de la gendarmerie. Il a été nécessaire d'engager 0,8 M€ en AE pour l'aménagement du module de gestion de la solde et 0,1 M€ en AE pour son maintien en condition opérationnelle. Une sous consommation de 0,6 M€ en AE est constatée par rapport à la prévision de dépense (1,5 M€ en AE). Cette baisse de dépense résulte essentiellement du report en 2016 de la reconduction  du contrat de MCO (suite à un retard dans la rédaction du support juridique).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### NUMÉRISATION DES RÉSEAUX DE COMMUNICATION AUX ANTILLES
 
@@ -4617,7 +4503,6 @@ Partenaire : CENTOR 36 SNC
 En application de la norme 18 du recueil des normes comptables de l’État et de la norme AFNOR FDX 60000, les loyers GER (gros entretien renouvellement - investissement) des AOT ne sont plus immobilisables, et doivent désormais être comptabilisés en titre 3 et non en titre 5.  Cette nouvelle disposition explique les écarts constatés entre le PAP 2015 et le RAP 2015.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 121 -->
 
 ### AOT-LOA / AOT DE LAVAL – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
@@ -4678,7 +4563,6 @@ Partenaire : SAS Claude Decaen
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 En application de la norme 18 du recueil des normes comptables de l’État et de la norme AFNOR FDX 60000, les loyers GER (gros entretien renouvellement - investissement) des AOT ne sont plus immobilisables, et doivent désormais être comptabilisés en titre 3 et non en titre 5. Cette nouvelle disposition explique les écarts constatés entre le PAP 2015 et le RAP 2015.
 
@@ -4725,7 +4609,6 @@ Coût total de l’opération sur la durée du contrat : 60 M€.
 Mise à disposition du bien immobilier : 31 mars 2012
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 123 -->
 
 Partenaire : SAS AUREA
 
@@ -4776,7 +4659,6 @@ Partenaire : SA HLM ERILIA
 En application de la norme 18 du recueil des normes comptables de l’État et de la norme AFNOR FDX 60000, les loyers GER (gros entretien renouvellement - investissement) des AOT ne sont plus immobilisables, et doivent désormais être comptabilisés en titre 3 et non en titre 5.  Cette nouvelle disposition explique les écarts constatés entre le PAP 2015 et le RAP 2015.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p124-t161 pages=124 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4812,7 +4694,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 125 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4843,7 +4724,6 @@ Le paiement du reste à payer hors fonds de concours à fin 2015 devrait s'éche
 - 59 % entre 2020 et 2042 (AOT), soit 362,4 M€.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4890,7 +4770,6 @@ Le paiement du reste à payer hors fonds de concours à fin 2015 devrait s'éche
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 127 -->
 
 <!-- tableau id=p127-t162 pages=127 -->
 - **Titre** : ACTION N° 03 Missions de police judiciaire et concours à la justice
@@ -4945,7 +4824,6 @@ Cette sous-unité de budgétisation regroupe les dépenses suivantes :
 - Téléphonie ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - Affranchissement ;
 
@@ -4982,7 +4860,6 @@ Aucun crédit n'a été consommé pour une prévision de dépense estimée à 0,
 La dépense (27 M€ en AE, 26,5 M€ en CP) est supérieure aux prévisions de consommation (21,3 M€ en AE et en CP). La surconsommation est liée à un vieillissement global du parc automobile.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 129 -->
 
 ### Prestations véhicules
 
@@ -5019,7 +4896,6 @@ La dépense prévue en 2015 était de 5,4 M€ en AE et en CP pour une exécutio
 11,4 M€ d’en AE et 13,2M€ de en CP ont été consacrés à l'acquisition de moyens de protection et d'intervention pour une prévision de 6,7 M€ en en AE et 1,3 M€ en en CP. Cette augmentation de dépense résulte des achats supplémentaires réalisés dans le cadre du plan gouvernemental de lutte contre le terrorisme.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### SYSTÈMES D'INFORMATION ET DE COMMUNICATION (SIC)
 
@@ -5056,7 +4932,6 @@ L'écart constaté entre la prévision et la consommation (+28 M€ en en AE et 
 - l'écart en en CP s'explique par la prise en compte des hausses économiques. En effet, chaque loyer composant les AOT est révisé chaque année en fonction d'une formule qui lui est propre et qui est différente d'un contrat PPP à l'autre.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 131 -->
 
 - l'écart en en AE (+28 M€ en AE) résulte de l'engagement de 15 M€ en AE en avance de phase sur l'AOT de Sathonay et d'une modification de la comptabilisation des loyers AOT de titre 5 – GER (gros entretien renouvellement) qui a nécessité le recyclage de 15 M€ en AE.
 
@@ -5103,7 +4978,6 @@ La dépense de carburéacteur (3,5 M€ en en AE et 3,2 M€ en en CP) est en ph
 En 2015, la consommation s'élève à 44,3 M€ en AE et 46,4 M€ en CP pour une prévision de 41,4 M€ en AE et 28 M€ en CP. L'écart entre la prévision et la dépense constatée s'explique notamment par l'accélération des commandes de véhicules en raison des impératifs liés au plan gouvernemental de lutte contre le terrorisme.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉQUIPEMENTS
 
@@ -5140,7 +5014,6 @@ Une partie des crédits qui étaient initialement positionnés en LFI sur l'acti
 La consommation de crédits constatée sur cette unité de budgétisation (1,6 M€ en AE et 2,9 M€ en CP) résulte des achats réalisés dans le cadre du plan gouvernemental de lutte contre le terrorisme. Ces acquisitions n'étaient pas prévues au PLF 2015.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 133 -->
 
 <!-- tableau id=p133-t150 pages=133 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5176,7 +5049,6 @@ Les dépenses de titre 6 consacrées à l’immobilier s'élèvent à 7,5 M€ e
 L’action 05 regroupe l’ensemble des missions de nature militaire, accomplies par la gendarmerie en tant que force armée, sur le territoire national comme à l’étranger, notamment sur les théâtres d’opérations extérieures. Elle recouvre une grande variété de services qui relève de la mission défense et sécurité nationale : protection des intérêts français à l’étranger, missions de prévôté, sécurité de certains points d’importance vitale utilisés par les forces armées, protection permanente des institutions assurant la continuité de l’État, participation à des opérations de gestion de crise sous commandement militaire.
 
 <!-- p. 135 -->
-<!-- entete-page: PROGRAMME 207 -->
 
 # Sécurité et éducation routières
 
@@ -5194,7 +5066,6 @@ L’action 05 regroupe l’ensemble des missions de nature militaire, accomplies
 <!-- /sommaire -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5225,7 +5096,6 @@ Afin de poursuivre les efforts pour réduire l’accidentalité routière, le Go
 - tous égaux devant la loi. Concernant les jeunes et l’éducation routière, la réforme du permis de conduire annoncée par le ministre de l’intérieur en juin 2014 comprend un ensemble de mesures simples bénéficiant aux 800 000 nouveaux candidats qui se présentent à l’examen du permis B chaque année avec comme objectif principal, la réduction de moitié d’ici deux ans du délai de passage du permis en cas d’échec à la première présentation, soit 45 jours. Sans remettre en cause la qualité de l’apprentissage à la conduite, cette réduction du délai doit permettre d’abaisser le prix du permis.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Sécurité et éducation routières Programme n° 207 137 -->
 
 Pour atteindre cet objectif, l’activité des inspecteurs du permis de conduire est recentrée sur le cœur de leur mission de service public, à savoir les examens pratiques du permis B. Les premières mesures prises en 2014 (création d’une 13e unité B par jour, surveillance de l’épreuve théorique générale (ETG) du permis de conduire confié à des réservistes de la police et de la gendarmerie nationales et à d’autres agents publics, refonte de la méthode nationale d’attribution des places d’examen aux écoles de conduite) ont commencé à porter leur fruit. En 2015, la baisse du délai de passage amorcée en 2014, de 2 jours (96 jours en 2014 contre 98 jours en 2013), s’est accentuée. Le délai de passage est porté à 78 jours et s’est donc réduit de 18 jours par rapport à l’année dernière alors même que le nombre d’examens augmente sur cette période (+1,2 %). Le transfert de l’organisation de l’ETG à des organismes agréés à la fin du premier semestre 2016 confortera cette tendance.
 
@@ -5244,7 +5114,6 @@ INDICATEUR 2.1 Délai d’attente moyen annuel pour un candidat entre sa premiè
 ### INDICATEUR 2.3 Taux de conducteurs novices parmi les conducteurs impliqués dans un accident corporel
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5284,7 +5153,6 @@ Les estimations de la mortalité 2015 par catégorie d’usagers indiquent une b
 La mortalité des usagers poids lourds serait relativement stable par rapport à 2014 (+2 tués).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 139 -->
 
 En revanche, la mortalité automobiliste afficherait une hausse de +8 % par rapport à 2014 et +12 % par rapport à 2013. Elle resterait néanmoins15 % en-dessous de celle de 2010, soit la meilleure progression réalisée par une catégorie d’usagers en-dehors des cyclomotoristes (-40 %).
 
@@ -5333,7 +5201,6 @@ Mode de calcul : cet indicateur permet de suivre l’évolution annuelle du coû
 - e dénominateur (nombre de permis) correspond au nombre de permis de catégorie A, B, C et D délivrés suite aux examens pratiques au cours de l’année considérée.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 <!-- tableau id=p140-t134 pages=140 -->
 - **Titre** : Le tableau ci-dessous précise les valeurs ayant permis le calcul de l’indicateur 2.2 « hors postes vacants ».
@@ -5377,14 +5244,12 @@ Leur valeur définitive ne sera connue qu’en mai 2016 après leur publication 
 Indicateur 2-1 : délai d’attente moyen annuel pour un candidat entre sa première et sa deuxième présentation à l’examen pratique du permis de conduire B. Après une forte augmentation des délais de passage à l'examen de conduite entre 2012 et 2013, liée notamment à la mise en œuvre de la directive européenne 2006/126/CE, la valeur de cet indicateur a baissé en 2015 passant ainsi à 78 jours contre 96 en 2014. Cette réduction des délais,  constituant un des objectifs majeurs de la réforme du permis de conduire annoncée par le ministre de l’intérieur le 13 juin 2014, s'explique notamment par la mise en place depuis l'été 2014 d'une augmentation de 12 à 13 passages d'examens B par jour pour un inspecteur.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 141 -->
 
 Indicateur 2-2 : coût unitaire d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière. Le coût unitaire d’obtention du permis de conduire pour l’administration est resté relativement stable entre 2014 et 2015, en passant de 60,8 € à 60,6 € (-0,2 €). La prévision 2015 actualisée en prévoyait déjà une baisse par rapport à 2014. Le montant des dépenses prises en compte est en augmentation (+0,83 % entre 2014 et 2015) et inférieur à la prévision actualisée. Cette augmentation est liée à l’organisation d’un recrutement exceptionnel d’inspecteurs du permis de conduire et de la sécurité routière. L’augmentation du nombre de permis délivrés en 2015 (1 000 096 en 2015 contre 988 088 en 2014) permet d’obtenir une amélioration du résultat de cet indicateur grâce à une légère baisse. Il convient de rappeler que la hausse du nombre de permis délivrés en 2014 par rapport à 2013 était liée à la mise en œuvre de la réforme du permis de conduire annoncée par le ministre de l’intérieur en juin 2014 visant, notamment, à recentrer l’activité des inspecteurs du permis de conduire sur le passage des examens pratiques B pour augmenter le nombre de places d’examen et, par voie de conséquence, le nombre de permis délivrés.
 
 Indicateur 2-3 : taux de conducteurs novices parmi les conducteurs impliqués dans un accident corporel. Les conducteurs novices sont généralement considérés comme les personnes les plus à risque en matière d’accidentalité routière du fait de leur manque d’expérience de la conduite et d’une plus grande propension à la prise de risque.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5427,7 +5292,6 @@ Indicateur 2-3 : taux de conducteurs novices parmi les conducteurs impliqués da
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 143 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5464,7 +5328,6 @@ Indicateur 2-3 : taux de conducteurs novices parmi les conducteurs impliqués da
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p144-t237 pages=144 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5500,7 +5363,6 @@ Indicateur 2-3 : taux de conducteurs novices parmi les conducteurs impliqués da
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 145 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5540,7 +5402,6 @@ Indicateur 2-3 : taux de conducteurs novices parmi les conducteurs impliqués da
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p146-t138 pages=146 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -5570,7 +5431,6 @@ Indicateur 2-3 : taux de conducteurs novices parmi les conducteurs impliqués da
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 147 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5618,7 +5478,6 @@ Au cours de la gestion 2015, sont intervenus les mouvements réglementaires suiv
 - décret n° 2015-1545 du 27 novembre 2015 portant annulation de crédits à hauteur de 0,32 M€ en AE et 1,32 M€ en CP.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Le montant des fonds de concours rattachés en 2015 s’est élevé à 0,04 M€ en AE et CP. Ainsi, le montant des crédits ouverts en 2015 s’est élevé à 42,64 M€ en AE et 40,87 M€ en CP.
 
@@ -5643,7 +5502,6 @@ Les crédits de la réserve de précaution initiale se sont élevés à 3,32 M�
 En fin de gestion 2015, le programme 207 a obtenu le dégel de 3 M€ en AE et 2 M€ en CP sur les crédits gelés au titre de la réserve de précaution. Les crédits non dégelés (0,32 M€ en AE et 1,32 M€ en CP) ont été annulés par le décret d’avance n° 2015-1545 du 27 novembre 2015.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 149 -->
 
 <!-- tableau id=p149-t161 pages=149 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5679,7 +5537,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5698,7 +5555,6 @@ Les engagements non couverts par des paiements fin 2015 sont estimés à 8,39 M�
 - 1,01 M€ au titre des dépenses relatives à la formation et à l’animation du réseau d’éducation routière. Ils seront réglés en 2016.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 151 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5742,7 +5598,6 @@ L’écart entre la prévision initiale et la consommation s’explique pour les
 - Études et recherches menées par le réseau scientifique et technique (RST) du ministère de l’écologie, du développement durable et de l’énergie pour le compte de la DSCR : 190 205 € en AE et 84 003 € en CP Ces études sont menées en particulier par le CEREMA et l’Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### 2. Soutien au programme : 1 160 115 € en AE et 1 065 719 € en CP
 
@@ -5792,7 +5647,6 @@ Après correction, le montant des dépenses d’intervention relevant de l’act
 Une partie des cotisations de la DSCR à divers organismes œuvrant dans le domaine de la sécurité routière a été exécutée sur du titre 6.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 153 -->
 
 <!-- tableau id=p153-t175 pages=153 -->
 - **Titre** : ACTION N° 02 Démarches interministérielles et communication
@@ -5843,7 +5697,6 @@ L’écart entre la prévision initiale et l’exécution provient du fait que d
 - la tournée des plages avec les radios NRJ et Fun (budget médias).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - Communication nationale : évaluation et support : 235 873 € en AE et 174 707 € en CP Les autres dépenses liées à la communication nationale correspondent aux opérations suivantes :
 
@@ -5889,7 +5742,6 @@ Après corrections, le montant des dépenses d’intervention considérées comm
 Dans le cadre des plans départementaux d’actions de sécurité routière (PDASR), des subventions ont été attribuées pour un montant de 2,76 M€ en AE et de 2,77 M€ en CP.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 155 -->
 
 Ont été ainsi subventionnées localement :
 
@@ -5937,7 +5789,6 @@ Après correction, le montant des dépenses de fonctionnement considérées comm
 - les frais de fonctionnement des cellules « éducation routière » : frais de structure (fluides, entretien des bâtiments et pistes, fournitures, téléphonie...), les frais liés à la location de bâtiments, de salles, de véhicules et de matériels ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - frais de déplacement et de mission des inspecteurs ;
 
@@ -5972,7 +5823,6 @@ Ce budget a été consacré au financement des dépenses récurrentes liées à 
 - les frais d’acquisition de licences pour l’utilisation des logiciels.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 157 -->
 
 <!-- tableau id=p157-t150 pages=157 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6012,7 +5862,6 @@ Il était prévu en loi de finances initiale (LFI) 2015 de consacrer 5,05 M€ a
 - Paiement des intérêts aux organismes bancaires partenaires du dispositif « permis à un euro par jour » (3 897 279 € en AE et CP) Il était prévu en LFI 2015 de consacrer un budget de 4,95 M€ au paiement des intérêts dus aux organismes bancaires partenaires. L'exercice 2015 s'est achevé avec une exécution de ce poste inférieure aux prévisions de 1,06 M€. La principale raison de cette sous-exécution est un taux d’intérêt de référence pour le calcul de la rémunération des organismes bancaires partenaires moins élevé que prévu.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Le tableau ci-dessous présente le bilan du dispositif pour l’exercice 2015 par trimestre et tranche de prêt. Comme pour les exercices précédents, le dernier trimestre de l’exercice n-1, soit 2014, est rattaché à l’exercice de l’année n, soit 2015.
 
@@ -6059,7 +5908,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 159 -->
 
 <!-- tableau id=p159-t140 pages=159 -->
 - **Titre** : Les centres concernés par les dépenses présentées ci-dessus figurent dans le tableau ci-dessous.
@@ -6094,7 +5942,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PROGRAMME 161 -->
 
 # Sécurité civile
 
@@ -6112,7 +5959,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /sommaire -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6137,7 +5983,6 @@ L’organisation du dispositif de sécurité de la COP 21 a également mobilisé
 Le crash de l’Airbus de la German Wings, qui a mobilisé deux hélicoptères en mars pour des missions de recherche de rescapés, de reconnaissance sur site, et de transport d’équipes spécialisées, et les inondations dans le département des Alpes Maritimes début octobre (70 personnes secourues par hélicoptère), ont également contribué à générer une activité soutenue des moyens aériens héliportés (16 038 personnes secourues par hélicoptères, soit +2 % par rapport à 2014).
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Programme n° 161 Sécurité civile 163 -->
 
 La saison « feux de forêt » 2015 a été marquée par une activité particulièrement importante au mois de juillet en raison de températures élevées et d’une pluviométrie déficitaire, en partie compensée par une arrière-saison en dessous de la moyenne quinquennale. 10 600 hectares ont été touchés par le feu, ce qui est conforme à la moyenne des dix dernières années.
 
@@ -6166,7 +6011,6 @@ Dans le domaine statutaire, la direction des sapeurs-pompiers a poursuivi le tra
 Par ailleurs, une incitation accrue à la massification des achats des équipements des SDIS a été initiée en 2015, d’une part, grâce à la création au sein du service de l'achat, des équipements et de la logistique de la sécurité intérieure (SAELSI) d’une mission d’aide à l’équipement des services d’incendie et de secours et, d’autre part, par la diffusion des premiers clausiers type de véhicules d’incendie et de secours.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 L’organisation des moyens nationaux a connu des évolutions en 2015, notamment les moyens aériens qui ont connu des avancées majeures. Le nouveau marché de maintien en condition opérationnelle (MCO) des avions de la sécurité civile est entré en vigueur avec une notification en août 2015 pour un début d’exécution au 1 er octobre 2015 en fin de saison feux. À la fin du mois de février 2016, l’ensemble du MCO de la flotte d’avions de la sécurité civile sera désormais assuré via un support juridique unique. Par ailleurs, les principaux marchés de travaux pour la construction de la nouvelle base aérienne de la sécurité civile ont été notifiés en avance de phase sur le calendrier budgétaire initial. Il s’agissait de tenir compte de la durée incompressible des travaux tout en respectant le calendrier de livraison initial, compatible avec l’utilisation des nouvelles infrastructures pour la saison feux 2017. Les établissements de soutien opérationnel et logistique (ESOL) nord et sud ont été intégrés au sein des formations militaires de la sécurité civile afin de favoriser les synergies et d’accroître la capacité de réponse en moyens de secours.
 
@@ -6196,7 +6040,6 @@ Enfin, les travaux immobiliers des implantations du déminage et notamment de mi
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 165 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6246,7 +6089,6 @@ Commentaires techniques
 Le marché de maintien en condition opérationnelle de la flotte d’avions de la sécurité civile a été renouvelé le 1 er octobre 2015. Dans cette période de transition, il n’est pas possible de renseigner les indicateurs dans leur ancien format. En attendant qu’un nouvel indicateur soit défini au regard des caractéristiques du nouveau marché, il a été supprimé au PAP 2016.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6293,7 +6135,6 @@ Cet indicateur ayant été introduit dans la maquette de performance lors du PLF
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 167 -->
 
 Commentaires techniques
 
@@ -6348,7 +6189,6 @@ stock initial détenu
 - tonnage collecté : somme annuelle des collectes mensuelles de munitions effectuées par les centres et antennes de déminage ;
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 - tonnage détruit : somme annuelle des destructions mensuelles de munitions effectuées par les centres de déminage ;
 
@@ -6398,7 +6238,6 @@ Le nombre d’interventions sur engins explosifs improvisés progresse de 20 %, 
 S’agissant des équipes non prépositionnées, 2,31 % des interventions ont été réalisées en dehors du délai imparti.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 169 -->
 
 En ce qui concerne les équipes prépositionnées, 100 % des interventions ont été réalisées dans le délai. Ces chiffres témoignent de la réactivité du bureau du déminage dans le cadre de la lutte anti-terroriste et du respect de son contrat opérationnel, à l’heure où la menace terroriste est particulièrement prégnante.
 
@@ -6437,7 +6276,6 @@ S’agissant d’un nouvel indicateur et tenant compte des événements aléatoi
 Cependant l’année s’est traduite par un plus faible engagement du matériel de la réserve nationale dans des sollicitations annexes par le biais de convention. Parallèlement les sollicitations préfectorales sont restées élevées en nombre et en valeur, notamment avec la mise en place à Calais de camps pour l’accueil temporaire de migrants de 500 places.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 5
 
@@ -6490,14 +6328,12 @@ Numérateur : nombre de sapeurs-pompiers exploitant l’infrastructure Acropol/A
 Malgré une très légère diminution, en 2015, du nombre de journées stagiaires (91 120 au lieu de 92 178, soit 1,15 %), le coût de la journée stagiaire 2015 a diminué de 13,6 % grâce aux effets conjugués du taux de remplissage des formations dispensées et des efforts de gestion dans tous les postes de dépenses de fonctionnement associées. Cet excellent chiffre est à tempérer au regard d’un nombre de journées stagiaires sur 2015 particulièrement élevé et inégalé à ce jour.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 171 -->
 
 ### Indicateur 5.2 Taux d’ahésion des SDIS à l’infrastructure complémentaire Acropole-Antarès
 
 Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressivement l’INPT. Au 31 décembre 2015, 73 SDIS étaient raccordés à l’INPT et en avaient l’usage opérationnel. Le taux d’adhésion des SDIS, qui s’élève à 83,5 % pour 2015, est légèrement inférieur à la prévision dans la mesure où les SDIS rejoignent l’INPT sur le fondement de leur autonomie de gestion, l’État ne pouvant les y contraindre.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6544,7 +6380,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 173 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6583,7 +6418,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p174-t237 pages=174 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6626,7 +6460,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 175 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6668,7 +6501,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p176-t138 pages=176 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -6721,7 +6553,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 177 -->
 
 <!-- tableau id=p177-t138 pages=177 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -6740,7 +6571,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -6764,7 +6594,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 179 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6819,7 +6648,6 @@ Ainsi, des crédits sont venus abonder les ressources disponibles :
 - 92,82 M€ en AE ouverts par le décret d'avance n° 2015-402 du 9 avril 2015 au titre du nouveau marché du maintien en condition opérationnelle (MCO) des avions ;
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - 0,43 M€ en AE et en CP en décret de transfert en provenance du programme 209 « Solidarité à l’égard des pays en développement » du ministère des affaires étrangères au titre de la lutte contre l’épidémie « Ebola ».
 
@@ -6868,7 +6696,6 @@ Le programme 161 a perçu 14,99 M€ en AE et en CP en fonds de concours (FDC) e
 Sur les crédits titre 2, le montant de la réserve initiale était de 833 057 €, il correspondait à 0,5 % des crédits LFI. Dans le cadre du schéma de fin de gestion, l’intégralité des crédits hors CAS mis en réserve, soit 590 398 € ont fait l'objet d'un dégel prévisionnel. L’exécution au 31 décembre 2015, soit 164 121 620 €, ayant été inférieure à la prévision de fin d’année, les crédits hors CAS dégelés n’ont pas été consommés. Sur les crédits hors titre 2, la réserve de précaution s’élevait en début de gestion à 8 % des crédits de la LFI soit 18,22 M€ en AE et 21,3 M€ en CP.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 181 -->
 
 8,2 M€ en AE et en CP ont fait l’objet d’une annulation de crédits :
 
@@ -6911,7 +6738,6 @@ L’exécution des dépenses de personnels civils par catégorie d’emplois est
 S’agissant des transferts en ETPT prévus en LFI, ils ont été réalisés au 1 er janvier 2015. Il s’agissait de 2 ETPT vers le programme 176 « Police nationale » dans le cadre du transfert de compétence de la coopération technique vers la direction de la coopération internationale et de 9 ETPT vers le programme 152 « Gendarmerie nationale » dans le cadre du transfert du service de l’achat, de l’équipement et de la logistique de la sécurité intérieure. Le transfert de l’ETPT relevant de la catégorie « militaires » prévu en LFI a toutefois été remplacé par un ETPT relevant des personnels techniques. Les personnels FORMISC étant considérés comme « mis pour emploi à la DGSCGC », ils ne peuvent pas à ce titre, être transférés.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p182-t212 pages=182 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -6963,7 +6789,6 @@ La répartition des départs à la retraite par rapport aux prévisions est la s
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 183 -->
 
 La réalisation est de 2 382 ETPT pour un plafond fixé à 2 404 ETPT en LFI 2015.
 
@@ -7014,7 +6839,6 @@ L’action n°4 « Fonctionnement, soutien et logistique » est composée de 10 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 12,49 M€ au titre des personnels civils (taux de 74,60 %) et de 34,82 M€ pour les personnels militaires (taux de 126,07 %). La contribution versée au titre de la subvention d’équilibre au fonds spécial des pensions des ouvriers de l’État des établissements industriels de l’État (FSPOEIE) est positionnée pour l’ensemble du ministère sur le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### CNAF
 
@@ -7085,7 +6909,6 @@ La ligne « rebasage de dépenses au profil atypique – hors GIPA » est consti
 -0,5 M€ ;
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 185 -->
 
 - la diminution de primes versés aux officiers brevetés ou diplômés des formations militaires de la sécurité civile pour -0,1 M€ ;
 
@@ -7143,7 +6966,6 @@ S’agissant des personnels actifs de la police nationale, seule une sortie a é
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Une enveloppe annuelle de 467 024 € hors CAS a été exécutée pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires.
 
@@ -7176,7 +6998,6 @@ Les mesures concernant les personnels militaires gérés par le ministère de la
 - de la revalorisation indiciaire au 1er septembre 2014 des personnels sous-officiers prévu par le décret n° 2014-988 du 29 août 2014 mais non payée en 2014. Le coût global de cette mesure pour 2015 est de 33 282 € ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 187 -->
 
 - de la revalorisation du SMIC au 1erjanvier 2015 pour un montant de 116 229 €.
 
@@ -7223,7 +7044,6 @@ Depuis 2007, 118,6 M€ ont ainsi été affectés à ce projet regroupant deux m
 Sur cette partie optimisation, les difficultés d’exécution rencontrées en 2015 n’ont pas permis d’atteindre les objectifs fixés pour l’année.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les études pour compléter la couverture outre-mer sont en cours de lancement. Jusqu'à présent, les travaux de couverture outre-mer n'ont concerné que la Martinique, la Guadeloupe et la Réunion. Le comité de pilotage de l’INPT a fixé les priorités sur Mayotte et la Guyane. Le coût est estimé à ce stade à 1 M€ annuel (en AE=CP) entre 2017 et 2019.
 
@@ -7272,7 +7092,6 @@ Conformément aux objectifs fixés par le Livre blanc de 2008 sur la défense et
 Ce projet s'appuie sur l'infrastructure nationale partageable des transmissions (réseau ANTARES) et a été conçu pour faire face aux nouvelles préoccupations de protection des populations face aux risques naturels, technologiques ou sanitaires. Il permettra, sur les bassins de risques identifiés, d'assurer l'alerte des populations, mais aussi de diffuser des informations sur les événements et les mesures prises par les autorités publiques et notamment de préciser les comportements de sauvegarde à adopter. Les messages seront diffusés par différents vecteurs, afin de garantir la résilience du système.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 189 -->
 
 Le projet se compose d’un logiciel, cœur du dispositif, auquel seront reliées des sirènes mises en réseau (État, collectivités territoriales, entreprises soumises à des plans particuliers d'intervention). Il est complété par une fonctionnalité permettant l'envoi de messages d'alerte et d'information sur les téléphones portables situés dans une zone déterminée, et la mobilisation d'autres moyens d'alerte tels que les automates d'appel ou les panneaux à message variable, à partir d'un serveur accessible aux abonnés souhaitant relayer l'alerte. Dans ce cadre, le dispositif partenarial existant avec Radio France et France Télévisions est maintenu et participe à la dynamique d'ensemble.
 
@@ -7317,7 +7136,6 @@ La consommation supérieure à la prévision 2015 s’explique par l’avancée 
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p190-t161 pages=190 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7353,7 +7171,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 191 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7362,7 +7179,6 @@ Les CP consommés en 2015 sur les engagements antérieurs à 2015 sont en baisse
 L’augmentation de l’estimation du montant maximal des CP nécessaires après 2016 pour couvrir les engagements non couverts au 31 décembre 2015 est principalement due à l’engagement du nouveau marché MCO (211 M€ engagés en 2015 pour une durée de 7 ans).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7416,7 +7232,6 @@ Les crédits de fonctionnement de l’action 11 s’élèvent à 13,71 M€ en A
 - au soutien logistique ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 193 -->
 
 - aux activités des centres opérationnels de zone (COZ) et état-major interministériel de zone (EMIZ) ;
 
@@ -7443,7 +7258,6 @@ En 2015, le montant des crédits transférés à ce titre vers le programme 178 
 Les dépenses couvertes concernent le soutien logistique de gestion des crises (location de liaisons de communication spécialisées notamment).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Activités des COZ et EMIZ (0,08 M€ en AE et en CP)
 
@@ -7474,7 +7288,6 @@ Les principales dépenses ont été les suivantes :
 En 2015, des prestations de pilotage, d’aide à la recette et aux tests du logiciel cœur du dispositif SAIP ont été financées à hauteur de 0,5 M€ en AE et 0,25 M€ en CP.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 195 -->
 
 ### SAIP Investissement (0,47 M€ en AE et 0,02 M€ en CP)
 
@@ -7516,7 +7329,6 @@ La consommation supérieure à la prévision 2015 s’explique par l’avancée 
 Cette dépense concerne une acquisition de logiciels destinés à la gestion des crises. 0,05 M€ en AE de dépenses d’immobilier ont été imputées par erreur sur l’action 11.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p196-t150 pages=196 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7562,7 +7374,6 @@ L’État participe par la voie de transferts à différentes actions de préven
 - Un soutien à la formation (0,12 M€) : le centre interrégional de formation de la sécurité civile de Valabre est le seul centre habilité par la DGSCGC pour organiser la formation « feux de forêts » des responsables d’intervention (chef de site, chef de colonne, chef de groupe). Elle lui alloue une subvention au titre de la modernisation des programmes et des aides pédagogiques (réalisation des dispositifs de simulation afin de limiter l’impact de ces actions sur les coûts de formation facturés lors des stages (1 300 stagiaires ont été formes en 2015 dans le cadre des formations feux de forêts) ;
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 197 -->
 
 - Un soutien aux actions de développement des systèmes d’information géographiques (SIG), développés en zone Sud, par l’Entente pour la forêt méditerranéenne, et par le groupement d’intérêt public (GIP ATEGERI) pour la zone Sud-Ouest (0,25 M€ dont 0,08 M€ imputés sur l’action 13 et sur l’activité fonds d’aide à l’investissement). Ces démarches fédératrices, associant les utilisateurs, permettent de bénéficier de dispositifs d’analyse et d’anticipation et de supports cartographiques actualisés précieux en situation de crise.
 
@@ -7592,7 +7403,6 @@ Sur un total de dépenses de 0,31 M€ en AE et 0,30 M€ en CP, 0,05 M€ en AE
 L’action 12 « préparation et interventions spécialisées des moyens nationaux » regroupe les moyens nationaux que l’État met à la disposition de la population, au quotidien ou lors de catastrophes majeures, tant naturelles que technologiques. Elle recouvre les crédits nécessaires à leur préparation opérationnelle et à leur emploi. Pour 2015, les priorités s’inscrivent dans la continuité de 2014 et portent sur la mise en œuvre de trois leviers d’action : le développement des synergies entre moyens nationaux, l’adaptation de la carte des moyens nationaux et le développement des partenariats. L’action 2 est structurée en cinq sous-actions « métiers » représentatives des différentes catégories d'interventions opérationnelles, qui concourent à la politique interministérielle de sécurité civile.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - La sous-action 1 « préparation et intervention des moyens nationaux aériens – avions » recouvre le périmètre des avions de la base aérienne de la sécurité civile située à Marignane (12 bombardiers d’eau amphibies Canadair CL 415, 11 bombardiers d’eau ravitaillés au sol dont 9 Tracker et 2 avions polyvalents bombardiers d’eau Dash 8 Q 400 et 3 avions d’investigation, de coordination et de liaison Beechcraft King 200). L’État, à travers la DGSCGC, pourvoit au maintien en condition opérationnelle des équipages et des aéronefs. Les moyens aériens nationaux de lutte contre les feux de forêts sont ensuite mis, pour emploi, à la disposition des préfets de zone.
 
@@ -7628,7 +7438,6 @@ La flotte des avions de la sécurité civile regroupe :
 - 9 Tracker Turbo Firecat ;
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 199 -->
 
 - 3 Beechcraft Super King 200 ;
 
@@ -7675,7 +7484,6 @@ Une campagne feux de forêts 2015 plus longue que les précédentes, suivie imm�
 Les dépenses de carburant sont en diminution, en raison de la baisse des prix du carburant.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Fonctionnement courant des sites délocalisés des moyens nationaux (11,98 M€ en AE et 11,31 M€ en CP)
 
@@ -7729,7 +7537,6 @@ Ces crédits couvrent le paiement des formations de maintien des compétences ai
 Les personnels des ESOL ont par exemple bénéficié de formation pour la remise à niveau de leurs habilitations techniques.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 201 -->
 
 ### Réserve nationale (0,32 M€ en AE et 0,38 M€ en CP)
 
@@ -7772,7 +7579,6 @@ Cette activité positionnée sur l’action 11 voit en fait ses dépenses répar
 88 % des dépenses de cette activité se concentrent sur le dernier quadrimestre, en cohérence avec le circuit financier des UIISC engagées dans la campagne de feux de forêts de juillet à octobre, puis dans les interventions liées aux inondations (octobre/novembre). L’augmentation de ce poste par rapport à la gestion 2014 (+ 40 k€) est à mettre en corrélation avec  la plus grande intensité de ces différentes campagnes en 2015.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Modernisation et équipement des aéronefs (0,68 M€ en AE et 0,85 M€ en CP)
 
@@ -7819,7 +7625,6 @@ En ce qui concerne les UIISC, la DGSCGC a poursuivi le renouvellement de sa flot
 Par ailleurs, des dépenses s’inscrivant dans le cadre du pacte de sécurité et relatif à du matériel de détection d’agents chimiques, radiologiques ou bactériologiques ont été engagés en fin d’année 2015 (0,48 M€).
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 203 -->
 
 Parallèlement, le plan d’acquisition et de renouvellement du matériel mis en œuvre par les ForMisc a été mené à bien. On peut répartir ces dépenses en 3 familles :
 
@@ -7873,7 +7678,6 @@ D’autres dépenses, pour un montant de 0,2 M€ en AE et 0,25 M€ en CP, appa
 Par amendement au PLF 2015, les crédits de l’action 12 ont été abondés de 1 000 € en titre 6. Ces crédits qui ont été attribués au titre de la réserve parlementaire ont été imputés en dépense sur l’action 13 « Soutien aux acteurs de la sécurité civile ».
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p204-t162 pages=204 -->
 - **Titre** : ACTION N° 13 Soutien aux acteurs de la sécurité civile
@@ -7923,7 +7727,6 @@ Le ministère de l’intérieur contribue également au financement de l’Écol
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 205 -->
 
 Les crédits de fonctionnement de l’action 13 couvrent principalement, outre le projet ANTARES présenté dans la partie relative aux grands projets, le remboursement des sapeurs-pompiers professionnels mis à disposition par les SDIS et la BSPP, et s’élèvent à 27,88 M€ en AE et 31,20 M€ en CP.
 
@@ -7963,7 +7766,6 @@ Ces montants correspondent à des erreurs d’imputation. Les dépenses auraient
 Projet ANTARES (5,15 M€ en AE et 3,56 M€ en CP) Les crédits consacrés en dépenses immobilisables pour le PMSI et ANTARES se sont élevées en 2015 à 1,74 M€ en AE et 0,42 M€ en CP. 0,04 M€ de CP correspondant à des paiements relatifs à l’investissement du SAIP ont été imputés sur l’action 13.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p206-t150 pages=206 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8009,7 +7811,6 @@ Les dépenses de fonctionnement du service interdépartemental de la protection 
 Le fonds d’aide à l’investissement des SDIS est destiné à soutenir ces établissements publics dans leurs efforts d’investissement en équipements et matériels. En 2015, c’est un montant de 2,1 M€ qui a été attribué aux SDIS en crédits de paiement, les dernières autorisations d’engagement allouées remontant à 2012. Ce montant est inférieur à celui programmé en loi de finances pour 2015, dans la mesure où les crédits ne sont délégués que sur demande des préfectures, au vu de l’état d’avancement des opérations subventionnées.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 207 -->
 
 ### Subventions à des associations et organismes concourant à la mission de sécurité civile (1,32 M€ en AE et en CP)
 
@@ -8047,7 +7848,6 @@ La DGSCGC participe au financement du centre national relais 114 (CNR 114) charg
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 L’action 14 « soutien à la politique de sécurité civile » comprend les fonctions de soutien général du programme :
 

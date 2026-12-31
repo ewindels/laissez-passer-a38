@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -116,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -137,7 +135,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelop
 b) les frais liés à la gestion de ces aides
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Financement des aides aux collectivités pour l'électrification rurale PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -179,7 +176,6 @@ Données issues de CHORUS pour le montant des restes à payer établis au 31 dé
 Le stock est rapporté à la dotation moyenne sur les 4 années antérieures (N-1 à N-4) considérant que l’année N de programmation est réservée à l’engagement des travaux (établissement du programme prévisionnel) et présente peu de consommation de CP.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -188,7 +184,6 @@ Le nombre d’année de restes à payer, c’est-à-dire de crédits engagés à
 La part des départements disposant d’un stock de subventions non décaissées représentant plus de 2 années de dotation moyenne devrait s’établir à 10 % en 2020. La sensibilisation accrue depuis deux ans auprès des AODE a porté en parallèle ses fruits en minimisant l’importance du stock. Il est prévu de réduire cette part à 11 % en 2021 et de maintenir cet objectif. A cette fin, le nouveau  dispositif réglementaire en cours de finalisation prévoit une pénalité applicable aux départements dont le stock de subventions non décaissées excéderait un seuil déterminé.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 Financement des aides aux collectivités pour l'électrification rurale ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -206,7 +201,6 @@ La part des départements disposant d’un stock de subventions non décaissées
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2021 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -225,7 +219,6 @@ Afin d'assurer le financement des restes à payer, dont le montant à fin 2020 n
 Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 2021, cette mesure est à l'origine d'un solde positif de 17 M€ sur l’exercice.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -246,7 +239,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -275,7 +267,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -303,7 +294,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -330,7 +320,6 @@ Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides 
 ### INDICATEUR 1.2 Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -368,7 +357,6 @@ Il est prévu en 2020 que 18 % des DMA soient résorbés grâce aux subventions 
 L’évolution à la baisse de l’indicateur 2020 (données au 31/12/2018 de l’inventaire 2019) est liée à celle de la méthode de comptabilisation des DMA avec de nouveaux paramètres mettant en exergue plus de contraintes sur le réseau basse tension en zone rurale. Cette nouvelle méthode prend désormais en compte le raccordement des producteurs d’électricité et l’adaptation des profils de consommation. Le dénominateur du ratio a été augmenté, d’où un résultat d’indicateur avec un chiffre plus faible.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.2 – Sécurisation des réseaux basse tension en fils nus
 
@@ -396,7 +384,6 @@ De manière générale, la sécurisation des fils nus grâce au soutien des aide
 Les prévisions de l’impact de l’aide du FACE, en très forte augmentation par rapport à celles établies l’an dernier, ont été recalculées en appliquant le volume moyen résorbé les quatre dernières années, avec un rythme accru. Le volume moyen sur quatre ans est plus faible que celui des deux dernières années, d’où des cibles plus faibles que le constaté en N et N-1
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -437,7 +424,6 @@ Les prévisions de l’impact de l’aide du FACE, en très forte augmentation p
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -474,7 +460,6 @@ Les prévisions de l’impact de l’aide du FACE, en très forte augmentation p
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -489,7 +474,6 @@ Les prévisions de l’impact de l’aide du FACE, en très forte augmentation p
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -519,7 +503,6 @@ Les prévisions de l’impact de l’aide du FACE, en très forte augmentation p
 Un nouveau sous-programme « Sécurisation des fils nus » est créé à compter de 2021. Il regroupe les sous-programmes  6 et 7. Ne seront affectés aux actions 6 et 7 que les seuls dossiers instruits antérieurement à 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 25 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -555,7 +538,6 @@ Totaux 353 500 000 332 121 180 160 394 134 116 254 651
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les restes à payer au 31 décembre 2020 sont estimés à 608,8 M€ et prennent en compte :
 
@@ -566,7 +548,6 @@ Les restes à payer au 31 décembre 2020 sont estimés à 608,8 M€ et prennent
 La répartition des CP afférents aux AE 2020 se base sur les rythmes de consommation des CP observés depuis la création du CAS : 7,7 % en année N de dotation, 44,8 % en année N+1, 23,5 % en N+2, 15,7 % en N+3 et enfin 8,3 % en N+4.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -611,7 +592,6 @@ Les travaux relatifs à la résorption des départs mal alimentés concernent le
 Les aides relevant de cette action ont pour objet d’aider à l’extension des réseaux, hormis le cas où ceux-ci ne sont pas à la charge du maître d’ouvrage.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p028-t150 pages=28 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -666,7 +646,6 @@ La dotation de cette action est stable.
 Les aides relevant de cette action visent à la sécurisation des départs de réseau basse tension en fils nus, hors fils nus de faible section. Ces fils nus particulièrement vulnérables aux intempéries (vent, neige) et occasionnent d’importants incidents (coupures de courant) en cas d’événement atmosphérique exceptionnel. Leur résorption participe donc à l’amélioration globale de la qualité de la distribution électrique dans les zones rurales.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 29 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -705,7 +684,6 @@ Pour cette action, compte-tenu de la création du nouveau sous-programme « Sé
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les frais de fonctionnement du CAS sont constitués des frais logistiques et de fonctionnement de la mission du financement de l’électrification rurale (prévue à l’article 4.1.3. de l’arrêté du 9 juillet 2008 portant organisation de l’administration centrale du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire), d’une part, au titre du secrétariat du Conseil à l’électrification rurale et, d’autre part, au titre de la gestion quotidienne des opérations du CAS. Elles recouvrent la préparation et suivi de la répartition des aides, le contrôle de l’éligibilité de la dépense, le suivi des relations et des objectifs avec les autorités organisatrices de la distribution concernées, le suivi des dépenses et des pièces justificatives, ainsi que de toutes les opérations de contrôle sur pièces et sur place.
 
@@ -747,7 +725,6 @@ Cette action, financée jusqu’en 2013 par le programme 794, a pour objet d’a
 Les demandes d’aides au titre de cette action doivent être présentées par l’autorité organisatrice de la distribution d’électricité concernée qui précise le projet de ligne et les travaux envisagés. La décision d’attribution d’une aide ne peut intervenir que si la déclaration d’utilité publique a fait l'objet d’une publication au Journal officiel. De plus, les aides ne sont versées que si la demande d’aide est accompagnée d’une attestation établie par le directeur régional de l’environnement, de l’aménagement et du logement et certifiant qu’après autorisation d’exécution, délivrance du permis de construire, accords amiables des propriétaires et/ou mise en servitude légale par décision préfectorale, les travaux de construction des lignes THT ont effectivement commencé. L’avis du gestionnaire de réseaux concerné doit être sollicité ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au neuvième alinéa du I de l’article L. 2224-31 du code général des collectivités territoriales est également sollicité.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 31 -->
 
 La dotation est stable par rapport à la LFI 2020.
 
@@ -781,7 +758,6 @@ Les demandes d’aides doivent faire l’objet d’un dossier établi par l’au
 La dotation 2021 est en augmentation par rapport à 2020. A été constaté en 2020, dans la lignée des années précédentes, un nombre croissant de demandes de financement de travaux suite à la multiplication des épisodes climatiques exceptionnels.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 27,7 %
 
@@ -811,7 +787,6 @@ Sont éligibles aux aides relevant de cette action, les travaux portant sur des 
 Les nouveaux projets de sécurisation 2021 seront engagés sur cette nouvelle action.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 33 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -868,7 +843,6 @@ Les nouveaux projets de sécurisation 2021 seront engagés sur cette nouvelle ac
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -887,7 +861,6 @@ Le montant des aides du programme est arrêté annuellement par le ministre char
 Les aides sont attribuées au cas par cas, par décision du ministre chargé de l’énergie après analyse d'un comité restreint, conformément aux dispositions du décret n° 2013-46 du 14 janvier 2013 relatif aux aides pour l’électrification rurale et à son arrêté d’application du 27 mars 2013.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -924,7 +897,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -951,7 +923,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 39 -->
 
 <!-- tableau id=p039-t226 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -965,7 +936,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -993,7 +963,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 Deux nouvelles actions sont créées à compter de 2021. L'action 7 "Transition énergétique" a pour objet l'installation sur les réseaux en basse tension de dispositifs intelligents de gestion de la demande en puissance ou de stockage. L'action 8 "Appel à projets innovants" doit permettre la réalisation d'opérations exceptionnelles présentant un caractère innovant pour la distribution d'électricité.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 41 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1029,7 +998,6 @@ Totaux 6 500 000 10 676 504 5 961 830 2 580 375
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les restes à payer au 31 décembre 2020 sont estimés à 19,2 M€ et prennent en compte :
 
@@ -1040,7 +1008,6 @@ Les restes à payer au 31 décembre 2020 sont estimés à 19,2 M€ et prennent 
 La répartition des CP afférents aux AE 2020 prend pour hypothèse que la consommation de CP se concentre traditionnellement sur les années N+2 et N+3.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1078,7 +1045,6 @@ Le bénéficiaire de l’installation verse au gestionnaire du réseau de distri
 La justification économique de chaque opération de production décentralisée envisagée est appréciée à partir des éléments fournis au moyen d’un dossier-type, qui inclut notamment un plan de financement du projet, un devis détaillé des travaux, un engagement de prise en concession de l’installation par le gestionnaire du réseau de distribution concerné, un engagement du propriétaire des lieux sur les conditions d’installation des équipements et un engagement du bénéficiaire de l’électricité produite sur les conditions de fonctionnement et de participation aux frais de l’installation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 46,2 %
 
@@ -1131,7 +1097,6 @@ Cette action a pour objet d’aider à la réalisation d’opérations de maîtr
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 45 -->
 
 L’action ne peut être utilisée pour financer des études générales réalisées uniquement dans le but de rechercher des gisements potentiels d’opérations de maîtrise de la demande d’énergie (MDE) ou pour financer la mise en place par les autorités organisatrices de la distribution d’électricité de structures chargées de détecter les possibilités offertes sur le territoire relevant de leur compétence. En revanche, les études préalables aux opérations concrètes sont prises en compte dans le financement de ces opérations.
 
@@ -1164,7 +1129,6 @@ La dotation est en diminution par rapport à la LFI 2020 du fait d’un nombre l
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 15,4 %
 
@@ -1205,7 +1169,6 @@ Ces équipements doivent être dimensionnés au regard des contraintes sur le r�
 Cette action a pour objet d’aider à la réalisation d’opérations exceptionnelles présentant un caractère innovant pour la distribution en électricité et développées en partenariat avec le ou les gestionnaires de réseau de distribution concernés. Ces opérations doivent présenter un intérêt certain pour améliorer la qualité de service des réseaux en basse tension, pouvoir être dupliquée sur plusieurs parties du territoire et s’appuyer sur un modèle économique pertinent. En particulier, le coût des opérations, exploitation et entretien inclus, ne doit pas excéder celui d’une opération de raccordement de référence, telle que définie à l’article 1er de l’arrêté du 28 août 2007, ou s’il l’excède, le surcoût doit être proportionné à l’amélioration de la qualité de service.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 47 -->
 
 <!-- tableau id=p047-t150 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1218,7 +1181,6 @@ Cette action a pour objet d’aider à la réalisation d’opérations exception
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérations de maîtrise de la demande d'électricité de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 3 -->
 
 ## Plan d’urgence face à la crise sanitaire
 
@@ -93,7 +92,6 @@ Source : Cour des comptes d’après Chorus
 [^10]: 10 000
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -112,7 +110,6 @@ S’y sont ajoutés 0,1 Md€ de dotation pour dépenses accidentelles et impré
 [^1]: 1 Par convention, ces quatre programmes sont mentionnés dans le rapport comme les programmes Activité partielle (P 356), Fonds de solidarité (P 357), Participations financières (P 358) et Compensation des exonérations (P 360), bien qu’il ne s’agisse pas de leur désignation officielle.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 5 -->
 
 (0,5 Md€) et des sociétés d’assurance (0,4 Md€). Les ressources totales de la mission s’élèvent à 70,6 Md€.
 
@@ -131,7 +128,6 @@ Le programme Prise en charge du dispositif exceptionnel de chômage partiel à l
 Il a été mis en place très rapidement, sur le plan financier comme sur le plan opérationnel. L’estimation des crédits nécessaires a été réalisée au fur et à mesure de l’année 2020 sur la base de différents modèles budgétaires. Dans un contexte d’absence de retour d’expérience sur cette mesure inédite et de grande incertitude sur l’évolution de la situation sanitaire, l’enveloppe retenue était en général la plus prudente afin de ne pas être confronté à un risque de rupture de trésorerie.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les crédits ouverts ont été abondés par toutes les lois de finances rectificatives pour atteindre 22,6 Md€. Sur cette enveloppe, 17,8 Md€ ont été dépensés, laissant une part importante des crédits non consommés (4,8 Md€). En outre, au 31 décembre 2020, la trésorerie disponible à l’Agence de services et de paiement (ASP) au titre du financement de l’État s’élève à 2,7 Md€. Les dernières estimations du ministère du travail (Dares) sur le coût réel de l’activité partielle prévoient un besoin total de financement de l’État de 17,6 Md€, légèrement inférieur aux crédits qui ont été déjà versés à l’ASP et à l’Acoss. La baisse moins forte que prévue de l’activité économique ainsi que des ouvertures de crédits en LFR 4 supérieures à une estimation réaliste des besoins expliquent l’écart très important entre les crédits ouverts et les dépenses.
 
@@ -146,7 +142,6 @@ Au 31 décembre 2020, les ressources du programme 357 Fonds de solidarité attei
 Les dépenses du fonds de solidarité s’élèvent, au 31 décembre 2020, à 11,8 Md€. Le rythme des dépenses est très lié à l’évolution des mesures de restrictions d’activité et aux décisions prises quant au montant unitaire des aides versées et au périmètre des entreprises éligibles. Dans un contexte de forte augmentation du périmètre des entreprises éligibles comme des montants unitaires versés, les dépenses sont en forte hausse sur la fin de l’année, atteignant même 4,3 Md€ sur le mois de décembre, soit plus du tiers des dépenses de l’année.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 7 -->
 
 Le programme présente une sous-exécution de 7,9 Md€, intégralement reportée sur 2021 en plus des ouvertures de crédits inscrites en LFI sur ce programme (5,6 Md€). Le programme bénéficie également du report sur 2021 de crédits non consommés des programmes 356 Activité partielle et 360 Compensation des exonérations, pour un montant de 6,6 Md€.
 
@@ -161,7 +156,6 @@ Sur les quatre opérations menées sur ce programme de la mission Plan d’urgen
 Ainsi, l’État a procédé, via le CAS PFE, avec des crédits provenant du programme 358 de la mission Plan d’Urgence, à une augmentation de capital de la SNCF pour 4,05 Md€. Celle-ci visant en pratique à soutenir les investissements de sa filiale SNCF Réseau, la SNCF a immédiatement reversé ce montant à l’État par le biais d’un fonds de concours sur le programme 203 Infrastructures et services de transports. Ces crédits, non utilisés en 2020, seront reportés sur 2021 et dépensés sur plusieurs années.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Ce montage complexe, s’il a contribué à renforcer le bilan de la SNCF et donc sa capacité d’endettement obligataire face aux conséquences de la crise, a en définitive conduit à utiliser des moyens votés par le Parlement sur la mission Plan d’urgence pour financer à partir d’un programme antérieur sans lien avec la crise, des dépenses d’infrastructure qui relèvent davantage de la relance que de l’urgence.
 
@@ -176,7 +170,6 @@ Devant l’ampleur des prélèvements sociaux dont le règlement était ainsi re
 [^2]: 2 Ce dispositif couvre la plupart des cotisations, à l’exception notable de celles de retraite complémentaire des salariés AGIRC-ARRCO. 3 En application des dispositions des articles L.131-7 et LO. 111-3 du code de la sécurité sociale, toute mesure d’allègement des prélèvements sociaux donne lieu à compensation intégrale par le budget de l'État, à moins qu’une loi de financement de la sécurité sociale déroge à cette obligation. La LFSS 2021 n’a pas prévu de dérogation.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 9 -->
 
 Doté de 3,9 Md€ à sa création, le programme 360 a été majoré de 4,3 Md€ supplémentaires en LFR 4. Cette majoration ajustait les prévisions de la LFR 3 pour les employeurs (+ 0,4 Md€), complétait la budgétisation des réductions de prélèvements des travailleurs indépendants et artistes-auteurs (0,9 Md€) et prenait en compte le renouvellement et l’extension des dispositifs d’allègement de charges sociales lors du couvre-feu et du deuxième confinement (3 Md€). Au total, 8,2 Md€ de crédits ont été ouverts.
 
@@ -193,7 +186,6 @@ Alors que cette mission avait été créée en 2020 pour centraliser les dépens
 La coexistence de supports budgétaires multiples ayant pour objectif de soutenir les entreprises dans un contexte post-épidémie fait peser un risque sur la lisibilité des dépenses correspondantes. Il importera de mettre en extinction la mission Plan d’urgence face à la crise sanitaire dès qu’elle ne visera plus à financer des dépenses directement liées à des mesures de restriction d’activité imposées aux entreprises.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Des ouvertures de crédits très élevées fin 2020 qui reflètent un manque de réalisme des prévisions budgétaires
 
@@ -212,14 +204,12 @@ La totalité des crédits non consommés en 2020 (28,8 Md€) a été reportée 
 Or, en parallèle, aucun crédit n’a été ouvert en LFI pour 2021 pour trois des quatre programmes de la mission (programmes 356 Activité partielle, 358 Participations financières et 360 Compensation des exonérations), alors qu’au moment des décisions sur la LFR 4, il était encore possible d’abonder le projet de loi de finances 2021, comme cela a été fait pour le programme 357 Fonds de solidarité. En réalité, une large partie des reports (et donc de la surbudgétisation de la quatrième loi de finances rectificative) était destinée à financer des mesures relevant de l’année 2021. Le recours excessif aux reports de crédits conduit à une certaine confusion des exercices budgétaires contraire au principe d’annualité budgétaire.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 11 -->
 
 De plus, une partie des reports (6,6 Md€) a été affecté au financement en 2021 du programme 357 Fonds de solidarité, à partir des crédits disponibles des programmes 356 Activité partielle et 360 Compensation des exonérations. Ces reports croisés, entre programmes poursuivant des objectifs différents, constituent une entorse au principe de spécialité budgétaire.
 
 Enfin, l’absence de report sur 2021 des crédits non consommés du programme 360 Compensation des exonérations (soit les 4,3 Md€ de crédits ouverts en LFR 4), intégralement annulés sur ce programme afin d’être reportés sur le programme 357 Fonds de solidarité, apparaît injustifiée au vu des droits au titre de 2020 déjà constatés, ou qui seront constatés en 2021.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 13 -->
 
 ## Sommaire
 
@@ -238,7 +228,6 @@ Introduction ...................................................................
 3.1 Une mission temporaire qui se prolonge en 2021, en parallèle de la création de la mission Plan de relance ........................ 69 3.2 Des ouvertures de crédits très élevées fin 2020, des prévisions budgétaires manquant de réalisme ....................................... 70 3.3 Des reports de crédits sur 2021 d’un montant inédit contraires au principe d’annualité budgétaire ....................................... 72
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 15 -->
 
 ## Introduction
 
@@ -253,7 +242,6 @@ Au total, la mission Plan d’urgence face à la crise sanitaire a été dotée 
 [^4]: 4 Les dispositifs de garantie, tels que le dispositif de prêts garantis par l’État, ne figurent pas dans cette mission. 5 Programme 356 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire et programme 357 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire. 6 Programme 358 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire. 7 Programme 360 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -268,7 +256,6 @@ La création de la mission s’est accompagnée de la documentation budgétaire 
 Compte-tenu de son caractère exceptionnel et temporaire, cette mission a, dès sa création, été exclue de la norme de dépenses pilotables de l’État. Elle s’inscrit en revanche dans le périmètre plus large de l’objectif de dépenses totales de l’État (ODETE).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 17 -->
 
 ### 1.2 Dans un contexte instable, un périmètre et des ressources progressivement élargies
 
@@ -285,7 +272,6 @@ La LFR 2 du 25 avril 2020 a ouvert 37,2 Md€8 de crédits supplémentaires sur 
 [^8]: 8 Le projet de LFR 2 proposait une ouverture de 36 Md€, finalement ajustée à 37,2 Md€ par amendement du gouvernement (amendement n°456 du 16 avril 2020), l’augmentation portant sur le programme Activité partielle (P 356) pour tenir compte de l’extension de l’activité partielle aux salariés faisant l’objet d’une mesure d’isolement en raison de leur vulnérabilité, ainsi qu’aux salariés parents d’un enfant de moins de 16 ans sans solution de garde.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La LFR 3 du 30 juillet 2020 a ouvert 8,9 Md€9 de crédits (AE et CP) sur la mission. Ces ressources supplémentaires correspondent, pour 5 Md€, à l’augmentation des crédits des programmes 356 Activité partielle et 357 Fonds de solidarité. Elles viennent également abonder, pour 3,9 Md€, un nouveau programme créé au sein de la mission, le programme 360 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire. Ce dispositif a pour vocation de soutenir les employeurs les plus touchés par la crise en finançant leurs exonérations de cotisations, contributions et charges sociales. Le responsable de ce programme est le directeur de la sécurité sociale.
 
@@ -296,7 +282,6 @@ Au total, les quatre lois de finances rectificatives de l’année 2020 ont ouve
 [^9]: 9 Le projet de LFR 3 proposait une ouverture de 7,5 Md€, finalement ajustée à 8,9 Md€ par amendement du gouvernement (amendements n°2405 et n° 2407 du 2 juillet 2020), l’augmentation portant, pour 0,5 Md€, sur le programme 357 Fonds de solidarité compte-tenu de la prolongation du dispositif en juin, et pour 0,9 Md€, sur le programme 360 (compensation des exonérations de charges) en cours de création suite à réévaluation du coût du dispositif à partir des déclarations sociales des entreprises. 10 Le projet de LFR 4 proposait une ouverture de 17,3 Md€, finalement ajustée à 17,2 Md€ par amendement du gouvernement (amendements n°532 et n° 543 du 7 novembre 2020), la diminution portant sur le programme 357 Fonds de solidarité et les crédits correspondants ouverts sur le programme 134 Développement des entreprises et régulations de la mission Économie, pour financer l’emploi associatif et la numérisation des entreprises.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 19 -->
 
 ###### Graphique n° 2 : crédits ouverts sur la mission en 2020 (en Md€, en AE et CP)
 
@@ -351,7 +336,6 @@ Les crédits ouverts par LFR représentent 98,6 % des ressources de la mission. 
 [^11]: 11 Projet de loi de finances rectificative pour 2020, 15 avril 2020, exposé général des motifs. 12 Cf. note d’analyse de l’exécution budgétaire (NEB) de la Mission « Crédits non répartis ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t143 pages=20 -->
 |  |
@@ -401,7 +385,6 @@ Source : Cour des comptes d’après Chorus
 [^20]: 20 Md€
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 21 -->
 
 ### 1.3 Des dépenses très liées à l’évolution de la situation sanitaire et aux mesures de soutien mises en place
 
@@ -420,7 +403,6 @@ TOTAL = 41,8 Md€
 Source : Cour des comptes d’après Chorus
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les dépenses des programmes 356 Activité partielle, 357 Fonds de solidarité et 360 Compensation des exonérations sont exclusivement des dépenses d’intervention (titre 6).
 
@@ -435,7 +417,6 @@ En revanche, le programme 358 Participations financières ne comporte que des d�
 [^13]: 13 Le montant versé par l’ASP aux entreprises financé par le programme 356 s’élève à 14 804 M€ en 2020. L’APLD ne représente que 0,1 % des heures chômées indemnisées en 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 23 -->
 
 ###### Schéma n° 1 : les dépenses du programme 358 vers le compte d’affectation spéciale « Participations financières de l’État »
 
@@ -450,7 +431,6 @@ Au sein de la mission Plan d’urgence face à la crise sanitaire, seules les d�
 À l’inverse, les programmes 356 Activité partielle, 358 Participations financières et 360 Compensation des exonérations financent les entités qui sont chargées ensuite du versement effectif des aides, prises de participations et exonérations de cotisations accordées aux entreprises touchées par la crise.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : organisation des versements aux entreprises
 
@@ -465,7 +445,6 @@ Ainsi, hormis pour les aides du fonds de solidarité qui sont directement versé
 Les dépenses de la mission Plan d’urgence face à la crise sanitaire correspondent au financement des mesures de soutien aux entreprises dans le cadre de la crise sanitaire. Dès lors, elles sont très dépendantes de l’évolution des décisions prises en termes de restriction d’activité et, en parallèle, des dispositifs mis en place pour aider les entreprises.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 25 -->
 
 ###### Graphique n° 6 : dépenses de la mission en 2020 (en Md€, en CP)
 
@@ -518,7 +497,6 @@ Ces mesures de soutien ont, de plus, évolué avec la prolongation de l’épid�
 Le rythme des dépenses suit, globalement, l’évolution de la situation épidémique. La moyenne des dépenses entre mars et juin, qui correspond aux aides versées au titre du premier confinement14, s’établit à 4,6 Md€/mois. Elle chute à 2,4 Md€/mois entre juillet et octobre, période de déconfinement (et même à 1,4 Md€/mois hors opérations de recapitalisation réalisées en août et septembre), puis repartent en forte hausse sur novembre et décembre (6,8 Md€/mois), dans le cadre du deuxième confinement puis du couvre-feu.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### 1.4 Une sous-exécution de 40 % des crédits ouverts en 2020
 
@@ -583,7 +561,6 @@ Source : Cour des comptes d’après Chorus.
 [^14]: 14 Le premier confinement a pris fin le 11 mai 2020, mais les aides au titre du mois de mai n’ont été versées qu’à partir du mois suivant.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 27 -->
 
 La sous-consommation des crédits concerne les quatre programmes de la mission, dans des proportions toutefois différentes. Avec 11,7 Md€ de crédits non consommés, le programme 358 Participations financières présente l’écart le plus fort entre ressources et dépenses. Le plus faible écart (4,3 Md€) se situe sur le programme 360 Compensation des exonérations.
 
@@ -602,7 +579,6 @@ La sous-consommation des crédits concerne les quatre programmes de la mission, 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -621,7 +597,6 @@ Pour obtenir l’aide financière, les entreprises doivent d’abord déposer un
 [^15]: 15 Le salaire n’est pas maintenu : le salarié perçoit une indemnité de son employeur représentant une partie de sa rémunération. L’employeur se voit rembourser une partie du coût de cette indemnité par l’Agence de services et de paiement, pour le compte de l’État et de l’Unédic.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 29 -->
 
 #### 2.1.2 Un dispositif dont les règles ont évolué à plusieurs reprises au fur et à mesure de la crise sanitaire
 
@@ -638,7 +613,6 @@ Après que l’ordonnance du 22 avril 2020 a permis d’individualiser le recour
 [^16]: 16 7,74 € par heure indemnisée pour les entreprises disposant d’un effectif inférieur ou égal à 250 salariés et 7,23 € pour les autres entreprises. Cette indemnisation était financée par l’État et l’Unédic (la part de l’Unédic était fixée à 2,90 €).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Ce régime exceptionnel évolue après le premier déconfinement : à compter du 1er juin 2020, la prise en charge par l’État et l’Unédic de l’indemnisation, inchangée pour le salarié, a été abaissée de 100 % à 85 % (l’allocation aux entreprises correspond à 60 % du salaire brut des salariés placés en chômage partiel) sauf pour les secteurs protégés (tourisme, hôtellerie, restauration, culture, sports, événementiel, transports) ou encore affectés par les décisions administratives de fermeture, dont le taux de prise en charge reste de 100 %.
 
@@ -651,7 +625,6 @@ Ces règles devaient évoluer au 1er mars 2021 avec une baisse de l’indemnité
 Pendant toute l’année 2020, malgré le changement des règles d’indemnisation et l’ampleur du recours à l’activité partielle, les règles de financement restent proches de celles qui prévalaient avant la crise sanitaire : le financement du dispositif d’activité partielle est assuré aux deux tiers par l’État (par le programme 356 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire de la mission Plan d’urgence face à la crise sanitaire) et pour un tiers par l’Unédic17. L’avenant à la convention État-Unédic pour le financement du dispositif exceptionnel d’activité partielle n’a cependant été signé que très tardivement (18 décembre 2020).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 31 -->
 
 #### 2.1.3 Des ouvertures de crédits successives
 
@@ -666,7 +639,6 @@ Après confrontation des différents modèles, l’enveloppe retenue était la p
 [^17]: 17 Dans le cadre du régime de droit commun, l’Unédic finance 37 % de l’indemnité versée aux employeurs pour les entreprises de moins de 25 salariés ou 40 % pour les entreprises de plus de 25 salariés. Dans sa lettre du 25 mars 2020 au Président de l’Unédic, la ministre du travail demande que le régime d’assurance chômage cofinance le dispositif exceptionnel d’activité partielle à un taux un peu inférieur, fixé à 33 %.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Lors de la création du programme par la première loi de finances rectificative (LFR), l’hypothèse était une baisse de PIB de 1 % pour l’année 2020. Le Haut conseil des finances publiques (HCFP) avait estimé que la dégradation du cadre macroéconomique pourrait être plus marquée que prévue par le PLFR. Le coût total de l’activité partielle a été évalué à 8,2 Md€. Ce montant correspondait à une estimation du volume d’heures indemnisées à hauteur de 15 % des heures travaillées pour une durée de deux mois, avec un coût moyen de 13,9 € par heure chômée, dont 9,3 € pris en charge par l’État et 4,6 € par l’Unédic. La LFR a donc ouvert 5,5 Md€ de crédits pour couvrir la dépense de l’État au titre du financement du dispositif exceptionnel d’activité partielle.
 
@@ -681,7 +653,6 @@ Lors de la création du programme par la première loi de finances rectificative
 Le deuxième projet de loi de finances rectificative prévoyait ainsi d’ouvrir 10,5 Md€ de crédits correspondant à un coût total de 16 Md€ pour l’État. L’enveloppe prévue a en outre été abondée de 1,2 Md€ par un amendement voté en première lecture à l’Assemblée nationale « afin de tirer les conséquences de l’extension de l’activité partielle aux salariés faisant l’objet d’une mesure d’isolement en raison de leur vulnérabilité, ainsi qu’aux salariés parents d’un enfant de moins de 16 ans, sans solution de garde. Cette extension est prévue à compter du 1er mai ».
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 33 -->
 
 La troisième loi de finances rectificative reposait sur une estimation de diminution du PIB de 11,0 %, hypothèse jugée prudente par le HCFP selon lequel la poursuite de l’évolution favorable de la situation sanitaire pourrait conduire à une récession moins marquée. L’estimation du troisième projet de loi de finances rectificative prévoyait un coût de 30,8 Md€ au titre de l’activité partielle en 2020. Il était construit sur un taux de recours au dispositif d’indemnisation de l’ordre de 30% des heures habituellement travaillées par les salariés éligibles pendant la période du confinement, avec un taux horaire autour de 10 € et un taux de chute d’environ 30 % entre les demandes d’autorisation et les demandes d’indemnisation. Pour la période post-confinement, le nombre d’heures d’activité partielle consommées était calibré sur la prévision de reprise de l’activité. Le coût pour l’État était estimé à 20,53 Md€, ce qui nécessitait une ouverture de 3,33 Md€.
 
@@ -694,7 +665,6 @@ Enfin, la quatrième LFR est revenue à une estimation de baisse du PIB de 11 % 
 Le graphique ci-après présente l’évolution de la situation de l’activité partielle en fin de mois : cumul des crédits ouverts en loi de finances rectificative, cumul des avances versées à l’ASP et cumul des allocations aux entreprises versées par l’ASP (hors remboursement de l’Acoss). Il montre que, finalement, les crédits ouverts en deuxième LFR auraient suffi à financer les demandes d’indemnisation déposées en 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : évolution de la situation en fin de mois pour la part État financée par le P356 (en M€)
 
@@ -707,7 +677,6 @@ Selon les dernières analyses de la Dares, qui estime le coût de l’activité 
 [^18]: 18 Activité et conditions d’emploi de la main-d’œuvre pendant la crise sanitaire Covid-19 - Vue d’ensemble des résultats de l’enquête flash, Dares, mars 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 35 -->
 
 De son côté, l’Unédic a financé l’activité partielle à hauteur de 7,5 Md€ en 2020.
 
@@ -722,7 +691,6 @@ La directrice du budget considère que l’estimation de 34 Md€ pour l’activ
 La Cour estime néanmoins qu’au-delà des incertitudes liées à la crise, les ouvertures de crédit en LFR 4 dépassaient les prévisions de dépenses qui pouvaient raisonnablement découler des informations disponibles en novembre. Elle a été votée fin novembre 2021 alors que l’impact moins important du deuxième confinement sur la baisse de l’activité économique avait été identifié.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t204 pages=36 -->
 - **Titre** : Tableau n° 2 : suivi de l’activité partielle et estimation du coût mensuel par la Dares en 2020 (au 2 février 2021)
@@ -770,7 +738,6 @@ Les résultats de plusieurs indicateurs sont déjà disponibles : la consommatio
 Dans le rapport annuel de performances (RAP) 2020 du programme, les indicateurs de taux de consommation des AE et CP ne sont finalement pas indiqués, de même que ceux relatifs à la durée moyenne de l’activité partielle ou au nombre d’emplois sauvegardés.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 37 -->
 
 Les tableaux de suivi publiés par la Dares présentent les indicateurs relatifs à l’activité partielle avec un rythme bimensuel. Selon les éléments les plus récents (2 février 2021, cf. tableau en annexe) :
 
@@ -791,7 +758,6 @@ Enfin, le projet annuel de performance du programme cohésion de la mission Plan
 [^19]: 19 Le RAP 2020 fait état de 1 025 449 entreprises bénéficiaires (données DGEFP). 20 Le RAP 2020 indique 9 445 893 salariés concernés par l’activité partielle (données ASP). 21 Le RAP 2020 indique 1 844 850 354 heures chômées financées par l’activité partielle (données DGEFP).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### 2.2 Programme 357 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire
 
@@ -826,7 +792,6 @@ Créé par la loi du 23 mars 2020 d’urgence pour faire face à l’épidémie 
 [^22]: 22 Cour des comptes, « Le fonds de solidarité à destination des entreprises : une mise en œuvre rapide dans un contexte instable », Rapport public annuel 2021, mars 2021.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 39 -->
 
 Le Fonds de solidarité comportait à sa création deux volets d’aides.
 
@@ -843,7 +808,6 @@ Dès la création du fonds de solidarité, la question de son support de finance
 [^23]: 23 Décret n° 2020-757 du 20 juin 2020. 24 Décret n° 2021-310 du 24 mars 2021 instituant une aide visant à compenser les coûts fixes non couverts des entreprises dont l'activité est particulièrement affectée par l'épidémie de covid-19.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### 2.2.2 Des crédits principalement ouverts en LFR, complétés par les contributions des régions et des assureurs
 
@@ -854,7 +818,6 @@ Les ressources du programme 357 Fonds de solidarité correspondent, pour l’ess
 [^25]: 25 Cour des comptes, Le budget de l’État en 2018, résultats et gestion, mai 2019. 26 Fonds de concours n° 1-2-00639 « Participations diverses au financement du Fonds de solidarité pour les entreprises à la suite de la crise sanitaire – P357 ».
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 41 -->
 
 ###### Graphique n° 10 : origine des crédits ouverts sur le programme 357 Fonds de solidarité en 2020 (en Md€, en CP)
 
@@ -883,7 +846,6 @@ Les contributions des régions et des sociétés d’assurance s’y sont ajout�
 La participation des régions a fait l’objet, dès la création du fonds, de discussions entre le gouvernement et l’association Régions de France, Un premier engagement de 250 M€ a été pris le 17 mars et un second, le 10 avril, portant la contribution prévisionnelle des régions à 500 M€, répartie au prorata du produit intérieur brut 2018 de chaque région. Au 31 décembre 2020, toutes les régions concernées ont versé tout ou partie de leur contribution prévisionnelle.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t204 pages=42 -->
 - **Titre** : Tableau n° 3 : contributions des collectivités territoriales au fonds de solidarité au 31 décembre 2020 (en M€)
@@ -907,7 +869,6 @@ Outre les collectivités territoriales, des acteurs privés se sont mobilisés p
 [^27]: 27 L’écart inversé est dû au versement de Mayotte, supérieur de 0,4 M€ à sa contribution prévisionnelle. 28 Circulaire interministérielle du 10 avril 2020 relative aux modalités de contribution volontaire des collectivités territoriales au fonds de solidarité. 29 Cour des comptes, « Le fonds de solidarité à destination des entreprises : une mise en œuvre rapide dans un contexte instable », Rapport public annuel 2021, mars 2021.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 43 -->
 
 Hermès et Méridiam - ont spontanément contribué au fonds pour 3,1 M€, et quelques dons de particuliers ont également été enregistrés.
 
@@ -922,7 +883,6 @@ Ces évolutions apparaissent très nettement dans le rythme d’écoulement mens
 [^30]: 30 Les entreprises fermées administrativement fin septembre (salles de sport par exemple) ont pu bénéficier de ce nouveau plafond d’aide à 10 000€ dès le mois de septembre, à raison de 333€ par jour de fermeture.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : dépenses budgétaires du fonds de solidarité au 31 décembre 2020 (en M€, en CP)
 
@@ -953,7 +913,6 @@ Dépenses Cumul
 Source : Cour des comptes d’après Chorus
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 45 -->
 
 Bien que versées directement par la DGFiP aux entreprises, les dépenses du programme présentent un décalage temporel entre la dépense du programme et le mois auquel se rattache cette dépense. Les aides étant calculées sur la base des baisses de chiffres d’affaires de chaque mois, elles ne peuvent en effet être demandées par les entreprises qu’à mois échu. Par exemple, les aides au titre du mois de mars ont été versées aux entreprises à partir d’avril 2020. Dès lors, les dépenses budgétaires du programme au 31 décembre 2020 (11,8 Md€) ne représentent qu’une partie des versements réalisés au titre de 2020. Ces dépenses rattachées à 2020 s’établissent, au 31 mars 2021, à 15,93 Md€ (dont 15,67 Md€ pour le volet 1), et devraient encore légèrement progresser car les entreprises disposent de plusieurs mois pour déposer leur demande d’aide.
 
@@ -980,7 +939,6 @@ Droits constatés (*) Dépenses budgétaires
 Malgré la forte hausse des dépenses sur les deux derniers mois de l’année, le programme 357 Fonds de solidarité présente une sous-consommation de 7,9 Md€, soit 40 % des crédits ouverts en 2020.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : exécution des crédits du programme 357 Fonds de solidarité en 2020 (en CP, en Md€)
 
@@ -1023,7 +981,6 @@ Total crédits ouverts Dépenses totales cumulées
 L’analyse combinée des crédits et des dépenses montre qu’un abondement en LFR 4 au 30 novembre était nécessaire pour couvrir les dépenses de l’année, mais que son montant (10,8 Md€) était surdimensionné : même en prenant en compte la nécessaire prudence dans un contexte d’incertitude sur l’évolution de l’épidémie, les prévisions de dépenses des administrations étaient d’environ 5 Md€ au titre du mois de novembre (confinement), et de 3,5 Md€ au titre du mois de décembre, sachant que les aides du mois de décembre ne seraient versées qu’en 2021. L’ouverture, au 30 novembre 2020, de 10,8 Md€ sur le programme 357 Fonds de solidarité dépassait ainsi les prévisions de dépenses qui pouvaient raisonnablement découler des informations disponibles à cette date, au regard notamment des crédits disponibles avant abondement LFR 4 (1,3 Md€). Cette situation aboutit, comme pour les autres programmes de la mission, à un niveau élevé de crédits non consommés.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 47 -->
 
 #### 2.2.5 Une analyse de la performance centrée sur des indicateurs de gestion
 
@@ -1058,7 +1015,6 @@ Les indicateurs retenus sont, pour l’essentiel, des indicateurs de gestion, po
 Les demandes d’aide du fonds de solidarité reposent, pour l’essentiel, sur des données déclaratives. Ces caractéristiques exposent le fonds de solidarité à un risque de fraude important, tant sur le respect des critères d’éligibilité que du montant de l’aide, calculé sur la base de la perte de chiffre d’affaires déclarée par l’entreprise.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Consciente de ce risque, tout en poursuivant un objectif de versement rapide aux nombreuses entreprises demandeuses, la DGFiP a mis en place dès la création du fonds de solidarité des contrôles automatiques ex ante, afin d’écarter les cas de fraude les plus grossiers (contrôle de cohérence entre le numéro SIREN et le numéro de compte bancaire connu de l’administration, pour éviter les risques d’usurpation d’identité ; blocage des paiements en doublon vers une même entreprise au titre du même mois). Les dossiers filtrés sont renvoyés vers les services déconcentrés pour vérification, et le cas échéant, mise en paiement.
 
@@ -1071,7 +1027,6 @@ Ces contrôles a priori ont été complétés à partir de juillet 2020 par des 
 [^31]: 31 Entreprises reliquataires de dettes fiscales de plus de 1 500 € (formulaire d’avril), défaillantes aux impôts indirects des entreprises (formulaire d’octobre), ayant eu des aides supérieures à 5 000 € sur des comptes bancaires de type néobanques (formulaire de novembre), demandeurs créés après septembre, demandes qui excèdent le chiffre d’affaires 2019 de l’entreprise (formulaire de décembre). 32 Appartenance aux secteurs prioritaires (S1) ou connexes (S1 bis), entreprises concernées par une fermeture administrative.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 49 -->
 
 DGFiP a procédé à une seconde sélection de 103 000 dossiers, toujours sur la période mars – septembre 2020, ciblant les entreprises ne respectant pas les critères de taille, de chiffre d’affaires ou les règles de cumul avec des indemnités journalières.
 
@@ -1088,7 +1043,6 @@ La LFR 2 a ouvert 20 Md€ d’AE/CP sur le programme 358 mais ses dépenses son
 [^33]: 33 nombre maximum de salariés, plafond de chiffre d’affaires et de bénéfice. 34 Cour des comptes, « Le fonds de solidarité à destination des entreprises : une mise en œuvre rapide dans un contexte instable », Rapport public annuel 2021, mars 2021, recommandation 3 « accompagner l’accroissement du montant des aides et l’élargissement du fonds à des entreprises de taille plus importante par la mise en place d’une instruction plus exigeante des aides et d’un dispositif renforcé de prévention de la fraude et de sanctions. »
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### 2.3.1 Une ouverture très importante de crédits en LFR 2
 
@@ -1101,7 +1055,6 @@ L’analyse conduite dès le mois de mars par l’APE, le SISSE (Service de l’
 L’ensemble des interventions en fonds propres, quasi-fonds propres pour ces entreprises a vocation à être financé sur l’enveloppe des 20 Md€ ouverte sur le programme 358 qui abonde le CAS PFE préalablement à chaque opération. Des crédits de dépense ont été ouverts à due concurrence sur le CAS PFE afin de permettre à celui-ci d’exécuter les dépenses correspondantes.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 51 -->
 
 Le programme 358 est constitué d’une seule action « Renforcement exceptionnel des participations financières de l’État dans la cadre de la crise sanitaire » et a pour responsable le commissaire aux participations de l’État. Il fait partie, au sein de la mission Plan d’urgence face à la crise sanitaire, des programmes exonérés de mise en réserve pour permettre une mobilisation immédiate des crédits.
 
@@ -1118,7 +1071,6 @@ Les dépenses prévues sur ce programme présentent les caractéristiques suivan
 L’articulation entre le programme 358 et le CAS PFE a été définie de sorte à assurer la traçabilité de l’emploi des crédits ouverts en deuxième loi de finances rectificatives pour 2020. En application de l’article 21 de la LOLF, le programme 358 vient alimenter le CAS PFE puisque ce compte est l’unique véhicule des opérations patrimoniales de l’État liées à la gestion de ses participations financières.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Il a été en revanche décidé que les crédits du programme n’abonderaient le CAS PFE qu’au fil des opérations à réaliser, de manière progressive et non par un versement unique, qui aurait constitué une recette pérenne pour le solde comptable du CAS PFE. Un tel fonctionnement aurait perturbé dans la durée la lisibilité du solde du compte et le suivi de l’emploi des crédits du programme 358. La progressivité du versement permet de mieux contrôler l’emploi des deniers publics tout en gardant suffisamment de souplesse et d’efficacité pour conduire des opérations qui, par nature, sont censées relever de l’urgence.
 
@@ -1131,7 +1083,6 @@ Pour mettre en œuvre ce dispositif, l’APE procède en premier lieu à la pré
 [^35]: 35 Exposé des motifs du PLFR 2 : « Il ne peut s’agir de crédits « fongibles » avec des crédits ouverts sur d’autres missions du budget général, et qui permettraient de financer des dépenses ou des dispositifs déjà existants ».
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 53 -->
 
 ###### Schéma n° 3 : articulation entre les programmes 358 (mission Plan d’urgence) et 731 (CAS PFE)
 
@@ -1152,7 +1103,6 @@ Comme explicité dans la note d’exécution budgétaire consacrée au CAS PFE36
 [^36]: 36 Note d’exécution budgétaire 2020, compte d’affectation spéciale Participations financières de l’État.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 - s’agissant de la SNCF, si la souscription de l’État à une augmentation de capital pour un montant de 4,05 Md€37 a permis de conforter sa situation financière fragilisée par la crise et sa capacité d’emprunt sur le marché obligataire, les fonds apportés par l’État ont aussitôt été reversés par la SNCF à ce dernier sous forme de fonds de concours et feront l’objet de versements à SNCF Réseau au fur et à mesure de la réalisation des travaux de rénovation du réseau décidés antérieurement à la crise. Cette opération a ainsi conduit à utiliser les crédits du programme d’urgence 358, destinés à soutenir les entreprises publiques fragilisées par la pandémie, pour financer des dépenses ne relevant qu’indirectement ou de façon insuffisamment explicite de l’urgence liée à la crise sanitaire.
 
@@ -1167,7 +1117,6 @@ Le volet de performance de ce programme s’articule autour de deux objectifs ay
 [^37]: 37 Correspondant à l’augmentation de la valeur nominale de chacune des 10 000 000 actions de 100 euros à 505 euros. 38 Le communiqué de presse d’EDF annonçant l’opération ne mentionne à aucun moment la crise, mais inscrit cette opération comme une étape clé dans la stratégie Cap 2030 d’EDF, dans la suite des émissions de Green bonds réalisées depuis 2013.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 55 -->
 
 - Indicateur 1.2 Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis.
 
@@ -1180,7 +1129,6 @@ Les deux indicateurs de cet objectif ont en commun de s’inscrire dans la duré
 Ce deuxième indicateur, renseigné dans les RAP 2021, compare le ratio de dette nette sur les capitaux propres avant et après l’intervention de l’État. En revanche, pour des questions de confidentialité, il est global entre toutes les entreprises soutenues et n’a donc pas, en lui-même, de valeur normative et ne reflète pas la diversité des situations ni la diversité des origines de l’aide d’urgence.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ### 2.4 Programme 360 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire
 
@@ -1205,7 +1153,6 @@ D’autre part, ces trois catégories d’entreprises bénéficient également d
 [^39]: 39 Instruction DSS/5B/SAFSL/2020/160 du 22 septembre 2020. 40 Il s’agit de la quasi-totalité des cotisations, à l’exception notable des cotisations de retraite complémentaire Agirc-Arrco, qui ne sont pas recouvrées par les Urssaf.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 57 -->
 
 Les travailleurs indépendants et les artistes-auteurs bénéficient d’une réduction forfaitaire de cotisations et contributions (2 400 € pour les secteurs 1 et 1bis et 1 800 € pour les secteurs 2). Sous réserve de leur imputation anticipée sur les montants provisionnels de prélèvements sociaux appelés courant 2020, a priori très limitée, ils doivent prendre effet lors de la régularisation des prélèvements exigibles au titre de leurs revenus professionnels de l’année 2020, déclarés en mai 2021.
 
@@ -1224,7 +1171,6 @@ Le dispositif de l’aide au paiement n’a pas de précédent. L’aide peut ê
 [^41]: 41 Communication de la Commission européenne du 20 mars 2020 Encadrement temporaire des mesures d’aide d’État visant à soutenir l’économie dans le contexte actuel de la flambée de COVID-19 (2020/C 91 I/01). Le plafond est fixé à 120 000 € pour les employeurs dont l’activité principale relève du secteur de la pêche et de l’aquaculture et à 100 000 € pour ceux dont l’activité principale relève du secteur de la production agricole primaire. Le plafond des aides d’État au titre de la crise du Covid a été relevé à 1,8 M€ par employeur par la communication de la Commission du 28 janvier 2021.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Ce dispositif a rencontré un certain succès, puisque, contrairement aux prévisions initiales, les employeurs ont déclaré des montants plus élevés d’aide au paiement que d’exonérations (2,15 Md€, contre 1,4 Md€ selon la situation provisoire pouvant être constatée au 8 mars 2021, voir infra).
 
@@ -1241,7 +1187,6 @@ Grâce aux crédits ouverts au budget de l’État qui leur sont versés, l’ag
 La compensation des exonérations de cotisations pouvait s’appuyer sur les attributions de l’Acoss et de la CCMSA déjà fixées par le code de la sécurité sociale et le code rural et de la pêche. En revanche, les textes ne prévoyaient pas les modalités de la compensation de l’aide au paiement. La mise en œuvre de ce dispositif a ainsi anticipé les dispositions de l’article 7 de la loi du 14 décembre 2020 de financement de la sécurité sociale pour 2021, qui ont prévu que les sommes versées par l’Acoss et par la CCMSA aux organismes sociaux pris individuellement comprennent les cotisations et contributions sociales acquittées grâce à l’aide au paiement.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 59 -->
 
 Si la crise sanitaire justifiait l’adoption de mesures diligentes, le dispositif de répartition entre organismes attributaires de l’aide au paiement et de facturation à l’État de sa compensation par les réseaux de recouvrement a ainsi été soumis à l’adoption du Parlement après le début de sa mise en œuvre. Il en serait allé différemment si un projet de loi de financement rectificative de la sécurité sociale avait été déposé afin de prévoir les mesures d’aide et leurs modalités de mise en œuvre.
 
@@ -1256,7 +1201,6 @@ Les crédits ouverts en LFR 3 (3,9 Md€) ont été évalués à partir de donn�
 La LFR 4 a réévalué les crédits ouverts en LFR 3 au titre du premier confinement (de 1,3 Md€) et ouvert des crédits supplémentaires au titre des nouvelles mesures sanitaires de septembre-décembre 2020 (pour 3 Md€).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t192 pages=60 -->
 - **Titre** : Tableau n° 4 : Évolution des crédits ouverts sur le programme 360
@@ -1279,7 +1223,6 @@ Les crédits ouverts en LFR 3 ont été majorés à hauteur de 0,4 Md€ pour le
 La LFR 4 a pris en compte les prévisions relatives aux dispositifs inscrits en LFSS 2021 pour les employeurs, les travailleurs indépendants et les artistes-auteurs pour un montant total de 3 Md€. Ces prévisions reposent à nouveau sur les données de cotisations et de masse salariale de l’année 2019, sur la période septembre-décembre, avec toutefois une hypothèse conventionnelle de baisse de la masse salariale liée à l’activité partielle de 30 %. Compte tenu des critères d’interdiction d’accueil du public ou de baisse de chiffre d’affaires, des hypothèses de 50 % d’employeurs éligibles en S1 et de 30 % en S1 bis ont été retenues, ce qui a conduit à un montant estimé de 2,1 Md€ au titre de l’ensemble des employeurs relevant des secteurs S1 et S1 bis. Pour les employeurs des secteurs S2, les prévisions tenaient compte de moindres interdictions d’accueil du public, de l’extension des secteurs S1 bis et, en sens inverse, du relèvement du seuil de 10 à 50 salariés, soit 0,4 Md€ pour deux mois. En l’absence de données fiabilisées, ces prévisions ne prenaient pas en compte la part des employeurs affiliés à la MSA, les effets de cette exclusion restant limités.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 61 -->
 
 Compte tenu de l’ensemble des délais de mise en œuvre des mesures votées, et des consommations constatées en octobre, la budgétisation au mois de novembre en LFR 4 de 4,3 Md€ supplémentaires, en AE et en CP, au titre de l’année 2020, soit une augmentation de 110 % du programme 360 un mois avant la clôture budgétaire, apparaît très volontariste.
 
@@ -1302,7 +1245,6 @@ La totalité des 3,9 Md€ de crédits ouverts par la LFR 3 a été versée à l
 Pour les exonérations, 2,3 Md€ ont été versés à l’Acoss et à la CCMSA (dont respectivement 2,185 Md€ et 115 M€) en trois fois : 1 Md€ le 30 octobre, 1 Md€ le 13 novembre et 300 M€ le 15 décembre.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Une convention du 23 octobre 2020 entre la DSS, la direction du budget (DB), l’Acoss, la CCMSA et d’autres organismes sociaux42 a chargé l’Acoss et la CCMSA de centraliser les versements des avances de l’État et de les répartir entre les différents attributaires sur la base d’une clé prévisionnelle de répartition fournie par la DSS. Chaque organisme attributaire établit a posteriori la facturation à l’État sur la base des montants constatés.
 
@@ -1334,7 +1276,6 @@ Le graphique ci-après a pour objet de représenter la situation en trésorerie 
 [^42]: 42 L’établissement national des invalides de la marine (ENIM), la caisse d’amortissement de la dette sociale (CADES), le fonds national d’aide au logement (FNAL), la caisse nationale de solidarité pour l’autonomie (CNSA) et l’Unédic.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 63 -->
 
 De ce fait, au 31 décembre 2020, le dispositif était sur-financé, en trésorerie, de 1,6 Md€ par rapport aux crédits versés et de 5,9 Md€ par rapport aux crédits ouverts.
 
@@ -1349,7 +1290,6 @@ Source : Cour des comptes
 *** Données Acoss. Montants d’exonérations déclarées par les cotisants, dont 9 M€ au titre de la CCMSA imputé au 31 décembre 2020.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Le manque à gagner en trésorerie de 2,3 Md€ de prélèvements sociaux pour les organismes sociaux, avant compensation par l’État, ne représente cependant qu’une partie du coût des dispositifs d’exonération et d’aide au paiement au titre de l’année 2020.
 
@@ -1362,7 +1302,6 @@ Les éléments d’analyse qui suivent, transmis par la direction de la sécurit
 [^43]: 43 Les déclarations de janvier et février intègrent la période d’activité de décembre 2020. Les cotisants étaient invités à déclarer l’exonération et l’aide au paiement au titre du deuxième confinement à partir de la déclaration de mars 2021.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 65 -->
 
 <!-- tableau id=p065-t216 pages=65 -->
 - **Titre** : Tableau n° 6 : montants déclarés par les employeurs de salariés au titre du premier confinement – par secteur d’activité défini pour l’application des mesures d’exonération et d’aide au paiement44 :
@@ -1397,7 +1336,6 @@ Les éléments d’analyse qui suivent, transmis par la direction de la sécurit
 [^44]: 44 La répartition entre catégories « S1 », « S1 bis » et « S2 » est faite sur la base de listes de codes NAF qui ne peuvent être exhaustives étant donné l’absence de correspondance complète entre les activités éligibles et le nomenclature Insee et l’absence de liste limitative d’activités pour les secteurs « S2 ». Les activités catégorisées comme « autres » se répartissent pour l’essentiel entre les secteurs S1 bis et S2. 45 Certaines déclarations faites par des entreprises de plus de 250 salariés sont en cours d’analyse par l’Acoss et donneront lieu, le cas échéant, à des actions visant à s’assurer de l’éligibilité des établissements.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : montants déclarés par les employeurs de salariés au titre du premier confinement – par secteur d’activité professionnelle
 
@@ -1448,7 +1386,6 @@ Source : Acoss – données provisoires issues des DSN effectuées en 2020 et en
 [^10]: [10 - 20[
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 67 -->
 
 Une représentation plus complète de la consommation des exonérations et de l’aide au paiement par les bénéficiaires de ces mesures au titre des périodes d’activité de l’année 2020 ne sera disponible que courant 2021, après qu’aient été exploitées les DSN effectuées en février 2021 (intégrées aux comptes des organismes sociaux de l’exercice 2020) et mars 2021 et déterminées les réductions de prélèvements sociaux applicables aux travailleurs indépendants et aux artistes-auteurs, à la suite de la déclaration de leurs revenus professionnels en mai 2021.
 
@@ -1465,12 +1402,10 @@ En outre, les Urssaf commettent parfois des erreurs quand elles ventilent les so
 Par ailleurs, la première campagne de fiabilisation par les Urssaf des données déclarées par les cotisants, lancée fin novembre 2020, porte uniquement sur trois critères (entreprises de plus de 249 salariés, forme juridique incompatible avec le dispositif, somme des exonérations et de l’aide au paiement dépassant 800 k€ par entreprise), ce qui ne permet pas de circonscrire les risques de déclaration d’exonérations ou d’aide au paiement par des cotisants inéligibles.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Au moment des constats de la Cour, la prise en compte par le réseau des Urssaf des critères d’éligibilité aux exonérations et à l’aide au paiement parmi les critères de sélection des cotisants soumis à des contrôles de l’assiette des prélèvements sociaux qu’ils ont déclarée n’était pas arrêtée.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 69 -->
 
 # 3 PERSPECTIVES BUDGETAIRES DE LA MISSION
 
@@ -1487,7 +1422,6 @@ Les dispositifs d’activité partielle, de fonds de solidarité, d’exonérati
 Cette mission avait été créée en 2020 pour centraliser les dépenses de soutien aux entreprises dans le cadre de la crise, entraînant pour certains dispositifs des versements intermédiaires aux acteurs directement chargés de soutenir les entreprises. En revanche, en 2021, les dépenses de soutien aux entreprises touchées par la crise seront portées par plusieurs missions. La LFI pour 2021 crée une nouvelle mission Plan de relance, dotée de 36,2 Md€ en AE et 21,8 Md€ en CP, qui comporte notamment un programme Compétitivité destiné aux entreprises. De plus, d’autres mesures du plan de relance (28 Md€), reposant sur des vecteurs ad hoc comme les garanties ou les investissements d’avenir, sont portées par d’autres missions, notamment dans le domaine du développement des entreprises ou du soutien à l’emploi.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Si la prolongation de la mission Plan d’urgence pour payer les reliquats de dépenses 2020 n’apparaît pas discutable, la coexistence de supports budgétaires multiples ayant pour objectif de soutenir les entreprises dans un contexte de crise sanitaire fait peser un risque sur la lisibilité des dépenses correspondantes. Une prolongation de cette mission dans la durée devrait également entraîner une réflexion sur la pertinence de son exclusion de la norme de dépenses pilotables de l’État.
 
@@ -1500,7 +1434,6 @@ Le contexte de forte incertitude sur l’évolution de la situation sanitaire et
 À compter d’avril, comme indiqué supra dans le graphique n°7, les ressources disponibles sur la mission, ont été, de manière continue, très supérieures aux dépenses (disponible budgétaire compris entre 25 et 37 Md€ selon les mois). À fin novembre 2020, les ressources de la mission s’élevaient à 53,4 Md€ avant abondement de la LFR 4, pour des dépenses de 34,8 Md€. Hors programme 358 Participations financières exceptionnelles, les ressources de la mission atteignaient 33,5 Md€, pour des dépenses de 27,3 Md€ en AE et 26,5 Md€ en CP, soit un disponible de plus de 6 Md€.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 71 -->
 
 La LFR 4 a ouvert au 30 novembre 2020, soit un mois avant la fin de la gestion 2020, 17,2 Md€ sur les trois programmes 356 Activité partielle (+2,1 Md€), 357 Fonds de solidarité (+10,8 Md€) et 360 Compensation des exonérations (+4,3 Md€). Cette budgétisation apparaît particulièrement élevée pour les trois programmes concernés.
 
@@ -1511,7 +1444,6 @@ Pour le programme 357 Fonds de solidarité, un abondement était nécessaire pou
 Pour le programme 360 Compensation des exonérations, les ouvertures de crédits réalisées en LFR 4 (4,3 Md€) correspondent à la réévaluation des crédits ouverts au titre du premier confinement (1,3 Md€) et au financement des mesures nouvelles de septembre-décembre 2020 (3 Md€). Compte tenu des délais de mise en œuvre des mesures votées, et des consommations constatées en octobre, l’ouverture de ces crédits un mois avant la clôture budgétaire apparaît particulièrement élevée. De fait, ces 4,3 Md€ de crédits supplémentaires n’ont pas été versés en 2020.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Sur ces trois programmes, le montant des crédits non consommés au 31 décembre 2020 atteint 17,1 Md€, soit le montant des crédits ouverts en LFR 4 (17,2 Md€). Cette sous-consommation des crédits en fin d’année reflète, au-delà des incertitudes liées à la crise sanitaire, un manque de réalisme des prévisions budgétaires.
 
@@ -1530,7 +1462,6 @@ La direction du budget, tout en rappelant que le déplafonnement de ces reports 
 [^46]: 46 Reports de crédits de paiement limités au total des crédits ouverts par les lois de finances 2020.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 73 -->
 
 De plus, sur les crédits reportés, 6,6 Md€ correspondent à des reports « croisés » : il s’agit de crédits non consommés en 2020 sur les programmes 356 Activité partielle (2,3 Md€) et 360 Compensation des exonérations (4,3 Md€), reportés en 2021 non pas sur ces mêmes programmes mais vers le programme 357 Fonds de solidarité.
 
@@ -1549,7 +1480,6 @@ Les demandes d’indemnisation de l’activité partielle au titre de 2020 pouva
 [^47]: 47 LOLF, article 15-II.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Un amendement du Gouvernement adopté lors de la discussion du projet de loi de finances 2021 le 16 décembre 2020 a cependant étendu les dispositifs financés par le programme 356 afin de financer deux nouvelles mesures instituées à la fin de l’année 2020 :
 
@@ -1568,7 +1498,6 @@ Cette extension du périmètre du programme est proposée par un simple changeme
 [^48]: 48 Salariés en activité réduite, alternant les contrats courts tout en restant inscrits sur les registres de Pôle Emploi (« extras » dans les restaurants, hôtes d’accueil dans les salons professionnels, etc.). 49 Nouveau nom : Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 75 -->
 
 Ces dispositifs feront l’objet d’actions dédiées au sein du programme 356, dont l’intitulé évolue en conséquence. Au vu des prévisions de décaissement au titre de l’activité partielle et des reports prévisionnels de crédits de 2020 vers 2021, le financement de ces dispositifs est prévu sans modification de l’enveloppe initialement inscrite sur le programme ».
 
@@ -1589,7 +1518,6 @@ Le 15 février 2021, la ministre du travail, de l’emploi et de l’insertion a
 Dans les hypothèses retenues dans le projet de loi de finances pour l’année 2021, le dispositif exceptionnel d’activité partielle, avec les taux d’indemnisation majorés, ne devait plus être actif en 2021. Ainsi, la mission Plan d’urgence devait financer uniquement les restes à payer du dispositif exceptionnel d’activité partielle au titre de l’année 2020 par les reports, tandis que le programme 364 de la mission Plan de relance devait financer l’activité partielle avec les taux minorés (prévue initialement à partir du 1er novembre 2020 et désormais à partir du 1er mai 2021) et l’activité partielle de longue durée.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 La DGEFP avait indiqué qu’elle souhaitait demander le report de l’intégralité du reste des crédits non consommés, soit 21 % de l’enveloppe des crédits ouverts, comme le permet exceptionnellement l’article 102 de la LFI 2021 qui supprime le plafond de 3 % des crédits reportables pour le programme 356. Finalement, sur les 4,8 Md€ de crédits non utilisés sur le programme 356 au 31 décembre 2020, 2,5 Md€ ont été reportés sur ce même programme en 2021, et 2,3 Md€ sur le programme 357 Fonds de solidarité.
 
@@ -1608,7 +1536,6 @@ Ainsi, la gestion du programme 356 correspond à la volonté de constituer, grâ
 Cette situation affecte le principe d’annualité budgétaire, d’autant que près de la moitié des crédits non consommés en 2020 (2,3 Md€) sont reportés sur 2021 pour financer un dispositif autre que celui de l’activité partielle.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 77 -->
 
 Enfin, puisqu’il n’était pas précisé dans le projet de loi de finances 2021 que le programme 356 allait continuer à financer l’activité partielle en 2021, il aurait pu être précisé dans le rapport annuel de performances du programme 356 les principes d’utilisation des crédits du programme 356 en 2021 ainsi que les masses financières en jeu, ce qui n’est pas le cas.
 
@@ -1623,7 +1550,6 @@ Sur les 14,5 Md€ de crédits reportés de 2020 sur 2021, près des trois quart
 [^50]: 50 Décret 2021-129 du 8 février 2021.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 #### 3.3.3 Programme 358 : des reports pour financer d’autres possibles opérations de renforcement des fonds propres
 
@@ -1640,7 +1566,6 @@ Toutefois, l’analyse de cette sous-exécution sous l’angle des participation
 [^51]: 51 Soit par les instruments proposés par l’Etat type PGE soit sur les marchés, grâce notamment à l’abondance de liquidités liée aux programmes d’achats de l’Eurosystème.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 79 -->
 
 Si le montant du report sur 2021 est élevé, l’incertitude sur le montant d’éventuelles recapitalisations à venir l’est également. Aucun nouveau crédit n’a par ailleurs été ouvert sur ce programme en LFI 2021. Dans la perspective de ces opérations, le programme 358 continuera de permettre une traçabilité de l’aide d’urgence, en parallèle du solde du CAS PFE, qui s’élève à 2,5 Md€ à fin 2020.
 
@@ -1657,12 +1582,10 @@ Selon la DSS, les crédits ouverts en LFR 4 avaient pour objet de d’assurer un
 Un arrêté du 18 mars 2021 a reporté sur 2021 l’intégralité des crédits non consommés sur ce programme (4,3 Md€) vers le programme 357 Fonds de solidarité. Alors que la LFI 2021 n’a pas ouvert de crédits au titre du programme 360, les crédits ouverts en LFR 4 (4,3 Md€) seront donc consacrés à la couverture de besoins de financement d’un autre dispositif de soutien aux entreprises, au titre de dépenses rattachées à l’année 2021.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Or, d’importants restes à financer au titre de l’année 2020 peuvent être constatés dès à présent ou le seront prochainement. Ainsi, au 15 mars 2021, 4,8 Md€ d’exonérations et d’aides au paiement ont été déclarées par les employeurs de salariés au titre de périodes 2020, soit 0,9 Md€ de plus que les crédits consommés en 2020. Le besoin de financement correspondant n’est donc pas couvert. A fortiori, ne sont pas non plus couverts les besoins qui résulteront en 2021 de déclarations tardives des employeurs au titre de mois de l’année 2020 et des réductions forfaitaires de prélèvements sociaux dont bénéficieront les travailleurs indépendants et les artistes auteurs, toujours au titre de 2020, à la suite de la déclaration de leurs revenus professionnels en mai 2021 (réductions budgétisées à 1,4 Md€ au total en LFR 3 et LFR 4).
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 81 -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

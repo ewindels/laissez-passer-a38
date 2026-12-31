@@ -87,7 +87,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS Mission Engagements financiers de l’État 7 -->
 
 ### RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
@@ -125,7 +124,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -152,7 +150,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS Mission Engagements financiers de l’État 9 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -180,7 +177,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 11 -->
 
 ### PROGRAMME 117
 
@@ -198,7 +194,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -213,7 +208,6 @@ La stratégie du programme est de gérer la dette négociable de l’Etat et sa 
 -une réduction des aléas de trésorerie par un enrichissement des informations communiquées à l’AFT, poursuivie notamment sur le fondement d’une circulaire du Ministre du 7 avril 2006. En 2006, en interne à l’Etat, des annonces systématiques des mouvements de trésorerie relatifs aux contributions internationales, aux participations de l’Etat, aux relations avec le secteur bancaire, aux virements internationaux, aux versements communautaires de l’Etat ont été instaurées. Dans le même temps, un régime d’annonce des mouvements financiers initiés par la Banque centrale des Etats d’Afrique centrale a été prévu en annexe de la nouvelle convention de compte d’opérations. Enfin, sont, en cours, l’amélioration de la prévision en trésorerie du recouvrement des recettes fiscales, ainsi que l’instauration pour les établissements publics nationaux d’une obligation d’annonce des dépenses supérieures à 1 M€, similaire à celle établie pour les collectivités locales, en 2004. Ce dernier dispositif généralisera les annonces convenues bilatéralement avec un certain nombre d’établissement (CDF, FFIPSA, FSV…). - une coordination accrue des gestions de trésorerie des administrations publiques, afin d’optimiser la couverture de leurs besoins de financement et de réduire autant que possible le recours à l’emprunt du secteur public. Cette coordination s’appuie notamment sur un comité interministériel qui s’est réuni pour la première fois le 12 juillet 2006. Les missions qui ont été données à ce comité interministériel sont notamment d’améliorer la prévision des flux de trésorerie des administrations publiques et d’accroître la cohérence de leur gestion. La mutualisation des ressources financières des administrations publiques a connu une première concrétisation avec le régime général de la sécurité sociale. La Caisse de la dette publique (CDP), qui disposait fin 2006 d’un excédent de trésorerie de 4,96 Mds€, issu des recettes de privatisation, a souscrit la première émission de billets de trésorerie de l’ACOSS. Cette opération mutuellement bénéfique en ce qu’elle facilite l’entrée sur le marché de l’émetteur ACOSS tout en garantissant un retour financier à la CDP supérieur à celui de ses placements traditionnels. En outre, le régime des dotations de l’Etat aux collectivités territoriales a été revu pour verser dorénavant celles-ci à dates fixes ou à dates pré-déterminées. Cette réforme importante devrait fortement améliorer la visibilité dont dispose les collectivités territoriales pour la gestion de leur trésorerie et standardise et homogénéise les pratiques des services de l’Etat. - un renforcement des moyens à la disposition de l’AFT pour répondre à des besoins ponctuels de trésorerie. L’AFT a ainsi renforcé ses lignes de trésorerie  et introduit un nouveau bon du Trésor à court terme, sur le modèle des cash management bills du Trésor américain, dont la première émission a eu lieu le 4 septembre 2006, pour 2,5 Mds€, sans surcoût par rapport aux BTF de maturités standards.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) RAPPORT ANNUEL DE PERFORMANCES Programme n° 117 13 -->
 
 L’optimisation de la gestion de la trésorerie a également contribué à la réduction de la dette publique au 31 décembre 2006. Les ressources de financement ont ainsi été réduites et réorientées de manière à limiter la progression de la dette, au travers notamment d’une baisse du solde du compte unique de l’Etat de 25,9 Mds€ à 13,8 Mds€ au 31 décembre 2006.
 
@@ -236,7 +230,6 @@ Au cours de l’année 2006 le contrôle des risques s’est adapté pour conser
 L'année 2006 constitue un tournant majeur puisque les modules post-marché et comptabilité de gestion du nouveau système SIFT (Système d'Information France Trésor) ont été mis en production et sont désormais opérationnels. De même l'interface automatisée entre SIFT et l'application de comptabilité de l'Etat (CGL) a été activée dans l'année conformément aux engagements pris par l'AFT dans le cadre de Palier 2006. Le système SIFT, qui s'appuie sur le progiciel financier Tradix couvre désormais techniquement le cycle des opérations de marché de l'AFT depuis la négociation initiale jusqu'à la comptabilité Etat.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -285,7 +278,6 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 - INDICATEUR 8.2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 117 15 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -330,7 +322,6 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -357,7 +348,6 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 117 17 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -375,7 +365,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -393,7 +382,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 117 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -423,7 +411,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -447,7 +434,6 @@ Action n°02 (0,02%)
 Action n°03 (0,00%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -460,7 +446,6 @@ ACTION n° 02 : Dette non négociable
 ACTION n° 03 : Trésorerie de l’Etat
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -488,7 +473,6 @@ ACTION n° 03 : Trésorerie de l’Etat
 L’année 2006 n’a vu aucune adjudication non couverte. Sur les titres à moyen et long terme (OAT et BTAN), le taux moyen est stable par rapport aux années précédentes, légèrement en dessous de 250% ; par ailleurs, le taux de couverture le plus bas obtenu a été de 167%, observé lors de l’émission inaugurale (3,3 Md€) du premier BTAN indexé sur l’inflation le 20 avril 2006. Pour les BTF, le taux de couverture moyen est en baisse significative à 270%, contre plus de 350% les années précédentes. Ceci pourrait être dû à la plus grande volatilité en 2006 des conditions d'émission des BTF, que ce soit du point de vue des volumes adjugés ( pour accommoder une gestion plus fine de la trésorerie) ou de celui des taux (après une période de grande stabilité autour de 2% en 2005). En revanche, le taux de couverture le plus bas observé pour une adjudication de BTF en 2006 a été de 177%, contre 170% en 2005 et à peine 105% en 2004. Ainsi la sécurité de chaque adjudication est restée très bonne tout au long de l’année.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 23 -->
 
 ### OBJECTIF n° 2 : Améliorer la pertinence des choix de mise en oeuvre de la gestion de la dette obligataire (du point de vue du citoyen)
 
@@ -521,7 +505,6 @@ En ce qui concerne l’indicateur 2.1, un écart de – 7,8 signifie que le prog
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -550,7 +533,6 @@ Commentaires techniques : Sur un nombre restreint d’opérations exécutées, a
 Pour la première fois, le solde de fin de journée du compte de l’Etat à la Banque de France s’est établi en moyenne en-deçà de la cible. Ce résultat témoigne des progrès réalisés en 2006, dans le cadre de l’optimisation de la gestion de la trésorerie, en matière de réduction des aléas de trésorerie.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 25 -->
 
 ### OBJECTIF n° 6 : Placer les excédents ponctuels de trésorerie de l’Etat au meilleur prix (du point de vue du contribuable)
 
@@ -589,7 +571,6 @@ Le très léger écart -de 0,7 points de base- entre la cible et la rémunérati
 Le taux d’annonce des collectivités territoriales est en légère hausse, mais reste en-deçà de la cible, en dépit d’une forte mobilisation des comptables par la DGCP. Il est à noter que deux incidents ont, à eux seuls, contribué à une dégradation de cet indicateur de 2 %. Pour 2007, l’adoption par voie de circulaire interministérielle d’un dispositif de versement à dates fixes ou pré-annoncées des dotations de l’Etat aux collectivités territoriales devrait réduire les infractions à la règle d’annonce obligatoire. OBJECTIF n° 8 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents (du point de vue du citoyen)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p026-t245 pages=26 -->
 - **Titre** : INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
@@ -620,7 +601,6 @@ Commentaires techniques : La hausse des incidents qui dégradent le niveau du co
 En ce qui concerne l’indicateur 8.1, les auditeurs externes ont confirmé les conclusions déjà formulées en 2006 à propos du caractère satisfaisant des procédures de contrôle malgré une augmentation de la complexité des opérations traitées. Compte tenu des développements d'activités de l'AFT, ils ont attiré l'attention sur la nécessité qu'elle dispose d'outils et de ressources adéquates pour assurer un traitement sécurisé des opérations qui lui sont confiées. En ce qui concerne l’indicateur 8.2, les faits les plus marquants concernant l’année 2006 ont été les suivants : -une forte baisse des défauts de livraison de titres dans le cadre des opérations de pensions livrées. La mise à disposition de l’AFT des statistiques de défaut par les centrales de règlement livraison qui seront utilisées dans l’évaluation des SVT ainsi que le projet de création d’opérations de « pension vrac » devraient permettre de maintenir un taux de défaut bas. -une augmentation ponctuelle des incidents informatiques internes, dont la grande majorité n’a eu aucune conséquence financière pour l’Etat. Ceci résulte de la bascule sur le nouvel outil TRADIX. L’AFT a en parallèle renforcé ses procédures de secours et de sécurisation du site local. -une légère régression des incidents de nos partenaires, malgré 3 sérieux incidents de la Banque de France qui ont fait l’objet d’une demande d’explication et d’indemnisation.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -664,7 +644,6 @@ En ce qui concerne l’indicateur 8.1, les auditeurs externes ont confirmé les 
 Les conditions de mise en œuvre du programme « Charge de la dette et trésorerie de l’État » sont étroitement liées d’une part à l’évolution des taux d’intérêt, d’autre part à l’exécution budgétaire.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 29 -->
 
 ### 1. INDICATEURS DE CONTEXTE ÉCONOMIQUE ET FINANCIER
 
@@ -715,7 +694,6 @@ L’indicateur d’écarts de taux1, qui apprécie le coût de financement de la
 [^1]: 1 Le marché de la dette souveraine en euro est à présent tellement unifié qu’il n’est plus possible de considérer que les conditions de la dette d’un État en particulier peuvent servir de référence pour l’ensemble de la zone. L’AFT a donc défini un indicateur comparant finement le différentiel de coût de la dette de chaque État avec la moyenne de la zone euro, dont le contenu est expliqué dans le programme dette et trésorerie 2004.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les variations de taux du marché influencent le taux moyen de la dette négociable. Le tableau ci-dessous précise à titre indicatif, le coût de la dette à moyen et long terme émise année après année. Ce taux est calculé en établissant la moyenne, pondérée par les encours, des taux actuariels de tous les titres de dette émis une année donnée2.
 
@@ -749,7 +727,6 @@ Les variations de taux du marché influencent le taux moyen de la dette négocia
 [^2]: 2 Hors titres indexés et titres à court terme (BTF). 3 Après annonce du programme d’emprunt en décembre 2005. 4 Ce chiffre agrège des émissions nettes de dette à moyen et long terme nette des rachats effectués par l’État et par la CDP de 106,5 Mds € et l’annulation de titres de l’État par la CDP de 8,1 Mds €. 5 Ce solde reflète notamment des prévisions conservatrices de retraits de 3 Mds€ de l’ERAP, de 1,36 Md€ de l’établissement public gestionnaire de la contribution exceptionnelle France Télécom, de 0,9 Md€ de l’AFITF, de 0,5 Md€ de l’ANR, de 0,3 Md€ de l’AII, ainsi que des prévisions de dépôts de 2,4 Mds€ des banques centrales africaines de la zone franc. 6 Ce solde reflète un comportement de dépôts des correspondants nettement plus dynamique que prévu : les dépôts de l’AFITF, de l’AII et de l’ANR restant quasiment stables, alors que l’établissement public de financement des retraites de La Poste déposait 2 Mds€, Autoroutes de France 1,7 Md€ et les collectivités territoriales 2,7 Mds€. 7 Ce solde reflète notamment des prévisions de retraits de 1,6 Md€ de l’AFITF, de 0,4 Md€ de l’AII et de 1,9 Md€ de la BEAC consécutif à la réforme de la convention de compte d’opérations prévue pour 2007.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 31 -->
 
 ### 2.2 Évolution de l’encours de la dette et structure de la dette de l’État
 
@@ -786,7 +763,6 @@ Ces chiffres représentent la charge budgétaire en 2006 liée à la dette de l�
 [^8]: 8 Les composantes de la charge de la dette brute ont été retraitées en application de la nouvelle nomenclature adoptée pour le PLF 2006 : en particulier, les rémunérations des dépôts qui étaient inscrites à la ligne « charge de la dette non négociable » sont dorénavant retracées à la ligne « charge résultant de la gestion de la trésorerie ». 9 Résultat net des opérations de swap. Inclut la charge payée en rémunération des appels de marge (39,7M€), mais pas les recettes liées aux placements des appels de marge, qui sont intégrées dans le solde du budget général.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - Les recettes de coupons courus proviennent du fait que l’État émet plusieurs fois, à des fins de liquidité, des titres qui présentent des caractéristiques semblables (de durée, de taux d’intérêt et de date de paiement du coupon, etc.). La technique d’assimilation a pour conséquence que, l’année de leur émission, ces titres sont détenus par les investisseurs moins de 12 mois avant le paiement du premier coupon plein. Le porteur restitue à l’État, dès l’achat, la fraction des intérêts qui correspond à la période de non-détention des titres. Payer un coupon « couru » revient pour le porteur à acheter le droit de recevoir un coupon « plein » à la date anniversaire du titre et à restituer par avance un trop-perçu d’intérêts. Le budget général retrace en dépenses la charge brute de la dette avant prise en compte de ce fait, en application du principe d’universalité et de non-contraction des flux. Cependant, afin de retracer le coût économique réel de la dette, les recettes de coupons courus du budget général doivent être défalquées du montant brut des dépenses de l’État (raisonnement en charge nette). Leur montant est mécaniquement lié aux opérations d’émission.
 
@@ -824,7 +800,6 @@ Ces chiffres représentent la charge budgétaire en 2006 liée à la dette de l�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 33 -->
 
 <!-- tableau id=p033-t174 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -850,7 +825,6 @@ Ces chiffres représentent la charge budgétaire en 2006 liée à la dette de l�
 L’écart de -4,48 M€, constaté entre les montants de la consommation réelle et ceux figurant dans les systèmes d’information, correspond à des écritures saisies à tort par un comptable du réseau sur le programme 117.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -896,7 +870,6 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 35 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -936,7 +909,6 @@ L’analyse effective de la répartition en gestion 2006 des coûts salariaux de
 -850.000 € sur l’action « Dette négociable» ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 ANALYSE DES COÛTS PLR 2006 -->
 
 -850.000 € sur l’action « Trésorerie de l’Etat ». Présentation des fonctions de soutien  du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
@@ -949,7 +921,6 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 L’analyse des écarts et des résultats des opérations de déversement correspondant au programme « Conduite et pilotage des politiques économiques, financières et industrielles » est détaillée dans le fascicule de la mission « Gestion et contrôle des finances publiques ». Il peut par ailleurs être observé que la ventilation des dépenses soutien en provenance de ces deux programmes au prorata des ressources affectées à la réalisation de chaque action parait pertinente eu égard à la modicité de cet apport extérieur qui ne représente en gestion 2006 que 0,015% des dépenses du programme. Cette ventilation a posteriori est équivalente à celle prévue en LFI.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 Charge de la dette et trésorerie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 37 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -977,7 +948,6 @@ Les charges comptabilisées en coûts complets englobent :
 -en coûts directement rattachés : le compte 660 « versement par le budget général au profit du compte de commerce de la dette et de la trésorerie de l’Etat » ; - en coûts complets, des fonctions soutien déversées sur le programme l’ensemble des charges identifiées et présentées dans l’analyse des coûts du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 39 -->
 
 ### PROGRAMME 114
 
@@ -995,7 +965,6 @@ Les charges comptabilisées en coûts complets englobent :
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1018,7 +987,6 @@ Le programme 114 « Appels en garantie de l’Etat » regroupe l’ensemble des 
 L’assurance-crédit est un outil puissant d’accompagnement des entreprises à l’export, permettant à l’Etat d’apporter sa garantie dans des opérations que le marché privé de l’assurance ne peut couvrir. La Coface et l’Etat doivent donc s’adapter pour améliorer la compétitivité des financements exports, non seulement en restant au niveau de leurs homologues, mais aussi en proposant des schémas de financement innovants. L’année 2006 a été marquée par la poursuite de l’amélioration globale des risques. Ainsi, le comité de notation de l’OCDE a procédé à 14 reclassements en 2006, alors qu’un seul pays, l’Iran, a été déclassé au regard du seul risque politique. En parallèle, la déréglementation des économies a produit une augmentation importante de la place des grands groupes privés dans les économies des pays émergents. Cette évolution induit des changements importants pour l’assurance crédit. En premier lieu, elle se traduit par un changement de nature du risque : alors que l’assurance-crédit concernait très majoritairement des acheteurs souverains il y a quelques années, les acheteurs privés occupent de plus en plus de place. La nature du risque public est par ailleurs en évolution : elle peut concerner aujourd’hui des entités sub-souveraines (communes, régions). Ce nouvel environnement amène à suivre plus attentivement de nouveaux risques systémiques, l’essor de ces groupes privés se traduisant par ailleurs par une hausse de l’endettement privé. C’est dans ce contexte que plusieurs réformes ont été menées en 2006 : modernisation de la garantie des investissements, mise en place d’une garantie des préfinancements, amélioration du crédit fournisseur ou encore création d’une nouvelle garantie de change. A ce titre, le comité Clients de la Coface, groupe de réflexion où prennent part des exportateurs et représentants de banques, est un espace privilégié de dialogue pour mener à bien ces modernisations. Cette amélioration se doit d’être constante, et sera poursuivie en 2007. Assurance-crédit : en 2006, l’activité a été stable par rapport aux 5 dernières années (7,4 Mds€ de contrats conclus garantis, avec 204,9 M€ de primes perçues), mais a surtout vu un niveau exceptionnel de récupérations (5,137 Mds€) et des indemnités versées pour sinistre très faibles (87 M€). De plus, 2006 a vu la montée en puissance des produits nouveaux, à savoir les garanties des cautions et garanties des préfinancements. A fin 2006, l’encours des promesses de garantie à ce titre atteint 240 M€, dont 60 M€ de prises en garantie effectivement réalisées. Il n’y a pas à ce jour de sinistre. Ces garanties, dont le risque sous-jacent est le risque de défaut de l’exportateur français, permettent aux entreprises d’honorer les contrats qu’elles ont signés. Cette activité est jugée peu rentable par les banques, ce qui crée un manque sur le marché, notamment pour les PME. Assurance prospection : l’année 2006 a vu une augmentation de 3,52% des demandes de garantie déposées par les entreprises, essentiellement concentrée sur les pays bénéficiant d’une quotité bonifiée (dans le cadre du plan Cap Export, la quotité garantie pour les pays pilotes (Etats-Unis, Japon, Russie, Chine, Inde) a été portée de 65% à 80%). Garantie de change : l’encours global garanti à fin 2006 se maintient à 1,9 Md€. Grâce à la mise en place de couverture, cette garantie est gérée à l’équilibre avec un risque budgétaire maîtrisé, actuellement nul (Position Nette Réévaluée positive). Les améliorations mises en place en 2006 (création de la garantie Contrat) ont pour objet de mettre à la disposition des PME un produit adapté à leurs besoins. Stabilisation de taux Natixis : cette procédure, qui permet aux banques d’offrir un financement à taux fixe aux acheteurs étrangers, est couverte en partie par des produits de marché. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 41 -->
 
 ### OBJECTIF 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis
 
@@ -1035,7 +1003,6 @@ L’assurance-crédit est un outil puissant d’accompagnement des entreprises �
 - INDICATEUR 3.2 : Taux de retour en fin de période de garantie
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1068,7 +1035,6 @@ L’assurance-crédit est un outil puissant d’accompagnement des entreprises �
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 Appels en garantie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 114 43 -->
 
 <!-- tableau id=p043-t254 pages=43 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -1097,7 +1063,6 @@ L’assurance-crédit est un outil puissant d’accompagnement des entreprises �
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1138,7 +1103,6 @@ L’assurance-crédit est un outil puissant d’accompagnement des entreprises �
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 Appels en garantie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 114 45 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1158,7 +1122,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1178,7 +1141,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 Appels en garantie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 114 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1206,7 +1168,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1236,7 +1197,6 @@ Action n°04 (0,09%)
 Action n°05 (79,16%)
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 49 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1265,7 +1225,6 @@ Le programme s’inscrit dans un environnement essentiellement technique. Les é
 Le programme est piloté par le directeur général du Trésor et de la politique économique. Les budgets opérationnels de programme (BOP) sont au nombre de deux : l’un confié au service des relations bilatérales et du développement international des entreprises (crédits relatifs aux procédures gérées par Coface pour le compte de l’Etat et la stabilisation de taux Natixis), l’autre au secrétariat général de la DGTPE (pour l’ensemble des autres procédures). RÉCAPITULATION DES ACTIONS
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ACTION n° 01 : Agriculture et environnement
 
@@ -1278,7 +1237,6 @@ ACTION n° 04 : Développement international de l’économie française
 ACTION n° 05 : Autres garanties
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 51 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1298,7 +1256,6 @@ Commentaires techniques : Pour les stocks, on somme pour i égal 1 à 7 les quan
 Pour concourir à une gestion équilibrée à moyen terme du risque pris par l’Etat au travers de ses garanties et ses promesses de garanties, tout en servant au mieux les besoins et la demande des entreprises, il convient ne pas concentrer les prises en garantie sur les plus mauvaises catégories de risques. Les niveaux de primes facturées aux entreprises traduisent déjà les différentes qualités de risques garantis par l’Etat et concourent ainsi à l’équilibre des procédures. Toutefois, il paraît utile d’observer le maintien d’un indice moyen pondéré de risque pays du portefeuille garanti, ainsi qu’un indice moyen pondéré des flux de prise en garantie sur l’année. L’OCDE classe chaque année tous les pays en sept catégories de risques, du meilleur au plus dégradé, et une catégorie comprise entre 1 et 7 peut ainsi être associée à chaque prise en garantie effectuée par la Coface pour le compte de l’Etat, permettant ensuite le calcul des indices moyens pondérés présentés à l’indicateur n° 1. La cible d’un indice maintenu entre les niveaux 2 et 4,5 parait appropriée : les meilleures catégories OCDE doivent être prises en charge par le marché privé quand il le peut, et un indice trop élevé conduit à un risque global budgétairement difficilement maîtrisable à moyen terme. Commentaires pour 2006 : S’agissant du flux annuel, on observe une stabilité de l’indice de risque, à 2,36 en 2006 contre 2,34 en 2005.  En 2005 le poids des centrales chinoises (cat.2) faisait que les catégories de risque 1 et 2 représentaient 75% du flux, contre 70% cette année, malgré les promesses importantes sur catégorie 1 (Paquebot / Bermudes, Airbus / USA). Simultanément le poids de la catégorie 5 est multiplié par 2 alors que les autres sont relativement stables. Concernant l'encours total, on observe une légère baisse à 3,12 contre 3,268 en 2005. Cela résulte de la combinaison de deux effets : d’une part, le reclassement d’un nombre important de pays à l’OCDE, particulièrement le passage de la Corée du Sud en catégorie 1, la hausse des encours Bermudes et USA (cat.1) ; d’autre part, le paiement des arriérés de l’ex-URSS (cat.4) qui a mécaniquement baissé le poids de cette catégorie dans l’encours. Enfin, l’amélioration constatée des différents risques pays a un impact positif sur la qualité de l’encours.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Synthèse sur l’objectif : L’objectif d’équilibre des risques pris en garantie est obtenu grâce à un flux annuel de bons risques, situés dans la partie basse de la fourchette de prévision. Cela traduit une prise de risque maîtrisée. OBJECTIF n° 2 : Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure (du point de vue du contribuable)
 
@@ -1325,7 +1282,6 @@ Un des critères principaux de sélection des dossiers est la concurrence au mom
 (*) Ratio (exportations générées/indemnités versées)
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 53 -->
 
 Commentaires techniques : Somme des exportations générées par les prospections sur la durée de vie entière de la garantie (durée d’indemnisation et d’amortissement) divisée par le montant total des indemnités versées aux entreprises pour les contrats s’achevant au cours de l’année considérée. Source des données : Coface.
 
@@ -1342,7 +1298,6 @@ Commentaires techniques : Rapport entre la somme des chiffres d’affaires décl
 L’assurance-prospection donne lieu à l’ouverture annuelle de crédits évaluatifs qui permettent de compenser les pertes du solde technique (reversements et primes – indemnités versées), le montant des créances définitivement irrecouvrables et les frais de gestion de la procédure. Le responsable de programme, par la sélection des dossiers, la définition des paramètres de garantie, la surveillance des délégations accordées à la Coface s’assure que les garanties octroyées le sont dans des conditions qui permettent de maximiser l’effet de levier de la dépense et de limiter les risques de la procédure. Le premier indicateur retenu est le quotient des exportations générées par les prospections sur les indemnités versées aux entreprises. Il permet de prendre en compte sur la durée de vie entière de la garantie (période d’indemnisation plus période d’amortissement définies dans le contrat) le volume d’exportations entraîné par ce soutien. L’objectif de moyen terme est d’atteindre une valeur de 20 euros exportés par euro indemnisé. Le second indicateur choisi est le « taux de retour en fin de période de garantie ». Il concerne les contrats dont la période de garantie se termine contractuellement au cours de l’année considérée. Il permet de mesurer les retours de la prospection pendant les années où la Coface soutient la prospection de l’entreprise, c'est-à-dire à la fin de l’échéancier d’indemnisation sur lequel se sont accordés l’entreprise et la Coface. Cet indicateur traduit l’efficacité de l’intervention publique sur une période plus courte que le premier, et représente un indicateur de suivi intéressant, puisque la Coface ne peut agir que pendant la période de garantie. Commentaires année 2006 : En 2006, les demandes de garantie déposées par les entreprises au titre de l’assurance prospection ont augmenté de 3,52% par rapport à 2005. Cette augmentation est essentiellement due à la hausse des demandes sur les pays bénéficiant d’une quotité bonifiée. En effet, dans le cadre du plan Cap Export, la quotité garantie pour les actions de prospection entreprises dans les pays pilotes (Etats-Unis, Japon, Russie, Chine, Inde) a été portée de 65% à 80%. Cette mesure, entrée en vigueur au 1er novembre 2005, a généré en 2006 une forte augmentation des demandes de garantie sur ces cinq pays (+12% par rapport à 2005). L’effet de levier progresse de 6% mais n’atteint pas la cible fixée pour l’année 2006. En effet, cet indicateur porte uniquement sur les contrats s’achevant au cours de l’année considérée. Cet effet de levier est le résultat d’une politique de long terme car la durée d’une garantie peut être supérieure à 9 ans. Sur les 947 dossiers achevés en 2006, 120 dossiers portent sur les anciens produits APN (Assurance Prospection Normale) et APS (Assurance Prospection Simplifiée). Compte tenu du fonctionnement de la procédure, les dossiers les plus performants, ceux dont les indemnisations sont complètement amorties, sont déjà sortis de l’encours. Ne restent sur ces anciens dossiers que les dossiers dont l’effet de levier est le plus faible. Le taux de retour s’est également amélioré et passe de 22% à 25%, donc au dessus de la cible.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1377,7 +1332,6 @@ L’assurance-prospection donne lieu à l’ouverture annuelle de crédits éval
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 55 -->
 
 <!-- tableau id=p055-t131 pages=55 -->
 - **Titre** : CONSOMMATION
@@ -1399,7 +1353,6 @@ L’assurance-prospection donne lieu à l’ouverture annuelle de crédits éval
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p056-t170 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1429,7 +1382,6 @@ L’assurance-prospection donne lieu à l’ouverture annuelle de crédits éval
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 57 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1474,7 +1426,6 @@ En 2006, aucun crédit n’a été consommé sur l’action « agriculture et en
 Les crédits budgétés sur cette action permettent le financement des appels en garantie au titre de trois catégories de prêts : 1- Les prêts complémentaires aux fonctionnaires garantis par l’Etat par l’intermédiaire du Crédit Foncier de France et du Comptoir des entrepreneurs (devenu Entenial) en complément d’un prêt conventionné.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Ce poste est en sensible diminution du fait de la forte réduction de l’encours et du nombre de prêts. La faible attractivité de ce dispositif, au regard des taux d’intérêt actuels, explique l’absence de nouveaux prêts. L’encours des prêts s’élève à 22,3 M€ au 31 décembre 2006 contre 30,5 M€ au 31 décembre 2005, soit une diminution de 25%. Alors que la prévision a été de 150 000 € en 2006, la dépense s’est limitée à 53 821 € et représente 39 dossiers défaillants transmis par le Crédit Foncier. 2- Les prêts à taux zéro et les prêts à l’accession sociale : en 2006, la SGFGAS (Société chargée de gérer le fonds de garantie de l’accession sociale à la propriété) a versé 1 M€ aux établissements bancaires au titre des sinistres de l’année 2006, contre 5 M€ prévus initialement. Le nombre de sinistres a été plus faible que les années précédentes (1,2 M€ en 2005 et 1,4 M€ en 2004). Ce faible montant des sinistres s’explique en grande partie par la bonne tenue du marché de l’immobilier. En effet, en période de hausse des prix de l’immobilier, les emprunteurs, lorsqu’ils rencontrent des difficultés à rembourser leur prêt, ont plus de facilités à vendre à l’amiable et limitent ainsi leurs pertes financières et celles des établissements bancaires. 3- Les prêts accordés aux rapatriés : la dépense s’est élevée à 114 379 € en 2006 pour 150 000 € budgétés. Les prêts accordés aux rapatriés sont en effet en voie d’extinction. ACTION n° 03 : Financement des entreprises et industrie
 
@@ -1505,7 +1456,6 @@ Ce poste est en sensible diminution du fait de la forte réduction de l’encour
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 59 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1532,7 +1482,6 @@ Ce poste est en sensible diminution du fait de la forte réduction de l’encour
 Les crédits inscrits sur cette action pour 2006 devaient couvrir les appels émis au titre des procédures de garantie à l’export gérées par la Coface avec la garantie de l’Etat (assurance-crédit, assurance-prospection, garantie de change et garantie du risque économique), ainsi que le dispositif de stabilisation des taux d’intérêt géré par Natixis. Aucune dépense n’a été comptabilisée en 2006, en raison de la disparition de la période complémentaire pour les paiements réciproques et de l’impossibilité pour la Coface de fournir des chiffres définitifs avant la fin de l’année. Les soldes des procédures déficitaires (GRE et assurance prospection) pour l’année 2006 seront donc versés avec les crédits de l’année 2007. 1- Assurance-crédit (sous-action n°01) : conformément aux prévisions, cette procédure a été bénéficiaire, grâce à d’importantes récupérations et à une faible sinistralité. 2- Assurance-prospection (sous-action n°02) : en 2006, les demandes de garantie déposées par les entreprises au titre de l’assurance prospection ont augmenté de 3,52% par rapport à 2005. Cette augmentation est essentiellement due à la hausse des demandes sur les pays bénéficiant d’une quotité bonifiée. En effet, dans le cadre de Cap Export, la quotité garantie pour les actions de prospection entreprises dans les pays pilotes (Etats-Unis, Japon, Russie, Chine, Inde) a été portée de 65% à 80%. Le coût interne de la procédure est constitué du solde technique (indemnisations moins les récupérations et les primes) de la convention financière pour la rémunération de la Coface ainsi que de provisions pour impayés. Ce coût pour 2006 s’est établi à 29 300 000 €. 3- Garantie de change (sous-action n°03) : la procédure a été gérée à l’équilibre par la mise en place de couvertures et la mutualisation des risques. 4- Garantie du risque économique (sous-action n°04) : en 2006, le coût interne de la procédure ressort à 11 400 000 €. 5- Stabilisation de taux d’intérêt (sous-action n°05) : cette sous-action, conformément aux prévisions, a été bénéficiaire compte tenu des couvertures de marché mises en place et grâce à l’évolution des taux d’intérêt (stabilité à des niveaux historiquement bas).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p060-t147 pages=60 -->
 - **Titre** : ACTION n° 05 : Autres garanties
@@ -1567,7 +1516,6 @@ Les crédits inscrits sur cette action retracent les dépenses liées à la mise
 -la première concerne le Nigéria pour un montant de 39,61 M€ ; - l’autre concerne la Zambie pour un montant de 0,08 M€. Compte tenu de la date de signature de l’accord bilatéral (le 28 décembre 2005), le refinancement n’a pu intervenir que sur la gestion 2006. En outre, le dernier versement relatif à la mise en œuvre de la clause de garantie de ressources fiscales (garantie Eurodisney) contenue dans la convention signée entre l’Etat et la société Disney est intervenu en 2006 pour un montant de 6,76 M€. Il s’agissait de compenser au département l’écart entre les charges d’emprunt et les ressources fiscales issues de cette opération d’aménagement.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 Appels en garantie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 61 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1649,7 +1597,6 @@ DEVELOPPEMENT DES ENTREPRISES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLR 2006 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -1695,7 +1642,6 @@ Conformément à l’article 10 de la loi organique n°2001-692 du 1er août 200
 -La DGTPE : le bureau « assurance crédit », « affaires aéronautiques, militaires et navales », une partie des bureaux géographiques du service des relations bilatérales et du développement international des entreprises ainsi que le réseau des missions économiques à l’étranger assurent la gestion de l’action 4. Les autres actions sont notamment suivies par les bureaux « financement et développement des entreprises » ou « financement du logement et activités d’intérêt général ». Le secrétariat général assure également un suivi des garanties. - La direction du budget : la 7e sous-direction est chargée du suivi de l’ensemble des actions du programme. Elle intervient directement dans la gestion des procédures liées au développement international de l’économie française. - La direction générale des entreprises (sous-direction de la coopération industrielle internationale) intervient également dans la gestion de l’action 4. - L’expertise d’autres ministères ou organisations peut également être sollicitée au cas par cas : ministère de l’agriculture et de la pêche, ministère de l’emploi, de la cohésion sociale et du logement… L’octroi de garanties participe d’une problématique plus générale de financement de l’économie et de certains de ses secteurs. C’est une modalité d’intervention diffuse et partagée au sein de la DGTPE qu’il est donc difficile de quantifier par une analyse des coûts au sein des différents services en dehors de ceux dont il s’agit du moyen exclusif sinon principal d’intervention. Ainsi, à des fins de simplification, les ETP pris en compte pour l’analyse des coûts de ce programme correspondent aux effectifs du bureau « assurance crédit » soit 7 ETP. Les effectifs de la direction du budget sont rattachés à ses missions générales. Il est également considéré que l’activité des autres services et ministères ne porte pas majoritairement sur ce programme et que la masse salariale correspondante ne nécessite donc pas de déversement. Modalités de rapprochement et de ventilation des dépenses du programme « stratégie économique et financière et réforme de l’Etat »  et « développement des entreprises » dans le programme « appels en garantie de l’Etat ».
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 Appels en garantie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 63 -->
 
 Les effectifs du bureau « assurance crédit » déversés sur le programme proviennent des programmes  « stratégie économique et financière et réforme de l’Etat » et « développement des entreprises ». La clé de répartition retenue est de : 0,25% de la masse salariale de la DGTPE pour le programme « stratégie économique et financière et réforme de l’Etat » (3 ETP) 7,81% de la masse salariale de la DGTPE pour le programme « développement des entreprises » (4 ETP) Modalités de rapprochement et de ventilation des dépenses du programme « conduite et pilotage des politiques économique, financière et industrielle » dans le programme « appels en garantie de l’Etat ».
 
@@ -1708,7 +1654,6 @@ L’analyse des résultats nécessite de séparer les garanties en deux catégor
 - Les garanties portées par l’action 4 « développement international de l’économie française » font l’objet d’une gestion directe par les services de la DGTPE. Un déversement a donc été effectué pour un montant total de 708 585 €. Ce coût est à comparer non pas à l’exécution 2006 de l’action 4 mais à l’activité et aux coûts internes de l’ensemble des procédures suivies par la DGTPE (cf Justification au premier euro). Il peut enfin être observé que les dépenses à déverser sur l’action 4 devraient être supérieures car faute d’outils permettant une analyse des coûts plus précise, certains intervenants comme les missions économiques ou les services géographiques de la DGTPE n’ont pas été pris en compte.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLR 2006 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1741,7 +1686,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts directs du programme ne comprennent que des charges d’intervention (mises en jeu de garanties). Les coûts complets sont équivalents aux dépenses exécutées après ventilation de l’analyse des coûts (cf supra).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 Programme n° 145 Épargne 67 -->
 
 ### PROGRAMME 145
 
@@ -1759,7 +1703,6 @@ Les coûts directs du programme ne comprennent que des charges d’intervention 
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1794,7 +1737,6 @@ L'année 2006 a été riche d'événements concernant le programme Epargne : fis
 - INDICATEUR 3.2 : Indicateur de liquidité globale.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 69 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1837,7 +1779,6 @@ L'année 2006 a été riche d'événements concernant le programme Epargne : fis
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Épargne Programme n° 145 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1862,7 +1803,6 @@ L'année 2006 a été riche d'événements concernant le programme Epargne : fis
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 71 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1879,7 +1819,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Épargne Programme n° 145 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1896,7 +1835,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 73 -->
 
 <!-- tableau id=p073-t237 pages=73 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1928,7 +1866,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Épargne Programme n° 145 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1941,7 +1878,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 75 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES10
 
@@ -2022,15 +1958,12 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 77 -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 75 -->
 
 [^10]: 10 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Épargne Programme n° 145 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2051,7 +1984,6 @@ Action n°01 (99,37%)
 Action n°02 (0,63%)
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 145 Épargne 79 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2064,7 +1996,6 @@ ACTION n° 01 : Épargne logement
 ACTION n° 02 : Instruments de financement du logement
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2093,7 +2024,6 @@ Commentaires techniques : Source des données : la source des données est const
 En 2006, les deux indicateurs de l'objectif 1 présentent de meilleurs résultats que ceux réalisés en 2005 et que ceux visés pour cibles en 2009. L'accès des organismes de logement social à une ressource financière attractive a bien été favorisé en 2006. En ce qui concerne l’indicateur 1.1, l'évaluation de la réalisation 2006 est fiable, réalisée par la DGTPE à partir des données fournies par la Caisse des dépôts et consignations avant parution de son rapport annuel. Elle traduit une augmentation du volume de prêts sur fonds d’épargne octroyés aux organismes de logement social, et ce malgré une augmentation du coût de la ressource (augmentation de 50 points de base du taux du livret A en août 2006) suivie d’une augmentation de la collecte. Les 40% non affectés au financement du logement social sont investis dans des actifs financiers permettant de dégager une marge par rapport au coût de la ressource, afin notamment de bonifier le taux d’une partie des prêts aux populations les plus en difficulté. En ce qui concerne l’indicateur 1.2, l'évaluation de la réalisation 2006 est fiable. Ces marges moyennes sont relevées sur les conventions passées entre la CDC et les établissements de crédit dans le cadre de l’adjudication de ces prêts sur ressource fonds d’épargne.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 81 -->
 
 La diminution de la marge moyenne des établissements depuis 2004, de 5 à 3 points de base, témoigne de son succès auprès des banques. La diminution de la marge est un point positif puisqu'elle permet de diminuer le coût de la ressource pour les organismes de logement social. OBJECTIF n° 2 : Optimiser les conditions de financement de l’accession à la propriété (du point de vue du citoyen)
 
@@ -2128,7 +2058,6 @@ Commentaires techniques : Source des données : Les données sont fournies par l
 Commentaires techniques : Source des données : Les données sont fournies par le Crédit Foncier de France (qui assure le paiement des primes et le contrôle des détenteurs de PEL). La multi-détention de PEL se traduit par des homonymies dans les destinataires des primes versées par l'Etat sur ce produit. L'indicateur mesure la diminution du nombre de multi-détentions, qui résulte de la régularisation des primes indues. L'indicateur est construit en rapportant le cumul des primes régularisées auprès du Crédit Foncier de France (CFF) par les établissements de crédit depuis 2002 au stock de primes en homonymies intra bancaires existant à fin 2002.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p082-t154 pages=82 -->
 - **Titre** : INDICATEUR 2.4 : Taux de transformation des dépôts d’épargne logement en prêts.
@@ -2145,7 +2074,6 @@ En 2006, le financement des aides à l'accession à la propriété a connu deux 
 -La transformation du système de garantie des prêts à l'accession sociale. Suite à la reprise du fonds de garantie à l'accession sociale début 2006 en application de la loi de finances pour 2006, l'ensemble de la garantie des prêts des générations 1993 à 2006 a été reprise par l'Etat. Pour les prêts mis en place à partir du 1er janvier 2007, la loi de finances pour 2006 prévoit un engagement par signature de l'Etat et non plus une cotisation annuelle au fonds. Par symétrie, la loi de finances rectificative pour 2006 prévoit un engagement par signature des établissements de crédit distribuant ces prêts. Ces modifications n'ont pas eu de conséquences pour les emprunteurs, ni pour l'indicateur 2-2 retraçant la sinistralité de ces prêts. - La fiscalisation des intérêts des PEL de plus de 12 ans, en application de l'article 7 de la LFI 2006, et le versement anticipé de le CSG / CRDS sur les PEL de plus de 10 ans, en application de l'article 10 de la LFSS 2006. Ces deux points ont entraîné en 2006 un nombre élevé de fermetures de PEL sans transformation de ceux-ci en prêts. Cette modification a eu notamment pour conséquence de limiter le bénéfice que l'on pouvait attendre de la réforme de 2002 sur l'indicateur 2-4 retraçant la transformation des dépôts Epargne Logement en prêts. La réforme 2002 de l'épargne logement, limitant, pour les PEL ouverts à compter du 12 décembre 2002, le bénéfice de la prime d'Etat aux seuls cas de demande d'un prêt (1/2 prime pour les PEL clôturés au bout de 3 ans, prime entière pour les PEL de plus de 4 ans), a eu ses premiers effets en 2006, les PEL ouverts après le 12 décembre 2002 atteignant leurs 3 ans. Les effets n'ont cependant pas encore pu être mesurés. En ce qui concerne l’indicateur 2.1, l'évaluation de la réalisation 2006 est fiable. Ces marges moyennes sont relevées sur les conventions passées entre la CDC et les établissements de crédit dans le cadre de l’adjudication de ces prêts sur ressource fonds d’épargne. La réalisation 2006 en nette amélioration, de 16 à 9 points de base, témoigne du succès du produit depuis sa création en 2004. La diminution de la marge moyenne des établissements de crédit distribuant le PSLA est favorable au ménage locataire – accédant. En ce qui concerne l’indicateur 2.2, l'évaluation de la réalisation 2006 est fiable. La diminution de la sinistralité entre 2004 et 2006 s'explique en grande partie par la croissance des prix de l'immobilier ces dernières années. En effet, en cas de difficultés de remboursement de son prêt à l'accession sociale, la revente du bien par l'emprunteur, dans le contexte actuel de hausse des prix, lui permet de limiter les pertes pour lui et pour l'établissement prêteur. Ainsi, le nombre des sinistres est faible, seulement 767 dossiers de sinistres pour un total de 1 228 793 dossiers de prêts de 1993 à 2006. Le résultat 2006 de l'indicateur en deçà des prévisions est positif. Avant 2006, la dépense budgétaire, sous forme d'une cotisation au FGAS, liée aux prêts garantis était rattachée à la mission Ville et Logement. En 2006 sa transformation en indemnisation de sinistres a entraîné son rattachement au programme 114 "Appels en garantie de l'Etat". Le coût des sinistres 2006 s'est élevé à 1 M€. En ce qui concerne l’indicateur 2.3, la régularisation des multi-détentions de PEL peut se faire soit par la restitution des primes versées, soit par l'explication de la multi-détention de primes. En effet, en cas notamment de succession de droit à prêt, il est réglementairement possible de détenir plus d'un PEL. Les données inscrites dans le PAP 2006 ne faisaient mention que des primes restituées (1ère ligne de l'indicateur) alors que les précisions méthodologiques faisaient mention des primes régularisées. Une deuxième ligne, davantage conforme à l’objectif, a donc été ajoutée.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 83 -->
 
 <!-- tableau id=p083-t163 pages=83 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -2179,7 +2107,6 @@ Commentaires techniques : Source des données : Rapport annuel de la CDC. Mode d
 Le résultat des fonds d’épargne dépend de plusieurs facteurs, notamment les taux sans risque et les performances de la bourse. Les dépôts qui constituent le passif des fonds d’épargne (dont le coût est le taux moyen de l’épargne réglementée) sont utilisés pour le financement de prêts servant à l’intérêt général. Le reste est investi en actions ou obligations (les différents types de placements sont encadrés par un code d’investissement signé par le ministre de l’économie, des finances et de l’industrie). Le résultat des fonds d’épargne est donc très sensible aux performances de son portefeuille de placement, et de sa composition. Ce résultat est à rapporter à un bilan de plus de 200 Milliards d’euros. Etant donnée la structure des fonds d’épargne (et leur volume), les principaux risques sont tout d’abord la possibilité d’un résultat net négatif, et les difficultés techniques liées à leur activité première, la transformation de dépôts à vue en prêts à très longues maturités. En ce qui concerne l’indicateur 3.1, le résultat donné est provisoire, il s'agit d'une prévision au 14 décembre 2006. Le résultat définitif sera connu lors de la parution du rapport annuel des Fonds d'épargne. Ce résultat est inférieur aux réalisations des années précédentes pour deux raisons principales : la hausse du taux du livret A (qui pénalise le rendement des portefeuilles de placement) et la baisse du taux des prêts intervenue à l’automne, engendrant un impact important au niveau des provisions. En ce qui concerne l’indicateur 3.2, l'évaluation de la réalisation 2006 est fiable. Elle est faite à partir des données fournies, à la demande de la DGTPE,  par la CDC avant parution de son rapport annuel. Ce ratio est relativement stable dans le temps et donne un aperçu de la grande liquidité globale du système.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 85 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2221,7 +2148,6 @@ Le résultat des fonds d’épargne dépend de plusieurs facteurs, notamment les
 La consommation réelle, observée en AE et CP sur le programme Epargne, est conforme à l’euro près aux crédits ouverts en gestion ; compte tenu des arrondis supérieurs, il apparaît cependant un écart de 1 € par rapport aux montants ouverts. Le tableau ci-dessous détaille la consommation réalisée sur le programme 145 :
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p086-t113 pages=86 -->
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
@@ -2245,7 +2171,6 @@ La consommation réelle, observée en AE et CP sur le programme Epargne, est con
 - l'assujettissement à l'impôt sur le revenu des nouveaux intérêts générés, à partir du 1er janvier 2006, par les seuls PEL détenus depuis plus de 12 ans, jusqu'ici exonérés d'impôt sur le revenu : au choix du détenteur du plan, l'imposition se fera au barème ou au prélèvement forfaitaire libératoire (16%). Cette mesure, qui constitue un nouvel impôt, n’affecte ni le capital déposé ni les intérêts déjà acquis, mais diminue légèrement le rendement net futur des PEL visés.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 87 -->
 
 <!-- tableau id=p087-t174 pages=87 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2269,7 +2194,6 @@ La consommation réelle, observée en AE et CP sur le programme Epargne, est con
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2305,7 +2229,6 @@ Ces dépenses correspondent à des dépenses de frais de gestion des primes épa
 Les réformes du dispositif des plans épargne logement ont eu pour conséquence une forte augmentation du nombre de fermetures des plans qui a débuté en décembre 2005, et qui s’est poursuivie en 2006. Le nombre de primes épargne logement, payées par le Crédit Foncier aux établissements bancaires, a lui aussi augmenté, passant de 1 500 000 primes en 2005 à 2 100 000 en 2006. En outre, les réformes s'appliquant sur les PEL de plus de 10 ans et de plus de 12 ans, ont concerné les PEL les plus anciens, pour lesquels les primes acquises étaient les plus importantes. Ainsi, la prime moyenne est passée de 710 € en 2005 à 850 € en 2006. Une ouverture de crédit de 220 M€ en loi de finances rectificative a été nécessaire. Au total la dépense budgétaire 2006 a été de 1377 M€ pour les primes épargne logement. En revanche, le coût des primes des comptes épargne logement a continué de diminuer comme les années précédentes ; 133 000 primes (contre 188 000 en 2005) ont été payées en 2006, pour un montant moyen stable à hauteur de 260€, soit une dépense budgétaire de 34 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 89 -->
 
 Dépense budgétaire liée à l'Epargne Logement
 
@@ -2370,7 +2293,6 @@ Le montant inscrit correspond à hauteur de 200 155,53 € à des dépenses pour
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### Transfert aux ménages :
 
@@ -2391,7 +2313,6 @@ Le montant inscrit correspond à hauteur de 200 155,53 € à des dépenses pour
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 145 Épargne 91 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2454,7 +2375,6 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Épargne Programme n° 145 ANALYSE DES COÛTS PLR 2006 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -2493,7 +2413,6 @@ Du fait du nombre restreint d’agents des services centraux de la direction gé
 L’analyse des écarts et des résultats des opérations de déversement correspondant au programme « Conduite et pilotage des politiques économiques, financières et industrielles » est détaillée dans le fascicule de la mission « Gestion et contrôle des finances publiques ». Il peut par ailleurs être observé que la ventilation des dépenses soutien en provenance de ces deux programmes au prorata des ressources affectées à la réalisation de chaque action parait pertinente eu égard à la modicité de cet apport extérieur qui ne représente en gestion 2006 que 0,1 % des dépenses du programme.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 145 Épargne 93 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2526,7 +2445,6 @@ Les charges comptabilisées en coûts complets englobent :
 - en coûts complets des fonctions soutien déversées sur le programme l’ensemble des charges identifiées et présentées dans l’analyse des coûts du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 Majoration de rentes Programme n° 168 95 -->
 
 ### PROGRAMME 168
 
@@ -2542,7 +2460,6 @@ Les charges comptabilisées en coûts complets englobent :
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2561,7 +2478,6 @@ La participation de l’Etat aux majorations légales est née lors de la pério
 - la fermeture du dispositif des majorations légales pour les contrats souscrits depuis 1987, et au gel de la revalorisation depuis 1993. Le dispositif des majorations légales est donc fermé et, par voie de conséquence, devrait s’éteindre progressivement au cours des vingt prochaines années, en l’état actuel des estimations sur l’évolution de la mortalité. Le responsable de ce programme est le directeur général du Trésor et de la politique économique. Le programme est décliné en un seul BOP, associé à une UO unique. La stratégie du responsable de programme en la matière tend à optimiser la gestion du dispositif au profit de ses bénéficiaires comme de l’Etat. L’élaboration d’objectifs pour ce programme n’apparaît pas pertinente car : - ce programme consiste en la poursuite du service des majorations légales acquises jusqu’à extinction des droits à versement ; - la gestion du dispositif ressortit aux organismes débirentiers sans intervention de l’Etat ; - il n’existe plus d’objectifs de politique publique associés à ce programme puisque le dispositif est fermé.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 168 Majoration de rentes 97 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2602,7 +2518,6 @@ La participation de l’Etat aux majorations légales est née lors de la pério
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Majoration de rentes Programme n° 168 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2625,7 +2540,6 @@ La participation de l’Etat aux majorations légales est née lors de la pério
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 168 Majoration de rentes 99 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2641,7 +2555,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Majoration de rentes Programme n° 168 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p100-t237 pages=100 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2669,7 +2582,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 168 Majoration de rentes 101 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2690,7 +2602,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Majoration de rentes Programme n° 168 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2704,7 +2615,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 168 Majoration de rentes 103 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2713,7 +2623,6 @@ Le dispositif de majoration légale de rentes repose sur les organismes débiren
 ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2753,12 +2662,10 @@ ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 Les dépenses du programme 168 sont obligatoires. L’Etat est en effet tenu en application des dispositions légales et réglementaires de rembourser aux sociétés d’assurance et aux mutuelles les majorations légales de rentes à sa charge dont elles font l’avance à l’Etat. Le dispositif de majorations de rentes viagères est aujourd’hui fermé et est appelé à s’éteindre à l’horizon d’une vingtaine d’années. Le programme 168, doté de 237 000 000 € de crédits au titre de 2006, a été exécuté à hauteur de 233 297 509 €, soit un taux de réalisation de 98,4%.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 168 Majoration de rentes 105 -->
 
 La réserve de précaution de 5% a été mise en place sur ce programme, soit un montant de 11 850 000 €. Suite au report de crédits de 2005 sur 2006 de 1 430 000 €, la réserve a été levée partiellement, à hauteur de 6 730 000 €, en octobre 2006, pour permettre un paiement global qui est intervenu début novembre 2006. La prévision de dépenses du programme 168 était établie au regard des consommations des exercices précédents et au regard de l’évolution du nombre de bénéficiaires estimée par référence à la table de mortalité applicable aux rentes viagères (TPRV 93). Une marge d’incertitude (de faible ampleur) demeurait avec l’arrivée à la retraite de nouvelles générations de rentiers ayant souscrit un contrat avant le 1er janvier 1987 bénéficiant de majorations légales (leur nombre n’est pas précisément connu) et la substitution de rentes à taux plein par des rentes de réversion. L’écart résiduel (1,6%) constaté en 2006 entre la prévision de dépenses et la réalisation du programme peut être considéré comme satisfaisant. Les demandes ont émané de 34 sociétés d’assurance et 12 mutuelles, et elles représentent environ 613 000 crédirentiers. La gestion du programme a été améliorée en 2006 avec la centralisation du traitement des demandes au sein de la direction générale du trésor et de la politique économique. Cette centralisation va permettre d’optimiser la gestion du programme, à la fois pour les bénéficiaires et l’Etat, en termes de délai d’instruction et de paiement.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p106-t170 pages=106 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2788,7 +2695,6 @@ La réserve de précaution de 5% a été mise en place sur ce programme, soit un
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 168 Majoration de rentes 107 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2815,7 +2721,6 @@ La réserve de précaution de 5% a été mise en place sur ce programme, soit un
 En 2006, l’écart global entre la prévision de dépenses et la consommation de crédits est de -1,6 %. A noter un contraste entre les deux catégories concernées : l’écart est de -3,3% pour les transferts aux sociétés d’assurance, et de +19% pour les transferts aux mutuelles. Ces écarts étant de sens contraire, leur impact s’en trouve diminué. L’écart le plus important, en pourcentage et en montant, concerne la catégorie « mutuelles d’assurance » que la direction générale du trésor et de la politique économique ne gérait pas avant 2006. Son impact est cependant limité dans la mesure où le montant versé aux mutuelles représente moins du dixième de celui versé aux assureurs. Afin d’améliorer la prévision de dépenses au niveau des catégories, une demande d’informations (nombre d’assurés, âge moyen des bénéficiaires) sera lancée au cours de l’exercice 2007 auprès de l’ensemble des opérateurs
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 Versement à la Caisse nationale d’allocations familiales Programme n° 229 109 -->
 
 ### PROGRAMME 229
 
@@ -2830,7 +2735,6 @@ En 2006, l’écart global entre la prévision de dépenses et la consommation d
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Versement à la Caisse nationale d’allocations familiales Programme n° 229 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2871,7 +2775,6 @@ En 2006, l’écart global entre la prévision de dépenses et la consommation d
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 Versement à la Caisse nationale d’allocations familiales CRÉDITS DU PROGRAMME Programme n° 229 111 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2889,7 +2792,6 @@ En 2006, l’écart global entre la prévision de dépenses et la consommation d
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Versement à la Caisse nationale d’allocations familiales Programme n° 229 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2905,7 +2807,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 Versement à la Caisse nationale d’allocations familiales CRÉDITS DU PROGRAMME Programme n° 229 113 -->
 
 <!-- tableau id=p113-t237 pages=113 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2933,7 +2834,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Versement à la Caisse nationale d’allocations familiales Programme n° 229 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2947,7 +2847,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 229 Versement à la Caisse nationale d’allocations familiales 115 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2958,7 +2857,6 @@ Le programme « versement à la Caisse nationale des allocations familiales » a
 ACTION n° 01 : Prestations et versements obligatoires relatifs au personnel en activité
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Versement à la Caisse nationale d’allocations familiales Programme n° 229 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 

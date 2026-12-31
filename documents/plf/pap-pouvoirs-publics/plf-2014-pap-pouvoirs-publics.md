@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -63,7 +62,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -74,7 +72,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -105,7 +102,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Pouvoirs publics 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -140,7 +136,6 @@ Récapitulation des crédits 8
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 Les dispositions de l'article 115 de la loi de finances pour 2002 prévoient que la Présidence de la République produit un document budgétaire destiné à l'information du Parlement. PRÉSENTATION BUDGÉTAIRE
 
@@ -167,7 +162,6 @@ La dotation de l’État pour 2014 est majorée par un transfert de crédits de 
 La présentation du budget 2014 de la Présidence s’inscrit dans le souci de transparence et de meilleure information décliné dans le PLF 2013, qui sera poursuivi en 2015. Elle recouvre les mêmes catégories de dépenses, sous réserve des retraitements recommandés par la Cour des Comptes, ce qui facilite les comparaisons dans le temps.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 |  |  | Budget 2012 | Budget 2013 | Budget 2014 (1) |
@@ -221,7 +215,6 @@ La présentation du budget 2014 de la Présidence s’inscrit dans le souci de t
 Le projet de loi de finances pour 2014 intègre le reclassement dans la rubrique « charges de fonctionnement courant » des dépenses imputées, dans la LFI 2013, en « charges exceptionnelles » (dons, subventions et secours des services sociaux), ce qui explique que la prévision de dépenses en charges exceptionnelles soit ramenée, en prévision 2014, à 0.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 Le total des charges diminue, avant transfert en provenance des services du Premier Ministre, de 0,2 %.
 
@@ -268,7 +261,6 @@ Les charges de fonctionnement courant regroupent :
 - la dotation aux amortissements. La prévision 2014 représente une réduction de plus de 9 % par rapport à l’exécution 2012.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 L’évolution continue à la baisse des charges de fonctionnement courant résulte, d'une part, de l’élargissement des procédures de mise en concurrence et, d'autre part, d'une redéfinition des modes de fonctionnement des services. Le déploiement de nouveaux marchés devrait favoriser la diminution des dépenses dans les domaines suivants :
 
@@ -295,7 +287,6 @@ La part des déplacements dans le total des charges a été ramenée à 15,2 %, 
 Les efforts engagés depuis le deuxième semestre 2012 sur les déplacements métropolitains se sont traduits par des économies significatives qui devraient représenter fin 2013, environ 36 % des crédits inscrits en LFI 2013. Les prévisions pour 2014 consolident ces efforts en stabilisant la prévision d’exécution 2013.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 En ce qui concerne les déplacements diplomatiques internationaux et l’ETEC (transports aériens militaires), la réduction des dépenses sur 2014 représentera entre 5 et 7 % des dotations de la LFI 2013.
 
@@ -328,7 +319,6 @@ En relation avec l'agence nationale de la sécurité des systèmes d’informati
 Comme indiqué précédemment, le retraitement entre les charges exceptionnelles et les charges de fonctionnement courant a conduit à ramener à 0 les charges exceptionnelles.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 17 -->
 
 ### PRODUITS
 
@@ -353,7 +343,6 @@ b) les recettes essentiellement liées aux remboursements des participants aux v
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 Les Questeurs de l’Assemblée nationale et du Sénat, réunis le 17 juillet 2013 en commission commune, sous la présidence de M. Christian Babusiaux, président de chambre à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2014, respectivement à :
 
@@ -370,7 +359,6 @@ Les crédits des assemblées parlementaires sont répartis au sein de la mission
 - dotation « La Chaîne parlementaire », comportant elle-même deux actions (LCP-AN et Public Sénat). La Commission a disposé des comptes des deux assemblées parlementaires portant sur l’exercice 2012 qui font état des dépenses réalisées et permettent d’éclairer utilement l’examen de leur projet de budget. La régularité des écritures comptables fait l’objet d’un examen par une entité agissant de manière indépendante. Les deux assemblées ont reconduit pour l’exercice 2012, le Conseil supérieur de l’Ordre des experts comptables, assisté de deux cabinets privés. Au terme de cet examen, aucune anomalie significative n’a été relevée. Pour la deuxième année consécutive, les deux assemblées ont décidé de reconduire leurs demandes de crédits aux mêmes montants en euros courants que ceux obtenus pour l’année précédente, et de consolider ainsi l’économie de 3 % réalisée sur le budget 2012. Elles ont également choisi d’effectuer des prélèvements sur leurs disponibilités pour financer une partie de leurs dépenses, notamment celles relatives aux investissements. Le budget de chacune des assemblées ne comprend pas, en ressources, les prévisions de produits financiers résultant du placement de la trésorerie et des disponibilités qu’ils contribuent à abonder. Enfin, les dotations destinées aux deux chaînes télévisuelles affichent une stabilité en euros courants pour La Chaîne parlementaire – Assemblée nationale et une hausse de 4% pour Public Sénat. Il est rappelé qu’en application de l’article 2 de la loi du 30 décembre 1999 portant création de La Chaîne parlementaire, « chaque société de programme conclut annuellement avec l’assemblée dont elle relève une convention précisant les modalités d’exécution de sa mission, ainsi que le montant de la participation financière dont elle est dotée par cette assemblée ». Dans les faits, les crédits destinés aux chaînes font aujourd’hui l’objet, en loi de finances, d’une dotation distincte des dotations affectées à chaque assemblée. Les dotations demandées au titre des chaînes sont cependant bien versées par l’État à chacune des assemblées. Leur reversement aux chaînes est ensuite inscrit en charges dans les comptes des assemblées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -414,7 +402,6 @@ Comme les deux années précédentes, cette demande ne couvre pas l’ensemble d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 ### CHARGES
 
@@ -441,7 +428,6 @@ Les charges sociales, qui correspondent à la couverture sociale et aux pensions
 Les crédits correspondant aux frais de secrétariat parlementaire se montent à 161 824 990 €, soit +695 903 € (+0,43 %) par rapport à 2013. En leur sein, une dotation de 2 millions d’euros au titre du crédit de fin de mandat est reconduite en 2014.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 Les frais de secrétariat parlementaire incluent les charges d’indemnité représentative de frais de mandat (IRFM), dont le montant individuel a été réduit de 10 % sur décision du Bureau de l’Assemblée nationale en octobre 2012. L’économie correspondante a été compensée en 2013 par une augmentation équivalente du crédit « collaborateur ». Le crédit « collaborateur » continue à augmenter significativement en 2014 (+1,57 %), sous l’effet de l’accroissement du nombre de bénéficiaires de la prime d’ancienneté et de la mise en place d’une prime de stabilité, pour atteindre 110 598 999 € tandis que les dépenses au titre de l’IRFM se réduisent de 2,61 % à 39 111 480 €.
 
@@ -468,7 +454,6 @@ Les crédits au titre des services extérieurs sont évalués à 22 689 000 € 
 Les dépenses au titre des autres services extérieurs, soit 10 722 000 € prévus en 2014, sont en baisse de 2 150 000 € par rapport au budget 2013 (−16,70 %). Différentes mesures d’économie expliquent la diminution sensible des crédits en 2014 : effet de la mise en place du forfait annuel d’affranchissement et internalisation des impressions parlementaires, pour près de 1,2 M€, réduction de frais d’honoraires liée au changement prévu de certificateur des comptes de l’Assemblée nationale, pour 160 000 €. Par ailleurs, l’évaluation des dépenses sur certains postes (production d’images télévisuelles notamment) repose sur l’hypothèse d’une activité parlementaire similaire à celle constatée sur les premiers mois de 2013. Une partie de la provision pour dépenses imprévues inscrite au budget aura vocation à couvrir le risque d’une activité plus soutenue en 2014.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 Les impôts, taxes et versements assimilés, évalués à 3 779 100 €, diminuent de 0,31 %. La contribution au fonds d’insertion des travailleurs handicapés baisserait notamment de 42,50 % grâce aux travaux d’accessibilité en cours.
 
@@ -497,12 +482,10 @@ Compte tenu d’une dotation de l’État d’un montant égal à celui de 2013,
 Le prélèvement opéré serait alors similaire à celui prévu au budget 2013. Une incertitude s’attache par nature au niveau de ce prélèvement qui, fonction des dépenses effectives, sera constaté en exécution.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 En conclusion la dotation demandée à l’État pour 2013 est stable par rapport à 2013, à 517 890 000 €. La stabilité parallèle des dépenses prévisionnelles entre 2013 et 2014  se traduit par une reconduction du niveau prévisionnel du prélèvement sur disponibilités.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 ## SÉNAT
 
@@ -525,7 +508,6 @@ Cependant le budget exécuté a toujours été significativement différent du b
 La dotation budgétaire versée par l’État a été intégralement consommée, le prélèvement définitif sur ressources propres étant, pour sa part, limité à 460 846,78 €, contre 11 992 540 € prévus pour 2012 et 8 352 324,33 € constatés en 2011.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 ### ACTION n° 01 : Sénat
 
@@ -569,7 +551,6 @@ La section d’investissement totalise quant à elle 18 403 500 €, soit une ha
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 ### CHARGES DE FONCTIONNEMENT
 
@@ -604,7 +585,6 @@ L’essentiel de ces autres charges de fonctionnement est imputable aux travaux 
 [^1]: 1 En 2012, les indemnités de fonction des Questeurs avaient été réduites de 20 % et celles des autres autorités du Sénat de 3%. Les indemnités de fonction du Président du Sénat et des Questeurs avaient été déjà réduites respectivement de 30 % et 20 % en 2009. De sorte que la création d’un groupe politique, de deux commissions et d’une délégation n’avaient provoqué qu’une augmentation de 3,29 % des crédits affectés aux indemnités particulières de fonction.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 Le compte 61 « services extérieurs » inclut pour plus de la moitié de son montant les dépenses relatives aux principales opérations d’entretien du Palais et de ses dépendances, ainsi que les dépenses de maintenance en matière informatique, audiovisuelle et bureautique. Il est doté de 14 474 960 €, en baisse de 3,62 %.
 
@@ -631,7 +611,6 @@ Les dotations inscrites à la section d’investissement de la mission instituti
 - restructuration et mise aux normes d’accessibilité du 64 boulevard Saint-Michel.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 ### ACTION n° 02 : Jardin du Luxembourg
 
@@ -662,7 +641,6 @@ Les produits divers de gestion courante sont d’un faible montant, soit 160 000
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 31 -->
 
 ### ACTION n° 03 : Musée du Luxembourg
 
@@ -691,7 +669,6 @@ Ainsi, tant que les dépenses prises en charge par le Sénat restent relativemen
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -716,14 +693,12 @@ Par ailleurs, dans un but de « transparence financière », les loyers versés 
 Au total, la dotation à Public Sénat progresse ainsi de 4 % pour s’établir à 18 569 000 € contre 17 857 000 € en 2013. Pour cette dernière année, la dotation avait été simplement reconduite en euros courants, mais la chaîne avait pu bénéficier d’un reliquat de crédits de 405 000 € initialement prévus pour un projet de déménagement auquel le Sénat n’a pas donné suite.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 33 -->
 
 Les dépenses d’exploitation totalisent, en intégrant 260 000 € de ressources diverses, 18 305 000 €, et le budget d’investissement 524 000 €.
 
 La masse salariale permanente est en croissance de 6 %. Cette évolution  est la conséquence d’un accord d’entreprise signé par la chaîne, de la prise en compte de l’ancienneté des personnels et, enfin, de la suppression des mises à disposition gratuite d’agents du Sénat qui implique des recrutements de remplacement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
@@ -749,7 +724,6 @@ La masse salariale permanente est en croissance de 6 %. Cette évolution  est la
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 La dotation budgétaire à prévoir dans le projet de loi de finances initiale pour 2014 s’élève à 10,776 M€, en diminution de 1 % par rapport au budget de 2013 (10,888 M€). Cette baisse du budget du Conseil est la cinquième consécutive depuis 2010. En cinq ans, le budget aura diminué de 13,52 %, alors même qu’avec la réforme constitutionnelle de 2008, entrée en vigueur en 2010, l’activité du Conseil constitutionnel a triplé.
 
@@ -787,7 +761,6 @@ Les dépenses de travaux correspondent à la poursuite du chantier de rénovatio
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
 <!-- tableau id=p038-t150 pages=38 -->
 - **Titre** : Prévisions budgétaires pour l’année 2014 : frais de fonctionnement et frais de justice
@@ -829,7 +802,6 @@ Les prévisions pour l’année budgétaire 2014 sont en diminution de 6,50 % pa
 La Cour de justice de la République a signé le 21 mars 2013, le renouvellement du bail, pour l’immeuble du 21, rue de Constantine Paris 7e, à échéance au 1er avril 2013, pour un loyer annuel net de 450 000 euros. 1er trimestre : 128 393,16 € (ancien bail) 2e trimestre : 113 153,56 € (nouveau bail) 3e trimestre : 112 500 € 4e trimestre : 112 500 € Total année 2013 : 466 546,72 € La différence sur l’exercice 2012 est de : −43 578,52 € Si la Cour n’avait pas signé au 21 mars 2013 un nouveau bail, le loyer 2013 aurait été, après révision au 1/3/2013 de 521 859,04 €. L’économie réalisée sur l’exercice 2013 est de : 521 859,04 – 466 546,72 = 55 312,32 €. La somme budgétée pour l’exercice 2013 était de 480 000 € (hors charges). Sur le poste loyer on aura « en trop » de 16 578,52 €.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 39 -->
 
 Compte tenu du projet France domaine de mettre à la charge de la CJR les taxes locatives. Une somme de 24 374 € avait été budgétée. Le bail conclu le 21 mars 2013 laisse à la charge du bailleur les charges locatives (taxe foncière et taxe sur les bureaux). La somme de 24 374 € sera « en trop ». En conclusion : 1°) Sur le poste Loyer : une somme totale de 16 578,52 + 24 374 = 40 952,52 € pourra être restituée en fin d’exercice 2013. 2°) Une économie de 55 312,32 € aura été réalisée du fait de la conclusion d’un nouveau bail à échéance du 1er avril 2013, soit 6,50 % de la dotation budgétaire 2013 hors procès éventuel. La somme de 463 600 € demandée au titre du budget 2014, correspond au montant du loyer annuel fixé en avril 2013 à 450 000 €, augmenté d’une indexation de 3 % (prévisible).
 

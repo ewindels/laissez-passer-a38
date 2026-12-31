@@ -40,7 +40,6 @@ Sénateurs
 (1) Cette commission est composée de : M. Claude Raynal, président ; M. Jean-François Husson, rapporteur général ; MM. Éric Bocquet, Daniel Breuiller, Emmanuel Capus, Bernard Delcros, Vincent Éblé, Charles Guené, Mme Christine Lavarde, MM. Dominique de Legge, Albéric de Montgolfier, Didier Rambaud, Jean-Claude Requier, Mme Sylvie Vermeillet, vice-présidents ; MM. Jérôme Bascher, Rémi Féraud, Marc Laménie, Stéphane Sautarel, secrétaires ; MM. Jean-Michel Arnaud, Arnaud Bazin, Christian Bilhac, Jean-Baptiste Blanc, Mme Isabelle Briquet, MM. Michel Canévet, Vincent Capo-Canellas, Thierry Cozic, Vincent Delahaye, Philippe Dominati, Mme Frédérique Espagnac, MM. Éric Jeansannetas, Patrice Joly, Roger Karoutchi, Christian Klinger, Antoine Lefèvre, Gérard Longuet, Victorin Lurel, Hervé Maurey, Thierry Meignen, Sébastien Meurant, Jean-Marie Mizzon, Claude Nougein, Mme Vanina Paoli-Gagin, MM. Paul Toussaint Parigi, Georges Patient, Jean-François Rapin, Teva Rohfritsch, Pascal Savoldelli, Vincent Segouin, Jean Pierre Vogel.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -72,7 +71,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -89,7 +87,6 @@ LUI ONT ÉTÉ ASSIGNÉS
 Au 1er mai 2023, soit près de deux ans après sa généralisation et son élargissement, 3,04 millions de jeunes, âgés de 15 à 18 ans, disposent d’un compte sur l’application. Le nombre d’inscriptions répond pour partie aux cibles fixées à l’échelle nationale dans le contrat d’objectifs et de performance signé entre la SAS Pass Culture et l’État.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 Objectif de taux de couverture par catégorie de jeunes1
 
@@ -108,7 +105,6 @@ Le montant total des réservations depuis le lancement de l’application atteig
 [^1]: 1 Aucun objectif n’a été assigné en 2026 à la catégorie 15-17 ans.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 B. UN OUTIL ÉLARGI EN LOI DE FINANCES POUR 2022 : LA CRÉATION
 
@@ -129,7 +125,6 @@ Au 1er mai 2023, ce montant moyen s’établissait à 450 euros pour l’année 
 La loi de finances pour 2023 prévoit une dotation de 208,5 millions d’euros de crédits (AE = CP) pour le financement du volet individuel. Le pass Culture représente 25 % des crédits du programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture ». La SAS Pass Culture, en charge de son déploiement, est également le deuxième opérateur du ministère de la Culture, derrière la Bibliothèque nationale de France. 51 millions d’euros (AE=CP) sont prévus pour le volet collectif du dispositif, principalement financé par le programme 230 « Vie de l’élève » de la mission « Enseignement scolaire ».
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Les frais de fonctionnement de la SAS Pass Culture sont estimés à 29,2 millions d’euros en 2023. Ils représentent 11,2 % des dotations versées à la structure. Les dépenses de personnel ont atteint 7,77 millions d’euros en 2022, soit une progression de 58,8 % par rapport à 2021. L’élargissement du pass peut justifier pour partie une telle croissance. Le choix d’une société par actions simplifiée semble, avec le recul, le plus adapté. La SAS apparaît plus agile qu’un établissement public classique et a pu accompagner la mutation du pass au cours des deux dernières années. Cependant, malgré son poids budgétaire, la SAS ne figure pas dans la liste des opérateurs de l’État. Il apparait pourtant indispensable afin d’évaluer la conduite de cet important volet de la politique culturelle que de telles informations soient à la disposition du Parlement.
 
@@ -144,7 +139,6 @@ La situation financière constitue un biais important pour appréhender la quest
 La logique prescriptive du pass demeure, en outre, relativement faible. Ce faisant, il prend le risque de confirmer les habitudes culturelles et s’avérer être un effet d’aubaine pour ceux qui ont déjà une pratique culturelle. Il est, plus largement, regrettable qu’aucun objectif n’ait été assigné à cette politique publique en matière de médiation culturelle, de diversification culturelle ou d’affirmation des droits culturels. Ce faisant, le ministère de la culture prend le risque de résumer le volet individuel du pass à une simple plateforme d’achat de biens et de services.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Répartition des réservations par secteur en fonction des montants dépensés
 
@@ -161,7 +155,6 @@ Il est indispensable qu’il soit plus éditorialisé afin de participer à la m
 L’objectif de diversification des pratiques culturelles semble mieux atteint par le volet collectif.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Répartition des réservations par secteur en fonction des montants dépensés –
 
@@ -188,7 +181,6 @@ Les rapporteurs spéciaux relèvent par ailleurs que le volet collectif semble p
 Il conviendra également de contribuer à faire du pass une véritable plateforme en faveur de l’éveil artistique et culturel accessible aux jeunes qui ne seraient plus éligibles, si l’on entend que ce dispositif ne se résume pas à une offre limitée dans le temps. Il s’agit de contribuer à faire de cet outil un élément clé en vue de concourir aux objectifs ambitieux que le ministère de la culture s’assigne par ailleurs en matière d’éducation artistique et culturelle et de participation à la vie culturelle. Cette évolution permettrait de renforcer l’efficience de la dépense publique en la matière.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 B. AU–DELÀ DU PASS CULTURE, QUELS MOYENS POUR L’ÉDUCATION ARTISTIQUE ET CULTURELLE ?
 
@@ -197,7 +189,6 @@ Le pass Culture ne semble pas avoir vampirisé les crédits dédiés à l’édu
 Les rapporteurs spéciaux notent cependant une sous-exécution des crédits dédiés à la participation de tous à la vie culturelle et notamment ceux fléchés vers la politique territoriale et à la cohésion sociale. Or, le déploiement pour l’ensemble des jeunes du pass Culture ou de l’EAC ne saurait ainsi être permis que par le développement d’infrastructures ou la tenue d’évènements dans la totalité des territoires, et notamment au sein des territoires prioritaires.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 # LES RECOMMANDATIONS DES RAPPORTEURS SPÉCIAUX
 
@@ -216,7 +207,6 @@ Recommandation n° 6 (ministère de la culture, ministère de l’éducation nat
 Recommandation n° 7 (ministère de la culture, ministère de l’éducation nationale) : Dans le cadre du volet collectif, réunir plus régulièrement les commissions régionales chargées du référencement des offreurs sur les plateformes Pass Culture et ADAGE, afin de permettre aux structures les plus dépendantes des activités liées à l’éducation artistique et culturelle d’être rapidement en situation de présenter des offres, et motiver, par ailleurs, d’éventuels refus.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Recommandation n° 8 (ministère de la culture, ministère de l’éducation nationale) : Afin d’éviter les distorsions de concurrence entre offreurs et de mieux prendre en compte les réalités locales, accompagner les plus petits d’entre eux aux fins de structuration de leurs offres sur les plateformes ADAGE et Pass Culture et territorialiser les offres sur la plateforme d’ADAGE pour que celle-ci ne soit pas qu’un simple annuaire national.
 
@@ -229,7 +219,6 @@ Recommandation n° 11 (ministère de la culture, SAS Pass Culture) : Afin de pou
 Recommandation n° 12 (ministère de la culture) : Mettre en adéquation la réalité des investissements du ministère de la culture dans les territoires avec l’autorisation budgétaire, afin d’éviter une sous-exécution récurrente des crédits, et permettre l’accès de l’ensemble des jeunes éligibles au pass Culture à des infrastructures ou à des évènements culturels.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # AVANT-PROPOS
 
@@ -240,7 +229,6 @@ La commission des finances avait, à ce titre, émis des réserves lors de l’e
 Deux ans après l’extension du pass Culture à tout le territoire, son ouverture aux jeunes âgés de 15 à 17 ans et la création d’un volet collectif ouvert aux classes du collège à la terminale, la SAS Pass Culture, en charge de son dépliement, est devenue le deuxième opérateur du ministère de la culture, derrière la bibliothèque nationale de France, la loi de finances pour 2023 prévoyant une dotation de 259,5 millions aux fins de financement des deux volets du pass. Sans tomber dans l’écueil qui conduirait à considérer ce nouvel outil comme la seule réponse à la question des inégalités culturelles, l’objet du présent contrôle budgétaire est d’évaluer la pertinence de l’investissement de l’État sur le pass et de vérifier, notamment, s’il répond à l’objectif de diversité des pratiques artistiques et culturelles qui lui a été assigné.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ## I. UNE MONTÉE EN CHARGE PROGRESSIVE, DES RÉSULTATS
 
@@ -263,7 +251,6 @@ S’éloignant des dispositifs locaux, le pass a plutôt repris les contours de 
 Il convient de rappeler à ce stade que l’expérience italienne a été marquée par un succès inégal, au regard de la faible pénétration du dispositif auprès des jeunes (60 % des jeunes concernés ont accédé à l’application) mais aussi de la multiplication de fraudes (système de reventes et d’échanges). Le mécanisme a été réformé en loi de finances pour 2023, en introduisant deux primes de 500 euros : la première est attribuée en fonction de la situation économique de la famille du jeune – les revenus de celle-ci ne doivent pas dépasser 35 000 euros par an – et la seconde est attribuée en cas de réussite au diplôme de l’enseignement secondaire avec une note de 100 %. Le montant des crédits dédiés à ce dispositif restent inchangés en dépit de sa réforme, pour atteindre 190 millions d’euros.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 A. UN DISPOSITIF QUI RÉPOND AUX OBJECTIFS QUANTITATIFS QUI
 
@@ -278,7 +265,6 @@ Source : commission des finances d’après les données transmises par la SAS P
 Le nombre d’inscriptions répond pour partie aux cibles fixées à l’échelle nationale dans le contrat d’objectifs et de performance signé entre la SAS Pass Culture et l’État.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Objectif de taux de couverture par catégorie de jeunes1
 
@@ -299,7 +285,6 @@ Source : commission des finances d’après les données transmises par la SAS P
 [^1]: 1 Aucun objectif n’a été assigné en 2026 à la catégorie 15-17 ans.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Hors livres, plus de 920 000 offres ont été proposées via l’application.
 
@@ -316,7 +301,6 @@ Montant annuel des réservations depuis 2019 (volet individuel)
 Source : commission des finances, d’après les données transmises par la SAS Pass Culture
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Les premiers jeunes de 18 ans inscrits lors de la généralisation du dispositif en mai 2021 ont dépensé en moyenne 244 euros sur les 300 euros accordés.
 
@@ -348,7 +332,6 @@ Le pass Culture a été lancé dans un premier temps au sein de 14 départements
 [^1]: 1 Ardennes, Bas Rhin, Côtes d’Armor, Doubs, Finistère, Guyane, Hérault, Ille-et-Vilaine, Morbihan, Nièvre, Saône-et-Loire, Seine-Saint-Denis, Val-de-Marne, Vaucluse.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Le crédit est, depuis l’origine, soumis à des sous plafonds : si les utilisateurs peuvent consacrer la totalité du crédit à des sorties culturelles ou des cours de pratique artistique, un seuil est prévu pour les services numériques. L’utilisation du pass aux fins d’acquisition de biens physiques (livres, CD, DVD, instruments de musique) prend la forme d’une réservation dudit bien en boutique.
 
@@ -365,7 +348,6 @@ Sans remettre en cause l’utilité du dispositif, qui pouvait s’avérer être
 [^1]: 1 Décret n°2019-755 du 22 juillet 2019.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Les rapporteurs spéciaux avaient souhaité lors de l’examen des crédits pour 2021 que soit favorisée une meilleure articulation avec le parcours d’éducation artistique et culturelle, notamment dans les dernières années du lycée, afin de permettre aux futurs utilisateurs de mieux connaître l’application.
 
@@ -382,7 +364,6 @@ La loi de finances pour 2022 a permis de faire évoluer le dispositif en l’ouv
 - aux jeunes de 15 ans non scolarisés, ou ceux inscrits en seconde qui bénéficient d’un crédit individuel de 20 euros. Les élèves de première et de terminale ou les jeunes non scolarisés de 16 ou 17 ans bénéficient d’un crédit individuel porté à 30 euros. Cette extension aux moins de 18 ans n’intègre pas les offres numériques (à l’exception de la presse numérique) et les jeux vidéo. Possibilité est laissée de cumuler le crédit de 15 ans jusqu’à 17 ans.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 La loi de finances pour 2023 est venue compléter cet élargissement avec une ouverture du volet collectif aux élèves de sixième et de cinquième à compter de la rentrée scolaire 2023.
 
@@ -401,7 +382,6 @@ La loi de finances pour 2023 prévoit une dotation de 208,5 millions d’euros d
 La dotation prévue pour le volet collectif du dispositif, principalement financé par le programme 230 « Vie de l’élève » de la mission « Enseignement scolaire » est quant à elle majorée de 6 millions d’euros, en vue de tenir compte de l’extension du pass en septembre 2023 aux jeunes scolarisés en sixième et en cinquième. 51 millions d’euros (AE = CP) sont ainsi prévus pour ce volet.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Évolution des crédits de paiement affectés au financement du pass culture
 
@@ -422,7 +402,6 @@ Les premiers résultats sur l’année scolaire 2022-2023 sont plus encourageant
 [^1]: 1 Décret n° 2021-1453 du 6 novembre 2021 relatif à l'extension du « pass Culture » aux jeunes en âge d'être scolarisés au collège et au lycée.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Part d’établissements ayant activé le volet collectif par académie
 
@@ -437,7 +416,6 @@ Représentant environ 800 euros par classe par année scolaire, le volet collect
 154 101 offres collectives, présentées par 8 000 acteurs, étaient disponibles au 1er mai 2023.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Répartition des offres collectives par secteur
 
@@ -452,7 +430,6 @@ Dépenses engagées au titre du volet collectif du pass Culture par année scola
 Source : commission des finances du Sénat, d’après les données transmises par la direction générale de l’enseignement scolaire
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 48 % des crédits engagés au cours de l’année scolaire sont fléchés vers les élèves de lycée général ou technologique.
 
@@ -469,7 +446,6 @@ D. UNE GESTION DES CRÉDITS ENFIN OPTIMALE
 Alors que la loi de finances initiale pour 2021 prévoyait une dotation de 59 millions d’euros en faveur du pass Culture, 93,55 millions d’euros (AE=CP) ont finalement été consommés. Cette sur-exécution rompt avec la sous-consommation des crédits constatée au cours des précédents exercices. Elle avait été permise par l’ouverture de crédits en collectif de fin de gestion (27 millions d’euros) et le dégel de la réserve de précaution (14 millions d’euros). L’exercice 2022 a confirmé cette tendance avec une consommation intégrale des crédits votés en loi de finances initiale.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Crédits prévus et consommés au titre du volet individuel
 
@@ -486,7 +462,6 @@ En 2019, seuls 11,91 millions d’euros en CP avaient été consommés, principa
 Les frais de fonctionnement de la SAS Pass Culture sont estimés à 29,2 millions d’euros en 2023. Ils représentent 11,2 % des dotations versées à la structure.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Répartition de la dotation versée à la SAS Pass Culture
 
@@ -503,7 +478,6 @@ Les dépenses de personnel ont atteint 7,77 millions d’euros en 2022, soit une
 Source : commission des finances du Sénat, d’après les données transmises par la SAS Pass Culture
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 La progression des recrutements se justifie également par une volonté d’internaliser progressivement les compétences, garantissant ainsi stabilité et continuité des équipes pour le développement de l’application, dans un marché professionnel tendu.
 
@@ -514,7 +488,6 @@ Source : commission des finances, d’après les données transmises par la SAS 
 Ce développement interne conduit mécaniquement à une diminution des dépenses d’investissement technologique, estimées à 7,5 millions d’euros en 2022. Celles-ci représentaient ainsi 28,7 % du budget 2022 de la SAS contre 62,3 % du budget 2020.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Répartition du budget annuel de la SAS Pass Culture depuis 2019
 
@@ -531,7 +504,6 @@ Dépenses de communication de la SAS Pass Culture
 Source : commission des finances du Sénat, d’après les données transmises par la SAS Pass Culture
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Une partie de la fonction avait initialement été externalisée. La direction de la communication a repris, à partir de septembre 2021, certaines activités - rédaction des éléments de langage, relations institutionnelles, relations presse, réseaux sociaux – et s’est enrichie d’une composante marketing plus étoffée.
 
@@ -548,7 +520,6 @@ Au financement de l’État s’ajoute celui des offreurs, via les conditions de
 L’arrêté du 20 mai 2021 portant application du décret n° 2021-628 du 20 mai 2021 relatif au « pass Culture » prévoit la mise en place d’un barème de remboursement des offreurs. Il succède à un premier barème jugé insuffisament incitatif.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 <!-- tableau id=p034-t125 pages=34 -->
 - **Titre** : Barème de remboursement des offreurs
@@ -574,7 +545,6 @@ Le taux de non-remboursement appliqué au secteur du livre est, de son côté, p
 Au 31 décembre 2022, la contribution des acteurs depuis le lancement du dispositif s’élève à 23,62 millions d’euros, soit 7,5 % des montants dépensés par les jeunes.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Montant de la contribution des offreurs depuis le lancement du pass
 
@@ -589,7 +559,6 @@ La baisse de la part de la contribution des offreurs est justifiée par :
 L’acquisition de films, de livres et de billets de cinéma constituent les premiers postes de contribution. Les films comme la musique enregistrée sont constitués, en large majorité, d’offres en ligne. Ces offres ne donnent donc pas lieu à un remboursement par la SAS Pass Culture
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Contribution des offreurs depuis le lancement du pass Culture – répartition
 
@@ -600,7 +569,6 @@ par secteur
 Source : commission des finances du Sénat, d’après les données transmises par la SAS Pass Culture
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 ## II. UN OUTIL À AMÉLIORER EN VUE D’ENCOURAGER UNE
 
@@ -617,7 +585,6 @@ Il convient également de s’interroger sur la philosophie même du volet indiv
 Il est regrettable qu’aucun objectif n’ait été assigné à cette politique publique en matière de médiation culturelle, de diversification culturelle ou d’affirmation des droits culturels. Ce faisant, le ministère de la culture prend le risque de résumer le volet individuel du pass à une simple plateforme d’achat de biens et de services. Les rapporteurs spéciaux insistent pour qu’il soit plus éditorialisé afin de participer à la mise en place d’un véritable parcours culturel. Il apparait, en effet, indispensable qu’il contribue à faire évoluer des pratiques culturelles.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 \1. Le volet individuel du pass ne satisfait encore qu’imparfaitement l’objectif de diversification culturelle qui lui était assigné
 
@@ -636,7 +603,6 @@ Source : commission des finances du Sénat d’après les données transmises pa
 La priorité accordée au livre tend néanmoins à décliner avec le temps comme en témoigne la répartition des réservations depuis le début de l’année 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Répartition des réservations par secteur en fonction des montants dépensés
 
@@ -659,7 +625,6 @@ Des efforts doivent également être menés par les offreurs, notamment dans les
 Les rapporteurs spéciaux ont conscience que si le pass Culture apparaît comme un indicateur des pratiques culturelles des jeunes, il ne saurait cependant résumer celles-ci. La population concernée peut, en effet, passer par d’autres biais pour accéder à la culture (collectivités territoriales, famille etc). Ils constatent néanmoins que l’objectif de diversification a été assigné dès l’origine au pass et souhaitent donc que des dispositions soient prises à cet effet.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Un outil calculant la diversification des pratiques sur l’application est actuellement en cours de développement par la SAS en lien avec un laboratoire de recherche de l’École normale supérieure. Il permettra de documenter un peu plus les difficultés rencontrées. En attendant, la mise en place d’un sous-plafond, à l’image de celui mis en œuvre pour les achats numériques, pourrait ainsi constituer une option en vue d’assurer un plus grand éventail de réservations.
 
@@ -670,7 +635,6 @@ Recommandation n° 2 (ministère de la culture, SAS Pass Culture) : Afin de conc
 Au-delà de la question de la médiation culturelle, un accent doit également être mis sur l’accès des jeunes non-scolarisés au pass. Pour l’heure, on observe une réelle surpondération des lycéens et des étudiants parmi les jeunes ayant ouvert un compte. Seuls 7,3 % de 18 ans inscrits sur l’application ont ainsi déclaré ne pas être scolarisés. Ce ratio est plus faible que le nombre de jeunes non-scolarisés rapporté à l’ensemble de la population visée.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Utilisation du pass Culture par les jeunes non-scolarisés
 
@@ -681,7 +645,6 @@ Source : commission des finances du Sénat d’après les réponses au questionn
 Des partenariats développés avec les acteurs de l’éducation populaire, de la solidarité et du lien social sont, d’après le ministère de la culture et la SAS Pass Culture, mis en œuvre afin de répondre à ce défi. Cet appui apparaît indispensable. Il convient en effet de relever que pour les plus jeunes, une fois inscrits sur l’application, l’utilisation du pass est relativement plus importante, preuve de sa pertinence.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Activité des jeunes scolarisés et non-scolarisés actifs
 
@@ -696,7 +659,6 @@ Recommandation n° 3 (ministère de la culture, SAS Pass Culture) : Renforcer le
 Une analyse plus détaillée du déploiement du dispositif met en avant des différences notables entre régions et rappelle la persistance d’inégalités territoriales en matière d’accès aux infrastructures culturelles. Le cas est particulièrement patent au sein de certains territoires ultramarins ou à dominante rurale.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Taux de couverture par région et par catégorie d’âge
 
@@ -711,7 +673,6 @@ Une solution à cet obstacle pourrait consister en l’intégration dans les off
 Les rapporteurs spéciaux relèvent cependant qu’une expérimentation devrait être menée en région Grand Est, en vue de faciliter le financement de transports associés à un usage de la part collective du pass. Ils souhaitent que ce projet soit décliné au niveau du volet individuel. Ils notent que même si un risque d’iniquité peut se faire jour, il reste moins problématique que celui d’une non-utilisation des crédits dédiés. L’intégration d’une dimension transport doit également permettre une meilleure utilisation du dispositif par les jeunes handicapés.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Recommandation n° 4 (ministère de la culture, ministère de l’éducation nationale, SAS Pass Culture) : Intégrer un volet transport dans les offres présentées sur la plateforme pass Culture afin de faciliter l’accès aux infrastructures culturelles aux jeunes éloignés de celles-ci ou handicapés.
 
@@ -730,7 +691,6 @@ Recommandation n° 5 (ministère de la culture, SAS Pass Culture) : Dans le cadr
 ## La part collective illustre de façon générale une toute autre approche de l’utilisation du pass Culture., que celle constatée dans l’utilisation de la part individuelle.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Répartition des réservations par secteur en fonction des montants dépensés –
 
@@ -755,7 +715,6 @@ Ce constat démontre la perfectibilité du dispositif mis en œuvre, qu’il s�
 [^1]: 1 S’agissant des établissements privés, seuls 55 % d’entre eux au sein de l’académie de Versailles ont activé le volet collectif. Le financement privé des initiatives et la moindre historicité des politiques d’EAC justifient ce faible ratio. 2 Lancé en septembre 2019, le programme des cités éducatives a pour objectif de dynamiser les quartiers prioritaires de la ville (QPV) en les mobilisant autour de l’enjeu éducatif. Au nombre de 200 à fin 2022, elles mobilisent services préfectoraux, académiques et collectivités territoriales. Le programme bénéficie d’un financement de 230 millions d’euros. 700 000 jeunes sont concernés.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Par ailleurs, les rapporteurs spéciaux notent que les apprentis et les jeunes en contrat de professionnalisation ne bénéficient pas encore du dispositif. La priorité doit être portée sur ce public avant toute extension aux élèves en école élémentaire, comme actuellement envisagée.
 
@@ -782,7 +741,6 @@ Le référencement est automatique s’agissant :
 - des structures conventionnées avec le ministère de l’éducation nationale et de la jeunesse pour proposer des actions d’EAC, ou disposant d’un agrément ou du haut patronage de ce ministère ;
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 - des structures culturelles gérées par une collectivité territoriale ;
 
@@ -805,7 +763,6 @@ Les rapporteurs spéciaux souhaitent que celui-ci prenne spécifiquement en comp
 [^1]: 1 Arrêté du 20 septembre 2022 portant modification de l’arrêté du 6 novembre 2021 portant application du décret n° 2021-1453 du 6 novembre 2021 relatif à l'extension du « pass Culture » aux jeunes en âge d'être scolarisés au collège et au lycée. 2 Certains d’entre eux passent par le biais du Centre national du livre (CNL). 500 ont ainsi été sélectionnés par cet opérateur dans le cadre des « masterclass d’auteurs ». Le CNL rémunère l'auteur aux tarifs de la charte des auteurs et illustrateurs jeunesse soit 270,13 euros brut la demi-journée.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Recommandation n° 7 (ministère de la culture, ministère de l’éducation nationale) : Dans le cadre du volet collectif, réunir plus régulièrement les commissions régionales chargées du référencement des offreurs sur les plateformes Pass Culture et ADAGE, afin de permettre aux structures les plus dépendantes des activités liées à l’éducation artistique et culturelle d’être rapidement en situation de présenter des offres, et motiver, par ailleurs, d’éventuels refus.
 
@@ -820,7 +777,6 @@ Ce référencement amélioré doit aller de pair avec une aide aux offreurs aux 
 Recommandation n° 8 (ministère de la culture, ministère de l’éducation nationale) : Afin d’éviter les distorsions de concurrence entre offreurs et de mieux prendre en compte les réalités locales, accompagner les plus petits d’entre eux aux fins de structuration de leurs offres sur les plateformes ADAGE et Pass Culture et territorialiser les offres sur la plateforme d’ADAGE pour que celle-ci ne soit pas qu’un simple annuaire national.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 c) Une meilleure formation du personnel scolaire
 
@@ -843,7 +799,6 @@ S’agissant des applications ADAGE et Pass Culture, il pourrait être envisagé
 La mise en place d’« élèves ambassadeurs culture » au sein des établissements scolaires doit également permettre d’impliquer les élèves dans les choix de l’établissement mais aussi de les responsabiliser quant à l’usage de la part individuelle du pass. Ces ambassadeurs existent déjà au sein des établissements de l’Académie de Versailles (1 960). Une généralisation apparaît indispensable.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Recommandation n° 10 (ministère de la culture, ministère de l’éducation nationale) : Mieux articuler sur les plateformes Pass Culture et ADAGE les parcours de réservation individuels et collectifs, afin de renforcer la complémentarité des démarches et mettre en place, au sein des établissements scolaires, des élèves ambassadeurs du pass, en vue d’impliquer les élèves dans les projets collectifs et les responsabiliser s’agissant de l’utilisation de la part individuelle.
 
@@ -866,7 +821,6 @@ Les rapporteurs spéciaux encouragent une telle évolution, tant elle permettrai
 Les collectivités territoriales s’appuient de leur côté sur leur tissu associatif pour mener à bien cette mission. La SAS Pass Culture pourrait également opérer de la sorte en se rapprochant des associations œuvrant en ce sens au niveau local.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Recommandation n° 11 (ministère de la culture, SAS Pass Culture) : Afin de poursuivre l’objectif de renforcement de la diversification des pratiques culturelles chez les plus jeunes, faire de la plateforme un outil éditorialisé et d’échanges, ouvert aux jeunes adultes, avec la possibilité de recharger soi-même son pass une fois les 20 ans atteints pour accéder à des offres spécifiquement dédiées à ce public.
 
@@ -889,7 +843,6 @@ Le programme 361 « Transmission des savoirs et démocratisation de la culture �
 [^1]: 1 Au sein de la mission « Enseignement scolaire », les crédits dégagés pour le volet collectif du pass Culture – 51 millions d’euros en 2023 – viennent largement abonder ceux dédiés à l’éducation artistique et culturelle (EAC). Au total, celle-ci bénéficie, en loi de finances pour 2023, de 66,2 millions d’euros sur les crédits de la mission « Enseignement scolaire » (hors dépenses de rémunération).
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Exécution du programme 361 « Transmission des savoirs et démocratisation
 
@@ -908,7 +861,6 @@ L’action 02 « Démocratisation et éducation artistique et culturelle », qui
 - la participation de tous à la vie culturelle (48,58 millions d’euros en CP consommés en 2022).
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Répartition des crédits de paiement au titre de l’action 02 « Démocratisation
 
@@ -921,7 +873,6 @@ Comme indiqué plus haut, les crédits dédiés au pass Culture ont été intég
 Le dispositif ne semble ainsi pas avoir vampirisé les crédits dédiés à l’éducation artistique et culturelle au titre de la mission « Culture », soulignant ainsi que le pass ne tend pas à se substituer à ce dispositif mais plutôt à le renforcer. Les crédits de paiement consommés à ce titre ont ainsi progressé de 22,5 % depuis 2019.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Évolution des crédits de paiement dédiés à l’éducation artistique et culturelle
 
@@ -936,7 +887,6 @@ Ils notent cependant une sous-exécution des crédits dédiés à la participati
 Cette faible consommation interroge quant à la fiabilité de la prévision budgétaire. Un écart moins net avait déjà été constaté en exécution 2021 (-4,1 millions d’euros en CP). Cette sous-consommation est à mettre en perspective avec la faiblesse des résultats obtenus s’agissant de l’indicateur 2.3 de la mission « Culture, censé mesurer l’effort en faveur des territoires prioritaires. Celui-ci doit permettre de déterminer la part des crédits dirigés vers ces territoires par rapport à la totalité des crédits de l’action 02. Le projet annuel de performances pour 2022 ciblait un taux de 27 %. Il est loin d’être atteint, le taux effectivement constaté s’établissant à 21,91 % soit 5 points de moins. Le ministère de la culture pointe une difficulté de récolement pour justifier cet écart. Les rapporteurs notent cependant que ce taux est inférieur à celui constaté en 2020 – 22,32 % - exercice pourtant bouleversé par la crise sanitaire.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Évolution de l’indicateur 2.3 « Mesure de l’effort en faveur
 
@@ -951,7 +901,6 @@ La sous-exécution des crédits comme la faiblesse du résultat de l’indicateu
 Recommandation n° 12 (ministère de la culture) : Mettre en adéquation la réalité des investissements du ministère de la culture dans les territoires avec l’autorisation budgétaire, afin d’éviter une sous-exécution récurrente des crédits et permettre l’accès de l’ensemble des jeunes éligibles au pass Culture à des infrastructures et évènements culturels.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -968,7 +917,6 @@ Le montant total des réservations depuis le lancement de l’application atteig
 46,5 % des achats des jeunes de 18 ans effectués via le pass en 2022 ont été orientés vers le livre. Le taux est encore plus élevé pour les moins de 18 ans, puisqu’il s’élève à 63,5 %. Le cinéma, l’achat d’instruments de musique, les spectacles musicaux et la musique enregistrée constituent, à des degrés moindres, les autres priorités d’utilisation du pass. Nous avons relevé une meilleure appréhension du dispositif par les jeunes, marquée par une disparition des achats massifs et une approche moins impulsive. La baisse de la part du manga – 70 % des acquisitions de livres en 2021 contre 38,5 % aujourd’hui – en témoigne, tout comme l’évolution des pratiques en matières cinématographiques : trois films d’art et d’essai font ainsi partie des 20 premiers films vus au moyen du pass.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 La loi de finances pour 2022 a permis de faire évoluer le dispositif en l’ouvrant aux élèves à partir de la classe de quatrième. Ces derniers bénéficient, sous la responsabilité des enseignants, d’un crédit : 25 euros par élève en quatrième et en troisième, 30 euros en seconde et 20 euros en première et en terminale à dépenser dans un cadre collectif : sortie culturelle ou accueil d’un professionnel. Le dispositif sera étendu aux élèves de sixième et de cinquième à compter de la rentrée scolaire 2023.
 
@@ -985,7 +933,6 @@ Le choix d’une société par actions simplifiée semble, avec le recul, le plu
 M. Vincent Éblé, rapporteur spécial. – La situation financière constitue un angle important pour appréhender la question de l’inégalité culturelle chez les plus jeunes. Elle ne saurait pour autant résumer le sujet de l’accès à la culture. La notion de proximité est également essentielle. En effet, le pass Culture perd de sa pertinence quand il est déployé dans des « zones blanches », marquées par l’absence d’infrastructures culturelles ou par des difficultés d’accès au numérique, vecteur aujourd’hui essentiel dans l’accès à la culture. Un travail sur l’accès aux infrastructures culturelles lointaines doit ainsi être accompli, notamment en milieu rural. La question sociale doit également être cernée, sans être réduite à la seule question de la solvabilité des jeunes. Le ressort tarifaire peut, en tout état de cause, casser une dernière barrière, mais il suppose que les autres obstacles soient franchis.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 La logique prescriptive du pass Culture demeure, en outre, relativement faible. Celui-ci risque donc de confirmer les habitudes culturelles et s’avérer être un simple effet d’aubaine pour ceux qui ont déjà une pratique culturelle. Il est, plus largement, regrettable qu’aucun objectif n’ait été assigné à cette politique publique en matière de médiation culturelle, de diversification culturelle ou d’affirmation des droits culturels. Ainsi, le ministère de la culture prend le risque de résumer le volet individuel du pass Culture à une simple plateforme d’achat de biens et de services.
 
@@ -996,7 +943,6 @@ En ce qui concerne le volet collectif, le recul donné par deux années scolaire
 Nous relevons par ailleurs que le volet collectif semble plus enclin à atteindre l’objectif de diversification des pratiques culturelles assigné au pass Culture que le volet individuel et que l’articulation entre les deux parts semble, de notre point de vue, insuffisante.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Il conviendra également de contribuer à faire du pass Culture une véritable plateforme en faveur de l’éveil artistique et culturel, accessible aux jeunes qui ne seraient plus éligibles, pour des motifs d’âge notamment, si l’on entend que ce dispositif ne se résume pas à une offre limitée dans le temps. Il s’agit de contribuer à faire de cet outil un élément clé en vue de concourir aux objectifs ambitieux que le ministère de la culture s’assigne par ailleurs en matière d’éducation artistique et culturelle, et de participation à la vie culturelle. Cette évolution permettrait de renforcer l’efficience de la dépense publique en la matière.
 
@@ -1011,7 +957,6 @@ M. Jean-François Husson, rapporteur général. – Je remercie les deux rapport
 Pour améliorer le fonctionnement du dispositif, il me paraît important de comprendre quels sont les facteurs limitants pour certains publics. Les habitants de zones rurales, par exemple, sont forcément plus éloignés des offres culturelles. Pourquoi ne pas développer une offre culturelle intéressante près de chez eux, plutôt que d’attendre d’eux qu’ils se déplacent ? Un déplacement suppose d’ailleurs un surcoût, d’où votre proposition d’inclure le prix du transport dans la prise en charge du pass Culture. Cette solution participe à la recherche d’équité, d’une offre d’accès diversifié, de telle sorte que ne soient pas consolidées certaines inégalités observables dans le parcours éducatif, et peut-être aussi dans la réussite aux examens.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Avez-vous identifié des leviers pour préciser notre connaissance des facteurs limitants ?
 
@@ -1024,7 +969,6 @@ Nous avons pointé ces exigences dans nos recommandations. Il nous paraît impor
 M. Didier Rambaud, rapporteur spécial. – Les jeunes situés dans des territoires enclavés sont confrontés à un double problème : celui des transports et celui de l’isolement. Même s’il disposait d’une offre de transport, le jeune dans son hameau sera peu enclin à se rendre seul à une manifestation culturelle. D’où notre recommandation de développer les offres « duo », afin d’offrir à ce jeune la possibilité d’être accompagné.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 M. Christian Bilhac. – Vous avez évoqué un effet d’aubaine. Avons-nous une idée de ce que celui-ci représente ? Est-il très majoritaire ?
 
@@ -1035,7 +979,6 @@ M. Vincent Éblé, rapporteur spécial. – La question de l’effet aubaine est
 Monsieur Bilhac, vous estimez que c’est avant l’adolescence que les pratiques culturelles se forment. Pour être honnête, nous avons faiblement étudié cette question. Le pass Culture est avant tout un dispositif de solvabilisation ; l’appliquer à des enfants d’âge primaire ou maternel ne serait donc pas facile, puisqu’ils n’ont pas d’autonomie de décision. L’utilisation du pass Culture devrait alors transiter par la famille, ce qui n’est cependant pas impossible. La question est importante, car on peut spontanément penser, comme vous, que les habitudes sont essentielles et que les appétits pour certains types de pratiques culturelles se développent à un jeune âge. De ce point de vue, si l’objectif est de compenser une faiblesse des initiatives intrafamiliales, une tendance de certaines cellules familiales de ne pas s’intéresser à la culture, ce n’est pas en versant un peu d’argent à ces parents que l’on va déclencher le dispositif. Sans doute, les vrais éléments déclencheurs ne sont pas dans un dispositif similaire au pass Culture, qui accompagne individuellement les jeunes consommateurs, ils sont peut-être plutôt dans le cadre scolaire, grâce à l’action éducative et culturelle. Avec la médiation des professeurs de l’éducation nationale, on peut en effet emmener toute une classe assister à un spectacle, rencontrer des artistes… On a tous connu des expériences d’approche de la culture qui nous ont marqués et ont sans doute fait évoluer nos propres pratiques. C’est ce qu’il faut viser, mais je ne suis pas certain que le pass Culture soit le meilleur outil pour des publics très jeunes.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 M. Didier Rambaud, rapporteur spécial. – La question de l’âge a déjà donné lieu à des changements. Si le pass culture était initialement réservé aux jeunes de 18 ans, il devrait concerner, à partir de la prochaine rentrée scolaire, les élèves de sixième. La SAS Pass Culture nous a, par ailleurs, confirmé qu’elle ferait un effort particulier en direction des apprentis et des non-scolarisés.
 
@@ -1044,7 +987,6 @@ M. Vincent Éblé, rapporteur spécial. – Comme l’outil est non seulement un
 La commission a adopté les recommandations des rapporteurs spéciaux et autorisé la publication de leur communication sous la forme d’un rapport d’information.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -1087,7 +1029,6 @@ La commission a adopté les recommandations des rapporteurs spéciaux et autoris
 - M. Victor PROVÔT, maire de Thiron-Gardais.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 ## Régions de France
 
@@ -1128,7 +1069,6 @@ Syndicat professionnel des Producteurs, Festivals, Ensembles et Diffuseurs Indé
 - M. Jean-Michel LUCAS, ancien directeur régional des affaires culturelles, ancien conseiller technique auprès du ministre de la culture (1990-1991), maître de conférences à l’université Rennes 2 ;
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 - Mme Florence ELOY, maîtresse de conférences à l’Université Paris 8 ;
 

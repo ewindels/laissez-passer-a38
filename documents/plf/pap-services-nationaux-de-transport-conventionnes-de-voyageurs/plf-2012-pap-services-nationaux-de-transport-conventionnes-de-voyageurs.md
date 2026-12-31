@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -85,7 +84,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Services nationaux de transport conventionnés de voyageurs Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -118,7 +116,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -138,7 +135,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Services nationaux de transport conventionnés de voyageurs 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -153,7 +149,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -171,7 +166,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -191,7 +185,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 # PROGRAMME 785
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 Exploitation des services nationaux de transport conventionnés Programme n° 785 13 -->
 
 ### PROGRAMME 785
 
@@ -208,7 +201,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -239,7 +231,6 @@ Il retrace plus précisément en dépenses:
 Ce programme permet donc de contribuer au financement de l’exploitation des trains d’équilibre du territoire, en assurant la transparence nécessaire à la maîtrise des coûts d’exploitation de ces trains par l’exploitant et en garantissant le respect par l’exploitant des obligations de service public qui lui sont assignées.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Exploitation des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 785 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -254,7 +245,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -281,7 +271,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 Exploitation des services nationaux de transport conventionnés 17 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -304,7 +293,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -319,7 +307,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 785 19 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -340,7 +327,6 @@ Action n° 01 (99,89 %)
 Action n° 02 (0,11 %)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -353,7 +339,6 @@ ACTION n° 01 : Contribution à l’exploitation des services nationaux de trans
 ACTION n° 02 : Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 785 21 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -380,7 +365,6 @@ L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de
 Il s’agit en particulier de financer le contrôle de la qualité de service perçue par les voyageurs des services nationaux de transport conventionnés.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -435,7 +419,6 @@ Le remplissage est calculé comme le rapport entre le nombre total de voyageurs-
 Source des données : SNCF, simulation audit KPMG.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 23 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
@@ -464,7 +447,6 @@ Les lignes TET identifiées comme sensibles par la SNCF sont les suivantes : 1. 
 Source des données : SNCF.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -479,7 +461,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -512,7 +493,6 @@ Source des données : SNCF.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -546,7 +526,6 @@ Le montant de la contribution à l’exploitation a été calculé sur la base d
 Les prévisions de barème de redevance de circulation pour les trains TET sur lesquelles ont été construites les prévisions de dépenses liées aux péages d’infrastructure pour 2012 ont été remises en cause par l’avis rendu par l’Autorité de régulation des activités ferroviaires (ARAF) en février 2011. Le poste de charge correspondant est facturé au prix coûtant par la SNCF à l’État en application des dispositions de la convention (article 16.1.2), ce qui conduit à une augmentation de la contribution pour l’exploitation des lignes TET de 70 M€ pour 2012.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 27 -->
 
 <!-- tableau id=p027-t194 pages=27 -->
 - **Titre** : ACTION n° 02 : Frais d’enquêtes, d’études et de conseil relatifs à l’exploitation des services nationaux de transport conventionnés
@@ -576,7 +555,6 @@ Il est prévu un crédit de 200 000 € pour couvrir le coût d’une enquête d
 # PROGRAMME 786
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 29 -->
 
 ### PROGRAMME 786
 
@@ -593,7 +571,6 @@ Il est prévu un crédit de 200 000 € pour couvrir le coût d’une enquête d
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -630,7 +607,6 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 ### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 Matériel roulant des services nationaux de transport conventionnés 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -657,7 +633,6 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -680,7 +655,6 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 Matériel roulant des services nationaux de transport conventionnés 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -695,7 +669,6 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -716,7 +689,6 @@ Action n° 01 (99,67 %)
 Action n° 02 (0,33 %)
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 786 35 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -729,7 +701,6 @@ ACTION n° 01 : Contribution au matériel roulant des services nationaux de tran
 ACTION n° 02 : Frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -752,7 +723,6 @@ L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de
 Il s’agit en particulier de financer dès 2012 les études et les missions de conseil nécessaires au traitement de la problématique du renouvellement du matériel roulant des services nationaux de transport conventionnés.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -777,7 +747,6 @@ La contribution au matériel roulant est la somme des amortissements et frais fi
 Source des données : SNCF.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -792,7 +761,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 <!-- tableau id=p039-t173 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -825,7 +793,6 @@ Source des données : SNCF.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -872,7 +839,6 @@ Les crédits de l’action permettent de couvrir les charges de maintenance de r
 Le recours à des compétences extérieures s’avère nécessaire pour garantir les intérêts de l’État dans l’exercice de sa nouvelle compétence d’autorité organisatrice des trains d’équilibre du territoire.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 41 -->
 
 Cette nécessité concerne notamment le domaine du matériel roulant, pour lequel la technicité et l’importance des enjeux financiers justifient le recours à des compétences très spécialisées.
 

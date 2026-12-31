@@ -48,7 +48,6 @@ Assemblée nationale (13 è me législ.) : 743, 789 et T.A. 133
 Sénat : 302 (2007-2008)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -81,7 +80,6 @@ Sénat : 302 (2007-2008)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - TRAVAUX DE LA COMMISSION — p. 53
@@ -96,7 +94,6 @@ Sénat : 302 (2007-2008)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # AVANT-PROPOS
 
@@ -111,14 +108,12 @@ La conclusion de cet accord révèle un changement d’état d’esprit de la pa
 Le projet de loi que le Sénat est amené à examiner reprend seulement les dispositions de nature législative qui figurent dans l’accord. Son économie générale doit donc être appréciée à la lumière de l’ensemble des stipulations de l’ANI. Une partie des mesures tendant à « sécuriser » le parcours professionnel des salariés seront définies lors de la négociation de la future convention d’assurance chômage ou à l’occasion de la réforme de la formation professionnelle.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 Ce nouveau partage des rôles entre les partenaires sociaux - qui définissent des règles - et le législateur - auquel il est demandé de les transposer - amène votre commission à s’interroger sur l’espace qui reste dévolu au Parlement en matière de législation du travail. Il lui incombe, certes, de ne pas dénaturer l’accord conclu, sans quoi les partenaires sociaux ne seraient guère incités à s’engager, à l’avenir, dans d’autres négociations difficiles puisqu’ils n’auraient aucune assurance que leur compromis sera respecté. En même temps, les parlementaires ne sauraient renoncer à tout pouvoir d’appréciation. Il convient donc de trouver la voie étroite qui concilie le respect de l’accord des partenaires sociaux et celui des responsabilités du législateur.
 
 Ces interrogations ne modifient cependant pas le regard positif que porte votre commission sur ce texte, qui devrait aider à dépasser la logique du conflit, encore trop présente dans notre pays, au profit d’une culture, plus féconde, de la négociation, du compromis et de la responsabilité.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 I. L’ACCORD DU 11 JANVIER 2008, UN PAS VERS LA FLEXISÉCURITÉ
 
@@ -141,7 +136,6 @@ Les partenaires sociaux ont été invités à négocier plus précisément dans 
 Les organisations patronales et syndicales ont fait connaître dès le 19 juin leur intention d’engager une négociation sur ces différents sujets. Après une première réunion exploratoire le 4 juillet, les discussions ont véritablement débuté à la rentrée de septembre 2007.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Comme l’a souligné un des représentants syndicaux auditionnés par la commission1, la négociation s’est déroulée à un rythme soutenu, puisque seize réunions ont été tenues en seulement quatre mois. Le Gouvernement avait en effet demandé que les négociations soient achevées à la fin de l’année 2007, sans quoi il aurait repris l’initiative et déposé rapidement un projet de loi.
 
@@ -166,7 +160,6 @@ L’ANI, qui est publié en annexe de ce rapport, concilie des éléments de fle
 - le développement des compétences et des qualifications des salariés, passant notamment par un bilan d’étape professionnel (article 6) ; 1 Cf. Audition d’Alain Lecanu, secrétaire national de la CFE-CGC, p. 61.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 - le renforcement de la formation professionnelle, par un meilleur accès à la validation des acquis de l’expérience (VAE) et la diffusion du « passeport formation » (article 7) ;
 
@@ -191,7 +184,6 @@ L’ANI, qui est publié en annexe de ce rapport, concilie des éléments de fle
 Les deux dernières parties sont consacrées aux modalités de mise en œuvre de l’accord. Le projet de loi portant modernisation du marché du travail a précisément pour objet de transcrire dans la loi une partie de ses stipulations.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 ## II. LE PROJET DE LOI TRANSPOSE LES DISPOSITIONS DE
 
@@ -218,7 +210,6 @@ Dans l’exposé des motifs du projet de loi, le Gouvernement indique que plusie
 [^1]: 1 Le « 1 % logement » est la dénomination usuelle des organismes qui gèrent les fonds destinés à la construction de logements sociaux et à l'accession à la propriété.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Le Gouvernement prépare en outre l’arrêté d’extension qui donnera force obligatoire à l’ANI pour toutes les entreprises et tous les salariés compris dans son champ d’application.
 
@@ -247,7 +238,6 @@ Ce nouveau type de contrat est conclu pour la réalisation d’un objet précis 
 Le projet de loi fixe une durée maximale à la période d’essai, variable selon la catégorie d’emploi à laquelle appartient le salarié. Il introduit un délai de prévenance, c’est-à-dire un délai minimum que chacune des parties doit respecter entre le moment où elle annonce son intention de rompre le contrat en cours de période d’essai et le moment où cette rupture devient effective. Enfin, le projet de loi réduit la durée de la période d’essai qui peut être imposée au salarié si celui-ci a déjà effectué un stage dans l’entreprise.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ## 2. Deux dispositifs transitoires d’une portée non négligeable
 
@@ -270,7 +260,6 @@ Le portage, qui organise une relation triangulaire entre une entreprise de porta
 Les autres dispositions du projet de loi apportent des changements parfois significatifs mais plus ponctuels, tels que le rétablissement du caractère libératoire du reçu pour solde de tout compte, qui implique que le salarié renonce à toute réclamation passé un certain délai, ou la diminution de deux à un an de l’ancienneté requise pour percevoir une indemnité de licenciement.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 ## III. LA POSITION DE VOTRE COMMISSION
 
@@ -291,7 +280,6 @@ L’ANI du 11 janvier 2008 est, comme tout accord, un texte de compromis, ce qui
 [^1]: 1 Le nombre exact de contrats de travail semble difficile à établir. Si le représentant de la CGT a indiqué qu’il en existait trente-sept, un document remis par le ministère à votre rapporteur n’en recense en revanche qu’une vingtaine.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 De même, le Medef a surpris les autres délégations en proposant que la rupture conventionnelle soit homologuée par la direction départementale du travail, alors qu’il avait si longtemps combattu l’autorisation administrative de licenciement. Mais il convient de tenir compte du fait que cette proposition était une solution de compromis, destinée à éviter l’intervention du bureau de conciliation prud’homale suggérée par les syndicats.
 
@@ -312,7 +300,6 @@ Votre commission vous propose également de n’apporter que peu de modification
 Afin de sécuriser encore davantage, sur le plan juridique, la rupture conventionnelle, votre commission serait également favorable à ce que le conseil de prud’hommes statue en premier et dernier ressort.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 - Au sujet du CDD à objet défini, votre commission estime utile d’autoriser la rupture du contrat au dix-huitième mois, afin d’introduire un élément de souplesse supplémentaire.
 
@@ -325,7 +312,6 @@ Afin de sécuriser encore davantage, sur le plan juridique, la rupture conventio
 Sous réserve de l’adoption des amendements qu’elle vous soumet, votre commission vous demande d’adopter le projet de loi portant modernisation du marché du travail.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -348,7 +334,6 @@ Son paragraphe I propose une nouvelle rédaction du premier alinéa de l’artic
 [^1]: 1 Ce projet de loi est le premier à viser le code du travail uniquement dans sa rédaction issue de l’ordonnance n° 2007-329 du 12 mars 2007, relative au code du travail (partie législative). Cette nouvelle version du code entre en vigueur le 1er mai 2008.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Dans sa rédaction actuelle, le premier alinéa de cet article dispose que « le contrat de travail est conclu pour une durée indéterminée ». Une fois ce principe posé, la suite de l’article indique que, par exception, le contrat de travail peut être conclu pour une durée déterminée, dans les conditions prévues par le code.
 
@@ -371,7 +356,6 @@ L’employeur communique au comité d’entreprise les mêmes informations que c
 Le 3° impose ensuite les mêmes obligations d’information du CE aux entreprises de plus de trois cents salariés.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 La loi impose déjà à l’employeur de communiquer au CE le nombre de CDD et de contrats d’intérim dans l’entreprise ainsi que les motifs qui l’ont conduit à recourir à ces contrats. La nouveauté réside donc seulement dans l’obligation qui lui est faite désormais de donner aussi des indications sur l’année à venir.
 
@@ -398,7 +382,6 @@ La première partie de cet article a une portée essentiellement politique : il 
 La deuxième partie de l’article a une portée normative plus affirmée, mais ne modifie que légèrement le droit en vigueur. En améliorant l’information des représentants du personnel sur le recours aux contrats précaires, elle devrait toutefois favoriser un dialogue constructif avec le chef d’entreprise susceptible, éventuellement, de limiter le recours à ces contrats.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Votre commission approuve par ailleurs la décision, prise par le Gouvernement après concertation, de prévoir une information sur le recours aux CDD et à l’intérim sans distinguer selon les cas de recours à ces contrats, considérant qu’elle répond à un juste souci de simplicité et de complète information.
 
@@ -423,7 +406,6 @@ La loi ne limite pas la durée de la période d’essai que peut accomplir un sa
 Pour les CDD, le code du travail limite la durée de la période d’essai : elle ne peut excéder une durée calculée à raison d’un jour par semaine, dans la limite de deux semaines, lorsque la durée prévue du contrat est inférieure à six mois, et d’un mois dans les autres cas.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Pendant la période d’essai, chacune des parties a la faculté de rompre à tout moment le contrat de travail, sans formalisme. Le droit du licenciement ne s’applique pas et l’employeur n’a donc pas à fournir de motif s’il prend l’initiative de la rupture. Le respect d’un délai de préavis ne peut non plus être exigé. Le juge contrôle seulement que la rupture du préavis n’est ni discriminatoire ni abusive.
 
@@ -464,7 +446,6 @@ L’article L. 1221-19 fixe la durée maximale de la période d’essai par cat�
 - quatre mois pour les cadres.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Le projet de loi se distingue de l’ANI en ce qu’il ne fixe pas de durée minimale à la période d’essai. Il sera donc possible de prévoir une durée plus courte par la voie conventionnelle ou contractuelle.
 
@@ -487,7 +468,6 @@ L’article L. 1221-23 envisage le cas où un jeune stagiaire en entreprise est 
 Il s’applique aux seuls stages intégrés à un cursus pédagogique et réalisés lors de la dernière année d’étude. Il prévoit que la durée du stage est alors déduite de la période d’essai, sans que cela ait pour effet de réduire celle-ci de plus de la moitié, sauf si un accord collectif prévoit des stipulations plus favorables.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 L’article L. 1221-24 détermine la durée du délai de prévenance applicable en cas de rupture du contrat en cours ou au terme de la période d’essai à l’initiative de l’employeur.
 
@@ -512,7 +492,6 @@ L’Assemblée a enfin adopté un amendement rédactionnel de la commission.
 L’adoption de cet article devrait avoir pour effet d’augmenter, en moyenne, la durée de la période d’essai effectuée par les salariés. Sa portée sera toutefois différenciée selon les branches, dans la mesure où celles-ci prévoient aujourd’hui des durées variables pour la période d’essai.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 L’allongement de la période d’essai a été accepté par les syndicats signataires de l’accord qui estiment, contrairement à ce qu’une analyse trop rapide pourrait laisser penser, qu’il ne sera pas facteur de précarité supplémentaire pour les salariés.
 
@@ -529,7 +508,6 @@ Enfin, elle propose de préciser dans le texte que la possibilité de renouveler
 ## Votre commission vous demande d’adopter cet article ainsi amendé.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Article 3 (art. L. 1226-1 du code du travail) Ancienneté requise pour bénéficier de l’indemnisation conventionnelle de la maladie
 
@@ -562,7 +540,6 @@ Votre commission approuve cette disposition qui contribuera à améliorer la cou
 ## Elle vous demande d’adopter cet article sans modification.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Article 4 (art. L. 1232-1, L. 1233-2, L. 1234-9 et L. 1234-20 du code du travail)
 
@@ -587,7 +564,6 @@ Conformes au souhait des partenaires sociaux de réaffirmer l’obligation de mo
 Le 3° tend à réduire l’ancienneté requise pour bénéficier d’une indemnité de licenciement. L’article L. 1234-9 du code du travail prévoit actuellement qu’un salarié doit compter deux ans d’ancienneté, au service du même employeur, pour avoir droit à cette indemnité. Il est proposé de ramener cette durée à un an.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Il est également proposé de supprimer le deuxième alinéa du même article L. 1234-9, qui dispose que le taux de l’indemnité de licenciement est différent selon que le motif du licenciement est économique ou personnel.
 
@@ -610,7 +586,6 @@ Il est proposé de rétablir le caractère libératoire du reçu pour solde de t
 Outre un amendement rédactionnel, l’Assemblée a adopté un amendement des députés Jean-Pierre Decool, Bernard Gérard, Françoise Hostalier, Marc-Philippe Daubresse, Jacques Remiller, Alain Suguenot et Philippe Martin (Marne) qui précise que le reçu pour solde de tout compte doit être dénoncé par écrit et en étant motivé. Cet amendement a été adopté malgré l’avis défavorable de la commission et du Gouvernement, qui ont fait valoir que l’article D. 1234-8 du code du travail dispose déjà que le reçu pour solde de tout compte ne peut être dénoncé que par lettre recommandée.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 ## III - La position de votre commission
 
@@ -625,7 +600,6 @@ Votre commission est peu convaincue par l’ajout de l’Assemblée nationale. D
 ## Votre commission vous propose donc d’amender le texte en ce sens et vous demande d’adopter cet article ainsi modifié.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Article 5 (art. L. 1237-11 à L. 1237-16 nouveaux du code du travail,
 
@@ -648,7 +622,6 @@ La rupture amiable est cependant peu utilisée, d’abord parce que l’absence 
 Le paragraphe I complète l’article L. 1231-1 du code du travail qui dispose que « le contrat de travail à durée indéterminée peut être rompu à l’initiative de l’employeur ou du salarié » pour préciser qu’il peut être rompu « d’un commun accord ».
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Le paragraphe II insère une nouvelle section dans le chapitre VII du titre III de la livre II de la première partie du code du travail. Ce chapitre, qui intervient après ceux consacrés au licenciement et à la rupture du CNE, est relatif aux « autres modes de rupture », à savoir la démission et le départ en retraite. Cette nouvelle section, intitulée « rupture conventionnelle » compte six articles.
 
@@ -673,7 +646,6 @@ L’article L. 1237-13 précise le contenu de la convention de rupture.
 Elle détermine les conditions de la rupture, notamment le montant de l’indemnité versée au salarié (dénommée « indemnité spécifique de rupture conventionnelle »). Cette indemnité, négociée entre l’employeur et le salarié, ne peut être inférieure à celle versée en cas de licenciement.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Elle fixe ensuite la date de la rupture du contrat de travail. Elle intervient au plus tôt le lendemain du jour de l’homologation de la convention par l’autorité administrative. Cette procédure d’homologation est définie à l’article L. 1237-14 présenté ci-après.
 
@@ -696,7 +668,6 @@ Ces salariés bénéficient d’un régime protecteur contre le licenciement, de
 [^1]: 1 Cela signifie que l’on ne distingue pas entre les jours ouvrés et les jours de repos. Une semaine comprend ainsi sept jours calendaires.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Le projet de loi propose, d’une part, d’autoriser la rupture conventionnelle du contrat de travail de ces salariés, d’autre part, de les faire bénéficier, dans cette hypothèse, d’une protection identique à celle applicable en cas de licenciement. La rupture conventionnelle ne pourra prendre effet, au plus tôt, que le lendemain du jour où l’autorisation aura été accordée par l’inspecteur du travail.
 
@@ -717,7 +688,6 @@ Le PSE, anciennement dénommé plan social, a pour objet d’éviter les licenci
 [^1]: 1 Cf. arrêt Perrier du 21 juin 1974, Cass. ch.mixte : « les dispositions législatives soumettant (…) à la décision conforme de l’inspecteur du travail le licenciement des salariés légalement investis de fonctions représentatives ont institué, au profit de tels salariés et dans l’intérêt de l’ensemble des travailleurs qu’ils représentent, une protection exceptionnelle et exorbitante du droit commun qui interdit par suite à l’employeur de poursuivre par d’autres moyens la résiliation du contrat de travail ».
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Là encore, les départs négociés dans le cadre du PSE ne sont pas soumis à la procédure définie par le présent article, étant entendu qu’ils sont déjà encadrés par les dispositions du PSE.
 
@@ -740,7 +710,6 @@ Il propose à cette fin de modifier les articles L. 242-1 du code de la sécurit
 [^1]: 1 Son montant est de 33 276 euros par an en 2008. La limite est ainsi fixée à 199 656 euros (33 276 fois 6). 2 L’indemnité de départ en retraite est soumise à l’impôt sur le revenu avec un abattement de 3 050 euros.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Le régime fiscal et social ainsi défini est plus rigoureux que celui proposé par les partenaires sociaux. Dans l’ANI, en effet, l’indemnité n’était assujettie ni aux prélèvements fiscaux ni aux prélèvements sociaux, ce qui aurait conduit au passage à rétablir de facto le dispositif de cessation anticipée d’activité baptisé « départ négocié en commun avec l’accord de l’employeur », supprimé par l’article 16 de la loi de financement de la sécurité sociale pour 2008.
 
@@ -761,7 +730,6 @@ La rupture conventionnelle du contrat de travail est la pierre angulaire de la m
 Le licenciement donne lieu assez fréquemment à des recours en justice : un quart des licenciements pour motif personnel sont contestés devant les prud’hommes ; 90 % des litiges du travail portent sur la contestation de la rupture du contrat de travail et 64 %, plus spécifiquement, sur la contestation du motif de licenciement1. Cette abondance du contentieux reflète un climat de défiance dans les entreprises qu’il convient d’essayer de dépasser. La crainte de se retrouver devant le juge, et d’être éventuellement condamné, paralyse souvent les décisions d’embauche des chefs d’entreprise. Pour favoriser l’emploi, il est donc souhaitable de « sécuriser » la fin de la relation de travail, ce que permet la rupture conventionnelle.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Les organisations syndicales ont veillé à ce que les droits des salariés soient préservés : la possibilité pour le salarié de se faire assister, l’existence d’un délai de rétractation, le contrôle opéré par l’administration, l’obligation de verser une indemnité au moins égale à l’indemnité de licenciement constituent autant de garanties. La « sécurisation » juridique de la rupture devrait donc bénéficier aussi au salarié, dont il n’est pas sûr qu’il ait toujours intérêt à s’engager dans des procédures judiciaires longues, coûteuses et au résultat aléatoire.
 
@@ -774,7 +742,6 @@ Votre commission vous propose également de compléter le texte pour prévoir qu
 [^1]: 1 Ces données, qui portent sur l’année 2003, sont tirées du rapport « Le droit du travail en perspective contentieuse, 1993-2004 » par Brigitte Munoz-Perez et Evelyne Serverin, novembre 2005. 2 Voir le rapport n° 72 (2007-2008) d’Alain Vasselle sur le projet de loi de financement de la sécurité sociale pour 2008. Tome VI – Examen des articles – pages 57 à 62.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Votre commission vous propose enfin de corriger une erreur d’imputation qui rend peu compréhensible un des amendements adoptés par l’Assemblée nationale et d’adopter un amendement rédactionnel tendant à faire figurer la disposition relative au droit des salariés aux allocations chômage dans la partie du code consacrée à l’assurance chômage.
 
@@ -805,7 +772,6 @@ Cet accord de branche ou d’entreprise définit :
 - les conditions dans lesquelles ces salariés ont priorité d’accès aux emplois en contrat à durée indéterminée dans l’entreprise.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Ce nouveau contrat est soumis aux dispositions applicables au CDD de droit commun, figurant au titre IV du livre II de la première partie du code du travail (articles L. 1241-1 à L. 1248-11), sous réserve des dispositions spécifiques prévues par le présent article.
 
@@ -840,7 +806,6 @@ Etabli par écrit, le CDD à objet défini comporte obligatoirement :
 - une clause mentionnant la possibilité de rupture à la date anniversaire de la conclusion du contrat par l’une ou l’autre partie pour un motif réel et sérieux et le droit, dans ce cas, à une indemnité de rupture égale à 10 % de la rémunération totale brute du salarié.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Le dispositif proposé présente un caractère expérimental : le CDD à objet défini est institué pour une durée de cinq ans à compter de la publication de la loi. A l’expiration de ce délai, le Gouvernement présentera un rapport au Parlement, après concertation avec les partenaires sociaux et consultation de la commission nationale de la négociation collective (CNNC)1, sur les conditions d’application de ce contrat et son éventuelle pérennisation.
 
@@ -859,7 +824,6 @@ Les types de contrats existants ne permettent pas de répondre de manière satis
 [^1]: 1 Créée par la loi du 13 novembre 1982, la CNNC comprend : le ministre chargé du travail ou son représentant, qui en assure la présidence ; le ministre chargé de l'agriculture ou son représentant ; le ministre chargé de l'économie ou son représentant ; le président de la section sociale du Conseil d'Etat ; en nombre égal, des représentants des organisations syndicales de salariés les plus représentatives sur le plan national, d'une part, et des représentants des organisations d'employeurs les plus représentatives sur le plan national, dont les représentants des agriculteurs et des artisans, et des entreprises publiques, d'autre part. La CNNC est notamment chargée d’émettre un avis sur les projets de lois et de décrets relatifs aux relations individuelles et collectives de travail et sur l’extension des accords collectifs.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Les nombreuses garanties qui entourent le recours à ce nouveau CDD devraient permettre d’éviter qu’il ne soit utilisé dans des conditions préjudiciables au salarié. Créé à titre expérimental, il fera en outre l’objet d’un bilan qui permettra d’apporter, le cas échéant, les correctifs nécessaires.
 
@@ -882,7 +846,6 @@ Lorsqu’un salarié est déclaré inapte par le médecin du travail à reprendr
 Il est ici proposé de créer un fonds de mutualisation, abondé par des contributions des employeurs, ayant pour vocation de verser ces indemnités pour le compte des employeurs qui auront souscrit auprès de lui cette garantie. Les employeurs qui n’auront pas contribué à ce fonds continueront à prendre en charge directement ces indemnités.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Il est prévu de confier la gestion de ce fonds à l’association mentionnée à l’article L. 3253-14 du code du travail, c’est-à-dire à l’association pour la garantie des salaires (AGS).
 
@@ -905,7 +868,6 @@ Cet article répond à une préoccupation exprimée par les plus petites entrepr
 ## Pour ces motifs, votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Article 8 (art. L. 1251-60 nouveau et L. 8241-1 du code du travail)
 
@@ -934,7 +896,6 @@ La pratique du portage salarial pose cependant de sérieux problèmes juridiques
 [^1]: 1 Cf. Semaine sociale Lamy, supplément n° 1332, 10 décembre 2007, p. 4.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Sa légalité est souvent contestée devant les tribunaux, généralement pour l’un des motifs suivants1 :
 
@@ -955,7 +916,6 @@ Conscients que l’activité de portage est souvent considérée « comme entach
 [^1]: 1 Le développement qui suit s’appuie sur l’article intitulé « Pour un encadrement des pratiques de portage salarial » par Lise Casaux-Labrunée, professeur à l’université de Toulouse I, paru dans le même supplément de la Semaine sociale Lamy, p. 99. 2 Rappelons que le droit est régi par un principe d’indisponibilité des qualifications : il ne suffit pas qu’un contrat soit qualifié par ses signataires de « contrat de travail » pour qu’il soit automatiquement reconnu comme tel par les tribunaux ; la qualification de contrat de travail repose sur de critères objectifs, notamment l’existence d’un lien de subordination. 3 Il est cependant quelque peu paradoxal d’affirmer que le portage est un outil de réinsertion professionnelle, alors qu’il repose sur le principe suivant lequel les salariés doivent trouver eux-mêmes leurs missions.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Pour ce faire, ils ont prévu de confier à la branche du travail temporaire le soin d’organiser, par accord collectif étendu, le portage salarial, en garantissant au porté le régime du salariat et la rémunération de sa prestation chez le client ainsi que de son apport de clientèle. La durée du contrat de portage ne devra pas excéder trois ans.
 
@@ -976,7 +936,6 @@ Le texte garantit en outre les droits de la personne portée sur son apport de c
 [^1]: 1 Certains travailleurs sont assimilés à des salariés, ce qui permet une application totale ou partielle du code du travail, sans qu’ils soient titulaires d’un contrat de travail ni soumis à un lien de subordination ; c’est le cas des gérants, des assistants maternels ou des conjoints de chef d’entreprise.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Cette disposition ne reprend pas exactement les termes de l’ANI, qui garantit au porté une rémunération pour son apport de clientèle, laissant ainsi la porte ouverte à une possible mutualisation des missions au sein de l’entreprise de portage en échange d’une rémunération.
 
@@ -1003,7 +962,6 @@ La décision des partenaires sociaux d’aborder la question du portage salarial
 Le sujet est d’autant plus compliqué que la dénomination de « portage salarial » recouvre aujourd’hui des réalités variées. Si certaines entreprises de portage ont un fonctionnement proche de celui d’une entreprise classique, d’autres se bornent à facturer les prestations du porté puis à le rétribuer.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Les indications données par le syndicat des entreprises de travail temporaire, Prisme1, à votre rapporteur suggèrent que le portage devrait finalement être organisé selon des modalités relativement proches de celles de l’intérim, sous réserve bien sûr que la négociation de branche qui doit intervenir confirme cette orientation.
 
@@ -1024,7 +982,6 @@ Le Sneps a conclu un accord avec plusieurs organisations syndicales pour organis
 [^1]: 1 Professionnels de l’intérim, services et métiers de l’emploi.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Pour votre commission, le choix de confier l’organisation du portage au secteur de l’intérim, outre qu’il correspond à la volonté des partenaires sociaux, se justifie par la nécessité de mobiliser, dans cette négociation, des moyens d’expertise importants, dont ne disposent peut-être pas encore les organisations des entreprises de portage. Mais il est indispensable d’associer le Sneps, la FENPS et l’UNPS aux discussions. Le ministre du travail, des relations sociales, de la famille et de la solidarité, Xavier Bertrand, a lu, lors des débats à l’Assemblée nationale, un courrier que lui a adressé Pierre Fonlupt, président de Prisme, dans lequel celui-ci s’engage à proposer aux trois fédérations qui regroupent les entreprises de portage, ainsi qu’à différents chefs d’entreprise de ce secteur, d’être associés à leurs travaux1.
 
@@ -1041,7 +998,6 @@ Enfin, elle vous propose une modification formelle tendant à ce que la section 
 Votre commission vous demande d’adopter cet article ainsi amendé. 1 Cf. J.O. Compte rendu intégral des débats, Assemblée nationale, deuxième séance du mercredi 16 avril 2008.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Article 9 (art. L. 1223-1 à L. 1223-4, L. 1236-1 à L. 1236-6, L. 5423-15 à L. 5423-17
 
@@ -1070,7 +1026,6 @@ La proposition de supprimer le CNE intervient à la suite de plusieurs décision
 Cette convention dispose qu’un salarié ne peut être licencié sans qu’il existe un motif valable de licenciement, lié à l’aptitude ou à la conduite du salarié ou fondé sur les nécessités du fonctionnement de l’entreprise (article 4). Elle prévoit également qu’un salarié ne peut être licencié pour un motif lié à sa conduite ou à son travail s’il n’a pas eu la possibilité de se défendre contre les allégations formulées (article 7).
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Saisi d’un recours déposé par un syndicat contre l’ordonnance, le Conseil d’Etat a jugé, dans une décision rendue le 19 octobre 2005, que le CNE était conforme à ces exigences car l’article 2 de la convention permet aux Etats membres d’exclure de son champ d’application les salariés qui effectuent une période d’essai ou qui n’ont pas l’ancienneté requise, à condition que la durée fixée soit raisonnable. Le Conseil d’Etat a estimé qu’en l’espèce, la durée de deux ans était raisonnable, eu égard à l’objectif poursuivi par le CNE de réduction rapide du chômage.
 
@@ -1081,7 +1036,6 @@ Dans une troisième phase, ce sont les cours d’appel qui ont été amenées à
 [^1]: 1 On ne voit pas très bien, à vrai dire, où est le paradoxe : si le licenciement est difficile, la décision de recrutement sera d’autant plus lourde de conséquences et l’employeur y réfléchira à deux fois avant de la prendre.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Enfin, c’est le Bureau international du travail (BIT), l’organe qui assure le secrétariat de l’OIT, qui a rendu son avis le 14 novembre 2007. Dans le rapport qu’il a adopté, le BIT considère que la période de consolidation de deux ans est d’une durée déraisonnable par rapport aux objectifs qu’elle poursuit et recommande que le CNE ne puisse être rompu en l’absence d’un motif valable.
 
@@ -1104,7 +1058,6 @@ Elle a également adopté un amendement de Francis Vercamer, sous-amendé par Do
 Compte tenu des développements qui précèdent, votre commission se prononce aujourd’hui clairement en faveur de la suppression du CNE. Cette décision est motivée, pour une part, par des considérations de droit : le CNE est frappé d’une très grande insécurité juridique qui rend hasardeuse la signature de nouveaux contrats. Mais elle est motivée également par des considérations plus politiques.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Après la crise du CPE au printemps 2006, la décision de supprimer le CNE marque l’échec, sans doute durable, d’une tentative de réforme du droit du licenciement qui visait à le transformer en un mécanisme purement indemnitaire, assorti d’une taxe. Cette tentative n’a manifestement pas été comprise par l’opinion publique et a été vigoureusement combattue par les syndicats. En particulier, la remise en cause de l’obligation de motivation du licenciement, introduite dans le droit en 1973, a été perçue comme une régression portant atteinte à un droit essentiel du salarié, celui d’être informé des raisons qui conduisent l’employeur à envisager son licenciement et de pouvoir ensuite en discuter avec lui.
 
@@ -1119,7 +1072,6 @@ Bien que sensible à cette préoccupation, votre commission estime que le mainti
 [^1]: 1 Cf. le rapport de Pierre Cahuc et Francis Kramarz, « De la précarité à la mobilité : vers une sécurité sociale professionnelle », décembre 2004. 2 Cf. l’audition de Georges Tissié, directeur des affaires sociales de la CGPME p. 66.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Article 10 Application à Mayotte
 
@@ -1144,7 +1096,6 @@ La situation économique et sociale de Mayotte incite à procéder à des adapta
 ## Votre commission vous demande donc d’adopter cet article sans modification.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -1165,7 +1116,6 @@ Le texte façonne un nouvel équilibre entre flexibilité et sécurité selon le
 - l’article 4 réaffirme l’obligation de motiver tous les licenciements, ce qui a pour corollaire l’abrogation du contrat « nouvelles embauches » (CNE), qui est déjà abrogé dans les faits puisque les cours d’appel de Bordeaux et Paris puis le Bureau international du travail (BIT) ont condamné l’absence de motivation de la rupture pendant les deux premières années ;
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 rappelant qu’il s’agit de la première condamnation de la France par le BIT, le ministre a estimé que cette affaire confirme la nécessité de toujours demander le point de vue des partenaires sociaux avant de prendre une décision ; il a indiqué sur ce point la position de la CGPME, qui a encouragé ses adhérents à signer des CNE et qui a le sentiment que la parole de l’Etat a été trahie ;
 
@@ -1186,7 +1136,6 @@ M. Pierre Bernard-Reymond, rapporteur, a d’abord souhaité connaître le jugem
 Puis il a demandé au ministre s’il regrette que certains points abordés dans le document d’orientation que le Premier ministre avait adressé aux partenaires sociaux pour lancer les négociations ne figurent pas dans l’ANI. Doit-on, en particulier, déplorer que l’hypothèse d’un contrat de travail unique n’ait pas été véritablement explorée, les partenaires sociaux ayant au contraire décidé de créer un nouveau type de CDD ? Ou faut-il considérer qu’une multiplicité de formes de contrats de travail va dans le sens d’une plus grande flexibilité et fluidité du marché du travail ?
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Il a ensuite souhaité savoir si la nouvelle procédure d’homologation de la rupture conventionnelle entraînera une surcharge de travail importante pour les directions départementales du travail, si elles auront les moyens d’y faire face et comment il serait possible d’associer les fédérations qui regroupent les entreprises de portage salarial à la négociation de l’accord confié à la branche de l’intérim.
 
@@ -1199,7 +1148,6 @@ Le ministre a ensuite déclaré que le sujet du contrat de travail unique ne lui
 En ce qui concerne les moyens des directions départementales du travail, M. Xavier Bertrand, ministre du travail, des relations sociales, de la famille et de la solidarité, a rappelé que le plan de modernisation de l’inspection du travail, engagé par le précédent ministre Gérard Larcher, s’accompagne d’un renforcement des moyens de l’inspection du travail, sept cents créations de postes étant prévues en quatre ans. Il a souligné, non sans ironie, que la décision des partenaires sociaux de confier l’homologation à la direction départementale du travail témoigne de leur part d’une confiance retrouvée dans l’administration.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Au sujet du portage salarial, il a rappelé avoir fait état à l’Assemblée nationale d’un échange de courriers avec Prisme, qui est le syndicat des entreprises du travail temporaire. Prisme s’est engagé à négocier un cadre conventionnel qui permette aux sociétés de portage actuelles de poursuivre leur activité.
 
@@ -1214,7 +1162,6 @@ Après avoir indiqué que ce projet de loi pose, en toile de fond, la question d
 M. Xavier Bertrand, ministre du travail, des relations sociales, de la famille et de la solidarité, a répondu que les délégués du personnel pourront tout à fait assister les salariés lors de l’entretien préalable à la rupture conventionnelle et souligné que la procédure définie par l’ANI vise précisément à rétablir une certaine égalité entre employeur et salarié.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Il est exact que toutes les stipulations de l’ANI ne figurent pas nécessairement dans la loi puisque certaines d’entre elles sont d’application directe tandis que d’autres seront mises en œuvre par des négociations ultérieures ou par décret. Une fois que ces négociations auront abouti et que les décrets seront publiés, il sera possible de porter un jugement d’ensemble sur les progrès accomplis en matière de flexisécurité.
 
@@ -1227,7 +1174,6 @@ Sur la question du montant des indemnités de licenciement, M. Xavier Bertrand, 
 Il a ensuite insisté sur sa détermination à faire aboutir un certain nombre de négociations en cours, citant notamment celles sur l’égalité salariale entre les femmes et les hommes et sur la pénibilité au travail. Concernant l’égalité salariale, il a rappelé avoir convoqué une conférence sur ce sujet et a indiqué que des sanctions financières seront appliquées après 2009 si le principe d’égalité n’est pas respecté. La pénibilité au travail est également un problème auquel il est très attentif puisqu’il est à l’origine, en tant que rapporteur du projet de loi sur la réforme des retraites de 2003, de l’amendement qui a conduit les partenaires sociaux à ouvrir une négociation sur cette question. La négociation a pris du retard, en partie parce que les partenaires sociaux ont souhaité d’abord traiter la question de l’emploi des seniors, mais aussi en raison de la complexité intrinsèque du sujet : comment définir les métiers pénibles ? Faut-il laisser les salariés qui occupent des emplois pénibles partir plus tôt en retraite ou faut-il faire porter l’effort sur l’amélioration des conditions de travail ? Il est vrai, cependant, que le dossier s’est enlisé dans la période récente et qu’il convient d’y remédier : si la prochaine réunion entre patronat et syndicats, prévue le mois prochain, n’aboutit pas à un accord, l’Etat prendra alors ses responsabilités.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 M. Nicolas About, président, a demandé au ministre de préciser sa position sur l’assistance du salarié par un avocat.
 
@@ -1238,7 +1184,6 @@ M. Xavier Bertrand, ministre du travail, des relations sociales, de la famille e
 Mme Marie-Thérèse Hermange est revenue sur la question du rôle du Parlement dans ce contexte de renouveau de la démocratie sociale, pour estimer qu’il lui appartient désormais de développer sa fonction de contrôle, comme la commission l’a fait récemment sur la question de la mise en œuvre de la convention Aeras (s’assurer et emprunter avec un risque aggravé de santé).
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 ## II. AUDITIONS DU MERCREDI 9 AVRIL 2008
 
@@ -1255,7 +1200,6 @@ Le projet de loi reflète de manière satisfaisante, à son sens, l’état d’
 M. Pierre Bernard-Reymond, rapporteur, a souhaité que le Parlement respecte l’esprit de la négociation et s’est félicité de la conclusion de cet accord, qui témoigne du renforcement du dialogue social. Il a ensuite demandé quel sera l’impact de la fixation d’une durée maximale de la période d’essai, compte tenu de la grande diversité des pratiques selon les branches, et si les directions départementales du travail, de l’emploi et de la formation professionnelle auront les moyens d’instruire les demandes d’homologation de la rupture conventionnelle dans le délai de deux semaines qui leur serait imparti. Il a également souhaité savoir si la décision de signer l’accord avait donné lieu à de longs débats au sein de FO et s’il est possible de connaître les points essentiels qui ont dissuadé un des cinq syndicats représentatifs de l’approuver.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 M. Serge Legagnoa a confirmé que la durée de la période d’essai est très variable selon les branches, mais aussi selon les métiers. Si elle est limitée à quinze jours dans quelques métiers de la métallurgie, elle peut atteindre six mois renouvelables pour certains cadres. Dans ce contexte, FO souhaite que les branches assument leurs responsabilités et négocient la durée de la période d’essai dans le respect des plafonds légaux.
 
@@ -1272,7 +1216,6 @@ Mme Catherine Procaccia a rappelé que, lors de l’examen du projet de loi de m
 M. Serge Legagnoa a estimé que ce texte est cependant différent des précédents, dans la mesure où il ouvre une nouvelle phase dans l’histoire du dialogue social. Sur le CDD à objet défini, FO n’était pas à l’initiative de cette mesure et l’accord a été trouvé sur ce point dans les toutes dernières minutes de la discussion. Il a redouté qu’il n’entraîne un surcroît de précarité, dans les secteurs du conseil ou de l’informatique notamment. Il a toutefois insisté sur le caractère expérimental de ce dispositif, qui donnera lieu à un bilan dans quelques années. Sur le portage salarial, le projet de loi marque une première étape ; il a déclaré n’être pas opposé à ce que cette nouvelle forme de la relation de travail soit expérimentée, à condition que les risques dont elle est porteuse soient maîtrisés.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Mme Catherine Procaccia a rappelé que le portage salarial est distinct de l’intérim et qu’il s’adresse surtout à des seniors en recherche d’emploi, qui trouvent eux-mêmes des missions auprès d’entreprises clientes avant d’être embauchés comme salariés par une entreprise de portage. Elle s’est étonnée que l’ANI prévoie de confier à la branche de l’intérim le soin de négocier la convention collective du portage salarial, alors qu’un accord a déjà été signé par des organisations représentatives du secteur.
 
@@ -1287,7 +1230,6 @@ M. Pierre Bernard-Reymond, rapporteur, a indiqué que le projet de loi doit, pou
 M. Alain Lecanu a indiqué que les partenaires sociaux ont voulu harmoniser les pratiques en matière de période d’essai, qui varient beaucoup selon les branches. Il a estimé que la durée retenue pour les cadres est proche de celles pratiquées actuellement et a rappelé que les branches pourront toujours négocier dans le respect des dispositions légales.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Sur la rupture conventionnelle du contrat de travail, il lui est difficile d’apprécier si les directions départementales du travail auront les moyens d’effectuer le contrôle qui leur est imparti. Pour sa part, la CGC était favorable à une homologation par le bureau de conciliation du conseil de prud’hommes. Un recours devant les prud’hommes sera d’ailleurs toujours possible une fois que l’homologation aura été accordée ou refusée par l’administration. Il sera utile de procéder à un bilan pour s’assurer que l’homologation n’est pas trop souvent acquise en raison du défaut de réponse de l’administration dans le délai prescrit.
 
@@ -1302,7 +1244,6 @@ Mme Annie David s’est déclarée sceptique quant à la possibilité de créer 
 Sur la question du portage salarial, M. Alain Lecanu a précisé que le projet de loi se contente de reprendre les termes de l’accord des partenaires sociaux, qui confie à la branche de l’intérim le soin d’organiser ce secteur. Concernant le CDD à objet défini, il a indiqué que la CGC avait proposé qu’il soit également ouvert aux techniciens qualifiés, qui travaillent sur les mêmes projets que les cadres et les ingénieurs, et a considéré qu’un éventuel élargissement du public visé pourrait être examiné au terme de l’expérimentation. Il s’est dit persuadé que ce nouveau contrat réduirait en réalité la précarité des salariés concernés, dans la mesure où il n’est pas rare aujourd’hui que des salariés soient embauchés pour un projet précis et soient licenciés au bout d’un an ou deux. Il a souligné que le salarié pourrait être embauché en CDI à l’issue de son contrat et qu’il percevrait, à défaut, une indemnité équivalant à celle prévue en fin de CDD.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 La commission a enfin procédé à l’audition de M. Eric Aubin, membre de la commission exécutive confédérale, et Mme Isabelle Depuydt, conseillère confédérale, de la Confédération générale du travail (CGT).
 
@@ -1319,7 +1260,6 @@ Ceci étant, elle considère que le projet de loi pourrait être amélioré sur 
 - l’allongement de la durée de la période d’essai est contestable, même si la loi ne fixe en la matière que des plafonds, ainsi que l’a rappelé le Conseil d’Etat. Il conviendrait de supprimer le dernier alinéa de l’article 2, qui contraint les branches à renégocier leur convention collective si elle prévoit des durées inférieures aux plafonds légaux, d’introduire dans la loi une définition de la période d’essai et de prendre en compte l’expérience antérieure du salarié pour en fixer la durée. Enfin, le renouvellement de la période d’essai ne devrait être possible que si la lettre d’engagement du salarié ou son contrat de travail le prévoit explicitement ;
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 - le champ d’intervention du fonds de mutualisation, dont la création est prévue à l’article 7, devrait être élargi afin qu’il puisse venir en aide aux salariés qui ne perçoivent temporairement aucune rémunération du fait d’une inaptitude causée par une maladie ou un accident d’origine non professionnelle.
 
@@ -1338,7 +1278,6 @@ Mme Catherine Procaccia a estimé que l’adoption des amendements proposés par
 Mme Annie David a rappelé que la CGT avait signé, en 2004, l’accord relatif à la formation professionnelle tout au long de la vie et a déploré que le Sénat eut ensuite adopté un amendement qui avait en partie dénaturé le compromis trouvé par les partenaires sociaux, ce qui ne les avait d’ailleurs pas conduits à ouvrir de nouvelles négociations. Puis elle a souhaité obtenir des précisions sur la proposition de la CGT relative à la durée de la période d’essai négociée dans les branches.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 M. Eric Aubin a rappelé que le dernier alinéa de l’article 2 impose aux branches de négocier, d’ici à la fin du mois de juin 2009, sur la durée de la période d’essai lorsque leur convention collective prévoit des durées inférieures aux plafonds prescrits par le projet de loi. Cette solution apparaît peu logique, puisqu’elle oblige à renégocier des dispositions qui sont déjà en conformité avec la loi.
 
@@ -1351,7 +1290,6 @@ M. Pierre Bernard-Reymond, rapporteur, a alors demandé si la CGT aurait signé 
 M. Eric Aubin a indiqué que cela n’est pas certain, dans la mesure où l’accord introduit beaucoup d’éléments de flexibilité et de sécurisation au bénéfice des entreprises, mais apporte en revanche bien peu d’avantages aux salariés.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 ## III. AUDITION DU MARDI 15 AVRIL 2008
 
@@ -1366,7 +1304,6 @@ M. Pierre Bernard-Reymond, rapporteur, a rappelé que le CNE a été jugé incom
 M. Georges Tissié a insisté sur le fait que la décision du BIT condamne seulement l’absence de motivation de la rupture du CNE pendant deux ans, sans remettre en cause les autres aspects de ce contrat. Dans la mesure où les partenaires sociaux sont d’accord pour motiver désormais les ruptures de CNE, il n’était pas nécessaire de prévoir une requalification de ces contrats en CDI. Comme il ne sera plus possible de signer de nouveaux CNE après la publication de la loi, cette forme de contrat aurait fini par disparaître d’elle-même au fil du temps.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Mme Annie David a demandé en quoi la requalification en CDI peut gêner les employeurs, sauf à imaginer qu’ils ont conclu des CNE avec l’intention de licencier leurs salariés au bout de deux ans, puisque le CNE est de toute façon assimilé à un CDI passé cette période de deux ans.
 
@@ -1391,7 +1328,6 @@ M. Pierre Bernard-Reymond, rapporteur, a demandé si cette question a donné lie
 M. Georges Tissié a indiqué que certains syndicats avaient proposé que les CNE en cours soient déclarés caducs ; la CGPME s’est opposée à cette proposition et a obtenu que l’accord se prononce sur la seule question de la motivation.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 M. Pierre Bernard-Reymond, rapporteur, a ensuite demandé si la création de la nouvelle période d’essai interprofessionnelle prévue par le projet de loi n’atténue pas quelque peu les effets de la suppression du CNE.
 
@@ -1410,7 +1346,6 @@ Puis M. Pierre Bernard-Reymond, rapporteur, a souhaité connaître la position d
 M. Georges Tissié a souligné que le portage salarial donne lieu à des débats sans fin, notamment parce qu’il recouvre des pratiques très diverses : certains portés sont couverts par l’assurance chômage, d’autres non ; certains sont dans une relation de subordination vis-à-vis de la société de portage, tandis que d’autres sont très indépendants. Soulignant que le projet de loi n’apporte pas de réponses à toutes les questions, il a rappelé que l’ANI prévoit que la branche de l’intérim sera chargée d’organiser le portage par voie d’accord. Il a souhaité que les accords conclus dans certaines branches, l’informatique par exemple, qui couvrent déjà une partie des portés, soient également pris en compte.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 En réponse à M. Paul Blanc, qui demandait si les écarts observés entre le projet de loi et l’ANI signé en janvier étaient de nature à modifier l’appréciation de la CGPME, M. Georges Tissié a indiqué qu’ils ne remettent pas en cause le jugement globalement positif porté par la CGPME, tant sur l’accord que sur le projet de loi.
 
@@ -1423,7 +1358,6 @@ Mme Annie David a cependant estimé que l’employeur aura toujours la faculté 
 M. Georges Tissié a réaffirmé que la rupture conventionnelle serait financièrement intéressante pour le salarié, à tel point que certains négociateurs se sont d’ailleurs inquiétés des conséquences de cette mesure sur les comptes de l’assurance chômage. Il a souhaité, en conclusion, que le Parlement modifie le moins possible le projet de loi portant modernisation du marché du travail.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 ## IV. AUDITIONS DU MERCREDI 16 AVRIL 2008
 
@@ -1440,7 +1374,6 @@ Puis Mme Laurence Laigo, secrétaire nationale de la CFDT, a évoqué les négoc
 M. Pierre Bernard-Reymond, rapporteur, s’est enquis du jugement global de la CFDT sur l’accord : s’agit-il d’un accord banal, d’un accord qui apporte des progrès substantiels, voire d’un accord historique, comme l’ont affirmé certains députés lors des débats à l’Assemblée nationale ? Il a rappelé qu’il existe déjà une trentaine de types de contrats de travail et demandé si les négociateurs avaient envisagé de rationaliser ces dispositifs avant de proposer la création d’une nouvelle catégorie de CDD. Puis il a souhaité savoir si la CFDT approuve la stipulation qui incite les partenaires sociaux à renégocier, d’ici au 30 juin 2009, les accords collectifs prévoyant une durée de la période d’essai inférieure aux nouveaux plafonds légaux. Il a également voulu connaître le sentiment de la CFDT sur la proposition, formulée par plusieurs syndicats, consistant à prévoir une intervention du bureau de conciliation du conseil de prud’hommes dans la procédure de rupture conventionnelle. Enfin, il s’est interrogé sur la manière dont le pouvoir de direction de l’employeur peut être concilié, dans les entreprises de portage salarial, avec la garantie des droits reconnus à la personne portée sur son apport de clientèle.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Après avoir qualifié de novateur l’ANI conclu le 11 janvier dernier, M. Marcel Grignard a souligné que cet accord ne sera utile que s’il modifie les rapports entre employeurs et salariés dans les centaines de milliers d’entreprises françaises.
 
@@ -1451,7 +1384,6 @@ La CFDT est favorable à la renégociation des accords qui prévoient une pério
 En ce qui concerne la rupture conventionnelle du contrat de travail, le projet de loi vise à garantir la liberté de consentement des parties. L’intervention d’un acteur extérieur à l’entreprise peut, de ce point de vue, s’avérer bénéfique. Si la CFDT a soutenu la proposition de faire intervenir le bureau de conciliation prud’homal, qui avait été suggérée au départ par d’autres syndicats, elle a fini par se rallier au compromis trouvé, qui prévoit une homologation de la rupture par la direction départementale du travail, de l’emploi et de la formation professionnelle (DDTEFP).
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Sur la question du portage salarial, il faut rappeler que des milliers de salariés travaillent actuellement pour des sociétés de portage, souvent dans la plus grande illégalité. Il s’agit souvent de seniors très qualifiés, arrivés en fin de carrière, mais aussi parfois de salariés beaucoup plus jeunes. La décision de confier à la branche de l’intérim le soin d’organiser ce secteur marque une première étape, qui devra être suivie par d’autres interventions législatives.
 
@@ -1468,7 +1400,6 @@ M. Marcel Grignard s’est déclaré en désaccord avec cette interprétation : 
 La CFDT a veillé tout au long de la négociation à donner aux salariés des leviers pour agir. Le recours au CDD à objet défini est ainsi subordonné à la conclusion d’un accord collectif. En encadrant la rupture conventionnelle, on apporte également aux salariés des garanties supplémentaires par rapport aux ruptures de gré à gré qui peuvent exister aujourd’hui.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 M. Pierre Bernard-Reymond, rapporteur, a demandé si la CFDT regrette qu’une importante centrale syndicale ne participe pas au mouvement de réforme en cours et si elle a l’espoir que cette organisation finisse par s’y rallier.
 
@@ -1485,7 +1416,6 @@ La CFTC a défendu la transférabilité du droit individuel à la formation (Dif
 L’allongement de la période d’essai ne constitue pas un recul, car le CDD et l’intérim sont aujourd’hui souvent détournés de leurs finalités par les employeurs et utilisés pour mettre à l’essai un salarié avant de l’engager en CDI. Les syndicats ont modéré les demandes des employeurs sur ce point : les organisations patronales avaient d’abord proposé que la durée de la période d’essai soit fixée, pour les cadres, à six mois, renouvelables trois fois, avec une possibilité de nouvelle prorogation si un accord collectif l’autorisait ! Un tel dispositif aurait conduit à la création de véritables « intermittents de l’emploi », alors que les entreprises ont besoin, au contraire, de salariés de mieux en mieux formés pour faire face à la mondialisation.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 L’obligation d’informer les institutions représentatives du personnel sur le recours à l’intérim et au CDD dans l’entreprise constitue une autre innovation de l’accord. La CFTC demande, traditionnellement, que les cotisations à l’assurance chômage soient modulées en fonction de la durée des contrats de travail dans l’entreprise. Il est indispensable, pour ce faire, d’obtenir une cartographie des pratiques des entreprises.
 
@@ -1504,7 +1434,6 @@ Au sujet du CDD à objet défini, la CFTC tenait à ce qu’il s’agisse d’un
 M. Pierre Bernard-Reymond, rapporteur, a souhaité connaître la position de la CFTC sur la disposition  du projet de loi qui conduit à renégocier les accords collectifs lorsque la durée de la période d’essai est inférieure aux nouveaux plafonds légaux. Puis il a demandé si la CFTC est favorable à l’intervention de la DDTEFP dans la procédure de rupture conventionnelle du contrat de travail et s’il serait judicieux d’indiquer à l’administration qui, de l’employeur ou du salarié, est à l’origine de la rupture. Il a ensuite voulu savoir si la décision de créer le CDD à objet défini a été précédée d’une évaluation des contrats existants et si certains contrats peu utilisés pourraient être supprimés. Enfin, il s’est interrogé sur l’incidence que pourrait avoir le développement du portage salarial sur les comptes de l’assurance chômage.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Mme Catherine Procaccia a fait observer que si le projet de loi prévoit de réduire la durée la période d’essai des salariés qui ont déjà effectué un stage dans l’entreprise, il est surprenant qu’aucune disposition analogue n’existe pour les salariés précédemment en apprentissage ou ayant effectué une formation en alternance dans l’entreprise.
 
@@ -1523,7 +1452,6 @@ Mme Gabrielle Simon a insisté sur le rôle des syndicats qui peuvent soutenir l
 Evoquant la multiplicité des contrats de travail, elle a estimé qu’il est sans doute possible d’apporter quelques simplifications, mais a jugé irréaliste la perspective d’un contrat de travail unique. La CFTC n’a pas été à l’origine du CDD à objet défini, qui répond à une demande patronale, mais elle a insisté, durant la négociation, pour que la durée de ce contrat soit au moins de dix-huit mois alors que les organisations patronales souhaitaient qu’il puisse être rompu à la date anniversaire de sa conclusion.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Répondant à Mme Catherine Procaccia, elle a indiqué que l’apprentissage et les formations en alternance ne sont pas pris en compte parce que les syndicats n’ont pas obtenu gain de cause sur ce point.
 
@@ -1534,7 +1462,6 @@ M. Pierre Bernard-Reymond, rapporteur, a fait observer que le projet de loi pré
 Mme Gabrielle Simon a répondu que les syndicats se sont fermement opposés à toute possibilité de rupture au bout de douze mois. La durée de dix-huit mois qui a été retenue correspond à la durée maximale d’un CDD aujourd’hui. La rupture n’est donc possible qu’à la date du deuxième anniversaire de la conclusion du contrat.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 ## V. AUDITIONS DU MARDI 29 AVRIL 2008
 
@@ -1549,7 +1476,6 @@ Rappelant qu’il existe aujourd’hui trente-huit types de contrats de travail,
 M. Dominique Tellier a souligné que le fait d’établir un état des lieux lors des négociations entre partenaires sociaux, conformément à une idée de Laurence Parisot, permet de dépassionner le débat. Cette pratique ne s’est d’ailleurs pas imposée sans peine, la tendance naturelle des organisations patronales et syndicales étant de présenter d’abord leurs revendications. Néanmoins, elle a prouvé son utilité et sera utilisée aussi souvent que possible, la possibilité d’établir un état des lieux commun constituant un signe de maturité des partenaires sociaux.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Les conventions collectives de certaines branches contiennent, sur la période d’essai, des stipulations élaborées dans les années 1950, qu’il n’a pas été possible de faire évoluer malgré leur inadaptation aux réalités contemporaines. Le passage par un accord interprofessionnel, puis par la loi, était donc souhaité par les partenaires sociaux pour débloquer cette situation. Par ailleurs, la disparition du contrat « nouvelle embauche » (CNE) a conduit naturellement à envisager une négociation sur la période d’essai.
 
@@ -1560,7 +1486,6 @@ En ce qui concerne le CNE, le Medef avait accepté, avant même la condamnation 
 Abordant la question du contrat unique, M. Dominique Tellier a estimé qu’il aurait constitué une réponse intéressante au problème des licenciements économiques collectifs mais tel n’était pas l’objet de la négociation. Il n’existe en réalité que deux grandes catégories de contrats, le contrat à durée indéterminée et le contrat à durée déterminée, certains CDD ouvrant droit au bénéfice de certaines aides dans le cadre de la politique de l’emploi. La mise en place d’un CDD à objet défini correspond au mode de fonctionnement de nombreuses entreprises qui sont déjà organisées en équipes de projet. Le Medef avait proposé la création d’un contrat à durée indéterminée de « projet » mais les syndicats ont préféré le recours au CDD, jugé plus protecteur. Le CDD à objet défini présente certes les mêmes rigidités qu’un CDD de droit commun mais pourra être signé pour une durée plus longue. Il est autorisé à titre expérimental et il faudra procéder à une évaluation pour empêcher toute dérive. De nombreuses applications sont possibles, par exemple pour concevoir un nouveau modèle automobile ou pour une mission à l’étranger.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Enfin, le portage salarial répond à un besoin social profond. A l’heure actuelle, ce mode d’organisation du travail se heurte à l’interdiction du prêt de main-d’œuvre et ne permet pas l’accès à l’assurance chômage. L’élaboration d’un cadre légal est nécessaire pour moraliser les pratiques douteuses de certaines entreprises, qui prélèvent parfois 20 % à 25 % de la rémunération de leurs salariés sans réelle contrepartie. Les partenaires sociaux ont confié à la branche de l’intérim le soin d’organiser le portage au motif que la relation triangulaire qui unit l’entreprise cliente, le salarié porté et l’entreprise de portage est proche de celle qui existe dans le travail temporaire.
 
@@ -1573,7 +1498,6 @@ M. Dominique Tellier a rappelé que le projet de loi ne reprend qu’une partie 
 Sur la période d’essai, le choix d’une durée plus courte reste possible, tant au niveau de la branche que dans le contrat individuel de travail. Il est en outre singulier d’expliquer que la période d’essai pourrait être utilisée comme une forme de CDD détourné, alors que les syndicats n’ont eu de cesse de dénoncer les abus dans l’usage du CDD et de l’intérim, qui seraient trop souvent utilisés comme des outils de prérecrutement. Par ailleurs, le projet de loi précise que la période d’essai a aussi pour vocation de permettre à l’employé d’apprécier si le poste qui lui a été confié lui convient.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Ensuite, la signature de plusieurs CDD à objet défini successifs n’est pas autorisée et tous les cadres et ingénieurs ne sont pas chargés de mener à bien des projets, certains étant affectés par exemple à une chaîne de production ce qui ne correspondrait pas à la notion de « projet ». La conclusion de CDD à objet défini est subordonnée à un accord collectif qui définira les besoins des entreprises auquel il répond. Ce contrat est conforme aux aspirations de beaucoup de jeunes salariés qui souhaitent accomplir des missions à l’étranger.
 
@@ -1584,7 +1508,6 @@ M. Nicolas About, président, a souligné que la rupture conventionnelle suppose
 M. Dominique Tellier a rappelé que cette procédure ne se substitue ni à la démission ni au licenciement et constitue un mode autonome de rupture.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 ## VI. EXAMEN DU RAPPORT
 
@@ -1599,7 +1522,6 @@ La rupture conventionnelle est la pierre angulaire du texte, puisqu’elle tradu
 Les partenaires sociaux ont ensuite souhaité qu’en matière de période d’essai, tous les salariés soient désormais couverts par des règles communes, définies au niveau interprofessionnel. Ils ont fixé, dans ce but, une durée maximale de la période d’essai, variable selon les catégories professionnelles, et un délai de prévenance, c’est-à-dire un délai minimum entre le moment où une des parties décide de rompre la période d’essai et le moment où cette rupture devient effective. Les accords collectifs existants qui prévoient une période d’essai plus longue que les nouveaux plafonds légaux continueront à s’appliquer, tandis que ceux qui prévoient des durées plus courtes cesseront de s’appliquer après le 30 juin 2009. L’intention des partenaires sociaux est clairement d’accroître la durée moyenne de la période d’essai, afin de dissuader certains employeurs d’utiliser le CDD ou l’intérim comme des outils de pré-recrutement et de favoriser l’embauche directe en CDI.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 La troisième disposition significative porte sur la création du CDD à objet défini. Il s’agit d’un nouveau type de CDD, qui a pour caractéristique d’arriver à échéance lorsque l’objet pour lequel il a été conclu est réalisé. Subordonné à la conclusion d’un accord de branche ou d’entreprise et signé pour une durée comprise entre dix-huit et trente-six mois, il est réservé aux cadres et ingénieurs. Il peut être rompu à la date anniversaire de sa conclusion, par l’une ou l’autre des parties, pour un motif réel et sérieux. Ce nouveau contrat fera l’objet d’une évaluation au bout de cinq ans.
 
@@ -1614,7 +1536,6 @@ La pratique actuelle du portage salarial pose cependant de sérieux problèmes j
 Le projet de loi « sécurise » sur le plan juridique le portage salarial, notamment en introduisant une dérogation à l’interdiction du prêt de main-d’œuvre illicite au profit de ces entreprises. Il propose également de confier l’organisation du portage à la branche de l’intérim, ce qui suscite les critiques compréhensibles des trois fédérations qui regroupent actuellement des entreprises de portage, en particulier celles du syndicat national des entreprises de portage salarial (Sneps) qui a déjà conclu un accord avec plusieurs syndicats représentatifs. Le syndicat des entreprises de travail temporaire, Prisme, s’est cependant engagé à associer ces trois fédérations à la négociation qu’il va conduire avec les syndicats de salariés.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Pour conclure, M. Pierre Bernard Reymond, rapporteur, a souhaité que la discussion parlementaire ne remette pas en cause les grands équilibres du texte, au risque de décourager les efforts entrepris par les organisations syndicales et patronales pour dégager des compromis.
 
@@ -1629,7 +1550,6 @@ MM. André Lardeux et Michel Esneu ont rappelé que la CGPME considère que la r
 Mme Raymonde Le Texier a dénoncé les effets pervers potentiels du CDD à objet défini qui précarise fortement les salariés en les contraignant à retrouver un nouveau projet tous les deux ou trois ans pour ne pas être au chômage. Elle a demandé des précisions concernant la possibilité de rompre le contrat à la date anniversaire de sa conclusion. Au sujet du CNE, elle a souligné que ce contrat a été jugé non conforme à la convention n° 158 de l’OIT selon laquelle toute rupture à l’initiative de l’employeur doit être motivée ; il existe peut-être d’ailleurs un risque que la rupture conventionnelle soit elle aussi jugée non conforme à cette convention, lorsque l’employeur prendra l’initiative de la rupture. Enfin, elle a jugé le dispositif de portage salarial complexe et a demandé si une entreprise ne pourrait pas avoir recours à ce dispositif, plutôt que de recruter un cinquantième salarié par exemple, pour échapper au déclenchement de certains seuils sociaux.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Mme Bernadette Dupont s’est interrogée sur l’utilité de prévoir un recours devant le conseil des prud’hommes après l’homologation de la rupture conventionnelle, dans la mesure où la direction départementale aura déjà effectué un contrôle préalable de la convention de rupture.
 
@@ -1644,7 +1564,6 @@ M. Pierre Bernard-Reymond, rapporteur, a rappelé que le portage salarial existe
 M. Nicolas About, président, a précisé que le Gouvernement souhaite, d’après les informations dont il dispose, que le projet de loi reste en l’état sur ce point et qu’une obligation de consultation ne serait acceptée qu’à titre de compromis.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 M. Pierre Bernard-Reymond, rapporteur, a ensuite souligné que l’équilibre entre la flexibilité apportée aux entreprises et la sécurité juridique bénéficiant aux salariés doit s’apprécier au regard de la totalité de l’accord et non pas simplement au vu du projet de loi qui n’en transpose qu’une partie. Cet accord n’aurait pas été approuvé par quatre syndicats représentatifs s’il ne comportait pas des avancées significatives pour les salariés. Il convient, plus généralement, de se féliciter des progrès récemment observés en matière de dialogue social et de relations du travail.
 
@@ -1663,7 +1582,6 @@ A l’article 1er (information des élus du personnel sur le recours aux contrat
 A l’article 2 (durée de la période d’essai), outre deux amendements rédactionnels, elle a adopté trois amendements, pour préciser que la possibilité de renouveler la période d’essai doit être stipulée dans le contrat de travail ou la lettre d’engagement du salarié, pour faire bénéficier les salariés en CDD du délai de prévenance créé au profit des salariés en CDI et pour réduire la durée de ce délai de prévenance quand le salarié a été présent moins de huit jours dans l’entreprise.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 La commission a adopté l’article 3 (ancienneté requise pour bénéficier de l’indemnisation conventionnelle de la maladie) sans modification.
 
@@ -1682,7 +1600,6 @@ La commission a adopté sans modification les articles 9 (abrogation du CNE) et 
 La commission a enfin adopté le texte ainsi amendé.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 # ANNEXE
 
@@ -1695,7 +1612,6 @@ LE PARCOURS EN EMPLOI Article 1 : Les contrats de travail Le contrat à durée i
 [^1]: 1 dans les entreprises qui en sont dotés.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 Dans les entreprises dépourvues de comité d’entreprise le chef d’entreprise communique, une fois par an, ces mêmes informations aux délégués du personnel1. Il appartient aux branches professionnelles, à l’occasion de la négociation annuelle obligatoire, de jouer pleinement leur rôle et de s’assurer, à partir du rapport prévu à l’article L. 132-12 du code du travail, qu’il est fait appel à ces types de contrats (CDD, intérim, temps partiel) de façon responsable et dans le respect de leur objet. En outre, s’agissant des contrats aidés, les parties signataires demanderont aux Pouvoirs Publics de procéder à une simplification et rationalisation des dispositifs existants.
 
@@ -1704,7 +1620,6 @@ Dans les entreprises dépourvues de comité d’entreprise le chef d’entrepris
 L’orientation professionnelle est un élément primordial pour toute personne qui est amenée à faire un choix, soit au cours de son cursus scolaire ou universitaire, en faveur d’un métier, soit au cours de sa vie professionnelle, pour améliorer sa situation ou se reconvertir. Elle doit être fondée sur une information concrète et facilement accessible, sur les secteurs d’activités, la diversité des métiers, les entreprises et les organisations, ainsi que sur la formation tout au long de la vie. Elle doit également prendre en compte les débouchés professionnels offerts par les différentes filières scolaires et universitaires. Cette information doit plus largement prendre en compte la situation du marché du travail et s’accompagner d’interventions plus systématiques de professionnels en activité, notamment de jeunes professionnels, dans les établissements d’enseignement, en liaison avec les chefs d’établissement, dans le cadre d’une amélioration des relations entre le monde de l’éducation et le monde de l’entreprise. Pour favoriser ce type d’action, les branches professionnelles examineront les modalités susceptibles d’êtres mise en œuvre pour faciliter l’intervention de professionnels dans les établissements d’enseignement. La qualité des informations disponibles participe à une meilleure information de tous les acteurs et par conséquent doit permettre de diminuer de façon significative le taux d’échec et les sorties sans diplôme ni qualification du système éducatif.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Pour atteindre ces objectifs, les partenaires sociaux diffuseront et valoriseront les informations disponibles, provenant notamment des observatoires prospectifs des métiers et des qualifications, concernant les différents secteurs d’activité et les métiers y afférents et leurs évolutions prévisibles, au besoin par la création d’un portail internet interprofessionnel qui s’appuiera sur les sites existants. Au-delà de ces dispositions, les parties signataires précisent en annexe les demandes qu’ils entendent présenter aux Pouvoirs Publics dans ce domaine. Article 3 : L’entrée des jeunes dans la vie professionnelle
 
@@ -1719,7 +1634,6 @@ c/ A l’issue d’un contrat de travail tout jeune de moins de 25 ans qui le so
 d/ Il est institué pour les jeunes de moins de 25 ans, involontairement privés d’emploi et ne remplissant pas les conditions de durées d’activité antérieure ouvrant l’accès aux allocations du régime d’assurance chômage, une prime forfaitaire servie par celui-ci. Les conditions d’accès, le montant de cette prime ainsi que les conditions dans lesquelles elle sera susceptible de s’imputer sur le montant des premiers droits aux allocations chômage ouverts à ses bénéficiaires après son versement, seront définies dans le cadre de la fixation des nouvelles règles d’attribution du revenu de remplacement servi par l’assurance chômage. (voir ci-après article 16).
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 e/ Accès au logement, aux transports et à la restauration Pour faciliter aux jeunes l’accès à la vie professionnelle, les partenaires sociaux, conscients des difficultés que rencontrent de plus en plus de jeunes en matière de logement, de transports et de restauration, demandent l’ouverture d’une concertation avec les Pouvoirs Publics pour rechercher les solutions adaptées à la nature des difficultés rencontrées et à la spécificité des bassins d’emploi concernés. Article 4 : La période d’essai
 
@@ -1732,7 +1646,6 @@ c/ Lorsqu’il est mis fin par l’employeur à la période d’essai prévue pa
  48 heures au cours du premier mois de présence,  2 semaines après 1 mois de présence,  1 mois après 3 mois de présence. Ce délai de prévenance ne peut avoir pour effet de prolonger la période d’essai au-delà des maxima prévus ci-dessus.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Lorsqu’il est mis fin à cette période d’essai par le salarié, celui-ci doit respecter un délai de prévenance de 48 heures.
 
@@ -1759,19 +1672,16 @@ Dans ce cadre, les branches professionnelles examineront si, pour tout ou partie
 Le développement des compétences des salariés constitue un élément déterminant pour leur évolution de carrière. Il contribue à l’atteinte de l’objectif visant à permettre à chaque salarié de progresser d’au moins un niveau de qualification au cours de sa vie professionnelle.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Le développement des compétences des salariés concourt également au maintien et à l’amélioration de la compétitivité des entreprises et de la situation de l’emploi. Les modes d’organisation du travail ont un rôle déterminant dans ces domaines. Pour permettre aux salariés d’être acteurs de leur déroulement de carrière et favoriser leur engagement dans le développement de leurs compétences et de leur qualification, il convient qu’ils puissent disposer d’outils susceptibles de les aider dans la construction de leur parcours professionnel. Une nouvelle prestation simple, dénommée bilan d’étape professionnel, destinée à inventorier de manière prospective et à périodicité régulière leurs compétences, doit être accessible aux salariés. Elle ne se cumule pas avec les différents dispositifs d’orientation et de bilan mis en place par l’accord national interprofessionnel du 5 décembre 2003 sur la formation tout au long de la vie professionnelle et par l’accord national interprofessionnel du 13 octobre 2005 relatif à l’emploi des seniors. Ce bilan d’étape professionnel doit aussi permettre aux intéressés d’évaluer leurs besoins de compétence et, s’ils le souhaitent, de les faire connaître lors des entretiens professionnels ainsi que, lorsqu’ils sont demandeurs d’emploi, à l’occasion de la mise en œuvre des dispositions de l’article 12 ci-après. Les partenaires sociaux détermineront, par avenant au présent accord, avant fin 2008, les conditions de mise en œuvre des dispositions ci-dessus, dont la périodicité du bilan d’étape professionnel. A cette occasion, ils veilleront à la cohérence des différents dispositifs d’orientation et de bilan. Article 7 : La formation professionnelle pour les salariés
 
 La formation tout au long de la vie professionnelle constitue un élément déterminant de la sécurisation des parcours professionnels. Articulée avec la gestion prévisionnelle des emplois et des compétences, elle doit permettre à chaque salarié d’être en mesure de développer, de compléter ou de renouveler sa qualification, ses connaissances, ses compétences et ses aptitudes, en participant à des actions de formation réalisées dans les conditions définies par l’accord national interprofessionnel du 5 décembre 2003. Les partenaires sociaux, dans le cadre du bilan en cours de l’accord interprofessionnel précité, s’assureront que les dispositions dudit accord permettent de progresser dans la réalisation de ces objectifs, en particulier pour ce qui est du développement des compétences transférables, du maintien et de l’amélioration de l’employabilité des salariés, et, au besoin, adapteront ces dispositions en conséquence.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 En ce qui concerne plus particulièrement la validation des acquis de l’expérience et le passeport formation, la formalisation des acquis en matière de compétences et de qualification doit contribuer, sous réserve de ne pas s’en tenir au simple constat de l’expérience passée, à favoriser l’évolution professionnelle des salariés. Les partenaires sociaux, dans le cadre du bilan en cours de l’accord interprofessionnel relatif à la formation tout au long de la vie professionnelle, rechercheront les moyens d’en faciliter le développement, notamment par une simplification du dispositif et un meilleur accompagnement du candidat à la VAE, en particulier en matière d’information, de conseil et d’appui. De même, doivent être recherchés les moyens d’inciter les salariés à faire un plus large usage du passeport formation, a/ Afin de favoriser l’accès au marché de l’emploi des salariés les moins qualifiés ou dont la qualification est inadaptée ou qui accèdent le moins souvent à une formation qualifiante, le déploiement des dispositifs prévus par l’accord national interprofessionnel du 5 décembre 2003 doit être accéléré et amplifié (entretien professionnel, bilan de compétences, passeport formation, VAE, professionnalisation). Les partenaires sociaux adopteront les dispositions propres à permettre l’atteinte de cet objectif, dans le cadre du bilan en cours de l’accord interprofessionnel relatif à la formation tout au long de la vie professionnelle. b/ Pour faciliter l’accès à l’emploi durable des titulaires de CDD qui le souhaitent, les partenaires sociaux mettront en œuvre, sans attendre, les dispositions du 1er alinéa du § 4/ de l’article 5 de l’accord national interprofessionnel du 22 décembre 2005 relatif à l’aide au retour à l’emploi et à l’indemnisation du chômage, dans les conditions prévues par son avenant n° 1 du 16 février 2007. c/ Pour permettre aux salariés à temps partiel de développer leurs compétences, les branches professionnelles non couvertes par un accord portant sur le même objet, ouvriront, dans les 12 mois de l’entrée en application du présent accord, des négociations sur les modalités d’accès à la formation professionnelle de ces salariés. d/ Afin de renforcer la cohérence entre les éléments d’anticipation mis en lumière dans le cadre de la GPEC et la mise en œuvre du plan de formation de l’entreprise, les deux réunions de consultation du comité d’entreprise sur l’exécution du plan de formation de l’année précédente et sur le projet de plan de l’année à venir doivent respectivement intervenir avant le 1er octobre et le 31 décembre de l’année en cours.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 ## Article 8 : La mobilité professionnelle et géographique
 
@@ -1782,12 +1692,10 @@ a/ Mobilité professionnelle à l’initiative du salarié Afin de donner la pos
 b/ Mobilité à l’initiative de l’employeur et accompagnement des mobilités géographiques. S’agissant de la mobilité géographique souhaitée par les entreprises au regard de leurs besoins en ressources humaines, celles-ci doivent rechercher les mesures d’accompagnement susceptibles d’être mises en place, dans le cadre d’une anticipation du changement ou d’une restructuration, au bénéfice des salariés et de leur famille, telles que par exemple :
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 -visite du futur lieu de travail, - aide au déménagement, - aide à la recherche de logement, - aide à l’accès au logement, - aide à l’achat ou à la location d’un véhicule, - aide à l’obtention du permis de conduire, - aide à la recherche d’établissement scolaire, - aide à la recherche d’emploi pour le conjoint, - politique d’essaimage… Les différents dispositifs du 1 % logement (notamment loca-pass et mobili-pass) et du pass-GRL doivent aussi être mobilisés à cet effet par les entreprises. Celles-ci peuvent également faire appel au réseau des organisations professionnelles et interprofessionnelles territoriales ou conclure des conventions avec des organismes spécialisés dans la gestion de dispositifs d’appui à la mobilité. Les branches professionnelles et les organisations territoriales doivent faire connaître aux entreprises et aux salariés, les différents dispositifs existants qui sont destinés à faciliter la mobilité géographique et professionnelle des salariés, tels que les crédits d’impôt, les résultats des travaux des observatoires des métiers et des qualifications, etc. Dans la même perspective, elles évalueront les expériences de mobilité interentreprises mises en œuvre au niveau de bassin d’emplois (pôle de mobilité par exemple) et diffuseront les bonnes pratiques ainsi repérées et apporteront leur concours aux demandes émanant, en la matière, des pôles de compétitivité. Afin de sécuriser les mobilités, les entreprises de plus de 300 salariés examineront les conditions et les modalités dans lesquelles une "période expérimentation mobilité" pourrait être mise en place. Elle permettrait au salarié de découvrir son nouvel emploi et prévoirait les conditions dans lesquelles l’intéressé pourrait revenir dans l’entreprise si le nouvel emploi ne lui convenait pas. Lorsque la mobilité géographique fait partie du parcours professionnel du salarié, son entreprise s’emploiera à ce que les modalités de mise en œuvre de cette mobilité soient compatibles avec les impératifs de la vie familiale. Elle veillera notamment à ce que, dans toute la mesure du possible, les dates de mise en œuvre de la mobilité soient compatibles avec le calendrier scolaire. Il conviendrait enfin, dans le même objectif, de rechercher avec les pouvoirs publics les moyens administratifs afin que le passage d’un régime à un autre maintienne une cohérence au parcours professionnel et tende à assurer une continuité des droits (salarié du public/salarié du privé/travailleur indépendant/employeur). Article 9 : La Gestion Prévisionnelle des Emplois et des Compétences La GPEC revêt une grande importance pour la sécurisation des parcours professionnels. Les signataires du présent accord, décident de rappeler les principes directeurs de cette démarche et de lui donner une nouvelle dynamique.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 a/ La gestion prévisionnelle des emplois et des compétences (GPEC) a pour objet de faciliter tant pour les salariés que pour les entreprises, l’anticipation des besoins d’évolution et de développement des compétences en fonction de la stratégie de l’entreprise ainsi que des évolutions économiques, démographiques et technologiques prévisibles.
 
@@ -1796,7 +1704,6 @@ La GPEC doit constituer ainsi pour les salariés un outil majeur pour faciliter 
 b/ Ainsi conçue et mise en perspective avec les éléments prospectifs fournis par les branches et les territoires, la GPEC fournit des éléments simples, pratiques, adaptés aux caractéristiques et à la taille des entreprises, transparents et pédagogiques, destinés à offrir aux salariés un cadre de réflexion leur permettant d’être acteurs de leur vie professionnelle. A cette fin, l’entreprise doit s’employer à procéder à une analyse croisée des perspectives qui lui sont propres avec les données mises à sa disposition par les CPNE et les COPIRE Elle doit porter une attention particulière à la situation des salariés les plus exposés aux conséquences des évolutions économiques ou technologiques. 1 dans les entreprises qui en sont dotées.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 L’anticipation concerne également les formes d’emploi. La place occupée dans l’entreprise par les contrats à durée limitée doit faire l’objet, dans ce cadre, d’une analyse régulière et doit être marquée de la volonté d’égalité de droits et de perspectives d’évolutions professionnelles. Elle doit aussi prendre en compte la mise en œuvre de la mixité professionnelle et de l’égalité professionnelle entre les femmes et les hommes ainsi que la gestion des âges, par l’organisation du travail et l’actualisation des compétences professionnelles qui sont les conditions d’un maintien en activité réussi des salariés en fin de carrière. La GPEC doit assurer la cohérence des informations à destination des salariés en leur donnant une visibilité sur leur déroulement de carrière et leur permettre de faire des choix pertinents en matière de formation, d’acquisition de compétences, de qualification et de mobilité professionnelle.
 
@@ -1807,12 +1714,10 @@ c/ Si la gestion des emplois et des compétences relève directement des entrepr
 entreprises les résultats des travaux des observatoires prospectifs des métiers et des qualifications mis en place par les branches professionnelles ;  et à mettre en place des commissions paritaires de suivi de la GPEC. Le niveau de la branche et des organisations territoriales doit en outre permettre de mettre en place, en liaison entre eux, une logique d’étude sur l’évolution qualitative des métiers qui éclaire les différents acteurs. Elles sont, en effet, les mieux à même de mutualiser les informations existantes sur les évolutions prévisibles en matière d’environnement économique, d’activité des entreprises, et en matière de métiers et de compétences. Dans ce cadre, il appartiendra aux COPIRE et aux CPTE, lorsqu’elles existent, de faire tous les ans une analyse de ces évolutions, dans le ressort de leur champ territorial. Les branches et les organisations territoriales inciteront les entreprises ayant développé des pratiques réussies de GPEC, à mettre en commun leurs expériences pour faciliter des développements de carrière et des mises en relation des offres et besoins de compétences.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 d/ Une négociation interprofessionnelle déclinera, dans les 6 mois de l’entrée en application du présent accord, l’ensemble des principes énoncés ci-dessus à la lumière des enseignements et des bonnes pratiques tirés des accords de GPEC déjà conclus. Elle précisera notamment les conditions dans lesquelles les signataires du présent accord s’appuieront sur les travaux des COPIRE et des CPNE en la matière.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 ## II – SÉCURISER LES CONTRATS ET AMELIORER
 
@@ -1833,7 +1738,6 @@ Tout licenciement doit être fondé sur un motif réel et sérieux qui doit êtr
 Les salariés et les entreprises ont besoin, dans le cours de leurs relations contractuelles, de lisibilité et de sécurité en particulier lorsque le parcours professionnel du salarié est amené à évoluer. Le contrat de travail, lorsqu’il est écrit, ou un document informatif annexé à la lettre d’engagement, doit informer le salarié lors de son embauche des conditions d’accès à la connaissance des droits directement applicables à son contrat de travail en application d’un accord d’entreprise ou de branche. Par ailleurs, le contrat de travail doit déterminer ceux de ses éléments qui ne pourront être modifiés sans l’accord du salarié. Afin d’atteindre l’objectif de pouvoir déterminer, a priori et de manière limitative les éléments qui doivent toujours être considérés comme contractuels, les parties signataires conviennent de l’ouverture d’une réflexion dans les plus brefs délais. Cette réflexion portera également sur l’application du principe selon lequel la modification des clauses contractuelles à l’initiative de l’employeur et les modalités de réponse du salarié sont encadrées dans une procédure, de manière à assurer la sécurité juridique des parties.  Les indemnités de rupture :
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Afin de rationaliser le calcul des indemnités de rupture du CDI dans les cas où l’ouverture au droit à une telle indemnité est prévue, il est institué une indemnité de rupture interprofessionnelle unique dont le montant ne peut être inférieur, sauf dispositions conventionnelles plus favorables à partir d’un an d’ancienneté dans l’entreprise, à 1/5e de mois par année de présence.  Le reçu pour solde de tout compte :
 
@@ -1842,7 +1746,6 @@ Le reçu pour solde de tout compte fait l’inventaire des sommes reçues par le
 Il est indispensable de réhabiliter la conciliation prud’homale en lui restituant son caractère d’origine de règlement amiable, global et préalable à l’ouverture de la phase contentieuse proprement dite devant le bureau de jugement. A cet effet, le demandeur adresse au défendeur l’objet de sa réclamation préalablement à la saisine du conseil de prud’hommes.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Par ailleurs, si, malgré l’obligation légale de comparution personnelle des parties, l’une d’entre elles ne pouvait être présente à l’audience devant le bureau de conciliation, elle devrait être tenue de fournir à son mandataire, qu’il soit ou non avocat1, un écrit formalisant :
 
@@ -1855,7 +1758,6 @@ Sans préjudice des dispositions de l’article L. 122-14-5 du code du travail, 
 La recherche de solutions négociées vise, pour les entreprises, à favoriser le recrutement et développer l’emploi tout en améliorant et garantissant les droits des salariés. Elle ne doit pas se traduire par une quelconque restriction de la capacité des salariés à faire valoir leurs droits en justice mais au contraire se concrétiser dans des dispositifs conçus pour minimiser les sources de contentieux. 1 Etant entendu que l’avocat dispose d’un mandat de représentation dont cette mention n’est qu’un rappel.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 a/ La rupture conventionnelle Sans remettre en cause les modalités de rupture existantes du CDI, ni porter atteinte aux procédures de licenciements collectifs pour cause économique engagées par l’entreprise, il convient, par la mise en place d’un cadre collectif, de sécuriser les conditions dans lesquelles l’employeur et le salarié peuvent convenir en commun des conditions de la rupture du contrat de travail qui les lie. Ce mode de rupture, exclusif de la démission et du licenciement, qui ne peut être imposé de façon unilatérale par l’une ou l’autre des parties, s’inscrit dans le cadre collectif ci-après :
 
@@ -1874,7 +1776,6 @@ d’assurance chômage est assuré :
 - par le versement d’une indemnité spécifique non assujettie aux prélèvements sociaux et fiscaux et dont le montant ne peut être inférieur à celui de l’indemnité de rupture prévue à l’article 11 ci-dessus.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 - par le versement des allocations de l’assurance chômage dans les conditions de droit commun dès lors que la rupture conventionnelle a été homologuée par le directeur départemental du travail.
 
@@ -1895,7 +1796,6 @@ pour la réalisation du projet pour lequel il est conclu est comprise entre 18 e
 [^1]: 1 Les parties signataires conviennent de saisir en commun les pouvoirs publics des modalités de mise en œuvre du présent dispositif. 2 Les dispositions du présent article s’appliquent sans préjudice de celles de l’article L.321-12 du code du travail
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
  Lors de sa conclusion, ce contrat :
 
@@ -1916,7 +1816,6 @@ Il doit, par ailleurs, préciser :
 - les conditions dans lesquelles le salarié bénéficie d’une priorité d’accès à un emploi en CDI dans l’entreprise à la suite de la réalisation du projet pour lequel le contrat a été conclu,
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 - les conditions dans lesquelles le salarié pourra, au cours du délai de prévenance prévu ci-dessus, mobiliser les moyens disponibles pour organiser la suite de son parcours professionnel. Compte tenu du caractère expérimental du dispositif, un comité de suivi composé de représentants des signataires du présent accord sera mis en place au niveau national interprofessionnel dès l’entrée en vigueur du présent accord. Il se réunira tous les 6 mois pour examiner et évaluer l’évolution de ce contrat à partir du contenu des accords de branche et d’entreprise (dont il devra être rendu destinataires à cet effet) conclus en la matière et de leur mise en œuvre (nombre de contrats signés…). Au vu de cette évaluation, les aménagements nécessaires à ce dispositif seront apportés par les partenaires sociaux. Sans attendre une telle évaluation globale, les parties signataires du présent accord pourront, au vu du contenu d’un accord d’entreprise, proposer aux partenaires sociaux d’aménager voire d’abroger le présent article. Article 13 : Les ruptures pour inaptitude d’origine non professionnelle
 
@@ -1931,7 +1830,6 @@ complémentaires santé et prévoyance appliquées dans leur ancienne entreprise
 [^1]: 1 non consécutive à une faute lourde
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
  que, sans préjudice des dispositions de l’accord national interprofessionnel du 5 décembre 2003 relatives à l’accès au DIF en cas de rupture du contrat de travail, ils pourront mobiliser le solde du nombre d’heures acquises au titre du DIF, multiplié par le montant forfaitaire horaire prévu à l’article D.981-5 du Code du Travail (soit 9,15 euros)2. La mise en œuvre de cette disposition se fait à l’initiative du bénéficiaire :
 
@@ -1950,7 +1848,6 @@ Le Fonds  Unique de Péréquation pourra, en cas de besoin, abonder les ressourc
 [^1]: 1 Pour des raisons techniques de mise en œuvre, cette disposition n’entrera en application que 6 mois après l’entrée en vigueur du présent accord. 2 tel que prévu en l’absence de forfait horaire fixé dans les conditions définies à l’article L.983-1 du Code du Travail
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Il appartiendra aux branches professionnelles de rechercher :
 
@@ -1965,7 +1862,6 @@ Des moyens spécifiques seront mis en place pour assurer la qualification ou la 
 -l’acquisition de savoirs de base, - l’acquisition de compétences professionnelles et qualifications. Ils peuvent se mettre en œuvre dans le cadre de l’amélioration de l’accompagnement des demandeurs d’emploi visé à l’article 17 ci-après. Pour assurer la mise en œuvre de ces objectifs, les partenaires sociaux prendront les dispositions nécessaires lors de la négociation interprofessionnelle sur la formation professionnelle à venir, pour en assurer durablement le financement. A cette occasion, ils préciseront les modalités de conventionnement avec l’ensemble des autres partenaires concernés.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Ils veilleront, par ailleurs, à ce que la négociation relative à la convention d’assurance chômage tienne compte et soit mise en cohérence avec les résultats de la négociation sur la formation professionnelle concernant ce point. Article 16 : Assurer un revenu de remplacement aux chômeurs
 
@@ -1986,7 +1882,6 @@ doivent être plus simples et plus lisibles. Ils doivent aussi répondre au quad
 - de s’adapter aux nouvelles caractéristiques du marché du travail, notamment pour les jeunes rencontrant des difficultés d’insertion durable (voir article 3 d) ci-dessus), - de mieux indemniser les allocataires, pour des durées plus courtes, dans le cadre d’un dispositif conjuguant des mesures personnalisées d’accompagnement vers l’emploi mises en place par le nouvel opérateur de placement et des incitations à la reprise d’emploi, - de prendre en compte la nécessité d’allonger la durée d’activité des seniors, - mieux prendre en compte le parcours professionnel des intéressés.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
  Le montant de l’allocation doit correspondre, dans la limite d’un
 
@@ -2007,7 +1902,6 @@ Pour atteindre ces objectifs, il convient, à partir d’une évaluation des dis
 - des moyens humains renforcés faisant appel aux ressources des différents intervenants sur le marché de l’emploi : ANPE, Assedic (dans le cadre de la fusion des réseaux opérationnels), AFPA, APEC, opérateurs privés, branches professionnelles, …, - des dispositifs rénovés, permettant au demandeur d’emploi, après une évaluation de sa situation et de ses compétences, de perfectionner ses démarches, avec l’appui d’un référent qui aurait pour mission de l’accompagner dans la mise en œuvre du plan personnalisé d’aide au retour à l’emploi qu’ils auraient élaboré en commun, en tenant compte de la situation du marché du travail sur le bassin d’emploi, la région, ou l’ensemble du territoire.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 ## Article 18 : S’inscrire dans un cadre de droits et devoirs réciproques
 
@@ -2020,7 +1914,6 @@ Le portage salarial se caractérise par:
 - une relation triangulaire entre une société de portage, une personne, le porté, et une entreprise cliente, - la prospection des clients et la négociation de la prestation et de son prix par le porté, - la fourniture des prestations par le porté à l’entreprise cliente, - la conclusion d’un contrat de prestation de service entre le client et la société de portage, - et la perception du prix de la prestation par la société de portage qui en reverse une partie au porté dans le cadre d’un contrat qualifié de contrat de travail. Considérée comme entachée d’illégalité, cette forme d’activité répond cependant à un besoin social dans la mesure où elle permet le retour à l’emploi de certaines catégories de demandeurs d’emploi, notamment des seniors. Il est souhaitable de l’organiser afin de sécuriser la situation des portés ainsi que la relation de prestation de service. A cet effet, la branche du travail temporaire organisera, par accord collectif étendu, la relation triangulaire en garantissant au porté, le régime du salariat, la rémunération de sa prestation chez le client ainsi que de son apport de clientèle. La durée du contrat de portage ne devra pas excéder trois ans. Les signataires du présent accord évalueront les effets du dispositif, dont la mise en place est prévue ci-dessus par voie d’accord.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 ## III - PLACE DE LA NÉGOCIATION COLLECTIVE
 
@@ -2035,19 +1928,16 @@ B/ S’agissant du rôle qui incombe aux branches professionnelles en matière d
 -utilisation responsable des contrats (article 1) - embauche des jeunes (article 3 b) - renouvellement de la période d’essai (article 4)
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 -accès aux droit (article 5) - formation des salariés à temps partiel (article 7 c) - outils de GPEC (article 9 c) - CDD pour la réalisation d’un objet défini (article 12 b) - portabilité (article 14) Afin que ces négociations s’ouvrent dans des conditions permettant de parvenir à des solutions cohérentes et équilibrées, il est souhaitable que, comme dans le présent accord, les thèmes ci-dessus soient abordés dans le cadre d’une négociation globale.
 
 C/ Les objectifs assignés à la négociation de branche peuvent se décliner dans la négociation d’entreprise, soit dans la mise en œuvre d’un accord de branche, soit par la création de dispositifs propres. Il est en particulier souhaitable que soient recherchés les moyens de mettre en place ou de consolider, par accord collectif, des dispositifs permettant un véritable parcours professionnel (état des lieux des compétences, entretien professionnel, VAE, parcours de formation, évolution de carrière,…) ainsi que les moyens permettant d’en mesurer l’efficacité et de contribuer au recul de la précarité.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 IV - ENTREE EN APPLICATION a) Les dispositions du présent accord correspondent à un équilibre d’ensemble. Sa validité est subordonnée à l’adoption des dispositions législatives et réglementaires indispensables à son application. Il entrera en vigueur à la date de publication au journal officiel des dispositions législatives et réglementaires précitées. b) Compte tenu de la nature et des objectifs du présent accord qui vise à moderniser le marché du travail, à développer l’emploi et à sécuriser les parcours professionnels, les parties signataires conviennent qu’il ne peut être dérogé à ses dispositions par accord de branche ou d’entreprise.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 ## ANNEXE À L’ACCORD NATIONAL INTERPROFESSIONNEL SUR LA MODERNISATION DU MARCHÉ DU TRAVAIL
 
@@ -2058,7 +1948,6 @@ Certains des points abordés ci-dessus nécessiteront pour entrer en application
 __________________
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 TABLEAU COMPARATIF
 
@@ -2122,10 +2011,8 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 <!-- tableau id=p117-t102 pages=117-118 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale |  | Propositions de la commission |
@@ -2183,10 +2070,8 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 <!-- tableau id=p119-t102 pages=119-123 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la commission |
@@ -2320,10 +2205,8 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 <!-- tableau id=p124-t102 pages=124 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale |  | Propositions de la commission |
@@ -2343,7 +2226,6 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 <!-- tableau id=p125-t102 pages=125-126 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la commission |
@@ -2382,10 +2264,8 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 <!-- tableau id=p127-t102 pages=127 -->
 | Textes en vigueur | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la commission |
@@ -2410,7 +2290,6 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 <!-- tableau id=p128-t102 pages=128-130 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la commission |
@@ -2476,10 +2355,8 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 <!-- tableau id=p131-t102 pages=131 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale |  |  | Propositions de la commission |
@@ -2513,7 +2390,6 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 <!-- tableau id=p132-t102 pages=132 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la commission |
@@ -2547,7 +2423,6 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 <!-- tableau id=p133-t102 pages=133 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale |  | Propositions de la commission | Propositions de la commission |
@@ -2575,7 +2450,6 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 <!-- tableau id=p134-t102 pages=134 -->
 | Textes en vigueur › ___ | Texte du projet de loi | Texte du projet de loi › ___ | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale › ___ | Propositions de la commission › ___ |
@@ -2608,7 +2482,6 @@ TABLEAU COMPARATIF
 1° Articles L. 1231-1 à L. 1232-6 applicables au li-cenciement pour motif per-sonnel ;
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 <!-- tableau id=p135-t102 pages=135 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la commission |
@@ -2632,7 +2505,6 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 Textes en vigueur
 
@@ -2677,7 +2549,6 @@ b) Un mois dans le cas d’un contrat conclu depuis au moins six mois ;
 a) Les sommes restant dues au titre des salaires et de l’indemnité de congés payés ;
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 Textes en vigueur
 
@@ -2708,7 +2579,6 @@ Art. L. 1236-3. - Toute contestation portant sur la rupture du contrat de travai
 Art. L. 1236-4. - Par exception aux dispositions de l’article L. 1223-4, les ruptu-res du contrat de travail envi-
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 <!-- tableau id=p138-t102 pages=138 -->
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la commission |
@@ -2734,7 +2604,6 @@ embauches
 Art. L. 5423-15. - Ont droit à une allocation forfai-taire les travailleurs involon-
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 Textes en vigueur
 
@@ -2767,7 +2636,6 @@ Art. L. 6322-26. - Le salarié titulaire d’un contrat nouvelles embauches peut
 Art. L. 6323-4. - Le salarié titulaire d’un contrat nouvelles embauches peut
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 <!-- tableau id=p140-t102 pages=140 -->
 | Textes en vigueur | Textes en vigueur | Textes en vigueur |  | Texte du projet de loi |  | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la commission |

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -102,7 +101,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Mission Ville et logement 7 -->
 
 #### MISSION
 
@@ -113,7 +111,6 @@ Bilan de la deuxième année de la programmation pluriannuelle 8
 Récapitulation des crédits 12
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Ville et logement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -130,7 +127,6 @@ La mission interministérielle « Ville et logement » contribue à la mise en �
 Le budget de la mission prend en compte l’incidence des mesures liées à la révision générale des politiques publiques (RGPP) et plus particulièrement des dispositions de la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion. Réforme dans le cadre de la prévention, de l’exclusion et insertion des personnes vulnérables : le dispositif accueil, hébergement et insertion et l’étude nationale des coûts L'adaptation du dispositif d'accueil, d'hébergement et d'insertion (AHI) aux besoins des personnes sans abri ou mal logées, l'optimisation de la qualité des prestations fournies à l'usager et la maîtrise des coûts sont au cœur de la stratégie nationale pour un service public de l'hébergement et de l'accès au logement engagée par le secrétaire d'État au logement, Benoist Apparu. Cette stratégie de prise en charge des personnes sans abri ou mal logées a été mise en œuvre en 2010 à travers la promotion d’une démarche concertée d’analyse des besoins et de planification territoriale de l’offre, pour la rédaction des plans départementaux d’accueil, d’hébergement et d’insertion (PDAHI). Leur élaboration, effective dans l’ensemble des départements, permet de disposer d’un levier au service de l’adaptation de l’offre aux besoins du territoire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Ville et logement 9 -->
 
 En complément de ce travail destiné à renforcer la qualité de la programmation des besoins et de l’offre d’hébergement, base d’un meilleur pilotage du dispositif, l’année 2010 a vu l’avancement des travaux relatifs à la définition des prestations financées par les crédits du programme, préalable à l’appréhension plus fine de leurs coûts et leur déterminant. Dans l’ensemble du « référentiel national des prestations et des coûts du dispositif AHI », lancé en 2010, le premier volet relatif aux « prestation » a abouti au travers de la circulaire du 16 juillet 2010. Les prestations délivrées aux usagers seront désormais décrites par des références communes à tous, en intégrant des éléments qualitatifs. Ce référentiel doit désormais être complété d’un volet « coûts » permettant d’affiner la connaissance des activités et des coûts du secteur AHI, quels qu’en soient les financeurs, et ainsi, d’apprécier le niveau des dépenses au regard des activités réalisées. Cette connaissance a été construite grâce à une méthode partagée, élaborée de manière partenariale par les associations, les services déconcentrés, la direction générale de la cohésion sociale et la délégation à l’hébergement et à l’accès au logement des personnes sans abris ou mal logées. Ainsi, l’étude nationale des coûts (ENC), lancée en 2010 a pour objectif de doter les services déconcentrés de l’État et les établissements d’un outil de lecture commun et de repères nationaux de coûts, par groupes homogènes de structures ayant des activités comparables. Ces repères et éléments de lecture communs sont également destinés à alimenter le dialogue de gestion entre les acteurs concernés par le secteur. Les travaux de l’ENC, débutés fin 2010 doivent aboutir en 2011.
 
@@ -139,7 +135,6 @@ En complément de ce travail destiné à renforcer la qualité de la programmati
 Les réformes faisant suite aux décisions des conseils de modernisation des politiques publiques (CMPP) des 4 avril et 11 juin 2008 et à la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion se sont poursuivies en 2010. La rénovation de la gouvernance d’Action logement a été poursuivie avec la publication des nouveaux statuts de l’Association pour l’accès aux garanties locatives (APAGL) et de l’Association foncière logement (AFL). La refonte du conseil d’administration de l’Agence nationale pour la participation des employeurs à l'effort de construction (ANPEEC), chargée de contrôler le bon emploi des fonds d’Action logement, a également eu lieu en 2010. Les négociations entre l'État et les bailleurs relatives aux conventions d'utilité sociale qui devaient théoriquement être signées avant le 31 décembre 2010 ont été largement engagées en 2010, la LFI 2011 ayant toutefois reporté l’échéance au 30 juin 2011. En 2010, la refondation du dispositif d’accueil, d’hébergement, d’insertion et d’accès au logement, lancée en 2009 et centrée sur le principe du « logement d’abord », a permis la mise en place de relations nouvelles avec les opérateurs associatifs, fondées sur une analyse objective des missions qu'elles assument et des coûts correspondants et la contractualisation des relations avec l'État, conforté dans son rôle de pilotage. Une circulaire d’application de la réforme des agréments des organismes qui agissent en faveur du logement des personnes défavorisées, prévue par la loi du 25 mars 2009, est venue préciser en 2010 les conditions d’agréments de ces organismes et les modalités de contractualisation avec les maîtres d’ouvrage publics. Des progrès pour l’accès et le maintien dans le logement ont, en outre, été réalisés avec, d’une part, l’avancement de la réforme du numéro unique d’enregistrement de la demande de logement social, initiée par la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion, en vue de permettre son entrée en vigueur dans le calendrier prévu en mars 2011, et, d’autre part, la mise en place des commissions départementales de coordination de la prévention des expulsions (CCAPEX), dont l’ambition est de diminuer, à tous les stades de la procédure, le nombre de personnes en situation d'expulsion de bonne foi. L’Agence nationale de l’habitat (Anah), établissement public qui met en œuvre la politique de l’État sur le parc privé, a vu ses axes d’intervention prioritaires redéfinis en 2010, en vue de la mise en œuvre de son nouveau régime d’aides au 1er janvier 2011. Ont ainsi été renforcées la lutte contre l’habitat indigne et très dégradé ainsi que l’aide aux propriétaires occupants modestes et très modestes, notamment pour lutter contre la précarité énergétique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Ville et logement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 Enfin, les premières conventions dans le cadre du programme national de requalification des quartiers anciens dégradés (PNRQAD) institué par la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion ont été signées en 2010, permettant aux premiers travaux de rénovation d’être engagés. Mis en œuvre par l’ANRU et l’Anah en partenariat avec les acteurs locaux concernés, ce programme concerne les quartiers présentant une part élevée d’habitat indigne et une situation économique et sociale de ses habitants difficile.
 
@@ -152,7 +147,6 @@ En matière de politique de la ville, plusieurs avancées institutionnelles sont
 S’agissant du programme 315 « Programme exceptionnel d’investissement public », action 1 « Infrastructures et équipements civils », 2 millions d’euros ont été attribués à l’Agence nationale pour la Cohésion Sociale et l’égalité des chances (ACSé) pour renforcer les moyens du Fond interministériel de la prévention de la délinquance (FIPD). En 2010, ces crédits ont permis de développer la vidéo-protection, en particulier l’aide à l’installation, l’extension et le raccordement des réseaux existants. S’agissant du programme 316 « Soutien exceptionnel à l’activité économique et à l’emploi », action 5 « Politiques actives de l’emploi », 12 millions d’euros ont été attribués à l’ACSé en 2010 pour renforcer l’insertion sociale et professionnelle des jeunes des quartiers prioritaires. S’agissant du programme 317 « Effort exceptionnel en faveur du logement et de la solidarité », 162 M€ en AE et 166,33 M€ en CP ont été transférés sur le programme 135 « Développement et amélioration de l’offre de logement » pour le logement locatif social et l’hébergement en complément des reports de crédits autorisés et 8 M€ en AE et 75 M€ en CP ont été versés à l’Anah au titre de la lutte contre la précarité énergétique et l’habitat indigne ainsi que l’amélioration de centres d’hébergement. Enfin, 150 M€ ont été attribués à l’ANRU pour accélérer les opérations de rénovation urbaine prêtes à démarrer.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Ville et logement 11 -->
 
 Les moyens budgétaires du plan de relance de l’économie affectés au programme 135 en 2010 ont été utilisés pour créer une offre supplémentaire de logement locatif social et pour promouvoir l'accession sociale à la propriété (Pass-foncier). La mobilisation sur le développement de l’offre nouvelle s’est couplée avec la poursuite du recentrage sur les zones tendues et a permis le financement record de plus de 131 000 logements locatifs sociaux en 2010 et un large dépassement du seuil symbolique des 20 000 logements très sociaux, objectif prioritaire de l’État depuis la loi du 5 mars 2007 instituant le droit au logement opposable.
 
@@ -161,7 +155,6 @@ Les moyens budgétaires du plan de relance de l’économie affectés au program
 La rénovation thermique des logements, qui est l’une des priorités du Grenelle Environnement, a été soutenue par les crédits du Grand emprunt à travers la création du fonds national d’aide à la rénovation thermique (FART), dont la gestion a été confiée à l’Agence nationale de l’habitat (Anah). Ce fonds a été doté de 500 M€ pour la période 2010-2017 à travers le programme 331 « Rénovation thermique des logements », créé au sein de la mission « Ville et logement » par la loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010. L’année 2010 a essentiellement été consacrée à la mise en place opérationnelle du programme à travers la signature de la convention du 14 juillet 2010, complétée par un arrêté en date du 6 septembre 2010, qui a défini les conditions d’emploi des aides, attribuées sous forme de subventions, ainsi que les modalités de demandes, d’attribution et de notification et de paiement de ces aides. Il est notamment prévu que la mise en œuvre des aides du FART sur un territoire donné soit conditionnée à la conclusion au niveau départemental ou infra-départemental d’un contrat local d’engagement (CLE) avec les collectivités (délégataires de compétence et départements en priorité) ; les principaux organismes professionnels concernés (fédération des professionnels du bâtiment, fournisseurs d’énergie) peuvent également être cosignataires des CLE. Deux premiers CLE ont ainsi pu être signés au dernier trimestre 2010 dans les départements du Bas-Rhin et de la Meurthe-et-Moselle. La recherche de partenariats avec d’autres acteurs nationaux impliqués dans le repérage des logements énergivores et l’accompagnement des propriétaires occupants modestes s’est concrétisée en 2010 par la signature de deux conventions, la première avec la Caisse nationale d’assurance vieillesse (CNAV) et la seconde avec l’Union d’économie sociale pour l’accession à la propriété (UES-AP).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Ville et logement Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -201,7 +194,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS Mission Ville et logement 13 -->
 
 <!-- tableau id=p013-t230 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -252,7 +244,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Ville et logement Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -302,7 +293,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 177
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 17 -->
 
 #### PROGRAMME 177
 
@@ -323,7 +313,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -364,7 +353,6 @@ Les axes stratégiques du programme 177 pour 2010 ont été définis en cohéren
 - d’améliorer l’orientation et la prise en charge des personnes sans abri ou risquant de l’être et construire des parcours d’insertion adaptés pour les conduire vers l’autonomie, notamment par la création dans chaque département d’un service intégré de l’accueil et de l’orientation (SIAO). Au 31 décembre 2010, 93 départements avaient créé un SIAO et dans plus de 50% des cas, il s’agit d’un SIAO unique « urgence et insertion ».
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables RAPPORT ANNUEL DE PERFORMANCES Programme n° 177 19 -->
 
 \3. S’agissant de l’action dédiée aux rapatriés, les objectifs 2010 étaient d’une part l’achèvement du désendettement des rapatriés installés et, d’autre part, le règlement financier des derniers dossiers d’aide à l’acquisition et à l’amélioration de l’habitat, à l’insertion professionnelle des enfants et enfin à l’allocation aux orphelins. S’agissant des crédits du programme 177, la préparation du PLF 2010 s’est inscrite dans le cadre du premier budget pluriannuel 2009-2011. Le plafond initial pour 2010 avait été fixé à 1 069,4 M€ en loi de programmation des finances publiques et a été relevé de 30 M€, au regard des besoins nouveaux associés à la dégradation de la conjoncture économique, auxquels se sont rajoutés 2,3 M€ d’amendements parlementaires. L’impact de la crise s’est toutefois fait sentir avec plus de sévérité qu’initialement prévu et a justifié outre la mobilisation intégrale des reports de crédits non consommés de 2009 à hauteur de 2,9 M€, plusieurs abondements. Un décret d’avance de 110 M€ a d’abord permis de soutenir les dispositifs d’aide sociale et d’intermédiation locative, de renforcer l’enveloppe régionale des CHRS et de l’hébergement et enfin d’abonder les crédits de la campagne hivernale, en réponse à un contexte météorologique particulièrement rigoureux. Le dispositif d’aide alimentaire a également bénéficié de crédits complémentaires au niveau national. Après un dernier abondement de près 83,5 M€ en LFR (dont 20M€ pour la MIR), le total des crédits ouverts au titre du programme 177 s’est donc élevé à 1,298 Md€. Poids relatif des actions du programme
 
@@ -385,7 +373,6 @@ L’accès au logement reste déterminant pour les populations vulnérables et a
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -432,7 +419,6 @@ L’accès au logement reste déterminant pour les populations vulnérables et a
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables CRÉDITS DU PROGRAMME Programme n° 177 21 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -471,7 +457,6 @@ L’accès au logement reste déterminant pour les populations vulnérables et a
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -490,7 +475,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables CRÉDITS DU PROGRAMME Programme n° 177 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -513,7 +497,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -556,7 +539,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables CRÉDITS DU PROGRAMME Programme n° 177 25 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -594,7 +576,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p026-t137 pages=26-27 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (11)
@@ -661,10 +642,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables CRÉDITS DU PROGRAMME Programme n° 177 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -691,7 +670,6 @@ Action n°03 (2,09%)
 Action n°04 (3,00%)
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 177 29 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -708,7 +686,6 @@ Les personnes confrontées à la pauvreté (7,8 millions, soit 13% de la populat
 Le pilotage du programme ainsi que l’animation interministérielle et inter-partenariale des politiques de lutte contre l’exclusion sont confiés à la direction générale de la cohésion sociale (DGCS). Elle les exerce, notamment, à travers le secrétariat du comité interministériel de lutte contre l’exclusion (CILE) et du conseil national des politiques de lutte contre la pauvreté et l’exclusion sociale (CNLE). La mission interministérielle aux rapatriés participe également au pilotage du programme pour ce qui la concerne. La DGCS est responsable du document de politique transversale (DPT) « inclusion sociale » annexé au projet de loi de finances depuis 2006. Elle concourt par ses réalisations à la mise en œuvre de la stratégie du « grand chantier » national prioritaire pilotée par le délégué interministériel à l’hébergement et au logement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### Modalités de gestion du programme
 
@@ -723,7 +700,6 @@ ACTION n° 03 : Conduite et animation de la politique de lutte contre l’exclus
 ACTION n° 04 : Rapatriés
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -761,7 +737,6 @@ Commentaires techniques
 Les « 115 » constituent une porte d'entrée parmi d'autres dans le dispositif d'hébergement. Le niveau de précision des réponses doit être interprété avec prudence car les « 115 » disposent, selon les départements, de moyens très différents pour répondre de façon adaptée aux demandes d'hébergement. Malgré des limites (les performances identiques entre deux « 115 » pouvant s'expliquer par des raisons très différentes telles que l'importance relative de la demande, les moyens matériels et humains mis à la disposition des écoutants, l'importance du parc d'hébergement, le positionnement du rôle du « 115 », ou encore son pouvoir d'attribuer des places sur tout ou partie du parc), cet indicateur a le mérite d'être un indicateur de résultat qualitatif de l’offre d’hébergement offerte via les « 115 ». Source des données : les données synthétisées pour la production de l'indicateur sont des données anonymisées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Le renseignement de l’indicateur repose sur une enquête flash réalisée la nuit du 22 novembre 2010 par l’observatoire national du numéro d’urgence 115 (données issues de ProGdis et des logiciels des autres départements sites sentinelles). La collecte de ces informations est réalisée par l’observatoire national des 115 auprès des 30 départements sites sentinelles qui représentent 75% de l’activité locale des 115. L’activité nationale est donc une estimation basée sur l’activité une nuit donnée et sur le nombre de demandes et non pas le nombre de personnes. Mais compte tenu du fait que l’enquête a été conduite sur une seule journée, la probabilité d’enregistrer plusieurs demandes pour une même personne est faible. Ainsi, le nombre de demandes doit être très proche du nombre de personnes. La notion de « demandes adaptées » ou « satisfaisantes » ne peut pas être prise en considération car les autres départements n’ont pas encore intégré cette notion dans leur logiciel. Il s’agit donc de toutes les demandes ayant donné lieu à un hébergement.
 
@@ -795,7 +770,6 @@ Commentaires techniques
 Cet indicateur ne préjuge pas de l’effort global nécessaire en matière d’hébergement pour répondre aux besoins mais vise seulement à objectiver et mesurer l’impact des bonnes pratiques pour parvenir à un recours approprié aux hôtels (c'est-à-dire par principe comme solution en cas de force majeure). Cette catégorie de dépenses est principalement réorientée en 2009 /2010 /2011 au profit du financement de l’intermédiation locative en faveur des familles en difficultés de logement. Cet objectif d’intermédiation locative consiste dans des aides de l’État aux organismes gestionnaires leur permettant de financer des logements au prix du marché locatif privé (financement du différentiel entre les loyers modérés et ceux du prix du marché). Le dénominateur du premier sous-indicateur  « proportion de la dépense d’hôtel par rapport aux dépenses d’hébergement d’urgence » est construit à partir des crédits consommés de l’hébergement d’urgence, hors stabilisation. Source des données : Remontées annuelles et infra-annuelles des DDJSCS relatives à la ventilation de leurs crédits consommés sur la ligne budgétaire dédiée (articles d’exécution 40, 41, 42) via l’application INDIA.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 33 -->
 
 #### INDICATEUR 1.5 : Écart des coûts moyens régionaux de l’hébergement, pour chaque type d’hébergement (HS + HI)
 
@@ -830,7 +804,6 @@ Une part significative des indicateurs est orientée favorablement et manifeste 
 Sous-indicateur 1 : « Part des personnes sortant de CHRS vers le logement » La réalisation 2010 est conforme à la prévision figurant dans le PAP 2010 et en cohérence avec celle de l’année 2008. En revanche, la réalisation 2009 montre une rupture dans la série entre 2008 et 2010, et s’explique sans doute par une saisie erronée des données sources.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Sous-indicateur 2 : « Part des personnes sortant de CHRS vers l’emploi » : Le résultat de cet indicateur dépend pour partie de facteurs externes (situation du marché de l’emploi au niveau local) et des caractéristiques du public accueilli. Toute évolution positive de la valeur de l’indicateur doit également s’analyser au regard des critères d’admission en CHRS qui ne doivent pas pénaliser pour des considérations de « bons résultats » la population cible, c’est à dire la plus défavorisée et la plus éloignée de l’emploi. La réalisation 2010, en retrait vis-à-vis des années précédentes, reflète les difficultés d’insertion professionnelle accrues par la crise économique, notamment pour un public parfois éloigné depuis longtemps du marché de l’emploi. En outre, l’analyse des chiffres par région montre que certaines régions présentent un taux très faible de sortie vers l’emploi, notamment dans des départements ruraux. La valeur cible 2011 est fixée à 27% compte-tenu du fait qu’une part importante du public accueilli n’est pas directement employable, ou concerné par un accès immédiat à l’emploi. En effet, 25% sont des enfants et 30% relèvent d’autres structures sociales, médico-sociales ou sanitaires. En outre, une grande part du public concerné présente un très faible niveau de qualification. Indicateur 1.2 « Proportion des personnes hébergées suite à un appel au 115 et ayant reçu une réponse adaptée à leur demande »
 
@@ -845,7 +818,6 @@ Cet écart diminue entre 2009 et 2010, ce qui signifie que la dispersion des co�
 Même si la prévision 2010 n’est pas atteinte, la réalisation 2010 de l’indicateur va dans le sens de l’accélération de la sortie de l’hébergement. Cette tendance devrait se voir confirmée par la mobilisation de mesures d’accompagnement vers le logement et l’augmentation des dispositifs de logement intermédiaires ou adaptés.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 35 -->
 
 #### OBJECTIF n° 2 : Parachever la mise en oeuvre des mesures de solidarité en faveur des rapatriés et harkis
 
@@ -870,7 +842,6 @@ L’indicateur ayant été supprimé en PAP 2011, aucune prévision actualisée 
 Cet objectif procédait de la volonté de mettre en œuvre un plan d’action visant à placer les enfants de harkis dans une situation identique à celle de l’ensemble des demandeurs d’emploi, vis-à-vis de l’accès à l’emploi. L’indicateur retenu pour mesurer l’impact de ce plan d’action mesure la proportion d’enfants de harkis qui a retrouvé un emploi ou une formation qualifiante parmi ceux qui se sont inscrits dans le dispositif d’accompagnement à cet effet, pour la comparer à celle observée pour les demandeurs d’emploi d’un même bassin. Sur 8163 enfants de harkis identifiés  en 2008, 6987, ayant fait connaître leur souhait de bénéficier du plan et ayant persévéré dans leur démarche, ont été suivis en préfecture. A la fin 2010, 5770 (82,6% des personnes suivies) d’entre eux avaient bénéficié d’une reprise d’emploi ou d’une entrée en formation qualifiante ; par ailleurs, 3166 restent inscrits sur les listes d’aptitude aux emplois réservés des trois fonctions publiques et 264 ont été effectivement recrutés dans la seule fonction publique de l’État. Ce plan d’action qui devait s’achever fin 2009 a finalement été reconduit en 2010 (ce qui explique l’absence de cible dans le PAP 2010).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -903,7 +874,6 @@ Des crédits complémentaires d’un montant total de 193,52 M€ en AE et en CP
 - de la Mission interministérielle aux rapatriés au titre de l’allocation aux rapatriés (20,5 M€). Des reports de crédits 2009 (2 962 527 € en AE et en CP) ont également abondé le programme.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 37 -->
 
 <!-- tableau id=p037-t184 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -943,7 +913,6 @@ Des crédits complémentaires d’un montant total de 193,52 M€ en AE et en CP
 Le solde des engagements non couverts par des paiements au 31/12/2010 concerne des dépenses engagées tardivement ainsi que des études et marchés pour lesquels un décalage entre l’engagement des crédits et leur mandatement peut se produire d’un exercice sur l’autre.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -975,7 +944,6 @@ Rappel : crédits LFI 2010 : 50 015 500 € (AE=CP) ; crédits consommés en CP 
 - d’aides sociales générales (hébergement en établissement, aide ménagère, frais de repas) pour les personnes âgées sans domicile fixe, à la charge exclusive de l’État.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 39 -->
 
 Concernant les personnes handicapées, les dispositifs sont constitués :
 
@@ -1013,7 +981,6 @@ Source des données : INDIA - Orchidée  - Enquête DGCS / SOLEN 2010 Les action
 Source des données : INDIA
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - Les actions en faveur des gens du voyage, de la lutte contre l’illettrisme et relatives à la domiciliation
 
@@ -1055,7 +1022,6 @@ Les crédits ont été consommés à hauteur de 13 500 € sur les crédits insc
 La dépense de 20 900 € correspond au versement 2010 d’un marché d’étude.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1077,7 +1043,6 @@ Rappel : crédits LFI 2010 : 1 006 504 500 € (AE=CP) ; crédits consommés en 
 - 3 892 places de stabilisation en CHRS. Enfin, le nombre de places en maisons-relais augmente significativement passant de 7 909 au 31 décembre 2009 à 9 212 au 31 décembre 2010, soit 1 303 places supplémentaires (16,47%), Néanmoins, le délai de livraison des opérations nouvelles reste important et retarde d’autant les ouvertures prévisionnelles. Il faut compter, comme pour le logement ordinaire, entre 2 et 3 ans entre la validation d’un projet et l’ouverture effective.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - La veille sociale En 2010, 51 M€ étaient inscrits en LFI (AE=CP). Les crédits consommés s’élèvent à 83 592 464 € en CP. Les crédits de la veille sociale sont consacrés aux missions remplies par diverses plates-formes telles que : les services intégrés d’accueil et d’orientation (SIAO) [nouvelles plateformes uniques mettant en réseau le dispositif d’accueil, d’hébergement, d’insertion et d’accès au logement et destinée à faire évoluer les procédures d’accueil et d’orientation, de favoriser la transition de l’urgence vers l’insertion et de garantir la fluidité vers le logement], le «115», les SAMU sociaux et autres équipes mobiles et les accueils de jour et services d’accueil et d’orientation (SAO). Ils sont exécutés très sensiblement au-dessus du niveau de la loi de finances initiale. Cet écart s'explique par le fait que les différents abondements destinés au dispositif d’hébergement d’urgence effectués en cours d’année ont été pour partie destinés à renforcer la veille sociale dont le fonctionnement est étroitement imbriqué à l'hébergement d'urgence et en constitue un complément indispensable. Les services d'accueil et d'orientation (SAO) ont représenté une dépense pour l'État de 10 973 780 € en CP. Les écoutants « 115 » assurent un service 24/24 dans l'ensemble des départements. Le coût pour l'État en 2010 est de 19 677 124 € en CP. Le coût pour l’État de l’accueil de jour professionnalisé, c'est-à-dire disposant au moins d'un temps de travail salarié a été de 28 285 008 € (en CP) pour 2010. C'est un dispositif financé à 50% par les collectivités locales, alors que les SAMU sociaux, les SAO et les « 115 » sont, eux, très majoritairement financés par l'État. La dépense concernant le fonctionnement des SAMU sociaux ou des équipes mobiles s’est élevée à 19 236 841 € en CP. Enfin la consommation de crédits sur le nouveau dispositif SIAO a été de 5 419 711 € (en CP) sur l’exercice. Source des données : INDIA
 
@@ -1092,7 +1057,6 @@ Rappel : crédits LFI 2010 : 1 006 504 500 € (AE=CP) ; crédits consommés en 
 - 42 844 201 € pour l'hébergement de stabilisation (hors CHRS). D’une part, les abondements de crédits intervenus en cours d'année (décrets d’avance et LFR 2010) ont permis de faire face aux besoins des publics sans domicile constatés dans de nombreux départements, notamment les plus urbanisés, en maintenant le fonctionnement d'un nombre plus important de places d'hébergement d'urgence que ce qui était prévu initialement dans le PAP 2010, soit 14 522 places d’hébergement d’urgence ouvertes en 2010, au lieu des 12 142 places prévues initialement en LFI 2010. D'autre part, les mesures alternatives qui devraient permettre à terme d'améliorer l'accès au logement de personnes sans domicile hébergées en libérant ainsi des places d'hébergement pour ceux qui en ont besoin n’ont pu être mises en œuvre que très partiellement, justifiant le recours à 15 016 places en hôtels, au lieu des 5 431 places inscrites dans le PAP 2010. Ces 15 016 places d'hôtel ont représenté un coût de 93 295 789 €. La place d'hôtel financée à l'année représente en moyenne une dépense pour l'État de 6 213 €. Par ailleurs, ont été financées au titre du plan hivernal 9 138 places d'hébergement d'urgence sur une période de cinq mois en moyenne, certaines régions ayant dû réduire le nombre de places ouvertes en « sifflet » eu égard aux difficultés climatiques. Source des données : INDIA – Enquête DGCS (tableau de bord des capacités d’hébergement/logement au 31 décembre 2010)
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 43 -->
 
 - Les centres d’hébergement et de réinsertion sociale (CHRS) En 2010, 615,6 M€ étaient inscrits en LFI (AE=CP) auxquels se sont ajoutés 19 100 000 € au titre du décret d’avance du 29 septembre 2010. Les crédits consommés s’élèvent à 629 555 137 € en CP, dont 15 416 € en opérations d’investissement fléchées sur les régions Auvergne et Corse. Pour information, le montant de la dotation régionale limitative (DRL) 2010 notifiée aux régions s’élevait à 635 487 809 €. Le coût moyen d’une place de CHRS est établi à 15 919 € en métropole et 18 524 € dans les DOM.
 
@@ -1113,7 +1077,6 @@ Source des données : INDIA – service statistique de la CNAF
 - la contribution locale au plan triennal d’amélioration de l’aide alimentaire.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les crédits de paiement consommés en 2010 sur le BOP central s’élevaient à 21,2 M€. Ils ont été notamment utilisés pour :
 
@@ -1148,7 +1111,6 @@ Source des données : INDIA
 - Les dispositifs développant des modes de logement adaptés : les maisons-relais et l’aide à la gestion locative sociale (AGLS) En 2010, ont été inscrits en LFI 10 M€ pour l’AGLS et 50 M€ pour le dispositif maisons relais. L’exécution (en CP) fait apparaitre une consommation des crédits à hauteur de 10 919 481 € pour l’AGLS et 47 711 674 € pour les maisons-relais.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 45 -->
 
 L’exécution en AGLS est quasiment identique au montant des crédits ouverts (et en progression de 6,98 % par rapport à l’année 2009), notamment du fait de la poursuite du plan pluriannuel de transformation des FTM (Foyer de Travailleurs Migrants) et des FJT (Foyer de Jeunes Travailleurs) en résidences sociales. S’agissant des maisons-relais, le nombre total de places financées a été porté de 7 909 fin 2009 à 9 212 fin 2010. Les places nouvelles créées en 2010 ont été financées en moyenne pendant 5 mois et 10 jours. Le différentiel avec le montant inscrit en loi de finances s'explique par le décalage persistant entre la programmation des opérations et l’ouverture effective des places, ce décalage étant souvent lié aux délais nécessaires à la réalisation des opérations foncières.
 
@@ -1185,7 +1147,6 @@ Source des données : INDIA – Enquête DGCS (tableau de bord des capacités d�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Le montant de 2 000 €, inscrit au titre des frais de justice du programme, a été abondé de 43 150 €, par fongibilité interne, et consommé à hauteur de 40 400 € (AE=CP) pour l’année 2010. Par ailleurs 151 944 € en AE et 197 912 € en CP ont été consacrés à des marchés d’études au niveau central et à des études ou prestations de service au niveau déconcentré. Le seul opérateur du programme 177 est l’Institut de formation aux carrières administratives sanitaires et sociales (IFCASS). Il perçoit une subvention pour charges de service public de 1 679 620 €. Des éléments complémentaires sur ce GIP figurent dans la partie « Opérateurs » de ce rapport annuel de performance.
 
@@ -1204,7 +1165,6 @@ Le montant de 2 000 €, inscrit au titre des frais de justice du programme, a �
 - Le soutien financier au fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) En 2010, 9 484 012 € étaient inscrits en LFI (AE=CP). Les crédits consommés, soit 9 243 789 €, ont permis de financer 1 315 postes à hauteur de 7 320 € par poste et des coûts de gestion de 57 € par poste. Ce financement correspond à une réalisation sur une période de 11,5 mois. Plus de 1 100 associations ont bénéficié de ces postes en 2010. Source des données : tableau de bord de suivi des crédits du BOP central-données du FONJEP au 31 décembre 2010.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 47 -->
 
 #### Ingénierie, animation et expérimentation d'outils (participation des usagers, élaboration d’outils et fédérations locales de centres sociaux)
 
@@ -1229,7 +1189,6 @@ En 2010, 1 826 857 € étaient inscrits en LFI (AE=CP). Les crédits consommés
 En 2010, 2 708 674 € étaient inscrits en LFI (AE=CP). Les crédits consommés s’élèvent à 2 071 197 € en CP. Les moyens financiers consacrés en 2010 aux formations sociales ont contribué à la mise en œuvre de dispositifs financés sur le BOP central ou les BOP déconcentrés. Sur les crédits du BOP central, il s’agit du soutien financier aux associations représentatives du secteur, têtes de réseau des établissements de formation notamment pour un montant de 280 611€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Sur les crédits déconcentrés, le montant total consommé est de 1 790 586 € pour un montant délégué de 2 068 328 €. Il s’agit :
 
@@ -1269,7 +1228,6 @@ En 2010,  508 700 € étaient inscrits en LFI (AE =CP) au titre des réserves p
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1291,7 +1249,6 @@ Allocation de reconnaissance (23,31 M€) :  ce montant intègre le paiement de 
 Sur 3145 dossiers déposés dans le cadre du décret du 4 juin 1999, 727 ont été reconnus éligibles et 345 ont obtenu un avis favorable de la commission nationale (CNAIR), dont 339 assortis d’une proposition d’aide exceptionnelle de l’État. Au 31 décembre 2010, 331 dossiers complets avaient fait l’objet d’un versement effectif de ces aides. Sur instruction du Premier ministre les dossiers éligibles mais n’ayant pu aboutir à l’établissement d’un plan d’apurement ont fait l’objet d’un réexamen à partir de 2008. 303 dossiers ont été repris dans ce cadre, sur lesquels 51 ont reçu un avis favorable au 31 décembre 2010 ; pour 39  de ces dossiers réexaminés, des aides avaient été versées à la fin  2010 et une aide exceptionnelle a été délivrée par un préfet au titre du décret du 23 mars 2007 relatif à la sauvegarde du toit familial des rapatriés n’ayant pu bénéficier des autres dispositifs de désendettement. La dépense à ce titre s’est élevée en 2010 à 1,63 M€. Le budget consacré à la réinstallation a également supporté, pour 0,66M€ des mesures  telles que les remises de prêts (articles 44 de la loi du finances rectificative pour 1986 et 10 de la loi du 16 juillet 1987  et la prise en charge de cotisations retraites (loi  du 4 décembre 1985). De plus, 7,34 M€ ont été consacrés à la reconstitution du fonds collectif de réserve  géré par Groupama en vue de servir des aux anciens ressortissants des régimes de retraite complémentaire d’Algérie et des anciens territoires sous souveraineté ou protectorat de la France. Enfin, 0,23M€ ont été consacrés à des aides diverses et  secours d’urgence (décret du 10 mars 1962).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### Plan Harkis : 2,32 M€ (AE) ; 3,15 M€ (CP)
 
@@ -1308,7 +1265,6 @@ Les mesures en faveur des harkis et de leur famille comportaient - outre l’all
 - aides diverses à caractère économique et social : 0,05 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables OPÉRATEURS Programme n° 177 51 -->
 
 ## OPÉRATEURS
 
@@ -1339,7 +1295,6 @@ Les mesures en faveur des harkis et de leur famille comportaient - outre l’all
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2010 fait référence aux plafonds votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificative 2010.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OPÉRATEURS PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1348,7 +1303,6 @@ La subvention pour charges de service public d’un montant de 1 679 620 € (AE
 - Fonctionnement : 673 045 € - Personnel : 2 279 069 € - Investissement : 213 852 €. Constitué sous forme de GIP, cet institut a dispensé en 2010 des formations en vue de préparer aux différents concours des trois fonctions publiques et aux carrières du domaine sanitaire et social (215 stagiaires accueillis, dont 21 en filière administrative, 148 en filière paramédicale et 46 en filière travail social). Ces formations sont destinées en priorité aux jeunes originaires d’outre-mer. L’IFCASS développe également des activités de formation à destination des jeunes de l’agglomération dieppoise. En 2010, l’IFCASS a par ailleurs préparé 47 personnes aux diplômes d’État d’auxiliaire de vie sociale (21 AVS) et d’aide médico-psychologique (26 AMP) ainsi que 10 candidats à la VAE. L’IFCASS a accueilli 9 agents de service hospitalier qualifié (ASHQ). Sur les 281 stagiaires pris en charge, 193 sont originaires des départements et collectivités d’outre-mer, 88 de Haute Normandie. L’IFCASS présente un taux de réussite aux examens d’entrée dans les établissements de formation de 66,18 %. L'écart entre la prévision et la réalisation du nombre d'ETP s'explique par la présence de plusieurs agents à temps partiel au cours de l’année 2010. 47 ETP étaient programmés sous plafond d'emploi en 2010, mais l'agrégat des postes à temps partiel et à temps complet ne s'élève en exécution qu'à 45 ETP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables ANALYSE DES COÛTS Programme n° 177 53 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1433,7 +1387,6 @@ Rapatriés
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 ANALYSE DES COÛTS PLR 2010 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1471,7 +1424,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 Prévention de l’exclusion et insertion des personnes vulnérables ANALYSE DES COÛTS Programme n° 177 55 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1505,7 +1457,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 # PROGRAMME 109
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 Aide à l’accès au logement Programme n° 109 57 -->
 
 #### PROGRAMME 109
 
@@ -1525,7 +1476,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Aide à l’accès au logement Programme n° 109 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1538,7 +1488,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 Le programme 109 « Aide à l’accès au logement » s’inscrit dans l’objectif plus général assigné à la politique du logement de rendre effectif le droit au logement, en aidant les ménages aux ressources modestes à faire face à leurs dépenses et en les accompagnants dans leurs démarches pour l’accès au logement. Principal poste budgétaire de la politique du logement, les aides dites « à la personne » que l’État accorde directement ou indirectement aux ménages les plus modestes, représentent en 2010 plus de 35 % du montant total de prestations d’aides personnelles au logement versées (15,9 Md€ hors frais de gestion, avec un financement réparti entre l’État, les régimes de prestations familiales et les cotisations employeurs). Ces aides ont représenté un segment de dépense plus élevé que prévu en 2010 avec un montant de 5,553 Md€ nécessitant une ouverture de crédits de 192 M€ en loi de finances rectificative de fin d’année, pour financer notamment l’augmentation des prestations résultant de la hausse du chômage. Les barèmes des aides personnelles au logement ont été revalorisés au 1er janvier 2010 : les loyers plafonds, les mensualités plafonds et le forfait de charge ont été actualisés de 0,32% (indexation sur l’indice de référence des loyers). Cette actualisation a permis en 2010 d’atteindre l’objectif fixé d’aider les ménages les plus modestes à faire face à leurs dépenses de logement puisque les taux d’effort des ménages bénéficiaires d’aides personnelles au logement sont globalement en légère baisse en comparaison de ceux de 2009, sauf pour les salariés. L’année 2010 a, en outre, vu la poursuite de la mise en œuvre du chantier national prioritaire pour 2008-2012 lancé par le Premier ministre le 29 janvier 2008, avec la refondation du dispositif d'hébergement et d'accès au logement des personnes sans abri ou mal logées. Élaborée en partenariat avec les associations de lutte contre l'exclusion et les acteurs du logement social, cette refondation s’articule autour de deux grands principes : d’une part, mettre en place un véritable service public de l'hébergement et de l'accès au logement ; d’autre part, faire de l'accès au logement une priorité. Ainsi, des mesures fortes pour l’accès au logement ont été engagées autour de plusieurs axes : offrir un accompagnement social adapté à toute personne en ayant besoin pour accéder au logement, ce qui implique de fixer un cadre national de l’accompagnement (un référentiel de l’accompagnement vers et dans le logement a été élaboré) ; garantir l’accès prioritaire au logement social des personnes sans abri ou mal logées, grâce en particulier à la mobilisation du contingent préfectoral et des logements sociaux d’Action logement et à la simplification des procédures pour les demandeurs de logement social ; mieux prévenir les expulsions, grâce à la sécurisation des propriétaires contre les risques d’impayés. Afin de renforcer le dispositif de prévention et la cohérence des actions des différents partenaires concernés au plan local, la mise en place effective des commissions de coordination des actions de prévention des expulsions locatives (CCAPEX) et le transfert des compétences de la commission des aides publiques au logement (CDAPL) prévus par la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion ont été initiés en 2010. Enfin, dans le champ de l’information du public pour l’accès au logement, l’État a continué, en 2010, en liaison avec l’association nationale pour l’information sur le logement (ANIL), d’apporter son soutien au fonctionnement des associations départementales d’information sur le logement (ADIL). La mission essentielle des ADIL consiste à informer le public sur toute question touchant au logement et à l’habitat. Les 75 ADIL ouvertes au public ont dispensé, en 2010, 893 000 consultations (téléphoniques et sur rendez-vous), avec un taux de satisfaction des usagers ayant consulté une ADIL excellent, notamment pour ce qui concerne l’appréciation sur la qualité des consultations : la compétence des conseillers est unanimement reconnue et les informations reçues sont presque toujours jugées pertinentes, les informations données étant, en général, bien comprises, puisque moins de 1 % des consultants font état de difficultés à cet égard.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 109 Aide à l’accès au logement 59 -->
 
 L’accent est mis par le réseau des ADIL sur l’information en direction des personnes en difficulté, dans le cadre des plans départementaux d’action pour le logement (PDALPD) et de la prévention des expulsions, suite notamment à la mise en place des CCAPEX, et ce, en étroite collaboration avec les préfectures de département et les conseils généraux. Le réseau a par ailleurs contribué à informer le public sur les nouvelles procédures issues de la loi DALO. Certaines ADIL (Hérault, Seine-Saint-Denis, Val-de-Marne, Paris et, depuis 2010, les ADIL de Seine-et-Marne et des Hauts-de-Seine) apportent, de plus, leur expertise juridique, économique et financière à la mise en œuvre du droit au logement opposable en effectuant l’instruction des dossiers soumis à la commission de médiation. On notera que les ADIL concernées correspondent aux zones les plus tendues, zones dans lesquelles le recours au DALO est le plus élevé. Les ADIL sont également de plus en plus sollicitées pour expliquer les nouveaux dispositifs financiers nationaux relatifs à l’accession (Pass-Foncier hier, prêt à taux zéro+ aujourd’hui), à la construction de logements économes en énergie et à l’amélioration de la performance énergétique des biens existants, ainsi que les normes en matière « d’éco-conditionnalité », dans le droit fil du Grenelle de l’environnement. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1554,7 +1503,6 @@ L’accent est mis par le réseau des ADIL sur l’information en direction des 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aide à l’accès au logement Programme n° 109 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1593,7 +1541,6 @@ L’accent est mis par le réseau des ADIL sur l’information en direction des 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 109 Aide à l’accès au logement 61 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1624,7 +1571,6 @@ L’accent est mis par le réseau des ADIL sur l’information en direction des 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l’accès au logement Programme n° 109 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1641,7 +1587,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 109 Aide à l’accès au logement 63 -->
 
 <!-- tableau id=p063-t236 pages=63 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1659,7 +1604,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l’accès au logement Programme n° 109 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1704,7 +1648,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 109 Aide à l’accès au logement 65 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -1734,7 +1677,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aide à l’accès au logement Programme n° 109 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1755,7 +1697,6 @@ Action n°01 (99,84%)
 Action n°02 (0,16%)
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 109 Aide à l’accès au logement 67 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1768,7 +1709,6 @@ comme dans le secteur de l'accession, de diminuer les dépenses de logement (loy
 - les subventions accordées aux associations qui jouent un rôle important dans la mise en œuvre du droit au logement. Les moyens du programme « Aide à l'accès au logement » contribuent, avec les moyens du programme 135 « Développement et amélioration de l’offre de logement », à la mise en œuvre du droit au logement, dont l’effectivité est garantie par la loi n° 2007-390 du 5 mars 2007 sur le droit au logement opposable. Le pilotage du programme est assuré par le directeur général de l’aménagement, du logement et de la nature (DGALN). L’action de l’État consiste principalement à réglementer les aides personnelles au logement (conditions d’octroi, barèmes). Par ailleurs, compte tenu du transfert aux départements des fonds de solidarité pour le logement (FSL) et des ressources financières afférentes, l’action de l’État en faveur de l’accompagnement des personnes en difficulté se concentre sur la politique réglementaire (en particulier, encadrement des FSL, réglementation des expulsions, instauration de commissions) et l’animation locale (copilotage des plans départementaux d’action pour le logement des personnes défavorisées). La mise en œuvre de ce programme implique de multiples acteurs. À cet égard, la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales a renforcé l’intervention des collectivités locales dans le domaine du logement. L’effectivité du droit au logement repose sur le bon fonctionnement des outils que l’État est chargé, conjointement avec le président du conseil général, de mettre en œuvre, tels que les plans départementaux d’action pour le logement des personnes défavorisées (PDALPD) qui visent à coordonner l’action des pouvoirs publics et des acteurs du logement pour permettre l’accès au logement de ces ménages (développement de l’offre à bas loyers et politiques d’attribution) et leur maintien dans le logement (prévention des expulsions). Le paiement des aides personnelles au logement est assuré par les caisses d’allocations familiales et les caisses de mutualité sociale agricole. De nombreuses associations participent à la mise en œuvre, au plan national comme au plan local, de la politique du logement en faveur des personnes en difficulté d’insertion (accompagnement social, accueil d’urgence, médiation bailleurs-locataires). Plusieurs d’entre elles bénéficient de subventions annuelles de fonctionnement. Par ailleurs en lien avec l’agence nationale pour l’information sur le logement (ANIL), les agences départementales pour l’information sur le logement (ADIL) facilitent la recherche d’un logement, par les conseils qu’elles dispensent. Leurs interventions sont également très utiles dans la prévention ou le règlement des conflits entre bailleurs et locataires en difficulté. Ces agences, qui sont au nombre de 75 en 2010, couvrent les trois quarts des départements du territoire national et ont vocation à être renforcées dans les années à venir.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Aide à l’accès au logement Programme n° 109 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 Les crédits relatifs aux aides personnelles au logement sont gérés au sein d’un BOP central, à partir duquel ils sont versés au fonds national d’aide au logement (FNAL), qui a la charge du financement des aides personnelles au logement. Ce fonds regroupe les contributions des différents financeurs : les cotisations des employeurs sur les salaires, la contribution des régimes de prestations familiales, la dotation de l’État assurant l’équilibre du fonds. Les crédits destinés à soutenir le fonctionnement des ADIL et d’autres associations sont également gérés au sein d’un BOP central. Ce programme, qui participe à la réalisation des objectifs poursuivis par les documents de politiques transversales (DPT) « Inclusion sociale », « Ville » et « Outre-mer », se décline en deux actions. RÉCAPITULATION DES ACTIONS
 
@@ -1777,7 +1717,6 @@ ACTION n° 01 : Aides personnelles
 ACTION n° 02 : Information relative au logement et accompagnement des publics en difficulté
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 109 Aide à l’accès au logement 69 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1817,7 +1756,6 @@ Les aides personnelles au logement (APL) ont pour finalité de diminuer les dép
 [^90]: 90 euros en 2003.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Aide à l’accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### OBJECTIF n° 2 : Favoriser l’insertion par le logement des personnes en grande difficulté
 
@@ -1842,7 +1780,6 @@ Il s’agit d’évaluer plutôt l’accueil dans le parc de logements conventio
 Les approches sont donc différentes, mais correspondent à la politique volontariste menée par le ministère sur la question de la transition de l’hébergement au logement.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 109 Aide à l’accès au logement 71 -->
 
 #### OBJECTIF n° 3 : Veiller à une bonne information du public dans le domaine du logement
 
@@ -1863,7 +1800,6 @@ Sources des données : Agence nationale pour l’information sur le logement (AN
 L’appréciation sur la qualité des consultations est excellente, la compétence des conseillers reconnue et les informations reçues jugées presque toujours pertinentes. Le résultat 2010 s’avère ainsi supérieur à la prévision, ce qui peut s’expliquer par deux raisons principales. D’une part, le nombre de consultations en 2010 a diminué par rapport à 2009, alors que deux ADIL supplémentaires ont été créées, d’où un accès plus aisé pour les demandeurs d’information. Paradoxalement, la crise a eu pour effet de rendre les ADIL plus accessibles et de réduire les délais nécessaires à l’obtention d’un rendez-vous, ce qui a contribué à la satisfaction des personnes sollicitant les ADIL. D’autre part, alors que les consultations les plus difficiles, aux dires des conseillers, sont celles qui conduisent à expliquer à un candidat modeste à l’accession que son projet n’est pas réalisable, en 2009 et 2010, les aides publiques importantes, notamment pour les ménages les plus modestes (Pass-foncier et doublement du prêt à taux zéro dans le cadre du plan de relance de l’économie), ont permis la réalisation de plus de projets d’accession, augmentant le sentiment de satisfaction. L’enquête de satisfaction indique que 99 % des personnes interrogées se disent prêtes à recommander l’ADIL à leurs relations pour toute question ayant trait au logement. Elle permet également de révéler que 33 % des personnes interrogées ont consulté le site Internet des ADIL ou de l’ANIL, pourcentage toujours en augmentation régulière. La grande majorité d’entre elles (92 %) jugent utiles les informations qu’elles y ont trouvées. Néanmoins, cet indicateur ne traduit que partiellement le service rendu par les ADIL aux usagers (information adaptée et de qualité) puisque, notamment, il ne prend pas en compte les consultations téléphoniques qui occupent une place prépondérante dans les demandes de renseignements et ne permet pas d’évaluer le dynamisme de chaque ADIL dans la mise en place des actions d’information du public. Une modification progressive de l’activité des ADIL est ainsi constatée depuis 2008, ce qui va conduire à entamer une réflexion sur les ajustements nécessaires à apporter à l’indicateur de performance. Cette réflexion pourra être effectuée dans le cadre du projet de loi de finances pour 2012.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1886,7 +1822,6 @@ L’appréciation sur la qualité des consultations est excellente, la compéten
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 73 -->
 
 <!-- tableau id=p073-t184 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1926,7 +1861,6 @@ L’appréciation sur la qualité des consultations est excellente, la compéten
 Compte tenu de leur nature (subventions), les dépenses relevant du programme 109  « Aide à l’accès au logement » sont inscrites et exécutées en AE = CP. Le traitement comptable des engagements et des mandatements fait en fin de gestion 2010 n’ayant pu toutefois être concomitant, apparaît un décalage entre la dépense en AE et celle en CP, qui donne lieu à une charge à payer. Il convient de noter que cet échéancier ne permet pas de rendre compte des reports de charges du FNAL à l’égard des organismes de sécurité sociale, qui, selon la comptabilité du FNAL, sont de 7 M€. Une inscription a par ailleurs été faite dans les comptes de l’État.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1971,7 +1905,6 @@ Le tableau ci-après compare les prévisions faites lors de l’élaboration du 
 Pour l’année 2010, la tendance à la hausse des dépenses à la charge du FNAL constatée en 2009 s'est confirmée, en particulier au cours du dernier trimestre de l'année 2010 qui a enregistré une croissance plus marquée de la dépense. Contrairement à l'exercice 2009 qui avait enregistré le changement de la période de référence retenue pour la prise en compte des ressources des bénéficiaires, ce qui avait entraîné une augmentation exceptionnelle du nombre des bénéficiaires, l'exercice 2010 n'enregistre pas une telle modification. On constate néanmoins une augmentation de la dépense sous l'effet de la crise économique et de la hausse du chômage (+ 237 M€). La contribution des régimes sociaux au financement de l’APL a légèrement augmenté (+ 66 M€) par rapport à 2009, par le seul effet de l'augmentation des prestations versées. Dans le même temps, les cotisations des employeurs ont été un peu moins dynamiques que prévues (- 4 M€). Cette baisse est largement compensée par une augmentation de la contribution sur les tabacs - correspondant à la compensation des cotisations employeurs non perçues suite au relèvement du seuil d’exonération des cotisations - plus importante que prévue (+ 13 M€).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 75 -->
 
 Au vu des éléments d’exécution, la contribution de l’État a été abondée de 191,7 M€ en loi de finances rectificative pour 2010 dont 126,7 M€ au titre des seuls besoins 2010 et 65 M€ au titre de la couverture des besoins antérieurs à 2010. Au total, les ressources pour le FNAL de l’année 2010 ont été supérieures aux charges de 58 M€. Le report de charges à l’égard des organismes de sécurité sociale de 65 M€ à fin 2009 a pu être ramené à 7 M€ à fin 2010. ACTION n° 02 : Information relative au logement et accompagnement des publics en difficulté
 
@@ -1999,7 +1932,6 @@ L’action « Information relative au logement et accompagnement des publics en 
 La dotation consacrée au financement du réseau constitué par l’ANIL et les ADIL s’est élevée, en 2010, à 7,47 M€, pour une inscription en LFI de 7,20 M€, les reports de 49,33 k€ de crédits non consommés en 2009 ayant permis d’abonder cette ligne. 6,16 M€ ont été versés aux 75 agences départementales (soit une subvention unitaire moyenne de 82 k€). L’ANIL a bénéficié, quant à elle, d’une subvention de 1,306 M€. Les 75 ADIL ouvertes au public ont dispensé, en 2010, 893 000 consultations (téléphoniques et sur rendez-vous), soit 4 % de moins qu’en 2009. Cette diminution, qui fait suite à celles observées en 2008 et 2009, traduit une évolution progressive de l’activité des ADIL en réponse aux demandes des partenaires locaux, comme de l’État. De plus en plus sollicitées pour expliquer les nouveaux dispositifs nationaux (Pass-Foncier, PTZ, …), elles sont également de plus en plus mises à contribution par leurs partenaires locaux, collectivités territoriales, associations et organismes professionnels pour des interventions dans le cadre des plans départementaux d’action pour le logement (PDALPD), commissions de coordination des actions de prévention des expulsions (CCAPEX), etc. Cette évolution, faute d’une augmentation significative des ressources des ADIL, conduit à limiter le temps consacré aux consultations du public. 86 % des consultations des ADIL ont trait à l’accession, l’amélioration de l’habitat, la copropriété ou la location. Les questions relatives à la location sont largement majoritaires dans les visites sans rendez-vous, ce qui n’est pas le cas pour les visites avec rendez-vous.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 L’accent est mis par le réseau des ADIL sur l’information en direction des personnes en difficulté, dans le cadre des PDALPD et de la prévention des expulsions, suite notamment à la mise en place des CCAPEX (expérimentation dans six départements début 2010 : Haute-Garonne, Ille-et-Vilaine, Jura, Loir-et-Cher, Meurthe-et-Moselle, Orne) et ce, en étroite collaboration avec les préfectures de département et les conseils généraux. Le réseau a par ailleurs contribué à informer le public sur les nouvelles procédures issues de la loi DALO, à travers des sessions de formation sur ce sujet à l’attention des travailleurs sociaux et des associations, sur la base des outils spécifiques élaborés par l’ANIL avec l’appui d’un groupe d’ADIL. Certaines ADIL (Hérault, Seine-Saint-Denis, Val-de-Marne, Paris et, depuis 2010, les ADIL de Seine-et-Marne et des Hauts-de-Seine) apportent en outre leur expertise juridique, économique et financière à la mise en œuvre du droit au logement opposable en effectuant l’instruction des dossiers soumis à la commission de médiation. On notera que les ADIL concernées correspondent aux zones les plus tendues, zones dans lesquelles le recours au DALO est le plus élevé.
 
@@ -2008,7 +1940,6 @@ L’accent est mis par le réseau des ADIL sur l’information en direction des 
 Le montant total des subventions que l’État a octroyées en 2010 à certains organismes qui concourent à la mise en œuvre des politiques du logement s’est élevé à 1,36 M€ pour une inscription en LFI de 1,50 M€. L’État a participé au soutien financier d’un réseau constitué d’une trentaine d’associations et fédérations (observatoire des loyers, associations œuvrant pour le droit au logement, associations de locataires, associations de gens du voyage…) pour un montant de 1,26 M€. En outre 94,30 k€ ont été mobilisés au titre de la réserve parlementaire, conformément au vote du Parlement lors du débat budgétaire.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 109 Aide à l’accès au logement 77 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2061,7 +1992,6 @@ Information relative au logement et accompagnement des publics en difficulté
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Aide à l’accès au logement Programme n° 109 ANALYSE DES COÛTS PLR 2010 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -2111,7 +2041,6 @@ Les crédits de soutien, identifiés dans l’action 5 du programme 135 « Déve
 - 45,07 M€ correspondant à 510 ETPT œuvrant pour l’action 2 « Information relative au logement et accompagnement des publics en difficulté ».
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 109 Aide à l’accès au logement 79 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2143,7 +2072,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 # PROGRAMME 135
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement Programme n° 135 81 -->
 
 #### PROGRAMME 135
 
@@ -2164,7 +2092,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement et amélioration de l’offre de logement Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2179,17 +2106,14 @@ Le programme « Développement et amélioration de l’offre de logements » por
 [^5]: 5 Chiffre incluant le financement par le produit spécifique hébergement.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement RAPPORT ANNUEL DE PERFORMANCES Programme n° 135 83 -->
 
 Le doublement du prêt à taux zéro dans le neuf, autre mesure du plan de relance de l’économie maintenue au premier semestre 2010, puis, à compter du 1er juillet 2010, transformée en majoration de 50 % pendant les 6 derniers mois de l’année, a aussi permis de soutenir efficacement la production dans le parc privé ainsi que l’accession à la propriété, notamment en zones tendues, Enfin, le dispositif fiscal d’incitation à l’investissement locatif Scellier, mis en place à partir du 1er janvier 2009, plus attractif que les anciens dispositifs, puisqu’il propose un principe de réduction d’impôt à la place du mécanisme d’amortissement, a également joué son plein effet et fait de l’investissement locatif un levier essentiel du plan de relance gouvernemental. Le ciblage des financements sur les marchés les plus tendus a par ailleurs été renforcé puisque ce dispositif a été réservé aux zones où il existe un réel déséquilibre entre l’offre et la demande. La zone C, la moins tendue, est désormais exclue, sauf en cas de dérogation accordée par le ministre chargé du logement (article 83 de la loi de finances pour 2010 mis en œuvre par le décret n° 2010-1112 du 23 septembre 2010). Au-delà des effets du plan de relance de l’économie, un meilleur ciblage géographique de l’effort de construction, notamment pour le logement locatif social, a été poursuivi pour permettre, à moyen terme, une détente suffisante des marchés en zones tendues, où se concentrent les proportions les plus importantes de recours devant les commissions de médiation du droit au logement opposable (DALO). S’il reste des efforts à accomplir pour rendre le droit au logement opposable effectif dans ces zones (206 000 recours en vue d’un logement ont été déposés au 31 décembre 2010 avec deux tiers des recours totaux sur la France entière concernant l’Ile de France et 42,4 % en moyenne des décisions des commissions de médiation conduisant à reconnaître le ménage requérant comme prioritaire et devant être logé en urgence), des progrès sont faits au fur et à mesure de la mise en œuvre du DALO. Les besoins de localisation des logements sont mieux cernés, les conditions d’attribution des logements sont améliorées et les contingents des réservataires mieux mobilisés, ce qui conduit à de très bons résultats en 2010 en matière de relogement des bénéficiaires du DALO. D’ici la fin de l’année 2011, les travaux visant à la mise en place du dispositif relatif à la connaissance de la demande de logements sociaux, en application de l’article 117 de la loi du 25 mars 2009, permettront également d’affiner, par territoire, les données sur le nombre et les caractéristiques des demandeurs de logements sociaux. Autre objectif assigné au programme, la mixité sociale, avec le rééquilibrage de l’offre de logements sociaux à l’échelle de la ville et de l’intercommunalité par application de l’article L. 302-5 du code de la construction et de l’habitation (article 55 de la loi « Solidarité et renouvellement urbains »), a produit des effets globalement positifs en 2010. En effet, pour un objectif total de 21 315 logements locatifs sociaux en 2010, 50 845 logements locatifs sociaux ont été financés dans les communes soumises à l'article 55. Outre le développement de l’offre de logements, l’année 2010 a également vu des avancées importantes en termes d’amélioration de la qualité des parcs de logements, autre priorité forte du programme 135. Levier du chantier national prioritaire pour 2008-2012 lancé par le Premier ministre pour l’hébergement et le logement des personnes mal logées ou sans abri, la lutte contre l’habitat indigne était en 2010 la première priorité de l’Agence nationale de l’habitat (Anah). L’agence, qui a consacré à cet effet la moitié du fonds exceptionnel de 200 M€ qui lui a été confié pour la période 2009-2010 dans le cadre du plan de relance de l’économie, a ainsi financé en 2010 des travaux dans près de 18 000 logements indignes ou très dégradés, proches de l’indignité. Pour la période 2009-2010, l’Agence nationale de l’habitat (Anah) a affecté l’autre moitié du fonds exceptionnel de 200 M€ du plan de relance de l’économie à la rénovation de logements énergivores appartenant à des propriétaires occupants sous condition de ressources, permettant des travaux avec un volet « énergie » dans plus de 32 000 logements. Plus de 17 500 subventions ont en outre été accordées pour le handicap et le maintien à domicile des personnes âgées.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement et amélioration de l’offre de logement Programme n° 135 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 Dans le cadre du plan de relance de l’économie depuis janvier 2009, l’Anah avait notamment créé, pour les gros travaux, de nouvelles incitations subordonnées à une forte réduction de la consommation d'énergie. Désormais en charge d'un fonds d'aide à la rénovation thermique (FART) mis en œuvre à l’été 2010 dans le cadre des investissements d’avenir du Grand emprunt national pour aider les particuliers à améliorer la performance énergétique de leur logement, l’agence a ainsi renforcé en 2010 son aide à la réalisation des travaux d'économie d'énergie pour les ménages modestes. Pour mieux articuler l’aide de solidarité écologique versée par le FART avec les aides habituelles de l’agence et également pour prendre en compte la réorientation de son action vers de nouvelles priorités, l’Anah, en concertation avec ses partenaires, a réformé son régime d’aides en 2010, avec une entrée en vigueur au 1er janvier 2011. Enfin, la maîtrise de l'impact environnemental des logements, et tout particulièrement la maîtrise de la consommation énergétique, constituent plus que jamais des priorités intégrées dans la politique du logement, avec une importance réaffirmée à l'occasion du Grenelle de l'environnement. En matière de bâtiments neufs, le décret n° 2010-1269 du 26 octobre 2010 relatif aux caractéristiques thermiques et à la performance énergétique des constructions fixe les exigences que doivent respecter les bâtiments neufs et les parties nouvelles de bâtiments, notamment pour ce qui concerne la limitation de la consommation d’énergie primaire, l’optimisation de la conception du bâti, indépendamment des systèmes énergétiques mis en œuvre, et le confort en été avec une limitation des surchauffes dans le bâtiment en période estivale. Cette nouvelle réglementation thermique dite « RT 2012 » s’applique à tous les permis de construire déposés à partir du 28 octobre 2011 pour les bâtiments neufs à usage de bureaux ou d’enseignement, les établissements d’accueil de la petite enfance et les bâtiments à usage d’habitation construits en zone ANRU et, de manière plus générale, à tous les permis de construire déposés à partir du 1er janvier 2013 pour les autres bâtiments neufs à usage d’habitation. Elle généralise les bâtiments basse consommation » (BBC) et doit permettre une diminution substantielle de la consommation globale d’énergie. Pour ce qui concerne l’amélioration de la performance énergétique, dans le parc privé, sur la période 2009-2010, ce sont environ 150 000 éco-prêts à taux zéro, dispositif de prêt aidé lancé en avril 2009 suite au Grenelle de l’environnement, qui ont été distribués, permettant d’améliorer la performance énergétique d’autant de logements. L’objectif pour 2013 étant de 400 000 rénovations par an, une réforme des dispositifs d’aide à l’amélioration de la performance énergétique dans le parc privé de logements est prévue afin d’augmenter le nombre de rénovations thermiques de logements. En parallèle, pour l’ensemble du parc public, près de 65 000 éco-prêts logement social ont été accordés à la fin de l’année 2010 dans le même objectif. De manière générale, l’aide financière exceptionnelle apportée par le plan de relance de l’économie, qui s’est terminé fin 2010, a permis le soutien de l’économie du bâtiment et de la construction ainsi que le renforcement de certaines politiques du logement. A l’issue de cette période, de nouvelles orientations pour la politique des aides à la pierre ont pu se dessiner (réforme de l’accession à la propriété et réforme du régime des aides de l’Anah mises en œuvre à compter du 1er janvier 2011) ou donnent lieu à des réflexions qui peuvent déboucher sur de nouvelles évolutions (réforme des aides à l’amélioration de la performance énergétique ou réforme de l’investissement locatif). Les objectifs et les indicateurs du programme seront revus en conséquence, le cas échéant, dans le cadre du projet de loi de finances 2012.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement RAPPORT ANNUEL DE PERFORMANCES Programme n° 135 85 -->
 
 <!-- tableau id=p085-t151 pages=85 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2214,7 +2138,6 @@ Dans le cadre du plan de relance de l’économie depuis janvier 2009, l’Anah 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2265,7 +2188,6 @@ Dans le cadre du plan de relance de l’économie depuis janvier 2009, l’Anah 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 87 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2308,7 +2230,6 @@ Dans le cadre du plan de relance de l’économie depuis janvier 2009, l’Anah 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2328,7 +2249,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 89 -->
 
 <!-- tableau id=p089-t236 pages=89 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2364,7 +2284,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2410,7 +2329,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 91 -->
 
 <!-- tableau id=p091-t137 pages=91 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2432,7 +2350,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES6
 
@@ -2648,15 +2565,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 97 -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 [^6]: 6 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 97 -->
 
 <!-- tableau id=p097-t597 pages=97-98 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
@@ -2678,15 +2592,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 97 -->
 
 [^7]: 7 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p098-t290 pages=98 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
@@ -2708,7 +2619,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 135 Développement et amélioration de l’offre de logement 99 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2726,7 +2636,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement et amélioration de l’offre de logement Programme n° 135 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2751,7 +2660,6 @@ ACTION n° 04 : Réglementation de l’habitat, politique technique et qualité 
 ACTION n° 05 : Soutien
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 101 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2801,7 +2709,6 @@ Ce sous-indicateur est renseigné à partir de l’enquête sur le parc locatif 
 En ce qui concerne l’année 2010 (résultats au 1er janvier 2011), il s’agit encore d’une prévision qui prend en compte l’impact prévisible du plan de relance qui contribuera à une légère amélioration du taux de mobilité ; le réalisé sera disponible seulement fin 2011, grâce à l’entrée en vigueur partielle du répertoire des logements locatifs sociaux (RPLS) qui remplace désormais EPLS. Source des données : MEDDTL/DGALN
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux (en PLUS, PLAI et PLS) en zone tendue, moyennement tendue et détendue
 
@@ -2862,7 +2769,6 @@ En complément de l’indicateur portant sur tous les types de loyers maîtrisé
 Source des données : Agence nationale de l’habitat (Anah).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 103 -->
 
 #### INDICATEUR 1.4 : Part des personnes relogées parmi les personnes désignées prioritaires par les commissions de médiation DALO et n’ayant pas refusé l’offre (en année civile)
 
@@ -2887,12 +2793,10 @@ Sources des données : MEDDTL/DGALN En 2010, les données, de la saisine de la c
 Le taux de mobilité dans le parc locatif social (sous-indicateur 1.1.2), particulièrement bas en zone tendue, reflète la situation actuelle de forte tension sur le parc social et de « captivité » de ses occupants. Cette tension se traduit par des difficultés d’accès accrues pour les ménages demandeurs, qui se retrouvent dans les résultats relatifs à l’ancienneté des demandes (sous-indicateur 1.1.1) compte tenu de la difficulté à satisfaire la demande en zone tendue. Un des enjeux fondamentaux pour l’État reste donc de réintroduire la fluidité nécessaire sur tous les segments du marché du logement. L’augmentation du taux de mobilité attendue doit traduire cette fluidité retrouvée. Pour mémoire, on peut rappeler que le parc privé, qui comporte une proportion nettement supérieure de petits logements et qui joue par conséquent un rôle primordial dans le démarrage des parcours résidentiels des jeunes adultes, est de plus caractérisé par des loyers supérieurs à ceux du parc social. Il connaît de façon structurelle des taux de rotation largement supérieurs à ceux du parc social. L’analyse du taux de mobilité des différentes régions de métropole met en évidence que la Corse, la région PACA et l’Île de France sont les régions les plus tendues avec des taux de 5,4 % en Corse et 6,2% pour PACA et l’Ile de France en 2009. A contrario, l’Auvergne, la Bourgogne, la Bretagne, le Centre, la Champagne Ardenne, le Limousin, Midi-Pyrénées, Pays de la Loire, Poitou-Charentes et la Franche Comté sont les régions les moins tendues avec respectivement des taux de mobilité au-dessus de 12 % en 2009. Cette même analyse du taux de mobilité sur les 22 communes les plus peuplées de métropole met en évidence que les communes les plus tendues sont Aix en Provence (3,9%), Paris (5%), Nice (5,1%), puis Marseille (5,18%). Sur ces 22 communes les plus peuplées, les moins tendues sont Toulouse (14,6%), Le Mans (14,3%), Angers (13,7%) et Brest (12,7%).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Les résultats territorialisés sur la fluidité du parc de logements sociaux contribuent à fournir les données nécessaires au recentrage sur les zones tendues, demandé par le ministre chargé du logement, et à la programmation des aides à la pierre, destinées à l’offre nouvelle de logements locatifs sociaux. De la même manière, il a été demandé aux préfets de région de poursuivre la même démarche dans les propositions faites aux comités régionaux de l’habitat de répartition des crédits du logement social afin de favoriser au sein de chaque région les territoires les plus tendus. La mise en œuvre du nouveau dispositif relatif à la demande de logements locatifs sociaux (refonte du numéro unique d’enregistrement de la demande) devrait faciliter la programmation nationale et infra régionale pour l’exercice de programmation de 2012. L’indicateur relatif à la production de logements locatifs sociaux (indicateur 1.2) souligne que le recentrage de la production vers les zones les plus tendues du territoire, celles où les besoins en logement sont les plus prégnants, s’est très sensiblement renforcé en 2010. Le poids de la zone la plus tendue a ainsi gagné 8 points en 2010 par rapport à 2009 pour atteindre le niveau record de 33 % de la production. Un effort exceptionnel a donc été réalisé cette année dans cette zone, exclusivement située en Île-de-France, Provence-Alpes-Côte d’Azur et dans une moindre mesure en Rhône-Alpes. Ce résultat converge fortement vers l’objectif cible de 35 % de la production en zone la plus tendue. Il convient cependant de rappeler que les logements financés ne seront mis en service que dans 3 ou 4 ans d’où l’impact encore peu visible des financements sur les mises en location et le taux de mobilité (cf. indicateur 1.1.2). Mais au-delà de ces territoires très fortement tendus, l’effort de recentrage est également marqué au sein de la zone dite moyennement tendue. En effet, alors que le poids de cette zone diminue globalement, l’écart se creuse en son sein au profit des agglomérations les plus tendues. Si l’on exclut du calcul de l’indicateur les structures à destination des personnes âgées ou handicapées, qui répondent à des besoins autres que ceux de la tension classique du marché du logement, le recentrage est encore plus sensible, le poids de la zone la plus tendue s’élevant à 36 % et celui de la zone détendue reculant à 15 %. Toutefois, ces très bons résultats sont à nuancer par la baisse, entre 2009 et 2010, de la part des logements neufs par rapport à l’acquisition-amélioration. Cette baisse est particulièrement sensible en Île-de-France où, en 2010, seule la moitié de la production a été réalisée en neuf, ce qui constitue un niveau exceptionnellement bas (près de 60 % en 2009). Le développement de l’offre de logements à loyers maîtrisés (indicateur 1.3) a été recentré en 2010 sur les zones tendues. La part des logements à loyers maîtrisé en zone A continue d’augmenter avec 48 % des logements aidés, soit une part supérieure à la cible. Toutefois, l’analyse montre qu’en zone tendue, les loyers de marché élevés rendent inefficace l’aide de l’Anah pour conventionner à loyer social et très social, et qu’a contrario, dans les zones détendues, le faible écart entre le loyer de marché et le loyer social génère un effet d’aubaine. Ainsi, depuis la réforme du régime des aides de l’Anah mise en œuvre à compter du 1er janvier 2011, le conventionnement conditionne l’obtention des aides par les propriétaires bailleurs et la majoration des aides pour des niveaux de loyers inférieurs (LCS et LCTS) est conditionnée à la participation des collectivités et à un écart minimum entre le loyer de marché et le loyer social. Pour ce qui concerne l’indicateur relatif à la part des personnes relogées parmi les personnes désignées prioritaires par les commissions de médiation DALO (indicateur 1.4), la prévision 2010 ainsi que la cible 2011 ont été dépassées. Ces résultats ont pu être obtenus grâce à la mobilisation progressive des logements d’Action logement, à la récupération du contingent préfectoral de logements réservés, au meilleur suivi des attributions et à la mise en place de logements de transition (développement de l’intermédiation locative).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 105 -->
 
 #### OBJECTIF n° 2 : Mieux répartir les logements sociaux au sein des agglomérations
 
@@ -2924,7 +2828,6 @@ Source des données : MEDDTL/DGALN et Infocentre SISAL
 Toutes les tranches de répartition des communes soumises à l’article 55 en 2010 suivant leur taux de logements sociaux connaissent une forte augmentation en matière de logements financés ou agréés. L’effort de construction constaté en 2010 et conduisant à des résultats records à l’échelle nationale (plus de 130 000 logements) s’est concentré sur les communes déficitaires. La tranche [0-5 %] affiche des résultats très encourageants, en augmentation de plus de 20 points par rapport au réalisé 2009, même si cela est encore insuffisant pour atteindre l’objectif cible de 100 %. La perspective de la fin de la 3e période triennale 2008-2010 a incité les communes retardataires à produire un effort de rattrapage en 2010. La tranche [5-10 %] continue sa progression qui depuis 2009 dépasse l’objectif cible. Les communes des tranches [10-15 %] et [15-20 %] maintiennent leur effort de construction bien au-delà de leur objectif de rattrapage qui, ramené sur une année, représente en moyenne 25 logements. A l’issue de la 3e période triennale susmentionnée et comme prévu par la loi (article L. 302-9 du code de la construction et de l’habitation), un rapport faisant le bilan du respect, par les communes concernées, de leurs obligations en matière de réalisation de logements locatifs sociaux sera transmis au Parlement à l’automne 2011.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### OBJECTIF n° 3 : Améliorer et adapter la qualité du parc privé
 
@@ -2967,7 +2870,6 @@ Source des données : Agence nationale de l’habitat (Anah). Cet indicateur est
 Le niveau 2010 de l’indicateur représentant le pourcentage des subventions accordées par l’Anah pour sortir d’une situation d’indignité par rapport au total des subventions accordées par l’Anah (indicateur 3.1), inférieur à la prévision initiale, est une conséquence de l’élargissement des actions de l’Anah à l’habitat très dégradé, dans le cadre de la lutte contre l’habitat indigne. En intégrant dans l'indicateur le pourcentage des subventions accordées par l'Anah pour prévenir les situations d'indignité (aide pour l'habitat très dégradé), le taux s'élève alors à 51,7%, c’est à dire qu’il est stable par rapport à 2009 si l’on intègre également en 2009 l’habitat très dégradé.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 107 -->
 
 La réforme du régime des aides de l’Anah, qui généralise l’utilisation d’une grille d’évaluation de la dégradation de l’habitat pour définir le montant de l’aide allouée, permettra d’agir en priorité pour les logements les plus dégradés. Concernant l’indicateur portant sur le taux de logements aidés par l’Anah en vue d’une adaptation aux besoins des personnes âgées ou handicapées (indicateur 3.2), la fixation de la cible en PLF 2010 avait anticipé les nouvelles priorités de l’Anah et la réforme de son régime d’aide ainsi que le démarrage du programme de lutte contre la précarité énergétique au second semestre 2010. Le délai dans la mise au point du protocole opératoire avec le Commissariat général aux investissements a profité à l’action handicap et vieillissement dont les réalisations pour les propriétaires occupants aboutissent à un dépassement important de la cible fixée dans le PAP 2010. En 2011, le nouveau régime des aides de l’Anah, concentrera l’action sur les ménages en réelle perte d’autonomie dans leur logement en conditionnant l’obtention des aides à la fourniture de justificatifs (du handicap ou de la perte d’autonomie ainsi que de l’adéquation du projet de travaux aux besoins). Il devrait permettre d’atteindre la cible retenue pour 2011, fixée à 14 500 logements. OBJECTIF n° 4 : Développer l’accession sociale à la propriété
 
@@ -3008,7 +2910,6 @@ Cet indicateur représente le total des bénéficiaires du PTZ disposant de reve
 Source des données : MEDDTL / DGALN d’après les informations sur les prêts à taux zéro (PTZ) et les prêts à l’accession sociale (PAS) centralisées par la société de gestion du fonds de garantie de l’accession sociale à la propriété (SGFGAS).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3032,7 +2933,6 @@ Mode de calcul : L’augmentation annuelle des usages spécifiques de l’élect
 La consommation énergétique globale des logements, corrigée des variations climatiques, a diminué de 1,2 % en 2009 par rapport à ce qu’elle était en 2008. De même, il est observé une diminution de 2 % du chiffre correspondant uniquement à la part du chauffage. La tendance est donc bonne, étant entendu qu’il ne faut pas exclure l’effet conjoncturel de la crise économique.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 109 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3065,7 +2965,6 @@ Précisions méthodologiques
 Les dépenses de personnel relatives à la politique du logement sont exécutées sur le programme 217 « Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de la mer » de la mission « Environnement, développement et aménagement durables ». Elles sont donc commentées dans le rapport annuel de performances pour 2010 de ce programme.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE
 
@@ -3094,7 +2993,6 @@ En 2010, 162 M€ en AE et 166,33 M€ en CP ont été transférés du programme
 - S’agissant des paiements : les 89,38 M€ de CP « relance » consommés correspondent aux CP versés en couverture des engagements effectués dans le cadre du plan de relance.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 111 -->
 
 Hébergement 0,92 M€ en AE et 13,33 M€ en CP ont été reportés de 2009 en 2010 et 12 M€ en AE et 18,67 M€ en CP ont été transférés en 2010 du programme 317 vers le programme 135. Ces crédits avaient pour objet de financer de nouvelles places d’hébergement, dans le but notamment de diminuer le nombre de personnes par chambre (« desserrement » des places existantes). Une subvention spécifique, dite « produit spécifique hébergement », finançant la création de places d’hébergement selon des modalités codifiées dans le code de la construction et de l’habitation afin d’en faciliter la production et d’en maîtriser les coûts de fonctionnement, a été créée par le décret n° 2009-1293 du 26 octobre 2009 relatif au financement des résidences hôtelières à vocation sociale et à la création d’établissements d’hébergement. Les taux pour cette subvention sont les mêmes que ceux qui sont applicables aux logements mentionnés pour les PLAI, mais peuvent être portés à 50 % du prix de revient pour les dossiers instruits dans le cadre du plan de relance de l’économie, afin d’accélérer leur réalisation. En outre, une dérogation à ce taux maximum de la subvention peut être autorisée par le préfet de région. Le taux de subvention est alors décidé par le préfet de département en fonction de l’optimisation des coûts de fonctionnement dans la limite de 80 %. Au titre du plan de relance, 358 logements dans 19 structures ont été financés en 2010. Pour cela, la totalité des crédits disponibles au titre du plan de relance a été mobilisée. Ces crédits ont été complétés par des crédits de droit commun : au total, 13,7 M€ de subventions ont été engagés pour un montant de travaux de 29,5 M€. Accession sociale à la propriété – Pass-foncier 41,51 M€ en AE et 28,99 M€ en CP ont été reportés de 2009 en 2010 et 16,67 M€ en CP ont été transférés du programme 317 vers le programme 135. Ces crédits étaient destinés à la mise en place d’une subvention visant à compenser partiellement les aides versées par les collectivités qui subventionnent des opérations en Pass-foncier. Cette mesure du plan de relance a permis d’inciter financièrement les collectivités territoriales à intégrer l’accession sociale à la propriété comme une des composantes de la politique du logement, justifiant une intervention publique. Elle constitue, de plus, pour les services de l’État, un levier pour mieux connaître et encourager les politiques locales en faveur de l’accession sociale à la propriété. Ces crédits correspondaient à un objectif de réalisation de 30 000 opérations en Pass-foncier sur 2009 et 2010, objectif atteint à plus de 90 % : d’après le bilan effectué par Action logement, 27 265 offres de Pass-foncier auraient été émises par le réseau en 2009 et 2010, ce qui témoigne du fort effet incitatif de la mesure. La consommation des crédits budgétaires alloués au Pass-foncier en 2010 s’élève à 20,13 M€ en autorisations d’engagement et 17,83 M€ en crédits de paiement ce qui correspond à 14 092 opérations subventionnées en 2010. Avec les 4 800 opérations subventionnées en 2009, c’est 18 892 aides de collectivités qui ont bénéficié de la subvention de l’État sur 2009-2010, soit 73 % des opérations engagées en Pass-foncier. Le taux de chute observé provient du fait que toutes les collectivités n’ont pas sollicité la subvention de l’Etat (méconnaissance du dispositif, opérations montées avant son lancement…) ou n’ont pas pu justifier de l’éligibilité de leurs opérations à la subvention de l’État dans les délais impartis (fin de gestion).
 
@@ -3103,7 +3001,6 @@ Hébergement 0,92 M€ en AE et 13,33 M€ en CP ont été reportés de 2009 en 
 Le tableau suivant récapitule les taux de consommation des crédits disponibles au titre du plan de relance de l’économie en 2010 en rapportant la consommation, d’une part aux crédits prévus dans l’action 1 « Soutien à la construction et à l’accession sociale » du programme 317, d’autre part, aux crédits effectivement transférés vers le programme 135. La différence n’est effective qu’en crédits de paiement dans la mesure où, par construction, les crédits transférés ou reportés, ne pouvaient être consommés dans l’année 2010 en raison du caractère pluriannuel des paiements pour les opérations de logement locatif social et d’hébergement.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p112-t113 pages=112 -->
 |  | Logement locatif social | Hébergement | Pass-foncier | Total |
@@ -3157,7 +3054,6 @@ Le tableau suivant récapitule les taux de consommation des crédits disponibles
 Dans le cadre du plan de relance de l'économie, l'Agence nationale de l’habitat (Anah) a été chargée de la gestion d'un fonds exceptionnel dotée d’une capacité d’engagement de 220 M€ en 2009. Une dotation complémentaire de 8 M€ en autorisations d’engagement a été versée à ce fonds en 2010. Ces 228 M€ de capacité d'engagement versés par le programme 317 de la mission « Plan de relance de l'économie » ont été affectés à la lutte contre la précarité énergétique et l'habitat indigne ainsi qu’à l’amélioration des centres d’hébergement, conformément aux conventions signées à cet effet. L'exacte équivalence en crédits de paiement a été versée par le programme 317 à l'agence, 153 M€ en 2009 et 75 M€ en 2010.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 113 -->
 
 Lutte contre la précarité énergétique et l'habitat indigne 200 M€ ont été consacrés à la lutte contre la précarité énergétique et l'habitat indigne afin de réaliser des travaux de rénovation de logements de propriétaires occupants modestes, de copropriétés dégradées et de logements traités dans le cadre d'opérations programmées de lutte contre l'habitat indigne. Le plan a permis l’amélioration de 79 886 logements au bénéfice de propriétaires bailleurs, occupants et de copropriétés en 2009 et de 9 303 logements de propriétaires occupants modestes en 2010.
 
@@ -3199,7 +3095,6 @@ Selon le type de demandeur, le fléchage sur les financements des crédits du pl
 Pour l’hébergement, le nombre de logements financés en 2010 n’est pas disponible.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p114-t180 pages=114 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3234,14 +3129,12 @@ Pour l’hébergement, le nombre de logements financés en 2010 n’est pas disp
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 115 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Le montant des restes à payer au 31 décembre 2010 (cellule 8) est le résultat des restes à payer 2009 diminués du différentiel entre les autorisations d’engagement et les crédits de paiement consommés en 2010, modifiés par les retraits d’engagement effectués en cours d’année. En 2010, les retraits d’engagement ont été très importants et ne permettent pas d’établir la réalité de la consommation en autorisation d’engagements puisque la clôture massive d’opérations engagées avant 2010 s’est traduite par des consommations négatives très importantes dans les outils comptables et au travers des restitutions INDIA (1,11 Md€). Ces retraits, opérés pour deux types de raisons, ont toutefois permis de préciser les restes à payer. D’une part, le financement de l’Agence nationale de l’habitat (Anah) provient désormais principalement des ressources de la participation des employeurs à l’effort de construction (PEEC) conformément à la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion. Ainsi, les restes à payer des opérations ouvertes antérieurement à 2009 sont aujourd’hui financés sur les ressources de la PEEC. Ces opérations ont donc fait l’objet de retraits d’engagement pour 1,089 Md€ dans la comptabilité de l’État et parallèlement ont été intégrés dans la comptabilité de l’agence (cf. volet « Opérateurs »). D’autre part, l’année 2010 a été marquée par la préparation progressive de la bascule vers CHORUS qui a eu lieu le 1er janvier 2011. La première étape de cette préparation a consisté à déterminer les opérations inactives ne devant pas être reprises. Ainsi, la clôture de ces opérations anciennes a conduit à des retraits d’engagements pour un total de 11,02 M€ des opérations concernant, pour une moitié, l’action 1 du programme, pour l’autre moitié, les autres actions du programme. En conséquence, le montant des engagements des années antérieures non couverts par des paiements au 31 décembre 2010 s’élève à 2,721 Md€. Ce montant correspond aux restes à payer sur les engagements antérieurs et ne doit pas être confondu avec la notion de dette (charges à payer), dont le montant est très limité à fin 2010 et se limite strictement à des aspects frictionnels (fin de gestion). Sur les 656,11 M€ de CP consommés, 109,40 M€ l’ont été au titre des engagements nouveaux. Ce montant, faible au regard des engagements 2010, s’explique par la part importante des crédits du programme « Développement et amélioration de l’offre de logement » qui est consacrée à des dépenses d’intervention pluriannuelles. En effet, près de 96 % des crédits ont été consommés sur du titre 6. Ces dépenses, avec des particularités propres à chacune d’entre elles détaillées dans la partie « Justification au premier euro », s’inscrivent dans des cycles de paiement longs en raison de la nature des opérations financées (essentiellement constructions ou réhabilitations de logements). Ceci explique donc que 546,70 M€ aient servi à couvrir en 2010 des engagements des années antérieures.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3281,7 +3174,6 @@ Les crédits ouverts en LFI devaient permettre de financer la subvention pour ch
 L’année 2010 a été marquée par la préparation progressive de la bascule vers CHORUS qui a eu lieu le 1er janvier 2011. La première étape de cette préparation a consisté à déterminer les opérations inactives ne devant pas être reprises. La clôture massive d’opérations anciennes s’est traduite par des consommations négatives (1,11 Md€) dans les outils comptables. Les données brutes de consommation en autorisations d’engagement ont donc fait l’objet d’un retraitement conséquent afin de rétablir la réalité de l’exécution 2010. Ce sont ces chiffres retraités qui sont commentés ci-dessous.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 117 -->
 
 Par ailleurs, apparaissent dans le tableau ci-dessus, pour un montant de 1,089 Md€, les retraits d’engagement pour les opérations relatives aux interventions de l’Anah, dont les restes à payer ne sont plus à la charge de l’État compte tenu du financement de l’agence par la participation des employeurs à l’effort de construction (PEEC). Parc locatif social (transferts aux entreprises – catégorie 62, transferts aux collectivités territoriales et à leurs établissements – catégorie 63) Logement locatif social L’enveloppe initiale de 476,28 M€ en AE et 560,10 M€ en CP votée dans le cadre de la LFI 2010 a été ajustée en gestion par les mouvements suivants :
 
@@ -3292,7 +3184,6 @@ Par ailleurs, apparaissent dans le tableau ci-dessus, pour un montant de 1,089 M
 - 65 500 prêts locatifs à usage social (PLUS), - 27 500 prêts locatifs aidés d’intégration (PLAI), - 32 000 prêts locatifs sociaux (PLS), dont 3 400 PLS de l’Association Foncière Logement (AFL). En 2010, première année hors plan de cohésion sociale et seconde année du plan de relance, 131 509 logements locatifs sociaux ont été financés, soit le nombre le plus élevé depuis plus de 25 ans. De plus, le seuil symbolique des 20 000 PLAI, objectif prioritaire de l’État depuis la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable et atteint pour la première fois en 2009, a été sensiblement dépassé avec l’engagement de 26 836 logements financés par un PLAI ou par le produit spécifique hébergement. Grâce notamment au plan de relance, l’année 2010 aura ainsi été, à tous points de vue, une année exceptionnelle pour le soutien au logement social. Il convient aussi de noter, qu’au titre de cette action, ont également été financées de façon marginale sur certains territoires des interventions ponctuelles en matière de réhabilitation et de démolition de logements sociaux, ainsi que des actions d'accompagnement (actions de recherche de terrains ou de logements, montage d'opérations, missions de relogement de ménages identifiés, missions de repérage menées par des agences immobilières à vocation sociale, missions voisines de l'accompagnement social lié au logement, de l'ingénierie sociale sur des problèmes d'expulsion, des études pour la transformation de foyers de travailleurs migrants, du suivi-animation de plan départemental d'action pour le logement des personnes défavorisées – PDALPD – ou des enquêtes). Le financement des logements locatifs sociaux a été pour partie mis en œuvre par les 106 collectivités (28 conseils généraux et 78 EPCI) délégataires en 2010, qui ont signé avec l'État une convention de délégation de compétence pour l'attribution des aides publiques au logement, conformément à l'article 61 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. L’activité des délégataires en 2010 a représenté 57 % des logements locatifs sociaux financés ou agréés (75 213 logements sur 130 833, hors PLS Foncière). En masse budgétaire, s’agissant strictement du développement de l’offre nouvelle, elle représente près de 62 % des AE consacrées au financement du logement locatif social (423,4 M€ sur 685 M€). Dans les territoires non couverts par des délégations de compétence, l’État alloue directement les AE et CP aux organismes de logement social. 261,7 M€ en AE ont été attribués dans ce cadre en 2010.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En 2010, le plan de relance a financé les 7 500 premiers logements PLUS et PLAI neufs construits en zones A et B1 (selon le zonage du dispositif d’investissement locatif Scellier) sur le programme « Développement et amélioration de l’offre de logement », soit 7 505 PLAI pour 140,7 M€ et 7 591 PLUS pour 30,9 M€. Pour accentuer l’effet relance, une prime de 1 000 € a été attribuée aux logements neufs en PLUS et PLAI financés en zones A et B1 avant le 30 juin 2010, accélérant notablement le rythme de financement de logements au cours de l’année (tous types confondus). Concernant le programme de PLS privés du plan de relance, 6 343 logements financés par des entreprises commerciales ou des particuliers ont été engagés sur les 15 000 logements prévus en 2010. Ce niveau de réalisation est plus élevé qu’en 2009 mais reste à un niveau relativement faible. La suppression, par la loi de finances initiale du 30 décembre 20098, de la possibilité de cumul des prêts PLS avec le dispositif de défiscalisation Scellier a indéniablement limité l’intérêt des investisseurs privés pour ce prêt et a contribué au manque de succès du produit.
 
@@ -3305,7 +3196,6 @@ La politique publique relative à l’hébergement est financée par le programm
 [^9]: 9 Soit 500 places environ dans la mesure où le nombre de places est légèrement égal ou supérieur au nombre de logements.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 119 -->
 
 #### Synthèse logement locatif social et hébergement
 
@@ -3337,7 +3227,6 @@ La loi du 5 juillet 2000 prévoit la révision des schémas départementaux init
 La circulaire sur la révision des schémas départementaux du 28 août 2010 des ministres chargés de l’intérieur et du logement précise la procédure à suivre et les financements liés à cette révision. Le financement est limité aux études préalables à la révision, à la création d’aires d’accueil ou de grand passage des nouvelles communes de plus de 5 000 habitants inscrites au schéma révisé et publié (cas des communes ayant franchi le seuil des 5 000 habitants lors du dernier recensement de population – décret n° 2008-1477 du 30 décembre 2008), les terrains familiaux locatifs destinés aux sédentaires et réalisés par les collectivités territoriales.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p120-t134 pages=120 -->
 - **Titre** : Le tableau suivant permet de comparer les objectifs poursuivis et les résultats obtenus :
@@ -3377,7 +3266,6 @@ En ce qui concerne les terrains familiaux locatifs, 80 places ont été financé
 Le montant des engagements et des paiements s’élève en 2010 à 5,60 M€. Ces crédits correspondent pour l’essentiel aux commissions de gestion des dispositifs dont est chargée la société de gestion du fonds de garantie de l’accession sociale à la propriété (SGFGAS), soit principalement les prêts à taux zéro (PTZ) et les prêts garantis par l’État dans le cadre de l’accession à la propriété ainsi que les éco-prêts à taux zéro (éco-PTZ). La consommation budgétaire a été supérieure de 19 % aux prévisions du fait, d’une part, de frais directs liés à la gestion, au développement et à l’assistance à maîtrise d’ouvrage des travaux de mise en place de l’éco-PTZ ainsi qu’à l’amélioration de l’infrastructure informatique, notamment du portail Extranet, nécessaire pour faire face à l’accroissement de l’activité pour ce dispositif mis en œuvre en 2009 et encore en phase de montée en puissance en 2010, et, d’autre part, des adaptations de l’applicatif et de l’assistance informatique pour le nouveau dispositif du PTZ+, préparées en anticipation de l’entrée en vigueur de la réforme de l’accession à la propriété le 1er janvier 2011.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 121 -->
 
 <!-- tableau id=p121-t150 pages=121 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3414,7 +3302,6 @@ Un report de 41,5 M€ en AE et de 29 M€  en CP et un transfert de 16,7 M€ e
 Cf. les explications données ci-dessous pour les dépenses d’intervention relatives à cette action.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p122-t150 pages=122 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3442,7 +3329,6 @@ Aucun crédit n’était inscrit en loi de finances initiale pour financer les t
 - diverses mesures complémentaires visant au traitement opérationnel des actions engagées : accompagnement social des familles, assistance aux propriétaires permettant de faciliter la réalisation des travaux dans de bonnes conditions de sécurité pour les occupants, actions d’analyse des constats de risque d’exposition au plomb positifs transmis au préfet et devant donner lieu à des diagnostics au titre des mesures d’urgence, mesures exécutées d’office visant à empêcher toute occupation des locaux faisant l’objet d’un arrêté d’insalubrité avec interdiction d’habiter et diverses mesures administratives (recours avocat, inscription hypothèque, publication des arrêtés …). En matière d’insalubrité, le nombre de travaux d’office réalisés directement par l’État augmente, même s’il demeure encore faible en raison des délais de prescription des travaux à l’encontre des propriétaires et de la complexité des démarches (recherche des prestataires, mobilisation des entrepreneurs et établissements…). Le nombre de diagnostics et autres prestations à réaliser pendant une année reste toutefois difficile à estimer, l’activité des services dans ce domaine étant liée, pour une part substantielle, à des signalements de saturnisme et d’insalubrité, par nature aléatoires.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 123 -->
 
 #### Résorption de l’habitat insalubre (RHI) (à titre principal : transferts aux collectivités territoriales – 63)
 
@@ -3477,7 +3363,6 @@ Les litiges relatifs à l’habitat et à la construction concernent principalem
 Certaines études « Qualité de la construction » sont réalisées en partenariat et sont donc imputées en dépenses d’intervention (cf. infra pour la dépense en titre 6) et non en dépenses de fonctionnement. Études générales Les études menées par la DGALN soutiennent son programme d’action qui vise à apporter une réponse optimale aux trois enjeux principaux en matière de construction et de bâtiment : la santé et la sécurité des occupants, le respect de la qualité environnementale et l'amélioration de la qualité d'usage pour tous, dans une approche intégrée des problèmes de développement durable, c'est-à-dire en considérant systématiquement les impacts sociaux et économiques des mesures techniques.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les études menées servent également à l’animation du milieu professionnel et à la communication destinées à faciliter la mise en application de ces mêmes politiques et à promouvoir la qualité de la construction auprès de ses principaux acteurs. En 2010, la dotation consacrée aux études labellisées « Qualité de la construction » s’élevait à 4,9 M€ en AE = CP après mise en réserve. La dépense effective s’est établie à 5 M€ en AE et à 5,13 M€ en CP. Ces études ont principalement aidé à la préparation de la production réglementaire appliquant les politiques publiques européennes ou françaises dans le domaine de la construction. Ainsi, 0,5 M€ ont été consacrés à la gestion des risques, 1,2 M€ à l’efficacité énergétique des bâtiments et à la lutte contre l’effet de serre dont le caractère prioritaire a été affirmé par le Grenelle de l'environnement (le bâtiment représente en effet 23 % des émissions nationales de CO2), 1,2 M€ à la thématique bâtiment santé et à la qualité de l’air intérieur, 0,5 M€ à la qualité environnementale et aux matériaux bio-sourcés, et 0,2 M€ pour l’adaptation de l’habitat aux personnes handicapées. En outre, 1,1 M€ ont été consacrés à l’économie de la construction, à la maîtrise des coûts de construction, et pour l’adaptation des professions du bâtiment aux nouveaux enjeux environnementaux ainsi que 0,3 M€ aux enjeux européens et à la normalisation. Recherche En 2010, le plan urbanisme construction architecture (PUCA) a un budget en AE de 1,8 M€ et en CP de 2,4 M€ relevant d’enjeux liés à l’imbrication entre les questions relatives à l’aménagement, au bâti et aux questions sociétales. La consommation s’est établie à 1,77 M€ en AE et 2,39 M€ en CP. Le PUCA assure le secrétariat permanent du programme de recherche et d’expérimentation sur l’énergie dans le bâtiment (PREBAT) ainsi que l’animation et la gestion des comités socio-économiques, bâtiments neufs et bâtiments existants, rôle important en 2010.
 
@@ -3510,7 +3395,6 @@ Le PUCA s’est attaché à mettre en œuvre les programmes ou actions suivants 
 Cf. les explications données ci-dessus pour les dépenses de fonctionnement relatives à cette action.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 125 -->
 
 <!-- tableau id=p125-t160 pages=125 -->
 - **Titre** : ACTION n° 05 : Soutien
@@ -3537,7 +3421,6 @@ Cf. les explications données ci-dessus pour les dépenses de fonctionnement rel
 La dotation inscrite en LFI était de 3,9 M€ en AE et en CP. Des rattachements par voie de fonds de concours et des mouvements ont par ailleurs été opérés en cours de gestion. Ont été consommés 5,09 M€ en AE et 5,39 M€ en CP en intégrant les dépenses qui relèvent du fonctionnement courant. Les autres dépenses d’études (2,14 M€ d’AE et 1,71 M€ de CP) ont été exécutées sur du titre 6 (cf. développement ci-dessous) pour mener des projets avec des partenaires. 0,06 M€ (AE=CP) ont été rattachés par voie de fonds de concours. Les études ayant été commandées par l’État, pour son propre compte, sont imputées en dépenses de fonctionnement. Elles ont eu pour objet la réalisation et l’actualisation d’enquêtes nationales et d'études ayant pour objectifs la définition, la mise en œuvre, l'adaptation et l'évaluation de la politique du logement : enquêtes et études annuelles sur les loyers du parc privé, études sur l'occupation du parc social, études sur le numéro unique pour l'attribution des logements locatifs sociaux, analyse des données relatives aux comptes des organismes d'HLM, étude sur la mise en œuvre des délégations de compétences, études visant le développement de l'offre de logements locatifs sociaux, études portant sur la politique de lutte contre l'habitat indigne. En 2010, les études se sont caractérisées par le renforcement de l’approche territorialisée de l’habitat et des marchés locaux du logement permettant de décliner de manière opérationnelle les politiques de l’État au niveau local. Elles ont visé une meilleure efficience des aides au regard de l'évolution des besoins en logements par une connaissance locale de l'habitat, des profils des ménages, de leurs trajectoires résidentielles. Elles ont permis la mise en exergue des territoires et segments du parc nécessitant une action prioritaire de l'ensemble des acteurs locaux concernés, notamment dans le cadre d'observatoires de l'habitat ou de dispositifs de veille locale. Des études locales ont aussi été réalisées afin d'identifier les logements indignes, les copropriétés dégradées, les logements à précarité énergétique et de définir les politiques territorialisées adéquates à mener, de favoriser leur mise en œuvre et d'en évaluer les résultats. Elles ont servi à l'élaboration de plans départementaux d'accès au logement des personnes défavorisées, à celle de plans départementaux de l'habitat, ou des « porter à connaissance » de l'État dans le cadre de l'élaboration de programmes locaux de l'habitat. La définition de schémas départementaux des gens du voyage s'est appuyée sur les études locales. Enfin, des études ont été engagées par les services pour favoriser l'accès et le maintien des ménages en difficulté dans le parc social, pour développer la capacité et la qualité de l'hébergement, pour connaître les besoins des personnes sans abri des jeunes et des personnes âgées et engager si nécessaire des politiques locales du logement appropriées.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### Communication
 
@@ -3562,7 +3445,6 @@ La dotation inscrite en LFI était de 0,10 M€ en AE = CP et la consommation s�
 En 2010, la mission interministérielle d’inspection du logement social (MIILOS) a employé 110 agents issus des ministères chargés du logement et de l’économie, les trois-quarts appartenant à des corps de catégorie A de la fonction publique d’État. La mission a réalisé 161 inspections d’organismes de logement social (1/5e du parc social des organismes est ainsi contrôlé chaque année). En 2010, le délai médian de production d’un rapport de contrôle (entre l’ouverture du contrôle et la diffusion du rapport définitif) a été de 8,8 mois, en légère augmentation par rapport à l’année 2009 (8,6 mois). Près de 83 % des rapports ont été produits en moins d’un an contre 87% en 2009.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 127 -->
 
 0,53 M€ en AE et CP ont été mis à la disposition de la MIILOS. 0,43 M€ en AE et 0,47 M€  en CP ont été consommés. Comme pour les années précédentes, le principal poste de dépenses est celui des frais de déplacement (77 %), soit plus de 0,37 M€ (ce chiffre devant être majoré par des dépenses qui ne pourront être liquidées qu’en 2011). Viennent ensuite les dépenses de formation, d’études et colloques (16%), les dépenses de documentation technique et juridique (5,4%), de fonctionnement courant et l’informatique (1,5 %). Les frais de déplacement, qui représentent une part importante du budget de la MIILOS, progressent sous le double effet de l’évolution du volume des contrôles programmés en 2010 et de l’augmentation des prix de l’énergie et du coût des transports. La MIILOS a consacré plus de 9 % de son budget à la formation, auxquels il faut ajouter le coût des formations ministérielles suivies par ses agents. Ainsi, l’année 2010 a vu les formations techniques (par exemple : accessibilité du logement social) et les formations juridiques poursuivre leur progression. Toutefois, certaines formations ne seront payées qu’en 2011. Les dépenses informatiques se tassent puisque le renouvellement des matériels informatiques n’a pu s’opérer de manière optimale en 2010. Le déploiement des nouveaux matériels devrait intervenir en 2011. Fonctionnement de la délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL)10 et du Haut-comité pour le logement des personnes défavorisées (HCLPD) Le programme a pris en charge les frais de fonctionnement (hors titre 2) de ces organismes satellites de la DGALN pour un montant de 0,02 M€.
 
@@ -3573,7 +3455,6 @@ Les crédits de fonctionnement des commissions DALO ont essentiellement vocation
 [^10]: 10 La délégation interministérielle à l’hébergement et à l’accès au logement a été créée par le décret n°2010-806 du 13 juillet 2010. Elle regroupe trois entités : le chantier national prioritaire pour l’hébergement et l’accès au logement des personnes sans abris ou mal logées, le pôle national de lutte contre l’habitat indigne et le secrétariat général du comité interministériel pour le développement de l’offre de logement.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### Applications informatiques nationales
 
@@ -3612,7 +3493,6 @@ Les dépenses d’investissement figurant dans ce tableau sont des dépenses inf
 Les dépenses d’intervention retracées dans ce tableau sont des études réalisées pour 2,14 M€ en AE et 1,71 M€ en CP (cf. les explications données dans le paragraphe relatif aux études centrales et locales ci-dessus pour les dépenses d’intervention relatives à cette action) ainsi que des dépenses liées aux commissions de médiation pour le droit au logement opposable pour un montant de 2,79 M€ en CP, correspondant à des erreurs d’imputation sur titre 6 dans le cas de conventions passées avec des ADIL.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 129 -->
 
 ## OPÉRATEURS
 
@@ -3644,7 +3524,6 @@ L’année 2010 a été marquée par la préparation progressive de la bascule v
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2010 fait référence aux plafonds votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificative 2010. En complément des agents rémunérés par l’Anah travaillant à son siège, 615 agents des services déconcentrés (pour l’essentiel, des agents des directions départementales des territoires – DDT – chargés de l’instruction des dossiers de demande de subvention) ont travaillé pour le compte de l’établissement public selon l’outil de suivi des activités ministérielles.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLR 2010 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3686,7 +3565,6 @@ Depuis 2009, le financement direct des interventions de l'agence a été transf�
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 131 -->
 
 <!-- tableau id=p131-t131 pages=131 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3715,7 +3593,6 @@ Depuis 2009, le financement direct des interventions de l'agence a été transf�
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision 2010 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificatives 2010. Le budget de l’agence a été construit en 2010 avec un plafond stabilisé de 123 ETPT, conformément au plafond assigné à l’Anah par le PLF 2010. Le décalage constaté avec les réalisations à fin d’exercice s’explique par la réorganisation de l’Anah. Le volet social a été plus rapide que prévu et les départs plus importants que les arrivées. Lorsque les recrutements en attente auront été effectués, le plafond d’emplois ouvert sera saturé. En effet la prise en charge des nouvelles missions en 2009 (amélioration des centres d’hébergement, résorption de l’habitat insalubre – RHI –, plan national de rénovation des quartiers anciens dégradés – PNRQAD –, plan de relance de l’économie) et en 2010 (programme national d’aide à la rénovation thermique des logements du parc privé « Habiter mieux » dans le cadre des investissements d’avenir) s’est faite par redéploiements, dans un contexte de réduction des effectifs.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLR 2010 -->
 
 #### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -3730,7 +3607,6 @@ Depuis 2009, le financement direct des interventions de l'agence a été transf�
 (1) Sur la base des conventions d’attribution signées à la date du document ou de la loi de finances du 9 mars 2010 lorsque les conventions ne sont pas encore signées. L’État, dans le cadre d’une convention signée le 14 juillet 2010 avec l’Agence nationale de l’habitat (Anah), a confié à l’établissement public la gestion du programme relatif la rénovation thermique des logements du parc privé sur la période 2010-2017. Le programme a pour objet jusqu’en 2017 d’aider environ 300 000 ménages propriétaires occupants à faibles revenus à mener à bien des travaux améliorant la performance énergétique de leur logement (objectif  de 30 % d’économie d’énergie en moyenne). A cette fin, un fonds national d’aide à la rénovation thermique (FART) des logements privés, géré par l’Anah, a été créé pour recevoir la totalité des crédits du programme 331 « Rénovation thermique des logements ». La convention du 14 juillet 2010 a été complétée par un arrêté en date du 6 septembre 2010, une instruction du 8 octobre 2010 ayant lancé le programme « Habiter mieux » auprès des services déconcentrés en détaillant les modalités d’application du dispositif d’aides du FART, applicable à compter du 1er octobre 2010. En 2010, le programme 331 « Rénovation thermique des logements » a versé au FART une enveloppe de 500 M€. Elle sera distribuée, à compter de 2011, sous forme d’une aide de solidarité écologique (ASE) aux propriétaires, via le réseau de distribution classique des aides de l’Agence. Le versement d’ASE en territoire de gestion est conditionné par la signature de contrats locaux d’engagement (CLE). L’originalité du dispositif réside dans les partenariats locaux qui peuvent se conclure entre différents acteurs et financeurs au sein des CLE, dans la mise en place d’une ingénierie préalable sociale, financière et technique et dans l’instauration d’une évaluation des économies générées par les travaux réalisés. Fin 2010, 2 contrats locaux d’engagement avaient été signés, l’un avec le Conseil général du Bas-Rhin et l’autre avec le Conseil général de Meurthe et Moselle. Depuis le début de l’année 2011, les signatures se multiplient. Elles devraient dépasser la vingtaine de contrats au 1er trimestre. Après les élections cantonales, le rythme de contractualisation devrait s’accélérer. Il convient de préciser que les crédits qui transitent par le FART sont gérés en compte de tiers : s’ils figurent en compte de classe 4 et 5 dans le budget de l’agence, ils n’interviennent pas dans son équilibre.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 133 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3751,7 +3627,6 @@ L'année 2010 aura été une année charnière pour l'Agence nationale de l’ha
 Le montant plafond des engagements arrêté par le conseil d’administration de l’Anah a été fixé pour l’année 2010 à 586 853 000 € hors aides propres des collectivités non délégataires. 556 868 644 € ont été consommés dans les territoires de gestion, soit un taux de réalisation de 94,9 %. Une réserve nationale de précaution avait été constituée par le conseil d’administration. Elle n’a pas été répartie. En la retranchant du montant plafond des engagements, le taux d’exécution pour l’année 2010 passe à 97,9 %.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLR 2010 -->
 
 #### Mise en œuvre des missions de l’opérateur
 
@@ -3792,7 +3667,6 @@ Le montant plafond des engagements arrêté par le conseil d’administration de
 Les réalisations reflètent le début de réorientations fortes annoncées en 2010, à savoir cibler les interventions sur le bâti dégradé et le logement indigne, d’une part, et aider prioritairement les populations fragiles en mettant l’accent sur le financement des travaux engagés par les ménages occupant leur logement et les syndicats de copropriétaires en difficulté, d’autre part. La priorité d’intervention habitat indigne et dégradé représente une part croissante du budget d’intervention. Elle représente un enjeu opérationnel face à des situations difficiles à traiter plus qu’un enjeu quantitatif, avec un équilibre entre les actions curatives de l’habitat indigne et leur prévention ou complément d’intervention sur l’habitat très dégradé. L’accent porté sur ce dernier volet révèle des coûts d’intervention plus élevés que ceux projetés initialement. Leur réajustement a été pris en compte dans la réforme du régime des aides menée en 2010.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 135 -->
 
 Les réalisations en matière de conventionnement (loyers maîtrisés) dont l’objectif initial a été fortement réduit avec la fin du volet Anah du plan de cohésion sociale en 2009 ont été bien plus importantes que prévues. De manière générale, les aides attribuées ont bien été ajustées par les services instructeurs en fonction de la contrepartie de loyer maîtrisé. Plus de la moitié des réalisations est le fait d’opérateurs institutionnels (hors traitements habitat indigne et dégradé) de la région Ile de France qui ont fait valoir la dernière année d’application d’une convention qui les liaient à l’Anah, avec en contrepartie une offre de logements réservée au public DALO dont la gestion est confiée à la direction régionale et interdépartementale du logement et de l’hébergement (DRILH). Le rééquilibrage en faveur des propriétaires occupants est également bien engagé, dans la continuité du plan de relance de l’économie en 2009. Toutefois, les conditions d’intervention qui prévalaient en 2010 sont plus souples que celles adoptées dans le nouveau régime d’aides et bien moins exigeantes que celles qui prévaudront pour le programme « Habiter Mieux » (programme national d’aide à la rénovation thermique des logements du parc privé, doté dans le cadre des investissements d’avenir). Le traitement des copropriétés en difficulté est un axe d’intervention récurrent pour quelques régions. En dépit du besoin croissant qui émerge en la matière, l’engagement des projets est conditionné à la bonne prise en compte de la situation individuelle des ménages financièrement les plus fragiles. Au titre de la RHI et de l’amélioration des centres d’hébergement, l’intégralité des opérations engagées par l’État avant le 1er janvier 2009 et transférées à l’Anah pour 46,7 M€ a été ouverte dans le budget de l’agence. A ces restes à payer, s’ajoutent les nouvelles opérations engagées par l’Anah. Concernant la RHI, la commission nationale s’est réunie à deux reprises en 2010. 16 décisions ont été prises. Concernant l’amélioration des centres d’hébergement, 145 projets ont été financés. En ingénierie, le budget primitif avait prévu une ouverture d’AE de 11 M€ pour les territoires non délégués. Une enquête menée au mois de mai 2010 a mis à jour un besoin important des territoires (21,9 M€), plus particulièrement en matière de suivi animation. CGLLS - CAISSE DE GARANTIE DU LOGEMENT LOCATIF SOCIAL
 
@@ -3816,7 +3690,6 @@ Les réalisations en matière de conventionnement (loyers maîtrisés) dont l’
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLR 2010 -->
 
 <!-- tableau id=p136-t131 pages=136 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3846,7 +3719,6 @@ Les réalisations en matière de conventionnement (loyers maîtrisés) dont l’
 - les aides à la réorganisation pour 1,569 M€ (0,6 %) - les charges liées au portefeuille pour 12,89 M€ (4,7 %) - les frais généraux de la structure pour 3,850 M€ (1,38 %) dont 2,096 M€ de masse salariale. Les charges calculées (provisions pour risques et charges et créances douteuses) pour 86,7 M€ représentent 31 % du total. Elles ne représentent pas de réelles sorties de trésorerie, ce sont essentiellement les dossiers d’aides non encore signés. Globalement les charges et produits calculés se neutralisent pour un grande partie, la différence étant de 16 M€, les reprises de provisions ayant en effet été supérieures aux dotations. Le résultat global est un bénéfice de 4,289 M€ en diminution par rapport à 2009 (17,570 M€). Cette diminution provient de l'augmentation du secteur des aides, principalement les aides PALULOS, qui n’ont pu être financées intégralement par la nouvelle ressource constituée, en 2010, par le prélèvement sur le potentiel financier. 0,872 M€ ont été payés au titre des aides PALULOS, 35,8 M€ correspondant aux dossiers non signés ayant été provisionnés sur la même période.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement OPÉRATEURS Programme n° 135 137 -->
 
 <!-- tableau id=p137-t137 pages=137 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3870,7 +3742,6 @@ Au titre de la section des aides, 121,17 M€ de subventions ont été engagés 
 Au titre des garanties apportées aux opérations des bailleurs sociaux, 176 dossiers ont été traités pour un montant global de 219,3 M€ (en 2009, 158 opérations avaient été financées pour un montant de 187,5 M€).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Développement et amélioration de l’offre de logement Programme n° 135 ANALYSE DES COÛTS PLR 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3949,7 +3820,6 @@ POLITIQUE DE LA VILLE
 #### SOLIDARITÉ ET VILLE
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement ANALYSE DES COÛTS Programme n° 135 139 -->
 
 <!-- tableau id=p139-t184 pages=139 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3988,7 +3858,6 @@ Les crédits de soutien, identifiés dans l’action 5 du programme « Développ
 - 1 655 ETPT œuvrent pour l’action 1 « construction locative et amélioration du parc », - 58 ETPT pour l’action 2 « soutien à l’accession à la propriété », - 288 ETPT pour l’action 3 « lutte contre l’habitat indigne », - 900 EPT pour l’action 4 « réglementation de l’habitat, politique technique et qualité de la construction ». Les crédits de soutien sont répartis selon ces bases entre les actions récipiendaires.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Développement et amélioration de l’offre de logement Programme n° 135 ANALYSE DES COÛTS PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -4025,7 +3894,6 @@ Les crédits de soutien, identifiés dans l’action 5 du programme 135 « Déve
 L’impact des déversements externes corrige largement les forts écarts apparus au stade de l’analyse des déversements internes, pour les causes mentionnées supra. L’écart qui demeure tient aux mouvements opérés en cours de gestion et aux résultats de l’exécution budgétaire.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2010 Développement et amélioration de l’offre de logement ANALYSE DES COÛTS Programme n° 135 141 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4072,7 +3940,6 @@ Les clés de déversement, tant en ce qui concerne les ventilations internes qu�
 # PROGRAMME 147
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2010 Politique de la ville Programme n° 147 143 -->
 
 #### PROGRAMME 147
 
@@ -4091,7 +3958,6 @@ Les clés de déversement, tant en ce qui concerne les ventilations internes qu�
 <!-- /sommaire -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Politique de la ville Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4114,7 +3980,6 @@ L’action conduite par le gouvernement en matière de politique de la ville rel
 - les internats d’excellence. Cette action, décidée dans le cadre des « dépenses d’avenir », permettra de créer à terme 20 000 places afin de donner toutes leurs chances aux jeunes des quartiers. L’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSé) poursuit ses actions en faveur des quartiers prioritaires de la politique de la ville à travers le financement, grâce aux contrats urbains de cohésion sociale, d’actions de terrain réalisées principalement par des associations et des collectivités territoriales, et de dispositifs spécifiques (programme de réussite éducative et adultes relais notamment). Le programme 147 « Politique de la ville » soutient également l’Établissement public d’insertion de la défense (EPIDe) qui est chargé d’assurer l’insertion sociale et professionnelle des jeunes adultes volontaires sans qualification ni emploi ou en voie de marginalisation sociale. L’EPIDe a pour objectif d’accueillir une part croissante de jeunes habitants dans des quartiers prioritaires de la politique de la ville. Conformément aux décisions du conseil de modernisation des politiques publiques, le Gouvernement a souhaité modifier la gouvernance de la politique de la ville afin d’en renforcer l’efficacité en l’organisant autour d’une instance de consultation (le conseil national des villes), d’une instance de décision (le comité interministériel des villes) et d’une instance de préparation et d’exécution (le secrétariat général du comité interministériel des villes). Le décret n°2009-539 du 14 mai 2009 relatif aux instances en charge de la politique de la ville traduit cette nouvelle organisation. L’année 2010 a été marquée par un resserrement des liens entre le ministère de la ville et ses opérateurs. Ainsi, les contrats d’objectifs et de performances avec l’ANRU et l’ACSE ont-ils été signés. Ces documents permettent de fixer leur cadre de travail et d’assurer la cohérence de leurs actions. En complément, le SG-CIV reçoit chaque mois l’équipe dirigeante de chacun des opérateurs et est associé étroitement à la préparation des conseils d’administration.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 147 Politique de la ville 145 -->
 
 L’année 2010 a également permis de renforcer le réseau des 350 délégués du préfet notamment par des actions de formation menées sur l’ensemble du territoire et un accompagnement renforcé leur permettant de conforter leur place au sein des différentes structures intervenant dans le champ de la politique de la ville au niveau local. Concernant les études et les évaluations, outre le rapport annuel de l’Observatoire National des Zones Urbaines Sensibles, plusieurs travaux d’importance ont démarré en 2010 dont notamment une enquête intitulée « Panel politique de la ville » qui vise à interroger annuellement, pendant quatre ans, une cohorte d’habitants d’un échantillon de quartiers de la politique de la ville. Une expérimentation relative à l’accompagnement social des personnes relogées dans le cadre de la rénovation urbaine a également été initiée par l’ACSé, le SG-CIV organisant en parallèle l’évaluation de cette expérimentation. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4139,7 +4004,6 @@ L’année 2010 a également permis de renforcer le réseau des 350 délégués 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Politique de la ville Programme n° 147 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4186,7 +4050,6 @@ L’année 2010 a également permis de renforcer le réseau des 350 délégués 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 147 Politique de la ville 147 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4225,7 +4088,6 @@ L’année 2010 a également permis de renforcer le réseau des 350 délégués 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Politique de la ville Programme n° 147 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4244,7 +4106,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 147 Politique de la ville 149 -->
 
 <!-- tableau id=p149-t236 pages=149 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4280,7 +4141,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Politique de la ville Programme n° 147 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4323,7 +4183,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 147 Politique de la ville 151 -->
 
 <!-- tableau id=p151-t137 pages=151 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -4345,7 +4204,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Politique de la ville Programme n° 147 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES11
 
@@ -4388,7 +4246,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^11]: 11 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 147 Politique de la ville 153 -->
 
 <!-- tableau id=p153-t124 pages=153 -->
 - **Unité** : (En millions d’euros)
@@ -4445,15 +4302,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Politique de la ville Programme n° 147 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 147 Politique de la ville 153 -->
 
 [^12]: 12 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 147 Politique de la ville 155 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4480,7 +4334,6 @@ Action n°03 (6,22%)
 Action n°04 (5,13%)
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Politique de la ville Programme n° 147 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -4505,7 +4358,6 @@ Les quatre actions qui subdivisent le programme 147 mettent en valeur ces orient
 Le responsable de ce programme est le secrétaire général du comité interministériel des villes. Au niveau local, le pilotage est de la responsabilité des préfets qui sont appuyés, en fonction des caractéristiques des territoires concernés par les préfets délégués pour l’égalité des chances et par les sous préfets chargés de la politique de la ville. Les préfets, représentants de l’État, sont également les délégués territoriaux des deux établissements publics qui concourent principalement aux objectifs poursuivis par le programme: l’agence nationale pour la rénovation urbaine (ANRU) et l’agence nationale pour la cohésion sociale et l’égalité des chances (ACSé). Dans un souci de cohérence et de mutualisation des moyens publics, les agents des directions régionales de l’ACSé ont par ailleurs intégré les services déconcentrés de l’État (directions régionales de la jeunesse, des sports et de la cohésion sociale). Les contrats urbains de cohésion sociale (CUCS) fédèrent les initiatives et les actions de l’ensemble des partenaires de l’État au service d’un projet portant sur cinq champs prioritaires (emploi et activité économique, habitat et cadre de vie, réussite éducative, prévention de la délinquance et citoyenneté, santé). C’est dans ce cadre que sont développés les différents outils spécifiques tels que les projets de réussite éducative ou les adultes relais. Les CUCS intègrent dans leur projet stratégique les opérations de rénovation urbaine.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 147 Politique de la ville 157 -->
 
 #### Modalités de gestion et opérateurs du programme
 
@@ -4522,7 +4374,6 @@ ACTION n° 03 : Stratégie, ressources et évaluation
 ACTION n° 04 : Rénovation urbaine et amélioration du cadre de vie
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4574,7 +4425,6 @@ Commentaires techniques
 Source des données : fichiers SIRENE, INSEE. Estimations SG-CIV.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 159 -->
 
 Champ : sont dénombrés, au 1er janvier de l’année, les emplois salariés dans les entreprises ne comptant qu’un seul établissement et exerçant une activité d’industrie, de commerce ou de services dans les ZFU ou dans les unités urbaines correspondantes. Les données ne tiennent compte que des 38 ZFU de France métropolitaine de la première génération. Depuis 2002 les fichiers SIRENE successifs ont sensiblement évolué (passage du champ de l'Industrie, du Commerce et des Services, hors Agriculture à celui du Secteur Marchand Non Agricole, révision des codes naf…). Cette évolution a pu générer des discontinuités du champ qu’il n’a pas été toujours possible de totalement corriger. Il convient donc d’examiner ces évolutions avec prudence et de se concentrer sur les écarts.
 
@@ -4608,7 +4458,6 @@ Les régimes spécifiques d’exonérations fiscales et sociales applicables dan
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Commentaires techniques
 
@@ -4651,7 +4500,6 @@ Commentaires techniques
 Nombre moyen d’heures de vacation rémunérées pour un enfant bénéficiant  de l’aide d’une équipe de réussite éducative. Source des données : ACSé *Les données sont issues du calcul de la part du budget du projet de réussite éducative (PRE) consacrée à des prestations, lesquelles correspondent pour l’essentiel à des vacations de personnel, hors salariés du PRE. Elles n’ont pas vocation à évoluer pour 2011. Contrairement à ce qui est indiqué l’information n’est donc pas en nombre d’heures mais en pourcentage du budget total du PRE. Un aménagement du sous-indicateur sera prévu dans les prochains documents budgétaires. Nombre moyen de personnes employées dans la structure de PRE pour 1000 enfants bénéficiaires. Source des données : ACSé Les données 2010 sont extraites du tableau de bord PRE réalisé annuellement. Mode de calcul : Les données concernent uniquement la métropole. Le nombre d’équivalents temps plein créés et financés (agents administratifs, coordonnateurs, psychologues, référents, travailleurs sociaux, animateurs, autres…) (soit 2 017) a été rapporté au nombre total d’enfants bénéficiaires dans le dispositif de réussite éducative (soit 134 513). Taux de vacance des places d’internat d’excellence Source des données : DGSCO Mode de calcul : Sur les 6 215 places labellisées au 1er décembre 2010, 4 132 places étaient occupées à la même date, soit une vacance de 33 %. Il est important de noter que 2 548 places sont occupées par des jeunes habitant dans des quartiers de la politique de la ville.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 161 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -4675,7 +4523,6 @@ Commentaires techniques
 Source : ACSé Explications sur la construction de l’indicateur : Sont comptabilisés les crédits qui concourent aux objectifs définis dans chacun des contrats urbains de cohésion sociale (CUCS), selon les orientations prioritaires fixées d’une part lors du comité interministériel des villes du 9 mars 2006 et d’autre part lors du comité interministériel de juin 2008 consacré à la dynamique « espoir banlieues ». Il s’agit des crédits dédiés à la réussite scolaire des élèves le plus en difficulté, à l’inscription des publics les plus éloignés de l’emploi dans un parcours d’insertion professionnelle, à l’accès aux soins des personnes en voie de marginalisation, à la prévention de la délinquance dans les zones urbaines sensibles. Sont également comptabilisés les crédits consacrés aux actions transversales menées en matière d’intégration, de lutte contre les discriminations et d’égalité des chances.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Les décisions de subventions s’effectuant le plus souvent au niveau des CUCS et non des quartiers, il faut actuellement adopter une méthode remontant au CUCS pour chacun des deux modes de classement des quartiers prioritaires :
 
@@ -4712,7 +4559,6 @@ Source des données : ANRU Explications sur la construction de l’indicateur :
 L’ACSé et l’ANRU, opérateurs du programme, ont pour mission de traiter les quartiers les plus vulnérables et de concentrer leur action sur les secteurs présentant les caractéristiques urbaines, sociales et économiques les plus préoccupantes. Pour le PNRU, il a été décidé que l’ANRU consacrerait 70% de son budget à la rénovation des 215 quartiers prioritaires qui concentrent les plus grandes difficultés sociales et économiques, et 25% pour les autres quartiers qui feront l’objet d’une convention pluriannuelle (soit 342 quartiers relevant du « deuxième cercle de priorité »). Enfin, 5% de son budget sera consacré au traitement par opérations isolées (hors convention) des autres quartiers en ZUS. Les 215 quartiers prioritaires du PNRU sont également le cadre de la mobilisation de la dynamique « espoir banlieues », dans un souci d’action coordonnée des opérateurs de la politique de la ville et de l’ensemble des services de l’État. Les projets portent également sur l’amélioration des transports collectifs et des déplacements, sur l’aménagement des espaces extérieurs, sur la valorisation de l’environnement, ainsi que sur la lutte contre les principales sources de nuisances que sont la pollution, le bruit ou les dangers de la circulation. La finalité est d’assurer aux habitants un environnement aussi agréable dans les ZUS que dans le reste de l’agglomération.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 163 -->
 
 On observe une certaine stabilité sur le plan de la concentration des crédits de l’ACSé vers les quartiers les plus en difficulté, celle-ci étant visible pour les deux modes de classement des quartiers :
 
@@ -4757,7 +4603,6 @@ Source des données : ANRU. Mise en œuvre des réhabilitations et résidentiali
 - au dénominateur : nombre de logements programmés au titre de la réhabilitation / de la résidentialisation de 2004 au 31/12 de chaque année.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -4787,7 +4632,6 @@ Sources des données : ANRU. Mode de calcul :
 - Au dénominateur : nombre d’opérations dont le démarrage était programmé en année n-1. Une évolution de l’indicateur à la baisse (hausse) traduit un raccourcissement (allongement) des délais d’engagement des opérations du programme.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 165 -->
 
 #### INDICATEUR 5.2 : Evolution du coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine.
 
@@ -4825,7 +4669,6 @@ Sources des données : ANRU et SG-CIV Explications sur la construction de l’in
 Le conseil d’administration de l’agence nationale pour la rénovation urbaine (ANRU) a étudié les propositions d’affectation en cohérence avec son budget de 12 milliards d’euros. Chaque projet est décliné en opérations et se voit attribuer une enveloppe référentielle de crédits (subvention ANRU, prêts de la Caisse des dépôts et consignations, collectivités locales, bailleurs…). L’ANRU arrive au terme de la première phase majeure d’achèvement de la programmation générale au regard de la signature de l’ensemble des conventions : la totalité de l’enveloppe des 12 milliards est aujourd’hui réservée et au 31 décembre 2009, le comité d’engagement de l’ANRU a validé des projets de rénovation urbaine portant sur 480 quartiers, dont 464 font l’objet de conventions signées. Les délais d’engagement contractuel ne pouvant dépasser a priori l’année 2013, la contractualisation ne sera pas poursuivie au-delà du 31 décembre 2009, sauf situation particulière validée par le conseil d’administration de l’ANRU. La part des opérations programmées dont l’engagement est retardé est en diminution continue depuis 2008, pour atteindre 44% en 2010. Le programme est donc en phase opérationnelle : l’objectif est de mener à bien l’ensemble des projets sans dépassement de délais et de coûts.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4863,7 +4706,6 @@ Le conseil d’administration de l’agence nationale pour la rénovation urbain
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 167 -->
 
 <!-- tableau id=p167-t139 pages=167 -->
 - **Titre** : REALISATIONS ACSE
@@ -4890,7 +4732,6 @@ Des crédits issus du plan de relance du programme 315 - action 01 – sous-acti
 - 0,04 M€ ont également été affectés au financement de diagnostics. Ces crédits ont favorisé au total le financement de 1 241 projets dans 95 départements à hauteur de 12,981 M€, dont 12,956 M€ ont été versés.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### REALISATIONS ANRU
 
@@ -4926,7 +4767,6 @@ L’objectif principal des crédits du Plan de relance était de débloquer en 2
 Les projets initialement prévus (2,5 M€) dans la génération 2007-2013 des CPER n’ont pas été commencés.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 169 -->
 
 <!-- tableau id=p169-t184 pages=169 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4964,14 +4804,12 @@ Les projets initialement prévus (2,5 M€) dans la génération 2007-2013 des C
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Sur le périmètre du programme 147 "Politique de la ville et Grand Paris" et de l'ex-programme 202 "Rénovation urbaine", le montant des engagements non couverts est estimé, au 31 décembre 2010, à 1,7 Mds€. Ce montant comprend les engagements non couverts au titre de l'ex-fonds d'intervention pour la ville (FIV), les engagements non couverts au titre des grands projets de ville (GPV), ainsi que les autorisations d'engagement versées à l'ANRU au cours des années antérieures et non couvertes par des crédits de paiement. Le solde des engagements sur années antérieures au titre de l'ANRU est estimé au 31 décembre 2010, à environ 1,6 Mds€. L'agence est financée par "Action logement", conformément aux décrets d'application de la loi n°2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l'exclusion, et, en 2011, ce financement sera complété par la mobilisation d'un fonds de péréquation géré par la Caisse de garantie du logement locatif social (CGLLS) et alimenté par la contribution sur les revenus locatifs dont ne seront plus exonérés les organismes de logement social. Ces financements 2011 seront complétés par une fraction du produit de la taxe locale sur les locaux à usage de bureaux. Compte-tenu de ces modes de financement pérennisés, les restes à payer présents dans la comptabilité de l'État au titre d'engagements de l'ANRU pris avant 2009 devraient être retirés et annulés en 2011. S'agissant de l'ex-FIV et des GPV, les 15,8 M€ de restes à payer résiduels au 31 décembre 2011 devraient être résorbés par retrait des engagements sur des opérations qui n'ont pas abouti et par les reports de crédits de la gestion 2010 sur 2011 et 2011 sur 2012. Enfin, le lancement de la rénovation des collèges dégradés par l'ANRU a conduit à la création de restes à payer nouveaux à hauteur de 17,1 M€ au 31 décembre 2010. Le paiement de ces engagements devrait intervenir au cours des deux années suivantes.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 171 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -5016,7 +4854,6 @@ Sur le périmètre du programme 147 "Politique de la ville et Grand Paris" et de
 Les crédits consacrés au financement du volet « prévention et développement social » des contrats urbains de cohésion sociale (CUCS) sont gérés par l’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSé). L’agence a reçu 313 M€ au titre de cette action soit + de 98% du budget global de l’action. Les crédits de cette action permettent le financement des dispositifs et des programmes d’actions relevant de la citoyenneté et prévention de la délinquance d’une part et du développement social d’autre part.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### a) Actions territorialisées et autres dispositifs coordonnés par l’ACSé : 313 M€ en AE=CP
 
@@ -5047,7 +4884,6 @@ Au 31 décembre 2009, les dettes sur les opérations anciennes d’investissemen
 Cette enveloppe de crédits a permis d’apporter une aide au fonctionnement à 80 petites associations conduisant des actions de proximité dans les quartiers. Le mode de sélection des associations éligibles au versement de cette aide qui représente en moyenne annuelle 5 350 € pour l’année 2010 est d’initiative parlementaire.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 173 -->
 
 <!-- tableau id=p173-t147 pages=173 -->
 - **Titre** : ACTION n° 02 : Revitalisation économique et emploi
@@ -5089,7 +4925,6 @@ L’ACSé est chargée de la mise en œuvre opérationnelle des dispositifs conc
 Le SG-CIV a délégué dans les collectivités d’outre-mer 0,7 M€ en AE=CP pour cette action.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### b) Écoles de la deuxième chance : 2,85 M€ en AE=CP
 
@@ -5112,7 +4947,6 @@ Ces crédits de paiement ont permis de diminuer les restes à payer sur les opé
 Cette enveloppe de crédits a permis d’apporter une aide au fonctionnement de 6 petites associations conduisant des actions de proximité dans les quartiers. Le mode de sélection des associations éligibles au versement de cette aide qui représente en moyenne annuelle 3 000 € est d’initiative parlementaire.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 175 -->
 
 <!-- tableau id=p175-t147 pages=175 -->
 - **Titre** : ACTION n° 03 : Stratégie, ressources et évaluation
@@ -5151,7 +4985,6 @@ Ces crédits ont permis de développer une banque de stage numérique. Par aille
 Les crédits destinés à couvrir les frais de fonctionnement inhérents aux missions des délégués du préfet, soit 0,65 M€ en AE et en CP, ont été transférés au programme 307 « Administration territoriale » chargé de les gérer. Dans le cadre de la dynamique « espoir banlieues» et conformément aux orientations fixées par le Président de la République lors de son discours du 8 février 2008, 300 délégués ont été placés auprès des préfets pour assurer l’interface entre les habitants des quartiers et les services administratifs.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 d) Fonctionnement des opérateurs : 11,75 M€ en AE=CP (Subvention pour charges de service public)
 
@@ -5191,7 +5024,6 @@ Les crédits délégués aux responsables des BOP régionaux ont permis :
 - le financement de centres de ressources régionaux : 2,4 M€ en AE =CP Au regard des activités de ces structures supports de la politique de la ville (diffusion de l’information, formation, capitalisation des expériences, etc.), les crédits nécessaires au financement des vingt et un centres de ressources sont estimés à 2,4 M€ en autorisations d’engagement et crédits de paiement. La participation versée à chaque centre de ressources varie entre 30 000 € et 500 000 € en fonction de sa taille, de son dynamisme et des actions programmées, ainsi que de la participation financière des collectivités locales et des autres financeurs.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 177 -->
 
 - la formation des délégués des préfets : 0,2 M€ en AE= CP Le SG-CIV est en charge de l’animation du réseau des ces délégués. Il organise également des formations à leur intention. Ces crédits financent tous les frais liés à ces interventions (frais pédagogiques, frais de déplacement…)
 
@@ -5222,7 +5054,6 @@ Les crédits délégués à l’ACSé ont permis :
 L’ANRU a bénéficié d’une subvention pour charges de service public de 4,46 M€ destinée à financer une partie de ses dépenses de fonctionnement.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p178-t150 pages=178 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5253,7 +5084,6 @@ Ces crédits ont été délégués à l’ANRU pour financer la mesure « démol
 Cette enveloppe de crédits a permis d’apporter une aide au fonctionnement de 7 petites associations conduisant des actions de proximité dans les quartiers. Le mode de sélection des associations éligibles au versement de cette aide qui représente en moyenne annuelle 8 000 € est d’initiative parlementaire.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 147 Politique de la ville 179 -->
 
 ## OPÉRATEURS
 
@@ -5285,7 +5115,6 @@ Cette enveloppe de crédits a permis d’apporter une aide au fonctionnement de 
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2010 fait référence aux plafonds votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificative 2010.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2010 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5332,7 +5161,6 @@ Cette enveloppe de crédits a permis d’apporter une aide au fonctionnement de 
 (1) votés
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 147 Politique de la ville 181 -->
 
 <!-- tableau id=p181-t131 pages=181 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5392,7 +5220,6 @@ Le budget prévisionnel pris en compte est le budget prévisionnel après les di
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2010 -->
 
 <!-- tableau id=p182-t150 pages=182 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5436,7 +5263,6 @@ La nomenclature des activités de l’agence permet la traçabilité par thème 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 147 Politique de la ville 183 -->
 
 Commentaires 1) Les moyens consacrés au volet éducation des CUCS se sont élevés à 129 M€. A / Les dispositifs de réussite éducative ont mobilisé, pour leur part, 94,8 M€ dont 0,9 M€ pour les internats de réussite éducative, en partie et en dehors des quartiers prioritaires des CUCS. L’année 2010 a donc permis de poursuivre le développement du programme tout en assurant une certaine stabilité. Le programme de réussite éducative représente concrètement, pour l'année scolaire 2009-2010 :
 
@@ -5473,7 +5299,6 @@ B / L’ACSé a également financé pour un montant de 3,4 M€ des actions de l
 - d’un financement de 352 K€ pour l’expérimentation du "busing" qui permet à des élèves d’établissements primaire en zones d’éducation prioritaire d'être scolarisés dans des établissements connaissant davantage de mixité.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2010 -->
 
 D / Les 21,1M€ restants ont permis de financer des actions comme l’accompagnement scolaire, les contrats locaux d’accompagnement à la scolarité (CLAS), le dispositif « École ouverte », la lutte contre le décrochage scolaire et l’absentéisme. 2) 34,06 M€ issus du programme 147  « Politique de la ville » et 10,1 M€ issus du programme 316 « Plan de relance emploi » ont permis à l’ACSé de financer des mesures pour l’emploi et le développement économique des CUCS. Voici quelques actions notamment financées par cette enveloppe globale de 44,16 M€ : A/  28,9 M€ ont permis d’améliorer l’accès à l’emploi et l’insertion professionnelle, à travers les actions suivantes :
 
@@ -5502,7 +5327,6 @@ D / Les 21,1M€ restants ont permis de financer des actions comme l’accompagn
 - les dessertes de zones d’emploi en limite d’agglomération. D/ Enfin, 2,5 M€ ont été consacrés à favoriser le développement économique, l'aide à la création et à la reprise d’activité économique. 3) 8,6 M€ ont été consacrés au volet habitat des CUCS, permettant de financer des actions d’amélioration de la gestion de proximité et du cadre de vie ainsi que le soutien d’actions visant l’accès au logement. Ce montant comprend le financement des diagnostics de « gestion urbaine de proximité » (GUP), dits diagnostics «en marchant », permettant de dresser un constat partenarial des dysfonctionnements des quartiers et fondés sur une visite de terrain avec l’ensemble des partenaires concernés. Les deux diagnostics, réalisés à un intervalle de 6 mois permettent d’identifier les différents dysfonctionnements et les améliorations possibles. Ils s’inscrivent dans un marché national lancé par l’ACSé. Les 10 prestataires sélectionnés sur l’ensemble du territoire, dont les DOM, sont chargés de leur réalisation. A la clôture de l’exercice 2010, 165 bons de commandes avaient été établis par 41 préfectures pour un montant de 807 K€, ceux-ci pouvant concerner un ou deux diagnostics selon les cas. Au total 231 diagnostics ont été réalisés en 2010 sur 194 quartiers, ceux-ci étant liés à des bons de commande établis fin 2009 ou au cours de l’année 2010. L’analyse des dysfonctionnements se fait, pour chaque quartier étudié, sur la base de deux diagnostics.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 147 Politique de la ville 185 -->
 
 Au titre des bons de commande établis fin 2010, 61 diagnostics (soit 17 premiers diagnostics et 44 seconds diagnostics) devaient être réalisés au début de l’année 2011 pour un montant de 245 K€. L’année 2011 sera principalement consacrée à la mise en œuvre des seconds diagnostics qui ne sont pas encore réalisés. En 2010, le bilan intermédiaire des diagnostics « en marchant » a été réalisé par le SG-CIV, en collaboration avec l’ACSé, l’ANRU, la Direction Habitat, Urbanisme et Paysage du ministère de l’écologie, du développement durable, des transports et l’habitat et l’Union Sociale pour l’Habitat. Par ailleurs, une expérimentation portant sur la mise en œuvre de projets sociaux à l’issue des opérations de relogement dans le cadre de la rénovation urbaine a été lancée fin 2010, pilotée par le SG-CIV et l’ACSé, en partenariat avec l’ANRU. Elle a donné lieu à des engagements de crédits d’un montant total de 730,175 K€ en soutien à 12 projets dans 4 départements urbains.
 
@@ -5529,7 +5353,6 @@ Au titre des bons de commande établis fin 2010, 61 diagnostics (soit 17 premier
 - le soutien à la parentalité et l’accompagnement des jeunes notamment grâce aux réseaux d’écoute, d’appui et d’accompagnement des parents (REAPP) et aux points écoute jeunes (6,04 M€). B / La médiation sociale et en particulier le dispositif des adultes-relais a mobilisé les moyens de l’agence pour 80,2 M€. Le dispositif adultes-relais, financé à hauteur de 75,5 M€ concerne 4231 postes fin 2010.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2010 -->
 
 Souhaitant renforcer la logique d’insertion du dispositif, tout en améliorant la professionnalisation des adultes-relais, l’ACSé a mis en place depuis 2009, un plan d’accompagnement professionnel du programme adultes-relais, piloté par les DRJSCS en 2010 et portant sur trois niveaux d’intervention :
 
@@ -5548,7 +5371,6 @@ Souhaitant renforcer la logique d’insertion du dispositif, tout en améliorant
 - conforter les activités de plus long terme, axées sur les séjours et la découverte de nouveaux environnements. 72 projets ont été financés à ce titre pour un montant de 258 K€ et ont concerné 577 jeunes dans 5 départements. D / Enfin, 7,2 M€ ont permis de soutenir les initiatives associatives et la structuration des associations. Y figurent notamment le financement de 780 postes FONJEP pour 5,6 M€.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 147 Politique de la ville 187 -->
 
 7) L’accès aux droits et la lutte contre les discriminations ont mobilisé 16,4 M€. Ce financement se décompose comme suit :
 
@@ -5591,7 +5413,6 @@ Souhaitant renforcer la logique d’insertion du dispositif, tout en améliorant
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2010 -->
 
 Depuis 2009, l’origine des moyens d’intervention de l’agence a été modifiée. Ses ressources seront désormais principalement constituées d’une partie du produit de la participation des employeurs à l’effort de construction (PEEC). En 2010, l’UESL a ainsi versé à l’ANRU 1 100 M€ pour le PNRU, dont une part en anticipation sur les sommes dues au titre de 2011. Ces moyens ont permis à l'ANRU d’honorer les engagements pris dans le cadre du programme national de rénovation urbaine auprès des porteurs de projets et les maitres d'ouvrages, conformément aux conventions pluriannuelles signées. Le financement de l’État pour 2010 est constitué :
 
@@ -5634,7 +5455,6 @@ Depuis 2009, l’origine des moyens d’intervention de l’agence a été modif
 (1) votés Les charges d’interventions comportent une augmentation des provisions pour charges d’intervention de 299 M€ correspondant à l’écart entre les engagements et les charges d’interventions. Les ressources de l’UESL ont été entièrement comptabilisées à la clôture 2009 pour la période 2009-2011. Le compte de résultat 2010 ne fait donc apparaître aucune recette de l’UESL. Il en résulte un déficit apparent de 1 237 M€. Le tableau de financement abrégé ne rend pas compte des variations du fond de roulement très significatives qui ont été constatées en 2010 et qui sont liées pour - 1 145 M€ aux versements de l’UESL et +61 M€ à l’augmentation des comptes d’avances versées aux maîtres d’ouvrage. Compte tenu des variations du fond de roulement, la trésorerie de l’ANRU, hors investissements d’avenir, a été stable en 2010.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 147 Politique de la ville 189 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5673,7 +5493,6 @@ Depuis 2009, l’origine des moyens d’intervention de l’agence a été modif
 (1) Sur la base des conventions d’attribution signées à la date du document ou de la loi de finances du 9 mars 2010 lorsque les conventions ne sont pas encore signées. En 2010, la première tranche des internats d’excellence a été gérée directement par le ministère de l’éducation nationale pour un montant de 48 M€. Le solde des crédits du programme a été versé à l’ANRU. La consommation 2010 correspond au remboursement des dépenses de fonctionnement engagées par l’ANRU pour la gestion du programme selon les modalités prévues dans la convention passée avec le Commissariat général aux investissements (CGI).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2010 -->
 
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -5706,7 +5525,6 @@ Ces montants correspondent aux montants engagés et payés par l’ANRU, en mont
 Le cadre du programme national de rénovation urbaine (PNRU) a été fixé par la loi d’orientation et de programmation pour la ville et la rénovation urbaine (loi n° 2003-710 du 1er août 2003). Les territoires visés sont les quartiers classés en zone urbaine sensible et, à titre exceptionnel, à la demande du maire ou du président de l’EPCI concerné et sur accord du ministre chargé de la ville et du ministre chargé du logement, ceux présentant des caractéristiques économiques et sociales comparables. Au 31 décembre 2010, 392 projets globaux ont été approuvés par l’agence, ce qui représente plus de 42 Mds€ de travaux programmés concernant une population de 3,3 millions d’habitants. Ces projets sont contractualisés avec l’ANRU sous la forme de conventions pluriannuelles qui prévoient  une participation financière de l’ANRU d’environ 11,5 Mds€. Ils se traduisent par la construction de 133 000 logements sociaux, la réhabilitation de 322 000 logements locatifs sociaux, la démolition de 139 000 logements locatifs sociaux et 341 000 résidentialisations. Le programme est engagé à hauteur de 7,391 Mds€ ce qui correspond à un taux d’engagement de 61 % pour les opérations programmées. 3,531 Mds€ ont été payés. L’ANRU mutualise les contributions financières de l’État, de l’Union d’économie sociale pour le logement (UESL - Action Logement), de la Caisse des dépôts et consignations (CDC) et de la Caisse de garantie du logement locatif social (CGLLS). Pour la période 2009-2011, en application de la loi de mobilisation pour le logement et de lutte contre l’exclusion, l’origine des moyens d’intervention de l’ANRU est largement modifiée par rapport aux exercices antérieurs. L’essentiel de ses ressources est désormais constitué d’une partie du produit de la participation des employeurs à l’effort de construction. La contribution de l’UESL au programme national de rénovation urbaine prévue sur la période 2009-2011 s’élève à 770 M€ par an. La loi de finances initiales pour 2011 prévoit pour les années 2011 à 2013, de compléter les ressources de l’ANRU par une fraction de la part variable de la cotisation additionnelle de 70 M€ versée par la CGLLS, une fraction du prélèvement sur le potentiel financier des bailleurs sociaux de 175 M€ prélevé par la CGLLS, dont une partie sera affectée à la rénovation urbaine, et une fraction fixée à 95 M€ par an du produit de la taxe locale sur les locaux à usage de bureaux, les locaux commerciaux et les locaux de stockage. Ainsi, il est prévu que l’ANRU reçoive des recettes complémentaires de 260 M€ en 2011, 200 M€ en 2012 et 250 M€ en 2013.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 147 Politique de la ville 191 -->
 
 L’ANRU a bénéficié au titre du plan de relance, d’un financement complémentaire de l’État de 350 M€ pour le PNRU (200 M€ de CP en 2009 et 150 M€ en 2010). La loi n°2009-323 de mobilisation pour le logement et de lutte contre l’exclusion a par ailleurs défini le cadre du programme national de requalification des quartiers anciens dégradés (PNRQAD) qui a pour objectif de traiter les quartiers anciens concentrant les situations d’habitat indigne, sociales et urbaines les plus difficiles au moyen d’une action globale et intégrée de transformation durable. L’ANRU met en œuvre ce programme pour le compte du secrétariat d’État au logement en complémentarité des autres interventions de l’État et de l’Agence nationale pour l’amélioration de l’habitat (Anah). L’ANRU bénéficie à ce titre de ressources exclusivement apportées par la contribution de l’UESL - Action Logement, à hauteur de 150 M€ au total sur la période 2009 -2011. Ce programme prévoit la réalisation de 25 000 logements locatifs conventionnés et de 5 000 places de logements adaptés ou d’hébergement, la réhabilitation de 60 000 logements privés, le traitement d’immeubles en recyclage foncier, les travaux d’aménagement de proximité et d’équipements publics, les actions d’ingénierie avec l’aide à la conduite générale de projet par les communes ou EPCI. Deux conventions avec des villes porteurs de projet ont été signées en 2010, mais aucun engagement n’avait été pris au 31 décembre 2010. A noter enfin que le contrat d’objectifs et de performance de l’ANRU a été signé en février 2011 Chiffres clé de l’ANRU à fin 2010 :
 
@@ -5754,7 +5572,6 @@ L’ANRU a bénéficié au titre du plan de relance, d’un financement complém
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique de la ville Programme n° 147 ANALYSE DES COÛTS PLR 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5831,7 +5648,6 @@ ADMINISTRATION PENITENTIAIRE
 SOUTIEN DE LA POLITIQUE DE L’EDUCATION NATIONALE
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 147 Politique de la ville 193 -->
 
 <!-- tableau id=p193-t184 pages=193 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5870,7 +5686,6 @@ Les différentes fonctions de soutien au programme « Politique de la ville » p
 - les crédits d’ingénierie des contrats urbains de cohésion sociale (13,8 M€) - la subvention pour charge de service public versée à l’Agence nationale pour la cohésion sociale et l’égalité des chances (11,75 M€). S’agissant du déversement interne au programme, les crédits de soutien sont déversés sur les actions 01, 02 et 04 au prorata des montants de crédits délégués à l ‘ACSé pour chacune des actions. Ces déversements se font pour 80% sur l’action 01, 8% sur l’action 02 et 2% sur l’action 04.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique de la ville Programme n° 147 ANALYSE DES COÛTS PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -5901,7 +5716,6 @@ Les crédits de soutien en provenance du programme « Conduite et soutien des po
 - 12 ETPT sont rattachés à l’action 01 « Prévention et développement social » - 7 ETPT sont rattachés à l’action 02 « Revitalisation économique et emploi » - 34 ETPT sont rattachés à l’action 03 « Stratégie, ressources et évaluation » - 8 ETPT sont rattachés à l’action 04 « Rénovation urbaine et cadre de vie ». La masse salariale des 300 délégués des préfets en poste est déversée vers le programme « Conduite et soutien des politiques sanitaires et sociales » (CSPSS) par les ministères de l’intérieur, de l’outre-mer et des collectivités territoriales (72 ETPT), de la justice et des libertés (36 ETPT), de la santé, de la jeunesse, des sports et de la vie associative (28 ETPT), de l’éducation nationale (20ETPT) et de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire (11 ETPT). Les crédits correspondants sont déversés sur l’action 01. Les 16 ETPT des ministères de la défense (5 ETPT), du budget, des comptes publics, de la fonction publique et de la réforme de l’Etat (5 ETP), de l’économie, de l’industrie et de l’emploi (3 ETPT) et de l’enseignement supérieur et de la recherche (3 ETPT) ne sont pas valorisés. La Poste, France Telecom et Pôle Emploi mettent à disposition respectivement 18, 3 et 3 délégués des préfets.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 147 Politique de la ville 195 -->
 
 Sont également valorisés, en action 04, les personnels des services déconcentrés du ministère de l’écologie, du développement durable, des transports et du logement (MEDDTL), participant à la mise en œuvre du programme, soit 342 ETPT qui travaillent pour le programme national de rénovation urbaine. Le programme « politique de la ville » mobilise 845 ETPT. La masse salariale correspondante est ventilée dans chacune des quatre actions comme indiqué dans le tableau ci-dessous.
 
@@ -5960,7 +5774,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique de la ville Programme n° 147 ANALYSE DES COÛTS PLR 2010 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -5973,7 +5786,6 @@ L’identification des coûts complets par action a été valorisée sur la base
 # PROGRAMME 331
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2010 Rénovation thermique des logements Programme n° 331 199 -->
 
 #### PROGRAMME 331
 
@@ -5990,7 +5802,6 @@ L’identification des coûts complets par action a été valorisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Rénovation thermique des logements Programme n° 331 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6003,7 +5814,6 @@ L’identification des coûts complets par action a été valorisée sur la base
 Le programme 331 « Rénovation thermique des logements », créé par la loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010, s’inscrit dans les objectifs plus généraux assignés à la politique du logement d’améliorer l’offre de logements et de répondre aux enjeux du développement durable. Au regard de l'environnement, les logements existants sont généralement de gros consommateurs d'énergie et sont l’une des principales sources d’émission de gaz à effet de serre du secteur du bâtiment. D'ici 2020, les propriétaires devront effectuer des travaux pour réduire leur consommation énergétique de près de 40 % pour répondre aux enjeux du réchauffement climatique (cf. la loi n° 2009-967 du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement, dite Grenelle I, qui fixe des objectifs à l'horizon 2020 de diminution de la consommation d'énergie du parc de bâtiments à hauteur de 38 % avec une cible intermédiaire à mi-parcours, en 2015). L’objectif principal du programme « Rénovation thermique des logements » est de consacrer 500 millions d’euros des investissements d’avenir à la rénovation énergétique des logements privés en aidant les propriétaires occupants à faibles revenus en situation de précarité énergétique à mener à bien des travaux améliorant la performance énergétique de leur logement. Il est ainsi prévu que 300 000 logements énergivores de propriétaires occupants modestes soient réhabilités d’ici 2017. L’année 2010 a essentiellement été consacrée à la mise en place opérationnelle du programme. Ainsi, l’État, dans le cadre d’une convention signée le 14 juillet 2010, a confié à l’Agence nationale de l’habitat (Anah), devenu l’opérateur unique de l’État en charge des interventions sur le parc privé depuis la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion, la gestion du programme relatif à la rénovation thermique des logements du parc privé sur la période 2010-2017. A cette fin, un fonds national d’aide à la rénovation thermique (FART) des logements privés a été créé pour recevoir la totalité des crédits du programme 331. La convention du 14 juillet 2010, complétée par un arrêté en date du 6 septembre 2010, a par ailleurs défini les conditions d’emploi des aides, attribuées sous forme de subvention, ainsi que les modalités de demande, d’attribution, de notification et de paiement de ces aides. Elle prévoit notamment que la mise en œuvre des aides du FART sur un territoire donné est conditionnée à la conclusion au niveau départemental ou infra-départemental d’un contrat local d’engagement (CLE) avec les collectivités (délégataires de compétence et départements en priorité) ; les principaux organismes professionnels concernés (fédération des professionnels du bâtiment, fournisseurs d’énergie) peuvent également être cosignataires des CLE. Les services déconcentrés, sous l’autorité des préfets, ont été invités dans le cadre d’une instruction de l’Anah adressée le 8 octobre 2010, à engager localement les discussions nécessaires avec les partenaires pour signer les CLE. Deux premiers CLE ont ainsi pu être signés au dernier trimestre 2010 dans les départements du Bas-Rhin et de la Meurthe-et-Moselle. Des partenariats avec les autres acteurs nationaux impliqués dans le repérage des logements énergivores et l’accompagnement des propriétaires occupants modestes ont en outre été développés. Ces partenariats se sont concrétisés en 2010 par la signature de deux conventions, la première avec la Caisse nationale d’assurance vieillesse (CNAV) et la seconde avec l’Union d’économie sociale pour l’accession à la propriété (UES-AP).
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 331 Rénovation thermique des logements 201 -->
 
 Les différentes actions de mise en place conduites en 2010 devraient ainsi permettre au programme d’atteindre les objectifs qui lui ont été fixés pour la période 2010-2017. Au-delà du suivi des objectifs et indicateurs définis pour le programme 331 « Rénovation thermique des logements », une évaluation très complète sera réalisée au début de l’année 2013 et au plus tard fin mars 2013. Elle permettra de dresser une évaluation globale du fonds pour les années 2010 à 2013 sur tous les aspects du programme (utilisation des fonds, adéquation avec les critères de performance, dispositif institutionnel national et local, impact social, impact environnemental, impact économique,...) et sera un élément clé permettant de modifier ou d’adapter le cas échéant de façon conséquente le fonds de rénovation thermique. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6020,7 +5830,6 @@ Les différentes actions de mise en place conduites en 2010 devraient ainsi perm
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Rénovation thermique des logements Programme n° 331 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6053,7 +5862,6 @@ Les différentes actions de mise en place conduites en 2010 devraient ainsi perm
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 331 Rénovation thermique des logements 203 -->
 
 <!-- tableau id=p203-t236 pages=203 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6070,7 +5878,6 @@ Les différentes actions de mise en place conduites en 2010 devraient ainsi perm
 (*) y.c. FDC et ADP
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Rénovation thermique des logements Programme n° 331 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6113,7 +5920,6 @@ Les différentes actions de mise en place conduites en 2010 devraient ainsi perm
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 331 Rénovation thermique des logements 205 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -6127,7 +5933,6 @@ Les différentes actions de mise en place conduites en 2010 devraient ainsi perm
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Rénovation thermique des logements Programme n° 331 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -6140,7 +5945,6 @@ Le programme 331 « Rénovation thermique des logements », créé par la loi n�
 ACTION n° 01 : Rénovation thermique des logements privés
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 331 Rénovation thermique des logements 207 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6175,7 +5979,6 @@ Commentaires techniques
 Source des données : Agence nationale de l’habitat (Anah). Mode de calcul : L’indicateur est renseigné à partir des données saisies par les services instructeurs dans l’application OP@L (outil de pilotage d’aides au logement) de l’Anah.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Rénovation thermique des logements Programme n° 331 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### OBJECTIF n° 2 : Améliorer la performance énergétique des logements privés anciens
 
@@ -6208,7 +6011,6 @@ Commentaires techniques
 Source des données : Agence nationale de l’habitat (Anah) Mode de calcul : L’indicateur est renseigné à partir des données saisies par les services instructeurs dans l’application OP@L (outil de pilotage d’aides au logement) de l’Anah.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 331 Rénovation thermique des logements 209 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -6217,7 +6019,6 @@ Les délais nécessaires à la mise en place opérationnelle du dispositif (sign
 - la nature et le montant des travaux ayant fait l’objet d’une aide, les solutions techniques mises en œuvre, leur adéquation aux cibles visées ainsi que la nature des entreprises mobilisées, - le profil des ménages ayant bénéficié d’aides, - l’évaluation des améliorations apportées à la situation des ménages : évolution des charges énergétiques, mais aussi évolution en matière de situation sociale, - l’efficacité de l’ingénierie d’accompagnement social et technique mise en place, - l’implication des collectivités dans la démarche et le dispositif partenarial mis en place au niveau local, - l’effet levier du programme.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Rénovation thermique des logements Programme n° 331 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6237,7 +6038,6 @@ Les délais nécessaires à la mise en place opérationnelle du dispositif (sign
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 331 Rénovation thermique des logements 211 -->
 
 <!-- tableau id=p211-t184 pages=211 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6277,7 +6077,6 @@ Les délais nécessaires à la mise en place opérationnelle du dispositif (sign
 Les crédits de ce programme ont été versés en une seule fois en autorisations d’engagement et en crédits de paiement sur le fonds national d’aide à la rénovation thermique (FART) d’où un solde des engagements non couverts par des paiements en fin d’année nul et une absence de report.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Rénovation thermique des logements Programme n° 331 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 

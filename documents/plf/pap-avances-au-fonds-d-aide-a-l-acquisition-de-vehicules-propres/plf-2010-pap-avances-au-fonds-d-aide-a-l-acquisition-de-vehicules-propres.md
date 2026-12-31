@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -85,7 +84,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Avances au fonds d’aide à l’acquisition de véhicules propres Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -98,7 +96,6 @@ Textes constitutifs : Loi de finances rectificative pour 2007, art. 63. Objet : 
 - en recettes : les remboursements d’avances correspondant au produit de la taxe instituée à l’article 1011 bis du code général des impôts, déduction faite des frais d’assiette et de recouvrement et du montant des intérêts sur les avances.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances au fonds d’aide à l’acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2010 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -118,7 +115,6 @@ Textes constitutifs : Loi de finances rectificative pour 2007, art. 63. Objet : 
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances au fonds d’aide à l’acquisition de véhicules propres 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -140,7 +136,6 @@ Par ailleurs, dans l’objectif d’un rééquilibrage progressif du dispositif,
 Au total, il résulte de cette estimation un déficit prévisionnel du compte de 126,2 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances au fonds d’aide à l’acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -156,7 +151,6 @@ Au total, il résulte de cette estimation un déficit prévisionnel du compte de
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 Avances au fonds d’aide à l’acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -174,7 +168,6 @@ Au total, il résulte de cette estimation un déficit prévisionnel du compte de
 # PROGRAMME 871
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 13 -->
 
 ### PROGRAMME 871
 
@@ -189,7 +182,6 @@ AVANCES AU TITRE DU PAIEMENT DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRE
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -224,7 +216,6 @@ L'année 2010 voit l'abaissement de 5gCO2/km des seuils d’éligibilité au bon
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 871 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -249,7 +240,6 @@ L'année 2010 voit l'abaissement de 5gCO2/km des seuils d’éligibilité au bon
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -272,7 +262,6 @@ L'année 2010 voit l'abaissement de 5gCO2/km des seuils d’éligibilité au bon
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 871 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -285,7 +274,6 @@ L'année 2010 voit l'abaissement de 5gCO2/km des seuils d’éligibilité au bon
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -299,7 +287,6 @@ L'année 2010 voit l'abaissement de 5gCO2/km des seuils d’éligibilité au bon
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 871 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -308,7 +295,6 @@ Le programme 871 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -317,7 +303,6 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 Les finalités de cette action recoupent intégralement l’objet du programme 871 décrit à la page précédente.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 871 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -362,7 +347,6 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 Source des données : MEEDDM /CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles pour les réalisations et MEEDDM/CGDD/SEEID pour les prévisions.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -376,7 +360,6 @@ Source des données : MEEDDM /CGDD / Observatoire statistique des transports à 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 23 -->
 
 <!-- tableau id=p023-t173 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -399,7 +382,6 @@ Source des données : MEEDDM /CGDD / Observatoire statistique des transports à 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -431,7 +413,6 @@ Dans la projection réalisée, on a supposé que le volume des ventes restait en
 # PROGRAMME 872
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 27 -->
 
 ### PROGRAMME 872
 
@@ -446,7 +427,6 @@ AVANCES AU TITRE DU PAIEMENT DE LA MAJORATION DE L’AIDE À L’ACQUISITION DE 
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -481,7 +461,6 @@ Pour ce qui concerne précisément le programme n°872, aucune dépense n’est 
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES simultanée d’un véhicule de plus de quinze ans Programme n° 872 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -506,7 +485,6 @@ Pour ce qui concerne précisément le programme n°872, aucune dépense n’est 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -529,7 +507,6 @@ Pour ce qui concerne précisément le programme n°872, aucune dépense n’est 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES simultanée d’un véhicule de plus de quinze ans Programme n° 872 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -542,7 +519,6 @@ Pour ce qui concerne précisément le programme n°872, aucune dépense n’est 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -556,7 +532,6 @@ Pour ce qui concerne précisément le programme n°872, aucune dépense n’est 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DU PROGRAMME ET DES ACTIONS simultanée d’un véhicule de plus de quinze ans Programme n° 872 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -565,7 +540,6 @@ Le programme 872 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -574,7 +548,6 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 Les finalités de cette action recoupent intégralement l’objet du programme 872 décrit à la page précédente.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction OBJECTIFS ET INDICATEURS DE PERFORMANCE simultanée d’un véhicule de plus de quinze ans Programme n° 872 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -597,7 +570,6 @@ Mode de calcul : Pour les années 2009 et 2010, le nombre de véhicules concern�
 Source des données : Agence de services et de paiement (ASP).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -611,7 +583,6 @@ Source des données : Agence de services et de paiement (ASP).
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 37 -->
 
 <!-- tableau id=p037-t173 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -634,7 +605,6 @@ Source des données : Agence de services et de paiement (ASP).
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -159,7 +158,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ÉCONOMIE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -190,7 +188,6 @@ Les interventions en matière de régulation et de sécurisation des marchés re
 L’action de l’Insee se déploie dans le cadre de sa démarche stratégique Insee 2025 et de l’harmonisation statistique mise en œuvre par Eurostat. En cohérence avec ce projet stratégique, les actions engagées dans le cadre de la modernisation de l’action publique se poursuivent et se développent : dématérialisation des enquêtes auprès des ménages et des entreprises, progression vers une démarche de « données ouvertes », signature avec la direction du Budget et le secrétariat général du ministère d'un contrat pluriannuel couvrant la période courant jusqu’en 2022.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Économie Mission 9 -->
 
 3/ Le programme 305 « Stratégies économiques » s'appuie sur l'expertise de la direction générale du Trésor (DG Trésor), qui concourt à la conception et à la mise en œuvre des politiques économique et financière de la Nation en favorisant une croissance durable et équilibrée – y compris à l'international – de l’économie française, le plein emploi et le redressement de la trajectoire des finances publiques. La DG Trésor participe à l’activité normative, soit par l’élaboration de la réglementation, soit par la transposition de la norme européenne dans le droit français. En outre, le programme 305 participe au traitement adapté des situations de surendettement via les moyens alloués à la Banque de France, chargée de cette mission pour le compte de l’État. Elle assurera, à partir de 2021, la gestion des moyens et des personnels en charge de l’économie sociale, solidaire et responsable (ESSR).
 
@@ -219,7 +216,6 @@ L’action de l’Institut national de la statistique et des études économique
 La DGE poursuivra par ailleurs en 2021 son action de soutien à la compétitivité des entreprises électro-intensives affectées par le prix du carbone et qui fournissent les matières premières essentielles aux filières françaises, contribuant ainsi activement à la souveraineté économique de la France.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 Les startups et les scale-ups feront l’objet de mesures de soutien destinées à favoriser leur croissance en France et à l’international. Il s’agit d’attirer les talents, de développer le rayonnement des startups françaises et de conforter la densification de l’écosystème Tech sur le territoire français et au cœur des grandes métropoles au niveau mondial.
 
@@ -254,7 +250,6 @@ Ces interventions ont vocation à combler les défaillances du marché qui peuve
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Économie Mission 11 -->
 
 Précisions méthodologiques
 
@@ -303,12 +298,10 @@ Au regard de cette analyse multicritères, dans l’édition Doing Business 2019
 La place de la France reste plutôt stable depuis 2017. En 2019, elle est classée au 1er rang pour le commerce transfrontalier, au 10e rang pour l’exécution des contrats et le raccordement à l’électricité et au 15 e rang pour la création d’entreprise.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 Dans un environnement international particulièrement concurrentiel, plusieurs pays de la zone OCDE ont d’ores et déjà engagé des mesures de simplification réglementaires ou administratives susceptibles d’améliorer à plus ou moins brève échéance leur classement au sein de l’étude de la Banque mondiale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -354,7 +347,6 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p014-t237 pages=14 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -391,7 +383,6 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 15 -->
 
 <!-- tableau id=p015-t150 pages=15 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -426,7 +417,6 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -463,7 +453,6 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 17 -->
 
 <!-- tableau id=p017-t164 pages=17 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -508,7 +497,6 @@ Dans un environnement international particulièrement concurrentiel, plusieurs p
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -535,7 +523,6 @@ Cette action se concrétise notamment par le soutien aux filières industrielles
 Les startups et les scale-ups font également l’objet de mesures de soutien destinées à favoriser leur croissance en France et à l’international. Il s’agit d’attirer les talents, de développer le rayonnement des startups françaises et de conforter la densification de l’écosystème Tech sur le territoire français et au cœur des grandes métropoles au niveau mondial.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations PRÉSENTATION STRATÉGIQUE Programme n° 134 21 -->
 
 La DGE poursuivra également en 2021 son action de soutien à la compétitivité des entreprises électro-intensives affectées par le prix du carbone et qui fournissent les matières premières essentielles aux filières françaises, contribuant ainsi activement à la souveraineté économique de la France.
 
@@ -556,7 +543,6 @@ Dans le contexte de profondes perturbations du commerce mondial causées par la 
 Bpifrance Assurance Export assure par ailleurs un accompagnement à l’international des PME et des ETI en leur octroyant, pour le compte de l’État, différents types d’assurances et garanties, dont les principales sont l’assurance-crédit, l’assurance investissement, l’assurance prospection, la garantie du risque exportateur (cautions et préfinancements) et la garantie de change. En 2021, l’État via son opérateur, jouera pleinement son rôle contracyclique auprès des entreprises exportatrices françaises, par la sécurisation de leur trésorerie grâce aux mesures d’urgence mises en place par le Gouvernement (Cap Francexport, relèvement des quotités garanties pour les garanties des cautions et des préfinancements, prolongement de la durée de prospection de l’assurance prospection), et par l’octroi de conditions financières avantageuses pour les aider à conquérir de nouveaux marchés à l’international, alors que les acteurs financiers privés pourraient souhaiter réduire leur exposition au risque.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### Les interventions en matière de régulation et de sécurisation des marchés s'adaptent à l'évolution des pratiques et aux nouveaux usages
 
@@ -575,7 +561,6 @@ En 2021, l’ARCEP continuera d’œuvrer au soutien de l’investissement dans 
 Pour l’année 2021, l’Autorité de la concurrence poursuivra son action résolue à l’égard des comportements des grandes plateformes numériques, renforcera son engagement au niveau européen et international pour une convergence accrue des outils et rendra son office au plus près du terrain (notamment Outre-Mer). Force de proposition en matière de réforme économique, l’Autorité poursuivra sa détection élargie des pratiques anticoncurrentielles au service de l’ordre public économique.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations PRÉSENTATION STRATÉGIQUE Programme n° 134 23 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -596,7 +581,6 @@ Pour l’année 2021, l’Autorité de la concurrence poursuivra son action rés
 ### INDICATEUR 3.2 Taux de mise en conformité des opérateurs suite à une demande de l'administration
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -637,7 +621,6 @@ En 2018, l’indicateur affiche un écart de performance de 5,2 points en faveur
 En ce qui concerne les prévisions 2020 et 2021 et en cible 2023, un écart de performance positif de +5 pts est inscrit.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 25 -->
 
 ### INDICATEUR mission 1.2 – Écart de taux de pérennité à 3 ans des entreprises aidées
 
@@ -680,7 +663,6 @@ La prévision 2020 actualisée, la prévision 2021 et la cible 2023 sont fixées
 L’objectif est d’améliorer l’efficacité du dispositif public d’accompagnement des entreprises à l’exportation et de soutien aux projets d’investissement étrangers en France. L’indicateur utilisé pour évaluer la performance permet de mesurer l’évolution du coût moyen pour l’État d’une opération d’internationalisation réussie à laquelle Business France a apporté son concours (pour la partie « Export » : contrats remportés par des PME-ETI ; pour la partie « Investissement » : projets d’investissements aboutis).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.1 – Efficience du soutien public de Business France en matière d'internationalisation des entreprises
 
@@ -721,7 +703,6 @@ Le taux de suite opérationnelle des enquêtes en matière de pratiques anticonc
 Ces enquêtes peuvent être décidées sur la base d’indices détectés par les services dans un secteur donné, dans le cadre de l’activité de surveillance de la commande publique ou encore à la suite de plaintes de professionnels ou de consommateurs.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 27 -->
 
 Les enquêtes de pratiques anticoncurrentielles sont confiées à des brigades d’enquêtes spécialisées (BIEC). Les données sont ensuite transmises à l'Autorité de la Concurrence (AC).
 
@@ -770,14 +751,12 @@ Cet indicateur mesure la part des contrôles suivant une première visite (contr
 Source de données : système d'information de la DGCCRF
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 La cible de 95 % a été fixée en se basant sur le niveau de mise en conformité depuis trois années. La demande de l'administration est très largement suivie par les opérateurs. Des suites appropriées sont cependant adressées au professionnel lorsque la contre-visite donne lieu à de nouveaux constats d'anomalie de la part de l'enquêteur de la DGCCRF.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -818,7 +797,6 @@ La cible de 95 % a été fixée en se basant sur le niveau de mise en conformit
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -855,7 +833,6 @@ La cible de 95 % a été fixée en se basant sur le niveau de mise en conformit
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 31 -->
 
 <!-- tableau id=p031-t226 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -882,7 +859,6 @@ La cible de 95 % a été fixée en se basant sur le niveau de mise en conformit
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -974,7 +950,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p040-t452 pages=40 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -998,7 +973,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 41 -->
 
 <!-- tableau id=p041-t313 pages=41 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -1011,7 +985,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1060,7 +1033,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 43 -->
 
 <!-- tableau id=p043-t407 pages=43 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1091,7 +1063,6 @@ Les transferts de crédits hors titre 2 correspondent :
 - 2 240 000 € (en AE et en CP) en provenance du programme 302 « Facilitation et sécurisation des échanges » ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - 3 730 000 € (en AE et en CP) en provenance du programme 310 « Conduite et pilotage des politiques de la justice » ;
 
@@ -1127,7 +1098,6 @@ Le plafond d’emplois a été construit en intégrant :
 - un solde de correction technique de +4 ETPT qui correspond essentiellement aux promotions inter-catégorielles en ETPT et à la variation du nombre d'apprentis ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 45 -->
 
 - un solde des transferts de -3 ETPT résultant des mouvements suivants :
 
@@ -1176,7 +1146,6 @@ Pour l’année 2021, l’évolution des effectifs est retracée (à périmètre
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Toutes catégories confondues, 485 départs sont prévus, dont 158 au titre des départs à la retraite et 213 au titre des autres départs définitifs. Ceux-ci correspondent aux radiations des cadres, décès, départs à l’extérieur du ministère d’agents appartenant à une autre  administration, collectivité ou établissement public accueillis au sein du programme, ainsi qu’aux démissions de fonctionnaires et d’agents contractuels et aux fins de contrat.
 
@@ -1218,7 +1187,6 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois d'avril 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 47 -->
 
 La rubrique "Autres" porte les effectifs suivants :
 
@@ -1272,7 +1240,6 @@ Le recensement correspond au nombre d’apprentis relevant du T2 du ministère p
 Cet indicateur est présenté dans l'indicateur de performance 3.3 du programme 218 "conduite et pilotage des politiques économiques et financières" de la mission "Gestion des finances publiques et des ressources humaines."
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1332,7 +1299,6 @@ Il est prévu le versement de 0,5 M€ au titre de l'allocation de retour à l'
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 49 -->
 
 Les crédits correspondant aux mesures de transfert s'élèvent à 0,71 M€ en HCAS et se décomposent de la façon suivante :
 
@@ -1374,7 +1340,6 @@ Les tableaux ci-dessus font état des estimations des coûts moyens d'entrées e
 Les coûts liés aux rémunérations d'activité s'entendent hors charges patronales incluses Hors CAS « Pensions » et hors prestations sociales.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L'évolution des coûts par rapport au PLF 2020 s'explique par leur actualisation au regard des données constatées sur l'exécution 2019.
 
@@ -1395,7 +1360,6 @@ L'enveloppe de 0,04 M€ permet le financement de la mise en œuvre du protocol
 L'action sociale ministérielle (aide aux familles, logement, restauration, secours...) est portée par le Secrétariat général des ministères économiques et financiers : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 "Conduite et pilotage des politiques économiques et financières" de la mission " Gestion des finances publiques et des ressources humaines".
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1431,7 +1395,6 @@ Totaux 787 569 777 23 980 974 15 188 585 10 049 639
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Au 31 décembre 2020, les engagements non couverts par des CP correspondent essentiellement :
 
@@ -1454,7 +1417,6 @@ Au 31 décembre 2020, les engagements non couverts par des CP correspondent esse
 Ils ne prennent pas en compte les restes à payer sur les mesures du Plan de relance prévues par la LFR du 30 juillet 2020 (933,33 M€ en AE et 348,33 M€ en CP), dont la gestion sera reprise en PLF 2021 sur la mission « Plan de relance ».
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1498,7 +1460,6 @@ Ces crédits correspondent à des actions en faveur du numérique et concernent
 - l’initiative France Num pour la transformation numérique des TPE et des PME. Ces crédits permettront de poursuivre les actions précédemment menées : refonte du site « francenum.gouv.fr », animation de la communauté des activateurs et partenaires, production de contenus du site et communication vers le grand public des TPE et des PME sur les bénéfices de la transformation numérique (1,98 M€ en AE et en CP).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Les subventions pour charges de service public sont fixées à 40,05 M€ en AE et en CP
 
@@ -1541,7 +1502,6 @@ Ces crédits recouvrent les subventions versées aux organismes internationaux d
 À compter de 2021, le programme 134 participera au financement du partenariat mondial pour l’intelligence artificielle (PMIA).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 55 -->
 
 En outre, 3 M€ seront consacrés au développement du réseau de soutien à l’écosystème Tech et au financement de projets portés par des startups. Les projets financés seront ciblés selon des critères stratégiques tels que l’inclusion, l’impact environnemental, le développement des talents.
 
@@ -1588,7 +1548,6 @@ Elle finance par ailleurs la participation du ministère de l’économie, des f
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1625,7 +1584,6 @@ Business France participe à la mise en œuvre des politiques publiques en mati�
 En 2021, outre cette subvention pour charges de service public, telle que définie dans le contrat d’objectifs et de moyens (COM), Business France bénéficiera de crédits additionnels au titre du volet export du Plan de relance mis en œuvre par le Gouvernement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 57 -->
 
 ### ACTION 1,5 %
 
@@ -1676,7 +1634,6 @@ Par ailleurs, dans le cadre du PLF 2021, un transfert de 50 k€ en provenance d
 Architecte et gardien des biens communs que constituent les réseaux d’échanges, l’ARCEP intervient afin de favoriser une concurrence équilibrée fondée sur l’innovation et l’investissement des opérateurs dans les réseaux de communications électroniques à très haut débit fixe et mobile, vecteur du développement économique, de la compétitivité du secteur et de l’attractivité des territoires. Elle veille à la fourniture du service universel, accompagne les pouvoirs publics pour étendre la connectivité sur l’ensemble du territoire et protège contre les atteintes possibles à la neutralité de l’internet. Afin d’intégrer les enjeux de protection environnementale dans sa régulation, elle poursuit aussi son travail dans le cadre de la plateforme « Pour un numérique soutenable ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p058-t212 pages=58 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1717,7 +1674,6 @@ Enfin, l’ARCEP développera son rôle d’expert neutre dans le cadre des déb
 Ces dépenses comprennent les charges de fonctionnement et de maintenance, les taxes et les dépenses d’entretien des locaux dans lesquels l’ARCEP a emménagé fin 2018. Les CP incluent également le paiement annuel du loyer. Les AE correspondant au loyer ont été engagées en 2018 pour l’intégralité de la durée du bail.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 59 -->
 
 ### Dépenses d'acquisition des connaissances (1,65 M€ en AE et 1,76 M€ en CP)
 
@@ -1752,7 +1708,6 @@ Les dépenses d’investissement correspondent à des immobilisations incorporel
 Quelques dépenses d’opérations financières correspondent à des dépenses de prêts et avances pour l’indexation du dépôt de garantie sur l’indice des loyers des activités tertiaires (ILAT).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 1,9 %
 
@@ -1804,7 +1759,6 @@ Ces dépenses correspondent principalement à des prestations intellectuelles di
 Elles incluent des dépenses de documentation (abonnements papier et électronique à dominante économique et juridique) pour 0,21 M€.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 61 -->
 
 ### Dépenses d’informatique et de téléphonie (0,75 M€ en AE et en CP)
 
@@ -1844,7 +1798,6 @@ Les opérations, financées sur l’action n° 22 du programme 134 jusqu'en 2020
 Les opérations, financées sur l’action n° 22 du programme 134 jusqu'en 2020, relèvent du programme 305 à compter du 1er janvier 2021.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 47,4 %
 
@@ -1896,7 +1849,6 @@ Ces crédits financent :
 - l’abonnement à des bases de données économiques.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 63 -->
 
 ### Soutien aux filières industrielles et de services - Service à la personne (0,80 M€ en AE et en CP)
 
@@ -1939,7 +1891,6 @@ Seront compensés, en 2021, les coûts indirects supportés au cours de l’ann�
 Ces crédits sont ciblés sur l’animation et la gouvernance des pôles de compétitivité. Ces derniers regroupent, dans une démarche partenariale, entreprises, centres de formation et organismes de recherche, sur des projets communs et innovants relevant d’une stratégie commune, avec l’objectif d’atteindre une taille critique suffisante pour acquérir une visibilité internationale, ainsi que des positions clés sur les marchés concernés.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En 2018, 48 pôles ont été labellisés pour une durée de 4 ans (2019-2022), 8 pôles ont été labellisés pour un an sous condition de restructuration, généralement en cours.
 
@@ -1974,7 +1925,6 @@ La normalisation constitue un facteur important de compétitivité pour les entr
 La subvention de l’État est versée au titre de la mission d’intérêt général de pilotage et de coordination du système français de normalisation, prévue par le décret n° 2009-697 du 16 juin 2009. L’AFNOR, qui est une association régie par la loi de 1901 et reconnue d'utilité publique, représente la France au sein des organisations de normalisation non gouvernementales européennes (CEN et CENELEC) et internationales (ISO et IEC).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 65 -->
 
 Les pouvoirs publics interviennent en matière de normalisation :
 
@@ -2017,7 +1967,6 @@ La comparaison des taux de TVA dans l’Union européenne montre que l’hôtell
 La mesure a bénéficié à 39 000 entreprises en 2019 et son coût est évalué à 870 M€ en 2020 (dépense fiscale n° 730205).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Taux de TVA de 10 % applicable à la fourniture de logements dans les terrains de camping classés
 
@@ -2061,7 +2010,6 @@ L'activité de la DGCCRF est regroupée dans l'action n° 24 « Régulation conc
 Cette action est mise en œuvre par les agents spécialisés des DIRECCTE, ainsi que par la veille concurrentielle effectuée par les agents CCRF des directions départementales chargées de la protection des populations.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 67 -->
 
 - les règles relatives à l’information des consommateurs et à la loyauté des pratiques commerciales vis-à-vis de ces derniers
 
@@ -2098,7 +2046,6 @@ En 2021, ces crédits incluent notamment 1,2 M€ en AE et 0,81 M€ en CP des
 Pour mémoire : Les crédits correspondant aux dépenses immobilières et aux moyens de fonctionnement courant des agents affectés aux missions de la DGCCRF au sein des DIRECCTE et des DD(CS)PP ont été transférés en base respectivement au programme 155 « Conception, gestion et évolution des politiques de l’emploi et du travail » porté par le ministère du travail, de l’emploi, et du dialogue social et au programme 354 « Administration territoriale de l'État » porté par les services du Premier ministre.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSÉS D'INTERVENTION
 
@@ -2118,7 +2065,6 @@ L’action n° 24 comporte des dépenses d’intervention en faveur de l’insti
 Aucuns crédits ne sont prévus en 2021 au titre de l'action n° 25 « Mesures exceptionnelles dans le cadre de la crise sanitaire ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 69 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2160,7 +2106,6 @@ En 2021, des crédits seront versés à l'ASP au titre du dispositif de compensa
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p070-t140 pages=70 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2186,7 +2131,6 @@ Un transfert T2/T3 de 10 ETPT est prévu concernant l’INPI, pour prendre en co
 Par ailleurs, un rehaussement technique de 50 ETPT est inscrit pour Business France afin de prendre en compte le recrutement temporaire dès 2020 de 65 ETP dans le cadre du Plan de relance. Cette majoration temporaire du plafond sera supprimée en PLF 2022.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 71 -->
 
 ## OPÉRATEURS
 
@@ -2221,7 +2165,6 @@ L’ANFR joue un rôle essentiel pour le déploiement de la 5G en France en pour
 Le Gouvernement a demandé à l’ANFR d’augmenter en 2020 ses contrôles du débit d’absorption spécifique (DAS) des terminaux (téléphones portables) de 30 %. Dans ce cadre, l’ANFR a entamé un processus de renforcement de son expertise des procédures de contrôle du DAS.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2021 -->
 
 Au-delà de la mise à disposition des fréquences 5G, la mise en œuvre de la feuille de route nationale fixée par le Gouvernement se poursuit. Afin d’assurer l’information du public, l’ANFR va notamment mener des études techniques pour évaluer l’impact de cette nouvelle technologie sur le niveau d’exposition aux ondes. Elle va également piloter des actions de concertation dans le cadre du comité national de dialogue mis en place fin 2018 pour accompagner les déploiements en toute transparence.
 
@@ -2255,7 +2198,6 @@ Le montant de la subvention pour charges de service public pour 2021 reste stabl
 La dotation en fonds propres vise à préparer les Jeux Olympiques et Paralympiques de 2024 de Paris. Cette préparation débute en 2021 par des investissements dans l’acquisition de matériels radioélectriques supplémentaires pour permettre un contrôle simultané sur un grand nombre de sites différents. L’État contribue au financement de ces investissements.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 73 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2301,7 +2243,6 @@ L'Institut national de la propriété industrielle est un établissement public 
 L’INPI a signé avec l’État en avril 2017, un contrat d’objectifs et de performance (COP) pour la période 2017-2020. Ce contrat met l’accent sur le renforcement de l’offre de service aux entreprises. Il vise à offrir des outils de protection plus performants et plus satisfaisants à l’ensemble des parties prenantes, notamment à travers la qualité des titres de propriété industrielle délivrés, la dématérialisation des procédures et la mise à disposition gratuite de données de grande fiabilité, à proposer de nouveaux services à haute valeur ajoutée répondant aux attentes des utilisateurs et des partenaires. Il a également pour objectif de renforcer les compétences des collaborateurs et d’assurer une gestion raisonnée des ressources.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2021 -->
 
 Le COP se décline ainsi selon quatre axes stratégiques :
 
@@ -2351,7 +2292,6 @@ Le PLF 2021 prévoit un plafonnement de ces redevances affectées à l'INPI à h
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 75 -->
 
 ### Emplois rémunérés par l'opérateur
 
@@ -2388,7 +2328,6 @@ Business France est au cœur de la réforme de l’internationalisation de l’�
 Compte tenu de la crise liée à la covid-19, qui a fortement perturbé les échanges mondiaux, plusieurs objectifs fixés à Business France pourraient ne pas être atteints (nombre d’entreprises accompagnées ; nombre de missions VIE ; nombre de projets détectés). L’agence, en lien avec la « Team France export », a toutefois mobilisé ses équipes afin de proposer de nouvelles formes de prospection et de démarchages internationaux (digitalisés ou avec le relais de ses bureaux sur place) et a développé une veille-information précise et gratuite sur les marchés étrangers au bénéfice des entreprises exportatrices.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2021 -->
 
 ### Perspectives 2021
 
@@ -2428,7 +2367,6 @@ La performance de Business France est évaluée par les indicateurs définis dan
 Dans le cadre du volet Export du Plan relance, Business France bénéficiera d'un financement exceptionnel de l’État de 60,3 M€ en provenance de la mission « Plan de relance ». Ces crédits s’ajoutent aux 6,5 M€ en AE et en CP ouverts en loi de finances rectificative 2020 sur le programme 134. Ces 66,8 M€ destinés à Business France dans le cadre du Plan de relance financeront le déploiement des chèques relance export (33 M€) et des chèques VIE (17,4 M€), l'information des PME et ETI, la communication sur le VIE et la sécurisation de leur suivi digital (1,9  M€), des actions de promotions, de visibilité et de structuration des marques (7,4 M€), une action de communication sur l'export français (2,3 M€), et 65 recrutements temporaires à compter de la rentrée 2020 qui devront être débasés dans le cadre du PLF 2022 (4,8 M€).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 77 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2463,7 +2401,6 @@ Le plafond d’emplois de Business France est temporairement réhaussé de 50 ET
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Plan France Très haut débit Programme n° 343 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2488,7 +2425,6 @@ Enfin, la crise traversée a fait apparaître la nécessité de sécuriser et d�
 L’ensemble du territoire est découpé en deux grandes catégories de zones : la zone très dense (liste de communes définie par l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) dans ces décisions n°2009-1106 et n°2013-1475) et la zone moins dense correspondant au reste du territoire. L’intervention financière de l’État peut se faire seulement dans ces dernières zones dite moins denses, à condition que soit établie la carence de l’initiative privée. Afin de s’assurer de la carence de l’initiative privée au sein de ces zones, le Gouvernement a recueilli en 2011 les intentions des opérateurs à déployer sur fonds propres des réseaux à horizon de 5 ans dans ces zones dans le cadre d'un premier Appel à manifestation d’intérêt d’investissement (AMII). Le lancement des AMEL précité a constitué à élargir la zone d’initiative privée. Ainsi, les zones moins denses du territoire se distinguent en deux zones : la zone moins dense d’initiative privée et la zone moins dense d’initiative publique dans laquelle les réseaux d’initiative publique peuvent être déployés par les collectivités locales.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Plan France Très haut débit Programme n° 343 81 -->
 
 Les opérateurs privés doivent ainsi couvrir à terme 55 % des logements (habitations principales et secondaires et logements vacants) et des locaux professionnels (associés à un numéro SIRET) en très haut débit (débit pic descendant supérieur ou égal à 30 Mbit/s). Face à l’enjeu que représente la couverture complète des territoires urbains et péri-urbains, le Gouvernement a demandé aux opérateurs privés de prendre des engagements de déploiement. Par deux arrêtés du 26 juillet 2018, le Gouvernement a accepté par arrêté, après avis de l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse, les engagements des opérateurs Orange et SFR, devenant ainsi opposables et contrôlables par l’ARCEP. Ces engagements contraignants sécurisent ainsi un accès au FttH en 2020, en complément des déploiements en zone très dense en cours de finalisation. Le Gouvernement dispose ainsi depuis la mi 2018 de moyens permettant de donner de la visibilité sur les déploiements à venir sur ces zones et de rendre contraignante l’atteinte des objectifs fixés dans les engagements des opérateurs.
 
@@ -2507,7 +2443,6 @@ Les décaissements cumulés totaux versés aux porteurs de projets de RIP s’é
 ### INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d'intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Plan France Très haut débit Programme n° 343 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2554,7 +2489,6 @@ La part des logements et locaux professionnels de la zone d’intervention des c
 Cet indicateur rend compte de l’état des conventions de financement des projets des RIP (réseaux d'initiative publique) et non des déploiements effectifs du THD. C’est la raison pour laquelle l’objectif 2021 est identique à celui de 2020, car l’ensemble des projets de RIP sous le régime des anciens guichets RIP (avant le nouveau 2020) auront été entièrement contractualisés et seront en cours de mise en œuvre.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Plan France Très haut débit Programme n° 343 83 -->
 
 Au 10 septembre 2020, 84 projets, recouvrant 98 collectivités territoriales, ont reçu un accord préalable de principe de l’État. Parmi ces projets, 71 ont reçu une décision de financement du Premier ministre en vue d’établir leur réseau de desserte en fibre optique, dont, 51 sont en phase d’exécution de la convention de financement.
 
@@ -2571,7 +2505,6 @@ Les cibles indiquées dans la prévision 2021-2023 se fondent sur les hypothèse
 - à compter de 2022, les premiers effets du nouveau guichet PFTHD visant la généralisation de la fibre à horizon 2025 feront augmenter la part des logements qui seront éligibles au THD.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2616,7 +2549,6 @@ Les cibles indiquées dans la prévision 2021-2023 se fondent sur les hypothèse
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan France Très haut débit Programme n° 343 85 -->
 
 <!-- tableau id=p085-t226 pages=85 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2653,7 +2585,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2673,7 +2604,6 @@ Les projets de réseaux d’initiative publique sont quasi finalisés avec les p
 Une enveloppe d’AE est toutefois ouverte (en dehors de l’enveloppe présentée dans le cadre du plan de relance et qui fait l’objet d’une présentation détaillée dans la mission Plan de relance) pour couvrir d’ultimes engagements de projets en 2021. Les crédits de paiement du programme 343 sont quant à eux fortement mobilisés. En effet, compte tenu du rythme de déploiement des projets, le programme sera dans sa plus haute phase de décaissement.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 87 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2717,7 +2647,6 @@ sur AE nouvelles en 2021 / AE 2021
 % % % %
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2763,7 +2692,6 @@ Par ailleurs, le Plan France très haut débit sera doté en 2021 d’une envelo
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Statistiques et études économiques Programme n° 220 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2790,7 +2718,6 @@ Outre la combinaison originale de la production statistique et de la réalisatio
 - La troisième orientation consiste à « Contribuer activement avec l’ensemble de la statistique publique à la statistique européenne ». Les études se font en effet de plus en plus sur un champ géographique européen et sont définies ou coordonnées par Eurostat. L’Insee contribue activement aux projets collectifs portés par Eurostat, en affirmant son expertise sur trois domaines clés des comparaisons internationales, de l’ingénierie statistique et des systèmes d’information : partage d’applications informatiques, mise à disposition de données, production statistique et méthodologie d’enquêtes.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Statistiques et études économiques Programme n° 220 91 -->
 
 - Enfin, la quatrième orientation, « Faire preuve d’agilité collective et de sobriété », traduit l’engagement de l’Insee à faire évoluer son cadre organisationnel et ses méthodes. Il s’agit notamment de développer sa capacité à réagir rapidement aux besoins. En outre, cette orientation comprend aussi un volet relatif à la transmission des savoirs alors que les départs à la retraite continueront d’être importants dans les années à venir.
 
@@ -2817,7 +2744,6 @@ Dès lors, les objectifs poursuivis en 2021 en matière de performance s'inscriv
 - Faire parler les chiffres de l’Insee et aller au-devant de tous les publics.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Statistiques et études économiques Programme n° 220 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2834,7 +2760,6 @@ Dès lors, les objectifs poursuivis en 2021 en matière de performance s'inscriv
 ### INDICATEUR 3.1 Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 93 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2866,7 +2791,6 @@ Les délais de diffusion de ces données font l’objet d’un suivi à travers 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -2899,7 +2823,6 @@ La possibilité de répondre au recensement de la population par internet a ét�
 Dans le domaine des enquêtes auprès des entreprises, le projet Coltrane a mis à disposition des entreprises un portail qui rassemblera à terme toutes les enquêtes du service statistique public. Ce point d’accès unique rend plus aisée la réponse aux enquêtes, en offrant aux répondants divers services tels que des formulaires de demande d'assistance, un service de réinitialisation de mot de passe en cas de perte ou le contrôle dynamique des réponses au questionnaire en cours de saisie, aidant ainsi le répondant. Ce projet est accompagné d’une offre de services qui permet l’envoi aux enquêtés de courriers ou de courriels standardisés. La phase d’intégration massive des enquêtes a commencé en septembre 2016 et se termine. Toute nouvelle enquête est directement collectée via le dispositif Coltrane. En 2020, 85 % des enquêtes auprès des entreprises ont utilisé le dispositif Coltrane. L'objectif est encore d'accroître ce pourcentage, pour aboutir à l’utilisation de la plate-forme de collecte pour la totalité des enquêtes de l’Insee et une grande majorité des enquêtes collectées par les services statistiques ministériels.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 95 -->
 
 Les enquêtes auprès des ménages sont actuellement réalisées principalement par des enquêteurs, en face-à face ou par téléphone. L’objectif de l’Insee est, à moyen terme, de développer largement le mode internet dans la collecte des données, non pas nécessairement comme mode de collecte exclusif, mais en lien avec les autres modes de collecte pour une même enquête.
 
@@ -2936,7 +2859,6 @@ Si l’objectif est bien qu’à terme toutes les enquêtes auprès des entrepri
 De la même façon, dans le domaine des enquêtes auprès des ménages, l’augmentation du pourcentage de ménages interrogés à qui l’Insee propose le mode de collecte internet pour répondre à une de ses enquêtes pérennes nécessite de gros investissements et se fait progressivement.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -2973,7 +2895,6 @@ L’Insee rend ses statistiques accessibles au plus grand nombre sur son site In
 L’Insee porte une attention particulière à l’appréciation des utilisateurs sur la pertinence des données qu’il produit et diffuse. C'est un enjeu important pour l'Insee de maintenir une part élevée d'appréciations favorables de la part de ses utilisateurs dans un contexte où il lui faut faire preuve d'efficience, où les évolutions technologiques bouleversent la façon dont l'information est produite et diffusée et où les attentes sont toujours plus élevées. L’objectif est que le pourcentage d’appréciations favorables reste supérieur à un seuil prédéfini, fixé à 86 %.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 97 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3004,7 +2925,6 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3037,7 +2957,6 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 99 -->
 
 <!-- tableau id=p099-t226 pages=99 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3059,7 +2978,6 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3099,7 +3017,6 @@ Le plafond d’emplois a été construit sur :
 - la suppression de 73 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, aux 67 suppressions en ETP au titre de 2021 ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 101 -->
 
 - l’extension année pleine des suppressions figurant dans le PAP 2020, soit - 67 ETP. L’effet année courante 2020 de ces suppressions étant estimé à - 73 ETPT, l’extension année pleine s’établit en prévision à + 6 ETP. Compte tenu du calendrier budgétaire et des modalités de détermination du plafond d’emplois, il ne tient pas compte de l’éventuelle évolution du schéma d’emplois en cours d’exécution sur 2020.
 
@@ -3148,7 +3065,6 @@ Les dates moyennes de sortie sont estimées comme intervenant au mois de juillet
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Toutes catégories confondues, 604 entrées sont prévues, dont 130 primo-recrutements par voie de concours, d’examen ou de contrat de plus d’un an.
 
@@ -3198,7 +3114,6 @@ Le programme comprend 5 111 ETPT. La répartition par action est détaillée ci-
 - L’action 09 « Pilotage, soutien et formation initiale » comporte 1 310 ETPT qui correspondent à 25,6 % de l’ensemble des ETPT du programme ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 103 -->
 
 Les enquêteurs de l’Insee relèvent de l’action 01 (relevés de prix et enquêtes de recensement auprès des personnes vivant en communautés) et de l’action 08 (enquêtes auprès des ménages). Les enquêteurs représentent 140 ETPT au sein de l’action 01 et 510 ETPT au sein de l’action 08 soit un total de 650 ETPT.
 
@@ -3240,7 +3155,6 @@ Les unités de gestionnaires sont exprimées en ETP : l'équivalent temps plein 
 - Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d'emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins en emplois et en compétences et prévision des évolutions quantitatives et qualitatives des métiers, valorisation et maintien des compétences rares, constitution d’un répertoire des métiers, anticipation des recrutements et des formations, accompagnement des projets et parcours professionnels des agents, constitution de viviers de compétences, animation de bourses aux emplois, appui méthodologique aux services dans le domaine de RH, etc.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### Périmètre retenu pour les effectifs gérés :
 
@@ -3303,7 +3217,6 @@ En revanche ne sont pas comptabilisés :
 Le montant prévu au titre du versement de l’allocation d’aide au retour à l’emploi (ARE) est égal à 0,80 M€ pour un nombre de bénéficiaires estimé à 160.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 105 -->
 
 <!-- tableau id=p105-t141 pages=105 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3355,7 +3268,6 @@ La ligne "Autres" de la rubrique « Rebasage de dépenses au profil atypique –
 Il est prévu de verser au titre de l’indemnité dite de garantie du pouvoir d’achat (décret n°200-539 du 6 juin 2008) un montant de 0,04 M€ au bénéfice de 30 agents.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p106-t136 pages=106 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3396,7 +3308,6 @@ Elle permet le financement de mesures statutaires du protocole relatif aux parco
 Elle permet par ailleurs la poursuite de la mise en place du régime indemnitaire tenant compte des fonctions, des sujétions, de l’engagement et de l’expérience professionnelle (RIFSEEP) en faveur des agents des catégories A+ et A (1,95 M€).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 107 -->
 
 <!-- tableau id=p107-t136 pages=107 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -3415,7 +3326,6 @@ Elle permet par ailleurs la poursuite de la mise en place du régime indemnitair
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours,…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3444,7 +3354,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 Les autorisations d’engagement non couvertes par des crédits de paiement à fin 2020, sont estimées à 16,7  M€, lesquels correspondent essentiellement à des engagements sur des baux privés.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 109 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3488,7 +3397,6 @@ Tous les ans, les populations légales sont authentifiées par décret à la fin
 À cette action, il est prévu de rattacher 1,7 M€ en AE et en CP de fonds de concours et d’attributions de produits, portant le total des ressources qui permettront de couvrir les dépenses de fonctionnement de l’action à 10,2  M€ en AE et 9,6 M€ en CP.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le recensement de la population, opération essentielle de l’action 01 « Infrastructure statistique et missions régaliennes », donne lieu chaque année à des dépenses d’intervention à destination des communes. Il s’agit de la « dotation forfaitaire de recensement » (DFR) versée chaque année aux communes concernées par le recensement. Elle s’établit en 2021 à 20,3 M€ en AE et en CP y compris un montant de 15 k€ pour le recensement de la collectivité de Saint-Pierre-et-Miquelon. La DFR représente de l’ordre de 70 % des dépenses hors titre 2 de l’action 01. Elle est régie par un décret en Conseil d’État et est établie en tenant compte du volume de la collecte de chaque commune. Les collectivités locales, employeurs des agents recenseurs, fixent librement leur rémunération.
 
@@ -3532,7 +3440,6 @@ Cette action comprend deux types d’activités, dont le bon exercice nécessite
 - les études et collaborations réalisées en partenariat avec les acteurs publics en région.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 111 -->
 
 Seuls les « acteurs publics en région » (APR) bénéficient d’un service spécifique auprès des directions régionales. L’action régionale en direction régionale comporte donc une part faible de fonction diffusion (principalement la production d’une « offre de base » : bilan économique et social, tableaux économiques régionaux, alimentation de sites Internet régionaux…) et une part importante de collaborations notamment (dans le cadre de conventions) avec les APR.
 
@@ -3574,7 +3481,6 @@ Cette action nouvelle en 2021 résulte de la fusion des actions préexistantes "
 - les études et synthèses économiques : en vue d’identifier et de mieux comprendre les évolutions à court, moyen et long terme de l’économie française, des études de synthèse sont publiées, notamment la Note de conjoncture de l’Insee et le Rapport sur les comptes de la Nation.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Les études démographiques (hors recensement), de ressources et de conditions de vie : entrent dans ce champ les investigations démographiques, mobilisant notamment les données d’état-civil et les résultats spécifiques sur la population française, les enquêtes à périodicité de quatre à dix ans auprès des ménages sur des thèmes relatifs à des politiques publiques (éducation, logement, budget des familles, personnes sans domicile, dépendance, etc.) ainsi que des enquêtes et études sur des aspects de la vie sociale (utilisation du temps, patrimoine, sécurité, isolement social par exemple) ;
 
@@ -3613,7 +3519,6 @@ Cette action regroupe la réalisation des enquêtes auprès des entreprises pour
 À ces dépenses, s’ajoutent des dépenses diverses (traduction, impression hors enquêtes, colloques, prestations diverses) pour un montant prévu à hauteur de 0,2 M€ en AE et 0,2 M€ en CP.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 113 -->
 
 ### ACTION 32,0 %
 
@@ -3661,7 +3566,6 @@ Les dépenses liées à l’occupation des locaux (17 M€ en AE et 12 M€ en
 - 4,8 M€ en AE et 4,7 M€ en CP pour les dépenses de fluides, de nettoyage, de gardiennage et d’entretien courant des implantations régionales de l’Insee.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les autres dépenses de fonctionnement courant (informatique, mobilier, formation, téléphonie, subventions aux restaurants administratifs), estimées à 8,6 M€ en AE et 9,1 M€ en CP, sont les suivantes :
 
@@ -3694,7 +3598,6 @@ Les dépenses informatiques, pour un montant de 13,8 M€ en AE et 16 M€ en
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Stratégies économiques Programme n° 305 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3719,7 +3622,6 @@ En 2021, la DG Trésor aura pour priorité la poursuite des actions de relance 
 Ce plan de relance, annoncé le 3 septembre 2020, sera poursuivi et complété en 2021 dans ses multiples dimensions  : accélération de la transition énergétique, modernisation de l’appareil productif, notamment par un effort accru en matière de numérisation et d’innovation, et renforcement du soutien à l’export afin de permettre aux entreprises françaises de reconquérir des parts de marché à l’international.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Stratégies économiques Programme n° 305 117 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3742,7 +3644,6 @@ INDICATEUR 2.1 Taux de réponse de la DG Trésor aux demandes d'avis adressées 
 ### INDICATEUR 3.2 Efficience du traitement des dossiers de surendettement
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Stratégies économiques Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3773,7 +3674,6 @@ Cet objectif est évalué à l’aide de deux indicateurs :
 - l'autre, relatif à la fiabilité des prévisions de recettes fiscales, présente l’écart entre les prévisions de l’année précédente et les réalisations.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégies économiques Programme n° 305 119 -->
 
 ### INDICATEUR 1.1 – Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
@@ -3813,7 +3713,6 @@ Mode de calcul  : le tableau fait apparaître les écarts (en points de pourcen
 La présentation de l’indicateur renvoie explicitement aux prévisions de croissance et d’inflation du Gouvernement et des instituts de conjoncture telles qu’elles figurent soit dans le rapport économique, social et financier annexé au projet de loi de finances pour l’année considérée, soit dans le Programme de stabilité élaboré l’année en cours.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Stratégies économiques Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.2 – Fiabilité des prévisions de recettes fiscales nettes
 
@@ -3851,7 +3750,6 @@ Le premier doit permettre d’apprécier la participation des Services économiq
 Le second, relatif à l’animation par les services économiques des communautés d’affaires françaises à l’étranger, doit donner une vision qualitative de l’action du réseau de la DG Trésor à l’étranger et permettre de s’assurer de la bonne implication de ces services dans l’animation et le développement de ces communautés d’affaires françaises.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégies économiques Programme n° 305 121 -->
 
 ### INDICATEUR 2.1 – Taux de réponse de la DG Trésor aux demandes d'avis adressées aux services économiques par la représentation permanente de la France auprès de l'Organisation de coopération et de développement économiques (OCDE) et par le bureau de l'administrateur pour la France au Fonds monétaire international (FMI)
 
@@ -3912,7 +3810,6 @@ Dénominateur : nombre de questionnaires retournés.
 Le résultat est exprimé en pourcentage.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Stratégies économiques Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3949,7 +3846,6 @@ Mode de calcul  : la valeur indiquée correspond au rapport entre, d’une part,
 La fin de l’homologation judiciaire des décisions des commissions de surendettement, mesure de simplification et d’accélération de la procédure, mise en œuvre le 1er janvier 2018, a conduit à une diminution du délai moyen de traitement d’un dossier de surendettement dès 2018, dans des proportions conformes aux prévisions (3,5 mois). La poursuite de cette baisse a été contrariée en 2019 par l’appropriation de nouveaux outils et nouvelles méthodes de traitement des dossiers. Elle est incertaine à compter de 2020 en raison des effets possibles, sur plusieurs années, de la crise sanitaire sur le surendettement des ménages, ce qui conduit au maintien de prévisions identiques à la situation mesurée fin 2019 jusqu’en année cible.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégies économiques Programme n° 305 123 -->
 
 ### INDICATEUR 3.2 – Efficience du traitement des dossiers de surendettement
 
@@ -3981,7 +3877,6 @@ Le coût complet du traitement d'un dossier de surendettement devrait continuer 
 Cependant, les conséquences possibles de la crise sanitaire de 2020 sur le surendettement des ménages rendent ces tendances baissières très incertaines.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Stratégies économiques Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4010,7 +3905,6 @@ Cependant, les conséquences possibles de la crise sanitaire de 2020 sur le sure
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégies économiques Programme n° 305 125 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4037,7 +3931,6 @@ Cependant, les conséquences possibles de la crise sanitaire de 2020 sur le sure
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Stratégies économiques Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p126-t226 pages=126 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4057,7 +3950,6 @@ Cependant, les conséquences possibles de la crise sanitaire de 2020 sur le sure
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégies économiques Programme n° 305 127 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4087,7 +3979,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4120,7 +4011,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 129 -->
 
 <!-- tableau id=p129-t136 pages=129 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -4175,7 +4065,6 @@ Ils sont associés aux opérations suivantes :
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4224,7 +4113,6 @@ Le plafond d’emplois est modifié par les facteurs suivants :
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 131 -->
 
 <!-- tableau id=p131-t159 pages=131 -->
 - **Titre** : En 2021, le schéma d'emplois se traduit par une réduction de 13 ETP, principalement dans le réseau régional et international de la DG Trésor.
@@ -4273,7 +4161,6 @@ Les dates moyennes d'entrée sont estimées comme intervenant au mois de juillet
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La ligne "Autres" comporte les agents de la représentation permanente de la France auprès de l'Organisation de coopération et de développement économiques (OCDE).
 
@@ -4318,7 +4205,6 @@ Les effectifs intégralement gérés par la DG Trésor comprennent :
 Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les effectifs des réseaux régional et international de la partie « Réseau » de la DG Trésor. Les agents d’administration centrale sont inclus dans le ratio du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 133 -->
 
 Il convient de préciser que les personnels en charge de la gestion du réseau international et régional de la DG Trésor gèrent également les agents des corps directionnels (attachés et conseillers économiques) affectés à l’administration centrale de la DG Trésor et de la DGE, en disponibilité et en congés parental. Par ailleurs, la DG Trésor apporte un soutien à la gestion des ressources humaines des VIA et des ADL de l’EPIC Business France.
 
@@ -4390,7 +4276,6 @@ Le montant des prestations relatives aux allocations d’aide au retour à l’e
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » (-1,11 M€) comprend principalement - 0,7 M€ au titre des rappels sur exercices antérieurs, -0,5 M€ au titre du versement des indemnités de fin de fonctions versées aux ADL et aux agents contractuels et +0,2 M€ de rétablissements de crédits.
 
@@ -4407,7 +4292,6 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de perso
 S'agissant des économies potentielles sur l'indemnité exceptionnelle de compensation de la CSG (IECSG), sur les jours de carence et sur l’indemnité dite de garantie individuelle de pouvoir d’achat (GIPA), les montants et variations concernés par ces trois items sont faibles ou nuls.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 135 -->
 
 <!-- tableau id=p135-t136 pages=135 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4458,7 +4342,6 @@ La réforme du statut du corps des conseillers économiques (CE) régi par le d�
 - augmentation du nombre d’agents nommés au tour extérieur de 2 à 4 pour tenir compte de la démographie du corps.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La création d'une part variable pour les contractuels A+ et A par la DG Trésor a pour but, comme elle le fait déjà pour ses cadres titulaires, de gratifier les mérites individuels et/ou collectifs de ses agents contractuels : valoriser un investissement important, saluer une prise d’initiative ou une responsabilité acceptée sur un projet lourd.
 
@@ -4469,7 +4352,6 @@ Pour être efficace, le versement de cette part variable s’appuie d’une part
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économiques et financiers : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Contrôle et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 137 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4507,7 +4389,6 @@ Totaux 294 936 928 3 575 000 575 000 2 275 000
 En principe, la consommation des crédits du programme se réalise en AE = CP. Un différé, généralement d’un exercice budgétaire, peut néanmoins survenir dans le règlement notamment de certains marchés et introduire un décalage dans la consommation des crédits du programme.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le stock d’engagements non couverts par des paiements résulte ici pour l’essentiel :
 
@@ -4516,7 +4397,6 @@ Le stock d’engagements non couverts par des paiements résulte ici pour l’es
 - de la gestion pluriannuelle des CP associés aux 7 M€ d'AE ouverts en LFI 2019 au titre de l’installation de l’Autorité bancaire européenne (ABE) à Paris : sur ces 7 M€ d'AE, 2,5 M€ de CP ont été réalisés en 2019 et 0,5 M€ en 2020 ; 0,575 M€ le seront en 2021 et jusqu'en 2026, un dernier versement de 0,55 M€ en 2027 venant solder cette opération.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 139 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4561,7 +4441,6 @@ Les dépenses afférentes à cette action sont des dépenses de l’administrati
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Prestations réalisées pour le compte de l’État par la Banque de France (222 M€ en AE et CP)
 
@@ -4582,7 +4461,6 @@ Aux termes de l'article L. 141-7 du code monétaire et financier, l'État doit r
 - le secrétariat du Comité monétaire de la zone franc : la Banque de France rédige et publie le rapport annuel de la zone franc, organise les réunions semestrielles des ministres de la zone franc et en rédige les compte rendus ; elle effectue à la demande de la direction générale du Trésor toutes études sur les pays de cette zone. L’enveloppe prévue s’élève à 0,6 M€.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 141 -->
 
 ### Prestations réalisées pour l’État par l’Institut d'émission des départements d'outre-mer (IEDOM) et l’Institut d'émission d'outre-mer (IEOM) (26,9 M€ (en AE et CP).
 
@@ -4601,7 +4479,6 @@ La hausse de 21,9 M€ des dotations 2021 du programme 305 au titre de l'action
 Jusqu’alors, la rémunération de l’IEOM par le programme 305 limitée à un montant de 0,240 M€ (AE/CP) ne recouvrait, parmi les prestations détaillées supra, que deux missions : la responsabilité du traitement automatisé des comptes ouverts en Nouvelle-Calédonie, en Polynésie française et à Wallis-et-Futuna, dans le cadre du fichier des comptes d’outre-mer (FICOM), et la participation à la gestion du fichier central des chèques (FCC). La rémunération des autres prestations était assurée par les intérêts financiers dont l’assiette de calcul était le compte d'opération de l’Institut d’émission ouvert au Trésor et dont le versement (22 M€ en 2019) était assuré par le programme 117 «  Charge de la dette et trésorerie de l'État ». Le décret n° 2015-2 du 2 janvier 2015 autorisait cette rémunération de l’IEOM par dérogation au principe général de non-rémunération des comptes ouverts aux Trésor édicté à l'article 197 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Cette nouvelle dotation du programme 305 permettra ainsi de mettre fin à cette dérogation.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Marchés de prestations intellectuelles de l’Agence des participations de l’État (9 M€ en AE et CP)
 
@@ -4626,7 +4503,6 @@ Ces crédits correspondent principalement au coût des abonnements de l’AFT au
 Cette enveloppe couvre les audits et études économiques réalisés par la DG Trésor pour répondre à des besoins ponctuels en lien direct avec son activité et les prestations confiées au metteur en place de la garantie accordée au titre des contrats de partenariat et destinés à financer des projets dont la réalisation est jugée prioritaire (article 20 de la loi n° 2009-431 du 20 avril 2009 de finances rectificative pour 2009). Elle couvre diverses dépenses de l’administration centrale de la DG Trésor, les remboursements de mises à disposition de personnels et les dépenses liées aux marchés de certification des comptes des activités réalisées pour le compte de l’État par Natixis, la CFDI et Bpifrance Assurance Export.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 143 -->
 
 ### Participation au financement d’organismes de recherche en économie et finance (AE = 1,11 M€ et CP = 1,69 M€)
 
@@ -4663,7 +4539,6 @@ Toutefois, les effets de l’actuelle crise économique sur l’activité des ac
 En accord avec les entreprises et la profession comptable française, l’Autorité des normes comptables (ANC) est notamment chargée d’apporter la part française de financement des organismes internationaux de normalisation comptable (International Accounting Standards Committee Foundation, European Financial Reporting Advisory Group) et de conduire des projets de recherche en matière comptable. Pour financer ces deux activités, l’ANC bénéficie d’un fonds de concours alimenté par des contributions volontaires des sociétés françaises.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le montant des crédits rattachés à ce fonds de concours en 2021 est estimé à 1,5 M€.
 
@@ -4709,7 +4584,6 @@ Ces services peuvent également être sollicités, en tant que de besoin, par le
 Depuis le 1er janvier 2019, les dépenses courantes, les dépenses de déplacement, les dépenses pour acquisition et entretien de véhicules et les dépenses immobilières des services économiques sont portées par le programme 105 « Action de la France en Europe et dans le monde » de la mission « Action extérieure de l’État » mise en œuvre par le ministère de l’Europe et des affaires étrangères (MEAE).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 145 -->
 
 Les crédits maintenus sur l’action 2 du programme 305 couvrent principalement les dépenses gérées par l’administration centrale de la DG Trésor : frais de changement de résidence des agents, dépenses informatiques, paiement de prestations de la Banque de France, prise en charge de la couverture sociale des volontaires internationaux en administration (VIA) et dépenses de formation spécifiques aux agents des services économiques.
 
@@ -4739,7 +4613,6 @@ La sous-action 1 porte ensuite le soutien budgétaire aux réseaux d’accompagn
 Elle contribue au déploiement opérationnel et au financement des contrats à impact social (CIS). Les CIS constituent une modalité innovante de financement de projets sociaux, sélectionnés par l’État dans le cadre d’appels à projets. Initiés et conduits de manière autonome par des opérateurs sociaux partenaires de la puissance publique, ces projets visent un très fort impact sur les bénéficiaires finaux, principalement des publics vulnérables économiquement ou socialement, en complément de l’action publique. Des investisseurs publics et privés financent les opérateurs sociaux pour mettre en œuvre leurs projets, puis sont remboursés par l’État, avec une rémunération du risque pris et en fonction de l’atteinte des résultats, quantifiés et contractualisés. Ces résultats sont évalués par un tiers indépendant.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégies économiques Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La sous-action 1 contribue également, dans le cadre d’une politique de soutien à l’IIS, au financement de différents fonds dont bénéficient directement les acteurs de l’ESS, notamment fonds d’amorçage et fonds d’innovation sociale (FISO).
 
@@ -4777,7 +4650,6 @@ Ils couvrent le coût d’études destinées à l’évaluation de certains proj
 Enfin, ils financent certaines dépenses engagées pour la dématérialisation du dispositif de l’agrément Entreprise solidaire d’utilité sociale (ESUS).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Stratégies économiques Programme n° 305 147 -->
 
 #### Dépenses d’intervention dans le cadre du développement de l’ESS et du soutien à l’IIS (8,45 M€ en AE et 8,50 M€ en CP)
 

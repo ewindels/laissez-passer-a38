@@ -27,14 +27,12 @@ errata: []
 RAPPORT D’ACTIVITÉ 2025 d’activité 2025
 
 <!-- p. 3 -->
-<!-- entete-page: Rapport -->
 
 Nos actions pour améliorer l’habitat privé au bénéfice des habitants et de la revitalisation des territoires
 
 ## La preuve
 
 <!-- p. 4 -->
-<!-- entete-page: SOMMAIRE 2 -->
 
 ÉDITO   p. 3
 
@@ -81,7 +79,6 @@ Nous facilitons l’adaptation des logements à la perte d’autonomie
 CONSEIL D’ADMINISTRATION   p. 58
 
 <!-- p. 5 -->
-<!-- entete-page: ÉDITO 3 -->
 
 Notre rapport annuel 2025 témoigne à nouveau d’une année intense et exigeante pour tous, avec ses difficultés, mais aussi et surtout ses fiertés et ses réussites. Une année qui nous rappelle que rénover est avant tout un projet, et que le chemin n’est jamais linéaire. Cette année encore, nous avons dû nous adapter, sans jamais perdre de vue l’essentiel : permettre aux Français de mener des projets de qualité et accompagner les territoires dans leur revitalisation, comme dans leur transition énergétique et leur évolution démographique.
 
@@ -98,14 +95,14 @@ Cette dynamique n’aurait pas été possible sans l’engagement de tout un ré
 C’est la finalité de ce bilan d’activité : mettre en lumière cet engagement de terrain, et montrer les opérations réussies, partout sur le territoire, à travers dix preuves concrètes de l’action de l’Anah au service des ménages et des territoires. »
 
 <!-- p. 6 -->
-<!-- entete-page: Centre-bourg de Pamiers, bénéficiaire du programme Action Cœur de Ville 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 4 -->
 
 Nous accélérons la revitalisation des territoires par l’habitat
 
 ## PREUVE 01
 
+Centre-bourg de Pamiers, bénéficiaire du programme Action Cœur de Ville
+
 <!-- p. 7 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 5 -->
 
 En 2025 :
 
@@ -116,7 +113,6 @@ En 2025 :
 244 communes engagées dans le programme Action Cœur de Ville et 184 chefs de projets financés la revitalisation des territoires par l’habitat
 
 <!-- p. 8 -->
-<!-- entete-page: 01 Nous accélérons 6 -->
 
 Par son action sur l’habitat privé, l’Anah est au cœur des politiques de revitalisation territoriale et apporte des réponses concrètes aux transitions écologique, énergétique et démographique. Aux côtés des collectivités et à travers les pactes France Rénov’, elle participe à l’amélioration du cadre de vie et à l’attractivité des territoires.
 
@@ -129,7 +125,6 @@ EN CHIFFRES
 Dans le cadre des programmes nationaux, l’Anah met à disposition des collectivités des outils concrets — financement de chefs de projet, d’études préopérationnelles et d’opérations de rénovation — pour renforcer la dynamique des cœurs de ville. Après plusieurs années de déploiement et à l’approche du bilan 2026, les dynamiques observées sont très positives : le programme Petites villes de demain, qui concerne 75 % de communes rurales, accompagne la revitalisation des  centralités, tandis qu’Action Cœur de Ville soutient la transformation des villes moyennes sur l’habitat, le commerce et le cadre de vie, avec de nouvelles priorités telles que la renaturation urbaine et l’adaptation au vieillissement. Une nouvelle étape s’ouvrira après les élections municipales pour poursuivre ces dynamiques et renforcer encore la vitalité des centres anciens.
 
 <!-- p. 9 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 7 -->
 
 L’habitat privé, moteur des transitions territoriales
 
@@ -154,7 +149,6 @@ Dans le cadre du programme France Ruralités, l’Anah accompagne les communes r
 Signature de la convention de partenariat « Site Pilote » Cœur de Ville entre la Ville de Chambéry et la Banque des Territoires, le 8 décembre 2025.
 
 <!-- p. 10 -->
-<!-- entete-page: 01 Nous accélérons la revitalisation des territoires par l’habitat 8 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -193,7 +187,6 @@ nouveau être proposés à la location conventionnée, grâce notamment à la 
 [^73]: 73 917 € de subventions Anah en moyenne par projet
 
 <!-- p. 11 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 9 -->
 
 ZOOM SUR…
 
@@ -214,14 +207,12 @@ Découvrez la websérie
 3.
 
 <!-- p. 12 -->
-<!-- entete-page: 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 10 -->
 
 Nous transformons la vie dans les copropriétés
 
 PREUVE 02
 
 <!-- p. 13 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 11 -->
 
 Depuis 2020 :
 
@@ -234,7 +225,6 @@ En 2025 :
 789,1 M € d’aides (+46 % par rapport à 2024)
 
 <!-- p. 14 -->
-<!-- entete-page: 02 Nous transformons 12 -->
 
 la vie dans les copropriétés
 
@@ -269,7 +259,6 @@ améliorer le quotidien des copropriétés et aider les copropriétaires à trai
 [^8]: 8 juillet 2025 Journée nationale contre l’habitat dégradé
 
 <!-- p. 15 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 13 -->
 
 Prévenir et anticiper les situations de fragilisation des copropriétés
 
@@ -306,7 +295,6 @@ Consultez le dossier de presse sur le PIC et le PNLHI
 300 M € engagés par l’Anah pour le PIC
 
 <!-- p. 16 -->
-<!-- entete-page: 02 Nous transformons la vie dans les copropriétés 14 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -329,7 +317,6 @@ Le quartier Liora a fait l’objet d’une opération de transformation urbaine 
 À quelques kilomètres de Saint-Vallier, la copropriété « Village Nord » a également bénéficié de cette opération. Découvrez les coulisses de cette transformation.
 
 <!-- p. 17 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 15 -->
 
 ZOOM SUR...
 
@@ -368,14 +355,14 @@ d’un aménagement visant à en faire un axe structurant du cœur de ville.
 75 % de gain énergétique
 
 <!-- p. 18 -->
-<!-- entete-page: Sur le chantier d'une rénovation de qualité à Toulouse 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 16 -->
 
 Nous favorisons les rénovations énergétiques performantes et de qualité
 
 ## PREUVE 03
 
+Sur le chantier d'une rénovation de qualité à Toulouse
+
 <!-- p. 19 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 17 -->
 
 En 2025 :
 
@@ -390,7 +377,6 @@ dont 1 495 structures agréées Mon Accompagnateur Rénov’ rénovations éner
 [^2]: 2 019 structures d’assistance à maîtrise d’ouvrage (AMO),
 
 <!-- p. 20 -->
-<!-- entete-page: 03 Nous favorisons les 18 -->
 
 2025 aura été l’année de la concrétisation de la montée en qualité des projets, avec une dynamique inédite pour les rénovations d’ampleur. Partout sur le territoire, l’Anah finance des projets de plus en plus qualitatifs, pour relever les défis de la transition écologique et permettre aux ménages, et en particulier les plus modestes, de vivre mieux chez eux.
 
@@ -413,7 +399,6 @@ Les rénovations d’ampleur ont atteint un niveau inédit en 2025, en nombre co
 Oriane Raulet, directrice de l’expertise et des politiques publiques à l’Anah
 
 <!-- p. 21 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 19 -->
 
 « Mes Aides Réno » : un nouvel outil pour estimer plus facilement ses aides
 
@@ -454,7 +439,6 @@ revenus modestes, qu’ils soient propriétaires occupants ou bailleurs
 occupants relevant de Ma Prime Logement Décent
 
 <!-- p. 22 -->
-<!-- entete-page: 03 Nous favorisons les rénovations énergétiques performantes et de qualité 20 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -477,7 +461,6 @@ Cette méthode permet un suivi structuré et sécurisé des projets de rénovati
 1.	 Agence départementale d’information sur le logement, Agence Locale de l’Énergie et du Climat et Centre permanent d’initiatives pour l’environnement
 
 <!-- p. 23 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 21 -->
 
 ZOOM SUR...
 
@@ -494,14 +477,12 @@ SAINT-SIMON (CANTAL)
 Dans ce village d’altitude, cette petite maison en centre-bourg est passée d’une étiquette G à A grâce aux travaux de rénovation énergétique accompagnés par Soliha, opérateur de l’Anah dans la région. Par sa localisation sur la place du village, cette opération participe également à la vitalité du cœur de ville de Saint-Simon.
 
 <!-- p. 24 -->
-<!-- entete-page: 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 22 -->
 
 Nous poursuivons la stratégie d’aller-vers pour toucher les ménages qui en ont le plus besoin
 
 ## PREUVE 04
 
 <!-- p. 25 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 À l'Espace Conseil France Rénov' de Carrières-sous-Poissy 23 -->
 
 En 2025 :
 
@@ -509,8 +490,9 @@ En 2025 :
 
 521 641 ménages conseillés par France Rénov’ stratégie d’aller-vers pour toucher les ménages qui en ont le plus besoin
 
+À l'Espace Conseil France Rénov' de Carrières-sous-Poissy
+
 <!-- p. 26 -->
-<!-- entete-page: 04 Nous poursuivons la 24 -->
 
 Pour informer les ménages, sécuriser leurs parcours et lutter contre la fraude, l’Anah mise sur « l’aller vers » à destination des ménages les plus éloignés des dispositifs. En 2025, cette stratégie s’amplifie dans le cadre des pactes territoriaux : présence sur le terrain, partenariats de proximité et maillage consolidé, afin de couvrir l’ensemble du territoire jusqu’au dernier kilomètre.
 
@@ -523,7 +505,6 @@ France Services : un partenariat qui fait ses preuves
 Après une phase de montée en puissance en 2024, le partenariat avec le réseau France Services a atteint en 2025 son rythme de croisière avec plus de 10 000 ménages renseignés chaque mois. Les équipes France Services interviennent en complémentarité des Espaces Conseil France Rénov’, pour assurer la bonne orientation des ménages vers France Rénov’ (30 % des cas), réaliser l’accompagnement technique pour le dépôt (30 % des cas) ou le suivi des dossiers (40 % des cas). Cette coopération se traduit localement par des permanences partagées et des temps d’animation communs.
 
 <!-- p. 27 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 25 -->
 
 À la rencontre des ménages sur le terrain
 
@@ -558,7 +539,6 @@ De plus en plus de ménages sont prêts à aller vers la rénovation d’ampleur
 Martin Lagane, directeur de la communication et porte-parole de l'Anah
 
 <!-- p. 28 -->
-<!-- entete-page: 04 Nous poursuivons la stratégie d’aller-vers pour toucher les ménages qui en ont le plus besoin 26 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -595,7 +575,6 @@ C’est une expérience très enrichissante, qui nous démontre que l’humain e
 Marc-Antoine Le Minh Triet, chef du service public de la Rénovation de l’Habitat du département du Cantal
 
 <!-- p. 29 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 27 -->
 
 ZOOM SUR…
 
@@ -610,14 +589,14 @@ En 2025, le dispositif itinérant France Rénov’ a poursuivi son Tour de Franc
 1 255 rendez-vous avec un conseiller
 
 <!-- p. 30 -->
-<!-- entete-page: Visite d'un ménage pour l'adaptation d'un logement à Strasbourg 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 28 -->
 
 Nous facilitons l’adaptation des logements à la perte d’autonomie
 
 PREUVE 05
 
+Visite d'un ménage pour l'adaptation d'un logement à Strasbourg
+
 <!-- p. 31 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 29 -->
 
 1/3 des Français auront + de 60 ans d’ici 2040
 
@@ -632,7 +611,6 @@ En 2025 :
 [^36]: 36 740 logements adaptés
 
 <!-- p. 32 -->
-<!-- entete-page: 05 Nous facilitons 30 -->
 
 l’adaptation des logements à la perte d’autonomie
 
@@ -647,7 +625,6 @@ Montant moyen des travaux : 9 451 €
 Montant moyen de l’aide : 5 988 €
 
 <!-- p. 33 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 31 -->
 
 Encourager l’habitat inclusif
 
@@ -684,7 +661,6 @@ Novembre 2025 : présence France Rénov’ au Salon des Services à la Personn
 Valérie Mancret-Taylor, Directrice générale de l’Anah
 
 <!-- p. 34 -->
-<!-- entete-page: 05 Nous facilitons l’adaptation des logements à la perte d’autonomie 32 -->
 
 LA PREUVE PAR L'EXEMPLE
 
@@ -705,7 +681,6 @@ La maison HAPI est surtout un lieu de rencontres : deux ateliers par semaine son
 L’usager appelle un conseiller France Rénov’ puis est reçu à l’Espace Conseil, à la maison HAPI ou directement renvoyé vers notre opérateur (AMO) selon son besoin. Ce système fluide et innovant permet d’accompagner le ménage, de le conseiller sur les travaux à réaliser et de faire le diagnostic « autonomie » de son logement rapidement. Lorsque cela est pertinent, nous encourageons les approches globales, qui combinent travaux de rénovation énergétique et d’adaptation.
 
 <!-- p. 35 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 33 -->
 
 ZOOM SUR...
 
@@ -718,14 +693,12 @@ Dans cette nouvelle saison de la série Vraies confessions, Clément encourage s
 Découvrez la série animée
 
 <!-- p. 36 -->
-<!-- entete-page: 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 34 -->
 
 ## Nous luttons contre l’habitat indigne
 
 ## PREUVE 06
 
 <!-- p. 37 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 Une opération de RHI couplée à une Opah RU à Rennes 35 -->
 
 Depuis 2020 :
 
@@ -739,8 +712,9 @@ En 2025 :
 
 [^276]: 276 M € d’aides aux ménages
 
+Une opération de RHI couplée à une Opah RU à Rennes
+
 <!-- p. 38 -->
-<!-- entete-page: 06 Nous luttons contre 36 -->
 
 La lutte contre l’habitat indigne constitue un pilier historique de l’action de l’Anah. Une réalité qui concerne des centaines de milliers de logements et l’un des aspects les plus visibles de la précarité des ménages. En 2025, la mobilisation s’est poursuivie, appuyée par de nouveaux outils législatifs et opérationnels pour agir plus efficacement, notamment dans les situations les plus complexes.
 
@@ -765,7 +739,6 @@ la conférence annuelle du Pôle
 national de lutte contre l’habitat indigne (PNLHI), qui a réuni près de 300 participants autour de la prévention des effondrements et de l’intervention sur les copropriétés dégradées. +11 % d'aides par rapport à 2024
 
 <!-- p. 39 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 37 -->
 
 De nouveaux leviers d’action
 
@@ -784,7 +757,6 @@ La résorption de l’habitat indigne repose sur un engagement ferme et une volo
 Ikram AISSAT, chargée de mission lutte contre l’habitat indigne et quartiers anciens à l’Anah
 
 <!-- p. 40 -->
-<!-- entete-page: 06 Nous luttons contre l’habitat indigne 38 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -805,7 +777,6 @@ Saint-Denis est une commune de près de 150 000 habitants confrontée à une pr
 Dès 2019, le permis de louer a été mis en place afin de vérifier la décence des logements avant leur mise en location et ainsi prévenir les situations d’habitat indigne. En complément, une Opah a été lancée dans le centre-ville de Saint-Denis pour accompagner les copropriétés dans leurs rénovations. Cette stratégie locale s’inscrit également dans un cadre législatif renforcé : le maire de Saint-Denis, Mathieu Hanotin, a contribué à l’élaboration du rapport ayant conduit à la loi dite « habitat dégradé », qui introduit notamment la possibilité de créer des syndicats d’intérêt collectif pour agir plus efficacement sur les copropriétés en difficulté.
 
 <!-- p. 41 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 39 -->
 
 ZOOM SUR...
 
@@ -842,14 +813,14 @@ Transformation du centre-ville :
 destruction et réhabilitation lourde de l’ancien îlot Manzana afin d'y construire des maisons individuelles et immeubles collectifs décents.
 
 <!-- p. 42 -->
-<!-- entete-page: Visite de la tiny house France Rénov' aux Rencontres nationales de l'habitat privé à Strasbourg 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 40 -->
 
 Nous renforçons la qualité du service public France Rénov’
 
 ## PREUVE 07
 
+Visite de la tiny house France Rénov' aux Rencontres nationales de l'habitat privé à Strasbourg
+
 <!-- p. 43 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 41 -->
 
 En 2025 :
 
@@ -860,7 +831,6 @@ En 2025 :
 [^521]: 521 641 ménages conseillés
 
 <!-- p. 44 -->
-<!-- entete-page: 07 Nous renforçons 42 -->
 
 En 2025, dans un contexte marqué notamment par la fermeture temporaire du guichet MaPrimeRénov’, le rôle de France Rénov’ s’est révélé d’autant plus essentiel pour accompagner les Français dans leurs projets de rénovation et d’adaptation, en assurant pleinement sa mission de tiers de confiance. Le renforcement du service public, tant dans son maillage de proximité que dans la qualité de l’accompagnement proposé, conjugué à la mobilisation de l’ensemble de l’écosystème, a contribué à sécuriser le parcours des ménages sur des projets plus ambitieux et performants.
 
@@ -877,7 +847,6 @@ Depuis sa création, France Rénov’ confirme son rôle moteur dans l’accompa
 - Une offre de service homogène et lisible pour les ménages
 
 <!-- p. 45 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 43 -->
 
 Une démarche d’amélioration continue
 
@@ -896,7 +865,6 @@ L’Anah a engagé un vaste programme de transformation visant à renforcer l’
 [^67]: 67 % estiment que le dispositif encourage à entreprendre des travaux ¹
 
 <!-- p. 46 -->
-<!-- entete-page: 07 Nous renforçons la qualité du service public France Rénov’ 44 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -919,7 +887,6 @@ La DREAL s’est récemment rapprochée des acteurs du réseau bancaire. Ce type
 \1. 	 DREETS : Direction régionale de l’économie, de l’emploi, du travail et des solidarités 2.	 ABF : Architectes des bâtiments de France
 
 <!-- p. 47 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 45 -->
 
 ZOOM SUR...
 
@@ -950,14 +917,12 @@ Renforcement du dialogue, pour
 permettre un déploiement du pacte sur la totalité du département.
 
 <!-- p. 48 -->
-<!-- entete-page: 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 46 -->
 
 Nous sécurisons le parcours des ménages
 
 PREUVE 08
 
 <!-- p. 49 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 Rencontres nationales de l'habitat privé à Strasbourg 47 -->
 
 En 2025 :
 
@@ -966,7 +931,6 @@ En 2025 :
 174 M € de fraude évitée parcours des ménages
 
 <!-- p. 50 -->
-<!-- entete-page: 08 Nous sécurisons le 48 -->
 
 En 2025, l’Anah a intensifié ses efforts pour lutter contre la fraude en collaborant étroitement avec la DGCCRF, les forces de l’ordre et la justice : plus de contrôles, plus de prévention, et plus de sanctions. Des actions qui portent leurs fruits, en permettant de préserver les deniers publics et de déjouer les tentatives de fraude.
 
@@ -1011,7 +975,6 @@ Territorialisation des agréments
 Mon Accompagnateur Rénov’, qui impose à chaque opérateur de justifier de sa capacité d’intervention à l’échelle de son territoire.
 
 <!-- p. 51 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 49 -->
 
 Sur le terrain de la lutte contre la fraude
 
@@ -1048,7 +1011,6 @@ Pilotée par la Mission de coordination anti-fraude (Micaf), une taskforce a ét
 [^14]: 14 juin : lancement de la campagne «Avant de dire oui, demandez un autre avis »
 
 <!-- p. 52 -->
-<!-- entete-page: 08 Nous sécurisons le parcours des ménages 50 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -1069,7 +1031,6 @@ Tout d’abord, je conseille aux ménages d’avoir une grande vigilance face au
 Il y a deux objectifs principaux : protéger les citoyens contre les trop nombreuses tentatives de fraudes constatées ces dernières années sur le département et garantir la qualité des projets qui bénéficient d’une aide publique. C’est une mesure inédite en France, qui garantit aux habitants un parcours sécurisé avec des interlocuteurs de confiance dans leur projet de travaux.
 
 <!-- p. 53 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 51 -->
 
 ZOOM SUR...
 
@@ -1084,14 +1045,12 @@ Avant de dire oui, demandez un autre avis !
 Découvrez la vidéo de la campagne
 
 <!-- p. 54 -->
-<!-- entete-page: 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 52 -->
 
 Nous accompagnons les territoires et les équipes locales
 
 ## PREUVE 09
 
 <!-- p. 55 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 Tournée France Rénov' à Salon-de-Provence 53 -->
 
 En 2025 :
 
@@ -1103,8 +1062,9 @@ En 2025 :
 
 Plus de 7 000 réponses apportées aux questions réglementaires des services les territoires et les équipes locales
 
+Tournée France Rénov' à Salon-de-Provence
+
 <!-- p. 56 -->
-<!-- entete-page: 09 Nous accompagnons 54 -->
 
 L’Anah poursuit et accentue son travail d’accompagnement, de formation et d’animation du réseau, afin de se tenir aux côtés de celles et ceux qui, par leur engagement, leurs compétences et leur expertise, font vivre la politique publique de rénovation et d’adaptation de l’habitat partout sur le territoire.
 
@@ -1145,7 +1105,6 @@ lutte contre la fraude, animation, relation usagers et mobilisation des professi
 [^8]: 8 556 participants ;
 
 <!-- p. 57 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 55 -->
 
 Cultiver le partage d’expériences et l’intelligence collective
 
@@ -1170,7 +1129,6 @@ De juillet à septembre : envoi d’une enquête aux agents sur les besoins de
 [^14]: 14 et 15 octobre : Rencontres nationales de l’habitat privé à Strasbourg
 
 <!-- p. 58 -->
-<!-- entete-page: 09 Nous accompagnons les territoires et les équipes locales 56 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -1187,7 +1145,6 @@ Les 14 et 15 octobre 2025, la troisième édition des Rencontres nationales de l
 [^2]: 2 900 participants
 
 <!-- p. 59 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 57 -->
 
 # «
 
@@ -1196,7 +1153,8 @@ Nous avons besoin de nous retrouver pour « faire réseau », pour retrouver
 Thierry Repentin, président de l’Anah d’administration
 
 <!-- p. 60 -->
-<!-- entete-page: Composition du Conseil 58 -->
+
+## Composition du Conseil d’administration
 
 Sa composition est fixée par l’article R. 321-4 du Code de la construction et de l’habitation et ses membres sont nommés par arrêté des ministres de tutelle. Présidé par Thierry Repentin, maire de Chambéry, le Conseil d’administration* comprend trois vice-présidents.
 
@@ -1239,7 +1197,6 @@ Marie-Laure VAN QUI
 SUPPLÉANTE Sous-directrice du financement et de l’économie du logement et de l’aménagement
 
 <!-- p. 61 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 59 -->
 
 Ministre chargé du budget Direction du budget
 
@@ -1302,7 +1259,6 @@ Fabien CHOLLET
 SUPPLÉANT Adjoint au sous-directeur de l’administration territoriale de l’État à la direction générale des collectivités locales
 
 <!-- p. 62 -->
-<!-- entete-page: Composition du Conseil d’administration 60 -->
 
 COLLÈGE DES ÉLUS ET DES REPRÉSENTANTS LOCAUX
 
@@ -1359,7 +1315,6 @@ Jean-Pierre FERRI
 TITULAIRE Vice-président de la Communauté urbaine d’Arras, Deuxième adjoint au maire d’Arras en charge de la cohésion sociale, territoriale, du logement, de l’insertion sociale et professionnelle
 
 <!-- p. 63 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 61 -->
 
 COLLÈGE DES PERSONNALITÉS QUALIFIÉES
 
@@ -1448,7 +1403,6 @@ Luc BROUSSY
 TITULAIRE Président de la filière
 
 <!-- p. 65 -->
-<!-- entete-page: PREUVE 10 RAPPORT D’ACTIVITÉ 2025 63 -->
 
 ## Nous assurons une gestion financière transparente et maîtrisée
 
@@ -1479,7 +1433,6 @@ Bilan de l’activité en secteurs programmé et diffus p. 78
 Budget 2025 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité p. 83
 
 <!-- p. 66 -->
-<!-- entete-page: 01 RAPPORT DE GESTION 64 -->
 
 Bilan de la consommation des aides de l’Agence
 
@@ -1494,7 +1447,6 @@ Au total, plus de 4,39 milliards d’euros d’aides ont été distribuées en 2
 Ces aides ont permis de créer ou de préserver 84 750 emplois
 
 <!-- p. 67 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 65 -->
 
 Au total, 379 428 logements ont été rénovés grâce à ces aides :
 
@@ -1507,7 +1459,6 @@ Au total, 379 428 logements ont été rénovés grâce à ces aides :
 14 429 logements de propriétaires bailleurs
 
 <!-- p. 68 -->
-<!-- entete-page: 02 RAPPORT DE GESTION 66 -->
 
 Les bénéficiaires : répartition des aides
 
@@ -1533,7 +1484,6 @@ Sur les 5 967 logements locatifs subventionnés par l’Anah en 2025 (hors MaP
 (45,4 % en 2024) et 55,1 % l’ont été à un niveau de loyer intermédiaire (54,6 % en 2024). Au total, 14 429 logements du parc locatif privé ont été rénovés (229 M€ d’aides), dont 7 178 rénovations énergétiques d’ampleur.
 
 <!-- p. 69 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 67 -->
 
 <!-- tableau id=p069-t087 pages=69 -->
 |  |  | Nombre de logements aidés | Montant des aides en M€ | Aide moyenne par logement en € |
@@ -1573,7 +1523,6 @@ la rénovation énergétique qui permet d’accompagner les syndicats de copropr
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 02 Les bénéficiaires : répartition des aides 68 -->
 
 Les structures d’hébergement
 
@@ -1609,7 +1558,6 @@ La RHI-THIRORI est une aide coercitive permettant le recyclage foncier des immeu
 La mobilisation des collectivités locales pour intervenir sur l’habitat dégradé s’amplifie, notamment grâce une animation dynamique du dispositif sur le territoire et un savoir-faire croissant de la part des DDT/M. Cette dynamique se traduit par un nombre d’étapes d’opérations en légère hausse depuis 2022. Il est important de souligner la hausse des montants des demandes de subventions qui témoigne de projets de plus en plus ambitieux. La hausse importante des demandes d’éligibilité (+67 %) souligne l’intérêt des collectivités pour ce dispositif. La simplification du fonctionnement de l’instruction des dossiers
 
 <!-- p. 71 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 69 -->
 
 RHI-THIRORI permet, par ailleurs, une fluidification de l’instruction et ainsi une accélération dans le déroulement d’une opération.
 
@@ -1635,7 +1583,6 @@ L’expérimentation en faveur de l’habitat collectif permet l’articulation 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 03 RAPPORT DE GESTION 70 -->
 
 Les priorités d’action pour l’amélioration du parc privé
 
@@ -1661,7 +1608,6 @@ les propriétaires bailleurs est en léger recul. Par ailleurs, le dispositif Ma
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 71 -->
 
 La rénovation énergétique
 
@@ -1697,7 +1643,6 @@ La rénovation énergétique par geste de travaux, en revanche, a subi une baiss
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 03 Les priorités d’action pour l’amélioration du parc privé 72 -->
 
 <!-- tableau id=p074-t104 pages=74 -->
 - **Titre** : Les rénovations globales
@@ -1740,7 +1685,6 @@ La rénovation énergétique par geste de travaux, en revanche, a subi une baiss
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 73 -->
 
 Le développement d’un parc à loyer maîtrisé à vocation sociale
 
@@ -1756,7 +1700,6 @@ et 49,4 % en 2025), passant de 3 302 à 3 231, soit une baisse de 2,15 %. 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 03 Les priorités d’action pour l’amélioration du parc privé 74 -->
 
 L’adaptation des logements à la perte d’autonomie
 
@@ -1778,7 +1721,6 @@ du cadre par les réseaux accompagnant ces publics. Par ailleurs, le montant moy
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: 04 RAPPORT D’ACTIVITÉ 2025 75 -->
 
 La répartition territoriale des aides
 
@@ -1787,7 +1729,6 @@ Les territoires de gestion
 0 100 200 km
 
 <!-- p. 78 -->
-<!-- entete-page: 04 La répartition territoriale des aides 76 -->
 
 La répartition des aides en milieux rural et urbain
 
@@ -1811,7 +1752,6 @@ Ce sont maintenant 33 % des logements qui sont aidés en milieu essentiellement
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 77 -->
 
 <!-- tableau id=p079-t104 pages=79 -->
 - **Titre** : Les résultats régionaux
@@ -1854,7 +1794,6 @@ Ce sont maintenant 33 % des logements qui sont aidés en milieu essentiellement
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 05 RAPPORT DE GESTION 78 -->
 
 Bilan de l’activité en secteurs programmé et diffus
 
@@ -1881,7 +1820,6 @@ Bilan de l’activité en secteurs programmé et diffus
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 79 -->
 
 <!-- tableau id=p081-t223 pages=81 -->
 - **Titre** : Nombre de propriétaires occupants éligibles et nombre de programmes par région en 2025
@@ -1909,7 +1847,6 @@ Bilan de l’activité en secteurs programmé et diffus
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 05 Bilan de l’activité en secteurs programmé et diffus 80 -->
 
 Les résultats en logements aidés
 
@@ -1950,7 +1887,6 @@ Nombre de logements aidés prenant la suite des OPAH de droit commun et des PIG 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 81 -->
 
 <!-- tableau id=p083-t104 pages=83 -->
 - **Titre** : Nombre et montant des aides par type de programme
@@ -1986,7 +1922,6 @@ Nombre de logements aidés prenant la suite des OPAH de droit commun et des PIG 
 *** Programmes vivants en 2025 enregistrés au 22/01/2026
 
 <!-- p. 84 -->
-<!-- entete-page: 05 Bilan de l’activité en secteurs programmé et diffus 82 -->
 
 1 297 programmes mis en œuvre sur le territoire dont :
 
@@ -2005,7 +1940,6 @@ Pactes territoriaux
 PIG : Programme d’Intérêt Général
 
 <!-- p. 85 -->
-<!-- entete-page: 06 RAPPORT D’ACTIVITÉ 2025 83 -->
 
 Budget 2025 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité
 
@@ -2022,7 +1956,6 @@ significatives apportées aux dispositifs d’aides favorisant la réalisation d
 La rénovation de l’habitat privé a continué d’atteindre des niveaux élevés, dans tous les champs d’intervention. Les aides aux propriétaires, qui incluent les propriétaires occupants, propriétaires bailleurs et syndicats de copropriétés, ont représenté 4 164 M€ soit 95 % des moyens budgétaires mobilisés en 2025.
 
 <!-- p. 86 -->
-<!-- entete-page: 06 Budget 2025 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 84 -->
 
 <!-- tableau id=p086-t109 pages=86 -->
 - **Titre** : Autorisations d’engagement consommées
@@ -2041,7 +1974,6 @@ La rénovation de l’habitat privé a continué d’atteindre des niveaux élev
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 85 -->
 
 Autorisations d’engagement consommées par types de bénéficiaires :
 
@@ -2070,7 +2002,6 @@ Le nombre de rénovations énergétiques globales s’établit à 120 311 logem
 Les rénovations énergétiques ambitieuses réalisées par les propriétaires occupants ont fortement progressé en 2025 (+23 % par rapport à 2024), atteignant un niveau inédit aiguillonné par la mise en place d’un régime d’aide plus favorable. En 2024, le dispositif MaPrimeRénov’ (par geste) a permis de distribuer 187 425 aides pour un montant total de 600,4 M€, marquant une baisse par rapport à l’année précédente (en cohérence avec les orientations fixées par l’Agence).
 
 <!-- p. 88 -->
-<!-- entete-page: 06 Budget 2025 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 86 -->
 
 Face au défi de la transition démographique, l’Anah poursuit ses efforts pour adapter les logements aux personnes en perte d’autonomie, leur permettant ainsi de vivre en sécurité et d’améliorer leur qualité de vie dans leur logement. Le dispositif MaPrimeAdapt’, lancé en 2024, a permis de financer 36 041 logements pour un montant total de subventions de 220 M€.
 
@@ -2083,7 +2014,6 @@ Le montant des financements en matière de résorption de l’habitat insalubre 
 Les engagements des partenariats opérationnels atteignent 5,3 M€, dont 3,9 M€ pour la contribution au financement des Maisons France Services, relais de proximité complémentaires aux Espaces Conseil France Rénov’ permettant aux ménages d’accéder à un premier niveau d’information et d’être accompagnés dans leurs démarches administratives. Pour le reste, les engagements au titre des partenariats opérationnels sont en légère hausse par rapport à 2024 (1,4 M€ contre 1,1 M€), notamment du fait du soutien des réseaux partenaires dans le déploiement et le soutien au service public France Rénov’.
 
 <!-- p. 89 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 87 -->
 
 Évolution contrastée des crédits de paiement en 2025 : continuité de l’exercice 2024 - forte baisse des aides par geste, hausse des aides à la pierre
 
@@ -2113,7 +2043,6 @@ TOTAL des dépenses - enveloppe intervention 2 712 695 000 € 2 256 097 395
 [^2]: 2 - Expertise, études, assistance et évaluation
 
 <!-- p. 90 -->
-<!-- entete-page: 06 Budget 2025 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 88 -->
 
 Forte augmentation des recettes en 2025, avec une progression importante des recettes propres et de la contribution au programme 135 (MTES)
 
@@ -2138,7 +2067,6 @@ Dans le cadre du transfert du SPRH (service public de la rénovation de l’habi
 Enfin, les contributions des fournisseurs d’énergie dans le cadre du programme MAR ont apporté des recettes de l’ordre de 100 M€ contre 75 M€ l’an passé.
 
 <!-- p. 91 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2025 89 -->
 
 <!-- tableau id=p091-t086 pages=91 -->
 - **Titre** : Tableau des recettes encaissées par l’Anah
@@ -2153,7 +2081,6 @@ Enfin, les contributions des fournisseurs d’énergie dans le cadre du programm
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 06 Budget 2025 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 90 -->
 
 Les dépenses de fonctionnement se stabilisent tandis que les dépenses d’investissement et de personnel évoluent à la hausse en 2025
 

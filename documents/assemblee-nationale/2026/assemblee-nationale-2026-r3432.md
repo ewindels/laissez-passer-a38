@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 1 — -->
 
 # N° 3432
 
@@ -53,7 +52,6 @@ Assemblée nationale : 2039, 2197, TA 196, 3393
 Sénat : 217, 47, TA 14.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages AVANT-PROPOS .......................................................................................................... — p. 5
@@ -77,7 +75,6 @@ Sénat : 217, 47, TA 14.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # AVANT-PROPOS
 
@@ -96,7 +93,6 @@ Cette régulation répond à une tension durable sur les marchés locatifs des g
 (1)  Cour des comptes, L’encadrement des loyers, communication à la commission des finances de l’Assemblée nationale, octobre 2026.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 Ce taux d’effort atteignait 40,1 % pour le quart des locataires du parc privé aux revenus les plus faibles (1). Dans les territoires où l’accès au logement est particulièrement difficile, la modération des loyers contribue donc à la préservation du budget des ménages et leur maintien dans le parc privé.
 
@@ -121,7 +117,6 @@ Le Sénat a adopté cette proposition de loi, le 21 octobre dernier, selon une a
 (1)  Insee Première n° 2128, septembre 2026, cité par la Cour des comptes. Le taux d’effort rapporte les dépenses liées à la résidence principale, nettes des aides au logement, au revenu disponible. (2)  Rapport d’information sur l’évaluation de l’expérimentation de l’encadrement des loyers, commission des affaires économiques de l’Assemblée nationale, communication du 24 septembre 2025.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 Estimant que les conditions d’une pérennisation n’étaient pas réunies, il lui a substitué une prolongation de deux ans, qui porte de huit à dix ans la durée totale de l’expérimentation, soit jusqu’en novembre 2028. Cette prolongation s’opère à périmètre constant, sans réouverture des candidatures ni réforme de la procédure d’entrée. Le Sénat a, par ailleurs, permis aux établissements publics de coopération intercommunale (EPCI) de sortir du dispositif avant le terme de l’expérimentation tout en laissant la possibilité à chaque commune concernée de demander son maintien sur son territoire. Il a également accordé cette possibilité aux communes lorsque l’EPCI ne souhaite pas mettre fin au dispositif sur l’ensemble du territoire.
 
@@ -142,7 +137,6 @@ Votre rapporteur regrette, en revanche, l’abandon de la pérennisation de l’
 2026.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 Votre rapporteur regrette également la suppression de plusieurs garanties adoptées par l’Assemblée nationale : plafonnement du complément de loyer, obligations explicites d’information des professionnels, intégration des colivings, dispositions facilitant la vérification de la réalité des congés, etc. Ces mesures répondaient à des difficultés identifiées lors des auditions et, pour plusieurs d’entre elles, aux constats dressés par les évaluations récentes (voir ci-après).
 
@@ -163,7 +157,6 @@ Le rapport évalue à environ 700 millions d’euros par an les transferts opér
 (1)  G. Chapelle et G. Fack, L’encadrement des loyers : effets économiques et redistributifs, mai 2026. (2)  Atelier parisien d’urbanisme, Impact de l’encadrement des loyers à Paris en 2025, 3ème année d’évaluation, avril 2026.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Ce rapport relève aussi que l’effectivité de l’encadrement reste perfectible : plus d’un tiers des baux récemment signés dans les territoires concernés présentent un loyer supérieur au loyer de référence majoré, sans qu’il soit possible de distinguer les compléments de loyer réguliers des dépassements illégaux.
 
@@ -186,7 +179,6 @@ Enfin, rien ne prouve, à ce stade, une véritable baisse de l’offre en raison
 (1)  Cour des comptes, L’encadrement des loyers, communication à la commission des finances de l’Assemblée nationale, octobre 2026.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 C.  UNE ORIENTATION COMMUNE : PROLONGER POUR MIEUX ÉVALUER
 
@@ -207,7 +199,6 @@ L’adoption conforme de la présente proposition de loi permettrait d’achever
 für Wirtschaftsforschung, 2022. https://www.deutsche-digitale-bibliothek.de/item/RWEXYRVTIP5V6WAPW43SZRNEWV4I3YCL Arlia, Dolls, Fuest, Gstrein, Krolage, Neumeier, « Entwicklungen am Berliner Immobilienmarkt ein Jahr nach dem Mietendeckel », ifo Schnelldienst, vol. 75, n° 4, 2022.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Au contraire, les deux années supplémentaires devront être employées au service de cette perspective.
 
@@ -218,7 +209,6 @@ C’est avec cette ambition maintenue et pour assurer dès aujourd’hui la cont
 * *     *
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # COMMENTAIRE DES ARTICLES
 
@@ -240,7 +230,6 @@ Le dispositif repose sur la candidature des établissements publics de coopérat
 Sur ces territoires, le préfet fixe chaque année par arrêté un loyer de référence, un loyer de référence majoré (supérieur de 20 %) et un loyer de référence minoré (inférieur de 30 %). Un complément de loyer peut être appliqué au-delà du loyer de référence majoré pour les logements présentant des caractéristiques de localisation ou de confort le justifiant. Le locataire peut agir en diminution de loyer dans la limite de la prescription triennale de droit commun et contester le complément de loyer dans un délai de trois mois à compter de la signature du bail. Le préfet peut mettre en demeure le bailleur et prononcer une amende d’un montant maximal de 5 000 euros pour une personne physique et 15 000 euros pour une personne morale. Ces pouvoirs peuvent, depuis la loi 3DS, être délégués, ce que seule la Ville de Paris a demandé et obtenu.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 - L’article 1er, tel que modifié et adopté par l’Assemblée nationale le 11 décembre 2025, pérennisait l’encadrement des loyers en supprimant son caractère expérimental et sa durée limitée. Il procédait, en outre, à une réforme d’ensemble du dispositif, reprenant l’essentiel des recommandations de la mission d’information « flash » conduite par votre rapporteur et notre collègue Annaïg Le Meur (1) :
 
@@ -263,7 +252,6 @@ II.  LES MODIFICATIONS ADOPTÉES PAR LE SÉNAT
 - Estimant que les conditions d’une pérennisation n’étaient pas réunies, faute notamment d’une évaluation des effets du dispositif sur l’offre locative, et (1) Mission d’information « flash » sur l’évaluation de l’expérimentation de l’encadrement des loyers, commission des affaires économiques de l’Assemblée nationale, septembre 2025.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 relevant que la plupart des collectivités déjà engagées dans le dispositif sont en faveur de sa prolongation, la commission des affaires économiques du Sénat a adopté un amendement de réécriture de sa rapporteure Amel Gacquerre. Celui-ci prolonge l’expérimentation de deux ans, à périmètre constant, sans réouverture du délai de candidature ni modification de la procédure de candidature et de délimitation par décret.
 
@@ -280,7 +268,6 @@ La commission du Sénat a également adopté un amendement de la rapporteure ali
 - l’amendement n° 49 précise que l’action en diminution du loyer se prescrit par un an à compter du jour où le locataire a connu (ou aurait dû connaître) les faits lui permettant de l’exercer, à savoir la date de signature du bail, par dérogation à l’article 7-1 de la loi du 6 juillet 1989. La saisine de la commission départementale de conciliation jusqu’à la réception de son avis a un effet suspensif.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 III.  LA POSITION DE LA COMMISSION
 
@@ -306,7 +293,6 @@ Votre rapporteur espère que la prolongation de deux ans sera mise à profit pou
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 I.  LE DISPOSITIF ADOPTÉ PAR LE SÉNAT
 
@@ -329,7 +315,6 @@ En séance publique, le Sénat a adopté un amendement de la rapporteure qui :
 - autorise la transmission de ces données, par convention, à l’Agence nationale de l’habitat (Anah) et au Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema) ;
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 - opère des coordinations avec l’article 37 de la loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales, qui a modifié les mêmes articles du livre des procédures fiscales, et fixe au 1er janvier 2027 l’entrée en vigueur de plusieurs de ses dispositions.
 
@@ -359,7 +344,6 @@ Les loyers de référence de l’encadrement des loyers sont déterminés par le
 Issu d’un amendement de votre rapporteur adopté en séance publique, malgré un avis défavorable du Gouvernement, l’article 1er bis doublait le montant de ces amendes, porté respectivement à 10 000 et 30 000 euros afin de remédier à l’insuffisance des données transmises aux observatoires.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 II.  LES MODIFICATIONS ADOPTÉES PAR LE SÉNAT
 
@@ -387,7 +371,6 @@ I.  LE DISPOSITIF ADOPTÉ PAR L’ASSEMBLÉE NATIONALE
 Dans les territoires soumis à l’encadrement, le loyer de base est fixé librement dans la limite du loyer de référence majoré, supérieur de 20 % au loyer de référence.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Ces montants sont fixés par arrêté préfectoral selon les catégories de logements et les secteurs géographiques.
 
@@ -419,7 +402,6 @@ I.  LE DISPOSITIF ADOPTÉ PAR L’ASSEMBLÉE NATIONALE
 Le congé délivré par le bailleur ne peut intervenir qu’au terme du bail, sous réserve d’un préavis de six mois pour un logement nu ou de trois mois pour un logement meublé. Il doit être justifié par la décision de reprendre ou de vendre le logement, ou par un motif « légitime et sérieux ».
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Depuis la loi Alur, le bailleur doit justifier du caractère « réel et sérieux » de sa décision en cas de congé pour reprise et le congé frauduleux pour vente ou reprise est puni d’une amende pénale pouvant atteindre 6 000 euros pour une personne physique et 30 000 euros pour une personne morale.
 
@@ -440,7 +422,6 @@ La Commission a confirmé la suppression de l’article.
 * *     *
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Article 2 bis (supprimé) Précision relative à la révision du loyer en cas d’application
 
@@ -472,7 +453,6 @@ La suppression de l’article a été confirmée par la Commission.
 * *     *
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Article 3 (supprimé)
 
@@ -500,7 +480,6 @@ La Commission a confirmé la suppression de l’article.
 * *     *
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -517,7 +496,6 @@ Nous sommes saisis, sur cette proposition de loi, de 41 amendements.
 M. Iñaki Echaniz, rapporteur. Un an après sa première adoption par notre assemblée, nous examinons à nouveau ma proposition de loi sur l’encadrement des loyers. Le logement est le premier poste de dépenses des ménages.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Lorsque les loyers augmentent plus vite que les revenus, ce sont les classes moyennes et populaires qui voient leur pouvoir d’achat s’effondrer.
 
@@ -534,7 +512,6 @@ J’entends les craintes relatives au manque de données pour établir ces loyer
 Certains soulignent le risque d’un recul de l’offre locative. Cette affirmation est contredite par différentes études et la baisse de l’offre locative s’observe également, parfois de manière plus prononcée, dans des communes qui n’appliquent pas l’encadrement des loyers.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 En Catalogne ou à Berlin, la suppression des dispositifs d’encadrement n’a pas conduit à une hausse de l’offre, mais à une forte augmentation des loyers.
 
@@ -553,7 +530,6 @@ M. le président Stéphane Travert. Nous en venons aux interventions des orateur
 M. Frédéric Falcon (RN). Avant d’évoquer ses dispositions, je tiens à vous faire part de l’étonnement que m’inspire le parcours de ce texte. Cette proposition de loi du groupe Socialistes et apparentés a été adoptée au Sénat par 325 voix contre 17. Tous les groupes l’ont votée – y compris la droite sénatoriale, qui en dénonce pourtant les effets – à l’exception du Rassemblement national. Alors que le ministre du logement doute lui-même de l’efficacité du dispositif, le Gouvernement l’inscrit à l’ordre du jour de notre assemblée durant la semaine qui lui est réservée, à la veille de la niche socialiste. Depuis quand un Gouvernement offre-t-il son ordre du jour à un texte de l’opposition auquel il ne croit pas ?
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Chacun l’a compris : c’est un échange de bons procédés. À l’approche de l’examen en séance du projet de loi visant la relance et la décentralisation du logement, en plein débat budgétaire, le Gouvernement a besoin de la bienveillance socialiste : il l’achète avec l’encadrement des loyers. Nous dénonçons ce marchandage. Le logement des Français mérite mieux qu’un troc de couloir !
 
@@ -568,7 +544,6 @@ M. Iñaki Echaniz, rapporteur. Rassurez-vous, monsieur Falcon, je ne suis ni à 
 Vous faites le choix assumé d’augmenter le loyer de millions de locataires, tout en prétendant défendre les classes populaires et les classes moyennes : les intéressés apprécieront de ne pas pouvoir finir leur, mois à cause de votre irresponsabilité.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Vous accusez l’encadrement des loyers de faire baisser l’offre locative mais aucune étude n’étaye vos affirmations. Je vous invite à vous rendre à Nice, ville chère à Éric Ciotti, où la baisse de l’offre locative est encore plus prononcée qu’à Paris alors que les loyers n’y sont pas encadrés.
 
@@ -587,7 +562,6 @@ Les faits, d’ailleurs, le confirment. Selon le rapport commandé par le Premie
 La crise du logement n’est pas liée à la liberté dont certains feraient mauvais usage, mais à un excès d’État : trop de normes, trop d’impôts, trop de plafonds.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 La solution n’est pas de rationner la pénurie, mais de libérer l’offre, ce qui est exactement ce que vous refusez de faire en voulant prolonger l’encadrement des loyers.
 
@@ -604,7 +578,6 @@ Contrairement à ce que certains veulent nous faire croire, cette expérimentati
 Il y a urgence car, dans vingt-et-un jours, si rien n’est fait, cette expérimentation pourrait prendre fin, ce qui provoquerait une hausse généralisée des loyers. Une telle situation serait intenable, alors que les 10 % des ménages les plus modestes consacrent déjà 40 % de leurs revenus à leur logement.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Nous regrettons que le texte n’aille pas plus loin, qu’il ne pérennise pas le dispositif, ne supprime pas les compléments de loyer ni ne propose un cadre permettant de faire baisser les loyers.
 
@@ -621,7 +594,6 @@ N’en déplaise à certains, l’encadrement des loyers fonctionne. Entre 2021 
 J’invite celles et ceux qui nous diront que l’encadrement fait fuir l’offre à observer la baisse des volumes d’annonces de location dans les villes qui ne sont pas encadrées. Le nombre d’annonces a reculé de plus de 35 % en trois ans à Strasbourg, qui ne fait pas l’objet d’un encadrement, comme à Lyon, où le dispositif s’applique.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 La raison n’est donc absolument pas à rechercher dans l’encadrement des loyers, mais dans le coût de la construction, la pratique des locations touristiques et la pression du marché immobilier.
 
@@ -640,7 +612,6 @@ C’est précisément là que réside le caractère contradictoire de notre poli
 Nous créons ainsi les conditions de la rareté. Or, ce qui est rare est, bien souvent, cher. La réponse proposée risque donc d’alimenter le problème. En plafonnant les loyers, nous réduisons le rendement potentiel de l’investissement locatif, déjà fragilisé par la fiscalité, les normes et l’instabilité réglementaire. Nous entretenons la défiance des propriétaires, rendons l’immobilier locatif moins attractif que d’autres placements et prenons le risque de voir certains bailleurs vendre leurs biens, changer leur usage ou renoncer à les mettre en location.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 C’est un cercle vicieux : moins de constructions, moins de logements disponibles, davantage de tensions sur les loyers, puis davantage de réglementations, au risque de décourager un peu plus l’offre.
 
@@ -659,7 +630,6 @@ M. Boris Tavernier (EcoS). Nous n’avons pas d’autre choix que d’adopter ce
 En effet, le logement constitue le premier poste de dépense des ménages et trop de locataires y consacrent près de la moitié de leurs revenus. Or, on le constate sur le terrain, dans les études et sur les quittances de loyer : l’encadrement est une politique qui fonctionne et qui protège. À Lyon, par exemple, il permet aux locataires de réaliser plus de 500 euros d’économies par an, en moyenne, et, à Paris, près de 1 000 euros. Disons-le clairement : encadrer les loyers, c’est lutter contre la vie chère.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Ce texte prolonge l’encadrement de deux ans. Faute de temps, le Gouvernement ayant joué la montre, nous n’avons d’autre choix que de l’adopter conforme alors qu’il aurait pu être considérablement amélioré. En effet, l’encadrement actuel comporte quelques lacunes. Nous les avions corrigées à l’Assemblée, mais le Sénat est passé par là et, en une matinée et quelques levées de bras, a supprimé toutes les avancées que nous avions obtenues : finie, la pérennisation – le texte qui nous est renvoyé ne propose qu’une prolongation de deux ans ; fini, le meilleur encadrement des compléments de loyer, alors même que les abus sont très nombreux ; fini, le délai de recours allongé pour les locataires lésés, ramené à un an ; finie, l’interdiction d’augmenter les compléments de loyer en cours de bail.
 
@@ -676,7 +646,6 @@ Mme Patricia Maussion (Dem). Pour beaucoup de nos concitoyens, se loger est deve
 L’encadrement des loyers tel qu’expérimenté depuis la loi Elan doit s’éteindre le 23 novembre. Les évaluations établies par la mission d’information de notre commission, l’étude remise au Parlement en mai et le rapport de la Cour des comptes du mois dernier montrent que le dispositif modère la hausse des loyers, mais ils témoignent aussi du fait qu’il nous manque des données pour mesurer ses effets sur l’offre locative. Or, ce dernier point est essentiel : nous ne devons pas sacrifier l’avenir au présent.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Le texte qui nous est soumis en deuxième lecture témoigne d’un esprit de compromis que je salue au nom du groupe Les Démocrates. Il ne pérennise plus le dispositif, mais il le prolonge de deux ans à périmètre constant (sans rouvrir les candidatures) et permet aux collectivités qui le souhaitent d’en sortir plus tôt. Surtout, je tiens à souligner que l’article 1er bis A va dans le bon sens en enrichissant les données sur les loyers.
 
@@ -697,7 +666,6 @@ Le second indique que, compte tenu du caractère lacunaire et peu fiable des don
 Il est vrai que de nombreux élus locaux, dans tous les partis, se saisissent de la faculté qui leur est offerte d’encadrer les loyers et que de nombreux candidats aux élections locales avaient indiqué dans leur programme qu’ils en feraient usage, présentant la mesure comme la promesse d’un mieux-vivre dans des communes où l’on ne construit plus.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 D’ailleurs, 83 % des Français sont favorables à l’encadrement des loyers, selon Le Figaro immobilier. Mais c’est qu’on ne leur a pas indiqué ses conséquences !
 
@@ -718,7 +686,6 @@ Soyons responsables, en cette période de crise, et protégeons le pouvoir d’a
 Cela étant, je suis d’accord sur le fait qu’il faut construire, réhabiliter et donner du pouvoir aux maires. Vous défendez la liberté des territoires : accordons-leur celle d’agir comme ils le souhaitent.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 Mme Valérie Létard (LIOT). Nous nous penchons à nouveau sur l’un des outils dont disposent certaines collectivités pour limiter les effets de la crise du logement. Dans les zones les plus tendues, les jeunes, les ménages modestes et les classes moyennes peinent toujours davantage à se loger.
 
@@ -737,7 +704,6 @@ Protéger le pouvoir d’achat des locataires, corriger les dérives, préserver
 M. Iñaki Echaniz, rapporteur. Madame la ministre, je salue votre sens des responsabilités et votre vision du logement, que vous souhaitez rendre accessible et durable.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 L’encadrement du loyer permet à un ménage d’économiser entre 2 % et 5 % de son montant. Pour ceux qui sont à l’euro près, c’est important.
 
@@ -760,7 +726,6 @@ Cela étant, nous savons que, sans intervention du législateur d’ici au 23 no
 Nous voterons donc ce texte conforme afin de garantir au moins la continuité du dispositif. Ce vote ne vaut toutefois ni approbation des reculs décidés par le Sénat, ni renoncement à notre ambition de pérenniser et de renforcer l’encadrement des loyers.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Ces deux années supplémentaires devront être mises à profit pour préparer un dispositif plus efficace, mieux contrôlé et véritablement protecteur des locataires. Nous resterons donc vigilants.
 
@@ -781,7 +746,6 @@ M. Guillaume Kasbarian (EPR). Nous proposons de supprimer cet article, car nous 
 Plusieurs autres études, notamment une menée à San Francisco, montrent clairement que l’encadrement des loyers a entraîné une réduction de 15 % de l’offre locative dans les zones concernées. Tout comme le blocage des prix, cette mesure cause mécaniquement l’attrition de l’offre. Je pense, monsieur le rapporteur, que vous le savez très bien et que c’est pour cela que vous mettez en avant en permanence le statut du bailleur privé. Vous voyez bien que le blocage des prix empêche de remédier au problème intrinsèque de rentabilité des investissements locatifs et vous imaginez donc des dispositifs étatiques pour corriger cela, grâce à de l’argent public.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 M. Iñaki Echaniz, rapporteur. L’investissement locatif reste rentable ; mais doit-il être aussi rentable qu’un investissement en Bourse, par exemple ? Je ne le pense pas. Investir dans le logement, c’est aussi assumer une sorte de vocation sociale, celle de loger la France telle qu’elle est. En outre, ces investissements s’accompagnent de garanties importantes – il est très peu probable d’y perdre sa mise, contrairement à un placement financier. L’investissement dans la pierre est donc soumis à des contraintes, mais il bénéficie aussi d’avantages.
 
@@ -802,7 +766,6 @@ Monsieur Kasbarian, vous écrivez dans l’exposé sommaire de l’amendement qu
 L’encadrement des loyers a surtout vocation à protéger les locataires des conséquences de la pénurie de logements causée par la spéculation immobilière et la hausse abusive des loyers. C’est un outil indispensable de régulation du marché locatif et de protection du pouvoir d’achat des locataires, comme l’indique la Confédération nationale du logement. Rejetons cet amendement.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 M. Guillaume Kasbarian (EPR). Monsieur le rapporteur, les études que j’ai citées mettent bien en évidence le lien existant entre l’encadrement des loyers et la baisse de l’offre.
 
@@ -829,7 +792,6 @@ Amendements CE20 de Mme Anaïs Belouassa-Cherifi et CE15 de M. Frédéric Falcon
 Mme Anaïs Belouassa-Cherifi (LFI-NFP). L’amendement CE20 vise à rétablir les principales dispositions de l’article 1er, tel qu’adopté par l’Assemblée.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Il prévoit ainsi non seulement la pérennisation de l’encadrement des loyers, mais aussi le contrôle des compléments de loyers, qui permettent à certains de contourner le dispositif. Enfin, l’amendement vise à faciliter les recours des locataires à l’encontre des propriétaires qui ne respectent pas la loi.
 
@@ -854,7 +816,6 @@ M. Iñaki Echaniz, rapporteur. Cela n’aurait pas de sens de ne prolonger l’e
 M. François Piquemal (LFI-NFP). Cet amendement est très intéressant. Ainsi, tout le monde voit bien, partout en France, dans toutes les villes, grandes ou petites, que le Rassemblement national s’oppose à l’encadrement des loyers, aux côtés de monsieur Kasbarian, qui représente le pire du macronisme. Entre le parti xénophobe et le parti de la tronçonneuse, la fusion est parfaite !
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Prenons l’exemple de deux travailleurs rémunérés au Smic et qui perçoivent, à eux deux, 2 876 euros et paient 800 euros de loyer pour leur T3 à Toulouse. Ces salariés donnent un jour sur quatre, ou une semaine par mois, leur travail à un multipropriétaire. Voilà l’injustice provoquée par la spéculation locative !
 
@@ -879,7 +840,6 @@ Si vous tapez sur les propriétaires, ils choisiront de louer leur bien pour de 
 La commission rejette l’amendement.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Amendement CE40 de M. Guillaume Kasbarian
 
@@ -904,7 +864,6 @@ Amendement CE22 de Mme Anaïs Belouassa-Cherifi
 Mme Anaïs Belouassa-Cherifi (LFI-NFP). Nous proposons d’étendre l’encadrement des loyers à de nouvelles collectivités.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 En effet, depuis des années, la hausse des loyers pèse de plus en plus lourdement sur le revenu des ménages ; pour les 10 % les plus modestes d’entre eux, cette charge représente 40 % de leur budget mensuel.
 
@@ -925,7 +884,6 @@ M. Guillaume Kasbarian (EPR). Je n’ai pas été ministre pendant deux ans, mai
 La commission rejette successivement les amendements.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 Amendement CE25 de Mme Anaïs Belouassa-Cherifi
 
@@ -948,7 +906,6 @@ Amendement CE35 de M. Guillaume Kasbarian
 M. Guillaume Kasbarian (EPR). Cet amendement vise à préciser la portée de l’effet suspensif que le Sénat propose d’attacher à la saisine de la commission départementale de conciliation. Cette suspension procédurale ne saurait être interprétée comme autorisant le locataire à interrompre ou à réduire unilatéralement le paiement du loyer prévu au contrat pendant l’examen de la contestation. Autrement dit, l’existence d’un différend relatif au montant du loyer ne dispense pas le locataire de s’en acquitter dans l’attente de la décision de la commission.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 M. Iñaki Echaniz, rapporteur. L’amendement étant satisfait, j’en demande le retrait ; à défaut, l’avis sera défavorable.
 
@@ -979,7 +936,6 @@ L’amendement CE2 vise à ramener à trois mois à compter de la signature du b
 La commission rejette l’amendement.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Amendement CE43 de M. Guillaume Kasbarian
 
@@ -1004,7 +960,6 @@ Amendement CE3 de M. Frédéric Falcon
 M. Frédéric Falcon (RN). Nous n’avons toujours aucune réponse sur ce fameux deal, mais je ne lâcherai pas prise. J’espère qu’il ne porte que sur le projet de loi visant la relance et la décentralisation du logement et que l’élection du président de l’Association des maires de France et des présidents d’intercommunalité (AMF) n’est pas en cause. Ne trouvez-vous pas surprenant qu’au Sénat, tous les groupes, à l’exception du Rassemblement national, aient voté cette proposition de loi ?
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Ce texte a même recueilli les faveurs de la droite sénatoriale, y compris de madame Estrosi Sassone et de monsieur Retailleau, qui combattent pourtant l’encadrement des loyers depuis des années. Vous vous moquez manifestement de nous : il y a bel et bien un deal, mais nous continuerons de creuser et finirons par comprendre…
 
@@ -1023,7 +978,6 @@ Je n’ai rien à cacher : j’ai déposé ma déclaration auprès de la Haute A
 La commission rejette l’amendement.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Amendements CE4, CE5, CE6, CE7, CE10, CE8, CE12, CE9, CE13 et CE11 de M. Frédéric Falcon (discussion commune)
 
@@ -1048,7 +1002,6 @@ Enfin, l’amendement CE13 exclut les logements situés dans des copropriétés 
 Depuis le début de l’examen du projet de loi de finances (PLF) pour 2027, nous envoyons des signaux catastrophiques au secteur du logement. Encore vendredi dernier, le statut de loueur en meublé non professionnel (LMNP) a fait l’objet d’attaques en séance publique. Avec plusieurs collègues, je me suis efforcé de le défendre – vous n’étiez pas là, monsieur le rapporteur, et tant mieux, car vous l’auriez attaqué de toutes parts ! Même si les débats budgétaires s’achèveront par un recours au 49.3 ou aux ordonnances, chacune de ces discussions nourrit l’incertitude, sème la panique et pousse les acteurs à un attentisme délétère. À quelques mois de la campagne présidentielle, il est pourtant indispensable d’envoyer des signaux positifs.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Or, la présente proposition de loi ne fait qu’accroître la pression sur les bailleurs et aggraver l’attrition de l’offre, alors même que l’envolée des taux d’intérêt réduit déjà à néant la rentabilité locative.
 
@@ -1065,7 +1018,6 @@ Nous n’avons assurément pas la même vision. Pour notre part, nous voulons pr
 La commission rejette successivement les amendements.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Amendement CE38 de M. Jean-Hugues Ratenon
 
@@ -1088,7 +1040,6 @@ M. Frédéric Falcon (RN). Que voulez-vous dire à propos de mon CV ? Nous pouvo
 M. Frédéric Falcon (RN). Depuis tout à l’heure, je suis la cible d’attaques personnelles ou professionnelles. Où voulez-vous en venir, monsieur Echaniz ? Avec qui aurais-je des conflits d’intérêts et quels problèmes aurais-je avec la justice ? Précisez votre pensée !
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 M. Iñaki Echaniz, rapporteur. Ne vous sentez pas persécuté, monsieur Falcon : je faisais référence au passif judiciaire du Rassemblement national, auquel vous appartenez.
 
@@ -1111,7 +1062,6 @@ M. Guillaume Kasbarian (EPR). Je regrette que le rapporteur ne se soit montré o
 C’est pourquoi je souhaite de tout cœur que la Plec soit levée, ce qui nous permettrait d’avoir dans l’hémicycle un vrai débat de fond, fouillé et détaillé, au cours duquel nous confronterions nos arguments et ferions toute la lumière non seulement sur le contenu du texte, mais aussi sur le deal qui a été conclu et dont nous ignorons toujours le détail.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 La commission rejette l’amendement.
 
@@ -1134,7 +1084,6 @@ M. Iñaki Echaniz, rapporteur. Avec tous les pouvoirs que vous me prêtez, monsi
 La commission rejette l’amendement.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 Article 1er bis A : Amélioration du suivi et de l’évaluation de l’encadrement des loyers
 
@@ -1159,7 +1108,6 @@ M. Frédéric Falcon (RN). Nous demandons qu’un rapport évalue précisément 
 M. Guillaume Kasbarian (EPR). Outre l’encadrement des loyers, le permis de louer contribue aussi au contingentement de l’offre. Mettez-vous à la place d’un investisseur qui se voit proposer un placement dans un fonds d’investissement, logé dans son PEA ou son assurance-vie, d’un rendement de 7 % à 8 % par an – y compris en période de crise ; à un moment donné, l’idée lui traversera l’esprit de se détourner de l’investissement locatif et des contraintes qui lui sont liées – loyer bloqué, permis de louer, normes et obligations de rénovation. C’est le drame de cette proposition de loi, comme de toutes les autres règles que l’on impose au secteur. Si l’offre immobilière était pléthorique, la prolongation de l’encadrement des loyers ne serait pas très grave ; mais il n’y a déjà plus d’offre et l’on continue de la détruire !
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 M. Iñaki Echaniz, rapporteur. J’aurais aimé, monsieur Falcon – et surtout vous, monsieur Kasbarian, qui avez été ministre du logement – que vous dépensiez autant d’énergie pour lutter contre le logement insalubre et indigne. Depuis 2022, vous n’avez jamais dit un mot au sujet des investisseurs qui louent des biens dans un état déplorable et qui s’enrichissent sur le dos de la misère humaine !
 
@@ -1180,7 +1128,6 @@ M. Frédéric Falcon (RN). Il s’agit de la demande de rapport que j’ai évoq
 M. Iñaki Echaniz, rapporteur. Je voudrais rappeler à monsieur Falcon que son groupe a voté contre la loi de régulation des meublés de tourisme mais qu’un dispositif similaire figure pourtant dans le programme électoral de son parti. En outre, alors que les députés du RN sont opposés à la surtaxe d’habitation sur les résidences secondaires, l’un de leurs collègues, devenu maire, vient d’augmenter le plafond de cette majoration dans sa commune.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Il serait de bon ton que les élus nationaux du parti s’accordent avec ses élus locaux, car ceux-ci, en prise avec la crise du logement, adoptent des dispositifs « socialo-communistes », comme vous aimez les qualifier.
 
@@ -1203,7 +1150,6 @@ L’amendement CE29 de Mme Sandrine Nosbé est retiré.
 La commission maintient la suppression de l’article 1er bis.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Article 1er ter (supprimé) : Encadrement de la fixation du montant du loyer de référence majoré
 

@@ -60,7 +60,6 @@ Assemblée nationale (17ème législ.) : 1906, 1990, 1996, 2006, 2043, 2047, 204
 Sénat : 138 et 139 à 145 (2025-2026)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -83,7 +82,6 @@ Sénat : 138 et 139 à 145 (2025-2026)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - TROISIÈME PARTIE LA RECHERCHE (RAPPORTEUR SPÉCIAL : JEAN-FRANÇOIS RAPIN) I. LA POLITIQUE NATIONALE DE RECHERCHE — p. 57
@@ -105,7 +103,6 @@ Sénat : 138 et 139 à 145 (2025-2026)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
   - D. LE MAINTIEN D’UN VOLET SOCIAL RÉFORMÉ DU DISPOSITIF DES « JEUNES ENTREPRISES INNOVANTES » (JEI) SE TRADUIT PAR UNE HAUSSE DES CRÉDITS DU PROGRAMME 192 « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE » QUI ATTEIGNENT 542 MILLIONS D’EUROS EN CRÉDITS DE PAIEMENT — p. 79
@@ -125,7 +122,6 @@ Sénat : 138 et 139 à 145 (2025-2026)
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -146,7 +142,6 @@ Principales mesures nouvelles sur le programme 150 en PLF 2026
 Source : commission des finances du Sénat, d’après les documents budgétaires
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 14,7 milliards d’euros sont prévus au titre de la subvention pour charges de service public des opérateurs du ministère, principalement les universités.
 
@@ -161,7 +156,6 @@ Les droits d’inscription demeurent extrêmement minoritaires dans les ressourc
 Cette stabilité est d’autant plus notable que le montant global des droits d’inscription a cru fortement du fait de l’augmentation du nombre d’étudiants. Au cours des dix dernières années scolaires, les effectifs étudiants dans l’enseignement supérieur, tout type d’établissements et toutes filières confondues, ont augmenté de 15 %.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Évolution de la part des droits d’inscription dans les ressources des établissements d’enseignement supérieur
 
@@ -180,7 +174,6 @@ Les crédits dédiés aux bourses s’élèvent en 2026 à 2,320 milliards d’e
 La première étape de la réforme des bourses a permis à 30 000 étudiants supplémentaires de devenir boursiers et a entraîné un gain moyen par personne de 54 euros par mois.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Cependant, les effets positifs de la réforme se dissipent du fait de l’absence de réévaluation du barème d’éligibilité et expliquent la baisse du nombre de boursiers depuis 2024. La seconde étape de la réforme des bourses ne doit pas être perdue de vue, sous peine de rapidement annuler les bénéfices de la première vague de la réforme.
 
@@ -193,7 +186,6 @@ Source : commission des finances d’après le ministère de l’enseignement su
 Le PLF prévoit par ailleurs un renforcement des moyens consacrés au réseau des œuvres universitaires (CROUS-CNOUS) dans un contexte de forte tension sur son activité. Le réseau devrait donc bénéficier d’un soutien de 14,6 millions d'euros par rapport à 2025, dans un contexte de situation financière du réseau délicate, du fait d’une forte pression sur les dépenses d’hébergement et surtout de restauration.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 III. LA DYNAMIQUE DE RÉARMEMENT BUDGÉTAIRE DE LA RECHERCHE PUBLIQUE EST PRÉSERVÉE PAR LE PROJET DE BUDGET POUR 2026 QUI POURRAIT ÊTRE RÉÉQUILIBRÉ EN FAVEUR DES DOMAINES STRATÉGIQUES
 
@@ -218,7 +210,6 @@ moyenne de l’OCDE
 La loi de programmation de la recherche (LPR) adoptée en décembre 2020 pour la période 2021-2030 a permis d’engager une dynamique de réinvestissement dans la recherche publique. Le projet de budget pour 2026 confirme cette tendance avec une hausse proposée de 4 % des crédits de la mission dans le périmètre « recherche ».
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Trajectoire des crédits du programme 172 depuis 2020
 
@@ -237,7 +228,6 @@ Aides publiques à la recherche aéronautique civile (guichet Corac)
 Source : commission des finances
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 En dépit de la hausse globale des crédits dans le périmètre « recherche » de la mission, certains secteurs stratégiques subissent un recul des crédits de financement public de la recherche dans leur domaine.
 
@@ -256,7 +246,6 @@ Source : commission des finances, d’après la documentation budgétaire
 Le rapporteur spécial relève que la France demeure un pays contributeur net du programme « Horizon Europe » et qu’un redressement du taux de retour des chercheurs français à hauteur du taux de financement par la France de ce guichet permettrait de renforcer le financement public de
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ## la recherche à hauteur de 783 millions d’euros sans peser sur les comptes publics.
 
@@ -271,7 +260,6 @@ L’article 49 de la loi organique relative aux lois de finances (LOLF) fixe au 
 À la date d’examen en commission de la mission le jeudi 6 novembre, ils ont obtenu 95 % des réponses sur la mission « Recherche et enseignement supérieur ».
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # PREMIÈRE PARTIE LES ÉVOLUTIONS BUDGÉTAIRES TRANSVERSES DE LA MISSION « RECHERCHE ET ENSEIGNEMENT
 
@@ -296,7 +284,6 @@ Note : Hors contribution directe de l’État au CAS « Pensions » et hors « R
 Source : commission des finances, d’après la documentation budgétaire
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Du fait du caractère interministériel des politiques de recherche et d’enseignement supérieur, les programmes de la mission sont placés sous l’autorité de cinq ministres différents.
 
@@ -329,7 +316,6 @@ En second lieu, la mission comporte six programmes dans le périmètre « recher
 [^2]: 2 Le programme 142, qui finance à la fois des actions de recherche et d’enseignement supérieur, est rattaché par convention au périmètre « recherche ».
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 - le programme 191 « Recherche duale (civile et militaire) » ;
 
@@ -350,7 +336,6 @@ Source : commission des finances, d’après la documentation budgétaire
 Les crédits de la mission « Recherche et enseignement supérieur » (MIRES) augmentent d’1,8 % en CP et 1,9 % en AE par rapport à l’année précédente. Cela représente une hausse globale de plus d’un demi-milliard d’euros (+ 586 millions d’euros en AE et + 566 millions d’euros en CP).
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 <!-- tableau id=p018-t131 pages=18 -->
 - **Titre** : Évolution des crédits initiaux de la mission à périmètre courant
@@ -376,7 +361,6 @@ Source : commission des finances, à partir des documents budgétaires
 Les crédits du total des trois programmes portés par le ministère de l’enseignement supérieur et de la recherche (MESR), à savoir les programmes 150 « Formations supérieures et recherche universitaire » ; 231 « Vie étudiante » et 172 « Recherches scientifiques et technologiques pluridisciplinaires » augmentent de 0,6 % en AE comme en CP. Le seul programme de la mission dont les crédits diminuent est le programme 231 « Vie étudiante ». L’essentiel de la hausse est porté par le programme 150, qui augmente de 160 millions d’euros et par le programme 192 « recherche et enseignement supérieur en matière économique et industrielle », qui augmente de 191 millions d’euros.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Évolution des différents programmes de la mission entre 2025 et 2026
 
@@ -393,7 +377,6 @@ Le montant global de la mission a augmenté de 2,7 milliards d’euros entre 202
 Source : commission des finances, à partir des documents budgétaires
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Deux facteurs ont tiré la hausse de la croissance de la mission au cours des dernières années : la trajectoire prévue par la loi de programmation de la recherche1, d’une part, et la compensation des hausses successives du point d’indice en 2022 et 2023 puis la compensation de la hausse du CAS « Pensions » en 2024, d’autre part. Ces moyens sont désormais intégrés au socle de la mission.
 
@@ -417,7 +400,6 @@ En revanche, une fois tenu compte de l’inflation, les crédits de la mission a
 [^1]: 1 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 # DEUXIÈME PARTIE L’ENSEIGNEMENT SUPÉRIEUR (RAPPORTEUR SPÉCIAL : VANINA PAOLI-GAGIN)
 
@@ -448,7 +430,6 @@ Le programme 150, qui finance les établissements d’enseignement supérieur, r
 Au cours des cinq dernières années, les crédits dédiés à l’enseignement supérieur auront augmenté d’1,92 milliard d’euros. Par rapport à 2021, les crédits des deux programmes ont augmenté en euros courants de 11 %.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Évolution des crédits de paiement alloués aux programmes « Enseignement supérieur » en LFI
 
@@ -465,7 +446,6 @@ Les crédits ont cependant diminué une fois tenu compte de l’inflation sur la
 Source : commission des finances
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 S’agissant des comparaisons internationales, la France consacrait 20 458 dollars en parité de pouvoir d’achat (PPA) par étudiant en 2021, soit légèrement moins que la moyenne des pays de l’OCDE (20 499 dollars PPA)1.
 
@@ -474,7 +454,6 @@ La dépense totale d’enseignement supérieur représentait, en 2021, 1,63 % du
 [^1]: 1 L’État de l’Enseignement supérieur, de la Recherche et de l’Innovation en France 2024, juin 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 I. LE PROGRAMME 150 « FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE »
 
@@ -489,7 +468,6 @@ Le présent programme porte 15,628 milliards d’euros pour 2026 (en CP), en hau
 Le programme 150 est composé en quasi-totalité de dépenses d’intervention vers les opérateurs du programme. 14,7 milliards d’euros sont prévus au titre de la subvention pour charges de service public des opérateurs du ministère, principalement les universités. En conséquence, la hausse des crédits prévue pour 2025 porte essentiellement sur les crédits hors titre 2 (+ 168 millions d’euros)
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 <!-- tableau id=p025-t118 pages=25 -->
 - **Titre** : Évolution des crédits par action du programme 150
@@ -522,7 +500,6 @@ Le programme 150 est composé en quasi-totalité de dépenses d’intervention v
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Les deux principales mesures qui expliquent la hausse des crédits demandés pour 2026 sont à la fois la poursuite d’une partie de la trajectoire de la loi de programmation de la recherche (LPR) et, dans des proportions équivalentes, la compensation partielle du nouveau relèvement en 2026 de la hausse de 4 points des cotisations employeurs au CAS « Pensions ».
 
@@ -541,7 +518,6 @@ a) La trajectoire initiale de la LPR n’est plus tenue depuis 2025
 La trajectoire adoptée dans le cadre de la loi de programmation pour la recherche prévoyait, pour 2025, une hausse de 124 millions d’euros du budget du programme 150 par rapport à l’année 2024. Or, les moyens nouveaux en 2025 au titre de la LPR s’élevaient à + 94,5 millions d’euros.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Les crédits accordés au programme 150 en 2025 au titre de la LPR finançaient les dispositions statutaires et indemnitaires de revalorisation salariale, ou « Protocole RH » (le déploiement du régime indemnitaire des enseignants chercheurs, la revalorisation statutaire des jeunes chercheurs et des repyramidages des personnels enseignants chercheurs et des bibliothèques, ingénieurs, administratifs, techniques et sociaux et de santé (BIATSS), la revalorisation des primes des personnels enseignants du second degré travaillant dans le supérieur (ESAS) et l’application du régime indemnitaire des personnels enseignants et chercheurs (RIPEC) aux professions libérales).
 
@@ -556,7 +532,6 @@ Le ministère indique dans ses réponses au questionnaire qu’à « ce stade, l
 De fait, le PLF pour 2026 prévoit 87,1 millions d’euros au titre de la LPR pour 2026, contre + 107 millions d’euros prévus par la trajectoire LPR. En tenant compte du retard par rapport à la trajectoire cumulé sur 2025-2025, les crédits LPR sont inférieurs de 55 millions d’euros à ce qui aurait dû être atteint pour l’année 2026.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 b) Une comptabilisation douteuse des nouveaux contrats d’objectifs, de
 
@@ -579,7 +554,6 @@ Au-delà de cette question de présentation budgétaire, le rapporteur spécial 
 [^1]: 1 Améliorer la performance de l’enseignement supérieur : un contrat qui reste à honorer, rapport d’information n° 723 (2024-2025), déposé le 11 juin 2025.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Les constats et les recommandations du rapporteur spécial sur les COMP
 
@@ -606,7 +580,6 @@ D’une part, le calendrier, comme la méthode, peuvent surprendre. Alors que le
 D’autre part, il est possible d’émettre des doutes sur le concept de « contractualisation sur l’ensemble de la SCSP ».
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 La part libre d’emploi de la SCSP est le plus souvent réduite, les dépenses dites « contraintes » constituant l’essentiel des dépenses des établissements. Par conséquent, le ministère indique que les montants contractualisés ne pourront en réalité pas aller au-delà de 2 %, soit en définitive à peine plus qu’aujourd’hui.
 
@@ -625,7 +598,6 @@ Au cours des dernières années, la SCSP a donc intégré des moyens nouveaux d�
 [^1]: 1 Loi n° 2007-1199 du 10 août 2007. 2 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur. 3 Loi n° 2018-166 du 8 mars 2018 relative à l’orientation et à la réussite des étudiants.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 En 2025, le ministère a versé aux établissements d’enseignement supérieur 14,45 milliards d’euros par le biais du programme 150 « Enseignement supérieur » de la mission budgétaire « Recherche et enseignement supérieur ». Cela représente 2,74 milliards d’euros de plus qu’en 2014, soit une hausse de 23 %.
 
@@ -642,7 +614,6 @@ Pour autant, le poids relatif de la SCSP dans les ressources des universités di
 En effet, l’augmentation des SCSP s’inscrit dans un contexte de croissance des ressources des établissements d’enseignement supérieur. Toutes recettes confondues, celles-ci ont augmenté de plus de 5 milliards d’euros sur la même période 2014-2024, soit une hausse de 35 %. Pour autant, la diminution du poids relatif de la SCSP dans les ressources des établissements ne saurait être analysée comme un signe du retrait de la part des financements de l’État vers les établissements d’enseignement supérieur. Une nette part de cette augmentation est liée au déploiement par l’État de financements dits « extrabudgétaires », c’est-à-dire liés aux programmes d’investissement d’avenir (PIA) et France 2030 (cf. infra).
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Rapportée à l’inflation, la croissance de la SCSP est plus limitée. Par exemple, si la hausse entre 2016 et 2017 atteint 3,9 % en valeur, l’augmentation n’est plus que de 0,8 % une fois tenu compte de l’inflation.
 
@@ -661,7 +632,6 @@ Le nombre d’étudiants est passé de 2,58 millions en 2015 à 2,97 millions en
 Conséquence partielle de l’accroissement du nombre d’étudiants, mais aussi de mesures salariales, les dépenses des établissements d’enseignement supérieur disposant de l’autonomie financière
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 (« responsabilités et compétences élargies », RCE) ont davantage augmenté que leurs ressources sur la période 2018-2024 (+ 23 % pour les recettes contre + 29 % pour les dépenses).
 
@@ -686,7 +656,6 @@ Il convient donc de distinguer :
 - les emplois hors-plafond des opérateurs, rémunérés par les opérateurs à l’aide de leurs ressources propres.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Les opérateurs du programme 150 avaient été sollicités en 2024 pour absorber sur leurs fonds propres la moitié des mesures de revalorisation « fonction publique », en particulier les hausses du point d’indice successives en 2022 et 2023. La LFI pour 2025 ne prévoyait pas davantage de moyens nouveaux à ce titre, même si 148 millions d’euros étaient prévus pour pérenniser les compensations versées en 2024.
 
@@ -703,7 +672,6 @@ Décomposition des surcoûts salariaux pour les opérateurs du programme 150 en 
 Source : commission des finances du Sénat, d’après les documents budgétaires
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 B. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -726,7 +694,6 @@ Dans certaines filières du supérieur, la proportion d’apprentis est écrasan
 Source : commission des finances d’après les données du ministère de l’enseignement supérieur
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Le développement de l’apprentissage a par ailleurs contribué à la réorganisation de certaines filières d’enseignement supérieur. Alors que plus des trois quarts des apprentis sont inscrits dans l’enseignement supérieur privé, nombre d’établissements d’enseignement supérieur intègrent en leur sein un centre de formation des apprentis (CFA). Une telle dynamique a contribué à alimenter le débat sur les effets d’aubaine de l’apprentissage pour certaines formations, pour lesquelles l’apprentissage constitue une voie privilégiée de développement de ressources propres.
 
@@ -749,7 +716,6 @@ Concernant l’impact de l’apprentissage sur le marché du travail, les étude
 [^1]: 1 Céreq Bref, n° 462, Décembre 2024, L’apprentissage après la réforme de 2018 : nouveaux acteurs, nouveaux défis.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Le fait que certains apprentis restent dans l’entreprise où ils ont effectué leur contrat d’apprentissage réduit mécaniquement leur durée d’accès au premier emploi. D’après l’étude mentionnée plus haut, il n’est cependant pas certain que le gain soit particulièrement significatif par rapport aux étudiants non apprentis mais ayant effectué un stage pendant leur année d’études.
 
@@ -780,7 +746,6 @@ Les établissements d’enseignement supérieur se sont pour la plupart rapideme
 En 2014, seules 1 800 formations en apprentissage étaient proposées sur APB. En 2018, ce chiffre était monté à 2 600 formations. En 2024, plus de 10 000 formations en apprentissage étaient proposées sur Parcoursup, soit 1 000 de plus qu’en 2023. Cette progression est notamment très sensible dans les champs BTS et certificats de spécialisation qui représentent plus de 90 % de l’offre en apprentissage sur Parcoursup.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 L’apprentissage constitue le plus souvent un atout pour les étudiants, ainsi qu’une solution sur le plan économique à la poursuite de leurs études.
 
@@ -805,7 +770,6 @@ Les recettes propres des établissements ont, en valeur, très fortement augment
 Néanmoins, cette tendance doit être nuancée : les ressources propres augmentent en réalité suivant un rythme proche de celui de la SCSP. En conséquence, on constate une stabilité des ressources propres en proportion du total des ressources : elles représentaient 21,1 % des ressources des établissements en 2010 contre à peine un point de plus, soit 22,1 %, en 2023. Il convient d’ailleurs de noter que le ministère intègre des recettes publiques dans ses données sur les recettes propres, en particulier les financements de l’ANR ainsi que les financements PIA ou France 2030 ayant fait l’objet d’un appel à projet.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Évolution de la part des ressources propres dans les ressources des établissements supérieurs
 
@@ -816,7 +780,6 @@ Source : commission des finances d’après les données du ministère
 Un constat similaire peut être dressé concernant les frais d’inscription versés par les étudiants. Contrairement à une idée reçue, les droits d’inscription demeurent extrêmement minoritaires dans les ressources des établissements d’enseignement supérieur. En 2025, ils ne représentaient ainsi qu’1,8 % du total des recettes. Cette proportion est d’ailleurs stable dans le temps et ne tend pas à augmenter au cours des dernières années (2,08 % des recettes en 2022 contre 2,02 % dix ans plus tard). Cette stabilité est d’autant plus notable que le montant global des droits d’inscription a cru fortement du fait de l’augmentation du nombre d’étudiants, passant de 250 millions d’euros à près de 400 millions d’euros en dix ans.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Évolution de la part des droits d’inscription dans les ressources des établissements supérieurs
 
@@ -833,7 +796,6 @@ Le rapporteur spécial a pu revenir récemment1 sur l’exemple que constituent 
 [^1]: 1 Projet de loi de finances pour 2025 : Recherche et enseignement supérieur, Rapport général n° 144 (2024-2025), tome III, annexe 24, déposé le 21 novembre 2024.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Par ailleurs, les recettes propres des IEP se caractérisent par leur dynamisme : elles ont progressé de 16,3 % entre 2019 et 2023. Cette croissance découle en partie d’une hausse des droits d’inscription (+ 12 % entre 2019 et 2023, jusqu’à + 30 % sur la même période pour Sciences-Po Paris), qui représentent eux-mêmes plus d’un tiers des recettes propres des établissements.
 
@@ -844,7 +806,6 @@ D’autres établissements appliquent des modèles similaires. Dans les universi
 Le rapporteur spécial considère que ce modèle, qui met les étudiants à contribution à raison de leurs facultés, doit s’appliquer aux universités pour des raisons de justice sociale et de reconnaissance du service public de l’enseignement supérieur. En conséquence, il propose d’adopter un amendement précisant que les frais d’inscription dans les établissements d’enseignement supérieur public sont modulés en fonction des revenus du foyer fiscal de rattachement de l’étudiant.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 ## II. LE PROGRAMME 231 « VIE ÉTUDIANTE »
 
@@ -883,7 +844,6 @@ L’intégralité de la diminution est supportée par l’action 1 – Aides dir
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Les crédits de l’action 03 « Santé des étudiants et activités associatives, culturelles et sportives » sont complétés par le produit de la « contribution de vie étudiante et de campus » (CVEC).
 
@@ -902,7 +862,6 @@ L’article L. 841-5 du code de l’éducation prévoit que la CVEC est indexée
 Au titre de l’année universitaire 2024-2025, 177 millions d’euros ont été collectés au titre de la CVEC, contre 169 millions d’euros en 2023-2024.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Évolution du rendement de la CVEC
 
@@ -919,7 +878,6 @@ Le montant de la CVEC est appelé à structurellement augmenter en période de h
 Source : commission des finances d’après le ministère de l’enseignement supérieur
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Une analyse positive de la CVEC par la Cour des comptes
 
@@ -950,7 +908,6 @@ L’ensemble des autres aides directes est stable depuis plusieurs années : aid
 [^1]: 1 La contribution de vie étudiante et de campus, Cour des comptes - mai 2025.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 <!-- tableau id=p046-t120 pages=46 -->
 - **Titre** : Évolution des dépenses d’intervention de l’action 01 – Aides directes
@@ -983,7 +940,6 @@ Nombre d’étudiants boursiers par filière en 2024-2025
 Source : commission des finances d’après le ministère de l’enseignement supérieur
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 On dénombre 662 000 étudiants boursiers en 2024-2025. L’année universitaire 2024-2025 est marquée par une baisse conséquente du nombre de boursiers, le plus bas constaté depuis 2015. La part de boursiers, quant à elle, est à son taux le plus bas depuis 20121.
 
@@ -1002,7 +958,6 @@ Si l’apprentissage a toujours un impact sur le nombre de boursiers, son effet 
 [^2]: 2 Idem.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 b) La première étape de la réforme des bourses : des effets bénéfiques à court
 
@@ -1025,7 +980,6 @@ Cependant, les effets positifs de la réforme se dissipent du fait de l’absenc
 [^1]: 1 Qui a bénéficié de la réforme des bourses sur critères sociaux de la rentrée 2023 ? Note d’information du SIES n° 2025-08, juin 2025.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 <!-- tableau id=p049-t122 pages=49 -->
 - **Titre** : Montants annuels des bourses et nombre de boursiers par échelon
@@ -1056,7 +1010,6 @@ Source : ministère de l’enseignement supérieur
 [^1]: 1 Le montant des bourses sur critères sociaux avait été revalorisé de 4 % à la rentrée 2022, afin de tenir compte de la hausse des prix et de limiter son impact sur le pouvoir d’achat des étudiants.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Il faut néanmoins tenir compte des dépenses annexes aux bourses pour en déterminer l’impact financier global, dans la mesure où le fait d’être boursier ouvre droit à d’autres avantages (exonération de CVEC, repas à un euro, etc). Le ministère indique1 qu’en « comparant à la situation dans laquelle la réforme n’aurait pas eu lieu et donc que la baisse du nombre de boursiers aurait également entraîné une baisse des moyens financiers, c’est 370 millions d’euros supplémentaires qui ont été alloués aux bourses sur critères sociaux ».
 
@@ -1089,7 +1042,6 @@ Elle ne doit cependant pas être perdue de vue, sous peine de rapidement annuler
 [^1]: 1 Qui a bénéficié de la réforme des bourses sur critères sociaux de la rentrée 2023 ? Note d’information du SIES n° 2025-08, juin 2025.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 ## 2. Un renforcement des moyens consacrés au réseau des œuvres universitaires dans un contexte de forte tension sur son activité
 
@@ -1110,7 +1062,6 @@ accordés au réseau des œuvres en 2026
 Source : commission des finances du Sénat, d’après les documents budgétaires
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Le réseau bénéficie pourtant d’un très fort taux de recettes propres : elles représentent, en 2025, 60,4 % des recettes globalisées, soit 848,1 millions d’euros. Ces recettes sont dynamiques car corrélées à la demande en restauration d’une part. Par ailleurs, leur niveau en 2025 découle de la reprise de l’évolution des loyers d’hébergement à la rentrée 2024.
 
@@ -1138,7 +1089,6 @@ Le réseau bénéficie pourtant d’un très fort taux de recettes propres : ell
 Pour autant, les dépenses du réseau évoluent dans des proportions sans commune mesure : elles croissent de 16,3 % entre 2024 et 2025, de qui représente une augmentation de 254,442 millions d’euros. Les dépenses budgétaires du réseau s’élèvent à 1,814 milliard d’euros en prévision 2025 par rapport à 2024. Les achats de denrées alimentaires représentent à elles seules 9 % des dépenses, soit 158 millions d’euros.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Ventilation des dépenses du CNOUS en 2025 (budget initial)
 
@@ -1159,7 +1109,6 @@ La trésorerie disponible s’élève à 56,324 millions d’euros en 2024, soit
 Source : CNOUS b) Des dépenses liées à l’activité de restauration en hausse constante
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Dans le contexte de la crise sanitaire, des mesures de soutien au pouvoir d’achat ont été déployées à la rentrée 2020, avec notamment la création d’un tarif à 1 euro, dans les restaurants universitaires des CROUS, pour les étudiants boursiers, et le gel à 3,30 euros pour les autres étudiants. Depuis la rentrée 2021, le repas à 1 euro n’est plus accessible qu’aux étudiants boursiers et aux étudiants « en situation de précarité », ces derniers devant faire état de difficultés financières graves constatées par les services sociaux des Crous.
 
@@ -1189,7 +1138,6 @@ Sur l’année civile 2024, le nombre de repas à tarifs sociaux, servis dans le
 Afin de faire face à cette croissance continue, le réseau a bénéficié en fin d’année dernière de deux mesures de soutien ponctuel : d’une part, une compensation supplémentaire en fin de gestion de 19 millions d’euros pour tenir compte de la hausse du nombre de repas servis ; d’autre part, l’attribution au titre du fonds vert notamment dédié au passage en label rouge ou en bio de produits commandés par les Crous, pour un montant de 5,7 millions d’euros.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 L’universalisation du repas à un euro ne pourrait être absorbable pour les CROUS du fait de l’afflux de repas qui en résulterait. Or, le coût des repas pris par un étudiant est d’après le CNOUS de 1 500 euros par an en moyenne, mais ce chiffre ne doit pas dissimuler des « coûts cachés » très importants en amont : le montant par étudiant des investissements nécessaires à la construction et l’entretien des restaurants universitaires s’élève à 14 000 euros par an. En conséquence, l’universalisation du repas à un euro nécessiterait un renforcement conséquent du budget pour un montant bien supérieur au seul coût des repas.
 
@@ -1206,7 +1154,6 @@ Si le gel des loyers pendant la crise sanitaire et au cours des années qui ont 
 Historiquement, l’offre de logements Crous est étroitement corrélée au nombre d’étudiants et de boursiers présents dans chacune des académies. Néanmoins, les évolutions démographiques ont entraîné dans certains territoires une décorrélation. Des écarts significatifs peuvent ainsi être relevés entre les académies : la croissance du nombre de logements dans les académies d’Île-de-France a ainsi été insuffisante par rapport aux évolutions de la démographie étudiante. De même, certaines académies disposant d’un parc de logements conséquent (ex : Nantes, Rennes, Bordeaux ou Lyon) ne parviennent pas à satisfaire la demande. En outre, au sein des académies, la croissance rapide dans les métropoles et dans certaines villes étudiantes a pu accentuer le besoin de logement.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 ## Le réseau dispose en moyenne chaque année de 2 000 nouveaux logements et près de 3 000 logements réhabilités.
 
@@ -1219,7 +1166,6 @@ Source : commission des finances d’après les données du ministère
 Le Gouvernement a engagé un nouveau plan pluriannuel pour le logement étudiant portant sur la construction et la mise en service de 45 000 nouvelles places en logements étudiants abordables sur 3 ans (dont 30 000 logements sociaux s’ajoutant aux 175 000 logements sociaux déjà gérés par les Crous). L’expérience du plan de construction de 60 000 logements au cours du précédent quinquennat ne peut qu’inciter à la prudence. Seules 36 000 places ont finalement être mises en service entre 2018 et 2022, soit à peine plus de la moitié de l’objectif initial. De même, un objectif de 12 000 rénovations prioritaires avait été fixé en 2023 lors des Rencontres jeunesse de Matignon par la Première ministre. 8 158 places ont finalement été réhabilitées entre 2022 et 2024.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 # TROISIÈME PARTIE LA RECHERCHE (RAPPORTEUR SPÉCIAL :
 
@@ -1242,7 +1188,6 @@ Par conséquent, la politique nationale de recherche mise en œuvre par les auto
 [^1]: 1 Assemblée nationale, compte-rendu de la première séance du 9 novembre 1964. 2 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Sur le plan financier, la loi de programmation de la recherche (LPR) du 24 décembre 20201 a également fixé comme objectif prospectif d’atteindre un effort de recherche2 de 3 % du produit intérieur brut (PIB), dont 1 % de recherche publique3, au cours de la décennie 2030.
 
@@ -1255,7 +1200,6 @@ La recherche publique finance en priorité les domaines de recherche qui corresp
 [^1]: 1 Art. 1er de la loi n°2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur. 2 Dépenses intérieures de recherche et développement (DIRD). 3 Dépenses intérieures de recherche et développement des administrations (DIRDA). 4 Projet de loi de finances pour 2026, Annexe générale « Rapport sur les politiques nationales de recherche et de formations supérieures », p. 270.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Répartition des crédits « recherche » de la mission par domaines de
 
@@ -1272,7 +1216,6 @@ La recherche fondamentale dans le domaine de la santé est notamment mise en œu
 [^1]: 1 Gouvernement, septembre 2024, Feuille de route interministérielle 2024-2034. Prévention et réduction de l’antibiorésistance, lutte contre la résistance aux antimicrobiens. 2 Institut national du cancer, février 2021, Stratégie décennale de lutte contre les cancers 2021-2030. Des progrès pour tous, de l’espoir pour demain.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Dans le domaine du numérique, la recherche publique constitue un levier de souveraineté et de compétitivité déterminant. Elle est notamment mise en œuvre par l’Institut national de recherche et informatique et en automatique (Inria) et le Centre national de la recherche scientifique (CNRS). Elle s’appuie sur plusieurs dispositifs pluriannuels dont notamment la stratégie d’accélération en intelligence artificielle (IA) de 2022 ainsi que la stratégie sur les technologies quantiques de 2021.
 
@@ -1287,7 +1230,6 @@ Répartition des crédits dans la recherche énergétique par discipline en 2025
 Source : commission des finances, d’après les données du MESR
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Enfin dans le domaine énergétique, la recherche publique a pour objectif de sécuriser l’accès à l’énergie par l’avancement des connaissances en matière de production, de gestion, de stockage et d’usages de l’énergie. Elle est notamment mise en œuvre par le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) et l’IFP « Énergies nouvelles » (Ifpen). Au regard de l’importance majeure de l’énergie nucléaire dans le mix énergétique français, elle est concentrée dans les domaines d’étude relatif à la fusion et à la fission nucléaire.
 
@@ -1304,7 +1246,6 @@ Source : commission des finances, d’après les données du MESR
 [^1]: 1 Données les plus récentes disponibles.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 ## 3. La France est une nation scientifique de premier plan dont l’effort de recherche se situe néanmoins en dessous de la moyenne des pays de l’OCDE
 
@@ -1323,7 +1264,6 @@ Source : commission des finances, d’après les données de l’OCDE
 [^1]: 1 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur. 2 Projet de loi de finances pour 2026, Annexe générale « Rapport sur les politiques nationales de recherche et de formations supérieures », p. 316.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Les dépenses intérieures de recherche et développement (DIRD), qui déterminent l’effort de recherche nationale, se décomposent entre les dépenses intérieures de recherche et développement des entreprises (DIRDE) et les dépenses de recherche et développement des administrations (DIRDA). Dans le cas de la France, les dépenses de recherche et développement des administrations atteignent en 2023 un niveau de 20,9 milliards d’euros, soit 0,74 % du PIB1.
 
@@ -1338,7 +1278,6 @@ La décomposition de l’effort de recherche entre la recherche publique et la r
 [^1]: 1 Projet de loi de finances pour 2026, Annexe générale « Rapport sur les politiques nationales de recherche et de formations supérieures », p. 322.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Par suite, le retard de la France vis-à-vis de la moyenne de l’OCDE est expliqué intégralement par le déficit d’investissement privé dans la recherche et développement.
 
@@ -1361,7 +1300,6 @@ La politique nationale de la recherche revêt, outre les enjeux liés directemen
 [^1]: 1 Art. 14 du décret n°2014-133 du 17 février 2014 fixant l’organisation de l’administration centrale des ministères de l’éducation nationale, de la jeunesse et des sports et de l’enseignement supérieur et de la recherche.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Répartition par ministères des crédits du périmètre « recherche »
 
@@ -1380,7 +1318,6 @@ Le secteur de la recherche et de l’enseignement supérieur est un domaine priv
 [^1]: 1 Projet de loi de finances pour 2026, Annexe générale « Opérateurs de l’État ».
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Par suite, une grande partie des crédits « recherche » de la mission servent à financer les dépenses de fonctionnement et d’investissement des organismes nationaux de recherche (ONR) qui sont constitués en opérateurs de l’État.
 
@@ -1401,7 +1338,6 @@ Il est enfin à relever que le pilotage des opérateurs de l’État fait partie
 [^1]: 1 Projet de loi de finances pour 2026, Annexe générale « Opérateurs de l’État », p. 18.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 C. LES CRÉDITS DU PÉRIMÈTRE « RECHERCHE » DE LA MISSION SONT
 
@@ -1418,7 +1354,6 @@ Le déploiement opérationnel du plan est assuré par quatre opérateurs dont l�
 L’Agence nationale de la recherche (ANR) pilote notamment l’action « Programmes et équipements prioritaires de recherche » (PEPR), dotée d’une enveloppe pluriannuelle de 3 000 millions d’euros, qui s’appuie sur des organismes nationaux de recherche désignés comme pilote de différents programmes ayant pour objectif de structurer et d’animer la communauté scientifique pour répondre à des défis prioritaires du fait de leur caractère stratégique.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Attributions par objectifs et leviers des aides de France 2030 aux programmes et
 
@@ -1437,7 +1372,6 @@ Financement budgétaire de la recherche et de l’innovation
 Source : commission des finances, d’après la documentation budgétaire
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 \2. Les dépenses budgétaires de soutien à la recherche sont complétées par les dépenses fiscales d’incitation à l’investissement privé dans la recherche qui représentent plus de huit milliards d’euros en 2025
 
@@ -1456,7 +1390,6 @@ Source : commission des finances, d’après la documentation budgétaire
 [^1]: 1 Article 67 de la loi n°82-1126 du 29 décembre 1982 de finances pour 1983.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 ## II. LES CRÉDITS DES PROGRAMMES « RECHERCHE » DE LA MISSION
 
@@ -1485,7 +1418,6 @@ dans le projet de loi de finances pour 2026
 Source : commission des finances, d’après la documentation budgétaire
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 A. LE PROGRAMME 172 « RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES », PRINCIPAL PROGRAMME DE FINANCEMENT DE LA RECHERCHE PUBLIQUE, CONNAIT UNE STABILISATION DE SES CRÉDITS À HAUTEUR DE 8 212 MILLIONS D’EUROS
 
@@ -1502,7 +1434,6 @@ Le programme 172 « Recherches scientifiques et technologiques pluridisciplinair
 [^1]: 1 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Trajectoire des crédits du programme 172 inscrite dans la LPR
 
@@ -1517,7 +1448,6 @@ Le rapporteur relève à cet égard que la hausse dynamique des crédits de l’
 [^1]: 1 Article 2 de la loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur. 2 Rapport entre le nombre de projets soumis et le nombre de projets financés. 3 Le préciput correspond à la part de financement qui est versée non au porteur de projet mais aux établissements qui y participent. 4 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Trajectoire de financement de l’Agence nationale de la recherche (ANR)
 
@@ -1542,7 +1472,6 @@ Enfin, les différentes actions du programme 172 servent de support budgétaire 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 B. LES CRÉDITS DU PROGRAMME 193 « RECHERCHE SPATIALE », PRINCIPAL INSTRUMENT DE FINANCEMENT DE LA POLITIQUE SPATIALE FRANÇAISE, SONT STABILISÉS À UN NIVEAU DE 1 848 MILLIONS D’EUROS
 
@@ -1559,7 +1488,6 @@ Le programme 193 « Recherche spatiale » fait partie des programmes qui ont ét
 [^1]: 1 European Space Agency. 2 Art. 2 de la loi n°2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Le rapporteur spécial relève que cette sous-exécution proposée pour 2026 constituera le troisième exercice pour lequel la cible fixée par la loi de programmation de la recherche (LPR) sera sous-exécutée pour le programme 193 après un déficit de financement de 269 millions d’euros en 2024 et un risque de déficit de financement à hauteur de 192 millions d’euros en 2025 du fait d’une sous-budgétisation de 98 millions d’euros dans la loi de finances initiale pour 2025 aggravée par l’annulation de 94 millions d’euros de crédits de paiement (CP) en cours d’exercice.
 
@@ -1576,7 +1504,6 @@ Source : commission des finances, d’après les données de la DGE
 La relance de la politique spatiale européenne s’appuie sur le lancement de la fusée Ariane 6 qui a réalisé son vol inaugural le 9 juillet 2024 depuis le centre spatial guyanais (CSG) de Kourou. Le succès de ce vol inaugural constitue une étape clé qui rétablit un accès souverain européen à l’espace pour les lanceurs lourds, cet accès souverain ayant été interrompu depuis le dernier vol du lanceur Ariane 5 en juillet 2023.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Les sept premiers mois de l’année 2025 ont été marqués, dans le segment des lanceurs, par le succès de deux nouveaux lancements de la fusée Ariane 6 dont un lancement en mars 2025 qui a permis la mise en orbite du satellite militaire français CSO-3 et un lancement en août 2025 qui a permis la mise en orbite du satellite météorologique Metop-SG-A1 d’Eumetsat. Huit lancements d’Ariane 6 sont prévues au cours de l’exercice 2026 qui concernent notamment d’une part la mise en orbite de satellites de géolocalisation Galileo et la mise en orbite de satellite de la mégaconstellation de télécommunication Kuiper.
 
@@ -1593,7 +1520,6 @@ Le programme 190 « Recherche dans les domaines de l’énergie, du développeme
 [^1]: 1 Le principe du retour géographique a pour objet de garantir à chaque État membre de l’ESA un niveau de dépenses sur son territoire proportionnelle à sa contribution.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Évolution des crédits du programme 190 par actions
 
@@ -1606,7 +1532,6 @@ En premier lieu, une réduction à hauteur de 106 millions d’euros en crédits
 En deuxième lieu, le programme 190 constitue également l’un des instruments de financement de la trajectoire de 300 millions d’euros de soutien public par an entre 2024 et 2027 à la recherche aéronautique civile, à travers le financement des aides à la recherche et développement du « guichet Corac » géré par la direction générale de l’aviation civile (DGAC) – avec le programme 424 « Financement des investissements stratégiques » de la mission « Investir pour la France de 2030 ».
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Alors que cette cible de 300 millions d’euros a déjà été sous-financée en 2024 à hauteur de 13 millions d’euros et que les prévisions actuelles font apparaître une sous-exécution de la cible à hauteur de 22 millions d’euros en 2025, le projet de loi de finances pour 2026 fait apparaître une nouvelle sous-exécution en 2026 à hauteur de 85 millions d’euros. Ce sous-financement est à regretter au regard de l’importance de la stabilité du financement de ces aides qui a été souligné par le rapporteur spécial dans son rapport publié en juillet 20251.
 
@@ -1621,7 +1546,6 @@ Enfin en troisième lieu, l’action n° 16 « Recherche dans le domaine de l’
 [^1]: 1 Sénat, commission des finances, 9 juillet 2025, n° 846 (2024-2025), Rapport d’information relatif au financement public de la recherche aéronautique civile, au rapport des sénateurs Rapin, Somon et Dossus. 2 Small Modular Reactor.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 D. LE MAINTIEN D’UN VOLET SOCIAL RÉFORMÉ DU DISPOSITIF DES
 
@@ -1638,7 +1562,6 @@ Source : commission des finances, d’après la documentation budgétaire
 [^1]: 1 Loi n° 2025-199 du 28 février 2025 de financement de la sécurité sociale pour 2025.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 La loi de finances initiale pour 2024 a mis en extinction le volet fiscal du dispositif des jeunes entreprises innovantes (JEI) qui n’avait pas d’incidence sur les crédits du programme. Pour l’exercice 2025, le projet de loi de financement de la sécurité sociale pour 2025 (PLFSS 2025) prévoyait l’extinction du volet social des jeunes entreprises innovantes (JEI) à compter du 1er janvier 2025, en conservant uniquement le dispositif des jeunes entreprises universitaires (JEU)1. L’extinction programmée du volet social des jeunes entreprises innovantes (JEI) avait eu pour conséquence une réduction de 49 % des crédits du programme 192 entre la loi de finances initiale pour 2024 et la loi de finances initiale pour 2025.
 
@@ -1657,7 +1580,6 @@ Source : commission des finances, d’après la documentation budgétaire
 [^1]: 1 Projet de loi de financement de la sécurité sociale pour 2025, article 7. 2 Projet de loi de financement de la sécurité sociale pour 2026, article 9.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Parallèlement, le rapporteur spécial relève que la stabilisation des crédits de l’action n° 1 « Organismes de formation supérieure et de recherche » correspond à la stabilisation des crédits du programme affectés aux opérateurs en 2026 et notamment à la stabilité de la subvention versée au groupe « Mines Télécom » (GMT) qui atteint 289 millions d’euros en crédits de paiement (CP) pour 2026.
 
@@ -1674,7 +1596,6 @@ Le programme 191 « Recherche duale (civile et militaire) » est le seul program
 Source : commission des finances, d’après la documentation budgétaire
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 En premier lieu, cette enveloppe de financement de la recherche duale est utilisée par le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) pour des programmes de recherche dans le domaine de la menace nucléaire, radiologique, biologique, chimique et explosif (NRBC-E). Ces programmes concernent notamment la détection des menaces biologiques et la détection des menaces chimiques. Les crédits du programme financent également des programmes de recherche du CEA dans le domaine de la cybersécurité et du stockage de l’énergie.
 
@@ -1695,7 +1616,6 @@ RECHERCHE AGRICOLES » SONT STABILISÉS À UN NIVEAU DE 428 MILLIONS D’EUROS D
 Le programme 142 « Enseignement supérieur et recherche agricoles » est le véhicule principal de financement de l’enseignement supérieur agricole et un véhicule complémentaire de financement de la recherche agricole. Il est placé sous l’autorité du ministère chargé de l’agriculture et de son directeur général de l’enseignement et de la recherche qui est le responsable du programme.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Évolution des crédits du programme 142 par actions
 
@@ -1708,7 +1628,6 @@ En premier lieu, le programme 142 « Enseignement supérieur et recherche agrico
 En second lieu, le programme 142 « Enseignement supérieur et recherche agricoles » constitue une enveloppe complémentaire de financement de la recherche dans le domaine agricole. La subvention complémentaire versée par le programme à l’Institut national pour la recherche en agriculture, alimentation et environnement (Inrae) est reconduite à un niveau de 23 millions d’euros de crédits de paiement (CP) proposés pour 2026.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 ## III. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -1725,7 +1644,6 @@ Le rapporteur relève que le projet de loi de finances pour 2026 (PLF 2026) perm
 [^1]: 1 Discours prononcé le 14 février 1959 à la cité universitaire de Toulouse, publié dans : La revue pour l’histoire du CNRS, 1999, n°1. 2 Loi n°2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Trajectoire des crédits du programme 172 depuis 2020
 
@@ -1742,7 +1660,6 @@ Pour autant, les crédits proposés dans le projet de budget pour 2026 font appa
 Au regard des niveaux particulièrement bas qu’avaient atteints les financements de l’Agence nationale de la recherche (ANR) à la fin des années 2010, comme l’illustre une enveloppe de 703 millions d’euros en autorisations d’engagement (AE) pour l’exercice 2017, le rapporteur spécial a largement soutenu, notamment à l’occasion de l’examen du projet de loi de programmation de la recherche (LPR), la remontée en puissance de l’Agence nationale de la recherche (ANR). À cet égard, le rapporteur spécial maintien son plein soutien aux objectifs structurant qui ont été identifiés en matière de rehaussement de l’enveloppe d’aides à attribuer, de rétablissement d’un taux de succès de nature à ne pas décourager les chercheurs de déposer des projets et de fixation d’un préciput1 permettant un soutien adéquat aux structures de recherche concerné.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Le rapporteur spécial souligne que les budgets mis en œuvre depuis le vote de la loi de programmation de la recherche (LPR) ont permis d’atteindre ces objectifs structurants ce dont il y a lieu de se féliciter.
 
@@ -1759,7 +1676,6 @@ En premier lieu, les crédits de l’action n° 16 du programme 190 qui servent 
 [^1]: 1 Le préciput désigne la part du financement alloué à un projet de recherche qui revient à l’établissement gestionnaire du porteur de projet qui bénéfice de l’aide.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 En second lieu, les crédits du programme 193 dédiés au financement de la recherche spatiale nationale, c’est-à-dire au financement du Centre national d’études spatiales (Cnes), connaissent également un recul en dépit du fait que nous traversons une période déterminante pour le secteur spatial marquée premièrement par la dynamique commerciale et le développement économique rapide du secteur et deuxièmement par la volonté affichée de l’Union européenne de renforcer ses investissements dans le secteur spatial dans le cadre du prochain cadre financier pluriannuel.
 
@@ -1776,7 +1692,6 @@ Source : commission des finances, d’après la documentation budgétaire
 [^1]: 1 Small Modular Reactor.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 B. LA FRANCE PEUT CONSOLIDER LE FINANCEMENT DE LA RECHERCHE
 
@@ -1793,7 +1708,6 @@ En 2024, le taux de retour de la France sur le périmètre du programme Horizon 
 [^1]: 1 3 de l’article 4 du traité sur le fonctionnement de l’Union européenne (TFUE). 2 European Research Council. 3 European Innovation Council. 4 Réponses de la direction générale de la recherche et de l’innovation au questionnaire du rapporteur spécial.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Taux de retour triennal du programme Horizon Europe
 
@@ -1814,7 +1728,6 @@ Source : commission des finances, d’après la documentation budgétaire
 [^1]: 1 Projet de loi de finances pour 2026, annexe générale « Relations financières avec l’Union européenne », p. 146.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Pour l’exercice 2024, le rapporteur spécial relève que le solde de contribution nette de la France au programme Horizon Europe est de 783 millions d’euros. Il est à relever que ce solde de contribution nette à l’Union européenne est supérieur à la sous-exécution de la cible de la loi de programmation de la recherche (LPR) pour le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires ». Cela signifie que la sous-exécution de la LPR en 2026 pourrait être intégralement compensée par une meilleure mobilisation par les chercheurs français des crédits disponibles du programme « Horizon Europe ».
 
@@ -1825,7 +1738,6 @@ Si la directeur général de la recherche et de l’innovation (DGRI) a confirm�
 Dans un contexte de contrainte budgétaire renforcée à l’échelle nationale, la fixation d’un objectif prioritaire de mobilisation renforcée des fonds du programme Horizon Europe est un levier majeur de financement de la recherche publique de plus de 700 millions d’euros par an sur le territoire national sans peser sur le budget de l’État.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 # EXAMEN DE L’ARTICLE RATTACHÉ
 
@@ -1844,7 +1756,6 @@ Cette modulation permettra par ailleurs aux établissements publics d’enseigne
 La commission propose d’adopter cet article.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 I. LE DROIT EXISTANT : DES DROITS D’INSCRIPTION RÉDUITS MAIS QUE LA JURISPRUDENCE CONSTITUTIONNELLE PERMET DE MODULER SELON LES CAPACITÉS FINANCIÈRES DES ÉTUDIANTS
 
@@ -1863,7 +1774,6 @@ Le Conseil constitutionnel a jugé en 20191 que s’il y avait bien, au nom du p
 [^1]: 1 Décision n° 2019-809 QPC du 11 octobre 2019.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 À la suite de cette décision, le Conseil d’État a jugé que l’arrêté1 qui prévoyait la possibilité d’une hausse des droits d’inscription pour les étudiants étrangers ne méconnaissait pas le principe d’égalité entre les usagers du service public2.
 
@@ -1894,7 +1804,6 @@ Ces droits d’inscription à taux réduit s’élèvent à :
 [^1]: 1 Arrêté du 19 avril 2019 du ministre de l'action et des comptes publics, de la ministre de l'enseignement supérieur, de la recherche et de l'innovation et de la ministre des outre-mer, relatif aux droits d'inscription dans les établissements publics d'enseignement supérieur relevant du ministre chargé de l'enseignement supérieur. 2 Conseil d'État, 1er juillet 2020, N° 430121, 4e et 1ère chambres. 3 Arrêté du 3 août 2023 portant modification de l'arrêté du 19 avril 2019 relatif aux droits d'inscription dans les établissements publics d'enseignement supérieur relevant du ministre chargé de l'enseignement supérieur.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 - 166 euros pour un master ou un diplôme national délivré au cours d’études conduisant au grade de master ;
 
@@ -1925,7 +1834,6 @@ La dernière phrase du 2 du I prévoit d’élever au niveau législatif le prin
 Les universités accueillant une proportion de boursiers inférieure à la moyenne nationale reverseront une fraction des ressources supplémentaires à un fonds de péréquation des droits de scolarité. Les ressources du fonds seront ensuite reversées aux établissements accueillant davantage d’étudiants boursiers, ayant par conséquent moins bénéficié des droits d’inscription modulés.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Les modalités de reversement des ressources du fonds aux établissements seront fixées par décret.
 
@@ -1948,7 +1856,6 @@ Une fois tenu compte de la contribution supérieure des plus aisés à l’impô
 [^1]: 1 Enseignement supérieur : un accès inégal selon le revenu des parents, Cécile Bonneau et Sébastien Grobon, Conseil d’analyse économique, n° 076-2021, décembre 2021.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Les dépenses publiques nettes de contributions fiscales augmentent nettement du 6e au 9e décile de revenu parental, et sont les plus élevées dans les 8e et 9e déciles. Alors que la dépense publique nette des contributions fiscales est 2,3 fois supérieure dans le 9e décile que dans le 1er, elle n’est que 18 % plus élevée dans le dernier décile (parents situés parmi les 10 % les plus aisés).
 
@@ -1963,7 +1870,6 @@ Ce modèle, qui met les étudiants à contribution à raison de leurs facultés,
 La hausse supportée par les étudiants les plus aisés dépendra donc des montants fixés par décret. De même, il appartiendra au pouvoir réglementaire de fixer des plafonds pour les revenus les plus élevés, sur le modèle des instituts d’études politiques ou des universités catholiques.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 L’ensemble des IEP a pour particularité de moduler les droits d’inscription en fonction du revenu des étudiants, dans la plupart des cas suivant un modèle par tranche basé sur le coefficient familial plafonné pour les plus hauts revenus. À titre d’exemple, à St-Germain-en-Laye à la rentrée 2024, 8 % des étudiants payaient le montant le plus élevé, soit 5 034 euros. Une part importante des étudiants sont exonérés de droits d’inscription : à l’IEP de Toulouse, cette proportion atteint 43 % des étudiants.
 
@@ -1976,7 +1882,6 @@ Par ailleurs, la mise en place de droits d’inscription différenciés ne peut 
 Les droits d’inscription demeurent extrêmement minoritaires dans les ressources des établissements d’enseignement supérieur. En 2025, ils ne représentaient ainsi qu’1,8 % du total des recettes. Cette proportion est d’ailleurs stable dans le temps et ne tend pas à augmenter au cours des dernières années (2,08 % des recettes en 2022 contre 2,02 % dix ans plus tard). Cette stabilité est d’autant plus notable que le montant global des droits d’inscription a cru fortement du fait de l’augmentation du nombre d’étudiants, passant de 250 millions d’euros à près de 400 millions d’euros en dix ans.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Évolution de la part des droits d’inscription dans les ressources des établissements supérieurs
 
@@ -1999,7 +1904,6 @@ Comme la France, la majorité des pays européens appliquent des droits de scola
 [^1]: 1 Modèle économique des établissements publics de l’enseignement supérieur, inspection générale de l’éducation, du sport et de la recherche et inspection générale des finances, janvier 2025.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 En Italie, les droits de scolarité s’élèvent en moyenne à 1 600 euros, s’étalant de 900 à 5 000 euros par an. L’Italie a déjà mis en place une modulation selon le revenu, au travers d’un plafond du niveau des frais selon un indicateur de situation économique, basé sur les revenus, le patrimoine.
 
@@ -2014,7 +1918,6 @@ Afin de corriger les inégalités entre les établissements qui résulteraient d
 ## Décision de la commission : la commission des finances propose d’adopter cet article.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 # EXAMEN PAR L’ASSEMBLÉE NATIONALE
 
@@ -2023,7 +1926,6 @@ En première lecture, l’Assemblée nationale n’ayant pas adopté la premièr
 En conséquence, sont considérés comme rejetés les crédits de la mission « Recherche et enseignement supérieur ».
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -2044,7 +1946,6 @@ L’an dernier, cette hausse du taux de contribution ne devait s’accompagner d
 Le projet de loi de finances (PLF) prévoit 87,1 millions d’euros au titre de la LPR pour 2026, alors qu’un montant de 107 millions d’euros était prévu par la trajectoire adoptée par la loi. En tenant compte du retard cumulé par rapport à cette trajectoire, les crédits liés à la LPR sont inférieurs de 55 millions d’euros au niveau qui aurait dû être atteint en 2026.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 De plus, 44,5 millions d'euros, soit plus de la moitié des crédits prévus au titre de la LPR, sont reliés au déploiement des nouveaux contrats d’objectifs, de moyens et de performance (Comp). Le fait d’intégrer dans le périmètre de la LPR un dispositif nouveau paraît discutable et ne saurait masquer le fait que les mesures liées à la loi de programmation, hors dépenses salariales, ne sont pas plus financées en 2026 qu’elles ne l’étaient en 2025.
 
@@ -2065,7 +1966,6 @@ Cependant, les effets positifs de la réforme sont siphonnés par l’absence d�
 La deuxième étape de cette réforme, la linéarisation du mode de calcul des bourses, a été malheureusement repoussée, du fait de la situation budgétaire. Cependant, cette étape ne doit pas être perdue de vue si l’on ne veut pas annuler rapidement les bénéfices de la première vague de la réforme.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Au-delà de la question des bourses, les crédits alloués au réseau des centres régionaux des œuvres universitaires et scolaires (Crous) augmentent légèrement. En effet, les Crous sont sous grande tension, tant pour la restauration que pour l’hébergement.
 
@@ -2084,7 +1984,6 @@ En premier lieu, dans le domaine de la recherche, le budget présenté par le Go
 Je suis profondément attaché au fait que nos organismes publics de recherche soient suffisamment financés pour atteindre les objectifs ambitieux que nous nous fixons en la matière. Je suis particulièrement attentif à la défense du métier de chercheur en France, qui constitue l’un des principaux axes de la loi de programmation de la recherche (LPR) adoptée en 2020, que j’ai largement soutenue lors de son examen.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Enfin, je suis intimement convaincu que les dépenses de recherche sont des investissements d’avenir et que nous avons le devoir de préparer, dès aujourd’hui, des réponses aux problèmes qui se poseront demain à nos concitoyens.
 
@@ -2107,7 +2006,6 @@ Bien sûr, la France est un pays de rang mondial, à la fois sur le plan économ
 Pour autant, j’aimerais poser une question faussement naïve : un pays qui représente 0,8 % de la population mondiale et 2,8 % du PIB mondial peut-il raisonnablement espérer être la première nation mondiale à la fois dans l’intelligence artificielle, dans les technologies quantiques, dans les batteries électriques, dans les semiconducteurs et dans le champ des sciences humaines et sociales ?
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Il ne s’agit pas de minimiser le potentiel de notre recherche, qui est immense, mais de mettre en perspective la nécessité pour notre pays d’identifier certains domaines précis d’excellence et d’y investir en masse les sommes nécessaires, afin d’atteindre les premiers rangs mondiaux dans ces domaines.
 
@@ -2128,7 +2026,6 @@ Le budget de l’Union européenne comprend un important programme-cadre plurian
 La recherche est un secteur dans lequel nous avons hérité d’un avantage compétitif et d’une longue tradition d’excellence, que nous devons faire fructifier pour capter au moins autant d’aides européennes que nous n’en finançons.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Or, d’après les dernières données du ministère, les équipes de recherche françaises ont obtenu 9,5 % des aides du programme en 2024, sachant que notre contribution au budget de l’Union s’élève à 17,2 %. Par conséquent, la différence entre notre financement du programme Horizon Europe et les aides reçues donne un solde contributeur net de 783 millions d’euros.
 
@@ -2151,7 +2048,6 @@ Mme Vanina Paoli-Gagin, rapporteur spécial. – L’amendement de crédits FINC
 La France se caractérise par une extrême modicité des droits d’inscription à l’université. Il suffit de nous comparer à nos voisins européens pour constater que ce modèle n’est plus adapté, à l’heure de la massification de l’accès à l’enseignement supérieur. Le coût extrêmement faible de l’accès à cet enseignement, sans aucune prise en compte des revenus, revient à faire peser sur le budget de l’État le caractère anti-redistributif du système.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 L’amendement FINC.3 prévoit une exonération de frais d’inscription pour les étudiants boursiers ainsi qu’une modulation des frais d’inscription, selon les revenus du foyer fiscal auquel l’étudiant est rattaché. Ce modèle, déjà appliqué dans des établissements publics comme les instituts d’études politiques (IEP), met les étudiants à contribution à raison de leurs facultés. Il répond à la fois à une exigence de justice sociale et à la nécessaire reconnaissance de la valeur du service public de l’enseignement supérieur et des diplômes qu’il délivre.
 
@@ -2170,7 +2066,6 @@ Je soutiens l’idée du pari, mais il faut identifier de quelle manière l’É
 Par ailleurs, il est stupéfiant de constater que nous pourrions obtenir plus d’un demi-milliard d’euros de financements supplémentaires du programme Horizon Europe. On ne peut pas demander plus de moyens à l’État alors qu’on se prive de la possibilité de ces financements. Il s’agit d’une faute technique et budgétaire, mais aussi d’une faute politique et d’un aveu de l’insuffisance de notre organisation. Si l’on veut rester un pays influent en Europe, il faut le justifier à tous les niveaux. Nous devons démontrer que nous faisons le pari du financement et de l’investissement et que nous faisons au moins au mieux de nos potentialités.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 M. Antoine Lefèvre. – La population estudiantine a dépassé pour la première fois le seuil des 3 millions pour l’année scolaire 2024-2025, ce qui représente une augmentation de 1,4 % par rapport à l’année précédente et de 20 % sur quinze ans. Cette trajectoire sera appelée à stagner à l’horizon 2030 et le nombre d’étudiants devrait commencer à baisser à partir de 2033. Quels leviers le législateur peut-il actionner de façon prioritaire afin de répondre au défi de la démographie universitaire ? Une meilleure autonomie de gestion pourrait-elle offrir une piste ?
 
@@ -2191,7 +2086,6 @@ M. Jean-Marie Mizzon. – Jean-François Rapin a évoqué le programme Horizon E
 Mme Florence Blatrix Contat. – Quand on connaît les grandes difficultés auxquelles font face les étudiants, il semble regrettable que les crédits alloués à la vie étudiante soient en baisse de 0,79 %.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 J’en viens à l’amendement qui vise à fixer le montant des droits d’inscription en fonction des revenus des parents. Les enfants n’auront qu’à sortir du foyer fiscal de leurs parents pour que les revenus de ces derniers ne soient pas pris en compte. Par ailleurs, une telle mesure ne pose-t-elle pas un risque d’endettement pour les étudiants ?
 
@@ -2210,7 +2104,6 @@ Notre commission s’est penchée à plusieurs reprises sur le sujet du patrimoi
 La maille départementale semble plus adaptée pour gérer certains sujets. À cet égard, pour revenir au dispositif prévu par mon amendement, le mécanisme basique pourra être adapté par les universités, en fonction de leurs besoins et de la rédaction choisie par le décret auquel l’amendement renvoie.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 Les Crous ne me semblent pas manquer de compétence en matière de gestion. Ils sont en revanche confrontés à un afflux massif de demandes de prestations, combiné à une hausse des prix de tous les produits, notamment des denrées alimentaires. Sur le logement, je partage l’avis de Michel Canévet : la situation française n’est pas normale. Il faudrait que la Banque des territoires et la Caisse des dépôts et consignations procèdent à une action massive pour investir dans ces hébergements ; il s’agit de préparer notre avenir.
 
@@ -2227,7 +2120,6 @@ Mais, je le répète, l’enjeu principal, c’est notre intégration ou non dan
 Pour répondre au rapporteur général et à Jean-Marie Mizzon sur les crédits européens, oui, le secrétaire général des affaires européennes, que je vois régulièrement, a pleinement conscience du problème. Nous avions alerté sur cette question l’an dernier, car il manquait alors environ 500 millions d’euros. Cette année, c’est encore plus… Nous pouvons certes être déçus, mais le fait de tirer la sonnette d’alarme lui a sans doute permis de s’organiser pour stimuler les opérateurs de recherche, au travers de la création d’une cellule dédiée. Il faut toutefois souligner que les grands opérateurs, comme le Centre national de la recherche scientifique (CNRS) ou l’Institut national de la santé et de la recherche médicale (Inserm), sont performants pour aller chercher des crédits européens. Le problème se pose plutôt pour les petits laboratoires, qui n’ont pas la capacité administrative nécessaire. L’amendement que nous avions proposé l’an dernier et qui visait à bonifier, avec des crédits nationaux de l’ANR, ceux qui bénéficiaient de crédits européens n’a pas été appliqué, mais nous referons le point l’année prochaine sur la capacité de persuasion du SGAE en la matière et sur le suivi de ce dossier par les opérateurs.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Monsieur Laménie, les plafonds d’emplois des opérateurs du programme 172 s’élèvent à 62 900 équivalents temps plein travaillé (ETPT) dans le PLF pour 2026, contre 62 830 en 2025, soit une baisse de 70 ETPT.
 
@@ -2248,7 +2140,6 @@ L’amendement n° II-32 (FINC.2) est adopté.
 La commission a décidé de proposer au Sénat d’adopter les crédits de la mission « Recherche et enseignement supérieur », sous réserve de l’adoption de ses amendements.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 EXAMEN D’UN AMENDEMENT PORTANT ARTICLE ADDITIONNEL RATTACHÉ À LA
 
@@ -2267,7 +2158,6 @@ L’amendement n° II-33 (FINC.3) portant article additionnel est adopté.
 Réunie à nouveau le mercredi 26 novembre 2025, sous la présidence de M. Claude Raynal, président, la commission a confirmé définitivement ses votes émis sur toutes les missions, tous les budgets annexes, tous les comptes spéciaux et les articles rattachés aux missions, ainsi que les amendements qu’elle a adoptés, à l’exception des votes émis pour les missions « Action extérieure de l'État », « Aide publique au développement », « Cohésion des territoires », « Culture », « Immigration, asile et intégration », « Investir pour la France 2030 », « Monde combattant, mémoire et liens avec la nation », « Sport, jeunesse et vie associative », ainsi que des comptes spéciaux qui s’y rattachent.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2308,7 +2198,6 @@ Réunie à nouveau le mercredi 26 novembre 2025, sous la présidence de M. Claud
 - M. Antoine GUERY, chargé des relations institutionnelles et parlementaires.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Table ronde des fédérations d’enseignement supérieur privé
 
@@ -2359,7 +2248,6 @@ Table ronde des fédérations d’enseignement supérieur privé
 - Mme Louise THOMAS-VAILLANT, conseillère parlementaire.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 ## Direction générale de la recherche et de l’innovation (DGRI)
 
@@ -2398,7 +2286,6 @@ Table ronde des fédérations d’enseignement supérieur privé
 ## Grand équipement national du calcul intensif (GENCI)
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 # LA LOI EN CONSTRUCTION
 

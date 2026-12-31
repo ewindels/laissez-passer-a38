@@ -58,7 +58,6 @@ Sénateurs
 (4) Ce groupe de suivi est composé de : M. Guislain Cambier, président ; M. Jean-Baptiste Blanc, rapporteur ; MM. Jean-Claude Anglars, Jean-Marc Boyer, Bernard Buis, Emmanuel Capus, Jean-Pierre Corbisez, Ronan Dantec, Bernard Delcros, Mmes Frédérique Espagnac, Dominique Estrosi Sassone, M. Sébastien Fagnen, Mme Françoise Gatel, MM. Fabien Genet, Philippe Grosvalet, Olivier Paccaud, Bernard Pillefer, Christian Redon-Sarrazy.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -86,7 +85,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -101,7 +99,6 @@ personnes entendues mois de travail répondants à la consultation en ligne
 Au terme de ce cycle d’auditions dont l’ambition était d’être à l’écoute des élus locaux et des acteurs, le groupe de suivi a souhaité présenter un bilan de ses travaux et des informations qu’il a recueillies auprès de ceux qui « font le ZAN ». Ces derniers ont mis en évidence un large consensus autour de la nécessité de sobriété foncière mais également la persistance de difficultés concrètes et de blocages, dont la levée ne paraît pas, à ce stade, pouvoir se faire autrement que par des évolutions législatives et réglementaires.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 Dès le printemps 2024, le groupe de suivi avait fait le choix d’une méthode pragmatique pour corriger les effets pervers d’une mise en œuvre non raisonnée et insuffisamment territorialisée de la trajectoire foncière définie en 2021 : proposer, par amendements dans les textes en discussion au Parlement, des évolutions ciblées des règles relatives à l’artificialisation des sols, afin d’éviter que ces dernières ne pénalisent excessivement l’industrie, l’agriculture et le logement social. La dissolution de l’Assemblée nationale intervenue en juin 2024 ayant rendu incertain l’avenir de ces textes, de nouveaux vecteurs législatifs devront être trouvés pour sécuriser ces avancées, qui devront être complétées par des évolutions plus structurelles pour renforcer la viabilité et l’acceptabilité de la stratégie nationale de réduction de l’artificialisation.
 
@@ -124,7 +121,6 @@ Face à l’urgence de préserver des sols remplissant de nombreux services éco
 [^1]: 1 Étude d’impact de la loi Climat-résilience, p. 412.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 De fait, les objectifs généraux de sobriété foncière introduits par la loi « SRU » de 20002, et progressivement intégrés au code de l’urbanisme - notamment par la loi « Élan » de 20183, qui a inscrit l’objectif de lutte contre l’étalement urbain dans ses principes généraux, sont bien intégrés par les élus, qui déclarent d’ailleurs souhaiter promouvoir, dans cette optique, de nouvelles formes de construction plus sobres et respectueuses des enjeux d’adaptation au changement climatique et de protection de la biodiversité4.
 
@@ -143,7 +139,6 @@ La France est d’ailleurs le seul pays de l’Union européenne à avoir fixé 
 [^5]: 5 Sénat, Les politiques de réduction de l’artificialisation des sols, Étude de législation comparée n° 325, septembre 2023.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 D’autre part, déterminer une enveloppe globale d’artificialisation pour l’avenir, uniquement par référence aux dynamiques passées, ne permet pas de répondre aux besoins objectifs de foncier induits par le volontarisme d’élus dont les efforts ont permis par exemple, d’implanter sur leur territoire une usine ou d’attirer de nouveaux habitants. Ce constat vaut aussi bien au niveau local qu’au niveau national, les politiques publiques en faveur de la réindustrialisation et du développement des énergies renouvelables accroissant par définition le besoin de foncier dans des proportions difficiles à anticiper avant 2021.
 
@@ -158,7 +153,6 @@ Pour le groupe de suivi, le principe même de la fixation d’un objectif à l�
 [^1]: 1 Étude de la FedeScot précitée.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Source : groupe de suivi sur l'artificialisation des sols du Sénat
 
@@ -169,7 +163,6 @@ Bien que l’approche par la qualité des sols implique une appréhension comple
 [^1]: 1 Fresque du sol. 2 Proposition de directive du Parlement européen et du Conseil relative à la surveillance et à la résilience des sols (directive sur la surveillance des sols), COM(2023) 416 final.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 - De manière plus générale, le groupe de suivi déplore que la stratégie de réduction de l’artificialisation ait été élaborée « en silo », ce qui s’illustre notamment par son insuffisante articulation avec les autres objectifs environnementaux et climatiques de la France. Si la préservation des sols permet de maintenir leur potentiel de séquestration de carbone, mais aussi de réduire substantiellement les émissions de gaz à effet de serre induites par le secteur de la construction en encourageant les requalifications de bâtiments existant, mettre en œuvre trop rigoureusement et sans discernement cette stratégie constituerait sans aucun doute un frein à la réalisation d’autres politiques publiques de décarbonation et de préservation de l’environnement, comme le déploiement d’industries « vertes », d’infrastructures de production ou de transport d’énergies renouvelables ou encore le développement de modes de transports décarbonés.
 
@@ -180,7 +173,6 @@ Les souplesses et aménagements prévus dans les textes en vigueur (exemption, d
 En réponse à tous ces blocages, les avancées obtenues par le Sénat via la loi du 20 juillet 2023 (report du calendrier de modification des documents de planification et d’urbanisme, outils de concertation et de gouvernance, mutualisation au niveau national de l’artificialisation induite par les projets d’envergure nationale ou européenne (PENE), garantie de développement communal d’un hectare, prise en compte du recul du trait de côte, droit de préemption et sursis à statuer, décompte de l’artificialisation en net dès 2021) sont unanimement saluées et plébiscitées par les élus locaux et les acteurs - même si certaines pourraient encore être approfondies ou retravaillées. La version définitive de la loi du 20 juillet 2023 s’éloigne en effet significativement, sur certains points, de l’intention première du Sénat, du fait de la nécessité de composer avec une Assemblée nationale plus rétive à procéder à des aménagements de la loi Climat-résilience. Comme attendu, ces concessions faites par le Sénat ont aujourd’hui des effets délétères.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Le groupe de suivi constate notamment que l’élaboration de la liste des PENE entre l’État et les régions n’a pas toujours répondu aux standards de concertation et de transparence qui pouvaient être attendus dans le cadre d’un dialogue territorial primordial pour l’acceptabilité politique et sociale du « ZAN ». La liste finale des projets figurant dans l’arrêté fait ainsi l’impasse sur plusieurs projets pourtant structurants, tant pour les territoires concernés qu’au niveau national.
 
@@ -197,7 +189,6 @@ Les retards dans la publication des décrets d’application de la loi Climat-r�
 La publication en novembre 2023 de la seconde version du décret précisant les éléments de territorialisation des enveloppes d’artificialisation à prendre en compte au niveau régional a par exemple rendu nulle et non avenue une partie des discussions et réflexions engagées préalablement, ce qui a naturellement été source d’incompréhension et d’amertume pour de nombreux élus locaux.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Le Gouvernement n’a pas « corrigé le tir » pour les textes d’application de la loi « ZAN 2 » : alors que cette dernière a été votée en juillet 2023, l’arrêté fixant la liste des PENE qui ne seront pas imputés à l’enveloppe d’artificialisation régionale n’a été publié qu’en juin 2024, à peine six mois avant la date limite de modification des Sraddet, fixée en novembre 2024...
 
@@ -218,7 +209,6 @@ Là encore, cette complexité nourrit le sentiment d’une réforme technocratiq
 [^1]: 1 Contribution d’élu local aux travaux du groupe de suivi. 2 Occupation du sol à grande échelle.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Il constate néanmoins que l’application de la réforme et la compréhension de ses concepts clefs par les services déconcentrés de l’État demeurent très hétérogènes, nourrissant chez les élus défiance et inquiétude quant à leur capacité à atteindre les objectifs fixés par la loi.
 
@@ -235,7 +225,6 @@ Un approfondissement du dialogue est absolument nécessaire pour assurer l’acc
 [^1]: 1 Résultats de la consultation en ligne des élus locaux menée en mai 2024 par le groupe de suivi.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 des enveloppes d’artificialisation aux collectivités locales par les services déconcentrés de l’État, en flagrante contradiction avec le processus de territorialisation en cours au niveau régional.
 
@@ -256,7 +245,6 @@ En conséquence, il propose une action en deux temps, visant :
 -pour la période postérieure à 2031, à dessiner une trajectoire de réduction de l’artificialisation et des modalités de mise en œuvre soutenables, élaborées depuis les territoires (approche « bottom-up »).
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 A. POUR 2021-2031 : OUTILLER LES COLLECTIVITÉS POUR LUTTER
 
@@ -277,7 +265,6 @@ Cela pourrait par exemple prendre la forme d’un guichet unique auquel pourraie
 [^1]: 1 Cette marge de tolérance doit s’appliquer, aux termes de la circulaire, lorsque des cibles territorialisées d’artificialisation sont fixées dans le fascicule du Sraddet (rapport de compatibilité). Si tel n’est pas le cas, elle doit trouver à s’appliquer a fortiori aux objectifs inscrits dans le rapport, conformément au rapport de prise en compte.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 ## 2. Réduire le coût de la sobriété foncière
 
@@ -294,7 +281,6 @@ Il s’agissait, d’une part, d’exempter du décompte de l’artificialisatio
 [^1]: 1 Projet de loi relatif au développement de l’offre de logements abordables (texte n° 573 (2023-2024), déposé au Sénat le 6 mai 2024) et projet de loi de simplification de la vie économique (texte n° 550 (2023-2024), déposé au Sénat le 24 avril 2024).
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 D’autre part, le groupe de suivi a proposé d’exclure temporairement (jusqu’en 2031) du décompte de l’artificialisation des sols, sous certaines conditions, les constructions nouvelles de logements sociaux, pour les communes faisant face à la rareté du foncier.
 
@@ -317,7 +303,6 @@ Premièrement, le changement de mode de comptabilisation de l’artificialisatio
 [^1]: 1 Étude d’impact de la loi Climat-résilience, p. 414.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Deuxièmement, la comptabilisation en artificialisation réelle ne permet pas aux collectivités de piloter l’artificialisation et de suivre en temps réel son avancée sur leur territoire : alors qu’il est relativement aisé d’additionner ou soustraire des surfaces de parcelles (classées nominalement en Enaf ou non Enaf), le calcul de l’artificialisation au réel nécessiterait des mesures sur le terrain ou des retraitements complexes d’images aériennes ou satellitaires loin d’être à la portée d’une commune ne disposant pas d’expertise en système d’information géographique. Cette complexité est accrue par les seuils d’observations de l’artificialisation fixés par le décret « Nomenclature » de novembre 2023, qui oblige à ne prendre en compte que les bâtiments de 50 m² ou plus et, pour les autres types de surfaces, les ensembles contigus de 2 500 m² ou plus.
 
@@ -330,7 +315,6 @@ Le maintien de la comptabilisation en Enaf au-delà de 2031 devra toutefois êtr
 [^1]: 1 Ibid.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Les critères de territorialisation précisés dans la partie réglementaire du code général des collectivités territoriales sont diversement mis en œuvre, l’ultime recours, pour les collectivités s’estimant lésées, demeurant le contentieux, procédure lourde, coûteuse et incertaine.
 
@@ -345,7 +329,6 @@ Pour l’heure, le groupe de suivi estime que la seule manière de prendre réel
 [^1]: 1 AMF, Enquête nationale Mise en œuvre du « Zéro artificialisation nette ». Des élus désorientés par la méthode qui demandent plus de cohérence pour atteindre l’objectif, juillet 2024, p. 4.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Plus ponctuellement, le groupe de suivi se penchera sur les modalités de mutualisation de la garantie de développement communal, pour laquelle des cas de blocage ont été identifiés. Il pourrait s’agir d’assouplissement ponctuel, à la discrétion des maires des communes bénéficiaires, sans remettre aucunement en cause le principe même de la garantie.
 
@@ -364,7 +347,6 @@ Selon l’étude menée par la FedeSCoT précitée, seulement 40 % des SCoT et 2
 [^1]: 1 AMF, enquête précitée, p. 5.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Face à l’inquiétude des élus à l’approche de la date butoir de modification des documents d’urbanisme - renforcée par les réductions d’enveloppes causées arithmétiquement par le mécanisme des PENE et des parts régionales réservées - il convient de s’interroger désormais sur l’opportunité de repousser :
 
@@ -385,7 +367,6 @@ La première liste des PENE, publiée le 9 juin 2024, représente plus de 11 870
 Cette enveloppe non limitative apparaît donc largement une fiction. Dès lors, ne serait-il pas plus pertinent et plus transparent de s’interroger à nouveau sur la pertinence d’une exclusion totale du décompte de l’artificialisation des grands projets structurants, d’envergure nationale ou européenne, a fortiori ceux dont la réalisation revêt un caractère d’urgence ? À l’heure où la nécessité de simplifier les procédures est unanimement identifiée comme une attente forte des Français, il devient difficilement défendable que la question de l’artificialisation puisse retarder l’installation d’entreprises, mais aussi d’infrastructures stratégiques ou de services publics : il n’est pas admissible, par exemple, que la construction d’un hôpital, ou même la détermination de sa localisation, soit dépendante au premier chef des enveloppes foncières artificiellement limitées par la loi Climat-résilience d’août 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 En outre, le principe même du double filtre de l’éligibilité des projets par rapport à une liste fixée dans la loi, et de l’inscription de chaque projet individuellement sur un arrêté ministériel, est source de complexité, d’allongement des délais et d’insécurité juridique, pour les collectivités comme pour les porteurs de projets et rassemble tous les ingrédients d’une compétition malsaine entre les territoires quant à leur capacité à défendre leur cause auprès des administrations centrales. Une simplification de ce mécanisme doit être envisagée.
 
@@ -400,7 +381,6 @@ Dès lors, comment concilier sobriété foncière, développement territorial, p
 Les travaux du groupe de suivi se poursuivront à l’automne 2024 et se matérialiseront par des propositions de nature législative au premier semestre 2025.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -417,7 +397,6 @@ La mise en œuvre rigide des objectifs de réduction de l’artificialisation de
 De surcroît, le rapport présente un bilan raisonné des difficultés et blocages que posent le cadre législatif et réglementaire en vigueur et son application par les services de l’État.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Il liste également, sans tabou, les pistes d’évolution pour redessiner la route vers une sobriété foncière soutenable pour tous ; certaines sont techniques, d’autres sont plus structurantes. Je laisserai au président Guislain Cambier et au rapporteur Jean-Baptiste Blanc le soin de vous les présenter.
 
@@ -432,7 +411,6 @@ Le Sénat a tenté d’apporter de la souplesse et des correctifs au travers de 
 Dans ce contexte plus que délicat, le groupe de suivi a échangé avec les acteurs qui « font le ZAN », pour recenser les difficultés persistantes, identifier les besoins et les attentes des élus locaux et cartographier les blocages normatifs. Les évolutions qu’ils vous présenteront ont été élaborées sans tabou ni volonté de faire table rase ; elles sont inspirées, je le sais, de la volonté d’engager les acteurs sur la voie étroite qui permettra de réussir le « ZAN ».
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Je tiens à les féliciter, car la tâche est loin d’être aisée. Nous sommes en effet à un moment charnière : alors que les défis écologiques sont de plus en plus prégnants, la tentation de défaire les normes environnementales n’a jamais été aussi forte. Mme la présidente Estrosi Sassone l’a rappelé, le Premier ministre s’est dit prêt, lors de sa déclaration de politique générale, à « faire évoluer de manière pragmatique et différenciée la réglementation ZAN » : pour y parvenir, il trouvera au Sénat une boîte à idées, des bonnes volontés et surtout des solutions construites avec les territoires !
 
@@ -451,7 +429,6 @@ C’est toutefois un travail au long cours, voire, si j’ose dire, une démarch
 Nous en saurons plus demain soir avec la publication du projet de loi de finances, mais je ne vous cache pas que l’équation économique du « ZAN » risque d’être difficile à établir. Aussi est-il probable que nous devions, plusieurs fois encore, sur le métier, remettre l’ouvrage…
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 M. Guislain Cambier, président du groupe de suivi des dispositions législatives et réglementaires relatives à la stratégie de réduction de l’artificialisation des sols. – Sans revenir sur sa genèse, je rappelle, à la suite de Mme la présidente Estrosi Sassone, que le Sénat a décidé, au début de l’année 2024, d’instituer un groupe de suivi des dispositions législatives et réglementaires relatives à la stratégie de réduction de l’artificialisation des sols, sous l’égide de la commission des affaires économiques, de celle de l’aménagement du territoire et du développement durable et de celle des finances. C’est un honneur d’en être le président et de travailler aux côtés de son rapporteur Jean-Baptiste Blanc, dont je salue la constante implication sur ce sujet.
 
@@ -464,7 +441,6 @@ En effet, malgré les adaptations et assouplissements permis par la loi du 20 ju
 Pour élaborer ce rapport, nous avons entendu plus de soixante-dix acteurs du « ZAN » : élus locaux, représentants de l’État et de ses opérateurs, mais aussi acteurs économiques et associatifs, urbanistes, universitaires, etc. Nous avons aussi mené, le rapporteur et moi-même, de nombreux entretiens dans un format resserré, notamment à l’occasion de nos déplacements sur le terrain. Nous avons reçu de nombreuses contributions écrites ; nous avons également adressé un questionnaire aux associations d’élus, qui l’ont relayé auprès de leurs adhérents ; nous avons enfin pu tirer profit des réponses de plus de 1 400 élus locaux à la consultation en ligne organisée sur le site du Sénat.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Au moment de ce premier point d’étape, je voudrais remercier les membres du groupe de suivi de leur esprit constructif et de leur volonté, au-delà des logiques partisanes, d’apporter des solutions pragmatiques et de l’espoir à nos élus et à nos concitoyens. Je tiens bien sûr à adresser mes remerciements aux trois présidents de commission, qui ont pris le temps d’échanger avec nous sur le sujet : leur constante vigilance nous est précieuse, car elle conforte la légitimité de nos travaux.
 
@@ -475,7 +451,6 @@ Cette démarche fait également fi du volontarisme d’élus qui, même si leur 
 Pendant ce temps, l’État a choisi la facilité : il a troqué son rôle de stratège et d’aménageur – véritable abdication – contre un rôle de comptable et de courtier. Quand nous voulons parler projets de territoires à toutes les échelles, le ministre et les préfets, eux, sortent leurs calculatrices et leurs tableurs Excel et nous répondent en pourcentages. Comment s’étonner, dès lors, de l’incompréhension et des appréhensions des élus ? Du reste, nos concitoyens commencent également à se rendre compte des implications très concrètes du « ZAN » sur le prix des logements, sur l’attractivité et l’activité économiques, sur leur cadre de vie… Et ce sont les territoires de la France dite périphérique, ceux qui ont déjà – et encore récemment – manifesté le plus leur défiance à l’égard de l’action politique – lors de la crise des gilets jaunes, mais aussi dans les urnes –, qui seront les plus affectés ! Si nous voulons éviter que le « ZAN » ne devienne le ferment de nouvelles contestations, il est de notre devoir d’entendre et de prendre au sérieux ces mécontentements pour y apporter des remèdes… Il nous faut rendre possible cet objectif !
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 M. Jean-Baptiste Blanc, rapporteur. – Face aux constats étayés qui viennent d’être présentés et qui synthétisent fidèlement les auditions et les échanges que nous avons menés, nous proposons une action en deux temps.
 
@@ -492,7 +467,6 @@ Sur ce point, le projet de loi de simplification de la vie économique va finale
 L’avenir de la loi logement est plus incertain ; il nous faudra trouver un moyen de réintroduire l’exception « ZAN » pour les communes en déficit de logement social. Face à l’urgence de la crise du logement, il faudra d’ailleurs sans doute réfléchir à des assouplissements plus globaux. Le Gouvernement semble disposé à avancer sur le sujet, ce dont je me réjouis : nous participerons naturellement à la réflexion commune.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 En ce qui concerne le long terme maintenant, pour la période après 2031, nous avons deux niveaux de réflexion.
 
@@ -511,7 +485,6 @@ Notre deuxième niveau de réflexion est sans doute plus disruptif. Jusque-là, 
 Puisque je viens de convoquer Portalis, je médite sur une maxime qu’il a rédigée : « Les lois sont faites pour les hommes, et non les hommes pour les lois ; elles doivent être adaptées au caractère, aux habitudes, à la situation du peuple pour lequel elles sont faites. […] S’il est possible, dans une institution nouvelle, de calculer les avantages que la théorie nous offre, il ne l’est pas de connaître tous les inconvénients que la pratique seule peut découvrir. » On croirait ces préceptes inspirés par une critique raisonnée du « ZAN », plus de deux siècles avant sa mise en œuvre…
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Nous avions déjà envisagé, dans la loi « ZAN 2 », de nous extraire - de manière ponctuelle - du cadre rigoureux de la loi « Climat et résilience », en sortant complètement les grands projets de l’enveloppe nationale, mais la mutualisation entre régions avait été le prix à payer pour une commission mixte paritaire conclusive. Les concessions étant le lot des régimes bicaméraux, nous nous sommes rangés à cette solution…
 
@@ -526,7 +499,6 @@ M. Christian Redon-Sarrazy. – Ce rapport rejoint le constat que le Sénat fait
 Il n’y a aucun dialogue entre l’État et les collectivités : les élus locaux se plaignent d’un État qui n’utilise que sa calculatrice et ne fournit pas un accompagnement suffisant.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Nous ne souhaitons pas remettre en cause l’objectif de lutte contre l’artificialisation, mais il nous faut proposer des avancées, y compris en termes de fiscalité. La mise en œuvre de cet objectif doit se faire avec les habitants et les élus, et en cohérence avec les priorités du pays : la réindustrialisation, le logement, la souveraineté agricole... Nous devons avoir en tête la santé des sols, mais nous ne devons pas accentuer les fractures territoriales ou sociales.
 
@@ -547,7 +519,6 @@ M. Claude Raynal, président de la commission des finances. – Le débat est vi
 Mme Nathalie Goulet. – La question de l’insuffisance de l’étude d’impact me fait m’interroger sur la raison pour laquelle nous avons été si peu nombreux à ne pas voter ce texte ! Finalement, on veut aujourd’hui mettre une rustine sur un mauvais texte ; on pourrait aussi imaginer une refonte complète de l’objectif et de la méthode.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Il y a des incohérences profondes, de principe, pour le monde rural : sans logements ni habitants, il ne peut pas y avoir de ruralité ! Il y a aussi des incohérences concrètes : je pense, par exemple, au fait que les méthaniseurs ne sont pas comptabilisés dans le « ZAN » alors que d’autres infrastructures le sont. Nous devons apporter davantage de cohérence, car ce sont toutes ces incompréhensions qui provoquent un rejet viscéral de cette stratégie dans les territoires les plus ruraux.
 
@@ -564,7 +535,6 @@ Nous avons tout fait pour rendre la territorialisation effective - avec la garan
 Nous nous interrogeons effectivement, monsieur Dantec, sur le - 50 %, mais nous ne proposons pas de l’abroger en l’état de nos réflexions. Les élus locaux ont intégré depuis longtemps la nécessité de sobriété, mais ils ne supportent plus le caractère descendant des politiques publiques, en particulier celle-là. Il faut adapter la règle au contexte territorial. Il nous faut concilier la sobriété foncière et les priorités des politiques publiques – le logement, la réindustrialisation, etc. Pour cela, nous devons faire sauter ces verrous intelligemment.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Nous n’en pouvons plus de ces trois lettres – « ZAN » – et de la manière dont les choses se mettent en place. Nous avons besoin d’outils et de financement pour accompagner les élus pour mieux aménager, densifier, construire la ville sur la ville, requalifier les friches, renaturer, protéger les terres agricoles. Je rappelle que le groupe de suivi a reçu 1 400 réponses dans le cadre de la consultation en ligne qu’il a initiée et elles vont très largement dans ce sens : une inquiétude des élus qui partagent l’objectif mais se le voient imposer par l’État sans l’accompagnement ni l’ingénierie adéquats.
 
@@ -589,7 +559,6 @@ M. Hervé Gillé. – Sur ce sujet complexe, il y a un risque d’instrumentalis
 Par ailleurs, où devons-nous placer les arbitrages ? On ne peut s’arrêter à l’échelon communal. C’est a minima le niveau intercommunal qui doit être retenu, voire des schémas de cohérence territoriale (Scot), qui couvrent 60 % du territoire. Cela permettrait un dialogue et des arbitrages collectifs. Il faut de surcroît une bonne articulation aux niveaux départemental et régional, qui doit trouver sa traduction dans les schémas régionaux d’aménagement, de développement durable et d’égalité des territoires (Sraddet), selon le principe de subsidiarité : c’est bien en partant des territoires qu’il faut appréhender la mise en œuvre du « ZAN », dont l’objectif est réaffirmé aujourd’hui. Or je ne trouve pas vraiment cela dans les conclusions du groupe de suivi.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Nous sommes néanmoins favorables à ce stade à vos conclusions, tout en réservant notre position sur le texte à venir.
 
@@ -610,7 +579,6 @@ Vous le voyez, cette réglementation « ZAN » est beaucoup plus transversale qu
 M. Jean-Baptiste Blanc, rapporteur. – Même notre collègue Dantec le dit, il faut revenir à la notion d’Enaf, qui me paraît moins complexe que l’artificialisation, mieux acceptée et comprise par les élus locaux. Cela permettrait de surcroît de lever les incertitudes concernant les bâtiments agricoles.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 La définition de l’artificialisation est beaucoup trop idéologique. Ainsi, dans le décret « nomenclature », il est spécifié que les jardins des pavillons sont considérés comme artificialisés, pour inciter les élus à faire de la subdivision parcellaire.
 
@@ -633,7 +601,6 @@ M. Sébastien Fagnen. – À l’issue des six mois de travaux du groupe de suiv
 Il s’agit non pas de faire passer le « ZAN » par pertes et profits, mais de le remettre à l’endroit avec une logique différente : nous devons partir des besoins des territoires, tout en respectant l’objectif originel.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Pour rassurer Ronan Dantec, je dirai que le garde-fou est à Matignon, puisque Michel Barnier, dans sa déclaration de politique générale, a précisé qu’il n’y aurait de remise en cause ni de la philosophie ni de l’objectif. Nous jugerons sur pièces lors de l’examen de la proposition de loi qui naîtra de nos travaux. J’en profite pour saluer le travail de notre collègue Nicole Bonnefoy sur la qualité des sols, qui nous aura été d’une grande utilité.
 
@@ -652,7 +619,6 @@ La deuxième part du constat d’une défaillance totale de l’État dans l’a
 Ma dernière question est budgétaire : si l’on veut vraiment atteindre les objectifs fixés dans la loi, que ce soit en 2031 ou en 2050, il est nécessaire de dégager des moyens plus significatifs qu’aujourd’hui. Comment faire pour concrétiser cette ambition ?
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 M. Guislain Cambier, président du groupe de suivi. – Je suis d’accord avec Grégory Blanc : je déplore que l’État n’ait pas développé de vision à long terme en matière d’aménagement du territoire. Le Gouvernement n’a effectivement dessiné aucune perspective claire depuis que nous l’y avons invité en février dernier.
 
@@ -671,7 +637,6 @@ Notre collègue a raison de souligner qu’il est indispensable d’avoir une vi
 M. Yannick Jadot. – La question éminemment politique du « ZAN » est évidemment révélatrice de nos difficultés – crise du logement, désindustrialisation, inégalité entre territoires, etc. Mais, à mesure que nous y réfléchissons, le « ZAN » est aussi devenu un bouc émissaire.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Certes, de nombreux élus ont d’ores et déjà intégré la sobriété dans leur politique d’aménagement du territoire, mais il faut reconnaître que l’artificialisation des sols n’a pas baissé. Malgré l’effondrement du logement social, la crise de l’industrie, l’affaissement des services publics dans les territoires, elle se maintient à un niveau élevé.
 
@@ -698,7 +663,6 @@ Cela étant, le « ZAN », dans sa mise en œuvre, est facteur d’injustice. En
 M. Cédric Chevalier. – Beaucoup d’élus n’ont pas attendu le « ZAN » pour s’engager dans la sobriété foncière, tout simplement parce qu’ils sont conscients des enjeux et connaissent bien leur territoire. Demain, ceux-là, s’ils ont de nouveaux projets, seront pénalisés… Le rapport tient-il compte de cette injustice ?
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Un certain nombre de clarifications sont par ailleurs nécessaires. Ainsi, une partie des décrets d’application de la loi « Climat et résilience » ont paru fin 2023, alors que le compteur était lancé depuis deux ans… Tout cela manque de cohérence.
 
@@ -723,7 +687,6 @@ Regardons les choses en face : la véritable problématique est celle du finance
 Enfin, l’acronyme « ZAN » n’est peut-être pas le bon, mais il est préférable au « zéro ambition nette », ce vers quoi nous nous orientons.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Mme Anne-Catherine Loisier. – Je vous remercie de toutes ces précisions qui permettent d’apporter des réponses aux interrogations multiples qui émergent des territoires.
 
@@ -748,14 +711,12 @@ En ce qui concerne la planification, elle aurait pu fonctionner si nous y avions
 Monsieur Salmon, vous parlez de « zéro ambition nette », mais il faut aussi éviter le « zéro assouplissement net » !
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 M. Guislain Cambier, président du groupe de suivi. – Il y avait urgence à engager ce travail du groupe de suivi, car l’horloge tourne. Nous vous avons présenté aujourd’hui le rapport, mais nous allons continuer à travailler sur le sujet. Il est nécessaire de faire preuve d’une vision plus « girondine », comme l’a dit M. Jadot, c’est-à-dire différente selon les territoires. Il faut faire confiance aux élus et fixer clairement les règles afin d’éviter les effets de bord, mais nous devons aussi rester fermes avec l’État.
 
 La commission des affaires économiques, la commission de l’aménagement du territoire et du développement durable et la commission des finances adoptent le rapport d’information et en autorisent la publication.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -786,7 +747,6 @@ Table ronde
 - Communauté urbaine de Caen la Mer : M. Joël BRUNEAU, maire de Caen et président de la communauté urbaine de Caen la Mer.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 - Table ronde
 
@@ -819,7 +779,6 @@ Table ronde
 - France industrie : M. Alexandre SAUBOT, président, et Mme Murielle JULLIEN, directrice des affaires publiques ;
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 - Groupe Airbus : MM. Florent QUEROL, directeur des relations institutionnelles d’Airbus Opérations, et Olivier MASSERET, directeur des relations institutionnelles ;
 
@@ -848,7 +807,6 @@ Table ronde
 - Fédération nationale des conseils d’architecture, d’urbanisme et d’environnement (FNCAUE) : Mme Valérie CHAROLLAIS, directrice.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 ### Mardi 21 mai 2024
 
@@ -881,7 +839,6 @@ Table ronde
 - Centre d’études et d’expertise sur les risques, la mobilité et l’aménagement (Cerema) : M. Joël AMOSSÉ, chercheur, écologue.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 ### Mardi 18 juin 2024
 
@@ -896,7 +853,6 @@ Audition commune
 - Secrétariat général à la planification écologique (SGPE) : M. Antoine PELLION, secrétaire général à la planification écologique.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 # LISTE DES CONTRIBUTIONS ÉCRITES
 

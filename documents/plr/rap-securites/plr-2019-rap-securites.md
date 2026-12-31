@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -113,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sécurités
 
@@ -127,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -154,7 +151,6 @@ Pour ce faire, et au-delà de la disponibilité dont ont fait preuve les unités
 Parallèlement, les services de police et de gendarmerie ont maintenu leur effort en matière de lutte contre la délinquance, notamment contre les atteintes volontaires à l’intégrité physique comprenant les violences intrafamiliales, avec un meilleur recensement lié à la libération de la parole des victimes et une meilleure prise en charge des faits dénoncés. La mise en place de la plateforme de signalement des violences sexuelles et sexistes (PFSVSS) permet aux victimes d’être plus aisément mise en relation avec des policiers et des gendarmes spécialement formés à ces problématiques.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 9 -->
 
 La police et la gendarmerie nationales continuent par ailleurs de s’adapter aux nouvelles formes de délinquance.
 
@@ -187,7 +183,6 @@ Au point de vue opérationnel, la création de l’office anti-stupéfiant (OFAS
 Enfin, le lancement, en fin d’année 2019, du plan quinquennal de modernisation de la gendarmerie, baptisé GEND 20.24 atteste de l’accélération de la transformation et de la volonté d’anticipation des forces.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### COMPTABILITÉ ANALYTIQUE
 
@@ -234,7 +229,6 @@ Au ministère de l'intérieur, des initiatives en matière de calcul de coûts o
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 11 -->
 
 ### OBJECTIF 3 : (P176.4/P152.4) Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
@@ -275,7 +269,6 @@ Au ministère de l'intérieur, des initiatives en matière de calcul de coûts o
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -321,7 +314,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -375,7 +367,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -455,10 +446,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 15 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 176 -->
 
 # Police nationale
 
@@ -475,7 +464,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Police nationale Programme n° 176 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -502,7 +490,6 @@ Afin de favoriser les échanges et permettre la résolution partenariale des pro
 Pour être pleinement efficace, les solutions mises en œuvre doivent s’appuyer sur les acteurs locaux (transporteurs publics, travailleurs sociaux etc.) et les professionnels de la sécurité (polices municipales, sociétés de sécurité de privée). La police nationale, déjà pleinement engagée dans cette démarche de continuum de sécurité a franchi une nouvelle étape le 11 février 2019 avec la signature d’une convention de coopération opérationnelle et d’échange d’informations entre les forces de sécurité de l’État et les entreprises de surveillance et gardiennage.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Police nationale Programme n° 176 19 -->
 
 ### Une police connectée, disponible et réactive
 
@@ -529,7 +516,6 @@ L’année 2019, marque un tournant dans la gestion d’un maintien de l’ordre
 Le service central du renseignement territorial (SCRT), composé de policiers et de gendarmes, est parvenu à fournir aux autorités des informations d'anticipation opérationnelle utiles à la préparation et à la gestion des manifestations.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### Des indicateurs d'activité maîtrisés malgré une hausse de certains phénomènes criminels
 
@@ -556,7 +542,6 @@ Les formations mises en œuvre au sein de la police nationale recherchent priori
 La mise en place de la plateforme de signalement des violences sexuelles et sexistes (PFSVSS) accessible en ligne 24h sur 24, a permis de rapprocher l’action policière des victimes. À chaque prise de contact, dans le cas où l’usager a laissé ses coordonnées et si la victime le souhaite, une fiche de signalement est rédigée en vue d’un dépôt de plainte. En 2019, cette démarche de rapprochement et de simplification de la prise en charge se trouve confortée avec la possibilité donnée aux victimes de déposer plainte en milieu hospitalier dès lors que leur État de santé ne leur permet pas de se déplacer au commissariat.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Police nationale Programme n° 176 21 -->
 
 ### L'intensification de la lutte contre l'immigration clandestine
 
@@ -577,7 +562,6 @@ Au niveau interministériel, le décloisonnement d'entités spécialisées et po
 Enfin, la police nationale a mis en place une nouvelle organisation des services de police dans trois territoires d'outre-mer : Mayotte, la Guyane et la Nouvelle-Calédonie. La réforme a permis de réunir, sous une même entité, l'ensemble des services déconcentrés actuels de police. Ainsi, depuis le 1er janvier 2020, la direction territoriale de la police nationale (DTPN) est devenue un nouveau service déconcentré de la police nationale en matière de sécurité dans ces trois territoires. Les ambitions de cette réforme sont les suivantes : renforcer l'efficacité et l'efficience opérationnelle de la police nationale en outre-mer au service d'un territoire, améliorer l'efficacité de la gouvernance territoriale, mieux valoriser l'action unifiée de la police nationale. Si cette réforme est conclusive, elle aura vocation à être étendue à l'ensemble de l'outre-mer, sous réserve d'ajustements nécessaires.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### Un effort d’équipement et d’investissement maintenu au profit de l’ensemble des forces
 
@@ -594,7 +578,6 @@ Dans un contexte social et sécuritaire dégradé, confronté à la menace du ri
 Parallèlement, la police nationale poursuit son action d’amélioration des conditions de travail et de valorisation des parcours et des carrières. Les engagements pris dans le cadre des protocoles du 11 avril 2016 et du 19 décembre 2018 ont été respectés, pour des montants respectifs de 57,9 M€ et 83,9 M€ (hors CAS pensions) auxquels s’ajoutent 5,2 M€ de mesures nouvelles, soit au total 147 M€ HCAS. Parmi les engagements forts de la police nationale, le paiement de 3,5 millions d’heures supplémentaires au profit de 30 648 agents témoigne de sa volonté de reconnaître le travail des policiers. En parallèle, la police nationale a pris des mesures visant à réduire le nombre d’heures supplémentaires générées. Au sein des services, la police nationale a mis en place des quotas annuels à ne pas dépasser. Au niveau de l’agent, l’article 56 de l’arrêté du 5 septembre 2019 portant sur l’organisation relative au temps de travail (APORTT) prévoit une limitation du cumul des heures supplémentaires du compteur « actif » en fixant un plafond de 160 heures au-delà duquel les heures sont apurées par le biais d’une indemnisation ou d’une prise de repos. Ces mesures instaurant le contrôle du cumul et l'obligation de consommer ses heures, sont de nature à favoriser le bien être des agents tout en préservant la capacité opérationnelle des services.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Police nationale Programme n° 176 23 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -635,7 +618,6 @@ Parallèlement, la police nationale poursuit son action d’amélioration des co
 ### INDICATEUR 5.1 Taux de disponibilité technique des véhicules
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -686,7 +668,6 @@ Sources des données
 Les données sont fournies par le SSMSI. Elles concernent la France entière et sont issues de la base STIC-FCE 4001 (ensemble des index) et plusieurs acteurs concourent au résultat global (police, gendarmerie). Le ministère de la justice ne participe pas à l’alimentation du STIC-FCE mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -727,7 +708,6 @@ La collecte des données, réalisée au niveau de chaque direction active de la 
 Les données concernent l’ensemble du territoire national.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 2.2 Lutte contre les filières, l'économie souterraine et les profits illicites
 
@@ -792,7 +772,6 @@ Mode de calcul :
 - indicateur 2.3.3. « Taux de signalisation papillaire » : Nombre de prélèvements papillaires "individus" effectués par les policiers / Nombre de personnes mises en cause (MEC).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 27 -->
 
 ### INDICATEUR 2.4 Recentrage des forces sur leur coeur de métier
 
@@ -852,7 +831,6 @@ Nombre d’heures consacrées aux activités hors des locaux de police / Nombre 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -889,7 +867,6 @@ L’implication technologique de la PAF, notamment en matière d’équipements 
 Enfin, 102 317 fiches de recherche sont ressorties à l’occasion des contrôles réalisés en 2019, soit une progression de +8,36 % au regard de l’année précédente (94 419). Cela témoigne de l’efficacité des contrôles aux frontières et de la forte mobilisation de l’ensemble des personnels engagés dans cette mission qui relève à la fois de la lutte contre l’immigration irrégulière et de celles menée contre le terrorisme et la criminalité transfrontière.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 29 -->
 
 La valeur des avoirs criminels saisis en 2019 fléchit légèrement par rapport à 2018 qui a été une année haute. Cette attrition est notamment due à la réorientation des services d'enquêtes vers des infractions de voie publique (mouvement revendicatifs contestataires). La mise en place de l'OFAST devrait permettre de corriger la tendance lors du prochain exercice.
 
@@ -934,7 +911,6 @@ Source des données :
 DCCRS - Nombre d’heures fonctionnaires réalisées par les compagnies de service générale des compagnies républicaines de sécurité (CRS) au profit des services de sécurité de proximité (sécurité publique et préfecture de police de Paris).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Mode de calcul :
 
@@ -989,7 +965,6 @@ Sources des données  : DCSP, DCCRS et Préfecture de Police.
 Mode de calcul  : Evolution du nombre d’infractions d’alcoolémie entre l’année A et l’année A-1 / évolution du nombre d’accidents corporels dus à l’alcool entre l’année A et l’année A-1.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 4.3 Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
@@ -1034,7 +1009,6 @@ L’indice d’efficacité du dépistage des stupéfiants a été supérieur à 
 Ces évolutions interviennent dans un contexte opérationnel marqué par la diffusion généralisée des analyses salivaires prévues par la loi du 26 janvier 2016 de modernisation de notre système de santé. Destiné à remplacer les analyses sanguines plus contraignantes en termes de procédure, le dispositif mis en place en 2017 a vocation à faciliter les actions de dépistage des forces de l’ordre.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 33 -->
 
 ### OBJECTIF 5
 
@@ -1063,7 +1037,6 @@ Service de l’achat, de l’équipement et de la logistique de la sécurité in
 En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0,48 point de plus que l’an passé. Ce taux s'explique par l'existence d'un parc de courtoisie conséquent, le recours à l'externalisation et les améliorations constantes de la gestion de la file d'attente par les SGAMI.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1126,7 +1099,6 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 35 -->
 
 <!-- tableau id=p035-t478 pages=35-36 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1185,10 +1157,8 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 37 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1237,7 +1207,6 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p038-t478 pages=38-39 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -1285,10 +1254,8 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1333,7 +1300,6 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 41 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1378,7 +1344,6 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p042-t136 pages=42 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -1417,7 +1382,6 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1461,7 +1425,6 @@ En 2019, le taux de disponibilité des véhicules s’élève à 92,77 %, soit 0
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1489,7 +1452,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1554,7 +1516,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p046-t422 pages=46 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1579,7 +1540,6 @@ En hors titre 2, le PLF 2019 qui s’élève à 1 352 816 047 € en AE et 1
 Compte tenu de cet amendement, les crédits ouverts en LFI hors titre 2 sont de 1  350 925 439 € en AE et 1 135 980 853 € en CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 47 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1616,7 +1576,6 @@ Les crédits hors titre 2 du programme 176 « Police nationale » ont été m
 - au titre du remboursement des sommes avancées pour financer les préparatifs de l’organisation du G7 en provenance du programme 307 « Administration territoriale » pour 23 301 €, du programme 216 « Conduite et pilotage des politiques de l’intérieur » pour 13 700 €, du programme 152 « Gendarmerie nationale » pour 123 985 €, du programme 161 « Sécurité civile » pour 7 557 € ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - le décret n° 2019-1283 du 3 décembre 2019 portant transfert de crédits pour le financement de la mise en place du vote électronique pour les élections professionnelles en provenance du programme 333 « Moyens mutualisés des administrations déconcentrées » pour 9 388 €en AE et CP ;
 
@@ -1665,7 +1624,6 @@ L’essentiel des crédits de fonds de concours 2019 provient principalement des
 Ce fonds de concours bénéficie de rattachements de Fonds européens pour les frontières et visas (FEV), fonds asile migration et intégration (FAMI), fonds sécurité intérieure (FSI) et de financement de l’agence Frontex.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 49 -->
 
 Les versements perçus en 2019 correspondent principalement :
 
@@ -1713,7 +1671,6 @@ En cours de gestion, le programme 176 a bénéficié du dégel partiel de la ré
 Par la loi n° 2019-1270 du 02 décembre 2019 de finances rectificative pour 2019, 35,52  M€ en AE et de 15,07 M€ en CP ont été annulés sur les crédits hors titre 2.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1755,7 +1712,6 @@ La consommation ETPT de l’année 2019 s’élève à 148 841 ETPT pour un pl
 - l'application de l'article 11 de la LPFP corrigeant le plafond d'emplois du P.176 de sa vacance frictionnelle n'a pas été mis en œuvre en LFR 2018 en raison des difficultés techniques. L’abattement appliqué en loi de règlement 2018 au titre de la vacance frictionnelle constatée entre le plafond autorisé en LFI 2018 et le plafond exécuté a dès lors été significatif, à hauteur de -1 600 ETPT. Il n’a toutefois pas pu être pris en compte dans le calcul du plafond autorisé en LFI 2019, qui était dès lors surévalué.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 51 -->
 
 #### Précisions méthodologiques :
 
@@ -1786,7 +1742,6 @@ Les mesures de transfert prévues ont été exécutées comme suit :
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le PLF pour 2019 prévoyait 1 735 créations d’emplois à périmètre constant (hors transferts et mouvements internes).
 
@@ -1823,7 +1778,6 @@ La catégorie « Services régionaux » regroupe les services interrégionaux 
 Les directions départementales de la sécurité publique et de la police aux frontières (DDSP et DDPAF), les secrétariats généraux pour l’administration de la police outre-mer, ainsi que la direction de la sécurité de proximité de l’agglomération parisienne (DSPAP) et la direction de l’ordre public et de la circulation de la préfecture de police de Paris figurent dans la catégorie « Services départementaux ».
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 53 -->
 
 La catégorie « Opérateurs » comprend les effectifs de l'institut national de police scientifique (INPS).
 
@@ -1877,7 +1831,6 @@ La catégorie « Services à l’étranger » regroupe les effectifs de la dir
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -1926,7 +1879,6 @@ La dépense relative aux allocations pour perte d'emploi s'est élevée à 13,4 
 L’écart constaté entre le montant exécuté et la prévision prévue en LFI 2019 (123 M€) est détaillé dans la partie « éléments salariaux ». Il est dû pour l’essentiel aux mesures prévues par le protocole du 19 décembre 2018 et au paiement exceptionnel d’une partie du stock des heures supplémentaires des personnels de la police nationale. Ces mesures ont fait l’objet d’une ouverture de crédits en LFR 2019.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 55 -->
 
 <!-- tableau id=p055-t141 pages=55 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1986,7 +1938,6 @@ Le GVT solde est donc de 30,67 M€, soit 0,46 % de la masse salariale hors CAS 
 Les 8 M€ mentionnés sur cette ligne correspondent aux dépenses exécutées en 2019 au titre des contentieux de l'ASA. Le montant est inférieur de 5 M€ au montant prévu en LFI 2019.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - La catégorie "Autres variations de dépenses de personnel" :
 
@@ -2027,7 +1978,6 @@ Ces coûts moyens intègrent les mesures catégorielles mises en œuvre en 2019.
 La différence entre les coûts moyens inscrits en PLF et ceux exécutés tient à la structure des entrées/sorties, à savoir la répartition des effectifs par catégorie statutaire (A, B et C) qui peut varier d'une année sur l'autre. En l'occurrence, les modifications de structure des effectifs résultant de la gestion 2019 ont généré des variations élevées des coûts d'entrée et de sortie sur les catégories d'emplois les moins importantes en termes d'effectifs (personnels techniques, ouvriers d’État, PTS).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 57 -->
 
 Concernant les personnels techniques, le coût moyen d’entrée est supérieur au coût moyen de sortie compte tenu d’entrées et sorties réalisées en cours de carrière, contrairement à d’autres catégories d’emplois comme le CEA, où les agents entrent quasiment tous sur le programme 176 en début de carrière et sortent en fin de carrière).
 
@@ -2097,10 +2047,8 @@ Les dépenses et réductions de recettes suivantes sont exclues du calcul des co
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 59 -->
 
 Le coût des mesures catégorielles s'est élevé à 147,1 M€ HCAS en 2019, dont 57,9 M€ au titre du protocole du 11 avril 2016, 83,9 M€ HCAS au titre du protocole du 19 décembre 2018 et 5,2 M€ HCAS au titre des mesures catégorielles nouvelles. Ces dernières comprennent les mesures suivantes intervenues en cours de gestion :
 
@@ -2146,7 +2094,6 @@ Les dépenses se répartissent ainsi :
 - le CESU couple 6-12 ans enregistre également une légère baisse de 1,3 % puisque 2 367 chéquiers ont été remis contre 2 399 attribués en 2018 ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - l’arbre de Noël, financé à hauteur de 2,45 M€ en AE et 2,40 M€ en CP, a bénéficié à 84 457 enfants contre 88 000 enfants en 2018 ;
 
@@ -2161,7 +2108,6 @@ Ces dépenses concernent :
 - des dépenses diverses payées pour un montant de 0,20 M€ en AE et 0,15 M€ en CP au bénéfice de la fondation Jean Moulin (FJM) : fonds de garantie pour le cautionnement du prêt au logement locatif (PALL), taxe foncière et réalisation de travaux de rénovation de l’immeuble du Kremlin-Bicêtre, prise en charge des familles des policiers blessés ou décédés en service.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 61 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2216,7 +2162,6 @@ Des dépenses ont été réalisées en 2015 et 2016 pour la préparation du proj
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Cet outil numérique mobile vise à améliorer l’efficacité et la rapidité du travail quotidien des forces de sécurité et à augmenter leur présence sur le terrain en renforçant l’efficience du contrôle. Les interrogations via cet outil numérique seront facilitées et regroupées.
 
@@ -2261,7 +2206,6 @@ L'évolution du coût s’explique par la mise à niveau du besoin d’équipeme
 Ce nouveau système d’information et de communication, notifié en 2018, vise à améliorer l’efficacité et la rapidité du traitement des appels d’urgence Police Secours, ainsi que le pilotage des interventions.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 63 -->
 
 ### PC-STORM
 
@@ -2309,7 +2253,6 @@ Ce projet, notifié courant 2018, vise à garantir la fiabilité des communicati
 Dialogue est le système d'information des ressources humaines (SIRH) ministériel qui assure la gestion administrative, la pré-liquidation de la paye, la gestion opérationnelle des RH et la gestion de la formation professionnelle des 190 000 agents du ministère, hors personnels militaires de la gendarmerie nationale. En service régulier depuis 2003, il comprend un infocentre qui assure des restitutions en effectifs et en masse salariale conformes aux besoins induits par la LOLF.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le SIRH DIALOGUE 2 a vocation à répondre à l’obsolescence programmée du SIRH DIALOGUE 1 dont la version actuelle du progiciel (HRA V5) n'est plus maintenue par l’éditeur depuis juillet 2019. Il s'appuie sur le noyau RH suite 9FPE qui répond aux référentiels réglementaires interministériels pilotés par le Centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH). Plus moderne dans sa conception, il offre aux utilisateurs une ergonomie optimisée et une IHM (interface homme / machine) plus fluide via un navigateur internet.
 
@@ -2350,7 +2293,6 @@ Parallèlement, le SIRH DIALOGUE 1 nécessite d’être maintenu en condition op
 Le SIRH DIALOGUE 2 offre aux utilisateurs une ergonomie optimisée et une IHM (interface homme / machine) plus fluide via un navigateur internet.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 65 -->
 
 ### MARCHÉS DE PARTENARIAT
 
@@ -2359,7 +2301,6 @@ Le SIRH DIALOGUE 2 offre aux utilisateurs une ergonomie optimisée et une IHM (i
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique pour 257 agents et d’un cantonnement de CRS de 155 chambres. Les bâtiments, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008 pour un coût global de 63 M€ TTC. La LOA est conclue jusqu’en 2026.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p066-t126 pages=66 lignes=AE|CP -->
 |  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
@@ -2398,7 +2339,6 @@ L’opération de Meyzieu concerne la construction d’un commissariat de police
 L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8.383 m 2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 67 -->
 
 <!-- tableau id=p067-t140 pages=67 lignes=AE|CP -->
 - **Titre** : La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
@@ -2448,7 +2388,6 @@ L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m²
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### AOT-LOA / SÉLESTAT
 
@@ -2468,7 +2407,6 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 69 -->
 
 <!-- tableau id=p069-t157 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2502,7 +2440,6 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les montants d’engagements non couverts par des paiements s’élèvent fin 2019 à 1 176 M€ contre 1 027 M€ fin 2018 (+14,5%).
 
@@ -2521,7 +2458,6 @@ Les restes à payer se ventilent entre :
 - le solde concerne les dépenses liées aux réservations de logements et aux moyens mobiles.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2561,7 +2497,6 @@ Les 16 831 ETP de la fonction « maintien de l’ordre et protection spécialis
 Les effectifs CRS, sécurité publique et préfecture de police figurent à titre indicatif sur cette action sur la base des informations issues de la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et sur la base des données du système WinSG s’agissant des CRS.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI). À Paris et dans les départements de la petite couronne, la fonction « renseignement » est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police. Dans le reste du territoire, les effectifs des services du renseignement territorial de la sécurité publique y concourent également.
 
@@ -2599,7 +2534,6 @@ La fonction « renseignement » intègre par convention la totalité des effec
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 73 -->
 
 L’action 02 « Sécurité et paix publiques » regroupe :
 
@@ -2640,7 +2574,6 @@ CRS.
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 03
 
@@ -2678,7 +2611,6 @@ L’action 03 « Sécurité routière » regroupe 6 633 ETP. Ces effectifs son
 Cette répartition indicative des effectifs est issue des données restituées par la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et des données du système WinSG s’agissant des CRS.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 75 -->
 
 <!-- tableau id=p075-t145 pages=75 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2720,7 +2652,6 @@ L’action 04 « Police des étrangers et sûreté des transports internationau
 - la sûreté des moyens de transports internationaux (aéroports, ports et trains internationaux), cette mission étant généralement attribuée aux services en charge de la lutte contre l’immigration illégale.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Ce sont principalement les effectifs de la police aux frontières, de la sécurité publique, des compagnies républicaines de sécurité et de la direction du renseignement de la préfecture de police qui concourent à cette action.
 
@@ -2747,7 +2678,6 @@ Par convention, la totalité des effectifs de la police aux frontières (PAF) es
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 77 -->
 
 ### Action 05
 
@@ -2781,7 +2711,6 @@ L’action 05 « Missions de police judiciaire et concours à la justice » re
 Par convention, la totalité des effectifs de la direction centrale de la police judiciaire (DCPJ) et de la direction de la police judiciaire de la préfecture de police sont affectés à cette action. Une partie des effectifs de la direction centrale de la sécurité publique (DCSP), de la direction de la police urbaine de proximité et de la direction de l'ordre public et de la circulation contribue également à cette action, sur la base des restitutions de la main courante informatisée. Figurent également sur cette action, les effectifs affectés à l'Institut National de Police Scientifique (INPS), établissement public administratif créé en 2005 et érigé en opérateur ainsi que les effectifs du Service Central de la Police Technique et Scientifique (SCPTS).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p078-t145 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2827,7 +2756,6 @@ Par convention, la totalité des effectifs de la direction centrale de la police
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 79 -->
 
 L’action 6 « Commandement, ressources humaines et logistique » (15 124 ETP) comprend l’ensemble des fonctions de soutien qui ont pour finalité de contribuer à la réalisation des autres actions du programme et organise autour de trois pôles (Commandement, études et coopération internationale ; Gestion des ressources humaines, formation et soutien des personnels et Gestion des moyens).
 
@@ -2894,7 +2822,6 @@ La sous-action « Gestion des moyens » concerne les activités centrées sur 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -2905,7 +2832,6 @@ Ces dépenses s’élèvent à 1 013,39 M€ en AE et 894,62 M€ en CP.
 Les dépenses se répartissent entre les dépenses de fonctionnement (catégories 31) autres que celles de personnel pour un montant de 980,91 M€ en AE et 862,15 M€ en CP et les subventions pour charges de service public (catégorie 32) pour 32,48 M€ en AE et en CP.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 81 -->
 
 - DEPENSES DE FONCTIONNEMENT COURANT DES SERVICES: 238,37 M€ EN AE ET 217,89 M€ EN CP
 
@@ -2948,7 +2874,6 @@ Les dépenses de changements de résidence sont inférieures au montant prévu.
 Pour les congés bonifiés, on constate au niveau de l’exécuté (2M€) un écart de 0,5 M€ par rapport à la prévision (2,5M€).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les frais relatifs aux déplacements et à l’hébergement liés aux missions sont supérieurs à la prévision présentée en PAP, pour 1,1 M€ en AE et 5,1 M€ en CP. Ce dépassement est lié à l’activité accrue des services en 2019.
 
@@ -2989,7 +2914,6 @@ Ces dépenses regroupent le marché d’externalisation de l’habillement, le r
 En AE, l’exécution négative s’explique par la modification du plan de facturation du marché habillement intervenu en cours d’année qui a conduit à un retrait d’engagement.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 83 -->
 
 En CP, ces dépenses regroupent notamment :
 
@@ -3054,7 +2978,6 @@ Le reste des dépenses correspond aux achats effectués par les secrétariats g�
 166 087 148 € en AE et 160 347 000 € en CP ont été dépensés en titre 3 pour la modernisation technologique et les SIC.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Il s’agit principalement des dépenses de fonctionnement, de maintenance, de mise à niveau des obsolescences du réseau de l’infrastructure nationale partageable des transmissions (INPT) avec une exécution qui s’élève à 42,82  M€ en AE et à 35,39 M€ en CP.
 
@@ -3095,7 +3018,6 @@ De plus un montant de 2,96 M€ en AE et 4,68 M€ en CP a été exécuté pou
 - SUBVENTIONS AUX ASSOCIATIONS :0,69 M€ EN AE ET 0,71 M€ EN CP
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 85 -->
 
 L’association FLAG ! a bénéficié d’une subvention de fonctionnement à un niveau fixé par convention, à savoir 16 000 € pour FLAG. Une subvention a également été versée dans le cadre d’une convention de financement à la fondation Jean Moulin, à hauteur de 30 000 €.
 
@@ -3128,7 +3050,6 @@ Ces dépenses incluent les opérations d’investissements de la direction gén�
 L’année 2019 a été marquée par la livraison des opérations de relogement des commissariats de Tourcoing et Bourgoin-Jallieu.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En AE, les principales opérations financées ont été les suivantes :
 
@@ -3159,7 +3080,6 @@ L’écart constaté entre programmation et exécution provient notamment de la 
 Le plan de renouvellement 2019 aura permis l’acquisition de 3 104 véhicules pour un montant de 65 496 974,75 € en AE et 55 308 740,90 M€ en CP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 87 -->
 
 Les crédits 2019 ont permis ainsi l’acquisition de 2 920 véhicules légers deux et quatre roues dont 126 véhicules commandés localement en outre-mer. A cela s’ajoute l’acquisition de 136 véhicules lourds (121 véhicules de maintien de l’ordre, 2 bateaux, 2 véhicules d’intervention blindés pour le RAID (PVP) et 1 dépanneuse, 2 engins lanceur d’eau, et 8 autres véhicules lourds).
 
@@ -3200,7 +3120,6 @@ Elles comprennent :
 Par ailleurs, un montant de 4,41 M€ en AE et 3,61 m€ en CP, destinés aux œuvres sociales, et principalement à la fédération sportive de la police nationale pour 3,27 M€ initialement programmé en titre 3, a été exécuté en titre 6, expliquant l’écart observé entre la prévision et la dépense constatée.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -3225,7 +3144,6 @@ Le montant consommé de 1 M€ en AE et CP correspond au versement de crédits 
 Cette opération est conduite par l’opérateur RMN-GP par le biais d’une convention de mandat, en lien avec les services du ministère de l’intérieur. Elle s’inscrit dans le cadre plus large de la rénovation du musée du Grand Palais pour un montant de 21,67 M€ HT. La date prévisionnelle de fin de l’opération est fixée à janvier 2024.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 89 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3268,7 +3186,6 @@ Cette opération est conduite par l’opérateur RMN-GP par le biais d’une con
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p090-t136 pages=90 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -3305,7 +3222,6 @@ Cette opération est conduite par l’opérateur RMN-GP par le biais d’une con
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Police nationale Programme n° 176 91 -->
 
 ## OPÉRATEURS
 
@@ -3332,7 +3248,6 @@ La modernisation de l'offre de formation initiale a été poursuivie, avec déso
 S’agissant de la formation continue, elle progresse légèrement (1 944 stagiaires, +0,9%) si on excepte la formation statutaire. Le nombre diminuant de personnels à former obligatoirement dans le cadre d’un avancement de grade emporte ainsi une contraction du nombre de JFS servies en formation continue (11 859 JFS, soit - 8,93%).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Police nationale Programme n° 176 OPÉRATEURS PLR 2019 -->
 
 A Saint Cyr, ce recul est à la fois dû à des éléments conjoncturels, notamment les mouvements sociaux dans les transports qui ont conduits à des annulations de déplacement pour des stagiaires, mais est également dû à des facteurs endogènes, au travers de la création de sessions s’adressant à un public restreint (co-développement, stages pour les préfigurateurs DPN, …).
 
@@ -3361,7 +3276,6 @@ L'ENSP poursuit la mobilisation de financements externes, notamment de l'agence 
 La Chaire de recherche « Sécurité globale : anticiper et agir » a été créée en mars 2019, conformément aux orientations du conseil d’administration de l’ENSP, en collaboration avec l’université Lyon 3 et l’université technologique de Troyes. Acte de reconnaissance du niveau d'excellence de l'école en matière de recherche, d'enseignement et de partenariat, la création de cette Chaire marque de façon concrète le rapprochement de la police nationale avec le monde universitaire. Basée sur le modèle économique du mécénat, une recherche de contributeurs financiers a été effectuée auprès de grandes entreprises privées qui en ont validé le principe pour une effectivité en 2020.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Police nationale Programme n° 176 93 -->
 
 ### Des investissements impactés par l’augmentation du nombre d’élèves officiers
 
@@ -3407,7 +3321,6 @@ En 2019, 24,052 M€ ont été versés à l'ENSP au titre de la subvention pour 
 Le programme 147 « Politique de la ville » a par ailleurs versé un transfert de 13 000 € à l’opérateur pour le financement des deux classes préparatoires intégrées pour le compte de l’agence nationale pour la cohésion sociale et l’égalité ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Police nationale Programme n° 176 OPÉRATEURS PLR 2019 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -3461,7 +3374,6 @@ En fiscalité fléchée, figurent 9 592 € reçus par l’établissement au tit
 S'agissant des charges de personnel, la différence entre la prévision de crédits (budget initial) et le montant réalisé (compte financier)  s'explique notamment par la taxe sur les salaires exécutés par l'ENSP en 2019 (950 028€) dont le montant n'est pas intégré au compte financier.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Police nationale Programme n° 176 95 -->
 
 <!-- tableau id=p095-t167 pages=95 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3522,7 +3434,6 @@ S'agissant des charges de personnel, la différence entre la prévision de créd
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Police nationale Programme n° 176 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p096-t141 pages=96 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3581,7 +3492,6 @@ S'agissant des charges de personnel, la différence entre la prévision de créd
 L'exécution d'emplois de l'ENSP s'établit à 252 ETPT. L'écart entre l'exécution d'emplois 2019 et la prévision 2019 tient essentiellement aux vacances de postes enregistrées pour le site de Cannes-Ecluse.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Police nationale Programme n° 176 97 -->
 
 ### INPS - INSTITUT NATIONAL DE POLICE SCIENTIFIQUE
 
@@ -3610,7 +3520,6 @@ Cependant, plus que le volume de dossiers traités, la caractéristique principa
 Cette évolution est la conséquence directe de la sectorisation du territoire national en 2 zones décidée par le directoire de PTS du 18 décembre 2017, confiant le traitement spécialisé de la PTS de masse aux laboratoires de police de Lyon et de Toulouse, dotés de plateformes automatisées. Des capacités analytiques ont ainsi été dégagées dans les 3 autres laboratoires de police de Lille, de Paris et de Marseille, pour recevoir des dossiers du haut du spectre. Ce processus devrait encore s’amplifier avec la décision du dernier directoire de PTS du 28 novembre 2019 qui entérine une nouvelle cartographie de sectorisation du territoire national en matière de saisines délictuelles et criminelles des laboratoires de l’INPS, dans l’attente de l’aboutissement du projet SMARTLAB (cf. infra)
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Police nationale Programme n° 176 OPÉRATEURS PLR 2019 -->
 
 #### Hors biologie
 
@@ -3635,7 +3544,6 @@ Le contrat d’objectif et de performance (COP) pour la période 2017-2019 est a
 A compter du 1er janvier 2020 et jusqu'à la mise en place du service à compétence nationale, le SCPTS exercera la tutelle unique de l'établissement public, conformément aux préconisations interministérielles sur l'exercice de la tutelle des opérateurs de l’État.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Police nationale Programme n° 176 99 -->
 
 <!-- tableau id=p099-t149 pages=99 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -3681,7 +3589,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Police nationale Programme n° 176 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p100-t141 pages=100 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -3739,7 +3646,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Police nationale Programme n° 176 101 -->
 
 <!-- tableau id=p101-t141 pages=101 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3799,7 +3705,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Police nationale Programme n° 176 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p102-t136 pages=102 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -3817,7 +3722,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2019.
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 152 -->
 
 # Gendarmerie nationale
 
@@ -3835,7 +3739,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3868,7 +3771,6 @@ En particulier, l’office central de lutte contre la délinquance itinérante (
 Les saisies d’avoirs criminels se maintiennent à un niveau élevé, soit 255,8 M€. La lutte locale contre la fraude et le travail illégal accroît également les opportunités de saisies d’avoirs criminels, grâce à l’impulsion donnée par l’office central de lutte contre le travail illégal et relayée par les 49 cellules de lutte contre le travail illégal et la fraude déjà constituées au sein des GGD.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Gendarmerie nationale Programme n° 152 105 -->
 
 Les violences volontaires sont en revanche en progression (notamment sous l’effet d’un meilleur recueil des   faits de violences intrafamiliales, lié à une libération de la parole des femmes victimes). La gendarmerie s’est organisée en conséquence pour mieux lutter contre les auteurs et accompagner les victimes. Ainsi, elle s’appuie sur un réseau de 1 740 « correspondants territoriaux prévention », de 45 brigades de prévention de la délinquance juvénile et de « référents discriminations » dans chaque département, points de contact des associations de victimes et coordonnateurs des actions des unités de terrain en la matière.
 
@@ -3887,7 +3789,6 @@ Avec l’augmentation de la population plus rapide dans les zones péri-urbaines
 Le cyberespace unifie les systèmes d’informations, auxquels les activités humaines sont devenues fortement dépendantes. Il constitue donc une nouvelle frontière de la sécurité, où la gendarmerie doit pouvoir conduire des missions de renseignement, d’enquête mais aussi de contact et de prévention. Pour cela, le réseau Cybergend poursuit sa montée en puissance et dispose maintenant de 5 000 cybergendarmes (objectif 7 000 en 2022). Ce réseau bénéficie désormais des services du nouveau plateau d’investigation sur les objets connectés permettant d’assister les enquêteurs dans leurs perquisitions numériques.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### La stratégie numérique et technologique de la gendarmerie compte des réalisations majeures, tournées vers l’amélioration de l’efficacité des gendarmes et le service à la population
 
@@ -3925,7 +3826,6 @@ Parallèlement, la gendarmerie a contribué à l’effort global assigné au min
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Gendarmerie nationale Programme n° 152 107 -->
 
 ### OBJECTIF 3 Optimiser l'emploi des forces mobiles
 
@@ -3954,7 +3854,6 @@ Parallèlement, la gendarmerie a contribué à l’effort global assigné au min
 ### INDICATEUR 6.2 Nombre de jours OPEX
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4015,7 +3914,6 @@ Sources des données
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 109 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4042,7 +3940,6 @@ S’agissant des vols à main armée avec arme à feu (VAMA), après avoir dimin
 La baisse significative des cambriolages constatée en 2018 (-8,1 %), atteignant leur plus bas niveau depuis 2012, ne se reproduit pas en 2019 (+1,6 %). À l’exception de ceux commis dans les résidences secondaires (-1,8 %), les autres lieux de commission enregistrent une hausse, notamment les cambriolages de résidences principales (+1,3 %).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -4111,7 +4008,6 @@ Direction générale de la gendarmerie nationale (DGGN), service de la transform
 Plate-forme d’identification des avoirs criminels (PIAC).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 111 -->
 
 ### INDICATEUR 2.3 Généralisation de la police technique et scientifique
 
@@ -4171,7 +4067,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 2.5 Taux d'engagement des effectifs sur le terrain
 
@@ -4232,7 +4127,6 @@ En 2019, dans un contexte sécuritaire exigeant et une forte mobilisation pour p
 En 2019, le taux d’élucidation des vols avec violence est relativement stable par rapport à 2018, ne perdant que 0,5 point, alors qu’il avait augmenté de +2,2 points en 2018. Ce niveau reste à un niveau supérieur à ceux observés de 2012 à 2017.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 113 -->
 
 Les cambriolages, qui enregistrent une hausse de +1,6 % des faits constatées en 2019, maintiennent leur élucidation à un taux compris entre 14 % et 15 %.
 
@@ -4259,7 +4153,6 @@ La valeur estimée des avoirs criminels appréhendés en 2019 par les militaires
 Cette somme est le fruit de 25 406 opérations de saisie remontées à l’administration centrale (+50,7 % par rapport à 2018). Il est à noter que le mois de décembre 2019 est le meilleur résultat mensuel réalisé par la gendarmerie depuis le début du suivi statistique en 2007, notamment grâce à trois belles opérations ayant abouti en fin d’année.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Indicateur 2.3
 
@@ -4302,7 +4195,6 @@ Le délai moyen d'intervention de nuit s’établit à 13 minutes et 20 secondes
 Ce résultat témoigne de la réactivité des militaires, depuis la prise en compte des appels par les unités et les centres opérationnels et de renseignement de la gendarmerie (CORG) jusqu’à l’intervention des personnels engagés sur le terrain.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 115 -->
 
 ### OBJECTIF 3
 
@@ -4355,7 +4247,6 @@ Les engagements les plus marquants en 2019 sont les suivants :
 - continuité de l’emploi d’EGM dans la cadre des contestations de grands projets d’infrastructure (Bure, Contournement ouest de Strasbourg ; Amassada,…) ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 - le mouvement des « gilets jaunes », débuté le 17 novembre 2018 et qui se poursuit avec des pics d’intensité variable, entraîne des engagements au maintien de l’ordre exceptionnels qui s’inscrivent dans la durée ;
 
@@ -4420,7 +4311,6 @@ Périmètre
 National (métropole, outre-mer, gendarmeries spécialisées).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 117 -->
 
 Mode de calcul
 
@@ -4475,7 +4365,6 @@ L’alcool représente 18,2 % des principales causes d’accidents corporels ou
 Au cours de l’année 2019, la gendarmerie a réalisé 8 729 766 dépistages (- 2,6 %) qui ont permis de relever 143  861 infractions (dont 90 494 délictuelles), soit une diminution de – 7,7 % par rapport à 2018.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Indicateur 4.3
 
@@ -4540,7 +4429,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN), direction des soutiens et des finances (DSF).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 119 -->
 
 ### INDICATEUR 5.3 Evolution du coût global des loyers hors caserne
 
@@ -4593,7 +4481,6 @@ Ce très bon résultat marque une inflexion vers une orientation à la baisse, a
 De manière constante et assidue, la gendarmerie s’astreint à la rationalisation des loyers.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 6
 
@@ -4650,7 +4537,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN), direction des soutiens et des finances (DSF).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 121 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4673,7 +4559,6 @@ Le maintien de cet investissement concrétise le concours apporté par la gendar
 Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sein de l’agence européenne Frontex dans le cadre de la crise migratoire affectant les frontières extérieures de l’espace Schengen. En 2019, 48 militaires de la gendarmerie ont ainsi été engagés dans les hotspots grecs, pour un total de 3 532 jours-gendarme.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4722,7 +4607,6 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 123 -->
 
 <!-- tableau id=p123-t136 pages=123 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -4767,7 +4651,6 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4806,7 +4689,6 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 125 -->
 
 <!-- tableau id=p125-t164 pages=125 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -4843,7 +4725,6 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -4887,7 +4768,6 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 127 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4939,7 +4819,6 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -4993,7 +4872,6 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 129 -->
 
 <!-- tableau id=p129-t164 pages=129 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -5023,7 +4901,6 @@ Par ailleurs, la gendarmerie nationale déploie désormais des militaires au sei
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5053,7 +4930,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 131 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5104,7 +4980,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p132-t136 pages=132 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5149,7 +5024,6 @@ Reports : 8,7 M€ en AE et 0,1 M€ en CP
 - attributions de produits et fonds de concours ouverts tardivement (arrêté du 08/03/2019) 0,1 M€ en AE et CP.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 133 -->
 
 Autres mouvements : - 55,1 M€ en AE et - 34,4 M€ en CP
 
@@ -5194,7 +5068,6 @@ Pour le hors titre 2 , 56,3 M€ (en AE et en CP) ont été rattachés au P152 a
 - 38,9 M€ au titre de la rémunération des prestations (EDF, CEA, ANDRA, BDF…).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p134-t136 pages=134 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5234,7 +5107,6 @@ La réserve de précaution a fait l’objet des mouvements suivants :
 Il est à préciser que si la réserve de précaution représente 3% des crédits de HT2, le programme s'astreint désormais à positionner cette réserve exclusivement sur un périmètre excluant les dépenses obligatoires et inéluctables. Par exemple, les loyers et les dépenses résultant d'engagements conventionnels déjà actés sont exclus du périmètre. Ainsi, la réserve de précaution est répartie sur les dépenses d'investissement (véhicules, immobilier...) et de fonctionnement courant des unités (carburant, frais de déplacement, MCO automobile, menus fournitures...). La réserve de précaution aboutit à une contraction des budgets de fonctionnement des régions de gendarmerie à hauteur de 8%. Si la réserve de précaution permet d'assurer la solidarité interministérielle, son impact n'est pas neutre sur l'activité et le quotidien des gendarmes.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 135 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5289,7 +5161,6 @@ La consommation du plafond d’emplois en 2019 est de 99 086 ETPT (cf. colonne 5
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La colonne « corrections techniques » prend en compte :
 
@@ -5336,7 +5207,6 @@ La prise en compte des transferts porte le solde de l’ensemble des flux d’en
 Les sorties ont été globalement plus nombreuses que prévu, essentiellement sur la catégorie d'emploi des sous-officiers. Cette dernière, composée non seulement des sous-officiers de gendarmerie mais également des sous-officiers du corps de soutien technique et administratif de la gendarmerie nationale, a fait l’objet de radiations des cadres plus nombreuses que prévu ainsi que de départs vers des positions de non activité ou de service détaché plus importants qu’envisagé.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 137 -->
 
 En revanche, la catégorie d’emploi des volontaires présente de moindres sorties que prévu dans le PAP 2019, confirmant ainsi la tendance observée en 2018. Toutefois, postérieurement à l’élaboration du PAP 2019 et pour tenir compte des écarts constatés, un nouveau référentiel statistique sur les départs de cette population a été mis en place pour la préparation de la gestion 2019.
 
@@ -5376,7 +5246,6 @@ Dans la ligne « Autres » relative à la réalisation 2019 exprimée en ETPT fi
 - des unités judiciaires à vocation nationale (offices centraux et pôle judiciaire de la gendarmerie nationale) : 853 ETPT ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - des unités organiquement rattachées à la gendarmerie des transports aériens : 1 023 ETPT ;
 
@@ -5429,7 +5298,6 @@ Nombre d’apprentis pour l’année scolaire 2018-2019 :  280
 Au 30 septembre 2018, 280 contrats d’apprentissage étaient signés. Au 30 septembre 2019, leur nombre s’élevait à 299. Pour l’année 2019, les apprentis représentent 313 ETPT.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 139 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -5486,7 +5354,6 @@ Dans la rubrique « Cotisations et contributions sociales », les taux appliqu
 - contribution employeur ouvriers de l’État pour le FSPOEIE : 35,01 %.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p140-t141 pages=140 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5540,7 +5407,6 @@ La ligne « Autres »  de la rubrique « Débasage de dépenses au profil at
 - le resoclage des dépenses sous enveloppe (RO, IJAT, OPEX et PRE) (+58,36 M€).
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 141 -->
 
 La ligne « Autres » de la catégorie « Rebasage de dépenses au profil atypique » d’un montant de 88,8 M€ comprend :
 
@@ -5597,7 +5463,6 @@ Le GVT négatif est valorisé à – 69,64 M€. Il résulte principalement du r
 Le GVT solde est valorisé à – 13,05 M€.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p142-t136 pages=142 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5623,7 +5488,6 @@ Les coûts de la catégorie « ouvriers d’État » comprennent la contributi
 Les coûts moyens des personnels civils présentés dans les tableaux supra concernent exclusivement les fonctionnaires titulaires, hors effectifs de la police nationale relevant budgétairement du P152.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 143 -->
 
 <!-- tableau id=p143-t161 pages=143 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5659,7 +5523,6 @@ Les coûts moyens des personnels civils présentés dans les tableaux supra conc
 106,2 M€ ont été dépensés pour les mesures catégorielles statutaires, indiciaires et indemnitaires contre 50 M€ prévus dans le PAP 2019.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L’écart entre la prévision inscrite dans le PAP 2019 et l’exécution découle de la mise en œuvre de la transposition du protocole d’accord du 19 décembre 2018 (+15 M€ par amendement adopté lors du vote de la LFI 2019 et +40,4 M€ en loi de finances rectificative du 2 décembre 2019), de la mise à jour des montants des mesures du protocole du 11 avril 2016 (évolution des effectifs), de la mise en œuvre du plan d’amélioration de la condition des sous-officiers du CSTAGN (mesure remplaçant l’assimilation du corps à la catégorie B telle que prévu initialement dans le protocole du 11 avril 2016) et du décalage au 1er septembre 2019 de la mise en œuvre du réexamen de l’IFSE pour les personnels civils (personnels administratifs et ingénieurs SIC).
 
@@ -5680,7 +5543,6 @@ Au titre de l’action sociale, le programme porte :
 - 93 004 € au titre des frais d’obsèques.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 145 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5735,7 +5597,6 @@ Le projet initial "Néogend" s'étalait sur la période 2016 à 2020. A l'avenir
 Son coût initial était de 62,43 M€. La gestion en a porté le coût à 62,93 M€. Le coût complémentaire du projet devrait avoisiner les 71 M€ et permettrait de prendre en charge un renouvellement sur trois ans, un passage à un forfait 4G contenant plus de data et une extension du périmètre des gendarmes bénéficiaires de Néogend (de 60 à 100 000 environ). A cela, il faut ajouter 4 M€ au titre 2 de plus que les années précédentes à compter de 2021. Au total, le coût global réactualisé du projet est estimé à 140,01 M€.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Il est à noter que les marchés n'ayant pas encore été arrêtés, les données chiffrées avancées dans les prévisions sont susceptibles d'être modifiées lors du prochain projet de loi de finances.
 
@@ -5786,7 +5647,6 @@ L'évolution du coût total est liée au report d'une année de la date de mise 
 NB : Le traitement comptable d'arrondi introduit en 2020 peut entraîner a posteriori des modifications marginales de données des RAP et des PAP.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 147 -->
 
 ### GAINS DU PROJET
 
@@ -5838,7 +5698,6 @@ Partenaire : SAS Claude Decaen ;
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### AOT-LOA / AOT DE CHÂTEAUROUX – CONSTRUCTION DE LOGEMENTS ET D’HÉBERGEMENTS AU PROFIT DES UNITÉS DU GROUPEMENT DE GENDARMERIE DÉPARTEMENTALE
 
@@ -5884,7 +5743,6 @@ Partenaire : SA HLM ERILIA ;
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 149 -->
 
 <!-- tableau id=p149-t126 pages=149 lignes=AE|CP -->
 |  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
@@ -5929,7 +5787,6 @@ Partenaire : DEXIA ;
 Cette AOT concerne une caserne comprenant notamment le groupe de commandement de la compagnie de gendarmerie et de ses unités subordonnées (brigade territoriale, brigade de recherches, brigade motorisée, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires), la construction de logements (67 logements et 24 hébergements pour les gendarmes adjoints volontaires), des zones de bureaux et de locaux techniques (garage, magasins de stockage, station de carburants, station de lavage, stationnement, soute à munitions, chenil).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Date de signature des documents contractuels : 24 mars 2010 ;
 
@@ -5971,7 +5828,6 @@ Partenaire : Sathonay Camp Services SAS ;
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 151 -->
 
 <!-- tableau id=p151-t126 pages=151 lignes=AE|CP -->
 |  |  | 2017 et avant › Prévision | 2017 et avant › Exécution | 2018 › Prévision | 2018 › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2021 › Prévision | 2022 et après › Prévision |
@@ -5985,7 +5841,6 @@ Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p152-t157 pages=152 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6019,7 +5874,6 @@ Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 153 -->
 
 Il est à noter que le montant du reste à payer qui ressort ne prend pas en compte les avances engagées en fin d'année par le programme. La prise en compte de ces avances réduit le reste à payer à hauteur de 1 687 030 823 € constitués comme suite :
 
@@ -6058,12 +5912,10 @@ Le paiement du reste à payer à fin 2019 devrait s'échelonner comme suit :
 - 35 % en 2023 et après soit 585,9 M€.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 155 -->
 
 ### Action 01
 
@@ -6106,7 +5958,6 @@ Aucune dépense HT2 n’a été exécutée sur cette action. La consommation aff
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -6144,7 +5995,6 @@ L’action n° 02 regroupe les dépenses de personnels concourant aux missions d
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 157 -->
 
 ### Action 03
 
@@ -6182,7 +6032,6 @@ L’action n° 03 regroupe les dépenses de personnels concourant aux missions d
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 04
 
@@ -6240,7 +6089,6 @@ L’action n° 04 regroupe les dépenses de personnels concourant aux missions d
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 159 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -6271,7 +6119,6 @@ Par rapport à la prévision du projet annuel de performance de 65,30 M€ en AE
 L’écart avec la dépense, de -1,58 M€ en AE et de -2 M€ en CP, s’explique par la régulation opérée sur l’activité de la réserve opérationnelle.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Changement de résidence (37,97 M€ en AE et 38,12 M€ en CP)
 
@@ -6320,7 +6167,6 @@ La prévision du projet annuel de performance était de 54,42 M€ en AE et en C
 Ce surcoût s’explique aussi par la hausse des tarifs du carburant et a pu être financé par un redéploiement de crédits depuis les activités déplacements et changements de résidence.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 161 -->
 
 ### ÉQUIPEMENT (54,08 M€ en AE et 100,1 M€ en CP)
 
@@ -6365,7 +6211,6 @@ La prévision du projet annuel de performance était de 41,8 M€ en AE et 62,16
 La prévision du projet annuel de performance était de 27,68 M€ en AE et 11,46 M€ en CP. L'écart de -20,02 M€ en AE et - 3,95 M€ en CP s’explique par un basculement vers les crédits d’investissement SIC.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Applications T3 (2,42 M€ en AE et 2,98 M€ en CP)
 
@@ -6412,7 +6257,6 @@ La prévision du projet annuel de performance prévoyait une consommation de 17,
 La dépense de carburant des hélicoptères s’élève à 3,15 M€ en AE et en CP pour une prévision en projet annuel de performance de 2,82 M€ en AE et CP. Le niveau de consommation s’explique par une hausse des prix du carburéacteur.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 163 -->
 
 ### Maintien en condition opérationnelle aéronautique (20,51 M€ en AE et 19,39 M€ en CP)
 
@@ -6459,7 +6303,6 @@ La prévision du projet annuel de performance était de 0 M€ en CP. L’écart
 La prévision du projet annuel de performance était de 0 M€ en CP. L’écart s’explique par un rééquilibrage entre les titres au sein des dépenses SIC entre les différents postes de dépense.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### IMMOBILIER (89,25 M€ en AE et 99,68 M€ en CP)
 
@@ -6502,7 +6345,6 @@ Cette dépense correspond aux subventions d’investissement accordées aux coll
 Le coût de référence utilisé pour le calcul de la subvention est le coût-plafond de l’EUL. Cet EUL correspond à un logement nu pour 75 % et à une quote-part de locaux de service et techniques pour 25 %. Il est compté un EUL par gendarme d'active et un EUL par fraction de trois gendarmes adjoints volontaires. Ce coût-plafonds est revalorisé trimestriellement selon l’indice INSEE du coût de la construction (ICC). L'autorisation d'engagement correspond au montant de subvention attribué à la collectivité territoriale, sur demande de celle-ci, avant le début des travaux.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 165 -->
 
 L’autorisation revêt un caractère définitif. Les crédits de paiement correspondent au paiement des engagements antérieurs à 2019. Les modalités de paiement peuvent prendre deux formes. La première est un paiement en deux fractions : les deux tiers sont réglés à la mise hors d’eau des bâtiments et le tiers restant à la livraison. La seconde est un paiement global à la livraison.
 
@@ -6528,7 +6370,6 @@ L’action n° 05 regroupe l’ensemble des dépenses de personnel relatives aux
 Les dépenses de personnel font l’objet d’une ventilation sur l’ensemble des actions du programme.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p166-t145 pages=166 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6549,7 +6390,6 @@ Les dépenses de personnel font l’objet d’une ventilation sur l’ensemble d
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 167 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -6565,7 +6405,6 @@ Les dépenses de personnel font l’objet d’une ventilation sur l’ensemble d
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PROGRAMME 207 -->
 
 # Sécurité et éducation routières
 
@@ -6583,7 +6422,6 @@ Les dépenses de personnel font l’objet d’une ventilation sur l’ensemble d
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et éducation routières Programme n° 207 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6618,7 +6456,6 @@ Le CISR du 9 janvier 2018 a retenu 18 mesures qui s’articulent notamment autou
 - Mieux faire respecter l’interdiction de la tenue en main du téléphone pendant la conduite : la conversation téléphonique est la cause d’un accident corporel sur 10. Désormais, les forces de l’ordre peuvent retenir le permis de conduire d’une personne sanctionnée pour conduite avec usage de téléphone tenu en main dès lors qu’en même temps est commise une infraction menaçant la vie d’autrui.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Sécurité et éducation routières Programme n° 207 171 -->
 
 - Protéger les piétons : en 2019, on déplore 472 décès de piétons. La mortalité des piétons et le vieillissement de la population nécessitent une adaptation des infrastructures routières. Ainsi, la visibilité des piétons pourra être améliorée en aménageant les abords immédiats des passages piétons, notamment par la matérialisation d’une ligne d’effet des passages piétons en amont de ceux-ci qui indique aux véhicules l’endroit où ils doivent s’arrêter. La protection des piétons mal ou non-voyants sera renforcée par une optimisation des dispositifs sonores ou tactiles associés aux feux-rouges.
 
@@ -6643,7 +6480,6 @@ Au niveau local, la mobilisation s’effectue sous la responsabilité du préfet
 La sécurité routière concerne chacun : automobilistes, professionnels, jeunes, seniors, piétons, usagers de deux-roues motorisés ou non, … le grand public dans son ensemble. Aussi, en 2019, la communication de la Sécurité routière s’est-elle efforcée, d’une part, de parler au plus grand nombre avec des campagnes importantes sur les risques majeurs tels que l’alcool, le smartphone en conduisant, les routes du quotidien et, d’autre part, de s’adresser à des populations cibles telles que les motards (l’équipement airbag, la trajectoire de sécurité) ou les jeunes (organisation de leur retour de soirée avec « Sam, celui qui conduit, c’est celui qui ne boit pas »).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et éducation routières Programme n° 207 BILAN STRATÉGIQUE PLR 2019 -->
 
 Les entreprises sont également mobilisées contre le risque routier professionnel : chaque année, les accidents routiers professionnels (qu’ils soient effectués lors de trajet professionnel ou liés à des déplacements des missions professionnelles occasionnelles) sont la première cause de mortalité au travail et représentent 15 % de la mortalité routière. En 2018, ce sont 482 (contre 480 en 2017) personnes qui ont été tuées lors d’un déplacement lié au travail dont 335 (346 en 2017) lors d’un trajet domicile-travail et 147 (134 en 2017) lors d’un déplacement réalisé dans l’exercice d’une mission professionnelle. Dans le cadre de sa politique de sensibilisation du monde professionnel à ce risque, la délégation à la sécurité routière (DSR) a mobilisé à ce jour plus de 1 400 entreprises représentant plus de 3,2 millions de salariés autour de l’Appel national « 7 engagements pour une route plus sûre ». La Sécurité routière anime cette communauté et incite tous les employeurs à organiser des temps forts, notamment à l’occasion des Journées annuelles de la sécurité routière au travail. Parallèlement, depuis le 1er janvier 2017, les employeurs sont tenus de désigner tout conducteur, salarié ou non, auteur d’une infraction routière commise au moyen d’un de leurs véhicules d’entreprise et sont sanctionnés d’une amende le cas échéant si cette désignation n’est pas formalisée.
 
@@ -6671,7 +6507,6 @@ Les résultats définitifs seront connus au printemps 2020 et déclinés selon l
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 173 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6720,7 +6555,6 @@ Depuis 2010, la mortalité routière a baissé de 18,9 %, soit 753 vies épargn�
 La mortalité automobiliste est en baisse en 2019 (-1 % soit 16 tués de moins), essentiellement dû à une baisse de la mortalité des seniors (65 ans et plus) en agglomération (-21 tués). La mortalité motocycliste est en baisse (-2 %), soit 14 motocyclistes tués de moins qu’en 2018. La mortalité cyclomotoriste est, quant à elle, relativement stable en 2019, confirmant la forte baisse par rapport à 2010 (-46 %). La mortalité cycliste continue sa hausse (+5 % par rapport à
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 2018 et +25 % par rapport à 2010). Elle est en hausse en agglomération chez les 65-74 ans et hors agglomération chez les 55-64 ans. En 2019, 8 tués sur des engins de déplacement personnel (EDP) motorisés ont été comptabilisés. La mortalité piétonne est stable à un niveau équivalent à 2015 (472 piétons tués, dont 3 usagers d’EDP non motorisé). Elle reste en forte hausse chez les 75 ans et plus, en et hors agglomération.
 
@@ -6749,7 +6583,6 @@ Les conducteurs novices sont généralement considérés comme les personnes les
 A ce stade de l’exercice, il n’est pas possible de fournir une estimation qui sera disponible en mai 2020.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 175 -->
 
 ### OBJECTIF 2
 
@@ -6798,7 +6631,6 @@ Le dénominateur (nombre de permis) correspond au nombre de permis de catégorie
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6809,7 +6641,6 @@ La réduction des délais de passage à l’examen pratique du permis de conduir
 Depuis 2018, une évolution réglementaire est intervenue modifiant le calcul du délai d’attente puisque désormais un candidat ayant échoué à l’examen pratique peut se représenter à l’épreuve au bout de 2 jours et non plus de 7 comme auparavant. Ainsi à partir de 2018, les valeurs communiquées sont calculées en prenant compte de cette nouvelle réglementation.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 177 -->
 
 Par ailleurs, depuis la promulgation de la loi d’orientation des mobilités du 24 décembre 2019, le délai médian est désormais retenu comme indicateur de référence en lieu et place du délai moyen. Le délai médian est celui en dessous duquel la moitié des candidats attend une place d’examen après un échec à l’épreuve pratique du permis de conduire. Ce délai médian qui était de 42 jours en 2018 est inchangé en 2019.
 
@@ -6826,7 +6657,6 @@ Le montant des dépenses prises en compte est en hausse par rapport à 2018 (+2,
 Par ailleurs, le nombre de permis toutes catégories délivrés est en légère augmentation par rapport à 2018 (+1,2%) ainsi que le taux de réussite constaté du permis B (passant de 57,71% en janvier 2018 à 58,3% en janvier 2019).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -6869,7 +6699,6 @@ Par ailleurs, le nombre de permis toutes catégories délivrés est en légère 
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 179 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6904,7 +6733,6 @@ Par ailleurs, le nombre de permis toutes catégories délivrés est en légère 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -6942,7 +6770,6 @@ Par ailleurs, le nombre de permis toutes catégories délivrés est en légère 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 181 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6987,7 +6814,6 @@ Par ailleurs, le nombre de permis toutes catégories délivrés est en légère 
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p182-t136 pages=182 -->
 - **Titre** : ARRÊTÉS DE REPORT DE TRANCHES FONCTIONNELLES
@@ -7016,7 +6842,6 @@ Par ailleurs, le nombre de permis toutes catégories délivrés est en légère 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 183 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7061,7 +6886,6 @@ Le montant des crédits hors titre 2 votés en loi de finances initiale a ainsi 
 Deux amendements ont été adoptés lors de l’examen du projet de loi de finances. L’un, à hauteur de 573 071 €, consacré au fonctionnement des cellules d’éducation routière, et l’autre, pour -254 015 €, au titre du paiement des intérêts aux organismes bancaires partenaires.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7099,7 +6923,6 @@ Les crédits de la réserve de précaution initiale se sont élevés à 1,28 M�
 Les crédits de la réserve de précaution ont été annulés par le décret n° 2019-1277 du 3 décembre 2019 portant répartition des crédits ouverts et annulés par la loi n° 2019-1270 du 2 décembre 2019 de finances rectificative pour 2019.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 185 -->
 
 <!-- tableau id=p185-t157 pages=185 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7133,7 +6956,6 @@ Les crédits de la réserve de précaution ont été annulés par le décret n°
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les engagements non couverts par des paiements fin 2019 sont estimés à 7,99 M€. Ils étaient de 7,54 M€ fin 2018.
 
@@ -7154,7 +6976,6 @@ Ces restes à payer se ventilent ainsi :
 Ils seront réglés en 2020 et 2021.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 187 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7197,7 +7018,6 @@ Après correction, le montant des dépenses de fonctionnement autres que celles 
 Lors de la phase de budgétisation, la distinction entre les différents types d’études (administration centrale ou réseau scientifique et technique, titre 3 ou titre 6) n’est pas toujours possible a priori. Dès lors, en cours d’exécution, la répartition des crédits entre nature de la dépense ou type d’étude évolue.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Observatoires et études : 317 992 € en AE et 341 399 € en CP
 
@@ -7242,7 +7062,6 @@ Ce poste permet la prise en charge des dépenses suivantes :
 - les dépenses de formation spécifiques à la sécurité routière pour les agents de l’administration centrale.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 189 -->
 
 #### Dépenses de fonctionnement liées à la politique publique du programme : 472 779 € en AE et 479 364 € en CP
 
@@ -7283,7 +7102,6 @@ Plusieurs études menées dans le cadre de l’appel à projets de 2019 ont éga
 Après correction, les dépenses d’investissement relevant de l’action 01 s’élèvent à 25 219 € en CP. Elles correspondent à l’acquisition de deux véhicules.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -7333,7 +7151,6 @@ Face à la persistance du sentiment d’insécurité et à la montée des incivi
 - en proposant « un nouvel idéal » d’usage de la route ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 191 -->
 
 - en renforçant la stratégie de la communication-solution ;
 
@@ -7378,7 +7195,6 @@ Les principales manifestations auxquelles la DSR a participé ont été les suiv
 - les présences de « Sam » sur des concerts et festivals pour sensibiliser les jeunes à organiser leur retour en toute sécurité (Solidays) ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - une présence événementielle de la Sécurité routière au Salon des seniors, au salon Kidexpo (familles et enfants) avec la mascotte Elliot le pilote, au salon des premiers secours « Secours et vous », au Grand prix de France moto au Mans ;
 
@@ -7421,7 +7237,6 @@ Des services déconcentrés ou régionaux sont chargés par la DSR de promouvoir
 Les préfectures de la Charente-Maritime et du Cher ont ainsi reçu 58 200 € en AE et CP pour représenter la sécurité routière aux Francofolies de la Rochelle et au Printemps de Bourges conformément à la loi de finances adoptée par le Parlement.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 193 -->
 
 En 2019, une délégation a également été effectuée au profit de la région Bretagne pour financer l’opération intitulée « la Route se partage ». Cette opération organisée dans le cadre du Tour de France a été initiée pour répondre à une attente forte des cyclistes, dans le domaine de la sécurité routière. Elle invite les conducteurs de véhicules motorisés et les cyclistes à modifier leurs comportements pour un respect mutuel entre tous les usagers de la route. Présente dans différentes compétitions cyclistes (tour de Bretagne, championnat de France et tour de France), cette opération bénéficie d’une exposition importante.
 
@@ -7460,7 +7275,6 @@ Après rationalisation au niveau national des critères d’octroi, des subventi
 Après corrections, les dépenses d’investissement relevant de l’action 02 s’élèvent à 78 955 € en AE et 74 046 € en CP. Elles correspondent à l’achat de matériel comme les simulateurs de conduite pour la mise en œuvre des plans départementaux d’actions de sécurité routière. Dans le cadre d’un dispositif de maison de sécurité itinérante, une semi-remorque aménagée et accessible aux personnes à mobilité réduite a également été financée.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 03
 
@@ -7501,7 +7315,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptab
 Après corrections et hors AENE, le montant des dépenses de fonctionnement relevant en réalité de l’action 03 est de 13 578 896 € en AE et de 13 868 714 € en CP:
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 195 -->
 
 ### Examen du permis de conduire : 9 601 686 € en AE et 9 053 544 € en CP
 
@@ -7546,7 +7359,6 @@ En 2019, 7 DPCSR et 42 IPCSR ont suivi cette formation initiale.
 Le coût moyen de la formation initiale pour un DPCSR est de 35 399 € et pour un IPCSR de 31 572 €. Ces coûts n’intègrent pas les frais de déplacement des stagiaires qui sont comptabilisés ci-dessus dans les frais de déplacement des cellules éducation routière des services déconcentrés d’affectation.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 #### Formation continue des personnels des services déconcentrés : 298 121 € en AE et 704 265 € en CP
 
@@ -7587,7 +7399,6 @@ Les dépenses relatives à la construction et à la rénovation des centres d’
 Dans le cadre du suivi des applications informatiques AURIGE et APEP, des dépenses d’investissement ont été effectuées pour 431 957 € en AE et 431 680 € en CP.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 197 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -7634,7 +7445,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p198-t284 pages=198 -->
 - **Titre** : Les centres concernés par les dépenses présentées ci-dessus figurent dans le tableau ci-après.
@@ -7674,7 +7484,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 199 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -7710,7 +7519,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PROGRAMME 161 -->
 
 # Sécurité civile
 
@@ -7729,7 +7537,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7760,7 +7567,6 @@ En revanche, la flotte d’avions bombardiers d’eau Tracker a connu une série
 S’agissant des hélicoptères de la sécurité civile, l’année 2019 a été marquée par une baisse sensible de l’activité aérienne par rapport à l’année précédente : 20 530 missions (-6,1 %), 15 702 secours (-8,2 %) et 15 942 heures de vol (-5,6 %). Si l’année 2019 affiche une diminution des sollicitations secours, une partie non négligeable de cette baisse d’activité résulte des indisponibilités sur les aéronefs, suite à un incident survenu en Martinique. Cet incident et l’indisponibilité de l’appareil a conduit à des fermetures de bases pendant la saison estivale. En outre, une situation logistique difficile, liée à un défaut majeur de performance du principal fournisseur, s’est traduite par une augmentation sensible (de 2 à 3 semaines en moyenne) des temps de réalisation des visites de contrôle (visites des 800 heures de vol) ce qui a contribué à augmenter l’indisponibilité des hélicoptères.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Programme n° 161 Sécurité civile 203 -->
 
 Sur le territoire national et à l’étranger, le Groupement des moyens nationaux terrestres (GMNT) est intervenu en 2019 sur tous types de catastrophes naturelles. Les opérations sont en hausse par rapport à 2018 et représentent un total de plus de 43 000 h/j soit près d’un quart des sapeurs-sauveteurs (FORMISC) engagés en mission opérationnelle. Cela représente environ 80 missions opérationnelles inopinées.
 
@@ -7791,7 +7597,6 @@ Plusieurs grands projets relevant des politiques d’anticipation, de préparati
 - Le déploiement des sirènes s’est poursuivi en 2019 avec près de 2 000 sirènes installées et raccordées à la fin de l’année. L’année 2019 a également été l’occasion de relancer le déploiement du SAIP outre-mer (études réalisées dans les Antilles et à Mayotte) dans une perspective de déploiement en 2020 ;
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 BILAN STRATÉGIQUE PLR 2019 -->
 
 - Enfin, d’autres vecteurs d’alerte et d’information existent comme l’utilisation des réseaux sociaux ou encore la mise en œuvre de conventions signées par le ministère de l’Intérieur avec Radio France et France Télévisions prévoyant, en cas de crise, la diffusion des messages d’alerte et d’information des autorités publiques ;
 
@@ -7830,7 +7635,6 @@ La DGSCGC a poursuivi son action de soutien de l’action des sapeurs-pompiers e
 S’agissant des sapeurs-pompiers volontaires, l’année 2019 a été marquée par la mise en œuvre d'une vingtaine des 37 mesures du plan d’action 2019-2021 pour le volontariat. Parmi ces mesures figurent notamment celles relatives à la féminisation des effectifs, à l'engagement différencié qui permet aux sapeurs-pompiers volontaires de n'exercer qu'un seul type de missions, ainsi qu'un important travail avec la Commission européenne afin de préserver le volontariat, socle de notre modèle de sécurité civile.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Programme n° 161 Sécurité civile 205 -->
 
 L’année 2019 a également été la seconde année de mise en œuvre effective de la nouvelle prestation de fidélisation et de reconnaissance (NPFR), dispositif auquel le ministère a participé financièrement à hauteur de 50 %.
 
@@ -7867,7 +7671,6 @@ La DGSCGC poursuit également une action internationale renforcée, qui permet d
 ### INDICATEUR 4.1 Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7923,7 +7726,6 @@ Malgré ces conditions particulièrement défavorables, le danger a été concen
 La valeur du sous-indicateur relatif à la proportion de feux rapidement traités, ayant parcouru moins de 5 ha, est élevée puisqu’elle s’établit à 91,5% malgré les conditions particulièrement défavorables. Ce résultat est en partie dû à la concentration des dangers sur un secteur relativement restreint permettant une application cohérente de la doctrine de lutte.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 207 -->
 
 #### Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne « saison feux » :
 
@@ -7989,7 +7791,6 @@ Numérateur  : Nombre d’alertes tenues
 Dénominateur  : Nombre d’alertes demandées
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8042,7 +7843,6 @@ Mode de calcul :
 - variation de stock (ajustement comptable de fin d’année).
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 209 -->
 
 L’objectif de l’indicateur montre la volonté du service à remplir sa mission de collecte tout en réduisant les stocks afin de garantir la sécurité des populations et du personnel du service de déminage. Mais la destruction est surtout fonction de la disponibilité des sites de destruction du ministère des armées et des aléas météorologiques.
 
@@ -8098,7 +7898,6 @@ Sur les 1 877 interventions, hors aéroports parisiens, entre le 1 er janvier e
 Le faible écart par rapport à la cible montre le maintien de la performance atteint jusque-là.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 4
 
@@ -8123,7 +7922,6 @@ Source des données : Recensement des données par la direction des sapeurs-pomp
 Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2019, 91 SIS sont raccordés à l'INPT, pour un taux d'adhésion de 97,70 %. Une fin de déploiement en métropole est prévue en 2021 pour les derniers départements.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 211 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8170,7 +7968,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2019, 91 SIS 
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8209,7 +8006,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2019, 91 SIS 
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 213 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -8252,7 +8048,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2019, 91 SIS 
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8298,7 +8093,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2019, 91 SIS 
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 215 -->
 
 <!-- tableau id=p215-t136 pages=215 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -8348,7 +8142,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2019, 91 SIS 
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p216-t136 pages=216 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -8368,7 +8161,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2019, 91 SIS 
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 217 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8406,7 +8198,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8449,7 +8240,6 @@ Aucun amendement n'est venu impacter les crédits de titre 2.
 S'agissant des crédits hors titre 2, l'amendement numéro II-15 de l'assemblée nationale a minoré les crédits de 1 654 794 €. Cet amendement visait à tirer les conséquences sur la mission "Sécurités" des décisions annoncées lors du rendez-vous salarial du 18 juin 2018, concernant d’une part la revalorisation des indemnités kilométriques et d’autre part la revalorisation des barèmes des frais de nuitée.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 219 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -8500,7 +8290,6 @@ Sur le titre HT2, les fonds de concours s’élèvent à 16 401 720 € dont :
 - 136 142 € de participations contractuelles au financement de divers travaux d’équipement (P161-investissement) ;
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - 140 474 € de participation diverses à l’acquisition des moyens et au fonctionnement des services opérationnels de la sécurité civile ;
 
@@ -8552,7 +8341,6 @@ L’exonération de gel a porté sur des lignes ne comportant que des dépenses 
 - La modernisation de l’INPT a aussi été exonérée de gel afin d’éviter de pénaliser les autres programmes contributeurs.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 221 -->
 
 Pour les crédits hors-titre 2, une demande de dégel totale a été formulée lors du CRG 2 (6 293 579 € en AE et 8 673 992 € en CP). La demande a été satisfaite.
 
@@ -8600,7 +8388,6 @@ Cette levée de la réserve de précaution a été  mobilisée pour satisfaire 
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Précisions méthodologiques
 
@@ -8650,7 +8437,6 @@ La répartition des départs à la retraite par rapport aux prévisions est la s
 S’agissant des primo recrutements, 254 personnels sont concernés, principalement chez les personnels militaires au titre des recrutements des volontaires de l’armée de terre. Pour les personnels administratifs et techniques, ces recrutements correspondent aux entrées suite à la réussite d’un concours ou des recrutements de contractuels.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 223 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -8692,7 +8478,6 @@ La répartition par catégorie d’emplois au sein de chaque action est la suiva
 - l’action 14 « Fonctionnement, soutien et logistique » comprend 67 ETPT dont 35 personnels administratifs, 20 personnels techniques, 9 personnels militaires, 2 ouvriers d’État et 1 personnel de la catégorie « Hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -8735,7 +8520,6 @@ Pour mémoire, les taux de cotisations et contributions sociales appliqués en 2
 Le montant de l’allocation pour le retour à l’emploi exécuté au titre de l’année 2019 est de 98  005 € pour 14 personnels bénéficiaires.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 225 -->
 
 <!-- tableau id=p225-t141 pages=225 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8795,7 +8579,6 @@ La ligne « Autres » de la rubrique « débasage de dépenses au profil atyp
 - l’indemnisation d’heures supplémentaires réalisées par les pilotes du groupement avions des moyens aériens (GASC) à hauteur de -0,37 M€.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La ligne « autres » de la rubrique « Rebasage des dépenses au profil atypique » de l’exécution 2019 (+5,57 M€) comprend :
 
@@ -8847,7 +8630,6 @@ S’agissant des personnels actifs de la police nationale, la baisse des coûts 
 Le coût moyen global hors CAS pensions du programme, toutes catégories d’emplois confondues, s’élève à 53 764 €.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 227 -->
 
 <!-- tableau id=p227-t161 pages=227 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -8881,7 +8663,6 @@ Trois mesures étaient prévues en PLF :
 - le décroisement CAIOM/GRAF et la création d’emplois fonctionnels et postes HEA, prévu en LFI à hauteur de 5 869 €, n’a concerné aucun agent en 2019 ;
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - la mise en œuvre du protocole parcours professionnels des carrières et des rémunérations (PPCR) des administratifs et techniques prévues à hauteur de 32 658 €, a été exécutée au même montant ;
 
@@ -8922,14 +8703,12 @@ Trois mesures décidées par le responsable du programme étaient prévues en PL
 La revalorisation de la prime de vol du GHSC, prévue en PLF à hauteur de 359 239 €, a été exécutée pour un montant de 364 332 €.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 229 -->
 
 ### ACTION SOCIALE - HORS TITRE 2
 
 Aucune dépense sociale en hors titre 2 n’a été effectuée en 2019 sur le programme 161, les crédits étant supportés par le programme 216 Conduite et pilotage des politiques de l’intérieur. ≪
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -8977,7 +8756,6 @@ Concernant la partie "modernisation de l'INPT (FH-IP)", les travaux se sont pour
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 231 -->
 
 <!-- tableau id=p231-t143 pages=231 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9009,7 +8787,6 @@ En parallèle, le déploiement des sirènes se poursuit avec près de 2 000 sir�
 Enfin, le projet prévoit également la mobilisation d’autres moyens d’alerte. Dans ce cadre, les dispositifs de partenariat existants avec Radio France et France Télévisions sont maintenus et participent à la dynamique d’ensemble.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le coût du SAIP a été évalué en 2008 à 78 M€. Ce projet a été divisé en deux volets budgétaires : déploiement d’un nouveau système d’alerte aux populations (logiciel +sirènes vague 1 +serveur de diffusion de l’alerte +assistance à maîtrise d’ouvrage, appelé « SAIP volet sirènes »), estimé à 46 M€. Le second volet intégrant la vague 2 de déploiement des sirènes était estimé initialement à 32 M€. L’achèvement du déploiement de la 1ʳᵉ vague est aujourd’hui envisagé pour 2021-2022, mais nécessitera pour respecter cette échéance de disposer de crédits pour les prochaines années. Il en est de même pour assurer.la maintenance et la complète disponibilité du dispositif.
 
@@ -9052,7 +8829,6 @@ Par ailleurs, avec la création de la direction du numérique (DNUM) au sein du 
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 233 -->
 
 <!-- tableau id=p233-t157 pages=233 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -9086,19 +8862,16 @@ Par ailleurs, avec la création de la direction du numérique (DNUM) au sein du 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 +reports 2018 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le poids important des restes à payer du programme s’explique, d’une part par les opérations d’investissement complexes (aéronautique, informatique et télécommunication), d’autre part par l’engagement sur 7 ans (jusqu’en 2022) du minimum du marché de maintien en condition opérationnel des avions et enfin par l’engagement en 2018 du marché d’acquisition des avions multi-rôles.
 
 La baisse constatée traduit toutefois l’avancée des marchés d’aéronautique (MCO des avions et achats des DASH essentiellement) ainsi que l’effort de réduction des dépenses à durée de vie longue du programme.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 235 -->
 
 ### JUSTIFICATION PAR ACTION
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 11
 
@@ -9146,7 +8919,6 @@ L’action 11 "Prévention et gestion de crises" comprend :
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 237 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -9182,7 +8954,6 @@ Le CNCMFE est installé au sein des locaux de l’École nationale supérieure d
 L’écart de consommation des crédits entre les AE et les CP correspond à des charges à payer à hauteur de 7 485 € ainsi qu’à un retrait d’AE de -44 143 € suite à la clôture d’un EJ de 2011 devenu obsolète ainsi qu’à une non consommation de 5 940 € en CP suite à un report d’un exercice risque nucléaire.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Soutien logistique à la gestion des crises et activité des centres opérationnels de zone (COZ), des États-majors interministériels de zone (EMIZ) (84 249 € en AE et 84 246 € en CP)
 
@@ -9219,7 +8990,6 @@ Les dépenses 2018 portent sur le fonctionnement et le développement des diffé
 - I-CATNAT ;
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 239 -->
 
 - portail ORSEC ;
 
@@ -9260,7 +9030,6 @@ Ces dépenses sont budgétées en titre 5 mais le titre effectif d'exécution co
 Les crédits ont été abondés de 645 000 € en AE et en CP par décret de transfert (cf. rubrique relative aux mouvements réglementaires). L'exécution (titre 3 et titre 5) est conforme en CP à la prévision majorée des crédits transférés. Par contre, l'exécution est moins importante que prévu s'agissant des AE, en raison du caractère tardif du transfert de crédits et des délais incompressibles de passation des marchés publics.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -9303,7 +9072,6 @@ Il s’agit de rétablissements de crédits effectués dans le cadre de la contr
 Le montant des crédits mobilisés est directement fonction du niveau de l’activité opérationnelle et, en particulier, de l’importance de la saison feux de forêt et des crises nécessitant l’engagement de moyens (inondations majeures notamment). Il est donc susceptible de variations considérables. En 2019, cette ligne a été affectée par de nombreux feux d’usines tels que Lubrizol ou encore par les grands événements type G7 et DDAY75.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 241 -->
 
 Au cours de l’été 2019, l’absence de pluies significatives a considérablement accru la vulnérabilité de la végÉtation dans les départements méditerranéens (plus particulièrement le Languedoc–Roussillon) mais également en Centre Val-de-Loire. Deux épisodes caniculaires ont touché la majeure partie du territoire à la fin du mois de juin et au mois de juillet. Enfin, plusieurs épisodes venteux, ont fortement accru le danger d’incendie portant à plusieurs reprises certains secteurs au niveau « extrême ». Au cours des 5 dernières années (période 2015–2019), le bilan annuel des superficies de forêts brûlées est systématiquement au-dessus de la moyenne décennale.
 
@@ -9341,7 +9109,6 @@ En complément de son action opérationnelle, l’État participe financièremen
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L’action 12 "Préparation et interventions spécialisées des moyens nationaux" regroupe les moyens nationaux que l’État met à la disposition de la population, au quotidien ou lors de catastrophes majeures tant naturelles que technologiques. Elle recouvre les crédits nécessaires à leur préparation opérationnelle et à leur emploi. En 2019, les priorités se sont inscrites dans la continuité des années précédentes à savoir la mise en œuvre de trois leviers d’action : le développement des synergies entre moyens nationaux, l’adaptation de la carte et des doctrines d’emplois des moyens nationaux et le développement des partenariats. Le plan d’équipement a été poursuivi, avec notamment la commande en 2018 de six avions multi-rôles dont le premier a été livré en 2019.
 
@@ -9358,7 +9125,6 @@ L’action 12 est structurée en cinq sous-actions représentatives des différe
 - la sous-action 5 "Préparation et intervention des moyens nationaux de soutien" regroupe l’ensemble des moyens mis en œuvre mutualisés au sein des moyens nationaux. Il s’agit d’apporter une réponse adaptée lors du déroulement de crises, tout en maximisant le recours aux synergies internes aux moyens nationaux. Cette sous-action porte notamment les dépenses relatives à l’immobilier et la réserve nationale.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 243 -->
 
 <!-- tableau id=p243-t194 pages=243 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9401,7 +9167,6 @@ Le principal déterminant des dépenses de MCO des hélicoptères est le niveau 
 Le coût du maintien en condition opérationnelle est fonction de l’intensité de la saison des feux de forêt. Le marché en cours avec la société Sabena Technics jusqu’en 2022 distingue un minimum engagé à la notification en 2015 et un dépassement qui est fonction de l’activité. Chaque année, seules les heures de vol réalisées en dépassement du minimum contractuel et les hausses économiques font l'objet d'un engagement en AE.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La flotte des Tracker a subi un accident causant la perte de l’avion ainsi que le décès du pilote puis une avarie sur un train d’atterrissage qui a obligé à une vérification technique approfondie de l’ensemble des appareils de ce type. Aussi, l’arrêt de cette flotte a été prescrit dans le courant du mois d’août. La reprise des vols n’a pas été autorisée par la suite.
 
@@ -9434,7 +9199,6 @@ Le dépassement de la prévision s'explique très largement par un effort de ré
 Cette ligne budgétaire est dédiée aux travaux d’entretien courant des sites délocalisés de la sous-direction des moyens nationaux :
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 245 -->
 
 - entretien et mise aux normes des bases hélicoptères et du Groupement de Nîmes ;
 
@@ -9483,7 +9247,6 @@ Il s’agit de dépenses de fonctionnement en opération sur le territoire natio
 ### ESCRIM Fonctionnement (184 470 € en AE et 150 976 € en CP)
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Il s’agit des dépenses de maintien en condition de l’élément d’intervention médicalisée mis en œuvre conjointement par le SDIS30 et le GMNT (UIISC 7) selon la convention SDIS30 / DGSCGC. Les dépenses de fonctionnement recouvrent : des vacations de sapeurs-pompiers du SDIS30 (maintien en condition du matériel et un exercice annuel), le contrôle et les réparations des matériels du détachement d’appui chirurgical et des produits de santé.
 
@@ -9530,7 +9293,6 @@ Ces dépenses auraient dû être imputées sur l’action n°14-Fonctionnement, 
 ### Gestion de crise, grands rassemblements (et remboursement des dépenses IRMA) (- 7 872 677 € en AE et - 7 660 874 € en CP) :
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 247 -->
 
 - D'une part, il s'agit des coûts d'engagements pour les missions à l'étranger à hauteur de (584 014 € en AE 795 817 € en CP). Ces dépenses ne sont pas budgétées en PLF et sont financées par redéploiement de crédits.
 
@@ -9581,7 +9343,6 @@ Ces dépenses auraient dû être imputées sur l'action n°11-Prévention et ges
 Par convention, la DGSCGC rembourse au SDIS30 les frais que ce dernier engage pour l'entretien et le déploiement de l'ESCRIM. Ce montant correspond à des vacations de sapeurs-pompiers de l'année 2018.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 13
 
@@ -9648,7 +9409,6 @@ Le programme ANTARES est l’un des leviers de la mission de coordination de l�
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 249 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -9673,7 +9433,6 @@ En 2019, cette ligne a permis la prise en compte de la réalisation des concours
 ### Personnel mis à disposition par les SDIS, la BSPP et le BMPM (13 025 704 € en AE et 13 509 582 € en CP)
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La DGSCGC s'appuie, dans son expertise et son fonctionnement, sur des sapeurs-pompiers mis à disposition par le SDIS, la BSPP et le BMPM contre remboursement. Leur connaissance métier est indispensable à la structure mais aussi pour armer les États-majors de zone de défense.
 
@@ -9684,7 +9443,6 @@ Au 31 décembre 2019, la répartition des personnels mis à disposition s’éta
 - En administration centrale :
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 251 -->
 
 - Dans les États-majors de zone ou des préfectures :
 
@@ -9713,7 +9471,6 @@ Ces dépenses sont suivies dans les grands projets informatiques.
 Cette année, l'effort a été porté sur le suivi des projets déjà lancés et la réduction des restes à payer du programme. Cela explique le niveau de consommation des AE très en deçà des prévisions.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Pensions, prestations rattachées et indemnités aux victimes d’accidents (sapeurs-pompiers volontaires et anciens agents de la défense passive) & prestation de fidélisation et de reconnaissance (15 239 097 € en AE et en CP)
 
@@ -9762,7 +9519,6 @@ Le montant versé est conforme à la prévision.
 Ces crédits de soutien sont versés à des associations et organismes concourant à des missions de sécurité civile. L'allocation de subventions vient notamment valoriser l'implication des réseaux associatifs dans les missions de soutien aux populations. Le montant versé est conforme à la prévision.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 253 -->
 
 ### Participation au financement du fonctionnement du centre national relais 114 (CNR 114) (1 220 940 € en AE et 406 980 € en CP)
 
@@ -9806,7 +9562,6 @@ L’action 14 "soutien à la politique de sécurité civile" comprend les foncti
 - le carburant des véhicules terrestres.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p254-t145 pages=254 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9856,7 +9611,6 @@ En gestion, un effort particulier a été réalisé sur les dépenses de logicie
 Il s'agit de petites dépenses induites par la mise en service des véhicules (sérigraphie, cartes grises...).
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 255 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -9879,7 +9633,6 @@ Ces crédits ont été utilisées pour le remboursement au programme 216 de la q
 Ces crédits ont été versés au bénéfice de l’amicale du COGIC.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -9921,7 +9674,6 @@ Ces crédits ont été versés au bénéfice de l’amicale du COGIC.
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 257 -->
 
 <!-- tableau id=p257-t136 pages=257 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -9948,7 +9700,6 @@ Ces crédits ont été versés au bénéfice de l’amicale du COGIC.
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Sécurité civile Programme n° 161 OPÉRATEURS PLR 2019 -->
 
 ## OPÉRATEURS
 
@@ -9987,7 +9738,6 @@ Au cours de l’année 2019, au-delà de la construction de l’agence et du res
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2019 OPÉRATEURS Programme n° 161 Sécurité civile 259 -->
 
 ### COMPTE FINANCIER 2019
 

@@ -334,7 +334,6 @@ Pour le quatrième exercice consécutif, la Cour exprime un « avis sur la cohé
 Cette appréciation porte sur les modalités d’élaboration des tableaux d’équilibre (centralisation et contrôle des comptes des régimes et organismes, pertinence et permanence des règles retenues pour établir les tableaux d’équilibre). En outre, elle prend en compte les conclusions des missions de certification des comptes des régimes et organismes par des 1. Voir rapport sur la sécurité sociale 2007, page 8.
 
 <!-- p. 15 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 auditeurs indépendants (Cour des comptes s’agissant du régime général et, depuis 20082, commissaires aux comptes pour les autres régimes et organismes).
 
@@ -413,7 +412,6 @@ La DSS estime que les retraitements « en net », sans impact sur les soldes, pe
 \3. Les principales divergences identifiées ont d’ailleurs donné lieu à des corrections.
 
 <!-- p. 17 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### D – La certification des comptes en 2009 : opinions de la Cour et des commissaires aux comptes
 
@@ -461,7 +459,6 @@ Par ailleurs, la Cour estime que le progrès que constitue la certification des 
 [^7]: 7 . CPRPNSCF : valorisation des créances au titre de recours contre tiers ; CAVIMAC : absence de réciprocité des créances sur la CNAMTS avec les dettes inscrites par cette dernière à l’égard de la CAVIMAC. 8. L’ENIM bénéficie d’une subvention de l’Etat au titre de son régime de retraite et ses branches maladie et AT-MP sont intégrées financièrement au régime général. La CNMSS est intégrée financièrement au régime général. 9. Certains régimes publient déjà leurs comptes sur une base volontaire.
 
 <!-- p. 19 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### E – L’avis sur la cohérence des tableaux d’équilibre
 
@@ -515,7 +512,6 @@ Comme le montre l’analyse détaillée des produits (voir infra), leur diminuti
 \10. Jusqu’en 2008 inclus, le total tient compte de la déduction des résultats du régime des exploitants agricoles repris dans ceux du FFIPSA, supprimé au 1er janvier 2009. Le résultat du FFIPSA présenté pour 2008 exclut le produit exceptionnel constaté au titre de la reprise de ses dettes par l’Etat (7,9 Md€). 11. Ces évolutions sont calculées après neutralisation des transferts internes au régime général (en particulier au titre de l’AVPF) et des produits et charges constatés par la CNAMTS au titre de ses relations avec la CNSA (12,0 Md€). 12. Voir rapport de certification des comptes du régime général, exercice 2009, page 30. Cette situation affecte particulièrement les créances de CSG et de cotisations d’allocations familiales sur les travailleurs indépendants.
 
 <!-- p. 21 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### B – L’évolution des résultats du régime général
 
@@ -598,7 +594,6 @@ Les produits du régime général
 Les cotisations sociales (169,9 Md€) ont légèrement progressé (+0,4%) malgré la baisse, jamais égalée, même en période de récession, 13. Après neutralisation des transferts internes au régime général, principalement : assurance vieillesse des parents aux foyers (4,4 Md€ versés par la CNAF à la CNAVTS), transfert de la branche AT-MP à la branche maladie (710 M€) et transferts avec la CNSA (12,0 Md€ inscrits en charges et produits par la CNAMTS).
 
 <!-- p. 23 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 de la masse salariale des employeurs du secteur privé (-1,3 % en moyenne annuelle contre +3,6% en 2008). Cette situation résulte principalement du fait que l’assiette des exonérations a diminué plus fortement que la masse salariale, la récession économique ayant particulièrement pesé sur les emplois peu rémunérés éligibles aux allègements généraux (effet estimé à +0,8 Md€ sur les cotisations).
 
@@ -631,7 +626,6 @@ Dans les développements qui suivent, la formation des résultats des branches e
 \16. LFR pour 2009 du 30 décembre 2009. 17  Voir le rapport sur les résultats et la gestion budgétaire de l’Etat, exercice 2009, pages 35-36.
 
 <!-- p. 25 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 a)  La branche maladie
 
@@ -708,7 +702,6 @@ La dégradation du résultat de la branche en 2009 traduit principalement la pro
 Par ailleurs, le transfert financier au bénéfice de la branche maladie pour compenser les sous déclarations d’accidents du travail augmente de 0,3 Md€ pour s’établir à 0,7 Md€, accroissant d’autant les produits de la branche maladie.
 
 <!-- p. 27 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 c)  La branche retraite
 
@@ -799,7 +792,6 @@ Source :  Cour des comptes, à partir des données de la DSS
 A l’instar de la branche maladie, les produits nets de la branche famille sont particulièrement affectés par la baisse du produit de la CSG et par les dépréciations de créances de CSG et de cotisations famille des 19. Depuis 2009, la revalorisation intervient au 1er avril et non plus au 1er janvier.
 
 <!-- p. 29 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 travailleurs indépendants. En outre, l’intégration au 1er juillet 2009 de l’allocation parent isolé (API, enregistrée au compte de résultat) dans le revenu de solidarité active (RSA, enregistré en comptes de tiers) s’est accompagnée d’une baisse des charges et des produits de 0,5 Md€20, sans impact sur le solde.
 
@@ -856,7 +848,6 @@ Parmi les principaux dispositifs d’équilibrage, on distingue :
 \22. Il s’agit principalement de l’unification des majorations pour âge des allocations familiales à compter du 1/5/08 et de la révision du mode de calcul de l’ASF, suite à l’instauration du RSA. 23. L’AAH n’est pas une prestation familiale au sens de l’article L. 511-1 du code de la sécurité sociale. 24. En raison de l’impact des changements comptables évoqués précédemment, cette évolution ne ressort pas directement de la lecture des comptes. 25. Voir chapitre III.
 
 <!-- p. 31 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 que, depuis 200926, la branche maladie du régime des exploitants agricole, les branches maladie et retraite de la caisse qui gère les prestations des ministres des cultes, la branche maladie du régime des militaires et les branches maladie et AT-MP du régime des marins ; son coût global est stable par rapport à 2008 ; - les subventions d’équilibre de l’Etat, versées à certains régimes de retraite, principalement ceux de la SNCF, des marins, des ouvriers de l’Etat et des mines ; elles s’élèvent à 6,0 Md€ en 2009, contre 6,2 Md€ en 2008 ; - les cotisations d’équilibre des employeurs, qui concernent les régimes d’employeurs non dotés d’une personnalité juridique distincte de ces derniers, notamment l’Etat. Elles représentent 39,7 Md€ en 2009.
 
@@ -910,7 +901,6 @@ Après deux exercices excédentaires (0,8 Md€ en 2008, après 0,2 Md€ en 200
 D’une part, la LFSS pour 2009 a sensiblement réduit les recettes du fonds, en accompagnant la reprise des déficits du régime général et du FSV par la CADES d’un transfert de 0,2 point de CSG du FSV à la CADES, privant celui-ci de ressources estimées à 2,1 Md€ en 2009.
 
 <!-- p. 33 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Par ailleurs, si la prise en charge par la CNAF des majorations de pensions pour enfants (qui constitue un produit pour le FSV) a été portée de 60 % à 70 % en 2009 29, les ressources supplémentaire que cela procure au fonds (0,4 Md€) ont été de fait transférées à la CNAVTS par une modification concomitante de la clé de répartition du prélèvement social de 2 % sur les revenus du capital, défavorable au FSV30. Ces dernières évolutions, au total sans impact sur les ressources du FSV, conduisent ainsi à reporter sur la CNAF une partie du déficit de la CNAVTS : les charges supplémentaires pour la CNAF auront pour contrepartie une augmentation symétrique des produits de la CNAVTS.
 
@@ -976,7 +966,6 @@ Si l’on exclut les versements de la CADES (17 Md€, après 10 Md€ fin 2008)
 \31. L’endettement net correspond au solde entre les dettes financières et la trésorerie disponible.
 
 <!-- p. 35 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 En l’absence d’un nouveau transfert de déficits à la CADES, le plafond d’emprunt à court terme de l’ACOSS a été porté à 65 Md€ par la LFSS pour 2010. L’ampleur jamais égalée des besoins prévisionnels de financement a conduit à adapter le plan de financement de l’ACOSS pour sécuriser son accès aux liquidités.
 
@@ -1023,7 +1012,6 @@ L’ordonnance de 1996 instituant la CADES l’avait créée pour une durée de 
 \35. Le transfert intervenu en 2009 (27 Md€) portait sur les déficits cumulés au 31 décembre 2008 de la branche maladie du régime général, de la branche retraite du régime général et du FSV. 36. Conformément au plan comptable de la CADES, ces charges nettes sont retracées dans un agrégat intitulé « produit net bancaire », composé des charges d’intérêts nettes des produits, des commissions bancaires et autres charges et produits financiers. 37. Les déficits repris par l’Etat au titre des exercices 1992 et 1993 (23,4 Md€) et financés par la CADES par des versements annuels entre 1996 et 2005 (donc non inscrits au passif de la CADES) sont présentés ici avec les déficits repris en 1996.
 
 <!-- p. 37 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 dette sociale : le transfert intervenu en 1998 s’est accompagné d’un allongement du terme de cinq ans, puis la loi relative à l’assurance maladie du 13 août 2004 a mis fin à toute durée déterminée, l’existence de la CADES étant acquise jusqu’à « l’extinction des missions » de cette dernière.
 
@@ -1079,7 +1067,6 @@ Evolution des dettes de l’Etat à l’égard de la sécurité sociale
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les mesures de la loi de finances rectificative pour 2009 ont réduit de manière importante les besoins de financement des régimes de base de sécurité sociale, en premier lieu ceux du régime général, et dans une moindre mesure ceux du régime agricole. Elles demeurent cependant insuffisantes pour rétablir une situation dans laquelle l’Etat n’aurait plus de dettes, autres que frictionnelles, à leur égard.
 
@@ -1132,7 +1119,6 @@ Le graphique ci-dessous montre que l’accroissement important de l’ONDAM, sur
 \41. Les dépenses de santé dans le périmètre de l’ONDAM sont financées, contraire-ment à la dénomination ONDAM, non seulement par l’assurance maladie, mais aussi par la branche accidents du travail-maladies professionnelles.
 
 <!-- p. 42 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Dépenses de santé de la sécurité sociale : objectifs de dépenses
 
@@ -1205,7 +1191,6 @@ En règle générale, le montant de chacun des sous-objectifs pour l’exercice 
 \42. Ainsi, le sous-objectif « autres dépenses relatives aux établissements de santé autres dépenses de santé » comprend une composante « objectif de dépense d’assurance maladie (ODAM) ».
 
 <!-- p. 44 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 -les évolutions tendancielles sont mesurées à partir des dépenses pour la dernière période connue. Il s’agit de déterminer quelle est l’évolution naturelle des dépenses par sous-objectif, c'est-à-dire l’évolution qui aurait lieu si aucune dépense nouvelle ou aucune économie n’était mise en œuvre. Appliquée à la base, l’évolution tendancielle permet ainsi de connaître les prévisions de dépenses pour l’exercice N ; - les dépenses nouvelles et les économies sont ensuite prises en compte pour déterminer le montant de chacun des sous-objectifs.
 
@@ -1240,7 +1225,6 @@ De façon très schématique, il existe deux principaux points de rendez-vous po
 [^44]: 44 . Suite aux propositions du groupe de travail présidé par M. Raoul Briet, la construction et le constat de l’ONDAM devraient faire l’objet de développements complémentaires, notamment quant aux hypothèses d’évolutions tendancielles retenues ou de bilan des mesures de l’année écoulée. 45 . Le niveau de réalisation effective des économies résultant de la maîtrise médicalisée est même toujours inférieur à 80 % : 74 % pour 2006, 69 % pour 2007 et 76 % pour 2008 d’après les annexes 1 des PLFSS. 46. Ces tableaux sont produits par les divers régimes à partir de leurs comptes (Cf. supra chapitre I). Ils nécessitent quelques retraitements en raison du caractère trop global de certaines informations.
 
 <!-- p. 46 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En dehors de ces deux principaux points de rendez-vous, les prévisions peuvent aussi être actualisées, notamment à partir des informations relatives à la mise en œuvre des mesures d’économie.
 
@@ -1273,7 +1257,6 @@ Depuis les modifications législatives de 2004, la procédure d’alerte n’a �
 [^48]: 48 Suite aux propositions de ce même groupe, le comité d’alerte devrait voir son rôle renforcé par l’instauration d’un ou deux avis supplémentaires : l’un avant le 15 avril sur les risques de dépassements éventuels dus à des écarts sur la base utilisée ou au retard de mise en œuvre des mesures d’économie, l’autre, avant le 15 octobre de l’année N, sur le projet de construction de l’ONDAM de l’année N+1. 49 . Niveau défini par l’article D. 114-4-0-7 du code de la sécurité sociale, qui correspond pour l’année 2009 à 1,18 Md€.
 
 <!-- p. 48 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### D – Le caractère partiel du constat des dépenses dans le champ de l’ONDAM
 
@@ -1308,7 +1291,6 @@ En %
 Source :  Annexe B des LFSS de 2006 à 2010 et, pour les taux d’augmentation, LFSS et rapports de la CCSS
 
 <!-- p. 50 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La forte évolution de ces augmentations montre le caractère factice de ces prévisions.
 
@@ -1362,7 +1344,6 @@ Le sous-objectif de dépenses de soins de ville, d’un montant de 73,2 Md€, a
 [^53]: 53 . Montants prévus par la LFSS pour 2009, c’est-à-dire avant « transferts de fongibilité ». 54. Hôpitaux publics ou participant au service public (établissements dits ex DG) et cliniques privées (établissement dits ex OQN).
 
 <!-- p. 52 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Ces mesures d’économie peuvent avoir soit un effet direct (mécanique), lorsqu’il s’agit par exemple d’une modification de tarif, soit un effet indirect, lorsqu’il s’agit de modifier les comportements des professionnels de santé. Le montant attendu des mesures à effet direct (935 M€ en 2009) est certain si celles-ci sont mises en œuvre selon le calendrier prévu. Pour les mesures à effet indirect (870 M€ en 2009), le montant attendu ne peut jamais être déterminé avec certitude. Les différentes mesures sont reprises dans le tableau suivant.
 
@@ -1415,7 +1396,6 @@ Les modalités d’ajustement des actes tarifés
 Les mesures d’économie portant sur les actes tarifés des établissements hospitaliers consistent à ajuster le tarif, afin que l’application de celui-ci au volume d’actes prévu pour l’exercice à venir corresponde au montant retenu (pour les actes tarifés) dans le cadre de la détermination du sous-objectif de dépenses des établissements tarifés à l’activité. Cet ajustement du tarif prend par ailleurs en compte autant l’augmentation de certains coûts, tels les coûts salariaux, que les gains de productivité attendus.
 
 <!-- p. 54 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### 4 – Le sous-objectif des autres dépenses relatives aux établissements de santé
 
@@ -1456,7 +1436,6 @@ Ces hypothèses ont conduit à une prévision de dépenses correspondant à un d
 [^60]: 60 . Cf. l’enquête conjointe de l’Inspection générale des affaires sociales et de l’inspection générale des finances sur la consommation des crédits soumis à l’objectif global de dépenses OGD, février 2010, disponible sur le site de la Documentation française.
 
 <!-- p. 56 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 La prévision de dépassement ayant été revue à la hausse (500 à 550 M€) par la DSS en août 2009, trois nouvelles mesures d’économie ont été proposées en PLFSS pour 2010 comme mesures modificatives pour 2009 :
 
@@ -1509,7 +1488,6 @@ Plusieurs observations sont en outre spécifiques à l’exercice 2009 :
 En tenant compte de ces différents éléments, la Cour a recalculé à partir des TCDC les dépenses constatées pour chacun des sous-objectifs de l’ONDAM. Le résultat des travaux de la Cour est donné par le tableau suivant.
 
 <!-- p. 58 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Constat provisoire des dépenses 2009 dans le champ de l’ONDAM
 
@@ -1567,7 +1545,6 @@ Pour chacun de ces deux sous-objectifs, l’écart entre, d’une part, les dép
 Il convient pour finir d’examiner comment les dépenses de santé financées par la sécurité sociale, c'est-à-dire les dépenses dans le champ de l’ONDAM, ont évolué pour l’année 2009 par rapport à celles de l’année précédente, en faisant abstraction des montants des objectifs tels qu’ils avaient été définis à l’origine. Les dépenses, classées de la même façon que pour la détermination de l’ONDAM, sont présentées dans le tableau qui suit.
 
 <!-- p. 60 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Evolution des dépenses de santé financées par la sécurité sociale
 
@@ -1651,7 +1628,6 @@ Les dépenses de soins infirmiers (4,8 Md€) augmentent de 8,9 %. Si l’avenan
 \62. Les taux sont établis à partir de données statistiques corrigées des variations des jours ouvrés, et non à partir des données comptables.
 
 <!-- p. 62 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 assurée63, mais aussi de l’augmentation du nombre d’infirmiers libéraux (+4,3 % par an en moyenne depuis 2005) ;
 
@@ -1713,7 +1689,6 @@ On constate ensuite une augmentation des dépenses de 4,10 %, plus importante po
 [^65]: 65 . Il s’agit des dépenses de l’année 2008 (versements aux établissements et provisions), augmentées de 340 M€ en ce qui concerne les actes tarifés des hôpitaux publics pour tenir compte du passage à la T2A du service de santé des armées.
 
 <!-- p. 64 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 -la mise en œuvre de la nouvelle nomenclature des actes dans le cadre de la version V11 de la tarification (cf. supra) le 1er mars 2009 a eu, selon l’ATIH, toutes choses restant égales par ailleurs, un effet de +2,3 % sur le niveau des dépenses correspondant aux GHS, plus prononcé pour les hôpitaux publics (+2,4 %) que pour les cliniques privées (+1,9 %) ; - le niveau d’activité, en nombre de séjours, a plus augmenté pour les hôpitaux (+1,6 %) que pour les cliniques privées (+0,8 %). Néanmoins, l’augmentation du nombre de séjours pour les hôpitaux est pour une part importante due à l’augmentation du nombre de séances, qui représentent un coût plus faible que celui des séjours, lesquels évoluent de moins de 1 %. L’effet de la grippe A (H1N1)v sur l’activité de hôpitaux publics serait de l’ordre de +0,3 % ; - le tarif moyen a augmenté de 0,08 %, ce qui correspond à une diminution de 0,03 % pour les hôpitaux publics (une fois l’effet des transferts de certaines dépenses vers les MIGAC neutralisé) et à une augmentation de 0,5 % pour les cliniques privées.
 
@@ -1766,7 +1741,6 @@ Par contre, l’augmentation des dépenses pour les établissements pour personn
 \66. Etablissements qui n’étaient pas financés par dotation globale, c'est-à-dire de façon approximative les établissements privés. 67 . Elles ne comprennent pas les quelques dépenses du secteur médico-social financées par l’assurance maladie (centres de soins spécialisés pour toxicomanes, centres de cures ambulatoire en alcoologie…), d’un montant de 352 M€, prises en compte dans le sous-objectif des autres modes de prise en charge
 
 <!-- p. 66 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### ________________________SYNTHESE _________________________
 
@@ -1819,7 +1793,6 @@ Ainsi, après une présentation de l’ensemble des transferts entre régimes r�
 \68. A l'origine, il existait aussi un mécanisme de compensation pour les prestations familiales, qui a été supprimé à la création du régime unique d'allocations familiales (cf. infra). 69. Rapport annuel au Parlement sur la sécurité sociale publié en septembre 1995 – Les transferts financiers entre régimes : compensations et répartitions (p. 100 à 149). 70. Rapport sur l’application des lois de financement de la sécurité sociale publié en septembre 2003 (p. 288 à 304) - transferts de solidarité entre régimes.
 
 <!-- p. 69 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### I - Le déséquilibre structurel de certains régimes
 
@@ -1882,7 +1855,6 @@ Ces transferts sont régis par plusieurs mécanismes :
 La répartition des montants en fonction des mécanismes de transferts est donnée par le tableau suivant :
 
 <!-- p. 71 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Montants et parts relatives pour les différents mécanismes de transfert
 
@@ -1951,7 +1923,6 @@ Ces différents transferts rapprochent tous les régimes de l’équilibre, sauf
 \72. Tous mécanismes de transferts confondus (cf. ci-après). 73. Idem.
 
 <!-- p. 73 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### D – Les transferts entre régimes d’assurance maladie
 
@@ -2008,7 +1979,6 @@ Les transferts de compensation entre régimes d’assurance vieillesse sont calc
 -le nombre de cotisants « actifs » et le nombre de bénéficiaires de pensions de droit propre de chacun des régimes. Les transferts de compensation sont effectués depuis les régimes dont le rapport constitué du nombre de cotisants sur le nombre de bénéficiaires est favorable, vers les régimes dont ce rapport est défavorable ; 76. Loi n°74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale obligatoires. 77. La création d’un régime unique de prestations familiales en 1978 a conduit à la suppression des mécanismes de compensation s’appliquant aux prestations familiales.
 
 <!-- p. 75 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 -la capacité contributive moyenne des cotisants de chacun des régimes, qui sert à pondérer l’effectif de cotisants ; - le montant de la prestation de référence, qui est le niveau moyen de prestation que les transferts de compensation permettraient à chaque régime de servir à ses bénéficiaires de droit propre, sans être en déficit. Le montant de la prestation de référence définit donc le niveau de solidarité entre les régimes. Il est déterminé en retenant la prestation moyenne du régime qui sert les pensions les plus faibles. Cette règle signifie que les transferts de compensation ne financent pas les régimes au-delà de cette prestation minimale et notamment pas les avantages particuliers octroyés par certains régimes à leurs bénéficiaires.
 
@@ -2079,7 +2049,6 @@ L’analyse détaillée des mécanismes de compensation faite par la Cour condui
 \79. Données techniques de l’année 2008 utilisées pour les acomptes comptabilisés en 2008 et régularisés en 2009.
 
 <!-- p. 77 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 être connues dans le passé avec une moindre précision que celles relatives à la métropole, ce n’est plus le cas maintenant ; - seuls les retraités de plus de 65 ans sont pris en compte pour les calculs de compensation. Tant que certains régimes maintenaient un âge minimal de 65 ans pour bénéficier de la retraite, ne pas prendre en compte les retraités dont l’âge était compris entre 60 et 65 ans était cohérent. En effet, les mécanismes de compensation ne doivent pas compenser les avantages particuliers de certains régimes (en l’occurrence celui d’avoir la possibilité de prendre sa retraite à 60 ans). Mais une telle règle ne se justifie plus dans la mesure où l’âge minimal pour tous les régimes est, depuis 2006, au plus de 60 ans ; - les capacités contributives des non-salariés ne sont toujours pas prises en compte, alors que celles-ci peuvent être déterminées avec une bien meilleure précision en 2010 qu’en 1974. Mais, de façon exceptionnelle, certains auto-entrepreneurs à faible capacité contri-butive pourraient faire, à compter de 2010, l’objet d’exclusion, alors que, lorsque la capacité contributive de certaines autres catégories de cotisants non-salariés est élevée, il n’en est jamais tenu compte ; - il n’est pas tenu compte des rétablissements de droits et des validations de services en cas de changement de régime, alors que ces transferts s’accompagnent d’un reversement au régime d’accueil des cotisations perçues ; - alors que certains régimes sont intégrés au régime général (régime des salariés agricoles) ou adossés au régime général (régime des industries électriques et gazières), c'est-à-dire solidaires financièrement du régime général, ces régimes continuent à être traités de façon indépendante pour les transferts de compensation ; - il n’est pas non plus tenu compte des durées cotisées par les bénéficiaires, ce qui revient à considérer que deux régimes fonctionnant selon les mêmes règles versent en moyenne à leurs retraités les mêmes prestations, alors que les retraites moyennes peuvent être très différentes du fait des écarts entre les durées cotisées moyennes. Les conséquences de la non-prise en compte des durées cotisées se sont fortement accentuées avec la diminution régulière, dans le régime des salariés agricoles, des durées moyennes d’assu-rance : les salariés agricoles prenant leur retraite en 1974 avaient cotisé en moyenne à ce régime pendant 12,6 ans contre 7,3 ans en 2008, alors que cette durée était stable dans la majorité des autres régimes.
 
@@ -2138,7 +2107,6 @@ L’actualisation de ces divers paramètres entraînerait des conséquences impo
 Un mécanisme supplémentaire de compensation a été institué entre régimes spéciaux de retraite par la loi de finances pour 1986. Cette « surcompensation », qui fonctionne selon des règles proches de celles de la compensation généralisée, était censée instaurer une solidarité plus forte entre ces régimes en augmentant les transferts des régimes à rapport démographique favorable (en réalité la CNRACL, largement excédentaire, et les régimes de pensions de l’Etat) vers les régimes à rapport démographique défavorable (régimes de la SNCF, des mines, des marins). Dans la mesure où ceux-ci bénéficiaient de subventions d’équilibre de l’Etat, l’effet de ce mécanisme était in fine la réduction de celles-ci, réduction qui excédait la contribution nouvelle de l’Etat à la surcompensation. Ce dispositif organisait ainsi de fait un transfert, de l’ordre du milliard d’euros par an80 ces dernières années, de la CNRACL vers l’Etat.
 
 <!-- p. 79 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Transferts de compensation spécifique entre régimes spéciaux de retraite pour 200881 (régimes contributeurs à gauche– régimes bénéficiaires à droite) en M€
 
@@ -2219,7 +2187,6 @@ Comme pour l’étage de compensation entre les régimes de retraite de salarié
 La mise en œuvre de ce mécanisme de compensation a donné lieu, pour l’année 2008, aux transferts suivants.
 
 <!-- p. 81 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Transferts de compensation généralisée entre régimes
 
@@ -2286,7 +2253,6 @@ Ces transferts ne sont pas dans les faits calculés selon les dispositions règl
 \84. Il s’agit de compensations bilatérales avec le régime général, c'est-à-dire que, par exemple, la CRPCEN a versé à la CNAMTS 80 M€ au titre de l’année 2008 et que le régime des marins  a perçu 102 M€ de la part de la CNAMTS. 85. Données techniques de l’année 2008 utilisées pour les acomptes comptabilisés en 2008 et régularisés en 2009.
 
 <!-- p. 83 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Charge indûment supportée par le régime général (CNAMTS) au titre
 
@@ -2338,7 +2304,6 @@ Alors que la comptabilité des organismes de sécurité sociale est tenue en dro
 La détermination des montants des transferts de compensation nécessite la connaissance d’un nombre réduit de paramètres pour chacun des régimes (effectifs des bénéficiaires de droit propre âgés d’au moins 65 ans pour la retraite, effectifs des cotisants « actifs », masse salariale pour les régimes de salariés, prestation moyenne calculée pour les bénéficiaires objets du dénombrement…).
 
 <!-- p. 85 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Pourtant, malgré un travail entrepris par le secrétariat de la commission de compensation depuis 2001, les règles nécessaires à la détermination de ces paramètres par les régimes n’ont pas toutes encore été suffisamment explicitées ou actualisées. C’est notamment le cas lorsque les paramètres sont déterminés à partir d’estimations qui auraient dû être régulièrement revues et qui ne l’ont pas été.
 
@@ -2379,7 +2344,6 @@ Pour l’assurance maladie, les transferts de compensation démographique, notam
 Pour l’assurance vieillesse, dont les cotisations et les prestations sont beaucoup plus diversifiées entre régimes, les mécanismes de compensation, dont l’objet est d’assurer la solidarité démographique entre les régimes, gardent leur entière légitimité, pour autant qu’il soit remédié aux nombreuses imperfections des paramètres utilisés.
 
 <!-- p. 87 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -2514,7 +2478,6 @@ Quelle que soit la méthode retenue, il convient de souligner en outre qu’une 
 \100. Le rapport sur la situation et les perspectives des finances publiques de juin 2010 a analysé ces dépenses. Selon les estimations faites (p. 109 de ce rapport), elles représentaient 17 % des recettes de l’Etat en 2004, 25 % en 2008 et 29 % en 2010. 101. Une « niche » sociale ou fiscale se définit par « un allègement de la charge par rapport à ce qui serait résulté de la norme, c’est-à-dire des principes généraux du droit fiscal ou social ». Mais cette norme peut être discutée (cf. infra).
 
 <!-- p. 94 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Estimation de l’évolution des pertes de recettes entre 2005 et 2009
 
@@ -2573,7 +2536,6 @@ Les insuffisances
 Ces progrès demeurent cependant insuffisants, d’abord parce que le nombre de dispositifs d’exonération totale ou partielle est sous-estimé par un regroupement en « fiches » : pour 69 fiches, la Cour a distingué en effet 178 dispositifs différents. De plus, certains des dispositifs, dont la portée est parfois significative, notamment ceux relatifs aux revenus de remplacement, ne sont pas identifiés dans cette annexe.
 
 <!-- p. 96 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 En outre, ce recensement reste incomplet, pour des catégories entières : pour les régimes autres que le régime général, qui ne font l’objet que d’une évocation sommaire, d’une part ; pour des ITAF, d’autre part, qui ne sont plus décrits dans le tome 2 du fascicule « voies et moyens », annexé à la loi de finances depuis qu’ils ont été transférés au régime général, mais qui pour autant n’ont fait l’objet que d’une analyse sommaire dans les annexes aux PLFSS.
 
@@ -2622,7 +2584,6 @@ Cet enjeu avait été reconnu dès la loi de financement pour 2003 qui avait pr�
 \104. L’extension aux cotisations maladie et famille des dispositions qui limitent la cotisation vieillesse au seul traitement indiciaire doit être considéré comme un écart à la norme. Les taux restent également minorés par rapport au régime général. 105. L’indicateur d’objectif le plus pertinent serait donc la part des niches évaluées et parmi elles la part reconnue pertinente. Tel n’est pas le parti retenu par le PQE « financement » qui présente plusieurs indicateurs relatifs aux exonérations, et un relatif aux exemptions, mais sans qu’il soit possible d’en retirer une appréciation utile.
 
 <!-- p. 98 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 La loi de programmation des finances publiques (LPFP) de février 2009 (dans ses articles 10 à 12) a reformulé cet objectif d’évaluation des niches, en précisant que les dispositifs nouveaux devraient être réévalués au bout de trois ans et que l’ensemble des dispositifs existants devraient être évalués, quant à eux, d’ici juin 2011.
 
@@ -2657,7 +2618,6 @@ En complément et afin de garantir une transparence accrue des travaux réalisé
 \107. A cependant été annoncée une perspective de révision constitutionnelle, qui introduirait une nouvelle catégorie de loi, des « lois cadres pluriannuelles » de programmation des finances publiques. Il est probable que des objectifs de réduction ou de maîtrise des niches sociales y seraient repris.
 
 <!-- p. 100 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 #### B – Une réduction nécessaire des niches
 
@@ -2690,7 +2650,6 @@ En M€
 Source :   Présentation Cour des comptes à partir de données DSS b)  L’effort de réduction de l’impact des niches sociales
 
 <!-- p. 102 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Les mesures adoptées par les LFSS 2008, 2009 et 2010 pour supprimer ou réduire plusieurs niches sont restées trop limitées.
 
@@ -2752,7 +2711,6 @@ L’effort de réduction des niches s’est réalisé sans alignement sur les ta
 Acceptable dans une première phase, cette diversité des taux est contestable à plus long terme. Il conviendrait de viser désormais un principe de lisibilité, en veillant à aligner les différents taux et à les fonder, autant que possible sur des principes généraux.
 
 <!-- p. 104 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 b)  Calibrer les avantages en fonction des objectifs prioritaires
 
@@ -2795,7 +2753,6 @@ Des mesures analogues pourraient également être envisagées pour les autres re
 \113. Du fait d’un usage progressivement élargi des tickets restaurant à l’achat en supermarchés de fruits et légumes, voire de produits laitiers, le lien avec la restauration professionnelle se distend.
 
 <!-- p. 106 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 c)  La taxation limitée des indemnités de rupture du contrat de travail
 
@@ -2830,7 +2787,6 @@ D’autres mesures sont également envisageables avec, cette fois, un effet plus
 -la baisse du seuil de sortie des exonérations générales (à 1,4 SMIC) qui pourrait rapporter de l’ordre de 5 Md€ ; - l’élévation du forfait social à 19 % qui pourrait rapporter au RG de l’ordre de 4 Md€ ; l’étendre aux rémunérations affectées rapporterait en outre de l’ordre de 1 Md€ ; - l’alignement du taux maximal de CSG sur les retraites sur le taux de droit commun qui rapporterait de l’ordre de 1 Md€ ; - la révision du seuil d’exonération des indemnités de rupture des contrats de travail qui rapporterait de l’ordre de 3 Md€, des mesures complémentaires sur les retraites chapeau de l’ordre de 1 Md€.
 
 <!-- p. 108 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ###### Annexe : Eléments de méthode
 
@@ -2931,7 +2887,6 @@ LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA 107 COUR SUR LES NICHES SOCIALES
 Source :   Cour des comptes
 
 <!-- p. 112 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 La colonne (2) à l’inverse, intègre cette élasticité. Quant aux deux dernières colonnes, elles retracent les pertes de recettes en incluant les diverses autres cotisations complémentaires ou supplémentaires, avec ou sans élasticité.
 
@@ -2982,7 +2937,6 @@ Il y avait, au 31 décembre 2009, 728 organismes de sécurité sociale, contre 7
 Si, fin 2009, il y avait encore en métropole 127 CPAM, il n’y en a plus que 101 depuis le 1er janvier 2010. Trois départements seulement (Pas-de-Calais, Pyrénées atlantiques, Seine-Maritime) ont deux CPAM et le Nord en conserve quatre (au lieu de neuf), tandis que la CPAM de Lozère a fusionné avec la CAF et l’URSSAF de ce département pour former pour cinq ans, à titre expérimental, la caisse commune de sécurité sociale de Lozère. De même, il n’existe plus depuis la même date que 88 URSSAF, dont 86 départementales (avec des exceptions marginales) et deux pluridépartementales : la Corse et la région parisienne (l’Ile-de-France sauf la Seine et Marne).
 
 <!-- p. 116 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 <!-- tableau id=p116-t201 pages=116 -->
 - **Titre** : Les organismes de sécurité sociale au 31 décembre 2009
@@ -3040,7 +2994,6 @@ Bien entendu, la pertinence de ces indicateurs doit au préalable faire l’obje
 \115. Retenus parmi ceux disponibles dans les caisses nationales ou parfois construits par elles pour répondre aux demandes de la Cour. 116. Deux autres domaines font l’objet d’un suivi par des indicateurs de signalement : la qualité des comptes et l’efficience (ou l’évolution de la productivité).
 
 <!-- p. 118 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 a)  Les indicateurs relatifs au contrôle interne
 
@@ -3067,7 +3020,6 @@ Mais les évolutions de ces indicateurs sont complexes. Pour la branche recouvre
 De même, pour les CPAM, un des éléments forts de la notation des organismes est le taux de réussite globale dans l’exécution du contrat pluriannuel de gestion qu’ils concluent avec la CNAMTS. L’axe « régulation du système de soins » y compte pour quatre dixièmes. Or, d’une part, les CPAM sont parfois désarmées pour obtenir des améliorations significatives dans ce domaine et, d’autre part, les actions dites de « régulation » (ou de gestion du risque) sont le plus souvent pilotées par la CNAMTS par l’intermédiaire du service médical. La performance des caisses dépend donc de leur capacité à déployer les plans d’action nationaux auprès des assurés, des professionnels, voire des entreprises et leur efficacité tient alors à la qualité de la coordination entre les services administratifs et l’échelon local du service médical. Enfin, la plupart des indicateurs dits de « régulation » sont des taux d’évolution d’une année sur l’autre, ce qui pénalise les caisses ayant les meilleurs résultats118.
 
 <!-- p. 120 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Plus généralement, intégrées dans ces indicateurs composites, nombre de données élémentaires supposeraient une définition plus homogène et plus rigoureuse. Ainsi, d’un indicateur qui mesure le temps d’attente aux guichets : à partir de quand la computation commence-t-elle ? D’autres peuvent donner lieu à des opérations « cosmétiques » : le délai de traitement du courrier peut ainsi dépendre de la date d’enregistrement de son arrivée, non de sa date d’arrivée…. Dans la sélection des données issues des systèmes d’informations des caisses nationales, retenues pour construire les « indicateurs de signalement », la Cour s’efforce donc, autant que possible, de recourir à des indicateurs directement issus des systèmes informatiques.
 
@@ -3108,7 +3060,6 @@ LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 119
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Quelques précisions pour mieux comprendre les tableaux
 
@@ -3145,7 +3096,6 @@ Dans le réseau du recouvrement, on observe une quasi immobilité des grands ind
 [^120]: 120 . Qui mesure les contrôles et l’efficacité des corrections des anomalies de répartition des cotisations et des contributions.
 
 <!-- p. 124 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 L’interlocuteur social unique (ISU)
 
@@ -3182,7 +3132,6 @@ Dans certains cas, seule une restructuration des fonctions support et de directi
 \121. Un nouvel accord a été agréé en avril 2010 pour la période 2010-2013.
 
 <!-- p. 126 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Il résulte de ces constats que si les concentrations d’organismes (au moins jusqu’à une certaine taille) sont une nécessité, leurs résultats ne peuvent s’améliorer que progressivement et à condition que les changements soient conduits avec esprit de suite. La réussite de ces réorganisations suppose en outre une capacité des directions à négocier, sur la base du volontariat, les mobilités géographiques et professionnelles que nécessite leur mise en œuvre.
 
@@ -3217,7 +3166,6 @@ Les caisses d’allocations familiales doivent intégrer dans leurs bases de don
 \122. Lesquelles ont brutalement augmenté en 2007-2008, passant de 162,5 millions de faits en 2005 à un pic de 242,6 millions en 2008, avant de redescendre à près de 220 millions en 2009. Ce phénomène est dû notamment aux travaux pour la certification des NIR enfants (numéro d’inscription au répertoire, généralement connu sous le nom de « numéro de sécurité sociale ») ainsi qu’au traitement, début 2008, de données provenant de la DGFIP et concernant 2007.
 
 <!-- p. 128 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 fruits, notamment pour la certification des fichiers d’identification des allocataires.
 
@@ -3248,7 +3196,6 @@ Il a été observé, par ailleurs, que le déclenchement de l’aide intervient 
 Face à cela, les directions locales prennent des mesures, plus aisément dans les petits organismes que dans les gros, toujours difficiles à 124. Il s’agit du nombre de pièces restant à traiter en fin de mois, divisé par le nombre de pièces traitées en une journée moyenne de travail au cours des douze mois précédents.
 
 <!-- p. 130 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 piloter. A la CAF de Créteil, la stratégie d’évolution paraît avoir été délibérément implicite, mais de ce fait même, inconnue du personnel et donc insécurisante (et sans résultat très significatif).
 
@@ -3291,7 +3238,6 @@ La deuxième conclusion a trait à la gestion du recouvrement des prestations fa
 \125. Comités régionaux d’examen des comptes des organismes de sécurité sociale. 126. Voir RALFSS 2004, pages 127 et suivantes.
 
 <!-- p. 132 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 sorte qu’il existe un risque avéré de constitution de créances prescrites dans trois des quatre organismes contrôlés, en dépit du dispositif informatique fourni par la caisse centrale. Les moyens pour les récupérer existent cependant, grâce en particulier à la compensation entre prestations, désormais autorisée, mais peu utilisée. De même, la procédure de contrainte n’est pas utilisée, même quand les montants la justifient, au profit des procédures devant les tribunaux des affaires de sécurité sociale (TASS) qui sont pourtant plus coûteuses et plus longues127.
 
@@ -3332,7 +3278,6 @@ La maîtrise d'ouvrage stratégique de l'Etat est d’abord législative et rég
 \128. Articles L. 221-3.1, L. 224-13 et D. 122-10.
 
 <!-- p. 135 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Or, il est très rare que les études d’impact de ces mesures, quand elles existent, analysent ou garantissent leur faisabilité technique et fixent un calendrier réaliste pour leur mise en œuvre.
 
@@ -3367,7 +3312,6 @@ Sur le fond, la stratégie implicite a été jusqu'à récemment de ne pas accé
 \129. Les articles L. 227-1 et L. 228-1 du CSS confient un suivi annuel à un conseil de surveillance réuni au moins deux fois par an et dont le président « remet un avis au parlement sur la mise en œuvre » de chaque COG. Cette procédure n’a pas été mise en œuvre, sauf pour l’année 2007, privant ainsi la tutelle d’un moyen de suivi stratégique, qui, au moins en matière informatique, aurait pu être éclairant.
 
 <!-- p. 137 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ##### 2 – Un schéma directeur informatique non validé
 
@@ -3408,7 +3352,6 @@ Ainsi, le forfait journalier de 18 € créé en 2006 pour les actes d’un mont
 La facturation des soins appellera la mise en œuvre de 14 millions de factures individuelles par an, multipliant par plus de mille la charge de travail antérieure. Cette facturation avait été programmée pour 2005 mais le Parlement doit, depuis lors, la reporter d’année en année, faute que le ministère, qui n’a recruté un chef de projet que début 2010, dispose des moyens d’assurer son rôle de maître d’ouvrage 131 . L’échéance est actuellement fixée à 2013.
 
 <!-- p. 139 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Le ministère partage le constat de la Cour selon lequel le législateur avait fixé des délais irréalistes, qui ne tenaient compte ni du niveau informatique restant à atteindre par les hôpitaux, ni de la non-disponibilité à l’époque d’outils de consultation des droits, ni encore de la capacité de la CNAMTS à réaliser avec les moyens existants un tel outil.
 
@@ -3445,7 +3388,6 @@ Ces défaillances de l’Etat n’ont de surcroît pas été compensées par la 
 Certes, la CNAMTS a progressivement renforcé la coordination entre ses directions « métiers » (maîtres d’ouvrage délégués) et sa direction déléguée des systèmes d’information (DDSI, qui est maître d’œuvre). De plus, son processus de prise de décisions stratégiques a été récemment amélioré, en étant toutefois trop souvent limité à des décisions ponctuelles. La DDSI s'est dotée d’un dispositif d’évaluation des interactions entre les projets et de sécurisation des plans et calendriers de travail, de nature à réduire les écarts entre la stratégie et sa concrétisation, mais elle ne l'a fait qu'en 2009, et « l’observatoire stratégique » annoncé en 2007 n'est apparu qu’en 2010. Il est toutefois équitable d'observer qu'en comblant, surtout depuis 2009, des retards de diverses natures, elle réunit progressivement les conditions de changements plus radicaux. 132. Réunion CNAMTS-tutelle du 18 juin 2007.
 
 <!-- p. 141 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ### II - La conformité aux normes et aux bonnes pratiques
 
@@ -3486,7 +3428,6 @@ Le problème est aggravé par les mises inopinées en file d’attente pour fair
 La situation serait encore plus tendue si la CNAMTS n'avait pas différé sine die le lancement, ne serait-ce qu'au stade de la maîtrise d'ouvrage, de modernisations dont l'absence prolongée obère cependant la productivité de la branche. 134. L’urbanisation informatique est l'organisation d’un système d'information en zones, sous-systèmes, etc. L'architecture applicative comprend l’ensemble des composants logiciels constituant la partie automatisée, leurs modalités d’assemblage et de communication. Cette dernière n’a pas non plus été formalisée, ni donc maîtrisée.
 
 <!-- p. 143 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Maîtrise d'ouvrage: deux exemples d’informatisation incomplète
 
@@ -3525,7 +3466,6 @@ Mais si, en matière de qualité, certains secteurs du système d’information 
 \136. La CNAMTS estime qu'il lui a manqué 93 emplois de ce type pour respecter le calendrier des développements de 2009. Une plus prompte restructuration lui aurait permis de les recruter (cf. infra).
 
 <!-- p. 145 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Maîtrise d’œuvre : cinq exemples de projets à problèmes
 
@@ -3566,7 +3506,6 @@ S’agissant du contrôle interne de l’informatique, les anciens comités rég
 \138. Cour des comptes, RALFSS, septembre 2006, op. cit., pages 111 et suivantes.
 
 <!-- p. 147 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Des audits nombreux sont désormais conduits au sein des caisses régionales139 et primaires ; leurs rapports, concis, identifient souvent, notamment en matière d’informatique comptable, les écarts entre pratiques et normes. Toutefois, au sein de la DDSI et des CTI, ils ont tardé jusqu’en 2008 à être réalisés et leur suivi a été inégalement assuré (dans une grande CPAM, le responsable informatique n’a même pas été destinataire du rapport). Des comités en cours de mise en place pourront y remédier.
 
@@ -3603,7 +3542,6 @@ Nombre d'incidents sont, au demeurant, traités dans le désordre, sans passer p
 \140. Le pilotage, le suivi et la maîtrise d’ouvrage de l’exploitation sont, quant à eux, dispersés entre le siège (Rennes), Valence (10 agents), Valenciennes (15) et côté de projets mal coordonnés d'amélioration, la DDSI prévoit la mise aux normes du dispositif en 2010 et a commandé, après l'enquête de la Cour, un outil de gestion des incidents et des problèmes.
 
 <!-- p. 149 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Face à ces incohérences persistantes, des audits effectués par la Cour depuis 2006 ont mis en évidence des risques importants de sécurité informatique. La CNAMTS a de son côté constaté en 2009 qu’elle ne remplissait pas intégralement 18 % des objectifs de contrôle ISO 27002, s’agissant de la sécurité physique, des accès, de l’exploitation, des télécommunications, de l’acquisition, du développement et de la maintenance des systèmes, comme de la gestion susvisée des incidents. Les visites sur place par la Cour l’ont illustré, de manière parfois fâcheuse, même si la CNAMTS indique avoir depuis lors pris les mesures nécessaires.
 
@@ -3642,7 +3580,6 @@ En premier lieu, la DDSI comptait 933 agents au 31 décembre 2009 (voir la carte
 \141. Suite à une révision de la nomenclature des emplois en 2006, une analyse de leur évolution au regard de la période antérieure n'est guère possible. La tendance serait cependant à la baisse, notamment dans les CPAM (-5,5 % entre 2006 et 2009 selon la comptabilité analytique).
 
 <!-- p. 151 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Sites de la DDSI au 31 décembre 2009: 933 agents
 
@@ -3735,7 +3672,6 @@ Les caisses régionales et primaires font, respectivement et à de rares excepti
 \142. Par ailleurs, le siège emploie, hors DDSI, 62 autres informaticiens, 128 agents non informaticiens affectés à la maîtrise d'ouvrage et à la maîtrise d'œuvre. On compte aussi 19 agents mis à sa disposition par les CPAM et inclus dans les 360 mentionnées ci-après. 143. Les 32 centres de transmission électronique intercaisses (CETELIC), hérités de l'époque mécanographique, ont été remplacés par les 9 CTI.
 
 <!-- p. 153 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 d’objectifs, les mêmes outils et les mêmes tableaux de bord nationaux, mais elles emploient, localement, plus de 1 600 informaticiens (en incluant les 360 précités œuvrant pour la CNAMTS)144. La CPAM des Bouches du Rhône compte ainsi une direction des systèmes d’information de 104 agents, dont 14 figurant parmi les 360 précités, alors que ses missions, identiques à celles des autres caisses, appellent des outils identiques. Certes, la maintenance et la sécurité des quelque 100 000 postes de travail du réseau justifient une partie de ces effectifs. Mais ces agents sont en majorité affectés au développement d’applications locales qui sont soit concurrentes d’outils nationaux, soit répliquées sans être toujours mises en commun.
 
@@ -3770,7 +3706,6 @@ La stricte affectation des informaticiens de la branche en fonction des priorit�
 Il revient donc à l’Etat et à la CNAMTS de faire appliquer les recommandations que la Cour réitère ici, et en premier lieu d’unifier la gestion de l'intégralité des informaticiens de la branche, hors les équipes de support matériel et local, sous une même direction stratégique. 145. Rapport annuel sur le financement de la sécurité sociale de septembre 2007, p. 134 : « cette situation va à l’encontre d’une recommandation précédente de la Cour qui demandait, outre l’interdiction du développement d’applications locales concurrentes des outils nationaux, le rattachement des informaticiens développeurs à la direction nationale de la branche ». Ces recommandations figuraient dans l’édition de septembre 2006 du même rapport annuel, p. 118. 146. Lettre-réseau DDO-139/2009.
 
 <!-- p. 155 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ###### B – La gestion du parc immobilier
 
@@ -3823,7 +3758,6 @@ L’amélioration de la productivité de la branche et la réduction de ses coû
 L'apparente abondance budgétaire a ainsi freiné l'assimilation par l’encadrement intermédiaire des contraintes budgétaires et de la nécessité 147. Légende: AMOA : achats de services d'assistance à maîtrise d'ouvrage. BEP : budget de l'établissement public. FNGA : fonds national de la gestion administrative. CNAVTS : prestations de services facturées par la caisse nationale d'assurance vieillesse. Organismes : y compris la valeur des logiciels comptabilisés comme créés dans le réseau; en revanche, non compris 123 M€ de logiciels « créés CNAMTS » en 2009, première année de leur prise en compte.
 
 <!-- p. 157 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 d’opérer des arbitrages coûts/avantages. Il n’y a guère eu de méthodologie de valorisation des projets d’applications en termes de coûts prévisionnels et d’avantages escomptés.
 
@@ -3922,7 +3856,6 @@ La durée conventionnelle du travail dans les caisses est d’ailleurs mal connu
 La durée conventionnelle de travail se situe, dans les organismes de sécurité sociale questionnés lors de l’enquête, autour de 1 550 heures par an, soit en deçà de la durée prévue par le code du travail de 1 607 heures. Le maintien de jours de congés supplémentaires pour
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 « fractionnement »149, pour ancienneté ou encore pour enfant à charge explique l’essentiel de cet écart, dont l’effet varie un peu d’une branche à l’autre150, notamment selon l’ancienneté des personnels.
 
@@ -3975,7 +3908,6 @@ Jusqu’en 2006 l’ensemble de ces données étaient publiées par l’UCANSS m
 -d’une part, les congés et repos excédant les cinq semaines légales, lesquels représentent pourtant 23,6 % du total des absences en raison du caractère généreux de la convention collective ; - d’autre part, les absences, y compris pour maladie, dès lors qu’elles ne donnent pas lieu à rémunération au moins partielle (15,3 % des absences). Ceci laisse notamment de côté les agents en congés sans solde et ceux qui ont épuisé leur droit à maintien du salaire sans reprendre leur activité. Ces derniers, bien que bénéficiant souvent d’une pension d’invalidité, disposent d’un droit au retour pendant cinq ans durant lesquels ils restent dans les cadres. Ils devraient donc faire l’objet d’un suivi spécifique en raison des conséquences que peut faire peser ce droit de retour sur les effectifs des organismes concernés.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 La logique qui inspire ces choix est opaque et semble avant tout correspondre à un besoin d’affichage et au souci de réduire le taux d’absentéisme apparent.
 
@@ -4027,7 +3959,6 @@ Les écarts, mais aussi les amples variations dans leur mesure, peuvent avoir pl
 \155. Le comité technique des activités de services représentait en 2007 22 % de la population salariée affiliée au régime général : activités financières et cabinets d'études, assurance, recherche publique, collectivités territoriales et administration hospitalière, autres administrations, activités générales de la sécurité sociale…
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 -lorsque les activités sont comparables, les conditions d’âge peuvent être très différentes. Ainsi la part des salariés de 50 à 59 ans est de 52,5 % dans les OSS mais seulement de 35,3 % dans le CTN H.
 
@@ -4092,7 +4023,6 @@ Evolution de l’absentéisme maladie par branche et régime
 Mais la variation est encore plus importante entre organismes. Alors que leur activité est très comparable, que les conditions 157. Ce taux ne comprend pas l’absentéisme non rémunéré. En effet, depuis 2004 les données publiées l’excluent. Pour les années 1997 à 2003 on a donc corrigé les taux globaux en défalquant la composante non rémunérée. 158. Selon une étude de la CNAMTS de novembre 2006 la pointe d’absentéisme chez l’ensemble des salariés se serait produite en 2003 alors qu’elle a été constatée en 2001 pour les salariés des OSS.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 d’indemnisation des arrêts maladie sont soit identiques soit très proches, les taux d’absentéisme n’en sont pas moins très variés, comme le montre pour 2007 le tableau qui suit.
 
@@ -4164,7 +4094,6 @@ Pour être pleinement efficace, l’action de prévention de l’absentéisme de
 L’analyse des données confirme que, dans les OSS comme ailleurs, les arrêts courts sont les plus nombreux mais qu’ils ne représentent qu’une très faible part des jours perdus (16 %), comme il ressort du tableau suivant :
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 <!-- tableau id=p170-t201 pages=170 -->
 - **Titre** : Fréquence et durée des arrêts
@@ -4226,7 +4155,6 @@ Ce tableau semble donc confirmer une adéquation presque parfaite entre les cond
 \162. On n’a retenu, pour éviter le biais résultant du fait que les salariés présents depuis plus d’un an sont généralement plus âgés que ceux présents depuis moins d’un an, que les agents nés entre 1963 et 1982, c’est-à-dire ceux âgés en 2007 de 25 à 44 ans, toutes catégories d’âges pour lesquelles les sinistralités sont très proches.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 <!-- tableau id=p172-t201 pages=172 -->
 - **Titre** : Conditions d’indemnisation sur la durée des arrêts sur les 25-44 ans
@@ -4288,7 +4216,6 @@ L’analyse des caractéristiques géographiques confirme enfin la spécificité
 \164. Pour 100 salariés, il y a eu entre le 1er janvier 2006 et le 31 août 2008, 3,46 arrêts longs dans les organismes du CTN H, 5,58 dans la population générale et 7,93 dans la sécurité sociale. 165. De 2,52 % à 1,05 %. 166. Dans la sécurité sociale, les arrêts longs représentent la moitié des jours perdus et un tiers sont causés par des troubles psychiques qui seraient divisés par 2,5.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 maladies psychiatriques, avec 45,2 % par exemple pour PACA (contre une moyenne nationale de 33,77 %) en matière d’arrêts maladie et 66 %, (à comparer à une moyenne nationale de 51,4 %) en matière d’invalidité.
 
@@ -4327,7 +4254,6 @@ Outre le taux d’absentéisme maladie global 2007, ont donc été inclus dans l
 -les taux d’absentéisme court, c’est-à-dire l’ensemble des arrêts de un à cinq jours ouvrés pour lesquels la possibilité pour les employeurs d’agir serait plus forte ; - le taux d’absentéisme de 2006 car il n’est sans doute pas sans influence sur l’absentéisme de 2007, d’abord parce qu’une partie des affections ayant justifié des arrêts de travail au titre d’une année a une forte probabilité de se poursuivre au moins une partie de l’année suivante. Une deuxième raison résulte du caractère auto-entretenu de l’absentéisme : dès lors qu’une certaine tolérance ou « permissivité organisationnelle » se développerait, les arrêts augmenteraient ; - l’âge des agents car l’absentéisme est faible avant 40 ans mais croît à peu près linéairement et rapidement à partir de cet âge. La part des salariés âgés est donc plus susceptible d’expliquer les écarts que l’âge moyen des salariés d’un organisme (la Cour a retenu la part des salariés de plus de 55 ans) ; - le sexe des agents ; - la qualification des agents car le lien entre qualification et absentéisme maladie est relativement documenté, même si la causalité n’est pas univoque. Ont été testés la part des agents appartenant aux trois premiers niveaux de classification de la convention collective dans le régime général (employés) ainsi que le niveau moyen de rémunération ; - le temps de travail des agents ; - la taille des organismes car l’absentéisme est réputé croître avec la taille des organisations, en raison notamment de la pression plus forte qui s’exercerait sur les salariés dans les petites structures et d’une moindre tolérance et ou d’une plus grande surveillance ; - les conditions de travail car de mauvaises conditions de travail, l’exposition à une charge de travail forte ou au stress contribuent positivement à l’absentéisme. Plutôt qu’une appréciation directe, c’est par la prise en considération de la précarité des situations sociales des populations d’assurés que ce facteur a été intégré pour certains organismes : taux de bénéficiaires du RMI par rapport aux allocataires (CAF) ou nombre de bénéficiaires de la CMU par département (CPAM) ; - la santé, mesurée indirectement par les taux départementaux ou régionaux d’ALD et d’IJ par bénéficiaire en âge d’activité et par les données épidémiologiques régionales disponibles sur les grandes épidémies récurrentes (gastro-entérites, grippes) ; - le facteur culturel car parmi les organismes ayant les plus forts taux d'absentéisme, on trouve sept caisses du sud-est de la France. La Cour a donc intégré un facteur « culture régionale » qui traduirait une propension géographique à l’absentéisme mesurée par les taux d’absentéisme des OSS situés dans la même région administrative ; - la performance globale de l’organisme, mesurée par la part de la rémunération correspondant à l’intéressement ; car plus le management serait efficace et motivant, meilleurs seraient les résultats obtenus et plus faible l’absentéisme.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 ##### 2 – Les corrélations mises à jour
 
@@ -4356,7 +4282,6 @@ De cette méthodologie (régression linéaire), on peut déduire pour chaque org
 [^168]: 168 La Cour n’a par ailleurs pu rapprocher le taux d’absentéisme du taux de dépression que dans le cas des CMSA, la CNAMTS n’ayant communiqué qu’une partie des informations nécessaires. 169. Nombre de degrés de liberté important du fait de la population des échantillons au moins égale à 100, test de Fisher satisfait, coefficients de régression significatifs.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 A défaut de déterminer chaque année les taux attendus, les caisses nationales devraient donc au minimum retenir l’évolution du taux d’absentéisme comme critère de jugement de l’action des OSS et non le taux lui-même comme elles le font aujourd’hui.
 
@@ -4404,7 +4329,6 @@ Mais de façon générale, l’absence d’impulsion du niveau central se tradui
 Un dernier enseignement, cependant, doit être signalé : la mobilisation par un organisme de l’ensemble des leviers qui sont aujourd’hui à sa disposition ne lui permet pas toujours d’obtenir des résultats probants. Ainsi peut-on citer dans la branche maladie le cas d’une caisse primaire ayant diagnostiqué dès 2004 un absentéisme fort et dont le score global sur les actions menées (83 %) la classait en 5ème position nationale, avec une action équilibrée entre les trois composantes (85 % pour la prévention, 85 % pour la dissuasion et 79 % pour l’analyse). Pourtant son taux d’absentéisme maladie était encore de
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 4,59 % en 2007 pour un taux attendu sur la base de la régression linéaire réalisée par la Cour de 3,88 %.
 
@@ -4441,7 +4365,6 @@ Celles-ci doivent donc agir de manière plus déterminée : par un effort accru 
 \170. Circulaire interministérielle du 14 septembre 2005, relative à l'épargne salariale (fiche n° 5 du « dossier intéressement »).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -4476,7 +4399,6 @@ La Cour a entrepris un premier bilan des actions réalisées ou engagées pour l
 [^171]: 171 . Ce domaine a fait l’objet d’investigations approfondies du conseil des prélèvements obligatoires. Voir son rapport sur « la fraude aux prélèvements obligatoires et son contrôle », de mars 2007. Ce rapport indiquait notamment qu’en 2005, les contrôles fiscaux et sociaux ont abouti à un montant de redressement de 15,1 Md€. L’estimation de la fraude est un exercice complexe : elle serait de l’ordre de 2 % du PIB selon les indications fournies par ce même rapport. 172. Parallèlement, une enquête a été menée sur la lutte contre la fraude dans l’assurance chômage. Elle a donné lieu à une insertion dans le rapport public annuel de la Cour paru en février 2010.
 
 <!-- p. 185 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ### I - Une prise de conscience récente des enjeux
 
@@ -4513,7 +4435,6 @@ L’établissement d’un plan pluriannuel devrait être une mission explicite d
 [^174]: 174 . Cet objectif nouveau est compatible avec des priorités anciennes, toujours actuelles, et notamment avec l’objectif, d’une certaine manière symétrique, de favoriser l’accès aux droits : certains assurés ignorent leurs droits et ne bénéficient pas des prestations qui leur sont destinées. Cet objectif reste très important. 175. Voir le RALFSS pour 2009, la durée d’assurance dans le calcul des droits à la retraite, p. 321.
 
 <!-- p. 187 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 #### B – Une évaluation progressivement affinée
 
@@ -4568,7 +4489,6 @@ Pour la branche retraite, aucune estimation n’est disponible, même si là aus
 \177. Une procédure rénovée est prévue pour la fin de l’année 2010, qui permettra que le système d’information sur les fraudes de la DSS soit intégré avec ceux des caisses nationales prestataires. 178. Il s’agit soit des fraudes signalées par d’autres régimes, comme le RSI, soit des fraudes concernant plusieurs organismes.
 
 <!-- p. 189 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 Les travaux les plus avancés d’analyse d’échantillons ont été menés dans la branche famille. La CNAF a réalisé en effet, au second semestre 2009, une évaluation des fraudes, à partir d’un échantillon représentatif de plus de 10 000 dossiers. Avec l’inévitable marge d’incertitude179, les travaux réalisés semblent constituer une première base de travail solide qui permet de donner un ordre de grandeur de la fraude totale dans la branche famille, qui atteindrait environ 675 M€ par an, comme le montre le tableau suivant (qui extrapole le taux constaté dans l’échantillon à l’ensemble de la population des allocataires, avec deux bornes soulignant l’incertitude statistique liée à cette projection).
 
@@ -4611,7 +4531,6 @@ Pour autant, il doit être possible d’établir un référentiel, qui offre d�
 \181. La DNLF considère que ce chiffre est minoré. De fait, l’incidence de certaines formes de fraudes est sans doute minimisée. Ainsi pour une forme « frictionnelle » de travail clandestin, destiné à éviter des effets de seuil pour l’accès au droit à certaines prestations, très difficile à détecter et même à estimer avec la méthode retenue. 182. Dans une note présentée au conseil d’administration le 6 avril 2010.
 
 <!-- p. 191 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 circulaire du 16 mars 2010, les comportements qui devaient être présumés frauduleux et donc sanctionnés à ce titre ; c’est le cas d’une omission de déclaration de ressources pendant plus de douze mois. Il restera à vérifier que les caisses locales appliquent ces critères, alors même que leurs pratiques actuelles restent inspirées par une qualification beaucoup plus restrictive, fondée sur les critères retenus par la jurisprudence pénale.
 
@@ -4650,7 +4569,6 @@ Le guide établi par la DSS, en décembre 2009, sous l’intitulé de « guide p
 On comprend que, selon les documents de synthèse établis par les caisses nationales (et notamment par la CNAF), les organismes de base s’avouent gênés par la multiplicité des supports juridiques qui autorisent des échanges. Il paraîtrait dès lors souhaitable de procéder à une remise à plat du droit désormais constitué ; peut-être en introduisant, comme le propose la DNLF, une habilitation générale, analogue à celle qui existe pour les échanges de données en matière de lutte contre les fraudes aux prélèvements183. Il conviendrait alors de supprimer en contrepartie les dispositions actuelles devenues ainsi inutiles.
 
 <!-- p. 193 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 Il serait utile en outre qu’un tableau périodique (par exemple annuel) récapitule l’état d’avancement des différents textes d’application encore attendus et signale également les circulaires prises par chaque régime ou chaque branche pour informer les organismes de base et leur préciser les conditions de mise en œuvre. Un tel suivi d’ensemble n’existe pas à l’heure actuelle et la tutelle n’est pas informée de toutes les circulaires (ou « lettres réseau ») que les caisses nationales adressent aux caisses de base pour traduire les dispositions nationales.
 
@@ -4685,7 +4603,6 @@ Ainsi, pour la branche famille, deux croisements sont opérationnels : les donn�
 \185. Bien entendu, tous les doublons générés ne sont pas nécessairement frauduleux, certains pouvant tenir aux lenteurs des procédures de radiation. 186. Par exemple, des prestations familiales servies par une CAF et par la mutualité sociale agricole ou une pension d’invalidité par une CPAM, en même temps qu’une allocation d’adulte handicapé (AAH) servie par une CAF. 187. Les suites données à ces indus, potentiellement frauduleux pour une part, se sont d’ailleurs avérées insuffisantes, du double point de vue de la caractérisation et des sanctions (ainsi qu’il sera développé infra).
 
 <!-- p. 195 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 revenus liés au RSA, celles relatives à la résidence en France font l’objet d’un échange avec la DGFiP.
 
@@ -4720,7 +4637,6 @@ De fait, les volets « anti-fraudes », inscrits dans la dernière génération 
 La priorité affichée à la lutte contre la fraude aux prestations s’est traduite également par un renforcement des effectifs spécialisés, dédiés à cette fonction. Au niveau national, une administration de mission nouvelle a été créée, la délégation nationale à la lutte contre la fraude, dotée d’une douzaine d’agents de haut niveau. L’action de la DNLF est relayée dans chaque département par les comités opérationnels départementaux anti-fraude (CODAF) instaurés par un décret de mars 2010, pour coordonner les actions de l’ensemble des organismes concernés par la lutte contre la fraude aux prestations sociales.
 
 <!-- p. 197 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 En outre, chaque caisse nationale s’est dotée d’une structure spécialisée, chargée d’impulser des actions dans son réseau : limitée à une cellule au sein de la CNAVTS et de la CNAF, celle-ci compte plus de 30 agents spécialisés au sein de la CNAMTS.
 
@@ -4753,7 +4669,6 @@ Un exemple peut être donné de l'absence de diffusion des « meilleures pratiqu
 \188. Les traitements de substitution des dépendances aux opiacés (TSO) suppriment les signes de manque consécutifs à l’arrêt de l’héroïne, en permettant aux personnes une réinsertion sociale. Mais sa distribution peut donner lieu à un usage détourné et donc à des trafics, par revente.
 
 <!-- p. 199 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 #### B – Des actions à diversifier pour la prévention des fraudes
 
@@ -4786,7 +4701,6 @@ Dans la branche maladie, de même, certains éléments qui laissent présumer de
 Des observations voisines pourraient être faites pour les dépassements pour exigence d’un patient (DE), qui sont parfois très fréquemment facturés par certains médecins, jusqu’à 90 % des prescriptions, pour une centaine de médecins, en 2006, sans entraîner de réaction de la CNAMTS.
 
 <!-- p. 201 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 ##### 2 – Des organisations hétérogènes et peu efficaces
 
@@ -4823,7 +4737,6 @@ Lorsque la dissuasion et la prévention ont échoué et que l’intention fraudu
 [^191]: 191 Mais dont les autorités, contrairement à l’Algérie, ont donné leur accord à l’expérimentation d’une procédure d’agrément, par les consulats français, des structures chargées de recueillir des informations sur les personnes bénéficiaires de prestations versées par les régimes français de sécurité sociale.
 
 <!-- p. 203 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 Il est encore tôt pour vérifier les progrès dans la récupération des sommes recouvrées ou la mise en place du système de pénalités administratives (cf. supra). Certains éléments paraissent cependant peu encourageants.
 
@@ -4856,7 +4769,6 @@ Les progrès dans la capacité des organismes à mettre en place une panoplie di
 Les administrations de tutelle doivent prioritairement achever les chantiers en cours, en vérifiant avant l’introduction de nouveaux outils qu’ils pourront être assimilés par les caisses. Il convient désormais qu’elles vérifient en particulier :
 
 <!-- p. 205 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 -que l’on peut suivre dans toutes les branches l’évolution du taux de fraude estimé et l’impact du déploiement du contrôle interne par des analyses annuelles d’échantillons; - que l’on peut vérifier que la part des fraudes constatées continue de progresser et atteint des niveaux cohérents avec la fraude potentielle (ce n’est pas encore le cas) ; - enfin que la fraude sanctionnée est bien mesurable (ce qui suppose que les indus issus de fraudes soient partout bien distingués) et que les sanctions, à commencer par les pénalités, sont suffisamment appliquées, de manière à devenir plus dissuasives.
 
@@ -4897,7 +4809,6 @@ L’enquête de la Cour a permis de constater les défauts de fonctionnement de 
 \194. Dans la branche maladie, il s’agit de conseils. 195. Cette enquête a eu pour champ géographique cinq régions (Bretagne, Ile-de-France, Lorraine, Poitou-Charentes, Provence-Alpes-Côte d’Azur) et a concerné une centaine de caisses (30 CPAM, 27 CAF, 21 URSSAF, 5 organismes de la branche retraite, 10 caisses de RSI et 8 caisses de MSA).
 
 <!-- p. 208 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 ### I - Le fonctionnement des CRA
 
@@ -4948,7 +4859,6 @@ Ces données ne reflètent toutefois que partiellement l’activité des caisses
 Le délai de traitement des réclamations par les CRA peut être conséquent : dans les caisses enquêtées, les moyennes constatées, toutes réclamations confondues, étaient en 2008 de 145 jours dans la branche recouvrement, 107 jours dans la branche maladie, 82 jours dans la branche retraite et 59 jours dans la branche famille. En outre, les délais peuvent être très différents d’une caisse à l’autre dans la même branche ou au sein d’un même régime.
 
 <!-- p. 210 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 Ces délais moyens doivent être interprétés avec précaution, les organismes ne les calculant pas tous de la même manière. En premier lieu, la date de la réclamation peut être difficile à établir lorsque celle-ci est formulée oralement, les textes ne précisant pas la forme que doit prendre la saisine. En second lieu, si le délai s’entend en principe comme la durée s’écoulant entre la réception de la réclamation par l’organisme et la notification de la décision de la CRA, il en va souvent autrement.
 
@@ -4983,7 +4893,6 @@ Dans ces conditions, un partage de compétences en matière de remise de dettes 
 Pour la branche maladie, le traitement des demandes incombe, selon les caisses primaires, au directeur, à la CRA ou encore à des commissions ad hoc. Ainsi, parmi les six caisses primaires de la région PACA, trois ont créé ces commissions ad hoc, deux ont confié la compétence au directeur tandis que, dans la sixième, les remises de dettes sont traitées par la CRA. 200. L’article L. 355-3 du code de la sécurité sociale prévoit une auto-saisine de la CRA en cas d’erreur de la caisse pour des assurés ayant des ressources comprises entre une fois et deux fois le plafond des ressources permettant le bénéfice de l’allocation aux vieux travailleurs salariés (AVTS). La remise est automatique en cas de bonne foi (sans passage en CRA), si les ressources sont inférieures au plafond permettant le bénéfice de l’AVTS.
 
 <!-- p. 212 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Pour la branche famille, les CRA traitent en pratique, sauf exception, de l’ensemble des demandes de remise de dettes, même si une part importante des demandes bénéficie d’un examen plus rapide sous forme de « listes ».
 
@@ -5030,7 +4939,6 @@ Il faut à cet égard souligner que l’organisation prévue dans la convention 
 \202. On peut d’ailleurs s’interroger sur le caractère expérimental d’initiatives indivi-duelles qui durent pour certaines depuis plus de 10 ans et qui n’ont pas fait l’objet d’évaluations systématiques.
 
 <!-- p. 214 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 rajoute un échelon supplémentaire203 et va à l’encontre d’une rationalisa-tion du traitement des dossiers, source d’économies d’échelle.
 
@@ -5091,7 +4999,6 @@ Or, le traitement des recours diffère selon les CRA. Sur 27 CAF interrogées au
 \204. Pour mémoire, l’article R. 313-3 du code de la sécurité sociale prévoit une condition alternative à celle du nombre d’heures de travail pour avoir droit aux indemnités journalières, à savoir une condition relative au montant des cotisations payées.
 
 <!-- p. 216 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 -de 4 à 10 jours pour deux CRA ; - entre 10 jours et un mois, pour sept CRA ; - jusqu’à plus de deux mois pour une CRA.
 
@@ -5146,7 +5053,6 @@ Depuis 1971, les mères de famille salariées du secteur privé avaient automati
 Il en est résulté qu’entre le moment où cet arrêt a été rendu et celui où la loi de financement de la sécurité sociale pour 2010 a modifié l’article L. 351-4, les CRA se sont retrouvées en difficulté en cas de recours exercé par un père de famille. C’est ainsi que dans la pratique, les CRA, confrontées à ce type de recours pendant cette période, n’ont pas toutes rejeté la majoration demandée par un homme notamment pour éviter des condamnations. Il en est résulté une disparité de traitement des assurés selon les CRA.
 
 <!-- p. 218 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 b)  Le versement des prestations familiales au titre d’enfants étrangers entrés en France hors du cadre du regroupement familial
 
@@ -5197,7 +5103,6 @@ La mission nationale de contrôle, créée au début de l’année 2010, a succ�
 \208. L’estimation faite par la Cour du nombre d’annulations et de suspensions porte sur la période 2006/2009 (le nombre total de décisions annulées ou suspendues a été divisé par trois). La source du nombre de décisions favorables est le bilan annuel de la DSS sur l’activité des CRA.
 
 <!-- p. 220 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 #### C – Les solutions à mettre en œuvre
 
@@ -5238,7 +5143,6 @@ Ces décisions concernent principalement la branche famille, pour laquelle elles
 Pour maîtriser ce volume important de demandes, la plupart des caisses accordent automatiquement, à partir de critères prédéfinis, des remises de dettes totales. Pour ce faire, elles établissent une « présentation collective » ou sous forme de liste des demandes de remises de dettes. Toutefois une minorité de caisses (20 % des caisses enquêtées) reste réticente à ces pratiques et continue à procéder à des examens exclusivement individuels, ce qui conduit parfois les CRA à discuter de montants excessivement faibles (5 € à la CAF de Nancy). La volonté de ces organismes de conserver une capacité d’appréciation individuelle des demandes n’apparaît cependant pas incompatible avec la mise en œuvre d’une procédure semi-automatique d’examen des dossiers.
 
 <!-- p. 222 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 #### A – Des disparités importantes dans l’appréciation des ressources des demandeurs
 
@@ -5279,7 +5183,6 @@ Une majorité de caisses s’appuie sur des barèmes plus sophistiqués, proposa
 [^210]: 210 . Lorsque les informations relatives aux charges de logement ne sont pas disponibles, celles-ci sont réputées être égale à 25 % du montant des revenus et des prestations familiales.
 
 <!-- p. 224 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 Dans plusieurs cas, les barèmes visent à adapter le taux de remise de manière à ce qu’il soit fonction de la capacité de remboursement de l’allocataire (CAF de Vannes notamment).
 
@@ -5322,7 +5225,6 @@ Cette condition étant remplie, il y aura lieu aussi de fixer, à des niveaux n�
 \212. La référence européenne en matière de seuil de pauvreté est fixée à 60 % du revenu médian, soit un revenu mensuel inférieur à 908 € en 2007 pour une personne seule.
 
 <!-- p. 226 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 que cette demande émane de l’intéressé ou qu’il y ait eu auto-saisine de la CRA sur le modèle de ce qui existe dans la branche retraite.
 
@@ -5393,7 +5295,6 @@ L’organisation de la protection sociale dans les IEG repose sur des dispositif
 \214. Cette complexité a déjà été mise en évidence dans de précédents travaux de la Cour : voir le rapport public thématique sur les institutions sociales du personnel des IEG (2007), puis les « adossements » au régime général dans le cadre du RALFSS 2008 (« Aspects de la gestion des régimes de retraite », p. 357).
 
 <!-- p. 230 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 #### A – Les prestations en nature d’assurance maladie - maternité
 
@@ -5442,7 +5343,6 @@ Cette modalité permettrait en outre de remédier à des ruptures d’égalité 
 \215. Comme ceux des institutions sociales du personnel, le conseil d’administration de la CAMIEG comprend uniquement des représentants des salariés et des pensionnés des IEG. Cependant, l’intérêt que portent les employeurs à la protection complémentaire des salariés a conduit à instaurer une commission nationale paritaire de suivi (CNPS), à caractère consultatif, compétente pour la section des salariés.
 
 <!-- p. 232 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 ##### 2 – L’organisation de la gestion du régime spécial
 
@@ -5498,7 +5398,6 @@ Quelle que soit l’interprétation à retenir des dispositions statutaires, les
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 Malgré les économies de frais de gestion précédemment évoquées, les charges de fonctionnement du régime spécial demeurent excessives. Certes, elles s’élèvent en 2008 à 3,7 % du montant total des charges de prestations de base et complémentaires, ce qui peut paraître limité. Cependant, 60 % des charges de gestion administrative sont localisées à la CAMIEG alors que le régime complémentaire, qui constitue sa raison d’être, représente seulement 30 % des charges de prestations.
 
@@ -5537,7 +5436,6 @@ La suppression de la délégation de gestion des prestations familiales et du ci
 L’organisation est également complexe pour les revenus de remplacement, notamment les pensions de retraite.
 
 <!-- p. 236 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 ##### 1 – Les pensions de retraite
 
@@ -5578,7 +5476,6 @@ Des modalités distinctes ont été retenues pour l’application de ce principe
 - une fraction de 60 % (4 589 M€ en valeur actualisée ou 5 744 M€ en valeur courante). Son versement est étalé sur 20 années et prend la forme de quotes-parts annuelles de 287 M€ indexés sur l’inflation pour chacune des années 2005 à 2024. Elle est financée par la CTA.
 
 <!-- p. 238 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 -les conventions d’adossement avec les régimes complémentaires ARRCO et AGIRC ont pratiqué des abattements sur le montant des droits repris par ces derniers.
 
@@ -5623,7 +5520,6 @@ En fonction de leur objet, les cotisations sociales dans les IEG sont assises su
 -l’assiette du régime spécial de sécurité sociale des IEG, qui déroge à l’assiette de droit commun de l’article L 242-1 du code de la sécurité sociale (CSS) en excluant l’essentiel des primes et indemnités : le statut national du personnel des IEG prévoit son application aux cotisations invalidité, vieillesse et décès (IVD) et aux cotisations du régime complémentaire d’assurance maladie-maternité ;
 
 <!-- p. 240 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 -une assiette instaurée en 1996224, qui déroge également, quoique dans une moindre mesure, à l’assiette de droit commun de l’article L. 242-1 du CSS : le statut national du personnel des IEG prévoit son application aux cotisations d’assurance maladie, maternité et d’accidents du travail du régime général recouvrées par les URSSAF ; - l’assiette de droit commun de l’article L 242-1 du CSS : cette assiette est uniquement utilisée pour déterminer les cotisations sociales à la charge des employeurs des IEG dans le cadre de l’adossement aux régimes de droit commun du financement des prestations d’assurance vieillesse du régime spécial des IEG225.
 
@@ -5660,7 +5556,6 @@ Si le taux de cotisation permettant d’assurer la neutralité financière des r
 \226. Soit le taux de la cotisation patronale au régime général (12,8 %) diminué de la part correspondant aux prestations en espèces financées directement par l’employeur. Par ailleurs, salariés et pensionnés des IEG acquittent la CSG de droit commun. 227. Dans le cadre de l’adossement du régime spécial d’assurance vieillesse, les employeurs des IEG déclarent à la CNIEG l’assiette qui résulterait de l’application de l’article L. 242-1 du code de la sécurité sociale. Pour 2008, le montant de l’assiette déclarée au titre des salariés s’élève à 6 216 M€.
 
 <!-- p. 242 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 Or, le montant effectivement versé par les employeurs des IEG au titre des cotisations d’assurance maladie-maternité, des cotisations d’accident du travail et de la contribution de solidarité autonomie s’élève au total à 588 M€ pour cette même année 2008.
 
@@ -5697,7 +5592,6 @@ Certains employeurs contestent les redressements pour des motifs de procédure. 
 \229. Voir note de bas de page 220. supra. 230. Hors prise en compte des effets de sens opposé, dont le montant est inconnu, liés à l’absence d’éligibilité des employeurs des IEG aux allègements généraux sur les bas salaires et à la minoration de l’avantage « énergie » par rapport à l’avantage réel.
 
 <!-- p. 244 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 résultats des contrôles délégués par la CNIEG avaient été demandées à la tutelle, mais ne sont pas intervenues. Les contestations en cours rendent incertaine l’effectivité des redressements notifiés par les URSSAF.
 
@@ -5759,7 +5653,6 @@ En application de la LFSS pour 2009 et d’un décret du 28 juillet 2009, la CAD
 La contribution négative de l’adossement aux résultats de la branche retraite est inhérente à l’architecture du dispositif d’adossement. En effet, la soulte due par les entreprises des IEG a été déterminée à partir d’une évaluation actuarielle tenant compte de perspectives financières dégradées du régime général. En outre, les produits de la branche retraite intègrent à ce jour uniquement 60 % de la soulte.
 
 <!-- p. 246 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 a)  L’évaluation de la soulte
 
@@ -5790,7 +5683,6 @@ En effet, la LFSS pour 2005 a fait du FRR, et non de la branche retraite, le bé
 \234. Partie des droits adossés correspondant à des pensions de droit propre et de droit dérivé attribuées au 31 décembre 2004. 235. Pour l’essentiel, les ressources permanentes du FRR sont constituées par une fraction de 65 % du prélèvement de 2 % sur les revenus du capital. Le solde du prélèvement est affecté à la branche retraite du régime général et au FSV.
 
 <!-- p. 248 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 au FRR ; or, le déficit prévisionnel de la branche retraite pour 2005 était inférieur à la fraction de la soulte versée au FRR236.
 
@@ -5837,7 +5729,6 @@ Certes, comme le soulignent l’Etat et les employeurs des IEG, la mise en œuvr
 \237. Les conventions passées par la CNIEG avec l’ARRCO et l’AGIRC prévoient des « clauses de revoyure », qui consistent en un calcul définitif en 2010 des taux d’abattement sur les droits repris par comparaison du rapport de charges actualisé des IEG avec les rapports de charges moyens des régimes complémentaires. Ces clauses s’imposent aux signataires des conventions.
 
 <!-- p. 250 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 Cependant, comme il a été souligné, la neutralité actuarielle de l’adossement n’est pas assurée pour la branche retraite du régime général en raison d’erreurs initiales de prévision (voir 2. a) supra).
 
@@ -5880,7 +5771,6 @@ En revanche, il n’existe pas de contrainte juridique à l’équilibre de la s
 \238. Avant le début de l’exercice comptable, des taux de cotisation provisionnels sont fixés. Avant la clôture des comptes de l’exercice, ces taux sont ajustés à la hausse ou à la baisse en fonction du montant effectif des charges.
 
 <!-- p. 252 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 part annuelle de la fraction de 60 % de la soulte versée à la CNAVTS) et, plus encore, de l’incidence de l’évolution de la population (incidence de l’âge de départ en retraite et de l’espérance de vie) et du montant moyen des droits (incidence de la carrière) des nouveaux pensionnés sur les droits spécifiques acquis au 31 décembre 2004 au titre des activités régulées (transport et distribution).
 
@@ -5913,7 +5803,6 @@ Depuis le début des années 2000, les simplifications qui ont été apportées 
 \240. Qui porte sur les tarifs d’abonnement et non sur la consommation.
 
 <!-- p. 254 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -5962,7 +5851,6 @@ Au-delà des constats relatifs à la situation financière actuelle des hôpitau
 \241. La MECSS de l’Assemblée nationale a également abordé ce sujet dans son rapport d’information n° 2556 de juin 2010 : « Hôpital public : mieux gérer pour mieux soigner ». 242 . Direction générale de l’offre de soins (DGOS), agence technique de l’information hospitalière (ATIH) et direction générale des finances publiques (DGFIP). 243. La sélection n’a pas été constituée à partir de considérations tenant à la situation financière des établissements retenus.
 
 <!-- p. 258 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 ### I - Des difficultés financières concentrées mais mal mesurées
 
@@ -5999,7 +5887,6 @@ Si les établissements déficitaires sont nombreux, l’essentiel du déficit p�
 -en 2008, le déficit cumulé des 28 CHU-CHR déficitaires (dont l’AP-HP) représente 60 % du déficit total. La moitié de ce chiffre provient de quatre CHU : Hospices civils de Lyon (HCL), Assistance Publique-Hôpitaux de Marseille (AP-HM)245, Nancy246 et Nice. Les trois quarts provenaient de dix CHU, dont le déficit individuel dépassait 10 M€ : en plus de ceux déjà cités : Assistance publique-Hôpitaux de Paris (AP-HP), Nantes, Saint-Etienne, Strasbourg, Caen, Fort-de-France ; - les 486 CH sont dans, l’ensemble, dans une situation plus favorable, mais en leur sein la concentration des situations très dégradées est également forte. 10 % d’entre eux généraient en 2008 près de 40 % du déficit de leur catégorie. La situation de certains était inquiétante, si on en juge par le déficit rapporté aux recettes : plus de 10 % à Ajaccio et Montceau-les-Mines, voisin de 5 % et plus à Bastia (qui a cependant pu faire état d’une amélioration en 2009), Montluçon, Briey, Briançon, Aubagne, Senlis, Cherbourg. Pour de gros établissements comme Le 245 . L’AP-HM a quintuplé son déficit entre 2004 et 2008, malgré une légère amélioration en 2006. En 2008, le cumul des déficits dépassait 200 M€. 246. Le résultat du CHU de Nancy, légèrement positif en 2004, atteignait -32 M€ en 2008. Le cumul des déficits atteignait 51,5 M€.
 
 <!-- p. 260 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 Havre, Belfort-Montbéliard, Le Mans, le ratio se situe aux alentours de 3 %. Autant de réalités que le chiffre moyen agrégé (environ -1,5 %) ne laissait pas soupçonner.
 
@@ -6034,7 +5921,6 @@ Les chiffres globaux de la DGOS montrent certes une baisse rapide depuis 2006 de
 Mais l’enquête a montré, dans de nombreux hôpitaux, une situation nettement moins satisfaisante, avec des reports de charges qui n’ont pas forcément baissé et ont parfois même augmenté (par exemple au Mans ou à Tarbes248). La sincérité des comptes en est substantiellement affectée. 247. RALFSS 2007, page 93 et suivantes. 248. Entre 2006 et 2008, les reports sont passés de 4,8 à 5,4 M€ au Mans, tandis qu’ils sont passés de 1,9 à 4,2 M€ à Tarbes entre 2006 et 2007, où la pratique s’est néanmoins améliorée en 2008.
 
 <!-- p. 262 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 Le lien est d’ailleurs souvent clairement établi avec les tensions budgétaires. Le ratio « reports sur charges totales » dépassait 1 % à Senlis, Lannion et Verdun, par exemple, et même 3 % en 2008 au CH Sud-Francilien où les reports de charges ont été massifs. Cette pratique n’a donc pas disparu. Il est impératif que les ministères de tutelle veillent à ce qu’elle ne prospère pas de nouveau dans les années à venir.
 
@@ -6073,7 +5959,6 @@ Sur la partie de l’échantillon concernée, les retraitements aboutissent à u
 \250. Unités de soins de longue durée.
 
 <!-- p. 264 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 Les résultats retraités
 
@@ -6127,7 +6012,6 @@ Il est cependant délicat d’apprécier l’efficacité globale du dispositif e
 \253. La Cour a déjà examiné la cohérence de ces trois volets dans le RALFSS 2009. 254. Cf. RALFSS 2009 ainsi que chapitre II du présent RALFSS, pour l’analyse des économies supposées, intégrées en fait dans la détermination du taux de progression de l’ONDAM.
 
 <!-- p. 266 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 croissance de l’ONDAM fait l’objet de divers ajustements, « rebasages » et corrections de périmètres. Surtout, la capacité à respecter l’objectif voté est encore incomplète. Comme l’a montré le RALFSS 2009, elle n’a pas été parfaite en 2008 et le dépassement de 2009 sur les hôpitaux est actuellement évalué à 0,9 %. Pour autant, une évolution sensible de la dépense d’assurance maladie ne se traduit pas nécessairement par l’amélioration du résultat des hôpitaux : moins de 60 M€ d’amélioration en 2009 pour un accroissement de la dépense supérieur à 1,5 Md€.
 
@@ -6162,7 +6046,6 @@ Divers mécanismes sont intervenus pour atténuer ou étaler dans le temps l’e
 Le déploiement de la T2A dans les établissements pratiquant la MCO s’est fait de manière progressive à partir de 2004. L’objectif « 100 % T2A » a été formellement atteint en 2008, mais à cette date ont été mis en œuvre des « coefficients de transition ». Destinés à rendre plus douce la période de démarrage, ces coefficients retardent aussi inévitablement l’émergence de difficultés financières. Symétriquement, les EPS sous-dotés ne constatent que progressivement les gains du nouveau système de financement.
 
 <!-- p. 268 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 Les établissements jadis sur-dotés, censés se préparer à une baisse progressive de leurs recettes, ont ainsi vu en 2008 leurs recettes T2A affectées d’un coefficient supérieur à 1, calculé sur la base de l’activité de 2006255. Le mécanisme inverse s’applique aux établissements jadis sous-dotés. Chaque année, l’ARH puis l’ARS fixera le taux moyen régional de convergence des coefficients de transition, de manière à ce que tous les établissements se voient appliquer les mêmes tarifs en 2012 au plus tard.
 
@@ -6209,7 +6092,6 @@ Ce dernier trait explique en partie les écarts entre établissements : en 2007,
 \256. Cf. RALFSS 2009 : La mise en œuvre de la T2A : bilan à mi-parcours p. 171 et suivantes. 257. Idem.
 
 <!-- p. 270 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 Un lien apparaît, au cas par cas, entre l’évolution des MIGAC et la situation financière des établissements, alors même qu’une majorité des MIGAC est censée être la rémunération objective de missions impossibles ou difficiles à tarifer dans les GHS. Toutefois, de gros établissements attribuent aux approximations présidant au mode de calcul et d’attribution des MIGAC une part notable de leurs pertes (exemple Lens, Bordeaux, Lons-le-Saunier, Arras, Corbeil). A l’inverse, certains comme Caen en 2007 y ont sans doute gagné.
 
@@ -6248,7 +6130,6 @@ L’enquête sur le terrain a confirmé que tous les investissements n’ont pas
 [^259]: 259 . Les aides à l’exploitation sont regroupées au sein des AC, dont elles ont constitué le premier objet et représentent encore plus de 40 % en 2008 (961 M€), contribuant ainsi à leur pérennisation.
 
 <!-- p. 272 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 Les CHU, s’ils ne sont certes pas tous dans la situation de celui de Nancy, se sont fortement endettés pour financer une politique d’investissement très dynamique. Alors qu’ils concentrent les déficits d’exploitation, malgré une activité soutenue pour beaucoup d’entre eux, ils ne parviennent pas à équilibrer les charges nouvelles résultant de cette stratégie.
 
@@ -6279,7 +6160,6 @@ La dette des établissements comprend parfois des emprunts à risques et notamme
 \260. A Arras, les emprunts « à risque » s’élevaient à près de 120 M€ en septembre 2009 et représentaient 73 % de l’encours de la dette.
 
 <!-- p. 274 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 ont encore été contractés en 2009 (à Arras), alors que l’attention avait déjà été publiquement attirée sur les inconvénients de cette pratique261. On peut craindre de vrais sinistres à court ou moyen terme, avec des échéances à taux d’intérêt élevé qui semblent inéluctables. L’expertise suffisante ne paraît pas être disponible dans les EPS ni au sein de leur tutelle.
 
@@ -6316,7 +6196,6 @@ Dans l’échantillon de l’enquête, les cas de baisse de l’activité au cou
 Or, lorsque l’activité baisse, il est inévitable que les charges ne suivent pas immédiatement.
 
 <!-- p. 276 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 b)  Evolution des composantes de l’activité
 
@@ -6353,7 +6232,6 @@ Il se pourrait cependant que l’année 2009 marque, si l’on en croit les rés
 \263. Poids moyen du cas traité.
 
 <!-- p. 278 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 seraient amplifiés par la modernisation des systèmes d’information hospitaliers.
 
@@ -6392,7 +6270,6 @@ Rapportées à la dépense totale des établissements, les dépenses de personne
 Rapportées aux recettes d’exploitation, elles pèsent de façon croissante à mesure qu’on descend des CHU (80 %) jusqu’aux budgets inférieurs à 20 M€ (98 %). Parmi les établissements contrôlés, deux ne couvraient même pas les dépenses de personnel par leurs recettes d’activité (Magny-en-Vexin, Saint-Hilaire du Harcouët). Le premier a, du reste, fait l’objet d’un contrôle approfondi à la demande de l’ARH à cause de l’importance de son déficit. Ces établissements ont sans doute un problème de taille critique. Parmi ceux dont la dépense de personnel a dépassé 90 % des recettes d’exploitation, on retrouve Laval et, guère loin des 90 %, des établissements déjà signalés pour d’autres raisons comme Corbeil.
 
 <!-- p. 280 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 Les données nationales, notamment celles du comité d’évaluation de la T2A (de septembre 2009) font état d’une évolution des charges de personnel fluctuant entre +3 % et +5 % par an entre 2003 et 2007, évolution plus rapide que celle des produits pour 2007.
 
@@ -6431,7 +6308,6 @@ Au contraire, le lien est vérifié entre l’évolution des résultats, d’une
 La logique même de la réforme hospitalière, depuis 2003, est fondée sur l’idée de réactivité et d’adaptation, y compris dans la structure de l’offre, par opposition à l’ancienne logique de reconduction. C’est à cette fin que concourent les discours de responsabilisation des acteurs et les moyens de pilotage qui ont été développés. Le contexte financier incite à vérifier la réalité de cette réactivité.
 
 <!-- p. 282 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 ##### 1 – La réactivité des établissements
 
@@ -6462,7 +6338,6 @@ La DGOS suivait, à la fin de 2009, 238 établissements engagés dans une procé
 [^264]: 264 Selon l’ATIH, les AC versées à ce titre se sont élevées en 2008 à 76,5 M€, limitant ainsi à la moitié le déficit comptable des EPS concernés, ce qui signifie accessoirement que la plus grande partie des AC attribuées pour aider l’exploitation passe par d’autres canaux (cf. infra)
 
 <!-- p. 284 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 -les résultats sont en général hors de proportion avec les enjeux financiers. Souvent les objectifs des plans et contrats n’ont été que partiellement atteints lorsque la mesure en était possible (malgré des exceptions positives comme Montpellier). Mais même lorsqu’ils l’ont été dans une proportion honorable, comme à Montpellier, cela n’a pas été suffisant, en général, pour permettre aux établissements de poursuivre leur développement sur une base assainie. Il faut d’ailleurs signaler qu’à l’AP-HP le plan dit « Equilibre » s’est soldé en 2007 par un accroissement des effectifs en ETP.
 
@@ -6495,7 +6370,6 @@ Pour atteindre une amélioration durable, il faudra accroître la productivité 
 La seconde question, que le thème de la résorption du déficit ne permet pas d’aborder suffisamment, puisque la question se pose du point de vue des bilans comptables, est celle de la réduction de l’endettement et du financement des investissements à venir. Un point critique a été atteint dans la structure financière de nombreux établissements, alors qu’il reste des investissements à réaliser. Ceux-ci devraient désormais être mieux conditionnés à des prévisions réalistes d’activité et aux capacités de financement des établissements, ce que devraient favoriser les pouvoirs d’appréciation donnés aux ARS par le décret du 29 avril 2010.
 
 <!-- p. 286 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -6536,7 +6410,6 @@ Alors même que les questions liées à l’imagerie médicale supposent d’int
 Or la Cour constate que ce régime d’autorisation ne permet pas de répondre aux objectifs sanitaires (I), qu’il doit composer avec une rémunération des actes d’imagerie coûteuse et mal ciblée (II) et qu’au total la politique mise en œuvre n’intègre pas suffisamment les perspectives d’évolutions thérapeutiques, technologiques et organisationnelles (III).
 
 <!-- p. 289 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 ### I - Un régime d’autorisation insuffisant pour répondre aux enjeux de santé publique
 
@@ -6581,7 +6454,6 @@ Ces objectifs font l’objet d’un suivi régulier de la part de l’administra
 Corrélativement, le suivi des dépenses d’imagerie médicale réalisé par la CNAMTS montre une progression contenue à 2,9 % en 2007 comme en 2008, le taux d’augmentation des montants remboursés restant inférieur à celui du nombre d’actes dans chaque modalité, du fait notamment d’une baisse tarifaire de certains forfaits techniques.
 
 <!-- p. 291 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 #### B – Des résultats décevants du point de vue sanitaire
 
@@ -6626,7 +6498,6 @@ A l’Assistance publique-Hôpitaux de Paris, le nombre annuel d’actes d’IRM
 \268. La MEAH a été intégrée à l’agence nationale d’appui à la performance des établissements de santé et médico-sociaux (ANAP) par la loi HPST du 21 juillet 2009. 269. « Appui à l’organisation des services d’imagerie » mai 2009.
 
 <!-- p. 293 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Etant donné les écarts constatés, quelles que soient les données étudiées, un suivi plus systématique de la productivité de chaque appareil devrait être entrepris au niveau régional.
 
@@ -6669,7 +6540,6 @@ Le plan cancer 2003-2009 évaluait le besoin à 40 scanners et IRM dédiés aux 
 Aucun outil ne permet actuellement de suivre l’évolution de cet indicateur de qualité de la prise en charge des patients atteints de cancer. Du fait du développement de la technologie IRM et de ses propriétés non irradiantes, le nombre d’actes progresse plus vite (+32 % entre 2006 et
 
 <!-- p. 295 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 2008) que le nombre de machines installées (+25 % sur la même période) et l’accroissement du nombre d’appareils ne se traduit pas forcément par une réduction des délais d’accès.
 
@@ -6718,7 +6588,6 @@ L’assurance maladie applique pour le paiement des forfaits techniques un barè
 \271. Rapport d’évaluation des IRM dédiés et à champs modérés, publié en juin 2008 par la Haute autorité de santé (HAS). 272. Unité qui mesure le champ magnétique.
 
 <!-- p. 297 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 s’élève à 159 €, ce qui correspond à une activité de 8 000 actes par an, 70 % des appareils réalisant entre 4 500 et 8 000 actes par an et 30 % des appareils réalisant plus de 8 000 actes.
 
@@ -6755,7 +6624,6 @@ Les honoraires pour la réalisation d’un IRM s’élèvent à 69 €, quelle q
 En moyenne, un cabinet disposant d’un IRM qui prend en charge près de trois patients par heure perçoit donc un montant d’honoraires de 207 €. A cette rémunération, s’ajoutent les marges sur forfait technique évoquées plus haut comprises entre 24 et 27 € par acte, soit entre 72 et 81 € par heure, pour un total de rémunération, avant charges sociales, compris entre 280 et 290 € par heure, hors dépassement d’honoraires, ce qui correspond à plus de dix consultations pour les autres spécialités médicales. Il s’agit d’un taux horaire très élevé, anormalement coûteux pour la collectivité et inéquitable vis à vis des autres spécialités.
 
 <!-- p. 299 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 Dès lors, le montant des honoraires, constant quel que soit l’acte réalisé en IRM, devrait faire l’objet d’une différenciation en fonction de la lourdeur et de la durée de l’acte technique réalisé, sous réserve qu’une telle mesure soit accompagnée de contrôles ciblés. Par ailleurs, pour une même indication, les protocoles et donc les durées d’examen peuvent varier d’un radiologue à l’autre. Un mécanisme de financement incitatif aux meilleures pratiques devrait être recherché. Enfin, une baisse du taux horaire devrait conduire à un rapprochement avec les autres spécialités médicales.
 
@@ -6786,7 +6654,6 @@ Au contraire, si le patient est hospitalisé dans un établissement privé à bu
 \274. Le tarif du séjour s’appliquant dans ce cas étant inférieur au tarif du même séjour défini pour le secteur public.
 
 <!-- p. 301 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 Dans le secteur privé, tout acte réalisé est une source de recette, il n’est pris aucun risque de dépassement d’un forfait tout compris. Si on ajoute à cet avantage celui d’une rémunération à l’acte généreusement calculée, il n’est pas illogique que les demandes d’autorisations du secteur libéral se développent, d’autant que le nombre limité des machines installées protège de la concurrence et garantit un volume d’affaires conséquent.
 
@@ -6823,7 +6690,6 @@ Le développement de l’imagerie en coupe a beaucoup modifié les examens recom
 Ce principe devrait à lui seul être garant de la qualité de la prise en charge du patient et du respect du bon usage des actes d’imagerie médicale. Dans les faits, le manque de temps, la crainte de froisser son correspondant ou de ne pas être bien compris par le patient incitent le radiologue à pratiquer l’acte demandé, même quand il sait que celui-ci n’est pas adapté à la situation. Le radiologue se trouve donc souvent dans la situation de pratiquer un acte dont il peut tirer un profit financier mais qui déroge aux bonnes pratiques et risque de soumettre inutilement le patient aux radiations.
 
 <!-- p. 303 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 Le dispositif réglementaire existant permettrait d’exclure du remboursement les actes obsolètes. Or la révision de la nomenclature de 2005 n’a pas été suffisamment accompagnée d’une réflexion sur la pertinence des actes. Dès lors, des actes réputés inutiles par la Haute autorité de santé (HAS) sont remboursés par l’assurance maladie et donc fréquemment pratiqués.
 
@@ -6856,7 +6722,6 @@ En 2007, une étude « Courage277 », réalisée chez 2 300 patients atteints d�
 La recherche sur la maladie d’Alzheimer est orientée sur les modalités d’un diagnostic précoce pour une prise en charge plus efficace de la pathologie. Les résultats sont prometteurs tant avec l’IRM qu’avec le TEP mais sur des objectifs complémentaires. Toutefois, dès lors qu’il aura été décidé d’installer préférentiellement des IRM pour le diagnostic 277 . COURAGE pour “The Clinical Outcomes Utilizing Revascularisation and Aggressive DruG Evaluation”, présentée au printemps 2007.
 
 <!-- p. 305 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 et la prise en charge de ces malades, il est probable que l’on retardera d’autant l’autorisation d’un TEP dans les mêmes indications. La détermination des objectifs quantifiés par appareil orientera donc durablement le développement respectif des différentes techniques.
 
@@ -6889,7 +6754,6 @@ Les techniques de télétransmission des images et des données sont en passe de
 Toutefois, il reste à définir plus précisément la place de la téléradiologie : si son usage semble pouvoir être étendu à l’assistance de 279. FDG : 18 fluoro-desoxy-glucose.
 
 <!-- p. 307 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 services de radiologie voisins pendant les gardes, doit-elle permettre de se dispenser de radiologues dans l’hôpital pour faire fonctionner un scanner ou un appareil d’IRM ? A titre d’exemple, le centre hospitalier de Saint-Amand-Montrond recourt aux services d’une société de téléradiologie située à Monaco pour l’interprétation des scanners. En fonction de la réponse à cette question, le régime des autorisations devra être profondément repensé.
 
@@ -6928,7 +6792,6 @@ Cependant, le mode de tarification des actes d’imagerie en coupe, qui méconna
 Une révision des montants des forfaits techniques et des honoraires et la remédicalisation de la tarification semblent s’imposer tout comme la définition d’une organisation cible de l’offre d’imagerie médicale.
 
 <!-- p. 309 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -6967,7 +6830,6 @@ Les affections bucco-dentaires, outre leurs incidences locales, retentissent par
 Plus généralement, les enjeux sanitaires paraissent insuffisamment affirmés, pour ce qui concerne la prévention ou les contrôles sur la qualité des soins.
 
 <!-- p. 312 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 #### A – L’accès aux soins
 
@@ -7000,7 +6862,6 @@ L’analyse des besoins en soins est difficile et les éléments d’appréciati
 \283. Etudes et résultats n° 594 de septembre 2007 : Les chirurgiens-dentistes en France, situation démographique et analyse des comportements. 284. Selon une étude sur l’état de santé bucco-dentaire d’une population âgée du Grand Ouest relevant de la MSA, 80% de celle-ci avait des besoins de traitement. 285. Une étude de l’assurance maladie en Bretagne a notamment révélé que 21 % des résidents d’EHPAD n’y mangeaient qu’une nourriture mixée. 286. Manual of dental practice 2007.
 
 <!-- p. 314 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 En sens inverse, l’amélioration de l’état de santé bucco-dentaire de la population287, en particulier des plus jeunes, devrait limiter le recours aux soins dans les années à venir. Le nombre de dents cariées, absentes ou obturées (indice CAO) a fortement reculé chez les enfants de 12 ans, passant de 4,2 en 1987 à 1,9 à la fin des années 1990 puis à 1,2 en 2006288. En outre, une denture plus saine et mieux entretenue pourrait avoir peu à subir les effets du vieillissement et ce, jusqu’à un âge avancé. Enfin, les soins auxquels on doit avoir recours en vieillissant sont plus chers et moins bien remboursés, ce qui en limite la demande.
 
@@ -7031,7 +6892,6 @@ La réflexion sur ce sujet devrait intégrer trois autres pans, d’importance i
 \291. Mission odontologie confiée en avril 2003 par le ministre de la santé à trois chirurgiens-dentistes : D. Bois, J. Massonnaud, J. Melet. 292 . L’audit de l’appareil de formation odontologique établi conjointement par l’IGAS et l’IGAENR en décembre 2006 fait état de délais pouvant aller jusqu’à six mois.
 
 <!-- p. 316 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 comme la traduction d’un souci de « garantir la forme libérale de l’exercice de la chirurgie dentaire ». Cette dernière est pourtant très largement majoritaire, en dépit de l’existence, par ailleurs, de centres de soins mutualistes et territoriaux. L’engagement pris par l’assurance-maladie, qui n’a d’ailleurs pas eu pour contrepartie des contraintes réelles pour les professionnels, peut apparaître contestable au regard des difficultés d’accès aux soins de certaines catégories de la population en difficulté et/ou dans certaines zones. A tout le moins, l’assurance maladie ne devait pas s’interdire d’optimiser la répartition territoriale de ses centres de soins dentaires sous réserve d’avoir mis en place les conditions d’une gestion financière équilibrée de ces structures ; - les assistant(e)s dentaires : en l’absence en France de la profession d’« hygiéniste » qui existe dans de nombreux Etats étrangers, les assistant(e)s dentaires pourraient voir leur champ d’activités élargi, d’une part, à certains soins parmi les plus simples comme les détartrages, afin que les praticiens puissent se consacrer aux traitements les plus lourds, d’autre part, à des tâches de suivi bucco-dentaire, en particulier dans des institutions : écoles (cf infra), institutions accueillant des personnes handicapées, maisons de retraite, établissements pénitentiaires… Les chirurgiens-dentistes interviendraient dans un second temps, si les cas détectés le nécessitaient.
 
@@ -7060,7 +6920,6 @@ Le fonds CMU a commandé au DIES une étude par testing sur ce sujet, basée sur
 \295. Le plafond de ressources pour bénéficier de la CMUC est de 634,55€ par mois pour une personne seule en métropole. 296. Desprès et Naiditch, « Analyse des attitudes de médecins et de dentistes à l’égard des patients bénéficiant de la couverture maladie universelle complémentaire : une étude par testing dans six villes du Val-de-Marne », mai 2006. Les soins demandés avaient un caractère standard et urgent puisqu’il était fait état de symptômes créant une suspicion d’abcès dentaire.
 
 <!-- p. 318 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 hospitaliers compétents. Un nouveau testing, commandé à l’IRDES par le fonds CMU et réalisé à Paris à la fin de l’année 2008, confirme ces différents constats et met de plus en évidence une corrélation positive entre ce taux de refus et le revenu moyen par habitant selon les arrondissements.
 
@@ -7093,7 +6952,6 @@ Ceci plaide en faveur d’un examen aussi systématique que possible visant à i
 \299. De ce fait, des responsables de l’UFSBD se trouvent conduits à faire des préconisations dans le domaine de la prévention, alors que l’UFSBD elle-même peut être amenée à jouer un rôle majeur dans la mise en œuvre de ces préconisations. On peut ainsi citer la mission confiée en mars 2010 par la secrétaire d’Etat chargée de la famille et de la solidarité au président de l’UFSBD et au secrétaire général de l’ordre national sur la situation bucco-dentaire des personnes en situation de handicap.
 
 <!-- p. 320 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 être envisagé, au sein des établissements scolaires, en particulier dans ceux qui sont situés dans les zones les plus défavorisées, un examen par des professionnels mobilisés pour la circonstance et dotés de moyens adaptés, plutôt que de simples actions d’information et de sensibilisation.
 
@@ -7130,7 +6988,6 @@ Les contrôles matériels soulèvent des difficultés. Ils supposent d’examine
 La qualité et la sécurité des soins reposent aussi sur les conditions d’emploi et de formation des assistants(es) dentaires. Deux chirurgiens-dentistes sur trois emploient un(e) assistant(e) qualifié(e) et seulement un sur trois à temps plein -ce qui place la France parmi les Etats où cette profession est la moins développée. Cette situation apparaît peu satisfaisante au regard des obligations matérielles et sanitaires qui pèsent sur les cabinets dentaires, en particulier quant au respect de la chaîne de stérilisation. En effet, la plupart des actes de chirurgie dentaire sont invasifs et les instruments, réutilisables, sont souvent difficiles à nettoyer en raison de leur architecture complexe. Il en découle un certain risque de transmission infectieuse300.
 
 <!-- p. 322 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 Plusieurs études ont été diligentées sur ce sujet, notamment une enquête nationale réalisée par IPSOS en 2007. Concordant avec des études régionales, elle montre que les pratiques des chirurgiens-dentistes en matière d’hygiène et de stérilisation, si elles se sont améliorées ces dernières années, présentent encore des points faibles301.
 
@@ -7181,7 +7038,6 @@ Cette estimation soulève toutefois un certain nombre d’interrogations. L’ap
 Avant 2004 en effet, selon la CNAMTS, les caisses saisissaient les informations relatives à ces actes, sans pouvoir « certifier que l’ensemble des feuilles de soins des chirurgiens-dentistes comportait l’ensemble des actes hors nomenclature », pour la raison qu’« aucun texte législatif ou conventionnel ne précisait la mention ou non des actes hors nomenclature sur les feuilles de soins ». Il semble, en particulier, qu’ils n’étaient parfois pas déclarés quand le praticien n’accomplissait aucun autre acte, remboursable cette fois, au cours de la même séance. Pourtant, l’obligation d’indiquer tous les actes sur les feuilles de soins figurait dans la convention de 1997 303 . La LFSS pour 2004 a ensuite exclu explicitement la mention des actes médicaux non-remboursables sur les feuilles de soins, disposition reprise par la convention nationale des chirurgiens-dentistes de 2006.
 
 <!-- p. 324 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 En conclusion, on peut donc considérer que le SNIR comprenait une grande partie de ces honoraires jusqu’en 2004, mais normalement plus aucun depuis. Comme les précautions n’ont pas été prises pour éviter une rupture de série, les évaluations actuelles les sous-estiment donc, ainsi que le total des dépenses de soins dentaires. Ce coefficient d’ajustement n’est plus adapté par construction, puisqu’il avait pour fonction de prendre en compte une partie, mais non la totalité des actes non-remboursables. En outre, il convient de souligner que la progression, a priori rapide, du nombre d’actes hors nomenclature, notamment du fait de la diffusion des techniques d’implantologie, par ailleurs plus onéreuses304, joue également dans le sens d’une sous-évaluation.
 
@@ -7212,7 +7068,6 @@ Les revenus par praticien apparaissent en corrélation inverse avec la densité 
 Cette nomenclature (NGAP) date de 1972 mais est aujourd’hui toujours en vigueur pour les soins dentaires, alors qu’on la considère souvent comme obsolète, insuffisamment précise, voire inappropriée. Des ajustements, par le biais d’assimilations de certains actes à d’autres et de l’inscription de nouveaux actes, sur la proposition de la commission de hiérarchisation des actes et prestations, restent possibles. Toutefois, la NGAP n’a pas pu s’adapter correctement aux changements des techniques et des matériaux qui ont contribué à modifier profondément les conditions techniques d’exercice de cette profession. Elle peine à prendre en compte le coût réel des techniques, ainsi que la difficulté des différents actes et le temps qu’ils requièrent.
 
 <!-- p. 326 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 Certains d’entre eux, pourtant devenus d’usage courant, comme on l’a vu, ne sont toujours pas entrés dans la nomenclature et demeurent non-remboursables pour l’essentiel. D’autres, bien que fréquents, n’ont été inscrits à la nomenclature que tardivement, comme les inlays-core ou plus récemment les couronnes entièrement en céramique, dites « céramo-céramiques » (à la suite d’une décision de l’UNCAM de novembre 2009).
 
@@ -7241,7 +7096,6 @@ Les professionnels souhaitent la mise en œuvre de la CCAM, au motif que les tar
 En tout état de cause, une nouvelle nomenclature s’impose, plus adaptée, à coût maîtrisé pour l’assurance maladie et financée par redéploiement. Ceci suppose au préalable une évaluation précise de l’impact financier d’une application pleine et entière de la CCAM, éventuellement pour réfléchir à une hiérarchisation des taux de remboursement en fonction du service médical rendu (sur le modèle du remboursement des médicaments). Cette réforme permettrait d’afficher des taux de remboursement certes plus faibles qu’aujourd’hui, mais plus fidèles à la réalité, basés sur des tarifs conventionnels plus proches des prix effectivement facturés. Ceci vaudrait mieux que les actuels taux de remboursement globaux (y compris assurance maladie complémentaire) apparemment élevés, s’exprimant parfois en multiple du tarif conventionnel (300 % ou plus), mais qui sont en réalité limités et peu compréhensibles pour les assurés.
 
 <!-- p. 328 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 Naturellement, comme indiqué plus haut, il importe que cette rénovation s’étende au champ des actes non-remboursables. Sur les 333 libellés d’actes techniques contenus dans le référentiel d’odontologie de la CCAM, 123 correspondent à des actes non inscrits à la NGAP. Or ces actes ne sont maintenant plus des exceptions, seulement justifiées par des considérations de confort et d’esthétique, mais souvent des solutions à envisager en première intention.
 
@@ -7270,7 +7124,6 @@ De ce fait, une circulaire conjointe de l’ACOSS et de la CNAMTS du 14 juin 200
 \306. Cette question se pose dans le cas d’autres professions de santé pratiquant simultanément des actes remboursables et non-remboursables, comme les masseurs-kinésithérapeutes pour leur activité d’ostéopathe, ainsi que des pédicures/podologues. 307 . Qui porte principalement sur la mise en œuvre des conventions nationales modifiant l’assiette de participation de l’assurance maladie aux cotisations des professionnels de santé libéraux.
 
 <!-- p. 330 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 <!-- tableau id=p330-t202 pages=330 -->
 - **Titre** : Taux de cotisation d’assurance maladie applicables aux revenus des chirurgiens-dentistes
@@ -7318,7 +7171,6 @@ En premier lieu, cette revalorisation n’a pas privilégié les soins conservat
 \309. Estimation dont il a été établi plus haut qu’elle était sous-évaluée.
 
 <!-- p. 332 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 extractions elles-mêmes (+60 %). L’UNOCAM a d’ailleurs vivement critiqué ce choix.
 
@@ -7353,7 +7205,6 @@ Pour une couronne cotée SPR50, la lettre-clef valant 2,15 €, le tarif convent
 \311. Faute d’accord entre syndicats et pouvoirs publics, cette convention n’a toutefois pu être mise en œuvre que partiellement.
 
 <!-- p. 334 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 <!-- tableau id=p334-t190 pages=334 -->
 - **Titre** : Tarifs et remboursement des prothèses dentaires: quelques exemples
@@ -7393,7 +7244,6 @@ Le niveau des prix français est souvent présenté comme élevé. En la matièr
 \312. La DGDDI n'enregistre dans ses statistiques que les opérations de plus de 1 000 € ou 1 000 kilos dans le cas des échanges extracommunautaire, alors que les envois de prothèses donnent lieu à des colis postaux de faible valeur et de faible poids. 313. Les praticiens peuvent faire jouer la concurrence en amont, en diversifiant leurs sources d’approvisionnement, de sorte que les prothésistes qui importent des prothèses n’apparaissent pas en position, pour leur part, de profiter de cette baisse de prix pour accroître leurs marges.
 
 <!-- p. 336 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 <!-- tableau id=p336-t190 pages=336 -->
 - **Titre** : Prix relatifs de certains soins prothétiques en 1998
@@ -7437,7 +7287,6 @@ La question posée à cet égard consiste donc à savoir s’il convient :
 [^315]: 315 . On peut estimer la rente globale afférente, compte tenu d’une part des importations estimée à 30 % et d’un total d’honoraires de 5,6 Md€, à : (80/850)*30 %*5,6 Md€ - soit 155 M€. 316. Les soins, étant spécifiques à chaque patient, impliquent des coûts de recherche de l’information importants et rendent les comparaisons difficiles.
 
 <!-- p. 338 -->
-<!-- entete-page: 346 COUR DES COMPTES -->
 
 #### E – Quelle nouvelle répartition des responsabilités entre financeurs ?
 
@@ -7466,7 +7315,6 @@ Cette situation explique que les organismes complémentaires s’investissent de
 [^319]: 319 . En cas de refus, la convention ne peut être transmise au ministre pour approbation qu’après un délai de six mois.
 
 <!-- p. 340 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 ##### 2 – La réflexion sur le partage entre assurance maladie obligatoire et complémentaire.
 
@@ -7495,7 +7343,6 @@ En ce qui concerne les prothèses dentaires, le développement des importations 
 Une politique globale des soins dentaires fait défaut. Aucune stratégie explicite n’articule l’ensemble des problématiques tant d’accès aux soins dentaires, d’un point de vue financier ou géographique, que de prévention, de recherche, de formation, de stratégie thérapeutique et de hiérarchisation des actes. Cette situation tient en partie à la faiblesse des moyens de la puissance publique dans ce domaine, qu’il s’agisse de la structuration de l’offre de soins, de sa capacité d’expertise ou simplement de sa connaissance du secteur. La commission permanente d'odontologie, placée auprès de la direction de l'hospitalisation et de l'organisation des soins a disparu et la commission paritaire nationale instituée par la convention de 2006 n’a pas joué le rôle attendu.
 
 <!-- p. 342 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -7538,7 +7385,6 @@ Poursuivant son analyse des effets de la réforme des retraites initiée en 2003
 \321. Cf. RALFSS de 2008, chapitre XI, p. 377 et suivantes et RALFSS de 2009, chapitre XI, p. 291 et suivantes. 322. Dans ses travaux, la Cour a plus particulièrement examiné le régime général et celui des fonctionnaires civils de l’Etat.
 
 <!-- p. 345 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 ### I - Une réglementation évolutive, aux effets différenciés
 
@@ -7571,7 +7417,6 @@ En 2003, la réforme des décotes et l’institution de surcotes constituaient l
 \326. Social Security Programs and Retirement around the world, National Bureau of Economic Research, Gruber J. et Wise D., 1997 et 1999. 327. Notion correspondant au fait qu’une année supplémentaire d’activité profession-nelle ne suffit pas à compenser la baisse du flux actualisé de prestations qui résulte de la prolongation de l’activité (bénéfice de la pension pendant une année de moins). 328. Puis dans la plupart des régimes spéciaux à l’occasion de leur réforme en 2007-2008. Demeurent non concernés le régime des marins et celui des mineurs, tandis que le régime de la RATP se singularise par l’existence de dispositions spéciales et plus favorables d’application de la décote, soit un plafonnement et un écrêtement du nombre de trimestres retenus pour l’application de la décote.
 
 <!-- p. 347 -->
-<!-- entete-page: 356 COUR DES COMPTES -->
 
 décote329 (à terme identique à la limite d’âge du corps, à partir de 2020) ; - la création immédiate d’une surcote, dans tous les régimes330, au taux de 0,75 % par trimestre cotisé au-delà de 60 ans et de la durée d’assurance requise pour l’obtention du taux plein.
 
@@ -7619,7 +7464,6 @@ Au départ, comme en témoignent les travaux préparatoires que la Cour a pu con
 \332. Travaux de l’INSEE, de la DSS et de la direction générale du Trésor notamment. Ceux-ci portent à la fois sur l’impact possible sur les comportements des assurés et ses conséquences sur la situation financière des régimes.
 
 <!-- p. 349 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 données de référence pour ce qui concerne la surcote333. En 2006, la saisine par le Premier ministre du Conseil d’orientation des retraites (COR) quant à l’opportunité d’aménager le barème des surcotes et aux conditions d’articulation d’une telle réforme avec la réglementation applicable à d’autres mécanismes relevant de l’objectif de « libre-choix » a eu pour principal mérite de permettre la réalisation d’études et d’évaluations, faisant en sorte que des arbitrages ont pu être rendus dans des circonstances éclairées.
 
@@ -7648,7 +7492,6 @@ Les écarts de taux moyen de décote entre régimes et surtout de distribution d
 \334. La légère augmentation du taux de décotants s’observant en 2009 dans le régime général s’explique pour partie par la déformation de la structure démographique résultant de l’arrivée à l’âge de la retraite de générations plus nombreuses, qui explique 0,4 point de la progression observée, selon la DSS. 335. Source : CNAVTS, Cadr’@ge n° 7, juin 2009. 336 . En 2008, 2,5 % des nouveaux pensionnés de l’année du régime général liquidaient leur pension au taux minimal avec 20 trimestres de décotes. 43,5 % des femmes décotant subissaient la décote maximale de 20 trimestres.
 
 <!-- p. 351 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 Les décotes dans les flux de nouveaux pensionnés 2005-2009 au régime
 
@@ -7698,7 +7541,6 @@ Les évolutions décrites dans le tableau ci-dessous s’expliquent également n
 \338. Interviennent des différences de nature du régime (régime intégré pour les fonctionnaires, c’est-à-dire correspondant au régime de base et au régime complémentaire obligatoire des salariés du secteur privé), de structure de qualification et de niveaux moyens de rémunération des populations couvertes, de trajectoires de carrières (plus complètes en moyenne dans les régimes de fonctionnaire) ou encore de modalités de décompte de la durée d’assurance jusqu’au 1er janvier 2009 (cf. infra).
 
 <!-- p. 353 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 également expliquer une partie de l’augmentation observée entre 2008 et 2009, dans la mesure où le départ en retraite de certains assurés en situation de surcote a pu être anticipé en raison de la dégradation de la situation de l’emploi.
 
@@ -7826,7 +7668,6 @@ La DSS s’est attachée à mettre en regard les prévisions initiales et les co
 Hormis ce suivi, la réforme des décotes et l’institution de surcotes sont visées par deux des cinq objectifs du programme de qualité et d’efficience (PQE) « retraites » annexé aux PLFSS. Plus spécifiquement, 341. Troisième rapport du COR, « Perspectives 2020 et 2050 », 29 mars 2006.
 
 <!-- p. 355 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 existent deux ensembles d’indicateurs, relatifs d’une part à la proportion de liquidations se faisant avec décote, relevant de l’objectif d’« offrir une plus grande liberté de choix quant à l’âge du départ en retraite » et d’autre part à la proportion de liquidations se faisant avec surcote et au gain moyen sur la pension correspondant à l’application des surcotes. Ce deuxième ensemble d’indicateurs contribue au même objectif de libre-choix et est de plus associé à l’objectif d’« accroître l’emploi des salariés âgés ».
 
@@ -7863,7 +7704,6 @@ Pour établir une réglementation, la neutralité à laquelle il peut être fait
 \343. D’autres acceptions de la notion de neutralité actuarielle, dite alors « en niveau », peuvent être trouvées dans la littérature. Mais dans ce cas, la condition de neutralité correspond à une situation où pour une génération, sur le cycle de vie, correspondent exactement les flux actualisés de pensions servies et ceux de cotisations versées. Cette acception permet d’apprécier le caractère plus ou moins contributif d’un système de retraite ou encore le degré d’équité intergénérationnelle qui le caractérise mais n’est pas pertinente pour évaluer des barèmes de surcote ou de décote.
 
 <!-- p. 357 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 calculée pour l’ensemble des assurés du régime, à partir de l’observation de leurs caractéristiques moyennes.
 
@@ -7909,7 +7749,6 @@ En rapprochant les comportements de liquidation des décotants effectivement obs
 Mais dans l’ensemble, le décalage observé entre le barème neutre et le barème en vigueur valide donc plutôt la baisse du taux de décote intervenue en 2003, sauf à considérer qu’il était nécessaire d’explicitement pénaliser les comportements de départ en retraite anticipée avant l’obtention du taux plein.
 
 <!-- p. 359 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 ##### 2 – Le barème de surcote
 
@@ -7958,7 +7797,6 @@ L’ensemble de ces raisons justifient que le barème applicable aux décotes et
 \346. Dans le régime des pensions du Canada, un « bureau de l’actuaire en chef », organe indépendant, est chargé de l’examen périodique de la stabilité actuarielle de l’ensemble du système. A son initiative, est actuellement examiné un projet de loi dit « C-51 » visant à réformer le barème des décotes et surcotes. Engagé en 2009, c’est la première fois qu’un tel processus est en cours, ce qui témoigne que le principe d’une révision récurrente du barème n’implique pas pour autant de trop fréquents aménagements.
 
 <!-- p. 361 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 ### III - L’intégration des décotes et surcotes dans le système de retraites
 
@@ -7995,7 +7833,6 @@ De nombreux aspects de la réglementation ont pour objet ou pour effet de neutra
 [^350]: 350 . Dans la mesure où les conditions de ressources du ménage et d’âge sont satisfaites, une pension moyenne liquidée avec décote (245 € en 2008 dans le régime général) peut être portée au niveau de l’ASPA, après prise en compte des pensions versées par d’autres régimes de base ou complémentaires, ainsi que des autres ressources de la personne. 351. Cf. infra chapitre XV, « L’invalidité et l’inaptitude dans le régime général ».
 
 <!-- p. 363 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 Deux mécanismes contribuant à limiter l’espace d’application de la décote ont cependant plus spécifiquement retenu l’attention de la Cour.
 
@@ -8032,7 +7869,6 @@ En 2003, comme dans les séquences ultérieures d’évolution de la réglementa
 \354. Selon les dispositions des articles L. 351-3-2° et R. 351-12-4° CSS, le chômage indemnisé permet la validation d’un trimestre par période de perception de 50 jours de l’allocation de retour à l’emploi, de même pour le chômage entraînant perception de l’allocation spécifique de solidarité, le bénéfice de l’allocation temporaire d’attente, d’un congé de reclassement ou de l’ARE-formation . Le chômage non indemnisé permet également l’attribution d’un trimestre par période de 50 jours, dans la limite d’un an, à la suite d’une période validée pour chômage indemnisé et d’un an sans cette condition, mais une seule fois pour toute la carrière. A partir de 55 ans, la limite applicable est de cinq ans. Le bénéfice de certaines pré-retraites publiques (CATS, AS-FNE) entraîne également validation d’un trimestre par période de 50 jours de service de l’allocation. 355. Conseil d’analyse économique, « Les seniors et l’emploi », 2006. 356. Cf. supra chapitre XV, « L’invalidité et l’inaptitude dans le régime général ». 357. Instituée en 1988, la retraite progressive permet le cumul d’une activité à temps partiel et du bénéfice d’une fraction de la pension de retraite, de 30 à 70 % selon la quotité de temps travaillé. A l’origine subordonné à l’obtention du taux plein, son bénéfice est ouvert à partir de 150 trimestres validés depuis 2003. Prévu initialement pour durer jusqu’au 31 décembre 2008, ce dispositif a été depuis prorogé à deux reprises, en dernier lieu jusqu’au 31 décembre 2010 par la LFSS de 2009.
 
 <!-- p. 365 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 cadre un caractère provisoire, ce qui a eu pour effet que les périodes validées sous ce régime peuvent être retenues au titre de la surcote lors de la liquidation définitive de la pension ; - les réformes du cumul emploi-retraite, ayant d’abord conduit en 2003 puis en 2006 à assouplir la condition de rupture d’activité professionnelle et à augmenter le plafond de revenus au-delà duquel le service de la pension est réduit, avant, en 2009, de créer un régime nouveau de cumul dit « libéralisé », coexistant avec le régime classique. Dans ce régime libéralisé, le service de la pension ne fait l’objet d’aucune limite, en contrepartie d’une obligation de liquidation de l’ensemble des pensions personnelles acquises auprès de tous les régimes de retraite et de la satisfaction de conditions d’âge ou de durée d’assurance358.
 
@@ -8063,7 +7899,6 @@ Avec le concours d’actuaires, la Cour a analysé dans une perspective inter-te
 Pour les assurés, existe un large éventail de solutions ouvertes, permettant d’offrir une certaine diversité de couples âge de départ en retraite / taux de remplacement de la pension de retraite / somme actualisée des revenus d’activité perçus jusqu’à la liquidation. De leur point de vue, il n’existe ainsi pas véritablement de solution optimale, la meilleure solution pour la prolongation de l’activité professionnelle dépendant en effet du profil de carrière et des préférences individuelles, notamment de la durée anticipée de service de la pension ou de la volonté de réduire la quotité de temps travaillé. Pour autant, le choix entre ces dispositifs ne dépend pas exclusivement de l’assuré : il renvoie à différentes situations d’activité (temps plein, temps partiel), plus ou 359. Les bénéficiaires d’une pension du régime général, salariés au moment de la liquidation de celle-ci et reprenant une activité donnant lieu à affiliation au RSI pour l’assurance maladie en tant que profession libérale (soit 12 500 personnes environ au 31 décembre 2008) percevaient en effet une rémunération d’activité supérieure à celle de la moyenne des cotisants au RSI de plus de 55 ans n’ayant pas procédé à la liquidation de leur pension de retraite (source : RSI et CNAVTS).
 
 <!-- p. 367 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 moins accessibles selon l’état du marché du travail et la disposition des employeurs.
 
@@ -8107,7 +7942,6 @@ Coût inter-temporel de différentes stratégies de prolongation de l’activit�
 Dans l’ensemble, la surcote apparaît comme l’option la moins coûteuse pour les régimes, son coût inter-temporel variant toutefois beaucoup en fonction du profil de fin de carrière de l’assuré. La retraite progressive est toujours associée à des coûts inter-temporels élevés pour le régime, ce qui semble inévitable pour un dispositif permettant à la fois d’améliorer les droits, de bénéficier de la surcote et de disposer simultanément de revenus de pension et d’activité. Enfin, les coûts inter-temporels résultant du bénéfice de cumul emploi-retraite sont d’autant plus élevés pour le régime que la reprise d’activité ne se fait pas au même régime : dans ce dernier cas, le régime ne bénéficie pas d’un surplus de cotisations non génératrices de droits.
 
 <!-- p. 369 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 Au final, une certaine concurrence entre dispositifs peut être observée. Elle résulte d’un probable défaut de ciblage de ceux-ci, témoignant d’une volonté d’agir au plus vite sur l’emploi des seniors, en actionnant tous les leviers d’actions disponibles.
 
@@ -8146,7 +7980,6 @@ b)  La portée des bonifications admissibles en liquidation
 L’existence de bonifications, propre aux régimes de la fonction publique, permet aux fonctionnaires concernés de bénéficier de la prise en compte de périodes supplémentaires à celles correspondant à la durée calendaire de services ou à celles correspondant à la survenance de risques sociaux, donnant lieu à revenus de remplacement. Les périodes ainsi validées sont alors prises en compte dans la durée d’assurance et permettent d’éviter l’application d’une décote comme d’atteindre plus 363. Dans lesquels la durée d’assurance est établie à partir du montant du salaire annuel assujetti aux cotisations et en fonction de la règle de conversion prévue par l’article R. 351-9 du code de la sécurité sociale (règle dite des « 200 heures » de SMIC). 364. Conseil d’Etat, décision n° 311495 du 2 février 2010.
 
 <!-- p. 371 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 facilement la durée d’assurance à partir de laquelle des périodes d’activité complémentaires sont éligibles à la surcote.
 
@@ -8181,7 +8014,6 @@ Certaines catégories de militaires370 bénéficient d’un régime déro-gatoir
 [^368]: 368 . La Cour a demandé, à diverses reprises, la suppression de ce dispositif notamment dans le RALFSS de septembre 2000 et dans le rapport public particulier sur les pensions des fonctionnaires civils de l'Etat de 2003. 369. Sont essentiellement concernés d’anciens instituteurs et des agents de la Poste. 370. Soit les militaires dont la limite d’âge du corps est inférieure ou égale à 55 ans et tous ceux partant en retraite à 50 ans ou moins.
 
 <!-- p. 373 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 #### E – L’asymétrie de réglementation entre régimes de base et régimes complémentaires de salariés
 
@@ -8210,7 +8042,6 @@ Dans un contexte mouvant, se caractérisant par la concomitance d’un grand nom
 \375. En effet, la réglementation propre aux régimes complémentaires de salariés a été aménagée, pour tenir compte, par exemple, des réformes de la retraite progressive ou du cumul emploi-retraite dans les régimes de base.
 
 <!-- p. 375 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 #### A – Les effets incitatifs produits sur les assurés
 
@@ -8245,7 +8076,6 @@ L’état encore perfectible de l’information des assurés sur les dispositifs
 \380. Ainsi par exemple de l’« effet horizon », mis en évidence par le CAE comme par l’IRDES, consistant à ce que l’approche de l’âge moyen de cessation d’activité observé produit à lui seul des incitations au départ en retraite ou encore de la spécificité française suggérée dans l’exploitation des résultats d’une enquête européenne (SHARE) par l’INSEE tenant à ce que s’exprime une préférence collective pour des âges de départ précoces ne s’expliquant pas par une insatisfaction au travail ou un état de santé ressenti spécifiquement dégradé par rapport aux moyennes observées dans les pays ayant participé à l’enquête.
 
 <!-- p. 377 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 de la mise en œuvre du droit à l’information sur les retraites ne mentionnent qu’incidemment l’existence des différents dispositifs relevant de l’objectif de « libre-choix », dans l’imprimé accompagnant les relevés de situation individuelle ou les estimations indicatives globales.
 
@@ -8278,7 +8108,6 @@ De plus, la Cour souligne que même avec un barème proche de la neutralité act
 \381. En effet, la conjonction des règles de calcul de la pension particulières, des caractéristiques moyennes de carrière et la relative facilité à prolonger celle-ci jusqu’à la limite d’âge posent les conditions d’une application particulièrement favorable de la surcote, quand bien même le nombre de trimestres susceptibles d’être pris en compte fait l’objet d’un plafonnement.
 
 <!-- p. 379 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 Par ailleurs, les modalités retenues dans les régimes de la fonction publique pour l’application des surcotes (immédiate) et la mise en place de décotes (progressive) auront représenté un surcoût -certes transitoire et pouvant apparaître modeste au regard des masses de pension versées382-mais néanmoins évitable, d’au moins 220 M€ sur la période 2006-2009 pour l’État et de 210 M€ environ pour le régime général383 sur la période 2005-2009.
 
@@ -8315,7 +8144,6 @@ A l’inverse, l’espace d’application des décotes pourrait être élargi385
 \385. La proportion de pensions liquidées avec décotes est par exemple en France très nettement inférieure à celle qui peut être observée en Allemagne (44,6 % en 2006), en référence, certes, à un âge normal de la retraite de 65 ans et compte non-tenu de l’existence d’importantes possibilités de liquidation sans décote avant cet âge (carrières longues, handicapés, femmes et actifs inoccupés nés avant 1951).
 
 <!-- p. 381 -->
-<!-- entete-page: 390 COUR DES COMPTES -->
 
 autres périodes correspondant à la survenance d’un risque social (60 jours)386 ; - avec des effets financiers sans doute plus sensibles, quoique non mesurés par la Cour, une augmentation de l’âge permettant l’obtention du taux plein, telle que prévue dans le projet de loi portant réforme des retraites, contribuera à élargir l’espace d’application de la décote. Pour l’avenir, cet âge pourrait de plus également évoluer en fonction des gains observés de l’espérance de vie à la retraite.
 
@@ -8344,7 +8172,6 @@ A ce prix, la réforme des décotes et surcotes aura contribué à enrichir le s
 Mais l’atteinte d’un tel objectif ne résout en rien l’équation financière des retraites. D’autres réformes, en partie engagées, tenant notamment aux bornes de l’intervalle d’application de décotes et surcotes (soit l’âge ou la durée d’assurance) sont donc indispensables.
 
 <!-- p. 383 -->
-<!-- entete-page: 392 COUR DES COMPTES -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -8397,7 +8224,6 @@ La définition actuelle de l’invalidité résulte de l’ordonnance du 19 octo
 \388. Le projet de loi portant réforme des retraites prévoit dans son article 5 le relèvement de l’âge d’ouverture du droit à la retraite pour inaptitude à 62 ans et de manière corollaire le versement d’une pension d’invalidité avant 62 ans au lieu de 60 ans. Toutefois, les développements qui suivent se réfèrent à la législation en vigueur au moment de la parution, soit un âge charnière de 60 ans. 389. Sous certaines hypothèses (cf. infra) et selon la DREES.
 
 <!-- p. 386 -->
-<!-- entete-page: 396 COUR DES COMPTES -->
 
 a)  Les bénéficiaires
 
@@ -8432,7 +8258,6 @@ La reconnaissance d’une invalidité de 2ème ou 3ème catégorie entraîne gé
 Par ailleurs, les pensionnés d’invalidité peuvent bénéficier d’un « minimum invalidité », l’allocation spéciale d’invalidité (ASI) financée par le fonds spécial d’invalidité (FSI), si leurs ressources sont inférieures à un plafond (660 € par mois pour une personne seule et 1 157 € par mois pour un couple en 2010). Comme l’allocation de solidarité aux personnes 391 . Le SAM est calculé sur la base des dix meilleures années, revalorisées conformément à l’évolution des prix. 392. A la différence de ce qui existe en matière de retraites, l’assuré invalide ne bénéficie pas systématiquement d’une pension d’invalidité complémentaire versée en sus de la prestation versée par le régime général, qui ne représente au maximum que 50 % du SAM. La direction générale du travail comme le centre technique des institutions de prévoyance estiment qu’environ 10,5 millions de salariés sont couverts par un régime de prévoyance au titre du risque invalidité.
 
 <!-- p. 388 -->
-<!-- entete-page: 398 COUR DES COMPTES -->
 
 âgées (ASPA, ex minimum vieillesse), mais à la différence de l’allocation aux adultes handicapés (AAH), l’ASI est récupérable sur succession. Environ 15 % des pensionnés d’invalidité, soit un peu plus de 88 000 individus au sein du régime général, bénéficient de l’ASI.
 
@@ -8482,7 +8307,6 @@ La reconnaissance de l’inaptitude bénéficie donc aux personnes reconnues ina
 \394. Ce terme inclut aussi, outre les cas déjà mentionnés ci-dessus, les ex-invalides.
 
 <!-- p. 390 -->
-<!-- entete-page: 400 COUR DES COMPTES -->
 
 b)  L’attribution
 
@@ -8519,7 +8343,6 @@ L’attribution de l’AAH n’est pas définitive : celle-ci est attribuée pou
 L’écart entre les deux régimes a été encore accru par la loi de février 2005 qui a créé deux compléments à l’AAH, la majoration pour la vie autonome (105 €) et le complément de ressources (179 €) versé aux allocataires qui ne peuvent pas travailler et vivent seuls. Ces compléments sont perçus par respectivement 15 % et 7 % des bénéficiaires de l’AAH en 2009. Certes la loi de finances pour 2007 a ouvert la possibilité aux bénéficiaires de l’ASI de prétendre au versement de ces compléments. Mais ils étaient seulement 1 223 pensionnés d’invalidité sans versement d’AAH à en bénéficier fin 2009. La faiblesse de ces effectifs suggère l’existence d’un problème d’accès au droit. 396. La RQTH, décision relevant de la commission des droits et de l’autonomie des personnes handicapées (CDAPH cf. infra), permet d'accéder aux différents dispositifs destinés aux personnes handicapées en matière d'emploi et de formation professionnelle. Elle permet notamment de bénéficier de l’obligation d’emploi de travailleurs handicapés (OETH) ou de bénéficier des aides de l'AGEFIPH. 397. Selon la CNAF, ce chiffre serait beaucoup plus faible, de l’ordre de 9 %. On peut donc estimer que la proportion de bénéficiaires d’une pension d’invalidité percevant un différentiel d’AAH est comprise entre environ 10 et 30 %.
 
 <!-- p. 392 -->
-<!-- entete-page: 402 COUR DES COMPTES -->
 
 Enfin, la déconnection du montant de l’ASI de celui de l’AAH (qui est revalorisée de 25 % sur cinq ans) rend pour les plus démunis le régime de prise en charge de l’invalidité nettement moins favorable que celui de prise en charge du handicap. En outre, les rares invalides disposant de l’information sur l’intérêt de déposer une demande d’AAH différentielle auprès de la maison départementale des personnes handicapées (MDPH 398 ) doivent accomplir une démarche supplémentaire, auprès d’un nouvel interlocuteur, sans pour autant être sûrs de remplir les critères spécifiques présidant à l’attribution de cette prestation.
 
@@ -8556,7 +8379,6 @@ Pour estimer ce surcoût, il est nécessaire de faire des hypothèses sur ce qu�
 [^400]: 400 . Thomas Barnay (IRDES) François Jeger (DREES), « Quels dispositifs de cessation d’activité pour les personnes en mauvaise santé ? » IRDES Questions d’économie de la santé - n° 108 - mai 2006.
 
 <!-- p. 394 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 Selon la CNAVTS, avec la première méthode exposée et pour le flux de liquidation de 2008, le surcoût s’élèverait à 3 % des masses de pensions versées pendant toute la période de retraite (dont 2,3 % pour les pensionnés reconnus inaptes et 0,7 % pour les ex-invalides). Pour la DREES, il serait compris entre 3 % et 4,1 % pour la génération 1938. Avec la seconde méthode, le surcoût ne s’établirait qu’à 1,6 % de la masse des pensions versées sur le cycle de vie (dont 1,1 % pour les pensionnés reconnus inaptes et 0,5 % pour les ex-invalides) pour la CNAVTS comme pour la DREES.
 
@@ -8591,7 +8413,6 @@ Le tableau ci-après présente les résultats d’une récente étude de la CNAV
 \402. Leur pension est en effet portée au niveau de l’ASPA (709 € par mois) si elles vivent seules et n’ont pas d’autres ressources. Mais si elles vivent en couple et que le ménage dispose de ressources supérieures à 1 147 € par mois, elles ne bénéficieront alors que de leur pension de droit propre, soit 506 € en moyenne. 403. Pour une analyse de ce dispositif, cf. chapitre XII du RALFSS 2009. 404. Ces résultats sont donc partiels : ils concernent, par exemple, 60 % des femmes reconnues inaptes, mais seulement 36 % des hommes bénéficiant d’une pension au titre de l’inaptitude. Mais il est probable qu’ils ne différeraient pas significativement en intégrant les polypensionnés.
 
 <!-- p. 396 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 carrière avec des validations importantes de trimestres au titre de l’AVPF suivies par de l’inactivité. Pour les femmes reconnues inaptes, à tout âge, au moins un tiers d’entre elles ne valide aucun type de trimestres cette proportion atteignant 50 % à partir de 50 ans. Ces « années blanches » seraient liées pour les femmes aux soins des enfants, tandis que pour les hommes elles pourraient s’expliquer par des périodes de chômage non indemnisé ou par du travail informel.
 
@@ -8622,7 +8443,6 @@ Source :   CNAVTS: calculs sur les années 2004 et 2005
 Ces écarts d’espérance de vie reflètent le mauvais état de santé des ex-invalides et des retraités reconnus inaptes, qui décèdent plusieurs années avant les titulaires d’une pension normale. Mais il ne faudrait toutefois pas exclure, au vu des parcours des intéressés, que ces écarts reflètent aussi les différentiels d’espérance de vie des catégories socioprofessionnelles auxquelles ils ont appartenu.
 
 <!-- p. 398 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 ##### 3 – Principales pathologies à l’origine de la mise en invalidité ou de la reconnaissance de l’inaptitude
 
@@ -8673,7 +8493,6 @@ Même s’il est probable qu’un grand nombre d’invalides ne feront pas valoi
 \405. En témoigne l’augmentation de 15 % observée par la CNAF pour la seule année 2008 du nombre de cumuls avec l’AAH de bénéficiaires d’une pension d’invalidité seule (300 € d’AAH différentielle en moyenne) ou de l’ASI (180 € d’AAH différentielle en moyenne).
 
 <!-- p. 400 -->
-<!-- entete-page: 410 COUR DES COMPTES -->
 
 complexité de gestion est forte. Pour les bénéficiaires, la lisibilité du dispositif est nulle. De ce fait, si le décrochage de l’AAH et de l’ASI rend financièrement plus difficile la mise en œuvre de la recommandation ancienne de fusionner ces deux minimas sociaux, celle-ci apparaît dans le même temps plus nécessaire sur le terrain de l’équité et de la bonne gestion.
 
@@ -8702,7 +8521,6 @@ En plus de ces très nombreuses difficultés d’accès au droit, la coexistence
 \406. La carte d'invalidité civile, délivrée par la MDPH après le dépôt d’un dossier assez lourd, (formulaire, certificat médical, projet de vie…) a pour but d'attester que son détenteur est handicapé. Elle est délivrée aux personnes dont l’incapacité est supérieure à 80 %. 407. Deux dans le champ de l’invalidité et deux principaux dans celui du handicap.
 
 <!-- p. 402 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 ##### 4 – Les limites de la couverture complémentaire
 
@@ -8737,7 +8555,6 @@ Ces évolutions ont conduit ce dispositif à bénéficier à des publics de moin
 \408. Cet article dispose que « pour apprécier si le requérant n'est pas en mesure de poursuivre l'exercice de son emploi sans nuire gravement à sa santé, il est tenu compte, lorsque l'intéressé n'exerce aucune activité professionnelle au moment de sa demande, de la dernière activité exercée au cours des cinq années antérieures. Au cas où aucune activité professionnelle n'a été exercée durant cette période, l'inaptitude au travail est appréciée exclusivement par référence à la condition d'incapacité de travail de 50 % médicalement constatée compte tenu des aptitudes physiques et mentales à l'exercice d'une activité professionnelle ».
 
 <!-- p. 404 -->
-<!-- entete-page: 414 COUR DES COMPTES -->
 
 #### C – Les limites de la majoration pour tierce personne
 
@@ -8774,7 +8591,6 @@ En matière d’invalidité comme d’inaptitude, les taux d’avis défavorable
 De manière générale, seulement 54 % des avis d’inaptitude sont rendus après examen de la personne (contre 92 % pour l’invalidité) et 46 % sur pièces. Cette moyenne masque toutefois des pratiques différentes entre régions, le pourcentage d’avis rendus après consultation étant compris (hors DOM) entre 37 % en Bretagne et 76 % dans la région Centre. 410. Ce qui pose la question de la « barrière » de l’âge. 411. Hétérogénéité déjà constatée dans le chapitre VII du RALFSS 2009, p. 216 et suivantes. 412. La pertinence de cet indicateur doit toutefois être relativisée dans la mesure où seulement un quart des entrées en invalidité se font à l’initiative de l’assuré (59 % se font à l’initiative du médecin conseil suite à un arrêt maladie, une fois l’état du patient stabilisé et 15 % suite à un signalement de la CPAM après trois années de versement d’indemnités journalières). Ainsi, un taux d’avis défavorable calculé hors entrées en invalidité à l’initiative du médecin conseil s’élèverait à 56 % en 2008. Mais ce type de taux n’est pas utilisé dans les tableaux de suivi de la CNAMTS : c’est donc l’indicateur classique qui a été retenu, en dépit de ses limites.
 
 <!-- p. 406 -->
-<!-- entete-page: 416 COUR DES COMPTES -->
 
 Pour l’invalidité, le taux d’avis défavorables relatif aux avis donnés pour admission est en moyenne de 19 %. Il varie en France métropolitaine de 12 % pour la direction régionale du service médical (DRSM) de la région PACA-Corse à 34 % pour celle du Nord-Est, les écarts entre échelons locaux du service médical (ELSM) pouvant être encore plus élevés (54 % d’avis défavorables à Epinal contre 9 % à Rennes).
 
@@ -8857,7 +8673,6 @@ Pour l’inaptitude, la Cour a également calculé le nombre d’avis rendus et 
 \413. Le chiffre de 2008 pour la DRSM Languedoc-Roussillon constitue toutefois un pic (257 en 2007 et 300 en 2009) expliqué par la mise en place mi-2007 d’un plan de « stabilisation » plus précoce des assurés en arrêt maladie, qui s’est traduit par une augmentation des mises en invalidité, mais également par des effets positifs sur l’évolution des indemnités journalières de longue durée.
 
 <!-- p. 408 -->
-<!-- entete-page: 418 COUR DES COMPTES -->
 
 En 2008, le taux d’avis défavorables relatif aux avis rendus dans le cadre de l’inaptitude (hors attribution de majoration pour tierce personne), qui s’établit en moyenne à 26 %, est compris entre 13 % pour la DRSM de Bretagne et 35 % pour celle d’Ile-de-France.
 
@@ -8898,7 +8713,6 @@ Malgré l’existence de deux dispositifs distincts, les frontières entre inval
 [^415]: 415 . Depuis 1945, la caisse chargée de la liquidation des droits à retraite est compétente pour statuer, sur avis du médecin conseil, sur l’inaptitude du requérant. La CNAVTS, n’ayant pas de médecins conseil, a recours à ceux de la branche maladie.
 
 <!-- p. 410 -->
-<!-- entete-page: 420 COUR DES COMPTES -->
 
 A minima, l’ensemble des textes relatifs à l’invalidité devrait être passé en revue dans l’objectif de rendre le système plus lisible (par l’harmonisation du seuil de taux d’incapacité entre l’entrée en invalidité et la révision, par la suppression de la possibilité de bénéficier pendant des années d’une pension d’invalidité suspendue en cas de reprise d’activité…) et cohérent avec la prise en charge du handicap, des correspondances devant notamment être établies entre les taux d’incapacité relatifs à l’invalidité et au handicap416. De même, quelles que soient les orientations retenues, une coordination systématique devrait être recherchée entre les différents services en charge de l’invalidité et du handicap. Des conventions de partenariat devraient être généralisées entre les réseaux concernés, afin de définir plus précisément le rôle et la responsabilité de chacun des acteurs.
 
@@ -8933,7 +8747,6 @@ La pension contributive d’invalidité resterait le pivot du système. Le dispo
 Comme indiqué précédemment, avec le décrochage entre ASI et AAH, la fusion de ces minima semble incontournable sauf à voir se multiplier des situations de cumul particulièrement complexes car 418. La loi de finances pour 2009 a modifié l’article L. 821-2 CSS qui permettait d’accorder l’AAH aux personnes ayant un taux d’incapacité compris entre 50 % et 79 % lorsqu’elles n’avaient pas occupé d’emploi pendant 12 mois. Ayant un effet désincitatif sur le retour à l’emploi cette condition a été remplacée par la notion de « restriction substantielle et durable pour l’accès à l’emploi ».
 
 <!-- p. 412 -->
-<!-- entete-page: 422 COUR DES COMPTES -->
 
 impliquant deux réseaux différents. Les inspections qui ont fait cette recommandation proposent d’ailleurs la suppression de cette allocation au profit d’un différentiel d’AAH, les crédits de l’ASI étant redéployés vers l’AAH au sein du budget de l’Etat (programme 157 « handicap et dépendance »).
 
@@ -8972,7 +8785,6 @@ Le projet de loi portant réforme des retraites prévoit l’institution d’une
 \420. Dans le premier cas, elle devra seulement avoir une incapacité de travail de 50 %, tandis que dans le second, elle devra également ne pas être en mesure de poursuivre l'exercice de son emploi sans nuire gravement à sa santé.
 
 <!-- p. 414 -->
-<!-- entete-page: 424 COUR DES COMPTES -->
 
 salariés en emploi ou ayant quitté leur emploi depuis peu421 et pourrait concerner 10 000 personnes par an contre 72 000 départs au titre de l’inaptitude (hors ex-invalides).
 
@@ -9041,7 +8853,6 @@ La catégorie des familles monoparentales peut être appréhendée à partir de 
 La définition statistique insiste sur l’absence du logement d’un des deux parents. Selon la définition de l’INSEE, une famille monoparentale est une famille composée d'un seul adulte qui vit sans conjoint avec son ou ses enfants de moins de 25 ans. Mais cette définition ne permet pas de rendre compte de l’ambigüité de certaines situations familiales telles que la cohabitation intergénérationnelle par exemple.
 
 <!-- p. 418 -->
-<!-- entete-page: 430 COUR DES COMPTES -->
 
 Les dispositifs publics d’aide aux familles monoparentales (aides fiscales, prestations familiales, minima sociaux), quant à eux, sont généralement ciblés sur les parents isolés. La notion d’isolement, qui diffère d’ailleurs pour l’administration fiscale et pour la branche famille, est toutefois difficile à appréhender. Ces difficultés d’interprétation et de contrôle sont à l’origine d’un taux important de fraude422.
 
@@ -9084,7 +8895,6 @@ Avant transferts, le revenu initial (revenu d’activité, indemnisations du ch�
 \424. Après le Royaume Uni (24,9 %), le Danemark (20,5 %), la Bulgarie (20 %), l’Irlande (18,7 %) et la Pologne (18,5 %). Voir A Eydoux, MT Letablier – Les familles monoparentales en France, Centre d’études de l’emploi, rapport de recherche n°36, juin 2007. 425. Ibid. 426. Chardon O., Daguet F., Vivas E., op.cit.
 
 <!-- p. 420 -->
-<!-- entete-page: 432 COUR DES COMPTES -->
 
 revenus médians par unité de consommation suivants (avant impôts et prestations) :
 
@@ -9145,7 +8955,6 @@ Au final, le taux de pauvreté des enfants de moins de 18 ans vivant dans une fa
 \430. Le niveau de vie final est le niveau de vie après transferts fiscaux et sociaux, c’est-à-dire le revenu après transferts divisé par le nombre d’unités de consommation. 431. Source : PQE 2010. A noter que le PQE indique également un indicateur de taux de pauvreté ancré dans le temps. Ce taux de pauvreté, obtenu en ajustant par l’inflation le seuil de pauvreté de 2005, est cependant tendanciellement orienté à la baisse, puisque les revenus croissent plus vite que l’inflation.
 
 <!-- p. 422 -->
-<!-- entete-page: 434 COUR DES COMPTES -->
 
 Une étude récente432 portant sur six pays européens (Allemagne, Espagne, France, Italie, Suède, Royaume-Uni) montre que, dans tous les pays étudiés, le risque de pauvreté des enfants apparaît plus élevé dans les familles monoparentales, même lorsque le parent est en emploi, sauf au Royaume-Uni433. Ce risque est particulièrement élevé lorsque le parent n’est pas en emploi. Mais dans ce dernier cas, c’est en France que l’indice de concentration de la pauvreté434 apparaît le plus élevé (4,8), ce qui montre un risque spécifique pour ces familles et plaide pour un renforcement de la politique d’insertion des familles monoparentales.
 
@@ -9192,7 +9001,6 @@ Depuis l’imposition des revenus de 1995, le premier enfant à charge des contr
 En 2009, le coût de cette dépense fiscale (dépense n° 11 01 10) s’est élevé à 415 M€, en hausse de 6,4 % par rapport à 2008 et de 12 % par rapport à 2006. 435. Article 194 II du code général des impôts (CGI). Par ailleurs, depuis l’imposition des revenus de 2003, lorsque la charge des enfants est également partagée entre les parents, chacun des deux premiers enfants donne droit à une majoration de quotient familial de 0,25 part à chaque parent qui vit seul et assume seul la charge des enfants au cours des périodes où ils résident à leur domicile.
 
 <!-- p. 424 -->
-<!-- entete-page: 436 COUR DES COMPTES -->
 
 Sur les 1,43 million de ménages potentiellement concernés436 par cette mesure fiscale, moins de la moitié, soit un peu moins de 600 000 ménages, ont véritablement bénéficié d’un allègement d’impôt au titre de cette dépense fiscale. Et parmi ces ménages bénéficiaires, l’avantage fiscal procuré par cette dépense fiscale profite principalement aux foyers fiscaux les plus aisés. Un quart de cette dépense fiscale profite à 10 % de ses bénéficiaires les plus aisés, dont le revenu fiscal de référence est supérieur à 46 471 €437.
 
@@ -9229,7 +9037,6 @@ Les éléments statistiques présentés ci-dessus nécessiteraient par conséque
 \439. Pour les contribuables qui ne répondent pas à la condition d’avoir élevé seuls un enfant pendant au moins cinq ans, l'avantage fiscal antérieur, plus important, est maintenu à titre dégressif pour l'imposition des revenus des années 2009 à 2011 pour disparaître complètement pour l’imposition des revenus 2012. 440 . Les autres sont des contribuables dont les revenus sont tels qu'ils sont non imposables (avec ou sans la 1/2 part) ; plus marginalement, dont l'impôt est effacé par des réductions d’impôts ; et ceux qui remplissent en plus l'une des autres conditions de l'article 195 du CGI : vieux parent et ancien combattant de + de 75 ans, vieux parent et invalide etc.
 
 <!-- p. 426 -->
-<!-- entete-page: 438 COUR DES COMPTES -->
 
 ils font apparaitre que ces mesures fiscales, dont certaines sont coûteuses, et qui par construction ne bénéficient pas aux ménages monoparentaux non imposables, profitent prioritairement aux ménages monoparentaux les plus aisés. Ces avantages devraient donc être réexaminés et redéployés.
 
@@ -9272,7 +9079,6 @@ Il existe en fait deux catégories d’allocation de soutien familial :
 \444. Festy Patrick et Valetas Marie-France, Le divorce et après, Population et société n° 215, 1987.
 
 <!-- p. 428 -->
-<!-- entete-page: 440 COUR DES COMPTES -->
 
 d’un seul des parents, ceux dont l’autre parent est présumé ou déclaré absent par jugement, ainsi que les enfants dont le parent non gardien est considéré comme « hors d’état » de subvenir à leurs besoins445 (cf. infra) ; - dans tous les autres cas, l’ASF est recouvrable (ASFR): elle est versée en tant qu’avance sur pension alimentaire, à titre provisoire pendant quatre mois. Pour bénéficier du maintien de cette allocation au-delà des quatre premiers mois, le créancier doit engager une action contre le débiteur.
 
@@ -9319,7 +9125,6 @@ En pratique, justement parce qu’elles ont des difficultés à cerner cette not
 Cette réticence des CAF à exercer une de leurs compétences aboutit à une longue et complexe procédure, en fin de compte peu utile. Mais l’étendue de ce « report de charge » vers les JAF n’est pas connue. En effet, les outils informatiques de la branche famille ne permettent pas de distinguer, parmi les situations de hors d’état, celles qui ont été directement appréciées par les CAF de celles qui ont nécessité un passage devant le JAF.
 
 <!-- p. 430 -->
-<!-- entete-page: 442 COUR DES COMPTES -->
 
 Afin de limiter les saisines des juges aux affaires familiales, le rapport de la commission Guinchard du 27 juin 2008 sur la répartition des contentieux avait préconisé notamment :
 
@@ -9354,7 +9159,6 @@ Les pistes ouvertes sont donc multiples et d’ailleurs d’ampleur variable. La
 En complément, une implication plus forte des CAF et de la CNAF dans la gestion de cette allocation paraît souhaitable. Les dernières analyses du recouvrement de l’ASFR avaient mis en évidence certains dysfonctionnements : « un déploiement limité de l’applicatif ASFR et l’existence de plusieurs applicatifs locaux ; une mobilisation autour de la mission de recouvrement des pensions alimentaires quelque peu émoussée. » A la suite d’un audit réalisé sur l’applicatif ASFR, la création d’un nouvel applicatif avait été décidée en 2003. Mais celui-ci est toujours en cours de développement. Cette inertie reflète à nouveau une insuffisante mobilisation de la branche et de la tutelle.
 
 <!-- p. 432 -->
-<!-- entete-page: 444 COUR DES COMPTES -->
 
 #### C – L’allocation parent isolé
 
@@ -9397,7 +9201,6 @@ Si l’allocataire ne demande pas de dispense ou n’effectue pas les démarches
 [^448]: 448 . Les dépenses effectives d’API ayant été de manière quasi systématique supérieures aux crédits inscrits en lois de finances, une dette de l’Etat vis-à-vis de la sécurité sociale s’est constituée. Au 30 novembre 2009, la dette de l’Etat atteignait près de 73 M€. 449. D'autres cas de dispense sont possibles : dispense en cas d’arrangement amiable entre les parents et même dispenses en opportunité. Ces cas de dispense n’ont pas été précisés et sont définis au niveau de chaque CAF (ou du conseil général pour le RSA), ce qui génère là encore un risque d’inégalité de traitement entre allocataires
 
 <!-- p. 434 -->
-<!-- entete-page: 446 COUR DES COMPTES -->
 
 b)  Les effets budgétaires de la réforme
 
@@ -9434,7 +9237,6 @@ Le nombre de foyers bénéficiaires du RSA socle majoré s’élevait à 189 000
 \452. Comme le RMI et l’API, le RSA socle est une allocation différentielle dont le montant varie selon le nombre d’enfants à charge et la situation familiale. 453. Le nombre de bénéficiaires de l’API est calculé en excluant les bénéficiaires d’un droit théorique à l’API et d’une prime forfaitaire d’intéressement. En effet, les primes d’intéressement API sont davantage comparables par nature au RSA activité, qui reste à la charge de l’Etat.
 
 <!-- p. 436 -->
-<!-- entete-page: 448 COUR DES COMPTES -->
 
 compte du reliquat d’API, soit +8,4 %). Cette augmentation s’est poursuivie de manière continue, mais avec une ampleur moindre sur les mois de juillet à septembre454 (+4,6 %). Sur cette même période, le RSA socle non majoré n’a progressé que de 3,9 %.
 
@@ -9471,7 +9273,6 @@ Depuis le 1er janvier 2006, les parents isolés bénéficient d’une majoration
 \456. Le montant du RSA socle versé au bénéficiaire est la différence entre le montant maximal du RSA socle et les ressources du foyer, qui comprennent notamment les prestations familiales.
 
 <!-- p. 438 -->
-<!-- entete-page: 450 COUR DES COMPTES -->
 
 4ème, 5ème ou 6ème catégorie) attribué pour recours à une tierce personne, est à la charge d'un parent isolé.
 
@@ -9516,7 +9317,6 @@ Le nombre d’allocataires ayant recours à l’intéressement a de plus forteme
 \458. Cazain S., Donné S., « Le dispositif d’intéressement à la reprise d’activité des allocataires du RMI », l’e-ssentiel, n° 67, 2007. 459. La loi n° 2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale a ouvert aux bénéficiaires de l’API le bénéfice des contrats d’avenir et contrats d’insertion-revenu minimum d’activité (CI-RMA). En avril 2007, 5 636 bénéficiaires de l’API avaient signé un contrat d’avenir et 890 un CIRMA.
 
 <!-- p. 440 -->
-<!-- entete-page: 452 COUR DES COMPTES -->
 
 ##### 2 – Le RSA activité
 
@@ -9576,7 +9376,6 @@ La levée des obstacles non financiers à la reprise d’un emploi n’est pas s
 Ces obstacles sont nombreux, en particulier pour les familles monoparentales : mode de garde des enfants, qualification et formation professionnelle, transports. Plus de la moitié des bénéficiaires de l’API qui recherchent un emploi déclarent avoir rencontré des difficultés dans leurs démarches461. La difficulté la plus souvent évoquée est la garde d’enfant (60 % des cas), puis l’absence de moyen de transport (44 %) et le coût des transports (34 %).
 
 <!-- p. 442 -->
-<!-- entete-page: 454 COUR DES COMPTES -->
 
 Au-delà de la levée de ces obstacles, un accompagnement personnalisé des familles monoparentales peut s’avérer nécessaire. Or, sur l’ensemble de ces points, l’intervention publique est jusqu’à présent restée très limitée.
 
@@ -9609,7 +9408,6 @@ Par ailleurs, les personnes dont les ressources du foyer sont inférieures au mo
 L’évaluation de ces dispositifs est prématurée. Il est néanmoins évident que l’éventuelle l’efficacité du RSA en matière de retour à l’emploi de ses bénéficiaires, notamment monoparentaux, dépendra d’eux alors que leur mise en place a pris du retard.
 
 <!-- p. 444 -->
-<!-- entete-page: 456 COUR DES COMPTES -->
 
 ###### ________________________SYNTHESE _________________________
 
@@ -9660,7 +9458,6 @@ Si la part des prestations de sécurité sociale servies dans le cadre des mouve
 \464. Le nombre de ceux immatriculés auprès des consulats a augmenté de 50 % en dix ans, passant ainsi de 1 015 000 en 1999 à 1 427 000 personnes en 2008. 465. Voir RALFSS 2000 « Le droit européen dans le domaine de la sécurité sociale ».
 
 <!-- p. 447 -->
-<!-- entete-page: 460 COUR DES COMPTES -->
 
 Mais les contextes juridiques, comme les motifs de mobilité, sont en réalité divers, ce qui explique la diversité des institutions qui ont pour mission de répondre à ces besoins.
 
@@ -9701,7 +9498,6 @@ Dans tous les cas, qu’il y ait ou non une convention, si les régimes locaux s
 -les Français expatriés peuvent s’affilier à la CFE pour les risques maladie-maternité, accidents du travail et vieillesse, ce qui leur garantit notamment une continuité de couverture sociale avec le régime obligatoire français. En théorie, la CFE s’adresse donc aux expatriés qui sont hors EEE ou dans des pays sans convention bilatérale ou encore dont les régimes sont peu protecteurs, mais en définitive, le nombre d’expatriés concernés affiliés à la CFE est faible par rapport à l’ensemble de la population concernée468. - les Français expatriés peuvent aussi souscrire des contrats auprès d’assurances privées.
 
 <!-- p. 449 -->
-<!-- entete-page: 462 COUR DES COMPTES -->
 
 ##### 3 – Les cas particuliers des frontaliers et des détachés
 
@@ -9740,7 +9536,6 @@ La formule du détachement conventionnel permet à des entreprises multinational
 \469. 24 mois renouvelables une fois dans l’EEE (283 000 dont 261 000 détachés pour moins de trois mois), entre six mois et cinq ans dans les autres pays avec lesquels la France a passé une convention à cet effet (74 000 dont 70 000 de moins de trois mois).
 
 <!-- p. 451 -->
-<!-- entete-page: 464 COUR DES COMPTES -->
 
 ##### 4 – Un flux important de séjours courts : les étudiants et les touristes
 
@@ -9779,7 +9574,6 @@ Enfin, dans la branche famille, les dossiers internationaux sont l’exception. 
 \470. Par ailleurs 6,8 % des assurés ayant fait liquider leur retraite avaient validé au moins un trimestre au titre d’un travail à l’étranger dont environ les 2/3 dans l’UE, ce qui peut constituer une difficulté de gestion supplémentaire.
 
 <!-- p. 453 -->
-<!-- entete-page: 466 COUR DES COMPTES -->
 
 assumant la charge d’enfants restés dans le pays d’origine. Cette aide est désignée sous l’acronyme TIM (traitement informatisé des migrants). - une allocation différentielle (ADI) est versée aux familles résidant en France dont un parent travaille à l’étranger, pour compenser l’écart entre les allocations versées en application du règlement ou de la convention et les prestations familiales du régime français de sécurité sociale, si celles-ci sont plus généreuses471.
 
@@ -9818,7 +9612,6 @@ Cette diversité soulève également des problèmes opérationnels auxquels les 
 Comme les dossiers internationaux ne représentent qu’une part limitée voire marginale de l’ensemble des dossiers, alors que leur traitement requiert une technicité particulière, la DSS a incité à juste titre les caisses à regrouper leurs activités dans ce domaine spécifique, afin d’améliorer la qualité des traitements, de raccourcir les délais, d’éviter les erreurs et enfin de mieux combattre les fraudes et d’en réduire le coût. Les branches famille et retraite ont mis en œuvre, chacune selon des modalités particulières et avec un progrès inégal, des dispositifs de mutualisation.
 
 <!-- p. 455 -->
-<!-- entete-page: 468 COUR DES COMPTES -->
 
 ##### 1 – La branche retraite
 
@@ -10149,7 +9942,6 @@ Rendre plus lisibles les règles de la protection sociale et en garantir une app
 \9. Pour être plus conforme aux résultats comptables d’assurance maladie et faciliter la gestion de l’ONDAM, retenir les dépenses de l’exercice au titre de l’année et des années antérieures, lors du constat des dépenses dans le champ de l’ONDAM.
 
 <!-- p. 472 -->
-<!-- entete-page: 486 COUR DES COMPTES -->
 
 \10. Présenter le constat de l’ONDAM selon les sous-objectifs définis par la LFSS, c'est-à-dire en distinguant pour les établissements de santé les dépenses relatives aux établissements tarifés à l’activité des autres dépenses, dès l’exercice 2010.
 
@@ -10210,7 +10002,6 @@ LISTE RECAPITULATIVE DES RECOMMANDATIONS
 \29. Elargir les missions de la DNLF à une évaluation rendue publique des progrès réalisés, par rapport aux objectifs fixés.
 
 <!-- p. 474 -->
-<!-- entete-page: 488 COUR DES COMPTES -->
 
 \30. Généraliser l’analyse de l’ampleur des fraudes, à partir d’échantillons.
 
@@ -10269,7 +10060,6 @@ LISTE RECAPITULATIVE DES RECOMMANDATIONS
 \48. Renforcer le suivi exercé par les agences régionales de santé sur la situation financière et l’exécution des CREF / PREF des établissements de leur ressort.
 
 <!-- p. 476 -->
-<!-- entete-page: 490 COUR DES COMPTES -->
 
 ###### Chapitre XII – La politique d’équipement en imagerie médicale
 
@@ -10334,7 +10124,6 @@ LISTE RECAPITULATIVE DES RECOMMANDATIONS
 \70. Aligner sur le régime des ALD le dispositif d’exonération du ticket modérateur des bénéficiaires d’une pension d’invalidité.
 
 <!-- p. 478 -->
-<!-- entete-page: 492 COUR DES COMPTES -->
 
 \71. Redéfinir les objectifs et la définition de la retraite pour inaptitude en intégrant la notion de pénibilité des activités exercées.
 
@@ -10377,7 +10166,6 @@ Prolongée par une trajectoire solide de redressement à moyen terme des finance
 S'agissant de la nécessité de préserver, dans ce contexte, les ressources de la sécurité sociale, nous partageons l'analyse de la Cour sur l'enjeu que représentent les niches sociales. Dès 1994, a été posé un principe de responsabilisation des décideurs face au coût de ces niches, en fixant une obligation de compensation par l'Etat des pertes de recettes enregistrées par les organismes de sécurité sociale en raison des dispositifs d'exonérations de cotisations. Cette responsabilisation s'est accrue depuis pour être consacrée par la loi organique relative aux lois de financement de la sécurité sociale et, plus récemment, par la loi n° 2009-135 du 9 février 2009 de programmation des finances publiques (LPFP) pour les années 2009 à 2012.
 
 <!-- p. 481 -->
-<!-- entete-page: 496 COUR DES COMPTES -->
 
 Nous avons pour l'essentiel la même appréciation que la Cour sur les efforts déjà réalisés et ceux restant à faire dans le recensement, l'estimation financière et l'évaluation des niches. Nous tenons cependant à rappeler que des progrès significatifs sont à observer depuis le rapport de la Cour de septembre 2007, ainsi qu'en atteste l'enrichissement, chaque année, du contenu de l'annexe V au PLFSS retraçant les dispositifs affectant les recettes des organismes de base de la sécurité sociale. Les exonérations font l'objet, dans une large mesure voire intégralement pour celles qui sont compensées par le budget de l'Etat, d'un suivi financier précis par les organismes de sécurité sociale, Les travaux d'analyse sont en revanche plus récents et plus délicats pour les dispositifs ayant une incidence sur l'assiette (exemptions et autres dispositifs d'assiettes forfaitaires ou ad hoc), les données nécessaires n'étant généralement pas fournies par les employeurs dans le cadre de leurs obligations déclaratives. Nous nous attachons néanmoins à améliorer cette connaissance. Par ailleurs, nous partageons l'analyse de la Cour sur l'enjeu majeur que représente la mesure de l'efficacité et de l'efficience de ces dispositifs : seule une évaluation systématique permettrait d'éviter l'intervention concomitante de nombreux dispositifs dont la cohérence et le total des effets ne sont pas toujours vérifiés, Sur ce point, les règles de gouvernance posées par la LPFP 2009-2012 constituent une avancée majeure.
 
@@ -10402,7 +10190,6 @@ Dès cet automne, la construction et le constat de l'ONDAM feront l'objet de dé
 En outre, un comité de pilotage de l'ONDAM, associant les directions et organismes en charge de la gestion du risque maladie, se réunit mensuellement sous la présidence alternée des ministres chargés de la santé et des comptes publics ou du directeur de la sécurité sociale. Il est l'instance de décision des mesures permettant, le cas échéant, de rectifier la trajectoire des dépenses d'assurance maladie vers l'objectif voté par le Parlement. Un groupe de suivi statistique assiste ce comité, permettant ainsi un meilleur partage de l'information entre les gestionnaires du risque. En effet, la mise en œuvre de tout ou partie des mesures nouvelles votées dans l'ONDAM sera conditionnée au respect de cet objectif.
 
 <!-- p. 483 -->
-<!-- entete-page: 498 COUR DES COMPTES -->
 
 Par ailleurs, le PLFSS pour 2011 comportera un élargissement des missions du comité d'alerte prévu à l'article L.  114-4-1 du code de la sécurité sociale. D'une part, ce comité rendra un premier avis sur l'évolution des dépenses d'assurance maladie dès la clôture des comptes de l'exercice précédent. D'autre part, il pourra, avant le dépôt au Parlement du PLFSS, émettre un avis sur l'ONDAM proposé pour l'année à venir, en cas d'erreur manifeste d'appréciation entachant la construction de cet agrégat. Enfin, tel qu'annoncé lors de la deuxième conférence sur les déficits publics, il est prévu l'abaissement progressif du seuil de l'alerte de 0,75 % à 0,5 % de l'objectif d'ici 2012-2013.
 
@@ -10431,7 +10218,6 @@ Concernant plus particulièrement la protection sociale dans les industries éle
 S'agissant de la branche famille, la Cour recommande que soient levés les obstacles non financiers à la reprise d'un emploi, notamment en développant une offre de garde accessible financièrement en direction des familles monoparentales défavorisées. Nous partageons entièrement cette préoccupation. Avec la généralisation du revenu de solidarité active et la réforme des droits connexes, l'accès aux crèches est facilité pour toute personne engagée dans un parcours d'insertion sociale et professionnelle, et notamment pour les familles monoparentales. En outre, nous nous sommes fixés un objectif de création, d'ici 2012, de 200 000 solutions d'accueil supplémentaires, ce qui permettra d'améliorer l'accès effectif des familles monoparentales à un mode de garde. Par ailleurs, la recommandation formulée par la Cour sur la nécessité d'évaluer les aides fiscales dédiées aux familles monoparentales semble une piste intéressante en vue d'améliorer l'efficacité des dépenses publiques en direction de ces familles.
 
 <!-- p. 485 -->
-<!-- entete-page: 500 COUR DES COMPTES -->
 
 Par ailleurs, nous partageons le souci de la Cour de moderniser les dispositifs relatifs à la prise en charge de l'inaptitude et de l'invalidité. Nous souhaitons toutefois émettre des réserves sur l'opportunité de certaines recommandations visant à rapprocher le traitement des personnes handica-pées et celui des personnes invalides. En particulier, la fusion de l'allocation aux adultes handicapés avec l'allocation supplémentaire d'invalidité, ainsi que la mise en place d'un référentiel commun, soulèvent d'importantes difficultés, qu'il s'agisse par exemple de ne pas alourdir les démarches administratives des assurés ou de maintenir les droits des bénéficiaires de l'allocation supplémentaire d'invalidité. Le coût, entre 200 M€ et 1,7 Md€ selon les scénarii de rapprochement ou de fission de l'ASI et de l'AAH, n'est pas soutenable dans le contexte de nos finances publiques. Il nous apparaît ainsi préférable de progresser dans le sens d'une optimisation des dispositifs d'évaluation de l'invalidité et de l'inaptitude. Cela doit favoriser l'égalité de traitement des demandes entre les régions, par la mise en place de conditions permettant d'harmoniser les décisions de reconnaissance de l'invalidité et de l'inaptitude. Nous souhaitons également travailler au perfectionnement des outils d'intéressement et d'accompagnement au retour à l'emploi.
 
@@ -10452,7 +10238,6 @@ Nous partageons enfin les constats de la Cour sur le fonctionnement des commissi
 Enfin, la lutte contre la fraude aux prestations sociales constitue une priorité forte de l'action du gouvernement. Elle répond à la double préoccupation de préserver notre système de protection sociale auquel nos concitoyens sont très attachés, et de contribuer à l'équilibre des finances sociales. Si comme le souligne la Cour, beaucoup a déjà été fait grâce à la mise en place d'outils organisationnels, techniques et juridiques, nous partageons l'idée selon laquelle il convient dorénavant de mettre l'accent sur la mise en œuvre opérationnelle des outils créés, comme par exemple l'utilisation des pénalités administratives.
 
 <!-- p. 487 -->
-<!-- entete-page: 502 COUR DES COMPTES -->
 
 REPONSE DU MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE
 
@@ -10487,7 +10272,6 @@ Concernant le troisième point consacré à l’absentéisme maladie, la Cour ra
 S’agissant du taux d’absentéisme « maladie » les travaux de « benchmarking » l’ont souligné comme les résultats présentés par la Cour, la MSA obtient les meilleurs résultats avec un taux inférieur à 4 %, quand l’ensemble des caisses du régime général dépassent 5 %. Ceci est à souligner et à mettre en perspective avec la conduite, sur la durée de la présente COG, de la restructuration du réseau qui a abouti à un nombre de 35 caisses au 1er avril 2010, contre 74 en 2001. Malgré des situations de stress potentiel lié à des modifications de fonctionnement et des mobilités fonctionnelles, les salariés n’ont pas significativement augmenté leur absentéisme au titre de la maladie. Au contraire, ce taux s’est maintenu à un niveau relativement faible, et diminue même légèrement sur la période.
 
 <!-- p. 489 -->
-<!-- entete-page: 504 COUR DES COMPTES -->
 
 Comme le souligne la Cour, la mise en place dans l’accord d’intéressement du personnel de la MSA d’un indicateur lié au « présentéisme » est une piste pour réduire l’absentéisme dans les organismes de sécurité sociale.
 
@@ -10534,7 +10318,6 @@ PERSONNEL DE LA SNCF (CPRPSNCF)
 La caisse de caisse de prévoyance et de retraite du personnel de la SNCF conteste l’affirmation selon laquelle le processus de calcul de la compensation bilatérale maladie n’est pas conforme aux dispositions règlementaires. En outre, la CPRPSNCF n’est pas d’accord avec la notion de charge indue que supporterait la CNAMTS. En effet, dans son évaluation, la Cour considère que la totalité de la CSG perçue par les régimes doit être prise en compte dans le calcul de la compensation bilatérale maladie, alors qu’une partie de cette CSG n’entre pas dans le champ de la compensation.
 
 <!-- p. 492 -->
-<!-- entete-page: 508 COUR DES COMPTES -->
 
 ### DEUXIEME PARTIE – LA GESTION DES CAISSES ET DES RÉGIMES
 
@@ -10569,7 +10352,6 @@ Concernant la géographie des ressources humaines associées au système d’inf
 Cette préoccupation a d’ailleurs été intégrée dans les orientations pour la future convention d’objectifs et de gestion adoptées par le conseil de la CNAMTS. Il faut souligner qu’une telle évolution ne peut se concevoir sans une attention soutenue et un accompagnement fort en termes de ressources humaines. (…)
 
 <!-- p. 494 -->
-<!-- entete-page: 510 COUR DES COMPTES -->
 
 ### Chapitre VII L’absentéisme maladie dans les organismes de sécurité sociale
 
@@ -10620,7 +10402,6 @@ PARIS
 Les avantages locaux qui n’ont pas été transformés en jours de repos à l’occasion des négociations du protocole d’accord de réduction de la durée du travail à la CPAM de Paris du 4 juillet 2001, sont les droits d’absence qui ne se réalisent qu’en cas de survenance d’un évènement particulier ou ceux qui ne bénéficient pas à l’intégralité des agents mais seulement à ceux qui remplissent une condition particulière, liée à leur situation personnelle ou professionnelle.
 
 <!-- p. 496 -->
-<!-- entete-page: 512 COUR DES COMPTES -->
 
 Ils n’obéissent pas au même régime que les avantages locaux collectifs applicables à la CPAM de Paris, dont le caractère général et régulier justifiait leur transformation en jours de repos attribués à l’ensemble du personnel bénéficiaire du protocole d’accord, au titre de la réduction de la durée de travail.
 
@@ -10667,7 +10448,6 @@ Il s’agit plus particulièrement de dettes affectées au logement ; il s’agi
 Les aides financières de fait n’ont pas vocation à compenser l’éventuel manque à gagner lié à la non attribution de prestations, en application des dispositifs réglementaires existants
 
 <!-- p. 498 -->
-<!-- entete-page: 514 COUR DES COMPTES -->
 
 REPONSE DE L’URSSAF D’ILLE ET VILAINE
 
@@ -10726,7 +10506,6 @@ De par le fait que le mode de financement du régime complémentaire est assuré
 Cette solidarité intergénérationnelle doit s’appuyer sur de nouvelles dispositions pour s’appliquer pleinement, car la seule contribution de solidarité versée par les actifs reste injuste car versée par les seuls salariés actifs et insuffisante financièrement, dans le temps, pour pérenniser et équilibrer la section des inactifs.
 
 <!-- p. 500 -->
-<!-- entete-page: 516 COUR DES COMPTES -->
 
 - Sur l’organisation de la gestion du régime spécial
 
@@ -10779,7 +10558,6 @@ Employeurs, fédérations syndicales et pouvoirs publics ont désormais un rôle
 II convient de rappeler au préalable que l'adossement repose sur l'application pleine et entière des règles des régimes de retraite du droit commun en matière de cotisations, de prestations et de financement. II s'agit, pour les régimes du droit commun comme pour le régime des IEG, de verser des prestations ou de bénéficier de cotisations et financements rigoureusement équivalents à ce qui serait mis en œuvre par application du droit commun si les salariés et entreprises de la branche des IEG étaient affiliés au régime général et aux régimes complémentaires. Cette règle est posée par l'article 19 de la loi du 9 août 2004.
 
 <!-- p. 502 -->
-<!-- entete-page: 518 COUR DES COMPTES -->
 
 Ainsi, l'adossement a été mis en œuvre sur la base de comptes individuels par salarié et retraité des IEG pour garantir l'application sur le plan financier des règles des régimes du droit commun en matière de cotisations et de prestations.
 
@@ -10818,7 +10596,6 @@ Sur la neutralité de l'adossement pour le régime général et les régimes com
 Au regard des conventions financières conclues en application de la loi du 9 août 2004, la neutralité de l'adossement repose sur le principe selon lequel le régime général et les régimes complémentaires devraient se trouver, après adossement, dans une situation identique à celle qui aurait été la leur si les salariés et les entreprises des IEG leur avaient toujours été affiliés. Pour ce faire, l'adossement a été construit sur la base d'une méthode retenue de longue date par les régimes complémentaires et adoptée à cette occasion par le régime général : il s'agit d'une méthode prospective de pesée actuarielle fondée sur l'égalisation des rapports de charges entre régimes sur le long terme. Cette méthode a permis à la fois de déterminer la soulte due au régime général et l'abattement sur les droits financés par les régimes complémentaires.
 
 <!-- p. 504 -->
-<!-- entete-page: 520 COUR DES COMPTES -->
 
 Les employeurs contestent l'approche de la Cour pour apprécier la neutralité de l'adossement. En effet, le raisonnement conduit par la Cour sur la comparaison comptable des seuls flux annuels constatés depuis 2005 de cotisations et de prestations est en totale contradiction avec l'approche d'égalisation des rapports de charges sur le long terme validée par toutes les parties prenantes en 2004, y compris les pouvoirs publics. L'équilibre actuariel de l'adossement ne peut s'apprécier qu'à long terme et non sur cinq ans et sa mesure ne peut être réduite à la seule mesure des cotisations apportées par le régime adossé en regard des prestations perçues.
 
@@ -10863,7 +10640,6 @@ A cet égard, la seule méthodologie légitime, pour juger de la neutralité, es
 C'est pourquoi, la CNIEG ne partage pas l'opinion de la Cour sur « l'absence de neutralité actuarielle de l'adossement » et l'existence d'une supposée contribution négative pour le régime général dont le chiffrage reste au demeurant hypothétique, à ce stade.
 
 <!-- p. 506 -->
-<!-- entete-page: 522 COUR DES COMPTES -->
 
 De ce fait, elle conteste la légitimité d'une contribution supplémentaire qui, si elle pesait sur les entreprises des IEG se traduirait, en contradiction avec la loi du 9 août 2004 (art.19), par des contributions supérieures à celles applicables aux entreprises relevant du droit commun du régime général. Si cette contribution pesait sur le consommateur final au travers d'une taxe supplémentaire sur l'énergie, elle serait contraire au principe de neutralité sur le prix global de l'électricité et du gaz naturel sur lequel a été fondée la CTA.
 
@@ -10906,7 +10682,6 @@ Dès 2007 (a été engagé) un vaste programme de réorganisation et d’économ
 Tous les leviers de redressement sont mobilisés : une maitrise sans précédent des dépenses, une réduction substantielle des effectifs, une meilleure efficience des achats, une révision drastique du plan d’investissements, une rénovation complète de la gestion du patrimoine immobilier, une diminution de la dynamique d’endettement, mais aussi une démarche de réorganisation des activités médicales, avec le développement de la chirurgie ambulatoire, le déploiement de plateformes ambulatoires en médecine, la mutualisation des unités de soins ou encore la recherche de la performance dans les blocs opératoires. Toutes ces mesures produisent actuellement leurs effets puisque le déficit de l’établissement a diminué 32% entre 2008 et 2009, alors même que les dotations reçues de la part des pouvoirs publics ont diminué.
 
 <!-- p. 508 -->
-<!-- entete-page: 524 COUR DES COMPTES -->
 
 L’objectif central du retour à l’équilibre financier d’ici 2013 oriente toute cette stratégie. Son atteinte est la condition pour que l’établissement retrouve des marges de manœuvre et continue à préparer l’avenir. La démarche ambitieuse des HCL est à ce titre fortement appuyée par les pouvoirs publics, qui ont souhaité intégrer les HCL parmi les premiers établissements en France à bénéficier d’un contrat d’amélioration de la performance.
 
@@ -10957,7 +10732,6 @@ TRAVAILLEURS SALARIES (CNAMTS)
 Concernant la politique conventionnelle, l’assurance maladie considère qu’il est important de poursuivre la revalorisation des soins conservateurs. Elle estime aussi que la répartition des professionnels sur le territoire représente un enjeu majeur pour garantir un système de soins de qualité. Le défi démographique sera un axe important des futures négociations.
 
 <!-- p. 510 -->
-<!-- entete-page: 526 COUR DES COMPTES -->
 
 Ces thèmes seront au centre des travaux de l’UNCAM et des partenaires conventionnels qui commenceront prochainement pour préparer la nouvelle convention, la convention actuelle arrivant à échéance en  juin 2011.  (…)
 
@@ -10996,7 +10770,6 @@ Si l’AFSSAPS dans son guide de mise sur le marché de dispositifs médicaux su
 Une solution souhaitable pour l’ensemble de la profession serait l’application de la dissociation de « l’acte prothétique » dans la nomenclature des actes de la sécurité sociale. La création d’une nomenclature séparée pour la fabrication des prothèses dentaires à l’instar des orthèses en orthopédie ou en podologie et le maintien d’une nomenclature dissociée de l’acte médical (proposition au patient, préparation et mise en place du dispositif médical sur mesure). Cette solution permettrait une meilleure transparence des prix pour le patient et pour les organismes de prise en charge.
 
 <!-- p. 512 -->
-<!-- entete-page: 528 COUR DES COMPTES -->
 
 ### Chapitre XIV Les décotes et les surcotes dans les pensions de retraite
 
@@ -11051,7 +10824,6 @@ REPONSE DE LA CAISSE NATIONALE D’ASSURANCE MALADIE
 Concernant l’invalidité et l’inaptitude dans le régime général, la CNAMTS prend acte des observations de la Cour. Elle veillera à renforcer son dispositif de contrôle interne dans le cadre du service du contrôle médical portant en premier lieu sur les revenus de substitution.
 
 <!-- p. 514 -->
-<!-- entete-page: 530 COUR DES COMPTES -->
 
 ### Chapitre XVI Les aides publiques apportées aux familles monoparentales
 
@@ -11100,7 +10872,6 @@ Sur le fonctionnement du CNSE :
 L'assurance maladie partage la conclusion de la cour sur la nécessité d'améliorer la performance du CNSE. Des mesures ont déjà été prises pour améliore les procédures du CNSE. Par ailleurs la mise en place du nouveau règlement européen va représenter une opportunité pour adapter certaines des missions du CNSE et notamment améliorer ses méthodes de lutte contre la fraude.
 
 <!-- p. 516 -->
-<!-- entete-page: 532 COUR DES COMPTES -->
 
 Sur le développement de la coopération entre la CNAMTS et le CLEISS :
 
@@ -11219,7 +10990,6 @@ GLOSSAIRE 535
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: 536 COUR DES COMPTES -->
 
 <!-- p. 520 -->
 
@@ -11305,7 +11075,6 @@ GLOSSAIRE 535
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: 538 COUR DES COMPTES -->
 
 <!-- p. 522 -->
 

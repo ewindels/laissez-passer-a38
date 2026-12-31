@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -155,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sport, jeunesse et vie associative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport, jeunesse et vie associative Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -184,7 +182,6 @@ Les orientations de la vie associative, définies selon une dynamique partenaria
 L’appui structurel aux associations qui se traduit notamment par un accompagnement du développement d’un l’emploi de qualité dans le secteur associatif. Cet appui tend, d’une part à accompagner les changements de modèles socio-économiques que la qualité d’employeur induit avec le financement de plus de 5 500 postes FONJEP et, d’autre part, à la mutualisation des fonctions supports, des locaux des salariés avec l’expérimentation de Guid’Asso, le nouvel accompagnement des associations pensé dans une logique de parcours.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Sport, jeunesse et vie associative Mission 9 -->
 
 Le développement de l’engagement qui s’appuie sur deux mesures phares :
 
@@ -218,7 +215,6 @@ Par ailleurs, le plan « 1 jeune 1 mentor », qui vise à favoriser l’autono
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport, jeunesse et vie associative Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### OBJECTIF 2 : Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau (P219)
 
@@ -249,7 +245,6 @@ Par ailleurs, le plan « 1 jeune 1 mentor », qui vise à favoriser l’autono
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Sport, jeunesse et vie associative Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -288,7 +283,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport, jeunesse et vie associative Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- tableau id=p012-t240 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -328,7 +322,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Sport, jeunesse et vie associative Mission 13 -->
 
 <!-- tableau id=p013-t240 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -390,7 +383,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 219 : Sport
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport Programme n° 219 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -431,7 +423,6 @@ En 2022, chaque recteur de région académique a décliné les priorités minist
 La nouvelle gouvernance du sport est pleinement déployée dans les territoires avec les conférences régionales du sport qui réunissent désormais l’ensemble des acteurs du sport au niveau local. Ces conférences ont pour but d’établir un projet sportif territorial (PST). L’année 2022 a été marquée par l’installation de la quasi-totalité des conférences régionales du sport en métropole et l’installation de certaines conférences des financeurs du sport après l’adoption des premiers PST.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 219 Sport 17 -->
 
 ##### Deuxième orientation : Réussir les jeux Olympiques et paralympiques 2024 et en assurer l’héritage
 
@@ -468,7 +459,6 @@ L’ensemble des politiques publiques conduites par le ministère chargé des sp
 Enfin, pour la première fois, une feuille de route interministérielle pour le développement de l’emploi et de l’insertion par et dans le sport a été signée en 2022.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport Programme n° 219 Bilan stratégique PLR 2022 -->
 
 ##### Quatrième orientation : Déployer les mesures sport et santé
 
@@ -511,7 +501,6 @@ Plusieurs actions ont aussi été mises en place afin de lutter contre les viole
 - de nouveaux outils à destinations des supporters et des référents supporters dans le football.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 219 Sport 19 -->
 
 En matière de lutte contre la radicalisation dans le sport, le ministère a identifié depuis 2022 un réseau de 117 référents « prévention de la radicalisation » en services déconcentrés et 23 référents « éthique et intégrité » en établissement. 39 référents « citoyenneté » ont aussi été désignés dans les fédérations. Un travail a par ailleurs été lancé pour signer des conventions entre les fédérations et le Comité Interministériel de Prévention de la Délinquance et de la Radicalisation.
 
@@ -546,7 +535,6 @@ L’effort de développement s’appuie sur les deux axes majeurs que sont l’o
 ##### INDICATEUR 3.2 : Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport Programme n° 219 Bilan stratégique PLR 2022 -->
 
 ##### OBJECTIF 4 : Renforcer le respect de l'éthique dans le sport et préserver la santé des sportifs
 
@@ -559,7 +547,6 @@ L’effort de développement s’appuie sur les deux axes majeurs que sont l’o
 ##### INDICATEUR 5.1 : Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 219 Sport 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -605,7 +592,6 @@ Les données définitives sont disponibles au mois de juillet de l’année n+1.
 Le taux de variation médian observé parmi les fédérations recensées (18,1  %) a été appliqué aux 14 fédérations n’ayant pas fournies de données exploitables mais qui délivraient des licences la saison passée. Les 3 fédérations restantes n’ont pas été comptabilisées car ne présentant pas de licences en 2021 (1 nouvelle fédération agréée, 1 fédération délivrant uniquement des ATP, 1 fédération ne fournissant pas de données). Les résultats présentés pour 2022 restent donc provisoires et à manier avec précaution. Les résultats définitifs du recensement des licences sportives seront diffusés à la fin du mois de juillet 2023 sur le site de l’INJEP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le calcul de l’indicateur du taux de licences dans les quartiers prioritaires de la politique de la ville (QPV), ainsi que celui du taux de licences dans les zones de revitalisation rurales (ZRR), s’appuient sur les fichiers détaillés de licences transmis par les fédérations sportives agréées par le ministère chargé des sports. Le traitement consiste en une affectation du code commune à l’adresse de chaque licence et à la géolocalisation des adresses pour déterminer les licences dans les quartiers prioritaires. Cette géolocalisation est faite en collaboration avec l’INSEE. Le temps de traitement des fichiers, à la fois par le ministère chargé des sports et par l’INSEE, induit deux ans de décalage avec les autres indicateurs. La population dans les QPV utilisée pour le calcul de l’indicateur est celle de 2018, celle dans les ZRR est de 2019. Le nombre de licences dans les QPV et dans les ZRR des fédérations n’ayant pas fourni de fichiers détaillés a été estimé à partir de l’ensemble des autres fédérations. Le taux de licences dans les QPV et dans les ZRR est estimé provisoirement par celui de 2020, calculé sur l’ensemble du champ, à savoir la France entière hors Mayotte.
 
@@ -646,7 +632,6 @@ S’agissant de l’indicateur 1.1, à la date du 30 mars 2023, les données de 
 Le taux de licences des jeunes de 14 à 20 ans au regard de la population totale de la même classe d’âge est estimé, en 2022, à 53,5 % (3,14 millions de licences distribuées à des jeunes de 14 à 20 ans hors ATP pour 5,88 millions de jeunes de 14 à 20 ans). Cela représente une progression de de +8 points par rapport à 2021 mais reste 3 points inférieur à 2020 et 4,7 points en dessous de la cible de 58 %.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 219 Sport 23 -->
 
 Le taux de licences des seniors de plus de 55 ans au regard de la population totale de la même classe d’âge est estimé en 2022 à 10,3 % (2,35 millions de licences distribuées à des seniors de plus de 55 ans hors ATP pour 22,84 millions de seniors de plus de 55 ans). Le résultat est en progression de +2 points par rapport à 2021 mais reste 0,7 point inférieur par rapport à 2020 et 1,2 points en dessous de la cible.
 
@@ -678,7 +663,6 @@ S’agissant de l’indicateur 1.2, l’Agence nationale du sport doit mener, co
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -734,7 +718,6 @@ Deux indicateurs sont associés à cet objectif de rigueur financière :
 - le nombre de fédérations sportives unisport ou multisports présentant un taux d’autofinancement inférieur à 50 % et supérieur à 80 %. Cet indicateur mesure le résultat de l’effort propre réalisé par les fédérations sportives pour améliorer leur indépendance financière. Pour cela, elles peuvent notamment chercher à accroître le nombre de licenciés, développer des partenariats privés et des produits d’exploitation tels que la billetterie, même si certains sports peu médiatisés ont des difficultés à trouver en autonomie de nouvelles ressources.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 219 Sport 25 -->
 
 Afin de renforcer son influence sur la rigueur financière et l’efficacité des fédérations sportives, le ministère chargé des sports s’est engagé depuis plusieurs années, d’abord dans le cadre des campagnes de conventionnement, qu’il s’agisse des conventions pluriannuelles d’objectifs (CPO) ou des conventions annuelles Haute Performance (COHP), à mettre en œuvre les préconisations suivantes, sachant que désormais les conventions sont passées entre les fédérations sportives et l’ANS (contrat de performance ou contrat de développement) :
 
@@ -767,7 +750,6 @@ Pour le second indicateur, et toujours sur la même base de 69 fédérations spo
 - le nombre de fédérations dont le taux d’autofinancement est supérieur à 80 % est en forte baisse pour atteindre 30 fédérations (sur la base de 69 fédérations). Cet indicateur est donc très en dessous de la cible (qui avait été fixée à 60), en raison principalement des crédits accordés aux fédérations et de l’incidence de la crise sanitaire qui a réduit la capacité à l’autofinancement des fédérations.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF
 
@@ -818,7 +800,6 @@ Le mode de calcul est basé sur la méthode universelle du tableau des médaille
 Cette méthode permet de disposer d’un indicateur annuel fondé sur un périmètre quasi constant. Le classement des nations dans chaque discipline du panel est calculé à partir du nombre de médailles obtenues avec un départage des ex-æquo en fonction du nombre de médailles d’or, puis d’argent et enfin de bronze.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 219 Sport 27 -->
 
 #### INDICATEUR
 
@@ -867,7 +848,6 @@ S’agissant des résultats des médaillés aux Jeux Paralympiques : hiver + é
 Compte tenu du retard de la France sur l’accompagnement des disciplines paralympiques, le déploiement des dispositifs du pôle Haute Performance, renforcé sur ce secteur, doit permettre une progression plus importante du rang de la France aux jeux paralympiques. Par ailleurs, et au-delà du rang de la France au tableau des médailles, il est important de noter la progression du nombre de médailles avec 54 médailles à Tokyo en 2021 contre 28 médailles à
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2022 -->
 
 Rio en 2016. Cette augmentation est notamment due à l’augmentation significative des moyens dédiés à la performance paralympique et plus particulièrement sur la professionnalisation de l’encadrement sportif paralympique. Malgré une 4e place aux jeux paralympiques d’hiver de Pékin, la 14e place à ceux de Tokyo explique le rang de la France sur cet indicateur.
 
@@ -902,7 +882,6 @@ Cet indicateur a été calculé en excluant les 4 fédérations qui n’ont pas 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 219 Sport 29 -->
 
 Commentaires techniques
 
@@ -946,7 +925,6 @@ Le taux de sportifs ayant bénéficié d’un suivi médical complet en 2022 s�
 Le taux de sportifs espoirs ayant bénéficié d’un suivi médical complet en 2022 s’établit à 80  %, en recul de 1,5 point par rapport à 2021 et très inférieur à la cible de 90 %, qui s’explique par les mêmes raisons que précédemment mais à un degré moindre car les espoirs sont une population plus captive que celle des sportifs de haut niveau (moins sujette à des compétitions internationales et le plus souvent regroupée dans des centres d’entraînements territoriaux dédiés).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 Objectifs et indicateurs de performance PLR 2022 -->
 
 Quant au taux des sportifs des collectifs nationaux ayant bénéficié d’un suivi médical complet, il est de 87  % en 2022, soit une hausse de 23 points par rapport à 2020, première année où il a été comptabilisé.  Il est légèrement inférieur à la cible de 90 %.
 
@@ -967,7 +945,6 @@ Concernant les disciplines non-olympiques, le prélèvement d’échantillons a 
 Enfin, la surveillance des sportifs qui ne sont pas du niveau national a été maintenue, avec une stabilité en valeur relative par rapport à l’année précédente, mais un nombre en valeur absolue d’échantillons prélevés auprès de ce public sportif plus élevé qu’en 2021. La stratégie de contrôle a également reposé sur le traitement du renseignement collecté par l’Agence, notamment dans le cadre des investigations facilitées en 2021 par l’octroi de nouvelles prérogatives d’enquêtes.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 219 Sport 31 -->
 
 #### OBJECTIF 5 – Adapter la formation aux évolutions des métiers
 
@@ -1006,7 +983,6 @@ La collecte de l’enquête IDJEPS se déroule sur le premier trimestre, de janv
 De plus, en 2023, du fait d’une refonte du dispositif d’enquête IDJEPS la collecte a débuté légèrement plus tard que les années précédentes (et s’est achevée la semaine dernière), de sorte qu’au moment de la rédaction des RAP le nombre de réponses recueillies étaient encore largement insuffisantes pour calculer cet indicateur.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1053,7 +1029,6 @@ De plus, en 2023, du fait d’une refonte du dispositif d’enquête IDJEPS la c
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 219 Sport 33 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1092,7 +1067,6 @@ De plus, en 2023, du fait d’une refonte du dispositif d’enquête IDJEPS la c
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p034-t222 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1135,7 +1109,6 @@ De plus, en 2023, du fait d’une refonte du dispositif d’enquête IDJEPS la c
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 219 Sport 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1184,7 +1157,6 @@ De plus, en 2023, du fait d’une refonte du dispositif d’enquête IDJEPS la c
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1205,7 +1177,6 @@ De plus, en 2023, du fait d’une refonte du dispositif d’enquête IDJEPS la c
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 219 Sport 37 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1237,10 +1208,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 39 -->
 
 ## Justification au premier euro
 
@@ -1289,7 +1258,6 @@ L’écart entre le PLF et la LFI, soit +206 781 153 € en AE et +106 781 
 - l’amendement AN II-1234 a minoré les crédits HT2 de -3 136 950 € en AE et CP, au titre du transfert du laboratoire antidopage de l’Agence française de lutte contre le dopage à l’Université Paris Saclay à compter du 1er janvier 2022 en contribuant aux dépenses de fonctionnement du laboratoire et à la première tranche d’acquisition de matériels dans la perspective des jeux olympiques et paralympiques 2024 (action 3, catégorie 64).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1326,7 +1294,6 @@ Deux arrêtés de rattachement de fonds de concours (arrêtés du 1 août et du 
 L’ensemble de ces crédits ont été exécutés conformément à l’intention de la partie versante.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 41 -->
 
 <!-- tableau id=p041-t136 pages=41 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1374,7 +1341,6 @@ En fin de gestion, la réserve du titre 2 a fait l’objet d’un dégel total. 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 Le plafond d’ ETPT 2022 est respecté avec une consommation égale à 1 432 ETPT (dont 1 ETPT en Nouvelle-Calédonie), soit un écart de -10 ETPT, soit -0,69 %.
 
@@ -1422,7 +1388,6 @@ Les ETP et ETPT relevant de l’administration centrale concernent les conseil
 Les CTS relevant des services déconcentrés exercent les missions de conseiller technique national (CTN) ou régional (CTR) auprès des fédérations sportives. La répartition entre services déconcentrés et administration centrale est relativement stable.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1502,7 +1467,6 @@ Le coût complet de la rémunération des CTS, au titre de 2022, s’élève à 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 L’impact des mesures de transfert et de périmètre 2021/2022 concerne la fongibilité asymétrique liée au transfert de crédits vers les CREPS dans le cadre de l’OTE (-0,76 M€). Sur les 20 ETPT à transférer, 6 ETPT ont été opérés en gestion 2021 (-0,24 M€) et 14 ETPT en 2022.
 
@@ -1527,7 +1491,6 @@ Les autres variations d’un montant de 0,44 M€ représentent moins de 0,5 %
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 45 -->
 
 ### Dépenses pluriannuelles
 
@@ -1567,7 +1530,6 @@ Au total pour l’Agence nationale du Sport, les AE s’élèvent à 9,10 M€ 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 Dans le cadre des contrats de convergence et de transformation en Outre-Mer 2019-2022, l’Agence nationale du Sport et le ministère des Outre-mer (Programme 123 - FEI) ont décidé de financer à parité les projets sportifs ultramarins à hauteur de 56 M€ sur 4 ans, ce qui représentait pour l’Agence un engagement global de 28 M€.
 
@@ -1600,7 +1562,6 @@ A fin 2022, le montant des engagements de l’Agence nationale du Sport dans les
 Ce PPP, signé le 21 décembre 2006 par l’État et le groupement Sport Partenariat (à hauteur de 12 % pour Vinci Construction France et 88 % pour Barclays Infrastructure Funds au 1er octobre 2011), est entré en vigueur le 9 janvier 2007 pour une durée de trente ans. Ce contrat porte sur le financement, la conception, la réhabilitation et l’exploitation technique de la partie Nord de l’Institut national du sport, de l’expertise et de la performance (INSEP) ainsi que sur la maintenance/service, la gestion partielle des bâtiments et la gestion des espaces extérieurs de l’ensemble du site de l’INSEP. Le loyer correspondant est financé sur le programme 219 « Sport ».
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 47 -->
 
 Le tableau ci-dessus présente un bilan de l’opération en termes de durée de contrat, d’investissement et de loyers moyens, le coût complet pour l’État étant estimé à 410 M€ (en euros courants) sur l’ensemble de la période. Le montant des loyers moyens indiqué correspond au coût annuel moyen, tous loyers confondus (L1 – investissement et financement, L2, L3 et L4 – fonctionnement).
 
@@ -1618,7 +1579,6 @@ Le tableau ci-dessus présente un bilan de l’opération en termes de durée de
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p048-t164 pages=48 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1652,7 +1612,6 @@ Le tableau ci-dessus présente un bilan de l’opération en termes de durée de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 49 -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2022 (74,1  M€) provient des échéanciers prévisionnels des dispositifs suivants :
 
@@ -1669,7 +1628,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2022 (74
 - le solde concerne notamment la convention relative à l’exécution des travaux d’accessibilité du Stade de France (Ad’AP) conclue avec le Consortium Stade de France (CSDF) sur la période 2017-2022 et diverses dépenses d’intervention et de fonctionnement à programmation pluriannuelle (contrats, conventions, marches – principalement marches d’études et de prestations intellectuelles), réalisées en administration centrale ou en services déconcentrés.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1711,7 +1669,6 @@ La consommation sur cette action est moins élevée que les crédits ouverts en 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 51 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 10,10 M€ EN AE ET 9,82 M€ EN CP
 
@@ -1752,7 +1709,6 @@ L’ANS a également vu sa dotation complétée de 70 000 € pour tenir compt
 En 2022, la gestion financière du dispositif Pass’Sport (aide de 50 € par jeune pour la prise d’une licence) a été centralisée auprès de l’agence des services et de paiement (ASP).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 En 2022, 1 226 369 jeunes ont bénéficié de ce dispositif, soit 10 000 de plus qu’en 2021. Ce sont aussi 57 265 clubs concernés en 2022, soit une hausse de 8,9 % par rapport à l’année dernière.
 
@@ -1793,7 +1749,6 @@ La quasi-totalité des dépenses pour ce dispositif relève de l’action 02 inf
 Il s’agit de dépenses promouvant le sport dans une démarche écoresponsable au profit des CREPS et par le biais de subventionnements à des associations. L’exécution est inférieure à la prévision, les CREPS ayant dû réorienter les dépenses du fait de la hausse du coût de l’énergie et de l’accueil des délégations ukrainiennes.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 53 -->
 
 ##### Autres – sport pour tous : 1,63 M€ en AE et 1,68 M€ en CP (non prévu en LFI)
 
@@ -1835,7 +1790,6 @@ La consommation sur cette action est supérieure aux crédits ouverts en LFI en 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 42,9 M€ EN AE ET 40,35 M€ EN CP
 
@@ -1864,7 +1818,6 @@ Enfin, l’ANS a reçu une dotation de 3,06 M€ en AE=CP au titre de ses frais
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du présent rapport.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 55 -->
 
 ##### DÉPENSES D’INVESTISSEMENT : 2,02 M€ EN CP (= LFI)
 
@@ -1903,7 +1856,6 @@ Ces montants correspondent aux soldes versés au titre des deux périodes compen
 Ces crédits ont permis de financer les primes versées aux 36 athlètes olympiques et paralympique médaillés aux jeux d’hiver 2022 de Pékin, ainsi qu’à leur encadrement ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 - le soutien aux Grands événements sportifs internationaux : 6,68 M€ en AE (contre 9,9 M€ en LFI) et 8,44 M€ en CP (5,7 M€ en CP en LFI).
 
@@ -1952,7 +1904,6 @@ La consommation des crédits HT2 est légèrement inférieure aux crédits ouver
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 57 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 1,01 M€ EN AE ET 1,17 M€ EN CP
 
@@ -1985,7 +1936,6 @@ Ce montant correspond à la contribution de la France au fonctionnement de l’A
 Ce sont les actions déconcentrées de promotion des activités physiques et sportives (APS) et de suivi médical des sportifs (dont la poursuite de la mise en œuvre de la stratégie nationale sport santé ; le financement du plan national de prévention du dopage et des conduites dopantes ; plan interministériel « Vigie requins renforcée ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 - Actions de prévention des accidents et de protection de la santé des sportifs : 0,84 M€ en AE = CP (contre 0,1 M€ en LFI)
 
@@ -2025,7 +1975,6 @@ L’essentiel de ces crédits a permis de soutenir 15 associations intervenant d
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 59 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 18,29 M€ EN AE ET 18,26 M€ EN CP
 
@@ -2066,7 +2015,6 @@ Cette subvention couvre les charges de rémunération des personnels.
 Comme pour l’IFCE, la subvention couvre principalement la rémunération des personnels (7,59  M€) et prend également en charge, pour le solde, diverses actions de formation et de prévention (0,02 M€).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 ##### Subvention versée à l’École nationale de voile et des sports nautiques (ENVSN) : 3,05 M€ en AE = CP
 
@@ -2097,7 +2045,6 @@ Ces crédits ont été consommés par les services déconcentrés (BOP régionau
 Le solde, soit 2,21 M€ en AE et 2,2 M€ en CP, a été consommé en services déconcentrés, au sein des BOP régionaux, au titre de diverses actions de formation et d’insertion professionnelle. Il convient de signaler, à cet égard, la poursuite du dispositif « SESAME », qui continue à représenter un axe fort de la politique d’accompagnement à l’emploi des jeunes en difficulté.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 61 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2149,7 +2096,6 @@ Les dotations allouées aux opérateurs relevant du programme 219 sont détaill�
 - ASC : programme ERASMUS.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2206,7 +2152,6 @@ Les dotations allouées aux opérateurs relevant du programme 219 sont détaill�
 Soit un schéma d’emploi total de +13,64 ETP pour les opérateurs du P219. L’écart avec le prévisionnel du PAP 2022 s’explique principalement par le fait que la faible exécution des plafonds d’emplois de l’exercice 2021 (notamment pour l’ENSM du fait de la situation sanitaire) et d’un effet rattrapage en 2022.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 219 Sport 63 -->
 
 <!-- tableau id=p063-t152 pages=63 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2221,7 +2166,6 @@ Soit un schéma d’emploi total de +13,64 ETP pour les opérateurs du P219. L�
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -2264,7 +2208,6 @@ Sous la coordination de l’ANS, 11 entités sportives (Ministère des sports et
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 219 Sport 65 -->
 
 Réserve et frais d’assiette et de recouvrement déduits, l’Agence nationale du sport a ainsi perçu en 2022 :
 
@@ -2311,7 +2254,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p066-t164 pages=66 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2366,7 +2308,6 @@ A titre d’exemple, la sous exécution peut s’expliquer par un sous-consommat
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 219 Sport 67 -->
 
 <!-- tableau id=p067-t143 pages=67 -->
 - **Unité** : (en milliers d'euros)
@@ -2428,7 +2369,6 @@ A titre d’exemple, la sous exécution peut s’expliquer par un sous-consommat
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p068-t127 pages=68 -->
 - **Unité** : (en milliers d'euros)
@@ -2480,7 +2420,6 @@ L’exécution 2022 est de 66,38 ETPT sous plafond et de 4,35 ETPT hors plafon
 L’exécution des emplois se trouve ainsi légèrement en retrait de la prévision. Cet écart s’explique principalement par un différé de recrutements sur l’exercice. Certains départs sont intervenus au 2e semestre sans pouvoir être remplacés dès 2022, des postes étaient donc vacants au 31 décembre 2022.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 219 Sport 69 -->
 
 #### OPÉRATEUR Ecoles nationales des sports
 
@@ -2520,7 +2459,6 @@ En ce qui concerne l’ENSM, l’activité de la formation professionnelle est l
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 En 2022, les subventions pour charge de service public versées aux deux écoles par le programme 219 s’élèvent au total à 11,78 M€ (contre 11,93 M€ prévus en LFI 2022).
 
@@ -2576,7 +2514,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 219 Sport 71 -->
 
 Les deux établissements ne présentent pas des budgets similaires. L’augmentation du fonds de roulement en 2022 est majoritairement rattachée à l’ENVSN (+1,54 M€) tandis que l’ENSM a vu le sien diminuer (-1,20 M€).
 
@@ -2632,7 +2569,6 @@ L’écart entre investissements prévisionnels et réalisés correspond à une 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p072-t141 pages=72 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2690,7 +2626,6 @@ L’excédent budgétaire en 2022 est très supérieur aux prévisions, les BI a
 Dans le tableau de dépenses par destination, au lieu de « Budget initial 2021 », lire « toutes dépenses ».
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 219 Sport 73 -->
 
 <!-- tableau id=p073-t136 pages=73 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2739,7 +2674,6 @@ L’établissement a poursuivi son travail d’accompagnement des 600 sportifs d
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 L’INSEP a bénéficié en 2022 d’une subvention pour charges de service public du programme 219 à hauteur de 23,93 M€ pour un montant prévu en LFI 2022 de 23,30 M€.
 
@@ -2782,7 +2716,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 219 Sport 75 -->
 
 <!-- tableau id=p075-t141 pages=75 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2835,7 +2768,6 @@ Pour l’exercice 2022, l’augmentation du fonds de roulement s’élève à 1,
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p076-t130 pages=76 -->
 - **Unité** : (en milliers d'euros)
@@ -2898,7 +2830,6 @@ Pour l’exercice 2022, l’augmentation du fonds de roulement s’élève à 1,
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 219 Sport 77 -->
 
 <!-- tableau id=p077-t273 pages=77 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2944,7 +2875,6 @@ Le niveau de trésorerie au 31 décembre 2022 s’élève à 7,27 M€ et est e
 L’écart entre le budgétaire et le patrimonial s’agissant des investissements s’explique par les périmètres  : plusieurs factures d’investissement n’ont pas pu être mises en paiement alors que les machines avaient bien été livrées et réceptionnées sur l’exercice 2022.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p078-t136 pages=78 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2993,7 +2923,6 @@ L’année 2022 marque une reprise de l’activité du Musée national du sport 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 219 Sport 79 -->
 
 La subvention pour charges de service public versée au MNS à partir du programme 219 s’est élevée en 2022 à 3,10 M€, soit une quasi-exécution des crédits suite à application de la réserve de précaution. Ces crédits sont en augmentation de près de 0,15 M€ par rapport à l’exécution 2021.
 
@@ -3026,7 +2955,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p080-t141 pages=80 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3077,7 +3005,6 @@ La sous-exécution des crédits de fonctionnement et la non consommation de l’
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 219 Sport 81 -->
 
 <!-- tableau id=p081-t130 pages=81 -->
 - **Unité** : (en milliers d'euros)
@@ -3141,7 +3068,6 @@ La sous-exécution des crédits de fonctionnement et la non consommation de l’
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sport Programme n° 219 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p082-t127 pages=82 -->
 - **Unité** : (en milliers d'euros)
@@ -3193,7 +3119,6 @@ Le hors plafond est en augmentation de +1 ETPT comparativement à 2021. Ces emp
 # PROGRAMME 163 : Jeunesse et vie associative
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Jeunesse et vie associative Programme n° 163 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3232,7 +3157,6 @@ A côté de l’appui des employeurs, le ministère soutient toutes les associat
 L’appui du secteur associatif se traduit également par un cadre juridique et fiscal adapté (mesures de simplification régulières et des mesures de simplification grâce au développement des services numériques dédiés à la vie associative. La France est dotée de dispositifs fiscaux parmi les plus favorables au monde quant à l’incitation aux dons en faveur des associations d’intérêt général (cf. dépenses fiscales).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Jeunesse et vie associative Programme n° 163 85 -->
 
 Créé en 2010, l’engagement de service civique mobilise chaque année un nombre de jeunes de plus en plus important : 6 000 volontaires étaient mobilisés en 2010 contre environ 144 000 en 2022. Le service civique a ainsi vocation à faire émerger une génération de citoyens souhaitant consacrer du temps au service de la collectivité à travers une expérience reconnue et valorisée dans leur parcours.
 
@@ -3263,7 +3187,6 @@ Les jeunes les plus éloignés de la mobilité et de manière générale les jeu
 Enfin, dans tous les domaines d’intervention évoqués précédemment, la question de l’innovation se pose avec une acuité particulière. La diversité et l’ampleur des difficultés auxquelles les jeunes sont confrontés appellent des solutions nouvelles. En matière de vie associative, les problématiques de modèle économique ou de passage à l’échelle sont très prégnantes et appellent à dépasser les solutions classiques. C’est une des raisons d’être de l’Institut national de la jeunesse et de l’éducation populaire (INJEP) et en son sein du Fonds d’expérimentation pour la jeunesse
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Jeunesse et vie associative Programme n° 163 Bilan stratégique PLR 2022 -->
 
 (FEJ) : éclairer la décision publique par la production de données, la réalisation d’études et la conduite d’expérimentations rigoureusement évaluées.
 
@@ -3286,7 +3209,6 @@ Enfin, dans tous les domaines d’intervention évoqués précédemment, la ques
 ##### INDICATEUR 3.1 : Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Jeunesse et vie associative Programme n° 163 87 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3333,7 +3255,6 @@ Mode de calcul : nombre de missions démarrant en année n et issus des QPV / n
 Les Quartiers Prioritaires de la Ville (QPV) sont définis par la loi du 21 février 2014 de programmation pour la Ville et pour la cohésion urbaine.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Jeunesse et vie associative Programme n° 163 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -3380,7 +3301,6 @@ Mode de calcul   : Calcul du pourcentage - nombre de jeunes ayant effectué leu
 Selon l’INSEE, au niveau national, 7,8 % des jeunes âgés de 18 à 24 ans sortent précocement du système scolaire : peu ou pas diplômés et hors formation (source : MENJ-DEPP 2022).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Jeunesse et vie associative Programme n° 163 89 -->
 
 La part des jeunes en mission de service civique ayant quitté l’enseignement sans aucun diplôme ou détenant uniquement le diplôme national du brevet en 2022 (19,4 %) augmente par rapport à l’année 2021 (+2,9 points) et aux prévisions 2022 (+1,4 points).
 
@@ -3415,7 +3335,6 @@ Les obstacles rencontrés par les JAMO en matière de mobilité peuvent être tr
 L’indicateur pour 2022 est stable par rapport à 2021, ce qui ne permet pas d’atteindre la cible, mais dans un contexte de forte reprise des mobilités qui ont presque doublé par rapport à l’année précédente. Ainsi le nombre de bénéficiaires JAMO est passé de 10 328 en 2021 à 18 867 en 2022, soit +83 %.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p090-t119 pages=90 -->
 |  | Nombre total de jeunes soutenus | Nombre de JAMO | Part des JAMO |
@@ -3456,7 +3375,6 @@ Par cohorte, les taux sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Jeunesse et vie associative Programme n° 163 91 -->
 
 Commentaires techniques
 
@@ -3507,7 +3425,6 @@ La forte augmentation du nombre de bénéficiaires est liée :
 - pour partie à l’accompagnement pluriannuel généralisé au niveau des associations nationales et expérimenté au niveau régional qui engendre un accompagnement des plans d’action de formation des associations dans leur globalité
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Sous-indicateur 2.1.3 : « Proportion d’associations non employeurs ou faiblement employeurs parmi celles ayant bénéficié d’une subvention au titre du fonds pour le développement de la vie associative (FDVA) dans le cadre du soutien au fonctionnement et aux innovations des associations »
 
@@ -3550,7 +3467,6 @@ La réalisation 2022 s’établit à 8,3 %, soit à un niveau équivalent à 20
 Par rapport à 2021, ce résultat masque une forte augmentation du nombre de contrôles (2 629 contre 2 013, soit une hausse de +30 %). Celle-ci est toutefois légèrement inférieure à l’augmentation du nombre de places d’accueils avec hébergement (31 748 contre 23 840) soit une hausse de +33 %.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 93 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3597,7 +3513,6 @@ Par rapport à 2021, ce résultat masque une forte augmentation du nombre de con
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3636,7 +3551,6 @@ Par rapport à 2021, ce résultat masque une forte augmentation du nombre de con
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 95 -->
 
 <!-- tableau id=p095-t222 pages=95 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3671,7 +3585,6 @@ Par rapport à 2021, ce résultat masque une forte augmentation du nombre de con
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3713,7 +3626,6 @@ Par rapport à 2021, ce résultat masque une forte augmentation du nombre de con
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 97 -->
 
 <!-- tableau id=p097-t136 pages=97 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -3752,7 +3664,6 @@ Par rapport à 2021, ce résultat masque une forte augmentation du nombre de con
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3789,10 +3700,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Jeunesse et vie associative Programme n° 163 99 -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -3837,7 +3746,6 @@ L’amendement AN-915, adopté par l’Assemblée nationale le 9 décembre 2021 
 Aucun mouvement réglementaire n’est intervenu sur le titre 2.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 101 -->
 
 Sur le hors titre 2, plusieurs mouvements réglementaires et lois de finances rectificatives sont intervenus en cours de gestion :
 
@@ -3880,7 +3788,6 @@ Les autres rattachements concernaient :
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 En 2022, la réserve de précaution initiale s’élevait à 29 756 512 €, soit 3,85 % de la LFI.
 
@@ -3932,7 +3839,6 @@ En 2022, l’encadrement des jeunes était composé de la façon suivante :
 Le plafond d’emplois du programme 163 a été fixé à 360 ETPT pour 2022. Il est destiné à l’emploi des personnels (Chefs de centre, adjoints, cadres et tuteurs) encadrant les jeunes dans le cadre des séjours de cohésion du service national universel. En 2022, 32 212 jeunes ont participé aux 3 sessions de séjours de cohésion.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 103 -->
 
 <!-- tableau id=p103-t177 pages=103 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -3976,7 +3882,6 @@ Les emplois présentés ci-dessus sont destinés à la rémunération des person
 Les séjours de cohésion étant organisés sur trois sessions entre février et juillet, il n’y a plus d’emplois recensés au 31 décembre.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p104-t136 pages=104 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4022,14 +3927,12 @@ La totalité des emplois réalisés sur le programme 163 est destinée à la mis
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 105 -->
 
 Les personnels encadrants du Service national universel sont recrutés au moyen de Contrats d’Engagement Éducatif (CEE). Leur rémunération journalière est forfaitaire. L’État a mandaté l’Agence de Services et de Paiement afin d’assurer la gestion de la rémunération des personnels recrutés sous contrats d’engagement éducatif et destinés à encadrer les jeunes à l’occasion du séjour de cohésion : 18,5 M€ ont été versés à cette fin à l’ASP. Sur ce montant, 15,2 M€ ont été versés par l’ASP aux encadrants.
 
 Sur la base des montants versés par l’ASP aux encadrants, le coût moyen mensuel par encadrant est en diminution avec 3 908 € pour 2021 et 3 765 € pour 2022 (-4 %).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p106-t164 pages=106 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4063,7 +3966,6 @@ Sur la base des montants versés par l’ASP aux encadrants, le coût moyen mens
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 107 -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2022 provient des opérations suivantes :
 
@@ -4078,7 +3980,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2022 pro
 - 167 358 € sur l’UO INJEP.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -4112,7 +4013,6 @@ La réalisation 2022 est inférieure de 17,3 M€ par rapport aux prévisions i
 - une consommation des crédits (12,5 M€) reçus inférieure aux prévisions sur le fonds de concours du FDVA. Compte tenu de l’alimentation échelonnée tout au long de l’année du fonds de concours, la totalité des crédits n’a pas pu être consommée. Le montant rattaché au programme s’élève à 20 903 159 €, dont 6,8 M€ ont été reçus fin décembre 2022. La sous-exécution (8,3 M€) a fait l’objet d’un report sur 2023.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 109 -->
 
 <!-- tableau id=p109-t152 pages=109 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4153,7 +4053,6 @@ Parmi les associations soutenues, 29,2 % visent le champ sportif, 19,4 % la cu
 L’exécution est en baisse par rapport à 2021 qui était une année atypique du fait de l’important report de crédits 2020 sur 2021 et des nombreux rattachements en cours de gestion.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 ##### Le soutien national aux associations agréées Jeunesse et éducation populaire (JEP) : 5 207 642 € en AE=CP
 
@@ -4186,7 +4085,6 @@ Les crédits consommés au titre de la convention 2022 s’élève à 2 336 08
 En 2022, le montant exécuté est en baisse de 31,1 % par rapport à 2021. 10 conventions pluriannuelles d’objectifs (CPO) ont été exécutées (stable par rapport à 2021), dont 5 renouvelées en 2022. La réalisation est supérieure de 0,27 M€ aux crédits prévus en LFI, et s’explique par un montant de subvention attribué légèrement supérieur aux prévisions pour les 5 CPO renouvelées.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 111 -->
 
 ##### Fonctionnement et Numérique de la vie associative : 589 741 € en AE et 355 621 € en CP
 
@@ -4218,7 +4116,6 @@ L’action de l’État en faveur de la jeunesse et de l’éducation populaire 
 Cette action vise à permettre aux associations agréées de disposer de structures pérennes leur permettant d’inscrire leurs actions dans une durée suffisante pour produire des résultats. Cela suppose souvent l’intervention d’un salarié qui fédère le concours des bénévoles réguliers ou occasionnels. Le soutien du ministère à cette structuration de l’action associative prend la forme de subventions dédiées à la rémunération d’un salarié associatif versées par l’intermédiaire du FONJEP agissant pour le compte de l’État. L’attribution de ces subventions pluriannuelles s’inscrit dans une démarche de maillage territorial local (plus de 2 800 implantations associatives) en privilégiant les associations faiblement dotées en personnel salarié.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 Le ministère attribue également, via ses directions régionales, des subventions à des associations locales JEP.
 
@@ -4250,7 +4147,6 @@ En 2022, plus de 70 000 enfants (hors sessions de fin d’année) ont pu, grâc
 La prise en compte des besoins des enfants se traduit aussi par une aide aux acteurs locaux dans la mise en œuvre du « Plan mercredi » et des projets éducatifs territoriaux (PEDT) qui visent à permettre à tous les enfants d’accéder à des activités éducatives de qualité, inclusives, et organisées en lien avec le temps scolaire. Cet appui se traduit par la conception d’outils pédagogiques innovants et ouverts à tous et par un accompagnement de structures, notamment du milieu rural.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 113 -->
 
 Sur les 42 M€ délégués en cours de gestion sur les colos apprenantes (37 M€) et le plan mercredi /PEDT (5 M€), 39,6 M€ ont été consommés. Ces crédits, non prévus en LFI, ont été financés par redéploiement au sein du programme.
 
@@ -4291,7 +4187,6 @@ Plusieurs actions ont été menées au titre du mentorat en 2022 :
 - un appel à projets a été publié le 12 avril 2022. Six lauréats ont été sélectionnés, pour des projets, permettant l’accompagnement de 3 395 jeunes. Cet appel à projets a notamment permis de diversifier les publics cibles, par exemple en ciblant les jeunes sous main de justice ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 - une campagne de conventions pluriannuelles d’objectifs (CPO) 20222024 a été lancée le 11 avril 2022. Celle-ci a été réservée aux seuls lauréats des appels à projet 2021, afin de continuer à soutenir les programmes de mentorat déjà engagés et les amener vers une maturation complète. Au total, 32 structures ont été lauréates de cette campagne de CPO, dont 28 pour la période 2022-2024, 4 structures s’étant positionnées sur la période 2023-2024 uniquement.
 
@@ -4320,7 +4215,6 @@ Des crédits issus des reports 2021 sur 2022 (2 M€) ont permis la promotion e
 L’écart entre les montants inscrits en LFI et la réalisation est de -0,1 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 115 -->
 
 ##### L’information des jeunes : 7 063 158 € en AE et 7 071 998 € en CP
 
@@ -4364,7 +4258,6 @@ Le ministère a financé l’organisation des examens et des certifications (log
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 Le service civique s’inscrit dans un objectif de développement des politiques de jeunesse favorisant l’insertion des jeunes à travers leur engagement, tout en leur permettant de développer des compétences dans un continuum éducatif. Il a vocation à faire émerger une génération de personnes engagées souhaitant consacrer du temps au service de la collectivité à travers une expérience reconnue et valorisée dans leur parcours. S’il favorise le développement de savoir-faire et savoir-être chez les volontaires, le service civique n’est pas un dispositif d’insertion professionnelle.
 
@@ -4398,7 +4291,6 @@ En outre, 4,3 M€ ont été alloués à des dépenses consacrées à l’anima
 La SCSP au titre du programme 163 a été minorée de 5 M€ pour financer les dépenses déconcentrées pour la mise en œuvre des appels à projets territoriaux sur le contrat d’engagement jeune (CEJ) dans le cadre du service civique.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 117 -->
 
 Au regard de la prévision du nombre de volontaires minorée à 147 000 contrats, la mise en réserve de la dotation de l’ASC ainsi que le dernier versement qui devait être réalisé au titre du P163 (89 M€) ont été annulés. Il en résulte une subvention au titre du programme 163 réduite à 380,8 M€ et une subvention versée par le programme 364 « Cohésion » de la mission Plan de Relance minorée de -141 M€.
 
@@ -4442,7 +4334,6 @@ Le SNU se décline en 4 temps successifs :
 - La possibilité d’un engagement volontaire d’au moins 3 mois, visant à permettre à ceux qui le souhaitent de s’engager de façon plus pérenne et personnelle pour le collectif. Cet engagement s’articule principalement autour des formes de volontariat existantes (bénévolat, réserve civique, service civique, réserves opérationnelles des armées et de la gendarmerie nationale, sapeurs-pompiers volontaires, corps européen de solidarité, etc.).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 Trois sessions ont été organisées en février, juin et juillet 2022 et 32 212 volontaires originaires de l’ensemble des départements français de métropole et d’outre-mer ont été accueillis dans des centres ouverts sur l’ensemble du territoire. Un séjour a été organisé pour la première fois en juillet 2022 en Polynésie Française.
 
@@ -4482,7 +4373,6 @@ Ces coûts intègrent les coûts variables au titre des sessions 2022 suivants 
 - les coûts exécutés par les services déconcentrés (40,9 M€, 1 269 € / jeune) : coûts d’hébergement et de restauration pour 267 centres de séjour (avec un capacité moyenne de 120 places, coût des activités, la formation des intervenants et de leurs frais de déplacement ainsi que celui des différents achats réalisés pour le fonctionnement des centres (lavage du linge, carburants, transports collectifs durant le séjour pour se rendre sur le lieu des activités, dépenses de santé, achats de petits matériels, etc.) ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 119 -->
 
 - les coûts des tenues, tant pour les jeunes que les encadrants (6,2 M€, soit 194 € par jeune) ;
 
@@ -4495,7 +4385,6 @@ S’ajoutent à ces éléments le montant des dépenses de communication, de sys
 Enfin, des décalages sont constatés, en particulier pour les tenues, entre les exercices d’engagement des crédits (en année N-1) et d’organisation des sessions (en année N).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Jeunesse et vie associative Programme n° 163 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4535,7 +4424,6 @@ Cet écart par rapport aux crédits ouverts en LFI 2022 s’explique par :
 Par ailleurs, 538 075 € d’AE et 538 075 € de CP ont été exécutés en 2022, pour l’essentiel au bénéfice d’établissements publics de recherche et d’Universités avec lesquelles l’Institut de la jeunesse et de l’éducation populaire (INJEP) a conclu différentes conventions d’études.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeunesse et vie associative Programme n° 163 121 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4577,7 +4465,6 @@ L’exécution des emplois hors plafond est de 47 ETPT.
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Jeunesse et vie associative Programme n° 163 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -4617,7 +4504,6 @@ Sur l’ensemble de l’année, la durée moyenne des contrats avant rupture s�
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Jeunesse et vie associative Opérateurs Programme n° 163 123 -->
 
 La LFI 2022 portait l’ambition d’atteindre 220 000 volontaires sur l’exercice. Cela s’est traduit sur le plan budgétaire par l’inscription de 201 M€ issus du programme 364 « Cohésion » de la mission « Plan de relance », en complément du montant habituellement versé par le programme 163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative », soit 498,8 M€.
 
@@ -4634,7 +4520,6 @@ Enfin, l’Agence nationale de la cohésion des territoires (ANCT) contribue au 
 Enfin, une subvention de 6 M€ a été versée au titre de la contribution de la DGEFP à l’appel à projets «  Contrat d’engagement jeune » (programme 102).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Jeunesse et vie associative Programme n° 163 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -4683,7 +4568,6 @@ Le montant des charges s’établit dans le compte financier 2022 à 567,5 M€
 Les ajustements sur les recettes issues notamment de la SCSP ont été importants ( -227 M€). Les produits s’établissent à 494,7 M€ pour 721,6 M€ au BI 2022.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Jeunesse et vie associative Opérateurs Programme n° 163 125 -->
 
 Finalement, le résultat constaté à la clôture de l’exercice 2022 est de -72,8 M€ soit une perte moins importante de 20,6 M€ que celle du BI 2022.
 
@@ -4718,7 +4602,6 @@ Les contributions des membres. Il s’agit pour l’essentiel de la contribution
 Par ailleurs, une subvention de 7,5 M€ (dont 1,5 M€ restant à verser) est inscrite au titre de la contribution de la DGEFP à l’appel à projets « Contrat d’engagement jeune », ce qui explique l’écart entre le montant des transferts du tableau de financement et la ligne crédits d’intervention du compte de résultat.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Jeunesse et vie associative Programme n° 163 Opérateurs PLR 2022 -->
 
 S’agissant de l’évolution de la situation patrimoniale, l’ajustement à la baisse des dépenses d’investissement entre le BI et le compte financier s’explique par un rythme de déploiement des projets est inférieur à ce qui avait été anticipé initial.
 
@@ -4780,7 +4663,6 @@ A la clôture de l’exercice, le déficit de 72,8 M€ porte le solde de trés
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Jeunesse et vie associative Opérateurs Programme n° 163 127 -->
 
 <!-- tableau id=p127-t162 pages=127 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4834,7 +4716,6 @@ A la clôture de l’exercice, le déficit de 72,8 M€ porte le solde de trés
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Jeunesse et vie associative Programme n° 163 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p128-t127 pages=128 -->
 - **Unité** : (en milliers d'euros)
@@ -4886,7 +4767,6 @@ A la fin de l’année 2022, la consommation du plafond d’emploi est de 115,6�
 # PROGRAMME 350 : Jeux olympiques et paralympiques 2024
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Jeux olympiques et paralympiques 2024 Programme n° 350 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4925,7 +4805,6 @@ Le plan de charge de la SOLIDEO est resté maîtrisé en 2022, dans le cadre du 
 En 2022, le COJO a mis en œuvre son modèle de livraison des Jeux, avec les démarches de contractualisation sur les différents sites olympiques. Les équipes ont été renforcées en vue de la forte montée en puissance de l’activité du COJO sur les deux prochaines années.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Jeux olympiques et paralympiques 2024 Bilan stratégique Programme n° 350 131 -->
 
 Pour le comité d’organisation, l’année écoulée a été marquée par la stabilisation définitive de la cartographie des sites, du calendrier des compétitions, par le lancement de la planification détaillée des cérémonies, par la poursuite du déploiement opérationnel de la stratégie de durabilité (restauration durable, économie circulaire). L’exercice 2022 fut surtout celui de la dernière révision budgétaire pluriannuelle du COJOP avant la tenue des Jeux, révision qui a permis de recaler la trajectoire du Comité olympique et d’actualiser un budget pluriannuel à hauteur de 4 380 M€.
 
@@ -4940,7 +4819,6 @@ En 2022 également ont été lancés la mascotte de Paris 2024 et des appels à 
 ##### INDICATEUR 1.2 : Nombre d’ouvrages financés par le programme 350 dont l’équilibre budgétaire est préservé
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Jeux olympiques et paralympiques 2024 Programme n° 350 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4983,7 +4861,6 @@ Source des données  : SOLIDEO
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Jeux olympiques et paralympiques 2024 Programme n° 350 133 -->
 
 Commentaires techniques
 
@@ -5014,7 +4891,6 @@ La construction du village des athlètes est devenue dès la fin de l’année 2
 Les travaux relatifs au franchissement de l’A1 au Bourget, au mur anti-bruit au niveau de l’A86, à la construction de la base de la préfecture de police dans le secteur du village olympique, aux cheminements piétons de Marville, à la construction du PRISME ainsi qu’à la rénovation de la plupart des sites d’entraînement ont débuté en 2022.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Jeux olympiques et paralympiques 2024 Programme n° 350 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### Indicateur 1.2
 
@@ -5029,7 +4905,6 @@ En conséquence, aucun des 42 ouvrages olympiques cofinancés par l’État au s
 10 ouvrages ont connu une augmentation de leur budget en euros constants en 2022. L’ensemble des besoins complémentaires ont été financés par redéploiements au sein du budget de la SOLIDEO en utilisant les crédits de la réserve pour compléments de programme ou des réserves spécifiques (réserves propres aux voies olympiques ou aux sites d’entraînement).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Jeux olympiques et paralympiques 2024 Programme n° 350 135 -->
 
 ## Présentation des crédits
 
@@ -5075,7 +4950,6 @@ En conséquence, aucun des 42 ouvrages olympiques cofinancés par l’État au s
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Jeux olympiques et paralympiques 2024 Programme n° 350 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5108,7 +4982,6 @@ En conséquence, aucun des 42 ouvrages olympiques cofinancés par l’État au s
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Jeux olympiques et paralympiques 2024 Programme n° 350 137 -->
 
 <!-- tableau id=p137-t222 pages=137 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5150,7 +5023,6 @@ En conséquence, aucun des 42 ouvrages olympiques cofinancés par l’État au s
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -5195,7 +5067,6 @@ Aucun amendement n’a été voté pour majorer ou minorer les crédits du progr
 La loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 a procédé à une annulation de 11 100 000 € en AE correspondant à une surbudgétisation lors des travaux du projet de loi de finances 2022.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5215,7 +5086,6 @@ Un surgel de 10 656 000 € d’AE a été opéré en gestion correspondant �
 La loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 a annulé 11 100 000 € d’AE sur le programme, annulant ainsi le surgel de 10 656 000 € d’AE. Le reste de la réserve de précaution a été dégelé afin, d’une part, de couvrir les engagements pluriannuels de la Société de livraison des ouvrages olympiques (SOLIDEO), du Comité organisateur des jeux olympiques (COJO) et de l’Agence française de lutte contre le dopage (AFLD) ; et, d’autre part, de financer les études liées aux jeux olympiques et paralympiques 2024.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p140-t164 pages=140 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5249,7 +5119,6 @@ La loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 141 -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2022 (349,19 M€) provient des échéanciers prévisionnels des dispositifs suivants :
 
@@ -5258,7 +5127,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2022 (34
 - 55 M€ au titre de l’aide financière apportée au COJO.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -5300,7 +5168,6 @@ Les dépenses d’investissement (1,62 M€ en AE et 20,13 M€ en CP) concern
 Sauf exception (notamment le village olympique et paralympique et le village des médias), la SOLIDEO n’a pas vocation à assurer elle-même la maîtrise d’ouvrage des infrastructures et équipements nécessaires à l’organisation des JOP 2024, mais elle a pour mission de répartir les financements sur les 29 maîtres d’ouvrage, publics ou privés, responsables de la construction, de la rénovation et de la reconfiguration après les Jeux desdits infrastructures et équipements. À cet effet, et pour chaque opération, elle passe des conventions avec les maîtres d’ouvrage, conventions d’études (prévoyant le financement des études préalables nécessaires à l’évaluation de la programmation, des coûts et des délais de chaque opération) et conventions d’objectifs (prévoyant la réalisation de chacune des opérations avec les trois paramètres précédents – évaluation de la programmation, coûts et délais d’exécution).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 143 -->
 
 En 2022, l’essentiel des dépenses concernent les études et travaux relatifs aux ouvrages olympiques.
 
@@ -5340,7 +5207,6 @@ L’État a initié en 2022 ses dépenses au profit du COJO avec un engagement t
 Cette contribution s’inscrit dans l’engagement de l’État visant à soutenir les besoins associés aux Jeux paralympiques.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p144-t161 pages=144 -->
 - **Titre** : ACTION 04 – Héritage des jeux olympiques et paralympiques
@@ -5372,7 +5238,6 @@ En 2022, 7,66 M€ de CP ont permis de solder cette opération.
 Les crédits ouverts en AE (11,1 M€), correspondant à une surbudgétisation au moment de la préparation du PLF 2022,ont été annulés par la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 145 -->
 
 <!-- tableau id=p145-t161 pages=145 -->
 - **Titre** : ACTION 05 – Autres dépenses liées aux Jeux olympiques et paralympiques
@@ -5398,7 +5263,6 @@ L’action 05 « Autres dépenses liées aux Jeux olympiques et paralympiques 
 En 2022, 87 840 € en AE = CP ont été mobilisés pour compenser le préjudice subi (perte de stockage) par le consortium du fait du raccordement de la passerelle entre le Stade de France et le centre aquatique olympique.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Jeux olympiques et paralympiques 2024 Programme n° 350 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5444,7 +5308,6 @@ Progressant au rythme de l’activité de la SOLIDEO et du planning des travaux 
 Préconisée par la Cour des comptes dans son rapport d’observations définitives pour 2021, cette augmentation substantielle de 41 ETPT en deux ans se justifie par l’accélération du rythme des travaux, le renforcement de la fonction de supervision des autres maîtres d’ouvrage et la finalisation de la structuration des fonctions transversales de l’établissement (fonction financière, contrôle interne, ressources humaines).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Jeux olympiques et paralympiques 2024 Programme n° 350 147 -->
 
 <!-- tableau id=p147-t190 pages=147 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5471,7 +5334,6 @@ L’atterrissage au 31/12/2022 des effectifs sous plafond est de 135,70 ETP (po
 Au regard des renforcements d’effectifs nécessaires aux missions de l’opérateur, en particulier pour la coordination des chantiers et le contrôle interne, une autorisation de recrutements supplémentaires a été validée lors de la réunion interministérielle du 17 mars 2022 relative à la maquette financière de la SOLIDEO.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Jeux olympiques et paralympiques 2024 Programme n° 350 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -5510,7 +5372,6 @@ Le plan de charge de la SOLIDEO est resté maîtrisé en 2022, dans le cadre du 
 La subvention pour charges de service public 2022, principalement consacrée à financer la masse salariale de l’établissement, s’est élevée à 26,15 M€ en AE = CP.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Jeux olympiques et paralympiques 2024 Opérateurs Programme n° 350 149 -->
 
 Les transferts, qui constituent l’essentiel des ressources de la SOLIDEO, correspondent aux dépenses d’intervention de cet établissement, dont l’objet principal est de financer les maîtres d’ouvrage responsables de la construction, de la rénovation et de la reconfiguration après les Jeux des équipements nécessaires à l’organisation des JOP 2024. Le montant total est de 42,12 M€ d’AE et de 216,61 M€ de CP.
 
@@ -5545,7 +5406,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Jeux olympiques et paralympiques 2024 Programme n° 350 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p150-t141 pages=150 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5609,7 +5469,6 @@ Le solde trésorerie est de 258,8 M€ au 31 décembre 2022.
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Jeux olympiques et paralympiques 2024 Opérateurs Programme n° 350 151 -->
 
 (1) La réalisation reprend la présentation du RAP 2021.
 

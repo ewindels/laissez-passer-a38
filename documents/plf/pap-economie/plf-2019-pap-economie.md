@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -101,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Économie
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -144,7 +141,6 @@ L’Autorité de régulation des communications électroniques et des postes (AR
 3) Le programme 305 (« Stratégie économique et fiscale ») regroupe les moyens budgétaires de la direction générale du Trésor (DGT) permettant la définition et la mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen. Ce programme porte également les crédits de masse salariale de la direction de la législation fiscale (DLF). Il traduit la volonté de mettre en synergie les interventions des différents acteurs qui concourent à l’action du Gouvernement dans ces domaines et d’éclairer au mieux les choix de l’exécutif en matière de politique économique et financière.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 9 -->
 
 4) Enfin, la feuille de route du Gouvernement prévoit le déploiement du très haut débit sur l’ensemble du territoire national d’ici 2022, action portée par le programme 343 (« Plan France très Haut Débit »).
 
@@ -179,7 +175,6 @@ Les financements et garanties accordés par Bpifrance feront l’objet d’une r
 Des baisses ciblées seront réalisées en 2019 sur certaines aides aux entreprises (de nature budgétaire ou fiscale), dans l’optique de concentrer l’action du ministère sur les dispositifs d’accompagnement et d’intervention les plus efficaces. Le Gouvernement a notamment engagé avec les chambres de commerce et d’industrie (CCI) une profonde transformation de leur modèle et un recentrage de leur activité sur l’appui aux entreprises, la formation initiale dans les territoires et la représentation des entreprises.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ### 2) Une rationalisation du réseau des directions du ministère
 
@@ -212,7 +207,6 @@ L’Insee, en particulier, privilégiera la dématérialisation de ses procédur
 Le Grand plan d’investissement (Initiative 19) poursuit le soutien au déploiement du très haut débit sur tout le territoire à horizon 2022. Comme l’indique le rapport remis par M. Pisani Ferry au Premier ministre, il s’agit d ans un premier temps, d’engager les crédits restants et d’assurer les décaissements sur le programme 343. Dans un second temps, il s’agira « de déterminer les besoins complémentaires d’investissements, au-delà de l’objectif de 2022 et de l’enveloppe initiale de 3,3 milliards d’euros, afin de finaliser la couverture en très haut débit. Cette discussion se fera avec les collectivités territoriales, les cofinanceurs publics, les opérateurs télécoms et les partenaires privés. Les nouveaux projets capitaliseront sur les exemples passés pour proposer des modèles de financement durables, à fort effet de levier. »
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -251,7 +245,6 @@ Des explications complémentaires peuvent être trouvées sur le site http://fra
 Dans l’édition Doing Business 2018, la France se classe au 21e rang au sein des pays de l’OCDE. Il est à noter que ce classement est plus favorable sur le seul indicateur « création d’entreprises » puisque la France y occupe le 13 e rang de la zone OCDE. Dans un environnement international particulièrement concurrentiel, plusieurs pays de la zone OCDE ont d’ores et déjà engagé des mesures de simplification réglementaires ou administratives susceptibles d’améliorer à plus ou moins brève échéance leur classement au sein de l’étude de la Banque mondiale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -292,10 +285,8 @@ Dans l’édition Doing Business 2018, la France se classe au 21e rang au sein d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Économie Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 <!-- tableau id=p014-t225 pages=14 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -331,7 +322,6 @@ Dans l’édition Doing Business 2018, la France se classe au 21e rang au sein d
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Économie Mission 15 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -345,7 +335,6 @@ Dans l’édition Doing Business 2018, la France se classe au 21e rang au sein d
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 134 -->
 
 # Développement des entreprises et régulations
 
@@ -364,7 +353,6 @@ Dans l’édition Doing Business 2018, la France se classe au 21e rang au sein d
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement des entreprises et régulations Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -389,7 +377,6 @@ Enfin, le « Guichet entreprises », mis en place en 2015 en application de la d
 ### Par ailleurs, le programme contribue à améliorer le soutien des entreprises à l’exportation (objectif 2).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations PROJET ANNUEL DE PERFORMANCES Programme n° 134 19 -->
 
 Business France déploie une stratégie destinée à promouvoir l’internationalisation de l’économie française. Elle a pour missions : le développement international des entreprises, en particulier les PME et ETI, et de leurs exportations, la gestion du Volontariat International en Entreprises (VIE), le développement des projets d’investissements étrangers en France par la détection de projets et la prospection d’investisseurs étrangers, ainsi que la promotion de l’image économique de la France. En 2019, l’agence Business France est ainsi encore au cœur de la réforme de l’internationalisation de l’économie française, qui permettra de rationaliser et simplifier le dispositif tout en générant des économies.
 
@@ -406,7 +393,6 @@ En 2019, l’ARCEP continuera d’œuvrer au soutien à l’investissement dans 
 En 2019, l’Autorité de la concurrence poursuivra ses activités de contrôle des concentrations, de lutte contre les pratiques anticoncurrentielles et de recommandation dans les secteurs structurants de l’économie française, en particulier la santé, l’économie numérique, ainsi que les professions réglementées.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -427,7 +413,6 @@ En 2019, l’Autorité de la concurrence poursuivra ses activités de contrôle 
 ### INDICATEUR 3.2 Part des suites correctives et répressives dans les suites aux contrôles d'établissements
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -462,7 +447,6 @@ La méthodologie de calcul est fondée sur la création d’une population de co
 En 2017, l’indicateur affiche un écart de performance de 8,2 points en faveur des entreprises bénéficiaires d’un prêt garanti en 2014. Ainsi entre 2014 et 2016, la valeur ajoutée des entreprises bénéficiaires augmente de 15,6 % (14,6 % entre 2013 et 2015) et celle des entreprises similaires de 7,4 % (6,8 % entre 2013 et 2015). Depuis la génération 2010, l’écart de performance reste assez stable, oscillant entre 6,2 et 8,8 points. La performance des entreprises industrielles (qui représentent près du tiers des enjeux) suit cette hausse de performance : la valeur ajoutée des entreprises industrielles bénéficiaires augmente de 10,2 % contre 9,5 % entre 2013 et 2015, celle des entreprises similaires augmente de 4,9 % contre 4,8 % entre 2013 et 2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.2 Écart de taux de pérennité à 3 ans des entreprises aidées
 
@@ -495,7 +479,6 @@ L’objectif de cet indicateur est de montrer que l’action de Bpifrance s’in
 L’objectif poursuivi par cette action est d’améliorer l’efficacité du dispositif public d’accompagnement des entreprises à l’exportation et de soutien aux projets d’investissement étrangers en France. L’indicateur utilisé pour évaluer la performance permet de mesurer l’évolution du coût moyen pour l’État d’une opération d’internationalisation réussie à laquelle Business France a apporté son concours (pour la partie « Export » : contrats remportés par des PME-ETI ; pour la partie « Investissement » : projets d’investissements aboutis).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 23 -->
 
 ### INDICATEUR 2.1 Evolution de l'efficience du financement public de Business France en matière d'internationalisation des entreprises
 
@@ -528,7 +511,6 @@ La prévision pour 2019 repose d’une part sur la trajectoire de la subvention 
 Les principales pratiques préjudiciables au bon fonctionnement des marchés sont constituées par le non-respect des règles de concurrence qui nuisent au développement d’un marché ouvert et loyal, et le non-respect des règles de sécurité et de loyauté, qui altèrent la confiance du consommateur dans l’acte d’achat. La DGCCRF structure son activité autour du programme national d’enquêtes (PNE), déclinaison opérationnelle de la politique gouvernementale en matière de concurrence, de consommation, de loyauté et de répression des fraudes. Ce PNE fixe chaque année les priorités d’action et formalise la mise en œuvre des enquêtes sur le terrain, par un ciblage préalable des opérateurs pertinents, une homogénéité des modalités d’intervention et des comptes-rendus sur les actions effectuées. Le taux de suite opérationnelle des enquêtes en matière de pratiques anticoncurrentielles (indicateur 3.1) permet de mesurer la capacité de la DGCCRF à caractériser des pratiques anticoncurrentielles (ententes, abus de position dominante...). Ces enquêtes peuvent être décidées sur la base d’indices détectés par les services dans un secteur économique donné, dans le cadre de l’activité de surveillance de l'égalité d'accès à la commande publique ou encore à la suite de plaintes de professionnels ou de consommateurs. Les enquêtes de pratiques anticoncurrentielles sont confiées à des brigades d’enquêtes spécialisées. Les données sont ensuite transmises à l'Autorité de la Concurrence.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Dans le cadre d’une relation de confiance entre l’État et les acteurs économiques et en cohérence avec la responsabilité des professionnels, la DGCCRF développe le recours aux suites correctives. Elles permettent d'informer le professionnel des manquements constatés et de fixer un délai pour réaliser les actions correctives adéquates. En pratique, elles accélèrent la remise en conformité des professionnels et corrigent les effets négatifs des manquements sur le marché (indicateur 3.2).
 
@@ -573,7 +555,6 @@ Source des données : système d'information de la DGCCRF.
 La part des suites correctives et répressives dans celles données aux contrôles d'établissements, à la hausse depuis le projet annuel de performance pour 2015, devrait rester stable en 2019. Cette stabilité traduit un objectif d’équilibre entre une action en faveur de suites efficaces et des orientations générales de l’action publique visant à développer une relation de confiance entre l’État et les opérateurs économiques.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -596,7 +577,6 @@ La part des suites correctives et répressives dans celles données aux contrôl
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p026-t256 pages=26 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -615,7 +595,6 @@ La part des suites correctives et répressives dans celles données aux contrôl
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 27 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -662,10 +641,8 @@ La part des suites correctives et répressives dans celles données aux contrôl
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -691,7 +668,6 @@ La part des suites correctives et répressives dans celles données aux contrôl
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### DÉPENSES FISCALES1
 
@@ -780,15 +756,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p038-t369 pages=38 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -814,7 +787,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -853,7 +825,6 @@ Les transferts de crédits de titre 2 correspondent aux transferts d’emplois m
 - à un transfert sortant de 183 091€ (en AE et en CP) à destination du programme 333 « Moyens mutualisées et administrations déconcentrées », ce dernier programme devenant le support unique de financement de l’accès des directions départementales interministérielles (DDI) au réseau interministériel de l’État.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -904,7 +875,6 @@ Pour 2019, le plafond d’emplois du programme s’élève à 4 899 ETPTdont 10,
 Toutes catégories confondues, 540 départs sont prévus, dont 195 au titre des départs à la retraite et 196 au titre des autres départs définitifs. Ceux-ci correspondent aux radiations, décès, démissions, licenciements ainsi qu’aux fins de contrat.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 41 -->
 
 Les 149 autres départs sont des départs en détachement d’agents du ministère, des départs réalisés dans le cadre d’une mobilité interne au ministère mais impliquant un changement de programme budgétaire, des départs en congé de longue durée (CLD), en congé de formation professionnelle, en congé parental et, enfin, en disponibilité. Hypothèses d’entrées
 
@@ -950,7 +920,6 @@ La ligne « Autres » porte principalement sur les effectifs de l’Autorité de
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p042-t164 pages=42 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1010,7 +979,6 @@ Les autorités administratives indépendantes prévoient de verser 0,90 M€ (AR
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 43 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » à hauteur de -3,9 M€ comprend :
 
@@ -1056,7 +1024,6 @@ L’évolution des coûts comparée au PLF 2017 s’explique par la mise en coh�
 L’enveloppe de 1,47 M€ permet de poursuivre la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations et à l’avenir de la fonction publique (protocole PPCR).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### ACTION SOCIALE – HORS TITRE 2
 
@@ -1101,7 +1068,6 @@ Le service « Guichet Entreprises » bénéficie d’un fonds de concours dédi�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 45 -->
 
 Le service Guichet Entreprises avait entamé en 2015 son programme de travail de reprise du système d’information guichet-entreprises.fr. Entre 2015 et 2017, le projet visait à étendre le périmètre fonctionnel des services proposés aux utilisateurs. En 2018, le périmètre fonctionnel a été finalisé et l’ensemble des 365 fiches d’informations concernant les activités et professions réglementées ont été rédigées.
 
@@ -1148,7 +1114,6 @@ Pour les CPER 2007-2014, de l’ex-action 3 « Actions en faveur des entreprises
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1192,7 +1157,6 @@ Au 31 décembre 2018, les engagements non couverts par des CP correspondent esse
 - au fonds d’intervention pour les services, l’artisanat et le commerce (FISAC), pour 17 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1244,7 +1208,6 @@ Ces crédits correspondent à la dotation versée à l’Agence nationale des fr
 - contrôle (police du spectre et surveillance du marché).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les crédits couvrent une grande partie des activités de l’agence, à l’exception de certaines missions spécifiques qui bénéficient d’autres sources de financement (protection de la réception de la télévision, réaménagement du spectre, dispositif de surveillance et mesures des ondes). La subvention pour charges de service public de l’ANFR a été revue à la hausse pour tenir compte de la nouvelle mission de gestion du signal horaire dans le cadre d’un marché public passé avec TDF (TéléDiffusion de France) qui devrait lui être confié par voie législative au 1 er janvier 2019 (projet de loi portant évolution du logement, de l’aménagement et du numérique, en cours de discussion au Parlement au moment de la rédaction, dite loi « ELAN »). Cette ouverture de 5 M€ supplémentaires en CP correspond à l’exécution du marché de prestation de diffusion du signal horaire, engagé en 2017. Dans le cadre du mouvement de suppression de petites taxes engagé par le Gouvernement, il est également procédé à une rebudgétisation du financement de l’ANFR à hauteur de 2,5 M€ pour compenser la suppression de la taxe additionnelle à l’imposition forfaitaire pour les entreprises de réseaux (TA-IFER) qui finançait le dispositif national de surveillance et de mesure de l’exposition aux ondes créé par l’article 42 de la loi n°2009-967 (dite « Grenelle 2 »). Le contrat d’objectifs et de performance 2015-2017 sera suivi d’un COP 2018-2020 en phase de validation et qui devrait être adopté à l’automne 2018. Il  fixe les orientations stratégiques de l’opérateur sur la durée du contrat. Dans un contexte de demandes croissantes pour l’accès aux fréquences, le Gouvernement fixera ainsi le cadre stratégique de l’action de l’ANFR. L’ANFR fait l’objet d’une présentation plus détaillée dans la partie « Opérateurs » du PAP.
 
@@ -1275,7 +1238,6 @@ Ces crédits, correspondant aux transferts aux autres collectivités, recouvrent
 - la subvention (0,16 M€ en AE et en CP) : versée à l’Agence du numérique – pôle en charge de la diffusion des outils numériques et du développement de leur usage auprès de la population – pour financer des actions en faveur du réseau de la médiation numérique.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 49 -->
 
 ACTION N° 07 16,9 %
 
@@ -1318,7 +1280,6 @@ Cette subvention est destinée à couvrir les frais relatifs à la conduite de l
 Business France reçoit également une subvention pour charges de service public provenant du programme 112 « Aménagement du territoire » dont le responsable est le Commissaire général à l’égalité des territoires (CGET) et une subvention du ministère de l’Agriculture et de l’Alimentation au titre de la reprise des activités de Sopexa, versée à partir du programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### 2 - Rémunération de Bpifrance Assurance Export au titre de ses prestations réalisées pour le compte de l'Etat (52,04 M€ en AE et CP)
 
@@ -1348,7 +1309,6 @@ ACTION N° 08 2,1 %
 L’action a pour finalité d’éclairer les décideurs publics au moyen d’avis, de conseils, d’audits et d’inspections. Elle est mise en œuvre par le Conseil général de l’économie, de l’industrie, de l’énergie et des technologies (CGEIET). Cette action porte notamment sur le développement économique et de l’industrie, les technologies de l’information et des communications électroniques, l’énergie, les ressources minières et minérales et l’utilisation du sous-sol.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
 
 <!-- tableau id=p051-t156 pages=51 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1390,7 +1350,6 @@ Une partie de ces crédits permettra également à l’ARCEP d’exercer une nou
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La dotation de l’ARCEP se décompose de la manière suivante :
 
@@ -1432,7 +1391,6 @@ ACTION N° 15 2,4 %
 L’Autorité de la concurrence est une autorité administrative indépendante spécialisée dans le contrôle des pratiques anticoncurrentielles, l’expertise du fonctionnement des marchés et le contrôle des opérations de concentration.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 53 -->
 
 Elle a pour objectif de veiller au libre jeu de la concurrence et d’apporter son concours au fonctionnement concurrentiel des marchés aux échelons européen et international.
 
@@ -1476,7 +1434,6 @@ Elles regroupent l’achat et la maintenance des applications, des matériels, d
 Les frais de déplacement (transport, hébergement et indemnités) sont liés à l’activité nationale, communautaire et internationale de l’Autorité, notamment à la réalisation d’enquêtes et d’opérations de visites et saisies, sur l’ensemble du territoire national.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Dépenses de fournitures et de prestations générales (0,30 M€ en AE et en CP)
 
@@ -1523,7 +1480,6 @@ ACTION N° 23 31,4 %
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 55 -->
 
 Cette action, mise en œuvre par la direction générale des entreprises (DGE) et ses services déconcentrés (DIRECCTE et DIECCTE), vise à améliorer la compétitivité de l’industrie française en agissant sur son environnement économique, réglementaire et financier, en proposant un accompagnement collectif sur des priorités stratégiques, ainsi qu’en anticipant et accompagnant les mutations économiques des entreprises industrielles et des territoires. Elle regroupe ainsi les crédits jusqu’à présent portés par les actions n° 2 « Commerce, artisanat et services » et n° 3 « Actions en faveur des entreprises industrielles ».
 
@@ -1568,7 +1524,6 @@ Ces crédits permettront de financer :
 - la participation ministérielle au salon des services à la personne.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Surveillance des marchés (0,68 M€ en AE et en CP)
 
@@ -1611,7 +1566,6 @@ Ce dispositif est placé en gestion extinctive. Les CP prévus par le projet de 
 - La politique de formation et d’accompagnement et le soutien aux métiers d’art (2 M€ en AE et en CP)
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 57 -->
 
 Les actions concernées visent au développement d’une offre de formation adaptée à la demande de qualification des entreprises dans les secteurs du commerce et de l’artisanat. Dans cette perspective, le ministère contribue au financement de formations organisées par des organismes spécialisés, notamment :
 
@@ -1642,7 +1596,6 @@ Des contributions sont versées aux organismes internationaux suivants, auxquels
 Le décret n° 2008-1401 du 19 décembre 2008 désigne le COFRAC comme l’organisme unique d’accréditation français. Le Comité français d’accréditation (COFRAC) est une association loi 1901 dont l’activité est reconnue comme mission d’intérêt général.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 L’État s’appuie de plus en plus sur l’accréditation pour garantir la compétence technique et l’impartialité des organismes d’évaluation de la conformité, qui vérifient que des produits, services, systèmes, installations et personnes répondent à des exigences spécifiées. Par ailleurs, le COFRAC est signataire d’accords multilatéraux, faisant bénéficier l’accréditation française d’une reconnaissance dans plus de 80 pays et favorisant ainsi la libre circulation des produits et services.
 
@@ -1675,7 +1628,6 @@ Ces crédits sont ciblés sur l’animation et la gouvernance des pôles de comp
 Les pôles de compétitivité regroupent, dans une démarche partenariale, entreprises, centres de formation et organismes de recherche, sur des projets communs et innovants relevant d’une stratégie commune, avec l’objectif d’atteindre une taille critique suffisante pour acquérir une visibilité internationale, ainsi que des positions clés sur les marchés concernés.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 59 -->
 
 L’année 2019 marquera le début de la phase IV de cette politique, qui aura pour objet de donner, en capitalisant sur leur capacité à mobiliser leurs écosystèmes d’innovation, une ambition européenne aux pôles de compétitivité.
 
@@ -1714,7 +1666,6 @@ Seront compensés en 2019, les coûts indirects supportés au cours de l’anné
 La TVA est perçue au taux réduit de 10 % depuis le 1er janvier 2014 (7% jusqu’au 31 décembre 2013) sur les ventes à consommer sur place, à l’exception des ventes de boissons alcooliques. Ce taux réduit de TVA a pour objectif de favoriser la consommation et l’emploi dans le secteur de la restauration.Le coût de cette mesure est évalué à 2 683 M€ en 2018 (dépense fiscale 730221).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Taux de TVA de 10 % applicable à la fourniture de logements dans les hôtels
 
@@ -1758,7 +1709,6 @@ A ce titre, l’action de la DGCCRF recouvre la lutte contre les pratiques antic
 Cette action est mise en œuvre par les agents spécialisés des DIRECCTE, ainsi que par la veille concurrentielle effectuée par les agents CCRF des directions départementales chargées de la protection des populations.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 61 -->
 
 - Les règles relatives à l’information des consommateurs et à la loyauté des pratiques commerciales vis-à-vis de ces derniers.
 
@@ -1793,7 +1743,6 @@ Pour mémoire : Les crédits correspondant aux dépenses immobilières et aux mo
 L’action n° 24 comporte des dépenses d’intervention en faveur de l’Institut national de la consommation (INC), des associations de consommateurs, du Centre européen des consommateurs français et du Centre de recherche pour l’étude et l’observation des conditions de vie (CREDOC).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p062-t127 pages=62 -->
 - **Titre** : OPÉRATEURS
@@ -1840,7 +1789,6 @@ L’action n° 24 comporte des dépenses d’intervention en faveur de l’Insti
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 63 -->
 
 En 2018, pour l’ANFR, 3 apprentis avaient été comptabilisés par erreur dans le décompte des ETPT rémunérés par d’autres programmes.
 
@@ -1867,7 +1815,6 @@ Le schéma d’emplois de -28 ETP en 2019 se décompose ainsi :
 - -20 ETP pour Business France, - -5 ETP pour l’INPI, - et -3 ETP pour l’ANFr. Il conduit à diminuer au total de 28 ETPT les plafonds des autorisations d’emplois des opérateurs du programme.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2019 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1905,7 +1852,6 @@ Un nouveau contrat d’objectifs et de performance pour 2018-2020 est en phase d
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 65 -->
 
 <!-- tableau id=p065-t149 pages=65 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1934,7 +1880,6 @@ Emploi rémunérés par l’opérateur : En PLF 2019, le plafond d’emplois dim
 Créé par la loi du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville, l’Établissement public national d’aménagement et de restructuration des espaces commerciaux et artisanaux (EPARECA) est organisé par le décret du 12 février 1997 sous la forme juridique d’un établissement public à caractère industriel et commercial (EPIC). Parmi ses différentes tutelles, le ministère chargé du commerce et de l’artisanat assure le rôle d’interlocuteur privilégié. Missions et objectifs : Instrument du volet économique de la politique de la ville, l’EPARECA constitue une forme originale d’intervention économique de l’État au profit des centres commerciaux dégradés, dans le cadre de la politique nationale de revitalisation des quartiers en difficulté. Il accompagne ainsi les collectivités territoriales dans la reconquête de leurs zones commerciales et artisanales de proximité, afin de recréer durablement du lien social. La réhabilitation, la restructuration ou la démolition-reconstruction conduite par l’opérateur doit aboutir à une reconfiguration économiquement viable et pérenne. L’objectif est de reconstituer une offre de proximité présentant une qualité et diversité suffisante au sein des quartiers. L’EPARECA a vocation à se substituer directement aux acteurs privés défaillants. Son intervention est toutefois transitoire, les centres commerciaux concernés étant revendus à des opérateurs privés, une fois leur vitalité et rentabilité retrouvées. Les principaux objectifs alloués à l’établissement sont les suivants : · faire évoluer l’établissement vers un statut d’expert national dans le domaine de l’immobilier commercial et artisanal des quartiers populaires ; · mettre en œuvre un programme d’investissements nouveaux dans le cadre du COP 2016-2020 ; · allonger la durée d’exploitation des centres commerciaux et artisanaux afin de valoriser les efforts des pouvoirs publics et sécuriser le retour des centres au secteur marchand ; · céder une partie des actifs immobiliers à la SCI Foncièrement Quartier, société filiale de portage créée en juin 2014 avec la CDC, dans une optique d’autofinancement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p066-t159 pages=66 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1972,7 +1917,6 @@ L'Institut national de la propriété industrielle est un établissement public 
 - Axe 1 : renforcer la qualité des titres de propriété industrielle et des données mises à disposition pour créer de la valeur pour l’économie ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 67 -->
 
 - Axe 2 : contribuer à la structuration et à l’efficacité de l’écosystème de l’innovation pour un meilleur accompagnement des innovateurs ;
 
@@ -2017,7 +1961,6 @@ Business France déploie son activité dans le cadre d’une convention pluriann
 - la promotion de l’image économique de la France et de ses territoires à l’international. Dans le cadre de son premier contrat d’objectifs et de performance (2015-2017), l’opérateur a dépassé sensiblement ses principaux objectifs. En 2017, Business France a ainsi accompagné plus de 11 000 entreprises à l’international, dont 470 ETI et PME de croissance bénéficiant d’un suivi personnalisé et ayant activé leur plan d’action à l’international. L’agence a également dépassé l’ambition de 10 000 VIE en poste à la fin de l’année 2017, dont 4 370 au sein de PME et ETI. En outre, Business France a permis de faire aboutir plus de 670 projets d’investissements permettant de créer ou maintenir plus de 19 900 emplois.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2019 -->
 
 Business France est au cœur de la réforme de l’internationalisation de l’économie française annoncée par le Gouvernement au début de l’année 2018, laquelle permettra de rationaliser et simplifier les dispositifs d’accompagnement des entreprises à l’international et de prospection des projets d’investissements étrangers, tout en générant des économies. Cette réforme, pilotée par Business France, s’accompagnera d’une réorganisation de ses activités à la fois sur le territoire français et à l’étranger, du déploiement de nouveaux outils numériques et d’une collaboration et mutualisation accrues avec les divers acteurs compétents en matière d’internationalisation des entreprises. Dans ce contexte, un nouveau contrat d’objectifs est en cours d’élaboration pour la période 2018-2022, qui devrait accompagner l’agence dans la mise en œuvre de cette réforme stratégique pour l’ensemble de l’écosystème d’accompagnement à l’internationalisation des entreprises et lui offrir la prévisibilité nécessaire, de ses moyens et ressources, en contrepartie d’engagements sur la rationalisation de son action.
 
@@ -2041,7 +1984,6 @@ Pour réaliser ses missions, Business France s’appuie sur 1 542ETP à la fin d
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 69 -->
 
 <!-- tableau id=p069-t149 pages=69 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2060,7 +2002,6 @@ Pour réaliser ses missions, Business France s’appuie sur 1 542ETP à la fin d
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 71 -->
-<!-- entete-page: PROGRAMME 343 -->
 
 # Plan France Très haut débit
 
@@ -2078,7 +2019,6 @@ Pour réaliser ses missions, Business France s’appuie sur 1 542ETP à la fin d
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Plan France Très haut débit Programme n° 343 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2105,7 +2045,6 @@ Le déploiement des nouveaux réseaux à très haut débit représente ainsi plu
 L’attribution des financements de l’État s’opère à travers le guichet « réseaux d’initiative publique » du Plan « France Très Haut Débit », qui a pour objet de cofinancer les projets de déploiement d’infrastructures de réseaux à très haut débit des collectivités territoriales, afin de favoriser le développement des nouvelles technologies et de l’économie numérique.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Plan France Très haut débit Programme n° 343 73 -->
 
 Ce guichet s’appuie sur le fonds national pour la société numérique (FSN), géré par la Caisse des dépôts et consignations (CDC) pour le compte de l’État et doté, d’une part, de 900 M€ du programme des investissements d’avenir, d’autre part, des crédits ouverts sur le présent programme, qui apporte, dans la limite de 3,3 Mds€, les ressources complémentaires nécessaires pour soutenir les réseaux d’initiative publique des collectivités territoriales au-delà des 900 M€ du FSN.
 
@@ -2124,7 +2063,6 @@ La possibilité de déposer de nouveaux projets ou des extensions à des projets
 ### INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Plan France Très haut débit Programme n° 343 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2161,12 +2099,10 @@ Sources des données : Mission Très Haut Débit (Agence du numérique) Mode de 
 Au 1er juillet 2018, 84 projets de collectivités territoriales, recouvrant 93 départements, avaient reçu un accord préalable de principe de l’État. Parmi ces projets, 44 ont reçu une décision de financement dont 34 sont en phase d’exécution de la convention.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Plan France Très haut débit Programme n° 343 75 -->
 
 Ces projets prévoient le déploiement de 10,1 millions de prises FttH (fibre optique jusqu’à l’abonné) et environ 850 000 prises FttN (fibre jusqu’au sous-répartiteur ou « fibre jusqu’au village »- opération de montée en débit). L’augmentation significative des déploiements FttH prévus par les collectivités par rapport à l’année précédente s’explique, d’une part, par l’augmentation de la part de financement privé apportée à ces projets, qui a libéré des capacités d’investissements publics pour financer de nouveaux déploiements, et d’autre part, par le dépôt de seconds dossiers de demandes de subvention par les collectivités les plus avancées dans leurs premières phases de déploiements. L’impact de ces déploiements supplémentaires sur l’indicateur THD en 2022 dépend des zones de déploiement retenues par les collectivités territoriales et des réseaux existants : il sera d’autant plus fort que les déploiements FttH couvriront des locaux initialement prévues en hertzien, et d’autant plus faible que les déploiements seront réalisés sur des zones déjà couvertes en THD par la technologie VDSL2. Ces effets pourront être précisés grâce à l’analyse approfondie de ces projets réalisée dans le cadre de l’instruction des demandes de subvention. Les prévisions 2019 et 2020 n'intègrent pas les 15% de locaux qui pourraient bénéficier d'une couverture via une technologie hertzienne. En effet, il convient de noter que l’objectif d’une couverture intégrale du territoire en très haut débit repose sur la mobilisation de technologies hertziennes (satellite, 4G fixe, boucle locale radio) pour 15% des locaux de la zone d’interventions des collectivités territoriales. Ces technologies en développement ne sont pas intégrées dans le calcul de l’indicateur. Le développement commercial récent des box 4G fixe, la mise en place par l’Arcep d’un guichet  pour l’attribution de fréquences spécifiques pour le déploiement du THD radio et le lancement en 2019 d’un guichet « cohésion numérique » pour subventionner l’équipement hertzien des locaux non desservis par des réseaux filaires devraient permettre une adoption plus massive du très haut débit fixe hertzien d’ici 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2191,7 +2127,6 @@ Ces projets prévoient le déploiement de 10,1 millions de prises FttH (fibre op
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan France Très haut débit Programme n° 343 77 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2215,7 +2150,6 @@ Ces projets prévoient le déploiement de 10,1 millions de prises FttH (fibre op
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p078-t237 pages=78 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2228,7 +2162,6 @@ Ces projets prévoient le déploiement de 10,1 millions de prises FttH (fibre op
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 79 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2242,7 +2175,6 @@ Ces projets prévoient le déploiement de 10,1 millions de prises FttH (fibre op
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2277,7 +2209,6 @@ Ces projets prévoient le déploiement de 10,1 millions de prises FttH (fibre op
 L’année 2019 est la première année où des ouvertures en CP sont prévues. La chronique des besoins en CP d’ici 2022 et au-delà fera l’objet d’ajustements annuels en fonction du rythme de décaissement constaté, celui-ci dépendant, d’une part, du rythme des déploiements des réseaux d’initiative publique et d’autre part, de la  commercialisation effective du raccordement aux réseaux FttH.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 81 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2305,7 +2236,6 @@ ACTION N° 01 100,0 %
 Jusqu’en 2014, le Plan « France Très Haut Débit » a été financé sur les autorisations d’engagement (AE) disponibles sur le fonds national pour la société numérique (FSN), à hauteur de 900 M€ gérés par la Caisse des dépôts et consignations pour le compte de l’État dans le cadre des programmes d’investissement d’avenir. Les montants cumulés des projets éligibles à un accord préalable de principe de 2012 à 2014 ayant dépassé l’enveloppe initialement disponible, l’ouverture d’autorisations d’engagement complémentaires sur le programme budgétaire 343 depuis 2015 permet la poursuite de la mise en œuvre du Plan « France Très Haut Débit » pour sa partie « Réseaux d’initiative publique » (RIP). La trajectoire de réalisation du Plan « France Très Haut Débit » vise le déploiement du THD sur l’ensemble du territoire national en 2022, et prend en compte le financement des derniers programmes de couverture des zones blanches de la téléphonie mobile, de la continuité territoriale numérique, des écoles connectées, du guichet de cohésion numérique et des différents frais de fonctionnement liés à la mise en œuvre du PFTHD et imputables sur le FSN (frais de fonctionnement de la Caisse des dépôts, frais d’évaluation, expérimentations FttH et études externes). Le montant total des AE consommées sur le programme 343 devrait s’élever à environ 2,4 Md€ à l’horizon 2022, correspondant au montant prévisionnel de la part de financement État au plan THD (soit 3,3 Md€), minoré de la part du financement assuré dans un premier temps par le FSN (0,9 Md€). L’année 2019 est la première année où des ouvertures en CP sont prévues.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p082-t165 pages=82 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -2319,7 +2249,6 @@ Jusqu’en 2014, le Plan « France Très Haut Débit » a été financé sur les
 Le Grand plan d’investissement (Initiative 19) poursuit le soutien au déploiement du très haut débit sur tout le territoire à horizon 2022. Comme l’indique le rapport remis par M. Pisani Ferry au Premier ministre, il s’agit d ans un premier temps, d’engager les crédits restants et d’assurer les décaissements sur le programme 343. Dans un second temps, il s’agira « de déterminer les besoins complémentaires d’investissements, au-delà de l’objectif de 2022 et de l’enveloppe initiale de 3,3 milliards d’euros, afin de finaliser la couverture en très haut débit. Cette discussion se fera avec les collectivités territoriales, les cofinanceurs publics, les opérateurs télécoms et les partenaires privés. Les nouveaux projets capitaliseront sur les exemples passés pour proposer des modèles de financement durables, à fort effet de levier. »
 
 <!-- p. 83 -->
-<!-- entete-page: PROGRAMME 220 -->
 
 # Statistiques et études économiques
 
@@ -2337,7 +2266,6 @@ Le Grand plan d’investissement (Initiative 19) poursuit le soutien au déploie
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2362,7 +2290,6 @@ L’action de l’Insee se déploie dans le cadre de sa démarche stratégique �
 - La troisième orientation consiste à « Contribuer activement avec l’ensemble de la statistique publique à la statistique européenne ». L’Insee contribue activement aux projets collectifs portés par Eurostat, en affirmant son expertise dans trois domaines clés des comparaisons internationales, de l’ingénierie statistique et des systèmes d’information : partage d’applications informatiques, mise à disposition de données, production statistique et méthodologie d’enquêtes.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Statistiques et études économiques Programme n° 220 85 -->
 
 - Enfin la quatrième orientation « Faire preuve d’agilité collective et de sobriété » traduit l’engagement de l’Insee à faire évoluer son cadre organisationnel et ses méthodes. Il s’agit notamment de développer sa capacité à réagir rapidement à de nouvelles sollicitations. En outre, cette orientation comprend aussi un volet relatif à la transmission des savoirs alors que les départs à la retraite continueront d’être importants dans les années à venir.
 
@@ -2387,7 +2314,6 @@ En cohérence avec ce projet stratégique, plusieurs actions engagées dans le c
 - Pour répondre à l’ambition « d’innover et d’être en première ligne sur les sources de données », l’accent est mis sur le développement des équipes en charge de l’innovation : la réorganisation des services informatiques intègre cette dimension et un laboratoire de la statistique publique (SSP-Lab) a été créé pour développer la R&D en production statistique et diffuser la culture de l’innovation et des savoirs, notamment dans le domaine de l’exploitation des données massives.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ### OBJECTIFS PRINCIPAUX
 
@@ -2419,7 +2345,6 @@ Les objectifs suivis pour 2019 sont ceux qui ont été définis dans le cadre de
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 87 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2461,7 +2386,6 @@ Sources des données :
 L'objectif est de stabiliser de façon durable la ponctualité de l'Insee, avec une diffusion de l’ensemble de ces données sans aucun retard. Les valeurs des indicateurs correspondent aux nombres de jours de retard cumulés entre les dates de diffusion effectives et les dates définies dans les engagements européens. Il n'y a donc pas de « compensation » possible.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Concernant le sous-indicateur sur la diffusion des comptes trimestriels, l’Insee s’organise pour prendre en compte les réductions successives par Eurostat des délais de transmission des tableaux. Le calendrier de publication des comptes trimestriels a été modifié en 2014 par le nouveau règlement du système européen des comptes nationaux et régionaux « SEC 2010 », écourtant les délais d'envoi de 5 ou 10 jours selon les types de données ; puis de nouveau en 2016, avec l'adoption d'un nouveau accord qui réduit de 45 à 30 jours les délais de transmission pour la première estimation de la croissance.
 
@@ -2480,7 +2404,6 @@ Dans le domaine des enquêtes auprès des entreprises, le projet Coltrane met à
 Les enquêtes auprès des ménages sont actuellement réalisées principalement par des enquêteurs, en face-à-face ou par téléphone. L’objectif de l’Insee est, à moyen terme, de développer largement le mode internet dans la collecte des données, non pas nécessairement comme mode de collecte exclusif, mais en lien avec les autres modes de collecte pour une même enquête.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 89 -->
 
 ### INDICATEUR 2.1 Dématérialisation des enquêtes
 
@@ -2519,7 +2442,6 @@ Les évolutions constatées sont liées aux ajustements apportés au programme d
 « Faire parler les chiffres et aller au-devant de tous les publics » est l'une des quatre grandes orientations issues de l’exercice de réflexion stratégique de l’Insee à l’horizon 2025. Par cette orientation, l’Insee se fixe notamment pour objectif de diffuser des chiffres pertinents du point de vue des utilisateurs.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Pour mesurer l’atteinte de cet objectif, l’Insee s’appuie sur les résultats de l’enquête Image qu’il réalise chaque année auprès des visiteurs de son site internet. Cette enquête, menée auprès d’un échantillon de 4 000 internautes, en totalité visiteurs externes du site, vise à analyser l’image de l’Insee et ses composantes, la crédibilité des indicateurs qu’il propose, la confiance dans les chiffres et les données produits et diffusés sur la situation économique et sociale de la France, ainsi que les actions à mettre en œuvre pour améliorer le service rendu aux utilisateurs.
 
@@ -2548,7 +2470,6 @@ Résultat de l’enquête « Image » réalisée chaque année auprès d’au mo
 L’Insee rend ses statistiques accessibles au plus grand nombre dans un nouveau site Internet offrant une ergonomie et un design récemment revus. Ce nouveau site s'inscrit également dans une stratégie de communication externe enrichie et rénovée, dont un axe fort consiste à développer une offre spécifique de pédagogie statistique en direction des jeunes générations ; il s’agit d’un défi majeur identifié par la stratégie « Insee Horizon 2025 ». L’Insee porte une attention particulière à l’appréciation des utilisateurs sur la pertinence des données qu’il produit et diffuse. C'est un enjeu important pour l'Insee de maintenir une part élevée d'appréciations favorables de la part de ses utilisateurs dans un contexte où il lui faut faire preuve d'efficience, où les évolutions technologiques bouleversent la façon dont l'information est produite et diffusée et où les attentes sont toujours plus élevées. L’objectif est que le pourcentage d’appréciations favorables reste supérieur à un seuil prédéfini, fixé à 86 % pour l’année 2019. Ce seuil pourra être revu chaque année.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 91 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2583,7 +2504,6 @@ L’Insee rend ses statistiques accessibles au plus grand nombre dans un nouveau
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2616,7 +2536,6 @@ L’Insee rend ses statistiques accessibles au plus grand nombre dans un nouveau
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 93 -->
 
 <!-- tableau id=p093-t237 pages=93 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2639,7 +2558,6 @@ L’Insee rend ses statistiques accessibles au plus grand nombre dans un nouveau
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2680,7 +2598,6 @@ Dans le cadre de la nouvelle politique immobilière de l’État, le dispositif 
 Le tableau ci-dessus présente les évolutions d’emplois en ETPT. Pour 2019, le plafond d’emplois du programme s’élève à 5 276 ETPT, dont 7,0 % de catégorie A+, 23,7 % de catégorie A, 38,9 % de catégorie B et 30,4 % de catégo-rie C. Les enquêteurs de l’Insee, chargés de réaliser les enquêtes auprès des ménages et les relevés de prix néces - saires à l’élaboration de l’indice des prix, figurent dans la catégorie C. Bénéficiant désormais d’un statut d’agents contractuels de la fonction publique, ils représentent 42,6 % des ETPT de catégorie C, soit 685 ETPT.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 95 -->
 
 Le plafond d’emplois a été construit sur la base des éléments suivants :
 
@@ -2733,7 +2650,6 @@ Les dates moyennes de sortie sont estimées comme intervenant au mois de juillet
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Toutes catégories confondues, 418 entrées sont prévues, dont 131 primo-recrutements par voie de concours, d’exa-men ou de contrat de plus d’un an.
 
@@ -2788,7 +2704,6 @@ Le programme comprend 5 276 ETPT.
 - l’action n° 07 (formation initiale) comporte 118 ETPT, qui correspondent à 2,2 % de l’ensemble des ETPT du programme.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 97 -->
 
 Les enquêteurs de l’Insee relèvent de l’action 01 (relevés de prix et enquêtes de recensement auprès des personnes vivant en communautés) et de l’action 03 (enquêtes auprès des ménages). Les enquêteurs représentent 150 ETPT au sein de l’action 01 et 535 ETPT au sein de l’action 03 soit un total de 685 ETPT.
 
@@ -2824,7 +2739,6 @@ Descriptifs des grandes catégories d'effectifs de gestionnaires :
 - Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d'emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins en emplois et en compétences et prévision des évolutions quantitatives et qualita-tives des métiers, valorisation et maintien des compétences rares, constitution d’un répertoire des métiers, anticipa-tion des recrutements et des formations, accompagnement des projets et parcours professionnels des agents, constitution de viviers de compétences, animation de bourses aux emplois, appui méthodologique aux services dans le domaine de RH, etc.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Périmètre retenu pour les effectifs gérés : Le périmètre retenu intègre :
 
@@ -2885,7 +2799,6 @@ En revanche ne sont pas comptabilisés :
 Le montant prévu au titre du versement de l’allocation d’aide au retour à l’emploi (ARE) est égal à 0,43 M€ pour un nombre de bénéficiaires estimé à 90.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 99 -->
 
 <!-- tableau id=p099-t140 pages=99 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2957,7 +2870,6 @@ La ligne « mesures catégorielles » est alimentée automatiquement à partir d
 Un glissement vieillesse technicité (GVT) négatif de -1,96 M€ est prévu au titre de l’économie naturelle due à l’écart de rémunération entre les effectifs sortants et entrants, soit une diminution de – 0,7 % de la masse salariale 2018.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Par ailleurs, les personnels du programme bénéficient d’une évolution de leur rémunération liée au GVT positif (effet de carrière). Celle-ci a été provisionnée à hauteur de 3,34 M€, soit une augmentation de 1,2 % de la masse salariale 2018. Le GVT solde du programme ressort ainsi à 1,39 M€.
 
@@ -3001,7 +2913,6 @@ Une enveloppe de 2,0 M€ a été prévue pour le programme au titre des mesures
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours,…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 101 -->
 
 ### GRANDS PROJETS INFORMATIQUES
 
@@ -3040,7 +2951,6 @@ Au titre de ses missions régaliennes, l’Insee est chargé de la gestion du fi
 Le programme ELIRE recouvre deux projets de nature différente au sein de l’Insee : la construction du système de gestion du futur dispositif interministériel de mise à jour des listes électorales ; l'initialisation du répertoire à partir des listes communales et consulaires et de l'actuel fichier électoral tenu par l'Insee. Le dispositif cible repose sur une dématérialisation de l’ensemble des échanges d’informations qui concourent à la mise à jour des listes électorales, notamment entre l’Insee et les quelque 36 000 communes. Les développements du système de gestion et les travaux préparatoires à l'initialisation ont démarré à l'automne 2016 et la première version de l'application sera déployée auprès des communes en octobre 2018, la loi instituant le répertoire électoral unique entrant en vigueur au 1 er janvier 2019. Des versions ultérieures plus complètes, couvrant également les besoins de gestion interne par l'Insee, seront finalisées à l'été 2019. Le besoin net de moyens supplémentaires a été évalué par une mission conjointe des Inspections Générales des Finances et de l’Insee entre 30 et 45 ETPT sur les trois années de durée du projet alors que le comité de suivi piloté par le Ministère de l’Intérieur l’a par la suite plutôt estimé autour de 45 ETPT, un chiffre qui a été pris en compte dans le schéma d’emplois 2017 du programme.L’Institut a également provisionné des moyens financiers, notamment de sous-traitance informatique, pour un montant de 1,1 M€ sur 3 ans sur l’action 05.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### GAINS DU PROJET
 
@@ -3059,7 +2969,6 @@ Le programme ELIRE recouvre deux projets de nature différente au sein de l’In
 En budget de fonctionnement le projet devrait, dès 2020, conduire à des économies substantielles, notamment en matière d’éditique et de saisie, variables selon les années : de 502 k€ (années sans scrutins importants) à 747 k€ (années avec scrutin important). De même, les effectifs gestionnaires du fichier électoral devraient diminuer, mais de manière variable selon les années (avec ou sans scrutin important) générant un gain de l’ordre de 1,4 M€ par an, soit 25 ETP.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 103 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3095,7 +3004,6 @@ Totaux 76 875 981 3 814 952 3 025 746 8 281 203
 Les autorisations d’engagement non couvertes par des crédits de paiement à fin 2018 sont estimées à 13,6 M€, lesquels correspondent essentiellement à des engagements sur des baux privés.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3127,7 +3035,6 @@ Cette action regroupe les activités à caractère régalien : comptes nationaux
 À cette action, il est prévu de rattacher 1,7 M€ en AE et en CP de fonds de concours et d’attributions de produits, portant le total des ressources qui permettront de couvrir les dépenses de fonctionnement de l’action à 9,7 M€ en AE et 9,5 M€ en CP.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 105 -->
 
 Le recensement de la population, opération essentielle de l’action 01 « Infrastructure statistique », donne lieu chaque année à des dépenses d’intervention à destination des communes. Il s’agit de la « dotation forfaitaire de recensement » (DFR) versée chaque année aux communes concernées par le recensement. Elle s’établit en 2019 à 22,9 M€ en AE et en CP y compris un montant de 2,9 M€ pour le recensement en Nouvelle-Calédonie. La DFR représente de l’ordre de 70 % des dépenses hors titre 2 de l’action 01. Elle est régie par un décret en Conseil d’État et est établie en tenant compte du volume de la collecte de chaque commune. Les collectivités locales, employeurs des agents recenseurs, fixent librement leur rémunération.
 
@@ -3167,7 +3074,6 @@ ACTION N° 02 12,5 %
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Cette action regroupe les activités d’enquêtes statistiques et les études économiques relatives aux entreprises et comprend :
 
@@ -3213,7 +3119,6 @@ La réalisation des enquêtes auprès des entreprises pour la collecte des donn�
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 107 -->
 
 Cette action regroupe les activités de l’Insee dans les domaines :
 
@@ -3252,7 +3157,6 @@ Les dépenses de cette action couvrent les frais nécessaires à la réalisation
 Il faut ajouter à ces dépenses 2,2 M€ en AE et en CP au titre des dépenses engendrées par des travaux menés avec Eurostat.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 05 28,7 %
 
@@ -3294,7 +3198,6 @@ Les dépenses liées aux déménagements de différents établissements de l’I
 - 0,3 M€ en AE et CP pour le déménagement des publications du CNGP (centre national de gestion des publications) depuis Amiens vers le Centre Technique du Livre de l'enseignement supérieur (CTLes) situé à Bussy-Saint-Georges.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 109 -->
 
 Les autres dépenses de fonctionnement courant (logistique, mobilier, formation, téléphonie, subventions aux restaurants administratifs), estimées à 7,1 M€ en AE et en CP, sont les suivantes :
 
@@ -3332,7 +3235,6 @@ Cette action comprend deux types d’activités à destination des décideurs r�
 - les études et collaborations réalisées en partenariat avec les acteurs publics en région. Seuls les « acteurs publics en région » (APR) bénéficient d’un service spécifique auprès des directions régionales. L’action régionale en direction régionale comporte donc une part faible de fonction diffusion (principalement la production d’une « offre de base » : bilan économique et social, tableaux économiques régionaux, alimentation de sites Internet régionaux…) et une part importante de collaborations notamment (dans le cadre de conventions) avec les APR, avec les activités de support correspondantes (management, formation, réalisation des produits finals).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p110-t156 pages=110 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3361,7 +3263,6 @@ Cette action, rattachée au programme depuis le 1er janvier 2017, correspond à 
 La formation de statisticiens-économistes pour l’administration et le secteur public est une mission de l’Insee. Elle contribue à la diffusion et au développement des connaissances dans les domaines de la statistique, de l’économie, de la finance, de la sociologie quantitative et du traitement de l’information.
 
 <!-- p. 111 -->
-<!-- entete-page: PROGRAMME 305 -->
 
 # Stratégie économique et fiscale
 
@@ -3379,7 +3280,6 @@ La formation de statisticiens-économistes pour l’administration et le secteur
 <!-- /sommaire -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Stratégie économique et fiscale Programme n° 305 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3406,7 +3306,6 @@ La DG Trésor exerce par ailleurs la tutelle ou le contrôle de plusieurs entit�
 En 2019, la DG Trésor continuera à œuvrer pour adapter l’économie française aux nouveaux enjeux économiques et porter les projets de réformes visant à soutenir l’activité des entreprises et revenir au plein emploi. L’année sera marquée par la présidence française du G7, qui débutera le 1er janvier. La DG Trésor joue un rôle important dans sa préparation et son déroulement. Il s’agit d’un événement majeur pour le rayonnement de la France dans le monde et la promotion de son approche en faveur d’un multilatéralisme fort, ponctué par le sommet des chefs d'État et de gouvernement du G7 qui se tiendra à Biarritz entre les 25 et 27 août 2019, qui sera précédé d’une réunion des ministres des Finances du G7 dédiée aux sujets économiques et financiers. Cette présidence doit permettre à la France de porter ses principales priorités, notamment la défense d’un libre commerce fondé sur des règles, la recherche d’une fiscalité internationale juste et efficace, le renforcement de la lutte contre la criminalité financière et le terrorisme, l’engagement en faveur du développement durable et de la lutte contre le réchauffement climatique, le soutien aux pays à faibles revenus et la réduction des inégalités. Elle sera aussi l’occasion de promouvoir une transformation numérique équilibrée et de valoriser le territoire national et les savoir-faire les plus innovants de nos entreprises.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Stratégie économique et fiscale Programme n° 305 113 -->
 
 La direction de la législation fiscale (DLF) concourt, au sein du ministère de l’économie et des finances, à la définition de la stratégie fiscale du Gouvernement. Elle met aussi au service de la politique fiscale ses compétences en matière, d’une part, d’évaluation des dispositifs fiscaux et, d’autre part, de conception et de mise en œuvre des mesures fiscales. Elle est force de propositions et d’expertises. Elle participe à l’élaboration des règlements et directives européennes et représente la France au sein des instances multilatérales compétentes en matière fiscale. Elle négocie les conventions fiscales bilatérales avec les partenaires de la France.
 
@@ -3437,7 +3336,6 @@ OBJECTIF 1 Assurer la qualité de l’analyse et des prévisions présentées da
 ### INDICATEUR 4.3 Efficience du traitement des dossiers de surendettement
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3477,7 +3375,6 @@ Cet objectif est évalué à l’aide de trois indicateurs :
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 115 -->
 
 Précisions méthodologiques
 
@@ -3515,7 +3412,6 @@ Source des données : DG Trésor Mode de calcul : il s’agit des recettes fisca
 La prévision pour l’année 2017 lors du PLF 2018 était de 290,1 Md€, tandis que la réalisation s’est établit à 295,6 Md€, soit un écart de +1,9 %. Les plus-values de recettes se sont principalement concentrées sur l’impôt sur les sociétés et la taxe sur la valeur ajoutée. La prévision pour l’année 2018 est estimée à 288,8 Md€ en loi de finances pour 2018. Elle sera actualisée pour le projet de loi de finances pour 2019. Enfin, la prévision pour l’année 2019 sera présentée dans le document « Voies et moyens 2019 », non disponible à ce stade.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.3 Fiabilité des prévisions de dépenses fiscales
 
@@ -3551,7 +3447,6 @@ Le délai de production des textes d’application de la législation fiscale pe
 L'indicateur utilisé retient le pourcentage d’instructions fiscales publiées au Bulletin officiel des finances publiques (BOFIP) dans le délai de six mois après l’entrée en vigueur du texte nécessitant des mesures d’application. Il traduit ainsi les efforts réalises par l’administration pour assurer, dans les meilleurs délais, la mise en œuvre des dispositions fiscales adoptées par le Parlement.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 117 -->
 
 ### INDICATEUR 2.1 Délais de production de la doctrine fiscale opposable à l'administration
 
@@ -3588,7 +3483,6 @@ Les services économiques de la direction générale du Trésor (DG Trésor) à 
 Cette mise à disposition du public d’une information économique pertinente fait partie intégrante des missions des services économiques. Elle vise en particulier les entreprises et les organismes de soutien à l’export partenaires de la DG Trésor. Elle reflète la capacité du réseau des services économiques à recueillir des données de qualité sur leur pays de résidence et à y promouvoir l’attractivité de la France.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 3.1 Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée
 
@@ -3623,7 +3517,6 @@ Conformément aux articles L. 712-4 et R. 712-2 du code de la consommation, la B
 La loi n° 2010-737 du 1erjuillet 2010 portant réforme du crédit à la consommation a modifié en profondeur les dispositions du code de la consommation relatives à la procédure de traitement des situations de surendettement. L’objectif de la réforme était, en particulier, de renforcer la protection des débiteurs en accélérant la procédure de traitement des dossiers et en privilégiant l’adoption de solutions pérennes. Cette volonté a été perpétuée par les mesures de la loi n° 2016-1691 du 9 décembre 2016, qui permet de limiter la phase amiable aux seules situations comportant un bien immobilier, et de la loi n° 2016-1547 du 18 novembre 2016 qui supprime l’homologation par le juge d’instance des mesures élaborées par la Commission de surendettement.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 119 -->
 
 ### INDICATEUR 4.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
@@ -3666,7 +3559,6 @@ Le nombre de dossiers ayant fait l’objet d’une décision permettant l’apur
 La proportion de mesures permettant l’apurement total et définitif de la situation de surendettement devrait ressortir à un niveau plus élevé qu’initialement anticipé. Cette proportion, en augmentation continue au cours des dernières années compte tenu des efforts menés par les secrétariats des commissions de surendettement, devrait se stabiliser à ce niveau.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 4.3 Efficience du traitement des dossiers de surendettement
 
@@ -3696,7 +3588,6 @@ Le coût moyen de traitement d’un dossier de surendettement devrait diminuer e
 La productivité devrait continuer de s’améliorer au cours des deux prochaines années (201 dossiers traités en moyenne par agent en 2018, puis 210 en 2019), compte tenu de la diminution continue d’ici 2020 de l’effectif mobilisé au sein de la Banque de France au traitement du surendettement.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 121 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3725,7 +3616,6 @@ La productivité devrait continuer de s’améliorer au cours des deux prochaine
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3752,7 +3642,6 @@ La productivité devrait continuer de s’améliorer au cours des deux prochaine
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 123 -->
 
 <!-- tableau id=p123-t237 pages=123 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3775,7 +3664,6 @@ La productivité devrait continuer de s’améliorer au cours des deux prochaine
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### DÉPENSES FISCALES3
 
@@ -3802,7 +3690,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 125 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3836,7 +3723,6 @@ Dans le cadre de la nouvelle politique immobilière de l’Etat, le dispositif d
 Le transfert sortant en emplois, masse salariale et crédits hors-titre 2 correspond au transfert des fonctions support du réseau international de la DG Trésor vers le ministère de l’Europe et des affaires étrangères.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3882,7 +3768,6 @@ Le plafond d’emplois a été construit sur :
 En 2019, le schéma d’emplois se traduit par la suppression de 30 emplois principalement répartis au sein des services régionaux et internationaux.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 127 -->
 
 <!-- tableau id=p127-t133 pages=127 -->
 - **Titre** : Hypothèses de sorties
@@ -3937,7 +3822,6 @@ La ligne « Autres » comprend les agents mis a la disposition de l’Organisati
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p128-t151 pages=128 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -3991,7 +3875,6 @@ Effectifs intégralement gérés
 Le montant de l’allocation d’aide au retour à l’emploi (ARE) est estimé à 0,24 M€ pour 24 bénéficiaires au titre de 2019.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 129 -->
 
 <!-- tableau id=p129-t140 pages=129 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4037,7 +3920,6 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de perso
 Le GVT positif est estimé à 1,97 M€ soit 1,57 % de la masse salariale hors CAS « Pensions ». Le GVT négatif est estimé à 1,17 M€ soit -0,93 % de la masse salariale hors CAS « Pensions ».
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p130-t136 pages=130 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4075,7 +3957,6 @@ Pour les catégories A, B et C, les coûts moyens de sortie peuvent être infér
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le Secrétariat général des ministères économiques et financiers : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Contrôle et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 131 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4111,7 +3992,6 @@ Totaux 269 036 806 2 500 000 0 0
 En principe, la consommation des crédits du programme 305 est réalisée en AE=CP. Un différé, généralement d’un exercice budgétaire, peut néanmoins survenir dans le règlement notamment de certains marchés et introduire un décalage dans la consommation des crédits du programme.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4155,7 +4035,6 @@ Prestations réalisées pour le compte de l’État par la Banque de France (241
 Aux termes de l'article L. 141-7 du code monétaire et financier, l'État doit rembourser à la Banque de France les coûts qu'elle engage dans l'exercice des missions d'intérêt général qui lui sont confiées. Les crédits prévus à ce titre pour 2019 se répartissent entre les différentes missions qui font chacune l'objet d'une convention spécifique entre l'État et la Banque de France et s’inscrivent dans le cadre du contrat de performance signé en décembre 2011 :
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 133 -->
 
 - le secrétariat des commissions de surendettement, que la Banque de France assure depuis la création du dispositif par la loi n° 89-1010 du 31 décembre 1989. En 2018, le nombre de dossiers de surendettement déposés poursuit sa baisse, amorcée en 2014 et confirmée depuis chaque année (- 10,1 % en 2016, – 6,7 % en 2017). Cette tendance à la baisse devrait se poursuivre en 2019. Par ailleurs, la Banque de France, appuyée par l’État, a entrepris une démarche de modernisation de son réseau (avec réduction d’effectifs) et de rationalisation de la procédure de surendettement (poursuite de la dématérialisation du traitement du surendettement et, depuis 2018, mise en œuvre des mesures de simplification et d’accélération de la procédure introduites par les lois n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique et n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle). Ces efforts devraient permettre de réaliser d’ici 2020 des gains de productivité importants tout en améliorant les modalités de traitement des dossiers. L’enveloppe de crédits prévue pour 2019 au titre de cette mission s’élève à 149,0 M€ ;
 
@@ -4182,7 +4061,6 @@ Dans la zone Pacifique, la mission réalisée par l’IEOM concerne dorénavant 
 Les crédits prévus pour 2019 s’élèvent à 5,19 M€ (en AE et CP).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Marchés de prestations intellectuelles de l’Agence des participations de l’État (10 M€ en AE et CP)
 
@@ -4217,7 +4095,6 @@ Les dépenses d’intervention portées par le programme 305 recouvrent les cont
 - l’Institut Européen de régulation financière (EIFR) est un centre de recherche dont les objectifs sont de nourrir la réflexion sur la régulation financière européenne et de former à la mise en oeuvre de cette régulation.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 135 -->
 
 ### Fonds de concours
 
@@ -4261,7 +4138,6 @@ Ces services peuvent également être sollicités, en tant que de besoin, par le
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 A compter du 1er janvier 2019, les dépenses courantes des services économiques (fournitures, téléphonie, frais de réception, documentation etc., les dépenses de déplacement (y compris les congés administratifs) et les dépenses pour acquisition de véhicules seront portées par le programme 105 « Action de la France en Europe et dans le monde » de la mission « Action extérieure de l’État » mise en œuvre par le ministère de l’Europe et des affaires étrangères (MEAE).
 
@@ -4285,7 +4161,6 @@ ACTION N° 03 3,9 %
 La finalité de l’action 03 « Élaboration de la législation fiscale » est d’aider le Gouvernement à définir sa politique fiscale, à concevoir et rédiger des normes fiscales ainsi qu'à assurer leur commentaire. Cette action de conception et d’études est réalisée par la Direction de la législation fiscale (DLF), composée de 189 agents, qui fournit au Gouvernement une expertise fiscale, juridique (constitutionnelle et communautaire) et budgétaire lui permettant de déterminer et de mettre en œuvre sa politique fiscale pour un montant de dépenses de personnel de 16,4 M€. 1) La DLF intervient à toutes les étapes du processus d’élaboration de la législation fiscale. Elle propose au ministre des adaptations de la fiscalité en fonction des évolutions du contexte économique et social, de leur impact, de leur incidence budgétaire, des réformes conduites par nos principaux partenaires, des engagements internationaux de notre pays ou des difficultés d’application de la législation. Elle contribue aux travaux interministériels et instruit les projets de dispositions fiscales qui lui sont soumis. Elle participe également à l’examen des projets de textes par le Conseil d’État et aux réunions préparatoires aux débats parlementaires avec les services des deux assemblées. Elle assiste en outre le Gouvernement au cours des débats parlementaires, en particulier ceux portant sur les lois de finances. Elle concourt enfin à la préparation des observations formulées par le Gouvernement en cas de saisine du Conseil constitutionnel sur des dispositions fiscales. La DLF est en outre chargée de la rédaction des textes d’application de la loi fiscale, sous la forme de textes réglementaires et de commentaires publiés au Bulletin officiel des finances publiques – impôts. Elle assure également la codification annuelle des dispositions fiscales au sein du code général des impôts et concourt ainsi à l’objectif d’accessibilité du droit.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 137 -->
 
 2) Au niveau national, la DLF a une mission d’information à destination :
 

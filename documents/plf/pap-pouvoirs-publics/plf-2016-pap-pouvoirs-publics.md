@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -69,7 +68,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -80,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLF 2016 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -113,7 +110,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Pouvoirs publics 9 -->
 
 Mission
 
@@ -150,7 +146,6 @@ Mission
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 Les dispositions de l'article 115 de la loi de finances pour 2002 prévoient que la Présidence de la République produit un document budgétaire destiné à l'information du Parlement.
 
@@ -192,7 +187,6 @@ Ces efforts ont permis de ramener dès 2014 la dotation de l’État à 100 M€
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 |  | Budget 2012 | Budget 2013 | Budget 2014 (1) | Budget 2015 | Budget 2016 |
@@ -241,7 +235,6 @@ Ces personnels sont pour leur grande majorité (83 %) mis à disposition par les
 La poursuite de la baisse des effectifs de la Présidence s’est confirmée fin 2014 avec un effectif cible fixé à 828 ETP (contre 836 en 2013), ramené à 806 en exécution compte tenu du recrutement différé de certains personnels. Elle s’appuie sur la recherche systématique de la meilleure adéquation des missions aux besoins tout en préservant la qualité de service.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 La politique rigoureuse d’encadrement des effectifs et des salaires initiée depuis le début de la mandature permet de contenir la prévision de la masse salariale 2016 à un niveau identique à celui de la LFI 2015 : 67,5 M€. Elle tient compte de l’évolution mécanique des dépenses de personnel due à la progression du GVT positif, l’impact des mesures catégorielles mises en œuvre dans les ministères et l’évolution des cotisations sociales.
 
@@ -288,7 +281,6 @@ Après consolidation, les propositions des services s'établissent à un montant
 En incluant les dépenses d’amortissement (4,3 M€), les charges de fonctionnement courant atteindront 18,6 M€ en PLF 2016 contre 18,7 M€ en LFI 2015.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 ### DÉPLACEMENTS PRÉSIDENTIELS (14 300 000 €)
 
@@ -331,7 +323,6 @@ La dotation consacrée aux investissements s’établit à 4,1 M€. Ces demande
 - la rénovation des installations audiovisuelles dont le système son numérique de la régie et l’éclairage de la salle des fêtes (0,1 M€). Aucune charge exceptionnelle n’est prévue au PLF 2016.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 ### PRODUITS
 
@@ -360,7 +351,6 @@ Dans un contexte plus difficile en raison, d’une part, de l’épuisement des 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 Les questeurs de l’Assemblée nationale et du Sénat, réunis le 8 juillet 2015 en commission commune, sous la présidence de M. Christian Babusiaux, président de chambre honoraire à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2016, respectivement à :
 
@@ -393,7 +383,6 @@ Dans les faits, les crédits destinés aux deux chaînes font aujourd’hui l’
 Les deux assemblées ont décidé, pour la quatrième année consécutive, de reconduire leurs demandes de crédits aux mêmes montant en euros courants que ceux affectés pour l’année précédente. Elles ont également choisi d’effectuer des prélèvements sur leurs disponibilités pour financer une partie de leurs dépenses, notamment celles relatives aux investissements.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -431,7 +420,6 @@ Les tendances suivantes se dégagent :
 1En retenant les prévisions d’inflation pour 2015 et 2016 figurant dans le programme de stabilité.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 <!-- tableau id=p020-t114 pages=20 -->
 |  |  | Budget 2014 | Exécuté 2014 | Taux d’exécution | Budget 2015 | Budget 2016 | Variations sur budget 2015 › en valeur absolue | Variations sur budget 2015 › en % |
@@ -475,7 +463,6 @@ Les indemnités parlementaires et prestations familiales s’élèvent à 50 196
 Les charges sociales (60 314 751 €), qui correspondent à la couverture sociale et au financement des pensions versées aux anciens députés, reculent de 371 700 € (-0,61 %) par rapport au budget 2015, et même de 1 555 374 € (-2,51 %) par rapport à l’exécution 2014. Elles enregistrent l’effet d’une hypothèse de réduction (-2,6 %) du nombre d’anciens députés pensionnés et de leurs ayants droit, traditionnellement observée en cours de législature. En leur sein, la contribution et la subvention versées par l’Assemblée à la caisse de pension des députés évoluent par ailleurs respectivement sous l’effet des hypothèses retenues en matière d’augmentation de taux de cotisation, soit +0,43 point (de 9,26 % au début de 2015 à 9,34 % au 1er juin 2015 et à 9,69 % en 2016), et en matière de revalorisation des pensions, alignée sur l’évolution prévue de l’indice des prix à la consommation (+1 % au 1er octobre 2016).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 Les crédits correspondant aux frais de secrétariat parlementaire se montent à 165 432 953 €, soit +2 294 494 € (+1,41 %) par rapport à 2015 et +5 030 871 € (+3,14%) par rapport à l’exécution 2014. En leur sein, une dotation de 2 millions d’euros au titre du crédit supplémentaire de fin de mandat est reconduite en 2016. Les dépenses effectives sur ce poste ont oscillé depuis 2008, hors année de renouvellement, entre 0,2 et 1,6 millions d’euros, ce poste étant soumis par nature à des aléas.
 
@@ -496,7 +483,6 @@ Les charges de sécurité sociale et de prévoyance, qui constituent la plus gra
 Les crédits consacrés aux charges de prestations directes de 1 227 400 € poursuivent leur diminution (-12,03 %) au rythme de la baisse des effectifs des anciens retraités de l’Union française.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 ### AUTRES CHARGES DE FONCTIONNEMENT
 
@@ -535,7 +521,6 @@ Les dépenses allouées à l’acquisition et au développement de logiciels ont
 - la poursuite de projets de dématérialisation.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 ### RESSOURCES
 
@@ -556,7 +541,6 @@ Le prélèvement opéré serait alors proche de celui prévu au budget 2015. Une
 En conclusion la dotation de l’État pour 2016 est stable par rapport à 2015, à 517 890 000 €.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 ## SÉNAT
 
@@ -591,7 +575,6 @@ Le budget réparti 2015 est de 340 212 540 €, financé à hauteur de 323 584 6
 2En retenant les prévisions d’inflation pour 2015 et 2016 figurant dans le programme de stabilité.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 ### Le budget pour 2016
 
@@ -626,7 +609,6 @@ Le Sénat demande donc une stabilisation de la dotation de l’État pour 2016 a
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 ### Les évolutions des trois actions
 
@@ -650,7 +632,6 @@ Le Sénat demande donc une stabilisation de la dotation de l’État pour 2016 a
 L’action n° 1 représente 96,1 % des dépenses et recettes de la mission, cette clé de répartition demeurant stable.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 ### ACTION n° 01 : Sénat
 
@@ -701,7 +682,6 @@ La dotation de l’État versée au Sénat au titre de sa mission institutionnel
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 Les charges nettes de la section de fonctionnement ressortent à 311 785 210 €. Les deux principaux postes en sont les dépenses en faveur des sénateurs et les dépenses de personnel.
 
@@ -732,7 +712,6 @@ Les charges sociales sont en légère baisse (-0,41 %) par rapport au réparti 2
 Le personnel contractuel et temporaire (62 contrats en 2016) est principalement permanent : 39 CDI contre 23 CDD. Cette situation engendre un GVT positif qui explique en partie, à effectifs constants à une unité près entre 2015 et 2016, l’augmentation des crédits destinés à sa rémunération (+0,95 % par rapport au réparti 2015 et +7,7 % par rapport à l’exécuté 2014). Les charges de sécurité sociale et de prévoyance, à 2 202 960 € connaissent une progression plus rapide : +3,96 % par rapport au réparti 2015, +15,1 % par rapport à l’exécuté 2014.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 Les dépenses du compte 643 (rémunération du personnel contractuel et temporaire) et du compte 646 (charges de sécurité sociale et de prévoyance – personnel contractuel et temporaire) sont celles qui connaissent l’augmentation la plus forte dans le budget pour 2016.
 
@@ -771,7 +750,6 @@ La plus grande partie des charges d’investissement provient des opérations su
 Pour la première fois en 2016 le budget de l’action n°1 inclut une seconde réserve de précaution, outre celle qui figurait traditionnellement pour le fonctionnement, sur le compte 678. À la provision de fonctionnement, de 500 000 €, s’ajoute pour 2016 une provision pour les investissements, sur le compte 218, de 700 000 €.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 Ces enveloppes ont vocation à financer des dépenses imprévues, induites par l’activité parlementaire elle-même ou par des impératifs de renforcement de la sécurité du Sénat. Ces crédits non affectés doivent permettre de faire face à des urgences imprévues, faute de pouvoir les financer par des redéploiements de crédits, les moyens accordés aux directions du Sénat ayant été arrêtés à des montants sensiblement inférieurs aux crédits demandés.
 
@@ -784,7 +762,6 @@ Les produits ont atteint 6 280 323 € en 2014. Les prévisions budgétaires en 
 Compte tenu du niveau relativement élevé des produits et de la modération des dépenses constatées en exécution en 2014, le Sénat n’avait eu à prélever sur ses disponibilités que 2 037 047 €. La prévision pour 2015 est supérieure (à 10 967 140 €) pour faire face à la montée en puissance du programme d’investissements. Le montant figurant dans le budget pour 2016 est fixé à un niveau plus bas (3 510 510 €) pour une prévision de produits voisine de celle retenue en 2015 : cette baisse reflète la réduction programmée des dépenses de fonctionnement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 31 -->
 
 ### ACTION n° 02 : Jardin du Luxembourg
 
@@ -825,7 +802,6 @@ Le budget 2016 est quasiment inchangé par rapport au budget 2015 (-0,31 %) et e
 Les produits divers de gestion courante (redevances versées par les 17 exploitants titulaires de concessions dans le Jardin du Luxembourg) sont prévus à 200 000 €, en légère augmentation par rapport aux sommes effectivement perçues en 2014 (183 559 €).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 ### ACTION n° 03 : Musée du Luxembourg
 
@@ -860,7 +836,6 @@ Pour le Sénat, le budget du Musée du Luxembourg est excédentaire. Il l’a é
 En conclusion, la dotation de l’État pour 2016 est stable par rapport à 2015, à 323 584 600 €.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 33 -->
 
 ### Les perspectives
 
@@ -900,7 +875,6 @@ Dans ce cadre, les projections sont les suivantes :
 Le Sénat ne pourra donc en tout état de cause financer les investissements prévus sans mobiliser fortement ses disponibilités.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 <!-- tableau id=p034-t141 pages=34 -->
 - **Titre** : LA CHAÎNE PARLEMENTAIRE
@@ -929,7 +903,6 @@ Sa négociation avait permis de convenir d’indicateurs utiles en matière de c
 La hausse de la subvention totale (17 857 000 € en 2013, 18 569 000 € en 2014, 18 848 000 € en 2015) est interrompue en 2016, avec la reconduction du montant de 2015. C’est l’ensemble du budget 2015 qui est reconduit à l’identique, tant du côté des recettes que de tous les postes de dépenses et des crédits d’investissement, la subvention couvrant 98,6 % du budget total.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 35 -->
 
 Le caractère effectif de cette stabilisation sera cependant tributaire des résultats des négociations mentionnées ci-dessus.
 
@@ -959,7 +932,6 @@ Comme en 2015, la chaîne supportera en 2016 la charge de l’emprunt de 750 000
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 La dotation budgétaire à prévoir dans le projet de loi de finances initiale pour 2016 s’élève à 9 920 462 €, en diminution de 2,65 % par rapport au budget de 2015 (10,19 M€). En cinq ans, le budget aura diminué de 10,76 %.
 
@@ -993,7 +965,6 @@ Les dépenses de travaux s’élèvent à 1 323 000 € (1,78 M€ en 2015). Ces
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
 <!-- tableau id=p040-t148 pages=40 -->
 - **Titre** : Prévisions budgétaires pour l’année 2016 : frais de fonctionnement et frais de justice
@@ -1043,7 +1014,6 @@ La somme de 135 000 € demandée représente les prévisions permettant de couv
 La somme demandée est identique à celle allouée pour l’exercice 2015.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 41 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 

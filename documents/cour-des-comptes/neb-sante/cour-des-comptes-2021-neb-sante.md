@@ -50,7 +50,6 @@ errata:
 ## Observations définitives
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Santé
 
@@ -61,7 +60,6 @@ errata:
 ###### Graphique n° 1 : Mission Santé - exécution 2021 (CP, en Md€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SANTÉ 3 -->
 
 # Synthèse
 
@@ -74,7 +72,6 @@ Les dépenses de l’aide médicale de l’État comptent désormais pour 80 % d
 L’analyse des dépenses de l’aide médicale de l’État en 2021 pose plusieurs difficultés. En effet, l’année 2020 a connu une hausse très importante du nombre de bénéficiaires (+ 14 % soit 48 353). En 2021, cette hausse, cumulée à un effet rebond de soins non consommés en 2020, s’est traduite par une augmentation de 20 % des soins de villes et de 17 % de la consommation de médicaments. En revanche, les prestations hospitalières progressent au rythme fort mais moins important de 4,8 %. Les relations de cette progression avec l’activité réelle demeurent largement inexpliquées, une augmentation supérieure étant attendue : d’une part les consommants – bénéficiaires de l’AME ayant effectivement recours aux soins – ont augmenté de 9 %, d’autre part les revalorisations du Ségur de la santé rehaussent les tarifs hospitaliers de 7,5 %. Enfin, l’application de la garantie de financement sécurise, pour chaque établissement et pour certains soins, les ressources que leur apporte l’AME au niveau de 2019. Le niveau d’activité réel, inconnu du fait de la garantie de financement, aurait donc diminué en dépit de la hausse des bénéficiaires et des consommants. Devant la difficulté d’interpréter ces dynamiques contraires, une certaine prudence doit donc être observée sur les prévisions de dépenses d’AME, d’autant qu’une part de la moindre activité pourrait être imputable aux délais de facturation des soins.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Dans ce contexte, l’augmentation de la qualité de la prévision budgétaire de l’AME est particulièrement importante. Si l’exercice 2020 avait témoigné d’un progrès en décomposant la dynamique de chaque sous-ensemble de soins (prestations hospitalières, médicaments, autres soins de ville), le tendanciel global de 4,5 % qui en résulte, supérieur à celui de l’objectif national de dépenses de l’assurance maladie (Ondam), pourrait encore être fiabilisé. En particulier, il n’intègre pas parmi ses hypothèses les déterminants démographiques accessibles au moment où la prévision est réalisée. Afin de progresser dans la qualité de la prévision, la Cour recommande d’objectiver le principal déterminant de l’ensemble, l’évolution du nombre de bénéficiaires, par les données disponibles auprès du ministère de l’intérieur et de l’Ofpra.
 
@@ -85,7 +82,6 @@ Sur ses autres postes de dépenses, l’exécution du programme 204 a été marq
 L’exécution des dépenses de l’agence de santé de Wallis-et-Futuna n’a pas rendu nécessaires des mouvements en gestion, ce qui confirme la réalité des efforts de sincérité dans le calibrage de la dotation de l’agence. Cependant, il demeure délicat de faire la part de ce qui ressort d’une meilleure maîtrise des dépenses et de ce qui résulte des contraintes induites par l’irruption du virus sur ce territoire, qui a conduit à déprogrammer des soins prévus en Nouvelle-Calédonie et à d’autres moindres dépenses. Par ailleurs, le rythme d’engagement des crédits alloués au plan d’investissement de l’agence au titre du Ségur de la santé doit être accéléré, afin d’éviter des reports successifs de cette dotation sur une trop longue période.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SANTÉ 5 -->
 
 # Recommandations
 
@@ -98,7 +94,6 @@ L’exécution des dépenses de l’agence de santé de Wallis-et-Futuna n’a p
 \4. Procéder à la revue des dépenses fiscales rattachées à la mission Santé afin de pouvoir évaluer leur efficacité et étudier leur suppression ou leur évolution (recommandation réitérée), DSS, DGS, DLF, DB.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -132,7 +127,6 @@ L’exécution des dépenses de l’agence de santé de Wallis-et-Futuna n’a p
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SANTÉ 7 -->
 
 <!-- sommaire -->
 - IV - Des indicateurs de performance qui restent centrés sur la gestion et les moyens — p. 51
@@ -141,7 +135,6 @@ L’exécution des dépenses de l’agence de santé de Wallis-et-Futuna n’a p
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SANTÉ 9 -->
 
 # Introduction
 
@@ -156,14 +149,12 @@ De manière marginale, la mission présente, en plus des crédits relevant des t
 [^1]: 1 L’AME de droit commun consiste en la prise en charge des soins des étrangers en situation irrégulière, présentes depuis plus de trois mois sur le territoire, et qui ne peuvent donc bénéficier de la protection universelle maladie. Les soins urgents assurés par des hôpitaux pour des patients étrangers en situation irrégulière qui ne peuvent pas bénéficier de l’AME de droit commun faute de remplir la condition de durée de séjour, sont aussi pris en charge (AME « soins urgents »). Les autres dépenses d’AME recouvrent des prises en charge, à la discrétion du ministre chargé de la santé, de soins de personnes ne résidant pas en France, les évacuations sanitaires d’étrangers résidant à Mayotte et l’aide médicale pour les personnes gardées à vue.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les crédits de la mission ne résument toutefois pas l’effort financier en matière de santé publique, puisque cette politique relève de nombreux autres acteurs (organismes de sécurité sociale, agences régionales de santé, agences sanitaires) et d’autres programmes du budget de l’État, notamment le programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative. La mission comporte aussi des dépenses fiscales, considérées comme des outils de la politique de santé.
 
 La mission Santé s’est caractérisée par la réduction de son périmètre depuis plusieurs années, qui ont affecté principalement le programme 204 - Prévention, sécurité sanitaire et offre de soins, dont les moyens ont diminué de 69 % de 2012 à 2021, hors dépenses imputées sur le fonds de concours dédié aux dépenses de gestion de crise du Covid-19. L’année 2021 n’a toutefois pas vu de nouveaux changements de périmètre majeurs pour le programme. Les composantes du programme 183 - Protection maladie sont restées stables.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTÉ 11 -->
 
 # Chapitre I
 
@@ -182,7 +173,6 @@ Toutefois, le chiffrage de la mesure se fonde sur des hypothèses d’une grande
 [^2]: 2 En l’absence de précision, tous les montants de crédits cités sont des CP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Sur le programme 204 - Prévention, sécurité sanitaire et offre de soins, les crédits sont en hausse de 55 M€, soit 27,4 % par rapport à la LFI 2020. À périmètre constant, la hausse s’élève à 8 M€, soit 4 %.
 
@@ -197,7 +187,6 @@ Le montant des autorisations d’engagement (AE) de la mission est inférieur à
 [^3]: 3 La convention signée le 21 décembre 2017 entre la métropole de Lyon et le ministère des Solidarités et de la Santé prévoit une participation de ce dernier à hauteur de 5,3 M€. Les autorisations d’engagement correspondantes ont été engagées en totalité en 2017 pour des paiements de 0,33 M€ en 2018, 1 M€ en 2019 et 2 M€ en 2020 et 2021. 4 Le projet vise à mettre en place une plate-forme une plateforme d’apprentissage numérique à partir d’un campus sis à Lyon. L’engagement de 10 M€ a été acté en gestion 2020, avec un premier versement de 2 M€ en CP. 5 Les crédits consacrés au remboursement de cette dette ont été engagés en totalité en 2015 à hauteur de 26,6 M€. Un premier versement a été réalisé en 2016 pour 1,44 M€, les annuités versées à compter de 2017 s’élevant à 1,33 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTÉ 13 -->
 
 <!-- tableau id=p013-t186 pages=13 -->
 - **Titre** : Tableau n° 1 : budgétisation initiale de la mission Santé (CP, M€)
@@ -236,7 +225,6 @@ Conformément aux dispositions du décret n° 2012-1246 du 7 novembre 2012 relat
 Pour le programme 183 – Protection maladie, le CBCM note une prévision d’évolution des coûts de plus de 13 %, notablement supérieure à la moyenne des années 2016 à 2019 qui s’élevait à 4,5 % par an. Cette évolution se décompose en une progression de 14,1 % des prestations hospitalières, de
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 9 % des dépenses de médicaments et de 13,2 % des autres soins. La prévision fait apparaître un besoin de financement complémentaire de 40 M€.
 
@@ -257,7 +245,6 @@ Les crédits inscrits au PLF 2021 prévoyaient 1 069 M€ sur le programme 183 �
 [^6]: 6 Dans le cadre du contradictoire, au mois de mars 2022, peu avant l’audience devant le tribunal administratif de Paris, la DGS a précisé que ce montant avait été réévalué à 55,19 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTÉ 15 -->
 
 La Cour des comptes avait en effet mis en évidence, en 2020, une sous-budgétisation de l’AME de droit commun, qui intégrait en LFI une minoration de deux fois 60 M€ présentée comme résultant de mesures d’économie et de lutte contre la fraude, mais dont la décomposition n’était pas documentée. La moindre consommation de soins due à la crise sanitaire en 2020 avait permis, dans les faits, de respecter cette prévision.
 
@@ -272,7 +259,6 @@ La méthodologie de prévision retenue par la DSS consiste à calculer dans un p
 Enfin a été tenu compte de l’impact en 2020 de la réduction à 6 mois des droits à l’Assurance maladie pour les étrangers en fin de visa, estimé à 15 M€, cette mesure étant entrée en vigueur au 1er juillet 2020 sans être affectée par la crise sanitaire. Le total permettait d’anticiper une dépense 2020 à hauteur de 880 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour l’année suivante (2021), la méthodologie de la DSS consiste à prolonger les tendanciels des trois postes, ce qui aboutit à une croissance totale de la dépense de 4,5 %. Après intégration des mesures nouvelles (+45 M€ d’effet différé de la mesure de réduction des droits précitée pour les étrangers en fin de visa), la prévision 2021 s’élevait ainsi à 967 M€.
 
@@ -303,7 +289,6 @@ Enfin, les crédits ont été portés à 989 M€ au PLF 2021, soit 22 M€ de p
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTÉ 17 -->
 
 La fiabilisation du tendanciel de croissance, prévu de 4,5 %, est d’autant plus importante qu’il est élevé, et notablement supérieur à celui de l’objectif national de dépenses de l’assurance maladie (Ondam), soit à la progression des coûts de santé pris en charge en population générale. Dans la mesure où, selon les termes du PAP, « le principal déterminant des dépenses d’AME et de soins urgents est le nombre de bénéficiaires, qui suit l’évolution des flux migratoires, paramètre par nature difficilement maitrisable par le responsable du programme », il parait utile que la prévision tienne compte des évolutions attendues de la population des bénéficiaires, en s’alimentant aux sources de données disponibles, même hors du périmètre du responsable de programme.
 
@@ -320,7 +305,6 @@ L’agence de santé de Wallis et Futuna compte deux hôpitaux et plusieurs disp
 En 2020, l’agence a bénéficié d’une augmentation de sa subvention à hauteur de 7 M€ (soit un montant total de 42,5 M€ en AE et 43,8 M€ en CP), après trois années où la ressource avait été sous-estimée, en raison d’une insuffisante prise compte du coût des évacuations sanitaires par voie aérienne. Des retards dans l’exécution de la dépense du fait de la crise sanitaire et une diminution du nombre d’évacuation sanitaires ont conduit à une exécution des crédits inférieure à la ressource programmée, soit 42,8 M€ de CP.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La programmation 2021 prévoit une augmentation de 4 M€, correspondant à une nouvelle mesure de réévaluation de la dotation et à des mesures nouvelles destinées au développement de la prévention et le renforcement de l’offre de soins.  Le financement de l’agence par l’Etat s’élève ainsi à 46,5 M€, soit une augmentation de 9,4% par rapport à 2020. A ce montant s’ajoutent les crédits prévus au titre du Ségur de la santé (45 M€). La différence de 1,3 M€ entre les AE et les CP correspond à la cinquième annuité de remboursement du prêt d’un montant de 21,5 M€ consenti par l'Agence française de développement fin 2015 pour apurer la dette de l'Agence de santé, remboursement qui s'étale sur une durée de 20 ans.
 
@@ -331,7 +315,6 @@ La programmation 2021 prévoit une augmentation de 4 M€, correspondant à une 
 * FdC : fonds de concours, AdP : attribution de produits
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTÉ 19 -->
 
 #### A - Une mise en réserve conforme aux dispositions du PLF
 
@@ -357,7 +340,6 @@ La réserve de précaution a été répartie proportionnellement entre les BOP �
 S’agissant du programme 204 - Prévention, sécurité sanitaire et offre de soins, la mise en réserve initiale s’est élevée à 8,5 M€ en AE et 8,7 M€ en CP, soit respectivement 3,4% des AE et des CP ouverts en LFI 2021. Ce taux correspond à l’application d’un taux de 4 % aux crédits du programme hors titre 2. Le taux de 0,5 % a été appliqué aux crédits ouverts sur le titre 2 ainsi que sur la part de la subvention pour charge de service public (SCSP) des opérateurs destinée à financer des dépenses de personnel, conformément à la circulaire du 29 juillet 2019 relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État pour 2020. Compte tenu de sa situation financière, l’agence de santé de Wallis-et-Futuna a exceptionnellement bénéficié de la même modulation du taux de réserve que les opérateurs. Par ailleurs, la dépense liée au remboursement de sa dette, dont les annuités s’élèvent à 1,3 M€, a été exemptée de mise en réserve eu égard à son caractère inéluctable. Cette exonération a été compensée par une augmentation de 52 000 € en CP de la réserve relative à la modernisation de l’offre de soins.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les crédits mis en réserve sur le programme 204 - Prévention, sécurité sanitaire et offre de soin n’ont pas été dégelés en fin de gestion. En effet, des crédits supplémentaires ont été demandés dans le cadre la LFR2, principalement en vue de couvrir le risque induit par une probable décision relative au contentieux avec les laboratoires Servier, or l’intégralité des crédits sollicités a été inscrite en LFR2 sans procéder préalablement à la levée de la réserve, pour compléter ensuite les besoins nouveaux en loi de finances rectificative.
 
@@ -385,7 +367,6 @@ La surconsommation du programme 204 - Prévention, sécurité sanitaire et offre
 Afin de réaliser des achats massifs avec réactivité et dans un contexte international très perturbé, le gouvernement a fait le choix de confier à la direction générale de la santé (DGS), dans le cadre de la cellule de crise interministérielle logistique (CCIL), un rôle de passation de marchés et d’exécuteur de dépenses en complément de celui assuré par Santé Publique France.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTÉ 21 -->
 
 À cette fin, un fonds de concours a été créé7 sur le programme 204 et
 
@@ -398,7 +379,6 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’élève
 [^7]: 7 Il s’agit d’un acte de gestion budgétaire, avalisé par l’arrêté du 27 mars 2020 qui constate le premier versement. 8 Convention relative à certaines modalités de gestion et règles applicables au fonds de concours signée le 14 septembre 2020 entre la DGS et Santé publique France.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t190 pages=22 -->
 - **Titre** : Tableau n° 5 : des crédits initiaux aux crédits consommés
@@ -428,7 +408,6 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’élève
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTÉ 23 -->
 
 #### C - Une sous-exécution des crédits anticipée par des annulations en LFR
 
@@ -458,7 +437,6 @@ Concernant le programme 183 – Protection maladie, la prévision des dépenses 
 S’agissant du programme 204, à la budgétisation initiale se sont ajoutés 14 M€ de reports de crédits non consommés en 2020, se décomposant principalement en crédits destinés à l’indemnisation des victimes de la Dépakine (10 M€) et au programme PHARE visant à améliorer la performance des achats des établissements hospitaliers (2 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Un transfert de 3 M€ a été reçu du programme 364 « Cohésion » (plan de relance) en vue d’apporter une aide exceptionnelle à l’apprentissage dans la fonction publique hospitalière au titre des mesures de relance. Deux transferts de 3,3 M€ chacun, en provenance des programmes 209 « Solidarité avec les pays en développement » et 150 « Formations supérieures et recherches universitaires », destinés au financement de l’académie de la santé de l’OMS ont également été réalisés au profit du programme 204, porteur du projet.
 
@@ -488,7 +466,6 @@ Alors que sa clôture était initialement programmée pour le 31 décembre 2020,
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTÉ 25 -->
 
 ## III - Un retour progressif à la trajectoire pré-crise
 
@@ -503,7 +480,6 @@ Les dépenses de la mission Santé se sont élevées en 2021 à 1,5 Md€, soit 
 Quatre avenants à la convention passée entre Santé Publique France et le ministère des solidarités et de la santé ont été signés au cours de l’année 2021. Ils ont porté le montant du fonds de concours à 980 M€ permettant ainsi la mise à disposition de 280 M€ de crédits non programmés. La DGS a rendu compte de la gestion du fonds à Santé Publique France par un rapport de fin de gestion en date du 28 janvier 2022. Au 31 décembre 2021, 283,39 M€ en AE et 284,41 M€ en CP ont été consommés au titre du dernier exercice, soit une réduction de 57% en AE et 54% en CP par rapport l’exécution 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La distinction entre dépenses induites par la crise sanitaire et celles relevant des actions usuelles relevant du programme 204 a été observée pendant l’exercice. Les premières ont été imputées sur le seul fonds de concours « Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins ».
 
@@ -512,7 +488,6 @@ Les dépenses réalisées sur le fonds de concours en 2021 se décomposent de la
 \1. systèmes d’information : ces dépenses s’élèvent à 101,79 M€, dont les marchés « TousAntiCovid » pour un montant de 22,66 M€, SIDEP pour un montant de 30,88 M€, ceux passés avec les plates-formes de prise de rendez-vous pour la vaccination pour un montant total de 38,75 M€ et les marchés d’appui pour des études sur des systèmes d’information relatifs à la vaccination pour un montant de 1,75 M€ ; 2. communication : cette rubrique comprend les marchés passés pour la mise en place de numéros verts dédiés à la prise de rendez-vous de vaccination contre la Covid-19 et pour répondre aux questions des citoyens relatives à la Covid-19, pour un montant total de 73,23 M€ ; 3. distribution de masques : marché avec le groupe La Poste pour la distribution de masques pour les personnes en situation de précarité pour 31,08 M€ ; 4. transports : o transport de matériel avec la société Dusolier-Calberson (Geodis) pour l’acheminement de matériel médical pour 11,91 M€ ; o évacuations sanitaires depuis les territoires ultra-marins réalisées par des compagnies aériennes pour un total de 8,05 M€ ; o transport de vaccins réalisé par le ministère des armées pour un montant de 0,73 M€. 5. conseil : l’appui au ministère des solidarités et de la santé en prestations de conseil représente un montant de 18,67 M€ ; 6. matériel médical et sanitaire : ce poste correspond à des dépenses résiduelles engagées en 2020 et à l’acquisition de masques FFP2 et de blouses pour un montant total de 17,01 M€ ; 7. infrastructure logistique : marchés passés pour la conception et l’exploitation d’un portail et de l’infrastructure afférente pour assurer l’approvisionnement national pour l’approvisionnement en équipements de protection individuels des établissements sanitaires et médico-sociaux, pour un montant total de 15,02 M€ ; 8. agences de santé : comme en 2020 les dotations exceptionnelles ont été aux agences de santé de Saint-Pierre-et-Miquelon et de Wallis-et-Futuna pour leur permettre de supporter les surcoûts induits pas la crise sanitaire, pour un montant total de 4,51 M€ ; 9. recherche : 1,92 M€ ont contribué à financer des travaux de l’INSERM (projet « Discovery » visant à évaluer la sécurité et l’efficacité clinique de quatre traitements contre la Covid-19 et une étude épidémiologique nationale), le projet « Obépine » conduit par Sorbonne université et une étude sur le variant sud-africain mené par la société de pathologie infectieuse de langue française ; 10. DASRI, formation, contrôle du pass sanitaire : le fonds de concours a financé la collecte par l’éco-organisme DASTRI des déchets d’activité de soins à risques infectieux (0,24 M€), la formations des médiateurs de lutte anti-Covid (0,16 M€) et l’achat par la direction générale des douanes et des droits indirects de matériel permettant le contrôle des pass sanitaires aux frontières (0,09 M€).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTÉ 27 -->
 
 ###### Graphique n° 4 : répartition des dépenses du fonds de concours
 
@@ -563,7 +538,6 @@ Source : DGS, rapport de fin de gestion au 31 décembre 2020.
 La répartition des dépenses réalisées sur le fonds de concours évolue en 2021. Les achats de matériel médical n’en représentent plus que 6%, celles destinées aux systèmes d’information et aux numéros verts prenant une part prépondérante.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : évolution des dépenses du fonds de concours (en M€)
 
@@ -596,7 +570,6 @@ Le ministère a mis fin aux acquisitions de produits de santé et de dispositifs
 [^9]: 9 Cour des comptes, Les dépenses publiques pendant la crise et le bilan opérationnel de leur utilisation, juillet 2021, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTÉ 29 -->
 
 Le choix a été fait d’imputer sur le fonds de concours les surcoûts supportés par l’agence de santé de Wallis-et-Futuna, pour un montant de 4 M€. Ces dépenses ont essentiellement couvert le coût de l’hébergement au titre des confinements successifs imposé à tout passager souhaitant se rendre sur ce territoire (à l’arrivée, en sas hôtelier à Wallis-et-Futuna, puis, à partir de mi-novembre 2021, également un premier confinement avant le départ, en sas hôtelier en Nouvelle-Calédonie). De nouvelles dépenses auraient vocation à être portées par la dotation à cette agence.
 
@@ -611,7 +584,6 @@ En 2021, l’État a prélevé dans les stocks de vaccins de Santé publique Fra
 En procédant ainsi, une contraction a été réalisée entre les recettes et les dépenses publiques. De ce fait, cette dépense, que l’État aurait pu porter dans la mission « Aide publique au développement » n’apparaît dans aucun programme budgétaire au titre des dépenses de l’État.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le fonds de concours a été prolongé jusqu’en 2022. Cependant, au regard de la tendance décroissante des dépenses réalisées en réaction à l’urgence sanitaire, il apparaît désormais nécessaire de le mettre en extinction au terme de cet exercice. À cette fin, il importe de procéder à la répartition de l’imputation des dépenses résiduelles appelées à perdurer et de procéder à l’arrêt progressif des autres dépenses, avant la fin de la programmation 2023.
 
@@ -624,7 +596,6 @@ Hors dépenses imputées sur le fonds de concours, la mission Santé présente u
 [^10]: 10 Elles consistent notamment en des dépenses d’actions juridiques et contentieuses, en subventions à des organismes contrôlés par l’État (hors SCSP), et en certains marchés.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SANTÉ 31 -->
 
 <!-- tableau id=p031-t198 pages=31 -->
 - **Titre** : Tableau n° 8 : répartition par type des dépenses de la mission Santé en CP (en M€, et en pourcentage du total), hors fonds de concours
@@ -659,7 +630,6 @@ Hors dépenses imputées sur le fonds de concours, la mission Santé présente u
 Les dépenses hors fonds de concours du programme 204 ont augmenté de 43 M€. Cette variation trouve notamment sa source dans l’augmentation des dépenses d’intervention, dont d’indemnisation des victimes de la Dépakine, le financement complémentaire, non prévu dans la programmation, de 10 M€ au titre de l’académie OMS de Lyon11, et une mesure exceptionnelle de 3 M€, s’inscrivant dans le plan de relance, et destinée à l’apprentissage dans la fonction publique hospitalière. Les subventions pour charges de service public à destination des opérateurs connaissent une légère augmentation, d’un peu moins 11 Ce financement complémentaire est assuré conjointement par le programme 204 et les programmes 209 « Solidarité avec les pays en développement » et 150 « Formations supérieures et recherche universitaire », deux transferts ayant été opérés à partir de ces deux derniers programmes, pour des montants de 4,9 M€ en AE et 3,3 M€ en CP chacun.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 de 2 M€. Les dépenses réalisées au profit de l’agence de santé de Wallis-et-Futuna ont augmenté, passant de 42,8 M€ à 46,7 M€. Toutefois, l’engagement des crédits accordés au titre du Ségur de la santé, certes prévus pour être employés sur plusieurs exercices, apparaît très faible, à hauteur de 1,5 M€ pour une dotation initiale de 45 M€.
 
@@ -684,7 +654,6 @@ Cette mesure exceptionnelle mise à part, les crédits du programme 204 apparais
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTÉ 33 -->
 
 <!-- tableau id=p033-t198 pages=33 -->
 - **Titre** : Tableau n° 11 : évolution des dépenses de fonctionnement du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
@@ -716,7 +685,6 @@ Cette mesure exceptionnelle mise à part, les crédits du programme 204 apparais
 La hausse de 66 M€ des dépenses du programme 183 entraîne l’essentiel de l’augmentation des dépenses d’intervention de la mission. Cette hausse résulte d’une forte augmentation du nombre de bénéficiaires de l’AME de droit commun en 2020, qui se traduit par un rebond de la consommation des médicaments (+20 % de consommants après -8 % en 2020) et par une hausse de près de 20 % des soins de ville (correspondant à +23 % de consommants après -8 % en 2020). Les prestations hospitalières progressent de 4,8 %, du fait de la garantie de financement des hôpitaux et des revalorisations du Ségur de la santé. Les dynamiques peu corrélées de ces trois ensembles restent néanmoins insuffisamment documentées et expliquées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t190 pages=34 -->
 - **Titre** : Tableau n° 13 : évolution des dépenses d’intervention - P183 (CP, en M€)
@@ -740,7 +708,6 @@ Le nombre de bénéficiaires a connu une forte hausse en 2020 : +48 353 selon le
 Sur le premier semestre de 2021, l’évolution des bénéficiaires de l’AME de droit commun stagne : -0,5 % par rapport au quatrième trimestre 2020. Les prolongations de droits, décidées lors de la deuxième vague épidémique en application du II de l'article 4 de l'ordonnance n°2020-1553 du 9 décembre 2020 ont concerné 96 669 bénéficiaires dont les droits expiraient entre le 30 octobre 2020 et le 16 février 2021. Par ailleurs, l'obligation de dépôt physique des primo-demandes en CPAM a été suspendue jusqu'au 1er juin 2021, ce qui peut avoir eu une influence sur la hausse des bénéficiaires.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SANTÉ 35 -->
 
 ###### Graphique n° 6 : évolution des bénéficiaires de l’AME de droit commun
 
@@ -753,7 +720,6 @@ Les dépenses en médicaments, qui avaient connu une baisse importante en 2020 (
 Source : CNAM, Note : les données sont présentées en année complète mobile (ACM) pour corriger des variations saisonnières
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les dépenses pour les autres soins de ville, qui avaient moins baissé en 2020 (- 6,3 %) connaissent un rattrapage beaucoup plus dynamique pour retrouver le niveau pré-crise dès le deuxième trimestre 2021 (+19,6 % en 2021).
 
@@ -764,7 +730,6 @@ Source : CNAM, Note : les données sont présentées en année complète mobile 
 Les dépenses en prestations hospitalières ont moins baissé en 2020 (-2,7 %), en raison de l’application de la garantie de financement sur une partie des dépenses d’AME (la partie GHS du champ MCO pour l’hôpital public, la partie HAD pour la partie clinique privée), garantissant ainsi le niveau minimal entre l’activité réelle et les recettes de 2019 augmentées des tarifs. En 2021, les dépenses en prestations hospitalières augmentent de 4,8 %, alors même que les facteurs à la hausse pourraient être plus significatifs : une hausse de 9% des consommants après une baisse de 12 % en 2020, et une hausse des tarifs à la suite du Ségur de la Santé, dont la moyenne est de 7,5 % en 2021 pour le secteur public et de 6,5 % pour le secteur privé. La DSS estime l’impact du Ségur de la santé sur l’AME à environ 40 M€. L’effet haussier de ces deux facteurs est probablement estompé par l’application de la garantie de financement. Cette estimation devra être affinée lorsque l’impact de la garantie de financement sur certaines prestations hospitalières sera connu.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTÉ 37 -->
 
 ###### Graphique n° 9 : évolution des dépenses totales en prestations hospitalières
 
@@ -781,7 +746,6 @@ L’arrêté du 6 mai 2020 relatif à la garantie de financement des établissem
 [^12]: 12 Ordonnance n° 2020-309 du 25 mars 2020 relative à la garantie de financement des établissements de santé et aux régimes complémentaires obligatoires de sécurité sociale. 13 Ordonnance n° 2020-1553 du 9 décembre 2020 prolongeant, rétablissant ou adaptant diverses dispositions sociales pour faire face à l'épidémie de covid-19, arrêté du 13 avril 2021 relatif à la garantie de financement des établissements de santé pour faire face à l'épidémie du covid-19 pour l'année 2021, à jour de sa modification du 17 août 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 À ce titre, les facturations mensuelles que la Cnam adresse à l’État au titre de l’AME tiennent compte de la garantie de financement. Ce mécanisme maintient le niveau des dépenses de prestations hospitalières, a minima, à l’égal de celui de 2019, augmenté de 7,5 % au titre du Ségur de la santé (6,5 % dans le secteur privé).
 
@@ -798,7 +762,6 @@ L’ensemble de ces constats, notamment l’effet de la garantie de financement,
 Les dépenses d’AME de droit commun sont réalisées dans le cadre d’une convention qui prévoit par avance les sommes que le programme 183 verse à la Cnam en plusieurs virements annuels. Exécutées à hauteur de 923 M€, elles ont permis de couvrir plus que l’ensemble des facturations émises à ce titre par la Cnam, dont le total atteint 909,5 M€. La créance de l’État à l’égard de l’Assurance maladie s’accroît donc de 13,5 M€ pour atteindre 27,1 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SANTÉ 39 -->
 
 <!-- tableau id=p039-t198 pages=39 -->
 - **Titre** : Tableau n° 14 : évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
@@ -825,7 +788,6 @@ Le programme 183 ne présentait quant à lui aucune charge à payer à l’issue
 Les reste à payer ont augmenté, passant de 33 M€ au 31 décembre 2020 à 43 M€ au 31 décembre 2021. Cette hausse s’explique par l’expression par le préfet du Rhône d’un besoin de financement complémentaire pour tenir les délais de construction de l’académie de l’organisation mondiale de la santé
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 (OMS) à Lyon au cours de l’exercice. 14,7 M€ supplémentaires ont ainsi été engagés en 2021, dont 10 M€ payés la même année. Ce règlement imprévu a nécessité un redéploiement de crédit au sein du programme et des virements en provenances des programmes les programmes 209 « Solidarité avec les pays en développement » et 150 « Formations supérieures et recherche universitaire ».
 
@@ -851,7 +813,6 @@ Bien que l’exécution des travaux de relocalisation du Centre international de
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SANTÉ 41 -->
 
 #### C - Des facteurs de risque en dépenses pour les exercices futurs
 
@@ -864,7 +825,6 @@ L’indemnisation des victimes de la Dépakine s’est accélérée en 2021, à 
 Concernant l’AME, après une évolution constatée de 7,12 % en 2021, le PLF 2022 prévoit une nouvelle augmentation de la dépense de 8,56 % à 1 078 M€. La dépense d’AME de droit commun s’élèverait à 1 008 M€. Cette prévision intègre l’impact en année pleine de la mesure de réduction du maintien de droit de l’assurance maladie d’un an à six mois pour les assurés dont le titre de séjour a expiré, ainsi qu’une évolution spontanée de la dépense qui poursuit l’évolution tendancielle observée avant 2020 - notamment sur les prestations hospitalières - en ligne avec la hausse des tarifs qui découle du Ségur de la Santé : +7,5 % en moyenne pour les hôpitaux publics et privés à but non lucratif et +6,4 % pour les cliniques privées à but lucratif. La garantie de financement des établissements de santé est reconduite pour les 6 premiers mois de 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : Dépenses d’AME dont soins urgents 2017-2022 (M€)
 
@@ -875,7 +835,6 @@ Source : Cour des comptes. 2017 à 2021 : dépense exécutée. 2022 : dépense p
 Selon le rapport sur l’impact environnemental du budget de l’État annexé au PLF 2021, l’impact environnemental des dépenses attachées à la mission « Santé » est neutre pour 99% des crédits de la mission, incluant les dépenses fiscales. Seuls 26,2 M€ sont cotés avec impact favorable. Ils portent sur le plan d’action interministériel amiante, la stratégie nationale contre les perturbateurs endocriniens ou le financement d’études sur les expositions aux pesticides.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SANTÉ 43 -->
 
 # Chapitre II
 
@@ -896,7 +855,6 @@ La SCSP de l’Institut national du cancer (INCa) a fait l’objet d’une prév
 L’année 2021 marque le début de la mise en œuvre par l’INCa de la stratégie décennale de lutte contre le cancer. Dans ce contexte, les dépenses de l’opérateur sont en augmentation, sans pour autant atteindre le niveau 14 Dans un référé du 8 octobre 2013, la Cour des comptes avait recommandé la désignation d’un ministère « chef de file » parmi les 5 ministères qui exercent la cotutelle.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 initialement prévu, plusieurs projets liés au démarrage de la stratégie décennale ayant été reportés à 2022. Les dépenses réalisées sont passées de 94 M€ en 2020 à 109 M€ en 2021 (pour une prévision initiale de 112 M€) selon des chiffres encore provisoires, soit une augmentation de 16%. Le fonds de roulement de l’opérateur s’établit à plus de quatre mois de fonctionnement courant. Le détail exact de l’exécution du budget de l’opérateur ne sera connu qu’au printemps 2022, lors du vote de son compte financier.
 
@@ -926,7 +884,6 @@ L’INCa devait connaître en 2021 une nouvelle réduction des emplois sous plaf
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SANTÉ 45 -->
 
 ## II - Une structure de la dépense stabilisée
 
@@ -974,7 +931,6 @@ Source : Chorus, PAP, RAP.
 L’analyse de la dépense totale, recouvrant la dépense budgétaire, la dépense fiscale ainsi que la dépense des opérateurs financée par des ressources autres que les crédits budgétaires de la mission Santé (taxes affectées, ressources propres et autres concours financiers), montre en 2021 le prolongement de la tendance apparue en 2020, rétroactivement pour 2018 et 2019, avec le maintien de la primauté des dépenses budgétaires, y compris hors fonds de concours.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t202 pages=46 -->
 - **Titre** : Tableau n° 18 : montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2021
@@ -1049,7 +1005,6 @@ MISSION SANTÉ
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ## III - Des dépenses fiscales dont la pertinence n’a pas été assez évaluée dans la période récente
 
@@ -1095,7 +1050,6 @@ Les résultats 2020 des indicateurs de performance, publiés dans le PAP 2022, t
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les indicateurs de performance de la mission n’ont pas fait l’objet d’évolutions majeures en 2021. À l’exception des indicateurs de politique de prévention du P204, ils continuent de porter de manière prépondérante sur la gestion et les moyens. Ils ne permettent donc d’apprécier que partiellement l’efficacité des politiques publiques portées par la mission et la pertinence des moyens financiers qui leur sont affectés.
 
@@ -1116,7 +1070,6 @@ MISSION SANTÉ
 Annexe n° 1 liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB ....................... 54 Annexe n° 2 suivi des recommandations formulées au titre de l’exécution budgétaire 2021 ..................................................................... 55
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

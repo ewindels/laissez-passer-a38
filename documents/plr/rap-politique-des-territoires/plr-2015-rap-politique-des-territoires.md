@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Politique des territoires
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -131,7 +128,6 @@ Le Commissariat général à l’égalité des territoires (CGET) a été créé
 - Développer un partenariat construit entre les collectivités territoriales et l’État. Le CGET coordonne l’intervention des acteurs ministériels centraux et locaux et assure l’élaboration des contrats de plan et des contrats de ville. Il anime, pilote et appuie le réseau de l’État, les réseaux professionnels, les têtes de réseau associatives, les partenaires institutionnels, les réseaux territoriaux (réseau rural, urbain, littoral, de montagne, etc.) en coordination avec les élus et les collectivités. Il coordonne la gestion des fonds européens et co-préside avec le secrétariat général des affaires européennes (SGAE) le comité État-Régions. En lien avec les collectivités et leurs représentants, le CGET est également résolu à accroître la participation des citoyens à l’élaboration et au suivi de la politique publique d’égalité des territoires, par le développement des initiatives citoyennes et la mise en place des conseils citoyens. Ainsi, chaque contrat de ville et projet de renouvellement urbain est conçu et piloté en associant les citoyens concernés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Politique des territoires Mission 9 -->
 
 Service du Premier ministre à vocation interministérielle, le CGET, en lien avec les ministères concernés, notamment les ministères en charge de la ville et de l’aménagement du territoire, intervient sur des thématiques concrètes à fort enjeu pour les citoyens des territoires :
 
@@ -162,7 +158,6 @@ Outre la politique contractuelle, le CGET développe des dispositifs d’interve
 - au titre de son action pour le renforcement du développement économique des territoires, le CGET gère la prime d’aménagement du territoire (PAT) favorisant l’attractivité des territoires en assurant la localisation ou le maintien de projets industriels, de services ou de recherche et de développement dans les zones les plus éprouvées du territoire. À ce même titre, le CGET coordonne, avec le ministère de la défense, la politique d’accompagnement territorial du redéploiement des armées à travers des mesures de redynamisation des sites, afin de soutenir l’activité économique de ces territoires, marqués par la redéfinition de la carte militaire ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 - au titre de son action pour la redynamisation des territoires ruraux, le CGET s’attelle à garantir une couverture du territoire par les services publics et les services collectifs. Le CGET accompagne ainsi les territoires vers la constitution de maisons de services au public (MSAP) créées dans les zones rurales, ou urbaines éloignées, pour assurer l’accès des populations aux services au public, qu’ils soient assurés par l’État, les collectivités ou des opérateurs de services. L’objectif est d’améliorer l’accessibilité et la qualité des services pour chaque citoyen ;
 
@@ -179,7 +174,6 @@ Les missions du CGET s’articulent autour des trois directions qui le composent
 - la direction du développement des capacités des territoires qui élabore les politiques, les actions et les programmes d’appui aux territoires à enjeux et fragiles, notamment les espaces ruraux, de montagne, littoraux et périurbains et veille au respect de l’égalité des territoires dans les politiques de développement des villes et des métropoles. Elle veille également à la coordination des politiques sectorielles tendant à renforcer la cohésion, l’attractivité et la compétitivité des territoires et à favoriser leur transition écologique et énergétique, et propose toute mesure de nature à concourir à la réalisation de ces objectifs. Elle assure la coordination et le suivi des politiques d’implantation territoriale des administrations et établissements publics de l’État. Elle participe, au plan interministériel, aux actions d’anticipation et d’accompagnement des mutations économiques et des restructurations et à la revitalisation des territoires, notamment en matière d’emploi et contribue au renforcement des réseaux territoriaux d’innovation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Politique des territoires Mission 11 -->
 
 ### LE PROGRAMME 162 « INTERVENTIONS TERRITORIALES DE L’ÉTAT » (PITE)
 
@@ -206,7 +200,6 @@ Malgré les efforts engagés par tous ceux qui agissent auprès des habitants de
 L’indicateur de mission présenté ci-dessous et portant sur le rapport entre le revenu fiscal moyen par unité de consommation des quartiers prioritaires de la politique de la ville (QPV) et celui de leurs agglomérations, a vocation à mesurer l’évolution de la situation sociale relative des QPV. Sa réalisation 2015, issue du fichier localisé social et fiscal de l’Insee ne pourra être renseignée que postérieurement au RAP. La réalisation 2014 (47,4%) reste quant à elle stable par rapport à l’année 2013. En s’inscrivant dans une géographie prioritaire resserrée et unique, la réforme introduite par la loi du 21 février 2014 de programmation pour la ville et la cohésion urbaine doit ainsi permettre de concentrer les moyens publics sur les territoires les plus en difficulté. Les dispositifs budgétaires et fiscaux développés dans le cadre de la politique de la ville toucheront ainsi leur cœur de cible, à savoir les habitants des quartiers prioritaires dans leurs périmètres tels que redéfinis autour du critère de revenu médian des ménages. Dans ces conditions une évolution positive de l’indicateur est envisagée, le rapport ayant vocation à dépasser les 50 % à l’horizon 2017.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 S'inscrivant dans une géographie prioritaire resserrée et unique, la réforme introduite par la loi du 21 février 2014 de programmation pour la ville et la cohésion urbaine doit ainsi permettre de concentrer les moyens publics sur les territoires les plus en difficulté. Les dispositifs budgétaires et fiscaux développés dans le cadre de la politique de la ville toucheront ainsi leur cœur de cible, à savoir les habitants des quartiers prioritaires dans leurs périmètres tels que redéfinis autour du critère de revenu médian des ménages.
 
@@ -225,7 +218,6 @@ Pour 2017, le gouvernement présente une cible en stabilisation de la prévision
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Politique des territoires Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -265,7 +257,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique des territoires Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -303,7 +294,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Politique des territoires Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -354,7 +344,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique des territoires Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ## ANALYSE DES COÛTS
 
@@ -373,7 +362,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 À l'issue des ventilations en comptabilité d'analyse des coûts, les dépenses complètes de la mission « Politique des territoires », hors programme 162 « Interventions territoriales de l'État », s’établissent à 703,5 M€ pour 2015. Elles représentent un accroissement de 6,4 % par rapport aux dépenses directes de la mission. Cette évolution résulte des déversements positifs depuis d'autres missions du budget général de l’État. Par ailleurs, les dépenses sont affectées au sein même de la mission par des déversements internes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Politique des territoires Mission 17 -->
 
 S'agissant du programme 112, les dépenses complètes des actions sont impactées en analyse des coûts de la manière suivante :
 
@@ -400,7 +388,6 @@ S'agissant du programme 147, les déversements extérieurs au bénéfice du prog
 Les modalités de déversement en CAC employées en LFI ont été conservées.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique des territoires Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -417,7 +404,6 @@ Concernant le programme 112 « Impulsion et coordination de la politique d’am�
 - d’un déversement entrant inférieur aux prévisions en LFI de -5,1 M€. Le déversement assuré au titre de l’exécution 2015 s’élève à 5,3 M€ répartis entre 3,9 M€ de titre 2 et 1,4 M€ de hors titre 2.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Politique des territoires Mission 19 -->
 
 - S’agissant de l’action 02, l’exécution complète s’établit à 155,6 M€. La consommation a été corrigée de 0,1 M€ portant l’écart à la prévision 2015 à 20 M€. Cet écart provient :
 
@@ -460,7 +446,6 @@ En ce qui concerne le programme 147 « Politique de la ville » :
 - de déversements entrants inférieurs aux prévisions en LFI de -1,2 M€. Le déversement assuré au titre de l’exécution 2015 s’élève à 35,4 M€, dont 0,1 M€ de titre 2 en provenance du programme 112, 0,1 M€ de hors titre 2 en provenance des programmes 112 et 147, 34,8 M€ de hors titre 2 en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » et 0,4 M€ de hors titre 2 en provenance du programme 135 « Urbanisme, territoires et amélioration de l'habitat ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique des territoires Mission ANALYSE DES COÛTS PLR 2015 -->
 
 <!-- tableau id=p020-t211 pages=20 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -499,7 +484,6 @@ En ce qui concerne le programme 147 « Politique de la ville » :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Politique des territoires Mission 21 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -529,7 +513,6 @@ Les dépenses d’investissement, qui ont un impact budgétaire mais qui ne trad
 Enfin, le rattachement des charges à l’exercice explique l’écart restant entre coûts et dépenses directes. Les charges à payer 2015 ont diminué de plus de 12 M€ au niveau de la mission par rapport aux charges à payer 2014 (diminution de 15 M€ au titre du seul  programme 147). Les charges à payer 2015 doivent être ajoutées aux dépenses directes 2015 pour obtenir le montant des coûts directs. Les charges à payer 2014 à l’inverse doivent être retranchées.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 112 -->
 
 # Impulsion et coordination de la politique d'aménagement du territoire
 
@@ -548,7 +531,6 @@ Enfin, le rattachement des charges à l’exercice explique l’écart restant e
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -573,7 +555,6 @@ Les leviers financiers d’action dont dispose le CGET pour mettre en œuvre la 
 La commissaire générale a l’égalité des territoires est responsable du programme. Elle dispose des moyens de fonctionnement logés sur le programme 112 et de l’ensemble des crédits d’intervention du CGET dont une partie réside au sein du programme 112 (le reste relevant du programme 147). Pour la mise en œuvre du programme au plan territorial, elle s’appuie sur l’action des préfets de région et de département, des secrétaires généraux pour les affaires régionales (SGAR) et des commissaires au développement, à l’aménagement et à la promotion des massifs. Les préfets de région sont les responsables des budgets opérationnels de programme (BOP). La commissaire générale à l’égalité des territoires est quant à elle responsable du BOP central, sur lequel sont notamment gérés les crédits de fonctionnement et une partie des crédits d’intervention relevant du Fonds national d’aménagement et de développement du territoire (FNADT).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 25 -->
 
 Dans le cadre de son action interministérielle, le programme contribue à la définition et à la mise en œuvre des politiques contractuelles de l’État, notamment l’achèvement des contrats de projets 2007-2014 et la mise en œuvre des contrats de plan 2015-2020. À cet effet, le CGET développe un partenariat étroit avec les collectivités territoriales, en particulier avec les conseils régionaux. Le CGET définit et suit également les politiques européennes de cohésion économique et sociale impliquant des contacts réguliers avec les institutions communautaires, en particulier la Commission européenne. Pour ces deux domaines, il pilote et coordonne l’attribution des crédits relatifs à ces politiques en relation avec les ministères impliqués.
 
@@ -590,7 +571,6 @@ La mesure 15 du Comité interministériel aux ruralités du 14 septembre 2015 es
 Enfin, le CGET s’est attaché à poursuivre le financement des pôles d’excellence rurale (PER) labellisés en 2010 et 2011, grâce aux moyens prévus pour le paiement des subventions attribuées au cours des années précédentes. Au titre de la deuxième génération, 263 projets ont été labellisés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 - Desservir 100 % de la population en services de télécommunication fixe et mobile, et faire du numérique une opportunité pour les territoires les plus fragiles
 
@@ -615,7 +595,6 @@ La programmation 2007-2014 des anciens contrats de projets État-région s’est
 L’année 2015 a été consacrée à la finalisation des contrats de plan État-région (CPER) 2015-2020. Pour répondre aux enjeux des années à venir en matière d’égalité des territoires et accompagner la réforme de l’organisation territoriale de la France, les CPER sont modernisés dans leur mise en œuvre et financés à hauteur de 12,7 milliards d’euros par l’État et ses agences, tout en mobilisant également des crédits issus de grands opérateurs tels que l’Agence nationale pour la rénovation urbaine, Voies navigables de France, les organismes de recherche sous tutelle du ministère de l’enseignement supérieur et de la recherche ou encore des crédits issus du PIA au titre de l’expérimentation des partenariats régionaux d’innovation. À cette contribution de l’État, viendront s’ajouter 15 milliards d’euros apportés par les régions, soit un effort collectif à 28 milliards d’euros. La nouvelle génération de CPER porte ainsi une ambition de mise en cohérence de l’action publique, au profit des citoyens et des territoires, au-delà de la stricte négociation financière d’une enveloppe pluriannuelle contractualisée. La dimension stratégique des CPER est fortement accrue par rapport à la génération 2007-2014 par une coordination des différents dispositifs territoriaux et une concertation plus poussée avec l’ensemble des collectivités infrarégionales, afin de tenir compte de la diversité des situations territoriales.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 27 -->
 
 En outre, l’année 2015 a été la seconde année de programmation des programmes européens pour la période 2014-2020 (environ 14,5 milliards d’euros de FEDER-FSE hors coopération territoriale européenne sur la période). Le CGET, en tant qu’autorité de coordination interfonds en France, s’assure de la cohérence entre les programmes opérationnels et l’accord de partenariat (adopté par la Commission européenne le 8 août 2014) fixant la stratégie nationale d’intervention des fonds européens en France pendant la période et coordonne la mise en place des instruments essentiels à leur fonctionnement, en particulier la refonte du système d’information interministériel et partenarial dédié à la gestion de ces fonds. Tous les programmes français, soit 83 au total, étaient adoptés par la Commission européenne au 31 décembre 2015 et la programmation effective des premiers projets a pu démarrer dans le courant de l’année avec la mise en place des comités de suivi et le lancement des premiers appels à projets. La mise en œuvre d’actions soutenues par les fonds structurels et d’investissement européens est d’ores et déjà effective et le retard dû à la validation assez tardive de certains programmes est en cours de résorption.
 
@@ -636,7 +615,6 @@ La création et la mise en œuvre des politiques de clusters a permis le renforc
 La politique des pôles de compétitivité a été élaborée comme « une nouvelle stratégie industrielle et territoriale » pour reprendre les propos du CIADT de 2005. Cette politique a été construite au croisement des problématiques relatives à la désindustrialisation, liée à l’essor de la mondialisation, et aux mutations qui en découlent sur les territoires. La politique des pôles de compétitivité correspond donc à une stratégie offensive par rapport à la mondialisation. Elle positionne les territoires comme une source de création de valeur et de compétitivité, un « input » de l’activité économique, et non pas comme un simple support à l’activité économique.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 - Le soutien à l’attractivité industrielle des territoires
 
@@ -661,7 +639,6 @@ Le dispositif se matérialise par la signature de contrats entre l’État et le
 L'observatoire des territoires est chargé de rassembler, d'analyser et de diffuser les données relatives aux dynamiques et aux disparités territoriales. Il est chargé en particulier d'assurer la collecte et la diffusion des données localisées relatives aux politiques menées dans le champ de l'aménagement du territoire, notamment le suivi des zonages de politiques publiques territoriales. L’observatoire des territoires constitue le lieu de synthèse et de mise en perspective des informations, de plus en plus nombreuses, qui sont produites sur les territoires par les services de l’État, les collectivités territoriales et les organismes d’étude et de recherche. Ces analyses et ces outils, résultats d’un travail réalisé dans un cadre interministériel, visent à partager et à mutualiser les connaissances et les enjeux de politiques publiques d’aménagement des territoires. L’observatoire réalise deux produits phares : un rapport remis au Parlement et un site Internet, régulièrement enrichi et actualisé.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire RAPPORT ANNUEL DE PERFORMANCES Programme n° 112 29 -->
 
 - Le programme de prospective et d’études du CGET
 
@@ -694,7 +671,6 @@ L’objectif de ce programme est d’améliorer l’efficacité des services tou
 ### INDICATEUR 2.2 Réduction du temps d'accès des usagers à une maison de services au public
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -738,7 +714,6 @@ Modalité de calcul: Écart entre le taux de création de nouvelles entreprises 
 [^2]: 2 nd sous indicateur : rapport entre le montant total des investissements réalisés par les entreprises primées (numérateur) et le montant total des engagements effectués par le CGET (dénominateur).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -761,7 +736,6 @@ En outre, la diminution du montant total des investissements prévus entre les d
 L’indicateur 1.2 vise à mettre en évidence la pertinence des zones prioritaires en vue d’y favoriser la création d’entreprises là où le tissu économique et social est particulièrement dégradé. En 2015, l’écart du taux de création d’entreprises dans les zones d’aménagement prioritaires du territoire par rapport au taux national se conforme aux prévisions actualisées pour le PAP 2015 soit -1,2 point. La stagnation des résultats traduit les effets plus accentués du contexte économique général, qui tarde à se redresser, notamment dans les zones prioritaires, par définition plus fragiles.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 2
 
@@ -806,7 +780,6 @@ Modalité de calcul : Le périmètre retenu porte sur la population des communes
 En 2015, l’information sur les agences de plein exercice des opérateurs nationaux n’est pas complète. L’indicateur sera enrichi dès que possible par les données de présence des agences de plein exercice (ce qui est en cours pour Pôle Emploi, la CNAF, la CNAM, la CNAV et la CCMSA) afin de rendre compte du maillage complet et mesurer l’accessibilité des services au public pour l’ensemble de la population sur le territoire national.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -827,7 +800,6 @@ Le deuxième sous-indicateur relatif a l’accessibilité des MSAP à plus de 30
 Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesurer le contenu et la diversité de l’offre de services délivrée aux usagers. En 2015,selon les informations disponibles pour 391 MSAP, 39 % d’entre elles ont pour partenaires 7 opérateurs ou plus.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -870,7 +842,6 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 35 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -905,7 +876,6 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -946,7 +916,6 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -988,7 +957,6 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p038-t138 pages=38 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -1036,7 +1004,6 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 39 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1071,15 +1038,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 41 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 39 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 41 -->
 
 <!-- tableau id=p041-t532 pages=41-42 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -1094,15 +1058,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 41 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1147,7 +1108,6 @@ Ces amendements ont été motivés par les justifications suivantes :
 - l’inscription de 122 000 € en AE et CP en provenance de la réserve parlementaire des deux chambres.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1190,7 +1150,6 @@ Ce virement correspond au remboursement par le programme 147 « Politique de la 
 Ce décret visait à assurer le financement en urgence des mesures du plan pluriannuel de lutte contre le terrorisme qui ont été mises en œuvre en 2015. Ces crédits ont été impactés sur les dispositifs des études (-0,4 M€ en AE et CP), de la PAT (-3 M€ en AE et CP) et des CPER (-0,6 M€ en AE et CP).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 45 -->
 
 - Décret n° 2015-639 du 9 juin 2015 portant annulation de crédits : -5 M € en AE et -7 M en CP dont 0,75 M€ en titre 2 (AE=CP)
 
@@ -1231,7 +1190,6 @@ En outre, l’exercice 2015 a vu la création de trois nouveaux fonds de concour
 Les crédits de titre 2 ont subi une mise en réserve de 0,5 % des crédits et les crédits de hors titre 2 de 8 %. Par ailleurs, la dotation relative à la subvention pour charges de service public de Business France a bénéficié d’une mise en réserve réduite s’agissant des crédits de hors titre 2 conformément aux modalités de détermination des contributions aux opérateurs. La répartition a été assurée proportionnellement aux poids des crédits votés sur chaque dispositif. Ainsi la réserve de précaution s’est élevée à 15 012 404 € en AE et 18 856 679 € en CP hors titre 2.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 La réserve de précaution a évolué sous l’effet d’une mesure de surgel avant la mise en place du schéma de fin de gestion à hauteur de 4 M€ au titre de la maîtrise des dépenses de l’État et afin de garantir la bonne exécution des mesures nouvelles annoncées au début de l’exercice 2015.
 
@@ -1272,7 +1230,6 @@ Pour 2015, la loi de finances initiale a fixé le plafond d’emplois du program
 La consommation du plafond d'emplois en 2015 a été de 288,8 ETPT. Il convient de relever que l'exécution du plafond d’emplois renseignée à 288,8 ETPT dans le tableau ci-dessus est différente de 2,8 ETPT de la consommation indiquée par Chorus. Cet écart est le résultat des décalages cumulés sur l’année entre les dates de prises de fonction des agents et celles de prise en charge au niveau de la paie.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 47 -->
 
 Les crédits du titre 2 ont été consommés à hauteur de 20 755 126 € (18 210 674 € pour les dépenses hors CAS et 2 544 452 € pour le CAS) sur un total de crédits disponibles de 22 612 737 €, soit un taux de consommation de 91,8 %. Le montant figurant sur la colonne « réalisation 2015 » prend en compte l'ensemble des dépenses de personnel hormis les contributions au CAS Pensions (2 544 452 €), les dépenses hors PSOP d'un montant de 318 007 € (remboursement de mises à disposition et action sociale) et les dépenses de collaboration (329 575 €).
 
@@ -1323,7 +1280,6 @@ Entrées réalisées en 2015 Au cours de l'année 2015, 56 agents ont rejoint la
 L’ensemble des effectifs du CGET est positionné en administration centrale. Le nombre d'ETP présents au 31 décembre 2015 est de 286,4.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1386,7 +1342,6 @@ Le montant de la contribution de l'employeur au CAS pension a été de 2 544 453
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 49 -->
 
 Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en millions d’euros)
 
@@ -1437,7 +1392,6 @@ Les principaux facteurs d’évolution de la masse salariale prennent en compte 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1490,7 +1444,6 @@ L’année 2015 a représenté la première année d’exécution des engagement
 En 2015, les AE consommées pour les engagements du CPER représentent 52 % du montant total des AE exécutées sur le programme 112 et correspondent à la nouvelle génération des contrats de plan État-région 2015-2020.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 51 -->
 
 En ce qui concerne les CP, le montant total affecté aux CPER représente plus de 44 % des crédits consommés sur le programme en 2015. En 2015, 93,7 M€ ont été consacrés au financement des restes à payer de la génération 2007-2014 des CPER. Au 31 décembre 2015, les restes à payer issus de cette génération sont évalués à 133,9 M€.
 
@@ -1516,7 +1469,6 @@ Le dynamisme des consommations en AE et CP en 2015, au regard des dotations pré
 Le montant inscrit au titre des subventions pour charges de service public dans le tableau de subvention aux opérateurs ci-dessus (7 268 k€ en AE et 6 606 k€ en CP) diffère du montant figurant dans Chorus pour la catégorie 32 (9 681 k€ en AE et 7 733 k€ en CP) en raison d’erreurs d’imputation en cours d’année, detaillées dans le cadre de la justification des crédits action par action.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p052-t161 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1552,7 +1504,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 53 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1579,7 +1530,6 @@ Les principaux postes de dépenses concernés par des restes à payer au 31 déc
 - CPER : 218,5 M€. Ils correspondent essentiellement à des projets d’investissements portés par les collectivités territoriales et des établissements de coopération intercommunale, dont les échéanciers de paiement s’étendent sur une durée d’environ 5 ans ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - FNADT hors CPER : 62,9 M€. Les projets d’investissements au titre du FNADT hors CPER sont portés sur une période moyenne de 5 ans ;
 
@@ -1588,7 +1538,6 @@ Les principaux postes de dépenses concernés par des restes à payer au 31 déc
 Plus de 36 % de ces restes à payer sont programmés pour être liquidés durant l’exercice 2016, soit une prévision de paiements en 2016 sur engagements 2015 et antérieurs de 167,1 M€. Ces paiements 2016 sur engagements antérieurs devraient à titre principal se rapporter, en programmation budgétaire initiale, au dispositif des pôles d’excellence rurale, aux engagements contractés dans le cadre des CPER 2007-2014, aux restructurations de sites de défense, ainsi qu’à la prime d’aménagement du territoire.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1627,7 +1576,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 Les crédits affichés s’élèvent à 7 780 701 € en AE et 7 236 707 € en CP. Ces montants intègrent des retraits d’engagements réalisés en 2015 sur les années antérieures pour un montant de 26 423 € (à ajouter en AE). À cela s’ajoutent 334 427 € en AE et 427 426 € en CP consommés sur les BOP régionaux et exécutés par erreur sur les dépenses de fonctionnement de l’action 01 (à minorer). La consommation réelle des crédits de fonctionnement de l’action 01 est donc de 7 472 697 € en AE et 6 809 281 € en CP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Expertises : Prime d’aménagement du territoire (0,20 M€ en AE et en CP)
 
@@ -1658,7 +1606,6 @@ Sur l’année 2015, ce sont 36 projets industriels qui ont été primés, repr�
 S’agissant des décaissements sur les engagements, la consommation résulte de modifications des comportements des entreprises primées dans la sollicitation des versements de la subvention. En effet, le versement d’une avance plafonnée à 40 % du montant de PAT attribué est désormais conditionné à l’investissement d’une somme correspondant à la quote-part de l’avance demandée. Ainsi, en 2015, 0,2 M€ ont été versés sur les primes attribuées au cours de ce même exercice, contre 2,8 M€ en 2014.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 57 -->
 
 Crédits contractualisés : contrats de projet État-régions (28,12 M€ en AE et 19,56 M€ en CP)
 
@@ -1705,7 +1652,6 @@ Subventions aux organismes œuvrant dans le domaine de l'aménagement du territo
 - l’animation du réseau des clusters : 0,05 M€ en AE et CP destinés à France Clusters ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - autres soutiens associatifs : 0,19 M€ en AE et CP au profit d'actions proposées par différents organismes en matière de développement de l’attractivité économique des territoires.
 
@@ -1744,7 +1690,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 Les crédits affichés s’élèvent à 2 881 304 € en AE et 2 010 679 € en CP. Ces montants résultent d’erreurs d’imputation, aucune dépense de fonctionnement n’ayant vocation à émarger sur l’action 02. Les crédits exécutés sur la catégorie 32 (subventions pour charges de service public) recouvrent des crédits d’intervention (titre 6) de l’action 02. Les dépenses de fonctionnement sont quant à elles essentiellement imputables à l’action 04 ou relèvent des crédits d'intervention de l'action.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 59 -->
 
 <!-- tableau id=p059-t150 pages=59 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1786,7 +1731,6 @@ Les crédits consacrés aux CPER de la génération 2007-2014 et relevant du dé
 - actions prévues dans les conventions inter-régionales concernant les sillons fluviaux : 0,86 M€ en AE et 1,79 M€ en CP. Ces crédits ont été mobilisés au profit des plans Seine, Garonne, Rhône, Lot et Loire ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - autres interventions relatives à l’accompagnement de la réforme territoriale, la valorisation des patrimoines locaux, la protection de l'environnement, le soutien aux associations, le développement urbain, etc. : 12,41 M€ en AE et 31,45 M€ en CP.
 
@@ -1809,7 +1753,6 @@ Subventions aux organismes œuvrant en faveur de l'aménagement du territoire (1
 Les partenaires du CGET, œuvrant en faveur de l’aménagement du territoire (accessibilité des services au public, politique de la montagne, gestion durable et solidaire des territoires, lien entre le rural et l’urbain, appui à l’ingénierie territoriale, etc.), se sont vus octroyer un financement de 1,76 M€ en AE et CP. Ces crédits ont permis de financer l’association Entreprises, Territoires et Développement (ETD) pour 1,2 M€ en AE et CP qui contribue étroitement aux politiques mises en œuvre par le CGET par la diffusion d’informations et la réalisation d’actions de suivi, d’analyse et d’évaluation, en direction des collectivités territoriales. Par ailleurs, 0,56 M€ en AE et CP ont été attribués à une douzaine d’autres entités, dans le cadre des thématiques citées précédemment.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 61 -->
 
 <!-- tableau id=p061-t162 pages=61 -->
 - **Titre** : ACTION N° 04 Instruments de pilotage et d'étude
@@ -1847,7 +1790,6 @@ En conséquence des ajustements précisés ci-dessus, la consommation réellemen
 Les crédits affichés s’élèvent à 8 771 686 € en AE et 11 139 256 € en CP. Ces montants intègrent des retraits d’engagements réalisés en 2015 sur les années antérieures pour un montant de 345 457 € (à ajouter). À cela s’ajoutent 43 748 € en AE et 15 938 € en CP consommés par erreur sur les autres actions du programme (à ajouter).La consommation réelle des crédits de fonctionnement de l’action 04 est donc de 9 160 891 € en AE et 11 155 194 € en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Dépenses de fonctionnement courant (3,69 M€ en AE et 3,60 M€ en CP)
 
@@ -1898,7 +1840,6 @@ Les études et évaluations menées en 2015 sur les crédits du programme 112 se
 Les dépenses ont concerné des thématiques de réflexion prospective d’utilisation de la connaissance publique et de sa déclinaison dans les politiques mises en œuvre. Elles ont également concerné des projets d’études plus circonscrits à des thèmes identifiés : le partenariat public/privé dans le domaine du télétravail, la pertinence du réseau ferroviaire, la mobilité rurale en zone de montagne, l’innovation dans les quartiers de la politique de la ville, les impacts économiques et territoriaux des pôles de compétitivité, l’évaluation de la politique des grappes d’entreprises, le cloud computing et les data centers, l’effet des CPER sur l’emploi, etc.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 63 -->
 
 Dépenses d’assistance technique et de mise en œuvre des programmes de coopération territoriale européenne (1,55 M€ en AE et 0,88 M€ en CP)
 
@@ -1938,7 +1879,6 @@ Les dépenses réalisées en 2015 au titre des crédits d’investissement de l�
 Les crédits affichés s’élèvent à 10 603 555 € en AE et 9 604 583 € en CP. Ces montants intègrent des retraits d’engagements réalisés en 2015 relatifs à des années antérieures pour un montant de 44 407 € (à ajouter). À cela s’ajoutent 46 645 € en AE et 74 455 € en CP exécutés par erreur sur les autres actions du programme (à ajouter). La consommation réelle des crédits d'intervention de l’action 04 est donc de 10 694 607 € en AE et 9 679 038 € en CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les dépenses d’intervention de l’action 04 recouvrent deux grandes composantes.
 
@@ -1951,7 +1891,6 @@ D’autre part, les dépenses d’intervention de l’action 04 concernent, pour
 - les versements des contreparties dues par l’État aux programmes interrégionaux de coopération territoriale européenne et transnationale (1,60 M€ en AE et 1,53 M€ en CP) dont le programme ESPON, le programme UMS RIATE porté par le CNRS, le programme Interreg Europe, le programme Espace alpin (développement des territoires et de la coopération sur le massif des Alpes), le programme MED (compétitivité, cohésion territoriale et protection de l’environnement entre États européens du pourtour méditerranéen), le programme EUKN, le programme INTERACT ainsi que le programme porté par l’Université de Strathclyde dans le cadre d‘Europ’act.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 65 -->
 
 ## OPÉRATEURS
 
@@ -1986,7 +1925,6 @@ Les crédits d’assistance technique versés à l’ASP ont concerné en 2015 :
 La consolidation des emplois de l’organisme Business France, issu de la fusion de l’AFII et d’Ubifrance, figure dans le volet opérateurs du programme 134, dans la partie consacrée à Ubifrance.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLR 2015 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2023,7 +1961,6 @@ Dans un contexte budgétaire contraint, ce COP prend également en compte la né
 Business France poursuit la rationalisation de sa gestion dans plusieurs directions. L’ensemble des implantations en France et à l’étranger est optimisée dans le cadre de son schéma pluriannuel de stratégie immobilière (SPSI), qui passe notamment par la révision des implantations des bureaux à l’étranger de l’ex-AFII et d’ex-Ubifrance. Dans le cadre de la fusion, les deux agences ont mis en place des procédures de gestion communes en France et à l’étranger en vue de réaliser des économies d’échelle.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 67 -->
 
 <!-- tableau id=p067-t138 pages=67 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2045,7 +1982,6 @@ Business France poursuit la rationalisation de sa gestion dans plusieurs directi
 La consolidation des emplois de l’organisme Business France, issu de la fusion de l’AFII et d’Ubifrance, figure dans le volet opérateurs du programme 134, dans la partie consacrée à Ubifrance.
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 162 -->
 
 # Interventions territoriales de l'État
 
@@ -2063,7 +1999,6 @@ La consolidation des emplois de l’organisme Business France, issu de la fusion
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Interventions territoriales de l'État Programme n° 162 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2086,7 +2021,6 @@ Le programme a ainsi poursuivi en 2015 la mise en œuvre des actions répondant 
 - l’action 06 « Plan d’action gouvernemental pour le Marais poitevin » entend préserver le patrimoine naturel en combinant la mise en œuvre d’un site « Natura 2000 » et d’une opération « Grand site de France », la reconquête du label de parc naturel régional (PNR) et le respect de la directive cadre sur l’eau. L’obtention en 2010 du label « Grand site de France » constitue l’une des réussites de ce plan. 2014 a été marquée par la reconquête du label de parc naturel régional – PNR -, et par la consolidation de l’objectif de développement d’une agriculture respectueuse de l’environnement tout en améliorant la gestion hydraulique du marais. Comme pour l'action 02 " eau en Bretagne ", le retard dans la mise en œuvre des conventions intégrant les règles issues de la PAC 2014-2020 a impliqué, en 2015, un retard dans la mise en œuvre des mesures agro-environnementales individuelles. Cela s'est traduit concrètement par l'impossibilité de consommer les crédits initialement dédiés à ces mesures (2 090 000 € en AE).
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Interventions territoriales de l'État Programme n° 162 71 -->
 
 - l’action 08 « Plan chlordécone en Martinique et en Guadeloupe » vise à répondre aux risques liés à la contamination des sols par ce pesticide. En 2015, la mise en œuvre du plan Chlordécone a été poursuivie conformément à la la décision prise en juillet 2014 de poursuivre l’action jusqu’en 2020 avec l’élaboration et la finalisation du plan chlordécone III. Ce dernier est construit en partenariat avec les collectivités locales.
 
@@ -2111,7 +2045,6 @@ Par ailleurs, la consolidation de la gouvernance du programme se poursuit avec l
 ### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2150,7 +2083,6 @@ Le démarrage effectif du plan n’a pas eu lieu au même moment sur les 8 baies
 L’indicateur global de 36,3 mg/l reste encourageant sur l’aspect qualité de l’eau, il traduit un taux d’atteinte global de 89 % des objectifs qualitatifs
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 73 -->
 
 ### OBJECTIF N° 2
 
@@ -2199,7 +2131,6 @@ Pour 2018, l’ensemble des stations d’épuration (de plus de 2000 équivalent
 Concernant la Corse du Sud, la station d’épuration de Cruciata (27 500 équivalent habitants) qui était conforme jusqu’en 2014, n’est plus conforme depuis 2015, suite à une détérioration de son équipement. Des améliorations devront être réalisées. Notons enfin que des stations d’épurations de moins de 2 000 équivalent habitants devront être réalisées pour traiter les eaux usées de certains villages.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 3
 
@@ -2243,7 +2174,6 @@ L'action 06 « Plan d'action gouvernemental sur le Marais poitevin » entend pr�
 Le calcul de l’indicateur, nouveau en 2015, s’est fait avec les deux millésimes de données les plus récents disponibles, 2013 et 2014. On constate à l’échelle de la zone humide du Marais poitevin une légère augmentation des prairies permanentes sur cette période (+0,98 % à 28 973 ha), alors que la surface totale en prairie (prairies permanentes, temporaires et gel) est en léger recul (-0,32 % à 34 203 ha). Sur l’ensemble des trois départements (Charente-Maritime, Deux-Sèvres et Vendée), les surfaces en prairie permanente augmentent de façon analogue à la zone humide (+1,13 % à 211 138 ha) mais la surface totale en prairie est, elle, en net recul (-2,28 % à 450 667 ha). Le ratio de l’évolution des surfaces prairiales entre les deux territoires est donc légèrement supérieur à 1 (1,02), signe d’une évolution des surfaces prairiales au sein de la zone humide plus favorable que dans les trois départements environnants cumulés et donc de l’atteinte de l’objectif.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 75 -->
 
 ### Indicateur 3.1.2
 
@@ -2262,7 +2192,6 @@ Il est à noter que le PITE permet de financer les MAE les plus exigeantes d’u
 L’objectif est que 1 200 ha de prairies supplémentaires soient contractualisés en MAE en 2016 et 2017, pour un taux de contractualisation cible de 93 %.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 4
 
@@ -2307,7 +2236,6 @@ D’une manière générale, les valeurs de l’indicateur 4.1 sont caractéris�
 Les données présentées sont relatives à l’ensemble des résultats cumulés des plans de surveillance de Guadeloupe et de Martinique.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 77 -->
 
 Concernant les analyses réalisées sur les végétaux, le taux de non-conformité est en hausse par rapport à 2014 (1,15 % en 2015 contre 0,5 % en 2014). Ce résultat s'explique en raison d'un taux important de non conformité de 2 % constaté dans le plan de surveillance de la Guadeloupe qui a été ciblé en 2015 sur des zones à risque.
 
@@ -2316,7 +2244,6 @@ Concernant les denrées animales d’origine terrestre, les résultats des analy
 Enfin, concernant les productions halieutiques, les résultats des analyses de non-conformité réalisées dans le cadre des plans de surveillance sont comparables à ceux de 2014 (4,41 % en 2015 contre 4 % en 2014).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2363,7 +2290,6 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 79 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2402,7 +2328,6 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p080-t237 pages=80 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2437,7 +2362,6 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 81 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2478,7 +2402,6 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p082-t138 pages=82 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -2507,7 +2430,6 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2557,7 +2479,6 @@ Le montant de consommation réelle s’élève à 57,3 M€ en AE et 43,9 M€ C
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p084-t164 pages=84 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -2594,7 +2515,6 @@ Les ouvertures de crédits par voie de fonds de concours correspondent habituell
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 85 -->
 
 La réserve du programme s'est construite de la manière suivante :
 
@@ -2631,7 +2551,6 @@ En prenant en compte les erreurs d’imputations, les subventions pour charge de
 - 15 635 € en CP fléché sur l’action 04 « PEI » en dépenses de fonctionnement, sans que cela ne concerne le fonctionnement de l’action, et qui concerne l’action 06 « marais poitevin » à la suite d’une erreur d’imputation.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p086-t161 pages=86 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2667,7 +2586,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 87 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2684,7 +2602,6 @@ Les engagements non couverts par des crédits de paiement au 31 décembre 2015 s
 Il faut souligner le poids des restes à payer s’agissant du volet « Transport » du PEI, financé par des crédits de l’Agence de financement des infrastructures de transport de France (AFITF), rattachés par voie de fonds de concours à l’action 04 du programme 162. Ainsi, sur les 201 M€ de restes à payer constatés au 31 décembre 2015, 142 M€ seront couverts par l’AFITF, au titre du solde des opérations relevant du volet « Transport ».
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2732,7 +2649,6 @@ Exécution 2015 : 198 886 € en AE et 156 203 € en CP Ces crédits ont permis
 Exécution 2015 : 829 296 € en AE et 779 978 € en CP. Ces crédits ont permis de financer l'action réglementaire des directions départementales interministérielles (DDI) et les actions de l'Agence régionale de santé (ARS) visant à suivre et mesurer la qualité de l'eau dans différents milieux particulièrement sensibles aux pollutions.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 89 -->
 
 Maintien des contrôles à un niveau significatif Ces contrôles sont effectués par les DDTM et les DD(CS)PP au titre de la directive nitrate et de la réglementation ICPE. Ils obéissent aux objectifs suivants :
 
@@ -2773,7 +2689,6 @@ Analyse des reliquats d'azote Le plan prévoit la mise en place de campagnes ann
 Exécution 2015 : 19 779 en AE et 19 779 en CP, Cette dépense concerne l'acquisition de matériel.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p090-t150 pages=90 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2826,7 +2741,6 @@ Mesures agro-environnementales (MAE) dans les bassins versants Les crédits du P
 Le programme de développement rural breton a été approuvé en août 2015 ; cependant le programme a été confronté à un problème national de définition par l'ASP de ses modèles de convention. Ce retard important explique qu'aucune convention n'ait pu être conclue en 2015.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 91 -->
 
 Axe 4 : Plan d'urgence nitrates Exécution 2015 : 18 282 € en CP
 
@@ -2861,7 +2775,6 @@ Volet curatif : ramassage des algues échouées Les aides financières aux colle
 - Mesures agro-environnementales (MAE) et investissements convention 2011 : Un retour financier de la convention ASP de 2011 a été effectué au profit du budget de l’État (12,5 M€ d'AE et 3,8 M€ de CP). Un rétablissement de crédits a été réalisé pour un montant de 3,8 M€ en AE et en CP sur l’action 02. Cependant, le programme de développement rural breton approuvé en août 2015 a été confronté à un problème national de définition par l'ASP de ses modèles de convention. Ce retard important explique qu'aucune convention n'ait pu être conclue en 2015, et l'impact sur la consommation des crédits.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p092-t162 pages=92 -->
 - **Titre** : ACTION N° 04 Programme exceptionnel d'investissements en faveur de la Corse
@@ -2908,7 +2821,6 @@ Par ailleurs, la dotation FDC a été abondée de 11 450 983 € en AE par recyc
 Compte tenu de ces éléments, le montant disponible pour l’action 04 s’est élevé à 52 795 001 € en AE et 49 828 080 € en CP. Toutefois, un surgel est intervenu en novembre 2015 impactant le disponible en CP sur cette action à hauteur de 16 573 670 €.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 93 -->
 
 La consommation globale (noyau budgétaire et FDC) de l'action 04 PEI à la fin de l'exercice 2015 s'est donc élevée à 46 960 397 € en AE (89 % de consommation des AE disponibles après le gel budgétaire), et à 33 254 410 € en CP (100 % de consommation des CP disponibles après le gel budgétaire).
 
@@ -2957,7 +2869,6 @@ Eau brute (maître d'ouvrage : Collectivité Territoriale de Corse) : Projet du 
 Lutte contre les inondations : Commune de Bastia. Recalibrage du ruisseau de Guadello : 507 696,97 €.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### AXE 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire :
 
@@ -3000,7 +2911,6 @@ Routes Collectivité Territoriale de Corse : -Mise à 2x2 voies de la section Bo
 Département de la Corse du Sud. -Calibrage et rectification du tracé du PR35.130 au 36.175 et PR36.905 à 37.220. 772 445,85 €. -Aménagement de la traversée de Sagone du PR 28.825 au PR 31.120. 896 740,39 €. -Aménagement de la traversée de Petreto. PR 38.215 à PR 40.455. 834 239,95 €. -Élargissement entre les PR 42,8 et 50,860. Cantons de Petreto-Bicchisano et de Tallano di Scopamene. 905 113,41 €.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 95 -->
 
 Ports Collectivité Territoriale de Corse. Réhabilitation du môle des Capucins et du môle des trois Marie. 1 542 662,04 €.
 
@@ -3041,7 +2951,6 @@ Les principaux mandatements intervenus en 2015 sur cet axe ont concerné : Unive
 Après correction des erreurs d’imputation et retraits d’engagements antérieurs, la consommation sur cette action s’élève à  1 394 452 € en AE et à 3 220 935 € en CP.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3076,7 +2985,6 @@ Dans le cadre de cet axe du plan Marais poitevin, l'établissement public pour l
 Des actions ont été engagées en 2015, au bénéfice des syndicats mixtes et des syndicats de marais, pour restaurer les ouvrages hydrauliques permettant de tenir et de contrôler les niveaux d’eau sur les cours d’eau et canaux du Marais poitevin, pour cofinancer une réserve de substitution, ou encore pour financer une étude stratégique préalable à la mise en œuvre de la GEMAPI. Plusieurs dossiers concernent l’IIBSN, propriétaire du domaine public fluvial transféré par l’État, pour des travaux sur les ouvrages de navigation, conformément à l’engagement financier de l’État (protocole État – Agence de l’eau – IIBSN du 20 décembre 2013).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 97 -->
 
 AXE 2 : favoriser une agriculture confirme aux enjeux environnementaux du marais Exécution 2015 : 264 364 € en AE et 59 104 € en CP
 
@@ -3099,7 +3007,6 @@ Sur le site Natura 2000 dont le périmètre est intégralement situé sur la zon
 -le PNR du marais poitevin pour des actions d’aménagement du marais et l’observatoire du patrimoine naturel -le Conservatoire Régional d’Espaces Naturels de Poitou-Charentes (CREN) pour des acquisitions foncières conservatoires -l’Institution interdépartementale du bassin de la sèvre niortaise (IIBSN) pour la réalisation de passes à poisson conformément au protocole passé avec l’État - les syndicats de marais pour l’accompagnement des contrats de marais, outil phare de l’EPMP destiné à moderniser les règles de gestion de l’eau pour favoriser une meilleure expression de la biodiversité.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 AXE 4 : Gérer et valoriser de façon durable le territoire et le patrimoine du marais Exécution 2015 : 26 443 € en AE et 161 741 € en CP
 
@@ -3136,7 +3043,6 @@ AXE 1 : Élaborer localement une stratégie de développement durable Exécution
 Faciliter une stratégie de développement durable dans un environnement contaminé par le chlordécone ( 56 129 € de CP) Ces crédits ont permis, en Martinique, d'achever le travail de concertation avec les acteurs locaux. La charte patrimoniale a été signée par 22 partenaires (dont l’État) le 22 mars 2015. Par ailleurs, l'Association des élus signataires de la Charte (ADEC) a été créée le 22 juillet 2015. Elle doit porter les instances de gouvernance de la charte, qui vont mettre en œuvre le Plan d'actions de la charte. En Guadeloupe, le diagnostic territorial a été réalisé et le rapport d’audit final a été élaboré. Le projet de charte sera finalisé en 2016.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 99 -->
 
 #### Améliorer la cartographie (76 000 € en CP)
 
@@ -3171,7 +3077,6 @@ Les crédits utilisés ont permis d'engager les actions visant le suivi à moyen
 Ils ont également permis de financer une première tranche du projet de recherche INSSICA sur la contamination des animaux d'élevage en Martinique et en Guadeloupe.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Enfin, dans le cadre de l'animation scientifique, ils ont permis de financer une partie des frais liés à la participation des différentes équipes concernées aux travaux du réseau « Recherche sur la Chlordécone» animé par le GOSS et au séminaire PNAC III qui s'est déroulé en Guadeloupe en novembre 2015.
 
@@ -3206,7 +3111,6 @@ Sont également en cours, des projets d'espace d'exposition (en Martinique) ou d
 Enfin, en Martinique, en collaboration avec les professionnels de santé du réseau de périnatalité, un projet a été élaboré en 2015 pour sensibiliser les femmes en âge de procréer et les parents d’enfants en bas âge, en vue de les amener à réduire les risques d’exposition à la chlordécone et au mercure pendant la grossesse et au cours de la petite enfance. Deux groupes ont été réalisés avec des femmes enceintes et des jeunes mères pour analyser leurs connaissances, perceptions et comportements en situation de grossesse, vis-à-vis des risques liés à la chlordécone et au mercure.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 101 -->
 
 AXE 4 : Répondre aux enjeux socio-économiques Exécution 2015 : 2 193 847 € en AE et 2 053 946 € en CP
 
@@ -3229,7 +3133,6 @@ En Guadeloupe, l'approbation tardive du programme de développement rural (PDR) 
 La rédaction d'un guide technique destiné aux agriculteurs et aux éleveurs a été menée en 2015, sa finalisation étant attendue début 2016. Par ailleurs, l'impression de 1000 exemplaires du DVD de l'émission AGRODOM diffusée en Guadeloupe et en Martinique a été effectuée. Ils seront distribués début 2016.
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 147 -->
 
 # Politique de la ville
 
@@ -3248,7 +3151,6 @@ La rédaction d'un guide technique destiné aux agriculteurs et aux éleveurs a 
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique de la ville Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3289,7 +3191,6 @@ Au 11 janvier 2016, ce sont 435 contrats de ville qui ont été signés. Ces con
 Près des deux tiers des contrats sont pilotés à l’échelle intercommunale. Le portage intercommunal a permis d’inscrire le contrat dans le projet de territoire quand il existait et a pu favoriser le recensement et la mobilisation des documents de planification stratégique intéressant le quartier.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Politique de la ville Programme n° 147 105 -->
 
 Les autres signataires des contrats de ville sont :
 
@@ -3330,7 +3231,6 @@ En outre, plusieurs dispositifs fiscaux sont tournés vers les quartiers priorit
 - la récente refonte des 100 zones franches urbaines en « Territoires entrepreneurs » (ZFU-TE) permet un accompagnement des commerces de proximité implantés dans les 1 500 quartiers prioritaires. Les entreprises se créant ou s’implantant dans une ZFU-TE entre le 1 er janvier 2015 et le 31 décembre 2020 pourront bénéficier ainsi pendant une période de 8 ans d’une exonération d’impôts sur les bénéfices sous certaines conditions ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique de la ville Programme n° 147 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 - la mise en place, dans le cadre des nouveaux contrats de ville, d’exonérations en faveur des commerces de proximité. Ainsi, à compter du 1er janvier 2015, les très petites entreprises exerçant une activité commerciale dans un quartier prioritaire de la politique de la ville (QPV) peuvent bénéficier d’exonérations temporaires de cotisation foncière des entreprises (CFE), de cotisation sur la valeur ajoutée des entreprises (CVAE) et de taxe foncière sur les propriétés bâties (TFPB) ;
 
@@ -3371,7 +3271,6 @@ Il s’agissait en effet :
 - de conserver un niveau élevé de qualité des contrôles, tant dans la phase d’instruction des subventions que dans leur suivi.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Politique de la ville Programme n° 147 107 -->
 
 À cette fin, il a été décidé d’interfacer les outils GISPRO et Chorus. L’année 2015 a été mise à profit pour préparer cette nouvelle organisation.
 
@@ -3394,7 +3293,6 @@ Il s’agissait en effet :
 ### INDICATEUR 4.1 Taux de couverture des démolitions par des reconstructions
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3430,7 +3328,6 @@ Précisions méthodologiques : Pour 2015, la population prise en compte au déno
 L’indicateur 1.1 consiste à mesurer l’écart entre la densité d’établissements exerçant une activité d’industrie et de commerce dans les zones franches urbaines et celle constatée dans les unités urbaines correspondantes. Les données permettant de mesurer cet écart sont fournies par l’Insee durant l’été une fois par an. Le CGET ne pourra donc présenter la réalisation 2015 que d’ici à quelques mois (pour le PAP 2017). Les écarts constatés (a-b) sont relativement stables entre 2013 et 2014 (de -29,4 à -29,3). Néanmoins, le taux d’installation des établissements – qui rapporte les installations en cours d’année au stock d’établissements – a progressé entre 2013 et 2014 de près d’un point (de 22,5 % à 23,4 %) alors que dans le même temps il restait stable à 19,3 % en unités urbaines environnantes. Cela traduit un dynamisme de ces territoires qui n’avait pas été enregistré depuis 2010.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 109 -->
 
 Pour rappel, en 2015, un soutien spécifique à l’activité commerciale de proximité dans l’ensemble des 1500 quartiers prioritaires de la politique de la ville a été mis en place. Il concerne les entreprises de moins de 10 salariés déjà implantées comme celles qui se créent ou qui s’implantent, présentant un chiffre d’affaires annuel hors taxes inférieur à 2 millions d’euros au cours de la période de référence et ayant une activité commerciale, Elles bénéficient d’une exonération de taxe foncière sur les propriétés bâties (TFPB) pendant une période de 5 ans et de cotisation foncière des entreprises (CFE) pendant une période de 8 ans (avec une dégressivité à partir de la 5 e année). Comme pour les ZFU, le bénéfice de ces exonérations est subordonné, à compter du 1 er janvier 2016, à la signature du contrat de ville. Cette mesure devrait favoriser la réduction de l’écart constaté sur (a’-b’).
 
@@ -3465,7 +3362,6 @@ Source des données : réussite au brevet des collèges : DEPP – ministère de
 Les taux de réussite au diplôme national du brevet sur la session 2015 concernant les élèves scolarisés en ZUS sont en légère progression par rapport à ceux de l’année précédente, progression légèrement en deçà de celle des établissements situés en dehors des ZUS, ce qui explique une légère dégradation de l’écart entre 2014 et 2015. L’écart entre les établissements REP+ situés à moins de 1 000 mètres d’un quartier prioritaire et l’ensemble des établissements à plus de 1 000 mètres de ces territoires reste autour de 8 points. Les écarts en matière de réussite scolaire restent donc en l’état, avant la refonte de la réforme de l’éducation prioritaire, stables et conséquents entre les établissements situés à proximité des quartiers prioritaires et ceux plus éloignés.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 À compter du projet annuel de performances pour 2016, cet indicateur est présenté sur le périmètre des quartiers prioritaires de la politique de la ville. Avec la réforme de la géographie de l’éducation prioritaire (réseaux REP+ et REP), et celle de la géographie prioritaire de la politique de la ville qui entrent en vigueur en 2015, on assiste à une convergence des géographies d’intervention des ministères de la ville et de l’éducation nationale, qui devrait permettre de cibler plus efficacement les efforts. Près de deux élèves sur trois étudiant dans un établissement classé en REP+ résident dans un quartier prioritaire. Des moyens supplémentaires sont annoncés, qui devraient notamment permettre d’alléger les classes, et d’augmenter les moyens pédagogiques. Dans cette perspective, une réduction des écarts entre les taux de réussite à l’épreuve du brevet est envisagée. Néanmoins, pour que le bénéfice de ces moyens déployés soit maximal, il faut que les élèves puissent en bénéficier depuis leur entrée en classe de 6 ème : ce ne sera donc sans doute pas avant le millésime 2019 du brevet (soit 4 années de collèges) que les effets seront maximaux.
 
@@ -3496,7 +3392,6 @@ Synthèse des données : CGET.
 L’indicateur 3.1 a vocation à mesurer l’évolution de la situation sociale des quartiers de la politique de la ville, définis par la loi de programmation pour la ville et la cohésion urbaine du 21 février 2014, à partir de la concentration de population à bas revenus. L’indicateur 3.1 correspond au rapport entre le revenu moyen des résidents des quartiers et celui des unités urbaines environnantes (indicateur de ségrégation socio-spatiale). En dehors de toute ségrégation, le revenu fiscal moyen des quartiers serait voisin de celui des agglomérations qui les abritent, et le rapport proche de 100 %. En cas de forte ségrégation, le rapport s’éloigne de 100 % et se rapproche de 0. Le rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations (47,4 % en 2014)  reste stable par rapport à l’année 2013. La réforme engagée en 2014 avec le vote de la loi, doit permettre de concentrer les actions de l’État et des collectivités de façon plus ciblée sur ces quartiers, et de résorber les écarts de développement socio-économiques entre ceux-ci et leurs unités urbaines environnantes. Le rapport a donc vocation à atteindre voire dépasser les 50 % en 2017. La valeur 52,2 inscrite en prévision PAP 2015 était issue d’une extrapolation des données ZUS aux futurs QPV, dont le périmètre était en cours d’élaboration.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 111 -->
 
 ### OBJECTIF N° 4
 
@@ -3526,7 +3421,6 @@ L’indicateur 4.1 rendant compte du taux de couverture des démolitions au titr
 Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engagés par rapport au total des engagements » (de 56 % en 2012 à 53 % en 2015), qui correspond à la requalification progressive, par avenant local ou national, d’une part de PLUS-CD en PLUS ou PLAI en fonction des difficultés rencontrées pour le respect des engagements en matière de relogement.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3573,7 +3467,6 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 113 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3612,7 +3505,6 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p114-t237 pages=114 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3640,7 +3532,6 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 (*) y.c. FDC et ADP
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 115 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3682,7 +3573,6 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p116-t138 pages=116 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3693,7 +3583,6 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 117 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3718,7 +3607,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p118-t147 pages=118-119 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (10)
@@ -3740,10 +3628,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 119 -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3796,7 +3682,6 @@ Les crédits du programme 147 ont évolué à la baisse, entre le dépôt du pro
 - enfin, ont été intégrés 153 500 € de crédits au titre de la réserve parlementaire des deux chambres.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 121 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -3827,7 +3712,6 @@ Enfin, le décret d’avance n°2015-1545 du 27 novembre 2015 a annulé 19,2 M�
 La mise en réserve initiale s’élevait à 33 332 269 € en crédits de paiements. Sur les crédits hors T2, la mise en réserve a été minorée pour la subvention pour charge de service public de l’établissement public d’insertion de la défense (EPIDe), passant de 4 % à 3 % au regard de la situation financière très tendue de l’établissement. Il a été décidé d’augmenter d’autant la mise en réserve sur les lignes « partenariat national » et « mesures expérimentales ».
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Un dégel d’un montant de 31 696 114 € hors titre 2 est intervenu en cours d’exercice afin de financer certaines mesures prévues par le comité interministériel pour l’égalité et la citoyenneté (CIEC) du 6 mars 2015. Ce dégel a permis une réallocation des crédits sur les lignes suivantes : fonctionnement métier pour le financement d’un plan de formation sur les valeurs de la République, une majoration de la subvention pour charge de service public de l’EPIDe, un abondement des crédits prévus pour les interventions territoriales, le programme de réussite éducative, le dispositif adultes-relais. La réserve résiduelle a été annulée en fin de gestion.
 
@@ -3864,7 +3748,6 @@ Le tableau qui précède fait apparaître une réalisation 2015 à hauteur de 30
 La consommation totale du plafond d’autorisation d’emplois s’élève en 2015 à 319 ETPT (289 ETPT transférés + 4 ETPT par virement + 26 ETPT par fongibilité asymétrique). Elle est inférieure de 6 ETPT par rapport au plafond d’emplois inscrit en LFI 2015. Cette consommation totale se traduit en termes de masse salariale à hauteur de 19,8 M€ dont 16,8 M€ dans le cadre des remboursements par décret de transfert et de virement, 1,5 M€ dans le cadre du mouvement de fongibilité symétrique et 1,5 M€ au titre des primes spécifiques aux délégués du préfet.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 123 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3919,7 +3802,6 @@ La consommation totale du plafond d’autorisation d’emplois s’élève en 20
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p124-t142 pages=124 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3969,7 +3851,6 @@ Le montant indiqué dans la catégorie « Autres » du rebasage des dépenses au
 Le coût d’un délégué du préfet se décompose entre le forfait de remboursement (60 000€ ou 45 000€ selon la catégorie de l’agent) et le versement de la prime spécifique de fonctions (3 700€ annuel modulable à +/- 40 % par le préfet).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 125 -->
 
 <!-- tableau id=p125-t150 pages=125 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -4010,7 +3891,6 @@ Le programme 147 ne dispose pas de crédits destinés à l’action sociale – 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p126-t161 pages=126 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4046,7 +3926,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 127 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4069,7 +3948,6 @@ Le besoin estimé de CP 2016 pour couvrir ces engagements s’élèverait à 3 2
 Les engagements antérieurs de l’ACSé au 31/12/2015 ne sont pas intégrés dans cette situation, ils intégreront les comptes de l’État en 2016.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4107,7 +3985,6 @@ Deux conventions ont été signées, l’une avec la fédération française de 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 129 -->
 
 L’action 1 regroupe l’ensemble des crédits à destination des quartiers de la politique de la ville, mis en œuvre dans le cadre des nouveaux contrats de ville conclus en 2015 ou de dispositifs spécifiques, tels que la réussite éducative, les adultes-relais, l’opération « ville vie vacances », les internats de la réussite et les écoles de la deuxième chance (E2C). Elle correspond aux trois piliers des nouveaux contrats de ville :
 
@@ -4118,7 +3995,6 @@ L’action 1 regroupe l’ensemble des crédits à destination des quartiers de 
 - un pilier « développement de l’activité économique et de l’emploi », avec pour objectif la réduction de moitié sur la durée du contrat des écarts de taux d’emploi entre les territoires prioritaires et l’agglomération de référence, en particulier au bénéfice des jeunes. En moyenne, le pilier cohésion sociale mobilise 84 % des crédits (incluant le financement des adultes-relais et des programmes de réussite éducative). Le pilier développement économique et emploi représente 13 % des financements (hors exonérations fiscales). Le pilier cadre de vie et renouvellement urbain regroupe 3 % des crédits (l’essentiel des financements étant pris en charge par l’agence nationale pour la rénovation urbaine). Prévus à l’article 6 de la loi n°2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine, ces nouveaux contrats de villes sont désormais signés à l’échelle intercommunale par, d’une part, l’État représenté par le préfet de département et, d’autre part, le président de l’établissement public de coopération intercommunale (EPCI), les maires des communes concernées dans le cadre d’un partenariat renforcé et les présidents d'exécutifs départementaux et régionaux. Les crédits du programme « Politique de la ville », et plus particulièrement ceux inscrits au titre de cette action, constituent des crédits spécifiques, intervenant en complément des crédits de droit commun de chacune des politiques sectorielles (éducation, santé, emploi...), qu’elles soient de la compétence des collectivités locales ou de l’État. Des engagements réciproques sont formalisés sur la durée du contrat. Désormais concentrés sur 1 500 quartiers (contre 2 500 pour les contrats urbains de cohésion sociale) répartis sur 700 communes, ces crédits sont spécifiquement réservés aux territoires présentant les plus fortes concentrations de pauvreté urbaine. Suite à la réforme, cent communes sont entrées dans la géographie de la politique de la ville et ont, pour la première fois, bénéficié en 2015 des crédits d’intervention du programme 147. Trois cents communes sont sorties de cette géographie et font l’objet d’une « veille active », visant à maintenir une attention soutenue des politiques de droit commun vis-à-vis de ces territoires. Les cartes présentant ces nouveaux quartiers prioritaires de la politique de la ville sont disponibles sur le site ville.gouv.fr. Trois priorités transversales obligatoires doivent être déclinées dans chacun des trois piliers du contrat : la jeunesse, l’égalité femmes–hommes et la lutte contre les discriminations liées à l’origine et à l’adresse. Sur ce dernier axe est financé le développement d’outils tels que les plans territoriaux de prévention et de lutte contre les discriminations. Le pilotage des contrats de ville est assuré localement par une instance politique réunissant l’ensemble des partenaires et par une instance de mise en œuvre technique, chargée de la préparation et de l’exécution des décisions du comité de pilotage politique. L’action des préfets et, à leurs côtés, des préfets délégués pour l’égalité des chances ou des sous-préfets chargés de la politique de la ville, des délégués du préfet et des directions départementales de la cohésion sociale (DDCS) ou directions départementales de la cohésion sociale et de la protection des populations (DDCSPP), permet, dans le cadre d’un partenariat avec les collectivités territoriales, une mobilisation au plus près des habitants des quartiers défavorisés. Concernant la répartition territoriale des crédits, la consommation des principaux départements concernés par la politique de la ville est présentée dans le tableau ci-dessous (consommation 2015 hors reports et hors adultes relais). Le ministère chargé de la ville s’attache à poursuivre la concentration des crédits vers les quartiers les plus en difficulté.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p130-t113 pages=130 -->
 | Département | Montants en € 2015 | % des crédits sur consommation totale des départements |
@@ -4146,7 +4022,6 @@ L’action 1 regroupe l’ensemble des crédits à destination des quartiers de 
 I-              Pilier Cohésion sociale 1) Les moyens consacrés au volet éducation des contrats de ville se sont élevés à 89,29 M€, déployés notamment dans le cadre de 2 programmes nationaux. A / Les dispositifs de réussite éducative financés à hauteur de 67,54 M€ en majeure partie au profit des quartiers prioritaires de la politique de la ville. L’État apporte son soutien au financement d’équipes pluridisciplinaires chargées de mettre en place, hors temps scolaire, un accompagnement social, éducatif et culturel, des enfants et de leur famille, afin de prévenir des situations de rupture ou d’échec scolaire, de repérer et d’accompagner les enfants en difficulté et leur famille, en complémentarité avec les mesures mises en place par le ministère de l’éducation nationale. Cet accompagnement doit être individualisé. L’année 2015 a permis de développer le programme en concentrant les actions vers les nouveaux quartiers prioritaires et vers les établissements scolaires inclus dans un REP+ de l’éducation nationale. Le taux d’individualisation des parcours a progressé et a été porté à 77,50 %. Il est constaté que les partenaires s’impliquent concrètement et financièrement avec un cofinancement qui représente maintenant 36 % des financements (29 % hors valorisation en nature). Le coût moyen d’un programme de réussite éducative (PRE) est de 1 373 €, dont 881 € financés par l’État, pour l’année scolaire 2014-2015. Le programme de réussite éducative représente concrètement, à l’issue de l’année scolaire 2014-2015, 520 PRE actifs, 104 701 bénéficiaires dont 81 141 parcours individualisés, environ 619 communes concernées, 1783 équipes pluridisciplinaires de soutien. En moyenne, seulement 20 jours s’écoulent entre le repérage de la difficulté et sa prise en charge. Le public concerné par les programmes de réussite éducative est à la fois large (enfants de 2 à 16 ans) et ciblé selon des préoccupations précises (difficultés scolaires, pauvreté des moyens octroyés à l’éducation de l’enfant, déficit éducatif au sein de la cellule familiale). En tenant compte à la fois du souci de prévention précoce des difficultés d’apprentissage, des problèmes de décrochage dès la préadolescence, ainsi que des difficultés socio-éducatives et de santé que les parents rencontrent pour leurs enfants, l’offre locale s’adapte au regard des besoins repérés et des ressources existantes sur le territoire. Ce programme a inversé la logique des politiques d’accompagnement social et éducatif, en privilégiant les besoins repérés des enfants, à travers l’objectif de développer le taux d'individualisation des parcours.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 131 -->
 
 De façon générale, plusieurs points méritent d’être soulignés :
 
@@ -4175,7 +4050,6 @@ De façon générale, plusieurs points méritent d’être soulignés :
 - les manifestations culturelles et les festivals pour 2,17 M€.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Le programme 147 intervient également sur d’autres champs d’actions comme le soutien aux pratiques artistiques et culturelles, pour 8,98 M€.
 
@@ -4195,7 +4069,6 @@ Le soutien aux médias de proximité pour 1,63 M€ au plan national et régiona
 - organiser la mobilité des adultes-relais en fin de contrat, par la réalisation d’un bilan professionnel pour tous les adultes-relais en poste depuis plus de 6 ans et l’entrée dans une démarche de mobilité (accompagnement, validation des acquis de l’expérience, congés individuel de formation, recherche directe d’emploi …). La mise en place de ce plan a déjà produit des effets positifs, puisqu’une large partie du retard de formation des adultes-relais a été désormais rattrapée. Plus l’adulte-relais est ancien dans la structure, plus il est accompagné (86 % lorsqu’il est dans l’organisme depuis 8 ans ou plus contre seulement 57 % pour ceux qui ont commencé en 2014). Plus généralement, 72 % des adultes-relais ont bénéficié de formations depuis 2010 (dont près de deux tiers de formations de plus de 20 heures), 21 % d’un bilan de compétences, 17 % d’un accompagnement à la validation des acquis de l’expérience (VAE) et 29 % d'une formation qualifiante (hors médiation sociale) B/ Par ailleurs, la médiation sociale et culturelle, ainsi que la prévention et la gestion des conflits, sont financées à hauteur de 2,69 M€. C/ Le programme Ville Vie Vacances (VVV) a été financé à hauteur de 7,77 M€. 2 967 projets locaux ont été soutenus sur des territoires en politique de la ville. Ces projets portés par 1 461 organismes différents ont concerné en majorité des enfants et des jeunes en difficulté, âgés de 11 à 18 ans. Ils ont été consacrés à des activités à dominante éducative, culturelle et sportive. Par ailleurs, une convention de partenariat a été signée entre le CGET et l’agence nationale pour les chèques vacances (ANCV). Celle-ci a permis de lancer un appel à projets commun. 178 projets ont été financés à ce titre pour un montant de 0,5 M€ et ont concerné environ 1 720 jeunes dans 22 départements afin de favoriser le départ de jeunes de 16 à 25 ans en Europe et en France pour des séjours d’une durée de 4 à 14 jours.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 133 -->
 
 D/ L’État finance les actions relevant du lien social et de la citoyenneté pour un total de 49,73 M€, et notamment :
 
@@ -4222,7 +4095,6 @@ II-             Pilier développement économique et emploi 1) Les moyens consac
 A/ 3,86 M€ ont servi au financement des écoles de la « deuxième chance ». Ces crédits ont permis la création d’une nouvelle école et de 2 nouvelles antennes. 38 écoles existantes ont également été soutenues dans le cadre de ce financement. B/ 6,07 M€ ont été dédiés au programme d’insertion par l’activité économique (IAE), pour soutenir la création et le développement des structures d’insertion par l’activité économique (associations d’insertion, ateliers et chantiers d’insertion, entreprises de travail temporaire d’insertion, entreprises d’insertion, etc.) à travers plusieurs modalités d’action : financement de chantiers d’insertion ; émergence de plateformes locales favorisant la coordination des SIAE entre elles d’une part, et les passerelles avec les entreprises classiques d’autre part ; accompagnement des publics en insertion. Une part de ces crédits a par ailleurs été mobilisée pour faciliter le développement des clauses d’insertion, à travers des actions visant à soutenir les structures qui utilisent les clauses ou servent d’intermédiaires entre les donneurs d’ordres et les publics. C/  Le soutien à des actions d’accompagnement vers et dans l’emploi pour un montant de 3,81 M€, dont près de 2 M€ au titre du programme de national de parrainage au bénéfice de plus de 6 000 habitants des QPV, en particulier des jeunes diplômés. D/ En 2015, 4 M€ sont uniquement consacrés à l'aide à la création et à la reprise d’activité économique par l’intermédiaire des réseaux de l’association pour le droit à l’initiative économique (ADIE), des boutiques de gestions (BGE) ou encore de PlaNet Finance.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 E/ Par ailleurs, 18,87 M€ ont permis d’améliorer l’accès à l’emploi et à l’insertion professionnelle, à travers les actions suivantes :
 
@@ -4261,7 +4133,6 @@ IV-           Pilotage, ingénierie, ressources et évaluations
 Des crédits de paiement ont été utilisés pour permettre de clôturer les opérations d’investissement engagées antérieurement dans le cadre du fonds d’intervention pour la ville (FIV) et des Grands projets de ville – opérations de renouvellement urbain (GPV-ORU).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 135 -->
 
 ### 3. Réserves parlementaires : 0,14 M€ en AE=CP
 
@@ -4300,7 +4171,6 @@ Le coût moyen d’une place de volontaire s’élève actuellement à près de 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Compensation des exonérations de charges sociales en zones franches urbaines (ZFU) et en zones de redynamisation urbaine (ZRU) : 69,10 M€
 
@@ -4339,7 +4209,6 @@ Le programme 147 porte les dépenses liées aux besoins spécifiques de la direc
 La consommation présentée en AE et CP dans ce document est minorée par la prise en compte de rétablissements de crédits intervenus en cours d’exercice 2015. Ces rétablissements de crédits proviennent principalement de remboursements de différents ministères et établissements publics dans le cadre de groupements de commandes dont la DVCU assure la coordination.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 137 -->
 
 ### Rémunérations des délégués du préfet hors titre 2 : 1,5 M€ AE=CP
 
@@ -4375,7 +4244,6 @@ Ces crédits ont permis le financement d’actions permettant la structuration d
 En 2015, le CGET a également été mandaté pour concevoir et mettre en œuvre un plan de formation aux valeurs de la République et de la laïcité destiné aux acteurs de terrain des champs ville, jeunesse et sport. Dans ce cadre, un kit pédagogique unique a été co-élaboré avec plusieurs ministères et partenaires institutionnels. Une première phase de déploiement a permis de recruter et former les premiers formateurs de formateurs et de mobiliser les partenaires au niveau régional
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p138-t181 pages=138 -->
 - **Titre** : ACTION N° 04 Rénovation urbaine et amélioration du cadre de vie
@@ -4404,7 +4272,6 @@ Ces crédits ont été délégués à l’ANRU pour financer la mesure « démol
 Un paiement de 97 971 euros a été effectué afin d’apurer des dettes en Île-de-France pour des opérations réalisées dans le cadre de l’ex-fonds d’intervention pour la ville (FIV) et des grands projets de ville (GPV).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Politique de la ville Programme n° 147 139 -->
 
 ## OPÉRATEURS
 
@@ -4454,7 +4321,6 @@ Un paiement de 97 971 euros a été effectué afin d’apurer des dettes en Île
 Rappel du schéma d’emplois 2015 en ETP -2
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2015 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4479,7 +4345,6 @@ Les conditions d’intégration de l’ACSé, au sein du CGET ont été fixées 
 - une convention a été signée le 2 juin 2014 entre l'ACSé et le CGET pour préciser les conditions de la transition entre l'Acsé et le CGET (gestion des interventions, personnels, fonctionnement) ; cette convention a été complétée par un avenant pour l’adapter au contexte de l'année 2015.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Politique de la ville Programme n° 147 141 -->
 
 Suite à la dissolution de l’ACSé, à compter du 1er janvier 2016 :
 
@@ -4528,7 +4393,6 @@ L’écart entre les crédits inscrits en réalisation 2015 dans le tableau de f
 (1) cf. commentaires ci-après
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p142-t130 pages=142 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4573,7 +4437,6 @@ Enfin, la DM3 du 15 décembre 2015, constate que les recettes affectées aux int
 - Enfin, les recettes relatives aux autres produits de gestion courante augmentent pour un montant de +2 550 000 € suite à une émission de titres de recettes supérieure par rapport au budget prévisionnel.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Politique de la ville Programme n° 147 143 -->
 
 En dépenses, ces diminutions sont compensées :
 
@@ -4618,7 +4481,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p144-t164 pages=144 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4650,7 +4512,6 @@ Le montant des engagements nets cumulés de l’agence atteint 11 781 M€ au 31
 Depuis 2009, le financement du programme est assuré essentiellement par les apports de l’Union des Entreprises et des Salariés pour le Logement (UESL) – Action Logement. À ces apports s’ajoute notamment le versement annuel de 30 M€ de la Caisse de Garantie du Logement Locatif Social (CGLLS) prévu par le 5 e alinéa de l’article L. 452-1 du code de la construction et de l’habitation.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Politique de la ville Programme n° 147 145 -->
 
 #### Le nouveau programme national de renouvellement urbain (NPNRU)
 
@@ -4691,7 +4552,6 @@ Des soldes ont été payés en 2015 sur 2 opérations : le collège de Vaulx-en-
 Une dépense de 0,81 millions d’euros a été réalisée en 2015 depuis le programme 147 au profit de l’ANRU afin de financer le programme collèges dégradés. Une dernière dépense aura lieu en 2016 pour solder le programme.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2015 -->
 
 ### FINANCEMENT DE L’ÉTAT
 
@@ -4714,7 +4574,6 @@ Une dépense de 0,81 millions d’euros a été réalisée en 2015 depuis le pro
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Politique de la ville Programme n° 147 147 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -4753,7 +4612,6 @@ Une dépense de 0,81 millions d’euros a été réalisée en 2015 depuis le pro
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Politique de la ville Programme n° 147 OPÉRATEURS PLR 2015 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4809,7 +4667,6 @@ Avertissement
 La loi de finances rectificative n° 2010-237 du 9 mars 2010 a défini les programmes des investissements d’avenir et les conditions de leur gestion.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Politique de la ville Programme n° 147 149 -->
 
 L’État a confié à l’ANRU, par la convention du 20 octobre 2010, la responsabilité de mettre en œuvre, dans le cadre des programmes d’investissements d’avenir (PIA), le programme des internats d’excellence et de développement de la culture scientifique et technique.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION DEFENSE 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION DEFENSE 3 -->
 
 # Mission
 
@@ -50,7 +48,6 @@ errata: []
 ## Programme 146 – Equipement des forces
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DEFENSE 5 -->
 
 ## Sommaire
 
@@ -76,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DEFENSE 7 -->
 
 # Synthèse
 
@@ -99,7 +95,6 @@ Les ressources de la LFI, augmentées des attributions de produits en provenance
 Ce déficit de 154 M€ est apparu malgré la prise en compte d’un montant complémentaire de 200 M€ en LFI pour tirer les leçons du dérapage de titre 2 observé en 2010. Il était prévisible, ce qui a conduit le CBCM à refuser son visa au document prévisionnel de gestion du titre 2 et, pour la première fois, à émettre un avis défavorable pour sept BOP sur neuf du programme 178 et pour deux BOP sur neuf du programme 212. Le ministère de la défense indique ne pas être parvenu à obtenir la couverture complète par la LFI du déficit prévisible fin 2010, pour un montant de 70 M€. Il précise que les mesures d’économies engagées en 2011, pour un montant de 32 M€, en réduisant l’activité de la réserve opérationnelle et en reportant des recrutements et des mesures catégorielles, n’ont pas été suffisantes pour combler le déficit.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### 2 - Le coût des opérations extérieures a dépassé de 617 M€ le budget prévu en loi de finances initiale pour 2011
 
@@ -114,7 +109,6 @@ La construction budgétaire de la mission Défense repose en partie sur la réal
 Les LFR de juillet et de septembre 2011 ont retiré à la mission Défense 272 M€ d’AE et 267 M€ de CP, en raison principalement de l’appel en garantie de l’Etat dans l’affaire de la vente des frégates à Taiwan à hauteur de 211 M€. Si ces ajustements importants en cours de gestion n’ont pas posé de difficulté majeure pour les AE, compte tenu du niveau élevé de reports de crédits dont dispose la mission, l’exécution en CP aurait connu des difficultés importantes, si le décret d’avance de novembre, entièrement remboursé par la LFR de fin d’année, n’avait pas apporté une ressource complémentaire de 529 M€ pour financer le surcoût des opérations extérieures et le déficit de titre 2.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DEFENSE 9 -->
 
 Une des caractéristiques de la mission est de porter la plus grande part des investissements en titre 5 du budget de l’Etat, investissements dont la part prépondérante concerne les contrats d’armement qui s’étalent sur de nombreuses années. Compte tenu du niveau très élevé d’AE engagées en 2009 dans le cadre du plan d’équipement des forces, les besoins en CP des années ultérieures se trouvent fortement rigidifiés. Ainsi sur le programme 146, le besoin de CP en titre 5 pour  2012 au titre des AE engagées avant le 31 décembre 2011 s’élève à 9,8 Md€, soit un montant supérieur au 9,07 Md€ votés en LFI.
 
@@ -131,7 +125,6 @@ Si à fin 2011, la trajectoire financière prévue, malgré des aléas liés sou
 Elles concernent à hauteur de 15 M€ des dépenses fiscales destinées à accompagner les restructurations en cours dans le ministère, mais aussi à hauteur de 20 M€ à l’exonération d’impôt sur le revenu des personnes physiques des indemnités versées aux réservistes et aux volontaires, qui a été maintenue malgré la recommandation formulée par la Cour en 2011 dans son rapport public annuel.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 7 - Les dépenses d’intervention ont augmenté de 108 M€ depuis 2007
 
@@ -150,7 +143,6 @@ Ces opérateurs, qui interviennent dans le domaine de l’enseignement supérieu
 2- Soutenabilité : Sans que l’on puisse dire que le budget 2012 est insoutenable, la principale difficulté viendra de la rigidité dans la gestion future des crédits de paiement introduits par le volume élevé des AE ouvertes en 2009.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DEFENSE 11 -->
 
 3 – Performance : L’examen de la performance, centré sur le programme 146 - Equipement des forces, fait apparaître que les indicateurs correspondants, s’ils donnent une indication globale, demeurent trop généraux et synthétiques pour être des outils facilement utilisables pour la gestion de ce programme, non plus que, du fait de leur complexité, pour l’information des citoyens.
 
@@ -165,7 +157,6 @@ Ces opérateurs, qui interviennent dans le domaine de l’enseignement supérieu
 -Le ministère de la défense doit améliorer sa gestion budgétaire en présentant des documents prévisionnels de gestion réalistes et sincères mais équilibrés.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DEFENSE 13 -->
 
 # Introduction
 
@@ -205,7 +196,6 @@ la responsabilité du secrétaire général pour l’administration, regroupe la
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Source : RAP 2011 et Direction du Budget
 
@@ -218,7 +208,6 @@ La recherche des moyens financiers nécessaires à la réalisation des objectifs
 ###### 1 Loi 2009-928 du 29 juillet 2009 relative à la programmation militaire pour les années 2009 à 2014 et portant diverses dispositions concernant la défense
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DEFENSE 15 -->
 
 ##### sont destinées à abonder le financement de la politique immobilière et de l’équipement des forces.
 
@@ -227,7 +216,6 @@ Les opérations militaires conduites par la France revêtent un certain niveau d
 Les principaux indicateurs de performance de la mission (« capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France », « taux d’évolution des opérations d’infrastructure programmées », « taux de réalisation des équipements ») visent à mesure la capacité du ministère de la défense à remplir les objectifs qui lui ont été fixés et qui se déclinent en contrats opérationnels pour les armées. Dans le domaine de la dissuasion, les forces nucléaires doivent être capables de réaliser leurs missions à partir de plateformes diversifiées en toutes circonstances et la force océanique stratégique doit garantir la permanence et la capacité de seconde frappe. Dans le domaine conventionnel, chaque armée dispose d’objectifs spécifiques. L’armée de terre doit être capable de déployer pendant un an une force de 30 000 hommes à une distance de 7 000 à 8 000 km du territoire national dans un délai de six mois. Elle doit également mettre en place un dispositif d’alerte de 5 000 hommes et être capable de mobiliser une force de 10 000 hommes sur le territoire national en appui aux autorités civiles. La marine nationale doit être capable de déployer simultanément un groupe aéronaval et deux groupes navals amphibie ou de protection du trafic maritime. L’armée de l’air doit être capable de projeter 70 avions de combat ainsi que deux bases aériennes. Ces objectifs découlent de l’analyse stratégique conduite en 2008 dans le cadre du Livre Blanc sur la défense et la sécurité nationale. Une révision du Livre Blanc a commencé à l’automne 2011 et les premiers résultats ont été publiés en février 2012.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -257,7 +245,6 @@ Malgré la suppression de 9 086 ETPT en 2011 (ce qui porte à un total de 29 647
 ##### Par ailleurs, les faiblesses de la construction budgétaire du titre 2, conduit à constater des écarts importants en fin de gestion. Les dépenses
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DEFENSE 17 -->
 
 de titre 2 atteignent ainsi un montant de 565 M€ supérieur à celui de la LFI en 2011. En prenant en compte les ressources complémentaires prévues au moment de la construction budgétaire (principalement les attributions de produits de 342 M€ du service de santé des armées), l’insuffisance de masse salariale s’élève en 2011 à 224 M€.
 
@@ -274,7 +261,6 @@ Le ministère a indiqué dans la réponse à la contradiction : « Pour 2012, la
 ##### La décision de la Cour d’appel de Paris du 9 juin 2011 confirmant la condamnation de DCN International à verser une indemnité de 460 M€ à Taiwan, a conduit l’Etat à faire jouer sa garantie. La mission Défense a
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 contribué au paiement de cette indemnité à hauteur de 211 M€ en AE et en CP, ces crédits ayant été enlevés à la mission par la LFR de septembre 2011. Par ailleurs, la LFR de juillet 2011 a procédé à des réductions de crédits de la mission défense de 61 M€ en AE et de 56 M€ en CP. Au total, ce sont 272 M€ d’AE et 267 M€ CP qui ont été retirés à la mission Défense dont 262 M€ d’AE et 200 M€ de CP au détriment du programme 146 d’équipements des forces.
 
@@ -287,7 +273,6 @@ Ces aléas de gestion ont pu être absorbés sans difficulté pour ce qui concer
 ##### A noter enfin, que l’augmentation de 1,9 Md€ des AE consommés entre 2010 et 2011 s’explique à hauteur de 1,15 Md€ par le projet immobilier visant à installer l’ensemble du ministère sur le site de Balard et à hauteur de 0,37 Md€ par l’opération conduite en Libye.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DEFENSE 19 -->
 
 Les difficultés ont été plus importantes pour ce qui concerne les CP, dans la mesure où les reports de crédits sont moins importants avec un montant de 210 M€ et où le volume important d’AE engagées en 2009 dans le cadre du programme d’équipement des forces prévu par le Livre blanc a engendré une forte rigidité sur les échéanciers de CP devant couvrir ces achats. Ainsi, sur le programme 146, les AE engagées engendrent un reste à payer de 38 Md€ à fin 2011, créant un besoin de CP de 9,8 Md€ dès 2012. Dans ce contexte, la sous-consommation importante d’AE par rapport aux montants disponibles en 2011 permet d’éviter de rigidifier encore davantage les échéanciers de CP des années à venir. Malgré les reports de crédits de 210 M€ et les attributions de produits et de fonds de concours de 951 M€, la ressource de CP pour 2011 aurait été insuffisante, si le décret d’avance de novembre, remboursé par la LFR de fin d’année, n’avait pas abondé la mission de 529 M€ de CP complémentaires. Pour autant 182 M€ de CP disponibles n’ont pas été consommés, en raison notamment des mesures d’économies arbitrées par le Premier Ministre qui ont engendré un report de 97 M€ de CP sur 2012 et de la mise à disposition tardive d’une partie des attributions de produits.
 
@@ -296,7 +281,6 @@ A noter enfin que la diminution de 415 M€ de CP observée entre 2010 et 2011 n
 L’exécution 2011 est marquée par des difficultés persistantes sur le titre 2. Il continue d’augmenter, malgré la suppression de plus de 29 000 emplois depuis 2007 et sa budgétisation s’est avérée insuffisante de 224 M€ pour couvrir les besoins en gestion, qui ont été comblés grâce aux crédits complémentaires consentis par la LFR de fin d’année, les mesures d’économie de 32 M€ prises en gestion et les
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### réaffectations budgétaires de 90 M€ effectuées au sein de la défense ayant été insuffisantes.
 
@@ -331,7 +315,6 @@ Le programme 144 ne présente pas d’écart important entre la programmation en
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DEFENSE 21 -->
 
 ###### Source : Direction du Budget
 
@@ -342,7 +325,6 @@ Une croissance des effectifs a été prévue sur le programme avec 8 623 ETPT en
 Le programme 178 a été marqué, au cours des années récentes, par deux difficultés principales de programmation. La première concerne la difficulté à prévoir de façon suffisamment fiable l’évolution du titre 2, tandis que la seconde concerne la sous-budgétisation récurrente du surcoût des opérations extérieures. Dès la programmation budgétaire
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 2011, il était à craindre de nouvelles insuffisances de ressources sur ces deux sujets.
 
@@ -373,7 +355,6 @@ Le programme 178 porte la plus grande partie des effectifs de la mission avec 25
 ##### Par ailleurs, malgré la suppression de 19 483 ETPT sur ce programme entre 2007 et 2010, la masse salariale a poursuivi sa croissance sur cette période et les économies qui devraient en résulter sur
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DEFENSE 23 -->
 
 les crédits de fonctionnement ont été peu visibles : la diminution en exécution des crédits de paiements du hors titre 2 entre 2009 et 2010 s’expliquant principalement par des économies prises sur les budgets d’entraînement des forces, qui est tombé pour l’armée de terre à une moyenne de 117 jours par an en 2011, alors que la loi de programmation militaire tablait sur un volume de 150 jours par an.
 
@@ -399,7 +380,6 @@ Outre les moyens interarmées de planification, de logistique et de soutien, ce 
 Le programme 212 porte les activités de soutien de la défense, notamment la politique liée à l’immobilier et aux infrastructures, ainsi que la politique d’accompagnement des ressources humaines. A ce titre, il porte un certain nombre de surcoûts liés aux réformes en cours, que ce soit au niveau des compensations territoriales ou de l’adaptation des infrastructures pour accompagner la refonte de la carte militaire en cours de mise en œuvre. La programmation a eu par le passé tendance à retenir des hypothèses optimistes en matière de recettes exceptionnelles attendues des cessions immobilières.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t258 pages=24 -->
 - **Titre** : Le programme 212 de 2007 à 2011
@@ -426,7 +406,6 @@ Le programme 212 porte les activités de soutien de la défense, notamment la po
 La programmation budgétaire a fait preuve, au cours des années passées, d’un excès d’optimisme en matière de recettes liées aux cessions immobilières, qui sont destinées à financer la mise à niveau des infrastructures du ministère. En 2010, 192 M€ de recettes ont été engrangées pour une prévision de 700 M€, tandis qu’en 2009, les recettes réalisées se sont élevées à 425 M€ pour une prévision de 972 M€. En 2011, la programmation budgétaire a prévu un montant de recettes se limitant à 158 M€. Les principales cessions qui concernent en particulier les emprises parisiennes du ministère, ont été repoussées à l’année 2013. Leur réalisation suppose que le projet de regroupement de l’ensemble des états-majors et de l’administration centrale sur le site de Balard soit mené à bien avec un déménagement envisagé fin 2014 : pour ce faire, 1,15 Md€ d’AE ont été programmées en 2011, ce qui explique l’augmentation des AE par rapport à 2010.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DEFENSE 25 -->
 
 L’augmentation des dépenses du programme depuis 2009 traduit notamment la montée en puissance des surcoûts d’accompagnement des restructurations. La LFI 2011 prévoit notamment la croissance des CP consacrés à la mise à niveau de l’infrastructure (+352 M€ en titre 5 par rapport à la LFI 2010), qui s’explique par les retards d’investissements des années passées et le nombre très élevé de déplacements d’unités dans le cadre de la refonte de la carte militaire. Dans une moindre mesure, les CP consacrés sur le titre 3 au logement familial progressent de 29 M€, tandis que ceux consacrés en titre 5 à l’accompagnement des restructurations augmentent de 58 M€. Au total, la politique immobilière du ministère et celle relative à l’accompagnement des restructurations sont programmées pour un montant de CP de 1,82 Md€ en 2011.
 
@@ -437,7 +416,6 @@ Hors effet non récurrent lié au transfert vers le programme 146 en 2009 de la 
 Le programme 146 porte les contrats d’armement à long terme. Un volume très important d’AE a été engagé en 2009, dans le cadre des commandes passées à l’industrie pour assurer le renouvellement des principaux équipements des armées (véhicules blindés VBCI et hélicoptères Tigre, frégates FREMM et sous-marins nucléaires d’attaque Barracuda, avions Rafale et A400M, etc.). Ceci crée une grande rigidité en matière de besoins de CP pour les années à venir, dans un contexte où des hypothèses peu prudentes ont été retenues dans la programmation budgétaire. Ainsi, la réalisation de recettes exceptionnelles liées aux cessions de bandes de fréquence doit apporter une partie des moyens de paiement, tandis que l’exportation de l’avion Rafale doit permettre de limiter les commandes annuelles de l’armée de l’air.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t191 pages=26 -->
 - **Titre** : Le programme 146 de 2007 à 2011
@@ -466,7 +444,6 @@ Outre le montant inscrit en LFI, il était prévu en 2011 la réalisation de 850
 L’Etat s’est engagé auprès de l’industrie à garantir la production de 11 appareils Rafale par an, quitte à augmenter le volume de ses livraisons en cas d’insuccès à l’export. Les hypothèses qui prévoyaient quatre exportations en 2011 ont du être revues, aucun contrat n’ayant été signé, et le ministère a été contraint de programmer en 2011 la livraison de 11
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DEFENSE 27 -->
 
 ##### appareils, au lieu des sept initialement prévus, ce qui engendre un besoin complémentaire d’environ 300 M€ de CP.
 
@@ -498,7 +475,6 @@ L’examen de la programmation budgétaire 2011 met en évidence les insuffisanc
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source : Direction du Budget Pour ce qui est des AE, les reports de crédits de 55 M€ sur le hors titre 2 ont permis d’absorber les annulations de crédits de 10 M€ effectuées par les LFR de juillet et de septembre, ainsi que la ponction de 40 M€ opérée par le décret d’avance de novembre pour financer le l’insuffisance de titre 2.
 
@@ -526,7 +502,6 @@ L’exécution budgétaire sur le programme 178 en 2011 s’est heurtée à deux
 ###### Source Direction du Budget et RAP 2011
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DEFENSE 29 -->
 
 Concernant le titre 2, malgré des attributions de produits d’un montant de 341 M€, supérieurs de 49 M€ à la prévision, qui sont venues s’ajouter à la ressource de la LFI, une insuffisance de masse salariale de 219 M€ est apparue sur le programme 178. Elle s’explique seulement à hauteur de 70 M€ par le surcoût des opérations extérieures, les deux tiers de ce chiffre étant liés à l’opération conduite en Libye qui n’était pas prévisible lors de la programmation budgétaire. Il en résulte donc une insuffisance de masse salariale, hors opérations extérieures, de 149 M€, qui témoigne de la difficulté, observée depuis plusieurs années, qu’éprouve le ministère pour fiabiliser ses prévisions de titre 2. Les dérapages proviennent notamment de la masse salariale « socle », malgré une réduction d’effectif de 9 505 ETPT sur le programme 178 en 2011 supérieure de 800 ETPT à la prévision de gestion. L’évolution constatée provient d’une mauvaise maîtrise du « glissement vieillesse technicité », sous les effets conjugués d’un repyramidage des structures d’encadrement du programme, de la non budgétisation des mesures «bas salaires », d’un déficit issu de la gestion 2010 non pris en compte pour 70 M€ par la loi de finances initiale et de moindres départs au sein des personnels d’encadrement qui déforment la pyramide du schéma d’emploi. Ce déficit a été comblé par décret d’avance, financé par les ressources complémentaires apportées par la LFR et par l’annulation de crédits hors titre 2 sur la mission défense pour 90 M€. Les mesures d’économies prises en gestion pour 32 M€ se sont avérées insuffisantes.
 
@@ -535,7 +510,6 @@ Concernant la sous-budgétisation du surcoût des opérations extérieures (budg
 En 2011, le programme 178 a donc bénéficié d’un apport net de ressources complémentaires par les LFR de 604 M€, montant important au regard de la crise des finances publiques. Pour autant, les résultats produits sont mitigés : si les armées sont intervenues avec succès de façon décisive en Côte d’Ivoire et en Libye, les indicateurs sur la disponibilité
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### des matériels en métropole et sur l’entraînement des forces sont en diminution.
 
@@ -569,7 +543,6 @@ Concernant les recettes exceptionnelles liées aux cessions immobilières, elles
 ##### L’exécution budgétaire sur le programme 146 en 2011 a été marquée par des annulations très importantes de crédits à l’occasion des
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DEFENSE 31 -->
 
 LFR de juillet et de septembre 2011 (262 M€ en AE et 200 M€ en CP) et par l’arrivée tardive des recettes exceptionnelles sur le CAS « fréquences », qui, bien que plus élevées que la prévision (perception de 936 M€ de recettes pour une prévision de 850 M€), n’ont pu être utilisées pour payer des factures du programme 146 que pour 89 M€ en 2011.
 
@@ -591,7 +564,6 @@ LFR de juillet et de septembre 2011 (262 M€ en AE et 200 M€ en CP) et par l�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Au niveau des CP, les retraits de crédits n’ont été que partiellement compensés par les attributions de produits et les fonds de concours pour un montant de 79 M€, ainsi que par les transferts d’autres administrations pour 28 M€. Une fois de plus, l’équipement des forces sert donc de variable d’ajustement au bouclage du budget du ministère, dans un contexte où le programme 146 ne bénéficie plus, comme lors des deux années précédentes, des crédits du plan de relance de l’économie. Malgré tout, des équipements majeurs ont continué à être livrés en 2011 : 4 036 équipements du fantassin FELIN, 153 missiles anti-aériens ASTER, six hélicoptères TIGRE, 100 véhicules d’infanterie VBCI, 11 avions de combat RAFALE et quatre hélicoptères NH90.
 
@@ -602,7 +574,6 @@ L’exécution 2011 s’est caractérisée par des difficultés importantes sur 
 L’autre élément marquant concerne le programme 146 qui a subi des annulations importantes de crédits lors des LFR de juillet et de septembre (262 M€ d’AE, 200 M€ de CP) et dont le besoin de CP est très élevé du fait de l’important volume d’AE engagées en 2009 pour le plan d’équipement des forces. Le programme est plus que jamais dépendant des aléas liés à la perception et à l’utilisation des recettes exceptionnelles liées à la cession des fréquences : en 2011, contrairement aux années précédentes, ces recettes ont été meilleures que les prévisions avec un montant perçu de 936 M€ pour une prévision s’élevant à 850 M€; l’arrivée tardive de ces recettes sur le CAS « fréquence » n’a cependant permis l’utilisation que de 89 M€ en 2011 sur le programme 146.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DEFENSE 33 -->
 
 L’exécution du programme 212 est marquée par l’engagement de 1,15 Md€ d’AE dans le cadre du projet de regroupement de l’administration centrale du ministère sur le site de Balard. Les recettes exceptionnelles liées aux cessions immobilières se sont élevées à 109 M€ pour 158 M€ de prévisions : dans ce domaine, les enjeux majeurs se situent en 2013, année où le ministère doit céder ses principales emprises parisiennes, en vue du déménagement sur le site Balard.
 
@@ -617,14 +588,12 @@ L’exécution du programme 212 est marquée par l’engagement de 1,15 Md€ d�
 Le CBCM du ministère de la défense a notifié, dans sa note du 7 avril 2011, sa décision de refuser de viser le document prévisionnel de gestion du titre 2 de la mission défense pour 2011. Outre le fait que les informations communiquées par la défense sont incomplètes et insuffisamment détaillées, la note indique : « Au plan budgétaire, le DPG ministériel du titre 2 fait apparaître une insuffisance de 203 M€ (réserve non levée) et de 108 M€ (réserve levée). (…) Ces éléments font apparaître clairement une insoutenabilité du titre 2 du ministère de la défense. » Ainsi, le déficit constaté en fin d’exercice sur le titre 2, principalement sur le programme 178 était connu et les décisions de gestion prises n’ont pu le résorber. Le ministère de la défense a pris des mesures d’économies de 32 M€ en réduisant le format de la réserve opérationnelle, en reportant des recrutements et en réduisant les mesures catégorielles. Les moindres départs observés au second semestre ont cependant limité l’impact de cette mesure. Tout se passe comme si le financement du titre 2 de la mission ne pouvait être assuré sans demander une rallonge budgétaire au Parlement en fin d’année. Il convient toutefois de noter que le ministère de la défense commence à prendre la mesure du fait que cette situation ne saurait être regardée comme satisfaisante. La réponse au questionnaire de contrôle indique à ce propos : « Une démarche a été lancée par la direction des affaires financières, la direction des ressources humaines et l’état-major des armées pour renforcer le pilotage de la masse salariale et des effectifs. Les objectifs poursuivis sont l’amélioration de la connaissance des déterminants de la dépense salariale et le resserrement de son pilotage d’une part, la fiabilisation des prévisions d’effectifs et de masse salariale d’autre part. Dans le cadre de la réorganisation de la direction des affaires financières, la création d’un nouveau pôle dédié au pilotage et au suivi de la masse salariale démontre encore la priorité donnée à ce sujet. » Il reste à espérer que ces actions permettront d’éviter de nouveaux dérapages en 2012.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Par ailleurs, pour la première fois en 2011, le CBCM a émis des avis défavorables pour sept BOP sur neuf du programme 178, les deux BOP recevant un avis favorable avec réserves étant ceux du soutien santé et du soutien des forces. Par ailleurs, deux BOP sur neuf du programme 212 ont également fait l’objet d’un avis défavorable. Concernant le programme 178, le CBCM indique « L’examen des 9 BOP du programme 178 fait apparaître un déficit global de 863,49 M€ (réserve non levée) dont 181,17 M€ pour le titre 2 et 682,32 M€ pour le hors titre 2, ce qui traduit une situation d’insoutenabilité budgétaire. » Concernant le programme 212, le CBCM mentionne : « S’agissant du titre 2 les prévisions de dépense font apparaître un déficit  de 25,86 M€ (réserve non levée) et de 20,71 M€ (réserve levée). Il est à noter que le déficit est imputable à 2 BOP : le BOP 21272 (APRH) et le BOP 2127B (ARD). » Il semble que les mesures prises en gestion, qui ont permis 32 M€ d’économies en réduisant l’activité des réservistes, en reportant des recrutements et en réduisant les mesures catégorielles, se soient avérées insuffisantes pour rétablir l’équilibre du titre 2 des BOP concernés.
 
 Il convient par ailleurs de noter que les mises en réserve sur la mission défense se sont élevées à 95 M€ sur le titre 2 (0,5% des crédits de titre 2 de la mission) et pour le hors titre 2 à 1 111 M€ en AE et 884 M€ en CP. La levée intégrale des réserves du titre 2 est intervenue le 2 novembre 2011, sans permettre le comblement du déficit de la mission, et la totalité des réserves hors titre 2 des programmes 146 et 178 en AE et en CP ont été levées à la même date. Les réserves hors titre 2 des programmes 144 et 212 ont quant à elles font l’objet de levée partielle le 7 décembre 2011 laissant un reliquat de 48 M€ en CP sur le programme 144 et de 100 M€ en AE sur le programme 212. De manière générale, l’équilibre des documents prévisionnels de gestion, pour les BOP qui ne sont pas déficitaires, présupposent la levée de la réserve, condition de leur équilibre, ce qui enlève auxdites réserves leur fonction naturelle visant à faire face aux aléas de gestion.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DEFENSE 35 -->
 
 Il paraît souhaitable que le ministère de la défense parviennent à présenter une programmation budgétaire réaliste et en équilibre. Cet objectif paraît toutefois difficile à atteindre selon la réponse à la contradiction reçue du ministère de la défense qui souligne « la difficulté à présenter des « documents prévisionnels de gestion réalistes », dès lors que certains facteurs entraînent une sous-dotation chronique de la programmation du titre 2 et que le programme 178 est fortement dépendant des variations induites par les opérations extérieures et la volatilité des prix du carburant ». Il convient cependant de noter que ce ne sont pas les facteurs invoqués qui ont contribué au déficit du titre 2 en 2011, le surcoût OPEX n’ayant contribué qu’à 70 M€ de déficit sur les 149 M€ constatés sur le programme 178.
 
@@ -635,7 +604,6 @@ Enfin, l’exercice 2010 avait été marqué par un niveau élevé d’intérêt
 Compte tenu de l’insoutenabilité budgétaire du titre 2 et d’un certain nombre de BOP de la mission, le CBCM a refusé son visa au document prévisionnel de gestion du titre 2 de la défense et, pour la première fois, a émis un avis défavorable pour sept BOP sur neuf du programme 178 et pour deux BOP sur neuf du programme 212. Les mesures prises suite à ce refus de visa et à ces avis défavorables n’ayant pas été suffisantes, l’année 2011 s’est conclue par la constatation des
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### déficits et la sollicitation du Parlement pour obtenir des ressources complémentaires en LFR.
 
@@ -690,7 +658,6 @@ Le ministère de la défense attendait des économies substantielles des réform
 ###### Source : DAF du ministère de la défense
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DEFENSE 39 -->
 
 Compte tenu des interrogations que la comparaison de ces estimations avec les données d’exécution budgétaire font naître quant à la réalité des économies réellement engrangées sur les années 2008 à 2011, le ministère de la défense a effectué en 2011 un travail de rapprochement de l’estimation avec les données d’exécution pour le titre 3. Il en résulte un volume cumulé d’économies de titre 3 de 1 671 M€ (soit 43 M€ de moins que les 1 714 M€ présentés dans le tableau ci-dessus) mais, selon la réponse au questionnaire de contrôle, « ce chiffrage est susceptible d’évoluer, dans la mesure où il doit faire l’objet de consolidations et de compléments, mais dans des proportions qui devraient être inférieures à 10%. ».
 
@@ -701,7 +668,6 @@ Pour ce qui est des économies de titre 2 proprement dites, le tableau est mis �
 2 501,28 M€ - 295,52 M€ sur la ligne économies de titre 2 du tableau « Estimation des économies attendues des réformes ». 3 19 528 M€ - 19 282 M€ sur la ligne mission du tableau « Evolution des effectifs et de la masse salariale depuis 2009 »
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### 2010 et supérieur de 118 M€ au document prévisionnel de gestion qui avait été présenté en déficit, l’augmentation par rapport à 2010 étant entièrement expliquée par l’évolution des dépenses de pensions et de surcoût des opérations extérieures.
 
@@ -720,7 +686,6 @@ Si la présentation des objectifs a grandement varié, le « cœur » du systèm
 A partir de 2008, le nombre de sous-indicateurs ayant mécaniquement augmenté, les indicateurs ont été globalisés sous l’impulsion des recommandations du comité ministériel d’audit comptable et financier, sans pour autant mettre en œuvre les pistes destinées à équilibrer la présentation avec des informations plus ciblées sur les programmes les plus défaillants.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DEFENSE 41 -->
 
 La mise en œuvre asymétrique de l’audit, très pertinent, du CMACF a déséquilibré l’architecture du programme 146 en accentuant son caractère synthétique sans l’équilibrer par un surcroît d’informations plus précises sur les défaillances majeures. Elle a en effet débouché sur des indices très synthétiques et très complexes, souvent calculés de manière transversale à partir de moyennes ou de ratios dérivés.
 
@@ -737,7 +702,6 @@ Elle conclut également à la nécessité de procéder au remplacement de plusie
 En conclusion se pose la question de l’amélioration souhaitable des documents de performance du programme 146 : muet sur les trous capacitaires pour des raisons de confidentialité, il ne permet pas d’éclairer la décision du Parlement sur les choix budgétaires à faire pour optimiser l’équipement de nos armées ; doté d’indicateurs très généraux et globaux, il n’est pas non plus un outil actif pour le pilotage de la performance et la gestion du programme ; très complexe du fait de la nature de ses indicateurs, il reste très abstrait pour le citoyen ou le contribuable.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ## III - ANALYSES SPECIFIQUES DE QUATRE
 
@@ -776,7 +740,6 @@ De façon générale et selon une présentation correspondant au périmètre de 
 ###### Source :DAF du ministère de la défense
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### L’examen détaillé de l’exécution de la mission sur la période 2009-2011 montre que certaines hypothèses optimistes ne se sont pas réalisées et ont du être compensées par d’autres moyens.
 
@@ -791,7 +754,6 @@ Pour la période 2011-2013, il est à craindre que l’augmentation de ressource
 Le concomitance du lancement de la loi de programmation militaire 2009-2014 et du budget triennal 2009-2011 a permis de faciliter la synchronisation des deux exercices, ce qui constitue une avancée importante par rapport au passé. Un processus vertueux avec la définition des menaces, des objectifs et des moyens nécessaires pour y faire face dans le Livre blanc de 2008 a précédé une déclinaison physico-financière englobant l’ensemble des titres de la mission dans la loi de programmation militaire 2009-2014, avant d’être traduite au niveau budgétaire dans la loi de programmation
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DEFENSE 45 -->
 
 ##### pluriannuelle des finances publiques 2009-2011 et décliné dans les LFI.
 
@@ -823,7 +785,6 @@ La période 2011-2013 s’annonce plus difficile avec, dès la LFI 2012, un reta
 ##### Les dépenses fiscales ne constituent pas des montants significatifs au regard de la masse de la mission défense. Deux dépenses fiscales ont
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 par ailleurs été supprimées sur la période : il s’agit de l’exonération de la taxe intérieure sur les produits pétroliers pour les carburants des armées qui a pris fin en 2009 et du dispositif de crédit d’impôt pour les employeurs de réservistes qui n’a pas été prolongé au-delà du 31 décembre 2008.
 
@@ -840,7 +801,6 @@ Dans le même temps, le ministère a été conduit à créer quatre nouvelles me
 Au-delà de ces mesures fiscales mises en place pour accompagner les restructurations dont les dispositifs doivent prendre fin en 2015, la principale mesure en vigueur en 2011 demeure l’exonération d’impôt sur le revenu des personnes physiques des indemnités versées aux réservistes et aux volontaires. Cette mesure qui bénéficie à 32 500 personnes pour un coût de 20 M€ constitue la mesure fiscale la plus onéreuse de la mission et a été maintenue malgré les recommandations formulées par la Cour à ce sujet dans son rapport public annuel début 2011. Dans la réponse à la contradiction, le ministère de la défense maintient sa position indiquant que « La suppression de l’exonération d’impôts des indemnités versées aux réservistes fragiliserait la politique de réserve militaire qui correspond pleinement à l’esprit du lien armées-Nation et au rôle que le Livre blanc entend confier aux réservistes. » La direction du budget indique en revanche partager l’avis de la Cour soulignant que « cette exonération ne compense aucune charge effective. »
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DEFENSE 47 -->
 
 Le coût des mesures fiscales de la mission Défense a augmenté sur la période passant de 22 M€ en 2007 à 35 M€ en 2011, avec un pic de 53 M€ en 2008. Si les mesures relatives à l’exonération de la taxe intérieure sur les produits pétroliers pour les carburants des armées et si le crédit d’impôt pour les employeurs de réservistes ont pris fin, quatre nouvelles mesures ont été créées au sein du programme 212 pour accompagner les réformes en cours sur la période 2008-2015. Deux d’entre elles concernent des exonérations d’impôt sur le revenu des personnes physiques pour les pécules et les indemnités versées dans le cadre des départs volontaires pour un coût annuel de 15 M€, tandis que les deux autres concernent des avantages accordés aux entreprises implantées dans les zones de restructuration défense pour un coût estimé à environ 1 M€.
 
@@ -867,7 +827,6 @@ La principale mesure fiscale de la mission demeure l’exonération d’impôt s
 ###### Source : Direction du Budget
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### 1. Les dépenses d’intervention du programme 144
 
@@ -886,7 +845,6 @@ La principale dépense du programme concerne la participation de la France à l�
 Dans la mesure, où la séparation entre les versements liés aux opérations extérieures et ceux liés au fonctionnement récurrent de l’OTAN n’a pas été homogène dans le temps, il est nécessaire pour l’analyse de reconstituer une contribution hors opérations extérieures qui est restée stable à environ 139 M€ par an en moyenne sur la période et une contribution liée aux opérations extérieures qui a évolué en fonction des opérations conduites. En 2011, les principales opérations conduites
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DEFENSE 49 -->
 
 ##### dans le cadre de l’OTAN sont l’intervention en Afghanistan (3 600 personnels français), l’intervention en Libye à présent achevée et la mission au Kosovo (300 personnels).
 
@@ -907,7 +865,6 @@ La quasi totalité des dépenses d’intervention du programme 212, concerne l�
 ##### Le programme 212 comporte également des dépenses en faveur d’organismes conduisant des actions en faveur de la culture et du patrimoine des armées. Toutefois, les montants concernés sont de faible ampleur (160 000 € en 2011).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Les dépenses d’intervention de la mission Défense sont passées d’un montant de 244 M€ de CP exécutés en 2007 à un montant de 353 M€ en 2011. La plupart de ces dépenses revêtent un caractère fort de rigidité et sont liées aux engagements internationaux de la France : participation à l’OTAN pour un montant stable d’environ 139 M€ par an, participation aux opérations extérieures de l’OTAN pour un montant dépendant du volume des opérations extérieures auxquelles la France décide de participer (48 M€ en 2011  en croissance sur la période), contribution à l’Organisation conjointe en matière d’armement pour un montant dépendant des programmes d’armements communs portés par cette organisation (30 M€ en 2011 en croissance sur la période) et subvention à la République de Djibouti en contrepartie du stationnement des forces pour un montant stable de 20 M€ sur la période.
 
@@ -938,7 +895,6 @@ En 2011, la mission Défense a dépensé 339 M€ de CP en subventions aux opér
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DEFENSE 51 -->
 
 ###### Source : DAF du ministère de la défense
 
@@ -959,7 +915,6 @@ Indépendamment de toute appréciation sur la pertinence du rattachement de ces 
 Concernant les emplois, le ministère de la défense indique qu’à périmètre constant (avant transferts et hors Académie de la marine qui n’est plus opérateur de l’Etat en 2011), le plafond d’emplois de l’ensemble des opérateurs a été réduit de huit équivalents temps plein sur la période, ce qui paraît très modeste. Outre le principe général du non remplacement d’un départ à la retraite sur deux, les objectifs prennent en effet en compte « des contraintes particulières, notamment les faibles marges de manœuvre des musées et le maintien des effectifs de l’office national d’études et de recherche aérospatiales. » Cette approche revient à exonérer quatre opérateurs sur dix de l’application du principe du non remplacement d’un départ à la retraite sur deux.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Concernant les autres dépenses, la part de la subvention de charges de services publics consacrée à l’investissement est restée inchangée sur la période, tandis que pour les dépenses de fonctionnement hors masse salariale, un objectif de réduction de 5% a été fixé. Le ministère a mis en place un plan d’accompagnement pour aider les opérateurs à réduire leurs charges, en leur donnant accès aux marchés ministériels et interministériels pour les achats et en développant des chantiers de mutualisation. Si globalement, les subventions ont pu diminuer de 6% entre 2010 et 2011, elles demeurent cependant à un niveau supérieur de 27% au montant de 2007.
 
@@ -974,7 +929,6 @@ Les 10 opérateurs de la mission Défense bénéficient en 2011 de 339 M€ de s
 \1. La mission défense doit tenir compte dans ses prochains travaux de budgétisation du retard et de la réduction probable des ressources extrabudgétaires. Cette recommandation faisait suite aux importants écarts observés en 2009 et en 2010 entre les recettes attendues et les recettes réalisées au titre de la cession des biens immobiliers et des bandes de fréquences hertziennes. En 2009, 454 M€ de recettes avaient été réalisées pour un
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DEFENSE 53 -->
 
 ##### montant attendu de 1 637 M€, tandis qu’en 2010, 192 M€ de recettes avaient été obtenues pour un montant prévu de 1 300 M€.
 
@@ -989,7 +943,6 @@ La recommandation est donc reformulée pour l’axer sur les recettes immobiliè
 En 2011, la direction des affaires financières indique avoir fourni en temps et en heure au CBCM l’ensemble de la documentation demandée par celui-ci dans sa note du 26 octobre 2010 pour les besoins de l’examen de la programmation budgétaire initiale et des documents prévisionnels de gestion. Cette documentation inclut notamment les échéanciers de restes à payer, ainsi que le schéma d’emploi et les prévisions de flux par catégorie d’emplois qui n’avaient pas été fournis les années précédentes. Le CBCM reconnaît la réalisation de certains progrès, mais estime que la production des documents reste tardive, même si le délai a été réduit. L’essentiel de la recommandation a été mise en œuvre, mais les efforts doivent être maintenus.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 \3. La mission Défense doit, par tous moyens appropriés, évaluer beaucoup plus finement l’impact économique de ses décisions. Cette recommandation tenait au fait que le ministère de la défense n’était pas en mesure d’évaluer de façon chiffrée l’impact sur l’emploi et sur la croissance des mesures prises dans le cadre du plan de relance de l’économie. La mission défense a bénéficié de crédits de paiement dans le cadre de ce plan à hauteur de 1,86 Md€ en 2009 et 2010.
 
@@ -1002,7 +955,6 @@ Le ministère estime ne pas être en mesure d’allouer suffisamment de ressourc
 En décembre 2010, le comité de modernisation du ministère a confié la responsabilité du suivi des réformes à un groupe de travail comprenant notamment l’état-major des armées, la mission de coordination des réformes, la direction des affaires financières et les responsables de programmes. Ce groupe bénéficie d’une équipe d’appui composée de deux agents de catégorie A et d’un officier qui fournit une aide technique aux chefs de projets et réalise la synthèse des estimations réalisées. En outre, le ministère a bénéficié en 2011 de l’appui technique et méthodologique d’un cabinet de consultants, dont deux salariés ont renforcé l’équipe d’appui et de la direction générale de modernisation de l’Etat. Enfin, le groupe de travail s’est appuyé sur un vaste réseau de correspondants dans de nombreuses structures du ministère : les bureaux finances et organisation des états-majors d’armées, le service du commissariat des armées, le centre de pilotage et de conduite du soutien, le service de l’infrastructure de la défense et la direction de la mémoire du patrimoine et des archives. Cet effort a permis de présenter des premiers résultats au comité de modernisation du ministère en décembre 2011 et au Parlement en janvier 2012.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION DEFENSE 55 -->
 
 Ces résultats concernent les économies de titre 3 pour lesquelles un travail de réconciliation avec les données budgétaires des années 2008, 2009 et 2010 a été effectué, ce qui a permis d’affiner les estimations qui ressortent à une économie nette cumulée de 1,67 Md€ 2008 pour le fonctionnement sur la période 2008-2015, toutes choses étant égales par ailleurs par rapport à la situation avant réforme. La direction aux affaires financières indique toutefois à propos de ce montant : «Ce chiffrage est susceptible d’évoluer, dans la mesure où il doit faire l’objet de consolidations et de compléments, mais dans des proportions qui devraient être inférieures à 10%. ». Les autres économies attendues des réformes (5,41 Md€2008 sur le titre 2 et 0,44 Md€2008 sur le titre 5 pour la période 2008-2015) font toujours l’objet d’estimations sur la base de modèles mis à jour chaque année, mais ne sont pas véritablement réconciliées avec les données d’exécution budgétaire.
 
@@ -1017,7 +969,6 @@ Le ministère a donc déployé des efforts pour mettre en œuvre la recommandati
 ##### Au titre de l’exercice 2011, la Cour formule les recommandations suivantes :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Recommandation n°1 : La mission Défense doit limiter le recours, dans sa programmation budgétaire à des ressources extrabudgétaires immobilières, incertaines dans leur montant et dans leur calendrier de réalisation.
 

@@ -70,7 +70,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - A - Une contraction des moyens en LFI 2025, compensée en exécution par une consommation plus complète qu’en 2024 — p. 57
@@ -119,7 +118,6 @@ En programmation initiale, la mission est caractérisée par une baisse très ma
 Ces évolutions doivent être lues en neutralisant des modifications d’architecture budgétaire qui brouillent les comparaisons : création du programme 384 et transfert du titre 2 du programme 209 vers le programme 105. Le recentrage apparent du programme 209 sur le bilatéral et la baisse du multilatéral s’expliquent ainsi à la fois par une réduction réelle sous contrainte et par un effet de périmètre lié au basculement d’une partie des contributions vers le programme 384.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Une gestion 2025 marquée par la contrainte : services votés, régulation substantielle et ajustements de fin de gestion
 
@@ -184,7 +182,6 @@ La mission Aide publique au développement recouvre, en 2025, cinq programmes re
 [^2]: 2 Cf. règlement (UE) 2021/947 établissant l’instrument de voisinage, de coopération au développement et de coopération internationale — Europe dans le monde (Neighbourhood, Development and International Cooperation Instrument, NDCI) qui a créé un instrument unique regroupant 10 instruments séparés issus du cadre financier pluriannuel (CFP) 2014-2020 et du Fonds européen de développement qui était précédemment en dehors du budget de l’UE.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - le programme 384 – Fonds de solidarité pour le développement, créé en 2025, et placé sous la responsabilité de la DGM rebudgétise le dispositif antérieurement financé par des ressources affectées au Fonds de solidarité pour le développement (FSD). Il est doté en LFI 2025 de 738 M€ en AE = CP, correspondant à l’ordre de grandeur des ressources historiques (ancienne fraction de la taxe sur les billets d’avion (TSBA) et de taxe sur les transactions financières (TTF)). Le programme est réparti entre deux budgets opérationnels de programme (DGM : 487 M€ ; DG Trésor : 251 M€) et finance principalement des contributions multilatérales (santé mondiale, climat, éducation), en articulation avec les programmes 110 et 209.
 
@@ -279,7 +276,6 @@ En 2025, la mission Aide publique au développement est marquée par une baisse 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La contraction des crédits en 2024 et 2025 a conduit à complexifier la gestion et à revoir à la baisse en budgétisation initiale (-45,6 % entre 2023 et 2025) mais aussi en cours d’année, plusieurs dépenses.
 
@@ -306,7 +302,6 @@ Le programme 209 Solidarité à l’égard des pays en développement connaît, 
 Le programme 365 Renforcement des fonds propres de l’Agence française de développement a été doté, en LFI 2025, de 145 M€ en AE = CP (contre 150 M€ en LFI 2024). Ces crédits correspondent aux besoins de fonds propres de l’Agence française de développement (AFD) et sont liés au respect des normes prudentielles qui s’imposent à elle en tant que société de financement. Cette augmentation de capital est réalisée chaque année au travers du compte d’affectation spéciale « Participations financières de l’État ».
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Le programme 370 Restitution des biens mal acquis est doté, en LFI 2025, de 32 M€ en AE sans aucun CP, aucune ouverture n’étant prévue en 2026.
 
@@ -325,7 +320,6 @@ Dans le même temps, 2025 se distingue par la baisse très significative de la d
 [^3]: 3 Les moyens alloués au dispositif FSD depuis 2017 se composaient de 210 M€ de taxe sur les billets d’avion (TSBA) et de 528 M€ de taxe sur les transactions financières (TFF).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’année 2025 illustre, en outre, la mécanique des « pics » d’AE induits par les cycles de reconstitution. La reconstitution de l’Association internationale de développement (AID-21) a conduit à un engagement de la France de 1,2 Md€, inférieur à celui de l’AID-20 (1,5 Md€). La DG Trésor souligne que cet engagement, décidé fin 2024, s’est traduit par des AE 2025 sans CP associés sur l’exercice, le calendrier de paiement débutant en 2026 avec un profil par défaut sur neuf ans, la France n’ayant pas demandé d’accélération. La coexistence d’un pic d’AE et d’une enveloppe de CP fortement réduite accroît, mécaniquement, le risque de tensions de moyen terme, sauf ajustement explicite du profil de paiement et arbitrage entre instruments.
 
@@ -336,7 +330,6 @@ Enfin, tirant les enseignements des annulations et sous-exécutions 2024, la DG 
 [^4]: 4 Créé en 2014, le FEXTE est un instrument financé par la Direction générale du Trésor et mis en œuvre par l’Agence française de développement (AFD), qui permet de réaliser des projets de coopération technique dans les pays d’intervention de l’AFD en mobilisant l’expertise et le savoir-faire français et susceptibles de générer des retombées économiques pour la France. Ces dernières années, environ une quarantaine d’opérations FEXTE sont engagées chaque année. 5 Le FASEP est un fonds destiné à financer des études de faisabilité ou des projets démonstrateurs de technologies vertes et innovantes au bénéfice d’autorités publiques étrangères dans les pays en développement. Il s’agit d’un don -ou d’une avance remboursable- destiné à amorcer des projets menés par les entreprises françaises, dans un double objectif de soutien à l’export et d’aide aux pays en développement.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 ###### 2 - Un programme 209 recentré avec des AE=CP majoritaires, mais une dynamique AE≠CP devenue moins lisible du fait des transferts vers le programme 384
 
@@ -353,7 +346,6 @@ En coopération multilatérale, la principale évolution de 2025 est périmétri
 [^6]: 6 La mission initiale d’un expert technique international est généralement de 2 ans, renouvelable une fois (auprès du même État ou organisme) pour une durée totale maximale de 4 ans.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le MEAE recense, en LFI 2025, quatre lignes budgétées en AE≠CP : Expertise France (hors ETI, 32 M€ AE ; 13,8 M€ CP), Canal France International (10,1 M€ AE, 9,4 M€ CP), aide-projet AFD (585,8 M€ AE, 807,3 M€ CP) et loyer de la Maison de la Francophonie (0,6 M€ AE, 6,8 M€ CP). Le cas du loyer de la Maison de la Francophonie demeure un exemple de justifications conformes aux principes de la LOLF. Il s’agit d’un engagement juridique sur dix ans (engagement pris en 2020 pour un montant de 59,4 M€) avec des paiements annuels et des AE initiales déjà engagées. Le MEAE souligne toutefois que le reste à verser est estimatif, car il est indexé sur l’Indice des loyers des activités tertiaires (ILAT) dont la trajectoire jusqu’en 2030 n’est pas connue avec exactitude.
 
@@ -368,7 +360,6 @@ D’une part, dans le cadre de l’Agenda de transformation du ministère de l�
 Pour autant, cette architecture brouille la compréhension globale du programme 209. Le rapprochement entre les moyens mobilisés (centrale et réseau) et les volumes d’interventions retracés sur le programme devient moins immédiat, et la lecture en coût complet (part du titre 2, coût par ETPT, comparaisons pluriannuelles) nécessite désormais des retraitements. Le ministère indique que les effectifs sont programmés en fonction d’une revue des besoins, soumise à arbitrage interne. Le titre 3 représente une part limitée des crédits exécutés (1,12 % en AE, 1,33 % en CP, 17,8 M€ AE et 24,8 M€ CP), globalement stable par rapport à 2024. Ces éléments justifient de reconstituer, autant que possible, une lecture fonctionnelle des moyens. Cette difficulté de lecture n’est toutefois pas propre au programme 209. À titre de comparaison, le programme 110 ne porte pas de crédits de titre 2, les dépenses de personnel correspondantes étant retracées sur d’autres programmes d’autres missions, ce qui impose également, pour l’analyse en coût complet, des consolidations et retraitements spécifiques (voir infra).
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 D’autre part, la maquette du programme 209 a été remaniée. La brique Partenariats en matière d’objectifs du développement durable est renommée Instruments bilatéraux, une activité Lutte contre la désinformation est créée, l’aide-projet est scindée entre Aide-projet MEAE et Aide-projet AFD, et une nouvelle brique Commission d’évaluation de l’APD a été introduite (transfert en base de 1,5 M€ depuis le programme 164). Ces évolutions permettent de renforcer la lisibilité interne, mais elles imposent de neutraliser des effets de périmètre et de présentation dans les comparaisons temporelles, notamment sur la lecture des crédits de l’aide-projet et sur l’identification des coûts de pilotage et d’évaluation.
 
@@ -383,7 +374,6 @@ En 2025, dans un contexte de nouvelle baisse de crédits, la provision pour cris
 [^7]: 7 Circulaire NOR BCPB2430981C relative au lancement de la gestion budgétaire 2025 et mise en place de la réserve de précaution.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En définitive, l’exercice 2025 confirme que la budgétisation de la mission APD est de plus en plus dominée par la recherche d’un équilibre entre engagements pluriannuels et soutenabilité en CP, dans un contexte de baisse des moyens et de recomposition interne. L’amélioration de la lisibilité permise en 2024 par l’extension de l’AE≠CP sur certaines lignes du programme 209 ne peut plus être appréciée isolément à ce niveau en 2025, du fait du transfert des fonds verticaux vers le programme 384. L’analyse de l’exécution devra, en conséquence, être conduite à périmètre constant et à l’échelle consolidée des programmes 110, 209 et 384, en documentant les restes à payer ou à verser et les calendriers de reconstitution, afin de sécuriser la soutenabilité et la prévisibilité de la contribution française aux dispositifs multilatéraux et de préserver, autant que possible, les marges de réponse aux crises.
 
@@ -426,7 +416,6 @@ L’exercice 2025 confirme le caractère fortement contraint de la gestion de la
 Source : Cour des comptes d’après données Chorus
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 #### A - Un respect formel du cadre de mise en réserve, avec un effort de ciblage amélioré sur le programme 209 mais une contrainte accrue sur le programme 110
 
@@ -449,7 +438,6 @@ Dans le même temps, la disparition en LFI 2025 de la provision pour crises maje
 Si le ciblage de la réserve du programme 209 apparaît, en intention, davantage aligné sur les bonnes pratiques budgétaires avec un gel renforcé sur des crédits réputés ajustables et une protection des engagements notifiés et des dispositifs inéluctables, la mise en place d’une provision « post-LFI » sur l’humanitaire traduit, en creux, la persistance d’un besoin d’auto-assurance sur une dépense par nature probable et récurrente compte tenu de la survenue régulière de crises. Ce procédé est une réponse en affichage à la baisse des crédits initiaux et induit une contrainte de gestion accrue en exécution, concernant des évènements par nature imprévisible.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 2 - Programme 110 : une réserve portée à un niveau asymétrique en AE sous l’effet de surgels, concentrés sur les bonifications
 
@@ -476,7 +464,6 @@ Le programme 209 a été affecté par des annulations à hauteur de 129,9 M€ e
 - loi de finances de fin de gestion (8 décembre 2025) : 53,8 M€ en AE et 53,8 k€ en CP, absorbés par une part de réserve reconstituée (18 M€ en AE) à la suite d’un surgel de septembre, et des redéploiements internes (notamment les contributions multilatérales non transférées, la rémunération de l’AFD pour les opérations réalisées pour le compte de l’État, les fonds de coopération technique urgente/Expertise France, et la commission d’évaluation de l’APD).
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Le MEAE souligne avoir cherché à préserver l’humanitaire et le bilatéral, l’effort portant majoritairement sur les contributions multilatérales et certains dispositifs bilatéraux (Fonds Équipe France, volontariat), tout en honorant les engagements politiques jugés contraignants, en cohérence avec le CPPI d’avril 2025. Par ailleurs, après l’adoption de la loi de finances de fin de gestion (LFFG), le ministère indique que le montant annulé a été réduit de 10 M€ (AE/CP) mais maintenu en réserve dans une logique prudente, avec une demande de report sur 2026 annoncée.
 
@@ -509,7 +496,6 @@ Le MEAE indique que l’effort a visé à préserver l’humanitaire et l’acti
 Un dégel est ensuite intervenu le 19 novembre 2025, à hauteur de 37,95 M€ en CP, afin de rehausser les crédits de paiement de l’aide-projet AFD. L’AFD aurait signalé un besoin additionnel de CP, lié à des décaissements plus dynamiques qu’anticipé, notamment au Proche-Orient en lien avec la situation au Liban et en Palestine. Le besoin total a été évalué à 64,7 M€ (dont 37,7 M€ don-projet et 27 M€ don-ONG), le solde étant couvert par redéploiements (report des crédits destinés à la troisième Conférence des Nations unies sur l'océan (UNOC), révision du transfert en direction de l’Ukraine, ajustements de la rémunération AFD, commission d’évaluation de l’APD, Expertise France).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La séquence de surgel et de dégel de fin d’exercice illustre une gestion fortement réactive, mais aussi une prévision perfectible des besoins de CP de l’aide-projet, conduisant à des ajustements tardifs. Elle pèse sur la lisibilité des priorités effectives en cours d’année.
 
@@ -547,15 +533,12 @@ La nature interministérielle du financement de l’Ukraine est cohérente avec 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 [^8]: 8 En excluant les retraits d’engagements juridiques basculés (REJB) du programme 110. Les REJB correspondent à des annulations d’engagements juridiques effectuées lors de la gestion budgétaire, qui sont ensuite reportées sur l’exercice suivant sous une autre forme ou sur un autre support budgétaire.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Source : Chorus – restitution au 4 février 2025
 
@@ -580,7 +563,6 @@ Développement (CIRAD), pour un projet lié au Sommet One Health début 2026.
 Si certaines avances s’inscrivent dans une logique pluriannuelle, leur récurrence et leur hétérogénéité peuvent affecter la sincérité de la lecture par exercice et brouiller la frontière entre consommation 2025 et pré-financement pour 2026. Elles appellent une justification plus systématique et une traçabilité renforcée s’appuyant sur leur objet, leur base juridique, leur rattachement et leur caractère exceptionnel.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### III - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -653,7 +635,6 @@ LFI (AE) Exécution (AE)
 Source : Cour des comptes, d’après données Chorus * En incluant les crédits de T2 de l’action 08 du programme 105
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### Graphique n° 6 : LFI et exécution 2017-2025 (CP, en Md€)
 
@@ -711,7 +692,6 @@ Source : Cour des comptes, d’après données Chorus * En incluant les crédits
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après les données Chorus
 
@@ -730,7 +710,6 @@ Enfin, le programme 370 Restitution des biens mal acquis, bien qu’abondé en l
 [^9]: 9 Le retraitement intégrant l’action 08 du programme 105 améliore la lisibilité du périmètre de dépenses de personnel concourant à la politique d’APD, mais il ne modifie pas le constat d’une réduction très significative des moyens opérationnels exécutés. Voir infra. 10 Comme le prévoyait la circulaire n° 6379/SG du 22 novembre 2022 relative au mécanisme de restitution des biens mal acquis.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 En l’absence de CP, les AE ouvertes constituent un potentiel d’engagement dont la traduction financière est, par construction, reportée sur des exercices ultérieurs. L’absence de CP programmés en 2025 confirme le décalage persistant entre l’affichage budgétaire du dispositif et sa capacité effective de mise en œuvre. Elle fragilise la lisibilité de la mission, en maintenant dans la maquette un programme doté mais inactif, et appelle, à défaut d’une montée en charge opérationnelle rapide, un réexamen du calibrage des crédits en LFI et des conditions de mobilisation des fonds, afin d’éviter la reconduction de dotations sans traduction en dépenses effectives.
 
@@ -739,7 +718,6 @@ En l’absence de CP, les AE ouvertes constituent un potentiel d’engagement do
 En 2025, hors programme 365, l’exécution de la mission Aide publique au développement demeure caractérisée par la prépondérance des dépenses d’intervention (titre 6) et des dépenses d’opérations financières (titre 7), qui portent l’essentiel des instruments de mise en œuvre de l’APD (subventions, contributions, dispositifs financiers). Les crédits de paiement exécutés s’établissent à 3,4 Md€ en titre 6 et 0,6 Md€ en titre 7, contre respectivement 3,7 Md€ et 0,8 Md€ en 2024. Les dépenses de fonctionnement (titre 3) diminuent nettement à 0,0 Md€ (contre 0,2 Md€ en 2024), tandis que les dépenses de personnel (titre 2) s’établissent à 0,2 Md€ sur ce périmètre. Au total, les crédits exécutés hors programme 365 diminuent de 4,8 Md€ en 2024 à 4,2 Md€ en 2025, soit -12,4 %, confirmant une contraction sensible de l’effort budgétaire retracé dans la mission.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : dépenses de la mission par titre, 2020-2025 (CP, en Md€)*
 
@@ -776,7 +754,6 @@ Source : Cour des comptes, d’après les données Chorus *Hors programme 365 et
 La structure des dépenses reste, dans ses ordres de grandeur, proche de celle des exercices antérieurs. En 2025, les dépenses d’intervention représentent environ 80,8 % des CP exécutés (contre 78,4 % en 2024), les opérations financières 14,4 % (contre 17,5 %), les dépenses de fonctionnement 0,9 % (contre 0,6 %) et les dépenses de personnel 3,9 % (contre 3,5 %). Cette stabilité relative confirme que l’ajustement en gestion ne s’opère pas prioritairement sur les dépenses de structure, mais sur les titres 6 et 7, qui concentrent la quasi-totalité des leviers opérationnels. Toutefois, en 2025, la baisse des dépenses de fonctionnement (titre 3) contribue également à la contraction constatée à périmètre constant. Les titres 6 et 7 demeurent les principaux vecteurs de l’ajustement, aux côtés du titre 3, le titre 2 restant stable en niveau.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 ###### Graphique n° 8 : part des dépenses exécutées par titre à périmètre constant* 2017-2025 (CP, en %)
 
@@ -829,7 +806,6 @@ En 2025, les dépenses d’intervention (T6) s’établissent à 3,4 Md€ (hors
 Cette baisse intervient alors que le titre 6 demeure, de très loin, le premier poste de dépense : en 2025, il représente environ 80,8 % des CP exécutés (contre 78,4 % en 2024). La hausse relative de son poids dans la dépense totale ne traduit donc pas une progression des crédits d’intervention, mais plutôt le fait que les autres composantes, en particulier les opérations financières, se sont contractées plus rapidement. En effet, les dépenses d’intervention permettent, davantage que les opérations financières strictement appelées, des phasages ou des reprogrammations en cours d’année, sans remise en cause immédiate des engagements les plus contraints.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### 2 - Une contraction plus marquée des opérations financières, qui amplifie l’ajustement et modifie la structure de dépense
 
@@ -842,7 +818,6 @@ La baisse du titre 7 entraîne une modification sensible de la structure de dép
 En 2025, les dépenses de personnel concourant à l’action du MEAE au titre de l’APD sont désormais retracées exclusivement sur l’action 08 du programme 105, en substitution du titre 2 auparavant porté par le programme 209. Elles s’établissent à 173,8 M€, contre 163,4 M€ en 2024, soit une hausse de +6,4 %. Cette progression prolonge la dynamique engagée depuis 2022 (+2,0 % en 2022, +4,7 % en 2023, +3,8 % en 2024), après une phase de repli entre 2017 et 2021. Pour autant, le niveau de 2025 demeure inférieur de 1,9 % à celui de 2017 (177,20 M€), confirmant une stabilisation à un niveau légèrement inférieur à l’avant-crise, malgré la remontée observée depuis 2022. L’augmentation des dépenses de personnel est toutefois décorrélée des baisses de crédits budgétaires intervenues au cours des deux derniers exercices.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 ###### Graphique n° 9 : évolution des dépenses de personnel entre 2017 et 2025, en M€
 
@@ -921,7 +896,6 @@ L’analyse de la performance et de l’efficience du programme 209 est désorma
 [^11]: 11 C’est le cas du programme 110 au sein de la mission, dont les emplois et la masse salariale des services de la DG Trésor sont imputés au programme 305 (« Stratégies économiques »), mais aussi des programmes 212 (« Soutien de la politique de défense ») ou 224 (« Soutien aux politiques du ministère de la Culture ») qui regroupent respectivement l’ensemble des emplois et de la masse salariale du ministère des Armées et du ministère de la culture.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : plafond d’emplois et exécution (en ETPT, pour la mission)
 
@@ -971,7 +945,6 @@ Le programme 110 (« Aide économique et financière au développement ») ne po
 Pour autant, conformément à la demande de la Cour des comptes visant à identifier les moyens humains concourant à la politique, le ministère indique que 70 agents de la direction générale du Trésor participent directement à la politique de coopération au développement sur le périmètre ministériel (aide économique et financière au développement), dont :
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 - 58 ETP en administration centrale, répartis entre les bureaux/entités suivants : Conseillers financiers
 
@@ -992,7 +965,6 @@ Sur la période 2023–2025, les moyens humains sont en légère hausse en admin
 En 2025, les dépenses de fonctionnement (titre 3) de la mission Aide publique au développement s’établissent à 182,3 M€ en exécution, contre 184,5 M€ en 2024, soit une légère diminution de 1,2 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t136 pages=38 -->
 - **Titre** : Tableau n° 4 :  dépenses de titre 3 entre 2017 et 2025 (CP)
@@ -1021,7 +993,6 @@ Le programme 209 demeure, quant à lui, caractérisé par un décalage structure
 [^12]: 12 Compte 31 « dépenses de fonctionnement autres que de personnel ».
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 ###### Graphique n° 11 : évolution des dépenses de titre 3 exécutées du programme 209 (2019- 2025, CP en M€)
 
@@ -1067,7 +1038,6 @@ Pour le programme 110, la DG Trésor indique que les crédits ouverts en service
 Pour le programme 209, le MEAE indique que 532,8 M€ en AE et 602,5 M€ en CP ont été mis à disposition sur le programme, en précisant que la mise à disposition a été opérée au plus près des besoins répondant aux critères de la circulaire du 30 décembre 2024 et, surtout, qu’elle a été calibrée dans la limite des plafonds du PLF 2025 amendé, inférieurs à ceux de la LFI 2024 pour les crédits hors T2.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Il en ressort une différence de doctrine opérationnelle : la DG Trésor, agissant dans le cadre des instructions données au niveau du ministère et validées par le secrétariat général du ministère, par la direction du budget, ainsi que par le contrôleur budgétaire et comptable ministériel (CBCM), a opté pour un plafond normatif adossé à la LFI 2024 (25 %). Elle souligne que seules les dépenses présentant un caractère impératif, d’urgence ou une sensibilité politique particulière ont été réalisées en période de services votés. Le pilotage des dépenses a été réalisé de manière à repousser au maximum les dépenses non strictement nécessaires dans l’attente du vote de la LFI 2025. Le MEAE a opté pour un pilotage par une enveloppe de référence plus restrictive, fondée sur le PLF 2025 amendé, ce qui traduit une anticipation de la logique de soutenabilité.
 
@@ -1082,7 +1052,6 @@ Sur le programme 209, le MEAE indique une consommation de 65,9 M€ en CP. Elle 
 Dans les deux ministères, la période des services votés a donc conduit à resserrer l’exécution autour d’un noyau de paiements considérés comme inéluctables. Toutefois, la nature de ces paiements diverge : pour le MEAE, l’essentiel relève d’une contribution internationale programmée et contractualisée (FED). Pour la DG Trésor, il s’agit surtout de la mécanique financière des compensations de dettes et d’instruments financiers. Cette différence reflète la structure des engagements des programmes. En effet, le programme 209 est dominé par de grands versements de contributions, tandis que le programme 110 porte des dispositifs financiers dont les paiements, même limités en période contrainte, répondent à des échéances spécifiques.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 #### C - Un pilotage en gestion reposant sur la suspension des dépenses discrétionnaires
 
@@ -1103,7 +1072,6 @@ La DG Trésor indique qu’aucun recrutement n’a été effectué sur le périm
 Le MEAE précise que les recrutements durant cette période n’ont concerné que des postes renouvelés, sans recrutement au titre des créations de postes envisagées dans le schéma d’emplois du PLF 2025. En outre, la période des services votés s’est déroulée dans un contexte de transformation de la maquette avec la bascule du titre 2 au 1er janvier 2025 sur l’action 08 du programme 105. Sur les frais de mission, 242 189 € ont été consommés sur l’année 2025, dont 151 680 € entre le 1er janvier et le 28 février, comprenant des missions réalisées fin 2024 et, pour le solde, des missions jugées strictement nécessaires à la continuité de l’activité.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### E - Un impact global jugé neutre financièrement mais lourd sur le plan opérationnel
 
@@ -1116,7 +1084,6 @@ Le MEAE retient également l’absence d’économies ou de coûts supplémentai
 Cette divergence d’appréciation et de méthode reflète la différence entre les programmes de la mission Aide publique au développement. Sur un programme comme le 110, dont une part significative de la dépense est gouvernée par des mécanismes financiers et des calendriers multilatéraux, l’exécution minimale peut être absorbée sans bouleverser l’organisation. Sur un programme comme le 209, largement composé d’interventions discrétionnaires et pilotées, la suspension brutale d’engagements puis leur reprise concentrée après vote de la LFI peut mécaniquement déplacer la charge de travail et accroître la tension en fin d’exercice.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 ### V - Perspectives associées à la trajectoire budgétaire
 
@@ -1133,7 +1100,6 @@ Les charges à payer (CAP), qui correspondent aux charges ayant donné lieu à s
 Sur le programme 110, elles s’élèvent à 2,0 M€. La DG Trésor indique toutefois que ce montant ne correspond pas, en réalité, à une charge à payer au sens strict. Comme détaillé supra, il s’agit d’un paiement de 2,0 M€ relatif au dispositif RISE (initiative portée par la Banque mondiale), qui n’a pu être réalisé avant la clôture pour des raisons techniques de fin de gestion et a été exécuté en tout début de gestion 2026, le « montant réel » de CAP étant évalué à 270 €. La DG Trésor précise par ailleurs que les annulations budgétaires intervenues en 2025 ont pu influer sur le niveau des charges à payer en gestion. D’une part, 64,1 M€ en CP ont été annulés en 2025. Cette opération s’est traduite principalement par des annulations sur plusieurs dispositifs (notamment FFEM, FASEP et fonds fiduciaires des banques multilatérales), ainsi que par une réévaluation des calendriers de décaissement, en particulier concernant le Fonds Ukraine. D’autre part, 241,1 M€ en AE ont également été annulés. La DG Trésor souligne que cette réduction des AE n’a pas d’impact mécanique direct sur le niveau des charges à payer en fin d’année 2025, celles-ci résultant de services faits au titre d’engagements juridiques pris antérieurement. Toutefois, une diminution des engagements à moyen terme est susceptible de réduire progressivement les charges à payer des exercices futurs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Sur le programme 209, les CAP s’établissent à 0,1 M€. Le MEAE indique que 92 776 € feront l’objet d’une demande de report sur 2026, correspondant principalement à des factures tardives liées à des achats intervenus dans les dernières semaines de gestion, notamment pour le centre de crise et de soutien et la direction de la coopération de sécurité et de défense.
 
@@ -1156,7 +1122,6 @@ Le fonds bilatéral Infrastructures civiles en Ukraine, créé en 2024 sur le pr
 De nombreux engagements pluriannuels pèsent sur les programmes 110 et 209, conséquence de l’engagement pris en 2017 de porter la part de l’aide publique au développement française à 0,55 % du revenu national brut à horizon 2022. A ces engagements pluriannuels s’ajoute, pour les fonds multilatéraux, le mécanisme de reconstitutions pluriannuelles qui génère des pics de consommation d’AE tous les trois ou quatre ans.
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 Les restes à payer (RAP) en fin d’exercice constituent un déterminant majeur de la soutenabilité, en ce qu’ils traduisent un stock d’engagements restant à couvrir par des paiements futurs. En 2025, ils s’établissent à 13 312,9 M€ pour l’ensemble de la mission, contre 10 652,3 M€ en 2024, soit une hausse de 2 660,6 M€ (+24,97 %). Cette augmentation est principalement portée par le programme 110, dont les restes à payer passent de 8 018,70 M€ en 2024 à 10 314,3 M€ en 2025, soit +2 295,6 M€ (+28,63 %). Le programme 209 connaît également une progression, plus modérée, passant de 2 633,6 M€ à 3 057,6 M€, soit +424,0 M€ (+16,1 %). Le MEAE précise que ces restes à payer sur le programme 209 correspondent à 19 engagements juridiques, ce qui traduit une concentration élevée du stock d’engagements.
 
@@ -1179,7 +1144,6 @@ Les bonifications de prêts de l’AFD aux États étrangers continuent de peser
 Le coût budgétaire des prêts bonifiés demeure fortement sensible au contexte de taux et génère des engagements pluriannuels. Les prêts constituent une part majoritaire des financements engagés par l’AFD. Leur traduction budgétaire pour l’État repose, sur le programme 110, sur les crédits de bonification, destinés à financer l’écart entre le coût de financement de l’Agence et le taux concessionnel proposé au bénéficiaire. Le besoin en AE est déterminé en gestion à partir des estimations de l’AFD (plan d’affaires, structure du portefeuille, environnement de taux), dans le cadre d’un dialogue itératif avec la DG Trésor. Le besoin en CP dépend, quant à lui, du profil de décaissement des prêts sur leur durée de vie. Par construction, le dispositif engendre donc des restes à payer significatifs à moyen et long terme, ce qui justifie que la programmation 2025 ait explicitement cherché à limiter la création de nouveaux restes à payer futurs en réduisant l’enveloppe d’AE.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Le coût pour l’État de l’activité de prêts de l’AFD
 
@@ -1196,7 +1160,6 @@ La trajectoire 2018–2025 est marquée par une hausse structurelle des besoins,
 [^13]: 13 Les crédits sont versés au rythme des remboursements par le bénéficiaire, pour couvrir le différentiel avec un remboursement aux taux de marché. Le montant de CP pour l’année N+1 est déterminé à partir des prévisions pluriannuelles de décaissement élaborées par l’AFD sur la base de la consommation des AE notifiées en année N et les années précédentes et de l’estimation des AE qui seront allouées en N+1. 14 L’équivalent-don mesure le degré de concessionnalité d’un prêt. Il est évalué selon plusieurs paramètres, dont l’équivalent taux fixe du prêt (qui est octroyé avec un taux variable) et la catégorie de revenu du pays bénéficiaire. Le seuil minimum d’équivalent-don est de 10% pour les pays à revenu intermédiaire tranche supérieure (PRITS), 15% pour les pays à revenu intermédiaire tranche inférieur (PRITI) et 45% pour les PMA. 15 À titre d’exemple, entre décembre 2020 et juin 2022, le coût de bonification d’un prêt accordé à un pays moins avancé de 100 M€ a plus que quadruplé (de 7 M€ à 31 M€), à la suite d’une hausse du taux d’intérêt de - 0,1 % à 2,3 %.
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
 
 La DG Trésor précise que cette exécution a été obtenue sans sous-consommation. Les AE auraient été « intégralement consommées » sur la base du montant actualisé à 820,0 M€ après gel et annulation, et les CP de la « fourchette haute » auraient été couverts grâce à un redéploiement au sein du programme 110 sur des dépenses moins dynamiques que prévu et à une levée partielle de la réserve de précaution en fin d’année, à hauteur de 19,0 M€. Elle indique en outre que le processus de prévision des besoins de CP a été renforcé, l’AFD ayant revu son modèle statistique de prévision des décaissements afin d’en améliorer la fiabilité.
 
@@ -1220,7 +1183,6 @@ Cette structure confirme la prédominance de l’Afrique dans l’allocation de 
 La DG Trésor réaffirme une ligne de conduite plus restrictive sur la bonification des prêts. D’une part, elle rappelle que, dans les « très grands émergents » (Afrique du Sud, Brésil, Chine, Inde, Indonésie, Mexique, Turquie), l’intervention doit, sauf exceptions strictement encadrées, se faire à conditions de marché, et non via des prêts bonifiés. D’autre part, dans un contexte de hausse des taux et de ressources de bonification plus limitées, elle estime nécessaire de réduire ou recalibrer la bonification dans certains pays à revenu intermédiaire, en recherchant moins la « déclarabilité » en aide publique au développement, pour éviter des situations de sur-bonification qui consomment une ressource concessionnelle rare sans gain proportionné. Cette orientation, qui revient à concentrer la bonification là où elle est la plus utile et à assumer, le cas échéant, des conditions moins concessionnelles, est présentée comme cohérente avec le basculement du cadre stratégique vers les « partenariats internationaux ». Elle pourrait toutefois affecter la compétitivité-prix des prêts de l’AFD dans les pays concernés. Cette inflexion, présentée comme cohérente avec l’évolution du cadre stratégique vers les « partenariats internationaux », ne peut toutefois pas être documentée à ce stade par des éléments chiffrés sur la part des opérations bonifiées ne générant pas d’APD en 2025.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### C - À plus long terme, une révision à la baisse des objectifs d’APD semble inéluctable
 
@@ -1242,7 +1204,6 @@ Les données disponibles sur la trajectoire de crédits de paiement de la missio
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 49 -->
 
 Cette tension est renforcée par la structure même des engagements de la mission, marquée par un calendrier de reconstitutions multilatérales largement prévisible mais difficilement compressible. La DG Trésor souligne ainsi que la contribution française à l’Association internationale de développement – banque mondiale (AID) -21 s’est traduite par un engagement de 1,2 Md€ en 2025, avec un échéancier de paiements étalé sur neuf ans. De nouvelles séquences sont attendues à court et moyen terme, à l’image de la préparation du troisième cycle du Fonds vert pour le climat dès 2026, avec une conférence de promesses fin 2027 pour la période 2028-2031. La neuvième reconstitution du Fonds pour l’environnement mondial devrait avoir lieu en 2026, de même qu’une reconstitution du Fonds international de développement agricole (FIDA), suivi de la reconstitution du Fonds multilatéral du Protocole de Montréal en 2027. Par ailleurs, une première reconstitution du Fonds « pertes et préjudices » devrait avoir lieu en 2027-2028. Des échéanciers sont déjà ouverts pour d’autres fonds dont les paiements s’étalent sur plusieurs exercices. Même lorsque les CP sont lissés, ces mécanismes imposent de prendre des engagements fermes à date, avec des conséquences, diplomatiques et de gouvernance – en termes d’influence dans les organisations internationales -, immédiates en cas de sous-activation ou de report.
 
@@ -1257,7 +1218,6 @@ du 6 avril 2025
 Le relevé de décisions du Conseil présidentiel pour les partenariats internationaux (CPPI) publié le 6 avril 2025 prolonge la réorientation engagée en 2023, mais l’inscrit plus explicitement dans une dégradation du contexte géopolitique avec la multiplication des crises, le durcissement des relations internationales, et le retrait de certains bailleurs. Par rapport au CICID du 18 juillet 2023, qui faisait référence, le CPPI entend « asseoir durablement » le changement de paradigme. La politique française est désormais présentée d’abord comme une politique de partenariats internationaux, articulant solidarité, investissement (climat et biodiversité) et alliances (valeurs et intérêts). Le CPPI accentue l’affirmation d’une doctrine de partenariat et d’investissement solidaire et durable, en réponse à la nouvelle donne internationale.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Dans ce cadre, le CPPI confirme des continuités importantes avec le CICID 2023, au premier
 
@@ -1272,7 +1232,6 @@ Ces tensions ne peuvent être résolues par des ajustements marginaux. Les objec
 [^16]: 16 Il s’agit des secteurs industriels jugés prioritaires par l’État dans le cadre de la stratégie de réindustrialisation et de souveraineté économique. Elles couvrent notamment des chaînes de valeur considérées comme critiques pour l’autonomie stratégique et la compétitivité françaises (par exemple : énergie et décarbonation, mobilités bas-carbone, aéronautique et spatial, numérique et cybersécurité, santé, agroalimentaire, chimie et matériaux, électronique/semiconducteurs), et servent de repère pour orienter l’action publique et la mobilisation des instruments de financement et d’appui à l’international.
 
 <!-- p. 51 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 51 -->
 
 ### VI - L’incidence des dépenses sur l’environnement
 
@@ -1289,7 +1248,6 @@ Pour le programme 209, la lecture « budget vert » (part climat) traduit égale
 [^17]: 17 Rapport sur l’impact environnemental du budget de l’État, octobre 2025, p. 61
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t203 pages=52 -->
 - **Titre** : Tableau n° 9 : dépenses favorables à l'environnement des programmes 110 et 209 (CP, en M€)18
@@ -1314,7 +1272,6 @@ S’agissant de l’exécution 2025, les réponses des administrations permetten
 [^18]: 18 Le total « action extérieure » du tableau budget vert de la mission APD intègre aussi le programme 384 (FSD – part favorable), à hauteur de 141,80 M€ (Exec. 2024), 141,80 M€ (LFI 2025) et 135,10 M€ (PLF 2026).
 
 <!-- p. 53 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 53 -->
 
 Pour autant, les limites de méthode soulignées l’an dernier demeurent largement d’actualité. Interrogée sur l’actualisation de la cotation « par briques » et sur l’intégration des six axes environnementaux retenus par la méthodologie nationale du budget vert (au-delà du seul climat), la DG Trésor indique que l’action des institutions financées est bien examinée au regard de ces axes, mais que le « décalage fort méthodologique » entre les comptabilités de ces institutions et la méthode nationale ne permet pas de calculer de manière cohérente la part dédiée aux cinq axes hors-climat (voir l’encadré ci-dessous). L’appréciation serait donc essentiellement qualitative et retranscrite sur la cotation de la part climat pour les contributions multilatérales, ce qui ne constitue pas une réponse pleinement satisfaisante au besoin de transparence et de comparabilité recherché par le budget vert. En outre, la DG Trésor ne joint pas, à ce stade, le tableau détaillé demandé présentant, pour chaque grande brique, la part de dépense cotée favorable à l’environnement en 2025, ce qui limite la capacité à vérifier la stabilité des coefficients, à distinguer les effets de méthode des évolutions de dépense, et à apprécier les progrès par rapport à la situation décrite pour 2024.
 
@@ -1325,7 +1282,6 @@ Le suivi des dépenses « vertes » du programme 110 se heurte à des difficult�
 En premier lieu, la méthodologie d’évaluation des dépenses vertes est un exercice conduit au niveau des dispositifs, et non des actions. La cotation du budget vert est réalisée selon une nomenclature spécifique et à un niveau fin car certaines actions agrègent des instruments hétérogènes à impacts environnementaux favorables, neutres, voire mixtes. Cette granularité vise à préserver la sincérité de la cotation, mais complexifie la lecture et la consolidation au niveau du programme.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 En deuxième lieu, les méthodologies d’évaluation sont difficilement compatibles entre l’État
 
@@ -1340,7 +1296,6 @@ En cinquième et dernier lieu, le pilotage « vert » est intrinsèquement contr
 Au regard de la recommandation formulée par la Cour dans la NEB 2024 de mener à leur terme les travaux de révision de l’assiette, du niveau et de la méthode de cotation pour l’ensemble de la mission, la DG Trésor fait état, pour 2025, d’avancées opérationnelles mais encore partielles. Des échanges avec les administrateurs des principales institutions financées par le programme 110 ont été organisés afin d’améliorer la qualité des données utilisées pour la cotation « verte ». De même, des échanges ont été organisés avec la direction du budget sur la méthode et les précisions apportées sur le traitement des axes hors-climat. Le cas des bonifications à l’AFD illustre toutefois la persistance de difficultés structurelles. Faute de pouvoir isoler une part climat robuste, l’administration indique appliquer un pourcentage issu du plan d’affaires, tout en signalant l’ouverture de discussions avec l’AFD. Ces éléments traduisent une dynamique de travail, mais ils ne permettent pas encore de considérer que la cotation est stabilisée sur une base objectivée et pleinement vérifiable, en particulier pour les dimensions environnementales autres que le climat.
 
 <!-- p. 55 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 55 -->
 
 S’agissant du programme 209, la réponse du MEAE confirme d’abord une contrainte de calendrier et de fiabilisation des données : le ministère indique ne pas être en mesure de communiquer, à ce stade, le niveau effectivement atteint en 2025 pour l’indicateur relatif à la « part des crédits bilatéraux pour le climat, adaptation et atténuation (marqueurs de Rio) », les données devant faire l’objet d’un approfondissement et d’une vérification dans le cadre des déclarations OCDE ; elles ne seraient disponibles qu’en mars 2026 dans le RAP, et resteraient temporaires jusqu’à la publication définitive des données d’APD (fin 2026). Cette situation limite la capacité de pilotage infra-annuel et de contrôle externe sur l’exécution 2025, alors même que l’enjeu, déjà relevé l’an passé, est de disposer d’informations cohérentes et explicables entre programmation, exécution et performance.
 
@@ -1355,7 +1310,6 @@ Le programme 209 et le programme 365 ne comportent pas, à proprement parler, d�
 Le MEAE fait toutefois état d’une évolution notable de la maquette de performance, en cohérence avec les priorités de la politique de partenariats. A l’issue des conférences de performance de l’été 2025, de nouveaux indicateurs ont été intégrés au PAP 2026 du programme 209, dont trois rattachables au climat et à la biodiversité. Il s’agit de la « part des crédits bilatéraux pour le climat » (indicateur reformulé), de la « part des crédits bilatéraux pour la biodiversité » et de la « part des crédits multilatéraux pour le climat et la biodiversité ». Les valeurs communiquées à ce stade sont des projections (sauf pour l’indicateur reformulé), avec des cibles annoncées respectivement à 19,1 %, 12,3 % et 10% en 2026. Le ministère précise que ces indicateurs doivent être confirmés dans le RAP 2026 et indique qu’ils sont pris en compte, dans la mesure du possible, dans l’allocation et le pilotage des ressources, via un suivi de performance tout au long de l’année (fiches statistiques à destination des directions sectorielles et de la direction générale). Cette évolution va dans le sens d’un renforcement de la redevabilité environnementale du programme 209. Elle devra toutefois être appréciée à l’aune de la qualité des données et de leur articulation effective avec la programmation et l’exécution, afin d’éviter la reproduction des écarts déclaratifs et des explications a posteriori qui avaient fragilisé l’analyse de l’exécution 2024.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 En dépit de ces avancées, le nombre d’indicateurs mobilisables pour apprécier l’impact environnemental demeure insuffisant pour garantir une appréciation robuste de l’efficacité des dépenses. Si la mise en œuvre d’une cotation plus fine des dépenses favorables à l’environnement constitue un préalable utile, il apparaît nécessaire d’engager une réflexion sur l’opportunité de créer des indicateurs de suivi plus détaillés dans les PAP et les RAP, afin de mieux documenter les effets environnementaux des crédits de la mission APD.
 
@@ -1382,7 +1336,6 @@ En 2025, le programme 110 - Aide économique et financière au développement co
 La LFI 2025 a acté une réduction nette des moyens du programme 110 par rapport à 2024, en particulier en crédits de paiement : 2 461,2 M€ en AE et 1 512,7 M€ en CP. La structure du programme demeure très majoritairement composée de dépenses d’intervention (titre 6) et d’opérations financières (titre 7), les dépenses de fonctionnement restant marginales. En exécution, la répartition par titres confirme cette inertie : le titre 7 représente 53 % des AE (1,17 Md€) et 42 % des CP (608,9 M€), tandis que le titre 6 représente 47 % des AE (1,05 Md€) et 58 % des CP (841,2 M€). Dans un contexte où les crédits votés étaient déjà inférieurs à ceux de 2024 (-12 % en AE et -35 % en CP selon la DG Trésor), le programme se singularise toutefois par un taux d’exécution en hausse par rapport à 2024 (où l’exécution n’atteignait que 73 % en AE et 80 % en CP), signe que les ajustements opérés en amont et en cours d’année ont abouti à une programmation plus proche des capacités de consommation.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### B - Une régulation concentrée sur les marges d’ajustement, avec des effets de trésorerie sur certains concours
 
@@ -1415,7 +1368,6 @@ En définitive, l’exécution 2025 du programme 110 confirme le rôle d’amort
 Le programme 209 Solidarité à l’égard des pays en développement reste le principal vecteur des crédits d’intervention du MEAE en matière d’aide publique au développement. L’exercice 2025 confirme toutefois, et amplifie, le coup d’arrêt observé en 2024. La baisse des crédits est d’abord intervenue en amont, lors de la discussion budgétaire, puis a été accentuée en gestion par des annulations, dans un contexte de forte contrainte sur les finances publiques. Cette dynamique se traduit par une réduction très substantielle des capacités d’engagement et de paiement, alors même que le programme est caractérisé par une inertie structurelle avec des enveloppes fléchées, des engagements politiques et un calendrier de versement contraint.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 #### A - Une programmation 2025 rebasée dès le débat parlementaire, au détriment de l’aide multilatérale, puis à nouveau fragilisée par la régulation en gestion
 
@@ -1446,7 +1398,6 @@ La programmation 2025 a été caractérisée par un renforcement de la composant
 Sur la base de premières données d’exécution, le MEAE estime que l’effort bilatéral à destination des pays les moins avancés s’établirait autour de 50 %, objectif qui se décline notamment via le pilotage du don-projet AFD. En revanche, le ciblage sur les pays les moins avancés du Fonds Équipe France est plus limité (33 % de l’enveloppe 2025), ce qui invite à distinguer, dans le suivi de l’objectif, ce qui relève des grands flux bilatéraux (don-projet) et ce qui relève des instruments plus discrétionnaires (FEF), sur lesquels la stratégie de concentration peut être moins automatique.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Enfin, la réallocation d’une partie des contributions multilatérales dans le champ de la santé vers le programme 384 (et, à partir de 2026, la volonté de regrouper l’ensemble des contributions internationales de santé sur ce support) appelle une vigilance méthodologique : l’analyse des priorités sectorielles et du profil multilatéral de l’effort français ne peut plus être conduite à partir du seul programme 209. Autrement dit, la baisse du multilatéral sur le programme 209 en 2025 recouvre à la fois une réduction réelle sous contrainte et un effet de périmètre (rebasage et transfert de support), qui devront être retraités pour apprécier correctement l’évolution des engagements de la France.
 
@@ -1487,7 +1438,6 @@ Le modèle économique de l’AFD repose historiquement sur une combinaison de p
 Comme en 2024, les arbitrages opérés en 2025 en gestion traduisent cette volonté de recentrer les investissements sur des projets stratégiques et historiques plutôt que de multiplier les initiatives ou de créer de nouveaux mécanismes de financement pour des projets qui ne faisaient pas l’objet d’engagements formalisés. Cette stratégie peut se heurter aux orientations de la politique étrangère et au souci qui en découle d’élargir le nombre de pays bénéficiaires en concentrant moins les crédits.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### IV - Des autorisations d’engagement du programme 370 qui augmentent fortement en LFI 2025 afin de respecter les engagements pris en matière de restitution des biens mal acquis
 
@@ -1530,7 +1480,6 @@ La mission Aide publique au développement n’a pas fait l’objet de revues de
 [^23]: 23 L’AGRASC a effectué deux versements pour un montant de 32 M€ au titre de l’exercice 2023 – ces recettes non fiscales ont justifié leur ouverture en PLF 2025.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Cette régulation s’est traduite, d’une part, par le décret n° 2025-374 du 25 avril 2025 portant annulation de crédits, qui a affecté directement les principaux programmes de la mission : 135,4 M€ en AE et 45,0 M€ en CP ont été annulés sur le programme 110, et 76,1 M€ en AE et 88,73 M€ en CP sur le programme 209. D’autre part, le projet de loi de finances de fin de gestion pour 2025 prévoit des annulations complémentaires sur ces mêmes programmes, à hauteur de 105,7 M€ en AE et 19,1 M€ en CP sur le programme 110, et de 53,8 M€ en AE et 0,05 M€ en CP sur le programme 209. Au total, les annulations retracées pour 2025 atteignent ainsi 241,1 M€ en AE et 64,1 M€ en CP sur le programme 110, et 129,9 M€ en AE et 88,78 M€ en CP sur le programme 209.
 
@@ -1557,7 +1506,6 @@ Cette situation illustre la très faible mobilisation des dépenses fiscales dan
 À cet égard, la suppression pure et simple du prélèvement libératoire à taux réduit sur les produits de placement à revenus fixes abandonnés dans le cadre d’un mécanisme d’épargne solidaire pourrait être envisagée et discutée dès la conférence fiscale associée au PLF 2027, comme cela avait déjà été suggéré l’année dernière par la Cour. En tout état de cause, l’absence d’évaluation ex ante ou ex post de cette dépense fiscale en dépit des demandes répétées de la Cour ne constitue pas une bonne pratique et doit être corrigée.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ### II - Les opérateurs
 
@@ -1614,7 +1562,6 @@ Expertise France est une agence publique de coopération technique international
 Avec PROPARCO (institution financière, filiale de l’AFD dédiée au secteur privé dans les pays en développement), l’AFD et Expertise France forment le « groupe AFD », qui contribue notamment - sous la tutelle conjointe des ministres en charge des affaires étrangères et de l’économie et des finances - à la mise en œuvre de la politique d’investissement solidaire et durable de la France guidée par les orientations et décisions du Conseil présidentiel du développement (CPD) et du Comité interministériel de la coopération internationale et du développement (CICID).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Le plan d’affaires du groupe AFD s’est élevé à 12 Md€ en 2024 dans les États étrangers25, dont 4 Md€ de prêts bonifiés, 6,5 Md€ de prêts à conditions de marché, garanties et participations, 800 M€ de subventions de l’État (à travers les programmes 110 et 209) et 700 M€ de fonds délégués (UE principalement), auxquels s’ajoutent 12 Md€ de cofinancements. L’activité moyenne, stabilisée autour de 12 Md€ par an, est directement affectée par la baisse des moyens budgétaires : la réduction des AE de bonification (820 M€ en 2025, puis 650 M€ en PLF 2026, pour 347 M€ en CP) limite mécaniquement le volume de prêts concessionnels, dans un environnement de taux élevés qui renchérit le coût de la concessionnalité.
 
@@ -1651,7 +1598,6 @@ S’agissant du groupe AFD, la DG Trésor indique que le cadre stratégique de l
 Ces orientations doivent se traduire dans le nouveau contrat d’objectifs et de moyens (COM) de l’AFD, annoncé comme resserré autour d’une vingtaine d’indicateurs et comportant des indicateurs de pilotage financier comme les frais généraux et le résultat net. Toutefois, le COM n’a pas été signé en 2025, alors même que le précédent s’est achevé fin 2022. Le MEAE indique que des incertitudes sur la trajectoire budgétaire des prochaines années n’ont pas permis d’aboutir à ce stade. Cette situation prive les tutelles d’un cadre stabilisé permettant d’articuler, de façon opposable, l’évolution des moyens (bonifications et subventions) et la déclinaison des objectifs (volumes, ciblage, concessionnalité, effort sur PMA, etc.). Le risque est accru dans un contexte où, selon les tutelles elles-mêmes, la baisse des moyens se traduira par une baisse d’activité et une réduction de l’ambition dans certains pays et secteurs.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 À l’inverse, la contractualisation apparaît plus aboutie pour Expertise France. Le COM 2024-2026, adopté en décembre 2024, fait l’objet d’un suivi annuel en conseil d’administration, avec un rapport détaillé. Le MEAE souligne que plusieurs objectifs du COM (notamment ceux relatifs à la transformation interne, au pilotage financier, à l’efficience, aux synergies et à l’effet de levier du fonds de soutien) sont directement corrélés aux crédits des programmes 110 et 209, ce qui confère au COM un rôle central dans le pilotage qualitatif. Il indique en outre qu’à la suite des constats de la NEB 2024, le pilotage a été renforcé en 2025 par la mise en place d’un dialogue de gestion structuré (budgétaire, financier, RH), l’envoi anticipé des documents budgétaires et l’organisation de réunions préparatoires aux conseils d’administration. Le renforcement du dialogue de gestion et la structuration du suivi pour Expertise France témoignent d’un mouvement utile, qui gagnerait à être étendu à l’ensemble des flux les plus significatifs de la mission, y compris lorsque les organismes concernés ne relèvent pas formellement de la catégorie des opérateurs au sens de la LOLF.
 
@@ -1692,7 +1638,6 @@ Jusqu’à l’exercice 2024, la taxe de solidarité sur les billets d’avion (
 Dès lors, la comparaison du rendement effectif 2025 des taxes avec des plafonds d’affectation n’est plus pertinente : la TSBA et la TTF sont désormais des recettes du budget général, et les programmes 110, 209 et 384 sont financés par des crédits budgétaires, sans lien juridique d’affectation. Ainsi, la volatilité du rendement de la TTF, dont la dernière prévision pour 2025 s’établit à 2 386 M€, n’a pas d’incidence directe sur la programmation des crédits de la mission, qui dépend des arbitrages budgétaires et non du produit constaté des taxes. En pratique, ce découplage améliore la soutenabilité juridique du dispositif, mais déplace l’enjeu de sécurisation des crédits. L’aléa n’est plus fiscal, il devient budgétaire, en fonction de la capacité à sanctuariser les enveloppes lors des régulations et arbitrages en gestion.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Afin de préserver le suivi spécifique des dépenses historiquement portées par le FSD, les crédits du programme 384 sont regroupés au sein d’une action unique, répartie entre deux budgets opérationnels de programme : un BOP géré par le MEAE (au sein de la DGM), doté de 487 M€, et un BOP géré par le ministère chargé de l’économie et des finances (au sein de la DG Trésor), doté de 251 M€. Le programme 384 finance les mêmes priorités que l’ancien fonds (santé mondiale, climat, éducation), en articulation avec les programmes 110 et 209 qui concourent également au financement de certains des mêmes fonds et instruments multilatéraux. Pour la DG Trésor, la mise en place d’un programme budgétaire dédié renforce la lisibilité de l’effort à travers les PAP, RAP, et le DPT, ainsi que les obligations de transparence et de contrôle applicables aux crédits budgétaires.
 
@@ -1753,7 +1698,6 @@ Source : reconstitution Cour des comptes d’après DPT * hors programmes 365 et
 [^26]: 26 La lecture des documents budgétaires sur l’aide au développement est parfois rendue complexe par le fait que, selon les catégories d’opérations, le montant des crédits budgétaires de l’année ne correspond pas directement à celui de l’APD tel que retenu pars le comité d’aide au développement.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 La lecture de la dépense est désormais influencée par des évolutions d’architecture budgétaire internes à la mission. L’inscription du fonds de solidarité pour le développement au sein du programme 384, doté en 2025 de 738 M€ en AE = CP, puis proposé au PLF 2026 à 1,84 Md€ en AE pour 738 M€ en CP, accroît mécaniquement le poids affiché de la mission en engagements, sans que cela traduise nécessairement une hausse homogène des moyens en paiements (les CP restant constants). Cette dissociation entre AE et CP, si elle répond à une logique pluriannuelle, appelle une vigilance particulière quant à la soutenabilité de la programmation et à l’identification des effets de stock qu’elle induit.
 
@@ -1788,7 +1732,6 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE D’AIDE PUBLIQUE AU DÉVELO
 Annexe n° 1 : les mouvements de crédit sur la mission (en €) ............................................................... 80 Annexe n° 2 : suivi des recommandations ............................................................................................. 81 Annexe n° 3 : les crédits à destination des opérateurs (en CP) .............................................................. 83 Annexe n° 4 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB .................................................................................... 87 Annexe n° 5 : exécution générale de la mission ..................................................................................... 88
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t145 pages=80 -->
 - **Titre** : Annexe n° 1 :  les mouvements de crédit sur la mission (en €)
@@ -1834,7 +1777,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Appréciation du degré de mise en œuvre (totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandation
 
@@ -1889,7 +1831,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t134 pages=84 -->
 | Programme 384 Fonds de solidarité pour le développement › Libellé | Prévision d'exécution au 31 décembre › AE (hors AEANE) | Prévision d'exécution au 31 décembre › CP |
@@ -1969,7 +1910,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Source : MEAE
 
@@ -1984,7 +1924,6 @@ ANNEXES
 - Cour des comptes, Le financement des actions multilatérales de la France, Exercices 2017 à 2023, Communication à la commission des finances du Sénat, Juillet 2024 - Cour des comptes, compte de concours financiers « Prêts à des états étrangers », analyse de l’exécution budgétaire 2023, avril 2024 - Cour des comptes, Aide au développement et adaptation au changement climatique : la contribution de l’agence française de développement (AFD), rapport public annuel, mars 2024 - Cour des comptes, Piloter et évaluer les dépenses fiscales, note thématique, juillet 2023 - Cour des comptes, La prise en compte de l’environnement dans le budget et les comptes de l’État, Exercices 2020 à 2023, 27 juillet 2023 - Cour des comptes, Les interventions de l’Agence française de développement (AFD) en outre-mer, 14 décembre 2023 - Cour des comptes, L’Agence française de développement et les organisations de la société civile (OSC), 22 juin 2023 - Cour des comptes, L’aide apportée par l’État au Liban depuis 2020, 19 juin 2023 - Cour des comptes, Comparaison des politiques française, allemande et britannique d’aide publique au développement, 13 avril 2023 - Cour des comptes, Rapport sur le budget de l’État en 2022, Note d’analyse de l’exécution budgétaire, « Aide publique au développement », 13 avril 2023 - Cour des comptes, L’aide publique au développement dans le domaine de la santé et la présence de la France dans les organisations internationales en santé, référé à la Première ministre n° S2022 - 2114 du 16 décembre 2022 - L’ensemble de ces publications sont disponibles sur le site internet www.ccomptes.fr.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 <!-- tableau id=p088-t145 pages=88 -->
 - **Titre** : Annexe n° 5 :  exécution générale de la mission

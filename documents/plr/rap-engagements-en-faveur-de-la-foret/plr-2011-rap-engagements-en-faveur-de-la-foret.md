@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -91,7 +90,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -114,7 +112,6 @@ Il est composé de deux programmes :
 - le programme 782, relatif aux actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -146,7 +143,6 @@ Il est composé de deux programmes :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -161,7 +157,6 @@ Il est composé de deux programmes :
 Aucune recette issue de la vente d’UQA n’a été reçue en 2011. C’est pourquoi aucune dépense n’a été exécutée sur ce programme.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -181,7 +176,6 @@ Aucune recette issue de la vente d’UQA n’a été reçue en 2011. C’est pou
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -202,7 +196,6 @@ Aucune recette issue de la vente d’UQA n’a été reçue en 2011. C’est pou
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -221,7 +214,6 @@ Aucune recette issue de la vente d’UQA n’a été reçue en 2011. C’est pou
 # PROGRAMME 781
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 15 -->
 
 ### PROGRAMME 781
 
@@ -237,7 +229,6 @@ Aucune recette issue de la vente d’UQA n’a été reçue en 2011. C’est pou
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -252,7 +243,6 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 Ce dernier engagement nécessite un effort particulier d’environ 250 M€ en faveur de la forêt sur la période 2011-2012. Il était prévu que cet effort soit financé notamment à hauteur de 150 M€ par la cession d’une partie des quotas carbone de la France dans le cadre du protocole de Kyoto, dont 60 M€ à partir du programme 781, pour financer des projets bilatéraux, mis en œuvre par l’AFD, en matière de lutte contre la déforestation.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Projets de lutte contre la déforestation dans le cadre du financement précoce CRÉDITS DU PROGRAMME Programme n° 781 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -285,7 +275,6 @@ Ce dernier engagement nécessite un effort particulier d’environ 250 M€ en f
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p018-t236 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -303,7 +292,6 @@ Ce dernier engagement nécessite un effort particulier d’environ 250 M€ en f
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Projets de lutte contre la déforestation dans le cadre du financement précoce CRÉDITS DU PROGRAMME Programme n° 781 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -318,7 +306,6 @@ Ce dernier engagement nécessite un effort particulier d’environ 250 M€ en f
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -332,7 +319,6 @@ Ce dernier engagement nécessite un effort particulier d’environ 250 M€ en f
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 Projets de lutte contre la déforestation dans le cadre du financement précoce RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 781 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -363,7 +349,6 @@ L’opérateur est l’Agence française de développement.
 ACTION n° 01 : Projets bilatéraux du ministère des affaires étrangères et européennes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -383,7 +368,6 @@ ACTION n° 01 : Projets bilatéraux du ministère des affaires étrangères et e
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 Projets de lutte contre la déforestation dans le cadre du financement précoce JUSTIFICATION AU PREMIER EURO Programme n° 781 23 -->
 
 <!-- tableau id=p023-t170 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -419,7 +403,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -451,7 +434,6 @@ Elle n’a toutefois jusqu’ici pas donné lieu à des dépenses faute de recet
 # PROGRAMME 782
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 27 -->
 
 ### PROGRAMME 782
 
@@ -467,7 +449,6 @@ Elle n’a toutefois jusqu’ici pas donné lieu à des dépenses faute de recet
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -488,7 +469,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 1Conclusions des Conseils européens du 11 décembre 2009 et des 25 et 26 mars 2010 et du conseil ECOFIN du 18 mai 2010. Cet engagement financier a été réitéré à plusieurs reprises depuis lors, notamment lors des conseils ECOFIN du 17 novembre 2010, du 7 décembre 2010, du 15 mars 2011 et du 17 mai 2011.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce CRÉDITS DU PROGRAMME Programme n° 782 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -523,7 +503,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p030-t236 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -541,7 +520,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 (*) y.c. FDC et ADP
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce CRÉDITS DU PROGRAMME Programme n° 782 31 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -556,7 +534,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -571,7 +548,6 @@ Dans ce contexte, pour ce qui concerne spécifiquement le programme 782, le fina
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 782 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -592,7 +568,6 @@ ACTION n° 01 : Actions menées par le Fonds français pour l’environnement mo
 ACTION n° 02 : Actions menées par le Fonds pour l’environnement mondial (FEM)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -613,7 +588,6 @@ ACTION n° 02 : Actions menées par le Fonds pour l’environnement mondial (FEM
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce JUSTIFICATION AU PREMIER EURO Programme n° 782 35 -->
 
 <!-- tableau id=p035-t170 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -649,7 +623,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -675,7 +648,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Cette action prévoit le financement des actions bilatérales portant sur la thématique forestière, menées par la France via le Fonds français pour l’environnement mondial (FFEM). Elle n’a toutefois jusqu’ici pas donné lieu à des dépenses faute de recettes issues de la vente d’Unités de quantité attribuées (UQA) par la France.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce JUSTIFICATION AU PREMIER EURO Programme n° 782 37 -->
 
 <!-- tableau id=p037-t184 pages=37 -->
 - **Titre** : ACTION n° 02 : Actions menées par le Fonds pour l’environnement mondial (FEM)

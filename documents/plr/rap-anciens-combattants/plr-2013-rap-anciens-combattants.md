@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Anciens combattants, mémoire et liens avec la nation
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -131,7 +128,6 @@ La mission interministérielle « Anciens combattants, mémoire et liens avec la
 La mission « Anciens combattants, mémoire et liens avec la Nation » a poursuivi ses efforts de modernisation, de rationalisation et d’optimisation de ses actions et de ses structures et continue de participer pleinement à la modernisation de l’action publique (MAP). Ainsi, conformément à la décision n°11 du troisième comité interministériel pour la modernisation de l’action publique (CIMAP) du 17 juillet 2013, un nouveau plan d’actions est en cours de mise en œuvre.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Anciens combattants, mémoire et liens avec la nation 9 -->
 
 La direction du service national (DSN), qui vient d’achever une réorganisation administrative et territoriale, a continué en 2013 de contribuer à la MAP grâce à des services permettant la dématérialisation des échanges ou le recensement citoyen en ligne. Modernisée, la journée « Défense et citoyenneté » est ainsi mieux adaptée à son public cible. Dans le cadre du programme 169, une nouvelle organisation de l’administration au service des anciens combattants est mise en place et l’optimisation de ses modes d’intervention se poursuit dans le cadre de la MAP. Le rôle des structures travaillant au profit du monde combattant, ainsi que de la direction des ressources humaines du ministère de la défense (DRH-MD) ou de la caisse nationale militaire de sécurité sociale (CNMSS), est renforcé. L'ONAC-VG est conforté dans son rôle central de prestataire de services au profit du monde combattant, des victimes de guerre, des rapatriés et des harkis, aussi bien au niveau national qu'au niveau départemental, ce dernier devenant le guichet unique de proximité.
 
@@ -159,7 +155,6 @@ La direction du service national (DSN), qui vient d’achever une réorganisatio
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -199,7 +194,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Anciens combattants, mémoire et liens avec la nation 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -231,7 +225,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants, mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -282,7 +275,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 167 -->
 
 # Liens entre la Nation et son armée
 
@@ -301,7 +293,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Liens entre la Nation et son armée Programme n° 167 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -322,7 +313,6 @@ Les crédits dédiés à la politique de mémoire en 2013 ont bénéficié d’u
 Le LBDSN de 2013, dans sa partie « lien Armée-Nation », souligne l’importance de la journée défense et citoyenneté qui permet à une population souvent mineure (750 000 à 800 000 jeunes chaque année) de prendre conscience des enjeux de défense et de sécurité. Recentrée sur le volet « défense » et modernisée, la JDC s’est replacée au cœur du parcours de citoyenneté, confortant la pérennité de la mission.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 167 Liens entre la Nation et son armée 15 -->
 
 Réussir la rénovation de la JDC est un défi à relever en commun avec les armées et la gendarmerie. La JDC est – avec les centres d’information et de recrutement des forces armées (CIRFA) – le premier vecteur d’information des jeunes sur la défense et les armées pouvant susciter des vocations à l’engagement. Outre la découverte des métiers de la défense, l’accent est mis sur l’importance de la réserve et sa complémentarité avec l’armée d’active. Un protocole d’accord a enfin renouvelé le partenariat entre la DSN et le commandement du service militaire adapté (SMA) outre-mer afin de faciliter le recrutement des volontaires. Enfin, la DSN a maintenu ou renouvelé ses partenariats avec d’autres institutions porteuses d’un message de civisme (sécurité routière, conduites à risques, don du sang, etc.) et le « Plan égalité des chances » a connu une dynamique nouvelle, certains de ses dispositifs s’inscrivant désormais dans une démarche interministérielle. Dans le cadre de la modernisation de l’action publique (MAP) et du programme ministériel de modernisation et de simplification (PMMS), la direction du service national s’est engagée dans le développement de plusieurs services destinés à améliorer les relations entre l’Etat et ses usagers : e-recensement, mise en ligne de données publiques sur la plateforme nationale www.data.gouv.fr et « Ma JDC sur mon mobile » qui permet une connexion à l’information JDC sur www.mon-servicepublic.fr. Dans cette dynamique, la DSN s’est résolument engagée dans une « révolution numérique » qui permettra d’accroître la dématérialisation des échanges avec les administrés et les partenaires grâce au système d’information PRESAJe (Plateforme référence d’échanges sécurisés d’administration du jeune). Cette évolution, nécessaire à l’amélioration des échanges avec l’usager, s’inscrit également dans l’optique d’optimisation des ressources consenties à la DSN. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -333,7 +323,6 @@ Réussir la rénovation de la JDC est un défi à relever en commun avec les arm
 ### INDICATEUR 1.2 Coût moyen par participant
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -389,7 +378,6 @@ Le numérateur ne prend en compte que les réponses « D’accord » ou « Plut�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 167 Liens entre la Nation et son armée 17 -->
 
 Commentaires techniques
 
@@ -410,7 +398,6 @@ L’objectif visant à sensibiliser chaque classe d’âge à l’esprit de déf
 -la manœuvre RH a été approfondie : au cours de la LPM 2008-2014, la DSN a perdu 52 % de ses effectifs. 104 postes ont notamment été supprimés en 2013 ; - la rationalisation des sites, engagée depuis 2012, a été consolidée (suppression et optimisation de sites JDC) ; - le module de secourisme a été réduit d’un quart d’heure (1 h contre 1h15) et les négociations menées au cours de la procédure de passation des marchés ont conduit à faire baisser significativement les prix ; - le contrôle interne budgétaire et comptable a été renforcé. Impact du contexte : le soutien apporté par les groupements de soutien des bases de défense (GSBdD) aux organismes du service national. Le cadre des relations entre la DSN et les GSBdD est défini par deux textes de 2011 qui prévoient l’élaboration de normes de soutien spécifiques au service national. Cela a conduit en 2013 à clarifier la répartition des compétences en matière de gestion du soutien par l’élaboration d’une procédure officielle pour « s’assurer de la mise à disposition du soutien » de la DSN. La désignation d’un « pilote de processus » en novembre 2013 et l’élaboration d’une procédure opérationnelle devraient permettre d’arriver à un fonctionnement optimal courant 2014.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -449,7 +436,6 @@ L’objectif visant à sensibiliser chaque classe d’âge à l’esprit de déf
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 167 Liens entre la Nation et son armée 19 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -480,7 +466,6 @@ L’objectif visant à sensibiliser chaque classe d’âge à l’esprit de déf
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -497,7 +482,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 167 Liens entre la Nation et son armée 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -535,7 +519,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -583,7 +566,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 167 Liens entre la Nation et son armée 23 -->
 
 <!-- tableau id=p023-t218 pages=23 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -602,7 +584,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -650,7 +631,6 @@ L’action n° 2 « Politique de mémoire » porte un contrat de plan Etat-Régi
 Amendements entre PLF 2013 et LFI 213 : Le montant des amendements s’élève à 187 500 € en AE et en CP, provenant de la réserve parlementaire au profit, d’une part, de la direction du service national (3 000 €), d’autre part, de la direction de la mémoire, du patrimoine et des archives (184 500 €).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 25 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -679,7 +659,6 @@ Titre 2 Le décret d’avance n° 2013-1072 du 28 novembre 2013 a annulé 2,2 M�
 Les rattachements de fonds de concours et d’attributions de produits s’élèvent à 2 500 € en AE et CP (contre 106 000 € prévus au PAP 2013). Ils proviennent de produits de cessions de biens mobiliers des nécropoles nationales qui n’étaient pas prévus au PAP. Aucun des rattachements par voie de fonds de concours prévus au PAP n’a été réalisé. En effet, le fond de concours en provenance d’Allemagne est caduc et celui en provenance de Belgique (50 000 €) a été décalé en 2014. En ce qui concerne le fond de concours « Allemagne » (19 000 €), une convention a réorganisé le partenariat entre l’ONAC-VG et le service allemand d’entretien des sépultures militaires (VDK) de manière à équilibrer la charge financière entre les deux pays. Le fond de concours est donc désormais sans objet. Enfin, les attributions de produits issus d’expositions, de ventes ou de locations de documents sont directement rattachées à l’ONAC en tant que ressources propre (37 000 €).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -721,7 +700,6 @@ Par ailleurs, ont eu lieu des transferts internes (–27 ETPT personnels recrut�
 La colonne dépenses réalisées en 2013 correspond à l’exécution des dépenses de socle et ne comprend pas les dépenses non directement liées aux effectifs, détaillées ci-après dans le référentiel d’activité.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 27 -->
 
 <!-- tableau id=p027-t137 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -757,7 +735,6 @@ La déflation en effectifs du programme 167 en ETP, hors transferts a atteint �
 Toutes les données de flux sont issues des systèmes d'information des ressources humaines du ministère de la défense. Concernant le personnel militaire, les prévisions d'entrées et de sorties sont globalement conformes aux prévisions du PAP. Concernant le personnel civil, le nombre de départs à la retraite inférieur aux prévisions du PAP a nécessité de réguler les entrées pour respecter la cible annuelle de déflation.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p028-t126 pages=28 -->
 - **Titre** : 1 - Réalisation de sorties en 2013
@@ -802,7 +779,6 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non-rémunérés et des transferts entre les programmes.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 29 -->
 
 Pour le personnel militaire Aucun recrutement militaire n'a été réalisé en 2013, conformément aux prévisions du PAP. Les écarts constatés sur les autres entrées sont liés aux flux de mutations inter programmes et aux retours de positions statutaires autres que l’activité. Enfin, la prévision des changements de programmes n'avait pas pu faire l'objet d'une consolidation lors du PAP, générant de fait un écart conséquent avec la réalisation. Pour le personnel civil Le nombre des recrutements civils est inférieur aux prévisions du PAP afin de respecter la cible de déflation. L'écart sur les autres entrées résulte des aléas de gestion.
 
@@ -845,7 +821,6 @@ Au niveau ministériel, le GVT solde est de 5,77 M€, et se décompose en un GV
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p030-t113 pages=30 -->
 | OPERATION STRATEGIQUE (OS) | OPERATION PROGRAMMEE (OP) | OPERATION BUDGETAIRE (OB) | OPERATION BUDGETAIRE (OB) | ACTIVITE | PAP 2013 | RAP 2013 |
@@ -883,7 +858,6 @@ Au niveau ministériel, le GVT solde est de 5,77 M€, et se décompose en un GV
 La mise en œuvre à partir de 2010 de Chorus au sein des programmes du ministère de la défense a rendu nécessaire l'adoption d'un nouveau référentiel ministériel de programmation budgétaire, fondé sur la notion d'activités. L'activité correspond à l'unité élémentaire de programmation et d'exécution des crédits et est bien distincte des notions d'activité utilisées dans le domaine des ressources humaines ou dans le cadre de l'organisation du ministère de la défense.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 31 -->
 
 ### DEPENSES NON DIRECTEMENT LIEES AUX EFFECTIFS EN ACTIVITE
 
@@ -922,7 +896,6 @@ La dépense de prestations d'action sociale (crédits relevant de la catégorie 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les périmètres de l'administration centrale (définis par le décret modifié n° 2000-1178 du 4 décembre 2000) et de l'étranger (personnel permanent à l'étranger – attachés de défense et unités pré positionnées) du ministère de la défense ne correspondent à aucun budget opérationnel de programme (BOP), ni même à une action/sous action. Dès lors, la détermination d’un plafond ministériel d’emplois autorisés (PMEA) sur ces deux périmètres ne peut être qu’indicative et résulte d’un suivi manuel. La rubrique autres comprend donc les effectifs hors administration centrale, et hors services à l’étranger. Les effectifs ventilés ci-dessus constituent une estimation du volume des effectifs (en équivalents temps plein) présents au 31 décembre 2013.
 
@@ -973,7 +946,6 @@ Les périmètres de l'administration centrale (définis par le décret modifié 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 33 -->
 
 <!-- tableau id=p033-t135 pages=33 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1046,7 +1018,6 @@ Les périmètres de l'administration centrale (définis par le décret modifié 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 L’exécution du plan catégoriel au profit des personnels du ministère de la défense rémunérés sur le programme 167 s’est élevée en 2013 à 0,393 M€. Les principales mesures mises en œuvre sont, pour les militaires, la deuxième annuité de la transposition aux sous-officiers du nouvel espace statutaire de la catégorie B et, pour les civils, le décontingentement de l’échelon spécial de l’échelle 6 de la grille indiciaire de la catégorie C.
 
@@ -1066,7 +1037,6 @@ L’exécution du plan catégoriel au profit des personnels du ministère de la 
 Les crédits liés au versement de la cotisation employeur au Fonds spécial des pensions des ouvriers des établissements industriels de l’Etat (FSPOEIE) ne sont pas intégrés dans le montant de l’enveloppe du compte d’affectation spéciale (CAS) pensions. La baisse du taux de CAS Pensions des personnels civils employés dans les ministères au titre du mois de décembre 2013 (passage de 74,28 % à 44,28 %) a entraîné une moindre dépense de l’ordre de 0,5 M€ sur ces crédits
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 35 -->
 
 Taux applicables en 2013 :
 
@@ -1108,7 +1078,6 @@ Les autres prestations correspondent à des allocations servies à la famille Ac
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1229,14 +1198,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^3]: 3 830 351
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des AE consommées en 2013 du programme 167 s’élève à 29 215 180 €. Les retraits sur engagements antérieurs s’élèvent quant à eux à 2 999 636 €. Les crédits engagés « bruts » (incluant les retraits sur engagements antérieurs) s’élèvent à 32 214 816 €. Le montant des restes à payer fin 2013 s’élève à 9 621 500 € et correspond principalement aux engagements du marché pluriannuel de secourisme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1280,7 +1247,6 @@ Le montant des AE consommées en 2013 du programme 167 s’élève à 29 215 180
 Le montant des crédits engagés en 2013 s’élève à 13,6 M€ et les crédits de paiements consommés à 18,1 M€. Les retraits d’engagements sur cette action s’élèvent à 3 M€ (dont 2,6 M€ au titre du marché du secourisme), ce qui explique l’écart entre les chiffres présentés dans le tableau de restitution des dépenses issu de Chorus (ci-dessus) et le tableau de répartition de ces dépenses par agrégat (ci-dessous). L’action « JDC » a bénéficié d’un mouvement de fongibilité interne de 0,3 M€ depuis l’action 2 « Politique de mémoire ». L’action « JDC » a également fait l’objet d’une annulation de crédits à hauteur de 0,4 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 39 -->
 
 ### OPÉRATION STRATÉGIQUE : MÉMOIRE, CULTURE ET SERVICE NATIONAL
 
@@ -1322,7 +1288,6 @@ Compte tenu du soutien des sites ultra-marins par les bases de défense, l’acq
 La sous-consommation de -0,3 M€ en AE/CP résulte des économies réalisées grâce à la formation des encadrants effectuée en interne. Par ailleurs, la mise en place du logiciel SAGA V3, en permettant l’impression directe de certains documents, a permis de réduire les coûts administratifs liés à l’organisation de la JDC.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 #### OB « Mobilité des personnels » :
 
@@ -1373,7 +1338,6 @@ La sous-consommation des crédits sur cette OB concerne l’activité « transpo
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1415,12 +1379,10 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 OB « Actions de mémoire » : En 2013, les thématiques mémorielles ont été centrées sur le 70e anniversaire de la Seconde Guerre mondiale, par un hommage à la Résistance intérieure et la célébration de la libération de la Corse. Un hommage particulier a également été rendu aux soldats tombés en opérations extérieures, à l’occasion du 30e anniversaire de l’attentat du Drakkar au Liban. En outre, le calendrier commémoratif officiel a été enrichi par deux nouvelles journées nationales : le 19 mars, Journée nationale du souvenir et de recueillement à la mémoire des victimes civiles et militaires de la guerre d’Algérie et des combats en Tunisie et au Maroc (loi n° 2012-1361 du 6 décembre 2012) et le 27 mai, Journée nationale de la Résistance (loi n°2013-642 du 19 juillet 2013). La consommation sur cette OB comprend par ailleurs un montant de 1 M€ pour le paiement de la subvention annuelle à la Fondation Auschwitz-Birkenau, financée principalement par un transfert de 0,8 M€ en provenance de quatre ministères. La consommation a été inférieure à la dotation initialement prévue (-1,2 M€ en AE et -1,5 M€ en CP) dans la mesure où un certain nombre de dépenses relatives aux commémorations exceptionnelles de l’année 2014 (notamment le 70e anniversaire du débarquement de Normandie) n’ont pas pu être réalisées dans le courant de l’année 2013 et ont été reportées sur 2014. Ainsi, dans le cadre d’une délégation de gestion confiée à la préfecture du Calvados, 0,1 M€ ont été consommés en vue des travaux préparatifs de l’anniversaire du débarquement. OB « Création et entretien des lieux de mémoire » : Il s’agit principalement de dépenses effectuées à l’étranger par l’intermédiaire des postes diplomatiques qui reçoivent des délégations de crédits. Néanmoins, la consommation a été inférieure à l’enveloppe prévue (-1,5 M€ en AE et en CP) en raison du retard pris dans l’édification du monument à la mémoire des soldats tombés en opérations extérieures qui n’a pas pu être réalisée en 2013. Les opérations les plus importantes en 2013 ont été la poursuite des travaux de rénovation des cimetières de Gammarth et Takrouna en Tunisie, des cimetières du Front d'Orient (Macédoine, Turquie, Grèce), divers travaux dans les cimetières en Belgique, la rénovation complète des cimetières de San Michele et Livourne en Italie, ainsi que la réalisation du paysager des sites au Maroc. Un programme de travaux dans les cimetières de garnison de Madagascar a également été lancé. Parallèlement, un mémorial a été financé par voie de subvention à Suwon en République de Corée (à hauteur de 0,1 M€). Un monument commémoratif a également été financé (0,002 M€) au Mali, à la mémoire des soldats tombés à l’occasion de l’opération Serval. Le solde des crédits a permis de majorer la subvention mise à la disposition de l’ONAC-VG pour la rénovation de lieux de mémoire sur le territoire national. OB « Publications et diffusions » : La revue mensuelle « Chemins de mémoire » a été diffusée en 2013 à 264 000 exemplaires auprès des établissements scolaires, des médiathèques, ainsi que des fondations et associations d’anciens combattants. La consommation a été sensiblement inférieure à la dotation prévue (-0,08 M€ en AE et -0,09 M€ en CP) du fait d’une « internalisation » de la fabrication de la revue, désormais assurée (maquette, impression et publipostage) par le service parisien de soutien de l’administration centrale du ministère de la défense.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 43 -->
 
 OB « Subventions et transferts» : La consommation a été supérieure de 4 M€ en AE et en CP à la dotation prévue en LFI grâce aux moyens dégagés sur les autres opérations budgétaires et aux mesures supplémentaires précédemment évoquées. Les allocations les plus significatives sont les suivantes : - ONAC-VG : 8,5 M€, dont 5,9 M€ au titre du programme pluriannuel de rénovation des sépultures de guerre et de mise en valeur des hauts lieux de la mémoire nationale. La programmation 2013 a porté notamment sur les nécropoles nationales de Crouy, Loupeigne, Les Eparges, Lacroix sur Meuse, Notre-Dame de Lorette, Fleury-devant-Douaumont, plusieurs carrés communaux (Nantes, Rochefort-sur-Mer), ainsi que sur des travaux dans le mémorial de la prison de Montluc et au CERD-Struthof ; - GIP Mission du centenaire de la Première Guerre mondiale : 2 M€ ; - Projets structurants portés par des collectivités locales dans le cadre du développement du tourisme de mémoire : 1,6 M€ ; - Partenariats avec des fondations mémorielles (fondation de la résistance, fondation du camp des Milles, fondation du mémorial de la Shoah) : 0,4 M€ ; - Projets pédagogiques émanant d’établissements scolaires dans le cadre de la commission bilatérale de coopération pédagogique et actions d’enseignement de défense menées par les trinômes académiques : 0,2 M€ ; - Actions soutenues par la réserve parlementaire : 0,2 M€.
 
@@ -1446,7 +1408,6 @@ Le solde (1,4 M€) a permis d’apporter un soutien financier à plus de 130 pr
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Liens entre la Nation et son armée Programme n° 167 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1496,7 +1457,6 @@ P309 Entretien des bâtiments de l'État
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 167 Liens entre la Nation et son armée 45 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -1548,7 +1508,6 @@ Le programme 167 « Liens entre la Nation et son armée » est exclusivement con
 Ce programme reçoit en revanche des contributions d’autres programmes selon les mêmes modalités que celles définies pour la LFI 2013.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Liens entre la Nation et son armée Programme n° 167 ANALYSE DES COÛTS PLR 2013 -->
 
 ### DÉPENSES SUR LES TRANSFERTS DE CRÉDITS
 
@@ -1588,7 +1547,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 167 Liens entre la Nation et son armée 47 -->
 
 <!-- tableau id=p047-t134 pages=47 -->
 - **Unité** : (en milliers d’euros)
@@ -1628,7 +1586,6 @@ Le premier exercice d'établissement de la CAC dans Chorus se caractérise par l
 Le déversement des actions de soutien sur les actions de politique publique du programme 167 « Liens entre la Nation et son armée » en coûts suit la même méthode de calcul que les déversements en dépenses (bénéficiaires, base et clé de déversement). Les coûts associés à la réalisation des politiques publiques se décomposent en coûts budgétaires (les dépenses exécutées) ou extra-budgétaires (les charges de la comptabilité générale calculées ou rattachées). Concernant ce programme, les principaux coûts extra-budgétaires correspondent : - aux charges à payer, - aux amortissements des matériels.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 169 -->
 
 # Reconnaissance et réparation en faveur du monde combattant
 
@@ -1648,7 +1605,6 @@ Le déversement des actions de soutien sur les actions de politique publique du 
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1665,7 +1621,6 @@ Le programme 169 « Reconnaissance et réparation en faveur du monde combattant 
 ### INDICATEUR 1.1 Délai moyen de traitement d’un dossier de pension militaire d’invalidité
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant RAPPORT ANNUEL DE PERFORMANCES Programme n° 169 51 -->
 
 ### OBJECTIF 2 Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
@@ -1682,7 +1637,6 @@ Le programme 169 « Reconnaissance et réparation en faveur du monde combattant 
 ### INDICATEUR 4.1 Coût de la journée d’un pensionnaire de l’INI
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1713,7 +1667,6 @@ Indicateur PLF 2013 conservé au PLF 2014. Cet indicateur permet de mesurer le d
 L'objectif consistait à ramener le délai moyen de traitement des dossiers PMI de 455 jours (réalisé 2012) à 350 jours calendaires en 2013. Or le processus met en œuvre plusieurs types d’acteurs : la sous-direction des pensions (SDP), les gestionnaires, les médecins,… L'atteinte de cette cible reposait sur deux leviers majeurs : - la résorption intégrale du stock des dossiers issus des directions interdépartementales des anciens combattants (DIAC) prévue fin juin 2013 ; - la réorganisation de la sous-direction des pensions qui devait permettre de répondre à l’objectif de déflation programmée de ses effectifs en 2013 (-82 emplois, soit 19 % des effectifs) et d'améliorer la productivité des services par l’optimisation des processus. Au 31/12/2013, le délai moyen constaté de traitement d'une demande initiale (1ère instance) de pension d'invalidité pour les militaires de carrière auprès du ministère de la Défense s’est fortement dégradé pour atteindre finalement 500 jours. Cela résulte de la combinaison de deux facteurs : - l'objectif de résorption des dossiers issus des DIAC a été tenu avec un mois de décalage (fin juillet) ; - la réorganisation de la sous-direction, qui a nécessité une concertation approfondie avec les partenaires sociaux, a été différée et mise en œuvre de manière effective à la mi-janvier 2014, alors que la sous-direction a tenu ses engagements de déflation d’effectifs 2013 (-82 ETP), ce qui a fortement perturbé son mode de fonctionnement non encore rénové.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 53 -->
 
 La sous-direction a, par ailleurs, enregistré un nombre significatif de départs anticipés d’agents, dont les structures ne seront réorganisées qu’en 2014. Par exemple, sur près de 50 agents présents dans les commissions centres d'expertises médicales et les commissions de réforme (CEM/CR) qui doivent être dissoutes en 2014, 32 sont déjà partis occasionnant une augmentation constatée du délai de traitement de près de 20 jours au titre de l’examen des dossiers en commission. Les autres dérives constatées en termes de délais résultent de la liquidation du stock de dossiers suite à la fermeture de la direction des statuts, des pensions et de la réinsertion sociale (DSPRS). L’optimisation corrélative des processus de traitement des dossiers devraient produire leurs effets sur les délais en 2014. Enfin, il convient de souligner que le traitement des dossiers de 1ère instance de pension d'invalidité pour les militaires de carrière ne retrace qu’une des missions de la sous-direction (soit 25 à 30 % des dossiers traités). Le délai moyen de traitement d’un dossier de PMI tous requérants confondus (militaires de carrière, appelés du contingent, anciens combattants internés et déportés résistants, victimes civiles, ainsi que leurs ayants causes) est de 343 jours pour l’année 2013. L’objectif de 180 jours de délai de traitement des dossiers de PMI pour les blessés graves en OPEX a été tenu. OBJECTIF n° 2 : Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
@@ -1740,7 +1693,6 @@ Indicateur PLF 2013 conservé au PLF 2014. L'indicateur est mesuré chaque trime
 Comme annoncé au PAP 2014, le nombre de dossiers de soins traités par agent en 2013, c'est-à-dire mis en paiement, est légèrement inférieur à la prévision initiale, mais enregistre néanmoins une progression par rapport à la réalisation 2012 (+1,5 %) et à la prévision actualisée du PAP 2014 (soit +1,8 %). Cette variation n’est pas due à une baisse de la productivité mais à une variation de la répartition des différents types de dossiers traités (mix) auxquels sont appliqués des coefficients. Le nombre de dossiers traités comptabilisés dans cet indicateur ne tient pas compte des dossiers relevant de l'appareillage (8 629 dossiers en 2013).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### OBJECTIF n° 3 : Fournir les prestations de l’ONAC au moindre coût et avec la meilleure efficacité possible
 
@@ -1783,7 +1735,6 @@ Indicateur PLF 2013 conservé au PLF 2014. Cet indicateur rapporte l’ensemble 
 KAPTA sur la période, dans les services départementaux et des collectivités d’outre-mer ou à statut particulier, dans les trois services d’Afrique du nord et à la direction générale.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 55 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1800,7 +1751,6 @@ L'évolution du coût moyen (RCS et fonctionnement) par acte de solidarité a pu
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Commentaires techniques
 
@@ -1819,7 +1769,6 @@ L’augmentation du nombre de journées réalisées en 2013 par rapport à 2012 
 Ainsi, le taux d’occupation du centre s’est accru pour atteindre 96 %. Par voie de conséquence, le coût moyen de la journée d'un pensionnaire a été réduit en 2013 (378 €) par rapport à l'objectif inscrit initialement au PAP 2013 (soit -7,6 %).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1869,7 +1818,6 @@ Ainsi, le taux d’occupation du centre s’est accru pour atteindre 96 %. Par v
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p058-t231 pages=58 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -1915,7 +1863,6 @@ Ainsi, le taux d’occupation du centre s’est accru pour atteindre 96 %. Par v
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 59 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1959,7 +1906,6 @@ Ainsi, le taux d’occupation du centre s’est accru pour atteindre 96 %. Par v
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p060-t231 pages=60 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -2001,7 +1947,6 @@ Ainsi, le taux d’occupation du centre s’est accru pour atteindre 96 %. Par v
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 61 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2020,7 +1965,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p062-t236 pages=62 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2052,7 +1996,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 63 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2100,7 +2043,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2148,20 +2090,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 65 -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 65 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2211,7 +2149,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 67 -->
 
 ### PASSAGE DU PLF À LA LFI
 
@@ -2260,7 +2197,6 @@ Hors titre 2 La réserve initiale (167,2 M€ en AE/CP) a évolué comme suit :
 Le reliquat (36 M€ en AE et 38 M€ en CP) a été levé et les crédits annulés dans le cadre de la LFR de fin de gestion.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2379,14 +2315,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^2]: 2 802 629 842 2 802 629 841 1
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 69 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution du programme s’effectuant en AE = CP, aucun reste à payer n’est à relever au 31/12/2013.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2434,7 +2368,6 @@ L'arrêté du 2 mai 2013 a porté le point PMI à 13,93 € au 1er octobre 2012.
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 71 -->
 
 Le nombre de bénéficiaires s'établit à 266 914 au 31 décembre 2013 (- 13 879 par rapport au 31 décembre 2012).
 
@@ -2468,7 +2401,6 @@ La dépense effectivement réalisée par le CAS « Pensions » en 2013 s’élè
 La situation des effectifs au 31 décembre 2013 s’élève à 1 200 185. Le coût unitaire moyen par personne, sur la base de l’effectif moyen 2013 (1 218 940) et de la dépense du CAS « Pensions » est de 698,7 €, en augmentation de 7,9 % par rapport à 2012. Cette progression constatée en 2013 s’explique par la mesure de revalorisation de quatre points entrée en vigueur le 1er juillet 2012 (54,2 M€), ainsi que par le coût des rappels des nouveaux entrants.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p072-t137 pages=72 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant
@@ -2509,7 +2441,6 @@ La situation des effectifs au 31 décembre 2013 s’élève à 1 200 185. Le co�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 73 -->
 
 <!-- tableau id=p073-t147 pages=73 -->
 - **Titre** : ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidité
@@ -2562,7 +2493,6 @@ Cette sous-action a bénéficié d'un report de 0,04 M€ en AE et 2 M€ en CP,
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les soins médicaux gratuits : La sous-action 21 retrace notamment les crédits liés à la prise en charge des soins gratuits aux titulaires d’une PMI. Ces dépenses sont partagées entre la CNMSS, l'ONAC-VG (pour les trois services d’Afrique du Nord) et les ambassades.
 
@@ -2608,7 +2538,6 @@ La dépense globale d’appareillage est de 7,3 M€ en CP (soit une hausse de 1
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 75 -->
 
 Les dépenses liées aux frais d’expertises médicales des pensions militaires d’invalidité : La consommation 2013 relative aux expertises médicales prescrites dans le cadre de l'instruction des demandes de pensions militaires d'invalidité s'élève à 0,7 M€ et correspond à 8 478 actes (le coût moyen des actes a augmenté de 2,8 % par rapport à 2012 pour s’établir à 81,3 €). Les frais de gestion de la CNMSS : Les frais de gestion versés à la CNMSS au titre de la gestion administrative des soins médicaux gratuits et de l’appareillage se sont élevés à un montant conforme à la prévision.
 
@@ -2652,7 +2581,6 @@ Les invalides pris en charge sur cette sous-action sont les pensionnés au titre
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SOUS-ACTION 23 : REMBOURSEMENT DES PRESTATIONS DE SÉCURITÉ SOCIALE AUX INVALIDES
 
@@ -2695,7 +2623,6 @@ En 2013, le dispositif a bénéficié à 13 482 assurés pensionnés de guerre, 
 (1) Les dépenses d’exercice reprennent les dépenses N-1 facturées en année N par la CNAMTS. (2) Chiffre corrigé par rapport au RAP 2011 suite à la mise en place d’un nouveau logiciel de comptabilisation des effectifs.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 77 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2752,7 +2679,6 @@ En 2013, le dispositif a bénéficié à 13 482 assurés pensionnés de guerre, 
 Les crédits initiaux ont fait l'objet d'une annulation en loi de finances rectificative pour 2013 de 9,3 M€ (AE/CP). La revalorisation annuelle des majorations légales fixée par arrêté du ministre de l'économie et des finances s'élève à 1,7 % pour 2012 (facturée par les organismes mutualistes en 2013).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2799,7 +2725,6 @@ La sous-consommation sur ce dispositif peut être considérée comme imputable �
 La dotation initiale de 0,26 M€, présentée dans le PAP 2013, a été augmentée par amendement de 0,18 M€ en AE et en CP pour le versement de subventions au titre de la réserve parlementaire.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 79 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2838,7 +2763,6 @@ Le montant de la réserve parlementaire sur la sous-action s'est élevé à 0,17
 Reconduction de la dotation 2012.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2873,7 +2797,6 @@ Augmentation de 0,5 M€ par rapport à la dotation 2012, compte tenu notamment 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 81 -->
 
 L’ONAC-VG a perçu l’intégralité de l’enveloppe prévue en loi de finances de 20,6 M€, dont 5 M€ au titre de l’aide différentielle en faveur des conjoints survivants (ADCS) créée en 2007 au profit des veuves de ressortissants justifiant de faibles ressources mensuelles. Initialement fixé à 550 € par mois, le montant du plafond de ressources garanti par l’ADCS a été régulièrement revalorisé pour atteindre 900 € au 1er avril 2012. Dans le cadre de ce dispositif, l’ONAC-VG a versé 3,8 M€ à 4 316 bénéficiaires en 2013, pour un coût annuel moyen de 871 €. La diminution des dépenses constatées sur 2013 résulte de l’application stricte du principe de subsidiarité de l’ADCS par rapport aux dispositifs de droit commun. Dans plusieurs cas, ceux qui n’ont pu bénéficier de l’ADCS ont été accompagnés par l’octroi d’aides sociales ponctuelles. Hors ADCS, le tableau ci-dessous retrace le montant et le nombre d’allocations accordées aux veuves d’anciens combattants :
 
@@ -2912,7 +2835,6 @@ Reconduction de la dotation 2012.
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 L’ONAC-VG a perçu une subvention pour charge de service publics de 56,9 M€, inférieure de 0,6 M€ à celle prévue en LFI en raison de : - la non levée de la réserve portant sur la subvention pour charges de service public (- 0,9 M€), en fin de gestion 2013 ; - l’attribution d’une subvention de 0,3 M€ à l’ONAC-VG pour le remboursement dû au titre de la réduction des cotisations salariales assises sur les heures supplémentaires effectuées en 2012.
 
@@ -2959,7 +2881,6 @@ L’INI a en outre bénéficié d’un remboursement à hauteur de 0,02 M€, au
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 83 -->
 
 <!-- tableau id=p083-t147 pages=83 -->
 - **Titre** : ACTION n° 06 : Réparation des conséquences sanitaires des essais nucléaires français
@@ -3011,7 +2932,6 @@ Cette dotation a été mise en place en 2010 pour prendre en charge les indemnis
 Toutefois, il convient de remarquer que 884 demandes ont été reçues par le secrétariat du comité d'indemnisation des victimes des essais nucléaires (CIVEN) depuis 2011. Sur les 726 dossiers retenus et examinés par le comité, 13 dossiers ont donné lieu à indemnisation à ce jour, dont sept en 2013.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les articles 53 et 54 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 ont modifié la loi Morin, transformant le CIVEN en autorité administrative indépendante.
 
@@ -3039,7 +2959,6 @@ Les crédits nécessaires à l'accomplissement des missions du CIVEN sont donc t
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 85 -->
 
 ## OPÉRATEURS
 
@@ -3084,7 +3003,6 @@ Les crédits nécessaires à l'accomplissement des missions du CIVEN sont donc t
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3123,7 +3041,6 @@ L’année 2013 a été marquée par une augmentation significative de l’activ
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 87 -->
 
 <!-- tableau id=p087-t131 pages=87 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3169,7 +3086,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p088-t137 pages=88 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3202,7 +3118,6 @@ L’année 2013 marque la dernière annuité du contrat d’objectifs et de moye
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 89 -->
 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
@@ -3239,7 +3154,6 @@ L’année 2013 marque la dernière annuité du contrat d’objectifs et de moye
 (1) soumis à l’approbation du conseil d’administration Les données présentées résultent de l’agrégation du budget principal (direction générale, services départementaux, services de proximité des collectivités d’outre-mer et du Maghreb, pôle d’entretien des sépultures de guerre et des hauts lieux de mémoire nationale) et des 18 budgets annexes (écoles de reconversion professionnelle et maisons de retraite). Les subventions perçues en 2013 comprenaient, au titre de l’action 3 du programme 169, 56,9 M€ au titre de la subvention pour charges de service public, 20,7 M€ au titre de l’action sociale, des indemnités, pécules et frais de voyage sur les tombes (titre 6) et 8,5 M€ au titre de l’action 2 du programme 167, soit un total de 86,1 M€. Les budgets annexes sont financés, principalement grâce aux contributions des agences régionales de santé et aux collectivités territoriales. La réserve de précaution portant sur la subvention pour charges de service public (0,9 M€) n’a pas été levée en fin de gestion 2013. Par ailleurs, le compte de résultat ne prend pas en compte les versements du programme 167 intervenus en fin d’exercice (3,1 M€) et comptabilisés par l’opérateur en produits constatés d’avance. Les dépenses d’intervention ont été moins importantes que prévues en budget prévisionnel. Leur diminution résulte essentiellement du niveau d’exécution des consommations au titre de l’aide différentielle en faveur des conjoints survivants (ADCS). En effet, les conditions d’éligibilité au dispositif de l’ADCS ont été redéfinies, fin 2012, de manière à ramener, en vertu du principe de subsidiarité, un certain nombre de bénéficiaires de cette aide vers les dispositifs de droit commun. Par ailleurs, les dépenses d’intervention relatives à la prise en charge des prestations de soins médicaux gratuits et d’appareillage pour le Maghreb, ainsi que le versement des indemnités, pécules et frais de voyages sur les tombes, sont en diminution (-0,04 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p090-t139 pages=90 -->
 - **Titre** : Le tableau ci-dessous présente la répartition des dépenses de transfert en 2013, sur le budget principal.
@@ -3280,7 +3194,6 @@ Avertissement
 Le compte de résultat ne comprend pas les dépenses d’indemnisations du programme 158, contrairement au tableau des dépenses par destination, car ces crédits sont comptabilisés en compte de tiers.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 91 -->
 
 <!-- tableau id=p091-t137 pages=91 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3296,7 +3209,6 @@ Le compte de résultat ne comprend pas les dépenses d’indemnisations du progr
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. L’ONAC-VG a anticipé sur toute la durée du dernier COM l’atteinte de sa cible finale en effectifs sous plafond, en tirant profit des départs naturels (retraite et mobilités hors ONAC-VG). Par ailleurs, la rationalisation des services de l’Office, initiée en 2012 avec le transfert au siège des activités du pôle financier interdépartemental de Paris, a été poursuivie en 2013 au niveau du pôle financier interdépartemental de Lyon, entraînant ainsi une économie de 1 ETP. Au final, le plafond 2013 a été respecté grâce à une anticipation constante sur la gestion des postes vacants. Les effectifs hors plafond et l’essentiel des contrats aidés correspondent aux emplois au sein des établissements médico-sociaux gérés par l’ONAC-VG (écoles de reconversion professionnelle et maisons de retraite). Leur réalisation tient compte des emplois financés en gestion par les agences régionales de santé et les conseils généraux.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3350,7 +3262,6 @@ P309 Entretien des bâtiments de l'État
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant ANALYSE DES COÛTS Programme n° 169 93 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -3402,7 +3313,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 Le programme 169 « Reconnaissance et réparation en faveur du monde combattant » est exclusivement constitué d'actions de politique publique exercées chacune sans échange de moyens entre elles. Pour ce nouvel exercice budgétaire comme pour les précédents, il n’y a donc pas de ventilations de crédits de soutien et/ou polyvalents au sein du programme.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 ANALYSE DES COÛTS PLR 2013 -->
 
 Ce programme reçoit en revanche des contributions d’autres programmes selon les mêmes modalités que celles définies pour la LFI 2013.
 
@@ -3438,7 +3348,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2013 Reconnaissance et réparation en faveur du monde combattant ANALYSE DES COÛTS Programme n° 169 95 -->
 
 <!-- tableau id=p095-t134 pages=95 -->
 - **Unité** : (en milliers d’euros)
@@ -3482,7 +3391,6 @@ Les coûts associés à la réalisation des politiques publiques se décomposent
 Concernant ce programme, les principaux coûts extra-budgétaires correspondent aux opérations associées à la rente mutualiste du combattant (charges à payer et provisions pour charges).
 
 <!-- p. 97 -->
-<!-- entete-page: PROGRAMME 158 -->
 
 # Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
@@ -3501,7 +3409,6 @@ Concernant ce programme, les principaux coûts extra-budgétaires correspondent 
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3524,7 +3431,6 @@ Le programme « Indemnisation des victimes des persécutions antisémites et des
 ### INDICATEUR 1.1 Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 158 99 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3550,7 +3456,6 @@ Sources des données : les données sont fournies par la DSAF et l’ONAC-VG. Ne
 Avant que le programme n’ait été doté d’un indicateur de performance, le délai moyen constaté était de 5,4 mois pour les résidents français et de 6 mois pour les non-résidents. Le délai de transmission des recommandations par la CIVS est stable. Grâce aux procédures de contrôle et de suivi mises en œuvre par la DSAF et l’ONAC-VG, les délais ont été respectivement réduits à 4,5 mois et 5,5 mois. Ces délais moyens sont stables mais difficilement compressibles, compte tenu des délais nécessaires au retour des justificatifs bancaires et de la nécessité de maîtriser le risque juridique.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3589,7 +3494,6 @@ Avant que le programme n’ait été doté d’un indicateur de performance, le 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 158 101 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3620,7 +3524,6 @@ Avant que le programme n’ait été doté d’un indicateur de performance, le 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3637,7 +3540,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 158 103 -->
 
 <!-- tableau id=p103-t236 pages=103 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3662,7 +3564,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3683,7 +3584,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 158 105 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3709,7 +3609,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3748,7 +3647,6 @@ Le budget du programme 158 défini en LFI 2013 a subi des modifications en gesti
 Le programme 158 n’est concerné par aucun fonds de concours ou attribution de produits.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 107 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -3804,7 +3702,6 @@ Le plafond d’emplois a été consommé à hauteur de 22 ETPT, pour un plafond 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p108-t149 pages=108 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -3869,7 +3766,6 @@ L’ensemble des emplois du programme 158 est regroupé sur l’action 01 et cor
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 109 -->
 
 S’agissant des principaux facteurs d’évolution de la masse salariale, le détail des différents montants n’apparaissant pas au million d’euros dans le tableau est le suivant :
 
@@ -3889,7 +3785,6 @@ S’agissant des principaux facteurs d’évolution de la masse salariale, le d�
 Le montant des mesures catégorielles représente 3 945 € en 2013.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p110-t137 pages=110 -->
 - **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
@@ -3923,7 +3818,6 @@ La contribution de l’employeur au compte d’affectation spéciale des pension
 Le montant des prestations sociales représente 10 153 € en 2013 correspondant au remboursement du trajet domicile-travail de 22 agents.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 111 -->
 
 <!-- tableau id=p111-t170 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3959,7 +3853,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3968,7 +3861,6 @@ En 2013, la consommation de CP (HT2) du programme 158 s’est élevée à 96 944
 -96 655 106 € portent sur des engagements de l’année 2013. Le solde des engagements non couverts par des paiements au 31 décembre 2013, d’un montant de 174 677 €, résulte de restes à payer correspondant au montant des loyers dus en 2014 au titre des locaux occupés par la CIVS pour 167 462 € et à de dépenses de fonctionnement pour 7 215 € (frais d’impression et de traduction) qui seront intégralement couvertes en 2014. En 2013, le montant des AE engagées (HT2) du programme 158 s’est élevé à 93 061 922 €. Ce montant doit être augmenté de 3 600 400 € afin de refléter la réalité des AE consommées en 2013. Ces crédits correspondent à la fraction d’AE excédentaire des engagements 2012 qui n’ont pas pu être clôturés en 2012. Ces engagements ont basculé et ont été clôturés en 2013, ce qui impacte à la baisse la consommation d’autorisations d’engagement 2013. En neutralisant ces retraits d’engagements juridiques basculés, la consommation d’AE 2013 s’élève à 96 662 322 €.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 113 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3994,7 +3886,6 @@ En 2013, la consommation de CP (HT2) du programme 158 s’est élevée à 96 944
 Le montant des crédits de titre 3 de l’action 01, inscrits au PAP pour 2013, s’élevait à 523 124 € en AE et 823 124 € en CP. Le montant des crédits votés en LFI est demeuré inchangé. En termes d’exécution budgétaire, les dépenses de fonctionnement de l’action 01 se sont élevées en 2013 à 398 049 € en AE et 680 189 € en CP. A ces montants s’ajoutent 22 648 € en AE et CP imputés par erreur sur l’action 02. La consommation réelle sur cette action est donc de 420 697 € en AE et de 702 837 € en CP. Les dépenses correspondent : - aux dépenses de loyer au titre du bail des locaux abritant la CIVS au 1, rue de la Manutention à Paris, pour un montant de 0,29 M€ en CP, l’engagement correspondant étant intervenu en 2012 ; - aux dépenses de fonctionnement courant de la CIVS à Paris, constituées principalement de frais de missions et de représentation, de petites fournitures, d’équipements, de mobiliers, de traduction et de correspondance, d’informatique et de télécommunications, pour un montant de 0,16 M€ en AE et CP. Une grande partie de ces prestations est fournie à partir des marchés mutualisés gérés par la Direction des services administratifs et financiers (DSAF) du Premier ministre et imputés sur le programme 129 « Coordination du travail gouvernemental ». Elles donnent ensuite lieu à un remboursement au profit du programme 129, qui s’est élevé en 2013 à 0,1 M€ en AE et CP ; - aux dépenses de fonctionnement de l’antenne de la CIVS à Berlin, pour un montant de 0,05 M€ en AE et CP, constituées de frais de missions et de représentation, ainsi que de frais de fonctionnement courant (ce montant intègre 0,02 M€ de dépenses de fonctionnement imputées par erreur sur l’action 02) ; - aux frais de gestion versés à l’ONAC VG au titre du traitement des dossiers d’indemnisation des orphelins de la déportation qui se sont élevés à 0,21 M€ en AE et CP. L’écart entre les prévisions LFI et les crédits exécutés en 2013 se justifie notamment par le ralentissement progressif de l’activité de la CIVS ainsi que les économies réalisées sur les dépenses de fonctionnement.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p114-t150 pages=114 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4007,7 +3898,6 @@ Le montant des crédits de titre 3 de l’action 01, inscrits au PAP pour 2013, 
 Le montant des crédits de titre 6 de l’action 01, inscrits au PAP pour 2013, s’élevait à 53 417 587 € en AE et CP. Le montant des crédits votés en LFI est demeuré inchangé. Les crédits d’intervention de l’action 01 recouvrent deux dispositifs d’indemnisation : - l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’Occupation, en vertu du décret n° 99-778 du 10 septembre 1999 ; - l’indemnisation des orphelins de victimes des persécutions antisémites, en vertu du décret n° 2000-657 du 13 juillet 2000. Les engagements se sont élevés au total à 43,3 M€ et les paiements à 44,7 M€. Cet écart résulte d’un ajustement de 1,4 M€ sur le versement de décembre 2012 à l’ONAC VG dont l’engagement juridique n’a pas pu faire l’objet d’un retrait dans les délais de fin de gestion. Celui-ci a basculé et a été clôturé en 2013, ce qui impacte à la baisse la consommation d’autorisations d’engagement 2013. En prenant en compte ce retrait d’engagement juridique basculé, la dépense effective est répartie de la façon suivante : - 7,8 M€ en AE et CP au profit du dispositif régi par le décret n° 99-778 du 10 septembre 1999, pour une dotation en LFI de 17 M€ en AE et CP ; - 36,9 M€ en AE et CP au profit du dispositif régi par le décret n° 2000-657 du 13 juillet 2000, pour une dotation en LFI de 36,4 M€ en AE et CP. Un redéploiement des crédits a été réalisé au sein du programme. Décret n° 99-778 du 10 septembre 1999 : indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’Occupation Depuis le début des opérations d’indemnisation en octobre 2000 et jusqu’au 31 décembre 2013, 22 623 dossiers ont été transmis aux services du Premier ministre. Un nombre de 20 905 dossiers a donné lieu à proposition d’indemnisation à la charge de l’État français et 1 718 dossiers ont donné lieu à rejet ou désistement. Au 31 décembre 2013, 20 849 recommandations ont été traitées par les services du Premier ministre et concernent, compte tenu des partages successoraux, 45 715 bénéficiaires. L’activité de la CIVS connait une baisse : une moyenne mensuelle de 32 dossiers nouveaux a été enregistrée en 2013 (requêtes matérielles, bancaires ou mixtes) contre 35 en 2012 et 44 en 2011. Pour la seule année 2013, les mandatements réalisés par l’ONAC-VG concernent 1 150 bénéficiaires. Parmi l’ensemble des dossiers, six ont été mis en paiement sur l’année 2013 pour un montant cumulé de 1,6 M€. L’écart entre les crédits votés en LFI 2013 et l’exécution au 31 décembre 2013 provient des hypothèses utilisées pour la construction de la LFI 2013. En effet, la LFI avait été élaborée en prenant en compte un nombre estimé de 1 000 dossiers entrants avec un coût moyen de 17 040 €, pour un nombre potentiel moyen d’environ 2 200 bénéficiaires finaux, soit un coût moyen par bénéficiaire de 7 745 €. La réalisation effective des mandatements versés en 2013 par l’ONAC-VG concerne 1 150 bénéficiaires avec un coût moyen par bénéficiaire de 6 826 €. Le coût moyen par recommandation, calculé sur l’ensemble des indemnités allouées en treize années de campagne, varie selon la nature des indemnités accordées chaque année, tant à la hausse (patrimoines importants), qu’à la baisse (levée de parts réservées). Le coût moyen traduit mal la très grande diversité des patrimoines spoliés et donc, les disparités considérables entre les indemnités accordées. Par ailleurs, il est difficile de déterminer la date à laquelle doit arriver à terme l’instruction de dossiers concernant des patrimoines importants, toujours en cours à la commission. De même, il est difficile d’évaluer la date à laquelle les parts réservées vont être levées par les bénéficiaires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 115 -->
 
 Décret n° 2000-657 du 13 juillet 2000 : indemnisation des orphelins de victimes des persécutions antisémites Conformément aux recommandations de la Cour des comptes, la convention cadre signée en 2012 avec l’ONAC-VG prévoit que soient versés pour une année donnée les montants correspondants aux charges supportées sur l’exercice en cours. Ainsi, les arrérages versés par l’ONAC-VG en 2013 couvrent les douze mois de l’année 2013. Depuis octobre 2000, début de la campagne d’indemnisation, au 31 décembre 2013, 13 571 décisions d’indemnisation ont été prises, pour 17 595 demandes déposées au service instructeur. Le nombre de décisions de rejets notifiées s’élève à 680, sans variation par rapport à 2012. La quasi-totalité des bénéficiaires potentiels a d’ores et déjà fait valoir ses droits. Quelques très rares décisions nouvelles sont encore prises chaque année (18 en 2008, 35 en 2009, 28 en 2010, 49 en 2011, 22 en 2012 et 25 en 2013). Sur l’ensemble des bénéficiaires, 6 588 ont demandé à recevoir l’aide financière prévue sous la forme de capital (48,5 %) et 6 983 sous la forme de la rente mensuelle (51,5 %). La consommation est supérieure de 0,46 M€ à la dotation votée en LFI pour 2013 pour les raisons suivantes : - la prévision 2013 s’est élaborée au premier semestre 2012, alors même que le résultat des campagnes de certification de vie n’est pas encore connu ; - la prévision s’effectue également à partir de tables de mortalité statistiques dont la fiabilité est par définition relative. Le nombre de crédirentiers recensés au terme de la campagne de certification de vie, entreprise par l’ONAC-VG est de 5 753 au 31 décembre 2013. Conformément au décret n° 2009-1005 du 24 août 2009 modifiant le décret n° 2000-657 du 13 juillet 2000 instituant une mesure de réparation pour les orphelins dont les parents ont été victimes de persécutions antisémites, le montant de la rente viagère est revalorisé chaque année de 2,5 %, à compter du 1er janvier 2009. Le coût de l’arrérage annuel s’élève en 2013 à 6209,28 € par crédirentier calculé à partir du montant mensuel revalorisé de 517,44 €. ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
 
@@ -4031,7 +3921,6 @@ Décret n° 2000-657 du 13 juillet 2000 : indemnisation des orphelins de victime
 Les dépenses de fonctionnement de l’action 02 correspondent aux frais de gestion versés à l’ONAC VG au titre du dispositif d’indemnisation des victimes d’actes de barbarie. Le montant des frais de gestion versés à l’ONAC s’élève à 0,29 M€. L’écart constaté de 0,02 M€ correspond à des dépenses de fonctionnement de l’antenne de Berlin qui ont été imputés par erreur sur l’action 02.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p116-t150 pages=116 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4044,7 +3933,6 @@ Les dépenses de fonctionnement de l’action 02 correspondent aux frais de gest
 Le montant des crédits de titre 6 de l’action 02, inscrits au PAP pour 2013, s’élevait à 53 581 314 € en AE et CP. Le montant des crédits votés en LFI est demeuré inchangé. Les crédits d’intervention de l’action 02 ont été consommés à hauteur de 49,05 M€ en AE et 51,25 M€ en CP. Cet écart entre AE et CP résulte d’un ajustement de 2,2 M€ sur le versement de décembre 2012 à l’ONAC VG dont l’engagement juridique n’a pas pu faire l’objet d’un retrait dans les délais de fin de gestion. Celui-ci a basculé et a été clôturé en 2013, ce qui impacte à la baisse la consommation d’autorisations d’engagement 2013. La consommation est inférieure de 2,3 M€ en CP à la dotation votée en LFI pour 2013 pour les raisons suivantes : - la prévision 2013 s’est élaborée au premier semestre 2012, alors même que le résultat des campagnes de certification de vie n’est pas encore connu ; - la prévision s’effectue également à partir de tables de mortalité statistiques dont la fiabilité est par définition relative. Conformément aux recommandations de la Cour des comptes, la convention cadre signée en 2012 avec l’ONAC-VG prévoit que soient versés pour une année donnée les montants correspondants aux charges supportées sur l’exercice en cours. Ainsi, les arrérages versés par l’ONAC-VG en 2013 couvrent les douze mois de l’année 2013. Entre juillet 2004, date de publication du décret, et le 31 décembre 2013, un nombre de 33 527 demandes a été enregistré par le service instructeur, 22 415 décisions d’indemnisation ont été prises et 2 896 rejets notifiés aux demandeurs. Sur l’ensemble des bénéficiaires, 13 676 ont demandé à recevoir l’aide financière prévue sous la forme d’un capital (61 %) et 8 739 sous la forme d’une rente mensuelle (39 %). La majorité des décisions susceptibles de recevoir une réponse positive a été traitée. Néanmoins, de nouvelles décisions positives sont encore prises, parmi les dossiers encore en stock au service instructeur ou parmi les dossiers nouveaux qui continuent d’être déposés, dès lors que le décret du 27 juillet 2004 ne comprend aucune date limite pour le dépôt des demandes. Le nombre de décisions nouvelles signées chaque année est variable : 496 en 2008, 926 en 2009, 507 en 2010, 276 en 2011, 150 en 2012. Pour 2013, 93 décisions nouvelles ont été signées. Le nombre de crédirentiers recensés au terme de la campagne de certification de vie, entreprise par l’ONAC-VG est de 7 919 au 31 décembre 2013. Conformément au décret n° 2009-1003 du 24 août 2009 modifiant le décret n° 2004-751 du 27 juillet 2004 instituant une aide financière en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Deuxième Guerre mondiale, le montant de la rente viagère est revalorisé chaque année de 2,5 %, à compter du 1er janvier 2009. Le coût de l’arrérage annuel s’élève également en 2013 à 6209,28 € par crédirentier calculé à partir du montant mensuel revalorisé de 517,44 €.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ANALYSE DES COÛTS Programme n° 158 117 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4087,7 +3975,6 @@ P129 Coordination du travail gouvernemental
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 ANALYSE DES COÛTS PLR 2013 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -4137,7 +4024,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 Le programme 158 intitulé « indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale » est en matière de comptabilité d’analyse des coûts uniquement un programme récepteur de crédits de soutien du programme 129 « Coordination du travail gouvernemental ». Plus précisément, les crédits de soutien ventilés sur le programme 158 sont émis intégralement par l’action 10 « Soutien » du programme 129.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2013 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ANALYSE DES COÛTS Programme n° 158 119 -->
 
 Les crédits sont déversés selon une clé ETPT sur exclusivement l’action 01 du programme 158. Evolution du modèle
 
@@ -4167,7 +4053,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p120-t123 pages=120 -->
 - **Unité** : (en milliers d’euros)

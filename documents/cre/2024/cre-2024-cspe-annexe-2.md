@@ -34,7 +34,6 @@ Tous les résultats sont arrondis à une décimale (la plus proche) dans le corp
 ### (
 
 <!-- p. 2 -->
-<!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
 
 # 1. Contexte et rappel des dispositifs
 
@@ -49,7 +48,6 @@ En application du même article de la loi de finances pour 2023, les pertes de r
 La CRE évalue par la présente délibération les charges de service public de l’énergie au titre du bouclier tarifaire et des amortisseurs électricité pour le cas des charges constatées pour l’année 2023. La présente délibération prend en compte les déclarations des fournisseurs et intègre les contraintes limitant le montant de compensation versé prévues par l’article 181 de la loi de finances pour 2023.
 
 <!-- p. 3 -->
-<!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
 
 # 2. Charges liées aux boucliers tarifaires électricité et amortisseurs électricité
 
@@ -84,7 +82,6 @@ Le montant des charges constatées au titre du bouclier tarifaire électricité 
 [^1]: 1 Délibération 2022-36 du 31 mars 2022 portant évaluation des versements anticipés prévus à l’alinéa X de l’article 181 de la loi de finances pour 2022 vers les fournisseurs ayant moins d’un million de clients résidentiels
 
 <!-- p. 4 -->
-<!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
 
 ### Délibérations prises en 2024 sur les dispositifs de boucliers tarifaires 2022 et 2023 et d’amortisseurs 2023
 
@@ -127,7 +124,6 @@ Dans le cadre de cette délibération, les charges constatées au titre du monta
 [^2]: 2 Délibération de la CRE n°2024-139 du 11 juillet 2024 relative à l’évaluation des charges de service public de l’énergie pour 2025 et à la réévaluation des charges de service public de l’énergie pour 2024.
 
 <!-- p. 5 -->
-<!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
 
 ### Montant des charges
 
@@ -154,7 +150,6 @@ Par application du IX de l’article 181 de la loi de finance pour 2023, les fra
 A noter par ailleurs que par application du décret 2023-880 du 15 septembre 2023, les montants d’aide correspondant à une réduction de prix accordée aux clients identifiés non-éligibles sans requête complémentaire valable constituent des charges de service public de l’énergie.
 
 <!-- p. 6 -->
-<!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
 
 Sur cette base, la CRE a ensuite procédé aux retraitements complémentaires suivants, pour un total de 30,9 M€, concernant 27 fournisseurs, soit :
 

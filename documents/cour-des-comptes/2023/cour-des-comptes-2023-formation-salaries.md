@@ -57,7 +57,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Chapitre III Un bilan contrasté de la priorité donnée aux démarches individuelles — p. 67
@@ -110,7 +109,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’enquête a été conduite sur pièces et sur place auprès des services
 
@@ -137,7 +135,6 @@ Dans le champ de la formation professionnelle des salariés, la réforme de 2018
 [^2]: 2 Source : annexe au projet de loi de finances pour 2023 portant sur la formation professionnelle.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : les organismes gestionnaires et financeurs de la formation professionnelle des salariés
 
@@ -168,7 +165,6 @@ La transformation de vingt organismes paritaires collecteurs agréés (Opca) en 
 [^5]: 5 Le conseil national de l’emploi, de la formation et de l’orientation professionnelles (Cnefop), le comité paritaire interprofessionnel national pour l’emploi et la formation professionnelle (Copanef), le fonds paritaire de sécurisation des parcours professionnels (FPSPP) et la Commission nationale de la certification professionnelle (CNCP).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 En revanche, la mutualisation des actions et des moyens entre les branches professionnelles représentées au sein des Opco se trouve à un stade d’avancement très variable, lié à la cohérence initiale du périmètre de chaque opérateur autour d’un secteur ou d’une filière économique. Il convient d’aller plus loin dans cette voie. Il importe aussi, à l’occasion de la négociation à venir des prochaines conventions pluriannuelles d’objectifs et de moyens entre l’État et les Opco, que les frais de gestion des ceux-ci soient définis sur la base d’objectifs plus exigeants concernant l’exercice des missions, l’évolution des moyens, notamment humains, et la maîtrise des risques.
 
@@ -207,7 +203,6 @@ La « démocratisation » du recours au CPF constituait l’un des objectifs maj
 Ces résultats se sont accompagnés d’effets indésirables et souvent non anticipés. La facilité d’utilisation du CPF et l’important marché qu’il représente (plusieurs milliards d’euros par an) ont conduit à des dérives importantes, comme le démarchage abusif et la fraude. La régulation de l’offre de formation, l’intensification des contrôles et la mobilisation de l’ensemble des services de l’État chargés de la lutte contre la fraude, surtout fin 2021 et en 2022, ont joué un rôle utile, mais n’ont pas permis à ce jour d’endiguer toutes ces dérives, même si quelques signes d’améliorations sont apparus fin 2022. La définition d’objectifs quantifiés dans la lutte contre la fraude, assortie d’un pilotage plus stratégique, permettrait de mieux suivre les résultats obtenus.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La démocratisation du CPF s’est aussi éloignée de ses objectifs initiaux. Alors qu’il devrait conduire à une progression des compétences des actifs et de leur capacité à occuper un emploi, il a surtout servi à financer des formations non certifiantes, même si elles peuvent avoir une utilité dans le parcours professionnel des bénéficiaires, et assez peu celles menant à des diplômes ou des titres professionnels inscrits au répertoire national des certifications professionnelles (RNCP).
 
@@ -246,7 +241,6 @@ La réforme a néanmoins maintenu, pour l’enregistrement des certifications pr
 Pour améliorer l’employabilité des salariés et adapter les formations à leurs besoins, le découpage systématique en blocs de compétences des certifications enregistrées au répertoire national des certifications professionnelles constitue un progrès apporté par la réforme de 2018. Il convient d’aller plus loin en s’efforçant d’harmoniser le découpage en blocs de compétences entre les certifications professionnelles afin que l’acquisition de l’un d’entre eux dans le cadre d’une certification puisse servir au titre d’une autre certification, facilitant ainsi les transitions professionnelles. France compétences comme les principaux ministères certificateurs partagent cet objectif tout en soulignant la complexité du processus.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les insuffisances actuelles de la labellisation Qualiopi
 
@@ -279,7 +273,6 @@ Il convient que l’État définisse avec France compétences les conditions d�
 Un financement de l’État présenterait de surcroît l’avantage de compenser le caractère procyclique des contributions obligatoires légales, assises sur la masse salariale. Il a en effet été observé à l’occasion de la crise sanitaire que les ressources de France compétences baissaient lorsque la conjoncture économique se dégradait, alors que les besoins de formation professionnelle n’en sont que plus grands, ce qui a nécessité des financements exceptionnels de l’État. Au-delà, le desserrement de la contrainte financière qui pèse depuis l’origine sur France compétences lui procurerait des marges de manœuvre nouvelles dans l’emploi des ressources.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### Le pilotage stratégique de la formation professionnelle :
 
@@ -316,7 +309,6 @@ Concernant la qualité de l’offre de formation
 \5. Mieux prendre en compte la lutte contre la fraude dans la certification et le contrôle qualité en renforçant, de manière formalisée, les exigences vis-à-vis du Cofrac, des organismes certificateurs et des financeurs institutionnels ; en tirer un bilan d’ensemble en 2024 (ministère du travail, du plein emploi et de l’insertion)**.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Concernant les moyens financiers
 
@@ -371,7 +363,6 @@ En 2020, les dépenses directement exposées par les entreprises ont représent�
 [^8]: 8 Article L. 6311-1. 9 Source : annexe au projet de loi de finances pour 2023 portant sur la formation professionnelle. Il convient de retrancher 0,9 Md€ de remboursements et aides perçues par les entreprises pour obtenir une dépense totale de 17,5 Md€. Le produit des contributions conventionnelles (0,7 Md€ en 2021) et des versements volontaires des entreprises (0,8 Md€) est bien inférieur à celui des contributions légales (5,4 Md€ au titre de la formation professionnelle, correspondant à 1,23 % de la masse salariale pour les entreprises de moins de 50 salariés et 1,68 % pour les autres entreprises).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Depuis la loi du 16 juillet 1971, qui a imposé aux entreprises une obligation de formation de leurs salariés, le système français de formation professionnelle continue est géré par les partenaires sociaux10. De nombreuses lois sont venues organiser la formation professionnelle, généralement après consultation des partenaires sociaux .
 
@@ -402,7 +393,6 @@ Les 20 organismes paritaires collecteurs agréés (Opca), qui étaient chargés 
 Les organismes paritaires collecteurs agréés pour le financement du congé individuel de formation (Opacif), parmi lesquels les Fongecif, organismes interprofessionnels régionaux, ont été supprimés. Des commissions paritaires interprofessionnelles régionales (CPIR) ont été mises en place, mais contrairement aux Fongecif, elles n’assurent plus le conseil en évolution professionnelle des actifs occupés, désormais confié à des opérateurs privés choisis par France compétences sur appel d’offres. Sur un plan pratique, les CPIR s’appuient depuis 2020 sur les associations Transitions Pro (AT Pro) pour la gestion du dispositif des projets de transition professionnelle (PTP) dit aussi « CPF de transition professionnelle », qui a succédé au congé individuel de formation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En matière de financement, la part principale de la taxe
 
@@ -433,7 +423,6 @@ Le schéma ci-après présente les grandes étapes de la mise en œuvre de la lo
 [^14]: 14 La commission des affaires sociales de l’Assemblée nationale a rendu public en janvier 2022 le rapport d’information n° 4922 sur l’évaluation de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. 15 Les partenaires sociaux ont formulé en octobre 2021 des propositions dans un accord-cadre national interprofessionnel. Ils ont été sollicités au dernier trimestre 2021, puis en 2022, par le Gouvernement dans le cadre d’une concertation portant sur plusieurs volets de la réforme, et ont formulé 17 nouvelles propositions fin 2022. Celles-ci ont été approuvées par les organisations patronales et deux organisations syndicales.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : quelques dates clés
 
@@ -458,7 +447,6 @@ L’enquête de la Cour vise à mesurer l’ampleur de la transformation du pays
 Alors que la réforme précédente, réalisée en 2014, avait principalement porté sur les dispositifs de formation professionnelle, la loi du 5 septembre 2018 a profondément transformé le cadre de la gouvernance et de la gestion des ressources mutualisées issues des contributions obligatoires légales des entreprises en créant l’établissement public France compétences au 1er janvier 2019, en transformant les organismes paritaires collecteurs agréés (Opca) en opérateurs de compétences (Opco) et les fonds de gestion des congés individuels de formation (Fongecif) en associations Transitions Pro (AT Pro). Le nouveau cadre permet à l’État de jouer un rôle majeur dans la gouvernance de la formation professionnelle.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : les organismes gestionnaires et financeurs de la formation professionnelle des salariés
 
@@ -485,7 +473,6 @@ L’établissement a conduit, dès février 2019, un premier travail de régulat
 [^16]: 16 Cf. Cour des comptes, France compétences, une situation financière préoccupante, référé du 5 avril 2022 et observations définitives jointes. 17 Principalement les salariés et les travailleurs indépendants. 18 Cf. Cour des comptes, La formation en alternance : une voie en plein essor, un financement à définir, rapport public thématique, juin 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En revanche, en raison d’effectifs insuffisants à sa création et d’un moindre caractère d’urgence, certaines missions n’ont pas encore été suffisamment développées. La coordination des travaux des observatoires des métiers et des compétences et l’évaluation de la formation professionnelle doivent encore monter en puissance (cf. chapitre V). À cet égard, la mise en ligne de la Grande bibliothèque des travaux des observatoires prospectifs des métiers et qualifications19 en février 2023 constitue un progrès. Les études publiées, notamment sur les transitions professionnelles et, plus récemment, sur le compte personnel de formation, en collaboration avec la direction de l'animation de la recherche, des études et des statistiques (Dares), sont de qualité mais peu nombreuses. L’établissement doit aussi développer son action d’observation et de régulation de la qualité et des coûts de la formation professionnelle. Le contrôle des organismes certificateurs20 engagé depuis 2021 va dans le bon sens, en dépit des moyens limités qui peuvent y être consacrés.
 
@@ -518,7 +505,6 @@ Pour la plupart des Opco, le changement de périmètre limité et la cohérence 
 Constructys fait figure d’exception puisque la cohérence de son périmètre autour du bâtiment et des travaux publics n’a pas empêché la paralysie de sa gouvernance jusqu’à la fin 2021. Celle-ci a nécessité la nomination par l’État, jusqu’en janvier 2022, d’une administratrice provisoire qui a pu, en dépit de ce contexte difficile, conduire le processus de transformation de l’opérateur.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La volonté de l’État de mettre fin à l’existence des deux opérateurs interprofessionnels - Agefos-PME et Opcalia - au profit d’Opco de branches a occasionné de plus grandes difficultés en raison de la diversité des branches et des secteurs concernés, et de l’existence de projets concurrents pour la configuration de chacun des futurs Opco.
 
@@ -547,7 +533,6 @@ Cependant, la difficulté majeure a porté sur le statut juridique des structure
 À l’inverse, l’Opco 2i a conservé les associations régionales issues d’un des Opca qui l’avait précédé.Leur maintien était une condition sine qua non de la signature de l’accord constitutif pour certaines branches. Après avoir approuvé de fait cette organisation en donnant son agrément à l’Opco, l’État a, peu après, constaté que ce maintien était contraire au code du travail dès lors qu’une délégation de gestion était donnée à ces associations régionales. Cette organisation nuisait de surcroît à la lisibilité des comptes, faute d’agrégation des données financières régionales et nationale. À l’issue d’un processus long mais intervenu dans le délais prévus, la dissolution des associations régionales (AR2i) est devenue effective le 1er janvier 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 3 - Un processus lourd d’unification et de modernisation de la gestion
 
@@ -580,7 +565,6 @@ Selon le ministère chargé du travail, l’effectif total des Opca, puis des Op
 [^21]: 21 Article L. 1211-1 du code de la commande publique.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t198 pages=38 -->
 - **Titre** : Tableau n° 1 :  évolution des effectifs des Opca et des Opco
@@ -623,7 +607,6 @@ Les contrats d’apprentissage conclus à compter du 1er janvier 2020 ont connu 
 [^23]: 23 Certains Opco ont souligné leur difficulté à voter fin 2022 un budget de fonctionnement pour 2023 sans connaître les frais de gestion et de mission accordés pour cet exercice et au-delà.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En définitive, la prise en charge du financement de l’apprentissage donne aux Opco une compétence d’ensemble sur la gestion de l’alternance, avec les contrats de professionnalisation et les dispositifs en faveur des entreprises déjà gérés par les Opca (dispositif de reconversion ou promotion par l’alternance – Pro-A).
 
@@ -650,7 +633,6 @@ Globalement, la gouvernance paritaire à ces différents échelons mobilise un n
 Certains Opco ont fait le choix de mutualiser la gestion des ressources destinées aux plans de développement des compétences des entreprises ou à l’accompagnement des entreprises en matière de ressources humaines. D’’autres allouent à chaque section paritaire professionnelle, voire à chaque branche, une dotation annuelle, ce qui alourdit considérablement la gestion des dossiers. Il en est de même des conditions de prise en charge de formations par l’Opco.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 De bonnes pratiques existent. Afin de renforcer l’action conjointe sur des sujets d’intérêt commun, Ocapiat a ainsi créé un comité paritaire de suivi des actions transverses. Chaque Opco, à des degrés divers, finance sur ses fonds propres des projets transversaux. Des dispositifs comme les engagements de développement de l’emploi et des compétences (Edec) ou la mission confiée aux Opco par la loi « climat et résilience » du 22 août 2021 précitée permettent également de mobiliser plusieurs branches d’un Opco autour d’objectifs communs : transition écologique, numérisation, etc.
 
@@ -681,7 +663,6 @@ Contrairement aux Opco qui ont vu la perte de certaines missions compensée par 
 [^24]: 24 Dispositif permettant au salarié de s'absenter de son poste pour suivre une formation en vue d’une reconversion professionnelle tout en étant rémunéré. 25 Il s’agit d’un service gratuit, personnalisé et confidentiel, permettant à toute personne de faire le point sur sa situation professionnelle et d’être accompagné dans son parcours d’évolution ou de transition professionnelle (cf. chapitre III).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les associations Transitions Pro ont perdu environ un tiers de leur effectif. Les départs ont, sauf exception, été réalisés dans des conditions non conflictuelles. En effet, la gestion du CEP nécessitant une présence sur le terrain au sein des Fongecif, une partie des salariés n’a pas souhaité changer de lieu de travail à l’occasion de la création de ces associations Transitions Pro pour rejoindre les équipes du siège régional et ont quitté le nouvel organisme dans le cadre de plans de sauvegarde de l’emploi. Pour un effectif cible de 417 salariés en 2020, ce ne sont pas moins de 270 salariés qui ont quitté le réseau en 2019 et 2020, ainsi qu’un grand nombre de directeurs de Fongecif dans le contexte de cette réforme.
 
@@ -708,7 +689,6 @@ L’objectif de simplification voulu par la réforme de 2018 n’a pas été att
 [^28]: 28 Cf. Cour des comptes, Le congé individuel de formation (CIF), référé du 28 juillet 2017.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -739,7 +719,6 @@ La démarche qualité vise avant tout à professionnaliser les organismes de for
 L’organisation de la démarche qualité et des contrôles participant à la lutte contre la fraude est présentée de manière détaillée en annexe 4.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ## I - Des améliorations à poursuivre dans la régulation des certifications professionnelles
 
@@ -782,7 +761,6 @@ Chaque certification a une durée de validité limitée à cinq ans. Passée sa 
 À fin décembre 2022, 14 316 dossiers (premières inscriptions ou demandes de renouvellement) avaient été reçus depuis 2019, dont 9 888 étaient recevables. Parmi ces derniers, 202 ont été abandonnés, 6 031 refusés et 2 728 acceptés.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Afin de remédier au défaut antérieur de sélectivité des dossiers, la réforme de 2018 a revu les critères d’enregistrement avec une attention particulière portée aux effets des certification en matière d’insertion professionnelle. Neuf critères principaux sont examinés pour l’inscription des certifications au RNCP et six au répertoire spécifique.
 
@@ -827,7 +805,6 @@ Dans ses observations définitives sur France compétences rendues publiques en 
 [^30]: 30 Certifiant des compétences linguistiques orales et écrites.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### 2 - Des opérations de contrôle des organismes certificateurs à renforcer
 
@@ -856,7 +833,6 @@ En réponse aux observations provisoires de la Cour sur les perspectives d’év
 [^31]: 31 Il en existe onze actuellement correspondant à des secteurs d’activité : cohésion sociale et santé, commerce, industrie, construction, etc.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Dans le sens des attentes de la Cour, la Première ministre a confié à France compétences, en février 2023, la mission de réfléchir à une meilleure harmonisation des processus de construction des certifications professionnelles enregistrées au RNCP, délivrées par l’État, par les branches ou par les autres organismes certificateurs. Cette amélioration pourra passer par une meilleure collaboration entre les onze  commissions paritaires consultatives interministérielles ainsi qu’une articulation avec la commission de la certification professionnelle de France compétences. Ces réflexions devraient aboutir à la présentation en juin 2023 de scénarios d’évolution et l’établissement d’un plan d’action.
 
@@ -885,7 +861,6 @@ Les ministères chargés de l’éducation nationale et de l’enseignement sup�
 Au-delà de la qualité des titres et diplômes préparés, les pouvoirs publics cherchent, à travers la certification Qualiopi, à s’assurer que les organismes de formation bénéficiant de fonds publics mettent en œuvre les moyens propres à dispenser des formations dans des conditions satisfaisantes. Ce label Qualiopi souffre cependant de lacunes importantes, auxquelles il convient de remédier rapidement.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### A - Un nouveau label de qualité – Qualiopi - pour bénéficier de financements publics
 
@@ -920,7 +895,6 @@ Conformément à ses pratiques, le Cofrac a confié la compétence pour délivre
 [^33]: 33 Les organismes certificateurs Qualiopi ne doivent pas être confondus avec les organismes certificateurs précédemment évoqués dans le champ de la certification professionnelle.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Pour les nouveaux candidats, la simple recevabilité du dossier leur ouvre le droit de délivrer des certifications Qualiopi à des organismes de formation, avant même la réalisation par le Cofrac de l’audit dit « initial », qui intervient en réalité neuf à douze mois plus tard. Cet audit donne lieu à un rapport d'observation de l'activité du candidat avant que le Cofrac accorde ou non l’accréditation, au vu des écarts constatés par rapport au référentiel d’audit. Puis, lors d’un cycle de quatre ans, les organismes certificateurs sont contrôlés dans un délai périodique maximal de neuf à douze mois. Après cette période probatoire, les organismes de certification sont contrôlés tous les quinze mois. Un organisme de formation auquel a été refusée l’accréditation par le Cofrac pour devenir organisme certificateur peut créer une filiale pour présenter un nouveau dossier. L’existence ou non de liens organiques entre les organismes de formation et les organismes certificateurs qui leur délivrent le label Qualiopi n’est pas vérifiée.
 
@@ -953,7 +927,6 @@ Par ailleurs, en autorisant la délivrance de la certification Qualiopi avant m�
 Face à l’effet d'aubaine engendré par ce nouveau marché de la certification avec un nombre élevé d’organismes certificateurs, le Cofrac ne dispose d’aucun moyen de réguler le nombre de candidats. En outre, en cas de refus d’une candidature, il n’existe pas de délai de carence de sorte que le candidat peut se représenter sans délai. Le Cofrac est obligé d'examiner sa candidature, même si le candidat a préalablement fourni de fausses informations.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Le Cofrac ne dispose que d’une faible visibilité sur l’activité des certificateurs qu’il a accrédités puisque le nom de l’organisme certificateur n’est pas mentionné dans la liste publique des organismes de formation certifiés Qualiopi. De surcroît, ni Cofrac, ni le ministère chargé du travail, ne connaissent le nombre d’organismes de formation auxquels a été refusée la certification par l’organisme certificateur.
 
@@ -986,7 +959,6 @@ D’une part, les exigences du ministère chargé du travail vis-à-vis du Cofra
 Il apparaît aussi nécessaire de vérifier si les sept critères et 32 indicateurs établis en 2019 à la suite d’une large concertation sont, à l’usage, pertinents et suffisants. À titre d’exemple, la certification Qualiopi n’impose pas de vérifier la matérialité ni l’existence des organismes de formation notamment par l’existence de locaux et de salariés36.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 D’autre part, le rôle des financeurs institutionnels en matière de contrôle doit être réaffirmé et l’articulation entre contrôle du service fait et contrôle de la qualité clarifié. S’agissant des opérateurs de compétences et des associations Transitions pro, le ministère chargé du travail devrait faire figurer ses attentes dans ce domaine dans les conventions d’objectifs et de moyens.
 
@@ -1021,7 +993,6 @@ Ces derniers se sont adaptés très vite aux nouvelles règles du jeu et ont su 
 [^37]: 37 Cour des comptes, La formation en alternance, rapport public thématique, juin 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Les exigences posées pour l’enregistrement des certifications professionnelles aux répertoires nationaux, d’une part, et pour l’obtention du label Qualiopi, d’autre part, ont représenté des contraintes fortes et un coût pour certains organismes. Elles n’ont en aucun cas freiné le développement du secteur, mais plutôt fait évoluer les conditions de la concurrence entre organismes avec un intérêt renouvelé pour la sous-traitance et l’accueil de publics aux statuts divers (jeunes en alternance, salariés, demandeurs d’emploi).
 
@@ -1046,7 +1017,6 @@ Le contenu des formations en ligne peut en effet être adapté au profil de l’
 Lors des visites en région,  la Cour n’a pas encore constaté de bouleversement dans les pratiques locales où la réputation par le bouche-à-oreille des organismes de formation prévaut encore. Néanmoins, la plateforme Mon Compte Formation pourrait changer la donne à l’avenir, dans la mesure où elle permet à chacun d’acheter aisément des formations en ligne disponibles sur l’ensemble du territoire.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1077,7 +1047,6 @@ La réforme de la formation professionnelle intervenue en 2014 a créé deux nou
 Créé par la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale, le compte personnel de formation (CPF) a pris effet le 1er janvier 2015 et remplacé à cette date le droit individuel à la formation (DIF). Il permet à tous les actifs de bénéficier, à leur initiative, d’actions de formation. Il accompagne son titulaire dès son entrée dans la vie professionnelle, tout au long de sa carrière jusqu’à son départ à la retraite. La loi du 5 septembre 2018 l’a profondément réformé en desserrant certains verrous qui avaient limité son essor.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### Les principales modifications apportées par la réforme de 2018
 
@@ -1118,7 +1087,6 @@ C’est à partir de septembre 2020 que le recours au CPF s’est développé av
 [^39]: 39 Les comptes CPF sont créés par la Caisse des dépôts et consignations et crédités annuellement, mais leur activation nécessite une démarche du titulaire. 40 Les salariés du secteur public n’ont pas été concernés par la réforme du CPF opérée en 2018, en particulier sa monétisation.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : évolution du nombre de dossiers et du coût du CPF
 
@@ -1147,7 +1115,6 @@ Au-delà, le démarchage téléphonique, qui touche un nombre élevé de França
 [^41]: 41 Cf. Par exemple, Cour des comptes, « La formation professionnelle continue des salariés : construire une politique de contrôle et de lutte contre la fraude », rapport public annuel 2017, février 2017. 42 L’instauration d’un dispositif exceptionnel d’activité partielle au début de la crise sanitaire en mars 2020 a engendré une fraude importante analysée par la Cour dans un rapport public thématique, Préserver l'emploi : le ministère du travail face à la crise sanitaire, de juillet 2021. Le cas du CPF se rapproche aussi d’un autre dispositif Ma prime renov ouvert aux particuliers afin de leur permettre d’effectuer des dépenses ou des travaux de rénovation énergétique. 43 Tracfin est un service de renseignement placé sous l'autorité du ministère de l’économie, des finances et de la souveraineté industrielle et numérique, qui lutte contre les circuits financiers clandestins, le blanchiment d’argent et le financement du terrorisme.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 En même temps que se développait la fraude, le coût du dispositif a progressé au-delà des prévisions, l’essor du dispositif n’étant entravé par aucune limite de financement (cf. chapitre V). En 2021, le coût du CPF pour France compétences s’est élevé à 2,6 Md€ alors que seulement 1,4 Md€ avait été inscrit à son budget initial.
 
@@ -1182,7 +1149,6 @@ L’État et la Caisse des dépôts et consignations ont d’abord compté sur u
 La lutte contre le démarchage au CPF a aussi donné lieu à plusieurs initiatives parlementaires visant à l’interdire, mais qui n’ont abouti qu’en fin d’année 2022 avec le vote de la loi n° 2022-1587 du 19 décembre 2022 visant à lutter contre la fraude au compte personnel de formation et à interdire le démarchage de ses titulaires44.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 La Caisse des dépôts et consignations a, pour sa part, intensifié au premier semestre 2022 son contrôle du service fait, compétence dévolue à tout organisme financeur, avec un ciblage sur plusieurs risques majeurs. Une commission réunissant des représentants du ministère chargé du travail, de France compétences et de la Caisse des dépôts et consignations examine chaque semaine, depuis la mi-2021, les cas d’irrégularités et les sanctions susceptibles d’être prononcées.
 
@@ -1211,7 +1177,6 @@ Au 9 décembre 2022, la Caisse des dépôts et consignations avait déposé 46 p
 [^46]: 46 Il a condamné un organisme de formation à 300 000 € d’amende et prononcé vis-à-vis de sa gérante une interdiction d’exercer une activité de formation assortie d’une peine de trois ans d’emprisonnement avec sursis et de diverses autres interdictions.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 #### C - La réorientation indispensable du CPF vers des objectif plus qualitatifs
 
@@ -1238,7 +1203,6 @@ En ce qui concerne la nature des formations financées, les résultats observés
 [^47]: 47 Ainsi, les formations achetées suite à une démarche commerciale, démarchage notamment, sont moins utilisées que les autres : 38 % des bénéficiaires pensent ne jamais utiliser les compétences acquises, contre 17 % en moyenne. De même, l’achat de formations « non obligatoires » enregistrées au répertoire spécifique n’ont permis qu’à 6 % des bénéficiaires de trouver un nouveau travail, contre 32 % dans le cas de formations « obligatoires ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : évolution des dossiers validés par typologie
 
@@ -1267,7 +1231,6 @@ L’offre de formation proposée dans le cadre du CPF est très abondante et pos
 [^48]: 48 Selon l’enquête précitée conduite par France compétences et la Dares auprès des sortants de formation, une personne sur cinq aurait été prête à payer l’ensemble des frais pédagogiques de sa formation si elle n’avait pas pu utiliser son CPF. Les formations que les utilisateurs auraient été prêts à payer intégralement sont en moyenne plus courtes, moins chères, avec un prix horaire inférieur, et plus souvent suivies en présentiel que les autres. Il s’agit notamment des formations obligatoires (30 %), des formations au permis B (33 %) et des formations au français (26 %). 49 Celui d’une formation menant à une certification enregistrée au répertoire spécifique (1 920 €) est en revanche proche du disponible sur les comptes.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 L’ergonomie de la plateforme Mon Compte Formation constitue aussi un enjeu crucial pour les utilisateurs dans la mesure où l’accès à une action de formation n’est pas toujours intuitif ni facile.
 
@@ -1300,7 +1263,6 @@ Le choix récent du Gouvernement de ne pas imposer de reste à charge au titulai
 [^50]: 50 Ces derniers peuvent en bénéficier lors de l’achat d’une formation sur la plateforme Mon Compte Formation, dès lors qu’ils ont utilisé l’intégralité du montant disponible sur leur compte. 51 Sur 167 M€ de dotations nouvelles en 2022, 144 M€ relevaient de cette obligation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Au-delà, le principe inscrit dans le code du travail selon lequel un abondement ne peut intervenir que lorsque le titulaire d’un compte a épuisé tous ses droits constitue une limite, a fortiori avec l’augmentation annuelle du disponible sur les comptes à venir. Un système plus proche d’une bonification, qui permettrait pour tout euro utilisé sur le montant disponible du titulaire d’un compte CPF de recevoir un cofinancement, donnerait une ampleur plus grande à ces derniers. Une clarification des dispositions du code du travail est souhaitable sur les diverses formes d’abondement à disposition des entreprises.
 
@@ -1337,7 +1299,6 @@ Il en résulte que les dotations annuelles prévues par France compétences pour
 [^53]: 53 Outre l’aiguillage initial, un premier niveau de conseil personnalisé de deux heures et un accompagnement personnalisé de six heures qui comporte des appuis à la formalisation du projet (quatre heures) et à sa mise en œuvre (deux heures).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 #### C - Le positionnement encore incertain de cet outil d’orientation
 
@@ -1368,7 +1329,6 @@ Ces constats conduisent à s’interroger sur la pertinence du transfert, à l�
 En outre, les responsabilités dans le suivi et la coordination du CEP pour l’ensemble des publics, et plus généralement sa gouvernance, gagneraient à être clarifiés entre la DGEFP, les régions, les associations Transition Pro chargées du suivi de la mise en œuvre du CEP en région par l’ensemble des opérateurs et France compétences. Ce dernier est notamment chargé d’émettre des recommandations « sur l’articulation des actions en matière d’orientation, de formation professionnelle et d’emploi » et de « rendre compte annuellement de l’usage des fonds de la formation professionnelle et du conseil en évolution professionnelle ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### ___________ CONCLUSION ET RECOMMANDATION __________
 
@@ -1399,7 +1359,6 @@ Elle rappelle sa recommandation formulée à l’issue du contrôle de France co
 Contrairement aux démarches individuelles d’orientation et de formation qui viennent d’être examinées, le soutien des politiques publiques de formation professionnelle aux plans de développement des compétences des entreprises, d’une part, et aux transitions professionnelles, d’autre part, n’a pas fait l’objet d’une priorité dans le cadre de la réforme de 2018 et a même diminué par rapport à la période précédente. Le contexte de la crise sanitaire a amené l’État à corriger cette situation par des dispositifs nouveaux et l’apport de ressources importantes, mais à titre temporaire. Au-delà de ce soutien circonstanciel, les politiques publiques manquent de visibilité et ne sont pas à la hauteur des enjeux.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ## I - Le financement public des plans de développement des compétences : un dispositif rendu inopérant par la crise sanitaire
 
@@ -1445,7 +1404,6 @@ La baisse de cette dotation s’explique par la priorité accordée par le Gouve
 [^58]: 58 L’annexe annuelle au projet de loi de finances sur la formation professionnelle ne présente que les montants correspondant à l’ensemble des ressources comptabilisées dans la section « plans de développement des compétences » des Opco, y compris les prélèvements sur leurs réserves, qui sont nettement supérieurs. Une présentation plus détaillée serait souhaitable à l’avenir. 59 Une fois déduite la contribution à la formation des demandeurs d’emploi dont le montant est décidé par l’État.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Rapportés au nombre d’entreprises de 50 salariés et moins, les dotations alloués aux Opco sont faibles, même si toutes les entreprises ne présentent pas de dossiers chaque année. Si toutes les entreprises de moins de 50 salariés avaient sollicité leur Opco, le montant moyen disponible pour chacune se serait élevé à 467 € en 2020 et 506 € en 2021. Par salarié employé dans une entreprise de 50 salariés, ce montant aurait été encore plus faible : 75 € en 2020 et 82 € en 2021.
 
@@ -1478,7 +1436,6 @@ En dépit de marges limitées, France compétences pourrait envisager d’attrib
 [^61]: 61 France compétences a simulé une répartition de sa dotation avec une pondération différente des deux critères, mais le montant alloué à chaque Opco en était peu modifié. 62 En 2021, si la dotation au titre du plan de développement des compétences avait été calculée à partir du produit des contributions obligatoires versées par les entreprises entrant dans leur périmètre, elle se serait élevée à 90,4 M€ pour l’Opco 2i (inter-industriel) comme pour l’Opco EP (entreprises de proximité). Mais après application des critères de répartition, le premier a vu sa dotation ramenée à 44,7 M€ tandis que celle du second s’est établie à 187,5 M€. Ce dernier rassemble en effet 31,7 % des entreprises de moins de 50 salariés contre seulement 7,7 % pour l’Opco 2i.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ##### 4 - Des prélèvements sur les réserves des Opco pour pallier leur difficulté à trouver des financements externes
 
@@ -1519,7 +1476,6 @@ Face aux circonstances imprévues de la crise sanitaire, l’État a transformé
 [^64]: 64 Il peut s’agir de montants transférés par une entreprise pour que son Opco de rattachement prenne en charge l’élaboration de ses actions de formation. Certains Opco ne souhaitent toutefois pas développer de politique de gestion de versements volontaires, compte tenu de leurs priorités et de leur effectif. Les versements volontaires correspondent surtout au financement par les entreprises d’une part du coût de certaines formations qui reste à leur reste à charge.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 En 2020, le FNE-Formation, même s’il n’a pas connu l’ampleur du dispositif d’activité partielle, a quantitativement répondu aux attentes du Gouvernement pour les secteurs les plus touchés par la crise. Au 31 décembre 2020, 205 000 dossiers de formation ont été reçus des entreprises qui ont placé 437 000 salariés en formation pour un total de plus de 7,6 millions d’heures de formation. Dans chaque Opco, les branches ont été diversement concernées, à proportion de leur réduction d’activité pendant la crise sanitaire et de leur recours à l’activité partielle.
 
@@ -1552,7 +1508,6 @@ Les conventions d’objectifs et de performance 2020-2022 entre l’État et les
 [^67]: 67 cf. bilan financier en annexe 9.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 TPE-PME à la formation, mesurée par le nombre d’actions de formation les concernant. Celui-ci a été atteint par l’ensemble des Opco. Pour autant, ce résultat favorable doit être nuancé puisqu’il tient pour une part importante à l’apparition du FNE-Formation de crise et au développement sans précédent de l’apprentissage depuis 2020.
 
@@ -1591,7 +1546,6 @@ Ces propositions doivent être examinées avec prudence. L’efficience des mesu
 [^69]: 69 La CGT, FO et la CFE-CGC n’ont pas signé ce document.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Dans l’annexe au projet de loi de finances pour 2023 sur la formation professionnelle, cet effort est estimé en 2020 à 11,9 Md€. Mais les outils d’évaluation périodique de la dépense de formation des entreprises gagneraient à être améliorés, ce dont convient la Dares. Son objectif à terme est de retracer dans les documents budgétaires annuels les résultats de l’année précédente. Dans ce cadre ou dans celui d’études plus spécifiques, il conviendra plus particulièrement d’apprécier la situation des entreprises de 50 à 299 salariés afin de proposer, le cas échéant, des mesures les concernant.
 
@@ -1622,7 +1576,6 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnell
 [^72]: 72 Cf. Cour des comptes, Les dispositifs de l'État en faveur des salariés des entreprises en difficulté, rapport public thématique, juillet 2020. La Cour y examine les dispositifs spécifiques de prévention des suppressions d’emplois et d’aide au reclassement des salariés licenciés pour motif économique 73 France Stratégie et Dares, Les métiers en 2030, mars 2022.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 À la demande des partenaires sociaux, la réforme a également conservé un dispositif de formation en alternance qui nécessite un projet commun entre l’entreprise et le salarié. Le dispositif de reconversion ou promotion par alternance, appelé Pro-A, a ainsi remplacé les anciennes périodes de professionnalisation. Son financement a été confié aux Opco, au même titre que les autres dispositifs d’alternance.
 
@@ -1663,7 +1616,6 @@ Le réseau des associations Transitions Pro gère principalement les projets de 
 En ce qui concerne la VAE, il n'existe pas de système d'information unique qui permette de suivre les candidats jusqu'à l’obtention de la certification. Néanmoins, sur la base de consolidations et d'extrapolations, le ministère chargé du travail fait état pour 2018 de 62 000 candidats, dont
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 38 700 s’étant présentés devant un jury et 24 000 qui ont obtenu le certificat visé ; en 2019, sur 55 000 candidats, 36 100 se sont présentés devant un jury et 22 000 ont obtenu le certificat visé.
 
@@ -1694,7 +1646,6 @@ De nombreuses difficultés tiennent à la règlementation applicable aux nouveau
 [^74]: 74 Le demandeur doit entreprendre une démarche préalable auprès d’un prestataire du CEP puis d’une association Transitions Pro afin d’obtenir, après examen du dossier par une commission, l'attestation du caractère réel et sérieux de son projet professionnel. Il doit alors démissionner de son emploi et demander son inscription à Pôle emploi afin d'être indemnisé, ce qui n'est pas nécessairement acquis compte tenu des règles particulières d'indemnisation applicables (ancienneté dans le poste, etc.). 75 Les formations devant viser exclusivement un changement de métier ou de profession alors que le dispositif antérieur permettait également de suivre des formations permettant d'accéder à un niveau de qualification supérieur au sein d'un même métier ou de suivre des formations à caractère professionnel.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Le développement de la Pro-A se heurte, pour sa part, à trois freins identifiés. Pour y recourir, l’entreprise doit relever d’une branche professionnelle qui a conclu un accord collectif portant sur ce dispositif, étendu par le ministère chargé du travail.  Les certifications professionnelles éligibles au dispositif Pro-A doivent être énumérées dans cet accord, ce qui en limite le recours. Enfin, un avenant au contrat de travail est nécessaire, le salarié devenant le temps de sa reconversion un alternant, ce qui ne l’encourage pas à s’engager dans cette voie.
 
@@ -1731,7 +1682,6 @@ Alors que les mutations économiques s'accélèrent et que les besoins en reconv
 [^76]: 76 Association Transitions Pro Île-de-France, La reconversion professionnelle : un enjeu de société, 7 octobre 2022, podcast en ligne.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ##### 2 - Un rapprochement opérationnel des associations Transitions Pro et des Opco pour redynamiser les transitions professionnelles
 
@@ -1764,7 +1714,6 @@ Toujours dans ce double souci de simplification et de qualité, la gestion des p
 Ces deux dispositifs ont déjà une certaine proximité. Les formations susceptibles d’être financées dans le cadre d’un CPF de transition professionnelle sont nécessairement celles éligibles au CPF de droit commun. France compétences transfère à la Caisse des dépôts et consignations comme aux associations Transitions Pro les crédits correspondant au financement des deux dispositifs. Enfin, lorsqu’une association Transitions Pro valide la demande d’un salarié de son ressort au titre du CPF de transition professionnelle, le CPF de droit commun du salarié est débité de plein droit de la totalité de son montant par la Caisse des dépôts et consignations.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Une unification de deux outils qui participent assez largement d’une même finalité irait dans le sens de la réforme de 2018 qui n’a pas été poussée à son terme. Ce CPF unifié verrait sa gestion financière confiée à la Caisse des dépôts et consignations, y compris dans sa dimension transition professionnelle. Pour autant, compte tenu du coût d’un projet de transition professionnelle qui est souvent très supérieur à celui d’un achat de formation dans le cadre du CPF de droit commun, l’avis préalable d’une commission paritaire (soit de l’association Transitions Pro comme actuellement, soit de l’Opco concerné par la demande si la gestion de l’ensemble des transitions professionnelles leur était confiée à l’avenir) serait conservé.
 
@@ -1805,7 +1754,6 @@ Les objectifs ambitieux assignés à certaines mesures de la loi du 5 septembre 
 Dès la mise en œuvre de la réforme du financement de l’apprentissage, au 1er janvier 2020, le système de formation professionnelle et d’alternance s’est trouvé profondément déséquilibré. Les incitations exceptionnelles à l’embauche d’alternants, mises en place à l’été 2020, ont aggravé la situation. Trois ans plus tard, le système continue à connaître des déficits structurels majeurs en l’absence de solution pérenne.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 #### A - Des déficits récurrents
 
@@ -1855,7 +1803,6 @@ Nota : le montant utilisé est inférieur au montant négocié notamment en rais
 Outre le fait que le financement d’un déficit structurel par une mesure de couverture temporaire d’un déficit de trésorerie n’est pas de bonne gestion, il est aussi très coûteux puisque France compétences, bien qu’étant un opérateur de l’État, bénéficie de conditions d’emprunt moins favorable que ce dernier. De surcroît, les banques, inquiètes face à l’augmentation régulière du besoin d’emprunt, ont accordé des taux de moins en moins favorables et ont été réticentes à accorder les montants demandés dans leur totalité. Dans le budget 2023 de l’opérateur, le coût financier des intérêts liés aux concours bancaires obtenus est évalué à environ 56 M€ dans l’hypothèse d’une mobilisation de l’ensemble des concours bancaires négociés, soit presque deux fois et demi son budget de fonctionnement et d’investissement (23,1 M€).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Le recours à l’emprunt n’étant pas suffisant face à l’ampleur des déficits, l’État s’est trouvé contraint de combler, au moins en partie, le déficit de son opérateur en lui octroyant depuis 2021 cinq dotations exceptionnelles pour un montant total de 8,43 Md€ en trois ans.
 
@@ -1899,7 +1846,6 @@ En 2023, le déficit prévisionnel (hors subvention exceptionnelle) serait supé
 [^80]: 80 Tous moyens de financement confondus, l’alternance représente un coût brut pour les finances publiques d’au moins 17,3 Md€ pour 2022, dont 10,8 Md€ sont à la charge de France compétences et 6,5 Md€ à celle de l’État. Ce dernier a, en outre, pris en charge 4 Md€ que France compétences n’a pas pu financer sur la contribution des entreprises. Cette estimation globale devrait être revue à la hausse avec la comptabilisation définitive des contrats en vigueur en 2022 (cf. note d’analyse de l’exécution budgétaire des crédits de la mission Travail et emploi pour 2022).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### Schéma n° 5 : budget 2022 de France compétences révisé en avril 2023
 
@@ -1932,7 +1878,6 @@ Pour 2023, France compétences prévoit, selon des données révisées en avril,
 [^81]: 81 Soit une prévision de 597 M€ de reports de 2022 sur 2023 moins 200 M€ qui seraient reportés de 2023 à 2024.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Sur la base du coût de l’apprentissage prévu pour 2022, soit 8,5 Md€ hors report de charges de 2021 sur 2022, l’objectif fixé pour la fin du quinquennat devrait se traduire par des dépenses de l’ordre de 10 Md€ au moins pour France compétences, en tenant compte de la baisse des niveaux de prise en charge déjà décidée. Certains facteurs sont toutefois susceptibles de faire évoluer ce coût prévisionnel, sans qu’il soit possible d’en mesurer l’importance : l’éventuel reste à charge qui pourrait résulter de la baisse des niveaux de prise en charge, l’évolution de la typologie de l’apprentissage, la place de l’apprentissage dans l’enseignement supérieur ou une variation du taux de rupture de contrats (celui-ci a été revu à la hausse par la Dares de 15 % à 22 % fin 2022).
 
@@ -1965,7 +1910,6 @@ Le premier concerne la contribution de France compétences au financement de la 
 [^83]: 83 Abaissement de l’alimentation annuelle à 300 €, coûts moyens de formation en hausse de 2,75 % par an, hausse du recours sur les comptes de plus de 4 500 €, hausse du recours des titulaires de comptes âgés de 50 ans et plus.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 S’agissant du montant, le projet de loi de finances pour 2023 prévoit une contribution de France compétences à hauteur de 800 M€, deux fois moins élevée qu’en 2022 (1,684 M€). En outre, mais à titre ponctuel, l’État devrait reverser en 2023 à France compétences un montant de 230 M€ correspondant à une partie des crédits du fonds de concours non consommés dans le cadre du PIC. Le ministère du travail, du plein emploi et de l’insertion n’a donné aucune indication sur le caractère temporaire ou durable de cette baisse, qui intervient au cours d’une année de prolongation pour l’achèvement du PIC, dans l’attente d’un nouveau plan pluriannuel.
 
@@ -1998,7 +1942,6 @@ Dès lors, l’inscription en base budgétaire d’une subvention de l’État a
 [^85]: 85 La plupart de ces postes de dépenses font l’objet d’un encadrement par l’État, avec un plancher et un plafond, exprimés en pourcentage des contributions légales. Mais en raison de son déficit récurrent, France compétences est contraint de maintenir les enveloppes limitatives, proches du plancher règlementaire.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 Cette subvention pérenne, dont le montant serait ajusté annuellement, corrigerait aussi certaines limites du mode de financement de France compétences apparues lors de la crise sanitaire. Ses ressources, uniquement assises sur la masse salariale des entreprises, présentent un caractère procycliques puisqu’elles tendent à diminuer lorsque l’activité économique se contracte, alors que les besoins de formation continue devraient s’accroître avec les transitions professionnelles.
 
@@ -2035,7 +1978,6 @@ Les circonstances de la crise sanitaire ont pu expliquer cette imbrication crois
 [^88]: 88 Celui des plans de développement des compétences des entreprises de moins de 50 salariés sur les ressources issues des contributions légales et celui issu des contributions conventionnelles décidées par les branches professionnelles. 89 Par exemple, la dotation exceptionnelle de 100 M€ en complément de la dotation de 550 M€ initialement prévue pour les projets de transition professionnelle. 90 Cf. Cour des comptes, La conception et les conditions de mise en œuvre du Plan d’investissement dans les compétences - période 2018 à 2022, référé du 2 avril 2021.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ## II - Un déficit de stratégie face aux transformations en cours de la formation professionnelle
 
@@ -2068,7 +2010,6 @@ Il manque à ce stade une coordination d’ensemble de l’évaluation de la for
 [^92]: 92 Cour des comptes, France compétences, une situation financière préoccupante, référé du 5 avril 2022 et les observations définitives jointes. 93 Cour des comptes, France compétences, observations définitives, juin 2022, cf. recommandation n° 5.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ##### 3 - La plateforme Agora, une source de données enfin disponible
 
@@ -2107,7 +2048,6 @@ Enfin, l’Opco 2i n’est pas partenaire de l’outil DataViz Territoires d’i
 [^95]: 95 Cour des comptes, référé du 2 avril 2021 précédemment cité. 96 Il s’agit d’actions de formation collectives permettant à des demandeurs d’emploi d’acquérir les compétences requises pour occuper des emplois correspondant à des besoins identifiés par une branche professionnelle ou un Opco.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Au niveau central, la coordination entre la DGEFP et la direction
 
@@ -2144,7 +2084,6 @@ Il en résulte une insatisfaction croissante des partenaires sociaux et des repr
 Sans pour autant reprendre l’organisation antérieure à la réforme, qui présentait elle aussi des limites, il est souhaitable de faire évoluer rapidement l’architecture de la réforme de 2018 pour améliorer la gouvernance stratégique de la formation professionnelle.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 b) Les enjeux de gouvernance des dispositifs gérés par la Caisse des dépôts et consignations
 
@@ -2201,7 +2140,6 @@ Après les réponses conjoncturelles apportées à la crise liée à l’épidé
 Apec ............. Association pour l’emploi des cadres AT Pro .......... Associations Transitions professionnelles BEP .............. Brevet d’études professionnelles CAP .............. Certificat d’aptitude professionnelle CEP .............. Conseil en évolution professionnelle Céreq ............ Centre d’études et de recherches sur les qualifications CFA .............. Centre de formation des apprentis CIF ............... Congé individuel de formation CNCP ........... Commission nationale des certifications professionnelles Cnefop .......... Conseil national de l’emploi, de la formation et de l’orientation professionnelles CPF .............. Compte personnel de formation CPIR ............. Commissions paritaires interprofessionnelles régionales CQP .............. Certification de qualification professionnelle Dares ............ Direction de l’animation de la recherche, des études et des statistiques (ministère du travail, du plein emploi et de l’insertion) DGEFP ......... Délégation générale à l’emploi et à la formation professionnelle (ministère du travail, du plein emploi et de l’insertion) DSN .............. Déclaration sociale nominative Edec .............. Engagement de développement des emplois et des compétences FNE .............. Fonds national pour l’emploi Fongecif ....... Fonds de gestion des congés individuels de formation MSA ............. Mutualité sociale agricole Opacif ........... Organismes paritaires collecteurs agréés pour la gestion du congé individuel de formation Opca ............. Organismes paritaires collecteurs agréés Opco ............. Opérateurs de compétences OPMQ .......... Observatoires prospectifs des métiers et des compétences PDC .............. Plan de développement des compétences PIA ............... Programme d’investissement d’avenir PIC ............... Plan d’investissement dans les compétences Pro-A ............ Reconversion ou promotion par alternance
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 PTP ............... Projet de transition professionnelle RNCP ........... Répertoire national des certifications professionnelles Tracfin .......... Traitement du renseignement et action contre les circuits financiers clandestins Urssaf ........... Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales VAE ............. Validation des acquis de l’expérience
 
@@ -2223,7 +2161,6 @@ PTP ............... Projet de transition professionnelle RNCP ........... Réper
 <!-- /sommaire -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ### Annexe n° 1 : les principales caractéristiques des onze opérateurs de compétences
 
@@ -2278,7 +2215,6 @@ Les tableaux suivants retracent les frais de gestion et de mission des Opco pré
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ### Annexe n° 3 : le coût de la transformation des Fongecif en associations Transitions Pro
 
@@ -2322,7 +2258,6 @@ DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 Source : Cour des comptes
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ### Annexe n° 5 : l’effet des mesures de régulation de l’offre de formation
 
@@ -2370,7 +2305,6 @@ DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ### Annexe n° 7 : l’évolution du montant disponible sur les comptes CPF
 
@@ -2395,7 +2329,6 @@ L’étude du Céreq publiée en juin 2020 et intitulée Regards comparatifs sur
 Alors que les formations en situation de travail ont globalement progressé en Europe depuis 2005, celles-ci ont régressé en France passant de 29 % à 23,5 % entre 2005 et 2015 et se situent à un niveau nettement inférieur à la moyenne européenne.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ###### Carte n° 2 : développement des formations en situation de travail
 
@@ -2433,7 +2366,6 @@ Pour 2022, la loi de finances initiale prévoyait uniquement 210 M€ en crédit
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après données DGEFP
 

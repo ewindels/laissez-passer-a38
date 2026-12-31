@@ -88,7 +88,6 @@ La mission étant principalement composée de dépenses d’intervention, la pé
 La mission a connu des aléas de gestion d’un montant de 16 M€ en nette diminution par rapport à l’exercice 2024 (64,3 M€). Ces aléas, qui ne concernent que le programme 169, s’expliquent par la hausse des dépenses d’allocation de reconnaissance et viagère résultant de l’augmentation du volume de dossiers en raison de la suppression du délai de forclusion mais également des difficultés à estimer l’évolution du nombre de bénéficiaires de chaque dispositif, pour un montant de 5 M€ et de la sur-exécution des pensions militaires d’invalidité (PMI) pour un montant de 11 M€. Ils ont été couverts par des redéploiements au sein du programme.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Par ailleurs, 25,6 M€ d’économies ont été constatées au cours de l’exercice 2025 dont 10 M€ relèvent du programme 169 et 15,6 M€ du programme 158. S’agissant du programme 169, elles sont principalement dues aux moindres dépenses des rentes mutualistes du combattant (2 M€) et à celles relatives à l’allocation de reconnaissance du combattant (8 M€).
 
@@ -147,7 +146,6 @@ Pour réaliser ses objectifs, la mission fait appel à trois opérateurs, l’Of
 La mission se caractérise aussi par le rattachement de cinq dispositifs de dépenses fiscales (exonération, déduction voire réduction fiscale et octroi d’une demi-part supplémentaire) dont le montant est évalué à 577 M€, ce qui représente, par comparaison, 31 % des ressources budgétaires.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### Mission Anciens combattants, mémoire et liens avec la Nation
 
@@ -220,7 +218,6 @@ Les dépenses de guichet prévues sont en baisse de 85,2 M€ (solde entre la di
 Les dépenses discrétionnaires augmentent très légèrement (+0,8 M€) depuis 118,3 M€ pour atteindre 119,1 M€. Elles se composent principalement de l’action sociale de l’ONaCVG (29 M€) et surtout du droit à réparation en faveur des harkis (70 M€).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t141 pages=14 -->
 - **Titre** : Tableau n° 1 :  évolution des prévisions de dépenses d’intervention de la mission en LFI
@@ -294,7 +291,6 @@ Le programme 169 étant constitué majoritairement de dépenses obligatoires - p
 La mission a bénéficié de ressources supplémentaires de 44,8 M€ de crédits de paiement. Ce montant comprend 23,3 M€ de crédits de paiement 2023 reportés sur l’année 2024 au titre des fonds de concours (dont 22,6 M€ de contribution du FSE + destiné à financer le service militaire volontaire), 14,6 M€ de fonds de concours et 6,9 M€ de virement de crédits de paiement apportés par décret n° 2025-1157 du 3 décembre 2025 portant virement de crédits.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, la mission a fait l’objet d’une annulation de crédits d’un montant de 8 M€ par décret n°2025-374 du 25 avril 2025 portant annulation de crédits.
 
@@ -331,7 +327,6 @@ En dépit de la baisse tendancielle du nombre de bénéficiaires des dispositifs
 [^2]: 2 Action 8 : « liens armées jeunesse ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Cette situation était déjà constatée sur les exercices 2023 et 2024 et devait être résolue en 2025. S’agissant des prévisions de dépenses de dette viagère (pensions militaires d’invalidité et allocation de reconnaissance du combattant), le ministère des armées indique disposer « d’informations précises et suffisantes pour réaliser des projections ». S’agissant des dispositifs d’allocation de reconnaissance et viagère envers les rapatriés, le ministère justifie l’écart entre la prévision et l’exécution en raison du dynamisme des demandes.
 
@@ -420,7 +415,6 @@ Les dépenses de fonctionnement (titre 3), deuxième poste de crédits de la mis
 [^3]: 3 La CIVS est la commission chargée d’instruire le bien fondé des demandes d’indemnisation ou de restitution de biens en vue de les soumettre à la décision du Premier ministre. Placée sous l’autorité de la SGG, elle est installée à Paris et elle dispose d’une antenne à Berlin.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - l’augmentation des SCSP versées aux opérateurs (+5,5 M€). Cet accroissement est principalement lié à la SCSP versée à l’ONaCVG (+ 3,5 M€) ;
 
@@ -481,7 +475,6 @@ En 2024, 2025 et 2026, les plafonds de crédits alloués à la mission, hors con
 [^6]: 6 Cf. article 13 loi n° 2023-1195 du 18 décembre 2023 : Loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027 (1) - Légifrance (legifrance.gouv.fr)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t136 pages=22 -->
 - **Titre** : Tableau n° 2 :  les plafonds de crédits alloués à la mission de 2023 à 2026
@@ -562,7 +555,6 @@ Ce programme rassemble trois dispositifs d’indemnisation en faveur de victimes
 - les orphelins dont les parents ont été victimes de persécutions antisémites en vertu du décret n° 2000-657 du 13 juillet 2000 ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - les orphelins dont les parents ont été victimes d’actes de barbarie en vertu du décret n° 2004-751 du 27 juillet 2004.
 
@@ -616,7 +608,6 @@ En 2025, de nouvelles dépenses ont été prévues à hauteur de 11,6 M€ par r
 Par ailleurs, 10 M€ d’économies ont été constatées au cours de l’exercice 2025. Elles sont dues aux moindres dépenses des rentes mutualistes du combattant (2 M€) et de celles relatives à l’allocation de reconnaissance du combattant (8 M€). Des mesures discrétionnaires d’économies ont également été mises en œuvre pour un montant de 17,8 M€ exclusivement au titre du programme 169. Elles concernent les dépenses sociales de l’ONaCVG (2,5 M€), les subventions versées pour l’entretien des lieux de mémoire (3,9 M€), les commémorations (5 M€) et enfin les dépenses de matériel technique pour la journée de défense et de citoyenneté (JDC) (6,4 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 En cours de gestion, le programme a fait l’objet, par décret, d’une annulation de crédits à hauteur de 7,8 M€ en AE et 8 M€ en CP, qui ont été portés par les crédits mis en réserve.
 
@@ -679,7 +670,6 @@ S’agissant de l’action 2 Invalidité qui finance les dépenses attachées à
 L’action 3 Reconnaissance envers le monde combattant représente 45,9 % des crédits du programme avec 812,3 M€ en LFI pour une exécution de 802,3 M€, soit un montant inférieur à la LFI (98,8%). Elle porte principalement deux dispositifs : l’allocation de reconnaissance du combattant ou ARC (ancienne retraite du combattant rattachée à l’action 1 dans la précédente maquette) pour un montant exécuté de 497,1 M€ (62 % des crédits de l’action) et les majorations des rentes mutualistes à hauteur de 209,6 M€ (26 % des crédits).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 L’action 7 regroupe l’ensemble des dispositifs en faveur des anciens membres des formations supplétives (harkis) et leurs familles pour un montant de 123,5 M€ prévus en LFI pour une dépense qui s’établit in fine à 135 M€ (109 %). Au sein de cette action figure le droit à réparation (DAR) (57 % des crédits exécutés pour un montant total de 76,9 M€) introduit par la loi du 23 février 2023 portant reconnaissance de la Nation envers les harkis et les autres personnes rapatriées d’Algérie. Ce dispositif présente une sur-exécution de 6,8 M€. Le second dispositif concerne les allocations de reconnaissance et viagère dont les montants ont été sur-exécutés (+4,9 M€). Le montant consacré à ces dispositifs est de 57,5 M€ (contre 52,8 M€ en LFI).
 
@@ -748,7 +738,6 @@ Le ministère des armées précise qu’un travail portant sur l’évaluation d
 L’absence d’évaluation des dépenses fiscales apparaît regrettable au regard de leur montant de 577 M€. Aussi la Cour sera attentive au respect des engagements pris par le ministère des armées à ce sujet.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : dépenses fiscales et budgétaires de la mission Anciens combattants, mémoire et liens avec la Nation (en M€)
 
@@ -828,7 +817,6 @@ La mise en œuvre des dispositifs de la mission Anciens combattants, mémoire et
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En 2025, le montant total des subventions pour charges de service public (SCSP) qui est alloué aux opérateurs s’élève à 84 M€ en hausse par rapport à 2024 (+5,5 M€) et concerne exclusivement la SCSP de l’ONaCVG.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -99,7 +98,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Sécurité civile 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -131,7 +129,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité civile Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -159,7 +156,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Sécurité civile 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -212,7 +208,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 161
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Intervention des services opérationnels Programme n° 161 11 -->
 
 ### PROGRAMME 161
 
@@ -232,7 +227,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Intervention des services opérationnels Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -251,7 +245,6 @@ Tout au long de cette année 2007, les services opérationnels nationaux de séc
 - extérieurs : en Italie et en Grèce, lors des feux de forêts de l’été. Elles ont parallèlement mené à bien leur réforme de structures pour accroître leurs capacités d’intervention et optimiser l’emploi de leurs ressources humaines et matérielles. Les excellents taux de disponibilité des effectifs et des véhicules spécifiques de lutte contre les feux de forêts ont permis aux sections des formations militaires de la sécurité civile positionnées en Corse d’assurer 500 missions de quadrillage du terrain et une soixantaine d’interventions sur feux. Sur le continent, le détachement d’intervention héliporté a été mobilisé dans les Alpes-Maritimes, en Lozère, dans l’Hérault et en Haute-Corse. Ces missions illustrent parfaitement le rôle complémentaire aux moyens départementaux de secours que remplissent les services opérationnels de la nation. L’adaptation des missions du déminage au nouveau contexte des risques s’est poursuivie avec le développement des programmes d’équipements NRBC prenant en compte le risque des “ bombes sales ” du terrorisme, la multiplication des chantiers de dépollution pyrotechnique, et la mise en place de nouvelles procédures d’interventions opérationnelles rapides et efficaces sur les sites aéroportuaires et ferroviaires majeurs. Toutes ces réformes ont été menées parallèlement aux missions quotidiennes que l’actualité commande : interventions sur engins explosifs ; sécurité des grands rassemblements et des voyages officiels ; destruction des munitions anciennes, dont le délai moyen de réalisation a pu être maintenu au niveau de celui de 2006. Le service du déminage est ainsi de plus en plus sollicité dans le cadre de formations données soit en France, soit en Europe ou même à l’étranger (Bénin, Emirats Arabes Unis, Arabie Saoudite, Brésil), mais aussi dans le cadre de coopérations techniques avec des pays comme l’Espagne, la Tchécoslovaquie ou l’Italie.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 161 Intervention des services opérationnels 13 -->
 
 Le groupement d’hélicoptères de la sécurité civile a fêté son 50ème anniversaire, démontrant par là même toute l’importance du secours héliporté des populations. Cette année, les hélicoptères de la sécurité civile ont ainsi participé au secours de 10 607 personnes contre 10 266 l’année passée. La politique de modernisation et de spécialisation des équipements des services opérationnels nationaux a pu être menée à bien en 2007 dans le respect de l’enveloppe budgétaire allouée au programme par la loi de finances initiale. La maîtrise des coûts, et notamment celui de l’heure de vol de ses aéronefs, est en effet devenue un objectif primordial de la direction de la défense et de la sécurité civiles. Dans ce cadre, le nouveau marché de maintenance des avions de la sécurité civiles et l’optimisation des flottes d’hélicoptères de la sécurité civile et de la gendarmerie nationale, préconisés dans la cadre de la révision générale des politiques publiques , devraient permettre une maîtrise accrue des coûts. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -280,7 +273,6 @@ Le groupement d’hélicoptères de la sécurité civile a fêté son 50ème ann
 - INDICATEUR 6.1 : Délai moyen de satisfaction des demandes d’interventions sur engins de guerre (explosion ordonance disposal ou EOD) - INDICATEUR 6.2 : Délai moyen d’intervention sur colis piégé
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Intervention des services opérationnels Programme n° 161 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -327,7 +319,6 @@ Le groupement d’hélicoptères de la sécurité civile a fêté son 50ème ann
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 161 Intervention des services opérationnels 15 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -366,7 +357,6 @@ Le groupement d’hélicoptères de la sécurité civile a fêté son 50ème ann
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Intervention des services opérationnels Programme n° 161 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -385,7 +375,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 161 Intervention des services opérationnels 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -420,7 +409,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Intervention des services opérationnels Programme n° 161 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -463,7 +451,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 161 Intervention des services opérationnels 19 -->
 
 <!-- tableau id=p019-t137 pages=19 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -492,7 +479,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Intervention des services opérationnels Programme n° 161 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -516,7 +502,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 161 Intervention des services opérationnels 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -543,7 +528,6 @@ Action n°03 (31,29%)
 Action n°04 (13,87%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Intervention des services opérationnels Programme n° 161 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -558,7 +542,6 @@ ACTION n° 03 : Secours à personne par hélicoptère
 ACTION n° 04 : Neutralisation des engins explosifs
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -582,7 +565,6 @@ Commentaires techniques : Numérateur : flottille engageable (au sens de disponi
 Les résultats liés à cet indicateur sont très satisfaisants, car pour trois d’entre eux en forte progression. L’année 2006 avait été marquée par une faible disponibilité des avions bombardiers d’eau suite à des problèmes techniques sur les CL 415 et à la poursuite du plan 2020 (programme de maintenance lourde afin de permettre de prolonger la durée d’exploitation) pour le Tracker. Leur fort taux de disponibilité en 2007 a permis une activité importante des moyens nationaux. En effet, les avions bombardiers d’eau ont consacré durant la “ saison feux ” 3900 heures de vol aux missions opérationnelles, ce qui est supérieur au potentiel moyen consommé lors des 10 derniers étés (3700 heures). En outre, il convient de souligner que la part consacrée au guet aérien armé a été particulièrement importante, puisque 2020 heures de vol (plus de 50% du potentiel utilisé) ont été utilisées pour assurer ce type de mission. Ce volume est sans précédent. Les avions polyvalents (Dash 8) présentent une disponibilité quasi optimale, la “ saison feux ” 2007 ayant été la première où la flotille était opérationnelle dans sa totalité. L’intérêt et la nécessité de leur apport  en matière de guet aérien et d’intervention ont été confirmés. La quasi stabilité du taux de disponibilité des avions de liaison est un résultat satisfaisant compte tenu du vieillissement de la flotte.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 2 : Optimiser le coût d’exploitation de la flotte de la base d’avions de la sécurité civile (BASC)
 
@@ -633,7 +615,6 @@ Sources des données : groupement des moyens aériens (GMA) de la sous-direction
 La faible augmentation du coût global de l’heure de vol, alors que les paramètres de détermination sont soumis à de fortes variations (intensité de l’activité, prix du carburant, maintenance corrective, parité euro/dollar, …), constitue un résultat satisfaisant, d’autant plus quand elle est rapprochée de la disponibilité quasi optimale et de l’efficacité opérationnelle de la flotte, qui a connu une activité importante durant l’été. Elle correspond à une évolution qui peut être qualifiée de “ normale ”. En effet, l’augmentation sensible du coût de la maintenance s’explique par la réactualisation des prix en euro constant conformément au marché de MCO, et par la réalisation en 2007 d’un contrôle approfondi sur chaque Tracker comme exigé dans le cadre du plan 2020.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 25 -->
 
 ### OBJECTIF n° 3 : Optimiser la capacité des moyens terrestres nationaux de lutte contre les feux de forêts
 
@@ -664,7 +645,6 @@ La qualité des travaux de maintenance des camions citernes de feux de forêts  
 Commentaires techniques : Numérateur : effectifs en opération ou en alerte. Dénominateur : effectif total (engagé + alerte + instruction + permissions + absence) soit 1 386 personnels. Les effectifs pris en compte sont ceux des sections d’intervention des UIISC, tous risques confondus (naturels, y compris feux de forêts, et technologiques). Source des données : recensements des unités opérationnelles des UIISC de Nogent le Rotrou, Brignoles et Corte. Synthèse par le commandement des formations militaires de la sécurité civile.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -709,7 +689,6 @@ Commentaires techniques : Le coût total comprend la maintenance, le carburant, 
 Nombre d’heures de vol effectuées pour l’ensemble de la flotte d’hélicoptères en 2007 : 17 348, en 2006 : 15 920 Nombre de personnes secourues en 2007 : 10 607 ( 2006 : 10266) Source des données : structure intégrée de maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense (SIMMAD), qui assure l’essentiel de la couverture des besoins de réparation et de rechanges d’équipements aéronautiques de la DDSC, et groupement d’hélicoptères de Nîmes, qui assure la maintenance des niveaux techniques d’intervention 1 et 2 du parc d’hélicoptères de la DDSC. Centralisation par le groupement des moyens aériens (GMA) de la sous-direction des services opérationnels (SDSO).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 27 -->
 
 ### INDICATEUR 5.3 : Coût total de la flotte GHSC / nombre de personnes secourues
 
@@ -738,7 +717,6 @@ L’indicateur relatif au taux de disponibilité reste quasi stable alors même 
 Commentaires techniques : L’indicateur prend en compte la moyenne des délais écoulés entre les demandes d’interventions et les interventions de neutralisation d’engins de guerre. Numérateur : somme des délais constatés avant la satisfaction des demandes d'intervention sur engins de guerre. Dénominateur : nombre de demandes satisfaites d'intervention sur engins de guerre. Nombre d'interventions du service du déminage en 2007 sur EOD : 13 444  (pour mémoire, 2006 : 12 691, 2005 : 12 441). Sources des données : comptages manuels effectués par les antennes et les centres de déminage qui établissent des bilans bimestriels. Centralisation par le service central de déminage de la sécurité civile.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 6.2 : Délai moyen d’intervention sur colis piégé
 
@@ -755,7 +733,6 @@ Commentaires techniques : L’indicateur prend en compte la moyenne des délais 
 Le résultat de l’indicateur 6.1 est particulièrement remarquable. En effet, malgré un retard dans la formation des ex-artificiers de la Police Nationale, qui a rejoint le service déminage, ce dernier a su faire face à une recrudescence de son activité, essentiellement due au dynamisme du secteur du bâtiment qui favorise la découverte des engins de guerre, en maintenant un délai moyen d’intervention significativement inférieur à la prévision. L’indicateur 6.2 a été créé en 2008, ce qui explique qu’il n’est pas renseigné dans le RAP 2007.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -800,7 +777,6 @@ Au cours de l’année 2007, le programme Intervention des services opérationne
 - en fin de gestion, lors de la loi de finances rectificative, 8 M€ en titre 2 en AE et CP et 0,017 M€ en AE et 0,029 M€ en CP hors titre 2. Au total, les crédits ouverts en 2007 s’élèvent à 123 034 346 M€ sur le titre 2 et 129 501 643 M€ en AE et 89 835 127 M€ en CP sur les autres titres.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p030-t143 pages=30 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -842,7 +818,6 @@ L’effectif global du programme s’établit à 2112 ETPT pour un plafond d’e
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 31 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -867,7 +842,6 @@ Ne seront traitées dans cette partie que les dépenses des formations militaire
 Ces dépenses recouvrent, notamment, la fourniture de fluides et d'énergie, l'entretien immobilier, la maintenance des matériels, l'instruction et la formation, l'alimentation et les déplacements. Le montant des crédits exécutés est de 6 588 110 € en AE et 6 488 148 € en CP qui se répartissent ainsi :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p032-t113 pages=32 -->
 |  | Titre 3 › AE | Titre 3 › CP |
@@ -916,7 +890,6 @@ Conformément aux prévisions, 46 507 € en AE = CP de commandes ont été pass
 Les travaux réalisés sur les différents sites des services opérationnels et des établissements de soutien opérationnel et logistique ont permis de poursuivre les opérations initiées les années précédentes et de lancer de nouvelles opérations relatives à l’amélioration des implantations, à la sécurité des biens et des personnes et à la rationalisation des infrastructures, notamment celles des formations militaires. Une nouvelle cuve d'avitaillement de 50 m3 a été installée pour la base hélicoptère de Strasbourg. Au centre technique du groupement d’hélicoptères de Nîmes, le bâtiment hébergeant l’entraîneur de vol EC145 a été livré en novembre. Le concours d'architecture a été lancé pour le centre de sécurité civile qui abritera un centre de déminage et la base hélicoptère de Bastia.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 33 -->
 
 Concernant le service du déminage, la poursuite du schéma directeur immobilier s’est concrétisée par la livraison du centre de Marseille, le lancement des travaux pour le centre d'Ajaccio et le lancement d’études préalables pour la reconstruction de deux implantations déjà existantes (Bordeaux et Metz). Les concours d'architecture ont été lancés pour la construction du logement des cadres célibataires, la rénovation des ateliers, et les études préalables pour la réimplantation du poste de sécurité. Par ailleurs, la rénovation complète des réseaux enterrés (assainissement, eau potable, électricité, téléphonique et informatique) de l’unité des formations militaires de Brignoles ont été engagées. La construction d'un bâtiment modulaire d'hébergement d'une capacité de 80 lits a été lancée à l'unité des formations militaires de Corté.
 
@@ -929,7 +902,6 @@ La sécurité civile a acquitté 407 022 € en AE et 309 230 € en CP au titre
 La DDSC a décidé d'acquérir des équipements radios numériques permettant de mettre en œuvre les services de communication de l’Infrastructure Nationale Partageable des Transmissions (INPT) pour les besoins de ses services opérationnels concourant aux missions de sécurité civile : service du déminage et unités d’instruction et d’intervention de la sécurité civile (UIISC). Le programme d'équipement, qui a été engagé en 2006 et doit être mis en œuvre sur 4 ans, porte sur un total d'environ 1200 terminaux et accessoires de mise en œuvre, pour un montant d’environ 2,9 M€. 1 214 731 € en AE et 657 676 € en CP ont été dépensés dont 622 938 € en AE et 51 088 €  en CP sur le titre 3 de l’action 1 et 591 793 € en AE et 606 588 € en CP sur le titre 5 de l’action 2. Cette dépense initialement prévue sur le programme 128 a été exécutée sur le programme 161.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p034-t170 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -972,7 +944,6 @@ Les CP consommés en 2007 sur engagements antérieurs correspondent à :
 - 1,235 M€ sur différents marchés (restauration des personnels en alerte de la BASC, marché de transports Carlson-Wagon-Lits, habillement, contrats d’entretien, …)
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1016,7 +987,6 @@ Les crédits de fonctionnement de l’action 1 relative à la participation de l
 - l’acquisition de matériels de lutte contre les feux de forêt (61 924 € en AE = CP) ; Ces différents postes de dépenses sont détaillés ci-dessous. La consommation d’AE inférieure de 7 M€ à la prévision s’explique essentiellement par l’abandon du projet de location d’un hélicoptère bombardier d’eau d’une durée de 4 ans ferme au profit de la mise en œuvre d’une expérimentation sur la saison feux 2007 d’un kit de bombardement d’eau installé sur un EC725 mis à disposition par l’armée de l’air.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 S’agissant des CP, l’écart de 4,9 M€ s’explique principalement par une forte exécution sur le marché de maintenance des avions de la sécurité civile due à la fois au paiement de réparations lourdes réalisées les années précédentes, et aux dépenses relatives au programme visant à prolonger la durée de vie des Trackers qui est réalisé dans le cadre du marché de maintenance.
 
@@ -1041,7 +1011,6 @@ L’actuel marché de maintenance des aéronefs de la sécurité civile a été 
 La prolongation du maintien en condition opérationnelle des avions DASH jusqu’au 30 septembre 2008, a fait l’objet d’un marché spécifique passé par la sécurité civile. En conséquence, 3 872 978 € en AE ont été engagés en fin d’année au titre de ce marché spécifique.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 37 -->
 
 ### Carburant aérien
 
@@ -1072,7 +1041,6 @@ Les crédits d'investissement de l'action 1 relative à la participation de l'Et
 Dans le cadre d’une stratégie pluriannuelle de renouvellement de la flotte des véhicules lourds de lutte contre les feux de forêts, un effort particulier a été fait sur l’acquisition de nouveaux équipements automobiles pour les UIISC. Ainsi ont été poursuivies les acquisitions de châssis poids lourd 4x4 roues directionnelles (6) et d’équipements de ces châssis (9). Le montant total des dépenses relatives au renouvellement du parc de véhicules de lutte contre les feux de forêts a été de 2 445 699 € en AE et de 2 673 820 € en CP, ventilés à hauteur de 171 569 € en AE et 1 383 540 € en CP sur l’action 1, et de 2 274 130 € en AE et 1 290 280 € de CP sur l’action 2.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### Matériels spécifiques feux de forêts
 
@@ -1109,7 +1077,6 @@ Les crédits de fonctionnement de l'action 2 relative aux interventions spécial
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 39 -->
 
 Les crédits d'investissement de l'action 2 relative aux interventions spécialisées sur autres catastrophes naturelles et technologiques couvrent, outre les dépenses indiquées dans la partie relative aux coûts transversaux (1 003 716 € en AE et 1 542 937 € en CP ) les dépenses liées à l’acquisition des matériels technologiques et aux véhicules spécialisés : Matériels technologiques 630 988  € en AE et 256 712 € en CP couvrent les dépenses liées à l'achat de matériels technologiques pour les unités d’instruction et d'intervention de la sécurité civile, comme des stations de traitement d’eau mobiles et des scaphandres légers. Autres : 2 274 130 € en AE et 1 290 280 € de CP ont été dépensés au titre des véhicules spécialisés. ACTION n° 03 : Secours à personne par hélicoptère
 
@@ -1146,7 +1113,6 @@ Les crédits de fonctionnement de l'action 3 relative au secours à personne par
 - les prestations réalisées dans le cadre des opérations immobilières imputées sur le titre 3, traitées également dans la partie relative aux coûts transversaux (243 481 € en AE et 56 814 € en CP). La forte hausse de consommation des autorisations d’engagement s’explique par le marché d’acquisition des 3 EC145 par le ministère de la défense (22,412 M€), qui a été imputé par erreur en titre 3 alors qu’il aurait dû être imputé en titre 5.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La sous-consommation des crédits de paiement résulte principalement d’une exécution des dépenses de maintenance des hélicoptères, réalisé en partie sur le programme 161, à partir de crédits délégués à la SIMMAD, et en partie sur le programme 178, à partir des crédits qui ont été transférés à la SIMMAD (structure intégrée du maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense). A partir de 2008, les dépenses de maintenance des hélicoptères assurées par la SIMMAD seront intégralement imputées sur le programme 161.
 
@@ -1179,7 +1145,6 @@ Les dépenses d'investissement de l'action 3 " Secours à personne par hélicopt
 - l’immobilier du groupement et des bases déjà présenté dans la partie relative aux coûts transversaux (0,23 M€ en AE et 0,36 M€ en CP). La sous-consommation des crédits de paiement s’explique principalement par le transfert vers le service des programmes aéronautiques du ministère de la défense (SPAé) des crédits relatifs à l’acquisition d’aéronefs et de matériels aéronautiques (3,7 M€). La sous-consommation des autorisations d’engagement s’explique par l’imputation en titre 3 du marché d’acquisition des 3 EC145 par le ministère de la défense (22,412 M€) qui aurait due être réalisée en titre 5.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 41 -->
 
 ### ACQUISITION D’AERONEFS ET DE MATERIELS AERONAUTIQUES Équipements opérationnels des hélicoptères EC 145 (3,7 M€ transférés vers le SPAé)
 
@@ -1217,7 +1182,6 @@ Un programme de renouvellement de véhicules anciens était prévu en 2007 au b�
 Sont compris dans cette action les personnels des 20 centres et 6 antennes de déminage, soit 322 ETPT. Ces effectifs se composent de 19 personnels techniques, 2 ouvriers d’Etat, 82 personnels relevant de la catégorie des hauts fonctionnaires, corps de conception et de direction et corps de commandement de la police nationale et 219 ETPT du corps d’encadrement et d’application de la police nationale. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p042-t244 pages=42 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -1251,7 +1215,6 @@ Les dépenses de fonctionnement courant des 20 centres et 6 antennes de déminag
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 43 -->
 
 Les crédits d'investissement de l'action 4 relative aux interventions sur engins explosifs couvrent l'acquisition de véhicules (1 304 579 € en AE et 1 139 904 € en CP) et de matériels techniques (2 003084 € en AE et 1 227 758 € en CP) pour le service du déminage, ainsi que les dépenses immobilières, traitées dans la partie relative aux coûts transversaux (775 289 € en AE et 392 739 € en CP). Acquisition de véhicules 1 304 579 € en AE et 1 139 904 en CP ont été consommés 0,318 M€ ont été consacrés au renouvellement du parc automobile du déminage, 0,822 M€ de véhicules supplémentaires ont été acquis dans le cadre du plan élaboré suite à l’accident de Ressaincourt (avril 2007) qui a causé la mort de deux démineurs. Ces nouveaux véhicules offrent une plus grande sécurité en matière de manutention des munitions Acquisition de matériels techniques 2 003 084 € en AE et 1 227 758 € en CP ont été consommés en 2007. Les principales acquisitions ont été :
 
@@ -1266,7 +1229,6 @@ Les crédits d'investissement de l'action 4 relative aux interventions sur engin
 - 0,313 M€ pour l’acquisition de Vidisco
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1341,7 +1303,6 @@ COORDINATION DES MOYENS DE SECOURS
 COORDINATION DES MOYENS DE SECOURS
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 Intervention des services opérationnels ANALYSE DES COÛTS Programme n° 161 45 -->
 
 <!-- tableau id=p045-t171 pages=45 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1376,7 +1337,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Il n’y a pas de ventilation interne au programme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p046-t143 pages=46 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -1406,7 +1366,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, équivalents aux prévisions et reflètent globalement l’évolution des ressources disponibles par rapport aux prévisions. Le montant du programme en dépenses complètes s’établit à 242,4 M€ au terme de l’exécution 2007.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 Intervention des services opérationnels ANALYSE DES COÛTS Programme n° 161 47 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1440,7 +1399,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 La comptabilité d’analyse des coûts en charges a été réalisée à partir des données de la comptabilité générale relatives aux charges. Les montants repris correspondent aux soldes nets des comptes de classe 6 de l’exercice y compris les charges calculées comme les dotations aux amortissements et aux provisions, les charges à payer et les charges constatées d’avance. Les dotations aux provisions de l’exercice ont été prises en compte avec déduction des reprises. Les charges à payer ont été intégrées au niveau de chaque action. Les charges constatées d’avance ont été déduites puisqu’elles seront rattachées à l’exercice 2008. Les investissements comptabilisés en classe 2 ont été intégrés uniquement pour la valeur des amortissements, de l’année et des années antérieures, s’y rapportant.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLR 2007 -->
 
 Cependant, contrairement à 2006, les immeubles soumis à loyers budgétaires en 2007 rentrent également dans ce champ. D’un point de vue méthodologique, les ventilations internes et externes ont été opérées selon les mêmes règles que celles adoptées au niveau de la comptabilité d’analyse des coûts sur les dépenses budgétaires, ce qui conduit à un coût complet du programme de 257,9 M€.
 
@@ -1449,7 +1407,6 @@ Cependant, contrairement à 2006, les immeubles soumis à loyers budgétaires en
 # PROGRAMME 128
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 Coordination des moyens de secours Programme n° 128 51 -->
 
 ### PROGRAMME 128
 
@@ -1470,7 +1427,6 @@ Cependant, contrairement à 2006, les immeubles soumis à loyers budgétaires en
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination des moyens de secours Programme n° 128 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1491,7 +1447,6 @@ Le programme “ coordination des moyens de secours ”  a pour objectif d’ide
 - les risques d'effondrement de réseaux énergétiques et de communication, porteurs de fortes perturbations de la vie collective. S’agissant plus spécifiquement des sapeurs-pompiers, le plan d’action signé fin 2006 pour favoriser la disponibilité des sapeurs-pompiers volontaires commence à porter ses fruits. Dans ce cadre, le ministère de l’intérieur a d’ailleurs signé le premier engagement national. L'engagement citoyen est au cœur du dispositif de sécurité civile puisque 85 % des sapeurs-pompiers sont volontaires et leur recrutement est un objectif stratégique. Enfin, l'Union européenne peut être un acteur majeur à l'échelle mondiale dans le domaine de la sécurité et de la protection civile. En 2008, l'objectif majeur de la Présidence Française en matière de sécurité civile sera le renforcement des capacités de l'Union Européenne dans le domaine de la Protection Civile et le développement d'une réelle mutualisation des moyens face aux catastrophes liées à des risques naturels, technologiques ou terroristes notamment dans le domaine NRBC. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 128 Coordination des moyens de secours 53 -->
 
 ### OBJECTIF 1 : Optimiser les mesures de prévention et de lutte contre les feux de forêt
 
@@ -1504,7 +1459,6 @@ Le programme “ coordination des moyens de secours ”  a pour objectif d’ide
 - INDICATEUR 2.1 : Accidentologie des sapeurs-pompiers en service commandé - INDICATEUR 2.2 : Attrait des formations proposées par l’Ecole nationale supérieure des officiers de sapeurs- pompiers - INDICATEUR 2.3 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination des moyens de secours Programme n° 128 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1547,7 +1501,6 @@ Le programme “ coordination des moyens de secours ”  a pour objectif d’ide
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 128 Coordination des moyens de secours 55 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1582,7 +1535,6 @@ Le programme “ coordination des moyens de secours ”  a pour objectif d’ide
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination des moyens de secours Programme n° 128 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1600,7 +1552,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 128 Coordination des moyens de secours 57 -->
 
 <!-- tableau id=p057-t237 pages=57 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1643,7 +1594,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination des moyens de secours Programme n° 128 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1689,7 +1639,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 128 Coordination des moyens de secours 59 -->
 
 <!-- tableau id=p059-t137 pages=59 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -1708,7 +1657,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination des moyens de secours Programme n° 128 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1731,7 +1679,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 128 Coordination des moyens de secours 61 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1755,7 +1702,6 @@ Action n°02 (81,82%)
 Action n°03 (13,15%)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination des moyens de secours Programme n° 128 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1768,7 +1714,6 @@ ACTION n° 02 : Coordination des acteurs de la sécurité civile
 ACTION n° 03 : Soutien à la politique de sécurité civile
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 128 Coordination des moyens de secours 63 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1809,7 +1754,6 @@ Commentaires techniques : Numérateur : cumul des jours d’engagement des colon
 Commentaires techniques : Numérateur : nombre d’hectares brûlés dans les départements méditerranéens pendant la saison feux. Dénominateur : nombre cumulé sur l’ensemble de la saison feux de secteurs classés en risque très sévère. Sources des données : bureau de la coordination interministérielle (BCI) de la sous-direction de la gestion des risques (SDGR). Le bilan des surfaces touchées par le feu dans les départements méditerranéens durant la mise en œuvre du dispositif estival s’établit à 4000 ha. Cette surface est légèrement supérieure à celle touchée en 2006 (3 200 ha.). 400 feux sur les 1000 déclarés dans cette région durant cette période ont bénéficié de l’engagement des moyens nationaux (soit 40% des départs incendie contre 33% en moyenne). Le cumul des secteurs classés en risque “ très sévère ” s’établit à 695, ce qui est supérieur à la moyenne décennale (600) mais reste loin derrière le niveau atteint en 2003 (1600). Il est également inférieur au nombre atteint en 2006 (825). La notion de cible n’a pas de sens pour cet indicateur et doit être entendue comme une référence constituée par la moyenne des cinq dernières années à l’exception de l’année 2003 qui a connu une saison feux d’une intensité exceptionnelle.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination des moyens de secours Programme n° 128 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1828,7 +1772,6 @@ Le dispositif présente un bon résultat au regard des risques encourus durant l
 Commentaires techniques : Numérateur : nombre d’accidents en service commandé ayant entraîné un arrêt de travail. Dénominateur : nombre total d’interventions. Sources des données : saisie par les SDIS sur une base de données. Centralisation par la sous-direction des sapeurs pompiers et des acteurs du secours (SDSPAS) et le bureau prévention enquêtes accidents (BPEA) de l’inspection de la défense et de la sécurité civiles (IDSC).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 128 Coordination des moyens de secours 65 -->
 
 ### INDICATEUR 2.2 : Attrait des formations proposées par l’Ecole nationale supérieure des officiers de sapeurs-pompiers
 
@@ -1857,7 +1800,6 @@ Commentaires techniques : Numérateur : nombre de sapeurs-pompiers exploitant l�
 En matière d’accidentologie, les travaux de fiabilisation et de systémisation du recensement des données auprès des services départementaux d’incendie et de secours (SDIS), conduits par le Bureau Prévention Accidents-enquête (BPAE) au sein de l’Inspection de la défense et de la sécurité civiles, ont permis de produire une analyse plus précise des évènements accidentels. La tendance est à la baisse de la fréquence des accidents en service ayant entraîné un arrêt de travail alors que le nombre d’interventions augmente, ce qui démontre une meilleure maîtrise opérationnelle des sapeurs-pompiers. Ce bon résultat, traduit l’efficacité des actions de prévention et de mobilisation des SDIS ainsi que des actions de formations qui intègrent les modules de sécurité. En ce qui concerne le déploiement d’ANTARES (exploitation d’un système commun et d’une infrastructure commune avec ACROPOL), l’action volontariste de la direction de programme auprès des SDIS a permis d’aller au-delà des prévisions.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1898,7 +1840,6 @@ Au cours de l’année 2007, le programme Coordination des moyens de secours a b
 - en fin de gestion, lors de la loi de finances rectificative, 1,6 M€ en titre 2 en AE et en CP et 8,044 M€ en AE et 0,092 M€ en CP sur le hors titre 2. Au total, les crédits ouverts en 2007 s’élèvent à 22, 948 M€ sur le titre 2, et 261,235 M€ en AE et 177,841 M€ en CP sur les autres titres. Exécution des fonds de concours : Une ressource de 1,09 M€ au titre des fonds de concours avait été prévue au PLF 2007, pour une réalisation effective de 274 059 €. Cet écart s’explique principalement par le faible montant des contributions diverses à l’aide d’urgence aux victimes de calamités publiques (0,23 M€ réalisés pour une prévision de 0,89 M€). Ces crédits sont par définition difficiles à prévoir. Par ailleurs, le programme n’a pas perçu les contributions attendues des SDIS en raison de la notification tardive du marché Antarès. Exécution des amendements parlementaires : Les amendements parlementaires, d’un montant total de 220 500 € en AE = CP, n’ont pas pu être totalement exécutés en raison de l’arrivée tardive des demandes de subvention. 190 000 € en AE et 183 000 € ont été consommés en titre 3. DÉPENSES DE PERSONNEL
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 67 -->
 
 <!-- tableau id=p067-t257 pages=67 -->
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › LFI 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation 2007 |
@@ -1939,7 +1880,6 @@ L’effectif global du programme s’établit à 448 ETPT pour un plafond fixé 
 Le solde entrées/sorties en ETPT est donc quasiment  à l’équilibre, en neutralisant le transfert des 108 militaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p068-t150 pages=68 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -1970,7 +1910,6 @@ Les mesures catégorielles ministérielles mises en œuvre en 2007 ont permis de
 - les réformes statutaires décidées par l’accord du 25 janvier 2006 sur l’amélioration des carrières de la fonction publique (3 000€).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 69 -->
 
 ### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
@@ -1987,7 +1926,6 @@ L’interopérabilité des services publics (police, gendarmerie, SAMU et sapeur
 - un marché de fournitures dont l’objet est limité à la fourniture, l’installation et la mise en service des compléments d’équipements nécessaires à l’ouverture des services ANTARES (marché dit de fournitures) et dont le financement est assuré par un crédit bail. La totalité des crédits ANTARES (93 377 235 € en AE et 10 740 450 € en CP) sont imputés sur l’action 2 du programme. Sur 118 638 000 € d'AE affectées, 93 377 235 € ont été engagées : 81 348 924 € en titre 5 (20,07 M€ au titre du marché de conception et 61,28 M€ au titre du marché de crédit-bail pour la partie remboursement du capital) et 12 028 311 € en titre 3 pour le paiement des intérêts et des frais financiers du marché de crédit bail. 10 740 450 € ont été consommés en crédits de paiement au titre du marché de conception.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p070-t170 pages=70 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2018,7 +1956,6 @@ L’interopérabilité des services publics (police, gendarmerie, SAMU et sapeur
 Les crédits de paiement consommés en 2007 sur engagements antérieurs concernent le fonds d’aide à l’investissement des SDIS.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2069,7 +2006,6 @@ Les crédits du programme d'études et d'exercices liés à la préparation et g
 - 171 304 € ont financé les exercices de défense et de sécurité civiles réalisés par les préfectures, - 282 207 € ont été consacrés à la réalisation d’études permettant une meilleure appréhension des risques (études sur la brumisation des tunnels routiers, sur la prévention et la préparation à la lutte contre la pollution du milieu marin, …).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Soutien logistique 277 971 € en AE et CP ont été consommés en 2007. 252 258 € ont été consommés au titre des dépenses de téléphonie opérationnelle et 25 713 € correspondent aux crédits de logistique opérationnelle du COGIC (notamment les traductions, la cartographie et les crédits d’alimentation des personnels mobilisés en temps de crise). Réserve nationale 830 591 € en AE et 817 838 € en CP ont été consommés pour acquérir des matériels de manutention et de stockage, d’hébergement, de dépollution et de pompage.
 
@@ -2096,7 +2032,6 @@ Afin de répondre rapidement aux premiers dommages subis par des particuliers à
 Les crédits de titre 5 de l'action 1 relative à la préparation et la gestion des risques couvrent les dépenses d’investissement de la réserve nationale (1,760 M€ en AE et 1,453 M€ en CP) réalisées afin de renforcer les moyens de lutte contre les inondations. En effet, les lacunes constatées à l’occasion des inondations catastrophiques qui ont touché la ville d’Arles en 2003 ont conduit, dès 2004, à la création d’un groupe de réflexion au sein de la direction de la défense et de la sécurité civiles. Les conclusions de ce groupe de réflexion, qui s’appuient sur la décomposition en 3 phases du risque “inondations ”, ont permis de mettre en œuvre les premières mesures d’organisation et de préparer les premiers plans d’acquisition. Le programme d’acquisition engagé en 2007 vise ainsi à armer 2 détachements de renfort national  (DRN), qui doivent disposer de capacités dans les domaines de la navigation, de la protection, de l’isolement, de l’assistance et du pompage. Ils doivent également disposer de capacités dans les domaines du commandement, de la santé et de la logistique, afin de pouvoir agir dans la durée. A cette fin, ont été acquis des bateaux rapides et des barges pour le transport des populations sinistrées, des fournitures pour barrages, différents systèmes de pompage, un lot hélitreuillage, des équipements de protection individuelle.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 73 -->
 
 <!-- tableau id=p073-t175 pages=73 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2134,7 +2069,6 @@ L’État participe par la voie de transferts à diverses actions de prévention
 - le développement des systèmes d’information géographiques (261 540 € dont 100 000 € ont été imputés sur l’action Coordination des acteurs de la sécurité civile). Un système d’information géographique (SIG) “ défense de la forêt contre l’incendie ” a été réalisé en zone Sud grâce à une démarche fédératrice associant les utilisateurs potentiels. Une structure a été constituée sous l’égide de l’Entente interdépartementale en vue de la protection de la forêt contre l’incendie pour garantir, notamment, la gestion des bases de données communes, l'amélioration des outils, la veille technologique, l'assistance aux utilisateurs, la formation et l'impression des atlas départementaux DFCI (Défense de la forêt contre les incendies). Elle s’avère indispensable pour assurer la pérennité de ce système d’information. En application d’une convention triennale renouvelée en 2004, l'Entente supporte 50 % du coût de ce service, la DDSC, comme le ministère de l'agriculture, la subventionnant à hauteur de 25 % ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - le soutien à l’Entente interdépartementale en vue de la protection de la forêt méditerranéenne et de l’environnement contre l’incendie (80 000 €). Établissement public réunissant 14 départements méditerranéens, il perçoit une subvention au titre d’actions conduites par ses soins (sensibilisation, incitation au débroussaillement, réflexion sur l’aménagement du terrain et l’occupation du sol). Autres 436 912 € en AE et 261 684 € en CP ont été dépensés au titre du Fonds d’aide à l’investissement des SDIS. Ces crédits auraient dû être imputés sur le titre 6 de l’action Coordination des acteurs du secours. ACTION n° 02 : Coordination des acteurs de la sécurité civile
 
@@ -2170,7 +2104,6 @@ L’action 2 “ Coordination des acteurs de la sécurité civile ” compte 31 
 Le montant de la subvention de fonctionnement versée à l’ENSOSP au titre de l’année 2007  a été de 4 398 906 €. L’établissement fait l’objet d’une présentation spécifique en sa qualité d’opérateur de l’État. Les autres dépenses d’un montant total de 589 500 € en AE et 582 500 € en CP sont des subventions versées à des associations de sapeurs-pompiers concourant à la mise en œuvre de la politique de sécurité civile, dont 190 000 € en AE et 183 000 € en CP au titre de la réserve parlementaire.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 75 -->
 
 Dépenses de fonctionnement autres que celles de personnel Antarès : Alors que l’opération était intégralement inscrite en titre 5 en LFI, ont été engagés en titre 3 la totalité des intérêts soit 12 028 311 euros d’AE dus au titre du marché de crédit-bail, ce qui explique l’importante différence entre la prévision et l’exécution des autorisations d’engagement des crédits de fonctionnement. Autres dépenses - 193 930 € en AE et 151 894 en CP ont été consommés pour l’organisation de concours de sapeurs-pompiers.
 
@@ -2215,7 +2148,6 @@ Les crédits d'intervention de l'action 2 relative à la coordination des acteur
 Un régime d’indemnisation spécifique aux sapeurs-pompiers volontaires (RISP) a été instauré par la loi n° 75-1358 du 27 décembre 1975, qui a rapproché les indemnités des sapeurs-pompiers volontaires de celles perçues par les sapeurs-pompiers professionnels et permis aux titulaires des diverses pensions d’opter ou non pour le changement de régime. A ce jour, le RISP gère donc des pensions d’invalidité et de réversion (loi de 1962), des allocations et des rentes d’invalidité, des rentes de réversion et des pensions temporaires d’orphelins (loi de 1975). 11 303 046 € en AE = CP ont été versés à ce fonds en 2007.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### Participation de l’État au budget spécial de la ville de Paris – Brigade des sapeurs-pompiers
 
@@ -2268,7 +2200,6 @@ L’exécution totale du FAI s’est chiffrée à 21 997 574 € en AE et 37 525
 Le montant des crédits inscrits en dotation en fonds propres, soit 2,5 M€ en AE et en CP est destiné à l’école nationale supérieure des officiers de sapeurs-pompiers (ENSOSP), afin qu’elle puisse rembourser son emprunt immobilier.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 77 -->
 
 <!-- tableau id=p077-t173 pages=77 -->
 - **Titre** : ACTION n° 03 : Soutien à la politique de sécurité civile
@@ -2315,7 +2246,6 @@ Les  dépenses  de  fonctionnement courant des services centraux, qui se montent
 Les dépenses de soutien logistique, d’un montant de 2 855 140 € en AE et 2 725 140 € en CP, comprennent l’achat du carburant (1,825 M€) et le coût des péages de l’ensemble de la flotte de véhicules de la sécurité civile. Elles incluent aussi les coûts de maintenance du parc automobile des ESOL et de l’administration centrale, les dépenses informatiques (entretien de matériels, achat de logiciels, formation) de l’ensemble des services de la sécurité civile et la maintenance de matériels spécifiques réalisée par les ESOL à titre de prestation de service.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Remboursement des sapeurs-pompiers professionnels mis à disposition par les services d’incendie et de secours à la sécurité civile et par la brigade des sapeurs pompiers de Paris Ces mises à disposition donnent lieu à remboursement sur la base de conventions passées entre la DDSC et les SDIS, ainsi qu’entre la DDSC et la préfecture de police, agissant pour le compte de la ville de Paris.
 
@@ -2355,7 +2285,6 @@ Acquisition de véhicules 339 884 € ont été utilisés pour financer l’acqu
 - 102 419 € ont été utilisés pour acquérir des matériels informatiques.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 79 -->
 
 <!-- tableau id=p079-t150 pages=79 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2370,7 +2299,6 @@ Acquisition de véhicules 339 884 € ont été utilisés pour financer l’acqu
 25 000 € ont été versés sous forme de subventions traduisant la reconnaissance de la nation envers les sapeurs-pompiers professionnels et volontaires (amicales de sapeurs-pompiers) et les services opérationnels de la DDSC. 961 767 € (1 900 000 – 938 233) en AE et 323 985 € en CP ont été dépensés au titre du Fonds d’aide à l’investissement des SDIS.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination des moyens de secours Programme n° 128 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -2410,7 +2338,6 @@ Acquisition de véhicules 339 884 € ont été utilisés pour financer l’acqu
 7 877 349 € en AE et 7 868 334 € en CP ont été dépensés en catégorie 32, dont 6 898 906 € à l’ENSOSP opérateur principal du programme. D’autres organismes ont bénéficié de subvention comme le CEDRE et l’AFNOR pour 42 000 € chacun, l’INHES ou l’ANENA. Le solde constitue des subventions attribuées à des associations et n’aurait pas dû être exécuté en catégorie 32.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 Coordination des moyens de secours OPÉRATEURS Programme n° 128 81 -->
 
 Le montant des crédits versés par l’État à l’ENSOSP se répartit de la manière suivante :
 
@@ -2419,7 +2346,6 @@ Le montant des crédits versés par l’État à l’ENSOSP se répartit de la m
 - une dotation en fonds propres de 2 500 000 € destinée au remboursement de l’emprunt contracté par l’école pour financer la construction de son implantation à Aix-les-Milles.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination des moyens de secours Programme n° 128 OPÉRATEURS PLR 2007 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2453,7 +2379,6 @@ La subvention attribuée par l’Etat permet de réaliser des actions de formati
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 Coordination des moyens de secours OPÉRATEURS Programme n° 128 83 -->
 
 Les données indiquées dans les tableaux ci-dessus ne retracent que les ressources de fonctionnement..
 
@@ -2513,7 +2438,6 @@ Les écarts enregistrés entre la prévision et l’exécution des dépenses au 
 - pour l’investissement, par le fait que le mandataire chargé de la construction du pôle pédagogique a réduit ses demandes d’avance en 2007.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination des moyens de secours Programme n° 128 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2582,7 +2506,6 @@ POLICE NATIONALE
 POLICE NATIONALE
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 128 Coordination des moyens de secours 85 -->
 
 <!-- tableau id=p085-t171 pages=85 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2615,7 +2538,6 @@ D’un point de vue méthodologique les règles et conventions adoptées lors de
 Sur le total du programme, les écarts observés entre dépenses directes exécutées et prévision, et les écarts observés après ventilation interne, reflètent d’une part l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, tant en titre 2 qu’en hors titre 2, mouvements de crédits ayant affecté les dotations des programmes en cours d’année).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination des moyens de secours Programme n° 128 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p086-t143 pages=86 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -2642,7 +2564,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, équivalents aux prévisions et reflètent globalement, comme indiqué dans les résultats après ventilation interne, l’évolution des ressources disponibles par rapport aux prévisions. Le montant du programme en dépenses complètes s’établit à 155,7 M€ au terme de l’exécution 2007.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 128 Coordination des moyens de secours 87 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2675,6 +2596,5 @@ La construction de coûts complets assis exclusivement sur des données de compt
 La comptabilité d’analyse des coûts en charges a été réalisée à partir des données de la comptabilité générale relatives aux charges. Les montants repris correspondent aux soldes nets des comptes de classe 6 de l’exercice y compris les charges calculées comme les dotations aux amortissements et aux provisions, les charges à payer et les charges constatées d’avance. Les dotations aux provisions de l’exercice ont été prises en compte avec déduction des reprises. Les charges à payer ont été intégrées au niveau de chaque action. Les charges constatées d’avance ont été déduites puisqu’elles seront rattachées à l’exercice 2008. Les investissements comptabilisés en classe 2 ont été intégrés uniquement pour la valeur des amortissements, de l’année et des années antérieures, s’y rapportant. Cependant, contrairement à 2006, les immeubles soumis à loyers budgétaires en 2007 rentrent également dans ce champ.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination des moyens de secours Programme n° 128 ANALYSE DES COÛTS PLR 2007 -->
 
 D’un point de vue méthodologique, les ventilations internes et externes ont été opérées selon les mêmes règles que celles adoptées au niveau de la comptabilité d’analyse des coûts sur les dépenses budgétaires, ce qui conduit à un coût complet du programme de 182,3 M€.

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -168,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Économie
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -209,7 +207,6 @@ En matière de production statistique, l’Insee a éclairé régulièrement les
 Le numérique a par ailleurs joué un rôle clé pour assurer la résilience de notre économie et de notre société pendant les phases les plus aiguës de la crise sanitaire, qui ont fait apparaître la nécessité de sécuriser et d’accélérer la généralisation de la couverture en fibre optique sur l’ensemble du territoire, d’une part en tenant compte de la nécessité de rouvrir le guichet du plan France Très Haut Débit, et de l’autre en cofinançant les raccordements les plus complexes.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Économie Mission 9 -->
 
 Le contexte économique et de marché actuel a généré en 2021 un besoin de financement sur le compte d’affectation spéciale des participations financières de l’État (CAS PFE), amené à réaliser des opérations pour un niveau de dépenses supérieur à la normale sans être en mesure de générer suffisamment de recettes de cessions pour couvrir les nouveaux besoins d’intervention identifiés par l’Agence des Participations de l’État pour l’exercice 2021. Pour pallier cette difficulté, il a été créé un programme dédié, le programme 367 « Financement des opérations patrimoniales envisagées en 2021 sur le compte d’affectation spéciale « Participations financières de l’État » (CAS PFE) doté de 2 000 M€ de crédits, permettant d’abonder le CAS PFE en recettes pour, d’une part financer des opérations déjà identifiées en début de gestion 2021, et d’autre part assurer le financement d’opérations nouvelles devant intervenir au cours de l’exercice 2021.
 
@@ -232,7 +229,6 @@ Pour mener à bien ses missions, la DGCCRF conduit un plan stratégique 2020 –
 - L'Arcep a intensifié les travaux de suivi des obligations de couverture fixe et mobile et le déploiement des outils d’information associés, les travaux concernant la qualité des réseaux en fibre optique, les attributions de fréquences, en particulier les appels à candidatures pour l’attribution des fréquences mobiles en Outre-mer, le contrôle des obligations issues du « New Deal » mobile, le suivi du déploiement de la 5G, la régulation par la donnée, le suivi du cycle d’analyse de marchés fixes et la fermeture du réseau cuivre, ainsi que les missions liées à la régulation postale et à l’aménagement postal du territoire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -261,7 +257,6 @@ En matière d’innovation, la Direction générale des entreprises (DGE) a men�
 La politique de soutien à l’innovation s’appuie également sur les pôles de compétitivité qui regroupent, dans une démarche partenariale, entreprises, centres de formation et organismes de recherche, sur des projets d’innovation afin d’aider les entreprises de leur territoire à acquérir une visibilité internationale et des positions clés sur les marchés concernés. Pour la phase IV (de 2019 à 2022), quarante-huit pôles ont été labellisés pour une durée de 4 ans et six autres pôles ont vu leur label confirmé après instruction en 2020 et 2021. À la suite de la décision du gouvernement en 2019 de régionaliser la politique des pôles de compétitivité, des conventions de transfert des crédits d’animation de 2021 entre l’État et chacune des régions ont été signées, l’État restant garant de la délivrance et de la qualité du label « pôles de compétitivité ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Économie Mission 11 -->
 
 ##### 4/ La consolidation de la réforme de l’accompagnement des entreprises à l’international
 
@@ -302,7 +297,6 @@ Le périmètre des entreprises analysées est le suivant :
 - Entreprises soutenues : ensemble des entreprises soutenues, une année T donnée, en garantie par Bpifrance, en excluant le fonds « création » dans la mesure où la méthodologie apparaît moins pertinente pour ces entreprises (impossibilité notamment de tenir compte de caractéristiques observables ex-ante quand la garantie est octroyée l’année de création, cf. infra). Sont exclues les entreprises dont la date de création est inconnue, les holdings et les sociétés civiles immobilières et les entreprises du secteur agricole ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 - Population de comparaison : échantillon d’entreprises non bénéficiaires de la garantie en T ayant des caractéristiques observables similaires aux entreprises soutenues (secteur, taille, âge, ratios financiers, croissance passée, soutiens préalables de Bpifrance …). Cet échantillon est reconstitué via des techniques d’appariement sur score de propension (appariement avec le plus proche voisin, avec remise).
 
@@ -339,7 +333,6 @@ En septembre 2021, la Banque mondiale a annoncé arrêter la publication du rapp
 La réalisation 2021 de l'indicateur n'est donc pas disponible.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Économie Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -389,7 +382,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- tableau id=p014-t212 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -445,7 +437,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Économie Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -516,7 +507,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 17 -->
 
@@ -525,7 +515,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 134 : Développement des entreprises et régulations
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement des entreprises et régulations Programme n° 134 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -552,7 +541,6 @@ Dans ce contexte encore fortement bouleversé, les trois axes stratégiques pér
 La pérennisation et le développement des petites et moyennes entreprises (PME) et des entreprises de taille intermédiaire (ETI), qui représentent une part importante du tissu productif français, ont constitué une priorité du Gouvernement dans le contexte économique fortement impacté par la crise sanitaire. Face aux difficultés de financement que rencontrent ces entreprises, Bpifrance a répondu aux défaillances du marché en facilitant l’accès au crédit des entreprises et en jouant un rôle contracylique. Outre l’accompagnement des PME, les financements et garanties accordés par Bpifrance ont permis de soutenir l’innovation et de contribuer au transfert de technologies.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Bilan stratégique Programme n° 134 19 -->
 
 En 2021, au-delà de son rôle de gestionnaire opérationnel des prêts garantis par l’État (PGE), Bpifrance a déployé une offre de crise significative en prêts garantis à destination des entreprises. Les crédits versés par le programme 363 « Compétitivité » de la mission « Plan de relance » ont permis à ce titre d’abonder son fonds de garantie et d’accroitre son activité (prêts verts, prêts croissance relance, fonds propres label relance, fonds relance État-région).
 
@@ -571,7 +559,6 @@ Afin de concrétiser leurs engagements, les filières ont été invitées par le
 Certaines entreprises industrielles ont, par ailleurs, bénéficié du dispositif de compensation des coûts indirects des quotas carbone. Cette mesure est destinée aux secteurs ou sous-secteurs considérés comme exposés à un risque significatif de délocalisation hors de l’Union européenne en raison des coûts des quotas, liés au système européen d’échange de quotas d’émission de gaz à effet de serre, répercutés sur les prix de l’électricité.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 Bilan stratégique PLR 2021 -->
 
 ##### 2. Soutenir les entreprises à l'exportation
 
@@ -596,7 +583,6 @@ La DGCCRF s’est fortement investie en 2021 sur les retraits et rappels de prod
 ##### L’Autorité de régulation des communications électroniques et des postes (ARCEP) et l’Autorité de la concurrence (AC) contribuent également au développement économique, en garantissant une concurrence saine entre les acteurs.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Bilan stratégique Programme n° 134 21 -->
 
 L’Autorité de la concurrence a poursuivi en 2021 ses actions de contrôle des pratiques anticoncurrentielles et d’expertise.
 
@@ -617,7 +603,6 @@ Dans le même temps, la régulation du marché de gros de la  télévision num�
 L’Arcep a également assuré ses missions nouvelles de contrôle de l’Agence nationale de la sécurité des systèmes d’information (ANSSI) et de régulation de la distribution de la presse. L’Arcep a préparé l’évolution du secteur en mettant notamment en œuvre le processus d’agrément des distributeurs de presse et en veillant au respect de leurs obligations.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 Bilan stratégique PLR 2021 -->
 
 Enfin, l’Arcep s’est saisie pleinement de l’enjeu de l’empreinte environnementale du numérique en renforçant son rôle d’expert neutre. Elle a ainsi enrichi la collecte de données environnementales auprès des opérateurs de communications électroniques, qui a notamment permis d’alimenter l’étude sur l’impact des pratiques commerciales de distribution sur le renouvellement des terminaux confiée par le Gouvernement à l’Arcep. L’Autorité a également travaillé aux voies et moyens de prise en compte des enjeux environnementaux dans les critères d’attribution des prochaines bandes de fréquence 26GHz.
 
@@ -640,7 +625,6 @@ Enfin, l’Arcep s’est saisie pleinement de l’enjeu de l’empreinte environ
 ##### INDICATEUR 3.2 : Taux de mise en conformité des opérateurs suite à une demande de l'administration
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -685,7 +669,6 @@ A partir de 2021, l’indicateur d’impact mesure le différentiel de taux de c
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -724,7 +707,6 @@ L’indicateur 1.1 affiche un écart de performance positif en faveur des entre
 On retrouve ces bons résultats à travers le taux de pérennité à 3 ans des entreprises aidées ( indicateur 1.2). Le taux de survie à trois ans des entreprises créées et soutenues par Bpifrance par le passé est de 5,8 points supérieur à celui des entreprises de comparaison, en hausse après 5,4 en 2019 et 5,6 en 2020.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Développement des entreprises et régulations Programme n° 134 25 -->
 
 #### OBJECTIF 2 – Améliorer l'efficacité du soutien public à l'internationalisation des entreprises
 
@@ -769,7 +751,6 @@ En 2020, l’indicateur avait été très dégradé et s’élevait à 26 168 
 En 2021, cet indicateur reste stable à 26 545 € alors que l’objectif initial était de ne pas dépasser 17 000 €. Toutefois, comme précisé supra, la cible avait été révisée au début de l’année pour tenir compte de la révision des objectifs du COM de l’agence et en excluant l’activité d’accompagnement sur des salons internationaux. Sur ce champ, l’objectif s’établissait ainsi à < 21 600 € par opération et a été atteint (21 335 €).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 3 – Assurer le fonctionnement loyal et sécurisé des marchés
 
@@ -816,7 +797,6 @@ Le niveau de l’indicateur 3.1 Taux de suite opérationnelle des enquêtes de p
 Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite à une demande de l'administration, l’atteinte de la cible témoigne du haut niveau de mise en conformité par les opérateurs économiques suite aux demandes adressées par l’administration pour remédier à un manquement en matière de protection économique ou de sécurité du consommateur. Des suites appropriées sont en outre mises en œuvre vis-à-vis du professionnel lorsque la contre-visite donne lieu à de nouveaux constats d'anomalies de la part de l'enquêteur de la DGCCRF.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 27 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -878,7 +858,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -910,7 +889,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 29 -->
 
 <!-- tableau id=p029-t290 pages=29 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -971,7 +949,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p030-t532 pages=30 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -984,7 +961,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 31 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1032,7 +1008,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p032-t136 pages=32 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -1064,7 +1039,6 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 33 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1156,10 +1130,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises et régulations Programme n° 134 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Développement des entreprises et régulations Programme n° 134 41 -->
 
 <!-- tableau id=p041-t149 pages=41 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -1193,7 +1165,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1242,7 +1213,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 43 -->
 
 Les amendements adoptés lors du débat parlementaire se sont traduits par une augmentation des crédits hors titre 2 du projet de loi de finances de 66 010 000 € en AE et en CP. Ce montant recouvre :
 
@@ -1277,7 +1247,6 @@ En crédits de titre 2 :
 - un virement sortant de 200 000 € en AE et en CP (CAS) vers le programme 305 « Stratégies économiques » destiné au financement de la sécurisation du CAS pensions de la direction générale du Trésor (décret de virement n° 20211508 du 19 novembre 2021).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 En crédits hors titre 2 :
 
@@ -1316,7 +1285,6 @@ En crédits hors titre 2 :
 Le programme a bénéficié de 21,63 M€ en AE et 61,24 M€ en CP de reports de crédits hors titre 2, dont 0,70 M€ en AE et 0,76 M€ en CP de reports de fonds de concours (arrêté du 3 février 2021) et 20,93  M€ et 60,48 M€ de crédits généraux (arrêté du 23 février 2021).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 45 -->
 
 ##### Lois de finances rectificatives
 
@@ -1364,7 +1332,6 @@ La réserve de précaution initiale hors titre 2 (12 819 294 € en AE et 12 94
 - dans le cadre du schéma de fin de gestion, le dégel de l’intégralité des crédits restants en réserve, soit 12 517 877 € en AE et 12 646 341 € en CP, pour assurer le financement des arbitrages de fin de gestion.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1402,7 +1369,6 @@ Les corrections techniques correspondent principalement aux promotions intercat�
 La structure des emplois du programme se caractérise en gestion par une prédominance des agents de catégorie A (64%), soit une hausse de 1% au regard de la répartition initiale des emplois et de la consommation 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 47 -->
 
 <!-- tableau id=p047-t149 pages=47 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1448,7 +1414,6 @@ Les primo-recrutements comprennent les concours externes et internes (dès lors 
 Le PAP 2021 prévoyait 463 entrées dont 232 primo-recrutements et 231 autres entrées. La différence entre la prévision et la réalisation s’explique principalement par les difficultés de recrutement liées aux conséquences de la crise sanitaire.L'instabilité des effectifs, la concurrence d'autres recruteurs sur des métiers rares ou en tension et une mobilité interne plus importante que prévue sont davantage marqués s'agissant des effectifs des autorités administratives indépendants et corps d'inspection rattachés au programme.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1504,7 +1469,6 @@ La rubrique « Autres » porte les effectifs suivants :
 La ligne « opérateurs » retrace les 19 ETPT mis à disposition auprès de l’opérateur Atout France.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 49 -->
 
 <!-- tableau id=p049-t136 pages=49 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1567,7 +1531,6 @@ Cet indicateur est présenté dans l'indicateur 3.3 du programme 218 « Conduit
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 L’écart de 10,83 M€ en HCAS entre la LFI et l’exécution est détaillée sous le tableau des éléments salariaux.
 
@@ -1611,7 +1574,6 @@ La consommation totale de crédits de titre 2 est quasiment stable par rapport �
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 51 -->
 
 L’exécution des crédits de titre 2 hors CAS Pensions du programme s’est élevée en 2021 à 275,02 M€, soit une exécution inférieure de 10,83 M€ à la LFI résultant d'une contraction d'écarts à la fois positifs et négatifs par rapport à la prévision et notamment :
 
@@ -1649,7 +1611,6 @@ Les coûts d’entrée et de sortie correspondent à la moyenne des coûts liés
 Les départs en retraite plus nombreux se traduisent par des coûts de sortie plus élevés que ceux constatés en 2020. À l'inverse, les coûts d'entrée sont moins élevés du fait des difficultés de recrutement rencontrées en cours d'année.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1670,7 +1631,6 @@ Les mesures catégorielles 2021 s'élèvent à 0,55 M€, hors CAS « Pensions
 L'action sociale ministérielle est portée par le secrétariat général du Ministère de l'Économie, des Finances et de la Relance. Les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques ».
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 53 -->
 
 <!-- tableau id=p053-t164 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1704,12 +1664,10 @@ L'action sociale ministérielle est portée par le secrétariat général du Min
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 Au 31 décembre 2021, les engagements non couverts par des CP s'élèvent à 81 674 808 € dont notamment 22,83 M€ relèvent des opérations du Commissariat aux communications électroniques de défense (CCED), 13,24  M€ du bail de l'ARCEP, 11,76 M€ du FISAC, 6,49 M€ du soutien à la production de masques, 5,55 M€ d'actions collectives centrales de la DGE, 4,40 M€ du bail de l'autorité de la concurrence, 3,49 M€ de la mission French Tech, 2,80 M€ du soutien/conseil en faveur des TPE/PME et 2,36 M€ du soutien en faveur de la filière automobile.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 55 -->
 
 ### Justification par action
 
@@ -1745,7 +1703,6 @@ Les écarts entre la LFI (243 498 592 € en AE et en CP) et l’exécution 202
 La sous-consommation des crédits s’élève à 81 626 412 € en AE et 94 877 659 € en CP et correspond principalement au report du versement de la dotation à La Poste au titre de sa mission d’aménagement du territoire (74  M€), qui sera versée en 2022 dès l’accord de la Commission européenne obtenu et d’une sous-consommation liée à la crise sanitaire pour les dispositifs concernant le Commissariat aux communications électroniques de défense et la Mission French Tech, impliquant un report de crédits sur la gestion 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 Mise en réserve :
 
@@ -1791,7 +1748,6 @@ Ces crédits correspondent principalement à des actions en faveur du numérique
 - une dépense du Commissariat aux communications électroniques de défense (363 179 € en AE et 45 720 € en CP).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 57 -->
 
 Les dépenses de fonctionnement intègrent également le versement des pénalités à la charge du programme 134 pour non-respect de l’obligation de nominations équilibrées dans l’encadrement supérieur de la fonction publique (172 174 € en AE et CP).
 
@@ -1830,7 +1786,6 @@ Des éléments de justification complémentaires figurent dans la partie « op�
 Cette dépense correspond à la dotation versée à l’agence nationale des fréquences (ANFR) d’un montant de 3 732 313 € en AE et en CP pour préparer les Jeux Olympiques et Paralympiques de Paris 2024 (investissements dans l’acquisition de matériels radioélectriques supplémentaires pour permettre un contrôle simultané sur un grand nombre de sites différents).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p058-t165 pages=58 -->
 - **Titre** : ACTION 07 – Développement international des entreprises et attractivité du territoire
@@ -1873,7 +1828,6 @@ En 2021, 46,4 M€ en AE et en CP ont été versés à Bpifrance Assurance Expo
 Par ailleurs, près de 0,06 M€ de dépenses au profit de Bpifrance Assurance Export ont concerné la refacturation de TVA non déductible.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 59 -->
 
 ##### Financement d’évènements concourant à l’internationalisation des entreprises françaises (0,4 M€ en AE et en CP)
 
@@ -1902,7 +1856,6 @@ La participation du ministère de l’économie, des finances et de la relance s
 Par ailleurs, le Premier ministre a confirmé en avril 2021 à son homologue japonais que la France participera à l’Exposition universelle d’Osaka-Kansaï en 2025. Une convention a été signée en décembre 2021 entre l'État et la COFREX pour la préparation de la participation française à l'exposition. Dans ce cadre, un montant de 0,96 M€ a été versé au titre de la contribution du programme 134 par le ministère de l'économie, des finances et de la relance.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D'INTERVENTION LIÉES A LA CRISE SANITAIRE ET AU PLAN DE RELANCE
 
@@ -1949,7 +1902,6 @@ Les crédits ouverts en LFI 2021 au titre du fonctionnement courant s’élevaie
 La contribution du CGE au fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPH-FP) n'a pas été requise en 2021.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 61 -->
 
 <!-- tableau id=p061-t178 pages=61 -->
 - **Titre** : ACTION 13 – Régulation des communications électroniques et des postes (ARCEP)
@@ -1992,7 +1944,6 @@ La dotation LFI 2021 au titre du fonctionnement courant s’élevait à 5,26 M�
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2030,7 +1981,6 @@ Les autorisations d'engagement prévues en LFI n'ont pas été consommées en 20
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 63 -->
 
 <!-- tableau id=p063-t118 pages=63 -->
 |  | AE | CP |
@@ -2083,7 +2033,6 @@ L’exécution de ce poste, qui regroupe les dépenses de fonctionnement courant
 L’évaluation de ce poste est conforme à son exécution.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 ##### Les frais de déplacements (0,15 M€ en AE et 0,14 M€ en CP)
 
@@ -2130,7 +2079,6 @@ Les écarts entre la LFI (436 953 839 € en AE et 442 073 839 € en CP) e
 - le transfert de crédits relatif à l'offre de service « Cloud NUBO » à destination du programme 156 « Gestion fiscale et financière de l'État et du secteur public local », d’un montant de 2 977 € en AE et en CP (décret n°2021-830 du 28 juin 2021) ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 65 -->
 
 - le transfert de crédits à destination du programme 216 "Conduite et pilotage des politiques de l’intérieur", d’un montant de 1 534 € en AE et en CP, pour l'acheminement des masques (décret n° 2021-1508 du 19/11/2021) ;
 
@@ -2180,7 +2128,6 @@ Mise en réserve :
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2215,7 +2162,6 @@ Le montant exécuté correspond principalement aux dépenses suivantes :
 \1. le remboursement de la rémunération de personnel mis à disposition (  388 173 € en AE et 55 881 € en CP). Les mises à disposition contre remboursement concernent cinq agents du CEA, un agent du CANSSM-CARMI Est, un agent INRIA et un agent du SDIS 52.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 67 -->
 
 \2. les dépenses de fonctionnement de la DGE en centrale et des services déconcentrés,  directions régionales de l'économie, de l'emploi, du travail et des solidarités (DREETS ) (1 273 564 € en AE et 882 741 € en CP). Ces dépenses concernent plus précisément :
 
@@ -2264,7 +2210,6 @@ Cette dépense correspond à la compensation des coûts indirects dus au systèm
 La consommation concerne la compensation des charges indirectes subies par les entreprises au titre de l’exercice 2020 (391 176 355 € en AE et en CP). L’agence des services de paiement, opérateur du dispositif a payé 326 dossiers.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 La sous exécution par rapport à la LFI (11,7 M€ en AE et en CP) est liée à une consommation électrique moindre que l’assiette théorique prise pour la budgétisation.
 
@@ -2311,7 +2256,6 @@ Cette dépense correspond au versement d’une subvention à l’Institut nation
 Une subvention a été versée à l’AFNOR qui exerce à la fois sa mission d’intérêt général de pilotage et de coordination du système français de normalisation, notamment dans les instances internationales, et sa mission d’élaboration de normes françaises. Par ailleurs, une subvention de 35 k€ lui a été versée au titre de la mesure « égalité femme-homme » afin de créer un document de référence normatif national, à ambition internationale, d’application volontaire, de type AFNOR-SPEC (6 125 185 € en AE et en CP).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 69 -->
 
 ##### Comité français d’accréditation (0,17 M€ en AE et en CP)
 
@@ -2351,7 +2295,6 @@ Cette dépense correspond au dispositif « soutien au conseil des ETI-TPE-PME 
 Les crédits inscrits sur l’action 24 conduite par la DGCCRF concernent l'activité des services à compétence nationale qui lui sont rattachés (service informatique, école nationale et service national d’enquêtes), les dépenses métiers des D(R)EETS et des DD(ETS)PP, ainsi que certaines dépenses de fonctionnement de l’administration centrale. Ils participent à la mise en œuvre des missions de régulation concurrentielle des marchés, protection économique du consommateur et sécurité du consommateur.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p070-t118 pages=70 -->
 |  | AE | CP |
@@ -2398,7 +2341,6 @@ Les dépenses de fonctionnement réalisées en 2021 se sont élevées à 6,1 M�
 - Les autres dépenses de titre 3 (1,79 M€ en AE et 1,96 M€ en CP) correspondent essentiellement aux crédits métiers alloués aux services centraux pour 0,75 M€ en AE et en CP, au service national des enquêtes pour 0,25 M€ en AE et 0,43 M€ en CP, ainsi qu'aux DREETS, DEETS et DDETS-PP pour 0,78 M€ en AE et 0,77 M€ en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 71 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -2439,7 +2381,6 @@ Ont été définies comme relevant du service d'intérêt économique général
 - l’activité de communication externe, à l’exclusion d’une activité commerciale de presse.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 Les subventions versées aux associations nationales ont représenté 40,5 % du montant total versé au mouvement consumériste. Le solde a été attribué aux associations locales, au centre européen de la consommation et à d’autres actions menées au plan local.
 
@@ -2484,7 +2425,6 @@ En 2021, le CREDOC a perçu une subvention de 0,28 M€ en AE et en CP.
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 73 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2509,7 +2449,6 @@ La dépense (10 900 000 € en AE et en CP) est intervenue à partir d’un t
 Les cirques animaliers et établissements apparentés ont fait l’objet de mesures de soutien exceptionnelles en 2020, du fait de leur fermeture administrative lors de la crise sanitaire. Le dispositif a été prolongé en 2021. Versées sur le fondement du décret n°2021-736 du 9 juin 2021, ces aides ont été financées par le reliquat des crédits ouverts en loi de finances rectificative n° 2020-473 du 25 avril 2020 (0,39 M€ en AE et 0,4 M€ en CP), complété par un transfert en gestion en provenance du programme 113 « Paysages, eau et biodiversité » (0,56 M€ en AE et en CP).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et régulations Programme n° 134 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2558,7 +2497,6 @@ Les cirques animaliers et établissements apparentés ont fait l’objet de mesu
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Justification au premier euro Programme n° 134 75 -->
 
 <!-- tableau id=p075-t136 pages=75 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2585,7 +2523,6 @@ Si Business France affiche (hors plan France Relance) un schéma d’emplois de 
 Un rehaussement temporaire du plafond d’emplois de 50 ETP pour mettre en œuvre le volet export de France Relance a par ailleurs été acté en LFI 2021. Si l’on prend en compte les ETP temporaires affectés à l’agence dans le cadre de la gestion du plan France Relance (27 ETP en 2020 et 48 ETP en 2021), Business France affiche en 2021 un schéma d’emplois total de +24 ETP en 2021.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -2626,7 +2563,6 @@ Le Contrat d’objectifs et de performance (COP) pour la période 2021-2024 a é
 - Axe 1 : Être le moteur d’une politique de planification du spectre ambitieuse pour défendre les intérêts français à l’international et assurer la coexistence des usages critiques du spectre au niveau national. Il s’agit pour l’ANFR d’être tout au long de la période une force de proposition et une instance d’expertise de référence pour répondre aux conflits d’usages croissants du spectre. Les choix en matière d’accès au spectre se complexifient en effet du fait de la multiplication rapide des technologies et de la diversification des usages de cette ressource. C’est à ce titre que l’ANFR va préparer et porter les positions françaises lors de la prochaine Conférence mondiale des radiocommunications 2023 (CMR-23) et qu’elle va garantir pendant toute la durée des JOP, et sur près de 40 sites, la disponibilité du spectre.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Opérateurs Programme n° 134 77 -->
 
 - Axe 2 : Moderniser la politique de contrôle du spectre et renforcer les moyens en matière d’exposition du public aux ondes. En accompagnement du déploiement de la 5G, l’Agence doit mieux prévenir et renforcer ses capacités d’agir contre des risques de brouillage en augmentation. Le nombre et la diversité croissants des dispositifs radioélectriques font de leur comptabilité électromagnétique un enjeu primordial. L’État et l’ANFR travailleront dans ce cadre à renforcer les pouvoirs d’enquêtes de ses agents dans le cas d’infraction au spectre. L’Agence va également poursuivre un ensemble d’actions visant à mettre en œuvre dès 2024 un dispositif pérenne de mesures de l’exposition du public aux ondes électromagnétiques. Enfin, l’ANFR consolidera son rôle d’expert neutre pour répondre aux interrogations des citoyens, en s’appuyant notamment sur le comité national de dialogue qui a été constitué auprès d’elle sur les niveaux d'exposition du public aux ondes.
 
@@ -2657,7 +2593,6 @@ Par ailleurs, 30 000 € lui ont été versés en 2021 au titre du plan de rel
 Enfin, une subvention de 75 M€ issu du programme 363 « Compétitivité » a été versée en une seule fois à l’ANFR en fin d’exercice 2021 au titre du Fonds d’innovation et transformation numérique (FITN) dans le cadre d’un projet numérique : « DINUM CIPIA - ciblage des inspections par l’intelligence artificielle ». En raison de son versement en toute fin d’exercice, ce montant sera inscrit en produits du compte de résultat pour 2022.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -2713,7 +2648,6 @@ Pour rappel, le compte financier 2021 fait état du budget « principal » de 
 Le budget annexe du fonds de réaménagement du spectre (FRS) est consolidé avec le budget principal dans les tableaux d’équilibre financier et de trésorerie.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Opérateurs Programme n° 134 79 -->
 
 <!-- tableau id=p079-t141 pages=79 -->
 - **Titre** : TRÉSORERIE
@@ -2765,7 +2699,6 @@ L’accroissement de la trésorerie par rapport au niveau 2020 (+ 17 041 k€)
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p080-t141 pages=80 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2829,7 +2762,6 @@ L’accroissement de la trésorerie par rapport au niveau 2020 (+ 17 041 k€)
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Opérateurs Programme n° 134 81 -->
 
 ##### AUTORISATIONS BUDGETAIRES
 
@@ -2864,7 +2796,6 @@ Concernant les recettes : Le taux de réalisation de la prévision est de 99,5�
 - Enfin, le financement de l’État fléché de +96 k€ provient du solde des subventions PIA des projets « Blockchain » et « FreqLab » versées à l’ANFR en toute fin d’année 2020 et titrées en recettes en 2021.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p082-t136 pages=82 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2909,7 +2840,6 @@ L’INPI est l’office français de propriété industrielle, chargé d’instr
 L’INPI s’est engagé dans un processus volontaire de certification des comptes à partir de 2012. Les états financiers sont certifiés sans réserve depuis 2015.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Opérateurs Programme n° 134 83 -->
 
 L’exécution 2021 intègre pour la première fois la débudgétisation des sommes perçues par l’établissement et reversées à l’Office européen des brevets ainsi qu’aux partenaires du Guichet unique. Cette débudgétisation rend difficile la comparaison avec les résultats des exercices antérieurs.
 
@@ -2939,7 +2869,6 @@ Le résultat comptable s’élève à 27,6 M€, avec un impact du plafonnement
 L’INPI est exclusivement financé par les redevances payées par les entreprises pour le dépôt et le maintien de leurs brevets d’invention ou autres titres de propriété industrielle, sans versement de subvention de l’État.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -2994,7 +2923,6 @@ Compte-tenu du plafonnement mis en place par la loi de finances pour 2021, la di
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Opérateurs Programme n° 134 85 -->
 
 La trésorerie de l’INPI diminue sur l’exercice de -7,6 M€ (-2,8 % par rapport à 2020) pour s’établir à 283 M€ au 31 décembre 2021. Il convient de préciser que cette trésorerie comprend les comptes clients dont le volume atteint 12,2 M€ à fin 2021.
 
@@ -3059,7 +2987,6 @@ Les disponibilités sont constituées essentiellement de fonds déposés au Tré
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p086-t141 pages=86 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3120,7 +3047,6 @@ Après ce reversement, le solde budgétaire s’établit à 5 M€. Il n’a do
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Opérateurs Programme n° 134 87 -->
 
 Au 31 décembre 2021, l’INPI compte 734 ETP.
 
@@ -3157,7 +3083,6 @@ Business France est au cœur de la réforme de l’internationalisation de l’�
 En 2021, dans un contexte international encore très perturbé, Business France a accompagné 7 893 PME-ETI dans leurs démarches de projection (dont 7 137 hors salons par rapport à un objectif révisé de 6 500). Comme en 2020, l’activité VIE a continué à être particulièrement affectée par la crise : 5 119 VIE sont partis en mission en 2021 (et 12 474 VIE ont été en mission sur l’année contre un objectif de 13 600 dans le COM révisé et contre un objectif du COM initial de 17 800). En effet, les moindres départs en mission en 2020 continuent de peser sur le nombre total de VIE en mission en 2021, auxquels s’ajoutent les moindres départs en 2021 (frontières restées fermées notamment aux États-Unis, au Royaume-Uni, en Chine, au Japon, en Australie). En revanche, l’activité «  attractivité » (invest) s’est avérée meilleure qu’escomptée en 2021 : le nombre de projets d’investissement étrangers détectés et communiqués au Comité d’orientation et de suivi des projets étrangers (COSPE) par l’agence s’élève à 1  826 (objectif annualisé à 1 600) ; le nombre de projets d’investissements étrangers aboutis détectés et accompagnés par Business France s’élève à 845 (objectif annualisé de l’agence de 530) pour un nombre d’emplois créés ou maintenus de 23 900 (soit 83 646 emplois depuis 2018 par rapport à un objectif cumulé de 69 670 tel que révisé en mars et 74 000 dans le COM initial).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p088-t188 pages=88 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3200,7 +3125,6 @@ En 2021, dans un contexte international encore très perturbé, Business France 
 En 2021, Business France a bénéficié de deux subventions : 87,6 M€ en provenance du programme 134, 4,7 M€ et en provenance du programme 112 « Impulsion et coordination de la politique d'aménagement du territoire ». Par ailleurs l'opérateur a reçu un transfert de 3,7 M€ (imputé à tort en SCSP) en provenance du programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l’aquaculture » au titre de la reprise des activités Sopexa/Adepta.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Opérateurs Programme n° 134 89 -->
 
 Les autres financements correspondent à des transferts pour le financement d’actions prévues dans le cadre de conventions conclues avec des ministères (telles que l’accompagnement à l’international des entreprises en Outre-Mer, l’action relative à la French Tech pour le programme 134, les actions de communication et études en direction de la filière agroalimentaire pour le programme 149).
 
@@ -3250,7 +3174,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p090-t175 pages=90 -->
 - **Titre** : TRÉSORERIE
@@ -3284,7 +3207,6 @@ La masse salariale du réseau à l’étranger diminue de 1,1 M€ : la baisse
 Hors indemnités des VIE, les dépenses de fonctionnement ont augmenté de 20 % en 2021 retrouvant ainsi 85 % du niveau d’avant crise (2019). Cette hausse traduit un effet de rattrapage par rapport à la moindre activité de l’année 2020  (notamment de frais de déplacements des agents à l’étranger).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Opérateurs Programme n° 134 91 -->
 
 <!-- tableau id=p091-t144 pages=91 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3347,7 +3269,6 @@ Hors indemnités des VIE, les dépenses de fonctionnement ont augmenté de 20 %
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et régulations Programme n° 134 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p092-t141 pages=92 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3410,7 +3331,6 @@ Fin 2021, le fonds de roulement s’élève à 131,1 M€.
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Développement des entreprises et régulations Opérateurs Programme n° 134 93 -->
 
 La cible d’ETPT sous plafond des LFI 2020 et 2021, respectivement de 1473 et 1503, est respectée pour les deux années (1428 et 1478 ETPT) ce qui traduit les efforts de rationalisation du réseau international de l’agence mis en œuvre conformément à son COM 2018-2022.
 
@@ -3423,7 +3343,6 @@ Concernant le hors plafond 2021, tel que prévu dans le budget initial 2021 de l
 # PROGRAMME 343 : Plan France Très haut débit
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Plan France Très haut débit Programme n° 343 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3448,7 +3367,6 @@ Le financement du Plan France Très haut débit (PFTHD) est assuré, d’une par
 Dans la zone d’initiative publique, la très grande majorité des projets de RIP ont déjà finalisé les procédures de mise en concurrence pour la construction et l’exploitation des réseaux FttH (délégations de service public et/ou marchés publics), faisant ainsi basculer le PFTHD dans sa phase de mise en œuvre opérationnelle et de production de lignes FttH sur tout le territoire. Les projets d’initiative publique sont accompagnés, instruits et suivis par l’Agence nationale de la cohésion des territoires (ANCT), en lien avec la Direction générale des entreprises (DGE).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Plan France Très haut débit Programme n° 343 97 -->
 
 Au 30 juin 2021, les résultats des déploiements filaires étaient satisfaisants, grâce à la mobilisation d’un mix de technologies comportant une part très majoritaire de fibre, et complété par des technologies hertziennes et satellitaires. Ces résultats permettent d’envisager la tenue de l’objectif de THD pour tous à fin 2022. Selon des données de l’Arcep, la part de locaux éligibles à un débit supérieur à 30 Mbit/s (THD) par le biais d’une technologie filaire (FttH, câble, DSL) est passée de 68 % (28 millions sur 41,9 millions de locaux) au 31 décembre 2020 à 74% (31 millions de locaux) au 30 juin 2021. La croissance du THD est portée par celle du FttH, dont la couverture est passée sur cette période de 58 % (24,2 millions de locaux) à 64% (27 millions de locaux). Au niveau national, 74% des locaux étaient éligibles au THD filaire au 30 juin 2021, dont 64% par le biais du FttH.
 
@@ -3463,7 +3381,6 @@ L’ensemble de ces actions permettent de s’inscrire pleinement dans l’objec
 ##### INDICATEUR 1.1 : Part des logements et locaux professionnels de la zone d'intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Plan France Très haut débit Programme n° 343 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3506,7 +3423,6 @@ Le calcul en année N du nombre de logements et locaux professionnels de la zone
 La part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit en 2022 s’obtient en divisant le nombre calculé ci-dessus par le nombre actuel de logements et locaux professionnels de la zone d’intervention des collectivités territoriales, soit 17,2 millions. Le nombre actuel de logements et locaux professionnels de la zone d’intervention des collectivités territoriales a été mis à jour notamment pour tenir compte des logements vacants.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Plan France Très haut débit Programme n° 343 99 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3529,7 +3445,6 @@ C'est pour cette raison que l’indicateur a évolué au cours de l’année 202
 Le nouvel indicateur « Nombre cumulé de locaux (foyers et entreprises) éligibles à la FttH au titre de l’année N dans la zone d’initiative publique France entière », intégré dans le projet annuel de performances pour 2022, reflète désormais la réalité du déploiement de la fibre optique sur le territoire en comptabilisant le nombre de locaux raccordables à la fibre optique dans les zones d’initiative publique. Les locaux éligibles au réseau FttH correspondent aux logements ou locaux à usage professionnel raccordables à un réseau de communications à très haut débit en fibre optique. Par ailleurs, ce nouvel indicateur est cohérent avec celui proposé dans le cadre du Plan de Relance et l’objectif de généralisation de la fibre optique à l’horizon 2025, en permettant de mesurer l’impact des mesures budgétaires sur le déploiement de la fibre optique en zone d’initiative publique. Ce nouvel indicateur porte comme le précédent sur l’état des déploiements dans la zone d’initiative publique bénéficiant de subventions publiques et ne couvre donc pas les déploiements dans la zone d’initiative privée. Les données sont consolidées par l’Arcep à partir de données collectées auprès des opérateurs (d’infrastructures ou commerciaux) au titre de la décision n° 2018-0170 de l’Autorité du 22 février 2018. Les données sont renseignées par l’Arcep sur une base trimestrielle, et ne sont disponibles qu’avec un délai de trois mois.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Plan France Très haut débit Programme n° 343 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3564,7 +3479,6 @@ Le nouvel indicateur « Nombre cumulé de locaux (foyers et entreprises) éligi
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Plan France Très haut débit Programme n° 343 101 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3605,7 +3519,6 @@ Le nouvel indicateur « Nombre cumulé de locaux (foyers et entreprises) éligi
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Plan France Très haut débit Programme n° 343 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3637,7 +3550,6 @@ Le nouvel indicateur « Nombre cumulé de locaux (foyers et entreprises) éligi
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Plan France Très haut débit Programme n° 343 103 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3664,7 +3576,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Plan France Très haut débit Programme n° 343 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -3709,7 +3620,6 @@ Les crédits LFI du programme 343 ont été en 2021 :
 L'intégralité des crédits mis en réserve en AE et CP ont été annulés par les lois de finances rectiificatifes de juillet et décembre 2021.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Plan France Très haut débit Programme n° 343 105 -->
 
 <!-- tableau id=p105-t136 pages=105 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3723,7 +3633,6 @@ L'intégralité des crédits mis en réserve en AE et CP ont été annulés par 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Plan France Très haut débit Programme n° 343 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p106-t164 pages=106 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3757,7 +3666,6 @@ L'intégralité des crédits mis en réserve en AE et CP ont été annulés par 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Plan France Très haut débit Programme n° 343 107 -->
 
 ### Justification par action
 
@@ -3795,7 +3703,6 @@ La totalité des crédits versée au titre des RIP depuis 2014, crédits budgét
 Au 31 décembre 2021 il restait 144 M€ de trésorerie à la Caisse des dépôts et consignations issus des versements du P343 en 2021 (435,5 M€), plusieurs demandes de versement étaient en cours de traitement à la fin de l’année, et n’ont pu être établies avant la clôture budgétaire.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Plan France Très haut débit Programme n° 343 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p108-t185 pages=108 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3814,7 +3721,6 @@ Au 31 décembre 2021 il restait 144 M€ de trésorerie à la Caisse des dépô
 # PROGRAMME 220 : Statistiques et études économiques
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Statistiques et études économiques Programme n° 220 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3849,7 +3755,6 @@ Le contrat définit trois grands projets stratégiques déclinés en six projets
 - Le programme Sirene 4 de modernisation de gestion du répertoire des entreprises et des établissements a réalisé en 2021 l’essentiel des développements nécessaires au traitement des créations d’unités légales. L es services d’accueil des déclarations et de vérification de la conformité ont été mis en production et le branchement de l’alimentation du répertoire Sirène sur le guichet unique est opérationnel pour les mandataires. L’Insee n’a toutefois reçu que très peu de déclarations par ce biais en 2021.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Statistiques et études économiques Bilan stratégique Programme n° 220 111 -->
 
 - Faire parler les chiffres et aller au-devant de tous les publics :
 
@@ -3876,7 +3781,6 @@ Les difficultés de la période n’ont pas interrompu les chantiers de transfor
 Par ailleurs, la progression vers une démarche de « données ouvertes » reste au centre de la stratégie de diffusion de l’Insee. Ainsi, l’Insee continue d’améliorer la mise à disposition des données Sirene via un portail « API Sirene » qui donne accès à la totalité des données Sirene, mises à jour quotidiennement. Les travaux d’utilisation des sources de données privées se poursuivent également avec l’exploitation des données de caisses, non plus seulement pour la construction de l’indice des prix, mais aussi pour la construction d’indices conjoncturels dans le commerce. Enfin, l'Insee a continué de moderniser sa diffusion et de l’adapter aux différents publics, avec notamment le lancement de l’application Insee mobile, l’exposition « 75 ans de statistiques vivantes » en partenariat avec la SNCF dans les principales gares du pays ou la création de la nouvelle bibliothèque numérique de la statistique publique.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Statistiques et études économiques Programme n° 220 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3893,7 +3797,6 @@ Par ailleurs, la progression vers une démarche de « données ouvertes » res
 ##### INDICATEUR 3.1 : Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Statistiques et études économiques Programme n° 220 113 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3937,7 +3840,6 @@ En 2021, l’élaboration du compte provisoire 2020 et le recalage des comptes t
 Malgré le contexte, la diffusion des différents indices économiques conjoncturels n’a souffert d’aucun retard en 2021. Cet objectif de strict respect des dates de publication reste la cible de l’année en cours d’exercice.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Statistiques et études économiques Programme n° 220 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF
 
@@ -3978,7 +3880,6 @@ Le pourcentage d'enquêtes auprès des entreprises (Insee ou SSM) utilisant le d
 Concernant le pourcentage de ménages interrogés à qui on propose le mode de collecte internet pour répondre à une des enquêtes pérennes de l’Insee, la cible fixée pour 2021 est atteinte, grâce à la montée en charge des enquêtes en multimode, au premier rang desquelles l’enquête Emploi qui a été refondue, dans le cadre d’un projet qui est arrivé à son terme en 2021. En 2021, 62 % des ménages interrogés à l’une ou l’autre des enquêtes pérennes de l’Insee ont eu la possibilité d’y répondre par internet.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Statistiques et études économiques Programme n° 220 115 -->
 
 #### OBJECTIF 3 – Faire parler les chiffres de l'Insee et aller au-devant de tous les publics
 
@@ -4011,7 +3912,6 @@ Dans un contexte de poursuite de la crise sanitaire, l’Insee s’est employé 
 Dans ce contexte, le pourcentage d'appréciations favorables s’établit en 2021 à 90 %, au-dessus de la cible de 86 %.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Statistiques et études économiques Programme n° 220 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -4058,7 +3958,6 @@ Dans ce contexte, le pourcentage d'appréciations favorables s’établit en 202
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Statistiques et études économiques Programme n° 220 117 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4123,7 +4022,6 @@ Dans ce contexte, le pourcentage d'appréciations favorables s’établit en 202
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Statistiques et études économiques Programme n° 220 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p118-t444 pages=118 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4157,7 +4055,6 @@ Dans ce contexte, le pourcentage d'appréciations favorables s’établit en 202
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Statistiques et études économiques Programme n° 220 119 -->
 
 <!-- tableau id=p119-t322 pages=119 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -4192,7 +4089,6 @@ Dans ce contexte, le pourcentage d'appréciations favorables s’établit en 202
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Statistiques et études économiques Programme n° 220 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p120-t136 pages=120 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -4242,7 +4138,6 @@ Dans ce contexte, le pourcentage d'appréciations favorables s’établit en 202
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Statistiques et études économiques Programme n° 220 121 -->
 
 <!-- tableau id=p121-t136 pages=121 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4253,7 +4148,6 @@ Dans ce contexte, le pourcentage d'appréciations favorables s’établit en 202
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -4286,7 +4180,6 @@ Les actions n° 01 « Infrastructures Statistiques et missions régaliennes »
 Comme pour l’année 2020, l’exécution budgétaire a fortement été perturbée par la crise sanitaire. La structure des dépenses marquée habituellement par un poids important des frais de déplacement ainsi que des dépenses liées à l’enquête de recensement a été sensiblement modifiée. Par ailleurs, les difficultés d’approvisionnement rencontrées par le secteur du bâtiment ont entraîné des retards importants dans la réalisation des travaux d’entretien immobilier et une sous-consommation des crédits de paiement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 123 -->
 
 <!-- tableau id=p123-t136 pages=123 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -4331,7 +4224,6 @@ TRANSFERTS ET VIREMENTS DE CRÉDITS
 - Décret n° 2021-1509 du 19 novembre 2021 portant transfert de 5 578 € en AE et CP hors titre 2 vers le programme 216 « conduite et pilotage des politiques de l’intérieur » pour participation à l’acheminement des masques de protection et de 60 468 € en titre 2 en provenance du programme 352 «innovation et transformation numériques».
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p124-t154 pages=124 -->
 - **Titre** : ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4368,7 +4260,6 @@ Le décret n° 2021-1620 du 10 décembre 2021 a annulé le reste de la réserve 
 Aucun mouvement de fongibilité asymétrique n’a eu lieu en 2021.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 125 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4406,7 +4297,6 @@ Le taux de consommation par rapport à la LFI-LFR 2021 se situe à 98,4 %. L’
 Entre 2020 et 2021, l'évolution de la consommation d'emplois à périmètre constant est de – 122,47 ETPT et traduit la mise en œuvre du schéma d'emplois 2021 à hauteur de - 75,08 ETPT, conjuguée à l’impact en année pleine du schéma d’emplois 2020 pour - 47,39 ETPT.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p126-t149 pages=126 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4457,7 +4347,6 @@ Le nombre de départs constatés en 2021 est supérieur aux prévisions de dépa
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 127 -->
 
 Les recrutements comprennent les concours externes ou internes (dès lors que les lauréats étaient extérieurs au programme), ainsi que les contrats, qu'ils soient supérieurs ou inférieurs à un an.
 
@@ -4506,7 +4395,6 @@ Les emplois en administration centrale, qui recouvrent les agents en poste à la
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 L’action n° 01 (« Infrastructures statistiques et missions régaliennes ») comporte 1 435,44 ETPT qui correspondent à 28,5 % de l’ensemble des ETPT du programme.
 
@@ -4556,7 +4444,6 @@ Effectifs gérés pour le programme Effectifs gérés pour un autre ministère
 [^5]: 5 267 537
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 129 -->
 
 Le ratio d’efficience de la gestion des ressources humaines comprend :
 
@@ -4626,7 +4513,6 @@ En 2021, la consommation des crédits de personnel progresse de 1,1 M€, soit 
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 L'exécution des crédits de titre 2 hors CAS « Pensions » du programme s'est élevée en 2021 à 267,8 M€, soit une exécution inférieure de 1,55 M€ à la prévision LFI, en raison notamment :
 
@@ -4657,7 +4543,6 @@ La variation de la dépense de l'indemnité exceptionnelle de compensation de la
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 17 agents de catégorie A+, 39 agents de catégorie A, 15 agents de catégorie B et 37 agents de catégorie C, soit un total de 108 agents, pour un montant total de 27 839,57 euros.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 131 -->
 
 <!-- tableau id=p131-t136 pages=131 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4698,7 +4583,6 @@ Les mesures catégorielles de 2021 s'élèvent à 1,0 M€, hors CAS « Pensio
 Cette enveloppe a permis de financer, au titre des mesures statutaires, la révision de la circulaire fixant les conditions d’emploi des enquêtrices et enquêteurs de l’Insee pour 0,2 M€, ainsi que la mise en œuvre de la dernière phase d’application des mesures issues du protocole d’accord relatif aux parcours professionnels, carrières et rémunérations (PPCR) à destination des personnels des catégories C de l’Insee pour une dépense de 0,1 M€.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 Au titre des mesures indemnitaires, l’exercice 2021 a vu la mise en place des opérations préparatoires au passage des agents de catégorie A+ au régime indemnitaire tenant compte des fonctions, des sujétions de l’expertise et de l’expérience professionnelle (RIFSEEP) pour un coût de 0,2 M€, ainsi que l'effet en année pleine du passage des agents de catégorie A à ce même RIFSEEP pour 0,5 M€.
 
@@ -4715,7 +4599,6 @@ Au titre des mesures indemnitaires, l’exercice 2021 a vu la mise en place des 
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, …) est portée par le secrétariat général des ministères économiques et financiers. Les principaux dispositifs, montants et bénéficiaires sont présentés dans la partie « JPE » du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques ».
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 133 -->
 
 <!-- tableau id=p133-t164 pages=133 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4749,12 +4632,10 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 En fin d’exercice 2021, le montant des engagements non couverts par des crédits de paiement s’élevait à 48,86 M€, en progression de 4,76 M€ par rapport à 2020 trouvant leur origine dans l'échéancier de renouvellement des baux d'occupation de locaux pour 0,3 M€, la défaillance d’un fournisseur d’électricité pour un montant d’AE de 1,9 M€, les nouveaux marchés informatiques pour 1 M€ en cours fin 2021 et enfin les nouveaux marchés avec l’UGAP (activités informatiques) pour 1,56 M€.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 135 -->
 
 ### Justification par action
 
@@ -4792,7 +4673,6 @@ Tous les ans, les populations légales sont authentifiées par décret à la fin
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 ##### TITRE 2 : DÉPENSES DE PERSONNEL
 
@@ -4833,7 +4713,6 @@ Les transferts aux collectivités territoriales concernent pour l’essentiel la
 Les transferts aux autres collectivités concernent des subventions à des organismes de statistiques internationaux
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 137 -->
 
 <!-- tableau id=p137-t180 pages=137 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Action régionale
@@ -4873,7 +4752,6 @@ Seuls les « acteurs publics en région » (APR) bénéficient d’un service s
 Au titre de cette action, 610,40 ETPT ont été consommés, répartis en 25,11 ETPT d’agents de catégorie A+, 270,33 ETPT d’agents de catégorie A, 284,18 ETPT d’agents de catégorie B et 31,22 ETPT d’agents de catégorie C. Par rapport au RAP 2020 (612,00 ETPT) les effectifs de l’action n° 06 diminuent de 1,17 ETPT, soit – 0,19 %, variation non significative.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT
 
@@ -4911,7 +4789,6 @@ Cette action nouvelle en 2021 résulte de la fusion des actions préexistantes "
 - les études sociales : en collaboration avec d’autres organismes d’étude l’Insee réalise des documents de synthèse sur les évolutions de la société française, la référence majeure sur ce point étant la publication annuelle France, portrait social.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 139 -->
 
 <!-- tableau id=p139-t172 pages=139 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4954,7 +4831,6 @@ Les dépenses de fonctionnement de cette action, soit 3,7 M€ en AE et 4,1 M�
 Les dépenses d’investissement concernent des dépenses informatiques liées à l’urbanisation, aux métiers et la cartographie des métiers.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Statistiques et études économiques Programme n° 220 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p140-t161 pages=140 -->
 - **Titre** : ACTION 09 – Pilotage, soutien et formation initiale
@@ -4995,7 +4871,6 @@ Cette action nouvelle en 2021 résulte de la fusion des actions préexistantes "
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Statistiques et études économiques Programme n° 220 141 -->
 
 ##### TITRE 2 : DÉPENSES DE PERSONNEL
 
@@ -5050,7 +4925,6 @@ Ces dépenses correspondent à des versements à des associations de restauratio
 # PROGRAMME 305 : Stratégies économiques
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Stratégies économiques Programme n° 305 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -5085,7 +4959,6 @@ Au niveau européen, participant déjà à des outils européens de relance tels
 Sur le plan international, le Trésor a poursuivi son rôle sur le soutien économique et financier dans le cadre des réunions du G20 et G7, du FMI ou de la Banque mondiale ou des banques multilatérales de développement. La première réunion des Suppléants du G20, représenté par les directeurs du Trésor et sous-gouverneurs de banque centrale, sous présidence indonésienne, s’est tenue les 9 et 10 décembre 2021 à Bali.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Stratégies économiques Programme n° 305 145 -->
 
 Les services économiques de la DG Trésor à l’étranger ont continué à participer à la gestion de crise, à effectuer des « veilles covid » sur un plan sanitaire et économique en analysant les plans de soutien et les politiques menées dans leur pays de résidence.
 
@@ -5112,7 +4985,6 @@ Avec le maintien du télétravail généralisé pendant les périodes de confine
 ##### INDICATEUR 3.2 : Efficience du traitement des dossiers de surendettement
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5156,7 +5028,6 @@ Prévision de croissance et d’inflation des instituts de conjoncture : Consens
 Mode de calcul : le tableau fait apparaître les écarts (en points de pourcentage) entre les prévisions de croissance du produit intérieur brut (PIB) et d’inflation effectuées par le Gouvernement d’une part, par les instituts de conjoncture d’autre part, et la réalisation constatée.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 147 -->
 
 #### INDICATEUR
 
@@ -5196,7 +5067,6 @@ La prévision de croissance du PIB pour 2021 du RESF 2021 était de +8,0 %. Fin
 Cette prévision de croissance était, à l’époque de la rédaction du RESF 2021, globalement en ligne avec les organisations internationales compte tenu de l’incertitude majeure qui prévalait à l’époque : la Commission européenne prévoyait +7,6 % et le FMI +7,3 % (l’OCDE était plus en-deçà, à +5,8 %). La prévision du Consensus des économistes s’établissait à +6,9 %. Cette prévision était à mettre en regard de la prévision de croissance pour 2020, qui était de −10 % dans le RESF 2021. Ainsi, le niveau d’activité prévu pour 2021 était de −2,7 pts inférieur à celui de 2019, très proche des −3,3 pts prévus par le Consensus des économistes. Le Haut Conseil des finances publiques (HCFP) avait alors qualifié la prévision du gouvernement du niveau d’activité atteint en 2021 de «  plausible », avec une prévision d’activité pour 2022 « prudente » et « volontariste » en 2021. Lors du RESF pour 2022, la prévision de croissance du gouvernement s’établissait à +6,0 % pour l’année 2021 et le HCFP a qualifié cette prévision de « prudente ».
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLR 2021 -->
 
 La prévision du RESF 2021 apparaît aujourd’hui supérieure à la croissance estimée pour 2021, du fait de la baisse plus limitée que prévu du PIB en 2020 (−8,0 % d’après les résultats de mai 2021). Ainsi, le niveau d’activité en 2021 serait finalement supérieur à celui prévu dans le RESF 2021 malgré une croissance pour 2021 sans doute inférieure à celle prévue dans le RESF 2021.
 
@@ -5237,7 +5107,6 @@ Dénominateur : nombre de demandes d’avis adressées par la représentation p
 Le résultat est exprimé en pourcentage.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 149 -->
 
 #### INDICATEUR
 
@@ -5284,7 +5153,6 @@ Cet indicateur, utilisé pour la première fois pour l’exercice 2021, évalue 
 L’analyse des réponses au questionnaire montre un taux de satisfaction de 88 %, ce qui reflète une animation de la communauté d’affaires locale jugée par cette dernière plus que satisfaisante, malgré un contexte sanitaire encore très contraint en 2021. La prévision de 70 % est atteinte et même largement dépassée.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Stratégies économiques Programme n° 305 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 3 – Assurer un traitement efficace du surendettement
 
@@ -5336,7 +5204,6 @@ Mode de calcul :
 - Nombre moyen de dossiers traités par agent : le numérateur est le nombre total de dossiers traités (nombre de dossiers ayant fait l’objet d’une décision marquant la fin de la procédure de traitement du dossier par la commission au cours des douze derniers mois) par an ; le dénominateur est le nombre d’équivalents annuels temps plein (EATP) affectés au traitement des dossiers de surendettement.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Stratégies économiques Programme n° 305 151 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -5353,7 +5220,6 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 .
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5396,7 +5262,6 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Stratégies économiques Programme n° 305 153 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5453,7 +5318,6 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p154-t408 pages=154 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5480,7 +5344,6 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Stratégies économiques Programme n° 305 155 -->
 
 <!-- tableau id=p155-t136 pages=155 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -5530,7 +5393,6 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégies économiques Programme n° 305 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p156-t136 pages=156 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -5551,7 +5413,6 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Stratégies économiques Programme n° 305 157 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5581,7 +5442,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fi
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -5626,7 +5486,6 @@ En fin de compte, les crédits ont été minorés de 3,425 M€ en AE et CP pa
 - une minoration de la brique budgétaire « Fonctionnement DG Trésor Centrale » de 0,36 M€ en AE et en CP, faisant passer cette brique de 3,36 M€ en PLF à 3 M€ en LFI 2021 ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 159 -->
 
 - une minoration de la brique budgétaire « Partenariats avec des organismes tiers » de 0,31 M€ en AE et en CP, faisant passer cette brique de 7,11 M€ en AE et 7,68 M€ en CP en PLF à 6,8 M€ en AE et 7,37 M€ en CP en LFI 2021 ;
 
@@ -5665,7 +5524,6 @@ Enfin, les crédits ouverts en LFI 2021 ont été modifiés par :
 - une annulation de crédits HT2 de 7,06 M€ en AE et de 7,14 M€ en CP par la loi de finances rectificative (LFR n° 2) n° 2021-1549 du 1er décembre 2021.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -5710,7 +5568,6 @@ En fin de gestion 2021, un dégel intégral de la réserve des crédits de T2 du
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 161 -->
 
 <!-- tableau id=p161-t152 pages=161 -->
 - **Unité** : (en ETPT)
@@ -5752,7 +5609,6 @@ Le nombre des départs à la retraite constatés (-29 ETP) est supérieur à la 
 Les primo-recrutements (194 ETP pour 200 prévus en PLF) ont concerné des agents de catégorie C (74 ETP, dont principalement des agents de droit local et des volontaires internationaux en administration), A+ (69 ETP) et A (45 ETP).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5805,7 +5661,6 @@ L'action 4 ouverte en 2021 sur le programme 305 ne consomme ni emplois, ni masse
 Par ailleurs, n’est pas retracé le transfert en gestion d’un emploi de catégorie A du programme 218 (DB) vers le programme 305 (DG Trésor) correspondant au décret de virement n° 2021-830 du 28 juin 2021 (cf supra).
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 163 -->
 
 <!-- tableau id=p163-t136 pages=163 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5855,7 +5710,6 @@ Au 31 décembre 2021, les effectifs hors plafond d’emplois recouvrent notammen
 Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les effectifs des réseaux régional et international de la partie « Réseau » de la DG Trésor. Les agents d’administration centrale sont inclus dans le ratio du programme 218 « Conduite et pilotage des politiques économique et financière ». Il convient de préciser que les personnels en charge de la gestion du réseau international et régional de la DG Trésor gèrent également les agents des corps directionnels (attachés et conseillers économiques) affectés à l’administration centrale de la DG Trésor (31) et de la DGE (3) et en disponibilité (11). Par ailleurs, la DG Trésor apporte un soutien à la gestion des ressources humaines des VIA et des ADL de l’EPIC Business France.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p164-t114 pages=164 -->
 | Effectifs inclus dans le plafond d'emplois › Intégralement gérés | Effectifs inclus dans le plafond d'emplois › Partiellemen t gérés (agents en détachemen t entrant, en MAD sortante et PNA) | Effectifs hors plafond d’emplois › Intégralemen t gérés (CLD, disponibilité, etc.) | Effectifs hors plafond d’emplois › Partiellemen t gérés (agents en détachemen t sortant et en MAD entrante) |
@@ -5892,7 +5746,6 @@ En 2021, la consommation totale des crédits de titre 2 (hors contribution au CA
 Le montant des prestations relatives aux allocations d’aide au retour à l’emploi (ARE) s’est élevé en 2021 à 469 245  €, pour 31 bénéficiaires (8 agents de catégorie A+ et 23 agents de catégorie A).
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 165 -->
 
 <!-- tableau id=p165-t149 pages=165 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5948,7 +5801,6 @@ La ligne « Autres » (-1,56 M€) de la rubrique « Débasage de dépenses a
 La ligne « Autres » (+0,61 M€) de la rubrique « Rebasage de dépenses au profil atypique » comprend principalement +1,28 M€ au titre des rappels sur exercice antérieur, -0,74 € au titre des rétablissements de crédits et +0,08 M€ au titre des indemnités de fin de fonctions versées aux ADL.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 La ligne « Autres » (-0,12 M€) de la rubrique « Autres variations des dépenses de personnel » comprend notamment - 1,45 M€ au titre de la variation du coût de l’indemnité de résidence à l’étranger (IRE), +0,45  M€ au titre de l'indemnitaire de l'Autorité de normes comptables (ANC), +0,15 M€ au titre de la rémunération des apprentis ainsi que divers ajustements.
 
@@ -6001,7 +5853,6 @@ Cette variation du coût de l’indemnité de résidence à l’étranger expliq
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 167 -->
 
 Les mesures catégorielles réalisées en 2021 s'élèvent à 0,22 M€, hors CAS « Pensions », soit une exécution inférieure de 0,11 M€ par rapport la prévision de 0,33 M€ inscrite en PLF 2021.
 
@@ -6016,7 +5867,6 @@ Cette variation s'explique principalement par deux raisons :
 Les dépenses d'action sociale (aide aux familles, logement, restauration, secours, etc.) sont portées par le programme 218 « Conduite et pilotage des politiques économique et financière » de la mission «  Gestion des finances publiques et des ressources humaines ». Les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE de ce programme dont le responsable est la secrétaire générale des ministères économiques et financiers.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p168-t164 pages=168 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6050,7 +5900,6 @@ Les dépenses d'action sociale (aide aux familles, logement, restauration, secou
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 169 -->
 
 Le montant des CP nécessaires à compter de 2022 pour couvrir les engagements non couverts au 31/12/2021 correspond principalement :
 
@@ -6067,7 +5916,6 @@ Le montant des CP nécessaires à compter de 2022 pour couvrir les engagements n
 - et pour 0,3 M€ à diverses factures pour l’AFT parvenues en fin d’année 2021.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -6114,7 +5962,6 @@ Les dépenses afférentes à cette action sont des dépenses de l’administrati
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 171 -->
 
 ##### Titre 3 - Dépenses de fonctionnement
 
@@ -6139,7 +5986,6 @@ Les contrats de performance entre l’État et les instituts d’émission ont �
 En 2021, les crédits consommés s’élevaient à 26,9 M€ en AE et en CP, soit un taux d’exécution des crédits ouverts en LFI de 100 %. Ils se répartissaient ainsi entre les deux instituts d’émission : 4,66 M€ au profit de l’IEDOM, principalement pour le traitement du surendettement, et 22,24 M€ au profit de I’IEOM pour les missions confiées par l’État.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 ##### Prestations intellectuelles réalisées pour le compte de l'APE (7,02 M€ en AE et 4,48 M€ en CP)
 
@@ -6172,7 +6018,6 @@ Ces dépenses recouvrent principalement les remboursements de mises à dispositi
 Les dépenses de l’Autorité des normes comptables (ANC), financées par voie d'un fonds de concours alimenté par des contributions volontaires de sociétés françaises, se sont établies en dépenses de titre 3 à 0,644 M€ en AE et à 0,632 M€ en CP et correspondent principalement à la cotisation annuelle à l’European Financial Reporting Advisory Group (0,35 M€ en AE et en CP), entité auprès de laquelle une cotisation exceptionnelle de 0,15 M€ en AE et CP a en sus été versée en 2021.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 173 -->
 
 ##### Titre 6 - Dépenses d'intervention
 
@@ -6218,7 +6063,6 @@ Constitué de 31 circonscriptions placées sous l’autorité des chefs des ser
 Ces services peuvent également être sollicités, en tant que de besoin, par les autres ministères et administrations ayant vocation à connaître de questions à caractère économique. Les services économiques exercent leur mission d’appui aux entreprises dans le respect des dispositions du décret relatif aux attributions de Business France, opérateur rattaché au programme 134 « Développement des entreprises et régulations », qu’ils peuvent représenter dans les pays où BF ne dispose pas de bureau, pour l’accomplissement de ses missions à l’étranger.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p174-t152 pages=174 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6264,7 +6108,6 @@ Les dépenses d’investissement de 35 143 € en AE et 35 673 € en CP co
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 175 -->
 
 Sous l’impulsion de la secrétaire d'État à l'Économie Sociale Solidaire (ESS) et Responsable (SE ESSR) placée en juillet 2020 auprès du ministre chargé de l'économie, l'action 04 du programme 305 créée en 2021 porte les crédits mobilisés par l’État sur les quatre axes suivants :
 
@@ -6310,7 +6153,6 @@ L’enveloppe initialement prévue de 300 k€ était dédiée à la dématéri
 Ces crédits sont dirigés vers trois catégories d’acteurs : « têtes de réseaux » nationales de l’ESS, avec lesquelles l’État entretien un dialogue ; organismes de réflexion et d’appui à la recherche académique ; opérateurs intervenant directement pour favoriser le développement d’entreprises de l’ESS, soit sous forme d’accompagnement entrepreneurial, soit sous forme d’aide à l’accès aux financements nécessaires à leur activité.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 2/ Soutien aux structures territoriales de l’ESS (32,9 M€ en AE et CP)
 
@@ -6347,14 +6189,12 @@ Dans ce cadre, les structures bénéficient d’un parcours d’accompagnement m
 La gestion de l’intégralité de ces crédits d’intervention est déléguée aux services déconcentrés auprès des DREETS qui attribuent, via des conventions, des subventions aux opérateurs des DLA locaux.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Stratégies économiques Programme n° 305 177 -->
 
 L’écart entre la programmation (10,4 M€ en AE et CP inscrits au PAP 2021) et l’exécution (12,3 M€ en AE et 12,7 M€ en CP) s’explique par la volonté du Secrétariat d’État à l’ESSR d’augmenter cette enveloppe de 2  M€ de manière pérenne compte tenu du nombre d’entreprises bénéficiaires et de la bonne performance du dispositif.
 
 L’écart d’exécution de 0,4 M€ entre les AE et le CP s’explique par le solde en 2021 de restes à payer sur les conventions conclues entre les DREETS et les opérateurs des DLA locaux au titre de l’année 2020.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Stratégies économiques Programme n° 305 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6378,7 +6218,6 @@ L’écart d’exécution de 0,4 M€ entre les AE et le CP s’explique par le
 # PROGRAMME 367 : Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de l'État »
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6401,7 +6240,6 @@ Par ailleurs, le solde du programme 367 restant disponible à fin 2021, soit 1 0
 Enfin, si le programme 367 ne relève pas du CAS PFE, s'gissant d'un programme du budget général, la nécessité d'articuler le rythme d’abondement du compte d'affectation spéciale «Participations financières de l’État » en recettes via le programme 367 avec la réalisation effective des opérations financières de nature patrimoniale qui nécessite de tels versements, justifie la désignation du Commissaire aux participations de l’État comme Responsable du programme 367.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de l'État » Présentation des crédits et des dépenses fiscales Programme n° 367 181 -->
 
 ## Présentation des crédits
 
@@ -6436,7 +6274,6 @@ Enfin, si le programme 367 ne relève pas du CAS PFE, s'gissant d'un programme d
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6471,7 +6308,6 @@ Enfin, si le programme 367 ne relève pas du CAS PFE, s'gissant d'un programme d
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de l'État » Présentation des crédits et des dépenses fiscales Programme n° 367 183 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6493,7 +6329,6 @@ Enfin, si le programme 367 ne relève pas du CAS PFE, s'gissant d'un programme d
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -6527,7 +6362,6 @@ Enfin, si le programme 367 ne relève pas du CAS PFE, s'gissant d'un programme d
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2021 Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de l'État » Justification au premier euro Programme n° 367 185 -->
 
 <!-- tableau id=p185-t164 pages=185 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6561,7 +6395,6 @@ Enfin, si le programme 367 ne relève pas du CAS PFE, s'gissant d'un programme d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de l'État » Programme n° 367 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 

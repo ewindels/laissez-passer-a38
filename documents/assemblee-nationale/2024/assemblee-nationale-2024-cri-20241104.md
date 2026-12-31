@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Année 2024. – No 86 A.N. (C.R.) ISSN 2493-2086 Mardi 5 novembre 2024 -->
 
 # ASSEMBLÉE NATIONALE
 
@@ -47,7 +46,6 @@ http://www.assemblee-nationale.fr
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: Année 2024. – No 86 [1] A.N. (C.R.) ISSN 2493-2086 Mardi 5 novembre 2024 -->
 
 # ASSEMBLÉE NATIONALE
 
@@ -66,7 +64,6 @@ http://www.assemblee-nationale.fr
 http://www.assemblee-nationale.fr
 
 <!-- p. 4 -->
-<!-- entete-page: 6342 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 ### SOMMAIRE
 
@@ -139,7 +136,6 @@ Sous-amendements nos 2376, 2381, 2369, 2373
 \2. Ordre du jour de la prochaine séance (p. 6368)
 
 <!-- p. 5 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6343 -->
 
 ### COMPTE RENDU INTÉGRAL
 
@@ -198,7 +194,6 @@ Monsieur le ministre chargé des comptes publics, je vous soumets une idée qui 
 Mme la présidente. La parole est à M. Philippe Vigier.
 
 <!-- p. 6 -->
-<!-- entete-page: 6344 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 M. Philippe Vigier. Je maintiens mon amendement, madame la ministre, parce que celui du Gouvernement qui vient juste après le mien prouve qu’il a bien conscience qu’il faut pousser plus loin la transparence afin d’aider les entre­ prises.
 
@@ -277,7 +272,6 @@ M. Thibault Bazin. Ce n’est pas vrai, vous ne pouvez pas écrire ça.
 M. Jean-François Coulomme. C’est vous qui le dites.
 
 <!-- p. 7 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6345 -->
 
 M. Thibault Bazin. Vous affirmez ensuite que « ces mêmes laboratoires n’investissent pas dans la recherche et dévelop­ pement ». Voulez-vous dire qu’aucun laboratoire n’investit dans la recherche et le développement, c’est votre message, sérieusement ?
 
@@ -344,7 +338,6 @@ M. Philippe Vigier. Nous avons rappelé les conséquences de la clause de sauveg
 Lors de votre audition en commission, madame la ministre, vous avez pris l’engagement qu’elle n’augmentera pas non plus en 2025. Cependant, le dossier de presse du
 
 <!-- p. 8 -->
-<!-- entete-page: 6346 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 PLFSS pour 2025 indique que la prévisibilité du montant de la clause de sauvegarde « suit la dynamique des deux précé­ dentes années ». Or le terme « dynamique » suggère plutôt une augmentation – j’aurais préféré celui de « stabilité ». D’autant que, hormis cette audition et ce dossier, rien ne figure dans le PLFSS à ce sujet – ce serait pourtant la moindre des choses que les parlementaires notamment dispo­ sent des informations nécessaires.
 
@@ -413,7 +406,6 @@ Mme la présidente. Quel est l’avis du Gouvernement ?
 Mme Geneviève Darrieussecq, ministre. La clause de sauve­ garde est un dispositif de régulation macroéconomique qui vise à contenir, en dernier ressort, la progression des dépenses de l’assurance maladie à un niveau « soutenable », quel que soit le type de médicament. L’épidémie de la covid étant terminée – ce virus suit désormais un schéma de contami­ nation classique, comme celui de la grippe et d’autres maladies virales, et ne constitue plus une pandémie –, nous incluons désormais dans le calcul de la clause de sauve­ garde les médicaments qui lui sont liés.
 
 <!-- p. 9 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6347 -->
 
 M. Sylvain Maillard. Très bien !
 
@@ -478,7 +470,6 @@ Mme la présidente. La parole est à M. Cyrille Isaac-Sibille, pour soutenir les
 M. Cyrille Isaac-Sibille. La santé est liée à ce que l’on respire, à ce que l’on boit et à ce que l’on mange.
 
 <!-- p. 10 -->
-<!-- entete-page: 6348 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 Les difficultés rencontrées par l’assurance maladie sont liées aux maladies chroniques dont la prévalence dans la popula­ tion augmente chaque année de 4 %. Leur croissance est bien supérieure à celle de l’Ondam. C’est pour cela que notre système est en danger.
 
@@ -557,7 +548,6 @@ Mme Joëlle Mélin. …alors que la stratégie farm to fork – « de la ferme �
 Mme la présidente. La parole est à M. Jean-François Rousset.
 
 <!-- p. 11 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6349 -->
 
 M. Jean-François Rousset. Si le nutri-score est intéressant pour les produits industriels ultratransformés – ce que j’estime être de la malbouffe –, il rencontre des limites relativement aux produits locaux. Des AOP – appellations d’origine protégée – et des AOC – appellations d’origine contrôlée –, des produits de terroir, dans tous les départe­ ments, ont des cahiers des charges très précis. Certaines de ces appellations ont plus de cent ans – on va fêter en 2025 la plus ancienne des AOP. Ces produits bénéficient des circuits courts. Ils ont, depuis des siècles, fait la preuve de leur qualité et montré qu’ils sont nécessaires à une bonne alimen­ tation.
 
@@ -624,7 +614,6 @@ Madame Mélin, je suis surpris que vous invoquiez l’Europe pour rejeter ces pr
 Mme Ayda Hadizadeh. Pourquoi êtes-vous contre la trans­ parence ?
 
 <!-- p. 12 -->
-<!-- entete-page: 6350 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 M. Philippe Vigier. Je pensais que vous plaidiez pour la liberté vis-à-vis de l’Union européenne. Alors, on s’en fiche ! Soyons Français,…
 
@@ -701,7 +690,6 @@ M. Michaël Taverne. Ce sont des amendements totalement farfelus. Vous créez un
 En outre, vous risquez de mettre à mal un tissu écono­ mique local, qui crée de l’emploi et investit dans nos terri­ toires. Il existe de petites brasseries artisanales dans toutes nos circonscriptions. Ainsi, chez moi, tout le monde connaît la Jenlain, ou les bières artisanales produites à Maroilles.
 
 <!-- p. 13 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6351 -->
 
 M. Ugo Bernalicis. Ce n’est pas une petite brasserie, Jenlain !
 
@@ -782,7 +770,6 @@ M. Thierry Sother. En moyenne, à 8 ans, un enfant aura déjà ingéré plus de 
 C’est pourquoi notre collègue Jérôme Guedj propose de faire passer de seize à deux le nombre de paliers de taxation des boissons sucrées. Pourquoi ? Tout simplement pour inciter très fortement les industriels à revoir les formules de leurs boissons s’ils veulent bénéficier d’une moindre taxation.
 
 <!-- p. 14 -->
-<!-- entete-page: 6352 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 La taxe britannique, calquée sur ce modèle, a entraîné une chute de près de 40 % de la production de boissons dépas­ sant 5 grammes de sucre. L’efficacité de la mesure n’est donc plus à prouver. La seule question qui reste posée est donc la suivante : la représentation nationale française prend-elle suffisamment au sérieux ce problème de sucre dans l’alimen­ tation de nos jeunes ? (M. Jérôme Guedj applaudit.)
 
@@ -835,7 +822,6 @@ Sur l’amendement de M. Maillot, je partage l’avis du rapporteur général.
 Mme la présidente. La parole est à Mme Estelle Youssouffa.
 
 <!-- p. 15 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6353 -->
 
 Mme Estelle Youssouffa. Je soutiens cette série d’amende­ ments extrêmement importants, comme l’a souligné le collègue Maillot, pour les territoires ultramarins. Le taux de diabète est souvent deux fois plus élevé dans les territoires d’outre-mer que dans l’Hexagone. C’est une conséquence de la quantité de sucre consommé : l’industrie agroalimentaire utilise les outre-mer pour vendre ses produits de dégagement, dont la qualité nutritionnelle est moindre que les produits traditionnels car ils sont beaucoup plus riches en gras et en sucre. J’appelle l’attention du Gouvernement et de l’ensemble de mes collègues sur ces questions alimentaires qui deviennent des questions de santé publique. Ces amende­ ments nous encouragent à approfondir nos travaux.
 
@@ -906,7 +892,6 @@ Par ce sous-amendement, Marc Fesneau et moi souhaitons accomplir deux choses.
 Il faut d’abord tordre le cou à des idées reçues – on nous a dit que tout pouvait être considéré comme ultratransformé, ce qui n’est pas le cas. Nous demandons l’ouverture d’un cycle de concertation avec l’industrie agroalimentaire pour que nous établissions précisément, en fonction des procédés de fabrication, ce qui relève de cette catégorie. Ainsi les choses seront claires et chacun pourra assumer ses responsa­ bilités.
 
 <!-- p. 16 -->
-<!-- entete-page: 6354 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 Nous souhaitons aussi nous donner du temps en fixant l’entrée en application de la mesure au 1er janvier 2027. Chacun sera tenu par une obligation de résultat : la concer­ tation doit déboucher sur une définition. Il nous faut embar­ quer tout le monde, avec un unique objectif – l’amélioration de la santé publique. Ce sous-amendement rend possible l’adoption de l’amendement indispensable de notre collègue Isaac-Sibille, qu’il défend depuis de longues années. La concertation permettra d’éviter d’éventuelles conséquences néfastes et de cibler ceux qui ne suivent pas les bons procédés.
 
@@ -961,7 +946,6 @@ M. Erwan Balanant. Exactement !
 M. Jérôme Guedj. Cyrille Isaac-Sibille a rappelé que son principe était l’aboutissement d’un rapport de la commission des affaires sociales lancé dans le cadre de la mission d’évalua­ tion et de contrôle des lois de financement de la sécurité sociale (Mecss) et du Printemps social de l’évaluation. Nous travaillons en bonne intelligence au sein de la commission des affaires sociales, le rapporteur général ayant lui-même déposé un sous-amendement. Nous obtenons un avis favorable du Gouvernement. Nous parvenons à un consensus sur l’amélio­ ration de la taxe soda. Et l’Assemblée finit par la rejeter – encore une fois, c’est très regrettable.
 
 <!-- p. 17 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6355 -->
 
 C’est pourquoi j’espère qu’en ce qui concerne le sucre ajouté dans les produits ultratransformés de l’industrie agroa­ limentaire, nous aurons l’intelligence collective d’envoyer un signal fort.
 
@@ -1026,7 +1010,6 @@ M. Jérôme Guedj. Très bien !
 Mme la présidente. La parole est à Mme Olivia Grégoire.
 
 <!-- p. 18 -->
-<!-- entete-page: 6356 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 Mme Olivia Grégoire. Pardonnez-moi de mettre les pieds dans le plat – dont j’ignore s’il sera sucré ou salé. Vous l’avez tous dit : le coût social des maladies causées par les sucres ajoutés est très lourd, plus de 10 milliards d’euros, le ministre Valletoux vient de le rappeler. Reste que je suis un peu étonnée, et je dois le partager avec la représentation natio­ nale. Ayant eu l’honneur d’avoir été à la fois aux côtés des entreprises pendant trois ans mais aussi ministre de la consommation, j’ai lu les amendements en discussion avec attention.
 
@@ -1109,7 +1092,6 @@ Cet amendement nous permettrait de nous rattraper sur les aliments, et je pense 
 Mme la présidente. La parole est à M. Philippe Gosselin.
 
 <!-- p. 19 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6357 -->
 
 M. Philippe Gosselin. Nous partageons tous l’inquiétude en matière de santé publique causée par le sucre et sa surabon­ dance dans un certain nombre de produits transformés. Il n’y a pas de discussion sur le sujet. Malgré les points de vue divergents, les objectifs convergent.
 
@@ -1184,7 +1166,6 @@ J’évoquerai quant à moi ses effets sur les dents, parce que les soins de la 
 M. Gabriel Attal. Cela n’a pas de rapport !
 
 <!-- p. 20 -->
-<!-- entete-page: 6358 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 Mme Sandrine Rousseau. La consommation de sucre étant fortement corrélée à la condition sociale, ce sont les popula­ tions les plus précaires qui sont les plus touchées.
 
@@ -1253,7 +1234,6 @@ M. Aurélien Rousseau. Eh oui !
 M. Frédéric Valletoux, président de la commission des affaires sociales. Comme le rapporteur général, je vous invite à lire la presse : ce matin, elle se fait l’écho de la méta-analyse de 400 études internationales sur la politique de lutte contre le tabagisme. On entend souvent dire qu’une hausse du prix du tabac n’empêche pas sa consommation, mais cette méta-analyse démontre le contraire. Elle n’est pas le seul levier à actionner, mais nous aurions tort de nous priver de cet outil, dont l’efficacité est maintenant avérée : augmenter de 10 % le prix du tabac, c’est diminuer de 4 % sa consommation. C’est la première fois qu’une telle méta-analyse est réalisée, et sa lecture vaut le coup.
 
 <!-- p. 21 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6359 -->
 
 Mme la présidente. Je mets aux voix le sous-amendement no 2426.
 
@@ -1328,7 +1308,6 @@ Le seuil de 16,6 milligrammes par sachet doit également permettre de répondre 
 Soutenant les dispositions complémentaires prévues par l’amendement auquel il se rapporte, le sous-amendement tend à limiter la distribution des substituts au tabac aux réseaux de buralistes et aux lieux de vente spécialisés. Une telle disposition doit permettre d’interdire aux mineurs l’accès à ces produits.
 
 <!-- p. 22 -->
-<!-- entete-page: 6360 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 Le rapport de l’Anses met également en évidence 108 cas d’intoxication liés à l’ingestion de perles et de billets de nicotine, produits qui prennent souvent l’aspect de bonbons et qui sont rendus désirables par un marketing ciblant les jeunes. Comme la ministre de la santé, nous proposons donc l’interdiction totale de la fabrication, de la vente et de la distribution de tels substituts.
 
@@ -1377,7 +1356,6 @@ Mme la présidente. La parole est à M. le ministre.
 M. Laurent Saint-Martin, ministre. Vous dites, monsieur de Courson, qu’il vaut mieux encadrer et fiscaliser qu’interdire, mais tout dépend de ce dont on parle ! Nous avons tout de même le pouvoir de décider ce qui est légal et ce qui ne l’est pas. L’idée selon laquelle il vaudrait mieux légaliser, réguler et taxer qu’interdire ne peut pas être érigée en règle générale
 
 <!-- p. 23 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6361 -->
 
 - pas plus que l’idée qu’il faudrait tout interdire. (Mme Ségolène Amiot et M. Antoine Léaument applaudissent.) C’est pourquoi il importe de débattre.
 
@@ -1438,7 +1416,6 @@ L’augmentation des prix a des effets sur la consommation, je ne le nie pas, ma
 J’aimerais profiter de votre présence au banc, monsieur le ministre des comptes publics, pour appeler votre attention sur un point précis. Je suis député de la Lorraine, région frontalière du Luxembourg. Durant le confinement, les achats de cigarettes chez les buralistes ont augmenté de 40 % ; avec le déconfinement, on est revenu du jour au lendemain au niveau habituel. Cela donne une idée de l’importance des achats qui se font de l’autre côté de la frontière. Quand on augmente les prix en France, on voit aussitôt une augmentation de la contrebande, des trafics et des contrefaçons, si bien que les gens achètent parfois des produits encore plus mauvais pour la santé.
 
 <!-- p. 24 -->
-<!-- entete-page: 6362 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 La fiscalité n’a toujours pas été harmonisée au niveau européen. Votre nomination est récente, mais avez-vous déjà participé à des travaux en vue de cette harmonisation ? Quelles sont les perspectives ? Les territoires transfrontaliers ont vraiment des problèmes spécifiques, qu’il convient de régler.
 
@@ -1481,7 +1458,6 @@ Avec l’ancienne députée Zivka Park, nous avions effectué une mission d’in
 Mme la présidente. La parole est à M. Philippe Juvin.
 
 <!-- p. 25 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6363 -->
 
 M. Philippe Juvin. En réalité, il faut dire que nous avons quasiment tous raison. Premièrement, l’augmentation du prix du tabac diminue la consommation. Deuxièmement, il est vrai qu’elle accroît le commerce transfrontalier. Si nous regardons la carte de France, nous constatons que, en proportion, le recul du volume de tabac vendu chez les buralistes depuis 2017 demeure plus important dans les départements frontaliers que dans les départements qui ne le sont pas.
 
@@ -1516,7 +1492,6 @@ Nous reparlerons donc de ce sujet, qui sera certainement mis à l’ordre du jou
 Mme la présidente. La parole est à M. le ministre.
 
 <!-- p. 26 -->
-<!-- entete-page: 6364 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 M. Laurent Saint-Martin, ministre. Je suis heureux de m’exprimer après le président de la commission, car la solution principale aux problèmes abordés précédemment est là, dans l’harmonisation européenne.
 
@@ -1569,7 +1544,6 @@ M. Jean-François Rousset. Le 4 octobre 2024, lors d’une réunion sur notre sy
 L’amendement propose une taxe comportementale visant la publicité des aliments sucrés, afin de limiter leur consom­ mation, notamment par les plus jeunes, très sensibles à la publicité. Cette taxe limiterait ponctuellement l’accès aux aliments sucrés, ce qui ne doit pas empêcher que, dans les mois à venir, la prévention devienne un sujet de santé publique organisé et coordonné. Le tabac, l’alcool, les drogues et le sucre préoccupent nos concitoyens.
 
 <!-- p. 27 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6365 -->
 
 Mme la présidente. Quel est l’avis de la commission ?
 
@@ -1648,7 +1622,6 @@ M. Cyrille Isaac-Sibille. Les Insoumis ne l’ont pas votée !
 Mme Danielle Simonnet. …en raison du surcoût lié à la taxe, les industriels anglais ont diminué la part de sucre dans les sodas. De la même manière, en ce qui concerne la publi­ cité, l’effet recherché n’est pas une hausse du coût pour le consommateur, même si c’est un risque, mais l’abandon de la publicité par les industriels.
 
 <!-- p. 28 -->
-<!-- entete-page: 6366 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 Cela étant dit, l’amendement no 1737 que défendra Sabrina Sebaihi me semble plus pertinent que ceux-ci, car il s’appuie sur le nutri-score, désormais obligatoire.
 
@@ -1717,7 +1690,6 @@ La parole est à M. Jérôme Guedj, pour soutenir l’amende­ ment no 198.
 M. Jérôme Guedj. Ces amendements visent à répondre à certaines des objections de la ministre et à promouvoir le nutri-score, dont tout le monde souligne la nécessité.
 
 <!-- p. 29 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 6367 -->
 
 L’amendement no 198 tend à obliger les industriels qui ne mentionnent pas le nutri-score sur leurs publicités à verser une contribution dont le produit sera fléché vers la Caisse nationale d’assurance maladie.
 
@@ -1772,7 +1744,6 @@ Mme la présidente. La parole est à M. Thibault Bazin, pour soutenir le sous-am
 M. Thibault Bazin. Ce débat me rappelle le débat sur le dispositif TODE, l’exonération de cotisations patronales pour l’emploi de travailleurs occasionnels demandeurs d’emploi, où chacun défend son fruit –  moi, en Lorraine, c’est la mirabelle. Vous avez évoqué le camembert, mais la moitié du munster français est produit dans ma circonscrip­ tion, bien qu’il soit parfois affiné ailleurs.
 
 <!-- p. 30 -->
-<!-- entete-page: 6368 ASSEMBLÉE NATIONALE – 1re SÉANCE DU 4 NOVEMBRE 2024 -->
 
 On le voit, des publicités valorisent nos produits locaux. Des politiques publiques, notamment agricoles, visent à favoriser les produits de qualité, respectant des cahiers des charges comportant des normes environnementales plus vertueuses.
 

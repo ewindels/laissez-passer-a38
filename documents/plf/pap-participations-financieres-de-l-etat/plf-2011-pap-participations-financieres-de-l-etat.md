@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -85,7 +84,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Participations financières de l’État Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -112,7 +110,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 :
 - article 48 : création du compte-mission intitulé « Participations financières de l’État ».
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PLF 2011 -->
 
 Objet : Ce compte d’affectation spéciale retrace :
 
@@ -125,7 +122,6 @@ a) tout produit des cessions par l’État de titres, parts ou droits de sociét
 a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les dotations au Fonds de réserve pour les retraites ; c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; d) les achats et souscriptions de titres, parts ou droits de sociétés ; e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux b) et au c) du 2° (dépenses).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Participations financières de l’État 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -145,7 +141,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2011 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -166,14 +161,12 @@ Justification des recettes prévues pour 2011 : Ligne n° 01 : La prévision pre
 Ligne n° 02 : Aucun reversement de produits résultant des cessions de titres, parts et droits de sociétés détenus indirectement par l’État n’est prévu pour 2011 à la date de l’élaboration du PAP 2011. Ligne n° 03 : A la date de l’élaboration du PAP 2011, seules ont été identifiées au titre du reversement de dotations en capital et de produits de réduction de capital ou de liquidation les opérations relatives à la remontée de trésorerie de l’ERAP dans le cadre de la liquidation de la société et l’arrivée à échéance de plusieurs garanties importantes détenues par la SGGP (société de défaisance du GAN) pour 80 M€. Ligne n° 04 : Cette ligne couvre les remboursements en principal des avances d’actionnaire. Les intérêts sur avances d’actionnaire sont depuis l’exercice budgétaire 2009 comptabilisés sur le budget général de l’État. A la date de l’élaboration du PAP 2011, il est envisagé que l’EPIC EMC procède en 2011 au remboursement de sa dette envers l’État, se traduisant par une recette de 70 M€ en 2011 sur le CAS PFE.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Participations financières de l’État 11 -->
 
 Ligne n° 05 : Cette ligne couvre les retours sur investissement pour l’État de plusieurs fonds de capital risque (fonds de câblage Internet, fonds de co-investissement pour les jeunes entreprises, fonds de promotion pour le capital risque 2000, fonds public pour le capital risque, fonds de fonds technologique 3) pour 20 M€. Ce montant est indicatif dans la mesure où les recettes afférentes dépendent des décisions prises par les gestionnaires des fonds en fonction des opportunités de réalisation de cessions de participations.
 
 Les recettes du compte ne font pas l’objet d’une affectation entre les deux programmes (731 et 732) qui composent la mission.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -192,7 +185,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 RÉCAPITULATION DES CRÉDITS Mission Participations financières de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -211,7 +203,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 # PROGRAMME 731
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2011 Opérations en capital intéressant les participations financières de l’État Programme n° 731 15 -->
 
 ### PROGRAMME 731
 
@@ -228,7 +219,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -265,7 +255,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 ### INDICATEUR 2.2 Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -298,7 +287,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -329,7 +317,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -344,7 +331,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -371,7 +357,6 @@ Action n°04 (1,00%)
 Action n°05 (10,00%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 Opérations en capital intéressant les participations financières de l’État PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 731 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -406,7 +391,6 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -449,7 +433,6 @@ Seules les opérations qui impliquent, en contrepartie au bilan de l’État, la
 L’État doit se comporter comme un investisseur avisé et espérer un retour futur sur son investissement, qu’il s’agisse d’une augmentation de la valeur de son actif, des dividendes ou des intérêts rémunérant la mise à disposition de ressources et/ou la prise de risques.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 Opérations en capital intéressant les participations financières de l’État PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 731 23 -->
 
 Les dotations aux fonds publics de capital risque sont une illustration de ce type d’investissement de nature patrimoniale.
 
@@ -476,7 +459,6 @@ Les opérations pouvant donner lieu à de tels frais ou commissions sont :
 - les achats ou souscriptions de titres, de parts ou droits de sociétés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -495,7 +477,6 @@ En termes financiers, la variable clef pour un investisseur est l’évolution d
 - le taux de distribution des dividendes rapporte le montant global des dividendes perçus par l’État au résultat net combiné. Le montant des dividendes perçus par l’État sur un exercice budgétaire donné est également présenté. Après une amélioration continue des indicateurs issus des comptes combinés depuis 2005, et comme cela avait été anticipé dans le PAP 2009, cette tendance s’est inversée depuis l’exercice comptable 2008, marqué par des évolutions significatives de périmètre liées en partie à la fusion GDF Suez et aux mesures prises par le Gouvernement pour faire face à la crise (FSI, SPPE), par une dégradation de la rentabilité opérationnelle et financière, ainsi que par la reprise de l’endettement. Il ressort des comptes combinés 2009 que la crise financière a eu sur cet exercice des effets limités sur l’activité opérationnelle des entités comptabilisées par intégration globale et sur les actifs financiers de l’ensemble des entités du périmètre, avec des impacts d’ampleur différentes selon les secteurs. Des explications détaillées sont fournies au lecteur pour chaque indicateur. Par ailleurs, les indicateurs présentés sont déclinés par grands secteurs d’activité. La comparaison des résultats prévus et réalisés avec ceux de l’ensemble des entreprises françaises de ces mêmes secteurs apparaît néanmoins difficile, faute d’une normalisation de ces indicateurs et étant donné la spécificité des participations de l’État dans plusieurs de ces secteurs (énergie, défense). Pour ces raisons, cette comparaison n’est pas effectuée.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
 ### INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés
 
@@ -544,7 +525,6 @@ Les secteurs sont définis comme suit :
 [^1]: 1 Redéfinition de la méthode de calcul des capitaux employés en 2009, intégrant les écarts d’acquisition, les autres actifs non courants, le portefeuille de titre de l’activité bancaire, les avantages aux personnels et les impôts différés passifs. Les fonds de caducité ont été par ailleurs retirés du calcul.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 - Infrastructures de Transport : Entités comptabilisées par intégration globale : ADP, Aéroports de province (Bordeaux, Lyon, Nice, Toulouse et Montpellier), ATMB, SFTRF, CNA, Grands Ports Maritimes (du Havre, de Rouen, de Bordeaux, de Nantes, de Dunkerque, de Marseille), Ports autonomes (de Paris, de la Guadeloupe et de La Rochelle) et RFF – Entité comptabilisée par mise en équivalence : aéroport de Bâle-Mulhouse (50,00%) ;
 
@@ -595,7 +575,6 @@ Source des données : Comptes combinés (article 142-II de la loi n° 2001-420 r
 Hors effets de périmètre suite à la sortie de Gaz de France (- 1,7 Md€), et effet non récurrent 2008 de RFF (- 9,1 Md€) et de Charbonnage de France (- 2,5 Md€), le résultat net combiné connaît une baisse de l’ordre de 27 %. Cette baisse est principalement due à la mauvaise conjoncture sur les secteurs Transports et Autres industries avec la baisse du résultat net de la SNCF (- 1,6 Md€) et de Renault (- 0,6 Md€) ainsi que dans le secteur Industrie de défense avec la baisse de EADS et Thalès. A noter enfin l’amélioration du résultat net de France Télévisions qui fait nettement progresser le ratio du secteur Médias.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 27 -->
 
 ### INDICATEUR 1.3 : Marge opérationnelle
 
@@ -650,7 +629,6 @@ Explication sur la construction de l’indicateur : La dette nette et la trésor
 La réalisation et la prévision actualisée de l’année n correspondent désormais aux données issues des comptes combinés de cette même année n et non plus de l’année n-1 comme c’était le cas précédemment. Ces données sont présentées dans le rapport État actionnaire de l’année n+1. Cette évolution implique que la prévision 2010 du PAP 2010 ne doit pas être comparée à la prévision actualisée 2010 mais à la réalisation 2009. Le ratio de soutenabilité de l’endettement a progressé sur l’exercice 2009, avec une dette nette qui s’est accrue de près de 12 Md€, principalement due à un recours au financement externe de 15Md€ du groupe EDF, et compensée par un désendettement de la SPPE à hauteur de 3 Md€  (remboursement de titres super subordonnés à durée indéterminée [TSSDI] et actions de préférence [AP]).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 La prévision 2011 (portant sur les comptes combinés 2010) à la date d’élaboration du PAP 2011 repose sur une hypothèse de stabilité relative de l’EBITDA combiné et une augmentation significative de la dette nette liée principalement au financement des opérations de croissance externe.
 
@@ -705,7 +683,6 @@ La prévision actualisée 2010 du second sous-indicateur intègre les acomptes s
 Source des données : le résultat net est celui des comptes combinés (article 142-II de la loi n° 2001-420 relative aux nouvelles régulations économiques) aux normes IFRS ; les dividendes sont ceux qui sont imputés sur la ligne 2116 des recettes non fiscales du budget général, correspondant aux entreprises non financières (hors dividendes non économiques), et n’incluent pas les éventuels dividendes des entreprises financières (notamment SPPE).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 29 -->
 
 ### OBJECTIF n° 2 : Assurer le succès des opérations de cessions des participations financières
 
@@ -743,7 +720,6 @@ Les six autres sous-indicateurs concernent les cessions d’entreprises dont le 
 Les écarts sont donnés en valeur, en rapportant le prix effectif de cession (qu’il s’agisse d’une cession dans le cadre d’une offre à prix ouvert [OPO] ou d’un placement global garanti [PGG]) au prix fixé par la CPT, pour les deux premiers sous-indicateurs, et à la moyenne des cours de bourse 30 jours avant et/ou après l’opération, pour les six autres sous-indicateurs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Les opérations qui rentrent dans la construction des sous-indicateurs sont :
 
@@ -787,7 +763,6 @@ Les opérations qui rentrent dans la construction de l’indicateur sont :
 Source des données : contrats d’études préalables aux placements et contrats de placements.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -804,7 +779,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p032-t173 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -838,7 +812,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -872,7 +845,6 @@ Ces opérations intéressent principalement les entreprises suivantes :
 - Banques régionales de développement (BIRD, BAfD, BAsD, BID, BOAD et BDEAC) : contribution française aux augmentations de capital de ces banques, conformément aux décisions prises dans le cadre du G20.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p034-t172 pages=34 -->
 - **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
@@ -919,7 +891,6 @@ Il s’agit de versement à différents fonds de capital risque, dans lesquels l
 Le montant d’AE/CP est donné à titre indicatif, dans la mesure où les appels de fonds dépendent des opportunités d’investissement qui s’offrent à leurs gestionnaires.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
 <!-- tableau id=p035-t185 pages=35 -->
 - **Titre** : ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
@@ -946,7 +917,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 # PROGRAMME 732
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 37 -->
 
 ### PROGRAMME 732
 
@@ -963,7 +933,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -986,7 +955,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 ### INDICATEUR 1.2 Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1011,7 +979,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1034,7 +1001,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1047,7 +1013,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1061,7 +1026,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 43 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1080,7 +1044,6 @@ Le responsable du programme est le commissaire aux participations de l’État. 
 ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1097,7 +1060,6 @@ L’amortissement financier et, par conséquent, le désendettement des APU, peu
 L’État est également émetteur de titres de dette ; les produits de cessions de participations peuvent être affectés au désendettement de l’État, dans la perspective de la restructuration de son propre bilan, via la Caisse de la dette publique (CDP).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2011 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1131,7 +1093,6 @@ La cible correspond à la plus lointaine des échéances de l’EPFR.
 Source des données : passif du bilan des entités (organismes divers d’administration centrale [ODAC]) entrant dans ce champ (EPFR, CDF, EMC et Établissement de recherche et d’activité pétrolières [ERAP]).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### INDICATEUR 1.2 : Réduction de la dette et des charges d’intérêts de l’État
 
@@ -1163,7 +1124,6 @@ Source des données : Bloomberg, Consensus Forecast et AFT.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2011 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1177,7 +1137,6 @@ Source des données : Bloomberg, Consensus Forecast et AFT.
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p048-t173 pages=48 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1211,7 +1170,6 @@ Source des données : Bloomberg, Consensus Forecast et AFT.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2011 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 49 -->
 
 ### JUSTIFICATION PAR ACTION
 

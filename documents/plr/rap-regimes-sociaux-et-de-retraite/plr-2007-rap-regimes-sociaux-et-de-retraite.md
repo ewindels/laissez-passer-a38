@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -104,7 +103,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS Mission Régimes sociaux et de retraite 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS DE LA MISSION
 
@@ -135,7 +133,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission RÉCAPITULATIONS DES CRÉDITS PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -170,7 +167,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS Mission Régimes sociaux et de retraite 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -207,7 +203,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 198
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Régimes sociaux et de retraite des transports terrestres Programme n° 198 11 -->
 
 ### PROGRAMME 198
 
@@ -224,7 +219,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -251,14 +245,12 @@ totaux
 - INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite - INDICATEUR 2.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance - INDICATEUR 2.4 : Taux de récupération des "indus"
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 Régimes sociaux et de retraite des transports terrestres RAPPORT ANNUEL DE PERFORMANCES Programme n° 198 13 -->
 
 ### OBJECTIF 3 : Compenser le déséquilibre démographique du régime de retraite de la RATP, avec un objectif d’efficacité de gestion
 
 - INDICATEUR 3.1 : Dépenses de gestion pour 1 € de prestations servies - INDICATEUR 3.2 : Coût unitaire d’une primo liquidation de pensions retraite - INDICATEUR 3.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance - INDICATEUR 3.4 : Taux de récupération des "indus"
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -297,7 +289,6 @@ totaux
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Régimes sociaux et de retraite des transports terrestres CRÉDITS DU PROGRAMME Programme n° 198 15 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -328,7 +319,6 @@ totaux
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p016-t237 pages=16 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -347,7 +337,6 @@ totaux
 (*) y.c. FDC et ADP
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Régimes sociaux et de retraite des transports terrestres CRÉDITS DU PROGRAMME Programme n° 198 17 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -384,7 +373,6 @@ totaux
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -405,7 +393,6 @@ Action n°01 (3,05%)
 Action n°02 (96,95%)
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 198 Régimes sociaux et de retraite des transports terrestres 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -424,7 +411,6 @@ ACTION n° 01 : Régimes sociaux des transports terrestres
 ACTION n° 02 : Régimes de retraite des transports terrestres
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -459,7 +445,6 @@ Précisions méthodologiques : Les deux indicateurs de l’objectif 1 sont rense
 Indicateur 1.1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance Pour 2007, le pourcentage (81%) est inférieur au taux prévisionnel (95%) : le FONGECFA et l’AGECFA, qui gèrent les dossiers de CFA payés aux retraités, sont tributaires de la réactivité  des demandeurs à fournir les pièces nécessaires à la constitution des dossiers pour paiement. Pour rappel, en 2005, un renforcement de la communication pour l’amélioration et l’envoi très en amont de la lettre d’information destinée aux ayant-droits, n’avait finalement pas eu d’effet notable sur le résultat sur le délai d’envoi des dossiers par les demandeurs et donc sur le résultats 2006 pour cet indicateur. Indicateur 1.2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport au recrutements totaux
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 21 -->
 
 Le ratio entre le pourcentage de jeunes conducteurs embauchés grâce aux CFA par rapport aux recrutements totaux, est resté stable à 31 depuis 2005, dans un contexte plus favorable qu’en 2006, avec une augmentation globale du nombre de personnes recrutées. OBJECTIF n° 2 : Compenser le déséquilibre démographique du régime de retraite de la SNCF, avec un objectif d’efficacité de gestion
 
@@ -502,7 +487,6 @@ Cet indicateur est le rapport entre les frais de gestion et le total des prestat
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Sources des données pour les indicateurs n°1,2,3 et 4 : caisse de retraite de la SNCF (données actuelles) ANALYSE DES RÉSULTATS
 
@@ -539,7 +523,6 @@ Commentaires techniques : a)il s’agit du budget de gestion administrative vot�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 23 -->
 
 ### INDICATEUR 3.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
@@ -576,7 +559,6 @@ La création de la Caisse de prévoyance et de retraite des personnels de la RAT
 Le coût unitaire d’une primo liquidation de pension de retraite est en rupture par rapport aux années antérieures et au prévisionnel de la mi 2007 du fait notamment d’une accélération du nombre des départs. Cette accélération des flux explique pourquoi le coût observé reste très en deçà des prévisions précédentes. La série devrait se stabiliser à nouveau à partir de 2008.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -601,7 +583,6 @@ Le coût unitaire d’une primo liquidation de pension de retraite est en ruptur
 Les dotations inscrites au programme RSRTT en LFI 2007 ont été consommées dans leur intégralité. La mise en réserve initiale de 5 % a été levée en cours d’année.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -627,7 +608,6 @@ Les dotations inscrites au programme RSRTT en LFI 2007 ont été consommées dan
 Les crédits correspondant aux autorisations d’engagement ouvertes sont payés en principe au cours de l’exercice, sauf incident (par exemple un retard dans la présentation des justificatifs). Les 201 944 € payés sur engagements antérieurs concernent uniquement l'aide en faveur des conjoints de bateliers.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -661,7 +641,6 @@ En ce qui concerne la mise en œuvre des fins d’activité propres au secteur r
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -684,7 +663,6 @@ Les crédits inscrits sur le programme représentent des dotations d’équilibr
 # PROGRAMME 197
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 Régimes de retraite et de sécurité sociale des marins Programme n° 197 29 -->
 
 ### PROGRAMME 197
 
@@ -705,7 +683,6 @@ Les crédits inscrits sur le programme représentent des dotations d’équilibr
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -718,7 +695,6 @@ Les crédits inscrits sur le programme représentent des dotations d’équilibr
 L’Établissement national des invalides de la marine (ENIM) est chargé de la gestion du programme “Régimes de retraite et de sécurité sociale des marins”. La stratégie du programme repose sur une finalité double : assurer une qualité de service optimale à l’usager tout en maîtrisant les coûts liés à la gestion des prestations du régime. La politique mise en œuvre en 2007 par l’ENIM a été guidée par cette double préoccupation. L’ENIM a engagé, dans cette perspective, des chantiers de modernisation dans le domaine de la maladie et dans celui des pensions. Dans le domaine « maladie », un adossement technique à la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) a été réalisé en plusieurs étapes au cours des dernières années et mené à bien début 2008. Ce transfert sur les outils de la CNAM avait été initié en août 2005 par celui des factures des cliniques privées et de celles impactées par la CCAM (classification commune des actes médicaux). L’ENIM utilise donc désormais, depuis le début de 2008, les outils informatiques de la CNAM pour l’ensemble de ses dépenses « maladie », à l’exception des dépenses en espèces, maintenues à l’écart du projet d’un commun accord avec la CNAM. Compte tenu des formations aux nouveaux outils dispensées aux agents de l’ENIM en 2007 et de la période d’adaptation des agents à ces nouveaux outils, le délai de traitement des feuilles papier s’est accru, dans un premier temps, dans la phase de bascule sur les outils de la CNMATS. Cette augmentation momentanée des délais devrait être corrigée au cours du premier semestre 2008, notamment par un recours à la scannérisation. La formation des agents aux nouvelles fonctionnalités offertes par les outils du régime général sera par ailleurs poursuivie en 2008. Les dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail maladies  professionnelles, action sanitaire et sociale correspondent à la prévision. Dans le domaine des pensions, l’indicateur relatif aux délais de traitement d’un dossier de primo liquidation est en progression constante chaque année depuis 2005 s’agissant des pourcentage de pensions liquidées dans le mois mais n’atteint pas en 2007 les objectifs prévus (43,2% pour un objectif fixé à 45%). Malgré un progrès par rapport à l’année précédente, l’objectif n’est pas non plus complètement atteint à deux mois (55.6% réalisé pour un objectif de 57%). Cette situation s’explique par le fait que les améliorations deviennent de plus en plus difficiles à réaliser dans le cadre d’un système informatique vieillissant (plus de 20 ans) de liquidation des pensions dont les capacités d’évolution sont techniquement limitées. Les efforts d’amélioration se poursuivent mais leur rendement diminue. C’est pourquoi, l’ENIM a engagé, dans le cadre de son nouveau schéma directeur informatique pour la période 2007-2010, une refonte complète des applications “pensions”. L’achèvement de ce projet est prévu pour 2010. L’indicateur relatif au coût d’une primo liquidation en retraite approche en 2007 l’objectif fixé (1 532 € contre 1 510 € de prévision).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 197 Régimes de retraite et de sécurité sociale des marins 31 -->
 
 Le taux de recouvrement très élevé s’explique, pour une large part, par l‘impact des mesures d’exonération de cotisa-tions et contributions au bénéfice du secteur de la pêche maritimes décidées au début du mois de novembre 2007. En 2007, L’ENIM a poursuivi la réduction de ses effectifs (- 12 emplois). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -743,7 +719,6 @@ dans le délai de deux mois.
 - INDICATEUR 3.2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies professionnelles, action sanitaire et sociale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes de retraite et de sécurité sociale des marins Programme n° 197 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -782,7 +757,6 @@ dans le délai de deux mois.
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 Régimes de retraite et de sécurité sociale des marins CRÉDITS DU PROGRAMME Programme n° 197 33 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -813,7 +787,6 @@ dans le délai de deux mois.
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -830,7 +803,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Régimes de retraite et de sécurité sociale des marins CRÉDITS DU PROGRAMME Programme n° 197 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -848,7 +820,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -877,7 +848,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 197 Régimes de retraite et de sécurité sociale des marins 37 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -901,7 +871,6 @@ Action n°02 (0,00%)
 Action n°03 (0,00%)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -955,7 +924,6 @@ Le régime de sécurité sociale des marins géré par l’Établissement nation
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 197 Régimes de retraite et de sécurité sociale des marins 39 -->
 
 ** pensions en coordination : système permettant de prendre en compte les droits acquis dans les différents régimes (39 en 1996 et 0 en 2007).
 
@@ -1006,7 +974,6 @@ Les actuels pensionnés généreront lors de leurs décès des pensions de rever
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 2007 21,29 19,86 1,07
 
@@ -1047,7 +1014,6 @@ ACTION n° 02 : Prévoyance des marins
 ACTION n° 03 : Action sanitaire et sociale des marins
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 197 Régimes de retraite et de sécurité sociale des marins 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1091,7 +1057,6 @@ Commentaires techniques : Le délai de traitement des feuilles est obtenu sur la
 Commentaires techniques : Le calcul du délai de traitement des aides financières individuelles aux marins et à leurs familles s’inspire de la méthodologie employée par les autres organismes de sécurité sociale (cf. catalogue des indicateurs cibles communs des organismes de sécurité sociale) Le délai de traitement imputable à l’administration des aides financières individuelles aux marins et à leurs familles est obtenu en comparant la date d’arrivée du dossier et la date de mise en paiement auprès des services chargés des interventions sociales à l’ENIM.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1123,7 +1088,6 @@ Précisions méthodologiques : Source des données : ENIM. Le taux de recouvreme
 Commentaires techniques : Dans le projet annuel de performance 2008, cet indicateur est remplacé par le calcul du montant des restes à recouvrer au 31/03 de l’exercice n+1. Cette méthode de calcul est préconisée par la Direction de la sécurité sociale dans la perspective des comparaisons inter-régimes.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 197 Régimes de retraite et de sécurité sociale des marins 43 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1158,14 +1122,12 @@ Commentaires techniques : Source des données : ENIM. Indicateur construit pour 
 - L’indicateur 3.2 représente la totalité des coûts de soutien divisée par la totalité des dépenses de prestations obligatoires maladie, maternité, accidents du travail, maladies professionnelles et action sanitaire et sociale hors la participation au budget global. La gestion des versements de participation au budget global hospitalier n’engendre pas de frais compte tenu du fait que l’Agence centrale des organismes de sécurité sociale (ACOSS) se charge de gérer ces sommes versées par l’ENIM sous la forme d’acomptes. En conséquence ces versements ne sont pas intégrés dans le calcul.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’ancienne méthode de calcul du « coût unitaire d’une primo liquidation de pension de retraite » tendait à surévaluer significativement les coûts d’une primo liquidation puisqu’il prenait en considération les dépenses de gestion des pensions, extérieures à l’activité de primo liquidation. Afin de disposer d’un meilleur indicateur, facilitant les comparaisons inter régimes, il a été convenu, en accord avec la direction du budget, de mettre en place à compter de 2008 un nouvel indicateur ne rapportant au nombre de primo liquidations que les seuls coûts de gestion afférents à celles-ci, à l’exclusion de tous les autres. L’évolution de cet indicateur est orientée par la tendance à la diminution régulière  du nombre de primo liquidations. En effet les coûts de soutien consacrés à l’action n’ont que faiblement augmenté en valeur absolue (+ 0,25 M€ environ, notamment en raison de la prise en compte des mesures de reclassement prévues par le protocole Jacob et de l’augmentation de la valeur du point fonction publique) mais le volume de primo liquidation à diminué quant à lui de 3 % en 2007. Le résultat de l’indicateur « dépenses de gestion pour un euro de dépenses de prestations obligatoires maladie, maternité, accidents du travail, maladies professionnelles, action sanitaire en 2007 » est équivalent à la prévision. La stabilité du montant des frais de gestion conjuguée avec la faible hausse des dépenses de prestations obligatoires a permis d’atteindre ce résultat. Il semble raisonnable de maintenir la cible.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1188,7 +1150,6 @@ L’ancienne méthode de calcul du « coût unitaire d’une primo liquidation d
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p046-t170 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1218,7 +1179,6 @@ L’ancienne méthode de calcul du « coût unitaire d’une primo liquidation d
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 47 -->
 
 ## OPÉRATEURS
 
@@ -1256,7 +1216,6 @@ L’ancienne méthode de calcul du « coût unitaire d’une primo liquidation d
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2007 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1285,7 +1244,6 @@ Le budget de l’opérateur en 2007 a été exécuté ainsi : Le régime de séc
 - les dépenses de fonctionnement courant et de gestion (personnel – fonctionnement - informatique- charges diverses) : .......................... 30,0 M€ (1,9 %)
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 49 -->
 
 <!-- tableau id=p049-t160 pages=49 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1339,7 +1297,6 @@ Le budget de l’opérateur en 2007 a été exécuté ainsi : Le régime de séc
 Commentaires techniques : Le montant de 1 565,8 M€ (arrondi) de dépenses qui apparaît dans l’analyse des résultats n’intègre pas les investissements ce qui explique le décalage avec le montant de 1 567,74 de ce tableau.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1379,7 +1336,6 @@ Commentaires techniques : Le montant de 1 565,8 M€ (arrondi) de dépenses qui 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 Régimes de retraite et de sécurité sociale des marins ANALYSE DES COÛTS Programme n° 197 51 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1438,7 +1394,6 @@ Action sanitaire et sociale des marins
 Action sanitaire et sociale des marins
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p052-t171 pages=52 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1488,7 +1443,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Le programme « Soutien et pilotage des politiques de l’équipement » (SPPE) est en 2007 le programme de soutien des programmes relevant du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) dans les missions « Transports », « Politique des territoires », « Recher-che et enseignement supérieur » et « Régimes sociaux de retraite ».
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 Régimes de retraite et de sécurité sociale des marins ANALYSE DES COÛTS Programme n° 197 53 -->
 
 Le programme SPPE mène des actions mutualisées pour le compte de tous les programmes du ministère à travers ses actions thématiques et contribue, à ce titre, à l’action du programme « Régimes de retraite et de sécurité sociale des marins » (RRSSM). Le programme RRSSM bénéficie :
 
@@ -1499,7 +1453,6 @@ Le programme SPPE mène des actions mutualisées pour le compte de tous les prog
 - d’un déversement de l’action « Politique des ressources humaines et formation » qui correspond aux dépenses portant sur la gestion des agents à tous niveaux (gestion des corps et des statuts équipement, évolution de carrière, formation continue, gestion prévisionnelles des effectifs et des carrières…) et aux dépenses de formation transverses aux programmes. Une partie des crédits de fonctionnement des services des affaires maritimes, inscrits sur le programme « Sécurité et affaires maritimes » (plus spécifiquement les crédits de formation, d’informatique courant et d’entretien) sont déversés vers le programme RRSSM au prorata des ETP affectés au service des affaires maritimes et travaillant pour le compte de l’opérateur ENIM (Établissement national des invalides de la marine). La ventilation du déversement en provenance du programme SPPE sur les actions du programme RRSSM s’est effectuée selon les mêmes clés qu’en prévision (volume budgétaire des actions).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite et de sécurité sociale des marins Programme n° 197 ANALYSE DES COÛTS PLR 2007 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1533,7 +1486,6 @@ L’architecture du programme SPPE a évolué suite à la fusion, en 2007, des p
 # PROGRAMME 195
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 Régime de retraite des mines, de la SEITA et divers Programme n° 195 57 -->
 
 ### PROGRAMME 195
 
@@ -1550,7 +1502,6 @@ L’architecture du programme SPPE a évolué suite à la fusion, en 2007, des p
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régime de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1577,7 +1528,6 @@ Les régimes sociaux et de retraite subventionnés par ce programme présentent 
 SEITA)
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 Régime de retraite des mines, de la SEITA et divers CRÉDITS DU PROGRAMME Programme n° 195 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1606,7 +1556,6 @@ SEITA)
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régime de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p060-t254 pages=60 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -1631,7 +1580,6 @@ SEITA)
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 Régime de retraite des mines, de la SEITA et divers CRÉDITS DU PROGRAMME Programme n° 195 61 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1657,7 +1605,6 @@ SEITA)
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régime de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p062-t254 pages=62 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -1681,7 +1628,6 @@ SEITA)
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 Régime de retraite des mines, de la SEITA et divers CRÉDITS DU PROGRAMME Programme n° 195 63 -->
 
 <!-- tableau id=p063-t237 pages=63 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1702,7 +1648,6 @@ SEITA)
 (*) y.c. FDC et ADP
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régime de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1731,7 +1676,6 @@ SEITA)
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 195 Régime de retraite des mines, de la SEITA et divers 65 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1761,7 +1705,6 @@ Action n°04 (0,54%)
 Action n°07 (0,08%)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régime de retraite des mines, de la SEITA et divers Programme n° 195 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1780,7 +1723,6 @@ ACTION n° 04 : Caisse des retraites des régies ferroviaires d’outre-mer
 ACTION n° 07 : Versements liés à la liquidation de l’ORTF
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régime de retraite des mines, de la SEITA et divers 67 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1828,7 +1770,6 @@ Commentaires techniques : Les cibles indiquées pour 2010 (*) étaient celles fi
 Commentaires techniques : Les cibles sont celles qui figurent au PAP 2007, elles ne sont plus significatives du fait du changement de méthode de calcul opéré à compter de 2006 afin de mesurer  l’efficience du service rendu. Pour gagner en pertinence, cette nouvelle méthode n’intègre plus que les seuls délais de traitement imputables au gestionnaire (association pour le prévoyance collective) en excluant les attentes liées à la fourniture de documents par les bénéficiaires (RIB par exemple). L’indicateur permet donc de mesurer plus précisément la qualité du service du gestionnaire mais aussi a contrario de lui imputer directement toute dégradation éventuelle des résultats.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Régime de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1854,7 +1795,6 @@ Le régime des mines parvient à un résultat supérieur aux dernières prévisi
 - les retenues pour pensionnés SEITA, bénéficiaires du Régime Alsace-Moselle (rappel de cotisations effectué en novembre 2007).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régime de retraite des mines, de la SEITA et divers 69 -->
 
 ### OBJECTIF n° 3 : Limiter la part des coûts de gestion dans la dépense totale
 
@@ -1902,7 +1842,6 @@ Commentaires techniques : Pour 2007, les frais de gestion sont estimatifs, l’A
 Régime des mines La recherche d’une bonne gestion au meilleur coût constitue un enjeu fondamental de ce programme qui trouve sa traduction dans les perspectives fixées par  les conventions d'objectifs et de gestion (COG) passées avec les régimes.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Régime de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 La réorganisation des processus de production et la migration dans le système d’information de la CDC, ainsi que l’adoption de mesures de simplifications administratives ont permis à la retraite des Mines d’améliorer le résultat de l’indicateur « coût unitaire d’une primo liquidation de pension » de 2,4 % par rapport au résultat 2006 et, plus sensiblement, de 27% par rapport à 2005. Le résultat 2007 est meilleur que l’objectif : 498 € contre 510 €  par pension liquidé. Malgré l’impact de l’augmentation de la cotisation retraite employeur, due par la CDC au titre de ses fonctionnaires, l’indicateur « rapport entre la rémunération versée par l’État et la masse des prestations servies » présente un résultat amélioré de 7% par rapport à 2006 et globalement assez proche des prévisions. La convention d'objectifs et de gestion (COG) du régime minier, signée en janvier 2008, doit contribuer à la recherche d’efficacité dans la gestion du régime engagée. Les gains d’efficacité et de productivité possibles dans un contexte de diminution des effectifs de pensionnés sont suivis au moyen d’indicateurs qui rendent possible une amélioration du pilotage des cibles  des projets annuels de performance. Cette COG, qui concerne la période 2008/2011, tient compte des recommandations du rapport de l’Inspection Générale des Affaires Sociales sollicitée pour tirer les enseignements de la COG précédente. La COG vise à poursuivre et amplifier les objectifs et stratégies définies en liaison avec l’ensemble des ministères concernés :
 
@@ -1915,7 +1854,6 @@ La réorganisation des processus de production et la migration dans le système 
 - une optimisation des moyens de fonctionnement permettant une maîtrise du budget de gestion administrative Régime de l’ex SEITA Pour ce qui concerne ce régime, les résultats obtenus sur les indicateurs 3-1 (coût unitaire d’une primo-liquidation) et 3-3 (ratio entre la rémunération versée par l’Etat et la masse des prestations servies) sont légèrement supérieurs aux prévisions faites à mi-année témoignant ainsi de la maîtrise des coûts dans la durée.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 Régime de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 71 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1944,7 +1882,6 @@ La réorganisation des processus de production et la migration dans le système 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Régime de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p072-t170 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1974,7 +1911,6 @@ La réorganisation des processus de production et la migration dans le système 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 Régime de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2019,7 +1955,6 @@ La réorganisation des processus de production et la migration dans le système 
 La subvention dédiée à l’équilibre du régime de retraite de la SEITA a fait l’objet d’un ajustement en loi de finances rectificative de -11,4 M€. Cet écart entre la programmation initiale et l’exécution budgétaire constatée en 2007 provient pour l’essentiel de recettes propres du régime supérieures aux prévisions : les cotisations employeurs et la fraction de soulte versée au régime (majorée des produits financiers liés à son placement par la CDC) ont été plus importants que prévu alors que les pensions (arrimées à la valeur du point fonction publique) sont faiblement revalorisées et que le nombre de liquidations escomptées s’est avéré plus faible qu’annoncé. Enfin, cette annulation fait suite à deux années consécutives de résultats comptables légèrement positifs.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Régime de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p074-t160 pages=74 -->
 - **Titre** : ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
@@ -2069,7 +2004,6 @@ La subvention dédiée à l’équilibre du régime de retraite de la SEITA a fa
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 Régime de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 75 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

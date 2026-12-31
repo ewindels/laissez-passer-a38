@@ -213,7 +213,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # : Culture
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -234,7 +233,6 @@ Ce niveau d’exécution s’explique essentiellement par des crédits venus abo
 Ce niveau d’exécution s’explique essentiellement par le solde des mouvements réglementaires et législatifs en cours de gestion et notamment l’annulation d’une partie des crédits de la réserve de précaution par la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 Le programme 361 « Transmission des savoirs et démocratisation de la culture » porte les politiques transversales du ministère de la Culture : éducation artistique et culturelle (EAC), enseignement supérieur Culture (ESC), recherche culturelle et diffusion de la culture scientifique ainsi que la politique pour la langue française et le plurilinguisme. En 2023, le niveau d’exécution de ce programme s’élève à 827,8 M€ en AE et 833,4 M€ en CP, soit 103 % en AE et 104 % en CP des crédits ouverts en LFI sur le programme. Ce niveau d’exécution s’explique notamment par l’ouverture de crédits en fin de gestion pour financer le pass Culture.
 
@@ -273,7 +271,6 @@ Le programme 224 « Soutien aux politiques culturelles » porte la politique int
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 3 : Améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur (P361)
 
@@ -303,7 +300,6 @@ Le programme 224 « Soutien aux politiques culturelles » porte la politique int
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -348,7 +344,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -396,7 +391,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -468,14 +462,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 17 -->
 
 # PROGRAMME 175 : Patrimoines
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -506,7 +498,6 @@ Au-delà de ces deux dispositifs, les deux-tiers du budget des monuments histori
 - Pour les monuments appartenant à l’État, le ministère de la Culture a consacré plus de 40 M€ aux travaux qu’il mène dans les 87 cathédrales dont il a la charge. S’y ajoutent des crédits supplémentaires pour la réalisation des actions prévues par le plan « sécurité cathédrales », lancé après l’incendie de Notre-Dame de Paris ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 - Les interventions sur le patrimoine mobilier ont principalement concerné les trésors d’églises ou de cathédrales, les tableaux, sculptures, retables et tapisseries et les instruments de musique ;
 
@@ -533,7 +524,6 @@ Dans le domaine des archives l’année 2023 a été marquée par :
 Le ministère a également voulu réinterroger la sécurisation des procédures d’acquisitions des musées nationaux en s’appuyant sur une mission confiée à trois personnalités. La plupart des propositions du rapport rédigé dans le cadre de cette mission ont été déclinées de manière opérationnelle, d’autres nécessitent des modifications substantielles de textes législatifs et réglementaires.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 Il a par ailleurs poursuivi l’instruction des demandes de restitution de biens culturels adressées à la France mais s’est surtout engagé dans un ambitieux programme de lois-cadre destinées à permettre de déroger de manière ciblée à l’inaliénabilité des collections publiques et visant à constituer un ensemble cohérent et global facilitant le traitement des restitutions dans les principaux cas de figure identifiés. C’est ainsi qu’ont été adoptées en 2023 la loi n° 2023-650 du 22 juillet 2023 relative à la restitution des biens culturels ayant fait l’objet de spoliations dans le contexte des persécutions antisémites perpétrées entre 1933 et 1945 et la loi n° 2023-1251 du 26 décembre 2023 relative à la restitution de restes humains appartenant aux collections publiques. Une 3e loi cadre de restitution de biens culturels provenant d’États qui en font la demande, préparée en 2023, devrait être présentée au Parlement courant 2024. Dans le domaine de l’archéologie, le ministère accompagne les opérateurs d’archéologie préventive dans un contexte toujours marqué par le dynamisme de l’activité de diagnostics et de fouilles, stimulée par l’activité d’aménagement. En matière de diffusion et de valorisation, l’adhésion des publics assure le succès des journées européennes de l’archéologie entre autres et des journées du patrimoine. Les activités de médiation scientifique, d’accueil des publics sur le terrain et de programmes d’éducation artistique et culturelle trouvent toute leur place dans la politique de diffusion et de valorisation de la recherche archéologique. L’année 2023 est particulièrement importante pour la sauvegarde du patrimoine culturel immatériel (PCI). Il s’agit du vingtième anniversaire de la Convention pour la sauvegarde du PCI, qui a institué cette catégorie patrimoniale. L’année 2023 a été marquée par l’inscription des « connaissances, techniques et savoir-faire du verre artisanal » et de « la transhumance, déplacement saisonnier des troupeaux » sur la liste représentative du patrimoine culturel immatériel de l’humanité de l’UNESCO.
 
@@ -542,7 +532,6 @@ Dans le domaine du patrimoine mondial, la DGPA mène des actions d’assistance 
 En ce qui concerne la recherche, le soutien à la Fondation des sciences du patrimoine s’est poursuivi avec une forte implication du Centre de recherche et de restauration des musées de France (C2RMF) et du laboratoire de recherche des monuments historiques (LRMH). La DGPA s’emploie à mettre en avant toutes les initiatives et projets pour développer l’écosystème des sciences du patrimoine.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -569,7 +558,6 @@ En ce qui concerne la recherche, le soutien à la Fondation des sciences du patr
 ##### INDICATEUR 3.2 : Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -606,7 +594,6 @@ Pour l’année 2023, les données ont été retraitées pour neutraliser les d�
 Concernant le développement des programmes de travaux d’entretien dans les monuments historiques, axe majeur de la politique patrimoniale du ministère, l’indicateur s’élève à 15,98 % en 2023. La part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques dépasse, comme depuis 2010, le niveau minimum de 15 % préconisé par l’audit de modernisation d’avril 2006 sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques ». Il convient de souligner que les crédits consacrés à la restauration et à l’entretien sont en forte progression depuis 2021 ; la part consacrée à la restauration augmentent plus fortement que la part consacrée à l’entretien.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -662,7 +649,6 @@ Source des données :
 Données de l’OPPIC. Périmètre : On considère les opérations de travaux, en cours ou achevées dans l’année, programmées sur le titre 5 dont la maîtrise d’ouvrage est déléguée à l’OPPIC par convention de mandat, relevant du programme 175 « Patrimoines ». L’indicateur porte sur un périmètre de 8 opérations en cours en 2017 et 2018, 7 opérations en 2019, 6 opérations en 2020 et 2021, 3 opérations en 2022 et 5 opérations en 2023.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -705,7 +691,6 @@ Mode de calcul :
 1re ligne : l’indicateur est égal à la somme des visites payantes et gratuites des musées nationaux, des monuments nationaux ouverts à la visite, gérés par le CMN et du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) + la somme des scolaires accueillis par les services éducatifs des Archives nationales, des visiteurs reçus dans le cadre de l’offre culturelle. La fréquentation des grandes manifestations nationales (Journées Européennes du Patrimoine, nuit des musées, etc.) est intégrée.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 2ᵉ ligne : I = I1 / I2 exprimé en % avec :
 
@@ -749,7 +734,6 @@ Mode de calcul :
 I = N1 / N2, exprimé en %, où :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 N1 = nombre de vues numérisées au sein du périmètre en année N ;
 
@@ -802,7 +786,6 @@ N2 : nombre de personnes ayant répondu à l’enquête.
 En 2023, la part des visiteurs très satisfaits de leur visite atteint 81 %, dépassant ainsi, pour la cinquième année consécutive, la cible fixée à 75 %. Elle s’élève respectivement à 79 % pour les musées nationaux et à 83 % pour les monuments nationaux. Parmi les musées nationaux, le Musée national de l’histoire de l’immigration se distingue avec un taux exceptionnel de 96 % de visiteurs très satisfaits. Sa réouverture en juin 2023, après une refonte de son espace d’exposition, a suscité un fort engouement de la part des visiteurs. Concernant les monuments nationaux, les scores de satisfaction enregistrés en 2023 sont en hausse de 4 points par rapport à 2022. Sur les 17 sites analysés,
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 13 affichent des scores de satisfaction à l’issue de la visite supérieurs à 80 %. Ces résultats témoignent du maintien de la satisfaction générale des visiteurs des musées et des monuments nationaux.
 
@@ -857,7 +840,6 @@ Source des données :
 Comptes financiers des musées nationaux suivants : CNAC-GP, Louvre, Versailles, Rodin, Henner-Moreau, Orsay-Orangerie, Guimet, Quai Branly, Arts décoratifs, Château de Fontainebleau, MuCEM et musée Picasso. Comptes financiers du Centre des monuments nationaux (CMN), du Domaine national de Chambord et de la Cité de l’architecture et du patrimoine (CAPA).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -904,7 +886,6 @@ N7 = CAF
 Concernant le taux de ressources propres des institutions patrimoniales et architecturales (indicateur 3.2), les établissements enregistrent une forte hausse de leur taux en 2023, la cible est largement dépassée. L’indicateur revient au niveau d’avant la crise sanitaire grâce à la très bonne fréquentation des établissements.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -959,7 +940,6 @@ Concernant le taux de ressources propres des institutions patrimoniales et archi
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1006,7 +986,6 @@ Concernant le taux de ressources propres des institutions patrimoniales et archi
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t223 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1047,7 +1026,6 @@ Concernant le taux de ressources propres des institutions patrimoniales et archi
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1091,7 +1069,6 @@ Concernant le taux de ressources propres des institutions patrimoniales et archi
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -1140,7 +1117,6 @@ Concernant le taux de ressources propres des institutions patrimoniales et archi
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1160,7 +1136,6 @@ Concernant le taux de ressources propres des institutions patrimoniales et archi
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1198,10 +1173,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 ## Justification au premier euro
 
@@ -1246,7 +1219,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits portés au titre du programme 175 « Patrimoines » au sein du projet de loi de finances pour 2023 s’élevaient à 1 110,7 M€ en AE et 1 099,0 M€ en CP, ceux-ci ont été augmentés de 1 M€ à l’assemblée nationale par l’amendement n° II-411 portant ainsi les crédits en LFI à 1 111,7 M€ en AE et 1 100,0 M€ en CP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1275,7 +1247,6 @@ La loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023
 Le programme a par ailleurs bénéficié en 2023 de fonds de concours et d’attributions de produits pour un montant total de 162,3 M€ en AE et 165,1 M€ en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t151 pages=39 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1293,7 +1264,6 @@ Une réserve de 43,6 M€ en AE et 43,1 M€ en CP a été appliquée sur les cr
 Mouvements sur réserve : Les crédits du programme 175 ont fait l’objet d’un surgel de 8,7 M€ en AE et de 8,6 M€ en CP en mai 2023 et d’un dégel anticipé de 14,1 M€ en AE et de 4,8 M€ en CP. La réserve a ensuite fait l’objet d’un dégel dans le cadre du schéma de fin de gestion.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1332,7 +1302,6 @@ L’ensemble des contrats a été signé en septembre 2015 pour un montant de 10
 En continuité avec les générations précédentes des CPER, l’État a réaffirmé sa volonté d’intervention en région et de partenariat avec les collectivités territoriales par la mise en place d’une nouvelle génération de contrats pour la période 2021-2027. Cette nouvelle génération de CPER continue de s’inscrire dans une volonté de renforcer la mise en valeur des patrimoines, notamment autour des volets territoriaux, dans l’optique d’accroître l’attractivité et le développement économiques et touristiques des territoires, ainsi que dans les volets transition énergétique et écologique pour les projets intégrant une dimension de valorisation paysagère et architecturale. Le total des mandats de négociation donné par la DGPA pour les régions métropolitaines (hors Corse) pour cette nouvelle génération s’élève à 135,4 M€. Toutes les régions, excepté la Normandie et la Corse, ont signé leur CPER en 2022, ces derniers comportant un axe ou un volet Culture qui incluent des opérations patrimoniales (restauration de monuments historiques, rénovation de musées territoriaux…).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 Les opérations lancées les années antérieures se poursuivent. A titre d’exemple peuvent être citées les opérations de travaux du musée des Beaux-arts de Reims (Grand Est) ou la restauration du clos et du couvert de l’église Notre-Dame de l’Assomption du Quesnoy (Hauts-de-France).
 
@@ -1356,7 +1325,6 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t171 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1390,7 +1358,6 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 ### Justification par action
 
@@ -1428,12 +1395,10 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 L’action 1 « Monuments historiques et patrimoine monumental » distingue les crédits d’entretien et de restauration des monuments historiques (I) et les autres crédits du patrimoine monumental (II) qui comprennent les moyens de fonctionnement accordés aux dispositifs et aux institutions œuvrant dans le domaine du patrimoine.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 ##### I – CRÉDITS MONUMENTS HISTORIQUES (569,6 M€ en AE et 573,8 M€ en CP)
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 ##### A. CRÉDITS MONUMENTS HISTORIQUES « HORS GRANDS PROJETS »
 
@@ -1478,7 +1443,6 @@ La consommation des crédits déconcentrés consacrés à la restauration des mo
 111,3 M€ en AE et 119,4 M€ en CP ont été versés aux opérateurs monuments historiques et assimilés ci-dessous au titre de leur dotation en fonds propres (hors centre des monuments nationaux et grands projets). Les crédits sont imputés en 2023 en dotations en fonds propres (catégorie 72) mais relèvent bien de subventions pour charges d’investissement (catégorie 53). L’évolution des imputations budgétaires dans le logiciel budgétaire Chorus, à la suite de la nouvelle classification des dépenses par catégorie prévue par la loi organique n° 2021-1836 du 28 décembre 2021, n’a pas pu être effective pour la gestion 2023 et le sera pour les prochains exercices.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 L’écart avec la LFI, d’un montant de 107,2 M€ en AE et 103,3 M€ en CP, s’explique pour la quasi-totalité par les dépenses exécutées au profit de l’établissement public Notre-Dame dont les crédits proviennent de fonds de concours (103,2 M€ en AE et en CP). Les autres écarts s’expliquent :
 
@@ -1509,7 +1473,6 @@ L’écart entre la LFI et l’exécution s’explique, outre l’application de
 L’incendie qui a frappé la cathédrale Notre-Dame de Paris dans la nuit du 15 avril 2019 a entraîné des dégâts majeurs au premier rang desquels la perte de la charpente médiévale et de la quasi-totalité de la charpente restaurée au XIXe siècle par Viollet-le-Duc, l’écroulement de la flèche entraînant le percement des voûtes de la croisée du transept, la fragilisation des pignons et des arcs-boutants due à la variation de la poussée dans la structure de l’édifice et l’altération de certaines pierres due à la chaleur extrême de l’incendie. À la suite de l’incendie, les travaux urgents de sécurisation et de consolidation de l’édifice ont été engagés très rapidement sous la maîtrise d’ouvrage de la DRAC Île-de-France puis à partir du 1er décembre 2019 sous la maîtrise d’ouvrage de l’établissement public chargé de la conservation et de la restauration de Notre-Dame de Paris (EP-RNDP). Au total 113,7 M€ en AE et CP ont été exécutés sur le P175 en 2023 au titre des versements de subvention en fonctionnement et en investissement à l’EP-RNDP (le détail figure supra). Le financement de ces travaux de sécurisation a été permis par le rattachement, par voie de fonds de concours sur le programme 175, des dons collectés dans le cadre de la souscription nationale créée par la loi du n° 2019-803 du 29 juillet 2019.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t232 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Architecture et sites patrimoniaux
@@ -1547,7 +1510,6 @@ L’incendie qui a frappé la cathédrale Notre-Dame de Paris dans la nuit du 15
 - Crédits déconcentrés : 3,0 M€ en AE et 3,2 M€ en CP L’exécution en DRAC correspond notamment à des opérations pluriannuelles d’études relatives à des espaces protégés (sites patrimoniaux remarquables, abords, patrimoine mondial).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 - Subventions pour charges de service public : 18,0 M€ en AE et en CP La subvention versée pour le fonctionnement de la Cité de l’architecture et du patrimoine (CAPA) s’est établie à 18,05 M€ en AE et CP. La différence entre les crédits votés en loi de finances et les crédits effectivement exécutés s’explique par une subvention complémentaire en fin d’année au titre du financement de l’exposition et du catalogue du GPNA Philippe Prost.
 
@@ -1588,7 +1550,6 @@ Transferts aux autres collectivités : 3,6 M€ en AE et CP Les crédits alloué
 La dotation en fonds propres versée à la Cité de l’architecture et du patrimoine (CAPA) s’élève à 0,7 M€ en AE et CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t167 pages=49 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Patrimoine des musées de France
@@ -1629,7 +1590,6 @@ Les dépenses de fonctionnement exécutées s’élèvent à 329,7 M€ en AE et
 Les crédits exécutés en 2023 sont supérieurs de +8,6 M€ en AE et +5,2 M€ en CP par rapport à la LFI 2023. Des crédits inscrits initialement en investissement (2,9 M€ en AE et 2,1 M€ en CP) et au titre de la restauration des collections nationales (1,2 M€ en AE= CP) ont finalement été majoritairement consommés en fonctionnement par les musées nationaux. Par ailleurs, l’exécution intègre également les recettes perçues (attributions de produits et fonds de concours) par les musées nationaux.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, 3,8 M€ en AE et 8,2 M€ en CP ont été exécutés comme suit :
 
@@ -1648,7 +1608,6 @@ Les subventions pour charges de service public des opérateurs se décomposent d
 Les crédits de fonctionnement pour charges de service public de ces opérateurs s’élèvent à 182,1 M€ en AE et CP. Ils sont répartis comme suit :
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 L’écart entre la LFI et l’exécution des crédits s’élève à 0,7 M€ en AE et en CP et s’explique par l’application de la réserve de précaution pour -2,7 M€ en AE et en CP puis par des versements en cours de gestion :
 
@@ -1681,7 +1640,6 @@ L’écart entre la LFI et l’exécution des crédits est nul. L’évolution d
 L’écart entre la LFI et l’exécution, d’un montant de 0,7 M€ en AE et en CP, s’explique par la réserve de précaution appliquée aux opérateurs (-1,3 M€) ainsi que par un complément à hauteur de 2,0 M€ en faveur de l’établissement public de la réunion des musées nationaux et du Grand Palais, au titre notamment des expérimentations, open data et France collection 3D.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses d’investissement s’élèvent à 22,7 M€ en AE et 7,6 M€ en CP.
 
@@ -1728,7 +1686,6 @@ Ces crédits correspondent :
 Ces crédits ont permis de financer les investissements des établissements suivants :
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 L’écart entre la LFI et l’exécution constatée s’élève à +2,3 M€ en AE et +1,4 M€ en CP et correspond à un complément exceptionnel permis par les marges dégagées consécutivement à la diminution de la réserve de précaution du programme (1,5 M€ en AE et 0,6 M€). Par ailleurs, deux compléments en gestion ont été effectués en faveur du musée Nissim de Camondo (+0,4 M€) et en faveur de la restauration de la verrière des musées Henner et Moreau (+0,4 M€) Les crédits sont imputés en 2023 en dotations en fonds propres (catégorie 72) mais relèvent pour la plupart bien de subventions pour charges d’investissement (catégorie 53). L’évolution des imputations budgétaires dans le logiciel budgétaire Chorus, à la suite de la nouvelle classification des dépenses par catégorie prévue par la loi organique n° 2021-1836 du 28 décembre 2021, n’a pas pu être effective pour la gestion 2023 et le sera pour les prochains exercices.
 
@@ -1764,7 +1721,6 @@ DÉPENSES DE FONCTIONNEMENT
 Les dépenses de fonctionnement exécutées en 2023 de l’action 04 s’élèvent à 16,2 M€ en AE et 15,2 M€ en CP, écart de +1,6 M€ en AE et 0,5 M€ en CP par rapport à la LFI 2023. Les dépenses de fonctionnement courant pour les archives s’élèvent à 16,1 M€ en AE et 15,0 M€ en CP, en écart de +1,7 M€ en AE et +0,6 M€ en CP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 Elles sont principalement constituées des dépenses relatives au fonctionnement des services d’archives nationales et du Centre national du microfilm et de la numérisation :
 
@@ -1811,7 +1767,6 @@ DÉPENSES D’INTERVENTION
 Interventions en fonctionnement : 2,7 M€ en AE et 2,7 M€ en CP, soit +1,8 M€ en AE=CP par rapport à la LFI 2023. Ces crédits ont été destinés au financement d’opérations de restauration, de conservation, de numérisation, d’encodage d’instruments de recherche et de valorisation du patrimoine archivistique en région, ainsi qu’au volet régional des commémorations et célébrations nationales. Interventions en investissement : 7,7 M€ en AE et 5,3 M€ en CP, soit +0,7 M€ en AE et -1,7 M€ en CP par rapport à la LFI 2023.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 Ces crédits ont principalement contribué au financement de la construction ou la rénovation de bâtiments d’archives départementales, notamment à Mayotte (3,7 M€ en AE et 1,1 M€ en CP), en Occitanie (1,6 M€ en AE et 0,1 M€ en CP), et en Auvergne Rhône Alpes (1,5 M€ en AE et 0,8 M€ en CP).
 
@@ -1855,7 +1810,6 @@ Une subvention pour charges de service public a été versée au Centre des monu
 - Musés Réunion des musées nationaux (pour le compte des musées nationaux et SCN) : 1,2 M€ en AE et CP
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 - Archives direction générale des patrimoines et de l’architecture (service interministériel des archives de France : 0,08 M€ en AE et 0,2 M€ en CP
 
@@ -1896,7 +1850,6 @@ Ces dépenses sont constituées de dotations en fonds propres, elles se réparti
 - Cité de l’architecture et du patrimoine (CAPA) : 0,11 M€ en AE et CP
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 - Musée Guimet : 0,6 M€ en AE et CP
 
@@ -1946,7 +1899,6 @@ Au total et toutes natures de dépenses confondues, le Fonds du patrimoine a per
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 Au total, l’exécution de l’action 9 s’élève à 167,6 M€ en AE et 169,0 M€ en CP, en écart de +10 M€ en AE et +12 M€ en CP à la LFI 2023 :
 
@@ -1987,7 +1939,6 @@ Ces dépenses correspondent :
 - au soutien à la recherche archéologique nationale et à sa valorisation (0,45 M€ en AE et en CP). Environ deux tiers du budget ont été consacrés à des soutiens à la publication : revues nationales d’archéologie bénéficiant d’un financement annuel, publications d’intérêt national soutenues dans le cadre du groupe de travail « Soutien à la publication et la diffusion de la recherche archéologique », appui à la collection Grands Sites archéologiques - Archéologie en France coordonnée par le Musée d’archéologie nationale, programme Archéologie de la France-Information de mise en ligne des bilans scientifiques régionaux des services.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -1998,7 +1949,6 @@ Les dépenses effectuées relative au titre 7 « opérations financières » con
 Les crédits sont imputés en 2023 en dotations en fonds propres (catégorie 72) mais relèvent bien de subventions pour charges d’investissement (catégorie 53). L’évolution des imputations budgétaires dans le logiciel budgétaire Chorus, à la suite de la nouvelle classification des dépenses par catégorie prévue par la loi organique n° 2021-1836 du 28 décembre 2021, n’a pas pu être effective pour la gestion 2023 et le sera pour les prochains exercices.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2146,7 +2096,6 @@ Les crédits sont imputés en 2023 en dotations en fonds propres (catégorie 72)
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
@@ -2219,7 +2168,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t518 pages=64 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2254,7 +2202,6 @@ Le schéma d’emplois des opérateurs du programme 175 a été réalisé à hau
 - -2 ETP, musée Guimet.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 Le schéma d’emplois positif en 2023 de la RMN-GP s’explique notamment par l’application de la trajectoire des emplois du COP et par le renforcement de l’équipe projet des travaux du Grand Palais. Concernant l’EPV, le schéma d’emplois est justifié par la forte saisonnalité de l’établissement et la nécessité de recruter des renforts occasionnels.
 
@@ -2285,7 +2232,6 @@ Le schéma d’emplois positif en 2023 de la RMN-GP s’explique notamment par l
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2306,7 +2252,6 @@ Catherine Chevillot, présidente de l’établissement public depuis le 18 mars 
 Le projet scientifique et culturel d’établissement (PSCE) lancé en septembre 2021 a été adopté en décembre 2022. En découlant, le contrat d’objectifs et de performance (COP) couvrant la période 2023/2025 a été approuvé au conseil d’administration du 4 juillet 2023.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 Sur le plan social, l’année 2023 a été marquée par les élections du CSE qui se sont tenues au printemps, et par la signature d’un nouvel accord « Séniors ». Un plan unilatéral concernant l’égalité femmes-hommes a également été adopté.
 
@@ -2348,7 +2293,6 @@ S’agissant de la dotation en fonds propres, l’écart de -44 k€ entre les c
 Sur le programme 224, +45 k€ ont été versés dans le cadre du transfert d’un personnel entre le T2 et le T3.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -2394,7 +2338,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t151 pages=69 -->
 - **Titre** : TRÉSORERIE
@@ -2466,7 +2409,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t286 pages=70 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2508,7 +2450,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le taux global de consommation de l’enveloppe de fonctionnement est en effet de 85,2 % en AE et de 89,2 % en CP, du fait notamment de difficultés d’exécution des marchés multiservices. Après avoir déjà ralenti en 2022, les dépenses d’investissement sont de nouveau en baisse par rapport aux prévisions, victimes de la situation conjoncturelle de la Cité (nombreuses vacances de postes, dont celle du directeur des services techniques d’avril à septembre) et seuls 50 % des AE et 49,1 % des CP ont été consommés. L’opération de raccordement du palais de Chaillot au CPCU, dont la CAPa assure la maîtrise d’ouvragée déléguée pour le ministère de la culture, est traitée de manière extrabudgétaire en compte de tiers.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 L’exécution de l’enveloppe de personnel s’élève à 10 301 761 € en AE et CP, présentant un taux de consommation de 96,5 % et une progression globale de 1,8 % par rapport à 2022.
 
@@ -2542,7 +2483,6 @@ Au 31 décembre 2023, l’Établissement enregistrait 125,1 ETPT sous plafond, 6
 Fréquentation L’année 2023 est celle d’un nouveau record de fréquentation pour le CMN. Au 31 décembre, son réseau de monuments a enregistré plus de 11,6 millions de visiteurs. Une trentaine de monuments connaissent un niveau de fréquentation inédit, si l’on se réfère aux statistiques commençant à la veille des années 2000. C’est le cas des 10 monuments historiquement les plus fréquentés (Arc de Triomphe 1,9 M, Mont-Saint-Michel 1,6 M, Sainte-Chapelle 1,4 M, Panthéon 1 M, Carcassonne 0,6 M, la Conciergerie 0,6 M, Azay-le-Rideau 0,3 M, Angers 0,3 M, Aigues-Mortes 0,2 M et Pierrefonds 0,2 M), mais aussi de monuments de fréquentation plus modeste, tels que le château de Maisons ou le fort Saint-André de Villeneuve-lez-Avignon. Les expositions ont encore joué un rôle décisif, telles l’installation
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 « Arbre de vie » de l’artiste Joana Vasconcelos au château de Vincennes (160 k visiteurs) ou l’exposition « Paris, capitale de la gastronomie, du Moyen Âge à nos jours » (223 k visiteurs) à la Conciergerie. L’abbaye de Beaulieu-en-Rouergue, restaurée et rouverte en juin 2022 avec l’exposition permanente de la collection d’art contemporain Brache-Bonnefoi, maintient d’excellents chiffres de fréquentation : 26 k visiteurs en 2023 contre une moyenne annuelle de 8 k avant restauration. Enfin, d’autres monuments en région ont connu une dynamique de fréquentation particulièrement forte en 2023 : il s’agit notamment des châteaux de Fougères-sur-Bièvre et de La Motte-Tilly, du monastère de Saorge et de l’abbaye de Charroux ou encore du cloître de La Psalette à Tours. Projets
 
@@ -2591,7 +2531,6 @@ L’année 2023 étant la deuxième année du contrat d’objectifs et de perfor
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -2616,7 +2555,6 @@ L’écart de 28 635 k€ en AE et 29 754 k€ en CP entre les prévisions et l�
 Le CMN a également bénéficié de la part du programme 361 d’une compensation de la gratuité pour les personnels de l’Éducation nationale à hauteur de 831 k€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -2662,7 +2600,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 Le taux d’exécution de l’enveloppe d’investissement est élevé (99,8 % en AE). Le CMN porte 107,7 M€ de dépenses d’investissement, financées en partie grâce à son fonds de roulement. Ainsi, malgré une diminution du fonds de roulement de l’établissement de 49 M€, ce dernier s’établit à près de 126 M€ en fin d’année 2023 et sa trésorerie à 119 M€, en nette augmentation par rapport aux prévisions du budget initial.
 
@@ -2714,7 +2651,6 @@ Le taux d’exécution de l’enveloppe d’investissement est élevé (99,8 % e
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t151 pages=76 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2774,7 +2710,6 @@ Le taux d’exécution de l’enveloppe d’investissement est élevé (99,8 % e
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 En ce qui concerne les dépenses de personnel, leur augmentation par rapport à la prévision initiale s’explique principalement par l’impact des mesures gouvernementales mises en œuvre tout au long de l’année. Ainsi, la revalorisation du point d’indice au 1er juillet 2023, mais aussi l’effet en année pleine de la précédente hausse de 2022 ont engendré une hausse de +2,7 M€ de la masse salariale. La prime pouvoir d’achat et la prime exceptionnelle pour les agents contractuels ont, par ailleurs, engendré une dépense supplémentaire de +1 M€. L’augmentation des dépenses de fonctionnement par rapport à 2022 résulte de l’engagement du contrat multi-services de la Cité internationale de la langue française de Villers-Cotterêts et des dépenses de l’inauguration (+10,2 M€ en AE) ainsi que de l’engagement de la deuxième tranche triennale du bail abritant une partie des services du siège à la Porte des Lilas (+3,5 M€) et l’approvisionnement et les dépenses des libraires-boutiques (1,2 M€ en AE et 2 M€ en CP).
 
@@ -2802,7 +2737,6 @@ Si le solde budgétaire de l’établissement reste déficitaire, cela ne relèv
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. Le CMN a consommé 1472 ETPT sous plafond et 36 ETPT hors plafond en 2023. À fin 2023, le plafond d’emplois de l’établissement est saturé. Le CMN a recours à des renforts saisonniers et temporaires pour répondre à la hausse de la fréquentation.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CNAC-GP - Centre national d'art et de culture - Georges Pompidou
 
@@ -2825,7 +2759,6 @@ Au titre de la programmation culturelle, le Centre Pompidou a accueilli 25 spect
 L’antenne du Centre Pompidou à Metz, reflet de l’ancrage territorial du Centre, a accueilli 121 472 visiteurs dans l’exposition « Suzanne Valadon. Un monde à soi » et 167 602 visiteurs dans le cadre de l’exposition « La Répétition ». L’établissement a également poursuivi son rayonnement à l’international et la stratégie de redéploiement de son activité pendant la fermeture du site historique pour travaux en identifiant des partenaires qui constitueront la Constellation dont le Grand Palais. À l’étranger, l’implantation à Shanghai a été renouvelée jusqu’en 2029. Les partenariats avec Jersey City et Kanal Bruxelles se poursuivent en vue d’une ouverture des sites respectivement en 2026 et fin 2025.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 Des partenariats importants ont été noués pour les prochaines années avec la fondation Hanwha à Séoul ainsi que pour le conseil à Al Ula et des expositions hors-les-murs à San Francisco, Amsterdam et en Espagne via la fondation La Caixa.
 
@@ -2872,7 +2805,6 @@ S’agissant de la stratégie immobilière, après validation interministériell
 - Le versement d’une subvention au titre de la compensation de la protection sociale complémentaire (+193 k€).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 En investissement, la différence entre la LFI 2023 et le réalisé 2023 s’explique par l’application de la mise en réserve de précaution (-561 k€ en AE et -1 561 k€ en CP). L’établissement a également reçu en investissement une subvention de 3,4 M€ en AE et 186 k€ en CP pour la réalisation de son schéma directeur.
 
@@ -2924,7 +2856,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 Le résultat de l’année 2023 est supérieur de 4,3 M€ aux prévisions initiales grâce à une légère baisse des charges (-2 %) (dont -3 % sur les charges de fonctionnement), et grâce à une légère hausse des produits (+1,5 %), l’IAF est ainsi moindre par rapport aux prévisions (+5 M€). Grâce notamment à un financement de l’actif par des tiers plus élevé que prévu, le fonds de roulement augmente de 2,9 M€ pour atteindre près de 63 M€ au 31 décembre 2023.
 
@@ -2976,7 +2907,6 @@ Le résultat de l’année 2023 est supérieur de 4,3 M€ aux prévisions initi
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t151 pages=82 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3038,7 +2968,6 @@ Le résultat de l’année 2023 est supérieur de 4,3 M€ aux prévisions initi
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 En fonctionnement, le taux d’exécution des dépenses est de 99 %. En effet, l’augmentation de certaines dépenses (bâtiments et domaines +6 % et publics +3 %) est compensée par la diminution des dépenses de programmation culturelle (-15 %) et des fonctions support (-5 %).
 
@@ -3064,7 +2993,6 @@ Cette situation nécessite un prélèvement sur la trésorerie de l’établisse
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. Les équivalents temps plein travaillés (ETPT) s’établissent à 986,3 ETPT sur un plafond notifié de 1 009 ETPT (98 %), dont 73,6 ETPT titulaires de la fonction publique au 31/12/2023 (contre 75,6 ETPT en 2022). Les emplois hors plafond s’élèvent à 56,4 ETPT dont 45,6 ETPT financés par des conventions de partenariat (Implantations à l’étranger, itinérances…). Alors que l’établissement sature historiquement son plafond, l’écart à la réalisation s’explique par des délais de recrutement plus longs que prévus dans un contexte de fort renouvellement des équipes.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR EPMQB - Etablissement public du musée du quai Branly
 
@@ -3085,7 +3013,6 @@ Le musée organise, co-organise ou soutient l’organisation de nombreuses manif
 De plus, les expositions coproduites à l’étranger ont à nouveau rencontré un très bel accueil du public, à l’image de l’exposition Statues (80 000 visiteurs de décembre 2022 – juillet 2023 à Mexico City) ou encore de l’exposition Bollywood (85 000 visiteurs de janvier– juin 2023 à Abou Dabi). Par ailleurs le dispositif Quai Branly nomade, regroupant l’ensemble des actions du musée en hors les murs par domaine (santé, solidarité, territoires et éducation), a permis de décliner une série de projets à destination des publics les plus éloignés.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 En ce qui concerne les investissements, plusieurs chantiers significatifs se sont achevés, notamment le réaménagement de l’aire de livraison, la modernisation du système de suivi des jauges de sécurité, la rénovation de l’étanchéité des bassins du jardin, l’amélioration de l’éclairage des zones publique et notamment des vitrines du plateau des collections, ou encore le remplacement de certaines parties des réseaux de sprinkler ainsi que la poursuite d’une étude d’ampleur visant à établir un plan pluriannuel de rénovation de ces réseaux. Gouvernance et pilotage stratégique
 
@@ -3123,7 +3050,6 @@ Le contrat d’objectifs et de performance (COP) 2021-2023 de l’établissement
 - L’octroi d’une subvention de 88 k€ au titre de la compensation de la mesure de revalorisation exceptionnelle des contractuels.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 En investissement, le programme 175 a versé une subvention d’investissement courant à l’établissement à hauteur de 505 k€ ainsi qu’une subvention d’acquisitions de 262 k€.
 
@@ -3173,7 +3099,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t203 pages=87 -->
 - **Titre** : TRÉSORERIE
@@ -3223,7 +3148,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p088-t141 pages=88 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3289,7 +3213,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 Le taux d’exécution des dépenses de fonctionnement de l’établissement est de 99,1 %. Ce très bon taux d’exécution cache des disparités en fonction des natures de dépenses.
 
@@ -3319,7 +3242,6 @@ La trésorerie a été prélevée de 964 k€ durant l’exercice et s’élève
 Le schéma d’emplois en 2023 est négatif à hauteur de -1 ETP.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR EPV - Etablissement public du musée et du domaine national de Versailles
 
@@ -3364,7 +3286,6 @@ Par ailleurs, l’établissement a poursuivi sa politique d’expositions hors-l
 Concernant la programmation des travaux, l’établissement a poursuivi ses grands chantiers de restauration, notamment avec la restauration du salon de l’œil de Bœuf, de la sacristie de la Chapelle Royale, de la grille d’Honneur, du Char d’Apollon, de la cour des bouches, des grilles de l’Orangerie, du Buffet d’eau, et avec le réaménagement de la galerie d’histoire. L’établissement a également poursuivi l’avancement de la phase 2 de son schéma directeur, avec la présentation en Commission ministérielle des projets immobiliers de la culture puis en Commission nationale du patrimoine et de l’architecture des travaux de mise en sécurité-sûreté, rénovation technique des réseaux et traitement climatique du corps central nord du château (correspond aux deux tiers du corps central). Conduits sous la maîtrise d’ouvrage délégué de l’OPPIC, ces travaux seront lancés en septembre 2024 et phasés sur 7 ans afin de limiter les fermetures au public de ces espaces prestigieux (chambre du Roi, galerie des Glaces).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3408,7 +3329,6 @@ Un contrat d’objectifs et de performance, couvrant la période 2023-2026, a é
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -3456,7 +3376,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 Le résultat de l’année 2023 est bénéficiaire (12,2 M€) et nettement supérieur aux prévisions initiales (+35,3 M€) qui anticipaient un résultat déficitaire (-23,0 M€). L’amélioration du résultat procède d’une importante progression des produits (+31,3 M€) conjuguée à une baisse des charges (-4,0 M€).
 
@@ -3496,7 +3415,6 @@ La hausse des ressources et la baisse des emplois conduisent à constater une au
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t130 pages=94 -->
 - **Unité** : (en milliers d'euros)
@@ -3560,7 +3478,6 @@ La hausse des ressources et la baisse des emplois conduisent à constater une au
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t127 pages=95 -->
 - **Unité** : (en milliers d'euros)
@@ -3595,7 +3512,6 @@ Entre les prévisions du budget initial et l’exécution des dépenses 2023 (+2
 - une augmentation en AE des dépenses dédiées aux patrimoines (+4,6 M€, soit +6,3 %) liée à des opérations de travaux non prévues au moment de l’élaboration du budget initial ou censées avoir été engagées fin 2022 mais n’ayant pu l’être ; et une diminution des CP (-4,4 M€, soit -4,6 %) s’expliquant principalement par des acquisitions de collections non réalisées (-1 M€) et des crédits non consommés sur les travaux d’investissement immobilier (-1,8 M€) ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 - la stabilité des dépenses ayant trait à la connaissance du patrimoine et à la diffusion culturelle (-0,5 M€ en AE et +0,1 M€ en CP) ;
 
@@ -3627,7 +3543,6 @@ Entre les prévisions du budget initial et l’exécution des dépenses 2023 (+2
 L’établissement a poursuivi en 2023 les travaux de restauration de la cathédrale nécessaires à sa réouverture en 2024, après avoir conclu près d’une centaine de marchés de travaux, mobilisant des compétences dans toute la France. Les travaux de nettoyage intérieur, de restauration des maçonneries, des charpentes et des couvertures de la flèche, du transept, du chœur et de la nef ont ainsi été poursuivis. La charpente de la flèche, notamment, a été achevée en fin d’année, permettant la repose du coq au sommet de la cathédrale le 16 décembre 2023.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 L’année 2023 a également vu la mise en œuvre d’actions d’information sur le déroulement du chantier et de valorisation des métiers et des savoir-faire qui contribuent à la renaissance de la cathédrale (inauguration de la maison du chantier et des métiers, village du chantier lors des journées européennes du patrimoine, lancement de la mallette pédagogique, journal des donateurs…).
 
@@ -3662,7 +3577,6 @@ Le contrat d’objectifs et de performance (COP) 2020-2024 de l’établissement
 Conformément à l’article 9 de la loi du 20 juillet 2019, les recettes de l’établissement sont notamment constituées de subventions de l’État issues du produit des fonds de concours provenant de la souscription nationale prévue par la même loi, ainsi que de ressources propres provenant principalement de conventions de mécénat conclues en propre par l’établissement. Les subventions issues de la souscription sont versées à l’établissement en fonction de l’avancement du chantier et après appels de fonds auprès des fondations collectrices.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 Sur le fondement de ce mécanisme de financement, l’EP RNDP a perçu, en 2023, 113,4 M€ en AE=CP issus de la souscription dont 10,2 M€ en fonctionnement et 103,2 M€ en investissement. Les crédits en fonctionnement comprennent en sus une subvention du programme 175 déléguée en gestion de 228 k€ pour le financement du loyer de ses locaux, cité Martignac, à Paris.
 
@@ -3712,7 +3626,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 Le résultat de l’année 2023, excédentaire de 3,7 M€, est en amélioration de 1,1 M€ par rapport aux prévisions initiales qui anticipaient un résultat bénéficiaire de 2,6 M€ compte tenu des modalités de comptabilisation des recettes inscrites au plan de financement retenues (approximation conventionnelle).
 
@@ -3750,7 +3663,6 @@ La diminution des emplois étant inférieure à la diminution des ressources, un
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t130 pages=100 -->
 - **Unité** : (en milliers d'euros)
@@ -3812,7 +3724,6 @@ La diminution des emplois étant inférieure à la diminution des ressources, un
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 <!-- tableau id=p101-t127 pages=101 -->
 - **Unité** : (en milliers d'euros)
@@ -3845,7 +3756,6 @@ En exécution 2023, la répartition des dépenses (en CP) par rapport à celle o
 Le solde budgétaire excédentaire (1,3 M€) augmente par rapport aux prévisions initiales qui anticipaient un solde excédentaire à hauteur de 0,8 M€ (soit +0,5 M€). Cette hausse du solde budgétaire résulte d’une baisse des dépenses (-30,2 M€) légèrement supérieure à celle des recettes (-29,7 M€). La diminution des recettes réside essentiellement dans celle des subventions issues des fonds de concours (-29,8 M€) conformément au plan de financement de la deuxième phase de travaux. La baisse des dépenses résulte principalement de la diminution des dépenses d’investissement (-25,5 M€) principalement liée au report sur les exercices suivants de la quote-part non consommée de la provision pour aléas et imprévus inscrite au budget des travaux de restauration de la cathédrale. Les dépenses de fonctionnement sont en outre inférieures de 4,2 M€ au montant prévu, principalement du fait du report sur 2024 de l’engagement et du paiement d’un contrat d’assurance. Fin 2023, la trésorerie est abondée de 1,2 M€. Elle s’établit ainsi à 46,7 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t151 pages=102 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3879,7 +3789,6 @@ L’année 2023 a été la deuxième année pleine de fonctionnement de l’éta
 Thomas Velter, directeur général de l’établissement depuis le 9 mars 2020, dispose d’une lettre de mission signée le 2 décembre 2021 par la ministre de la Culture et la ministre de la Transition écologique. Il exerce également les fonctions d’administrateur de l’abbaye du Mont-Saint-Michel. Deux réunions du conseil d’administration se sont tenues en 2023 et deux consultations écrites ont été organisées, sous la présidence de Hervé Morin, président du conseil régional de Normandie. Le conseil d’administration a délibéré notamment sur le contrat d’objectifs et de performance 2023-2025, la gestion des flux touristiques, le contrôle interne budgétaire et comptable, les autorisations d’occupation temporaire du domaine public, les conditions générales modifiées d’emploi, de recrutement et de rémunération des personnels.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 L’établissement public a engagé une démarche d’élaboration de son schéma pluriannuel de stratégie immobilière (SPSI).
 
@@ -3930,7 +3839,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t141 pages=104 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3965,7 +3873,6 @@ Les emplois s’élèvent à 804 k€. Ils diminuent de 1 059 k€ par rapport a
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 <!-- tableau id=p105-t154 pages=105 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4026,7 +3933,6 @@ Les emplois s’élèvent à 804 k€. Ils diminuent de 1 059 k€ par rapport a
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t151 pages=106 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4084,7 +3990,6 @@ Ces évolutions sont les suivantes :
 - Des écarts d’estimations mesurés sur les fonctions support (+210 k€ en AE lié à des marchés non prévus au BI (SPSI, contrôle interne et RGPD) mais -4 k€ en CP).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 - Enveloppe Investissements :
 
@@ -4120,7 +4025,6 @@ La hausse des recettes est portée par la progression des recettes propres (+2 1
 Pour rappel, les fonctionnaires territoriaux issus de l’ancien Syndicat Mixte sont désormais mis à disposition par le conseil départemental de la Manche. Par ailleurs, l’accueil du public est assuré par des salariés mis à disposition par l’Office de Tourisme, conformément à la convention adoptée en décembre 2021, reconduite en décembre 2022.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Etablissement public du château de Fontainebleau
 
@@ -4143,7 +4047,6 @@ L’élaboration de la phase 3 fait l’objet de réunions techniques régulièr
 Enfin, un audit du dispositif de contrôle interne financier (CIF) de l’établissement a été mené par les services du contrôle budgétaire et comptable ministériel (CBCM) : il fait ressortir un degré de maturité de la maîtrise des risques qualifié de « standardisé » ; le plan de contrôle interne 2024 permettra de mettre en œuvre les recommandations du contrôle. Le pilotage financier a également été renforcé avec la mise en place de la comptabilité analytique à compter du 1er janvier 2023.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t165 pages=109 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4191,7 +4094,6 @@ Le programme 224 a versé une subvention de 90 k€ à l’établissement au tit
 - Action 3 : 2 113 837 € AE et 10 011 854 € CP.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -4237,7 +4139,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 <!-- tableau id=p111-t151 pages=111 -->
 - **Titre** : TRÉSORERIE
@@ -4309,7 +4210,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t286 pages=112 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4357,7 +4257,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 - Pour la politique des publics : un surcoût de 78 k€ AE et 227 k€ CP pour l’accueil du public, essentiellement au titre des frais de surveillance avec la revalorisation issue de l’accord de branche des entreprises de prévention et de sécurité. Plusieurs dépenses de médiation ou d’EAC ont entraîné des moindres coûts que lors des prévisions initiales.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 2 Conserver, restaurer, valoriser le patrimoine :
 
@@ -4392,7 +4291,6 @@ Un surcoût limité de 18 k€ et 34 k€ CP sur les dépenses liées au parc et
 \1. Moderniser la gestion de l’établissement : 1,9 M€ AE ET 2,3 M€ CP (soit -0,5 M€ AE et -0,5 M€ CP par rapport au BI 2023) :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 - En masse salariale : une économie de -98 k€ par rapport au BI 2023, essentiellement au titre des heures mécénat et en raison du recours à des contrats dont le coût est moins élevé. En effet, malgré un poste vacant en 2023, l’établissement a su optimiser la gestion de son plafond d’emplois T3, qui est saturé (consommation moyenne annualisée = 8 ETPT), grâce à cinq contrats courts.
 
@@ -4424,7 +4322,6 @@ La trésorerie s’établit à 18,7 M€, conséquence d’un prélèvement sur 
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. Le plafond des emplois rémunérés par l’établissement a été rehaussé de +2 ETPT en gestion (8 ETPT). L’établissement sature son plafond d’emplois T3 (8 ETPT) et approche de la saturation du plafond T2 (137 ETPT), soit un taux de consommation de 95 %. Le plafond d’emplois T2 est concerné par de nombreux départ à la retraite (soit environ 20 % des effectifs au cours de la période 2023-2026). Néanmoins, l’anticipation des départs avec la publication en amont des fiches de postes et le recours au tuilage contribue à réduire la vacance frictionnelle infra-annuelle qui résulte de la durée incompressible des procédures de recrutement. Enfin, l’établissement poursuit et développe le recours à l’apprentissage (emplois hors plafond), avec 3 contrats à la rentrée 2023.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 #### OPÉRATEUR INRAP - Institut national de recherches archéologiques préventives
 
@@ -4457,7 +4354,6 @@ L’établissement est doté d’un schéma directeur des systèmes d’informat
 - Archipel qui ambitionne non seulement l’harmonisation, la clarification et la stabilisation des pratiques et des systèmes numériques scientifiques, mais également la création d’une plateforme d’accès innovante aux données archéologiques issues des recherches de l’Institut.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 Les échéances des projets NéoNum et Archipel devraient permettre leur aboutissement sur 2024. A cet effet, en date du 27 novembre 2023, le conseil d’administration a approuvé la prorogation du SDSI 2018-2022 sur les années 2023 et 2024.
 
@@ -4504,7 +4400,6 @@ Le nouveau schéma pluriannuel de stratégie immobilière 2024-2028 dit de 3e g�
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 L’INRAP a obtenu une subvention de la part du programme 175 en augmentation de 36 492 k€ par rapport à la prévision, dont 1 089 k€ au titre de son investissement courant. L’écart restant entre la LFI et l’exécution 2023 provient, pour la SCSP, de :
 
@@ -4543,7 +4438,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t141 pages=118 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4588,7 +4482,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 <!-- tableau id=p119-t130 pages=119 -->
 - **Unité** : (en milliers d'euros)
@@ -4654,7 +4547,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t251 pages=120 -->
 - **Unité** : (en milliers d'euros)
@@ -4692,7 +4584,6 @@ Concernant les dépenses d’investissement, le taux d’exécution des AE est d
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. La consommation moyenne annuelle des ETPT, tous statuts confondus, s’établit à 2 080 ETPT pour l’exercice 2023 (2 020 ETPT sous plafond et 60 ETPT hors plafond). Cette consommation montre une stabilité par rapport à l’exécution 2022 (2 079 ETPT). Elle se compose de 1 807 ETPT en CDI et 273 ETPT en CDD. L’INRAP a entièrement consommé son plafond d’emplois fixé en 2023 à 2020 ETPT.
 
@@ -4715,7 +4606,6 @@ La programmation a pu mettre en avant les collections de design, de mode, des ar
 Plusieurs projets stratégiques ont été lancés en 2023. Les travaux du futur Cabinet des Arts graphiques ont commencé en fin de l’année et permettront de créer un espace parfaitement approprié à la conservation de l’ensemble des collections d’arts graphiques du musée (dessins, photographies et papiers peints), mais aussi à leur consultation par le public et par les chercheurs dans une salle de lecture qui ouvrira en 2025. Le traitement des œuvres se poursuit en parallèle. Le premier entraînement d’un modèle d’intelligence artificielle pour l’indexation des œuvres (dessins) a été lancé.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 Les œuvres de très grand format, notamment le mobilier et les papiers peints, ont été transférés dans les nouvelles réserves au Bourget (environ 10 000 œuvres en tout) ; ce nouvel espace de stockage de 3 000 m², attribué par le ministère de la Culture au musée des Arts décoratifs, permet de rationnaliser la répartition des œuvres de grand format entre les différentes réserves du musée.
 
@@ -4747,7 +4637,6 @@ L’association « Les Arts Décoratifs » est dirigée, depuis janvier 2019, pa
 Sur le programme 175, l’écart de 526 k€ de subvention pour charges de service public provient de l’application de la mise en réserve de précaution. En investissement, 168 k€ complémentaires en AE et en CP ont été notifiés par le programme 175 pour 2023 et en fin de gestion, 400 k€ complémentaires ont été versés au titre des dépenses d’investissement du musée Nissim de Camondo. L’établissement a également obtenu une subvention de 214 k€ du programme 361 au titre de la compensation de la gratuité pour le personnel enseignant.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t151 pages=123 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4791,7 +4680,6 @@ Doté d’un nouveau projet stratégique en 2022 avec l’arrivée de son nouvea
 L’ouverture, en décembre 2023, de « Populaire ? », première exposition permanente présentant les collections du Mucem, s’est inscrite au cœur de la démarche d’ouverture à de nouveaux publics. Elle ambitionne de s’adresser au public le plus large. Cette collection est « faite d’objets du quotidien de choses de la vie, à la frontière de la civilisation et de l’intime, qui disent beaucoup de ce que nous sommes ensemble. Son pouvoir d’émerveillements, de questionnements et d’émotions est un atout ».
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 Le Mucem s’est aussi engagé dans une démarche de soutien aux soins, dans la lignée des préconisations de l’OMS reconnaissant l’apport de la culture. Ainsi, le musée a signé le 7 décembre dernier avec l’AP-HM un nouveau partenariat qui prévoit la mise en œuvre de projets communs inédits sur la santé mentale, l’organisation de visites virtuelles pour les patients immobilisés, des visites spécialement dédiées aux soignants.
 
@@ -4836,7 +4724,6 @@ Sur le programme 175, l’écart de 1 052 k€ de la subvention de charges pour 
 En investissement, un complément de 553 k€ par rapport à la LFI 2023 a été versé à l’établissement. Enfin, le programme 361 a versé une subvention de 35 k€ au titre de la compensation de la gratuité pour les enseignants
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -4882,7 +4769,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t151 pages=126 -->
 - **Titre** : TRÉSORERIE
@@ -4954,7 +4840,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t298 pages=127 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4996,7 +4881,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Les dépenses de fonctionnement n’ont été exécutées qu’à 94 % en raison notamment de nombreuses économies dans le fonctionnement des services (-6 % par rapport au BI) et de reports (déprogrammation de l’exposition « Clin d’œil – Damien Hirst » par exemple ou conventions de coédition d’ouvrages non finalisées en 2023). Par ailleurs, la revalorisation du marché de sécurité/sûreté n’a pas été engagée et certaines de ses prestations ont été reportées en 2024.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 Concernant l’investissement, le taux d’exécution des dépenses est de 98 % en AE et de 104 % en CP. Cela résulte de l’augmentation des coûts de certains projets malgré le non-achèvement de l’opération des portes du préau et l’impossibilité de finaliser le décompte général définitif de l’opération de rénovation de la Tour du Fanal en 2023 (-62 k€). D’autres projets n’ont également pas pu aboutir comme la réfection des portes de la Galerie des officiers haute. Avec des dépenses en baisse de 4,7 % et des recettes stables (légère augmentation de 0,7 %), le déficit budgétaire est en amélioration de 1,5 M€ et s’élève à -1 M€. Le prélèvement sur la trésorerie de l’établissement est ainsi de 1 M€, contrairement aux 2,5 M€ initialement prévus. Au 31 décembre 2023, le montant de la trésorerie est de 12,2 M€.
 
@@ -5028,7 +4912,6 @@ L’année 2023 est marquée par un record historique de fréquentation dans les
 Les expositions ont connu un très grand succès, qu’il s’agisse de Manet-Degas, Pastels. De Millet à Redon, Van Gogh à Auvers-sur-Oise : les derniers mois et Louis Janmot : le Poème de l’âme au musée d’Orsay, ou encore Matisse. Cahiers d’art, le tournant des années 30 et Modigliani : un peintre et son marchand au musée de l’Orangerie, sans oublier les expositions d’artistes contemporains dans les deux musées. L’année a également été marquée par le développement de nombreux dispositifs à destination des enfants et des familles, objectif prioritaire dans le cadre de la politique de reconquête du public français : nouveaux ateliers pédagogiques à l’Orangerie, rendez-vous réguliers (tel que le programme des « Vacances à Orsay ») qui ont accueilli plus de 20 000 participants, sans compter les 180 000 élèves qui ont pu visiter les deux musées (+21 % par rapport à 2022). Au total, la fréquentation des moins de 26 ans issus de l’Union européenne a augmenté de plus de 5 % par rapport à 2022 au musée d’Orsay et de plus de 6 % au musée de l’Orangerie.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 La médiation numérique a également été développée dans les deux musées. Pour la première fois, une exposition (Van Gogh à Auvers-sur-Oise. Les derniers mois) a été enrichie d’une expérience de réalité virtuelle, ainsi que d’un dispositif de médiation numérique s’appuyant sur l’intelligence artificielle, développée par une société française.
 
@@ -5076,7 +4959,6 @@ Le COP comprend 21 indicateurs, avec un fort renouvellement des approches : 10 i
 - l’application de la mise en réserve de précaution pour la SCSP (-811 k€) ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Budget général / Budget annexe -->
 
 - le versement d’une subvention au titre de la compensation de la mesure de compensation partielle du dispositif de prise en charge de la protection sociale complémentaire (+121 k€) ;
 
@@ -5115,7 +4997,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t141 pages=131 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5164,7 +5045,6 @@ Il en résulte une capacité d’autofinancement (CAF) qui s’établit à 24,3 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p132-t130 pages=132 -->
 - **Unité** : (en milliers d'euros)
@@ -5230,7 +5110,6 @@ Il en résulte une capacité d’autofinancement (CAF) qui s’établit à 24,3 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 <!-- tableau id=p133-t127 pages=133 -->
 - **Unité** : (en milliers d'euros)
@@ -5255,7 +5134,6 @@ La diminution des dépenses d’investissement résulte principalement d’une s
 La hausse des recettes est principalement liée à la progression des ressources propres (+17,4 M€, soit +30 %). La billetterie a progressé de +13,3 M€ par rapport aux prévisions du budget initial 2023, et les coproductions, tournées et itinérances d’expositions de +1,4 M€ avec la reprise des expositions internationales. Les recettes issues de la valorisation des collections progressent de +1,9 M€ avec la modification de l’échéancier de versement de l’Agence France Museum pour les expositions et prêts Abou Dabi ; et de +1,8 M€ pour la valorisation des domaines. D’autre part, les mécénats et parrainages, les activités commerciales et les recettes diverses ont diminué à hauteur de 1 M€ par rapport à la cible. Les recettes sont également en hausse avec la progression de la subvention pour charges de service public au titre notamment de la compensation des mesures catégorielles (+296 k€, soit +1 %) tandis que les financements de l’État fléchés diminuent (-143 k€, soit -71 %) avec le décalage de l’encaissement à 2024 du fonds régional pour le Tourisme d’Île-de-France pour la rénovation de la terrasse du 5e étage du musée d’Orsay. Enfin, les autres financements publics fléchés augmentent (+300 k€) avec la subvention de la Métropole du Grand Paris pour soutenir les activités de l’établissement dans le cadre de l’Olympiade Culturelle 2023-2024. La trésorerie est abondée de 26,9 M€, dont 19,1 M€ d’abondement de la trésorerie fléchée, et atteint un niveau final à 75,0 M€ au 31/12/2023. Si ce niveau de trésorerie est élevé, il est essentiel au financement du projet pluriannuel d’investissement de l’établissement. En effet, dans les perspectives actuelles, le niveau de trésorerie passerait sous les 30 jours (seuil prudentiel de l’EPMOO) à partir de 2030.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t151 pages=134 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5297,7 +5175,6 @@ La programmation culturelle et le déploiement de temps privilégiés de visite 
 - Le lancement, en octobre 2023, des « Mardis scolaires », programme qui garantit des conditions de visite exceptionnelles aux scolaires le jour de fermeture au public ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 - Le festival grand public « Les étés du Louvre » s’est tenu au musée durant l’été 2023, proposant une programmation riche composée de séances de cinéma, concerts, pièces de théâtre, activités en famille et visites guidées exclusives des collections menées par des artistes contemporains, autant de manières de créer de nouveaux dialogues entre les visiteurs et le musée ;
 
@@ -5346,7 +5223,6 @@ La Présidente-Directrice de l’établissement, Laurence des Cars, a été nomm
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Sur le programme 175, l’écart de subvention pour charges de service public de +247 k€ entre les crédits votés en LFI 2023 et l’exécution 2023 s’explique par :
 
@@ -5361,7 +5237,6 @@ L’établissement a bénéficié en cours de gestion d’une subvention du prog
 L’établissement a également bénéficié en cours de gestion d’une subvention du programme 361 « Transmission des savoirs et démocratisation de la culture » à hauteur de 828 k€ en AE=CP au titre de la compensation de la mesure de gratuité en faveur de la communauté́ éducative, ainsi que 10 k€ en AE=CP au titre de l’enrichissement du support d’activité « Osez le Louvre ».
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -5409,7 +5284,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 L’augmentation des produits résulte principalement de la progression des ressources propres encaissables (+7,7 M€) compte tenu de la hausse des recettes de billetterie et des recettes de valorisation du domaine mais également de la hausse des produits non encaissables (+2,2 M€) et plus particulièrement de celle de la quote-part des subventions d’investissement virée au résultat de l’exercice (+1,3 M€).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 La baisse des charges réside principalement dans l’ajustement de la provision correspondant au reversement au Fonds de dotation du produit de la licence de marques du Louvre Abu Dhabi pour 2024 (-15 M€).
 
@@ -5447,7 +5321,6 @@ La trésorerie enregistre un niveau de 230 M€ au CF 2023, soit +82,5 M€ par 
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t130 pages=139 -->
 - **Unité** : (en milliers d'euros)
@@ -5513,7 +5386,6 @@ La trésorerie enregistre un niveau de 230 M€ au CF 2023, soit +82,5 M€ par 
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p140-t127 pages=140 -->
 - **Unité** : (en milliers d'euros)
@@ -5553,7 +5425,6 @@ La SCSP intègre notamment la compensation versée au titre des mesures catégor
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. L’écart entre le plafond voté en LFI 2023 et l’exécution 2023 s’élève à -33 ETPT. La consommation des effectifs sous plafond a augmenté de 19 ETPT entre 2022 et 2023 (en moyenne annuelle ETPT). Le schéma d’emplois au sens strict réalisé en 2023 est en revanche de -1,5 ETP. La consommation des effectifs hors plafond est de 40 ETPT.
 
@@ -5572,7 +5443,6 @@ L’année 2023 aura également permis de lancer officiellement le nouveau site 
 Yannick Lintz a été nommée, par décret du 24 octobre 2022, présidente de l’établissement à compter du 1er novembre 2022. L’année 2023 aura donc été la première année de plein exercice de la nouvelle présidente.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 Après le rapport de l’Inspection Générale des Affaires Culturelles (IGAC) remis en mai 2022, l’année 2023 a été l’occasion pour l’établissement de recevoir les conclusions de la mission de l’Inspection générale des Finances (IGF), conduite entre novembre 2022 et janvier 2023, portant sur le contrôle des activités de l’établissement. Ces deux rapports soulignent notamment l’importance de redonner une vision stratégique à l’établissement, appuyée sur un modèle économique clarifié. Dans ce contexte, l’établissement a présenté au dernier conseil d’administration de l’année un nouveau contrat d’objectifs et de performance (COP) pour la période 2023-2026. Riche de 3 axes et de 12 objectifs, ce COP est aussi le premier pour l’établissement à disposer d’indicateurs chiffrés et mesurables (17 au total) et d’une trajectoire financière associée.
 
@@ -5610,7 +5480,6 @@ Enfin, la nouvelle présidente de l’établissement a souhaité, en 2023, engag
 - le versement d’une subvention complémentaire de 500 k€ en AE=CP au titre du soutien à l’activité de l’établissement.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 En investissement, l’écart de +111 k€ s’explique par le versement complémentaire en gestion d’une subvention de 36 k€ compte tenu de la diminution de la réserve de précaution au niveau du programme ainsi que l’application de la réserve de précaution pour la subvention d’acquisitions (-52 k€).
 
@@ -5645,7 +5514,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p144-t141 pages=144 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5690,7 +5558,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 <!-- tableau id=p145-t130 pages=145 -->
 - **Unité** : (en milliers d'euros)
@@ -5756,7 +5623,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p146-t127 pages=146 -->
 - **Unité** : (en milliers d'euros)
@@ -5800,7 +5666,6 @@ Le solde budgétaire de l’établissement, prévu au BI 2023 en déficit à -6,
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 L’écart de +1 ETPT entre la prévision et l’exécution 2023 pour les emplois sous-plafond rémunérés par l’opérateur est lié au relèvement, en gestion, du plafond d’emploi de l’établissement (+3 ETPT).
 
@@ -5829,7 +5694,6 @@ Charles Villeneuve de Janti a été nommé, par arrêté du 12 mai 2023, directe
 Les personnalités qualifiées du conseil d’administration ont été renouvelées le 26 octobre 2023. Parmi celles-ci, Rémi Labrusse, professeur d’histoire de l’art contemporain à l’EHESS, a été reconduit dans ses fonctions de président du conseil d’administration.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t165 pages=148 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5857,7 +5721,6 @@ Sur le programme 175 « Patrimoines », l’écart de -46 k€ entre les crédit
 - Le versement d’une subvention compensatoire de 3,5 k€ pour les mesures salariales Par ailleurs, les écarts en investissement s’expliquent par une subvention complémentaire de 400 k€ pour les travaux futurs au musée Gustave Moreau. Ces travaux concernent l’amélioration du climat, l’accessibilité et la rénovation des verrières au musée Moreau. De même, l’obtention de crédits à hauteur de 10 874k € dans le cadre de l’appel à projet « Résilience 2 » a permis de changer les fenêtres donnant sur la rue de Clichy pour améliorer l’isolation et réaliser ainsi des économies d’énergie.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -5912,7 +5775,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p150-t154 pages=150 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5975,7 +5837,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t151 pages=151 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6032,7 +5893,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. L’EPA dispose comme en 2022 d’un apprenti hors plafond et a bénéficié en gestion de l’augmentation de 3 ETPT sous plafond. Un nouvel apprenti est accueilli au musée Henner à compter du mois de septembre.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Musée Picasso
 
@@ -6055,7 +5915,6 @@ Enfin, le projet de réserves mutualisées avec le Centre Pompidou à Massy se p
 Cécile Debray a été nommée présidente de l’établissement le 15 novembre 2021.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 Mis en suspens en raison de la crise sanitaire, les travaux de renouvellement du contrat d’objectifs et de performance (COP) devraient aboutir à l’adoption d’un contrat couvrant la période 2024-2027 ayant vocation à s’inscrire dans les axes du nouveau projet scientifique et culturel en cours de définition par la nouvelle présidence.
 
@@ -6097,7 +5956,6 @@ Une subvention d’investissement de 495 k€ a été versée par le programme 1
 Le programme 361 a également versé une subvention de 25 k€ au titre de la compensation de la gratuité pour les enseignants.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -6143,7 +6001,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t151 pages=155 -->
 - **Titre** : TRÉSORERIE
@@ -6215,7 +6072,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p156-t320 pages=156 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6257,7 +6113,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Concernant les dépenses de fonctionnement, leur taux d’exécution est de 97,5 %. Plusieurs opérations n’ont en effet pu être réalisées (déménagement des bibliothèques, paiement des travaux pour l’exposition de Sophie Calle ou coédition du catalogue lié à l’exposition Faith Ringgold décalés à 2024, non-engagement de la tranche optionnelle du marché d’AMO relatif au Centre d’études Picasso…) ou ont fait l’objet d’économies (frais d’emprunts d’œuvres pour l’exposition Léonce Rosenberg par exemple). En revanche, les dépenses liées aux accords-cadres de sûreté/sécurité et de nettoyage ont été sur-exécutées en CP, de même que les dépenses de fluides.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 Le taux d’exécution des dépenses d’investissement atteint quant à lui 59 % en AE et 48 % en CP. Malgré d’importantes opérations de travaux engagées en 2023 (lancement de l’aménagement du Centre d’études Picasso pour 203 k€ d’AE et 29 k€ de CP, aménagement des réserves actuelles pour 65 k€ de CP, travaux liés à l’opération de ré-accrochage des collections pour 49 k€ d’AE et 24 k€ de CP…), la sous-exécution des crédits d’investissement résulte du décalage de projets et notamment de l’aménagement du 18 rue de la Perle (-210 k€ par rapport au BI en AE et -232 k€ en CP), des bureaux de l’ancien Minutier des Archives (-51 k€ en AE et -57 k€ en CP par rapport au BI) ou encore du hall d’accueil de l’Hôtel Salé (-30 k€).
 
@@ -6281,7 +6136,6 @@ Malgré 6,5 % de dépenses en moins par rapport au BI 2023, le solde budgétaire
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. En 2023, l’établissement constate une baisse du taux de consommation des emplois hors-plafond par rapport à celui de l’année 2022. L’année 2023 se distingue par un renouvellement significatif de ses équipes, notamment sur les emplois de direction (2 postes) et de chef de département (3 postes). La gestion de la vacance frictionnelle sur le titre 3 a permis de renforcer les équipes dans l’attente des recrutements par le recours de CDD renfort. Parallèlement, la baisse constatée de l’exécution du hors plafond s’explique notamment par le choix de proposer un CDD renfort (sous-plafond de l’établissement) aux apprentis (hors-plafond) dont les contrats sont arrivés à terme en cours d’année.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Rmn-GP - Réunion des musées nationaux - Grand Palais
 
@@ -6304,7 +6158,6 @@ En termes d’investissement, l’établissement a poursuivi la conduite du proj
 Depuis le mois de septembre 2023, Didier Fusillier occupe les fonctions de président de Grand Palais RMN. Par ailleurs, à l’exception de Christian Giacomotto, cinq nouvelles personnalités qualifiées ont été nommées au Conseil d’administration de l’établissement permettant d’apporter un autre regard sur ses activités. Les membres du Comité d’orientation stratégique doivent être renouvelés.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 <!-- tableau id=p159-t165 pages=159 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6356,7 +6209,6 @@ En investissement, l’écart de 3,2 M€ en AE et de 2,9 M€ en CP s’expliqu
 Le programme 361 a versé 64 k€ à la Rmn-GP au titre de la compensation de la gratuité pour les enseignants et 400 k€ dans le cadre de l’organisation des olympiades culturelles. Par ailleurs, le programme 131 « création » a versé une subvention d’investissement de 50 k€ afin de contribuer à un projet de prototypage d’un dispositif immersif multimédia.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -6402,7 +6254,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 <!-- tableau id=p161-t177 pages=161 -->
 - **Titre** : TRÉSORERIE
@@ -6447,7 +6298,6 @@ Les effectifs hors plafond, localisés sur les activités commerciales, sont com
 Le schéma d’emplois est positif à hauteur de +26 ETP en 2023. Le schéma d’emplois positif en 2023 de la RMN-GP s’explique notamment par l’application de la trajectoire des emplois du COP et par le renforcement de l’équipe projet des travaux du Grand Palais.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR EPPD - Etablissement public du palais de la porte Dorée
 
@@ -6502,7 +6352,6 @@ L’établissement a conclu avec l’État un contrat d’objectif et de perform
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. La différence entre la LFI 2023 et l’exécution sur le programme 175 s’élève à +464 k€. Elle s’explique par :
 
@@ -6517,7 +6366,6 @@ Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023
 La différence entre la LFI 2023 et l’exécution sur le programme 361 s’explique par l’obtention d’une subvention de 210 k€ dans le cadre du projet « olympiade culturelle ».
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -6563,7 +6411,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 165 -->
 
 <!-- tableau id=p165-t151 pages=165 -->
 - **Titre** : TRÉSORERIE
@@ -6637,7 +6484,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t342 pages=166 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6677,7 +6523,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 Concernant les recettes, l’établissement a bénéficié de subventions complémentaires en cours de gestion (+677 k€) et de financements fléchés supérieurs aux prévisions (+687 k€). L’établissement a bénéficié des crédits du plan de résilience pour deux opérations d’investissement abondant les financements de l’État fléchés pour (+1,143 M€). Les ressources propres sont également supérieures aux prévisions grâce aux bons résultats sur la billetterie et les locations d’espaces (+188 k€). Le solde budgétaire est conforme aux prévisions (2,769 M€ au BI contre 2,787 M€ au CF).
 
@@ -6709,7 +6554,6 @@ Concernant les emplois rémunérés par l’État sur le titre 2, la consommatio
 # PROGRAMME 131 : Création
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6738,7 +6582,6 @@ La mise en œuvre du plan artistes-auteurs s’est également poursuivie en 2023
 Le conseil d’administration de la Sécurité sociale des artistes-auteurs a été désigné après une enquête de représentativité, et il a procédé à la fin du premier semestre 2023 à la création de sa commission d’action sociale. Le décret du 28 août 2020, relatif à la nature des activités et des revenus des artistes-auteurs et à la composition du conseil d’administration de tout organisme agréé prévu à l’article R.382-2 du code de la sécurité sociale, véritable pierre angulaire du statut d’artiste-auteur, a ainsi été entièrement mis en œuvre aujourd’hui.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 Par ailleurs, le lancement en juin 2023 d’un observatoire des artistes-auteurs, dont la première réunion de travail a eu lieu en septembre 2023, permet désormais de connaître finement la structuration des revenus des artistes-auteurs.
 
@@ -6755,7 +6598,6 @@ Dans le domaine des arts visuels, les travaux de relocalisation du Centre nation
 A l’automne 2023, le ministère a dû se résoudre à abandonner le projet de Cité du théâtre qui devait réunir sur le site de Berthier trois établissements nationaux (Odéon, Comédie Française et le Conservatoire national supérieur d’art dramatique-CNSAD). En effet, des surcoûts importants (de l’ordre de +51 % par rapport à l’enveloppe budgétaire initiale) ont été identifiés lors de la remise de l’APS consolidé en 2021. Les pistes d’économies étudiées par la maîtrise d’ouvrage conduisaient à remettre en cause les objectifs fonctionnels de regroupement sur un même site de ces trois établissements. Le dossier de Cité du théâtre n’étant plus viable ni économiquement, ni culturellement, le ministère a fait le choix d’accompagner différemment ses établissements dans leurs futurs projets, par la recherche de locaux complémentaires en bi-site pour le CNSAD, par le financement d’aménagement d’espaces de stockage sur le site Berthier pour l’Odéon et de travaux de rénovation des équipements techniques et scéniques pour la Comédie-Française.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 Le ministère de la Culture a apporté également son soutien financier à des projets d’investissements structurants en régions, notamment dans le cadre de la nouvelle génération 2021-2027 des contrats de plan État-Région (CPER).
 
@@ -6782,7 +6624,6 @@ Le ministère de la Culture a apporté également son soutien financier à des p
 ##### INDICATEUR 4.2 : Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6829,7 +6670,6 @@ L’indicateur présenté permet de mesurer la part de la création dans la prog
 Le résultat de l’indicateur pour 2023 est à 37 % et perd 4 points au regard de celui de l’an passé et reste inférieur à celui d’avant la crise Covid-19. Toutefois, compte tenu de la construction de cet élément de mesure qui se calcule sur trois saisons, les données comprennent également la période de la pandémie. Ainsi l’analyse tendancielle de cet indicateur est difficile à interpréter. La part des places mises en vente et liées à une nouvelle création est très variable selon les lieux observés.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 Ainsi, pour les sept opérateurs nationaux du spectacle vivant, l’indicateur s’élève à 45 %, avec un léger tassement des jauges offertes pour les nouvelles créations qui passent de 782 551 places mises à la vente en 21/22 à 723 160 pour la saison 22/23. Pour les institutions dites de répertoire (Comédie-Française et Opéra national de Paris), la part des places mises en vente pour la création est de 37,35 % et se stabilise pour la saison 2022/2023 avec notamment à une baisse du nombre de créations de 5 à 3 pour la Comédie-Française. L’ONP a quant à lui diminué le nombre total de production de 33 à 31, mais augmenté les nouvelles production/création de 11 à 12. Hors institutions dites de répertoire (soit pour l’Opéra-Comique, l’Odéon, la Colline, Chaillot, le TNS) l’indicateur est à 65,3 %. On remarque que le Théâtre national de la Colline avec un taux de 76,81 % suivi par l’Odéon avec 75,40 % tirent le résultat global des 5 structures bien au-delà de la moyenne. Pour la Colline, ce niveau élevé de places mises à la vente pour une création s’explique par un allongement de l’exploitation « Racine carrée du verbe être » validant ainsi un des fondamentaux du plan « Mieux produire, mieux diffuser ».
 
@@ -6873,7 +6713,6 @@ N2 = Total des produits issus du tableau situation patrimoniale de la liasse bud
 N3 = Somme des produits non encaissables issus du tableau de situation patrimoniale de l’année N (reprises sur amortissements, dépréciations et provisions + produits de cession d’éléments d’actifs + quote-part au résultat des financements rattachés à des actifs).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 175 -->
 
 Il faut noter que les recettes propres intègrent notamment les dons, legs et mécénat.
 
@@ -6923,7 +6762,6 @@ N2 = Budget global des structures concernées (CNAP, FRAC).
 Pour le spectacle vivant, l’indicateur mesure la part de la masse salariale des institutions consacrée aux rémunérations versées à des artistes. Il permet de veiller au maintien d’un niveau minimal d’emploi artistique pour le secteur du spectacle vivant. Pour la saison écoulée, la part de la masse salariale artistique dans la masse salariale totale des établissements s’établit à 22,4 % (-2,3 points par rapport à 2022). Les années 2021 et 2022 étaient des années totalement atypiques, en raison du report de programmation lié aux annulations pendant le Covid et de la diminution des dépenses de masse salariale fixe (exonération de charges sociales).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 Pour les arts visuels, les acquisitions des Fonds Régionaux d’Art Contemporain (FRAC) sont cofinancées par l’État et les régions sur proposition de comités techniques d’achat indépendants. Pour 2023, l’indicateur diminue d’1,2 point passant de 6,5 % à 5,3 %. L’analyse des données concernant le CNAP et les FRAC est la suivante :
 
@@ -6958,7 +6796,6 @@ Sources des données :
 Pour le spectacle vivant : enquêtes DGCA pour les centres dramatiques nationaux, les scènes nationales et les opéras nationaux en région et collecte de données auprès des opérateurs du spectacle vivant (Opéra national de Paris, Opéra-Comique, Cité de la musique-Philharmonie de Paris, Comédie-Française, Théâtre national de l’Odéon, Théâtre national de la Colline, Théâtre national de Strasbourg, Chaillot - Théâtre national de la Danse, Centre national de la danse et EPPGHV) ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 Pour les arts visuels : enquêtes DGCA pour les fonds régionaux d’art contemporain (FRAC), les centres d’art et collecte de données auprès du Palais de Tokyo, du Jeu de Paume, de la Cité de la céramique Sèvres-Limoges et de l’EPPGHV (seulement depuis 2020).
 
@@ -7009,7 +6846,6 @@ Pour le spectacle vivant : pour 2023, la fréquentation payante (collectée via 
 Malgré des taux de remplissages très satisfaisants, le niveau de fréquentation globale est inférieur à celui d’avant crise en raison d’une diminution du nombre de représentations offertes sur la période, dans un contexte de réduction des marges artistiques des labels. Pour l’ensemble des structures du panel de l’indicateur, la fréquentation globale (payante et exonérée) était de 6,6 millions lors de la saison 2018-2019, soit une perte de 12 % entre ces deux périodes.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 Concernant les deux indicateurs de fréquentation scolaire et du public jeune, l’enquête label réalisée par la direction générale de la création artistique a permis de collecter l’ensemble des données pour les CDN et SN sur les années 2020, 2021 et 2022 et ainsi de consolider les indicateurs des années crise Covid-19. On constate une fréquentation scolaire en augmentation en passant de 10,1 % à 15,1 % et une fréquentation du public jeune aussi en progression passant de 11 % à 16 %. Les retours d’informations des structures pour la saison écoulée font état d’une progression de la fréquentation des publics même si des annulations ont été enregistrées en raison des mouvements sociaux de l’automne 2022 et du printemps 2023.
 
@@ -7051,7 +6887,6 @@ Mode de calcul  :
 N1 = Nombre de représentations des spectacles hors ville siège (dans ou en dehors de la région d’origine en France et à l’étranger) au cours des saisons n-3/n-2, n-2/n-1 et n-1/n pour les opérateurs, saison n-3/n-2, année civile n-2 et n-1 pour les centres dramatiques nationaux, centres chorégraphiques nationaux, années civiles n-3, n-2 et n-1 pour les opéras nationaux en région ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 N2 = Nombre total de représentations des spectacles offertes au cours des saisons n-3/n-2, n-2/n-1 et n-1/n pour les opérateurs, saisons n-3/n-2, n-2/n-1 et année civile n-1 pour les centres dramatiques nationaux, centres chorégraphiques nationaux et scènes nationales, années civiles n-3, n-2 et n-1 pour les opéras nationaux en région.
 
@@ -7085,7 +6920,6 @@ Le sous-indicateur 4.2.1 mesure la durée d’exploitation moyenne des spectacle
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 Pour 2023, l’indicateur (s’appuyant sur la saison automne 2022-juin 23 pour les 7 opérateurs nationaux et l’année civile 2022 pour les CDN et SN) est à 2,9 représentations par spectacle et il est inférieur à la cible fixée à 3,6. Sur la saison écoulée, 5 201 spectacles ont été joués 15 058 fois. Si on analyse les données pour les opérateurs, cela se traduit par 533 spectacles qui ont généré 2 737 représentations, soit un ratio de 5,14 représentations par spectacles. Pour les CDN et SN, 4 668 spectacles ont été joués 12 321 fois soit un ratio de 2,6 représentations par spectacles. Si certains établissements disposent de ratio en progression, la majorité des structures déplorent une baisse en 2022 par rapport à la période d’avant la crise sanitaire. Plusieurs causes sont mises en avant par les structures. Tout d’abord, les derniers reports liés au Covid-19 ont généré la multiplicité des projets avec des contraintes de calendriers à la reprise de l’activité en 2022 : cela a réduit la disponibilité des équipes ; les spectacles ont été plus nombreux sur des durées plus courtes. De plus, la reprise progressive de la fréquentation après la crise sanitaire a conduit à une certaine prudence concernant la jauge mise à la vente. Enfin, les mouvements sociaux de l’automne 2022 et du printemps 2023 ont provoqué de nombreuses annulations (pour un opérateur cela s’est traduit par 43 annulations sur 299 représentations prévues).
 
@@ -7120,7 +6954,6 @@ N2 = Nombre total de spectacles diffusés au siège dans les institutions consid
 L’objectif poursuivi vise à améliorer la diffusion et la circulation des œuvres et des productions culturelles auprès du public, en France et à l’étranger. Le premier indicateur évalue l’effort de rayonnement territorial des structures subventionnées visant à donner l’occasion à d’autres publics de découvrir les manifestations et spectacles programmés. Le deuxième indicateur mesure l’intensité de la diffusion et de l’exploitation des spectacles. Le tableau ci-dessous intègre les données des CDN et SN obtenues grâce à l’enquête sur les labels. Il permet de reconstituer la réalisation des indicateurs depuis 2021.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 181 -->
 
 <!-- tableau id=p181-t113 pages=181 -->
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 réalisation | 2023 réalisation |
@@ -7144,7 +6977,6 @@ Pour 2023, l’indicateur (s’appuyant sur la saison automne 2022-juin 23 pour 
 Si certains établissements disposent de ratio en progression, la majorité des structures déplorent une baisse en 2022 par rapport à la période d’avant la crise sanitaire. Plusieurs causes sont mises en avant par les structures. Tout d’abord, les derniers reports liés au Covid-19 ont généré la multiplicité des projets avec des contraintes de calendriers à la reprise de l’activité en 2022 : cela a réduit la disponibilité des équipes ; les spectacles ont été plus nombreux sur des durées plus courtes. De plus, la reprise progressive de la fréquentation après la crise sanitaire a conduit à une certaine prudence concernant la jauge mise à la vente. Enfin, les mouvements sociaux de l’automne 2022 et du printemps 2023 ont provoqué de nombreuses annulations (pour un opérateur cela s’est traduit par 43 annulations sur 299 représentations prévues).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7187,7 +7019,6 @@ Si certains établissements disposent de ratio en progression, la majorité des 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 183 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7222,7 +7053,6 @@ Si certains établissements disposent de ratio en progression, la majorité des 
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p184-t222 pages=184 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7261,7 +7091,6 @@ Si certains établissements disposent de ratio en progression, la majorité des 
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 185 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7303,7 +7132,6 @@ Si certains établissements disposent de ratio en progression, la majorité des 
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p186-t136 pages=186 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -7332,7 +7160,6 @@ Si certains établissements disposent de ratio en progression, la majorité des 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7370,7 +7197,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p188-t581 pages=188-189 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -7386,10 +7212,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 189 -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -7438,7 +7262,6 @@ Au cours de l’année, le solde des mouvements réglementaires et législatifs 
 - ouverture par arrêté du 24 février 2023 de 3 879 883 € en AE et de 22 134 340 € en CP au titre des reports de crédits ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 - annulation par décret de virement n° 2023-1060 du 20 novembre 2023 vers le programme 175 de 10 000 € en AE et en CP au titre de l’aide à l’exposition dédiée à la donation des fonds photographiques du journal « Libération » aux Archives Nationales ;
 
@@ -7472,7 +7295,6 @@ La réserve de précaution a été mobilisée à hauteur de 29,28 M€ en AE et 
 Le solde de la réserve de précaution a fait l’objet d’un dégel dans le cadre du schéma de fin de gestion.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -7517,7 +7339,6 @@ Sur l’action 1, les principales opérations pour cette génération de CPER co
 - en Grand-Est, la construction du nouveau théâtre pour le Centre dramatique national de Thionville NEST pour 0,65 M€ et la réhabilitation du CCN Ballet de Lorraine pour 0,54 M€ ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 - en Île-de-France, 7,6 M€ en AE et près de 4 M€ en CP pour le Centre dramatique national des Amandiers à Nanterre. Ces versements ont permis de solder le montant des engagements prévus pour ces travaux ;
 
@@ -7544,7 +7365,6 @@ En action 01, les crédits ont bénéficié à la rénovation de la Maison du B�
 En action 02, aucune consommation n’a été réalisée sur la période.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p194-t171 pages=194 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7578,7 +7398,6 @@ En action 02, aucune consommation n’a été réalisée sur la période.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 Le montant des engagements sur années antérieures non couverts par des paiements au 31 décembre 2022 (R3) s’élevait à 175 050 991 €. Les engagements non couverts par des paiements au 31 décembre 2023 (R6) s’élèvent désormais à 167 631 497 €.
 
@@ -7619,7 +7438,6 @@ Les restes à payer des services déconcentrés s’inscrivant dans le cadre des
 L’estimation des CP 2024 sur engagements non couverts au 31 décembre 2023 (P5) s’élève désormais à 42 206 616 €.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -7658,7 +7476,6 @@ Au total, le montant des crédits ouverts au titre de l’action 01 pour 2023 s�
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -7709,7 +7526,6 @@ Les dépenses initialement prévues sur la catégorie 53 au titre des dépenses 
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLR – RAP – Budget général / Budget annexe -->
 
 La consommation s’est établie à 0,26 M€ en AE et 1,43 M€ en CP et correspond :
 
@@ -7762,7 +7578,6 @@ L’exécution des dépenses d’intervention en fonctionnement sur crédits cen
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 199 -->
 
 ##### Aides à la création et aux nouvelles écritures : 3,46 M€ en AE et 3,51 M€ en CP exécutés contre 3,78 M€ en AE=CP inscrits en LFI
 
@@ -7801,7 +7616,6 @@ Ces crédits sont destinés au financement des festivals d’envergure nationale
 Les crédits pour les caisses de retraite inscrits en LFI pour un montant de 21,92 M€ ont été consommés pour un montant total de 22,84 M€ dont 18,53 M€ pour la caisse de retraite de l’Opéra national de Paris et 4,31 M€ pour la caisse de retraite de la Comédie française.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLR – RAP – Budget général / Budget annexe -->
 
 Un soutien complémentaire a été apporté en gestion à ces deux caisses de retraites impactées par la dégradation structurelle de leurs ressources ; le ratio cotisants/cotisés diminuant chaque année.
 
@@ -7848,7 +7662,6 @@ Les crédits ouverts en LFI s’élèvent à 382,48 M€ en AE et CP et ont ét�
 Ces dépenses ont permis le financement des dispositifs d’intervention gérés par les DRAC en faveur des institutions labellisées ou conventionnées, des artistes, des festivals, des résidences et des lieux structurants de création et de diffusion du spectacle vivant sur l’ensemble des territoires. Elles ont également permis de soutenir la création émergente, de mieux partager les outils de production en faveur des équipes indépendantes et de favoriser l’irrigation des territoires éloignés de l’offre artistique.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 201 -->
 
 <!-- tableau id=p201-t180 pages=201-202 -->
 - **Titre** : L’ensemble des dépenses de l’action 1 est décliné par dispositifs dans le tableau ci-dessous :
@@ -7906,7 +7719,6 @@ Ces dépenses ont permis le financement des dispositifs d’intervention gérés
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Les structures labellisées et réseaux
 
@@ -7929,7 +7741,6 @@ L’exécution des crédits (65,93 M€) destinés à soutenir les équipes du s
 L’entrée en vigueur d’un nouveau cadre d’intervention en faveur des festivals en janvier 2022 s’est traduite par un soutien complémentaire du ministère à hauteur de 8,4 M€ au bénéfice des festivals en région qui s’est poursuivi en 2023 dans une logique de renforcement de la diffusion de certaines esthétiques peu présentes sur les territoires concernés et d’aménagement culturel du territoire, là où il existe peu ou pas de structures de diffusion. Ces crédits ont été délégués aux DRAC sur l’action 01 du programme 131, mais elles concernent également les festivals et biennales relevant des arts visuels, de la photographie, du design et des métiers d’art. L’écart entre la prévision et la consommation 2023 concerne donc une partie des dépenses relatives aux festivals des arts visuels exécutées sur l’action 02.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 203 -->
 
 ##### Le soutien aux résidences
 
@@ -7970,7 +7781,6 @@ Les principales opérations pour cette génération sont les suivantes :
 En Martinique, les engagements réalisés concernent exclusivement la poursuite de la rénovation de la Maison du Bélé dans la ville de Sainte-Marie avec un engagement de 0,26 M€.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLR – RAP – Budget général / Budget annexe -->
 
 - Crédits consommés hors CPER
 
@@ -8010,7 +7820,6 @@ L’exécution supérieure de 10,10 M€ en AE et 19,71 M€ en CP par rapport �
 - des redéploiements de crédits de la catégorie 51 permettant le versement de dotations complémentaires à certains opérateurs pour financer les opérations suivantes : des travaux de mise aux normes énergétiques sur le site des ateliers de Sarcelles ainsi que la rénovation des infrastructures de la scène et le remplacement de l’éclairage par LED à la Comédie française (3,53 M€ en AE=CP) ; la finalisation du bâtiment administratif de l’EPPGHV (0,7 M€ en CP) ; des travaux de mise en sécurité et des infrastructures scéniques au TN de l’Odéon (1,11 M€ en AE=CP) ; des études en vue des travaux sur la cage de scène à l’Opéra-comique (0,49 M€ en AE=CP) ; la rénovation des cintres et de la sonorisation ainsi que le remplacement de l’éclairage par LED et scéniques au TN de Strasbourg (1,08 M€ en
 
 <!-- p. 205 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 205 -->
 
 AE=CP) ; des études pour le réaménagement de l’accueil du TN de la Colline (0,50 M€ en AE=CP) ; la poursuite du portail numérique au CND (0,30 M€) ; des achats d’instruments nécessaires à l’ensemble intercontemporain (0,05 M€ en AE=CP) ;
 
@@ -8056,7 +7865,6 @@ AE=CP) ; des études pour le réaménagement de l’accueil du TN de la Colline 
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -8099,7 +7907,6 @@ Alors que 47,45 M€ étaient prévus au titre de la LFI 2023 pour les dotations
 - 1,09 M€ versé au CNAP réparti entre le loyer des espaces de réserves et de bureaux sur l’esplanade de la Défense, la commande publique nationale d’un mémorial en hommage aux victimes du génocide Tutsi, une valorisation de la commande « Performance », l’anniversaire de « Graphisme en France » et la commande d’un logo pour les labels dans le champ des arts visuels.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 207 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -8156,7 +7963,6 @@ Les dépenses d’intervention s’élèvent à 54,33 M€ en AE et 55,72 M€ e
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES D’INTERVENTION SUR CRÉDITS CENTRAUX 1) Les dépenses d’intervention en fonctionnement de l’administration centrale
 
@@ -8198,7 +8004,6 @@ Les crédits en faveur des métiers d’art, de la mode et du design inscrits en
 Les crédits d’investissement courant du Palais de Tokyo initialement prévus en titre 6 ont été exécutés en titre 7.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 209 -->
 
 Les autres crédits exécutés en 2023 au titre des dépenses d’intervention en investissement sur crédits centraux correspondent au versement d’une subvention pour le Jeu de Paume (0,51 M€ en AE et 0,2 M€ en CP) ainsi qu’une subvention pour la Fondation La Ruche (0,07 M€ en CP).
 
@@ -8244,7 +8049,6 @@ Les écarts constatés concernent principalement :
 Les dépenses déconcentrées d’intervention en investissement ont été exécutées à hauteur de 4,46 M€ en AE et 6,09 M€ en CP, contre 10,12 M€ en AE et 8,22 M€ en CP prévus dans la LFI. Des redéploiements vers l’action 06 ont été réalisés.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Crédits consommés dans le cadre du CPER
 
@@ -8287,7 +8091,6 @@ Cette exécution s’explique par les variations suivantes :
 - un versement à la Réunion des Musées Nationaux de 0,05 M€ en AE et en CP au titre du Grand Palais Mobile.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 211 -->
 
 ##### Dépenses de participations financières
 
@@ -8331,7 +8134,6 @@ DÉPENSES DE FONCTIONNEMENT
 Aucun crédit n’était prévu en LFI en titre 3. Les dépenses ont été financées par des redéploiements du titre 6.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, ces dépenses correspondent :
 
@@ -8381,7 +8183,6 @@ Les dépenses se répartissent entre différents dispositifs :
 Par ailleurs, une cellule d’écoute a été mise en place par Audiens pour accompagner les victimes de VHSS dans le secteur ; elle est financée à partir des crédits du Plan Artistes-Auteurs pour un montant de 0,06 M€.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 213 -->
 
 ##### Structuration des professions et de l’économie des secteurs du spectacle vivant et des arts visuels
 
@@ -8396,7 +8197,6 @@ Les crédits prévus en LFI à hauteur de 6,72 M€ en AE et en CP ont été ex�
 Les crédits prévus en LFI s’élevaient à 22 M€ en AE et en CP et étaient destinés d’une part à la compensation de la hausse de la CSG pour les artistes-auteurs (18,5 M€) et d’autre part pour la contribution Diffuseurs (3,5 M€). Les estimations réalisées par l’ACOSS ont été réajustées en cours d’année et ont donné lieu à un appel de fonds de 30,9 M€ intégralement payé comprenant : 25,2 M€ pour la compensation CSG et 5,7 M€ pour la contribution Diffuseurs.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8508,7 +8308,6 @@ Les crédits prévus en LFI s’élevaient à 22 M€ en AE et en CP et étaient
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
@@ -8572,7 +8371,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 217 -->
 
 <!-- tableau id=p217-t488 pages=217 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -8593,7 +8391,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 Le schéma d’emplois réalisé en 2023 résulte des besoins des établissements de renforcer leurs équipes dans un contexte de reprise d’activité post crise sanitaire. Le schéma d’emplois se décline principalement du fait des évolutions suivantes : -15 ETP pour la Cité de la musique - Philharmonie de Paris, +7 pour la Comédie-Française, +6 ETP pour le Théâtre national de Strasbourg, le Théâtre national de l’Odéon et le Centre national des arts plastiques ainsi que +5 ETP pour le Mobilier national.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p218-t152 pages=218 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -8619,7 +8416,6 @@ Le schéma d’emplois réalisé en 2023 résulte des besoins des établissement
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 219 -->
 
 ## Opérateurs
 
@@ -8642,7 +8438,6 @@ Sam Stourdzé, a été nommé directeur pour un premier mandat par décret du pr
 Enfin, un nouveau contrat d’objectifs et de performance a été adopté lors du conseil d’administration du 14 mars 2022.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p220-t165 pages=220 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -8674,7 +8469,6 @@ Sur le programme 175 « Patrimoines », l’écart de -34 k€ en AE=CP sur la s
 Enfin, l’établissement a été lauréat de l’appel à projets « Fonds d’accompagnement à la transformation numérique et à la cybersécurité des établissements du ministère de la Culture ». Il a bénéficié à ce titre d’un financement du programme 224 « Soutien aux politiques du ministère de la Culture » de 45 k€ en AE et 36 k€ en CP
 
 <!-- p. 221 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 221 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -8729,7 +8523,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p222-t144 pages=222 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8790,7 +8583,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 223 -->
 
 <!-- tableau id=p223-t151 pages=223 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8847,7 +8639,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En outre, il rémunère 5 ETPT hors plafond, correspondant principalement à des contractuels de droit local intervenant en renfort du projet.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CND - Centre national de la danse
 
@@ -8892,7 +8683,6 @@ Le CND est dirigé, depuis 2019, par Catherine Tsekenis (lettre de mission sign�
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 225 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. En fonctionnement sur le programme 131 « Création », l’écart de +41 k€ entre les crédits prévus en LFI 2023 et l’exécution 2023 s’explique par :
 
@@ -8929,7 +8719,6 @@ Enfin, d’autres programmes ministériels ont contribué au financement de l’
 - Le programme 147 « Politique de la ville » au titre du dispositif Élan.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -8984,7 +8773,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 227 -->
 
 <!-- tableau id=p227-t144 pages=227 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9049,7 +8837,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p228-t151 pages=228 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9106,7 +8893,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En outre, il rémunère 11 ETPT hors plafond, correspondant pour 8 d’entre eux à des intervenants pédagogiques et pour 3 d’entre eux à des contrats aidés.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 229 -->
 
 #### OPÉRATEUR EPCMPP - Etablissement public de la Cité de la musique - Philharmonie de Paris
 
@@ -9156,7 +8942,6 @@ Présidente depuis 2016, Patricia Barbizet a été renouvelée pour un second ma
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. En fonctionnement sur le programme 131 « Création », l’écart de +1 000 k€ entre les crédits prévus en LFI 2023 et l’exécution 2023 s’explique par :
 
@@ -9189,7 +8974,6 @@ Il est à noter que d’autres programmes gouvernementaux participent au finance
 - Programme 147 « Politiques de la Ville » (+297 en AE=CP).
 
 <!-- p. 231 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 231 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -9235,7 +9019,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLR – RAP – Budget général / Budget annexe -->
 
 Ce résultat permet de réduire l’insuffisance de financement initiale de -3 021 k€, sans toutefois éviter un prélèvement sur fonds de roulement pour -5 904 k€. Le niveau de ce dernier, soit 23 020 k€, est par ailleurs à apprécier à la lumière d’un investissement largement sous-exécuté en raison de reports sur 2024. Ce sont ainsi plus de 8 898 k€ qui sont amenés à être reprogrammés dès le début d’année 2024.
 
@@ -9287,7 +9070,6 @@ Ce résultat permet de réduire l’insuffisance de financement initiale de -3 0
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 233 -->
 
 <!-- tableau id=p233-t151 pages=233 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -9351,7 +9133,6 @@ Ce résultat permet de réduire l’insuffisance de financement initiale de -3 0
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses sont exécutées à hauteur de 92 % en AE et 92 % en CP. On note ainsi :
 
@@ -9383,7 +9164,6 @@ Ainsi, l’exercice reste déficitaire de -4 923 k€, ce qui conduit à un pré
 En outre, l’établissement rémunère 17 ETPT hors plafond, correspondant pour 4 ETPT à des CDDU et à des contrats aidés pour 13 ETPT.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 235 -->
 
 #### OPÉRATEUR CNAP - Centre national des arts plastiques
 
@@ -9408,7 +9188,6 @@ Le conseil d’administration du Cnap a été renouvelé par arrêté du ministr
 L’année 2022 est la dernière année du quatrième contrat d’objectifs et de performance (COP) adopté par le conseil d’administration de l’établissement le 28 juin 2019. Ce contrat qui décline les orientations fixées à l’établissement par le décret statutaire du 23 avril 2015 sur la période 2019-2022 constituait un contrat de transition en vue de l’installation de l’ensemble des bureaux et réserves d’œuvres de l’établissement sur le futur site de Pantin.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p236-t165 pages=236 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9468,7 +9247,6 @@ En fonctionnement, sur le programme 131 « Création », l’écart de +1 090 k�
 En outre, l’établissement a bénéficié d’une subvention pour charges d’investissement en provenance du programme 175 « Patrimoines » dans le cadre du « Fonds du patrimoine » (+125 k€ en AE=CP).
 
 <!-- p. 237 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 237 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -9523,7 +9301,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p238-t144 pages=238 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9586,7 +9363,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 239 -->
 
 <!-- tableau id=p239-t151 pages=239 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9645,7 +9421,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Enfin, 56 ETPT ont été rémunérés par l’État, soit un niveau très légèrement inférieur aux prévisions du fait de la friction.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Comédie Française
 
@@ -9687,7 +9462,6 @@ Son mandat a été renouvelé une première fois pour trois ans par décret du p
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 241 -->
 
 En fonctionnement sur le programme 131 « Création », l’écart de -372 k€ entre les crédits prévus en LFI 2023 et l’exécution 2023 s’explique par l’application de la mise en réserve de précaution.
 
@@ -9738,7 +9512,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p242-t141 pages=242 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9771,7 +9544,6 @@ Il en résulte une amélioration significative de la capacité d’autofinanceme
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 243 -->
 
 <!-- tableau id=p243-t154 pages=243 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9832,7 +9604,6 @@ Il en résulte une amélioration significative de la capacité d’autofinanceme
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p244-t151 pages=244 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9878,7 +9649,6 @@ Il en résulte une amélioration significative de la capacité d’autofinanceme
 Ces moindres dépenses, pour -1 821 k€ en CP (les AE progressant quant à elles pour permettre le lancement de l’opération Richelieu) ne contribuent que pour un tiers au rétablissement du solde budgétaire. L’amélioration de +6 349 k€ est à trouver du côté des financements exceptionnels consentis par l’État, puisque les ressources propres sont exécutées à un niveau légèrement inférieur au prévisionnel (-118 k€) du fait d’un montant important d’encaissements en attente de titrage. Ainsi, le solde budgétaire de 89 k€ se compose d’un déficit de fonctionnement pour -854 k€ et d’un excédent d’investissement pour +943 k€. Il permet toutefois d’alimenter cette année encore la trésorerie qui s’établit à 30 634 k€, soit un niveau légèrement supérieur à 2022.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 245 -->
 
 <!-- tableau id=p245-t151 pages=245 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9912,7 +9682,6 @@ Cette saison, les projets pluridisciplinaires ont progressé (16 projets contre 
 Olivier Leymarie est directeur général de l’association depuis décembre 2017. Pierre Bleuse a succédé à Matthias Pintscher en tant que nouveau directeur musical en septembre 2023. Depuis mai 2022, la présidence de l’association est assurée par Emma Lavigne.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLR – RAP – Budget général / Budget annexe -->
 
 Un avenant au quatrième contrat d’objectifs et de performance (COP) de l’ensemble a été signé en mars 2023 et couvre l’année 2023 en attendant la signature d’un nouveau COP en 2024.
 
@@ -9966,7 +9735,6 @@ En investissement, sur ce même programme, l’écart entre les crédits votés 
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 247 -->
 
 En 2023, l’opérateur rémunère 46 ETPT et consomme intégralement son plafond.
 
@@ -9989,7 +9757,6 @@ Nommé président en juin 2015 et renouvelé pour 5 ans en 2020, Didier Fusillie
 Un contrat d’objectifs et de performance couvrant la période 2020-2024 a été élaboré et approuvé par le conseil d’administration du 2 décembre 2020. Il s’articule avec un accord d’intéressement couvrant la période 2020-2022, renégocié pour 1 an en 2023.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p248-t177 pages=248 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10043,7 +9810,6 @@ Par ailleurs, l’établissement a perçu des subventions complémentaires en pr
 - Des crédits d’intervention dans le cadre des Olympiades culturelles (+30 k€ en AE=CP).
 
 <!-- p. 249 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 249 -->
 
 Enfin, l’établissement a bénéficié du financement d’autres programmes gouvernementaux soit :
 
@@ -10095,7 +9861,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLR – RAP – Budget général / Budget annexe -->
 
 Après avoir augmenté de 10 % en 2022, les charges de fonctionnement progressent à nouveau de plus de 7 % en 2023 (soit +3 063 k€) reflétant la pleine activité de l’établissement post crise sanitaire. Ces dépenses se sont aussi structurellement modifiées dans le contexte inflationniste avec un poids des dépenses incompressibles plus important, à l’appui notamment d’une augmentation des fluides de près de 3 millions.
 
@@ -10131,7 +9896,6 @@ L’ampleur de ce programme génère toutefois un prélèvement sur le fonds de 
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 251 -->
 
 <!-- tableau id=p251-t130 pages=251 -->
 - **Unité** : (en milliers d'euros)
@@ -10197,7 +9961,6 @@ L’ampleur de ce programme génère toutefois un prélèvement sur le fonds de 
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p252-t127 pages=252 -->
 - **Unité** : (en milliers d'euros)
@@ -10245,7 +10008,6 @@ Le déficit budgétaire est ainsi ramené à -11 662 k€ ce qui limite le prél
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 253 -->
 
 En 2023, l’établissement rémunère 211 ETPT, pour un plafond porté à 215 ETPT soit +9 ETPT pour le projet Micro Folies. La sous-exécution de 4 ETPT est liée à moins d’embauches par rapport aux prévisions de l’établissement.
 
@@ -10266,7 +10028,6 @@ Depuis le départ de Romane Sarfati en septembre 2022, l’établissement était
 Dans cette perspective, Hervé Lemoine, président du Mobilier national, a succédé à Catherine Mayenobe à la tête du Conseil d’administration à cette même date.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p254-t165 pages=254 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10303,7 +10064,6 @@ Sur le programme 224 « Soutien aux politiques publiques du ministère de la Cul
 - D’une subvention d’investissement au titre du plan de rénovation des logements ministériels (+33 k€ en AE=CP). Enfin, il est à noter que le programme 361 « Transmission des savoirs et démocratisation de la culture » a financé un projet en collaboration avec l’ENSBA dans le cadre de l’Olympiade Culturelle (+20 k€ en AE=CP)
 
 <!-- p. 255 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 255 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -10351,7 +10111,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 L’amélioration de +752 k€ repose principalement sur une baisse des charges pour -867 k€, sous l’effet de problématiques organisationnelles. En effet, le manque d’effectifs dans certaines directions opérationnelles et l’important turn over ont conduit cette année encore à une sous-exécution de la masse salariale malgré les revalorisations salariales dans le secteur public (-244 k€) ainsi qu’à un ralentissement du traitement de la dépense (-624 k€).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLR – RAP – Budget général / Budget annexe -->
 
 Ce résultat permet de réduire l’insuffisance d’autofinancement à -118 k€, soit presque 1 million de moins que les prévisions initiales (-1 131 k€). Toutefois, la situation patrimoniale de l’établissement reste fragile puisque le fonds de roulement connaît un prélèvement de -552 k€ en dépit d’une programmation d’investissement largement sous-exécutée (-984 k€).
 
@@ -10405,7 +10164,6 @@ Par conséquent le niveau final du fonds de roulement porté à 9 255 k€ (cont
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 257 -->
 
 <!-- tableau id=p257-t151 pages=257 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -10469,7 +10227,6 @@ Par conséquent le niveau final du fonds de roulement porté à 9 255 k€ (cont
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLR – RAP – Budget général / Budget annexe -->
 
 En comptabilité budgétaire, les dépenses sont exécutées à hauteur de 87 % en AE et 78 % en CP. Si les dépenses liées aux publics sont légèrement sur-exécutées, on observe des sous-exécutions sensibles sur l’ensemble des autres destinations. Les plus significatives touchent :
 
@@ -10501,7 +10258,6 @@ Ainsi, si le solde budgétaire connaît une amélioration de +962 k€ par rappo
 179 ETPT ont par ailleurs été rémunérés par l’État, soit un niveau très inférieur aux prévisions liées aux nombreuses vacances évoquées supra.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 259 -->
 
 #### OPÉRATEUR Opéra comique
 
@@ -10543,7 +10299,6 @@ L’établissement est placé sous la direction du chef d’orchestre Louis Lang
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. En fonctionnement sur le programme 131 « Création », l’exécution 2023 est exécutée à hauteur de la LFI 2023 en raison de :
 
@@ -10574,7 +10329,6 @@ Enfin, il est à noter que l’établissement a été bénéficiaire de crédits
 - Le programme 348 « Performance et résilience des bâtiments de l’État et de ses opérateurs » a financé des travaux de rénovation énergétique dans le cadre de l’appel à projet « Résilience 2 » (+466 k€ en AE).
 
 <!-- p. 261 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 261 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -10620,7 +10374,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLR – RAP – Budget général / Budget annexe -->
 
 Ce résultat permet de générer une capacité d’autofinancement de +100 k€ soutenue par des financements complémentaires d’investissement, notamment pour accompagner la transition écologique de l’établissement. La hausse des ressources (+630 k€) permet ainsi de faire face à une programmation d’investissement plus élevée que prévue (+120 k€) et d’abonder le fonds de roulement de +276 k€.
 
@@ -10674,7 +10427,6 @@ Au 31 décembre, il s’établit à 4 592 k€ soit +2 729 k€ par rapport au B
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 263 -->
 
 <!-- tableau id=p263-t151 pages=263 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -10736,7 +10488,6 @@ Au 31 décembre, il s’établit à 4 592 k€ soit +2 729 k€ par rapport au B
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses sont exécutées à 102 % en AE et 101 % en CP, soit un niveau proche du prévisionnel qui résulte principalement de :
 
@@ -10772,7 +10523,6 @@ Fort de ce bilan, l’établissement est en mesure de ramener son déficit de -1
 L’année 2023 marque une amélioration de la situation économique avec un exercice qui se clôture sur un bénéfice de +2,3 M€, soit un retour à l’équilibre des comptes, pour la première fois depuis 2017. Cela témoigne du grand succès rencontré par l’établissement en 2023.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 265 -->
 
 Les spectacles lyriques ont réalisé de très belles performances, en particulier les reprises des spectacles Il Trovatore, Carmen, Lucia di Lammermoor, Bohème, Les Contes d’Hoffmann. Si les nouvelles créations appellent un constat plus nuancé, il convient de souligner le succès de l’opéra contemporain de John Adams Nixon in China et l’opéra baroque rarement présenté qu’est l’Ariodonte de Haendel. Les ballets ont une fois encore été largement plébiscités, à l’instar du très populaire Casse-Noisette, ou des soirées dédiées à Béjart, Kylián et Robbins qui affichaient presque 100 % de remplissage. Les recettes des visites du Palais Garnier ont atteint un niveau historique (1,2 million de visiteurs et 12 M€ de chiffre d’affaires), grâce notamment à une fréquentation touristique très forte.
 
@@ -10813,7 +10563,6 @@ Un contrat d’objectifs et de moyens (COM) couvrant la période 2022-2026, a é
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Sur le programme 131 « Création », l’écart entre la LFI 2023 et la réalisation s’explique par l’application de la mise en réserve de précaution soit -1 630 k€ en AE=CP en fonctionnement -250 k€ en AE=CP en investissement.
 
@@ -10828,7 +10577,6 @@ Enfin, il est à noter que l’établissement a été bénéficiaire de crédits
 - Le programme 349 « Transformation publique » via le « Fonds de transition de l’action publique » a poursuivi son accompagnement de la transformation de l’établissement (+2 015 k€ en AE=CP).
 
 <!-- p. 267 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 267 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -10874,7 +10622,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLR – RAP – Budget général / Budget annexe -->
 
 Ce résultat, ainsi qu’un volume important de provisions constituées sur l’exercice (4 932 k€) génère une CAF de 13 261 k€. Celle-ci permet de financier une ambitieuse programmation d’investissement (21 019 k€) et d’abonder le fonds de roulement de +6 358 k€ alors qu’un prélèvement important était initialement prévu. Au 31 décembre 2023, celui-ci s’établit à 81 192 k€.
 
@@ -10926,7 +10673,6 @@ Ce résultat, ainsi qu’un volume important de provisions constituées sur l’
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 269 -->
 
 <!-- tableau id=p269-t151 pages=269 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -10988,7 +10734,6 @@ Ce résultat, ainsi qu’un volume important de provisions constituées sur l’
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLR – RAP – Budget général / Budget annexe -->
 
 Au plan budgétaire, les dépenses ont été exécutées à hauteur de 87 % en AE et 93 % en CP. Si les dépenses de valorisation commerciale et d’éducation artistique et culturelle sont exécutées à un niveau très proche du prévisionnel, il est à noter :
 
@@ -11018,7 +10763,6 @@ L’excédent de +12 643 k€ (soit une amélioration de +27 874 k€ par rappor
 Par ailleurs, l’établissement rémunère 58 ETPT hors plafond correspondant pour 54 d’entre eux à des contrats aidés.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 271 -->
 
 #### OPÉRATEUR Chaillot – Théâtre national de la Danse
 
@@ -11058,7 +10802,6 @@ Le chorégraphe Rachid Ouramdane est placé à la tête de l’établissement pa
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLR – RAP – Budget général / Budget annexe -->
 
 En fonctionnement sur le programme 131 « Création », l’exécution s’établit au niveau de la LFI 2023. Les mouvements suivants sont cependant à noter :
 
@@ -11105,7 +10848,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 273 -->
 
 <!-- tableau id=p273-t141 pages=273 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11150,7 +10892,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p274-t130 pages=274 -->
 - **Unité** : (en milliers d'euros)
@@ -11214,7 +10955,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 275 -->
 
 <!-- tableau id=p275-t127 pages=275 -->
 - **Unité** : (en milliers d'euros)
@@ -11252,7 +10992,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En outre, il rémunère 4 ETPT hors plafond, correspondant pour 3,5 d’entre eux à des contrats aidés.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR TNC - Théâtre national de la Colline
 
@@ -11290,7 +11029,6 @@ L’établissement est dirigé par Wajdi Mouawad, nommé par décret du Préside
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 277 -->
 
 En fonctionnement sur le programme 131 « Création », il n’y a pas d’écart entre les crédits prévus en LFI 2023 et l’exécution 2023 s’explique par :
 
@@ -11331,7 +11069,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p278-t141 pages=278 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11376,7 +11113,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 279 -->
 
 <!-- tableau id=p279-t130 pages=279 -->
 - **Unité** : (en milliers d'euros)
@@ -11438,7 +11174,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p280-t127 pages=280 -->
 - **Unité** : (en milliers d'euros)
@@ -11482,7 +11217,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 L’activité du théâtre de l’Odéon a été fortement marquée par des mouvements sociaux du personnel. Entre janvier et avril, 13 représentations ont été annulées en lien avec les mouvements sociaux contre la réforme des retraites. À l’automne, deux représentations ont été annulées dans le contexte de nouvelles mobilisations sociales. De nouvelles tensions sont apparues à l’occasion de la négociation annuelle obligatoire, mais l’impact sur les représentations a été limité.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 281 -->
 
 Cette situation a entraîné de moindres recettes de billetterie pour le théâtre, mais a peu affecté la fréquentation, le théâtre ayant attiré près de 150 000 spectateurs, contre 137 000 en 2022. Les spectacles Andromaque, mis en scène par Stéphane Braunschweig, Édelweiss, mis en scène par Sylvain Creuzevault et Carte noire nommée désir, mis en scène par Rébecca Chaillon, ont notamment atteint les 100 % de fréquentation. Il est à noter par ailleurs que le théâtre a mené une importante enquête sur les publics ce qui lui permettra d’apprécier plus encore les profils et les habitudes de ses spectateurs. Enfin, en 2023, le théâtre a poursuivi ses actions d’éducation artistique et culturelle, avec un important volume d’activité en direction des scolaires, notamment avec des établissements situés en quartiers politique de la Ville. Des actions spécifiques en direction du champ social sont menées, comme le projet « Adolescence et territoires », ou encore avec des actions avec les détenus de la prison de Fresnes.
 
@@ -11530,7 +11264,6 @@ En investissement sur ce même programme l’écart de +1 088 k€ entre les cr�
 Par ailleurs, l’établissement a bénéficié de crédits du programme 147 « Politiques de la ville » au titre du projet « Adolescences et territoires » (+50 k€ en AE=CP).
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -11585,7 +11318,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 283 -->
 
 <!-- tableau id=p283-t144 pages=283 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11646,7 +11378,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p284-t151 pages=284 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11701,7 +11432,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. En 2023, l’opérateur rémunère 128 ETPT pour un plafond fixé à 131 ETPT. Cela s’explique par de la vacance frictionnelle pour 3 ETPT. En outre, l’établissement rémunère 11 ETPT hors plafond correspondant à des contrats aidés.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 285 -->
 
 #### OPÉRATEUR TNS - Théâtre national de Strasbourg
 
@@ -11739,7 +11469,6 @@ Stanislas Nordey a assuré la direction du TNS jusqu’au 31 août 2023. Au 1er 
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLR – RAP – Budget général / Budget annexe -->
 
 En fonctionnement sur le programme 131 « Création », l’écart de +220 k€ entre les crédits prévus en LFI 2023 et l’exécution 2023 s’explique par :
 
@@ -11788,7 +11517,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 287 -->
 
 <!-- tableau id=p287-t141 pages=287 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11833,7 +11561,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p288-t143 pages=288 -->
 - **Unité** : (en milliers d'euros)
@@ -11901,7 +11628,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 289 -->
 
 <!-- tableau id=p289-t251 pages=289 -->
 - **Unité** : (en milliers d'euros)
@@ -11943,7 +11669,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Par ailleurs, l’établissement rémunère 4 ETPT hors plafond correspondant à des contrats aidés.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Etablissement public du Mobilier National
 
@@ -11983,7 +11708,6 @@ En 2023, ce dernier s’est vu confier deux missions en vue d’un rapprochement
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 291 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. En fonctionnement, sur le programme 131 « Création », l’écart de +1 746 k€ entre les crédits votés en LFI 2023 et l’exécution 2023 s’explique par les mouvements suivants :
 
@@ -12008,7 +11732,6 @@ En investissement sur ce même programme, l’écart de -121 k€ en AE=CP s’e
 - Un transfert du programme 224 « Soutien aux politiques culturelles du ministère de la Culture » au titre du projet numérique « Gédéon » (+60 k€ en AE et +48 k€ en CP).
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -12054,7 +11777,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 293 -->
 
 L’évolution des recettes quant à elle, pour +3 161 k€, est majoritairement liée aux financements apportés par l’État, en premier lieu desquels le complément de transfert attendu (+990 k€) et une nouvelle mesure de sécurisation de la trésorerie (+700 k€).
 
@@ -12092,7 +11814,6 @@ Il est à noter que l’écart entre le tableau de financement de l’État et l
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p294-t130 pages=294 -->
 - **Unité** : (en milliers d'euros)
@@ -12158,7 +11879,6 @@ Il est à noter que l’écart entre le tableau de financement de l’État et l
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 295 -->
 
 <!-- tableau id=p295-t127 pages=295 -->
 - **Unité** : (en milliers d'euros)
@@ -12199,7 +11919,6 @@ Les financements de l’État et la liasse de l’opérateur sont retracés comm
 - Ligne « financements de l’État fléchés » : subvention d’investissement, fonds du patrimoine, financement Gédéon, subvention au titre du plan métier d’art et subventions pour les projets Crafted et Camus de 2022.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p296-t151 pages=296 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12223,7 +11942,6 @@ Les financements de l’État et la liasse de l’opérateur sont retracés comm
 # PROGRAMME 361 : Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -12266,7 +11984,6 @@ L’enseignement supérieur culture (ESC) comprend 99 établissements sous tutel
 - Poursuivre un dialogue de qualité au sein du CNESERAC.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 299 -->
 
 ##### DÉMOCRATISATION CULTURELLE ET ACCÈS À LA CULTURE
 
@@ -12289,7 +12006,6 @@ Par ailleurs, le ministère a œuvré en faveur du rayonnement et de l’attract
 ##### Enfin, l’adoption d’une stratégie numérique a permis d’accompagner la transition numérique des politiques et des métiers culturels. Le ministère a contribué à la diffusion des ressources et données culturelles numériques, en
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLR – RAP – Budget général / Budget annexe -->
 
 priorisant les usages collaboratifs et leur réutilisation, au travers notamment de la plateforme de mise à disposition des données publiques culturelles (data.culturecommunication.gouv.fr).
 
@@ -12330,7 +12046,6 @@ En 2023, le ministère a :
 - soutenu Universcience et aidé à accroître sa visibilité.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 301 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -12357,7 +12072,6 @@ En 2023, le ministère a :
 ##### INDICATEUR 4.1 : Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -12401,7 +12115,6 @@ La 1re ligne correspond aux résultats pour les diplômés des écoles nationale
 Source des données : enquête DESC menée par le ministère entre le 17 novembre 2023 et le 05 février 2024.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 303 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -12445,7 +12158,6 @@ La définition des territoires prioritaires s’appuie sur :
 - les territoires intégrés dans le dispositif Action Cœur de ville (ou autre dispositif défini par le gouvernement comme prioritaire) ;
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLR – RAP – Budget général / Budget annexe -->
 
 - la cartographie prioritaire définie par la DRAC, laissant à chacune le rôle de la définir en fonction des spécificités de son territoire, en lien avec les autres services déconcentrés et les collectivités.
 
@@ -12488,7 +12200,6 @@ L’éducation artistique et culturelle (EAC) constitue un instrument puissant a
 Pour parvenir à cette généralisation, le Gouvernement s’est fixé l’objectif « 100 % EAC » consistant à permettre à tous les élèves de bénéficier, chaque année, d’une action d’EAC, assurant un bon équilibre entre les objectifs de transmission (histoire des arts, découvertes des œuvres), de rencontre avec les artistes et de découverte par les enfants, à travers la pratique, de leur propre créativité.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 305 -->
 
 La crise sanitaire avait marqué un réel coup d’arrêt au déploiement des actions, mais l’engagement de l’ensemble de acteurs avait permis de retrouver dès 2022 un niveau équivalent à celui observé jusqu’à 2020. Ce retour à la normale se confirme en 2023, avec une très légère progression à la hausse, témoignant de la solidité du socle d’action construit ces dernières années.
 
@@ -12531,7 +12242,6 @@ Source des données : Les données sont collectées via l’outil de programmati
 Les crédits relevant de cet indicateur sont identifiés grâce à un axe analytique dans le système d’information budgétaire du ministère, Arpège. Après la baisse enregistrée en 2021 due à la pandémie, la hausse initiée en 2022 s’est poursuivie en 2023 pour atteindre 25,5 % des crédits de l’action 2 dirigés sur les territoires prioritaires. Le résultat encore en deçà de la cible s’explique comme les années précédentes par des difficultés de récolement des données sur les outils numériques budgétaires au niveau des services déconcentrés.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Promouvoir, auprès du public le plus large, la recherche culturelle et la culture scientifique et technique
 
@@ -12584,7 +12294,6 @@ Le taux de satisfaction global est obtenu en calculant la satisfaction moyenne p
 A noter : le site des Étincelles du Palais de la découverte n’est pas intégré en 2021, en raison de l’absence de dispositif d’enquête de mesure de satisfaction sur site.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 307 -->
 
 Sources des données : Universcience, délégation stratégie, prospective et grands événements (DSP-GE).
 
@@ -12621,7 +12330,6 @@ Sources des données : Universcience, direction financière et juridique (DFJ)
 Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse l’objectif COP établi à 16 %. Les très bons résultats de la billetterie sont cohérents avec la très bonne fréquentation constatée tant à la Cité (+18 % par rapport à 2022 sur les espaces payants) qu’aux Étincelles (+13 % par rapport 2022) ; ils reflètent également la revalorisation de la grille tarifaire mise en œuvre en 2023. Pour les activités locatives, les prévisions sont dépassées malgré l’impact des travaux de la gare routière, avec un chiffre d’affaires de plus de 2,7 M€ HT pour 63 manifestations et 80 000 visiteurs professionnels accueillis. Les recettes des concessions ont pour leur part été soutenues par les très bons résultats d’activité. Les partenariats et mécénats en numéraire sont portés par le versement du Feder à la plateforme numérique de la BSI, par d’importants mécénats pour l’exposition permanente Mission spatiale, ainsi que par la contractualisation de deux grands mécénats en soutien au projet de nouveau Palais de la découverte.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -12668,7 +12376,6 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 309 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -12707,7 +12414,6 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p310-t222 pages=310 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -12746,7 +12452,6 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 311 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -12790,7 +12495,6 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p312-t136 pages=312 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -12829,7 +12533,6 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 313 -->
 
 ## Justification au premier euro
 
@@ -12876,7 +12579,6 @@ Les mouvements suivants ont impacté les crédits ouverts en gestion 2023 : 1/ C
 - La loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 a ouvert 26 069 210 € en AE et en CP.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Décrets de transfert et de virement (5,95 M€ en AE et en CP)
 
@@ -12932,7 +12634,6 @@ Virements :
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 315 -->
 
 ### Dépenses pluriannuelles
 
@@ -12980,7 +12681,6 @@ Les opérations financées au titre du CPER 2021-2027 se décomposent comme suit
 - 100 000 € en AE et en CP au titre de l’appel à projets « Cultures connectées » lancé par la DRAC Nouvelle Aquitaine.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -12999,7 +12699,6 @@ Les opérations financées au titre du CPER 2021-2027 se décomposent comme suit
 Les projets de mise en réseau des antennes de l’école martiniquaise des enseignements artistiques et d’ouverture d’une galerie au sein de l’école supérieure d’arts de Martinique, financés par le programme 361 au titre des contrats de convergence et de transformation, ont été décalés. Aucun crédit n’a donc été consommé en 2023 au titre des contrats de convergence et de transformation. Par ailleurs, le projet CCT Compagnonnage et e-culture de la Guyane ne relève plus du périmètre du programme 361 ; les crédits consacrés à cette opération ayant été transférés sur le programme 162 « Interventions territoriales de l’État » en 2020.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 317 -->
 
 <!-- tableau id=p317-t171 pages=317 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -13033,7 +12732,6 @@ Les projets de mise en réseau des antennes de l’école martiniquaise des ense
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -13068,7 +12766,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 319 -->
 
 ##### Corrections d’imputation
 
@@ -13089,7 +12786,6 @@ Le montant total des dépenses des crédits versés au titre de la subvention de
 La répartition de ces crédits est la suivante :
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution est légèrement supérieure à la loi de finances initiale (LFI) afin de tenir compte des besoins réels de ces établissements. Ces crédits ont ainsi permis aux établissements d’ESC de faire face à leurs besoins en fonctionnement courant.
 
@@ -13112,7 +12808,6 @@ Le montant total des crédits exécutés au titre des dépenses d’investisseme
 - La relocalisation du laboratoire « Fablab in the Alps » ainsi que la réfection et l’isolation du clos-couvert de l’ENSA de Grenoble pour un total de 1,47 M€ en AE et en CP ;
 
 <!-- p. 321 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 321 -->
 
 - La poursuite du projet Éldin au sein de l’ENSAP de Lille, au titre du plan de relance, pour un montant de 0,73 M€ en AE et en CP ;
 
@@ -13145,7 +12840,6 @@ Le montant des dépenses de transferts aux ménages (catégorie 61) s’élève 
 En 2023, 37,62 M€ en AE et en CP ont été versés au CNOUS au titre des bourses sur critères sociaux (BCS) et de l’aide au mérite pour les étudiants boursiers ayant obtenu la mention « très bien » au baccalauréat. Sont concernés les étudiants des écoles nationales d’art et écoles territoriales devenus des établissements publics de coopération culturelle, les étudiants des écoles nationales supérieures d’architecture, de l’École du Louvre, des Conservatoires nationaux supérieurs de musique et de danse de Paris et de Lyon, du Conservatoire national supérieur d’art dramatique, des établissements d’enseignement supérieure du spectacle vivant, habilités à délivrer les diplômes d’interprètes et d’enseignants (pôles supérieurs, le centre de formation des enseignants de musique et de danse -
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLR – RAP – Budget général / Budget annexe -->
 
 CEFEDEM -, de l’École nationale supérieure de l’image et du son (ENSMIS/La Fémis), de l’Institut National de l’Audiovisuel et de l’Institut National du Patrimoine.
 
@@ -13166,7 +12860,6 @@ Spectacle vivant : 28,62 M€ en AE et en 28,79 M€ en CP Il s’agit de dépen
 Transversal : 2,88 M€ en AE et 2,86 M€ en CP Ces dépenses concernent la formation continue dans le domaine du livre et de la lecture notamment en lien avec les associations régionales des libraires ainsi que dans le domaine des médias et de la cinématographie.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 323 -->
 
 ##### Crédits d’intervention centraux en fonctionnement : 3,62 M€ en AE 3,56 M€ et en CP
 
@@ -13191,7 +12884,6 @@ La répartition de ces crédits est la suivante :
 Le détail par opérateur est présenté dans la partie « opérateurs » du présent document.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p324-t167 pages=324 -->
 - **Titre** : ACTION 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
@@ -13230,7 +12922,6 @@ En 2023 les dépenses de l’action 2 répertoriées dans le tableau ci-dessous 
 Les montants indiqués ci-dessous tiennent compte des corrections d’imputation.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 325 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -13249,7 +12940,6 @@ Le montant total des dépenses d’intervention en fonctionnement s’élève à
 L’année 2023 a été marquée par l’extension de la part collective, utilisable dans le cadre scolaire, au bénéfice des collégiens dès la classe de 6e et par une montée en puissance de l’appropriation du dispositif par les jeunes de moins de 18 ans. À la fin de l’année 2023, le pass Culture comptait 3,7 millions de jeunes bénéficiaires, dont 85 % avaient déjà fait au moins une réservation (94 % pour les plus de 18 ans). Si l’appropriation du dispositif par les jeunes de 18 ans s’avère être un véritable succès, avec 79 % des jeunes de 18 ans révolus au 31 décembre qui avaient initié un compte, les plus jeunes bénéficiaires, dont l’adhésion semblait moins évidente en 2022, année de l’extension au 15-18 ans, s’emparent progressivement du dispositif. En décembre 2023, 58 % des jeunes de 17 ans étaient inscrits (avec un objectif de 48 % posé dans le cadre du suivi de cette politique prioritaire).
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLR – RAP – Budget général / Budget annexe -->
 
 La mobilisation des acteurs culturels n’est pas moindre, encouragée par le déploiement du volet collectif : de 20 000 acteurs présents sur la plateforme à la fin de l’année 2022, le nombre d’offreurs est passé à 32 500 fin 2023.
 
@@ -13268,7 +12958,6 @@ Les actions du ministère de la Culture autour des pratiques artistiques et cult
 Partant du constat que le hors temps scolaire est un temps vecteur d’inégalité dans les loisirs des enfants et des jeunes, il s’agit pour le ministère d’être également présent sur ces autres temps de vie des enfants et des jeunes et de veiller à une continuité d’actions avec le temps scolaire. L’objectif est que tous les enfants et adolescents, quelle que soit leur situation, puissent profiter d’offres de qualité sur tous leurs temps de vie, et ceci dès la naissance. Ainsi, les sujets spécifiques tels que l’éveil artistique et culturel du jeune enfant qui a connu un investissement croissant des services déconcentrés dans un contexte interministériel très favorable (1000 premiers jours, stratégie pauvreté), les pratiques des enfants et des jeunes dans le cadre périscolaire, extrascolaire et familial , le rôle de l’éducation artistique et culturelle dans l’articulation des différents temps de vie des enfants et des jeunes ; sont au cœur des préoccupations des politiques du ministère à destination de la jeunesse, en étant particulièrement orientées en direction des publics les plus fragiles et des territoires prioritaires (quartiers politique de la ville, villes petites et moyennes en déprise, zones rurales, territoires d’Outre-mer). Les actions en faveur des pratiques artistiques et culturelles ont été mises en œuvre tant à l’échelon national (5,84 M€ en AE et en CP) qu’à l’échelon local (50,4 M€ en AE et en CP).
 
 <!-- p. 327 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 327 -->
 
 - Conservatoires / enseignements spécialisés : 14,38 M€ en AE et en CP.
 
@@ -13289,7 +12978,6 @@ Elle se traduit par :
 -Le renouvellement du cadre d’action des PREAC (Pôles de Ressources pour l’Éducation Artistique et Culturelle), avec en 2023 un séminaire national animé par l’INSEAC ; - La formation des artistes et des professionnels de la culture (artistes intervenants, AIMS futurs professionnels en formation au sein d’établissements d’enseignement supérieur culture), avec un co- pilotage national des ministères en charge de l’Éducation nationale et de la Culture, et une coordination désormais assurée par l’INSEAC ;
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLR – RAP – Budget général / Budget annexe -->
 
 -La formation des professionnels de l’enfance et de la jeunesse (professeurs en formation dans les INSPE, école académique de formation, éducation populaire, petite enfance, etc.) ; - La mobilisation de l’Institut National Supérieur de l’Éducation Artistique et Culturelle (INSEAC) inauguré en 2021, qui bénéficie d’un soutien de 0,2 M€ pour des missions de coordination au niveau national des actions de formation initiale et continue en matière d’EAC, de recherches, de prospective, de production et de valorisation de ressources au bénéfice de la qualification des acteurs de l’EAC ;
 
@@ -13316,7 +13004,6 @@ Le partenariat avec les Ateliers Médicis a été renouvelé au titre de « Tran
 40,20 M€ en AE et 40,19 M€ en 2023 ont porté sur des actions en faveur de la politique territoriale, afin de développer l’accès des habitants à la vie culturelle, de réduire les inégalités et de renforcer la cohésion sociale en particulier dans les territoires prioritaires (zones rurales et quartiers de la politique de la ville) et les territoires ultramarins.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 329 -->
 
 Au niveau national, cette politique s’appuie sur des partenariats interministériels notamment entre le ministère de la Culture et le ministère de la Transition écologique et de la Cohésion des territoires (agenda rural, Comité interministériel des Villes, volet culturel des programmes de l’Agence nationale de la cohésion des territoires).
 
@@ -13339,7 +13026,6 @@ Sur le plan régional, les DRAC ont apporté un soutien financier à l’ensembl
 Le dispositif « été culturel » a été reconduit pour permettre aux habitants de bénéficier de propositions culturelles gratuites dans tous les domaines de la création en favorisant la pratique artistique particulièrement dans les quartiers prioritaires de la politique de la ville et dans les zones rurales de l’Hexagone et des Outre-mer. Des partenariats noués avec l’union nationale des associations de tourisme et de plein air (UNAT) ou avec une dizaine d’associations de solidarité d’envergure nationale ont favorisé la rencontre avec les artistes et les publics les plus éloignés.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLR – RAP – Budget général / Budget annexe -->
 
 - Développement des pratiques artistiques en amateur : 6,14 M€ en AE et 6,15 M€ en CP (3,4 M€ en AE et en CP prévus en LFI 2023)
 
@@ -13362,7 +13048,6 @@ Au titre de l’entreprenariat culturel, 1 M€ en AE et CP ont contribué, à t
 La DAC Guadeloupe a versé 250 000 € au titre de la subvention de fonctionnement de l’établissement.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 331 -->
 
 <!-- tableau id=p331-t167 pages=331 -->
 - **Titre** : ACTION 03 – Langue française et langues de France
@@ -13394,7 +13079,6 @@ La DAC Guadeloupe a versé 250 000 € au titre de la subvention de fonctionneme
 Les dépenses de fonctionnement s’élèvent à 0,44 M€ en AE et 0,47 M€ en CP dont 0,43 M€ en AE et 0,45 M€ en CP exécutés en administration centrale et 0,1 M€ en AE et 0,16 M€ en CP exécutés en services déconcentrés. Ces dépenses correspondent à des prestations réalisées pour la délégation générale à la langue française et aux langues de France (DGLFLF).
 
 <!-- p. 332 -->
-<!-- entete-page: 332 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -13417,7 +13101,6 @@ En matière de sensibilisation et de développement des publics (0,21 M€ en AE
 Les langues régionales de France ont fait l’objet d’un effort particulier (0,21 M€ en AE et en CP), avec une attention particulière portée aux langues ultra-marines (0,1 M€), Enfin, l’appui de la recherche étant nécessaire pour éclairer la politique linguistique, 0,05 M€ en AE et en CP ont été consacrés à l’observation des pratiques linguistiques. En particulier, un Laboratoire mobile des langues - Écouter Parler contribue à dresser un paysage sonore de la France.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 333 -->
 
 - Crédits déconcentrés (y compris les collectivités d’Outre-mer) : 2,36 M€ en AE et en CP
 
@@ -13455,7 +13138,6 @@ Plusieurs régions sont concernées, par exemple la Nouvelle Aquitaine (0,35 M�
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Corrections d’imputation
 
@@ -13478,7 +13160,6 @@ La consommation des crédits du LRMH s’établit en 2022 à 0,59 M€ en AE et 
 Le LRMH se consacre à l’étude scientifique des matériaux constitutifs des monuments historiques, de leurs phénomènes d’altération et des techniques utilisées pour les conserver, les restaurer et les mettre en valeur. Il intervient ainsi en soutien aux maîtres d’œuvre des restaurations (architectes en chef et conservateurs des monuments historiques, architectes des bâtiments de France, conservateurs des antiquités et objets d’art), aux maîtres d’ouvrages (conservateurs régionaux des monuments historiques, collectivités territoriales, propriétaires privés), comme aux restaurateurs, pour établir un constat d’état et un diagnostic des altérations observées, proposer les meilleures techniques à mettre en œuvre, définir les conditions de conservation les plus appropriées et enfin, améliorer la connaissance de l’œuvre dans sa composition, ses techniques et son histoire.
 
 <!-- p. 335 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 335 -->
 
 Le LRMH a contribué par ailleurs à hauteur de 0,08 M€ en AE=CP au financement de l’accord cadre CNRS conclu avec le ministère de la Culture.
 
@@ -13503,7 +13184,6 @@ Après correction des erreurs d’imputation, les crédits exécutés en catégo
 La subvention pour charges de service public d’Universcience a été exécutée à hauteur de 98,33 M€ en AE et en CP. La sous-exécution constatée s’explique par la reventilation de la subvention pour charges de service public, initialement prévue à 102,7 M€ en AE et en CP, vers la subvention d’investissement courant afin de maintenir un niveau de crédits compatible avec les besoins d’investissement courant de l’établissement. Le détail de l’activité de cet établissement public est présenté dans le volet « Opérateurs » du rapport annuel de performances.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 PLR – RAP – Budget général / Budget annexe -->
 
 1,08 M€ en AE et en CP ont été exécutés au titre de la recherche patrimoniale, afin de subventionner divers nouveaux projets recherche portés par l’administration centrale. La sous-direction de l’enseignement supérieur et de la recherche en architecture (SDESRA) a octroyé une subvention de base aux laboratoires de recherche des ENSA pour leur fonctionnement courant d’un montant de 1,03 M€ en AE et en CP, auxquels s’ajoutent un transfert en cours d’année de 0,05 M€ au titre de l’accord-cadre entre le ministère de la Culture et de la CNRS. La SDESRA a également financé pour un coût total de 0,20 M€ des Réseaux de recherche pédagogique, scientifique et thématique (réseaux Patrimoine, Transition écologique, Intelligence artificielle, etc.).
 
@@ -13526,7 +13206,6 @@ Le montant des dépenses d’intervention s’élève à 4,07 M€ en AE et 4,08
 Les crédits exécutés ont notamment permis le financement de la subvention de recherche dédiée au Centre interrégional de conservation et de restauration du patrimoine (CICRP), à hauteur de 0,21 M€ en AE et en CP. Le CICRP assure des missions de service public contribuant à la connaissance, à la préservation ainsi qu’à la restauration des biens culturels. Il intervient dans les domaines de la conservation préventive, de la conservation curative et de la restauration du patrimoine relevant du domaine public ou du domaine privé au titre des monuments historiques.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 337 -->
 
 Ces crédits ont par ailleurs permis de contribuer pour 0,56 M€ en AE et 0,58 M€ en CP à la recherche pluridisciplinaire dans le domaine des musées, des archives, de l’archéologie, de l’ethnologie ou encore de l’inventaire.
 
@@ -13547,7 +13226,6 @@ Le principal poste de dépenses dans ce domaine correspond au versement de 1,86 
 L’objectif du ministère de la Culture est de partager largement la culture scientifique, technique et industrielle avec l’ensemble des publics et en particulier les jeunes, et de l’inscrire dans l’ensemble des dispositifs culturels, notamment à travers le pass Culture dans son offre individuelle et collective. Il s’agit d’une des priorités du programme 361 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLR – RAP – Budget général / Budget annexe -->
 
 Il passe en premier lieu par l’offre déployée par Universcience à l’attention d’un public nombreux et diversifié. Ainsi en 2023, plus de 2,46 millions de visiteurs physiques ont été accueillis à la Cité des sciences et de l’industrie et aux Étincelles du Palais de la découverte. L’établissement est très actif dans les réseaux d’acteurs (Amcsti, Écsite notamment) et développe une politique de partenariats active avec les autres centres de sciences en région (co-production d’expositions avec Cap Sciences ou le Quai des Savoirs), ainsi qu’avec le milieu de la recherche (CNRS) ou celui de l’éducation populaire (association française d’astronomie), etc.
 
@@ -13560,7 +13238,6 @@ Outre la subvention au CNRS et la subvention à Universcience, le ministère a a
 Ces crédits correspondent à la dotation en fonds propres versée à Universcience au titre de ses investissements courants. La sur-exécution constatée s’explique par la reventilation de la subvention pour charges de service public vers la subvention d’investissement courant afin de maintenir un niveau de crédits compatible avec les besoins d’investissement courant de l’établissement.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 339 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -13742,12 +13419,10 @@ Ces crédits correspondent à la dotation en fonds propres versée à Universcie
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 343 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -13803,7 +13478,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p344-t136 pages=344 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -13845,7 +13519,6 @@ Le schéma d’emplois des opérateurs (+6 ETP) du programme 361 porte uniquemen
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 345 -->
 
 ## Opérateurs
 
@@ -13884,7 +13557,6 @@ En 2023, un nouveau contrat d’objectifs et de performance couvrant la période
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. En fonctionnement sur le programme 361 « Transmission des savoirs et démocratisation de la culture », l’écart de +156 k€ entre les crédits votés en LFI 2023 et l’exécution 2023 s’explique par :
 
@@ -13936,7 +13608,6 @@ Enfin, l’établissement a été bénéficiaire de l’appel à projet « Rési
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 347 -->
 
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. En 2023, l’opérateur rémunère 37 ETPT pour un plafond de 37 ETPT. Il rémunère en outre 3 ETPT hors plafond correspondant à 1 salarié en charge de la Chaire ICima et à deux apprentis. Le schéma d’emploi par rapport à l’exécution 2022 est neutre.
 
@@ -13959,7 +13630,6 @@ L’année 2023 a été marquée par la nomination de Sandy Ouvrier le 1er juill
 La présidence de l’établissement est assurée par Anne Loiret, nommée le 22 août 2021 pour un premier mandat de trois ans.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p348-t165 pages=348 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14022,7 +13692,6 @@ Par ailleurs, sur ce même programme, l’établissement a bénéficié de créd
 - De ses activités de recherche (+10 k€ en AE=CP).
 
 <!-- p. 349 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 349 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -14077,7 +13746,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p350-t144 pages=350 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14138,7 +13806,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 351 -->
 
 <!-- tableau id=p351-t151 pages=351 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14197,7 +13864,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Il rémunère en outre 3 ETPT hors plafond correspondant à des intervenants pris en charge par le biais de conventions pédagogiques avec des structures partenaires. Enfin, 18 ETPT ont par ailleurs été rémunérés par l’État, soit un niveau conforme aux prévisions.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CNSMD Lyon - Conservatoire national supérieur de musique et de danse de Lyon
 
@@ -14236,7 +13902,6 @@ La présidence de l’établissement est assurée par Carine Soulay depuis le 8 
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 353 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. En fonctionnement sur le programme 361 « Transmission des savoirs et démocratisation de la Culture », l’écart de +49 k€ entre les crédits votés en LFI 2023 et l’exécution 2023 s’explique par :
 
@@ -14271,7 +13936,6 @@ Par ailleurs, l’établissement a bénéficié de crédits d’intervention au 
 - De son action au sein de la ComUE (+30 k€ en AE=CP).
 
 <!-- p. 354 -->
-<!-- entete-page: 354 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -14317,7 +13981,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 355 -->
 
 Des financements complémentaires de l’État au titre du projet immobilier de Campus artistique permettent en outre de soutenir le programme d’investissement, en 2023 et pour les années suivantes. En effet, même si l’établissement est contraint de procéder à un prélèvement sur son fonds de roulement, celui-ci est contenu à hauteur de -1 192 k€ contre -6 240 k€ initialement prévus.
 
@@ -14371,7 +14034,6 @@ En fin d’année, il s’établit à 14 566 k€, soit un niveau permettant de 
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p356-t151 pages=356 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -14431,7 +14093,6 @@ En fin d’année, il s’établit à 14 566 k€, soit un niveau permettant de 
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 357 -->
 
 Les dépenses du compte financier sont exécutées à hauteur de 88 % en AE et 88 % en CP. Ce niveau d’exécution est à apprécier à la lumière des efforts réalisés par l’établissement pour contenir la dégradation de son modèle économique en exerçant une pression sur les plus grosses enveloppes :
 
@@ -14465,7 +14126,6 @@ Dans ce contexte, le montant du déficit reste significatif (-1 072 k€) et se 
 Il rémunère en outre 3 ETPT hors plafond correspondant à des apprentis.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CNSMD Paris - Conservatoire national supérieur de musique et de danse de Paris
 
@@ -14508,7 +14168,6 @@ Le projet d’établissement a été présenté au CA du 3 décembre 2020. Il s�
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 359 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -14547,7 +14206,6 @@ Par ailleurs, l’établissement a bénéficié de crédits d’intervention au 
 - De ses programmes de recherche (+10 k€ en AE=CP).
 
 <!-- p. 360 -->
-<!-- entete-page: 360 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -14595,7 +14253,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Pour autant, c’est une insuffisance d’autofinancement de 1 502 k€ qui est constatée au compte financier alors même que l’établissement fait face à un important besoin d’investissement (7 069 k€). Cela explique le prélèvement sur fonds de roulement de -1 297 k€ malgré les divers financements complémentaires consentis par l’État au titre de projets à venir.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 361 -->
 
 Au 31 décembre, celui-ci s’établit à 15 488 k€ équivalant à 5 mois et demi de fonctionnement alors que le programme d’investissement doit se poursuivre, notamment dans le cadre de la mise-en-œuvre du studio 3D.
 
@@ -14647,7 +14304,6 @@ Au 31 décembre, celui-ci s’établit à 15 488 k€ équivalant à 5 mois et d
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p362-t151 pages=362 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -14711,7 +14367,6 @@ Au 31 décembre, celui-ci s’établit à 15 488 k€ équivalant à 5 mois et d
 - Une sous-exécution de la destination recherche (-28 k€ en AE et -22 k€ en CP soit -33 %), du fait de dépenses de personnel moins importantes que prévu sur les programmes incitatifs et les projets de recherche ;
 
 <!-- p. 363 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 363 -->
 
 - Une sous-exécution de la destination valorisation et diffusion culturelle (-106 k€ en AE et -178 k€ en CP, soit -27 %), notamment liée à une activité ralentie par les travaux dans la salle de spectacle Pfimlin ;
 
@@ -14747,7 +14402,6 @@ Par ailleurs, l’établissement bénéficie de 93 ETPT rémunérés par l’Ét
 Le 9 janvier 2023, les deux nouvelles œuvres d’art offertes par Majid Boustany ont été officiellement inaugurées en présence de la ministre de la Culture, Madame Rima Abdul Malak, et de la famille des artistes (composition de François Morellet et sculpture de César). La journée « Portes ouvertes » de l’École du Louvre s’est tenue le 28 janvier 2023, elle a été organisée de manière hybride, à la fois sur le site et à distance, pour la 1re fois depuis la pandémie. Le concours d’entrée en 1re année de 1er cycle s’est tenu, pour la deuxième année, à la Maison des examens à Arcueil le 22 avril 2023. En nette augmentation par rapport à 2022, l’École comptait 1 325 inscrits et 1 152 candidats ont effectivement passé les épreuves (contre 1 149 et 937 l’année 2022).
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLR – RAP – Budget général / Budget annexe -->
 
 Après une reprise progressive des opérations de médiation après la pandémie, les partenariats avec les musées et acteurs culturels de la scène parisienne et francilienne se sont accélérés : Journées Européennes du Patrimoine, foire d’Art contemporain Paris +by Art Basel, Curieuses nocturnes notamment avec les musées d’Orsay et de l’Orangerie, nocturne exceptionnelle Paris Musées Off au Petit Palais, nocturnes étudiantes « Campus Louvre » relancées sous une nouvelle forme. Plusieurs centaines d’étudiants de l’école participent à ces dispositifs. Les élèves constituant la première promotion de l’année pré-doctorale débouchant sur le nouveau diplôme de post-master décerné pour la première fois à la session de juin 2023 ont achevé leur année par la soutenance de leur projet doctoral devant un jury de trois membres du Centre de recherche comprenant leur « mentor ». Sur les 16 élèves inscrits en début d’année, 13 ont été diplômés. En réponse aux préconisations du rapport de mission Améliorer la sécurité des acquisitions des musées nationaux, remis à la ministre de la Culture en novembre 2022 par Christian Giacomotto, Marie-Christine Labourdette et Arnaud Oseredczuk, l’École du Louvre a ouvert un nouveau parcours de M2 à la rentrée de l’année universitaire 2023-2024. Il est destiné aux élèves de l’École du Louvre diplômés de M1 (diplôme de muséologie) et aux étudiants des universités françaises et étrangères titulaires d’un M1 en histoire de l’art ou archéologie (accès par équivalences et sur projet). Dans sa programmation de séminaires proposés aux élèves de master, l’École inclut des sessions intensives qui ont lieu dans différents pays, toujours en partenariat avec des institutions ou universités étrangères : à Venise, Leyde, Londres et Montréal et depuis 2023, deux nouveaux séminaires avec un accent mis sur l’archéologie à l’École française d’Athènes (EFA) et l’université Federico II de Naples.
 
@@ -14775,7 +14429,6 @@ Le Conseil d’administration de l’École du Louvre a rendu un avis favorable 
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 365 -->
 
 L’écart de +125 k€ en fonctionnement entre la LFI 2023 et l’exécution provient de :
 
@@ -14835,7 +14488,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 PLR – RAP – Budget général / Budget annexe -->
 
 Le résultat de l’année 2023 est supérieur aux prévisions initiales malgré une hausse des charges de fonctionnement (+7 %), grâce à une hausse des produits (+6,2 %). Le résultat est ainsi supérieur de 178 k€ aux prévisions initiales, bien qu’il reste négatif à hauteur de -223 k€. La CAF est ainsi supérieure aux prévisions, passant de -211 k€ au BI 2023 à +22 k€. Le report de plusieurs projets d’investissement en 2024 (-260 k€ par rapport aux prévisions) permet de constater un niveau de trésorerie plus élevé que prévu (+960 k€).
 
@@ -14887,7 +14539,6 @@ Le résultat de l’année 2023 est supérieur aux prévisions initiales malgré
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 367 -->
 
 <!-- tableau id=p367-t151 pages=367 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -14947,7 +14598,6 @@ Le résultat de l’année 2023 est supérieur aux prévisions initiales malgré
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLR – RAP – Budget général / Budget annexe -->
 
 Le taux d’exécution des dépenses d’investissement est en effet de 43 % en CP et de 32 % en AE. Plusieurs opérations ont été reportées à 2024 (rénovation de l’amphithéâtre Cézanne pour 65 k€, refonte du système d’information de la scolarité pour 260 k€ en AE et 60 k€ en CP, refonte de l’infrastructure de sauvegarde informatique pour 70 k€…) et d’autres opérations ne seront payées qu’en 2024, comme le remplacement des vidéoprojecteurs.
 
@@ -14979,7 +14629,6 @@ Concernant les emplois sous plafond d’établissement, l’exécution est confo
 Le taux de rotation des équipes était particulièrement élevé en 2022 et 2023. Les différents recrutements réalisés pendant l’exercice ont permis de pourvoir l’ensemble des postes affectés par le ministère de la Culture au 31 décembre 2023 (54 ETP au 31/12/2023). Le schéma d’emplois est neutre en 2023.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 369 -->
 
 #### OPÉRATEUR Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
@@ -15016,7 +14665,6 @@ Les 15 postes obtenus ont permis le renforcement des fonctions supports des ENSA
 - Accréditations et habilitations des ENSA Les écoles de la vague C (ENSA de Strasbourg, ENSA de Nancy, ENSA de Marseille et INSA de Strasbourg, et celles de la vague D : ENSA de Paris-La-Villette et ENSA de Paris-Val de Seine) ont été évaluées par le HCERES.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 PLR – RAP – Budget général / Budget annexe -->
 
 Quatre écoles (l’ENSA-P de Lille, l’ENSA de Strasbourg, l’ESA et l’INSA de Strasbourg ont vu leur habilitation à délivrer l’HMONP prolongée d’un an pour l’année universitaire 2023-2024.
 
@@ -15088,7 +14736,6 @@ Les deux principaux projets, hors projets financés au titre du plan de relance,
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 371 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Sur le programme 361 « Transmission des savoirs et démocratisation de la culture », l’écart entre les crédits votés en LFI 2023 et l’exécution 2023 s’explique en fonctionnement par :
 
@@ -15107,7 +14754,6 @@ Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023
 - Des compléments en cours de gestion pour Archifolies.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -15155,7 +14801,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En investissement, les ressources augmentent de +30 M€ sous l’effet de la hausse de la CAF et du financement de l’actif par l’État (+12 M€) et ce, malgré la diminution des financements par d’autres tiers que l’État (-716 k€) ainsi que des autres ressources (-76 k€). Elles permettent de couvrir les investissements (20 M€) qui sont en diminution par rapport aux prévisions initiales (-7,6 M€).
 
 <!-- p. 373 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 373 -->
 
 Il en résulte un apport au fonds de roulement de 12,9 M€, le niveau du fonds de roulement étant ainsi porté à 62 M€, au lieu des 24,1 M€ initialement prévus.
 
@@ -15207,7 +14852,6 @@ Il en résulte un apport au fonds de roulement de 12,9 M€, le niveau du fonds 
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p374-t151 pages=374 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -15263,7 +14907,6 @@ Il en résulte un apport au fonds de roulement de 12,9 M€, le niveau du fonds 
 Côté recettes, une forte progression des recettes est observée par rapport aux prévisions initiales sous l’effet majeur des financements de l’État (+45,8 M€). Au 31 décembre 2023, le cumul des trésoreries est abondé de 30,8 M€, au lieu du prélèvement de 30,5 M€ initialement prévu. Il s’établit ainsi à 67 M€.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 375 -->
 
 <!-- tableau id=p375-t136 pages=375 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15301,7 +14944,6 @@ L’École nationale supérieure d’art et de design de Nancy est dirigée par 
 Enfin, Sylvain Lizon a pris la direction de la Villa Arson le 13 septembre 2018. Sa présidente, Sandra Hegedus, a été nommée le 5 décembre 2019 et renouvelée pour un second mandat le 5 décembre 2022.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p376-t165 pages=376 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15360,7 +15002,6 @@ En investissement, l’écart de +740 k€ (AE=CP) s’explique par :
 - Le versement de subventions exceptionnelles aux écoles de Bourges, Cergy, Limoges et Nice (+1 262 k€ en AE=CP).
 
 <!-- p. 377 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 377 -->
 
 Des crédits d’intervention ont par ailleurs été versés aux établissements au titre :
 
@@ -15416,7 +15057,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p378-t151 pages=378 -->
 - **Titre** : TRÉSORERIE
@@ -15480,7 +15120,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 379 -->
 
 <!-- tableau id=p379-t151 pages=379 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15539,7 +15178,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Par ailleurs, 260 ETPT sont rémunérés par l’État sur un autre programme soit un niveau légèrement inférieur au prévisionnel correspondant à une vacance frictionnelle dans chacun des 7 établissements.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR ENSAD - Ecole nationale supérieure des arts décoratifs
 
@@ -15589,7 +15227,6 @@ L’établissement est dirigé par Emmanuel Tibloux depuis le 28 juillet 2018. I
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 381 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -15634,7 +15271,6 @@ Par ailleurs, l’établissement a bénéficié de crédits d’intervention au 
 Enfin, l’établissement a été lauréat de l’appel à projet « Résilience 2 » et a bénéficié d’un financement de 50 k€ en AE=CP du programme 348 « Performance et résilience des bâtiments de l’État et de ses opérateurs ».
 
 <!-- p. 382 -->
-<!-- entete-page: 382 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -15689,7 +15325,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 383 -->
 
 <!-- tableau id=p383-t180 pages=383 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15750,7 +15385,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p384-t151 pages=384 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15809,7 +15443,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Par ailleurs, l’établissement bénéficie de 61 ETPT rémunérés par l’État, sois une sous-exécution de 4 ETPT lié à une vacance frictionnelle.
 
 <!-- p. 385 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 385 -->
 
 #### OPÉRATEUR ENSBA - Ecole nationale supérieure des beaux-arts
 
@@ -15832,7 +15465,6 @@ Alexia Fabre a été nommée par arrêté ministériel du 14 mars 2022. Elle dis
 La présidence du CA de l’établissement est assurée par Éléonore Ladreit de Lacharrière depuis le 6 avril 2018, son mandat ayant été renouvelé en 2021.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p386-t165 pages=386 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15884,7 +15516,6 @@ Par ailleurs, l’établissement a bénéficié de crédits d’intervention au 
 - De projets sur le handicap (+3 k€ en AE=CP)
 
 <!-- p. 387 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 387 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -15932,7 +15563,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Ce résultat, ainsi qu’un niveau important de dotations aux amortissements, permettent de générer une CAF deux fois plus importante que prévue (1 084 k€ contre -1 108 k€ en BI), et de sécuriser la programmation d’investissement.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 PLR – RAP – Budget général / Budget annexe -->
 
 En effet, le soutien exceptionnel de l’État (+1 532 k€) ne permet pas de couvrir des besoins qui restent conséquents malgré des décalages sur 2024 (1 683 k€).
 
@@ -15986,7 +15616,6 @@ Il en résulte toutefois un abondement du fonds de roulement de +934 k€, perme
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 389 -->
 
 <!-- tableau id=p389-t151 pages=389 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -16046,7 +15675,6 @@ Il en résulte toutefois un abondement du fonds de roulement de +934 k€, perme
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 PLR – RAP – Budget général / Budget annexe -->
 
 Le système informatique ne permet pas de ventiler les dépenses de personnel de l’établissement au compte financier. Ainsi, au compte financier :
 
@@ -16090,7 +15718,6 @@ Ainsi, la trésorerie finale n’est abondée qu’à hauteur de 91 k€ pour ê
 96 ETPT ont par ailleurs été rémunérés par l’État, soit un niveau inférieur aux prévisions du fait d’une vacance frictionnelle.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 391 -->
 
 #### OPÉRATEUR ENSCI - Ecole nationale supérieure de création industrielle
 
@@ -16137,7 +15764,6 @@ Le conseil d’administration est présidé par Katie Cotellon depuis décembre 
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. En fonctionnement sur le programme 361 « Transmission des savoirs et démocratisation de la Culture », l’écart de +10 k€ entre les crédits votés en LFI 2023 et l’exécution 2023 s’explique par :
 
@@ -16180,7 +15806,6 @@ Enfin, il est à noter que cet établissement qui mène un projet d’enseigneme
 Des financements des programmes 364 « Inclusion sociale et protection des personnes » (+23 k€ en AE=CP) et 349 « Transformation de l’action publique » (+60 k€ en AE et +100 k€ en CP) au titre de projets de design appliqué.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 393 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -16235,7 +15860,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p394-t180 pages=394 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16296,7 +15920,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 395 -->
 
 <!-- tableau id=p395-t151 pages=395 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16351,7 +15974,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. En 2023, l’opérateur rémunère 67 ETPT, pour un plafond fixé à 68 ETPT. La sous-exécution de 1 ETPT relève d’une vacance frictionnelle. Il rémunère en outre 3 ETPT hors plafond correspondant à des intervenants professionnels.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR ENSMIS - Ecole nationale supérieure des métiers de l'image et du son
 
@@ -16380,7 +16002,6 @@ En 2023, La Fémis a fait l’objet de plusieurs contrôles et évaluations avec
 L’année 2023 a été consacrée à la négociation d’un nouveau bail avec une date d’effet au 1er janvier 2024, prenant la suite des deux baux signés en 1999 pour 25 ans avec la Régie Immobilière de la Ville de Paris ; ce bail a recueilli un avis positif du Secrétariat général du ministère de la Culture ainsi qu’un avis domanial enrichi du service local des domaines, ces avis soulignant un bail protecteur, offrant une stabilité d’occupation dans des conditions économiques et juridiques favorables et s’inscrivant dans le respect de la politique immobilière de l’État. L’École a par ailleurs préparé en 2023 un marché de sous-traitance provisoire de la paye, avec migration vers un nouveau logiciel, pour une mise en œuvre de la prestation à compter de janvier 2024. La préparation de la migration vers le nouveau logiciel de gestion financière et comptable prenant la suite de SIREPA a par ailleurs été reportée d’un an, les équipes étant mobilisées sur l’audit de la Cour des comptes. La signature électronique pour les bénéficiaires d’une délégation de signature a également été déployée à compter de l’automne 2023.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 397 -->
 
 La Fémis a poursuivi avec succès la mise en œuvre en 2023 des actions de sobriété énergétique conformément au plan défini à l’automne 2022, ces réglages manuels donnant lieu à une très forte baisse de la consommation de gaz permettant déjà d’atteindre l’objectif du décret tertiaire.
 
@@ -16420,7 +16041,6 @@ L’écart entre la LFI 2023 et l’exécution 2023 sur le programme 361 – Tra
 - 1 k€ pour l’Enseignement Supérieur de la Culture.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -16475,7 +16095,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 399 -->
 
 <!-- tableau id=p399-t144 pages=399 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16536,7 +16155,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p400-t151 pages=400 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16591,7 +16209,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. La Fémis a exécuté 60,01 ETPT sous plafond en 2023. La sous-exécution de -2 ETPT s’explique par des postes vacants et gelés.
 
 <!-- p. 401 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 401 -->
 
 #### OPÉRATEUR INP - Institut national du patrimoine
 
@@ -16618,7 +16235,6 @@ Le mandat de Charles PERSONNAZ, nommé en avril 2019, a été renouvelé, après
 L’année 2023 correspond à la première année de mise en œuvre du nouveau contrat d’objectif et de performance (COP), approuvé par le conseil d’administration du 15 novembre 2022, et qui couvre la période 2023/2025. L’ensemble des objectifs fixés à l’Inp ont été atteints.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p402-t165 pages=402 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -16667,7 +16283,6 @@ Sur le programme 361, l’écart de -90 k€ s’explique notamment par :
 En investissement, une réserve de précaution a été appliquée sur les 98 k€ prévus en LFI et le montant de la subvention d’investissement versée par le programme 361 s’élève à 93 k€.
 
 <!-- p. 403 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 403 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -16713,7 +16328,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p404-t151 pages=404 -->
 - **Titre** : TRÉSORERIE
@@ -16783,7 +16397,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 405 -->
 
 <!-- tableau id=p405-t286 pages=405 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16825,7 +16438,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le taux d’exécution des dépenses d’investissement est de 76 % en AE et 42 % en CP. L’écart entre le BI et le CF est essentiellement lié au prélèvement de 250 k€ sur le fonds de roulement en BI destiné à financer le renouvellement de la salle serveurs de l’établissement, qui n’a pas été effectué en totalité, l’engagement s’élevant finalement à 190 k€ en AE (pour un paiement sur l’exercice 2024).
 
 <!-- p. 406 -->
-<!-- entete-page: 406 PLR – RAP – Budget général / Budget annexe -->
 
 La gestion financière de l’établissement traduit le niveau soutenu des activités tant en dépenses qu’en recettes. En 2023, les recettes de la formation continue deviennent le premier poste de recettes propres de l’établissement.
 
@@ -16859,7 +16471,6 @@ Le solde budgétaire de l’année 2023 est ainsi excédentaire et supérieur au
 2023 a été pour Universcience une année de forte progression de la fréquentation des deux sites de l’établissement. La Cité des sciences et de l’industrie, avec 2 333 716 visiteurs, enregistre une hausse de 17 % de sa fréquentation ; les Étincelles du Palais de la découverte, avec 121 947 visiteurs, une hausse de 13 %. La Bibliothèque de la Cité des sciences et de l’industrie, avec 205 000 usagers, enregistre une hausse de 22 % par rapport à 2022. Au-delà de cette tendance globale, plusieurs faits marquants méritent d’être soulignés : la fréquentation estivale 2023 s’est établie à la Cité des sciences et de l’industrie à un niveau historique, avec plus de 445 000 visiteurs en juillet et août, le meilleur été depuis son ouverture en 1986 ; la Cité des enfants, avec 833 193 visiteurs, affiche également un niveau de fréquentation jamais atteint, témoignant du succès de ce lieu d’éveil, d’expérimentation et de coéducation, plébiscité par plusieurs générations ; la fréquentation des publics en ligne sur le site Leblob.fr, média d’actualité scientifique de l’établissement, augmente de 48 % avec près de 5,4 millions de vues pour ses vidéos YouTube ; enfin, les deux sites de l’établissement ont confirmé leur caractère de lieux d’apprentissage et de découverte collectifs puisque plus de 462 000 visiteurs sont venus en groupe, un record depuis 2015, Universcience étant l’établissement le plus choisi par les enseignants dans le cadre du volet collectif du Pass Culture.
 
 <!-- p. 407 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 407 -->
 
 Ces succès résultent de l’accent mis sur la diversification et le renouvellement de l’offre, en cohérence avec les trois axes stratégiques du projet d’établissement : l’esprit critique, la durabilité et l’innovation. Ainsi, la deuxième édition du Baromètre de l’esprit critique a permis d’interroger les concitoyens sur leur rapport au changement climatique, éclairant sur les priorités à suivre pour le développement de la culture scientifique, au plus près du terrain. L’année 2023 a par ailleurs été marquée par l’ouverture de deux nouvelles expositions permanentes à la Cité des sciences et de l’industrie : Urgence climatique et Mission spatiale, développées avec, respectivement, le Centre national de la recherche scientifique et le Centre national d’études spatiales. Elles ont toutes deux bénéficié de la participation de partenaires et de scientifiques engagés, au nombre desquels Jean Jouzel, qui a assuré le commissariat scientifique d’Urgence Climatique. La mobilisation en faveur de la décarbonation des activités a également trouvé un écho dans deux expositions temporaires : Ville de demain, proposée par la Fondation Solar Impulse, et Précieux déchets, conçue par le Design Museum de Londres et adaptée par Universcience. En direction des jeunes publics, l’exposition Métamorphoses a proposé une muséographie mêlant dispositifs immersifs et recours au vivant. Enfin, les liens entre arts et sciences ont continué à être explorés avec la résidence de Marine Nouvel, la présentation du travail de Faye Formisano et l’installation d’une œuvre emblématique d’Alain Bublex.
 
@@ -16874,7 +16485,6 @@ Enfin, 2023 a vu la continuation du projet de rénovation du Palais de la décou
 Bruno Maquart, renouvelé pour un second mandat à la présidence de l’établissement par décret du 2 novembre 2020, dispose d’une lettre de mission signée par la ministre de la Culture le 14 mars 2022. Le projet d’établissement 2021-2025 a été approuvé par le conseil d’administration lors de la séance du 13 juillet 2021. Il comporte 100 actions structurées selon trois piliers destinés à guider l’action de l’établissement : placer l’innovation au cœur de l’offre et des modes de fonctionnement de l’établissement ; mettre la durabilité au cœur du projet d’Universcience ; promouvoir l’esprit critique. Le contrat d’objectifs et de performance (COP) portant sur la période 2021-2025 et adopté par le conseil d’administration du 16 mars 2022 est structuré en trois axes : (1) dans un contexte de sortie de crise sanitaire, reconquérir, diversifier et fidéliser les publics ; (2) accentuer la diversification et le renouvellement de l’offre et des espaces, le développement de l’offre en ligne et le rayonnement de l’établissement ; (3) optimiser le fonctionnement interne dans une logique d’efficacité, de soutenabilité et de durabilité.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 PLR – RAP – Budget général / Budget annexe -->
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) d’Universcience pour la période 2018-2022, approuvé par le ministère de la Culture le 18 juillet 2019, porte sur trois orientations principales : (1) la rénovation du Palais de la découverte en coordination avec la Réunion des musées nationaux-Grand Palais (Rmn-GP) dans le cadre du projet du nouveau Grand Palais, (2) le schéma directeur de réhabilitation de la Cité des sciences et de l’industrie (CSI) et (3) les enjeux tertiaires. Le projet de SPSI 2023-2027 est en voie de finalisation et sera présenté au conseil d’administration courant 2024. L’établissement dispose d’une programmation pluriannuelle des achats et d’un plan d’action achats, dont la dernière mise à jour a été approuvée en novembre 2023 par son conseil d’administration. Une feuille de route RSO a été adoptée par le conseil d’administration en novembre 2022 ; elle fait l’objet d’un suivi annuel en conseil d’administration.
 
@@ -16915,7 +16525,6 @@ Les cartographies des risques et plans d’action en matière de contrôle inter
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 409 -->
 
 L’écart entre les crédits votés en LFI 2023 et l’exécution 2023 sur le programme 361 « Transmission des savoirs et démocratisation de la culture » s’explique par une re-ventilation de la subvention pour charges de service public (SCSP) vers la subvention d’investissement courant (dotation initiale nette de gel de 3,47 M€, afin de maintenir un niveau de crédits compatible avec les besoins d’investissement courant de l’établissement).
 
@@ -16965,7 +16574,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 PLR – RAP – Budget général / Budget annexe -->
 
 Le report de plusieurs projets d’investissement permet de constater un niveau de trésorerie plus élevé que prévu, passant de 48,66 M€ à 73,67 M€ en exécution.
 
@@ -17039,7 +16647,6 @@ Le report de plusieurs projets d’investissement permet de constater un niveau 
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 411 -->
 
 <!-- tableau id=p411-t350 pages=411 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17081,7 +16688,6 @@ Le report de plusieurs projets d’investissement permet de constater un niveau 
 Cela s’explique, d’une part, par l’amélioration du solde budgétaire de fonctionnement qui s’établit à -5,1 M€ (contre -7,29 M€ initialement prévus). Les recettes de fonctionnement s’établissent ainsi à 122,7 M€, en progression de plus de 4 M€, du fait des recettes plus dynamiques que prévues sur la billetterie et sur les concessions et locations.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 PLR – RAP – Budget général / Budget annexe -->
 
 Les recettes propres s’élèvent à 24,35 M€ en fin d’exercice, soit une hausse de 18 % par rapport aux prévisions initiales pour l’année 2023. Les dépenses de fonctionnement et de personnel restent conformes aux prévisions.
 
@@ -17107,7 +16713,6 @@ D’autre part, l’amélioration du solde budgétaire global s’explique par l
 # PROGRAMME 224 : Soutien aux politiques du ministère de la culture
 
 <!-- p. 414 -->
-<!-- entete-page: 414 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -17138,7 +16743,6 @@ La France, terre d’accueil pour les artistes étrangers qu’ils soient en exi
 Enfin, le ministère de la Culture contribue à hauteur de 9 M$ US sur la période 2023-2027 au financement de l’Alliance internationale pour la protection du patrimoine dans les zones de conflit (ALIPH), outil de financement central du gouvernement pour les projets de sauvegarde du patrimoine mondial, en Irak, en Afghanistan, au Mali et récemment en Ukraine.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 415 -->
 
 ##### POLITIQUE DE TRANSITION ÉCOLOGIQUE ET DE DÉVELOPPEMENT DURABLE
 
@@ -17161,7 +16765,6 @@ Le ministère est engagé depuis 2019 dans un ambitieux plan de transformation n
 La mise en place d’une infrastructure globale sur les données qui a pour objectif de permettre de mieux collecter, traiter et exploiter les données. Conformément à la feuille de route « Données et contenus culturels » publiée en septembre 2021, il s’agit de faciliter le travail de tous les départements du ministère, de mieux concevoir et conduire les politiques culturelles et de générer des externalités positives dans les secteurs culturels et la société. Cet objectif principal est strictement conditionné à la construction d’une offre de service complète de transformation numérique à destination des établissements du ministère par la mise en place d’un dispositif de financement de projets qui doit les inciter à investir dans la modernisation numérique, provoquer la coordination et la mutualisation de ces investissements et accompagner les projets de modernisation interne non éligibles aux autres types de financement (France 2030 notamment).
 
 <!-- p. 416 -->
-<!-- entete-page: 416 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OPTIMISATION DES MOYENS DE FONCTIONNEMENT
 
@@ -17184,7 +16787,6 @@ Le ministère a pu bénéficier de la prise en charge des mesures dites du « re
 ##### INDICATEUR 1.3 : Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 417 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 417 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -17215,7 +16817,6 @@ Le coût moyen des fonctions de soutien par ETPT varie en fonction de l’exécu
 En 2022, le coût moyen des fonctions de soutien par ETPT est en légère augmentation à 8,4 k€ par rapport à 2021 (8,1 k€). Celle-ci s’explique en grande partie par l’aspect contraint des dépenses en 2022. En effet, si les premiers effets de l’inflation en 2022 ont été importants, une partie des mesures mises en œuvre à l’occasion de la crise sanitaire ont été au moins partiellement maintenues. Il en va ainsi du télétravail ainsi que le recours aux réunions en visio au moins, jusqu’au dernier trimestre 2022. L’accès donné à tous les agents aux outils numériques pour télétravailler, du fait de l’augmentation du télétravail des agents pendant la crise sanitaire (augmentation de l’équipement des agents en PC portables avec VPN et mise en place d’une solution d’audio et de visioconférence) est désormais stable et n’a plus, en 2022, l’impact identifié en 2020 puis en 2021.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -17270,7 +16871,6 @@ Le principe général est d’évaluer la performance économique au travers des
 Elle est fondée sur la comparaison entre des prix ou situations « de référence » et des prix ou une situation « nouveaux ». Les gains sont calculés selon une base annuelle qui permet de comparer les projets sur une base homogène quelle que soit leur durée effective (exemple d’un marché pluriannuel) et de calculer des pourcentages de gains par rapport à une dépense annuelle.
 
 <!-- p. 419 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 419 -->
 
 Les gains recensés dans le plan d’action permettent de distinguer :
 
@@ -17285,7 +16885,6 @@ Les gains recensés dans le plan d’action permettent de distinguer :
 Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis 2020, compte-tenu d’un dysfonctionnement persistant. En revanche, des économies ont été chiffrées en 2022 et ont conduit à un gain potentiel d’économies achats de 2,5 M€ pour l’ensemble du ministère et non spécifiquement pour le P224.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -17324,7 +16923,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 421 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -17355,7 +16953,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p422-t222 pages=422 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -17398,7 +16995,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 423 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -17439,7 +17035,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p424-t136 pages=424 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -17489,7 +17084,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 425 -->
 
 <!-- tableau id=p425-t136 pages=425 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -17519,7 +17113,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -17581,7 +17174,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 427 -->
 
 Les crédits du titre 2 du programme 224 ont été également abondés à hauteur de 8 600 288 € en AE et en CP par arrêtés de répartition en provenance du programme 551 « Provision relative aux rémunérations publiques » en vue de financer les mesures issues des rendez-vous salariaux, notamment la hausse de la valeur du point d’indice de la Fonction publique de +1,5 %, les mesures générales (hausses de la valeur du
 
@@ -17607,7 +17199,6 @@ Pour 204 501 € en AE/CP, les attributions de produits rattachés au programme 
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 PLR – RAP – Budget général / Budget annexe -->
 
 Dégel du HT2 en novembre 2023 comme précisé supra.
 
@@ -17654,7 +17245,6 @@ Depuis le 1er janvier 2022, les apprentis ne décomptent plus des plafonds d’e
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 429 -->
 
 Le schéma d’emplois prévu en LFI 2023 s’établissait à +7 ETP (+5 ETP en PAP, auxquels ont été ajoutés 2 ETPT par amendement au projet de loi de finances). Il a ainsi été exécuté conformément à la prévision en ETP avec 7,3 ETP. L’impact en ETPT s’élève à -9,7 ETPT par rapport à une prévision LFI de 5 ETPT. Cela s’explique notamment par des sorties plus nombreuses que prévu en début d’année.
 
@@ -17704,7 +17294,6 @@ Ce plafond a été respecté, avec une consommation à hauteur de 8 959 ETPT, so
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p430-t136 pages=430 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -17785,7 +17374,6 @@ Le montant des allocations d’aide au retour à l’emploi (ARE) est de 2,02 M�
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 431 -->
 
 Sur la base d’une exécution 2022 de 503 068 491 €, le socle d’exécution de l’année 2023 s’élevait à 488 960 287 € après prise en compte de l’impact des mesures de transfert (-13 842 488 €, comprenant le transfert de crédits au titre de la délégation de gestion accordée au Mobilier national au 1er janvier 2023) ainsi que le débasage des dépenses non reconductibles et des rétablissements de crédits de l’année 2022 :
 
@@ -17806,7 +17394,6 @@ Le rebasage des dépenses au profil atypique de l’année 2023 – hors GIPA �
 Les autres variations de dépenses de personnel correspondent principalement aux mesures de revalorisations indemnitaires des emplois fonctionnels (+980 000 €) et des administrateurs de l’État (+210 000 €) non prévues en LFI et qui découlent de la réforme de l’encadrement supérieur.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p432-t136 pages=432 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -17845,7 +17432,6 @@ Les mesures statutaires (1,5 M€) ont notamment permis de rapprocher les grille
 Les mesures indemnitaires (10,4 M€) ont contribué à la résorption des écarts de rémunération constatés entre les agents du ministère de la culture et les autres départements ministériels. Les mesures de remontées des socles et de revalorisations indemnitaires mises en œuvre en 2023 au bénéfice des agents titulaires ont principalement concerné les corps de catégorie A des filières métiers et de l’ensemble des agents de catégorie C (5,62 M€). Cette enveloppe a également financé la création d’un régime indemnitaire pour les enseignants-chercheurs des ENSA, avec une première prime liée au grade bénéficiant à l’ensemble des professeurs et maîtres de conférence (1,6 M€).
 
 <!-- p. 433 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 433 -->
 
 <!-- tableau id=p433-t171 pages=433 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -17879,7 +17465,6 @@ Les mesures indemnitaires (10,4 M€) ont contribué à la résorption des écar
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 434 -->
-<!-- entete-page: 434 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -17907,7 +17492,6 @@ Le ministère de la Culture s’attache, au sein des instances multilatérales, 
 Le secteur culturel français regarde naturellement au-delà des frontières. La France est une terre d’accueil pour les artistes étrangers qu’ils soient en exil, à la recherche d’opportunités artistiques ou dans une démarche de professionnalisation. Ainsi, le dispositif Courants du monde, piloté par le ministère, a pour objectif de soutenir les échanges entre professionnels de la culture, français et étrangers (0,72 M€). Le ministère soutient aussi l’Association des centres culturels de rencontres sur ses programmes à destination des acteurs culturels étrangers (0,2 M€) ou encore l’ONDA sur son action internationale (0,23 M€).
 
 <!-- p. 435 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 435 -->
 
 ##### Le développement de la coopération des acteurs culturels français en Europe et dans le monde : 2,8 M€
 
@@ -17935,7 +17519,6 @@ Enfin, un nouveau cycle de financement de l’Alliance internationale pour la pr
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p436-t167 pages=436 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Fonctions de soutien du ministère
@@ -17974,7 +17557,6 @@ Enfin, un nouveau cycle de financement de l’Alliance internationale pour la pr
 L’écart entre les AE et les CP tient essentiellement aux engagements tardifs effectués au SNUM au titre des licences Microsoft (2,1 M€ 29 novembre 2023) ainsi que des contrats de maintenance hors Microsoft (entre fin novembre et décembre 2023). Au-delà, seuls les mouvements réglementaires ont fait varier les crédits ouverts. La consommation des crédits est conforme en AE aux ajustements en gestion y compris au regard de la fongibilité de la brique investissements (hors immobilier) vers les dépenses d’intervention. Les dépenses de fonctionnement de l’action 7 sont principalement des crédits centraux car les moyens de fonctionnement des DRAC et des DAC (sauf action sociale, formations métiers liés aux spécificités des services patrimoniaux) sont gérés sur le BOP interministériel 354 « Administration territoriale de l’État » depuis 2017, pour les DRAC et la DAC Martinique, et depuis 2020 pour les autres DAC.
 
 <!-- p. 437 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 437 -->
 
 Cette action regroupe l’ensemble des moyens financiers consacrés aux fonctions de soutien de l’administration centrale et des services déconcentrés, hors périmètre transféré au ministère de l’intérieur « Administration territoriale de l’État ».
 
@@ -17993,7 +17575,6 @@ La décélération de l’inflation fin 2023, a permis de procéder à l’engag
 Formation, concours et mobilité : 4,80 M€ en AE et 4,74 M€ en CP Ces crédits permettent la mise en place d’actions de formation continue pour l’accompagnement des personnels ainsi que l’organisation des concours et examens. Ces formations sont organisées par le bureau de la formation professionnelle et du développement des compétences et le bureau du recrutement, des concours, des métiers et de l’évolution professionnelle du Secrétariat général et par les directions générales : la direction générale des patrimoines et de l’architecture (DGPA), la direction générale de la création artistique (DGCA) et la direction générale des médias et des industries culturelles (DGMIC).
 
 <!-- p. 438 -->
-<!-- entete-page: 438 PLR – RAP – Budget général / Budget annexe -->
 
 Ces crédits sont également destinés à prendre en charge la formation des apprentis dans le cadre du plan de développement de l’apprentissage dans la fonction publique de l’État. Les crédits de formation qui permettent également d’accompagner les agents aux nouvelles modalités de travail : accompagnement au travail à distance et au management à distance (effort de formation), aménagement et accompagnement aux nouveaux espaces de travail favorisant le mode projet (mixte travail à distance et présentiel), évolution des outils numériques.
 
@@ -18008,7 +17589,6 @@ Enfin, les crédits d’action sociale intègrent également le financement des 
 Cette dotation permet d’exploiter et moderniser le système d’information du ministère de la Culture ainsi que d’accompagner la transformation numérique du monde culturel. Ces crédits incluent notamment les moyens consacrés aux infrastructures numériques du ministère (réseaux, serveurs, équipements, logiciels bureautique et assistance informatique), la maintenance et l’amélioration continue des sites internet et des logiciels métiers ou encore les dispositifs d’appui à la transformation numérique portés par le service du numérique. Ils incluent également les moyens destinés à préparer les nouvelles applications (études préalables, assistance à la conduite de projet, aides au déploiement) liées à la refonte en cours du système d’information du ministère. Cette dotation inclut par ailleurs les moyens dédiés à la mise en œuvre de la feuille de route ministérielle pour favoriser la circulation, la valorisation et la réutilisation des données et des contenus culturels. Ces crédits incluent notamment le programme national de numérisation et de valorisation des contenus (PNV) en cours de généralisation et qui s’opère sous la forme de crédits décentralisés dans les directions régionales des affaires culturelles (DRAC) à hauteur de 200 000 € en AE et CP par DRAC et par an, soit un total de 2,4 M€ en AE/CP.
 
 <!-- p. 439 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 439 -->
 
 En 2023, les crédits de fonctionnement sur le numérique qui avaient augmentés ont permis de maintenir en condition opérationnelle le système d’information existant, tout en poursuivant l’accélération de la modernisation numérique grâce aux investissements réalisés depuis 2021, ainsi que préalablement en 2020 par des ouvertures de crédits exceptionnelles liés à la crise sanitaire et consacrés à la modernisation de l’environnement numérique de travail des agents et à la refonte du système d’information du ministère pour faire face aux enjeux de simplification, dématérialisation et mise en accessibilité numérique. En 2023, ces crédits nouveaux ont été destinés à deux objectifs stratégiques prioritaires :
 
@@ -18027,7 +17607,6 @@ Le développement de partenariats (essentiellement médias audiovisuels ou press
 - Du 6 au 8 octobre 2023, « Création Africa », le premier Forum des Industries Culturelles et Créatives (ICC) dédié à la production et à la circulation de la création artistique émergente s’est tenu à Paris. Cette initiative destinée à mettre en lumière des acteurs issus de filières en développement, séries TV, cinéma d’animation, univers immersifs (jeu vidéo, métavers et XR) et de l’édition (bande dessinée) a scellé l’acte de préfiguration de MansA, la future Maison des Mondes Africains. Le forum Création Africa est conçu comme une plateforme de rencontres, d’échanges d’expertise et de mise en valeur des talents. Il s’inscrit dans une démarche novatrice, cherchant à redéfinir les perspectives et à reconnaître les destins interconnectés de l’Europe et de l’Afrique. Cette vision, initiée par la Saison Africa2020, portée par près de 1000 partenaires en France et à travers tout le continent africain, ainsi que par le Nouveau Sommet Afrique France qui a eu lieu il y a deux ans à Montpellier, poursuit son chemin avec Création Africa. Premier salon de ce type en Europe, Création Africa a vocation à s’inscrire dans la durée ; le forum se déroulera de façon alternative entre la France et le continent africain pour devenir le rendez-vous incontournable des créateurs. Le coût des EGI (financements portés par plusieurs départements ministériels) a été faible en 2023 par rapport aux prévisions en raison du décalage de calendrier. Le solde des dépenses à ce titre interviendra en 2024.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 PLR – RAP – Budget général / Budget annexe -->
 
 Le Forum des ICC, dont les financements sont également portés par le ministère de l’Europe et des Affaires étrangères et du ministère de la Culture, en partenariat avec l’Agence Française de Développement (AFD), explique en grande partie les écarts entre les prévisions et l’exécution.
 
@@ -18042,7 +17621,6 @@ Il convient de noter que 0,5 M€ sont exécutés hors titre 3 car certaines ét
 Ces crédits correspondent aux dépenses de fonctionnement courant des services déconcentrés non pris en compte sur le périmètre du programme 354 « Administration territoriale de l’État » telles que les crédits formations métiers et les crédits liés aux spécificités des DRAC et DAC (documentation, communication et études propres aux métiers de la Culture, informatique ; etc.).
 
 <!-- p. 441 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 441 -->
 
 Par ailleurs, 2,4 M€ ont été déconcentrés en gestion au titre du programme national de numérisation et de valorisation des contenus (PNV). Ces dépenses doivent s’exécuter en titre 6 mais près de 0,4 M€ ont été imputés, par erreur, dans cette catégorie de dépenses.
 
@@ -18069,7 +17647,6 @@ La dotation des crédits d’investissement hors informatique (2,72 M€ en AE e
 Les crédits du plan de rénovation concernant le parc des logements de fonction du ministère et de ses opérateurs, soit 468 logements de fonction répartis sur de très nombreux sites tels que les châteaux de Versailles, de Fontainebleau, de Compiègne, la manufacture des Gobelins à Paris, des monuments historiques, des musées ou certaines écoles d’enseignement supérieur. Compte tenu de l’état sanitaire, parfois très dégradé, des logements dans certains établissements ou services à compétence nationale, le ministère a engagé, en 2017, un plan pluriannuel de rénovation, d’accessibilité, de dépollution et de mise aux normes de ces logements. Ce plan doté d’un montant annuel d’un million d’euros permet de co-financer ces travaux avec les établissements et services concernés. Plus de 300 logements ont ainsi été rénovés depuis 2017. Le plan sera poursuivi en 2024. Crédits déconcentrés : 0,024 M€ AE et en CP pour l’acquisition d’un véhicule en Outremer
 
 <!-- p. 443 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 443 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -18176,7 +17753,6 @@ Les crédits du plan de rénovation concernant le parc des logements de fonction
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 445 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet. Hors OPPIC, ces crédits se répartissent en quatre axes principaux :
 
@@ -18206,7 +17782,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p446-t136 pages=446 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -18227,7 +17802,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 La réalisation du schéma d’emploi de l’OPPIC pour 2023 est égale à 0 ETP conformément à la prévision.
 
 <!-- p. 447 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 447 -->
 
 ## Opérateurs
 
@@ -18256,7 +17830,6 @@ Plusieurs chantiers importants ont été menés en 2023 :
 - Le SPSI de l’établissement pour la période 2022-2026 a été adopté au conseil d’administration du 4 juillet 2023 ;
 
 <!-- p. 448 -->
-<!-- entete-page: 448 PLR – RAP – Budget général / Budget annexe -->
 
 - Le décret n° 98-387 du 19 mai 1998 relatif à l’opérateur du patrimoine et des projets immobiliers de la culture est en cours de révision afin de préciser le périmètre d’exercice des missions de l’établissement et de procéder à la modification des dispositions relatives à ses modalités d’intervention.
 
@@ -18292,7 +17865,6 @@ L’écart de +235 k€ entre le montant des crédits votés en LFI 2023 (12 216
 - Le versement d’une subvention exceptionnelle afin de financer la masse salariale d’emplois mis à disposition de l’OPPIC et remboursée par le ministère des armées (+365 000 €).
 
 <!-- p. 449 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 449 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -18340,7 +17912,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 La CAF s’élève à 110 k€, contre une prévision d’IAF à hauteur de -951 k€ en BI 23.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p450-t151 pages=450 -->
 - **Titre** : TRÉSORERIE
@@ -18408,7 +17979,6 @@ La CAF s’élève à 110 k€, contre une prévision d’IAF à hauteur de -951
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 451 -->
 
 <!-- tableau id=p451-t164 pages=451 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -18452,7 +18022,6 @@ L’exécution permet de dégager un solde budgétaire déficitaire à hauteur d
 Le niveau important de trésorerie est dû notamment au calendrier des opérations d’investissements. Cette évolution découle pour l’essentiel d’une augmentation de la trésorerie des comptes de tiers en raison de crédits décaissés inférieurs aux recettes encaissées, compensée partiellement par un prélèvement sur la trésorerie propre de l’établissement.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p452-t151 pages=452 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

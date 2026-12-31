@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Publications officielles et information administrative
 
@@ -107,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -130,7 +127,6 @@ Enfin, pour assurer la maîtrise de ses coûts de fonctionnement, la DILA poursu
 La direction de l’information légale et administrative (DILA) poursuit activement le développement et l’enrichissement de deux des sites internet les plus consultés de l’État : «legifrance.gouv.fr» et «service-public.fr», dont les audiences cumulées ont dépassé 388 millions de visites en 2016. ·le premier axe de modernisation porte sur : le développement de l’automatisation et de l’intégration des textes dans les outils de publication de la DILA ; une accessibilité et une sécurité renforcées ; la dématérialisation de l’information, concrétisée depuis le 1er janvier 2016 par l’arrêt de l’impression papier du Journal officiel et une diffusion 100 % numérique ; la refonte engagée du site «legifrance.gouv.fr» dont la dernière version remonte à 2008.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 9 -->
 
 ·le deuxième axe de modernisation vise à rendre plus efficace la contribution de la DILA à l’accès à l’information administrative. Le site « service-public.fr », portail de l’administration française, incarne le mieux cette contribution et est devenu un site de référence des usagers de l’administration avec plus de 271 millions de visites en 2016. Le site a été refondu début 2016 pour être accessible en mobilité. Il s’est enrichi pour offrir aux usagers un parcours en ligne plus simple et plus pratique, et a été doté de nouveaux services, allant de la recherche d’informations administratives à la réalisation et au suivi de leurs démarches en ligne sans changer de site grâce, notamment, aux fonctionnalités renforcées d’un compte personnel (fusion avec le site « mon.service-public.fr » et mise en place de l’identifiant «France Connect», qui est un identifiant non obligatoire pour certaines démarches). La DILA renforce aujourd’hui la personnalisation de l’accès à l’information, entre autres via le développement de simulateurs qui illustrent des situations concrètes fréquemment rencontrées (exemple : calcul du coût d’une carte grise). La personnalisation répond tout à la fois, pour l’usager, à un besoin de gain de temps (en n’ayant pas à lire un contenu ne le concernant pas), de fiabilité (être sûr de bien lire ce qui le concerne), d’identification par l’administration des différences de situations individuelles, et enfin - pour les calculs - une demande d’évaluation de montants. Le service offert à l’usager doit comporter toute une gamme de modalités d’accès : moteur de recherche, arborescence « intuitive », ressources complémentaires d’une fiche, recherche guidée, etc. Pour être accessibles au plus grand nombre, un travail pédagogique est conduit sur les contenus diffusés en complétant les textes par des visuels, pour attirer l’attention, pour résumer ou simplifier. Le besoin de « guidage » ressort des enquêtes usagers : il appelle une réponse différenciée combinant des procédés de selfcare (*) et des améliorations du site. L’objectif général est de mieux interagir avec l’usager et d’améliorer les services rendus grâce à l’administration numérique, devenue une dimension essentielle de l’action publique.
 
@@ -156,7 +152,6 @@ L’enquête comprend également des questions portant sur des éléments prospe
 Afin de s’inscrire dans l’objectif de développement et d’amélioration des services publics numériques interministériels offerts aux usagers, des travaux ont été entamés en 2015 sur le site «service-public.fr» visant à transformer et à fusionner «service-public.fr» et «mon.service-public.fr» pour en faire une véritable plate-forme d’orientation et de services en ligne permettant de renforcer la visibilité et l’accès à l’information administrative, d’améliorer l’orientation de l’usager pour pouvoir accéder à ses droits et des démarches simplifiées avec le développement de l’usage des services en ligne. Une première étape a été franchie en septembre 2015 avec le lancement d’une nouvelle version du site qui a bénéficié d’une importante refonte ergonomique, graphique et éditoriale. Cette version a permis d’améliorer la navigation et le repérage sur le site, de simplifier et de clarifier les contenus et d’optimiser la consultation sur les supports mobiles.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 L’ensemble de ces travaux développé en «mode agile» a été en permanence guidé par des exigences de sécurité, d’accessibilité et de performance en lien avec les utilisateurs.
 
@@ -200,7 +195,6 @@ Source des données : le nombre de visites est mesuré mensuellement avec l’ap
 Mode de calcul : pour les visites sur le site, il s’agit du total annuel. Pour le nombre d’abonnés au sommaire, c’est le résultat au 31 décembre de chaque année. Le décompte du nombre d’abonnés au sommaire électronique quotidien du JORF est issu du système de statistique mensuelle automatisée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 11 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -225,7 +219,6 @@ Le site « legifrance.gouv.fr » s’enrichira enfin de nouveaux contenus. Il do
 L’objectif relatif au nombre d’abonnés au sommaire a été revu car un travail important de purge des comptes inactifs ou non résiliés et une meilleure gestion de l’abonnement ont été mis en œuvre début 2017 entraînant une baisse forte de cet indicateur. Les développements issus du projet de modernisation du site « legifrance.gouv.fr » qui permettront notamment de proposer de nouveaux services de personnalisation du sommaire, devraient relancer le volume d’abonnés.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission PRÉSENTATION BUDGÉTAIRE PLF 2018 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -257,7 +250,6 @@ L’objectif relatif au nombre d’abonnés au sommaire a été revu car un trav
 [^1]: 1 FDC (fonds de concours), ADP (attribution de produits)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 Publications officielles et information administrative ÉVALUATION DES RECETTES Mission 13 -->
 
 ## ÉVALUATION DES RECETTES
 
@@ -309,7 +301,6 @@ Les recettes du budget annexe sont composées d’une part, des recettes d’ann
 Les prévisions de recettes établies pour 2018 procèdent de l'analyse de l'exécution constatée en 2016 et des résultats du premier semestre 2017. Ces prévisions, d'un montant total de 185,8 M€, sont en net recul par rapport à la LFI 2017, fixées à 192,3 M€. Cette baisse de 3 % traduit ainsi un contexte économique et financier difficile. Cependant, la DILA poursuit ses efforts pour améliorer la qualité et la variété des services proposés pour lui permettre de développer et diversifier ses recettes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission ÉVALUATION DES RECETTES PLF 2018 -->
 
 #### Les recettes d’annonces
 
@@ -340,7 +331,6 @@ Les recettes d'imprimerie sont également revues à la baisse par rapport à 201
 Enfin, les autres activités concernent notamment les recettes nouvelles liées aux démarches développées sur le site « service-public.fr » au profit des administrations et des recettes exceptionnelles (remboursements, avoirs…).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -365,7 +355,6 @@ Enfin, les autres activités concernent notamment les recettes nouvelles liées 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -391,7 +380,6 @@ Total hors résultat d’exploitation 170 025 856 160 082 856
 Total hors variation du fonds de roulement 13 267 000 13 205 000
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -421,7 +409,6 @@ Total hors variation du fonds de roulement 13 267 000 13 205 000
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -450,7 +437,6 @@ Total hors variation du fonds de roulement 13 267 000 13 205 000
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 Publications officielles et information administrative ANALYSE DES COÛTS Mission 19 -->
 
 ## ANALYSE DES COÛTS
 
@@ -469,7 +455,6 @@ Ces déversements sont constitués pour 56 % de la masse salariale de la mission
 Ainsi, le programme 624, de par son objet de soutien à la mission, est vidé presque intégralement au profit des actions de politique publique du programme 623. Les crédits résiduels maintenus sur le programme 624 (32,8 M€, soit près de 19 % des crédits de la mission) correspondent au déficit des caisses de pension ainsi qu’au coût des plans de départs anticipés des agents de la Direction de l'information légale et administrative (DILA) et de la SACIJO mis en œuvre ces dernières années.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Publications officielles et information administrative Mission ANALYSE DES COÛTS PLF 2018 -->
 
 Le programme 623 bénéficie quant à lui des déversements du programme 624 et voit ses crédits complets représenter 81 % des crédits complets de la mission (contre seulement 30 % des crédits directs de la mission). Les crédits complets des actions de politique publique « diffusion légale » et « information administrative, édition publique et promotion » représentent respectivement 20 % et 61 % des crédits complets de la mission.
 
@@ -506,7 +491,6 @@ La méthodologie n’a pas évolué entre le PLF 2017 et le PLF 2018. 4 groupes 
 À l’instar des modalités retenues pour l’élaboration du PAP 2017, les crédits relatifs aux indemnités de préavis des différents plans de départ anticipé des agents de la DILA et de la SACIJO, de même que le financement du déficit des agents du secteur privé de la DILA et de la SACIJO ne font pas l’objet de déversements au bénéfice du programme 623.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 623 -->
 
 # Édition et diffusion
 
@@ -524,7 +508,6 @@ La méthodologie n’a pas évolué entre le PLF 2017 et le PLF 2018. 4 groupes 
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -547,7 +530,6 @@ Pour assurer le financement de ses projets de modernisation et contribuer à la 
 Enfin, le chantier intitulé « être économe de l’argent public » inscrit dans le plan stratégique 2016-2020 doit permettre d'initier les mesures d’économies de fonctionnement et de personnel qui devront être envisagées en 2018 et pour les années à venir tout en accroissant l'efficience de l'ensemble des activités de la DILA. Parmi les actions qui seront mises en place, dans le but d’améliorer l’efficience de la commande publique, il convient de mentionner la renégociation des contrats et marchés mais également la mutualisation des achats au niveau ministériel et interministériel. Dans ce cadre, la mutualisation des dépenses informatiques est développée notamment avec la Direction des services administratifs et financiers (DSAF) des services du Premier ministre.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Édition et diffusion Programme n° 623 23 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -562,7 +544,6 @@ Enfin, le chantier intitulé « être économe de l’argent public » inscrit d
 ### INDICATEUR 1.4 Développer l'édition numérique des publications de la DILA
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -587,7 +568,6 @@ Après avoir ouvert les données économiques de la DILA en juillet 2015 (donné
 Une autre orientation stratégique de la DILA consiste à renforcer l’offre numérique pour les éditions des marques « La Documentation française » et « Journal officiel ». En effet, tout nouvel ouvrage est désormais publié conjointement en édition papier et en version numérique. L’enjeu n’est pas de conserver deux filières séparées, mais bien de traiter un seul contenu pour le rendre lisible dans différents formats. L’objectif est de mettre en place progressivement une offre conforme aux usages actuels et de développer une offre numérique de qualité avec un catalogue recentré sur les politiques publiques. La déclinaison des publications en version numérique permettra de doubler les supports de l’offre éditoriale, de faciliter leur consultation en mobilité et de renforcer les usages collectifs dans les bibliothèques et centres de documentation.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 25 -->
 
 ### INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique
 
@@ -634,7 +614,6 @@ Précisions méthodologiques
 Source des données : le nombre de rectificatifs publiés au Journal officiel imputables à la DILA est recensé en interne par l’équipe de gestion du site. Mode de calcul : le nombre de rectificatifs publiés au Journal officiel imputables à la DILA fait l’objet d’un décompte manuel journalier au sein de la DILA.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Commentaires : les rectificatifs imputables à la DILA sont à mettre en relation avec le nombre total de textes publiés (plus de 34 000 en 2016) et au regard de l’urgence avec laquelle il faut les publier (du jour au lendemain, ce qui correspond au délai de rigueur). À noter qu’un rectificatif peut être « mixte », c’est-à-dire correspondre à plusieurs erreurs imputables à la DILA et aux ministères ; dans ce cas, ces erreurs sont également prises en compte. STILA est la plate-forme de production du système de l’information légale et administrative. Cet outil vise à améliorer l’accès au droit, notamment par la production sécurisée et la diffusion du JO Lois et décrets sur le site « legifrance.gouv.fr » dans les délais impartis.
 
@@ -667,7 +646,6 @@ Commentaires : Les jeux de données ouverts par la DILA sont assez variés, tant
 La DILA a très tôt inscrit l’ouverture des données publiques au cœur de sa stratégie numérique. Depuis 2014, elle a massivement et progressivement ouvert ses données publiques économiques, juridiques, d’information administrative et de débat public. Elle a ainsi abandonné ses licences puis ses conventions de service payantes sur les données économiques et juridiques. En 2016, avec la loi pour une république numérique du 7 octobre 2016, le Gouvernement a consolidé, simplifié et modernisé le cadre législatif de l’ouverture et de la réutilisation des données publiques ; la DILA a ouvert ses données d’annuaire, les référentiels permettant de produire les données juridiques et de débat public ainsi que 3 simulateurs issus du site « service-public.fr ». La DILA a aussi lancé sa première API* pour accéder aux données du BOAMP. En 2017, la création d’un poste d’administrateur des données témoigne définitivement de la place de l’open data et plus généralement des données dans la stratégie de la DILA ; l’annuaire national de « service-public.fr » publié en open data est consacré par décret « donnée de référence » sous le nom de « référentiel de l’organisation administrative de l’État » ; une API d’accès aux données du BODACC et des jeux de données complémentaires sont également prévus. De 2018 à 2020, la DILA va intégrer la dimension open data dans plusieurs projets stratégiques de refonte de sites : ainsi de nouveaux groupes de données seront ouverts dans le domaine de l’édition et du débat public (infographies, cartes...), dans le domaine régalien (référentiel Légifrance, documents administratifs) mais aussi de l’information administrative (simulateurs). La DILA s’attachera, au-delà du nombre, à travailler sur l’enrichissement de ses jeux de données (accords d’entreprise par exemple),  sur le développement d’API d’accès à ses principaux fonds et sur les services offerts en open data.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 27 -->
 
 La DILA favorise les échanges et partenariats et soutient les initiatives en matière d’innovation autour de l’ouverture de ses données ; elle a ainsi co-construit depuis 2014 avec l’association Open Law, un programme d’innovation collaborative autour de l’accès au droit. Le programme Open case Law en 2016 s’est focalisé sur l’ouverture des décisions de jurisprudence du fond, leur anonymisation préalable, leur enrichissement sémantique (ECLI) et leur diffusion. La DILA a également organisé en 2016 un hackaton sur les simulateurs issus de « service-public.fr ».
 
@@ -700,7 +678,6 @@ Par ailleurs, même si la mise à disposition numérique des publications sous l
 - la mise en ligne conséquente sur le nouveau site internet, parfois même dans une liseuse (2018), des contenus issus des publications papier, d’où moins de publications numériques en pdf et epub.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -727,7 +704,6 @@ Par ailleurs, même si la mise à disposition numérique des publications sous l
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 29 -->
 
 ### 2018 / PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -745,7 +721,6 @@ Par ailleurs, même si la mise à disposition numérique des publications sous l
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLF 2018 -->
 
 ### ACTION n° 02 : Information administrative, édition publique et promotion
 
@@ -776,7 +751,6 @@ Par ailleurs, même si la mise à disposition numérique des publications sous l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 31 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -807,7 +781,6 @@ Par ailleurs, même si la mise à disposition numérique des publications sous l
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -822,7 +795,6 @@ Par ailleurs, même si la mise à disposition numérique des publications sous l
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -862,7 +834,6 @@ En fonctionnement, la majorité des engagements pluriannuels concernent le domai
 Parmi les investissements, les CP 2018 sur engagements antérieurs à 2018 portent sur les projets d'envergure lancés en 2017 tels que le projet de refonte du site « legifrance.gouv.fr »pour 1 500 000 €, le projet de refonte de l'offre éditoriale pour 1 370 000 €, le projet d'évolutions des démarches en ligne pour 1 000 000 € ou encore la modernisation de l'infrastructure informatique pour 1 235 000 €.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -902,7 +873,6 @@ ACTION N° 02 89,3 %
 L’action 2 « Information administrative, édition publique et promotion » concentre les activités de productions éditoriales et d’informations incluant le renseignement téléphonique effectué dans le cadre du centre d’appels de Metz ainsi que les activités de gestion des ventes et de promotion. À ces activités s’ajoutent celles d’impression, de maintenance technique et de logistique immobilière ainsi que les dépenses informatiques. Le montant total des achats et autres charges externes de l’action 2 du programme 623 est de 39 333 000 € en AE et de 30 040 000 € en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 Le secteur des impressions est caractérisé par 3 principaux postes de dépenses : les achats de matières premières, la sous-traitance d’impression et les frais postaux. Les achats de papiers sont estimés à 1 400 000 € en AE et en CP et les achats de plaques d’impression offset et de produits associés (encres, vernis, solvants…) à 700 000 € en AE et CP. Les travaux de sous-traitance d’impression sont prévus à hauteur de 900 000 € en AE et en CP et les frais postaux à hauteur de 850 000 € en AE et en CP. Enfin les emballages perdus sont chiffrés à 100 000 € en AE et en CP.
 
@@ -937,7 +907,6 @@ Les frais téléphoniques et de messagerie du CAI de Metz sont estimés à 500 0
 L’activité de distribution est externalisée permettant à la DILA en tant qu’éditeur de se rapprocher du standard de la profession et des modalités retenues par d’autres éditeurs publics de référence (Bibliothèque Nationale de France, Centre des Monuments Nationaux, Musée du Quai Branly…). Les prestations logistiques relatives à la réception, à l’entreposage, au stockage, à la préparation de commandes, à l’expédition et à la livraison d’ouvrages de la DILA sont estimées à 1 350 000 € en AE et 1 150 000 € en CP. De plus, la vente des ouvrages dans le réseau des libraires est également externalisée puisque confiée à Flammarion dans le cadre d’un contrat de dépôt vente complété d’un contrat de mandat. Cependant, la DILA demeure à tout moment propriétaire des ouvrages livrés au distributeur et mis en dépôt chez ce dernier jusqu’à la vente définitive des ouvrages par ses revendeurs au client final. Le distributeur n’est donc jamais propriétaire des ouvrages. Les frais de distribution en librairie sont de 250 000 € en AE et en CP. Le coût des achats d’ouvrages destinés à la revente est de 120 000 € en AE et 110 000 € en CP. Enfin s’ajoutent à ces dépenses les frais de documentation technique de la DILA pour 70 000 € en AE et CP dont la gestion a été prise en charge par le département de la promotion et de la diffusion depuis l’arrêt d’activité du centre de documentation qui était situé quai Voltaire et la mise en place du centre de documentation interministériel.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le département de la promotion et de la diffusion prend également en charge les actions commerciales qui sont estimées à 1 259 000 € en AE et 880 000 € en CP et qui se décomposent en plusieurs types de dépenses :
 
@@ -970,7 +939,6 @@ Enfin, en 2018, le marché CLIMESPACE nécessite 300 000€ en CP correspondant 
 Depuis 2014, la DILA finance, en collaboration avec les greffiers des tribunaux de commerce et la presse, le groupement d’intérêt public « plate-forme de publicité légale des entreprises » (PPLE) pour la réalisation d’un portail public donnant accès à l’ensemble des informations légales sur les entreprises (création, modification et vie des entreprises). En 2018, ce financement sera à hauteur de 70 000 € en AE et CP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -1011,7 +979,6 @@ En outre, une réflexion sur une réécriture de la Plate-forme d’échange et 
 Enfin, la refonte de l’annuaire interministériel MAÏA sera engagée à hauteur de 500 000 € en AE dès 2018.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 #### En matière d'édition
 
@@ -1050,7 +1017,6 @@ Au sein de l’atelier expédition, il est également prévu d’améliorer la g
 L’acquisition d’un système d’épreuvage électronique (60 000 €), d’un stacker (100 000 €) et la rénovation de postes indispensables comme l’encarteuse, les plieuses et la chaîne d’expédition (100 000 €) complètent la programmation 2018 pour le secteur de l’imprimerie.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 39 -->
 
 <!-- tableau id=p039-t139 pages=39 -->
 - **Titre** : Le tableau ci-après présente la totalité des projets d’investissement programmés sur 2018 :
@@ -1097,7 +1063,6 @@ L’acquisition d’un système d’épreuvage électronique (60 000 €), d’u
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 624 -->
 
 # Pilotage et ressources humaines
 
@@ -1115,7 +1080,6 @@ L’acquisition d’un système d’épreuvage électronique (60 000 €), d’u
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1154,7 +1118,6 @@ Les indicateurs et objectifs de ce programme concernent l’optimisation des fon
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1189,7 +1152,6 @@ Au dénominateur : nombre total de postes de travail (fixes et portables) géré
 Commentaires : le remplacement des postes informatiques hors service ou amortis et l’assistance bureautique de proximité ont été externalisés en 2012 à une société de services spécialisée. Le contrat de location des postes informatiques a pris fin en décembre 2015. Depuis le 1 er janvier 2016, l’assistance bureautique est sous-traitée auprès d’un prestataire extérieur, la DILA reprenant, à nouveau à sa charge, l’achat de ses postes informatiques. Du fait de l’intégration des dépenses de personnel en lien avec l’assistance et la maintenance auprès des utilisateurs dans les prévisions pour 2017 et 2018 ainsi que la cible, les données ne sont plus comparables avec les résultats affichés pour les années 2015 et 2016. Avec les dépenses de personnel, le ratio pour l’année 2016 est de 1 316 euros par poste.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1228,7 +1190,6 @@ La baisse globale des effectifs amorcée dans le cadre du dispositif de cessatio
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 45 -->
 
 Précisions méthodologiques
 
@@ -1269,7 +1230,6 @@ Cet objectif a été fixé par le Secrétaire général du gouvernement en novem
 La maîtrise des dépenses immobilières est encore un enjeu important pour la DILA dans la mesure où la rationalisation engagée en 2010 (réduction du nombre de sites et économies d’échelle sur les dépenses d’entretien immobilier) se prolonge en 2017 et 2018 jusqu’aux déménagements prévus. L’occupation des surfaces devrait ainsi être optimisée en 2018, malgré la diminution des effectifs.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 2.1 transversal Efficience de la gestion immobilière
 
@@ -1304,7 +1264,6 @@ Après une stabilisation des surfaces de bureaux, la cible 2020 du ratio augment
 Les prévisions 2017, 2018 ainsi que la cible 2020 du ratio « entretien courant / surface utile brute » sont en baisse dans un contexte général de réduction des dépenses de fonctionnement et d’une diminution des surfaces à entretenir à la suite de la rationalisation des sites. Ces explications sont également valables pour les prévisions et la cible du ratio « entretien lourd / surface utile brute », d’autant plus qu’une meilleure programmation des travaux importants va permettre de transférer une partie des dépenses d’entretien lourd sur l’investissement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 47 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1333,7 +1292,6 @@ Les prévisions 2017, 2018 ainsi que la cible 2020 du ratio « entretien courant
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2018 -->
 
 ### 2018 / PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -1367,7 +1325,6 @@ Les prévisions 2017, 2018 ainsi que la cible 2020 du ratio « entretien courant
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 49 -->
 
 ### ACTION n° 03 : Dépenses de personnel
 
@@ -1396,7 +1353,6 @@ Les prévisions 2017, 2018 ainsi que la cible 2020 du ratio « entretien courant
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2018 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1427,7 +1383,6 @@ Les prévisions 2017, 2018 ainsi que la cible 2020 du ratio « entretien courant
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 51 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1471,7 +1426,6 @@ Les prévisions 2017, 2018 ainsi que la cible 2020 du ratio « entretien courant
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le plafond d’emplois pour 2018 de la direction de l’information légale et administrative est fixé à 704 ETPT. Entre 2017 et 2018, la réduction d’effectifs opérée est de 59 ETPT. Cette diminution résulte :
 
@@ -1521,7 +1475,6 @@ Si aucun départ d’agent de droit privé ne sera remplacé, 9 primo-recrutemen
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 <!-- tableau id=p053-t136 pages=53 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1582,7 +1535,6 @@ Il s’agit des transferts d’emplois (25 ETPT pour 1,4 M€ Hors CAS Pension) 
 - les mesures de restructurations : ces mesures correspondent aux différents plans de la DILA, débasés à hauteur de 2,4 M€ (0,5 M€ au titre du plan de cessation anticipée d’activité des personnels administratifs et techniques CAAPAT et 1,9 M€ au titre du plan de cessation anticipée et volontaire d’activité (CAVA) et rebasées à hauteur de 4,9 M€ (0,3 M€ au titre du plan CAAPAT et 4,6 M€ au titre du plan CAVA).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 #### Catégorie « Autres variations » des dépenses de personnel
 
@@ -1632,7 +1584,6 @@ Des coûts de sortie inférieurs aux coûts globaux sont constatés pour les cat
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 <!-- tableau id=p055-t150 pages=55 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1663,7 +1614,6 @@ Pour 2018, la participation de la DILA aux frais de restauration des agents en p
 - 15 000 € à l’association Éducation Plein Air Finances (EPAF).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1700,7 +1650,6 @@ Le programme 624 regroupe les activités dites « supports » de la DILA, les d�
 Par ailleurs, les CP 2018 demandés pour couvrir des AE antérieures à 2018 serviront principalement aux paiements des engagements pluriannuels de marchés  renouvelés en 2017 tels que la restauration administrative de Desaix ou le nettoyage des locaux.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 57 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1736,7 +1685,6 @@ Les frais de restauration de Desaix sont chiffrés à 400 000 € en AE et 650 0
 Concernant la gestion du parc immobilier, les dépenses sont légèrement revues à la baisse compte tenu de la rationalisation des sites. Les dépenses de sécurité humaine du site de Desaix et du Quai Voltaire pour le premier trimestre se chiffrent ainsi à 650 000 € en AE et 400 000 € en CP. La prestation d’accueil est renouvelée pour 50 000 € en AE et CP en 2018. Les dépenses de gardiennage sont estimées à 180 000 € en AE et 80 000 € en CP et la collecte des déchets à 150 000 € en AE et 50 000 € en CP. Enfin, le coût du nettoyage des locaux s’élève à 300 000 € en AE et 400 000 € en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 En ce qui concerne les frais de transport, ils s’élèvent à 550 000 € en AE et CP, ces frais comprennent les frais de transport par voiture postale pour 350 000 € en AE et CP, et les frais des divers transports pour 50 000 € en AE et CP. De plus, le coût des machines à affranchir est estimé à 150 000 € en AE et CP. Les frais de télécommunication en 2018 sont prévus quant à eux pour 47 000 € en AE et CP.
 
@@ -1769,7 +1717,6 @@ Les autres charges de gestion ordinaire sont de 668 000 € en AE et en CP. Les 
 - l’association Éducation Plein Air Finances (EPAF) pour 15 000 € en AE et en CP. Concernant les redevances pour concession, brevets, licences, marques, ces dépenses représentent 15 000 € en AE et CP.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 59 -->
 
 En 2018, sont prévus des versements aux organismes d’apprentissage pour 100 000 € en AE et CP compte tenu de la nouvelle impulsion donnée par le Gouvernement au dispositif d’apprentissage.
 
@@ -1820,7 +1767,6 @@ Ce poste de dépenses représente 23 713 000 € et se compose des salaires et c
 Le financement des dispositifs de retraite de la SACI-JO est évalué pour 2018 à 9 841 000 €.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 #### Plans de sauvegarde d’emplois
 

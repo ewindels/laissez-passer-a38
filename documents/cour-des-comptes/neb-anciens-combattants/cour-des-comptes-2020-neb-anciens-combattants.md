@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission anciens combattants, mémoire et liens avec la nation
 
@@ -43,7 +42,6 @@ errata: []
 ###### Graphique n° 1 : mission anciens combattants, mémoire et liens avec la nation - exécution 2020 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 3 -->
 
 ## Synthèse
 
@@ -66,7 +64,6 @@ Elles proviennent essentiellement des économies en matière d’alimentation et
 [^1]: 1 Imputés sur le programme 169 Reconnaissance et réparation en faveur du monde combattant, programme prépondérant des trois que compte la mission. Les deux autres sont les programmes n° 158 Indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale et n° 167 Lien entre la nation et son armée. 2 Par virement reçu du programme 167 Lien entre la nation et son armée.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Une partie de ces économies a donné lieu à des annulations de crédits (2,5 M€) par la loi de finances rectificatives du 30 novembre 2020.
 
@@ -83,7 +80,6 @@ Aux ressources budgétaires de 2,19 Md€, la mission comprend a minima 0,74 Md�
 [^3]: 3 Cf. projet de loi de finances pour 2020.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 5 -->
 
 # RECOMMANDATIONS
 
@@ -94,7 +90,6 @@ Projet de recommandation n° 2 (SGA, SGG5, DLF et DB) : rattacher les dépenses 
 [^4]: 4 Secrétariat général pour l’administration, Direction de la législation fiscale, Direction du budget. 5 Secrétariat général du gouvernement.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -113,7 +108,6 @@ Introduction ...................................................................
 ###### 3.1 Les dépenses fiscales ............................................................ 29 3.2 Les opérateurs ...................................................................... 31
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 7 -->
 
 ## Introduction
 
@@ -132,7 +126,6 @@ La mission se caractérise aussi par le rattachement de six dispositifs de dépe
 [^6]: 6 Elle est aussi responsable du programme 169 Reconnaissance et réparation en faveur du monde combattant.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -147,7 +140,6 @@ Cette économie a été minorée par trois autres mesures nouvelles. Pour le pro
 [^7]: 7 Crédits de paiement. 8 Le programme 169 de reconnaissance et réparation en faveur du monde combattant a bénéficié d’un apport de crédits de 70 152 € provenant du programme 212 Soutien de la politique de Défense contre une diminution de 83 754 € à destination du programme 105 de la mission action extérieure de l’Etat, désormais chargé de l’entretien des nécropoles à la suite de la fermeture de l’antenne de l’office nationale des anciens combattants et des victimes de guerre à Tunis. Soit un solde négatif de 13 602 €. 9 Sans incidence liée à la crise sanitaire constatée à ce jour. 10 Cette mesure, de nature exceptionnelle, se prolongera en 2021.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 9 -->
 
 461 bénéficiaires sur les 2,4 millions de ressortissants du code des pensions militaires et victimes de guerre11.
 
@@ -162,7 +154,6 @@ Cet abondement n’est pas imputable aux conséquences de la crise sanitaire15 q
 [^11]: 11 Selon l’évaluation donnée dans le projet annuel de performance annexé au projet de loi de finances pour 2020. 12 En application des articles 93 et 94 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. 13 Dont 8,3 M€ imputés sur le programme 158 Indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale. Ce report est destiné à prévenir la survenance de dossiers à fort enjeu en matière d’indemnisation de victimes de spoliations. 14 Il s’agit du fonds de concours « Contributions diverses au financement du service militaire volontaire (SMV) » concourant au programme 167 Liens entre la gestion et son armée, destiné à recueillir la participation de la région Grand Est à la formation professionnelle financée par le service militaire volontaire (SMV) pour un montant de 1 963 142,10 € et le reversement de taxe d’apprentissage de différentes sociétés pour le compte du SMV de Montigny les Metz pour un montant de 6 048,24 €. 15 Sous réserve d’une campagne de certification de fin de vie, il n’a pas été relevé en 2020 d’accentuation de la diminution naturelle du nombre de bénéficiaires de dispositifs d’indemnisation du programme 158 et de la rente viagère du programme 169 du fait de la crise sanitaire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t192 pages=10 -->
 - **Titre** : Tableau n° 1 : incidences financières de la crise sanitaire
@@ -191,7 +182,6 @@ Sur le programme 167, la suspension des journées défense et citoyenneté de la
 [^16]: 16 Pour rattraper le retard lié au premier confinement (336 000 jeunes concernés), des sessions par demi-journée ont été mises en place à compter du 31 août 2020. 161 000 jeunes devaient être accueillis sous cette forme.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 11 -->
 
 Les économies réalisées sur le programme 169 correspondent à des réductions de dépenses de soins médicaux gratuits (2,93 M€), des demandes d’expertise médicale (0,35 €) et des remboursements des réductions tarifaires des transports de train (0,23 M€) en faveur des pensionnés du fait de la réduction d’activité liée aux mesures de confinement. Elles sont atténuées par la hausse de la subvention pour charges de service public (0,4 M€) pour permettre à l’institution nationale des invalides de verser la prime exceptionnelle aux soignants mobilisés dans la lutte contre la pandémie.
 
@@ -204,7 +194,6 @@ En début d’année, la mission a fait l’objet d’une mise en réserve initi
 [^17]: 17 Ces économies ont aussi servi à abonder le programme 169 par un virement de 0,6 M€ du programme 167. 18 La valeur du point d’indice pour calculer la pension militaire d’invalidité a été fixée à 14,68 € au 1er janvier 2020 par arrêté du 28 août 2020. Cette valeur sert aussi à calculer le montant de la retraite du combattant. 19 3,69 M€ de crédits imputés sur le programme 158 Indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale, 1,18 M€ sur le programme 167 Lien entre la nation et son armée et 79,99 M€ sur le programme 169 Reconnaissance et réparation en faveur du monde combattant.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La mission Anciens combattants a finalement consommé 2 185,8 M€ de crédits sur un total disponible de 2 201,5 M€, soit un taux de consommation élevé de 99,3 %20 ce qui est cohérent avec la prépondérance de dépenses de prestations servies aux ayants droits, dites communément de « guichet ».
 
@@ -217,7 +206,6 @@ L’ouverture de crédits supplémentaires en fin de gestion par la loi de finan
 [^20]: 20 Taux de consommation similaire au ratio relevé en 2019 de 99,9 % pour un total de crédit consommés de 2 299,5 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 13 -->
 
 ###### Graphique n° 3 : LFI et exécution 2016-2020 (CP, Mds €)
 
@@ -230,7 +218,6 @@ Les crédits de paiement de la mission de 2 185,8 M€ à la fin de l’exercice
 [^21]: 21 Rythme identique constaté entre 2019 et 2018 lors de l’examen de l’exercice budgétaire 2019.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : exécution 2016-2020 (Mds €)
 
@@ -243,7 +230,6 @@ Cette diminution d’environ 4 % du programme 169 provient essentiellement des q
 Les crédits consommés en 2020 sur les programmes 158 Indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale et 167 Lien entre la Nation et son armée diminuent respectivement de 15,8 M€ et 8,5 M€, soient des variations de -15 % et -25 %22 par rapport aux consommations de 2019.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 15 -->
 
 La diminution relevée sur le programme 158 concerne les trois mécanisme d’indemnisation. Le nombre de demandes pour spoliations de biens est en baisse en dépit d’une tendance à la hausse de dossiers à fort enjeu financier (supérieur à 100 000 €). La réduction des indemnisations des orphelins de parents victimes d’actes de persécutions antisémites et d’actes de barbarie, versées de manière prépondérante en rente viagère, est liée à la diminution naturelle du nombre de bénéficiaires, quelque peu atténuée par la revalorisation annuelle du montant de la rente.
 
@@ -258,7 +244,6 @@ La baisse de 13 M€ relevé en 2020 provient essentiellement la réduction de l
 [^22]: 22 Cette diminution des crédits budgétaires s’explique notamment par une contribution de la trésorerie de l’office national des anciens combattants et des victimes de guerre de 4,41 M€ (cf. 3.2.1 L’évolution des ressources des opérateurs). 23 Office national des anciens combattants et victimes de guerre (45 M€ de crédits consommés), l’institution nationale des invalides (12,3 M€) et l’ordre de la Libération - Conseil national des communes « Compagnon de la Libération (1,7 M€). 24 En contrepartie d’une mobilisation exceptionnelle de sa trésorerie disponible, initialement élevée, ajustée selon une trajectoire définie dans le contrat d’objectifs et de performance signé le 2 juillet 2020, pour tenir compte de la diminution de la masse salariale et de la rationalisation des dépenses de fonctionnement dans le cadre de la démarche de réorganisation de l’ONAC-VG.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les dépenses identifiées en opérations financières (titre 7) de 13,15 M€ (0,6 % des crédits de la mission) correspond au versement d’une subvention d’investissement à l’institution nationale des Invalides pour rénover et mettre aux normes son infrastructure.
 
@@ -271,7 +256,6 @@ Source : Cour des comptes.
 [^25]: 25 La commission est chargée d’instruire le bien fondé des demandes d’indemnisation ou de restitution de biens en vue de les soumettre à la décision du Premier ministre. Installée à Paris, elle dispose d’une antenne à Berlin. 26 Correspondant à la rémunération de 18 agents en effectif temps plein travaillé (ETPT) pour un plafond d’emploi de 16 ETPT en 2020. L’écart s’explique par une réalisation partielle de la réduction d’emploi en 2019 et un départ d’agent prévu en 2020, reporté à 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 17 -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -288,12 +272,10 @@ La trajectoire des crédits de paiements (CP) de la mission est conforme à cell
 [^27]: 27 Montant similaire de reports en autorisations d’engagement. 28 En augmentation par rapport au report autorisé de crédits de paiement 2019 sur 2020 de 8,3 M€. 29 Cf. article 102 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 qui autorise la majoration du plafond des reports du programme 158 au-delà des 3 % selon les dispositions de l’article 15 de la loi organique du 1er août 2001 relative aux lois de finance. 30 Les montants des reports d’autorisations d’engagement sont de 1,49 M€ pour le programme 167 et 1,17 M€ pour le programme 169. 31 54 649,54 €. 32 Ils correspondent au paiement programmé d’un investissement pluriannuel au profit de l’institution nationale des invalides. 33 Hors remboursement des majorations légales et spécifiques de la rente mutualiste du combattant, versées en 2020 par les mutuelles à leurs adhérents ouvrant droit (226,5 M€). Ce remboursement qui interviendra en 2021 sur le programme 169 est, en droits constatés, une charge à payer sans présenter un besoin de financement au titre de l’exercice budgétaire 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 [^34]: 34 Cf. Article 15 de la loi n° 2018-32 du 22 janvier 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 19 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -310,7 +292,6 @@ A l’exception de quelques bénéficiaires ayant opté pour le versement d’un
 [^35]: 35 Décret n° 99-778 du 10 septembre 1999. 36 Décret n° 2000-657 du 13 juillet 2000. 37 Décret n° 2004-751 du 27 juillet 2004. 38 Par décret 2019-409 du 3 mai 2019, la commission est renouvelée pour une durée de cinq ans à compter du 1er juin 2019. 39 4 244 bénéficiaires du dispositif décret 2000-657 et 6 573 bénéficiaires du dispositif décret 2004-751. 40 La campagne de certification de fin de vie, menée fin 2020 par l’ONAC-VG pour fiabiliser le nombre de crédirentiers à payer en 2021, devrait s’en assurer. 41 Sur les 10 817 bénéficiaires, 19 dont 15 au titre du dispositif du décret 2004-751 ont choisi de percevoir un capital d’un montant de 27 440,82 €.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Quoique minimes, les dépenses de fonctionnement ont diminué de 0,2 M€ en 2020 car, en application de la convention établie le 17 mars 2020, l’office national des anciens combattants et des victimes de guerre a réduit les frais de gestion par dossier de rente de 37 € à 15,40 €.
 
@@ -329,7 +310,6 @@ La dépense budgétaire des journées défense et citoyenneté, imputée sur le 
 [^42]: 42 Depuis le 1er janvier 2010. 43 Par un arrêt du ministère des armées du 21 janvier 2020 propre à chaque dispositif. 44 Par différence entre le montant des moindres dépenses de 5,97 M€ et les dépenses supplémentaires de 1,25 M€ (cf. supra tableau n° 1 - Incidences financières de la crise sanitaire). 45 A savoir l’organisation de deux sessions par jour sous la forme de demi-journée sans fourniture de repas. Ces sessions aménagées suivant les exigences du protocole sanitaire, mises en place à compter du 31 août 2020, devaient servir à rattraper le retard lié au premier confinement (336 000 jeunes concernés) en accueillant 161 000 jeunes sous cette forme avant l’instauration du deuxième confinement.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 21 -->
 
 ###### Graphique n° 6 : coûts de la journée défense et citoyenneté
 
@@ -342,7 +322,6 @@ Les dépenses d’intervention d’environ 5 M€ ont diminué de 2 M€ par rap
 [^46]: 46 Les programmes 178 Préparation et emploi des forces (fonctionnement) et 212 Soutien de la politique de défense (masse salariale et infrastructure). 47 Il ne s’agit qu’une partie des dépenses totales dédiées au service militaire volontaire car des crédits de la mission défense y concourent.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 2.2.2 Des objectifs d’accueil du public revus du fait de la crise sanitaire
 
@@ -357,7 +336,6 @@ De même, en raison de la pandémie, l’objectif d’accueil de 1 000 volontair
 [^48]: 48 Les sessions classiques ont pu reprendre dès la fin mai en Nouvelle Calédonie et en Polynésie Française. 49 Source : rapport annuel de performance 2019.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 23 -->
 
 ### 2.3 Programme n°169 Reconnaissance et réparation en faveur du monde combattant.
 
@@ -370,7 +348,6 @@ Cette redotation soulève la question de la pertinence d’appliquer à la popul
 [^50]: 50 Dont 59 M€ de subventions pour charges de service public versées aux trois opérateurs de la mission, l’office national des anciens combattants et victimes de guerre (45 M€), l’institution nationale des invalides (12,3 M€) et l’ordre de la Libération - Conseil national des communes « Compagnon de la Libération (1,7 M€). 51 Il s’agit d’une subvention d’investissement allouée à l’institution nationale des Invalides pour rénover et mettre aux normes son infrastructure dans le cadre d’un projet pluriannuel. 52 Rapport 70166 du 30 juin 2014. 53 Rapport S2018-1182 du 18 juin 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 2.3.1 L’évolution de la dette viagère
 
@@ -385,7 +362,6 @@ L’augmentation de la valeur du point d’indice de la pension militaire d’in
 [^54]: 54 Selon le ministère des armées aucune surmortalité liée à la pandémie de la covid-19 n’a été relevée en 2020 dans la population des anciens combattants 55 Cf. données issues de la base Pez pastel du service des retraites de l’Etat, communiquées par le ministère des armées. 56 sources : avis du 27 février 2020 du contrôleur budgétaire et comptable ministériel sur le document de programmation unique et compte–rendu de gestion du programme 169 du 17 septembre 2020. 57 La retraite du combattant est obtenue en multipliant le nombre de points fixé à 52 depuis le 1er septembre 2017 par la valeur du point PMI de 14,68 €, ce qui est égal à un montant annuel de 763,36 €. 58 Fixé à 14,68 € au 1er janvier 2020 par arrêté du 28 août 2020, le point d’indice était de 14,57 € au 1er janvier 2019 selon l’arrêté du 23 octobre 2019. Auparavant, la valeur du point d’indice été revue à trois reprises pour la porter, par arrêté du 9 novembre 2018, à 14,42 € à effet au 1er janvier 2017 et à 14,45 € au 1er avril 2017 puis à 14,46 € au 1er octobre 2017 par arrêté du 23 octobre 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 25 -->
 
 Le surcroît de dépenses n’a été que très partiellement compensé par de moindres dépenses d’intervention liées aux dispositifs d’aides aux anciens combattants (prise en charge de soins médicaux et appareillages, remboursement des réductions de transport) du fait de la crise sanitaire (3,51 M€59).
 
@@ -400,7 +376,6 @@ La majoration apportée par l’Etat à la rente mutualiste du combattant64 (230
 [^59]: 59 Cf. supra tableau n° 1 - Incidences financières de la crise sanitaire) 60 Cf. note d’analyse de l’exécution budgétaire sur l’exercice 2019 : « Le CAS pensions procède à deux appels de fonds en début et en fin d’exercice, couvrant à la fois la pension militaire d’invalidité et la retraite du combattant. Le premier versement est calculé sur les 11/12ème des crédits votés en loi de finances initiale ». 61 La situation de la trésorerie du CAS pensions au titre du programme 169 présente un solde de 4,68 M€ au 31 décembre 2020, similaire au solde de 2019 de 5,43 M€. Le solde excédentaire de 2018 de 32,98 M€ a été utilisé à hauteur de 27,5 M€ pour le service de la dette viagère en 2019 (cf. note d’analyse d’exécution budgétaire sur l’exercice 2019). 62 172 sont en attente de pièces, 33 ont été rejetées et 4 sont en en cours d’examen. 63 9 ouvrant droit à une majoration de la pension militaire d’invalidité de réversion de 50 points de PMI (au moins 15 ans de vie commune), 16 bénéficiant d’une majoration de 100 points de PMI (au moins 20 ans de vie commune) et 141 allouant une majoration de 150 points de PMI (au moins 25 ans de vie commune). 64 Cf. note d’analyse de l’exécution budgétaire 2019 : « la rente mutualiste du combattant est un système de rente par capitalisation destiné aux anciens combattants ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les allocations de reconnaissance et les allocations viagères en faveur des rapatriés, attribuées dans le cadre des dispositifs respectivement mis en place en 200566 et 201567 et autres dispositifs en faveur des réfugiés, ont représenté une dépense de 19,6 M€, en baisse de 9,7 M€ par rapport à 2019 (29,3 M€). En 2020, le nombre de bénéficiaires d’allocation de reconnaissance et d’allocation viagère est de 5 56468 (5 688 en 2019).
 
@@ -411,7 +386,6 @@ Enfin, l’aide financière de solidarité aux enfants d'anciens harkis, moghazn
 elle est bonifiée par l’État au titre du droit à réparation et versée par treize mutuelles agréées par le ministère des armées. Le système de la rente viagère au profit des anciens combattants fonctionne à partir d’une souscription librement versée annuellement par le militaire suite à la signature d’un contrat avec l’un des organismes débirentiers agréés. ». 65 Source : ministère des armées. Il s’agit des bénéficiaires des majorations payées l’année N-1 par les mutuelles dont elles demandent le remboursement et obtiennent le paiement l’année suivante sur les crédits du programme 169. La demande de remboursement constitue, en droits constatés, une charge à payer enregistrée comme telle dans la comptabilité générale de l’Etat conformément au principe de rattachement des charges à l’exercice. 66 Cf. article 6 de la loi (ordinaire) n°2005-158 du 23 février 2005 portant reconnaissance de la Nation et contribution nationale en faveur des Français rapatriés. 67 Cf. article 133 de la loi n°2015-1785 du 29 décembre 2015 de finances pour 2016, instaurant une allocation viagère au profit des conjoints et ex-conjoints, mariés ou ayant conclu un pacte civil de solidarité, survivants de harkis, moghaznis et personnels des autres formations supplétives de statut civil de droit local ayant servi en Algérie qui ont fixé leur domicile en France. 68 4 376 attributaires de l’allocation de reconnaissance et 1 188 bénéficiaires de l’allocation viagère. 69 Le dispositif propose trois options : le versement d’une rente annuelle (4 187 € au 1er octobre 2020), d’un capital de 30 000 € et la combinaison d’un capital de 20 000 € et d’une rente annuelle (3 044 € au 1er octobre 2020). 70 Cf. Articles 1 et 2 de l’arrêté du 16 novembre 2020 fixant à compter du 1er octobre 2020 les montants de l’allocation de reconnaissance. 71 Cf. Arrêté du 16 novembre 2020 fixant à compter du 1er octobre 2020 le montant de l’allocation viagère.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 27 -->
 
 de droit local et assimilés72, estimée à 6,5 M€, a été financée sur la trésorerie de l’office nationale des anciens combattants et des victimes de guerre. Elle n’a donc fait l’objet d’aucun financement budgétaire.
 
@@ -428,12 +402,10 @@ Indirectement, le ralentissement de l’activité des associations d’anciens c
 [^72]: 72 Dispositif mis en place par le décret n° 2018-1320 du 28 décembre 2018 pour une durée de quatre ans à compter du 1er janvier 2019. 73 Cf. annexe n° 1 sur le suivi des recommandations : recommandation n° 1. 74 1.1 Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Enfin, la diminution de l’activité du centre des pensionnaires de l’institution nationale des invalides, du fait de la fermeture temporaire de lits de mars à août 2020, devrait avoir une incidence sur le coût de la journée d’un pensionnaire mesurée par l’indicateur 4.1.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 29 -->
 
 # 3 MOYENS CONSACRÉS PAR L’ÉTAT A LA POLITIQUE DES ANCIENS COMBATTANTS, DE LA MEMOIRE ET DES LIENS AVEC LA NATION
 
@@ -448,7 +420,6 @@ Source : Cour des comptes.
 Elles concernent essentiellement le programme 169 Lien entre la nation et son armée auquel sont rattachées à titre subsidiaire les exonérations d’impôt sur le revenu des indemnisations versées aux victimes de spoliations durant l’Occupation et aux orphelins de parents victimes de persécutions antisémites ou d’actes de barbarie pendant la seconde guerre mondiale du programme 158 (cf. DF120126 dans le tableau ci-après). Selon les services du premier ministre, ces dépenses fiscales auraient été évoquées avec la direction de la législation fiscale mais sans pouvoir les individualiser au regard de la faible population concernée parmi les bénéficiaires de l’exonération d’impôt. Ce point n’a pas fait l’objet de confirmation de la part de la direction générale des finances publiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t272 pages=30 -->
 - **Titre** : Tableau n° 2 : les dépenses fiscales rattachées à la mission anciens combattants
@@ -466,7 +437,6 @@ Elles concernent essentiellement le programme 169 Lien entre la nation et son ar
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 31 -->
 
 S’agissant des dépenses fiscales liées au programme 169 Reconnaissance et réparation en faveur du monde combattant, les deux plus importantes dépenses n° 110103 relative à la demi-part supplémentaire pour les contribuables de plus de 74 ans titulaires de la carte du combattant (0,54 Md€) et n° 120126 portant sur l’exonération de retraite du combattant, des pensions militaires d'invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de l'allocation de reconnaissance servie aux anciens membres des formations supplétives de l'armée française en Algérie et à leurs veuves (0,16 Md€) ont fait l’objet de demande d’éléments de chiffrage auprès de la direction de la législation fiscale. Elles sont en cours d’expertise selon le compte rendu de la conférence fiscale.
 
@@ -483,7 +453,6 @@ La mission Anciens combattants fait appel à trois opérateurs, Office national 
 [^75]: 75 Cf. annexe n° 1 sur le suivi des recommandations : recommandation n° 3.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t204 pages=32 -->
 - **Titre** : Tableau n° 3 : ressources et dépenses des opérateurs (données budgétaires)
@@ -505,7 +474,6 @@ En 2020, selon la trajectoire financière du nouveau contrat d’objectifs et de
 L’analyse du bilan du compte financier de l’office, établi en droits constatés, fait en effet apparaître une diminution sensible de la trésorerie de 22 M€, alimentée indirectement par un résultat déficitaire, tout en demeurant positive de 19,3 M€ au 31 décembre 2020.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 33 -->
 
 <!-- tableau id=p033-t192 pages=33 -->
 - **Titre** : Tableau n° 4 : éléments d’analyse financière (droits constatés)
@@ -541,7 +509,6 @@ Les dépenses des trois opérateurs (cf. tableau n° 3) sont similaires à celle
 Les dépenses de personnel de l’office (51,1 M€) diminuent de 2,5 M€ (53,6 M€ en 2019). Elles sont stables pour les deux autres opérateurs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t192 pages=34 -->
 - **Titre** : Tableau n° 5 : les effectifs et la masse salariale
@@ -569,14 +536,12 @@ Le contrat comprend une trajectoire financière avec une cible de dépenses de 1
 [^76]: 76 Cf. annexe n° 1 sur le suivi des recommandations : recommandation n°4 (destinataire SGA) Actualiser le contrat d’objectifs et de performance de l’ONAC-VG.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 35 -->
 
 Par ailleurs, le contrat d’objectifs et de performance de l’institution nationales des invalides de 2017-2021 a fait l’objet d’une mise à jour en date du 15 septembre 2020. Il a été élaboré par référence au nouveau projet d’établissement, visant un « modèle intégré d’accompagnement du blessé ». Préfigurant la convention de coopération entre les hôpitaux d’instruction des armées Bégin et Percy et l’institution, le contrat inscrit l’évolution de sa patientèle au sein d’un parcours de soins pour le blessé physique comme psychique. Il comprend la réalisation d’importants travaux de restructuration de l’infrastructure, de remise aux normes et d’adaptation aux nouvelles missions.
 
 Agencé autour de trois axes stratégiques (réussir la transformation de l’institution par la mise en œuvre du nouveau projet médical, améliorer le pilotage par le renforcement des fonctions transverses métier et renforcer l'efficience et la performance de la gestion en adaptant les fonctions supports au nouveau projet d'établissement), il comporte 38 indicateurs de suivi et de performance.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t214 pages=36 -->
 - **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
@@ -587,7 +552,6 @@ Agencé autour de trois axes stratégiques (réussir la transformation de l’in
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 37 -->
 
 Les deux plus importantes dépenses n° 110103 relative à la demi-part supplémentaire pour les contribuables de plus de 74 ans titulaires de la carte du combattant (0,54 Md€) et n° 120126 portant sur l’exonération de retraite du combattant, des pensions militaires d'invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de l'allocation de reconnaissance servie aux anciens membres des formations supplétives de l'armée française en Algérie et à leurs veuves (0,16 Md€) ont fait l’objet de demande d’éléments de chiffrage auprès de la direction de la législation fiscale. Elles sont en cours d’expertise.
 
@@ -602,7 +566,6 @@ P169 (ministère des armées) : Les dépenses fiscales s’inscrivent dans le ca
 (destinataires : SGA, DLF et DB) : procéder à l’appréciation de la pertinence des dépenses fiscales de la mission et justifier de l’opportunité de les maintenir, dans leur totalité, à ce niveau. (réitérée)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 P158 (services du Premier ministre) : S’agissant de la dépense fiscale n° 120143 relative à l'exonération d'impôt sur le revenu des indemnités versées aux victimes des essais nucléaires français, son coût est communiqué et rendu public chaque année dans le tome II des Voies et moyens annexé au PLF. D'après le tome II des V & M annexé au PLF 2019, le coût de cette dépense fiscale était estimé en ordre de grandeur à moins de 500 000 euros en 2017 et à 1 M€ en 2018 et 2019. Il est actuellement rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant de la mission anciens combattants, mémoire et liens avec la nation. Cette situation est à rapprocher de la genèse de cette politique publique et du lien important de cette indemnisation (et de l’exonération fiscale qui lui est attachée) avec le ministère des armées. La loi Morin a en effet confié au comité d’indemnisation des essais nucléaires (CIVEN), le soin d’instruire les demandes et l’a placé sous l’autorité du ministre des armées, jusqu’en 2013. La loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 change le statut du comité d’indemnisation des victimes des essais nucléaires (CIVEN) et en fait une autorité administrative indépendante rattachée aux services du Premier ministre. Le rattachement de cette dépense fiscale à la mission « Direction de l'action du Gouvernement » est possible mais elle relève de la compétence de la Direction du Budget. Cette recommandation lui a été soumise et acceptée.
 
@@ -615,7 +578,6 @@ Mise en œuvre en cours
 ( destinataires : SGA, SGG, DLF et DB) : rattacher les dépenses fiscales afférentes aux exonérations des indemnités versées aux victimes des essais nucléaires français et à leurs ayants droit au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement », placée sous le contrôle du Premier ministre. (réitérée)
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 39 -->
 
 Le contrat d’objectifs et de performance de l’Office national des anciens combattants et victimes de guerre (ONAC-VG) pour la période 2020-2025 a été présenté et adopté par le Conseil d’administration de l’Office lors de sa séance du 2 juillet 2020.
 

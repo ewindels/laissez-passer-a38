@@ -113,7 +113,6 @@ La mesure prévoit que le bénéfice des prestations couvrant le risque vieilles
 [^1]: 1 Source : DREES, EACR
 
 <!-- p. 8 -->
-<!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
 
 Banque de France et du Conseil économique, social et environnemental (CESE) sera fermé pour les personnes recrutées dans ces organismes ou professions à compter du 1er septembre 2023. Ces assurés seront affiliés au régime général et à l’Agirc-Arrco pour le risque vieillesse, à l’exception des membres du CESE qui seront affiliés au régime général et à l’IRCANTEC.
 
@@ -154,7 +153,6 @@ Conformément à l’article 1er de la loi du 14 mars 2022 relative aux lois de 
 La mesure relève de la seule compétence de la France.
 
 <!-- p. 9 -->
-<!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
 
 Il convient de rappeler que l'article 48 du TFUE se limite à prévoir une simple coordination des législations des États membres. Les règles européennes de coordination ne mettent pas en œuvre une harmonisation des régimes nationaux de sécurité sociale. Les États membres demeurent souverains pour organiser leurs systèmes de sécurité sociale.
 
@@ -207,7 +205,6 @@ La fermeture des principaux régimes spéciaux de retraite au profit du régime 
 Cette fermeture aura pour conséquence une augmentation du besoin de financement des régimes fermés mais leurs modalités de financement permettront de garantir leur soutenabilité financière à court terme. Par ailleurs, la fermeture n’aura pas d’impact à court terme sur les prestations vieillesse qui nécessitent un temps minimal d’affiliation pour être constituées.
 
 <!-- p. 10 -->
-<!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
 
 Enfin, la fermeture du risque vieillesse va modifier les équilibres démographiques entre les régimes, et va à ce titre faire varier les transferts au titre de la compensation démographique.
 
@@ -243,7 +240,6 @@ Enfin, cette mesure nécessitera de revoir le circuit de financement de ces rég
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
 
 (1) L’impact financier lié au régime des IEG n’est pas pris en compte car du fait du mécanisme d’adossement, les cotisations « régimes de droit commun » versées au régime spécial sont déjà reversées aux régimes de droit commun.
 
@@ -288,7 +284,6 @@ Sans objet.
 -Pour les employeurs :
 
 <!-- p. 12 -->
-<!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
 
 L’ensemble des entreprises et organismes concernés recrutent d’ores et déjà des personnels de droit privé hors statut lorsqu’il existe (cf. tableau n°1), ce qui permet d’envisager une mise en œuvre facilitée. S’agissant plus particulièrement des clercs et employés de notaires, les salariés du notariat dont la durée de travail est inférieure à 50 % (soit 17h30 par semaine) sont actuellement affiliés aux régimes de droit commun (cf. article 2 du décret n° 90-1215 du 20 décembre 1990).
 
@@ -339,7 +334,6 @@ La fermeture des régimes spéciaux nécessitera des ajustements sur les textes 
 La mesure entrera en vigueur le 1er septembre 2023 pour les nouveaux embauchés, sans qu’il y ait besoin de mesures transitoires.
 
 <!-- p. 13 -->
-<!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
 
 ###### c) Modalités d’information des assurés ou cotisants
 
@@ -350,7 +344,6 @@ Les caisses des entreprises ou secteurs concernés élaboreront, en lien avec l�
 La mise en œuvre de cette mesure sera suivie chaque année dans le cadre des travaux préparatoires d’élaboration du PLFSS.
 
 <!-- p. 14 -->
-<!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
 
 <!-- tableau id=p014-t098 pages=14 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -374,7 +367,6 @@ La mise en œuvre de cette mesure sera suivie chaque année dans le cadre des tr
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
 
 <!-- tableau id=p015-t571 pages=15-19 -->
 | Article avant modification › Code de la sécurité sociale | Article après modification › Code de la sécurité sociale |
@@ -399,7 +391,6 @@ La mise en œuvre de cette mesure sera suivie chaque année dans le cadre des tr
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
 
 <!-- tableau id=p019-t116 pages=19 -->
 | Article avant modification › Code du travail | Article après modification › Code du travail |
@@ -450,7 +441,6 @@ Par ailleurs, la comptabilité des régimes de sécurité sociale étant enregis
 Conformément à l’article 1er de la loi du 14 mars 2022 relative aux lois de financement de la sécurité sociale, les avis sur les projets de loi de financement de la sécurité sociale sont désormais rendus sur le texte déposé sur le bureau de l’Assemblée nationale au plus tard le lendemain du dépôt du texte par le Gouvernement au Parlement et les caisses disposent d’un délai de quinze jours pour déposer leur avis sur le bureau de l’Assemblée nationale.
 
 <!-- p. 21 -->
-<!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
 
 #### III. Aspects juridiques
 
@@ -497,7 +487,6 @@ Aucune disposition n’est abrogée.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
 
 #### IV. Evaluation des impacts
 
@@ -551,7 +540,6 @@ On estime qu’à N+1 de l’entrée en vigueur du dispositif, 90% des entrepris
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -598,7 +586,6 @@ La mise en œuvre du nouveau cadre normatif posé par le projet de loi pourra n�
 Le principal impact en termes d’emploi et de budget concernera sera sur les services du ministère du travail, du plein emploi et de l’insertion, sur qui reposeront le contrôle du respect de la mesure et l’application de la pénalité. Une instruction sur la mise en œuvre de la pénalité sera diffusée afin de permettre la remontée et l’affectation des ressources à la caisse nationale d’assurance vieillesse.
 
 <!-- p. 24 -->
-<!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
 
 #### V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -623,7 +610,6 @@ Sans objet.
 La publication des indicateurs sera transmise au ministère du travail. Cette transmission permettra de déterminer les entreprises ne respectant leur obligation et de les assujettir à la pénalité afférente.
 
 <!-- p. 25 -->
-<!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
 
 <!-- tableau id=p025-t098 pages=25-27 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -634,7 +620,6 @@ La publication des indicateurs sera transmise au ministère du travail. Cette tr
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
 
 <!-- p. 28 -->
 
@@ -663,7 +648,6 @@ En revanche, il demeure indispensable de mettre en place les actions de coordina
 [^1]: 1 Les salariés du secteur privé qui ne relèvent pas d’un régime spécial sont affiliés au titre de leur retraite complémentaire auprès de l’AGIRC-ARRCO. Le recouvrement des cotisations correspondantes est confié aux institutions de retraite complémentaire (IRC) qui sont membres de groupes de protection sociale (GPS).
 
 <!-- p. 29 -->
-<!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
 
 Par cohérence, le projet de transfert des cotisations collectées ou gérées par la Caisse des dépôts et consignations est également retiré.
 
@@ -702,7 +686,6 @@ Il est de jurisprudence constante par la CJUE qu’il appartient ainsi à la lé
 -de définir les conditions requises pour l'octroi des prestations de sécurité sociale, du moment qu'il n'est pas fait, à cet égard, de discrimination entre nationaux et ressortissants des autres États membres.
 
 <!-- p. 30 -->
-<!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
 
 ###### b) La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
 
@@ -745,7 +728,6 @@ Il conduira en parallèle à renoncer aux gains d’efficience pour le recouvrem
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
 
 -Maladie
 
@@ -806,7 +788,6 @@ Annulation des coûts liés au projet.
 Aucun texte nécessaire.
 
 <!-- p. 32 -->
-<!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
 
 ###### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -821,7 +802,6 @@ Une communication sera effectuée sur le site de l’Urssaf.
 Sans objet.
 
 <!-- p. 33 -->
-<!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
 
 <!-- tableau id=p033-t098 pages=33 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -838,7 +818,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
 
 <!-- tableau id=p034-t100 pages=34 -->
 | Article L243-6-3 du code de la sécurité sociale | Article L243-6-3 du code de la sécurité sociale |
@@ -859,7 +838,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
 
 <!-- tableau id=p035-t473 pages=35 -->
 | Article L.921-2-1 du code de la sécurité sociale | Article L.921-2-1 du code de la sécurité sociale |
@@ -874,7 +852,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
 
 <!-- tableau id=p036-t334 pages=36 -->
 | Article 7 de la loi n°2022-1616 du 23 décembre 2022 de financement de la sécurité sociale | Article 7 de la loi n°2022-1616 du 23 décembre 2022 de financement de la sécurité sociale |
@@ -911,7 +888,6 @@ Le rendement de cette mesure est évalué à 7,5 Md€ à l’horizon 2026 pour 
 L’ensemble de ces mesures entrent en vigueur le 1er septembre 2023 et seront applicables aux assurés du régime général et des régimes d’assurance vieillesse de base des professionnels libéraux et des avocats ainsi qu’aux assurés sédentaires de la fonction publique nés à compter du 1er septembre 1961. Elles concernent les assurés nés après le 1er septembre 1966 appartenant aux catégories actives de la fonction publique, ouvriers d’Etat en catégorie insalubre et ceux nés à après le 1er septembre 1971 et appartenant aux catégories super-actives et insalubres.
 
 <!-- p. 38 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 ###### b) Autres options possibles
 
@@ -964,7 +940,6 @@ Sont modifiés :
 -Le code des pensions civiles et militaires de retraite : articles L. 12, L.13, L.14, L. 24 et L. 25 ;
 
 <!-- p. 39 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 -Le code rural et de la pêche maritime : articles L. 732-25 et L. 781-33 ;
 
@@ -1026,7 +1001,6 @@ Les dotations et subventions à la charge de l’Etat au titre de l’équilibra
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p040-t054 pages=40 -->
 | ROBSS |  |  |  |  |
@@ -1071,7 +1045,6 @@ Les mesures proposées se traduisent par un relèvement progressif de l’âge p
 Avant mesures d’accompagnement, la durée moyenne en retraite (calculée comme la durée moyenne à la retraite rapportée à la durée de vie totale) resterait proche de 28 % pour les hommes comme pour les femmes pour l’ensemble des générations concernées par la réforme, malgré une réduction légèrement plus forte de la durée pour les femmes que pour les hommes. Avant comme après réforme, la durée à la retraite des femmes resterait néanmoins supérieure à celle des hommes.
 
 <!-- p. 41 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 ###### Rapport entre la durée de la retraite et la durée de vie totale, avant et après la mesure combinant le relèvement de l’AOD et la hausse plus rapide de la DAR (si la mesure était appliquée à l’ensemble des assurés, sans les ajustements au titre de l’inaptitude et des carrières longues)
 
@@ -1094,7 +1067,6 @@ Le relèvement des bornes d’âge et de la durée d’assurance n’entrainera 
 Le relèvement des bornes d’âge et de la durée d’assurance nécessitera des adaptations des outils de liquidation de pensions de l’ensemble des caisses de sécurité sociale concernées. Elles devront mettre à jour leur système d’informations avec les nouveaux paramètres décidés dans la loi. Par ailleurs, les caisses devront temporairement renforcer leur communication pour informer les assurés, en particulier ceux ayant déjà déposé une demande de pension avant l’entrée en vigueur de la réforme.
 
 <!-- p. 42 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 ###### c) impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
 
@@ -1121,7 +1093,6 @@ L’information des assurés sera mise en œuvre par les caisses d’assurance v
 La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des REPSS consacrés aux retraites annexés aux PLFSS.
 
 <!-- p. 43 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p043-t098 pages=43 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -1144,7 +1115,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p044-t574 pages=44 -->
 | Article avant modification › Article L. 416-1 actuel du code des communes | Article après modification › Article L. 416-1 modifié du code des communes (abrogé) |
@@ -1159,7 +1129,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p045-t088 pages=45 -->
 | Article avant modification › Article L. 12 actuel du code des pensions civiles et militaires | Article après modification › Article L. 12 modifié du code des pensions civiles et militaires |
@@ -1168,7 +1137,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p046-t054 pages=46 -->
 | Article avant modification › Article L. 13 actuel du code des pensions civiles et militaires | Article après modification › Article L. 13 modifié du code des pensions civiles et militaires |
@@ -1183,7 +1151,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p048-t267 pages=48 -->
 | Article avant modification | Article après modification › Article L. 14 bis du code des pensions civiles et militaires (création) |
@@ -1198,7 +1165,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p050-t731 pages=50-51 -->
 | Article avant modification | Article après modification › Article L. 24 bis du code des pensions civiles et militaires (création) |
@@ -1207,7 +1173,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p051-t165 pages=51 -->
 | Article avant modification › Article L. 25 actuel du code des pensions civiles et militaires | Article après modification › Article L. 25 modifié du code des pensions civiles et militaires |
@@ -1222,7 +1187,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p052-t219 pages=52 -->
 | Article avant modification › Article L. 781-33 actuel du code rural et de la pêche maritime | Article après modification › Article L. 781-33 modifié du code rural et de la pêche maritime |
@@ -1249,7 +1213,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p053-t265 pages=53 -->
 | Article avant modification | Article après modification › Article L. 556-7 modifié du code général de la fonction publique |
@@ -1270,7 +1233,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p054-t199 pages=54 -->
 | Article avant modification › Article L. 6151-3 du code de la santé publique | Article après modification › Article L. 6151-3 modifié du code de la santé publique |
@@ -1285,7 +1247,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p055-t082 pages=55 -->
 | Article avant modification › Article L. 233-7 du code de justice administrative | Article après modification › Article L. 233-7 modifié du code de justice administrative |
@@ -1306,7 +1267,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p056-t099 pages=56 -->
 | Article avant modification › Article 2 de la loi n°57-444 du 8 avril 1957 instituant un régime particulier de retraites en faveur des personnels actifs de police | Article après modification › Article 2 modifié de la loi n°57-444 du 8 avril 1957 instituant un régime particulier de retraites en faveur des personnels actifs de police (abrogé) |
@@ -1321,7 +1281,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p057-t143 pages=57 -->
 | Article avant modification › Article 1er de la loi 84-834 du 13 septembre 1984 relative à la limite d'âge dans la fonction publique et le secteur public | Article après modification › Article 1er modifié de la loi 84-834 du 13 septembre 1984 relative à la limite d'âge dans la fonction publique et le secteur public |
@@ -1348,7 +1307,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p058-t054 pages=58 -->
 | Article avant modification › Article 5 actuel de la loi n° 89-1007 du 31 décembre 1989 relative au corps des ingénieurs du contrôle de la navigation aérienne | Article après modification › Article 5 modifié de la loi n° 89-1007 du 31 décembre 1989 relative au corps des ingénieurs du contrôle de la navigation aérienne |
@@ -1369,7 +1327,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p059-t188 pages=59-60 -->
 | Article avant modification › Article 93 de la loi n°2003-1312 du 30 décembre 2003 de finances rectificatives pour 2003 | Article après modification › Article 93 de la loi n°2003-1312 du 30 décembre 2003 de finances rectificatives pour 2003 |
@@ -1378,7 +1335,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p060-t210 pages=60-61 -->
 | Article avant modification › Article 3 actuel de la loi n° 2005-5 du 5 janvier 2005 relative à la situation des maîtres des établissements d'enseignement privés sous contrat | Article après modification › Article 3 modifié de la loi n° 2005-5 du 5 janvier 2005 relative à la situation des maîtres des établissements d'enseignement privés sous contrat |
@@ -1387,7 +1343,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- tableau id=p061-t154 pages=61-62 -->
 | Article avant modification › Article 37 de la Ioi n° 2010-751 du 5 juillet 2010 relative à la rénovation du dialogue social et comportant diverses dispositions relatives à la fonction publique | Article après modification › Article 37 modifié de la Ioi n° 2010-751 du 5 juillet 2010 relative à la rénovation du dialogue social et comportant diverses dispositions relatives à la fonction publique |
@@ -1396,7 +1351,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
 
 <!-- p. 63 -->
 
@@ -1437,7 +1391,6 @@ générale, alors que l’espérance de vie des femmes à 62 ans est de 23,1 ans
 [^1]: 1 L’espérance de vie des hommes à 62 ans est de 18,2 ans pour un ex-invalide et de 16,7 ans pour un ex-inapte, contre 22,9 ans en règle
 
 <!-- p. 64 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 #### II. Consultations obligatoires
 
@@ -1490,7 +1443,6 @@ Sont créés :
 Sans objet.
 
 <!-- p. 65 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p065-t087 pages=65 -->
 - **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
@@ -1532,7 +1484,6 @@ Le maintien des âges de départ dans le cadre de la RATH et l'assouplissement d
 Le maintien des âges actuels de départ anticipés pour les autres dispositifs (retraite pour incapacité permanente et retraite anticipée au titre de l’amiante) n’a pas été estimé. Ces dispositifs représentent toutefois des enjeux financiers très réduits compte tenu du faible nombre de personnes liquidant leur pension selon ces modalités spécifiques.
 
 <!-- p. 66 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p066-t054 pages=66 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
@@ -1575,7 +1526,6 @@ Le coût de l’ajustement du dispositif « RACL » consistant à :
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -1614,7 +1564,6 @@ Sans objet.
 L’intégration de trimestres AVPF dans la durée réputée cotisée pour le bénéfice d’un départ anticipé au titre des carrières longues bénéficie essentiellement à des femmes. Ainsi, elle permettrait à environ 3000 femmes de la génération 1966 partir plus tôt en retraite (contre 200 hommes). La pension moyenne des femmes liquidant en RACL serait en outre augmentée de 250 € par an sous l’effet de cette mesure.
 
 <!-- p. 68 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 ##### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
@@ -1653,7 +1602,6 @@ L’information des assurés sera mise en œuvre par les caisses d’assurance v
 La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des REPSS consacrés aux retraites annexés aux PLFSS.
 
 <!-- p. 69 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p069-t098 pages=69 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -1670,7 +1618,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p070-t087 pages=70 -->
 | Article avant modification › Article L. 341-15 actuel du code de la sécurité sociale | Article après modification › Article L. 341-15 modifié du code de la sécurité sociale |
@@ -1691,7 +1638,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p071-t153 pages=71 -->
 | Article avant modification | Article après modification › Article L. 351-1-0 du code de la sécurité sociale (nouveau) |
@@ -1712,7 +1658,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p072-t129 pages=72 -->
 | Article avant modification | Article après modification › Article L. 351-1-5 du code de la sécurité sociale (nouveau) |
@@ -1733,7 +1678,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p073-t487 pages=73 -->
 | Article avant modification › Article L. 382-24 actuel du code de la sécurité sociale | Article après modification › Article L. 382-24 modifié du code de la sécurité sociale |
@@ -1748,7 +1692,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p075-t152 pages=75 -->
 | Article avant modification › Article L. 643-4 actuel du code de la sécurité sociale | Article après modification › Article L. 643-4 modifié du code de la sécurité sociale |
@@ -1763,7 +1706,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p076-t665 pages=76-77 -->
 | Article avant modification › Article L. 653-4 actuel du code de la sécurité sociale | Article après modification › Article L. 653-4 modifié du code de la sécurité sociale |
@@ -1772,7 +1714,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p077-t276 pages=77-78 -->
 | Article avant modification › Article L. 821-1 actuel du code de la sécurité sociale | Article après modification › Article L. 821-1 modifié du code de la sécurité sociale |
@@ -1781,7 +1722,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p078-t706 pages=78-79 -->
 | Article avant modification › Article L. 117-3 actuel du code de l’action sociale et des familles | Article après modification › Article L. 117-3 modifié du code de l’action sociale et des familles |
@@ -1790,10 +1730,8 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- p. 80 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p080-t054 pages=80 -->
 | Article avant modification › Article L. 262-10 actuel du code de l’action sociale et des familles | Article après modification › Article L. 262-10 modifié du code de l’action sociale et des familles |
@@ -1808,7 +1746,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p082-t243 pages=82 -->
 | Article avant modification › Article L. 25 bis actuel du code des pensions civiles et militaires de retraite | Article après modification › Article L. 25 bis modifié du code des pensions civiles et militaires de retraite |
@@ -1829,7 +1766,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p083-t372 pages=83 -->
 | Article avant modification › Article L. 732-18-2 actuel du code rural et de la pêche maritime | Article après modification › Article L. 732-18-2 modifié du code rural et de la pêche maritime |
@@ -1844,7 +1780,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p084-t054 pages=84 -->
 | Article avant modification › Article L. 732-23 - actuel du code rural et de la pêche maritime | Article après modification › Article L. 732-23 modifié du code rural et de la pêche maritime |
@@ -1865,7 +1800,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: Article 8 – Renforcement des départs anticipés -->
 
 <!-- tableau id=p085-t070 pages=85 -->
 | Article avant modification › Article L. 781-33 actuel du code rural et de la pêche maritime | Article après modification › Article L. 781-33 modifié du code rural et de la pêche maritime |
@@ -1914,7 +1848,6 @@ o en déplafonnant le nombre de points pouvant être acquis, o en accélérant l
 -De mettre en place un suivi individuel spécifique pour les salariés exerçant un métier particulièrement exposé aux facteurs ergonomiques, dès la visite de mi-carrière. Cette mesure permettra d’assurer un meilleur suivi des salariés dont l’état de santé est altéré et de les informer, lors d’une visite entre 60 et 61 ans, de la possibilité de bénéficier d’une pension pour inaptitude.
 
 <!-- p. 87 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 ###### Ces mesures seront accompagnées de mesures réglementaires visant à renforcer les droits des assurés exposés, dont certaines auront un impact financier dès 2023 :
 
@@ -1947,7 +1880,6 @@ Prise en compte des trimestres de MDA pour le calcul du coefficient de proratisa
 Le présent article accroît la pension des bénéficiaires de C2P en prenant en compte les trimestres acquis au titre de ce compte dans le calcul de la proratisation de la pension. Ainsi, les assurés liquidant leur pension sans avoir acquis la durée d'assurance requise et utilisant leur C2P pour acquérir des trimestres supplémentaires bénéficieront d'une pension plus élevée grâce à un coefficient de proratisation plus proche de 1. Cet avantage s'ajoute à celui d'un taux de liquidation plus élevé - les trimestres C2P permettant actuellement d’atteindre le taux plein, ou tout au moins de réduire la décote.
 
 <!-- p. 88 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 Création d’un projet de reconversion professionnelle pour les titulaires du C2P
 
@@ -1990,7 +1922,6 @@ En effet, la reconnaissance de la maladie professionnelle vaut preuve de l’eff
 -Réduire la durée d’exposition nécessaire à l’un des 10 facteurs de pénibilité pour bénéficier du dispositif lorsque l’incapacité permanente est de 10 à 19%. Aujourd’hui, ce seuil est de 17 années : il pourra être porté par voie règlementaire à 5 années. Par ailleurs, dès lors qu’un salarié, victime d’une IP d’un taux compris entre 10% et 19%, exerce un métier identifié comme exposé dans le cadre des conventions de branches mentionnées à l’article L.
 
 <!-- p. 89 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 4163-2 du code du travail, alors le lien entre son IP et une exposition à l’un des facteurs ergonomiques entrant dans le champ de la retraite pour IP sera présumé.
 
@@ -2029,7 +1960,6 @@ L’amélioration des conditions de travail, et notamment celle des « seniors �
 Ce fonds sera créé auprès de l’Assurance Maladie pour accompagner les structures publiques hospitalières et médico-sociales dans les actions de prévention à mener et le financement des dispositifs d’organisation du travail permettant l’aménagement de fins de carrière pour les agents particulièrement exposés à des facteurs de pénibilité.
 
 <!-- p. 90 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 Une concertation dédiée sera conduite par une mission confiée à des personnalités qualifiées pour identifier, en lien avec les organisations syndicales, la nature et les actions financées par ce fonds.
 
@@ -2078,7 +2008,6 @@ Il est de jurisprudence constante par la CJUE qu’il appartient ainsi à la lé
 Oui.
 
 <!-- p. 91 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 ##### 2. Introduction de la mesure dans l’ordre juridique interne
 
@@ -2123,7 +2052,6 @@ Pas d’abrogation.
 -Le Fonds d’investissement dans la prévention de l’usure professionnelle serait doté par la branche AT-MP d’un montant global d’1 Md€ de 2023 à 2027, soit 200 M€ par an et pour une dépense estimée d’environ 30 M€ en 2023.
 
 <!-- p. 92 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 -S’agissant de la mesure sur l’information, dans le cadre de la visite médicale organisée par la médecine du travail entre 60 ans et 61 ans pour les salariés particulièrement exposés aux facteurs de risques ergonomiques, le dispositif permettrait à 5 200 personnes de plus par an de bénéficier de la retraite pour inaptitude. La montée en charge serait relativement lente, du fait des nouvelles procédures à mettre en place, et de l’intérêt de plus en plus grand pour les assurés à bénéficier du dispositif du fait de la montée en charge de l’AOD de droit commun. Le montant est estimé à 6 M€ en 2023 et doublerait dès 2024 et pourrait atteindre jusqu’à 400 M€ d’ici 2032.
 
@@ -2163,7 +2091,6 @@ La prévention de l’usure professionnelle de ces métiers a vocation à renfor
 Au-delà des mesures visant à renforcer la prévention de l’usure professionnelle, qui peuvent permettre de prévenir des situations de handicap, les mesures qui contribueront à faciliter l’accès des assurés aux dispositifs de retraite anticipée pour incapacité permanente et de retraite pour inaptitude sont des mesures favorables aux personnes en situation de handicap qui sont susceptibles d’être concernées.
 
 <!-- p. 93 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 ###### c) impacts sur l’environnement
 
@@ -2206,7 +2133,6 @@ Les assurés bénéficiant d’une rente AT-MP pour incapacité permanente seron
 La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des REPSS consacrés aux retraites annexés aux PLFSS.
 
 <!-- p. 94 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 <!-- tableau id=p094-t098 pages=94 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -2225,7 +2151,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 <!-- tableau id=p096-t632 pages=96-97 -->
 | Article avant modification › Code rural et de la pêche maritime | Article après modification › Code rural et de la pêche maritime |
@@ -2234,7 +2159,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 <!-- tableau id=p097-t500 pages=97-104 -->
 | Article avant modification › Code du travail | Article après modification › Code du travail |
@@ -2256,7 +2180,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
 
 <!-- p. 105 -->
 
@@ -2293,7 +2216,6 @@ Afin de compenser la faiblesse des revalorisations du MICO majoré, les pensions
 [^1]: 1 Ce chiffre est un minorant, certains assurés éligibles n’ayant pas liquidé l’intégralité de leur pension.
 
 <!-- p. 106 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 Comme pour les futurs retraités, les assurés éligibles ne présentant pas des carrières complètement cotisées verront leur majoration proratisée selon le même principe.
 
@@ -2332,7 +2254,6 @@ Pour un cas type d’un non-salarié agricole ayant une carrière complète (27 
 Pour un cas type d’un non-salarié agricole ayant une carrière complète (15 années de chef d’exploitation ou d’entreprise agricole et 27 années de membre de la famille) cotisée sur la base des assiettes minimums et ne remplissant pas les conditions d’accès au CD de RCO, la pension totale à la liquidation devrait atteindre 937 € dont 369 € de pension de base, 89 € de retraite complémentaire et 479 € de PMR. La hausse des minima de pension augmente sa pension de 100 € par mois.
 
 <!-- p. 107 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 -Lutter contre le non-recours à l’ASPA
 
@@ -2371,7 +2292,6 @@ Conformément à l’article 1er de la loi du 14 mars 2022 relative aux lois de 
 [^1]: 1 Dans cet exemple, le niveau de pension s’établit à 1 005 € bruts mensuels en 2023 dont 123 € de MICO, à comparer avec un montant de
 
 <!-- p. 108 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 nationale au plus tard le lendemain du dépôt du texte par le Gouvernement au Parlement et les caisses disposent d’un délai de quinze jours pour déposer leur avis sur le bureau de l’Assemblée nationale.
 
@@ -2428,7 +2348,6 @@ Sans objet
 -Impact sur les dépenses de minima de pension (Mico, PMR et CD de RCO)
 
 <!-- p. 109 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 L’impact financier de la revalorisation de 100 € du Mico et de la PMR, de la prise en compte de trimestres validés dans le cadre de l’assurance vieillesse des parents au foyer et de l’extension du CD de RCO est évalué en mobilisant le modèle Prisme de la Cnav pour le Mico et les éléments fournis par le Ministère de l’agriculture et de la souveraineté alimentaire pour la PMR et le CD de RCO1.
 
@@ -2477,7 +2396,6 @@ au 30 juin 2022 et du fichier apparié des échanges inter-régimes de retraite 
 [^1]: 1 Les impacts retracés, ci-dessous, ont été simulés individuellement sur la base du fichier des retraités non-salariés agricoles (SIVA) de la CCMSA
 
 <!-- p. 110 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -2520,7 +2438,6 @@ Les assurés ayant déjà liquidé leur retraite satisfaisant les conditions d�
 ###### Répartition des retraités bénéficiaires de la revalorisation du minimum de pension via le recalcul de leur pension de retraite
 
 <!-- p. 111 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 Source : Cnav - Modèle PRISME 2022
 
@@ -2545,7 +2462,6 @@ La part des assurés liquidant dans le cadre de ces dispositifs dérogatoires et
 L’assouplissement des conditions d’ouverture du droit à l’attribution de droits gratuits en RCO va permettre d’améliorer la situation des catégories de retraités agricoles les plus fragiles : personnes en situation de handicap ou reconnues inaptes au travail, personnes ayant pu bénéficier d’un départ anticipé au titre de la compensation de la pénibilité ou en qualité de travailleur handicapé, personnes en charge de personnes handicapées…
 
 <!-- p. 112 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 Source : CNAV, modèle Prisme
 
@@ -2568,7 +2484,6 @@ Source : CNAV, modèle Prisme
 Le montant de l’augmentation de la pension moyenne annuelle des femmes à la liquidation est également supérieur à celui des hommes.
 
 <!-- p. 113 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 Source : CNAV, modèle Prisme
 
@@ -2607,7 +2522,6 @@ En application de la présente mesure, un décret :
 - fixera le montant du minimum contributif et de sa majoration applicable à Mayotte et modifiera les règles de revalorisation du minimum contributif majoré à Mayotte (article 15 du décret du 1er juillet 2003 portant application des dispositions du titre II (Assurance vieillesse) et du chapitre Ier du titre VI (Allocation spéciale pour les personnes âgées) de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte) ;
 
 <!-- p. 114 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 - fixera les valeurs prévues au V.
 
@@ -2624,7 +2538,6 @@ Une information globale des assurés sera assurée par la CCMSA et la CNAV, par 
 Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexation du MICO majoré permette toujours de porter dans le temps une pension pour une carrière complète à 85% du SMIC net.
 
 <!-- p. 115 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 <!-- tableau id=p115-t098 pages=115-116 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -2635,7 +2548,6 @@ Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexati
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 <!-- tableau id=p116-t691 pages=116-117 -->
 | Article avant modification › Article L. 351-10 du code de la sécurité sociale | Article après modification › Article L. 351-10 du code de la sécurité sociale |
@@ -2644,7 +2556,6 @@ Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexati
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 <!-- tableau id=p117-t385 pages=117 -->
 | Article avant modification › Article L. 815-13 du code de la sécurité sociale | Article après modification › Article L. 815-13 du code de la sécurité sociale |
@@ -2653,7 +2564,6 @@ Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexati
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 <!-- tableau id=p118-t054 pages=118 -->
 | Article avant modification › Article L.731-3 du code rural et de la pêche maritime | Article après modification › Article L.731-3 du code rural et de la pêche maritime |
@@ -2668,7 +2578,6 @@ Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexati
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 <!-- tableau id=p119-t162 pages=119-120 -->
 | Article avant modification › Article L.732-56 du code rural et de la pêche maritime | Article après modification › Article L.732-56 du code rural et de la pêche maritime |
@@ -2677,7 +2586,6 @@ Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexati
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 <!-- tableau id=p120-t546 pages=120 -->
 | Article avant modification › Article L.732-58 du code rural et de la pêche maritime | Article après modification › Article L.732-58 du code rural et de la pêche maritime |
@@ -2686,7 +2594,6 @@ Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexati
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 <!-- tableau id=p121-t070 pages=121 -->
 | Article avant modification › Article L.732-60 du code rural et de la pêche maritime | Article après modification › Article L.732-60 du code rural et de la pêche maritime |
@@ -2701,7 +2608,6 @@ Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexati
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 <!-- tableau id=p122-t583 pages=122-123 -->
 | Article avant modification › Article L.781-40 du code rural et de la pêche maritime | Article après modification › Article L.781-40 du code rural et de la pêche maritime |
@@ -2710,7 +2616,6 @@ Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexati
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 
 <!-- p. 124 -->
 
@@ -2751,7 +2656,6 @@ Un dispositif de rachat à tarif préférentiel avec un coût fixe par trimestre
 L’article 27 de loi du 20 janvier 2014 a introduit un dispositif de rachat à tarif préférentiel pour les assurés qui étaient en apprentissage entre le 1er juillet 1972 et le 31 décembre 2013 ou exerçaient la profession d’assistante maternelle entre le 1er janvier 1975 et le 31 décembre 1990, et qui n’ont pas pu acquérir l’ensemble des trimestres durant ces périodes. Ces derniers bénéficient d’un tarif unique préférentiel de rachat de trimestres d'années incomplètes, qui s'élève à 1 464 euros par trimestre en 2023. Les trimestres ainsi rachetés sont valables pour le taux et la durée d'assurance.
 
 <!-- p. 125 -->
-<!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
 
 Néanmoins, comme l’a souligné la mission confiée aux députés M. Paul Christophe et M. Arthur Delaporte, la piste du rachat de trimestres ferait reposer sur les bénéficiaires la charge de la réparation d’une situation dont ils ne sont pas responsables. De ce fait, l’attribution d’une période assimilée semble plus pertinente.
 
@@ -2802,7 +2706,6 @@ Sans objet.
 ###### c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 <!-- p. 126 -->
-<!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
 
 <!-- tableau id=p126-t054 pages=126 -->
 | Collectivités d'Outre mer | Collectivités d'Outre mer |
@@ -2844,7 +2747,6 @@ L’impact financier de l’attribution d’un trimestre assimilé pour 50 jours
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -2895,7 +2797,6 @@ Un décret détaillera également la base forfaitaire retenue pour la prise en c
 [^1]: 1 Les retraités et la retraite, 2022 2 REPSS, 2022
 
 <!-- p. 128 -->
-<!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
 
 ###### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -2910,7 +2811,6 @@ L’information des assurés sera mise en œuvre par les caisses d’assurance v
 La mise en œuvre de cette mesure sera suivie chaque année dans le cadre des travaux préparatoires d’élaboration du PLFSS.
 
 <!-- p. 129 -->
-<!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
 
 <!-- tableau id=p129-t098 pages=129-130 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -2921,7 +2821,6 @@ La mise en œuvre de cette mesure sera suivie chaque année dans le cadre des tr
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
 
 <!-- p. 131 -->
 
@@ -2959,7 +2858,6 @@ Dans le cadre de la création de l’AVA, il est également proposé de supprime
 Il est enfin proposé d’ouvrir l’AVA aux parents d’enfants éligibles à un complément d’AEEH qui réduisent ou cessent leur activité. La mesure permet d’étendre le périmètre de l’assurance vieillesse aux parents d’enfants en situation de handicap qui ne remplissent pas la condition du taux d’incapacité supérieur à 80%, mais peuvent tout de même être éligibles à un complément d’AEEH, dans la mesure où ce complément peut être accordé pour compenser une réduction ou une cessation d’activité du parent. En outre, compte tenu du droit d’option entre le complément AEEH et la PCH « enfant », la mesure permet de créer des droits à la retraite pour les parents d’enfants bénéficiant de cette dernière prestation, ce qui n’est pas le cas à l’heure actuelle.
 
 <!-- p. 132 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 Un transfert d’une fraction de la taxe sur les salaires actuellement affectée à la CNAF vers la CNSA est également envisagé pour prendre en compte le coût de la mesure pour la branche autonomie. Ce transfert prend effet à compter du 1er janvier 2023 et sera reconduit en 2024 afin que le transfert soit neutre pour la branche autonomie.
 
@@ -3006,7 +2904,6 @@ Sans objet.
 ###### c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 <!-- p. 133 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 <!-- tableau id=p133-t062 pages=133 -->
 | Collectivités d'Outre mer |  |
@@ -3046,7 +2943,6 @@ Au total, ces mesures représentent un coût évalué à 140 M€ en année plei
 1 La CNSA rembourse la CNAF des cotisations au titre de l’AJPA et du CPA.
 
 <!-- p. 134 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -3089,7 +2985,6 @@ L’affiliation à l’assurance vieillesse pour les aidants sera effectuée par
 La mise en œuvre de la réforme implique la réalisation de développements informatiques pour la Caisse nationale des allocations familiales (CNAF) et la Caisse centrale de mutualité sociale agricole (CCMSA).
 
 <!-- p. 135 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 ###### c) impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
 
@@ -3116,7 +3011,6 @@ Les assurés seront informés notamment par les différents vecteurs de communic
 L’évolution du recours à l’assurance vieillesse pour les aidants et aux différentes prestations pour les aidants qui y ouvrent droit fera l’objet d’un suivi.
 
 <!-- p. 136 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 <!-- tableau id=p136-t118 pages=136 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -3133,7 +3027,6 @@ L’évolution du recours à l’assurance vieillesse pour les aidants et aux di
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 <!-- tableau id=p138-t274 pages=138-139 -->
 |  | Article L. 381-2 du code de la sécurité sociale après modification |
@@ -3142,7 +3035,6 @@ L’évolution du recours à l’assurance vieillesse pour les aidants et aux di
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 <!-- tableau id=p139-t521 pages=139-140 -->
 | Article L. 131-2 du code de la sécurité sociale avant modification | Article L. 131-2 du code de la sécurité sociale après modification |
@@ -3151,7 +3043,6 @@ L’évolution du recours à l’assurance vieillesse pour les aidants et aux di
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 <!-- tableau id=p140-t291 pages=140 -->
 | Article L. 134-1 du code de la sécurité sociale avant modification | Article L. 134-1 du code de la sécurité sociale après modification |
@@ -3166,7 +3057,6 @@ L’évolution du recours à l’assurance vieillesse pour les aidants et aux di
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 <!-- tableau id=p141-t382 pages=141-142 -->
 | Article L. 742-1 du code de la sécurité sociale avant modification | Article L. 742-1 du code de la sécurité sociale après modification |
@@ -3175,7 +3065,6 @@ L’évolution du recours à l’assurance vieillesse pour les aidants et aux di
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 <!-- tableau id=p142-t156 pages=142 -->
 | Article L. 753-6 du code de la sécurité sociale avant modification | Article L. 753-6 du code de la sécurité sociale après modification |
@@ -3190,7 +3079,6 @@ L’évolution du recours à l’assurance vieillesse pour les aidants et aux di
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
 
 <!-- p. 144 -->
 
@@ -3233,7 +3121,6 @@ L’ensemble de ces évolutions concernera les salariés à temps partiel, mais 
 Le périmètre actuel de la retraite progressive aurait pu être maintenu, sans l’étendre à tous les régimes de base. Néanmoins, le Gouvernement a souhaité ouvrir cette possibilité à tous les assurés, par équité et pour accompagner le relèvement de l’âge de départ à la retraite afin de permettre aux assurés de réduire leur activité en fin de carrière.
 
 <!-- p. 145 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 La création de droits nouveaux s’appliquera aux retraités reprenant une activité à condition d’avoir liquidé à taux plein. Il aurait pu être théoriquement possible d’étendre ce droit à ceux ne remplissant pas les conditions de taux plein, mais cela aurait conduit à des coûts supplémentaires de nature à retarder l’atteinte de l’équilibre financier des régimes.
 
@@ -3286,7 +3173,6 @@ Le XIII est un paragraphe d’entrée en vigueur.
 Les articles L. 161-22-1 A, L.351-15, L.351-16 et L. 634-3-1 du code de la sécurité sociale sont abrogés.
 
 <!-- p. 146 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p146-t087 pages=146 -->
 - **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
@@ -3331,7 +3217,6 @@ Ainsi, au total, les mesures visant le développement de la retraite progressive
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p147-t054 pages=147 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
@@ -3376,7 +3261,6 @@ La dépense supplémentaire au titre des prestations est estimée, pour les rég
 La mesure devrait conduire à un accroissement du taux d’activité des seniors et aura ainsi un effet positif sur le taux d’emploi et le taux de croissance.
 
 <!-- p. 148 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 ###### b) impacts sociaux
 
@@ -3421,7 +3305,6 @@ S’agissant du cumul emploi-retraite, les caisses devront, dans un premier temp
 La mesure ne présente pas d’impact budgétaire et d’emploi dans les caisses en ce qui concerne la retraite progressive. S’agissant du cumul emploi-retraite, environ 150 000 dossiers de nouvelles pensions devront être instruits chaque année au titre des secondes liquidations. L’impact sur la trajectoire d’emploi des caisses donnera lieu à discussion dans le cadre de la négociation des contrats d’objectifs et de moyens, en particulier pour la CNAV dont le contrat quinquennal avec l’État (convention d’objectifs et de gestion 2023 – 2027) est en cours de négociation.
 
 <!-- p. 149 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 #### V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -3460,7 +3343,6 @@ Les caisses d’assurance vieillesse assureront l’information des assurés.
 La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des REPSS consacrés aux retraites annexés aux PLFSS.
 
 <!-- p. 150 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p150-t098 pages=150-151 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -3471,7 +3353,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p151-t514 pages=151-153 -->
 | Article L. 161-22 du code de la sécurité sociale avant modification | Sous-paragraphe 1 : Cumul d’une activité professionnelle et d’une retraite (création) › Article L. 161-22 du code de la sécurité sociale après modification |
@@ -3480,7 +3361,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p153-t277 pages=153 -->
 | Article L. 161-22-1 A du code de la sécurité sociale | Article L. 161-22-1 A du code de la sécurité sociale (abrogé) |
@@ -3495,7 +3375,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p154-t107 pages=154 -->
 |  | Article L. 161-22-1-1 nouveau du code de la sécurité sociale (création) |
@@ -3516,7 +3395,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p155-t123 pages=155 -->
 |  | Articl L. 161-22-1-4 nouveau du code de la sécurité sociale (création) |
@@ -3531,7 +3409,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p156-t295 pages=156 -->
 |  | Article L. 161-22-1-6 nouveau du code de la sécurité sociale |
@@ -3552,7 +3429,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p157-t090 pages=157 -->
 |  | Article L. 161-22-1-9 nouveau du code de la sécurité sociale |
@@ -3585,7 +3461,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p158-t235 pages=158 -->
 | Article L. 341-17 du code de la sécurité sociale avant modification | Article L. 341-17 du code de la sécurité sociale après modification |
@@ -3606,7 +3481,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p159-t401 pages=159 -->
 | Article L. 351-16 du code de la sécurité sociale avant abrogation | Article L. 351-16 du code de la sécurité sociale abrogé |
@@ -3621,7 +3495,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p160-t209 pages=160 -->
 | Article L. 634-3-1 du code de la sécurité sociale avant abrogation | Article L. 634-3-1 du code de la sécurité sociale abrogé |
@@ -3636,7 +3509,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p161-t163 pages=161 -->
 | Article L. 643-6 du code de la sécurité sociale avant modification | Article L. 643-6 du code de la sécurité sociale après modification |
@@ -3651,7 +3523,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p162-t670 pages=162-163 -->
 | Article L. 11 du code des pensions civiles et militaires de retraite avant modification | Article L. 11 du code des pensions civiles et militaires de retraite après modification |
@@ -3660,7 +3531,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p163-t359 pages=163-165 -->
 | Article L. 14 du code des pensions civiles et militaires de retraite avant modification | Article L. 14 du code des pensions civiles et militaires de retraite après modification |
@@ -3669,7 +3539,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p165-t179 pages=165 -->
 | Article L. 38 du code des pensions civiles et militaires de retraite avant modification | Article L. 38 du code des pensions civiles et militaires de retraite après modification |
@@ -3684,7 +3553,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p166-t252 pages=166 -->
 |  | CHAPITRE V : Retraite progressive (création) › Article L. 89-1 nouveau du code des pensions civiles et militaires de retraite |
@@ -3693,7 +3561,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p167-t054 pages=167 -->
 |  | Article L. 89-2 nouveau du code des pensions civiles et militaires de retraite |
@@ -3714,7 +3581,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p168-t628 pages=168-169 -->
 | Article L. 732-40 du code rural et de la pêche maritime avant modification | Article L. 732-40 du code rural et de la pêche maritime après modification |
@@ -3723,7 +3589,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p169-t123 pages=169 -->
 | Article L. 732-41 du code rural et de la pêche maritime avant modification | Article L. 732-41 du code rural et de la pêche maritime après modification |
@@ -3750,7 +3615,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p170-t100 pages=170 -->
 |  | Article L. 3121-60-1 nouveau du code du travail |
@@ -3771,7 +3635,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p171-t077 pages=171-172 -->
 | Article L. 5312-1 du code du travail avant modification | Article L. 5312-1 du code du travail après modification |
@@ -3780,7 +3643,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p172-t153 pages=172 -->
 | Article 11 de la loi n° 2022-1158 du 16/08/2022 avant modification | Article 11 de la loi n° 2022-1158 du 16/08/2022 après modification |
@@ -3801,7 +3663,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p173-t080 pages=173-174 -->
 | Article14-1 de l’ordonnance n° 2002-411 du 27/03/2002 avant modification | Article 14-1 de l’ordonnance n° 2002-411 du 27/03/2002 après modification |
@@ -3810,7 +3671,6 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
 
 <!-- tableau id=p174-t147 pages=174 -->
 | Article23-4 de l’ordonnance n° 2002-411 du 27/03/2002 avant modification | Article 23-4 de l’ordonnance n° 2002-411 du 27/03/2002 après modification |

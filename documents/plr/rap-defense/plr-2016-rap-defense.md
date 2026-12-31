@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -108,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Défense
 
@@ -123,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -140,7 +137,6 @@ Sur le plan opérationnel, l’année 2016 a été marquée par l’intensité d
 Sur le plan du renseignement et de la cyberdéfense, l’effort engagé en matière d’effectifs, d’acquisition d’équipements spécialisés et de développement des capacités des services de renseignement s’est poursuivi en mettant l’accent sur le recrutement et la modernisation technologique, en cohérence avec l'évolution du cadre juridique du renseignement découlant de la loi du 24 juillet 2015.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Défense Mission 9 -->
 
 #### BILAN DES RÉFORMES
 
@@ -178,7 +174,6 @@ Les principales réalisations de l’année 2016 qui méritent d’être soulign
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 #### OBJECTIF MDA.2 (P146.1) : Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
@@ -209,7 +204,6 @@ Les principales réalisations de l’année 2016 qui méritent d’être soulign
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Défense Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -254,7 +248,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -352,10 +345,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Défense Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Défense Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -425,10 +416,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Défense Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Défense Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -451,7 +440,6 @@ Dans le cadre du RAP 2016, les dépenses exécutées titre 2 inclus, après rép
 - le programme 178 « Préparation et emploi des forces » représente 68 % des dépenses réalisées en crédits complets et constitue le principal bénéficiaire des actions de soutien ministérielles (27,8 Md€) ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Défense Mission 17 -->
 
 - le programme 146 « Équipement des forces » (10,9 Md€) représente 27 % des dépenses réalisées en crédits complets.
 
@@ -472,7 +460,6 @@ La mission « Défense » est, pour sa part, soutenue à hauteur de 18,9 M€ pa
 #### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Défense Mission ANALYSE DES COÛTS PLR 2016 -->
 
 #### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -499,7 +486,6 @@ C’est en premier lieu le programme 178 « Préparation et emploi des forces »
 Le programme 144 « Environnement et prospective de la politique de défense » enregistre également une hausse de la consommation de crédits (+3,1 %), principalement portée par l'action 03 « Recherche et exploitation du renseignement intéressant la sécurité de la France » (+0,1 Md€). Ces augmentations résultent de l'intensification des opérations de prévention des menaces et de réaction face aux actions terroristes (Barkhane et Chammal), des opérations de protection militaire du territoire national (Sentinelle et Cuirasse), ainsi que de la montée en puissance des domaines du renseignement et de la cyber-défense.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Défense Mission 19 -->
 
 <!-- tableau id=p019-t163 pages=19-20 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -558,7 +544,6 @@ Le programme 144 « Environnement et prospective de la politique de défense » 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Défense Mission ANALYSE DES COÛTS PLR 2016 -->
 
 <!-- tableau id=p020-t512 pages=20 -->
 - **Unité** : (en milliers d’euros)
@@ -572,7 +557,6 @@ Le programme 144 « Environnement et prospective de la politique de défense » 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Défense Mission 21 -->
 
 #### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -622,7 +606,6 @@ Le total des coûts directs enregistre une baisse de 834 M€ par rapport à 201
 En 2016, les coûts directs représentent 6 065 M€ et les dépenses directes s’élèvent à 9 834 M€. L’écart global entre les coûts directs et les dépenses directes est donc de 3 769 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Défense Mission ANALYSE DES COÛTS PLR 2016 -->
 
 Parmi les dépenses directes, sont recensées des opérations n’entrant pas dans la détermination des coûts directs dont :
 
@@ -681,7 +664,6 @@ Les coûts directs et les dépenses directes augmentent respectivement pour 242 
 En 2016, les coûts directs s’élèvent à 20 921 M€ et les dépenses directes s’établissent à 21 666 M€. L’écart global entre les coûts directs et les dépenses directes est donc de 746 M€. Les dépenses directes du programme 212 « Soutien de la politique de défense » doivent être retraitées principalement des dépenses d’immobilisations (797 M€). Ainsi corrigées, les dépenses directes représentent 20 869 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Défense Mission 23 -->
 
 L’écart à retenir entre les coûts directs et les dépenses directes est donc de 52 M€.
 
@@ -700,7 +682,6 @@ Les principales opérations identifiées en comptabilité générale sont les su
 - les opérations comptables spécifiques de retraitement sur les sorties d'immobilisations en cours pour +21 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 144 -->
 
 # Environnement et prospective de la politique de défense
 
@@ -717,7 +698,6 @@ Les principales opérations identifiées en comptabilité générale sont les su
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -742,7 +722,6 @@ Sur le volet « think tank », un nouveau vecteur contractuel a été créé afi
 Par ailleurs, le « pacte enseignement supérieur » doit permettre de contribuer au développement du vivier des chercheurs français et, à ce titre, vise à la constitution en France d’une filière sur les « études stratégiques », sur le modèle anglo-saxon des « War Studies », afin d’attirer des étudiants de talent.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense RAPPORT ANNUEL DE PERFORMANCES Programme n° 144 27 -->
 
 Le contenu de ce pacte se décline en 4 axes, dont le premier, lancé fin 2015, s’est poursuivi en 2016 par :
 
@@ -765,7 +744,6 @@ L’action « Relations internationales et diplomatie de défense » du programm
 L’actualisation de la loi de programmation militaire (LPM) pour 2014 – 2019 a confirmé le renforcement des services de renseignement dépendant du programme 144 : la DGSE et la DRSD. Les services de renseignement poursuivent ainsi la montée en puissance de leurs effectifs et de leurs capacités, dans un contexte international, caractérisé par la gravité et la diversification des menaces à l’encontre des intérêts français à travers le monde et par l’évolution du cadre juridique de l’action des services qui en est la conséquence.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Au-delà des mesures prises pour accroître les capacités de réponse opérationnelle des services de renseignement, entamée en janvier 2015 avec le plan gouvernemental de lutte anti-terroriste et poursuivies dans le cadre de la loi du 28 juillet 2015 actualisant la programmation militaire, les décisions budgétaires du conseil de défense du 6 avril 2016 ont donné aux services de renseignement les moyens de faire face, dans la durée, à leur trajectoire capacitaire et en particulier à la poursuite de leur modernisation technologique, en cohérence avec l’évolution du cadre juridique du renseignement découlant de la loi du 24 juillet 2015.
 
@@ -784,7 +762,6 @@ Les orientations pour les travaux de science, recherche, technologies et innovat
 Les principales nouvelles études lancées en 2016 portent sur la levée de risques technologiques pour les frégates de premier rang, les détecteurs pour le renseignement d’origine imagerie (ROIM) spatial, la poursuite des travaux sur la guerre électronique aéroportée.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense RAPPORT ANNUEL DE PERFORMANCES Programme n° 144 29 -->
 
 Par ailleurs, le Sommet d’Amiens du 3 mars 2016 a entériné la volonté commune, franco-britannique, de passer à une nouvelle phase, en 2017, permettant de préparer le développement de démonstrateurs d’ici à 2025. Cette nouvelle phase succédera à celle qui, poursuivie en 2016, est maintenant consacrée à l’analyse et à la comparaison de différents compromis techniques pour permettre une convergence franco-britannique sur un unique concept au-delà de la phase de faisabilité.
 
@@ -807,7 +784,6 @@ Enfin, conformément aux dispositions du pacte défense PME, l’effort annuel c
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -852,7 +828,6 @@ L’indicateur est établi une fois par an par la DGA/DS : il est d’autant plu
 Le taux de coopération effectivement réalisé (13,9 %) est légèrement en deçà de la prévision 2016. Cette moindre performance résulte du décalage de quelques mois de la fin des travaux de certains projets menés en coopération. Le projet FCAS DP, mené avec le Royaume-Uni, est toujours le principal projet en coopération. Par ailleurs, la restriction des budgets de recherche et technologie de défense de nos partenaires européens se traduit (depuis 2011) par un ralentissement dans le lancement de nouvelles coopérations, hormis les travaux réalisés en coopération franco-britannique.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 31 -->
 
 #### OBJECTIF N° 2
 
@@ -913,7 +888,6 @@ Numérateur : nombre de sites et d’entreprises inspectés dans la période con
 Dénominateur : nombre total de sites et de sociétés titulaires de marchés classés de défense à périodicité de contrôle échue dans la même période.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -956,7 +930,6 @@ Source des données : DGA / DS.
 Mode de calcul :
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 33 -->
 
 L’indicateur mesure chaque année la somme pondérée des augmentations de TRL démontrées par le franchissement de jalons effectivement atteints dans l’année, rapportée à la même quantité calculée sur les jalons prévus.
 
@@ -995,7 +968,6 @@ Mode de calcul : cet indicateur mesure le délai écoulé entre la date à laque
 Par rapport à 2015, le nombre total de licences traitées (initiales et rectificatives) est resté stable. L’appropriation du nouveau système d’attribution de licences et de l’application informatique associée étant maintenant achevée, le temps moyen de traitement des licences au sein du ministère a logiquement diminué pour se porter à un niveau conforme aux objectifs fixés par le secrétariat général de la défense et de la sécurité nationale (SGDSN).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1032,7 +1004,6 @@ Par rapport à 2015, le nombre total de licences traitées (initiales et rectifi
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 35 -->
 
 <!-- tableau id=p035-t256 pages=35 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -1065,7 +1036,6 @@ Par rapport à 2015, le nombre total de licences traitées (initiales et rectifi
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1098,7 +1068,6 @@ Par rapport à 2015, le nombre total de licences traitées (initiales et rectifi
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 37 -->
 
 <!-- tableau id=p037-t256 pages=37 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -1129,7 +1098,6 @@ Par rapport à 2015, le nombre total de licences traitées (initiales et rectifi
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1167,7 +1135,6 @@ Par rapport à 2015, le nombre total de licences traitées (initiales et rectifi
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 39 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1222,7 +1189,6 @@ Par rapport à 2015, le nombre total de licences traitées (initiales et rectifi
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p040-t281 pages=40 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1233,7 +1199,6 @@ Par rapport à 2015, le nombre total de licences traitées (initiales et rectifi
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1286,7 +1251,6 @@ AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p042-t724 pages=42 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€)
@@ -1300,7 +1264,6 @@ AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 43 -->
 
 <!-- tableau id=p043-t126 pages=43 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS (en M€)
@@ -1347,7 +1310,6 @@ Le solde des transferts s’élève à - 5,6 M€ en AE et + 9,4 M€ en CP et r
 -50 M€ en AE et 38 M€ en CP au titre des dispositifs des pôles de compétitivité et du dispositif RAPID à destination du programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » ; - 13 M€ en AE et en CP au titre du paiement de la contribution annuelle au fonds unique interministériel (FUI) à destination du programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » ; - 6,4 M€ en AE et 6,5 M€ en CP à destination du programme 105 « Action de la France en Europe et dans le monde » pour la contribution du programme aux charges communes des services à l’étranger, au programme français des garanties dont bénéficie l’Agence internationale de l’énergie atomique (AIEA) et à la Commission nationale pour l’élimination des mines antipersonnel (CNEMA) ; - 69,5 M€ en AE et 72 M€ en CP en provenance du programme 129 « Coordination du travail gouvernemental »pour le financement de besoins opérationnels prioritaires, dont 1 M€ en AE et en CP au titre de la cyberdéfense ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -6 M€ en AE et en CP à destination du programme 129 pour les besoins opérationnels des grands programmes ; - 1,4 M€ en CP à destination du programme 302 « Facilitation et sécurisation des échanges »pour API/PNR ; - 0,3 M€ en AE et 2,3 M€ en provenance du programme 176 « Police nationale » pour des besoins opérationnels ; - 0,01 M€ en AE et en CP à destination du programme 148 « Fonction publique » pour le financement de l’apprentissage dans la fonction publique de l’État.
 
@@ -1380,7 +1342,6 @@ La réserve de précaution a été levée partiellement en AE et en CP le 28 oct
 Le reliquat de la réserve de précaution a été levé le 21 décembre 2016  (19,7 M€ en CP) et le 23 décembre 2016 (20,1 M€ en AE).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 45 -->
 
 <!-- tableau id=p045-t165 pages=45 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1415,7 +1376,6 @@ Le reliquat de la réserve de précaution a été levé le 21 décembre 2016  (1
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1451,14 +1411,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 47 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Le premier bloc « estimation des restes à payer au 31/12/2016 » fait apparaître les autorisations d’engagement (AE) ouvertes en LFI 2016. Il n’est pas fait de distinction entre les AE qui seront affectées sur tranches fonctionnelles (TF) et celles qui seront engagées hors TF. A contrario, l’évaluation des « engagements non couverts par des paiements au 31/12/2016 » prend en compte les engagements effectivement réalisés à fin 2016, qu’il s’agisse d’engagements sur TF ou hors TF. En outre, cette évaluation est une estimation maximale qui ne prend pas en compte les éventuels retraits et finalisations sur engagement antérieurs à 2015 qui seront effectués en gestion. Enfin, l’échéancier de CP exclut les reports de paiements prévisionnels issus de la fin de gestion. C’est pourquoi, il convient de se référer aux échéanciers linéaires des paragraphes « coûts synthétiques » pour disposer de la plus juste estimation de la dépense attendue au niveau du programme, de l’action ou de chaque sous-action.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1498,7 +1456,6 @@ Le premier bloc « estimation des restes à payer au 31/12/2016 » fait apparaî
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 49 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -1535,7 +1492,6 @@ Le ra pport du 28 octobre 2016 relatif à la programmation militaire pour les an
 Ces mouvements portent au final les capacités d’engagements à 326,84 M€ et de paiements à 301,88 M€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Par ailleurs, la DGSE a bénéficié de rétablissements de crédits qui ont accru de 1,66 M€ sa capacité d’engagement et de paiements.
 
@@ -1576,7 +1532,6 @@ L’OS « Fonctionnement et activités spécifiques » (FAS) supporte les dépen
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 51 -->
 
 L’OS FAS présente, globalement, un écart faible par rapport à la programmation initiale, avec une surconsommation de 1,20 M€ en AE (soit + 4 %) et une sous-consommation de 0,91 M€ en CP (- 3 %). Cette situation résulte de la conjonction de différents facteurs :
 
@@ -1603,7 +1558,6 @@ L’enveloppe de crédits allouée aux OB « appui au renseignement » et « ren
 -l’acquisition de matériels opérationnels consacrés au traitement et à l’exploitation du renseignement, couvrant l’ensemble du spectre des modes de recueil du renseignement (origine humaine et opérationnelle, origine électromagnétique, origine informatique et origine image) ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -le soutien, le support et la logistique des opérations ; - les dépenses d’infrastructure pour la construction, la modernisation et l’adaptation des locaux accueillant les agents ainsi que les matériels techniques de recueil et de traitement de l’information.
 
@@ -1645,7 +1599,6 @@ Les principales mesures de dépenses de l’année 2016 de la direction du rense
 -d’un décret de transfert de : - 0,05 M€ en CP ; - d’un décret de virement au profit du programme 178 de : - 0.24 M€ en AE et en CP ; - des rattachements d’attributions de produits : + 0,09 M€ en AE et en CP ; - de mouvements internes au programme : 0,70 M€ en AE et 1,67 M€ en CP. Ces mouvements portent la ressource disponible à 12,80 M€ en AE et 11,52 M€ en CP. Par ailleurs, la DRSD a bénéficié de rétablissements de crédits qui ont accru de 0,01 M€ sa capacité d’engagement et de paiements.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 53 -->
 
 #### DEPENSES DE L’AGREGAT FONCTIONNEMENT
 
@@ -1684,7 +1637,6 @@ L’OS FAS supporte des dépenses de fonctionnement courant directement liées �
 L’OS FAS présente, globalement, un léger écart par rapport à la programmation initiale, avec une surconsommation de 0,22 M€ en AE (soit 12 %) et de 0,10 M€ en CP (5 %). Cette situation résulte des facteurs suivants : - une surconsommation de 0,04 M€ en AE et de 0,02 M€ en CP sur les dépenses de communication et relations publiques, imputable à l’augmentation d’un contrat d’abonnement portant sur la fourniture de droits d’accès à une base de données sur les entreprises ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -un léger retard dans la facturation de certaines dépenses de fonctionnement courant, qui explique la moindre consommation de 0,09 M€ en CP sur cette OB pour un niveau d’engagement conforme à la programmation ; - un report de charges lié aux engagements 2015, qui justifie de la surconsommation en CP de 0,07 M€ sur les dépenses de soutien courant des structures ; - l’augmentation des coûts de maintenance des chiffreurs et l’évolution de l’application SOPHIA (synergie pour l’optimisation des procédures d’habilitations des industries et de l’administration), notamment de la prise en charge des processus d’habilitation et de protection des contrats, qui explique l’évolution des dépenses de soutien des matériels communs, supérieures de 0,14 M€ en AE et de 0,11 M€ en CP à la LFI ; - un écart entre prévision et consommation de 0,05 M€ en AE et - 0,01 M€ en CP correspondant au rattrapage en 2016 des formations prévues en 2015 et que le personnel de la DRSD n’avait pu suivre en raison des tensions sur l’activité (missions) engendrées par la situation sécuritaire de 2015.
 
@@ -1726,7 +1678,6 @@ La consommation en AE est conforme à la LFI. La surconsommation en CP de 0,30 M
 La loi n° 2015 – 912 du 24 juillet 2015 relative au renseignement renforce les missions des services de renseignement et les autorise à acquérir et à employer des équipements nouveaux.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 55 -->
 
 Les dépenses de cette OB, annoncées dans le PAP, se décomposent en quatre opérations principales :
 
@@ -1775,7 +1726,6 @@ L’écart entre la consommation et la prévision LFI (+ 0,07 M€) s’explique
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1832,7 +1782,6 @@ L’écart entre la consommation et la prévision LFI (+ 0,07 M€) s’explique
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 57 -->
 
 #### SOUS-ACTION N° 07-01 Analyse stratégique
 
@@ -1868,7 +1817,6 @@ Pour l’année 2016, 7 observatoires, 27 études de prospective stratégique, 4
 La DGRIS pilote et met en œuvre le programme personnalités d’avenir défense (PAD). Ce programme a pour ambition de sensibiliser de futures élites étrangères aux positions françaises en matière de sécurité et de défense et de contribuer ainsi à la constitution et l’entretien d’un réseau d’influence sur le long terme.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La consommation des AE et des CP sur ces actions correspond au renouvellement de la convention pluriannuelle liant l’administration avec l’économat des armées à l’été 2016. L’économat des armées, prestataire de services pour la DGRIS, assure en effet la logistique d’accueil des personnalités invitées dans le cadre de ce programme.
 
@@ -1902,7 +1850,6 @@ Des mouvements internes au programme ont ainsi modifié la ressource ouverte en 
 La consommation des AE présente une légère sous-consommation liée à l’annulation d’une EOTO inscrite dans la programmation 2016 (- 0,1 M€). Par ailleurs, l’imputation erronée de l’EOTO PEPITO/MICADO, engagée à tort en fin d’année sur l’OS PPA/OB étude transverse, alors qu’elle aurait dû l’être sur cette OB, masque un dépassement de la programmation des études de dissuasion à hauteur de 1,5 M€ imputable au glissement d’une partie du plan de charge 2015 (six EOTO) sur l’exercice 2016. La surconsommation des CP (0,5 M€) est due à l’importance des engagements 2014 et 2015 et à leur impact sur les paiements de l’annuité 2016.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 59 -->
 
 #### OPÉRATION STRATÉGIQUE : PROSPECTIVE ET PREPARATION DE L’AVENIR (PPA)
 
@@ -1944,7 +1891,6 @@ La sous-consommation de CP (- 1,8 M€) s’explique principalement par l’impo
 Le dépassement de la programmation LFI en AE (1,5 M€) résulte de l’imputation erronée d’une EOTO concernant l’opération stratégique dissuasion (PEPITO/MICADO).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La sous-consommation de CP (- 0,6 M€) s’explique par l’engagement tardif (décembre 2016) de deux EOTO.
 
@@ -1981,7 +1927,6 @@ Par ailleurs, une attribution de produit de 0,03 M€ en AE et CP est venue abon
 Les études amont relevant de cette opération stratégique répondent aux priorités identifiées hors « dissuasion »
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 61 -->
 
 <!-- tableau id=p061-t114 pages=61 -->
 | Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Ecart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consom-mation (3) | CP › Ecart Consommation / Prévisions (4) = (3) - (1) - (2) | Volume | Unité d’œuvre | Ratio |
@@ -2012,7 +1957,6 @@ Dans les domaines du renseignement militaire et de la surveillance, les principa
 Dans les domaines des systèmes d’information et de communication, l’avancement des études relatives à la radio haute fréquence du futur a permis d’effectuer une première démonstration d’une liaison HF apportant la connectivité, la résilience et la qualité de service des réseaux IP, sur plusieurs centaines de kilomètres. Une forme d’onde de liaison de contrôle/commande à haut débit pour drone MALE a été validée. Le lancement des travaux dans le domaine de l’environnement géophysique a été reporté. En matière de cybersécurité, les principaux résultats ont concerné les études sur la sécurisation des plateformes navales et la validation de l’architecture d’un cœur cryptographique pour chiffreur très haut débit.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### OB - « Information et renseignement espace »
 
@@ -2035,7 +1979,6 @@ Dans le domaine NRBC, le dernier démonstrateur technologique du projet PERSEIDE
 En ce qui concerne le soutien à l’innovation, vingt-sept nouveaux projets ASTRID (accompagnement spécifique des travaux de recherche et d’innovation défense) ont été lancés. Huit nouveaux projets ont été lancés au titre du dispositif ASTRID Maturation, créé en 2013, dont l’objectif est de porter les technologies issues d’ASTRID à un niveau de maturité plus élevé en lien avec des PME. En matière de formation par la recherche, cent vingt-quatre nouvelles thèses ont été lancées en 2016, dont cinq en coopération avec le Royaume-Uni, ainsi que six stages de recherche postdoctoraux ou de chercheurs confirmés.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 63 -->
 
 Les crédits consacrés au dispositif RAPID - régime d’appui aux PME pour l’innovation duale – ont été de 50 M€, comme en 2015, conformément aux dispositions du pacte défense PME. Ainsi, 64 nouveaux projets innovants ont pu être lancés en 2016. Les pôles de compétitivité ont été soutenus conformément aux prévisions.
 
@@ -2070,7 +2013,6 @@ Les principales études menées en 2016 ont porté sur :
 -la préparation du programme de sous-marin nucléaire lanceur d’engins de troisième génération ; - la poursuite de la maturation des technologies pour les évolutions du missile M51 ; - la préparation du renouvellement de la composante aéroportée et des évolutions de ses moyens de communication.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### SOUS-ACTION N° 07-04 Gestion des moyens et subventions
 
@@ -2102,7 +2044,6 @@ Cette OB présente une surconsommation de 18,1 M€ en AE et en CP (+ 7 %). Cet 
 -+ 15 M€ en AE et en CP pour financer les travaux urgents relatifs au renforcement de la soufflerie S1MA à Modane-Avrieux (Savoie) mise en œuvre par l’ONERA ; - + 3,1 M€ en AE et en CP pour l’École polytechnique correspondant, d’une part, à un complément de SCSP de 2,7 M€ pour assurer le financement le plan stratégique de l’École (suite du rapport Attali) et d’autre part à un second complément de SCSP de 0,4 M€, répondant à une décision arrêtée en réunion interministérielle sur l’aménagement de la zone d’aménagement concerté (ZAC) du quartier de l’École polytechnique. Par ailleurs, les crédits correspondant à un transfert de 0,01 M€ en AE et CP, en provenance du programme 148 « Fonction publique » et destiné à assurer le financement de l’apprentissage dans la fonction publique de l’État a été versé à l’École polytechnique.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 65 -->
 
 #### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -2143,7 +2084,6 @@ Par ailleurs, la DGRIS a bénéficié de rétablissements de crédits qui ont ac
 Les crédits de l’OS « Activités opérationnelles » (AOP) couvrent les dépenses de déplacements du personnel affecté dans les missions de défense près les ambassades et des renforts ponctuels dont ces dernières peuvent bénéficier ainsi que celles des effectifs de la DGRIS dans l’ensemble de ses missions de représentation, d’études et de coordination à l’étranger.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p066-t140 pages=66 -->
 - **Titre** : Autorisations d’engagements et crédits de paiement année 2016 (en €)
@@ -2180,7 +2120,6 @@ La consommation sur l’OS FAS est globalement conforme à la programmation, cet
 -une sous-consommation de - 0,22 M€ en AE et en CP (- 48 %) sur l’OB « Mobilité des personnels » correspondant aux frais de mutation des attachés de défense armement affectés en PPE, et dont le maintien en poste en 2016 a été rendu nécessaire par la maturation des contrats à l’export sur certaines zones stratégiques ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 67 -->
 
 -une augmentation des dépenses de « communication et de relations publiques » de + 0,03 M€ en AE (+ 12 %) et + 0,06 M€ en CP (+ 25 %), cette activité couvrant une partie des dépenses protocolaires déployées par la DGRIS dans le cadre de l’accueil de délégations étrangères et de l’organisation des dialogues bilatéraux et multilatéraux avec nos partenaires (dialogues stratégiques). À ce titre, l’importance relative des dépenses 2016 est liée à l’activité d’accueil et de représentation déployée et au règlement de certaines manifestations organisées en 2015.
 
@@ -2214,7 +2153,6 @@ Les crédits de cette OB financent les actions de coopération bilatérales et m
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p068-t150 pages=68 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2262,7 +2200,6 @@ Les crédits de cette OB financent les actions de coopération bilatérales et m
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 69 -->
 
 ## OPÉRATEURS
 
@@ -2299,7 +2236,6 @@ Une erreur d’imputation en catégorie 32 en AE et en CP relative à l’activi
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 #### CONSOLIDATION DES EMPLOIS
 
@@ -2341,7 +2277,6 @@ Schéma d’emplois 2016 en ETP
 Pour les écoles, la sous-exécution sous plafond d’emplois se justifie principalement par les décalages entre les départs effectifs des personnels et la réalisation des recrutements inscrits au plan d’emploi 2016 (ENSTA Paris Tech et École polytechnique principalement). Pour l’ONERA, le total des emplois, en retrait par rapport à la prévision, s’est adapté au niveau de l’activité contractuelle. De manière générale, l’augmentation des effectifs hors plafond est liée au dynamisme des activités des opérateurs principalement dans le domaine de la recherche à travers des contrats pluriannuels.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 71 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2373,7 +2308,6 @@ L’année 2016 a également été marquée par la signature par le ministre de 
 La réserve de précaution ayant été entièrement levée sur les écoles du programme 144 en fin d’année, le montant de la subvention pour charges de service public (SCSP) et de la dotation en fonds propres versées à l’ENSTA Bretagne est conforme à celui prévu en LFI 2016. L’ENSTA Bretagne a bénéficié en 2016 d’une dotation en fonds propres (T7) de 0,3 M€, au titre du financement de travaux de raccordement de l’école au réseau de chaleur de la métropole brestoise. Par ailleurs, l’écart entre la loi de finances initiale (LFI) et la réalisation 2016 résulte notamment d’une erreur d’imputation : 1,5 M€ en AE destinés à financer des études amont relatives à la cyberdéfense ont été versés à l’ENSTA Bretagne en catégorie 32 (SCSP), par erreur, alors qu’ils auraient dû être versés en catégorie 31.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 #### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -2416,7 +2350,6 @@ L’ENSTA Bretagne achève l’année 2016 avec un résultat net comptable bén�
 Les dépenses d’investissement sont en baisse par rapport aux prévisions de 2,2 M€ à la suite des retards dans la réalisation des travaux de la tranche 2016 du CPER (1,65 M€) et de l’extension des bâtiments. Sur les 1,65 M€ d’engagements prévus au titre du CPER, 0,55 M€ ont été notifiés en 2016 pour 0,1 M€ de paiements. Parallèlement, les ressources d’investissement sont principalement la capacité d’autofinancement, la subvention par le ministère pour le rattachement au réseau de chaleur de Brest de 0,30 M€ perçue en 2016 pour des travaux prévus à l’été 2017 et des versements du CPER de 0,12 M€. Le versement des 0,5 M€ de la DGA au titre du projet CPER Cyber Sécurité et défense des systèmes d’informations a été décalé en 2017. Ceci explique l’augmentation temporaire de la trésorerie et du fonds de roulement de l’établissement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 73 -->
 
 #### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2481,7 +2414,6 @@ En comptabilité budgétaire, l’exercice 2016 a constitué pour l’ENSTA Bret
 Le total des dépenses s’est élevé à 19,73 M€ en CP en exécution contre 21,86 M€ de prévision en budget initial. Les dépenses de personnel, qui constituent 68 % du budget, ont été globalement maîtrisées en dépit des augmentations liées au point d’indice fonction publique au 1er juillet 2016. Les dépenses de fonctionnement ont également été maîtrisées (5,5 M€ de CP contre 5,9 M€ de CP en BI). Les dépenses d’investissement ont été fortement sous-exécutées avec seulement 0,78 M€ de CP consommés pour 2,55 M€ budgétées en raison du décalage de plusieurs marchés sur l’année 2017. Les recettes ont légèrement augmenté entre le BI et l’exécution principalement en raison de la levée de réserve de précaution sur la SCSP et d’une légère augmentation des autres financements publics.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p074-t226 pages=74 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2533,7 +2465,6 @@ Le solde budgétaire de l’ENSTA Bretagne s’établit à 1,9 M€ au titre de 
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 75 -->
 
 Le niveau des emplois sous plafond de l’ENSTA Bretagne en 2016 est de 166 ETPT. Les effectifs hors plafond se justifient par les recrutements en CDD liés aux contrats de recherche. Ils sont globalement stables par rapport à l’année 2015 et à la prévision initiale.
 
@@ -2550,7 +2481,6 @@ Par ailleurs, l’ENSTA ParisTech s’est rapprochée de l’École polytechniqu
 La gestion 2016 de l’ENSTA ParisTech est caractérisée à la fois par une maîtrise de ses charges (personnel et fonctionnement courant) et par le développement de ses ressources propres.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p076-t157 pages=76 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2608,7 +2538,6 @@ L’écart de 10 000 € entre la loi de finances initiale (LFI) et la réalisat
 L’ENSTA achève l’année 2016 avec un résultat net comptable bénéficiaire de 460 K€, soit une meilleure situation financière que la prévision initiale (- 2,55 M€) qui s’explique essentiellement par une sous-exécution des charges de fonctionnement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 77 -->
 
 En fonctionnement, les produits s’élèvent à 25,5 M€, soit1 M€ de plus que le montant prévu dans le budget initial 2016. La variation des recettes s’explique par le versement complémentaire lié à la levée de la réserve de précaution sur la subvention pour charges de service public, ainsi que par les variations liées aux ressources propres et aux contrats de recherche. Les ressources propres s’élèvent à 2,40 M€ en 2016, et elles se décomposent notamment en droits de scolarité d’un montant de 950 K€ (+ 8 % par rapport à 2015), de 620 K€ de redevances constatées au titre des charges des logements (+ 16 % par rapport à 2015) et de la taxe d’apprentissage pour 330 K€ (+ 9 % par rapport à 2015). Elles sont en légère hausse par rapport au budget initial 2016 (2,3 M€).
 
@@ -2650,7 +2579,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p078-t125 pages=78 -->
 - **Unité** : (en milliers d’euros)
@@ -2712,7 +2640,6 @@ L’absence de données budgétaires votées en CA ne permet pas de compléter l
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 79 -->
 
 <!-- tableau id=p079-t148 pages=79 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2743,7 +2670,6 @@ Cette année a également été marquée par la signature par le ministre de la 
 L’ISAE poursuit une démarche de partenariat stratégique avec l’Office national d’études et de recherches aérospatiales (ONERA).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p080-t157 pages=80 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2783,7 +2709,6 @@ La réserve de précaution ayant été entièrement levée en fin d’année, le
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 81 -->
 
 <!-- tableau id=p081-t130 pages=81 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2838,7 +2763,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 En l’absence de système d’information permettant de retracer l’exécution budgétaire, les données figurant dans ce tableau sont issues d’éléments déclaratifs de l’établissement.
 
@@ -2888,7 +2812,6 @@ Le total des dépenses s’est élevé à 54,522 M€ en CP en exécution contre
 Les recettes ont fortement diminué entre le budget initial et l’exécution principalement en raison d’une baisse des recettes propres et des autres financements publics fléchés.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 83 -->
 
 <!-- tableau id=p083-t150 pages=83 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2940,7 +2863,6 @@ Les recettes ont fortement diminué entre le budget initial et l’exécution pr
 Le niveau des emplois sous plafond de l’ISAE en 2016 est de 401 ETPT. L’écart entre la loi de finances initiale (LFI) et la réalisation 2016 correspond au report de plusieurs recrutements sur le début de l’année 2017 ; le plan d’emplois n’a pu être totalement réalisé compte tenu des délais d’instruction de quelques dossiers et du volume des mouvements opérés en 2016 (32 départs et 47 recrutements effectués). Les valeurs affichées en fin d’année ne rendent pas compte de la forte hausse des postes hors plafond sur contrats aidés (conventions de recherche et de formation, chaires) ; la notification tardive de certaines conventions a reporté la dizaine de recrutements relatifs à ces conventions sur le début de la gestion 2017. Les ETPT hors plafond intègrent 8 postes de doctorants mis à disposition par le ministère de l’enseignement supérieur et de la recherche qui font l’objet d’une subvention spécifique.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 #### ONERA - Office national d'études et de recherches aérospatiales
 
@@ -2982,7 +2904,6 @@ Le montant de la subvention pour charges de service public versé en 2016 corres
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 85 -->
 
 <!-- tableau id=p085-t130 pages=85 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3027,7 +2948,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 En l’absence de système d’information permettant de retracer l’exécution budgétaire, les données figurant dans ce tableau sont issues d’éléments déclaratifs de l’établissement.
 
@@ -3074,7 +2994,6 @@ Les tableaux votés lors du CA ne permettent pas de retracer l’exécution budg
 Le solde budgétaire de l’ONERA s’établit à 11,5 M€ pour l’année 2016, situation financière meilleure que prévue (- 6,6 M€ au BI 2016). Cet écart entre la prévision et l’exécution 2016 s’explique par une baisse des dépenses de fonctionnement, une sous-exécution des investissements et un accroissement des prises de commandes.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 87 -->
 
 <!-- tableau id=p087-t150 pages=87 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3126,7 +3045,6 @@ Le solde budgétaire de l’ONERA s’établit à 11,5 M€ pour l’année 2016
 Le total des emplois, en retrait par rapport à la prévision, s’est adapté au niveau de l’activité contractuelle. L’évolution de l’effectif hors plafond est liée à l’augmentation des postes de doctorants cofinancés et à celui des apprentis.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 #### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -3165,7 +3083,6 @@ L’année 2016 s’est caractérisée par la mise en place des premières mesur
 En 2016, Polytechnique s’est engagée dans des actions de coopération avec des établissements français et étrangers d’enseignement ou de recherche, notamment avec la participation à la communauté d’universités et d’établissements (COMUE) « Université Paris-Saclay » et son rapprochement avec l’ENSTA ParisTech (décret d’association du 19 janvier 2016).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 89 -->
 
 L’année 2016 a été marquée par la signature le 14 décembre 2016 par le ministre de la défense d’un nouveau contrat d’objectifs et de performance (COP) pour la période 2017 – 2021. Ce COP décline en termes stratégiques les principales orientations de la lettre de mission du ministre de la défense du 15 décembre 2015, ainsi que les préconisations du haut comité pour l’évaluation de la recherche et de l’enseignement supérieur (rapport HCERES du 4 mai 2016). Les objectifs du COP visent à renforcer le lien avec la Nation en formant des ingénieurs d’excellence pour la Nation, d’attirer les meilleurs étudiants français et internationaux, de leur offrir une formation reconnue internationalement pour son excellence et d’établir un équilibre financier pérenne en développant les ressources propres.
 
@@ -3197,7 +3114,6 @@ L’écart entre la loi de finances initiale (LFI) et la réalisation 2016 (+ 3,
 Par ailleurs, l’écart entre le tableau de financement de l’État et la subvention de l’État inscrite au compte financier 2016 est dû au fait que la participation du programme 150, fléchée vers les rémunérations des doctorants, est imputée par erreur dans la catégorie des « autres subventions ».
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 #### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -3246,7 +3162,6 @@ Les charges diminuent également pour s’établir à 123,7 M€ en 2016 (129,3 
 Les dépenses d’investissement diminuent de 12 M€ par rapport au budget initial, atteignant 10,66 M€. Cette baisse résulte exclusivement des évolutions du calendrier opérationnel des opérations immobilières sur financement fléché (halle multisports, bâtiment d’enseignement mutualisé, installation pour le site instrumental de recherche par télé détection atmosphérique - SIRTA) et de la diminution des investissements courants (informatique, laboratoires). Les principaux investissements finalisés en 2016 concernent l’amélioration du logiciel de paye (META 4), le changement d’une partie du parc automobile, l’achat de matériels informatiques et mobiliers de bureaux à la suite de l’installation des nouveaux laboratoires, les travaux d’entretien de réaménagement des locaux et l’amélioration des conditions de vie sur le campus. Parmi ces dépenses, de nombreux projets correspondent à des investissements fléchés au titre des projets du bâtiment d’enseignement mutualisé, du bâtiment du bachelor, de la halle multisport, du SIRTA, des chaires et des conventions.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 91 -->
 
 La partie immobilière pour le bâtiment de logement du cycle bachelor, d’un montant de 30,2 M€ est financée par le programme 212 « Soutien de la politique de la défense » par le biais d’une dotation en fonds propres. À ce titre, le ministère de la défense a versé une dotation en fonds propres d’un montant de 2,4 M€ en 2016. Au 31 décembre 2016, aucune dépense d’investissement sur ce projet n’a été engagée.
 
@@ -3289,7 +3204,6 @@ En l’absence de système d’information permettant de retracer l’exécution
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p092-t125 pages=92 -->
 - **Unité** : (en milliers d’euros)
@@ -3351,7 +3265,6 @@ L'exécution budgétaire n'a pas pu être votée en CA.
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 93 -->
 
 <!-- tableau id=p093-t148 pages=93 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3372,7 +3285,6 @@ Le niveau des emplois de l’École polytechnique en 2016 s’établit à 2 783 
 L’écart entre la réalisation et la prévision en 2016 s’explique par la montée en puissance des nouveaux programmes d’enseignement et l’augmentation progressive du nombre d’élèves polytechniciens.
 
 <!-- p. 95 -->
-<!-- entete-page: PROGRAMME 178 -->
 
 # Préparation et emploi des forces
 
@@ -3388,7 +3300,6 @@ L’écart entre la réalisation et la prévision en 2016 s’explique par la mo
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3411,7 +3322,6 @@ Honorer les contrats opérationnels Les armées, directions et services ont parf
 Améliorer la qualité de la préparation opérationnelle Le niveau de réalisation des activités et de l’entraînement des armées reste trop bas. Il est tout juste suffisant pour un emploi adapté aux théâtres du moment. Il présente de multiples disparités suivant les flottes d’aéronefs et les forces considérées. La moindre activité de préparation opérationnelle menace la capacité d’entrée en premier des armées (supériorité aérienne, opérations aéroportées et amphibies…) ainsi que la préservation de certains savoir-faire nécessaires aux opérations en cours (combat interarmes, frappes de précision, ravitaillement en vol, opérations spéciales, aéro-transport tactique sous jumelles de vision nocturne...). La remontée vers les standards définis ainsi que les cibles LPM constituent un facteur clés de succès pour préparer nos forces aux hypothèses d’engagements les plus durs. La fin de la remontée en puissance de la force opérationnelle terrestre à 77 000 hommes devrait redonner des marges de manœuvre permettant une reprise progressive de l’activité de préparation opérationnelle interarmes en 2017.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Préparation et emploi des forces Programme n° 178 97 -->
 
 Dans le domaine aéronautique, la régénération organique ainsi que la capacité à durer restent fortement perturbées en raison de l’engagement des pilotes expérimentés, du manque de formateurs en métropole, d’une disponibilité technique opérationnelle insuffisante et du manque d’équipements de mission. La contribution au soutien aux exportations de défense doit également être prise en compte.
 
@@ -3430,7 +3340,6 @@ Consolider les systèmes d’information Les systèmes d’information opératio
 Poursuivre la rationalisation des soutiens sans fragiliser l’efficacité opérationnelle La réorganisation des soutiens interarmées s’est poursuivie en 2016. Elle se traduit principalement par la poursuite de l’organisation de chaque service de soutien dans une logique de « bout en bout », du niveau central au niveau local. Ces réformes en cours sont déterminantes pour assurer la cohérence opérationnelle et organique du modèle d’armée. L’année 2016 a vu la poursuite de l’élaboration des contrats de service nationaux conclus entre les armées et les services de soutien. Ces contrats constituent la norme en matière de soutien tout en préservant la priorité à la satisfaction des besoins opérationnels.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3465,7 +3374,6 @@ Poursuivre la rationalisation des soutiens sans fragiliser l’efficacité opér
 #### INDICATEUR 6.2 Coût de la fonction maintien en condition opérationnelle par milieu
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 99 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3499,7 +3407,6 @@ Satisfaction du besoin de renseignement d’intérêt militaire : Le taux de sat
 La réactivité moyenne de satisfaction des demandes de renseignement s’est maintenue malgré l’augmentation des demandes traitées de plus de 23 % par rapport à l’année 2015. La qualité des productions renseignement atteint un taux de satisfaction de 98,5 %.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### OBJECTIF N° 2
 
@@ -3539,7 +3446,6 @@ Forces pré-positionnées engagées en opérations dans un délai inférieur à 
 Formation des forces étrangères par les forces pré-positionnées : En 2016, les forces pré-positionnées en Afrique et aux Émirats arabes unis ont formé près de 20 000 militaires étrangers conformément aux ambitions arrêtées au sommet de l’Élysée de décembre 2013. L’ensemble des bataillons africains francophones ainsi que les bataillons ougandais ont été engagés au sein d’opérations de maintien de la paix sur le continent africain (MINUSMA, MISCA puis MINUSCA, AMISOM, ONUCI). L’engagement de troupes françaises aux côtés de forces africaines au Mali, au Niger, au Tchad, au Cameroun et en République centrafricaine a également entraîné une augmentation significative du nombre de contacts et d’actions bilatérales avec les partenaires africains sur le terrain, accroissant ainsi l’interopérabilité entre tous les contingents.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 101 -->
 
 #### OBJECTIF N° 3
 
@@ -3589,7 +3495,6 @@ Ceux-ci prévoient des forces qualifiées et suffisantes, à la fois pour tenir 
 Pour la DIRISI, l’engagement maximal prévu se traduit par une disponibilité des SIC opérationnels opérés par cette direction, dont la composante majeure est SOCRATE (poids de 60%).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 En complément, les deux derniers sous-indicateurs mesurent les résultats pratiques :
 
@@ -3614,7 +3519,6 @@ Armée de l’air : Le niveau de réalisation des contrats, qui correspond au ta
 SSA : Ce taux composite atteint 93 % pour 2016. Le taux de disponibilité des centres de traitement des blessés radio-contaminés (CTBRC) est inférieur à 100% (2 sur 3) car le centre de l’hôpital d’instruction des armées (HIA) Sainte-Anne à Toulon nécessite des travaux qui sont prévus en 2018. Dans l’attente, une organisation spécifique a été mise en œuvre pour que l’HIA Sainte-Anne reste en mesure d’accueillir des blessés radiocontaminés. Les laboratoires de sécurité biologiques de niveau 3 et les modules de décontamination pré-hospitalière sont tous opérationnels en 2016.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 103 -->
 
 SEA : Le taux de satisfaction du contrat protection (88 %) est inférieur de 3 points aux prévisions initiales. Cet écart s’explique par des difficultés du service à régénérer une partie des équipements déployés dans les opérations extérieures. Par voie de conséquence, cette difficulté limite la capacité du SEA à assurer le soutien pétrolier des bases aériennes et des ports en métropole.
 
@@ -3652,7 +3556,6 @@ Engagement maximal prévu dans le cadre d’une opération de coercition :
 -armée de terre : deux brigades interarmes représentant environ 15 000 hommes des forces terrestres ; - marine : le porte-avions et groupe aérien embarqué, 2 bâtiments de projection et de commandement (BPC), un noyau-clé d’accompagnement à base de frégates, un sous-marin nucléaire d’attaque (SNA) et des avions de patrouille maritime ; - armée de l’air : 45 avions de chasse (aéronautique navale incluse) ; - les moyens de commandement, de renseignement et de logistique de l’opération. De plus, cette hypothèse prévoit le maintien d’une capacité résiduelle d’engagement d’urgence, une posture de protection renforcée sur le territoire national et la ré-articulation des opérations en cours.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 L’engagement maximal prévu se traduit également :
 
@@ -3700,7 +3603,6 @@ Pour mémoire, les anciens référentiels étaient les suivants :
 - Air : chasse / transport / soutien / hélicoptères.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 105 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3723,7 +3625,6 @@ SEA : La capacité du SEA à intervenir dans une situation mettant en jeu la sé
 DIRISI : L’objectif annuel a été atteint nonobstant les incidents intervenus ponctuellement au 2 e semestre 2016 sur les systèmes d’information et de communication internationaux (UE OPS WAN, FrOpS) non redondés et sur les systèmes d’information opérationnels de la DIRISI (INTRACED, RIFAN 1 & 2). La migration majeure de version de l’INTRACED, opération lourde et longue réalisée en 2016, a ainsi occasionné plusieurs pannes, aggravées par l’absence de fédérateur INTRACED/FrOpS de secours. Une redondance de l’INTRACED avec une dévolution à Rennes permettra de minimiser la durée de telles pannes.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### Indicateur 4.2 :
 
@@ -3744,7 +3645,6 @@ SEA : La capacité du SEA à réaliser les contrats opérationnels permettant de
 DIRISI : Pour la capacité de la DIRISI à réaliser les contrats opérationnels permettant de gérer les crises, l’objectif annuel est atteint (99 %) malgré les incidents intervenus ponctuellement sur les systèmes d’information et de communication internationaux et sur les systèmes d’information opérationnels de la DIRISI (en particulier, pannes sur l’INTRACED liées à la migration majeure de version) au 2e semestre 2016.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 107 -->
 
 #### OBJECTIF N° 5
 
@@ -3806,7 +3706,6 @@ Source des données : Les données chiffrées proviennent des états-majors d'ar
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -3833,7 +3732,6 @@ Source des données : Les données proviennent de l'armée de terre, de la marin
 Armée de terre : Activité terrestre Bien que toujours insuffisant, le nombre de journées de préparation opérationnelle (JPO) a augmenté de 12 % en 2016 passant de 64 à 72 en un an. Cette activité correspond à 80 % de la norme LPM (90 JPO).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 109 -->
 
 Le maintien d’un fort engagement sur le territoire national, en raison notamment d’un pic à 10 000 hommes à l’été 2016, et les renoncements opérés sur certaines missions de courte durée n’ont pas permis la réalisation de l’ensemble des activités de préparation opérationnelle initialement programmées. Néanmoins, avec l’arrivée dans les unités des militaires recrutés dans le cadre de la FOT 77 000 et sous réserve d’un engagement stabilisé sur le territoire national, une nette relance de la préparation opérationnelle, tant métier (POM) qu’interarmes (POIA), devrait s’opérer à partir du premier semestre 2017. Il serait ainsi possible de retrouver, à l’horizon 2018, un niveau de préparation opérationnelle acceptable.
 
@@ -3852,7 +3750,6 @@ L'activité moyenne des pilotes d’hélicoptère est de 224 HdV, légèrement s
 Armée de l’air : Portée par un très fort engagement opérationnel (29 % des heures de vol sont réalisées en opérations), l’activité aérienne moyenne des pilotes de chasse est légèrement supérieure aux prévisions (+ 4 HdV soit + 3 %) et représente 91 % de la norme LPM (180 HdV). Pour les équipages d’hélicoptères, des difficultés logistiques et de maintien en condition opérationnelle n’ont pas permis d’atteindre les prévisions initiales (177 HdV). Le déficit s’élève à 13 HdV (8 %) par pilote par rapport à ces prévisions et à 36 HdV (18 %) par rapport à la norme LPM (200 HdV). De même, les équipages de transport ne parviennent pas à réaliser l’activité prévue : - 48 HdV soit - 30 % par pilote. Cette activité correspond à 55 % de la norme LPM (400 HdV). Non seulement la remontée d’activité initialement prévue (+ 12 %) n’a pas pu être réalisée mais l’activité moyenne de cette population est même en forte régression par rapport à l’année précédente (- 12 %). La faible disponibilité des flottes vieillissantes n’est toujours pas compensée par la montée en puissance des nouveaux appareils (A400M) qui souffrent d’un manque de maturité technique.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Un plan d’urgence visant à améliorer la disponibilité des hélicoptères et des avions de transport tactique devrait permettre d’inverser la tendance en 2017. Une grande partie des heures de vol étant réalisée en opérations (40 % pour les Mirage 2000D, 27 % pour le transport, 46 % pour la flotte Caracal), les équipages les plus expérimentés réalisent une activité aérienne bien supérieure à la moyenne alors que celle des équipages en formation leur permet juste d’acquérir les fondamentaux. La progression de ces jeunes pilotes est allongée et leur préparation opérationnelle freinée entraînant un déficit de pilotes opérationnels.
 
@@ -3867,7 +3764,6 @@ Armée de terre : Matériels terrestres L’année 2016 est demeurée exigeante 
 Matériels aériens La disponibilité des parcs d’hélicoptères reste très contrastée et globalement insuffisante. Sous l’effet de la mise en œuvre du plan d’action hélicoptères du ministère, des progrès sont constatés. Toutefois, face à la saturation persistante des capacités industrielles étatiques et privées, l’amélioration de la performance du soutien industriel reste l’enjeu déterminant pour permettre la réalisation de l’activité aérienne dans les années futures. HM : la fragilité de la situation perdure et la prévision actualisée de 49 % de disponibilité n’a pas été atteinte. Celle-ci est stable à 42 % comme en 2015. HRA : bien qu’insatisfaisante, la disponibilité de cette famille de parcs atteint 59 % (comme en 2015) du besoin opérationnel. Elle demeure aussi fortement pénalisée par le déficit de capacité industrielle.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 111 -->
 
 Marine : Matériel naval La disponibilité opérationnelle du porte-avions (95 %) est légèrement supérieure (+ 2 %) à la prévision actualisée du PAP 2017 (93 %), en raison de la prolongation de son déploiement opérationnel en fin d’année 2016. Malgré l’âge des matériels, la disponibilité opérationnelle des sous-marins nucléaires d’attaque (89 %) s’est sensiblement améliorée en 2016 (+ 22 %) et dépasse la prévision actualisée (+ 5 %) en particulier grâce au marché de maintien en condition opérationnelle notifié en 2015 pour six ans. La disponibilité opérationnelle de l’agrégat « autres bâtiments de la marine » (76 %), bien que légèrement supérieure à la prévision initiale (74 %), a été marquée par de nombreux problèmes de disponibilité des chasseurs de mines tripartites (CMT) et des bâtiments de commandement et de ravitaillement (BCR), compensée par la bonne disponibilité des frégates de surveillance, des bâtiments de souveraineté et des bâtiments de projection et de commandement (BPC). La disponibilité des frégates (51 %) est inférieure à la prévision actualisée (62 %) en raison d’aléas techniques affectant les frégates d’ancienne génération et qui est la conséquence d’un emploi opérationnel intensif.
 
@@ -3882,7 +3778,6 @@ Bénéficiant des améliorations issues des plans de rééquipement des flottes 
 La disponibilité des avions à usage gouvernemental est légèrement supérieure aux prévisions (104 % contre 100 %).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### OBJECTIF N° 6
 
@@ -3929,7 +3824,6 @@ L’indicateur de coût du maintien en condition opérationnelle (MCO) est déso
 MCO terrestre : Les données financières sont constituées des charges directes de la fonction MCO terrestre sur le P178. Les données relatives aux personnels sont issues des outils de description des organisations du ministère de la défense (définition du périmètre), ainsi que des systèmes d’information de gestion des ressources humaines - SIRH - (effectifs en organisation). Leur valorisation s’effectue sur la base de coûts standards (mémento des coûts moyens de la direction des affaires financières – mémento DAF). Les données relatives aux activités techniques et opérationnelles correspondent au poste de dépenses « Entretien Programmé des Matériels du domaine terrestre » et aux charges de fonctionnement en lien avec le matériel terrestre rattachés au programme 178. Enfin, la valeur du dénominateur correspond au nombre d’équipements nécessaires à l'engagement opérationnel calculé sur la base de la « quantité théorique totale » (DUO) de matériels inscrits au référentiel opérationnel commun par jours de préparation opérationnelle (données fournies par l’armée de terre). Le traitement est exécuté à partir des restitutions de CHORUS directement déversées sur les services bénéficiaires relevant de la fonction MCO terrestre.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 113 -->
 
 MCO naval : Indicateur calculé à partir de trois données sources :
 
@@ -3954,7 +3848,6 @@ Activité aéroterrestre Bien qu’encore inférieur aux objectifs, le niveau d�
 Marine : Activité bâtiments de surface L’activité est à peu près stable par rapport à 2015. Elle correspond à 92 % de la norme LPM (100 JdM) pour l’ensemble des bâtiments de surface et à 97 % pour les bâtiments supérieurs à 1 000 t.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 On peut noter un dépassement de 7 % de la prévision actualisée du PAP 2017 (100 JdM) pour les bâtiments supérieurs à 1 000 t, lié au prolongement du déploiement du groupe aéronaval (107 JdM) en Méditerranée orientale.
 
@@ -3973,7 +3866,6 @@ Armée de l’air : Portée par un très fort engagement opérationnel (29 % des
 Armée de terre : Matériels terrestres L’année 2016 est demeurée exigeante pour le maintien en condition opérationnelle du matériel terrestre, tant en opérations extérieures que sur le territoire national, dans un contexte marqué par le maintien de l’engagement de maintenanciers sur l’opération Sentinelle. Les conditions d’emploi et la forte utilisation des équipements engagés, notamment dans le cadre de l’opération Barkhane continuent d’éroder fortement les équipements de l’armée de terre, nécessitant une relève annuelle de 25 % des matériels pour garantir une bonne disponibilité sur les théâtres et un temps de régénération en métropole. Depuis l’été 2016, la nouvelle organisation de la maintenance (MCO-T 2025) repose sur un commandement de la maintenance des forces en charge du niveau de soutien opérationnel et un service de la maintenance industrielle terrestre en charge de la maintenance industrielle. Elle favorise l’établissement de partenariats avec l’industrie privée.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 115 -->
 
 Dans ce contexte :
 
@@ -3992,7 +3884,6 @@ MCO aéronautique : Pour le MCO aéronautique, le coût à l’heure de vol (12 
 - la modernisation des flottes d’aéronefs qui conduit automatiquement à une augmentation du coût moyen de l’heure de vol car cet indicateur mêle des aéronefs au MCO onéreux (avions modernes type Rafale ou complexes type AWACS en particulier) et d’autres au MCO très bon marché (avions école, planeurs…) sans pondération.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4068,12 +3959,10 @@ MCO aéronautique : Pour le MCO aéronautique, le coût à l’heure de vol (12 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 117 -->
 
 Consommations sur le titre 4 : -46
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p118-t256 pages=118-119 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -4145,10 +4034,8 @@ Consommations sur le titre 4 : -46
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 119 -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4220,12 +4107,10 @@ Consommations sur le titre 4 : -46
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 121 -->
 
 Consommations sur le titre 4 : 46
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p122-t256 pages=122-123 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -4295,10 +4180,8 @@ Consommations sur le titre 4 : 46
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 123 -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p124-t237 pages=124 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4328,7 +4211,6 @@ Consommations sur le titre 4 : 46
 (*) y.c. FDC et ADP
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 125 -->
 
 <!-- tableau id=p125-t237 pages=125 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4341,7 +4223,6 @@ Consommations sur le titre 4 : 46
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4390,7 +4271,6 @@ Consommations sur le titre 4 : 46
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 127 -->
 
 <!-- tableau id=p127-t164 pages=127 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -4449,7 +4329,6 @@ Consommations sur le titre 4 : 46
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p128-t233 pages=128 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4460,7 +4339,6 @@ Consommations sur le titre 4 : 46
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 129 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -4483,7 +4361,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4557,14 +4434,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 131 -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
 #### AUTRES COÛTS SYNTHÉTIQUES
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p132-t147 pages=132 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS AU TITRE DES EXERCICES ANTÉRIEURS À 2016 ET AU TITRE DE 2016 – PÉRIMÈTRE HORS T2
@@ -4600,7 +4475,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Les crédits complémentaires (152 M€ en AE et 85,5 M€ en CP) sont principalement liés à l’achat de munitions et l’entretien programmé des matériels terrestres. Ils ont été imputés sur l’action 1 – sous-action 10 (2 M€ en AE et en CP), l’action 2 – sous-action 7 (20 M€ en AE et 10 M€ en CP), l’action 2 – sous-action 8 (8 M€ en AE et en CP), l’action 4 – sous-action 6 (102 M€ en AE et 55 M€ en CP), l’action 3 – sous-action 1 (20 M€ en AE et 10,5 M€ en CP).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 133 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4631,7 +4505,6 @@ Le décret n°2016-1380 du 12 octobre 2016 a annulé 0,04 M€ en AE et en CP su
 Le décret n°2016-1832 du 23 décembre 2016 a annulé 0,06 M€ en AE et en CP sur attributions de produits destinés à rembourser des frais médicaux au service de santé des armées.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -4658,7 +4531,6 @@ L’augmentation de la recette de 61,2 M€ par rapport au montant inscrit au PA
 Les crédits reportés de 2015 sur 2016, soit 4,1 M€ en AE et 4,3 M€ en CP, ont été gelés le 1 er avril 2016. La réserve de précaution du programme a été levée partiellement à hauteur de 400 M€ en AE et en CP le 28 octobre 2016 pour éviter la rupture de paiement et d’engagement. Le 25 novembre 2016, 100 M€ ont été levé en AE et en CP pour couvrir les besoins liés aux opérations extérieures et intérieures. Le reliquat de la réserve de précaution (86,4 M€ en CP) a été levé le 21 décembre 2016 et le 28 décembre 2016 (238,7 M€ en AE).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 135 -->
 
 <!-- tableau id=p135-t161 pages=135 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4694,7 +4566,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -4715,7 +4586,6 @@ Un écart résiduel demeure avec les consommations nettes :
 Le montant important des restes à payer s’explique par le fait que les dépenses du programme sont constituées en grande partie d’engagements pluriannuels. Le détail des restes à payer est fourni dans la JPE par action.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 137 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4769,7 +4639,6 @@ Les crédits mis à disposition de la sous-action 10 ont permis notamment :
 - de participer à la préparation opérationnelle des armées par le biais des grands exercices interarmées ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - de déployer des systèmes d’information et de soutenir des actions de communication pour atteindre l’objectif de 40 000 réservistes en 2019.
 
@@ -4824,7 +4693,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 139 -->
 
 #### OS AOP
 
@@ -4874,7 +4742,6 @@ Les principales dépenses relevant de l’opération stratégique « Équipement
 - 82,6 M€ en AE et CP de contributions françaises aux investissements de l’OTAN qui se répartissent en une participation aux « paquets de capacités » du NATO security investment program (NSIP - programme d’inves-tissement de sécurité de l’OTAN), aux frais de fonctionnement du central Europe pipeline system (CEPS – système d’oléoducs d’Europe centrale) et une contribution à la construction du nouveau siège de l’OTAN à Bruxelles ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - 22,3 M€ en AE et 22,2 M€ en CP de dépenses relatives aux systèmes d’informations opérationnels et de com - mandement (SIOC) et à la cyberdéfense ;
 
@@ -4919,7 +4786,6 @@ Les actions de la DRM se sont plus particulièrement concentrées dans les domai
 - l’urbanisation et l’intensification des actions de modernisation des SIC (consolidation du réseau du centre de formation et d’interprétation interarmées de l’imagerie, acquisition d’équipements, de logiciels et de systèmes de stockage).
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 141 -->
 
 La dotation 2016 des crédits d’équipement a permis de poursuivre la modernisation et l’adaptation des capteurs et moyens d’analyse, notamment ceux mis en action pour les théâtres d’opération. Le contexte stratégique et tactique nécessite l’automatisation des actions de recherche et de traitement dans le but de diffuser aux armées (jusqu’au niveau des théâtres d’opération) un renseignement géolocalisé, actualisé et fusionné, tout en tenant compte de l’accroissement des exigences de sécurité et des impératifs de traitement des données de masse.
 
@@ -4960,7 +4826,6 @@ OB « activités et entraînement des forces » L’écart entre la prévision e
 OB « déplacements et transports » L’exécution budgétaire de cette OB, supérieure aux prévisions de +0,39 M€ en AE et CP, traduit un volume croissant de missions et de stages (en particulier vers l’étranger), pour assurer les échanges toujours plus nombreux avec les partenaires nationaux et internationaux. Cette activité reflète particulièrement l’implication majeure de la DRM dans le contexte opérationnel actuel.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### OPERATION STRATEGIQUE « FONCTIONNEMENT ET ACTIVITES SPECIFIQUES» (OS FAS)
 
@@ -5000,7 +4865,6 @@ Outre les activités courantes dédiées à la mise en œuvre et à la gestion d
 - d’assurer le fonctionnement général des SIC du ministère en s’appuyant sur une chaîne logistique rénovée à deux niveaux et de mesurer la qualité du service rendu, notamment au travers d’une enquête annuelle de satisfaction auprès des utilisateurs.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 143 -->
 
 #### DEPENSES DE L’AGREGAT FONCTIONNEMENT
 
@@ -5044,7 +4908,6 @@ OB « fonctionnement courant » La sous-consommation en AE et CP de cette opéra
 OB « soutien des ressources humaines » La surconsommation en AE/CP de cette opération budgétaire s’explique par la nécessité d’assurer la montée en compétence des agents de la DIRISI sur les missions prioritaires liées notamment à la sécurité (cybersécurité, administration des systèmes) et d’accompagner la mise en place de nouveaux outils nécessaires à la transformation du ministère.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -5081,7 +4944,6 @@ OB « Soutenir » La surconsommation observée sur cette OB est liée à la conj
 [^4]: 4 COBALT : combinaison optimale de la bureautique, de l’assistance aux usagers, de la logistique et de la télé administration.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 145 -->
 
 OB « Transporter » La surconsommation en AE et CP de cette OB résulte de la mise en place de crédits supplémentaires en décembre 2016 pour couvrir les besoins supplémentaires SIC des armées, directions et services, identifiés en cours de gestion. Cette ressource a été mise à disposition de la DIRISI par les différents BOP d’armées, directions et services par transfert de crédits en gestion 2016.
 
@@ -5141,7 +5003,6 @@ Cette opération stratégique permet le maintien en condition opérationnelle de
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p146-t135 pages=146 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS
@@ -5187,7 +5048,6 @@ Tout d’abord, l’année 2016 a permis de poursuivre la remontée en puissance
 Les dépenses de l’agrégat fonctionnement comprennent les OS « activité opérationnelle » (AOP) et « fonctionnement et activités spécifiques » (FAS), dont le contenu est développé ci-dessous.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 147 -->
 
 L’OS AOP regroupe l’ensemble des crédits liés à la préparation opérationnelle des forces terrestres (y compris les carburants opérationnels) au profit des organismes de commandement et des unités chargés d’assurer l’alerte et l’engagement opérationnels, de la conception à la conduite, dans un cadre national ou multinational, en métropole, outre-mer ou à l’étranger. Elle couvre en particulier les grands exercices planifiés, les activités de préparation opérationnelle interarmes (conduites dans les centres d’entraînement spécialisés), les activités de préparation opérationnelle « métier », les activités liées à la formation initiale, ainsi que les activités de mise en condition finale (MCF) avant projection sur les théâtres d’opérations extérieures.
 
@@ -5234,7 +5094,6 @@ OB « activités et entraînement des forces » Cette OB, qui contribue directem
 Si les dépenses directement liées aux opérations de préparation opérationnelle des unités terrestres sont restées stables par rapport aux prévisions initiales pour 2016, le besoin de financement de ces activités de préparation opérationnelle n’a cessé d’évoluer au rythme des changements de posture sur le territoire national et de l’augmentation progressive de la FOT. La reprise de la préparation opérationnelle interarmes (POIA) et de la préparation opérationnelle métier (POM) a ainsi été successivement repoussée, pour s’établir finalement à un niveau comparable à 2015, année qui avait vu ce type d’activité sévèrement impactée. En revanche, les activités de formation initiale des jeunes recrues dans les centres de formation initiale militaire voient le volume de journée de préparation opérationnelle
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 (JPO) augmenter sensiblement par rapport à celui de 2015 (+ 24%). Par ailleurs, la relative constance observée sur le rythme des OPEX et autres déploiements outre-mer et à l’étranger (OME) a permis de maintenir à un niveau assez stable, les activités de mise en condition finale (MCF). Il en résulte un changement de la structure des activités de préparation opérationnelle, mais un équilibre global des besoins budgétaires sur ce poste de dépenses.
 
@@ -5278,7 +5137,6 @@ OB « déplacements et transports » Cette OB regroupe les dépenses liées au f
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 149 -->
 
 Les écarts constatés sur l’OS FAS (+ 20,5 M€ en AE et + 23,8 M€ en CP) s’expliquent :
 
@@ -5309,7 +5167,6 @@ La forte hausse par rapport aux prévisions LFI s’explique exclusivement par l
 L’écart de + 18,3 M€ en CP, par rapport à la prévision LFI, s’explique par le report sur 2016 de la facturation d’une campagne de recrutement engagée fin 2015.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -5351,7 +5208,6 @@ Ces engagements complémentaires ont été atténués par :
 S’agissant des paiements, la surconsommation constatée (+49,4 M€) est liée aux dépenses générées par les OPEX (+64,4 M€), atténuées par la redotation en gestion au profit des OS AOP/FAS (-15 M€) évoquée supra.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 151 -->
 
 OB « EPM matériel terrestre »   : Cette OB regroupe les dépenses liées à l’entretien programmé de l’ensemble des matériels terrestres des forces terrestres. L’écart observé entre la programmation et l’exécuté en AE (+44,3 M€) s’explique par les engagements complémentaires générés par :
 
@@ -5395,7 +5251,6 @@ Le périmètre des équipements d’accompagnement et de cohérence (EAC) recouv
 Le montant des engagements en EAC s’est maintenu à un niveau élevé et a atteint 219,7 M€ après un niveau exceptionnellement élevé en 2015 (251,8 M€) consécutif à l’effort réalisé dans le cadre de la montée en puissance de la FOT et au déclenchement de l’opération Sentinelle qui avait nécessité des achats d’investissements.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’écart constaté en AE s’explique essentiellement par des engagements complémentaires liés aux OPEX (+15 M€) et à l’opération Sentinelle (+1,5 M€) couvertes par le décret d’avance et à l’allocation de 35 M€ d’AE pluriannuelles en gestion dans le cadre de l’acquisition de 500 VLTP NP. Ces engagements complémentaires ont été atténués en grande partie par :
 
@@ -5442,7 +5297,6 @@ Les produits des fonds de concours et attributions de produits se sont révélé
 #### SYNTHESE ACTION 2
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 153 -->
 
 <!-- tableau id=p153-t113 pages=153 -->
 | Niveau | description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) -(2) |
@@ -5503,7 +5357,6 @@ Les produits des fonds de concours et attributions de produits se sont révélé
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p154-t138 pages=154 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5541,7 +5394,6 @@ En marge de ces cinq théâtres d’opérations, les missions permanentes de la 
 L’ensemble de cette activité opérationnelle a été couvert par le budget 2016, avec un abondement  au titre des sur-coûts des OPEX de 128,7 M€.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 155 -->
 
 #### DEPENSES DE L’AGREGAT FONCTIONNEMENT
 
@@ -5594,7 +5446,6 @@ OB « activités et entraînement des forces » L’écart entre la LFI et l’e
 OB « systèmes d’information et de commandement » Cette OB intègre maintenant les dépenses de communications satellitaires et l’acquisition de matériels photogra - phiques au profit des formations de la Marine, autrefois présentes sur l’OB « activité et entraînement des forces ». L’écart entre la LFI et l’exécution est de +0,5 M€ en AE et de -0,7 M€ en CP. En fin de gestion, des marchés complémentaires de surveillance par satellite de certaines zones d’opération ont été notifiés : Trimaran pour +0,3 M€ et ASTEL lot 1 pour +0,2 M€. La sous-consommation de CP s’explique par ailleurs par un retard de facturation constaté en fin de gestion 2016.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 OB « alimentation » Cette OB regroupe uniquement les crédits dédiés à l’alimentation embarquée. L’écart observé entre la LFI et l’exécution (-10,1 M€ en AE et de -9,8 M€ en CP) est intégralement lié au rembourse-ment des denrées embarquées délivrées et préfinancées par les ELOCA (établissements logistiques du commissariat des armées) du BOP Marine vers le BOP Soutien des forces.
 
@@ -5630,7 +5481,6 @@ OB « mobilité du personnel » L’écart entre la LFI et l’exécution est de
 OB « subventions et transferts » L’écart entre la LFI et l’exécution est de +0,2 M€ en AE et CP. Il provient d’un transfert au profit du Service Commun des Cercles et Foyers, décidé par la Marine, afin de garantir la qualité de la condition de vie du personnel.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 157 -->
 
 OB « fonctionnement courant » L’écart entre la LFI et l’exécution est de -1,1  M€ en AE et de +0,9 M€ en CP. Il s’explique pour les AE, par un transfert en gestion effectué par le BOP, vers l’OB « Mobilité du personnel » (-1,1 M€) se traduisant par une contrainte supplémentaire imposée aux unités (réduction des abonnements et diminution des coûts de fonctionnement spécifique du SLM). L’écart est différent en CP du fait du report, début 2016, du paiement de dossiers relevant de la gestion précédente.
 
@@ -5688,7 +5538,6 @@ Les consommations observées sur l’OS EPM (+106,2 M€ en AE et de +93,5 M€ 
 5Formation des pilotes de chasse et de Hawkeye effectuée aux États-Unis
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 OB « Démantèlement milieu aérien » L’écart entre la LFI et l’exécution est de +0,2 M€ en AE et de -0,2 M€ en CP. Il s’explique par d’importantes difficultés rencontrées dans les phases de contractualisation. Ainsi, les marchés prévus en 2015 n’ont été passés que tardivement en 2016 et n’ont donné lieu à aucune facturation, expliquant un sur-engage - ment et l’absence de paiement.
 
@@ -5727,7 +5576,6 @@ OB « EPM munitions navales » Cette OB a bénéficié d’un abondement  au tit
 Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 159 -->
 
 <!-- tableau id=p159-t113 pages=159 -->
 | Niveau | Opérations | AEANE fin 2015 | Retrait sur affectation | Affectations AE 2016 | TOTAL | Engagements 2016 | AEANE fin 2016 |
@@ -5765,7 +5613,6 @@ Les recettes inscrites au PAP provenaient principalement de la vente du TCD SIRO
 #### SYNTHESE ACTION 3
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p160-t113 pages=160 -->
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP d PLF (2) | AE › u Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) -(1) - (2 | CP › Prévision LFI › ) (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) -(2) |
@@ -5827,7 +5674,6 @@ Les recettes inscrites au PAP provenaient principalement de la vente du TCD SIRO
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 161 -->
 
 <!-- tableau id=p161-t138 pages=161 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5859,7 +5705,6 @@ L’opération stratégique AOP regroupe les ressources dédiées au soutien dir
 L’opération stratégique FAS regroupe les ressources destinées au soutien spécifique des forces et du commandement, distinct du soutien commun et du soutien général des forces, réalisés par les bases de défense et financés par la chaîne interarmées du soutien.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Autorisations d’engagement et crédits de paiement (en €)
 
@@ -5902,7 +5747,6 @@ OB « activité et entraînement des forces » L’écart constaté entre l’ex
 OB « alimentation » Dans le cadre de la transformation de la fonction restauration, les crédits d’alimentation ont été transférés en gestion 2015, au service du commissariat aux armées (SCA). Au sein de l’action 4, cette opération budgétaire regroupe désormais les dépenses alimentaires relatives aux prestations particulières du commandement non liées aux droits individuels de restauration, ainsi que celles contribuant à l’amélioration de la condition du personnel. L’écart mineur entre l’exécution et les prévisions LFI s’explique par une meilleure maîtrise des dépenses afférentes.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 163 -->
 
 OB « déplacements et transports » La surconsommation constatée sur cette OB (+6,6 M€ en AE et +6,1 M€ en CP), par rapport à la prévision LFI, s’explique par des dépenses supplémentaires rencontrées au cours de la gestion, relevant :
 
@@ -5933,7 +5777,6 @@ OB « fonctionnement courant » Le supplément de consommation constaté sur cet
 OB « soutien des ressources humaines » L’écart entre l’exécution et les prévisions LFI s’établit à +7,3 M€ en AE et à +6,7 M€ en CP. Cette surconsommation s’explique par les moyens mis en œuvre pour répondre à l’augmentation des nouvelles cibles d’effectifs à recruter (+5,9 M€) et par des dépenses afférentes au soutien des écoles de formation de l’armée de l’air de +1,4 M€ (ex : soutien du centre d’excellence drone).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -5984,7 +5827,6 @@ OB « EPM flottes aériennes » L’OB « EPM flottes aériennes » présente un
 - la passation, de marchés pluriannuels non prévus initialement pour +26 M€ (C130, Reaper et MOSS) ;
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 165 -->
 
 - des engagements nécessaires à l’anticipation des besoins complémentaires en MCO aéronautique générés par la formation des Qataris (+12 M€) ;
 
@@ -6017,7 +5859,6 @@ En 2016, 386,07 M€ ont été affectés sur une tranche fonctionnelle relative 
 L’opération stratégique « EAC » regroupe les crédits destinés à l’acquisition des matériels d’environnement des forces aériennes dont les armements et munitions, les matériels aéronautiques d’environnement (groupes électrogènes, véhicules spécifiques de piste, …), les matériels terrestres et sols, les matériels informatiques, les programmes d’équipement en système d’informations logistiques et les matériels NRBC.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p166-t113 pages=166 -->
 | Niveau | Description | AE › LFI | AE › Prévision FDC/ADP du PAP | AE › Affectation sur TF | AE › Engagement hors TF | AE › Ecart utilisation/ prévision | CP › LFI | CP › Prévision FDC/ADP du PAP | CP › Consommation | CP › Ecart Consommation /prévision |
@@ -6065,7 +5906,6 @@ Les ressources non fiscales (RNF) présentent un écart entre l’exécution et 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 167 -->
 
 <!-- tableau id=p167-t136 pages=167 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS
@@ -6122,7 +5962,6 @@ Les ressources non fiscales (RNF) présentent un écart entre l’exécution et 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p168-t162 pages=168 -->
 - **Titre** : ACTION N° 05 Logistique et soutien interarmées
@@ -6171,7 +6010,6 @@ Les ressources non fiscales (RNF) présentent un écart entre l’exécution et 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 169 -->
 
 #### SOUS-ACTION N° 05-80 Fonction santé
 
@@ -6190,7 +6028,6 @@ Les dépenses de fonctionnement de la fonction santé sont réparties en deux op
 Compte-tenu de la part importante des attributions de produits dans la dotation globale du SSA, et conformément à ce qui a été retenu lors des exercices budgétaires précédents, le tableau ci-dessous intègre à la fois la dotation budgétaire et les attributions de produits.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p170-t130 pages=170 -->
 - **Titre** : AOP
@@ -6224,7 +6061,6 @@ OB « activités et entraînements des forces » Cette opération budgétaire co
 OB « alimentation » Cette opération budgétaire finance les repas de service du personnel militaire affecté dans les établissements organiques du SSA. La surconsommation de 0,8 M€ en AE et 0,7 M€ en CP provient essentiellement des repas de service fournis par les HIA aux militaires consultants et aux effectifs militaires dédiés à Sentinelle. Ces dépenses supplémentaires ont fait l’objet de rétablissement de crédits à hauteur de 0,6 M€ en 2016.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 171 -->
 
 OB « soutien santé-fonctionnement et activités » : Cette opération budgétaire comprend l’activité « alimentation spécifique des malades » relative à l’alimentation des malades pris en charge dans les HIA et des donneurs de sang du CTSA, ainsi que l’activité « fonctionnement des hôpitaux » qui représente les dépenses de fonctionnement dites « cœur de métier » de l’ensemble des établissements du SSA. L’écart significatif entre la LFI et l’exécution 2016 (+20,8 M€ en AE et +13,8 M€ en CP) s’explique principalement par :
 
@@ -6261,7 +6097,6 @@ L’OS FAS affiche une sous-consommation de -10 M€ en AE et de -12,4 M€ en C
 - en CP, par les mêmes éléments qu’en AE, ainsi que par un transfert vers l’OS EAC afin de financer un reste à payer issu de l’exercice 2015 plus important que prévu.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 OB « communication et relations publiques » Cette opération budgétaire regroupe les actions de communication (participation à des salons professionnels, publication de brochures…) et les frais de représentation des autorités. L’exécution 2016 affiche une consommation de 1,1 M€ en AE, inférieure à celle de 2015 (1,5 M€) et supérieure à la prévision de 0,6 M€. Elle est le reflet d’une sous-programmation des besoins nouveaux liés à la création des CMA-NG dans le cadre du modèle SSA 2020.
 
@@ -6293,7 +6128,6 @@ Cette opération stratégique, composée d’une seule opération budgétaire, s
 Cette OB correspond aux achats d’équipement opérationnels logistiques santé et aux achats liés à l’entretien des matériels et équipements lourds santé. La prise en compte dans les travaux du PAP 2016 des fortes sur-programmations constatées les années précédentes (35% en 2015) a permis d’obtenir en 2016 une exécution plus proche de la prévision. Ainsi, en AE, l’exécution 2016 est inférieure à la prévision de -6% (-3 M€) suite au redéploiement de crédits vers l’OS AOP énoncé précédemment, alors qu’en CP il est constaté une surconsommation de + 6% (+3 M€), résultant d’un reste à payer important issu de l’exercice 2015.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 173 -->
 
 En matière d’équipements réalisés en 2016, il convient de souligner les investissements majeurs qui s’inscrivent dans la mise en œuvre du modèle SSA 2020 :
 
@@ -6330,7 +6164,6 @@ L’exercice 2016 se caractérise par :
 -le soutien de l’opération Sentinelle, qui a donné lieu à remboursement par le biais du décret d’avance « missions intérieures » (28,9 M€) ; - le soutien du service militaire volontaire (SMV) et de la montée en puissance de la force opérationnelle terrestre (FOT), conformément au PAP ; - pour la première fois, les UO bases de défense se sont vu appliquer une réserve de précaution. En conséquence, certains achats d’équipement ou de matériels courants n’ont pu être engagés qu’en toute fin de gestion.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DEPENSES DE L’AGREGAT FONCTIONNEMENT
 
@@ -6391,7 +6224,6 @@ OB « communication et relations publiques » L’écart de 1,5 M€ en AE et 1,
 OB « fonctionnement courant » La surconsommation constatée sur cette OB (7,9 M€ en AE et 8 M€ CP) se justifie d’une part par des surconsommations liées à l’opération Sentinelle (21,9 M€) et d’autre part par des moindres dépenses à hauteur de 14 M€.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 175 -->
 
 Ainsi, les dépenses supportées par cette OB au titre de l’opération Sentinelle se répartissent comme suit :
 
@@ -6420,7 +6252,6 @@ OB « soutien courant des structures » Cette OB présente un écart important p
 Cette OB porte le contrat « GOLFEAU » de location pour 30 ans de logements familiaux au profit du personnel affecté aux Émirats Arabes Unis. Rédigé en monnaie locale, il voit son coût fluctuer avec le taux de change. L’évolution défavorable de l’euro depuis 2015 a généré, pour la deuxième année consécutive, une dépense exécutée nettement supérieure aux prévisions de la LFI.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -6462,7 +6293,6 @@ L’UO LIA a observé pour l’année 2016 des écarts par rapports aux prévisi
 -les prestations intellectuelles avec des marchés relatifs à l’expérimentation de la fonction transport et un avenant au marché d’assistance à maîtrise d’ouvrage supply chain ; - les avances réalisées au profit du service des essences des armées (SEA). En 2016, le SEA a été autorisé à étendre le périmètre de son compte de commerce au domaine du fonctionnement courant, générant ainsi la suppression de la sous-action 05-81 « fonction pétrolière ». En parallèle, certaines dépenses du SEA qui ne pouvaient être imputées immédiatement sur le compte de commerce (pour des raisons règlementaires et techniques) ont été reprises par la sous-action 05-83 « soutiens complémentaires » mais avec, en contrepartie, la mise en œuvre d’un mécanisme de remboursement du compte de commerce à l’UO LIA. Toutefois, la mise en place de ce circuit de remboursement a connu des difficultés qui ont eu pour conséquence, sur l’année 2016, un remboursement inférieur aux dépenses engagées par l’UO LIA. Cette dernière a donc été contrainte de reporter certains besoins qu’elle avait programmés dans la PAP (mensualité de décembre de la compensatrice SNCF et loyers de la base vie Maeva pour le soutien courant du projet de Telsite 2 en Polynésie française (Mururoa) ; - les crédits et besoins relatifs à l’entretien des installations pétrolières désactivées de l’OTAN qui étaient regroupés auparavant dans la sous-action 05-81 « fonction pétrolière », laquelle a été supprimée.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 177 -->
 
 Dans le cadre du CNSD et de la politique des sports 2020, le ministère de la défense a organisé la première coupe du monde militaire de football féminin en Bretagne. Cet événement a posé les bases d’une organisation innovante entre les différents acteurs du ministère de la défense et les collectivités territoriales concernées. Le CNSD a par ailleurs œuvré au profit des blessés de guerre par la préparation et la participation aux Invictus Games qui se sont déroulés à Orlando (États-Unis) et qui ont constitué un événement majeur pour 2016. En outre, le CNSD a développé « l’équithérapie » et l’équitation adaptée avec notamment l’ouverture d’une nouvelle section équestre militaire (SEM) à Tarbes.
 
@@ -6509,7 +6339,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 L’OS AOP qui porte sur 5 opérations budgétaires présente au global une forte sous-consommation en AE et une surconsommation en CP, réparties sur l’ensemble des OB.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 OB « activité et entraînement des forces » La surconsommation de 0,4 M€ en AE et 0,5 M€ en CP résulte :
 
@@ -6534,7 +6363,6 @@ OB « prestations intellectuelles » La surconsommation sur cette OB en AE et CP
 OB « fonctionnement courant » Les dépenses réalisées sur cette OB correspondent majoritairement aux marchés subséquents relatifs au soutien postal des BdD à l’étranger (Djibouti, Émirats arabes unis, Gabon, Sénégal). La sous-consommation en AE résulte du report de l’engagement des nouveaux marchés postaux pour 2017 (-5,8 M€). La consommation en CP est conforme à la prévision.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 179 -->
 
 OB « soutien courant des structures » La surconsommation sur cette OB (2,4 M€ en AE et CP), supportée uniquement par le CNSD, s’explique principalement par :
 
@@ -6564,7 +6392,6 @@ OB « matériel et équipements du sport de haut niveau » La consommation d’A
 OB « soutien pétrolier – équipement » Cette activité couvre les dépenses relatives aux acquisitions de matériels du SEA et à l’entretien de ses infrastructures. Elle n’a pas fait l’objet de programmation en crédits budgétaires car elle porte des dépenses qui n’ont pas pu être imputées directement sur le compte de commerce du SEA et qui doivent faire l’objet de remboursements. Ces derniers s’élèvent à  11,9 M€ en AE et 16,8 M€ en CP en 2016. Cette OB porte également l’entretien des installations désactivées de l’OTAN pour 1,1 M€ financés à partir de transferts en provenance des armées effectués en gestion 2016.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### FONDS DE CONCOURS, ATTRIBUTIONS DE PRODUITS
 
@@ -6606,7 +6433,6 @@ Les dépenses imputées sur l’OS « activités opérationnelles » (AOP) de la
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 181 -->
 
 OB « soutien munitions - activités » : La sous-consommation de - 1,6 M€ en AE et – 1,9 M€ en CP s’explique par :
 
@@ -6647,7 +6473,6 @@ L’activité EAC présente une surconsommation de +2 M€ en AE financée par u
 -d’importants renouvellements d’engins de manutention et de transport au sein des dépôts de munitions du SIMu ; - de l’anticipation du retrait du service de certains matériels tactiques et de leur remplacement par des équivalents de la gamme civile. L’engagement plus tardif que prévu d’un marché n’a pas permis de consommer en 2016 les CP correspondants. Les factures afférentes seront produites par le fournisseur et payées en 2017.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### FONDS DE CONCOURS, ATTRIBUTIONS DE PRODUITS
 
@@ -6688,7 +6513,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 183 -->
 
 <!-- tableau id=p183-t139 pages=183 -->
 - **Titre** : FAS
@@ -6727,7 +6551,6 @@ OB « fonctionnement courant » La sous-consommation s’explique par l’annula
 OB « soutien des matériels communs » La surconsommation s’explique par l’achat d’un chariot élévateur lourd non programmé au profit du CESCOF, en vue d’accélérer le renouvellement d’un parc particulièrement vieillissant  pour 0,4 M€.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 OB « soutien des ressources humaines » Le SCA a réalisé un effort important en matière de formation à l’emploi du personnel des GSBdD (+30% par rapport à 2015). Néanmoins, du fait de la mobilisation des personnels des GsBdD au profit de la mission Sentinelle, la totalité des formations n'a pas pu être réalisée, entraînant une sous-consommation de l'OB en AE et en CP (-0,7 M€ en AE et -0,6 M€ en CP).
 
@@ -6762,7 +6585,6 @@ OB « soutien collectif » Cette OB est composée de trois segments distincts : 
 - activité « matériels de soutien opérationnel » : l’utilisation intensive des matériels projetés dans le cadre des OPEX et des MISSINT conduit à une usure prématurée dont la prise en compte constitue des surcoûts de 4,8 M€ d’AE et 2,1 M€ de CP. L’acquisition en fin d’année pour 4 M€ de tentes de stationnement et de pièces de rechange justifie également l’écart identifié en AE. En outre, cette activité a bénéficié du remboursement par l’armée de terre et l’armée de l’air pour 0,3 M€ d’A€ et de CP de matériels de cynotechnie achetés en 2015.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 185 -->
 
 Pour l’ensemble de ces activités, la surconsommation en CP, outre les explications figurant ci-dessus, s’explique aussi par l’absorption d’une partie du reste à payer (dont le report de charge) des années antérieures.
 
@@ -6785,7 +6607,6 @@ Le montant prévu des attributions de produits dans le cadre du PAP est fondé s
 #### SYNTHESE ACTION 5
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p186-t114 pages=186 -->
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) -(2) |
@@ -6838,7 +6659,6 @@ Trois faits marquants caractérisent l’année 2016 :
 Le dispositif OPEX majeur déployé en BSS (Tchad, Niger, Mali, Mauritanie et Burkina Faso) représente 51 % des forces engagées (soit 4170 hommes) et 51 % des surcoûts 2016 (594 M€).
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 187 -->
 
 L’opération Chammal est restée en 2016 le second théâtre, tant en termes d’effectifs (24 % avec 1 990 hommes) que de surcoûts (32 %, soit 376 M€). L’augmentation des surcoûts constatée en 2016 s’explique notamment par le report annoncé des surcoûts du déploiement du GAN fin 2015. Elle n’intègre cependant pas les surcoûts du déploiement du GAN au second semestre 2016, qui se reporteront sur l’exercice 2017.
 
@@ -6867,7 +6687,6 @@ OB « subventions » Les subventions désignent les contributions versées par l
 OB « télécommunications » Cette opération budgétaire recouvre les crédits alloués à l’acquisition de matériel SIC destiné aux opérations extérieures, ainsi qu’aux télécommunications permettant notamment de financer la location de bandes passantes pour la mise en œuvre des drones et les communications satellitaires sur les théâtres.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 OB « transports » Cette opération budgétaire regroupe, d’une part, le transport stratégique (68,6% avec 84,2 M €) et, d’autre part, le transport intra-théâtre (31,4% pour 38,6 M€), afin de couvrir les dépenses relatives à des marchés de transports aériens et routiers. Le transport stratégique se décompose en une phase de projection aérienne ou maritime depuis la métropole, puis une phase d’acheminement terrestre vers les zones d’intervention. La phase de projection est réalisée par une combinaison entre :
 
@@ -6898,7 +6717,6 @@ BILAN FINANCIER DE L'ENSEMBLE DES DÉPENSES LIÉES AUX OPEX EN 2016 (périmètre
 [^7]: 7 Le marché ICS (International chartering systems) est un marché national d’affrètement d’avions cargo de tous types (dont AN 124), mis en œuvre en février 2015 pour une durée de un an. Il est reconductible de manière expresse par période de un an, sans excéder une durée maximale de quatre ans. Il est une alternative au contrat SALIS, dont il se différencie principalement par le fait que seules les heures de vol utiles sont payées, c’est–à-dire les heures correspondant aux trajets sur lesquels l’aéronef transporte effectivement le fret objet de la commande passée.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 189 -->
 
 <!-- tableau id=p189-t113 pages=189 -->
 | Armée / service | Imputation des surcoûts OPEX | Dépenses (en M€) |
@@ -6945,7 +6763,6 @@ Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, 
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p190-t116 pages=190 -->
 |  |  |  |
@@ -7001,7 +6818,6 @@ La répartition des fonds de concours, des attributions de produits réalisés e
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 191 -->
 
 <!-- tableau id=p191-t150 pages=191 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7045,7 +6861,6 @@ o 11 M€ conformément au montant fixé par la LPM 2014-2019 ; o 15 M€ confor
 Cette opération stratégique regroupe les dépenses liées aux missions se déroulant sur le territoire national.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p192-t142 pages=192 -->
 - **Titre** : BILAN FINANCIER DE L'ENSEMBLE DES DÉPENSES LIÉES AUX MISSINT EN 2016 (périmètre hors titre 2)
@@ -7076,7 +6891,6 @@ Cette opération stratégique regroupe les dépenses liées aux missions se dér
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PROGRAMME 212 -->
 
 # Soutien de la politique de la défense
 
@@ -7093,7 +6907,6 @@ Cette opération stratégique regroupe les dépenses liées aux missions se dér
 <!-- /sommaire -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7114,7 +6927,6 @@ La programmation des opérations d’infrastructure est restée soutenue en 2016
 Le plan pluriannuel de renforcement de la protection des installations a été poursuivi conformément au schéma directeur avec plus de 116 M€ engagés au profit des différentes emprises du ministère. Un effort particulier a été fait au profit des dépôts de munitions. Dans le prolongement des décisions prises en 2015, de nombreuses réalisations sont venues en appui des opérations Sentinelle et de la montée en puissance de la force opérationnelle terrestre (FOT).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Soutien de la politique de la défense Programme n° 212 195 -->
 
 Enfin, les investissements au profit des bases navales de Brest et de Toulon (rénovation électrique), des chaussées aéronautiques, du logement et de l'hébergement du personnel civil et militaire, des restructurations, du plan d’urgence de réhabilitation des espaces de vie se sont poursuivis.
 
@@ -7141,7 +6953,6 @@ Par ailleurs, initiée en 2008, la réforme des achats du ministère de la défe
 Les grands chantiers de transformation dont le SGA a la responsabilité sont bien engagés, que ce soit par exemple la mise en œuvre de l’autorité fonctionnelle renforcée dans le domaine financier, la gestion des ressources humaines ou le projet de réforme SID 2020 qui vise à recentrer les acteurs en charge de l’infrastructure de la défense autour de leurs domaines stratégiques. Le bon fonctionnement des structures centrales regroupées à Balard conforte l’atteinte des objectifs fixés au programme.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Soutien de la politique de la défense Programme n° 212 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7178,7 +6989,6 @@ Les grands chantiers de transformation dont le SGA a la responsabilité sont bie
 #### INDICATEUR 5.5 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 197 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7227,7 +7037,6 @@ Source des données : les données sont issues directement de l’infocentre li�
 Mode de calcul : le taux annuel est calculé en rapportant le nombre de militaires reclassés dans un emploi des secteurs privé et public dans l’année suivant leur départ (militaires hors gendarmerie) aux militaires inscrits en relation entreprises sur une période de 12 mois (radiés des cadres ou des contrôles et disponibles pour l’emploi).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### INDICATEUR 1.3 Performance des leviers de départs aidés rapportée aux volumes de déflation
 
@@ -7283,7 +7092,6 @@ Ce résultat prend en compte l’intégralité des militaires reclassés dans le
 Le taux de reclassement s’est maintenu en 2016 au même niveau qu'en 2015 et dépasse légèrement la cible 2016 actualisée au PAP 2017.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 199 -->
 
 Les résultats de la reconversion des militaires sont à mettre en perspective avec le contexte difficile dans lequel Défense Mobilité exerce ses missions, notamment du fait de l’atonie du marché de l’emploi et de l'augmentation des activités opérationnelles qui réduisent la disponibilité des candidats et ne facilitent pas leur accompagnement.
 
@@ -7310,7 +7118,6 @@ A la suite du vote de la loi du 28 juillet 2015 actualisant la loi de programmat
 De même, au sein de la catégorie des officiers, l’effort de dépyramidage sur les grades supérieurs sera poursuivi. Il s’attachera donc à réduire le poids relatif des effectifs d’officiers supérieurs, en particulier de colonels et lieutenants colonels ou assimilés, au profit du recrutement de jeunes officiers, qui viendront notamment renforcer la FOT. Dans ce cadre les leviers d’incitation au départ sont également indispensables.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### OBJECTIF N° 2
 
@@ -7348,7 +7155,6 @@ Le PLF 2016 a retenu un nouveau périmètre pour cet indicateur, proposant une a
 S’agissant de l’écart calendaire, parmi les 18 opérations livrées par le SID en 2016, 12 ont subi un retard de livraison, et 6 ont été livrées en avance. Parmi les 12 retards, le dépassement moyen est de 17 %. Une première explication est que des pollutions (pyrotechnique, industrielle) sont parfois découvertes en cours de chantier, car elles ne sont pas totalement détectables en étude amont (prises en compte sous l’appellation aléas).
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 201 -->
 
 Une deuxième explication repose sur les délais des validations internes au ministère, ainsi qu’aux délais de négociations : bien qu’évaluées dans les calendriers, il arrive qu’ils glissent, en raison de difficultés de décisions. Une troisième explication repose sur le caractère exceptionnel de l’opération sur l’hôpital Bégin : prévue sur 10 ans, il aura fallu un peu plus de 12 ans pour livrer les travaux. Le SID a été associé aux travaux déjà engagés afin d’améliorer le déroulement d’une opération devenue complexe (évolution du besoin, découverte d’amiante, marchés infructueux). Hors ce cas spécifique, si l’on compte les 17 autres opérations, le bilan des écarts calendaires est raisonnable (14 mois de retards cumulés) compte tenu de la densité des opérations.
 
@@ -7380,7 +7186,6 @@ Les durées sont issues des contributions des directions de projet et correspond
 Les projets entrant dans le champ de cet indicateur sont ceux des projets informatiques sensibles pour le gouvernement dont le recensement est fait par la DINSIC en accord avec les ministères pour lesquels sont constatées des dérives calendaire et/ou budgétaire. Le nouvel indicateur porte ainsi sur les trois projets : SOURCE SOLDE, ALPHA et ARCHIPEL.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -7425,7 +7230,6 @@ Actions correctrices mises en œuvre:
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 203 -->
 
 Commentaires techniques
 
@@ -7440,7 +7244,6 @@ Musée de la marine : la cible  a été atteinte grâce aux économies de foncti
 Musée de l’air et de l’espace : la cible n'est pas atteinte. Le regain d’activité des deux derniers trimestres n’a pas suffi à compenser le fort recul des recettes de billetterie constaté en début d'année avec le repli de la fréquentation dans une conjoncture marquée par les attentats. L'activité de location d'espaces, plus soutenue, a également contribué à limiter le tassement global des recettes. Les dépenses de contentieux et celles relatives à la mise en œuvre des mesures destinées à renforcer la sécurité des établissements sensibles accueillant du public (gardiennage, formation, accueil du public) ont progressé (actions en justice du fait des litiges liés aux marchés engagés dans le cadre des travaux de rénovation). Pour autant, les efforts portés sur la communication autour d'une programmation culturelle renouvelée incluant des expositions temporaires en lien avec le programme mémoriel (« Verdun, la guerre aérienne »), conjugués à la poursuite de la politique d'économie (réalisées sur les dépenses de fonctionnement courant concernant l’énergie, les achats de consommables et de fournitures de bureau et abandon de l’externalisation de certaines prestations) ont contribué à contenir la baisse du taux d'autofinancement de l’établissement. Le musée a mis en place un plan d'actions destiné à contenir le recul de son attractivité auprès du public décliné en deux leviers : d'une part, l'installation de portiques de sécurité en vue de favoriser les meilleures conditions possibles d'accueil des visiteurs ; d'autre part, le lancement de campagnes d'affichage en vue de renforcer la visibilité du musée autour d'une programmation culturelle renouvelée. La stratégie de développer les publics et la clientèle, portée par une équipe Markéting renforcée a également permis de réévaluer l'objectif prévisionnel de recettes attendues en matière de location d'espaces et d'exploiter, au mieux, le potentiel de valorisation des espaces peu à peu rénovés.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### OBJECTIF N° 5
 
@@ -7487,7 +7290,6 @@ Mode de calcul : « ratio SUN / poste de travail » : la surface utile nette (SU
 « Ratio entretien courant / surface utile brute » (SUB) et « ratio entretien lourd / SUB » : les coûts et la SUB sont définis dans le contrat du PPP Balard, Il n’est pas possible de distinguer l’entretien lourd de l’entretien courant.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 205 -->
 
 #### INDICATEUR 5.3 transversal Efficience de la fonction achat
 
@@ -7535,7 +7337,6 @@ Par convention, le nombre de postes physiques est la moyenne des postes physique
 Les provisions pour renouvellement des équipements sont exclues du périmètre de l’indicateur.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### INDICATEUR 5.5 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
@@ -7570,7 +7371,6 @@ Efficience de la gestion des ressources humaines : à l’instar de 2015, l'ann�
 - le nombre de projets générateurs de gains importants a fortement diminué (les cinq projets les plus performants représentaient 39,5 M€ en 2015 alors qu'ils ne représentaient que 22,1 M€ en 2016).
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 207 -->
 
 Efficience bureautique : cet indicateur, porté par le programme 212, ne prend en compte que les données provenant du périmètre du partenariat public privé Balard (PPP Balard),le soutien bureautique du ministère de la défense relevant majoritairement du programme 178. L’écart entre la réalisation 2017 et la prévision annoncée trouve sa justification dans les biais de l’indicateur et la construction du PPP Balard :
 
@@ -7585,7 +7385,6 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 - de management des situations de handicap. Les correspondants handicap des centres ministériels de gestion et de l'administration centrale assurent une mise à jour régulière des données relatives aux agents bénéficiaires de l'obligation d'emploi de leur périmètre, dans le SIRH Alliance. Ces informations permettent de calculer le taux d'emploi annuel. Leur mobilisation au plus proche du terrain permet d'afficher un taux d'emploi constant. L'objectif interministériel est de maintenir le taux légal d'emploi et d'atteindre durablement un taux de 6 % de bénéficiaires de l'obligation d'emploi handicapés. Le taux légal d'emploi étant atteint, le ministère de la défense ne paye pas de contribution au fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7748,10 +7547,8 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 211 -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p212-t256 pages=212-215 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -7910,10 +7707,8 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 215 -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8059,10 +7854,8 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 219 -->
 
 <!-- tableau id=p219-t256 pages=219-221 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -8205,10 +7998,8 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 221 -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p222-t237 pages=222 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8242,7 +8033,6 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 (*) y.c. FDC et ADP
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 223 -->
 
 <!-- tableau id=p223-t237 pages=223 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8255,7 +8045,6 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8305,7 +8094,6 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 225 -->
 
 <!-- tableau id=p225-t150 pages=225 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -8356,7 +8144,6 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p226-t138 pages=226 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -8367,7 +8154,6 @@ Efficience bureautique : cet indicateur, porté par le programme 212, ne prend e
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 227 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES8
 
@@ -8392,7 +8178,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^9]: 9 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p228-t147 pages=228 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -8405,7 +8190,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 229 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8567,7 +8351,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p232-t468 pages=232 -->
 - **Titre** : (*) hors FDC et ADP pour les montants de la LFI
@@ -8588,7 +8371,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Dissuasion (DIS) Equipements d'accompagnement (EAC) Fonctionnement et activités spécifiques (FAS) Infrastructures de Défense (INFRA)
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 233 -->
 
 ### Répartition par opérations stratégiques des consommations en CP
 
@@ -8640,7 +8422,6 @@ Dissuasion (DIS) Equipements d'accompagnement (EAC) Fonctionnement et activités
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p234-t150 pages=234 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -8687,7 +8468,6 @@ Titre2 Le solde des transferts s’élève à 3,6 M€ et recouvre les principau
 - 0,6 M€ à destination du programme 105 « action de la France en Europe et dans le monde », destinés au financement des dépenses de personnel en poste à l'étranger.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 235 -->
 
 Autres titres Le solde des transferts s’élève à -2,7 M€ en AE et en CP et recouvre les mouvements suivants :
 
@@ -8726,7 +8506,6 @@ Titre 2 Les crédits ouverts (187 M€) ont permis de couvrir le besoin de titre
 Autres titres Ce décret d’avance a augmenté la ressource du programme 212 de 7,1 M€ en AE et en CP pour couvrir le financement de l’opération Sentinelle.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -8763,7 +8542,6 @@ Cinq mouvements de fongibilité asymétrique ont été réalisés en 2016 au sei
 - 20 M€ (fin novembre 2016) après le second suivi de gestion et la conférence de fin de gestion (novembre) ;
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 237 -->
 
 - 3,9 M€ (les 28 et 29 décembre 2016) en fin de gestion (décembre) ;
 
@@ -8809,7 +8587,6 @@ Le nombre d'équivalents temps plein travaillé (ETPT) consommé par le programm
 Dans le contexte de pilotage et de maîtrise renforcés des effectifs et de la masse salariale mis en œuvre en 2015, et afin que le RAP retranscrive la réalité de l'exécution 2016, les données renseignées sont extraites de CHORUS et fiabilisées au moyen des données extraites des SIRH. Cela permet ainsi de prendre en compte les effectifs recrutés en fin d'année et qui n'apparaissaient pas alors dans les calculateurs de solde. Enfin, la colonne "corrections techniques" vise des ajustements dans le décompte de populations spécifiques permettant une appréciation exacte de la réalisation 2016 au regard de l’autorisation fixée en LFI.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p238-t140 pages=238 -->
 - **Titre** : REPARTITION DE L'EFFECTIF MOYEN REALISE, PAR CATEGORIE D’EMPLOIS
@@ -8862,7 +8639,6 @@ Dans le contexte de pilotage et de maîtrise renforcés des effectifs et de la m
 - le personnel civil employé à la DGSE.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 239 -->
 
 <!-- tableau id=p239-t150 pages=239 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -8902,7 +8678,6 @@ Les flux d’entrées et de sorties sont cohérents avec la manœuvre RH conduit
 Les périmètres d'administration centrale et de l'étranger du ministère de la défense ne correspondent ni à un budget opérationnel de programme (BOP), ni à une action / sous-action. Par conséquent, les données ci-dessus constituent une estimation de la répartition des emplois par service.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p240-t136 pages=240-241 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -8965,7 +8740,6 @@ Les périmètres d'administration centrale et de l'étranger du ministère de la
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 241 -->
 
 <!-- tableau id=p241-t359 pages=241 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -8990,7 +8764,6 @@ Les périmètres d'administration centrale et de l'étranger du ministère de la
 Les dépenses relatives aux « Prestations sociales et allocations diverses » (présentées à 309,4 M€ dans le tableau ci-dessus) comprennent notamment les allocations pour perte d’emploi, versées en 2016 à un effectif moyen de 14 671 personnes, pour une dépense de 155,4 M€. L’écart observé par rapport à la dépense prévisionnelle (148,9 M€, soit une hausse de 4,4 %) s’explique par un nombre d’allocataires, anciens militaires, plus important (13 050 personnes, soit + 7,5%).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p242-t140 pages=242 -->
 - **Titre** : REFERENTIEL D’OPERATIONS BUDGETAIRES
@@ -9053,7 +8826,6 @@ Les dépenses relatives aux « Prestations sociales et allocations diverses » (
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 243 -->
 
 Parmi les mesures générales présentées dans le tableau ci-dessus, la GIPA (indemnité dite de garantie individuelle de pouvoir d’achat) a été versée à 10 111 agents du ministère, pour un coût de 5,3 M€. Le schéma d’emplois présente un impact baissier de - 29,2 M€ en raison de la non atteinte de la cible de schéma d’emploi en effectifs T2, hors « apprentis » et hors « SMV »,  pour - 1 966 ETPT (schéma d’emploi réalisé, hors EAP 15, de – 731 ETPT pour une cible de 1 234 ETPT). Cet écart de -1 966 ETPT est dû à un ajustement de la programmation des flux d’entrées et de sorties en cours de gestion ainsi qu’au cumul de recrutements plus tardifs que prévus associés à des sorties définitives intervenues plus tôt dans l’année et supérieures aux prévisions, notamment sur la catégorie des sous-officiers. Les mesures bas salaires, d'un montant de 2,9 M€, ont bénéficié à 51 309 agents. La revalorisation du point de la fonction publique, intervenue le 1er juillet 2016, a par ailleurs fait sortir du champ des bénéficiaires le personnel militaire ainsi que le personnel civil titulaire de la fonction publique. En pourcentage de la masse salariale, le GVT solde (qui s'établit à + 9,9 M€) se décompose en un GVT positif   de + 1,81 % et un GVT négatif de – 1,70 %. Ce GVT solde résulte de la réorientation de la manœuvre RH engagée par le ministère de la défense depuis 2015 et consolidée au cours de l’année 2016, considérablement modifiée par rapport à celle programmée en LPM avant son actualisation et, conduisant à un écart entre la programmation en LFI et l’exécution au cours de la gestion 2016. Les « autres variations de dépenses de personnel » résultent des effets conjugués de plusieurs facteurs, notamment :
 
@@ -9080,7 +8852,6 @@ Parmi les mesures générales présentées dans le tableau ci-dessus, la GIPA (i
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les coûts moyens des agents entrants et sortants sont calculés à l'occasion des travaux du GVT 2016. Les coûts globaux sont extrapolés à partir des coûts moyens per capita des mémentos des coûts moyens 2015 du personnel civil et militaire, auxquels sont appliqués, par catégorie d'emplois, les taux de GVT positif 2016.
 
@@ -9136,10 +8907,8 @@ Les coûts moyens des agents entrants et sortants sont calculés à l'occasion d
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 245 -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’exécution, en 2016, du plan catégoriel militaire (87,1 M€, incluant les reports de charges de 2015) représente plus du double des ressources allouées en LFI (32,2 M€).Les dépenses totales catégorielles pour l’année 2016 atteignent 90,3 M€ en tenant compte des mesures intéressant le personnel civil (3,1 M€) et les gendarmes (0,1 M€). Ce plan catégoriel a essentiellement permis le financement des mesures validées par les Conseils de Défense des 6 avril et 3 août 2016 : versement de deux jours supplémentaires d’indemnité pour temps d’activité et d’obligations professionnelles complémentaires (ITAOPC), soit 36 M€ sur 2016, et doublement du taux journalier de l’indemnité d’alerte opérationnelle (AOPER), soit 10,3 M€ sur 2016, que le ministère a ainsi financé sous enveloppe. Le plan catégoriel du personnel militaire de la Gendarmerie, qui s’établit à 0,15 M€, comprend la dernière annuité de la transposition du NES B aux sous-officiers de gendarmerie hors CSTAGN ainsi que la première annuité de l’augmentation de la prime d’officier de police judiciaire. L’exécution du plan catégoriel civil (3,4 M€, incluant les reports de charges de 2015) représente plus du double des ressources allouées au personnel civil en LFI (1,6 M€, incluant l'abondement lié au protocole des parcours professionnels, des carrières et des rémunérations).
 
@@ -9172,7 +8941,6 @@ Source Solde est un projet complexe majeur qui a vocation à remplacer dans un d
 L’objectif est d’assurer la détermination, le calcul et le suivi d’une solde juste pour les agents militaires relevant du ministère de la défense et leurs ayants droit et ayants cause (environ 250 000 agents).
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 247 -->
 
 <!-- tableau id=p247-t130 pages=247 -->
 | Année de lancement du projet | 2014 |
@@ -9223,7 +8991,6 @@ La durée du projet est de 5 ans à partir du lancement du dialogue compétitif 
 La transformation des achats du ministère de la défense  nécessite la mise en place d’un système d’information unique. Ce SI doit conduire à la réduction du coût de la fonction achat et à l’amélioration de la performance achats. Il contribuera également à la rationalisation du parc applicatif du domaine de l’achat. Il vise à optimiser, simplifier et dématérialiser les processus de la fonction achat par la généralisation d’un SI ministériel, afin de centraliser le pilotage des achats, et de réaliser les achats de manière fluide et homogène de bout en bout et de façon continue avec l’ensemble des métiers impliqués. Le périmètre fonctionnel comprend les domaines de la planification des projets d’achats, du pilotage de la procédure et des marchés, du suivi administratif de ces marchés, de la gestion des incidents fournisseurs et des prestations. Alpha n’assure pas les fonctions déjà supportées par les briques applicatives interministérielles que sont la plateforme d’achats de l’État (PLACE), l’outil de rédaction des marchés de l’État (ORME) et le logiciel de mesure de la performance économique des achats (IMPACT).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p248-t130 pages=248 -->
 | Année de lancement du projet | 2015 |
@@ -9273,7 +9040,6 @@ ARCHIPEL-NG est l’un des projets du programme Vitam lancé par les ministères
 Le dossier de l’opération est actuellement soumis à l’avis conforme de la DINSIC conformément à l’article 3 du décret n° 2014-879 du 1er août 2014 relatif au système d'information et de communication de l’État (dossier communiqué à la DINSIC fin janvier 2017).
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 249 -->
 
 La programmation budgétaire de l’opération ainsi que les informations relatives à l’analyse multicritères du projet ARCHIPEL-NG ne seront communiquées qu’au moment de la notification du marché de réalisation envisagée à la fin de l'année 2017.
 
@@ -9304,7 +9070,6 @@ Ce PPP intègre :
 Le contrat de partenariat de l’État (CPE) « PPP Balard » a été signé le 30 mai 2011 avec un groupement d’entreprises, réunies au sein d’une société de projet baptisée OPALE DEFENSE et dont le mandataire est la société BOUYGUES.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### Durée du PPP
 
@@ -9343,7 +9108,6 @@ Travaux Les principaux ouvrages ont été mis à la disposition du ministère le
 - État d’avancement des travaux : S’agissant de la parcelle Ouest, après les travaux de terrassement et de dépollution complémentaires réalisés, les opérations de fondations du futur ministère ont débuté en 2012.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 251 -->
 
 Les ouvrages de la parcelle Ouest ont été mis à disposition le 28 février 2015 et la quasi-totalité des réserves exprimées par le ministère (95%) a été levée fin 2015.
 
@@ -9374,7 +9138,6 @@ Ce projet doit s’accompagner de la libération d’une quinzaine d’emprises 
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -9425,7 +9188,6 @@ Pour mémoire, jusqu’en 2006, les VLGC du ministère étaient gérés en gesti
 Après 2006, l’ensemble de cette prestation (acquisition et maintenance) a été confiée à un prestataire privé. Un marché d’externalisation des VLGC (portant initialement sur 20 120 véhicules) a été notifié à la société General Electric (GE) FLEET pour une durée de six ans. À l’issue d’une étude menée par le contrôle général des armées (CGA) et dans la perspective d’une recherche de rationalisation, il a été décidé de ne pas renouveler ce marché après son terme en août 2014 et d’y substituer une gestion patrimoniale, à l’exception de la maintenance toujours externalisée dans le cadre d’un marché subséquent à un accord cadre passé avec l’union des groupements d’achat public (UGAP). Dans ces conditions, le ministère a procédé dès 2013 à des levées d’option d’achat, qui se sont achevées à l'été 2014. Ainsi, 13 929 véhicules ont été rachetés entre 2013 et 2014 (pour un montant d’environ 56 M€, soit 4 000 € par véhicule) afin de constituer le parc initial de VLGC repris en gestion patrimoniale avec une ancienneté des véhicules comprise entre 6 et 7 ans. À ces véhicules acquis par LOA se sont ajoutés en février 2015, par transfert du service d’infrastructure de la défense (SID) au service parisien de soutien de l’administration centrale (SPAC), 239 véhicules supplémentaires portant le parc des VLGC à 14 168 véhicules.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 253 -->
 
 ##### Renouvellement du parc de VLGC en gestion patrimoniale à compter de 2015 :
 
@@ -9462,7 +9224,6 @@ Périmètre du projet et état d'avancement Le parc est constitué d’une parti
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Afin de réaliser des économies et d’optimiser l’impact écologique, le ministère a procédé non seulement à une réduction d'une soixantaine de véhicules attribués aux autorités du ministère mais également à un abaissement de gamme entre 2010 et 2012.
 
@@ -9494,7 +9255,6 @@ Perspectives La procédure des marchés « facilities management » (FM) permet 
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 255 -->
 
 <!-- tableau id=p255-t114 pages=255 -->
 | Consommations avant 2016 et consommations 2016 | 2012 et avant (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (réalisé) | 2016 (réalisé) | 2017 et après (prévision) | Coût de l’opération |
@@ -9544,7 +9304,6 @@ La première phase ayant démontré l’efficacité de ce type de marché, il a 
 Balard Ce MMS d’une durée de quatre ans relatif à l’exécution de prestations de service sur le site de Balard (différentes de celles qui sont offertes par le PPP « Balard » concernant des bâtiments non encore pris en charge par OPALE
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 DEFENSE) a été notifié en février 2010. Il comprenait une partie forfaitaire annuelle, d’un montant initial de 1,94 M€, devenue variable d’une année sur l’autre par avenant de diminution ou d’augmentation, et une partie annuelle à bons de commande estimée à 0,2 M€. À compter de 2014, les prestations ont été reprises progressivement par OPALE DEFENSE dans le cadre du regroupement sur Balard des états-majors et des services.
 
@@ -9590,7 +9349,6 @@ Arcueil Le marché FM au profit du site d’Arcueil a été notifié le 15 févr
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 257 -->
 
 Le coût final de ce marché s’élève à 22,83 M€, le reste à payer à fin 2016 (0,64) M€ fera l’objet d’un apurement au vu des éventuelles factures à venir et d’un désengagement en 2017 à l’occasion du solde comptable de ce marché. Fin 2016, le marché FM au profit du site d’Arcueil a été remplacé par un MMS (1,6 M€) et un marché multi technique (MMT)  pour un montant de 1,5 M€. Dans ce nouveau MMS, l’alimentation est exclue du périmètre, faisant l’objet d’une convention avec l’économat des armées.
 
@@ -9616,7 +9374,6 @@ Le réalisé 2016 découle de la combinaison de plusieurs facteurs :
 -l’écart entre la prévision et le réalisé en AE s’explique principalement par la réalisation des engagements 2016 en fin de gestion 2015 ; - la prévision initiale portait sur un engagement en 2015, générant des paiements au titre de la gestion 2015 en 2016. Or, la réalisation de l’engagement en toute fin de gestion 2015 a induit l’absence de besoin de paiement au titre de 2015 en 2016 (les prestations de soutien au titre de 2015 ont été assumées sur d’autres marchés).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p258-t166 pages=258 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -9665,7 +9422,6 @@ Le réalisé 2016 découle de la combinaison de plusieurs facteurs :
 Des erreurs d'imputation en catégorie 32 en AE et en CP de dépenses relatives au maintien en conditions d'infrastructures et à des investissements capacitaires expliquent un écart avec les chiffres figurant dans le lot opérateurs.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 259 -->
 
 <!-- tableau id=p259-t161 pages=259 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -9701,7 +9457,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -9712,7 +9467,6 @@ Un écart résiduel demeure avec les consommations nettes :
 - en AE = CP, du fait de rétablissements de crédits (5,7 M€) ;
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 261 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -9764,7 +9518,6 @@ Cette opération stratégique retrace les opérations hors titre 5 relevant de l
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’OS FAS présente une surconsommation de +10,9 M€ en AE et +9,3 M€ en CP, soit +3% en AE et CP par rapport à la LFI. Ces écarts s’expliquent notamment par :
 
@@ -9781,7 +9534,6 @@ Cette OB affiche une surconsommation de +0,4 M€ en AE et en CP, soit une évol
 La surconsommation de +0,6 M€ en AE et en CP, soit une évolution de +24 % en AE et en CP par rapport à la LFI, est liée à l’intégration des personnels des régies d’infrastructure et à la création des  établissements du service infrastructure de la Défense (ESID) référents. L’année 2016 constitue une année de référence pour mesurer ces dépenses. De plus certains déplacements n’avaient pas été planifiés : congés bonifiés (ESID IDF – Direction infrastructure de la
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 263 -->
 
 Défense (DID) Cayenne) et stages métropole pour les DID (Djibouti – Réunion & Papeete).
 
@@ -9818,7 +9570,6 @@ Pour les crédits relevant de la direction de la mémoire, du patrimoine et des 
 Cette OB comprend les dépenses d’entretien assurées par le SID dans les logements domaniaux, ainsi que celles remboursées à la SNI dans le cadre du bail civil. Cette OB présente une surconsommation de +4,9 M€ en AE et de +4,3 M€ en CP, soit une évolution de +64% en AE et +56% en CP par rapport à la LFI. Cet écart en AE et en CP s’explique par la régularisation de prestations de travaux d’entretien réalisées par la SNI en 2014 et 2015 dont il a fallu valider la réalisation avant d’accepter la facturation.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### OB « Entretien des infrastructures »
 
@@ -9857,7 +9608,6 @@ Cette opération stratégique recouvre les dépenses d’infrastructures consacr
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 265 -->
 
 <!-- tableau id=p265-t303 pages=265 -->
 - **Titre** : Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
@@ -9890,7 +9640,6 @@ L’opération stratégique « Infrastructure de défense » comprend les crédi
 Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p266-t114 pages=266-267 -->
 | Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagem ents hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consomm ation (3) | CP › Écart Consomm ation / Prévisions (4) = (3) - (1) -(2) |
@@ -9931,7 +9680,6 @@ Autorisations d’engagement et des crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 267 -->
 
 L’opération programmée « Réalisation de logements familiaux » recouvre les activités « Conclusion et renouvellement des conventions de réservation » et « Construction de logements domaniaux ».
 
@@ -9946,7 +9694,6 @@ La surconsommation en AE s’explique notamment par l’affectation de 18,4 M€
 -la réhabilitation de bâtiments du fort de Crozon a été engagée par anticipation en 2015 (0,94 M€) ; - la réhabilitation de la caserne des Gardes à Rambouillet (1,27 M€) a été reprogrammée en 2017 ; - la réhabilitation de la cité des Jardins à Sissonne (1,2 M€) a été reportée à 2017 ; - la réhabilitation du logement du commandant de la défense aérienne et des opérations aériennes à Lyon (1 M€) a été annulée ;
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -la réhabilitation de la cité Saint-Pierre de Brest programmées en LFI 2016 hors tranche fonctionnelle à hauteur de 3,27 M€ en AE a été engagée sur la tranche fonctionnelle créée en cours d'année.
 
@@ -10013,7 +9760,6 @@ L’écart avec les prévisions est de +0,1 M€ en AE et de +0,1 M€ en CP. Ce
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 269 -->
 
 <!-- tableau id=p269-t476 pages=269 -->
 - **Titre** : Tableau des engagements et des paiements (en M€)
@@ -10057,7 +9803,6 @@ L’écart avec les prévisions est de +0,1 M€ en AE et de +0,1 M€ en CP. Ce
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p270-t114 pages=270 -->
 | Niveau | OS | PLF/PLR PLF | Engagements › Eng restant à payer à fin 2015 | Engagements › Eng 2016 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › > 2018 | Paiements › Total |
@@ -10119,7 +9864,6 @@ Ce programme, conçu en parallèle du programme d’armement éponyme, vise l’
 Les différences conséquentes entre les SNA Rubis et les SNA Barracuda (dimensions, tirant d’eau, servitudes, besoins de soutien, armements et effectifs) et les exigences de sécurité renforcées face au séisme et à la submersion influent grandement sur les installations portuaires.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 271 -->
 
 II - CONTENU PHYSIQUE
 
@@ -10149,7 +9893,6 @@ V – ASPECTS FINANCIERS
 Sur l’opération « Accueil et soutien SNA Barracuda », la consommation 2016 a été supérieure à la prévision LFI de 27,7 M€ en AE et inférieure de 61,8 M€ en CP. La surconsommation en AE s’explique par l’engagement d’un avenant complémentaire sur la phase 1 du programme non prévue en programmation.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La sous-consommation en CP est relative au décalage des paiements sur l’opération ainsi qu’au retard constaté sur le chantier depuis 2015. Le recalage de la date de livraison de la phase 1 demeure sans impact sur la capacité d’accueil du SNA SUFFREN.
 
@@ -10176,7 +9919,6 @@ III - DESCRIPTION TECHNIQUE
 Performances Avec la rénovation et le renforcement de ses aires aéronautiques, la base aérienne d’Orléans sera amenée à accueillir des gros porteurs de plus de 140 tonnes. Elle constituera ainsi un pôle d’excellence du transport aérien militaire, avec les bases aériennes d'Istres et d’Évreux. Ambitionnant d’accueillir le pôle franco-allemand de formation tactique sur A400M, la base aérienne d’Orléans deviendra un point focal de la coopération européenne en matière de transport aérien en proposant ses services à d’autres nations.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 273 -->
 
 <!-- tableau id=p273-t140 pages=273 -->
 - **Titre** : IV – CALENDRIER
@@ -10226,7 +9968,6 @@ Les évolutions entre les frégates actuellement en service et les FREMM sont tr
 Performances Il est attendu de ce programme de pouvoir répondre aux quatre grandes fonctions suivantes : - stationnement : création de lignes ;
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -maintenance légère : création ou adaptation de quais industriels ; - maintenance lourde : adaptation de bassins ; - mouvements de munitions : création ou adaptation de quais pyrotechniques.
 
@@ -10267,7 +10008,6 @@ II - CONTENU PHYSIQUE
 L’infrastructure à réaliser intègrera : - l’adaptation de la plateforme, avec la rénovation et la création des chaussés aéronautiques et du balisage nécessaires à l’exploitation du MRTT, comprenant l’avitaillement en carburant des avions et les aires spécifiques ; - l’infrastructure de commandement accueillant les unités opérationnelles ; - un centre de maintenance composé de deux alvéoles distinctes ; - un centre de formation (CF) dont la fonction simulateur ; - un escadron de transit et d’accueil aérien (ETAA) ; - la fiabilisation du réseau HT ; - le déplacement provisoire du dépôt de munitions principal.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 275 -->
 
 L’ensemble 1 du programme est entré en réalisation s’agissant des infrastructures nécessaires à la mise en service opérationnelle du premier MRTT au premier semestre 2015.
 
@@ -10305,7 +10045,6 @@ V – ASPECTS FINANCIERS
 L’écart en CP entre la consommation et la programmation initiale est de - 23,1 M€. La sous-consommation en CP s’explique par la réception d’offres favorables pour l’ensemble 1 du programme (aires aéronautiques, alvéole de maintenance phase 1/2 et parking phase 1/2) qui a induit de moindres engagements en 2015 et par conséquent de moindres besoins de paiements en 2016.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### OPERATION : ACCUEIL RAFALE
 
@@ -10332,7 +10071,6 @@ A ce jour, deux flottilles et trois escadrons de chasse ont été livrés : - en
 Les travaux programmés en 2016 consistaient à finaliser l’infrastructure d’accueil des bancs Mermoz sur la BA 118 de Mont-de-Marsan dont la livraison était prévue en janvier, à réaliser les aménagements des infrastructures d’un escadron conventionnel pour permettre l’accueil d’un escadron à vocation nucléaire sur la BA 113 de Saint-Dizier et à lancer le marché CCAEM des infrastructures d‘accueil du 4e escadron de chasse à Mont-de-Marsan
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 277 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -10370,7 +10108,6 @@ V – ASPECTS FINANCIERS
 La consommation en AE est inférieure de 3,6 M€ à la prévision LFI. Cette sous-consommation s’explique par un décalage de l’opération « parking et bâtiment pour l’accueil RAF4 » du sous-ensemble 4.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### OPERATION: ACCUEIL SAMPT
 
@@ -10409,7 +10146,6 @@ III - DESCRIPTION TECHNIQUE
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 279 -->
 
 <!-- tableau id=p279-t293 pages=279 -->
 - **Titre** : IV - CALENDRIER
@@ -10444,7 +10180,6 @@ Ce programme est destiné à financer les opérations d'infrastructure nécessai
 S’agissant des hélicoptères TIGRE des régiments des forces, les infrastructures doivent permettre d'accueillir 50 appareils sur deux sites : 26 sur la base de Pau et 24 sur la base de Phalsbourg.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 S’agissant des hélicoptères Caïman, les 61 appareils destinés aux régiments seront répartis à hauteur de 24 à Phalsbourg et de 24 à Pau. Le choix de l’affectation, Phalsbourg ou Pau, des 13 appareils restants devant être livrés entre 2022 et 2024 n’est pas encore arrêté.
 
@@ -10492,7 +10227,6 @@ Performances Les principales opérations d’infrastructure (bâtiment de mainte
 (*) Décalage suite aux arbitrages budgétaires sur la partie remisage. (**) Décalage suite au nouveau calendrier de livraison des appareils et au nouveau besoin sur le bâtiment approvisionnement. (***) Décalage suite au nouveau calendrier de livraison des appareils. Rattrapage partiel par la notification de la tranche conditionnelle en même temps que la tranche ferme.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 281 -->
 
 V – ASPECTS FINANCIERS
 
@@ -10527,7 +10261,6 @@ Ce programme vise à réaliser les infrastructures d'accueil nécessaires à l'a
 Ce découpage des opérations est effectif pour l’ensemble des régiments d’infanterie à l’exception des sites du 92 e RI de Clermont-Ferrand pour lequel la réalisation des infrastructures s'est faite en deux phases et du 2 e RIMa de Champagné pour des aléas de marchés. Pour 2016, l’opération prévue à Nîmes portait sur la poursuite des travaux sur l’atelier de maintenance NTI 1-2 et sur les travaux de VRD. Pour 2016, les travaux prévus à Bitche portaient sur l’atelier de maintenance multi technique.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -10568,7 +10301,6 @@ II - CONTENU PHYSIQUE
 Il est prévu : - l’adaptation d’un centre de détection et de contrôle de type ARS (Air control center – Recognised air picture – Sensor fusion post) à Cinq-Mars-La-Pile ; - les travaux préalables d’infrastructure sur de multiples sites pour l’installation de radars haute et moyenne altitude (HMA), de radars 2D ou 3D, de radars d’atterrissage et pour le déplacement de moyens d’aide à la navigation (ILS) ; - l’installation d’un centre multi-missions (CMM) sur la base aérienne 118 de Mont-de-Marsan.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 283 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -10604,7 +10336,6 @@ I - BESOINS OPERATIONNELS
 L'objectif de ce programme est de réaliser les infrastructures nécessaires au programme d’armement Scorpion. Celui-ci demande des adaptations d’infrastructures pour permettre l’accueil des engins blindés de reconnaissance et de combat (JAGUAR) et des véhicules blindés multi-rôle (GRIFFON) afin de disposer de structures de mise en œuvre, de maintenance, de formation des militaires à la maintenance et au pilotage et de créer la force d’expertise et de combat scorpion (FECS).
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ##### 1.2 - Cible
 
@@ -10633,7 +10364,6 @@ La réorganisation de l’armée de terre sur le modèle « Au contact » avec u
 Les dépenses associées à l’opération « Infrastructure SCORPION étape 1 » ont été moindres que prévues en CP (- 5,0 M€). La sous-consommation en CP résulte du décalage en fin d’année de l’engagement travaux de l’EMB (5,5 M€) qui a entraîné un décalage de la majeure partie des paiements en 2017.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 285 -->
 
 #### OPERATION : INFRASTRUCTURE PROJET BALARD, TRAVAUX ANNEXES
 
@@ -10668,7 +10398,6 @@ I - BESOINS OPERATIONNELS
 La vocation de ce programme est d'assurer une rénovation des réseaux électriques en haute tension du port de Brest afin de l’adapter aux besoins actuels et à venir, durant au moins les 3 prochaines décennies. Ces travaux devront évidemment assurer la continuité du service, la non-régression de la sûreté nucléaire des installations et sous-marins nucléaires. Les besoins retenus sont les suivants : - augmentation de la puissance électrique conformément aux besoins ; - augmentation de la fiabilisation des installations électriques ; - création d’un réseau de distribution en haute tension (6,6kV/60Hz) pour le stationnement des navires tout électrique (FREMM, BPC, etc.) et éventuellement durant leur entretien ; - capacité d'accueil de navires étrangers en escale ; - prise en compte des exigences de sûreté nucléaire pour l’alimentation des navires et des installations nucléaires.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ##### 1.2 - Cible
 
@@ -10715,7 +10444,6 @@ V – ASPECTS FINANCIERS
 La consommation en AE a été très légèrement supérieure à la dotation LFI (+ 0,5 M€). Elle résulte d’un avenant au marché relatif à la réalisation du pôle électrique Batterie de Sept et de la centrale de Laninon. Dans le même temps, la sous-consommation en CP s’est élevée à 16 M€. Elle s’explique par un rééchelonnement des besoins ainsi que le traitement d’un contentieux avec le titulaire du marché lié au poste électrique Batterie de Sept qui a également induit un décalage des paiements.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 287 -->
 
 #### OPERATION : RÉNOVATION DES RÉSEAUX ÉLECTRIQUES DE LA BASE NAVALE DE TOULON
 
@@ -10755,7 +10483,6 @@ Performances Les travaux prévus ont pour but de satisfaire les besoins définis
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le dossier d’orientation a présenté les études menées par le SID ayant permis de définir une architecture cible en 2025. En parallèle, afin d’assurer la continuité de service au sein de la base navale, les premiers travaux préliminaires ont débuté en 2013 sur les installations électriques nécessitant en urgence des ajustements et des améliorations. La présentation du dossier de choix / lancement en réalisation en comité ministériel des investissements en février 2016 a permis de lancer le stade de réalisation.
 
@@ -10786,7 +10513,6 @@ Les HIA Sainte Anne et Percy seront qualifiés « trauma center » de niveau 1. 
 Les hôpitaux hors plateforme : les travaux intégreront les travaux de mise aux normes ou d’adaptation, les évolutions des besoins liées au partenariat en cours et signés.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 289 -->
 
 II - CONTENU PHYSIQUE
 
@@ -10829,7 +10555,6 @@ I - BESOINS OPERATIONNELS
 Le programme d'infrastructure « Infrastructure SSA - fonction premier recours » accompagne la transformation du SSA portée par le projet « SSA 2020 » qui  prévoit la création de structures, les centres médicaux des armées de nouvelle génération (CMA-NG), concentrant l'activité administrative et les plateaux techniques et le regroupement d'antennes recentrées sur les activités de soins, d'expertises, de prévention et de préparation opérationnelle.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ##### 1.2 – Cible
 
@@ -10879,7 +10604,6 @@ II - CONTENU PHYSIQUE
 Les infrastructures nécessaires à l’instruction et à l’entraînement des unités élémentaires se décomposent en quatre domaines : - le tir : réalisation de parcours de tir « pour sections et unités élémentaires » ainsi que d’installations de tir technique en espace clos ;
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 291 -->
 
 -l’action en zone urbaine : construction de villages de combat ; - la manœuvre : capacité de manœuvre en combat embarqué et/ou débarqué. Création d’infrastructures permettant un soutien sommaire mais suffisant tels que voiries et réseaux divers, aires de bivouacs (fermes, chalets, camps de toiles), PC de manœuvre, zones de stationnement temporaire de munitions, hébergement et ordinaires de manœuvre ; - l’aguerrissement : capacité d’instruction et d’entraînement, création de parcours de fatigue et d’aguerrissement, de bases opérationnelles avancées et de postes opérationnels de contacts.
 
@@ -10920,7 +10644,6 @@ La consommation a été inférieure aux prévisions : - 7,5 M€ en AE et – 3,
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p292-t164 pages=292 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -10965,7 +10688,6 @@ La consommation a été inférieure aux prévisions : - 7,5 M€ en AE et – 3,
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 293 -->
 
 <!-- tableau id=p293-t136 pages=293 -->
 - **Titre** : ÉCHEANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS
@@ -11013,7 +10735,6 @@ La consommation a été inférieure aux prévisions : - 7,5 M€ en AE et – 3,
 L'action 5 regroupe les crédits permettant de développer et de maintenir les systèmes d'information d'administration et de gestion (SIAG) ainsi que les grands systèmes d'information logistique (SIL) du ministère. La totalité des métiers du ministère a recours aux SIAG pour assurer les activités de gestion courante. Par ailleurs, les structures intégrées de soutien et certains services mettent en œuvre les SIL afin de garantir la disponibilité des équipements indispensables au soutien des forces. La commission des SIAG est l'instance de pilotage de ces systèmes d’information du ministère. Présidée par le Secrétaire général pour l’administration, elle est notamment chargée d'approuver le schéma directeur des SIAG du ministère, d’autoriser le lancement de tous les projets de SIAG et d’entériner l'attribution des crédits.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -11056,7 +10777,6 @@ Le financement de cette action par l’opération stratégique EAC est subdivis�
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 295 -->
 
 Analyse de la consommation par ordre décroissant du volume financier des activités :
 
@@ -11081,7 +10801,6 @@ Ressources immobilières : + 2,0 M€ en AE et + 1,5 M€ en CP Le projet SIMEO 
 Achat Public : - 0,8 M€ en AE et - 0,8 M€ en CP L'ajournement du prononcé de la vérification d'aptitude sur le projet ALPHA (système d’information unique pour les achats courants et métiers) a limité la consommation en CP et a décalé en 2017 les dernières commandes d'évolutions.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Archives, bibliothèques, documentation, musée: - 4,1 M€ en AE et - 1,3 M€ en CP La diminution de la consommation en AE et en CP s'explique par le report du système de gestion de bibliothèques numériques (CLADE - appel d'offres déclaré infructueux) et le report de calendrier du système d’information d’archivage (ARCHIPEL NG - consolidation du besoin).
 
@@ -11109,7 +10828,6 @@ Les autres activités : + 0,8 M€ en AE et - 0,11 M€ La refonte du site intra
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 297 -->
 
 <!-- tableau id=p297-t163 pages=297 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
@@ -11157,7 +10875,6 @@ Cette action, structurée en deux sous-actions, regroupe les crédits destinés 
 SOUS-ACTION n°03 : Reconversion
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### CONTENU DE LA SOUS-ACTION
 
@@ -11192,7 +10909,6 @@ Dans le détail, les écarts relèvent des opérations budgétaires (OB) suivant
 #### OB « Accompagnement de la reconversion »
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 299 -->
 
 Cette OB affiche une surconsommation de +1,9 M€ en AE soit +6% par rapport à la LFI. Cet écart résulte des dépenses de formation professionnelle, des frais de déplacements associés et d’un nombre plus important que prévu de dossiers de remboursement des VAE et de cycles d’enseignement. En CP, l’OB affiche une sous-consommation de -1,8 M€, soit -6% par rapport à la LFI. Cette diminution s’explique par la fin du marché AFPA DEFMOB qui a impacté le volume et le rythme des paiements (bons de commande collectifs à paiement partiel bimestriel). Le passage à des bons de commande individuels pour treize marchés de prestations de formation professionnelle participe également au fait que la consommation soit inférieure à la prévision.
 
@@ -11230,7 +10946,6 @@ Cette sous-action regroupe les crédits propres à l’action sociale du minist�
 La dotation de cette sous-action a permis d’assurer la continuité des prestations sociales aux ressortissants du ministère et la mise en œuvre des actions de formation.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -11266,7 +10981,6 @@ Cette OB couvre la prestation-repas dite « prime ASA », dont le montant indivi
 La sous-consommation de -1,1 M€ en AE, soit 17% par rapport à la LFI et de -1,4 M€  en CP, soit -21% par rapport à la LFI résulte principalement des avances réalisées par divers services du ministère dont le remboursement a été décalé en raison de l’émission tardive des factures internes en fin de gestion.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 301 -->
 
 #### OB « Action sociale – Accompagnement RH en faveur du handicap »
 
@@ -11305,7 +11019,6 @@ Garde d'enfants : ces crédits, afférents aux marchés de réservation de berce
 Actions collectives : ces dépenses englobent les prestations sociales collectives telles que les actions sociales communautaires et culturelles (ASCC) au profit des personnels stationnés en opérations extérieures et le soutien psychologique au profit des familles de militaires en opérations extérieures ou intérieures. La consommation est inférieure de -0,7 M€ en AE et -0,8 M€ en CP par rapport à la prévision LFI. Les ressources disponibles ont été redéployées pour financer les postes de dépenses déficitaires comme la protection sociale complémentaire (PSC) ou les dépenses relatives à l’accompagnement du handicap.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Soutien aux structures : ce poste couvre l'ensemble des dépenses liées au soutien et à l'entretien courant des immeubles dont la DRH-MD est attributaire (établissements sociaux et familiaux, centres de vacances), gérés par l'IGéSA. La sous-consommation sur ce poste de dépense (- 0,3 M€ en AE et en CP) est liée principalement au décalage entre la programmation des travaux et leur réalisation.
 
@@ -11346,7 +11059,6 @@ Les ressources extrabudgétaires sont nettement inférieures aux prévisions ini
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 303 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -11393,7 +11105,6 @@ Les ressources extrabudgétaires sont nettement inférieures aux prévisions ini
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### CONTENU DE L'ACTION
 
@@ -11428,7 +11139,6 @@ Les principales mesures ont été les suivantes :
 - le soutien aux commémorations du centenaire de la première guerre mondiale via le financement de coéditions et de productions audiovisuelles.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 305 -->
 
 #### DEPENSES DE L’AGREGAT FONCTIONNEMENT
 
@@ -11470,7 +11180,6 @@ OB « patrimoine et actions culturelles » : Cette OB affiche une sous-consommat
 OB « subventions et transferts » : Cette OB regroupe les subventions pour charges de service public (SCSP) et les dotations en fonds propres (investissement) attribuées aux trois musées, ainsi que les subventions versées à divers organismes pour des opérations à vocation culturelle ou éducative (subventions associatives pour des projets en rapport avec l’histoire militaire, bourses de thèse en histoire de la défense allouées sur des critères d’excellence, prix d’histoire militaire). Elle affiche une surconsommation de +60,2 M€ en AE, soit +220% par rapport à la LFI et de +7,8 M€ en CP, soit +29% par rapport à la LFI.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p306-t153 pages=306 -->
 - **Titre** : Les SCSP (titre 3) et les dotations en fonds propres (titre 7) versées aux musées se répartissent comme suit :
@@ -11521,7 +11230,6 @@ La perception d’attributions de produits a été plus faible que prévue du fa
 SOUS-ACTION n°02 : Gestion et communication des archives historiques de la Défense
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 307 -->
 
 #### CONTENU DE LA SOUS-ACTION
 
@@ -11564,7 +11272,6 @@ La sous-consommation sur l’OS FAS est de -2,1 M€ en AE, soit -40% par rappor
 La sous-consommation de -51 k€ en AE, soit -23% par rapport à la LFI et de -0,1 M€ en CP, soit -49% par rapport à la LFI, correspond au montant des crédits transférés au programme 178 pour le soutien dans le cadre des dépenses relevant de cette OB (frais postaux, maintien en condition du matériel bureautique).
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### OB « Formation et instruction »
 
@@ -11619,7 +11326,6 @@ L'écart entre l'exécuté et la prévision LFI s'explique notamment par le déf
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 309 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -11662,7 +11368,6 @@ L’action 10 concerne l’accompagnement des restructurations engagées dans le
 -un accompagnement économique des restructurations, qui recourt aux crédits alloués au fonds pour les restructurations de la défense (FRED), dont le rôle est d’intervenir sur les zones d’emploi qui connaissent une diminution significative de l’activité militaire ou industrielle de défense. Ces crédits ont vocation à favoriser le développement d’activités nouvelles pour atténuer l’impact économique des restructurations dans ces zones ;
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -la mise en œuvre d’un nouveau plan de stationnement, qui concentre les crédits de la politique immobilière gérés par la direction de la mémoire, du patrimoine et des archives (DMPA), afin de réaliser l’adéquation du parc immobilier aux besoins du ministère, en cédant les emprises devenues inutiles et en adaptant ou en densifiant celles dont la destination est modifiée.
 
@@ -11700,7 +11405,6 @@ Cette OB affiche une sous-consommation des crédits (- 0,09 M€ en AE et - 0,1 
 #### OB « Formation et instruction »
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 311 -->
 
 Cette OB recouvre les dépenses engagées au titre de la formation et de la réorientation du personnel civil dont l'organisme d'emploi est concerné par les mesures de restructuration. Elle affiche une sous-consommation de -0,05 M€ en AE, soit une évolution de -21% par rapport à la LFI et une surconsommation de +0,07 M€ en CP, soit une évolution de +33% par rapport à la LFI. La consommation réelle de la gestion écoulée sur cette OB est quasi conforme aux dépenses programmées en LFI 2016. La diminution constatée en CP s’explique par le décalage technique des AE/CP (paiements d’engagements antérieurs, opérés sur l’année 2015) et celle des AE par le fait qu’un seul agent a demandé à bénéficier d’un accompagnement individuel spécifique pour une réorientation professionnelle vers le secteur privé.
 
@@ -11733,7 +11437,6 @@ En 2016, 428 projets, opérations ou tranches d’opérations ont été réalis�
 -des contrats de redynamisation de sites de défense (CRSD pour 12,58 M€) ;
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -des plans locaux de redynamisation de tels sites (PLR pour 3,77 M€) ; - des dossiers de commission nationale du FRED (CN pour 2,99 M€) ; - des contrats de plan État-région (CPER pour 1,17 M€) ; - le financement de quatre pôles de compétitivité (1,96 M€).
 
@@ -11775,7 +11478,6 @@ Sur l’OB « Restructurations - gardiennage des emprises libérées », la surc
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 313 -->
 
 Total 15,94 4,63 0,10 11,41 3,87
 
@@ -11804,7 +11506,6 @@ Service de santé des armées (1,2 M€) : En 2016, les principales opérations 
 Service des essences des armées (1,2 M€) : En 2016, les principales opérations de restructurations portées par le SEA sont :
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -sur de nombreuses communes : démantèlement d’infrastructures pétrolières et gestion environnementale (dépollution) (1,1 M€) ; - sur de nombreuses communes : adaptation des dépôts impactés par la réorganisation (0,1 M€).
 
@@ -11851,7 +11552,6 @@ Divers organismes (2,9 M€) : En 2016, les principales opérations de restructu
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 315 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -11898,7 +11598,6 @@ Divers organismes (2,9 M€) : En 2016, les principales opérations de restructu
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -11953,7 +11652,6 @@ Cette opération stratégique (OS) a pour objet le soutien des directions d’ad
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 317 -->
 
 Au regard des prévisions, la consommation des crédits de l’OS FAS est supérieure de +77,4 M€ en AE et +12,5 M€ en CP, soit une augmentation de +22 % en AE et +3 % par rapport à la LFI 2016. La situation en AE résulte principalement des évolutions de besoin au sein de l’OB « Fonctionnement courant » suite à l’anticipation du plan de renouvellement des VLGC, décidée en fin de gestion, et à des avenants au titre du PPP Balard.
 
@@ -11974,7 +11672,6 @@ Par rapport aux prévisions, la consommation est supérieure de +84 M€ en AE (
 -« Habillement et protection des individus – hors EPP » : Sous-consommation de 0,08 M€ soit -43 % en AE et en CP par rapport à la LFI 2016.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -Ces dépenses, liées à des contraintes réglementaires et au renouvellement des équipements, peuvent varier significativement d’une année sur l’autre. En effet, ces dépenses sont dépendantes de l’utilisation des équipements (état d’usures), de besoins nouveaux pour le personnel nouvellement affecté, et des normes techniques en matière de protection.
 
@@ -12009,7 +11706,6 @@ Cette OB affiche une sous-consommation de - 0,04 M€ en CP (soit - 26 % par rap
 Cette OB affiche une sous-consommation de - 0,05 M€ en AE et en CP (soit - 16 % en AE et en CP par rapport à la LFI 2016). Les prévisions initiales relatives au nombre de mutations, destinations concernées (métropole, outre-mer ou étranger) et composition de la population (nombre d’ayants droit associés) ont été surévaluées. L’évaluation initiale, calculée sur la base des dépenses constatées au cours des trois dernières années s’est révélée supérieure au besoin réel.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 319 -->
 
 #### OB « Prestations intellectuelles »
 
@@ -12042,7 +11738,6 @@ Les attributions de produits dont bénéficie la DICoD reposent sur des recettes
 S’agissant de l’OB « Fonctionnement courant », l'écart s'explique par la prise en compte en 2016 de recettes liées à des ventes qui n'ont pas pu être réalisées en 2015. En effet, la réorganisation des ventes par France Domaine en 2015 (les ventes s'effectuant désormais à un niveau local et non plus national) a nécessité la définition de nouvelles modalités d'organisation, entraînant un décalage des ventes sur l'année 2016.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -12088,7 +11783,6 @@ Au même titre, une dotation (0,4 M€) est attribuée pour le recours par le DS
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 321 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -12127,7 +11821,6 @@ Au même titre, une dotation (0,4 M€) est attribuée pour le recours par le DS
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p322-t174 pages=322 -->
 - **Titre** : ACTION N° 51 Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
@@ -12174,7 +11867,6 @@ Au même titre, une dotation (0,4 M€) est attribuée pour le recours par le DS
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 323 -->
 
 <!-- tableau id=p323-t187 pages=323 -->
 - **Titre** : ACTION N° 55 Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
@@ -12212,7 +11904,6 @@ Au même titre, une dotation (0,4 M€) est attribuée pour le recours par le DS
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p324-t174 pages=324 -->
 - **Titre** : ACTION N° 58 Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
@@ -12259,7 +11950,6 @@ Au même titre, une dotation (0,4 M€) est attribuée pour le recours par le DS
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 325 -->
 
 <!-- tableau id=p325-t150 pages=325 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -12306,7 +11996,6 @@ Au même titre, une dotation (0,4 M€) est attribuée pour le recours par le DS
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p326-t193 pages=326 -->
 - **Titre** : ACTION N° 66 Rayonnement et contribution extérieure
@@ -12335,7 +12024,6 @@ Au même titre, une dotation (0,4 M€) est attribuée pour le recours par le DS
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 327 -->
 
 ## OPÉRATEURS
 
@@ -12356,7 +12044,6 @@ Les crédits de subventions pour charges de service public comprennent le financ
 Des erreurs d'imputation en catégorie 32 en AE et en CP de dépenses relatives au maintien en conditions d'infrastructures et à des investissements capacitaires expliquent un écart avec la JPE.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 #### CONSOLIDATION DES EMPLOIS
 
@@ -12400,7 +12087,6 @@ S'agissant des emplois des opérateurs, la réalisation 2016 respecte le plafond
 A l'exception de l'ECPAD, l'exécution 2016 des plafonds d'emplois des opérateurs est très proche du plafond, le différentiel de postes non pourvus s'expliquant par la vacance frictionnelle. S'agissant de l'ECPAD, l'écart entre la prévision et l'exécution s'explique notamment par des difficultés de recrutements liés à la spécificité des métiers, ainsi que par le décalage de certains recrutements.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 329 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -12432,7 +12118,6 @@ Au titre du soutien qu’il apporte au délégué à la sûreté nucléaire et �
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016 (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur 172 / Recherches scientifiques et technologiques pluridisciplinaires .
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 #### ECPAD - Etablissement de communication et de production audiovisuelle de la défense
 
@@ -12476,7 +12161,6 @@ L’intégralité de la subvention pour charges de service public votée en LFI 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 331 -->
 
 <!-- tableau id=p331-t130 pages=331 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -12527,7 +12211,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 Au titre de l'année 2016, la SCSP a permis de couvrir 100 % des dépenses de personnel et 80 % des dépenses de fonctionnement. 50 % des crédits et 60 % des ETP ont été consacrés aux missions de service public (production audiovisuelle, conservation et valorisation des archives, formations aux métiers de l'image). Les dépenses d'entretien et de valorisation du patrimoine immobilier représentent 14 % des dépenses totales de l'établissement qui ne perçoit pas à ce titre de dotation en fonds propres de l’État. Parmi les missions de l'établissement, celle tenant à la production audio-visuelle prédomine du point de vue financier.
 
@@ -12586,7 +12269,6 @@ Les recettes encaissées, toutes origines confondues, s'élèvent à 21,55 M€ 
 - recettes propres : 3,19 M€ contre 2,56 M€ prévus au budget initial 2016. Elles se composent de prestations audiovisuelles, de ventes de droits d'images et de coproductions, de ventes de produits finis et enfin d'autres recettes dont les recettes de l’École des métiers de l'image et de recettes liées aux revues de la défense.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 333 -->
 
 Les dépenses totales s'élèvent à 21,62 M€  en CP contre 28,74 M€ en programmation au budget initial 2016. Les raisons de ce décalage sont liées :
 
@@ -12630,7 +12312,6 @@ Les dépenses totales s'élèvent à 21,62 M€  en CP contre 28,74 M€ en prog
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p334-t148 pages=334 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12670,7 +12351,6 @@ Les crédits versés à partir du programme 212 et imputés à l’action 11 «P
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016 (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur 190 / Recherche dans les domaines de l'énergie, du développement et de la mobilité durables .
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 335 -->
 
 #### Musée de l'air et de l'espace
 
@@ -12712,7 +12392,6 @@ En exécution, les subventions prévues ont été versées réserve de précauti
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p336-t130 pages=336 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -12763,7 +12442,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 337 -->
 
 Les tableaux votés lors du conseil d'administration ne permettent pas de retracer l'exécution budgétaire 2016 du musée.
 
@@ -12825,7 +12503,6 @@ Les tableaux votés lors du conseil d'administration ne permettent pas de retrac
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p338-t126 pages=338 -->
 - **Unité** : (en milliers d’euros)
@@ -12862,7 +12539,6 @@ Les tableaux votés lors du conseil d'administration ne permettent pas de retrac
 L'écart entre le plafond d'emplois voté en LFI et l'exécution est très faible et s'explique par  la vacance frictionnelle.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 339 -->
 
 #### Musée de l'armée
 
@@ -12907,7 +12583,6 @@ En exécution, les subventions prévues ont été versées réserve de précauti
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p340-t130 pages=340 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -12956,7 +12631,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 341 -->
 
 Les tableaux votés lors du conseil d'administration ne permettent pas de retracer l'exécution budgétaire 2016 du musée.
 
@@ -13018,7 +12692,6 @@ Les tableaux votés lors du conseil d'administration ne permettent pas de retrac
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p342-t126 pages=342 -->
 - **Unité** : (en milliers d’euros)
@@ -13067,7 +12740,6 @@ Les travaux de maîtrise des risques comptables et financiers y ont également f
 Le bilan de la mise en œuvre de la stratégie de la politique immobilière au titre de l’année 2016 sera présenté lors du conseil prévu en juin 2017.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 343 -->
 
 <!-- tableau id=p343-t144 pages=343 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -13125,7 +12797,6 @@ Les subventions versées en LFI 2016 par le programme 212 se décomposent ainsi 
 (1) voté
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 Le montant de la subvention pour charges de service public (SCSP) intègre la dotation initiale (5,80 M€), la compensation de la gratuité enseignants et une subvention exceptionnelle visant à compenser la baisse de billetterie due à la conjoncture post-attentats (0,12 M€), ainsi qu'une subvention exceptionnelle de 0,19 M€ visant à permettre le recrutement d'une équipe projet qui accompagnera la rénovation du site de Chaillot. Ce versement a été, par erreur, imputée en catégorie 32 et explique le décalage entre la réalisation 2016 figurant dans les comptes de l’État et le montant figurant dans les comptes de l'opérateur. Les autres produits, inscrits en ressources du tableau de financement, correspondent aux ressources propres de l'établissement.
 
@@ -13168,7 +12839,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 345 -->
 
 <!-- tableau id=p345-t149 pages=345 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13228,7 +12898,6 @@ Au titre de l'exercice 2016, le MNM présente un solde budgétaire très positif
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p346-t126 pages=346 -->
 - **Unité** : (en milliers d’euros)
@@ -13273,7 +12942,6 @@ On peut notamment mentionner en métropole son intervention au large du port de 
 Outre-mer, l'activité a été conduite principalement dans le Pacifique par les moyens dédiés du Groupe Océanographique du Pacifique (GOP). En Nouvelle-Calédonie, les travaux réalisés ont porté par exemple sur l'achèvement du levé des approches de Poro initié en 2014. En Polynésie française, les levés des passes et du lagon Sud-Ouest de Raiatea aux Gambiers ont été réalisés et des travaux de spatio-préparation ont été conduits à Tauere.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 347 -->
 
 L'établissement a également conforté son soutien à la politique de défense. Dans ce cadre, peuvent être cités notamment deux déploiements, réalisés depuis Brest, du système déployable d'hydrographie militaire (SDHM) et des levés dans les zones fréquentées par les bâtiments de la marine nationale conduits principalement en Atlantique nord-est. Les compétences du SHOM, entretenues et développées notamment au travers de ses activités de recherche sont mises au service des programmes et opérations d'armement en lien avec le domaine HOM (hydrographie, océanographie et météorologie militaires), de l'acquisition de données jusqu'à leur exploitation. Participant au programme GEODE4D comme assistant à la maîtrise d'ouvrage de la direction générale de l'armement (DGA), le SHOM a apporté les soutiens attendus en 2016 pour la préparation du marché du sous-système d'environnement dédié.
 
@@ -13301,7 +12969,6 @@ L'écart entre les prévisions de subvention pour charges de service public de l
 Par ailleurs, la différence entre l'exécution 2016, soit 40,07 M€ et le montant de SCSP affiché au compte financier (39,66 M€) s'explique par le versement en catégorie 32 des subventions destinées à financer les programmes d'investissement d'avenir PING et ARCHIPEL (410 k€).
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 #### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -13346,7 +13013,6 @@ L'exercice s'achève sur un résultat bénéficiaire de 3,2 M€, en baisse de 1
 Les ressources inscrites au compte financier au titre du financement de l'actif par l’État (550 k€) correspondent aux recettes fléchées d'investissement versées à l'établissement, notamment dans le cadre du projet Litto3D réalisé conjointement par le SHOM et l'Institut géographique national (IGN), visant à établir une base de données altimétriques.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 349 -->
 
 #### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -13393,7 +13059,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p350-t125 pages=350 -->
 - **Unité** : (en milliers d’euros)
@@ -13450,7 +13115,6 @@ Sur le plan financier, l'exercice 2016 se caractérise par des recettes budgéta
 La subvention pour charges de service public, soit 39,66 M€, représente les trois quarts des recettes globalisées de l'établissement. Elle a fait l'objet de deux versements, sans levée de la réserve de précaution. Le budget initial 2016 ne prévoyait l'octroi d'aucun financement globalisé de l’État, hors SCSP.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 351 -->
 
 Les ressources propres de l'établissement provenant notamment des ventes de cartes numériques et physiques et des prestations commerciales (formations, expertises) s'établissent à 5,95 M€, en baisse par rapport aux hypothèses de construction du budget initial (6,24 M€) et des deux budgets rectificatifs qui avaient revu ces prévisions fortement à la hausse pour envisager un montant prévisionnel de 7,39 M€ à la fin 2016.
 
@@ -13506,7 +13170,6 @@ Le solde budgétaire de l'exercice 2016 est excédentaire de 437 k€.
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLR 2016 -->
 
 La réalisation 2016 du plafond d'emplois de l'opérateur est proche du plafond d'emplois voté en LFI.
 
@@ -13523,7 +13186,6 @@ La réalisation 2016 du plafond d'emplois de l'opérateur est proche du plafond 
 (1)  Somme des crédits encaissés / consommés par l’opérateur en 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 353 -->
-<!-- entete-page: PROGRAMME 146 -->
 
 # Équipement des forces
 
@@ -13539,7 +13201,6 @@ La réalisation 2016 du plafond d'emplois de l'opérateur est proche du plafond 
 <!-- /sommaire -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -13568,7 +13229,6 @@ Les engagements au profit de l’équipement des forces pour l’année 2016 ont
 Le programme 146 regroupe les programmes et opérations d’armement permettant d’acquérir ou de maintenir les capacités prévues par la politique de défense et traduites dans la loi de programmation militaire. Il s’agit, dans la durée, de garantir la mise en service de matériels permettant de remplir les contrats opérationnels fixés aux forces armées. Cinq systèmes de forces structurent le programme et fédèrent, dans une logique interarmées, les moyens qui répondent à des besoins opérationnels.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Équipement des forces Programme n° 146 355 -->
 
 Le système de forces « Dissuasion », garantie fondamentale de la sécurité nationale, est au cœur des moyens qui permettent à la France d’affirmer son autonomie stratégique. En 2016, la crédibilité technique des composantes océanique et aéroportée a été renforcée par des réalisations importantes : la livraison d’un lot de missiles M51 et le lancement en réalisation de la rénovation à mi-vie du système d’arme nucléaire ASMPA. La crédibilité de la posture a également bénéficié des lancements du stade d’élaboration du programme de sous-marins SNLE 3G.
 
@@ -13585,7 +13245,6 @@ Au sein du programme, certaines acquisitions complémentaires, non planifiées d
 La loi de finances pour 2017 est conforme à la loi de programmation militaire 2014-2019 actualisée dont l'exécution nécessite l'utilisation de l'intégralité des ressources.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Équipement des forces Programme n° 146 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13602,7 +13261,6 @@ La loi de finances pour 2017 est conforme à la loi de programmation militaire 2
 #### INDICATEUR 2.2 Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 357 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13645,7 +13303,6 @@ Système de forces « Commandement et maitrise de l’information »    :
 - les systèmes de commandement et conduite des opérations aériennes (SCCOA étape 3 et étape 4), - le système d’information SI TERRE, - le système d’environnement géophysique GEODE 4D, - le système d’information des armées SIA, - le système de transmission par satellites SYRACUSE III, - le réseau de transmission hautes fréquences MELCHIOR,
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 - le réseau IP de force aéronavale RIFAN étape 2, - les moyens techniques de cyberdéfense MTLID, - le réseau tactique de zone ASTRIDE phase 2, - le système de communication d’élongation de projection et de théâtre COMCEPT, - le système ROEM Stratégique, - le système de renseignement CERES, - la rénovation « mi-vie » des appareils de type E-3F AWACS (SDCA), - l’avion léger de surveillance et de reconnaissance ALSR (ex ALSA2R), - le système de drone MALE, - le système de drone tactique SDT, - le système de renseignement CUGE - l’opération CERBERE, - le programme contact intégration véhicules.
 
@@ -13664,7 +13321,6 @@ Système de forces « Protection et sauvegarde »   :
 La liste des principales livraisons valorisées réalisées est fournie ci-dessous : SIA : livraison de 10 modules projetables, Cyber (MTLID) : livraison du 1er chiffreur PMS et de 3 stations, COMCEPT : livraison de 105 stations, ASTRIDE phase 2 : livraison de 16 stations, COUGAR rénové : livraison de 4 hélicoptères, TIGRE : livraison de 6 hélicoptères dont 4 livrés au titre du PAP 2016, NH 90 : livraison de 4 hélicoptères TTH et 2 hélicoptères NFH, MDCN : réception de 2 missiles, Exocet : livraison de 8 kits SM39, FSAF : livraison de 1 système SAMP/T, de 16 Aster 15 et 8 Aster 30 B1, A400M : livraison de 2 avions, SDCA rénovation mi-vie : livraison de 1 avion, AASM : livraison de 124 kits, Rafale : livraison de 6 Rafale et 3 Rafale rétrofités, MU90 : livraison de 25 torpilles, FREMM : livraison d’1 frégate FREMM, B2M : livraison de 2 bâtiments, Adaptation M51 : livraison de l’adaptation du sous-marin « Le Triomphant », M51 : livraison de 1 lot de missiles M51, EPC : livraison de 1 800 EPC, PPT : livraison de 281 véhicules.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 359 -->
 
 #### INDICATEUR 1.2 Evolution annuelle moyenne des délais de réalisation des opérations d'armement principales
 
@@ -13709,7 +13365,6 @@ Pour le système de forces « Projection-mobilité-soutien », la progression da
 -les livraisons de 4 hélicoptères COUGAR rénovés, de 2 hélicoptères NH 90 version NFH, de 4 hélicoptères NH 90 version TTH, de 2 avions de transport A400M, de 1 800 équipements pour parachutistes EPC et de 281 premiers camions PPT ;
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 -le lancement des stades de réalisation de FoMEDEC et C-130 Modernisation.
 
@@ -13757,7 +13412,6 @@ Source des données : ce sous-indicateur est constitué à partir des informatio
 Mode de calcul : montant cumulé des intérêts moratoires versés sur l’année considérée au titre des dépenses pour l’équipement des forces (hors transferts CEA) par les ordonnateurs DGA.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 361 -->
 
 Sous-indicateur 2.1.2 : Montants des intérêts moratoires versés/montant des paiements.
 
@@ -13796,7 +13450,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2016 une di
 Les devis des principales opérations d’armement sont suivis individuellement chaque année. Ils sont définis suivant des données physiques et calendaires consolidées au début de chaque stade, dans le cadre d’une démarche qualité, reconnue et certifiée.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -13913,10 +13566,8 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 365 -->
 
 <!-- tableau id=p365-t256 pages=365-367 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -14039,10 +13690,8 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 367 -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -14155,10 +13804,8 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 371 -->
 
 <!-- tableau id=p371-t256 pages=371-373 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -14272,10 +13919,8 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 373 -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p374-t237 pages=374 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -14310,7 +13955,6 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 375 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -14355,7 +13999,6 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p376-t138 pages=376 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -14404,7 +14047,6 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 377 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -14529,7 +14171,6 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 379 -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
@@ -14561,7 +14202,6 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 381 -->
 
 <!-- tableau id=p381-t162 pages=381 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€)
@@ -14621,7 +14261,6 @@ La présentation des crédits et des dépenses fiscales rend compte des données
 Les reports de crédits en AE s’élèvent à 9 024,6 M€, dont 9 022,6 M€ ouverts par arrêté de reports du 1er mars 2016 et 2 M€ ouverts par arrêté de reports du 29 mars 2016. En CP, 592 M€ ont été ouverts par arrêté de reports du 29 mars 2016.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### Loi de finances rectificatives
 
@@ -14650,7 +14289,6 @@ Les rattachements de fonds de concours (9,2 M€ en AE et en CP) et d’attribut
 -de recettes provenant de prestations diverses effectuées par la défense dans le cadre de sa mission en métropole (50,6 M€), outre-mer et à l’étranger (3,2 M€) ; - de redevances diverses, concessions de licences et cessions de droits de propriété industrielle consenties par la défense (19,1 M€) ; - de la participation aux opérations de dégagement d’une fréquence hertzienne (5,1 M€) ; - du co-financement par le fonds européen pour les frontières extérieures du système d’information SPATIONAV (3,7 M€) ; - des remboursements d’essais effectués pour les gouvernements étrangers et des redevances contractuelles perçues au profit de la défense (2,1 M€) ; - du produit des cessions de biens mobiliers (2,6 M€) ; - du remboursement des frais de contrôles effectués pour la délivrance des certificats de navigabilité et de limitation des nuisances en métropole (1,3 M€).
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 383 -->
 
 <!-- tableau id=p383-t150 pages=383 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -14677,7 +14315,6 @@ Les crédits en AE et en CP de la réserve de précaution ont, par la suite, ét
 -200 M€ en AE le 16 décembre 2016 ; - 400 M€ en AE le 21 décembre 2016 ; - 200 M€ en CP le 26 décembre 2016 - 118,3 M€ en AE et 434 M€ en CP le 27 décembre 2016 ; - 252,3 M€ en AE et en CP le 29 décembre 2016.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p384-t161 pages=384 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -14713,7 +14350,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 385 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -14766,7 +14402,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ECHEANCIERS DES PAIMENTS (EN M€)
 
@@ -14805,7 +14440,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Maître d’œuvre industriel : Airbus Safran Launchers, issu de la fusion des activités lanceurs d’Airbus Defence and Space et d’Herakles. Maîtrise d’œuvre Airbus Safran Launchers ou maîtrise d’ouvrage ESID Brest pour l’adaptation des infrastructures des pyrotechnies, en fonction des bâtiments à adapter. Sur le plan industriel, ce programme a des liens avec l’activité lanceurs spatiaux, ces derniers étant aussi fabriqués par Airbus Safran Launchers.
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 387 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -14865,7 +14499,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les principaux engagements 2016 couvrent la poursuite des travaux de développement et de production du missile M51 dans ses différentes versions.
 
@@ -14916,7 +14549,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 389 -->
 
 V – ASPECTS FINANCIERS
 
@@ -14966,7 +14598,6 @@ I - BESOINS OPERATIONNELS ET DESCRIPTION TECHNIQUE
 Le système d’armes ASMPA (air sol moyenne portée amélioré) est entré en service en 2009 sur Mirage 2000N K3 et en 2010 sur Rafale. Le missile ASMPA emporte la charge nucléaire de nouvelle génération TNA (tête nucléaire aéroportée).
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le programme est clos depuis 2012. La réalisation de sa rénovation à mi-vie a été lancée en 2016.
 
@@ -15028,7 +14659,6 @@ L’écart entre l’affectation réalisée et la prévision est lié à des cho
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 391 -->
 
 <!-- tableau id=p391-t152 pages=391 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -15068,7 +14698,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p392-t140 pages=392 -->
 - **Titre** : 3.2 – Tableau des engagements et des paiements (en M€)
@@ -15101,7 +14730,6 @@ Elle comprend notamment :
 -les opérations nécessaires à l’adaptation opérationnelles des sous-marins nucléaires lanceurs d’engin (SNLE) depuis l’admission au service actif du Triomphant, premier SNLE de nouvelle génération de la série ; - les opérations de modernisation du bâtiment d’expérimentation et de mesure (BEM) Monge ; - le démantèlement nucléaire et la déconstruction des SNLE type « Le RedoutableM4 » ; - le démantèlement du système d’armes M45 (dont la mise en place d’un moyen de destruction biologique des propergols) et des installations associées ; - les opérations de mise à hauteur et de maintien à niveau des infrastructures et équipements nécessaires à l’exploitation des installations de Cherbourg et des sous-marins nucléaires en construction ou en démantèlement et déconstruction (SNLE type « Le Redoutable M4 ») ; - des travaux d’infrastructure dédiée à la composante aéroportée ; - la production et le recyclage des matières nucléaires premières pour les armes nucléaires et les chaufferies ; - l’entretien et l’adaptation des moyens d’essai à terre de la propulsion nucléaire navale ; - la fin des travaux d’amélioration des contre-mesures du Mirage 2000N ;
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 393 -->
 
 -les rénovations de l’avionique des ravitailleurs C-135FR et KC-135 R (conformité à la réglementation de la circulation aérienne générale), ainsi que l’application à ces appareils de diverses modifications nécessaires pour la réalisation des missions ou la sécurité des vols.
 
@@ -15136,7 +14764,6 @@ Les écarts en engagements et en paiements sont expliqués au paragraphe 3.3.
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p394-t140 pages=394 -->
 - **Titre** : 3.3 – Tableau des engagements et des paiements (en M€)
@@ -15165,7 +14792,6 @@ Pour l’OB « Nucléaire », les principaux engagements 2016 couvrent :
 -les études scientifiques et technologiques dans le domaine de la propulsion nucléaire ; - l’exploitation et la rénovation des installations du CEA (centre de Cadarache) qui assurent les missions au service de la propulsion nucléaire (dont la poursuite de la réalisation du réacteur d’essai RES) ; - l’exploitation et la modernisation de l’outil industriel du CEA/DAM, pour répondre notamment aux besoins futurs de production et de recyclage des matières nucléaires.
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 395 -->
 
 #### SOUS-ACTION N° 06-22 Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des forces - toutes opérations
 
@@ -15202,7 +14828,6 @@ III – ASPECTS FINANCIERS
 Les écarts en engagement et en paiement sont expliqués au paragraphe 3.3.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p396-t140 pages=396 -->
 - **Titre** : 3.2 - Tableau des engagements et des paiements (en M€)
@@ -15237,7 +14862,6 @@ Cette sous-action assure :
 Elle contribue également à la modernisation des moyens de télécommunications fixes permettant le fonctionnement des chaînes critiques nécessaires à la permanence du commandement (service de communication résilient du programme DESCARTES), en complément de la sous-action n° 41 de l’action 7 : Communiquer – DESCARTES.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 397 -->
 
 II - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -15292,7 +14916,6 @@ Pour l’OB « Dissuasion : transmissions stratégiques », l’écart entre l�
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les principaux engagements 2016 couvrent :
 
@@ -15337,7 +14960,6 @@ IV - CALENDRIER - DATES CLES
 L’échéancier des commandes-livraisons du SNLE 3G sera consolidé au lancement du stade de réalisation.
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 399 -->
 
 V – ASPECTS FINANCIERS
 
@@ -15390,7 +15012,6 @@ Les principaux engagements 2016 couvrent le lancement des travaux de développem
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p400-t150 pages=400 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -15450,7 +15071,6 @@ Les principaux engagements 2016 couvrent le lancement des travaux de développem
 L’écart relatif au montant des engagements restant à payer fin 2015 résulte de la prise en compte de prévisions lors de l’élaboration du PLF 2016 (données du RAP 2015 postérieures à l’édition du PLF 2016),
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 401 -->
 
 #### SOUS-ACTION N° 07-24 Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA)
 
@@ -15475,7 +15095,6 @@ L’étape 4 est en cours de réalisation et comprend deux phases : SCCOA 4 phas
 -la pérennisation de la couverture radar en métropole (rénovation de radars existants et nouvelles acquisitions) ; - la bascule des centres de commandement et de contrôle vers une structure intégrée ACCS OTAN ; - la mise à niveau de la composante mobile du centre de commandement et de contrôle ; - l’acquisition de radars d’aide à l’atterrissage. - SCCOA 4 phase 2 (lancée fin 2013) comprend, en complément des étapes précédentes : - la poursuite de l’acquisition de nouveaux radars pour la couverture de l’espace aérien de la métropole ; - l’acquisition d’un troisième centre ACCS de type multi-missions et la fin du basculement du dispositif de surveillance et de contrôle en tout ACCS (3 centres) ; - la mise en place des 5 CMCC (centre militaire de coordination et de contrôle) au niveau type 2 ; - l’acquisition de la partie « base aérienne » du SCCA (système de télécommunication des contrôleurs aériens) ;
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -la prise en compte des grandes évolutions touchant les communications et les systèmes d’information (passage sous IP, évolutions SSI et interfaçage avec le système ACCS) ; - la poursuite de la mise à niveau de la composante mobile dans un format resserré ; - la rénovation du radar de surveillance spatial GRAVES ; - la poursuite de la coordination des opérations du programme.
 
@@ -15522,7 +15141,6 @@ III – ASPECTS INDUSTRIELS ET COMMERCIAUX
 Conforme au projet annuel de performances 2016, il n’y a pas eu en 2016 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 403 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -15590,7 +15208,6 @@ L’évolution des calendriers de mise en service des derniers sites SRSA et des
 La livraison de l’ARS de Tours est décalée du fait d’un retard sur le programme OTAN ACCS.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les difficultés industrielles rencontrées sur l’ACCS ont amené par ailleurs à décaler la commande du troisième centre ACCS, initialement prévue en 2016 et recalée à 2018.
 
@@ -15642,7 +15259,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 405 -->
 
 Les principaux engagements pour 2016 ont couvert :
 
@@ -15671,7 +15287,6 @@ Cette sous-action comprend également :
 -la numérisation de l’ALAT (aviation légère de l’armée de terre), principalement avec le système SIT-ALAT ; - le système d’information de l’artillerie sol-sol ATLAS et ses évolutions tant dans le cadre de l’interopérabilité (fédération NCi+ puis NC1) que dans celui des adaptations aux pièces d’artillerie et aux nouvelles munitions ; - la réalisation des évolutions relatives au premier niveau de capacité NC1 (réalisé au profit de l’armée de terre et fédéré par le programme SIA) pour les aspects temps réfléchi et temps réflexe ; - la réalisation d’une première version de SICS en palliatif au décalage de SCORPION, (SICS V0) ; - le maintien en condition opérationnelle des SIOC de l’armée de terre (système d’information et de commandement des forces SICF, système d’information régimentaire SIR, ATLAS, système d’information terminal élémentaire SITEL).
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p406-t140 pages=406 -->
 - **Titre** : II - CIBLE
@@ -15731,7 +15346,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 407 -->
 
 <!-- tableau id=p407-t144 pages=407 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -15775,7 +15389,6 @@ Le programme DNG3D vise à élaborer des données géographiques et des modèles
 L’opération GEODE 4D vise à renforcer les capacités d’élaboration des données géographiques et les capacités d’exploitation combinées des différentes données d’environnement géophysique (géographie, hydrographie, océanographie et météorologie : GHOM). Elle inclut le développement d’un système d’information d’environnement géophysique et la production de données géographiques.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La sous-action comprend également les opérations qui permettent d’assurer la collecte de sources d’information brutes (images d’observation satellite) et leur transformation en données géographiques exploitables par les systèmes d’armes et les systèmes d’information opérationnels. Elle comprend également l’acquisition, au profit des unités spécialisées de la défense, des moyens informatiques de production, de stockage et de distribution des données géographiques. La capacité de production de données cartographiques est de l’ordre de 1,5 millions de km²/an.
 
@@ -15828,7 +15441,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 409 -->
 
 <!-- tableau id=p409-t131 pages=409 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -15872,7 +15484,6 @@ En complément aux systèmes du domaine « commander et conduire » identifiés 
 -l’opération SIC 21 qui a permis de doter la marine d’une capacité opérationnelle de commandement et de conduite des opérations dans un contexte interarmées et international, en garantissant notamment l’interopérabilité avec les systèmes d’information des autres armées et des alliés. Le programme SIC 21 a été clos en 2011. Les évolutions et le MCO du système sont suivis dans le cadre de SIA ;
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -l’opération OMEGA (opération de modernisation des moyens de géolocalisation des armées), qui a pour objet le développement d’une capacité autonome de géolocalisation pour nos systèmes d’armes prenant en compte les futurs systèmes de navigation par satellites (Galileo, nouvelles constellations GPS) . Galileo est un système européen de navigation par satellite qui offrira un service gouvernemental sécurisé. Le stade d’orientation d’OMEGA a été lancé en septembre 2014. La phase amont de l’opération OMEGA est actuellement financée par le programme 144 « Environnement et prospective de la politique de défense » au titre des études amonts.
 
@@ -15920,7 +15531,6 @@ Pour l’opération OMEGA, le calendrier et les échéanciers seront consolidés
 Le calendrier commandes / livraison de l’opération CERBERE a été défini au lancement de la réalisation en 2016.
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 411 -->
 
 V – ASPECTS FINANCIERS
 
@@ -15972,7 +15582,6 @@ Le montant d’AE affectées à cette tranche fonctionnelle a été augmenté po
 Les principaux engagements 2016 couvrent le développement du cœur de système CERBERE et, au titre des AOA, le soutien du système CENTAURE. L’augmentation des engagements 2016 sur l’opération CERBERE résulte de la prise en compte du montant du marché de réalisation CERBERE.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’augmentation des engagements 2016 sur AOA résulte principalement d’une commande pluriannuelle du soutien du système CENTAURE.
 
@@ -16018,7 +15627,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 413 -->
 
 <!-- tableau id=p413-t152 pages=413 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -16068,7 +15676,6 @@ Les principaux engagements réalisés en 2016 couvrent :
 -les évolutions et le soutien des socles STCIA et STCE, Intraced, passerelles de sécurité ; - des travaux systèmes (architecte intégrateur, fédérations, travaux avec l’OTAN) ; - des évolutions/développement des modules métier (NEMO, SIA C2, SILRIA, SORIA) ; - divers travaux de maintien en condition opérationnelle.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### SOUS-ACTION N° 07-32 Communiquer - SYRACUSE III
 
@@ -16113,7 +15720,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 415 -->
 
 <!-- tableau id=p415-t140 pages=415 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -16170,7 +15776,6 @@ Les principaux engagements réalisés en 2016 ont couvert :
 -la validation de l’interface avec la composante navale et la finalisation des déploiements ; - le maintien en condition opérationnelle de l’ensemble du système SYRACUSE ; - des hausses économiques.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### SOUS-ACTION N° 07-33 Communiquer - Moyen d'élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR)
 
@@ -16212,7 +15817,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 La livraison des 66 stations VS2 MELCHIOR a été recalée à 2019 pour prendre en compte des retards industriels ainsi que l’évolution de la logique de qualification.
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 417 -->
 
 <!-- tableau id=p417-t138 pages=417 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -16264,7 +15868,6 @@ V – ASPECTS FINANCIERS
 Les principaux écarts sur les engagements 2016 concernent le report sur 2017 et 2018 du paiement de hausses économiques.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### SOUS-ACTION N° 07-35 Communiquer - Autres opérations
 
@@ -16287,7 +15890,6 @@ Intranet classifié de défense (INTRACED) INTRACED répond aux besoins opérati
 Réseau de desserte IP (RDIP) L’opération RDIP vise à fournir une offre de service de réseaux de desserte informatique rénovés, au standard IP, sur les emprises métropolitaines du ministère de la défense principalement affectées aux activités de l’armée de l’air. Le réseau fournira une disponibilité contractuelle garantie allant de 5 min d’indisponibilité maximale par an, pour les systèmes les plus critiques, à des garanties de temps de rétablissement équivalentes à celles des opérateurs privés pour les systèmes non critiques.
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 419 -->
 
 CYBER [ex Systèmes de sécurité de l’information (SSI)] L’opération incrémentale CYBER regroupe :
 
@@ -16306,7 +15908,6 @@ Le programme SELTIC est destiné à doter le ministère de moyens d’élaborati
 Communications par satellite de nouvelle génération (COMSAT NG) L’opération COMSAT NG, renommée SYRACUSE IV au PLF17, prendra la succession du système SYRACUSE III et fournira un système de communications militaires par satellite robuste vis-à-vis des menaces adverses (agressions informatiques, brouillage…). Elle répond aux besoins des forces en capacités de télécommunications par satellites nécessaires à l’engagement des armées et au commandement des forces déployées, sur le territoire national et dans les zones prioritaires d’intérêt étendues à l’Atlantique jusqu’aux Antilles et définies par le Livre blanc sur la défense et la sécurité nationale de 2013. Elle assurera la cohérence avec l’existant et répondra à l’évolution du besoin et de la menace, en particulier en termes de débits, d’utilisations tactiques des stations (encombrement réduit, robustesse, facilité d’emploi…), de capacité à communiquer en mouvement (drones, porteurs terrestres et aéronautiques…) et d’interopérabilité avec l’OTAN.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le programme PR4G VS4-IP est clos depuis 2010.
 
@@ -16394,7 +15995,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 421 -->
 
 V – ASPECTS FINANCIERS
 
@@ -16418,7 +16018,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p422-t140 pages=422 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16469,7 +16068,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 423 -->
 
 Les principaux engagements réalisés en 2016 ont couvert :
 
@@ -16507,7 +16105,6 @@ L’opération CONTACT Intégration Véhicules a pour enjeu l’intégration des
 La cible de l’opération CONTACT Intégration Véhicules sera définie lors du lancement de la réalisation.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 III – ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -16557,7 +16154,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 425 -->
 
 L’écart entre l’affectation réalisée et la prévision est lié au réaménagement du calendrier de l’étape 2 de CONTACT.
 
@@ -16602,7 +16198,6 @@ Les opérations de cette sous-action sont :
 HELIOS II : système d’observation spatiale optique Le système Hélios II d’observation spatiale optique est en service depuis 2010. Le système présente des capacités d’observation de jour (capteurs optiques) en très haute résolution (THR) et haute résolution stéréo (SHR), et d’observation de nuit et de détection d’activités (capteurs infrarouge) en haute résolution (HR). La durée de vie de chaque satellite est de 5 ans. Les deux satellites sont en orbite.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le programme Hélios II est clos depuis 2010
 
@@ -16623,7 +16218,6 @@ Système de détection et de commandement aéroporté (SDCA) Les avions SDCA son
 Mise à niveau Hawkeye (avion de guet embarqué) Les avions de guet embarqué (AGE) Hawkeye sont des avions de type E-2C acquis entre 1998 et 2004 et mis en œuvre par la marine nationale. La mise à niveau du Hawkeye doit permettre de conserver l’interopérabilité avec les moyens de l’OTAN.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 427 -->
 
 L’opération de mise à niveau comprend essentiellement l’intégration de l’IFF NG (mode 5/S) et la rénovation du dispositif de détection passif (ESM). Pour la part avionique, les travaux porteront sur les seules obsolescences et évolutions rendues nécessaires par la réglementation OACI à l’horizon 2020.
 
@@ -16658,7 +16252,6 @@ Autres opérations : Au sein des autres opérations, figure notamment l’opéra
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La cible de l’opération CUGE sera définie au lancement de sa réalisation.
 
@@ -16685,7 +16278,6 @@ MURIN : La maîtrise d’œuvre est assurée par un groupement d’entreprise cr
 S’agissant des autres opérations, la situation est conforme au projet annuel de performances 2016. Il n’y a pas eu en 2016 d’évolution notable des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 429 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -16757,7 +16349,6 @@ Le décalage de la livraison des composantes PARADOS et CLOVIS est lié à des r
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le calendrier des commandes/livraisons de l’opération SEVI (Réno SAIM) a été défini au lancement de la réalisation en 2015. Le calendrier des commandes/livraisons de l’opération SDT a été défini au lancement de la réalisation en 2016. La cible de l’opération CUGE sera arrêtée lors du lancement de la réalisation. Les échéanciers des opérations ROEM tactique et SDT seront définis au lancement de leur réalisation. Le calendrier commandes / livraison de l’opération MURIN a été défini au lancement de la réalisation en 2015.
 
@@ -16787,7 +16378,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 431 -->
 
 Les affectations ont été revues suite à l’évolution des engagements. L’écart en engagements est expliqué au paragraphe 5.3.
 
@@ -16822,7 +16412,6 @@ Les affectations ont été revues suite à l’évolution des engagements. L’�
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p432-t152 pages=432 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -16867,7 +16456,6 @@ Les affectations ont été revues suite à l’évolution des engagements. L’�
 HAWKEYE : mise à niveau L’augmentation des paiements 2016 résulte principalement de la prise en compte du solde entrant de la gestion 2015, non considéré lors de la construction du PLF.
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 433 -->
 
 MALE : Les principaux engagements de 2016 ont couvert la commande d’un quatrième système MALE Reaper et d’un simulateur, ainsi que le lancement du stade d’orientation de l’opération MALE pérenne.
 
@@ -16900,7 +16488,6 @@ Avant l’accord européen finalisé en 2015 et afin d’assurer la permanence d
 -la réalisation de la composante spatiale optique, sur la base de deux satellites d’observation identiques. Le premier assure la mission de reconnaissance (THR : très haute résolution), le deuxième, en orbite plus basse, assure la mission d’identification en réalisant des images de plus haute résolution (EHR : extrêmement haute résolution) ;
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -la conception et l’acquisition d’un segment sol utilisateur comprenant les fonctions de programmation, de réception et de production des images et d’un centre de mission, chargé des opérations d’exploitation et de contrôle des satellites.
 
@@ -16950,7 +16537,6 @@ Les activités de réalisation des satellites CSO ont rencontré des difficulté
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 435 -->
 
 V – ASPECTS FINANCIERS
 
@@ -16999,7 +16585,6 @@ Le programme DESCARTES doit fournir aux armées les services de télécommunicat
 -les besoins d’usage général du ministère sur environ 1 200 sites en métropole, en outre-mer et à l’étranger (représentations permanentes, forces pré positionnées…), d’une part avec la mise en place d’une architecture de routage et de sécurité globale (composante POINCARE : Points d’interconnexion et architecture reseaux), et d’autre part avec la modernisation des systèmes de téléphonie (composante SYMPHONIE : système modernisé de téléphonie), sur la base de solutions standards de téléphonie et d’échanges de données sécurisés ; - les besoins correspondant au fonctionnement des chaînes critiques nécessaires à la permanence du commandement qui concerne une centaine de sites essentiels constituant le cœur stratégique, pour lesquels le réseau résilient SOCRATE sera pérennisé et modernisé, permettant de disposer d’un système maîtrisé par la défense, garantissant un transport des flux de données, apte à fonctionner même en cas de crise grave, de guerre voire d’attaque nucléaire (composante SOCRATE : Système opérationnel de cœur résilient adapté aux telécommunications) ; - les besoins spécifiques d’échanges inter-sites pour le contrôle aérien militaire qui concerne une quarantaine de sites, pour lesquels sont réalisées des fonctions spécifiques de transport de la téléphonie et de l’interphonie entre les sites au profit du programme SCCOA ainsi que l’interconnexion avec d’autres réseaux, notamment celui de la DGAC (composante ICARE : interfaçage des communications des opérations aériennes aux reseaux).
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p436-t262 pages=436 -->
 - **Titre** : II - Cible
@@ -17049,7 +16634,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 437 -->
 
 <!-- tableau id=p437-t114 pages=437 -->
 | Opérations › Téléphonie inter-sites du contrôle aérien | C/L › Commandes | PLF/PLR › PLF | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale non défini |
@@ -17098,7 +16682,6 @@ L’écart sur le montant des engagements par rapport au PLF résulte de la fina
 Les écarts en paiements 2016 résultent des ressources disponibles en 2016 et de l’application du principe de gestion mutualisée des ressources au niveau du programme P146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2016 en PLF a basculé dans le solde sortant de la gestion 2016 et a été payé début 2017.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### SOUS-ACTION N° 07-42 Renseigner, surveiller, acquérir et reconnaître - CERES
 
@@ -17151,7 +16734,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 439 -->
 
 V – ASPECTS FINANCIERS
 
@@ -17206,7 +16788,6 @@ Les principaux écarts sur les engagements réalisés en 2016 concernent la réa
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p440-t150 pages=440 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -17265,7 +16846,6 @@ Les principaux écarts sur les engagements réalisés en 2016 concernent la réa
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 441 -->
 
 L’écart relatif au montant des engagements restant à payer fin 2015 résulte de la prise en compte de prévisions lors de l’élaboration du PLF 2016 (données du RAP 2015 postérieures à l’édition du PLF 2016),
 
@@ -17302,7 +16882,6 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS
 4.1 - Calendrier
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p442-t126 pages=442 -->
 | Opérations | Évènements | PLF | PLR | Ecart en moi |
@@ -17363,7 +16942,6 @@ L’écart entre l’affectation réalisée et la prévision est lié à des cho
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 443 -->
 
 Total écarts 136,09 - 55,04 - 93,52 - 166,98 - 75,76 417,30 81,05
 
@@ -17398,7 +16976,6 @@ Ensemble de parachutage du combattant (EPC) L’opération EPC a pour objet l’
 Bâtiment de projection et de commandement (BPC) : Le Dixmude est un bâtiment de projection et de commandement, troisième unité du type. Le programme est clos depuis 2012.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Avions gouvernementaux (AUG) Cette opération a permis le renouvellement partiel de la flotte d’avions à usage gouvernemental. Le programme AUG (avions à usage gouvernemental) est clos depuis 2012.
 
@@ -17437,7 +17014,6 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 445 -->
 
 La contractualisation de la modernisation des C-130H a été décalée afin de mettre en cohérence le programme avec l’ensemble des sujets et travaux connexes.
 
@@ -17487,7 +17063,6 @@ V – ASPECTS FINANCIERS
 Niveau Prévision LFI Rattachement Ecart Rattachement/Prévision LFI sous-action 0 515 000 515 000
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p446-t180 pages=446 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -17531,7 +17106,6 @@ Niveau Prévision LFI Rattachement Ecart Rattachement/Prévision LFI sous-action
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 447 -->
 
 Les écarts en engagements et paiements 2016 de l’opération « C130 Complément Capacitaire » sont liés aux conditions contractuelles finalisées au moment de la réalisation. Les écarts en engagements et paiements 2016 de l’opération C130 modernisation sont dus au décalage du lancement de la réalisation de 2015 à 2016.
 
@@ -17579,7 +17153,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p448-t140 pages=448 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -17633,7 +17206,6 @@ L’écart en engagement provient d’un ajustement du besoin lié au rétrofit 
 L’écart constaté sur le reste à payer à fin 2015 s’explique principalement par la prise en compte de l’exécution 2015 décrite dans le RAP 2015. L’écart en paiement en 2016 résulte du décalage en 2017 de la livraison d’un Cougar rénové.
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 449 -->
 
 #### SOUS-ACTION N° 08-47 Assurer la mobilité - Hélicoptère NH 90
 
@@ -17680,7 +17252,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p450-t140 pages=450 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -17740,7 +17311,6 @@ Les principaux engagements 2016 couvrent des prestations de soutien initial des 
 Les écarts en paiements 2016 résultent, d’une part, de la prise en compte du solde entrant de la gestion 2015, non déterminé lors de la construction du PLF et, d’autre part, des ressources disponibles en 2016 et de l’application du principe de gestion mutualisée des ressources au niveau du programme 146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2016 en PLF a basculé dans le solde sortant de la gestion 2016 et a été payé début 2017.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 451 -->
 
 #### SOUS-ACTION N° 08-48 Assurer la mobilité - Autres opérations
 
@@ -17769,7 +17339,6 @@ Les travaux de cette opération, au stade d’orientation, ont été consacrés 
 -la stabilisation du besoin opérationnel et à l’analyse des différentes options possibles ; - la pérennisation (dont le traitement obsolescences) de la flotte d’hélicoptère à remplacer.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les autres opérations permettent :
 
@@ -17832,7 +17401,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 453 -->
 
 Le conseil de défense d’avril 2016 a décidé d’avancer la réalisation de VLTP NP.
 
@@ -17871,7 +17439,6 @@ Les principaux engagements 2016 couvrent le développement, la qualification et 
 Pour l’opération HIL, l’écart en engagement est lié au décalage des travaux du stade d’élaboration en raison du report en 2017 du lancement du stade d’élaboration.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La baisse des engagements 2016 sur AOA résulte principalement du report de l’acquisition de chariots élévateurs lourds et le report de l’acquisition de nouvelles remorques pour GBC 180.
 
@@ -17922,7 +17489,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 455 -->
 
 <!-- tableau id=p455-t152 pages=455 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -17970,7 +17536,6 @@ Les engagements en 2016 sur l’opération PPT couvrent des hausses économiques
 Les écarts en paiement 2016 sur l’opération PPT résultent des ressources disponibles en 2016 et de l’application du principe de gestion mutualisée des ressources au niveau du programme P146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2016 en PLF a basculé dans le solde sortant de la gestion 2016 et a été payé début 2017.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### SOUS-ACTION N° 08-53 Maintenir le potentiel ami et autre - Autres opérations
 
@@ -18011,7 +17576,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Les travaux FOMEDEC sont confiés à la société Babcock Mission Critical Services France. Pour l’opération Flotte logistique, il n’y a pas eu en 2016 d’évolutions notables des aspects industriels et commerciaux.
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 457 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -18076,7 +17640,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 FoMEDEC : Le niveau d’affectation FoMEDEC a été revu afin de tenir compte de l’évolution du besoin d’engagements 2016. Les principaux engagements recouvrent le lancement des travaux de réalisation de FoMEDEC prévus début 2017 au PLF et avancés à 2016.
 
@@ -18113,7 +17676,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Conforme au projet annuel de performances 2016, il n’y a pas eu d’évolution notable des aspects industriels et commerciaux (§3.2) de la sous-action.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 459 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -18174,7 +17736,6 @@ L’écart entre l’affectation réalisée et la prévision est lié à des cho
 Les principaux engagements de 2016 couvrent la commande des éléments de soutien (rechanges et moyens de maintenance) à mettre en place dès le premier avion et des prestations et moyens de formation.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p460-t162 pages=460 -->
 - **Titre** : ACTION N° 09 Engagement et combat
@@ -18225,7 +17786,6 @@ Les principaux engagements de 2016 couvrent la commande des éléments de soutie
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 461 -->
 
 <!-- tableau id=p461-t136 pages=461 -->
 - **Titre** : AUTORISATION D’ENGAGEMENT SUR TRANCHE FONCTIONNELLE (EN M€)
@@ -18280,7 +17840,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La société MBDA assure la maîtrise d’œuvre pour le développement et la production du MDCN.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -18336,7 +17895,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 463 -->
 
 <!-- tableau id=p463-t140 pages=463 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18376,7 +17934,6 @@ L’avion Rafale est un appareil polyvalent susceptible d’effectuer les missio
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -18434,7 +17991,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 465 -->
 
 Pour RAFALE et F3R, l’écart entre l’affectation réalisée et la prévision est lié à des choix relatifs au niveau de chargement des tranches fonctionnelles, compte tenu des AE disponibles sur le programme 146. Il est sans impact sur les engagements.
 
@@ -18476,7 +18032,6 @@ Conformément au PLF, les principaux engagements 2016 ont concerné essentiellem
 Sur AOA, les écarts en engagement s’expliquent par la concentration sur l’année 2016 de nombreux travaux sur le suivi en service des avions, dont la prise en compte de besoins nouveaux, en partie consécutifs à l’export. Sur Rafale, les écarts en engagement s’expliquent par le décalage à 2017 de travaux liés à la prise en compte du contrat export de 2016, ainsi que par des retraits d’engagement effectués en 2016 qui portent sur des engagements réalisés en 2015 ou avant.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les écarts en paiements sur F3R s’expliquent par une modification en 2016 du contrat principal qui entraîne une hausse des paiements en 2016 et une réduction du montant total à payer sur la durée du contrat.
 
@@ -18505,7 +18060,6 @@ Maintien des capacités du porte-avions Charles De Gaulle Dans le cadre de l’a
 Les autres opérations de la sous-action comprennent : - l’acquisition de pods de désignation laser DAMOCLES ; - le suivi en service des avions de chasse et des moyens et équipements associés : ces travaux visent à garantir la navigabilité des aéronefs (suivi en service) et l’adaptation des moyens et des matériels associés (équipements de mission, simulateurs, moyens de restitution, équipements spéciaux pour les personnels navigants) ; - le traitement des obsolescences et des faits techniques (analyse, études et développement de solutions, essais et qualification associés) rencontrés sur les matériels d’artillerie en service afin de garantir la sécurité du personnel ou d’améliorer la disponibilité opérationnelle ; - l’acquisition des équipements complémentaires aux lanceurs tels que calculateurs ou systèmes de visée ; - l’acquisition de munitions.
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 467 -->
 
 <!-- tableau id=p467-t240 pages=467 -->
 - **Titre** : II - CIBLE
@@ -18579,7 +18133,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le calendrier commandes / livraisons de l’opération RMV SCALP EG a été défini au lancement de la réalisation en 2016. Les livraisons AASM ont été achevées en 2016.
 
@@ -18608,7 +18161,6 @@ sous-action 0 9 831 392 9 831 392
 Les affectations pour l’opération RMV SCALP EG ont été revues suite à l’évolution des engagements.
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 469 -->
 
 Sur PDL NG, l’écart entre l’affectation réalisée et la prévision est lié à des choix relatifs au niveau de chargement des tranches fonctionnelles, compte tenu des AE disponibles sur le programme 146. Il est sans impact sur les engagements.
 
@@ -18653,7 +18205,6 @@ Sur PDL NG, l’écart entre l’affectation réalisée et la prévision est li�
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les principaux engagements prévus en 2016 couvrent :
 
@@ -18693,7 +18244,6 @@ Le VCI est équipé d’une tourelle moyen calibre et peut embarquer, outre le p
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 471 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -18758,7 +18308,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’écart en engagement et en paiement résulte principalement des retards industriels dans la réalisation des prestations de traitement d’obsolescences.
 
@@ -18799,7 +18348,6 @@ Conforme au projet annuel de performances 2016, il n’y a pas eu en 2016 d’é
 Opérations Évènements PLF PLR Ecart en mois
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 473 -->
 
 <!-- tableau id=p473-t114 pages=473 -->
 | Livraison du 1er HAP de série › Livraison du 1er HAD de série | Mars 2005 › Avril 2013 | Mars 2005 › Avril 2013 |  |
@@ -18858,7 +18406,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements 2016 recouvrent l’acquisition de rechanges et d’outillages, des travaux de traitementd’obsolescences, des modifications pour intégration des systèmes d’informations tactiques ainsi que des hausses économiques.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’écart en engagement résulte principalement de la réduction du périmètre des travaux relatifs à l’intégration des systèmes d’informations tactiques, conformément aux travaux de programmation 2016. L’écart constaté sur le reste à payer à fin 2015 s’explique par le décalage d’un retrait d’engagement initialement prévu en 2016 et replanifié en 2017.
 
@@ -18909,7 +18456,6 @@ L’évolution du calendrier est liée aux conséquences de l’évolution de la
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 475 -->
 
 <!-- tableau id=p475-t118 pages=475 -->
 |  |  |  |  |  |  |
@@ -18959,7 +18505,6 @@ Les écarts constatés entre le PLF et le PLR résultent principalement du déca
 #### GRANDS PROJETS
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### OPERATION : EVOLUTION EXOCET
 
@@ -19026,7 +18571,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 477 -->
 
 V – ASPECTS FINANCIERS
 
@@ -19063,7 +18607,6 @@ Les principaux engagements en 2016 couvrent des prestations d’intégration des
 L’écart constaté en engagement 2016 s’explique notamment par des besoins moindres liés aux travaux d’expertise et d’essais et aux hausses économiques. Les écarts en paiements 2016 résultent des ressources disponibles en 2016 et de l’application du principe de gestion mutualisée des ressources au niveau du programme P146. Ainsi, sur cette opération d’armement, une partie des paiements prévus en 2016 en PLF a basculé dans le solde sortant de la gestion 2016 et a été payé début 2017.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### SOUS-ACTION N° 09-73 Opérer en milieu hostile - Frégates multi-missions (FREMM)
 
@@ -19115,7 +18658,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 479 -->
 
 PLR 1 1 1 5 8
 
@@ -19164,7 +18706,6 @@ La baisse des engagements 2016 provient de besoins de paiements de hausses écon
 #### GRANDS PROJETS
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### OPERATION : SNA BARRACUDA
 
@@ -19217,7 +18758,6 @@ V – ASPECTS FINANCIERS
 Niveau Description AE CP
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 481 -->
 
 <!-- tableau id=p481-t114 pages=481 -->
 |  |  | LFI (1) | Prévisions FDC/ ADP du PAP (2) | Affectation sur TF (3) | Engagements HTF (4) | Ecart Utilisation / Prévisions (5)=(3)+(4)-(1)-(2) | LFI (1) | Prévisions FDC/ ADP du PAP (2) | Consommation (3) | Ecart Utilisation / Prévisions (4)=(3)-(1)-(2) |
@@ -19264,7 +18804,6 @@ Cette sous-action regroupe des opérations destinées à maintenir la capacité 
 Système de lutte anti-mines marines futur (SLAMF) L’opération SLAMF prépare le renouvellement de la capacité de guerre des mines de la marine nationale. Ce système est destiné à remplacer les moyens actuels (chasseurs de mines, bâtiments remorqueurs de sonars, bâtiments base de plongeurs démineurs).
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Démantèlement SNA : Cette opération a pour objet la mise à l’arrêt définitif et le démantèlement des SNA de classe Rubis (Remplacés par les SNA du programme Barracuda). Les actions en cours sont :
 
@@ -19289,7 +18828,6 @@ Véhicule haute mobilité (VHM) Le programme VHM est clos depuis 2012.
 ##### Véhicules forces spéciales (VFS)
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 483 -->
 
 L’objectif de ce programme est de doter les forces spéciales de nouveaux véhicules dont les performances seront axées sur la mobilité (vitesse en tout terrain et autonomie), l’aptitude à la projection stratégique, l’armement, la résistance aux fortes sollicitations et la discrétion. Ils seront déclinés en 3 versions :
 
@@ -19324,7 +18862,6 @@ Autres opérations Cette sous-action comprend également au titre des autres op�
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le conseil de défense d’avril 2016 a augmenté la cible AIF de 16 000 fusils, s’ajoutant à la cible initiale de 101 000 fusils. Les cibles des opérations SLAMF, FTI, et RMV FLF seront définies au lancement de la réalisation.
 
@@ -19371,7 +18908,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 485 -->
 
 (*) La progression des travaux des programmes FTI et FLF RMV a permis de décider, en 2016, d’anticiper d’un an le lancement de leur stade de réalisation. Cela permet de sécuriser le calendrier contraint de l’opération FTI et le maintien du format à 15 frégates de premier rang.
 
@@ -19425,7 +18961,6 @@ Le décalage de la livraison du premier ATL2 rénové résulte de retards dans l
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le calendrier commandes / livraisons de l’opération VFS a été défini au lancement de la réalisation en 2015. Les calendriers commandes / livraisons des opérations AIF et Régénération VBL ont été définis au lancement de la réalisation en 2016. L’échéancier de démantèlement des SNA de type Rubis sera consolidé lors de l’approbation du dossier de retrait de service. Les échéanciers des opérations SLAMF, FTI et FLF rénovation seront établis lors du lancement de leur réalisation.
 
@@ -19474,7 +19009,6 @@ L’écart entre l’affectation réalisée et la prévision est lié à des cho
 Le lancement anticipé de l’opération a conduit à affecter des crédits en 2016.
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 487 -->
 
 <!-- tableau id=p487-t140 pages=487 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -19539,7 +19073,6 @@ Le lancement anticipé de l’opération a conduit à affecter des crédits en 2
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 FELIN : La baisse des engagements 2016 résulte principalement de la clôture du programme et du report de hausses économiques à 2017.
 
@@ -19560,7 +19093,6 @@ MU 90 : L’écart en engagement 2016 résulte du report en 2017 de la commande 
 ##### FTI :
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 489 -->
 
 L’écart en engagement 2016 résulte du bon avancement de l’opération qui a permis le lancement anticipé de la poursuite des travaux sur le radar. L’échéancier de paiement a été revu en conséquence.
 
@@ -19591,7 +19123,6 @@ La première étape du programme SCORPION comprend notamment les composantes sui
 -des véhicules blindés multi-rôles Griffon et VBMR légers, destinés à remplacer les VAB actuellement en service ; - des engins blindés de reconnaissance et de combat Jaguar, destinés à remplacer l’AMX10RC, l’engin blindé ERC Sagaie et le VAB HOT ; - une rénovation du char Leclerc qui se limite au traitement des obsolescences fonctionnelles majeures ; - un système d’information (SICS) destiné à assurer la cohérence des systèmes en service ; - l’adaptation du système de préparation opérationnelle au combat SCORPION.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le contenu des étapes suivantes sera consolidé ultérieurement, notamment pour atteindre la cible prévue par la loi de programmation militaire (2 280 véhicules Griffon et VBMR légers, 248 véhicules Jaguar, 200 chars Leclerc rénovés).
 
@@ -19654,7 +19185,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 491 -->
 
 V – ASPECTS FINANCIERS
 
@@ -19701,7 +19231,6 @@ Les écarts en paiements 2016 résultent des ressources disponibles en 2016 et d
 I - BESOINS OPERATIONNELS ET DESCRIPTION TECHNIQUE
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le système de missile moyenne portée (MMP) est destiné à équiper les unités de combat au contact et les forces spéciales débarquées et à les doter d’une capacité de neutralisation de combattants et de cibles blindées, de jour comme de nuit jusqu’à 2 500 mètres. Il remplacera notamment le missile de combat tactique MILAN en service depuis 1974.
 
@@ -19763,7 +19292,6 @@ V – ASPECTS FINANCIERS
 5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 493 -->
 
 <!-- tableau id=p493-t126 pages=493 -->
 | Niveau | Opérations | AEANE fin 2015 | Retraits sur affectations | Affectations 2016 | Total | Engagements 2016 sur TF |
@@ -19812,7 +19340,6 @@ Les principaux engagements en 2016 couvrent l’étude et la réalisation de kit
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p494-t150 pages=494 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -19861,7 +19388,6 @@ L’écart relatif au montant des engagements restant à payer fin 2015 résulte
 #### SOUS-ACTION N° 10-79 Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'Etat, de la nation et des citoyens
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 495 -->
 
 #### GRANDS PROJETS
 
@@ -19894,7 +19420,6 @@ Patrouilleur futur : L’activité « Patrouilleur futur » prévoit le remplace
 -des bâtiments multi-missions (B2M) permettant d’assurer le maintien de la capacité des navires déployés outre-mer ont été commandés en 2013. Ces bâtiments de 1 500 tonnes de déplacement environ ont une longueur de 60 mètres et une vitesse maximale d’environ 13 nœuds. Ils offrent une capacité d’accueil de 40 personnes maximum ;
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -des patrouilleurs légers (PLG) ont été commandés en 2014 pour être déployés dans la zone économique exclusive (ZEE) guyanaise afin d’assurer les missions de l’action de l’État en mer (police des pêches, lutte contre les trafics illicites, sauvegarde des personnes), de souveraineté et de protection des intérêts nationaux dans la ZEE (ainsi que la contribution à la protection du centre spatial guyanais et à la sécurité des tirs). Ces bâtiments ont une longueur de l’ordre de 60 mètres, avec un tirant d’eau inférieur à 3,20 mètres et sont capables d’une vitesse maximale d’environ 21 nœuds.
 
@@ -19932,7 +19457,6 @@ M2000D Rénovation à «   mi-vie »   : Le maître d’œuvre industriel retenu
 Autres programmes : conforme au projet annuel de performances 2016, il n’y a pas eu en 2016 d’évolutions notables des aspects industriels et commerciaux de la sous-action.
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 497 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -19997,7 +19521,6 @@ Le décalage de la livraison du 4ème B2M résulte d’une commande tardive de c
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20030,7 +19553,6 @@ Pour le programme AVSIMAR, l’affectation a été revue suite à l’évolution
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 499 -->
 
 <!-- tableau id=p499-t126 pages=499 -->
 | Niveau | Opérations | AEANE fin 2015 | Retraits sur affectations | Affectations 2016 | Total | Engagements 2016 sur TF |
@@ -20076,7 +19598,6 @@ MIDE : Les écarts en paiements 2016 résultent des ressources disponibles en 20
 ##### M2000D Rénovation :
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les écarts sur le reste à payer et sur les engagements sur l’opération résultent du décalage à 2016 de la notification des travaux industriels de réalisation de la rénovation à mi-vie du Mirage 2000D.
 
@@ -20107,7 +19628,6 @@ Le programme fournit également des missiles ASTER 30 pour le système de défen
 L’activité comprend également un traitement des obsolescences des munitions combiné à une amélioration de performances face aux missiles balistiques de théâtre (opération ASTER 30 Block 1 NT).
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 501 -->
 
 <!-- tableau id=p501-t140 pages=501 -->
 - **Titre** : II - CIBLE
@@ -20181,7 +19701,6 @@ Le décalage de la livraison du dernier système SAMP/T est lié à un retard in
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Un missile ASTER 15 a été livré en 2015 par anticipation sur les livraisons attendues en 2016. La cible de sections rénovées au standard Block 1 NT et des missiles ASTER 30 Block 1 NT a été définie au lancement de la réalisation en 2015. La commande des missiles ASTER 30 a été réalisée en 2016 conformément aux travaux de programmation 2016.
 
@@ -20217,7 +19736,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 503 -->
 
 Les principaux engagements prévus en 2016 couvrent l’acquisition de 48 missiles ASTER 30 Block 1 et la commande de la rénovation pyrotechnique des missiles ASTER 30 ainsi que des prestations d’essais et expertise et des hausses économiques.
 
@@ -20248,7 +19766,6 @@ Rénovation MISTRAL Cette opération a pour objet d’assurer la relève du syst
 ##### FAA HORIZON
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les 2 frégates Horizon ont été livrées et le programme est clos depuis 2012
 
@@ -20298,7 +19815,6 @@ V – ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 505 -->
 
 <!-- tableau id=p505-t114 pages=505 -->
 | Niveau | Description | AE › LFI (1) | AE › Prévisions FDC/ ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements HTF (4) | AE › Ecart Utilisation / Prévisions (5)=(3)+(4)-(1)-(2) | CP › LFI (1) | CP › Prévisions FDC/ ADP du PAP (2) | CP › Consom-mation (3) | CP › Ecart Utilisation / Prévisions (4)=(3)-(1)-(2) |
@@ -20342,7 +19858,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les engagements 2016 pour MISTRAL RMV couvrent principalement le développement de moyens de simulation de nouvelle génération.
 
@@ -20385,7 +19900,6 @@ L’augmentation de paiements 2016 résulte principalement de la prise en compte
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 507 -->
 
 <!-- tableau id=p507-t150 pages=507 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -20435,7 +19949,6 @@ L’écart relatif au montant des engagements restant à payer fin 2015 résulte
 Les engagements 2016 s’élèvent à 131,78 M€ et sont supérieurs de 3,87 M€ par rapport à la prévision du PAP (127,91 M€). Les écarts concernent principalement l’OS FAS et sont explicités ci-dessous. Les paiements 2016 s’élèvent à 122,89 M€ et sont inférieurs à la prévision du PAP (139,15 M€).
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le montant de recettes non fiscales (attributions de produits) perçues au cours de la gestion 2016 est de 57,22 M€ (dont 2,25 M€ arrivées tardivement et reportées sur l’annuité 2017). Ces ressources extrabudgétaires s’ajoutent à la dotation en crédits budgétaires (LFI) pour la couverture financière des besoins en engagements et en paiements de la sous-action.
 
@@ -20478,7 +19991,6 @@ L’écart de consommation sur l’OB « Essais et expérimentation » de 1,6 M�
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 509 -->
 
 Pour l’OS FAS, la différence entre les consommations constatées et la prévision effectuée dans le PAP 2016 sont respectivement de + 3,1 M€ en AE (+ 3 %) et de - 10,5 M€ (- 9 %) en CP s’explique de la manière suivante :
 
@@ -20513,7 +20025,6 @@ OPÉRATION STRATÉGIQUE - DHDB (DÉPENSES HORS DOTATION BUDGÉTAIRE)
 Les montant d’attributions de produits perçues sont supérieures de 7,22 M€ à la prévision du PAP. En effet les ventes de prestations payantes ont été plus importantes que prévues.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### SOUS-ACTION N° 11-90 Investissements pour les opérations d'armement
 
@@ -20538,7 +20049,6 @@ Des évolutions de la réglementation en matière d’environnement et d’HSCT 
 Enfin les opérations d’armement contribuent à l’évolution des moyens pour ce qui leur est spécifique.
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 511 -->
 
 III - DESCRIPTION TECHNIQUE
 
@@ -20586,10 +20096,8 @@ IV – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 513 -->
 
 Les principaux engagements 2016 concernent :
 
@@ -20626,7 +20134,6 @@ Les montants exécutés en 2016 sont conformes en paiements et supérieurs en en
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -20675,7 +20182,6 @@ De par sa nature, elle n’est pas dotée en loi de finances initiale. Les créd
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 515 -->
 
 #### SOUS-ACTION N° 12-97 Programmes civils
 

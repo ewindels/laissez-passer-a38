@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Publications officielles et information administrative
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -128,7 +125,6 @@ La direction de l'information légale et administrative a en outre décidé de m
 #### En termes de recettes, si l'objectif de 214 M€ fixé au projet de loi de finances pour 2014 et au triennal 2013-2015 n’a pas été atteint, la prévision ajustée en début d’exercice, de 197 M€, a été respectée. Cependant, les recettes sont en
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 9 -->
 
 baisse par rapport à 2013 (201,6 M€) et cela s’explique par une diminution des recettes sur annonces en particulier du bulletin officielles des annonces des marchés publics qui chutent de 9,5 M€.
 
@@ -169,7 +165,6 @@ Les résultats budgétaires 2014 en recettes et en dépenses du budget annexe «
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission TABLEAU D'ÉQUILIBRE PLR 2014 -->
 
 ## TABLEAU D'ÉQUILIBRE
 
@@ -212,7 +207,6 @@ Les résultats budgétaires 2014 en recettes et en dépenses du budget annexe «
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 Publications officielles et information administrative RECETTES CONSTATÉES Mission 11 -->
 
 ## RECETTES CONSTATÉES
 
@@ -256,7 +250,6 @@ Total des recettes nettes du budget annexe 214 650 000 197 266 355 -17 383 645
 Total des recettes nettes y.c. FDC et ADP 214 650 000 197 266 355 -17 383 645
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission RECETTES CONSTATÉES PLR 2014 -->
 
 <!-- tableau id=p012-t128 pages=12 -->
 | LIBELLE | PLF 2013 | Exécution 2013 | PLF 2014 | Prévisions 2014 révisées | Exécution 2014 |
@@ -305,7 +298,6 @@ Dans le même temps, les recettes hors annonces progressent en 2014 (+1,1 M€) 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 Publications officielles et information administrative RECETTES CONSTATÉES Mission 13 -->
 
 Les ventes diverses, stables entre 2013 et 2014, enregistrent notamment les recettes de la librairie du Quai Voltaire pour 109 988 € en 2014 et les ventes de déchets et rebuts pour 186 906 €. Les prestations d’édition et travaux d’impressionpour le compte des administrations connaissent une reprise en 2014 avec près de 40 % d’augmentation par rapport à 2013 (+1,2 M€) due notamment à une commande exceptionnelle du Défenseur des Droits d’un montant de 0,75 M €. Les travaux d’impression stricto sensu représentent 3,16 M € en 2014. Les autres activités progressent de 0,71 M € en 2014 avec 2,37 M €, soit une augmentation de 42,8 % par rapport à 2013. Elles se décomposent de la façon suivante :
 
@@ -326,7 +318,6 @@ Les ventes diverses, stables entre 2013 et 2014, enregistrent notamment les rece
 - les produits exceptionnels divers 885 810 € Ces produits exceptionnels divers consistent principalement en des remboursements effectués par la direction des services administratifs et financiers du Premier ministre de la quote-part du loyer et des charges locatives pour l’occupation de locaux sur le site de la tour Mirabeau entièrement à la charge de la direction de l'information légale et administrative (814 021 €). Enfin, le reliquat des valeurs encaissées non identifiées s’élèvent fin 2014 à 264 307 €.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -354,7 +345,6 @@ Les ventes diverses, stables entre 2013 et 2014, enregistrent notamment les rece
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 15 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -379,7 +369,6 @@ Les ventes diverses, stables entre 2013 et 2014, enregistrent notamment les rece
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -401,7 +390,6 @@ Les ventes diverses, stables entre 2013 et 2014, enregistrent notamment les rece
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 17 -->
 
 #### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -439,7 +427,6 @@ Les ventes diverses, stables entre 2013 et 2014, enregistrent notamment les rece
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 623 -->
 
 # Édition et diffusion
 
@@ -458,7 +445,6 @@ Les ventes diverses, stables entre 2013 et 2014, enregistrent notamment les rece
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Édition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -479,7 +465,6 @@ Concernant la collecte des annonces, les économies prévues (-1 M€ en loi de 
 Cet exercice budgétaire est également marqué par une faible consommation des dépenses d’investissement. Cela se justifie par la non réalisation de certains projets. Parmi les projets d’investissement non réalisés inscrits en loi de finances initiale pour 2014, il convient de signaler le report des projets relatifs à MARENGO, MAIA ou la refonte du site du Journal officiel.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Édition et diffusion Programme n° 623 21 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -504,7 +489,6 @@ Cet exercice budgétaire est également marqué par une faible consommation des 
 #### INDICATEUR 2.5 Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -541,7 +525,6 @@ Commentaires techniques
 Source des données : L’indicateur de satisfaction des visiteurs du portail internet de l’administration française « Service-Public.fr » associe 2 éléments significatifs : le taux de satisfaction des usagers, mesuré à partir d’un questionnaire détaillé, et le nombre annuel des visites, pour déterminer le nombre total de « visites satisfaites ». C’est à la fois un indicateur de performance par la progression du nombre de visites (+20% en 2014), et un indicateur de qualité par le taux de satisfaction (qui sert de coefficient). Le taux de satisfaction des visiteurs du site a été mesuré lors d’une nouvelle enquête statistique externe (par Harris Interactive) réalisée au cours de l’été 2014. Le nombre de visites est mesuré mensuellement avec l’application de « marquage » Xiti et certifié par l’office de justification de la diffusion (OJD). Mode de calcul : Pour déterminer le nombre de visites satisfaites, le nombre annuel de visites est multiplié par le taux de satisfaction des usagers. Commentaires : L’enquête statistique auprès des usagers a été menée sur l’ensemble des sites de la direction de l'information légale et administrative. L’enquête de 2014 a collecté 6 137 réponses sur l’ensemble des sites contre 8 300 réponses lors de la précédente enquête réalisée en 2012. Malgré la baisse du nombre de réponses, l’échantillon interrogé garantit une bonne représentation de la variété des profils de visiteurs. L’enquête comprend aussi des questions portant sur des éléments qualitatifs utiles pour faire évoluer le site.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 23 -->
 
 #### INDICATEUR 1.3 Nombre de téléchargements de documents numériques
 
@@ -571,7 +554,6 @@ L’évolution du nombre de visiteurs uniques sur le site « boamp.fr » (portai
 En 2014, suite à une nouvelle enquête, le taux de satisfaction des visiteurs du site officiel de l’administration française, « service-public.fr », s’est établi à 94 % (dont 45 % de très satisfaits) contre 95,5 % lors de la précédente enquête réalisée en 2012. Le nombre annuel de visites en 2014 progresse légèrement de 7 % par rapport à 2013 et s’élève à plus de 222 millions, au-delà de l’objectif. En revanche, la version mobile « m.service-public.fr »a enregistré près de 40 millions de visites en 2014 contre 9 millions environ en 2013. La progression de l’audience globale de « service-public.fr » a été marquée par la montée en puissance de la version mobile. La diminution du taux de satisfaction d’un point et demi et le ralentissement du rythme de progression des visites sur le site s’expliquent à la fois par un échantillon de visiteurs interrogés en 2014 plus faible qu’en 2012 et essentiellement par les travaux de refonte du site dans le cadre des mesures gouvernementales de simplification des procédures et des démarches qui ont débuté en cours d’année 2014. En effet, les changements opérés sur le site ont momentanément perturbé les repères habituels de navigation des usagers. L’utilité et la notoriété du site pour les usagers est confirmée, car l’intention de revisite du site mesurée à travers l’enquête de satisfaction est très élevée (9,1/10).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Nombre de téléchargements de documents numériques 829 nouveaux rapports ont été mis en ligne courant 2014 contre 838 courant 2013. Le nombre de téléchargements de rapports officiels s’élève à 737 057 en 2014 contre 1 138 000 en 2013, soit une baisse de 35,2 %. Même si, de par sa fonction patrimoniale, seule la bibliothèque de rapports publics garantit un accès pérenne à plus de 10 200 rapports publics, quel que soit leur auteur et leur sujet, il est de plus en plus fréquent que les rapports soient présentés sur d’autres sites, tels sites de presse, et non pas uniquement sur le site de l’émetteur et de la direction de l'information légale et administrative. Par ailleurs, une défaillance technique dans le paramétrage a généré une perte de référencement sur les moteurs de recherche. Ces événements imprévisibles expliquent en grande partie la baisse des téléchargements des rapports officiels. Néanmoins, un audit a été réalisé afin d’approfondir l’analyse de la baisse de fréquentation sur le site « ladocumentationfrancaise.fr » et de la bibliothèque des rapports publics. Plusieurs pistes d’améliorations techniques et sémantiques ont été préconisées. Elles seront mises en place progressivement courant 2015. En 2014, le nombre de téléchargements de codes officiels et conventions collectives a poursuivi sa croissance malgré la légère baisse des pages vues sur Légifrance.
 
@@ -611,7 +593,6 @@ Commentaires techniques
 Source des données : Le coût unitaire du renseignement téléphonique sur le « 39-39 » s’appuie sur les statistiques mensuelles détaillées des appels téléphoniques reçus et traités (gérées par un automate) et sur les résultats des travaux de comptabilité analytique. Il inclut à la fois le coût des appels traités sur la plateforme externalisée pour les réponses de « premier niveau » (plus de 1,25 millions d’appels en 2014), le coût des appels traités au centre d’appel de Metz, pour les réponses expertes de « deuxième niveau », et le coût de gestion et de supervision du dispositif. Les coûts des personnels d’autres ministères mis à disposition au centre d’appel de Metz – non connus et non supportés par la direction de l'information légale et administrative - ne sont pas pris en compte. Mode de calcul : Les coûts totaux sont divisés par le nombre d’appels traités. Commentaires : Le marché avec le prestataire du niveau 1 a été renouvelé en 2014. L’indicateur permet de mesurer le coût pour la collectivité et, indirectement, l’effort d’investissement public nécessaire pour le renseignement administratif personnalisé par téléphone.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 25 -->
 
 #### INDICATEUR 2.3 Pourcentage d'annonces traitées en moins de cinq jours
 
@@ -656,7 +637,6 @@ Commentaires techniques
 Source des données : Statistiques de ventes des publications éditées par la direction de l'information légale et administrative, consolidées par le contrôle de gestion.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Mode de calcul : Le chiffre d’affaires moyen par titre est calculé à partir des cent meilleures ventes de nouveautés et nouvelles éditions (hors réimpressions), afin de mesurer l’attractivité commerciale d’une offre éditoriale largement renouvelée chaque année. L’indicateur comprend au numérateur le chiffre d’affaires cumulé des cent premières publications (nouveautés et nouvelles éditions) et au dénominateur le chiffre cent. Commentaires : Seule l’offre éditoriale propre est prise en compte : ouvrages et périodiques sous marque Documentation française ; codes, conventions collectives et brochures sous marque Journaux officiels ; à l’exception des journaux officiels au numéro, documents parlementaires et bulletins d’annonces légales, et des publications éditées pour les administrations.
 
@@ -689,7 +669,6 @@ Contrairement à la prévision annoncée (actualisée à 5,2 euros), le coût un
 L‘indicateur 2.3 relatif au pourcentage d’annonces traitées en cinq jours et moins permet de mesurer – par le délai de publication - la qualité du service pour l’annonceur. L’obligation pour la direction de l'information légale et administrative de publier les annonces de marchés publics en six jours maximum nécessite une bonne organisation tout au long de la chaîne éditoriale. Avec l’arrêt de la publication au bulletin officiel des annonces des marchés publics papier depuis janvier 2012, c’est le délai de mise en ligne sur le site internet qui est suivi par cet indicateur, dans les mêmes conditions. Le délai de cinq jours et moins a été respecté dans 95,68 % des cas en 2014, en légère amélioration par rapport à 2013, et au-dessus de la prévision (95%). La progression constante de ce taux est due à l’amélioration de l’outil de production qui a permis de réduire les problèmes techniques et ainsi de fluidifier la mise en ligne des annonces.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 27 -->
 
 #### Coût moyen de la page imprimée
 
@@ -700,7 +679,6 @@ Le coût moyen de la page imprimée est de 0,028 € en 2014, inférieur à la p
 L’indicateur (2.5) de l’attractivité commerciale des publications permet de mesurer la capacité de la direction de l'information légale et administrative à renouveler au fil des années une production éditoriale de qualité et attractive pour le public. L’indicateur retrace le chiffre d’affaires moyen des cent meilleures ventes de nouveautés ou nouvelles éditions (ouvrages et numéros de périodiques), publiées sous les deux marques Documentation française et Journaux officiels. Pour cet indicateur, seule l’attractivité des publications dont le contenu est l’œuvre de la direction de l'information légale et administrative, ou choisi par elle, est mesurée. L’indicateur connaît une remontée en 2014. Avec un chiffre d’affaires moyen de 0,24 M€ par titre, l’indicateur progresse de 5,8 % par rapport à 2013 ; sans toutefois revenir aux montants les plus élevés mesurés en 2010 et 2012. Par comparaison avec 2013, ce bon résultat d’ensemble s’explique notamment par le succès du Code électoral, de l’annuaire Médiasig, de trois numéros hors-série de la revue Problèmes économiques (Comprendre l’économie mondiale ; Comprendre le capitalisme ; Comprendre les politiques économiques), du Guide du bureau de vote et de bons résultats des revues La Documentation photographique, Les nouveaux Cahiers français, et Questions internationales. Des résultats satisfaisants sont enregistrés parallèlement dans les collections d’ouvrages : Formation, administration, concours (FAC) ; Les Etudes ; Conventions collectives ;Doc en poche et Notices. Le nombre d’exemplaires vendus des cent premiers titres progresse de plus de 11 % par rapport à 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -743,7 +721,6 @@ L’indicateur (2.5) de l’attractivité commerciale des publications permet de
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 29 -->
 
 #### 2014 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -768,7 +745,6 @@ L’indicateur (2.5) de l’attractivité commerciale des publications permet de
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2014 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -793,7 +769,6 @@ L’indicateur (2.5) de l’attractivité commerciale des publications permet de
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 31 -->
 
 #### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -824,7 +799,6 @@ L’indicateur (2.5) de l’attractivité commerciale des publications permet de
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2014 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -847,7 +821,6 @@ L’indicateur (2.5) de l’attractivité commerciale des publications permet de
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 33 -->
 
 <!-- tableau id=p033-t127 pages=33 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -900,7 +873,6 @@ La réalisation des dépenses de personnel 2014 du programme en tient pas compte
 Les flux enregistrés en ETP (133 sorties et 124 entrées) intègrent l’ensemble des mouvements intervenus au cours de l’année, y compris ceux des personnels contractuels de courte durée et saisonniers, qui représentent la majeure partie des flux annuels (70 %).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’effectif réalisé du programme s’élève à 411 ETPT, en légère progression par rapport à l’exercice 2013 (+1.5 ETPT). Cette augmentation résulte de la prise en charge sur ce programme de 6 agents suite au transfert de la gestion des applications numériques mon-service-public.fr du secrétariat général à la modernisation de l'action publique à la direction de l'information légale et administrative. Nonobstant ce transfert, la direction de l'information légale et administrative a poursuivi en 2014 ses efforts de réductions d’effectifs ( -1,57 ETPT).
 
@@ -957,7 +929,6 @@ L’intégralité des emplois de la direction de l'information légale et admini
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 Les crédits de dépenses de personnel (titre 2) ouverts sur le programme 623 – édition et diffusion – au titre de la loi de finances pour 2014 s'élevent à 34,31 M€ en AE et CP. La dépense constatée en exécution est arrêtée à 33,20 M€, soit une sous-consommation de 1,11 M€ correspondant à un taux de consommation de 96,61 %.
 
@@ -1001,7 +972,6 @@ Hors effet de périmètre – dont transfert en provenance du secrétariat gén�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p036-t164 pages=36 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1018,7 +988,6 @@ Hors effet de périmètre – dont transfert en provenance du secrétariat gén�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 <!-- tableau id=p037-t161 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1054,14 +1023,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### ANALYSE DES RÉSULTATS
 
 En 2015, les engagements au 31 décembre 2014 non couverts par des paiements en 2014, relatifs aux dépenses de fonctionnement et d’investissement informatiques ainsi que les dépenses de promotion du programme 624 basculent sur le programme 623.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 39 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1085,7 +1052,6 @@ L’action 1 « Diffusion légale » concentre essentiellement les activités di
 Ce poste concerne des frais de redevances pour la dématérialisation des marchés publics qui ont été acquittés pour 110 630 € en CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### DÉPENSES D’INVESTISSEMENT
 
@@ -1125,7 +1091,6 @@ Le montant total des achats et services extérieurs de l’action 2 du programme
 - la maintenance des matériels de production s’est élevée à 1 178 849 € en AE et 1 431 200 € en CP ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 41 -->
 
 - les achats stockés destinés au fonctionnement de l’atelier d’impression (plaques métal, encres, vernis, solvants et autres matières de finition) ont atteint 349 463 € en AE et 458 819 € en CP ;
 
@@ -1160,7 +1125,6 @@ Dans son objectif de favoriser la transparence de la vie économique, la directi
 Les dépenses d’investissement programmées sur l’action 2 concernent les projets relatifs à la production et à la gestion immobilière ainsi que les projets informatiques portés par le département des produits et services numériques. Prévus en loi de finances initiale 2014 à hauteur de 3 688 462 € en AE et 5 188 462 € en CP, ces projets ont effectivement été exécutés pour 2 998 554 € en AE et 1 672 740 € en CP. En termes de production, l’investissement dans des outils permettant de diversifier l’offre de la direction de l'information légale et administrative tels que le Web to print (outil de commande en ligne qui permet d’optimiser le processus de commande) et le Print on demand (mode de publication destiné à servir sans délai des ouvrages rarement demandés, déclenché directement par la commande du client) est lui aussi reporté. Par ailleurs, les projets relatifs à la production en ligne budgétés au projet annuel de performance pour 2013 seront lancés en 2015. On peut citer la refonte du site JO et Marengo.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En matière de gestion immobilière, la poursuite de la restructuration des locaux et la deuxième phase de ravalement de façade du site Desaix et la modification de l’ex-librairie sont remis à 2015. En revanche, la nouvelle direction de la direction de l'information légale et administrative souhaitant mettre l’accent sur la sécurité des biens et des personnes, les travaux d’opérations non prévues destinées à moderniser les systèmes de sécurité incendie d’une part et à remplacer les châssis de fenêtres des bâtiments du site de Desaix d’autre part ont débuté. Le tableau présenté ci-dessous répertorie les projets récents d’investissement figurant sur l’action 2 du programme 623 :
 
@@ -1188,7 +1152,6 @@ En matière de gestion immobilière, la poursuite de la restructuration des loca
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Édition et diffusion Programme n° 623 43 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1242,7 +1205,6 @@ publications
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Édition et diffusion Programme n° 623 ANALYSE DES COÛTS PLR 2014 -->
 
 #### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -1292,7 +1254,6 @@ La consommation globale des crédits directs 2014 du programme 623 du PLR prése
 Les crédits déversés au programme 623 sont inférieurs de 13.3M€ par rapport à la LFI 2014. Ainsi, si les coûts directs diminuent de -11% sur le programme 623 les crédits déversés diminuent quant à eux de 23.7% expliquant l’écart entre la variation « LFI directe et LFI complète 2014 » et la variation « dépenses directes et dépenses complètes 2014 » qui passent de +55% pour la LFI à +47% pour le PLR. La variation des crédits directs s’explique par une faible exécution des dépenses portant essentiellement sur les dépenses d’investissement qui varient de -1.19M€ soit -90.7% par rapport à la prévision sur l’action 1 et -3.2M€ soit
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Édition et diffusion Programme n° 623 45 -->
 
 -66% par rapport à la prévision. A noter également une exécution des dépenses de fonctionnement de l’action 2 qui varient de -4.7M€ soit -13.6% par rapport à la prévision. L’ensemble des crédits déversés au programme 623 provient du programme 624 dont les crédits directs diminuent de 14.3M€ soit -14% entre la LFI et le PLR 2014. La comptabilité d’analyse des coûts est établit sur la base des éléments financiers portés au PLF qui ne tient pas compte des amendements intégrés à la LFI. La LFI 2014 a notamment fait l’objet d’une réduction de 2.9M€ des crédits de paiement faisant suite au transfert des projets d’administration électronique du secrétariat général pour la modernisation de l’action publique (SGMAP). Ainsi le montant du déversement établit pour le PAP 2014 a été majoré de ces 2.9M€ expliquant cette variation de +23.7% entre le PAP et le RAP plus marquée que celle des seuls coûts directs.
 
@@ -1318,7 +1279,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 L’écart de 2,358M€ constaté en 2014 entre les coûts directs et les dépenses directes est constitué notamment des dépenses d’investissement (-1.795M€), des dotations aux amortissements (+4.799M€), des dotations pour provision risque et charge d’exploitation (+0.046M€ correspondant à l’écart entre la provision des congés payés et le calcul de cette provision selon la règle du 10ème), des dotations provision pour charges de personnel (+2.713M€ correspondant aux provisions pour congés payés et compte épargne temps), des dotations aux provisions sur créances (+0.167M€), des reprises sur dotation pour provision risque et charge d’exploitation (-0.077M€), des reprises sur dotation pour charges de personnel (-2.828M€), des reprises sur dotation sur créances (-0.071M€), de la variation de stocks (+0.062M€), de l’extourne des charges à payer 2013 (-2.356M€) et des charges à payer 2014 (+1.973M€). Les charges calculées en 2013 sont proches de celles constatées en 2014 ce qui explique la faible variation entre l’écart 2013 et l’écart 2014 des coûts directs par rapport aux dépenses directes.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 624 -->
 
 # Pilotage et activités de développement des publications
 
@@ -1337,7 +1297,6 @@ L’écart de 2,358M€ constaté en 2014 entre les coûts directs et les dépen
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et activités de développement des publications Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1366,7 +1325,6 @@ Enfin, les travaux portant sur le système de traitement de l’information lég
 Il faut préciser qu’un fonds de concours a été ouvert par arrêté en date du 23 décembre 2014 dans le cadre d’une convention avec la caisse nationale de solidarité pour l’autonomie pour l’amélioration de l’information à destination des personnes âgées. Les crédits ouverts en AE et CP se chiffrent à 0,057 M€ en dépenses de personnel (titre 2).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications RAPPORT ANNUEL DE PERFORMANCES Programme n° 624 49 -->
 
 Les mesures d’économies mentionnées au PLF 2014 (5,7 M€ en CP dont 2,7 M€ en fonctionnement et 3 M€ en investissement) ont été tenues. En effet, un effort a été réalisé sur les coûts d’hébergement, support et assistance informatique.
 
@@ -1387,7 +1345,6 @@ Concernant les maintenances applicatives et évolutives des applications, les d�
 #### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et activités de développement des publications Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1430,7 +1387,6 @@ Source des données : Département des ressources humaines et données RH de l�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 624 51 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1463,7 +1419,6 @@ Source des données : Département de la maintenance et des travaux pour les sur
 En 2014, la DILA est toujours implantée sur 4 sites et n’a pas fait l’objet de redéploiement d’agents entre ces différents sites. La situation géographique se stabilise avant la perspective de l’installation d’une partie des agents sur le site de « Ségur/Fontenoy » et la fermeture du site du quai Voltaire prévues en 2017. Néanmoins, certains travaux d’aménagements des locaux du site « Desaix » ont commencé dans la prévision d’accueillir, en 2017, les agents en provenance du site du quai Voltaire. Ces travaux ne modifient pas les surfaces SHON et SUB calculées en 2013, d’où la stabilité du ratio SUB/SHON à 51%.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et activités de développement des publications Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le ratio SUN par poste de travail passe à 11,29 mètres carrés par agent mais reste toujours inférieur au seuil des 12 mètres carrés et se justifie par la baisse des effectifs et une extension de 130 mètres carrés de la surface de bureau. Cette surface transformée en bureau était auparavant considérée comme des locaux spécifiques (vestiaires d’ateliers).
 
@@ -1472,7 +1427,6 @@ Le ratio d’entretien courant/SUB diminue et passe de 41 euros en 2013 à 24,21
 Le ratio d’entretien lourd/SUB quant à lui augmente et passe de 38,5 euros en 2013 à 46,62 euros en 2014, suite à des travaux nécessaires pour des raisons d’hygiène et de sécurité dans les ateliers, des réparations et réfections d’étanchéité à cause d’un dégât des eaux et des travaux immobiliers réalisés plus rapidement que prévu dans le cadre du partenariat avec le SGMAP et la DISIC.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications PRÉSENTATION DES CRÉDITS Programme n° 624 53 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1515,7 +1469,6 @@ Le ratio d’entretien lourd/SUB quant à lui augmente et passe de 38,5 euros en
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et activités de développement des publications Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2014 -->
 
 #### 2014 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1540,7 +1493,6 @@ Le ratio d’entretien lourd/SUB quant à lui augmente et passe de 38,5 euros en
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications PRÉSENTATION DES CRÉDITS Programme n° 624 55 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1565,7 +1517,6 @@ Le ratio d’entretien lourd/SUB quant à lui augmente et passe de 38,5 euros en
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et activités de développement des publications Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2014 -->
 
 #### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1597,7 +1548,6 @@ Le ratio d’entretien lourd/SUB quant à lui augmente et passe de 38,5 euros en
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications PRÉSENTATION DES CRÉDITS Programme n° 624 57 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1629,7 +1579,6 @@ Le ratio d’entretien lourd/SUB quant à lui augmente et passe de 38,5 euros en
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p058-t127 pages=58 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1667,7 +1616,6 @@ Précisions méthodologiques
 Le montant des dépenses de personnel 2014 par catégories diffère du montant total des dépenses de personnel du programme en raison des dépenses hors du périmètre du plafond d’emplois que constituent : les allocations CAAPAT pour 2 197 610 € les indemnités CAAPAT pour 481 459 € les indemnités de chômage pour 444 750 € les indemnités de stages pour 16 191 € les rémunérations des attachés commerciaux pour 72 211 € les rémunérations de collaborateurs extérieurs pour 40 825 € la participation de l’employeur à l’effort de construction (1 % patronal) pour 117 940 € les dépenses d’action sociale de titre 2 pour 56 504 € les versements effectués au titre de la Caisse des Pensions des agents de droit privé de l’ex DJO pour 10 419 127 € les divers versements effectués aux mutuelles et caisses de prévoyance pour 639 675 €,
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 59 -->
 
 <!-- tableau id=p059-t150 pages=59 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1716,7 +1664,6 @@ Les flux enregistrés en ETP  (90.8 sorties et 94.3  entrées) intègrent l’en
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 74 % des emplois ouverts (280 ETPT)  et 80 % des emplois réalisés (265 ETPT) sont rattachés à l’action « pilotage, modernisation, et activités numériques ». La seconde action «  promotion et distribution des publications » regroupe le dernier quart des emplois (100 ETPT soit précisément 26% du total) pour un effectif réalisé inférieur (67 ETPT soit 20%).
 
@@ -1762,7 +1709,6 @@ Le montant de la dépense est de 39,594 M€ pour des crédits ouverts de 45.M�
 La spécificité de la DILA est de combiner l’application des augmentations en faveur des agents de la Fonction Publique, applicable à ses personnels titulaires et contractuels de droit public avec les augmentations prévues dans le cadre des conventions collectives de la presse quotidienne, dont relèvent les personnels contractuels de droit privé de l’ex-direction des Journaux Officiels. Pour 2013, ces mesures générales n’ont concerné quasi exclusivement que cette seconde population. Leur niveau est conforme à celui qui a été retenu lors de la préparation du PAP : 0,4% au 1er mars 2013 et 0,5% au 1er mai 2013.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 61 -->
 
 Pour ce qui concerne la population des titulaires, la seule mesure susceptible de leur être appliquée en 2013 est la GIPA dont le coût s’est élevé à 15 000 € environ sur l’ensemble des deux programmes.
 
@@ -1810,7 +1756,6 @@ Le taux de la contribution employeur au CAS pensions pour 2013 est de 74.60 %. (
 Le montant des sommes versées au titre des revenus de remplacement du plan de cessation anticipée d’activité CAAPAT – clos fin 2012 – s’élève à 3,567 M€ pour un nombre de bénéficiaires de 75 agents. L’exécution 2013 est donc très proche des prévisions initiales (PAP 3,391 M€). Les allocations pour perte d’emploi représentent en 2013 un montant de 0,548 M€, qui s’avère supérieur aux prévisions (PAP : 0.408 M€). Ce supplément de dépense résulte de l’effort important de réduction du recours au personnel temporaire, lequel a pour corollaire, dans un premier temps, la prise en charge fréquente de l’indemnisation chômage des agents à l’issue de leur contrat.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p062-t174 pages=62 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1833,7 +1778,6 @@ Par ailleurs, ont été  subventionnées, pour leurs actions au sein de la DILA,
 La commission de gestion des œuvres sociales (CGOS) pour 332 276 € ; L’association sportive des Journaux Officiels (ASJO) pour 11 300 € en AE ; L’association « culture et loisirs » des services du Premier ministre pour 2 500 € en AE et CP ; L’association Éducation Plein Air Finances (EPAF) pour 15 724€ en AE et 26 944€ en CP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 63 -->
 
 <!-- tableau id=p063-t161 pages=63 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1869,14 +1813,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### ANALYSE DES RÉSULTATS
 
 En 2015, les engagements au 31 décembre 2014 non couverts par des paiements en 2014, relatifs aux dépenses de fonctionnement et d’investissement informatiques ainsi que les dépenses de promotion basculent sur le programme 623,
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 65 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1908,7 +1850,6 @@ Concernant les locations immobilières, un engagement pluriannuel de 4 000 000 �
 L'assistance à la rédaction des marchés publics a nécessité 26 699,9  € en AE et  24 552,48  € en CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les dépenses de communication, surtout liées à l’événementiel, ont atteint 211 263 € en AE et à 343 636 € en CP permettant de réaliser une économie de 134 800 € en AE et 16 300 € en CP.
 
@@ -1955,7 +1896,6 @@ Les charges exceptionnelles sont constituées par les intérêts moratoires pour
 Le programme 624 concentre l’essentiel des projets informatiques à l’exception des projets portant sur les processus métiers tels que le BOAMP budgétés sur l’action 1 du programme 623 ou de la partie fonctionnelle des sites internet prévus sur l’action 2 de ce même programme. Il faut préciser que les investissements informatiques du programme 624 font l’objet d’une mesure d’économie à hauteur de 3 000 000 € telle que mentionnée dans la présentation stratégique du programme 624. Prévues au PLF 2014 pour 10 000 000 € en AE et 10 300 000 € en CP, les dépenses d’investissement n’ont finalement atteint que 2 903 861 € AE et 3 010 586 € en CP. Dans le cadre du renforcement du rôle de la DILA comme opérateur numérique de l’État, la DILA s’est vu  transférer par le SGMAP les marchés relatifs à « Mon service public » ; afin de couvrir les besoins relatifs à ces marchés, 652 432 € en AE et 298 405 € en CP ont été utilisés en 2014. Le Département de l’informatique et des télécommunications a en outre poursuivi ses opérations annuelles relatives aux travaux de maintenances évolutives des applications ou des réseaux, à l’acquisition de licences et à l’infrastructure globale et à l’amélioration des réseaux et de la téléphonie de la DILA pour 2 006 578 € en AE et 1 816 759 € en CP. L’opération relative au projet SCOP (Simplification commune et opérationnelle des processus) a été interrompue et pourrait reprendre en 2015 en fonction des résultats d’une étude de la Direction interministérielle des systèmes d’information et de communication (DISIC) sur ce projet. L’opération STILA (Solution de traitement de l’information légale et administrative) s’est  achevée en 2014 pour 4 046 € en CP. Enfin, dans le cadre de la poursuite de la mise aux normes du parc automobile de la DILA, 6 nouveaux véhicules ont été acquis, dont deux électriques en remplacement de véhicules anciens ou non adaptés aux activités de la DILA qui seront mis au Domaine, pour 103 108 € en AE et 79 093 € en CP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p068-t140 pages=68 -->
 - **Titre** : Le tableau ci-dessous décrit l’ensemble des projets imputés au programme 624 :
@@ -2001,7 +1941,6 @@ Le programme 624 concentre l’essentiel des projets informatiques à l’except
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 69 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2010,7 +1949,6 @@ Le programme 624 concentre l’essentiel des projets informatiques à l’except
 L’action 2 « Promotion et distribution des publications » concentre les activités de développement commercial, marketing et  distribution. Les dépenses sur cette action ne concernent que des achats et services extérieurs ont été exécutées pour 3 564 177 € en AE et en 3 045 269 € en CP. Externalisée depuis 2012, l’activité de distribution d’ouvrages de la DILA confiée à la société STACI a consommé en 2014 en frais de manutention et de stockage 421 651 € en AE et 376 512 € en CP, en frais postaux 478 334 € en AE et 411 321 € en CP et pour finir en frais de  transport 507 665 € en AE et 515 291 € en CP, soit plus de 85% du budget prévu (1 500 000 €) en AE et en CP au PLF 2014 sur ce poste. La vente des ouvrages de la DILA, externalisée elle aussi, dans le réseau des libraires confiée à une filiale du groupe Flammarion dans le cadre d’un contrat de dépôt vente complété d’un contrat de mandat s’est élevée à  267 693 € en AE et 183 679 € en CP. Le coût des achats d’ouvrages destinés à la revente a été de 196 508 € en AE et 130 345 € en CP. Les actions promotionnelles et campagnes publicitaires (conseils média, achats d’espaces publicitaires et montages de partenariats médias pour les campagnes d’intérêt général ou d’information gouvernementale) se sont élevées à 1 45 887 € en AE et 975 292 € en CP. La DILA a consacré à la participation aux foires et salons 90 852 € en AE et 81 891 € en CP. En outre, la sous-traitance de promotion et diffusion est estimée à 229 523 € en AE et 177 857 € en CP. Elle prévoit diverses prestations telles que le routage d’e-mails ou la création de bannières internet et courriels HTML pour la mise en ligne sur les sites de DILA ou d’autres sites (partenaires ou insertions payantes) permettant d’assurer la promotion des produits de la DILA. Enfin, depuis l’exercice 2013, la rémunération des attachés commerciaux multicartes, liés par un contrat de mandat, est réalisée en fonctionnement s’agissant d’une prestation de services. Ainsi, le montant de cette dépense en 2014 a été de 123 063 € en AE et  114 796 € en CP.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pilotage et activités de développement des publications Programme n° 624 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2050,7 +1988,6 @@ publications
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 Pilotage et activités de développement des publications ANALYSE DES COÛTS Programme n° 624 71 -->
 
 #### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -2096,7 +2033,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 La consommation globale des crédits directs 2014 du programme 624 du PLR présente une variation de -17.2M€ par rapport au PLF. La comptabilité d’analyse des coûts est établit sur la base des éléments financiers portés au PLF qui ne tient pas compte des amendements intégrés à la LFI. La LFI 2014 a notamment fait l’objet d’une réduction de 2.9M€ des crédits de paiement faisant suite au transfert des projets d’administration électronique du secrétariat général pour la modernisation de l’action publique (SGMAP). Ainsi la variation entre la LFI et la PLR est quant à elle de -14.3M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pilotage et activités de développement des publications Programme n° 624 ANALYSE DES COÛTS PLR 2014 -->
 
 #### ANALYSE DES ÉCARTS
 

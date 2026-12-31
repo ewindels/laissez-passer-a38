@@ -101,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Publications officielles et information administrative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -134,7 +133,6 @@ Des évolutions s’imposent en termes de production comme de diffusion de l’i
 La DILA se place de la sorte au cœur de l’administration numérique grâce à des sites Internet qui font partie des sites publics affichant les plus fortes audiences de visites (920 millions de visites en 2025 sur les sites internet de la DILA – dont les principaux legifrance.gouv.fr, service-public.gouv.fr et vie-publique.fr). Des évolutions continues sont prévues afin d’améliorer l’accessibilité de ces sites ; en parallèle la DILA renforce sa présence sur les réseaux sociaux afin de toucher tous les publics, notamment les plus jeunes. Cette présence renforcée sur les réseaux sociaux vise également à anticiper la baisse des visites sur les sites internet du fait du déploiement depuis mi-2026 des services de « résumés IA » qui offrent des synthèses d’information lors de recherches sur le web alors que précédemment les moteurs de recherche renvoyaient directement sur les sites internet. L’adaptation des services à l’évolution des modes d’accès à l’information et à l’essor de l’intelligence artificielle (IA) constitue un enjeu d’avenir pour la DILA, qui doit en parallèle veiller à la sécurité des données et à la souveraineté dans ses modes de production et de diffusion de l’information.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 La DILA répond aux attentes des usagers du service public en proposant des services en ligne en constante amélioration, qui facilitent leur mise en relation avec l’administration et en favorisant l’accès aux données publiques. Dans ce cadre, la DILA prévoit de nombreuses actions en valorisant la complémentarité de ses missions et en consolidant les partenariats stratégiques. À noter qu’en déclinaison de la charte relative à l’usage de l’intelligence artificielle dans les services du Premier ministre (SPM) éditée en 2025 pour promouvoir une utilisation raisonnée et responsable de l’IA générative, la DILA a mis en place une charte éthique adaptée à ses propres activités. La DILA poursuit également son activité d’éditeur public et d’imprimeur pour son compte et pour celui d’autres administrations publiques.
 
@@ -145,7 +143,6 @@ Les recettes du budget annexe sont estimées à 184,6 M€, en hausse de 9,3 M�
 En effet, le relèvement des seuils de publication des marchés publics par le décret n° 2025-1386 du 29 décembre 2025 modifiant l’article R. 2122-8 du Code de la commande publique a un impact négatif sur le nombre de publications et par voie de conséquence sur les recettes correspondantes. En outre, la prévision des recettes hors annonces - principalement constituée par l’encaissement des recettes des ventes de publications et d’abonnements (activités éditoriales de la DILA), ainsi que des travaux d’imprimerie, études et autres prestations de services - est également réajustée à la baisse. Il convient, en effet, de prendre en compte la diminution du chiffre d’affaires liée notamment aux mesures d’économies pour la communication de l’État, qui ont un effet à la baisse des productions imprimées des administrations, et au développement de la lecture numérique. Ce projet de budget intègre un transfert budgétaire entrant de 0,125 M€ hors titre 2, en provenance du programme 134 « développement des entreprises et régulation », sous la responsabilité de la direction générale des entreprises, au profit du programme 623. Cette mesure de périmètre permet de sécuriser le financement, sur la période 2027-2029, du Service Public Conseillers entreprises désormais intégré au sein de l’écosystème Service Public Entreprendre piloté depuis 2026 par la DILA en partenariat avec la délégation générale à l’emploi et à la formation professionnelle (DGEFP).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -173,7 +170,6 @@ Le précédent plan plaçait les usagers au cœur des priorités de la DILA. Le 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Précisions méthodologiques
 
@@ -214,7 +210,6 @@ Près de 70 % du trafic sur service-public.gouv.fr ayant pour origine les moteur
 Ces évolutions ne constituent toutefois que des estimations, encore relativement optimistes compte tenu des efforts fournis pour diversifier les contenus et les adapter aux besoins des utilisateurs, mais également en raison du peu de recul dont dispose la DILA sur les innovations technologiques qui se succèdent à un rythme soutenu et bouleversent le monde de l’information. Une réflexion approfondie est également menée pour continuer à évaluer la diffusion des contenus créés par la DILA et leur impact, en recherchant de nouveaux indicateurs qui pourraient s’avérer plus pertinents à l’avenir.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 1.2 : Diffusion de la norme juridique
 
@@ -246,7 +241,6 @@ S’agissant du sommaire électronique du Journal officiel, le volume d’abonn�
 Au 1er août 2026, 152 495 abonnés recevaient le sommaire électronique du Journal officiel dès sa diffusion. En 2027-2028, le volume d’abonnés au sommaire électronique ou à des services nouveaux, permis par le compte utilisateurs, devrait ainsi légèrement augmenter de ce fait avant une stabilisation du volume en 2029.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### Indicateur 1.3 : Transparence du débat public
 
@@ -284,7 +278,6 @@ Pour poursuivre la conquête d’autres publics, les contenus de la « Documenta
 De nouvelles métriques de performance, tenant compte des évolutions en cours, devront probablement être adoptées dans les années à venir, afin de mieux valoriser, par exemple, l’impact des réseaux sociaux comme des IA génératives.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation budgétaire
 
@@ -321,7 +314,6 @@ De nouvelles métriques de performance, tenant compte des évolutions en cours, 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 <!-- tableau id=p015-t184 pages=15 -->
 - **Titre** : Évaluation des recettes d'activité
@@ -354,7 +346,6 @@ Les recettes budgétaires du budget annexe des publications officielles et infor
 Au 31 juillet 2026, le montant total des encaissements du BAPOIA s’établit à 110,4 M€, soit 63 % de la prévision de 175,3 M€ inscrite en loi de finances initiale (LFI) pour 2026. Ce taux d’exécution s’explique par la bonne tenue des recettes d’annonces légales malgré la baisse des annonces de marché public. La prévision inscrite en LFI 2026 devrait être dépassée en raison d’un nombre d’annonces BODACC plus élevé que celui retenu lors de son élaboration, justifiant une actualisation de la trajectoire des recettes pour la période 2027-2029
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 Les recettes d’annonces légales Les recettes d’annonces légales représentent 98 % des recettes encaissées du BAPOIA. Elles sont composées des redevances perçues au titre des insertions publiées au :
 
@@ -385,7 +376,6 @@ Compte tenu de l’exécution constatée au 31 juillet, la prévision inscrite e
 Le BODACC constitue le principal moteur de la progression des recettes en 2026. Les recettes facturées progressent de 5,4 M€ (+8,2 %) tandis que les recettes encaissées augmentent de 6,1 M€ par rapport au 31 juillet 2025. Cette hausse repose principalement sur les trois catégories d’annonces payantes suivantes :
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 - BODACC A - Immatriculations : +0,3 M€ (+10 %) ;
 
@@ -412,7 +402,6 @@ La prévision de recettes du BALO s’établit à 6,6 M€ contre une exécution
 ###### Les recettes hors annonces
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 Les recettes hors annonces s’inscrivent notamment dans le cadre de la mission de la DILA d’information des citoyens à la vie publique au travers des activités d’éditeur public et d’imprimeur pour son propre compte ou pour le compte d’autres administrations ou établissements. Elles sont principalement constituées par les encaissements issus :
 
@@ -437,12 +426,10 @@ La trajectoire des recettes hors annonces est ainsi ajustée à la baisse pour a
 Conclusion générale La trajectoire des recettes du BAPOIA présentée au PLF 2027 est en hausse par rapport à la prévision en LFI 2026 (175,3 M€). En raison des nombreuses incertitudes, elle reste toutefois prudente au regard des exécutions constatées ces dernières années (194,6 M€ en 2024 puis 193,3 M€ en 2025). En 2027, le niveau des recettes est estimé à 184,6 M€ puis 183,5 M€ en 2028 et 182,5 M€ en 2029 garantissant un solde budgétaire positif chaque année de l’ordre de 36 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -468,7 +455,6 @@ Conclusion générale La trajectoire des recettes du BAPOIA présentée au PLF 2
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -514,12 +500,10 @@ Conclusion générale La trajectoire des recettes du BAPOIA présentée au PLF 2
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -532,7 +516,6 @@ Conclusion générale La trajectoire des recettes du BAPOIA présentée au PLF 2
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ## Budget européen
 
@@ -547,7 +530,6 @@ Conclusion générale La trajectoire des recettes du BAPOIA présentée au PLF 2
 # PROGRAMME 623 : Édition et diffusion
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -580,7 +562,6 @@ La DILA est mobilisée sur de nombreux projets. Dans le cadre de son plan strat�
 S’agissant de l’information régalienne, la DILA poursuit en 2027 le développement du programme de modernisation de la chaîne légistique NOPN (nouveaux outils de production normative) qui vise à fluidifier et à sécuriser la production des textes normatifs, de leur rédaction dans les ministères jusqu’à leur publication au Journal officiel.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 Le projet de refonte et de modernisation des bases de données juridiques appelé RUNE (répertoire unique de la norme) constitue le troisième et dernier palier du programme NOPN. Les études menées avec l’appui de la DINUM ont conclu à la nécessité de remplacer les modes de production actuels et les bases existantes pour constituer un nouveau référentiel capable d’accueillir les données structurées nativement par l’éditeur légistique EDILE pour un coût total estimé à 10 M€. Cette refonte nécessite une mesure nouvelle de 7 M€ en AE sur 2027 et de 4 M€ en CP répartis sur la période 2027-2029. Dans le domaine de l’information administrative, la DILA renforce ses partenariats. Elle collabore ainsi avec la DINUM, la direction interministérielle à la transformation publique (DITP) et l’Agence nationale de la cohésion des territoires (ANCT) afin de contribuer à la transformation des services publics avec un travail plus particulièrement centré sur la politique des « moments de vie » et le renforcement de la personnalisation. La constitution de la nouvelle base de données de référence des services publics nécessitera un décret en Conseil d’État et un arrêté d’application.
 
@@ -595,7 +576,6 @@ Enfin, l’imprimerie de la DILA, avec une offre basée sur les processus offset
 Dans un souci de maîtrise des dépenses, ces mesures nouvelles sont associées à des mesures d’économies importantes. La baisse des reversements aux concentrateurs d’annonces de marchés publics et aux greffes avec, pour ces derniers, la mise en place progressive de flux financiers et techniques directs entre le guichet unique des entreprises et la DILA (d’ici à 3 ans) dans le cadre des annonces économiques légales, permet de dégager une économie annuelle sur la trajectoire. De même, la réinternalisation de compétences numériques (5 ETP) va générer une économie sur les dépenses de prestations externalisées pour les années 2028 et 2029 après une neutralité budgétaire en 2027. Ces recrutements vont permettre la maîtrise directe de compétences clés, la réduction du risque de dépendance aux prestataires externes et la capacité de disposer de ressources durablement engagées dans la continuité sur des projets structurants.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -608,7 +588,6 @@ Dans un souci de maîtrise des dépenses, ces mesures nouvelles sont associées 
 ##### INDICATEUR 1.3 : Améliorer la productivité et réduire l'impact environnemental
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -629,7 +608,6 @@ Cet indicateur répond au renforcement du lien entre le dispositif de performanc
 L’objectif de la DILA en la matière est de réduire la gâche papier en optimisant les processus de production et en appliquant une politique de maintenance rigoureuse des outils de production afin de limiter les dysfonctionnements des machines qui peuvent, entre autres, engendrer un surplus de déchets de papier. Dans le cadre de son implication pour un État éco-responsable, la DILA a déjà pris de nombreuses mesures pour réduire son impact environnemental. L’imprimerie est ainsi labellisée "Imprim’vert » et recycle ses déchets.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -663,7 +641,6 @@ Cependant, après les travaux réalisés en 2024 et début 2025, visant à rendr
 Le nombre de comptes ne devrait être que de l’ordre de 27 000 et se maintenir à ce niveau sur les trois années à venir, dans le cadre des pratiques écoresponsables d’apurement régulier des comptes inactifs et dans un contexte de baisse du nombre d’annonces de marchés publics diffusées sur la période 2026 à 2029.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 #### INDICATEUR
 
@@ -692,7 +669,6 @@ L’objectif pour les prochaines années est de continuer à améliorer l’effi
 Par ailleurs, une attention particulière restera portée au niveau de l’équipe sur la qualité des recrutements, la formation, la mise à jour des procédures, l’harmonisation des pratiques et l’effectivité des contrôles de différents niveaux (autocontrôle, contrôles mutuels, supervision, cellule de pilotage...). L’objectif est de mettre en place les formations ad hoc pour que les nouveaux arrivants puissent acquérir les compétences et les niveaux de performance attendus dans les meilleures conditions.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -725,7 +701,6 @@ Les cibles 2027 à 2029 sont déterminées en fonction du niveau d’activité e
 La DILA réfléchit à faire évoluer cet indicateur qui présente des biais en raison de l’arrêt de la rotative et de la montée en puissance du processus d’impression numérique qui représente une part de plus en plus élevée de la production.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -758,7 +733,6 @@ La DILA réfléchit à faire évoluer cet indicateur qui présente des biais en 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t236 pages=36 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -799,7 +773,6 @@ La DILA réfléchit à faire évoluer cet indicateur qui présente des biais en 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -828,7 +801,6 @@ La DILA réfléchit à faire évoluer cet indicateur qui présente des biais en 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -879,7 +851,6 @@ La DILA réfléchit à faire évoluer cet indicateur qui présente des biais en 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -900,7 +871,6 @@ Des maîtrises d’œuvre pour le développement de l’éditeur légistique EDI
 Le programme s’appuie sur l’actuelle chaîne applicative, notamment SOLON (outil de partage des projets de textes utilisés par l’ensemble des ministères, le Conseil d’État, le Parlement) et LEGIFRANCE (plateforme de diffusion du droit sur internet) pour déployer progressivement, depuis 2023, de nouvelles briques applicatives modernisant, remplaçant ou complétant celles existantes. Le programme structuré en paliers permet d’expérimenter de nouveaux usages, de favoriser la conduite progressive du changement et d’obtenir des résultats intermédiaires jusqu’à la mise en place d’un cercle complet vertueux de production et d’enrichissement de la donnée tout au long du parcours du texte normatif de sa création à sa diffusion.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 Outre l’amélioration continue des applications existantes, les deux premiers paliers du programme sur les trois paliers prévus ont été franchis avec :
 
@@ -935,7 +905,6 @@ Ce coût de 33,5 M€ intègre :
 - 23 M€ d’investissement et 0,3 M€ d’études (coûts directs) répartis sur chaque projet applicatif et sur l’assistance à maîtrise d’ouvrage. Ce besoin d’investissement intègre un abondement complémentaire au PLF 2027 de 7 M€ sur la tranche fonctionnelle NOPN pour tenir compte du coût de la construction du nouveau référentiel unique de normes ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 - 10,2 M€ de coûts de personnels (renseignés à la demande de la DB et de la DINUM) et représentant la valorisation de la dizaine d’agents de la DILA et du SGG mobilisés sur le programme sur 120 mois pris en compte par la DINUM (étant précisé qu’hormis peut-être deux agents, tous les autres travailleraient sur la chaîne régalienne existante même si le programme n’avait pas été lancé) ;
 
@@ -954,14 +923,12 @@ Ainsi les investissements directs dans le cadre du programme remplaceront des co
 Le programme NOPN bénéficiera aux agents de l’administration comme au service public de la diffusion du droit en améliorant la capacité de production normative de l’État, son efficience, sa célérité, sa qualité et sa résilience. Il permettra notamment l’allègement de certaines tâches chronophages, redondantes et formelles. La mise en production du nouveau système d’information réduira les tâches directement liées à la production normative et assumées en particulier par les agents du SGG, de la DILA, des ministères, du Conseil d’État, de l’Assemblée nationale et du Sénat. Par ailleurs, il bénéficiera indirectement à une multitude d’autres acteurs, à savoir d’autres agents de l’administration (dont les collectivités ultramarines), ainsi que des acteurs économiques (éditeurs juridiques, legal tech…). La réduction partielle de la charge de travail des agents de l’administration (des services du Premier ministre comme des ministères) n’entraînera pas obligatoirement une réduction en nombre d’effectifs correspondants, ceux-ci pouvant être redéployés sur d’autres activités (y compris sans lien avec la production normative) jusqu’alors insuffisamment accomplies ou même non accomplies. Il est à noter que l’accroissement et la création de nouvelles activités liées aux nouveaux outils ont été déduits des projections retenues ci-après au titre de la réduction de la charge de travail.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 Seules ont été retenues les réductions de charge de travail pour les agents de l’administration (excluant les économies et gains pour l’État non chiffrables et ceux pour les acteurs économiques). Ces gains ont été estimés une fois l’ensemble des outils déployés et utilisés, soit au plus tôt à horizon 2030. Ils sont intégrés de manière progressive afin de tenir compte de différents délais (mise en production, adhésion par les utilisateurs, réorganisation…).
 
 L’effet cumulé des espérances de gains directs et indirects, excluant les gains non chiffrables (gains dépendant de l’adhésion d’autres institutions, effets de l’amélioration de l’accessibilité du droit sur l’activité économique et donc les recettes fiscales) est évalué, selon l’annexe fournie initialement lors de la MAREVA, au maximum à 48 ETP (répartis entre le SGG, la DILA, les ministères et toute autre administration) à l’achèvement du programme NOPN, à horizon 2030. Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de la charge de travail au sein de l’administration, le gain réel en termes d’ETP sera difficile à contrôler.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -991,7 +958,6 @@ L’effet cumulé des espérances de gains directs et indirects, excluant les ga
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ### Justification par action
 
@@ -1030,7 +996,6 @@ Ils portent principalement sur la maintenance et les coûts de support :
 - de l’application PIAMP (Plateforme interne d’intégration des avis de marchés publics).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 2°) Annonces légales
 
@@ -1057,7 +1022,6 @@ Ces crédits de titre 5 se répartissent entre les deux activités budgétaires 
 - les crédits destinés à couvrir les dépenses de l’activité budgétaire dédiée aux investissements sur la chaîne régalienne du Journal Officiel et des outils interministériels associés à la production normative portés par le centre d’appui au pilotage et à la production normative (CAPNOR) de la DILA pour un montant de 9 500 000 € en AE et 5 250 000 € en CP ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 - les crédits ventilés sur l’activité relative aux investissements pour les missions de transparence économique et financière pour 1 883 000 € en AE et 1 433 000 € en CP.
 
@@ -1082,7 +1046,6 @@ Dans ce cadre, sont notamment prévus en 2027 les opérations suivantes :
 - enfin, la poursuite des développements liés à l’amélioration continue des formulaires de saisie du BOAMP pour 108 000 € en AE et CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 Le tableau ci-dessous présente les projets d’investissement programmés sur la sous-action 1 :
 
@@ -1103,7 +1066,6 @@ Les crédits de titre 3 sont retracés selon la nomenclature des activités budg
 L’ouverture d’une enveloppe de crédits s’élevant à 7 910 000 € en AE et 7 390 000 € en CP est prévue pour la couverture des dépenses relatives à l’hébergement dans le cloud, à l’infogérance de l’hébergement réalisé en interne (DGGN) et dans le cloud, à la maintenance des serveurs dédiés à l’hébergement réalisé en interne, et au support sur différents outils liés à l’hébergement.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 ###### 3°) Transport de données
 
@@ -1130,7 +1092,6 @@ La couverture des frais de services d’impression individuels ou partagés mis 
 Les crédits affectés au domaine de l’intégration applicative sont évalués à 1 400 000 € en AE et CP. L’intégration applicative permet de connecter des applications ou des services hébergés principalement sur le cloud afin de développer un environnement unifié et fluidifier les échanges d’informations.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ###### 9°) Services applicatifs
 
@@ -1157,7 +1118,6 @@ Les crédits de titre 5 de la sous-action n° 2 « Infrastructure et sécurité 
 - Les dépenses d’investissements transverses, pour un montant estimé à 500 000 € en AE et CP qui portent sur les développements en intelligence artificielle. Le tableau ci-dessous retrace l’intégralité des projets d’investissement de la sous-action 2 :
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 #### ACTION (30,5 %)
 
@@ -1178,7 +1138,6 @@ Les crédits de titre 5 de la sous-action n° 2 « Infrastructure et sécurité 
 L’action n° 2 « Information administrative et vie publique » du programme 623 regroupe les crédits nécessaires à la conception et au fonctionnement de services d’information multicanale des citoyens et des entreprises. Elle couvre également les dépenses relatives aux activités d’éditeur public et d’imprimeur de la DILA ainsi que les frais de diffusion d’informations permettant la compréhension des grands enjeux des politiques publiques facilitant ainsi l’accès des citoyens à la vie et au débat publics.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 En 2027, le montant total de ces crédits se chiffre à 16 197 757 € en AE et 15 954 757 € en CP.
 
@@ -1205,7 +1164,6 @@ Programmés en 2027 à hauteur de 1 150 000 € en AE et CP, les crédits budgé
 - le financement du service de renseignement administratif et de support aux démarches des usagers par messagerie et téléphone sur le site internet « service-public.gouv.fr » estimé à 519 000 € en AE et CP ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 - les dépenses informatiques externalisées dédiées à l’outil unique de gestion des appels et courriels des usagers pour le renseignement administratif et le support aux démarches au niveaux 1 et 2 pour 222 000 € en AE et CP qui porte sur la maintenance de la plateforme multicanale ;
 
@@ -1232,7 +1190,6 @@ Les dépenses d’investissement ventilées sur la sous-action n° 1 « Informat
 - amélioration des démarches en ligne existantes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 Le tableau ci-dessous présente les projets d’investissement programmés sur la sous-action n° 1 :
 
@@ -1253,7 +1210,6 @@ Prévus à hauteur de 325 000 € en AE et CP, les crédits dévolus à cette ac
 Le coût estimé en 2027 pour le paiement des activités commerciales de diffusion d’ouvrages, gestion externalisée des abonnements ainsi qu’aux actions promotionnelles et campagnes publicitaires menées par la DILA se chiffre à 760 000 € en AE et CP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ###### 3) Autres activités transverses
 
@@ -1298,7 +1254,6 @@ Le tableau ci-après détaille les opérations d’investissement inscrits sur l
 # PROGRAMME 624 : Pilotage et ressources humaines
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1323,14 +1278,12 @@ La modernisation des activités numériques et l’arrêt de l’impression papi
 Concernant le schéma d’emplois, il est de +5 ETP dans le cadre de la réinternalisation des compétences numériques. Cette mesure doit permettre à la DILA d’assurer une maîtrise directe des compétences clés, de réduire les risques de dépendance vis-à-vis des prestataires externes et doivent donner lieu à des économies en gestion hors-titre 2. Le financement de ces emplois est assuré à ressource constante.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 Sans cette mesure, le schéma d’emplois est nul. La DILA a, ces dernières années, largement contribué à la réduction des effectifs au sein du périmètre des services du Premier ministre, avec une suppression cumulée de 53 ETP entre 2021 et 2025 tout en améliorant la qualité des services proposés aux usagers grâce à des gains de productivité. Ces suppressions d’emplois importantes réalisées depuis plus de 15 ans (soit 45 % de réduction des effectifs entre 2010 et 2026) se sont appuyées sur des réformes structurelles, en particulier grâce à la dématérialisation des processus qui est désormais achevée. La DILA a pour objectif de maintenir un haut niveau de qualité, s’adapter aux évolutions technologiques, aux besoins des usagers, mais aussi pour renforcer ses compétences internes en termes de cybersécurité au vu de la sensibilité de ses productions, et ce dans un contexte de forte hausse du nombre d’attaques. En conséquence, et compte tenu de la baisse à venir des effectifs de la SACIJO, la DILA prévoit une stabilité de ses effectifs sur 2027-2029 en dehors de la mesure de réinternalisation de compétences informatiques. À la suite d’une recommandation de la Cour des comptes, le financement des caisses de retraite complémentaire pour les anciens salariés de droit privé de la DILA et les salariés de la SACIJO est imputé, depuis 2026, sur des crédits d’intervention (titre 6) alors que les dépenses étaient réalisées jusqu’alors sur les crédits de personnel (titre 2) pour les anciens salariés de droit privé de la DILA et sur les crédits de fonctionnement (titre 3) pour les salariés de la SACIJO. Au PLF 2027, le montant des crédits de titre 6 est de 24,9 M€ (contre 24,5 M€ en LFI 2026) se répartissant à hauteur de 15 M€ au titre des agents DILA et 9,9 M€ pour les salariés de la SACIJO.
 
 Le programme 624 porte également les dépenses de fonctionnement général et d’immobilier de la DILA. La trajectoire des dépenses 2027-2029 est marquée par d’importantes mesures d’économies concernant principalement les crédits dédiés au pilotage et à la gestion de l’immobilier. Ils diminuent en effet de 1,7 M€ par rapport à la LFI 2026 en raison de la forte rationalisation des espaces et la mise en place progressive dans les locaux rénovés d’espaces de travail partagés en « flex office ». En effet, les importants travaux immobiliers réalisés ces dernières années sur le site de Desaix dans le but de créer des espaces de bureaux supplémentaires ont permis de rapatrier progressivement l’ensemble des agents précédemment hébergés sur le site de Ségur et de réaliser ainsi des économies sur le remboursement de loyers d’occupation (coût de 1 M€ en 2025 et 0,4 M€ en 2026). La DILA poursuit également le plan d’action en faveur de la réduction des consommations d’énergies. À fin 2025, en comparaison avec les données de 2019, les actions réalisées depuis 2022 ont permis une diminution de la consommation d’électricité de 48 %, de 28 % pour le chauffage (vapeur) et de 47 % pour la climatisation (eau glacée). Le programme de régulation des systèmes de chauffage est entré dans sa deuxième et dernière phase au printemps et à l’été 2026. À l’issue de ces travaux, la période hivernale 2026-2027 sera mise à profit pour parfaire la conduite des systèmes de régulation du chauffage via l’outil de gestion technique des bâtiments (GTB) entièrement modernisé. Le pilotage du système de régulation permettra, outre l’amélioration du fonctionnement du chauffage, de dégager de nouvelles économies d’énergie mesurables à l’horizon 2027. Enfin, une centrale de production photovoltaïque composée de 200 panneaux solaires, pour une superficie totale de 400 m², sera construite sur la toiture-terrasse principale du site Desaix. Cette installation produira de l’électricité à compter de début 2027 qui sera utilisée par la DILA en autoconsommation. L’énergie électrique produite représentera entre 3 % et 5 % de la consommation annuelle du site et concourra à l’atteinte des obligations fixées par le décret tertiaire. Les crédits de fonctionnement de ce programme couvrent également les besoins en gestion des ressources humaines. Elles intègrent le financement de la formation des agents et de l’apprentissage, le financement de l’action sociale et santé et le financement des services de restauration. Des efforts budgétaires sont là encore réalisés sur la trajectoire mais la DILA attache beaucoup d’importance à la politique de formation des agents pour le développement des compétences (numériques dont cybersécurité notamment) ou le développement des actions en faveur de l’égalité et la diversité dans la fonction publique (égalité-diversité, lutte contre les violences sexuelles et sexistes…). En matière d’égalité professionnelle, la DILA est une administration exemplaire avec 50 % de femmes dans son encadrement supérieur. Elle est aussi très impliquée pour l’emploi et l’intégration des personnes en situation de handicap avec un taux d’emploi de 9,7 % au 31 décembre 2025, au-dessus de la cible fixée pour l’ensemble de la fonction publique.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1339,7 +1292,6 @@ Le programme 624 porte également les dépenses de fonctionnement général et d
 ##### INDICATEUR 1.1 : Efficience de la gestion immobilière
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1368,7 +1320,6 @@ Source des données : département de la logistique, de l’immobilier et des se
 Mode de calcul : répartition des locaux selon la nouvelle typologie de la DIE et le décompte des résidents selon les critères définis pour le calcul du ratio.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1381,7 +1332,6 @@ Dans le cadre de l’élaboration du premier schéma immobilier sur l’ensemble
 Concomitamment à la réorganisation des espaces, la DILA engage des travaux concourant à la réduction des consommations d’énergie, à l’amélioration de la qualité d’usage des espaces de travail et à l’amélioration de l’accessibilité des locaux.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1418,7 +1368,6 @@ Concomitamment à la réorganisation des espaces, la DILA engage des travaux con
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t236 pages=64 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1477,10 +1426,8 @@ Concomitamment à la réorganisation des espaces, la DILA engage des travaux con
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1521,7 +1468,6 @@ Concomitamment à la réorganisation des espaces, la DILA engage des travaux con
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1574,7 +1520,6 @@ Le schéma d’emplois arbitré pour l’année 2027 est de +5 ETP. À ce stade,
 Hors mesure de réinternalisation, la DILA propose le maintien à l’équilibre du schéma d’emplois qui s’inscrit dans la continuité des efforts soutenus de réduction des effectifs menés par la DILA entre 2022 et 2025, avec 27 ETP supprimés sur la période. Par ailleurs, la fin du dispositif de cessation anticipée volontaire d’activité (CAVA) et la diminution tendancielle des départs à la retraite réduisent les flux de sorties, limitant ainsi les marges de manœuvre pour de nouveaux ajustements à effectif constant. Dans ce contexte, un schéma d’emplois neutre a été arbitré pour 2027, afin de préserver la capacité opérationnelle des services.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 La mesure de réinternalisation des compétences numériques doit contribuer à : réduire le recours aux prestations externalisées, renforcer la souveraineté de l’État et donner lieu à des économies en gestion hors-titre 2. Ces recrutements permettront en effet une maîtrise directe des compétences clés et une réduction du risque de dépendance vis-à-vis des prestataires externes dans un objectif de réduction de la dépendance aux prestations intellectuelles. L’internalisation de ces activités permettra enfin de disposer de ressources durablement engagées dans la continuité des projets structurants, avec une meilleure compréhension des enjeux de l’organisation et une implication plus forte dans les dynamiques internes (montée en compétence des équipes, documentation, capitalisation des savoirs, etc.).
 
@@ -1614,7 +1559,6 @@ La mesure de réinternalisation des compétences numériques doit contribuer à 
 Les effectifs du programme sont concentrés au sein de l’action 03, intitulée « Dépenses de personnel ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t136 pages=69 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1689,7 +1633,6 @@ Les autres prestations sociales s’élèvent à 6 250 573 €, dont 284 856 €
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Les montants inscrits dans la ligne « débasage de dépenses au profil atypique » sont constitués principalement de deux mesures totalisant 5,91 M€ :
 
@@ -1726,7 +1669,6 @@ Les autres prestations sociales s’élèvent à 6 250 573 €, dont 284 856 €
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ##### MESURES CATÉGORIELLES
 
@@ -1759,7 +1701,6 @@ La DILA finance l’organisation de l’arbre de Noël pour les enfants de ses a
 Une subvention d’un montant de 21 000 € est accordée aux associations sportives et culturelles de la DILA (ASDILA) et des services du Premier ministre - association « culture et loisirs » des services du Premier ministre (CLPM) - pour permettre d’assurer le fonctionnement des différentes sections sportives et activités culturelles.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Prévention :
 
@@ -1774,7 +1715,6 @@ Certaines dépenses de santé (visites médicales, soins divers comme la vaccina
 Enfin, les frais de gestion dans le cadre de la convention signée avec France Travail relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA sont estimés à 3 000 €.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ### Dépenses pluriannuelles
 
@@ -1810,7 +1750,6 @@ Totaux 50 606 575 5 061 694 2 841 609 0
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1850,7 +1789,6 @@ Le montant en AE et CP dévolu au financement des dépenses de pilotage et de ge
 - énergies et fluides : l’estimation 2027 des crédits mobilisés sur l’activité « énergies et fluides » est de 1 440 080 € en AE et 964 780 € en CP, et se décompose comme suit :
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 - 920 080 € en AE et 444 780 € en CP pour les dépenses de fourniture d’électricité. Le montant élevé d’AE traduit l’engagement sur deux années des dépenses d’électricité à effectuer en 2027,
 
@@ -1887,7 +1825,6 @@ Le montant en AE et CP dévolu au financement des dépenses de pilotage et de ge
 La prévision 2027 des crédits alloués au financement des dépenses de pilotage et gestion des ressources humaines s’élève à 1 464 500 € en AE et en CP. Ces crédits diminuent (-16 % en CP) en raison principalement de la réduction des moyens alloués à la formation corrélée à la baisse des effectifs.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 Ils ont vocation à couvrir les activités budgétaires présentées ci-après :
 
@@ -1928,7 +1865,6 @@ En 2027, ces dépenses sont évaluées à 50 000 € en AE et en CP. Elles ont v
 Estimées à 20 000 € en AE et en CP, les dépenses relatives aux études générales concernent le recours aux prestations d’assistance à maîtrise d’ouvrage (AMO) en cas de besoin et aux prestations intellectuelles (études notamment). 6) Autres activités de pilotage
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 Les crédits programmés au titre des autres activités s’élèvent à 107 500 € en AE et CP et concernent principalement les dépenses liées à l’assistance à la rédaction des marché publics, à l’utilisation des cartes achats et aux frais bancaires.
 
@@ -1958,7 +1894,6 @@ La réalisation de ces travaux structurants sont prévus au PAP 2027 pour un mon
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (49,6 %)
 
@@ -2005,7 +1940,6 @@ Ces dépenses se chiffrent, en 2027, à 41 800 000 € en AE et en CP et sont im
 - en crédits d’intervention (Titre 6) pour la contribution de la DILA au financement des caisses de retraite complémentaire.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ##### Justification des crédits de fonctionnement (titre 3)
 

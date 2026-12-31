@@ -153,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -176,7 +175,6 @@ En 2020, dans le contexte de la relance de l’économie, le Gouvernement a souh
 En 2024, le programme 348 bénéficie de 605 M€ d’autorisations d’engagement et 300 M€ de crédits de paiement supplémentaires pour accélérer la rénovation énergétique du parc immobilier (mesure dite « Transition environnementale »). Ces crédits sont essentiellement consacrés au cofinancement i/ de travaux « à gains énergétiques rapides » et ii/ d’opérations lourdes de rénovation énergétique, permettant une forte réduction de la consommation énergétique ; ces dernières incluent également des travaux de densification des espaces occupés, afin de faciliter l’atteinte de la cible de 16 m² de surface utile brute par résident définie dans la circulaire de la Première ministre du 8 février 2023 relative à la nouvelle doctrine d’occupation des immeubles tertiaires de l’État. Cet effort d’investissement permet ainsi de diminuer tant les émissions de gaz à effet de serre du parc immobilier de l’État, tout en réduisant les dépenses de fonctionnement correspondantes et en évitant l’artificialisation des sols. Ces efforts constituent le contexte global de la réflexion stratégique lancée en 2020 sur l’immobilier public de demain. Si ses conclusions, publiées en 2021, donnent lieu à des propositions d’expérimentations, ses principes relatifs à l’optimisation, à la mutualisation et au partage des espaces de travail, sont d’ores et déjà intégrés dans les labellisations des projets immobiliers. La transition énergétique des bâtiments de l’État se concrétise également par le développement de l’énergie renouvelable que constitue le photovoltaïque. Il s’agit, au-delà de la contribution à l’effort global de la Nation et des économies qui en sont tirées, d’une ressource complémentaire tirée du Domaine. En effet, brique indispensable de la politique immobilière de l’État, les produits provenant du Domaine constituent pour l’État une ressource non négligeable qui a fait l’objet depuis plusieurs années d’une forte redynamisation. La politique de ventes des biens reconnus inutiles à l’État et à ses établissements publics a également évolué : l’État recherche désormais des valorisations alternatives, principalement sous la forme de bail emphytéotique, en complément de la redynamisation des redevances domaniales.
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 Afin de renforcer l’effectivité de la PIE, l’agence de gestion de l’immobilier de l’État (AGILE) intervient dans l’ensemble des métiers de l’immobilier (mutualisation des espaces de travail en recherchant corrélativement une réduction des coûts, développement du photovoltaïque, assistance à maîtrise d’ouvrage, entretien-maintenance...). AGILE est désormais un acteur essentiel, interlocuteur des services de l’État, dans le domaine de la gestion immobilière et du développement des solutions innovantes, tout particulièrement en matière de transition environnementale.
 
@@ -197,7 +195,6 @@ Le pilotage d’un parc est subordonné à sa bonne connaissance. Cela suppose d
 En application des principes posés par la loi organique relative aux lois de finances et du code général de la propriété des personnes publiques, un inventaire du parc est tenu par la direction de l’immobilier de l’État (porté par le module REFX du progiciel interministériel Chorus). Organisé autour du numéro bâtimentaire et répondant prioritairement aux normes comptables de l’État, cet inventaire permet d’accéder à une carte d’identité des biens de l’État. La surface des bâtiments est essentiellement mesurée en surface utile brute (SUB), marginalement mesurée en aire aménagée. La surface des terrains non bâtis est mesurée en hectare.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les principaux éléments sont les suivants :
 
@@ -244,7 +241,6 @@ D’autres créations sont à noter : 40 000 m² pour le CSTB, 90 000 m² pour l
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 - inventaire comptable de l’État (biens figurant à l’actif du bilan de l’État, qu’il utilise effectivement pour ses missions et dont il assume le rôle et les responsabilités de propriétaire) :
 
@@ -277,7 +273,6 @@ Pour les terrains : La surface totale de terrains non bâtis (contenance cadastr
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année.
 
@@ -301,7 +296,6 @@ Ces chiffres doivent être analysés avec le périmètre global intéressant l�
 Évolution entre 2020 et 2023 des surfaces de bureaux occupées par l’État et les opérateurs :
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 | Superficies bureaux occupées par ministère (m²SUB) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total |
@@ -344,7 +338,6 @@ Ces chiffres doivent être analysés avec le périmètre global intéressant l�
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Évolution de l’occupation en m² SUB par typologie de bâtiments :
 
@@ -359,7 +352,6 @@ L’essentiel des surfaces est occupé par le ministère des armées avec une fo
 #### Biens immobiliers figurant au bilan de l’État
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 La valeur comptable du patrimoine immobilier contrôlé par l’État est de 73,7 Md€ au 31 décembre 2023. Ne sont pas pris en compte ici les routes, les autoroutes, les concessions et ouvrages hydrauliques, retracés par ailleurs au bilan de l’État, mais qui n’entrent pas dans le cadre de la politique immobilière de l’État stricto sensu.
 
@@ -394,7 +386,6 @@ En 2020, l’évolution à la hausse de la valeur du parc contrôlé par l’Ét
 - entrées dans l’inventaire (+960 M€) relatives à 624 sites avec notamment l’emprise de la future prison de Ifs (137 M€) ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - baisse de 194,4 M€ correspondant notamment aux amortissements des biens au coût amorti ;
 
@@ -435,7 +426,6 @@ Les méthodes comptables d’évaluation demeurent hétérogènes conformément 
 À compter de 2023, la présentation du tableau fait apparaître de nouvelles occupations : biens remis au Domaine, multi-occupation, tiers. La principale évolution consiste à répartir la valeur à la maille des gestionnaires présents sur les bâtiments et terrains dans l’inventaire immobilier, selon les mêmes principes que la répartition de la surface utile brute (SUB). Cette nouvelle méthode permet notamment d’adopter une présentation similaire de la répartition par ministère.
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 #### Parc des établissements publics nationaux et/ou opérateurs
 
@@ -485,7 +475,6 @@ Superficie des terrains occupés par les principaux opérateurs et/ou établisse
 Au 31 décembre 2023, 438 organismes sont opérateurs de l’État, conformément au jaune annexé au projet de loi de finances 2023 (un organisme de plus par rapport à 2022). Parmi eux, 416 appliquent le décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. La valeur comptable brute des biens immobiliers de ces 416 opérateurs s’élève à 93,3 milliards d’euros en 2023 (88 Md€ en 2022, 82,8 Md€ en 2021 et75,2 Md€ en 2020), soit une variation annuelle de +5,3 Md€ de la valeur des biens immobiliers inscrits dans les comptes des opérateurs. Cette variation est principalement liée aux facteurs suivants :
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la poursuite des opérations immobilières de grande envergure au sein de la Société du grand Paris (+2,9 Md€) ;
 
@@ -513,7 +502,6 @@ Les retours d’expérience des établissements ayant bénéficié de ces deux p
 À ce jour, quatre universités ont été retenues pour intégrer la troisième vague (Centrale Supélec, Rennes, Université polytechnique des Hauts-de-France et Clermont Auvergne), quatre candidatures ont été refusées et quatre dossiers demeurent en cours d’audit pré-dévolution. Pour la troisième vague, la dévolution totale du patrimoine doit demeurer le principe général pour les établissements qui sont en mesure de l’assumer sur les plans technique, financier et des moyens humains, et qui disposent d’un potentiel de cession et/ou de valorisation suffisant. Il s’agit notamment d’éviter que l’État propriétaire ne se retrouve à terme à détenir uniquement le patrimoine le plus difficile à maintenir ou à valoriser, en donnant la pleine propriété de bâtiments à un établissement dont il n’aurait pas l’utilité à seule fin de le vendre et de récupérer la totalité des produits de cession.
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 19 -->
 
 Pour assurer une troisième vague de dévolution continue, un nouvel appel à manifestation d’intérêt sera réalisé chaque année pour permettre aux établissements qui le souhaiteraient de pouvoir ultérieurement entrer dans ce processus.
 
@@ -547,7 +535,6 @@ La connaissance du parc progresse à chaque campagne, même si elle reste nature
 #### Source : comptabilité générale de l’État (décaissements réalisés en trésorerie, ventilés par nature et groupes de marchandises pour les charges) au 31 décembre de chaque année (arrondis au million d’euros)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Effort d’investissement immobilier de l’État
 
@@ -587,7 +574,6 @@ Le CAS immobilier finance une partie réduite des dépenses relevant des objecti
 #### Source : enquête DIE auprès des services du Domaine
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 <!-- tableau id=p021-t127 pages=21-22 -->
 - **Titre** : Acquisitions de l’État de plus de 0,5 million d’euros en 2023
@@ -658,7 +644,6 @@ Le CAS immobilier finance une partie réduite des dépenses relevant des objecti
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Source : enquête DIE auprès des services du Domaine
 
@@ -667,7 +652,6 @@ En 2023, parmi les acquisitions de plus de 10 M€, celle de Toulon est une vent
 La répartition des acquisitions par ministère en nombre est la suivante :
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 L’important nombre de transactions du ministère de la transition écologique correspond pour la plupart à des acquisitions de terrains (emprises routières, parcelles forestières, terrains à risque relevant du fonds Barnier...). De même, la catégorie des biens non affectés recense tous les sites multi-occupés (cités administratives par exemple) ainsi que les bâtiments et terrains remis au Domaine (biens vacants et sans maître, délaissés routiers...).
 
@@ -685,7 +669,6 @@ Le ministère de l’Europe et des affaires étrangères est le ministère pour 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les chiffres ci-dessus intègrent également les annuités de crédit-baux contractés antérieurement à 2018, année au cours de laquelle il a été mis fin à cette modalité de financement des acquisitions immobilières de l’État.
 
@@ -742,7 +725,6 @@ Les chiffres ci-dessus intègrent également les annuités de crédit-baux contr
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 <!-- tableau id=p025-t225 pages=25 -->
 - **Titre** : Source de données : PAB Web – extraction du 4 juin 2024 Emphytéoses et baux à construction dont l’État est titulaire
@@ -777,7 +759,6 @@ Le bilan du dispositif réalisé en 2019 a confirmé l’intérêt des acteurs c
 En 2023, la répartition en nombre des 645 biens cédés, par typologie d’actif est la suivante :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La répartition en nombre de cessions, par ministère, en 2023 est la suivante :
 
@@ -790,7 +771,6 @@ Le tableau ci-après présente l’évolution du nombre des biens cédés entre 
 #### Produits de cessions constatés dans les actes
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 En 2023, le prix de vente moyen est de 432 922 € (307 110 € en 2022, 282 558 € en 2021). Le montant total des prix de vente (constaté dans les actes de vente) des 645 biens s’élève à près de 279 M€ (203 M€ en 2022 et 194 M€ en 2021).
 
@@ -812,7 +792,6 @@ Le tableau ci-après présente l’évolution du produit des cessions constatée
 À la différence de la répartition en nombre d’actifs cédés, les logements et les bureaux représentent près de 68 % de la valeur des biens cédés en 2023 (répartition en euros des biens cédés, par typologie d’actif) :
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Source : outil de suivi des cessions
 
@@ -859,7 +838,6 @@ Le tableau ci-après présente l’évolution du produit des cessions constatée
 La première ligne du tableau ci-dessus concerne la conclusion d’un bail emphytéotique (99 ans) réglé en une échéance en 2023 pour un montant de 65 M €. En 2023, la répartition en valeur des cessions par ministère est la suivante :
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 29 -->
 
 #### Source : outil de suivi des cessions
 
@@ -888,7 +866,6 @@ La première ligne du tableau ci-dessus concerne la conclusion d’un bail emphy
 #### Les biens de l’État cédés en 2023 sont répartis, en nombre et en montant, sur l’ensemble du territoire de la manière suivante : Cessions 2023, répartie en nombre de biens Cessions 2023, répartie en montant
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Source de données : outil de suivi des cessions (OSC)
 
@@ -928,7 +905,6 @@ En 2023, le montant des cessions en Île-de-France représente près de 44 % du 
 #### Source : comptabilité de l’État
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 Les deux cessions exceptionnelles réalisées en 2019 mises à part, et malgré une légère hausse de 4 % en 2022, la baisse tendancielle des produits de cessions constatée depuis 2015 se poursuit. Cette tendance est globalement liée à la diminution du nombre de biens vendus ainsi qu’à la diminution du prix de vente moyen, dans le contexte de la pandémie et des tendances baissières générales de l’immobilier.
 
@@ -955,7 +931,6 @@ La politique de mobilisation du foncier public en faveur du logement et au renfo
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les taux moyens de décote des biens oscillent entre 2014 à 2023 de la manière suivante (2013 étant non significatif) :
 
@@ -964,7 +939,6 @@ Les taux moyens de décote des biens oscillent entre 2014 à 2023 de la manière
 55,8 % 67,4 % 46,3 % 74 % 66,7 % 43,9 % 84,45 % 72,96 % 67,60 % 70,4 %
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 <!-- tableau id=p033-t309 pages=33 -->
 - **Titre** : Les montants en millions d’euros de décote des biens sont les suivants entre 2013 et 2024 :
@@ -979,7 +953,6 @@ Le taux annuel moyen de décote dépend fortement des caractéristiques des opé
 Toutefois, un mécanisme de plafonnement de la décote a été introduit par le décret n° 2019-1460 du 26 décembre 2019. Ce dernier insère un nouvel article R3211-32-7 au code général de la propriété des personnes publiques (CG3P), qui a pour objet de fixer un plafond du taux de décote en fonction du coût moyen du logement social, lorsqu’une collectivité territoriale, un établissement public ou encore une société disposent de réserves foncières ou de biens susceptibles d’accueillir un programme de logements sociaux, pour une surface de plancher au moins égale à celle du programme prévu par le demandeur. Ce dispositif visant à éviter pour l’État de subventionner de manière disproportionnée la construction de logements sociaux n’a pas encore été mis en œuvre. Pour l’année 2020, une seule opération avait fait l’objet d’une décote à hauteur de 100 % (opération portée sur la commune de Rosny-sous-Bois, sur les emprises de l’ex-A103).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour l’année 2021, une opération en Guadeloupe a donné lieu à une décote de 100 %. L’article L. 5151-1 du code général de la propriété des personnes publiques prévoit un régime spécifique, qui implique que la Guadeloupe, la Martinique, la Réunion et Mayotte fixent un taux de décote de 100 % de la valeur vénale du terrain « lorsque ces terrains sont destinés à la réalisation de programmes de construction comportant essentiellement des logements, dont 50 % au moins de logements sociaux tels que définis au II de l’article 87 de la loi n° 2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale ». Aucune cession avec une décote à hauteur de 100 % n’a été enregistrée pour 2022. Pour l’année 2023, une opération dans le Val d’Oise en Île-de-France a également donné lieu à une décote de 100 %.
 
@@ -1007,7 +980,6 @@ Au 31 décembre 2020, cinq emprises de l’État ont été vendues à l’euro s
 Cinq emprises de l’État ont été vendues à l’euro symbolique en 2021, l’une en application de l’article 39 de la loi de finances pour 2015 (la vente à Drachenbronn-Birlenbach) et les autres en application de l’article 67 de la loi de finances pour 2009. L’effort consenti par l’État, pour l’année 2021, est supérieur à 11 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 <!-- tableau id=p035-t114 pages=35 -->
 | département | commune | ministère | évaluation domaniale (€) | date acte de vente |
@@ -1050,7 +1022,6 @@ Les cessions immobilières de bâtiments de l’État résultent soit de réorga
 Afin d’appuyer cette démarche de renforcement de l’activité commerciale, au sein de la direction de l’immobilier de l’État, la cellule commercialisation a évolué pour devenir désormais un secteur à part entière, nommé « conseil et valorisation immobilière ». Cette montée en puissance traduit une double orientation : se positionner en tant que « conseil interne » auprès du réseau afin d’un accompagnement opérationnel dans l’accomplissement des missions quotidiennes et développer une approche d’analyse immobilière ayant pour objectif de déterminer la meilleure stratégie de valorisation du patrimoine suivant les orientations de la politique immobilière de l’État (arbitrage entre cession et conservation).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En ce qui concerne les vecteurs de dynamisation de la démarche, le marché de ventes aux enchères interactives en ligne a ainsi permis aux services du Domaine de se décharger de certaines tâches, et ainsi de suivre un nombre de cessions plus important. De même, le site internet des cessions immobilières est désormais mieux identifié par les opérateurs privés et plus régulièrement consulté. De nombreux chantiers sont ouverts (publicité, études de marché, modèles d’analyse, intermédiation...) ayant pour objectif d’apporter davantage d’aide à la décision aux services déconcentrés de l’État dans un souci constant de performance.
 
@@ -1080,7 +1051,6 @@ Montants encaissés En 2023, le montant des redevances domaniales (redevances ex
 Le graphique ci-après compare par année les produits des redevances encaissées sur le CAS« Gestion du patrimoine immobilier de l’État » prévus en loi de finances initiale et encaissés à la fin août de chaque année, ainsi que l’exécution annuelle :
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 En 2023, les redevances encaissées sur le CAS à hauteur de 118,6 M€ sont supérieures au montant prévisionnel de 110 M€.
 
@@ -1122,7 +1092,6 @@ Au 31 août 2024, le CAS comptabilise en recettes 78,54 M€ de produits de rede
 Enfin, parmi les 426 M€ de redevances encaissées pour le compte de tiers, 401 M€ correspondent aux concessions autoroutières, reversées au profit de l’agence de financement des infrastructures de transport de France.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Dynamisation des redevances domaniales
 
@@ -1151,7 +1120,6 @@ Quatre niveaux de cotation sont utilisés :
 #### Source de données : RT - date de référence : 12 juin 2024
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 Le périmètre d’étude concerne les bâtiments de bureau, de logement et d’enseignement supérieur/recherche situés en France (France métropolitaine et outre-mer) occupés par des services et opérateurs de l’État.
 
@@ -1186,7 +1154,6 @@ Au sein du CAS immobilier qui porte avec le programme 348 les moyens budgétaire
 La politique immobilière de l’État a pour objectif de fournir aux administrations un immobilier adapté à leurs missions de service public, tout en utilisant de manière optimisée le patrimoine de l’État. Ce faisant, l’État poursuit le triple objectif d’efficacité des services publics, de maîtrise de ses dépenses et de réduction de son empreinte environnementale. Parmi eux, la réduction des coûts de fonctionnement est un enjeu considérable. Toute surface inutile ou inemployée génère en effet des coûts supplémentaires dont la réduction contribue à une meilleure utilisation des crédits budgétaires. L’enjeu pour les finances publiques est important dans la mesure où la dépense immobilière est le deuxième poste de dépenses supports du budget de l’État. La lutte contre l’émiettement des implantations, par une démarche volontariste de regroupement des services et par leur densification, est naturellement privilégiée pour aboutir à la rationalisation du parc, tout en prenant en compte les besoins d’accès au service public et le maillage territorial indispensable. La rationalisation du parc passe également par une meilleure gestion du parc occupé. Le chantier d’optimisation des baux lancé par la DIE en 2016 illustre les marges de manœuvre pour réduire la dépense immobilière.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 À ce titre, la circulaire n° 6392-SG du 8 février 2023 de la Première ministre expose la nouvelle doctrine d’occupation des immeubles tertiaires de l’État et définit une nouvelle doctrine d’occupation des immeubles tertiaires de l’État à destination de l’ensemble des services de l’État et de ses opérateurs. Son objectif est de favoriser la transformation des espaces de travail des agents publics afin de les adapter aux nouveaux usages et aux besoins actuels (télétravail, mode hybride, mode projet, travail en transversalité) tout en impulsant une nouvelle dynamique à la démarche de rationalisation immobilière, afin de diminuer les dépenses de location, d’entretien et de rénovation, d’infléchir l’impact environnemental de l’immobilier et de réduire le nombre de bâtiments afin de mieux entretenir le parc conservé. La circulaire instaure ainsi, en lieu et place des anciens ratios exprimés en m² SUN et SUB par poste de travail, un seul ratio d’optimisation immobilière exprimé en m² SUB par résident. Celui-ci doit respecter une cible pivot de 16 m² SUB / résident, notamment dans les zones où le marché est tendu et/ou dans les services où le télétravail est sensiblement déployé et, dans tous les cas un plafond de 18 m² / résident. À côté de ce ratio normatif, la circulaire propose aux occupants des indicateurs complémentaires et facultatifs pour accompagner la conception d’espaces de travail modernisés.
 
@@ -1211,7 +1178,6 @@ Au global, la DIE pilote :
 - des pôles d’évaluation domaniale (PED), implantés dans 59 DRFiP / DDFiP, dont 28 à compétence pluri-départementale, qui assurent l’ensemble de la mission d’évaluation domaniale ;
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 - des pôles de gestion domaniale (PGD), implantés dans chaque région (auprès des DRFiP), chargés du traitement en « back office » (acquisitions de biens immobiliers, prises à bail, signature des avenants aux contrats de bail, renégociations et résiliations des baux, cessions des immeubles inutiles ou inadaptés aux besoins de l’État), pour le compte des SLD de la région, des dossiers d’opérations immobilières et de contentieux domanial.
 
@@ -1234,7 +1200,6 @@ La gouvernance de la politique immobilière de l’État repose sur une instance
 Elle permet à l’État propriétaire de faire porter sa voix et de prescrire des principes et un cadre méthodologique communs. Son format plastique favorise les échanges entre les différents acteurs de l’immobilier public. Les nouvelles orientations de la PIE sont ainsi présentées et discutées dans une logique positive et participative de co-construction, qui favorise l’avancée de chantiers significatifs et leur acceptabilité. Sous l’impulsion de la DIE et grâce à la collaboration active des autres ministères, cette instance unique de gouvernance interministérielle a poursuivi une activité soutenue en 2023 et 2024.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 26 réunions de CNIP se sont tenues en 2023 sous forme hybride (en présentiel et en visioconférence) dont sept CNIP ad-hoc : cinq CNIP portant sur la transition énergétique et deux CNIP consacrées au système d’information de l’immobilier de l’État. Sur les 19 autres CNIP, huit sont relatives à la labellisation, une concerne l’examen d’un schéma directeur immobilier régional et dix sont thématiques. Ces CNIP thématiques ont notamment permis d’évoquer le suivi du plan de relance (programme 362) et des plans de résilience I et II, le bilan des cessions, les contrôles périodiques, la rénovation des cités administratives, l’appel à projets « Nouveaux espaces de travail », le projet de tiers lieux, le site des locations immobilières de l’État, le lancement du concours Cube État, la Task Force opérationnelle AGILE, le déploiement de la DTA-thèque, la comptabilité du parc immobilier, l’accessibilité des établissements recevant du public de l’État, l’appel à projets (AAP) du programme 348 « Transition environnementale »... En 2023, 13 projets immobiliers ont été labellisés par la CNIP pour 373 M€. Deux réunions d’échanges ont également eu lieu en 2023 avec la direction du management de l’administration territoriale et de l’encadrement supérieur (DMATES) du ministère de l’intérieur, en présence des RRPIE, des secrétaires généraux pour les affaires régionales adjoints et des membres de la CNIP. Une réunion similaire a été organisée avec le ministère de l’enseignement supérieur et de la recherche, les ingénieurs régionaux pour l’équipement (IRE, auprès des recteurs) et les RRPIE. Pour la première moitié de l’année 2024, l’activité de la CNIP a été particulièrement intense, puisque 24 réunions se sont tenues au 30 juillet 2024. Cette forte augmentation s’explique par l’examen en séance de plusieurs schémas directeurs immobiliers régionaux pour la période 2023-2027 et la création de CNIP consacrées aux travaux d’élaboration de la feuille de route RH interministérielle de l’immobilier de l’État. Ces 24 CNIP se composaient de 18 CNIP opérationnelles [dont sept CNIP portant sur la labellisation, six consacrées à la présentation de SDIR, quatre CNIP abordant des sujets de la PIE - le plan de relance, les plans de résilience, l’AAP du programme 348 « Transition environnementale », la transition écologique, les certificats d’économie d’énergie, l’adaptation au changement climatique, les tiers lieux, la présentation de l’AGILE, les sites multi-occupants, le pilote d’une structure de gouvernance interministérielle…, une CNIP « mixte » comprenant à la fois la labellisation d’un projet, l’examen de SDIR et d’autres sujets] et six CNIP consacrées à la transition énergétique, la feuille de route RH et le système d’information de l’immobilier de l’État. Par ailleurs, une réunion d’échanges a été organisée au premier semestre par la DIE en partenariat avec la DMATES avec les réseaux des RRPIE et des SGAR adjoints, de même qu’une réunion avec le MESR et les IRE. Les CNIP prévues pour le second semestre de l’année 2024 concernent notamment la poursuite des travaux sur la transition écologique, le suivi des projets de la mesure « Transition environnementale » du programme 348, l’intervention de l’AGILE, les obligations fiscales déclaratives des occupants du parc immobilier, l’examen de SDIR et de projets à labelliser.
 
@@ -1245,7 +1210,6 @@ Les axes de travail pour 2025 devraient s’inscrire dans le prolongement des tr
 Compte tenu du nombre élevé de vecteurs budgétaires portant de la dépense immobilière (différents programmes supports des ministères sur le budget général et CAS immobilier), des conférences immobilières ont été mises en place, dès le printemps 2016, pour développer une meilleure vision d’ensemble de l’architecture de financement de la dépense immobilière, faire émerger une programmation immobilière consolidée, afin de disposer d’une appréciation globale de la dépense immobilière, tous vecteurs budgétaires confondus. Les conférences immobilières, tenues annuellement avec chaque ministère, la direction du budget et la DIE, permettent de réserver, au sein du cycle budgétaire, un temps dédié à l’étude de la dépense immobilière et de ses principaux déterminants. Elles abordent les principaux projets immobiliers de l’État et de ses opérateurs dans la pluri-annualité, ainsi que l’enjeu prioritaire qu’est l’entretien lourd du parc immobilier. Les onze conférences immobilières chaque printemps permettent de disposer d’une vision actualisée des principaux enjeux techniques et budgétaires de chaque ministère et de ses opérateurs, de nourrir l’exercice de budgétisation du projet de loi de finances, et de partager entre le ministère, la direction du budget et la DIE les principaux enjeux de la politique immobilière de l’État.
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 En 2024, les conférences ont porté en grande partie sur la dimension budgétaire et immobilière de la transition environnementale, la réduction des surfaces, l’organisation future des espaces de travail et les principaux projets immobiliers.
 
@@ -1271,7 +1235,6 @@ La principale caractéristique de ces schémas est de partir d’un diagnostic d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p044-t114 pages=44 -->
 | Travail |  |  |
@@ -1294,7 +1257,6 @@ Au 15 mai 2024, 154 opérateurs, soit 35,16 %, sont couverts par un SPSI en vigu
 En ce qui concerne les universités, au 15 mai 2024, 37,33 % des universités sont couvertes par un SPSI en vigueur au titre de l’année 2023 et validé par la DIE (soit 28 universités sur un total de 75). 13 autres projets de SPSI d’universités ont été reçus et sont en cours d’analyse par la DIE ou ont fait l’objet de demande d’éléments complémentaires auprès de l’établissement. Le nombre de SPSI transmis depuis le second semestre 2023, concomitamment à l’appel à projets lancé par la DIE en faveur de la transition écologique, traduit l’engagement de ces établissements sur ce domaine.
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 #### Axe n° 3 : S’assurer de la performance technique et économique des projets immobiliers
 
@@ -1309,7 +1271,6 @@ En 2023, 130 projets ont été labellisés pour un montant de 643 M€, avec 41 
 Projets labellisés entre octobre 2016 et le 31 décembre 2023 (au niveau national et local) :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ces chiffres illustrent la bonne appropriation du processus de labellisation mis en place depuis 2016.
 
@@ -1320,7 +1281,6 @@ Cité administrative de Lille Ce projet de nouvelle cité administrative a été
 Cité administrative de Rouen Le projet de 117,4 M€, retenu sur le programme 348, consiste en une importante réhabilitation d’un bâtiment des années 60, lequel a été densifié par l’accueil en 2023 de nouveaux services, actuellement implantés dans des locaux en location. Le projet met l’accent sur le désamiantage, la rénovation énergétique de l’enveloppe du bâtiment, la constitution de nouveaux espaces de travail plus modulables, ainsi que la mise aux normes du bâtiment. Les travaux initiés en 2020 ont abouti à une première tranche livrée fin 2021 et une deuxième tranche livrée fin 2022, qui ont permis d’ores et déjà d’accueillir les services au sein de locaux réaménagés, désamiantés et isolés. La réception finale de la dernière tranche a été effectuée en juillet 2024.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 #### Nouvelle Cité Administrative d’État de Lyon
 
@@ -1345,7 +1305,6 @@ Immeuble Niemeyer, Saint-Denis, Seine-Saint-Denis Il s’agit de la réhabilitat
 Tribunal judiciaire de Nanterre, Hauts-de-Seine La rénovation énergétique du tribunal judiciaire de Nanterre comprend la rénovation du clos et du couvert, l’isolation thermique, le remplacement des menuiseries extérieures, le désamiantage, avec réduction des consommations d’énergie. Il est financé à hauteur de 29,3 M€ sur le programme 362.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Cité administrative d’Évry-Courcouronnes, Essonne
 
@@ -1377,7 +1336,6 @@ Les circulaires du Premier ministre du 24 juillet 2018 relative à l’organisat
 Chaque projet immobilier est l’occasion de rationaliser l’occupation des surfaces et de s’assurer que le ratio plafond de surface utile brute est bien appliqué. La circulaire du 8 février 2023 définit désormais un ratio cible de 16 m² SUB / résident, assorti d’un plafond de 18 m² / résident. Elle adapte les indicateurs actuels à une plus grande variété des aménagements de bureau et fournit des instruments utiles à la conduite de projets de réaménagement tenant compte des nouveaux modes de travail hybrides. Elle conduit au retrait de la donnée « surface utile nette » et des indicateurs associés, ne conservant par soucis de simplification et d’alignement avec les nouvelles perspectives d’exploitation des surfaces, que la surface utile brute (SUB). Le ratio SUB/résident est en effet plus pertinent dans la mesure où la surface utile brute correspond à la surface effectivement occupée et entretenue et que le nombre de résidents correspond à l’occupation réelle du bâtiment, en prenant en compte ses utilisateurs réguliers et pérennes ainsi que l’éventuel taux de nomadisme lié aux missions exercées. De plus, la promotion des nouveaux modes d’aménagement des espaces de travail (plateaux de bureaux flexibles, « co-travail ») conduit à raisonner différemment. En effet, ceux-ci induisent un partage d’espaces de travail en contrepartie duquel les surfaces communes annexes augmentent significativement. La modularité de plus en plus fréquente de certains espaces, configurables alternativement en salle de restauration et en espace de travail par exemple, rend également le calcul des ratios plus délicat Cependant, il est à noter que, pour les ministères dont les effectifs diminuent, la baisse des effectifs peut constituer, avec les contraintes de rendement de plan spécifique à chaque immeuble, un facteur de difficultés pour faire baisser les ratios d’occupation. En effet, cette baisse engendre un « mitage » des surfaces dont la résorption dépend de la politique du maillage du territoire par les services publics et des crédits qui peuvent être consacrés aux projets immobiliers permettant de regrouper des services et de densifier des immeubles. À travers les SPSI et les SDIR, la DIE analyse le respect du ratio d’occupation ainsi que les orientations en matière d’aménagement des bureaux, pour la prise en compte progressive des nouveaux modes de travail. La DIE a aussi développé de nouveaux moyens incitatifs, qu’il s’agisse du contrôle des engagements signés dans les conventions d’utilisation des immeubles domaniaux, ou de la procédure de labellisation qui permet notamment d’expertiser, projet immobilier par projet immobilier, le respect du ratio cible. De même, dans le cadre de l’appel à projets dédié à la rénovation environnementale du parc, porté par la DIE sur le programme 348 fin 2023, la DIE a veillé à ne sélectionner que les projets respectant strictement le ratio cible de 16 m² SUB / résident, pour les projets qui intégraient des surfaces de bureau. En outre, suite à un premier appel à projet lancé en 2022 auprès des administrations de l’État, la DIE a lancé un deuxième appel à projets dédié aux nouveaux espaces de travail, afin d’encourager les administrations à s’engager dans ces démarches. Les projets candidats devront systématiquement respecter le ratio cible de 16 m² SUB / résident.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 <!-- tableau id=p049-t469 pages=49 -->
 - **Titre** : Évolution des surfaces de bureaux occupés par les services de l’État
@@ -1403,7 +1361,6 @@ Chaque projet immobilier est l’occasion de rationaliser l’occupation des sur
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le périmètre retenu prend en compte l’occupation des surfaces par les services de l’État (hors établissements publics et opérateurs) en propriété ou en location.
 
@@ -1456,7 +1413,6 @@ L’objectif est de couvrir l’ensemble des biens immobiliers domaniaux utilis�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 #### Source : inventaire immobilier de l’État Chorus REFX
 
@@ -1482,12 +1438,10 @@ La (re)renégociation des baux a permis de réaliser une économie (hors taxe) d
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les résultats obtenus en 2023, bien qu’en baisse en nombre de baux, restent satisfaisants avec 747 nouveaux baux optimisés pour un gain de plus 64 M€. En 2023, dans le cadre de l’assistance à l’optimisation des baux privés de l’État ainsi que de la maîtrise des dépenses publiques, la DIE et la direction des achats de l’État (DAE) ont mis à la disposition des services de l’État et de certains établissements publics l’accord-cadre Optibaux 3. Notifié le 11 août 2023, Optibaux 3 s’adresse aux baux de l’État et à ceux de 76 établissements publics nationaux adhérents, dont le loyer annuel est supérieur à 50 000 € (pour les lots 1 à 3). En outre, la DIE a souhaité pérenniser la culture de la renégociation en renforçant l’expertise de ses équipes à travers plusieurs actions. Considérant tout d’abord la gestion active des baux comme essentielle à la fonction immobilière, la DIE a confié la mission de la renégociation des baux aux pôles de gestion domaniale (PGD) des directions régionales des finances publiques, composés d’agents ayant bénéficié d’une formation ad hoc et étroitement associés aux responsables régionaux de la politique immobilière de l’État, afin d’assurer la cohérence de leurs travaux avec la politique immobilière de l’État. L’expérience acquise par les services a ensuite permis d’identifier de nouveaux leviers de négociation et de porter un regard plus vigilant sur l’ensemble des prises à bail de l’État, alors que la démarche était d’abord concentrée sur les baux de bureaux et de locaux tertiaires. L’outil de gestion et de suivi des baux PABWeb permet par ailleurs d’améliorer la connaissance et le suivi des prises à bail de l’État. Cette application est accessible en consultation à tous les ministères depuis le début de l’année 2021. L’observatoire des valeurs locatives tertiaires (OVALT) renforce par ailleurs la capacité d’expertise et d’analyse des acteurs immobiliers et constitue pour eux une aide à la décision en matière de choix en matière de baux.
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 Les résultats de l’optimisation des gains mettent en exergue l’importance accordée par les négociateurs du domaine à l’obtention de mesures d’accompagnement et en particulier de franchises. Ces dernières constituent pour l’année 2023 le premier vecteur de gains sur les prises à bail contractées.
 
@@ -1528,7 +1482,6 @@ Le rapport entre le total de la valeur nette comptable des bureaux remis au Doma
 #### Source des données : inventaire immobilier de l’État REFX au 31 décembre de chaque année
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p054-t307 pages=54 -->
 - **Titre** : Le rapport entre le total des surfaces de bureaux remis au Domaine depuis 36 mois et plus et le total des surfaces de bureaux remis au Domaine à la fin de chaque exercice est le suivant :
@@ -1551,7 +1504,6 @@ Ce rapport vise à apprécier le patrimoine de l’État à usage de bureaux qui
 - une série de biens qui sont difficilement cessibles ou ré-employables. La politique de cession ou de réallocation des bureaux remis au Domaine, aussi dynamique soit-elle, se heurte à un certain nombre de biens difficilement réutilisables et dont la proportion augmente.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 #### OBJECTIF N° 3 - MODERNISER LE PARC ET AMELIORER SA PERFORMANCE ENERGETIQUE
 
@@ -1574,7 +1526,6 @@ Conformément à la circulaire du Premier ministre du 27 avril 2015 relative aux
 Afin d’évaluer l’état d’accessibilité général d’un bâtiment aux personnes handicapées, quatre critères sont diagnostiqués :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la qualité de l’accessibilité au bâtiment,
 
@@ -1603,7 +1554,6 @@ La convention d’utilisation, matérialisant l’utilisation des biens apparten
 Cette mission, désormais pérenne et acquise, permet en outre de sécuriser juridiquement les occupations des biens immobiliers dont l’État est propriétaire, en régularisant les occupations sans titre par les administrations (absence de CDU en cours de validité). Enfin, les contrôles périodiques permettent de fiabiliser l’inventaire du parc immobilier de l’État et d’alimenter la stratégie immobilière de l’État en complétant et actualisant les données prioritaires du référentiel technique. Le mode opératoire de la campagne 2023, dont le pilotage était confié aux RRPIE, conforte la transition vers une approche bâtimentaire basée sur l’adéquation des éléments intégrés au RT par rapport aux constats réalisés lors de la visite sur place des biens immobiliers par les représentants de l’État propriétaire. Comme lors des campagnes précédentes, les contrôles périodiques de l’année 2023 ont été menés en adéquation avec les principes de la PIE et visaient à fiabiliser les données de description du parc immobilier domanial occupé par l’État et ses établissements publics. Les immeubles domaniaux considérés comme stratégiques pour la PIE, notamment les bâtiments représentant un enjeu immobilier et/ou budgétaire avéré (notamment les bureaux), sont ciblés en priorité par les acteurs des contrôles. Sur la base des éléments intégrés au RT, une attention particulière a été portée au volet bâtimentaire afférent à l’immeuble et à son entretien, tout en suivant le contrôle des obligations réglementaires (diagnostic technique amiante, conformité des installations électriques...). Le RRPIE pilote le déroulement de la campagne dans son ressort territorial : sélection des bâtiments, sensibilisation du préfet et des occupants aux objectifs et au modus operandi des contrôles périodiques, accompagnement et participation en cours d’exercice aux visites sur place des immeubles, centralisation des documents de contrôle situés dans son ressort territorial. Le bilan de la campagne 2023 des CP met en exergue que 613 immeubles ont été visités : les contrôles ont donné lieu à la délivrance de 667 procès-verbaux de conformité ou avis réservés délivrés aux administrations occupantes. La campagne 2024 des contrôles périodiques a été initiée le 29 janvier 2024. Elle a pour objectif de s’articuler de manière toujours plus efficiente avec la politique immobilière de l’État, notamment en contribuant à la satisfaction des objectifs fixés par la circulaire du 8 février 2023.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 #### Axe n° 2 : Poursuivre la modernisation du parc immobilier et la transition énergétique
 
@@ -1639,7 +1589,6 @@ La transition vers des bâtiments plus sobres nécessite d’inclure la dimensio
 Les 27 actions prévues par ce document se sont poursuivies de 2020 à 2023 afin de mettre à disposition des ministères une boîte à outils facilitant le passage à l’action et pour inciter au niveau régional les services déconcentrés à décliner la même méthode. Elle est suivie dans le cadre de la conférence nationale de l’immobilier public dans une configuration spécifique dédiée à la transition énergétique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’aspect énergétique et la réduction des gaz à effets de serre font partie des indicateurs observés lors des procédures de labellisation tant au niveau national que régional. La démarche de labellisation des projets immobiliers a intégré, dès 2019, des critères environnementaux plus exigeants. Compte tenu des obligations réglementaires en matières de qualité environnementale des prises à bail nouvelles et de constructions neuves sous maîtrise d’ouvrage publique, les critères de performance énergétique et de réduction des émissions de gaz à effet de serre sur l’ensemble du cycle de vie des bâtiments sont évalués chaque fois que possible à travers le prisme du référentiel « énergie positive, réduction carbone » (E+C-). Pour les opérations restructurant des bâtiments existants, il est veillé à l’application du dispositif éco-énergie tertiaire. Les récents cadres méthodologiques des SPSI et des SDIR intègrent un volet renforcé sur la transition énergétique du parc et notamment le dispositif éco-énergie tertiaire, tant au niveau du diagnostic que de la stratégie. De plus, les programmes et mesures portés par la DIE (programme 348, mesure TIGRE, mesure Bâtiments de l’État du plan de relance, mesures Résilience I et II), détaillés ci-dessous, accompagnent financièrement ces ambitions. Au-delà de ces actions d’ores et déjà engagées, la transition énergétique s’inscrit également dans le temps long au travers de la décarbonation du parc immobilier par le retrait des chaudières au fioul, la recherche de solutions alternatives aux combustibles fossiles (raccordement aux réseaux de chaleur, développement d’énergies renouvelables, mise en place de pompes à chaleur...), de l’installation progressive de bornes de recharge pour véhicules électriques, d’ampoules électriques basses consommation… ainsi qu’à tous types de dispositifs innovants. Outre la mobilisation de la fonction immobilière sur les enjeux de la transition énergétique, la sensibilisation des occupants constitue un enjeu majeur et permanent. La performance énergétique d’un bâtiment est évaluée par son niveau de consommation d’énergie (en kWh d’énergie finale qui correspond à la consommation affichée sur la facture). Cette consommation concerne tous les usages (chauffage, refroidissement, éclairage, eau chaude sanitaire, bureautique…). Dans un souci de pilotage de la décarbonation, un suivi en consommation d’énergie finale fossile est également effectué. Enfin, la DIE positionne résolument la densification des surfaces comme un levier majeur d’atteinte des objectifs de sobriété environnementale attendus à l’échelle du parc immobilier de l’État.
 
@@ -1656,7 +1605,6 @@ Source de données : RT - date de référence : 10 juillet 2024. Périmètre d�
 *Règle de calcul modifiée en 2024, l’année 2023 avec les normes 2024 donnerait 129 et non 159 kWh EF/an/m² SUB. Ces données déclaratives – et sujettes à fortes variations – donnent une approximation de la consommation énergétique, dépendant notamment, au-delà du déploiement de la base de données de suivi des fluides (OSFI), de la complétude par les gestionnaires de site des données énergétiques dans le RT. La DIE poursuit ses actions de déploiement de l’OSFI auprès des ministères et régions, en travaillant entre autres, avec la direction des achats de l’État à une complétude des données de facturation, en engageant une démarche de réconciliation des compteurs avec les bâtiments et développant une démarche qualité pour corriger les anomalies. Une meilleure utilisation de la donnée énergétique est par ailleurs recherchée afin de développer une démarche de management de l’énergie et de ce fait engager le passage à l’action pour diminuer les consommations à l’échelle du parc. La DIE accompagne le réseau via le lancement d’un ensemble de projets de la rénovation à l’exploitation-maintenance, en passant par une réflexion sur l’usage et la sobriété.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 On observe la poursuite d’une tendance de la consommation d’énergie à la baisse (la donnée 2023 recalculée selon les mêmes règles donne une consommation moyenne de 129 kWh/m²) et permet de confirmer l’impact des actions menées à l’échelle nationale par la DIE et son réseau.
 
@@ -1692,7 +1640,6 @@ Le plan de sobriété aura également permis de lancer l’appel à projets « r
 #### Décret tertiaire L’État est particulièrement concerné par les obligations d’économie d’énergie dans le secteur tertiaire, introduites par la loi du 23 novembre 2018 portant sur l’évolution du logement, de l’aménagement et du numérique (dite
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 « ELAN »). Le décret n° 2019-771 du 23 juillet 2019 dit « tertiaire » a fixé les obligations d’actions de réduction de la consommation d’énergie finale dans des bâtiments à usage tertiaire au travers du dispositif éco énergie tertiaire (DEET). L’État est également tenu par ces obligations et doit faire preuve d’exemplarité, en particulier dans le domaine de l’immobilier (au moins 40 % d’économies en 2030, 50 % en 2040 et 60 % en 2050 par rapport à la consommation énergétique de 2010). Courant 2023, ce chantier a fortement mobilisé l’activité interministérielle pour permettre la mise en place d’une liaison technique entre le système d’information immobilier de l’État (SIIE) et la plateforme OPÉRAT opérée par l’agence de l’environnement et de la maîtrise de l’énergie (ADEME) et pour rédiger l’ensemble des procédures permettant d’accompagner le réseau de l’immobilier de l’État dans la prise en main de l’outil. Courant 2024, le chantier de la montée en qualité des données contenues dans le système d’information de l’immobilier de l’État s’est poursuivi, et notamment sur le référentiel technique, sur les caractéristiques techniques et énergétiques des bâtiments concernés par le DEET. Au-delà de permettre d’identifier précisément les bâtiments assujettis, cette action est destinée à transmettre les informations nécessaires et suffisantes à OPÉRAT pour permettre de fixer les objectifs attendus de l’État.
 
@@ -1707,7 +1654,6 @@ Le déploiement progressif depuis décembre 2019 de l’outil de suivi des fluid
 Le déploiement de l’outil s’est poursuivi en 2024 afin de couvrir l’ensemble des bâtiments de l’immobilier de l’État, hormis le ministère des armées et certains opérateurs qui disposent de son propre outil. Il concerne l’ensemble des fluides, électricité, gaz, mais aussi réseaux de chaleur et eau. À la suite d’un travail d’impulsion et d’accompagnement important de la part de la DIE, le taux de déploiement (hors armées et opérateurs) évalué à partir des points de livraison en électricité a progressé en2024 de 2 points (65 % à 67 %) avec un objectif à fin 2026 de 85 % de couverture Un chantier important a été mené en 2023-2024 autour de 3 axes : la fiabilisation de la remontée de la donnée de consommation à partir des espaces fournisseurs ou le développement de passerelles informatiques sur les fournisseurs du marché massifié d’achat de fourniture énergétique, l’amélioration de la remontée de données télé-relevées via les compteurs (95 % des points de livraison d’électricité raccordés remontent et 85 % des points gaz raccordés), l’amélioration de la fonctionnalité de l’outil afin de mieux accompagner les utilisateurs à suivre et valoriser leurs données et l’accompagnement par de la formation et par une meilleure communication auprès des utilisateurs.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 Le chantier de la réconciliation entre les points de livraison et les biens a par ailleurs été engagé à partir notamment du marché massifié de la DAE et la mise en place d’un outil de remontée des factures de Chorus pro. Au 30 juin 2024, 3183 utilisateurs ont été habilités à l’outil au sein des administrations centrales et des régions. Les travaux sont à poursuivre et approfondir pour pouvoir disposer de données consolidées permettant le pilotage du chantier de décarbonation de l’immobilier de l’État, et notamment :
 
@@ -1734,7 +1680,6 @@ Il s’agit de lutter contre l’obsolescence, en définissant des remises à ni
 Au 31 août 2024, la situation de la mesure est la suivante :
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p062-t114 pages=62-63 -->
 | Cité | D t d ae e sélection | N t r d aue es travaux | M nt ntd o a u projet | M d lité o a s contractuelles | PROJET EN MGP OU MCR › Date de sign. | PROJET EN LOI MOP › Date de sign. | PROJET EN LOI MOP › Date de notification | Date de réception effective (E) ou |
@@ -1783,7 +1728,6 @@ Au 31 août 2024, la situation de la mesure est la suivante :
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 Plusieurs enseignements peuvent d’ores et déjà être tirés de ce programme :
 
@@ -1806,7 +1750,6 @@ Le programme de travaux immobiliers à gains rapides en énergie (TIGRE) a été
 #### France Relance - Programme 362 « Écologie »
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans le contexte de la crise sanitaire, le Gouvernement a souhaité favoriser la relance de l’économie, avec un volet concernant l’immobilier de l’État et de ses établissements et opérateurs pour un montant de 2 700 M€.
 
@@ -1837,7 +1780,6 @@ Au 1er juin 2024, près de 94 % des projets de rénovation énergétique ont ach
 Volet outre-mer du plan de relance 237 opérations concernant l’outre-mer ont été retenues au titre du plan de relance pour un montant initialement estimé à 161 millions d’euros. Les opérations ont été retenues suite à appel à projets et sélectionnées selon des critères d’efficacité écologique et économique, de soutien des jeunes et d’équilibre territorial. Une attention a été apportée à la représentation des outre-mer parmi les territoires bénéficiant du plan de relance.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 <!-- tableau id=p065-t114 pages=65 -->
 |  | Nombre de projets retenus | Montant total retenu (M€) |
@@ -1871,7 +1813,6 @@ Dans la continuité, en 2023, un programme d’investissement de 150 M€ était
 #### Immobilier de demain
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Une des missions de la direction de l’immobilier de l’État est de dessiner les évolutions souhaitables de l’immobilier public en lien avec les nouvelles formes d’organisation du travail. À ce titre, dès la conférence nationale de l’immobilier public du 12 avril 2019, ont été abordés les nouveaux espaces de travail, avec les différents aspects propres aux ressources humaines, à l’organisation du travail, au numérique et à l’informatique.
 
@@ -1888,7 +1829,6 @@ Par ailleurs, depuis début 2023, la DIE est installée dans ses nouveaux locaux
 Le renforcement de la professionnalisation des équipes en charge de l’immobilier au sein de l’ensemble des services de l’État et des établissements est indispensable pour atteindre les objectifs de la PIE. Il s’agit d’un axe majeur pour la DIE. Compte tenu de leurs interactions, la professionnalisation concerne tous les métiers de l’immobilier, de la stratégie jusqu’à la conduite d’opération, en passant par le montage des projets que ce soit sur les aspects techniques, juridiques ou financiers. La professionnalisation de la fonction immobilière est ainsi un enjeu stratégique majeur dans le cadre des nombreux chantiers de la PIE : élaboration des stratégies immobilières, réalisation des projets immobiliers, mise en œuvre de la transition énergétique, entretien/modernisation, valorisation du parc immobilier... Les ministères font le constat partagé de la nécessité de « structurer » davantage la filière immobilière qui fait face à d’importantes difficultés, en particulier dans les territoires. Les effectifs dédiés à l’immobilier de l’État sont les suivants :
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 <!-- tableau id=p067-t114 pages=67 -->
 - **Titre** : Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État
@@ -1920,7 +1860,6 @@ Que ce soit au niveau central ou au niveau déconcentré, les différentes insta
 #### Pôles régionaux de l’immobilier de l’État Forte de l’expérience tirée des MRPIE, la direction de l’immobilier de l’État a engagé en 2024 la mise en place progressive des pôles régionaux de l’immobilier de l’État (PRIE) dans les régions métropolitaines (hors Île-de-France)
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 consistant dans la synergie entre MRPIE et pôle de gestion domaniale au sein de chaque direction régionale des finances publiques, ainsi qu’avec l’ensemble des services du Domaine au sein des directions départementales des finances publiques. Il s’agit de gagner en cohérence sur l’ensemble des volets de la politique immobilière de l’État.
 
@@ -1953,7 +1892,6 @@ Pour tous les acteurs immobiliers de l’État et de ses opérateurs, en région
 Afin de gagner en efficience et en qualité sur l’ensemble du cycle de vie d’un bâtiment (conception, exploitation-maintenance, démolition), l’État s’est engagé dans le recours à la modélisation numérique du bâtiment (ou building information modeling, BIM).
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 En 2021, la DIE a lancé un groupe de travail interministériel afin d’élaborer une feuille de route BIM au sein de l’État, pour, une fois ces travaux achevés, enclencher les différents chantiers opérationnels nécessaires. Une première version de cette feuille de route a été établie fin 2022. Les travaux se poursuivent au sein de la DIE afin d’adopter une solution adaptée et pérenne pour l’État.
 
@@ -1976,7 +1914,6 @@ La DIE a engagé les travaux de refonte de son système d’information immobili
 Ce chantier d’ampleur doit se poursuivre pendant plusieurs années en associant l’ensemble des acteurs intéressés (ministères, préfectures, établissements publics, direction du budget, AIFE, service de la fonction financière et comptable de l’État…). La partie suivante présente un point des problématiques immobilières par périmètre ministériel (périmètres de la mi-2024).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### SERVICES DU PREMIER MINISTRE
 
@@ -2020,7 +1957,6 @@ Surfaces occupées (services du Premier ministre et ses EPN/opérateurs) : 187 6
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 <!-- tableau id=p071-t153 pages=71 -->
 - **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 702 956 650 €.
@@ -2057,7 +1993,6 @@ La direction des services administratifs et financiers (DSAF) du Premier ministr
 Schéma pluriannuel de stratégie immobilière de l’administration centrale et des EPN/opérateurs Le schéma pluriannuel de stratégie immobilière (SPSI) est en cours d’actualisation avec une finalisation envisagée mi 2025. Il comprend les enjeux du Secrétariat général de la défense et de la sécurité nationale (SGDSN). Compte tenu des spécificités opérationnelles, les travaux du SGDSN seront conduits avec l’appui de l’agence de la gestion immobilière de l’État (AGILE). À cet effet, le SGDSN a consolidé sa gouvernance immobilière autour d’un comité de pilotage (COPIL) dédié, associant l’ensemble des directions et services sous la présidence du Secrétaire général. Le schéma directeur immobilier de la Direction de l’information légale et administrative (DILA), élaboré en 2021, est mis en œuvre depuis 2022. Les orientations de ce schéma directeur visent à optimiser l’occupation des locaux du site de Desaix et améliorer le cadre de vie au travail.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Environnement de travail : densification, mutualisation, nouveaux espaces de travail
 
@@ -2082,7 +2017,6 @@ Elle s’articule autour d’un volet architecturale/patrimonial et d’un volet
 - des opérations plus lourdes portant sur les énergies sont lancées avec le choix d’abandonner complètement le gaz en 2024 et d’étudier les nouvelles énergies comme la géothermie, permettant une réduction des émissions de carbone très significative.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 La DILA poursuit le plan d’actions en faveur de la réduction des consommations d’énergies (remplacement des appareils d’éclairage par des technologies LED, optimisation de la gestion des points lumineux, mise à l’arrêt d’équipements et installations la nuit et le week-end...). À fin 2023, en comparaison avec les données de 2019, les actions réalisées ont permis une diminution de la consommation d’électricité de 27,10 %, de 26,47 % pour le chauffage (vapeur) et de 49,93 % pour la climatisation (eau glacée). Par ailleurs, la mise en place d’une gestion technique des bâtiments (GTB) viendra compléter ce volet, permettant ainsi de poursuivre la réduction de la consommation dans des bâtiments contraints. Concernant le décret tertiaire, en dehors du bâtiment Ségur-Fontenoy, l’intégralité du parc immobilier de la DSAF est protégée, que ce soit à travers le plan de sauvegarde et de mise en valeur (PSMV) ou la protection au titre des monuments historiques qui peut venir s’y ajouter. Cette contrainte patrimoniale a entrainé la constitution de dossiers de modulations des objectifs, actuellement en cours de réalisation.
 
@@ -2118,7 +2052,6 @@ Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors E
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p074-t140 pages=74 -->
 - **Titre** : Dépenses de l’État par programme
@@ -2163,7 +2096,6 @@ Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors E
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 <!-- tableau id=p075-t140 pages=75 -->
 - **Titre** : Investissement immobilier de l’État
@@ -2200,7 +2132,6 @@ Surfaces occupées (services du ministère et ses EPN/opérateurs) : 4 569 542 m
 Parmi eux, certains sites judiciaires majeurs sont gérés entièrement par le ministère de la justice : palais de justice historique de Paris, tribunal judiciaire de Nantes, la Halle aux Sucres de Lille, la cité judiciaire de Creil. Contenance cadastrale des terrains (surface de terrains non bâtis) : 5 107 524 m².
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p076-t140 pages=76 -->
 - **Titre** : Répartition par typologie de biens en m² SUB au 31/12/2023 :
@@ -2251,7 +2182,6 @@ Il s’agit de l’ensemble des biens occupés par les services du ministère de
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 <!-- tableau id=p077-t622 pages=77 -->
 - **Titre** : Terrains non bâtis
@@ -2267,7 +2197,6 @@ Il s’agit de l’ensemble des biens occupés par les services du ministère de
 \2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) au 31/12/2023 : 16 774 731 615 €.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p078-t113 pages=78 -->
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Établissement pénitentiaire |
@@ -2292,7 +2221,6 @@ Il s’agit de l’ensemble des biens occupés par les services du ministère de
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 <!-- tableau id=p079-t113 pages=79 -->
 | Gestionnaires | Infrastructur e | Local d’activité | Logement | Terrain | Total général en euros |
@@ -2341,7 +2269,6 @@ Il s’agit de l’ensemble des biens occupés par les services du ministère de
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p080-t353 pages=80 -->
 - **Titre** : Terrains non bâtis
@@ -2369,7 +2296,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) ministériel est en cou
 #### Environnement de travail : densification, mutualisation, nouveaux espaces de travail
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 Le ministère de la justice a conduit des travaux en vue d’appliquer la circulaire PM du 8 février 2024 relative aux activités de bureaux afin de respecter le nouveau ratio normatif de 16 m² SUB, assortie du ratio PIE/résident. Une adaptation de la circulaire s’avère nécessaire afin de prendre en compte les spécificités des locaux et la nature des activités exercées dans certains locaux du ministère. À la suite d’une première réunion le 14 février 2024 avec la DIE, le service de l’immobilier ministériel a choisi avec les directions occupantes de retenir un calcul spécifique du ratio SUB totale/résident, pour les tribunaux judiciaires, les services pénitentiaires d’insertion et de probation (SPIP) et les unités éducatives en milieu ouvert (UEMO). Une note doit formaliser la proposition de ratios spécifiques pour ces services, sachant qu’une partie importante de leur SUB totale est dédiée à l’accueil et à la prise en charge du public et ne peut pas être mobilisée réellement pour l’installation de positions de travail, telles qu’elles sont définies dans la circulaire. Les programmes cadres pour ces types de service sont adaptés pour que les espaces de bureau respectent la cible de 16 m²SUB PIE/résident. Dans le cas de baisse des effectifs dans d’autres services, comme dans certaines délégations interrégionales du SG, une renégociation des baux est envisagée, mais, à l’échelle du ministère, cela ne constituera pas une baisse notable. C’est à travers le suivi du ratio SUB totale/résident qu’il est prévu de mesurer les efforts de densification, dans le cadre du SPSI ministériel 2024-2028.
 
@@ -2390,7 +2316,6 @@ Bourgoin-Jallieu : extension et restructuration du palais de justice Cette opér
 #### Opérations principales sur le parc pénitentiaire
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Plan 15 000 places de détention La création de 15 000 places supplémentaires sur la période 2018/2027 permettra de diminuer la surpopulation carcérale, qui dégrade fortement la prise en charge des personnes détenues et les conditions de travail des personnels pénitentiaires ainsi que de favoriser l’encellulement individuel. L’administration pénitentiaire comptera, à l’issue du programme 15 000, près de 40 000 places construites depuis moins de 30 ans.
 
@@ -2425,7 +2350,6 @@ Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors E
 #### Dépenses de l’État par programme
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 <!-- tableau id=p083-t113 pages=83-84 -->
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
@@ -2495,7 +2419,6 @@ Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors E
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p084-t467 pages=84 -->
 - **Titre** : Investissement immobilier de l’État
@@ -2518,7 +2441,6 @@ Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors E
 Le « contrôle » s’entend lorsque l’État est propriétaire ou exerce les droits d’un propriétaire. Les biens occupés non contrôlés sont très majoritairement des baux. [2] Les sites multi-occupés présentant des anomalies de modélisation (ex : surfaces non renseignées, sites/bâtiments composés d’un seul gestionnaire…) ne sont pas comptabilisés dans cette monographie, ainsi que la multi-occupation « parties communes » (répartition des surfaces occupées au niveau de la convention de gestion de site).
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 #### MINISTERE DE L’INTERIEUR
 
@@ -2565,7 +2487,6 @@ Surfaces occupées (services du ministère et ses opérateurs) : 2 904 652 m² S
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p086-t264 pages=86 -->
 - **Titre** : Terrains non bâtis
@@ -2605,7 +2526,6 @@ Surfaces occupées (services du ministère et ses opérateurs) : 2 904 652 m² S
 #### Terrains non bâtis
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 <!-- tableau id=p087-t113 pages=87 -->
 | Gestionnaires | Terrain (m²) |
@@ -2683,7 +2603,6 @@ Le périmètre inclut les services du ministère de l’intérieur, mais égalem
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 <!-- tableau id=p089-t626 pages=89-90 -->
 - **Titre** : Terrains non bâtis
@@ -2725,7 +2644,6 @@ Le périmètre inclut les services du ministère de l’intérieur, mais égalem
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p090-t463 pages=90-91 -->
 - **Titre** : 2. Valeur comptable du parc déconcentré : 3 222 927 013 €.
@@ -2788,10 +2706,8 @@ Le périmètre inclut les services du ministère de l’intérieur, mais égalem
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p092-t113 pages=92-93 -->
 | Gestionnaires | Infrastructur e | Local d’activité | Logement | Terrain | Total général en euros |
@@ -2852,7 +2768,6 @@ Le périmètre inclut les services du ministère de l’intérieur, mais égalem
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
@@ -2897,7 +2812,6 @@ Le périmètre inclut les services du ministère de l’intérieur, mais égalem
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p094-t465 pages=94 -->
 - **Titre** : Terrains non bâtis
@@ -2929,7 +2843,6 @@ Le périmètre inclut les services du ministère de l’intérieur, mais égalem
 #### 1. Gouvernance et schéma pluriannuel de stratégie immobilière
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 Gouvernance Afin de renforcer l’efficacité de la politique immobilière ministérielle, une refonte de la gouvernance immobilière a été opérée avec la mise en place du conseil d’administration (CA) de l’immobilier, de la cellule des méthodes et de la synthèse (CMS) et du management de l’énergie. Concomitamment, le ministère de l’intérieur a parachevé la réorganisation de la gouvernance de ses investissements, avec l’installation d’un comité financier interministériel. Ce comité est couplé avec un comité ministériel des investissements. Schéma pluriannuel de stratégie immobilière de l’administration centrale et des EPN/opérateurs
 
@@ -2954,7 +2867,6 @@ La transition écologique du parc immobilier est à la fois une ambition forte d
 #### Le développement du photovoltaïque par le ministère de l’intérieur constitue une condition essentielle de l’augmentation de la part des énergies renouvelables dans le mix électrique et la baisse des émissions de gaz à effet
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 de serre (GES). Il doit notamment contribuer à l’atteinte de l’objectif de réduction d’au moins 55 % des GES à l’horizon 2030, fixé dans le cadre du « Pacte vert » de l’Union européenne.
 
@@ -2983,7 +2895,6 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 #### Contenance cadastrale des terrains (surface de terrains non bâtis) : 4 272 577 m²
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 <!-- tableau id=p097-t140 pages=97 -->
 - **Titre** : Répartition par typologie de biens en m² SUB :
@@ -3033,7 +2944,6 @@ Gendarmerie Nationale 1 519 335
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p098-t127 pages=98 -->
 | Gestionnaires | Infrastructur e | Local d’activité | Logement | Site militaire (dont terrains) | Terrain | Total général en euros |
@@ -3075,7 +2985,6 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 #### Surfaces occupées : 2 448 672 m² SUB
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 #### Contenance cadastrale des terrains (surface de terrains non bâtis) : 8 931 486 m²
 
@@ -3118,7 +3027,6 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p100-t153 pages=100 -->
 - **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 3 721 675 010 €.
@@ -3185,7 +3093,6 @@ Police Nationale 7 942 476
 #### Saint-Ouen : cité du renseignement
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 Ce projet porte sur la construction d’un site unique, pour une direction opérationnelle de police du ministère, destiné à accueillir 4 000 postes de travail. Le budget global de l’opération, acquisition du foncier comprise, est financé sur le programme 723 et le programme 216.
 
@@ -3340,7 +3247,6 @@ Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors E
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p104-t354 pages=104 -->
 - **Titre** : Investissement immobilier de l’État
@@ -3369,7 +3275,6 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 #### 1. Ministère et EPN/opérateurs
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 Surfaces occupées (services du ministère et ses EPN/opérateurs) : 1 234 846 m² SUB En complément, le ministère occupe 220 667 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés, les EPN/opérateurs du ministère 49 804 m² SUB à la maille de l’occupation[2].
 
@@ -3414,7 +3319,6 @@ Surfaces occupées (services du ministère et ses EPN/opérateurs) : 1 234 846 m
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Total 137 895
 
@@ -3449,7 +3353,6 @@ Total 137 895
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 nationale (services centraux)
 
@@ -3500,7 +3403,6 @@ Ce parc est principalement occupé par les rectorats et les directions départem
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p108-t140 pages=108 -->
 - **Titre** : Valeur comptable du parc déconcentré : 791 755 517 €
@@ -3541,7 +3443,6 @@ Ce parc est principalement occupé par les rectorats et les directions départem
 #### Gouvernance
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 Le secrétariat général pilote la stratégie immobilière de l’administration centrale et des services déconcentrés des trois ministères.
 
@@ -3580,7 +3481,6 @@ Créteil : reconstruction du rectorat L’opération consiste à construire 20 0
 Le projet Campus Lesseps vise à rassembler sur le site actuel du rectorat Lesseps les services du rectorat, de la direction départementale 78, le siège du CROUS de Versailles et la cour administrative d’appel de Versailles. Ce projet doit permettre de renforcer les synergies au sein de l’académie, d’adapter les surfaces de bureau aux nouvelles modalités de travail (télétravail) et d’accroître significativement la performance énergétique des bâtiments. Le budget programmé pour 2025 s’élève à 16,6 M€ de CP. La livraison finale du campus est prévue en avril 2028.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### III. Dépenses immobilières de l’État
 
@@ -3641,7 +3541,6 @@ Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors E
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 <!-- tableau id=p111-t257 pages=111 -->
 - **Titre** : Investissement immobilier de l’État
@@ -3676,7 +3575,6 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 #### 1. Ministère et EPN/opérateurs
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Surfaces occupées (services du ministère et ses EPN/opérateurs) : 2 036 026 m² SUB
 
@@ -3719,7 +3617,6 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 <!-- tableau id=p113-t140 pages=113 -->
 - **Titre** : Terrains non bâtis
@@ -3767,7 +3664,6 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p114-t167 pages=114 -->
 - **Titre** : Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les services ministériels : 262 141 m² SUB
@@ -3808,7 +3704,6 @@ Au sein du ministère, la gestion immobilière concerne principalement quatre ac
 - la direction des affaires financières (DAF) en charge de la gestion budgétaire du fonctionnement courant des ambassades et des consulats ;
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 - la direction générale de la mondialisation (DGM) dont relève la gestion des instituts français et de leurs antennes.
 
@@ -3831,7 +3726,6 @@ Sur le territoire national, le projet d’extension et réhabilitation de l’ai
 #### Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs. Dépenses immobilières globales de l’État
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p116-t113 pages=116 -->
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
@@ -3891,7 +3785,6 @@ Sur le territoire national, le projet d’extension et réhabilitation de l’ai
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 #### [1] Périmètre : - Consulats
 
@@ -3922,7 +3815,6 @@ En complément, le ministère occupe 17 086 m² SUB à la maille de l’occupati
 Répartition par typologie de biens en m² SUB :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p118-t113 pages=118 -->
 | Type de biens | m² SUB |
@@ -3957,7 +3849,6 @@ L’immobilier « Culture » se caractérise par une forte majorité de biens sp
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 <!-- tableau id=p119-t140 pages=119 -->
 - **Titre** : Terrains non bâtis
@@ -4009,7 +3900,6 @@ L’immobilier « Culture » se caractérise par une forte majorité de biens sp
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La typologie « local d’activité » qui concerne 74 % de la SUB des biens non contrôlés est constituée essentiellement d’espaces de réserves et de dépôts archéologiques. Absence de données cadastrales sur le parc non contrôlé (absence de terrains non bâtis).
 
@@ -4034,7 +3924,6 @@ Le ministère se donne l’objectif de fourniture d’une première version de t
 Pour les EPN/opérateurs, depuis le 1er janvier 2024, quatre SPSI ont été transmis à la DIE, onze projets de SPSI sont à un stade d’élaboration avancée et quatorze ont fait l’objet de réunions bilatérales préparatoires entre les opérateurs, le BPI et les directions de tutelle du ministère.
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 121 -->
 
 #### Environnement de travail : densification, mutualisation, nouveaux espaces de travail
 
@@ -4073,7 +3962,6 @@ Amiens : centre de réserves de la Bibliothèque nationale de France Pour le nou
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p122-t140 pages=122-123 -->
 - **Titre** : Dépenses de l’État par programme
@@ -4139,7 +4027,6 @@ Amiens : centre de réserves de la Bibliothèque nationale de France Pour le nou
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 <!-- tableau id=p123-t423 pages=123 -->
 - **Titre** : Investissement immobilier de l’État
@@ -4164,7 +4051,6 @@ Indication des données de surface (m² SUB) à la maille du bâtiment Le « con
 [2] Les sites multi-occupés présentant des anomalies de modélisation (ex : surfaces non renseignées, sites/bâtiments composés d’un seul gestionnaire…) ne sont pas comptabilisés dans cette monographie, ainsi que la multi-occupation « parties communes » (répartition des surfaces occupées au niveau de la convention de gestion de site).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### MINISTERE DES ARMEES ET DES ANCIENS COMBATTANTS
 
@@ -4223,7 +4109,6 @@ Les éléments recensés comprennent l’ensemble des sites occupés par le mini
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 <!-- tableau id=p125-t628 pages=125 -->
 - **Titre** : Terrains non bâtis
@@ -4242,7 +4127,6 @@ Les éléments recensés comprennent l’ensemble des sites occupés par le mini
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p126-t153 pages=126 -->
 - **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 16 535 314 293 €.
@@ -4289,7 +4173,6 @@ Les éléments recensés comprennent l’ensemble des sites occupés par le mini
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
@@ -4324,7 +4207,6 @@ Les éléments recensés comprennent l’ensemble des sites occupés par le mini
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### II. Stratégie immobilière ministérielle et des EPN/opérateurs 1. Gouvernance et schéma pluriannuel de stratégie immobilière
 
@@ -4353,7 +4235,6 @@ Le développement des énergies renouvelables s’effectue par la valorisation d
 L’amélioration de la performance énergétique est réalisée par le déploiement des contrats de performance énergétique.
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 129 -->
 
 #### 2. Principaux projets immobiliers Politique du logement ministérielle
 
@@ -4458,7 +4339,6 @@ Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors E
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
 <!-- tableau id=p131-t341 pages=131 -->
 - **Titre** : Investissement immobilier de l’État
@@ -4485,7 +4365,6 @@ Indication des données de surface (m2 SUB) à la maille du bâtiment Le « cont
 [2] Les sites multi-occupés présentant des anomalies de modélisation (ex : surfaces non renseignées, sites/bâtiments composés d’un seul gestionnaire…) ne sont pas comptabilisés dans cette monographie, ainsi que la multi-occupation « parties communes » (répartition des surfaces occupées au niveau de la convention de gestion de site).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### MINISTERE DE LA TRANSITION ECOLOGIQUE, DE L'ENERGIE, DU CLIMAT ET DE LA PREVENTION DES RISQUES
 
@@ -4535,7 +4414,6 @@ En complément, le ministère occupe 23 981 m² SUB à la maille de l’occupati
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
 <!-- tableau id=p133-t199 pages=133 -->
 - **Titre** : Terrains non bâtis
@@ -4578,7 +4456,6 @@ En complément, le ministère occupe 23 981 m² SUB à la maille de l’occupati
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Absence de données cadastrales sur le parc non contrôlé (absence de terrains non bâtis).
 
@@ -4607,7 +4484,6 @@ La stratégie environnementale du SPSI de l’administration centrale traite de 
 #### 2. Principaux projets immobiliers Saint-Mandé : opération de restructuration du pôle « Géosciences »
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 135 -->
 
 Le pôle ministériel a engagé, depuis plus d’une décennie, une opération de densification et de restructuration du site historique de l’institut national de l’information géographique et forestière (IGN), avenue de Paris à Saint-Mandé (Val de Marne), afin d’y regrouper plusieurs opérateurs actifs dans le domaine des géosciences : l’IGN, le service hydrographique et océanographique de la marine (SHOM), Météo-France, le centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA) et l’office français de la biodiversité (OFB). La dernière phase de cette opération vise à rénover deux bâtiments existants afin d’y accueillir le siège de l’OFB. Le marché global de performance afférent sera notifié avant la fin de l’année 2024.
 
@@ -4718,7 +4594,6 @@ Le ministère a donc entrepris depuis plusieurs années une vaste campagne de mo
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 137 -->
 
 <!-- tableau id=p137-t564 pages=137 -->
 - **Titre** : Investissement immobilier
@@ -4739,7 +4614,6 @@ Le ministère a donc entrepris depuis plusieurs années une vaste campagne de mo
 #### I. Situation du parc immobilier [1]
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’État (Chorus RE-FX - infocentre immobilier) et du bilan de l’État (module Chorus FI-AA) le 22/01/2024. [2]
 
@@ -4792,7 +4666,6 @@ Aviation civile 4 109 755
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 139 -->
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
@@ -4826,7 +4699,6 @@ S’il n’a pas vocation à traiter d’énergie opérationnelle (alimentant le
 Schéma pluriannuel de stratégie immobilière de l’administration centrale et des EPN/opérateurs Le premier schéma pluriannuel de stratégie immobilière (SPSI) de la DGAC a reçu l’avis favorable de la DIE en date du 20 juillet 2022, assorti de cinq recommandations à échéance immédiate et de trois recommandations à intégrer dans le SPSI de 2e génération. Le 6 décembre 2022, le DGAC a apporté une réponse à la DIE, en explicitant les démarches envisagées ainsi que les moyens associés (déploiement des nouveaux espaces de travail, politique plus active de valorisation du patrimoine - notamment via le développement du photovoltaïque, réduction des consommations énergétiques, notamment dans la perspective du DEET, prise en compte des logements dans le périmètre du SPSI, réflexions sur la mise en place d’une comptabilité analytique…).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les travaux du prochain SPSI DGAC ont été lancés à l’été 2023 via une démarche d’actualisation des scénarios de stratégie immobilière, pilotée en mode projet avec les services occupants. Cette démarche doit permettre de poser et documenter fin 2024, pour les 22 principaux sites à enjeux de la DGAC, les principaux scénarios et de choisir pour chacun le scénario le plus aligné avec la stratégie de la DGAC et tenant compte des objectifs de la politique immobilière de l’État (modernisation des outils de production et réorganisation territoriale du contrôle aérien, désendettement du BACEA, réduction de surfaces des immeubles de bureaux, contribution à la trajectoire bas carbone nationale, valorisation et soutenabilité du patrimoine). La démarche sera complétée en 2025 pour alimenter le nouvel SPSI de la DGAC qui devra être transmis fin 2025 à la DIE.
 
@@ -4855,7 +4727,6 @@ La mise en œuvre de la nouvelle doctrine d’occupation des espaces tertiaires 
 #### Transition écologique et aspect environnemental des opérations immobilières
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 141 -->
 
 Le SNIA s’est structuré en 2023 avec la création au sein de sa mission développement durable d’une direction de programme pour accompagner la transition énergétique du patrimoine et d’une direction de projet dédiée au déploiement des énergies renouvelables. Les deux ETP créés sur ces deux domaines ont pour vocation d’organiser et de prioriser à l’échelle du parc l’accomplissement des grandes politiques publiques en la matière issues des lois ELAN, climat et résilience et d’accélération des ENR. Bilan énergétique du parc de l’immobilier de la DGAC
 
@@ -4872,7 +4743,6 @@ La sobriété est pilotée par la mission SPE du SG/DGAC avec un appui fort de l
 #### La DGAC a inscrit trois bâtiments au concours Cube IFPEB pour l’année 2023 et est arrivée respectivement 1re, 2e et 10e à Bordeaux (2 bâtiments du SNIA) et Paris (siège DGAC de Farman) dans la catégorie bâtiments publics. Pour
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Annexe au projet de loi de finances : Document de politique transversale -->
 
 2024, la DGAC est « récidiviste » avec 2 bâtiments réinscrits et un nouveau bâtiment dans le cadre du concours Cube État organisé par la DIE.
 
@@ -4916,7 +4786,6 @@ En complément, le ministère occupe 431 219 m² SUB à la maille de l’occupat
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 143 -->
 
 #### 2. Parc occupé par les services d’administration centrale du ministère (contrôlé et non contrôlé)
 
@@ -4969,7 +4838,6 @@ En complément, le ministère occupe 431 219 m² SUB à la maille de l’occupat
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p144-t208 pages=144 -->
 - **Titre** : Terrains non bâtis
@@ -5029,7 +4897,6 @@ En complément, le ministère occupe 431 219 m² SUB à la maille de l’occupat
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 145 -->
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
@@ -5065,7 +4932,6 @@ En complément, le ministère occupe 431 219 m² SUB à la maille de l’occupat
 #### Gouvernance
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Depuis le 1er janvier 2022, au sein du Secrétariat Général du MEFSIN, l’ensemble des compétences immobilières ont été regroupées au sein d’un service unique, le service de l’immobilier et de l’environnement professionnel (SIEP). Ce service est compétent tant sur le périmètre ministériel que sur celui de l’administration centrale. En complémentarité avec les fonctions du Secrétariat Général du MEFSIN (SIEP), chaque direction à réseau (INSEE, DGDDI, DGFIP), dont le parc immobilier est important, assure quant à elle la gestion immobilière de ses implantations territoriales déconcentrées dans le cadre de leurs contributions aux renouvellements des SDIR, sous le pilotage du préfet et du RRPIE.
 
@@ -5100,7 +4966,6 @@ L’opération a consisté en la réhabilitation globale (désamiantage, étanch
 Le montant de l’opération s’élève à 4,8 M€ dont 4,1 M€ de travaux, financée au programme 156. Le pilotage de l’opération a été assuré par le bureau SPiB-2C de la DGFiP en tant que maître d’ouvrage. Les travaux ont débuté en octobre 2022 et la livraison a eu lieu en mars 2024. Afin de permettre une réalisation des travaux en site inoccupé, la direction avait pris à bail des locaux temporaires pour reloger le SIP de Villejuif pour un coût porté à 1 M€
 
 <!-- p. 147 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 147 -->
 
 (724 000 € de loyer HC TTC, 160 000 € de déménagement et 100 000 € d’aménagement). Le SIE de Villejuif a été réinstallé temporairement à l’Haÿ-les-Roses. La trésorerie hospitalière a été accueillie définitivement dans les locaux de la direction à Créteil.
 
@@ -5131,7 +4996,6 @@ Le projet consiste, sur le site actuel de la Douane, à créer un data centre in
 La réorganisation des services de la DRFiP de Paris, dans le cadre de la mise en place du nouveau réseau de proximité (NRP) parisien, prévoit le relogement des services de Godefroy Cavaignac (11e arrondissement) en 2025 et de Meuniers (12e arrondissement en 2027) sur le site de Paganini (20e). Le projet consiste à densifier le bâtiment domanial afin de pouvoir y accueillir les services. Un niveau de l’immeuble sera également mis à disposition au profit du Secrétariat Général du MEFSIN. Dans le cadre des travaux de densification prévus entre 2025 et 2027, la DRFiP souhaite également mener en approche globale des travaux d’amélioration énergétique de l’enveloppe et des installations afin de répondre aux obligations dictées par le décret éco-tertiaire.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le coût de l’opération est estimé à 9 331 932 €. L’opération est financée pour 1 491 932 € par le programme 723, 6 940 000 € par le programme 348 de l’appel à projets transition écologique (AAP TE 2024) et 900 000 € au programme 156.
 
@@ -5160,7 +5024,6 @@ L’opération actuelle consiste au remplacement des menuiseries extérieures, p
 #### III. Dépenses immobilières de l’État
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 149 -->
 
 <!-- tableau id=p149-t140 pages=149 -->
 - **Titre** : Dépenses immobilières globales de l’État
@@ -5263,7 +5126,6 @@ L’opération actuelle consiste au remplacement des menuiseries extérieures, p
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 151 -->
 
 <!-- tableau id=p151-t200 pages=151 -->
 - **Titre** : Investissement immobilier de l’État
@@ -5300,7 +5162,6 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 #### 1. Ministère et EPN/opérateurs
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Surfaces occupées (services du ministère et ses opérateurs) : 3 519 524 m² SUB.
 
@@ -5350,7 +5211,6 @@ Absence de données cadastrales sur le parc contrôlé (absence de terrains non 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 153 -->
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
@@ -5382,7 +5242,6 @@ Environnement de travail : densification, mutualisation, nouveaux espaces de tra
 #### 2. Principaux projets immobiliers Projet Malakoff : projet de second grand site de l’administration centrale des ministères sociaux
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le permis de démolir accordé par le Préfet des Hauts-de-Seine le 23 décembre 2021 a permis d’engager les travaux de déconstruction de l’ancien site de l’INSEE, après notification du marché global de performance en novembre 2022. La phase de construction du nouvel immeuble doit intervenir en octobre / novembre 2024 avec la perspective de livrer ce nouvel équipement public au second semestre 2027.
 
@@ -5436,7 +5295,6 @@ En 2023, les ministères sociaux ont quitté un site locatif de 24 806 m² et on
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 155 -->
 
 <!-- tableau id=p155-t200 pages=155 -->
 - **Titre** : Investissement immobilier de l’État
@@ -5475,7 +5333,6 @@ Surfaces occupées (services du ministère et ses établissements publics nation
 Contenance cadastrale des terrains (surface de terrains non bâtis) : 17 611 042 940 m².
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p156-t140 pages=156 -->
 - **Titre** : Répartition par typologie de biens en m² SUB :
@@ -5527,7 +5384,6 @@ Non contrôlé (l’État n’est ni propriétaire, ni assume les droits du prop
 Gestionnaires Bâtiment d’enseignement Bureau Local d’activité Logement Total (m² SUB)
 
 <!-- p. 157 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 157 -->
 
 <!-- tableau id=p157-t114 pages=157 -->
 |  |  |  |  |  |
@@ -5563,7 +5419,6 @@ Val de Marne : site domanial de l’EnvA : deuxième phase du pôle agriculture 
 #### Paris (15e) : rénovation d’un des quatre bâtiments du site Maine
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le bâtiment rénové permettra de libérer intégralement, moyennant une densification des autres sites parisiens du ministère, le site de Vaugirard (Paris 15e), loué actuellement par le MASA auprès d’une personne privée. L’opération vise également à valoriser les qualités architecturales intrinsèques du bâtiment, dans le cadre de sa restructuration, celle-ci allant de pair avec la mise à niveau de ses performances techniques et environnementales. Ce projet fera à cet égard l’objet d’une certification BEE et d’une labellisation BBC rénovation. La conception des espaces sera flexible et modulable afin de faciliter leur adaptation aux évolutions des activités des services et aux nouveaux modes de travail. Par ailleurs, fort de sa proximité avec la Gare Montparnasse, le bâtiment offrira un espace de co-travail (ou tiers lieu) de 45 places. Le coût de l’opération s’élèvera à 25,6 M€ ; l’intégralité de l’opération étant portée par le programme 215. En outre, le site accueillera l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), qui quittera lui-aussi un bâtiment pris à bail.
 
@@ -5627,7 +5482,6 @@ Le bâtiment rénové permettra de libérer intégralement, moyennant une densif
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 159 -->
 
 <!-- tableau id=p159-t429 pages=159 -->
 - **Titre** : Investissement immobilier de l’État
@@ -5654,7 +5508,6 @@ Indication des données de surface (m² SUB) à la maille du bâtiment. Le « co
 #### Les programmes concernés sont : 150 Formations supérieures et recherche universitaire
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 231 Vie étudiante
 
@@ -5694,7 +5547,6 @@ Gouvernance La gouvernance pour l’enseignement supérieur et les œuvres unive
 Le schéma pluriannuel de stratégie immobilière (SPSI) ministériel est en cours de finalisation.
 
 <!-- p. 161 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 161 -->
 
 32 % des établissements d’enseignement supérieur sont couverts par un SPSI à jour. Plusieurs établissements ont transmis des projets en cours d’analyse ou prévoient de transmettre un projet de SPSI d’ici fin 2024.
 
@@ -5723,7 +5575,6 @@ Néanmoins, la communauté des établissements de recherche est très mobilisée
 #### Les contrats de plan État-régions pour les régions métropolitaines (CPER) et les contrats de convergence et de transformation pour les territoires ultramarins (CCT) constituent l’un des principaux outils de financement de
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Annexe au projet de loi de finances : Document de politique transversale -->
 
 l’immobilier de l’enseignement supérieur, avec un effet levier sur des financements apportés par les régions et les autres collectivités locales (au moins à parité avec la participation de l’État).
 
@@ -5767,7 +5618,6 @@ Les dépenses présentées ci-dessous concernent des projets immobiliers portés
 #### Conformément au code de l’éducation, l’État peut confier la maîtrise d’ouvrage aux établissements d’enseignement supérieur (article L762-2) ou à des collectivités territoriales (article L211-7). C’est le cas pour les investissements
 
 <!-- p. 163 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 163 -->
 
 réalisés dans le cadre des CPER où les opérations avec des maîtrises d’ouvrage confiées aux opérateurs du programme 150 représentent plus des 2/3 des projets et celles confiées à des collectivités territoriales environ 10 % des projets.
 
@@ -5804,7 +5654,6 @@ Surfaces occupées : 138 294 m² SUB. Contenance cadastrale des terrains (surfac
 Parc contrôlé (l’État est propriétaire ou assume les droits du propriétaire) 1. Surfaces occupées par les juridictions financières (biens propriété de l’État et mises à disposition) : 106 770 m² SUB.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p164-t113 pages=164 -->
 | Gestionnaires | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
@@ -5853,7 +5702,6 @@ Sous l’égide de la secrétaire générale adjointe du Conseil d’État, une 
 Deux conférences avec d’autres organismes de l’administration sont également en place : la conférence annuelle de budgétisation et la conférence immobilière.
 
 <!-- p. 165 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 165 -->
 
 Au sein des tribunaux administratifs et des cours administratives d’appel, la programmation immobilière et budgétaire est arrêtée lors des conférences de gestion organisées par juridiction. Elles réunissent d’une part, le chef de la juridiction, le greffier en chef et le secrétaire général et, d’autre part, les trois secrétaires généraux ainsi que les membres compétents de la direction de l’équipement et de la direction de la prospective et des finances. Leur objectif est de dresser un bilan, par juridiction, des opérations immobilières en cours et d’exprimer les besoins de chaque juridiction afin de planifier les travaux de l’année à venir. Schéma pluriannuel de stratégie immobilière des juridictions administratives
 
@@ -5882,7 +5730,6 @@ La juridiction a bénéficié de l’accompagnement de la mission Agile pour l�
 - paramétrer les équipements CVC aux horaires d’occupation du site (ajuster les plages horaires de fonctionnement des équipements techniques à l’occupation effective du bâtiment, adapter les températures de départ des systèmes de chauffage et refroidissement),
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - relamping en éclairage LED,
 
@@ -5930,7 +5777,6 @@ Année de réalisation : 2023 Année de mise en service : 2027 État d’avancem
 #### Dépenses de l’État par programme
 
 <!-- p. 167 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 167 -->
 
 <!-- tableau id=p167-t113 pages=167 -->
 | Dépenses (CP en €) | 2022 | 2021 | 2023 |
@@ -5977,7 +5823,6 @@ Indication des données de surface (m2 SUB) à la maille du bâtiment Le « cont
 Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’État (Chorus RE-FX - infocentre immobilier) et du bilan de l’État (module Chorus FI-AA) le 22/01/2024. Le périmètre englobe la Cour des comptes et les chambres régionales et territoriales des comptes.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Surfaces occupées : 60 595 m² SUB.
 
@@ -6029,7 +5874,6 @@ Gouvernance La gestion globale du parc immobilier est une fonction pilotée par 
 Le schéma pluriannuel de stratégie immobilière (SPSI) 2024-2028 est en cours de finalisation.
 
 <!-- p. 169 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 169 -->
 
 #### Environnement de travail : densification, mutualisation, nouveaux espaces de travail
 
@@ -6091,7 +5935,6 @@ Les leviers de performance énergétique sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p170-t296 pages=170 -->
 - **Titre** : Investissement immobilier de l’État
@@ -6110,7 +5953,6 @@ Les leviers de performance énergétique sont les suivants :
 Le « contrôle » s’entend lorsque l’État est propriétaire ou exerce les droits d’un propriétaire. Les biens occupés non contrôlés sont très majoritairement des baux.
 
 <!-- p. 171 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 171 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -6225,14 +6067,12 @@ Le « contrôle » s’entend lorsque l’État est propriétaire ou exerce les 
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 175 -->
 
 # Présentation des crédits par programme
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
@@ -6260,7 +6100,6 @@ Le « contrôle » s’entend lorsque l’État est propriétaire ou exerce les 
 Le programme 105 rassemble l’ensemble des moyens dévolus au ministère de l’Europe et des affaires étrangères (MEAE) pour conduire la politique étrangère de la France, à l’exception de ceux dédiés à la direction des Français à l’étranger et de l’administration consulaire (DFAE) et à la direction générale de la mondialisation, de la culture, de l’enseignement et du développement international (DGM).
 
 <!-- p. 177 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 177 -->
 
 ### PROGRAMME P185 – Diplomatie culturelle et d'influence
 
@@ -6294,7 +6133,6 @@ Le programme 185 relève de la mission « action extérieure de l’État », ra
 Le programme s’appuie sur une grande variété d’instruments et de partenaires (opérateurs, établissements à autonomie financière, alliances françaises...). Il est essentiellement mis en œuvre par les opérateurs de l’État (agence pour l’enseignement français à l’étranger, institut français et Campus France), dont le pilotage est assuré par l’administration centrale et à l’étranger par le réseau culturel et de coopération français à l’étranger qui fait partie intégrante des ambassades.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P104 – Intégration et accès à la nationalité française
 
@@ -6336,7 +6174,6 @@ Le programme 104 contribue à la politique transversale à travers son opérateu
 Au sein de la mission « immigration, asile et intégration », pilotée par la direction générale des étrangers en France (DGEF), le programme 303, dont le responsable est le directeur général des étrangers en France, regroupe les actions et les crédits des politiques relatives à la gestion de l’immigration, à la lutte contre l’immigration irrégulière et à la garantie de l’exercice du droit d’asile pour les personnes ayant besoin d’une protection internationale. Il a pour finalités l’organisation, la réglementation, la régulation des mouvements migratoires ainsi que l’accompagnement administratif des immigrants légaux et la prise en charge des demandeurs d’asile. La masse salariale ainsi que les effectifs de la direction sont portés par le programme support du ministère de l’intérieur, le programme 216 « conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 179 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 179 -->
 
 #### OPERATEUR RATTACHE AU PROGRAMME
 
@@ -6376,7 +6213,6 @@ La gendarmerie nationale assure la paix et la sécurité publiques sur près de 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -6419,7 +6255,6 @@ Placé sous la responsabilité du directeur général de la Police nationale (DG
 - assurer l’ordre public et la protection de la souveraineté ;
 
 <!-- p. 181 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 181 -->
 
 - garantir la paix et la sécurité publique ;
 
@@ -6457,7 +6292,6 @@ La finalité de ce programme est de lutter contre l’insécurité routière et 
 Le programme 207 comporte trois actions. Les dépenses liées à l’immobilier relevant directement du programme ne concernent que l’action n° 3 consacrée à l’éducation routière.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P232 – Vie politique
 
@@ -6479,7 +6313,6 @@ Le ministère de l’intérieur et des outre-mer a pour mission de garantir l’
 Le programme 232, dont le secrétaire général est responsable, a notamment pour finalité la mise en œuvre de la loi de 1990 sur le financement de la vie politique. Le programme est composé de trois actions dont une concourt à la politique immobilière de l’État : l’action 03 « Commission nationale des comptes de campagne et des financements politiques » (CNCCFP) qui retrace les activités de ladite commission, autorité administrative indépendante. Le budget opérationnel de programme « CNCCFP » comprend des crédits permettant de financer le loyer et les charges locatives de la CNCCFP.
 
 <!-- p. 183 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 183 -->
 
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
@@ -6506,7 +6339,6 @@ Le programme 232, dont le secrétaire général est responsable, a notamment pou
 Le programme 216 porte les fonctions de pilotage du ministère de l’intérieur au travers des activités d’état-major, d’expertise, de conseil et de contrôle qu’il assure. Il veille à la cohérence du soutien apporté par les fonctions support à dimension transversale exercées par le secrétariat général, assurant une gestion mutualisée de différentes prestations au profit des directions et services de l’ensemble du ministère. Il regroupe l’ensemble des crédits relatifs aux affaires juridiques et contentieuses du ministère ainsi que ceux du fonds interministériel de prévention de la délinquance (FIPD).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P354 – Administration territoriale de l'État
 
@@ -6529,7 +6361,6 @@ Le programme 216 porte les fonctions de pilotage du ministère de l’intérieur
 Le programme 354 porte les ressources des services placés sous l’autorité des préfets, dont le réseau préfectoral, les directions régionales de l’Administration territoriale de l’État ATE (DR), ainsi que les directions départementales interministérielles (DDI). Le regroupement de ressources ministérielles HT2 sur le seul programme 354 doit faciliter les différentes actions de mutualisations, de convergence et d’harmonisation menées dans les services déconcentrés de l’ATE, simplifier les financements d’investissements et optimiser les dépenses de fonctionnement courant et immobilières.
 
 <!-- p. 185 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 185 -->
 
 ### PROGRAMME P138 – Emploi outre-mer
 
@@ -6554,7 +6385,6 @@ L’objectif du programme 138 est de faciliter la création d’emploi et l’ac
 - l’agence de l’outre-mer pour la mobilité.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
@@ -6598,7 +6428,6 @@ Le programme s’articule autour de 8 actions (adaptation des filières à l’�
 - l’Agence de services et de paiements (ASP)
 
 <!-- p. 187 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 187 -->
 
 - l’Institut national de l’origine et de la qualité (INAO)
 
@@ -6644,7 +6473,6 @@ Les crédits du programme 206 sont répartis entre les actions suivantes :
 - prévention et gestion des risques inhérents à la production végétale ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - lutte contre les maladies animales et protection des animaux ;
 
@@ -6687,7 +6515,6 @@ Le programme 215 est le programme de soutien transversal à l’ensemble des pro
 L’institut national de formation professionnelle du ministère de l’agriculture (INFOMA) est le seul opérateur rattaché au programme 215.
 
 <!-- p. 189 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 189 -->
 
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
@@ -6727,7 +6554,6 @@ Par ailleurs, un opérateur est rattaché à titre secondaire au programme :
 - l’Institut national de la recherche pour l’agriculture, l’alimentation et l’environnement (INRAE).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
@@ -6757,7 +6583,6 @@ Au sein de la mission « anciens combattants, mémoire et liens avec la nation �
 - conseil national des communes « compagnons de la Llbération ».
 
 <!-- p. 191 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 191 -->
 
 ### PROGRAMME P144 – Environnement et prospective de la politique de défense
 
@@ -6801,7 +6626,6 @@ Les opérateurs rattachés au programme 144 sont les suivants :
 - ONERA : office national d’études et de recherches aérospatiales.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P178 – Préparation et emploi des forces
 
@@ -6829,14 +6653,12 @@ Placé sous l’autorité du chef d’état-major des armées (CEMA), le program
 - École navale - École de l’air et de l’espace
 
 <!-- p. 193 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 193 -->
 
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p194-t113 pages=194-195 -->
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
@@ -6890,7 +6712,6 @@ Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire g�
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 195 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -6927,7 +6748,6 @@ Au sein de la mission « défense », le programme 212 est placé sous la respon
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -6962,7 +6782,6 @@ La politique de l’État en matière de patrimoine culturel et d’architecture
 - soutenir la création architecturale et encourager la qualité de la construction sur l’ensemble du territoire, accompagner la formation et l’exercice professionnel des architectes, favoriser l’appropriation de l’architecture contemporaine par le grand public.
 
 <!-- p. 197 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 197 -->
 
 ### PROGRAMME P131 – Création
 
@@ -7000,7 +6819,6 @@ La mise en œuvre du programme s’appuie également sur les 15 opérateurs de l
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -7033,7 +6851,6 @@ Le programme 361 regroupe l’ensemble des crédits liés à l’action culturel
 La mise en œuvre du programme s’appuie également sur les 39 opérateurs de l’État qui lui sont rattachés.
 
 <!-- p. 199 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 199 -->
 
 ### PROGRAMME P334 – Livre et industries culturelles
 
@@ -7069,7 +6886,6 @@ Le programme 334 ne supporte que marginalement des dépenses immobilières. Les 
 Le Conseil économique, social et environnemental (CESE) est la troisième assemblée constitutionnelle de la République. Cette assemblée consultative est composée de 175 membres désignés sur proposition des organisations socioprofessionnelles nationales, des organisations environnementales et des associations familiales.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P164 – Cour des comptes et autres juridictions financières
 
@@ -7098,7 +6914,6 @@ La Cour des comptes œuvre au respect de ces principes en examinant les comptes 
 Les chambres régionales et territoriales des comptes remplissent, à l’égard des collectivités territoriales et des organismes publics qui en dépendent, les mêmes attributions d’examen des comptes des comptables publics et de contrôle de la gestion, à l’exception des missions de certification des comptes. Les chambres régionales et territoriales des comptes rendent également des avis sur les budgets de ces collectivités, sur leurs marchés et sur leurs délégations de service public.
 
 <!-- p. 201 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 201 -->
 
 ### PROGRAMME P165 – Conseil d'État et autres juridictions administratives
 
@@ -7123,7 +6938,6 @@ Les chambres régionales et territoriales des comptes remplissent, à l’égard
 Le programme 165 regroupe les moyens affectés au Conseil d’État (CE), aux cours administratives d’appel (CAA), aux tribunaux administratifs (TA) et à la Cour nationale du droit d’asile (CNDA). Le programme a pour finalité de garantir le respect du droit par l’administration. Cette mission inclut le jugement des différends opposant l’administration et les administrés, le conseil aux autorités publiques dans l’élaboration des projets de loi et d’ordonnance ainsi que des principaux décrets et la réalisation d’études et d’expertises juridiques au profit des administrations.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
@@ -7159,7 +6973,6 @@ Sont rattachés au périmètre :
 - l’observatoire français des drogues et des tendances addictives (OFDT) qui occupe depuis 2019 un bâtiment domanial relevant des services du Premier ministre.
 
 <!-- p. 203 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 203 -->
 
 ### PROGRAMME P308 – Protection des droits et libertés
 
@@ -7184,7 +6997,6 @@ Sont rattachés au périmètre :
 Placé sous la responsabilité du secrétaire générale du Gouvernement, le programme 308 regroupe, en 2022, les crédits de sept autorités administratives indépendantes, d’une autorité publique indépendante, l’Autorité publique française de régulation de la communication audiovisuelle et numérique (ARCOM née de la fusion du Conseil supérieur de l’audiovisuel -CSA- et de l’HADOPI le 1er janvier 2022), du comité consultatif national d’éthique (CCNE) et de la Commission nationale consultative des droits de l’Homme (CNCDH).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P203 – Infrastructures et services de transports
 
@@ -7213,7 +7025,6 @@ Placé sous la responsabilité du secrétaire générale du Gouvernement, le pro
 Le programme 203 porte à la fois sur les infrastructures et sur les services de transport routiers, ferroviaires, fluviaux, portuaires et aéroportuaires, sur la sécurité, la sûreté et la régulation des secteurs économiques concernés, à l’exception de la sécurité, de la sûreté et de la régulation du secteur aérien qui fait l’objet du budget annexe « contrôle et exploitation aériens ». Ce programme reçoit des financements de l’agence de financement des infrastructures de transport de France (AFITF) sous forme de fonds de concours.
 
 <!-- p. 205 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 205 -->
 
 ### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
@@ -7241,7 +7052,6 @@ Avec ses 5 000 kilomètres de côtes et ses 10 millions de kilomètres carrés d
 Unique opérateur du programme 205, l’École nationale supérieure maritime (ENSM) est implantée sur quatre sites : Le Havre, Nantes, Marseille et Saint-Malo.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P159 – Expertise, information géographique et météorologie
 
@@ -7285,7 +7095,6 @@ Le programme 159 ne participe pas directement à la politique immobilière de l�
 Le programme 181 élabore et met en œuvre les politiques relatives :
 
 <!-- p. 207 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 207 -->
 
 - à la connaissance, l’évaluation, la prévention et la réduction des risques industriels et miniers, ainsi que celles relatives aux pollutions chimiques, biologiques, sonores, électromagnétiques, lumineuses et radioactives ;
 
@@ -7326,7 +7135,6 @@ Créée par la loi n° 2024-450 du 21 mai 2024 relative à l’organisation de l
 - assurer une veille permanente en matière de radioprotection sur le territoire national et contribuer à la surveillance radiologique de l’environnement et des personnes exposées aux rayonnements ionisants ainsi qu’au recueil et à l’analyse de données dosimétriques concernant la population générale, les travailleurs et les patients, y compris en cas d’accident nucléaire ;
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - contribuer aux travaux et à l’information du Parlement, dont l’OPECST et les différentes commissions parlementaires compétentes, en matière de sûreté nucléaire et de radioprotection ;
 
@@ -7359,7 +7167,6 @@ Mission : Écologie, développement et mobilité durables Responsable du program
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 209 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -7397,7 +7204,6 @@ L’école nationale des ponts et chaussées (ENPC) et l’école nationale des 
 Le programme 190 ne dispose pas de politique immobilière en propre. Les axes stratégiques suivis par le programme sont ceux des opérateurs dont il est responsable.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P197 – Régimes de retraite et de sécurité sociale des marins
 
@@ -7437,7 +7243,6 @@ Le programme 613 exerce au bénéfice des programmes opérationnels de la missio
 École nationale de l’aviation civile (ENAC).
 
 <!-- p. 211 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 211 -->
 
 ### PROGRAMME P134 – Développement des entreprises et régulations
 
@@ -7472,7 +7277,6 @@ Les politiques menées par le programme 134 ont pour finalité d’assurer la mi
 - Institut national de la propriété industrielle (INPI).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P220 – Statistiques et études économiques
 
@@ -7512,7 +7316,6 @@ Le programme 220 couvre l’activité de fourniture d’informations statistique
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 213 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -7538,7 +7341,6 @@ Le programme 156 regroupe les moyens consacrés aux opérations de recettes (ass
 Le programme 218 assure l’impulsion des politiques publiques menées par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique (MEFSIN). Il regroupe les moyens consacrés aux activités d’expertise, de régulation, de conseil et de contrôle, au soutien de l’administration centrale, ainsi qu’à l’animation et à la mise en œuvre des politiques ministérielles et interministérielles transversales.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P302 – Facilitation et sécurisation des échanges
 
@@ -7568,7 +7370,6 @@ Le programme 302 regroupe l’ensemble des actions de la direction générale de
 - le redressement des comptes publics grâce à un dispositif de recouvrement sécurisé et à la lutte contre les fraudes fiscale et financière.
 
 <!-- p. 215 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 215 -->
 
 ### PROGRAMME P192 – Recherche et enseignement supérieur en matière économique et industrielle
 
@@ -7610,7 +7411,6 @@ Les opérateurs contribuant à ce programme sont le groupe mines télécom, le g
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -7648,7 +7448,6 @@ Le programme 721 concerne la contribution au désendettement de l’État perçu
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 217 -->
 
 ### PROGRAMME P362 – Écologie
 
@@ -7687,7 +7486,6 @@ Le programme 721 concerne la contribution au désendettement de l’État perçu
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -7717,7 +7515,6 @@ Le programme 107 est l’un des six programmes de la mission justice.
 Sous l’autorité du garde des Sceaux, ministre de la justice, et avec le concours des autres services de l’État, des collectivités territoriales, des associations et d’autres personnes publiques ou privées, la direction de l’administration pénitentiaire (DAP) assure le service public pénitentiaire ; à ce titre, elle participe à l’exécution des décisions pénales, elle contribue à l’insertion ou à la réinsertion des personnes qui lui sont confiées par l’autorité judiciaire, à la prévention de la récidive et à la sécurité publique dans le respect des intérêts de la société, des droits des victimes et des droits des personnes détenues.
 
 <!-- p. 219 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 219 -->
 
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
@@ -7739,7 +7536,6 @@ La direction de la protection judiciaire de la jeunesse (DPJJ) est chargée de l
 Le programme 182 finance les opérations d’investissement et l’ensemble des charges liées à l’immobilier (loyers, maintenance, fluides…) des neuf directions interrégionales et de l’école nationale de la DPJJ (ENPJJ), des directions territoriales ainsi que les établissements et services. L’essentiel des crédits d’investissement immobilier est regroupé dans un BOP central sous la responsabilité du service de l’immobilier ministériel (SIM) du secrétariat général.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
@@ -7763,7 +7559,6 @@ Le programme 182 finance les opérations d’investissement et l’ensemble des 
 Placé sous la responsabilité de la secrétaire générale du ministère de la Justice, le programme 310 « Conduite et pilotage de la politique de la justice » regroupe des fonctions de gouvernance et des métiers mutualisés exercés pour le compte notamment des trois directions à réseau du ministère, par les services centraux parisiens et territorialisés, et les opérateurs suivants : l’Agence publique pour l’immobilier de la justice (APIJ), le GIP Institut des études et de la recherche sur le droit et la justice (IERDJ) et l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC), ainsi que l’Agence nationale des techniques d’enquêtes numériques judiciaires (ANTEN-J), service à compétence nationale.
 
 <!-- p. 221 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 221 -->
 
 ### PROGRAMME P214 – Soutien de la politique de l'éducation nationale
 
@@ -7805,7 +7600,6 @@ Les opérateurs rattachés au programme 214 sont les suivants :
 - le réseau de création et d’accompagnement pédagogique (réseau CANOPÉ). Le programme 214 participe également à la co-tutelle de l’Établissement public du palais de la porte Dorée (EPPPD).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
@@ -7843,7 +7637,6 @@ La politique publique financée sur ce programme a pour premiers objectifs de r�
 - les autres opérateurs d’enseignements supérieurs et de recherche (37 établissements) - les communautés d’universités et établissements (8 COMUE) - l’établissement public d’aménagement universitaire de la région Île-de-France (EPAURIF).
 
 <!-- p. 223 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 223 -->
 
 ### PROGRAMME P231 – Vie étudiante
 
@@ -7874,7 +7667,6 @@ Il permet également de financer des aides indirectes : logement et restauration
 Le réseau des œuvres universitaires (CNOUS et CROUS) intervient tant sur le champ des aides sociales, du logement, de la restauration que de l’action culturelle et du soutien à l’engagement étudiant ainsi que les établissements publics à caractère scientifique, culturel et professionnel.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
@@ -7924,7 +7716,6 @@ Ainsi, le programme :
 - finance les infrastructures et équipements nécessaires au développement de la recherche d’excellence ;
 
 <!-- p. 225 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 225 -->
 
 - favorise l’effort de recherche et d’innovation des entreprises sur le territoire national.
 
@@ -7970,7 +7761,6 @@ Ce sont les établissements publics sous la tutelle de la DGRI qui exécutent de
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -8008,7 +7798,6 @@ Le programme a pour objectif de faciliter l’accès ou le retour à l’emploi 
 - Pôle emploi (le principal) – l’Établissement public d’insertion de la défense (EPIDE).
 
 <!-- p. 227 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 227 -->
 
 ### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
@@ -8042,7 +7831,6 @@ Le programme a pour objectif de favoriser l’anticipation des mutations économ
 - France compétences.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P155 – Soutien des ministères sociaux
 
@@ -8079,7 +7867,6 @@ Le programme 155 porte les moyens dits de « soutien » des politiques publiques
 # Annexes
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## I - Parc immobilier occupé par l'État et ses opérateurs
 
@@ -8103,7 +7890,6 @@ VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 En 2023, les régions Île-de-France (21 %), Grand Est (10 %), Auvergne-Rhône-Alpes, Nouvelle Aquitaine et Provence-Alpes-Côte d’Azur (9 % chacune) concentrent plus de la moitié des surfaces occupées par l’État et ses opérateurs.
 
 <!-- p. 231 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 231 -->
 
 <!-- tableau id=p231-t390 pages=231-232 -->
 | Région | Occupation | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) | TOTAL |
@@ -8160,14 +7946,12 @@ En 2023, les régions Île-de-France (21 %), Grand Est (10 %), Auvergne-Rhône-A
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### VENTILATION PAR MINISTÈRE ET PAR PROPRIÉTAIRE
 
 En 2023, l’État reste très majoritairement propriétaire des immeubles occupés par ses services et ses opérateurs (72 % des surfaces). Les ministères des armées, de l’éducation nationale et de l’enseignement supérieur occupent à eux seuls plus de la moitié de la superficie totale occupée par l’État et les opérateurs (52 %).
 
 <!-- p. 233 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 233 -->
 
 <!-- tableau id=p233-t127 pages=233 -->
 | Ministère | Occupation | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) | TOTAL |
@@ -8217,7 +8001,6 @@ En 2023, l’État reste très majoritairement propriétaire des immeubles occup
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## II - Parc immobilier occupé par l'État
 
@@ -8355,7 +8138,6 @@ L’évolution à la baisse des surfaces du parc domanial en 2018 s’explique p
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 237 -->
 
 En 2023, la part des biens situés en France représente 96 % des surfaces, dont 91 % en France métropolitaine et 5 % en Outre-mer. Les régions Île-de-France et Grand Est concentrent presque un tiers des surfaces occupées par l’État.
 
@@ -8376,7 +8158,6 @@ Auvergne-Rhône-Alpes
 2017 3 996 712 19 062 713 404 437 261 5 166 439
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p238-t113 pages=238-240 -->
 | Région | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
@@ -8525,14 +8306,12 @@ Auvergne-Rhône-Alpes
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### VENTILATION PAR TYPE DE BATIMENT ET PAR PROPRIÉTAIRE
 
 En 2023, les surfaces occupées par l’État sont majoritairement des immeubles à usage professionnel. Les locaux d’activité (commerces, bâtiments sanitaires ou sociaux, bâtiments techniques, bâtiments agricoles ou d’élevage) et les bureaux représentent 32 % chacun et les logements 26 %.
 
 <!-- p. 241 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 241 -->
 
 <!-- tableau id=p241-t308 pages=241-242 -->
 | Regroupement de types de composant | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
@@ -8610,10 +8389,8 @@ En 2023, les surfaces occupées par l’État sont majoritairement des immeubles
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 243 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 243 -->
 
 ## III - Parc immobilier occupé par les opérateurs de l'État
 
@@ -8742,7 +8519,6 @@ Les opérateurs de l’État occupent majoritairement des surfaces qui sont la p
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 245 -->
 
 VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 
@@ -8897,14 +8673,12 @@ Les surfaces occupées par les opérateurs de l’État sont majoritairement pro
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Annexe au projet de loi de finances : Document de politique transversale -->
 
 VENTILATION PAR TYPE DE BATIMENT ET PAR PROPRIÉTAIRE
 
 En 2023, les surfaces occupées par les opérateurs de l’État sont majoritairement des bâtiments d’enseignement (44 %) et des locaux d’activités (commerces, bâtiments sanitaires ou sociaux, bâtiments techniques, bâtiments agricoles ou d’élevage 31 %), quand les bureaux ne représentent que 13 % des surfaces occupées, les bâtiments culturels et les logements respectivement 6 % pour chacun de ces deux types de bâtiment.
 
 <!-- p. 249 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 249 -->
 
 <!-- tableau id=p249-t336 pages=249-250 -->
 | Regroupement de types de composant | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
@@ -8981,10 +8755,8 @@ En 2023, les surfaces occupées par les opérateurs de l’État sont majoritair
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 251 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 251 -->
 
 ## IV - Parc de bureau
 
@@ -9120,10 +8892,8 @@ En 2023, le parc immobilier de type « bureau » est principalement occupé par 
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 253 -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p254-t120 pages=254 -->
 |  |  |  |  |  |  |
@@ -9286,10 +9056,8 @@ VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 257 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 257 -->
 
 2023 12 765 601 73 318 2 476 226 2 765 851 18 080 996
 
@@ -9420,10 +9188,8 @@ Le parc immobilier de type « bureau » est majoritairement occupé par les opé
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 259 -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## V - Parc immobilier figurant au bilan de l'État
 
@@ -9436,7 +9202,6 @@ Inventaire des biens contrôlés (à l’actif du bilan de l’État) - parc Fra
 Entre 2017 et 2018, la valeur du parc immobilier contrôlé par l’État a augmenté mécaniquement de 2 milliards d’euros, en raison notamment de la mise en service de la direction régionale de la police judiciaire à Paris et de nouvelles enceintes pénitentiaires. En 2019, l’évolution à la hausse de la valeur du parc contrôlé par l’État s’explique principalement par des réévaluations croissantes en raison de la hausse du marché immobilier (site du Grand Balard +153 M€, site de Bercy +74 M€, notamment), mais aussi par l’entrée dans l’inventaire du Palais de Tokyo (pour 107,3 M€) et du campus Condorcet (pour 22 M€). En 2020, l’évolution à la hausse de la valeur du parc contrôlé par l’État s’explique essentiellement par la prise en compte de la totalité des travaux en sus de la valeur des biens. En tout état de cause, la valeur du bilan a augmenté d’environ un milliard d’euros en 2020. L’acquisition de deux fonciers en Seine-Saint-Denis de 113 M€ (site Amaury/Bacardi à Saint-Ouen) et de 25 M€ (campus Grand Paris Nord à Saint-Ouen) ont augmenté d’autant la valeur du bilan. Les services de l’État se mobilisent pour assurer, via le module FIAA de Chorus, la bonne valorisation au bilan des biens dont ils maîtrisent les conditions d’occupation.
 
 <!-- p. 261 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 261 -->
 
 Pour 2022, la valeur des biens contrôlés par l’État évolue, notamment, en raison de la réévaluation du parc des bureaux et logements à hauteur de 10 %. En 2023, l’évolution de la valeur des biens contrôlés par l’État modélisés dans l’inventaire se décompose principalement en :
 
@@ -9592,7 +9357,6 @@ La ventilation par ministère résulte du rattachement des immobilisations aux d
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### VENTILATION PAR RÉGION
 
@@ -9745,7 +9509,6 @@ La valeur du parc immobilier contrôlé par l’État en Île-de-France représe
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 267 -->
 
 ##### VENTILATION PAR TYPE DE BATIMENT
 
@@ -9860,7 +9623,6 @@ La part des bâtiments à usage de bureau représente 44 % du patrimoine immobil
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 269 -->
 
 VENTILATION PAR MINISTÈRE
 
@@ -10007,14 +9769,12 @@ La valeur du parc domanial de type « bureau » contrôlé par l’État dépend
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La région Île-de-France regroupe assez logiquement la majorité du parc immobilier de bureaux contrôlé par l’État, soit 59 %.
 
 Région Année Propriétaire État Mise à disposition Total (en € arrondi à l’unité la plus proche)
 
 <!-- p. 273 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 273 -->
 
 <!-- tableau id=p273-t114 pages=273-275 -->
 |  |  |  |  |  |
@@ -10165,10 +9925,8 @@ Région Année Propriétaire État Mise à disposition Total (en € arrondi à 
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 275 -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## VI - Évaluation des emplois et dépenses de personnel de l'État consacrés à la politique transversale
 
@@ -10308,10 +10066,8 @@ Les résultats présentés dans le tableau suivant sont déclaratifs et estimati
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 279 -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## VII - Évaluation des crédits de l'État consacrés à la politique transversale
 
@@ -11203,7 +10959,6 @@ S’agissant d’une politique transversale soutenant l’action de l’État, l
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 299 -->
 
 <!-- tableau id=p299-t296 pages=299-314 -->
 |  | en M€ | 2017 › AE ------ CP | 2017 › AE ------ CP | 2018 › AE ----- CP | 2018 › AE ----- CP | 2019 › AE ----- CP | 2019 › AE ----- CP | 2020 › AE -------CP | 2020 › AE -------CP | 2021 › AE -------- CP | 2021 › AE -------- CP |
@@ -11974,4 +11729,3 @@ S’agissant d’une politique transversale soutenant l’action de l’État, l
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Annexe au projet de loi de finances : Document de politique transversale -->

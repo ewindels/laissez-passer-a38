@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission enseignement scolaire
 
@@ -49,7 +48,6 @@ errata: []
 ###### 21,5 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Nombre de dépenses fiscales : 2
 
@@ -66,7 +64,6 @@ Nombre de dépenses fiscales : 2
 - Centre international d’études pédagogiques (CIEP)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 5 -->
 
 ## Synthèse
 
@@ -90,7 +87,6 @@ Au sein du budget de l’État, la mission interministérielle Enseignement scol
 Les six programmes qui composent la mission ne sont toujours pas articulés avec les objectifs généraux du système éducatif dont la présentation demeure variable d’une année sur l’autre, dérogeant en cela aux principes édictés par la loi organique relative aux lois de finances (LOLF) du 1er août 2001 qui préconisait une présentation des budgets permettant de piloter les politiques publiques en reliant les crédits alloués aux objectifs poursuivis, et en y associant des indicateurs de mesure des résultats obtenus.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les crédits de la mission sont caractérisés par la prépondérance des dépenses de personnel (92,4 % du total), les autres dépenses étant pour l’essentiel des dépenses dites de guichet (bourses d’enseignement par exemple). Les marges de manœuvre hors gestion des ressources humaines sont donc réduites, non tant en valeur absolue qu’en pourcentage du volume total des crédits.
 
@@ -101,7 +97,6 @@ En matière de pilotage des emplois et de la masse salariale, le MENESR a poursu
 Le schéma d’emplois du MENESR, qui retrace les flux des entrées et des sorties de personnels, illustre la politique de recrutement conduite pour atteindre l’objectif de création de 54 000 emplois supplémentaires sur la mandature. Il a atteint en 2015 son rythme de croisière : il était de 8 720
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 7 -->
 
 ETP en 2014, 9 606 ETP en 2015, et il a atteint 9 033 ETP en 20161. Le bilan des créations d’emplois entre 2012 et 2016 s’établit à 42 338 postes, dont 36 624 effectivement pourvus.
 
@@ -118,7 +113,6 @@ Bien qu’aucune des recommandations de la NEB 2015 ne peut être considérée c
 [^1]: 1 Dont 1 325 AED, non décomptés sur le plafond d’emplois ministériel.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### Les recommandations formulées au titre de la gestion 2016
 
@@ -135,7 +129,6 @@ Recommandation n°5 – reconduction (MAAF) : afin d’en garantir la représent
 Recommandation n°6 – reconduction : restreindre le nombre d’indicateurs des documents budgétaires aux indicateurs pertinents permettant de rendre compte de l’adéquation entre allocation des moyens et performance.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 9 -->
 
 ## Sommaire
 
@@ -162,7 +155,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 53 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ......................................................................... 53
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -192,7 +184,6 @@ Le tableau ci-dessous offre une vue synthétique des moyens alloués à la missi
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 11 -->
 
 Avec 67 069,51 M€ de crédits de paiement, la mission interministérielle enseignement scolaire est le premier poste de dépenses pour l’État2 en LFI 2016. Elle représente 21,7 % des crédits de paiement du budget général3 contre 21,4 % en 2012.
 
@@ -205,7 +196,6 @@ Ce constat a conduit la Cour à formuler de manière constante depuis plusieurs 
 [^2]: 2 Hors mission Remboursements et dégrèvements. 3 Hors mission Remboursements et dégrèvements.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1 EXÉCUTION DE LA DEPENSE
 
@@ -234,7 +224,6 @@ Le CBCM a apposé son visa sur la répartition initiale des crédits et des empl
 En revanche, les DPG des cinq programmes de la mission relevant du ministère de l’éducation ont fait l’objet d’un refus de visa le 8 mars 2016, en raison du caractère non soutenable de la programmation détaillée, celle-ci laissant apparaître un déficit non couvert par la levée de la réserve de précaution sur les dotations de crédits titre 2 comme hors titre 2.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 13 -->
 
 De la même façon, le CBCM a refusé, le 24 mars 2016, de viser le DPEGCP, celui-ci présentant des risques majeurs d’insoutenabilité budgétaire en raison du non-respect du schéma d’emploi affiché dans ce document (création de 10 669 ETP4 pour 8 561 ETP votés en LFI) et d’un dépassement du plafond de masse salariale évalué à 304 M€ après dégel de la réserve de précaution. En intégrant l’incidence de la hausse de la valeur du point d’indice non prévue en LFI et évaluée en première approche à 120 M€, le besoin de financement était estimé à environ 424 M€ par le contrôleur budgétaire.
 
@@ -243,7 +232,6 @@ Conformément aux dispositions de l’article 925 du décret du 7 novembre 2012 
 4 Alors que les prévisions de recrutement pour le second degré étaient construites avec un taux de rendement aux concours de 87,5 % en LFI, le taux retenu pour le DPEGCP était de 100 %. 5 L’article n°92 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique prévoit que : « Le contrôleur budgétaire et comptable ministériel vise le document prévisionnel de gestion des emplois et des crédits de personnel prévu à l'article 68. Le visa porte sur le respect du plafond d'autorisation d'emplois exprimé en équivalent temps plein travaillé et du plafond des crédits de personnel ouverts en loi de finances. Il porte sur la compatibilité des prévisions de recrutement avec la variation des effectifs exprimés en équivalent temps plein présentée dans les projets annuels de performances, le cas échéant corrigée des amendements adoptés lors de l'examen du projet de loi de finances par le Parlement. Ce visa est préalable au visa des autorisations et actes de recrutement. Toutefois, en cas d'urgence avérée, le visa des autorisations et actes de recrutement peut intervenir préalablement à celui du document prévisionnel de gestion ministériel prévu à l'article 68, sous réserve qu'ils soient compatibles avec la variation des effectifs mentionnée au troisième alinéa. Le contrôleur budgétaire délivre son visa dans un délai de quinze jours à compter de la réception du document prévisionnel de gestion. Lorsqu'il ne délivre pas son visa dans ce délai, il saisit le ministre chargé du budget qui peut l'autoriser à procéder au visa d'autorisations et actes de recrutement. » 6 Cette inadaptation a été relevée dans les notes d’analyse de l’exécution budgétaire de la mission Enseignement scolaire pour les exercices 2014 et 2015 par la Cour.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les comptes rendus de gestion produits par le ministère en mai et en septembre ainsi que les prévisions établies par le CBCM ont confirmé les risques identifiés en début d’année. Le CRG de mai évaluait le besoin de financement supplémentaire à 525 M€ en T2 hors CAS Pensions et celui de septembre à 640 M€ hors CAS Pensions par rapport aux crédits prévisionnels disponibles.
 
@@ -279,7 +267,6 @@ Le solde, soit 48,5 M€, a fait l’objet d’un report de crédits sur 2016 po
 [^7]: 7 Décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (art 158 : « si pendant une période de deux ans, aucune consommation d’autorisation d’engagement n’intervient au titre d’une opération d’investissement pour laquelle une décision d’affectation est intervenue, les autorisations d’engagement correspondantes ne sont pas reportées (…) »).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 15 -->
 
 - à des opérations de construction, de restructuration ou de réhabilitation de bâtiments administratifs pour les services déconcentrés à hauteur de 21,8 M€ ;
 
@@ -324,7 +311,6 @@ Le solde, soit 48,5 M€, a fait l’objet d’un report de crédits sur 2016 po
 Au titre de l’année 2016, la mise en réserve initiale des crédits (480 M€ en AE et 485 M€ en CP) a été effectuée conformément aux dispositions de la circulaire 1BE-15-3512 du 15 décembre 2015 de la direction du budget :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 -un taux de 0,5 % a été appliqué aux crédits de titre 2 (dépenses de personnels) ; - un taux de 8 % a été appliqué aux crédits hors titre 2. Cependant, comme en 2015, le taux de mise en réserve de 0,5 % a été, à juste titre, appliqué aux dotations assimilables à des dépenses de personnel8qui représentent 53 % des crédits de hors titre 2.
 
@@ -343,7 +329,6 @@ En ce qui concerne les dotations de hors titre 2, un traitement différencié a 
 8Ces dépenses sont constituées de : - pour le programme 139 : la part « personnel » du forfait d’externat ; - pour le programme 230 : la rémunération des assistants d’éducation, des auxiliaires de vie scolaire, des contrats aidés, des emplois d’avenir professeurs, des MI-SE affectés en Polynésie française, des personnels techniques territoriaux mis à disposition de Mayotte ; - pour le programme 214 : la part des subventions pour charges de service public versées aux établissements publics nationaux consacrée à la rémunération des personnels.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 17 -->
 
 Au total, environ trois quarts des crédits mis en réserve (76,4 % en AE et 74,7 % de CP) ont été restitués sur le hors titre 2.
 
@@ -360,7 +345,6 @@ Pour les crédits hors titre 2, le taux prévu par la circulaire précitée de l
 [^9]: 9 Circulaire précitée.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 En fin de gestion, la totalité de la mise en réserve du programme a été restituée (y compris les reports ayant fait l’objet d’un surgel en gestion pour 125 508 € en CP).
 
@@ -385,7 +369,6 @@ Ce décret a également ouvert 600,6 M€ en titre 2 sur les cinq programmes rel
 [^10]: 10 Décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance et décret n°2016-1300 du 3 octobre 2016 portant ouverture et annulation de crédits à titre d’avance. 11 Décret n°2016-1652 du 2 décembre 2016 portant ouverture et annulation de crédits à titre d’avance.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 19 -->
 
 -de la hausse de la valeur du point d’indice de la fonction publique au 1er juillet 2016 estimée à 122 M€ hors CAS pensions ;
 
@@ -406,7 +389,6 @@ En revanche, pour une part non moins importante, l’imprévisibilité de la dé
 L’imprévisibilité est encore plus contestable en ce qui concerne les besoins en crédits résultant de la revalorisation du socle d’exécution 2015, qui est connu pour l’essentiel avant le vote de la LFI, ou encore le financement des apprentis, pour lesquels la LFI ne prévoyait aucun financement alors que le plan de recrutement des apprentis a été annoncé en 2015 (et a d’ailleurs fait l’objet d’une inscription de crédit de 7 M€ en décret d’avance 2015).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Enfin les inscriptions de crédits liées à la consommation des heures supplémentaires révèlent un problème de bonne articulation entre la stratégie budgétaire et le pilotage opérationnel dans l’allocation des enveloppes d’HSA. Du point de vue du ministère de l’éducation nationale, la réduction des crédits de 50 M€ par rapport aux prévisions reposait sur le postulat que les besoins en heures seraient en diminution, sans nécessité de pilotage visant l’attrition de ces heures. Cette hypothèse ne s’est pas vérifiée.
 
@@ -423,7 +405,6 @@ Deux décrets de virement ont également été pris en décembre afin d’assure
 [^12]: 12 Ce dispositif a été instauré par le décret n°2016-1089 du 8 août 2016 relatif à la recherche du premier emploi.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 21 -->
 
 Enfin la loi de finances rectificative n°2016-1918 du 29 décembre 2016 a ouvert 56,5 M€ de crédits hors titre 2 dans le cadre des redéploiements lies aux investissements d’avenir pour financer l’action « Innovation numérique pour l’excellence éducative ».
 
@@ -458,7 +439,6 @@ Les mesures de fongibilité réalisées par le ministère de l’éducation nati
 Le principal mouvement (8 M€) a été arbitré par le cabinet du premier ministre dans le cadre du schéma de fin de gestion. Ces crédits ont été versés à l’Agence de services et de paiement (ASP) au titre de la rémunération des contrats aidés, pour tenir compte de la montée en charge progressive de la transformation des emplois en contrats aidés en emplois d’accompagnants des élèves en situation de handicap (AESH) rémunérés sur le titre 2.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le mouvement de fongibilité effectué pour 3,25 M€ sur le programme 140 – Enseignement scolaire public du premier degré est destiné à compenser la charge budgétaire engagée par les collectivités territoriales pour l’accueil des élèves mis en place les jours de grève. Il est financé par des crédits correspondants aux retenues sur salaire des enseignants grévistes, il est en légère hausse par rapport à 2015 (2,9 M€).
 
@@ -475,7 +455,6 @@ Aucune anticipation de dépenses de 2017 n’a été réalisée sur 2016.
 D’après le CBCM du MENESR, au 29 février 2017, les charges à payer hors programme 143 à l’issue de l’exercice 2016 s’élèvent 596,1 M€, dont 13 M€ au titre des charges à payer « automatiques » et 216,9 M€ au titre du forfait d’externat.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 23 -->
 
 ### 1.3 L’évolution de la dépense
 
@@ -516,7 +495,6 @@ Au titre de la gestion 2016, les AE ont été abondées de 821,8 M€ et les CP 
 À l’exception du programme 214 − Soutien de la politique de l’éducation nationale qui enregistre un taux de consommation de ses crédits ouverts de 96,7 % en AE et 96,9 % en CP, la consommation des crédits ouverts est supérieure à 99 % sur la mission.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t145 pages=24 -->
 |  |
@@ -555,7 +533,6 @@ En 2016, la consommation des crédits de titre 2 hors contribution au CAS Pensio
 [^13]: 13 Loi n°2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 25 -->
 
 ###### Tableau n° 8 : LPFP et exécution des crédits pour la MIES
 
@@ -624,7 +601,6 @@ Source : Cour des comptes, d’après MENESR
 Pour la troisième année consécutive, les crédits exécutés de la mission dépassent le cadrage du triennal. Le total des dépassements pour la période 2014 - 2016 est de 1,18 Md€, contre 1,7 Md€ pour le triennal 2013 à 2015.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -656,7 +632,6 @@ Les programmes 140 – Enseignement scolaire du premier degré public et 141 –
 Depuis 2012 et l’inflexion de la politique de recrutement mise en œuvre par le ministère, le plafond d’emplois de la mission a progressé de 32 838 ETPT soit une hausse totale de 3,4 % en quatre exercices. La consommation du plafond d’emplois est néanmoins restée en retrait et n’a progressé que de 3 % sur la même période.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 27 -->
 
 <!-- tableau id=p027-t211 pages=27 -->
 - **Titre** : Tableau n° 10 : Évolution du plafond d’emplois depuis 2012
@@ -680,7 +655,6 @@ L’exécution est également de nouveau marquée par une sous-réalisation du p
 Ce phénomène récurrent résulterait d’après le ministère de facteurs techniques (notamment le sur-calibrage des corrections techniques effectuées au moment du passage à Chorus pour le décompte des emplois à partir des fichiers de paye, qui ne permet pas la conversion des acomptes en ETPT), et des effets frictionnels dans la gestion des emplois liés au rythme particulier imposé par l’année scolaire (décrue des ETPT l’été liée à la diminution du volume de contractuels).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t206 pages=28 -->
 - **Titre** : Tableau n° 11 : Consommation du plafond d’emplois 2015 et 2016 par programme
@@ -712,7 +686,6 @@ L’exercice 2016 est néanmoins le troisième consécutif caractérisé par une
 L’évolution du volume d’emplois réellement consommé décrite dans le paragraphe précédent résulte en grande partie de la politique du ministère incarnée par le pilotage du schéma d’emplois, qui vise à calibrer les flux entrant et sortant de personnels. Le ministère de l’éducation nationale a adopté un rythme de gestion calé pour l’essentiel sur l’année scolaire, les départs et les arrivées intervenant majoritairement au mois de septembre. De ce fait, l’évolution de la consommation du plafond d’emplois d’une année donnée N résulte aux deux-tiers de la réalisation du schéma d’emplois N-1 et pour le tiers restant de la réalisation du schéma d’emplois à la rentrée de septembre de l’année en cours.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 29 -->
 
 Le schéma d’emplois positif du ministère lui permet non seulement de remplacer l’ensemble des sorties anticipées, et notamment les départs à la retraite, mais également de créer des postes supplémentaires, conformément aux engagements pris dans le cadre de la loi d’orientation et de programmation pour la refondation de l’école de la République.
 
@@ -841,7 +814,6 @@ prévu
 12 -9 21 -172 -120 -52 31 -201 232 0 1 -1 -38 -65 27 -168 -394 227 997 859 138 829 465 365
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 31 -->
 
 Ce sont pour l’essentiel les programmes de l’enseignement scolaire public qui expliquent ce niveau de sous réalisation : par rapport à la prévision, le nombre d’emplois créés est inférieur de 304 pour le programme 140, de 817 pour le programme 141.
 
@@ -854,7 +826,6 @@ La hausse des moyens votés au bénéfice de la mission est en lien avec l’obj
 La mise en œuvre des dispositions de la loi d’orientation et de programmation est déclinée dans les schémas d’emplois de la mission qui, depuis la loi de finances rectificative pour 2012, prévoient des créations nettes de postes. Le bilan de ces créations s’établit à 42 338 postes pour les exercices 2012 à 2016 (pour 2012, le bilan ne prend en compte que la LFR-2).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t206 pages=32 -->
 - **Titre** : Tableau n° 13 : Bilan des créations d’emplois et de la réalisation des schémas d’emplois, en ETP depuis la LFR-2 2012
@@ -888,7 +859,6 @@ En matière de recrutement, sur les 42 338 postes créés entre 2012 et 2016, 36
 Les informations relatives aux créations de postes, ainsi qu’à leur affectation, issues de la mise en œuvre de la loi d’orientation et de programmation pour la refondation de l’école de la République demeurent très lacunaires, et ne font notamment pas l’objet d’une présentation détaillée dans les documents budgétaires de la mission. Cette lacune interdit de faire un bilan précis de la mise en œuvre des dispositifs prévus par la loi de refondation, conforme au tableau de répartition des emplois par dispositif annexé à la loi.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 33 -->
 
 <!-- tableau id=p033-t293 pages=33 -->
 - **Titre** : Tableau n° 14 : Tableau de création prévisionnelle des emplois programmés par la loi de refondation
@@ -921,14 +891,12 @@ Recommandation n°2 : retracer de manière détaillée dans les documents budgé
 En 2016, les crédits votés en loi de finances initiale sur le titre 2 ont été insuffisants pour satisfaire les besoins du ministère de l’éducation nationale. Sur l’ensemble du T2, la consommation des crédits a été de 62,500 Md€ pour 61,961 Md€ de crédits votés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Ces insuffisances ont justifié l’ouverture de crédits par décret d’avance (décret n°2016-1652 du 2 décembre 2016) à hauteur de 600 M€ (cf. supra).
 
 Après prise en compte de l’ensemble des mouvements intervenus en cours d’année, y compris les crédits nouveaux du décret d’avance, le niveau d’exécution des crédits de T2 est très proches de 100% (99,95%, soit 61,620 Md€ sur 61,649 Md€).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 35 -->
 
 <!-- tableau id=p035-t209 pages=35 -->
 - **Titre** : Tableau n° 15 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
@@ -968,7 +936,6 @@ S o urces : M ENES R et M A A F
 Entre les exercices 2015 et 2016, la masse salariale a progressé de 1,9 % soit 1,17 Md€. La progression a été de 2 % pour les crédits hors CAS Pensions, et de 1,7 % pour les crédits de CAS Pensions.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t233 pages=36 -->
 - **Titre** : Tableau n° 16 : Évolution des crédits T2 de la mission entre 2015 et 2016
@@ -1000,7 +967,6 @@ Cette évolution est supérieure à celle des emplois consommés, qui n’ont pr
 Entre 2012 et 2016, sur le périmètre du MENESR, la masse salariale a progressé presque deux fois plus vite que le nombre d’emplois :  +3 % pour les emplois consommés et +5,4 % pour la masse salariale. Au MAAF, la progression de la masse salariale est de 7,1 % pour une croissance de 3,5 % des ETPT. Ce différentiel signale une augmentation du niveau de rémunération de l’emploi moyen.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 37 -->
 
 ###### Tableau n° 18 : Évolution des emplois et de la masse salariale entre 2012 et 2016
 
@@ -1026,7 +992,6 @@ En réalité, l’analyse détaillée de l’évolution de la masse salariale mo
 Outre l’augmentation du volume des emplois rémunérés, l’évolution de la masse salariale est également affectée par celle du glissement vieillesse technicité (GVT). Le GVT est depuis plusieurs années sous-budgétisé en loi de finances initiale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En 2014, la sous-budgétisation était très importante : l’inscription en LFI était de 51 M€ et le GVT solde finalement exécuté a été de 236 M€, soit un écart à la prévision de 185 M€. En 2015, le MENESR a obtenu une inscription initiale nettement augmentée, à 171 M€, mais le niveau de consommation du GVT a atteint 290 M€, et ce besoin avait été identifié très tôt par le ministère.
 
@@ -1043,7 +1008,6 @@ Les crédits de titre 3 ouverts en LFI 2016 se sont élevés à 763,07 M€, en 
 L’exécution est en deçà de l’autorisation accordée en LFI, à hauteur de 72,23 M€, essentiellement en raison d’une budgétisation en titre 3 de dépenses parfois exécutées sur d’autres titres, comme pour les dépenses liées aux grand projets informatiques pour lesquelles l’inscription en LFI s’est élevée à 50,1 M€, pour une exécution 2016 sur le titre 3 à 22,5 M€, 19,8 M€ ayant été imputés en dépenses d’investissement (titre 5).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 39 -->
 
 Environ trois quarts de ces dépenses sont exécutées sur le programme 214 – Soutien de la politique de l’éducation, qui regroupe l’essentiel des crédits relatifs à la gestion du parc immobilier, des systèmes d’information et projets informatiques, et de l’organisation des concours et examens.
 
@@ -1069,7 +1033,6 @@ Environ trois quarts de ces dépenses sont exécutées sur le programme 214 – 
 Les dépenses d’intervention se sont élevées à 4 417,8 M€ en 2016, réparties entre 3 929 M€ pour les dépenses relevant du MENESR, en hausse de 4,0 % par rapport à 2015, et de 485 M€ pour les dépenses relevant du MAAF, en diminution de 3,6 % par rapport à 2015. Au total, les dépenses d’intervention de la mission Enseignement scolaire progressent de 148,0 M€ par rapport à 2015, soit une progression de 3,5 %. Elles s’établissent par ailleurs à 166,2 M€ au-delà de l’inscription votée en LFI.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t204 pages=40 -->
 - **Titre** : Tableau n° 21 :  Dépenses d’intervention par catégorie
@@ -1092,7 +1055,6 @@ Les dépenses discrétionnaires du MENESR se sont élevées à 1,97 Md€ en 201
 14 Hors prise en compte du versement en 2015 de 158 M€ à la Caisse des dépôts et consignations en charge de l’action « innovation numérique pour l’excellence éducative » du Programme Investissements d’Avenir (PIA), les ressources du programme 214 – Soutien de la politique de l’éducation nationale ayant été majorées en cours d’exercice de 158 M€, par un abondement de 108 M€ en LFR et un rétablissement de crédits de 50 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 41 -->
 
 LFI 2016 d’une enveloppe de 150 M€ pour l’acquisition de manuels scolaires à renouveler suite à la mise en place de la réforme du collège. Les dépenses discrétionnaires relevant du MAAF ont atteint 12,7 M€.
 
@@ -1120,7 +1082,6 @@ La nécessité de placer sous plafond d’emplois les personnels du MENESR et du
 Recommandation n°3 : placer les personnels du MENESR et du MAAF relevant de l’assistance éducative sous plafond d’emplois.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
@@ -1148,7 +1109,6 @@ Les écarts observés entre la LFI et les montants constatés en exécution rés
 Les cinq opérateurs du MENESR rattachés au programme 214 – Soutien de la politique de l’éducation nationale ont perçu des subventions d’un montant de 157,4 M€ en 2016, en diminution de 4,4 M€ par rapport à l’exécution 2015 (-2,7 %).
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 43 -->
 
 Cette diminution des dépenses résulte en premier lieu d’une subvention pour charges de service public du CIEP en recul de 4 M€, suite à un prélèvement de 3,8 M€ sur le fonds de roulement de l’opérateur.
 
@@ -1190,7 +1150,6 @@ Le montant des subventions versées aux opérateurs de l’enseignement scolaire
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La LFI 2016 présente une diminution de 70 ETPT du plafond des opérateurs inscrits au programme 214 par rapport à la LFI 2015. Cette baisse du plafond d’emplois s’explique notamment par l’évolution du schéma d’emplois des opérateurs, en diminution de 46 ETP, selon la répartition suivante :
 
@@ -1218,7 +1177,6 @@ L’exécution constatée en 2016 présente un écart de 261 ETPT par rapport au
 Le CNED présente en 2016 une exécution en emplois supérieure de 18TPT à celle constatée en 2015. L’établissement est en effet parvenu à résorber le niveau de vacance de postes, après un exercice 2015 marqué par des difficultés de recrutement.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 45 -->
 
 ##### 2.5.2 L’application aux principaux opérateurs des dispositifs de maîtrise de la dépense
 
@@ -1237,7 +1195,6 @@ La mission Enseignement scolaire bénéficie des programmes d’investissement d
 Pour accompagner la phase de généralisation du plan numérique pour l’éducation, annoncé en mai 2015, 158 M€ ont été versés en 2015 à la Caisse des Dépôts et Consignations (CDC) en charge de la gestion de l’action « Innovation numérique pour l’excellence éducative » du Programme d’investissements d’avenir (PIA), les ressources 2015 du programme 214 ayant été majorées de 158 M€ par un abondement de 108 M€ en LFR et une atténuation de dépenses de 50 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 En 2016, 82,1 M€ en AE et 60,3 M€ en CP ont été rattachés par voie de fonds de concours 15et 56,5 M€ ouverts via la LFR. La dépense s’est élevée à 116,8 M€ en AE et 90,8 M€ en CP (dont une atténuation de dépense de 82 M€).
 
@@ -1252,7 +1209,6 @@ Les exonérations des indemnités de stage en entreprise versées aux élèves e
 [^15]: 15 FDC « Investissements d'avenir : innovation numérique pour l'excellence éducative » : - n°1-2-440 pour 0,5 M€ en AE et 0,3 M€ en CP sur le programme 139, - n°1-2-441 pour 6,9 M€ en AE et 4,4 M€ en CP sur le programme 140 - n°1-2-442 pour 74,7 M€ en AE et 55,6 M€ en CP sur le programme 214. 16 Le programme d’investissements d’avenir, une démarche exceptionnelle, des dérives à corriger, rapport public thématique, Cour des comptes, décembre 2015.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 47 -->
 
 <!-- tableau id=p047-t194 pages=47 -->
 - **Titre** : Tableau n° 27 : Évolution des dépenses fiscales entre 2014 et 2016
@@ -1270,7 +1226,6 @@ Les exonérations des indemnités de stage en entreprise versées aux élèves e
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -1293,7 +1248,6 @@ Le dispositif utilisé pour financer des dépenses à l’aide des financements 
 Le PAP 2016 présente quatre objectifs stratégiques et décline les priorités issues notamment de la loi du 8 juillet 2013 d’orientation et de programmation pour la refondation pour l’école de la République. Ces objectifs varient néanmoins d’une année sur l’autre (cf. annexe n°3), révélant qu’il n’existe pas d’objectif stable, unifié et global fixé au système éducatif. Un seul des objectifs du PAP 2015 est repris à l’identique dans le PAP 2016 (« Combattre les inégalités tout au long de la scolarité »). Le PAP 2017 comporte 4 objectifs stratégiques, tous nouveaux, quoique relevant de thématiques proches des objectifs des années précédentes.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 49 -->
 
 En dépit d’efforts pour améliorer la présentation du volet consacré à la performance des documents budgétaires, cette forte variabilité des objectifs stratégiques nuit à la lisibilité de la stratégie du système éducatif. Il paraît donc indispensable de veiller à une stabilité des objectifs stratégiques de la mission Enseignement scolaire.
 
@@ -1320,7 +1274,6 @@ Le PAP 2016 retient deux objectifs comme étant « les plus représentatifs » d
 Dans le cadre de la refonte du dispositif de mesure de la performance introduite à compter du PLF 2015, trois des cinq indicateurs représentatifs ne constituent désormais plus des indicateurs relevant d’un programme, mais sont des indicateurs relevant de la mission (dits « ad hoc »). En revanche, deux indicateurs représentatifs demeurent à la fois des indicateurs de mission et de programme. La définition d’indicateurs de mission renforce la transversalité de la démarche de performance.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Nonobstant cet effort, la Cour relève, comme elle l’a fait dans les NEB 2014 et 2015, que la pertinence du choix des indicateurs représentatifs est amoindrie dans la mesure où les objectifs stratégiques eux-mêmes ne sont pas véritablement établis.
 
@@ -1335,7 +1288,6 @@ S’agissant du programme 143 – Enseignement technique agricole, le PAP 2016 c
 [^17]: 17 dont 76 à périmètre identique, le programme provisoire 408 - Internats de la réussite ayant été assorti de six indicateurs. 18 Circulaire BUDB1407075C du 1er avril 2014 relative à la préparation des volets « performance » des projets annuels de performance du PLF 2015 et élaboration des documents de politique transversale (DPT).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 51 -->
 
 <!-- tableau id=p051-t194 pages=51 -->
 - **Titre** : Tableau n° 29 : Récapitulatif du nombre d’objectifs et d’indicateurs
@@ -1362,7 +1314,6 @@ S’agissant du programme 143 – Enseignement technique agricole, l’indicateu
 Recommandation n°5 (MAAF) : afin d’en garantir la représentativité, calculer les indicateurs 2.1 (coût unitaire de formation par élève) et 2.2 (pourcentage de structures pédagogiques comportant 10 élèves et moins) en intégrant les données correspondant à l’ensemble des élèves et des établissements, quel qu’en soit le statut, public comme privé, en adaptant les modalités de calcul et en déclinant l’indicateur par filière de formation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Dans ses réponses, le MENESR indique que « la recommandation de la Cour visant à mettre en place des indicateurs permettant de rendre compte de l’adéquation entre allocation des moyens et performance reste difficilement réalisable ». Le ministère considère que le lien entre les résultats scolaires et les moyens alloués pour les obtenir est « très complexe à établir », et ce pour deux raisons. La première raison invoquée résulte d’un point de vue « territorial », lié à l’attribution des moyens effectuée de manière globalisée par programme aux académies, sans préjudice des choix stratégiques des autorités académiques. La seconde raison invoquée par le ministère résulte d’un point de vue « systémique », lié à « la détermination d’indicateurs d’efficience pour les différents maillons du système éducatif qui supposerait que les dépenses affectées à ces maillons puissent être rapprochées d’indicateurs d’efficacité relatifs à chacun d’eux ». Cette recommandation est reconduite.
 
@@ -1371,7 +1322,6 @@ Recommandation n°6 : restreindre le nombre d’indicateurs des documents budgé
 Ainsi la démarche de performance relative à la mission Enseignement scolaire reste marquée par des insuffisances tenant à un nombre restant trop élevé d’indicateurs, dont la qualité et la documentation présentent par ailleurs des limites, faisant obstacle à un pilotage effectif du système éducatif par la performance.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 53 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1394,7 +1344,6 @@ Recommandation n°5 – reconduction (MAAF) : afin d’en garantir la représent
 Recommandation n°6 – reconduction : restreindre le nombre d’indicateurs des documents budgétaires aux indicateurs pertinents permettant de rendre compte de l’adéquation entre allocation des moyens et performance.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t203 pages=54 -->
 - **Titre** : Annexe n° 1 : Mouvements administratifs en gestion
@@ -1484,7 +1433,6 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t216 pages=56-57 -->
 - **Titre** : Annexe n° 3 : Évolution des objectifs stratégiques de la mission Enseignement scolaire
@@ -1501,4 +1449,3 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 57 -->

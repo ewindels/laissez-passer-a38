@@ -95,7 +95,6 @@ Deux titres représentent une part prépondérante des crédits consommés : les
 Fin 2025, la mission Culture comptait 72 opérateurs, qui ont reçu, toutes dépenses confondues, 1,468 Md€ (en CP) en exécution, soit 38 % du total des crédits budgétaires de la mission, constituant un enjeu important en termes de maîtrise de la dépense.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La question du modèle économique durable des opérateurs, déjà confrontés aux conséquences de la crise sanitaire et des effets de l’inflation, demeure posée.
 
@@ -150,7 +149,6 @@ Outre les crédits budgétaires, la mission a bénéficié de dépenses fiscales
 L’exécution 2025 porte sur des montants légèrement moins élevés qu’en loi de finances initiale 2025 : 3 867,55 M€ en CP au lieu de 3 918 M€ votés, soit une baisse de 50 M€ (1,3 %) en gestion. Elle est quasiment équivalente aux exécutions des exercices 2024 (3,864 Md€) et 2023 (3,866 Md€).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Fin 2025, la mission comptait 72 opérateurs, qui ont reçu au total 1,120 Md€ (en CP) en exécution, au titre des subventions pour charge de service publique, soit 28,6 % du total des crédits budgétaires de la mission. En ajoutant le budget d’intervention (33,9 % des crédits exécutés), ces crédits constituent au total 62,5 % du budget général du ministère ce qui représente un enjeu majeur en termes de maîtrise de la dépense. Le taux d’exécution des crédits 2025 de la mission est de 97 % des AE et 98% des CP.
 
@@ -238,7 +236,6 @@ La circulaire du 30 décembre 20244 a fixé un cadre très strict de gestion pou
 [^1]: 1 Circulaire interministérielle relative à la mise en œuvre du décret de services votés à compter du 1er janvier 2025 : mise en place d’une régulation budgétaire renforcée et d’une réserve républicaine. 2 Circulaire relative à la gestion budgétaire de l’État et des organismes publics nationaux. 3 Arrêté du 30 décembre 2024 relatif à la gestion budgétaire pendant la période de mise en œuvre de la loi n° 2024-1188 du 20 décembre 2024 spéciale prévue par l'article 45 de la loi organique du 1er août 2001 relative aux lois de finances 4 Circulaire relative à la gestion budgétaire de l’État et des organismes publics nationaux et opérateurs financés par l’État
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le ministère relève que les consignes et doctrines du CBCM et des CBR n’étaient pas toujours harmonisées, conduisant à des divergences d’appréciation et potentiellement à des inégalités de traitement pour des situations comparables entre les DRAC et compliquant d’autant le rôle du RFFIM comme la compréhension du cadre. Les services du RFFIM se sont donc attachés tout au long de la période à cadrer l’exercice à travers l’organisation régulière de réunions rassemblant les directeurs administratifs et financiers des opérateurs du ministère et des tutelles, des responsables de programmes ainsi que des responsables des services financiers des DRAC. Ils se sont attachés également à recenser les dépenses faisant l’objet d’interprétations diverses. Ils sont parvenus à obtenir une interprétation commune entre tous les acteurs centraux et le réseau des CBR. Des réunions régulières ont eu lieu avec le CBCM.
 
@@ -251,7 +248,6 @@ La définition, jugée restrictive par le ministère, des dépenses d’interven
 Le programme 131 – Création a reçu un avis défavorable du CBCM le 17 février 2025. Le contrôle a observé que les prévisions de dépenses en services votées, soumises par le RPROG au titre du BOP central, semblaient respecter les critères des services votés. En revanche, le contrôle a estimé que la partie des prévisions présentées par le RPROG s’agissant des dépenses d’intervention (titre 6), prévues pour les BOP déconcentrés, qui ne devaient figurer en prévision que dans la mesure où elles pouvaient déroger à la stricte application des critères de services votés, n’avaient pas été définies dans leur montant, avec l’assurance raisonnable qu’elles remplissaient effectivement les conditions le leur permettant.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 15 -->
 
 Le programme 175 – Patrimoines a reçu le 10 février 2025 un avis favorable, sous réserve, justifié par le maintien par le RPROG de prévisions au titre des diagnostics d’archéologie préventive dans les DRAC. Le CBCM considérait ces dépenses comme non obligatoires et non automatiques au titre du code du patrimoine et par conséquent non éligibles aux services votés.
 
@@ -280,7 +276,6 @@ La consommation des programmes de la mission pour la période des services voté
 La programmation s’établissait au mois le mois sur le premier trimestre, ce qui explique les dépassements de consommation par rapport à la programmation.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### II - La programmation initiale
 
@@ -322,7 +317,6 @@ Comme les années précédentes, la préparation du projet de loi de finances (P
 Chacune de ces étapes est précédée de phases de concertation internes au ministère, associant le responsable de la fonction financière ministérielle (RFFIM), les responsables de programmes (RPROG) et le cabinet de la ministre. Il convient de noter à cet égard que la procédure d’élaboration du budget, pilotée par les services du RFFIM, est conduite sur l’ensemble du périmètre ministériel, incluant les programmes des missions Culture et Médias, livre et industries culturelles.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 17 -->
 
 La lettre-plafond adressée à la ministre de la culture par le Premier ministre le 24 août 2024 soulignait un niveau de budget 2025 stabilisé par rapport à la LFI 2024 avec une prise en compte des évolutions tendancielles relatives aux dépenses de personnel et aux dispositifs de guichets ouverts.
 
@@ -357,7 +351,6 @@ Les crédits ouverts en LFI 2024 peuvent néanmoins difficilement servir de réf
 Cette exécution, ramenée aux crédits ouverts après annulation, a fait l’objet d’une discussion dans le cadre de la conférence technique pour le PLF 2025. Cependant, le ministère, estimant avoir déjà contribué à l’effort sur les finances publiques, ne souhaitait pas opérer d’ajustements dans le cadre de la construction du PLF 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La part des crédits de paiement de la LFI 2025 ayant servi à honorer des engagements antérieurs à 2025 est en cours de stabilisation et ne sera arrêtée qu’au moment de la rédaction du rapport annuel de performance (RAP) pour 2025 au printemps 2026.
 
@@ -386,7 +379,6 @@ Dans le cadre du débat parlementaire du PLF 2025, les crédits des programmes d
 - II-2142 : Rénovation du patrimoine : répartition de 15 M€ en AE et CP entre les programmes 361 et 131 ;
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 19 -->
 
 - II-30 : Diminution du Pass Culture : – 20 M€ en AE et CP.
 
@@ -430,7 +422,6 @@ Deux mouvements réglementaires ont notamment été opérés entre les missions 
 [^5]: 5 *Programme 180 Presse et médias, Programme 334 Livre et industries culturelles.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - du programme 361 vers le programme 175 à hauteur de 8 M€ en AE au titre des dépenses d’investissements indispensables notamment pour le musée du Louvre et le château de Chambord.
 
@@ -451,7 +442,6 @@ En 2026, des modifications sont prévues sur les programmes 224 et 361. Pour le 
 [^6]: 6 UO DGCA (0224-CSCC-C201), UO PAT (0224-CSCC-C101) et UO Atelier numérique (0224-CSCC-ANUM) 7 UO Nouvelle Calédonie, UO Polynésie française, UO La Réunion. 8SDPVC (0361-CTAC-C702) devient « UO SDCT (Hors DT) ; UO SDFR (0361-CTAC-C703), « UO SDPTEVER » et UO DPT TERRITOIRES (0361-CTAC-C704), « UO DT ». 9 UO SDESRAP (0361-CTAC-C705) et UO SDESESRCA (0361-CTAC-C706).
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 21 -->
 
 Enfin, en amont de la clôture définitive du programme 363 « compétitivité – plan de relance » prévue au PLF 2026, le RPROG a procédé en LFI 2025 à une rationalisation de la cartographie bienvenue des UO rattachés au BOP CMCC (action 5). Plus de quatre-vingt UO ont ainsi été supprimées après vérification que l’ensemble des opérations étaient bien soldées et que les UO ne portaient plus de restes à payer.
 
@@ -472,7 +462,6 @@ Le CBCM considérait que la programmation proposée par le ministère n’était
 Enfin, le CBCM sollicitait, pour le 15 juin 2025 et en vue de premier compte-rendu de gestion (CRG) 2025, une mise à jour de ce document, fondée sur l’exécution au 31 mai 2025. Dans les comptes-rendus des CRG 1 (20 juin 2025) et CRG 2 (23 septembre), le CBCM constatait la non-soutenabilité de la prévision d’exécution du titre 2.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 2 - Les avis du CBCM sur les programmes
 
@@ -487,7 +476,6 @@ L’avis concernant le programme 224 (hors titre 2) – Soutien aux politiques d
 L’avis concernant le programme 361 – Transmission des savoirs et démocratisation de la culture, rendu le 26 mars 2025, a été favorable avec réserves en raison des incertitudes sur la programmation des dépenses de guichet relative au Pass Culture et aux bourses. Le contrôle a observé que la réserve de précaution ne pouvait pas couvrir les dépenses de guichet telles que le Pass Culture ou les bourses sauf si le CNOUS, pour les bourses, et la SAS Pass Culture pouvaient se passer des versements effectués par le RBOP en compensation de dépenses prévisibles, par exemple en raison de trésorerie suffisante. Sur ce dernier point, le contrôle souligne que ce n’est pas le cas pour la SAS Pass Culture selon les informations fournies par le RPROG qui prévoyait une impasse budgétaire dès juillet 2025. Enfin, par mesure de prudence, conformément aux consignes gouvernementales, le contrôle a invité le RPOG à ne pas déléguer la totalité des crédits aux DRAC en début de gestion.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 23 -->
 
 ### III - La gestion des crédits et sa régularité
 
@@ -512,7 +500,6 @@ Les annulations en cours de gestion se sont élevées à un montant total de –
 Les reports de crédits de 2024 sur 2025 sont encore importants pour la sixième année consécutive et s’établissent à 126,4 M€ en AE et 82,5 M€ en CP (contre respectivement 157,6 M€ en AE et 118,2 M€ en CP en 2024). La grande majorité de ces reports est de droit (fonds de concours (FDC) et d’autorisations d’engagement affectées mais non engagées
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 (AENE)) et représentent 90 % des AE et 99 % des CP. Ils concernent pour l’essentiel le programme 175 (121,6 M€ en AE et 81,4 M€ en CP) et sont ventilés comme suit :
 
@@ -537,7 +524,6 @@ Les attributions de produits sont d’un niveau modeste et s’élèvent à 2,26
 Conformément à la circulaire DF-1BE-24-0065 du 22 novembre 2024 (NOR BCPC2430981C), le taux de mise en réserve des crédits hors titre 2 a été fixé à 5,5 % et 0,5 % pour les crédits de masse salariale de l’état et de ses opérateurs en 2025, comme en 2024. Aucune catégorie de dépenses n’a été dispensée de gel.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 25 -->
 
 Le maintien d’un taux de gel de la réserve de précaution a ralenti les capacités de programmation des programmes de la mission Culture. Les annulations et surgel intervenus en avril et en septembre ont encore complexifié la gestion et la nécessité pour les RPROG de revoir leurs programmations. La loi de finances de fin de gestion, qui permet la levée de la réserve de précaution, est intervenue tardivement, induisant une concentration des actes sur les deux derniers mois de l’année.
 
@@ -566,7 +552,6 @@ Au titre de l’année 2025, la réserve de précaution initiale du programme 17
 Au titre de l’année 2025, la réserve de précaution initiale du programme 361 s’élevait à 36,8 M€ en AE et 34 M€ en CP. Compte tenu des tensions sur le versement des subventions pour la gestion du Pass Culture et malgré les alertes émises, dès la programmation initiale par le CBCM, relatives aux besoins de trésorerie, la loi de finances de fin de gestion a procédé au dégel de 6 M€ en AE et 21 M€ en CP afin de permettre à la SAS Pass Culture de rembourser les offreurs culturels et à l’annulation de 30,8 M€ en AE et 13 M€ en CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Au titre de l’année 2025, la réserve de précaution initiale du programme 224 s’élève à 9,5 M€ en AE et 9,3 M€ en CP et se décompose de la manière suivante : 3,8 M€ en AE=CP (dont 1 M€ de contributions au CAS « pensions ») de réserve de crédits de titre 2 ; 5,7 M€ en AE et 5,5 M€ en CP de réserve de précaution hors dépenses de personnel. Dans le cadre du décret d’annulation du 25 avril 2025, il a été procédé à l’annulation de l’intégralité de la réserve de précaution hors titre 2. Une mesure de régulation budgétaire est intervenue en septembre 2025 à hauteur de 9 M€ en AE et 7,8 M€ en CP dont 6,3 M€ en AE et en CP sur le titre 2. La loi de finances de fin de gestion du 8 décembre 2025 a procédé à l’annulation de 3,4 M€ en AE et 1,5 M€ en CP en hors-titre 2. L’intégralité de la réserve de précaution a été levée afin de permettre la pré-liquidation de la paie de décembre.
 
@@ -583,7 +568,6 @@ Les contrôles réalisés a posteriori n’ont pas révélé d’anomalies par r
 La période des services votés a été limitée à six semaines, ce qui est relativement bref, et n’a pas influencé les calendriers habituels de versements. Le CBCM constate un véritable effet de rattrapage avec un niveau d’engagement et de consommation de crédits plus élevé qu’en
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 27 -->
 
 \2024. Du point du vue du CBCM, la période de services votés a consolidé les relations avec les services du ministère et recentré la préoccupation de gestion maîtrisée des dépenses. Le dialogue continu a été poursuivi avec le service des affaires financières et immobilières, à travers des réunions hebdomadaires pour aborder les questions pratiques et examiner les FAQ de la DB. Cette expérience de pilotage rigoureux a pris beaucoup de temps aux équipes, au début de l’année 2025, mais a permis de maîtriser efficacement l'atterrissage budgétaire après l'adoption de la LFI 2025. Des décrets d’annulation et des gels de crédits ont été mis en œuvre au printemps 2025. Moins de crédits ont été délégués en DRAC, et le CBCM a également constaté moins de remontées de crédits non engagés en fin d’année. Le point d’étape organisé à l’automne 2025 pour identifier les dépenses effectives n’a pas révélé de demandes de dérogations pour des versements exceptionnels au-delà des délais prévus, ce qui, pour les équipes du CBCM, est le signe d’un bon ajustement en amont.
 
@@ -604,7 +588,6 @@ Le dialogue avec le CBCM s’est poursuivi en 2025 sur le contrôle interne budg
 - association du département comptable ministériel (DCM) et du DCB pour valider les principales étapes de construction de ce document : validation du modèle de départ, présentation des adaptations effectuées par le bureau de la qualité comptable (BDC) sur le volet contrôle interne comptable (CIC), et par le département des affaires budgétaires et de la synthèse (DABS) pour le volet contrôle interne budgétaire (CIB), présentation du document après relecture par les directions générales ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - mise à jour de la cartographie des risques financiers en se référant à cette nouvelle cartographie des processus financiers, et échanges avec le CBCM sur cette nouvelle cartographie. Il a été décidé, juste en amont du CMR de 2025, de consolider en 2026 le niveau ministériel de la cartographie, avec des risques transverses, et de mieux décliner ces risques transverses au niveau local. En effet, il subsiste quelques interférences entre les deux niveaux de documents. Ce travail sera une priorité pour 2026 et permettra de disposer de cartographies plus opérationnelles et plus lisibles. Le CBCM sera associé aux échanges entre les référents CIF locaux et la MCIMR pour parvenir à cet objectif.
 
@@ -627,7 +610,6 @@ La MCIMR s’est engagée dans des échanges avec la DGFIP dans la perspective d
 Une réunion s’est tenue avant le CMR avec le CBCM afin de réaliser un point sur l’atteinte des objectifs de CIF de 2025. La cartographie des processus financiers a bien été réalisée, et il reste à consolider la cartographie des risques financiers au niveau ministériel, et à mieux la décliner au niveau local. Ces priorités ont été présentées au CMR de novembre 2025, auquel le CBCM et le DCB étaient conviés. Par ailleurs, le CBCM est intervenu à plusieurs reprises lors du CMR pour soutenir la démarche de CIF, insister sur l’importance de la consolidation des outils ainsi que sur la nécessité d’asseoir la démarche au niveau de tous les agents dans le cadre de la réforme de la responsabilité des gestionnaires publics (RGP).
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 29 -->
 
 D’une manière générale, la mission du contrôle interne indique se tenir à la disposition du CBCM pour toute question et demande de documents. Des envois spontanés sont réalisés régulièrement, tels que le bilan des enquêtes annuelles pour les DRAC et les opérateurs, les feuilles de route de l’administration centrale, des DRAC et des opérateurs, ou tout autre sujet, notamment de dimension stratégique.
 
@@ -640,7 +622,6 @@ Le ministère souligne les bonnes relations et les échanges fluides mis en plac
 Le CBCM note pour sa part une bonne articulation des outils de comptabilité générale et de comptabilité budgétaire. Les deux systèmes reposent sur une nomenclature budgétaire et comptable commune et la saisie unique dans Chorus. La comptabilité générale contribue à améliorer la transparence de l’action publique, en complétant les données issues de la comptabilité budgétaire. Chorus, le système d’information financier de l’État, permet de lier comptabilité générale et comptabilité budgétaire. Le passage du résultat budgétaire au résultat comptable s’effectue par la prise en compte de quatre catégories d’opérations comptables, sans impact budgétaire (charges à payer, rétablissements de crédits, dotations aux amortissements et aux provisions et opérations d’ordre constatées à l’occasion de la réception de travaux subventionnés).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### IV - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -701,7 +682,6 @@ Source : Chorus, retraitement Cour des comptes
 Les dépenses exécutées de la mission Culture ont progressé de 22 % en AE et de 22 % en CP depuis 2020 confirmant la tendance à l’augmentation du budget de la mission après les années de diminution du début de la décennie 2010.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 31 -->
 
 ###### 1 - Les crédits disponibles
 
@@ -740,7 +720,6 @@ Le total des rétablissements de crédits du programme 131 comprend un versement
 [^10]: 10 Les rétablissements de crédits ne donnent lieu à aucun acte réglementaire ou disposition législative, mais, annulant une dépense, ils ont pour conséquence d’augmenter le solde restant disponible de chaque programme sans effet sur le montant des crédits disponibles le. Le recours aux rétablissements de crédits est une procédure en gestion permettant de pallier les aléas de gestion. Il fluctue en fonction des potentielles difficultés rencontrées au cours de l’année.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 AE et en CP. Le programme 224 a bénéficié d’un rétablissement de crédits sur le titre 2 à hauteur de 4 M€ pour le remboursement de personnels mis à disposition.
 
@@ -773,7 +752,6 @@ Aucune économie durable ne peut être attribuée à ce régime, les besoins aya
 Cependant, le ministère indique que la période des services votés 2025 entraîne des conséquences sur le début de la gestion 2026. En effet, en 2025 un certain nombre de structures privées (compagnies, associations etc.) ont dû mobiliser plus fortement leur trésorerie ou le recours à des emprunts bancaires conduisant à dégrader leur situation financière sur le début d’exercice 2026. Les financements nécessaires à la poursuite des missions de service public assurées par le ministère et ses opérateurs et services à compétence nationale ont été maintenus durant cette période.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 33 -->
 
 Pendant cette période, le ministère explique avoir porté une attention particulière aux recrutements. Ces derniers ont fortement ralenti afin de garantir un schéma d’emplois neutre sur le premier trimestre. Ainsi, aucune création nette d’emplois et aucune mesure de repyramidage n’ont été autorisées. À titre exceptionnel, des créations de postes ont pu être acceptées si ces dernières ont été gagées par un départ non remplacé. Le ralentissement des recrutements n’est effectivement visible qu’à compter du mois de février car les recrutements du mois de janvier sont actés en novembre et décembre de l’année antérieure.
 
@@ -811,7 +789,6 @@ Source : ministère de la culture, retraitement Cour des comptes
 Deux titres représentent une part prépondérante des crédits consommés, les dépenses de fonctionnement (Titre 3), dont les subventions pour charge de service public des opérateurs du ministère, et les dépenses d’intervention (Titre 6) qui, entre 2019 et 2025, ont augmenté respectivement de + 32,5 % et + 41,3 %.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’évolution des dépenses d’investissement (+ 206,7 % depuis 2019) et des dépenses d’opérations financières (– 96,1 % depuis 2019) résulte de la transformation de la catégorie 72 « dotations en fonds propres des opérateurs » en catégorie 53 « subventions pour charges d’investissement » prévue par la loi organique n° 2021-1836 du 21 décembre 2021 de modernisation de la gestion des finances publiques.
 
@@ -865,7 +842,6 @@ Les dépenses de personnel (Titre 2) ne représentent que 19,3 % des CP de la mi
 Pour mémoire, les dépenses du titre 2 des missions Culture et Médias, livres et industries culturelles sont portées en totalité par le seul programme 224. Cette situation porte atteinte au respect du principe de spécialité budgétaire.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : Tableau n° 8 :  dépenses de personnel (Titre 2) de la mission Culture en CP, en M€
@@ -905,7 +881,6 @@ Indépendamment, des délégations de gestion, d’autres transferts d’emplois
 Valéry Giscard d'Estaing (EPMOO) ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 - 1 ETPT est transféré vers le programme 175, au titre de la poursuite du transfert des agents (hors élèves) mis à disposition de la Cité de l’architecture et du patrimoine.
 
@@ -954,15 +929,12 @@ Le plafond d’emplois ministériel11 autorisé en LFI 2025 était de 9 157 ETPT
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 37 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 [^11]: 11 Ces données brutes sont issues de l’infocentre Chorus et seront retraitées à la marge pour prendre en compte les anomalies de décomptes d’ETPT en lien avec la réforme de la rémunération des agents en congé longue maladie (CLM) et en congé grave maladie (CGM).
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 37 -->
 
 Source : ministère de la culture, données brutes Chorus, février 2026 mise à jour RAP 2025, avril 2026
 
@@ -993,7 +965,6 @@ Du point de vue du suivi des emplois, les outils suivants sont utilisés par le 
 - en ce qui concerne les emplois rémunérés sur titre 3, le ministère dispose des données fournies par les opérateurs dans le cadre du vote des budgets et compte financier (budget initial/budget rectificatif ; tableau 1 de la liasse budgétaire). Un suivi renforcé est également développé dans le cadre de la remontée d’informations par le biais des documents prévisionnels de gestion des emplois et des crédits de personnel (DPGECP) qui doivent être transmis par chaque opérateur aux services de contrôle et aux ministères de tutelle. Ces données sont consolidées au sein d’une base de données gérée par le secrétariat général du ministère.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Depuis plusieurs années, la Cour rappelle qu’il est indispensable que le ministère puisse connaître précisément et régulièrement en cours d’année l’exécution des plafonds d’emplois de ses opérateurs. Or, comme les années précédentes, il n’est pas possible à la Cour d’apprécier le respect du plafond d’emplois des opérateurs en février, le ministère affirmant ne pas être en mesure de connaitre cette information à cette époque de l’année.
 
@@ -1027,7 +998,6 @@ L’exercice 2025 a été marqué par plusieurs mesures ayant une incidence en m
 En 2025, le solde des transferts en LFI 2025 est de – 2 ETPT permettant le transfert de deux agents vers les écoles d’art.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 39 -->
 
 De plus, en application de la circulaire du 22 décembre 2021 relative à la mise en œuvre de la possibilité de redéploiement de 3 % des effectifs relevant de l’administration territoriale de l’État, le plafond d’emplois a été ajusté de – 2 ETPT en amendement à la LFI 2025 impactant ainsi le plafond d’emplois des DRAC.
 
@@ -1056,7 +1026,6 @@ La Cour réitère sa préoccupation à l’égard de cette perte d’attractivit
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Source : ministère de la culture, février 2026
 
@@ -1083,7 +1052,6 @@ Le rythme d’exécution des dépenses de masse salariale sur l’année 2025 es
 En 2025, des mesures de freinage des dépenses de personnel ont été prises en seconde partie d’année. D’une part, la mesure de surgel de 6,3 M€ sur le hors CAS, intervenue en septembre 2025, a contraint le ministère à ne pas mettre en œuvre l’ensemble des mesures catégorielles, en particulier la réforme du cadre de gestion des agents contractuels (hors enseignants). D’autre part, une attention particulière a été portée sur le respect du schéma d’emplois. Ces mesures ont conduit à un solde excédentaire de 7,3 M€ sur le hors CAS pensions permettant de financer la sous-budgétisation du CAS pensions (– 6,2 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 41 -->
 
 Le ministère de la culture utilise pour la programmation pluriannuelle des dépenses de personnels l’outil mis à disposition par la direction du budget (outil 2BPSS). Néanmoins compte tenu de ses spécificités, avec 22 % d’agents contractuels, il a été nécessaire de l’adapter et d’utiliser des outils ad hoc propres au ministère pour notamment le calcul du glissement vieillesse technicité, le schéma d’emplois et les prévisions d’exécution de l’année N. La programmation prend en partie l’écart des coûts moyens salariaux entre les agents fonctionnaires et les agents contractuels car la prévision des dépenses en masse salariale en année N est construite à partir d’un socle d’exécution constatée.
 
@@ -1114,7 +1082,6 @@ La variation sur le débasage des dépenses non reconductibles, principalement l
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Source : ministère de la culture, février 2026
 
@@ -1135,7 +1102,6 @@ Les mesures catégorielles au bénéfice des agents titulaires ont concerné les
 - des enseignants-chercheurs des écoles nationales supérieures d’architecture avec la montée en charge du régime indiciaire et indemnitaire (RIPEC),
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 43 -->
 
 - des attachés d’administration du ministère. Pour rattraper les écarts indemnitaires avec les autres ministères et à la suite du décrochage lié à la revalorisation indemnitaire des corps de catégorie A+ mise en œuvre en 2023, les attachés d’administration ont bénéficié de remontées de socles, puis d’une mesure de rééchelonnement complémentaire pour éviter le tassement des IFSE.
 
@@ -1162,7 +1128,6 @@ Les dépenses au titre du CAS Pensions ont été nettement supérieures à la pr
 Les dépenses de catégorie 31 correspondent à toutes les dépenses de fonctionnement autres que les dépenses de personnel. Celles de catégorie 32 correspondent aux subventions pour charges de service public destinées aux opérateurs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : Tableau n° 15 : évolution des dépenses de fonctionnement (Titre 3) (CP, M€)
@@ -1185,7 +1150,6 @@ Le calibrage du niveau de SCSP a fait l’objet de discussion, pendant toute la 
 Cette méthodologie n’a pas évolué par rapport à l’année précédente.
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 45 -->
 
 ###### Tableau n° 16 : sur-exécution des crédits de fonctionnement ministériels (catégorie 31)
 
@@ -1236,7 +1200,6 @@ Les dépenses de guichet représentent, en exécution, 28 % des dépenses du tit
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les dépenses d’intervention du programme 131 – Créations comprennent les subventions allouées aux labels et réseaux, aux artistes, ainsi qu’aux compagnies dans les services déconcentrés principalement ; les subventions d’investissement pour les travaux des labels et réseaux en co-financement des collectivités territoriales et les dépenses de guichet (Acoss et FONPEPS) versées en administration centrale.
 
@@ -1253,7 +1216,6 @@ Depuis la création, en 2020, du programme 361, les périmètres des dépenses d
 Les dépenses d’intervention du programme 224 – Soutien aux politiques du ministère de la Culture ont connu, depuis 2020, une augmentation annuelle des crédits qui leur sont consacrés à l’exception de 2022 où une légère baisse est observée en AE et de 2025 qui présente une baisse de – 6 % de ces dépenses en AE et en CP. Elles comprennent les subventions de fonctionnement versées aux structures participant au rayonnement culturel de la France à l’international et à l’accueil des artistes menacés ou en exil ; les subventions pour les projets de recherche notamment dans le cadre de ses travaux de statistiques ; l’appui à des actions en faveur de la transition écologique et la lutte contre les discriminations.
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 47 -->
 
 L’essentiel des dépenses d’intervention du programme 224 sont réalisées au titre de l’action 6 « Action culturelle internationale ». Sur la période 2020-2025, le programme 224-6 a bénéficié d’un certain nombre de mesures nouvelles. En LFI 2023, le programme 224-6 a bénéficié d’un renforcement des crédits pour pérenniser le soutien et l’accueil des artistes, journalistes et professionnels de la culture en exil (+ 700 000 €). En LFI 2024, le programme 224-6 a bénéficié d’un renforcement des crédits pour mettre en œuvre l’agenda transformationnel avec l’Afrique, accompagner la projection internationale des opérateurs du ministère dans l’ensemble des champs culturels et conforter le soutien et l’accueil des artistes, journalistes et professionnels de la culture, contraints de fuir leur pays (+ 1,9 M€). En LFI 2025, le programme 224-6 a bénéficié d’une mesure nouvelle pour soutenir la montée en puissance de la MansA – Maison des mondes africains (+ 1,6 M €).
 
@@ -1270,7 +1232,6 @@ En 2025, les investissements conduits par le ministère et ses opérateurs sont 
 L’investissement demeure toutefois sous-exécuté de de 144,36 M€ en AE et de 35,29 M€ en CP et il en résulte un montant d’AENE reportées de 2025 sur 2026 de 48,92 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Cette sous-exécution des dépenses relevant des opérations d’investissement, immobilier et hors immobilier, en titre 5 est le corollaire de la sur-exécution des dépenses du titre 3 (point 1.2.4.3). Les programmes budgétisent une enveloppe pour les dépenses d’investissements (titre 5) puis réalisent une fongibilité entre les titres pour payer les opérations liées à ces projets notamment pour la réalisation d’études et pour l’entretien du parc immobilier.
 
@@ -1310,7 +1271,6 @@ Programme ;
 Programme ;
 
 <!-- p. 49 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 49 49 -->
 
 - 24/09/2025 : BNF, Construction du pôle de conservation à Amiens, stade : Avant-projet définitif ;
 
@@ -1347,7 +1307,6 @@ La capacité à réaliser ce programme de grands travaux dans les années à ven
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Source : ministère de la culture, février 2026
 
@@ -1360,7 +1319,6 @@ Pour les autres chantiers, le ministère apporte des précisions s’agissant de
 2 consiste en des travaux de mise en sécurité du château et des chantiers de modernisation technique. Il est financé en grande majorité par le ministère, et est soutenable. Un travail d’optimisation énergétique a été réalisé par la maîtrise d’ouvrage et la maîtrise d’œuvre sur l’opération du corps central Nord : dans le cadre de l’appel à projet, transition écologique, du programme 348, ces travaux sont financés à hauteur de 9,5 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 51 51 -->
 
 - Pour le château de Fontainebleau (EPCF), la phase 2 consistait en des travaux de mise en sécurité, de réparations urgentes des ouvrages hydrauliques et de restauration des toitures. Cette phase touche à sa fin et a été financée. La phase 3 est en cours de définition avec l'Établissement public du château de Fontainebleau. Une première réunion technique a permis d'identifier 23 opérations (dont 15 sous maitrise d’ouvrage de l’EPCF) pour un montant total de 67,39 M€ (dont 30,59 M€ sous maitrise d’ouvrage de l’EPCF), qui doit être ramené par priorisation à un coût d'objectif de 65 M€.
 
@@ -1387,7 +1345,6 @@ Pompidou depuis octobre 2025. Les équipes du CNAC-GP et de la BPI sont déplac�
 - Le projet de travaux de réhabilitation du Palais des Études sur le site de Paris Malaquais (ENSBA et ENSA) fait l’objet d'un suivi renforcé par la tutelle, notamment par le biais d'un COPIL ad hoc chargé du suivi des schémas directeurs technique, patrimonial et fonctionnel du site et d'un schéma pluriannuel de stratégie immobilière (SPSI) commun aux deux établissements, ainsi que de l'identification des travaux les plus urgents.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La direction du budget souligne que certaines opérations ne figurent pas dans le tableau élaboré par le ministère de la culture. Il faudrait en effet y faire également figurer les opérations suivantes  :
 
@@ -1420,7 +1377,6 @@ Le montant des charges à payer en fin d’exercice s’obtient par une restitut
 Fin 2025, il est de 12,02 M€ et sensiblement identique à celui de fin 2024.
 
 <!-- p. 53 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 53 53 -->
 
 <!-- tableau id=p053-t136 pages=53 -->
 - **Titre** : Tableau n° 21 : charges à payer en fin d’exercice de 2017 à 2025 (en M€)
@@ -1467,7 +1423,6 @@ En 2025, le volume des restes à payer de la mission s’explique plus précisé
 - pour les dépenses d’investissement, par la poursuite de certains projets d’investissement pluriannuels menés par le ministère comme les restaurations d’immeubles appartenant à l'État, le chantier du CNAC-GP ou encore le projet d’extension des Archives nationales de Pierrefitte ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 - pour les dépenses de fonctionnement, par les restes à payer afférents aux services à compétence nationale (SCN), à la subvention de l’INP ainsi qu’au marché d’entreposage et de gardiennage des œuvres d’art des musées nationaux ;
 
@@ -1486,7 +1441,6 @@ Le taux d’exécution des crédits 2025 de la mission Culture est proche de 97 
 Toutefois, il peut déjà être évoqué sur le programme 175 le report de droit commun au titre du Musée mémorial du Terrorisme (12,2 M€ en AE et 0,7 M€ en CP).
 
 <!-- p. 55 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 55 55 -->
 
 <!-- tableau id=p055-t136 pages=55 -->
 - **Titre** : Tableau n° 23 :  exécution de la mission Culture en 2025 (en M€)
@@ -1526,7 +1480,6 @@ Pour le PLF 2025, l’évolution tendancielle des crédits de la mission Culture
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Cette variation concernait deux programmes :
 
@@ -1545,7 +1498,6 @@ La commission mixte paritaire réunie le vendredi 19 décembre 2025, n’est pas
 Ainsi, le décret n° 2025-1397 du 29 décembre 2025 portant répartition des crédits relatifs aux services votés pour 2026, pris en application de la loi spéciale, prévoit une programmation identique à la LFI 2025. L’ouverture de la gestion 2026 se fait sous le régime des services votés, pour la deuxième année consécutive et dans un contexte de forte incertitude sur la gestion 2026.
 
 <!-- p. 57 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 57 57 -->
 
 <!-- tableau id=p057-t136 pages=57 -->
 - **Titre** : Tableau n° 25 :  crédits ouverts par décret n° 2025-1397 – Mission Culture (en M€)
@@ -1582,7 +1534,6 @@ La loi de finances initiale 2026, adoptée le 2 février 2026 par l’Assemblée
 Comme les années précédentes, le Rapport sur l’impact environnemental du budget de l’État annexé au PLF 2026 estime que la mission Culture a un impact sur l’environnement quasi intégralement neutre. Seule la réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) est cotée favorablement sur les axes « Atténuation climat » et « Adaptation climat » (nouveau dispositif « Malraux » - part rénovation énergétique 23 %). En effet, cette dépense fiscale (10,1 M€ en LFI 2025), qui constitue un levier notamment de lutte contre l’habitat indigne, en incitant à l'amélioration, l'entretien, et la réparation d’immeubles bâtis, et notamment d’habitats anciens dégradés, contribue à améliorer le bilan énergétique des sites et bâtiments rénovés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le ministère de la culture rappelle que la cotation du Rapport sur l’impact environnemental du budget de l’État (« Budget vert ») est à l’initiative de la direction du budget. Les cotations sont effectuées à la « brique » budgétaire, instrument ne correspondant pas à la nomenclature budgétaire du ministère de la culture et qui agrège notamment des lignes issues d’actions différentes. Ce choix méthodologique permet uniquement au ministère de faire des ajustements à la marge sur la cotation des briques, sans rentrer finement dans le détail des enveloppes qui, au sein des actions, contribuent à la transition écologique. La direction du budget rappelle que ces cotations sont définies dans le cadre d’un groupe de travail associant la direction du budget, la direction générale du trésor, la direction de la législation fiscale et le commissariat général au développement durable, que les fiches missions sont soumises à la relecture des ministères et qu’en cohérence avec le caractère évolutif du budget vert. Certaines cotations peuvent évoluer si de nouvelle informations sur la composition même de la dépense sont disponibles, en particulier à partir de contributions des ministères.
 
@@ -1603,7 +1554,6 @@ Les rénovations financées par le ministère de la culture intègrent désormai
 Les baux locatifs sont également soumis à des clauses « socles » qui visent l’amélioration de la performance énergétique du patrimoine pris à bail par l’État au vu des nouvelles orientations gouvernementales (Plan Climat), et qui exigent donc de la part des bailleurs de prévoir des travaux d’accompagnement pour améliorer l’étiquette énergétique de leurs locaux.
 
 <!-- p. 59 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 59 59 -->
 
 En outre, le ministère de la culture a mis en place en 2024 son Comité énergie ministériel (CEM) qui a pour vocation de définir, partager et harmoniser les démarches et réflexions en matière de performance énergétique des bâtiments de la Culture. Cette instance stratégique regroupant l’ensemble des référents énergie du ministère permet ainsi de diffuser les évolutions de doctrines et les pratiques « métiers » associées, notamment les démarches énergétiques dans les bâtis anciens et les monuments historiques.
 
@@ -1618,7 +1568,6 @@ Le nombre d’établissement intégrant des indicateurs liés à la transition �
 [^12]: 12 Ce travail a été réalisé en prenant en compte le périmètre des opérateurs et établissements assimilés du ministère de la Culture, hors écoles nationales supérieures d’architectures.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : Tableau n° 27 : proportion d‘établissements publics ayant un COP intégrant au moins un indicateur de transition écologique
@@ -1658,7 +1607,6 @@ De manière structurelle, il apparaît qu’un faible nombre d’indicateurs con
 - la fréquentation des institutions patrimoniales et architecturales (programme 175) : 531,8 M€ de crédits associés (soit 13,57 % des crédits de la mission) ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 - la part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle (programme 361) : 252,87 M€ associés (soit 6,45 %) ;
 
@@ -1734,7 +1682,6 @@ En décembre 2025, les amendements parlementaires adoptés par le Sénat au cour
 175 – Patrimoines pour les monuments historiques et le patrimoine monumental, + 5 M€ pour le patrimoine historique juif. En revanche, une baisse de – 105 M€ pour le programme
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 224 – Soutien aux politiques publiques du ministère de la culture, en raison de l’absence de levée de gage. Par ailleurs, une hausse de + 1,5 M€ était prévue pour le programme 224, Titre 2, afin de renforcer les effectifs dans les UDAP engendrant –°1,5 M€ sur le Programme 361 – Transmissions des savoirs et démocratisation de la culture.
 
@@ -1777,7 +1724,6 @@ La présentation de la créance fiscale mentionnée dans le tome II « Évaluati
 [^13]: 13 Chiffrages PLF 2025 Évaluation des Voies et moyens tome 2 - dépenses fiscales 14 Chiffrages PLF 2026 Évaluation des Voies et moyens tome 2 - dépenses fiscales.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t136 pages=66 -->
 - **Titre** : Tableau n° 29 : dépenses fiscales par programme (en M€)
@@ -1846,7 +1792,6 @@ Quatre dispositifs sont rattachés à la mission Culture :
 - le crédit d’impôt en faveur des métiers d’art (dépense fiscale n° 210318 – P131 Création). Son montant est estimé à 100 M€ en 2026.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### B - Les évolutions des dépenses fiscales entérinées par les lois de finances
 
@@ -1895,7 +1840,6 @@ Pourraient néanmoins être considérées comme davantage ciblées, les dépense
 Le secrétariat général du ministère de la culture estime que la création de la mission fiscalité en son sein en 2018 a facilité les échanges sur les textes juridiques régissant les dépenses fiscales (projets d’article, amendements, décrets, BOFiP). Néanmoins, la faiblesse du travail interministériel s’explique par l’absence d’association du ministère de la culture au chiffrage des dépenses fiscales dans les documents budgétaires produits par les services de la Direction de la législation fiscales (DLF, bureau A) et de la DGFIP (bureau GF-3C) compte tenu des délais de bouclage des documents annexés au PLF.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Face à ces constats, il est indispensable que le partage de la documentation entre les deux ministères soit organisé afin de donner à l’outil fiscal sa pleine efficacité et complémentarité par rapport à l’outil budgétaire. Ceci afin de conforter l’ambition stratégique de bonne gestion publique de la mission Culture.
 
@@ -1924,7 +1868,6 @@ L’étude « Dons et mécénat de 2011 à 2021 » publiée en janvier 2024 par 
 Eu égard aux enjeux financiers, l’évaluation du phénomène de dépenses fiscales devrait être poursuivie et amplifiée, dans une logique interministérielle accrue impliquant pleinement l’ensemble des services du ministère des comptes publics. À terme, l’objectif de sincérité des dépenses fiscales culturelles, relevant à ce jour de la mission Sport, jeunesse et vie associative, doit être un objectif prioritaire avec en vue le rattachement à la mission Culture.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Le cadre juridique de l’exploitation des données fiscales
 
@@ -1996,7 +1939,6 @@ Ces subventions ne sont pas fléchées et servent à couvrir une partie des diff
 En 2025, la mise en réserve a été appliquée à l’ensemble des opérateurs sous tutelle du ministère de la culture. La méthodologie de calcul est identique pour l’ensemble des établissements et conforme aux modalités décrites dans le Vademecum de novembre 2023 de la direction du Budget et de la direction générale des finances publiques relatif à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État. Le taux de gel de 5,5 % a été appliqué aux subventions pour charges de services publics (SCSP) et d’investissement (SCI). Un gel réduit à 0,5 % a été appliqué à la SCSP au prorata du poids des dépenses de personnel dans le budget global de l’établissement en prenant en compte le dernier budget initial voté, soit 2024. Les notifications transmises aux établissements détaillaient à la fois les montants de subventions brutes et nettes de la mise en réserve.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### 2 - Les capacités d’autofinancement des grands opérateurs
 
@@ -2049,7 +1991,6 @@ L’Association pour le soutien du théâtre privé (ASTP), qui n’est pas un o
 Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées ............................................................. 78 Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire ............ 79 Annexe n° 3 : montant des crédits ouverts et consommés 2025 ................................................. 82 Annexe n° 4 : dépenses fiscales relevant à titre principal de la mission Culture ........................ 83
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées
 
@@ -2071,7 +2012,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t114 pages=80 -->
 | N° | Recommandatio n formulée au sein de la note d’exécution budgétaire 2024 › 2025, un état des lieux exhaustif des projets d’investissements en cours et à venir et mettre en place sans tarder des mécanismes pour fixer les priorités et modes de financement de ces projets d’investissements (ministère de la culture). | Réponse de l’administration lieux complet et actualisé des besoins d’investissement. Celle-ci s’appuie notamment sur des commissions ministérielles des projets immobiliers (CMPI), créée en 2009 pour les projets supérieurs à 20 M€, et qui permet d’examiner la cohérence du projet, la qualité architecturale, la soutenabilité financière et le respect des grands principes de la politique immobilière de l’état. Depuis 2018, le ministère a mis en place une instance de pilotage de tous les investissements supérieurs à 5 M€ via la CMPI stratégique, qui offre une vision consolidée et pluriannuelle de l’ensemble des projets, assurant un contrôle renforcé des grands investissements, et qui est suivi depuis 2022 d’un comité des investissements, qui permet de partager ces trajectoires avec direction du Budget. À partir de ce recensement des besoins d’investissement, le ministère accompagne les opérateurs dans la recherche de cofinancements et priorise par ailleurs les projets en s’appuyant sur des critères objectifs comme l’état sanitaire des bâtiments et les urgences sécuritaires, et l’intérêt stratégique des opérations, notamment la rénovation thermique, en cohérence avec les priorités interministérielles. | Analyse de la Cour place par le ministère pour assurer le suivi et le pilotage, notamment au travers des réunions de la CMPI. La Cour incite le ministère à poursuivre les réflexions pour établir des priorités et à accentuer les efforts, notamment sur les modes de financements engagés, eu égard aux enjeux financiers. | Appréciation par la Cour du degré de mise en œuvre* |
@@ -2092,7 +2032,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t139 pages=82 -->
 - **Titre** : Annexe n° 3 : montant des crédits ouverts et consommés 2025
@@ -2164,7 +2103,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- p. 85 -->
 

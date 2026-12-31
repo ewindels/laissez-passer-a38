@@ -137,17 +137,14 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLFR 2012 RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET BUDGETAIRE ET EXPOSE GENERAL DES MOTIFS Projet de loi de finances rectificative 5 -->
 
 # Rapport sur l’évolution de la situation économique et budgétaire et exposé général des motifs
 
 <!-- p. 7 -->
-<!-- entete-page: PLFR 2012 RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS Projet de loi de finances rectificative 7 -->
 
 ## Rapport sur l’évolution de la situation économique et budgétaire
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances rectificative RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS PLFR 2012 -->
 
 Aux termes de l’article 53 de la loi organique du 1er août 2001 relative aux lois de finances, les projets de loi de finances rectificative comportent un rapport présentant les évolutions de la situation économique et budgétaire justifiant les dispositions qu’ils comportent.
 
@@ -164,12 +161,10 @@ L’activité se redresserait progressivement en fin d’année, dans un scénar
 Au final, la prévision de croissance retenue dans ce projet de loi de finances rectificative de 0,3 % en 2012 est en ligne avec le consensus des économistes, mais reste entourée d’aléas importants. Dans ce scénario, la masse salariale du secteur marchand non agricole progresserait de 2,5 % et l’inflation s’établirait à + 1,9 % en moyenne annuelle en 2012. Ces prévisions sont également en ligne avec celles publiées le 26 juin 2012 par l’Insee et celles des organisations internationales.
 
 <!-- p. 9 -->
-<!-- entete-page: PLFR 2012 RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS Projet de loi de finances rectificative 9 -->
 
 ## Exposé général des motifs
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances rectificative RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS PLFR 2012 -->
 
 Le présent projet de loi de finances rectificative constitue le premier acte du redressement dans la justice qui est au cœur de l’action menée par le Gouvernement. Conformément aux engagements du Président de la République, cette première loi financière de la législature poursuit trois objectifs :
 
@@ -206,7 +201,6 @@ Avant la prise en compte des mesures déjà mises en œuvre par le Gouvernement 
 Le Gouvernement souhaite dire la vérité aux Français en rétablissant de manière sincère les prévisions budgétaires. Cela conduit à réviser à la baisse les prévisions de recettes publiques de manière significative. Ces révisions se décomposent de la manière suivante :
 
 <!-- p. 11 -->
-<!-- entete-page: PLFR 2012 RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS Projet de loi de finances rectificative 11 -->
 
 <!-- tableau id=p011-t125 pages=11 -->
 - **Titre** : En Md€
@@ -246,7 +240,6 @@ Les hausses de prélèvements sont ciblées sur les ménages disposant des capac
 Le maintien des prélèvements sociaux supplémentaires sur les revenus du patrimoine et de placement ainsi que l’assujettissement aux prélèvements sociaux des revenus immobiliers des non résidents permettent un premier rééquilibrage de l’imposition des revenus du capital et du travail, qui sera complété dans le cadre du projet de loi de finances pour 2013.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances rectificative RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS PLFR 2012 -->
 
 ##### 2. Rendre la fiscalité plus favorable à l’investissement et à l’emploi
 
@@ -275,7 +268,6 @@ Enfin, l’élargissement des possibilités de départ à la retraite à 60 ans,
 Ainsi, toutes les mesures prises par le Gouvernement sont intégralement financées, soit par des économies, soit par des recettes supplémentaires.
 
 <!-- p. 13 -->
-<!-- entete-page: PLFR 2012 RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS Projet de loi de finances rectificative 13 -->
 
 #### IV. Le déficit, en comptabilité budgétaire, est amélioré de 3,7 Md€ par rapport à la dernière loi de finances rectificative
 
@@ -306,7 +298,6 @@ Les mesures fiscales prévues dans le présent projet de loi conduisent à une a
 Au total, les recettes fiscales nettes sont donc revues à la baisse de 0,9 Md€ pour 2012 (mais à la hausse de 0,4 Md€ en comptabilité nationale). Le tableau ci-après récapitule l’évolution des recettes fiscales nettes des remboursements et dégrèvements dans le budget de l’État.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances rectificative RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS PLFR 2012 -->
 
 <!-- tableau id=p014-t115 pages=14 -->
 | En M€ |  | LFI pour 2012 | LFR 1 pour 2012 | Écarts PLFR 2 / LFR 1 | PLFR 2 2012 |
@@ -352,19 +343,16 @@ Les autres mesures ayant un impact sur les comptes spéciaux sont globalement ne
 - les recettes et les dépenses du compte d’affectation spéciale « Participations financières de l’État » sont diminuées de 4 Md€, aucune cession de participation destinée au désendettement de l’État n’étant prévue cette année, compte tenu de la conjoncture économique peu favorable.
 
 <!-- p. 15 -->
-<!-- entete-page: PLFR 2012 RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS Projet de loi de finances rectificative 15 -->
 
 ##### 4. Le déficit budgétaire est ainsi amélioré de 3,7 Md€
 
 L’ensemble des mesures proposées dans le présent projet de loi de finances rectificative permet de ramener le déficit budgétaire prévisionnel pour 2012 à hauteur de 81,1 Md€, soit une amélioration de 3,7 Md€ par rapport à la première loi de finances rectificative, ce qui permet de réduire le besoin de financement de l’État. En comptabilité nationale, cette amélioration est limitée à 0,5 Md€, compte tenu de l’absence d’impact sur le déficit public de l’annulation des prêts bilatéraux prévus pour la Grèce, qui constituent une opération financière.
 
 <!-- p. 17 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 17 -->
 
 # Articles du projet de loi et exposés des motifs par article
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 # PROJET DE LOI
 
@@ -373,7 +361,6 @@ Le Premier ministre, Sur rapport du ministre de l’économie et des finances, e
 Décrète : Le présent projet de loi, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l’économie et des finances, et par le ministre délégué auprès du ministre de l’économie et des finances, chargé du budget, qui sont chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 19 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 19 -->
 
 ## PREMIÈRE PARTIE : CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 
@@ -424,7 +411,6 @@ I. - L’article 2 de la loi n° 2012-354 du 14 mars 2012 de finances rectificat
 19
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 F. - Au premier alinéa de l’article L. 131-7, la date : « 1er octobre 2012 » est remplacée par la date : « 1er janvier 2011 ». III. - Le code rural et de la pêche maritime, dans sa rédaction issue de l’article 2 de la loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012, est ainsi modifié : A. - L’article L. 741-3 est ainsi rédigé : « Art. L. 741-3. - Les cotisations prévues à l’article L. 741-2 sont calculées, selon des modalités fixées par décret, en pourcentage des rémunérations soumises à cotisations d’assurances sociales des salariés agricoles. » B. - A l’article L. 741-4, après les mots : « des articles », est insérée la référence : « L. 241-13, ». IV. - Le code général des impôts, dans sa rédaction issue de l’article 2 de la loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012, est ainsi modifié : A. - A la fin de l’article 278, le taux : « 21,20 % » est remplacé par le taux : « 19,60 % ». B. - Le 1 du I de l’article 297 est ainsi modifié : 1° Au premier alinéa du 5°, le taux : « 8,7 % » est remplacé par le taux : « 8 % » ; 2° Au premier alinéa du 6°, le taux : « 14,1 % » est remplacé par le taux : « 13 % ». C. - Le I bis de l’article 298 quater est ainsi modifié : 1° Au 1°, le taux : « 4,73% » est remplacé par le taux : « 4,63% » ; 2° Au 2°, le taux : « 3,78% » est remplacé par le taux : « 3,68% ». D. - Le tableau du second alinéa de l’article 575 A est ainsi rédigé :
 
@@ -492,7 +478,6 @@ V. - Le dernier alinéa du I de l’article L. 1615-6 du code général des coll
 42
 
 <!-- p. 21 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 21 -->
 
 2° Aux produits de placements mentionnés au I de l’article L. 136-7 du même code payés ou réalisés, selon le cas, à compter du 1er janvier 2013 et à ceux mentionnés au II du même article pour la part de ces produits acquise et, le cas échéant, constatée à compter du 1er janvier 2013. E. - Pour les produits de placements mentionnés au I de l’article L. 136-7 du code de la sécurité sociale payés ou réalisés, selon le cas, du 1er juillet 2012 au 31 décembre 2012 et pour ceux mentionnés au II du même article pour la part de ces produits acquise et, le cas échéant, constatée du 1er juillet 2012 au 31 décembre 2012, le produit des prélèvements mentionnés au I de l’article L. 245-16 du même code est ainsi réparti :
 
@@ -523,7 +508,6 @@ V. - Le dernier alinéa du I de l’article L. 1615-6 du code général des coll
 Exposé des motifs : Le présent article vise à abroger le mécanisme de TVA dite « sociale », adopté dans les derniers mois de la précédente législature, avant son entrée en vigueur programmée pour 1er octobre 2012. Cette disposition évitera donc une hausse de 1,6 point du taux normal de TVA, qui aurait été préjudiciable au pouvoir d’achat des ménages et donc à la consommation et à la croissance. Par conséquent, la baisse des cotisations patronales au titre des allocations familiales, qui accompagnait cette hausse de la TVA, est également annulée. Une telle diminution n’est en effet pas soutenable financièrement et son impact sur la compétitivité de l’économie discutable. En revanche, la hausse de 2 points des prélèvements sociaux sur les revenus du capital (dont le rendement en année pleine est de 2,6 Md€) est maintenue en tant que mesure de justice fiscale. Une fraction sera affectée à la Caisse nationale des allocations familiales (CNAF) afin de financer le relèvement de l’allocation de rentrée scolaire. La part restante sera affectée – en plus de ce qui proposé à l’article relatif à la hausse du forfait social– à la Caisse nationale d’assurance vieillesse (CNAV), caisse dont la situation s’avère nettement plus dégradée, comme l’a souligné la Cour des comptes, que ce qui avait été présenté au Parlement dans le cadre de la réforme des retraites de 2010.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 2 : Suppression des allègements sociaux attachés aux heures supplémentaires et complémentaires de travail
 
@@ -572,7 +556,6 @@ I. - Le code de la sécurité sociale est ainsi modifié : A. - L’article L. 2
 21
 
 <!-- p. 23 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 23 -->
 
 « Art. L. 711-13. - Un décret fixe les conditions d’application des articles L. 241-13 et L. 241-18 aux employeurs relevant des régimes spéciaux de sécurité sociale des marins, des mines et des clercs et employés de notaires. » II. - À l’article L. 741-15 du code rural et de la pêche maritime, la référence : « L. 241-17, » est supprimée. III. - A.- Au titre de l’année 2012, l’affectation prévue au 2° du II de l’article 53 de la loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008 est limitée à une fraction égale à 42,11 %. B. - Le même article 53 est abrogé à compter du 1er janvier 2013. C. - Le j du 7° de l’article L. 131-8 du code de la sécurité sociale est abrogé à compter du 1er janvier 2013. IV. - Pour l’année 2012, une fraction égale à 340 988 999,21 euros du produit de la contribution mentionnée à l’article 235 ter ZC du code général des impôts est affectée, après déduction de la fraction mentionnée au A du III du présent article, au financement des sommes restant dues par l’État aux caisses et régimes de sécurité sociale retracées à l’état semestriel du 31 décembre 2011 au titre des mesures dont la compensation est prévue par ce même article. V. - A.- Les I et II s’appliquent aux rémunérations perçues à raison des heures supplémentaires de travail effectuées à compter du 1er septembre 2012. B. - Toutefois, lorsque la période de décompte du temps de travail ne correspond pas au mois calendaire et est en cours au 1er septembre 2012, les articles L. 241-17 et L. 241-18 du code de la sécurité sociale et L. 741-15 du code rural et de la pêche maritime dans leur rédaction en vigueur antérieurement à l'entrée en vigueur de la présente loi demeurent applicables à la rémunération des heures supplémentaires et complémentaires de travail versée jusqu'à la fin de la période de décompte du temps de travail en cours, et au plus tard le 31 décembre 2012.
 
@@ -595,7 +578,6 @@ I. - Le code de la sécurité sociale est ainsi modifié : A. - L’article L. 2
 Exposé des motifs : Le présent article vise à supprimer les allègements sociaux attachés aux heures supplémentaires et complémentaires de travail mis en place par la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat (loi « TEPA ») pour les entreprises de plus de 20 salariés. En dépit de son coût important pour les finances publiques (3,4 Md€ en année pleine, 4,9 Md€ en tenant compte de l’exonération fiscale), ce dispositif n’a eu qu’un impact limité sur le nombre d’heures travaillées. Il est proposé, à compter du 1er septembre 2012, de réduire sensiblement cette mesure en abrogeant les exonérations de cotisations sociales salariales et en limitant aux seules entreprises de moins de 20 salariés l’avantage d’un dispositif relatif aux déductions de cotisations patronales. Cette mesure permet de réduire de 3 Md€ le coût du dispositif en année pleine. Elle constitue une première étape de la réforme complète des exonérations fiscales et sociales sur les heures supplémentaires. La révision de son volet fiscal (exonération d’impôt sur le revenu) interviendra dans un second temps, en cohérence avec la réforme de l’impôt sur le revenu qui sera inscrite en projet de loi de finances pour 2013. Afin de ne pas remettre en cause le traitement des heures déjà travaillées, ces évolutions ne s’appliqueront, dans la majorité des cas, qu’aux heures de travail effectuées à compter du 1er septembre 2012. En outre, afin de tenir compte de la situation particulière des salariés et agents publics dont la période de décompte du temps de travail ne correspond pas à l’année calendaire, cette suppression ne leur serait pas applicable avant la fin du cycle de travail en cours, et au plus tard le 31 décembre 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 3 : Contribution exceptionnelle sur la fortune au titre de l’année 2012
 
@@ -632,7 +614,6 @@ III. – Le montant de l'impôt de solidarité sur la fortune dû au titre de l'
 Exposé des motifs : Afin de contribuer au redressement des finances publiques et en particulier à l’atteinte de l’objectif de déficit public pour 2012 qui participe à la crédibilité internationale de la France, tout en cherchant à faire contribuer davantage les contribuables les plus fortunés de façon à assurer une répartition équitable de la charge fiscale supplémentaire que suppose ce redressement, il est proposé d’instituer à la charge des personnes redevables de l’ISF au titre de l’année 2012 une contribution exceptionnelle sur la fortune, calculée sur la base d’un barème progressif inspiré de celui appliqué pour le calcul de l’ISF dû au titre de 2011. L’ISF dû au titre de 2012, avant imputation des réductions d’impôt, serait toutefois imputable sur le montant de la contribution exceptionnelle.
 
 <!-- p. 25 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 25 -->
 
 #### Article 4 : Aménagements des droits de mutation à titre gratuit
 
@@ -681,14 +662,12 @@ Exposé des motifs : Dans le cadre des mesures de redressement des finances publ
 - de porter de dix à quinze ans le délai du rappel fiscal des donations consenties entre les mêmes personnes et, par cohérence, de fixer à quinze ans le délai de rappel applicable en matière de donation et de donation-partage transgénérationnelles ainsi, d’une part, qu’aux transmissions de parts de groupements fonciers agricoles, de groupements agricoles fonciers et de biens ruraux donnés à bail à long terme ou à bail cessible, d’autre part qu’au délai de renouvellement de la limite d’exonération des dons familiaux de sommes d’argent ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 - de supprimer le dispositif dit de « lissage » qui avait été adopté lors du passage du délai de rappel précité de six à dix ans dans le cadre de la première loi de finances rectificative pour 2011. Ce dispositif d’application progressive du nouveau rappel fiscal décennal, dit « de lissage », a été instauré pour les donations passées dans les dix années précédant l’entrée en vigueur de la loi précitée. Il est proposé de supprimer ce dispositif qui n’a pas fait la preuve de son efficacité et profite surtout aux contribuables les plus aisés ;
 
 - enfin, de supprimer l’actualisation annuelle sur le barème de l’impôt sur le revenu du tarif et des abattements et limites applicables en matière de droits de mutation à titre gratuit.
 
 <!-- p. 27 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 27 -->
 
 #### Article 5 : Suppression de la retenue à la source applicable aux distributions de dividendes de source française à des organismes de placement collectif en valeurs mobilières (OPCVM), organismes de placement collectif immobilier (OPCI) ou sociétés d’investissement à capital fixe (SICAF) étrangers et création d’une contribution additionnelle à l’impôt sur les sociétés sur les montants distribués
 
@@ -731,7 +710,6 @@ I. – Le code général des impôts est ainsi modifié : A. Le premier alinéa 
 18
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 « Elle est payée spontanément au comptable public compétent, au plus tard le dernier jour du deuxième mois qui suit celui de la mise en paiement de la distribution. « Pour l’application du deuxième alinéa, les sommes réputées distribuées au titre d’un exercice au sens des articles 109 à 117 sont considérées comme mises en paiement à la clôture de cet exercice. » F. Au premier alinéa de l’article 213, après la référence : « 235 ter ZAA », sont insérés les mots : « , la contribution additionnelle à l’impôt sur les sociétés sur les montants distribués mentionnée à l’article 235 ter ZCA ». II. – Les dispositions des A à D du I sont applicables aux produits, sommes, valeurs et distributions versés à compter de la date de la publication de la présente loi. Les dispositions du E du I s’appliquent aux montants distribués dont la mise en paiement est intervenue à compter de la date de la publication de la présente loi et les dispositions du F du I s’appliquent aux exercices clos à compter de cette même date.
 
@@ -746,7 +724,6 @@ I. – Le code général des impôts est ainsi modifié : A. Le premier alinéa 
 Exposé des motifs : I. – Par un arrêt du 10 mai 2012, la Cour de justice de l’Union européenne a jugé que la liberté de circulation des capitaux garantie par le droit communautaire s’opposait à la législation française qui soumet à une retenue à la source les dividendes de source française lorsqu’ils sont versés à des organismes de placement collectif en valeurs mobilières (OPCVM) non-résidents tandis que ces mêmes dividendes n’y sont pas soumis lorsqu’ils sont versés à des OPCVM résidents de France. Afin de se mettre en conformité avec le droit communautaire, il est proposé de supprimer la retenue à la source applicable aux revenus distribués aux OPCVM étrangers et, pour le même motif, d’étendre cette suppression aux autres organismes de placements collectifs (OPC) étrangers qui sont soumis actuellement à la retenue à source alors que leurs équivalents résidents de France sont hors du champ ou exonérés d’impôt sur les bénéfices (organismes de placement collectif immobilier, sociétés d’investissement à capital fixe). La retenue à la source serait donc maintenue pour les distributions directes à des personnes physiques ou morales non-résidentes ainsi qu’à des organismes à but non lucratif établis hors de France. Elle serait également maintenue pour les distributions payées dans un Etat ou territoire non coopératif, quel que soit l’Etat de résidence du bénéficiaire. Cette mesure s’appliquerait aux sommes versées à compter de la date de publication de la présente loi. II. – Par ailleurs, pour compenser la perte de recettes pérennes liée à la suppression de cette retenue à la source, il est proposé d’instaurer une contribution additionnelle à l’impôt sur les sociétés (IS) de 3 % sur les montants distribués par les sociétés et organismes français ou étrangers passibles de l’IS en France. Cette contribution additionnelle ne s’appliquerait pas aux organismes de placements collectifs mentionnés à l’article L.214-1 du code monétaire et financier, afin de ne pas créer une distorsion entre ceux-ci et la détention directe. Elle ne s’appliquerait pas non plus aux petites et moyennes entreprises (PME) indépendantes au sens de la réglementation communautaire, afin de ne pas pénaliser celles-ci dans un contexte marqué pour ces dernières par des difficultés d’accès aux financements. Seraient concernés tous les bénéfices distribués et les sommes ou valeurs non prélevées sur les bénéfices et mises à la disposition des associés, actionnaires, porteurs de parts ou de tiers, quelle que soit leur qualité (personnes physiques ou personnes morales) et leur lieu de résidence (en France ou à l’étranger). Ainsi, cette nouvelle contribution permettrait d’imposer toutes les sommes qui prennent la forme de dividendes (distributions officielles) ainsi que toutes celles auxquelles le caractère de revenus distribués est expressément attribué par la législation fiscale en vigueur (distributions officieuses). Les sommes non distribuées (en particulier celles réinvesties dans l’entreprise) ne seraient pas soumises à cette contribution. Enfin, ne seraient pas soumis à la contribution les montants distribués à des sociétés susceptibles de bénéficier du régime mère-fille et détenant une participation supérieure à 10 % du capital de la société ou l’organisme distributeur. La nouvelle contribution serait due pour les montants distribués dont la mise en paiement intervient à compter de la date de publication de la présente loi.
 
 <!-- p. 29 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 29 -->
 
 #### Article 6 : Doublement du taux de la taxe sur les transactions financières
 
@@ -765,7 +742,6 @@ I. – L’article 235 ter ZD du code général des impôts est ainsi modifié :
 Exposé des motifs : Le secteur financier a bénéficié à la suite de la crise de 2008 d’un important soutien des États. Il est légitime que le secteur financier apporte sa contribution à l’effort collectif de redressement des finances publiques, d’autant que la crise est en partie le fruit de dysfonctionnement des marchés financiers. La taxation des transactions financières adoptée par la loi de finances n°2012-354 rectificative pour 2012 du 14 mars 2012 est en retrait par rapport à la proposition de directive présentée en septembre 2011 par la Commission européenne. Le présent article vise, dans l’attente d’une révision plus profonde en ligne avec les négociations communautaires en cours, à accroître le rendement de la taxe en doublant son taux. Le taux retenu sera ainsi identique à celui de la proposition de directive qui envisage de taxer chaque partie à la transaction à hauteur de 0,1 %. Pour des raisons pratiques, la date à laquelle doit s’apprécier la capitalisation boursière des sociétés sera avancée au 1er décembre de l’année qui précède celle d’imposition, au lieu du 31 décembre actuellement, afin de permettre aux opérateurs de connaître, avant le début de l’année d’imposition, les titres de sociétés dont les transactions entrent dans le champ de la taxe.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 7 : Création d’une contribution exceptionnelle due par certains établissements de crédit
 
@@ -784,7 +760,6 @@ Il est créé une taxe additionnelle à la taxe prévue à l’article 235 ter Z
 Exposé des motifs : Une taxe de risque systémique est acquittée par certaines entreprises du secteur bancaire relevant de la compétence de l’Autorité de contrôle prudentiel et soumises à des exigences minimales en fonds propres égales ou supérieures à 500 millions d’euros. Pour contribuer au redressement des finances publiques, le présent article vise à prévoir l’exigibilité, au titre de l’année 2012, d’une contribution additionnelle de même montant que la taxe de risque systémique déjà acquittée au titre de 2012.
 
 <!-- p. 31 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 31 -->
 
 #### Article 8 : Contribution exceptionnelle sur la valeur des stocks de produits pétroliers
 
@@ -809,7 +784,6 @@ I. – Il est institué une contribution exceptionnelle due par toute personne, 
 Exposé des motifs : Le présent article instaure une contribution exceptionnelle due au titre de l’année 2012 par les entreprises détentrices de volumes de produits pétroliers placés sous un régime suspensif fiscal situés sur le territoire de la France métropolitaine. Cette contribution est assise, pour la grande majorité des produits pétroliers concernés, sur la valeur des produits pétroliers utilisée pour asseoir la TVA applicable à ces produits lorsqu’ils sortent des régimes suspensifs sous lesquels ils sont placés. La contribution sera acquittée par les redevables au plus tard le 15 décembre 2012. D’un montant prévisionnel de 550 M€, cette taxe vise à faire contribuer les entreprises du secteur pétrolier à l’effort de redressement des finances publiques.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 9 : Versement anticipé de contribution exceptionnelle sur l’impôt sur les sociétés
 
@@ -842,7 +816,6 @@ I. – Le code général des impôts est ainsi modifié : A. Le deuxième aliné
 Exposé des motifs : Dans le contexte actuel de réduction des déficits publics, la présente mesure vise à anticiper le rendement budgétaire de la contribution exceptionnelle sur l’impôt sur les sociétés (IS) instaurée par l’article 30 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011 en aménageant ses modalités de recouvrement, pour ce qui concerne les exercices clos à compter du 31 décembre 2012. Le présent article prévoit ainsi la mise en place d’un versement anticipé de contribution exceptionnelle sur l’IS à la date prévue pour le paiement du dernier acompte d’IS.
 
 <!-- p. 33 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 33 -->
 
 #### Article 10 : Suppression de l’avantage fiscal lié à la provision pour investissement
 
@@ -863,7 +836,6 @@ Exposé des motifs : Le II de l’article 237 bis A du code général des impôt
 - le champ trop large des investissements éligibles. Par ailleurs, l’impact réel de ce dispositif sur l’investissement ne peut être déterminé et l’avantage définitif qu’il procure paraît excessif au regard des objectifs qui lui sont assignés et de l’impossibilité d’en mesurer l’efficacité réelle. Pour l’ensemble de ces raisons, il est proposé de supprimer cette mesure : aucune nouvelle déduction ne serait autorisée au titre des exercices clos à compter de la date de publication de la présente loi. S’agissant des provisions constituées au titre des exercices clos avant l’entrée en vigueur du présent article, elles devront être utilisées conformément aux règles applicables jusqu’à présent, à savoir, conformément au 4 du II de l’article 237 bis A du code général des impôts, dans un délai de deux ans (sauf cas particuliers) à compter de leur constitution, si elles ne sont pas utilisées pour l’acquisition d’immobilisations.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 11 : Renversement de la charge de la preuve pour les transferts de bénéfices vers les pays à fiscalité privilégiée
 
@@ -892,7 +864,6 @@ Pour améliorer ce dispositif et renforcer les moyens de l’administration, il 
 - de supprimer la clause de sauvegarde applicable aux Etats et territoires non coopératifs.
 
 <!-- p. 35 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 35 -->
 
 #### Article 12 : Lutte contre les transferts abusifs de déficits
 
@@ -945,7 +916,6 @@ I. – Le code général des impôts est ainsi modifié : A. L'article 209 est a
 23 bénéfice des dispositions prévues au 5 est demandé, sous réserve du respect, par ces sociétés, des conditions mentionnées aux b, c et d du II de l’article 209. » ; 2° Le c du 7 est ainsi complété : « , sous réserve du respect, par ces sociétés, des conditions mentionnées aux b, c et d du II de l’article 209. » II. – Le I s’applique aux exercices clos à compter du 4 juillet 2012.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 24
 
@@ -960,7 +930,6 @@ Exposé des motifs : Le présent projet de texte vise à limiter les possibilit�
 - de définir plus largement le changement d’activité réelle, lequel changement provoque une déchéance des déficits antérieurement accumulés. En premier lieu, en cas d’opérations de restructurations soumises au régime de faveur prévu à l’article 210 A du code général des impôts (CGI), les déficits peuvent être transmis sous réserve d’un agrément prévu au II de l’article 209 du CGI. Il est proposé, d’une part, de préciser les critères pris en compte lors de l’apport d’activités opérationnelles dans le cadre de l’agrément précité et, d’autre part, de préciser dans la loi que les déficits provenant de la gestion de titres par des sociétés dont l’actif est majoritairement composé de titres immobilisés et/ou d’un patrimoine immobilier ne peuvent être transférés à la société absorbante ou assimilée. De plus, s’agissant des opérations de restructuration concernant les groupes fiscaux, il est proposé de renforcer les conditions fixées pour l’obtention de l’agrément prévu à l’article 223 I du CGI autorisant le transfert de la fraction des déficits de l’ancien groupe fiscal au profit de la société absorbante ou bénéficiaire des apports. Il est ainsi proposé de conditionner l’octroi de l’agrément à la poursuite, par toutes les sociétés membres de l’ancien groupe qui feront partie du nouveau groupe, de l’activité à l’origine des déficits dont le transfert est demandé, et ce pendant trois ans. En second lieu, l’article 221-5 du CGI prévoit que le changement de l'activité d'une société soumise à l'IS emporte cessation d'entreprise. Le changement d'activité n'est susceptible d'entraîner les conséquences d'une cessation d'entreprise que s'il est profond. Il en est ainsi selon la doctrine et la jurisprudence lorsqu'il affecte la nature même de l'activité de l'entreprise, lorsqu'il porte sur son activité principale et lorsqu'il présente un caractère définitif. Cette appréciation au cas par cas est parfois délicate et ne permet pas de limiter efficacement le transfert des déficits. Il est donc proposé de définir des critères objectifs permettant de qualifier les changements d’activité entraînant cessation d’entreprise et donc perte des déficits.
 
 <!-- p. 37 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 37 -->
 
 #### Article 13 : Dispositif anti-abus relatif aux schémas de désinvestissement dits « coquillards »
 
@@ -995,12 +964,10 @@ I. – Le code général des impôts est ainsi modifié : A. Le 6 de l’article
 Exposé des motifs : Le présent article a pour objet de lutter contre certains montages optimisants consistant pour une société mère, dans un premier temps, à percevoir d’une filiale des dividendes exonérés d’impôt sur les sociétés (IS) en application du régime des sociétés mères ou en application du régime de groupe et, dans un second temps, à déduire une perte au taux de droit commun de l’IS (perte, moins-value sur la valeur de la filiale, ou provision pour dépréciation selon les cas) correspondant au montant des dividendes préalablement perçus (qui peuvent notamment avoir pour effet de vider la filiale de sa substance). Cette mesure vient compléter celle adoptée l’an dernier à l’article 11 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 en visant trois nouveaux schémas abusifs. Le premier type de montage porte sur des sociétés dont l’actif relève du régime du court terme en application du deuxième alinéa du a ter du I de l’article 219 du code général des impôts et qui déduisent, de manière abusive, soit une moins-value en cas de cession, soit une provision pour dépréciation des titres. Le deuxième type de montage est réalisé par des sociétés relevant du régime fiscal des marchands de biens prévu au 1° du I de l’article 35 du même code pour lesquelles les titres sont inscrits en stocks et qui déduisent, de manière abusive, soit une perte sur stocks, soit une provision pour dépréciation des stocks.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 Le troisième type de montage est réalisé par une société qui, moins de deux ans après l’acquisition des titres d’une autre société, absorbe cette dernière sous le régime de faveur des fusions et déduit, à cette occasion, une moins-value à court terme résultant de l’annulation, à son actif, des titres de la société ainsi absorbée. Pour le premier type de montage, la présente mesure vise à rendre non déductible au taux de droit commun de l’impôt sur les sociétés, selon les cas, la moins-value ou la provision constatée par la société mère, à hauteur des bénéfices distribués précédemment en franchise d’impôt. De plus, afin de ne viser que les montages abusifs, ne sont visées par cette non-déduction à court terme que les distributions réalisées au cours de l’exercice de réalisation de la perte et des cinq exercices précédents. Pour le deuxième type de montage, la présente mesure vise à exclure du régime des sociétés mères, les titres inscrits en stocks par les sociétés relevant du régime fiscal des marchands de biens. Pour le troisième type de montage, la présente mesure vise à rendre non déductible, au taux de droit commun de l’IS, la moins-value constatée par la société absorbante à hauteur des bénéfices distribués en franchise d’impôt par la société absorbée depuis son acquisition. S’agissant d’une mesure anti-abus, elle serait d’application immédiate, soit aux exercices clos à compter de la date de la présentation de la mesure en Conseil des Ministres.
 
 <!-- p. 39 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 39 -->
 
 #### Article 14 : Impôt sur les bénéfices des entreprises – Non déductibilité des abandons de créance à caractère financier
 
@@ -1023,7 +990,6 @@ I. – Le code général des impôts est ainsi modifié : 1° L’article 39 est
 Exposé des motifs : Le présent article prévoit de rendre non déductibles du bénéfice imposable des entreprises, à l’impôt sur le revenu et à l’impôt sur les sociétés, les aides à caractère financier qu’elles accordent à d’autres entreprises, le plus souvent à leurs filiales. Il vise ainsi à mettre fin à des pratiques optimisantes consistant pour une société, le plus souvent une société mère, plutôt qu’à recapitaliser sa filiale en difficulté, à lui accorder des aides fiscalement déductibles dans le seul but de sauvegarder la valeur de sa participation dans cette filiale. Ces pratiques sont principalement constatées à l’égard de filiales étrangères, conduisant à la remontée en France de pertes étrangères. Une mesure de coordination est nécessaire s’agissant de la cotisation sur la valeur ajoutée des entreprises (CVAE).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 15 : Elimination des distorsions entre le régime fiscal des subventions et celui des apports
 
@@ -1058,7 +1024,6 @@ Exposé des motifs : Le présent article prévoit de rendre non déductibles du 
 Exposé des motifs : La modification proposée à l’article 38 du code général des impôts (CGI) permettrait de rétablir une parfaite égalité de traitement fiscal pour les opérations visant à reconstituer la situation nette de filiales, quelle que soit la nature de ces opérations : apport, subvention ou abandon de créance. Ainsi, à l’instar des subventions et des abandons de créance, le supplément d’apport serait imposable lorsqu’il permet de combler les pertes de la société et qu’il est rémunéré par des titres dont la valeur réelle (valeur des titres nouvellement émis ou valeur de l’augmentation du nominal de titres existants) est inférieure à la valeur des biens apportés. Toutefois, afin d’éviter des situations de double imposition à l’impôt sur les sociétés (IS), une mesure complémentaire est proposée à l’article 209 du CGI. En effet, dans le cas particulier d’un apport effectué par compensation avec une créance liquide et exigible dont la valeur réelle est nulle ou quasi nulle, cet apport est susceptible de faire apparaître un profit chez la société apporteuse, d’un montant égal à la différence entre la valeur nominale des titres émis en contrepartie de l’apport et la valeur réelle de la créance. Ce profit peut être fiscalement compensé par une provision pour dépréciation, lorsque celle-ci peut être déduite soit du résultat imposable au taux normal (par exemple, dépréciation par une société soumise à l’IS, de titres détenus dans une société à prépondérance immobilière mentionnée au a sexies-0 bis du I de l’article 219 du CGI) ou au taux réduit (par exemple, dépréciation des titres détenus par une société relevant des bénéfices industriels et commerciaux). En revanche, ce profit ne peut pas être fiscalement compensé par une provision lorsque les titres concernés relèvent du taux d’IS de 0 %. Pour cette raison, il est nécessaire de prévoir la neutralisation immédiate de ce profit, avec en corollaire la neutralisation d’une éventuelle moins-value ultérieure.
 
 <!-- p. 41 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 41 -->
 
 ### RESSOURCES AFFECTÉES
 
@@ -1073,7 +1038,6 @@ I. - Au c de l’article 30 de la loi n° 90-568 du 2 juillet 1990 relative à l
 Exposé des motifs : Conformément à la décision de la Commission européenne du 20 décembre 2011, le présent article modifie les modalités de calcul des versements que France Télécom doit acquitter à l’État en contrepartie de la prise en charge par l’État des pensions de ses agents fonctionnaires. Le taux « d’équité concurrentielle » (TEC) de ces versements destinés à financer la retraite des fonctionnaires est déterminé après égalisation des niveaux de charges sociales et fiscales obligatoires assises sur les salaires entre France Télécom et les autres entreprises du secteur des télécommunications relevant du droit commun des prestations sociales. La Commission européenne a estimé que l’actuel calcul du TEC était contraire au droit communautaire de la concurrence dans la mesure où il devait désormais inclure les risques dits « non communs » (le risque chômage par exemple) même si les agents publics de France Télécom n’y sont pas exposés. La France a formé un recours en annulation contre la décision de la Commission. Néanmoins, celui-ci n’étant pas suspensif, il convient de se mettre en conformité avant l’échéance du délai prévu par ladite décision et donc de modifier la loi n° 90-568 du 2 juillet 1990 qui fixe le régime de ce TEC. Cette mise en conformité implique que ces évolutions s’appliquent, de façon rétroactive, à la contribution due au titre des rémunérations versées en 2012 (objet du II de l’article).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 17 : Création du compte d’affectation spéciale « Participation de la France au désendettement de la Grèce »
 
@@ -1094,7 +1058,6 @@ Il est ouvert, à compter du 1er septembre 2012 et jusqu’au 31 décembre 2020,
 Exposé des motifs : Dans le cadre du programme de soutien au désendettement de la Grèce, les ministres des finances de la zone euro ont décidé, les 20 février et 12 mars derniers, de restituer à la Grèce les revenus perçus par les banques centrales de la zone euro sur les titres grecs, soit 4 Md€ au titre de la période 2012-2020 dont 754,3 M€ pour la France. Si le financement de la mesure est à la charge des banques centrales nationales, sa mise en œuvre est de la responsabilité de chacun des États membres. Aussi, afin d’assurer la traçabilité de ces flux financiers devant transiter par le budget de l’État, le présent article propose de créer un compte d’affectation spéciale (CAS) au sein du budget de l’État. Ce CAS percevra en recettes une contribution volontaire spécifique de la Banque de France régie par une convention conclue avec l’État le 3 mai 2012. En dépenses, le compte procédera au versement à la Grèce des tranches 2012 à 2020 suivant une chronique indicative annexée à cette convention. L’ensemble de ces opérations sera donc neutre pour l’État qui ne jouera qu’un rôle d’intermédiaire. L’utilisation d’un CAS garantira en outre la pleine information du Parlement tout au long de la période 2012-2020.
 
 <!-- p. 43 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 43 -->
 
 #### Article 18 : Ratification d’un décret relatif à la rémunération de certains services rendus par l’Autorité de la concurrence
 
@@ -1103,7 +1066,6 @@ Exposé des motifs : Dans le cadre du programme de soutien au désendettement de
 ##### Exposé des motifs : Le présent article permet de procéder, conformément à l’article 4 de la loi organique du 1er août 2001 relative aux lois de finances, à la ratification du décret n° 2012-822 du 26 juin 2012 relatif à la rémunération de certains services rendus par l’Autorité de la concurrence.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 ### TITRE II : DISPOSITIONS RELATIVES A L’ÉQUILIBRE DES RESSOURCES ET DES CHARGES
 
@@ -1133,7 +1095,6 @@ Exposé des motifs : Dans le cadre du programme de soutien au désendettement de
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 45 -->
 
 3
 
@@ -1183,7 +1144,6 @@ Exposé des motifs : Le présent article traduit l’incidence sur l’équilibr
 - les autres ressources de trésorerie sont revues à la hausse de 3,7 Md€ par rapport à la dernière loi de finances, sous le double effet d’une part de la constatation des primes à l’émission, nettes des pertes sur rachat, enregistrées depuis la précédente loi de finances et, d’autre part, au titre de la hausse de la provision d’indexation des obligations indexées sur l’inflation, qui ne pèse pas sur le besoin réel de financement et est donc neutralisée dans le tableau de financement ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 - en l’absence d’opérations de désendettement par l’intermédiaire de la Caisse de la dette publique, le montant sur cette ligne est porté à zéro ;
 
@@ -1194,7 +1154,6 @@ Exposé des motifs : Le présent article traduit l’incidence sur l’équilibr
 ##### Le tableau ci-après présente la situation du budget 2012 après prise en compte des dispositions proposées par le présent projet de loi de finances rectificative pour 2012.
 
 <!-- p. 47 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 47 -->
 
 <!-- tableau id=p047-t131 pages=47 -->
 - **Unité** : (En millions d’euros)
@@ -1248,7 +1207,6 @@ Exposé des motifs : Le présent article traduit l’incidence sur l’équilibr
 ##### Le plafond d’autorisation des emplois de l’État est porté à 1 936 014 équivalents temps plein travaillé (ETPT) soit + 1 524 ETPT par rapport à la dernière loi de finances rectificative, afin de tirer les conséquences des mesures décidées au titre de la rentrée scolaire 2012.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 ## SECONDE PARTIE : MOYENS DES POLITIQUES PUBLIQUES ET DISPOSITIONS SPÉCIALES
 
@@ -1265,7 +1223,6 @@ I. - Il est ouvert aux ministres, pour 2012, au titre du budget général, des a
 Exposé des motifs : Les ouvertures et annulations de crédits proposées au titre du budget général sont analysées et justifiées dans la quatrième partie (« Analyse par mission et programmes des modifications de crédits intervenues en gestion et motivation des modifications proposées par le projet de loi »), au I (« Budget général : programmes porteurs d’ouvertures nettes de crédits proposées à l’état B ») et au II (« Budget général : programmes porteurs d’annulations nettes de crédits proposées à l’état B »).
 
 <!-- p. 49 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 49 -->
 
 #### Article 21 : Budgets annexes : ouvertures et annulations de crédits
 
@@ -1280,7 +1237,6 @@ I. - Il est ouvert à la ministre de l’écologie, du développement durable et
 Les ouvertures et annulations de crédits proposées au titre des budgets annexes sont analysées et justifiées dans la quatrième partie (« Analyse par mission et programme des modifications de crédits intervenues en gestion et motivation des modifications proposées par le projet de loi »), au III (« Budgets annexes : programmes porteurs d’ouvertures nettes de crédits proposées à l’état C ») et au IV (« Budgets annexes : programmes porteurs d’annulations nettes de crédits proposées à l’état C »).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 22 : Comptes spéciaux : ouvertures et annulations de crédits
 
@@ -1297,7 +1253,6 @@ I. - Il est ouvert aux ministres, pour 2012, au titre des comptes d’affectatio
 Les ouvertures et annulations de crédits proposées au titre des comptes spéciaux sont analysées et justifiées dans la quatrième partie (« Analyse par mission et programme des modifications de crédits intervenues en gestion et motivation des modifications proposées par le projet de loi »), au V (« Comptes spéciaux : programmes porteurs d’ouvertures nettes de crédits proposées à l’état D ») et au VI (« Comptes spéciaux : programmes porteurs d’annulations nettes de crédits proposées à l’état D »).
 
 <!-- p. 51 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 51 -->
 
 ### TITRE II : AUTORISATIONS BUDGÉTAIRES POUR 2012. – PLAFONDS DES AUTORISATIONS D’EMPLOIS
 
@@ -1334,7 +1289,6 @@ S’agissant des effectifs rémunérés directement sur le budget de l’État, 
 Les plafonds des autorisations d’emplois ministériels, prévus par l’article 9 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, étant limitatifs, le présent article vise à relever les plafonds inscrits en loi de finances initiale pour 2012 pour ces deux ministères, pour un montant total de 1 524 ETPT.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 ### TITRE III : DISPOSITIONS PERMANENTES
 
@@ -1359,7 +1313,6 @@ I. – Le code général des impôts est ainsi modifié : A. L’article 278-0 b
 Exposé des motifs : Le présent article qui a pour objet de rétablir le taux réduit de la TVA de 5,5 % en vigueur jusqu’au 1er avril dernier sur les livres quel que soit leur support soutient la filière du livre et contribue à la promotion de la lecture. Cette mesure de soutien au livre facilitera l’accès de tous à la culture.
 
 <!-- p. 53 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 53 -->
 
 #### Article 25 : Assujettissement aux prélèvements sociaux sur le capital des revenus immobiliers de source française (revenus fonciers et plus-values immobilières) perçus par les non-résidents
 
@@ -1392,7 +1345,6 @@ I. – Le code de la sécurité sociale est ainsi modifié : A. L’article L. 1
 Exposé des motifs : Les prélèvements sociaux sur les revenus du capital sont des impositions de toute nature à vocation universelle. Historiquement, ils se sont appliqués aux revenus soumis à l’impôt sur le revenu puis leur champ d’application a été élargi à la plupart des revenus exonérés d’impôt. Néanmoins, la référence d’origine à l’impôt sur le revenu a été effectuée en matière de territorialité sur un champ plus restrictif pour les prélèvements sociaux, puisque le législateur a limité le champ des redevables aux seules personnes ayant leur domicile fiscal en France. Ce choix conduit donc à ne pas assujettir les revenus de source française soumis à l’impôt sur le revenu des personnes physiques qui ne sont pas considérées, sur le plan fiscal, comme ayant leur domicile en France. Ainsi, les revenus immobiliers de source française perçus par les non-résidents (revenus fonciers et plus-values immobilières) sont imposés à l’impôt sur le revenu mais ne sont pas soumis aux prélèvements sociaux en l’état actuel de la législation. Il convient aujourd’hui de rétablir l’égalité de traitement entre redevables de l’impôt afin de progresser sur le chemin de la cohérence entre l’impôt sur le revenu et les prélèvements sociaux. La mesure proposée consiste à soumettre aux prélèvements sociaux (au taux global de 15,5 %) les revenus immobiliers (revenus fonciers et plus-values immobilières) de source française perçus par les personnes physiques fiscalement domiciliées hors de France. Ainsi, les revenus fonciers seraient imposés aux prélèvements sociaux dus sur les revenus du patrimoine (recouvrés par voie de rôle) et les plus-values immobilières seraient imposées aux prélèvements sociaux sur les produits de placements (recouvrés à la source par l'intermédiaire notamment des notaires), à l’instar des personnes fiscalement domiciliées en France déjà assujetties à ces prélèvements.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 26 : Hausse du prélèvement social sur les "stock options" et attributions gratuites d’actions
 
@@ -1415,7 +1367,6 @@ I. - Le II de l’article L. 137-13 du code de la sécurité sociale est ainsi m
 Exposé des motifs : Le niveau des prélèvements sociaux sur les stocks options, actuellement fixé à 8 % pour la contribution salariale et 14 % pour la contribution patronale (avec des taux minorés dans chacun des cas pour certaines formes d’attributions gratuites d’actions), soulève un problème d’égalité entre les salariés n’ayant pas accès à ces formes particulières de rémunérations et ceux qui en bénéficient, qui sont souvent les mieux rémunérés dans l’entreprise. Afin de renforcer la convergence entre les différentes formes de rémunérations, le présent article augmente le niveau du prélèvement social libératoire appliqué aux stock options et attributions gratuites d’actions : celui-ci augmentera à 10 % pour la part salariale et 30 % pour la part patronale. L’augmentation de ces prélèvements est justifiée tant au regard de la faible utilité sociale et économique de ces formes de rémunérations, qui ne sont pas liées à la production de valeur, que du point de vue des ressources nouvelles qu’elle apportera pour le financement de la protection sociale collective.
 
 <!-- p. 55 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 55 -->
 
 #### Article 27 : Hausse du forfait social
 
@@ -1454,7 +1405,6 @@ I. - L’article L. 137-16 du code de la sécurité sociale est ainsi modifié :
 Exposé des motifs : Le présent article vise à augmenter de 8 % à 20 % le taux du forfait social. Ce forfait a été institué par la loi n° 2008-1330 du 17 décembre 2008 de financement de la sécurité sociale (LFSS pour 2009) afin de faire contribuer certains accessoires du salaire au financement du système solidaire de sécurité sociale. La création de cette nouvelle contribution acquittée par les employeurs avait pour objectif d’atténuer les différences, en termes de taux de prélèvements sociaux, entre les gains et rémunérations assujettis aux cotisations sociales d’une part et, d’autre part, certaines formes particulières de rémunération. De ce point de vue, le forfait social relève, en matière de contribution patronale, d’une logique très proche de celle qui s’applique pour les salariés avec la contribution sociale généralisée. Le Gouvernement à proposé une augmentation à 20 % du taux de ce forfait dont l’assiette est dynamique. Le taux ainsi retenu correspond à celui des cotisations patronales de sécurité sociale s’agissant des risques qui ne conduisent pas à une contrepartie individuelle en termes de droits à revenus supplémentaires. Ce taux demeure en outre plus de deux fois inférieur aux taux des cotisations patronales globales portant sur les rémunérations salariales. Cette hausse de taux n’est pas appliquée à la participation de l’employeur à la prévoyance complémentaire collective. Le produit supplémentaire lié à la hausse du taux du forfait social sera réparti pour moitié entre la Caisse nationale d’assurance vieillesse (CNAV) et le fonds de solidarité vieillesse. La situation de ce régime et de ce fonds s’avère en effet nettement plus dégradée que ce qui avait été présenté au Parlement dans le cadre de la réforme des retraites de 2010.
 
 <!-- p. 57 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 57 -->
 
 ### II. - AUTRES MESURES
 
@@ -1471,7 +1421,6 @@ I. - Au troisième alinéa du I de l’article 14 de la loi de finances rectific
 Exposé des motifs : Conformément aux engagements du Président de la République pris pendant la campagne présidentielle, la rémunération des membres du Gouvernement a été réduite de 30 % à compter du 15 mai 2012. Le présent article a pour objet, ainsi qu’annoncé en Conseil des ministres du 17 mai 2012, de diminuer dans les mêmes proportions la rémunération versée au Président de la République et au Premier ministre. Leur rémunération brute mensuelle est ainsi abaissée de 21 300 € à 14 910 €.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 #### Article 29 : Faciliter l’accès aux soins des bénéficiaires de l’aide médicale d’État (AME)
 
@@ -1494,7 +1443,6 @@ I. - Le code de l’action sociale et des familles est ainsi modifié : A. - Au 
 Exposé des motifs : Conformément aux engagements du Président de la République, cet article vise à revenir sur deux mesures prises au cours des dernières années qui ont conduit à accroître les difficultés d’accès aux soins des personnes bénéficiaires de l’aide médicale d’État (AME). Il s’agit tout d’abord de supprimer l’obligation instituée en 2011 pour les demandeurs de l’AME d’acquitter un droit de timbre de 30 € pour bénéficier de ce dispositif de prise en charge. Cette mesure a entraîné un renoncement ou un report de l’accès aux soins de la part des personnes les plus en difficulté. Un tel report, loin de favoriser la régulation de la dépense, a occasionné un déport vers les soins hospitaliers, plus coûteux car plus tardifs. A titre d’illustration, si 10 % des bénéficiaires retardent leur accès au soin et se voient contraints à une prise en charge hospitalière, le surcoût pour l’AME serait de 20 M€, contre 6 M€ de recettes pour le droit de timbre. En conséquence, compte tenu à la fois des enjeux de santé et de finances publiques, la suppression de cette obligation doit entrer en vigueur le plus tôt possible. Il est donc prévu qu’elle ait lieu dès le jour de présentation de ce projet de loi de finances rectificative en Conseil des ministres, soit le 4 juillet 2012. La suppression du droit de timbre entraîne la suppression du fonds chargé de gérer les sommes ainsi collectées, qui interviendra au 31 décembre 2012 pour lui permettre de solder les dernières opérations financières de l’année. Il s’agit, enfin, de supprimer l’obligation d’obtenir un agrément préalable pour la délivrance de soins hospitaliers coûteux aux bénéficiaires de l’AME. Cette procédure vient injustement allonger les délais d’accès aux soins de personnes en situation particulièrement difficile. Elle est par ailleurs très complexe à mettre en œuvre tant par les hôpitaux que par les caisses d’assurance maladie et se traduit par une charge de gestion supplémentaire pour ces derniers, sans pour autant être un outil efficace de lutte contre la fraude.
 
 <!-- p. 59 -->
-<!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 59 -->
 
 #### Article 30 : Suppression de la prise en charge des frais de scolarité des enfants français scolarisés dans un établissement d’enseignement français à l’étranger
 
@@ -1503,7 +1451,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 Exposé des motifs : Conformément aux engagements du Président de la République, le Gouvernement a décidé de mettre fin, dès la rentrée 2012, au dispositif de prise en charge des frais de scolarité des enfants français scolarisés dans les écoles françaises à l’étranger. Ce dispositif avait été créé à la rentrée scolaire 2007, puis étendu au bénéfice des lycéens français scolarisés dans le réseau de l’Agence pour l’enseignement français à l’étranger. A cette fin, il convient d’abroger l’article 141 de la loi de finances pour 2011, qui plafonnait cette prise en charge, ainsi que l’article 133 de la loi de finances pour 2009, qui mentionnait également ce dispositif.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances rectificative ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLFR 2012 -->
 
 ##### Fait à Paris, le 4 juillet 2012.
 
@@ -1516,12 +1463,10 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 ##### Le ministre délégué auprès du ministre de l’économie et des finances, chargé du budget Jérôme CAHUZAC
 
 <!-- p. 61 -->
-<!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 61 -->
 
 # États législatifs annexés
 
 <!-- p. 63 -->
-<!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 63 -->
 
 ## ÉTAT A
 
@@ -1530,7 +1475,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 ## Voies et moyens pour 2012 révisés
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances rectificative ÉTATS LEGISLATIFS ANNEXES PLFR 2012 -->
 
 ## État A
 
@@ -1564,7 +1508,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 65 -->
 
 <!-- tableau id=p065-t152 pages=65 -->
 - **Titre** : Récapitulation des recettes du budget général
@@ -1585,7 +1528,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances rectificative ÉTATS LEGISLATIFS ANNEXES PLFR 2012 -->
 
 <!-- tableau id=p066-t142 pages=66 -->
 - **Titre** : III. COMPTES D’AFFECTATION SPÉCIALE
@@ -1606,7 +1548,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 67 -->
 
 <!-- tableau id=p067-t142 pages=67 -->
 - **Titre** : IV. COMPTES DE CONCOURS FINANCIERS
@@ -1620,7 +1561,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 69 -->
 
 ## ÉTAT B
 
@@ -1631,7 +1571,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 ## programmes, au titre du budget général
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances rectificative ÉTATS LEGISLATIFS ANNEXES PLFR 2012 -->
 
 <!-- tableau id=p070-t193 pages=70 -->
 - **Titre** : BUDGET GÉNÉRAL
@@ -1702,7 +1641,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 71 -->
 
 <!-- tableau id=p071-t126 pages=71 -->
 - **Unité** : (En €)
@@ -1761,7 +1699,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 73 -->
 
 ## ÉTAT C
 
@@ -1772,7 +1709,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 ## programmes, au titre des budgets annexes
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances rectificative ÉTATS LEGISLATIFS ANNEXES PLFR 2012 -->
 
 <!-- tableau id=p074-t193 pages=74 -->
 - **Titre** : BUDGETS ANNEXES
@@ -1789,7 +1725,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 75 -->
 
 ## ÉTAT D
 
@@ -1800,7 +1735,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 ## programmes, au titre des comptes spéciaux
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances rectificative ÉTATS LEGISLATIFS ANNEXES PLFR 2012 -->
 
 <!-- tableau id=p076-t193 pages=76 -->
 - **Titre** : COMPTES D’AFFECTATION SPÉCIALE
@@ -1822,7 +1756,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 77 -->
 
 <!-- tableau id=p077-t193 pages=77 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -1845,19 +1778,16 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 79 -->
 
 # Analyse par programme des modifications de crédits intervenues en gestion et motivation des modifications proposées par le projet de loi
 
 <!-- p. 81 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 81 -->
 
 ## I. Budget général : programmes porteurs d’ouvertures nettes de crédits
 
 ## proposées à l’état B
 
 <!-- p. 83 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 83 -->
 
 <!-- tableau id=p083-t157 pages=83 -->
 - **Titre** : Administration générale et territoriale de l’État
@@ -1881,7 +1811,6 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 Motifs des ouvertures : Réimputation de crédits.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p084-t157 pages=84 -->
 - **Titre** : Agriculture, pêche, alimentation, forêt et affaires rurales
@@ -1905,7 +1834,6 @@ Motifs des ouvertures : Réimputation de crédits.
 Motifs des ouvertures : Réimputation de crédits.
 
 <!-- p. 85 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 85 -->
 
 <!-- tableau id=p085-t157 pages=85 -->
 - **Titre** : Culture
@@ -1942,7 +1870,6 @@ Motifs des ouvertures : Réimputation de crédits.
 Motifs des ouvertures : Réimputation de crédits.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p086-t136 pages=86 -->
 - **Titre** : Transmission des savoirs et démocratisation de la culture
@@ -1958,7 +1885,6 @@ Motifs des ouvertures : Réimputation de crédits.
 Motifs des ouvertures : Réimputation de crédits.
 
 <!-- p. 87 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 87 -->
 
 <!-- tableau id=p087-t157 pages=87 -->
 - **Titre** : Enseignement scolaire
@@ -1995,7 +1921,6 @@ Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée
 Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée 2012, destinées à améliorer immédiatement les conditions de la rentrée scolaire 2012 préparée par l’ancien Gouvernement, les présentes ouvertures de crédits recouvrent la mise en place, à titre transitoire, d’une décharge de formation pour les enseignants du second degré en première année d’exercice.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p088-t136 pages=88 -->
 - **Titre** : Vie de l’élève
@@ -2024,7 +1949,6 @@ Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée
 Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée 2012, destinées à améliorer immédiatement les conditions de la rentrée scolaire 2012 préparée par l’ancien Gouvernement, les présentes ouvertures de crédits répondent au besoin en crédits lié à la mobilisation de maîtres délégués ayant pour mission de remplacer les professeurs des écoles nouvellement recrutés pendant leur formation, et à la mise en place, à titre transitoire, d’une décharge de formation pour les enseignants du second degré en première année d’exercice.
 
 <!-- p. 89 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 89 -->
 
 <!-- tableau id=p089-t136 pages=89 -->
 - **Titre** : Enseignement technique agricole
@@ -2040,7 +1964,6 @@ Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée
 Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée 2012, destinées à améliorer immédiatement les conditions de la rentrée scolaire 2012 préparée par l’ancien Gouvernement, l’ouverture de crédits sur les dépenses de personnel du ministère de l’agriculture, de l’agroalimentaire et de la forêt (MAAF) vise à prendre en compte le recrutement, pour la rentrée 2012, de 50 postes d’enseignants de l’enseignement agricole.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p090-t157 pages=90 -->
 - **Titre** : Outre-mer
@@ -2064,7 +1987,6 @@ Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée
 Motifs des ouvertures : Réimputation de crédits.
 
 <!-- p. 91 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 91 -->
 
 <!-- tableau id=p091-t157 pages=91 -->
 - **Titre** : Remboursements et dégrèvements
@@ -2098,7 +2020,6 @@ Motifs des ouvertures : La présente ouverture de 482,6 M€ en autorisations d�
 - remboursement par l’État en 2012 des amendes infligées par l’autorité de la concurrence en septembre 2010 à plusieurs établissements de crédit pour entente sur la tarification des chèques, ces amendes ayant été annulées par la Cour d’appel de Paris en février 2012 (+ 385 M€).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p092-t157 pages=92 -->
 - **Titre** : Solidarité, insertion et égalité des chances
@@ -2135,7 +2056,6 @@ Motifs des ouvertures : Réimputation de crédits.
 Motifs des ouvertures : Réimputation de crédits.
 
 <!-- p. 93 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 93 -->
 
 <!-- tableau id=p093-t157 pages=93 -->
 - **Titre** : Sport, jeunesse et vie associative
@@ -2159,7 +2079,6 @@ Motifs des ouvertures : Réimputation de crédits.
 Motifs des ouvertures : Réimputation de crédits.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p094-t157 pages=94 -->
 - **Titre** : Ville et logement
@@ -2183,14 +2102,12 @@ Motifs des ouvertures : Réimputation de crédits.
 Motifs des ouvertures : Réimpuatation de crédits.
 
 <!-- p. 95 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 95 -->
 
 ## II. Budget général : programmes porteurs d’annulations nettes de crédits
 
 ## proposées à l’état B
 
 <!-- p. 97 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 97 -->
 
 <!-- tableau id=p097-t157 pages=97 -->
 - **Titre** : Agriculture, pêche, alimentation, forêt et affaires rurales
@@ -2227,7 +2144,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : Conduite et pilotage des politiques de l’agriculture
@@ -2243,7 +2159,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 99 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 99 -->
 
 <!-- tableau id=p099-t157 pages=99 -->
 - **Titre** : Aide publique au développement
@@ -2280,7 +2195,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p100-t157 pages=100 -->
 - **Titre** : Anciens combattants, mémoire et liens avec la nation
@@ -2304,7 +2218,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 101 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 101 -->
 
 <!-- tableau id=p101-t157 pages=101 -->
 - **Titre** : Défense
@@ -2341,7 +2254,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p102-t136 pages=102 -->
 - **Titre** : Équipement des forces
@@ -2357,7 +2269,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 103 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 103 -->
 
 <!-- tableau id=p103-t157 pages=103 -->
 - **Titre** : Direction de l’action du Gouvernement
@@ -2394,7 +2305,6 @@ Motifs des annulations : 1. Annulation de 1 200 000 € au titre de la participa
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p104-t157 pages=104 -->
 - **Titre** : Écologie, développement et aménagement durables
@@ -2431,7 +2341,6 @@ Motifs des annulations : 1. Annulation de 8 200 000 €, au titre de la particip
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 105 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 105 -->
 
 <!-- tableau id=p105-t136 pages=105 -->
 - **Titre** : Sécurité et affaires maritimes
@@ -2473,7 +2382,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p106-t174 pages=106 -->
 - **Titre** : Énergie, climat et après-mines
@@ -2489,7 +2397,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 107 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 107 -->
 
 <!-- tableau id=p107-t157 pages=107 -->
 - **Titre** : Économie
@@ -2513,7 +2420,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p108-t157 pages=108 -->
 - **Titre** : Engagements financiers de l’État
@@ -2543,7 +2449,6 @@ En effet, depuis le début de l’année, les taux d’intérêt à court terme 
 La provision pour charge d’indexation des titres indexés sur l’inflation minore toutefois le gain attendu sur la charge de la dette à court terme car les prix ont plus augmenté que prévu de mai 2011 à mai 2012 (1,9 % pour la France et 2,3 % pour la zone euro, contre 1,7 % anticipé), référence retenue en comptabilité budgétaire, si bien que la provision devrait dépasser de 0,7 Md€ le montant inscrit dans la loi de finances. Ce ressaut est toutefois neutre sur le besoin de financement de l’État.
 
 <!-- p. 109 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 109 -->
 
 <!-- tableau id=p109-t157 pages=109 -->
 - **Titre** : Gestion des finances publiques et des ressources humaines
@@ -2580,7 +2485,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p110-t136 pages=110 -->
 - **Titre** : Facilitation et sécurisation des échanges
@@ -2596,7 +2500,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 111 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 111 -->
 
 <!-- tableau id=p111-t157 pages=111 -->
 - **Titre** : Justice
@@ -2620,7 +2523,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p112-t157 pages=112 -->
 - **Titre** : Outre-mer
@@ -2644,7 +2546,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 113 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 113 -->
 
 <!-- tableau id=p113-t157 pages=113 -->
 - **Titre** : Politique des territoires
@@ -2681,7 +2582,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p114-t157 pages=114 -->
 - **Titre** : Pouvoirs publics
@@ -2705,7 +2605,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation de 47 926 € de crédits au titre de la baisse de 30 % de la rémunération dévolue au Président de la République proposée dans le présent projet de loi.
 
 <!-- p. 115 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 115 -->
 
 <!-- tableau id=p115-t157 pages=115 -->
 - **Titre** : Recherche et enseignement supérieur
@@ -2742,7 +2641,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p116-t136 pages=116 -->
 - **Titre** : Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables
@@ -2784,7 +2682,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 117 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 117 -->
 
 <!-- tableau id=p117-t174 pages=117 -->
 - **Titre** : Enseignement supérieur et recherche agricoles
@@ -2800,7 +2697,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p118-t157 pages=118 -->
 - **Titre** : Relations avec les collectivités territoriales
@@ -2824,7 +2720,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : 1. Annulation de 1 200 000 €, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012. 2. Réimputations de crédits (annulation nette de 84 100 € se décomposant en 150 000 € d’ouverture brute de crédit et 234 100 € d’annulation brute de crédit).
 
 <!-- p. 119 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 119 -->
 
 <!-- tableau id=p119-t157 pages=119 -->
 - **Titre** : Santé
@@ -2848,7 +2743,6 @@ Motifs des annulations : 1. Annulation de 1 200 000 €, hors mise en réserve, 
 Motifs des annulations : 1. Annulation de 1 600 000 € de crédits au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012. 2. Réimputation de crédits (ouverture de 12 000 €).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p120-t157 pages=120 -->
 - **Titre** : Solidarité, insertion et égalité des chances
@@ -2872,7 +2766,6 @@ Motifs des annulations : 1. Annulation de 1 600 000 € de crédits au titre de 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 121 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 121 -->
 
 <!-- tableau id=p121-t157 pages=121 -->
 - **Titre** : Sport, jeunesse et vie associative
@@ -2896,7 +2789,6 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : 1. Annulation de 1 000 000 € au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012. 2. Réimputation de crédits (ouverture de 35 000 €).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p122-t157 pages=122 -->
 - **Titre** : Travail et emploi
@@ -2920,7 +2812,6 @@ Motifs des annulations : 1. Annulation de 1 000 000 € au titre de la participa
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 123 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 123 -->
 
 <!-- tableau id=p123-t157 pages=123 -->
 - **Titre** : Ville et logement
@@ -2957,14 +2848,12 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
 <!-- p. 125 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 125 -->
 
 ## III. Budgets annexes : programmes porteurs d’ouvertures nettes de
 
 ## crédits proposées à l’état C
 
 <!-- p. 127 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 127 -->
 
 <!-- tableau id=p127-t157 pages=127 -->
 - **Titre** : Contrôle et exploitation aériens
@@ -3001,14 +2890,12 @@ Motifs des ouvertures : Ouverture destinée à financer les besoins indispensabl
 Motifs des ouvertures : Ouverture destinée à financer des mesures de sécurisation du système d’information de gestion de la direction générale de l’aviation civile grâce notamment à la mise en place d’un data center. Cette ouverture est intégralement gagée par une annulation à due concurrence sur le programme 612 « Navigation aérienne » du budget annexe « Contrôle et exploitation aériens ».
 
 <!-- p. 129 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 129 -->
 
 ## IV. Budgets annexes : programmes porteurs d’annulations nettes de
 
 ## crédits proposées à l’état C
 
 <!-- p. 131 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 131 -->
 
 <!-- tableau id=p131-t157 pages=131 -->
 - **Titre** : Contrôle et exploitation aériens
@@ -3045,14 +2932,12 @@ Motifs des annulations : L’annulation de 4 M€ de crédits en AE permet de ga
 Motifs des annulations : L’annulation de 5,8 M€ en CP permet de gager les ouvertures respectives de 4 M€ et de 1,8 M€ proposées sur le programme 614 «  Transports aériens, surveillance et certification » et le programme 613 « Soutien aux prestations de l’aviation civile » du budget annexe « Contrôle et exploitation aériens ». La mobilisation de ces crédits disponibles permettra de financer d’une part, les besoins relatifs au fonctionnement de la direction de la sécurité de l’aviation civile, et, d’autre part, des mesures de sécurisation du système d’information de la direction générale de l’aviation civile.
 
 <!-- p. 133 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 133 -->
 
 ## V. Comptes spéciaux : programmes porteurs d’ouvertures nettes de
 
 ## crédits proposées à l’état D
 
 <!-- p. 135 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 135 -->
 
 <!-- tableau id=p135-t157 pages=135 -->
 - **Titre** : Participation de la France au désendettement de la Grèce
@@ -3089,7 +2974,6 @@ Si cette dernière mesure est à la charge des banques centrales nationales, sa 
 Ce programme retrace le versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 Ces versements équivalent à la contribution volontaire spécifique de la Banque de France dont les modalités de versement à l’État sont fixées par une convention en date du 3 mai 2012. Le montant total de cette contribution s’établit à 754,3 M€, dont 198,7 M€ seront versés par la banque en 2012.
 
@@ -3132,7 +3016,6 @@ En vertu de la convention du 3 mai 2012, la Banque de France versera à l’Éta
 Le plan de désendettement adopté le 21 juillet 2011 prévoit des aides apportées à la Grèce et, en contrepartie, un certain nombre de conditionnalités à la charge de cette dernière. Dans le cas où les conditions d’exécution du plan de désendettement n’étaient plus réunies, il y aurait lieu de revoir les conditions dans lesquelles la France rétrocède à la Grèce les revenus tirés des titres détenus par la Banque de France en compte propre. L’article 2 de la convention du 3 mai 2012 prévoit à cet égard que « le dispositif sera revu dans l’hypothèse d’une rupture par la Grèce des conditions contractuelles fixées par le plan, ou d’une restructuration des titres détenus par la Banque de France ou de l’annonce par le Fonds monétaire international et/ou de l’Union européenne de l’interruption de leur soutien financier en raison d’une rupture par la Grèce des conditions qui y sont attachées ». L’objet de ce programme est de permettre la mise en œuvre effective de cette clause dans les cas précités.
 
 <!-- p. 137 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 137 -->
 
 ###### 2° Objectifs et indicateurs de performance du programme
 
@@ -3157,14 +3040,12 @@ Aucun opérateur n’intervient sur ce programme.
 Le compte d’affectation spéciale est ouvert du 1er septembre 2012 et jusqu’au 31 décembre 2020. Si l’une des conditions prévues à l’article 2 de la convention du 3 mai 2012 devait survenir durant cette période, le présent programme serait doté des crédits nécessaires au reversement à la Banque de France du trop-perçu.
 
 <!-- p. 139 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 139 -->
 
 ## VI. Comptes spéciaux : programmes porteurs d’annulations nettes de
 
 ## crédits proposées à l’état D
 
 <!-- p. 141 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 141 -->
 
 <!-- tableau id=p141-t157 pages=141 -->
 - **Titre** : Participations financières de l’État
@@ -3188,7 +3069,6 @@ Le compte d’affectation spéciale est ouvert du 1er septembre 2012 et jusqu’
 Motifs des annulations : Aucune cession de participation destinée au désendettement de l’État n’est prévue cette année, compte tenu de la conjoncture économique peu favorable. Par conséquent, la prévision de recettes et les autorisations de dépenses à ce titre sont proposées à l’annulation.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p142-t157 pages=142 -->
 - **Titre** : Prêts à des États étrangers
@@ -3212,7 +3092,6 @@ Motifs des annulations : Aucune cession de participation destinée au désendett
 Motifs des annulations : La reprise par le Fonds européen de stabilité financière du premier programme d’assistance financière à la Grèce, décidée lors de l’Eurogroupe des 21 février et 12 mars 2012, conduit à abandonner le programme de prêts bilatéraux de la France à la Grèce. Les crédits ouverts dans le cadre de la loi de finances pour 2012 sont proposées à l’annulation, à l’exception de 17 M€ destinés à un ajustement technique qui sera effectué d’ici la fin de l’année.
 
 <!-- p. 143 -->
-<!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 143 -->
 
 <!-- tableau id=p143-t157 pages=143 -->
 - **Titre** : Avances aux organismes de sécurité sociale
@@ -3249,7 +3128,6 @@ Motifs des annulations : L’abrogation de la TVA dite sociale rend inutile sur 
 Motifs des annulations : L’abrogation de la TVA dite sociale rend inutile sur l’année 2012 ce programme du compte de concours financiers « Avances aux organismes de sécurité sociale » dont les recettes et dépenses, équilibrées, sont annulées.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
 <!-- tableau id=p144-t147 pages=144 -->
 - **Titre** : Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale par l’article 53 de la loi de finances pour 2008
@@ -3265,12 +3143,10 @@ Motifs des annulations : L’abrogation de la TVA dite sociale rend inutile sur 
 Motifs des annulations : L’abrogation de la TVA dite sociale rend inutile sur l’année 2012 ce programme du compte de concours financiers « Avances aux organismes de sécurité sociale » dont les recettes et dépenses, équilibrées, sont annulées.
 
 <!-- p. 145 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 145 -->
 
 # Évaluations préalables
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 # ÉVALUATIONS PRÉALABLES
 
@@ -3289,14 +3165,12 @@ Cette partie présente les évaluations préalables des articles du projet de lo
 - la mise en œuvre de la disposition, en indiquant la liste prévisionnelle des textes d’application requis, les autres moyens éventuellement nécessaires à la mise en place du dispositif, ainsi que ses modalités de suivi. Ces différentes catégories ont été renseignées avec pour but d’éclairer au mieux l’article auquel elles se rapportent. Chaque évaluation préalable suit ainsi un principe de proportionnalité, en mettant l’accent sur les incidences les plus significatives, variables d’une disposition à l’autre.
 
 <!-- p. 147 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 147 -->
 
 #### Article 1er : Abrogation de la TVA dite sociale
 
 I. - L’article 2 de la loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012 est ainsi modifié : A. - Le I, le IV, le 2° du D du V et le VIII ainsi que les B, D et E du IX sont abrogés. B. - Le A du IX est ainsi rédigé : « A. - Le A du VII s’applique à compter du 1er janvier 2013. » II. - Le code de la sécurité sociale, dans sa rédaction issue de l’article 2 de la loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012, est ainsi modifié : A. - Au 3° de l’article L. 241-2, le taux : « 5,38 % » est remplacé par le taux : « 5,75 % ». B. - Le II de l’article L. 245-16 est ainsi modifié : 1° Au quatrième alinéa, les mots : « à un taux de 1,2 % » sont remplacés par les mots : « à un taux de 2,9 % » ; 2° Au dernier alinéa, les mots : « à un taux de 2 % » sont remplacés par les mots : « à un taux de 0,3 % ». C. - L’article L. 241-6 est ainsi modifié : 1° Le 1° est ainsi rédigé : « 1° des cotisations proportionnelles à l’ensemble des rémunérations ou gains perçus par les salariés des professions non agricoles ; des cotisations forfaitaires peuvent être fixées par un arrêté ministériel pour certaines catégories de travailleurs salariés ou assimilés ; ces cotisations sont intégralement à la charge de l’employeur ; » ; 2° Au 3°, après les mots : « des personnes », sont insérés les mots : « salariées et » et les mots : « du régime agricole » sont remplacés par les mots : « des régimes agricoles » ; 3° Le 9° est abrogé. D. - L’article L. 241-6-1 est abrogé. E. - L’article L. 241-13 est ainsi modifié : 1° Au I, après les mots : « des assurances sociales », sont insérés les mots : « et des allocations familiales » ; 2° Au quatrième alinéa du III, les mots : « la somme des taux de cotisations patronales dues au titre des assurances sociales », sont remplacés par le coefficient : « 0,281 » ; 3° Au dernier alinéa du même III, les mots : « par décret dans la limite de la valeur maximale définie ci-dessus », sont remplacés par les mots « à 0,26 ». F. - Au premier alinéa de l’article L. 131-7, la date : « 1er octobre 2012 » est remplacée par la date : « 1er janvier 2011 ». III. - Le code rural et de la pêche maritime, dans sa rédaction issue de l’article 2 de la loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012, est ainsi modifié : A. - L’article L. 741-3 est ainsi rédigé : « Art. L. 741-3. - Les cotisations prévues à l’article L. 741-2 sont calculées, selon des modalités fixées par décret, en pourcentage des rémunérations soumises à cotisations d’assurances sociales des salariés agricoles. » B. - A l’article L. 741-4, après les mots : « des articles », est insérée la référence : « L. 241-13, ». IV. - Le code général des impôts, dans sa rédaction issue de l’article 2 de la loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012, est ainsi modifié : A. - A la fin de l’article 278, le taux : « 21,20 % » est remplacé par le taux : « 19,60 % ». B. - Le 1 du I de l’article 297 est ainsi modifié :
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 1° Au premier alinéa du 5°, le taux : « 8,7 % » est remplacé par le taux : « 8 % » ; 2° Au premier alinéa du 6°, le taux : « 14,1 % » est remplacé par le taux : « 13 % ». C. - Le I bis de l’article 298 quater est ainsi modifié : 1° Au 1°, le taux : « 4,73% » est remplacé par le taux : « 4,63% » ; 2° Au 2°, le taux : « 3,78% » est remplacé par le taux : « 3,68% ». D. - Le tableau du second alinéa de l’article 575 A est ainsi rédigé :
 
@@ -3328,7 +3202,6 @@ V. - Le dernier alinéa du I de l’article L. 1615-6 du code général des coll
 - une part correspondant à un taux de 1 % à la Caisse nationale des allocations familiales.
 
 <!-- p. 149 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 149 -->
 
 ##### Évaluation préalable de l’article :
 
@@ -3367,7 +3240,6 @@ De plus, l’augmentation de la TVA aurait davantage concerné les ménages les 
 [^1]: 1 Le quintile des ménages de niveau de vie le plus élevé consomme moins de deux tiers de son revenu disponible alors que le quintile de niveau de vie le plus faible le consomme entièrement (cf. « Les inégalités entre ménages dans les comptes nationaux », Insee Première n° 1265, novembre 2009).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 1.3.2 La mesure était insuffisamment ciblée et son efficacité sur la compétitivité des entreprises discutable au regard de ses effets de second tour.
 
@@ -3410,7 +3282,6 @@ Une fois décidée la suppression de la TVA dite « sociale », du fait notammen
 [^2]: 2 « Addressing Fiscal Challenges to Reduce Economic Risks », FMI, Fiscal Monitor, September 2011.
 
 <!-- p. 151 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 151 -->
 
 ##### 2.2 Description des avantages/inconvénients des différentes options
 
@@ -3447,7 +3318,6 @@ En effet, ce retour serait conforme, d’une part, s’agissant du seuil minimal
 L’entrée en vigueur intervient au lendemain de la publication de la présente loi de finances rectificative et a pour effet de supprimer des modifications du droit existant au 1er janvier 2012 qui n’étaient pas encore entrées en vigueur.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 4. Impact de la disposition envisagée
 
@@ -3494,7 +3364,6 @@ En évitant une hausse de prix, la suppression de la hausse de la TVA est favora
 Par ailleurs, le maintien de la hausse du prélèvement social sur les revenus du patrimoine et les produits de placement aura un faible effet sur le pouvoir d’achat des ménages car les revenus du capital ne constituent que 10 % des revenus des ménages. De plus, cet effet devrait majoritairement concerner les ménages aisés, qui concentrent la large majorité des revenus du capital (72 % des revenus des capitaux mobiliers et 96 % des gains de levée d’option et plus-values sont touchés par les 10 % des ménages les plus aisés). La hausse du taux de prélèvement social sur les revenus du capital renforce ainsi la progressivité du système de financement de la protection sociale, ce qui va dans le sens d’une plus forte redistribution.
 
 <!-- p. 153 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 153 -->
 
 ##### 4.1.3 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -3547,7 +3416,6 @@ Aucune consultation facultative n’a été réalisée pour ce projet d’articl
 Les textes pris pour application de l’article 2 de la loi n° 2012-354 de finances rectificative pour 2012 seront modifiés en conséquence.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -3558,14 +3426,12 @@ Les caisses de sécurité sociale (Urssaf, caisses MSA) assureront la diffusion 
 Aucune modalité particulière de suivi n’est nécessaire s’agissant de l’abrogation d’un dispositif non encore entré en vigueur.
 
 <!-- p. 155 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 155 -->
 
 #### Article 2 : Suppression des allègements sociaux attachés aux heures supplémentaires et complémentaires de travail
 
 I. - Le code de la sécurité sociale est ainsi modifié : A. - L’article L. 241-17 est abrogé. B. - L’article L. 241-18 est ainsi modifié : 1° Le I est ainsi rédigé : « I. - Dans les entreprises employant moins de 20 salariés, toute heure supplémentaire effectuée par les salariés mentionnés au II de l'article L. 241-13 ouvre droit à une déduction forfaitaire des cotisations patronales à hauteur d’un montant fixé par décret. « La déduction s’applique : « 1° Aux heures supplémentaires de travail définies à l’article L. 3121-11 du code du travail ; « 2° Pour les salariés relevant de conventions de forfait annuel en heures prévues à l’article L. 3121-42 du même code, aux heures effectuées au-delà de 1 607 heures ; « 3° Aux heures effectuées en application du troisième alinéa de l’article L. 3123-7 du même code ; « 4° Aux heures supplémentaires mentionnées à l’article L. 3122-4 du même code, à l’exception des heures effectuées entre 1 607 heures et la durée annuelle fixée par l’accord lorsqu’elle lui est inférieure. » 2° Au début du II, sont insérés les mots : « Dans les mêmes entreprises, ». 3° A la fin du II, les mots : « dans les conditions prévues par le second alinéa du 1° du I du même article 81 quater », sont remplacés par les mots : « relevant d’une convention de forfait annuel en jours, au-delà du plafond de deux cent dix-huit jours mentionné à l’article L. 3121-44 du code du travail, dans les conditions prévues à l’article L. 3121-45 du même code ». 4° Le deuxième alinéa du IV est remplacé par deux alinéas ainsi rédigés : « Les I et II sont applicables sous réserve du respect par l’employeur des dispositions légales et conventionnelles relatives à la durée du travail, et sous réserve que l’heure supplémentaire effectuée fasse l’objet d’une rémunération au moins égale à celle d’une heure non majorée. « Ils ne sont pas applicables lorsque les salaires ou éléments de rémunération qui y sont mentionnés se substituent à d’autres éléments de rémunération au sens de l'article L. 242-1, à moins qu'un délai de douze mois ne se soit écoulé entre le dernier versement de l’élément de rémunération en tout ou partie supprimé et le premier versement des salaires ou éléments de rémunération précités. » 5° Au début du dernier alinéa du IV, les mots : « de la majoration mentionnée au I du présent article » sont remplacés par les mots : « des déductions mentionnées aux I et II ». 6° Le V est ainsi rédigé : « V. - Le bénéfice des déductions mentionnées aux I et II est subordonné, de la part de l’employeur, à la mise à la disposition des agents chargés du contrôle mentionnés à l’article L. 243-7 du présent code et à l’article L. 724-7 du code rural et de la pêche maritime d’un document en vue du contrôle de l’application du présent article. » 7° Il est ajouté un VI ainsi rédigé : « VI. - Un décret fixe les modalités d’application du présent article ainsi que les modalités selon lesquelles les heures supplémentaires effectuées par les salariés affiliés au régime général dont la durée du travail ne relève pas des dispositions du titre II du livre Ier de la troisième partie du code du travail ou du chapitre III du titre Ier du livre VII du code rural et de la pêche maritime ouvrent droit aux déductions mentionnées au présent article. » C. - L’article L. 711-13 est ainsi rédigé : « Art. L. 711-13. - Un décret fixe les conditions d’application des articles L. 241-13 et L. 241-18 aux employeurs relevant des régimes spéciaux de sécurité sociale des marins, des mines et des clercs et employés de notaires. »
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 II. - À l’article L. 741-15 du code rural et de la pêche maritime, la référence : « L. 241-17, » est supprimée. III. - A.- Au titre de l’année 2012, l’affectation prévue au 2° du II de l’article 53 de la loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008 est limitée à une fraction égale à 42,11 %. B. - Le même article 53 est abrogé à compter du 1er janvier 2013. C. - Le j du 7° de l’article L. 131-8 du code de la sécurité sociale est abrogé à compter du 1er janvier 2013. IV. - Pour l’année 2012, une fraction égale à 340 988 999,21 euros du produit de la contribution mentionnée à l’article 235 ter ZC du code général des impôts est affectée, après déduction de la fraction mentionnée au A du III du présent article, au financement des sommes restant dues par l’État aux caisses et régimes de sécurité sociale retracées à l’état semestriel du 31 décembre 2011 au titre des mesures dont la compensation est prévue par ce même article. V. - A.- Les I et II s’appliquent aux rémunérations perçues à raison des heures supplémentaires de travail effectuées à compter du 1er septembre 2012. B. - Toutefois, lorsque la période de décompte du temps de travail ne correspond pas au mois calendaire et est en cours au 1er septembre 2012, les articles L. 241-17 et L. 241-18 du code de la sécurité sociale et L. 741-15 du code rural et de la pêche maritime dans leur rédaction en vigueur antérieurement à l'entrée en vigueur de la présente loi demeurent applicables à la rémunération des heures supplémentaires et complémentaires de travail versée jusqu'à la fin de la période de décompte du temps de travail en cours, et au plus tard le 31 décembre 2012.
 
@@ -3588,7 +3454,6 @@ Ces dispositions prévoient :
 Ces dispositions ont été complétées par la loi n° 2008-111 du 8 février 2008 pour le pouvoir d’achat qui permet aux salariés et à leurs employeurs de bénéficier des avantages fiscaux et sociaux prévus par l’article 1er de la loi TEPA pour les rémunérations versées en contrepartie de la conversion en argent (monétisation) des droits inscrits jusqu’au
 
 <!-- p. 157 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 157 -->
 
 31 décembre 2009 sur un compte épargne temps et de la monétisation de tout ou partie de leur repos compensateur de remplacement.
 
@@ -3623,7 +3488,6 @@ Les déclarations d’heures supplémentaires (par le biais de diverses sources 
 [^3]: 3 L’évaluation des dispositifs de promotion des heures supplémentaires prévus par l’article premier de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat : rapport d’information du comité d’évaluation et de contrôle des politiques publiques, par MM. Jean-Pierre Gorges et Jean Mallot, députés, enregistré à l’Assemblée nationale le 30 juin 2011, 178 p. 4 Rapport du Comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011, 357 p. Voir l’annexe J, fiche n° DF 87 : « Exonération d’impôt sur le revenu des heures (et jours) supplémentaires et des heures complémentaires de travail et exonérations sociales de ces mêmes revenus ». 5 Constat fait par exemple par le Conseil des prélèvements obligatoires dans son rapport « Entreprises et niches fiscales et sociales » d’octobre 2010, p. 227-228. 6 L’évaluation des dispositifs de promotion des heures supplémentaires, op. cit., p. 68.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 Des études ont cherché à corriger l’évolution des heures supplémentaires de ces effets de déclaration7 ; au regard de leurs résultats, il ne semble pas que l’incitation à réaliser des heures supplémentaires (à supposer qu’elle ait pu exister, dès lors que le recours aux heures supplémentaires constitue une prérogative de l’employeur) ait produit une augmentation mesurable significative du volume d’heures travaillées ou du nombre d’heures supplémentaires effectives. L’analyse sur ce point est toutefois délicate, notamment parce que le volume d’heures supplémentaires avant le dispositif n’était qu’imparfaitement connu et que le recours aux heures supplémentaires, très sensible à la conjoncture, a nécessairement fléchi consécutivement à la crise économique postérieure à l’entrée en vigueur du dispositif.
 
@@ -3656,7 +3520,6 @@ La révision immédiate des exonérations d’impôt sur le revenu n’apparait 
 [^7]: 7 Cf. notamment « Rapport du Comité d’évaluation des dépenses fiscales et des niches sociales », juin 2011, fiche spécifique aux exonérations relatives aux heures supplémentaires. 8 Note de l’Institut des politiques publiques de mars 2012 : « La défiscalisation des heures supplémentaires : les enseignements de l’expérience française ». 9 L’évaluation des dispositifs de promotion des heures supplémentaires, op. cit., p. 85-86. 10 Ibid., p. 88 et s. 11 Ibid., p. 97 à 101. 12 L’évaluation des dispositifs de promotion des heures supplémentaires, op. cit.,,p. 111. Le Conseil des prélèvements obligatoires fait le même constat dans son rapport « Entreprises et niches fiscales et sociales » d’octobre 2010 p.229.
 
 <!-- p. 159 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 159 -->
 
 ###### 2. Options possibles et nécessité de légiférer
 
@@ -3695,7 +3558,6 @@ Compte tenu des objectifs de réduction des déficits publics, du peu d’effica
 [^13]: 13 « Rapport du Comité d’évaluation des dépenses fiscales et des niches sociales », juin 2011, p. 64 de la fiche concernant les exonérations relatives aux heures supplémentaires.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 3. Dispositif juridique
 
@@ -3745,7 +3607,6 @@ L’exonération de cotisations salariales et patronales était compensée à la
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 161 -->
 
 ###### 4. Impact de la disposition envisagée
 
@@ -3798,7 +3659,6 @@ Pour 2012, l’économie en comptabilité nationale s’établit à 980 M€ mai
 [^14]: 14 La déduction patronale sur le champ du régime général a représenté un coût pour les finances sociales de 720 M€ en 2011. Sur ce même champ, l’exonération sociale salariale a représenté un coût de 2 463 M€ cette même année. S’agissant de l’exonération patronale, les entreprises employant moins de 20 salariés en ont bénéficié pour 65 % de son montant. Une déduction forfaitaire limitée à 1,5 € par heure supplémentaire se traduira par un coût annuel global de 518 M€ en année pleine. Ce chiffre ne tient compte que du régime général (la prise en compte des autres régimes est un facteur majorant, de l’ordre de 8 %) mais elle repose par ailleurs sur une hypothèse de maintien en niveau du nombre d’heures supplémentaires effectuées (facteur minorant, car il est attendu une évolution à la baisse). Sources : Acoss stat, n° 126, 133, 139, 146, 150, « Les heures supplémentaires ».
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 <!-- tableau id=p162-t152 pages=162 -->
 | (En M€) › Taxe affectée | 2012 avant réforme › Taux transféré | 2012 avant réforme › Montant 2012 |
@@ -3853,7 +3713,6 @@ L’impact sur la gestion dans les entreprises employant 20 salariés ou plus se
 Aucun suivi n’est nécessaire.
 
 <!-- p. 163 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 163 -->
 
 #### Article 3 : Contribution exceptionnelle sur la fortune au titre de l’année 2012
 
@@ -3886,7 +3745,6 @@ L’ISF a succédé à l'impôt sur les grandes fortunes (IGF) créé en 1982. C
 15 Ce seuil d’assujettissement à l’ISF résulte de la première loi de finances rectificative pour 2011 (n° 2011-900 du 29 juillet 2011). Il s’établissait à 800 000 € en 2010.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 l’article 1er de la première loi de finances rectificative pour 2011 (n° 2011-900 du 29 juillet 2011) : à compter de 2012, l’ISF est calculé selon un barème en taux moyen applicable au premier euro de patrimoine et dont les taux s’établissent à 0,25 % entre 1,3 M€ et 3 M€ de patrimoine et 0,50 % au-delà, avec deux décotes permettant de lisser les effets de seuil. Tous les biens du foyer fiscal sont pris en compte (biens immobiliers, fonds de commerce, devises, etc.), à l'exclusion de ceux expressément exonérés – pour tout ou partie – par le code général des impôts (objets d’art, d’antiquités, de collection, bois et forêts, titres reçus en contrepartie de souscriptions au capital de PME, droits de propriété littéraire, biens professionnels sous certaines conditions …). Les biens immobiliers sont évalués à leur valeur de marché, la résidence principale bénéficiant d’un abattement de 30 %. Les meubles meublants (armoires, mobilier de cuisine, piano, etc.) sont, en l'absence de déclaration spécifique, estimés à 5 % du patrimoine brut déclaré.
 
@@ -3925,7 +3783,6 @@ L’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux l
 Sans objet.
 
 <!-- p. 165 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 165 -->
 
 ##### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’Etat)
 
@@ -3982,7 +3839,6 @@ La réforme proposée n’a pas d’incidence environnementale.
 16 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 4.2 Evaluation des conséquences pour les administrations publiques concernées
 
@@ -4034,7 +3890,6 @@ Aucun texte d’application n’est nécessaire.
 Disposition applicable au titre de la seule année 2012.
 
 <!-- p. 167 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 167 -->
 
 #### Article 4 : Aménagements des droits de mutation à titre gratuit
 
@@ -4051,7 +3906,6 @@ La liquidation des droits de mutation à titre gratuit s’effectue selon le bar
 Les abattements précédents, comme ceux applicables sur la part reçue en l’absence d’abattement personnel spécifique (1 594 € en 2012), sur la part reçue par donation par chacun des petits-enfants (31 865 € en 2012), sur la part reçue par donation par chacun des arrières petits-enfants (5 310 € en 2012) ou sur celle reçue par donation par le conjoint ou le partenaire lié au donateur par un PACS (80 724 € en 2012), sont actualisés chaque année dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu, c’est-à-dire en pratique en fonction de l’indice des prix hors tabacs. Il en est de même des limites d’exonération des dons familiaux en numéraire qui peuvent être consentis tous les dix ans à un même bénéficiaire en franchise de droits (31 865 €) et de la limite au-delà de laquelle l’exonération partielle des transmissions de biens ruraux donnés à bail à long terme ou de parts de groupements fonciers agricoles est réduite de 75 % à 50 % (limite de 101 897 € en 2012).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 Par ailleurs, un mécanisme de rappel fiscal s’applique lorsque des donations ont été consenties par le donateur ou le défunt au même bénéficiaire (donataire, héritier ou légataire) depuis moins de dix ans.
 
@@ -4096,7 +3950,6 @@ L’article 7 de la loi précitée a consisté à augmenter de six à dix ans le
 * La dernière modification de l’article 776 A résulte de la dernière loi de finances rectificative pour 2010 (n° 2010-1658 du 29 décembre 2010) qui a complété et clarifié l’article définissant le régime fiscal applicable aux donations-partages transgénérationnelles. Ainsi, le deuxième alinéa dispose que les donations-partages transgénérationnelles incorporant des donations antérieures sont soumises au droit de partage, et non aux droits de mutation à titre gratuit, y compris lorsque la convention prévoit la réattribution du bien initialement donné au profit d’un descendant du premier donataire (disposition applicable aux donations-partages consenties depuis le 1er janvier 2007). En outre, le troisième alinéa du même article prévoit que, par exception, la réattribution du bien à un descendant du donataire initial est soumise aux droits de mutation à titre gratuit lorsque la donation initiale remonte à moins de six ans (disposition applicable aux donations-partages consenties depuis le 15 décembre 2010).
 
 <!-- p. 169 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 169 -->
 
 ** L’article 776 ter, créé par la loi de finances rectificative pour 2006 (n° 2006-1771 du 30 décembre 2006), dispose que les donations de moins de six ans consenties aux petits-enfants en application de l’article 1078-4 du code civil ne sont pas rapportables dans la succession de leur père et mère. Cet article n’a depuis fait l’objet d’aucune modification.
 
@@ -4137,7 +3990,6 @@ Option 1 : baisse des abattements pour les ramener à leur niveau précédant la
 Option 2 : baisse des abattements à un niveau intermédiaire entre leur niveau actuel et celui précédant la « loi TEPA » du 21 août 2007, soit 100 000 €, en maintenant ou non le principe d’actualisation annuelle du tarif des droits de mutation à titre gratuit ainsi que des différents abattements et limites applicables en la matière.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### b. S’agissant du rappel fiscal des donations
 
@@ -4194,7 +4046,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 171 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 171 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -4255,7 +4106,6 @@ Dès lors, certaines transmissions par donation pourront être repoussées pour 
 17 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d’outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -4303,7 +4153,6 @@ Réduction du montant de l’abattement de 159.325 € prévu à l’article 779
 - 130 M€ en 2012, 440 M€ en 2013 et 430 M€ à compter de 2014 au titre des droits de donation. Passage de 10 à 15 ans du rappel fiscal des donations Le rendement du passage de dix à quinze ans du délai du rappel fiscal des donations consenties entre les mêmes personnes n’est pas estimé faute de données disponibles. Suppression du dispositif progressif d’application du rappel fiscal, dit « de lissage » Le coût du dispositif progressif d’application du rappel fiscal, dit « de lissage », a été estimé à 100 M€ en année pleine lors du vote de la loi de finances rectificative n° 2011-900 pour 2011. Sa suppression à compter de l’entrée en vigueur de la loi est estimé à 80 M€ en 2013 et à 100 M€ à compter de 2014. Rendement total de l’article 18 Source : DGFIP.
 
 <!-- p. 173 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 173 -->
 
 Au final, le rendement de l’ensemble des mesures proposées est estimé à 140 M€ en 2012, 1 220 M€ en 2013 et 1 425 M€ à compter de 2014.
 
@@ -4332,14 +4181,12 @@ Les dispositions nouvelles issues du présent article ne requièrent pas de moye
 Mesure pérenne, applicable aux donations consenties et aux successions ouvertes à compter de la date de publication de la loi (réduction à 100 000 € de l’abattement en ligne directe, suppression du « lissage », délai porté de 10 à 15 ans pour le rappel fiscal des donations et le renouvellement de l’exonération des dons familiaux de sommes d’argent) ou aux donations consenties et aux successions ouvertes à compter du 1er janvier 2013 (suppression de l’indexation annuelle des tarifs, abattements et limites).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 5 : Suppression de la retenue à la source applicable aux distributions de dividendes de source française à des organismes de placement collectif en valeurs mobilières (OPCVM), organismes de placement collectif immobilier (OPCI) ou sociétés d’investissement à capital fixe (SICAF) étrangers et création d’une contribution additionnelle à l’impôt sur les sociétés sur les montants distribués
 
 I. – Le code général des impôts est ainsi modifié : A. Le premier alinéa du 2 de l’article 119 bis, est ainsi modifié : 1° Après les mots : « siège en France », la fin de la phrase est ainsi rédigée : « , autres que des organismes de placement collectif constitués sur le fondement d’un droit étranger situés dans un Etat membre de l’Union européenne ou dans un autre Etat ou territoire ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales et qui satisfont simultanément aux deux conditions suivantes : « 1° Lever des capitaux auprès d’un certain nombre d’investisseurs en vue de les investir, conformément à une politique d’investissement définie, dans l’intérêt de ces investisseurs ; « 2° Présenter des caractéristiques similaires à celles d’organismes de placement collectif de droit français relevant du 1, du 5 ou du 6 du I de l’article L. 214-1 du code monétaire et financier. « La retenue à la source s’applique également lorsque ces produits sont payés hors de France dans un Etat ou territoire non coopératif au sens de l’article 238-0 A. » ; 2° La seconde phrase constitue un alinéa. B. Au II des articles 137 bis et 137 ter, les mots : « dont le domicile fiscal ou le siège social est situé hors de France métropolitaine et des départements d’outre-mer » sont supprimés. C. Le II de l’article 163 quinquies C est ainsi modifié : 1° Le premier alinéa du 1 est complété par les mots : « ou, lorsqu’elles sont payées dans un Etat ou territoire non coopératif au sens de l’article 238-0 A, à la retenue à la source prévue au 2 de l’article 119 bis » ; 2° Le dernier alinéa du 2 est complété par les mots : « ainsi qu’aux distributions mentionnées au premier alinéa du 1 payées dans un Etat ou territoire non coopératif au sens de l’article 238-0 A ». D. Au premier alinéa de l’article 163 quinquies C bis, après les mots : « d’impôt sur le revenu et », sont insérés les mots : « , sauf si elles sont payées dans un Etat ou territoire non coopératif au sens de l’article 238-0 A, ». E. Après l’article 235 ter ZC, il est inséré un article 235 ter ZCA ainsi rédigé : « Art. 235 ter ZCA.– I. – Les sociétés ou organismes français ou étrangers passibles de l’impôt sur les sociétés en France, à l’exclusion de ceux mentionnés au I de l’article L. 214-1 du code monétaire et financier, ainsi que de ceux qui satisfont à la définition des micro, petites et moyennes entreprises données à l’annexe I au règlement (CE) n° 800/2008 de la Commission du 6 août 2008, sont assujettis à une contribution additionnelle à cet impôt au titre des montants qu’ils distribuent au sens des articles 109 à 117. « Cette contribution est égale à 3 % des montants distribués après déduction des montants distribués exonérés de retenue à la source en application de l’article 119 ter, et de ceux éligibles au régime prévu aux articles 145 et 216 à la condition qu'ils proviennent de titres de participation représentant au moins 10 % du capital de la société émettrice ou respectant la condition prévue au 9 de l’article 145 pour les entités visées à ce même 9. « Pour les bénéfices réalisés en France par les sociétés étrangères et réputés distribués en application du 1 de l’article 115 quinquies, la contribution est assise sur les montants qui cessent d’être à la disposition de l’exploitation française. « II. – Les crédits d’impôt de toute nature ainsi que la créance mentionnée à l’article 220 quinquies et l’imposition forfaitaire annuelle mentionnée à l’article 223 septies ne sont pas imputables sur la contribution. « III. – La contribution est établie, contrôlée et recouvrée comme l’impôt sur les sociétés et sous les mêmes garanties et sanctions. « Elle est payée spontanément au comptable public compétent, au plus tard le dernier jour du deuxième mois qui suit celui de la mise en paiement de la distribution.
 
 <!-- p. 175 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 175 -->
 
 « Pour l’application du deuxième alinéa, les sommes réputées distribuées au titre d’un exercice au sens des articles 109 à 117 sont considérées comme mises en paiement à la clôture de cet exercice. » F. Au premier alinéa de l’article 213, après la référence : « 235 ter ZAA », sont insérés les mots : « , la contribution additionnelle à l’impôt sur les sociétés sur les montants distribués mentionnée à l’article 235 ter ZCA ». II. – Les dispositions des A à D du I sont applicables aux produits, sommes, valeurs et distributions versés à compter de la date de la publication de la présente loi. Les dispositions du E du I s’appliquent aux montants distribués dont la mise en paiement est intervenue à compter de la date de la publication de la présente loi et les dispositions du F du I s’appliquent aux exercices clos à compter de cette même date.
 
@@ -4364,7 +4211,6 @@ A. Actuellement, les OPCVM français (SICAV et FCP) ainsi que les organismes de 
 Par un arrêt du 10 mai 2012 (C-338/11 à C-347/11), la Cour de justice de l’Union européenne (CJUE) a jugé que la liberté de circulation des capitaux garantie par le droit communautaire s’opposait à la législation française qui soumet à une retenue à la source les dividendes de source française lorsqu’ils sont versés à des organismes de placement collectif en valeurs mobilières (SICAV et FCP)  non-résidents tandis que ces mêmes dividendes n’y sont pas soumis lorsqu’ils sont versés à des OPCVM résidents de France19. 19 La CJUE a précisément jugé que « les articles 63 TFUE et 65 TFUE doivent être interprétés en ce sens qu’ils s’opposent à une réglementation d’un Etat membre qui prévoit l’imposition, au moyen d’une retenue à la source, des dividendes d’origine
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 Par suite, il appartient à la France de prendre les mesures permettant de rétablir une égalité de traitement entre le régime fiscal applicable aux dividendes versés à des OPCVM résidents et à ceux distribués à des OPCVM non-résidents ainsi qu’entre le régime applicable aux autres organismes pour lesquels la même différence de traitement peut être observée (OPCI et SICAF).
 
@@ -4395,7 +4241,6 @@ option 1 : suppression de la RAS appliquée aux distributions de dividendes de s
 nationale lorsqu’ils sont perçus par des organismes de placement collectif en valeurs mobilières résidents dans un autre Etat, alors que de tels dividendes sont exonérés d’impôts dans le chef des organismes de placement collectif en valeurs mobilières résidents dans le premier Etat. »
 
 <!-- p. 177 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 177 -->
 
 ##### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -4444,7 +4289,6 @@ Cet article vise notamment à mettre la législation française en conformité a
 20 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d’outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 4. Impact de la disposition envisagée
 
@@ -4494,7 +4338,6 @@ Néant
 Le chiffrage du rendement de la nouvelle contribution est réalisé sur la base du montant de dividendes versés par les entreprises du CAC 40, faute de pouvoir déterminer avec précision l’assiette de la contribution. Il s’agit donc d’un minorant certain. La capitalisation boursière des entreprises françaises est principalement concentrée sur les entreprises du CAC 40, qui représente environ 1 000 Mds€. Le rendement moyen des actions serait de 3 à 4 % par an, soit un flux total de dividendes 21 Source : AMF, liste des produits européens autorisés en France au 19 juin 2012. 22 Source : AFG.
 
 <!-- p. 179 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 179 -->
 
 versés par les entreprises françaises de 37 Mds€ en moyenne environ (35,5 Mds€ au titre de  2009 et 40 Mds€ environ au titre de 2010 pour les entreprises du CAC 40). L’application du taux de 3 % à cette assiette permet d’estimer le rendement de la nouvelle contribution à 37 Mds€ * 3 % = 1,1 Md€ en année pleine. Le coût de la suppression parallèle de la retenue à la source actuelle sur les OPCVM, OPCI et SICAF étrangers est estimé entre 800 M€ et 1 Md€. Compte tenu de ce qui précède, il est estimé qu’en année pleine la mesure est neutre pour le budget de l’Etat.
 
@@ -4523,7 +4366,6 @@ Ce dispositif ne requiert pas de moyens particuliers pour sa mise en œuvre.
 Dispositions pérennes.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 6 : Doublement du taux de la taxe sur les transactions financières
 
@@ -4560,7 +4402,6 @@ La taxe sur les acquisitions d’actions couvre les transactions sur les actions
 - les opérations de pensions et prêts-emprunts de titres utilisées pour le refinancement ;
 
 <!-- p. 181 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 181 -->
 
 - les opérations réalisées par les infrastructures de marché (chambre de compensation, dépositaire central) dans le cadre de leur activité réglementée qui vise à assurer le bon fonctionnement des marchés ;
 
@@ -4595,7 +4436,6 @@ Le présent article propose de modifier l’article 235 ter ZD du CGI sur la tax
 Le présent article de modification de la TTF s’inscrit dans la dynamique européenne de mise en place d’un système commun de taxe sur les transactions financières présenté en septembre 2011 dans une proposition de directive en cours de négociation. Le projet de directive européenne propose une taxe à base large, couvrant l’ensemble des transactions financières (actions, obligations, produits dérivés, produits structurés) qu’elles soient réalisées sur des marchés organisés (marchés réglementés, plateformes alternatives) ou de gré à gré. La taxe serait exigible au moment de la transaction et serait due dès lors qu’au moins une partie à l’opération est résidente dans l’Union européenne, quel que soit le lieu de réalisation de la transaction. Les taux de la taxe, due à la fois par l’acquéreur et le vendeur, seraient, pour chaque partie, de 0,01 % pour les dérivés et de 0,1 % pour les actions et obligations, soit 0,2 % globalement, ce qui est le taux auquel le présent texte envisage de taxer les transactions qui sont dans le champ de la taxe. La proposition de la Commission prévoit de laisser aux Etats membres la responsabilité de la collecte et du recouvrement de la taxe. Le produit de la taxe est estimé à un montant de 57 Mds€ en année pleine pour l’ensemble de l’UE. La taxe mise en place par la loi de finances n° 2012-354 rectificative pour 2012 du 14 mars 2012, porte sur un périmètre plus réduit, à un taux plus faible que la proposition de la Commission. C’est pourquoi cette taxe nationale ne peut qu’être considérée comme une étape vers une taxe plus ambitieuse, impliquant d’autres Etats européens et portant sur une assiette plus large.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -4652,7 +4492,6 @@ Néant.
 23 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d’outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 183 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 183 -->
 
 ##### 4.2 Evaluation des conséquences pour les administrations publiques concernées
 
@@ -4703,7 +4542,6 @@ Les modifications de l’article 235 ter ZD du CGI n’appellent pas d’autres 
 24 Les paramètres de coûts de transaction et d’élasticité retenus dans la littérature économique sont très variables : Schulmeister et al. (A General Financial Transaction Tax, WIFO, 2008) recensent des élasticités totales des volumes aux coûts de transaction allant de -0,25 à -1,65.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -4712,7 +4550,6 @@ Néant. 6.3  Modalités de suivi de la disposition (durée d’application, éva
 Disposition pérenne.
 
 <!-- p. 185 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 185 -->
 
 #### Article 7 : Création d’une contribution exceptionnelle due par certains établissements de crédit
 
@@ -4739,7 +4576,6 @@ Le rendement actuel de la taxe de risque systémique est relativement faible par
 L’objectif poursuivi consiste à faire contribuer les établissements de crédit à l’effort budgétaire nécessaire dans le cadre du redressement des finances publiques.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 2. Options possibles et nécessité de légiférer
 
@@ -4800,7 +4636,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 26 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d’outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 187 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 187 -->
 
 ###### 4. Impact de la disposition envisagée
 
@@ -4870,7 +4705,6 @@ Le dispositif proposé n’exige pas de moyens supplémentaires.
 Les mesures envisagées ont vocation à s’appliquer tant que le dispositif lui-même sera applicable.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 8 : Contribution exceptionnelle sur la valeur des stocks de produits pétroliers
 
@@ -4903,7 +4737,6 @@ La présente contribution, destinée à produire une recette de 550 M€ en 2012
 Option 1 : Reconduction d’une contribution exceptionnelle sur la provision pour hausse des prix ;
 
 <!-- p. 189 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 189 -->
 
 Option 2 : Création d’une taxe sur le volume de produits pétroliers en cours de stockage ; Option 3 : Création d’une taxe exceptionnelle sur la valeur monétaire des stocks de produits pétroliers détenus au 31 décembre 2011.
 
@@ -4944,7 +4777,6 @@ Seuls les produits pétroliers stockés dans des installations situées en Franc
 27 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d’outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 <!-- tableau id=p190-t114 pages=190 -->
 | Application dans les collectivités d’outre-mer : | Application dans les collectivités d’outre-mer : |
@@ -5010,7 +4842,6 @@ La mise en place de ce dispositif ne requiert aucune consultation obligatoire.
 Aucune consultation facultative n’a été menée.
 
 <!-- p. 191 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 191 -->
 
 ###### 6. Mise en œuvre de la disposition
 
@@ -5027,14 +4858,12 @@ Le dispositif ne requiert pas de moyens particuliers pour sa mise en œuvre.
 Cette disposition ne sera applicable qu’au titre de l’année 2012.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 9 : Versement anticipé de contribution exceptionnelle sur l’impôt sur les sociétés
 
 I. – Le code général des impôts est ainsi modifié : A. Le deuxième alinéa du III de l’article 235 ter ZAA est supprimé. B. Après l'article 1668 A, il est rétabli un article 1668 B ainsi rédigé : « Art. 1668 B.- La contribution mentionnée à l'article 235 ter ZAA est payée spontanément au comptable public compétent, au plus tard à la date prévue au 2 de l'article 1668 pour le versement du solde de liquidation de l'impôt sur les sociétés. « Elle donne lieu à un versement anticipé à la date prévue pour le paiement du dernier acompte d'impôt sur les sociétés de l'exercice ou de la période d'imposition. « Le montant du versement anticipé est fixé à : « a. Pour les entreprises ayant réalisé un chiffre d’affaires compris entre 250 millions d'euros et 1 milliard d'euros au cours du dernier exercice clos ou de la période d’imposition, ramené s’il y a lieu à douze mois, aux trois quarts du montant de la contribution exceptionnelle estimée au titre de cet exercice déterminée selon les modalités prévues au I de l’article 235 ter ZAA ; « b. Pour les entreprises ayant réalisé un chiffre d’affaires supérieur à 1 milliard d'euros au cours du dernier exercice clos ou de la période d’imposition, ramené s’il y a lieu à douze mois, à 95 % du montant de la contribution exceptionnelle estimée au titre de cet exercice déterminée selon les modalités prévues au I de l’article 235 ter ZAA. « Pour l’application des dispositions prévues aux quatrième à sixième alinéas, le chiffre d’affaires est apprécié, pour la société mère d’un groupe mentionné à l’article 223 A, en faisant la somme des chiffres d’affaires de chacune des sociétés membres de ce groupe. » C. Après l’article 1731 A, il est inséré un article 1731 A bis ainsi rédigé : « Art. 1731 A bis.- L'intérêt de retard prévu à l'article 1727 et la majoration prévue à l'article 1731 sont appliqués à la différence entre, d'une part, respectivement trois quarts ou 95 % du montant de la contribution exceptionnelle sur l’impôt sur les sociétés due au titre d'un exercice et, d'autre part, respectivement trois quarts ou 95 % du montant de cette contribution estimée au titre du même exercice servant de base au calcul du versement anticipé en application de l'article 1668 B, sous réserve que cette différence soit supérieure à 20 % de ce même montant dû et à 400 000 € lorsque la société réalise un chiffre d'affaires supérieur à 1 milliard d'euros ou à 100 000 € lorsque la société réalise un chiffre d'affaires compris entre 250 millions d'euros et 1 milliard d'euros. Toutefois, ces dispositions ne s'appliquent pas si le montant de la contribution exceptionnelle estimé a été déterminé à partir de l’impôt sur les sociétés lui-même estimé à partir du compte de résultat prévisionnel mentionné à l'article L. 232-2 du code de commerce, révisé dans les quatre mois qui suivent l'ouverture du second semestre de l'exercice, avant déduction de l'impôt sur les sociétés. Pour la société mère d'un groupe mentionné à l'article 223 A, le compte de résultat prévisionnel s'entend de la somme des comptes de résultat prévisionnels des sociétés membres du groupe ». II. – Le I s’applique aux exercices clos à compter du 31 décembre 2012.
 
 <!-- p. 193 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 193 -->
 
 ##### Évaluation préalable de l’article :
 
@@ -5069,7 +4898,6 @@ Option 1 : L’augmentation du taux de la contribution exceptionnelle ne permet 
 28 Il s’agit du taux normal de l’IS de 33,1/3 % et des taux réduits de l’IS de 25 %, 19 %, 15 % et 0 % relatifs notamment à certains profits et plus-values professionnelles.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -5130,7 +4958,6 @@ Cf. 4.1.1.
 29 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 195 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 195 -->
 
 ##### 4.1.3 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -5188,7 +5015,6 @@ Néant.
 Le versement anticipé de contribution exceptionnelle sur l’IS serait applicable pour les exercices clos à compter du 31 décembre 2012 et jusqu’au 30 décembre 2013.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 10 : Suppression de l’avantage fiscal lié à la provision pour investissement
 
@@ -5211,7 +5037,6 @@ En application des dispositions des articles L. 3322-2 et L. 3322-3 du code du t
 - Pour les entreprises de moins de 50 salariés, soumises à titre facultatif à la participation : Le montant de provision pour investissement est, selon les cas, égal à 25 % (ou 50 % pour certains accords conclus à certaines périodes) du montant correspondant à l'application de la formule de droit commun, majoré de 50 % du montant excédentaire.
 
 <!-- p. 197 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 197 -->
 
 - Pour les entreprises ayant conclu un accord de groupe : Les entreprises peuvent convenir d’accorder à leur personnel une participation calculée d’après les résultats d’ensemble du groupe. Dans ce cas, la provision pour investissement est réservée aux entreprises qui ont contribué à la formation d’une participation interentreprises, dans la limite de leur contribution effective à cette participation. Toutefois, lorsqu’un accord est conclu au sein d’un groupe de sociétés fiscalement intégré au sens de l’article 223 A du CGI, chacune des sociétés peut transférer tout ou partie de son droit à constitution de la provision à l’une des autres sociétés du groupe en cause ou à plusieurs d’entre elles (art. 237 bis A-II 5 du CGI).
 
@@ -5236,7 +5061,6 @@ La dépense fiscale prévue au II de l’article 237 bis A du CGI a été jugée
 30 Les immobilisations se définissent comme les biens durables d'une entreprise par opposition à ses valeurs d'exploitation.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 à l’entreprise une capacité d’auto-financement qu’à hauteur de l’économie d’impôt réalisée et non du montant provisionné. Pour garantir une véritable capacité d’auto-financement, ce mécanisme de provisionnement devrait être conditionné à la mise en réserve des sommes provisionnées, ce qui conduirait toutefois à l’alourdir très substantiellement. S’agissant par ailleurs de la vocation incitative à l’investissement de ce dispositif, elle doit être tempérée par l’effet d’aubaine inhérent à ce type de mécanisme, dès lors que toute entreprise qui en remplit les conditions peut pratiquer la provision pour investissement et ce, alors même que son choix d’investir dans les deux ans ne serait pas dicté par cet avantage et qu’elle aurait, en tout état de cause, procédé aux acquisitions projetées. D’une manière générale, le champ des investissements éligibles à ce régime paraît trop large pour atteindre les objectifs recherchés : dans la logique première du législateur, ce mécanisme de provision était destiné à permettre aux entreprises de continuer à investir pour le développement de leur activité, malgré la participation qu’elles accordent à leur personnel. Seuls les investissements « productifs », c’est-à-dire utiles à l’exercice de l’activité de l’entreprise, quelle qu’elle soit, étaient donc intrinsèquement visés. Or, en l’état actuel de sa rédaction, le II de l’article 237 bis A du CGI vise l’ensemble des immobilisations, qu’elles soient ou non utiles à l’activité, ce qui permet par exemple à une entreprise d’utiliser la provision conformément à son objet en l’employant à l’acquisition de titres de participation. Une utilisation aussi large de la provision pour investissement peut donc conduire à la déconnecter de sa vocation première. Enfin, l’impact réel de ce dispositif sur l’investissement ne peut être déterminé et l’avantage définitif qu’il procure paraît excessif au regard des objectifs qui lui sont assignés et de l’impossibilité d’en mesurer l’efficacité réelle.
 
@@ -5277,7 +5101,6 @@ II de l’article 237 bis A du CGI et 171 bis de l’annexe II au CGI.
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes.
 
 <!-- p. 199 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 199 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -5339,7 +5162,6 @@ La mesure ayant pour objectif de mettre un terme à une provision purement fisca
 31 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 Disposition fiscale :
 
@@ -5383,7 +5205,6 @@ Le dispositif ne requiert pas de moyens particuliers pour sa mise en œuvre.
 Disposition pérenne.
 
 <!-- p. 201 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 201 -->
 
 #### Article 11 : Renversement de la charge de la preuve pour les transferts de bénéfices vers les pays à fiscalité privilégiée
 
@@ -5406,7 +5227,6 @@ Le dispositif de l’article 209 B permet d'imposer en France, même lorsqu'ils 
 Le fonctionnement de la clause de sauvegarde applicable hors Union européenne étant complexe, le dispositif actuel est particulièrement difficile à mettre en œuvre. Il appartient en effet à l’administration de démontrer que l’entité établie hors de l’Union européenne n’exerce pas une activité industrielle ou commerciale effective ou lorsqu’elle exerce une telle activité, que les bénéfices ou revenus positifs de l’entité détenue dans un pays à régime fiscal privilégié proviennent principalement de revenus passifs. Or cette preuve est difficile à apporter à défaut d’information suffisante sur l’entité concernée, notamment quant à la provenance de ses revenus.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -5481,7 +5301,6 @@ Inconnus.
 32 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d’outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 203 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 203 -->
 
 ##### 4.1.3 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -5547,14 +5366,12 @@ Le dispositif ne requiert pas de moyens particuliers pour sa mise en oeuvre.
 La présente disposition entrera en vigueur pour une durée indéterminée.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 12 : Lutte contre les transferts abusifs de déficits
 
 I. – Le code général des impôts est ainsi modifié : A. L'article 209 est ainsi modifié : 1° Le b du II est remplacé par les dispositions suivantes : « b. l'activité à l'origine des déficits ou des intérêts dont le transfert est demandé n’a pas fait l’objet par la société absorbée ou apporteuse pendant la période au titre de laquelle ces déficits et ces intérêts ont été constatés, de changement significatif notamment en termes de clientèle, d’emploi, des moyens d’exploitation effectivement mis en œuvre, de nature et de volume d’activité ; » 2° Le II est complété par des c et d ainsi rédigés : « c. l'activité à l'origine des déficits ou des intérêts dont le transfert est demandé est poursuivie par la ou les sociétés absorbantes ou bénéficiaires des apports pendant un délai minimum de trois ans sans faire l’objet, pendant cette période, de changement significatif notamment en termes de clientèle, d’emploi, des moyens d’exploitation effectivement mis en œuvre, de nature et de volume d’activité ; « d. les déficits et intérêts susceptibles d’être transférés ne proviennent ni de la gestion d’un patrimoine mobilier par des sociétés dont l’actif est principalement composé de participations financières dans d’autres sociétés ou groupements assimilés, ni de la gestion d'un patrimoine immobilier. » B. le 5 de l’article 221 est remplacé par les dispositions suivantes : « 5° a) Le changement de l'objet social ou de l'activité réelle d'une société emporte cessation d'entreprise. Il en est de même en cas de disparition des moyens de production nécessaires à la poursuite de l’exploitation pendant une durée de plus de douze mois, sauf en cas de force majeure, ou lorsque cette disparition est suivie d’une cession de la majorité des droits sociaux. « Toutefois, dans les situations mentionnées au premier alinéa, les dispositions de l'article 221 bis sont applicables, sauf en ce qui concerne les provisions dont la déduction est prévue par des dispositions légales particulières ; « b) Le changement d’activité réelle d’une société s’entend notamment : « i) de l’adjonction d’une activité entraînant, au titre de l’exercice de sa survenance ou de l’exercice suivant, une augmentation de plus de 50 % par rapport à l’exercice précédant celui de l’adjonction : « soit du chiffre d’affaires de la société ; « soit de l’effectif moyen du personnel et du montant brut des éléments de l’actif immobilisé de la société ; « ii) de l’abandon ou du transfert, même partiel, d’une ou plusieurs activités entraînant, au titre de l’exercice de sa survenance ou de l’exercice suivant, une diminution de plus de 50 % par rapport à l’exercice précédant celui de l’abandon ou du transfert : « soit du chiffre d’affaires de la société ; « soit de l’effectif moyen du personnel et du montant brut des éléments de l’actif immobilisé de la société ; « c) Sur agrément délivré par le ministre chargé du budget selon les modalités prévues à l'article 1649 nonies, ne sont pas considérées comme emportant cessation d'entreprise : « i) la disparition temporaire des moyens de production pendant une durée de plus de douze mois mentionnée au a) lorsque l’interruption et la reprise sont justifiées par des motivations principales autres que fiscales ; « ii) les opérations mentionnées au b) lorsqu’elles sont indispensables à la poursuite de l’activité à l’origine des déficits et à la pérennité des emplois. » C. L’article 223 I est ainsi modifié : 1° Les trois premiers alinéas du c du 6 sont remplacés par un alinéa ainsi rédigé : « c. les déficits et les intérêts mentionnés au premier alinéa proviennent de la société absorbée ou scindée ou des sociétés membres du groupe auquel il a été mis fin qui font partie du nouveau groupe et pour lesquelles le bénéfice des dispositions prévues au 5 est demandé, sous réserve du respect, par ces sociétés, des conditions mentionnées aux b, c et d du II de l’article 209. » ;
 
 <!-- p. 205 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 205 -->
 
 ##### 2° Le c du 7 est ainsi complété : « , sous réserve du respect, par ces sociétés, des conditions mentionnées aux b, c et d du II de l’article 209. » II. – Le I s’applique aux exercices clos à compter du 4 juillet 2012.
 
@@ -5579,7 +5396,6 @@ Deux cas de pertes définitives de déficits sont prévus : en cas de changement
 - L'activité à l'origine des déficits ou des intérêts dont le transfert est demandé est poursuivie par la ou les sociétés bénéficiaires des apports pendant un délai minimum de trois ans. » - Cas des restructurations de groupes fiscaux Afin de ne pas pénaliser les restructurations de groupes, il est prévu aux articles 223 I-6 (relatif aux fusions et scissions) et 223 I-7 du CGI (relatif aux scissions partielles) la possibilité de transférer, sur agrément, tout ou partie du déficit d’ensemble du groupe fiscal absorbé ou scindé à la société absorbante ou bénéficiaire des apports. En cas de fusion ou scission, l’article 223 I-6 du CGI conditionne notamment l’obtention de cet agrément à la poursuite, par la société absorbante ou bénéficiaire des apports, de l’activité de la société mère absorbée pendant trois ans. Les sociétés membres du groupe absorbé à l’origine de ce déficit d’ensemble doivent quant à elles être membres du nouveau groupe constitué par la société absorbante ou bénéficiaire des apports, sans engagement de leur part de poursuivre l’activité à l’origine du déficit. De la même manière, en cas de scission partielle, l’article 223 I-7 du CGI conditionne notamment l’obtention de l’agrément à la condition que les sociétés apportées qui sont à l’origine du déficit d’ensemble soient membres du nouveau groupe formé par la société bénéficiaire des apports, sans exiger non plus de leur part d’engagement à poursuivre leur activité au sein du nouveau groupe.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 * En cas de changement d’activité Le changement, effectif et profond, d'objet social ou d'activité réelle d'une société emporte également cessation d'entreprise avec pour conséquence la suppression du droit au report des déficits subis jusqu'à la date du changement conformément au 5 de l’article 221 du CGI. En revanche, en cas de cession ou de cessation partielle d'activité, l'entreprise conserve le droit au report de ses déficits. A défaut d’être définie par la loi, la notion de changement d’activité a été interprétée par le juge de manière extensive. Dès lors, l’application des règles actuelles aboutit, dans certains cas, au transfert des déficits quand bien même il y a un réel changement d’activité.
 
@@ -5606,7 +5422,6 @@ Les règles existantes, telles qu’interprétées par la jurisprudence, favoris
 L’objectif principal de la réforme proposée est de mettre fin aux situations d’optimisation fiscale dans la gestion des activités déficitaires et d’éviter l’apparition d’un « marché de déficits ».
 
 <!-- p. 207 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 207 -->
 
 a) S’agissant des règles prévues pour les opérations de restructurations - Opérations soumises au régime de faveur hors intégration fiscale Il est économiquement et juridiquement cohérent que les déficits suivent l’activité apportée lors d’une opération de restructuration, dès lors qu’elle est effectivement poursuivie dans des conditions analogues. En revanche, rien ne justifie que des déficits soient transférés en l’absence d’exercice d’une activité opérationnelle. La volonté du législateur à l’origine de ce dispositif était de favoriser la préservation et le développement d’activités opérationnelles effectives et d’empêcher la constitution de marchés de déficits dans un seul but fiscal ou financier. Certaines évolutions législatives et imprécisions du texte de loi ne permettent plus aujourd’hui d’atteindre totalement ces objectifs et sont, lors de certaines opérations de restructuration, à l’origine d’effets d’aubaine. Il conviendrait, par conséquent, de préciser dans la loi les modalités de mise en œuvre de la procédure d’agrément afin de limiter, lors d’une opération de restructuration (fusion, scission, apport partiel d’actifs), le montant des déficits et des intérêts financiers en instance à la fraction générée par la ou les activités effectivement poursuivies, à l’exclusion de celles abandonnées (quel qu’en soit le motif) ou ayant fait l’objet d’un changement profond. A cet égard, une double précision devrait être portée dans la loi :
 
@@ -5629,7 +5444,6 @@ Il paraît nécessaire de définir, en recourant à des critères objectifs, ce 
 - lorsque les opérations d’adjonction, d’abandon ou de transfert d’activité sont indispensables à la poursuite de l’activité à l’origine des déficits et à la pérennité des emplois. 2. Options possibles et nécessité de légiférer 2.1 Liste des options possibles Option 1 : ne rien faire. Option 2 : modifier les textes en « durcissant » les conditions selon les cas soit de transfert des déficits, soit de maintien des déficits. La révision des critères d’agrément pour les opérations de restructuration est commune aux deux variantes ci-après.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 Option 2.a : s’agissant de l’article 221-5 du CGI, prévoir la perte partielle ou totale du droit à report des déficits en cas de changement substantiel de l’actionnariat de la société déficitaire. Option 2.b : s’agissant de l’article 221-5 du CGI, affiner la règle existante en matière de changement d’activité en y introduisant des critères objectifs d’appréciation.
 
@@ -5658,7 +5472,6 @@ Code général des impôts, articles 209, 221 et 223 I. 3.3  Articulation avec l
 33 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 209 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 209 -->
 
 <!-- tableau id=p209-t139 pages=209 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -5729,7 +5542,6 @@ Le dispositif ne requiert pas de moyens particuliers pour sa mise en œuvre.
 La présente disposition entrera en vigueur pour une durée indéterminée.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 13 : Dispositif anti-abus relatif aux schémas de désinvestissement dits « coquillards »
 
@@ -5748,7 +5560,6 @@ Avant la loi de finances pour 2011, les entreprises pouvaient réaliser des mont
 - dans un deuxième temps, à procéder soit à la cession, soit à l’échange des titres de cette filiale afin, pour la société mère, de constater une moins-value à court terme déductible de son résultat imposable au taux normal de l’IS et correspondant au montant des dividendes préalablement perçus. L’article 11 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 a prévu deux dispositifs anti-abus en aménageant deux régimes fiscaux :
 
 <!-- p. 211 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 211 -->
 
 - celui des sociétés mères prévu aux articles 145 et 216 du code général des impôts (CGI) dont il était fait une application erronée, - et celui des groupes de sociétés prévu aux articles 223 A à 223 U du même code.
 
@@ -5785,7 +5596,6 @@ La mesure proposée vient compléter celle adoptée à l’article 11 de la loi 
 L’objectif est de mettre un terme à de tels montages abusifs. 34 Conformément aux dispositions de l'article 145 du CGI, sont susceptibles de bénéficier du régime des sociétés mères les titres de participation qui représentent au moins 5 % du capital de la société émettrice et qui sont conservés pendant un délai minimal de deux ans. La situation des titres au regard du régime des plus-values à long terme est sans incidence sur l'application du régime des sociétés mères. Les titres éligibles sont donc ceux mentionnés à l'article 145 du CGI, même si ces titres ne revêtent pas le caractère de titres de participation au sens de l'article 219, I-a ter du CGI. 35 Le classement comptable des titres n’ayant pas d’incidence pour l’application du régime des sociétés mères, les parts d’une société immobilière inscrites en stock par une société de marchand de biens peuvent ouvrir droit au régime.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 2. Options possibles et nécessité de légiférer
 
@@ -5850,7 +5660,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Cette mesure pourrait modifier les comportements des entreprises qui, en qualité de sociétés mères, perçoivent d’une filiale des dividendes exonérés d’impôt sur les sociétés en application du régime des sociétés mères ou en application du régime de groupe, puis déduisent une perte au taux de droit commun de l’IS (perte, moins-value ou provision pour dépréciation selon les cas) correspondant au montant des dividendes préalablement perçus (qui peuvent notamment avoir pour effet de vider la filiale de sa substance), car elle vise à durcir le régime fiscal de ces montages considérés comme optimisants. 36 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d’outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 213 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 213 -->
 
 ##### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -5914,7 +5723,6 @@ Le dispositif ne requiert pas de moyens particuliers pour sa mise en œuvre.
 Disposition pérenne s’agissant des articles 145, 223B et 219 du CGI.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 14 : Impôt sur les bénéfices des entreprises – Non déductibilité des abandons de créance à caractère financier
 
@@ -5939,7 +5747,6 @@ a) En matière d’impôt sur les bénéfices, qu’il s’agisse de l’impôt 
 37 Exemple : une société mère (M) détient 90 % dans une filiale (F) dont la situation est la suivante : Actif = 600 000 euros Passif = 700 000 euros (dont 200 000 euros dus à la société mère) ; soit une situation nette négative de 100 000 euros. Si M fait un abandon de créance de 200 000 euros, la perte qui en résulte n’est déductible qu’à hauteur :
 
 <!-- p. 215 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 215 -->
 
 Chez l’entreprise bénéficiaire, l’aide constitue toujours un produit imposable, indépendamment de son traitement fiscal chez l’entreprise versante. Autrement dit, même lorsque cette aide n’est pas déductible chez l’entreprise versante (cas où elle n’est pas versée dans l’intérêt de cette dernière ou cas de sa non déduction partielle lorsqu’il s’agit d’une aide à caractère financier), l’aide est imposable pour son montant total chez la société bénéficiaire. Lorsque celle-ci est déficitaire, ce produit imposable vient minorer son déficit reportable.
 
@@ -5976,7 +5783,6 @@ L’option 1 exposerait la France à un risque d’incompatibilité de sa légis
 - de la suppression de la situation nette négative de F, soit 100 000 euros - et d’un montant égal à 10 % (le pourcentage des participations des autres associés) du surplus de la remise de dette, soit 10 000 euros. Le reste (90 000 euros) est assimilé à un supplément de prix de revient de la participation (de M dans F). 38 Principe de territorialité de l’impôt sur les sociétés : sous réserve des conventions fiscales internationales, seuls sont imposables en France les résultats (bénéfices et pertes) des entreprises exploitées en France ainsi que certains résultats provenant d’actifs immobiliers situés en France. 39 CE 14 mars 1984 n° 33188.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -6041,7 +5847,6 @@ La réforme proposée est neutre pour l’emploi ou le marché du travail.
 40 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 217 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 217 -->
 
 ##### 4.1.4 Incidences environnementales
 
@@ -6082,7 +5887,6 @@ Le dispositif ne requiert pas de moyens particuliers pour sa mise en œuvre.
 La mesure serait d’application pérenne et s’appliquerait s’applique aux exercices clos à compter de la date du Conseil des ministres approuvant le projet de loi.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 15 : Elimination des distorsions entre le régime fiscal des subventions et celui des apports
 
@@ -6113,7 +5917,6 @@ Les associés qui souhaitent améliorer la situation nette de leur filiale ont l
 Aux termes de l’article 38-2 du code général des impôts (CGI), « Le bénéfice net est constitué par la différence entre les valeurs de l'actif net à la clôture et à l'ouverture de la période dont les résultats doivent servir de base à l'impôt diminuée des suppléments d'apport et augmentée des prélèvements effectués au cours de cette période par l'exploitant ou par les associés. L'actif net s'entend de l'excédent des valeurs d'actif sur le total formé au passif par les créances des tiers, les amortissements et les provisions justifiés ».
 
 <!-- p. 219 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 219 -->
 
 Les suppléments d’apport reçus par une société ne sont pas compris dans son résultat imposable dès lors qu’ils sont rémunérés par une émission de titres.
 
@@ -6150,7 +5953,6 @@ Articles 38 et 209 du CGI.
 Néant.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 <!-- tableau id=p220-t149 pages=220 -->
 - **Titre** : 3.3  Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
@@ -6218,7 +6020,6 @@ Néant.
 41 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 221 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 221 -->
 
 ###### 6. Mise en œuvre de la disposition
 
@@ -6235,7 +6036,6 @@ Néant.
 Néant.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 16 : Réforme de la contribution de France Télécom à l’État pour la prise en charge de la retraite de ses fonctionnaires
 
@@ -6252,7 +6052,6 @@ Depuis la loi du 2 juillet 1990, France Télécom rembourse à l’État le mont
 Ces contributions ont été fixées par le décret du 13 février 1997 et calculées sur la base d’un taux dit « d’équité concurrentielle » (TEC), de manière à égaliser les niveaux de charges sociales et fiscales obligatoires assises sur les salaires entre France Télécom et les autres entreprises du secteur des télécommunications relevant du droit commun des prestations sociales. Toutefois ces contributions n’incluaient pas dans leur mode de calcul les risques dits « non communs » (dont le risque chômage) entre les salariés de droit commun et les agents fonctionnaires de France Télécom, auxquels ces derniers n’étaient pas exposés. Enfin, France Télécom (via l’établissement public de gestion de la contribution exceptionnelle de France Télécom – EPGCEFT -) a versé à l’État une contribution forfaitaire exceptionnelle (« soulte France Télécom ») de 5,7 Md€ pour solde de tout compte.
 
 <!-- p. 223 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 223 -->
 
 Suite à une plainte des concurrents de France Télécom (4 octobre 2002, complétée le 16 janvier 2003), la Commission a considéré, par une décision du 20 décembre 2011, que ce système était une aide d’État compatible avec le droit communautaire sous réserve que les modalités de calcul du TEC soient revues.
 
@@ -6283,7 +6082,6 @@ Le nouveau TEC applicable intégrant ces quatre paramètres majorants et minoran
 [^42]: 42 Le taux de la contribution applicable pour une année civile déterminée est établi au titre de cette année dans les conditions ci-après : 1° Il est, d'une part, procédé au calcul du coût total supporté par France Télécom au titre des fonctionnaires qui lui sont affectés. 2° Il est, d'autre part, procédé au calcul du coût salarial total que supporterait une entreprise du secteur des télécommunications relevant du droit commun des prestations sociales, au titre des risques qui sont communs aux salariés de droit commun et aux fonctionnaires de l'État, et dont les agents percevraient la même rémunération nette de charges sociales et fiscales que les fonctionnaires affectés à France Télécom. 3° Le taux de la contribution libératoire applicable à France Télécom pour l'année considérée est égal au rapport comportant au numérateur la différence entre le coût total défini au 2° ci-dessus et le coût total défini au 1° ci-dessus et au dénominateur les sommes payées à titre de traitement soumis à retenue pour pension par France Télécom aux fonctionnaires qui lui sont affectés, ce rapport étant arrondi au 5/10 000 le plus proche.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 2. Options possibles et nécessité de légiférer
 
@@ -6332,7 +6130,6 @@ La présente disposition engendrera un coût annuel supplémentaire d’environ 
 Cette disposition engendre dès 2012 un coût pour France Telecom d’environ 125 M€.
 
 <!-- p. 225 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 225 -->
 
 ##### 4.1.3 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -6384,7 +6181,6 @@ Il n’a été procédé à aucune consultation facultative.
 Le décret n°97-139 du 13 février 1997 relatif aux modalités de détermination et de versement de la contribution employeur à caractère libératoire mise à la charge de France Télécom sera modifié.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -6395,7 +6191,6 @@ Aucun autre moyen ne sera nécessaire à la mise en place de cette mesure.
 Le Gouvernement suivra l’avancement de la procédure de recours devant la Cour de Justice de l’Union Européenne qui a été initiée le 2 mars 2012. En cas de succès, le Gouvernement pourra être amené à présenter un nouvel article au Parlement visant à rétablir l’état antérieur du droit.
 
 <!-- p. 227 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 227 -->
 
 #### Article 17 : Création du compte d’affectation spéciale « Participation de la France au désendettement de la Grèce »
 
@@ -6424,7 +6219,6 @@ La rétrocession à la Grèce des revenus tirés par la Banque de France du fait
 Néanmoins, une convention entre le ministre de l’économie et le gouverneur de la Banque de France a été signée le 3 mai 2012. Celle-ci stipule que la Banque de France s’engage à verser à l’État la somme de 754,3 M€ pour la période 2012-2020. Pour 2012, le montant s’élève à 198,7 M€.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -6465,7 +6259,6 @@ Sur le plan budgétaire, la création d’un compte d’affectation spéciale (C
 En effet, conformément à l’article 21 de la LOLF, les CAS retracent des opérations budgétaires financées au moyen de recettes particulières qui sont « par nature, en relation directe avec les dépenses concernées ». Ce compte présente l’avantage d’assurer la traçabilité des recettes et des dépenses et une meilleure information du Parlement. En outre, ce traitement permet la neutralité de l’opération sur le budget de l’État, un CAS ne pouvant être en situation de déficit. Cela est ici justifié dans la mesure où l’État ne joue qu’un rôle d’intermédiaire entre la Banque de France et la Grèce.
 
 <!-- p. 229 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 229 -->
 
 ###### 3. Dispositif juridique
 
@@ -6516,7 +6309,6 @@ Elle n’a pas d’incidence environnementale.
 La Banque de France versera à l’État l’intégralité du montant décidé par l’Eurogroupe, dont une première tranche de 198,7 M€ en 2012 et l’intégralité du solde en 2013. Les décaissements du CAS au profit de la Grèce s’étaleront jusqu’en 2020 conformément au calendrier arrêté par l’Eurogroupe. Celui-ci consiste en un premier versement de 198,7 M€ en 2012, puis de versements annuels jusqu’en 2020 pour atteindre à cette date, en cumulé, le montant de 754,3 M€ (cf. tableau ci-dessous).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 L’impact de ce nouveau CAS sur le déficit budgétaire annuel de l’État sera neutre en 2012, positif en 2013 pour environ 400 M€, puis négatif sur la période 2014-2020 pour ce même montant cumulé.
 
@@ -6563,7 +6355,6 @@ Un CAS constituant une mission au sens de la LOLF, un projet annuel de performan
 Comme toute mission budgétaire, le CAS fera l’objet d’un examen annuel par le Parlement dans le cadre de la discussion du projet de loi de finances.
 
 <!-- p. 231 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 231 -->
 
 #### Article 24 : Rétablissement du taux réduit de la taxe sur la valeur ajoutée (TVA) à 5,5 % dans le secteur des livres
 
@@ -6604,7 +6395,6 @@ Sans objet compte tenu de ce qui précède (2.1).
 Si cette mesure a pour corollaire une baisse des recettes de l’Etat, elle constitue un levier pour l’accès de tous à la culture.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 3. Dispositif juridique
 
@@ -6649,7 +6439,6 @@ b) Modalité d’application sur le territoire :
 1 En application du 1 de l’article 294 du CGI, la TVA n’est provisoirement pas applicable dans le département de la Guyane. 2 En application de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte, la TVA n’est pas applicable à Mayotte. 3 En application de l’article 296, le taux réduit de la TVA est de 2,10 % dans les départements de la Guadeloupe, de la Martinique et de la Réunion.
 
 <!-- p. 233 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 233 -->
 
 <!-- tableau id=p233-t153 pages=233 -->
 - **Titre** : En vertu des dispositions de l’article 297 I.1.2° le taux réduit de la TVA est de 2,10 % dans les départements de Corse. Application éventuelle dans les collectivités d’outre-mer :
@@ -6725,7 +6514,6 @@ Aucune consultation facultative n’a été menée.
 Ce dispositif ne nécessite pas de texte d’application spécifique.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -6736,7 +6524,6 @@ Le dispositif ne requiert pas de moyens particuliers pour sa mise en œuvre.
 Le dispositif prévu par cet article entrera en vigueur pour une durée indéterminée.
 
 <!-- p. 235 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 235 -->
 
 #### Article 25 : Assujettissement aux prélèvements sociaux sur le capital des revenus immobiliers de source française (revenus fonciers et plus-values immobilières) perçus par les non-résidents
 
@@ -6755,7 +6542,6 @@ Les prélèvements sociaux sur les revenus du capital sont uniquement dus par le
 Les revenus du capital sur lesquels sont assis les prélèvements sociaux se décomposent en deux catégories : les revenus du patrimoine et les produits de placements. La ligne de partage entre les deux catégories tient surtout aux modalités de recouvrement de ces sommes : les revenus du patrimoine sont déclarés par les redevables sur leur déclaration de revenu et imposés l’année suivant la perception par voie de rôle tandis que les produits de placements font l’objet d’un prélèvement à la source concomitamment à leur réalisation ou à leur paiement effectué, selon la nature des revenus, par l’établissement payeur ou le notaire. La CSG sur les revenus du patrimoine est définie à l’article L. 136-6 du code de la sécurité sociale instauré par la loi n° 93-936 du 22 juillet 1993.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 La CSG sur les produits de placements relève des prescriptions de l’article L. 136-7 du même code instauré par la loi précitée. Dernières modifications des dispositions applicables : L’article 10 de la deuxième loi de finances rectificative pour 2011 (n° 2011-1117 du 19 septembre 2011) a porté le taux du prélèvement social de 2,2 % à 3,4 %. Le C du II de l’article 2 de la première loi de finances rectificative pour 2012 (n° 2012-354 du 14 mars 2012) a porté le taux du prélèvement social de 3,4 % à 5,4 %. Ainsi, le taux global des prélèvements sociaux, comprenant la CSG, la CRDS, le prélèvement social et ses contributions additionnelles, s’établit à 15,5 %. Ce taux global de 15,5 % se décompose comme suit :
 
@@ -6788,7 +6574,6 @@ La CSG sur les produits de placements relève des prescriptions de l’article L
 - de parts ou d’actions de sociétés, cotées sur un marché français ou étranger, dont l’actif est, à la clôture des trois exercices qui précèdent la cession, principalement constitué directement ou indirectement de biens immobiliers situés en France et de droits relatifs à ces biens. Si la société dont les parts ou actions sont cédées n’a pas encore clos son troisième exercice, la composition de l’actif est appréciée à la clôture du ou des seuls exercices clos ou, à défaut, de la date de cession ;
 
 <!-- p. 237 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 237 -->
 
 - de parts, d’actions ou d’autres droits dans des organismes, quelle qu’en soit la forme, non cotés sur un marché français ou étranger, autres que ceux mentionnés au e bis du I de l’article 164 B du CGI, dont l’actif est, à la clôture des trois exercices qui précèdent la cession, principalement constitué directement ou indirectement de biens immobiliers situés en France et de droits relatifs à ces biens. Si l’organisme dont les parts, actions ou autres droits sont cédées n’a pas encore clos son troisième exercice, la composition de l’actif est appréciée à la clôture du ou des seuls exercices clos ou, à défaut, de la date de cession.
 
@@ -6821,7 +6606,6 @@ Le choix de retenir l’élargissement de l’assiette aux revenus de nature imm
 Cette mesure relève du domaine de la loi de finances. Le 7° du II de l’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF) précise que la loi de finances de l’année peut comporter dans sa 2e partie « des dispositions relatives à l’assiette, au taux et aux modalités de recouvrement des impositions de toute nature qui n’affectent pas l’équilibre budgétaire de l’année ».
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 3.2 Liste des dispositions à créer, à modifier ou à abroger
 
@@ -6886,7 +6670,6 @@ La disposition proposée n’a pas d’impact sur l’environnement.
 43 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d’outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 239 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 239 -->
 
 ##### 4.2 Evaluation des conséquences pour les administrations publiques concernées
 
@@ -6934,7 +6717,6 @@ Aucun texte d’application n’est nécessaire.
 Aucune formalité nouvelle ne sera requise. 6.3  Modalités de suivi de la disposition (durée d’application, évaluation) Aucun suivi n’est nécessaire.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 26 : Hausse du prélèvement social sur les "stock options" et attributions gratuites d’actions
 
@@ -6961,7 +6743,6 @@ La contribution à la charge du bénéficiaire est acquittée, en plus de l’im
 La contribution employeur est acquittée « à l’entrée » de manière libératoire, sur la valeur reconstituée des stock options ou actions gratuites au moment où elles sont attribuées.
 
 <!-- p. 241 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 241 -->
 
 L’assiette de la contribution est alors :
 
@@ -7004,7 +6785,6 @@ Option n° 1 : ce mode de rémunération demeurerait attractif, à rebours de ce
 Option n° 2 : une telle mesure serait complexe, puisqu’elle introduit des taux dérogatoires à l’intérieur d’un prélèvement qui porte lui-même sur des modes de rémunération particuliers, et serait inefficace compte tenu des possibilités de substitution pour les entreprises à l’avenir entre stock options et attributions gratuites d’actions et de la porosité entre ces dispositifs. Certaines entreprises ont déjà consenti par exemple des attributions gratuites d’actions à leurs dirigeants, conditionnées à la performance boursière de leurs titres, ce qui revient largement à reproduire un mécanisme ressemblant à une stock options.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 Option n° 3 : le niveau de prélèvement se rapprocherait de celui des rémunérations salariales, ce qui est normal s’agissant d’opérations destinées non à obtenir un gain comme n’importe quelle opération de vente, mais à compléter la rémunération de base de certains salariés par l’octroi de titres sur lesquels la hausse des cours peut vite avoir des effets bénéfiques.
 
@@ -7049,7 +6829,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 243 -->
 
 ###### 4. Impact de la disposition envisagée
 
@@ -7101,7 +6880,6 @@ Le rendement est estimé à partir de celui observé en 2011 pour la contributio
 S’agissant de la contribution salariale, compte-tenu de la période de blocage des actions et de la possibilité de ne pas vendre les actions à l’issue de celle-ci, le gain de la mesure reste évalué à partir d’une estimation du dénouement des opérations d’attribution effectuées depuis la mise en œuvre de la mesure. Dans ces conditions, l’effet de la modification de taux s’élèverait à 12 M€ en 2013 et 2014. Au total, le rendement de la mesure est estimé en année pleine à 317 M€.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 5. Consultations menées
 
@@ -7130,7 +6908,6 @@ Aucun suivi nouveau n’est nécessaire suite à la modification du taux des con
 Le coût des mesures d'exemption d'assiette dont bénéficient la participation financière et l'actionnariat salarié ainsi que la protection sociale complémentaire en entreprise figure chaque année dans un tableau de synthèse de l'annexe V au PLFSS.
 
 <!-- p. 245 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 245 -->
 
 #### Article 27 : Hausse du forfait social
 
@@ -7171,7 +6948,6 @@ Son assiette est constituée des rémunérations suivantes :
 [^44]: 44 Pour la prévoyance complémentaire, depuis la LFSS pour 2012, en remplacement de la taxe prévoyance.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 - les jetons de présence perçus par les administrateurs et membres des conseils de surveillance de sociétés45 ;
 
@@ -7216,7 +6992,6 @@ Les pertes potentielles de ressources liées aux différents dispositifs inclus 
 L’annexe V de la loi de financement de la sécurité sociale pour 2012 les évalue à 5,6 Md€ pour la sécurité sociale, répartis à parité entre la participation financière et l’actionnariat salarié et la protection sociale complémentaire49. La Cour des comptes les évaluait en 2010 à 12,4 Md €, le Conseil des prélèvements obligatoires entre 17,2 et 17,9 Md€ - avec des taux de forfait 45 Depuis la LFSS pour 2010. 46 Cour des comptes, Rapport annuel sur la sécurité sociale 2010, septembre 2011. Voir le chap. 4 : « suivi des recommandations formulées par la Cour sur les niches sociales ». Voir aussi le Rapport sur la situation et les perspectives des finances publiques préliminaire au débat d’orientation budgétaire sur les finances publiques, juin 2011, p. 171. 47 Conseil des prélèvements obligatoires, Entreprises et « niches » fiscales et sociales, octobre 2010. 48 Comité d’évaluation des dépenses fiscales et des niches sociales, Revue des dépenses fiscales et des niches sociales, juin 2011. 49 Annexe V à la LFSS pour 2012, tableau p. 28.
 
 <!-- p. 247 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 247 -->
 
 social alors nettement inférieurs. La progression du forfait social a depuis quelque peu réduit le coût de ces dispositifs, mais le rendement du forfait social (2,5 Md€ attendus en 2012) demeure limité au vu de la perte de recettes.
 
@@ -7274,7 +7049,6 @@ Les avantages liés à l’épargne salariale (intéressement, participation, PE
 [^50]: 50 Jean-Philippe COTIS, Partage de la valeur ajoutée, partage des profits et écarts de rémunérations en France, rapport au Président de la République, 2009. 51 DARES, op.cit. 52 Ces bornes représentent les frontières, respectivement, des septièmes et troisièmes déciles d’entreprises classées en fonction du salaire moyen.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 De ce fait, les petites et moyennes entreprises sont peu soumises au forfait social. Au total, seulement 9 % des entreprises déclaraient une assiette de forfait social en 2010 ; la part de celles comptant moins de 10 salariés était de 6 %, alors que la proportion des entreprises de plus de 2 000 salariés s’établissait à 76 %.
 
@@ -7323,7 +7097,6 @@ Option n° 3 : une hausse de 12 points permet de répondre de façon cohérente 
 Le choix de l’option proposée se justifie par l’équité entre modes de rémunération, entre salariés et entre entreprises et par la nécessité de réduire les niches sociales.
 
 <!-- p. 249 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 249 -->
 
 ###### 3. Dispositif juridique
 
@@ -7372,7 +7145,6 @@ Si la mesure a pour objectif de freiner la substitution des éléments assujetti
 [^53]: 53 Cette hypothèse de hausse de l’assiette est relativement prudente compte tenu du fait que la participation et l’intéressement, qui représentent environ les ¾ de l’assiette du forfait social (hors taxe prévoyance), augmentent, comme il a été dit, plus rapidement que la masse salariale. Ceci revient à supposer que les entreprises arbitrent sur la base de la rémunération totale et ajustent les suppléments de rémunération en conséquence.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 Ce risque semble très faible, d’une part parce que ces dispositifs relèvent assez largement de la négociation collective, et d’autre part parce que les sommes assujetties continuent à bénéficier d’un régime attractif. Ainsi, il demeurera toujours relativement moins coûteux, pour un employeur, de développer l’épargne salariale, que d’augmenter le salaire direct.
 
@@ -7427,7 +7199,6 @@ Les dispositions proposées ne requièrent pas de consultation obligatoire.
 Aucune consultation spécifique n’a été menée.
 
 <!-- p. 251 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 251 -->
 
 ###### 6. Mise en œuvre de la disposition
 
@@ -7444,7 +7215,6 @@ La mesure ne concernant que le taux du prélèvement, aucune autre mesure n’es
 Aucun suivi n’est nécessaire.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 #### Article 28 : Diminution du traitement du Président de la République et de celui du Premier ministre
 
@@ -7483,7 +7253,6 @@ La version actuelle de l’article 14 de la loi n° 2002-1050 du 6 août 2002 pr
 - s’agissant des membres du Gouvernement, le montant de la rémunération est encadré par la loi et fixé par décret : la loi prévoit en effet que leur traitement brut est calculé en référence à la moyenne du traitement le plus élevé et de celui le plus bas de la catégorie « hors échelle » des fonctionnaires ; le coefficient multiplicateur de ce montant de référence est ensuite fixé par la voie réglementaire, en l’espèce par le décret n° 2002-1058 du 6 août 2002. La diminution de leur rémunération s’est donc traduite par la modification de ces coefficients par le décret n° 2012-766 du 17 mai 2012, applicable à compter du 15 mai 2012 ;
 
 <!-- p. 253 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 253 -->
 
 - s’agissant du Président de la République et du Premier ministre, leur traitement brut est fixé directement par la loi ; il est égal au montant de référence majoré de 50 %.
 
@@ -7530,7 +7299,6 @@ Le passage de 50 % à 5 % est expliqué dans le tableau suivant :
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 3. Dispositif juridique
 
@@ -7579,7 +7347,6 @@ Cette disposition ne nécessite aucune disposition d’adaptation pour son appli
 L’économie réalisée sur la rémunération du Président de la République et du Premier ministre représente environ 96 000 € en 2012 et 154 000 € en année pleine.
 
 <!-- p. 255 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 255 -->
 
 ##### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -7635,7 +7402,6 @@ Cette disposition ne nécessite aucune consultation obligatoire.
 Il n’a été procédé à aucune consultation facultative.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ###### 6. Mise en œuvre de la disposition
 
@@ -7652,7 +7418,6 @@ Aucun autre moyen ne sera nécessaire à la mise en place de cette mesure.
 Aucune évaluation particulière n’est prévue.
 
 <!-- p. 257 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 257 -->
 
 #### Article 29 : Faciliter l’accès aux soins des bénéficiaires de l’aide médicale d’État (AME)
 
@@ -7681,7 +7446,6 @@ L’attribution de l’AME a été subordonnée, à compter du 1er mars 2011, à
 En outre, une procédure d’agrément préalable pour les soins hospitaliers programmés coûteux dont le montant a été fixé à 15 000 € a été instaurée.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -7728,7 +7492,6 @@ Autres options possibles :
 - supprimer uniquement le droit de timbre.
 
 <!-- p. 259 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 259 -->
 
 ##### 2.2 Description des avantages/inconvénients des différentes options
 
@@ -7774,7 +7537,6 @@ La mesure relève de la seule compétence des États membres et est compatible a
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 <!-- tableau id=p260-t127 pages=260 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -7836,7 +7598,6 @@ La mesure n’a pas d’incidence environnementale.
 La mesure proposée n’a pas d’incidence sur l’emploi public et la charge administrative
 
 <!-- p. 261 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 261 -->
 
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -7883,7 +7644,6 @@ Pour toute personne venant avec timbre à partir du 4 juillet 2012 après avoir 
 \3. Transmission d’une instruction ministérielle à la CNAMTS lui signifiant que les timbres ne doivent plus être exigés pour tous les dossiers en cours pour lesquels les titres n’ont pas encore été retirés à la date du 4 juillet 2012.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 Par ailleurs, s’agissant du Fonds national de l’aide médicale de l’État, il sera supprimé à compter du 31 décembre 2012, celui-ci ayant été créé dans le seul objectif de flécher le produit du droit de timbre vers le financement de l’AME de droit commun. L’État financera ensuite directement et entièrement la caisse nationale d'assurance maladie des travailleurs salariés (CNAMTS) sur les crédits ouverts sur le programme 183 : « Protection maladie ». Une nouvelle convention financière entre l’État, l’agence centrale des organismes de sécurité sociale (ACOSS) et la CNAMTS devra être signée afin d’organiser ces circuits financiers dans le respect du principe de neutralité posé par l’article L. 139-2 du code de la sécurité sociale.
 
@@ -7894,7 +7654,6 @@ La suppression du fonds ne sera effective qu’à compter du 31 décembre 2012 a
 L’impact de la réforme sera retracé dans les documents budgétaires associés au programme 183 de la mission « Santé » : projet annuel de performances et rapport annuel de performances en particulier.
 
 <!-- p. 263 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 263 -->
 
 #### Article 30 : Suppression de la prise en charge des frais de scolarité des enfants français scolarisés dans un établissement d’enseignement français à l’étranger
 
@@ -7925,7 +7684,6 @@ Les dispositions règlementaires mettant en œuvre ce dispositif sont :
 - l’instruction spécifique sur la prise en charge de la scolarité des lycéens français scolarisés dans un établissement d’enseignement français à l’étranger, applicable à l’année scolaire 2012/2013 pour les pays du rythme nord publiée sur le site de l’AEFE en janvier 2012.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -7974,7 +7732,6 @@ La mesure est compatible avec le droit européen existant ou en cours d’élabo
 La PEC s’applique pour les lycéens de nationalité française scolarisés dans un établissement d’enseignement français à l’étranger. Sa suppression concerne le même public et recouvre la même assise géographique.
 
 <!-- p. 265 -->
-<!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 265 -->
 
 ###### 4. Impact de la disposition envisagée
 
@@ -8032,7 +7789,6 @@ L’évaluation repose sur les éléments présentés dans le projet annuel de p
 Aucune consultation obligatoire n’était requise.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 ##### 5.2 Consultations facultatives
 
@@ -8059,12 +7815,10 @@ La suppression de la PEC fera l’objet d’une communication adaptée :
 La mesure s’appliquera dès la rentrée 2012.
 
 <!-- p. 267 -->
-<!-- entete-page: PLFR 2012 INFORMATIONS ANNEXES Projet de loi de finances rectificative 267 -->
 
 # Mouvements intervenus par voie règlementaire et relatifs aux crédits de l’année en cours
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Projet de loi de finances rectificative INFORMATIONS ANNEXES PLFR 2012 -->
 
 #### Note
 
@@ -8073,7 +7827,6 @@ Aux termes de l’article 53 de la loi organique relative aux lois de finances, 
 Tel est l’objet du présent document qui récapitule les textes règlementaires publiés au Journal officiel entre le 4 février et le 27 juin 2012 en vertu des articles 11, 12-I, 12-II et 14 de la loi organique du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 269 -->
-<!-- entete-page: PLFR 2012 INFORMATIONS ANNEXES Projet de loi de finances rectificative 269 -->
 
 <!-- tableau id=p269-t158 pages=269 -->
 - **Titre** : Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er août 2001 Transferts de crédits
@@ -8106,7 +7859,6 @@ Tel est l’objet du présent document qui récapitule les textes règlementaire
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Projet de loi de finances rectificative INFORMATIONS ANNEXES PLFR 2012 -->
 
 <!-- tableau id=p270-t160 pages=270 -->
 - **Titre** : Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er août 2001 Virements de crédits

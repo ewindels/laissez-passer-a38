@@ -284,7 +284,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # Présentation générale
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Notion d'opérateur de l’État
 
@@ -307,7 +306,6 @@ La notion d’opérateur de l’État structure le cadre de gouvernance budgéta
 - un contrôle direct par l’État qui ne se limite pas à un contrôle budgétaire ou économique et financier mais doit relever de l’exercice d’une tutelle ayant capacité à orienter les décisions stratégiques, que cette faculté s’accompagne ou non de la participation au conseil d’administration.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 13 -->
 
 #### Il est également possible de qualifier d’opérateur de l’État un organisme ne répondant pas à tous les critères ci-dessus, mais considéré comme porteur d’enjeux importants pour l’État. Ainsi, d’autres critères peuvent être pris en compte, tels que :
 
@@ -338,7 +336,6 @@ Les opérateurs sont soumis à un plafond d’autorisations d’emplois voté ch
 - les emplois des opérateurs présentés dans deux tableaux : un tableau de synthèse au niveau du programme et un tableau identifiant les emplois de chaque opérateur au sein du programme concerné. Ces tableaux distinguent clairement les emplois rémunérés par le programme (qui entrent dans le plafond d’emplois de l’État) et les emplois rémunérés par les opérateurs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### NOTIONS D'ODAC ET D'ORGANISME
 
@@ -351,7 +348,6 @@ Si les notions d’opérateur de l’État et d’ODAC sont proches, tous les op
 Le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (« décret GBCP ») a créé la notion d’ « organismes ». Entités relevant du champ d’application des titres I et III de ce décret, les « organismes » ont été l’objet d’une refonte de leur régime budgétaire et comptable, avec pour objectif de garantir une meilleure maîtrise de leurs dépenses et la modernisation de leur gestion. Le champ du décret GBCP est adossé à la notion d’APU, mettant ainsi en œuvre les principes de régularité et de sincérité des comptes des APU posé à l’article 47-2 de la Constitution et permettant la mise en œuvre de la stratégie pluriannuelle des finances publiques portant sur ce même périmètre.
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 15 -->
 
 ## Paysage des opérateurs de l’État
 
@@ -384,7 +380,6 @@ En 2026, le périmètre des opérateurs de l’État s’établit à 431 entité
 Le champ des opérateurs se caractérise par une diversité de statuts juridiques. Le statut d’une entité ne constitue pas un critère de qualification pour intégrer le périmètre des opérateurs de l’État et le périmètre actuel comporte dix statuts juridiques différents qui se répartissent de la manière suivante :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 Sources : PAP 2026
 
@@ -417,7 +412,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 17 -->
 
 <!-- tableau id=p017-t114 pages=17 -->
 |  |  |  |
@@ -455,7 +449,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 Le champ des opérateurs de l’État se caractérise également par une grande variété de politiques publiques mises en œuvre, couvrant la quasi-totalité du périmètre d’intervention de l’État. Les 431 opérateurs de l’État du PLF 2026 sont rattachés à 55 programmes relevant de 23 missions différentes du budget général et du budget annexe « Contrôle et exploitation aériens » (BACEA).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 Sources : PAP 2026
 
@@ -505,14 +498,12 @@ Source : PAP 2026 (somme des CP issus du tableau « Récapitulation des crédits
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### DES FINANCEMENTS REVELATEURS DE LA DIVERSITE DES MISSIONS DES OPERATEURS
 
 #### La diversité des missions confiées aux opérateurs est illustrée par la multiplicité des financements dont ils bénéficient. Si 110 opérateurs ne sont financés que par un seul programme (le programme de rattachement de l’opérateur), 58 bénéficient de financements d’origines multiples. Pour mémoire, 7 opérateurs ne sont financés que par des taxes affectées* et 4 par d’autres sources de financement**.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 21 -->
 
 * AFITF - Agence de financement des infrastructures de transport de France, Agences de l’eau, ANCOLS - Agence nationale de contrôle du logement social, CGLLS - Caisse de garantie du logement locatif social, CNC - Centre national du cinéma et de l’image animée, SGP - Société du Grand Paris, INPI - Institut national de la propriété industrielle.
 
@@ -540,7 +531,6 @@ Nombre de programmes financeurs
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Démarches de rationalisation du paysage des opérateurs
 
@@ -565,12 +555,10 @@ On assiste aussi à la fusion de structures permettant de former des opérateurs
 #### La recherche d’efficience pourra également conduire par exemple à mutualiser des fonctions support afin de réaliser des économies d’échelle, de réduire les coûts de structure, tout en améliorant la qualité du service rendu aux usagers en tout point du territoire.
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 23 -->
 
 Trouvent une traduction au PLF 2026 la dissolution de la Solidéo, la déqualification de Centre Inffo en l’absence de subventions de l’État, la fusion des deux ENSTA existants en un seul établissement et la fusion de l’établissement public du mobilier national et de l’établissement public de la Cité de la céramique - Sèvres et Limoges (EPCCSL) au sein d’un établissement unique des Manufactures nationales, Mobilier-Sèvres. D’autres chantiers de rationalisation sont en cours, qui trouveront une traduction en cours de gestion 2026 et lors de projets de loi de finances ultérieurs.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Financements de l’État et emplois des opérateurs
 
@@ -608,7 +596,6 @@ Par rapport à la LFI 2025, les crédits d’intervention (transferts) diminuent
 Depuis le jaune opérateurs de l’État annexé au PLF pour 2022, les modalités de prise en compte des taxes affectées aux opérateurs de l’État ont évolué, le montant retenu prenant désormais en compte le plafonnement des taxes. Le détail des taxes affectées peut être consulté dans le tome I de l’annexe « Voies et moyens » au PLF pour 2026. Toutes les taxes affectées ne faisant pas l’objet d’un plafonnement, le montant versé au titre d’une année donnée peut être supérieur au plafond indiqué.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 25 -->
 
 <!-- tableau id=p025-t113 pages=25 -->
 | Exécution 2024 | Plafond 2024 | Reversement au BG 2024 | Versements effectifs aux opérateurs en 2024* |
@@ -661,7 +648,6 @@ La création, à compter du PLF 2023, d’une nouvelle catégorie de dépenses -
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 En Euros. Sources : PAP 2026 et Annexe du PLF 2026 « Évaluations Des Voies Et Moyens » - Tome 1 – Les évaluations de recettes
 
@@ -683,7 +669,6 @@ En Euros. Sources : PAP 2026 et annexe du PLF 2026 « Évaluations des voies et 
 #### A champ constant, les financements de l’État à ses opérateurs diminuent de 2,3 % en PLF 2026 par rapport à la LFI 2025 mise au format 2026.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 27 -->
 
 #### EMPLOIS DES OPERATEURS DE L’ÉTAT
 
@@ -738,7 +723,6 @@ En Euros. Sources : PAP 2026 et annexe du PLF 2026 « Évaluations des voies et 
 # Annexes
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Liste des opérateurs ou catégories d'opérateurs de l’État
 
@@ -939,7 +923,6 @@ Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### DETAIL DES CATEGORIES D'OPERATEURS
 
@@ -959,7 +942,6 @@ Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 39 -->
 
 #### CATÉGORIE : ARS - Agences régionales de santé
 
@@ -1046,7 +1028,6 @@ Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### CATÉGORIE : Communautés d'universités et d'établissements
 
@@ -1063,7 +1044,6 @@ Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 41 -->
 
 #### CATÉGORIE : Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
@@ -1111,7 +1091,6 @@ Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### CATÉGORIE : Ecoles d'enseignement supérieur agricole et vétérinaire
 
@@ -1175,7 +1154,6 @@ Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 43 -->
 
 #### CATÉGORIE : Ecoles nationales des sports
 
@@ -1214,7 +1192,6 @@ Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### CATÉGORIE : Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
@@ -1294,7 +1271,6 @@ Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 45 -->
 
 #### CATÉGORIE : Universités et assimilés
 
@@ -1377,10 +1353,8 @@ Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 47 -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Financement 2025/2026 des opérateurs par le budget de l'État
 
@@ -1533,12 +1507,10 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 51 -->
 
 P214 - Soutien de la politique de l'éducation nationale
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p052-t124 pages=52 -->
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | LFI 2025 › Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | PLF 2026 › Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
@@ -1587,7 +1559,6 @@ P214 - Soutien de la politique de l'éducation nationale
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 53 -->
 
 <!-- tableau id=p053-t124 pages=53-54 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs › Titres et catégories de financement | LFI 2025 › Autorisations d'engagement | LFI 2025 › Crédits de paiement | (en milliers d'euros) PLF 2026 › Autorisations d'engagement | (en milliers d'euros) PLF 2026 › Crédits de paiement |
@@ -1674,10 +1645,8 @@ P214 - Soutien de la politique de l'éducation nationale
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 55 -->
 
 <!-- tableau id=p055-t124 pages=55 -->
 | LFI 2025 › Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2025 › Autorisations d'engagement | LFI 2025 › Crédits de paiement | (en milliers d'euros) PLF 2026 › Autorisations d'engagement | (en milliers d'euros) PLF 2026 › Crédits de paiement |
@@ -1726,7 +1695,6 @@ P214 - Soutien de la politique de l'éducation nationale
 P144 - Environnement et prospective de la politique de défense
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p056-t124 pages=56 -->
 | LFI 2025 › Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Autorisations d'engagement | LFI 2025 › Crédits de paiement | (en milliers d'euros) PLF 2026 › Autorisations d'engagement | (en milliers d'euros) PLF 2026 › Crédits de paiement |
@@ -1775,7 +1743,6 @@ P144 - Environnement et prospective de la politique de défense
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 57 -->
 
 <!-- tableau id=p057-t124 pages=57 -->
 | LFI 2025 › Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2025 › Autorisations d'engagement |  | LFI 2025 › Crédits de paiement | (en milliers d'euros) PLF 2026 › Autorisations d'engagement | (en milliers d'euros) PLF 2026 › Crédits de paiement |
@@ -1822,7 +1789,6 @@ P144 - Environnement et prospective de la politique de défense
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p058-t124 pages=58-59 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2025 › Autorisations d'engagement | LFI 2025 › Crédits de paiement | (en milliers d'euros) PLF 2026 › Autorisations d'engagement | (en milliers d'euros) PLF 2026 › Crédits de paiement |
@@ -1908,10 +1874,8 @@ P144 - Environnement et prospective de la politique de défense
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 59 -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p060-t124 pages=60 -->
 | LFI 2025 › Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2025 › Autorisations d'engagement | LFI 2025 › Crédits de paiement | (en milliers d'euros) PLF 2026 › Autorisations d'engagement | (en milliers d'euros) PLF 2026 › Crédits de paiement |
@@ -1957,7 +1921,6 @@ P144 - Environnement et prospective de la politique de défense
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 61 -->
 
 <!-- tableau id=p061-t124 pages=61-64 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2025 › Autorisations d'engagement | LFI 2025 › Crédits de paiement | (en milliers d'euros) PLF 2026 › Autorisations d'engagement | (en milliers d'euros) PLF 2026 › Crédits de paiement |
@@ -2123,12 +2086,10 @@ P144 - Environnement et prospective de la politique de défense
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 P203 - Infrastructures et services de transports
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 65 -->
 
 <!-- tableau id=p065-t134 pages=65 -->
 - **Unité** : en milliers d'euros
@@ -2145,7 +2106,6 @@ P203 - Infrastructures et services de transports
 Subvention pour charges d'investissement (titre 5 – catégorie 53) 25 158 25 158 25 583 25 583
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Financement 2025/2026 des opérateurs par les taxes affectées
 
@@ -2182,7 +2142,6 @@ Depuis le PLF 2022 du jaune opérateurs de l’État, les modalités de prise en
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 67 -->
 
 ## Emplois 2025/2026 des opérateurs de l'État
 
@@ -2373,12 +2332,10 @@ Depuis le PLF 2022 du jaune opérateurs de l’État, les modalités de prise en
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 73 -->
 
 (1) Emplois pris en compte dans le T2 du ministère de rattachement (ce programme) ou sur la T2 d’un autre ministère (d’autres programmes). Concrètement, il s’agit du personnel mis à disposition (avec ou sans remboursement) de l’opérateur par un ministère.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Dettes et engagements hors bilan des opérateurs de l'État (au 31/12/2024)
 
@@ -2409,7 +2366,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 75 -->
 
 <!-- tableau id=p075-t134 pages=75 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2454,7 +2410,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p076-t147 pages=76 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2488,7 +2443,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 77 -->
 
 #### ANCT - Agence nationale de la cohésion des territoires
 
@@ -2536,7 +2490,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### ANGDM - Agence nationale pour la garantie des droits des mineurs
 
@@ -2574,7 +2527,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 79 -->
 
 <!-- tableau id=p079-t134 pages=79 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2618,7 +2570,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail
 
@@ -2650,7 +2601,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 81 -->
 
 #### ASC - Agence du service civique
 
@@ -2681,7 +2631,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### ASP - Agence de services et de paiement
 
@@ -2727,7 +2676,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 83 -->
 
 <!-- tableau id=p083-t134 pages=83 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2770,7 +2718,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### CGLLS - Caisse de garantie du logement locatif social
 
@@ -2813,7 +2760,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 85 -->
 
 <!-- tableau id=p085-t134 pages=85 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2857,7 +2803,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### CNRS - Centre national de la recherche scientifique
 
@@ -2903,7 +2848,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 87 -->
 
 #### Ecoles d'enseignement supérieur agricole et vétérinaire
 
@@ -2947,7 +2891,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### ENM - Ecole nationale de la magistrature
 
@@ -2986,7 +2929,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 ###### Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquaculture » de la mission « Écologie, développement et mobilité durables »
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 89 -->
 
 <!-- tableau id=p089-t134 pages=89 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2999,14 +2941,12 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### rance Compétences
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 91 -->
 
 <!-- tableau id=p091-t134 pages=91-92 -->
 - **Titre** : Dettes inscrites au bilan (en milliers d'euros)
@@ -3038,7 +2978,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### France Travail
 
@@ -3055,7 +2994,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 93 -->
 
 #### FranceAgriMer
 
@@ -3089,7 +3027,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### GENES - Groupe des écoles nationales d'économie et statistique
 
@@ -3134,7 +3071,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 95 -->
 
 #### Groupe Mines Télécom
 
@@ -3168,7 +3104,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### IFCE - Institut français du cheval et de l'équitation
 
@@ -3206,7 +3141,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 97 -->
 
 <!-- tableau id=p097-t134 pages=97 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3240,7 +3174,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### INED - Institut national d'études démographiques
 
@@ -3281,7 +3214,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 99 -->
 
 #### INRAE - Institut national pour la recherche en agriculture, alimentation et environnement
 
@@ -3308,7 +3240,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p100-t134 pages=100 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3355,7 +3286,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 101 -->
 
 #### ISAE - Institut supérieur de l'aéronautique et de l'espace
 
@@ -3386,7 +3316,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### ODEADOM - Office de développement de l'économie agricole d'Outre-mer
 
@@ -3421,7 +3350,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 103 -->
 
 <!-- tableau id=p103-t134 pages=103 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3461,7 +3389,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p104-t134 pages=104 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3504,7 +3431,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 105 -->
 
 #### Parcs nationaux
 
@@ -3547,7 +3473,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 #### Réseau des œuvres universitaires et scolaires
 
@@ -3581,7 +3506,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 107 -->
 
 #### VNF - Voies navigables de France
 
@@ -3599,7 +3523,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Financement 2022/2024 des opérateurs par le budget de l'État
 
@@ -3630,7 +3553,6 @@ Les financements apportés par le budget de l’État aux opérateurs de l’Ét
 P362 - Ecologie – mise en extinction du plan de relance
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 109 -->
 
 <!-- tableau id=p109-t134 pages=109 -->
 - **Unité** : en milliers d'euros
@@ -3681,7 +3603,6 @@ Subventions pour charges de service public
 (titre 3 – catégorie 32)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p110-t141 pages=110-112 -->
 - **Unité** : en milliers d'euros
@@ -3750,7 +3671,6 @@ Subventions pour charges de service public
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 P107 - Administration pénitentiaire | P123 - Conditions de vie outre-mer | P157 - Handicap et dépendance | P162 - Interventions territoriales de l'État | P181 - Prévention des risques | P216 - Conduite et pilotage des politiques de l'intérieur | P304 - Inclusion sociale et protection des personnes | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P349 - Transformation publique
 
@@ -3798,7 +3718,6 @@ P142 - Enseignement supérieur et recherche agricoles | P149 - Compétitivité e
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 113 -->
 
 <!-- tableau id=p113-t134 pages=113 -->
 - **Unité** : en milliers d'euros
@@ -3854,7 +3773,6 @@ P147 - Politique de la ville | P157 - Handicap et dépendance | P175 - Patrimoin
 P105 - Action de la France en Europe et dans le monde | P111 - Amélioration de la qualité de l'emploi et des relations du travail | P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P135 - Urbanisme,
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p114-t134 pages=114 -->
 - **Unité** : en milliers d'euros
@@ -3925,7 +3843,6 @@ Subventions pour charges de service public
 (titre 3 – catégorie 32)
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 115 -->
 
 <!-- tableau id=p115-t134 pages=115 -->
 - **Unité** : en milliers d'euros
@@ -3985,7 +3902,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P131 - Création | P140 - Enseignement scolaire public du premier degré | P147 - Politique de la ville | P224 - Soutien aux politiques du ministère de la culture | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p116-t134 pages=116 -->
 - **Unité** : en milliers d'euros
@@ -4037,7 +3953,6 @@ P104 - Intégration et accès à la nationalité française | P131 - Création |
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 117 -->
 
 <!-- tableau id=p117-t141 pages=117 -->
 - **Unité** : en milliers d'euros
@@ -4096,7 +4011,6 @@ P104 - Intégration et accès à la nationalité française | P131 - Création |
 P129 - Coordination du travail gouvernemental | P141 - Enseignement scolaire public du second degré | P185 - Diplomatie culturelle et d'influence | P214 - Soutien de la politique de l'éducation nationale | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p118-t134 pages=118 -->
 - **Unité** : en milliers d'euros
@@ -4166,7 +4080,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P107 - Administration pénitentiaire | P111 - Amélioration de la qualité de l'emploi et des relations du travail | P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P119 - Concours financiers aux collectivités territoriales et à leurs groupements | P123 - Conditions de vie outre-mer | P129 - Coordination du travail gouvernemental | P135 - Urbanisme, territoires et amélioration de l'habitat | P144 - Environnement et prospective de la politique de défense | P147 - Politique de la ville | P148 - Fonction publique | P150 - Formations
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 119 -->
 
 <!-- tableau id=p119-t134 pages=119 -->
 - **Unité** : en milliers d'euros
@@ -4208,7 +4121,6 @@ supérieures et recherche universitaire | P155 - Soutien des ministères sociaux
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p120-t141 pages=120 -->
 - **Unité** : en milliers d'euros
@@ -4263,7 +4175,6 @@ P144 - Environnement et prospective de la politique de défense | P169 - Reconna
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 121 -->
 
 <!-- tableau id=p121-t134 pages=121 -->
 - **Unité** : en milliers d'euros
@@ -4321,7 +4232,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P119 - Concours financiers aux collectivités territoriales et à leurs groupements | P129 - Coordination du travail gouvernemental | P135 - Urbanisme, territoires et amélioration de l'habitat | P137 - Égalité entre les femmes et les hommes | P141 - Enseignement scolaire public du second degré | P144 - Environnement et prospective de la politique de défense | P147 - Politique de la ville | P148 - Fonction publique | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p122-t134 pages=122 -->
 - **Unité** : en milliers d'euros
@@ -4398,7 +4308,6 @@ Subvention pour charges d'investissement
 (titre 5 – catégorie 53)
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 123 -->
 
 <!-- tableau id=p123-t141 pages=123 -->
 - **Unité** : en milliers d'euros
@@ -4451,7 +4360,6 @@ P123 - Conditions de vie outre-mer | P135 - Urbanisme, territoires et améliorat
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p124-t141 pages=124-126 -->
 - **Unité** : en milliers d'euros
@@ -4547,7 +4455,6 @@ P123 - Conditions de vie outre-mer | P135 - Urbanisme, territoires et améliorat
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 P104 - Intégration et accès à la nationalité française | P129 - Coordination du travail gouvernemental | P140 - Enseignement scolaire public du premier degré | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P175 - Patrimoines | P214 - Soutien de la politique de l'éducation nationale | P224 - Soutien aux politiques du ministère de la culture | P230 - Vie de l'élève | P361 - Transmission des savoirs et démocratisation de la culture
 
@@ -4593,7 +4500,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 127 -->
 
 <!-- tableau id=p127-t141 pages=127-128 -->
 - **Unité** : en milliers d'euros
@@ -4633,7 +4539,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 P142 - Enseignement supérieur et recherche agricoles | P143 - Enseignement technique agricole | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | P185 - Diplomatie culturelle et d'influence | P205 - Affaires maritimes, pêche et aquaculture | P206 - Sécurité et qualité sanitaires de l'alimentation | P209 - Solidarité à l'égard des pays en développement | P215 - Conduite et pilotage des politiques de l'agriculture | P304 - Inclusion sociale et protection des personnes | P349 - Transformation publique | P362 - Ecologie – mise en extinction du plan de relance | P775 - Développement et transfert en agriculture | P776 - Recherche appliquée et innovation en agriculture
 
@@ -4668,7 +4573,6 @@ P142 - Enseignement supérieur et recherche agricoles | P143 - Enseignement tech
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 129 -->
 
 <!-- tableau id=p129-t141 pages=129 -->
 - **Unité** : en milliers d'euros
@@ -4726,7 +4630,6 @@ Subventions pour charges de service public
 (titre 3 – catégorie 32)
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p130-t134 pages=130 -->
 - **Unité** : en milliers d'euros
@@ -4793,7 +4696,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | P206 - Sécurité et qualité sanitaires de l'alimentation
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 131 -->
 
 <!-- tableau id=p131-t141 pages=131 -->
 - **Unité** : en milliers d'euros
@@ -4855,7 +4757,6 @@ P144 - Environnement et prospective de la politique de défense | P169 - Reconna
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p132-t134 pages=132 -->
 - **Unité** : en milliers d'euros
@@ -4915,7 +4816,6 @@ Dotations en fonds propres
 (titre 7 – catégorie 72)
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 133 -->
 
 <!-- tableau id=p133-t141 pages=133 -->
 - **Unité** : en milliers d'euros
@@ -4975,7 +4875,6 @@ P129 - Coordination du travail gouvernemental | P141 - Enseignement scolaire pub
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p134-t141 pages=134 -->
 - **Unité** : en milliers d'euros
@@ -5045,7 +4944,6 @@ Dotations en fonds propres
 (titre 7 – catégorie 72)
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 135 -->
 
 <!-- tableau id=p135-t141 pages=135 -->
 - **Unité** : en milliers d'euros
@@ -5110,7 +5008,6 @@ Dotations en fonds propres
 (titre 7 – catégorie 72)
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p136-t141 pages=136 -->
 - **Unité** : en milliers d'euros
@@ -5170,7 +5067,6 @@ Dotations en fonds propres
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 137 -->
 
 <!-- tableau id=p137-t141 pages=137-138 -->
 - **Unité** : en milliers d'euros
@@ -5232,7 +5128,6 @@ Dotations en fonds propres
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 P102 - Accès et retour à l'emploi | P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P135 - Urbanisme, territoires et amélioration de l'habitat | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | P174 - Énergie, climat et après-mines | P205 - Affaires maritimes, pêche et aquaculture | P206 - Sécurité et qualité sanitaires de l'alimentation | P217 - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P349 - Transformation publique | P362 - Ecologie – mise en extinction du plan de relance | P380 - Fonds d'accélération de la transition écologique dans les territoires
 
@@ -5272,7 +5167,6 @@ P111 - Amélioration de la qualité de l'emploi et des relations du travail | P1
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 139 -->
 
 <!-- tableau id=p139-t134 pages=139 -->
 - **Unité** : en milliers d'euros
@@ -5338,7 +5232,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p140-t134 pages=140 -->
 - **Unité** : en milliers d'euros
@@ -5426,7 +5319,6 @@ Subvention pour charges d'investissement
 (titre 5 – catégorie 53)
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 141 -->
 
 <!-- tableau id=p141-t134 pages=141 -->
 - **Unité** : en milliers d'euros
@@ -5494,7 +5386,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p142-t141 pages=142 -->
 - **Unité** : en milliers d'euros
@@ -5548,7 +5439,6 @@ P150 - Formations supérieures et recherche universitaire | P174 - Énergie, cli
 P101 - Accès au droit et à la justice | P102 - Accès et retour à l'emploi | P103 - Accompagnement des mutations économiques et développement de l'emploi | P104 - Intégration et accès à la nationalité française | P105 - Action de la France en Europe et dans le monde | P107 - Administration pénitentiaire | P111 - Amélioration de la qualité de l'emploi et des relations du travail | P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P119 - Concours financiers aux collectivités territoriales et à leurs groupements | P123 - Conditions de vie outre-mer | P129 - Coordination du travail gouvernemental | P131 - Création | P134 - Développement des entreprises et régulations | P135 - Urbanisme, territoires et amélioration de l'habitat | P137 - Égalité entre les femmes et les hommes | P138 - Emploi outre-mer | P140 - Enseignement scolaire public du premier degré | P141 - Enseignement scolaire public du second degré | P144 - Environnement et prospective de la politique de défense | P147 - Politique de la ville | P148 - Fonction publique | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | P150 - Formations supérieures et recherche universitaire | P152 - Gendarmerie nationale | P155 - Soutien des ministères sociaux | P159 - Expertise, information géographique et météorologie | P162 - Interventions territoriales de l'État | P163 - Jeunesse et vie associative | P169 - Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P174 - Énergie, climat et après-mines | P175 - Patrimoines | P176 - Police nationale | P180 - Presse et médias | P181 - Prévention des risques | P185 - Diplomatie culturelle et d'influence | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P192 - Recherche et enseignement supérieur en matière économique et industrielle | P203 - Infrastructures et services de transports | P204 - Prévention, sécurité sanitaire et offre de soins | P205 - Affaires maritimes, pêche et aquaculture | P206 - Sécurité et qualité sanitaires de l'alimentation | P207 - Sécurité et éducation routières | P209 - Solidarité à l'égard des pays en développement | P212 - Soutien de la politique de la défense | P214 - Soutien de la politique de l'éducation nationale | P215 - Conduite et pilotage des politiques de l'agriculture | P216 - Conduite et pilotage des politiques de l'intérieur | P217 - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | P218 - Conduite et pilotage des politiques économiques et
 
 <!-- p. 143 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 143 -->
 
 <!-- tableau id=p143-t134 pages=143 -->
 - **Unité** : en milliers d'euros
@@ -5613,7 +5503,6 @@ Subvention pour charges d'investissement
 (titre 5 – catégorie 53)
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Financement 2022/2024 des opérateurs par les taxes affectées
 
@@ -5649,7 +5538,6 @@ Subvention pour charges d'investissement
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 145 -->
 
 ## Ressources propres 2022/2024 des opérateurs de l'État
 
@@ -5836,10 +5724,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 149 -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Emplois 2022/2024 des opérateurs de l'État
 
@@ -6027,10 +5913,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- p. 155 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 155 -->
 
 ## Masse salariale 2022/2024 des opérateurs de l'État
 
@@ -6216,10 +6100,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 159 -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Trésorerie 2022/2024 des opérateurs de l'État
 
@@ -6412,10 +6294,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- p. 165 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 165 -->
 
 ## Données immobilières relatives aux opérateurs de l'État
 
@@ -6483,10 +6363,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- p. 167 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 167 -->
 
 ## Somme des dix plus importantes rémunérations brutes totales
 
@@ -8101,10 +7979,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- p. 207 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 207 -->
 
 ## Liste des opérateurs de l'État / ODAC
 
@@ -8548,10 +8424,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- p. 219 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 219 -->
 
 ## Budget initiaux 2025 des opérateurs de l'État
 
@@ -8581,7 +8455,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p220-t170 pages=220 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8616,7 +8489,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 221 -->
 
 <!-- tableau id=p221-t170 pages=221 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8649,7 +8521,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ACMOSS - Agence des Communications Mobiles Opérationnelles de Sécurité et de Secours
 
@@ -8688,7 +8559,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 223 -->
 
 <!-- tableau id=p223-t170 pages=223 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -8729,7 +8599,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p224-t134 pages=224 -->
 - **Unité** : en milliers d'euros
@@ -8769,7 +8638,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 225 -->
 
 <!-- tableau id=p225-t170 pages=225 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8805,7 +8673,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p226-t170 pages=226 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8860,7 +8727,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 227 -->
 
 ### OPÉRATEUR AEFE - Agence pour l'enseignement français à l'étranger
 
@@ -8887,7 +8753,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p228-t183 pages=228 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8923,7 +8788,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 229 -->
 
 <!-- tableau id=p229-t170 pages=229 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8956,7 +8820,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR AFITF - Agence de financement des infrastructures de transport de France
 
@@ -8992,7 +8855,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 231 -->
 
 <!-- tableau id=p231-t170 pages=231 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -9033,7 +8895,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p232-t134 pages=232 -->
 - **Unité** : en milliers d'euros
@@ -9069,7 +8930,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 233 -->
 
 <!-- tableau id=p233-t170 pages=233 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9099,7 +8959,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR AFR - Académie de France à Rome
 
@@ -9141,7 +9000,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 235 -->
 
 <!-- tableau id=p235-t170 pages=235 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -9183,7 +9041,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p236-t134 pages=236 -->
 - **Unité** : en milliers d'euros
@@ -9219,7 +9076,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 237 -->
 
 <!-- tableau id=p237-t170 pages=237 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9255,7 +9111,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p238-t170 pages=238 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9298,7 +9153,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 239 -->
 
 ### OPÉRATEUR AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués
 
@@ -9324,7 +9178,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p240-t170 pages=240 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9360,7 +9213,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 241 -->
 
 <!-- tableau id=p241-t170 pages=241 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9394,7 +9246,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ANACT - Agence nationale pour l'amélioration des conditions de travail
 
@@ -9432,7 +9283,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 243 -->
 
 <!-- tableau id=p243-t170 pages=243 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -9473,7 +9323,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p244-t134 pages=244 -->
 - **Unité** : en milliers d'euros
@@ -9513,7 +9362,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 245 -->
 
 <!-- tableau id=p245-t170 pages=245 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9549,7 +9397,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p246-t170 pages=246 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9582,7 +9429,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 247 -->
 
 ### OPÉRATEUR ANCOLS - Agence nationale de contrôle du logement social
 
@@ -9621,7 +9467,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p248-t170 pages=248 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -9660,7 +9505,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 249 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 249 -->
 
 <!-- tableau id=p249-t134 pages=249 -->
 - **Unité** : en milliers d'euros
@@ -9698,7 +9542,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p250-t170 pages=250 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9734,7 +9577,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 251 -->
 
 <!-- tableau id=p251-t170 pages=251 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9771,7 +9613,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ANDRA - Agence nationale pour la gestion des déchets radioactifs
 
@@ -9817,7 +9658,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 253 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 253 -->
 
 <!-- tableau id=p253-t134 pages=253 -->
 - **Unité** : en milliers d'euros
@@ -9857,7 +9697,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p254-t170 pages=254 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9893,7 +9732,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 255 -->
 
 <!-- tableau id=p255-t170 pages=255 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9930,7 +9768,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ANGDM - Agence nationale pour la garantie des droits des mineurs
 
@@ -9972,7 +9809,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 257 -->
 
 <!-- tableau id=p257-t170 pages=257 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -10013,7 +9849,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p258-t134 pages=258 -->
 - **Unité** : en milliers d'euros
@@ -10056,7 +9891,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 259 -->
 
 <!-- tableau id=p259-t170 pages=259 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10091,7 +9925,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p260-t170 pages=260 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10126,7 +9959,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 261 -->
 
 ### OPÉRATEUR ANS - Agence nationale du sport
 
@@ -10166,7 +9998,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p262-t170 pages=262 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -10207,7 +10038,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 263 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 263 -->
 
 <!-- tableau id=p263-t134 pages=263 -->
 - **Unité** : en milliers d'euros
@@ -10242,7 +10072,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p264-t170 pages=264 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10278,7 +10107,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 265 -->
 
 <!-- tableau id=p265-t170 pages=265 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10312,7 +10140,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail
 
@@ -10354,7 +10181,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 267 -->
 
 <!-- tableau id=p267-t170 pages=267 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -10395,7 +10221,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p268-t134 pages=268 -->
 - **Unité** : en milliers d'euros
@@ -10433,7 +10258,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 269 -->
 
 <!-- tableau id=p269-t170 pages=269 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10469,7 +10293,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p270-t170 pages=270 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10505,7 +10328,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 271 -->
 
 ### OPÉRATEUR ANTS - Agence nationale des titres sécurisés
 
@@ -10546,7 +10368,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p272-t170 pages=272 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -10587,7 +10408,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 273 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 273 -->
 
 <!-- tableau id=p273-t134 pages=273 -->
 - **Unité** : en milliers d'euros
@@ -10632,7 +10452,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p274-t183 pages=274 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10668,7 +10487,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 275 -->
 
 <!-- tableau id=p275-t170 pages=275 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10703,7 +10521,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ARS - Agences régionales de santé
 
@@ -10744,7 +10561,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 277 -->
 
 <!-- tableau id=p277-t170 pages=277 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -10786,7 +10602,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p278-t134 pages=278 -->
 - **Unité** : en milliers d'euros
@@ -10829,7 +10644,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 279 -->
 
 <!-- tableau id=p279-t170 pages=279 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10864,7 +10678,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p280-t170 pages=280 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10904,7 +10717,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 281 -->
 
 ### OPÉRATEUR ASP - Agence de services et de paiement
 
@@ -10946,7 +10758,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p282-t170 pages=282 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -10987,7 +10798,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 283 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 283 -->
 
 <!-- tableau id=p283-t134 pages=283 -->
 - **Unité** : en milliers d'euros
@@ -11008,7 +10818,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Associations de coordination technique agricole et des industries agroalimentaires
 
@@ -11053,7 +10862,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 285 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 285 -->
 
 Destination
 
@@ -11085,7 +10893,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p286-t170 pages=286 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11120,7 +10927,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 287 -->
 
 ### OPÉRATEUR Autres opérateurs d'enseignement supérieur et de recherche
 
@@ -11162,7 +10968,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p288-t170 pages=288 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -11207,7 +11012,6 @@ Personnel Fonctionnement Intervention Investissement Total
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 289 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 289 -->
 
 <!-- tableau id=p289-t134 pages=289 -->
 - **Unité** : en milliers d'euros
@@ -11234,7 +11038,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR BnF - Bibliothèque nationale de France
 
@@ -11275,7 +11078,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 291 -->
 
 <!-- tableau id=p291-t170 pages=291 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -11318,7 +11120,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p292-t134 pages=292 -->
 - **Unité** : en milliers d'euros
@@ -11357,7 +11158,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 293 -->
 
 <!-- tableau id=p293-t170 pages=293 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11393,7 +11193,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p294-t170 pages=294 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11428,7 +11227,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 295 -->
 
 ### OPÉRATEUR BRGM - Bureau de recherches géologiques et minières
 
@@ -11474,7 +11272,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p296-t134 pages=296 -->
 - **Unité** : en milliers d'euros
@@ -11514,7 +11311,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 297 -->
 
 <!-- tableau id=p297-t170 pages=297 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11547,7 +11343,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR CAMPUS France
 
@@ -11587,7 +11382,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 299 -->
 
 <!-- tableau id=p299-t170 pages=299 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -11629,7 +11423,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p300-t134 pages=300 -->
 - **Unité** : en milliers d'euros
@@ -11669,7 +11462,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 301 -->
 
 <!-- tableau id=p301-t170 pages=301 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11705,7 +11497,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p302-t170 pages=302 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11740,7 +11531,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 303 -->
 
 ### OPÉRATEUR CEA - Commissariat à l'énergie atomique et aux énergies alternatives
 
@@ -11783,7 +11573,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p304-t134 pages=304 -->
 - **Unité** : en milliers d'euros
@@ -11831,7 +11620,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 305 -->
 
 <!-- tableau id=p305-t183 pages=305 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11869,7 +11657,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p306-t170 pages=306 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11904,7 +11691,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 307 -->
 
 ### OPÉRATEUR Centre info - Centre pour le développement de l'information sur la formation permanente
 
@@ -11944,7 +11730,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p308-t134 pages=308 -->
 - **Unité** : en milliers d'euros
@@ -11980,7 +11765,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 309 -->
 
 <!-- tableau id=p309-t170 pages=309 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12015,7 +11799,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p310-t170 pages=310 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12052,7 +11835,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 311 -->
 
 ### OPÉRATEUR CEREQ - Centre d'Etudes et de Recherches sur les Qualifications
 
@@ -12093,7 +11875,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p312-t170 pages=312 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -12134,7 +11915,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 313 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 313 -->
 
 <!-- tableau id=p313-t134 pages=313 -->
 - **Unité** : en milliers d'euros
@@ -12170,7 +11950,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p314-t170 pages=314 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12204,7 +11983,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 315 -->
 
 <!-- tableau id=p315-t170 pages=315 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12240,7 +12018,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Chaillot – Théâtre national de la Danse
 
@@ -12282,7 +12059,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 317 -->
 
 <!-- tableau id=p317-t170 pages=317 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -12324,7 +12100,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p318-t134 pages=318 -->
 - **Unité** : en milliers d'euros
@@ -12358,7 +12133,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 319 -->
 
 <!-- tableau id=p319-t170 pages=319 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12386,7 +12160,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR CIRAD - Centre de coopération internationale en recherche agronomique pour le développement
 
@@ -12432,7 +12205,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 321 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 321 -->
 
 <!-- tableau id=p321-t134 pages=321 -->
 - **Unité** : en milliers d'euros
@@ -12472,7 +12244,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p322-t170 pages=322 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12512,7 +12283,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 323 -->
 
 <!-- tableau id=p323-t170 pages=323 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12547,7 +12317,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR CNAC - Centre national des arts du cirque
 
@@ -12593,7 +12362,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 325 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 325 -->
 
 Destination
 
@@ -12626,7 +12394,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p326-t170 pages=326 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12662,7 +12429,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 327 -->
 
 <!-- tableau id=p327-t170 pages=327 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12697,7 +12463,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR CNAP - Centre national des arts plastiques
 
@@ -12739,7 +12504,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 329 -->
 
 <!-- tableau id=p329-t170 pages=329 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -12781,7 +12545,6 @@ Personnel Fonctionnement Intervention Investissement Total
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p330-t134 pages=330 -->
 - **Unité** : en milliers d'euros
@@ -12820,7 +12583,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 331 -->
 
 <!-- tableau id=p331-t170 pages=331 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12856,7 +12618,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p332-t170 pages=332 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12890,7 +12651,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 333 -->
 
 ### OPÉRATEUR CNC - Centre national du cinéma et de l'image animée
 
@@ -12929,7 +12689,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p334-t170 pages=334 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -12971,7 +12730,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 335 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 335 -->
 
 <!-- tableau id=p335-t134 pages=335 -->
 - **Unité** : en milliers d'euros
@@ -13013,7 +12771,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p336-t170 pages=336 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13049,7 +12806,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 337 -->
 
 <!-- tableau id=p337-t170 pages=337 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13086,7 +12842,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR CNED - Centre national d'enseignement à distance
 
@@ -13128,7 +12883,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 339 -->
 
 <!-- tableau id=p339-t170 pages=339 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -13169,7 +12923,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p340-t134 pages=340 -->
 - **Unité** : en milliers d'euros
@@ -13210,7 +12963,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 341 -->
 
 <!-- tableau id=p341-t170 pages=341 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13246,7 +12998,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p342-t170 pages=342 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13282,7 +13033,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 343 -->
 
 ### OPÉRATEUR CNL - Centre national du livre
 
@@ -13324,7 +13074,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p344-t170 pages=344 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -13365,7 +13114,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 345 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 345 -->
 
 <!-- tableau id=p345-t134 pages=345 -->
 - **Unité** : en milliers d'euros
@@ -13403,7 +13151,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p346-t170 pages=346 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13438,7 +13185,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 347 -->
 
 <!-- tableau id=p347-t170 pages=347 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13476,7 +13222,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR CNPF - Centre national de la propriété forestière
 
@@ -13518,7 +13263,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 349 -->
 
 <!-- tableau id=p349-t170 pages=349 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -13559,7 +13303,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p350-t134 pages=350 -->
 - **Unité** : en milliers d'euros
@@ -13598,7 +13341,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 351 -->
 
 <!-- tableau id=p351-t170 pages=351 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13633,7 +13375,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p352-t170 pages=352 -->
 - **Titre** : DEPENSES DE L'EPST
@@ -13671,7 +13412,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 353 -->
 
 ### OPÉRATEUR CNSAD - Conservatoire national supérieur d'art dramatique
 
@@ -13713,7 +13453,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p354-t170 pages=354 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -13755,7 +13494,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 355 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 355 -->
 
 <!-- tableau id=p355-t134 pages=355 -->
 - **Unité** : en milliers d'euros
@@ -13794,7 +13532,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p356-t170 pages=356 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13830,7 +13567,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 357 -->
 
 <!-- tableau id=p357-t170 pages=357 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13865,7 +13601,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR CNSMD Paris - Conservatoire national supérieur de musique et de danse de Paris
 
@@ -13907,7 +13642,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 359 -->
 
 <!-- tableau id=p359-t170 pages=359 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -13949,7 +13683,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p360-t134 pages=360 -->
 - **Unité** : en milliers d'euros
@@ -13988,7 +13721,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 361 -->
 
 <!-- tableau id=p361-t170 pages=361 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14026,7 +13758,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p362-t170 pages=362 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14061,7 +13792,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 363 -->
 
 ### OPÉRATEUR Communautés d'universités et d'établissements
 
@@ -14103,7 +13833,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p364-t170 pages=364 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -14148,7 +13877,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 365 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 365 -->
 
 <!-- tableau id=p365-t134 pages=365 -->
 - **Unité** : en milliers d'euros
@@ -14174,7 +13902,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Ecole de l'air et de l'espace
 
@@ -14215,7 +13942,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 367 -->
 
 <!-- tableau id=p367-t170 pages=367 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -14256,7 +13982,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p368-t134 pages=368 -->
 - **Unité** : en milliers d'euros
@@ -14296,7 +14021,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 369 -->
 
 <!-- tableau id=p369-t170 pages=369 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14336,7 +14060,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p370-t170 pages=370 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14370,7 +14093,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 371 -->
 
 ### OPÉRATEUR Ecole navale
 
@@ -14412,7 +14134,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p372-t170 pages=372 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -14453,7 +14174,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 373 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 373 -->
 
 <!-- tableau id=p373-t134 pages=373 -->
 - **Unité** : en milliers d'euros
@@ -14492,7 +14212,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p374-t170 pages=374 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14532,7 +14251,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 375 -->
 
 <!-- tableau id=p375-t170 pages=375 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14563,7 +14281,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Ecoles d'art en Région
 
@@ -14605,7 +14322,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 377 -->
 
 <!-- tableau id=p377-t170 pages=377 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -14647,7 +14363,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p378-t134 pages=378 -->
 - **Unité** : en milliers d'euros
@@ -14683,7 +14398,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 379 -->
 
 <!-- tableau id=p379-t170 pages=379 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14719,7 +14433,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p380-t170 pages=380 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14757,7 +14470,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 381 -->
 
 ### OPÉRATEUR Ecoles et formations d'ingénieurs
 
@@ -14799,7 +14511,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p382-t170 pages=382 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -14845,7 +14556,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 383 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 383 -->
 
 <!-- tableau id=p383-t134 pages=383 -->
 - **Unité** : en milliers d'euros
@@ -14873,7 +14583,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Ecoles nationales des sports
 
@@ -14912,7 +14621,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 385 -->
 
 <!-- tableau id=p385-t170 pages=385 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -14953,7 +14661,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p386-t134 pages=386 -->
 - **Unité** : en milliers d'euros
@@ -14989,7 +14696,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 387 -->
 
 <!-- tableau id=p387-t170 pages=387 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15025,7 +14731,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p388-t170 pages=388 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15063,7 +14768,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 389 -->
 
 ### OPÉRATEUR ENAC - Ecole nationale de l'aviation civile
 
@@ -15105,7 +14809,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p390-t170 pages=390 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -15150,7 +14853,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 391 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 391 -->
 
 <!-- tableau id=p391-t134 pages=391 -->
 - **Unité** : en milliers d'euros
@@ -15188,7 +14890,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p392-t170 pages=392 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15224,7 +14925,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 393 -->
 
 <!-- tableau id=p393-t170 pages=393 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15258,7 +14958,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ENIM - Etablissement national des invalides de la marine
 
@@ -15300,7 +14999,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 395 -->
 
 <!-- tableau id=p395-t170 pages=395 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -15341,7 +15039,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p396-t134 pages=396 -->
 - **Unité** : en milliers d'euros
@@ -15382,7 +15079,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 397 -->
 
 <!-- tableau id=p397-t170 pages=397 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15418,7 +15114,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p398-t170 pages=398 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15454,7 +15149,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 399 -->
 
 ### OPÉRATEUR ENPC - Ecole nationale des Ponts et Chaussées
 
@@ -15496,7 +15190,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p400-t170 pages=400 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -15541,7 +15234,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 401 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 401 -->
 
 <!-- tableau id=p401-t134 pages=401 -->
 - **Unité** : en milliers d'euros
@@ -15580,7 +15272,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p402-t170 pages=402 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15616,7 +15307,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 403 -->
 
 <!-- tableau id=p403-t170 pages=403 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15651,7 +15341,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ENSBA - Ecole nationale supérieure des beaux-arts
 
@@ -15693,7 +15382,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 405 -->
 
 <!-- tableau id=p405-t170 pages=405 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -15734,7 +15422,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p406-t134 pages=406 -->
 - **Unité** : en milliers d'euros
@@ -15773,7 +15460,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 407 -->
 
 <!-- tableau id=p407-t170 pages=407 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15809,7 +15495,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p408-t170 pages=408 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15843,7 +15528,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 409 -->
 
 ### OPÉRATEUR Ensemble intercontemporain
 
@@ -15883,7 +15567,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 Destination
 
@@ -15916,7 +15599,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 411 -->
 
 <!-- tableau id=p411-t170 pages=411 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15951,7 +15633,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p412-t170 pages=412 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15983,7 +15664,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 413 -->
 
 ### OPÉRATEUR ENSMIS - Ecole nationale supérieure des métiers de l'image et du son
 
@@ -16022,7 +15702,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p414-t170 pages=414 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -16063,7 +15742,6 @@ Personnel Fonctionnement Intervention Investissement Total
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 415 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 415 -->
 
 <!-- tableau id=p415-t134 pages=415 -->
 - **Unité** : en milliers d'euros
@@ -16102,7 +15780,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p416-t170 pages=416 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16138,7 +15815,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 417 -->
 
 <!-- tableau id=p417-t170 pages=417 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16174,7 +15850,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ENSTA - Ecole nationale supérieure de techniques avancées
 
@@ -16216,7 +15891,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 419 -->
 
 <!-- tableau id=p419-t170 pages=419 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -16261,7 +15935,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p420-t134 pages=420 -->
 - **Unité** : en milliers d'euros
@@ -16300,7 +15973,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 421 -->
 
 <!-- tableau id=p421-t170 pages=421 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16339,7 +16011,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p422-t170 pages=422 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16374,7 +16045,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 423 -->
 
 ### OPÉRATEUR EPCMPP - Etablissement public de la Cité de la musique - Philharmonie de Paris
 
@@ -16416,7 +16086,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p424-t170 pages=424 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -16458,7 +16127,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 425 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 425 -->
 
 <!-- tableau id=p425-t134 pages=425 -->
 - **Unité** : en milliers d'euros
@@ -16499,7 +16167,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p426-t170 pages=426 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16535,7 +16202,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 427 -->
 
 <!-- tableau id=p427-t170 pages=427 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16570,7 +16236,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR EPMQB - Etablissement public du musée du quai Branly
 
@@ -16612,7 +16277,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 429 -->
 
 <!-- tableau id=p429-t170 pages=429 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -16653,7 +16317,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p430-t134 pages=430 -->
 - **Unité** : en milliers d'euros
@@ -16695,7 +16358,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 431 -->
 
 <!-- tableau id=p431-t170 pages=431 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16731,7 +16393,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p432-t170 pages=432 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16766,7 +16427,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 433 -->
 
 ### OPÉRATEUR EPPD - Etablissement public du palais de la porte Dorée
 
@@ -16808,7 +16468,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p434-t170 pages=434 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -16850,7 +16509,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 435 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 435 -->
 
 <!-- tableau id=p435-t134 pages=435 -->
 - **Unité** : en milliers d'euros
@@ -16891,7 +16549,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p436-t170 pages=436 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16927,7 +16584,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 437 -->
 
 <!-- tableau id=p437-t170 pages=437 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16962,7 +16618,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR EPRNDP - Etablissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris
 
@@ -17004,7 +16659,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 439 -->
 
 <!-- tableau id=p439-t170 pages=439 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -17045,7 +16699,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p440-t134 pages=440 -->
 - **Unité** : en milliers d'euros
@@ -17082,7 +16735,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 441 -->
 
 <!-- tableau id=p441-t170 pages=441 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17117,7 +16769,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p442-t170 pages=442 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17152,7 +16803,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 443 -->
 
 ### OPÉRATEUR EPV - Etablissement public du musée et du domaine national de Versailles
 
@@ -17194,7 +16844,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p444-t170 pages=444 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -17238,7 +16887,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 445 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 445 -->
 
 <!-- tableau id=p445-t134 pages=445 -->
 - **Unité** : en milliers d'euros
@@ -17277,7 +16925,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p446-t170 pages=446 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17317,7 +16964,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 447 -->
 
 <!-- tableau id=p447-t170 pages=447 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17352,7 +16998,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Etablissement public du Marais poitevin
 
@@ -17392,7 +17037,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 449 -->
 
 <!-- tableau id=p449-t170 pages=449 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -17433,7 +17077,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p450-t134 pages=450 -->
 - **Unité** : en milliers d'euros
@@ -17471,7 +17114,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 451 -->
 
 <!-- tableau id=p451-t170 pages=451 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17507,7 +17149,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p452-t170 pages=452 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17542,7 +17183,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 453 -->
 
 ### OPÉRATEUR FNAP - Fonds national des aides à la pierre
 
@@ -17577,7 +17217,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p454-t170 pages=454 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -17614,7 +17253,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 455 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 455 -->
 
 <!-- tableau id=p455-t134 pages=455 -->
 - **Unité** : en milliers d'euros
@@ -17657,7 +17295,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p456-t183 pages=456 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17686,7 +17323,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 457 -->
 
 ### OPÉRATEUR France Travail
 
@@ -17729,7 +17365,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 Destination
 
@@ -17761,7 +17396,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 459 -->
 
 <!-- tableau id=p459-t170 pages=459 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17797,7 +17431,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p460-t170 pages=460 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17849,7 +17482,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 461 -->
 
 ### OPÉRATEUR GENES - Groupe des écoles nationales d'économie et statistique
 
@@ -17876,7 +17508,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p462-t170 pages=462 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17916,7 +17547,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 463 -->
 
 <!-- tableau id=p463-t170 pages=463 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17951,7 +17581,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Génopole
 
@@ -17997,7 +17626,6 @@ Personnel Fonctionnement Intervention Investissement Total
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 465 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 465 -->
 
 <!-- tableau id=p465-t134 pages=465 -->
 - **Unité** : en milliers d'euros
@@ -18037,7 +17665,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p466-t170 pages=466 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18067,7 +17694,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 467 -->
 
 ### OPÉRATEUR GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique
 
@@ -18108,7 +17734,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p468-t170 pages=468 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -18149,7 +17774,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 469 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 469 -->
 
 <!-- tableau id=p469-t134 pages=469 -->
 - **Unité** : en milliers d'euros
@@ -18191,7 +17815,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p470-t170 pages=470 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18224,7 +17847,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 471 -->
 
 ### OPÉRATEUR GIP Plateforme de l’inclusion
 
@@ -18267,7 +17889,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p472-t134 pages=472 -->
 - **Unité** : en milliers d'euros
@@ -18304,7 +17925,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 473 -->
 
 <!-- tableau id=p473-t170 pages=473 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18337,7 +17957,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Groupe Mines Télécom
 
@@ -18379,7 +17998,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 475 -->
 
 <!-- tableau id=p475-t170 pages=475 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -18421,7 +18039,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p476-t134 pages=476 -->
 - **Unité** : en milliers d'euros
@@ -18459,7 +18076,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 477 -->
 
 <!-- tableau id=p477-t170 pages=477 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18493,7 +18109,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR IFCE - Institut français du cheval et de l'équitation
 
@@ -18535,7 +18150,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 479 -->
 
 <!-- tableau id=p479-t170 pages=479 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -18576,7 +18190,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p480-t134 pages=480 -->
 - **Unité** : en milliers d'euros
@@ -18606,7 +18219,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 481 -->
 
 ### OPÉRATEUR IFPEN - IFP Energies Nouvelles
 
@@ -18651,7 +18263,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p482-t134 pages=482 -->
 - **Unité** : en milliers d'euros
@@ -18694,7 +18305,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 483 -->
 
 <!-- tableau id=p483-t170 pages=483 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18730,7 +18340,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p484-t170 pages=484 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -18764,7 +18373,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 485 -->
 
 ### OPÉRATEUR IGN - Institut national de l'information géographique et forestière
 
@@ -18806,7 +18414,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p486-t170 pages=486 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -18848,7 +18455,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 487 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 487 -->
 
 <!-- tableau id=p487-t134 pages=487 -->
 - **Unité** : en milliers d'euros
@@ -18889,7 +18495,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p488-t170 pages=488 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18923,7 +18528,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 489 -->
 
 <!-- tableau id=p489-t170 pages=489 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -18957,7 +18561,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR INAO - Institut national de l'origine et de la qualité
 
@@ -18997,7 +18600,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 491 -->
 
 <!-- tableau id=p491-t170 pages=491 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -19038,7 +18640,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p492-t134 pages=492 -->
 - **Unité** : en milliers d'euros
@@ -19085,7 +18686,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 493 -->
 
 <!-- tableau id=p493-t183 pages=493 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19120,7 +18720,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p494-t170 pages=494 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19161,7 +18760,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 495 -->
 
 ### OPÉRATEUR INED - Institut national d'études démographiques
 
@@ -19203,7 +18801,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p496-t170 pages=496 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19244,7 +18841,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 497 -->
 
 <!-- tableau id=p497-t170 pages=497 -->
 - **Titre** : RECETTES DE L'EPST
@@ -19281,7 +18877,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p498-t170 pages=498 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19317,7 +18912,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 499 -->
 
 <!-- tableau id=p499-t170 pages=499 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19353,7 +18947,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR INFOMA - Institut national de formation des personnels du ministère de l'agriculture
 
@@ -19395,7 +18988,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 501 -->
 
 <!-- tableau id=p501-t170 pages=501 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -19436,7 +19028,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p502-t134 pages=502 -->
 - **Unité** : en milliers d'euros
@@ -19476,7 +19067,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 503 -->
 
 <!-- tableau id=p503-t170 pages=503 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19512,7 +19102,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p504-t170 pages=504 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19547,7 +19136,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 505 -->
 
 ### OPÉRATEUR INP - Institut national du patrimoine
 
@@ -19589,7 +19177,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p506-t170 pages=506 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -19630,7 +19217,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 507 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 507 -->
 
 <!-- tableau id=p507-t134 pages=507 -->
 - **Unité** : en milliers d'euros
@@ -19666,7 +19252,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p508-t170 pages=508 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19699,7 +19284,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 509 -->
 
 <!-- tableau id=p509-t170 pages=509 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19733,7 +19317,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR INRAE - Institut national pour la recherche en agriculture, alimentation et environnement
 
@@ -19775,7 +19358,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 511 -->
 
 <!-- tableau id=p511-t170 pages=511 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19817,7 +19399,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p512-t170 pages=512 -->
 - **Titre** : RECETTES DE L'EPST
@@ -19857,7 +19438,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 513 -->
 
 <!-- tableau id=p513-t170 pages=513 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19893,7 +19473,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p514-t170 pages=514 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19928,7 +19507,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 515 -->
 
 ### OPÉRATEUR INRIA - Institut national de recherche en informatique et en automatique
 
@@ -19970,7 +19548,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p516-t170 pages=516 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20014,7 +19591,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 517 -->
 
 <!-- tableau id=p517-t170 pages=517 -->
 - **Titre** : RECETTES DE L'EPST
@@ -20054,7 +19630,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p518-t170 pages=518 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20094,7 +19669,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 519 -->
 
 <!-- tableau id=p519-t170 pages=519 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20135,7 +19709,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR INSERM - Institut national de la santé et de la recherche médicale
 
@@ -20177,7 +19750,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 521 -->
 
 <!-- tableau id=p521-t170 pages=521 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20219,7 +19791,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p522-t170 pages=522 -->
 - **Titre** : RECETTES DE L'EPST
@@ -20259,7 +19830,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 523 -->
 
 <!-- tableau id=p523-t170 pages=523 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20294,7 +19864,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p524-t170 pages=524 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20331,7 +19900,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 525 -->
 
 ### OPÉRATEUR Institut Français
 
@@ -20373,7 +19941,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p526-t170 pages=526 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -20412,7 +19979,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 527 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 527 -->
 
 <!-- tableau id=p527-t134 pages=527 -->
 - **Unité** : en milliers d'euros
@@ -20447,7 +20013,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p528-t170 pages=528 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20480,7 +20045,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 529 -->
 
 <!-- tableau id=p529-t170 pages=529 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20512,7 +20076,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR IPEV - Institut polaire français Paul-Emile Victor
 
@@ -20553,7 +20116,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 531 -->
 
 <!-- tableau id=p531-t170 pages=531 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -20595,7 +20157,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p532-t134 pages=532 -->
 - **Unité** : en milliers d'euros
@@ -20634,7 +20195,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 533 -->
 
 <!-- tableau id=p533-t170 pages=533 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20670,7 +20230,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p534-t170 pages=534 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20701,7 +20260,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 535 -->
 
 ### OPÉRATEUR IRA - Instituts régionaux d'administration
 
@@ -20743,7 +20301,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p536-t170 pages=536 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -20784,7 +20341,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 537 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 537 -->
 
 <!-- tableau id=p537-t134 pages=537 -->
 - **Unité** : en milliers d'euros
@@ -20821,7 +20377,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p538-t170 pages=538 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20856,7 +20411,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 539 -->
 
 <!-- tableau id=p539-t170 pages=539 -->
 - **Titre** : DEPENSES DE L'EPST
@@ -20896,7 +20450,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ISAE - Institut supérieur de l'aéronautique et de l'espace
 
@@ -20938,7 +20491,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 541 -->
 
 <!-- tableau id=p541-t170 pages=541 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -20983,7 +20535,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p542-t134 pages=542 -->
 - **Unité** : en milliers d'euros
@@ -21019,7 +20570,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 543 -->
 
 <!-- tableau id=p543-t170 pages=543 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21055,7 +20605,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p544-t170 pages=544 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -21090,7 +20639,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 545 -->
 
 ### OPÉRATEUR LNE - Laboratoire national de métrologie et d'essais
 
@@ -21136,7 +20684,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p546-t134 pages=546 -->
 - **Unité** : en milliers d'euros
@@ -21174,7 +20721,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 547 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 547 -->
 
 <!-- tableau id=p547-t170 pages=547 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21210,7 +20756,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p548-t170 pages=548 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -21246,7 +20791,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 549 -->
 
 ### OPÉRATEUR Météo-France
 
@@ -21288,7 +20832,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p550-t170 pages=550 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -21329,7 +20872,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 551 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 551 -->
 
 <!-- tableau id=p551-t134 pages=551 -->
 - **Unité** : en milliers d'euros
@@ -21373,7 +20915,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p552-t170 pages=552 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21407,7 +20948,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 553 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 553 -->
 
 <!-- tableau id=p553-t170 pages=553 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -21442,7 +20982,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR MuCEM - Musée des civilisations de l'Europe et de la Méditerranée
 
@@ -21484,7 +21023,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 555 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 555 -->
 
 <!-- tableau id=p555-t170 pages=555 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -21525,7 +21063,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p556-t134 pages=556 -->
 - **Unité** : en milliers d'euros
@@ -21565,7 +21102,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 557 -->
 
 <!-- tableau id=p557-t170 pages=557 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21601,7 +21137,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p558-t170 pages=558 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -21637,7 +21172,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 559 -->
 
 ### OPÉRATEUR Musée de l'air et de l'espace
 
@@ -21679,7 +21213,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p560-t170 pages=560 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -21720,7 +21253,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 561 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 561 -->
 
 <!-- tableau id=p561-t134 pages=561 -->
 - **Unité** : en milliers d'euros
@@ -21759,7 +21291,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p562-t170 pages=562 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21795,7 +21326,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 563 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 563 -->
 
 <!-- tableau id=p563-t170 pages=563 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -21848,7 +21378,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 ### OPÉRATEUR Musée des arts décoratifs
 
@@ -21875,7 +21404,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 565 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 565 -->
 
 <!-- tableau id=p565-t170 pages=565 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21905,7 +21433,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Musée du Louvre
 
@@ -21947,7 +21474,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 567 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 567 -->
 
 <!-- tableau id=p567-t170 pages=567 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -21992,7 +21518,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p568-t134 pages=568 -->
 - **Unité** : en milliers d'euros
@@ -22031,7 +21556,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 569 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 569 -->
 
 <!-- tableau id=p569-t170 pages=569 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22067,7 +21591,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p570-t170 pages=570 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -22102,7 +21625,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 571 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 571 -->
 
 ### OPÉRATEUR Musée Henner-Moreau
 
@@ -22144,7 +21666,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p572-t170 pages=572 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -22185,7 +21706,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 573 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 573 -->
 
 <!-- tableau id=p573-t134 pages=573 -->
 - **Unité** : en milliers d'euros
@@ -22225,7 +21745,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p574-t170 pages=574 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22261,7 +21780,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 575 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 575 -->
 
 <!-- tableau id=p575-t170 pages=575 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -22296,7 +21814,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Musée Picasso
 
@@ -22338,7 +21855,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 577 -->
 
 <!-- tableau id=p577-t170 pages=577 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -22379,7 +21895,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p578-t134 pages=578 -->
 - **Unité** : en milliers d'euros
@@ -22416,7 +21931,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 579 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 579 -->
 
 <!-- tableau id=p579-t170 pages=579 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22450,7 +21964,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p580-t170 pages=580 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -22486,7 +21999,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 581 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 581 -->
 
 ### OPÉRATEUR OFB - Office français de la biodiversité
 
@@ -22528,7 +22040,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 582 -->
-<!-- entete-page: 582 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p582-t170 pages=582 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -22570,7 +22081,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 583 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 583 -->
 
 <!-- tableau id=p583-t134 pages=583 -->
 - **Unité** : en milliers d'euros
@@ -22610,7 +22120,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 584 -->
-<!-- entete-page: 584 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p584-t170 pages=584 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22643,7 +22152,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 585 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 585 -->
 
 <!-- tableau id=p585-t170 pages=585 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -22676,7 +22184,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 586 -->
-<!-- entete-page: 586 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR OFII - Office français de l'immigration et de l'intégration
 
@@ -22718,7 +22225,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 587 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 587 -->
 
 <!-- tableau id=p587-t170 pages=587 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -22760,7 +22266,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 588 -->
-<!-- entete-page: 588 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p588-t134 pages=588 -->
 - **Unité** : en milliers d'euros
@@ -22800,7 +22305,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 589 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 589 -->
 
 <!-- tableau id=p589-t170 pages=589 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22836,7 +22340,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 590 -->
-<!-- entete-page: 590 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p590-t170 pages=590 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -22869,7 +22372,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 591 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 591 -->
 
 ### OPÉRATEUR ONaCVG - Office nationale des combattants et victimes de guerre
 
@@ -22911,7 +22413,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 592 -->
-<!-- entete-page: 592 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p592-t170 pages=592 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -22953,7 +22454,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 593 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 593 -->
 
 <!-- tableau id=p593-t134 pages=593 -->
 - **Unité** : en milliers d'euros
@@ -22996,7 +22496,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 594 -->
-<!-- entete-page: 594 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p594-t170 pages=594 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23032,7 +22531,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 595 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 595 -->
 
 <!-- tableau id=p595-t170 pages=595 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -23065,7 +22563,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 596 -->
-<!-- entete-page: 596 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR ONF - Office national des forêts
 
@@ -23111,7 +22608,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 597 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 597 -->
 
 <!-- tableau id=p597-t134 pages=597 -->
 - **Unité** : en milliers d'euros
@@ -23154,7 +22650,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 598 -->
-<!-- entete-page: 598 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p598-t170 pages=598 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23190,7 +22685,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 599 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 599 -->
 
 <!-- tableau id=p599-t170 pages=599 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -23226,7 +22720,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 600 -->
-<!-- entete-page: 600 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Opéra comique
 
@@ -23268,7 +22761,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 601 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 601 -->
 
 <!-- tableau id=p601-t170 pages=601 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -23309,7 +22801,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 602 -->
-<!-- entete-page: 602 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p602-t134 pages=602 -->
 - **Unité** : en milliers d'euros
@@ -23349,7 +22840,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 603 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 603 -->
 
 <!-- tableau id=p603-t170 pages=603 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23385,7 +22875,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 604 -->
-<!-- entete-page: 604 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p604-t170 pages=604 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -23421,7 +22910,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 605 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 605 -->
 
 ### OPÉRATEUR Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
@@ -23463,7 +22951,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 606 -->
-<!-- entete-page: 606 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p606-t170 pages=606 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -23505,7 +22992,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 607 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 607 -->
 
 <!-- tableau id=p607-t134 pages=607 -->
 - **Unité** : en milliers d'euros
@@ -23544,7 +23030,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 608 -->
-<!-- entete-page: 608 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p608-t170 pages=608 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23579,7 +23064,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 609 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 609 -->
 
 <!-- tableau id=p609-t170 pages=609 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -23615,7 +23099,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 610 -->
-<!-- entete-page: 610 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Ordre de la Libération - Conseil National des communes « Compagnons de la libération »
 
@@ -23657,7 +23140,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 611 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 611 -->
 
 <!-- tableau id=p611-t170 pages=611 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -23696,7 +23178,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 612 -->
-<!-- entete-page: 612 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p612-t134 pages=612 -->
 - **Unité** : en milliers d'euros
@@ -23733,7 +23214,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 613 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 613 -->
 
 <!-- tableau id=p613-t170 pages=613 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23773,7 +23253,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 614 -->
-<!-- entete-page: 614 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p614-t170 pages=614 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -23810,7 +23289,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 615 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 615 -->
 
 ### OPÉRATEUR Pass Culture
 
@@ -23850,7 +23328,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 616 -->
-<!-- entete-page: 616 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 Destination
 
@@ -23883,7 +23360,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 617 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 617 -->
 
 <!-- tableau id=p617-t170 pages=617 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23919,7 +23395,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 618 -->
-<!-- entete-page: 618 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p618-t170 pages=618 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -23954,7 +23429,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 619 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 619 -->
 
 ### OPÉRATEUR Réseau des œuvres universitaires et scolaires
 
@@ -23996,7 +23470,6 @@ Personnel Fonctionnement Intervention Investissement Total
 <!-- /tableau -->
 
 <!-- p. 620 -->
-<!-- entete-page: 620 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p620-t170 pages=620 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -24042,7 +23515,6 @@ Personnel Fonctionnement Intervention Investissement Total
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 621 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 621 -->
 
 <!-- tableau id=p621-t134 pages=621 -->
 - **Unité** : en milliers d'euros
@@ -24081,7 +23553,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 622 -->
-<!-- entete-page: 622 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p622-t170 pages=622 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -24111,7 +23582,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 ###### Total
 
 <!-- p. 623 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 623 -->
 
 ### OPÉRATEUR SGP - Société des grands projets
 
@@ -24149,7 +23619,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 624 -->
-<!-- entete-page: 624 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p624-t170 pages=624 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -24188,7 +23657,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 625 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 625 -->
 
 <!-- tableau id=p625-t134 pages=625 -->
 - **Unité** : en milliers d'euros
@@ -24209,7 +23677,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 626 -->
-<!-- entete-page: 626 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR SHOM - Service hydrographique et océanographique de la marine
 
@@ -24251,7 +23718,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 627 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 627 -->
 
 <!-- tableau id=p627-t170 pages=627 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -24292,7 +23758,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 628 -->
-<!-- entete-page: 628 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p628-t134 pages=628 -->
 - **Unité** : en milliers d'euros
@@ -24327,7 +23792,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 629 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 629 -->
 
 <!-- tableau id=p629-t170 pages=629 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -24357,7 +23821,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 630 -->
-<!-- entete-page: 630 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR TNC - Théâtre national de la Colline
 
@@ -24399,7 +23862,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 631 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 631 -->
 
 <!-- tableau id=p631-t170 pages=631 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -24441,7 +23903,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 632 -->
-<!-- entete-page: 632 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p632-t134 pages=632 -->
 - **Unité** : en milliers d'euros
@@ -24479,7 +23940,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 633 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 633 -->
 
 <!-- tableau id=p633-t170 pages=633 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -24515,7 +23975,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 634 -->
-<!-- entete-page: 634 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p634-t170 pages=634 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -24549,7 +24008,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 635 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 635 -->
 
 ### OPÉRATEUR TNS - Théâtre national de Strasbourg
 
@@ -24591,7 +24049,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 636 -->
-<!-- entete-page: 636 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p636-t170 pages=636 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -24633,7 +24090,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 637 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 637 -->
 
 <!-- tableau id=p637-t134 pages=637 -->
 - **Unité** : en milliers d'euros
@@ -24673,7 +24129,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 638 -->
-<!-- entete-page: 638 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p638-t170 pages=638 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -24709,7 +24164,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 639 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 639 -->
 
 <!-- tableau id=p639-t170 pages=639 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -24744,7 +24198,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 640 -->
-<!-- entete-page: 640 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ### OPÉRATEUR Universités et assimilés
 
@@ -24786,7 +24239,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 641 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 641 -->
 
 <!-- tableau id=p641-t170 pages=641 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -24832,7 +24284,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 642 -->
-<!-- entete-page: 642 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p642-t134 pages=642 -->
 - **Unité** : en milliers d'euros
@@ -24860,7 +24311,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 643 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 643 -->
 
 ### OPÉRATEUR VNF - Voies navigables de France
 
@@ -24902,7 +24352,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 644 -->
-<!-- entete-page: 644 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p644-t170 pages=644 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -24943,7 +24392,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 645 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 645 -->
 
 <!-- tableau id=p645-t134 pages=645 -->
 - **Unité** : en milliers d'euros
@@ -24981,7 +24429,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 646 -->
-<!-- entete-page: 646 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p646-t170 pages=646 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -25021,7 +24468,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 647 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 647 -->
 
 <!-- tableau id=p647-t170 pages=647 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -25055,7 +24501,6 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 648 -->
-<!-- entete-page: 648 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 ## Gouvernance
 
@@ -25437,4 +24882,3 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 <!-- /tableau -->
 
 <!-- p. 663 -->
-<!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 663 -->

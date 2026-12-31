@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l'acquisition de véhicules propres
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l'acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -111,7 +108,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Aides à l'acquisition de véhicules propres Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -140,7 +136,6 @@ Il convient de noter que les dépenses liées au bonus écologique dépendent fo
 De plus, on constate un écart important entre les dépenses de prime à la conversion prévues et réalisées. En 2016, une prime à la conversion lors de l’achat de véhicules neufs ou d’occasion Euro 5 ou Euro 6 émettant moins de 110 gCO2/km a été mise en place. Un important volume de véhicules éligibles avait été estimé. Cependant, peu de véhicules ont finalement bénéficié de cette prime.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l'acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -153,7 +148,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Aides à l'acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -176,7 +170,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aides à l'acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -190,7 +183,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 Aides à l'acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -205,7 +197,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres
 
@@ -221,7 +212,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -238,7 +228,6 @@ Pour la mise en œuvre du dispositif, a été créé le fonds d’aide à l’ac
 ### INDICATEUR 1.1 Emissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 Contribution au financement de l'attribution d'aides à l'acquisition de OBJECTIFS ET INDICATEURS DE PERFORMANCE véhicules propres Programme n° 791 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -259,7 +248,6 @@ Pour la mise en œuvre du dispositif, a été créé le fonds d’aide à l’ac
 Suite à l’amélioration des technologies, le niveau moyen des émissions de CO 2 d’un même type de véhicule a baissé au cours des dernières années. Cette baisse a diminué le caractère incitatif du malus, qui ne joue donc plus son rôle : les émissions des véhicules se sont donc stabilisées en dessous du seuil d’activation du malus en 2016. Pour l’année 2017, le dispositif a donc été durci avec un seuil du malus abaissé à 127g et un montant maximal relevé à 10 000 € afin de lui rendre son caractère incitatif.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -294,7 +282,6 @@ Suite à l’amélioration des technologies, le niveau moyen des émissions de C
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 Contribution au financement de l'attribution d'aides à l'acquisition de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES véhicules propres Programme n° 791 19 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -321,7 +308,6 @@ Suite à l’amélioration des technologies, le niveau moyen des émissions de C
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -342,7 +328,6 @@ Suite à l’amélioration des technologies, le niveau moyen des émissions de C
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -390,7 +375,6 @@ La gestion du dispositif de bonus-malus a été confiée à l’Agence de Servic
 Les frais de gestion de l'ASP, d'un montant de 863 524 €, ont été imputés en 2016 en dépenses de fonctionnement alors qu'ils avaient été imputés en dépenses d'intervention les années précédentes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p022-t161 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -426,7 +410,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -466,7 +449,6 @@ Les frais de gestion de l'ASP, d'un montant de 863 524 €, ont été imputés e
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l'attribution d'aides au retrait de véhicules polluants
 
@@ -481,7 +463,6 @@ Les frais de gestion de l'ASP, d'un montant de 863 524 €, ont été imputés e
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -496,7 +477,6 @@ La gestion du programme 792 repose, comme pour le programme 791, sur l’Agence 
 L’indicateur du programme 792, « Nombre de véhicules bénéficiaires d’aides au retrait de véhicules polluants », très dépendant des barèmes et par conséquent soumis à de fréquentes modifications, a été supprimé pour l’année 2016.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 Contribution au financement de l'attribution d'aides au retrait de véhicules PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 polluants 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -531,7 +511,6 @@ L’indicateur du programme 792, « Nombre de véhicules bénéficiaires d’aid
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -558,7 +537,6 @@ L’indicateur du programme 792, « Nombre de véhicules bénéficiaires d’aid
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 Contribution au financement de l'attribution d'aides au retrait de véhicules PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 polluants 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -575,7 +553,6 @@ L’indicateur du programme 792, « Nombre de véhicules bénéficiaires d’aid
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -604,7 +581,6 @@ L’indicateur du programme 792, « Nombre de véhicules bénéficiaires d’aid
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Contribution au financement de l'attribution d'aides au retrait de véhicules JUSTIFICATION AU PREMIER EURO Programme n° 792 polluants 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -648,7 +624,6 @@ L’indicateur du programme 792, « Nombre de véhicules bénéficiaires d’aid
 Aucun frais de gestion n'ont été versés sur le programme 792 en 2016.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p032-t161 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -684,7 +659,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Contribution au financement de l'attribution d'aides au retrait de véhicules JUSTIFICATION AU PREMIER EURO Programme n° 792 polluants 33 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l’État
 
@@ -92,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLF 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -121,7 +118,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 :
 Conformément aux dispositions de l’article 48 de la loi de finances pour 2006, ce compte retrace : 1° en recettes : a) tout produit des cessions par l’État de titres, parts ou droits de sociétés qu’il détient directement ; b) les produits des cessions de titres, parts ou droits de sociétés détenus indirectement par l’État qui lui sont reversés ; c) les reversements de dotations en capital, produits de réduction de capital ou de liquidation ; d) les remboursements des avances d’actionnaires et créances assimilées ; e) les remboursements de créances résultant d’autres interventions financières de nature patrimoniale de l’État ; f) les versements du budget général. 2° en dépenses : a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les dotations au Fonds de réserve pour les retraites ; c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DU COMPTE Participations financières de l’État Mission 9 -->
 
 d) les achats et souscriptions de titres, parts ou droits de sociétés ; e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux c) et au d) du 2° (dépenses).
 
@@ -138,7 +134,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2017 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -158,7 +153,6 @@ Le Commissaire aux participations de l’État, directeur général du service �
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Participations financières de l’État Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -199,7 +193,6 @@ Cette ligne couvre les versements du budget général envisagés. 831 800 € se
 Les recettes du compte ne font pas l’objet d’une affectation entre les deux programmes (731 et 732) qui composent la mission.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -219,7 +212,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Participations financières de l’État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -234,7 +226,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l’État
 
@@ -252,7 +243,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -283,7 +273,6 @@ Dans ce contexte, la finalité du programme est de contribuer à la meilleure va
 -assurer le succès des opérations de cession de certaines de ses participations financières.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 Opérations en capital intéressant les participations financières de l’État PROJET ANNUEL DE PERFORMANCES Programme n° 731 17 -->
 
 Outre ces objectifs, l’APE veille à la généralisation des bonnes pratiques en matière de gouvernance d’entreprise et assure un suivi renforcé des résultats et des perspectives des entreprises, de leur stratégie, et notamment de leurs opérations de croissance externe sous des aspects économiques, industriels et sociaux. Les activités correspondantes sont décrites dans le rapport annuel sur l’État actionnaire, rédigé chaque année par l’APE, en application de l’article 142 de la loi sur les nouvelles régulations économiques (NRE).
 
@@ -306,7 +295,6 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 ### INDICATEUR 2.2 Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -339,7 +327,6 @@ Trois indicateurs permettent de mesurer la performance globale des participation
 - le taux de rendement de l’actionnaire (ou Total Shareholder Return) correspond au taux de rentabilité d’une action sur une période donnée et intègre les dividendes distribués et la plus-value latente ou réalisée.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 ### INDICATEUR 1.1 Rentabilité opérationnelle des capitaux employés (ROCE)
 
@@ -380,7 +367,6 @@ Malgré une hausse du chiffre d’affaires combiné de +4,6 Md€ sur 2015, le r
 Quant aux capitaux employés, ces derniers augmentent de 8 Md€ : les capitaux propres combinés (yc intérêts minoritaires) des sociétés industrielles et commerciales enregistrent une baisse de 12,6 Md€ et l’endettement net de ces sociétés augmente de 20,6 Md€. Explications données en 1.2.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -439,7 +425,6 @@ TSR = (P1 – P0 + D1 + C1) / P0
 P1 et P0étant la valeur du portefeuille en début et fin de période (ajusté par la variation du nombre d’actions en circulation), D1 les dividendes reçus au cours de la période, et C1 le produit des cessions nettes des sommes éventuellement réinvesties.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 Source des données : seul le portefeuille côté, soit 13 participations sur un total de 81, est pris en compte pour le calcul du TSR, cours de bourse, données budgétaires pour les dividendes perçus.
 
@@ -476,7 +461,6 @@ La recherche du meilleur coût repose sur une sélection, après une mise en con
 Le succès des opérations de cessions résulte également de l’intérêt qu’elles suscitent parmi les investisseurs et no-tamment chez les particuliers. Les opérations de cessions des participations de l’État constituent un vecteur très impor - tant d’animation et d’attractivité du marché des actions ; elles sont par ailleurs susceptibles d’influencer l’orientation de l’épargne des ménages sur ce marché.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 2.1 Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
@@ -522,14 +506,12 @@ Les opérations qui rentrent dans la construction de l’indicateur sont : Pour 
 Source des données : contrats d’études préalables aux placements et contrats de placements.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Compte tenu de la nature de l’indicateur 2.2 et notamment de sa dépendance à la réalisation certaine de cessions au cours de l’année 2017, aucune prévision ne peut être avancée pour 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -562,7 +544,6 @@ Compte tenu de la nature de l’indicateur 2.2 et notamment de sa dépendance à
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 Opérations en capital intéressant les participations financières de l’État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 25 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -593,7 +574,6 @@ Compte tenu de la nature de l’indicateur 2.2 et notamment de sa dépendance à
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -608,7 +588,6 @@ Compte tenu de la nature de l’indicateur 2.2 et notamment de sa dépendance à
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -626,7 +605,6 @@ Compte tenu de la nature de l’indicateur 2.2 et notamment de sa dépendance à
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -654,7 +632,6 @@ Compte tenu de la nature de l’indicateur 2.2 et notamment de sa dépendance à
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -702,7 +679,6 @@ Cette action a vocation à retracer les dépenses qui seront engagées en 2017 e
 Afin de financer le développement du Laboratoire français du Fractionnement et de Biotechnologies (LFB), l’État a souscrit en octobre 2015 à une augmentation de capital de 230 M€, dont le premier versement est intervenu lors de la souscription pour un montant de 60 M€. Le reliquat sera versé progressivement de 2016 à 2018, avec un versement prévu de 90 M€ en 2017. Cette augmentation de capital concrétise le soutien de l’État à la stratégie de développement du LFB dans les médicaments plasmatiques et dans les biotechnologies.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - Souscription au capital de la Société pour le Logement Intermédiaire (SLI)
 
@@ -727,7 +703,6 @@ L’État peut acquérir ces instruments dans le cadre d’une prise de particip
 Il peut réaliser ce type d’opérations en tant qu’investisseur, mais, le plus souvent, l’opération a pour but de restructurer une entreprise, préalablement à la cession partielle ou totale du capital détenu par l’État, en lui apportant une participa - tion d’un autre groupe public.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 <!-- tableau id=p031-t156 pages=31 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -777,7 +752,6 @@ Il s’agit de versements à différents fonds de capital risque, dans lesquels 
 Le montant de crédits demandés est donné à titre indicatif, dans la mesure où les appels de fonds dépendent des op - portunités d’investissement qui s’offrent à leurs gestionnaires.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 05 1,5 %
 
@@ -819,14 +793,12 @@ Les opérations pouvant donner lieu à de tels frais ou commissions sont :
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 Cette action intéresse essentiellement les commissions versées aux banques (commissions de garantie, de placement et de direction, et honoraires accordés discrétionnairement au vu du succès de l’opération : incentive fees) au titre des opérations réalisées. Ces commissions sont évaluées forfaitairement à 2 % du produit des cessions prévues.
 
 Par ailleurs, cette action retrace le versement par l’État de la taxe sur les transactions financières, qui s’élève à 0,2 % du prix d’acquisition, conformément à l’article 235 ter ZD du code général des impôts (pour toute acquisition à titre onéreux d’un titre de capital émis par une société dont le siège social est situé en France et dont la capitalisation boursière dépasse un milliard d’euros selon la liste publiée annuellement au Bulletin officiel des Finances publiques).
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l’État et d’établissements publics de l’État
 
@@ -844,7 +816,6 @@ Par ailleurs, cette action retrace le versement par l’État de la taxe sur les
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -863,7 +834,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l’État et d’administrations publiques
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -902,7 +872,6 @@ Explications sur la construction de l’indicateur : la dette nette des établis
 L’équilibre traditionnel du CAS PFE (1 milliard d’euros en investissement et 4 milliards d’euros en désendettement) avait été ajusté en LFI 2016 (à respectivement 3 Milliards d’euros et 2 milliards d’euros). Néanmoins, en raison de l’ampleur des opérations à financer en 2017, notamment dans le cadre des engagements pris sur la filière énergétique, il n’est pas prévu de contribution du CAS PFE au désendettement en 2016 et 2017.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l’État et d’administrations publiques
 
@@ -923,7 +892,6 @@ Explications sur la construction de l’indicateur : l’indicateur mesure la pa
 L’équilibre traditionnel du CAS PFE (1 milliard d’euros en investissement et 4 milliards d’euros en désendettement) avait été ajusté en LFI 2016 (à respectivement 3 Milliards d’euros et 2 milliards d’euros). Néanmoins, en raison de l’ampleur des opérations à financer en 2017, notamment dans le cadre des engagements pris sur la filière énergétique, il n’est pas prévu de contribution du CAS PFE au désendettement en 2016 et 2017.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l’État et d’établissements publics de l’État Programme n° 732 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -950,7 +918,6 @@ L’équilibre traditionnel du CAS PFE (1 milliard d’euros en investissement e
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -975,7 +942,6 @@ L’équilibre traditionnel du CAS PFE (1 milliard d’euros en investissement e
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l’État et d’établissements publics de l’État Programme n° 732 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -988,7 +954,6 @@ L’équilibre traditionnel du CAS PFE (1 milliard d’euros en investissement e
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1002,7 +967,6 @@ L’équilibre traditionnel du CAS PFE (1 milliard d’euros en investissement e
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2017 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 43 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1036,7 +1000,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 

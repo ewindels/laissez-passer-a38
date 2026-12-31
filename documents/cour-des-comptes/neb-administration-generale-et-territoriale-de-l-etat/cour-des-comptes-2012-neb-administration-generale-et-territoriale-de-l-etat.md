@@ -78,7 +78,6 @@ errata: []
 #### 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -116,7 +115,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -141,7 +139,6 @@ L’exécution budgétaire 2012 s’est, comme en 2011, éloignée de manière n
 La contrainte du non-remplacement des départs en retraite s’est assouplie, par rapport aux exercices précédents, puisque 53 % des départs ont été remplacés (contre 6 % et 31 % en 2010 et 2011). Sur la période 2010-2012, la mission reste fortement contributrice, avec 72 % de départs non remplacés.
 
 <!-- p. 5 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 5 -->
 
 #### 3 - Les dépenses appelant une attention particulière
 
@@ -160,7 +157,6 @@ Le Conseil national des activités privées de sécurité (CNAPS) a bénéficié
 Le ministère n’est pas parvenu, en 2012, à surmonter les difficultés relevées lors de l’exercice précédent. Certaines, occultées lors de l’adoption du décret d’avance, l’ont conduit dans des « impasses », notamment au regard de l’enjeu de soutenabilité de la mission.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Sur la soutenabilité :
 
@@ -189,12 +185,10 @@ La Cour formule cinq principales recommandations au titre de l’exercice 2012 :
 - Recommandation n°4 : améliorer la prévision des dépenses de personnels et celle des dépenses de contentieux, ainsi que le pilotage de leur gestion ;
 
 <!-- p. 7 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 7 -->
 
 - Recommandation n°5 : réviser certains objectifs et indicateurs de performance pour pallier les insuffisances constatées, notamment leur pertinence et leur fiabilité, ainsi que leur caractère parfois partiel ou artificiel.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -221,7 +215,6 @@ a LFI + solde des mouvements de toutes natures + fonds de concours et attributio
 Source : ministère de l’intérieur.
 
 <!-- p. 9 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 9 -->
 
 <!-- tableau id=p009-t203 pages=9 -->
 - **Titre** : Mission AGTE – Aperçu général de la consommation des crédits de paiement
@@ -263,7 +256,6 @@ Selon le ministère, les crédits non consommés sur les programmes 216 - CPPI e
 Il est vrai toutefois que les reports de crédits ouverts par voie fonds de concours ou d’attribution de produits sont importants. Sur le programme 307 - AT, cette importance est due au fait que 40 M€ des 55,4 M€ ouverts en 2012 l’ont été pendant les quatre derniers mois de l’année.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 2 - L’évolution des dépenses par rapport à 2011
 
@@ -295,7 +287,6 @@ La Cour avait relevé, dans son analyse de l’exécution budgétaire de la miss
 Cette opération, inscrite dans le schéma pluriannuel de stratégie immobilière (SPSI) du ministère, avait recueilli un avis réservé du conseil de l’immobilier de l’État, en raison de l’insuffisante prise en considération d’autres localisations, du non-recours à l’acquisition, du coût en hausse de
 
 <!-- p. 11 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 11 -->
 
 60 % par rapport à la situation antérieure et de l’échéance lointaine du bail (2023).
 
@@ -320,7 +311,6 @@ Le programme 216 – CPPI a connu plusieurs changements de périmètre :
 Par ailleurs, comme en 2011, des crédits antérieurement ouverts sur le programme 307 – AT l’ont été sur le programme 333 – Moyens mutualisés des administrations déconcentrées1, du fait de l’affectation de personnels de préfectures dans des directions départementales interministérielles et au titre des charges de l’occupant (fluides, notamment), pour 5,45 M€ (valeur 2011).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t246 pages=12 -->
 - **Titre** : Impact des modifications de périmètre
@@ -352,7 +342,6 @@ Dès la programmation, l’utilisation de la réserve de précaution était pris
 [^1]: 1 Ce programme de la mission Direction de l’action du Gouvernement a pour objet la prise en charge des dépenses de fonctionnement des directions départementales interministérielles et des dépenses immobilières non seulement de ces directions mais aussi des préfectures et d’autres services déconcentrés.
 
 <!-- p. 13 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 13 -->
 
 CAS Pensions et de 489 630 € de cotisations au CAS : sa qualité est donc en cause.
 
@@ -383,7 +372,6 @@ Ce report de dépenses est préjudiciable au budget de l’État, compte tenu de
 Le même montant a été retenu pour la LFI 2013 que pour celle de 2012, malgré une demande du ministère de l’intérieur d’un montant supérieur, car il estime ses besoins ainsi :
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t192 pages=14 -->
 - **Titre** : Ventilation des dépenses de contentieux en 2012 et 2013 (en M€)
@@ -416,7 +404,6 @@ Le ministère du budget n’envisage en effet de revoir le montant des crédits 
 La proposition du rapporteur spécial de la commission des finances de l’Assemblée nationale, qui consiste à imputer les dépenses de contentieux liées au refus de concours de la force publique sur les crédits de la mission Égalité des territoires, logement et ville (ex mission Ville et logement), a été soumis à un examen interministériel qui n’a pas encore été conclu.
 
 <!-- p. 15 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 15 -->
 
 Le ministère du budget recommande, par ailleurs, de ne plus systématiquement recourir au ministère d’avocat pour la protection de certains fonctionnaires (5 M€ en 2000, 10 M€ en 2007 et 14 M€ en 2011) et de réduire les délais des règlements amiables à la suite des accidents de la circulation provoqués par des fonctionnaires.
 
@@ -439,7 +426,6 @@ La réforme de la propagande électorale, envisagée depuis plusieurs années ma
 [^2]: 2 Seuil de remboursement de la moitié des frais de campagne.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, est en projet la dématérialisation des listes électorales, suivie de leur centralisation, dans des bases de données départementales, à l’aide d’une application informatique. Cette opération faciliterait l’établissement des listes, y compris à l’échelon départemental ou communal, ainsi que leur transmission au représentant de l’État et leur contrôle par celui-ci. Elle suppose le développement de l’application de transmission dématérialisée (181 000 € d’AE ouvertes en 2012 et ouverture des CP correspondants en 2013). Une expérimentation est prévue courant 2013, avant généralisation en 2014.
 
@@ -448,7 +434,6 @@ Enfin, le ministère envisage la dématérialisation des volets de vote par proc
 À la suite de la réforme constitutionnelle de juillet 2008 les Français établis hors de France, outre leur participation à l’élection présidentielle, ont participé, pour la première fois, aux élections de députés, dans les onze circonscriptions créées à cette fin. Pilotée par le ministère des affaires étrangères, l’organisation de ces élections a coûté 4,4 M€ en 2011 (pour le développement du système de vote par Internet, notamment) et 12,3 M€ en 2012. Conformément aux attributions respectives des ministres et en application de la clé de répartition des dépenses préalablement adoptée, les dépenses directement liées à l’organisation des scrutins ont été imputées sur le programme 232 - VPCA, toutes les dépenses liées aux activités consulaires (tenue et mise à jour des listes électorales consulaires, en particulier) étant imputées sur le programme 151 – Français de l’étranger et affaires consulaires géré par le ministère des affaires étrangères.
 
 <!-- p. 17 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 17 -->
 
 <!-- tableau id=p017-t203 pages=17 -->
 - **Titre** : Mouvements de crédits du programme 232 vers le programme 151
@@ -479,7 +464,6 @@ Se pose en outre la question du remboursement, en 2013, des frais engagés par l
 [^3]: 3 Au 15 février 2013, le Conseil constitutionnel a annulé les élections dans sept circonscriptions ; la commission nationale des comptes de campagne a rejeté les comptes de campagne de trois candidats élus.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### C - La gestion des crédits en cours d’exercice
 
@@ -502,7 +486,6 @@ Les trois programmes de la mission AGTE ont été concernés par huit décrets d
 D’abord, les moyens nécessaires pour rembourser les mises à disposition d’agents exerçant l’emploi de délégué du préfet ont été de nouveau transférés depuis le programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative. Or ces moyens se pérennisant et même augmentant (de 0,5 M€ et de huit emplois en un an), un mouvement réglementaire en gestion portant atteinte aux dispositions de la loi organique est de moins en moins justifié. En outre, ces transferts opérés par décret du 20 novembre 2012 (4,36 M€ de crédits de titre 2 et 78 emplois) ont été encore plus tardifs qu’en 2010 et 2011.
 
 <!-- p. 19 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 19 -->
 
 Ensuite, comme en 2011, l’emploi des crédits transférés ne correspond pas toujours à des actions du programme d’origine, contrairement aux exigences du II de l’article 12 de la LOLF :
 
@@ -517,7 +500,6 @@ c) Les autres mouvements réglementaires signalés
 Par décret du 27 novembre 2012, le programme 307 - AT a bénéficié d’une ouverture de 271 644 € d’AE et de CP hors titre 2 provenant du programme 134 – Développement des entreprises et de l’emploi, au titre du financement du commissariat à l’aménagement du marché d’intérêt national de Rungis. Cette prise en charge est pérennisée avec l’inscription, au programme 307 – AT, de 135 000 € dans la LFI pour 2013.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La création, au sein des services du Premier ministre, d’une sous-direction chargée du pilotage des services déconcentrés a donné lieu au transfert d’un montant total de 197 028 € d’AE et de CP et de trois ETPT des programmes 307 – AT et 216 - CPPI à destination du programme 129 - Coordination du travail gouvernemental.
 
@@ -538,7 +520,6 @@ Seul le programme 232 – VPCA a procédé à des mouvements de fongibilité asy
 − le second, de 20 M€, visait la mise en paiement des remboursements des dépenses de campagne des candidats aux élections législatives, la commission nationale des comptes de campagne et des financements politiques ayant rendu ses décisions plus rapidement que prévu (un tiers des décisions rendues au 31 décembre 2012 contre 10 % seulement, en 2007).
 
 <!-- p. 21 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 21 -->
 
 Ce dernier mouvement, réalisé par le recours aux crédits de titre 2 sans emploi en fin d’exercice du fait de l’externalisation de la mise sous pli et du nombre moins important que prévu de candidats à l’élection présidentielle, n’a été possible que grâce à la dérogation aux dates de fin de gestion accordée par la direction du budget.
 
@@ -557,7 +538,6 @@ Au cours de la gestion, des crédits mis en réserve ont été rendus disponible
 − pour couvrir, à hauteur de 1,7 M€ de titre 2, une partie des besoins complémentaires du programme 216 - CPPI (voir II  -  A - 5 -  ci-dessous) ; 4 À l’échelle du ministère, les crédits mis en réserve à ce titre auraient dû être intégralement rendus disponibles et même accompagnés d’un « bonus » de 0,22 M€, les objectifs fixés en matière de développement durable (consommation de papier, solutions d’impression, fournitures de bureau et mobilier) ayant été respectés. En pratique, ces crédits ont fait l’objet d’un report sur l’exercice 2013.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 − pour prendre en charge, à hauteur de 8,7 M€ d’AE et de CP dont 5,1 M€ de titre 2, les besoins de fin de gestion du programme 307 - AT ;
 
@@ -584,7 +564,6 @@ Des charges ont été payées en 2012, qui auraient dû l’être en 2011, pour 
 Sur le programme 232 – VPCA, les dépenses différées concernent notamment les remboursements des dépenses de campagne aux candidats, sur le fondement des décisions de la commission nationale des comptes de campagne et des financements politiques. Elles s’élèvent à 0,4 M€ reportées de 2011 sur 2012 et sont estimées à 49,4 M€ reportées de 2012 sur 2013.
 
 <!-- p. 23 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 23 -->
 
 c) Les charges à payer5
 
@@ -611,7 +590,6 @@ Les restes à payer7 s’établissent, au 31 décembre 2012, à 661,4 M€. Ils 
 [^5]: 5 Charges qui ont donné lieu à service fait en 2012 mais n’ont pas été comptabilisées avant clôture de l’exercice. Il s’agit de dettes précises, certaines quant à leur objet mais dont l’échéance ou le montant présente un faible degré d’incertitude. 6 Charges dont la certification du service fait, constaté en 2012, a été saisie dans CHORUS avant le 31 décembre 2012. 7 Dépenses engagées (AE consommées), mais non encore payées.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 e) Les autorisations d’engagement affectées non consommées
 
@@ -626,7 +604,6 @@ L’article L. 330-5 du code de la route prévoit que les informations nominativ
 Par arrêté du 11 avril 2011, le ministre de l’intérieur fixe le mécanisme d’octroi d’une licence de réutilisation de ces données. Les produits de la redevance perçue à ce titre se sont élevés en 2011 à 3,07 M€, attribués au programme 216 – CPPI (un quart) et au programme 307 – AT (trois quarts). L’agence du patrimoine immatériel de l’État a émis un avis favorable sur cette procédure, rappelant qu’un nouvel avis devrait être sollicité chaque année, le nombre des opérations concernées étant indéterminé. Cet avis mentionne un montant attendu de 4 M€. Pourtant, aucun crédit n’a été rattaché en 2012 au titre de cette attribution de produits, ce que le ministère explique par des retards dans l’établissement du titre de perception. 8 Système d’immatriculation des véhicules.
 
 <!-- p. 25 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 25 -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -670,7 +647,6 @@ Les programmes de la mission ont fortement contribué à la réduction des effec
 [^9]: 9 En application du III de l’article 7 de la LOLF.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t191 pages=26 -->
 - **Titre** : Exécution du schéma d’emplois
@@ -708,7 +684,6 @@ Ces départs n’ont pas procuré d’économie nette, puisque leur valorisation
 En 2012, hors programme 216 – CPPI, la masse salariale a augmenté de plus de 46 M€, notamment sous l’effet de mesures catégorielles, mais surtout de mesures diverses liées au « rebasage » spécifique à l’organisation des élections.
 
 <!-- p. 27 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 27 -->
 
 <!-- tableau id=p027-t191 pages=27 -->
 - **Titre** : Évolution de la masse salariale en 2012a (M€)
@@ -736,7 +711,6 @@ L’application du décret du 5 juillet 2012 portant relèvement du minimum de t
 Les difficultés rencontrées par le ministère de l’intérieur dans la gestion des crédits de titre 2 de la mission se sont concentrées sur le programme 216 – CPPI. Le déséquilibre entre effectifs et masse salariale décrit précédemment (voir I  -  B - 3 - a) ci-dessus) a conduit à faire prendre en charge par le programme 307 – AT, dès le mois de mai 2012, les rémunérations de treize hauts fonctionnaires. Il s’agit de trois commissaires à la réindustrialisation, quatre hauts fonctionnaires affectés dans les secrétariats généraux pour l’administration de la police et deux chargés de mission auprès de préfet de département, exerçant tous des missions d’administration territoriale mais dont les rémunérations étaient avant imputées sur le programme 216 - CPPI. Cette prise en charge concerne aussi quatre préfets chargés de mission de service public, dont le lien avec l’administration territoriale n’est pas connu. En tout état de cause, le recours à un décret de virement eût été plus approprié et transparent.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Malgré cette opération, le dépassement s’est élevé à 7,7 M€ (soit 2,3 % des crédits programmés), couverts par l’emploi de crédits initialement mis en réserve (1,7 M€) et l’ouverture de crédits par décret de virement (3,1 M€ du programme 307 – AT) et décret d’avance (3,0 M€).
 
@@ -751,7 +725,6 @@ Depuis 2010, le programme 216 – CPPI porte la contribution versée, au titre d
 [^10]: 10 Les investigations conduites par le ministère en 2013 mettent principalement en cause des mouvements de fonctionnaires cessant ou prenant leurs fonctions en cabinets ministériels (3,1 M€) et un glissement vieillesse-technicité (GVT) positif supérieur aux prévisions (1,7 M€). 11 Trois commissaires à la réindustrialisation, quatre chargés de mission auprès de préfet de département, deux hauts fonctionnaires à la préfecture d'Île-de-France, sept préfets membres du conseil supérieur de l’administration territoriale de l’État, dix hauts fonctionnaires affectés en centrale à la sous-direction de l'administration territoriale et à la sous-direction du corps préfectoral et des administrateurs civils et de 65 personnels administratifs (64 ETPT) affectés en centrale à ces deux sous-directions.
 
 <!-- p. 29 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 29 -->
 
 #### 6 - Les préfets sans affectation territoriale
 
@@ -779,7 +752,6 @@ Le montant des dépenses de fonctionnement de la mission est supérieur à celui
 L’augmentation des dépenses à périmètre courant est principalement due au programme 232 - VPCA, dont les dépenses de fonctionnement sont réduites, hors année d’élections ; en 2012, la majeure partie des dépenses imputées sur ce programme sont en effet dues à l’organisation matérielle des élections (mise sous pli et remboursement aux candidats), au demeurant fortement dépendantes de facteurs qui ne peuvent être maîtrisés par l’administration.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t233 pages=30 -->
 - **Titre** : Dépenses de fonctionnement du programme 232 – VPCA
@@ -810,7 +782,6 @@ En revanche, les dépenses imputées sur le programme 307 – AT, sont stables �
 Les dépenses d’intervention du programme 232 – VPCA (103,1 M€) sont principalement les subventions aux partis et groupements politiques (71,1 M€ en 2012) et aux communes – frais d’assemblée électorale  pour la mise en place et de la tenue des bureaux de vote (30,1 M€) et forfaits pour l’achat d’urnes et de machines à voter (0,3 M€). S’y ajoutent les subventions versées aux associations par des crédits issus de la « réserve parlementaire » (0,3 M€) et les subventions versées aux consistoires israélites d’Alsace et de Moselle dans le cadre du régime concordataire (1,3 M€). Sur le programme 307 – AT, aucun crédit de titre 6, n’avait été prévu. Néanmoins, 139 964 € d’AE et 143 351 € de CP de titre 6 ont été consommés, notamment pour l’emploi de recettes, rattachées par voie de fonds de concours, reçues du fonds européen de développement des régions (FEDER).
 
 <!-- p. 31 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 31 -->
 
 Les dépenses d’intervention imputées sur le programme 216 - CPPI, d’un montant de 9,0 M€ d’AE et 14,5 M€ de CP, ont concerné, outre les erreurs d’imputation, trois types de dépenses :
 
@@ -831,7 +802,6 @@ Les dépenses immobilières ont été consacrées à l’immeuble du siège de l
 [^12]: 12 En application de l’article 103 de la loi de finances rectificative pour 2008. 13 En application de l’article 86 de la loi de finances rectificative pour 2011. 14 Le programme, qui a versé 0,1 M€ au lieu des 0,01 M€ dus, doit obtenir le remboursement de la quote-part de chacun des cinq autres programmes contributeurs du ministère.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 88 % des crédits de titre 5 du programme 307 – AT ont été mobilisés pour l’immobilier des préfectures. Le ministère déplore un « sous-entretien chronique dû à la contrainte budgétaire » et indique que « les préfectures réalisent des opérations urgentes de « conservation » hors PNE15, dans l’attente de la réalisation des opérations programmées ». Parmi les principales opérations programmées, peuvent être citées la mise en sécurité électrique de la préfecture de Foix (Ariège), la restructuration de l’accueil de la sous-préfecture d’Argenteuil (Val d’Oise) et la construction de la sous-préfecture de Palaiseau (Essonne) pour des montants respectifs de 1,2 M€, 1,9 M€ et 10,1 M€.
 
@@ -861,7 +831,6 @@ a) Le poids de l’opérateur
 Depuis 2009, l’ANTS ne bénéficie plus de subvention. Ses ressources, d’un montant de 205,9 M€ en 2011 et 208,9 M€ en 2012, sont essentiellement constituées de taxes affectées : droits de timbre respectivement relatifs à la délivrance de la carte nationale d’identité, du passeport biométrique et des titres de séjour et de voyage électroniques, 15 Programme national d’équipement (PNE).
 
 <!-- p. 33 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 33 -->
 
 taxe de gestion du système d’immatriculation des véhicules. L’opérateur perçoit aussi une redevance pour services rendus au titre de l’acheminement de certificats d’immatriculation de véhicules (26 M€) et dispose de ressources propres versées pour la production des cartes professionnelles d’agents de l’État (du ministère de la justice, notamment) et des permis de conduire les bateaux de plaisance à moteur16.
 
@@ -878,7 +847,6 @@ Compte tenu de son adoption tardive, cette convention n’a commencé à porter 
 [^16]: 16 En application des dispositions du décret du 2 décembre 2011 modifiant le décret du 27 février 2007 fixant la liste des titres sécurisés relevant de l'agence.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ##### Flux financiers entre le programme 307 – AT et l’ANTS
 
@@ -907,7 +875,6 @@ L’ANTS évalue ses dépenses de fonctionnement courant à 3,49 M€ pour 2012,
 Le plafond d’emplois de l’ANTS était de 116 ETP dans le PLF pour 2012, soit 1,7 % de moins qu’en 2011 ; l’établissement a employé 113 ETPT en 2012, soit un de moins qu’en 2011. Le plafond est complété de neuf emplois mis à disposition ; un seul l’était à l’été 2012 ; il s’agissait d’un gendarme.
 
 <!-- p. 35 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 35 -->
 
 c)  Le rôle de l’opérateur dans la performance du programme
 
@@ -934,7 +901,6 @@ In fine, les dépenses de l’établissement ont été estimées, en décembre 2
 − des dépenses de personnel moindres que prévues (- 1,5 M€), en raison de recrutements moins nombreux – 194 agents pour un 17 Loi du 14 mars 2011 d'orientation et de programmation pour la performance de la sécurité intérieure.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 plafond d’emplois prévu à 214 ETP –, tardifs et moins coûteux (recrutements d’instructeurs majoritairement de catégorie C et non de catégorie B) ;
 
@@ -961,7 +927,6 @@ b) Les agents rémunérés par le programme 216 - CPPI
 En 2012, 110 agents rémunérés par le programme 216 – CPPI ont été mis à disposition auprès d’autres d’entités ne relevant pas de ce programme. Parmi ces agents, 42 l’ont été ou le sont à la présidence de la
 
 <!-- p. 37 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 37 -->
 
 République, au moins 22 à un cabinet ministériel, trois comme conseillers maîtres en service extraordinaire à la Cour des comptes et quatre comme conseillers d’État en service extraordinaire.
 
@@ -980,7 +945,6 @@ Le ministère de l’intérieur a précisé que 84 agents étaient affectés ou 
 [^18]: 18 Sauf dérogation expresse d’une durée maximale d’un an et ne portant que sur la moitié, au plus, de la dépense de personnel afférente.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### B - La démarche de performance
 
@@ -1001,7 +965,6 @@ Plusieurs indicateurs ont connu des modifications, sur le programme 307 – AT :
 Les indicateurs de performance des deux autres programmes sont inchangés en 2012. Des modifications sont néanmoins intervenues dans le projet annuel de performances pour 2013. L’une d’entre elles, qui étend la mesure de l’efficience immobilière (indicateur 2.3) aux locaux de service et techniques, ainsi que les logements (domaniaux et loués) gérés par la gendarmerie nationale, est mise en œuvre, par anticipation, dès le rapport annuel de performances pour 2012.
 
 <!-- p. 39 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 39 -->
 
 b) Des observations toujours valables
 
@@ -1022,7 +985,6 @@ Les observations de la Cour sur les objectifs et indicateurs de performance fait
 − du caractère peu spécifique des objectifs et des indicateurs du programme 216 – CPPI, qui portent davantage sur les missions du ministère, en général, que sur le résultat de l’emploi de ses crédits – par exemple, aucun indicateur ne porte sur les dépenses de contentieux.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’objectif 3 du programme 232 – VPCA (réduire les délais d’instruction des demandes de reconnaissance d’utilité publique des associations et fondations), qui porte sur 0,02 % des crédits du programme est marginal et n’est pas représentatif de sa performance. La Cour prend acte de sa suppression dans le projet annuel de performances pour 2013.
 
@@ -1041,7 +1003,6 @@ Le contrôle de gestion est exercé par la mission du contrôle de gestion et de
 Proposées aux préfectures depuis 2002, les démarches de certification fondées sur la norme ISO 9001 ou sur les référentiels d’engagements de service tels que Qualipref ont été complétées par les démarches de labellisation Marianne, depuis la fin de 2006. Ces dernières étaient promues par ce qui était alors la direction générale de la modernisation de l’État. À la fin de 2012, 63 préfectures étaient certifiées ou labellisées, suivant l’une de ces démarches.
 
 <!-- p. 41 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 41 -->
 
 Entamée en 2011, leur convergence s’est concrétisée en 2012 avec la diffusion du nouveau référentiel, intitulé Qualipref 2, qui reprend les exigences de Marianne et de Qualipref, notamment le respect de huit indicateurs relatifs à l’accueil général et la validation d’un module métier. La labellisation est valide trois ans, l’agence française de normalisation conduisant des audits de suivi annuels afin de s’assurer de la pérennité de la démarche et de la mise en œuvre d’une dynamique d’amélioration.
 
@@ -1068,7 +1029,6 @@ Ainsi, comme la Cour le relevait dans l’analyse de l’exécution budgétaire 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 S’agissant du programme 216 – CPPI, le responsable de programme souligne le caractère relativement artificiel des prévisions pluriannuelles, compte tenu de la part prépondérante des dépenses « obligatoires » qu’il supporte et qui évoluent selon une dynamique propre, difficile à prévoir et parfois différente des normes d’évolution retenues pour le budget triennal. Il explique par ce caractère artificiel l’écart important entre prévisions et réalisations.
 
@@ -1106,7 +1066,6 @@ Parmi les dépenses de la mission, celles d’intervention sont très rigides : 
 Les dépenses d’investissement ne sont pas moins rigides. Dans le contexte budgétaire actuel, 96 % des dépenses d’investissement programmées pour 2013 sur le programme 216 – CPPI revêtent un caractère obligatoire ou inéluctable, notamment pour le maintien en conditions opérationnelles des systèmes d’information et de communication (80 à 85 % des montants concernés).
 
 <!-- p. 43 -->
-<!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 43 -->
 
 ## IV - Les recommandations de la Cour
 
@@ -1131,6 +1090,5 @@ La Cour réitère et complète certaines recommandations formulées sur la gesti
 \1. ne pas adopter un document prévisionnel de gestion (DPG) qui anticipe la levée totale ou partielle de la réserve de précaution ; 2. ne pas recourir aux décrets de transfert lorsque les décisions sont connues, au moment de la programmation, ou que les dépenses ne correspondent pas à des actions du programme d’origine ; 3. maîtriser le nombre de préfets « hors cadre » sans affectation et mettre fin aux mises à disposition irrégulières ; 4. améliorer la prévision des dépenses de personnels et celle des dépenses de contentieux, ainsi que le pilotage de leur gestion ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 \5. réviser certains objectifs et indicateurs de performance pour pallier les insuffisances constatées, notamment leur pertinence et leur fiabilité, ainsi que leur caractère parfois partiel ou artificiel.

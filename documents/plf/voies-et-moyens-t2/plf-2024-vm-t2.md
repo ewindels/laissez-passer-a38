@@ -69,7 +69,6 @@ errata:
 # Présentation générale
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Présentation générale Voies et moyens tome II Introduction PLF 2024 -->
 
 ## Introduction
 
@@ -98,7 +97,6 @@ La partie 2 « Liste des dépenses fiscales », également diffusée dans un f
 Enfin, la partie 3 « Annexe » propose d’abord une répartition des dépenses fiscales selon la mission et le programme auxquels elles sont rattachées à titre principal dans la version papier ainsi qu’à titre subsidiaire dans la version dématérialisée, puis une table de correspondance juridique.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2024 Sous-partie I – Le concept de dépense fiscale Présentation générale Voies et moyens tome II 7 -->
 
 ## Sous-partie I – Le concept de dépense fiscale
 
@@ -127,7 +125,6 @@ La notion de dépense fiscale doit être distinguée de celles de « remboursem
 A titre d’exemple, la dépense fiscale « Crédit d’impôt au titre de l’emploi d’un salarié à domicile », qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’impôt sur le revenu au regard de la quotité d’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. Le crédit d’impôt donne lieu d’autre part, pour la part excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’État, constitue une « dépense en atténuation de recette » imputée sur les recettes fiscales brutes de l’État. Le coût de la dépense fiscale constitue la somme de ces deux composantes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Présentation générale Voies et moyens tome II Sous-partie I – Le concept de dépense fiscale PLF 2024 -->
 
 #### PRÉSENTATION DE LA NORME PAR IMPÔT
 
@@ -160,7 +157,6 @@ L’impôt sur les sociétés touche l’ensemble des bénéfices réalisés en 
 - au taux normal de 25 % pour les exercices ouverts à compter du 1er janvier 2022. Il est rappelé que, conformément à la trajectoire de baisse résultant des dispositions combinées des articles 84 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, 4 de la loi n° 2019-759 du 24 juillet 2019 portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés et 39 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, ce taux normal était fixé à 26,5 % pour les exercices ouverts à compter du 1er janvier 2021, et à 27,5 % pour les redevables ayant un chiffre d’affaires égal ou supérieur à 250 millions d’euros ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Sous-partie I – Le concept de dépense fiscale Présentation générale Voies et moyens tome II 9 -->
 
 - au taux réduit de 15 % pour une fraction des bénéfices sous réserve de respecter plusieurs conditions dont un plafond de chiffre d’affaires, qui fait partie intégrante de la norme, dans la mesure où elle prend ainsi en compte la capacité contributive particulière et les charges des plus petites entreprises.
 
@@ -189,7 +185,6 @@ La norme fiscale de référence est la taxation à 100 % des mutations exonér�
 De nombreux abattements et exonérations structurels ont été assimilés à la norme suite à la substitution du critère de généralité à celui de l’ancienneté et ont à ce titre été déclassés en PLF 2009.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présentation générale Voies et moyens tome II Sous-partie I – Le concept de dépense fiscale PLF 2024 -->
 
 Restent donc classés en dépenses fiscales les exonérations et abattements répondant à des objectifs poursuivis par le Gouvernement en matière de politique publique.
 
@@ -247,7 +242,6 @@ En revanche, l’application du taux réduit de TVA pour soutenir économiquemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Sous-partie I – Le concept de dépense fiscale Présentation générale Voies et moyens tome II 11 -->
 
 #### L’accise sur les énergies
 
@@ -262,7 +256,6 @@ En outre, existent des modulations géographiques (articles L. 312-38 à L. 312-
 S’y ajoutent enfin des exonérations (articles L. 312-31 à L. 312-34 du CIBS) qui ne constituent pas des dépenses fiscales mais des modalités de fonctionnement de l’accise visant à assurer la neutralité fiscale et à prévenir les taxations en chaîne.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présentation générale Voies et moyens tome II Sous-partie I – Le concept de dépense fiscale PLF 2024 -->
 
 #### Les impôts locaux
 
@@ -281,7 +274,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 [^5]: [5] Lorsque le tarif réduit concerne la majorité des produits d’une catégorie fiscale, il ne constitue plus une dérogation par rapport au tarif normal mais devient le régime normal et ne peut donc plus être budgétairement comptabilisé comme une dépense. De même, la non-application d’une majoration de taxe, ou l’application d’une majoration à un niveau inférieur à son niveau maximum, ne constitue pas une dépense fiscale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Sous-partie II – Chiffres-clés Présentation générale Voies et moyens tome II 13 -->
 
 ## Sous-partie II – Chiffres-clés
 
@@ -312,7 +304,6 @@ Pour 2023, l’écart s’explique par :
 - des révisions de prévision, à hauteur de +3,1 Md€, liées aux évolutions constatées supra, ainsi qu’aux révisions du coût du crédit d’impôt au titre de l’emploi d’un salarié à domicile (-2 Md€), de la taxation au tonnage (+1,8 Md€) et de la taxation des revenus issus de certains actifs de propriété industrielle (+0,5 Md€).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présentation générale Voies et moyens tome II Sous-partie II – Chiffres-clés PLF 2024 -->
 
 En tenant compte des mesures proposées en PLF 2024, le nombre des dépenses fiscales apparaissant dans le tome II des Voies et moyens annexé au PLF pour 2024 s’élève à 467, dont 60 sont en cours d’extinction (45 déjà éteintes mais ayant encore un impact en 2022, et 15 dont le fait générateur arrive à échéance en 2023). Depuis la publication du tome II des Voies et moyens annexé au PLF pour 2023 ont été votées 5 créations et 13 suppressions de dépenses fiscales.
 
@@ -354,7 +345,6 @@ La loi organique n° 2021-1836 du 28 décembre 2021 dispose qu’à compter du 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Sous-partie II – Chiffres-clés Présentation générale Voies et moyens tome II 15 -->
 
 <!-- tableau id=p015-t158 pages=15 -->
 - **Titre** : Il est également demandé de présenter, pour chaque mission, l’évaluation de l’écart entre le montant exécuté au titre d’une année et la prévision. L’évaluation de l’année 2022 est ainsi présentée :
@@ -389,7 +379,6 @@ La loi organique n° 2021-1836 du 28 décembre 2021 dispose qu’à compter du 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présentation générale Voies et moyens tome II Sous-partie II – Chiffres-clés PLF 2024 -->
 
 <!-- tableau id=p016-t176 pages=16 -->
 - **Titre** : Dépenses fiscales par impôt
@@ -589,7 +578,6 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Sous-partie II – Chiffres-clés Présentation générale Voies et moyens tome II 25 -->
 
 ### Dépenses fiscales les plus coûteuses
 
@@ -618,7 +606,6 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Présentation générale Voies et moyens tome II Sous-partie II – Chiffres-clés PLF 2024 -->
 
 ### Dépenses fiscales dont le fait générateur est éteint
 
@@ -690,10 +677,8 @@ Le tableau ci-dessous détaille l’ensemble des dépenses fiscales dont le fait
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Présentation générale Voies et moyens tome II Sous-partie II – Chiffres-clés PLF 2024 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Sous-partie III – Évolution depuis le précédent PLF Présentation générale Voies et moyens tome II 29 -->
 
 ## Sous-partie III – Évolution depuis le précédent PLF
 
@@ -728,7 +713,6 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Présentation générale Voies et moyens tome II Sous-partie III – Évolution depuis le précédent PLF PLF 2024 -->
 
 #### DÉPENSES FISCALES PARVENUES À ÉCHÉANCE
 
@@ -758,7 +742,6 @@ Les dépenses fiscales échues sont définies comme les mesures dont le fait gé
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Sous-partie III – Évolution depuis le précédent PLF Présentation générale Voies et moyens tome II 31 -->
 
 #### DÉPENSES FISCALES SUPPRIMÉES PAR LE LÉGISLATEUR
 
@@ -786,7 +769,6 @@ Les dépenses fiscales supprimées par le législateur sont définies comme les 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Présentation générale Voies et moyens tome II Sous-partie III – Évolution depuis le précédent PLF PLF 2024 -->
 
 ### Classements et déclassements de dépenses fiscales
 
@@ -812,7 +794,6 @@ Les dépenses fiscales classées se définissent comme les mesures créées avan
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Sous-partie III – Évolution depuis le précédent PLF Présentation générale Voies et moyens tome II 33 -->
 
 #### Déclassements
 
@@ -834,7 +815,6 @@ Au titre du présent Voies et moyens tome II, aucune renumérotation n’a été
 [^1]: [1] Cf. Rapport d’information sur Les niches fiscales de la commission des finances de l’Assemblée nationale, présenté par MM. Didier Migaud, Président, Gillez Carrez, Rapporteur général, Jean-Pierre Brard, Jérôme Cahuzac, Charles de Courson et Gaël Yanno, rapport n° 946, 5 juin 2008.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Présentation générale Voies et moyens tome II Sous-partie IV – Évolution proposée dans le présent PLF PLF 2024 -->
 
 ## Sous-partie IV – Évolution proposée dans le présent PLF
 
@@ -888,10 +868,8 @@ Le tableau suivant recense les augmentations de dépenses fiscales proposées en
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Sous-partie IV – Évolution proposée dans le présent PLF Présentation générale Voies et moyens tome II 35 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Présentation générale Voies et moyens tome II Sous-partie IV – Évolution proposée dans le présent PLF PLF 2024 -->
 
 ### Suppressions et diminutions de dépenses fiscales
 
@@ -935,7 +913,6 @@ Le tableau suivant recense les suppressions de dépenses fiscales proposées en 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Sous-partie IV – Évolution proposée dans le présent PLF Présentation générale Voies et moyens tome II 37 -->
 
 #### DIMINUTIONS
 
@@ -965,10 +942,8 @@ Le tableau suivant recense les diminutions de dépenses fiscales proposées en P
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Présentation générale Voies et moyens tome II Sous-partie IV – Évolution proposée dans le présent PLF PLF 2024 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Sous-partie V – Méthodologie de chiffrage des dépenses fiscales Présentation générale Voies et moyens tome II 39 -->
 
 ## Sous-partie V – Méthodologie de chiffrage des dépenses fiscales
 
@@ -1006,7 +981,6 @@ Pour chaque dépense chiffrée, la fiabilité de l’estimation est précisée d
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Présentation générale Voies et moyens tome II Sous-partie V – Méthodologie de chiffrage des dépenses fiscales PLF 2024 -->
 
 Par ailleurs, ce chiffrage n’intègre pas les effets secondaires d’une dépense fiscale qu’il est impossible de prendre en compte. En effet, une aide fiscale peut inciter les contribuables à modifier leur comportement, ce qui peut avoir des conséquences sur d’autres impôts ou d’autres dépenses fiscales. Les coûts qui figurent dans le présent document ne représentent donc que la conséquence immédiate et directe de la mesure concernée, sans effet comportemental.
 
@@ -1039,7 +1013,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 A compter du présent PLF, les coûts indiqués ne correspondent plus aux diminutions de recettes de TVA mais à l’impact restant à la charge de l’État après transferts aux collectivités territoriales et aux administrations de sécurité sociale. En effet, les fractions de TVA supplémentaire qui auraient été affectées à ces tiers en l’absence de dépenses fiscales n’ont pas d’impact sur les ressources de l’État.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Sous-partie V – Méthodologie de chiffrage des dépenses fiscales Présentation générale Voies et moyens tome II 41 -->
 
 #### LA NORME FISCALE DE RÉFÉRENCE
 
@@ -1117,10 +1090,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Présentation générale Voies et moyens tome II Sous-partie V – Méthodologie de chiffrage des dépenses fiscales PLF 2024 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Sous-partie VI – Indicateurs de performance Présentation générale Voies et moyens tome II 43 -->
 
 ## Sous-partie VI – Indicateurs de performance
 
@@ -1215,10 +1186,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Présentation générale Voies et moyens tome II Sous-partie VI – Indicateurs de performance PLF 2024 -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Sous partie VII – Programme d'évaluation Présentation générale Voies et moyens tome II 49 -->
 
 ## Sous partie VII – Programme d'évaluation
 
@@ -1249,7 +1218,6 @@ Pour l’année 2024, le programme d’évaluation se concentre sur les thémati
 # Liste des dépenses fiscales
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ## Impôt sur le revenu
 
@@ -1310,7 +1278,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 53 -->
 
 ##### 100105 – Déduction des avantages en nature consentis en l'absence d'obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable
 
@@ -1393,7 +1360,6 @@ Finalité : Aider les personnes modestes âgées ou invalides
 <!-- /champs -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 100202 – Abattement en faveur des contribuables ayant des enfants mariés ou chargés de famille rattachés à leur foyer fiscal
 
@@ -1478,7 +1444,6 @@ Finalité : Aider les anciens combattants
 <!-- /champs -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 55 -->
 
 ##### 110104 – Demi-part supplémentaire pour les contribuables invalides
 
@@ -1559,7 +1524,6 @@ Finalité : Aider les personnes ayant des enfants invalides à charge
 <!-- /champs -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 110110 – Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés
 
@@ -1642,7 +1606,6 @@ Finalité : Aider les organisations syndicales
 <!-- /champs -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 57 -->
 
 ##### 110203 – Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans
 
@@ -1723,7 +1686,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 110211 – Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés
 
@@ -1804,7 +1766,6 @@ Finalité : Aider les familles
 <!-- /champs -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 59 -->
 
 ##### 110216 – Réduction d'impôt au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital de PME [européennes]
 
@@ -1885,7 +1846,6 @@ Finalité : Diminuer la consommation énergétique des logements
 <!-- /champs -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 110223 – Réduction d'impôt au titre de la prestation compensatoire versée en tout ou partie sous forme d'argent ou d'attributions de biens ou de droits ou sous forme de capital se substituant à des rentes
 
@@ -1966,7 +1926,6 @@ Finalité : Aider le secteur sylvicole
 <!-- /champs -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 61 -->
 
 ##### 110228 – Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP)
 
@@ -2047,7 +2006,6 @@ Finalité : Aider les personnes âgées ou handicapées
 <!-- /champs -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 110239 – Réduction d'impôt sur le revenu à raison des intérêts perçus au titre du différé de paiement accordé à des exploitants agricoles
 
@@ -2128,7 +2086,6 @@ Finalité : Aider le secteur sylvicole
 <!-- /champs -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 63 -->
 
 ##### 110242 – Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur
 
@@ -2209,7 +2166,6 @@ Finalité : Orienter l'épargne vers le capital des PME d’un territoire donné
 <!-- /champs -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 110246 – Crédit d'impôt au titre de l'emploi d'un salarié à domicile
 
@@ -2290,7 +2246,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 65 -->
 
 ##### 110249 – Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux
 
@@ -2371,7 +2326,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 110252 – Réduction d'impôt sur le revenu majorée en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l'offre et la demande de logements accompagnée d'une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire
 
@@ -2452,7 +2406,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 67 -->
 
 ##### 110259 – Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER INTERMEDIAIRE OUTRE-MER
 
@@ -2533,7 +2486,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 110262 – Crédit d'impôt au titre d’investissements et travaux forestiers et cotisations d'assurance de bois et forêts
 
@@ -2614,7 +2566,6 @@ Finalité : Aider le secteur touristique
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 69 -->
 
 ##### 110265 – Réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové (Dispositif Denormandie)
 
@@ -2696,7 +2647,6 @@ Finalité : Aider le secteur de la presse
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 110268 – Crédit d’impôt destiné à l’acquisition et à la pose de systèmes de charge pour véhicule électrique
 
@@ -2779,7 +2729,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 71 -->
 
 ##### 110307 – Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale
 
@@ -2864,7 +2813,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 120104 – Exonération du traitement attaché à la légion d'honneur et à la médaille militaire
 
@@ -2946,7 +2894,6 @@ Finalité : Développer l'apprentissage
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 73 -->
 
 ##### 120111 – Exonération de la participation des employeurs au financement des titres-restaurant
 
@@ -3028,7 +2975,6 @@ Finalité : Inciter les salariés à utiliser les transports en commun pour le t
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 120116 – Exonération des gratifications allouées à l'occasion de la remise de la médaille d'honneur du travail
 
@@ -3109,7 +3055,6 @@ Finalité : Aider les sapeurs-pompiers volontaires
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 75 -->
 
 ##### 120124 – Exonération totale ou partielle des sommes versées aux salariés détachés à l'étranger
 
@@ -3190,7 +3135,6 @@ Finalité : Augmenter le nombre de réservistes, de personnes accomplissant un s
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 120128 – Exonération de la rente viagère lorsqu'un PEA se dénoue après 5 ans ou un PEP après 8 ans
 
@@ -3271,7 +3215,6 @@ Finalité : Renforcer l'attractivité du territoire
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 77 -->
 
 ##### 120132 – Exonération d'impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d'une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires
 
@@ -3352,7 +3295,6 @@ Finalité : Développer les emplois de service à la personne
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 120138 – Exonération sous plafond des indemnités reçues par les salariés en cas de rupture conventionnelle du contrat de travail (ou dispositifs assimilés)
 
@@ -3433,7 +3375,6 @@ Finalité : Inciter les militaires à une seconde carrière professionnelle
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 79 -->
 
 ##### 120141 – Exonération de l'indemnité de départ volontaire versée dans le cadre d'une restructuration ou d'une réorganisation du ministère de la défense
 
@@ -3514,7 +3455,6 @@ Finalité : Aider les personnes victimes des essais nucléaires
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 120144 – Exonération de l’impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015
 
@@ -3596,7 +3536,6 @@ Finalité : Favoriser le recours aux heures supplémentaires
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 81 -->
 
 #### Exonérations des prestations familiales et sociales
 
@@ -3679,7 +3618,6 @@ Finalité : Aider les allocataires de prestations d'assistance et d'assurance
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 120204 – Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
@@ -3761,7 +3699,6 @@ Finalité : Aider les personnes handicapées
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 83 -->
 
 #### Abattements
 
@@ -3846,7 +3783,6 @@ Finalité : Aider les assistants maternels
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 120503 – Imposition, sous certaines conditions, aux taux forfaitaires de 41%, 30 % ou 18 % des gains de levée d'options de souscription ou d'achat d'actions attribuées avant le 28 septembre 2012
 
@@ -3927,7 +3863,6 @@ Finalité : Développer la distribution d'actions gratuites
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 85 -->
 
 ##### 120507 – Etalement sur quatre ans de l'imposition du montant des droits transférés d'un compte épargne-temps vers un plan d'épargne pour la retraite collectif (PERCO) ou d'un plan d'épargne entreprise investi en titres de l'entreprise ou assimilés et de la fraction imposable des indemnités de départ volontaire en retraite ou de mise à la retraite
 
@@ -4008,7 +3943,6 @@ Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ### Revenus fonciers
 
@@ -4095,7 +4029,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 87 -->
 
 ##### 130204 – Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale : Dispositif PERISSOL
 
@@ -4176,7 +4109,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 130211 – Déduction sur les revenus des logements loués à usage d'habitation principale dans les zones de revitalisation rurale : Dispositif ROBIEN ZRR jusqu'en 2009 et SCELLIER ZRR à compter de 2009
 
@@ -4257,7 +4189,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 89 -->
 
 ##### 130215 – Déduction spécifique sur les revenus des logements donnés en location dans le cadre d'une convention ANAH : Dispositif BORLOO ancien
 
@@ -4338,7 +4269,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 #### Régimes spéciaux d'imposition
 
@@ -4395,7 +4325,6 @@ Finalité : Promouvoir la rénovation énergétique des passoires thermiques
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 91 -->
 
 ### Revenus de capitaux mobiliers
 
@@ -4480,7 +4409,6 @@ Finalité : Orienter l'épargne vers l'immobilier social
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 140104 – Exonération des intérêts des livrets de développement durable
 
@@ -4561,7 +4489,6 @@ Finalité : Aider l'épargne des jeunes
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 93 -->
 
 ##### 140109 – Exonération des revenus provenant de l'épargne salariale (participation, plan d'épargne salariale et compartiment épargne salariale des plans d'épargne retraite)
 
@@ -4642,7 +4569,6 @@ Finalité : Orienter l'épargne vers des produits de moyen-long terme
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 140120 – Exonération des produits attachés à certains contrats d'assurance investis en actions ouverts avant le 1er janvier 2014
 
@@ -4723,7 +4649,6 @@ Finalité : Favoriser l'épargne des contribuables modestes
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 95 -->
 
 ##### 140126 – Exonération temporaire à hauteur de 50 % des revenus de capitaux mobiliers perçus à l'étranger par des personnes physiques impatriées
 
@@ -4806,7 +4731,6 @@ Finalité : Aider les entreprises de divers secteurs
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ### Plus-values des particuliers
 
@@ -4891,7 +4815,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 97 -->
 
 ##### 150119 – Exonération des plus-values immobilières au titre des cessions d'immeubles au profit des collectivités territoriales ou de certains établissements publics et sociétés en vue de leur cession par ceux-ci à des organismes en charge du logement social, réalisées du 1er janvier 2014 au 31 décembre 2023
 
@@ -4972,7 +4895,6 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 #### Plus-values réalisées lors de la cession d'immeubles : Modalités de calcul
 
@@ -5057,7 +4979,6 @@ Finalité : Aider l'acquisition d'oeuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 99 -->
 
 ##### 150405 – Exonération de la taxe forfaitaire pour les cessions et exportations de métaux précieux, bijoux, objets d'art, de collection et d'antiquité réalisées par des non-résidents
 
@@ -5140,7 +5061,6 @@ Finalité : Aider les dirigeants de PME partant à la retraite
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 150518 – Abattement majoré appliqué aux plus-values sur cessions de titres acquis moins de dix ans après la création d'une PME
 
@@ -5223,7 +5143,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 101 -->
 
 ##### 150705 – Exonération conditionnelle des gains réalisés par les fonds communs de placement dans le cadre de leur gestion
 
@@ -5304,7 +5223,6 @@ Finalité : Encourager les placements des non-résidents dans l'économie franç
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 150708 – Exonération ou imposition à taux réduit des gains de cession de valeurs mobilières réalisés dans le cadre d'un plan d'épargne en actions
 
@@ -5385,7 +5303,6 @@ Finalité : Favoriser la capitalisation des entreprises françaises
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 103 -->
 
 ##### 150713 – Mécanisme de report d'imposition optionnel de la plus-value de cession à titre onéreux des titres d'organismes de placements collectifs "monétaires" en cas de versement du prix dans un PEA-PME
 
@@ -5472,7 +5389,6 @@ Finalité : Aider les secteurs artistique et scientifique
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ##### 160204 – Exonération d'impôt sur le revenu, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines
 
@@ -5555,7 +5471,6 @@ Finalité : Aider les personnes handicapées
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 105 -->
 
 #### Déductions
 
@@ -5638,7 +5553,6 @@ Finalité : Aider les sportifs à se réinsérer
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 #### Dispositions diverses
 
@@ -5727,7 +5641,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 107 -->
 
 #### Régimes spéciaux d'imposition
 
@@ -5785,7 +5698,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu PLF 2024 -->
 
 ### Bénéfices industriels et commerciaux
 
@@ -5872,7 +5784,6 @@ Finalité : Aider le secteur immobilier
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu Liste des dépenses fiscales Voies et moyens tome II 109 -->
 
 ### Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux
 
@@ -5931,7 +5842,6 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 ## Impôt sur le revenu et impôt sur les sociétés
 
@@ -5994,7 +5904,6 @@ Finalité : Augmenter les dépenses de recherche
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 111 -->
 
 ##### 200307 – Application du taux réduit d'imposition aux répartitions d'actifs effectuées par des fonds communs de placement à risques (FCPR) dont le portefeuille est composé de manière prépondérante de titres de sociétés non cotées
 
@@ -6075,7 +5984,6 @@ Finalité : Encourager la recherche partenariale entre les entreprises et les or
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 #### Déductions
 
@@ -6158,7 +6066,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 113 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6245,7 +6152,6 @@ Finalité : Aider les entreprises ayant subi un sinistre
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 ##### 210308 – Crédit d'impôt famille
 
@@ -6326,7 +6232,6 @@ Finalité : Aider à l'acquisition de son logement
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 115 -->
 
 ##### 210315 – Crédit d'impôt au titre des dépenses engagées pour la formation du chef d'entreprise
 
@@ -6407,7 +6312,6 @@ Finalité : Aider le secteur artistique
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 ##### 210321 – Crédit d'impôt "Eco prêt à taux zéro"
 
@@ -6488,7 +6392,6 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 117 -->
 
 ##### 210325 – Crédit d'impôt à raison des investissements productifs réalisés dans les départements d'outre-mer
 
@@ -6569,7 +6472,6 @@ Finalité : Favoriser les créations d'entreprises
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 ##### 210328 – Crédit d’impôt au titre des dépenses engagées par les PME pour la rénovation énergétique de leurs bâtiments à usage tertiaire
 
@@ -6650,7 +6552,6 @@ Finalité : Favoriser les créations d'entreprises
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 119 -->
 
 ##### 210331 – Réduction d’impôt « Prêt à taux zéro » pour l’acquisition de véhicules légers peu polluants
 
@@ -6732,7 +6633,6 @@ Finalité : Clarifier et adapter temporairement le traitement fiscal de l’amor
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6817,7 +6717,6 @@ Finalité : Donner leur plein effet à certaines aides exceptionnelles perçues 
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 121 -->
 
 ##### 220107 – Exonération des aides versées par le fonds de solidarité institué par l'ordonnance n° 2020-317 du 25 mars 2020, d’impôt sur le revenu, d’impôt sur les sociétés et de toutes les contributions et cotisations sociales d'origine légale ou conventionnelle
 
@@ -6876,7 +6775,6 @@ Finalité : Favoriser la construction de logements
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 ##### 230102 – Déduction exceptionnelle en faveur de l’investissement des PME dans la robotique et la digitalisation industrielles
 
@@ -6957,7 +6855,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 123 -->
 
 ##### 230105 – Déduction exceptionnelle en faveur de l’investissement des entreprises utilisatrices d’engins fonctionnant au GNR dans l’acquisition de matériels fonctionnant avec des carburants alternatifs
 
@@ -7040,7 +6937,6 @@ Finalité : Aider les bénéficiaires de subventions de développement
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 #### Provisions
 
@@ -7123,7 +7019,6 @@ Finalité : Aider le secteur des assurances
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 125 -->
 
 ##### 230411 – Provision pour risque d’intervention du fonds de garantie des dépôts et de résolution
 
@@ -7208,7 +7103,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 ##### 230602 – Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d’aide à finalité régionale (ZAFR) ou qui sont créées entre le 1er janvier 1995 et le 31 décembre 2010 dans les zones de revitalisation rurale (ZRR) et de redynamisation urbaine (ZRU)
 
@@ -7289,7 +7183,6 @@ Finalité : Accompagner la politique de redéploiement des armées
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 127 -->
 
 ##### 230606 – Exonération d’impôt sur les bénéfices pour les entreprises qui exercent ou créent une activité dans les bassins d’emploi à redynamiser (BER)
 
@@ -7370,7 +7263,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Liste des dépenses fiscales Voies et moyens tome II Impôt sur le revenu et impôt sur les sociétés PLF 2024 -->
 
 ##### 230609 – Exonération d’impôt sur les bénéfices pour les entreprises créées dans les zones de développement prioritaire (ZDP)
 
@@ -7429,7 +7321,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Impôt sur le revenu et impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 129 -->
 
 #### Crédits d'impôt
 
@@ -7460,7 +7351,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Liste des dépenses fiscales Voies et moyens tome II Impôt sur les sociétés PLF 2024 -->
 
 ## Impôt sur les sociétés
 
@@ -7521,7 +7411,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 131 -->
 
 ##### 300106 – Exonération des sociétés immobilières pour le commerce et l'industrie et des sociétés agréées pour le financement des télécommunications
 
@@ -7603,7 +7492,6 @@ Finalité : Soutenir l'économie sociale
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Liste des dépenses fiscales Voies et moyens tome II Impôt sur les sociétés PLF 2024 -->
 
 ##### 300111 – Exonération des bénéfices réalisés par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté
 
@@ -7686,7 +7574,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 133 -->
 
 ##### 300204 – Exonération d'impôt sur les sociétés de la valeur nette de l'avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d'un bien meuble ou immeuble
 
@@ -7767,7 +7654,6 @@ Finalité : Augmenter les dépenses de recherche (universités)
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Liste des dépenses fiscales Voies et moyens tome II Impôt sur les sociétés PLF 2024 -->
 
 ##### 300209 – Exonération des droits d'adhésion perçus par les sociétés d'assurance mutuelles
 
@@ -7848,7 +7734,6 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 135 -->
 
 #### Exonérations géographiques
 
@@ -7909,7 +7794,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Liste des dépenses fiscales Voies et moyens tome II Impôt sur les sociétés PLF 2024 -->
 
 ### Modalités particulières d'imposition
 
@@ -7993,7 +7877,6 @@ Finalité : Développer les emplois de service à la personne
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 137 -->
 
 #### 320116 – Franchise d'impôt sur les sociétés pour les activités lucratives accessoires de certains organismes sans but lucratif lorsque les recettes correspondantes n'excèdent pas une limite indexée, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances
 
@@ -8074,7 +7957,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Liste des dépenses fiscales Voies et moyens tome II Impôt sur les sociétés PLF 2024 -->
 
 #### 320121 – Crédit d'impôt pour dépenses de production d'oeuvres cinématographiques
 
@@ -8155,7 +8037,6 @@ Finalité : Aider le secteur artistique (industrie musicale)
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 139 -->
 
 #### 320129 – Crédit d'impôt pour dépenses de production d'oeuvres audiovisuelles
 
@@ -8237,7 +8118,6 @@ Finalité : Favoriser les reprises d'entreprises par leurs salariés
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Liste des dépenses fiscales Voies et moyens tome II Impôt sur les sociétés PLF 2024 -->
 
 #### 320135 – Crédit d'impôt pour les entreprises de création de jeux vidéos
 
@@ -8318,7 +8198,6 @@ Finalité : Favoriser le renforcement des fonds propres des sociétés coopérat
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 141 -->
 
 #### 320140 – Crédit d'impôt pour dépenses de production d'oeuvres cinématographiques et audiovisuelles engagées par des entreprises de production exécutive
 
@@ -8399,7 +8278,6 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Liste des dépenses fiscales Voies et moyens tome II Impôt sur les sociétés PLF 2024 -->
 
 #### 320143 – Réduction d'impôt pour mise à disposition d'une flotte de vélos
 
@@ -8481,7 +8359,6 @@ Finalité : Aider le secteur du théâtre (œuvres dramatiques)
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Impôt sur les sociétés Liste des dépenses fiscales Voies et moyens tome II 143 -->
 
 #### 320146 – Réduction d’impôt sur les sociétés à raison des investissements productifs neufs et des investissements dans le secteur du logement intermédiaire et social réalisés dans les collectivités d’outre-mer et en Nouvelle-Calédonie
 
@@ -8562,7 +8439,6 @@ Finalité : Soutenir les investissements dans le secteur de l’édition musical
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Liste des dépenses fiscales Voies et moyens tome II Autres impôts directs PLF 2024 -->
 
 ## Autres impôts directs
 
@@ -8625,7 +8501,6 @@ Finalité : Aider les dirigeants d'entreprise
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Autres impôts directs Liste des dépenses fiscales Voies et moyens tome II 145 -->
 
 ##### 440102 – Exonération partielle des bois et forêts, des parts de groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA
 
@@ -8706,7 +8581,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Liste des dépenses fiscales Voies et moyens tome II Autres impôts directs PLF 2024 -->
 
 #### Réductions de droits
 
@@ -8737,7 +8611,6 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et moyens tome II 147 -->
 
 ## Droits d'enregistrement et de timbre
 
@@ -8796,7 +8669,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Liste des dépenses fiscales Voies et moyens tome II Droits d'enregistrement et de timbre PLF 2024 -->
 
 ### Dispositions communes aux mutations à titre gratuit et à titre onéreux
 
@@ -8857,7 +8729,6 @@ Finalité : Aider certains organismes publics et collectivités locales
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et moyens tome II 149 -->
 
 ##### 520105 – Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature
 
@@ -8938,7 +8809,6 @@ Finalité : Aider la famille des victimes d'opérations militaires ou d'actes de
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Liste des dépenses fiscales Voies et moyens tome II Droits d'enregistrement et de timbre PLF 2024 -->
 
 ##### 520109 – Exonération partielle de droits de mutation des bois et forêts, des sommes déposées sur un compte d'investissement forestier et d'assurance (CIFA), des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
@@ -9019,7 +8889,6 @@ Finalité : Aider les associations de protection de l'environnement ou des anima
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et moyens tome II 151 -->
 
 ##### 520112 – Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse
 
@@ -9100,7 +8969,6 @@ Finalité : Aider les sapeurs-pompiers
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Liste des dépenses fiscales Voies et moyens tome II Droits d'enregistrement et de timbre PLF 2024 -->
 
 ##### 520118 – Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
@@ -9181,7 +9049,6 @@ Finalité : Aider les familles des policiers, gendarmes et agents des douanes d�
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et moyens tome II 153 -->
 
 ##### 520123 – Exonération de droits de succession sur les immeubles non bâtis ou les droits portant sur ces immeubles, de faible valeur et indivis au sein d'une parcelle cadastrale, pour lesquels le droit de propriété du défunt n'a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété
 
@@ -9262,7 +9129,6 @@ Finalité : Aider les personnes victimes d’actes terroristes
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Liste des dépenses fiscales Voies et moyens tome II Droits d'enregistrement et de timbre PLF 2024 -->
 
 ##### 520128 – Exonération temporaire de certaines mutations portant sur les immeubles et les droits immobiliers situés à Mayotte réalisées entre le 1er janvier 2018 et le 31 décembre 2025
 
@@ -9345,7 +9211,6 @@ Finalité : Favoriser la transmission d'entreprises
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et moyens tome II 155 -->
 
 #### Réductions de droits
 
@@ -9430,7 +9295,6 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Liste des dépenses fiscales Voies et moyens tome II Droits d'enregistrement et de timbre PLF 2024 -->
 
 ##### 520403 – Déduction de la valeur déclarée d'immeubles ou de droits immobiliers transmis par donation, des frais de reconstitution des titres de propriété y afférents engagés dans les vingt-quatre mois précédant la donation et mis à la charge du donateur par le notaire, sous condition de reconstitution des titres de propriété.
 
@@ -9489,7 +9353,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et moyens tome II 157 -->
 
 ##### 530102 – Application d'un droit fixe au lieu de la taxe de publicité foncière sur la transmission de biens appartenant à un organisme d'intérêt public au profit d'un établissement reconnu d'utilité publique effectuée dans un but d'intérêt général ou de bonne administration
 
@@ -9572,7 +9435,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Liste des dépenses fiscales Voies et moyens tome II Droits d'enregistrement et de timbre PLF 2024 -->
 
 ##### 530206 – Exonération du droit budgétaire de 2 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d'aménagement du territoire
 
@@ -9654,7 +9516,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et moyens tome II 159 -->
 
 ##### 530211 – Exonération de droit d'enregistrement pour les acquisitions de droits sociaux effectués par une société créée en vue de racheter une autre société
 
@@ -9735,7 +9596,6 @@ Finalité : Aider les formes particulières de transmission de titres financiers
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Liste des dépenses fiscales Voies et moyens tome II Droits d'enregistrement et de timbre PLF 2024 -->
 
 ##### 530214 – Exonération des acquisitions de droits sociaux réalisées dans le cadre du rachat de ses propres titres par une société destinés à être cédés aux adhérents d’un plan d’épargne entreprise
 
@@ -9816,7 +9676,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et moyens tome II 161 -->
 
 ##### 530217 – Exonération des cessions de fonds agricoles
 
@@ -9899,7 +9758,6 @@ Finalité : Favoriser la réorganisation des copropriétés
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Liste des dépenses fiscales Voies et moyens tome II Droits d'enregistrement et de timbre PLF 2024 -->
 
 #### 550104 – Exonération du droit de partage de 2,5 % pour les actes de partage de succession et les licitations de biens héréditaires survenus entre le 1er janvier 2017 et le 31 décembre 2027 à hauteur de la valeur des immeubles situés en Corse
 
@@ -9980,7 +9838,6 @@ Finalité : Favoriser l’activité de financement de certains organismes de pla
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Droits d'enregistrement et de timbre Liste des dépenses fiscales Voies et moyens tome II 163 -->
 
 ### Droits dus par les sociétés
 
@@ -10041,7 +9898,6 @@ Finalité : Aider l'acquisition d’œuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Liste des dépenses fiscales Voies et moyens tome II Droits d'enregistrement et de timbre PLF 2024 -->
 
 #### 580103 – Application d'un abattement d'assiette proportionnel de 20% aux contrats d'assurance-vie en unités de compte dénommés "vie-génération" dont les actifs sont investis en partie dans le logement social ou intermédiaire, l'économie sociale et solidaire, le capital-risque ou dans des entreprises de taille intermédiaire
 
@@ -10100,7 +9956,6 @@ Finalité : Favoriser l'investissement vers des actifs plus risqués et plus cib
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et moyens tome II 165 -->
 
 ## Taxe sur la valeur ajoutée
 
@@ -10159,7 +10014,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Liste des dépenses fiscales Voies et moyens tome II Taxe sur la valeur ajoutée PLF 2024 -->
 
 #### 710103 – Niveau des taux en Guadeloupe, en Martinique et à La Réunion (8,5 % pour le taux normal et 2,1 % pour le taux réduit)
 
@@ -10240,7 +10094,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et moyens tome II 167 -->
 
 #### 710108 – Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes effectuant une croisière
 
@@ -10321,7 +10174,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Liste des dépenses fiscales Voies et moyens tome II Taxe sur la valeur ajoutée PLF 2024 -->
 
 ### Exonérations
 
@@ -10407,7 +10259,6 @@ Finalité : Aider la garde des jeunes enfants
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et moyens tome II 169 -->
 
 #### Autres exonérations
 
@@ -10490,7 +10341,6 @@ Finalité : Aider le secteur piscicole
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Liste des dépenses fiscales Voies et moyens tome II Taxe sur la valeur ajoutée PLF 2024 -->
 
 ##### 720207 – Exonération de TVA sur les objets d'art, de collection et d'antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles
 
@@ -10576,7 +10426,6 @@ Finalité : Aider le secteur hôtelier (camping)
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et moyens tome II 171 -->
 
 ##### 730207 – Taux de 10% pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations
 
@@ -10657,7 +10506,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Liste des dépenses fiscales Voies et moyens tome II Taxe sur la valeur ajoutée PLF 2024 -->
 
 ##### 730212 – Taux de 10% applicable aux engrais, aux amendements calcaires et produits phytopharmaceutiques utilisables en agriculture biologique et aux matières fertilisantes ou supports de culture d'origine organique agricole
 
@@ -10738,7 +10586,6 @@ Finalité : Développer les emplois de service à la personne
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et moyens tome II 173 -->
 
 ##### 730216 – Taux de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du logement locatif social pour les logements financés par un prêt locatif aidé d’intégration (PLAI), pour les logements financés par un prêt locatif à usage social (PLUS) lorsqu’ils relèvent de la politique de renouvellement urbain, ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain
 
@@ -10819,7 +10666,6 @@ Finalité : Favoriser l'emploi dans le secteur de la restauration
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Liste des dépenses fiscales Voies et moyens tome II Taxe sur la valeur ajoutée PLF 2024 -->
 
 ##### 730222 – Taux de 10% de TVA applicable pour les ventes et les livraisons à soi-même aux investisseurs dits « institutionnels » de logements locatifs intermédiaires situés dans des zones caractérisées par un déséquilibre important entre l’offre et la demande de logement , lorsqu’ils répondent à des critères de mixité avec des logements locatifs sociaux, ainsi que pour les livraisons de logements locatifs intermédiaires à l’association foncière logement, ou aux sociétés qu’elle contrôle, lorsqu’ils sont situés dans des quartiers ciblés de la politique de la ville ou à leur proximité
 
@@ -10900,7 +10746,6 @@ Finalité : Soutenir le secteur sportif
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et moyens tome II 175 -->
 
 ##### 730226 – Taux de 5,5 % applicable aux prestations de collecte séparée, de collecte en déchetterie, de tri et de valorisation matière des déchets des ménages et assimilés
 
@@ -10982,7 +10827,6 @@ Finalité : Aider l'acquisition d’œuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Liste des dépenses fiscales Voies et moyens tome II Taxe sur la valeur ajoutée PLF 2024 -->
 
 ##### 730230 – Taux de 10 % applicable aux droits d’admission aux expositions, sites et installations à caractère culturel, ludique, éducatif et professionnel ainsi qu’aux loteries foraines
 
@@ -11063,7 +10907,6 @@ Finalité : Aider le secteur sylvicole
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et moyens tome II 177 -->
 
 ##### 730233 – Taux de 10 % applicable aux abonnements souscrits pour recevoir des services de télévision
 
@@ -11146,7 +10989,6 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Liste des dépenses fiscales Voies et moyens tome II Taxe sur la valeur ajoutée PLF 2024 -->
 
 ##### 730302 – Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA
 
@@ -11227,7 +11069,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Taxe sur la valeur ajoutée Liste des dépenses fiscales Voies et moyens tome II 179 -->
 
 ### Régimes particuliers
 
@@ -11310,7 +11151,6 @@ Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Liste des dépenses fiscales Voies et moyens tome II Accise sur les énergies PLF 2024 -->
 
 ## Accise sur les énergies
 
@@ -11371,7 +11211,6 @@ Finalité : Favoriser le secteur du transport fluvial
 <!-- /champs -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Accise sur les énergies Liste des dépenses fiscales Voies et moyens tome II 181 -->
 
 ##### 800119 – Tarif réduit (nul) pour les produits énergétiques (hors gaz naturels et charbons) destinés aux moteurs d'aéronefs et de navires lorsqu'ils sont utilisés dans le cadre de la construction, du développement, de la mise au point, des essais ou de l'entretien des aéronefs et navires et de leurs moteurs
 
@@ -11454,7 +11293,6 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 <!-- /champs -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Liste des dépenses fiscales Voies et moyens tome II Accise sur les énergies PLF 2024 -->
 
 ##### 800210 – Tarifs réduits pour les produits énergétiques (hors gaz naturels et charbons) utilisés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS (niveau d'intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
@@ -11535,7 +11373,6 @@ Finalité : Aider certains secteurs industriels
 <!-- /champs -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Accise sur les énergies Liste des dépenses fiscales Voies et moyens tome II 183 -->
 
 ##### 800214 – Tarif particulier pour le carburant ED95, carburant diesel comportant entre 90 % et 95 % d’éthanol
 
@@ -11642,7 +11479,6 @@ Finalité : Aider le secteur des taxis
 <!-- /champs -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Liste des dépenses fiscales Voies et moyens tome II Accise sur les énergies PLF 2024 -->
 
 ##### 800221 – Tarif réduit (remboursement) pour les gazoles utilisés comme carburant par les véhicules routiers de transport de marchandises d'au moins 7,5 tonnes
 
@@ -11723,7 +11559,6 @@ Finalité : Aider les entreprises de transport public
 <!-- /champs -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 Accise sur les énergies Liste des dépenses fiscales Voies et moyens tome II 185 -->
 
 ##### 800225 – Tarif réduit pour les gazoles utilisés pour le transport ferroviaire de personnes ou de marchandises sur le réseau ferré national
 
@@ -11804,7 +11639,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Liste des dépenses fiscales Voies et moyens tome II Accise sur les énergies PLF 2024 -->
 
 ##### 800228 – Minoration de tarif pour les essences commercialisées en Corse
 
@@ -11887,7 +11721,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Accise sur les énergies Liste des dépenses fiscales Voies et moyens tome II 187 -->
 
 ### Électricité
 
@@ -11972,7 +11805,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Liste des dépenses fiscales Voies et moyens tome II Accise sur les énergies PLF 2024 -->
 
 ##### 820204 – Tarif réduit pour l’électricité consommée par les transports collectifs ferroviaires et routiers (train, métro, tramway, câble, autobus hybride rechargeable et électrique, trolleybus)
 
@@ -12053,7 +11885,6 @@ Finalité : Aider le secteur numérique
 <!-- /champs -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Accise sur les énergies Liste des dépenses fiscales Voies et moyens tome II 189 -->
 
 ##### 820207 – Tarif réduit pour l’électricité directement fournie, lors de leur stationnement à quai dans les ports, aux navires utilisés à des fins commerciales ou pour les besoins des autorités publiques
 
@@ -12135,7 +11966,6 @@ Finalité : Soutenir l’électrification du secteur du transport aérien
 <!-- /champs -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Liste des dépenses fiscales Voies et moyens tome II Accise sur les énergies PLF 2024 -->
 
 ### Gaz naturels
 
@@ -12222,7 +12052,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Accise sur les énergies Liste des dépenses fiscales Voies et moyens tome II 191 -->
 
 ##### 830203 – Tarif réduit sur les gaz naturels consommés comme combustibles pour les besoins de la déshydratation de légumes et plantes aromatiques
 
@@ -12277,7 +12106,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Liste des dépenses fiscales Voies et moyens tome II Accise sur les énergies PLF 2024 -->
 
 ### Charbons
 
@@ -12364,7 +12192,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Autres droits Liste des dépenses fiscales Voies et moyens tome II 193 -->
 
 ## Autres droits
 
@@ -12430,7 +12257,6 @@ Finalité : Diminuer le coût d’utilisation des véhicules pour certaines miss
 <!-- /champs -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Liste des dépenses fiscales Voies et moyens tome II Autres droits PLF 2024 -->
 
 ##### 930102 – Exonération pour les véhicules de collection
 
@@ -12515,7 +12341,6 @@ Finalité : Diminuer les coûts d’acquisition des véhicules pour les personne
 <!-- /champs -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 Autres droits Liste des dépenses fiscales Voies et moyens tome II 195 -->
 
 ##### 940102 – Exonération pour les véhicules dont la source d’énergie est exclusivement l'électricité, l'hydrogène ou une combinaison des deux
 
@@ -12596,7 +12421,6 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 <!-- /champs -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Liste des dépenses fiscales Voies et moyens tome II Autres droits PLF 2024 -->
 
 #### Dispositions diverses
 
@@ -12679,7 +12503,6 @@ Finalité : Éviter d’entraver la production de certains véhicules lourds
 <!-- /champs -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Autres droits Liste des dépenses fiscales Voies et moyens tome II 197 -->
 
 ### Malus CO2 sur les véhicules de tourisme
 
@@ -12762,7 +12585,6 @@ Finalité : Aider les familles
 <!-- /champs -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Liste des dépenses fiscales Voies et moyens tome II Autres droits PLF 2024 -->
 
 #### 970105 – Réduction des émissions, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 80 grammes par kilomètre, ou de 4 CV, pour les véhicules comportant au moins 8 places assises dont disposent les personnes morales
 
@@ -12843,7 +12665,6 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 <!-- /champs -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Autres droits Liste des dépenses fiscales Voies et moyens tome II 199 -->
 
 ### Composantes de la taxe générale sur les activités polluantes
 
@@ -12932,7 +12753,6 @@ Finalité : Diminuer le coût de gestion des déchets outre-mer
 <!-- /champs -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Liste des dépenses fiscales Voies et moyens tome II Autres droits PLF 2024 -->
 
 #### Exonérations
 
@@ -12964,7 +12784,6 @@ Finalité : Soutien aux procédés de productions recourant à la co-incinérati
 <!-- /champs -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Impôts locaux Liste des dépenses fiscales Voies et moyens tome II 201 -->
 
 ## Impôts locaux
 
@@ -13025,7 +12844,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Liste des dépenses fiscales Voies et moyens tome II Impôts locaux PLF 2024 -->
 
 ##### 040108 – Abattement en faveur des entreprises dont les établissements situés dans les départements d’outre-mer peuvent bénéficier d’un abattement sur leurs bases nettes imposables à la CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
@@ -13106,7 +12924,6 @@ Finalité : Aider le secteur de la presse
 <!-- /champs -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Impôts locaux Liste des dépenses fiscales Voies et moyens tome II 203 -->
 
 ##### 040111 – Exonération en faveur des établissements créés dans un bassin urbain à dynamiser (BUD) pouvant bénéficier de l’exonération de CFE
 
@@ -13187,7 +13004,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Liste des dépenses fiscales Voies et moyens tome II Impôts locaux PLF 2024 -->
 
 ### Taxe foncière sur les propriétés bâties
 
@@ -13272,7 +13088,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Impôts locaux Liste des dépenses fiscales Voies et moyens tome II 205 -->
 
 ##### 050107 – Abattement en faveur des immeubles anti-sismiques des départements d'outre-mer
 
@@ -13353,7 +13168,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Liste des dépenses fiscales Voies et moyens tome II Impôts locaux PLF 2024 -->
 
 ##### 050111 – Exonération des immeubles situés dans un bassin urbain à dynamiser (BUD) et rattachés à un établissement implanté dans un BUD pouvant bénéficier de l’exonération de CFE
 
@@ -13434,7 +13248,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Impôts locaux Liste des dépenses fiscales Voies et moyens tome II 207 -->
 
 #### Dégrèvements à la charge de l'Etat
 
@@ -13517,7 +13330,6 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 <!-- /champs -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Liste des dépenses fiscales Voies et moyens tome II Impôts locaux PLF 2024 -->
 
 ##### 050204 – Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM
 
@@ -13602,7 +13414,6 @@ Finalité : Aider le secteur sylvicole
 <!-- /champs -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Impôts locaux Liste des dépenses fiscales Voies et moyens tome II 209 -->
 
 ##### 060104 – Exonération totale en faveur des terres agricoles situées en Corse
 
@@ -13683,7 +13494,6 @@ Finalité : Favoriser la protection des espaces naturels
 <!-- /champs -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Liste des dépenses fiscales Voies et moyens tome II Impôts locaux PLF 2024 -->
 
 ##### 060108 – Exonération partielle des terres agricoles situées dans les départements d'outre-mer
 
@@ -13766,7 +13576,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Impôts locaux Liste des dépenses fiscales Voies et moyens tome II 211 -->
 
 ##### 060203 – Dégrèvement d'office jeunes agriculteurs
 
@@ -13851,7 +13660,6 @@ Finalité : Aider les personnes victimes d’actes terroristes
 <!-- /champs -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Liste des dépenses fiscales Voies et moyens tome II Impôts locaux PLF 2024 -->
 
 ### Cotisation foncière des entreprises
 
@@ -13936,7 +13744,6 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 <!-- /champs -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 Impôts locaux Liste des dépenses fiscales Voies et moyens tome II 213 -->
 
 ##### 090107 – Exonération en faveur des établissements existants au 1er janvier 2006 dans les zones franches urbaines (ZFU) de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de ZFU
 
@@ -14017,7 +13824,6 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 <!-- /champs -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Liste des dépenses fiscales Voies et moyens tome II Impôts locaux PLF 2024 -->
 
 ##### 090110 – Exonération en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits à la commission du réseau de la diffusion de la presse et revêtent la qualité de diffuseurs de presse spécialistes
 
@@ -14098,7 +13904,6 @@ Finalité : Aider les entreprises
 <!-- /champs -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Impôts locaux Liste des dépenses fiscales Voies et moyens tome II 215 -->
 
 ##### 090113 – Exonération en faveur des établissements créés dans une zone de développement prioritaire (ZDP)
 
@@ -14185,7 +13990,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 # Annexes
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 ## Répartition des dépenses fiscales par mission et programme
 
@@ -14238,7 +14042,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 219 -->
 
 ### Aide publique au développement
 
@@ -14275,7 +14078,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 <!-- tableau id=p220-t320 pages=220 -->
 - **Titre** : P131 – Création
@@ -14320,7 +14122,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 221 -->
 
 ### Économie
 
@@ -14400,7 +14201,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 223 -->
 
 <!-- tableau id=p223-t484 pages=223 -->
 - **Titre** : P343 – Plan France Très haut débit
@@ -14434,7 +14234,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 ### Engagements financiers de l'État
 
@@ -14477,7 +14276,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 225 -->
 
 ### Enseignement scolaire
 
@@ -14543,7 +14341,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 <!-- tableau id=p226-t297 pages=226 -->
 - **Titre** : P334 – Livre et industries culturelles
@@ -14576,7 +14373,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 227 -->
 
 ### Outre-mer
 
@@ -14626,7 +14422,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 ### Recherche et enseignement supérieur
 
@@ -14674,7 +14469,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 229 -->
 
 ### Santé
 
@@ -14729,7 +14523,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 ### Solidarité, insertion et égalité des chances
 
@@ -14779,7 +14572,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 231 -->
 
 ### Sport, jeunesse et vie associative
 
@@ -14817,7 +14609,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 ### Écologie, développement et mobilité durables
 
@@ -14866,7 +14657,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 233 -->
 
 <!-- tableau id=p233-t245 pages=233 -->
 - **Titre** : P113 – Paysages, eau et biodiversité
@@ -14934,7 +14724,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 <!-- tableau id=p234-t673 pages=234 -->
 - **Titre** : P217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
@@ -14946,7 +14735,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 235 -->
 
 ### Travail et emploi
 
@@ -14994,7 +14782,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 ### Cohésion des territoires
 
@@ -15075,7 +14862,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Annexes Voies et moyens tome II Répartition par mission et programme PLF 2024 -->
 
 <!-- tableau id=p238-t307 pages=238-239 -->
 - **Titre** : P112 – Impulsion et coordination de la politique d'aménagement du territoire
@@ -15111,7 +14897,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2024 Répartition par mission et programme Voies et moyens tome II Annexes 239 -->
 
 <!-- tableau id=p239-t272 pages=239 -->
 - **Titre** : P147 – Politique de la ville
@@ -15132,7 +14917,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Annexes Voies et moyens tome II Correspondance juridique PLF 2024 -->
 
 ## Correspondance juridique des dépenses fiscales et des modalités de calcul de l'impôt
 
@@ -15616,7 +15400,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Annexes Voies et moyens tome II Correspondance juridique PLF 2024 -->
 
 <!-- tableau id=p250-t195 pages=250 -->
 | Code des douanes | Dépense fiscale |
@@ -15691,7 +15474,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2024 Correspondance juridique Voies et moyens tome II Annexes 251 -->
 
 <!-- tableau id=p251-t476 pages=251 -->
 | Bulletin Officiel des Finances Publiques | Dépense fiscale |

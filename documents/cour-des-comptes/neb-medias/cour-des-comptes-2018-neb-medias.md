@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 3 -->
 
 ## Médias, Livre et industries culturelles
 
@@ -50,7 +48,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 ###### Graphique n° 1 : Mission Médias, livre et industries culturelles - exécution 2018 (CP, en M €)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -61,7 +58,6 @@ La lisibilité de cet ensemble gagnerait à ce que puisse être exposé dans les
 ###### Par ailleurs, plusieurs sujets méritent une attention particulière : l’AFP, PRESSTALIS et les investissements de la BnF.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 5 -->
 
 # RECOMMANDATIONS
 
@@ -72,7 +68,6 @@ La lisibilité de cet ensemble gagnerait à ce que puisse être exposé dans les
 Projet de recommandation n° 3 (ministère de la culture) : Supprimer les dépenses fiscales prévues par les articles 199 terdecies-0 C et 200 du CGI permettant une réduction d’impôt des particuliers pour souscription au capital des sociétés de presse et une réduction d’impôt des particuliers pour dons effectués en faveur des entreprises de presse (recommandation réitérée).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -91,7 +86,6 @@ Projet de recommandation n° 3 (ministère de la culture) : Supprimer les dépen
 3.1 Les dépenses fiscales ............................................................ 27 3.2 Les opérateurs et les taxes affectées ..................................... 32 3.3 L’évolution de la dépense totale (budgétaire, fiscale, extrabudgétaire) sur moyenne période ................................. 33 3.4 L’analyse de la performance ................................................ 34
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 7 -->
 
 ## Introduction
 
@@ -104,7 +98,6 @@ La mission est composée de deux programmes : n°180 – Presse et médias, n°3
 ###### Depuis 2016, la mission ne comprend aucun crédit budgétaire dévolu au financement de l’audiovisuel public.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 9 -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -132,7 +125,6 @@ En 2015, le rattachement à la mission du Centre national du cinéma et de l’i
 Pour le programme 180, la diminution de crédits (8,6 M€) est notamment la conséquence de la baisse prévue des aides au guichet, de la forte diminution des aides au portage et d’une baisse initiale des crédits de l’AFP de 1 M€. Pour le programme 334, au contraire, la diminution de crédits résulte des transferts opérés vers la mission culture.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 1.1.1 Un périmètre en légère évolution
 
@@ -157,7 +149,6 @@ Depuis 2014, la partie des crédits dédiés au transport postal de la presse (1
 En outre, dans son rapport public 2018, la Cour, dans l’insertion de suivi consacrée aux aides à la presse, a rappelé la nécessité d’une plus grande transparence des transferts financiers opérés au profit du secteur : « Alors qu’il semblerait logique que ceux-ci soient regroupés dans le programme budgétaire n° 180 « Presse et médias », certains, d’importance non négligeable, n’y figurent pas : les aides postales ont été basculées en 2014 dans le programme n° 134 « Développement des entreprises et du tourisme », tandis que les exonérations et exemptions sociales sont identifiées dans l’annexe d’évaluation des moyens du PLF pour les dépenses fiscales ou dans l’annexe V des LFSS pour les exonérations et exemptions sociales. En outre, certaines modalités du dispositif de soutien demeurent opaques, ce qui ne facilite pas l’évaluation globale de la pertinence de l’ensemble. Ainsi, certaines exonérations fiscales ne sont pas chiffrées (contribution économique territoriale des éditeurs, avantages fiscaux dont bénéficient les journalistes, alors même que les exonérations sociales correspondantes sont évaluées à l’annexe V du PLFSS). » À ce titre, la Cour recommande d’inclure dans un seul et même document budgétaire une estimation des transferts réalisés au bénéfice du secteur par l’ensemble des dispositions qui constituent des aides directes ou indirectes à la presse ou au pluralisme.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 11 -->
 
 Le ministère de la culture objecte la nature différente des dépenses en cause. Une solution pourrait être l’adjonction au rapport annuel de performances, pour mémoire, d’un tableau récapitulatif de l’ensemble des dispositifs d’aide à la presse, de quelque mission qu’ils relèvent, quels qu’en soient les gestionnaires ou qu’il s’agisse de dépenses fiscales.
 
@@ -166,7 +157,6 @@ Projet de recommandation n° 1.  Sans attendre le rattachement à la mission Mé
 En ce qui concerne les bibliothèques, la majeure partie des crédits d’intervention de l’État ne relève pas du programme 334 mais du programme 119 Concours financiers aux collectivités territoriales et à leurs groupements, rattaché à la mission Relations avec les collectivités territoriales relevant du ministère de l’intérieur. Il s’agit de la dotation particulière de la dotation générale de décentralisation pour les bibliothèques municipales et départementales de prêt (88,4 M€ en 2018), système de concours incitatif par l'attribution de subventions d'investissement aux collectivités territoriales qui ont décidé de développer et moderniser le réseau des bibliothèques de lecture.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t145 pages=12 -->
 |  |
@@ -186,7 +176,6 @@ D’autre part, en 2018, les abonnements de l’État à l’AFP, regroupés au 
 Pour les aides à la presse, certaines sont octroyées sous enveloppe (aide au portage, aide à la modernisation de la distribution de la presse quotidienne nationale, aides au pluralisme, le fonds de soutien à l'émergence et à l'innovation dans la presse). Certaines aides fonctionnent selon une logique de guichet (exonération de charges patronales pour les vendeurs colporteurs et porteurs de presse et aide à la modernisation sociale de la presse nationale d’information politique et générale). Leur enveloppe est donc prévisionnelle. Elle est évaluée par les organismes bénéficiaires : l’ACOSS et CAPSAG-audiens. Les besoins relatifs aux aides à l’investissement (fonds stratégique pour le développement de la presse,
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 13 -->
 
 ###### aide à la modernisation des diffuseurs de presse) sont évaluées à l’aide des dépenses exécutées l’année précédente.
 
@@ -207,7 +196,6 @@ Enfin, certaines dépenses d’intervention sont contraintes par des facteurs ex
 ###### 1 Le CNL est financé par deux taxes affectées.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 1.1.3 L’articulation AE=CP
 
@@ -228,7 +216,6 @@ Enfin, certaines dépenses d’intervention sont contraintes par des facteurs ex
 -La dotation de l’AFP dont la réserve de précaution risquait d’entraver le versement total ; - La capacité du fonds stratégique pour le développement de la presse à répondre aux demandes s’il était amputé de 9 M€ au profit de PRESSTALIS ; - L’absence de budgétisation de l’aide au quotidien L’Opinion dans le cadre de l’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires ; - La dotation prévue pour la compagnie internationale de radio et de télévision ne permettant plus d’assurer le paiement des salaires de la radio Medi1 ; - La possibilité d’utiliser une nouvelle fois l’aide à la modernisation de la distribution de la presse quotidienne nationale pour prendre en compte une éventuelle défaillance supplémentaire de PRESSTALIS.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 15 -->
 
 ###### Ces cinq points ont été réglés en gestion par la levée de la réserve ou par des mouvements de crédits internes au programme.
 
@@ -266,7 +253,6 @@ Taux d'exécution 99,0% 97,5% 99,4% 99,4% 99,2% 98,4%
 ###### Source : DGMIC
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 1.2.1 La mise en réserve
 
@@ -294,7 +280,6 @@ Sur le programme 334, 0,84 M€ ont été dégelés pour des mesures catégoriel
 En 2017, les reports s’élevaient à 23,4 M€ en AE et 17,8 M€ en CP. (18,9 M€ en AE et 8,9 M€ en CP en 2016). En 2018, ils baissent à 10,4 M€ en AE et 10,8 M€ en CP. Contrairement aux années précédentes, ils sont en nette diminution. Ces reports profitent principalement au programme 180, d’abord au fonds stratégique pour le développement de la presse dont les engagements restent tardifs.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 17 -->
 
 #### 1.2.3 Les opérations de fin de gestion et les décrets d’avance
 
@@ -326,7 +311,6 @@ Outre les annulations de crédits, un certain nombre de mouvements de gestion on
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : de la LFI à l’exécution (CP, en Mds €)
 
@@ -341,7 +325,6 @@ Source : DGMIC
 Source : DGMIC
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 19 -->
 
 ###### Chaque année, l’exécution se rapproche un peu plus du montant voté en LFI. Une dizaine de millions d’euros ont été annulés par la LFR de décembre 2018.
 
@@ -358,7 +341,6 @@ Source : DGMIC
 ###### La mission Médias, livre et industries culturelles ne comporte pas de crédits de titre 2. Un plafond de 3 023 ETPT est affiché par le projet annuel de performance pour 2018 pour les opérateurs relevant du programme (3053 en 2015 pour une exécution à 2975 ETPT ; 3034 en 2016, 3033 en 2017).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’ensemble des opérateurs exécutent quasi intégralement leur plafond à l’exception de la BnF. Le plafond prévu en LFI (2239 ETPT), n’est exécuté qu’à hauteur de 2179 ETPT soit – 60 ETPT, ce qui toutefois marque une amélioration de + 7 ETPT par rapport à 2017 et de 17 par rapport à l’année 2016.
 
@@ -379,7 +361,6 @@ Les dépenses d’intervention de la mission s’élèvent en 2018 à 294,9 M€
 - une assez grande stabilité pour les aides au pluralisme (aide aux publications nationales d’information politique et générale à faibles ressources publicitaires, aide aux quotidiens régionaux, départementaux et locaux à faibles ressources de petites annonces et aide au pluralisme de la presse périodique régionale et locale), conforme à la stabilité dont ces titres ont besoin. Les principales évolutions correspondent aux changements de périmètre signalés supra ainsi qu’à l’éligibilité en 2017 de l’Opinion à l’aide QFRP, dont l’aide de 0,97 M€ en 2018 a été financée par redéploiement après
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 21 -->
 
 ###### dégel, de façon à maintenir stable celles aux trois autres principaux quotidiens concernés (L’Humanité, La Croix, Libération) ;
 
@@ -398,7 +379,6 @@ Les dépenses d’investissement de la mission se concentrent autour de deux op�
 Au titre du 9ème avenant de juillet 2015 à la convention passée avec l’OPPIC en 2006, elle s’établissait à 232,9 M€ : Selon le 10ème avenant, signé en novembre 2017, la prévision du coût total actualisé était de 233,2 M€ (intégrant le coût des études pour la restauration des façades, hors coût de déménagement et de premier équipement). Ce montant faisait l’objet d’un financement interministériel. La participation du ministère de la culture, qui s’élevait à 189,8 M€ au total, était financée sur le programme
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 334 à hauteur de 155,1 M€, et sur le programme 175 (pour la partie monuments historiques) à hauteur de 34,5M€. Un apport de 800 k€ était réalisé par la BnF sur crédits propres issus de mécénat afin de permettre la réalisation des études d’aménagement et de restauration de la salle ovale. Le ministère de l’enseignement supérieur et de la recherche contribuait également pour 42,7 M€, au titre de la tutelle qu’il exerce sur l’ENC et de celle qu’il partage avec le MCC sur l’INHA.
 
@@ -426,7 +406,6 @@ S'agissant du hors mandat, des besoins avaient été identifiés en 2017 pour un
 ###### Outre ces sujets, la Cour avait noté en 2017 la nécessité de prendre en compte des transferts (2,2 M€ dont 1,2 M€ de transfert des collections, des services et des mobiliers zone 2) et des dépenses de premier équipement pour 1,5 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 23 -->
 
 Un deuxième projet d’investissement a commencé : la rénovation de la bibliothèque publique d’information. En 2015, 10 M€ d’AE ont été ouverts. Le financement s’opère par le biais d’une dotation en capital (titre 7). En 2016, 1 M€ a été versé, 1,8 M€ en 2017 et 2,7 M€ en 2018. 2,3 M€ sont prévus pour 2019. Fin 2018, 5,9 M€ restent donc encore à couvrir pour finir un projet dont le coût total est maintenant évalué à 14 M€ dont 2,73 M€ à financer par le CNAC-GP et la BPI.
 
@@ -457,7 +436,6 @@ Les opérateurs relevant de la mission sont de deux types, ceux qui sont financ�
 ###### Parmi les reports prévus pour 2019, 1,3 M€ sont inscrits au programme 334 pour le financement du Centre national de la Musique, non
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 prévu en LFI 2019. Sur le programme 180, les reports habituels (FSDP, FSER) sont en baisse mais la nécessité d’abonder le budget de l’AFP a fait prévoir un report de 4 M€ de CP destinés à couvrir 4 M€ d’AE inscrits en LFI 2019.
 
@@ -480,7 +458,6 @@ Les restes à payer du programme 180 sont liés notamment au rythme de décaisse
 ###### La soutenabilité à court et à moyen terme de la mission n’est pas en cause.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 25 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -499,7 +476,6 @@ En avril 2018, le nouveau PDG de l’Agence a pris ses fonctions. Il a présent�
 ###### Dès 2018, pour l’année 2019, 1,5 M€ ont déjà été versés au titre du maintien de la compensation de la MIG à son niveau de 2018 et 3,87 M€ au titre du plan de transformation.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### 2.1.2 PRESSTALIS
 
@@ -516,7 +492,6 @@ Compte tenu de la situation financière dégradée de l’entreprise, le CBCM s�
 La Bibliothèque nationale est engagée dans la restauration du quadrilatère Richelieu. Une partie du financement de cette opération reste à trouver. En 2019, une partie de la subvention d’investissement de l’établissement devrait être mobilisée pour ce projet. Compte tenu des besoins d’investissement que nécessitera le site de Tolbiac dans les années à venir, cette solution ne peut être que provisoire.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 27 -->
 
 # 3 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -529,7 +504,6 @@ Dans sa réponse aux observations provisoires la direction du budget observe d�
 ###### Graphique n° 6 : Dépenses fiscales et budgétaires de la mission (Md€)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : Dépenses budgétaires et fiscales par programme (Mds €)
 
@@ -544,7 +518,6 @@ En outre, l’inspection générale des finances (IGF) et l’inspection génér
 Sept dépenses fiscales relèvent du programme 180 – Presse pour un montant d’environ 185 M€, dont l’essentiel revient au taux de TVA de 2,1 % (180 M€) et à l’exonération de cotisation foncière pour les diffuseurs de presse (4 M€), seules dépenses dont l’utilité est apparente :
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 29 -->
 
 ###### − le taux de TVA de 2,10 % applicable aux publications de presse2
 
@@ -569,7 +542,6 @@ la publicité diffusée par les chaînes de télévision, pour les éditeurs de 
 2 1,05 % dans les départements de la Guadeloupe, de la Martinique et de la Réunion, la TVA n’existant pas en Guyane. 3 Nouvelle estimation de la direction de la législation fiscale. 4 Sur ce point, la négociation européenne s’est close à la satisfaction de la France qui défendait cette extension en raison du principe de neutralité et support numérique et papier.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 -la réduction d’impôt des particuliers pour souscription au capital des sociétés de presse (199 terdecies-0 C du CGI) a été introduite par la loi n° 2015-433 du 17 avril 2015 portant diverses dispositions tendant à la modernisation du secteur de la presse. Cette disposition est évaluée à moins de 0,5 M€ ;
 
@@ -582,7 +554,6 @@ Projet de recommandation n° 3.  Supprimer les dépenses fiscales prévues par l
 En outre, d’autres mécanismes d’aides indirectes complètent le dispositif de soutien à la presse. Sur le plan fiscal, on peut évoquer l’exonération de contribution économique territoriale pour les entreprises de presse (article 1458 du CGI) ou l’allocation forfaitaire pour frais d’emploi des journalistes5. Là encore, la lisibilité d’un dispositif marqué par un tel foisonnement des aides est discutable et ne facilite pas l’appréciation de l’ensemble des aides à la presse par le contribuable et par 5 Il s’agit davantage d’une modalité de calcul de l’impôt que d’une dépense fiscale. La loi de finances pour 2019 a fixé le montant de cette allocation à 7 650 € et l’a réservée aux personnes dont le revenu n’excède pas 93 510 € par an, soit 6 000 € nets par mois.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 31 -->
 
 la représentation nationale à un moment pourtant crucial pour l’avenir économique du secteur, où les parlementaires et l’exécutif devraient pouvoir disposer d’une vision complète de l’action de l’État dans ce domaine.
 
@@ -599,7 +570,6 @@ Cinq dépenses fiscales sont rattachées au programme 334 pour un montant estim�
 -le crédit d'impôt pour dépenses de production d'œuvres cinématographiques et audiovisuelles engagées par des entreprises de production exécutives. Évalué à 19 M€ en 2016, il est estimé à 41 M€ en 2017 et à 67 M€ en 2018, du fait de diverses modifications des conditions d’ouverture.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Si les dépenses fiscales du programme 334 apparaissaient stables, la révision d’un certain nombre de dispositifs de soutien à la production cinématographiques les fait augmenter de plus de 140 M€ en 2017 et de près de 100 M€ supplémentaires (chiffres CNC) en 2018, alors que la NEB 2016 évaluait prudemment cette croissance à 100 M€. La Cour s’interroge à nouveau sur la nécessité de cette extension du périmètre de dépenses fiscales déjà abondantes.
 
@@ -616,7 +586,6 @@ Comme les années précédentes, la Cour appelle à plus de vigilance sur la hau
 ###### 6 En juillet 2018, un rapport d’information de la commission des finances (rapporteur général : Joël Giraud) sur l’application des mesures fiscales a également relevé la croissance de ces dépenses fiscales.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 33 -->
 
 <!-- tableau id=p033-t210 pages=33 -->
 - **Titre** : Tableau n° 6 : Recettes fiscales du CNC (M€)
@@ -647,7 +616,6 @@ Si l’on s’attache aux crédits budgétaires, on constate qu’en 2006, ils s
 ###### À l’inverse, les dépenses fiscales connaissent une augmentation rapide due à l’extension des dispositifs de soutien à la production cinématographique et audiovisuelle (cf. supra)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Enfin, les taxes affectées au CNC, rattachées à la mission depuis deux exercices restent globalement stables.
 
@@ -656,7 +624,6 @@ Si l’on s’attache aux crédits budgétaires, on constate qu’en 2006, ils s
 Comme les années précédentes, la démarche de performance n’appelle pas de remarques particulières. Les indicateurs sont peu nombreux et rendent compte des principaux objectifs de politique publique de la mission.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 35 -->
 
 # 4 Suivi des recommandations formulées au titre de l’année 2017
 
@@ -669,7 +636,6 @@ Recommandation 2 : Inclure dans un seul et même document budgétaire une estima
 Recommandation 4 : Supprimer les dépenses fiscales prévues par les articles 199 terdecies-0 C et 200 du CGI permettant une réduction d’impôt des particuliers pour dons effectués en faveur des entreprises de presse. Refus de mise en œuvre.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 37 -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

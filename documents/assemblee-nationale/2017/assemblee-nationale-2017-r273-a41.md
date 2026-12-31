@@ -54,7 +54,6 @@ Députée
 ____
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages PRINCIPAUX CONSTATS DE LA RAPPORTEURE SPÉCIALE .............. — p. 7
@@ -79,7 +78,6 @@ ____
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 # SECONDE PARTIE : OBSERVATIONS DE LA RAPPORTEURE
 
@@ -112,7 +110,6 @@ ____
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
 - FOCUS N° 3 : LA PROTECTION JURIDIQUE DES MAJEURS ................ — p. 45
@@ -132,7 +129,6 @@ ____
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # PRINCIPAUX CONSTATS DE LA RAPPORTEURE SPÉCIALE
 
@@ -151,7 +147,6 @@ Depuis la loi de finances pour 2016, l’État prend intégralement en charge le
 La Rapporteure spéciale souligne l’importance de la baisse des effectifs du ministère des solidarités et de la santé (– 258 ETP) et s’interroge quant aux modalités de mise en œuvre de cette réduction de moyens.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 # DONNÉES CLÉS
 
@@ -202,7 +197,6 @@ Dépenses d'intervention
 Commission des finances, d’après les documents budgétaires.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 CRÉDITS RELATIFS À L’ALLOCATION AUX ADULTES HANDICAPÉS
 
@@ -273,7 +267,6 @@ Source : commission des finances, d’après les données publiées sur data.caf
 [^690]: 690 419
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 # PREMIÈRE PARTIE : ANALYSE DE LA DÉPENSE
 
@@ -292,7 +285,6 @@ Le programme Inclusion sociale et protection des personnes soutient des actions 
 (1)  Dans le cadre du pacte de responsabilité et de solidarité entre l’Etat et la sécurité sociale, les dotations de fonctionnement des établissements et services d’aides par le travail (ESAT) et des maisons départementales des personnes handicapées ont été transférées à la sécurité sociale (près de 2 milliards d’euros).
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 <!-- tableau id=p012-t093 pages=12 -->
 - **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 304
@@ -325,7 +317,6 @@ Le projet de loi de finances rattache également à cette action le fonds d’ap
 (1) Article 89 de la loi n° 2016-1917 du 29 décembre 2016 de finances initiale pour 2017.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 Destiné à renforcer les moyens des départements en vulnérabilité financière, ce fonds bénéficie de 50 millions d’euros sur dotation budgétaire de l’État. En 2017, 90 départements ont signé une convention d’appui aux politiques d’insertion, leur permettant d’accéder à ces fonds.
 
@@ -346,7 +337,6 @@ Le montant total des crédits inscrits s’élève à 647,22 millions d’euros 
 # La dotation de l’action 17 Protection et accompagnement des enfants, des jeunes et des familles vulnérables augmente considérablement dans le projet de loi de finances pour 2018 (+ 348 %).
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Cette augmentation témoigne d’une plus importante participation de l’État dans la prise en charge, par les départements, des mineurs étrangers isolés. En 2010, environ 4 000 mineurs étaient pris en charge par les conseils départementaux. Le flux d’arrivée atteignait 13 000 en décembre 2016 et est estimé à 25 000 pour 2017. L’accueil, la mise à l’abri et la prise en charge des mineurs non accompagnés relève du droit commun de la protection de l’enfance, et donc des conseils départementaux. Cependant, l’État rembourse aux départements, via le Fonds national de financement de la protection de l’enfance (FNFPE), la phase de mise à l’abri des personnes présentées comme mineures sur la base de l’obligation légale de cinq jours (250 euros par jour et par jeune). Exceptionnellement, l’enveloppe du projet de loi de finances pour 2018, portée à 132 millions d’euros – contre 16,5 millions d’euros l’année dernière –, finance également une partie des surcoûts de dépenses d’aide sociale à l’enfance relatives aux mineurs non accompagnés, après décision du juge.
 
@@ -357,7 +347,6 @@ Votre Rapporteure spéciale salue l’effort budgétaire consenti par l’État 
 (1) Suite à un référé, l’ordonnance du 8 juin 2017 du tribunal administratif de Lille a enjoint au préfet du Nord de proposer une solution de prise en charge (logement, alimentation, hygiène) de mineurs non accompagnés. Il a en effet été considéré que le département n’était plus en mesure d’assurer matériellement la prise en charge des mineurs requérants et qu’il appartient dès lors au préfet, dans le cadre de ses pouvoirs de police, de prendre les mesures nécessaires pour assurer cette prise en charge.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 La progression de l’aide aux départements contraint les autres dotations de l’action 17, notamment les subventions aux points accueil-écoute jeunes (– 7,4 % par rapport à la prévision pour 2017) et aux associations (– 18,7 %).
 
@@ -378,7 +367,6 @@ La direction générale de la cohésion sociale a pour charge d’administrer le
 (1) Selon les règles du FEAD, les pays de l’Union européenne doivent cofinancer 15 % du coût de leur programme national.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 l’ensemble des diplômes dans le système LMD (licence-master-doctorat) et à valoriser et harmoniser les modalités de formation. Le projet de loi de finances prévoit, à l’action 15 de ce programme, 6,14 millions d’euros pour renforcer la certification et la validation des acquis de l’expérience des travailleurs sociaux, soit 1,5 million d’euros de moins que l’exécution en 2016.
 
@@ -410,7 +398,6 @@ La politique mise en œuvre dans le champ du handicap est loin de se résumer au
 (1)  L’intitulé du programme peut être trompeur. Il comprend très peu de crédits spécifiquement relatifs aux personnes âgées dépendantes. Les établissements et services médico-sociaux sont financés sur les crédits de l’objectif national de dépenses d’assurance maladie (ONDAM), abondés par la Caisse nationale de solidarité pour l’autonomie (CNSA). Les dépenses publiques sont donc retracées dans le projet de loi de financement de la sécurité sociale. (2)  http://www.securite-sociale.fr/IMG/pdf/pqe_cnsa_0410.pdf - page 35.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 \1.  9,7 milliards d’euros pour l’AAH
 
@@ -425,7 +412,6 @@ Toujours sur l’action 12, le programme Handicap et dépendance comprend une pr
 On compte actuellement 119 302 places en ESAT. Depuis 2017, le financement des dotations de fonctionnement ESAT, auparavant compris sur ce programme, a été transféré à l’assurance maladie, ainsi que les moyens de fonctionnement des maisons départementales des personnes handicapées à la Caisse nationale de solidarité pour l’autonomie (CNSA). Ces transferts représentent un montant de près de 2 milliards d’euros. Les aides directes à l’emploi des travailleurs handicapés (aide au poste au sein des structures d’insertion par l’activité économique et des entreprises adaptées) sont financées sur la mission Travail et emploi.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Sur l’action 13 Pilotage du programme et animation des politiques inclusives, comme dans la loi de finances initiale pour 2017, 5 millions d’euros visent à financer l’accompagnement dans l’emploi des personnes en situation de handicap, prévu par l’article L. 243-1 du code de l’action sociale et des familles (1). En effet, que les personnes travaillent en milieu ordinaire ou protégé, elles peuvent avoir besoin d’un accompagnement spécifique, médico-social ou du service public de l’emploi, pour s’insérer durablement dans le marché du travail. Ce dispositif de soutien est mis en œuvre sur décision de la commission des droits et de l’autonomie des personnes handicapées (CDAPH).
 
@@ -444,7 +430,6 @@ Afin d’étudier le champ et l’efficience de ces dépenses fiscales, la missi
 (1)  Article 52 de la loi  n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 C.  PROGRAMME 137 : LE MAINTIEN DES CRÉDITS POUR L’ÉGALITÉ
 
@@ -484,7 +469,6 @@ Néanmoins, malgré cette avancée, votre Rapporteure constate qu’il reste bea
 (1) Au 29 octobre 2018, 226 femmes siègent à l’Assemblée nationale, alors qu’elles n’étaient que 151 lors de la législature précédente.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Les moyens consacrés à la politique d’égalité entre les femmes et les hommes sur le programme 137 sont maintenus pour 2018 au niveau de ceux prévus en loi de finances initiale pour 2017. Par ailleurs, la secrétaire d’État en charge de cette politique a annoncé que ces crédits seraient sanctuarisés sur la durée du quinquennat. Néanmoins, certaines dotations, auparavant financées sur d’autres programmes, sont désormais portées par celui-ci.
 
@@ -517,7 +501,6 @@ Les dotations des actions 11 et 12 du programme 137 sont essentiellement destin�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 <!-- tableau id=p021-t068 pages=21 -->
 | Action 12 : Promotion des droits, prévention et lutte contre les violences sexistes | Action 12 : Promotion des droits, prévention et lutte contre les violences sexistes | Action 12 : Promotion des droits, prévention et lutte contre les violences sexistes |
@@ -551,7 +534,6 @@ L’effort financier de l’État est plus conséquent en matière de promotion 
 Plusieurs dispositifs sont financés au titre du cinquième plan interministériel de prévention et de lutte contre les violences faites aux femmes : l’accueil de jour des femmes victimes de violence (3,6 millions d’euros), des lieux d’écoute, d’accueil et d’orientation (1 million d’euros) et des référents départementaux pour les femmes victimes de violence au sein du couple
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 (2,1 millions d’euros). Le dispositif du numéro d’accueil 39 19 Violences femmes info devrait bénéficier d’un soutien de 1,5 million d’euros.
 
@@ -568,7 +550,6 @@ Il faut cependant prendre en compte l’exécution de l’année en cours. En ef
 (1)  Loi n° 2016-444 du 13 avril 2016 visant à renforcer la lutte contre le système prostitutionnel et à accompagner les personnes prostituées. (2) D’après le secrétariat d’État à l’égalité entre les femmes et les hommes, l’essentiel des subventions aux associations ont été maintenues en 2017 mais leur traitement a été retardé en raison des arbitrages budgétaires et/ ou de l’incomplétude des dossiers.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 parcours de sortie de la prostitution d’ici la fin de l’année » alors que les prévisions de dépenses prévoyaient de financer près de 400 aides. La dotation est donc revue à la baisse dans le projet de loi de finances pour 2018 (2,4 millions d’euros) par rapport aux prévisions pour 2017.
 
@@ -591,7 +572,6 @@ La création du secrétariat général interministériel, regroupant 1 000 agent
 (1) D’après  le rapport d’information n° 3334 de M. Guy Geoffroy, député,  en conclusion des travaux de la mission d’information sur la prostitution en France, avril 2011.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 programme, que la Rapporteure spéciale a rencontrée, les synergies ont permis de réduire les effectifs de 12 % en quatre ans. Sur la période 2014-2017, les directions ont contribué à un effort de – 3 % par an de dépenses de fonctionnement dans la mesure où le périmètre du secrétariat général s’est élargi.
 
@@ -625,7 +605,6 @@ Désormais, hors subventions aux agences régionales de santé (595 millions d�
 L’augmentation des crédits de la mission pour 2018 résulte d’une mesure de périmètre : un transfert de 24,7 millions d’euros en AE et de 36,8 millions d’euros en CP provient du programme 155 Conception, gestion et évaluation des politiques de l’emploi et du travail, regroupant les dépenses de fonctionnement courant, bureautique, informatique et projets de maintenance du ministère chargé du travail. Chaque année depuis 2014, le ministère du budget autorise un transfert en gestion du programme 155 à destination du programme 124 pour permettre cette mutualisation. Ainsi, les dépenses budgétées sur le programme 155 en loi de finances initiale sont traduites en exécution sur le programme 124 en loi de règlement. Compte tenu de ces difficultés de gestion, il a été décidé de pérenniser cette pratique par un transfert en base dès le projet de loi de finances.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 « Le contexte renforcé de maîtrise de la dépense et des effectifs publics », tel que présenté par le projet annuel de performances pèse tout particulièrement sur les ministères sociaux, considérés comme non prioritaires. Le schéma d’emploi (– 258 ETP correspondant au solde des entrées et des sorties) est plus exigeant que les années précédentes (– 2,5 %). Au cours des dernières années, la trajectoire moyenne s’établissait plutôt à – 1,5 %.
 
@@ -659,7 +638,6 @@ En exécution 2017, les ARS se sont vues notifier une annulation de 39 millions 
 (ETPT), ce qui correspond aux plafonds d’effectifs physiques, et le schéma d’emplois en équivalent temps plein (ETP). (2)  Au 1er janvier 2016, les ARS sont passées de 26 à 17 du fait de la nouvelle organisation territoriale.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 <!-- tableau id=p026-t096 pages=26 -->
 - **Titre** : RECETTES DE FONCTIONNEMENT DES ARS
@@ -680,7 +658,6 @@ Les ARS bénéficient de quelques crédits d’intervention, notamment de la CNS
 Le schéma d’emplois s’établit à – 2,5 % sur les ARS également, diminution à laquelle s’ajoute une « correction technique » en raison de la non-saturation du plafond d’emploi. En effet, les ARS n’ont pas réussi à recruter jusqu’au plafond d’emplois qui leur était ouvert. Sur ce motif, il a été jugé qu’il s’agissait d’une vacance structurelle. Or, d’après les informations transmises à votre Rapporteure spéciale, cette « vacance structurelle sous plafond » est en réalité une impossibilité de recrutement dans la mesure où les ARS n’ont pas la masse salariale correspondant à ces emplois. Aussi, la réduction prévue du schéma d’emploi (– 215 ETPT) entraîne également une réduction de la masse salariale alors même que les ARS ne bénéficiaient pas de la masse salariale correspondant à ces emplois.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 # SECONDE PARTIE : OBSERVATIONS DE LA RAPPORTEURE SPÉCIALE
 
@@ -695,7 +672,6 @@ Deux ans après son entrée en vigueur, la prime d’activité est versée, en m
 (1)  D’après la note de conjoncture de la CNAF, juin 2017.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 I.  LA FORTE AUGMENTATION DES DÉPENSES DE PRIME D’ACTIVITÉ
 
@@ -720,7 +696,6 @@ Contrairement au RSA, la prime d’activité est ouverte aux jeunes actifs dès 
 (1) Rapport au Premier ministre, juillet 2013.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 BÉNÉFICIAIRES DE LA PRIME D’ACTIVITÉ PAR ÂGE
 
@@ -741,7 +716,6 @@ Source : commission des finances, d’après les données publiées sur data.caf
 D’après les réponses au questionnaire de votre Rapporteure spéciale, « les premières analyses des profils des foyers bénéficiaires de la prime d’activité révèlent que deux tiers se trouvent dans les trois premiers déciles de niveau de vie et ont donc un niveau de vie inférieur à celui de 70 % de la population générale. La prime d’activité apparaît donc moins concentrée sur les bas revenus que le RSA activité, mais l’est davantage que la prime pour l’emploi. »
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 Dans le débat parlementaire lors de la création de la prime d’activité, certains ont fait part de leur crainte sur d’éventuels perdants à la réforme. Finalement, ce ne sont que des « perdants statistiques », des personnes qui auraient pu bénéficier de la prime pour l’emploi et qui ne sont plus éligibles à la prime d’activité comme des nouveaux entrants sur le marché du travail en fin d’année ou des couples qui ne font pas de déclaration conjointe de revenus (1) .
 
@@ -768,7 +742,6 @@ Cet écart important entre la prévision et l’exécution est lié :
 (1)  L’ouverture large de la prime pour l’emploi avait en effet conduit à un saupoudrage réduisant son efficacité. Une personne aux revenus modestes vivant en couple avec une personne aisée mais relevant d’un foyer fiscal distinct pouvait ainsi bénéficier de la prime pour l’emploi.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 - … se poursuit en 2017
 
@@ -793,7 +766,6 @@ La dernière note de conjoncture de la CNAF (2) estime qu’en mars 2017, la pri
 (1)  Avis n° HCFP-2017-4 relatif aux projets de lois de finances et de financement de la sécurité sociale pour l’année 2018 – p. 11 (2) Conjoncture prime d’activité, juin 2017.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 Des incertitudes pèsent sur l’évolution du dispositif, ne sachant pas s’il a touché tous ses bénéficiaires potentiels, ni si la dynamique de dépense va se poursuivre. Le bureau « Solidarité » de la direction du budget considère que plusieurs exercices sont nécessaires pour connaître la dynamique de la dépense et qu’il ne dispose pas encore de suffisamment de recul pour chiffrer plus précisément cette dotation.
 
@@ -820,7 +792,6 @@ Les ressources d’activité n’étant prises en compte qu’à hauteur de 62 %
 Une bonification individuelle peut être ajoutée à la prime pour chaque personne en activité dans le foyer dont les revenus dépassent 0,5 SMIC. Cette bonification atteint son niveau maximal de 67 euros à partir de 0,8 SMIC et s’y maintient jusqu’à 1,2 SMIC – puis décroît.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 \1.  L’alignement du montant forfaitaire sur celui du RSA en 2018
 
@@ -841,7 +812,6 @@ Afin d’inciter à l’activité des membres du foyer, la prime d’activité c
 (1)  Décret n° 2017-740 du 4 mai 2017 portant revalorisation du montant forfaitaire de la prime d’activité.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 B.  DES MESURES D’ÉCONOMIE
 
@@ -864,7 +834,6 @@ Le Gouvernement prévoit de baisser de 62 à 61 % la pente de la prime d’activ
 (1)  Article 99 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 L’augmentation prévue du montant forfaitaire devrait coûter 900 millions en année pleine. Cette modification du calcul permet de contenir la dépense, à hauteur de 290 millions d’euros par an – dont 70 millions pour sa mise en œuvre sur le dernier trimestre 2018.
 
@@ -873,7 +842,6 @@ La direction du budget confirme que la baisse de la pente devrait être concomit
 Enfin, votre Rapporteure spéciale tient à rappeler que l’article 61 de la loi n° 2015-994 du 17 août 2015 relative au dialogue social et à l’emploi prévoit une évaluation du dispositif destinée au Parlement dix-huit mois après l’entrée en vigueur de la loi, soit en août 2017. À l’heure où ces lignes sont écrites, ce rapport n’a pas été transmis.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 # FOCUS N° 2 : LE SOUTIEN FINANCIER AUX ADULTES HANDICAPÉS
 
@@ -898,7 +866,6 @@ L’AAH est versée aux personnes résidant en France de manière permanente, qu
 handicapé (AEEH) jusqu’à ce que l’enfant atteigne 20 ans.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 I.  LE BUDGET 2018 MET FIN À LA SOUS-BUDGÉTISATION RÉCURRENTE
 
@@ -942,7 +909,6 @@ Le montant de l’AAH a considérablement augmenté suite au plan de revalorisat
 pour 2016. L’AAH est désormais revalorisée au 1er avril (et non au 1er septembre) en fonction d’un coefficient égal à l’évolution moyenne annuelle des prix à la consommation hors tabac calculée sur les 12 derniers indices mensuels. Dans le contexte de faible inflation actuel, cette mesure conduit à limiter sensiblement le montant de la revalorisation.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 l’allocation à taux plein est ainsi passé de 727,61 euros mensuels en 2011 à 810,89 euros mensuels en 2017.
 
@@ -967,7 +933,6 @@ CRÉDITS RELATIFS À L’ALLOCATION AUX ADULTES HANDICAPÉS
 Source : Commission des finances, d’après les documents budgétaires.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 L’année 2017 ne devrait pas faire exception à la règle. La loi de finances initiale prévoit une dotation de 9 052 millions d’euros, soit le niveau observé pour l’exécution 2016. Compte tenu de la dynamique du nombre de bénéficiaires et de la revalorisation annuelle, un nouveau dépassement est inévitable. Le secrétariat d’État chargé des personnes handicapées évalue la sous-budgétisation à 350 millions d’euros pour 2017 d’après les estimations de la CNAF.
 
@@ -994,7 +959,6 @@ Le Président de la République s’est engagé à augmenter le taux plein de l�
 - la suppression de la possibilité de cumul de l’allocation de solidarité spécifique (ASS) et de l’AAH, en retenant une primauté au droit à l’AAH (environ 35 000 personnes bénéficient de ce cumul et peuvent continuer d’en bénéficier pendant dix ans). (2) Avis n° HCFP-2017-4 précité.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 - une seconde revalorisation sera mise en œuvre pour porter le montant mensuel dans le cas d’une allocation à taux plein à 900 euros fin 2019.
 
@@ -1027,7 +991,6 @@ Le Gouvernement entend cependant modifier ces modalités. Selon le projet annuel
 (1) Article D. 821-2 du code de la sécurité sociale.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 D’après les informations transmises à votre Rapporteure spéciale, le Gouvernement entend abaisser ce plafond à 190 % du taux plein de l’AAH en novembre 2018 et à 180 % en novembre 2019. Cette mesure concernerait 20 % des allocataires de l’AAH.
 
@@ -1055,7 +1018,6 @@ Si votre Rapporteure spéciale comprend la logique de rapprochement des modalit�
 (1)  Rappelons que les revenus pris en compte pour le calcul de l’AAH font l’objet de plusieurs abattements spécifiques pour un couple : les revenus du bénéficiaire sont abattus de 80 % pour la part de revenus inférieure ou égale à 30 % du SMIC et de 40 % pour la part de revenus supérieure à 30 % du SMIC. Les revenus du conjoint sont abattus de 20 % en plus de l’abattement général de 10 %.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 À défaut, elle craint que cette mesure nuise à la lisibilité de l’action du Gouvernement en faveur des personnes en situation de handicap, alors qu’est mise en œuvre une revalorisation exceptionnelle de l’allocation.
 
@@ -1074,7 +1036,6 @@ Le projet annuel de performances annonce que « dans une perspective de rational
 Ces deux prestations étant prévues par la loi (articles L. 821-1-1 et L. 821-1-2 du code de la sécurité sociale), ce débat sera porté devant le Parlement, lors de l’examen du projet de loi de finances pour 2019. Votre Rapporteure spéciale tient cependant à ce que cette simplification n’implique pas de perte de droits pour les allocataires.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 # FOCUS N° 3 : LA PROTECTION JURIDIQUE DES MAJEURS
 
@@ -1095,7 +1056,6 @@ Le régime de protection juridique des majeurs concernerait aujourd’hui enviro
 (1)  Loi n°2007-308 du 5 mars 2007 portant réforme de la protection juridique des majeurs. (2)  Étude relative à la population des majeurs protégés : profils, parcours et évolutions – ANCREAI, mai 2017 (commandée par la DGCS).
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 Le ministère de la justice établit chaque année un bilan statistique à partir des données transmises par les tribunaux d’instance, mais ces données sont insuffisantes pour permettre une analyse fine de cette population.
 
@@ -1114,7 +1074,6 @@ Par conséquent, la protection juridique des majeurs n’est pas structurée com
 (1)  Rapport de la Cour des Comptes sur la situation des majeurs protégés, septembre 2016.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Le rapport de l’Association nationale des centres régionaux d’études, d’actions et d’informations en faveur des personnes en situation de vulnérabilité (ANCREAI) suggère également de développer des référents au sein des MDPH, des CPAM, des CAF et des caisses de retraite pour faciliter les démarches administratives pour les situations les plus complexes, et de mieux informer les institutions bancaires sur les mesures de protection juridique.
 
@@ -1137,7 +1096,6 @@ Les mesures de protection juridique se répartissent entre curatelle renforcée 
 La principale activité du mandataire consiste à gérer les ressources et les dépenses du majeur. Mais, les mandataires accompagnent également les majeurs dans le logement (recherche, obtention des aides, prévenir les risques d’expulsion) et dans les actes de la vie quotidienne (mise en place d’aides humaines régulières). Les mandataires occupent une place centrale dans la coordination des autres aides mises en place autour du majeur protégé.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 La loi de 2007 et les décrets qui ont suivi, imposent des conditions d’âge (21 ans), de diplôme (le certificat national de compétences) et des obligations de formation pour exercer les fonctions de mandataire. Cependant, un cadre déontologique commun à tous les mandataires fait défaut, ainsi qu’un référentiel national de déontologie fixant les bonnes pratiques en matière d’exercice des mesures de protection. Une sensibilisation du juge des tutelles – qui désigne le mandataire lors du prononcé de la mesure de protection – et du Procureur de la République – qui donne son avis sur les listes de mandataires agréés par les directions départementales de la cohésion sociale – serait également bénéfique.
 
@@ -1158,7 +1116,6 @@ Cette dotation permet de financer les mesures de protection. La détermination d
 (1)  Les modalités de calcul de ce salaire sont définies par la convention collective du 15 mars 1966. Cette convention  collective n’aurait pas vocation à s’appliquer longtemps, on passe à une convention de branche.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 des services mandataires par le total de points. Le nombre de points correspond à la charge de travail des services mandataires.
 
@@ -1202,7 +1159,6 @@ Le financement du dispositif professionnel des majeurs protégés est assuré en
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Le Gouvernement envisage de modifier ce barème de prise en charge en 2018, en augmentant les contributions des majeurs protégés.
 
@@ -1225,7 +1181,6 @@ La loi de 2007 a renforcé le principe de priorité familiale dans la désignati
 Le rapport de l’ANCREAI précité souligne que plusieurs familles regrettent « le manque d’information sur l’engagement que constitue l’exercice de la mesure et l’ensemble de ses obligations » et « la crainte de ne pas avoir fait les choses dans les règles et d’être mis en difficulté lorsqu’elles devront rendre des comptes au juge des tutelles » (1) . Cette étude note également que les familles ont trop peu connaissance des mesures de protection juridique, si bien qu’elles sont parfois mises en place tardivement, avec pour conséquences une complexification des situations et parfois une dégradation des relations familiales.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 ÉVOLUTION DE LA PART DES FAMILLES DANS LE FLUX ANNUEL DES MESURES NOUVELLES
 
@@ -1240,7 +1195,6 @@ Des expériences locales concluantes montrent pourtant qu’un soutien actif aux
 (1) Étude de l’ANCREAI – p. 68.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 questionnaire de votre Rapporteure spéciale, un groupe de travail a été mis en place au sein de la DGCS en début d’année 2017 avec pour missions d’identifier les besoins des familles non couverts, de cibler les territoires non pourvus ou prioritaires, de repérer les bonnes pratiques et d’envisager leur publicité.
 
@@ -1251,7 +1205,6 @@ Par conséquent, votre Rapporteure spéciale souhaiterait que des crédits pére
 (1)  Rapport de l’IGAS, Financement par les organismes de sécurité sociale des mandataires judiciaires à la protection des majeurs, juillet 2014.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 # ARTICLE RATTACHÉ
 
@@ -1282,7 +1235,6 @@ L’article L. 842-3 du même code fixe le champ des allocations perçues entran
 L’article 99 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels a inséré un nouvel article L. 842-8 dans le code de la sécurité sociale. Afin de soutenir le revenu des personnes handicapées, notamment lorsqu’elles sont engagées dans un parcours professionnel, l’accès à la prime d’activité des travailleurs handicapés ou invalides a été facilité par l’adoption de mesures spécifiques.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Les allocations qu’ils perçoivent (AAH, pensions d’invalidité, rentes accident du travail et maladie professionnelle) sont assimilées, de façon dérogatoire, à des revenus d’activité, dès que le salaire du travailleur atteint 0,25 SMIC net (ou 29 fois le SMIC horaire). Cette mesure est applicable depuis le 1er juillet 2016 et de manière rétroactive pour les travailleurs bénéficiant de l’AAH, et à compter du 1er octobre 2016 pour les pensionnés d’invalidité et bénéficiaires de rentes accident du travail et maladie professionnelle.
 
@@ -1303,7 +1255,6 @@ L’article maintient en revanche la prise en compte de l’allocation aux adult
 Cette mesure entrerait en vigueur à compter du 1er janvier 2018, conformément au IV de l’article 63.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 # Le Gouvernement évalue à 20 millions d’euros l’économie de dépense engendrée par ce nouveau mode de calcul.
 
@@ -1324,7 +1275,6 @@ Contrairement aux pensions d’invalidité et rentes AT-MP, l’allocation aux a
 Aussi, votre Rapporteure spéciale est favorable à l’adoption de cet article.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -1337,7 +1287,6 @@ Article 63 : Évolution de la prime d’activité Suivant l’avis favorable de 
 (1)  http://www.assemblee-nationale.fr/15/budget/plf2018/commissions_elargies/
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 # PERSONNES AUDITIONNÉES PAR LA RAPPORTEURE SPÉCIALE
 
@@ -1358,7 +1307,6 @@ Caisse nationale des allocations familiales (CNAF) : M. Daniel Lenoir, directeur
 Assemblée des départements de France (ADF) : M. Frédéric Bierry, président du Conseil départemental du Bas-Rhin, M. Jean-Michel Rapinat, directeur délégué politiques sociales, M. Édouard Guillot, conseiller finances, M. Jonathan Bisot-Lefebvre, directeur des finances et de la commande publique, M. Amaury Duquesne, conseiller du groupe de droits, du centre et des indépendants (DCI), Mme Ann-Gaëlle Werner-Bernard, conseiller relations avec le Parlement
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Union nationale des associations familiales (UNAF) : Mme Marie-Andrée Blanc, présidente, Mme Guillemette Leneveu, directrice générale, Mme Agnès Brousse, coordinatrice du pôle évaluation et développement des activités, protection et droits des personnes, Mme Claire Ménard, chargée des relations parlementaires
 

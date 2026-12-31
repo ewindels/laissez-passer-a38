@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sécurités
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -123,7 +120,6 @@ Assurer la sécurité des Français, sur l’ensemble du territoire, signifie or
 La lutte contre l’insécurité routière et la réduction du nombre de personnes tuées ou blessées sur les routes de France est une priorité nationale qui répond à des enjeux humains, sociétaux et économiques. Elle s'appuie sur les orientations du comité interministériel de la sécurité routière (CISR) qui visent trois déterminants fondamentaux de l’insécurité routière : le conducteur, la route et le véhicule. Elle sera intensifiée en 2015 pour parvenir à moins de 2 000 morts sur les routes à la fin de la décennie. La réalisation de cet objectif imposera la poursuite de la répression des comportements dangereux (excès de vitesse, alcoolémie, consommation de stupéfiants, utilisation du téléphone portable, non port de la ceinture de sécurité) et des interventions particulièrement ciblées sur la prévention et la sécurité routières.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Sécurités 9 -->
 
 La politique de prévention éducative et de formation, notamment auprès des jeunes, sera accentuée en 2015 dans le cadre de la réforme du permis de conduire, élément essentiel pour l'insertion sociale et professionnelle, et par des actions de sensibilisation menées en liaison avec les partenaires institutionnels et associatifs. Les campagnes de communication et d’information à destination du grand public seront pérennisées. En vue de réduire les délais d’obtention du permis de conduire et donc son coût pour les candidats, les examens théoriques et les examens du groupe lourd seront confiés, dans un premier temps à des réservistes de la gendarmerie et de la police nationales, puis à des partenaires agréés, afin de permettre aux inspecteurs du permis de conduire et de la sécurité routière de se recentrer sur les examens de conduite.
 
@@ -136,7 +132,6 @@ Les moyens nationaux de la sécurité civile rassemblent les moyens d’interven
 La réforme du renseignement sera pleinement effective en 2015 après la création de la direction générale de la sécurité intérieure (DGSI) et du service central du renseignement territorial (SCRT) en mai 2014. Le développement de l'échange d'informations opérationnelles entre les structures nationales de renseignement sera accru. Le plan ministériel de modernisation technologique de la police, de la gendarmerie et de la sécurité civile (108 M€ sur trois ans) débutera en 2015 avec le déploiement d'actions essentielles pour la modernisation des systèmes d'information et de communication des forces du ministère. Les laboratoires de l'Institut de recherche criminelle de la gendarmerie (IRCGN) achèveront leur regroupement sur un nouveau site, après une réorganisation qui permettra à la gendarmerie de disposer, au sein de son pôle judiciaire (PJGN), d’une entité de criminalistique moderne et d’un organisme recentré sur le renseignement criminel. La police nationale poursuivra la rénovation et le resserrement, de ses plateformes de police technique et scientifique (PTS). S'inscrivant dans l'esprit de la modernisation de l’action publique, la rénovation des processus de travail et la suppression progressive de charges indues permettront aux forces de sécurité de se concentrer sur leur cœur de métier. En outre, les procédures seront facilitées pour les citoyens tout en renforçant la qualité du service rendu. Les moyens mis en œuvre en termes de sécurité civile, de gestion de crise et de sécurité routière seront également rationalisés et optimisés. L'année 2015 sera marquée par la reprise du transfert à l'administration pénitentiaire des extractions judiciaires, qui doit s’achever en 2019. Les nouveaux modes de relations numériques seront développés pour mieux associer la population aux actions de sécurité et rapprocher l'usager des forces de l'ordre.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 ### Rénover le cadre statistique pour une information plus transparente au citoyen
 
@@ -158,7 +153,6 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 (1) La LFI 2014 est présentée au format de la maquette budgétaire retenue pour la programmation 2015-2017 ; elle est par ailleurs retraitée des modifications de périmètre et de transferts impactant la mission en PLF 2015. (2) Conformément au projet de loi de programmation des finances publiques, les plafonds des missions du budget général sont présentés hors contribution directe de l'État au CAS Pensions.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Sécurités 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -209,7 +203,6 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 ### OBJECTIF MSB.3 (P176.4) :
 
@@ -272,7 +265,6 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Sécurités 13 -->
 
 ### OBJECTIF MSB.6 (P152.4) :
 
@@ -331,7 +323,6 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 ### OBJECTIF MSB.10 (P161.4) :
 
@@ -348,7 +339,6 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Sécurités 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -382,7 +372,6 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -423,7 +412,6 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 176 -->
 
 # Police nationale
 
@@ -443,7 +431,6 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -460,7 +447,6 @@ En 2015, la police nationale poursuivra l'effort engagé, depuis 2012, de mise e
 En matière de sécurité publique, la priorité opérationnelle sera donnée à la lutte contre les cambriolages et les vols à main armée, notamment ceux réalisés au préjudice des résidences principales et secondaires. La police nationale aura pour objectif de faire diminuer les violences crapuleuses et de contribuer à la révélation, ainsi qu’à une meilleure appréhension, des violences non crapuleuses. Le plan d'action relatif à la lutte contre les vols par effraction et les vols à main armée sera reconduit et un plan d'action relatif aux vols de véhicules et deux roues motorisés sera mis en œuvre. En matière d'activité des services, outre le suivi renforcé des taux d'élucidations appliqués aux faits précités, et le développement de la police technique et scientifique (taux de couverture des scènes de cambriolages), l'accent sera mis sur la lutte contre les trafics de stupéfiants et le démantèlement des filières d'immigration illégales (un nouvel indicateur est introduit au PAP afin de suivre cette activité). La police nationale poursuivra également le développement du volet patrimonial de son activité en recherchant la progression de la saisie des avoirs criminels. Les zones de sécurité prioritaires (ZSP) : la recherche d’une pleine implication de l’ensemble des acteurs Les 80 ZSP illustrent, avec succès, la démarche partenariale de lutte contre l'insécurité. En 2015, la police nationale poursuivra, au sein des 69 ZSP de sa compétence (dont 7 mixtes police-gendarmerie nationales), le travail d'accentuation de la présence de voie publique, de concentration de l'action sur les objectifs opérationnels, d'amélioration des taux d'élucidation, de recueil et d’exploitation du renseignement opérationnel (via le SCRT – service central du renseignement territorial et la DCPJ), de participation aux actions de prévention et de rapprochement de la police et de la population. Pour mener à bien cette action, la DGPN reconduira le renforcement des ZSP en effectifs (forces mobiles dédiées en sécurisation) mais également en réservistes de la police nationale (59 référents polices / population). Une implication renforcée des directions actives autres que la sécurité publique (notamment DCPJ/ DCPAF) sera mise en œuvre. L'évaluation du travail réalisé dans chaque ZSP sera renforcée, notamment en lien avec le secrétariat général du comité interministériel de prévention de la délinquance (SGCIPD). Enfin, des caméras piétons seront déployées, à compter de 2015, dans l'ensemble des ZSP afin de renforcer la sécurité en intervention des policiers nationaux. Ces outils sont également le gage d'une police respectueuse de la population. La rénovation du cadre statistique : une meilleure information du citoyen
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 176 Police nationale 19 -->
 
 Depuis mai 2013, la communication relative à la lutte contre la délinquance a été refondue. Il s'agissait d'abandonner la politique du « chiffre unique » au profit d'une appréhension plus fine et plus transparente de l’activité des forces. Dans la suite des deux rapports de l'inspection générale de l'administration (IGA) consacrés au sujet, deux réformes majeures produiront leurs effets en 2015 :
 
@@ -477,7 +463,6 @@ Le ministre de l'intérieur a annoncé, le 17 juin 2013, le lancement de la réf
 - le SCRT, créé le 10 mai 2014, verra son dimensionnement s'achever avec l'ouverture de trois sections zonales de recherche et d'appui (SZRA) en plus des trois créées en 2014. Au total, 203 effectifs supplémentaires auront été affectés dans ce service dépendant de la direction centrale de la sécurité publique (DCSP). L'échange d'informations opérationnelles entre les structures nationales de renseignement sera encore développé. Outre la création de bureaux de liaisons entre la DGSI et le SCRT (au plan central et au plan territorial), le renforcement de l'unité de coordination de la lutte antiterroriste (UCLAT), par la création d'un département de lutte contre la radicalisation assurant notamment le secrétariat général de l’état-major national compétent dans ce domaine, contribuera à fluidifier l'échange d’informations et la détection des signaux faibles. La DGPN poursuivra l'appui à la lutte contre le djihadisme apporté par le biais du centre national d'assistance et de prévention de la radicalisation (CNAPR) rattaché à cette même UCLAT. La concrétisation du plan de modernisation technologique, la création d’une sous-direction de la cybercriminalité et les moyens conférés à la police technique et scientifique La DGPN contribuera, avec la direction générale de la gendarmerie nationale et la direction générale de la sécurité civile et de la gestion des crises, au déploiement du plan de modernisation technologique issu des travaux du groupe de travail sur les technologies de sécurité intérieure (GTTSI). Ce plan ambitieux verra le déploiement d'actions essentielles pour la modernisation des forces : proximité numérique, rénovation des réseaux radios, portabilité des outils, modernisation et mutualisation des salles de réception des appels, développement des capacités d'anticipation et de conduite opérationnelles. Les efforts déployés depuis de nombreuses années par la direction centrale de la police judiciaire (DCPJ) en matière de cybercriminalité prendront corps avec la création d'une nouvelle sous-direction en charge de la lutte contre la cybercriminalité. Dotée de trente effectifs supplémentaires et installée dans de nouveaux locaux, ce service aura pour mission de prendre en compte les nouvelles formes de délinquance commises sur l'Internet.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 Enfin, la police nationale poursuivra la rénovation et le resserrement de ses plate-formes de police technique et scientifique (PTS) afin de les mettre en conformité avec les règles d'hygiène et de sécurité et les présenter à l'accréditation rendue obligatoire par une décision cadre de l'Union européenne.
 
@@ -500,7 +485,6 @@ La direction générale de la police nationale, acteur majeur du plan ministéri
 - l’action 05 « Missions de police judiciaire et concours à la justice » comprend la recherche et la constatation des infractions pénales, le rassemblement des preuves, la recherche des auteurs et de leurs complices, leur arrestation et leur remise aux autorités judiciaires compétentes ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 176 Police nationale 21 -->
 
 - l’action 06 « Commandement, ressources humaines et logistique » a pour objectif d’optimiser l’utilisation des ressources et de contribuer à l’efficacité des services opérationnels dans leur lutte contre la délinquance. Le programme « Police nationale » assure la tutelle de deux opérateurs. L’École nationale supérieure de police (ENSP), concourt, dans le cadre du volet « formation », à la mise en œuvre de l’action 06 « Commandement, ressources humaines et logistique ». L'Institut national de la police scientifique (INPS), contribue à l'action 05 « Missions de police judiciaire et concours à la justice ». Par ailleurs, le programme « Police nationale » concourt à douze politiques publiques interministérielles et participe, dans ce cadre, à autant de documents de politique transversale (DPT). Enfin, cinq objectifs et seize indicateurs communs à la gendarmerie nationale, synthétisent l’objectif général de sécurité et de protection des personnes et des biens, et reflètent l’ensemble des actions des deux programmes. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -531,7 +515,6 @@ La direction générale de la police nationale, acteur majeur du plan ministéri
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -567,7 +550,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 23 -->
 
 Précisions méthodologiques
 
@@ -617,7 +599,6 @@ Sources des données : Les données sont collectées auprès des circonscription
 Les données des sous-indicateurs 1.2.1 à 1.2.4 ci-dessus ont été actualisées et ajustées (légèrement à la hausse) par rapport à celles figurant au PAP 2014 et au RAP 2013.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -630,7 +611,6 @@ Le renforcement de l’activité des services pour mieux combattre la délinquan
 -le taux de signalisation papillaire est directement lié à tous les maillons de la chaîne criminalistique et exige que les efforts du plan d’action en faveur de la police technique et scientifique interviennent conjointement sur tous ces maillons : capacité de recueil des traces, qualité des traces recueillies, alimentation en signalisations de la base de référence du fichier automatisé des empreintes digitales (FAED), performance technique du FAED et de ses spécialistes. L’alimentation du FAED contribue ensuite à l’amélioration du taux d’élucidation des crimes et délits. - le taux de signalisation biologique traduit l’effort (organisation, ressources humaines, moyens matériels) consacré par les services territoriaux à une alimentation exhaustive des empreintes génétiques au sein des grands fichiers criminalistiques (FNAEG) à partir des mis en cause. Cette alimentation est un facteur primordial de l’élucidation des affaires. L’indicateur 2.2 de lutte contre les filières pour trafic ou revente de produits stupéfiants et les filières d’immigration clandestine traduit également l’activité des services de police pour combattre la délinquance. L'amélioration de la sécurité de nos concitoyens suppose une présence plus importante des policiers sur le terrain et doit également se traduire par des temps d'intervention raccourcis et comparables d'un espace à l'autre. Le taux d’engagement des effectifs sur le terrain (indicateur 2.6) rapporte l'ensemble des activités réalisées hors des locaux à l'activité totale. Les activités réalisées à l'extérieur des locaux sont susceptibles d'augmenter l'effet dissuasif de la présence policière sur le terrain et peuvent contribuer à l'amélioration des délais d'intervention. Il convient néanmoins de préciser que la constatation des infractions, réalisée lors des opérations de surveillance à l'extérieur des locaux de service, s'accompagne d'une augmentation du travail procédural réalisé à l'intérieur des locaux. Enfin, les trois indicateurs relatifs au bilan des avoirs criminels saisis (2.3), au recentrage des forces sur leur cœur de métier (2.5) et au délai moyen d’intervention de nuit (2.7) permettront de mesurer la performance opérationnelle des forces de police sur le terrain.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 25 -->
 
 ### INDICATEUR 2.1 : Taux d’élucidation ciblés
 
@@ -674,7 +654,6 @@ Source des données : La collecte des données statistiques est réalisée au ni
 Afin d’orienter à la hausse le nombre de personnes mises en cause, notamment dans le domaine des trafics et reventes de produits stupéfiants, la police nationale mobilise l’ensemble de ses unités (sûretés urbaines, renseignement territorial, offices centraux et groupes d’intervention régionaux – GIR) contre l’économie souterraine et concentre ses efforts dans les secteurs les plus exposés, notamment les ZSP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Pour orienter à la hausse le nombre de procédures réalisées à l’encontre des trafiquants de migrants, permettant le démantèlement des filières d’immigration clandestine, la police nationale peut s’appuyer sur le travail de collecte et d’enquête de services territorialement compétents et sur les brigades mobiles de la police aux frontières.
 
@@ -729,7 +708,6 @@ Afin d’orienter à la hausse le taux de couverture des cambriolages et les tau
 - d’effectuer des prélèvements systématiques lors des constatations ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 27 -->
 
 - de professionnaliser les personnels en charge de ces prélèvements (policiers polyvalents, techniciens des services locaux de la police technique) et d’uniformiser le processus de collecte (note du CNCS, mallette pédagogique élaborée par la sous-direction de la police technique et scientifique de la police judiciaire) ;
 
@@ -771,7 +749,6 @@ Précisions méthodologiques
 Le calcul de cet indicateur s'appuie sur les données de la main courante informatisée (MCI) (données centralisées depuis janvier 2005) et notamment sur le test d'emploi des personnels 1.3.1.mis au point par l'inspection générale de la police nationale (IGPN) (activités des paragraphes 1 – police de la circulation, 2 – police générale et 3 – assistance) Le système d’information ne permet pas de distinguer le type des emplois. Tous les personnels sont pris en compte dans le nombre d’heures totales d’activité (potentiel horaire utilisé). Dès lors, deux facteurs contribuent à minorer le résultat de l’indicateur : d’une part, l’activité des personnels administratifs, techniques et scientifiques, dont les statuts d’emploi ne les engagent pas sur le terrain, d’autre part, l’obligation pour les policiers de rédiger un volume important d’actes de procédure résultant de la constatation des infractions et de l’élucidation des crimes et délits. Les deux cas de figure impactent l’activité à l’extérieur des locaux. La valeur est reconduite pour l'actualisation 2014, la prévision 2015 et la cible 2017 en cohérence avec les réalités opérationnelles. Source des données : DCSP et PP Mode de calcul : Nombre d'heures consacrées aux activités hors des locaux de police / Nombre d'heures totales d'activité En raison des différences des modes d’organisation des services et des systèmes d’information qui les soutiennent, le mode de calcul de cet indicateur n’est pas similaire à celui du programme 152, « Gendarmerie nationale », malgré un libellé identique.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -816,7 +793,6 @@ Précisions méthodologiques
 Source des données : Nombre d’heures fonctionnaires réalisées par les compagnies de service générale des compagnies républicaines de sécurité (CRS) au profit des services de sécurité de proximité (sécurité publique et préfecture de police de Paris) Mode de calcul : (Nombre d’heures fonctionnaires réalisées par les compagnies de service général au profit des services de sécurité de proximité de l’année N / Nombre d’heures fonctionnaires réalisées par les compagnies de service général au profit des services de sécurité de proximité de l’année N-1)
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 29 -->
 
 (Nombre d’heures fonctionnaires totales réalisées par les compagnies de service général de l’année N / Nombre d’heures fonctionnaires totales réalisées par les compagnies de service général de l’année N-1) Commentaires : un résultat stable, ou en hausse, démontre une efficacité accrue car l'activité de renfort des unités est rapportée aux heures réalisées, toutes missions confondues.
 
@@ -857,7 +833,6 @@ L’emploi des forces mobiles en ordre public répond aux sollicitations des aut
 La police nationale est un des acteurs de la politique de sécurité routière. Elle contribue par ses missions de prévention et ses actions de contrôle, ciblées sur les zones les plus accidentogènes, à prévenir la commission d'infractions et donc à réduire le nombre d'accidents de la route. La lutte contre l’insécurité routière passe notamment par la dissuasion et la répression des comportements accidentogènes. Les forces de l’ordre sont donc attachées à étendre leur contrôle et à renforcer leur efficacité dans trois domaines que sont la conduite en état d’ébriété ou sous l’emprise de produits stupéfiants ainsi que les dépassements de la vitesse maximale autorisée, infractions comptant parmi les causes principales d’accidents. La conduite sous l’emprise d’un état alcoolique est à l’origine de 10 % des accidents corporels et 28 % des accidents mortels. Ce phénomène est amplifié durant les nuits des fins de semaine, aux abords de lieux festifs. L’indice d’efficacité du dépistage d’alcoolémie sur les accidents corporels dus à l’alcool met en relation les infractions d’alcoolémie constatées par les policiers lors des opérations de contrôle systématique, et l’évolution des accidents corporels dus à l’alcool. Les contrôles sont opérés dans les zones et périodes à risques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 L’indice d’efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiant traduit l’expertise acquise par les policiers dans l’analyse comportementale des usagers lors des contrôles qu’ils effectuent d’initiative (hors accident). Les forces de police ont recours à des tests salivaires, dont la simplicité de mise en œuvre facilite la généralisation, au même titre que ceux de l’alcoolémie. Ces deux indicateurs ont pour vocation de montrer les effets de l’action dissuasive menée par les forces de l’ordre. Ils sont complémentaires et sont assortis d'un indicateur spécifique prenant en compte le nombre d'infractions relevées par le volume heures-fonctionnaires consacré aux contrôles de la vitesse. En effet, les dépassements de la vitesse maximale autorisée sont à la fois une cause mais également un facteur d'aggravation des accidents. Les unités se sont appropriées les nouvelles générations d'équipements : les équipements embarqués du contrôle automatisé ont été utilisés comme outil de contrôle systématique pour faire baisser les vitesses moyennes dans les zones accidentogènes. Les contrôles traditionnels permettent de compléter le champ du contrôle (poids lourds, véhicules immatriculés à l'étranger) et de cibler les comportements les plus graves. Les indicateurs ci-après permettent, d’une part, de suivre l’évolution de l'objectif principal de réduction du nombre de tués et, d’autre part, d’évaluer la performance des unités dans la lutte contre ces infractions majeures.
 
@@ -892,7 +867,6 @@ Afin de maintenir à la baisse les accidents mortels de la circulation routière
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 176 Police nationale 31 -->
 
 Précisions méthodologiques
 
@@ -935,7 +909,6 @@ Précisions méthodologiques
 Il s'agit de la prise en compte des contrôles avec systèmes embarqués de contrôle automatisé pour lesquels les résultats sont disponibles dans l'infocentre géré par l’Agence nationale pour le traitement automatisé des infractions (ANTAI). Les données relatives aux heures fonctionnaires dédiées sont exploitables depuis la main courante informatisée (MCI) pour tous les services relevant de la sécurité publique. Cet indicateur permet d’évaluer l’efficacité des opérations de contrôle vitesse. Source de données : DCSP, DCCRS et préfecture de police.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Mode de calcul : Nombre de MIF (message d’infractions) / volume heures-fonctionnaires (HF) consacré aux opérations de contrôle de vitesse avec systèmes embarqués de contrôle automatisé.
 
@@ -966,7 +939,6 @@ Cet indicateur reflète la performance des ateliers des SGAP. Les données utili
 Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, valeur plancher permettant l’activité des services, la police nationale s’appuie sur les ateliers automobiles des SGAMI, tout en menant une politique d’entretien courant de qualité et de renouvellement régulier du parc. La lutte contre les accidents passe par une sensibilisation des policiers et une formation à la conduite d’urgence.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 176 Police nationale 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1001,7 +973,6 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1034,7 +1005,6 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 176 Police nationale 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1059,7 +1029,6 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### DÉPENSES FISCALES1
 
@@ -1084,7 +1053,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1109,7 +1077,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 L’augmentation des crédits de paiement du PLF 2015 par rapport à la LFI 2014 traduit la priorité donnée par le Gouvernement à la mission « Sécurités », notamment la montée en puissance de la direction générale de la sécurité intérieure (DGSI) dans le cadre de la réforme du renseignement, ainsi que l’engagement des projets préconisés par le groupe de travail sur les technologies de la sécurité intérieure pour la modernisation des systèmes d’information et de communication (GTTSI) dont bénéficient les services de police. Elle est également liée à l’échéancier de CP de l’opération de relogement des locaux de la PJPP à Batignolles puisqu’un besoin de 60,3 M€ de CP est prévu en 2015. Parallèlement, ce volume de crédits prend aussi en compte les économies mises en œuvre par le programme « Police nationale » conformément à la lettre de cadrage du budget pluriannuel 2015-2017 du Premier ministre.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p038-t143 pages=38 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1160,7 +1127,6 @@ L’augmentation des crédits de paiement du PLF 2015 par rapport à la LFI 2014
 Précision méthodologique : Le tableau ci-dessus ne recense pas les mouvements internes au programme sauf pour les adjoints de sécurité. En effet, quand ces derniers rejoignent le corps d'encadrement et d'application (CEA), le mouvement est comptabilisé comme une sortie nette du corps des adjoints de sécurité et comme une entrée nette dans le corps des gardiens de la paix, bien que restant sous le même programme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
 - **Titre** : Le tableau ci-dessous présente l’évolution nette du schéma d’emplois en prenant les mouvements internes entre catégories d’emplois liés aux changements de corps par concours interne :
@@ -1216,7 +1182,6 @@ Le plafond d'emplois du programme est fixé à 145 197 ETPT, répartis dans sept
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### HYPOTHÈSES DE SORTIES
 
@@ -1245,7 +1210,6 @@ Dans le tableau de l'évolution des emplois à périmètre constant, les 7 254 e
 La catégorie « services régionaux » regroupe les services interrégionaux et supra régionaux (SGAMI et directions zonales) ainsi que la préfecture de police de Paris, hors la direction de la sécurité de proximité de l’agglomération parisienne et la direction de l’ordre public et de la circulation. Les directions départementales de la sécurité publique et de la police aux frontières (DDSP et DDPAF), les secrétariats généraux pour l’administration de la police outre-mer, ainsi que la direction de la sécurité de proximité de l’agglomération parisienne (DSPAP) et la direction de l’ordre public et de la circulation de la préfecture de police de Paris figurent dans la catégorie « services départementaux ». La catégorie « opérateurs » comprend les effectifs de l’Institut national de police scientifique (INPS). Sont regroupés dans la catégorie « autres », les compagnies républicaines de sécurité (CRS) dont la compétence est nationale, et les services tels l’unité de coordination de la lutte antiterroriste (UCLAT), la recherche assistance intervention dissuasion (RAID), le service de protection des hautes personnalités (SPHP), le centre automatisé de constatation des infractions (CACIR), le centre national d’information routière (CNIR), la musique de la police nationale, l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST) et les offices centraux de la police judiciaire. Depuis le 1er janvier 2014, cette catégorie compte aussi le nouveau service des forces d'interventions de la police nationale (FIPN) regroupant les GIPN et le RAID.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 41 -->
 
 <!-- tableau id=p041-t186 pages=41 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1307,7 +1271,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » est compos
 Ces trois dernières indemnités font l’objet pour la première fois d’une identification au PAP, leurs montants sont inchangés par rapport à l’année 2014.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p042-t135 pages=42 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1358,7 +1321,6 @@ Les coûts moyens par catégorie ne tiennent pas compte des rétablissements de 
 Le PLF 2015 a été construit en prenant en compte une valeur du point fonction publique de 55,5635 €. Un montant de 5,66 M€ est prévu au titre de l’indemnité de garantie individuelle de pouvoir d’achat (GIPA), prévue par le décret n° 2008-539 du 6 juin 2008.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 43 -->
 
 <!-- tableau id=p043-t135 pages=43 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1405,7 +1367,6 @@ Les taux de contribution employeur au CAS pensions pour 2015 sont de :
 - 0,32 % pour l’allocation temporaire d’invalidité. La contribution versée au titre de la subvention d’équilibre au fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est positionnée pour l’ensemble du ministère sur le programme 216 « Conduite et pilotage des politiques de l’intérieur ». Le taux de cotisation employeur au FSPOEIE est de 33 %. La contribution employeur au fonds national d’aide au logement (FNAL) est de 16,8 M€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1446,7 +1407,6 @@ La politique en faveur du logement des agents du ministère de l’intérieur es
 La politique d’accès aux crèches et en faveur de la petite enfance est assurée par le programme « Police nationale » au bénéfice de l’ensemble des agents du ministère. La politique en faveur de la famille, qui comprend principalement la réservation de berceaux de crèches, le subventionnement de « chèques emploi service » pour la garde des enfants et le financement de l’arbre de Noël des enfants des policiers, est dotée de 11,03 M€ en AE et CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 45 -->
 
 ### Dépenses autres (0,26 M€ en AE=CP)
 
@@ -1475,7 +1435,6 @@ Afin de répondre aux défis technologiques auxquels sont d'ores et déjà confr
 Le projet de vidéo-protection pour la ville de Paris a permis de doter la capitale d’un millier de caméras et de fournir aux forces de police un système performant et fiable permettant d’exploiter opérationnellement et judiciairement les renvois d’images provenant des dix mille caméras exploitées par différents opérateurs publics ou privés. Compte tenu de la complexité du projet, il a été décidé de le conduire sous la forme d’un partenariat public-privé. Le coût total du contrat sur 15 ans s’élève à 251,9 M€ en crédits de paiement, sous la forme du versement d’un loyer annuel. Ce loyer englobe l’amortissement de l’investissement initial, les frais financiers, la maintenance, le renouvellement des équipements et l’exploitation du dispositif. Le premier loyer a été versé en 2012. En 2015, le loyer représentera 11,5 M€ en AE et 15,6 M€ en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### La modernisation des centres d'information et de commandement (CIC)
 
@@ -1490,7 +1449,6 @@ DIALOGUE est le système d’information en ressources humaines (SIRH) de la pol
 Les grands fichiers de police dédiés à l’identification et à l’investigation poursuivent leur modernisation majoritairement dans le cadre d’une mutualisation poussée entre police et gendarmerie. Le fichier national des empreintes génétiques (FNAEG) a fortement évolué en 2014 avec une refonte des technologies utilisées et, en particulier, celle du moteur de rapprochement et une industrialisation de son interopérabilité avec les pays signataires du traité de Prüm grâce à la prise en compte de nouveaux marqueurs biologiques. En 2015, ces évolutions seront mises en service et des développements nouveaux seront étudiés et lancés en vue de compléter les fonctionnalités de l'outil notamment pour assurer une meilleure gestion de l'identité. 0,3 M€ en AE et 0,25 M€ en CP y seront consacrés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 47 -->
 
 Dans le cadre de sa reprise de maîtrise d’œuvre, la composante alphanumérique du fichier automatisé des empreintes digitales (FAED) va être modernisée. Un nouveau logiciel d'enregistrement des empreintes est aussi en cours de développement afin de permettre notamment une réduction des coûts d'équipement des différents services. Le nouveau système permettra de prendre en compte l’ensemble des évolutions juridiques. Dans le cadre de la maîtrise des coûts, certains investissements seront poursuivis en 2015 pour pouvoir ré-internaliser par la suite certaines prestations. 4,1 M€ en AE et 2,1 M€ en CP y seront consacrés. Dans le cadre du projet de nouveau système d’information d’investigation (NSII), différents fichiers seront modernisés. En 2013, le traitement des antécédents judiciaires (TAJ) a été mis en service. Un nouveau marché de maintien en condition opérationnelle portant des travaux d'évolution afin de conserver à niveau les technologies et de transférer les compétences en vue d'une plus grande internalisation du MCO a été notifié en 2014. Cette même année a vu le fichier consacré aux objets signalés et volés (FOVeS) prendre en compte les véhicules volés. La rénovation des mécanismes de cession de données de FOVeS vers les systèmes tiers (N-SIS notamment) sera opérée en 2015. L'alimentation de ces deux systèmes (TAJ et FOVeS) est assurée par le logiciel de rédaction des procédures de la police nationale (LRPPN) dont le déploiement a été achevé à la fin de l'année 2014. Le LRPPN fournit également les données au système de statistiques en cours de refonte pour intégrer les nouveaux indicateurs et incrémenter une cartographie opérationnelle de la délinquance, outils qui verront le jour en 2015. L’interopérabilité entre le NSII et le système du ministère de la justice pour s’assurer de la prise en compte de la réponse pénale a été assurée en 2014 pour permettre l'alimentation du logiciel CASIOPEE. En 2015, en réciprocité, la poursuite des opérations permettra d'intégrer les éléments apportés par la réponse pénale au système NSII. En 2014, la phase de conception de la rénovation du fichier des personnes recherchées (FPR) a été lancée. Dans la continuité, en 2015, débutera la première phase de réalisation du nouveau FPR. 3,8 M€ en AE et 3,6 M€ en CP y seront consacrés. Enfin, la nouvelle main courante informatisée (N-MCI), qui elle aussi participe aux nouveaux indicateurs statistiques, est entrée dans une phase de déploiement dans les services de sécurité publique en 2014. La généralisation de cet outil se poursuivra en 2015 tout en prenant en compte de nouvelles fonctionnalités. 0,64 M€ en AE et 0,19 M€ en CP y seront consacrés.
 
@@ -1518,7 +1476,6 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1 700 m² de surface hors œuvre nette, pour un montant total de 11 M€, a été livré le 1er mars 2011. La convention cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p048-t113 pages=48 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -1555,7 +1512,6 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 L’opération de Montereau, dont le coût global est de 17 M€ TTC, correspond à la construction d’un commissariat de police de 2 154 m² de SHON, pour un effectif de 96 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Château-Thierry concerne la construction d’un commissariat de police de 1 879 m² pour 77 agents, pour un montant global de 16,7 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Voiron, pour un montant total de 15,7 M€ TTC, comprend la construction d’un commissariat de police de 1 590 m² de SHON, pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 17,6 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 49 -->
 
 <!-- tableau id=p049-t113 pages=49 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -1605,7 +1561,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p050-t153 pages=50 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1621,7 +1576,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 51 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1658,7 +1612,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 Le solde des engagements non couverts par des CP au 31/12/2014 est calculé comme le montant des engagements antérieurs non couverts par des paiements au 31/12/2013, majoré des prévisions d’encaissement de fonds de concours et attributions de produits, de l’écart entre AE et CP de la LFI 2014 et des reports de 2013 sur 2014. Ce mode de calcul prend pour hypothèse que la totalité des AE 2014 sera consommée. Ce solde s’élève à 804 M€. En 2015, les CP demandés sur AE antérieures à 2015 représentent 183,4 M€, soit 19 % des CP 2015 dont la majorité concerne le titre 5 de l’immobilier de la Police nationale (60 M€ pour le relogement de la DRPJPP aux Batignolles), les investissements d’informatique et de télécommunications (4 M€ pour le plan de vidéo-protection de la ville de Paris), les baux simples de titre 3, les marchés de maintenance ayant donné lieu à des AE de couverture pluriannuelle, ainsi que l’attribution des cartes de circulation à Paris (25 M€). De la même manière, les estimations de CP 2016, 2017 et au-delà sur engagements non couverts au 31/12/2014 concernent l’immobilier titre 3 (baux pluriannuels) et 5 (dont la plus grande part pour le projet Batignolles), l’informatique et les réseaux de télécommunications (dont le plan de vidéo-protection de la ville de Paris).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1688,7 +1641,6 @@ L’action « ordre public et protection de la souveraineté » rassemble les ac
 - la totalité (par convention) des effectifs du service de recherche assistance intervention et dissuasion (RAID), du service de la protection des hautes personnalités (SDLP) et de l’unité de coordination de la lutte anti-terroriste (UCLAT), pour un total de 1 534 ETPT. Les effectifs CRS, sécurité publique et préfecture de police figurent à titre indicatif sur cette action sur la base des informations issues de la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et sur la base des données du système WinSG s’agissant des CRS. La fonction “ renseignement ” intègre par convention la totalité des effectifs de la direction centrale du renseignement intérieur (DCRI). A Paris et dans les départements de la petite couronne, la fonction “ renseignement ” est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 53 -->
 
 ### ACTION n° 02 Sécurité et paix publiques
 
@@ -1733,7 +1685,6 @@ L’action « sécurité routière », dont l’objectif est d’améliorer la s
 - les actions de communication et d’information à destination des usagers de la route et des futurs conducteurs (sensibilisation dans les écoles notamment). Elle mobilise à titre principal les effectifs de la sécurité publique, les unités de compagnies républicaines de sécurité et les services de la préfecture de police.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Elle participe également à la politique transversale « Sécurité routière », retracée dans un document de politique transversale (DPT), et dont le délégué interministériel à la sécurité routière est chef de file. EFFECTIFS
 
@@ -1759,7 +1710,6 @@ L’action « Police des étrangers et sûreté des transports internationaux »
 L’action 4 “Police des étrangers et sûreté des transports internationaux ” regroupe 10 818 ETPT sur des fonctions de contrôle des flux migratoires, de sûreté des transports et de lutte contre l'immigration clandestine. Par convention, la totalité des effectifs de la police aux frontières (PAF) est affectée à cette action pour 9 715 ETPT. Contribue également à cette action une partie des effectifs de la sécurité publique, de la préfecture de police et des CRS. A Paris et en petite couronne, les missions de police de l’immigration sont à titre principal assurées par une partie des effectifs de la direction des renseignements généraux de la préfecture de police. Cette répartition indicative des effectifs est issue des données restituées par la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et des données du système WinSG s’agissant des CRS.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 55 -->
 
 ### ACTION n° 05 Missions de police judiciaire et concours à la justice
 
@@ -1790,7 +1740,6 @@ L’action 5 “ Missions de police judiciaire et concours à la justice ” reg
 L’action 6 « Commandement, ressources humaines et logistique » comprend l’ensemble des fonctions de soutien qui ont pour finalité de contribuer à la réalisation des autres actions du programme et organisé autour de trois pôles (Commandement, études et coopération internationale ; Gestion des ressources humaines, formation et soutien des personnels et Gestion des moyens). L’ensemble des moyens de fonctionnement et d’équipement mutualisés entre les actions du programme figurent au sein de l’action 6 : crédits immobiliers, crédits informatiques, programmes logistiques nationaux, formation, gestion des ressources humaines et financières, action sociale et en faveur de l’accompagnement des personnels.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 La sous-action « Commandement, études et coopération internationale » rassemble les fonctions d'état-major (commandement, organisation des services, prospective) et les activités de coopération internationale (hors domaine judiciaire qui relève de l’action 5). Elle réunit la direction de la coopération internationale mutualisée entre la police et la gendarmerie nationales. Elle inclut également les activités du cabinet du directeur général de la police nationale, de l'inspection générale de la police nationale (IGPN) et de l'inspection générale des services (IGS) (audits, études et procédures disciplinaires). La sous-action « Gestion des ressources humaines, formation et soutien des personnels » regroupe le recrutement, la formation et la gestion des personnels ainsi que les affaires sociales. Le service concerné est la direction des ressources et des compétences de la police nationale (DRCPN). S’y ajoutent les services territoriaux, respectivement les secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI), les directions régionales du recrutement et de la formation (DRRF) et les écoles de police. La sous-action « Gestion des moyens » concerne les activités centrées sur les équipements et les infrastructures, l'informatique et la gestion financière centralisée du programme. Le service concerné est principalement la direction des ressources et des compétences de la police nationale (DRCPN). EFFECTIFS
 
@@ -1823,7 +1772,6 @@ L’action 6 “Commandement, ressources humaines et logistique” regroupe 14 4
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 57 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -1838,7 +1786,6 @@ Ces crédits de soutien, en diminution de 5 % par rapport à la LFI 2014, compre
 - les dépenses de formation (9,8 M€ en AE=CP) En ce qui concerne la formation initiale, en 2015, en application du plan triennal (2015-2017), le recrutement et donc l’effort de formation seront maintenus à un niveau élevé pour les CEA : 2 545 recrutements sont programmés soit un niveau légèrement supérieur à 2014 (2 538). Un effort particulier sera réalisé pour le développement du dispositif des cadets avec un objectif de formation de 900 cadets en 2015. La formation des PTS demeurera à un niveau élevé autour de 200 agents. La mise en œuvre de la nouvelle formation initiale des gardiens de la paix avec un recours beaucoup plus fréquent à des intervenants extérieurs dans une volonté d’ouverture de la formation à la société civile, va générer de nouvelles dépenses. En ce qui concerne la formation continue, une priorité sera donnée aux formations au management proposées à un public plus large qu’actuellement, les problématiques managériales n’étant pas réservées aux seuls chefs de service ni aux personnels actifs. Parmi celles-ci, la formation à la prévention des risques psycho-sociaux (RPS) sera encore prioritaire. Une nouvelle formation programmée dans le cadre du cycle de concertation sera mise en œuvre en 2015 au profit des nouveaux majors responsables d’unité locale de police (RULP). Elle concernera chaque année une centaine de stagiaires. Le nouveau règlement d’emploi des formateurs a pour objectif de faciliter leur reclassement à l’issue de leur temps en formation. Cet objectif nécessite notamment de leur offrir des formations beaucoup plus diversifiées, de leur proposer des bilans et des entretiens de carrière voire des bilans de compétence pour certains d’entre eux. Les besoins spécifiques en formation des directions opérationnelles sont aussi en nette progression, notamment la sécurité publique qui doit former de nombreux agents du service central du renseignement territorial ou la direction de la police judiciaire pour sa nouvelle sous-direction de lutte contre la cybercriminalité. Les formations aux techniques de sécurité en intervention (TSI) demeurent essentielles et devront certainement être développées dans le cadre de la nouvelle circulaire concernant l’entraînement des personnels (circulaire NOR/INT/C/0000200/C du 28 août 2000). La formation à la communication et au partenariat répond à la volonté d’ouverture de l’institution et se traduit par de nouveaux stages.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 - les dépenses de déplacements et de changements de résidence (52,1 M€ en AE 68,2 M€ en CP) Elles concernent les frais de changement de résidence (9 M€ en AE=CP), les congés bonifiés (2 M€), les frais de déplacements, dont ceux liés aux missions opérationnelles des services de la police nationale ou à l’hébergement des unités de CRS en déplacement, et la prise en compte des transports en région parisienne (cartes RATP). Les frais de changement de résidence sont alloués aux agents mutés, changeant de résidence administrative, et consécutivement, de résidence familiale. Plusieurs facteurs sont pris en compte pour le calcul de leur indemnité dont principalement le kilométrage et la situation familiale. Les congés bonifiés bénéficient aux fonctionnaires d’origine ultra-marine. Leurs frais de voyage et ceux de leur famille sont pris en charge par l’administration une fois tous les trois ans. Les cartes RATP sont attribuées aux fonctionnaires de police actifs du ressort du SGAP de Paris dans le cadre de leurs déplacements en Île-de-France. La convention conclue avec le Syndicat des transports d’Île de France (STIF) entre dans sa dernière année d’exécution. La conclusion de la convention pour la période 2013-2015 explique le différentiel entre les AE et les CP.
 
@@ -1857,7 +1804,6 @@ Ces dépenses se répartissent entre les trois postes de dépenses suivants :
 - les dépenses de carburant (56,4 M€). Les économies constatées sur l’exécution précédente et la prévision ajustée en 2014 permettent de diminuer ce poste de dépenses de près de 2 % par rapport à la LFI 2014. Dépenses d’équipement des fonctionnaires de police : 54 M€ en AE et 56 M€ en CP - les dépenses d’équipement et de logistique gérées par le SAELSI (29,2 M€ en AE et 31,2 M€ en CP). Elles regroupent le marché d’externalisation de l’habillement, le renouvellement des matériels de protection des policiers (gilets pare-balles, housses de gilets pare-balles, tenues nucléaires, radiologiques, bactériologiques et chimiques), les armements divers (armes à feu et moyens de force intermédiaire) et les munitions (cartouches, grenades). En 2003, la modification des règles de renouvellement des effets d’habillement et la création du compte à points pour les fonctionnaires de police se sont traduites par la signature du marché externalisé. Le marché actuel d’habillement dont le coût annuel est de 22,2 M€ en CP, a été notifié au prestataire en mai 2013 pour une durée de 4 ans. L'ensemble des prestations forfaitaires a été engagé en 2013 ce qui explique l’écart entre les AE et les CP pour 2015. Par ailleurs, 2 M€ seront consacrés aux dépenses hors marché d’externalisation. Il s’agit principalement des tenues de protection des agents (effets pare-coups, gilets pare-balles, casques de maintien de l’ordre). Les prévisions pour l’achat de munitions (5,6 M€ en AE=CP) ont été valorisées pour 2015 à partir du nombre de fonctionnaires utilisant chaque type de munitions et de la quantité de munitions consommées par chaque agent dans le cadre de la formation continue. La quantité de munitions par fonctionnaire correspond à la consommation minimale définie par instructions du DGPN, dans le cadre du règlement d’emploi des forces de police. En outre 1 M€ a été provisionné pour l'achat d’armement et le renouvellement de tenues NRBC.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 59 -->
 
 - 24,9 M€ (en AE=CP) seront consacrés à l’achat, la location et l’entretien des matériels ainsi qu’à la police technique et scientifique (PTS) Il s’agit de l’acquisition des mobiliers et matériels et de leur entretien, de l’acquisition de matériels d’analyse et de contrôle (matériels de sécurité, d’analyse et de contrôle routier, tests et kits réactifs) et de l’acquisition d’équipements et de fournitures destinés à la PTS.
 
@@ -1878,7 +1824,6 @@ Dépenses pour la petite enfance  (8,2 M€ en AE=CP) - La politique d’accès 
 - le subventionnement de « chèque emploi service universel « (CESU) pour la garde des enfants. Initialement dédié aux familles monoparentales, affectées en Île-de-France et dans certains départements dans lesquels la police d’agglomération a été créée, pour la garde de leurs enfants de 0 à 12 ans, le subventionnement de CESU a été étendu, le 1er janvier 2014, aux couples avec enfants de 6 à 12 ans et affectés en Île-de-France. Ce subventionnement a pour objet de financer 3 486 titres CESU au titre de l’année 2014 (en se référant au nombre de CESU délivrés au 1er semestre 2014, il est estimé que 1 134 titres CESU garde d’enfants 0 à 12 ans et que 2 352 CESU garde d’enfants 6-12 ans seront octroyés au titre de l’exercice 2014).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Dépenses de logement  (15,7 M€ EN AE=CP) La fonction logement comprend deux volets :
 
@@ -1903,7 +1848,6 @@ Les acquisitions de véhicules légers et lourds tiennent compte de la taille du
 Les dépenses d’investissement pour les réseaux radio s’élèvent à 14,2 M€ en AE et 13 M€ en CP. Elles concernent essentiellement la poursuite du déploiement du réseau radio numérique aux Antilles initié l’année dernière dans un cadre interministériel ainsi que le remplacement d’une partie du parc de postes radio portables par le nouveau modèle qui sera disponible en 2015. Les crédits de titre 5 consacrés aux systèmes d’information et de communication hors ACROPOL sont principalement consacrés au paiement du loyer du plan de vidéo-protection de Paris, pour 4 M€ de CP relatifs à l’infrastructure. Les crédits restants permettent d’assurer les évolutions importantes et obligatoires des fichiers existants (partie alphanumérique du fichier automatisé des empreintes digitales, amélioration du fichier national des empreintes génétiques, fichier des personnes recherchées...) et de poursuivre le développement de certaines applications spécialisées pour le renseignement, l’investigation ou la lutte contre les filières d’immigration irrégulière. Enfin, une part de ces crédits de titre 5 est consacrée à l’amélioration de l’aide à l’investigation technique, comme les logiciels et matériels d’aide à l’investigation en matière de cybercriminalité ainsi qu’au développement de logiciels et matériels destinés à faciliter les actes d’investigation en matière de téléphonie. Par ailleurs, 12 M€ en AE et 10 M€ en CP seront consacrés au renforcement capacitaire en investissements technologiques de la DGSI.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 61 -->
 
 ### Dépenses d’immobilier : 110 M€ en AE et 163 M€ en CP
 
@@ -1940,7 +1884,6 @@ Au total, 25,3 M€ devraient être perçus au cours de l’exercice 2015 sur le
 - participation de l’Union européenne au fonctionnement de la police nationale (4 M€ AE/CP) ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 - participation des partenaires publics et privés au financement d’actions de formation et de lutte contre l’insécurité (0,3 M€ AE/CP) ;
 
@@ -1949,7 +1892,6 @@ Au total, 25,3 M€ devraient être perçus au cours de l’exercice 2015 sur le
 - participation d’État membres au financement des vols communs organisés par la police nationale dans le cadre d’opérations de reconduite à la frontière d’une part, au fonctionnement des centres de coopération policière et douanières, d’autre part (0,015 M€ AE/CP).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2015 OPÉRATEURS Programme n° 176 Police nationale 63 -->
 
 ## OPÉRATEURS
 
@@ -2004,7 +1946,6 @@ Crédits de paiement
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 OPÉRATEURS PLF 2015 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2049,7 +1990,6 @@ L’ENSP s’est fixée cinq orientations stratégiques qui sont déclinées dan
 - promouvoir la valorisation de l’innovation et des bonnes pratiques professionnelles.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2015 OPÉRATEURS Programme n° 176 Police nationale 65 -->
 
 \3. Poursuivre l’action de l’ENSP dans le domaine international :
 
@@ -2094,7 +2034,6 @@ Le maintien actuel de deux sites ne permettra pas de dégager des économies sub
 - le développement du contrôle de gestion. En matière de masse salariale et d’emplois, les économies proviennent de l’externalisation des missions de garde et de surveillance. Pour répondre aux recommandations de la Cour des comptes, ces missions seront externalisées au 1er janvier 2015. Cette mesure permettra le redéploiement de 30 postes du corps d’encadrement et d’application en direction des services actifs de la police nationale. De plus, cette disposition représentera une économie nette de 702 560 € en budget annuel.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 OPÉRATEURS PLF 2015 -->
 
 Par ailleurs, l’ENSP entend développer ses recettes par une progression annuelle des recettes propres de formation. La cohérence du dispositif de formation des commissaires et des officiers ainsi que les efforts budgétaires renforceront le positionnement de l’ENSP dans le réseau des écoles de service public (RESP) ainsi que sur la scène européenne notamment dans le cadre du partenariat avec le collège européen de police (CEPOL).
 
@@ -2144,7 +2083,6 @@ Par ailleurs, l’ENSP entend développer ses recettes par une progression annue
 (1) voté Le montant de la subvention allouée par l’État passe de 23,238 M€ en budget initial 2014 à 22,592 M€ pour 2015.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2015 OPÉRATEURS Programme n° 176 Police nationale 67 -->
 
 <!-- tableau id=p067-t144 pages=67 -->
 - **Titre** : Cette réduction s'explique notamment par les mesures nouvelles suivantes :
@@ -2184,7 +2122,6 @@ Par ailleurs, l’ENSP entend développer ses recettes par une progression annue
 L’Institut national de police scientifique (INPS), créé par l’article 58 de la loi n° 2001-1062 du 15 novembre 2001 relative à la sécurité quotidienne et organisé par les articles L 413 et R 413-27 à R 413-54 du code de la sécurité intérieure, est un établissement public à caractère administratif sous tutelle du ministre de l’Intérieur. Il regroupe les six laboratoires issus de la police nationale, les laboratoires de police scientifique (LPS) de Lille, Lyon, Marseille, Paris et Toulouse, ainsi que le laboratoire de toxicologie de la Préfecture de Police de Paris, tous dotés d’une compétence nationale, et un service central localisé à Lyon. Ses implantations lui permettent de concilier expertise et proximité. Agréé par la Cour de cassation en tant que personne morale, habilité aux identifications par empreintes génétiques, accrédité pour la grande majorité des dossiers qu’il rend, notamment en génétique et traces papillaires, l’INPS a pour mission d’effectuer les examens et analyses scientifiques et techniques demandés par les autorités judiciaires et les services de police et de gendarmerie dans un cadre pénal. Prestataire de services, il est dépendant et contraint par les réquisitions et ordonnances de commission qui lui sont adressées.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 OPÉRATEURS PLF 2015 -->
 
 L’INPS, dont les compétences couvrent la totalité du champ des disciplines criminalistiques, fait partie de la mission « Sécurités » et contribue à la réalisation de l’action "Missions de police judiciaire et concours à la justice" du programme 176 « Police nationale ».
 
@@ -2209,7 +2146,6 @@ La police technique et scientifique (PTS) constitue un axe stratégique importan
 Dans le cadre de la circulaire du Premier ministre du 26 mars 2010 relative au pilotage stratégique des opérateurs de l’État, l’INPS, déjà très fortement impliqué dans l’amélioration de la gouvernance, entretient des relations régulières avec la tutelle, notamment par ses comptes rendus mensuels d’activité et à l’occasion du dialogue de gestion. Outre la mise à jour régulière du tableau de bord de pilotage stratégique commun à tous les opérateurs du ministère de l’Intérieur, l’INPS s’est doté d’un schéma pluriannuel de stratégie immobilière (SPSI) récemment actualisé avec le projet d’extension du laboratoire de Marseille. Des conventions d’utilisation ont également été signées pour l’ensemble des biens domaniaux qu’il occupe. Une démarche de contrôle interne financier est déployée avec un plan d’action. Celui-ci fait l’objet de mises à jour et d’adaptations régulières chaque année, validées lors de comités de pilotage et présentées au conseil d’administration (le dernier étant en date du 23 juin 2014). En application de la note du 9 mai 2014 du secrétariat général du ministère de l’Intérieur relative à la mise en œuvre au sein des opérateurs du plan d’action ministériel 2014-2015, l’ensemble des documents constitutifs de cette démarche, le "dossier permanent du contrôle financier", a été mis à disposition sur le site intranet de l’INPS pour en faciliter l’accès auprès de ses agents.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2015 OPÉRATEURS Programme n° 176 Police nationale 69 -->
 
 Parallèlement à cette déclinaison de la gouvernance des opérateurs, l’INPS a réorganisé ses laboratoires pour la prise en compte de domaines à faible sollicitation, en déterminant des "pôles uniques" permettant de rationaliser les équipements et de maintenir les savoir-faire. La réduction des frais de fonctionnement et la meilleure allocation des ressources sont intégrées dans le fonctionnement quotidien de l’Institut qui a, depuis 2011, considérablement réduit ses coûts moyens par dossier pour tenter, à budget constant, d’augmenter son activité en fonction de la demande des services enquêteurs et des magistrats. C’est dans le domaine de la biologie génétique, activité à la fois la plus coûteuse et générant la majorité des sollicitations, que les efforts d’optimisation des dépenses ont prioritairement porté. En traces génétiques, la mise au point d’un nouveau protocole d’extraction avec recours à un kit moins onéreux a permis de ramener le coût moyen d’analyse d’un prélèvement de 24 à 20 €. Dans le domaine des analyses « individus » l’optimisation de l’utilisation des réactifs a apporté des gains de production de 40 centimes par carte FTA analysée soit 12,10 € par carte au lieu de 12,50 €.
 
@@ -2259,7 +2195,6 @@ Parallèlement à cette déclinaison de la gouvernance des opérateurs, l’INPS
 (1) voté
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 OPÉRATEURS PLF 2015 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2286,7 +2221,6 @@ Parallèlement à cette déclinaison de la gouvernance des opérateurs, l’INPS
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) LFI ou LFR le cas échéant.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 176 Police nationale 71 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2335,7 +2269,6 @@ P161 Sécurité civile
 A l’intérieur du programme, les déversements internes sont matérialisés par un trait fin. Les déversements externes (impliquant deux programmes différents au sein du ministère de l’intérieur) et les déversements extérieurs (impliquant d’autres ministères) sont matérialisés par un trait épais. La flèche rouge épaisse « entrante » formalise ici les déversements dont bénéficie le programme 176. En effet, l’activité du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission AGTE, ainsi que celle du programme 309 « Entretien des bâtiments de l’État » du ministère de l’économie et des finances, concourent à l’action de la police nationale. La flèche noire épaisse « sortante » formalise ici les déversements dont le programme 176 est à l’origine. En effet, l’activité du programme 176 contribue à l’action des programmes  161 « Sécurité civile » de la mission « Sécurités » et 307 « Administration territoriale » de la mission AGTE.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 ANALYSE DES COÛTS PLF 2015 -->
 
 <!-- tableau id=p072-t157 pages=72 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2396,7 +2329,6 @@ A l’intérieur du programme, les déversements internes sont matérialisés pa
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du PAP 2015 du programme « Police nationale » se caractérisent par leur stabilité par rapport à l’exercice 2014.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 176 Police nationale 73 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -2411,7 +2343,6 @@ Les actions de politique publique du programme font l’objet de plusieurs déve
 Ainsi, le montant total des crédits du programme « Police nationale », après déversements, s’établit à 9 999,5 M€ en coût complet, contre un coût direct de 9 722,2 M€, soit un écart de 2,9 % au PLF 2015 variant très peu par rapport à celui du PLF 2014 (2,4 %).
 
 <!-- p. 75 -->
-<!-- entete-page: PROGRAMME 152 -->
 
 # Gendarmerie nationale
 
@@ -2430,7 +2361,6 @@ Ainsi, le montant total des crédits du programme « Police nationale », après
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2451,7 +2381,6 @@ La mission de protection de la population par les forces de sécurité intérieu
 La généralisation des bonnes pratiques qui permettent à la gendarmerie d'améliorer encore les taux d'élucidation des crimes et délits d'appropriation sera poursuivie. Les structures d’enquête ad hoc nécessaires aux traitements des phénomènes identifiés dans chaque département optimiseront l'emploi des moyens d'observation, de surveillance et d'analyse de la criminalité. Ces moyens contribuent aussi à l'amélioration de la collecte et des échanges d’informations judiciaires. La saisie des profits illicites, déjà prioritaire, sera amplifiée afin de priver les réseaux criminels du moteur de leur développement, et de rendre effectives les confiscations prononcées par la justice. La création de cellules régionales dédiées à la captation des avoirs criminels rendra ainsi l'action de la gendarmerie plus offensive contre toutes les formes de délinquance d'appropriation. En matière de trafics organisés, et notamment de stupéfiants, l'initiative des services sera concentrée sur les réseaux criminels. Face à la délinquance routière, la gendarmerie œuvre pour une prévention éducative, en liaison avec ses partenaires institutionnels ou associatifs. Elle pratique une répression ciblée des comportements les plus générateurs d'accidents afin de faciliter la compréhension des contrôles  par le public et de confirmer la baisse de la mortalité vers l'objectif gouvernemental à l'horizon 2020.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 152 Gendarmerie nationale 77 -->
 
 ### Pour contrer la délinquance, la gendarmerie adapte ses outils et méthodes
 
@@ -2462,7 +2391,6 @@ L'efficacité de la gendarmerie dans la profondeur des territoires repose sur un
 L'extension régulière des zones périurbaines et la mutation des territoires imposent une remise en question permanente du réseau des brigades et unités de gendarmerie, couvrant 95 % du territoire. En plus des redéploiements croisés prévus avec la police nationale, la gendarmerie prépare l'adaptation de ses implantations aux enjeux actuels pour conserver à son modèle de force militaire de sécurité intérieure à compétence nationale, la pertinence qu'il démontre quotidiennement. La modernisation dans un contexte budgétaire contraint appelle la rationalisation des unités spécialisées (routières, nautiques) ainsi qu'une réflexion sur les brigades les moins fonctionnelles. Les commandements régionaux, rénovés en 2014 pour donner à leur chef une compétence simultanément opérationnelle et administrative, participeront par ailleurs activement à la mise en place des secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI), créés le 1er mai 2014 dans chaque zone de défense et de sécurité pour mutualiser les moyens support et optimiser leur emploi sur le terrain.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gendarmerie nationale Programme n° 152 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ### Un programme articulé en dix budgets opérationnels de programme et cinq actions
 
@@ -2503,7 +2431,6 @@ Le programme comprend dix budgets opérationnels de programme (BOP), 3 BOP natio
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 152 Gendarmerie nationale 79 -->
 
 ### OBJECTIF 5 Optimiser l’emploi des ressources
 
@@ -2520,7 +2447,6 @@ Le programme comprend dix budgets opérationnels de programme (BOP), 3 BOP natio
 ### INDICATEUR 6.2 Nombre de jours OPEX
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2551,7 +2477,6 @@ S’agissant de l’agrégat historique des atteintes aux biens (AAB), il s’ag
 L’indicateur 1.1 mesure l’évolution et le nombre de victimes et de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes. Cet indicateur concerne les faits de violences physiques crapuleuses (exemple : vols à main armée contre des particuliers à leur domicile), non crapuleuses (ex : infractions contre la famille et l’enfance), et les violences sexuelles. Il permet d’évaluer l’action de la gendarmerie en matière d’accueil et de prise en compte des victimes, et dans la lutte contre toutes les formes de violence affectant physiquement les personnes, notamment dans la sphère familiale.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 81 -->
 
 L’indicateur 1.2 mesure l’évolution du niveau de délinquance en matière d’atteintes aux biens constatées par la gendarmerie. Les atteintes aux biens concernent les faits de vols avec ou sans violence (vols à main armée, coups et blessures volontaires criminels ou correctionnels, vols avec entrée par ruse, cambriolages, vols simples et liés à l’automobile), les destructions et les dégradations. Cet indicateur exprime les phénomènes de délinquance auxquels sont confrontées les unités de gendarmerie et l’engagement des effectifs à lutter durablement contre ces formes de criminalité qui alimentent le sentiment d’insécurité.
 
@@ -2591,7 +2516,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 - l’amélioration de l’information et de l’accueil du public, favorisés s’agissant des personnes les plus vulnérables, par l’action des brigades de protection des familles ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 - la facilitation des dispositifs d’aide aux victimes comme le déploiement des intervenants sociaux en gendarmerie ;
 
@@ -2643,7 +2567,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 - renforce l’emploi des unités de recherches dans la lutte contre la délinquance de masse.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 83 -->
 
 ### OBJECTIF n° 2 : Renforcer l’activité des services pour mieux combattre la délinquance
 
@@ -2660,7 +2583,6 @@ Cet objectif consiste à renforcer la qualité de l’action opérationnelle et 
 - de rendre plus efficiente la réponse judiciaire. Dans cette perspective, sept indicateurs permettent d’apprécier la réalisation de cet objectif : L’indicateur 2.1 « taux d’élucidation ciblés » mesure les taux d’élucidation annuels des faits constatés en matière d’homicides, de vols avec violences et de cambriolages. Directement lié au volume d'auteurs présumés interpellés, il est essentiel pour la poursuite de la chaîne pénale. L'indicateur choisi permet d’apprécier l’efficacité en matière de police judiciaire pour des infractions auxquelles le citoyen est particulièrement sensible car elles le touchent dans sa chair ou son intimité. L’indicateur 2.2 « lutte contre les filières » mesure le nombre de personnes mises en cause pour trafic de produits stupéfiants et le nombre de procédures en matière d’aide à l’entrée, à la circulation et au séjour irrégulier d’étranger. Il permet d’estimer le niveau de l’activité judiciaire réalisée d’initiative par les unités de gendarmerie (sans plainte préalable de la part d’une présumée victime) contre des formes organisées de délinquance particulièrement rémunératrices en les démantelant. De plus, ces filières sous-tendent une grande part de la délinquance d’appropriation et des violences (stupéfiants) ou exploitent les victimes de la misère humaine (immigration clandestine). L’indicateur 2.3 « bilan des avoirs criminels saisis » mesure la valeur annuelle des saisies d’avoirs criminels. Il permet d’accroître l’efficacité de la réponse pénale en privant les délinquants des patrimoines constitués grâce aux activités illicites. La captation des avoirs criminels permet également de récupérer et d’utiliser directement (affectation des biens mobiliers confisqués) ou indirectement (fonds de concours « drogue ») le produit du crime. L’indicateur 2.4 « généralisation de la police technique et scientifique » mesure le taux annuel de cambriolages pour lesquels un transport aux fins d’investigations de police technique et scientifique (PTS) a été réalisé, le taux annuel de signalisation des personnes mises en cause au Fichier national automatisé des empreintes génétiques (FNAEG), et le taux annuel de signalisation des personnes mises en cause au Fichier automatisé des empreintes digitales (FAED). Il permet d’évaluer la qualité des opérations de criminalistique qui concourent à la résolution des affaires judiciaires. L’indicateur 2.5 « recentrage des forces sur le cœur de métier » mesure le volume horaire annuel des missions périphériques exécutées par les unités de gendarmerie, et le taux qu’il représente au regard de leur activité opérationnelle. Il s’agit de limiter les charges administratives ou les missions non directement liées à la sécurité des personnes et des biens qui obèrent les capacités opérationnelles des unités, afin de libérer des marges de manœuvre en matière d’emploi des effectifs. L’indicateur 2.6 « taux d’engagement des effectifs sur le terrain » mesure le taux de services externes des unités opérationnelles. Il rend compte de la capacité de la gendarmerie nationale à être présente sur la voie publique, aussi bien dans les quartiers urbains ou périurbains sensibles qu'auprès de personnes isolées dans les zones plus rurales. Cette action produit un effet préventif et dissuasif sur le terrain, au contact de la population. L’indicateur 2.7 « délai moyen d’intervention de nuit » mesure les délais d’intervention nocturne des patrouilles suite à une sollicitation par appel téléphonique au centre opérationnel et de renseignement de la gendarmerie (CORG). Il illustre, sur un territoire très étendu, une qualité de service rendue aux usagers et révèle l’efficacité de la permanence opérationnelle et la pertinence du maillage territorial.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### INDICATEUR 2.1 : Taux d’élucidation ciblés
 
@@ -2710,7 +2632,6 @@ Précisions méthodologiques
 Périmètre National (métropole, outre-mer, gendarmeries spécialisées). Mode de calcul Sous-indicateur 2.21 = nombre annuel de personnes mises en cause, par la gendarmerie, pour les index de l’état 4001 relatifs aux trafics et reventes de produits stupéfiants (index 55 et 56). Sous-indicateur 2.22 = nombre annuel de procédures réalisées par la gendarmerie, pour l’index 70 de l’état 4001 relatif à l’aide à l’entrée, à la circulation et au séjour irrégulier d’un étranger. Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 85 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2759,7 +2680,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 Les prévisions et cibles ont été déterminées en tenant compte des orientations et objectifs ministériels, des résultats obtenus en 2013, des tendances en 2014, et des réalités opérationnelles.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Afin d’orienter à la hausse le taux de couverture des cambriolages et les taux de signalisation papillaire ou biologique, la gendarmerie nationale :
 
@@ -2811,7 +2731,6 @@ Précisions méthodologiques
 Périmètre Unités de gendarmerie départementale de métropole.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 87 -->
 
 Mode de calcul Volume horaire annuel d’activités exécutées à l’extérieur des unités, rapporté au volume horaire annuel d’activité des unités de gendarmerie. Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
@@ -2848,7 +2767,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 Avec près de 13 500 personnels, la gendarmerie mobile (GM) est un acteur essentiel de l’engagement opérationnel de la gendarmerie nationale. Force militaire spécialisée dans le maintien de l’ordre public, elle intervient sur l’ensemble du spectre des crises : maintien de l’ordre et rétablissement de l’ordre, jusqu’aux situations les plus dégradées (violences urbaines, situations insurrectionnelles). Elle opère ainsi en métropole, outre-mer et en opérations extérieures, dans des conditions parfois difficiles qui exigent des unités aguerries. La GM assure par ailleurs de nombreuses autres missions et en particulier l’appui aux unités territoriales dans la lutte contre la délinquance et l’insécurité. Ainsi, les escadrons de gendarmerie mobile (EGM) constituent un facteur clé dans les dispositifs de lutte contre les cambriolages, les zones de sécurité prioritaire (ZSP), la surveillance des zones d’affluence saisonnière. La qualité de ces engagements résulte d’une solide formation continue, individuelle et collective. A cet égard, la gendarmerie nationale dispose de structures d’entraînement dédiées et y procède régulièrement à l’évaluation de ses unités. La gendarmerie mobile est donc fortement sollicitée : en 2013, l’emploi des escadrons de GM s’établit en moyenne à 219 jours, dont 170 jours de déplacement.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Dans ce contexte, l’optimisation de l’emploi des forces mobiles consiste à concilier :
 
@@ -2899,7 +2817,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 89 -->
 
 Précisions méthodologiques
 
@@ -2938,7 +2855,6 @@ L’indicateur 4.2 « indice d’efficacité du dépistage d’alcoolémie sur l
 L’indicateur 4.3 « indice d’efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiant ». Il mesure l’efficacité de l’action opérationnelle des unités face aux risques d’accidents impliquant la consommation de produits stupéfiants comme cause ou facteur aggravant.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 L’indicateur 4.4 « indice d’efficacité des opérations de contrôle de vitesse dans les zones accidentogènes ». Il mesure l’efficacité de l’action opérationnelle des unités face aux risques d’accidents impliquant la vitesse comme cause ou facteur aggravant.
 
@@ -2985,7 +2901,6 @@ Précisions méthodologiques
 Périmètre National (métropole, outre-mer, gendarmeries spécialisées). Mode de calcul Evolution annuelle du nombre d’infractions d’alcoolémie relevées rapportée à l’évolution annuelle du nombre d’accidents corporels impliquant la consommation d’alcool. Sources des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 91 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3032,7 +2947,6 @@ Précisions méthodologiques
 Périmètre National (métropole, outre-mer, gendarmeries spécialisées). Modes de calcul Evolution annuelle du nombre d’excès de vitesse enregistré par les équipements de terrain embarqués du contrôle automatisé rapportée à l’évolution annuelle du nombre d’accidents corporels impliquant le facteur vitesse. Sources des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3069,7 +2983,6 @@ Source des données service de l’achat des équipements et de la logistique de
 Les prévisions et la cible ont été déterminées en tenant compte des orientations et objectifs ministériels, des résultats obtenus en 2013, des tendances en 2014 et des réalités opérationnelles.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 93 -->
 
 Afin de contenir la baisse du taux de disponibilité des véhicules liée au vieillissement du parc et à la baisse du budget consacré au maintien en condition opérationnelle, la gendarmerie :
 
@@ -3126,7 +3039,6 @@ Source des données Direction générale de la gendarmerie nationale (DGGN), dir
 Les prévisions et la cible ont été déterminées en tenant compte des résultats obtenus en 2013, et des objectifs de la gendarmerie nationale relatifs à l’optimisation de son parc immobilier.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 La colocalisation du lieu de travail et du lieu d'habitation des gendarmes ne permet pas toujours, au gré de la variation des effectifs mis en place, de répondre instantanément au besoin en logements dans les casernes existantes. Cette adaptation temporaire est réalisée par la prise à bail de logements hors caserne, qui demeure l'exception. Cependant, afin de maintenir une baisse annuelle de 3 % du coût annuel des loyers hors caserne, le P.152 poursuit une politique volontariste illustrée par :
 
@@ -3161,7 +3073,6 @@ La loi du 3 août 2009 relative à la gendarmerie nationale rappelle son statut 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 95 -->
 
 Précisions méthodologiques
 
@@ -3202,7 +3113,6 @@ Direction générale de la gendarmerie nationale (DGGN), direction des soutiens 
 Les prévisions et la cible ont été déterminées en tenant compte des résultats obtenus en 2013, des tendances en 2014, et de l’évolution de l’engagement de la gendarmerie en opérations extérieures (OPEX). Au regard de l’évolution géostratégique, il demeure difficile de fixer une cible pour les années à venir. Pour autant, le suivi des OPEX s’inscrit dans une stratégie du P152 à l’international et permet également de maintenir et d'affirmer la capacité de la gendarmerie à agir en tout temps et en tout lieu sur l’ensemble du spectre paix, crise, guerre.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3235,7 +3145,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 152 Gendarmerie nationale 97 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3266,7 +3175,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p098-t237 pages=98 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3289,7 +3197,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 152 Gendarmerie nationale 99 -->
 
 ### DÉPENSES FISCALES3
 
@@ -3320,7 +3227,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3358,7 +3264,6 @@ Le plan de modernisation des systèmes d’information et de communication (SIC)
 Pour réhabiliter le parc immobilier de la gendarmerie nationale, malgré un contexte budgétaire contraint, un plan de réhabilitation immobilier sera financé dans un délai d'exécution de 6 ans, sur la période 2015-2020. 70 M€ en AE permettront de financer dès la première année du plan de réhabilitation environ trente opérations de réhabilitation lourde et de mise aux normes de casernes, dont notamment les secondes phases de réfection du clos et du couvert des casernes de Bouliac et de Gap.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 101 -->
 
 <!-- tableau id=p101-t143 pages=101 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -3410,7 +3315,6 @@ Pour la catégorie des sous-officiers, l’écart entre les sorties et les dépa
 -le recul de l’âge moyen d’entrée dans le corps des sous-officiers, compliquant pour certains les chances de réussir leur reconversion dans le milieu civil en cas de sortie trop tardive ; - à taux d’attrition inchangé, la hausse des recrutements entraîne mécaniquement une augmentation des départs en période de formation initiale.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Le plafond d’emplois 2015 du programme s’élève à 97 215 ETPT, répartis dans 6 catégories d’emplois par métier et/ou statut :
 
@@ -3447,7 +3351,6 @@ Par rapport à 2014, le plafond d’emplois fait l’objet d’une augmentation 
 -279 ETPT, transférés au profit du programme 176 « Police nationale » dans le cadre de la mise en œuvre des secrétariats généraux pour l'administration du ministère de l'intérieur (SGAMI).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 103 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3518,7 +3421,6 @@ Dans la ligne « Autres » figurent notamment les emplois :
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Le solde des transferts en 2015 de -117 ETPT a un impact de +2,6 M€ hors CAS pensions sur les dépenses de personnel de la gendarmerie nationale car les coûts des personnels entrants sont supérieurs aux coûts des personnels sortants du programme.
 
@@ -3547,7 +3449,6 @@ Le surcoût de rémunérations liées aux opérations extérieures (OPEX) fait l
 (*) y compris charges sociales hors CAS Pensions. Pour les personnels administratifs, les coûts d’entrée sont plus élevés que les coûts de sortie car l’ancienneté moyenne des personnels qui intègrent le programme est supérieure à celle de ceux qui quittent le programme. Personnels militaires Pour les personnels militaires, les coûts d’entrée, CAS pensions compris, sont de 62 266 € pour les officiers, 47 461 € pour les sous-officiers et 24 960 € pour les volontaires. Les coûts de sortie, CAS pensions compris, sont respectivement de 131 303 € pour les officiers, 85 426 € pour les sous-officiers, et 26 456 € pour les volontaires. Personnels civils Pour le personnel civil, CAS pensions compris, les coûts d’entrée sont évalués à 47 999 € pour les personnels administratifs et 41 579 € pour les personnels techniques. Les coûts de sortie CAS pensions compris sont évalués à 45 136 € pour les personnels administratifs et à 43 338 € pour les personnels techniques. Il n’y a pas d’évaluation du coût d’entrée pour les ouvriers d’État, aucun recrutement n’étant prévu pour cette catégorie d’emploi en 2015.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 105 -->
 
 #### COUTS MOYENS
 
@@ -3585,7 +3486,6 @@ Une enveloppe de 16,08 M€ (hors CAS pensions) est prévue pour les mesures cat
 Le GVT positif est déterminé par comparaison de la masse salariale des présents-présents, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point et aux mesures catégorielles. Le GVT positif est estimé à +52,66 M€ (le GVT indiciaire est de 1,69%). Le GVT négatif est estimé à -51,47 M€. Il résulte principalement du remplacement des départs définitifs par des primo-recrutements. Le GVT solde est estimé à +1,19 M€.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p106-t150 pages=106 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -3633,12 +3533,10 @@ Les crédits de l’action sociale pour le personnel militaire restent regroupé
 Renouvellement partiel du parc des terminaux informatiques (8,4 M€ AE) Le parc bureautique de la gendarmerie est composé de 43 134 micro-ordinateurs de bureau, 17 886 micro-ordinateurs portables, 7 777 stations multi-services et 7 200 terminaux informatiques embarqués (TIE). Ces ordinateurs sont utilisés tant dans le domaine du service que dans celui de la gestion. 8,4 M€ AE seront consacrées à leur renouvellement dont 1,2 M€ d'AE pour couvrir le risque de panne des matériels hors garantie (plus de 88,3 % de portables). Les acquisitions permettront de renouveler partiellement le parc bureautique et par là même, de poursuivre l’intégration des nouvelles applications « métier » et des équipements spécifiques.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 107 -->
 
 Système d'information géographique (SIG, 0,6 M€ AE) La mise en place du socle SIG commun à la police et à la gendarmerie nationales, nécessite d’engager 0,3 M€ AE en 2015. En outre, 0,3 M€ AE seront consacrées à la mise à jour des données cartographiques de la plateforme dédiée. Infrastructure de production mutualisée et secourue (IPMS, 3,7 M€ AE) La plate-forme centrale d'exploitation de Rosny-sous-Bois et la plate-forme de secours implantée à Nogent-sur-Marne hébergent l'ensemble des applications opérationnelles indispensables à l'exécution des missions de la gendarmerie nationale, ainsi que certains systèmes d'information opérationnels communs de la police et de la gendarmerie. L'objectif est d'assurer la meilleure qualité de service au profit des utilisateurs des systèmes d'information et de communication jusqu'au niveau des unités élémentaires. A cette fin, la gendarmerie nationale développe une stratégie de continuité de service pour ses applications informatiques, à travers la mise en œuvre d'un plan de continuité d'activités (PCA) associé à un plan de reprise d'activités (PRA) conduisant au respect des niveaux de criticité des applications centrales. Le remplacement du parc des serveurs de ces deux plates-formes ainsi que leur maintien en condition opérationnelle constituent une priorité afin d'éviter leur obsolescence. En 2015, 3,7 M€ AE leur seront consacrées. Le système d'information opérationnel BDSP (2,3 M€ AE) Déployée à partir de 2008, la base de données de sécurité publique (BDSP) est un fichier de renseignement administratif et de gestion opérationnelle des événements. En 2014, il sera nécessaire d'engager 2,3 M€ AE pour son maintien en condition opérationnelle (MCO). Le système d'information opérationnel TAJ (0,4 M€ AE) Issu des fichiers du système judiciaire de documentation et d’exploitation (JUDEX) de la gendarmerie nationale et du système de traitement des infractions constatées (STIC) de la police nationale, le système de traitement des antécédents judiciaires (TAJ) est un outil de rapprochement judiciaire. En 2014, 0,2 M€ AE devront être engagées pour son maintien en condition opérationnelle et 0,2 M€ AE pour la mise à niveau de l’infrastructure informatique. Le système d'information opérationnel FAED (1,2 M€ AE) Le fichier automatisé des empreintes digitales (FAED) nécessite des évolutions qui ont fait l’objet d’engagements budgétaires importants en 2014. Le maintien en condition opérationnelle pour l’année 2015 représente un engagement d’environ 0,8 M€. La finalisation des engagements d’évolution est estimée à 0,4 M€. Le coût global de ces opérations nécessitera l'engagement de 1,2 M€ AE. Le système de gestion des ressources humaines Agorha (1,5 M€ AE) Le système d’information de gestion des ressources humaines (SIRH) Agorha constitue l'une des briques de base du système d'information de la gendarmerie. Il sera nécessaire d'engager 0,9 M€ AE pour la refonte de son module de gestion de la solde des réservistes et 0,6 M€ AE pour son maintien en condition opérationnelle. Déploiement de réseaux de radiocommunication numérique communs aux services d'urgence et de sécurité aux Antilles (0,8 M€ AE) S'inscrivant dans la mutualisation des moyens de l'État, le déploiement de réseaux numériques aux Antilles vise à apporter des services de communication performants reposant sur une infrastructure adaptée aux risques naturels particuliers auxquels sont confrontés ces départements, tout en répondant à l’exigence de remise à niveau du système de radiocommunication actuellement déployé par les forces de sécurité.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Avec pour objectif une mise en service effective en 2015 pour la Martinique et en 2016 pour la Guadeloupe, ce projet nécessite l'engagement de 0,8 M€ AE en 2015 pour l'acquisition des terminaux et autres équipements spécifiques. Ce montant complète la contribution des autres acteurs (ministère des outre-mer, direction générale de la sécurité civile et de la gestion des crises et direction générale de la police nationale).
 
@@ -3691,7 +3589,6 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 Modification du contrat  le contrat n’a pas été modifié depuis sa signature.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 109 -->
 
 <!-- tableau id=p109-t113 pages=109 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -3747,7 +3644,6 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 ### Coût total de l’opération sur la durée du contrat : 415 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### Mise à disposition du bien immobilier : 27 juillet 2012.
 
@@ -3796,7 +3692,6 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 111 -->
 
 ### AOT-LOA / AOT DE LA VALETTE DU VAR – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
@@ -3827,7 +3722,6 @@ Partenaire : SA HLM ERILIA
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p112-t170 pages=112 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3864,7 +3758,6 @@ Les 602,7 M€ AE non couvertes par des paiements au 31/12/2014 concernent : le 
 Fin 2015, 219,5 M€ AE ouvertes en 2015 ne seront pas couvertes par des CP : le fonctionnement courant (14,8 M€) ; les moyens mobiles (29,6 M€) ; les équipements (25,2 M€) ; les SIC (31,4 M€) ; l’immobilier (103,2 M€) ; les moyens lourds de projection et d’intervention (15,3 M€).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 113 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3915,7 +3808,6 @@ Fin 2015, 219,5 M€ AE ouvertes en 2015 ne seront pas couvertes par des CP : le
 L’action 04 comprend l’ensemble des fonctions de commandement et de soutien dont la finalité est de contribuer à la réalisation des autres actions du programme. Elle a pour objet de renforcer l’efficacité d’une institution dont la performance repose pour l'essentiel sur une ressource humaine à statut militaire, en optimisant la gestion des ressources financières qui y sont consacrées (le titre 2 représente plus de 80 % de son budget) et des moyens opérationnels alloués. La gestion des budgets de fonctionnement et d’investissement de la gendarmerie nationale conditionne principalement la performance globale de l’institution dans l’accomplissement de ses missions opérationnelles.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p114-t149 pages=114 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3956,7 +3848,6 @@ La maîtrise de ce poste est conditionnée par les fluctuations des prix du marc
 Cette dépense concerne le personnel de la gendarmerie mobile mis à disposition d’une autorité civile et employé hors de sa commune d’implantation pour une durée supérieure à 12 heures. La dotation prévue en 2015 est de 22,2 M€ en AE et en CP.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 115 -->
 
 ### Alimentation des autres forces
 
@@ -3999,7 +3890,6 @@ Ce poste couvre les dépenses d’acquisition de kits salivaires ADN, de mainten
 D’un montant de 8 M€ en AE et 13,2 M€ en CP (dont 6,8 M€ de reste à payer pour 2014), les acquisitions programmées privilégient la formation à l'utilisation des moyens de force intermédiaire, destinés à limiter l'usage de l'armement létal. Elles préservent également la ressource en munitions de maintien de l’ordre. Dans ce contexte, le programme de renouvellement des cartouches des pistolets à impulsion électrique sera poursuivi, les dotations d'instruction pour les lanceurs de balles de défense seront préservées et le renouvellement des grenades lacrymogènes les plus anciennes sera reconduit. La rationalisation des stocks de munitions de maintien de l'ordre sera également poursuivie. Enfin, la valorisation des déchets de tir et des munitions obsolètes en cohérence avec la police nationale reste également un objectif pour l'année 2015.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Dépenses d'habillement 35,4 M€ en AE et 52,6 M€ en CP seront consacrés à l’habillement. Sur cette dotation, 28,7 M€ en AE seront engagés pour le marché d'externalisation de la fonction habillement dont 13,9 M€ en AE pour couvrir les droits individuels des gendarmes et 14,8 M€ en AE pour les commandes institutionnelles (paquetages écoles et réservistes). En outre, 6,7 M€ en AE sont prévus pour le renouvellement des effets des spécialistes. Systèmes d'information et de communication (68,7 M€ en AE et 66,4 M€ en CP) L’acquisition, le fonctionnement et la maintenance des moyens informatiques et radiophoniques contribuent à la coordination des unités et à l’exploitation d’applications « métier » toujours plus performantes.
 
@@ -4032,7 +3922,6 @@ D’un montant de 25,8 M€ en AE et 21 M€ en CP, ces acquisitions concernent 
 - le renouvellement des matériels et logiciels mis à disposition des spécialistes NTECH pour 2 M€ en AE. Maintenance télécom et informatique 20 M€ en AE et 22,4 M€ en CP seront consacrés au MCO informatique. 8 M€ en AE seront dédiés au MCO des réseaux numériques de télécommunication, dont 0,6 M€ en AE pour la contribution de la gendarmerie au réseau mutualisé « Infrastructure nationale partageable des transmissions » (INPT). 12 M€ en AE seront affectés au MCO d’une trentaine de systèmes informatiques différents (applications métiers, FAED, ESTESIC, anti-virus, serveurs, plateforme cartographique…) Immobilier (640,4 M€ en AE et en CP) Liées au maillage et à la permanence de son action sur 95 % du territoire, les dotations relatives à l’immobilier représentent près de 60 % du fonctionnement de la gendarmerie.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 117 -->
 
 ### Loyers budgétaires
 
@@ -4069,7 +3958,6 @@ En 2015, 16,6 M€ en AE et en CP sont programmés pour couvrir les parts financ
 D’un montant de 129,6 M€ AE et 87,6 M€ CP, les dépenses d’investissement (titre 5) concernent principalement les moyens mobiles et l’immobilier. Moyens mobiles (41,4 M€ en AE et 28 M€ en CP) La gendarmerie s’appuie sur un parc de près de 26 500 véhicules opérationnels afin de dissuader la délinquance, répondre aux attentes de la population et des élus, veiller les axes de communication, contrôler les flux de personnes et de marchandises et garantir la continuité de la réponse de l'État.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 En 2015, 41,4 M€ en AE et 28 M€ en CP seront consacrés à l'acquisition de plus de 2 000 véhicules légers et de motocyclettes. Ces acquisitions seront principalement destinées aux missions de sécurité publique et de sécurité routière. Equipement (0,7 M€ en AE et 2,6 M€ en CP) 0,7 M€ en AE et 2,6 M€ en CP permettront l’acquisition de matériel dans le domaine de la police technique et scientifique. Systèmes d'information et de communication (2 M€ AE et 1,7 M€ CP) 2 M€ en AE et 1,7 M€ en CP seront consacrés à l’évolution des systèmes informatiques de la gendarmerie. Immobilier (80 M€ en AE et 48,1 M€ en CP) Acquisitions et constructions immobilières (14,6 M€ CP) 14,6 M€ en CP seront destinés au paiement des engagements réalisés avant 2015. Opérations immobilières PPP – Investissement  (0,7 M€ AE et 9,1 M€ CP) 0,7 M€ en AE et 9,1 M€ en CP seront consacrés à la couverture de la maintenance immobilière des AOT de la gendarmerie. Maintenance lourde – réhabilitation (79,3 M€ AE et 24,4 M€ CP) 79,3 M€ en AE et 24,4 M€ en CP seront consacrés à la maintenance immobilière du parc domanial afin de rénover près de 3 000 logements. 70 M€ permettront de financer la première année d’un plan de réhabilitation de 6 ans du parc domanial de la gendarmerie (2015-2020). Une trentaine d'opérations de réhabilitation lourde et de mise aux normes de casernes seront engagées, dont notamment les secondes phases de réfection du clos et du couvert des casernes de Bouliac et de Gap. En complément, 9,3 M€ AE permettront la réalisation d’opérations de maintenance corrective visant à enrayer la dégradation du parc et le lancement des études pour la réhabilitation des bâtiments de 1982 de la caserne de Melun.
 
@@ -4078,7 +3966,6 @@ En 2015, 41,4 M€ en AE et 28 M€ en CP seront consacrés à l'acquisition de 
 En application du décret n° 93-130 du 28 janvier 1993, une subvention d'investissement peut être accordée aux collectivités territoriales qui financent des opérations immobilières de construction de casernements de gendarmerie. Cette aide en capital représente 20 % des coûts plafonds des opérations réalisées par les communes dont la population est inférieure ou égale à 10 000 habitants et qui ne bénéficient pas du concours financier d’une ou plusieurs autres collectivités. Le programme est alors limité à 20 EUL (équivalents unité-logement). Elle est de 18 % dans les autres cas, le programme ne pouvant alors excéder 40 EUL. Le coût de référence utilisé pour le calcul de la subvention est le coût-plafond de l’EUL, il est revalorisé trimestriellement selon l’indice INSEE du coût de la construction (ICC). Cet EUL correspond à un logement nu pour 75 % et à une quote-part de locaux de service et techniques pour 25 %. Il est compté un EUL par gendarme d'active et un EUL par fraction de trois gendarmes-adjoints volontaires. L'autorisation juridique correspond au montant de subvention attribué à la collectivité territoriale, sur demande de celle-ci, avant le début des travaux. En 2015, un montant de 6 M€ en AE est alloué à cet effet. 8,7 M€ en CP seront consacrés au paiement des engagements réalisés avant 2015. Les modalités de paiement peuvent prendre deux formes. La première est un paiement en deux fractions (les deux tiers sont réglés à la mise hors d’eau des bâtiments et le tiers restant à la livraison). La seconde est un paiement global à la livraison. En 2015, la livraison de 21 opérations comportant 208 logements et 50 hébergements destinés aux gendarmes adjoints volontaires est prévue.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 119 -->
 
 ### FONDS DE CONCOURS ET ATTRIBUTION DE PRODUITS
 
@@ -4094,7 +3981,6 @@ Au total, 37,6 M€ devraient être perçus au cours de l’exercice 2015 sur le
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 ANALYSE DES COÛTS PLF 2015 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4151,7 +4037,6 @@ A l’intérieur du programme, les déversements internes sont matérialisés pa
 La flèche rouge épaisse « entrante » formalise ici les déversements dont bénéficie le programme 152. En effet, l’activité du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission AGTE, ainsi que celles des programmes 178 « Préparation et emploi des forces » et 212 « Soutien de la politique de la défense » du ministère de la défense, et 309 « Entretien des bâtiments de l’État » du ministère de l’économie et des finances, concourent à l’action de la gendarmerie nationale.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 152 Gendarmerie nationale 121 -->
 
 <!-- tableau id=p121-t157 pages=121 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -4212,7 +4097,6 @@ La flèche rouge épaisse « entrante » formalise ici les déversements dont b�
 Les règles et conventions adoptées lors de la préparation du PAP 2015 du programme « Gendarmerie nationale » se caractérisent par leur stabilité méthodologique.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 ANALYSE DES COÛTS PLF 2015 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -4232,7 +4116,6 @@ Le programme bénéficie des déversements de crédits suivants :
 Le montant total des crédits du programme « Gendarmerie nationale », après déversements, s’établit à 8 284 M€ en coût complet, contre un coût direct de 8 099 M€, soit un écart de 2,3 % au PLF 2015, qui est stable par rapport à celui du PLF 2014 (2,1 %).
 
 <!-- p. 123 -->
-<!-- entete-page: PROGRAMME 207 -->
 
 # Sécurité et éducation routières
 
@@ -4251,7 +4134,6 @@ Le montant total des crédits du programme « Gendarmerie nationale », après d
 <!-- /sommaire -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et éducation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4270,7 +4152,6 @@ Le programme 207 a pour finalité de lutter contre l’insécurité routière et
 - un enjeu économique, la charge financière de l’insécurité routière étant estimée à 22,9 milliards d’euros en 2012. Le délégué à la sécurité et à la circulation routières, responsable du programme 207, est le chef de file de l’action des différents services de l’État dans leur lutte contre l’insécurité routière. L’action de l’État en la matière, qui est décrite dans un document de politique transversale spécifique, s’inscrit dans les orientations fixées par le comité interministériel de la sécurité routière (CISR). Ces orientations visent trois déterminants fondamentaux de l’insécurité routière : le conducteur, la route et le véhicule. Le programme 207 sert ainsi de cadre aux actions menées par l’État et ses partenaires qui ont permis de sauver 36 000 vies entre 2000 et 2013. La politique publique menée ces dix dernières années en matière de sécurité routière sera intensifiée en 2015 afin d’atteindre le nouvel objectif fixé par le Gouvernement visant à ne pas déplorer plus de 2 000 victimes sur les routes à la fin de la décennie. Cet objectif a été fixé à l’occasion de la relance des travaux du conseil national de la sécurité routière (CNSR), instance de concertation chargée d’impulser de nouvelles orientations et axes de travail afin d’œuvrer à la diminution de la mortalité sur les routes. L’analyse de l’accidentalité routière appelle, en 2015, des interventions particulièrement ciblées sur les thématiques suivantes : les jeunes et l’éducation routière, la lutte contre les excès de vitesse, l’alcoolémie et les stupéfiants sur la route, la sécurité des deux-roues motorisés. Concernant les jeunes et l’éducation routière, la politique de prévention et de formation menée ces dernières années auprès des 18-24 ans sera poursuivie et accentuée en 2015 dans le cadre de la réforme du permis de conduire annoncée en juin 2014 par le ministre de l’intérieur. Pour cela, des actions de sensibilisation seront notamment menées et développées en partenariat avec les équipes éducatives du primaire au lycée. Une attestation scolaire de sécurité routière de niveau 3 sera ainsi créée en 2015 pour les élèves des classes de seconde. La conduite accompagnée sera promue, et, par ailleurs, afin de réduire les délais d’obtention du permis de conduire et donc son coût, une réorganisation en profondeur du service public du permis de conduire sera menée en 2015. Cette réorganisation portera, notamment, sur les examens théoriques et une partie des examens du groupe lourd qui seront confiés à des partenaires agréés. L’activité des inspecteurs du permis de conduire et de la sécurité routière sera ainsi recentrée sur les examens du permis B pour répondre aux besoins croissants des usagers. La lutte contre l’alcool et les stupéfiants, qui constituent l’une des premières causes de mortalité sur la route, sera poursuivie. Les campagnes de communication et d’information à destination du grand public seront pérennisées avec, comme leviers, l’implication collective et le contrôle social afin de modifier les comportements. Des actions seront de nouveau organisées, comme chaque année, à l’occasion de manifestations festives rassemblant un jeune public.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 207 Sécurité et éducation routières 125 -->
 
 Enfin, le bilan de l’accidentalité des deux-roues motorisés, qui représentent 23 % de la mortalité routière pour seulement 2 % du trafic justifie l’intensification des actions de sensibilisation dans ce domaine. La politique menée en faveur de la sécurité des deux-roues motorisés a été complétée, au plan juridique, par l’instauration en janvier 2013 de nouvelles catégories de permis de conduire pour les cyclomoteurs (AM) et les motocyclettes de moyenne cylindrée (A2), mesures qui feront l’objet prochainement d’un premier retour d’expérience en terme d’efficacité. Le programme 207 est structuré en trois actions :
 
@@ -4292,7 +4173,6 @@ Enfin, le bilan de l’accidentalité des deux-roues motorisés, qui représente
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4334,7 +4214,6 @@ L’enjeu est de créer les conditions favorables à l’obtention du permis de 
 - d’une meilleure qualité d’accueil des candidats.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité et éducation routières 127 -->
 
 L'objectif est également d’augmenter le taux de réussite des candidats dès la première présentation à l'examen du permis de conduire, traduisant une amélioration de la qualité de la formation avec, pour conséquence, une diminution significative de la sinistralité des conducteurs novices mais également un coût maîtrisé de l'examen pour les candidats. Les leviers d'actions sont :
 
@@ -4387,7 +4266,6 @@ Par construction, l’indicateur ne prend pas en compte les délais supérieurs 
 La réduction des délais de passage du permis de conduire B constitue l’un des objectifs majeurs de la réforme du permis de conduire annoncée par le ministre de l’intérieur le 13 juin 2014. Ce délai doit être ramené à 45 jours à l’horizon 2016 et maintenu les années suivantes. Pour atteindre cet objectif, plusieurs mesures seront mises en place, notamment le passage de 12 à 13 examens B par jour pour un inspecteur (été 2014) et l’externalisation des examens ETG (épreuve théorique générale) et permis du groupe lourd (été 2015). Ces mesures devraient permettre de réduire significativement les délais d’attente dès 2015 et d’atteindre l’objectif de 45 jours en 2016.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### INDICATEUR 2.2 : Coût unitaire d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière
 
@@ -4441,7 +4319,6 @@ Les quatre variables de cet indicateur sont les suivantes :
 - la part du CAS Pensions de la masse salariale liée à l’activité « Examens du permis de conduire » imputée jusqu’en 2014 sur le programme 207 mais relevant, à compter de 2015, du programme 216. La DSCR se fixe comme objectif sur la période 2015-2017 de maîtriser les dépenses de fonctionnement et de personnel hors CAS Pensions consacrées à l’activité « Examens » (l’évolution de la part « CAS Pensions » étant difficilement prévisible). Sur la même période, les mesures de la réforme du permis de conduire annoncées par le ministre de l’intérieur en juin 2014 visent à permettre de recentrer l’activité des personnels de l’éducation routière sur les examens pratiques de la catégorie B pour réduire significativement les délais d’attente d’une place d’examen notamment après un échec. L’objectif est d’augmenter le nombre de permis délivrés. La stabilisation des dépenses et l’augmentation du nombre de permis délivrés doivent ainsi permettre de baisser de manière substantielle la valeur de cet indicateur pour atteindre les 50 € à l’horizon 2017.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité et éducation routières 129 -->
 
 ### INDICATEUR 2.3 : Taux de conducteurs novices parmi les conducteurs impliqués dans un accident corporel
 
@@ -4472,7 +4349,6 @@ Les données 2013 ont été consolidées par rapport à celles figurant au RAP 2
 Les mesures engagées dans le cadre de la réforme du permis de conduire, notamment la mise en place d'une sensibilisation systématique à la sécurité routière au lycée, les nouvelles épreuves théoriques à l'examen du permis de conduire et le développement de la conduite accompagnée auront un effet progressif faisant baisser l'accidentalité des conducteurs novices.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4501,7 +4377,6 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 207 Sécurité et éducation routières 131 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -4528,7 +4403,6 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p132-t237 pages=132 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4551,7 +4425,6 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et éducation routières 133 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4580,7 +4453,6 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 A l’occasion du rattachement de la politique de sécurité et d’éducation routières (SER) au ministère de l’intérieur, l’ensemble des crédits et des emplois correspondants au programme 207 sont transférés au programme 216. Une action dédiée du programme 216 accueille le titre 2 SER, ce qui permet de le suivre spécifiquement dans les documents budgétaires. Cette mesure intègre également le transfert des crédits des vacations commissions médicales pour le brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER) pour le titre 2.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p134-t170 pages=134 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4615,7 +4487,6 @@ A l’occasion du rattachement de la politique de sécurité et d’éducation r
 Les restes à payer au 31/12/2014 seront intégralement réglés en 2015. Ces engagements concernent principalement des dépenses de communication et des investissements dans les centres d’éducation routière.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et éducation routières 135 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4656,7 +4527,6 @@ La politique de sécurité routière requiert :
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### 1) Fonctionnement courant du programme (0,79 M€ en AE et en CP)
 
@@ -4695,7 +4565,6 @@ Les observatoires locaux de l’accidentologie routière, mis en place en 2006, 
 La DSCR confie à des partenaires publics et privés la conduite d’études permettant d’approfondir et de développer les connaissances en matière de sécurité routière sous différents aspects (économique, comportemental, sociologique, juridique, technologique, etc.). La DSCR participe ainsi, annuellement, aux études pré-réglementaires de l’Union technique de l’automobile et du cycle (UTAC). Les conventions passées entre la DSCR et l’UTAC couvrent environ 70 % du coût des études et essais pré-réglementaires et 30 % du coût des installations d’essais réglementaires permettant de prendre en compte l’évolution des méthodologies d’essais et de contrôle issues des directives de l’Union européenne. Des études liées à la sécurité routière sont également confiées au réseau scientifique et technique du MEDDE qui en assure le pilotage. Depuis 2014, les services demandeurs peuvent s’adresser au Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA) et au centre de prestations et d’ingénierie informatiques. Les crédits nécessaires au CEREMA sont mis à sa disposition par convention (titre 6). Les dépenses sont estimées, en titre 6, à 1,36 M€ en AE et en CP. Par ailleurs, pour mener à bien ces études, les services peuvent être amenés à faire l’acquisition de matériels et à externaliser des prestations très spécialisées, notamment dans le domaine informatique. Aussi, des crédits sont-ils délégués au réseau scientifique et technique à hauteur de 0,25 M€ (titre 3).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et éducation routières 137 -->
 
 ### ACTION n° 02 Démarches interministérielles et communication
 
@@ -4740,7 +4609,6 @@ Les dépenses pour la communication en direction du grand public se répartissen
 - 0,34 M€ pour les évaluations et enquêtes. Campagnes nationales de mobilisation : 8,99 M€ en AE et en CP La communication en direction du grand public de la sécurité routière est centrée sur des campagnes de communication nationales. Les thèmes de campagne et les publics visés sont définis en s’appuyant sur les décisions du comité interministériel de la sécurité routière (CISR) et au regard de l’accidentologie analysée par l’ONISR en fin d’année 2013. Le coût moyen d’une campagne se répartit entre, d’une part, la conception des supports (1/3), et d’autre part, l’achat d’espace (2/3).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Le coût de conception des supports varie en fonction du média visé. Ces supports peuvent être, dans certains cas, réutilisés d’une année sur l’autre afin de réduire le coût de la campagne. Le coût d’achat d’espace publicitaire est la résultante d’une combinaison de plusieurs médias, ayant des coûts variables. Par exemple :
 
@@ -4769,7 +4637,6 @@ Financement de l’action locale et animation du réseau local (8,18 M€ en AE 
 - des entreprises menant des actions de prévention et de formation dans le cadre de partenariats (chartes, plans de prévention du risque routier) ;
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et éducation routières 139 -->
 
 - des collectivités locales (projets mis en œuvre sur l’initiative des collectivités locales notamment les « maisons de la sécurité routière ») ;
 
@@ -4801,7 +4668,6 @@ Cette action a pour objet la mise en œuvre d’une formation continue à la sé
 - le renforcement, en liaison avec l’éducation nationale, des enseignements en milieu scolaire préalables aux attestations délivrées : attestation de première éducation à la route (APER), attestation scolaire de sécurité routière (ASSR), brevet de sécurité routière (BSR) et attestation de sécurité routière (ASR).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Un effort particulier continue d’être réalisé en direction des jeunes de 16 à 25 ans à travers la poursuite du dispositif du permis à un euro par jour mis en place en partenariat avec les banques et les écoles de conduite. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4849,7 +4715,6 @@ Fonctionnement des cellules d’éducation routière et entretien des centres d�
 - des visites médicales dans le cadre des commissions médicales d’aptitude et des visites des personnes handicapées pour un montant prévu de 0,32 M€ en 2015.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et éducation routières 141 -->
 
 Ces coûts concernent notamment :
 
@@ -4878,7 +4743,6 @@ Formations initiales des personnels des services déconcentrés : 1,2 M€ en AE
 Ce dispositif permet aux jeunes de 16 à 25 ans d’étaler le coût de leur formation à la conduite automobile sur plusieurs mois. Il s’agit d’un prêt à taux zéro accordé par les établissements bancaires, l’État prenant en charge les frais financiers en payant directement les intérêts aux banques. En 2013, près de 90 000 jeunes ont ainsi pu bénéficier d’un prêt « Permis à un euro par jour ».
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Dans le cadre de la réforme du permis de conduire annoncée le 13 juin 2014, l’État a décidé d’accentuer son effort sur ce dispositif en l’ouvrant aux candidats ayant subi un échec à l’examen et en créant un prêt de « complément » de 300 €, éventuellement cumulable avec les montants des quatre tranches existantes (600, 800, 1 000 et 1 200 €). Ces deux mesures, qui devraient être effectives à l’automne 2014, auront un impact sur le nombre de dossiers financés et sur la répartition entre tranche de prêts par rapport aux précédents exercices. L’objectif, pour l’exercice 2015, est de financer 23 750 prêts par trimestre, soit 95 000 prêts par an, dont 1 000 cautionnés par l’État. Paiement des intérêts aux organismes bancaires : 4,95 M€ en AE et en CP Sur la base de cet objectif et d’une hypothèse d’un taux de référence (emprunts d’État à 2 ans) à 0,75 % sur l’année 2015, le budget prévisionnel destiné au paiement des intérêts est de 4,95 M€. Cautionnement des prêts par l’État : 0,1 M€ en AE et en CP Pour les jeunes exclus du crédit bancaire et inscrits dans une démarche de formation ou d’accès à l’emploi, l’État prend également en charge le cautionnement du prêt « Permis à un euro par jour ». Ce cautionnement est assuré par la Caisse des dépôts et consignations (CDC) à travers le fonds de cohésion sociale. Une dotation annuelle est versée à la CDC afin de couvrir :
 
@@ -4913,7 +4777,6 @@ Dans le cadre de la réforme du permis de conduire annoncée le 13 juin 2014, l�
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 207 Sécurité et éducation routières 143 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4954,7 +4817,6 @@ P216 Conduite et pilotage des politiques de l’intérieur
 A l’intérieur du programme, les déversements internes sont matérialisés par un trait fin. Les déversements externes (impliquant deux programmes différents au sein du ministère de l’intérieur) et les déversements extérieurs (impliquant d’autres ministères) sont matérialisés par un trait épais. La flèche rouge épaisse « entrante » formalise ici les déversements dont bénéficie le programme 207. En effet, l’activité du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission AGTE, ainsi que celles des programmes 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » du ministère de l’écologie, 333 « Moyens mutualisés des administrations déconcentrées » des services du
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et éducation routières Programme n° 207 ANALYSE DES COÛTS PLF 2015 -->
 
 Premier ministre et 309 « Entretien des bâtiments de l’État » du ministère de l’économie et des finances, concourent à l’action du programme 207. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
@@ -5010,7 +4872,6 @@ Premier ministre et 309 « Entretien des bâtiments de l’État » du ministèr
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 207 Sécurité et éducation routières 145 -->
 
 ### ÉVOLUTION DU MODÈLE
 
@@ -5029,7 +4890,6 @@ Les actions de politique publique du programme font l’objet de plusieurs déve
 Ainsi, le montant total des crédits du programme « Sécurité et éducation routières », après déversements, s’établit à 227,2 M€ en coût complet, contre un coût direct de 44,9 M€.
 
 <!-- p. 147 -->
-<!-- entete-page: PROGRAMME 161 -->
 
 # Sécurité civile
 
@@ -5048,7 +4908,6 @@ Ainsi, le montant total des crédits du programme « Sécurité et éducation ro
 <!-- /sommaire -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5065,7 +4924,6 @@ Le PLF 2015 est le deuxième pour lequel le programme 161 « Sécurité civile �
 \1. par le rapprochement des flottes d’hélicoptères de la sécurité civile et de la gendarmerie nationale, en coordination avec les autres acteurs ministériels concernés ; 2. avec la création au 1er janvier 2014 du service des achats, de l’équipement et de la logistique de la sécurité intérieure (SAELSI) ; ce service commun à la direction générale de la police nationale (DGPN), à la direction générale de la gendarmerie nationale (DGGN) et à la DGSCGC permettra de mutualiser les procédures d’achats en améliorant la qualité du service pour les utilisateurs. Cette création a donné lieu à des transferts d’effectifs vers cette nouvelle unité. Dans sa mission de planification et de gestion des crises, la DGSCGC structure son action autour de l’engagement opérationnel (colonnes de renfort) et de la préparation opérationnelle (exercices, réseaux d’alerte, équipements).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 161 Sécurité civile 149 -->
 
 Dans ce domaine également, les orientations prises en 2014 seront reconduites en 2015 :
 
@@ -5078,7 +4936,6 @@ Dans ce domaine également, les orientations prises en 2014 seront reconduites e
 ### INDICATEUR 1.1 Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité civile Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 <!-- tableau id=p150-t118 pages=150 -->
 |  |  |
@@ -5098,7 +4955,6 @@ Dans ce domaine également, les orientations prises en 2014 seront reconduites e
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 151 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5133,7 +4989,6 @@ Les départements méditerranéens sont :
 Vaucluse, - pour le Languedoc-Roussillon : l’Aude, le Gard, l’Hérault, la Lozère, les Pyrénées-Orientales, - pour la Corse : la Haute-Corse et la Corse-du-Sud,
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 - pour Rhône-Alpes : l’Ardèche et la Drôme.
 
@@ -5173,7 +5028,6 @@ Le marché de maintien en condition opérationnelle de la flotte d’avions de l
 L’objectif n° 2 traduit la dualité des missions de la direction générale de la sécurité civile et de la gestion des crises (DGSCGC) dans le déploiement des hélicoptères. Il lui appartient, tout d’abord, de faire en sorte que l’immobilisation des appareils pour des raisons de maintenance soit la plus réduite possible, ce qui est l’objet de l’indicateur 2.1 « Taux de disponibilité des hélicoptères par flotte en base ». Le cycle de programmation des visites dépend de l'activité opérationnelle (heures de vol), de l'ancienneté de la machine (visites plus longues pour remplacer certaines pièces) et du besoin d'aménagements spécifiques liés à la sécurité. Il lui appartient ensuite, de satisfaire à sa mission opérationnelle de secours à personne en milieux difficiles. L’indicateur 2.2 « Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours » permet de mesurer la participation d’équipes médicales aux missions de secours héliportées. Le niveau de cette participation est un facteur significatif d’efficacité des interventions et de qualité des soins à apporter aux personnes secourues sur place ou en cours de transport.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 153 -->
 
 ### INDICATEUR 2.1 : Taux de disponibilité des hélicoptères par flotte en base
 
@@ -5229,7 +5083,6 @@ Le maintien de la valeur cible à 88 % des vols qui comprennent une composante m
 L'objectif n° 3 reflète le dispositif de performance attaché à l'action 4 portant sur la neutralisation des engins explosifs par les démineurs de la sécurité civile. Le personnel du bureau du déminage assure une disponibilité permanente pour les missions de protection de la population et de lutte anti-terroriste. A ce titre, il assume deux activités principales. Il s'agit, d'une part, de la recherche, l'identification, la collecte et la destruction des munitions explosives et chimiques historiques issues des deux conflits mondiaux. Le centre de coordination sur les chargements chimiques (C4) permet de procéder au stockage des munitions chimiques collectées en vue de leur démantèlement. D'autre part, dans le cadre de la lutte anti-terroriste, il intervient sur les objets suspects et engins explosifs improvisés, participe à la sécurisation des voyages officiels et des grands rassemblements et dispense des actions de sensibilisation aux services spécialisés du ministère de l'intérieur, des douanes, ainsi qu'à l'étranger. Son expertise le conduit à être de plus en plus sollicité au niveau international.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### INDICATEUR 3.1 : Taux d’évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
@@ -5279,7 +5132,6 @@ Le mode de calcul a été modifié pour le PLF 2014 :
 Restituant les interventions dans les délais, et non par hors délais, il devient désormais : Premier sous-indicateur : Interventions sur objets suspects dans les délais des équipes prépositionnées :
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 155 -->
 
 Nombre d’interventions des équipes prépositionnées dans les délais
 
@@ -5330,7 +5182,6 @@ S’agissant d’un nouvel indicateur et tenant compte des événements aléatoi
 Cet objectif vise à promouvoir les orientations prioritaires de la sécurité civile par la formation des cadres, d’une part, et l’harmonisation des moyens des services départementaux d’incendie et de secours (SDIS), d’autre part. L’École nationale supérieure des officiers de sapeurs-pompiers (ENSOSP) renforce chaque année son rôle déterminant dans la formation des cadres des sapeurs-pompiers professionnels et volontaires. Ses missions s’articulent notamment autour de la formation initiale et la formation d’adaptation à l’emploi. La formation des sapeurs-pompiers volontaires correspond aussi à une orientation prioritaire. Par ailleurs, la loi de modernisation de la sécurité civile de 2004 a engagé la mutualisation des réseaux de communication de tous les services publics qui concourent aux missions de sécurité civile. Ainsi le projet ANTARES permet d’accroître la confidentialité, l’efficacité et la coordination des communications opérationnelles de l’ensemble des services publics concourant aux missions de secours, en substituant aux réseaux actuellement privés d’interopérabilité une infrastructure nationale moderne et mutualisée. L’indicateur 5.1 contribue à aider à mieux mesurer et contrôler le budget de fonctionnement de l’ENSOSP. Cet indicateur répond aux objectifs des chantiers de la gouvernance de l’école tels que découlant des audits et rapports officiels demandés par le ministère de l’intérieur sur la « politique de gouvernance de l’ENSOSP ». L’indicateur n° 5.2 mesure la progression de l’adhésion des SDIS au réseau numérique. L’option retenue par le Gouvernement est de découpler le déploiement technique, sur trois ans, de son financement, sur neuf ans.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### INDICATEUR 5.1 : Coût de la journée stagiaire officier de sapeur pompier à l’ENSOSP en budget de fonctionnement
 
@@ -5379,14 +5230,12 @@ Mode de calcul : Numérateur : nombre de sapeurs-pompiers exploitant l’infrast
 Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens nationaux) soit 250 000 (dont 200 000 volontaires).
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 157 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 100 % en 2017 correspond à un engagement significatif de la part de la DGSCGC, dans la mesure où les SDIS rejoignent l’infrastructure partagée sur le fondement de leur autonomie de gestion.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5417,7 +5266,6 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 159 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5446,7 +5294,6 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p160-t237 pages=160 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5473,7 +5320,6 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 161 -->
 
 ### DÉPENSES FISCALES5
 
@@ -5503,7 +5349,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 6 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5538,7 +5383,6 @@ Par lettre de mission en date du 19 septembre 2013 du directeur général de la 
 - la rénovation des réseaux radio afin de faire face à l’obsolescence des matériels et au risque de fracture technologique (migration sous la technologie « IP », développement des liaisons de type faisceaux hertziens de nature à renforcer la résilience des réseaux et propres à générer un retour rapide sur investissement par rapport aux liaisons louées ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 163 -->
 
 - le renforcement de l’utilisation des réseaux sociaux (mise en place de réseaux sociaux au sein du ministère de l’intérieur, présence active du ministère sur les réseaux sociaux pour la communication de crise, la passation des consignes comportementales, valorisation des informations remontantes, au travers par exemple de dispositifs de cartographie interactive ...) ;
 
@@ -5571,7 +5415,6 @@ Par lettre de mission en date du 19 septembre 2013 du directeur général de la 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p164-t137 pages=164 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -5605,7 +5448,6 @@ Au total, le schéma d’emplois du programme s’établit à –24 ETP à péri
 315 entrées sont prévues en 2015, dont 190 contrats de volontaires de l’armée de terre.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 165 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5665,7 +5507,6 @@ Suite à une réorganisation interne de certaines fonctions support, un transfer
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 La ligne « Rebasage de dépenses au profil atypique » concerne l’indemnisation des jours CET (614 752 €). La ligne  « Autres variations de dépenses de personnels » comprend notamment  le remboursement au ministère de la Défense de personnels mis à disposition, la prévision d’exécution des indemnités de service en campagne (ISC), la prévision d’exécution de l’indemnité de départ des personnels militaires non officiers (IDPNO) et la prévision d’exécution des indemnités de secourisme et de concours.
 
@@ -5700,7 +5541,6 @@ La ligne « Rebasage de dépenses au profil atypique » concerne l’indemnisati
 Un montant de 329 127 € est prévu au titre de l’indemnité dite de garantie individuelle de pouvoir d’achat prévue par le décret n° 2008-539 du 6 juin 2008 modifié. Un montant de 90 000 € est prévu au titre des mesures bas salaires.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 167 -->
 
 <!-- tableau id=p167-t135 pages=167 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5724,7 +5564,6 @@ Une enveloppe de 209 273 € hors CAS est prévue pour les personnels affectés 
 Le GVT positif (ou effet de carrière) est estimé à 2,65 % en 2015, ce qui représente une progression de la masse salariale, hors CAS pensions, de 1 774 360 €. Le GVT positif correspond au différentiel de la masse indiciaire des effectifs présents sur deux années consécutives. Le GVT négatif (ou effet de noria) est estimé à –760 729 €. Le GVT solde est donc estimé à 1 013 631 €.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p168-t150 pages=168 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -5770,7 +5609,6 @@ Compte tenu de la prévision d’exécution 2014, la ligne « accidents de servi
 L’action sociale est portée par le programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’Etat ».
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 169 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -5783,12 +5621,10 @@ Programme ANTARES (comprenant la contribution attendue des services utilisateurs
 Conformément aux objectifs fixés par le Livre blanc de 2008 sur la défense et la sécurité nationale, le système d'alerte et d'information des populations (SAIP) doit permettre à l'État de disposer d'un « réseau d'alerte performant et résistant ». Le SAIP a vocation à remplacer le réseau national d'alerte (RNA) de l'État, actuellement déployé, et au-delà, d'ouvrir de nouvelles fonctionnalités en matière d'information des populations. Ce projet s'appuie sur l'infrastructure nationale partageable des transmissions (réseau ANTARES) et a été conçu pour faire face aux nouvelles préoccupations de protection des populations face aux risques naturels, technologiques ou sanitaires. Il permettra, sur les bassins de risques identifiés, d'assurer l'alerte des populations, mais aussi de diffuser des informations sur les événements et les mesures prises par les autorités publiques et notamment de préciser les comportements de sauvegarde à adopter. Les messages seront diffusés par différents vecteurs, afin de garantir la résilience du système. Le projet comportera ainsi un dispositif de sirènes mises en réseau (État, collectivités territoriales, entreprises soumises à des plans particuliers d'intervention), une fonctionnalité permettant l'envoi de messages d'alerte et d'information sur les téléphones portables situés dans une zone déterminée, et la mobilisation d'autres moyens d'alerte tels que les automates d'appel et les panneaux à message variable, à partir d'un serveur accessible aux abonnés souhaitant relayer l'alerte. Dans ce cadre, le dispositif partenarial existant avec Radio France et France Télévisions sera maintenu et participera donc à la dynamique d'ensemble.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Afin de garantir une cohérence d'ensemble et de couvrir les 1 743 bassins de risques identifiés, le SAIP doit, à terme, être constitué de 5 338 sirènes (3 252 sirènes de l'État, 965 sirènes communales et 1 121 sirènes des industriels soumis aux plans particuliers d'intervention) dont 1 889 nouvelles implantations. En 2015, il est prévu de réaliser un premier déploiement, portant sur 2 830 sirènes, dont 2 280 sirènes État et 550 sirènes communales, correspondant aux bassins de risques à plus fort enjeu. Le déploiement des sirènes du SAIP a été engagé à compter d'août 2013, dans les départements pilotes du Rhône et des Bouches-du-Rhône, et s'est ensuite poursuivi. Au 1er août 2014, l'entreprise chargée des travaux a visité 1 178 sites et a réalisé les installations de 243 sirènes.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 171 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5864,7 +5700,6 @@ L’évaluation des engagements sur années antérieures non couverts par des pa
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5910,7 +5745,6 @@ L’action 1 « prévention et gestion de crises »  comprend :
 Les crédits de fonctionnement de l'action 11 relative à la prévention et à la gestion des crises s’élèvent à 16,2 M€ en AE et 15,7 M€ en CP.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 173 -->
 
 ### Entretien du réseau national d'alerte (0,81 M€ en AE=CP)
 
@@ -5937,7 +5771,6 @@ La consommation moyenne des cinq dernières années s’établit à 5 millions d
 L'utilisation des produits retardants, notamment aériens, constitue un des piliers de la politique nationale de lutte contre les feux de forêt, et a un impact déterminant sur les bilans annuels, notamment en termes de surfaces incendiées.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Une consultation vient d’être lancée en vue de la passation d’un nouveau marché pluriannuel pour l’approvisionnement en produits retardant. Le nouveau marché doit permettre de lisser les coûts et d’assurer un meilleur suivi de la consommation effective.
 
@@ -5966,7 +5799,6 @@ Afin de répondre rapidement aux dommages occasionnés par des calamités publiq
 En cas d'engagement opérationnel, l'État prend en charge la mobilisation de ses propres moyens, ainsi que l'engagement des moyens publics ou privés extérieurs au département, dès lors qu'ils ont été mobilisés par le préfet, tels que les colonnes de renforts. En période de risque soutenu (inondations, feux de forêt, neige ...), ces colonnes peuvent être mobilisées et acheminées à titre préventif, lorsque les moyens locaux sont fortement sollicités. Dans ce cadre, les dépenses prises en compte sont les dépenses de personnel (sur la base, s'agissant des sapeurs-pompiers, des indemnités versées aux sapeurs-pompiers volontaires en application de l'arrêté du 21 juin 2004), et les dépenses liées aux trajets effectués par les détachements de renforts (carburant, péages, repas, pneumatiques, titres de transport).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 175 -->
 
 Ces crédits sont également mobilisés pour le financement des interventions effectuées à l'étranger, lorsqu'elles sont décidées par le gouvernement. Le montant des crédits mobilisés est directement tributaire du niveau de l'activité opérationnelle, et en particulier de l'importance de la saison feux de forêt et des crises nécessitant l’engagement de moyens (inondations majeures notamment). Il est donc susceptible de variations considérables.
 
@@ -5985,7 +5817,6 @@ En complément de son action opérationnelle, l'État participe financièrement 
 - le développement des systèmes d'information géographiques (SIG) (0,25 M€) : un SIG « défense de la forêt contre l'incendie » a été réalisé en zone Sud grâce à une démarche fédératrice associant les principaux utilisateurs. Le ministère de l'intérieur contribue à hauteur de 25 % au financement de ce service, qui apporte une plus-value déterminante à l'appréciation des risques et à la capitalisation des données sur le risque « feux de forêt ». Il contribue également au financement du service de même nature, mis en place dans la zone Sud-Ouest par le GIP ATEGERI (groupement d'intérêt public aménagement du territoire et gestion des risques)
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ACTION n° 12 Préparation et interventions spécialisées des moyens nationaux
 
@@ -6011,7 +5842,6 @@ L’action 12 « Préparation et Interventions spécialisées des moyens nationa
 - La sous-action 5 « Préparation et intervention des moyens nationaux de soutien » regroupe l’ensemble des personnels et des moyens mis en œuvre, soit en intervention, soit dans le cadre de la préparation opérationnelle et logistique, par les établissements de soutien opérationnel et logistique (ESOL). Cette composante essentielle de l’intervention opérationnelle permet ainsi, en sus des autres moyens nationaux, d’apporter une réponse adaptée lors du déroulement de crises, tout en maximisant le recours aux synergies internes aux moyens nationaux.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 177 -->
 
 <!-- tableau id=p177-t149 pages=177 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6046,7 +5876,6 @@ Ces crédits sont consacrés à l'entretien et au maintien opérationnel des vé
 Ces crédits couvrent les dépenses d’énergie et de fluides, l’achat de fournitures courantes, les besoins informatiques, les frais de mission et diverses prestations nécessaires à l’exploitation des moyens aériens. Ces crédits sont également destinés au paiement des frais de fonctionnement des trois UIISC, incluant les dépenses courantes (dont la fourniture d’énergie et des fluides), l’alimentation, les frais de déplacement, les changements de résidence, les garanties des loyers, les commandes auprès du service du commissariat des armées (habillement militaire) et les remboursements des soins auprès du service de santé des armées. Ces crédits correspondent enfin aux dépenses au profit des 29 centres et antennes de déminage et des 3 ESOL, dans le périmètre suivant : fluides, téléphonie, contrats obligatoires, petit outillage et consommables courants, frais de déplacements et  les dépenses de soutien des services délocalisés.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### Habillement (3,79 M€ en AE = CP)
 
@@ -6081,7 +5910,6 @@ Les crédits d’investissement de l’action 12 s’élèvent à 26,5 M€ en A
 Les crédits inscrits (1,1 M€ en CP) correspondent aux crédits fléchés pour l’opération immobilière du déménagement de la BASC vers Nîmes. Le reste des crédits sera utilisé en priorité pour les travaux de mise aux normes des cuves à carburants pour les bases d’hélicoptères, ainsi que pour les travaux de mise en conformité de certains centres de déminage et la poursuite des études en vue de la création de l’école du déminage.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 179 -->
 
 ### Modernisation et équipement terrestre des moyens nationaux (5,8 M€ en AE = CP)
 
@@ -6115,7 +5943,6 @@ L’action 3 « Soutien aux acteurs de la sécurité civile » correspond aux ac
 - la gestion des carrières des officiers de sapeurs-pompiers professionnels et volontaires ;
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 - l’harmonisation nationale de l’organisation et du fonctionnement des SDIS ;
 
@@ -6154,7 +5981,6 @@ L’action 3 « Soutien aux acteurs de la sécurité civile » correspond aux ac
 Les crédits de fonctionnement de l'action 3 relative à la coordination des acteurs de la sécurité civile s’élèvent à 18,86 M€ en AE, et 18,22 M€ en CP. Ces crédits permettent le financement du projet ANTARES à hauteur de 9,41 M€ en AE et 8,74 M€ en CP (qui est présenté dans la partie relative aux grands projets). Les autres contributeurs du projet ANTARES sont les SDIS, la BSPP, le bataillon de marins-pompiers de Marseille et les SAMU pour un montant total de 12,9 M€ en AE = CP. 0,139 M€ en AE et 0,168 M€ en CP permettent de financer l’activité de la direction des sapeurs-pompiers, dont la logistique des concours de sapeurs-pompiers professionnels (frais de convocation et de réservations de salles …).
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 181 -->
 
 L’action 3 comprend depuis la LFI 2014 le coût des personnels mis à disposition par les SDIS et la BSPP (8,87 M€ en AE = CP). En 2015, 59 sapeurs-pompiers professionnels seront mis à la disposition de l’État à la DGSCGC, à titre onéreux, sous couvert de conventions individuelles avec leur SDIS et 1 praticien hospitalier de l’assistance publique des hôpitaux de Paris. Par ailleurs, 56 sapeurs-pompiers de la BSPP seront mis à disposition du ministère de l’intérieur, dont 23 pour assurer la sécurité des différents sites ministériels (Beauvau, Levallois-Perret) et 33 au sein des services de la DGSCGC et des états-majors de zone. Ces mises à disposition donnent lieu à remboursement sur la base de conventions passées entre la DGSCGC et les SDIS, ainsi qu’entre la DGSCGC et la préfecture de police, agissant pour le compte de la ville de Paris. L’action 3 comprend également la participation de la DGSCGC au financement du fonctionnement du centre national relais (CNR 114), chargé de la réception et de l’orientation des appels d’urgences des personnes déficientes auditives, créé par le décret n° 2008-346 du 14 avril 2008, codifié à l’article D.98 du code des postes et communications électroniques, pris pour l’application de l’article 78 de la loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Le coût de cette mesure est, en application de l’arrêté du 1er février 2010 relatif au financement du CNR 114, fonction du nombre d’appels à destination du 18/112. Elle est estimée pour la DGSCGC, à 0,45 M€ en AE=CP pour l’exercice 2015.
 
@@ -6171,7 +5997,6 @@ Les crédits d’intervention de l’action 3, qui s’élèvent à 98,30 M€ e
 Le fonds d’aide à l’investissement des SDIS est destiné à soutenir ces établissements publics dans leurs efforts d’investissement en équipements et matériels. En 2014, ce fonds sera doté de 3,8 M€ de CP correspondant au financement d’opérations d’investissements déjà lancées par les SDIS.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### Participation de l’État au budget spécial de la ville de Paris – Brigade de sapeurs-pompiers (80,06 M€ en AE = CP)
 
@@ -6201,7 +6026,6 @@ L’action 14 “Soutien à la politique de sécurité civile” comprend les fo
 - l’inspection de la défense et de la sécurité civiles (IDSC) ;
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 183 -->
 
 <!-- tableau id=p183-t149 pages=183 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6232,7 +6056,6 @@ Ce poste correspond aux dépenses de fonctionnement liées à la maintenance et 
 Par ailleurs, en 2015, 0,02 M€ en AE et en CP seront versés, sous forme de subventions, aux sapeurs-pompiers professionnels et volontaires (Amicales de sapeurs-pompiers) et aux services opérationnels de la DGSCGC (amicale des démineurs de France), traduisant ainsi la reconnaissance de la Nation.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité civile Programme n° 161 ANALYSE DES COÛTS PLF 2015 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6283,7 +6106,6 @@ L’inscription en rouge des programmes et actions indique qu’ils sont émette
 En effet, l’activité des programmes 176 « Police nationale » de la mission Sécurités  et 216 « Conduite et pilotage des politiques de l’intérieur » de la mission AGTE, ainsi que celle du programme 309 « Entretien des bâtiments de l’État » du ministère de l’économie et des finances, concourent à l’action de la Sécurité civile.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 161 Sécurité civile 185 -->
 
 <!-- tableau id=p185-t157 pages=185 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -6342,7 +6164,6 @@ En effet, l’activité des programmes 176 « Police nationale » de la mission 
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du PAP 2015 du programme « Sécurité civile » se caractérisent par leur stabilité par rapport à l’exercice 2014.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité civile Programme n° 161 ANALYSE DES COÛTS PLF 2015 -->
 
 ### ANALYSE DES ÉCARTS
 

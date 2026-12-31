@@ -92,7 +92,6 @@ errata: []
 ## Population
 
 <!-- p. 4 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Démographie
 
@@ -204,7 +203,6 @@ Le solde naturel est la différence entre le nombre de naissances et le nombre d
 Le solde migratoire est la différence entre le nombre de personnes qui sont entrées sur le territoire et le nombre de personnes qui en sont sorties au cours de l'année. Ce concept est indépendant de la nationalité.
 
 <!-- p. 7 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Naissances, mariages, décès
 
@@ -373,7 +371,6 @@ L’indicateur conjoncturel de fécondité (ICF), ou somme des naissances rédu
 L’espérance de vie à la naissance représente la durée de vie moyenne d’une génération fictive soumise aux conditions de mortalité par âge de l’année considérée.
 
 <!-- p. 10 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Ménages, couples et familles
 
@@ -519,7 +516,6 @@ Une famille recomposée comprend un couple d’adultes, mariés ou non, et au mo
 Les enfants qui vivent avec leurs parents et des demi-frères ou demi-sœurs font aussi partie d’une famille recomposée.
 
 <!-- p. 13 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Immigrés et descendants d’immigrés
 
@@ -663,7 +659,6 @@ Un immigré est une personne née étrangère à l’étranger et résidant en F
 Un descendant d’immigré (de deuxième génération) est une personne née en France et ayant au moins un parent immigré.
 
 <!-- p. 16 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Population par département
 
@@ -862,7 +857,6 @@ La densité de population correspond au nombre d’habitants du département rap
 ## Scolarité, éducation et inégalités de destin
 
 <!-- p. 22 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Population scolarisée des 1er et 2d degrés
 
@@ -998,7 +992,6 @@ La population scolarisée comprend les élèves et apprentis en formation initia
 L’espérance de scolarisation à deux ans est la somme des taux de scolarisation par âge de 2 à 29 ans. Elle représente la durée d’études que connaîtrait une génération qui aurait, tout au long de sa vie scolaire, les taux de scolarisation observés une année donnée.
 
 <!-- p. 25 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Scolarisation des jeunes de 18 à 29 ans
 
@@ -1138,7 +1131,6 @@ Le taux de scolarisation est le rapport entre le nombre d’élèves, d’étudi
 L’enseignement supérieur regroupe les enseignements généraux, techniques ou professionnels qui demandent de disposer d’un niveau de formation supérieur ou égal au baccalauréat ou à son équivalent.
 
 <!-- p. 28 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Niveau de diplôme de la population
 
@@ -1261,7 +1253,6 @@ La proportion de bacheliers dans une génération correspond à la proportion de
 La PCS Ménage est une grille d’analyse de la société du point de vue des ménages, combinant la catégorie socioprofessionnelle de la personne de référence du ménage et de son éventuel conjoint. Cette grille complète l’approche conventionnelle classant les ménages selon une personne de référence du ménage.
 
 <!-- p. 31 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Inégalités sociales dans l'enseignement scolaire
 
@@ -1424,7 +1415,6 @@ Le milieu social, ou statut économique, social et culturel (SESC), est défini 
 (Pisa) à partir d’un indice synthétisant le niveau de diplôme des parents, leurs professions, ainsi que les ressources financières et culturelles du foyer. Les élèves issus d’un milieu social défavorisé sont ceux dont l’indice appartient au quart le plus faible, ceux de milieu social favorisé appartiennent au quart le plus élevé.
 
 <!-- p. 35 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Insertion professionnelle
 
@@ -1580,7 +1570,6 @@ Emploi, ils sont mesurés en regroupant les CDD (dont ceux en contrats aidés), 
 Le sous-emploi recouvre les personnes ayant un emploi à temps partiel qui souhaitent travailler plus d’heures et qui sont disponibles pour le faire, qu’elles recherchent ou non un emploi.
 
 <!-- p. 38 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Mobilité sociale
 
@@ -1845,7 +1834,6 @@ L'enquête Emploi, sur l’emploi, le chômage et l’inactivité, vise à obser
 ## Marché du travail
 
 <!-- p. 44 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Population active
 
@@ -2019,7 +2007,6 @@ Un descendant d’immigrés de deuxième génération est une personne née en F
 Les quartiers prioritaires de la politique de la ville sont des territoires d'intervention du ministère en charge de la ville, définis par la loi de programmation pour la ville et la cohésion urbaine du 21 février 2014.
 
 <!-- p. 47 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Emploi
 
@@ -2162,7 +2149,6 @@ Un immigré est une personne née étrangère à l'étranger et résidant en Fra
 Un descendant d’immigrés de deuxième génération est une personne née en France et ayant au moins un parent immigré.
 
 <!-- p. 50 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Chômage
 
@@ -2296,7 +2282,6 @@ Le halo autour du chômage est composé de personnes sans emploi qui, soit reche
 Un chômeur de longue durée est un chômeur au sens du BIT qui déclare ne pas avoir d’emploi et en chercher un depuis douze mois au moins.
 
 <!-- p. 53 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Durée et conditions de travail
 
@@ -2421,7 +2406,6 @@ Un accident du travail est un accident provoquant une lésion corporelle ou psyc
 Une maladie professionnelle est une atteinte à la santé, contractée au cours du travail, qui résulte d’une série d’événements à évolution lente auxquels une origine et une date certaines ne peuvent être assignées.
 
 <!-- p. 56 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Revenu salarial
 
@@ -2597,7 +2581,6 @@ duquel se situent les 10 % des salaires les plus faibles (respectivement les pl
 ## Niveaux de vie et redistribution
 
 <!-- p. 61 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Niveaux de vie
 
@@ -2725,7 +2708,6 @@ L’indice de Gini est un indicateur synthétique permettant de rendre compte du
 Il varie entre 0 (égalité parfaite) et 1 (inégalité extrême). Entre 0 et 1, l'inégalité est d'autant plus forte que l'indice de Gini est élevé.
 
 <!-- p. 64 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Pauvreté monétaire
 
@@ -2891,7 +2873,6 @@ L’intensité de la pauvreté permet d’apprécier à quel point le niveau de 
 Eurostat, l’Insee mesure cet indicateur comme l’écart relatif entre le niveau de vie médian de la population pauvre et le seuil de pauvreté. Plus cet indicateur est élevé et plus la pauvreté est dite intense.
 
 <!-- p. 68 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Protection sociale
 
@@ -3002,7 +2983,6 @@ La protection sociale recouvre l’ensemble des mécanismes de prévoyance colle
 France Travail, État, etc.) ou privés (mutuelles et institutions de prévoyance notamment).
 
 <!-- p. 71 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Redistribution monétaire
 
@@ -3107,7 +3087,6 @@ L'indice (ou coefficient) de Gini est un indicateur synthétique permettant de r
 ## Santé, dépendance
 
 <!-- p. 75 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### État de santé de la population
 
@@ -3295,7 +3274,6 @@ Les personnes souffrant d’une limitation dans leurs activités habituelles son
 Le taux de mortalité standardisé correspond à la proportion fictive de personnes décédées dans l’année si la population étudiée avait la même répartition par âge qu’une population de référence, ici, la European Standard Population. Il permet de comparer des taux de mortalité dans le temps, ou entre pays, indépendamment de la structure par âge de chaque population.
 
 <!-- p. 79 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Perte d’autonomie
 
@@ -3530,7 +3508,6 @@ Le groupe iso‑ressources (GIR) est un indicateur du degré de perte d’autono
 ## Qualité de vie
 
 <!-- p. 84 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Logement
 
@@ -3678,7 +3655,6 @@ Le revenu disponible est le revenu à la disposition du ménage pour consommer e
 Le taux d’effort en logement rapporte les dépenses liées à l’habitation principale aux revenus. Les dépenses comprennent, pour les propriétaires, les remboursements d’emprunt pour l’achat du logement, la taxe foncière et les charges de copropriété. Pour les locataires, elles comprennent les loyers et les charges locatives. Pour tous les ménages, elles incluent la taxe d’habitation (qui existait encore pour certains ménages en 2022), la redevance pour les ordures ménagères, les dépenses en eau et en énergie associée au logement et l’assurance habitation. Le taux d’effort est net, c’est‑à‑dire calculé en déduisant du montant des dépenses les aides au logement. Le revenu des ménages retenu ici correspond au revenu disponible hors aides au logement et sans déduire la taxe d’habitation.
 
 <!-- p. 87 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Insécurité, victimation
 
@@ -3792,7 +3768,6 @@ Les violences physiques désignent un acte par lequel une personne porte volonta
 Elles ne prennent en compte ni les violences commises dans le cadre d’un vol, ni les violences sexuelles.
 
 <!-- p. 90 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Justice
 
@@ -3923,7 +3898,6 @@ Une affaire est une procédure soumise à une juridiction civile ou pénale. Une
 En matière délictuelle, il y a récidive légale quand, après une première condamnation pour un délit, survient dans un délai de cinq ans une nouvelle condamnation pour le même délit, ou un délit assimilé par la loi.
 
 <!-- p. 93 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Vie citoyenne
 
@@ -4062,7 +4036,6 @@ Les listes électorales communales complémentaires sont destinées aux ressorti
 L’attache communale désigne le fait qu’une personne répond aux critères fixés par l’article 11 du Code électoral pour pouvoir être inscrit sur les listes électorales d’une commune. Ces critères portent notamment sur le lieu de domicile ou sur la qualité de contribuable.
 
 <!-- p. 96 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Relations sociales
 
@@ -4183,7 +4156,6 @@ en %
 Lecture : En 2022, au cours des quatre dernières semaines précédant l’enquête, 42 % des personnes appartenant aux 20 % des ménage les plus modestes (1er cinquième de niveau de vie) déclarent se sentir seules parfois, la plupart du temps ou tout le temps. Champ : France métropolitaine, personnes vivant dans un logement ordinaire, âgées de 16 ans ou plus. Source : Insee, enquête Statistiques sur les ressources et les conditions de vie (SRCV) 2022.
 
 <!-- p. 99 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Les difficultés rencontrées lors des démarches administratives
 
@@ -4321,7 +4293,6 @@ Lecture : En 2022, 38,0 % des personnes qui ont sept privations matérielles 
 L’indicateur de privation matérielle et sociale de l’Union européenne est défini comme la part de personnes vivant en logement ordinaire ne pouvant pas couvrir les dépenses liées à au moins cinq éléments de la vie courante sur treize considérés comme souhaitables, voire nécessaires, pour avoir un niveau de vie acceptable.
 
 <!-- p. 102 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Satisfaction dans la vie et confiance envers les autres
 
@@ -4426,7 +4397,6 @@ Le niveau de confiance envers les inconnus est évalué sur une échelle de 0 «
 ## Contexte macroéconomique et dépenses sociales
 
 <!-- p. 106 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Revenu disponible brut et pouvoir d’achat des ménages
 
@@ -4544,7 +4514,6 @@ Le loyer imputé recouvre le service de location que se rendent à eux-mêmes le
 Les unités de consommation (UC) sont généralement calculées selon l’échelle d’équivalence dite de l’OCDE modifiée qui attribue 1 UC au premier adulte du ménage, 0,5 UC aux autres personnes de 14 ans ou plus et 0,3 UC aux enfants de moins de 14 ans.
 
 <!-- p. 109 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Consommation et épargne des ménages
 
@@ -4697,7 +4666,6 @@ Le loyer imputé est une estimation de l’équivalent monétaire de l’avantag
 Le taux d’épargne des ménages est le rapport entre l’épargne des ménages et leur revenu disponible brut.
 
 <!-- p. 113 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Dépenses de logement
 
@@ -4889,7 +4857,6 @@ Les prestations sociales liées au logement désignent les aides versées aux m�
 Le loyer imputé recouvre le service de location que se rendent à eux-mêmes les propriétaires de leur logement : à savoir, les loyers que les propriétaires auraient à payer s’ils étaient locataires du logement qu’ils habitent.
 
 <!-- p. 117 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Dépenses de santé
 
@@ -5030,7 +4997,6 @@ La consommation de soins et de biens médicaux (CSBM) comprend les soins hospita
 Mise en place progressivement entre janvier 2019 et janvier 2021, la réforme du 100 % santé propose un ensemble de prestations de soins et d’équipements dans un panier spécifique pour trois postes de soins (aides auditives, optique et dentaire). Le taux de prise en charge est de 100 % pour les bénéficiaires d’une complémentaire santé responsable ou de la Complémentaire santé solidaire, à l’exception de certains actes dentaires dits du panier maîtrisé (reste à charge modéré).
 
 <!-- p. 121 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Dépenses d'éducation
 
@@ -5197,7 +5163,6 @@ Le financement initial de la DIE représente le financement avant prise en compt
 ## Comparaisons européennes
 
 <!-- p. 125 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Démographie en Europe
 
@@ -5329,7 +5294,6 @@ L’espérance de vie à la naissance représente la durée de vie moyenne d’u
 L’espérance de vie sans incapacité (EVSI) à 65 ans représente le nombre moyen d’années qu’une personne peut s’attendre à vivre après 65 ans sans limitation irréversible d’activités de la vie quotidienne ni incapacité, dans les conditions de morbidité de l’année considérée. Cet indicateur complémentaire à l’espérance de vie s’appuie sur les déclarations des personnes concernées quant aux limitations et restrictions d’activité qu’elles estiment rencontrer en raison de leur santé. Il est donc sujet à des biais de perception de leur propre santé.
 
 <!-- p. 128 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Éducation en Europe
 
@@ -5472,7 +5436,6 @@ Bulgarie Roumanie Italie UE Allemagne France Pays-Bas Espagne Finlande Pologne E
 Note : PISA (Programme international pour le suivi des acquis) 2022 comporte 26 pays de l'UE, le Luxembourg n'ayant pas participé. Lecture : En 2022, en Bulgarie, 53,6 % des élèves âgés de 15 ans ont une maîtrise insuffisante en culture mathématique. L’objectif européen de 15 % maximum n’est donc pas atteint. Champ : Union européenne, hors Luxembourg. Source : OCDE, enquête PISA 2022, base de données Eurostat.
 
 <!-- p. 131 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Emploi et chômage en Europe
 
@@ -5635,7 +5598,6 @@ Une personne en emploi au sens du Bureau international du travail (BIT) est une 
 Un chômeur au sens du BIT est une personne âgée de 15 ans ou plus qui répond simultanément à trois conditions : être sans emploi durant une semaine donnée ; être disponible pour prendre un emploi dans les deux semaines ; avoir cherché activement un emploi au cours des quatre dernières semaines ou en avoir trouvé un qui commence dans moins de trois mois.
 
 <!-- p. 134 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Salaires, niveaux de vie et pauvreté en Europe
 
@@ -5761,7 +5723,6 @@ France et en Europe, le seuil est le plus souvent fixé à 60 % du niveau de vi
 Le taux de pauvreté monétaire correspond à la proportion d'individus (ou de ménages) étant en situation de pauvreté monétaire.
 
 <!-- p. 138 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Protection sociale en Europe
 
@@ -5881,7 +5842,6 @@ Les ressources qui servent à financer la protection sociale se répartissent en
 ###### les impôts et taxes affectés (Itaf) sont des prélèvements obligatoires explicitement affectés au financement de la protection sociale. Il existe une cinquantaine d’Itaf en France, parmi lesquels la contribution sociale généralisée (CSG), les taxes sur les tabacs et les alcools et la contribution au remboursement de la dette sociale (CRDS).
 
 <!-- p. 142 -->
-<!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
 
 ##### Consommation et conditions de vie en Europe
 

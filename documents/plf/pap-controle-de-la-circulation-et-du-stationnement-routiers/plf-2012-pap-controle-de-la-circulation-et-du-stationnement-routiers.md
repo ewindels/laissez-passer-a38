@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -103,7 +102,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Contrôle de la circulation et du stationnement routiers Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -136,7 +134,6 @@ Enfin, les recettes engendrées grâce aux nouveaux équipements contribuent à 
 Enfin, le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -162,7 +159,6 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Contrôle de la circulation et du stationnement routiers 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -194,7 +190,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 206 M€, co
 - le produit de l’ensemble des amendes forfaitaires majorées de la police de la circulation et du stationnement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -220,7 +215,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 206 M€, co
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -248,7 +242,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 206 M€, co
 # PROGRAMME 751
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 Programme n° 751 Radars 13 -->
 
 ### PROGRAMME 751
 
@@ -265,7 +258,6 @@ La seconde section du compte, dont les recettes sont estimées à 1 206 M€, co
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -300,7 +292,6 @@ Concernant les « radars pédagogiques », 4 000 dispositifs seront placés sur 
 ### INDICATEUR 1.4 Disponibilité des radars
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -329,7 +320,6 @@ Concernant les « radars pédagogiques », 4 000 dispositifs seront placés sur 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -356,7 +346,6 @@ Concernant les « radars pédagogiques », 4 000 dispositifs seront placés sur 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -372,7 +361,6 @@ Concernant les « radars pédagogiques », 4 000 dispositifs seront placés sur 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -396,7 +384,6 @@ Action n° 02 (36,76 %)
 Action n° 03 (1,64 %)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 751 Radars 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -443,7 +430,6 @@ A Rennes :
 - l’officier du ministère public (OMP) du CNT de Rennes. Il est saisi lors de la contestation d’une infraction. Il apprécie les conditions de recevabilité. Il peut rejeter la contestation si cette dernière n’est pas conforme à ces conditions ou bien transmettre le dossier à l’OMP du domicile du contrevenant. Il revient à l’OMP local de juger de la requête sur le fond.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### Au niveau départemental :
 
@@ -464,7 +450,6 @@ ACTION n° 02 : Centre National de Traitement
 ACTION n° 03 : Soutien au programme
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 751 Radars 21 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -503,7 +488,6 @@ Cette action recouvre les dépenses liées :
 L'action « Soutien au programme » a pour finalité de retracer l'ensemble des dépenses d'études, de communication et de fonctionnement courant relatives au programme de contrôle automatisé, à l’exception de celles de l’ANTAI.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -552,7 +536,6 @@ Source des données : ONISR.
 Remarque : Le graphique, ci-dessous, présente l’évolution de la vitesse moyenne des véhicules légers (tous réseaux confondus). On constate qu’à partir de 2002, année de la mise en œuvre du contrôle automatisé des infractions au code de la route, la courbe baisse ; ce qui démontre bien l’impact des dispositifs de contrôle sur la vitesse. Compte tenu de la localisation des points d’observation, si tous les automobilistes respectaient les limitations de vitesse, la vitesse moyenne serait inférieure à 77 km/h : la cible de 78 km/h constitue donc un objectif ambitieux.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 23 -->
 
 Evolution de la vitesse moyenne des Véhicules Légers
 
@@ -603,7 +586,6 @@ par les véhicules de tourisme
 Autoroutes de liaison (130 km/h) Autoroutes de dégagement (110 km/h) Routes nationales à 2x2 voies (110 km/h) Routes nationales à 2 ou 3 voies (90km/h) Routes départementales (90 km/h)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 1.2 : Évolution des excès de vitesse de plus de 30 km/h et de plus de 40 km/h
 
@@ -655,7 +637,6 @@ Dépassements > 30 km/h
 Dépassements > 40 km/h
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 25 -->
 
 ### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des dispositifs de contrôle des vitesses
 
@@ -682,7 +663,6 @@ A ce jour, un peu plus de 30 % des infractions ne donnent pas lieu à un avis de
 Source des données : ANTAI.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 1.4 : Disponibilité des radars
 
@@ -705,7 +685,6 @@ Pour autant, les perspectives pour les années à venir ne permettent pas d’en
 Source des données : DSCR.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -721,7 +700,6 @@ Source des données : DSCR.
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p028-t173 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -759,7 +737,6 @@ Case 1 : le montant des AE indiqué dans l’échéancier prend en compte les AE
 Cases 5 et 6 : le montant des CP demandés en 2012 permet de couvrir intégralement les engagements nouveaux prévus en PLF 2012. Par ailleurs, le solde des engagements non couverts par des CP au 31/12/2012 est nul. En effet, dans le cadre du CAS « Contrôle de la circulation et du stationnement routiers », l’intégralité des CP est ouverte à la même date que les AE.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 Case 8 : l’intégralité du solde des engagements non soldés au 31/12 de l’année N est couverte par les reports de CP de l’année N vers l’année N+1. Par conséquent, le solde des engagements non couverts par des CP au 31/12/2012 est par nature nul.
 
@@ -768,7 +745,6 @@ Néanmoins, suite à des « anomalies » sur la consommation des AE du programme
 Une analyse de cette situation est actuellement en cours : en cas de confirmation de ces anomalies, un ajustement sera affecté au cours du prochain exercice, conduisant à réduire de montant des reports « excédentaires » de CP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -814,7 +790,6 @@ Cette enveloppe de 6,50 M€ concerne la quasi-intégralité des dispositifs ins
 Une enveloppe de 2,10 M€ concerne le remplacement de près de 140 véhicules des forces de l’ordre par l’intermédiaire d’un dispositif de location longue durée.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 #### Maintenance des véhicules : 0,86 M€ en AE=CP
 
@@ -863,7 +838,6 @@ Cette enveloppe concerne les frais de téléphonie (abonnement et consommation) 
 Il s’agit de dispositifs signalant aux automobilistes leur vitesse, sans les sanctionner. Ils seront installés soit en amont des autres dispositifs à une distance aléatoire pouvant aller jusqu’à plusieurs kilomètres, soit dans les zones dangereuses non équipées de radars traditionnels. Une enveloppe de 1,67 M€, dont 0,78 M€ concerne les dispositifs installés en 2012, est consacrée à la maintenance préventive, curative et évolutive des 3 250 radars pédagogiques estimés en état de fonctionnement au 31 décembre 2012 et déployés par les crédits du programme 751. Ce parc d’appareils sera par ailleurs complété par l’acquisition de 750 dispositifs complémentaires financés sur le programme 207.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Une enveloppe de 1,33 M€, dont 0,61 M€ concerne les dispositifs installés en 2012, est consacrée au traitement du vandalisme.
 
@@ -918,7 +892,6 @@ Cette enveloppe est consacrée au pilotage des 50 premiers dispositifs mobiles-m
 L’ensemble de ces crédits concerne la maintenance des dispositifs déployés en 2012.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 #### Dispositifs Radars Chantiers : 0,10 M€ en AE=CP
 
@@ -967,7 +940,6 @@ Cette enveloppe concerne les crédits d’investissement dédiés à l’install
 Cette enveloppe concerne les crédits d’investissement dédiés à l’installation de 25 dispositifs radars chantiers.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -1016,7 +988,6 @@ Les tableaux ci-après détaillent ces données (déploiement global au 31/12 de
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 35 -->
 
 <!-- tableau id=p035-t144 pages=35 -->
 - **Titre** : Maintenance sur l’année 2012 - Dispositifs moyens pondérés
@@ -1039,7 +1010,6 @@ Les tableaux ci-après détaillent ces données (déploiement global au 31/12 de
 Exemple de calcul de dispositifs pondérés pour les radars fixes (RF), au titre de l’année 2012 : Déploiement physique de RF au 31/12/2011 auquel s’ajoute 50 % des déploiements physiques de RF effectués en 2012, soit : 2031 +106 = 2137.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### 1. Maintien en condition opérationnelle des dispositifs de contrôle : 71,76 M€ en AE=CP
 
@@ -1088,7 +1058,6 @@ Le coût plus faible du traitement du vandalisme pour les dispositifs feux rouge
 Sur les 71,76 M€ nécessaires au maintien en condition opérationnelle des dispositifs de contrôle en 2012, 5,82 M€ concernent les dispositifs installés en 2012.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 37 -->
 
 <!-- tableau id=p037-t149 pages=37 -->
 - **Titre** : 2. Déploiement des nouveaux dispositifs de contrôle : 18,73 M€ en AE=CP
@@ -1128,7 +1097,6 @@ Le coût d'installation d'un radar pédagogique comprend les frais de matériel 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p038-t181 pages=38 -->
 - **Titre** : ACTION n° 02 : Centre National de Traitement
@@ -1164,7 +1132,6 @@ En 2012, le programme 751 : « Radars » alloue une subvention pour charge de se
 La baisse de l’enveloppe destinée à financer les dépenses du CNT par rapport au montant versé en 2011 (diminution de 27,67 M€) est liée principalement à l’intégration en 2011 de 28,55 M€ supplémentaires dans la subvention de l’ANTAI. Cette dotation exceptionnelle correspond à des reports de charge de 2010 sur 2011.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 39 -->
 
 <!-- tableau id=p039-t179 pages=39 -->
 - **Titre** : ACTION n° 03 : Soutien au programme
@@ -1194,7 +1161,6 @@ La quasi-totalité de cette enveloppe concerne l’observatoire par sondage de p
 L’une des composantes essentielles de la politique de développement des radars est l’acceptabilité sociale d’un tel dispositif et de la règle qu’il contrôle : le code de la route. Ainsi, le développement du contrôle automatisé suppose une large communication pédagogique d’accompagnement. Cette enveloppe est prévue à cet effet. 3.  Fonctionnement des structures dédiées au pilotage du projet de contrôle automatisé : 0,04 M€ en AE=CP Cette enveloppe est destinée à couvrir les dépenses de fonctionnement courant des services affectés au département du contrôle automatisé de la délégation à la sécurité et à la circulation routières (DSCR/DCA).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Radars Programme n° 751 OPÉRATEURS PLF 2012 -->
 
 ## OPÉRATEURS
 
@@ -1216,7 +1182,6 @@ Ces financements, en provenance de l’action 2 du programme 751, sont destinés
 # PROGRAMME 752
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 Fichier national du permis de conduire Programme n° 752 43 -->
 
 ### PROGRAMME 752
 
@@ -1233,7 +1198,6 @@ Ces financements, en provenance de l’action 2 du programme 751, sont destinés
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1262,7 +1226,6 @@ Le programme procédera également aux adaptations et évolutions requises de l�
 ### INDICATEUR 1.1 Evolution du nombre de lettres de restitution de points
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1287,7 +1250,6 @@ Le programme procédera également aux adaptations et évolutions requises de l�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1310,7 +1272,6 @@ Le programme procédera également aux adaptations et évolutions requises de l�
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1323,7 +1284,6 @@ Le programme procédera également aux adaptations et évolutions requises de l�
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1337,7 +1297,6 @@ Le programme procédera également aux adaptations et évolutions requises de l�
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 752 Fichier national du permis de conduire 49 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1348,7 +1307,6 @@ Ce programme s’inscrit dans la perspective générale du compte d’affectatio
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1365,7 +1323,6 @@ Dans l’attente de sa refonte, cette application, élaborée en 1989 et déploy
 L’action « Fichier national des permis de conduire » doit permettre d’assurer l’information des titulaires de permis de conduire quant à leur solde de points et de procéder aux adaptations et évolutions de l’application « Système national des permis de conduire ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1390,7 +1347,6 @@ Précisions méthodologiques
 L’indicateur reprend l’évolution du nombre de lettres référencées 46 (reconstitution du capital maximal de points du permis de conduire à l’issue d’un délai de 3 ans sans infraction) éditées et expédiées par l'Imprimerie nationale pour le compte du service du Fichier national des permis de conduire du ministère de l’intérieur.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1404,7 +1360,6 @@ L’indicateur reprend l’évolution du nombre de lettres référencées 46 (re
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 53 -->
 
 <!-- tableau id=p053-t173 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1443,12 +1398,10 @@ Le solde des engagements non couverts par des paiements au 31/12/2010, d’un mo
 En 2012, la prévision du solde négatif des engagements non couverts par des crédits de paiement au 31/12/2012 (- 2,95 M€) correspond à l’écart entre les AE non consommées en 2010 et les AE effectivement reportées de 2010 sur
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 2011 (20,57 M€ d’AE non consommées en 2010 et 17,62 M€ d’AE reportées). En effet, le montant des crédits exigibles au report sur un CAS est déterminé par comparaison entre le solde comptable cumulé du compte et celui de l'exécution budgétaire 2010. S’il existe une différence entre ces données, le montant minimum est retenu.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1482,7 +1435,6 @@ La demande de crédits en 2012 relative à ce programme ne porte que sur les cr�
 # PROGRAMME 753
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 57 -->
 
 ### PROGRAMME 753
 
@@ -1502,7 +1454,6 @@ La demande de crédits en 2012 relative à ce programme ne porte que sur les cr�
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1535,7 +1486,6 @@ Au total, 11 000 PDA seront en service fin 2012. Le PVé sera également install
 ### INDICATEUR 1.1 Part des procès-verbaux électroniques dans les contraventions de police de la circulation
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 753 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1560,7 +1510,6 @@ Au total, 11 000 PDA seront en service fin 2012. Le PVé sera également install
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1583,7 +1532,6 @@ Au total, 11 000 PDA seront en service fin 2012. Le PVé sera également install
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 753 61 -->
 
 <!-- tableau id=p061-t237 pages=61 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1598,7 +1546,6 @@ Au total, 11 000 PDA seront en service fin 2012. Le PVé sera également install
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1612,7 +1559,6 @@ Au total, 11 000 PDA seront en service fin 2012. Le PVé sera également install
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 753 63 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1651,7 +1597,6 @@ L’ANTAI a notamment pour missions d’assurer :
 ACTION n° 01 : Déploiement du procès-verbal électronique
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1682,7 +1627,6 @@ Le programme 753 finance l’équipement des services de police et de gendarmeri
 La stratégie de déploiement du PVé consiste à équiper progressivement, sur une période de mars 2011 à juillet 2012, l’ensemble des services verbalisateurs de police et de gendarmerie nationales en France métropolitaine et dans les départements d’outre-mer. Parallèlement, les collectivités territoriales (communes et établissements publics de coopération intercommunale) sont incitées à se doter du PVé, notamment au moyen d’un fonds d’amorçage destiné à financer une partie de leurs équipements.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 753 65 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1717,7 +1661,6 @@ Le dénominateur correspond à l’ensemble des avis de contraventions aux règl
 Source des données : DGCL et ANTAI.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1731,7 +1674,6 @@ Source des données : DGCL et ANTAI.
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 Contrôle et modernisation de la politique de la circulation et du stationnement routiers JUSTIFICATION AU PREMIER EURO Programme n° 753 67 -->
 
 <!-- tableau id=p067-t173 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1764,7 +1706,6 @@ Source des données : DGCL et ANTAI.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1800,7 +1741,6 @@ L’accroissement de l’enveloppe destinée à l’ANTAI en 2012 est lié princ
 - les dépenses d’éditique, d’affranchissement et de traitement du retour courrier, qui évoluent en fonction du nombre d’amendes émises par les forces de l’ordre par le biais du dispositif PVé. Or, compte tenu du rythme de déploiement des équipements au sein des forces de l’ordre de l’État et des prévisions relatives à l’adhésion des collectivités territoriales au dispositif, les dépenses d’éditique et d’affranchissement devraient quasiment tripler en 2012.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OPÉRATEURS Programme n° 753 69 -->
 
 ## OPÉRATEURS
 
@@ -1831,7 +1771,6 @@ Ces financements sont destinés à l’Agence nationale de traitement automatis�
 (1)  La réalisation 2010 reprend la présentation du RAP 2010. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2012 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1870,7 +1809,6 @@ L’affermissement de la tranche conditionnelle du marché public dit « CNT 2 �
 Cette généralisation a pour ambition de couvrir par la verbalisation électronique, en 2013, 75 % des contraventions dressées en matière de circulation et de stationnement routiers.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OPÉRATEURS Programme n° 753 71 -->
 
 ### 2 - Le pilotage stratégique de l’ANTAI
 
@@ -1921,7 +1859,6 @@ Les dépenses de fonctionnement, qui atteignent 25,38 M€ en 2012 se répartiss
 - les dépenses d’éditique, d’affranchissement et de retour courrier pour les amendes émises par les services de l’État (12,23 M€) et les polices municipales (6,46 M€). Le Centre national de traitement (CNT) de Rennes doit en effet supporter le flux d’amendes émises par le PVé. La cible d’amendes PVé traitées par le CNT pour l’année 2012 tient compte notamment du déploiement progressif des équipements sur deux ans.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2012 -->
 
 Pour l’année 2012, il est considéré que les équipements couvriront 45 % des amendes émises au total, en cohérence avec l’objectif du présent PAP portant sur le rythme de la généralisation du PVé.
 
@@ -1974,7 +1911,6 @@ Ces dépenses se décomposent de la manière suivante :
 - traitement des courriers (numérisation) : 13,86 M€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OPÉRATEURS Programme n° 753 73 -->
 
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
@@ -2034,7 +1970,6 @@ Afin de faire face aux nouvelles missions confiées à l’établissement, relat
 # PROGRAMME 754
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 75 -->
 
 ### PROGRAMME 754
 
@@ -2048,7 +1983,6 @@ CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLI
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2069,7 +2003,6 @@ Le Comité des finances locales répartit le produit des amendes entre les colle
 Le produit des amendes de la circulation permet de financer des opérations en matière de transports en commun, de sécurité et de circulation routières. Les communes, EPCI et départements sont libres de choisir les opérations en fonction des besoins prioritaires qu’ils identifient au plan local.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la circulation routières Programme n° 754 77 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2094,7 +2027,6 @@ Le produit des amendes de la circulation permet de financer des opérations en m
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2117,7 +2049,6 @@ Le produit des amendes de la circulation permet de financer des opérations en m
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la circulation routières Programme n° 754 79 -->
 
 <!-- tableau id=p079-t237 pages=79 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2130,7 +2061,6 @@ Le produit des amendes de la circulation permet de financer des opérations en m
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2144,7 +2074,6 @@ Le produit des amendes de la circulation permet de financer des opérations en m
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DU PROGRAMME ET DES ACTIONS la circulation routières Programme n° 754 81 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2163,7 +2092,6 @@ Le programme 754 comprend une seule action dont l’intitulé est identique à c
 ACTION n° 01 : Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2180,7 +2108,6 @@ Les attributions revenant aux communes et groupements de communes de plus de 10 
 Par ailleurs, une fraction d’un montant de 160 M€ du produit des amendes « Radars » est attribuée aux communes et aux groupements précités (100 M€) ainsi qu’aux départements, à la collectivité territoriale de Corse et aux régions d’outre-mer (60 M€) selon la longueur de leur voirie départementale au 1er janvier de l’année au titre de laquelle la répartition est effectuée.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de JUSTIFICATION AU PREMIER EURO la circulation routières Programme n° 754 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2194,7 +2121,6 @@ Par ailleurs, une fraction d’un montant de 160 M€ du produit des amendes « 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p084-t173 pages=84 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2229,7 +2155,6 @@ Par ailleurs, une fraction d’un montant de 160 M€ du produit des amendes « 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2012 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de JUSTIFICATION AU PREMIER EURO la circulation routières Programme n° 754 85 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2267,7 +2192,6 @@ Ces prévisions sont basées sur les montants moyens encaissés par les collecti
 # PROGRAMME 755
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2012 Désendettement de l’État Programme n° 755 87 -->
 
 ### PROGRAMME 755
 
@@ -2283,7 +2207,6 @@ Ces prévisions sont basées sur les montants moyens encaissés par les collecti
 <!-- /sommaire -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Désendettement de l’État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2310,7 +2233,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 [^1]: 1 A l’exception des fractions affectées au FIPD et à l’AFITF.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 755 Désendettement de l’État 89 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2335,7 +2257,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Désendettement de l’État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2358,7 +2279,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 755 Désendettement de l’État 91 -->
 
 <!-- tableau id=p091-t237 pages=91 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2371,7 +2291,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Désendettement de l’État Programme n° 755 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2385,7 +2304,6 @@ Le présent programme retrace ainsi le produit des amendes revenant à l’État
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 755 Désendettement de l’État 93 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2396,7 +2314,6 @@ Le présent programme retrace le produit des amendes revenant à l’État sous 
 ACTION n° 01 : Désendettement de l’État
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Désendettement de l’État Programme n° 755 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2405,7 +2322,6 @@ ACTION n° 01 : Désendettement de l’État
 La présentation du programme vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 755 Désendettement de l’État 95 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2419,7 +2335,6 @@ La présentation du programme vaut pour l’unique action qui lui est attachée.
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Désendettement de l’État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p096-t173 pages=96 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2452,7 +2367,6 @@ La présentation du programme vaut pour l’unique action qui lui est attachée.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 755 Désendettement de l’État 97 -->
 
 ### JUSTIFICATION PAR ACTION
 

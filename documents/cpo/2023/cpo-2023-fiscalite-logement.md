@@ -292,7 +292,6 @@ Par ailleurs, ont été auditionnés par le Conseil :
 Les rapports particuliers sont des documents de travail n’engageant pas en tant que tels le Conseil des prélèvements obligatoires. Ces rapports particuliers, ainsi que les contributions de l’Insee et de l’IPP, sont consultables sur le site internet www.ccomptes.fr/CPO
 
 <!-- p. 13 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 1 -->
 
 # Sommaire
 
@@ -318,7 +317,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### CHAPITRE II – UNE PLUS GRANDE NEUTRALITÉ
 
@@ -479,7 +477,6 @@ Recommandation n° 9 : Limiter la rétention des biens en remplaçant les abatte
 Recommandation n° 10 : Rapprocher et unifier à terme les régimes fiscaux de la location meublée et de la location nue.
 
 <!-- p. 23 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 11 -->
 
 # Introduction
 
@@ -492,7 +489,6 @@ Le logement est confronté aujourd’hui à des défis nouveaux ou devenus centr
 Tout d’abord, les enjeux environnementaux contraignent fortement les évolutions du bâti en France. Ils visent à la fois à permettre d’atténuer les effets du changement climatique et d’adapter le logement à la hausse globale des températures, au bénéfice des populations. Ils représentent toutefois une césure majeure par rapport aux orientations constructivistes précédentes : tant la lutte contre l’artificialisation des sols que la nécessité d’assurer la transition énergétique du bâti, qui représente à terme un gain en pouvoir d’achat, en confort thermique et en santé1 pour les ménages à condition de le répartir équitablement, s’appuient avant tout sur une mobilisation du parc existant. Les dispositifs fiscaux d’incitation à l’investissement immobilier peuvent voir leur intérêt diminuer d’autant.
 
 <!-- p. 24 -->
-<!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Par ailleurs, la concentration du patrimoine immobilier, en nombre et en valeur, chez les ménages les plus aisés2 et dans le centre des grandes aires urbaines, est un fait majeur des vingt dernières années. Ces inégalités patrimoniales qui se transmettent entre générations posent la question des effets régressifs des prélèvements obligatoires liés au logement.
 
@@ -501,7 +497,6 @@ Enfin, les défis traditionnels d’adéquation entre l’offre et la demande de
 [^1]: 1 La rénovation énergétique des logements permettrait d’éviter le décès de 10 000 personnes par an, de réduire les coûts pour la santé et les coûts liés. 2 Un quart des ménages français possède plus de 2/3des logements.
 
 <!-- p. 25 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 13 -->
 
 Encadré 1 : Les difficultés du marché du logement en 2023
 
@@ -512,7 +507,6 @@ Ces différents défis ont conduit à bouleverser les objectifs de la politique 
 Ils dessinent surtout un logement qui est désormais devenu un bien pluridimensionnel. Économique et social, support culturel de l’identité individuelle comme de l’accès au marché de l’emploi et aux services publics, lien historique entre le citoyen et son territoire, le logement est aussi au cœur des enjeux de réduction de la consommation d’énergie carbonée ou d’espaces naturels, de même que de santé publique. Liés entre eux, ces enjeux contraignent l’outil fiscal à devoir s’adapter de manière inédite, dans un contexte marqué par la suppression de la taxe d’habitation sur les résidences principales (2018-2023).
 
 <!-- p. 26 -->
-<!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour ces différentes raisons, le CPO a choisi de se pencher en 2023 sur la fiscalité du logement. Si des travaux précédents ont abordé les questions d’imposition du patrimoine des ménages3 et la fiscalité locale dans le contexte de la transition écologique4, et si plusieurs des constats et propositions formulés alors restent valables, c’est la première fois qu’un tel objet est traité en tant que tel et que les interactions entre une politique publique et sa fiscalité sont étudiées par le CPO.
 
@@ -531,7 +525,6 @@ Ce chapitre donne des clés de lecture sur les taxes qui composent la fiscalité
 [^3]: 3 CPO, Les prélèvements obligatoires sur le capital des ménages, janvier 2018. 4 CPO, La fiscalité locale dans la perspective du Zéro artificialisation nette (ZAN), octobre 2022.
 
 <!-- p. 27 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 15 -->
 
 Chapitre II : au regard des enjeux socio-économiques et environnementaux auxquels est confronté le bâti en France, comment rendre la fiscalité du logement plus efficace ?
 
@@ -560,7 +553,6 @@ De plus, deux publications, rédigées dans le cadre de ce travail, appuient ég
 *
 
 <!-- p. 28 -->
-<!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Chapitre I - Une fiscalité du logement à
 
@@ -577,7 +569,6 @@ Ensemble composite d’impôts et de dispositifs fiscaux en large partie anciens
 Il n’existe pas de définition reconnue et partagée de la « fiscalité du logement ». Le compte satellite du logement (CSL) en est au sens statistique l’approximation la plus poussée. Il recense en effet l’ensemble des flux économiques, monétaires et non monétaires, consacrés au fait de « loger » ou de « se loger », de manière cohérente avec les normes des comptes nationaux. En 2022, la dépense nationale en logement s’établit ainsi à 580,7 Md€, divisée en dépenses courantes associées à l’occupation des logements (414,7 Md€) et dépenses en capital, qui alimentent la croissance et l’entretien du parc (166,0 Md€).
 
 <!-- p. 29 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 17 -->
 
 Encadré 2 : Les règles européennes en matière de fiscalité du logement
 
@@ -592,7 +583,6 @@ Pour l’année 2022, le CSL recense 96,7 Md€ de prélèvements liés au logem
 Cette approche ne correspond pas entièrement à la « fiscalité du logement » au sens du présent rapport. D’une part, le CSL est pensé par redevables et non par incidence des impositions aux différentes étapes de la vie du logement, ce qui limite les propositions dynamiques visant à améliorer, par exemple, la construction ou la fluidité sur le marché de l’immobilier. D’autre part, des impositions comme la TVA sur l’énergie, consommée par le logement mais dont le rôle sur l’habitat est indirect, y figurent, tandis qu’en sont exclues des impositions en lien direct avec le logement, comme les droits de succession, ou affectées au secteur du logement alors qu’elles participent également des objectifs de la politique publique du logement, à l’exemple de la participation des employeurs à l’effort de construction (PEEC, cf. infra).
 
 <!-- p. 30 -->
-<!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’approche de la fiscalité peut être mieux définie autour des différentes étapes qui jalonnent la vie du logement5. Une telle vision avait déjà été esquissée par le Conseil des prélèvements obligatoires dans son rapport général de 2018 consacré aux prélèvements sur le capital des ménages. Ce « cycle de vie » du logement peut couvrir six étapes, distinctes tant du point de vue du moment temporel concerné que de l’acte effectué par l’utilisateur du logement :
 
@@ -613,7 +603,6 @@ L’approche de la fiscalité peut être mieux définie autour des différentes 
 [^5]: 5 Pour une vision d’ensemble et exhaustive, se référer à O. Pau et N. Thervet, Panorama budgétaire et juridique de la fiscalité du logement, rapport particulier n° 1, 2023.
 
 <!-- p. 31 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 19 -->
 
 ###### Graphique n° 2 : Répartition des prélèvements fiscaux et leur rendement selon le « cycle de vie » du logement (2022)
 
@@ -624,7 +613,6 @@ La construction de logements correspond à la transformation d’un terrain nu e
 [^6]: 6 Les données de cette partie valent pour 2022 et sont issues soit du CSL, soit des données budgétaires annexées au projet de loi de finances pour 2024, comportant les montants en exécutés.
 
 <!-- p. 32 -->
-<!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Encadré 3 : Les dispositifs quasi-fiscaux en matière de logement
 
@@ -635,7 +623,6 @@ L’acquisition correspond à l’achat ou à l’héritage d’un logement, si 
 [^7]: 7 L’approximation communément admise est de 60 % du produit des DMTG : d’après l’Insee, 62 % du patrimoine des ménages est immobilier, dont 97 % à usage d’habitation. En 2022, le produit des DMTG est de 18,6 Md€, soit environ 11,2 Md€ concernant le patrimoine immobilier. 8 Article 1594 F quinquies du code général des impôts.
 
 <!-- p. 33 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 21 -->
 
 Encadré 4 : Les « frais de notaire »
 
@@ -658,7 +645,6 @@ o taxe de publicité foncière, qui correspond à la part départementale, d’u
 [^9]: 9 Donnée de 2022. Cette valeur est supérieure à la moyenne de l’Union européenne, située à 4 % du prix TTC, d’après les données de l’Autorité de la concurrence (2023).
 
 <!-- p. 34 -->
-<!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans ce cas, le taux est toutefois réduit, respectivement à 10 % et à 5,5 %, pour un rendement d’environ 5,3 Md€ en 202210.
 
@@ -679,7 +665,6 @@ Les « quatre vieilles » désignent les quatre contributions directes mises en 
 [^10]: 10 En 2022, le taux réduit de TVA à 10 % représente un coût de 2,0 Md€, et celui à 5,5 % un coût de 1,0 Md€. 11 N. Delalande et A. Spire, Histoire sociale de l’impôt, 2010.
 
 <!-- p. 35 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 23 -->
 
 Héritière également de contributions anciennes, la taxe d’habitation est aujourd’hui limitée aux résidences secondaires (THRS, 2,8 Md€) et aux logements vacants (THLV, env. 90 M€). Sur ces derniers pèse également une taxe sur les logements vacants (TLV, env. 80 M€), alternative à la THLV selon les territoires (cf. infra). Enfin, l’imposition sur la fortune immobilière (IFI, 2,1 Md€), qui a remplacé à partir de 2018 l’impôt de solidarité sur la fortune (ISF), est conçue comme un impôt non pas sur les « biens immobiliers » mais sur les « actifs immobiliers », inaugurant un terme nouveau pour la législation fiscale, à condition toutefois que leur valeur nette soit supérieure à 1,3 M€. En revanche, malgré ses liens avec la fiscalité foncière, la taxe d’enlèvement des ordures ménagères (TEOM) ne semble pas devoir être assimilée à une taxe sur le logement car elle se rapproche des taxes sur des services annexes au logement.
 
@@ -690,7 +675,6 @@ En dernier lieu, la cession est majoritairement soumise à l’imposition des pl
 [^12]: 12 Sur la question spécifique des services d’hébergement rendus par l’intermédiaire de plateformes en ligne, le CPO a déjà eu l’occasion de recommander l’étude des justifications d’une extension du champ d’application de la TVA au regard des difficultés techniques qui seraient posées pour l’administration fiscale, du fait du flux important des particuliers souhaitant s’immatriculer à la TVA pour bénéficier du droit à déduction. Cf. CPO, « Les enjeux de la TVA à l’ère du numérique », Les notes du CPO, juin 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Constat n° 1 : La fiscalité du logement désigne l’ensemble des impôts et dispositifs fiscaux reposant directement sur le logement ou affectés à ce secteur, et s’appliquant tout au long de son cycle de vie, de sa construction à sa cession, en passant par son acquisition, sa détention, sa rénovation et sa location. Selon ce périmètre retenu par le CPO, elle représente 92 Md€ en 2022, soit près de 8 % des prélèvements obligatoires en France.
 
@@ -729,7 +713,6 @@ en %  du PIB En % des PO
 Source : CPO (données : OCDE)
 
 <!-- p. 37 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 25 -->
 
 La fiscalité du logement13 en France est l’une des plus élevées de l’OCDE, mais ceci reflète moins une structure de la fiscalité défavorable au secteur qu’un poids global important des prélèvements obligatoires. La part de la fiscalité du logement dans les prélèvements obligatoires est ainsi inférieure par exemple à celle des Etats-Unis ou du Royaume-Uni
 
@@ -740,7 +723,6 @@ Source : CPO (données : OCDE). Note : la moyenne est celle de 34 pays de l’OC
 [^13]: 13 La fiscalité du logement correspond pour l’OCDE aux taxes sur l’utilisation, la détention ou le transfert (à titre gratuit ou onéreux) de propriété. Elle est différente de l’agrégat utilisé dans le reste de ce rapport car elle n’inclut la fiscalité sur les revenus fonciers. Par ailleurs, elle ne distingue pas toujours, au sein de l’imposition des transmissions et de la richesse nette, l’imposition du patrimoine financier de celle du patrimoine immobilier.
 
 <!-- p. 38 -->
-<!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Elle reste en revanche supérieure à la moyenne des pays de l’OCDE et cet écart s’accroît sur longue période14. Les données disponibles permettent d’estimer cette part pour 23 pays de l’OCDE depuis 1965, en excluant toutefois l’imposition de la richesse nette15. La fiscalité du logement représente ainsi 5,9 % des prélèvements obligatoires en France en 2000, contre 4,9 % en moyenne dans ces pays de l’OCDE. En 2020, ces parts sont respectivement de 7,8 % et de 5,3 % (4,8% pour l’ensemble plus large des 33 autres pays de l’OCDE considéré au graphique n°4).
 
@@ -753,7 +735,6 @@ En prenant comme élément de référence les impôts récurrents sur la propri�
 [^14]: 14 Pour les éléments détaillés de comparaison internationale, se référer à J. Rousselon et L. Vessereau, La comparaison internationale des systèmes fiscaux liés au logement, rapport particulier n° 5, 2023. 15 Allemagne, Australie, Autriche, Belgique, Canada, Danemark, Espagne, Etats-Unis, Finlande, France, Grèce, Irlande, Italie, Japon, Luxembourg, Norvège, Nouvelle-Zélande, Pays-Bas, Portugal, Royaume-Uni, Suède, Suisse, Turquie
 
 <!-- p. 39 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 27 -->
 
 Si l’on recentre sur les ménages la comparaison des impôts récurrents sur la propriété immobilière, en excluant les entreprises, l’écart de la France à la moyenne s’accroît : son système fiscal est centré aux deux tiers sur les ménages, contrairement à la Suède (45 %) ou à l’Allemagne (40 %).
 
@@ -766,7 +747,6 @@ Constat n° 2 : En comparaison internationale, la fiscalité du logement en Fran
 [^16]: 16 Ce pays n’applique toutefois pas de taxe foncière. 17 Dans l’OCDE, seule la Corée a une fiscalité sur les transactions supérieure en points de PIB.
 
 <!-- p. 40 -->
-<!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Encadré 6 : Les modèles de fiscalité du logement dans l’OCDE
 
@@ -787,7 +767,6 @@ Le produit théorique de la fiscalité du logement est minoré par la multiplica
 Pour l’acquisition, il s’agit des dispositifs de solvabilisation des ménages, du type prêt à taux zéro (PTZ), ou des différents plans d’épargne (plan épargne logement ou PEL, compte épargne logement ou CEL).
 
 <!-- p. 41 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 29 -->
 
 L’étape de rénovation est, comme dans les autres pays, concernée à titre principal par des dispositifs d’incitation fiscale plutôt que par des prélèvements obligatoires. Jusqu’en 2021, le crédit d’impôt transition énergétique (CITE) permettait ainsi de réduire la charge de l’impôt sur le revenu en cas d’amélioration énergétique du logement. En contrepartie de la suppression du CITE, les subventions du type « MaPrimeRénov’ » ont connu une augmentation continue ces trois dernières années. Aujourd’hui ne subsistent que les taux réduits de TVA18, la déductibilité des charges induites par des travaux de rénovation et l’éco-prêt à taux zéro19. Toutefois, en cas de rénovation lourde d’un logement, qui peut s’analyser dans les faits comme une opération de destruction-reconstruction d’un logement, la TVA sur la livraison d’immeubles neufs s’applique au taux de 20 %.
 
@@ -809,7 +788,6 @@ L’étape de rénovation est, comme dans les autres pays, concernée à titre p
 18Au taux intermédiaire de 10 % sur les travaux d’amélioration, de transformation, d’aménagement et d’entretien (article 279-0 bis du CGI) ; au taux réduit de 5,5 % sur les travaux de rénovation énergétique (article 278-0 bis A du CGI) ; au taux de 5,5 % sur les opérations de rénovation des logements sociaux. 19 L’éco-prêt à taux zéro permet aux propriétaires bailleurs ou occupants, sans condition de ressources, de bénéficier d’un prêt à taux zéro d’un montant de 30 000 euros maximum pour financer des travaux dits « d’éco-rénovation », qui permettent de réaliser des économies d’énergie et de diminuer l’émission de gaz à effet de serre produite par un logement construit depuis plus de 2 ans.
 
 <!-- p. 42 -->
-<!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p042-t176 pages=42 -->
 | Étape du cycle de vie | Mesure dérogatoire |
@@ -834,7 +812,6 @@ Ces dépenses fiscales, nombreuses21, représentent un coût important, estimé 
 [^20]: 20 50 % en droit commun, voire 71 % pour les meublés de tourisme et chambre d’hôtes dans le régime micro-BIC contre 30 % seulement au titre du régime micro-foncier dans le cadre de la location d’un logement. 21 En 2023, 70 dépenses fiscales figurant dans le tome II des Voies et moyens se rattachent au logement. 22 Le rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements, dont la dernière version date d’octobre 2023, est consacré aux dépenses fiscales du programme 135 « Urbanisme, territoires et amélioration de l’habitat ».
 
 <!-- p. 43 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 31 -->
 
 Par ailleurs, un nombre important de mesures dérogatoires ne sont pas considérées comme des dépenses fiscales par l’administration (cf. tableau).
 
@@ -860,7 +837,6 @@ Par ailleurs, contrairement aux recommandations de la Cour des comptes24, les d�
 [^23]: 23 Cette association à but non lucratif a pour objet de produire des logements locatifs pour les salariés. 24 Cour des comptes, La gestion des dépenses fiscales en faveur du logement, 2019.
 
 <!-- p. 44 -->
-<!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Constat n° 3 : Les dépenses fiscales relatives au logement sont nombreuses, pour un coût élevé de 15 Md€ en 2022. Elles ne sont en majorité ni bornées dans le temps, ni systématiquement évaluées par l’administration.
 
@@ -875,7 +851,6 @@ Encadré 7 : La proposition de statut de propriétaire bailleur
 [^25]: 25 Cf. Article 199 novovicies du code général des impôts. Ce dispositif permet une réduction d’impôt sur le revenu en cas d’investissement locatif intermédiaire dans le neuf sous certaines conditions. L’avantage fiscal est subordonné à un engagement de durée de location (6 ou 9 ans, jusqu’à 12 ans), au plafonnement du loyer et des revenus du locataire et à des critères de performance énergétique (cf. RP n° 3 – tableau 6 p. 36).
 
 <!-- p. 45 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 33 -->
 
 Le secteur de l’immobilier a repris à son compte la proposition émise par la Fédération française du bâtiment (FFB) de créer un statut fiscal du propriétaire bailleur privé, selon une forme juridique encore imprécise, en remplacement de l’ensemble des dépenses fiscales en faveur de l’investissement locatif, permettant l’amortissement du prix d’acquisition. Ce statut est proposé en contrepartie d’un plafonnement de loyers et de ressources, sur le modèle des dispositifs de défiscalisation pour le logement intermédiaire en zone tendue, type Pinel. Ce statut représenterait un coût budgétaire compris entre 3,8 et 4,2 Md€26 à sa mise en place selon les acteurs du secteur. Il engagerait toutefois les pouvoirs publics dans la durée pour des montants croissants et peu prévisibles.
 
@@ -890,7 +865,6 @@ Jusqu’en 1965, la France taxait les loyers « implicites » des propriétaires
 [^26]: 26 Fédération nationale de l’immobilier (FNAIM), Agenda logement 2022
 
 <!-- p. 46 -->
-<!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans une note publiée en décembre 201627, partant du constat que la fiscalité du logement favorisait le statut du propriétaire occupant, freinait la mobilité géographique en taxant lourdement les transactions et pénalisait les jeunes générations qui aspiraient à ce statut, France Stratégie proposait de simplifier la fiscalité du patrimoine immobilier, soit en supprimant la taxation des revenus locatifs et en refondant la taxe foncière, soit en supprimant la taxe foncière et en taxant les loyers implicites des propriétaires occupant. Elle proposait, en outre, de supprimer les droits de mutation à titre onéreux.
 
@@ -901,7 +875,6 @@ Toutefois, les inconvénients de la taxation des loyers imputés semblent l’em
 [^27]: 27 France Stratégie, « Quelle fiscalité pour le logement ? », décembre 2016. 28 Au sens strict, on peut même considérer que le taux de pauvreté est légèrement surestimé en France du fait de la non-prise en compte des loyers imputés, alors qu’une partie des ménages au niveau de vie inférieur à 50 % du niveau médian sont propriétaires et bénéficient ainsi de ce régime favorable (J.-C. Driant et A. Jacquot, « Loyers imputés et inégalités de niveau de vie », Économie et statistique, 2005). 29 Estimation à partir du montant des loyers imputés évalués par le compte satellite du logement, de 202,8 Md€ en 2022, dont 27,4 Md€ pour les résidences secondaires.
 
 <!-- p. 47 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 35 -->
 
 Le CPO consacrera prochainement à cette question qui revient de manière récurrente dans le débat public une note d’analyse technique qui dressera un état des lieux au regard des exemples étrangers.
 
@@ -912,7 +885,6 @@ La difficulté d’évaluer les dépenses fiscales est liée à une problématiq
 [^30]: 30 OCDE, op. cit., 2022. 31 L’article 80 de la LFI pour 2013 a instauré au 1er janvier 2013 un dispositif en faveur de l’investissement locatif intermédiaire, dit dispositif Duflot, se substituant au dispositif Scellier qui avait pour objectif de recentrer l’offre de logements sur les zones tendues et les ménages modestes. Ce dispositif ouvrait droit à une réduction d’impôt calculée sur le prix de revient des logements neufs ou réhabilités pour atteindre les performances techniques du neuf, construits dans des zones présentant un déséquilibre entre l’offre et la demande de logements. Il a été remplacé à compter du 1er septembre 2014 par le dispositif Pinel.
 
 <!-- p. 48 -->
-<!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les données relatives au marché immobilier sont également parcellaires et limitées. Les loyers ne sont connus que par les enquêtes « Loyers et charges » de l’Insee et par des enquêtes ponctuelles réalisées depuis 2015 par l’Observatoire des loyers, mais dans l’attente de la mise en place de la base dite GMBI32, il n’existe pas de source statistique détaillant les loyers à un niveau géographique fin. S’agissant des transactions, la base de référence DVF33 est incomplète car, en France hexagonale, elle ne couvre pas l’Alsace-Moselle ; un travail technique devrait être conduit entre la DGFiP et notamment l’établissement public d’exploitation du livre foncier informatisé (EPELFI), sous tutelle du ministère de la justice, auquel est historiquement rattaché le plan cadastral de ce territoire, pour pouvoir assurer l’exhaustivité de cette source statistique, qui devrait également faire l’objet d’une expertise approfondie pour en améliorer la qualité. Sur la vacance enfin, les bases FIDELI et FILOCOM présentent des divergences qui ne sont pas explicables.
 
@@ -927,7 +899,6 @@ Une expertise de certaines sources fiscales existantes relatives au logement, en
 [^32]: 32 « Gérer mes biens immobiliers » ; cette base devrait permettre d’ici quelques années de fournir une information exhaustive sur les loyers du parc privé, les propriétaires-bailleurs devant déclarer le montant des loyers payés par les locataires. 33 « Demandes de valeurs foncières », accessible désormais en ligne. 34 Pour les loyers, ces biens absents des données pourraient être les logements loués en meublé ou les logements sociaux.
 
 <!-- p. 49 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 37 -->
 
 - dans quels délais ces données sont-elles disponibles ? sur quel pas de temps ?
 - le processus de collecte des données est-il bien documenté ? existe-t-il des contrôles qualité au moment de la collecte ?
@@ -947,7 +918,6 @@ L’approche en « cycle de vie » du logement peut être croisée avec une appr
 [^35]: 35 Cour des comptes, La production et l’utilisation des données utiles à la politique du logement, 36 Pour une présentation détaillée des redevables de la fiscalité du logement, se référer à S. Monteil et M. Roger-Vasselin, La fiscalité du logement et les inégalités, rapport particulier n° 3, 2023.
 
 <!-- p. 50 -->
-<!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 principaux. Le parc public, qui est géré directement par l’Etat ou les collectivités, n’est pas concerné par la fiscalité du logement, ou à un degré mineur. Le parc privé regroupe l’ensemble des logements dont le prix (à l’acquisition) ou le loyer (à la location) résultent d’un rapport entre offre disponible et demande solvable. Le parc social, enfin, désigne les logements qui appartiennent à des opérateurs particuliers, organismes d’habitation à loyer modéré (HLM) ou équivalents. Les loyers y sont encadrés et l’accès au parc est déterminé par les ressources du ménage. La réduction de loyer moyenne y était d’environ 225 € par mois en 2020. Le taux de rotation y est plus faible que dans le parc privé et a tendance à diminuer : s’il était de 10 % en 2011, il est de 8 % en 2020.
 
@@ -962,7 +932,6 @@ Ces parcs voient coexister différents statuts d’occupation du logement qui d�
 [^37]: 37 Quelques semaines de vacances en zone tendue ; quelques mois sur un marché détendu. 38 D’après les données d’origine fiscale (exploitation de la base FIDELI).
 
 <!-- p. 51 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 39 -->
 
 En 2022, il y avait en France pour les résidences principales 17,7 millions de propriétaires occupants, dont un tiers d’accédants (6,3 millions), et 13,3 millions de locataires, dont 5,6 millions dans le parc social et 800 000 logés à titre gratuit. La proportion de propriétaires est en légère augmentation depuis les années 1990, avec environ 46 % du parc de logements en 2022 contre 44 % en 1992, contre respectivement 34 % et 36 % pour les locataires. Les parts respectives des locataires du parc social (environ 15 %) et des résidences secondaires (environ 10 %) restent quant à elles stables sur les trente dernières années40.
 
@@ -973,7 +942,6 @@ Certains individus possèdent plus d’un logement. Ces multipropriétaires sont
 [^39]: 39 Un accédant est soumis à des charges de remboursement pour l’acquisition de son logement. 40 Données SDES pour 2022, Compte satellite du logement, juillet 2023. 41 Selon que l’on applique la définition de l’OCDE ou celle d’Eurostat.
 
 <!-- p. 52 -->
-<!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 6 : Nombre de logements selon le niveau de vie (2021)
 
@@ -1000,7 +968,6 @@ Depuis la réforme de la taxe d’habitation qui a conduit à sa suppression pou
 L’analyse des caractéristiques socio-économiques des propriétaires et locataires permet de dessiner le profil-type du redevable de la fiscalité du logement. Les propriétaires sont plus souvent un couple (70 % des logements) et sont plus âgés que la moyenne, l’accès à la propriété étant corrélé à l’âge : deux tiers des propriétaires sont âgés de 50 ans ou plus. En termes générationnels, la situation actuelle de la propriété ressemble toutefois, toutes choses égales par ailleurs, aux années 1980-1990, à la nuance près que la proportion de propriétaires chez les 70 ans et plus tend à augmenter. Le taux de détention de la résidence principale s’est en revanche maintenu pendant les 30 dernières années pour les tranches d’âges les plus jeunes (Moins de 30 ans - 30-39) (cf. graphique).
 
 <!-- p. 53 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 41 -->
 
 ###### Graphique n° 7 : Taux de détention de la résidence principale par classe d’âge (1986-2021)
 
@@ -1045,7 +1012,6 @@ En ce sens, la fiscalité du logement reflète les inégalités de situation, de
 [^42]: 42 Les 20 % de ménages les plus modestes. 43 Parcs locatifs privé et social confondus. 44 SDES, Chiffres clés du logement, 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Constat n° 4 : La fiscalité du logement repose majoritairement sur le propriétaire qui est plus souvent un couple, de 50 ans ou plus. Ces propriétaires sont en moyenne plus aisés que les locataires.
 
@@ -1077,15 +1043,12 @@ On constate en revanche une augmentation importante, depuis vingt ans, du poids 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 43 -->
 
 <!-- p. 54 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 [^45]: 45 G. Fack, « Pourquoi les ménages à bas revenus paient-ils des loyers de plus en plus élevés ? », Économie et statistique, 2005 46 Une étude de Davidoff et Leigh en 2013 avait démontré que la hausse de DMTO était supportée par les vendeurs, si bien qu’elle faisait baisser les prix de l’immobilier. 47 J. Friggit, « Prix de l’immobilier d’habitation sur le long terme », IGEDD, octobre 2023. 48 C’est-à-dire après prise en compte des aides au logement.
 
 <!-- p. 55 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 43 -->
 
 Source : Chiffres clés du logement – édition 2022, SDES.
 
@@ -1094,7 +1057,6 @@ La part de la fiscalité du logement dans le revenu des ménages reste en revanc
 Constat n° 5 : La fiscalité du logement représente une faible part du coût du logement et affecte peu le taux d’effort net des ménages, qui reste plus élevé chez les locataires ou les accédants à la propriété que chez les autres propriétaires.
 
 <!-- p. 56 -->
-<!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### B - Des collectivités territoriales toujours premières bénéficiaires, mais dans une moindre proportion qu’auparavant
 
@@ -1105,7 +1067,6 @@ La fiscalité du logement finance à titre principal en France les collectivité
 Source : CPO.
 
 <!-- p. 57 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 45 -->
 
 La part de la fiscalité du logement dans le panier fiscal des collectivités a toutefois été réduite ces dernières années. Avec la réforme de la taxe d’habitation (cf. encadré), les prélèvements sur le logement sont passés de 42 % des ressources fiscales des collectivités en 2020 à 29 % en 2021. Cependant, il convient de remarquer que l’exposition à la réforme de la taxe d’habitation est différente selon les communes. Si en moyenne les foyers au sein d’une commune acquittaient environ 2,36 % de leurs revenus en taxe d’habitation, 25 % des communes avaient un effort des foyers représentant en moyenne 1,25 % de leurs revenus en taxe d’habitation et 25 % d’entre elles avaient un effort de 3,53 % de leurs revenus. La dispersion de cet effort dépendait notamment de la taille des unités urbaines, mais également de leur répartition géographique.
 
@@ -1125,7 +1086,6 @@ L’incidence de cette réforme a été différenciée en fonction des échelons
 [^49]: 49 Elle représentait une recette de 23,4 Md€ en 2016, affectée aux collectivités.
 
 <!-- p. 58 -->
-<!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 9 : Part de la fiscalité du logement dans les produits fiscaux des collectivités territoriales et par niveau de collectivités en 2021 (en %)
 
@@ -1158,7 +1118,6 @@ L’étude de l’IPP50 consacrée à la réforme de la taxe d’habitation à l
 [^50]: 50 IPP, « Évaluation de la réforme de la taxe d’habitation », décembre 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 47 -->
 
 l’assiette de certaines impositions. Au-delà de leurs effets négatifs sur les politiques de la mobilité résidentielle et professionnelle (cf. chap. II), les DMTO, très dynamiques sur longue période, constituent néanmoins une ressource fiscale difficilement prévisible, à l’évolution contrastée selon les territoires et largement soumise à des retournements cycliques et à des chocs économiques annuels. Au regard des missions sociales contra-cycliques des départements à qui ils sont principalement affectés, qui exigent une plus grande stabilité des financements, la Cour des comptes avait ainsi proposé de transformer les DMTO en imposition nationale, affectée au bloc communal, en la répartissant en fonction des charges et non plus de la localisation des transactions immobilières51.
 
@@ -1175,7 +1134,6 @@ La participation des employeurs à l’effort de construction (PEEC), est couram
 [^51]: 51 Cour des comptes, Les scénarios de financement des collectivités territoriales, 2022.
 
 <!-- p. 60 -->
-<!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette ressource est affectée au groupe Action Logement qui, à travers sa filiale Action Logement Services (ALS), en assure la collecte et l’utilise principalement pour la construction et la réhabilitation des logements sociaux. Pour le présent rapport, elle est assimilée à un prélèvement fiscal, bien qu’en comptabilité nationale elle soit regardée comme un prélèvement obligatoire ayant la nature d’une recette non fiscale. Le Fonds national des aides au logement (FNAL), instauré en 1977, est également financé par une cotisation des employeurs, pour 2,6 Md€ en 2021. C’est lorsque le taux est passé de 0,1 % de la masse salariale à 0,5 %, en 1991, que le « 1 % Logement » a été réduit en contrepartie. Autrefois financé en partie par la PEEC, le FNAL a vu ses circuits budgétaires rationalisés en 2022. Ses recettes, prélevées par les Urssaf, lui permettent de financer exclusivement des aides individuelles au logement. Du point de vue juridique et de la comptabilité nationale, la contribution au FNAL est bien considérée comme une imposition de toute nature52.
 
@@ -1194,7 +1152,6 @@ Dans l’immense majorité des cas européens, voire de l’OCDE, les impôts r�
 [^52]: 52 Conseil constitutionnel, Décision n° 2014-706 DC, 18 décembre 2014, Loi de financement de la sécurité sociale pour 2015.
 
 <!-- p. 61 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 49 -->
 
 - Les pays où les collectivités peuvent copiloter les taux de fiscalité foncière, l’administration centrale fixant en général un corridor d’imposition : Finlande, République tchèque, Espagne ; dans les pays fédéraux comme l’Allemagne, ou à dévolution comme le Royaume-Uni, ce copilotage fait intervenir différents échelons de collectivités ;
 
@@ -1209,7 +1166,6 @@ Avec la réforme de la TH, les pouvoirs de taux des impositions locales ont sign
 [^53]: 53 Article 1636 B sexies du code général des impôts, dans sa rédaction en vigueur au 1er janvier 2023.
 
 <!-- p. 62 -->
-<!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## III - Les disparités territoriales croissantes en matière de fiscalité du logement appellent des aménagements
 
@@ -1224,7 +1180,6 @@ Ce profil régressif de la taxe foncière est dû à la conjonction de deux phé
 [^54]: 54 O. Meslin, « Étude des propriétés redistributives de la taxe foncière sur les propriétés bâties », novembre 2023, repris par M. André et O. Meslin, « Les ménages au patrimoine immobilier le plus élevé paient relativement moins de taxe foncière que les ménages les moins dotés », Insee analyses, décembre 2023.
 
 <!-- p. 63 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 51 -->
 
 ###### Graphique n° 10 : Taux d’imposition du patrimoine immobilier des ménages par millième de patrimoine immobilier brut
 
@@ -1233,7 +1188,6 @@ Note de lecture : Parmi les ménages proches du 600ème millième de patrimoine 
 Il est également très différent en fonction de la zone géographique concernée. Il est près de deux fois inférieur à Paris qu’en Seine-Saint-Denis (cf. graphique), ce qui illustre un « effet taux » : les ménages qui possèdent les patrimoines immobiliers les plus élevés résident dans les localités où le taux de taxe foncière est, en comparaison, plus faible. À cet égard, la hausse de taxe foncière observée en 2023 à Paris, a pour effet de réduire ces disparités, même s’il était principalement motivé par des considérations budgétaires internes.
 
 <!-- p. 64 -->
-<!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 11 : Taux d’effort des ménages imposables en région parisienne, par lieu de résidence
 
@@ -1242,7 +1196,6 @@ Note de lecture : La taxe foncière acquittée par les ménages imposables à ce
 Selon cette même étude, le taux d’imposition des logements varie de manière considérable selon les territoires. Il est d’autant plus faible que la densité de population est élevée. Des espaces peu denses de l’Est (Meuse, Vosges), du centre (Indre, Creuse, Corrèze, Dordogne) et du sud de la France (Aude, Lot-et-Garonne) ont un taux d’imposition des logements élevé (supérieur à 0,5% de la valeur des logements), alors que les espaces proches des grandes agglomérations ont un taux d’imposition des logements proche de ou légèrement supérieur à la moyenne (Picardie, Normandie, Ile-de-France hors région parisienne, Bretagne rurale, vallée du Rhône). Les grandes agglomérations et le littoral sont généralement associés à un taux d’imposition inférieur à la moyenne nationale. On observe aussi dans les agglomérations une opposition forte entre les quartiers centraux où les prix immobiliers sont élevés et le taux d’imposition des logements est faible et les zones périphériques où la situation est rigoureusement inverse (0,3% autour de la place du Capitole à Toulouse contre plus de 1,0 % dans le quartier du Mirail, 0,26% dans le 7ème arrondissement de Marseille contre 0,63 % dans le 3ème arrondissement où le taux de pauvreté dépasse 50 %).
 
 <!-- p. 65 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 53 -->
 
 Constat n° 8 : La fiscalité foncière en France présente un profil régressif en fonction du niveau de vie des propriétaires, les patrimoines immobiliers les plus importants se situant dans les localités aux taux de taxe foncière plus faibles.
 
@@ -1253,14 +1206,12 @@ Ces disparités ont principalement pour origine l’assiette de la fiscalité du
 Depuis les années 1970, les écarts entre VLC et valeur locative réelle en France se sont même accrus entre communes, conduisant à un renchérissement de l’impôt pour des territoires pourtant en pertes d’attractivité. Par ailleurs, les VLC ne permettent pas d’imposer le prix de l’actif, mais uniquement le flux (le loyer), si bien qu’il n’est pas tenu compte de l’évolution du prix du foncier : alors que l’écart entre les VLC moyennes à Paris et à Lens est resté similaire, le prix du foncier a proportionnellement davantage augmenté dans la première que dans la seconde depuis cinquante ans, sans que les VLC n’en rendent compte. Ce large décrochage par rapport au prix des terres, dont la valeur cumulée serait près de quatre fois supérieure au PIB de la France en 202155, et qui devrait continuer à augmenter du fait de l’objectif de « zéro artificialisation nette », renforce les inégalités en avantageant les propriétaires de logement où le foncier a le plus augmenté.
 
 <!-- p. 66 -->
-<!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Surtout, la méthode de calcul même des VLC, c’est-à-dire les règles procédurales appliquées aux données estimées du niveau des loyers par zone, fondée sur une notation censée refléter l’état du bien et des aménités qu’il propose, tend à favoriser des zones aujourd’hui riches. Ainsi, pour Paris, qui présentait dans les années 1970 un habitat ancien dégradé, l’absence de révision des VLC n’a pas permis de prendre en compte les rénovations importantes intervenues depuis lors. À l’inverse, un département comme la Seine-Saint-Denis, où les grands ensembles étaient alors vus comme le parangon de la modernité, a une note plus basse, correspondant à un habitat de meilleure qualité (cf. cartes suivantes), ce qui alourdit la charge fiscale des contribuables qui y résident. L’augmentation des taxes foncières, tirée par la revalorisation nationale annuelle des bases des VLC en fonction de l'indice des prix à la consommation harmonisé, ne réduit pas cet écart.
 
 [^55]: 55 O. Bonnet, G. Chapelle, A. Trannoy et É. Wasmer, “Land is back, it should be taxed, it can be taxed”, European Economic Review, 2021.
 
 <!-- p. 67 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 55 -->
 
 ###### Image n° 1 : Distribution des moyennes de notations VLC en France et en Île-de-France (2022)
 
@@ -1277,7 +1228,6 @@ La valeur locative cadastrale fait l’objet d’un calcul incrémental complexe
 - 0,75 pour les m2 suivants. Un correctif est appliqué, avec un coefficient d’entretien compris entre 0,8 si le bien nécessite de lourdes réparations et 1,2 s’il n’en est pas besoin, et un coefficient de « situation » générale. Plusieurs aménités du logement, qui en réhaussent la qualité, jouent un rôle dans la notation, notamment la présence d’un ascenseur, mais également d’un vide-ordures, d’une baignoire ou de l’eau courante, ces derniers éléments s’ajoutant pour obtenir la « surface pondérée nette ».
 
 <!-- p. 68 -->
-<!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les VLC ont été actualisées en 1980 au niveau départemental, puis uniquement au niveau national au moyen d’un coefficient d’actualisation forfaitaire unique fixé chaque année. Depuis la loi de finances pour 2018, ce coefficient se réfère à l’indice des prix à la consommation harmonisé (IPCH) publié par l’Insee au mois de novembre précédant la taxation. En 2023, le coefficient de revalorisation forfaitaire a été fixé à 1,071, soit une hausse forfaitaire de 7,1 % de la base de calcul des propriétés bâties et non bâties (hors locaux professionnels).
 
@@ -1292,7 +1242,6 @@ Les valeurs locatives cadastrales doivent être revues depuis plusieurs années.
 [^56]: 56 Institut des politiques publiques (IPP), G. Chapelle, B. Fabre et C. Lallemand, « Révision des valeurs locatives sur les locaux d’habitation : une évaluation sur grandes agglomérations », décembre 2020. 57 Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013, art. 74.
 
 <!-- p. 69 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 57 -->
 
 En parallèle, la révision des bases locatives cadastrales des locaux professionnels et commerciaux, décidée en 2010, a été mise en œuvre en sept ans : de nouveaux paramètres d’évaluation ont été définis pour les 3,6 millions de locaux concernés, accompagnés de mécanismes atténuateurs évitant une trop grande déstabilisation des contributions acquittées. Sur le modèle de la réforme des locaux professionnels, une nouvelle révision des valeurs locatives cadastrales des locaux d’habitation a été enclenchée par la loi de finances pour 2020, mais la réforme a été reportée de 2026 à 2028 par la loi de finances pour 202358 ce qui, selon la Cour, « fragilise les fondements des taxes foncières et nuit à l’équité de traitement entre contribuables »59. Les autres pays européens rencontrent des difficultés similaires pour réviser leurs bases cadastrales. Les contraintes d’acceptabilité, du fait de l’augmentation de la charge fiscale des contribuables, ont conduit le Danemark et l’Irlande à ne prendre en compte que graduellement les valeurs révisées, en parallèle d’une refonte globale de la propriété immobilière prévoyant la baisse concomitante des taux. En Allemagne, la révision a été plusieurs fois différée ; dans sa dernière mouture, elle prévoit dès 2025 une obligation de mise à jour de l’assiette sur la base de la valeur marchande des biens au 1er janvier 2022. Le rapport rendu lors de l’expérimentation de 2014-2015 permet de dégager trois principes majeurs pour une telle révision :
 
@@ -1305,7 +1254,6 @@ Les orientations retenues pour la révision des VLC ne semblent toutefois pas po
 [^58]: 58 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, article 106. 59 Cour des comptes, Les taxes foncières, Observations définitives, 2023.
 
 <!-- p. 70 -->
-<!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Encadré 16 : Pistes de réflexion pour le choix d’une assiette foncière
 
@@ -1324,7 +1272,6 @@ Les travaux de comparaison internationale montrent qu’il existe une grande div
 Or, la suppression de la taxe d’habitation sur les résidences principales, qui justifiait la référence aux valeurs locatives, pourrait conduire à définir d’autres modalités de définition d’assiette, comme la taxation à la valeur vénale (cf. encadré). Cette modalité présente l’avantage de mieux refléter la valeur de marché si bien que l’imposition aurait un effet régulateur sur les prix en cas de bulle immobilière. Par ailleurs, cette réflexion est cohérente avec la mise en place de l’IFI (cf. supra), qui considère l’immobilier non plus comme un fait générateur d’imposition, mais bien comme un actif. Enfin, les collectivités seraient davantage en mesure de capter, au moins partiellement, les rentes foncières induites par l’amélioration des services publics locaux (voirie et desserte de transports publics, présence d’écoles…). Toutefois, cette modalité a été exclue par la DGFiP. Celle-ci oppose d’abord des obstacles techniques : les estimations des valeurs vénales sont nécessairement imprécises contrairement aux loyers puisque les biens sont mis sur le marché tous les 19 ans en moyenne. En outre, la plus grande volatilité des valeurs vénales implique des difficultés de financement pour les collectivités et, pour les ménages, des effets potentiellement déstabilisants.
 
 <!-- p. 71 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 59 -->
 
 L’option de la taxation à la valeur vénale ne saurait cependant être complètement écartée, sauf à ce que des travaux techniques approfondis aient conclu à son absence de faisabilité ou à la supériorité objective de la taxation à la valeur locative. Les progrès accomplis par la DGFiP dans la déclaration préremplie de l’impôt sur le revenu et dans la fiabilisation des données physiques relatives aux biens immobiliers laissent entrevoir la possibilité pour l’administration fiscale de mener cette révision d’ampleur. Il faudrait toutefois, soit que les données DVF soient généralisées sur l’ensemble du territoire français (cf. supra), y compris DROM-COM, après expertise et fiabilisation, et associées à des règles cohérentes, soit que l’administration fiscale s’approprie un outil comme les modèles de valorisation automatisée des biens (dits « AVM ») permettant d’estimer les valeurs foncières, vénales ou locatives (cf. encadré).
 
@@ -1337,7 +1284,6 @@ Les modèles de valorisation automatisée des biens immobiliers, souvent décrit
 [^60]: 60 M. André et O. Meslin, « Le bonheur est dans le prix : Estimation du patrimoine immobilier brut des ménages sur données administratives », document de travail Insee, décembre 2023.
 
 <!-- p. 72 -->
-<!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les AVM présentent trois avantages principaux : leurs estimations, fondées sur les transactions observées, reflètent la réalité du marché immobilier ; leur précision et par voie de conséquence leur marge d’erreur, peuvent être mesurées ; les estimations réalisées peuvent être mises à jour facilement et à moindre coût. Toutefois, le fonctionnement interne complexe des AVM peut les rendre peu transparents. Par ailleurs, leur utilisation dépend de bases de données sur les transactions immobilières à la fois de bonne qualité et représentatives du marché immobilier.
 
@@ -1348,7 +1294,6 @@ Si la procédure de révision des bases cadastrales tend à conforter la taxatio
 [^61]: 61 Dans le cas des VLC, on peut considérer que sont pris en compte, d’une part le loyer du logement proprement dit, d’autre part le loyer de la superficie du terrain sur lequel il se trouve. 62 OCDE, Rethinking Urban Sprawl Moving Towards Sustainable Cities, 2018. 63 A. Trannoy et É. Wasmer, Le grand retour de la terre dans les patrimoines, 2022.
 
 <!-- p. 73 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 61 -->
 
 Une méthodologie prenant davantage en compte le prix du terrain par rapport au bâti a été développée par l’Agence nationale pour l’information sur le logement (ANIL). Elle s’appuie sur une base de données recensant les loyers de plus de 7 millions de logements et des indicateurs permettant d’estimer, à l’échelle d’une commune, les loyers (charges comprises) par m2, selon la localisation et le type de bien immobilier ; il en résulte une estimation du prix des loyers par zone homogène, dont l’actualisation est plus aisée que celle des VLC actuelles.
 
@@ -1361,7 +1306,6 @@ Face à ces défis structurants pour la fiscalité foncière, le CPO insiste sur
 L’existence de plusieurs zonages, permettant d’identifier la tension entre offre et demande, est un fait majeur de la politique du logement en France. Pour la fiscalité, ces zones différentes (cf. encadré) ouvrent droit à des prélèvements obligatoires particuliers (TLV et majoration de la THRS) et à des dispositifs fiscaux dérogatoires.
 
 <!-- p. 74 -->
-<!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Encadré 18 : Les zonages de la politique du logement en France
 
@@ -1376,7 +1320,6 @@ Trois principaux zonages existent : le zonage dit 123, le zonage dit ABC, et le 
 [^64]: 64 Décret n° 2013-392 du 10 mai 2013 relatif au champ d’application de la taxe annuelle sur les logements vacants (TLV). 65 Décret n° 2023-822 du 25 août 2023 modifiant le décret n° 2013-392 du 10 mai 2013 relatif au champ d’application de la taxe annuelle sur les logements vacants institué par l’article 232 du code général des impôts.
 
 <!-- p. 75 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 63 -->
 
 <!-- tableau id=p075-t212 pages=75 -->
 - **Titre** : Tableau n° 4 : Éligibilité selon le zonage des dépenses fiscales liées à l’investissement immobilier
@@ -1403,7 +1346,6 @@ Ces zonages sont peu cohérents par rapport aux territoires, et entre eux. Ils s
 Source : CPO
 
 <!-- p. 76 -->
-<!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’extension du décret TLV intervenue en 2023, portant le nombre de communes soumises à la TLV de 1 138 (11,7 millions de logements en 2019 dont 0,8 million vacants) à 3 697 (16,4 millions de logements dont 1,1 million vacants), n’a toutefois pas permis de résoudre toutes les incohérences entre zonage ABC et zonage TLV. Certaines communes classées A, comme Rambouillet ou Fontainebleau, sont hors du champ de la TLV. C’est le cas également d’une grande partie du Genevois français. Dans ces territoires, les communes ont la possibilité d’instituer la taxe d’habitation sur les logements vacants depuis plus de deux ans (THLV), appliquée aux cas de vacance volontaire.
 
@@ -1412,7 +1354,6 @@ Les effets de ces dispositifs sur la remise sur le marché des logements vacants
 [^66]: 66 Mariona Segú, “The Impact of Taxing Vacancy on Housing Markets: Evidence from France”, Journal of Public Economics, 2019. 67 IGF/CGEDD, Évaluation de la politique publique de mobilisation des logements et des bureaux vacants, 2016.
 
 <!-- p. 77 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 65 -->
 
 ###### Graphique n° 12 : Les taux de vacance de courte et longue durée selon la zone de tension (2011-2019)
 
@@ -1423,7 +1364,6 @@ Pour renforcer l’impact de la TLV dans la lutte contre la vacance, il pourrait
 [^68]: 68 CPO, La fiscalité locale dans la perspective du ZAN, octobre 2022.
 
 <!-- p. 78 -->
-<!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Recommandation n° 4 : Étendre la liste des communes soumises à la taxe sur les logements vacants (TLV) en excluant les territoires en déprise et supprimer la possibilité pour les communes et établissements publics de coopération intercommunale (EPCI) d’instituer la taxe d’habitation sur les logements vacants (THLV).
 
@@ -1436,7 +1376,6 @@ En revanche, la fusion entre les taxes sur les logements vacants et la THRS semb
 [^69]: 69 Code général des impôts, article 1407 ter.
 
 <!-- p. 79 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 67 -->
 
 # Chapitre II – Une plus grande neutralité fiscale, gage d’efficacité et de cohérence de la politique publique du logement
 
@@ -1453,7 +1392,6 @@ La politique publique du logement vise à l’origine à fournir à chacun un lo
 [^70]: 70 CPO, Prélèvements obligatoires sur les ménages : progressivité et effets redistributifs, 2010.
 
 <!-- p. 80 -->
-<!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans le cadre du présent rapport, on peut distinguer au sens strict trois objectifs principaux de la politique publique du logement, à savoir permettre :
 
@@ -1478,7 +1416,6 @@ Du fait de ses caractéristiques propres, le logement et son marché ne respecte
 [^71]: 71 Pour une analyse détaillée, se référer à R. Beaufret et G. Jacquemin, L’impact de la fiscalité sur le marché du logement, rapport particulier n° 2, CPO, 2023.
 
 <!-- p. 81 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 69 -->
 
 Ces différents segments de l’immobilier interagissent à des degrés divers, mais de manière territorialisée, si bien que les prix diffèrent largement selon les caractéristiques des territoires : les aménités et la densité du bâti, mais également le niveau de vie médian de la population, la densité d’emploi et le pourcentage de catégories socio-professionnelles favorisées dans la commune. Ces différences peuvent jouer au sein même des communes, suivant les caractéristiques du bien, son emplacement et le moment de la vente. Les zones les plus chères pour l’acquisition d’un logement sont également les plus chères pour la location (cf. cartes A et B).
 
@@ -1489,7 +1426,6 @@ Source : IGN, ministère de l’économie et des finances.
 [^72]: 72 G. Chapelle et al., “Land-use Regulation and the Housing Supply Elasticity: Evidence from France”, 2023. 73 J. Friggit, L’élasticité du prix des logements par rapport à leur nombre, CGEDD, 2021.
 
 <!-- p. 82 -->
-<!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les périodes de recul ou de « crise » de l’immobilier sont largement influencées par la conjoncture économique, tant le marché du logement dépend d’autres marchés, comme ceux du travail et du crédit, avec lesquels il est en interaction constante. À court terme, les projets immobiliers des ménages sont conditionnés par leurs anticipations de revenus. À plus long terme, l’évolution de la localisation des emplois agit sur les zones d’habitation, bien que la numérisation de l’économie et l’augmentation du télétravail puissent nuancer cet état de fait.
 
@@ -1500,7 +1436,6 @@ Le marché « bâtiments-travaux publics », ou « BTP », est en situation de c
 [^74]: 74 Taux moyen à 4,12 % en octobre 2023, contre 1 % en janvier 2022. 75 D’après la Banque de France, le montant total des nouveaux crédits s’élève en août 2023 à 9,9 Md€, son plus bas niveau depuis mars 2016.
 
 <!-- p. 83 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 71 -->
 
 Constat n° 10 : Compte tenu de la rigidité du marché français du logement, la hausse des taux d’intérêt s’est traduite jusqu’à présent par une baisse limitée des prix et beaucoup plus forte des transactions. L’activité du secteur du BTP résiste néanmoins à ce stade grâce aux chantiers lancés avant 2022, au dynamisme des rénovations et à la baisse de l’impôt sur les sociétés et des impôts de production.
 
@@ -1515,7 +1450,6 @@ Partant du constat que les besoins en construction sont mal connus, le Conseil n
 [^76]: 76 Cour des comptes, « La production et l’utilisation des données utiles à la politique du logement », référé, juillet 2022. 77 Note de la DHUP, « Trajectoire de construction neuve », mars 2023.
 
 <!-- p. 84 -->
-<!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Image n° 4 : Représentation simplifiée des interactions des différents marchés avec le marché de l’immobilier
 
@@ -1530,7 +1464,6 @@ Pour répondre aux objectifs de la politique du logement, la fiscalité du logem
 Plusieurs dispositifs fiscaux vont à l’encontre de l’objectif de permettre, à tous, l’accès à un logement. Si l’incidence de la transformation de l’ISF en IFI sur l’investissement immobilier est à ce jour, et selon les études disponibles, relativement faible78, le niveau élevé des DMTO limite le nombre de propriétaires-occupants en France (cf. infra).
 
 <!-- p. 85 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 73 -->
 
 Au-delà, certains dispositifs qui visent à favoriser l’accession à la propriété peuvent avoir des effets ambigus : c’est le cas du prêt à taux zéro (PTZ). Prêt sans intérêt consenti par une banque aux termes d’une convention passée avec l’État, il permet de couvrir une partie du coût de l’accès à la propriété, en échange depuis 2005 d’un crédit d’impôt sur les sociétés en faveur de l’établissement bancaire, pour un coût de 877 M€ en 2022 et de 783 M€ en 2023. Existant selon trois tranches et ouvert sous conditions de ressources, il aide davantage les revenus inférieurs. Ce dispositif a connu des modifications importantes depuis sa création en 1995, notamment au regard de la localisation des logements éligibles, traduisant une hésitation : sa suppression pour les logements neufs dans les zones détendues, prévue pour 2019, a ainsi été annulée avant même d’avoir reçu un début d’application.
 
@@ -1539,7 +1472,6 @@ Au regard de ses différents objectifs, l’efficacité de ce dispositif n’est
 [^78]: 78 France Stratégie, Rapport final du comité d’évaluation des réformes de la fiscalité du capital, octobre 2023. 79 K. Sommer et P. Sullivan, “Implications of US Tax Policy for House Prices, Rents and Homeownerships”, American Economic Review, 2018. 80 Voir notamment CGEDD/IGF, Évaluation du prêt à taux zéro (PTZ), 2019.
 
 <!-- p. 86 -->
-<!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans un contexte de hausse des taux, l’effet déclencheur du PTZ pourrait être plus élevé que celui relevé dans les études réalisées avant 2022. Les taux d’aide sont en effet fortement liés au niveau des taux d’intérêt de marché. Ils étaient ainsi au plus bas au 1er trimestre 2022 (entre 1,9 % et 7,6 %). Ils avaient sensiblement doublé au 2e trimestre 2023 (entre 4,1 % et 15,7 %) sous l’effet de la remontée des taux directeurs de la BCE. L’augmentation de l’avantage financier du PTZ a ainsi compensé partiellement l’impact de la hausse des taux sur le pouvoir d’achat immobilier pour les primo-accédants qui en bénéficient.
 
@@ -1552,7 +1484,6 @@ La fiscalité du logement et les dispositifs incitatifs qui y sont attachés ont
 [^81]: 81 D’après SGFGAS. Bilans de production annuels du PTZ.
 
 <!-- p. 87 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 75 -->
 
 La suppression de la taxe d’habitation aurait aussi été répercutée dans les prix de l’immobilier, à l’achat comme à la location, mais de manière limitée.
 
@@ -1567,7 +1498,6 @@ Les dépenses fiscales liées à l’investissement locatif peuvent également a
 [^82]: 82 IPP, op. cit., septembre 2023. 83 Les dispositifs dits Méhaignerie (1984-1997), Périssol (1996-1999), Besson (1999-2002), Robien (2003-2006), Borloo (2006-2009), Scellier (2009-2012). 84 Article 199 novovicies du code général des impôts.
 
 <!-- p. 88 -->
-<!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Il a été modifié et recentré à quatre reprises depuis 2016. En parallèle de la mise en place à partir du 1er janvier 2023 de la dégressivité des déductions d’impôt pour le Pinel classique85, les conditions précédentes du Pinel continuent de s’appliquer pour les quartiers de politique de la ville, dits « QPV », et les logements qui respectent des critères de qualité et de performance énergétique, au sein du « Pinel + ».
 
@@ -1582,7 +1512,6 @@ D’après le PLF 2024, le dispositif du Pinel ne devrait pas être reconduit ap
 [^85]: 85 Aux termes de l’article 168 de la loi de finances pour 2021. 86 Rapport IGF/CGEDD, Évaluation du dispositif d’aide fiscale à l’investissement locatif « Pinel », novembre 2019. 87 Ibid. 88 G. Chapelle, B. Vignolles et C. Wolf, “Impact of Housing Tax Credit on Local Housing Markets: Evidence from France”, Annuals of Economics and Statistics, 2018.
 
 <!-- p. 89 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 77 -->
 
 ###### Recommandation n° 5 : Confirmer la non-reconduction du dispositif « Pinel » et l’absence de dispositif équivalent en remplacement.
 
@@ -1606,7 +1535,6 @@ L’un des objectifs de la politique publique du logement est de développer l�
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La Cour des comptes avait déjà eu l’occasion de noter la faible efficacité de dépenses fiscales en faveur du logement social89. Les dispositifs qu’elle recommandait de supprimer ont été maintenus. Ainsi, l’exonération d’IS pour les organismes de logement social, au coût de près d’1 Md€90, n’apparaît pas liée à l’effort en faveur du développement de l’offre sociale et favorise les organismes aux résultats élevés, qui construisent peu ou hébergent des ménages en moyenne plus aisés.
 
@@ -1617,7 +1545,6 @@ Les taux réduits de TVA dans le secteur du logement social, sur les acquisition
 [^89]: 89 Cour des comptes, Les dépenses fiscales en faveur du logement social, Référé, juin 2017. 90 950 M€ en 2022 et une prévision de 800 M€ en 2023. 91 Son coût pour l’État est évalué à 41 M€ pour 2022, car elle fait partie des exonérations compensées partiellement. 92 Le coût est évalué à 595 M€ pour le taux à 5,5 % et à 520 M€ pour le taux à 10 % dans le tome II du Voies et moyens du PLF pour 2024, mais il est proratisé en fonction de la part de l’État dans les recettes de TVA.
 
 <!-- p. 91 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 79 -->
 
 ###### Graphique n° 13 : Évolution du nombre de logements sociaux en France et réforme des taux de TVA (2012-2022)
 
@@ -1630,7 +1557,6 @@ Au-delà des objectifs stricts de la politique du logement, l’efficacité de l
 [^93]: 93 Pour une analyse détaillée des implications des enjeux environnementaux pour la fiscalité du logement, se référer à A. Arundalarajah et L. Bégassat, La fiscalité du logement et les enjeux environnementaux, rapport particulier n° 4, 2023.
 
 <!-- p. 92 -->
-<!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### A - Répondre aux inégalités liées au logement passe davantage par une sécurisation des recettes que par une modification de la fiscalité
 
@@ -1647,7 +1573,6 @@ L’IFI est un impôt déclaratif et progressif auquel sont assujetties les pers
 [^94]: 94 Cf. rapport particulier n° 3. 95 F. Paquier, K. Schmitt et M. Sicsic, Simulation des effets redistributifs de la transformation de l’ISF en IFI à l’aide du modèle Ines, Insee, 2019.
 
 <!-- p. 93 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 81 -->
 
 L’ISF connaissait une vingtaine de dépenses fiscales, excluant de son assiette les biens professionnels, les objets d’art et d’antiquité ainsi que les investissements dans les PME. Il faisait en outre l’objet d’un plafonnement. D’après les dernières conclusions de France Stratégie96, la suppression de l’ISF a réduit le nombre de départs à l’étranger de foyers résidents en France. L’institution de l’IFI n’aurait pour sa part pas conduit, entre 2018 et 2021, à une baisse de l’investissement immobilier. Le coût budgétaire de cette réforme représenterait toutefois 4,5 Md€ en 202297. Ce type d’imposition du patrimoine est minoritaire en Europe, où la taxation de la richesse nette concerne davantage les entreprises (Allemagne, Belgique, Italie par exemple). Il existe toutefois en Espagne, avec une assiette plus étroite et des taux plus élevés qu’en France, ainsi qu’en Suisse et en Norvège, où les assiettes sont très larges98 et les taux bas et faiblement progressifs.
 
@@ -1658,7 +1583,6 @@ L’acceptation de ces prélèvements suppose, en revanche, qu’ils soient acqu
 [^96]: 96 France Stratégie, op. cit., octobre 2023. 97 Calcul réalisé sur la base du produit de l’IFI en 2022 (1,83 Md€) et d’une estimation de la place de la fortune immobilière dans le produit de l’ISF, évaluée à 29 %. 98 Le seuil d’assujettissement est fixé à quelques dizaines de milliers d’euros en Suisse et à 145 000 € en Norvège. 99 CPO, Redistribution, innovation, lutte contre le changement climatique : trois enjeux fiscaux majeurs en sortie de crise sanitaire, février 2022. 100 La part de redevables contrôlée était de 2,4 % en 2022.
 
 <!-- p. 94 -->
-<!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### B - La réorientation des dispositifs fiscaux pour lutter contre l’artificialisation des sols est utile mais non- suffisante
 
@@ -1669,7 +1593,6 @@ En premier lieu, il est nécessaire de mieux prendre en compte les effets artifi
 [^101]: 101 Il s’agit notamment de réorienter la chaîne de valeur de l’aménagement urbain vers le recyclage urbain, en particulier en réinvestissant des friches et en mobilisant les logements vacants. 102 Cette déclaration se fait par la banque auprès de la SGFGAS qui concentre l’ensemble des données sur les PTZ.
 
 <!-- p. 95 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 83 -->
 
 ###### Graphique n° 14 : Répartition des PTZ selon une grille de densité, comparée à l’artificialisation des sols
 
@@ -1690,7 +1613,6 @@ Il est toutefois étonnant d’avoir choisi d’exclure du champ du PTZ les prim
 [^103]: 103 Parmi les 62 504 PTZ de 2022, 34 497 ne respectent pas ces conditions.
 
 <!-- p. 96 -->
-<!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Recommandation n° 6 : Ouvrir à nouveau le prêt à taux zéro (PTZ) au logement ancien avec travaux dans les zones tendues pour le rendre plus cohérent avec les enjeux environnementaux.
 
@@ -1703,7 +1625,6 @@ En second lieu, comme la lutte contre l’artificialisation des sols passe par l
 [^104]: 104 En cohérence également avec les règles d’urbanisme, pour éviter toute incitation à l’artificialisation.
 
 <!-- p. 97 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 85 -->
 
 Encadré 24 : Le sous-peuplement en France
 
@@ -1714,7 +1635,6 @@ De même, la taxation de la sous-densité n’est pas non plus entièrement effi
 [^105]: 105 Le parc social dispose d’un tel dispositif : l’article L. 442-3-1 du code de la construction et de l’habitation permet au bailleur de proposer au locataire un nouveau logement, en cas de sous-occupation. Toutefois, les personnes âgées de plus de 65 ans ainsi que les couples séparés avec droit de visite des enfants de l’occupant ne sont pas concernés. 106 SDES, Enquêtes nationales logement, 2013 et 2020.
 
 <!-- p. 98 -->
-<!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Encadré 25 : Le versement pour sous-densité
 
@@ -1731,7 +1651,6 @@ Enfin, les modalités récemment mises en place pour renchérir le coût des ré
 [^107]: 107 25 en 2015, 18 en 2019. 108 IGEDD, La délégation de compétence des aides à la pierre, mars 2023. 109 La loi « Climat et résilience » du 22 août 2021 a ouvert la possibilité d’introduire dans les PLU une densité minimale obligatoire en-deçà de laquelle les permis de construire ne peuvent être délivrés. 110 Depuis le 1er janvier 2023, les communes soumises à la TLV peuvent majorer la THRS de 5 % à 60 %.
 
 <!-- p. 99 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 87 -->
 
 ### C - La rénovation énergétique des logements doit mobiliser avant tout l’outil réglementaire et les aides budgétaires ciblées
 
@@ -1749,7 +1668,6 @@ L’outil fiscal est peu utilisé en Europe pour le financement de la rénovatio
 [^111]: 111 Les dépenses de facture énergétique peuvent représenter jusqu’à 10 % des revenus des ménages des premiers déciles. Cf. Observatoire national de la précarité énergétique, Tableau de bord, mars 2023. 112 Taux pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés prévu (article 278-0 bis A du code général des impôts).
 
 <!-- p. 100 -->
-<!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’Italie a mis en place un dispositif original de crédit transférable appelé « super bonus », permettant aux ménages de céder leur crédit d’impôt à des entreprises, mais pour une déresponsabilisation forte sur le montant des travaux (le taux de prise en charge pouvant atteindre 110 %) et une fraude importante. Les autres pays européens ont davantage recours à des dispositifs non-fiscaux : contrats de performance énergétique, aides budgétaires directes, normes et outil réglementaire.
 
@@ -1762,7 +1680,6 @@ Pour compléter la fiscalité, d’autres outils existent, bien que leur efficac
 [^113]: 113 Vote collectif de l’assemblée générale à la majorité de tous les copropriétaires, aux termes de l’article 25, f) de la loi n° 65-557 du 10 juillet 1965 fixant le statut de la copropriété des immeubles bâtis. 114 Cour des comptes, La rénovation énergétique des bâtiments, Référé, octobre 2022. 115 G+ à partir de 2023, G en 2025, F en 2028 et E en 2034. 116 Notaires de France, « La valeur verte des logements en 2021 », novembre 2022.
 
 <!-- p. 101 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 89 -->
 
 de recourir à la fiscalité existante pour encourager la rénovation du bâti, par une hausse des droits de mutation ou de la taxe foncière, ne sont pas satisfaisantes. D’une part, instaurer ce type de « malus incitatif », en taxant davantage le bien énergivore pour pousser son propriétaire à le rénover, nécessiterait d’augmenter significativement les DMTO ou la TFPB117 et se heurterait vraisemblablement à une opposition sociale forte. D’autre part, ce type de modulation dépend des DPE, qui ne sont pour l’instant ni fiables, ni généralisés118.
 
@@ -1773,7 +1690,6 @@ En outre, la coexistence de plusieurs taux réduits de TVA en faveur de l’amé
 [^117]: 117 43 % à 91 % pour les DMTO et 100 % pour la TFPB, d’après le CIRED : « La rénovation thermique des logements : quels enjeux, quelles solutions ? », La revue du CGDD, 2015. 118 Seuls 2 millions de logements en France, soit un peu plus de 5 % du parc, ont fait l’objet d’un DPE. 119 Cour des comptes, Le soutien aux logements face aux évolutions climatiques et au vieillissement de la population, octobre 2023.
 
 <!-- p. 102 -->
-<!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### rénovation énergétique. Enfin, le CPO a déjà eu l’occasion de rappeler que les dépenses fiscales liées à la TVA ne sont pas des outils efficaces pour relever les défis socio-économiques et environnementaux120.
 
@@ -1788,7 +1704,6 @@ De manière générale, doivent en priorité être actionnés des leviers extra-
 [^120]: 120 CPO, op. cit., 2023. 121 Cf. Rapport particulier n° 4 pour les calculs. 122 Le produit de la TVA est toutefois partagé entre l’État, les collectivités territoriales et les administrations de sécurité sociale.
 
 <!-- p. 103 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 91 -->
 
 Constat n° 15 : Pour permettre l’atteinte de la norme « bâtiment basse consommation » ou équivalent pour les logements d’ici 2050, l’outil fiscal n’est pas le levier le plus efficient par rapport aux aides budgétaires ciblées, aux mesures réglementaires et à une politique visant à lever les obstacles à la rénovation énergétique.
 
@@ -1803,7 +1718,6 @@ Cette neutralité implique, en premier lieu, de taxer davantage la détention de
 [^123]: 123 Pour l’instant, les résidences secondaires et touristiques sont exclues du champ de la rénovation énergétique, ce qui tend à les favoriser, y compris du point de vue de l’artificialisation des sols. 124 Statista, « Niveau de connaissance des aides financières pour des rénovations en France en 2021 », août 2023.
 
 <!-- p. 104 -->
-<!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les droits de mutation à titre onéreux en France présentent des avantages significatifs pour les finances publiques. L’assiette fiscale est aisée à définir et à mesurer et peut difficilement faire l’objet de sous-déclaration. Leur coût de collecte est réduit pour les pouvoirs publics, qui le délèguent aux notaires (cf. supra). Ils sont enfin relativement bien acceptés par la population.
 
@@ -1820,7 +1734,6 @@ La France se distingue par une fiscalité lourde sur les transactions de biens i
 [^125]: 125 Il s’agit des États-Unis, du Royaume-Uni, de l’Allemagne et de la Finlande. Cf. rapport particulier n° 2. 126 D. Schmidt, Property Transfer Taxes, Residential Mobility and Welfare, 2022. 127 M. Bachelet et M. Poulhès, Hausse des droits de mutation : quel impact sur le marché de l’immobilier ?, CGEDD/SDES, 2017. 128 G. Bérard et A. Trannoy, The Impact of the 2014 Increase in the Real Estate Transfer Taxes on the French Housing Market, Economics and Statistics, 2018. 129 J. Friggit, Droits de mutation et montant des transactions immobilières, CGEDD, 2009.
 
 <!-- p. 105 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 93 -->
 
 - droits différenciés selon qu’il s’agit de la résidence principale ou non : Italie par exemple ;
 - déductions fiscales sur les droits de mutation par une exonération totale ou partielle en-dessous d’un certain seuil (Israël, Australie pour les primo-accédants) ,
@@ -1835,7 +1748,6 @@ Il existe ainsi un consensus assez large sur la nécessité de réduire les DMTO
 [^130]: 130 A. Trannoy et É. Wasmer, 2019. 131 D. Schmidt, op. cit. 132 Les Pays-Bas, en 2021, ont exonéré les primo-accédants de moins de 25 ans des droits de mutation. 133 A. Trannoy, Réforme optionnelle de la part départementale des droits de mutation à titre onéreux, 2019.
 
 <!-- p. 106 -->
-<!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La bascule des droits de mutation vers la taxe foncière, de manière progressive et en préservant les ressources des collectivités territoriales, a déjà été proposée par le CPO en 2018. Elle nécessiterait une compensation par l’État des pertes fiscales pour les départements et une réflexion plus globale sur les circuits de financement des collectivités, qui pourrait par ailleurs permettre de fournir aux départements des recettes plus stables et moins liées au cycle immobilier (cf. chap. I).
 
@@ -1850,7 +1762,6 @@ Recommandation n° 8 : Une fois le lien rétabli entre l’assiette de la taxe f
 [^134]: 134 Sous la forme d’une imposition forfaitaire de 5 000 € pour toute transaction inférieure à 250 000 €, soit 70 % des transactions en France, et d’une taxe à taux marginal constant de 8 % au-delà.
 
 <!-- p. 107 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 95 -->
 
 limiter les effets de rétention, tout en renforçant la lutte contre l’artificialisation des sols.
 
@@ -1861,7 +1772,6 @@ Pour les autres biens immobiliers, plusieurs mécanismes d’abattement pour dur
 [^135]: 135 OCDE, La fiscalité immobilière, 2021. 136 19 % au titre de l’impôt sur le revenu et 17,2 % au titre des prélèvements sociaux. 137 Selon l’article 150 VC du code général des impôts, cette exonération est progressive : 6 % pour chaque année de détention au-delà de la 5ème année de détention et 4 % pour la 22ème année. 138 De manière également progressive : 1,65 % au-delà de la 5ème année, puis 1,6 % pour la 22ème, et enfin 9 % pour chaque année supplémentaire. 139 Conseil constitutionnel, Décision n° 2013-685 DC du 29 décembre 2014, considérant 46.
 
 <!-- p. 108 -->
-<!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 C’est le cas également pour les plus-values sur les terrains nus rendus constructibles. Ce type de terrain prend soudainement de la valeur du fait d’une décision administrative de modification du plan local d’urbanisme : alors qu’une terre agricole vaut en moyenne 1 €/m2, ce prix n’est quasiment jamais inférieur à 50 €/m2 pour un terrain à bâtir. Si le régime fiscal complexe qui s’applique aux plus-values peut alors représenter plus de la moitié du montant (cf. encadré), un nombre significatif d’abattements viennent de fait réduire la charge fiscale, en fonction de la durée de détention (cf. graphique).
 
@@ -1878,7 +1788,6 @@ La taxation des plus-values de cession sur terrains nus devenus constructibles d
 [^140]: 140 En 2023, étaient concernés 6 606 communes et 2 EPCI.
 
 <!-- p. 109 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 97 -->
 
 - Les prélèvements sociaux et fiscaux applicables de droit aux plus-values immobilières : impôt sur le revenu (19 %) ; prélèvements sociaux dont CSG (17,2 %). La plus-value en est exonérée partiellement à partir de la 6e année de détention, et totalement à partir de la 22e et de la 30e année de détention respectivement.
 
@@ -1915,7 +1824,6 @@ Source : CPO.
 ###### Constat n° 17 : Les différents régimes d’abattement pour durée de détention sur les plus-values immobilières alimentent des phénomènes de rétention de terrains et de biens immobiliers sous-utilisés.
 
 <!-- p. 110 -->
-<!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour éviter les comportements de rétention foncière issus de ce système, il serait possible de revoir le régime fiscal des plus-values immobilières dans une logique de neutralisation dans le temps. Tous les abattements pour durée de détention seraient remplacés par la prise en compte de l’évolution des prix de la construction et des travaux d’amélioration réalisés par le propriétaire.
 
@@ -1930,7 +1838,6 @@ Enfin, les différents statuts d’occupation des logements pourraient être ég
 [^141]: 141 Conseil d’État, 10 juillet 1925, Dupont, n° 84803, Rec. p. 102, et Conseil d’État, 10 juin 1926, Dupont, Rec. p. 577.
 
 <!-- p. 111 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 99 -->
 
 <!-- tableau id=p111-t339 pages=111 -->
 - **Titre** : Tableau n° 6 : Imposition des régimes de location vide et meublée au titre des revenus locatifs
@@ -1957,7 +1864,6 @@ Enfin, les différents statuts d’occupation des logements pourraient être ég
 [^142]: 142 Hors intérêts d’emprunt, et dans la limite de 10 700 €. 143 Au titre des cotisations sociales dues pour la sécurité sociale des indépendants (SSI).
 
 <!-- p. 112 -->
-<!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette distinction, qui est une particularité française en Europe144, apparaît largement datée. La différence de régime fiscal est peu lisible, avec une différence d’abattement entre la location vide (30 %) et la location meublée (50 %) qui est trop importante pour couvrir l’ameublement. Le double privilège dont disposent les revenus des meublés de tourisme par rapport aux locations nues, au titre du régime des BIC et du fait de l’abattement majoré de 71 %, héritage du XIXe siècle où la location meublée était principalement composée de chambres d’hôtel, ne se comprend plus. Il tend à encourager la location meublée de courte durée, donc à réduire le nombre de biens disponibles sur le marché du logement et éventuellement la mobilité résidentielle. Du reste, cet avantage s’applique, dans le cas du régime micro-BIC, à un seuil de revenus élevé pour une activité non-professionnelle145. Pour un particulier, alors que le choix du régime réel permettrait d’inciter à l’amélioration du bien146, l’incitation en faveur du micro-BIC limite aussi la rénovation du parc. Enfin, ces différences de régimes représentent un coût significatif pour les finances publiques : le régime micro-BIC applicable aux LMNP est responsable d’un manque à gagner d’au moins 330 M€ par an147.
 
@@ -1968,7 +1874,6 @@ Dans un premier temps, il s’agirait de mettre fin aux conditions favorables po
 [^144]: 144 Dans le monde, seule la Corée du Sud distingue également la location vide et meublée. 145 188 700 € contre 77 700 € 146 Les travaux et la rénovation peuvent être amortis. 147 IGF/CGEDD, Mission d’évaluation de politique publique. Le logement locatif meublé, janvier 2016. 148 CPO, Les prélèvements obligatoires sur le capital des ménages, janvier 2018. 149 Dans le cadre du PLF 2024, un amendement gouvernemental adopté en première lecture à l’Assemblée nationale prévoit la suppression de cet abattement majoré pour les meublés de tourisme en zones tendues, et l’encadre pour les autres zones.
 
 <!-- p. 113 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 101 -->
 
 Dans un second temps, après avoir mené une étude d’impact, prévoir une unification des différents systèmes autour de deux régimes (cf. tableau récapitulatif) : d’une part, le régime micro-foncier dans lequel le seuil maximal pourrait être conservé à 15 000 € et la différence d’abattement pourrait être réduite à 10 points (30 % pour la location vide, 40 % pour la location meublée), avant de mettre fin à la distinction entre location nue et location meublée ; d’autre part, le régime réel, permettant l’imputation des charges selon le régime de droit commun.
 
@@ -1992,7 +1897,6 @@ Dans un second temps, après avoir mené une étude d’impact, prévoir une uni
 [^150]: 150 En parallèle, l’inclusion de ces biens dans les normes réglementaires d’interdiction à la location des biens énergivores serait utile, comme indiqué supra.
 
 <!-- p. 114 -->
-<!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Conclusion
 
@@ -2007,6 +1911,5 @@ Note de lecture : en mettant en œuvre les recommandations du présent rapport, 
 La part de l’acquisition serait réduite, du fait de la baisse, voire de la suppression des DMTO, tandis que seraient relevées les parts de la détention, du fait de la révision de l’assiette et de la hausse de la taxe foncière, et dans une moindre mesure de la cession (limitation des avantages fiscaux sur les plus-values immobilières), de la location et de la rénovation (suppression de certaines dépenses fiscales). Représentant un tiers du produit de la fiscalité du logement dans le régime actuel, la part de la détention en représenterait ainsi la moitié dans le régime cible. La représentation schématique ci-dessus illustre les enjeux d’un tel rééquilibrage, à comportements des agents économiques et grandes masses financières constants.
 
 <!-- p. 115 -->
-<!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 103 -->
 
 Le CPO rappelle qu’il serait nécessaire, pour une réforme de cette ampleur, de lisser ses effets dans le temps et de ménager la possibilité d’appliquer une clause d’antériorité pour prendre en compte la situation légitime de particuliers ayant effectué un investissement sous l’empire d’un précédent régime fiscal.

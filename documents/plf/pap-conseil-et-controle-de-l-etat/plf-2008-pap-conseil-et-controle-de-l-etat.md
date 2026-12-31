@@ -79,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l’État Mission 7 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -123,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l’État Mission 9 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -157,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives Programme n° 165 11 -->
 
 ### PROGRAMME 165
 
@@ -175,7 +171,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil d’État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -194,7 +189,6 @@ La difficulté majeure à laquelle est confrontée la justice administrative est
 - l’amélioration de l’efficacité du travail : les contrats d’objectifs et de moyens conclus avec les cours administratives d’appel, le recours aux nouvelles technologies de l’information (télé-procédures, vidéo-audiences…), doivent contribuer à accroître le nombre d’affaires jugées par les juridictions administratives. Toutefois, la très forte augmentation du contentieux enregistrée devant les tribunaux administratifs en 2003, 2004, 2005 et 2006 (respectivement + 14 %, + 16 %, + 5,3 % et + 6,2 % en données nettes des séries) compromet l’objectif consistant à ramener les délais de jugement à un an devant ces juridictions à la fin de l’année 2007, malgré les nouveaux efforts de productivité consentis par les magistrats et agents de greffe pour tenter de faire face à l’afflux des requêtes. Cette tendance devrait être aggravée par différents textes confiant aux juridictions administratives des charges nouvelles. La réforme des professions de santé, qui confie à des magistrats administratifs la présidence des chambres de discipline de certaines professions de santé, la loi du 24 juillet 2006 relative à l’immigration et à l’intégration et le décret du 23 décembre 2006 (créant notamment les OQTF ; obligations de quitter le territoire français) ainsi que la loi du 5 mars 2007, instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale, qui se traduira par la possibilité d’un recours devant le juge administratif pour 3 millions de personnes mal logées, devraient, en effet, conduire à une hausse sensible du contentieux.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 165 Conseil d’État et autres juridictions administratives 13 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -217,7 +211,6 @@ La difficulté majeure à laquelle est confrontée la justice administrative est
 Conseil d’Etat
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil d’État et autres juridictions administratives Programme n° 165 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -252,7 +245,6 @@ Conseil d’Etat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives CRÉDITS DU PROGRAMME Programme n° 165 15 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -285,7 +277,6 @@ Conseil d’Etat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil d’État et autres juridictions administratives Programme n° 165 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -318,7 +309,6 @@ Conseil d’Etat
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives CRÉDITS DU PROGRAMME Programme n° 165 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -343,7 +333,6 @@ Conseil d’Etat
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -376,7 +365,6 @@ Action n°05 (4,88%)
 Action n°06 (19,51%)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 165 Conseil d’État et autres juridictions administratives 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -417,7 +405,6 @@ ACTION n° 05 : Fonction études, expertise et services rendus aux administratio
 ACTION n° 06 : Soutien
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -434,7 +421,6 @@ janvier 2001 de la loi n° 2000-597 du 30 juin 2000 relative aux référés deva
 Cette action recouvre l’ensemble de l’activité contentieuse des cours administratives d’appel. Les cours administratives d’appel ont été créées par la loi du 31 décembre 1987 portant réforme du contentieux administratif. Elles sont devenues les juges d’appel de droit commun des tribunaux administratifs, à l’exception, notamment, du contentieux des élections municipales et cantonales et des recours en appréciation de légalité, qui relèvent du Conseil d’État en appel. Il existe actuellement huit cours administratives d’appel (Bordeaux, Douai, Lyon, Marseille, Nancy, Nantes, Paris et Versailles). Les cours administratives d’appel sont organisées et se prononcent conformément aux dispositions du code de justice administrative. Elles sont présidées par un conseiller d’État et sont composées de présidents de chambre, d’assesseurs, et de conseillers ou premiers conseillers qui exercent les fonctions de rapporteur ou de commissaire du gouvernement. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 165 Conseil d’État et autres juridictions administratives 21 -->
 
 ### ACTION n° 03 Fonction juridictionnelle : tribunaux administratifs
 
@@ -447,7 +433,6 @@ Cette action recouvre l’ensemble de l’activité contentieuse des tribunaux a
 Cette action recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs. Le Conseil d’État est conseiller du Gouvernement. Il examine les projets de lois et d’ordonnances, avant que ceux-ci ne soient soumis au Conseil des ministres, ainsi que les projets de décrets en Conseil d’État. Il émet un avis sur la régularité juridique des textes, sur leur forme et sur leur opportunité administrative. Le Gouvernement n’est pas tenu de suivre l’avis du Conseil d’État, mais il ne peut publier que le texte adopté par le Conseil d’État ou le projet qui lui a été soumis. Depuis la révision de la Constitution en date du 25 juin 1992 (article 88-4), le Conseil d’État est en outre saisi de tous les projets d’actes communautaires qui sont adressés au Gouvernement français par la Commission européenne afin qu’il indique si les dispositions envisagées relèveraient, si elles étaient prises par des autorités françaises, du domaine de la loi au sens de l’article 34 de la Constitution. Si tel est le cas, le projet d’acte est transmis au Parlement français pour avis. Le Conseil d’État peut, par ailleurs, être consulté par le Gouvernement sur toute question ou difficulté d’ordre juridique ou administratif. L’action consultative du Conseil d’État relève des quatre sections administratives : la Section de l’Intérieur, la Section des Finances, la Section des travaux publics et la Section sociale. Chacune de ces sections possède un champ de compétence comprenant plusieurs ministères, défini par arrêté du Premier ministre. Les projets de textes adressés au Conseil d’État sont répartis entre les sections en fonction du ministère qui rapporte le projet. Lorsqu’un texte est présenté par plusieurs ministères relevant de plusieurs sections, le texte est examiné par deux sections réunies. Les textes les plus importants, et notamment la plupart des projets de lois et d’ordonnances, sont soumis à l’Assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente. Les cours administratives d’appel et les tribunaux administratifs sont également investis d’une fonction consultative. Ils peuvent, en effet, être saisis de demandes d’avis par les préfets.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### ACTION n° 05 Fonction études, expertise et services rendus aux administrations de l’État et des collectivités
 
@@ -468,7 +453,6 @@ Cette action regroupe un ensemble de missions diverses confiées aux membres des
 Cette action retrace l’activité des services administratifs placés auprès du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs et chargés de la gestion des personnels, des moyens de fonctionnement, d’informatique et d’investissement. De plus, les services de documentation et de bibliothèque, aussi bien ceux du Conseil d’État que ceux des cours administratives d’appel et des tribunaux administratifs, sont également rattachés à cette action. En terme d’organisation, les crédits de fonctionnement sont, pour la plus grande partie, délégués aux juridictions administratives. La gestion des autres moyens est, en règle générale, effectuée de manière centralisée au niveau du Conseil d’État. Il s’agit notamment de la gestion des personnels, des opérations d’investissement, des projets informatiques ; il en est de même de certains marchés de matériels. Cette organisation répond à plusieurs préoccupations. Elle permet d’avoir une meilleure réactivité dans le domaine de la gestion du personnel et de réaliser des économies d’échelle en terme de crédits de fonctionnement, en regroupant, à l’intérieur de marchés uniques, l’achat de certains biens. Elle permet également de garantir la cohérence globale de certains projets complexes, notamment dans le domaine informatique. Enfin, elle se justifie, dans le domaine de l’investissement immobilier, par l’absence de compétences de cette nature au niveau des cours administratives d’appel et des tribunaux administratifs.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 23 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -495,7 +479,6 @@ La maîtrise des délais de jugement constitue la préoccupation majeure de la j
 - Explications : Même si le nombre total d’affaires enregistrées devant le Conseil d’Etat a connu une légère diminution en 2006 et au premier semestre de 2007, la difficulté moyenne des dossiers s’accroît. En effet, le Conseil d’Etat n’enregistre plus d’appels contre les jugements rendus en matière d’arrêtés de reconduite à la frontière depuis le 1er janvier 2005 et le nombre de pourvois en cassation contre les décisions de la commission des recours des réfugiés baisse de manière sensible. En revanche, le Conseil d’Etat est saisi de pourvois en cassation contre certains jugements rendus en dernier ressort par les tribunaux administratifs et surtout l’accroissement important du nombre des arrêts des cours administratives d’appel se traduit, même à taux de pourvoi constant, par davantage de pourvois en cassation délicats contre ces arrêts. En outre, pour l’avenir, les augmentations enregistrées devant les tribunaux administratifs ne peuvent que se répercuter devant le Conseil d’Etat. Plus généralement, la tendance à l’augmentation du contentieux administratif se maintient. Pour faire face aux tâches qui en résultent, le Conseil d’Etat, dont les effectifs sont stables, connaît plutôt une diminution de ces moyens de travail à la suite d’importants mouvements de sortie de ses membres après les élections de 2007. Devant les cours administratives d’appel, la réduction des délais devrait se poursuivre en 2008 grâce à l’action d’envergure menée dans le cadre de contrats d’objectifs et de moyens depuis le début de la loi d’orientation et de programmation pour la justice, les cours ayant bénéficié de la plus grande partie des emplois créés durant les premières années d’application de la loi. Devant les tribunaux administratifs, l’importance de l’augmentation du contentieux enregistrée depuis 2003 (+ 14 % en 2003, + 16 % en 2004, + 5 % en 2005 et + 6 % en 2006 en données nettes des séries) n’a pas permis de réduire de façon significative le délai prévisible moyen de jugement. Les premières constatations pour 2007 et les prévisions pour 2008 devraient conduire à une dégradation de ces délais.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 1.2 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans
 
@@ -549,7 +532,6 @@ La maîtrise des délais de jugement constitue la préoccupation majeure de la j
 - Explications : Cet indicateur est destiné à suivre plus précisément les juridictions dont les délais de jugement sont les plus élevés, l’objectif fixé étant de ramener le délai prévisible moyen de jugement des affaires en stock à une durée inférieure à 2 ans pour chacune de celles-ci.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 25 -->
 
 ### OBJECTIF n° 2 : Maintenir la qualité des décisions juridictionnelles
 
@@ -598,7 +580,6 @@ L'effort de productivité demandé à la juridiction administrative ne doit pas 
 - Mode de calcul : Part des décisions du Conseil d’Etat, rendues sur des pourvois en cassation dirigés contre les jugements et ordonnances des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant .
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### OBJECTIF n° 3 : Améliorer l’efficience des juridictions
 
@@ -641,7 +622,6 @@ Afin de mesurer les efforts des membres du Conseil d’Etat et des magistrats de
 - Explications : Dans les tribunaux administratifs et les cours administratives d’appel, beaucoup d’agents de greffe sont polyvalents et remplissent plusieurs missions, dont certaines seulement ont un caractère juridictionnel ; compte tenu de l’imbrication des fonctions, le ratio est calculé en prenant en considération l’ensemble des agents de greffe affectés dans ces juridictions, quand bien même ils n’exerceraient pas des tâches de greffe stricto sensu mais des tâches liées au fonctionnement général de la juridiction (accueil, budget, documentation, secrétariat du président, etc). La légère baisse de productivité constatée en 2006 s’explique par l’augmentation des affaires complexes jugées en formation collégiale puisque ces affaires ont représenté 36 % des affaires jugées en 2006 contre 34 % en 2005. Toutefois, la productivité des agents de greffe des tribunaux administratifs est très proche de la cible fixée pour 2007 (180) dans le PAP 2006.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 27 -->
 
 ### OBJECTIF n° 4 : Assurer l’efficacité du travail consultatif
 
@@ -661,7 +641,6 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 Précisions méthodologiques Source de données : les données sont issues des applications informatiques utilisées par le Conseil d’Etat. Mode de calcul : nombre de textes examinés par les sections administratives du Conseil d’Etat en moins de 2 mois divisé par le nombre total de textes examinés durant l’année. Seuls les textes les plus importants sont examinés par l’Assemblée générale du Conseil d’Etat (art. R 123-20 du Code de justice administrative). Le délai moyen pour l’examen d’un texte par l’Assemblée générale était de 42 jours sur la période allant du 1er janvier au 31 juillet 2007. »
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -698,7 +677,6 @@ Précisions méthodologiques Source de données : les données sont issues des a
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 29 -->
 
 ### ÉVOLUTION DES EMPLOIS
 
@@ -761,7 +739,6 @@ Le GVT positif (ou effet de carrière) constaté en 2006 est de 3,18 % pour l’
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### LES EFFECTIFS RÉMUNÉRÉS ET L’ACTIVITÉ DES SERVICES
 
@@ -782,7 +759,6 @@ Le GVT positif (ou effet de carrière) constaté en 2006 est de 3,18 % pour l’
 [^2]: 2 Nombre d’affaires traitées en données nettes des séries.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 31 -->
 
 En particulier, les dispositions législatives qui ont confié à un magistrat administratif la présidence des chambres de discipline des différentes professions de santé, entrées en vigueur à la fin de l’année 2006, entraîneront une consommation de 10 ETPT de magistrats en 2008.
 
@@ -813,12 +789,10 @@ Le montant total des prestations sociales et allocations diverses prises en char
 - Prise en charge des trajets domicile-travail : 473.550 € - Congés de longue durée : 270.746 € - Accidents de service : 14.812 € - Contrôles médicaux obligatoires : 8.739 € - Congés de fin d’activité : 68.887 € - Allocation d’invalidité temporaire : 15.018 € - Capital-décès : 64.740 € - Indemnités chômage : 131.413 €
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 L’action sociale : Les crédits de l’action sociale de titre 2 en faveur des membres et des agents du Conseil d’Etat et des membres du corps des tribunaux administratifs et des cours administratives d’appel, initialement inscrits sur le budget du ministère de la justice, et rattachés en 2007 au programme 165 « Conseil d’Etat et autres juridictions administratives » de la mission « Conseil et contrôle de l’Etat » sont estimés, pour 2008, à 53 243 €, dont 2 770 € pour la catégorie 23. En revanche, le programme « Conseil d’Etat et autres juridictions administratives » ne comprend pas les crédits de l’action sociale en faveur des agents de greffe des tribunaux administratifs et des cours administratives d’appel, qui relèvent statutairement du ministère de l’intérieur. Les dotations relatives à cette action sont, pour l’instant encore, inscrites au budget du ministère de l’intérieur.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 33 -->
 
 <!-- tableau id=p033-t173 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -841,7 +815,6 @@ L’action sociale : Les crédits de l’action sociale de titre 2 en faveur des
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -886,7 +859,6 @@ En 2008, 544 ETPT seront affectés à cette fonction. Ces ETP sont constitués d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -947,7 +919,6 @@ Les dépenses d’investissement affectées à la fonction juridictionnelle des 
 En 2008, 1 439 ETPT seront affectés à la fonction juridictionnelle des tribunaux administratifs. Ces ETP sont composés de 703 ETPT de magistrats et de 736 ETPT d’agents de greffe.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1004,7 +975,6 @@ En 2008, 1 439 ETPT seront affectés à la fonction juridictionnelle des tribuna
 Les dépenses d’investissement affectées à la fonction juridictionnelle des tribunaux administratifs sont les dépenses engagées dans le cadre d’opérations immobilières concernant les bâtiments des tribunaux administratifs. En 2008, elles sont estimées à 8 885 479 € en autorisations d’engagement et à 8 508 563 € en crédits de paiement.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t130 pages=37 -->
 - **Titre** : Titre 5
@@ -1054,7 +1024,6 @@ En 2008, 73 ETPT seront affectés à cette fonction, soit 25 agents et 45 membre
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### EFFECTIFS
 
@@ -1082,7 +1051,6 @@ En 2008, 566 ETPT seront affectés à cette action, soit 239 agents et 12 membre
 - Les agents des services administratifs et des services gestionnaires du Conseil d’Etat (les services du secrétariat général, le service de la bibliothèque et des archives, le centre de documentation, la direction des services généraux, la direction des services financiers, la direction des systèmes d’information, le service des affaires immobilières, le bureau des formations, le service des tribunaux administratifs et des cours administratives d’appel), soit 239 ETPT d’agents du Conseil d’Etat.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 Les effectifs des cours administratives d’appel classés en action « soutien » - Les présidents des cours administratives d’appel participent à la fonction soutien de leur juridiction pour moitié de leur temps, 4 ETPT de membres du Conseil d’Etat sont donc affectés à l’action soutien.
 
@@ -1124,7 +1092,6 @@ Les dépenses de frais de justice en matière administrative sont essentiellemen
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Ils sont étroitement liés à l’activité contentieuse des juridictions administratives, la part la plus importante de la dépense étant, de surcroît, exposée en fin de procédure. Pour tenir compte du fait que toute affaire engendre des frais mais que le volume de ces frais varie en fonction de l'avancement de la procédure devant le juge administratif d'une part, et qu'un certain nombre de dossiers n'est pas jugé au cours de l'année d'enregistrement de la requête d'autre part, le coût moyen global en frais de justice d'un dossier contentieux n'est pas évalué sur la base du chiffre des sorties de l'exercice mais sur celle d'un nombre de dossiers prenant en compte 80% des sorties et 20% des entrées de cet exercice. Il a ainsi pu être estimé à 36,15 € par dossier en 2006. Le paiement  d’indemnités du fait de la mise en jeu de la responsabilité de l’Etat pour délais de jugement excessifs constitue également une dépense de frais de justice liée à l’activité des juridictions administratives. Elle est estimée à 747 966 € en 2008 (AE=CP).
 
@@ -1166,7 +1133,6 @@ Les dépenses d’informatique (4,87 M€) sont entièrement affectées à l’a
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 Les dépenses d’investissement affectées à l’action soutien regroupent les dépenses engagées dans le cadre d’opérations immobilières concernant le Palais Royal, les dépenses communes aux trois niveaux de juridiction relatives aux acquisitions de biens d’équipement (véhicules, mobiliers) ainsi que les dépenses d’investissement informatique.
 
@@ -1185,7 +1151,6 @@ Les dépenses d’investissement affectées à l’action soutien regroupent les
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1216,7 +1181,6 @@ administrations de l’État et des collectivités
 Soutien
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2008 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 43 -->
 
 <!-- tableau id=p043-t184 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1253,7 +1217,6 @@ Les effectifs de l’action soutien (exprimés en équivalent temps plein travai
 - 19% sont réaffectés à l’action juridictionnelle du Conseil d’Etat, - 18% à l’action juridictionnelle des cours administratives d’appel, - 49% à l’action juridictionnelle des tribunaux administratifs, - 7% à l’action consultative, - 7% à l’action études, expertise et services rendus aux administrations de l’Etat et des collectivités. La masse salariale associée à ce personnel est répartie sur les actions recevant ces ETPT. Les crédits de fonctionnement courant du Conseil d’Etat relatifs aux locaux sont répartis sur les actions en fonction des surfaces du Conseil d’Etat affectées à ces actions. Les autres crédits de fonctionnement de l’action soutien (hors frais de justice) sont reventilés sur toutes les autres actions en fonction des effectifs exprimés en ETPT.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLF 2008 -->
 
 Les crédits d’investissement immobilier sont reventilés sur l’action juridictionnelle du Conseil d'Etat, l’action consultative et l’action « études, expertise et services rendus aux administrations de l’État et des collectivités » au prorata des surfaces du Palais-Royal affectées à ces trois actions. Les crédits d’investissement relatifs aux véhicules et mobiliers des cours administratives d’appel et des tribunaux administratifs sont reventilés sur les actions juridictionnelles des cours administratives d’appel et des tribunaux administratifs, l’action consultative et l’action « études, expertise et services rendus aux administrations de l’État et des collectivités » en fonction des effectifs (ETPT) de magistrats et d’agents de greffe affectés à ces actions. De la même manière, les crédits d’investissement relatifs aux véhicules et mobiliers du Conseil d’Etat sont reventilés sur l’action juridictionnelle du Conseil d'Etat, l’action consultative et l’action « études, expertise et services rendus aux administrations de l’État et des collectivités » en fonction des effectifs (ETPT) de membres et d’agents du Conseil d’Etat affectés à ces actions. Les crédits d’informatique (fonctionnement et investissement), lorsqu’ils concernent des projets pouvant être rattachés à une action particulière, sont affectés à cette action. Dans le cas contraire, ils sont ventilés sur toutes les actions en fonction des effectifs (ETPT) de chaque action. Les frais de justice de l’action soutien sont répartis sur les actions juridictionnelles proportionnellement à la consommation réellement constatée de chaque niveau de juridiction. Enfin, les dépenses de mise en jeu de la responsabilité de l’Etat sont réparties sur les actions juridictionnelles du programme au prorata du volume d’affaires en stock depuis plus de 2 ans dans chaque niveau de juridiction.
 
@@ -1262,7 +1225,6 @@ Les crédits d’investissement immobilier sont reventilés sur l’action jurid
 Entre la LFI 2007 et le PLF 2008, les modalités d’imputation des crédits par action n’ont pas été modifiées. La progression des crédits affectés à l’action « soutien » au PLF 2008 correspond à l’impact des mesures générales et catégorielles sur la rémunération des personnels affectés à l’action soutien. Les modalités de ventilation des crédits de l’action soutien sur les actions de politique publique n’ont pas davantage été modifiées. Les évolutions constatées des crédits après ventilation sont donc liées pour l’essentiel, d’une part, à la progression des crédits des actions du programme et, d’autre part, à l’évolution de la répartition des ETPT sur les actions de politique publique.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2008 Conseil économique et social Programme n° 126 47 -->
 
 ### PROGRAMME 126
 
@@ -1279,7 +1241,6 @@ Entre la LFI 2007 et le PLF 2008, les modalités d’imputation des crédits par
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil économique et social Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1300,7 +1261,6 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 - INDICATEUR 2.1 : Délai d’émission des avis - INDICATEUR 2.2 : Assiduité aux réunions - INDICATEUR 2.3 : Fonctionnement - INDICATEUR 2.4 : Echanges d’expériences avec les institutions étrangères
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 126 Conseil économique et social 49 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1333,7 +1293,6 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil économique et social Programme n° 126 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1356,7 +1315,6 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 126 Conseil économique et social 51 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1379,7 +1337,6 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil économique et social Programme n° 126 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p052-t237 pages=52 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1398,7 +1355,6 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 126 Conseil économique et social 53 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1422,7 +1378,6 @@ Action n°02 (40,48%)
 Action n°03 (5,23%)
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil économique et social Programme n° 126 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1455,7 +1410,6 @@ ACTION n° 02 : Fonctionnement de l’institution
 ACTION n° 03 : Communication et international
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 126 Conseil économique et social 55 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1492,7 +1446,6 @@ Institutions similaires dans le monde.
 - dans le cadre européen au Conseil Économique et Social Européen, - aux relations avec les nouveaux Conseils économiques et sociaux européens, - aux relations euro-méditerranéennes,
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique et social Programme n° 126 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 - à l’Afrique et les pays francophones, - à la Chine.
 
@@ -1501,7 +1454,6 @@ Institutions similaires dans le monde.
 Créés par la loi sur les mêmes principes que le CES, les Conseils économiques et sociaux régionaux (CESR) accueillent les représentants de la société civile régionale et sont investis d’une mission consultative auprès des conseils régionaux de Métropole et d’Outre-mer. Par leurs avis, ils contribuent au développement des régions. Le partenariat entre le CES et les 30 CESR est très important. Il permet à ces institutions d’échanger leur expérience et, de plus en plus souvent, de travailler en commun.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 126 Conseil économique et social 57 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1550,7 +1502,6 @@ Précisions méthodologiques : Le nombre de réunions de sections ne peut être 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique et social Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 <!-- tableau id=p058-t113 pages=58 -->
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
@@ -1590,7 +1541,6 @@ Il s’agit tout à la fois de répondre dans les délais aux demandes d’avis 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 126 Conseil économique et social 59 -->
 
 Sources des données : CES.
 
@@ -1633,7 +1583,6 @@ Précisions méthodologiques : Les dépenses de fonctionnement stricto sensu cor
 Sources des données : CES.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique et social Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1674,7 +1623,6 @@ Sources des données : CES.
 Le plafond d’emploi est fixé à 162, dont 145 titulaires : Il est globalement stable depuis 20 ans, malgré la mise en place de l’ARTT, l’enrichissement de l’activité de l’institution et la création de nouveaux services et de délégation. Au 31 décembre 2006, 55 % des administrateurs avaient plus de 55 ans, 58 % des attachés, 55 % des secrétaires administratifs et 50 % des adjoints administratifs avaient plus de 45 ans. Les recrutements opérés en 2007 ont permis un certain rajeunissement. Au 31 décembre 2006 les effectifs en ETPT étaient de 153,6. Compte tenu des recrutements effectués durant le premier semestre 2007, ils sont au 30 juin de 160,3. Pour 2008 les départs en retraite seront les suivants : 3 catégorie A+, 1A  et 3 catégories C.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique et social 61 -->
 
 <!-- tableau id=p061-t137 pages=61 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -1691,7 +1639,6 @@ Le plafond d’emploi est fixé à 162, dont 145 titulaires : Il est globalement
 Les crédits de personnel prévus pour 2008 s’élèvent à 11 649 010 € et comportent une mesure indemnitaire d’un montant de 47 272 €. La différence entre la totalité des crédits de titre 2 et les crédits de personnel est due principalement aux rémunérations et cotisations sociales dues pour les 233 membres du Conseil. Le PLF a été construit avec l’hypothèse d’une valeur de point fonction publique de 54,4113 €. La base estimée pour le CAS pensions est de 3,528 M€, soit une cotisation au taux de 56,02 % dont 0,31 % pour les allocations temporaires d’invalidité de 1,976 M€.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique et social Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p062-t173 pages=62 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1714,7 +1661,6 @@ Les crédits de personnel prévus pour 2008 s’élèvent à 11 649 010 € et c
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique et social 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1746,7 +1692,6 @@ Instituée par la loi n° 57-761 du 10 juillet 1957, son maintien a été confir
 - par les revenus du portefeuille échus au cours de l’exercice précédent. Pour 2008, le financement budgétaire de la caisse de retraites est prévu à hauteur de 5 873 840 € (dont 2 773 840 € au titre de la cotisation du double et 3 100 000 € pour la subvention dite d’équilibre).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique et social Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1786,7 +1731,6 @@ Les membres disposent pour l’ensemble de leurs déplacements par chemin de fer
 Les crédits de fonctionnement prévus sont de 3 094 256 €. Ils sont stables à périmètre constant depuis 2001. Les dépenses informatiques représentent 420 000 €, comme en 2007. Sur cette enveloppe, les dépenses nouvelles devraient être de l’ordre de 90 000 €, avec notamment l’acquisition d’un logiciel de gestion du courrier et la poursuite de l’amélioration du câblage du bâtiment du Palais d’Iéna.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique et social 65 -->
 
 <!-- tableau id=p065-t154 pages=65 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1819,7 +1763,6 @@ Les crédits demandés sont de 1 150 000 € et destinés :
 Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dépenses de communication (400 000 €) et pour les actions internationales (300 000 €).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières Programme n° 164 67 -->
 
 ### PROGRAMME 164
 
@@ -1837,7 +1780,6 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1868,7 +1810,6 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 - INDICATEUR 4.1 : Poids de la masse salariale de la fonction soutien par rapport à la masse salariale globale des juridictions financières
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières CRÉDITS DU PROGRAMME Programme n° 164 69 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1899,7 +1840,6 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1928,7 +1868,6 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières CRÉDITS DU PROGRAMME Programme n° 164 71 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1957,7 +1896,6 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Cour des comptes et autres juridictions financières Programme n° 164 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p072-t237 pages=72 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1982,7 +1920,6 @@ Les crédits de fonctionnement sont estimés à 700 000 € et destinés aux dé
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 164 Cour des comptes et autres juridictions financières 73 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2009,7 +1946,6 @@ Action n°03 (6,38%)
 Action n°04 (24,87%)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2036,7 +1972,6 @@ ACTION n° 03 : Conseil et expertise
 ACTION n° 04 : Soutien aux activités des juridictions financières
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 164 Cour des comptes et autres juridictions financières 75 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2055,7 +1990,6 @@ Cette action, qui regroupe le contrôle de la qualité de la gestion et du bon e
 Aux termes de la Constitution et de la loi, la Cour est appelée à apporter assistance au Parlement et au Gouvernement. Dans cette perspective, elle leur transmet des communications, de sa propre initiative ou à leur demande, s’agissant du Parlement. Les membres des juridictions financières sont aussi appelés de manière permanente à participer à des actions ponctuelles de réforme ou à des missions institutionnelles.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 Quant aux chambres régionales et territoriales des comptes, elles interviennent sur saisine ou sur demande motivée d’une autorité extérieure, pour contrôler les actes budgétaires des collectivités territoriales ou de leurs établissements, examiner des marchés publics ou des délégations de service public. Par ailleurs l’expertise de la Cour est reconnue au niveau international. La Cour participe aux organisations internationales (INTOSAI) et européenne (EUROSAI) d’institutions supérieures de contrôle. Neuf chambres régionales des comptes sont également très présentes au sein d’EUROSAI. En outre, la Cour entretient d’importantes coopérations bilatérales avec la plupart des institutions des pays de l’aire francophone mais aussi avec ses homologues européennes. Les chambres régionales des comptes contribuent aux travaux menés dans le cadre de l’organisation européenne des institutions régionales de contrôle externe des finances publiques (EURORAI), créée en 1992. Depuis 1984, le Premier président de la Cour des Comptes a été de manière régulière commissaire aux comptes d’au moins une organisation internationale. Depuis le 1er juillet 2001, il est  commissaire aux comptes de l’Organisation des Nations Unies ; sont produits, par an, dans le cadre de cette mission, plus d’une cinquantaine de rapports et de lettres d’observations . Depuis le 1er juillet 2006, la Cour assure le commissariat aux comptes de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO). Les membres des juridictions financières sont également appelés à assurer des missions de commissariat aux comptes d’Interpol depuis 2005 et de l’Organisation Internationale de la Francophonie (O.I.F.), depuis septembre 2006. A compter du 1er Janvier 2008, la Cour exercera enfin les mêmes missions auprès de l’Organisation de l’Aviation Civile Internationale (O.A.C.I.) et de l’Organisation Mondiale du Commerce (O.M.C.). ACTION n° 04 Soutien aux activités des juridictions financières
 
@@ -2064,7 +1998,6 @@ Quant aux chambres régionales et territoriales des comptes, elles interviennent
 Cette action regroupe les activités d’état major assurées par le Premier président assisté du secrétariat général de la Cour des Comptes et, pour certaines de ses attributions, par le procureur général. Le secrétariat général a pour mission d’assister le Premier président dans l’exercice de ses fonctions de direction générale de la Cour (Code des juridictions financières, article R112-3), d’administration des services de la Cour, de président du conseil supérieur des chambres régionales des comptes ainsi que pour le fonctionnement des organismes associés : Cour de discipline budgétaire et financière, Conseil des prélèvements obligatoires, Comité d’enquête  sur le coût et le rendement des services publics, commission permanente de contrôle des sociétés de perception et de répartition des droits. Pour les chambres régionales et territoriales des comptes, cette activité de soutien regroupe, pour l’essentiel, le secrétariat général et les services de la gestion intérieure.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 77 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2088,7 +2021,6 @@ Le contrôle de la régularité est essentiel pour garantir la qualité du servi
 Contribuer à la performance de la gestion publique se traduit par le contrôle de la qualité de la gestion publique et par l’examen des gestions. Le champ de compétence (hors compétence facultative des juridictions financières) inclut un nombre considérable d’entités publiques ou privées qui oblige les juridictions financières à fixer un premier objectif général consistant à couvrir de manière adéquate et crédible leur domaine de compétence. L’objectif de couverture du champ de compétence appelle des critères et des indicateurs souples. Doit être prise en compte, dans l’examen ou le contrôle de la gestion, une dimension cyclique pour un certain nombre de contrôles qui ont un caractère incontournable, comme les grands comptes dans les CRTC. La Cour est quant à elle soumise dans certains domaines à l’obligation de publier de manière périodique les résultats d’un certain nombre de ses travaux (rapports publics). En outre, la Cour et les CRTC peuvent moduler leur intervention, entre contrôles simplifiés et contrôles approfondis. Un objectif en termes de pourcentage devrait dès lors être adossé à une norme de contrôle. Le champ et la nature des contrôles concernés par cet objectif sont distincts de celui des contrôles concernés par l'objectif 1.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 S’agissant du contrôle de la qualité de la gestion, il recouvre des contrôles de régularité, mais inclut aussi principalement une appréciation de la performance, en termes d’efficience et d’efficacité. Par ailleurs, la mesure de l’appréciation de la qualité de la gestion publique passe aussi par des travaux communs des juridictions financières à la mesure des résultats de grandes politiques publiques qui sont de plus en plus interministérielles et partenariales (Etat-Collectivités territoriales).
 
@@ -2127,7 +2059,6 @@ Précisions méthodologiques : Pour la Cour : Le taux est constitué par le rapp
 Précisions méthodologiques : Cour et CRTC : L’indicateur est constitué du rapport : addition des produits de fonctionnement des organismes soumis aux règles de la comptabilité publique et des produits d’exploitation tels qu’ils apparaissent au compte de résultat des organismes non soumis aux règles de la comptabilité publique / nombre de jours hommes des équipes de contrôle dédiées à l’action 2. Pour les très grands comptes du secteur hospitalier et des collectivités locales qui peuvent donner lieu à un examen de la gestion « thématique » conduisant à plusieurs rapports d’observations, la masse financière du compte est répartie sur les exercices constituant un cycle de contrôle, afin d’assurer une meilleure cohérence à l’indicateur. Source des données : Cour des Comptes.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 79 -->
 
 ### INDICATEUR 2.3 : Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics
 
@@ -2161,7 +2092,6 @@ Précisions méthodologiques : Il s’agit du nombre de jours de contrôle en é
 - Pour la Cour : nombre de jours de contrôle en équivalent temps plein consacrés aux travaux d’assistance au Parlement dans le cadre de l’article 58-1, participation à des commissions administratives, aux missions internationales, aux commissariats aux comptes et aux organismes associés (CDBF, Conseil des prélèvements obligatoires, comité d’enquête). A noter, pour information, que les travaux menés à la demande du Parlement dans le cadre de l’article 58-2 de la LOLF ne sont pas comptabilisés dans cet indicateur, mais connaissent un fort accroissement passant de 3 % du total des travaux de la Cour en 2005 à 6 % en 2006. Source des données : Cour des comptes
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ### INDICATEUR 3.2 : Réalisation des travaux dans les délais
 
@@ -2191,7 +2121,6 @@ L’objectif assigné aux fonctions de soutien est tout d’abord de garantir un
 Précisions méthodologiques : L’indicateur est constitué du rapport : masse salariale de la fonction soutien / masse salariale globale des juridictions financières Source des données : Cour des comptes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 81 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2229,7 +2158,6 @@ Précisions méthodologiques : L’indicateur est constitué du rapport : masse 
 Le programme 164 « Cour des comptes et autres juridictions financières » comprend 1.840 ETPT dont 721 ETPT de catégorie A+ (dont 609 postes de magistrats), 321 ETPT de catégorie A, 335 ETPT de catégorie B et 463 ETPT de catégorie C pour un coût total, toutes charges incluses, de 159 M€. La variation entre le plafond d’ETPT de 2007 et celui demandé pour 2008 tient compte de la transformation de 10 emplois de catégorie B en 10 emplois de catégorie A (remplacement d’assistants de vérification de catégorie B par des assistants de catégorie A), de la transformation de 10 emplois de catégorie C en 10 emplois de catégorie B (pour accompagner la technicité accrue des tâches administratives) et la suppression d’un emploi de catégorie B et de 10 emplois de catégorie C au titre de l’externalisation de certaines fonctions support (externalisation du stockage des pièces justificatives, externalisation des fonctions de sécurité incendie et sûreté des bâtiments de la Cour) ainsi que la suppression de 2 emplois au service de dactylographie.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 L’âge moyen de l’ensemble des agents du programme « Cour des comptes et autres juridictions financières » est de 48,5 ans. Par catégorie d’emplois, la situation est la suivante : La moyenne d’âge des magistrats en service à la Cour et dans les chambres régionales et territoriales des comptes est de 51 ans. S’agissant des personnels administratifs et techniques des juridictions financières, la moyenne d’âge diffère légèrement selon qu’ils sont en service à la Cour des comptes ou dans les chambres régionales et territoriales des comptes (CRTC). Elle est respectivement :
 
@@ -2259,7 +2187,6 @@ Les sorties peuvent être répertoriées sous les 3 rubriques suivantes :
 Les recrutements de magistrats à la Cour des comptes résultent d’une part, de l’affectation de 5 auditeurs issus de l’ENA et d’autre part, de nominations au tour extérieur de conseillers référendaires et de conseillers maîtres. Les personnels de contrôle de catégorie A+ sont également complétés par le recrutement de quelques rapporteurs, remplaçant ceux qui réintègrent leur administration d’origine. Pour les chambres régionales et territoriales des comptes, les recrutements de 2008 devraient également être constitués de 5 anciens élèves de l’ENA,  2 officiers, de conseillers au tour extérieur et d’accueils en détachement. Au total, pour l’ensemble des magistrats et rapporteurs des juridictions financières, le flux d’entrées est estimé à environ 81. En l’absence de concours permettant le recrutement direct de personnels administratifs et techniques, l’essentiel des arrivées s’effectue sous la forme de détachement. Pour l’année 2008, il est prévu l’arrivée de 73 agents de catégorie A, de 20 agents de catégorie B (assistants des chambres régionales des comptes et administratifs) et de 14 agents de catégorie C.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 83 -->
 
 Le total des arrivées envisagées pour 2008 s’élèverait à 188. Ce niveau de recrutement permettrait de résorber un certain nombre de vacances.
 
@@ -2326,7 +2253,6 @@ Action 4 : Soutien aux activités des juridictions financières
 53%
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 La ventilation des ETPT rémunérés a été actualisée au regard des constats figurant dans le rapport annuel de performance annexé à la loi de règlement pour 2006, ce qui explique les variations par rapport aux éléments figurant dans le projet annuel de performance de 2007. L’action n°1 devrait connaître une progression liée, dans le cadre de la certification des comptes, au recrutement de nouveaux experts (la totalité des postes n’ayant pas été pourvus en 2006 et 2007). Le coût des salaires toutes charges comprises (hors prestations sociales et allocations facultatives) est de 158,30 M€ en 2008. Le contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique constitue la mission majeure des juridictions financières  avec 46% des emplois et 53% de la masse salariale. Le contrôle externe et indépendant des comptes publics représente 28% des emplois et 27% de la masse salariale, tandis que les moyens en personnel alloués à la  fonction de soutien sont maîtrisés à moins de 20% des emplois et un peu plus de 12% de la masse salariale. Enfin, l'action conseil et expertise représente un peu plus de 6% des emplois et 7,5% de la masse salariale.
 
@@ -2343,14 +2269,12 @@ Globalement le GVT positif de l’ensemble des personnels  des juridictions fina
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 34,5 M€ au titre des personnels civils (taux de 56,02 % dont 0,31 % pour les allocations temporaires d’invalidité). Le montant alloué pour l’année 2008 intègre un « rebasage » technique qui prend en compte, notamment, le différentiel existant entre le taux retenu pour les pensions des fonctionnaires civils de l’Etat et ceux relevant des autres fonctions publiques. Ce différentiel a vocation à disparaître au fur et à mesure de l’intégration progressive des agents, relevant des autres fonctions publiques, dans les corps de catégorie A, B et C des juridictions financières. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires (taux 5,4 %) est de l’ordre de 3,82 M€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 85 -->
 
 Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 0,125 M€ en 2008, compte tenu de l’achèvement de l’alignement sur les taux du secteur privé (taux de 0,5 %, dont 0,1 % pour la rémunération sous plafond de sécurité sociale et 0,4 % pour la rémunération déplafonnée). Les crédits consacrés aux prestations sociales et allocations diverses s’élèvent à 0,7 M€. Ce montant prend en compte l’imputation sur le titre 3 des crédits destinés à l’action sociale à hauteur de 0,6 M€ initialement transférés en loi de finances 2007 du budget du ministère de l’économie, des finances et de l’industrie sur le titre 2 du programme 164. Ce transfert avait été imputé sur le titre 2 alors que la nature de la dépense relève du titre 3 puisqu’il ne s’agit pas d’aides directes mais de conventionnement avec des associations organisant des prestations d’action sociale. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
 Pour l’ensemble des juridictions financières, le montant des crédits de fonctionnement (titre 3) a été arrêté à 25,695 M€ (AE=CP), dont 1,647 M€ (AE=CP) de « loyers budgétaires ». Le montant des crédits d’investissement (titre 5) a été arrêté à 2,74 M€  en autorisations d’engagement (AE) et 10 M€ en crédits de paiement (CP) pour l’ensemble des juridictions financières. A ces dotations s’ajoute une demande de crédits de 0,012 M€ (AE = CP) sur le titre 6 correspondant aux cotisations à des organisations internationales d’institutions supérieures de contrôle. Ces crédits étaient inscrits lors des exercices antérieurs sur du titre 3 (dépenses de fonctionnement).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p086-t173 pages=86 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2377,7 +2301,6 @@ Pour l’ensemble des juridictions financières, le montant des crédits de fonc
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 87 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2418,7 +2341,6 @@ Ces crédits de fonctionnement correspondent aux marchés d’expertise liés à
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ### EFFECTIFS
 
@@ -2448,7 +2370,6 @@ L’action conseil et expertise concerne 117 ETPT dont :
 69 agents de catégorie A+ 13 agents de catégorie A 19 agents de catégorie B 16 agents de catégorie C Les crédits demandés correspondent aux dépenses de personnel toutes charges incluses (y compris pensions civiles et prestations sociales). Le coût moyen annuel, par ETPT, s’élève à 72 018 € hors charges et à 102 222 € charges  incluses. Par ailleurs, la Cour disposera des crédits issus d’une partie de la rémunération de services rendus au titre du commissariat aux comptes des comptes de l’ONU. Ces crédits (1 M€) permettront de financer les dépenses de personnel des agents affectés à l’audit externe à New-York et à Genève.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 89 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2484,7 +2405,6 @@ L’action « soutien aux activités des juridictions financières » concerne 3
 Toutes les dépenses de fonctionnement  indivises de la Cour des comptes et des autres juridictions financières sont affectées à cette action, à l’exception des dépenses liées aux marchés conclus dans le cadre de la certification des comptes de l’Etat et de la sécurité sociale qui sont inscrites sur l’action n°1. Il s’agit uniquement des moyens de fonctionnement de l’administration (moyens généraux, communication, documentation, informatique). Le budget alloué au fonctionnement des services de la Cour et des chambres régionales et territoriales des comptes s’élève à 22,348 M€ (AE = CP) hors loyers budgétaires et à 24 M€ (AE=CP) en tenant compte du montant inscrit au titre des loyers budgétaires (soit 1 647 780 €).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p090-t143 pages=90 -->
 - **Titre** : La prévision de consommation de ces crédits est la suivante :
@@ -2525,7 +2445,6 @@ L’ensemble des dépenses d’investissement indivises de la Cour des comptes e
 L’informatisation des services nécessite d’une part le renforcement des capacités et le remplacement partiel des serveurs des juridictions financières et d’autre part l’achat de nouveaux matériels et de logiciels. Plusieurs opérations d’investissement immobilier doivent être réalisées dans les chambres régionales et territoriales des comptes, notamment des opérations de mise en conformité de la sécurité ou de ravalement dans le cadre d’obligations réglementaires.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 91 -->
 
 S’agissant des dépenses d’équipement, elles concernent essentiellement le renouvellement d’une partie du parc automobile. La Cour s’efforcera de promouvoir une politique d’achat prenant davantage en compte la lutte contre la pollution. La forte évolution des crédits de paiement par rapport à ceux inscrits en 2007 est due essentiellement à l’incidence des travaux de rénovation de la Tour des Archives (8,4 M€ de dépenses prévues à cet effet en 2008).
 
@@ -2540,7 +2459,6 @@ S’agissant des dépenses d’équipement, elles concernent essentiellement le 
 Un crédit de 12.000 € (AE=CP) est inscrit en titre 6 afin d’assurer la prise en charge financière des cotisations aux organisations internationales d’institutions supérieures de contrôle. Cette dépense était inscrite les exercices antérieurs sur le titre 3.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2579,7 +2497,6 @@ Soutien aux activités des juridictions financières
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2008 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 93 -->
 
 ### OBSERVATIONS
 

@@ -144,7 +144,6 @@ les numéros : 17
 9.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 ## SOMMAIRE
 
@@ -174,7 +173,6 @@ les numéros : 17
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
 - C. LA RÉFLEXION INTERNATIONALE : LES PISTES ÉTUDIÉES PAR L’OCDE ET LA PERSPECTIVE D’UN ACCORD D’ICI 2020 .......................... — p. 25
@@ -209,7 +207,6 @@ les numéros : 17
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
       - 8. La perte d’attractivité pour les investisseurs non avérée ........................................ — p. 48
@@ -234,7 +231,6 @@ les numéros : 17
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # EXPOSÉ GÉNÉRAL
 
@@ -251,7 +247,6 @@ La modernisation des règles fiscales et l’exigence d’équité et de justice
 # Nos concitoyens ne refusent pas d’acquitter l’impôt. Ils revendiquent en revanche, de façon tout à fait légitime, que cet impôt soit juste et que ceux disposant des plus grands moyens ne puissent échapper à leurs obligations, que cela résulte de pratiques abusives ou d’une inadéquation des normes applicables.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 Le présent projet de loi participe de la réponse apportée par le Gouvernement à ces attentes, à travers un premier pas vers une modernisation ambitieuse des règles fiscales internationales et par de nouvelles ressources pour financer des mesures utiles.
 
@@ -274,7 +269,6 @@ Malgré l’apparente difficulté d’isoler un domaine en particulier, il sembl
 l’identification d’une économie numérique, il est renvoyé au rapport de la mission d’information de la commission des finances de l’Assemblée nationale sur l’évasion fiscale internationale des entreprises (Bénédicte Peyrol, Rapport sur l’évasion fiscale internationale des entreprises, Assemblée nationale, XVe législature, n° 1236, 12 septembre 2018, pages 161 et suivantes).
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 # distinctifs propres, dont les caractéristiques rendent obsolètes, au moins en partie, les règles fiscales traditionnelles.
 
@@ -297,7 +291,6 @@ Le formalise juridique requis par la convention a donc fait obstacle à la pére
 (1) Tribunal administratif de Paris, 12 juillet 2017, Société Google Ireland Limited, nos 1505113/1-1 et 1505178/1-1. D’autres jugements rendus le même jour portaient sur d’autres impôts.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Pour répondre à ces défis, de nombreuses initiatives sont engagées. L’Union européenne, depuis 2015 et singulièrement à travers son projet d’assiette commune consolidée pour l’impôt sur les sociétés (« ACCIS ») et surtout le paquet sur la fiscalité numérique présenté en mars 2018, a proposé des pistes ambitieuses mais qui se heurtent à l’exigence d’unanimité des États membres. Surtout, à supposer que ces projets puissent effectivement aboutir, ils n’auraient pour champ d’application que le territoire de l’Union, alors que le défi est mondial.
 
@@ -336,7 +329,6 @@ Les quinze actions du projet « BEPS » sont présentées ci-dessous. Celles app
 (1) Pour « Base Erosion and Profit Shifting », soit « érosion de la base d’imposition et transfert de bénéfices ».
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 La convention prévue par l’action n° 5 a été signée à Paris le 7 juin 2017 ; elle permettra de modifier de façon quasiment instantanée des milliers de conventions fiscales en les enrichissant de plusieurs mesures contre l’évasion fiscale, évitant des décennies de renégociations.
 
@@ -609,7 +601,6 @@ entreprise éficie pas s services s effets de s. Plus les ur et plus
 # es utilisate
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 Ainsi que le relevaient les auteurs, le « ‟ travail gratuit ˮ, ou contribution des utilisateurs à la production, est une forme de dépassement de la théorie de la firme […]. L’alternative, pour une entreprise, n’est plus seulement entre sous-traiter à des fournisseurs et recruter des salariés. Dans l’économie numérique, une troisième branche de l’alternative consiste à produire une application inspirant à ses utilisateurs une activité, dont les externalités positives vont, sous la forme de données, s’incorporer à la chaîne de production sans contrepartie monétaire » (1).
 
@@ -644,7 +635,6 @@ La finalité de l’utilisation des données aboutit aux catégories suivantes :
 (1) MM. Pierre Collin et Nicolas Colin, rapport précité, page 52-53 (nous soulignons).
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 ## 3. L’inadaptation des règles d’imposition des bénéfices au risque d’une distorsion fiscale et concurrentielle
 
@@ -669,7 +659,6 @@ L’obsolescence des règles est en outre propice à des stratégies de planific
 (1) Pierre Collin et Nicolas Colin, rapport précité, page 26.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 - les flux financiers associés à ces actifs, notamment les redevances, peuvent faire l’objet de manipulations (qui s’exposent toutefois à des rectifications sur le fondement de prix de transfert abusifs).
 
@@ -695,7 +684,6 @@ Le fait que le taux effectif d’imposition des bénéfices puisse, dans certain
 (1) Commission européenne, Commission staff working document – Impact assessment accompanying the document Proposal for a Council Directive laying down rules relating to the corporate taxation of a significant digital presence and Proposal for a Council Directive on the common system of a digital services tax on revenues resulting from the provision of certain digital services, 21 mars 2018, SWD(2018) 81 final/2, pages 18 et 137. (2) Id., pages 18 et 136-137 (traduction par la commission des finances). (3) Itep, Amazon in Its Prime : Double Profits, Pays $0 in Federal Income Taxes, 13 février 2019.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 Si certains montages peuvent être illégaux, se situer à la frontière de ce qui est juridiquement valable ou s’appuyer sur les lacunes des règles en vigueur, d’autres reposent sur les incitations proposées par certains États : ainsi que le soulignait l’ancien président exécutif de Google Inc. en 2012, « je suis très fier de la structure que nous avons mise en place. Nous l’avons fait en nous basant sur les incitations que les gouvernements nous ont proposées pour établir nos activités » (1).
 
@@ -716,7 +704,6 @@ En conséquence, plutôt que par des transactions, le traitement des difficulté
 (1) Déclaration de M. Eric Schmidt cité par La Nouvelle République, 15 décembre 2012, et mise en exergue du rapport précité de MM. Pierre Collin et Nicolas Colin.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 B.  LES INITIATIVES EUROPÉENNES POUR MIEUX IMPOSER LES BÉNÉFICES DES MULTINATIONALES DU NUMÉRIQUE
 
@@ -747,7 +734,6 @@ Une telle formule atténue la distorsion entre lieu d’activités et lieu d’i
 [^3]: 3 ൈ ܫ ݏ݋ܿ. ܫ ݃ݎ݋ݑ݌݁ൠൈAssiette consolidée
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 C’est pour apporter une réponse à ce problème que la Commission européenne, dans son paquet sur la fiscalité numérique de mars 2018, propose la reconnaissance d’un établissement stable virtuel (ESV) à travers la notion de présence numérique significative, qui pourrait être incluse dans le projet « ACCIS ».
 
@@ -1034,7 +1020,6 @@ ive, COM(20
 l, 2018/0072
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 ## Le concept d’établissement stable virtuel et ses limites
 
@@ -1067,7 +1052,6 @@ Par ailleurs, l’ESV ne saurait à lui seul constituer la panacée en matière 
 - des revenus supérieurs à 7 millions d’euros ;
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 - un nombre d’utilisateurs supérieur à 100 000 ;
 
@@ -1092,7 +1076,6 @@ Par ailleurs, l’ESV ne saurait à lui seul constituer la panacée en matière 
 (1) Albéric de Montgolfier, Rapport sur la proposition de résolution européenne, présentée au nom de la commission des finances, sur les propositions de directives du Conseil de l’Union européenne COM(2018) 147 établissant les règles d’imposition des sociétés ayant une présence numérique significative et COM(2018) 148 concernant le système commun de taxe sur les services numériques applicable aux produits tirés de la fourniture de certains services numériques, Sénat, session ordinaire de 2017-2018, n° 471, 15 mai 2018, page 16. (2) Parlement européen, Résolution législative du Parlement européen du 15 mars 2018 sur la proposition de directive du Conseil concernant une assiette commune pour l’impôt sur les sociétés (COM(2016)0685 – C8–0472/2016 – 2016/0337(CNS)) (P8_TA(2018)088) et Résolution législative du Parlement européen du 15 mars 2018 sur la proposition de directive du Conseil concernant une assiette commune consolidée pour l’impôt sur les sociétés (ACCIS) (COM(2016)0683 – C8/0471/2016 – 2016/0336(CNS)) (P8_TA(2018)0087).
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 # chiffre d’affaires tiré de certains services numériques fournis dans l’Union européenne, la « TSN ».
 
@@ -1121,7 +1104,6 @@ Il s’agit notamment des services de communication électronique et de paiement
 - tirer des services imposables réalisés dans l’Union européenne des revenus supérieurs à 50 millions d’euros.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 # Ces seuils sont appréciés au niveau de chaque entreprise ou, pour celles faisant partie d’un groupe consolidé à des fins de comptabilité financière, au niveau dudit groupe.
 
@@ -1152,7 +1134,6 @@ La loi de finances pour 2019, tirant les conséquences de la proposition de dire
 2019-2021, article 1er, § 3-50. L’abrogation du précédent dispositif est prévue au § 50.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 # publication des décrets nécessaires à la mise en œuvre du dispositif, dont l’adoption doit intervenir aux termes de la loi dans les quatre mois à compter de l’entrée en vigueur de la loi de finances (§ 45 et 47).
 
@@ -1177,7 +1158,6 @@ L’Espagne, dans son budget pour 2019 adopté par le Conseil des ministres le 1
 (1) HM Treasury & HM Revenue & Customs, Digital Services Tax : Consultation, novembre 2018. (2) Id., pages 46-48.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 # prévue par celle-ci : publicité en ligne, intermédiation, transmission de données à titre onéreux (1).
 
@@ -1204,7 +1184,6 @@ C.  LA RÉFLEXION INTERNATIONALE : LES PISTES ÉTUDIÉES PAR L’OCDE ET LA PERS
 (1) Relevé de conclusions du Conseil des ministres espagnol du 11 janvier 2019, page 11 ; communiqué de presse du ministère des finances espagnol, 18 janvier 2019. (2) Presupuestos generales del Estado para el año 2019 – Ingresos, page 16. (3) Lettre de MM. Vladis Dombrovskis et Pierre Moscovici aux ministres espagnols de l’économie et du commerce et des finances, 28 janvier 2019. (4) Bundesministerium Finanzen, communiqué du 3 avril 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 # Toutefois, en mars 2018, l’OCDE soulignait l’absence de consensus sur la réponse à apporter aux défis fiscaux posés par la numérisation et la dématérialisation croissante de l’économie, identifiant trois groupes de pays (1) :
 
@@ -1229,7 +1208,6 @@ Cette annonce a rapidement été suivie par un communiqué de l’OCDE indiquant
 BEPS, Les défis fiscaux soulevés par la numérisation de l’économie – Rapport intérimaire 2018, pages 196-197. Les trois groupes sont mentionnés en reprenant l’ordre figurant dans le rapport. (2) Interview de M. Gurriá parue sur la plateforme Euractiv le 23 janvier 2019.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 # directrices en matière de prix de transfert et donc de répartition de valeur et d’assiette imposable ;
 
@@ -1248,7 +1226,6 @@ Quatre propositions figurent dans le document de consultation publique lancée p
 - enfin, une proposition destinée à lutter contre le transfert de bénéfices vers des juridictions à fiscalité faible ou nulle, à travers la consécration d’un niveau d’impôt minimal et d’un refus de certains avantages fiscaux en cas d’imposition insuffisante à l’étranger – cette proposition de « plancher fiscal » est notamment portée par la France et l’Allemagne, et a reçu à la fin du mois de (1) Interview de M. Saint-Amans parue dans Les Échos le 29 janvier 2019. (2) OCDE, Projet OCDE/G20 sur l’érosion de la base d’imposition et le transfert de bénéfices, Relever les défis fiscaux soulevés par la numérisation de l’économie – Document de consultation publique – 13 février-1er mars 2019, février 2019.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 # février le soutien explicite du secrétaire au Trésor américain, M. Steve Mnuchin (1).
 
@@ -1277,7 +1254,6 @@ La piste consistant à taxer là où se trouve le consommateur, a priori séduis
 En effet, pour des pays tels que la France ou l’Allemagne, qui comptent un grand nombre de sièges de multinationales ne relevant pas nécessairement de l’économie numérique, abritent d’importants actifs incorporels et ne constituent pas, au niveau mondial, des marchés de consommation de premier plan par comparaison avec la Chine, l’Inde ou les États-Unis, il n’est pas évident que (1) Voir ainsi Bulletin Quotidien, 1er mars 2019, page 7.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 l’impact d’une imposition des bénéfices sur les marchés de consommation soit forcément positif en termes de recettes fiscales : le gain tiré d’une meilleure imposition des acteurs du numérique pourrait ainsi être plus que contrebalancé par des moindres recettes sur les autres entreprises (1).
 
@@ -1306,7 +1282,6 @@ En outre, à supposer qu’elle puisse être formalisée en 2020, elle exigera a
 de l’Assemblée nationale relative à l’évasion fiscale internationale des entreprises (Bénédicte Peyrol, rapport précité, pages 166-178).
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 Rappelons à titre de comparaison que la très importante Convention multilatérale de l’OCDE résultant de l’action n° 15 du projet « BEPS » a fait l’objet d’une longue maturation, ainsi qu’en témoignent les rapports publiés par l’OCDE sur le sujet en 2014 et 2015 avant l’adoption de la convention en novembre 2016. Ouverte à la signature à compter du 7 juin 2017, elle a commencé à produire ses premiers effets en 2019. Il aura donc fallu cinq ans pour que l’initiative soit opérationnelle et trois ans entre la finalisation du document et le début de son application concrète.
 
@@ -1325,7 +1300,6 @@ Une initiative française ne paraît nullement de nature à compromettre le bon 
 Si des pays sont contre un tel dispositif, le meilleur moyen à leur disposition pour le voir disparaître est l’aboutissement des discussions internationales débouchant sur une solution effective et satisfaisante qui se substituera alors au dispositif national. En effet, ce dernier n’a nullement vocation à se pérenniser : il s’agit d’une mesure temporaire, dont l’application devrait prendre fin dès que le consensus international aura abouti.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 ## 2. La TSN française proposée par le Gouvernement
 
@@ -1352,7 +1326,6 @@ Le dispositif proposé faisant l’objet d’une analyse approfondie et exhausti
 - les services d’intermédiation qui mettent en relation des utilisateurs, qu’il s’agisse de sites de rencontre comme Meetic ou de places de marché permettant la réalisation de transactions telles qu’Amazon Marketplace, Uber ou encore Airbnb ;
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 - les services publicitaires ciblés, incluant la fourniture d’espaces de publicités ciblées comme Google avec AdSense et DBM, le reciblage publicitaire proposé par Criteo, ainsi que la vente de données des utilisateurs si elle est réalisée à des fins publicitaires.
 
@@ -1375,7 +1348,6 @@ Toutes les entreprises fournissant des services inclus dans le champ de la nouve
 # Ce double seuil prémunit le dispositif de grever de façon excessive le développement et la croissance des « start-up » et « licornes », françaises ou étrangères. Il renforce la cohérence d’ensemble du dispositif en assurant que ce dernier touchera les entreprises bénéficiant des effets de réseau les plus importants.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 La seule hypothèse dans laquelle l’une de ces sociétés pourrait être redevable de la TSN résulterait du contrôle de cette société par un groupe qui, lui, dépasserait les deux seuils. Cette consolidation est nécessaire pour éviter toute structuration artificielle des groupes en petites entités pour échapper à la taxe, étant toutefois entendu que l’assiette de la TSN que devraient alors les entités membres du groupe ne serait constituée que de leurs revenus propres, et non de ceux du groupe.
 
@@ -1400,7 +1372,6 @@ Son paiement fera l’objet de deux acomptes versés au cours de l’année N, e
 Ce dispositif ad hoc permettra l’encaissement de recettes dès la première année d’application du dispositif et évitant aux entreprises redevables de faire face en 2020 à une surcharge excessive à travers le cumul du premier acompte au titre de 2020 et de la totalité de la TSN 2019.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 # a. Une taxe sur le chiffre d’affaires imparfaite mais nécessaire dans l’attente d’une solution internationale
 
@@ -1423,7 +1394,6 @@ Si la France avait dû attendre l’aboutissement européen du projet de TTF, le
 # Pourtant, le secteur financier français ne paraît pas avoir trop souffert.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 ## E. LES RÉPONSES AUX CRITIQUES SOULEVÉES CONTRE LE DISPOSITIF FRANÇAIS
 
@@ -1448,7 +1418,6 @@ Or, la justification de l’action européenne en ce domaine ne reposait nulleme
 (1) Commission européenne, Proposition de directive du Conseil concernant le système commun de taxe sur les services numériques applicable aux produits tirés de la fourniture de certains services numériques, 21 mars 2018, COM(2018) 148 final, 2018/0073 (CNS), point 2, page 5.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Si la Commission européenne a sanctionné en 2016 la taxe hongroise sur le chiffre d’affaires tiré de la publicité, c’était en raison de la distorsion que son taux progressif induisait, favorisant certaines entreprises au détriment des autres sans que cette sélectivité ne soit justifiée par une différence de situation objectivement comparable, ni par l’objectif de la taxe (1).
 
@@ -1471,7 +1440,6 @@ La Cour de justice de l’Union européenne (CJUE) a d’ailleurs expressément 
 (2015/C) (ex 2015/NN) mise à exécution par la Hongrie dans le domaine de la taxation des recettes publicitaires. (2) Conseil d’État, Assemblée générale, Avis sur un projet de loi portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés, 28 février 2019, page 6, points 25-27. (3) CJUE, 26 avril 2018, Asociación Nacional de Grandes Empresas de Distribución (ANGED) c. Generalitat de Catalunya, n° C-223/16, point 55. (4) Conseil d’État, avis précité, pages 7-8, points 28-33.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 # prime abord, cette interdiction semble compromettre la création d’une TSN nationale, cette dernière est en réalité bien compatible avec le droit européen.
 
@@ -1500,7 +1468,6 @@ Le risque d’une contrariété de la taxe française avec les règles du commer
 également CJCE, 8 juin 1999, Erna Pelzl e.a., C-338/97, point 24.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Les États-Unis ont ainsi indiqué qu’ils envisageaient de saisir l’Organisation mondiale du commerce (OMC). Le sous-secrétaire adjoint aux affaires fiscales internationales du Département du Trésor américain, M. Lafayette G. « Chip » Harter, estimait le 12 mars 2019 que « le résultat [de la TSN] est extrêmement discriminatoire à l’égard des multinationales basées aux États-Unis » (1).
 
@@ -1521,7 +1488,6 @@ Au demeurant, des entreprises européennes – y compris françaises – et asia
 (1) Correspondance économique, mercredi 13 mars 2019, page 5.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 - En troisième lieu, des entreprises pourront être redevables de la TSN en raison, non d’un dépassement individuel des seuils d’assujettissement à la taxe, mais du fait de leur appartenance à un groupe.
 
@@ -1546,7 +1512,6 @@ Ces dispositifs ont pour effet d’inciter un rapatriement des actifs incorporel
 (1) Parlement européen, Questions parlementaires, réponse de la Commission n° E-000381/2018(ASW).
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 ## 3. Le respect des exigences de la CNIL
 
@@ -1569,7 +1534,6 @@ En tout état de cause, à supposer que certains éléments fassent défaut pour
 - la conservation devrait prendre la forme d’un archivage intermédiaire distinct de la base active des entreprises – soit dans une base d’archivage spécifique, soit dans la base active mais avec séparation logique rendant les données inaccessibles aux personnes non habilitées. Les données ainsi conservées ne pourront donc être utilisées par les redevables ou l’administration à des fins autres que celles relatives à la TSN.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 Ces éléments, qui pourront naturellement faire l’objet de précisions complémentaires par l’administration fiscale, correspondent aux préconisations de la CNIL (1). La CNIL exige en effet une durée de conservation en rapport avec l’objectif poursuivi lors de leur collecte, tout en indiquant que cette durée peut être substantiellement plus longue si la conservation ne se fait pas dans la base active, mais en archivage intermédiaire.
 
@@ -1590,7 +1554,6 @@ En effet, plutôt que de savoir si ces entreprises payent des impôts ou où ell
 (1) CNIL, Limiter la conservation des données (sur le site de la CNIL). (2) ASIC, 21 février 2019, Les six raisons pour lesquelles la taxe numérique est une mauvaise idée (lien). (3) Ibid.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Cette question renvoie donc à la répartition de la valeur et aux pratiques abusives en matière de prix de transfert, permettant à des entreprises de localiser artificiellement des bénéfices dans des juridictions où ils seront peu ou pas imposés. De tels transferts sont plus aisés lorsque sont en jeu des actifs incorporels et des flux de revenus passifs tels que des redevances, comme en témoignent les écarts de taux précédemment évoqués entre modèles d’affaires numériques et traditionnels.
 
@@ -1607,7 +1570,6 @@ Enfin, le fait que certaines des multinationales américaines auraient acquitté
 (1) Pour une présentation détaillée du « double irish » utilisé par Google, il est renvoyé au rapport de notre collègue Fabien Roussel sur la proposition de loi créant une liste française des paradis fiscaux (Assemblée nationale, XVe législature, n° 683, 21 février 2018, pages 20-22). (2) MM. Pierre Collin et Nicolas Colin, rapport précité, page 21. (3) ASIC, id. (4) Institut économique Molinari, La taxation française des services numériques : un constat erroné, des effets pervers, mars 2019, page 37.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 # avantageux : de 1 % en 2003, il était descendu jusqu’à 0,005 % en 2014, atteignant un niveau 5 000 fois plus faible que le taux mentionné dans l’étude (1).
 
@@ -1640,7 +1602,6 @@ Avec une croissance de plus de 14 % et près de cinq fois plus importante que ce
 (1) Commission européenne, Aides d’État : l’Irlande a accordé pour 13 milliards d’euros d’avantages fiscaux illégaux à Apple, 30 août 2016. (2) MM. Pierre Collin et Nicolas Colin, rapport précité, pages 6-8.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 # Certes, une forte croissance ne signifie pas nécessairement pour l’entreprise une profitabilité, mais les entreprises du numériques sont néanmoins dans une situation a priori plus confortable que celles des autres secteurs.
 
@@ -1665,7 +1626,6 @@ La marge brute, comme au demeurant tout solde comptable intermédiaire, peut êt
 (1) Tribunal administratif de Paris, 12 juillet 2017, Société Google Ireland Limited, n° 1505126/1-1.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Enfin, une assiette se rapprochant du bénéfice, soit directement en substituant ce dernier aux recettes encaissées, soit indirectement à travers des mécanismes d’imputation de la TSN sur l’IS ou de déductibilité renforcée sur l’assiette de ce dernier, risquerait d’aboutir à une neutralisation de la taxe par les conventions fiscales. Or, l’un des intérêts essentiels de l’assiette retenue pour la TSN est d’échapper à une telle neutralisation en étant hors du champ des conventions.
 
@@ -1694,7 +1654,6 @@ Ce constat est exact ; c’est l’un des éléments qui fait d’une taxe assis
 (1) Loi n° 72-657 du 13 juillet 1972 instituant des mesures en faveur de certaines catégories de commerçants et artisans âgés.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 - ou encore la taxe sur la diffusion en vidéo physique et en ligne de contenus audiovisuels, surnommée depuis 2016 la « taxe YouTube » et prévue à l’article 1609 sexdecies B du CGI.
 
@@ -1719,7 +1678,6 @@ Au-delà d’une imputation directe de la TSN sur le montant d’IS dû, les mé
 (1) Pour une présentation plus détaillée des obstacles juridiques à une imputation de la TSN sur l’IS et non sur l’assiette, il est renvoyé à la partie correspondante du commentaire de l’article 1er (cf. infra, article 1er, III, E, 4).
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 ## 7. Le caractère incertain de la répercussion de la TSN
 
@@ -1744,7 +1702,6 @@ Une répercussion forte exposerait en effet les redevables de la TSN à d’impo
 (1) Commission européenne, étude d’impact précitée, page 75.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Le souci de compétitivité des entreprises est mis en avant par l’étude d’impact du présent projet de loi (1), tandis que l’étude d’impact européenne souligne qu’il y a très peu de preuves qu’une nouvelle taxe sur le chiffre d’affaires se traduise nécessairement par une hausse des prix (2).
 
@@ -1769,7 +1726,6 @@ Le fait que la France, à travers la TSN, décide d’imposer unilatéralement c
 (1) Étude d’impact du présent projet de loi, page 20. (2) Commission européenne, étude d’impact précitée, page 75.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Verser des dividendes ne correspond au demeurant pas aux pratiques typiques des entreprises du numérique. Comme le soulignaient MM. Collin et Colin en 2013, « les entreprises de l’économie numérique ne versent généralement pas de dividendes à leurs actionnaires » et « rémunèrent massivement leurs cadres dirigeants et salariés par le biais de stock-options », ce qui a pour effet de multiplier le nombre de parts et « diluer les autres actionnaires » (1).
 
@@ -1790,7 +1746,6 @@ Certaines organisations professionnelles des entreprises du numérique considèr
 2016 - Rapport particulier n° 2 : Comment l’impôt sur les sociétés affecte-t-il les comportements ?, page 49.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 # Par ailleurs, a été soulevé le fait que la TSN ne mettrait pas fin aux pratiques d’évasion fiscale.
 
@@ -1815,7 +1770,6 @@ Ici aussi, la nuance est de mise. Si l’étude d’impact accompagnant le proje
 (1) Commission européenne, étude d’impact précitée, page 76.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 # transposable à la taxe française, la première prévoyant des obligations d’informations pesant sur les redevables similaires à celles du dispositif proposé.
 
@@ -1840,7 +1794,6 @@ D’une manière générale, la simplicité de fonctionnement de la TSN (un taux
 - En premier lieu, l’impact de la taxe sur les entreprises américaines doit être relativisé : son montant restera somme toute plutôt modeste au regard de leurs (1) Ibid. (2) Ibid.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 # revenus mondiaux. C’est d’ailleurs pour cela que l’objectif final est bien un accord international ambitieux qui remplacera, dans le droit national, la TSN, celle-ci servant d’aiguillon pour accélérer les négociations.
 
@@ -1871,7 +1824,6 @@ Google une amende de 4,34 milliards d’euros pour pratiques illégales concerna
 1,49 milliard d’euros à Google pour pratiques abusives en matière de publicité en ligne, 20 mars 2019.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 # quant à lui, a lancé une consultation riche pour créer un dispositif similaire à celui proposé par le Gouvernement français, tandis que l’Autriche a annoncé le 3 avril l’introduction d’une taxe numérique nationale.
 
@@ -1894,7 +1846,6 @@ En application de ces textes, les employeurs ont pu verser à leurs salariés un
 (1) OCDE, rapport intérimaire 2018 précité, page 159. (2) Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019. (3) Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. (4) Loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 # Par ailleurs, la « prime à la casse » et le chèque énergie ont été renforcés, et le niveau de la fiscalité énergétique a été maintenu, sans augmentation.
 
@@ -1919,7 +1870,6 @@ En application de l’article 84 de la loi de finances pour 2018 (1), qui a fix�
 (1) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 L’article 2 du présent projet de loi prévoit de modifier cette trajectoire, pour la seule année 2019 et uniquement pour les plus importantes entreprises acquittant l’IS, entendues comme celles dont le chiffre d’affaires est égal ou supérieur à 250 millions d’euros.
 
@@ -1942,12 +1892,10 @@ En tout état de cause, la cible d’un taux de 25 % à compter de 2022, prévue
 Enfin, rappelons que 2019 sera pour les entreprises une année particulièrement propice, souvent qualifiée d’« année double », à travers le cumul du crédit d’impôt pour la compétitivité et l’emploi (CICE) et des allégements de cotisations sociales patronales.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 Estimé à 40 milliards d’euros environ, ce cumul, qui profitera singulièrement aux grandes entreprises qui emploient une main-d’œuvre importante, relativise l’impact négatif du maintien pour elles, en 2019, d’un taux normal d’IS de 33 1/3 %.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -1968,7 +1916,6 @@ M. Pascal Saint-Amans, directeur du Centre de politique et d’administration fi
 Jusqu’en 2008, très peu de choses se passaient dans le domaine de la fiscalité internationale. Des conventions fiscales visaient à l’élimination des doubles impositions, et c’est à peu près tout ce qui existait en matière de coopération fiscale. Depuis 2008 et la crise financière, en revanche, la fiscalité est devenue un sujet de préoccupation majeur pour la communauté internationale, comme le reflète le fait que l’agenda du G20 comporte systématiquement une session fiscale, aussi bien pour les ministres des finances que pour les chefs d’État et de gouvernement. Cela révèle un intérêt politique pour ces sujets, envisagés essentiellement sous deux angles : dans un premier temps, la fin du secret bancaire et l’échange automatique de renseignements ; dans un second temps, la fiscalité des entreprises, en particulier des multinationales.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Dans ce cadre, nous avons, en 2012, proposé au G20 de travailler sur ce que l’on a appelé l’érosion des bases fiscales et les transferts de bénéfices, sur ce projet BEPS développé jusqu’à la fin de l’année 2015, avec quinze mesures qui ont produit des changements assez significatifs en matière de fiscalité internationale, l’objectif étant de réaligner la localisation des profits des entreprises sur celle de leurs activités. L’absence de règles internationales et le caractère quelque peu obsolète des conventions fiscales bilatérales avaient abouti à une situation où les entreprises pouvaient facilement localiser leurs profits dans des paradis fiscaux où elles n’avaient pas d’activité et, au contraire, localiser toutes leurs charges dans les pays où elles réalisaient leurs ventes, leur recherche et leur développement, où elles avaient leurs quartiers généraux, pour y payer finalement peu d’impôts. Les règles BEPS ont eu pour objet de mettre fin à ce type de pratique.
 
@@ -1979,7 +1926,6 @@ La première conclusion, importante, du rapport sur l’action 1 était qu’il 
 Deuxième conclusion : les ventes à distance ou les prestations de services numériques posaient des problèmes de recouvrement de la taxe sur la valeur ajoutée (TVA). Où devait-elle être acquittée ? Ce n’était pas clair. Dans le pays où était enregistrée la société ? Les États-Unis, pays important en termes de fourniture de services numériques, n’ont pas de TVA. Ou bien dans l’État de destination ? Voilà qui exposait à des risques, assez faibles, de double imposition, et, surtout, à des risques de double non-imposition, nettement plus importants, à tel point que la double non-imposition était devenue la règle. Nous avons donc adopté en 2015 toute une série de règles permettant d’assurer la taxation dans l’État de destination, c’est-à-dire de consommation. Dans l’Union européenne, elles ont déjà permis d’engranger plus de 4 ou 5 milliards d’euros de recettes de TVA.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Troisième conclusion, les phénomènes d’érosion des bases fiscales étaient exacerbés par la numérisation de l’économie. Les mesures BEPS devraient avoir un impact, qui sera mesuré en 2020.
 
@@ -1992,7 +1938,6 @@ Ce rapport fut donc l’occasion de reconnaître des phénomènes nouveaux. En r
 Ce qui est intéressant, c’est qu’entre le mois de mars 2017 et le mois de mars 2018 – au mois de décembre 2017 –, les États-Unis ont adopté une réforme fiscale très contre-intuitive. Adoptée par le Congrès républicain sans les voix des démocrates, cette réforme rien moins que bipartisane consiste essentiellement en un abaissement du taux de l’impôt sur les sociétés, qui était devenu le plus élevé de l’OCDE ; il est passé de 35 % à 21 %. Représentant un effort considérable, cette réforme est très coûteuse. J’ignore quel est le montant d’un point d’impôt sur les sociétés américain, mais il est très élevé.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Ce qui est paradoxal, c’est que le Congrès républicain a voulu financer cela en élargissant la base d’imposition. Il s’est tourné vers l’OCDE : « Vous avez fait BEPS. Nous allons faire BEPS aussi ! » Le Congrès américain a donc appliqué BEPS, avec une nuance : il a estimé que les règles de l’OCDE n’avaient pas assez changé en matière de prix de transfert – mais la raison en est que les États-Unis s’y étaient opposés ! Dès lors que les États-Unis voulaient désormais protéger leur base taxable, il n’était pas possible de s’en tenir au principe de pleine concurrence de l’OCDE, même amendé selon BEPS, et il fallait le remettre en question.
 
@@ -2005,7 +1950,6 @@ Facebook, jusqu’à BEPS, n’avait pas de présence physique. Facebook prenait
 Après BEPS et l’application de la réforme fiscale américaine, la structure bermudéenne disparaît. Les profits sont taxables en Irlande, ils le sont aussi aux États-Unis, mais il n’y a toujours pas de présence physique en France, à cela près que Facebook a annoncé la création d’une filiale dont les profits seront taxables en France. En vertu des règles applicables aux prix de transfert, il y a en France un « limited risk distributor », une entité qui va chercher la publicité chez les restaurateurs qui veulent faire de la publicité sur Facebook, mais le principal des activités de distribution se trouve en Irlande, où sont les 6 000 employés. Le retour de profits en France est très faible, parce que les risques sont faibles et que les règles de prix de transfert prévoient que les entités sont rémunérées en fonction du volume des risques, des fonctions exercées et du nombre d’employés. En France, les activités sont très réduites. Ce n’est pas le cas en Irlande. Le retour sera donc de 2 % ou 3 % en France, alors que ce sera un taux à deux chiffres en Irlande. Et les États-Unis de dire : « Regardez, tout cela ne va pas, vous allez récupérer un droit d’imposer, mais serez-vous contents avec 2 % de retour ? Vous pouvez estimer que Netflix, par exemple, qui n’a pas de présence physique en France, vous doit plus, parce que vous êtes un marché de près de 70 millions de consommateurs, pas simplement le lieu où se trouvent dix employés. » Dans cette perspective, le fait que Facebook ait 6 000 employés en Irlande compte moins. Le problème ne tient pas seulement à la présence physique et à l’établissement stable, il réside dans la répartition des droits d’imposition. Et le délégué américain d’enchaîner : « Regardez, c’est bien la même problématique pour McDonald’s, Nike ou Starbucks ! » D’ailleurs, la Commission européenne a considéré qu’il y avait là des aides d’État.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Si les Américains adoptent cette position, ce n’est pas par générosité, c’est naturellement par intérêt national. Les États-Unis ont un déficit commercial structurel ; leur production est donc inférieure à leur consommation. Par conséquent, ils ont plutôt intérêt, surtout en l’absence de TVA, à donner à l’impôt sur les sociétés la base la plus large possible, en l’occurrence la consommation plutôt que la production, et à considérer qu’il faut rémunérer le marché plus que la production. Or les règles en matière de prix de transfert, telles qu’elles ont été vaguement réparées par BEPS, prévoient que le profit résiduel d’une entreprise – ce qui reste après que les différentes entités ont été payées – va où est localisée la propriété intellectuelle, en principe plutôt là où l’entreprise a son siège. En réalité, hélas, elle sera plutôt non pas dans un paradis fiscal, mais dans une petite économie ouverte – comme celle de la Suisse, des Pays-Bas ou de l’Irlande. Les États-Unis, parce que c’est fondamentalement leur intérêt, considèrent qu’il faut changer cette règle et sont prêts à une négociation multilatérale. Et lorsque je parle au nom de l’OCDE, en fait, je parle au nom des 129 pays qui sont membres du cadre inclusif pour la mise en œuvre du projet BEPS : l’ensemble des pays du G20, la Chine, l’Inde, l’Afrique du Sud, le Brésil, l’Argentine, les pays du G7, tous les pays de l’OCDE et un grand nombre de pays en voie de développement. Les États-Unis veulent donc que l’on négocie cela ensemble. Et si nous donnons plus de droits d’imposer au pays de marché, il n’y aura plus de problème avec les entreprises du numérique, puisqu’on créera un nouveau nexus, en nouveau lien, une sorte d’établissement stable, numérique ou pas.
 
@@ -2014,7 +1958,6 @@ Aujourd’hui, au sein de l’OCDE, nous en sommes à cette négociation qui a p
 Après un an de négociations, les pays concernés se sont engagés, comme ils l’ont signifié à la fin du mois de janvier de cette année, à rechercher une solution multilatérale d’ici à la fin de l’année 2020. Elle pourrait avoir deux piliers.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 L’un correspond largement au vœu de la France – qui préside par ailleurs le G7 cette année – et par l’Allemagne et est le reflet de GILTI : la mise en place d’une imposition minimale mondiale. Il ne s’agit pas de demander aux Bermudes d’imposer les sociétés au taux de 13 % : il s’agit de prendre la différence si une entreprise française localise ses bénéfices aux Bermudes malgré BEPS. Et, symétriquement, si un profit part d’un pays sans y être taxé et aboutit dans un autre pays, qui serait le pays de siège de l’entreprise et ne prélèverait pas cette imposition minimale, alors le pays source pourrait le faire. Par exemple, Singapour est assez peu susceptible de mettre en place cette règle d’imposition minimale mondiale. Si un profit réalisé en France était peu taxé en France en raison de je ne sais quelle astuce fiscale et devait finir à Singapour, la France prendrait 13 %. Telle est l’architecture.
 
@@ -2029,7 +1972,6 @@ Un pays comme la France soulève légitimement la question de l’impact budgét
 En effet, lorsqu’un pays n’est pas satisfait d’un système, il prend des mesures unilatérales. C’est notamment le cas lorsqu’il constitue un très grand marché et constate que tous les bénéfices sont enregistrés à Singapour ou en Irlande, alors qu’il compte, pour prendre un exemple au hasard, un milliard de consommateurs.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Au moins deux pays sont dans ce cas et veulent changer les règles unilatéralement et ne plus être liés par celles de l’OCDE, d’autant qu’ils considèrent qu’elles ont été développées avant qu’ils rejoignent l’OCDE, il y a un siècle, à une époque où il n’y avait que des pays exportateurs de capitaux autour de la table. Ainsi, vous comprenez que retirer les tensions du système est un moyen d’éviter les mesures unilatérales.
 
@@ -2044,7 +1986,6 @@ Beaucoup d’autres pays, dont la France, sont confrontés à une situation poli
 Si le projet de loi qui vous est soumis est limité aux entreprises hautement numériques, vous aurez compris que ce champ d’imposition n’est pas forcément d’une rationalité absolue, puisque l’impact de la taxe s’en trouve limité. Malgré tout, il envoie un message politique fort, tout en limitant l’éventuel impact économique négatif.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 Vous comprenez que je ne puisse ni soutenir ni critiquer des mesures unilatérales. On peut avoir de la compréhension pour des mesures unilatérales. Ce qui compte en tout cas, de mon point de vue, c’est que ces mesures ne nuisent pas à une véritable négociation internationale ni ne s’y substituent, car l’enjeu de celle-ci, même s’il découle du problème de la numérisation de l’économie, va bien au-delà des entreprises du numérique.
 
@@ -2063,7 +2004,6 @@ Vous avez rappelé les pistes envisagées : la meilleure prise en compte des uti
 Comme vous l’avez rappelé, ce n’est pas le moindre des paradoxes que ces négociations aient été permises par la volonté américaine d’aboutir à une solution internationale, une fois adoptée leur réforme fiscale de 2017. Comment, selon vous, concilier cette approche multilatérale avec des règles nationales américaines qui paraissent tout de même relativement contraires aux règles de l’Organisation mondiale du commerce et parfois « dommageables », au sens de l’action 5 du projet BEPS ?
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 La piste relative aux actifs incorporels liés au marché de consommation dépasse le seul cadre du numérique et peut toucher des secteurs plus traditionnels. Toutefois, en ce qui concerne l’exemple que vous avez cité, je me rappelle de la panique générale sur un véhicule de la marque en question, lorsqu’il s’est trouvé dans un endroit de ma circonscription, en pleine montagne, où le GPS ne fonctionnait plus – sans vouloir faire de contre-publicité pour la marque !
 
@@ -2080,7 +2020,6 @@ Au nom du groupe La République en Marche, j’aimerais revenir, dans un premier
 Pourriez-vous revenir sur ce point ? Où en sont les travaux de l’OCDE sur cette action 11 ? Où en sont les travaux et le suivi de la mise en œuvre, pays par pays ? Cette avancée majeure, mise en œuvre par la France, sera en effet particulièrement utile si elle est aussi appliquée dans les autres États. Enfin, pouvez-vous nous faire un point d’étape sur la ratification de la convention multilatérale qui a animé nos travaux en juillet dernier ? J’aimerais notamment savoir combien d’États y sont aujourd’hui partie.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 Pour en revenir plus spécifiquement à la taxation des services du numérique, on a évoqué la question de la double imposition. Le problème se pose du fait de l’existence dans notre droit d’une taxe spécifique, la taxe sur le chiffre d’affaires. On sait que les conventions fiscales bilatérales actuelles visent plutôt l’impôt sur les sociétés, mais quelle est l’appréciation de l’OCDE sur ce point ? Les conventions bilatérales suivent en effet, en général, la convention modèle de l’OCDE.
 
@@ -2099,7 +2038,6 @@ M. Jean-Paul Mattei. Au nom du groupe du Mouvement Démocrate et apparentés, je
 Depuis hier, nous examinons, en commission des finances, ce projet de loi de taxation des GAFA. Quelle est la position de l’OCDE à ce sujet ? Pensez-vous que la solution juridique retenue soit performante et permette de faire porter la base d’imposition sur la territorialité, non du siège de la société, mais de la résidence de la personne dont les données sont recueillies et exploitées à des fins commerciales ?
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 En deuxième lieu, pensez-vous que cette taxation devrait s’étendre aux flux financiers ? Quel est l’état des discussions sur ce sujet au sein de l’OCDE ?
 
@@ -2126,7 +2064,6 @@ M. Fabien Roussel. Au nom du groupe de la Gauche démocrate et républicaine, je
 Combien la France récupère-t-elle de TVA sur les échanges commerciaux entre les GAFA et les entreprises françaises ? Y a-t-il une traçabilité précise des échanges commerciaux entre les GAFA et les particuliers ? Je pense notamment à ceux qui, par exemple, ont un compte Facebook et sponsorisent des publications, ou à ceux qui, en tant que particuliers, achètent de la publicité sur Google sans avoir de numéro SIRET…
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 Enfin, est-il possible de connaître la totalité des flux financiers et des échanges financiers entre une entreprise du numérique, comme Facebook ou Google, et un pays comme la France ou l’Irlande ?
 
@@ -2149,7 +2086,6 @@ Enfin, comment s’articulent les travaux de l’OCDE avec ceux de la Commission
 M. Julien Aubert. Monsieur le directeur, puisque vous avez une vision transversale, y a-t-il, d’après vous, une perte structurelle de souveraineté fiscale due à l’impossibilité structurelle de taxer le capital ? Pensez-vous que, du fait de l’évolution numérique que vous avez vous-même soulignée, la distorsion dans le partage de la valeur ajoutée entre le capital et le travail résulte de cette incapacité chronique à arriver à taxer le capital ? Car nous en voyons les conséquences sur les sociétés occidentales.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 Ma deuxième question a trait aux actions BEPS, c’est-à-dire aux actions relatives à l’érosion de la base d’imposition, dont fait partie le projet de taxation minimale. Quelle est la proportion d’évasion fiscale réelle, c’est-à-dire de revenus qui ne sont jamais taxés, ne serait-ce que dans un État ? Nous nous sommes rendu compte hier, au cours des débats, que même les GAFA étaient effectivement taxés aux États-Unis. Il faut donc peut-être faire une différence entre les revenus qui sont taxés dans certains États, même si cela nous arrange pas parce que ce n’est pas chez nous, et ceux qui ne le sont jamais.
 
@@ -2170,7 +2106,6 @@ Même question au niveau européen : aurait-on résolu le problème si l’on av
 M. Laurent Saint-Martin. Avec mon collègue Marc Le Fur, nous avons effectué la semaine dernière un déplacement à Washington dans le cadre d’une mission d’information sur l’assujettissement à la fiscalité américaine des Français nés aux États-Unis, également appelés « Américains accidentels » – vous connaissez le problème. Nous avons rencontré une vingtaine d’interlocuteurs – pour moitié des parlementaires et pour moitié des fonctionnaires du Trésor, de l’Internal Revenue Service (IRS) ou du ministère des affaires étrangères.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Nous venions leur soumettre une problématique qui nous semblait unilatérale – les conséquences du Foreign Account Tax Compliance Act (FATCA) pour les Américains accidentels – mais, de façon baroque, il nous répondait toujours « taxe GAFA », comme s’il s’agissait de passer un deal ! Il est surprenant que des parlementaires et des fonctionnaires américains, habituellement peu enclins au multilatéralisme, sauf peut-être, parfois, en matière fiscale, nous reprochent notre unilatéralisme !
 
@@ -2189,7 +2124,6 @@ Mme Marie-Christine Dalloz. Votre exposé était très intéressant. Il faut arr
 Quelle est la position de l’Allemagne au sein de l’OCDE sur ce sujet ? Connaître leur point de vue est intéressant, car ils étaient farouchement opposés à la demande initiale de la France.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 Enfin il me semble que la difficulté majeure du dispositif réside dans la localisation des profits : comment sortir de cette difficulté pour les profits réalisés grâce aux services numériques ?
 
@@ -2210,7 +2144,6 @@ Les entreprises françaises regroupées au sein de l’Association française de
 M. Mohamed Laqhila. Au-delà de la taxation, j’aimerais revenir sur le débat qui a lieu en Europe depuis quelques années : celui du monopole ou de la position dominante des GAFA. Certains sont poursuivis pour abus de position dominante et écopent d’amendes records. Depuis deux ans, ce débat s’est déplacé aux États-Unis. À court terme, après ou même avant les élections de 2020, pourrait-il prospérer et aboutir à un démantèlement de ces monopoles ?
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 M. le directeur du Centre de politique et d’administration fiscales de l’OCDE. Je vais essayer de répondre à toutes les questions. Si je n’ai pas la réponse, je vous propose un suivi par écrit.
 
@@ -2227,7 +2160,6 @@ L’impact est donc avéré ; reste à le mesurer. Les professionnels de la plan
 L’application de BEPS est donc universelle ; cent vingt-neuf pays ont décliné ses mesures, ce qui dépasse le cadre du G20 ou de l’OCDE. Cent cinquante-quatre pays font de l’échange de renseignements à la demande et cent pays de l’échange automatique. Nous fournirons des statistiques précises en juin – je ne peux vous les transmettre car nous les vérifions – mais les échanges automatiques sont massifs, tout comme leur impact. Deux exemples : la Suisse a échangé deux millions de comptes bancaires en septembre dernier ; pour Hong Kong, c’est le double ! Cela vous donne une idée des volumes… Les initiatives prises par les gouvernements d’une vingtaine de pays, dont la France, pour inciter les contribuables à dévoiler spontanément leurs comptes bancaires à l’étranger ont permis de collecter 95 milliards d’euros d’impôts.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 Vous m’avez interrogé sur les positions des différents pays au sein de l’OCDE. La Chine, il faut le souligner, ne souhaite désormais plus tout imposer dans le pays de marché, car elle a une vision stratégique de son futur et s’imagine exportatrice de propriété intellectuelle.
 
@@ -2244,7 +2176,6 @@ Vous m’avez interrogé sur la souveraineté et sur vos marges de manœuvre. Pa
 Peut-on taxer les revenus du capital ? Désormais, oui, alors qu’hier, non. Pourquoi ? Par le passé, quand vous augmentiez la fiscalité du capital ou des revenus du capital, vous couriez le risque que ce capital s’évade vers la Suisse, Singapour, Hong Kong ou ailleurs. Mais, désormais, vous disposez de l’information : le capital peut partir ; vous pourrez malgré tout le taxer. Ce changement fondamental n’est pas encore perçu par tous les États. Nous rédigeons une étude qui sera publiée cette année, dans laquelle nous estimons que les États peuvent désormais mieux taxer le capital – ce qui ne signifie pas forcément le taxer plus. Du fait de l’échange automatique de renseignements et de la coopération fiscale internationale, on peut revisiter ces questions, notamment la dualité de la taxation du capital.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 Vous m’avez aussi beaucoup interrogé sur la « taxe GAFA ». Vous avez raison, le terme n’est pas approprié puisque le projet de loi en cours de discussion comme la proposition de directive européenne visent à taxer les services numériques. Même si le jeu de mots n’a pas toujours été apprécié, j’estime que c’est plutôt une taxe « GF », car elle ne touche ni Amazon ni Apple. Elle porte uniquement sur les services hautement numérisés et les activités dans lesquelles la contribution des utilisateurs est majeure.
 
@@ -2261,7 +2192,6 @@ Alors que l’article 209 B dispose qu’il doit s’agir de revenus passifs, so
 Combien rapporte GILTI aux États-Unis ? On ne le sait pas, car c’est la première année qu’il est appliqué. Les praticiens du Trésor, de l’IRS et de l’administration fiscale américaine estiment qu’il va rapporter beaucoup plus que prévu, mais ce sera dû à une disposition de la fiscalité américaine qui n’a pas été anticipée au moment du vote extrêmement rapide de la loi – même des entreprises taxées en France à un taux bien supérieur à 13 % seront assujetties au GILTI aux États-Unis. Les entreprises américaines ont d’ailleurs fait part de leur mécontentement concernant le niveau de couverture de ce dispositif.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 Pour autant, ces entreprises, qui étaient vent debout contre BEPS – plusieurs coalitions avaient été créées à l’époque –, sont dans leur très grande majorité, sinon toutes, favorables à une évolution de la fiscalité internationale telle que je vous l’ai décrite. Pourquoi ? Parce qu’elles bénéficient massivement de la réduction du taux et sont conscientes que, même si les démocrates ne l’ont pas votée, la structure de la réforme fiscale américaine et l’élargissement de la base taxable sont des sujets bipartisans. Par conséquent, elles considèrent le mouvement comme inéluctable, même si des ajustements à la marge sont possibles.
 
@@ -2278,7 +2208,6 @@ Vous m’avez interrogé sur la taxation d’office ; je ne saurais vous répond
 Quelles informations transmettent les entreprises numériques ? Cela dépend de leur modèle d’affaires, de leur comptabilité.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 S’agissant de l’information reçue des GAFA et des autres entreprises du numérique, j’ai réuni la semaine dernière à Santiago une cinquantaine de directeurs généraux des impôts, comme je le fais tous les ans. Un rapport a été adopté à cette occasion, prévoyant la création de mécanismes d’échange de renseignements, pour avoir accès à l’information comptable détaillée de ces entreprises qui n’ont pas de présence physique en France et qui tiennent leur comptabilité hors des pays où elles opèrent. Un plan d’action est prévu, et une meilleure coopération entre les pays devrait permettre de récupérer cette information. Nous pouvons donc être plus confiants qu’hier sur les possibilités d’y accéder, mais la pertinence des informations obtenues dépendra du modèle d’affaires et de la manière avec laquelle l’entreprise mène son commerce.
 
@@ -2295,12 +2224,10 @@ Aujourd’hui, l’OCDE ne dispose pas de données sur le taux effectif d’impo
 La tendance, en revanche, semble claire. Il y a quelques années, des journalistes avaient révélé que les taux effectifs d’imposition de ce que l’on appelle – à tort – les GAFA étaient extrêmement faibles. C’était avant la réforme fiscale aux États-Unis, avant BEPS, et ces entreprises avaient mené une planification fiscale particulièrement agressive. En dehors des activités déployées aux États-Unis, qui étaient taxées à un taux élevé, les taux effectifs d’imposition étaient très bas, sans doute à un chiffre. Certains les évaluaient à 2 % ou 3 % seulement.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 Aujourd’hui, la donne a clairement changé. Par l’effet de GILTI, ce taux est au moins de 13 %, et du fait d’un défaut dans la législation des États-Unis, il est sans doute supérieur. Et il existe maintenant une fiscalité dans les pays sources, qui fait l’objet d’un crédit d’impôt aux États-Unis. Le taux est donc au moins de 13 % ou 14 %, et sans doute supérieur. À combien s’élève-t-il précisément ? L’OCDE ne le sait pas aujourd’hui.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 ## DISCUSSION GÉNÉRALE
 
@@ -2319,7 +2246,6 @@ Cette taxe vise les services numériques dans lesquels la participation des util
 Sont exclus du champ de la TSN les services de fourniture de contenu audiovisuel directement par l’entreprise, les services de paiement et de communication, les services financiers réglementés, les services de publicité non ciblée et le commerce en ligne. Ces exclusions, qui figurent également dans la proposition de directive européenne, se justifient par l’économie générale de la TSN dans la mesure où, en l’espèce, le « travail gratuit » des utilisateurs n’occupe pas une place centrale dans la création de valeur. Sont également exclus les services facilitant la vente de produits soumis à accises comme l’alcool et le tabac, par conformité à une directive de 2008.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 Les entreprises redevables de la TSN seront celles dont l’emprise numérique mondiale et française est assez importante pour que les effets de réseau propres aux services taxables jouent à plein. De ce fait, le lieu d’établissement de l’entreprise est parfaitement indifférent. Les deux seuils d’assujettissement cumulatif à dépasser portent sur l’année N–1 et sont appréciés à l’échelle du groupe : le premier est fixé à 750 millions d’euros de recettes tirées des services taxables dans le monde, et le second à 25 millions d’euros de recettes tirées des services taxables en France. Quelque trente groupes multinationaux redevables ont été identifiés, dont certains ont des filiales en France : dix-sept sont établis aux États-Unis, onze en Europe et deux en Asie.
 
@@ -2332,7 +2258,6 @@ Autre aspect très important : le contrôle. Les redevables seront tenus de cons
 Le taux de la TSN est fixé à 3 %, ce qui correspond au taux prévu dans la directive européenne, à celui de la TSN italienne et au projet espagnol rendu caduc par le rejet du budget. Il résulte de l’analyse économique que la Commission a faite du champ d’application de la TSN. Précisons en effet que cette taxe n’est pas une mesure de rendement : elle vise à adapter les règles fiscales à la modernisation de l’économie, à servir d’accélérateur des négociations internationales en cours – raison pour laquelle elle est provisoire – et à renforcer la justice fiscale vis-à-vis d’entreprises qui ne paient pas toujours leur juste part d’impôt sur les sociétés. Le rendement de la TSN devrait atteindre 400 millions d’euros en 2019 et 650 millions en 2022.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 Passons au second volet du texte : la modification de la trajectoire de baisse de l’impôt sur les sociétés. La loi de finances pour 2018 avait renforcé la trajectoire de baisse de son taux normal fixée en loi de finances pour 2017. Cette modification de trajectoire participe naturellement au financement des mesures en faveur du pouvoir d’achat prises en décembre 2018 pour un montant total de 10,8 milliards d’euros.
 
@@ -2349,7 +2274,6 @@ La France n’est pas seule à franchir cette étape. D’autres États europée
 Pourquoi cette taxe nous semble-t-elle indispensable ? Il s’agit tout d’abord d’une question de justice pour nos entreprises, comme l’a rappelé le Rapporteur général. L’évaluation de la Commission européenne est sans appel : en moyenne, les grandes entreprises du numérique paient 14 points d’impôt de moins que les autres entreprises – TPE, PME ou ETI – en Europe. Nul ne saurait accepter cet état de fait.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 C’est également une question de justice pour nos concitoyens. En effet, la valeur créée par ces entreprises du numérique repose sur la commercialisation de données dont nous sommes tous ici les pourvoyeurs : ce sont les données des consommateurs qui font les profits de ces entreprises, et ce sont ces profits qui, aujourd’hui, échappent largement à la taxation.
 
@@ -2368,7 +2292,6 @@ On nous dit qu’une taxe nationale ne sert à rien : mieux vaudrait attendre le
 Sans la mobilisation de la France depuis deux ans, la taxation du numérique à l’échelle internationale serait au point mort. Aujourd’hui, je le répète, vingt-trois États sur vingt-sept soutiennent ce projet de taxe au niveau européen : lorsque nous l’avions proposé pour la première fois, en 2017, nous étions seuls… Nous avons également fait bouger les lignes au niveau international : depuis que la France a annoncé qu’elle créerait cette taxe, les travaux conduits à l’OCDE se sont subitement éclaircis au point qu’il semblerait qu’un accord y soit possible à brève échéance. Je n’ai aucun doute sur le fait que le jour où la France retirera sa taxation nationale des géants du numérique, ces travaux ralentiront exactement au même rythme ! En clair, cette taxation est un moyen pour qu’avec d’autres partenaires européens, nous produisions un effet de levier sur les travaux de l’OCDE afin d’obtenir au plus vite, en 2020, une taxation du numérique à l’échelle internationale. Je suis prêt à y travailler, notamment avec nos partenaires américains – j’ai eu l’occasion d’aborder la question à plusieurs reprises avec le secrétaire au Trésor des États-Unis, à qui j’ai indiqué que le jour où un accord sur la taxation internationale du numérique serait trouvé à l’OCDE, la France retirerait naturellement sa taxe nationale.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Je conclurai en vous faisant part de deux convictions simples. Premièrement, lorsque la France montre sa volonté, les choses bougent. Le rôle de la France n’est pas d’être suiveur et derrière, mais leader et devant. Sur la taxation du numérique et la fiscalité internationale du XXIe siècle, il est indispensable que la France prenne les devants, ouvre la voie et rassemble le plus grand nombre de partenaires.
 
@@ -2381,7 +2304,6 @@ L’article 1er du projet de loi nous permet de franchir une étape décisive en
 Cette insuffisante contribution à l’impôt présente d’importantes difficultés en termes budgétaires, économiques et d’équité fiscale. Elle se solde par un manque à gagner conséquent qui fragilise le consentement à l’impôt et le pacte social dans son ensemble. Les grandes entreprises du numérique profitent pleinement des services publics français : elles emploient des ingénieurs formés dans nos universités et nos grandes écoles, mobilisent nos réseaux routiers et nos réseaux de télécommunications. Leur trop faible contribution à l’impôt conduit à reporter mécaniquement le manque à gagner sur les autres catégories de redevables, dont les travailleurs et les plus petites entreprises. Comment ne pas comprendre le sentiment d’injustice que ressentent les Français, les PME et les TPE lorsqu’un petit commerçant est susceptible de s’acquitter d’un montant d’imposition supérieur à celui d’un géant du numérique ?
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 Sur le plan strictement économique, la trop faible taxation des géants du numérique conforte leur position monopolistique sur les marchés et accentue les risques de concurrence déloyale. Ces positions monopolistiques rendent de nombreux petits commerces captifs de certains « GAFA » (Google, Amazon, Facebook, Apple), ce qui pèse considérablement sur leurs conditions de développement ; j’y suis particulièrement sensible. Pensons à l’hôtellerie ou au transport individuel de personnes, dont l’activité a été bouleversée par l’arrivée de nouveaux acteurs proportionnellement moins imposés. Pensons également aux pépites françaises et européennes du numérique : comment leur offrir un environnement favorable dès lors qu’elles doivent s’acquitter d’impôts bien plus élevés que des entreprises déjà leaders sur leur marché ?
 
@@ -2394,7 +2316,6 @@ En termes d’incidences économiques, la taxe doit permettre d’atténuer les 
 Je conclurai par quelques mots sur l’article 2 du projet de loi. L’infléchissement de la trajectoire de l’impôt sur les sociétés est une mesure que nous n’avions pas prévue et qui vise à répondre à une situation elle-même imprévisible. L’article 2 est donc nécessaire en ce qu’il permettra de financer les mesures d’urgence économiques et sociales que nous avons adoptées en décembre en faveur du pouvoir d’achat des ménages. La baisse de l’impôt sur les sociétés demeure une priorité de la législature. Les entreprises françaises pâtissent encore trop des charges administratives et fiscales. En ce qui concerne la trajectoire de l’impôt sur les sociétés, nous conservons le cap – j’y tiens – de 25 % en 2022, mais il est juste que les très grandes entreprises soient mises à contribution de façon conjoncturelle afin que le législateur réponde, sans mettre en danger l’équilibre des comptes publics, aux fortes attentes des citoyens en matière de pouvoir d’achat.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 M. Denis Masséglia, rapporteur pour avis de la commission des affaires étrangères. Permettez-moi de revenir sur les enjeux internationaux qui entourent l’imposition des grandes entreprises du numérique. Seule une action menée à l’échelle internationale pourra venir à bout des stratégies par lesquelles certains acteurs utilisent les différences entre les législations fiscales pour alléger leur charge d’imposition. En mars 2018, la Commission a proposé deux directives qui ont suscité de fortes attentes et esquissaient une œuvre fiscale ambitieuse ; plus largement, elles permettaient à l’Europe d’affirmer sur la scène internationale son identité empreinte de justice fiscale. Afin de se donner toutes les chances de succès, l’approche retenue était progressive : la Commission proposait, pour le long terme, de consacrer la notion d’établissement stable virtuel et, à court terme, d’imposer une taxe sur certains services numériques. Sans être parfaite, cette taxe européenne avait le mérite de garantir une meilleure contribution des géants du numérique aux charges publiques. On peut donc regretter l’opposition de quatre pays européens à ce projet, dans un domaine où l’unanimité est la règle.
 
@@ -2407,7 +2328,6 @@ Par ce projet de loi, le Gouvernement a fait le choix de prendre les devants san
 M. le président Éric Woerth. Nous avions évoqué dès octobre 2017, autrement dit il y a déjà un certain temps, cette question de la fiscalité des services numériques. Vous nous aviez alors répondu, monsieur le ministre, que c’était beaucoup trop tôt, qu’il fallait tenter d’obtenir un accord européen et que vous aviez bon espoir d’y parvenir. Qu’est-ce qui n’a par marché ? Quelles sont les vraies raisons derrière les décisions d’un certain nombre d’États membres, qui ont conduit à ne pas arriver à l’unanimité sur ce sujet ?
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Je pense qu’il est bon que la France montre l’exemple. Sur un certain nombre de sujets, il ne faut pas hésiter à le faire. C’est ce que nous avions dit à l’époque et nous n’avons pas changé d’avis.
 
@@ -2426,7 +2346,6 @@ Mme Émilie Cariou. Au nom de La République en Marche, je voudrais dire notre s
 Je commencerai par l’article 2. J’appelle à faire preuve de clarté : conserver temporairement le taux facial de la fiscalité des bénéfices des grandes entreprises en 2019, ce n’est pas tout renier : nous maintenons la diminution des différents taux d’IS, mais dans le cadre d’une trajectoire réaménagée dans le temps. Nous ne remettons pas en cause le « signal taux » à terme. Compte tenu des choix budgétaires, que nous assumons, nous allons ainsi financer sérieusement les mesures adoptées en décembre dernier pour le pouvoir d’achat des ménages. Par le maintien du taux pour les plus grandes entreprises, nous en appelons à la solidarité des groupes payant l’IS dans notre pays en 2019. Nous connaissons leurs éventuelles difficultés, mais aussi leurs ressources en France et, pour certains d’entre eux, dans d’autres pays où les prélèvements sont plus cléments.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 C’est parce qu’il s’agit de se doter d’un outil spécifique contre l’évitement fiscal que nous apportons notre soutien à notre ministre de l’économie, qui a pris ses responsabilités avec cette taxe sur les services numériques. Pourquoi faut-il soutenir l’article 1er de ce projet de loi ? Faire payer une taxe de compensation aux plus grandes sociétés du numérique dans des marchés à effet de réseau, c’est s’attaquer aux fameux marchés bifaces qui ont été étudiés par notre prix Nobel d’économie Jean Tirole. La TSN que nous allons établir est dans les tuyaux depuis plus de deux ans. Comme le Rapporteur général l’a souligné, cette TSN s’apparente très fortement à celle défendue par la Commission européenne et par notre commissaire Pierre Moscovici il y a quelques mois, largement à l’initiative de la France – et de son ministre de l’économie.
 
@@ -2439,7 +2358,6 @@ Nous reconfigurons collectivement les différents morceaux du puzzle pour empêc
 Je tiens à rassurer M. Masséglia et le président de notre commission sur ce sujet – et plus globalement sur la question de l’imposition de la valeur là où elle est créée. L’argument selon lequel cette taxation pourrait faire perdre de la valeur et des impositions à la France n’est pas étayé, même s’il est relayé depuis longtemps par l’Association française des entreprises privées. À y regarder de plus près, on voit que cela risque surtout d’affaiblir certains voisins dont la législation est nettement plus favorable que la nôtre en matière de taxation des éléments incorporels.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 Au-delà des négociations relatives à l’établissement stable, la création d’une assiette consolidée pour l’IS reste un objectif à atteindre au plan européen. Nul doute, d’ailleurs, que cela fera partie du débat lors de la prochaine campagne électorale.
 
@@ -2460,7 +2378,6 @@ Vous avez déclaré qu’il n’y aurait pas d’impact sur les consommateurs ni
 J’en viens aux moyens que la France compte engager pour contrôler les éléments du périmètre concerné au niveau mondial. Avez-vous déjà pris des dispositions en la matière ?
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 Enfin, vous avez dit que la taxe serait déductible de la base de l’IS. Heureusement, car c’est le droit commun. Ce qui aurait été bien pour les entreprises françaises, car certaines sont concernées, c’est que cette taxe puisse venir en déduction de l’IS. Certes, elle sera déductible de l’IS à hauteur d’un tiers, mais elle coûtera bel et bien au final 2 % du chiffre d’affaires en net après impôt, viendra s’ajouter aux 33 1/3 % de l’impôt sur les bénéfices. Or ces 2 % du chiffre d’affaires peuvent représenter beaucoup par rapport aux bénéfices : ce sera un vrai surcoût pour les entreprises françaises. Pourquoi n’avez-vous pas choisi d’imputer cette taxe sur l’impôt sur les sociétés, comme vous-même en aviez, à un certain moment, évoqué l’idée ?
 
@@ -2475,7 +2392,6 @@ Il faut également souligner que la nouvelle taxe sera sélective : elle ne frap
 Le groupe du MoDem votera donc en faveur d’une mise en œuvre aussi rapide que possible de ce dispositif. Nous vous proposerons aussi deux amendements. Le premier, déjà évoqué, vise à ce que la représentation nationale soit informée sur le rythme des travaux de l’OCDE et sur le moment auquel la solution internationale qui pourrait être trouvée viendra prendre la place de la taxe sur le chiffre d’affaires. Le second tend à instaurer un taux plancher d’impôt sur les sociétés, ce qui rejoint une des propositions faites par le ministre.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 Mme Lise Magnier. Le ministre et le Rapporteur général ont d’abord présenté le contexte global en indiquant que certains pays se sont engagés dans cette démarche de taxation des services numériques. Mais il est peut-être important de rappeler aussi que d’autres pays ont reculé, notamment le Portugal, la Belgique et l’Australie. Il faut également revenir sur le cas du Royaume-Uni, qui a choisi d’appliquer une telle taxe, mais seulement à partir de 2021 et en cas d’échec des négociations au niveau de l’OCDE. Peut-être pourrions-nous adopter, nous aussi, la même position : la France pourrait s’engager dans l’instauration d’une taxe, mais uniquement si les négociations échouent dans le cadre de l’OCDE. On sait, en effet, qu’il est toujours préférable que ce genre de dispositions soit discuté et accepté au niveau mondial.
 
@@ -2496,7 +2412,6 @@ Mme Sabine Rubin. En guise d’introduction, j’aimerais revenir rapidement sur
 Vous avez d’abord tenté, monsieur le ministre, une négociation au plan européen. Il fallait un vote unanime des États membres pour changer la donne en matière fiscale. Le problème est que certains pays, vous le savez bien, font du dumping fiscal, notamment pour attirer les GAFA chez eux. Il était donc naïf de croire qu’une belle coopération européenne pourrait fonctionner sur ce sujet. Quand il s’agit de renflouer les banques, il n’y a pas de problème, mais dès lors qu’il s’agit de permettre à un État de récupérer l’argent qui lui est dû par ces entreprises et plus généralement par les multinationales, c’est autre chose… Nous avons ainsi perdu du temps. Cet aveu d’échec face au carcan européen est, pour nous, le constat du succès de notre stratégie, à La France insoumise : il faut dépasser les traités européens pour protéger l’intérêt général et, pourquoi pas, avancer au sein d’autres organisations internationales – même si l’OCDE ne nous paraît pas la meilleure en la matière.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 Sur le fond, taxer davantage les grandes multinationales, en particulier les GAFA, est un souhait louable et partagé sur tous les bancs de cette commission et, je le suppose, de notre Assemblée. La justice fiscale ne consiste pas à se résigner à voir nos PME être imposées à hauteur de 23 %, quand les GAFA, armés de leurs bataillons de fiscalistes, ne paient que 9 %, à croire une étude de Bercy. La justice fiscale en revanche commande de refuser qu’un géant tel que Google puisse ne déclarer au fisc français que 14 millions d’euros au titre de ses bénéfices, alors que cette entreprise engrange près de 94 milliards d’euros dans le monde – on a des éléments sur le bénéfice ainsi réalisé.
 
@@ -2513,7 +2428,6 @@ Par ailleurs, le gel ne durera qu’un an. Vous annoncez que cette mesure a pour
 Mme Valérie Rabault. Sous la précédente législature, nous avions soutenu les quinze recommandations de l’OCDE visant à se mettre d’accord sur une base taxable, notamment pour les grandes entreprises, en vue d’éviter les tentatives de diminution factice de l’IS. Cette démarche mérite d’être poursuivie et soutenue.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 La taxe que vous proposez ressemble un peu à celle que nous avions adoptée, à douze voix contre onze – et grâce à l’appui de membres de cette commission qui avaient vraiment défendu cette mesure. La « taxe YouTube » ne suivait pas tout à fait le même canal, puisqu’elle portait sur la publicité, mais elle reposait sur la même logique : lorsqu’on n’arrive pas à capter le résultat net, en tant que base taxable, il faut utiliser d’autres vecteurs, comme le chiffre d’affaires ou les montants de publicité – ce que nous avons fait avec la « taxe YouTube ». C’est moins satisfaisant et moins propre, si je puis dire, qu’une taxation reposant sur le bénéfice, mais il est indispensable d’engager une première étape.
 
@@ -2534,7 +2448,6 @@ Nous vous proposerons, de notre côté, le prélèvement à la source des béné
 Cela étant, monsieur le ministre, combien les entreprises du numérique paieront-elles exactement avec votre proposition ? Vous dites, à juste titre, que les entreprises du numérique ne paient que 9 % d’impôts contre 23 % pour les PME françaises : grimperont-elles demain jusqu’à 10, 11, 12 % ? Peut-on avoir des précisions sur le sujet ? Combien paiera Amazon, par exemple, qui acquitte aujourd’hui 8 millions d’euros d’impôt sur les bénéfices, assez peu en France, et moins que le footballeur N’Golo Kanté au Royaume-Uni ?
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 Enfin, l’article 2 du projet de loi concerne la baisse de l’impôt sur les bénéfices, que vous suspendez. Je vous ai déjà entendu, monsieur le ministre, dénoncer le nivellement fiscal par le bas et ce qu’il pouvait coûter en crèches, en hôpitaux ou en écoles. Permettez-moi quand même de vous rappeler que la trajectoire de diminution de l’IS que vous envisagez jusqu’en 2023 va coûter 11,2 milliards d’euros au budget de l’État ! Combien de crèches, d’hôpitaux ou d’écoles pourrions-nous construire avec cette somme, dont bénéficieront principalement les grosses entreprises ? Bref, vous proposez de geler la baisse ; nous, nous proposons de l’annuler purement et simplement, pour plus de justice fiscale.
 
@@ -2553,7 +2466,6 @@ En toute hypothèse, notre groupe fera des propositions en faveur d’une politi
 M. le ministre. Je voulais d’abord remercier les deux rapporteurs pour avis, Benoit Potterie et Denis Masséglia, pour leur soutien et leur analyse précise et documentée du projet de loi. Je voudrais également remercier Émilie Cariou pour son expertise : la convergence fiscale est, à mes yeux également, un enjeu essentiel de l’Union européenne. Nous avons d’ailleurs déjà avancé avec nos partenaires allemands sur la convergence de l’assiette de l’IS, actée dans les accords de Meseberg conclus entre le Président de la République et la Chancelière, il y a quelques mois.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 Monsieur le président Woerth, vous m’avez posé quatre questions précises. En premier lieu, les quatre États qui se sont opposés à l’adoption de la directive sont l’Irlande, le Danemark, la Suède et la Finlande. Je me suis rendu en Irlande, au Danemark et en Suède, et j’ai envoyé mes équipes en Finlande, pour essayer de convaincre nos partenaires européens. Sans surprise, aucun accord n’a été possible avec ces quatre États ; mais je rappelle qu’il y a dix-huit mois, nous étions les seuls à porter ce projet de taxe numérique et que nous sommes désormais vingt-trois.
 
@@ -2568,7 +2480,6 @@ Cette évasion fiscale n’est pas acceptable, cette sous-taxation n’est pas a
 Vous m’avez, en troisième lieu, interrogé sur la double imposition. Je vous ferai d’abord observer qu’il n’est pas illégitime qu’une entreprise soit assujettie à plusieurs taxes : c’est déjà le cas actuellement, avec la taxation des bénéfices, la cotisation sur la valeur ajoutée des entreprises, la taxe intérieure de consommation sur les produits énergétiques, qui s’ajoutent les unes aux autres. Cela ne s’assimile pas cependant à une double imposition au sens juridique du terme. Qui plus est, la TSN sera déductible de l’assiette de l’IS puisqu’elle pourra, selon le droit commun, passer en charges.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 Concernant enfin mon silence sur l’IS, rassurez-vous : il ne s’agit pas d’un acte manqué. Il s’agit simplement d’adopter pour 2019 un taux d’IS différent de celui prévu, dans la mesure où, cette année, le CICE bascule en allégement de charges pérenne. Nous demandons donc un effort aux seules entreprises réalisant plus de 250 millions d’euros de chiffre d’affaires. En revanche, toutes les entreprises, quel que soit le niveau de leur chiffre d’affaires, seront taxées à 25 % au titre de l’IS en 2022. Il ne serait pas opportun de décaler l’application de cette mesure au-delà de 2022, même pour les grandes entreprises, car cela remettrait en cause l’attractivité de la France et la stabilité des décisions fiscales qui ont été prises par le Gouvernement.
 
@@ -2585,7 +2496,6 @@ S’agissant des données sur la localisation géographique des utilisateurs, je
 Madame Rubin, au sujet de l’établissement stable, les choses ne sont pas aussi simples que vous les présentez. Des discussions entre experts, responsables politiques et responsables des services fiscaux sont en cours depuis des années à l’OCDE, sans avoir abouti à un accord, parce que la définition et la mise en œuvre de cette notion sont extrêmement complexes. S’il existait une base simple, claire, qui fasse consensus au sein de l’OCDE, nous l’aurions tous adoptée, mais ce n’est malheureusement pas le cas aujourd’hui.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 Valérie Rabault, je vous remercie de votre soutien et je vous confirme que ce projet de loi n’est qu’une étape dans l’évolution de la fiscalité au niveau européen et au niveau international.
 
@@ -2604,7 +2514,6 @@ Si nous n’avions pas mis le sujet sur la table, je suis persuadée que les né
 Je voudrais, cela étant, insister sur le fait que l’évasion fiscale et l’adaptation de notre fiscalité à l’économie numérique sont deux sujets connexes mais qu’il ne faut pas confondre. Mme Rabault a évoqué tout à l’heure le projet BEPS, projet de l’OCDE qui entend lutter contre l’érosion de la base fiscale et les transferts de bénéfices. La seule action qui concerne l’adaptation de notre fiscalité à l’économie numérique est l’action n° 1 ; toutes les autres concernent les règles anti-abus. Il est essentiel que les Français comprennent bien qu’il s’agit de deux problématiques complémentaires mais distinctes, qui n’appellent pas le même traitement.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 Enfin, nous ne pourrons faire l’économie d’une réflexion globale sur le droit de la concurrence : à l’heure du numérique, les effets monopolistiques et les effets de réseau sont en effet amplifiés et créent des phénomènes d’éviction très importants ; tout cela nécessite que nous adaptions nos règles. Il en va de même pour l’innovation, domaine dans lequel, à travers le projet de loi relatif à la croissance et la transformation des entreprises (« PACTE ») et la mise en place d’un fonds pour l’innovation, nous faisons en sorte de créer un environnement propice au développement de nos entreprises du numérique.
 
@@ -2623,7 +2532,6 @@ Enfin, après l’article 1er, ce projet de loi comporte surtout un article 2, q
 Mme Frédérique Dumas. Monsieur le ministre, vous avez vous-même identifié les trois questions qu’il convenait de se poser, à savoir : où et comment taxer la valeur ? que faire face au dumping fiscal ? comment lutter contre l’évasion fiscale ? À ces trois questions, votre projet de loi ne répond absolument pas. Vous avez beau vous être fixé comme objectifs de corriger l’injustice fiscale et de réduire les distorsions de concurrence, ce que vous proposez risque d’aboutir au résultat inverse. Une action européenne conjointe aurait sans doute permis de réduire ces distorsions mais, dès lors que la taxe ne s’appliquera qu’en France, cela va naturellement handicaper nos entreprises, à moins qu’elles se situent dans la zone de franchise, ce dont on ne peut se réjouir si l’on souhaite leur développement.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 Au-delà, j’ai été particulièrement choquée de vous entendre qualifier les propos de ceux qui émettent des réserves sur votre projet de faux arguments, les accusant de vouloir exciter les peurs de nos concitoyens. Émilie Cariou a parlé, quant à elle, de cynisme et d’arguments non étayés ; vous-même êtes allé jusqu’à faire état de pressions qu’auraient exercées sur nous certains lobbies pour nous faire parler comme nous le faisons. Ce sont là des manières assez ahurissantes de couper court à des arguments de poids, qui démontrent que votre réponse est plus une réponse politique qu’une solution efficace, et qu’elle va malheureusement poser plus de problèmes qu’elle n’en résout.
 
@@ -2638,7 +2546,6 @@ M. Charles de Courson. Quant au taux de 9 %, il provient d’une étude demandé
 Le vrai problème n’est donc pas la sous-imposition des GAFA, car ce taux de 22 % est peu ou prou équivalent au taux moyen applicable aux grands groupes en Europe, mais l’endroit où ces sociétés acquittent l’IS. La question fondamentale est donc de savoir comment on pourrait ramener l’assiette de l’IS en Europe. D’ailleurs, voici ce qu’on lit dans l’exposé des motifs du projet de directive, projet qui n’a hélas pas été adopté : « La Commission a reconnu que l’approche idéale consisterait à trouver des solutions multilatérales et internationales pour taxer l’économie numérique, étant donné l’envergure mondiale de ce défi. » La Commission met aussi en garde contre une approche nationale : « Ces mesures non coordonnées prises de manière isolée par les États membres menacent de fragmenter davantage le marché unique et de fausser la concurrence, ce qui entraverait la mise au point de nouvelles solutions numériques et la compétitivité de l’Union dans son ensemble. »
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 Monsieur le ministre, j’aurai quatre questions à vous poser.
 
@@ -2663,7 +2570,6 @@ Mme Émilie Cariou. Elle en a convaincu vingt-trois sur vingt-sept !
 M. Fabrice Brun. En effet. Le Royaume-Uni ? Je pense qu’il a d’autres chats à fouetter ! L’Espagne, l’Italie, l’Autriche étaient convaincues. Que manque-t-il encore ?
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 Quelles initiatives nouvelles allez-vous prendre, monsieur le ministre, pour faire front commun avec ces États et amorcer une véritable dynamique européenne sur ce dossier ?
 
@@ -2686,7 +2592,6 @@ Cependant, de nombreuses études, vous l’avez dit, ont été menées. Ainsi, u
 Premièrement, il semble que les entreprises redevables de la taxe ne manqueraient pas d’en répercuter le surcoût sur les entreprises opérant sur les places de marché ou achetant de la publicité numérique. En fin de compte, ce seraient les consommateurs qui seraient, pour la plus grande part, les payeurs et non les entreprises qui pratiqueraient l’optimisation fiscale.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 Deuxièmement, l’incertitude sur la valeur de l’assiette elle-même pourrait engendrer, entre les contribuables et l’administration, des interprétations divergentes de la loi. Si l’on étudie précisément le mécanisme des plateformes de publicité ou des places de marché numérique, le dispositif actuel semble présenter des risques non négligeables de double imposition – à l’intérieur même du processus s’entend – et par le fait de contentieux.
 
@@ -2703,7 +2608,6 @@ Damien Abad, vous avez raison : ce n’est pas une « taxe GAFA », mais bien un
 Il n’y a pas d’accord européen, c’est vrai, et je le regrette. Quatre États ont bloqué, pour des raisons de procédure et du fait de la règle de l’unanimité, l’adoption de la directive sur laquelle vingt-trois États s’étaient engagés totalement, notamment notre partenaire allemand, ou encore nos voisins espagnol et italien. Nous devons en tirer toutes les conséquences sur le fonctionnement de la fiscalité en Europe. Si l’on veut vraiment une intégration fiscale plus forte, et je crois que c’est indispensable pour consolider la puissance économique européenne, il faut passer de la règle de l’unanimité à celle de la majorité qualifiée.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 En revanche, nous ne sommes pas seuls : l’Autriche et le Royaume-Uni adoptent cette taxe, quoique selon des modalités différentes. Mais nous nous sommes mis d’accord pour aller nous battre ensemble à l’OCDE pour une solution internationale. En revanche, la sunset clause, ou clause d’extinction, ne me paraît pas un bon choix : cela reviendrait à nous lier pieds et poings et à nous mettre dans les mains des négociateurs qui joueront la temporisation et l’attentisme. Avec cette taxe nationale, nous avons au contraire un levier, et nous la retirerons sitôt qu’il y aura un accord international. Je préfère mettre la force du côté de la France, plutôt que la faiblesse. Car mon rôle de ministre de l’économie et des finances est de mettre la France en position de force dans la négociation à l’OCDE, non en position de faiblesse. Si vous adoptez cette taxation du numérique, nous serons en position de force à l’OCDE. Notre discours est clair : nous avons une proposition. Si vous avez mieux au niveau international, puisque vous ne voulez pas de taxe nationale, trouvez cette solution internationale et nous retirerons notre solution nationale.
 
@@ -2718,7 +2622,6 @@ Charles de Courson, je ne crois pas que nous soyons en désaccord. Mais il y a s
 Le premier est de savoir où l’on paye l’IS. Sur ce point, nous avons, de toute évidence, un problème majeur, qui n’est pas réglé dans le cadre de cette taxation du numérique – je veux parler de ce phénomène considérable d’évasion fiscale.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 Vos données ont une valeur, jusqu’au type de cravate que vous affectionnez. J’ai remarqué que vous aimiez bien les costumes plutôt bleus : du coup, Charles de Courson va recevoir beaucoup de publicités ciblées vantant des costumes bleus, des chemises bleues, des cravates bleues ou grises. Et dès lors que vous allez acheter un costume, vos données auront servi à créer une valeur qui mériterait de produire un impôt au bénéfice du Trésor public français. Or il se trouve que les recettes qui résultent de cette publicité ciblée vont ensuite être taxées dans un autre pays européen ou bien rapatriées aux États-Unis, et échappent totalement au Trésor public français.
 
@@ -2733,7 +2636,6 @@ La TSN va-t-elle pénaliser les exportations françaises ? Je vous réponds avec
 S’agissant du risque juridique, il n’y en a pas, sur le fondement du droit européen, puisque c’est une proposition que nous avons reprise. J’ai eu à cœur de calquer la proposition française sur la proposition de la Commission européenne, même si le seuil de déclenchement n’est pas exactement le même : le seuil de 50 millions d’euros était un seuil européen, il n’est pas illégitime que le seuil national soit plus faible. Voilà pourquoi nous avons retenu 25 millions d’euros.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 Enfin, j’en viens aux conventions fiscales. À partir du moment où la TSN n’entre pas dans le champ de l’IS, puisque c’est une taxe sur le chiffre d’affaires, cela ne porte pas atteinte aux conventions fiscales que nous avons signées avec les États-Unis.
 
@@ -2760,7 +2662,6 @@ M. le président Éric Woerth. Monsieur le ministre, quand on décale une baisse
 M. le Rapporteur général. Le ministre a déjà répondu à toutes les questions. Je m’aperçois qu’il est beaucoup plus confortable d’être rapporteur d’un projet de loi ordinaire, puisque le ministre est présent en commission pour apporter les réponses, que Rapporteur général du projet de loi de finances, et constamment sollicité !
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 Plusieurs d’entre vous ont fait état d’études récentes. Je ne parle pas de l’étude Deloitte, mais des autres, d’ailleurs souvent commandées par l’ASIC qui représente les grands du numérique, et qui sont opportunément tombées il y a très peu de temps… Nous avons reçu ici même l’ASIC en audition ; elle nous a tenu les mêmes propos que le sous-secrétaire d’État adjoint au Trésor américain que nous avions rencontré avec le président Woerth, Amélie de Montchalin et Véronique Louwagie, et qui nous avaient conduits, le président Woerth et moi-même, à publier un communiqué commun rappelant quelles étaient les marges de manœuvre, les latitudes et l’indépendance dont pouvait se prévaloir tout pays vis-à-vis d’un autre, fût-il un très grand pays ami.
 
@@ -2775,7 +2676,6 @@ Enfin, j’ai du mal à comprendre et à croire que les multinationales américa
 Je tenais à apporter ces précisions au moment où circulent un certain nombre d’études arrivées très opportunément.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 ## EXAMEN DES ARTICLES
 
@@ -2810,7 +2710,6 @@ La TSN sera déductible de l’IS dans les conditions de droit commun.
 Elle a vocation à n’être que provisoire, dans l’attente de l’aboutissement des négociations internationales en cours en vue d’une solution concertée sur la modernisation des règles d’imposition des bénéfices des entreprises.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 ## Dernières modifications intervenues
 
@@ -2847,7 +2746,6 @@ En plus de huit amendements rédactionnels ou de précision du Rapporteur géné
 Deux modèles régissent l’imposition des bénéfices des entreprises : la mondialité, permettant d’imposer l’ensemble des bénéfices des entreprises résidentes, et la territorialité, conduisant à imposer les bénéfices réalisés sur le territoire national indépendamment de la résidence des entreprises.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 - Pour l’impôt sur les sociétés (IS), la France retient le principe de territorialité, consacré au premier alinéa du I de l’article 209 du CGI aux termes duquel « les bénéfices passibles de l’impôt sur les sociétés sont déterminés (…) en tenant compte uniquement des bénéfices réalisés dans les entreprises exploitées en France (…) ».
 
@@ -2872,7 +2770,6 @@ La notion d’exploitation au sens du I de l’article 209, à défaut de défin
 République française – Assemblée nationale, n° 38 AN (Q), 22 septembre 1980, pages 4019-4020). (2) Ibid.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 ## L’application du principe de territorialité : une exception française à nuancer
 
@@ -2901,7 +2798,6 @@ Plus généralement, les conventions fiscales peuvent neutraliser l’applicatio
 Les conventions relatives aux doubles impositions (CDI) régissent les modalités de répartition du droit d’imposer entre les juridictions parties. En matière d’imposition des bénéfices des entreprises, la notion cardinale est celle de l’établissement stable, défini par l’OCDE comme une « installation fixe d’affaires
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 # par l’intermédiaire de laquelle une entreprise exerce tout ou partie de son activité » (1).
 
@@ -2920,7 +2816,6 @@ L’article 12 de la Convention multilatérale permet de dépasser le strict for
 (1) OCDE, Modèle de Convention fiscale concernant le revenu et la fortune (2017), commentaires de l’article 5, point 5, page 127. (2) Pour « base erosion and profit shifting », soit « érosion de la base imposable et transfert de bénéfices ».
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 Si cette évolution ne concernera pas en l’état la convention franco-irlandaise, l’Irlande ayant formulé une réserve sur cet article 12, ce dernier n’en constitue pas moins une avancée significative et la position de l’Irlande pourrait évoluer, y compris dans un cadre bilatéral – comme ce fut le cas pour le Luxembourg.
 
@@ -2945,7 +2840,6 @@ BEPS, Les défis fiscaux soulevés par la numérisation de l’économie – Rap
 relative à la rémunération au titre du prêt en bibliothèque et renforçant la protection sociale des auteurs. Le déplacement à l’article 1609 sexdecies B fut réalisé par l’article 1er du décret n° 2009-389 du 7 avril 2009 portant incorporation au code général des impôts de divers textes modifiant et complétant certaines dispositions de ce code.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 - aux services de vidéo à la demande par la loi du 9 juillet 2004 relative aux communications électroniques et aux services de communication audiovisuelle (1) ;
 
@@ -2972,7 +2866,6 @@ Un abattement de 66 % est prévu sur les sommes incluses dans le troisième vole
 (1) Loi n° 2004-669 du 9 juillet 2004 relative aux communications électroniques et aux services de communication audiovisuelle, article 113. (2) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016, article 56. (3) L’assiette a été corrigée par la deuxième loi de finances rectificative pour 2017 afin que seules les sommes versées par les annonceurs aux redevables soient taxées, à l’exclusion des sommes versés aux régisseurs publicitaires, que ne percevaient pas les redevables (loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017, article 36).
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 PRÉLÈVEMENTS D’ÉTATS MEMBRES SUR L’ACCÈS À DES CONTENUS NUMÉRIQUES
 
@@ -3006,7 +2899,6 @@ Il est renvoyé à l’exposé général pour une présentation détaillée des 
 - le paquet sur la fiscalité numérique présenté le 21 mars 2018 et reposant sur deux propositions de directive, l’une portant sur la présence numérique (1) Cf. supra exposé général, I, C.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 # significative, l’autre, présentée comme une solution provisoire, prévoyant la mise en place d’une taxe égalisatrice temporaire sur les revenus tirés de certains services numériques.
 
@@ -3031,7 +2923,6 @@ Concrètement, la TSN prévue par la proposition de directive s’appliquerait a
 - La deuxième catégorie de services couvre les services d’intermédiation, c’est-à-dire les interfaces multifaces permettant aux utilisateurs de trouver d’autres utilisateurs et d’interagir entre eux et les interfaces multifaces (1) Commission européenne, 21 mars 2018, Proposition de directive du Conseil concernant le système commun de taxe sur les services numériques applicable aux produits tirés de la fourniture de certains services numériques, COM(2018) 148 final, 2018/0073 (CNS). (2) Proposition de directive sur la TSN, exposé des motifs, point 5, page 7.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 # facilitant une fourniture sous-jacente de biens ou de services directement entre les utilisateurs.
 
@@ -3054,7 +2945,6 @@ L’exclusion du e-commerce est cohérente : dans ce secteur, ce ne sont pas les
 (1) La liste et la définition des services et prestataires exclus du champ de la TSN européenne sont indiquées par renvoi à l’article 4 et à la section A de l’annexe I de la directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers et modifiant la directive 2002/92/CE et la directive 2011/61/UE.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 # service organisé de négociation. Cette exclusion s’inscrit dans l’économie générale de la TSN, qui est de porter sur des services dans lesquels la participation des utilisateurs est essentielle.
 
@@ -3081,7 +2971,6 @@ Si la vente de données apparaît formellement comme une catégorie à part enti
 (1) Proposition de directive précitée, exposé des motifs, page 11. (2) Commission européenne, étude d’impact précitée, page 62.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 # b. Les entreprises assujetties
 
@@ -3112,7 +3001,6 @@ Ces deux seuils sont appréciés au niveau de l’entreprise ou, si elle fait pa
 (1) Ainsi qu’il ressort de l’exposé des motifs de la proposition de directive, pages 11-12, et de l’étude d’impact accompagnant les deux propositions de directives, pages 66-67.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 - pour les services de publicité, c’est l’apparition de la publicité sur l’appareil de l’utilisateur utilisé dans l’État (a du 2) ;
 
@@ -3139,7 +3027,6 @@ La justification de ces clefs de répartition, selon l’exposé des motifs de l
 (1) Proposition de directive précitée, exposé des motifs, pages 12-13.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 # d. Un taux de 3 % dégageant un produit annuel estimé à 5 milliards d’euros
 
@@ -3172,7 +3059,6 @@ Le montant de TSN acquitté par les entreprises redevables devrait être déduct
 commission des finances, sur les propositions de directives du Conseil de l’Union européenne COM(2018) 147 établissant les règles d’imposition des sociétés ayant une présence numérique significative et COM(2018) 148 concernant le système commun de taxe sur les services numériques applicable aux produits tirés de la fourniture de certains services numériques, Sénat, session ordinaire de 2017-2018, n° 471, 15 mai 2018, pages 30-36.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 # réserves – notamment eu égard à d’éventuelles mesures de rétorsions américaines sur l’industrie automobile allemande.
 
@@ -3203,7 +3089,6 @@ Conseil concernant le système commun de taxe sur les services numériques appli
 minimale, 4 décembre 2018.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 # De façon simplifiée, la TSN s’appliquera aux revenus tirés des services numériques :
 
@@ -3238,7 +3123,6 @@ minimale, 4 décembre 2018.
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 ## A. LES SERVICES TAXABLES : LA PLACE DÉTERMINANTE DES UTILISATEURS DANS LA CRÉATION DE VALEUR
 
@@ -3263,7 +3147,6 @@ Comme la proposition de directive européenne, la TSN française cible des servi
 - les services permettant une interaction destinée à la fourniture de biens et services directement entre utilisateurs, c’est-à-dire les places de marché (« marketplaces »), que la transaction sous-jacente porte sur la vente d’un bien (livres, DVD, etc.), la location d’un appartement ou d’une maison ou encore des prestations de service ;
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 # Sont inclus parmi les services d’intermédiation ceux qui permettent à une personne, particulier ou entreprise, de fournir un service à une autre, tels que :
 
@@ -3296,7 +3179,6 @@ Il s’agit d’une reprise des critères pour les taux réduits de TVA posés p
 Une telle approche permettrait à la fois de préserver l’intégrité du champ et de l’assiette de la TSN tout en évitant que cette dernière ne touche des services qui, en toute objectivité, ne devraient pas être taxés.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 Un traitement au cas par cas, à travers des demandes de rescrit auprès de l’administration fiscale, semble être une modalité satisfaisante pour régler les éventuelles difficultés.
 
@@ -3325,7 +3207,6 @@ La publicité sur internet s’est profondément développée pour concurrencer 
 (1) Autorité de la concurrence, Avis portant sur l’exploitation des données dans le secteur de la publicité sur internet, n° 18-A-03, 6 mars 2018, page 16. (2) Ibid. (3) Syndicat des régies internet, 21e observatoire de l’e-pub, 31 janvier 2019.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 ## Les principaux chiffres de la publicité numérique en France en 2018
 
@@ -3366,7 +3247,6 @@ Source : Syndicat des régies internet.
 - Les enchères automatiques en temps réel consistent en l’allocation d’espaces publicitaires disponibles, en temps réels, à des annonceurs en fonction des enchères effectuées : il s’agit du « Real Time Bidding », ou RTB (système d’enchère en temps réel). En moins de 100 millisecondes, grâce à cette (1) Autorité de la concurrence, avis précité, page 18. (2) Syndicat des régies internet, étude précitée.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 # technologie, une publicité ciblée apparaît sur l’interface consultée par un utilisateur.
 
@@ -3389,7 +3269,6 @@ Source : Syndicat des régies internet.
 - les plateformes de gestion de données, elles aussi mieux connues par leur acronyme anglo-saxon DMP (pour « Data Management Platform »), qui fournissent leurs services aux éditeurs et aux annonceurs et qui, par une (1) Id., page 121.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 intégration automatique de données, enrichissent et recoupent ces dernières pour optimiser, aussi bien pour les annonceurs que pour les éditeurs, le service publicitaire (meilleure connaissance des comportements des clients potentiels pour les annonceurs, meilleure connaissance des audiences pour les éditeurs afin d’améliorer la valorisation de leurs espaces auprès des annonceurs en garantissant à ceux-ci l’atteinte de la cible souhaitée) ;
 
@@ -3462,7 +3341,6 @@ concurrence.
 # et des Ad S
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 # b. Les services publicitaires visés : les services fournis aux annonceurs et à leurs mandataires
 
@@ -3721,7 +3599,6 @@ SP et SSP e manière, ux éditeur que ces de
 # s – ainsi q ne relèvent pas de la TSN. Rappelons-le, la TSN cible les services proposés aux annonceurs ou à leurs mandataires.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 Il y a cependant lieu de souligner le fait que la présentation qui précède est simplifiée et isole chaque acteur et service. Si une même entreprise fournit des services à la fois aux éditeurs et aux annonceurs, elle pourra être taxée au titre de ces derniers. À cet égard, si les régies sont en principe hors du champ de la TSN en ce qu’elles sont censées fournir des services aux éditeurs, leurs prestations ciblées seront taxées si elles sont réalisées auprès d’annonceurs.
 
@@ -3740,7 +3617,6 @@ La troisième catégorie de services visée par la proposition de directive, la 
 La vente de données en tant que telle, sans finalité publicitaire, n’apparaît pas économiquement tangible d’après les informations qu’a pu obtenir le Rapporteur général. Ce constat est d’ailleurs corroboré par l’absence de chiffrage du produit tiré de la vente de données dans l’étude d’impact européenne, ainsi qu’il a été vu.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 ## 4. Des hypothèses d’exclusion similaires à celles de la proposition de directive
 
@@ -3763,7 +3639,6 @@ La même architecture se retrouvait d’ailleurs dans la proposition de directiv
 (1) Conseil d’État, Assemblée générale, Avis sur un projet de loi portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés, 28 février 2019, page 5.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 - Il y a au demeurant lieu de noter que les revenus tirés de services de fourniture de contenu numérique tels que la vidéo à la demande peuvent déjà être imposés au titre de la « taxe YouTube » prévue à l’article 1609 sexdecies B du CGI ; c’est notamment le cas des services fournis par Netflix.
 
@@ -3784,7 +3659,6 @@ Or, et comme le relevait l’exposé sommaire de la proposition de directive du 
 Le maintien de l’exemption des services financiers réglementés fournis par des entités financières réglementées est donc pertinent. Il devra cependant faire l’objet de précisions, non seulement pour identifier de façon claire les services exclus, ce qui permettra de justifier pour les motifs précédents leur exclusion, mais aussi pour éviter que l’exemption omette certains services ou certaines entités. En l’état de la rédaction, en effet, les chambres de compensation ou des places comme Euronext se trouveraient dans le champ de la TSN, alors qu’elles relèvent à l’évidence des services financiers dont l’exclusion est souhaitée et souhaitable.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 # c. L’exclusion du commerce électronique
 
@@ -3807,7 +3681,6 @@ Les effets de réseaux, centraux dans les services visés par la TSN, n’ont pa
 - Au demeurant, l’inclusion du e-commerce, indépendamment des éléments précédemment évoqués sur la rupture avec l’économie générale de la taxe qu’elle causerait, serait source d’importants effets de bord indésirables de la part de ceux qui pourraient souhaiter un tel enrichissement. En effet, cela inclurait dans le champ de la TSN toutes les entreprises qui vendent leurs produits à la fois
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 # depuis leur site internet et dans leurs enseignes physiques. Il y aurait ainsi une pénalisation de la numérisation des acteurs économiques.
 
@@ -3830,7 +3703,6 @@ Cette exclusion est motivée par le souci d’éviter toute contrariété entre 
 (1) Directive 2008/118/CE du Conseil du 16 décembre 2008 relative au régime général d’accise et abrogeant la directive 92/12/CEE.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 ## 5. Synthèse de l’assiette : situation des services numériques au regard de la TSN
 
@@ -3861,7 +3733,6 @@ SITUATION DES SERVICES NUMÉRIQUES AU REGARD DE LA TSN FRANÇAISE
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 - Dans un souci de lisibilité et pour illustrer la proximité évidente entre le dispositif proposé de la TSN française et celui de la proposition de directive européenne du 21 mars 2018, le tableau suivant fait état de la correspondance des dispositions de chaque texte relatives à l’assiette.
 
@@ -3896,7 +3767,6 @@ CORRESPONDANCE DES SERVICES INCLUS OU NON DANS L’ASSIETTE
 # En toute rigueur, l’assiette de la TSN est constituée des sommes encaissées en contrepartie de la fourniture en France d’un service taxable,
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 appréciées en fonction de la proportion des utilisateurs français du service (cf. infra 2). Dans un souci de simplicité et de lisibilité, les développements relatifs à l’assiette et aux critères d’assujettissement de la TSN emploieront les termes de « recettes » ou de « chiffre d’affaires », qui feront référence aux sommes encaissées en contrepartie des services fournis.
 
@@ -3919,7 +3789,6 @@ Pour la publicité ciblée, les données de géolocalisation font partie des inf
 - Les II et III de l’article 299 bis définissent les critères d’appréciation de la réalisation des services en France. Ces critères reposent sur la localisation des utilisateurs ou le lieu d’ouverture d’un compte d’accès, selon la nature des (1) Autorité de la concurrence, avis précité, page 29. (2) Id., page 31.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 # services fournis, et reprennent les modalités prévues au 2 de l’article 5 de la proposition de directive du 21 mars 2018.
 
@@ -3946,7 +3815,6 @@ Pour la publicité ciblée, les données de géolocalisation font partie des inf
 # Ce dispositif, qui figure au IV de l’article 299 bis, consiste en l’application aux recettes mondiales d’un coefficient représentatif de la part
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 occupée par les utilisateurs français dans les services taxables. En procédant ainsi, la TSN tient compte de la participation des utilisateurs et donc, en dernière analyse, du nombre de ceux-ci, dans la mesure où ce sont eux qui permettent la création de valeur et la génération des revenus imposables.
 
@@ -3969,7 +3837,6 @@ Assiette ൌݎ݁ܿ݁ ݐݐ݁ݏ ݉ ݋݈݊݀݅ܽ݁ ݏൈ݊݋ܾ݉ ݎ݁ ݀ ᇱݑݐ݅�
 (1) Conseil d’État, avis précité, page 5, § 19.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 - pour les autres services d’intermédiation, il sera égal à la proportion des utilisateurs qui ont ouvert en France leur compte d’accès à l’interface et qui ont consulté cette dernière, parmi le total des utilisateurs disposant d’un compte. Le second point – l’exigence de consultation de l’interface – permet de ne pas retenir les comptes inactifs (2° du IV) ;
 
@@ -4000,7 +3867,6 @@ Le montant total des sommes encaissées par le redevable cette année N au titre
 L’assiette de la TSN sera donc égale au produit entre le pourcentage P (70 %) et ce total, soit 350 millions d’euros (500 × 70 %).
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 # b. Des modalités simples assurant le caractère opérationnel du dispositif
 
@@ -4023,7 +3889,6 @@ Ce décalage, difficile à connaître de façon précise pour chaque entreprise,
 # Il ne poserait cependant pas de difficulté particulière dans la mesure où, comme l’indiquait d’ailleurs l’exposé des motifs de la proposition de directive déposée le 21 mars 2018, le fait que l’utilisateur ait contribué financièrement ou non à la génération de produits pour l’entreprise est indifférent (1).
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 - C’est la cohérence d’ensemble de la TSN et ses modalités inédites de détermination de l’assiette en fonction de la part des utilisateurs français qui conduisent à écarter une possible évolution spécifique pour les immeubles. En l’état, le dispositif proposé conduit à ne pas retenir une transaction portant sur un immeuble situé en France (par exemple une location meublée) si les deux parties à la transaction sont hors de France, configuration qui n’a rien d’un cas d’école. Néanmoins, modifier les règles actuellement prévues pour ajouter aux services fournis en France une telle situation présenterait trois inconvénients importants, le dernier constituant un obstacle très difficilement surmontable.
 
@@ -4044,7 +3909,6 @@ Il faudrait donc introduire une assiette spécifique fondée sur le suivi des so
 (1) Proposition de directive précitée, exposé sommaire, page 12.
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 ## 3. Une taxe assise sur les revenus hors TVA encaissés durant l’année
 
@@ -4067,7 +3931,6 @@ Les redevables de la TSN ne sont pas toutes les entreprises fournissant les serv
 D’une part, en vertu du second alinéa du nouvel article 299 ter, les redevables de la TSN sont les entreprises qui encaissent les sommes en contrepartie de la fourniture des services, non celles qui fournissent ces services. Si, dans la quasi-totalité des cas – sinon la totalité –, la personne encaissant les sommes est celle qui fournit le service, cette précision permet d’éviter, d’une part, de taxer un prestataire qui n’aurait pas été rémunéré et, d’autre part, d’éviter
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 # d’exempter des personnes qui perçoivent effectivement l’argent rémunérant le service, même si elles n’ont pas fourni ce dernier.
 
@@ -4096,7 +3959,6 @@ Le seuil français, quant à lui, est conçu de façon à éviter les écueils d
 (1) Décisions rendue à propos de la taxe sur la publicité diffusée par les chaînes de télévision prévue à l’article 302 bis KG du CGI (Conseil constitutionnel, décision n° 2016-620 QPC du 30 mars 2017, Société EDI-TV [Taxe sur la publicité diffusée par les chaînes de télévision] et de la taxe sur les éditeurs et distributeurs de services de télévision prévue à l’article L. 115-7 du code du cinéma et de l’image animée. Conseil constitutionnel, décision n° 2017-669 QPC du 27 octobre 2017, Société EDI-TV [Taxe sur les éditeurs et distributeurs de services de télévision II], points 6-8.
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 Ainsi, même si un suivi des recettes par opération ou une ventilation du chiffre d’affaires mondial par pays se révélaient délicats, le dispositif permet de franchir de tels obstacles dans la mesure où il renvoie, pour le chiffre d’affaires français, à l’article 299 bis qui définit l’assiette.
 
@@ -4121,7 +3983,6 @@ La solution proposée pourrait conduire à une situation paradoxale : celle dans
 # La temporalité des seuils telle qu’elle figure dans le dispositif proposé semble donc constituer la meilleure solution – ou la moins mauvaise – et, en tout état de cause, la plus simple.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 # c. Des seuils cohérents et pertinents
 
@@ -4159,7 +4020,6 @@ SEUILS D’ASSUJETTISSEMENT AUX TSN NATIONALES
 # Enfin, retenir des critères d’assujettissement calibrés pour éviter d’inclure parmi les redevables de la TSN des entreprises françaises aurait fait courir au
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 dispositif un important risque au regard des règles en matière de concurrence. En effet, un tel calibrage aurait pu être vu comme constitutif d’une discrimination de fait fondée sur la nationalité. Ce point avait d’ailleurs été expressément évoqué dans l’étude d’impact de la proposition de directive européenne, qui souligne que « pour que la taxe ne soit pas discriminatoire, le seuil de chiffre d’affaires […] ne doit pas être calibré de façon à effectivement exclure les entreprises européennes » (1).
 
@@ -4186,7 +4046,6 @@ L’appréciation au niveau du groupe dans l’hypothèse d’une relation de co
 (1) Commission européenne d’impact précitée, page 69 (traduction par la commission des finances). (2) Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. (3) Directive (UE) 2016/1164 du Conseil du 12 juillet 2016 établissant des règles pour lutter contre les pratiques d’évasion fiscale qui ont une incidence directe sur le fonctionnement du marché intérieur, article 4.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 # cotisation sur la valeur ajoutée des entreprises (CVAE) retient en effet un mécanisme proche pour apprécier le chiffre d’affaires utilisé pour déterminer le taux effectif applicable.
 
@@ -4226,7 +4085,6 @@ Le tableau suivant fournit plusieurs illustrations sur l’assujettissement à l
 Il ne paraît enfin pas inutile de rappeler que l’appréciation faite au niveau du groupe auquel un redevable appartient ne concerne que les seuils d’assujettissement à la TSN, et non la détermination de l’assiette de cette dernière. Les revenus sur lesquels la TSN sera assise seront donc bien les seuls
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 # revenus tirés des services numériques réalisés en France par l’entreprise redevable, et non par l’ensemble des entités composant le groupe auquel elle appartient.
 
@@ -4247,7 +4105,6 @@ Ces éléments sont d’ailleurs corroborés par les données chiffrées de la C
 (1) Pierre Collin et Nicolas Colin, Mission d’expertise sur la fiscalité de l’économie numérique, janvier 2013, page 17. (2) Commission européenne, étude d’impact précitée, pages 11-12.
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 - la croissance annuelle des revenus des entreprises du numérique est de l’ordre de 14,2 % contre 0,2 % pour les autres entreprises ;
 
@@ -4270,7 +4127,6 @@ Ici aussi, la proposition de directive est littéralement reprise, puisqu’elle
 (ANGED) c. Generalitat de Catalunya, n° C-223/16, sur un impôt touchant les établissements commerciaux d’une surface d’au moins 2 500 m². (3) HM Treasury & HM Revenue & Customs, Digital Services Tax : Consultation, novembre 2018, page 22. (4) Commission européenne, étude d’impact précitée, page 66.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 # Ce taux de 3 % est également celui prévu dans le dispositif figurant dans la loi de finances italienne pour 2019, et dans le projet de budget espagnol pour 2019 – avant que celui-ci ne soit rejeté.
 
@@ -4303,7 +4159,6 @@ Cette pertinence procède en outre d’une analyse économique approfondie de la
 (1) Commission européenne, étude d’impact précitée, page 71. (2) Commission européenne, Données fiscales, indicateurs statistiques (données disponibles en avril 2019). (3) Commission européenne, étude d’impact précitée, pages 59-60.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 # Enfin, dans son avis sur le présent projet de loi, le Conseil d’État a expressément reconnu l’absence de caractère confiscatoire du taux de 3 %, qui n’induit pas de rupture d’égalité devant les charges publiques (1).
 
@@ -4332,7 +4187,6 @@ Dans une décision de 2016 relative à la taxe hongroise sur les recettes public
 (2015/C) (ex 2015/NN) mise à exécution par la Hongrie dans le domaine de la taxation des recettes publicitaires, points 56-57.
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 chiffre d’affaires ne peut être justifié que par la nature du système fiscal et son économie générale, c’est-à-dire sa logique interne, si sa progressivité est nécessaire au regard de l’objectif de l’impôt » (comme l’élimination d’effets externes négatifs qui augmentent avec le chiffre d’affaires) (1).
 
@@ -4355,7 +4209,6 @@ La TSN sera déclarée en fonction du régime de TVA dont relèvent les redevabl
 pages 24-26.
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 ## 1. Des modalités de déclaration adossées à celles de la TVA
 
@@ -4388,7 +4241,6 @@ Le paiement, quant à lui, fait l’objet de deux acomptes versés au cours de l
 - si le redevable de la TSN relève du régime simplifié de TVA, la déclaration de la TSN due au titre d’une année N est déposée en même temps que la déclaration de TVA due au titre de l’exercice durant lequel la TSN est devenue exigible (2° du I), c’est-à-dire :
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 - le deuxième jour ouvré qui suit le 1er mai N + 1 ;
 
@@ -4415,7 +4267,6 @@ L’obligation de désigner un représentant concerne l’ensemble des redevable
 # La liquidation de la TSN intervient au moment de sa déclaration, selon les échéances précédemment décrites. Les modalités de son paiement diffèrent selon que le redevable relève du régime simplifié de TVA ou non, ainsi que le prévoit le II du nouvel article 300 du CGI.
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 - S’il relève du régime simplifié de TVA, le paiement intervient en une fois, lors de la liquidation de la TSN (en mai N + 1 ou, si l’exercice ne coïncide pas avec l’année civile, dans les trois mois suivant sa clôture), en application de l’article 1692 du CGI auquel renvoie l’article 300 et aux termes duquel les taxes sur le chiffre d’affaires sont acquittées au moment du dépôt de la déclaration.
 
@@ -4440,7 +4291,6 @@ Le paiement des acomptes supposant d’avoir déjà acquitté la TSN l’année 
 - Le tableau suivant dresse la synthèse des échéances déclaratives et de paiement en fonction de la situation des redevables de la TSN au regard de la TVA.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 <!-- tableau id=p159-t088 pages=159 -->
 - **Titre** : SYNTHÈSE DU CALENDRIER DE DÉCLARATION ET DE PAIEMENT DE LA TSN
@@ -4473,7 +4323,6 @@ MODALITÉS PRATIQUES DE DÉCLARATION ET DE PAIEMENT
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 - Le III de l’article 1693 quater du CGI précise les modalités de régularisation de la TSN. Lorsque celle-ci est déclarée (en avril N + 1), le solde que le redevable, le cas échéant, doit acquitter, est versé.
 
@@ -4513,7 +4362,6 @@ Le principe de la modulation à la hausse ne ressort pas de dispositions offrant
 # Dès lors, les redevables peuvent augmenter le montant d’un, voire des deux acomptes. Un tel choix est opportun eu égard à l’importante croissance des revenus perçus par les grandes multinationales du numérique. En modulant à la hausse leurs acomptes versés en N, ils réduisent ainsi le montant à régulariser lors du solde, en avril N + 1. La modulation ainsi ouverte renforce la contemporanéité de la TSN, son paiement s’ajustant mieux à la réalité des revenus perçus.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 # Pour poursuivre l’exemple précédent relatif au paiement de la TSN, l’entreprise X pourrait décider de verser, sans que ces hypothèses soient limitatives :
 
@@ -4544,7 +4392,6 @@ Ce dispositif n’est pas inédit en matière de taxes sur le chiffre d’affair
 # Le recours à la souplesse offerte par le dispositif suppose une diminution des revenus d’une année sur l’autre, le fait de surseoir au paiement signifiant d’ailleurs une chute massive des revenus (au moins de l’ordre de 50 %). Compte
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 tenu de la croissance générale des activités et des recettes des grandes multinationales du numérique, le recours au dispositif de modulation ne devrait pas connaître beaucoup d’occurrences, mais le principe de son existence est opportun.
 
@@ -4575,7 +4422,6 @@ Un régime optionnel de consolidation du paiement de la TSN est prévu au nouvel
 # Il s’agit d’un régime proche de celui existant pour le paiement de la TVA et des taxes déclarées sur l’annexe à la déclaration de TVA, prévu à l’article 1693 ter du CGI pour les groupes constitués de redevables relevant du régime normal de TVA.
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 L’option pour le régime optionnel prévu pour la TSN exclut – logiquement – l’application du dispositif prévu à l’article 1693 ter. Ce dernier reste en revanche ouvert dans son principe, s’agissant de la TSN : les redevables ont le choix entre les deux.
 
@@ -4596,7 +4442,6 @@ En application du IV de cet article 1693 quater B, chaque membre du groupe est s
 - L’apparente rigidité de ce principe de « tout ou rien » et la brutalité potentielle du terme du mécanisme de consolidation en cas de refus d’un seul membre du groupe peuvent paraître excessives, mais elles sont en réalité adaptées à la TSN.
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 # D’une part, le fait que le groupe soit constitué de redevables liés par une relation de contrôle exclusif rend très peu vraisemblable l’hypothèse d’un refus de l’un des membres.
 
@@ -4621,7 +4466,6 @@ Le montant de cet acompte unique sera égal à celui de la TSN qui aurait été 
 # L’exemple suivant illustre les modalités de paiement de la TSN due au titre de l’année 2019 pour deux entreprises A et B.
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 <!-- tableau id=p165-t098 pages=165 -->
 - **Titre** : ILLUSTRATION DU PAIEMENT DE LA TSN DUE AU TITRE DE 2019
@@ -4650,7 +4494,6 @@ Ce dernier, en principe et en vertu du II de l’article 1693 quater B du CGI, p
 En effet, le fait générateur de la TSN est l’achèvement de l’année civile durant laquelle des revenus en contrepartie de la fourniture de services numériques ont été perçus, ainsi qu’en dispose le premier alinéa du nouvel article 299 ter du CGI. Dès lors, sous réserve de la promulgation de la loi qui résulterait de l’adoption du présent projet dans le courant de l’année 2019, le fait générateur sera postérieur à l’entrée en vigueur du dispositif, nonobstant le fait qu’une partie de l’assiette aura été perçue antérieurement à celle-ci.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 # L’avis rendu par le Conseil d’État sur le projet de loi ne soulève d’ailleurs aucune objection ou difficulté à ce titre (1).
 
@@ -4677,7 +4520,6 @@ En tout état de cause, une atteinte au principe de confiance légitime ne saura
 (1) Conseil d’État, avis précité, point 22, page 6. (2) Loi n° 2017-1640 du 1er décembre 2017 de finances rectificative pour 2017.
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 # a. L’obligation de conservation d’informations
 
@@ -4706,7 +4548,6 @@ Si les éléments fournis par le redevable de la TSN sont jugés insuffisants pa
 # Les manquements à cette obligation de justifications (absence de réponse ou, malgré une mise en demeure de produire des compléments, réponse restée insuffisante) seront sanctionnés par l’établissement d’office de la TSN, comme le prévoit le nouvel article L. 70 A du LPF introduit par le 2° du II du présent article.
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 L’absence de mise en demeure préalable à la taxation d’office en cas d’absence totale de réponse est régulière, une telle mise en demeure n’étant pas requise en matière de taxes sur le chiffre d’affaires, ainsi qu’il ressort des dispositions combinées des articles L. 66 à L. 68 du LPF.
 
@@ -4727,7 +4568,6 @@ Pour mémoire, la vérification de comptabilité, prévue à l’article L. 13 d
 - la limitation de la durée de la vérification ou de l’examen, en principe à trois mois pour la vérification de comptabilité (article L. 52 du LPF) et à six mois pour l’examen de comptabilité (4 de l’article L. 47 AA du LPF) ; (1) Bulletin officiel des finances publiques, BOI-CF-IOR-50-20, § 220. (2) Id., § 290-310.
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 - l’impossibilité pour l’administration de renouveler une vérification ou un examen de comptabilité sur la même période et ayant le même objet que les opérations déjà effectuées (article L. 51 du LPF).
 
@@ -4760,7 +4600,6 @@ En premier lieu, pour les entreprises établies dans l’Union européenne, les 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 # En deuxième lieu, la France a conclu avec un grand nombre de pays, y compris hors de l’Union européenne, des conventions d’assistance administrative en matière fiscale, qui permettront elles aussi la collecte des renseignements utiles.
 
@@ -4783,7 +4622,6 @@ Dès lors, dans le silence de la loi, le principe est bien la possibilité pour 
 (« CbC MCAA »).
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 ## Illustration des effets de la déductibilité de la TSN de l’assiette de l’IS
 
@@ -4822,7 +4660,6 @@ La mise en recouvrement de la TSN due au titre de l’année N interviendra en a
 - Si seul l’IS a été évoqué dans les développements qui précèdent, dans les débats sur le projet de loi et dans certains des documents l’accompagnant, la déductibilité de la TSN concernera naturellement aussi la catégorie des bénéfices industriels et commerciaux (BIC) relevant de l’impôt sur le revenu. Les règles sont en effet communes : l’article 39 du CGI porte sur les BIC et est applicable à l’IS en vertu du I de l’article 209 du CGI.
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 # b. Les obstacles juridiques à une imputation sur l’IS ou à une déductibilité renforcée
 
@@ -4845,7 +4682,6 @@ Dans ces conditions, prévoir l’imputation – et donc la déduction – de la
 Cadre inclusif sur le BEPS, projet OCDE/G20 sur l’érosion de la base d’imposition et le transfert de bénéfices, § 424. (5) Bulletin officiel des finances publiques, BOI-INT-DG-20-10-30, § 10.
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 Une déductibilité renforcée mais plus mesurée (une fois et demie ou deux fois, par exemple), pourrait s’exposer de façon moins forte à une neutralisation par les conventions fiscales. Cependant, un tel risque de neutralisation n’est pas nul. Au demeurant, il s’agirait d’une importante dérogation aux règles de droit commun, difficile à justifier d’une manière générale et encore plus au regard des autres taxes sur le chiffre d’affaires sectorielles qui peuvent toucher des entreprises acquittant de façon normale leur IS.
 
@@ -4868,7 +4704,6 @@ Le 4° du I du présent article prévoit que le montant de TSN dû au titre des 
 [Exonération de la contribution de 3 % sur les montants distribués en faveur des sociétés d’un groupe fiscalement intégré].
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 ## A. UN PRODUIT ANNUEL DE PLUSIEURS CENTAINES DE MILLIONS D’EUROS BÉNÉFICIANT D’UNE IMPORTANTE DYNAMIQUE DE L’ASSIETTE
 
@@ -4896,7 +4731,6 @@ Le 4° du I du présent article prévoit que le montant de TSN dû au titre des 
 # Le graphique ci-après illustre cette trajectoire théorique.
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 PROJECTION DE L’ÉVOLUTION DU PRODUIT DE LA TSN
 
@@ -4943,7 +4777,6 @@ JUSQU’EN 2025 (en millions d’euros)
 # Une trentaine de groupes ont été identifiés par le ministère de l’économie et des finances comme relevant de la TSN. Un peu plus de la moitié sont américains – c’est-à-dire que le siège de la société mère est établi aux États-Unis. Les autres sont pour l’essentiel européens et, dans une moindre mesure, asiatiques.
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 Cette répartition ne doit cependant pas dissimuler le fait que d’autres entreprises, en leur qualité de filiales, peuvent être redevables de la TSN. Le nombre de redevables devrait donc être supérieur à 30, et la répartition par pays profondément évoluer au regard de celle ne portant que sur les groupes.
 
@@ -4973,7 +4806,6 @@ Dès lors, à recettes mondiales égales, certaines entreprises, bien que franç
 D’après les informations fournies par le ministère de l’économie et des finances, plus des deux tiers du produit de la TSN concernerait le dernier quartile de redevables, tandis que le premier quartile représenterait 5 % du produit total. Le tableau et le graphique suivants font état de cette ventilation.
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 <!-- tableau id=p177-t087 pages=177 -->
 - **Titre** : RÉPARTITION DU PRODUIT DE LA TSN PAR QUARTILE DE REDEVABLES
@@ -5018,7 +4850,6 @@ Les thèmes relatifs à la possible imposition à la TSN d’entreprises acquitt
 (1) Cf. infra, Exposé général, E. (2) Cf. infra, Exposé général, E, 1 et 2.
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 # Toutefois, les seuils d’assujettissement à la TSN prévus dans le dispositif proposé devraient préserver les petites et moyennes entreprises et ne pas compromettre la croissance des entreprises en plein essor.
 
@@ -5051,7 +4882,6 @@ L’ambition de la France n’est en effet pas de taxer le chiffre d’affaires 
 (1) Amendements n°s CF62, CF65, CF66, CF145, CF71, CF72, CF73 et CF74 du Rapporteur général.
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 ## A. LES PRÉCISIONS ET AMÉNAGEMENTS APPORTÉS AU CHAMP ET À LA DÉTERMINATION DE L’ASSIETTE DE LA TSN
 
@@ -5076,7 +4906,6 @@ Comme le soulignait l’exposé des motifs de cette proposition, certains servic
 (1) Amendement n° CF84 du Rapporteur général.
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 # L’amendement mentionne la liste des services financiers placés en dehors du champ de la nouvelle taxe, en renvoyant chaque fois aux dispositions pertinentes du CMF :
 
@@ -5105,7 +4934,6 @@ Enfin, l’amendement du Rapporteur général exclut du champ de la TSN, à trav
 - au titre de l’assiette « intermédiation ».
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 # Inclure ces plateformes dans le champ de la TSN irait à rebours de l’économie du dispositif qui est d’éviter une taxation en cascade de la chaîne publicitaire.
 
@@ -5140,7 +4968,6 @@ L’inverse est également possible en cas de chute du cours. Dans une telle hyp
 - En matière de TVA, le 1 bis de l’article 266 du CGI prévoit de retenir le dernier taux publié par la Banque centrale européenne à la date d’exigibilité de la taxe, qui correspond à celle de livraison du bien ou service en application du 2 de l’article 269 du même code.
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 # Transposer ce dispositif à la TSN paraît délicat : l’exigibilité de la TVA et de la TSN sont distinctes, celle de la seconde intervenant à la fin de l’année d’encaissement des sommes imposables.
 
@@ -5161,7 +4988,6 @@ Cependant, certains redevables pourraient ne pas disposer des éléments nécess
 (1) Amendement n° CF68 du Rapporteur général.
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 # impossible qu’il puisse être vu comme imposant une telle obligation de façon implicite, délicate à imposer aux redevables avant l’entrée en vigueur de la loi.
 
@@ -5190,7 +5016,6 @@ Or, il serait absurde d’attendre la fin de l’année pour constater et exiger
 (1) Amendement n° CF79 du Rapporteur général. (2) Amendement n° CF67 du Rapporteur général.
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 l’obligation de désigner un représentant légal s’ils remplissent les conditions pour ce faire, l’exercice de l’option pour la consolidation dispense ce représentant de déclarer et payer la TSN pour le compte du redevable qui l’a désigné – sauf si ce dernier est celui qui s’est érigé seul déclarant et payeur pour le groupe.
 
@@ -5213,7 +5038,6 @@ Si, pour certaines taxes sur le chiffre d’affaires prévues aux articles 302 b
 (1) Amendement n° CF69 du Rapporteur général. (2) Amendement n° CF70 du Rapporteur général. (3) Par exemple, pour la taxe sur la publicité diffusée par les chaînes de télévision, voir le Bulletin officiel des finances publiques BOI-TCA-PCT, § 180, et pour la taxe sur les services fournis par les opérateurs de communications électroniques, voir le Bulletin officiel des finances publiques BOI-TCA-OCE, § 230.
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 L’amendement du Rapporteur général indique ainsi que l’intérêt de retard et la majoration de 5 % s’appliqueront à la différence entre le montant des acomptes qui auraient été payés sans modulation et le montant des acomptes effectivement payés (partir non des acomptes théoriquement dus, mais de la TSN finalement due, n’aurait guère de sens et reviendrait à sanctionner les redevables n’ayant pas modulé à la hausse).
 
@@ -5234,7 +5058,6 @@ Cependant, si une absence de réponse est objectivement plus grave qu’une rép
 (1) Bulletin officiel des finances publiques, BOI-TCA-PCT, § 180.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 # En outre, la TSN étant un nouvel impôt reposant sur des modalités inédites, il n’apparaît pas absurde de faire preuve d’une relative forme de souplesse vis-à-vis des redevables et de leur fournir des garanties procédurales.
 
@@ -5255,7 +5078,6 @@ Un sous-amendement du Rapporteur général a également permis de lever toute am
 (1) Amendement n° CF76 du Rapporteur général. (2) Amendements n°s CF56 de Jean-Noël Barrot et CF125 d’Émilie Cariou. (3) Sous-amendement n° CF147 du Rapporteur général.
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 ## 3. Les coordinations en matière de vérification des groupes
 
@@ -5278,7 +5100,6 @@ En adoptant un amendement du Rapporteur général, la commission a supprimé le 
 (1) Amendement n° CF77 du Rapporteur général. (2) Amendement n° CF75 du Rapporteur général.
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 - D’autre part, l’impact individuel de la non-déductibilité de la TSN restera très limité. À titre d’exemple, pour une assiette imposable de 100, le montant dû au titre de la TSN est de 3 (taux de 3 %) et celui dû au titre de la « taxe YouTube » de 2 (taux de 2 %).
 
@@ -5301,7 +5122,6 @@ En apparence séduisante, une telle inscription n’aurait pas été satisfaisan
 - Ont ainsi été adoptés trois amendements identiques du Rapporteur général, de la commission des affaires étrangères – saisie pour avis –, et de notre
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 collègue Jean-Noël Barrot (Modem) (1) complétant le présent article d’un nouveau V et tendant à ce que le Gouvernement, au plus tard le 30 septembre de chaque année et dès 2019, remette au Parlement un rapport complet sur les négociations internationales en cours à l’OCDE – mais également au sein de l’Union européenne ou de tout autre cadre pertinent –, précisant :
 
@@ -5328,7 +5148,6 @@ Mme Frédérique Dumas. Monsieur le ministre, vous avez expliqué qu’il était
 Jean-Noël Barrot.
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 Nous proposons pour notre part d’aller chercher l’impôt là où il est justifié de le percevoir, et pour cela d’instaurer une taxe sur les profits détournés, à l’exemple ce qu’ont fait les Britanniques en 2015, qui ont pu récupérer ainsi 380 millions de livres.
 
@@ -5347,7 +5166,6 @@ Pour ce qui est la question qui nous occupe, je suis d’accord avec M. le minis
 M. le président Éric Woerth. Je rappelle que nous avons déjà eu en octobre 2017 ce débat sur l’établissement stable numérique : il faudra bien qu’une solution soit trouvée un jour sur ce point.
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 M. le ministre. Je confirme à Charles de Courson que lorsqu’on taxe le chiffre d’affaires, il s’agit bien d’un impôt direct.
 
@@ -5376,7 +5194,6 @@ Elle est ensuite saisie, en discussion commune, des amendements CF129 et CF130 d
 Mme Lise Magnier. Le choix d’établir une taxe sur certains services numériques s’inscrit dans une volonté politique forte de justice fiscale, mais qui doit être partagée au moins au niveau européen, et si possible au niveau de l’OCDE. Comme nous pouvions l’espérer, les discussions ont repris et avancent fortement au niveau de l’OCDE : il est permis d’espérer un accord applicable d’ici à 2020.
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 L’amendement CF129 vise donc à reporter l’entrée en vigueur de la taxe sur les services numériques au 1er janvier 2021 à défaut d’un accord trouvé au niveau de l’OCDE.
 
@@ -5401,7 +5218,6 @@ La commission rejette successivement les amendements.
 Puis elle examine l’amendement CF36 de Mme Véronique Louwagie.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 Mme Véronique Louwagie. Cet amendement n’a pas pour objet de décaler l’entrée en application de la taxe, mais de limiter ses effets dans le temps afin de ne pas la laisser durer éternellement – ce qui me paraît conforme à votre souhait, monsieur le ministre, de voir un accord aboutir en 2020.
 
@@ -5426,7 +5242,6 @@ M. le président Éric Woerth. J’estime que c’est une bonne chose que de fix
 M. le ministre. Pour ma part, je ne suis pas favorable à une clause d’extinction, car nous devons conserver un levier dans le cadre de la négociation. Comme le sait très bien le président de la commission des finances pour en avoir fait l’expérience, les négociations internationales sur les questions fiscales sont celles qui prennent le plus de temps. En effet, l’enjeu est lourd pour les trésors publics des États concernés, et je comprends parfaitement que le secrétaire américain au Trésor puisse exprimer le souhait de voir aboutir un accord au sein de l’OCDE en 2020 – nous ferons tout, avec les Américains, pour que ce soit le cas. Cela dit, tant qu’il n’y a pas d’accord, je préfère garder levier de négociation.
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 J’entends, cependant, les arguments de Véronique Louwagie et la réponse de M. le Rapporteur général, et je considère que disposer d’un rapport régulier sur l’état d’avancement des travaux à l’OCDE, comme le prévoient des amendements que nous allons examiner prochainement, permet de garantir à la représentation nationale qu’elle saura toujours exactement où en est la négociation au sein de l’OCDE – avec l’objectif largement partagé d’aboutir à terme à une solution internationale adoptée par tous.
 
@@ -5453,7 +5268,6 @@ Votre amendement, monsieur de Courson, vise à préciser que les sommes encaiss�
 Sous réserve que M. le ministre confirme mon analyse, je vous invite par conséquent à le retirer.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 M. le ministre. Je souhaite à mon tour un excellent anniversaire à Charles de Courson.
 
@@ -5472,7 +5286,6 @@ M. Charles de Courson. J’en reviens à la question à laquelle j’entendais o
 M. le Rapporteur général. La suite de l’article 1er fournit la réponse à votre question, monsieur de Courson : il est bien précisé que les services taxables sont réputés fournis en France au cours d’une année civile si l’opération est conclue par un utilisateur localisé en France. Il suffit donc que l’un des deux internautes prenant part à la relation commerciale soit situé en France. La précision que vous souhaitez obtenir étant apportée, votre amendement est sans aucun doute satisfait.
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 M. Charles de Courson. S’il est satisfait, je vais le retirer, mais la rédaction de l’article me paraît tout de même ambiguë ; c’est pourquoi je proposais d’ajouter « en France ou à l’étranger » afin de la rendre plus claire.
 
@@ -5493,7 +5306,6 @@ M. le ministre. Je m’efforce de répondre aux préoccupations de M. de Courson
 Ce qu’il est proposé de taxer, c’est le service fourni par une entreprise à un utilisateur situé en France, défini dans le II de l’article 299, tel qu’il est proposé à l’alinéa 6 ; il n’y a là aucune ambiguïté, le texte est très clair. Si vous souhaitez préciser à cet endroit qu’il est institué une taxe due à raison des sommes encaissées par les entreprises « installées en France et à l’étranger » du secteur numérique définies au III, cela ne me pose pas de difficulté : ce n’est pas incohérent avec la suite du texte. En revanche, il serait incohérent de dire que le service est produit en France ou à l’étranger alors même que l’on définit ensuite le service comme étant réalisé en France pour le consommateur français. Si vous estimez que la précision telle que je viens de la présenter est utile, cela ne me pose pas de problème de retravailler à un amendement en ce sens.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 M. le président Éric Woerth. Mais ce n’est pas le sens de l’amendement de M. de Courson.
 
@@ -5520,7 +5332,6 @@ M. le président Éric Woerth. C’est une forme de publicité qui n’est pas s
 Le projet de loi, que ce soit volontairement ou non, a omis d’intégrer la vente et la distribution de biens réalisées par l’e-commerce. L’amendement CF14 propose donc de réintégrer dans le dispositif cette part importante de l’activité du commerce électronique. Il vise à rééquilibrer la charge fiscale entre acteurs de l’e-commerce et commerces physiques traditionnels. Ces entreprises plus traditionnelles participent activement à l’effort national, contrairement aux acteurs du commerce électronique, qui sont pourtant utilisateurs d’infrastructures publiques, entre autres pour leurs livraisons. La vente en ligne multiplie les livraisons et les embouteillages et présente un bilan carbone désastreux. Le secteur numérique est par ailleurs particulièrement énergivore et nous serions bien inspirés de réfléchir à l’avenir à la taxation sur le dernier kilomètre pour la livraison des biens achetés en ligne, sauf si le bien est retiré dans un commerce de proximité – dans ce cas, il présente au moins l’avantage de conforter le commerce local.
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 M. Charles de Courson. Tel que rédigé, l’article introduit une discrimination entre les modes de distribution car il semble bien que le projet de loi ait omis d’intégrer la vente et la distribution de biens réalisés par l’e-commerce. L’amendement CF27 propose donc de réintégrer dans le dispositif cette part importante de l’activité du commerce électronique, à défaut de quoi nous aggraverons la distorsion de concurrence entre les différentes formes de distribution.
 
@@ -5541,7 +5352,6 @@ Elle examine ensuite, en discussion commune, les amendements CF34 et CF17 de M. 
 M. Charles de Courson. L’amendement CF34 vise à exclure du champ des services taxables les services de mise à disposition, par voie de communications électroniques, d’une interface numérique qui permet aux utilisateurs d’entrer en contact avec d’autres utilisateurs et d’interagir avec eux en vue de la livraison de biens directement entre ces utilisateurs. L’objet de l’article 1er du projet de loi est en effet de taxer les services qui valorisent particulièrement l’activité des internautes, mais les livraisons sont exclues par la rédaction de l’alinéa 25. Il s’agit de les réintégrer.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 M. le Rapporteur général. Il y a véritablement une confusion sur ce qu’est la TSN. Votre amendement reviendrait à exonérer des entreprises qui entrent complètement dans le champ, par exemple la place de marché d’Amazon ou le géant chinois Alibaba. Nous sommes sur une notion d’utilisateur et non de livraison de biens. Retrait ou avis défavorable.
 
@@ -5558,7 +5368,6 @@ Mme Véronique Louwagie. Dans le cadre du PLF, j’avais proposé un amendement 
 M. le ministre. Nos circonscriptions, avec Véronique Louwagie, sont très voisines et confrontées à des problématiques proches. Le commerce de centre-ville est un sujet majeur, notamment dans les villes moyennes et les petites communes, et je suis tout à fait ouvert à ce que nous ayons une discussion sur la fiscalité de l’e-commerce et du commerce physique. J’appelle seulement votre attention sur le fait que l’e-commerce, notamment dans les plus petites communes, permet à certaines personnes isolées d’avoir des activités qu’elles ne pourraient avoir autrement : prenons garde à ne pas trancher le débat avant même qu’il soit ouvert. Si nous pénalisons les personnes qui ne vivent que du e-commerce, notamment dans les zones rurales, c’est un risque. N’ayons pas d’opinion préconçue sur le sujet.
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 M. le président Éric Woerth. Le débat peut bien sûr être ouvert, mais ce n’est pas strictement le sujet de ce projet de loi.
 
@@ -5583,7 +5392,6 @@ L’amendement est retiré.
 La commission est saisie, en discussion commune, des amendements CF84 du Rapporteur général, CF18 de M. Charles de Courson, CF114 de M. Éric Coquerel, ainsi que des deux amendements identiques CF19 de M. Charles de Courson et CF88 de M. Éric Coquerel.
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 M. le Rapporteur général. Cet amendement précise le champ des services exclus de l’intermédiation taxable au titre de la TSN.
 
@@ -5612,7 +5420,6 @@ M. le président Éric Woerth. Monsieur de Courson, êtes-vous en train de défe
 M. Charles de Courson. Non, je discute de l’amendement CF84 puisque le texte du Gouvernement ne « tourne » pas, comme aime à dire notre Rapporteur général. Il a donc déposé un amendement ; le problème c’est que celui-ci renvoie à un arrêté la définition des autres systèmes de mise en relation.
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 M. le Rapporteur général. Pour rassurer M. de Courson, il s’agit des services qui répondent aux mêmes caractéristiques que celles définie dans la loi, comme ce sera le cas par exemple des prestataires de services sur les actifs numériques ou d’autres services émergents.
 
@@ -5635,7 +5442,6 @@ Mme Sabine Rubin. Je n’ai toujours pas obtenu de réponse à la question que j
 Par l’amendement CF88, nous proposons de supprimer l’exclusion automatique du champ de la taxe des services financiers réglementés. Nous ne comprenons pas pourquoi une plateforme d’échange d’actions, qui peut parfaitement délocaliser ses profits, à l’instar des autres entreprises du numérique, serait exonérée de cette taxe. Une telle exonération va à l’encontre de toute logique, car ces activités financières sont souvent très rémunératrices et peu utiles à l’économie réelle. Elles devraient donc, selon nous, être les premières cibles de cette taxe !
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 M. le Rapporteur général. Monsieur de Courson, les mots : « à titre principal » sont utilisés dans beaucoup d’autres textes, notamment dans des règles anti-abus, sans que cela pose problème.
 
@@ -5664,7 +5470,6 @@ M. le président Éric Woerth. J’espère que le fisc, et le contribuable, s’
 La commission adopte l’amendement CF84.
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 En conséquence, les amendements CF18, CF114, CF19 et CF88 tombent.
 
@@ -5685,7 +5490,6 @@ Par ailleurs, le règlement de 2009 a pour objet d’éviter que les compagnies 
 Exclure les SIR du champ de la taxe exposerait le dispositif à un risque constitutionnel au motif qu’il créerait une rupture d’égalité devant l’impôt. Je suis donc défavorable à ces amendements – et je vous prie de croire que nous avons étudié cette question de très près.
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 M. le président Éric Woerth. Le sujet a en effet été évoqué lors des tables rondes organisées par le Rapporteur général.
 
@@ -5720,7 +5524,6 @@ M. Charles de Courson. Où est la création de valeur, dès lors que les donnée
 M. le ministre. Disons les choses clairement. L’entreprise à laquelle vous pensez – que je ne peux pas citer – a deux types d’activités, dont l’une entre clairement dans le champ de la taxe puisqu’elle consiste à cibler un consommateur sur la base de ses habitudes de consommation, en l’espèce ses modes de déplacement. Moi-même, je reçois des milliers de publicités pour des billets d’avion à destination de l’Italie, car il se trouve que je me rends souvent dans ce pays. C’est bien sur la base des données que je laisse sur internet que l’on connaît mes habitudes de consommation, mes destinations, notamment le nombre de déplacements que j’ai pu faire à Rome, à Naples ou à Milan.
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 Or, il s’agit, je le maintiens, de l’une des activités de cette entreprise qui, sur la base de telles données, met en relation des utilisateurs et crée donc de la valeur dans le cadre d’une publicité ciblée. Cette entreprise a, par ailleurs, une autre activité, qui consiste uniquement à fournir des billets de transport, comme le ferait une simple agence de voyages : cette activité-là, je le reconnais bien volontiers, n’entre pas dans le champ de la taxe. Du reste, nous travaillons avec l’entreprise question pour déterminer cette part et ne pas la faire entrer dans le champ de la taxe.
 
@@ -5743,7 +5546,6 @@ Puis elle est saisie de l’amendement CF21 de M. Charles de Courson.
 M. Charles de Courson. Est-on capable de distinguer la publicité ciblée de celle qui ne l’est pas ? Je souhaite bien du plaisir aux contrôleurs du fisc qui seront chargés d’établir cette distinction ! Si je fais une publicité sur 95 % de mon fichier, ne commence-t-elle pas à être ciblée ? Peut-être notre Rapporteur général va-t-il nous expliquer que le concept de publicité ciblée est parfaitement… ciblé, mais j’ai quelques doutes.
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 M. le Rapporteur général. Je ne ferai pas un rapport complet sur le sujet. Mais, en rendant exhaustive la liste indicative, votre amendement va exclure une partie des services publicitaires de la TSN, alors qu’ils devraient être imposés car rien ne justifie leur exclusion. J’ajoute que le rescrit fiscal est un instrument parfaitement maîtrisé et bien utilisé par notre administration. Je lui fais toute confiance.
 
@@ -5768,7 +5570,6 @@ M. Éric Coquerel. La taxation de la publicité ne nous suffit pas : des ventes 
 Mme Émilie Cariou. Cette question a plutôt trait aux prix de transfert, qui feront l’objet de nouvelles modalités de traitement dans le cadre des lignes directrices que l’OCDE a adoptées récemment.
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 La commission rejette l’amendement.
 
@@ -5799,7 +5600,6 @@ La commission rejette l’amendement.
 Elle étudie l’amendement CF141 de M. Éric Bothorel.
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 M. Éric Bothorel. L’article 1er fixe deux seuils au titre desquels une entreprise est redevable de la taxe sur les services numériques : le premier vise un chiffre d’affaires mondial de 750 millions d’euros réalisé au titre des services fournis lors de l’année civile précédant l’année d’exigibilité, et le second un chiffre d’affaires de 25 millions d’euros au titre des services fournis en France. Le présent amendement maintient ces deux seuils mais prévoit qu’ils doivent être dépassés pendant deux années consécutives. Cette modification permettrait de ne pas pénaliser les entreprises qui se trouveraient à la limite des seuils et ne le dépasseraient qu’exceptionnellement.
 
@@ -5818,7 +5618,6 @@ M. le Rapporteur général. Ces trois amendements, à quelques différences prè
 M. Julien Aubert. Le ministre, hier, n’a pas répondu à l’une de mes questions sur les seuils. La proposition européenne s’oriente vers un seuil de 50 millions d’euros ; nous avons choisi 25 millions. Pourquoi ne pas avoir retenu le seuil européen ? Il est bon de débattre des hausses et des baisses de seuils, mais encore faut-il pouvoir les objectiver ! Puisque nous avons pu réduire le seuil par rapport à la directive européenne, pourquoi ne pourrait-on pas l’augmenter ou le baisser davantage ? Sur quel critère objectif ce choix se fonde-t-il ?
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 M. Charles de Courson. L’alinéa 22 de la proposition de directive européenne fixe bien le seuil du chiffre d’affaires mondial à 750 millions d’euros, mais celui du chiffre d’affaires national à 50 millions. Pourquoi vous caler sur le texte européen pour le premier seuil et non pour le second, que vous avez divisé par deux ?
 
@@ -5845,7 +5644,6 @@ Mme Émilie Cariou. La taxe française porte sur le chiffre d’affaires numéri
 M. le ministre. Je formulerai trois arguments. Premièrement : nous avons choisi un seuil correspondant à la moitié du chiffre d’affaires retenu au niveau européen sans le calquer sur la part de la richesse française dans la richesse européenne. Ce seuil me semble raisonnable. D’autre part, notre objectif consiste à ce que cette taxe s’applique dès lors que l’utilisation des données produit un effet de réseau, qui doit donc exister. Enfin, à trop baisser le seuil, on risquerait d’englober dans le champ de la taxe un nombre important de filiales françaises de grands groupes qui réalisent un chiffre d’affaires mondial supérieur à 750 millions d’euros.
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 M. Julien Aubert. Voilà enfin la réponse !
 
@@ -5872,7 +5670,6 @@ M. le président Éric Woerth. Qu’elles ne rapatrient pas assez de profits en 
 M. Charles de Courson. Moyennant un report déficitaire qui plombera les finances publiques !
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 ## M. le Rapporteur général. C’est l’inverse !
 
@@ -5897,7 +5694,6 @@ Mme Frédérique Dumas. Et les entreprises françaises ?
 M. le ministre. Je ne vous cache pas que je peine à comprendre cet amendement – je vous le dis sincèrement. Cette taxe de 3 % vise des entreprises dont le chiffre d’affaires est d’au moins 750 millions d’euros au niveau mondial et d’au moins 25 millions au niveau national. Je laisse de côté le modèle britannique, qui n’est pas pertinent : vous ne me verrez jamais prendre quoi que ce soit qui vienne du Royaume-Uni en exemple pour l’Europe. En toute franchise, il y a sans doute bien d’autres entreprises à protéger que celles que vous souhaitez protéger par cet amendement.
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 M. Charles de Courson. La question est très simple, monsieur le ministre : d’après vos calculs, trente groupes seront redevables de cette taxe. Y a-t-il parmi eux des entreprises déficitaires ou au « petit équilibre » ? Il semblerait qu’il y en ait une ou deux.
 
@@ -5918,7 +5714,6 @@ Puis elle examine l’amendement CF23 de M. Charles de Courson.
 M. Charles de Courson. J’anticipe sur le problème du calcul de l’assiette. Il est proposé d’effectuer un prorata entre le nombre de clics effectués en France et celui effectué au niveau mondial, et d’appliquer le pourcentage obtenu au chiffre d’affaires généré au niveau mondial. Reste que le nombre de clics est difficile à quantifier, dans la mesure où, comme nous l’ont expliqué de nombreux spécialistes, on peut, depuis la France, utiliser une adresse IP basée à l’étranger, ce qui empêchera que vous soyez comptabilisé comme un utilisateur français.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 L’objet de mon amendement est donc de préciser que l’adresse IP doit être en France.
 
@@ -5945,7 +5740,6 @@ M. Éric Bothorel. Je comprends la préoccupation de M. de Courson, mais beaucou
 La commission rejette l’amendement.
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 Elle en vient à l’amendement CF24 de M. Charles de Courson.
 
@@ -5978,7 +5772,6 @@ Mme Marie-Christine Dalloz. La manière dont vous prévoyez d’estimer la part 
 M. Julien Aubert. Votre solution se fonde sur une évaluation statistique. L’avantage de la proposition de Marie-Christine Dalloz est qu’elle repose sur une approche plus traditionnelle du calcul de l’impôt. Il me semble qu’avant de repousser cet amendement, il faudrait analyser ce que serait le produit de la taxe dans un cas et dans l’autre. Si on s’aperçoit en effet que, avec ce que propose Marie-Christine Dalloz, certains étrangers échappent à la taxe mais que, au bout du compte, celle-ci rapporte plus, on pourrait opter pour cette simplification.
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 Mme Véronique Louwagie. Je souhaite une précision sur l’assiette des services de publicité. En effet, à l’alinéa 9, il est indiqué que sont notamment concernés « les services commercialisés auprès des annonceurs, ou de leurs mandataires, visant à placer sur une interface numérique des messages publicitaires ciblés ». La base taxable correspond-elle donc au prix de la publicité payé par l’annonceur à la plateforme, ou considère-t-on que le service commercialisé est à un coût différent ?
 
@@ -6003,7 +5796,6 @@ Mme Véronique Louwagie. Le plus souvent, l’annonceur a déjà conçu sa publi
 Mme Émilie Cariou. Tout dépend des modèles. Criteo, qui commercialise de la publicité ciblée, saura exactement quelle part de son chiffre d’affaires entre dans l’assiette. Facebook le saura aussi. Dans d’autres cas, l’assiette n’apparaîtra pas clairement dans la comptabilité sociale et il faudra procéder à une répartition. Il est donc clair que, dans les premières années, il y aura du tâtonnement dans les déclarations. Il y aura également des rescrits, ce qui est autorisé par la loi.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 Mme Frédérique Dumas. C’est parce que nous nous appuyons sur le chiffre d’affaires que les choses sont complexes. En effet, l’approche statistique est parfois très éloignée de la réalité économique, a fortiori lorsqu’on essaye de donner une définition générale de business models qui non seulement sont très divers, mais évoluent sans cesse. La proposition de notre collègue est donc assez pertinente, parce qu’elle se fonde sur la réalité économique.
 
@@ -6026,7 +5818,6 @@ M. Éric Bothorel. Je m’excuse par avance de couper les clics en quatre... mai
 Il convient en particulier de souligner que le simple placement d’un message publicitaire sur une interface numérique n’a pas la même valeur que la consultation d’une publicité ciblée par un utilisateur. La confusion entre ces différents schémas pourrait avoir un impact indirect sur les services délivrant à titre principal des contenus numériques, notamment les sites d’information, dont le modèle économique repose en grande partie sur la valeur portée par la publicité ciblée.
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 Le temps de la concertation lors de l’écriture du décret permettra de faire ressortir les standards utilisés par l’industrie. Ce temps nécessaire et utile pourrait être également mis à profit pour une coordination entre les autorités compétentes en la matière, notamment concernant les enjeux de la conservation des données personnelles des utilisateurs et l’efficience de l’administration fiscale.
 
@@ -6057,7 +5848,6 @@ Sur le fond, il me paraît satisfait : l’assiette de la TSN repose en effet d�
 L’amendement est retiré.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 La commission adopte ensuite l’amendement rédactionnel CF65 du Rapporteur général.
 
@@ -6082,7 +5872,6 @@ M. le ministre. Monsieur de Courson, je ne veux pas qu’on joue avec les peurs 
 Je rappelle au demeurant que le montant de la taxe s’élèvera à 3 % maximum – cela dépendra de la façon dont les grandes entreprises du secteur numérique la répercuteront – sur la commission de 10 % ou 12 % prélevée par ces entreprises. Par ailleurs, prenant l’exemple de l’électroménager, vous semblez croire que la taxe va s’appliquer sur chaque appareil vendu : or, elle ne va pas s’appliquer transaction par transaction, mais sur un volume global de chiffre d’affaires. Enfin, vous partez du principe que la répercussion de ces 0,3 % ou 0,4 % sera intégrale, alors qu’il n’est pas exclu qu’ils soient dilués dans le chiffre d’affaires de la plateforme. Très franchement, je ne trouve pas crédible l’affirmation selon laquelle cette taxe va pénaliser les exportations françaises.
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 M. Charles de Courson. Monsieur le ministre, vous me connaissez un peu, et vous savez donc que je n’ai rien d’un rigolo... ! Vous partez de l’hypothèse implicite selon laquelle cette taxe n’aura aucune incidence économique sur les tiers, mais cette hypothèse est-elle crédible ? Je ne suis pas Dieu, je ne sais pas tout, c’est pourquoi je me suis renseigné... Il se trouve qu’il existe une étude – qu’on peut contester, certes –, selon laquelle la répercussion de la taxe sur les utilisateurs se ferait à environ 50 % de son montant. Vous dites que ce n’est pas significatif, mais quand on connaît les marges des entreprises, même une taxe de 0,3 % ou 0,4 % représente des sommes considérables.
 
@@ -6105,7 +5894,6 @@ Puis elle est saisie de l’amendement CF66 du Rapporteur général.
 M. le Rapporteur général. Afin de lever une ambiguïté figurant dans le texte, cet amendement vise à préciser que les comptes ouverts en France doivent avoir été utilisés durant l’année d’imposition.
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 La commission adopte l’amendement.
 
@@ -6136,7 +5924,6 @@ M. Éric Coquerel. J’avais cru comprendre que, vis-à-vis des « GAFA » (Goog
 M. le Rapporteur général. La violation du droit européen à laquelle je fais référence est en l’occurrence la violation d’une directive relative aux produits soumis à accises, transposée en droit national. Je maintiens donc mon avis défavorable, au motif que la disposition proposée nous exposerait à une condamnation par la CJUE.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 La commission rejette l’amendement.
 
@@ -6159,7 +5946,6 @@ L’amendement CF59 vise à porter le taux de la taxe de 3 % à 6 %, ce qui n’
 Mme Valérie Rabault. L’amendement CF38 vise à porter le taux de la taxe de 3 % à 5 %. Ce taux de 5 % est en effet celui qui avait été proposé au sein du Parlement européen par le rapporteur néerlandais, ce qui n’a pu se faire en raison de l’opposition de quatre États membres sur vingt-huit.
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 Quant à l’amendement de repli CF39, il propose un taux de 4 %.
 
@@ -6188,7 +5974,6 @@ La commission rejette l’amendement.
 Elle examine l’amendement CF43 de M. Fabien Roussel.
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 M. Fabien Roussel. Vous conviendrez que nous faisons beaucoup d’efforts pour essayer de rendre cette taxe efficace : après avoir fait des propositions visant à remédier au caractère insuffisant de son assiette et de son taux, nous voulons souligner qu’il est anormal que cette taxe, qui ne devrait rapporter que 400 millions d’euros bruts, soit en plus déductible de l’IS, ce qui diminue encore son rendement : ainsi son taux réel n’est-il pas de 3 %, mais sans doute plutôt de 2 %... Avec l’amendement CF43, nous proposons donc que cette taxe ne soit pas déductible de l’IS.
 
@@ -6213,7 +5998,6 @@ M. le Rapporteur général. Allons, il ne faut pas accuser toutes les entreprise
 M. le ministre. Avant que le débat ne dérape totalement, je tiens à rappeler que le sujet dont nous débattons actuellement n’a rien à voir avec l’évasion fiscale. Ce que nous voulons taxer, c’est de la valeur créée sur la base de consommateurs français, c’est-à-dire une valeur qui n’est pas taxée aujourd’hui. Le problème de l’évasion fiscale sera traité dans un autre cadre, celui du G7, avec une imposition minimale à l’IS, afin que les multinationales ne puissent pas délocaliser leurs bénéfices vers des paradis fiscaux.
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 En aucun cas ce projet de loi n’a vocation à lutter contre l’évasion fiscale : il vise à toucher des entreprises qui, en l’absence actuelle de base fiscale, peuvent faire des bénéfices sur la base des données des consommateurs français et sans avoir à payer des impôts d’un même montant que ceux acquittés par les autres entreprises, en particulier les entreprises françaises. C’est une question de justice et d’efficacité, mais pas de lutte contre l’évasion fiscale.
 
@@ -6236,7 +6020,6 @@ Elle est saisie de l’amendement CF68 du Rapporteur général.
 M. le Rapporteur général. Cet amendement fait écho à certaines préoccupations soulevées par des entreprises au cours des auditions que nous avons effectuées, préoccupations relatives aux variations de change qui peuvent être très importantes durant une même année. Il propose donc que la conversion en euros repose non sur le premier taux annuel, mais sur le dernier taux de change connu au premier jour du mois d’encaissement des sommes.
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 M. le président Éric Woerth. C’est un peu plus sophistiqué...
 
@@ -6269,7 +6052,6 @@ M. le Rapporteur général. Je vous invite effectivement à remédier à ce prob
 Deuxièmement, le paiement de la TSN n’est pas un critère d’octroi du CIR, et il n’y a aucun lien entre les deux : le CIR est de droit si des dépenses éligibles sont engagées, indépendamment du fait d’avoir ou non payé la TSN due. Pour cette même raison, le CIR n’est pas repris si la TVA ou la CVAE n’est pas acquittée.
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 Enfin, faute de précision contraire, votre amendement pourrait conduire à reprendre des créances de CIR acquises ou en germe, exposant là aussi le dispositif à une censure constitutionnelle.
 
@@ -6296,7 +6078,6 @@ M. Charles de Courson. Je suis désolé, monsieur le Rapporteur général, mais 
 M. le Rapporteur général. Toutes ces choses ont été précisées hier, notamment lorsque j’ai évoqué les échanges de renseignements dans le cadre de l’OCDE et le rôle du représentant local des redevables étrangers.
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 M. Charles de Courson. L’échange d’informations ne résout absolument pas le problème, car il ne prévoit pas la communication du nombre de clics. Revenons sur terre, monsieur le rapporteur !
 
@@ -6327,7 +6108,6 @@ M. le ministre. Madame Louwagie, je vous propose de retirer votre amendement : s
 M. Charles de Courson. Vous avez raison, monsieur le ministre, mais depuis la publication du projet de loi, d’excellents articles ont été publiés, qui font état de doutes sur la qualification de cet impôt devant les juridictions internationales. Si vous votez notre amendement, vous êtes à l’abri puisque cette déduction évite la double taxation. Si vous votez contre, vous prenez un risque...
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 M. le Rapporteur général. Ce matin, M. Pascal Saint-Amans, le directeur du Centre de politique et d’administration fiscales de l’OCDE, nous a apporté une réponse parfaitement claire !
 
@@ -6354,7 +6134,6 @@ M. le Rapporteur général. Si je comprends parfaitement la finalité de votre a
 Le contenu de la déclaration pays par pays est régi par une convention multilatérale conclue dans le cadre de l’OCDE. Enrichir unilatéralement son contenu ne rendra pas opposables ces modifications aux autres pays. En conséquence, la mesure que vous proposez ne touchera que les entreprises françaises, et non étrangères.
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 En outre, la déclaration pays par pays est une obligation déclarative concernant l’impôt sur les sociétés. L’étendre à la TSN, sans lien avec l’impôt sur les sociétés, ne me paraît pas souhaitable.
 
@@ -6385,7 +6164,6 @@ Elle est saisie de l’amendement CF138 de Mme Frédérique Dumas.
 Mme Frédérique Dumas. Je continue d’essayer de protéger les entreprises françaises et européennes dans la compétition internationale. Le rapporteur nous a indiqué qu’il fallait récompenser la vertu.
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 M. le Rapporteur général. J’ai dit qu’il ne fallait pas la pénaliser, c’est différent !
 
@@ -6414,7 +6192,6 @@ La commission rejette l’amendement.
 Elle examine en discussion commune les amendements CF140 et CF139 de Mme Frédérique Dumas.
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 Mme Frédérique Dumas. Il s’agit encore une fois de ne pas pénaliser les entreprises vertueuses, qui paient leurs impôts. Puisqu’il est impossible d’imputer l’IS sur la taxe, pour les raisons que vous avez évoquées, l’amendement CF139 propose de déduire le montant de l’IS de la taxe payée. Ce mécanisme serait particulièrement incitatif : les grandes entreprises étrangères auraient intérêt à payer l’IS en France pour le déduire de la taxe.
 
@@ -6449,7 +6226,6 @@ M. Charles de Courson. Ce petit amendement... vise à reporter l’entrée en vi
 Monsieur le Rapporteur général, lors de la discussion générale, vous avez indiqué que la taxe a été créée en Italie. Mais vous avez oublié de préciser que le Gouvernement bloque les décrets d’application ! Elle n’est donc pas opérationnelle. De même, elle a été votée en Espagne, mais le budget a été repoussé...
 
 <!-- p. 233 -->
-<!-- entete-page: — 233 — -->
 
 M. le président Éric Woerth. Le Rapporteur général l’a précisé dans la discussion générale, monsieur de Courson.
 
@@ -6480,7 +6256,6 @@ M. le Rapporteur général. C’est le pourcentage représentatif des utilisateu
 M. Charles de Courson. Mais le chiffre d’affaires visé sera-t-il le chiffre d’affaires mondial sur ce domaine d’activité réalisé entre le 1er janvier et le 31 décembre, ou celui réalisé de la date de publication de la loi au 31 décembre ?
 
 <!-- p. 234 -->
-<!-- entete-page: — 234 — -->
 
 M. le Rapporteur général. Il sera pris en compte à partir du 1er janvier.
 
@@ -6517,7 +6292,6 @@ M. le président Éric Woerth. Monsieur de Courson, ce débat a déjà eu lieu.
 M. Charles de Courson. Vous avez répondu à ma première question, monsieur le Rapporteur général, mais pas à la seconde. Cette taxe entre-t-elle dans le calcul de l’assiette de la TVA ? Vous nous avez répondu négativement, le ministre également, mais cela n’apparaît pas dans le projet de loi.
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 M. le Rapporteur général. Un impôt n’est pas une facture au client !
 
@@ -6538,7 +6312,6 @@ M. Denis Masséglia, rapporteur pour avis de la commission des affaires étrang�
 Mais ce choix d’un dispositif strictement national entraîne aussi des incertitudes, voire des risques d’ordre juridique et économique. C’est pourquoi il doit être explicité dans le texte de la loi que cette solution nationale est temporaire : elle sera abandonnée quand les négociations internationales et européennes auront fait apparaître une solution globale plus satisfaisante. L’amendement propose donc d’instituer une sorte de clause de rendez-vous annuelle, à l’occasion de laquelle le point sera fait et où le Gouvernement devra indiquer ses orientations ou décisions. Cet exercice aurait lieu chaque année avant l’examen du projet de loi de finances annuelle, afin de pouvoir rapidement adapter la législation fiscale, le cas échéant.
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 Mme Émilie Cariou. Notre amendement étant plus restrictif, je le retire au profit de celui du Rapporteur général.
 
@@ -6569,7 +6342,6 @@ M. Charles de Courson. Le Gouvernement présente cette taxe comme provisoire, sa
 Mme Marie-Christine Dalloz. L’objectif de l’amendement CF99 est le même que celui de M. de Courson, car l’idée n’est pas d’instaurer une taxe définitive. Il s’agit donc d’appliquer cette taxe franco-française jusqu’à l’accord international sur la fiscalité des entreprises du numérique négocié au sein de l’OCDE et, au plus tard, jusqu’au 31 décembre 2020.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 Quant à l’amendement CF102, il répond aux préoccupations du ministre de l’économie, qui a invoqué à plusieurs reprises la nécessité d’une mesure temporaire. C’est pourquoi il vise à faire cesser l’application de l’article 1er à compter du 31 décembre qui suivra la promulgation par la France de la loi autorisant la ratification de la convention multilatérale pour la mise en œuvre des mesures relatives aux conventions fiscales définies dans le cadre de l’OCDE.
 
@@ -6594,7 +6366,6 @@ M. le président Éric Woerth. Pas à une directive, monsieur Mattei, à un acco
 M. le Rapporteur général. Tout le monde souhaitait que la directive européenne s’impose en droit français. Or son objectif politique était le même que celui du Gouvernement français, dans l’attente d’une taxe de niveau international. Vous ne pouvez pas reprocher au texte national de ne pas être borné, alors que la directive européenne ne l’était pas non plus. Ne faites pas de faux procès au Gouvernement !
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 Mme Frédérique Dumas. Une directive européenne aurait évité de fragmenter le marché européen, alors qu’une taxe française handicape nos entreprises. Pourquoi continuer à les handicaper ? Vous avez promis de ne pas créer de nouveaux impôts. Aussi qu’allez-vous vous amuser à faire, une fois celui-ci créé : le garder et le recycler ?
 
@@ -6619,7 +6390,6 @@ Puis elle adopte l’article 1er modifié.
 # * * *
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 # Après l’article 1er
 
@@ -6636,7 +6406,6 @@ Indépendamment du problème des conventions fiscales, vos amendements font cour
 M. Éric Coquerel. Monsieur le Rapporteur général, peut-être que nous avons déjà présenté des amendements semblables ; cette loi concernant les GAFA, il nous semblait approprié de les présenter de nouveau. Par ailleurs, vous dites qu’elles ont déjà payé leur IS.
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 Mais elles ne le paient pas ! C’est bien pour cela que nous essayons de changer les choses. Si j’ai bien compris le ministre, le projet n’est plus de contrecarrer l’évasion fiscale ; mais l’Union européenne aurait perdu 5,4 milliards d’euros de revenus fiscaux de la part de Google et de Facebook, entre 2013 et 2015. Selon la Commission européenne, les GAFA paient deux fois moins d’impôts que les entreprises traditionnelles. Ce problème ne peut pas se résoudre avec votre seule loi, bien trop modeste, et vous refusez nos mesures pour la durcir. Notre disposition permettrait que ces sociétés paient leurs impôts sur les activités qu’elles ont en France.
 
@@ -6661,7 +6430,6 @@ Mme Frédérique Dumas. Si j’ai bien compris, l’objectif de départ a été 
 L’amendement que nous proposons n’a rien à voir avec la fraude fiscale, mais il permet effectivement de lutter contre les stratégies agressives d’optimisation fiscale, préoccupation dont procède la taxe que vous nous proposez : « Comme on n’arrive pas à le faire au niveau européen, que la seule chose qu’on peut appréhender est le chiffre d’affaires, et que cela ne pose pas de problème avec des dispositions fiscales, faisons-le ! » Vous oubliez de nombreuses autres fragilités juridiques, qui tiennent non pas aux dispositions fiscales mais au caractère discriminatoire, au périmètre, à la proportion du chiffre d’affaires. Puisque vous vous fondez toujours sur des exemples étrangers, nous proposons de faire ce qu’ont fait les Anglais : une taxe sur les profits détournés leur a rapporté – ce n’est pas négligeable – 304 millions de livres sterling.
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 J’ai cru comprendre qu’on m’objecterait que le droit britannique n’est pas le droit français. Soit, mais alors adaptons notre droit ! Quant aux autres dispositifs, comme l’article 209 B du code général des impôts, Pascal Saint-Amans nous a expliqué qu’ils ne permettaient pas d’aller aussi loin. Si l’objectif est de répondre à la justice fiscale, de ne pas pénaliser nos entreprises françaises et européennes et d’aller chercher de l’argent – c’est ce que vous semblez vouloir absolument –, taxons les profits détournés. Vous nous dites qu’on protège un certain nombre d’intérêts, mais n’est-ce pas ce que l’on fait aussi quand on ne cherche pas les profits détournés par les grandes entreprises étrangères ?
 
@@ -6682,7 +6450,6 @@ M. Jean-Paul Dufrègne. La question des paradis fiscaux est directement liée à
 La liste noire des paradis fiscaux retenue par l’Union européenne comporte seulement quinze juridictions, faisant l’impasse sur la Suisse, Hong Kong, les Îles Vierges britanniques ou encore les Îles Caïmans, à l’exclusion délibérée de tout État membre de l’Union européenne. Les États européens ont fait le choix de s’auto-exclure. Pourtant, l’application rigoureuse des seuls critères retenus par l’Union européenne nécessiterait d’intégrer l’Irlande, les Pays-Bas, Malte, le Luxembourg, voire la Hongrie, la Belgique et Chypre à cette liste noire. Un comité du Parlement européen a récemment indiqué que ces sept États membres constituaient des paradis fiscaux et facilitaient la planification fiscale agressive, contrairement à ce que s’échine à prétendre M. Pierre Moscovici, selon qui il n’y aurait pas un seul paradis fiscal au sein de l’Union européenne.
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 M. Éric Coquerel. L’amendement CF87 procède du même esprit. Il a pour objectif de définir des critères pertinents afin d’établir une liste des territoires non coopératifs qui corresponde aux pratiques fiscales réelles des États. Suivant les recommandations de l’organisation non-gouvernementale Oxfam, il permettrait plus d’efficacité dans la lutte contre l’évasion fiscale, ce qui n’est pas sans rapport avec l’objet du projet de loi soumis à notre examen.
 
@@ -6703,7 +6470,6 @@ Le commerce en ligne, ou e-commerce, ne relève pas, compte tenu de sa nature, d
 Cependant, il présente un lien évident avec le présent projet de loi en s’inscrivant pleinement dans la problématique des défis posés par la numérisation de l’économie. En effet, l’absence d’assise physique et foncière du e-commerce est susceptible d’entraîner d’importantes distorsions de concurrence entre ce modèle économique et le commerce physique traditionnel, qui supporte des impositions foncières.
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 Ces préoccupations, partagées par l’ensemble des groupes, ont conduit la commission à adopter un amendement de M. Gilles Carrez ayant recueilli le soutien appuyé du Rapporteur général et du Gouvernement, tendant à ce que ce dernier remette au Parlement, dans les trois mois suivant la promulgation de la loi qui résulterait de l’adoption du présent projet de loi, un rapport complet sur ce thème, proposant également des pistes d’évolution du cadre fiscal en vigueur (1).
 
@@ -6724,7 +6490,6 @@ Ce matin, Pascal Saint-Amans a indiqué que les taxes sur le chiffre d’affaire
 1er bis.
 
 <!-- p. 244 -->
-<!-- entete-page: — 244 — -->
 
 M. le Rapporteur général. S’il n’entre pas dans le champ de la TSN, le commerce en ligne, comme l’a très bien monté M. Carrez, est majeur. Non seulement je suis favorable à l’idée de demander la remise d’un rapport avant l’examen du projet de loi de finances pour l’année prochaine, mais j’ai moi-même cosigné cet amendement.
 
@@ -6743,7 +6508,6 @@ La commission adopte l’amendement. Un article 1er bis est ainsi inséré.
 # * * *
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 # Article 2 Maintien en 2019 du taux normal de l’impôt sur les sociétés à 33 1/3 % pour les plus grandes entreprises
 
@@ -6778,7 +6542,6 @@ L’IS ne connaît pas un taux unique : à côté du taux « normal » existent 
 (1) Décret n° 48-1986 du 9 décembre 1948 portant réforme fiscale des impôts directs, des impôts indirects, des droits d’enregistrement et des droits de mutation, article 1er.
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 ## 1. Les différents taux de l’IS
 
@@ -6807,7 +6570,6 @@ Différentes contributions additionnelles à l’IS existent ou ont existé dans
 (1) Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, article 37. Les modifications apportées à l’assiette résultaient d’une mise en conformité du régime français à l’approche « nexus » préconisée par l’OCDE. Pour une présentation détaillée de ces modifications, il est renvoyé au commentaire de l’article 14 du projet de loi de finances pour 2019 (Joël Giraud, Rapport sur le projet de loi de finances pour 2019 , Assemblée nationale, XVe législature, n° 1302, tome II, 11 octobre 2018, pages 444-504).
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 En l’état du droit, une seule contribution additionnelle est prévue : il s’agit de la contribution sociale sur l’IS consacrée à l’article 235 ter ZC du CGI. Due par les redevables de l’IS réalisant un chiffre d’affaires d’au moins 7,63 millions d’euros, son taux est de 3,3 %.
 
@@ -6835,7 +6597,6 @@ Enfin, la première loi de finances rectificative pour 2017 a mis en place deux 
 (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014. (2) Loi n° 2017-1640 du 1er décembre 2017 de finances rectificative pour 2017.
 
 <!-- p. 248 -->
-<!-- entete-page: — 248 — -->
 
 ÉVOLUTION DU TAUX FACIAL DE L’IS (2016-2022)
 
@@ -6883,7 +6644,6 @@ L’article 11 de la loi de finances pour 2017 prévoyait une baisse du taux nor
 (1) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, article 84. (2) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, article 11.
 
 <!-- p. 249 -->
-<!-- entete-page: — 249 — -->
 
 - en 2020, le taux de 28 % devait s’appliquer à l’ensemble du bénéfice de toutes les entreprises.
 
@@ -6925,7 +6685,6 @@ L’article 84 de la loi de finances pour 2018 précitée a accru la baisse du t
 - enfin, à compter de 2022, le taux normal sera fixé à 25 %.
 
 <!-- p. 250 -->
-<!-- entete-page: — 250 — -->
 
 # Le tableau et le graphique suivants comparent les deux trajectoires de baisse du taux normal de l’IS – le taux de 33 1/3 % s’appliquant aux situations non couvertes par les hypothèses mentionnées.
 
@@ -6987,7 +6746,6 @@ NB : le taux normal applicable au titre d’une année est celui concernant l’
 maintien du taux normal à 33 1/3 % en 2017, 2018 et, s’agissant de la trajectoire prévue par la loi de finances pour 2017, en 2019.
 
 <!-- p. 251 -->
-<!-- entete-page: — 251 — -->
 
 ## 3. Les modalités de paiement de l’IS
 
@@ -7018,7 +6776,6 @@ La déclaration de résultat de l’exercice, quant à elle et en application du
 # Une telle situation est typiquement celle des exercices coïncidant avec l’année civile, le premier acompte devant être payé au plus tard le 15 mars alors que la date limite pour la déclaration de résultat est fixée début mai.
 
 <!-- p. 252 -->
-<!-- entete-page: — 252 — -->
 
 - La baisse progressive du taux normal de l’IS influe sur le montant de chaque acompte. Ce montant correspond aux parts suivantes – il s’agit du montant moyen tenant compte de la régularisation du premier acompte lors du paiement du deuxième :
 
@@ -7071,7 +6828,6 @@ Le montant total à verser lors du paiement du deuxième acompte est donc de 151
 Le montant total versé au titre des acomptes est de 605 000 euros.
 
 <!-- p. 253 -->
-<!-- entete-page: — 253 — -->
 
 - En 2019, l’entreprise dégage un bénéfice de 2,2 millions d’euros. L’IS dû au titre de l’exercice 2019 est donc de :
 
@@ -7105,7 +6861,6 @@ La fraction à retenir dépend du chiffre d’affaires de l’entreprise, selon 
 Simple modalité de paiement de l’IS, le « cinquième acompte » n’alourdit aucunement la charge fiscale des grandes entreprises par rapport à celles relevant du régime de droit commun : ce que ces grandes entreprises versent en plus pendant l’exercice N, au titre du « cinquième acompte », diminue d’autant le montant du solde à acquitter en N + 1. La charge fiscale supportée au titre de l’exercice est donc la même que celle qui aurait été due sans ces modalités particulières. (1) Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019.
 
 <!-- p. 254 -->
-<!-- entete-page: — 254 — -->
 
 ## B. LA NÉCESSITÉ DE NOUVELLES RECETTES POUR FINANCER LES MESURES EN FAVEUR DU POUVOIR D’ACHAT
 
@@ -7136,7 +6891,6 @@ Pour une présentation détaillée de ces mesures, il est renvoyé au rapport et
 (1) Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019. (2) Loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales. (3) Olivier Véran, Rapport au nom de la commission des affaires sociales sur le projet de loi portant mesures d’urgence économiques et sociales, Assemblée nationale, XVe législature, n° 1547, 19 décembre 2018 ; Éric Alauzet, Avis au nom de la commission des finances sur le projet de loi portant mesures d’urgence économiques et sociales, Assemblée nationale, XVe législature, n° 1546, 19 décembre 2018.
 
 <!-- p. 255 -->
-<!-- entete-page: — 255 — -->
 
 <!-- tableau id=p255-t105 pages=255 -->
 - **Titre** : COÛT POUR LES FINANCES PUBLIQUES DES MESURES EN FAVEUR DU POUVOIR D’ACHAT
@@ -7181,7 +6935,6 @@ Les mesures prises pour le pouvoir d’achat sont opportunes et vont améliorer 
 D’autres recettes sont néanmoins nécessaires, certaines passant par des économies sur les dépenses. La principale source de financement réside cependant dans une contribution de la part des plus grandes entreprises, c’est-à-dire de celles qui disposent le plus de la capacité à faire face à un effort supplémentaire. C’est l’objet du présent article.
 
 <!-- p. 256 -->
-<!-- entete-page: — 256 — -->
 
 ## II. LE DISPOSITIF PROPOSÉ
 
@@ -7210,7 +6963,6 @@ D’autre part, seuls les exercices ouverts en 2019 seront concernés par le pr�
 # Enfin, et comme l’indique d’ailleurs expressément le I du présent article, l’application du taux de 28 % sur les premiers 500 000 euros de bénéfice sera bien effective pour les entreprises concernées par le maintien du taux à 33 1/3 %.
 
 <!-- p. 257 -->
-<!-- entete-page: — 257 — -->
 
 Dans ces conditions, l’article ne remet nullement en cause le principe de la trajectoire de baisse du taux normal de l’IS, mais apporte à celle-ci un aménagement ciblé et ponctuel. Il ne s’agit pas d’un décalage de la trajectoire, mais du maintien temporaire, en 2019, du taux de 33 1/3 %.
 
@@ -7268,7 +7020,6 @@ Projet de loi
 - Le maintien à 33 1/3 % du taux normal aura également pour conséquence d’augmenter le montant dû au titre de la contribution sociale de 3,3 % sur l’IS, qui restera à 1,1 % du bénéfice pour les entreprises concernées par le dispositif (pour un taux facial de l’IS de 34,43 %), contre 1,02 % pour les autres entreprises (et un taux facial de 32,02 %).
 
 <!-- p. 258 -->
-<!-- entete-page: — 258 — -->
 
 - La modification du taux normal applicable aux exercices ouverts en 2019 par les entreprises dont le chiffre d’affaires est égal ou supérieur à 250 millions d’euros n’exige pas de procéder aux nombreuses coordinations qu’avait rendu nécessaires la trajectoire de baisse du taux normal de l’IS prévue à l’article 84 de la loi de finances pour 2018 précitée.
 
@@ -7293,7 +7044,6 @@ La prise en compte du chiffre d’affaires mondial aurait pu être retenue : tel
 2016, Office de coordination bancaire et financière, n° 395160. Les deux affaires portaient sur la « surtaxe Fillon ».
 
 <!-- p. 259 -->
-<!-- entete-page: — 259 — -->
 
 d’affaires français (1), malgré les indications contraires des travaux parlementaires – qui s’appuyaient sur une logique similaire à celle ici tenue : la cohérence avec le droit alors en vigueur.
 
@@ -7324,7 +7074,6 @@ Le chiffre d’affaires ajusté dépassant 250 millions d’euros, l’entrepris
 (1) Bulletin officiel des finances publiques, BOI-IS-AUT-35, § 130.
 
 <!-- p. 260 -->
-<!-- entete-page: — 260 — -->
 
 La consolidation du chiffre d’affaires pour apprécier le dépassement du seuil est classique : elle était déjà prévue dans la « surtaxe Fillon » de l’article 235 ter ZAA du CGI et dans les contributions exceptionnelle et additionnelle introduites par la première loi de finances rectificative pour 2017. Elle existe également, en l’état du droit en vigueur, pour la contribution sociale sur l’IS prévue à l’article 235 ter ZC du CGI.
 
@@ -7359,7 +7108,6 @@ Toutefois, les exercices ouverts à compter du 1er janvier 2019 puis clos avant 
 Telle est d’ailleurs la raison pour laquelle les surtaxes d’IS, lorsqu’elles sont créées, s’appliquent en fonction de la date de clôture des exercices et portent sur des exercices en cours au moment de leur adoption. De façon analogue, la TSN prévue à l’article 1er du présent projet de loi n’est pas rétroactive en 2019
 
 <!-- p. 261 -->
-<!-- entete-page: — 261 — -->
 
 # dans la mesure où son fait générateur est la fin de l’année 2019 et qu’il devrait être postérieur à l’entrée en vigueur du dispositif.
 
@@ -7386,7 +7134,6 @@ Compte tenu des dates de paiement des acomptes, le maintien du taux normal à 33
 (1) Conseil d’État, Assemblée générale, Avis sur un projet de loi portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés, 28 février 2019, page 10.
 
 <!-- p. 262 -->
-<!-- entete-page: — 262 — -->
 
 # L’exemple suivant montre, de façon simplifiée, les modalités de paiement des acomptes en 2019 au regard du changement de taux entre le paiement du premier et du deuxième acomptes.
 
@@ -7430,7 +7177,6 @@ IMPACT BUDGÉTAIRE DU MAINTIEN DU TAUX NORMAL DE L’IS À 33 1/3 %
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: — 263 — -->
 
 L’essentiel du gain budgétaire (95 %) portera sur l’année 2019. La plupart des entreprises concernées par le dispositif ont en effet des exercices qui coïncident avec l’année civile ou dont les dates d’ouverture et de clôture assurent le paiement en 2019 des quatre acomptes dus au titre des exercices ouverts cette même année.
 
@@ -7464,7 +7210,6 @@ DÉMOGRAPHIE DES ENTREPRISES CONCERNÉES PAR L’ARTICLE 2
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: — 264 — -->
 
 RÉPARTITION DU RENDEMENT DE L’ARTICLE 2
 
@@ -7503,7 +7248,6 @@ La répartition du rendement est plus équilibrée entre les autres tranches de 
 # Le tableau et le graphique suivants illustrent la ventilation par décile d’entreprises concernées par le présent article.
 
 <!-- p. 265 -->
-<!-- entete-page: — 265 — -->
 
 DÉMOGRAPHIE DES ENTREPRISES CONCERNÉES PAR L’ARTICLE 2
 
@@ -7537,7 +7281,6 @@ Le présent article ne remet pas en cause la suite de la trajectoire de baisse d
 # Budgétairement, cela conduira à décaler en 2020 une partie de l’impact de l’étape 2019 de la trajectoire initiale de la loi de finances pour 2018. Le tableau suivant illustre, sur l’ensemble de la trajectoire de baisse du taux normal de l’IS entamée par la loi de finances pour 2017, l’impact budgétaire comparé sans et avec le dispositif proposé.
 
 <!-- p. 266 -->
-<!-- entete-page: — 266 — -->
 
 <!-- tableau id=p266-t135 pages=266 -->
 - **Titre** : IMPACT BUDGÉTAIRE CONSOLIDÉ DE LA BAISSE DU TAUX NORMAL DE L’IS
@@ -7564,7 +7307,6 @@ Les organisations professionnelles représentant les entreprises qui seront conc
 # Au demeurant, 2019 semble être l’année la plus propice pour solliciter des grandes entreprises cet effort supplémentaire sans compromettre leur situation.
 
 <!-- p. 267 -->
-<!-- entete-page: — 267 — -->
 
 Il est en effet rappelé qu’en 2019, les entreprises bénéficieront d’un niveau de soutien public inédit à travers le cumul du CICE et des allégements de cotisations sociales patronales qui s’y sont substitués à compter de 2019. Pour une présentation détaillée du CICE, des dispositifs d’allégements de cotisations et de l’incidence financière de la substitution des seconds au premier, il est renvoyé aux rapports faits sur le projet de loi de finances pour 2018 et les projets de loi de financement de la sécurité sociale pour 2018 et 2019 (1).
 
@@ -7599,7 +7341,6 @@ ENREGISTRÉES AU 31 JUILLET 2018
 XVe législature, n° 273, 11 octobre 2017, pages 180-214 ; Olivier Véran, Rapport sur le projet de loi de financement de la sécurité sociale pour 2018, Assemblée nationale, XVe législature, n° 316, 18 octobre 2017, pages 151-181 ; Olivier Véran, Rapport sur le projet de loi de financement de la sécurité sociale pour 2019¸ tome II, Assemblée nationale, XVe législature, n° 1336, 17 octobre 2018, pages 53-96.
 
 <!-- p. 268 -->
-<!-- entete-page: — 268 — -->
 
 Ces données permettent donc de conclure de façon relativement raisonnable qu’environ la moitié des 40 milliards d’euros perçus par les entreprises au cours de l’année 2019 bénéficiera aux ETI et aux grandes entreprises. Le montant des créances augmentant avec la taille, les entreprises dont le chiffre d’affaires est de 250 millions d’euros ou plus devraient constituer le contingent des plus grands bénéficiaires.
 
@@ -7624,7 +7365,6 @@ Il faut que nous fassions preuve de responsabilité à l’égard du monde écon
 (1) Amendements n°s CF81 et CF82 du Rapporteur général.
 
 <!-- p. 269 -->
-<!-- entete-page: — 269 — -->
 
 Mme Marie-Christine Dalloz. Je propose également – cela ne surprendra personne – la suppression de l’article 2, et ce pour des raisons d’honnêteté intellectuelle. J’ai regardé attentivement le document présenté hier par le Rapporteur général. On a l’air de dire que les mesures prises pour répondre aux attentes des « gilets jaunes », qui ont coûté 10,8 milliards d’euros, seront en partie compensées par l’article 2 de ce projet de loi… mais il s’agit de 1,76 milliard d’euros ! Il est déjà quelque peu difficile d’entendre qu’il faut compenser les montants donnés par un prélèvement sur les entreprises. Et puis on a l’air de dire que cela n’aura pas d’impact en raison de l’année double en 2019… Mais enfin, l’« année double », entre le CICE et l’allégement des cotisations sociales patronales, était programmée, inscrite dans la loi ! Vous ne pouvez pas prendre le prétexte de l’« année double » pour revenir sur une décision prise quand nous savions déjà qu’il y aurait en 2019 une « année double » ! Je ne supporte pas cette manière, d’une grande malhonnêteté intellectuelle, de présenter les choses.
 
@@ -7643,7 +7383,6 @@ Et puis les entreprises ont déjà cotisé au fameux plan annoncé par le Prési
 Mme Patricia Lemoine. Par l’amendement CF144, je propose également, pour les raisons qui viennent d’être évoquées, de supprimer cet article 2. Les entreprises ont besoin de stabilité, on ne peut pas changer les règles en cours d’année, et ce serait envoyer un très mauvais signal que de revenir sur la parole donnée.
 
 <!-- p. 270 -->
-<!-- entete-page: — 270 — -->
 
 M. le Rapporteur général. La mesure prévue à l’article 2 est ponctuelle puisqu’elle ne porte que sur 2019, et ne concerne que les plus grandes entreprises, c’est-à-dire celles qui sont capables de fournir l’effort demandé.
 
@@ -7668,7 +7407,6 @@ L’incohérence, c’est de prétendre que ce qui concerne l’évasion fiscale
 La cohérence, c’est que les deux articles affectent les entreprises françaises, et celles qui créent des emplois. Vous avez souvent répété qu’il fallait renforcer l’attractivité des entreprises françaises pour qu’elles créent des emplois. Voilà deux articles qui les affectent !
 
 <!-- p. 271 -->
-<!-- entete-page: — 271 — -->
 
 M. Charles de Courson. Monsieur le ministre, selon l’étude que vous nous avez remise, les mesures annoncées par le Président de la République représentent quasiment 11 milliards d’euros et ce montant de 1,8 milliard d’euros vise à les financer. Pourrions-nous en savoir plus sur le financement des 9,2 milliards d’euros restants ?
 
@@ -7687,7 +7425,6 @@ Ma troisième question est d’ordre technique : certaines entreprises du secteu
 M. le ministre. S’agissant du financement des mesures que le Président de la République a annoncées en décembre, je répète les chiffres : les économies de dépenses s’élèvent à 1,5 milliard d’euros, l’augmentation de l’imposition des plus-values de cessions intra-groupe, dite « niche Copé », représente 200 millions d’euros, la TSN 400 millions et le report de la baisse de l’IS pour les entreprises dont le chiffre d’affaires est supérieur à 250 millions d’euros représente 1,7 milliard, soit un total de 3,8 milliards – sachant qu’il n’y a pas de financement intégral, comme je l’ai toujours dit, des mesures annoncées par le Président de la République.
 
 <!-- p. 272 -->
-<!-- entete-page: — 272 — -->
 
 Il n’y aura pas de dérogations aux majorations, mais nous ferons preuve de toute la compréhension nécessaire.
 
@@ -7704,7 +7441,6 @@ M. Charles de Courson. Je vous remercie, monsieur le ministre, d’avoir rappel�
 J’en viens au tableau que vous venez de nous montrer. La France a toujours fait payer les crises aux entreprises, contrairement à ce que l’on prétend. Cela vaut pour 1974 comme pour 2008 – et c’est l’une des causes, parmi d’autres, de notre non-compétitivité. S’agissant des ménages, en revanche, vous ne nous montrez qu’un début de commencement de faible baisse des impôts. L’analyse par décile montre qui en bénéficie : les plus aisés – c’est un homme de droite modérée qui vous le dit. Il y aurait beaucoup à dire sur ce point. Reste que nous nous trouvons incontestablement dans une situation de dérapage des finances publiques – et encore : attendons les éventuelles mesures qui seront annoncées aux alentours du 15 avril ! Suspense… À moins que vous ne puissiez nous en dire davantage, monsieur le ministre, puisque vous êtes censé tenir les cordons de la bourse avec M. Darmanin.
 
 <!-- p. 273 -->
-<!-- entete-page: — 273 — -->
 
 M. le ministre. Non : le président a promis de lever la séance à 20 heures…
 
@@ -7735,7 +7471,6 @@ M. le Rapporteur général. Même si j’en comprends l’objectif, votre amende
 Par ailleurs, si prévoir un taux normal différent selon la taille des entreprises est possible et se conçoit, votre référence au taux implicite revient à imposer, non pas un taux minimum d’IS, mais un montant minimum d’IS. Je crains que ce ne soit constitutionnellement délicat et vous renvoie à mes propos sur le fait que cela ferait obstacle à l’application de certaines règles d’assiette. Avis défavorable.
 
 <!-- p. 274 -->
-<!-- entete-page: — 274 — -->
 
 La commission rejette l’amendement.
 
@@ -7768,7 +7503,6 @@ M. le président Éric Woerth. Mon amendement a d’abord pour objet de rappeler
 Par ailleurs, vous présentez les choses de manière assez curieuse : vous réaffirmez un engagement qui n’est en somme qu’un engagement pour l’avenir – un taux de 25 % d’IS dans trois ans –, en voulant nous faire considérer comme acquis que cet engagement sera tenu, puisque vous en avez déjà donné les preuves. Sauf que, dans l’immédiat, vous commencez par casser la trajectoire qui doit permettre d’y conduire. Tout cela me paraît un peu acrobatique.
 
 <!-- p. 275 -->
-<!-- entete-page: — 275 — -->
 
 La vérité, c’est que le Gouvernement a décidé d’augmenter l’IS, tout en affirmant vouloir l’abaisser à 25 %, ce qui, soit dit en passant, est certes un taux bas pour la France mais reste relativement élevé par rapport à bien d’autres pays ; or vous savez comme moi combien un faible taux d’IS est important pour l’attractivité d’un pays.
 
@@ -7799,7 +7533,6 @@ Puis elle adopte l’article 2 modifié.
 La commission est saisie de l’amendement CF118 de M. Boris Vallaud.
 
 <!-- p. 276 -->
-<!-- entete-page: — 276 — -->
 
 M. Boris Vallaud. Monsieur le ministre, vous avez décidé de taxer les GAFA, ce dont personne ne saurait vous faire grief. Cependant, le sentiment qui prédomine est que nous avons laissé les multinationales se moquer des États comme jamais et que la proposition que vous faites aujourd’hui appelle un effort supplémentaire, la problématique de l’optimisation fiscale n’étant pas réservée au secteur du numérique – il est même permis de penser qu’il n’est pas un secteur qui ne se livre actuellement à cet exercice.
 
@@ -7818,7 +7551,6 @@ Pour répondre à une objection que vous avez eu la gentillesse de me faire parv
 Pour conclure, je voudrais revenir sur certains de vos propos, monsieur le ministre. Il y a quelques mois, alors que vous étiez en train de négocier la taxation des GAFA au niveau européen, vous aviez indiqué qu’il était compliqué de taxer en France seulement. Aujourd’hui, vous vous décidez finalement à le faire, suivant en cela l’exemple d’autres États, et c’est heureux.
 
 <!-- p. 277 -->
-<!-- entete-page: — 277 — -->
 
 Il y a quelques semaines, vous déclariez dans l’hémicycle qu’il fallait que les multinationales paient leurs impôts là où elles faisaient leur chiffre d’affaires.
 
@@ -7843,7 +7575,6 @@ Pour ce qui est de la taxation du numérique, il ne s’agit évidemment pas pou
 Les dispositifs que vous proposez, monsieur Vallaud, ne me posent pas de difficulté sur le fond, puisqu’ils sont assez proches de ceux sur lesquels nous travaillons. Si je vous rejoins, donc, sur plusieurs propositions ainsi que sur la nature même des mécanismes que vous proposez, je souhaite toutefois que ces mécanismes très puissants en termes de redistribution et de fiscalité soient adoptés dans un cadre multilatéral : au niveau européen et à celui de l’OCDE.
 
 <!-- p. 278 -->
-<!-- entete-page: — 278 — -->
 
 M. Boris Vallaud. On entend souvent l’argument selon lequel il faudrait d’abord faire quelque chose tous ensemble avant de le faire pour soi-même. C’est d’ailleurs le prétexte ayant conduit plusieurs acteurs, notamment les entreprises concernées, à s’opposer à la loi de 2017 relative au devoir de vigilance des sociétés mères et des entreprises donneuses d’ordre – dont tout le monde se félicite aujourd’hui, et qui inspire de nombreux projets de conventions internationales.
 
@@ -7862,7 +7593,6 @@ En conséquence, tout ce qui a été dit sur les GAFA est faux : entre 2016 et 2
 Nous devons mettre en place ces deux grands axes – taux minimum et définition de la localisation des impôts. Les États-Unis l’ont décidé unilatéralement – n’est-ce pas, monsieur le ministre ? – mais dans le respect des conventions bilatérales, qu’elles soient franco ou germano-américaines. Pourquoi ne nous engagerions-nous pas dans cette voie ? Sinon les États-Unis vont nous imposer leur politique fiscale !
 
 <!-- p. 279 -->
-<!-- entete-page: — 279 — -->
 
 M. le président Éric Woerth. Nous avons déjà eu ce débat lors de la discussion du projet de loi de finances. Tout a été dit. Le ministre et le Rapporteur général se sont exprimés. Cela fait sept heures que nous siégeons. Le débat aura aussi eu lieu dans l’hémicycle, monsieur Vallaud.
 
@@ -7887,7 +7617,6 @@ M. le Rapporteur général. Nous avons déjà discuté et rejeté ces amendement
 Vous faites référence à la mesure votée en LFI 2017, mais le taux cible était alors de 28 %, et nous l’avons ramené à 25 %. Or il est systématiquement plus intéressant d’être imposé à 25 % sur la totalité du bénéfice qu’à 15 %, puis 28 %, dès lors que le bénéfice global est de 165 000 euros ou plus, ce qui correspond en moyenne à un chiffre d’affaires d’environ 3 millions, très inférieur au plafond en vigueur de 7,63 millions.
 
 <!-- p. 280 -->
-<!-- entete-page: — 280 — -->
 
 Pour un taux à 25 %, le gain par entreprise est de moins de 4 000 euros. Pour une PME dont le chiffre d’affaires est de 40 millions, le bénéfice de 3 millions et l’IS de 750 000 euros, je doute que cela fasse une grosse différence, surtout au regard du coût important de ces mesures – notre calcul est encore plus défavorable que le vôtre…
 
@@ -7912,7 +7641,6 @@ La commission rejette successivement les amendements.
 Puis elle adopte l’ensemble du projet de loi modifié.
 
 <!-- p. 281 -->
-<!-- entete-page: — 281 — -->
 
 ## LISTE DES PERSONNES AUDITIONNÉES
 
@@ -7945,7 +7673,6 @@ Puis elle adopte l’ensemble du projet de loi modifié.
 # Mouvement des entreprises de France (Medef) : M. Guillaume Leblanc, responsable des affaires publiques, M. Michel Guilbaud, directeur général, Mme Vanessa de Saint Blanquat, directrice adjointe des affaires fiscales.
 
 <!-- p. 282 -->
-<!-- entete-page: — 282 — -->
 
 # Amadeus : Mme Eléonor Lasou, directrice générale adjointe de Rivington conseil d’Amadeus.
 

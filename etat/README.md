@@ -54,7 +54,6 @@ Un détecteur n'entre qu'après 50 anomalies tirées au hasard et vérifiées co
 | `total-hors-tableau` | la rangée « Total » ou « Totaux » d'un tableau lue en paragraphe, avec ses montants |
 | `legende-dans-en-tete` | « Autorisations d'engagement » et « Crédits de paiement » fondus dans un seul en-tête de colonne : une légende de lignes (`docs/format.md`, § 5.5) ou deux colonnes |
 | `action-en-texte` | l'intitulé « ACTION N° 11 58,6 % » des PAP lu en paragraphe au lieu d'un titre |
-| `folio-en-entete` | le numéro de page imprimé gardé dans `entete-page`, sur au moins trois pages (une anomalie par document) |
 | `couverture-en-titres` | une page 1 faite seulement de titres `#`, trois au moins, qui redisent l'en-tête YAML (`docs/format.md`, § 4) |
 | `titre-courant-en-texte` | le titre courant et le numéro de page lus en paragraphes, en tête d'au moins trois pages (une anomalie par document) |
 | `suivi-cp-en-grille` | le formulaire « Suivi des crédits de paiement » des PAP et RAP lu en grille |

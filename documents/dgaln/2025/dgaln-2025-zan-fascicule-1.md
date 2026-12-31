@@ -66,7 +66,6 @@ AUTRES FASCICULES DISPONIBLES :
 © Hugues-Marie Duclos
 
 <!-- p. 3 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ## EDITO
 
@@ -97,7 +96,6 @@ Ils présentent également les dispositifs d’accompagne-ment publics des colle
 ###### Damien Botteghi Directeur de l'habitat, de l'urbanisme et des paysages
 
 <!-- p. 4 -->
-<!-- entete-page: PRÉAMBULE -->
 
 ## PRÉAMBULE
 
@@ -127,7 +125,6 @@ Cette trajectoire progressive est à décliner dans les documents de planificati
 \1. Des données et des ressources sont disponibles sur le portail de l’artificialisation des sols : https://artificialisation.developpement-durable.gouv.fr/ 2. Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, modifiée par la loi n°2023-630 du 20 juillet 2023 visant à faciliter la mise en oeuvre des objectifs de lutte contre l'artificialisation des sols et à renforcer l'accompagnement des élus locaux.
 
 <!-- p. 5 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 La trajectoire de sobriété foncière doit être conciliée avec l’objectif de soutien de la construction durable, en particulier dans les territoires où l’offre de loge-ments et de surfaces économiques est insuffisante au regard de la demande. La territorialisation de la tra-jectoire dans les documents de planification et d’ur-banisme vise en effet à moduler le rythme d’artificia-lisation des sols en tenant compte des besoins et des enjeux locaux.
 
@@ -146,7 +143,6 @@ Les maires et présidents d’intercommunalités disposent également de nouveau
 ###### De nouveaux modèles d’aménagement durable sont à réinventer, en conjuguant sobriété et qualité urbaine. La priorité est de transformer la ville existante3, en revi-
 
 <!-- p. 6 -->
-<!-- entete-page: PRÉAMBULE -->
 
 talisant les cœurs des petites et moyennes centralités, en recyclant les 170 000 ha de friches en France, en mobilisant les 1,1 M de logements vacants, et en révé-lant le potentiel des périphéries urbaines déqualifiées.
 
@@ -169,7 +165,6 @@ Les fascicules visent à accompagner les acteurs concernés dans la mise en oeuv
 \3. Témoignages de plusieurs acteurs engagés dans la construction d’un nouveau modèle d’aménagement durable : https://artificialisation. developpement-durable.gouv.fr/zero-artificialisation-nette-retours-dexperiences-en-video 4. Voir en particulier : https://artificialisation.developpement-durable.gouv.fr/bibliographie/guide-pratique-limiter-artificialisation-sols-sobriete-fonciere.
 
 <!-- p. 7 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ### POURQUOI RÉDUIRE L’ARTIFICIALISATION DES SOLS ?
 
@@ -200,7 +195,6 @@ Les distances parcourues en voiture sont 1,5 moins importantes pour les habitant
 ###### des dépenses publiques par la réduction des réseaux à entretenir et l’optimisation des équipements
 
 <!-- p. 8 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 ### OBJECTIF « ZÉRO ARTIFICIALISATION NETTE » :
 
@@ -225,7 +219,6 @@ Les distances parcourues en voiture sont 1,5 moins importantes pour les habitant
 ###### Cet objectif vient encadrer une baisse tendancielle de la consommation d’espace déjà constatée ;  mais qu’il faut amplifier.
 
 <!-- p. 9 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 © Arnaud Buissou
 
@@ -244,7 +237,6 @@ Les distances parcourues en voiture sont 1,5 moins importantes pour les habitant
 ###### sur une période donnée.
 
 <!-- p. 10 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 # F
 
@@ -277,7 +269,6 @@ La mesure de la consommation d’ENAF permet d’ap-précier les changements de 
 \1. Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains. 2. Loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l’environnement. 3. Loi n° 2014-366 du 24 mars 2014 pour l’accès au logement et un urbanisme rénové. 4. Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique. 5. Article L. 101-2, 1° du code de l’urbanisme. 6. Article L. 101-2, 6° bis du code de l’urbanisme et article 191 de la loi n° 2021-1104 du 22 août 2021. 7. Simulation potentielle de l’outil OCSGE, la troisième image étant l’illustration d’un travail en cours.
 
 <!-- p. 11 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 # Définir et mesurer la consommation des ENAF
 
@@ -316,7 +307,6 @@ Les objectifs de la loi Climat et résilience portent sur la réduction de la co
 \8. Article 194, III, 5° de la loi Climat et résilience, complété par la loi du 20 juillet 2023. 9. « Aménagement » ne renvoie pas ici à sa définition au sens de l’article L300-1 CU, mais correspond plutôt aux formes d’urbanisation qui ne constituent pas des constructions, comme par exemple la voirie, les parkings, les espaces attenants au bâti, etc. 10. Le seul passage d’une zone agricole d’un PLU(i) à une zone à urbaniser, ne peut en lui-même, être considéré comme de la consommation effective d’ENAF. 11. À noter que sur la question de la distinction et de la détermination entre espaces urbanisés et ENAF, plusieurs jurisprudences peuvent être consultées : CE, 12 octobre 2016, n° 395089 ; CAA de Bordeaux, 17 novembre 2015, n° 14BX01672 ; CAA de Nantes, 10 juillet 2015, n° 14NT00538. 12. Contrairement aux phénomènes d’étalement urbain ou d’artificialisation des sols, celui de mitage des espaces n’est pas directement mentionné par la réglementation.
 
 <!-- p. 12 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 Elle ne correspond pas non plus à la délimitation de l’enveloppe urbaine, qui peut comprendre des espaces urbanisés (ex. : terrains bâtis) et des ENAF (ex. : vaste parcelle boisée).
 
@@ -353,7 +343,6 @@ Ainsi la consommation d’espaces d’une ZAC dont les travaux portant sur un p�
 \13. https://artificialisation.developpement-durable.gouv.fr/bases-donnees/les-fichiers-fonciers https://datafoncier.cerema.fr/. 14. https://artificialisation.developpement-durable.gouv.fr/mesurer-la-consommation-despaces/visualiser-les-donnees-consommation-despaces-naf. 15. Voir la méthodologie de la mesure de la consommation d’ENAF par les fichiers fonciers : https://artificialisation.developpement-durable.gouv.fr/mesurer-la-consommation-despaces/methodologie-production-des-donnees 16. Articles L. 311-1 et suivants du code de l’urbanisme.
 
 <!-- p. 13 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ###### Figure 2 Enclaves cultivées au sein et en limite de l'enveloppe urbaine à Saint-Lary
 
@@ -384,14 +373,12 @@ ou pâturages en frange urbaine ou au sein de l'enve-loppe urbaine, comme l'illu
 Le mitage est ici entendu comme l’implantation ou la ré-alisation de constructions dispersées dans les ENAF. Ne sont néanmoins pas visés ici les bâtiments agricoles qui sont traités distinctement (cf. infra).
 
 <!-- p. 14 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 ###### aint-Lunaire – PLU – OAP – Avril 2022
 
 ###### Figure 5 Orientation d'aménagement et de programmation (OAP) sur la trame verte et bleue de la commune de Saint-Lunaire
 
 <!-- p. 15 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ###### Figure 6 Vue aérienne d’un territoire présentant du mitage.
 
@@ -414,7 +401,6 @@ Compte tenu de l’absence d’autorisation délivrée anté-rieurement ou post�
 Dans de nombreux cas, le retour à l’état naturel demeure possible. Ce n’est donc que de manière exceptionnelle que ces espaces pourront nécessiter un retraitement afin de les décompter comme « espaces urbanisés », lorsqu’ils en présentent les caractéristiques : densité élevée de constructions nombreuses, implantées de manière continue et formant un ensemble identifié. Tel sera notamment le cas des vastes secteurs d’habitat in-formel observés dans certains territoires d’outre-mer, qui seront considérés comme urbanisés.
 
 <!-- p. 16 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 L’évolution de ces franges, dans la mesure où un espace est renaturé et conduit à une contraction de l’espace ur-banisé, pourra par ailleurs être prise en compte, au titre de la déduction de la consommation rendue possible depuis la loi du 20 juillet 202318.
 
@@ -445,12 +431,10 @@ L’ensemble des espaces en eau à caractère naturel tels que les cours d’eau
 \18. Article 194, III, 5° de la loi Climat et résilience 19. De la même manière, ils ne seront pas pris en compte lors de la projection, si les règles opposables d’un document local en conditionnent l’implantation selon les mêmes critères.
 
 <!-- p. 17 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 Figure 9  Exemple de bâtiments agricoles (serres) situés en zone agricole du PLU, en continuité de la zone urbanisée, et comptabilisés dans les fichiers fonciers comme consommés. De haut en bas : une photographie aérienne, à droite le PLU, le stock de parcelles urbanisées par les fichiers fonciers, la couverture de l’OCSGE.
 
 <!-- p. 18 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 # Définir et observer l’artificialisation nette des sols
 
@@ -491,7 +475,6 @@ d’une surface, passant d’une surface à caractère naturel, agricole ou fore
 \20. Article 192 de la loi Climat et résilience (et 6° bis de l’article L. 101-2 du code de l’urbanisme). 21. L’Observatoire des espaces naturels, agricoles et forestiers (OENAF) avait proposé une définition conventionnelle de l’artificialisation (qui correspond en fait à une définition de la consommation) comme un : « changement d’état effectif d’une surface agricole, forestière ou naturelle vers des surfaces artificialisées, c’est-à-dire les tissus urbains, les zones industrielles et commerciales, les infrastructures de transport et leurs dépendances, les mines et carrières à ciel ouvert, les décharges et chantiers, les espaces verts urbains, et les équipements sportifs et de loisirs y compris des golfs. Les espaces qui subissent une artificialisation ne sont plus disponibles pour des usages tels que l’agriculture, la foresterie ou comme habitats naturels ». La commission générale de terminologie avait repris les grands principes de cette définition en définissant l’artificialisation comme « la transformation d’un sol à caractère naturel ou agricole par des actions d’aménagement, pouvant entraîner son imperméabilisation totale ou partielle » (JO du 16 janvier 2015).
 
 <!-- p. 19 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ###### L’article L.101-2-1 définit aussi l’artificialisation nette :
 
@@ -520,7 +503,6 @@ Les articles L.101-2-1 et R. 101-1 du code de l’urbanisme précisent la conven
 \22. Article L. 101-2-1 du code de l’urbanisme. 23. Créé par le décret n° 2022-763 du 29 avril 2022 relatif à la nomenclature de l'artificialisation des sols pour la fixation et le suivi des objectifs dans les documents de planification et d'urbanisme, et modifié par le décret n°2023-1096 du 27 novembre 2023 relatif à l’évaluation et au suivi de l’artificialisation des sols.
 
 <!-- p. 20 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 ###### Une qualification des surfaces terrestres au vu de l’occupation des sols
 
@@ -550,7 +532,6 @@ Les surfaces terrestres sont qualifiées comme artifi-cialisées ou non artifici
 \24. Désigne la limite la plus extrême que puissent atteindre les plus hautes eaux par temps calme. 25. Pour les milieux marins, le corpus législatif est celui de la Directive-cadre Stratégie pour le milieu marin (Directive 2008/56/CE du Parlement Européen et du Conseil du 17 juin 2008 établissant un cadre d’action communautaire dans le domaine de la politique pour le milieu marin), déclinée dans des plans d’action - les documents stratégiques de façade (voir notamment les articles L. 219-3 et suivants du code de l’environnement) qui portent un objectif de réduction de l’artificialisation des fonds marins conduisant alors à une perte physique d’habitats.
 
 <!-- p. 21 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ###### Une qualification des surfaces à l’échelle infra-parcellaire
 
@@ -583,7 +564,6 @@ La catégorie 4° de la nomenclature qualifie d’artifi-cialisées les surfaces
 \26. http://cnig.gouv.fr/IMG/pdf/pnocsge-10-decembre-20141.pdf. 27. Directive 2007/2/CE du Parlement européen et du Conseil du 14 mars 2007 établissant une infrastructure d’information géographique dans la Communauté européenne (INSPIRE). 28. Ordonnance n° 2010-1232 du 21 octobre 2010 portant diverses dispositions d’adaptation au droit de l’Union européenne en matière d’environnement ; Décret no 2011-127 du 31 janvier 2011 relatif au Conseil national de l’information géographique.
 
 <!-- p. 22 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 pas accueillir une végétation arborée sont présumés avoir une fonctionnalité écologique moindre que les sols qui sont suffisamment épais pour voir se dévelop-per une végétation arbustive voire arborée. Comme le rappelle le CEREMA, « en fonction de chaque type de végétation (herbacée, arbustive, arborée), les be-soins en profondeur de sol ne sont pas les mêmes : par exemple, la profondeur du système racinaire de la pelouse est généralement inférieure à 20 cm, les ra-cines les plus profondes d’un arbre sont aux alentours d’1,20m à 1,50 m, peu de racines dépassent toutefois une profondeur d’1 m (Xie et al., 2020). ». En d’autres termes, la catégorie 4° permet de mettre en avant les espaces de « pleine terre », qui ont possiblement la capacité de remplir tout ou partie des fonctions d’un sol naturel29.
 
@@ -604,7 +584,6 @@ D’autres outils complémentaires à cette nomencla-ture permettent également 
 \29. https://www.cerema.fr/system/files/documents/2022/05/3.5_note_pleine_terre.pdf.
 
 <!-- p. 23 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ###### Un espace aéroportuaire (en rouge, figurent les surfaces artificialisées et en vert celles non artificialisées).
 
@@ -619,7 +598,6 @@ D’autres outils complémentaires à cette nomencla-ture permettent également 
 - Les infrastructures de transport (voies ferrées, ports et zones industrialo-portuaires, aéroports…) : toutes les surfaces bâties, enrobées, stabilisées, compac-tées (comme les pistes, le ballast, la voirie, les bâti-ments…) ainsi que les espaces herbacés attenants à usage d’infrastructure, ou secondaire, ou tertiaire sont considérés comme artificialisés.
 
 <!-- p. 24 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 # Préserver les fonctionnalités écologiques et agronomiques des sols
 
@@ -648,7 +626,6 @@ Il existe une grande diversité de sols représentée dans une carte dynamique d
 \30. https://www.afes.fr/sols-et-definitions/ 31. La publication du CEREMA « La pleine terre, une notion à préciser dans la planification » dresse un état de l’art sur les fonctions des sols. https://www.cerema.fr/system/files/documents/2022/05/3.5_note_pleine_terre.pdf. 32. Article L. 110-1 du code de l’environnement. 33. https://www.geoportail.gouv.fr/donnees/carte-des-sols 34. https://webapps.gissol.fr/georefersols/. 35. https://dw3.gissol.fr/login.
 
 <!-- p. 25 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 Cette carte nationale est complétée par des référen-tiels pédologiques régionaux ou départementaux, toujours à l’échelle 1/250000e, qui constituent une synthèse actualisable des connaissances sur la répar-tition et la nature des grands types de sols.
 
@@ -667,7 +644,6 @@ La loi Climat et résilience a créé un titre IV au Livre II du code de l’env
 \36. La publication du CEREMA « La pleine terre, une notion à préciser dans la planification » dresse un état de l’art sur les fonctions des sols. https://www.cerema.fr/system/files/documents/2022/05/3.5_note_pleine_terre.pdf. 37. Voir not. l’article L. 101-3 du code de l’urbanisme. 38. Article L. 101-2, 6° du code de l’urbanisme. 39. Article L. 241-1 du code de l’environnement : « La politique nationale de prévention et de gestion des sites et sols pollués vise à prévenir et réduire la pollution des sols et des sous-sols et à assurer la gestion des pollutions existantes. Elle participe d’une gestion équilibrée et durable des sols et sous-sols et tient compte des adaptations nécessaires au changement climatique. Elle est définie et mise en œuvre conformément aux principes suivants : 1° La prévention et la remédiation des pollutions et la gestion des risques associés ; 2° La spécificité et la proportionnalité, impliquant une appréciation au cas par cas de la situation de chaque site ; 3° L’évaluation du risque fondée sur les usages du site, la connaissance des sources, vecteurs et cibles d’exposition et le respect de valeurs de gestion conformes aux objectifs nationaux de santé publique. La prévention et la remédiation de la pollution des sols comprennent des mesures destinées à atténuer les effets des processus de dégradation des sols, à mettre en sécurité des sites dont les sols présentent, en surface ou dans le substratum rocheux, des substances dangereuses et à remettre en état et assainir les sols dégradés de manière à leur restituer un niveau de fonctionnalité au moins compatible avec les intérêts mentionnés à l’article L. 511-1, au regard de leur utilisation effective et de leur utilisation future autorisée. Ces mesures tiennent compte de l’impact d’une exploitation humaine des sols sur la libération et la diffusion dans l’environnement de substances dangereuses présentes naturellement dans ces sols. ». 40. Article L. 122-1, III, 3° du code de l’environnement.
 
 <!-- p. 26 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 L’articulation entre les différentes réglementations et stratégies, voire leur mise en cohérence, appelle au-jourd’hui à considérer les sols à travers une approche vo-lumique et par le prisme de leur qualité. La préservation des sols à travers leurs fonctions - telle qu’elle figure dans la loi Climat et résilience - consolide d’ailleurs la recon-naissance des sols comme un milieu en 3 Dimensions et pas seulement comme une surface en deux dimensions.
 
@@ -690,7 +666,6 @@ La définition des fonctions des sols retenue s’appuie sur plusieurs rapports 
 \41. Le référentiel est accessible ici : https://www.indre-et-loire.gouv.fr/index.php/Actions-de-l-Etat/Amenagement-du-territoire-construction-logement/Urbanisme-et-habitat/Planification-territoriale/Referentiel-sols-vivants 42. Il est possible que les connaissances sur les sols mettent en avant dans les années à venir l’importance de certaines fonctions. 43. Comme le rappelle le CEREMA, « À l’échelle globale, les sols et les forêts stockent, sous forme de biomasse vivante ou morte, 3 à 4 fois plus de carbone que l’atmosphère. L’artificialisation des sols déstocke rapidement et de manière importante le carbone contenu dans les 30 premiers cm du sol, sous l’action des travaux de terrassements et d’imperméabilisation. D’après Geissen et al. (2013), décaper le sol de surface entraîne une diminution de 88 % à 94 % du stock de carbone dans les sols. À l’inverse, le processus de reconstitution du stock carbone à la suite d’un changement d’affectation des sols nécessite plusieurs dizaines d’années. » https://www.cerema.fr/system/files/documents/2022/05/3.5_note_ pleine_terre.pdf. 44. 90 % des organismes vivants des écosystèmes terrestres passent tout ou partie de leur vie dans les sols. 45. Voir not. les articles L.111-18-1, L.111-19, L.141-3, L.141-15 ou R. 111-14. 46. A titre d’exemple s’agissant des zones agricoles protégées, au R. 425-20 du code de l’urbanisme. 47. https://artificialisation.developpement-durable.gouv.fr/bibliographie/propositions-gestion-durable-des-sols-cgaaer-cgedd 48. https://www.inrae.fr/actualites/sols-artificialises-processus-dartificialisation-sols.
 
 <!-- p. 27 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ###### de l’artificialisation des sols (« land take ») et même de leur imperméabilisation (« soil sealing »).49
 
@@ -705,7 +680,6 @@ Ces deux fonctions, tant écologique qu’agrono-mique, étaient déjà reconnue
 Les fonctions agronomiques de sols mettent, quant à elles, en avant la valeur et le potentiel des sols, au regard de leur fonction productive et nourricière (dé-livrance de denrées alimentaires). Elles s’apparentent à l’usage primaire, qui correspond notamment aux ac-tivités agricoles.
 
 <!-- p. 28 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 Dans la définition qu’il donne de l’artificialisation des sols, le code de l’urbanisme écarte les atteintes non substantielles ou réversibles car le choix de certaines pratiques de gestion ou de certaines techniques d’aménagement ou de construction permettent dé-sormais d’éviter ou de réduire les atteintes aux fonc-tions d’un sol, voire de les restaurer à court terme. C’est le sens de la mention « durable ». La qualifica-tion des atteintes substantielles50, estimées durables, sans en préciser la durée, dépend de :
 
@@ -744,7 +718,6 @@ Les deux indices sont représentés par deux cartes dif-férentes, l’une pour 
 \50. La notion de « dégradation substantielle » est déjà présente dans le code l’environnement, notamment à l’article L. 173-3 pour évoquer les atteintes portées à la faune, à la flore, à la qualité de l’eau, du sol et de l’eau. 51. https://www.cerema.fr/fr/actualites/projet-muse-integrer-multifonctionnalite-sols-documents.
 
 <!-- p. 29 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ###### Multifonctionnalité potentielle des sols : Le cas de Nantes Métropole
 
@@ -759,7 +732,6 @@ Ainsi, pour améliorer la prise en compte des sols, le constat a été fait de l
 Un autre outil d’aide à la décision, DESTISOL, financé par l’ADEME et développé par SCE, le LSE (Laboratoire Sols et Environnement UMR 1120 Université de Lorraine/IN-RAE) et le CEREMA, vise la promotion de la préservation des sols urbains et de leur multifonctionnalité. L’objec-tif est de permettre aux aménageurs de mieux prendre en compte, dans leur réflexion amont d’aménagement, les caractéristiques techniques des sols (contraintes,
 
 <!-- p. 30 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 ###### opportunités) et les services qu’ils rendent dans le but d’atteindre une adéquation optimale entre potentiali-tés, couverture et usages des sols en place.
 
@@ -780,7 +752,6 @@ Tous les types de sol Aménagement urbain Parcelle (maximum 5 ha) Amont des choi
 L’utilisateur peut ainsi comparer plusieurs scénarii et faire les choix d’aménagement qui lui semblent les plus pertinents en fonction des objectifs poursuivis par le projet et des caractéristiques des sols en place, évitant ainsi des surcoûts potentiels associés au remaniement des sols du site à aménager.
 
 <!-- p. 31 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 Figure 11  Exemple de mise en forme des résultats de Destisol concernant la compatibilité sol-couverture.
 
@@ -793,7 +764,6 @@ D’autres initiatives, financées notamment dans le cadre de programmes de rech
 Ces indicateurs sont des outils au service d’une vision stratégique territoriale ou opérationnelle qui a voca-tion à conjuguer, sous l’impulsion de l’objectif ZAN, sobriété foncière et multifonctionnalité des sols.
 
 <!-- p. 32 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 Mettre à disposition les données publiques et outils d’observation de la consommation d’espaces et de l’artificialisation des sols
 
@@ -814,14 +784,12 @@ et inconnu) s’ajoutent maintenant deux nouvelles destinations (ferroviaire et 
 \53. Article 206 de la loi Climat et résilience - article L. 2231-1 du CGCT 54. MAJIC : mise à jour des informations cadastrales. 55. La procédure d’obtention est détaillée ici.
 
 <!-- p. 33 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ###### Figure 13 Flux de consommation d’espace (en orangé) issus des fichiers fonciers représenté à la parcelle cadastrale sur une période donnée. En grisé, le stock de consommation d’espace antérieur à une date donnée.
 
 ###### Figure 14 Flux de consommation d’espace issus des fichiers fonciers représenté à la maille communale à gauche. À droite, les flux de consommation d’espace téléchargeables sous forme de tableur à partir du portail de l’artificialisation des sols.
 
 <!-- p. 34 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 Le CEREMA produit également des millésimes de don-nées de consommation d’espace issues des « fichiers fonciers » à la maille communale. Ces derniers sont mis à disposition gratuitement sur le portail de l’arti-ficialisation des sols56, accompagnés de la méthodolo-gie du CEREMA57 pour les créer.
 
@@ -846,7 +814,6 @@ Le territoire national est en effet régulièrement cou-vert par des photographi
 \56. Lien vers les données de consommation d’espace issues des « fichiers fonciers » : https://artificialisation.developpement-durable.gouv. fr/visualiser-les-donnees-consommation-despaces-naf. 57. Lien vers la méthodologie du CEREMA pour créer les données de consommation d’espace issues des « fichiers fonciers » : https://artificialisation.developpement-durable.gouv.fr/methodologie-production-des-donnees 58. Ces données traduisent les flux de consommation annuelle et non le stock d’espaces urbanisés à un instant donné. 59. Tous les 3 ans en moyenne. 60. À l’exception de l’année 2010.
 
 <!-- p. 35 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 #### La mise à disposition de données d’occupation des sols à grande échelle (OCSGE) pour suivre le rythme d’artificialisation des sols
 
@@ -865,12 +832,10 @@ Les conventions de mesure du standard CNIG, reprises par l’OCSGE, établissent
 Par exemple, pour un aéroport, l’occupation va distin-guer les hangars, des pistes revêtues et des étendues herbacées environnantes, quant à l’usage, il englobera l’ensemble de ces objets dans une même entité « trans-ports aériens ».
 
 <!-- p. 36 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 ###### NOMENCLATURE EN DEUX DIMENSIONS (COUVERTURE/USAGE) DE L’OCSGE
 
 <!-- p. 37 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 Pour la première étape de production, le processus de  production de l’OCSGE fait appel à des procédés d’intelligence artificielle (IA) de type « deep learning » pour classifier la couverture (ou occupation). Une ex-périmentation a eu lieu sur Arcachon en 2021, et un département pilote (le Gers) a été produit en 2022. Ce prototypage a permis d’optimiser la chaîne de produc-tion actuelle afin de parvenir à une automatisation la plus grande possible.
 
@@ -897,7 +862,6 @@ La production de l’OCSGE est intégralement financée par l’État, notamment
 \62. Spécifications de l’OCSGE : https://geoservices.ign.fr/sites/default/files/2022-11/DC_OCS_GE_1-1.pdf.
 
 <!-- p. 38 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 ###### Ortho 2019 Zones bâties Zones imperméables
 
@@ -908,7 +872,6 @@ La production de l’OCSGE est intégralement financée par l’État, notamment
 Lieu : AUCH - Date : 2019 Les modèles IA entraînés en amont permettent de détecter automatiquement la couverture du sol à partir des images aériennes, on parle de carte de prédiction. Les informations sur la couverture du sol sont associées par la suite à d’autres bases de données géographiques IGN : base de données topographiques (BD TOPO), base de données forêt (BD Forêt), Registre parcellaire graphique (RPG). Ces bases de données servent à produire une première version d’occupation du sol, issue d’un traitement 100 % automatique.
 
 <!-- p. 39 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 ###### Surface d'eau Arboré Herbacé
 
@@ -919,7 +882,6 @@ Lieu : AUCH - Date : 2019 Les modèles IA entraînés en amont permettent de dé
 Enrichissement et correction par des photo-interprètes. Ce premier jeu de données « tout automatique » fait l’objet d’un contrôle et de correction par photo-interprétation. À la fin de cette étape, l’occupation des sols devient complète et prête à être exploitée. Source : IGN, 2022, Cartographier l’anthropocène
 
 <!-- p. 40 -->
-<!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
 
 ###### De gauche à droite : vue aérienne (photographie), couche cartographie OCSGE (représentant la couverture des sols)
 
@@ -928,7 +890,6 @@ Enrichissement et correction par des photo-interprètes. Ce premier jeu de donn�
 Lieu : AUCH - Date : 2019 Dans le cadre de l’Observatoire de l’artificialisation des sols de la Direction générale de l’aménagement, du logement et de la nature (DGALN), l’IGN, en collaboration avec le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema) et l’Institut national de la recherche pour l’agriculture, l’alimentation et l’environnement (INRAe), produit un référentiel de données géographiques pour décrire l’occupation et l’usage des sols. Ce programme ambitieux, mené en concertation avec les territoires, répond à l’objectif à terme de « zéro artificialisation nette » (ZAN) de la loi climat et résilience, et permet d’observer finement les territoires et leurs évolutions en fournissant des informations et chiffres clés sur l’artificialisation constatée. Source : IGN, 2022, Cartographier l’anthropocène
 
 <!-- p. 41 -->
-<!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
 
 © IGN
 

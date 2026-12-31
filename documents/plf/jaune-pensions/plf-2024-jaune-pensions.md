@@ -178,14 +178,12 @@ D/ Séries sur la situation financière et démographique des régimes de retrai
 E/ Glossaire……………………………………………………………………………………….252
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 6 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
 # Partie I La retraite des agents publics : un enjeu déterminant pour les finances publiques
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 7 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -358,7 +356,6 @@ Nota : (1) Pour des questions de lisibilité, la proportionnalité entre la dép
 [^1]: 1 Hors contrats aidés, chiffres DGAFP à fin 2021 issus de la publication « Evolution des effectifs de la fonction publique en 2021 », stats rapides de juin 2023.
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 8 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -407,7 +404,6 @@ Les trois régimes de retraite, dits « complets » ou « intégrés »5, de la 
 [^2]: 2 DGFiP - Service des retraites de l'Etat 3 Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. 4 Source : Siasp, Insee. Traitement DGAFP – Dessi, « Figure 2.1-1 : Effectifs physiques, effectifs en équivalent temps plein (ETP) et équivalent temps plein annualisé (EQTP) par statut des agents dans les trois versants de la fonction publique » du rapport annuel sur l’état de la fonction publique 2023. Il ne s’agit ici que des agents contractuels de droit public, les agents contractuels de droit privé étant affiliés pour la part complémentaire à l’Agirc-Arrco et considérés hors champ de ce rapport. Le champ des agents contractuels est un peu plus restreint que le champ des « agents non titulaires », ce dernier incluant également les agents sous statuts ou contrats particuliers (notamment les apprentis, les enseignants et documentalistes des établissements privés sous contrat, les ouvriers d’État, des médecins hospitaliers, les assistants maternels et familiaux), soit 0,4 million de personnes (Figure 2.1-1 également). L’effectif total de cotisants de l’Ircantec (3,04 millions en 2021) inclut d’autres agents publics (élus locaux, titulaires de la FPT occupant un emploi à temps non complet de moins de 28 heures par semaine, etc.) et les anciens agents contractuels qui ont poursuivi leur carrière dans d’autres voies sans avoir encore liquidé leur droit à retraite de l’Ircantec. 5 Ces régimes sont définis comme « complets » parce qu’ils ne sont pas associés à un régime de retraite complémentaire obligatoire. Dans la nomenclature de la Commission des comptes de la sécurité sociale (CCSS), ils sont comptabilisés comme des « régimes de base ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 9 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -444,7 +440,6 @@ Chacun de ces régimes fait l’objet d’une fiche de présentation dans le rap
 [^6]: 6 Les salariés non-cadres étaient affiliés à l’Arrco. Les salariés cadres l’étaient à l’Arrco et à l’Agirc. Ces deux régimes ont fusionné au 1er janvier 2019. 7 C’est-à-dire les salariés du secteur d’activité de la production et de la distribution d’énergie (électricité et gaz naturel) des grandes entreprises (EDF SA, ERDF, GrDF, RTE, Engie, GRT gaz) et des plus petites entités (entreprises locales de distribution, producteurs indépendants…) 8 Les régimes de base sont présentés dans la version du rapport publiée en septembre, les régimes complémentaires sont ajoutés dans la version du rapport publiée en novembre.
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 10 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -459,7 +454,6 @@ Les cotisants de l’ex-RSI sont intégrés au régime général.
 Source : Abrégé statistique de la CNAV 2022.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 11 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -487,7 +481,6 @@ Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régi
 [^9]: 9 L’Agirc et l’Arrco ont fusionné au 1er janvier 2019. Les 10 régimes complémentaires des dix sections de la CNAVPL sont comptabilisés séparément. 10 Ce nombre de onze régimes spéciaux de retraite n’inclut pas les régimes du Port Autonome de Strasbourg, la Cavimac et la CRPCEN, qui sont parfois présentés comme des régimes spéciaux bien que non mentionnés à l’article L. 711-1. 11 Pour cela, on considère que le régime additionnel de la fonction publique (RAFP) n’est pas un régime complémentaire ; en effet, il porte sur une assiette de cotisation très spécifique, distincte de l’assiette de cotisation des régimes de base de la fonction publique. 12 Contrôleurs aériens, agents des égouts, policiers, douaniers, et agents pénitenciers. 13 Le régime de retraite des militaires est parfois considéré comme un régime séparé de celui des titulaires civils, du fait des droits très dérogatoires dont bénéficient les militaires. Les personnels militaires sont tous affiliés au régime de la FPE, qu’ils soient des contractuels (militaires du rang et une partie des sous-officiers et officiers) ou des militaires de carrière (la plupart des sous-officiers et des officiers).
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 12 -->
 
 <!-- tableau id=p012-t097 pages=12 -->
 - **Titre** : PARTIE I : ENJEUX FINANCIERS
@@ -534,7 +527,6 @@ Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régi
 [^14]: 14 Les élus locaux ne sont affiliés à la Cnav qu’en cas de cessation de leurs autres activités professionnelles.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 13 -->
 
 <!-- tableau id=p013-t097 pages=13 -->
 - **Titre** : PARTIE I : ENJEUX FINANCIERS
@@ -555,7 +547,6 @@ Les régimes de retraite subventionnés par l’État sont pour la plupart ancie
 Les caractéristiques démographiques de ces régimes sont proches, et marquées par un fort déséquilibre cotisants / pensionnés. Ce déséquilibre est maximal pour des régimes fermés depuis de nombreuses années comme celui de la SEITA. Il est très important, et le sera de plus en plus, dans les régimes fermés récemment comme celui de la SNCF (fermé aux nouveaux entrants depuis le 1er janvier 2020) ou, plus récemment depuis la LFRSS pour 2023, dans les régimes de la RATP, des IEG où clercs de notaires (fermé aux nouveaux entrants depuis le 1er septembre 2023). Le régime des Marins, qui n’a pas été réformé, est également dans une situation démographique déséquilibrée. Ces régimes sont donc dans l’impossibilité de s’autofinancer et doivent faire appel à la solidarité nationale.
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 14 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -584,7 +575,6 @@ bénéficient d’une subvention versée par la mission Culture jusqu’en 2023 
 perçoit pas de subvention budgétaire mais il bénéficie des recettes de la contribution tarifaire d’acheminement (CTA) qui est une taxe assise sur la part fixe du tarif d’acheminement de l'énergie (gaz et électricité), soit 1,671 Md€ en 2022 ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 15 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -599,7 +589,6 @@ Par ailleurs, en termes d’affectations de taxe, deux régimes, qui ne sont pas
 En 2022, la dépense totale de l’État vers les régimes de retraite, hors financements du CAS Pensions, représentent ainsi 11,3 Md€, dont 5,9 Md€ de subventions et 5,4 Md€ de taxes affectées.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 16 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -622,7 +611,6 @@ Nota : Le rapport annuel de performances du compte d’affectation spéciale « 
 [^15]: 15 Nota : les montants pour la CNRACL sont présentés en comptabilité en droits constatés (les montants perçus au cours de l’année N au titre de l’année N-1 sont comptés dans l’année N-1) alors que les valeurs pour l’État sont en comptabilité budgétaire (les recettes de l’année N sont comptabilisées dans tous les cas en année N).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 17 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -641,7 +629,6 @@ En revanche, les départs en retraite des fonctionnaires civils en 2022, autour 
 La croissance des dépenses de pensions des fonctionnaires territoriaux et hospitaliers (vieillesse et invalidité), structurellement plus dynamique que celle des fonctionnaires d’État (+6,1 % par an depuis 1990 contre +4,3 % pour le régime FPE), continue sa hausse (+6,8% en 2022 suite à +3,6 % en 2021). En 2022, environ 24,5 Md€ de pensions ont été servies aux pensionnés de la CNRACL. Cette dynamique élevée de la dépense de pension s’explique en
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 18 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -658,7 +645,6 @@ Depuis que les pensions des agents publics sont revalorisées selon les mêmes r
 [^16]: 16 Les pensions des agents publics sont indexées sur les prix depuis 2003, comme pour les pensions de base des salariés du secteur privé (avant 2003, leur revalorisation était liée à celle du traitement indiciaire des actifs).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 19 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -677,7 +663,6 @@ Les dépenses de pensions des fonctionnaires territoriaux et hospitaliers progre
 L’évolution des dépenses de pensions des ouvriers d’État est plus lente (+1,9 % par an en moyenne depuis 1990), en raison de la décroissance des effectifs de pensionnés (-0,5 % en moyenne par an), qui compense partiellement la hausse de la pension moyenne (+1,4 % par an en moyenne depuis 1990).
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 20 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -696,7 +681,6 @@ Figure 6 : Recettes de cotisations de la CNRACL et du FSPOEIE, et leurs détermi
 Source : Caisse des dépôts et consignations.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 21 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -711,7 +695,6 @@ Entre 2006 et 2022, 12 % de la progression des dépenses du budget général de 
 [^17]: 17 Cf. section II.2.a
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 22 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -732,7 +715,6 @@ La valeur des engagements dépend de façon sensible du taux d’actualisation r
 [^18]: 18 Depuis le CGE 2020, les engagements de retraite des fonctionnaires civils et des militaires sont présentés y compris La Poste. 19 Entre 0,00 % et 1,50 %, net de l’inflation. 20 Taux OAT€i 2036 au 31/12/2022. Les OAT€i (Obligations assimilables du Trésor indexées) sont retenues par convention en tant que références d’actualisation pour le calcul des engagements de l’État et diffèrent selon la duration du dispositif. Pour les engagements dont la duration est supérieure à 10 ans, le taux de rendement de l’OAT€i 2036 au 31/12/2022 est de 0,91 %. Pour les engagements dont la duration est inférieure à 10 ans, le taux de rendement de l’OAT€i 2029 au 31/12/2022 est de 0,59 %.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 23 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -762,7 +744,6 @@ A l’horizon 2070, le besoin de financement cumulé actualisé au taux de 0,91 
 Ce déséquilibre s’explique principalement par le passage à des hypothèses de mortalité plus élevées à travers la prise en compte de l’hypothèse haute de mortalité des prévisions Insee 2013-2070, comme pour le rapport du Conseil d’orientation des retraites (COR) de juin 2021, par anticipation de la révision des hypothèses démographiques de l’Insee de novembre 2021.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 24 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -798,7 +779,6 @@ Depuis l’exercice 2007, et quoique l’État n’ait pas d’obligation d’é
 Les méthodes d’évaluation utilisées sont similaires aux normes régissant les engagements de retraites de l’État (la norme n°13 pour le calcul d’engagements en groupe fermé, par unités de crédit projetées, et la norme n°1 pour le besoin de financement actualisé en groupe ouvert).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 25 -->
 
 PARTIE I : ENJEUX FINANCIERS
 
@@ -845,12 +825,10 @@ La valeur des engagements dépend de façon sensible du taux d’actualisation r
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 26 -->
 
 # Partie II Présentation des régimes de retraite des personnels de la fonction publique
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 27 -->
 
 ### Les personnels de la fonction publique cotisent à plusieurs régimes de retraite
 
@@ -880,7 +858,6 @@ Les règles de cotisation et de prestation des deux régimes intégrés sont ide
 [^21]: 21 Pour l’Ircantec, le montant indiqué correspond aux charges techniques du régime.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 28 -->
 
 ##### - Le régime de la fonction publique de l’État concerne les fonctionnaires de l’État, les
 
@@ -901,7 +878,6 @@ La gestion administrative de ce fonds sans personnalité morale est déléguée 
 [^22]: 22 Le taux de cotisation salariale applicable aux agents affiliés au régime des pensions civiles et militaires de retraite converge progressivement, depuis 2010, vers celui du régime général, conformément à la loi portant réforme des retraites du 9 novembre 2010 (cf. Partie III). Il était de 10,83 % en 2019, 10,56 % en 2018, 10,29 en 2017, 9,94 % en 2016 et de 9,54 % en 2015 pour ne citer que les années les plus récentes. 23 À compter du 1er janvier 2012, le taux de contribution patronale des ouvriers d’État est arrimé à celui en vigueur au régime général pour un salarié non cadre sur la première tranche (cotisation employeur de droit commun, part patronale de la cotisation ARRCO et taux employeur AGFF), conformément au décret n°2008-1328 du 15 décembre 2008 modifié.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 29 -->
 
 leur complémentaire, à l’Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec) lorsque leur contrat de travail est de droit public ou l’Agirc-Arrco lorsque leur contrat de travail est de droit privé.
 
@@ -912,7 +888,6 @@ L’assiette de cotisation est constituée de la rémunération répartie en deu
 [^24]: 24 Montant du plafond de la sécurité sociale 2022 : 3 428 € mensuels soit 41 136 € annuels. 25 Les taux sont fixés par l'article 7 du décret n°70-1277 du 23 déc. 1970. Le taux d'appel (125 %) est fixé par l'article 9 bis de l'arrêté du 30 décembre 1970.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 30 -->
 
 #### Les régimes des agents publics ont initié une convergence sur les régimes de droit commun.
 
@@ -933,7 +908,6 @@ La comparaison des taux de cotisations salariale et patronale des différents r�
 -L’assiette des régimes de fonctionnaires titulaires est limitée au seul traitement de base, auquel s’ajoutent dans quelques rares cas certaines rémunérations accessoires soumises alors à une retenue pour pension spécifique (NBI, primes de sujétion spéciale…). Au régime général et à l’Agirc-Arrco, l’assiette n’exclut pas d’élément de la rémunération mais est déterminée par tranches et en fonction du plafond de la sécurité sociale. L’assiette de cotisations de l’Ircantec est également constituée de la totalité de la rémunération à l’exclusion des éléments à caractère familial, répartie sur deux tranches et dans la limite de huit fois le plafond de la sécurité sociale. Quant à l’assiette de cotisation des ouvriers d’État, elle inclut la totalité de leur rémunération, sans plafond.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 31 -->
 
 La loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites prévoit la convergence du taux de retenue pour pension des fonctionnaires sur les taux en vigueur dans les régimes de droit commun, dans un souci de plus grande équité entre salariés du privé et fonctionnaires. Ainsi, le décret n° 2010-1749 du 30 décembre 2010, dans sa version initiale, prévoit un relèvement du taux de la retenue pour pension de + 0,27 % par an jusqu’à atteindre le niveau de 10,55 % en 2020, soit le taux global appliqué sous plafond de la sécurité sociale qui était alors prévu pour les salariés affiliés aux régimes de droit commun.
 
@@ -961,7 +935,6 @@ Le taux de cotisation salariale des fonctionnaires demeure cependant inférieur,
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 32 -->
 
 Concernant les agents contractuels de la fonction publique, le taux de cotisation salariale applicable (régime général + taux de la tranche A de l’Ircantec), égal à 9,00 % en 2010, converge également vers celui du régime commun du fait du relèvement progressif du taux de cotisation salarial à l’Ircantec sous 1 PASS, programmé par le décret n° 2008-996 de 2011 à 2017. En 2017, le taux de cotisation de la tranche A a ainsi atteint 2,80 %, portant le taux global applicable à la rémunération sous le PASS des agents contractuels de la fonction publique à 10,10 % en 2017. Ce taux demeure 1,21 point inférieur au taux applicable sous 1 PASS aux salariés affiliés aux régimes de droit commun (Cnav + Agirc-Arrco).
 
@@ -976,14 +949,12 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 [^26]: 26 Pour les fonctionnaires civils en détachement ou mis à disposition auprès de la fonction publique hospitalière ou territoriale à compter du 1er janvier 2020, ou renouvelés après cette date, le décret du 15 novembre 2019 prévoit que le taux de contribution pour les employeurs est abaissé au niveau du taux CNRACL, soit 30,65 % en 2022.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 33 -->
 
 -Le taux de cotisation au FSPOEIE, stable à 10,34 % entre 1991 et 1998, puis à 24 % entre 1999 et 2008, augmente régulièrement depuis. Le décret n° 2011-2079 du 30 décembre 2011 prévoit, à compter du 1er janvier 2012, une indexation de ce taux sur les taux de contribution employeur du régime général. Ce taux a atteint 35,01 % en 2019, après 34,63 % en 2017 et 2018, 34,51 % en 2016 et 34,28 % en 2015.
 
 -Les taux de cotisation employeur du régime général ont été assez stables dans le temps : les taux de 8,2 % sur le salaire limité au PASS et de 1,6 % sur la totalité du salaire ont été en vigueur de 1991 à 2005. Le taux principal de 8,2 % a été porté à 8,3 % en 2006 puis a connu quelques relèvements rapprochés entre 2012 et 2016 pour atteindre aujourd’hui 8,55 %. Le taux non créateur de droit est pour sa part passé de 1,60 % en 2010 à 1,90 % depuis 2017. En revanche, dans le même temps, les taux en vigueur dans les régimes complémentaires de droit commun Arrco et Agirc ont beaucoup progressé (pour un non-cadre, le taux appliqué à la rémunération sous plafond est passé de 3,0 % en 1961 à 5,7 % en 2010, puis 5,78 % en 2014, et 5,85 % en 2015). Depuis 2019 et la fusion Agirc-Arrco, le taux de cotisation patronale sous le plafond de la sécurité sociale s’élève à 6,01 %. S’agissant de l’Ircantec, le taux de cotisation patronale sous plafond de la sécurité sociale qui était de 3,38 % depuis 1992, a été porté à 3,41 % en 2011 et 3,53 % en 2012. Dans une logique similaire à celle de l’Agirc-Arrco, il a été augmenté progressivement jusqu’à 4,20 %, en 2017.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 34 -->
 
 <!-- tableau id=p034-t114 pages=34 -->
 - **Titre** : Tableau 12 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
@@ -1023,7 +994,6 @@ Par définition, un individu est dit polypensionné lorsqu'il perçoit des pensi
 En 2016, d’après l’échantillon inter régimes de retraités (EIR), la proportion de polypensionnés, parmi les agents publics âgés de 60 ans ou plus pensionnés des différents régimes, varie de près de 41 % (pour l’Ircantec) à 77 % (pour le FSPOEIE), contre près de 38 % au sein du régime général.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 35 -->
 
 Dans le détail, les pensionnés civils de la fonction publique de l’État (anciens titulaires) et de l’Ircantec (anciens contractuels) se caractérisent par une faible proportion de polypensionnés (inférieure à 50 %) tandis que les pensionnés militaires, les pensionnés des versants hospitalier et territorial de la fonction publique ainsi que les anciens ouvriers d’État se distinguent par une forte proportion de polypensionnés (supérieure à 60 %, cf. graphique ci-dessous).
 
@@ -1084,7 +1054,6 @@ Lecture : Parmi les retraités du régime général, 62% sont monopensionnés, c
 * Le régime complémentaire de l’Ircantec concerne les contractuels des trois versants de la fonction publique, les titulaires de la FPT travaillant moins de 28 heures hebdomadaires ainsi que les salariés des entreprises publiques ou semi-publiques.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 36 -->
 
 La part des polypensionnés parmi les femmes est sensiblement inférieure à celle parmi les hommes, dans l’ensemble des régimes de la fonction publique. Ceci témoigne d’une disparité importante de la mobilité au cours de la carrière professionnelle passée selon le sexe. Parmi les pensionnés du régime de la CNRACL, il y a ainsi une proportion deux fois plus faible de mono pensionnés parmi les hommes (15,4 %) que parmi les femmes (30,1 %, cf. graphique 15).
 
@@ -1143,7 +1112,6 @@ Aucun pensionné ne cumule une pension civile de l'État et une pension de la CN
 Entre 6 % et 13 % des pensionnés des régimes de retraite des fonctionnaires des trois versants de la fonction publique, des militaires et des ouvriers d'État cumulent aussi en parallèle une pension de l’Ircantec. Une proportion non négligeable de pensionnés, allant de 6% (parmi les pensionnés civils de l'État) à 16 % (parmi ceux de l’Ircantec), bénéficie également d'une pension auprès de la Mutualité sociale agricole (MSA).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 37 -->
 
 ### Le régime de retraite de la fonction publique d’État
 
@@ -1162,7 +1130,6 @@ Source : RAP 2022 – Mission « Pensions »
 En 2022, les dépenses du CAS Pensions se sont élevées à 62,3 milliards d’euros. Le programme 741 retrace le régime de retraite et d’invalidité des militaires et des titulaires de la fonction publique de l’État et constitue l’essentiel (58,8 Md€) des dépenses du CAS. Le programme 742 retrace le régime de retraite des ouvriers des établissements industriels de l’État (2,0 Md€). Enfin, le programme 743 est un « programme-miroir » qui permet de retracer des dépenses de retraite déjà inscrites dans le budget général : pensions militaires d’invalidité et retraites du combattant financées par le programme 169 (95 % du P743), retraite des sapeurs-pompiers professionnels de la fonction publique territoriale, médaille militaire et légion d’honneur, etc.
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 38 -->
 
 (financés par les programmes 216, 161, 129, 195 et 198). Le programme 743 reçoit des transferts du budget général et porte la dépense finale (1,5 Md€).
 
@@ -1187,7 +1154,6 @@ Le programme 741 comporte, en dépenses :
 [^27]: 27 L’article 54 de la LOLF précise que « le compte général de l’État (…) comprend (…) une évaluation des engagements hors bilan de l’État » dans son annexe. La norme 13 du recueil des normes comptables de l’État prévoit, quant à elle, la mention des engagements de retraite de l’État dans l’hors-bilan du compte général de l’État.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 39 -->
 
 -Les dépenses d’affiliations rétroactives prévues par l’article L. 65 du code des pensions civiles et militaires de retraite pour les agents ne remplissant pas la clause de stage (nombre minimal d’années de service, qui a été réduit de quinze à deux ans, par la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites pour les fonctionnaires civils radiés des cadres à compter du 1er janvier 2011 et par la loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraite pour les militaires engagés à partir du 1er janvier 2014).
 
@@ -1204,7 +1170,6 @@ Source : RAP 2022 – Mission « Pensions »
 Aux termes de la LOLF, un CAS doit être équilibré à tout instant : l’article 21 dispose que « en cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total des recettes constatées ». La dépense est également limitée par les autorisations parlementaires. Au final, la dépense autorisée à partir d’un CAS est à la fois limitée par :
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 40 -->
 
 -Le montant des « recettes constatées », entendu comme la somme des recettes encaissées au cours de l’année et le solde budgétaire cumulé du compte au 31 décembre de l’année précédente,
 
@@ -1221,7 +1186,6 @@ Enfin, la ponctualité du versement des cotisations par les employeurs constitue
 [^28]: 28 Les taux ont été fixés par le décret n° 2012-1507 du 27 décembre 2012, auquel le décret n°2013-1064 du 25 novembre 2013 n’a apporté qu’une dérogation temporaire pour le mois de décembre 2013. 29 L’évolution des taux de cotisation relatifs au régime des pensions civiles et militaires de l'État est présentée en annexe (tableau D-2). 30 Le principal avantage spécifique de retraite est la jouissance anticipée de la pension, qui permet, par exemple, à un militaire non-officier radié au terme de 17 années de services de jouir immédiatement de sa pension militaire.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 41 -->
 
 Pensions, ont été publiés fin 2018, rapprochant ainsi les règles de fonctionnement du régime des retraites de l’État de celles des autres régimes, organisés en caisse.
 
@@ -1247,7 +1211,6 @@ Le montant correspondant au solde budgétaire cumulé ne traduit pas une immobil
 Le régime de retraite des fonctionnaires de l’État, des militaires et des magistrats, ainsi que les régimes d’invalidité civils et militaires, sont gérés par la direction générale des finances publiques (DGFiP). En termes opérationnels, le SRE, intégré à la DGFiP depuis 2009, tient les comptes individuels de retraite (CIR), calcule les pensions de retraite et d’invalidité, assure le suivi des actions correspondantes du compte d’affectation spéciale Pensions (62,3 Md€ de dépenses en 2022, dont 58,8 Md€ pour le régime des fonctionnaires de l’État) et réalise l’information des assurés. Le paiement des pensions et la relation avec les retraités sont assurés par les centres de gestion et de services retraite (CGR-CSR) du réseau territorial de la DGFiP, mission animée par le service des retraites de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 42 -->
 
 Aujourd'hui, toutes les pensions sont liquidées par le SRE sur la base des comptes individuels de retraite (CIR), mis à jour par les employeurs. L'alimentation des comptes est devenue mensuelle pour tous les employeurs civils afin d'améliorer la qualité de l'information délivrée aux agents publics. En parallèle, le SRE réalise annuellement une analyse de la qualité des données contenues dans les CIR. Cette campagne adopte une approche pédagogique et incitative conduisant à l’amélioration de la qualité des CIR par les employeurs de leur propre initiative ou en adoptant des plans d’actions de résolution d’anomalies. Des pénalités peuvent également être adressées aux employeurs en cas de qualité insuffisante.
 
@@ -1262,7 +1225,6 @@ Le SRE propose également une information régulière à l’assuré tout au lon
 Enfin, la diffusion statistique en ligne sur le portail retraitesdeletat.gouv.fr a été étendue en 2021 avec l’ajout de nouveaux indicateurs. Par ailleurs, afin de participer à la diffusion des données publiques (open data), le SRE met également à disposition sur le site data.economie.gouv.fr des cubes de données à télécharger concernant les principaux dispositifs gérés par le SRE.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 43 -->
 
 Régime de retraite et d’invalidité des fonctionnaires civils et militaires de l’État
 
@@ -1285,7 +1247,6 @@ Régime de retraite et d’invalidité des fonctionnaires civils et militaires d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 44 -->
 
 <!-- tableau id=p044-t096 pages=44 -->
 | Dépenses (2022) | 58,8 Md€ de dépenses totales dont 58,1 Md€ de prestations. | Solde de l’exercice 2022 du régime (P741) : -0,55 Md€ (Solde cumulé fin 2022 : +8,9 Md€) Dépenses du régime (2022, total de 58,8 Md€) Recettes du régime (2022, total de 58,3 Md€) |
@@ -1297,7 +1258,6 @@ Régime de retraite et d’invalidité des fonctionnaires civils et militaires d
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 45 -->
 
 ### Le régime de retraite des fonctionnaires hospitaliers et territoriaux
 
@@ -1318,7 +1278,6 @@ Les 16 membres du conseil d’administration sont élus directement tous les six
 [^31]: 31 Lorsqu’ils occupent un emploi à temps non complet de moins de 28 heures hebdomadaires, les agents sont affiliés au régime général et à l’Ircantec. 32 Prélèvement sur le produit des retenues salariales et contributions employeurs, au taux maximum de 0,8 % pour le fonds d’action sociale (arrêté du 2 mai 2007) et au taux de 0,1 % (inchangé depuis 2006) pour le fonds de prévention (arrêté du 17 septembre 2003). 33 Le taux de cotisation salariale tient compte de l’impact de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites qui prévoit un relèvement du taux de la cotisation salariale de + 0,27 % par an. De surcroît, le décret n° 2012-847 du 2 juillet 2012 relatif à l’âge d’ouverture du droit à pension de vieillesse prévoit l’augmentation des taux de cotisations salariale et patronale afin de financer l’élargissement du dispositif « carrières longues ». Aussi, à la hausse des taux prévue par le décret n° 2010-1749 du 30 décembre 2010, s’ajoute une augmentation de 0,05 point par an à compter de 2014. Comme prévu dans le cadre la dernière réforme des retraites de 2014, le taux de cotisation salariale a augmenté de 0,06 point en 2014 conformément au décret n° 2013-1290 du 27 décembre 2013 modifiant les taux de cotisations d’assurance vieillesse de divers régimes de sécurité sociale. En 2015 puis 2016, il a augmenté de 0,08 point en application du décret n° 2014-2014-1531 du 17 décembre 2014 relatif au taux des cotisations d'allocations familiales et d'assurance vieillesse de divers régimes de sécurité sociale. 34 Fixé à 27,30 % en 2012, ce taux a augmenté de 1,55 point en 2013 et de 1,55 point au 1er janvier 2014 conformément au décret n° 91-613 du 28 juin 1991 modifié fixant les taux des cotisations de divers régimes spéciaux de sécurité sociale. Ce taux de contribution employeur a été augmenté de 0,10 point en 2015, 0,10 point en 2016, 0,35 point en 2017 et de 0,27 point en 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 46 -->
 
 La représentation de l’État auprès du conseil d’administration de la CNRACL a été modifiée par le décret n° 2009-1387 du 11 novembre 2009 relatif à la tutelle des organismes de sécurité sociale : les représentants de l’État n’ont désormais plus voix délibérative et leur nombre est réduit à deux (cf. supra). Ces derniers se réunissent dans le cadre d’un conseil de tutelle avant chaque séance du conseil d’administration, afin d’examiner les questions inscrites à l’ordre du jour. Ce conseil est élargi aux autres directions ministérielles intéressées au suivi du régime (DGAFP pour la fonction publique, DGOS pour l’offre de soins et DGCL pour les collectivités territoriales).
 
@@ -1337,7 +1296,6 @@ Entre 2003 et 2009, la CNRACL a connu une situation financière excédentaire, s
 [^35]: 35 Le résultat 2012, proche de l’équilibre, s’est amélioré par rapport aux exercices 2010 et 2011 principalement grâce à la comptabilisation d’un produit exceptionnel de 690 M€ correspondant au transfert à la CNRACL, fin 2012, des réserves du fonds ATIACL pour 450 M€ et du fonds FCCPA pour 240 M€ (fonds de compensation de la cessation progressive d’activité).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 47 -->
 
 Entre 2014 et 2017, les résultats nets du régime redeviennent positifs du fait, notamment, du ralentissement des dépenses de pension permis par un recul de l’âge d’ouverture des droits, de l’absence de revalorisation des pensions au 1er octobre 2014 puis d’une inflation très faible de 2015 à 2017 ayant eu pour effet de contenir le niveau des revalorisations suivantes. Cette baisse des dépenses est corrélée à une hausse concomitante des recettes du régime du fait d’une hausse des taux de cotisation employeur et salarial et d’une progression de la masse salariale.
 
@@ -1370,7 +1328,6 @@ Nota : Effectifs au 31 décembre de l’année N.
 * Prestations légales (vieillesse et invalidité)
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 48 -->
 
 Le montant des prestations vieillesse et invalidité (y compris action sociale) s’établit à 24,5 Md€ en 2022, en progression de 6,8 % par rapport à 2021, augmentation due principalement à la croissance de l’effectif des pensionnés et à la revalorisation des pensions. Au 1er janvier, les pensions de retraite ont été revalorisées de 1,1 % et celles d’invalidité de 1,8 % au 1er avril. Il y a également eu au 1er juillet 2022, une revalorisation anticipée des pensions de 4%, résultant de la loi du 16 août 2022 portant mesures d’urgence pour le pouvoir d’achat
 
@@ -1399,7 +1356,6 @@ Enfin, les dépenses au titre de la compensation démographique sont en diminuti
 [^36]: 36 Le décret n°2023-435 du 3 juin 2023 transpose les dispositions de la LFRSS pour 2023 au régime de la CNRACL.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 49 -->
 
 <!-- tableau id=p049-t096 pages=49 -->
 | Durée de référence | - La durée de référence permettant d’obtenir le taux plein est identique à celle du régime général, depuis 2008 (167 trimestres - soit 41 ans et neuf mois - pour la génération née en 1960, qui atteint 62 ans en 2022). Cette durée de référence augmente à 168 trimestres pour la génération née entre le 1er janvier et le 31 août 1961 puis, selon un rythme accéléré par la LFRSS pour 2023, d’un trimestre supplémentaire pour les générations nées entre le 1er septembre 1961 et le 31 décembre 1962, puis d’un trimestre supplémentaire par génération jusqu’à la génération 1965, pour laquelle elle atteindra 172 trimestres (soit 43 ans). La durée de services et bonifications exigée des fonctionnaires qui remplissent les conditions de liquidation d'une pension avant l'âge d’ouverture des droits est celle exigée des fonctionnaires atteignant cet âge l'année à compter de laquelle la liquidation peut intervenir. - La durée de liquidation est égale à la durée de service réalisée en tant que fonctionnaire, augmentée des éventuelles bonifications. | - La durée de référence permettant d’obtenir le taux plein est identique à celle du régime général, depuis 2008 (167 trimestres - soit 41 ans et neuf mois - pour la génération née en 1960, qui atteint 62 ans en 2022). Cette durée de référence augmente à 168 trimestres pour la génération née entre le 1er janvier et le 31 août 1961 puis, selon un rythme accéléré par la LFRSS pour 2023, d’un trimestre supplémentaire pour les générations nées entre le 1er septembre 1961 et le 31 décembre 1962, puis d’un trimestre supplémentaire par génération jusqu’à la génération 1965, pour laquelle elle atteindra 172 trimestres (soit 43 ans). La durée de services et bonifications exigée des fonctionnaires qui remplissent les conditions de liquidation d'une pension avant l'âge d’ouverture des droits est celle exigée des fonctionnaires atteignant cet âge l'année à compter de laquelle la liquidation peut intervenir. - La durée de liquidation est égale à la durée de service réalisée en tant que fonctionnaire, augmentée des éventuelles bonifications. |
@@ -1413,7 +1369,6 @@ Enfin, les dépenses au titre de la compensation démographique sont en diminuti
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 50 -->
 
 ### Le régime de retraite additionnelle de la fonction publique (RAFP)
 
@@ -1442,7 +1397,6 @@ Le taux global de cotisation est fixé à 10 % du montant de l’assiette, répa
 [^37]: 37 Plus précisément, outre le traitement indiciaire, certains éléments de rémunération sont également pris en compte par les régimes de la FPE et de la CNRACL : les bonifications ou nouvelles bonifications indiciaires (NBI) et certaines primes de sujétions versées à certains corps de fonctionnaires (policiers, gendarmes, agents pénitenciers…). 38 Cf. article 76 de la loi du 21 août 2003 portant réforme des retraites. 39 Les primes dites de garantie individuelle de pouvoir d’achat (GIPA) mises en place en 2009, qui entrent dans l’assiette de cotisation du RAFP, peuvent toutefois porter l’assiette au-delà de ce plafond de 20 %.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 51 -->
 
 La retraite additionnelle est servie sous forme de rente. Cependant, pour les bénéficiaires qui ont acquis un faible nombre de points (inférieur à 5 125 points), cette retraite est servie sous la forme d’un capital unique. L’affilié du régime peut demander le bénéfice de sa retraite additionnelle à partir de l’âge légal de départ à la retraite, dès lors qu’il est admis à la retraite dans le cadre de son régime de pension principale. Au-delà de l’âge légal, un coefficient de surcote croissant avec l’âge est appliqué pour le calcul de la rente ou du capital (permettant de préserver l’équité actuarielle en fonction de l’âge de départ).
 
@@ -1475,7 +1429,6 @@ placements financiers ;
 [^40]: 40 En cas d'unions successives, la prestation de réversion est calculée au prorata de la durée des différentes unions.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 52 -->
 
 -Un comité de recouvrement qui assure le suivi du recouvrement ;
 
@@ -1502,7 +1455,6 @@ La gestion administrative du régime est confiée à la Caisse des dépôts et c
 La caisse des dépôts assure le versement des prestations aux retraités de la FPT-FPH. Pour les pensionnés du régime des pensions civiles et militaires de retraite de l'État, le versement est effectué par la DGFiP, dans le cadre d'une convention signée entre l'État et le président de l'établissement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 53 -->
 
 Figure 20 : Le partage des responsabilités à l’ERAFP
 
@@ -1713,7 +1665,6 @@ En décembre 2013, le conseil d’administration du RAFP a adopté une charte de
 La charte de pilotage encadre donc la possibilité du régime à revaloriser les droits en fonction de sa richesse, tout en précisant aussi dans quelles conditions le taux du tarif devrait être révisé.
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 54 -->
 
 - Le taux de couverture des engagements
 
@@ -1740,7 +1691,6 @@ Dans ce cadre, en application de la charte de pilotage du régime et dans un sou
 [^41]: 41 Estimation au 31/12/2022 (Source : Rapport annuel 2022 du RAFP). 42 Idem.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 55 -->
 
 5 février 2015, une baisse modérée du taux de rendement technique du régime à 3,9 % en 2015, puis à 3,7 % en 2016. Par ailleurs, il a été décidé un alignement de l’âge donnant droit à la surcote sur l’âge légal de la retraite au régime général, soit 62 ans.
 
@@ -1775,7 +1725,6 @@ L’actuaire indépendant a souligné dans son rapport actuariel 2005 sur les pe
 Du fait de ces paramètres prudents, une provision a été constituée dans le but de constater les excédents du régime non encore attribués individuellement aux assurés et de les utiliser comme « marge de sécurité » pour faire face aux différents risques, d’actif et de passif, supportés par l’ERAFP (provision pour utilisation des excédents).
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 56 -->
 
 Le régime fonctionnant selon le principe de la répartition provisionnée, obligation lui est faite de provisionner en permanence l’intégralité de ses engagements. Le montant de ces provisions dites mathématiques s’élèvent à 32,4 Md€ à fin 2022. Le taux de couverture des provisions mathématiques par les actifs du régime s’élève à 110,5 % à fin 2022 (estimation au 31 décembre 2022) contre 111,9 % en 2021.
 
@@ -1798,7 +1747,6 @@ Les prestations versées en 2022 s’élèvent à 428 M€, montant encore faibl
 [^43]: 43 Au 31/12/2022, le taux d’actualisation du régime est de 1,1 % (brut de frais de gestion) 44 Source : exercice de projection du COR de novembre 2017 (en euros 2016). Quatorzième rapport : « Retraites : perspectives financières jusqu'en 2070 » 45 Estimation au 31/12/2022 (Source : Rapport annuel 2022 du RAFP).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 57 -->
 
 En termes d’information aux assurés, les fonctionnaires en activité peuvent consulter sur le site internet du régime et sur le portail commun inter-régimes les droits (en nombre de points) qu’ils ont acquis.
 
@@ -1825,7 +1773,6 @@ L’établissement a dorénavant la possibilité de poursuivre la diversificatio
 À la fin de l’année 2022, le portefeuille de l’ERAFP en valeur boursière représente un actif financier de 38,2 Md€ et il est composé à 18,9 % d’obligations publiques, à 25,9 % d’obligations privées, à 2,7 % d’obligations convertibles, à 32,2 % d’actions, à 3,2 % de multi-actifs, à 2,6 % de capital-investissement et infrastructures à 13,1 % d’immobilier et à 1,4% de liquidités.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 58 -->
 
 Établissement de retraite additionnelle de la fonction publique (ERAFP)
 
@@ -1851,7 +1798,6 @@ L’établissement a dorénavant la possibilité de poursuivre la diversificatio
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 59 -->
 
 <!-- tableau id=p059-t100 pages=59 -->
 |  | Année 2014 2015 2016 2017 2018 2019 2020 d’acV qa ule isu itr i on 1,0959 € 1,1452 € 1,1967 € 1,2003 € 1,2123 € 1,2317 € 1,2452 € Valeur de service 0,0447 € 0,0447 € 0,0447 € 0,0449 € 0,0453 € 0,0461 € 0,0466 € | 2021 › 1,2502 € 0,0468 € | 2022 › 1,2740 € 0,0476 € | 2023 › 1,3466 € 0,0504 € |  | * Traitement indiciaire brut |  |
@@ -1865,7 +1811,6 @@ L’établissement a dorénavant la possibilité de poursuivre la diversificatio
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 60 -->
 
 ### Le Fonds spécial des ouvriers des établissements industriels de l’État (FSPOEIE)
 
@@ -1886,7 +1831,6 @@ En revanche, la protection sociale dont bénéficient les ouvriers de l’État 
 [^46]: 46 Il convient donc de ne pas le confondre avec un personnel à statut ouvrier et technique, qui est généralement un agent non titulaire de l’État (contractuel) affilié au régime général de sécurité sociale et au régime de l’Ircantec pour la retraite complémentaire obligatoire. 47 Cf. notamment le décret du 28 juin 1947 relatif au régime de sécurité sociale de certains personnels ouvriers de l’État et le décret n° 72-154 du 24 février 1972 relatif aux congés en cas de maladie, de maternité et d’accident du travail dont peuvent bénéficier certains personnels ouvriers de l’État.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 61 -->
 
 ##### 2) Gestion et gouvernance du régime de retraites
 
@@ -1911,7 +1855,6 @@ Ce second mode de calcul concerne 96 % des ouvriers d’État. Leurs salaires so
 [^48]: 48 La loi n° 2003-775 du 21 août 2003 portant réforme des retraites a modifié la réglementation relative aux retraites des ouvriers des établissements industriels de l’État (articles 40, 42 à 64 et 66). Les décrets d’application (pour le Fonds spécial) n° 2004-1056 et n° 2004-1057 ont été publiés au Journal officiel le 7 octobre 2004. L’article 51 du décret n° 2004-1056 a abrogé, à l’exception des annexes, les décrets de 1965 et 1967 (décrets n° 65-836 et n° 67-711) qui étaient alors les textes de référence du régime. 49 Le coefficient de majoration est défini à l’article 14 du décret n° 2004-1056 du 5 octobre 2004 relatif au régime des pensions des ouvriers des établissements industriels de l’État. Ce coefficient est égal « au rapport existant entre le salaire horaire résultant des gains et de la durée effective du travail pendant l’année expirant à la fin de la période dont il doit éventuellement être fait état et le salaire horaire de référence durant la même année ».
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 62 -->
 
 À cet élément de rémunération, peuvent s’ajouter des primes et indemnités, dont des indemnités représentatives de frais, exonérées d’impôt sur le revenu et de contributions et cotisations sociales, et d’autres entrant dans l’assiette des cotisations au régime de retraite du FSPOEIE. Les ouvriers d’État de cette catégorie sont également rétribués en heures supplémentaires.
 
@@ -1934,7 +1877,6 @@ Les besoins de financement du FSPOEIE sont couverts par :
 [^50]: 50 Entre le 1er janvier 2004 et le 31 décembre 2008, le taux était de + 0,75 %. 51 Retenues à la charge des ouvriers et contribution des établissements employeurs 52 Le décret n° 2013-1290 du 27 décembre 2013 modifiant les taux de cotisations d’assurance vieillesse de divers régimes de sécurité sociale et des cotisations familiales
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 63 -->
 
 -Le taux de contribution patronale, fixé en 1991 à 10,34 %, a ensuite été porté à 24 % en 1999, puis 27 %, 30 % et 33 % entre 2009 et 2011 (décret n° 2008-1328 du 15 décembre 2008). Depuis le 1er janvier 2012, ce taux est arrimé à celui en vigueur au régime général pour un salarié non-cadre sur la première tranche (cotisation employeur de droit commun, taux employeur des cotisations ARRCO et AGFF), conformément au décret n°2008-1328 du 15 décembre 2008. De 33,23 % en 2013, il a été porté à 33,87 % en 2014, à 34,28 % en 2015, à 34,51 % en 2016, à 34,63 % en 2017 et 2018, puis à 35,01 % depuis 2019, notamment sous l’effet des décrets susmentionnés ;
 
@@ -1959,7 +1901,6 @@ Ce régime se caractérise notamment par la baisse progressive de l’effectif d
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 64 -->
 
 Le solde budgétaire du programme 742 fait apparaître, en 2022, un résultat négatif de -29,5
 
@@ -1991,7 +1932,6 @@ Le programme 742 « Ouvriers des établissements industriels de l’État » est
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 65 -->
 
 Fonds spécial des pensions des ouvriers des établissements industriels d’État (FSPOEIE)
 
@@ -2059,7 +1999,6 @@ Ministère des armées
 [^53]: 53 Le décret n°2023-435 du 3 juin 2023 transpose les dispositions de la LFRSS pour 2023 au régime du FPSOEIE.
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 66 -->
 
 traitement indiciaire effectivement détenu au moins pendant 6 mois avant la radiation des contrôles.
 
@@ -2078,7 +2017,6 @@ Pension moyenne mensuelle (2022)
 - du flux : 2 347 € (Champ : ayants droit, pension principale + accessoires).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 67 -->
 
 ### L’Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec)
 
@@ -2119,7 +2057,6 @@ L’assiette de cotisation est constituée par l’ensemble des rémunérations 
 [^54]: 54 Les fonctionnaires titulaires des collectivités locales sont affiliés à la CNRACL. En l’état de la réglementation, s’ils ont une activité réduite, en dessous de 28 heures par semaine, ils sont affiliés à la Cnav et à l’Ircantec. 55 Uniquement les salariés recrutés avant le 1er janvier 2011, les salariés recrutés à compter du 1er janvier 2011 étant affiliés à l’Agirc-Arrco, suite au changement de statut de La Poste.
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 68 -->
 
 A pour la partie de la rémunération inférieure au plafond de la Sécurité sociale, la tranche B pour la partie allant de ce plafond jusqu’à huit fois ce plafond56.
 
@@ -2155,7 +2092,6 @@ L’Ircantec est administrée par un conseil d’administration de 34 membres (t
 [^56]: 56 La partie de la rémunération supérieure à huit fois le plafond de la Sécurité sociale ne donne lieu à aucun prélèvement de cotisations et n’ouvre aucun droit à retraite complémentaire. 57Le taux de cotisation réel est défini comme le taux théorique multiplié par le taux d’appel, fixé à 125 % depuis le début des années 1990. Le calcul des points de retraite n’est basé que sur le taux théorique fixé ainsi pour 2022 : Tranche A : 2,24 % pour la part agent et 3,36 % pour la part employeur ; Tranche B : 5,56 % pour la part agent et 10,04 % pour la part employeur. 58 Association des maires de France (AMF), Association des départements de France (ADF), Association des Régions de France (ARF).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 69 -->
 
 -2 personnalités qualifiées, désignées par l’État.
 
@@ -2184,7 +2120,6 @@ Enfin, les compensations reçues en 2022 se sont élevées à 224,8 M€ : 80,0 
 [^61]: 61 Les autres produits techniques ainsi que les reprises sur provisions s’élèvent à 45,5 M€. 62 La réforme des retraites 2014 a réduit la condition de service minimum à 2 ans pour les militaires, mais uniquement pour les nouveaux contrats à compter du 01/01/2014.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 70 -->
 
 S’agissant des charges de gestion techniques, leur montant s’élève à 3 882,2 M€63  en 2022, soit une hausse de 6,6 % par rapport à 2021.
 
@@ -2211,7 +2146,6 @@ Graphiques 24 et 25 : Évolution des réserves en valeur de marché (en Md€ et
 [^65]: 65 Produits de gestion technique – Charges de gestion technique. 66 Hors provisions pour risques et charges. 67 Source : scénario médian du rapport technique 2023 de l’Ircantec avec le modèle de projection Mistral et les hypothèses de recrutements issues du modèle Prévir (scénario avec prise en compte de la réforme 2023).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 71 -->
 
 2nd critère de solvabilité : horizon de viabilité en 2057
 
@@ -2232,7 +2166,6 @@ Les durées de cotisation y sont, dans de nombreux cas, relativement courtes : 5
 [^68]: 68 À date, l’effectif cotisant 2021 n’est pas encore stabilisé. 69 Il s’agit du nombre de contrats ayant cotisé dans l’exercice, qui diffère du nombre de non titulaires présents au 31 décembre. 70 L’affiliation aux régimes complémentaires s’appuie désormais sur la nature du contrat de travail et plus sur la nature juridique de l’employeur. Ainsi, à compter du 1er janvier 2017, les nouveaux contrats de droit privé sont affiliés à l’Agirc-Arrco et les nouveaux contrats de droit public à l’Ircantec.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 72 -->
 
 Aux 3,04 millions d’actifs cotisants affiliés en 2021, s'ajoutent plus de 13,6 millions d’anciens cotisants ayant acquis des droits à l’Ircantec mais n’y cotisant plus. Parmi ces derniers, 10,9 % ont plus de 65 ans.
 
@@ -2249,7 +2182,6 @@ Graphique 26 : Répartition des nouveaux retraités de droit direct du régime s
 [^71]: 71 Cet effectif concerne tout le champ Ircantec qui est plus large que celui de la fonction publique et se répartit comme suit : 210 900 liquidations d’auteurs de salariés, 13 700 liquidations d’auteurs d’élus et 8 300 liquidations de conjoints. 72 Statistiques sur le champ des affiliés présentés dans le rapport annuel de la Fonction publique, excluant notamment les salariés de certains établissements (La Poste, sociétés audiovisuelles, Banque de France, etc.) et les élus locaux.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 73 -->
 
 (*) Ces retraités ont cotisé à l'Ircantec uniquement au sein du secteur semi-public (La Poste, industries électriques et gazières, Banque de France, audiovisuel, associations, etc.).
 
@@ -2291,7 +2223,6 @@ Tableau 27 : Répartition des nouveaux retraités de droit direct du régime sal
 (2) Ces pensionnés ont ainsi cotisé à l'Ircantec uniquement au sein du secteur semi-public (la Poste, industries électriques et gazières, Banque de France, audiovisuel, associations, etc.).
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 74 -->
 
 ##### 2) …entraînant une grande diversité des allocations versées
 
@@ -2333,7 +2264,6 @@ L’âge moyen des bénéficiaires d’une pension s’élève à 74 ans pour le
 Enfin, concernant les nouveaux retraités 2022, l’âge moyen de liquidation s’établit à 63 ans et 10 mois pour les droits propres hors capitaux uniques. L’âge moyen de liquidation a structurellement augmenté depuis 2011 (62 ans et 5 mois) du fait des dernières réformes des retraites (décalage des âges de départ à la retraite et allongement des durées d’assurance).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 75 -->
 
 Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques
 
@@ -2420,7 +2350,6 @@ territoriales (salariés)
 ** le taux de rendement réel est égal au quotient du rendement théorique susmentionné par le taux d'appel des cotisations (125 %).
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 76 -->
 
 <!-- tableau id=p076-t099 pages=76 -->
 | Pension moyenne annuelle | - pension du stock à fin 2022 : 1 65725 € › - pension du flux 2022 : 1 779 € (hors capitaux uniques) (Champ : ayants droit, pension principale + accessoires). | Évolution des taux de cotisations réels › Tranche A › Agen Employe t ur | Évolution des taux de cotisations réels › Tranche B › Agen t | Évolution des taux de cotisations réels › Tranche B › Employe ur |
@@ -2435,12 +2364,10 @@ territoriales (salariés)
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 78 -->
 
 # Partie III Règles juridiques
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 79 -->
 
 ### Les réformes réalisées depuis 2003 ont rapproché les règles des fonctionnaires de celles des salariés
 
@@ -2480,22 +2407,18 @@ Les premiers régimes de la fonction publique ont été créés sous l’Ancien 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 80 -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 79 -->
 
 [^73]: 73 À l’exception des agents titulaires des fonctions publiques territoriale et hospitalière occupant un emploi à temps non complet, de moins de 28 heures par semaine, qui sont affiliés au régime général et à l’Ircantec. 74 Le fonctionnement de ce régime est régi par le décret n°2003-1306 du 26 décembre 2003 relatif au régime de retraite des fonctionnaires affiliés à la Caisse nationale de retraites des agents des collectivités locales, qui reprend les règles prévu es au CPCMR. 75 Cette caisse de retraite des fonctionnaires hospitaliers et territoriaux a été ensuite organisée par le décret n°47-1846 du 19 septembre 1947.
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 80 -->
 
 Les régimes de retraite des fonctionnaires ont été concernés par les réformes structurelles des régimes de retraite par répartition qui ont été engagées à partir de 2003 dans l’objectif de rétablir l’équilibre financier du système de retraite, compte tenu notamment de l’augmentation de l’espérance de vie et des évolutions démographiques qui pèsent sur les perspectives financières du système de retraite. Aussi, dans un souci d’équité, il a été décidé que les efforts demandés aux assurés porteraient sur l’ensemble des régimes de retraite ; qui plus est, ces réformes ont initié l’harmonisation des droits à retraite entre régimes, par l’alignement de certains droits dérogatoires des fonctionnaires sur les règles du régime général d’assurance vieillesse.
 
 Ainsi, la loi n°2003-775 du 21 août 2003 portant réforme des retraites, la loi n° 2008-1330 du 17 décembre 2008 de financement de la sécurité sociale pour 2009, la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites et la loi n°2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 ont réformé de nombreuses règles et dispositifs des régimes de retraite de la fonction publique. Ces réformes ont rapproché les règles des fonctionnaires de celles des salariés. Néanmoins, les régimes de la fonction publique et des ouvriers de l’État conservent encore certaines spécificités.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 81 -->
 
 #### Les grandes étapes du rapprochement des règles entre fonctionnaires et salariés
 
@@ -2544,7 +2467,6 @@ La loi du 21 août 2003 a progressivement aligné la durée d’assurance requis
 [^76]: 76 C’est-à-dire, sans subir une décote sur le montant de la pension.
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 82 -->
 
 L’article 5 de la loi du 21 août 2003 a acté une poursuite de l’allongement de ces durées d’assurance pour atteindre 41 annuités en 2012 (génération née en 1952), à raison d’un trimestre par génération. Pour les générations suivantes, la loi a également affirmé le principe selon lequel les durées d’assurance applicables ont vocation à évoluer de manière à maintenir constant, jusqu'en 202077, le rapport constaté entre ces durées et la durée moyenne de retraite.
 
@@ -2571,7 +2493,6 @@ La loi n° 2014-40 du 20 janvier 2014, en son article 2, a écarté à partir de
 [^77]: 77 La loi du 20 janvier 2014 a ramené cette échéance à 2017.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 83 -->
 
 Tableau 33 : Durée d’assurance requise pour atteindre le taux plein par génération née à partir de 1958
 
@@ -2605,7 +2526,6 @@ Comme expliqué dans la Partie II, la réforme de 2010 a programmé d’ici à 2
 [^78]: 78 Augmentations générales des traitements, attributions de points d’indice, transposition de mesures statutaires. 79 Cour des comptes, Les pensions des fonctionnaires civils de l’État, rapport public particulier, éditions du JO, avril 2003, pages 111 à 130.
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 84 -->
 
 <!-- tableau id=p084-t114 pages=84 -->
 - **Titre** : Tableau 34 : Évolution du taux de cotisation salarial de la fonction publique de 2010 à 2020
@@ -2652,7 +2572,6 @@ Enfin, l’accord de 2017 met en place une contribution d’équilibre général
 Il existe une durée minimale de services nécessaire pour qu’un fonctionnaire puisse avoir droit à une pension au titre d’un régime de la fonction publique. Cette durée, également appelée « clause de stage » ou « condition de fidélité », était fixée à 15 ans pour les fonctionnaires radiés des cadres avant le 1er janvier 2011. Les fonctionnaires ne remplissant pas la clause de stage, appelés titulaires sans droit à pension, étaient affiliés rétroactivement au régime général et à l’Ircantec80, avec le transfert des périodes d’assurance et le versement rétroactif des cotisations patronales et salariales.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 85 -->
 
 Ces transferts ont engendré des difficultés, tant pour les régimes que pour les assurés : dès lors, le décret n° 2010-1740 du 30 décembre 2010 pris en application de l’article 53 de la loi du 9 novembre 2010, a ramené la clause de stage à deux ans pour les fonctionnaires civils radiés des cadres à compter du 1er janvier 2011.
 
@@ -2671,7 +2590,6 @@ La loi du 9 novembre 2010 et le décret du 30 juin 2011 modifiant respectivement
 [^80]: 80 Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités locales. Régime de retraite complémentaire obligatoire, par points, pour les agents non titulaires de droit public. 81 Cette mesure est applicable aux militaires recrutés à compter du 1er janvier 2014. 82 L’article L. 25 du CPCMR prévoit toutefois un droit à liquidation de la pension à 52 ans pour les militaires qui ont accompli au moins 15 ans de services effectifs. 83 Pour les fonctionnaires territoriaux à temps non-complet, le délai de deux ans court à compter de l'affiliation au régime de la Caisse nationale de retraites des agents des collectivités locales, intervenue au plus tard le 1er janvier 2015.
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 86 -->
 
 Pour les pensions liquidées à compter du 1er juillet 2011, la rémunération est désormais interrompue à compter du jour de la cessation d’activité, comme c’est le cas pour les salariés. Si les conditions d’ouverture du droit sont remplies, la pension est due à compter du premier jour du mois qui suit le départ de l’agent et est versée à la fin de ce mois. Toutefois, la pension est versée à compter de la cessation d’activité pour les fonctionnaires radiés des cadres par limite d’âge ou pour invalidité.
 
@@ -2696,7 +2614,6 @@ Ce régime de départ anticipé ne répondait plus à des objectifs familiaux ou
 ##### Les parents qui remplissaient la double condition de trois enfants et au moins quinze ans de services au 1er janvier 2012 ont conservé la possibilité d’un départ anticipé sans limitation de durée. Toutefois, ils se
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 87 -->
 
 voient appliquer les règles générales de calcul de la retraite, c'est-à-dire celles de leur année de naissance et non plus celles de l’année à laquelle ils ont atteint les conditions requises. Néanmoins, deux exceptions à cette dernière règle ont été mises en œuvre :
 
@@ -2751,7 +2668,6 @@ Avant la réforme de 2010, le minimum garanti était attribué aux fonctionnaire
 Depuis le 1er janvier 2011, les mêmes conditions de durée d’assurance que dans le secteur privé sont appliquées aux fonctionnaires : avoir validé une durée d’assurance pour une retraite à taux plein ou avoir atteint l’âge d’annulation de la décote.
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 88 -->
 
 Ces nouvelles conditions ont été mises en œuvre de manière progressive par le décret n° 2010-1744 du 30 décembre 2010 relatif aux conditions d’attribution du minimum garanti dans les régimes de retraite des fonctionnaires et des ouvriers d’État : l’âge d’ouverture du droit au minimum garanti et l’âge d’annulation de la décote convergent par génération jusqu’à la génération 1954 pour laquelle l’alignement est complet.
 
@@ -2774,7 +2690,6 @@ Toutefois, la loi n° 2003-240 de financement rectificative de la sécurité soc
 Si les règles juridiques encadrant le cumul emploi retraite des fonctionnaires sont désormais proches de celles applicables aux salariés, des spécificités demeurent (cf. partie III.2.f).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 89 -->
 
 #### La mise en place de nouvelles règles communes, s’appliquant aux régimes de salariés comme aux régimes de fonctionnaires
 
@@ -2789,7 +2704,6 @@ L’âge légal de départ à la retraite, ou âge d’ouverture des droits (AOD
 L’article 10 de la loi de financement rectificative de la sécurité sociale pour 2023 rehausse l’âge d’ouverture des droits à retraite, y compris dans les régimes de la fonction publique, de deux années, à raison d’un trimestre par génération. Ce relèvement s’opère progressivement sur huit années et concerne les générations nées à compter du 1er septembre 1961 pour les sédentaires. Ainsi les fonctionnaires sédentaires nés à compter du 1er janvier 1968 disposent d’un âge d’ouverture des droits fixé à 64 ans (cf. tableau ci-après).
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 90 -->
 
 <!-- tableau id=p090-t113 pages=90 -->
 | Agent de la catégorie sédentaire né… | Age d’ouverture du droit |
@@ -2813,7 +2727,6 @@ L’article 10 de la loi de financement rectificative de la sécurité sociale p
 L’âge du droit au départ anticipé au titre de la catégorie active est également rehaussé de deux années par la loi de financement rectificative de la sécurité sociale pour 2023, au rythme d’un trimestre par génération. Pour les fonctionnaires actifs, le rehaussement s’effectuera à compter de la génération née à partir du 1er septembre 1966 pour atteindre 59 ans à la génération 1973, tandis que pour les fonctionnaires super-actifs, l’âge de départ augmentera dès la génération née à compter du 1er septembre 1971 pour atteindre 54 ans à la génération 1978 (cf. le tableau ci- après).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 91 -->
 
 <!-- tableau id=p091-t098 pages=91 -->
 | Age de droit au départ à l’âge anticipé | Age de droit au départ à l’âge anticipé | Age de droit au départ à l’âge anticipé |
@@ -2856,7 +2769,6 @@ L’âge du droit au départ anticipé au titre de la catégorie active est éga
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 92 -->
 
 - Le relèvement de deux ans de la limite d’âge en 2010
 
@@ -2891,7 +2803,6 @@ De même, pour les catégories actives, leur limite d’âge a connu la même é
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 93 -->
 
 <!-- tableau id=p093-t098 pages=93 -->
 | Pour les agents dont la limite d’âge était de 55 ans avant la loi du 9 novembre 2010 | Pour les agents dont la limite d’âge était de 55 ans avant la loi du 9 novembre 2010 |
@@ -2926,7 +2837,6 @@ Avant la loi de financement rectificative de la sécurité sociale pour 2023, l�
 Au global, pour la catégorie sédentaire, l’âge d’annulation de la décote est passé de 62 ans pour les affiliés nés avant le 1er janvier 1951 à 67 ans pour les affiliés nés à compter du 1er janvier 1958, soit un relèvement de 5 ans sur sept générations.
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 94 -->
 
 <!-- tableau id=p094-t097 pages=94 -->
 | Agent de la catégorie sédentaire né… | Age d’annulation de la décote |
@@ -2982,7 +2892,6 @@ S’agissant des catégories actives, l’âge d’annulation de la décote a au
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 95 -->
 
 L’âge d’annulation de la décote des ICNA a évolué différemment dans la mesure où leur limite d’âge a été relevée selon un rythme spécifique de 57 à 59 ans (cf. ci-dessus).
 
@@ -2995,7 +2904,6 @@ En raison de l’augmentation progressive de l’âge d’ouverture des droits o
 Les durées de services actifs effectifs exigées pour le bénéfice du départ anticipé au titre de la catégorie active (auparavant de 10, 15 ou 25 ans) ont été augmentées dans les mêmes conditions que l’âge d’ouverture des droits suite à la loi de novembre 2010 et à la loi de financement de la sécurité sociale pour 2012 (+4 mois pour les fonctionnaires qui atteignent entre le 1er juillet et le 31 décembre 2011 la durée requise antérieurement, puis +5 mois par génération pour les fonctionnaires qui atteignent cette durée à compter de 2012). Ainsi, depuis le 1er janvier 2015, elles sont de 12 ans lorsqu’elles étaient de 10 ans, de 17 ans lorsqu’elles étaient de 15 ans et de 27 ans lorsqu’elles étaient de 25 ans (cf. section III.2).
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 96 -->
 
 La loi de financement rectificative de la sécurité sociale pour 2023, bien que rehaussant les âges de droit au départ à la retraite, n’accroît pas les durées de services requises pour les départs anticipés au titre de la catégorie active. Elle permet toutefois une pleine portabilité du droit au départ anticipé au titre de l’occupation d’emplois super-actifs, portabilité jusque-là permise pour les seules durées de services accomplies dans des emplois de catégorie active.
 
@@ -3035,7 +2943,6 @@ Un exemple est présenté dans les deux dernières colonnes du tableau ci-après
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 97 -->
 
 Afin de prendre en compte certaines situations spécifiques, la décote ne s’applique pas dans plusieurs cas, même si le fonctionnaire ne justifie pas de la durée d’assurance requise. Ainsi, pour limiter les effets de la décote pour les carrières les plus courtes, il est prévu un âge auquel la retraite est automatiquement accordée à taux plein et sans décote, même si la durée d’assurance nécessaire est incomplète, dit « âge d’annulation de la décote » (AAD).
 
@@ -3054,7 +2961,6 @@ Un coefficient de majoration, pour les fonctionnaires civils, accroît le montan
 Entre le 1er janvier 2004 et le 31 décembre 2008, le taux de majoration par trimestre supplémentaire cotisé était de 0,75 %. La loi de financement de la sécurité sociale pour 2009 a porté ce coefficient à 1,25 % par trimestre supplémentaire travaillé pour l’ensemble des régimes, à compter du 1er janvier 2009.
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 98 -->
 
 Une personne atteignant le taux plein à 64 ans (pour les assurés nés à compter du 1er janvier 1968), mais poursuivant son activité pendant 5 ans, peut ainsi voir sa pension majorée de 25 %.
 
@@ -3081,7 +2987,6 @@ Les revalorisations des pensions de retraite et d’invalidité sur la période 
 [^84]: 84 Sont concernés la bonification pour les enfants nés ou adoptés avant 2004 (article L.12 b) et L.12 b) bis du CPCMR), la majoration pour enfants nés après 2004 (L.12 bis CPMCR), ainsi que la majoration pour l’éducation des enfants atteints d’une invalidité égale ou supérieure à 80% (article L.12 ter CPMCR).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 99 -->
 
 ##### 4) Le départ anticipé pour carrière longue, dispositif applicable aux salariés du régime général comme aux fonctionnaires
 
@@ -3124,7 +3029,6 @@ supprimée, il ne demeure désormais qu’une seule condition de durée d’assu
 Le décret n° 2014-350 du 19 mars 2014 relatif à la retraite anticipée au titre des « carrières longues », en application de l’article 26 de la loi du 20 janvier 2014, poursuit l’élargissement des périodes réputées cotisées afin de mieux prendre en compte l’impact de la maternité, du chômage et de l’invalidité au travail ainsi que la création du compte pénibilité par la loi du 20 janvier 2014.
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 100 -->
 
 Enfin, la loi de financement rectificative de la sécurité sociale pour 2023 opère les modifications suivantes :
 
@@ -3168,7 +3072,6 @@ Tableau 38 : Évolution des trimestres réputés cotisés pour la retraite antic
 [^88]: 88 Article D351-1-2 du code de la sécurité sociale
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 101 -->
 
 Les conditions actuelles sont donc :
 
@@ -3231,7 +3134,6 @@ a débuté avant l’âge de 16 ans ; de 60 ans pour un début d’activité ava
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 102 -->
 
 ##### 5) Le rachat des années d’études, dispositif commun au régime général et aux régimes de la fonction publique
 
@@ -3276,7 +3178,6 @@ réduction de la décote et majoration du taux de liquidation
 + durée d'assurance (articles L. 13 et L. 14 CPCMR)
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 103 -->
 
 Le coût du rachat obéit au principe de neutralité actuarielle89 pour le régime. Il varie en fonction de deux facteurs :
 
@@ -3307,7 +3208,6 @@ D’autre part, la faculté de surcotiser a été ouverte aux fonctionnaires, da
 [^89]: 89 Le principe de neutralité actuarielle pour le régime signifie que pour les deux régimes de retraite des fonctionnaires (régime du CPCMR et régime de la CNRACL), le choix individuel fait par le fonctionnaire ou le militaire de racheter ses années d’études ne doit pas peser sur l’équilibre financier de ces régimes. Dès lors, les cotisations actualisées versées pour racheter les périodes d’études devront être égales aux suppléments de pension actualisés obtenus par les bénéficiaires, pendant leur durée moyenne de retraite calculée sur la base de l’espérance de vie à 62 ans.
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 104 -->
 
 ##### 7) L’ouverture de la retraite progressive aux fonctionnaires et aux ouvriers de l’État
 
@@ -3338,7 +3238,6 @@ Le droit à l’information constitue également un enjeu de gestion majeur pour
 [^91]: 91 Décret n° 2023-751 du 10 août 2023 relatif au cumul emploi retraite et à la retraite progressive.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 105 -->
 
 - Le GIP Union Retraite : structure de coordination du droit à l’information et de pilotage des
 
@@ -3375,7 +3274,6 @@ une année donnée ou qui sont susceptibles d'avoir une influence sur l'âge né
 À compter de 2010, un RIS est adressé aux assurés atteignant l’âge de 35, 40, 45 ou 50 ans. Le relevé de situation individuelle peut également être adressé sur demande du bénéficiaire, quel que soit son âge, soit par courrier au plus tous les ans, soit par voie électronique à tout moment.
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 106 -->
 
 L’article 39 de la loi n° 2014-40 a supprimé l’envoi du RIS par voie électronique à tout moment à la demande de l’assuré et a créé un service en ligne qui donnera accès à l’assuré à tout moment à son relevé actualisé.
 
@@ -3426,14 +3324,12 @@ Par ailleurs, tous les assurés âgés d’au moins 45 ans pourront demander à 
 Lors de cet entretien, l'assuré se verra communiquer des simulations du montant potentiel de sa future pension, selon qu'il décide de partir en retraite à l'âge d'ouverture du droit à pension ou à l'âge du taux plein.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 107 -->
 
 La loi du 20 janvier 2014 a créé un entretien spécifique pour tout assuré ayant un projet d’expatriation afin de présenter les règles de coordination en matière de retraite entre les pays et les dispositifs permettant de valider des services en France pendant une expatriation.
 
 Enfin, la loi relative à la déshérence des contrats de retraite supplémentaire (n° 2021-219 du 26 février 2021) confie au GIP Union Retraite la mise en place d’un service d’information des bénéficiaires d’un contrat de retraite supplémentaire. En profitant des services du DAI (droit à l’information), il s’agit de mettre en place sur le « Compte Personnel Retraite » un service personnalisé de recensement des contrats de retraite supplémentaire des assurés.
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 108 -->
 
 ### Les droits retraite dans la fonction publique conservent certaines spécificités par rapport au régime général
 
@@ -3478,7 +3374,6 @@ La limite d’âge des fonctionnaires est régie par la section 1 « Limite d’
 [^92]: 92 A l’exception des emplois dits insalubres (Institut médico-légal de la préfecture de police de Paris) et des agents des réseaux souterrains des égouts pour lesquels le droit au départ à l’âge de 54 ans est acquis avec 32 ans de services effectifs dont 12 ans dans un de ces emplois dont la moitié effectuée de manière consécutive.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 109 -->
 
 Des textes particuliers peuvent prévoir des limites d’âge inférieures à 67 ans (cas des fonctionnaires classés en catégorie active) ou supérieures à cet âge (70 ans pour les professeurs du collège de France, par exemple).
 
@@ -3533,22 +3428,18 @@ dans la fonction publique en permettant aux fonctionnaires qui appartiennent à 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 110 -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 109 -->
 
 [^93]: 93 Définie à l’article L. 13 du CPCMR.
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 110 -->
 
 #### Les règles de calcul de la pension
 
 Les principales règles de calcul des pensions des fonctionnaires et des militaires n’ont pas été modifiées par les réformes intervenues depuis 2003. Le montant de la pension est ainsi égal à 75 % du rapport entre le nombre de trimestres acquis et le nombre de trimestres requis l’année pour obtenir le taux plein, multiplié par le traitement indiciaire brut (les primes étant exclues, sauf exceptions) correspondant à l’emploi et au grade effectivement détenus depuis six mois au moment du départ en retraite.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 111 -->
 
 Figure 42 : Éléments de calcul de la pension de retraite d'un agent titulaire de la fonction publique
 
@@ -3633,7 +3524,6 @@ En comparaison, au régime général, la pension de base est calculée en multip
 [^94]: 94 Ce taux du régime général, plus bas que celui des fonctionnaires, s’explique par l’existence pour les salariés du privé d’un régime complémentaire (Agirc-Arrco), qui ne doit pas être omis dans les comparaisons entre fonctionnaires et salariés. Le régime des fonctionnaires couvrant à la fois le champ du régime de base des salariés et de leur régime complémentaire, un taux plus élev é est justifié.
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 112 -->
 
 #### Le minimum garanti
 
@@ -3674,15 +3564,12 @@ Tableau 43 : La condition d’âge pour bénéficier du minimum garanti, compar�
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 113 -->
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 112 -->
 
 [^95]: 95 Jusqu’au 1er janvier 2011, le minimum garanti était accessible à toutes les pensions, sans condition d’éligibilité, quels que soient la durée d’assurance et l’âge de l’agent, et avec une faible proratisation.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 113 -->
 
 N.B. : ces âges diffèrent pour les agents relevant de la catégorie active.
 
@@ -3703,7 +3590,6 @@ L’augmentation du montant du MIGA par rapport au nombre de trimestres de servi
 [^96]: 96 Articles L. 16 et L. 17 du code des pensions civiles et militaires et L. 161-23-1 du code de la sécurité sociale. 97 À titre d’exemple, un fonctionnaire ayant droit au minimum garanti, qui prendrait sa retraite après 25 ans de services, toucherait 95,4 % de la rémunération correspondant à l’indice majoré 218 en 2005 et 93,1 % de celle correspondant à l’indice majoré 219 en 2006. 98 La durée retenue pour le calcul inclut aussi quelques bonifications pour le décompte de la période comprise entre quinze et trente ans de services effectifs. Il s’agit des bénéfices de campagne et des bonifications pour l’exécution d’un service aérien ou sous-marin.
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 114 -->
 
 Figure 44 : Proratisation du minimum garanti en fonction de la durée de services effectifs – axe des abscisses
 
@@ -3739,7 +3625,6 @@ L’application de cette formule aboutit aux montants ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 115 -->
 
 La loi de financement rectificative de la sécurité sociale pour 2023 a introduit la prise en compte dans le calcul du MIGA de nouvelles périodes. Plus précisément, l’article 18 de ladite loi prévoit que les périodes d’affiliation à l’assurance vieillesse des aidants (AVA) et à l’assurance vieillesse des parents au foyer (AVFP) sont assimilées, dans des conditions fixées par décret en Conseil d’État, aux périodes de services effectifs prises en compte pour le MIGA. L’article R. 31-1 du code des pensions civiles et militaires, résultant du décret n°2023-752 du 10 août 2023, plafonne la prise en compte de ces périodes dans le calcul du MIGA à 24 trimestres.
 
@@ -3786,7 +3671,6 @@ outre-mer (L.12c) ;
 -Bonification pour l’exécution d’un service aérien ou sous-marin commandé (L.12d) ;
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 116 -->
 
 -Bonification du cinquième du temps de service accompli accordée aux militaires (L.12i)
 
@@ -3813,7 +3697,6 @@ Les majorations de durée d’assurance et les bonifications réduisent l’éve
 [^99]: 99 La bonification accordée aux professeurs d’enseignement technique (L.12h) a été supprimée par l’article 49 de la loi portant réforme des retraites du 9 novembre 2010. Toutefois, les fonctionnaires recrutés avant le 1er janvier 2011 en conservent le bénéfice pour les périodes antérieures à cette date. 100 Policiers : article 1er de la loi n° 57-444 du 8 avril 1957 ; ICNA : article 5 de la loi n° 89-1007 du 31 décembre 1989 ; surveillants pénitentiaires : article 24 (II) de la loi n° 96-452 du 28 mai 1996 ; douaniers : article 93 (I) de la loi n° 2003-1312 du 30 décembre 2003 de finances rectificative pour 2003.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 117 -->
 
 - Effet sur le calcul du taux de liquidation des fonctionnaires
 
@@ -3840,7 +3723,6 @@ La bonification d’un an par enfant (articles L. 12 b du CPCMR et 15-2° du dé
 [^101]: 101 Pour des précisions, voir Jaune Pensions 2013 page 77, section 3.2.4.
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 118 -->
 
 La bonification est accordée à l’agent qui a réduit son activité dans le cadre d’un temps partiel de droit pour élever un enfant (article R. 13 du CPCMR, modifié par le décret n° 2010-1741 du 30 décembre 2010). Dans ce cas, la réduction d'activité est valable pour la bonification si la durée continue de service à temps partiel est d'au moins 4 mois pour une quotité de temps de travail de 50 %, 5 mois pour une quotité de 60 %, 7 mois pour une quotité de 70 %.
 
@@ -3863,7 +3745,6 @@ L’article L. 9 ter du CPCMR prévoit toutefois un mécanisme de coordination e
 Les parents élevant à leur domicile un enfant handicapé de moins de 20 ans, dont l’invalidité est d’au moins 80 %, bénéficient d’une majoration de durée d’assurance d’un trimestre par période d’éducation de 30 mois, dans la limite de 4 trimestres (article L. 12 ter CPCMR ou l’article 21-II du décret n°2003-1306 du 26 décembre 2003).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 119 -->
 
 ##### Encart sur l’arrêt « Léone »
 
@@ -3898,7 +3779,6 @@ territoire d'exercice des fonctions et en revenir ;
 mois ou, en cas de missions successives, si leur durée totale au cours d'une période de douze mois est au moins égale à trois mois.
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 120 -->
 
 ##### c) Bénéfices de campagne dans le cas de services militaires, notamment pour services à la mer et outre-mer
 
@@ -3930,7 +3810,6 @@ La bonification pour service aérien ou sous-marin commandé (SASM) est prévue 
 [^102]: 102 D’un point de vue juridique, la guerre ne peut avoir lieu sans avoir été officiellement déclarée, ce que la France n’a plus fait depuis la Seconde Guerre mondiale. 103 Trois extensions de la campagne double ont été effectuées par décret : les militaires ayant participé à la « guerre du Golfe » en 1991 par le décret n°2005-169 du 23 février 2005, les militaires ayant été exposés à des situations de combat en Algérie, au Maroc, en Tunisie, entre le 1er janvier 1952 et le 2 juillet 1962 par le décret n° 2010-890 du 29 juillet 2010 et les militaires ayant été exposés à des situations de combat sur le territoire de l'Afghanistan à compter du 3 octobre 2001 par le décret n° 2011-1459 du 8 novembre 2011. 104 La réduction de la condition de fidélité pour les agents civils et militaires, de 15 à 2 années, intervenue dans le cadre des lois portant réforme des retraites du 9 novembre 2010 et du 20 janvier 2014 a conduit à préciser par une disposition que le bénéfice des bonifications attribuées au titre du dépaysement, des bénéfices de campagne et des services aériens ou sous-marins commandés (articles L. 12 a, c et d du CPCMR et 15-I-1°, 4° et 6° du décret n° 2003-1306) resterait réservé aux agents qui comptent au moins quinze années de services effectifs ou qui sont radiés des cadres pour invalidité.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 121 -->
 
 La bonification pour SASM concerne tant les fonctionnaires civils que les militaires, avec un barème identique pour des services équivalents. L’attribution d’une bonification pour l’exécution d’un service aérien ou sous-marin commandé repose sur le principe d’une compensation des risques et des contraintes avérés qu’il comporte.
 
@@ -3957,7 +3836,6 @@ En application de l’article 21-III du décret n° 2003-1306 du 26 décembre 20
 La majoration est fixée à 4 trimestres par période de 10 années de services effectifs. Le calcul se fait au prorata : la majoration de durée d'assurance est égale à 1/10e des services effectifs. La durée de cette majoration n'est pas limitée à un nombre maximum de trimestres.
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 122 -->
 
 - Bonification accordée aux agents des réseaux souterrains et aux identificateurs de l’institut médico-légal
 
@@ -3999,7 +3877,6 @@ polices, surveillants pénitentiaires, douaniers de la branche surveillance, ing
 (ICNA), sapeurs-pompiers professionnels.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 123 -->
 
 #### Les majorations du montant de la pension
 
@@ -4034,7 +3911,6 @@ n.s. : secret statistique ou non significatif.
 [^105]: 105 Cette condition d’éducation n’est pas exigée des parents d’enfants décédés par faits de guerre.
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 124 -->
 
 Tableau 52 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants
 
@@ -4077,7 +3953,6 @@ Son montant correspond à la valeur de l'indice majoré 227 au 1er janvier 2004 
 La MTP est accordée pour une période de cinq ans. À l’expiration de cette période, les droits des retraités font l'objet d'un nouvel examen et la majoration est soit accordée à titre définitif s'il est reconnu que le titulaire continue de remplir les conditions pour en bénéficier, soit, dans le cas contraire, supprimée.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 125 -->
 
 Cette majoration peut également être accordée au fonctionnaire retraité (même pour un autre motif que l’invalidité donnant droit à la rente viagère d’invalidité) atteint d’une maladie professionnelle dont l’imputabilité au service est reconnue par la commission de réforme après la date de la radiation des cadres.
 
@@ -4116,7 +3991,6 @@ Le décret n° 52-1050 du 10 septembre 1952 a institué une indemnité temporair
 Cette indemnité de retraite était calculée par application au montant en principal de la pension d’un taux propre à chaque territoire de résidence établi suivant une logique de zone monétaire, aboutissant à majorer la pension :
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 126 -->
 
 <!-- tableau id=p126-t115 pages=126 -->
 - **Titre** : Tableau 54 : Taux de l'indemnité temporaire dans les DOM-COM
@@ -4160,7 +4034,6 @@ Ainsi, aux termes de l’article 2 du décret n° 2009-114 du 30 janvier 2009 re
 [^106]: 106 Complété par les décrets n° 2009-114 du 30 janvier 2009 et n° 2009-290 du 13 mars 2009. 107 Cette date, correspondant au moment où la réforme a été portée à connaissance, a été fixée afin d’éviter les effets d’aubaine .
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 127 -->
 
 Cette mesure ne touchait que les montants les plus élevés versés au titre de l’indemnité temporaire de retraite. Très progressive, la mise en œuvre de ce plafonnement sur 10 ans a permis aux bénéficiaires concernés d’anticiper au mieux les effets de cette mesure.
 
@@ -4211,7 +4084,6 @@ Le bénéfice de l’indemnité temporaire de retraite de l’ancienne réglemen
 [^2]: 2 000
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 128 -->
 
 #### Le cumul emploi-retraite
 
@@ -4246,7 +4118,6 @@ Les règles de cumul varient selon les conditions de départ à la retraite de l
 [^108]: 108 Ainsi, un fonctionnaire radié des cadres à sa limite d’âge (65 ou 67 ans selon son année de naissance) pourra reprendre une activité professionnelle dans le secteur privé mais ne pourra pas se faire recruter par un employeur public comme agent contractuel, sauf en cas de dérogations très particulières.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 129 -->
 
 Ainsi, le cumul de la pension de retraite et des revenus d’activité est dit « libéralisé » dès lors que l’assuré a liquidé tous ses droits à pension auprès de tous les régimes légaux obligatoires français ou étranger, dont il est susceptible de bénéficier (article L. 84 du CPCMR) et :
 
@@ -4271,7 +4142,6 @@ Enfin, la reprise d’activité sur un emploi de fonctionnaire titulaire (repris
 - Si l’assuré est titulaire d’une pension civile : sa pension est annulée à compter de sa titularisation et il acquiert, au titre de son nouvel emploi, des droits à pension unique.
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 130 -->
 
 ##### Encart statistique 4 : Les retraités fonctionnaires ou militaires ayant cumulé leur pension avec les revenus d’une activité (ensemble des retraités en 2016)
 
@@ -4330,7 +4200,6 @@ Ce dispositif est plafonné. Ainsi, le total des pensions attribuées au conjoin
 Depuis la loi n° 2013-404 du 17 mai 2013 ouvrant le mariage aux couples de personnes de même sexe, les enfants orphelins adoptés par un couple de même sexe peuvent bénéficier d'une fraction de la pension de retraite revenant à un parent ou conjoint décédé.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 131 -->
 
 ##### a) Les droits du conjoint survivant
 
@@ -4359,7 +4228,6 @@ L’orphelin a droit jusqu’à l’âge de 21 ans à une pension, appelée pens
 En cas de décès du conjoint survivant ou d’absence de droits pour ce dernier, les enfants âgés de moins de 21 ans ont également droit, en plus de la PTO, à une pension de réversion. L’article L. 43 du CPCMR pour le régime de la FPE ou l’article 44 du décret 2003-1306 du 26 décembre 2003 pour la CNRACL définissent les modalités de répartition de la pension de réversion lorsqu’il existe une pluralité d’ayants cause.
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 132 -->
 
 Jusqu’à la décision du Conseil constitutionnel n° 2010-108 QPC du 25 mars 2011, la pension était divisée en parts égales entre les différents lits, c’est-à-dire entre les différents mariages ou unions de fait desquelles était issu un enfant au moins, représentés soit par le ou les conjoints survivant ou divorcé, soit par un ou plusieurs orphelins. La part revenant à chaque enfant variait ainsi en fonction du nombre d’orphelins présents par lit. En effet, si un lit était composé d’un orphelin alors que le deuxième comprenait trois orphelins, ces derniers devaient se répartir à trois la même part de pension qui revenait au seul orphelin du premier lit.
 
@@ -4368,7 +4236,6 @@ Le Conseil constitutionnel a jugé que cette disposition entraînait une inégal
 L’article 162 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 est venu modifier les règles relatives à la répartition de la pension de réversion. Ainsi depuis le 1er janvier 2012, les orphelins bénéficient d’un même montant de pension de réversion, indépendamment du nombre d’orphelins dans chaque lit ou de la durée du mariage de leurs parents. Cette disposition s’applique à tous les ayants cause, quelle que soit la date du décès du fonctionnaire.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 133 -->
 
 ### Les différents droits au départ en retraite anticipée
 
@@ -4409,7 +4276,6 @@ En vertu des 2°, 3° et 4° de l’article L. 25 du CPCMR, les militaires qui n
 Le calcul de la pension des militaires est identique à celui des fonctionnaires civils, à savoir pour une carrière complète, 75 % de la solde correspondant au grade détenu depuis 6 mois au moins avant le départ en retraite.
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 134 -->
 
 Le dispositif de la décote est applicable aux militaires, avec certains aménagements pour tenir compte des règles particulières de liquidation. Les règles de calcul de la décote, fixées par l’article L. 14 du CPCMR, varient en fonction de la limite d’âge109 et du grade détenu par le militaire :
 
@@ -4452,7 +4318,6 @@ médecins, les pharmaciens, les vétérinaires et les chirurgiens-dentistes) se 
 [^109]: 109 Les limites d’âge de chaque grade sont fixées à l’article L. 4139-16 du code de la défense.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 135 -->
 
 Enfin, sur la base de l’autorisation à légiférer par ordonnance prévue à l’article 30, le Gouvernement, par l’ordonnance n° 2019-3 du 4 janvier 2019 relative à certaines modalités d'incitation au départ à destination de personnels militaires a prorogé, jusqu’en 2025, les dispositions relatives à trois dispositifs d’incitation au départ (pension afférente au grade supérieur - PAGS, promotion fonctionnelle, pécule modulable d’incitation au départ) figurant respectivement aux articles 36, 37 et 38 de la précédente loi de programmation militaire (loi n° 2013-1168 du 18 décembre 2013).
 
@@ -4493,7 +4358,6 @@ Tableau 57 : Âges d’ouverture des droits et limites d’âge des principaux e
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 136 -->
 
 <!-- tableau id=p136-t251 pages=136 -->
 | Fonction publique hospitalière |  |  |
@@ -4514,7 +4378,6 @@ Tableau 57 : Âges d’ouverture des droits et limites d’âge des principaux e
 - soit en faveur de leur intégration dans les corps ou cadres d'emplois appartenant à la catégorie A, l'âge d'ouverture des droits à pension de ces personnels, ainsi que leur limite d'âge demeurant, toutefois, fixés respectivement à 60 et 65 ans. (5) Techniciens supérieurs du développement durable exerçant leurs fonctions dans la navigation, la sécurité maritime et la gestion de la ressource halieutique et des espaces marin et littoral et affectés sur un moyen nautique des affaires maritimes, dans une unité littorale des affaires maritimes ou dans un centre de sécurité des navires. (6) Les services accomplis dans les emplois du corps régi par le décret n° 2019-49 du 30 janvier 2019 portant statut particulier du corps des éducateurs de la protection judiciaire de la jeunesse ne sont plus comptabilisés comme du service actif. Il ne reste donc qu'un stock d'éducateurs PJJ ayant cumulé du service actif. Pour les infirmiers, seuls ceux qui ont exercé l'option pour le maintien en catégorie B ont droit à la catégorie active.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 137 -->
 
 (7) Les services accomplis dans les emplois des corps régis par le décret n° 2018-731 du 21 août 2018 portant dispositions statutaires communes à certains corps de catégorie A de la fonction publique hospitalière à caractère socio-éducatif ne sont plus comptabilisés comme du service actif. Il ne reste donc qu'un stock d'assistants sociaux de la fonction publique hospitalière ayant cumulé du service actif.
 
@@ -4556,7 +4419,6 @@ Les employeurs publics (État, collectivités et établissements de santé) assu
 La couverture du risque invalidité autre que temporaire dans le régime général de sécurité sociale et dans le régime spécial des fonctionnaires relève de conceptions différentes : dans le régime général, le risque est rattaché à la branche maladie, alors que dans le régime spécial, il est pris en charge par le régime des pensions de retraite. En effet, le régime spécial fait intervenir une notion qui n’a pas
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 138 -->
 
 110.
 
@@ -4589,7 +4451,6 @@ une incapacité permanente d’un taux au moins égal à 25 %.
 [^110]: 110 Lorsque le régime général maintien du c té de l’activité des personnes dont l’aptitude au travail est plus ou moins diminuée (les indemnisations proviennent de la CNAM et non de la CNAV), le régime spécial des fonctionnaires les fait basculer, sauf cas particuliers, du côté de la retraite.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 139 -->
 
 L’ATI est attribuée pour une période initiale de 5 ans à l’issue de laquelle elle est soit reconduite de manière définitive soit supprimée selon l’évolution du degré d’invalidité de l’assuré.
 
@@ -4600,7 +4461,6 @@ Figure 59 : Prise en charge de l’invalidité dans la fonction publique
 [^111]: 111 Cette situation demeure marginale (elle est généralement associée à la mise en disponibilité d’office pour raison de santé). Le cas le plus fréquent reste la mise à la retraite pour invalidité.
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 140 -->
 
 ##### 3) Les départs anticipés au titre du handicap
 
@@ -4613,14 +4473,12 @@ Aussi, la loi n° 2012-347 du 12 mars 2012 relative à l’accès à l’emploi 
 Le régime des fonctionnaires est désormais aligné sur celui du régime général. La loi du 20 janvier 2014 en a étendu le champ des bénéficiaires : auparavant réservée aux assurés handicapés atteint d’une incapacité permanente d’au moins 80 % ou reconnus comme travailleur handicapé, la retraite anticipée pour handicap est désormais possible pour tout assuré justifiant, alors qu’il était atteint d’une incapacité permanente de 50 %, d’une certaine durée d’assurance et d’assurance cotisée. La loi n°2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 a ensuite supprimé la condition de durée d’assurance, pour ne garder que celle se rapportant aux trimestres cotisés.
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 142 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
 # Partie IV Les principales données concernant les pensions des fonctionnaires
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 143 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4656,7 +4514,6 @@ Tableau 60 : Nombre total de pensionnés des régimes de retraite de la fonction
 (2) Pour le régime des ouvriers d’État, ici assimilé à un régime de la fonction publique : pensions définitives uniquement.
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 144 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4677,7 +4534,6 @@ Entre 2021 et 2022, les effectifs de pensionnés des trois versants de la foncti
 [^112]: 112 Cf. détails dans l’annexe statistique, tableau A-3. 113 Pensions versées à un agent du fait de son activité professionnelle, par opposition aux pensions de droit dérivé qui sont versées au conjoint ou aux enfants (orphelins) suite au décès du pensionné de droit direct y compris avant la liquidation de sa retraite.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 145 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4692,7 +4548,6 @@ Champ : Ayants droit et ayants cause. Pour le champ « FPE : civils hors Orange 
 Lecture : En 2022, le stock de pensionnés de la CNRACL a progressé de +3,3 %.
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 146 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4713,7 +4568,6 @@ Les liquidations de droits dérivés (pensions de réversion), moins volatiles q
 [^114]: 114 Détails dans l’annexe statistique, tableau B-12.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 147 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4728,7 +4582,6 @@ Champ : Ensemble des liquidations de pensions de droit dérivé. Pour le champ �
 [^115]: 115 Le taux élevé du régime des militaires s’explique en outre par le taux de féminisation très faible.
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 148 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4743,7 +4596,6 @@ Le nombre total de liquidations (droits directs + droits dérivés) pour les tro
 Ces fluctuations des départs en retraite constatées depuis 2010s’expliquent par les réformes des retraites de 2010 (mesure d’âge, extinction des départs anticipés de parents de 3 enfants) et de 2003 (allongement de la durée d’assurance requise et montée en charge du dispositif de décote-surcote), qui ont permis de ralentir l’arrivée des générations nombreuses du baby-boom à l’âge de la retraite. Désormais la réforme de 2014 continue de produire des effets avec une augmentation de la durée d’assurance de référence (DAR) d’un trimestre toutes les trois générations : la DAR est ainsi de 167 trimestres (41 années et trois trimestres) pour la génération 1960 qui atteint 62 ans en 2022. Elle progresse désormais selon un rythme accéléré par la LFRSS pour 2023, d’un trimestre supplémentaire pour les générations nées entre le 1er septembre 1961 et le 31 décembre 1962, puis d’un trimestre supplémentaire par génération jusqu’à la génération 1965, où elle atteindra 172 trimestres (43 années). D’autres facteurs de nature plus conjoncturelle peuvent également avoir une influence sur les comportements de départs à la retraite. On peut notamment penser aux effets de la crise économique de 2008 (baisse ponctuelle de revenu du conjoint ou des enfants, constitution d’une « épargne » de précaution…), aux effets psychologiques produits par les réformes des retraites successives ou
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 149 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4785,7 +4637,6 @@ Les entrées en paiement de pensions de droit direct ont augmenté de 5,4 % en 2
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 150 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4818,7 +4669,6 @@ Pour les fonctionnaires dits « sédentaires » des trois fonctions publiques, q
 [^116]: 116 Âge moyen de radiation des cadres (cf. glossaire « Radiation »). 117 Sections IV.7 du Jaune Pensions 2013 et section V.3 du Jaune Pensions 2019
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 151 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4867,7 +4717,6 @@ L’existence de possibilité de départs en retraite avant l’âge de 62 ans p
 [^118]: 118 Âge de première mise en paiement de la pension de retraite du fonctionnaire.
 
 <!-- p. 152 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 152 -->
 
 <!-- tableau id=p152-t090 pages=152 -->
 - **Titre** : PARTIE IV : PRINCIPALES DONNÉES
@@ -4909,7 +4758,6 @@ Les départs anticipés pour carrière longue concernent un grand nombre d’age
 [^119]: 119 De 62 ans, à compter de 2017, pour la génération 1955. Cet âge augmente progressivement jusqu’à 64 ans pour la génération 1968 sous l’effet de la LFRSS pour 2023. 120 Cf. tableaux B3, B-3bis, B-4 et B-5 de l’annexe statistique, et les tableaux de la série C- pour les départs anticipés.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 153 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4928,7 +4776,6 @@ Dans la fonction publique territoriale, les agents de la catégorie sédentaire 
 Dans la fonction publique hospitalière, les agents de la catégorie « sédentaire » représentent 34,5 % des départs à la retraite pour ancienneté en 2022 (soit 29,3 % de l’ensemble des départs). L’âge moyen à la radiation des cadres de ces agents est de 62 ans et 4 mois, en augmentation de 2 mois par rapport à 2021. L’essentiel des personnels hospitaliers et notamment les personnels des services de soins (infirmiers n’ayant pas opté pour leur intégration dans le nouveau corps classé en catégorie A, aides-soignants, agents des services hospitaliers…) sont en effet classés en catégorie active (42,4 % de l’ensemble des départs et 50 % des départs pour ancienneté), avec un âge moyen de départ à 59 ans et 9 mois. Les départs pour motif de carrière longue représentent 15,5 % des départs pour ancienneté (soit 13,2 % de l’ensemble des départs), avec un âge moyen de 61 ans et 5 mois.
 
 <!-- p. 154 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 154 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4941,7 +4788,6 @@ En 2022, les départs se produisent principalement à quelques âges-clefs : le 
 [^121]: 121 Cet âge augmente à partir de la génération née après le 1er septembre 1961 de trois mois par génération, jusqu’à 64 ans pour la génération 1968.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 155 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4971,7 +4817,6 @@ Tableau 73 : Part des agents encore rémunérés dans la fonction publique moins
 Champ : Flux de pensionnés de droit direct dont la pension est entrée en paiement en 2022.
 
 <!-- p. 156 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 156 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -4994,7 +4839,6 @@ Lecture : Entre 2000 et 2022, la pension moyenne en paiement pour la FPT est pas
 Sur la période 2000-2022, la progression de la pension moyenne a été, dans tous les cas, supérieure à l’évolution des prix hors tabac, les progressions les plus importantes ayant concerné les pensions des ouvriers d’État et de la fonction publique hospitalière.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 157 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5035,7 +4879,6 @@ Le ralentissement, puis le gel entre 2010 et 2016, puis entre 2017 et 2022, de l
 [^122]: 122 Y compris soldes de réserve.
 
 <!-- p. 158 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 158 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5065,7 +4908,6 @@ En se limitant aux départs pour ancienneté, les montants des pensions sont un 
 [^123]: 123 Auxquelles s’ajoutent des pensions militaires d’invalidité, également versée par le SRE, mais en application du Code des pensions militaires d'invalidité et des victimes de la guerre (CPMIVG) et non du Code des pensions civiles et militaires de retraite.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 159 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5119,7 +4961,6 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 [^124]: 124 Source : Figure 2.2-1 : « Répartition par statut et catégorie hiérarchique des effectifs par versant de la fonction publique au 31 décembre 2020 en France », Rapport annuel sur l’état de la fonction publique, DGAFP. 125 D’après « Les retraités et les retraites » édition 2023 (Tableau 2, page 24), publié par la DREES.
 
 <!-- p. 160 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 160 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5157,7 +4998,6 @@ Hormis pour les pensions militaires, les pensions liquidées à des âges plus j
 [^127]: 127 Ces âges augmentent progressivement à partir de septembre 2023 sous l’effet de la LFRSS pour 2023.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 161 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5176,7 +5016,6 @@ Champ : Pensions civiles des FPE, FPT et FPH et pensions militaires d’ayants d
 Sources : Base des pensions de la DGFiP (Service des retraites de l'État) ; CNRACL.
 
 <!-- p. 162 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 162 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5201,7 +5040,6 @@ Il convient de noter qu’un fonctionnaire ayant effectué 42 années de service
 [^128]: 128 Dernier indice détenu durant six mois par le fonctionnaire avant sa retraite. L'indice est un déterminant du traitement indiciaire brut qui est le produit de l'indice par la valeur du point de la fonction publique. 129 cf. détails dans le zoom thématique du Jaune 2013.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 163 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5243,7 +5081,6 @@ Les départs pour invalidité sont fréquemment associés au bénéfice du minim
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 164 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5286,7 +5123,6 @@ Le gain financier apporté par le minimum garanti est de l'ordre de 15 à 18 % d
 Jusqu'en 2003, le niveau le plus élevé du minimum garanti était atteint pour 25 années de services effectifs. Son montant correspondait à celui de l'indice 216, soit un niveau de pension de 1 045 euros brut par mois fin 2010. Pour les durées inférieures, son montant était proportionnel à ce niveau. La réforme du minimum garanti réalisée dans le cadre de la réforme des retraites de 2003, et montée en charge entre 2004 et 2013, a introduit une modification des règles de calcul renforçant le caractère incitatif du minimum garanti à la prolongation d’activité. Elle encourage ainsi financièrement les reports y compris chez les carrières longues. En effet, le montant maximum est désormais acquis pour quarante années de services afin d'inciter les personnels à prolonger leur activité, et notamment pour favoriser ceux qui travaillent pendant une durée supérieure à 25 ans. Toutefois, cet effet incitatif reste limité par la faiblesse de la progressivité du montant : ainsi, 15 années de services suffisent à obtenir presque 60 % du montant « plein », tandis que l’incitation au-delà de la 30e année est particulièrement faible.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 165 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5309,7 +5145,6 @@ L’article 211 de la loi de finances pour 2011, tirant toutes les conséquences
 Pour les pensions civiles et militaires de retraite, l’article 211 de la loi de finances pour 2011 modifié par l’article 111 de la loi de finances pour 2014 prévoit, sur demande présentée dans
 
 <!-- p. 166 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 166 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5340,7 +5175,6 @@ Pour l’année 2016, le surcoût lié à la décristallisation des pensions a �
 - 15,8 millions d’euros pour les pensions concédées depuis le 1er janvier 2011 (nouveaux droits).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 167 -->
 
 PARTIE IV : PRINCIPALES DONNÉES
 
@@ -5367,14 +5201,12 @@ Si les pensions et rentes servies par l’État sont décristallisées depuis 20
 [^130]: 130 A savoir les régimes de retraite de la RATP, de la SNCF, des IEG et tout récemment celui des marins.
 
 <!-- p. 168 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 168 -->
 
 PARTIE V : PERSPECTIVES
 
 # Partie V Perspectives démographiques et financières
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 169 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5408,7 +5240,6 @@ En 2021, la part des agents de 50 ans ou plus sur l’ensemble de la fonction pu
 [^131]: 131 Les éléments de cette partie sont à retrouver dans le rapport annuel de la DGAFP sur l’état de la fonction publique.
 
 <!-- p. 170 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 170 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5425,7 +5256,6 @@ En 2021, par rapport à l’ensemble des agents, les fonctionnaires sont surrepr
 La répartition des agents ayant au moins 50 ans par statut évolue peu entre 2011 et 2021, seule la proportion des contractuels augmente un peu. En 2011, ils représentaient 11 % de cette tranche d’âge. Dix ans plus tard, leur part augmente de 3 points, portée principalement par la FPE. En effet, au sein de ce versant, elle est passée de 10 % en 2011 à 16 % en 2021, en lien avec l’explosion du nombre de contractuels ayant 50 ans ou plus (+ 90,0 % en 10 ans), contre une
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 171 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5451,7 +5281,6 @@ En 2021, la part des femmes parmi les agents de 50 ans ou plus, par statut et ve
 La part des 50 ans ou plus est plus élevée chez les fonctionnaires (42 %) que parmi l’ensemble des agents publics (36 %). En 2021, 1 599 000 fonctionnaires ont 50 ans ou plus (tableau 90). Dans la FPT, les fonctionnaires âgés de 50 ans ou plus représentent la moitié des agents. C’est dans la FPH que leur part est la moins importante (37 %). Dans la FPE, elle est de 40 %.
 
 <!-- p. 172 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 172 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5485,7 +5314,6 @@ La part des femmes chez les fonctionnaires ayant au moins 50 ans (64 %) est quas
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 173 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5506,7 +5334,6 @@ Source : Siasp, Insee. Traitement DGAFP-SDessi. Champ : Emplois principaux au 31
 En 2021, 323 000 fonctionnaires ont 60 ans ou plus, soit un sur onze (tableau 92). Ils sont majoritairement présents dans la FPT et la FPE (respectivement 147 000 et 130 000 agents) et représentent 10 % et 9 % des fonctionnaires de ces versants. Dans la FPH, leur part est moindre : seulement 6 % des fonctionnaires sont sexagénaires, soit un total de 46 000 agents.
 
 <!-- p. 174 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 174 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5530,7 +5357,6 @@ Dans la FPH, 76 % des sexagénaires sont des femmes, mais cela reste inférieur 
 Entre 2011 et 2021, dans la fonction publique, la part des agents de 60 ans ou plus parmi les fonctionnaires a augmenté régulièrement. Représentant 4 % des fonctionnaires en 2011, elle atteint désormais 9 % en 2021 (graphique 93). C’est dans la FPH que le rythme de progression a été le plus fort (+12,3 % en moyenne annuelle), mais la part des sexagénaires y reste très faible en 2021 (6 %). C’est dans la FPE que la progression a été la moins forte (+5,7 % en moyenne annuelle).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 175 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5555,7 +5381,6 @@ En 2011, la fonction publique compte 180 000 contractuels âgés d’au moins 50
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 176 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5580,7 +5405,6 @@ Parmi les contractuels sexagénaires, 64 % sont des femmes : c’est donc un peu
 Les contractuels de 60 ans ou plus étaient 33 000 en 2011. Leur effectif a doublé en dix ans.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 177 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5612,7 +5436,6 @@ Graphique 97 : Part des 50 ans ou plus dans la fonction publique et dans le sect
 Source : Enquêtes Emploi en continu, Insee. Traitement DGAFP-SDessi. Champ : France métropolitaine, salariés du secteur privé et de la fonction publique. Hors entreprise publique, stagiaires, intérimaires, contrats aidés et apprentis. Lecture : Entre 2014 et 2021, dans la fonction publique, la part des 50 ans ou plus a augmenté de 4 points, soit une évolution moyenne annuelle de 1,6 % sur la période.
 
 <!-- p. 178 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 178 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5643,7 +5466,6 @@ La loi du 21 août 2003 avait prévu un premier bilan d’étape en 2008. Plusie
 -Évolution du taux de surcote de 0,75 % à 1,25 % par trimestre à compter du 1er janvier 2009 et alignement des conditions pour bénéficier de la surcote sur le régime général ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 179 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5670,7 +5492,6 @@ La suite de cette section présente les principaux effets des réformes des retr
 Du fait de la réforme de 2003, la durée d’assurance requise pour une retraite « à taux plein » (durée de référence) est passée de 37,5 annuités pour les agents atteignant 60 ans en 2003 (et avant) à 41,25 annuités pour ceux atteignant 60 ans en 2014. Du point de vue des régimes, ce recul de l’âge effectif du départ en retraite permet à la fois un gain de cotisations dû à l’allongement de la durée travaillée et une moindre charge de pension grâce à la réduction du temps passé à la retraite.
 
 <!-- p. 180 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 180 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5710,7 +5531,6 @@ Pour chaque assuré, les paramètres appliqués à la liquidation de la pension 
 [^132]: 132 Pour la génération 1961, la durée d’assurance requise pour le taux plein dépend du mois de naissance de l’assuré. En effet, la loi de financement rectificative de la sécurité sociale pour 2023 a prévu une hausse de cette durée d’assurance requise de 168 à 169 trimestres pour les assurés de la génération 1961 nés à partir du 1er septembre 1961.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 181 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5745,7 +5565,6 @@ La progressivité de la mise en place des facteurs d’incitation au maintien en
 En outre, la durée de services et bonifications acquis a également augmenté de façon cohérente, de près de deux trimestres en 2009 par rapport à 2008. Depuis 2009, ce phénomène s’est poursuivi à un rythme atténué de +0,4 trimestre par an jusqu’en 2016. Il s’est ensuite stabilisé pour finalement atteindre une durée moyenne d’environ 148,3 trimestres en 2022. En particulier, cette durée est plus élevée pour un fonctionnaire de catégorie active que pour un fonctionnaire sédentaire, respectivement 158 et 145 trimestres.
 
 <!-- p. 182 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 182 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5780,7 +5599,6 @@ Pour les militaires, les conditions de liquidation sont très spécifiques : l�
 Toutefois il convient de prendre en compte à la fois les effets des réformes des retraites et ceux liés à la réforme de leur statut qui ont pris effet au 1er juillet 2005 et qui ont notamment introduit un recul des limites d'âge : en 10 ans, la proportion de nouvelles pensions acquises sur la base d’une durée de 150 trimestres a été divisée par deux, et par quatre en 20 ans
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 183 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5815,7 +5633,6 @@ La modification du statut des militaires intervenue en 2005, élargissant l’ou
 Si on ne prend en compte que les pensions militaires non radiées pour invalidité (tableau ci-dessous), l’ensemble des indicateurs a fléchi en 2006, puis progressé entre 2007 et 2010. Comme en 2011, les données 2012 et 2013 montrent un tassement des principaux indicateurs des pensions militaires d’ayants droit entrant en paiement et non radiées pour invalidité. Les militaires sont assez peu touchés par la réforme de 2010 puisqu’ils étaient déjà nombreux à partir après 17 ans de services pour les non-officiers et après 27 ans pour les officiers. Depuis 2014, la hausse de la durée moyenne des services et bonifications et du montant moyen annuel (hors accessoires) est en partie expliquée par l’entrée en vigueur du dispositif de la pension afférente au grade supérieur (PAGS), qui constitue l’une des mesures d’incitation au recul du départ mises en place par la loi de programmation militaire 2014-2019.
 
 <!-- p. 184 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 184 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5852,7 +5669,6 @@ PARTIE V : PERSPECTIVES
 La durée moyenne acquise est passée de 166,7 trimestres en 2010 à 173,4 trimestres en 2022 au sein de la FPT, quand elle est passée de 160,2 trimestres en 2010 à 174,9 trimestres en 2022 au sein de la FPH. Cette augmentation progressive des durées moyennes peut également s’expliquer par la montée en charge de la réforme.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 185 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5907,7 +5723,6 @@ Les âges de départ des agents de catégorie sédentaire sont restés assez sta
 En 2011, les départs des agents de catégorie sédentaire se faisaient pour 51 % à 60 ans, âge légal de liquidation pour la génération 1951, et 10 % à 62 ans. En 2022, les départs se font pour 37 % à 62 ans, nouvel âge légal de liquidation à compter de la génération 1955 en 2017.
 
 <!-- p. 186 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 186 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5938,7 +5753,6 @@ Par rapport à 2021, l’âge moyen à la liquidation observé pour les catégor
 Toutes catégories confondues, l’âge moyen à la liquidation des femmes reste supérieur à celui des hommes, de près de 3 mois en 2022. Cet écart se réduit progressivement : il était de 1 an en 2002 et de 4 mois en 2012.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 187 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -5994,7 +5808,6 @@ La surcote est une majoration de la pension appliquée dans les régimes de fonc
 [^133]: 133 La part des catégories actives dans le flux de départs et celle des parents de trois enfants diminuent entre 2002 et 2011.
 
 <!-- p. 188 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 188 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6023,7 +5836,6 @@ En lien avec l’allongement de la durée concernée par le nouveau taux de surc
 [^134]: 134 En 2012, l’effectif de nouveaux retraités avait connu une forte baisse (- 34 %), principalement liée au contrecoup des départs anticipés massifs pour parents de trois enfants de 2011 et à la montée en charge de la mesure d’âge. De ce fait, alors que l’ effectif de surcotés se réduisait à 16 910 concernés contre 21 000 en 2011, la part des surcotés avait progressée.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 189 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6097,7 +5909,6 @@ La surcote procure un gain moyen mensuel de 161 € aux pensionnés du flux de l
 Sur le flux 2022 des pensionnés vieillesse de droit direct, la perte moyenne occasionnée par la décote s’établit à 126 € et concerne 10 % des affiliés. La perte moyenne est plus importante sur les agents de la FPH que sur ceux de la FPT.
 
 <!-- p. 190 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 190 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6157,7 +5968,6 @@ Tableau 111 : Taux de liquidation des nouvelles pensions civiles de droit direct
 Les différences de montant de pension et taux de liquidation entre versants de la fonction publique et catégories statutaires s’expliquent principalement par la structure des emplois et les durées de carrière (cf. partie IV.4). Pour les militaires, l’absence de dispositif de surcote explique mécaniquement un taux moyen de liquidation hors décote/surcote supérieur au taux moyen de liquidation après décote.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 191 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6200,7 +6010,6 @@ Le taux moyen de liquidation intervenant dans le calcul du minimum garanti, au t
 Cette diminution provient d’une part, de la diminution de la durée des services des bonifications totalisés par les pensionnés dont la prestation est servie au minimum garanti et, d’autre part, des règles de calcul instaurées par la loi du 21 août 2003. Toutefois cette baisse de taux est compensée par le relèvement indiciaire progressif issu de la réforme de 2003. Ainsi, le niveau du montant principal moyen de pension des personnes liquidant pour ancienneté au minimum garanti est resté à peu près stable entre 2003 et 2010.
 
 <!-- p. 192 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 192 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6242,7 +6051,6 @@ En 2015, le nombre de pensions concédées à des veufs de moins de 60 ans, cont
 Par ailleurs, la suppression du plafonnement appliqué jusqu’en 2003 (37,5 % de l’indice brut 550) a eu un impact sensible sur le montant des pensions de veufs. Cette pension moyenne s’établit à 10 741 € annuels en 2015 (10 649 € en 2014).
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 193 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6274,7 +6082,6 @@ Tableau 114 : Impact de la réforme de 2010 sur les régimes de retraite des age
 * Hors impact de l’extension du dispositif de « retraite anticipée pour carrière longue » prévue par le décret n°2012-847 du 2 juillet 2012 pour la FPE, mais yc cette extension pour la CNRACL (voir présentation détaillée ci-après). Source : Service des retraites de l’État de la DGFiP, direction du budget et Caisse des dépôts et consignations pour la CNRACL. La correction des effets démographiques et économiques, ainsi que celle relatives aux nouvelles dispositions législatives ou réglementaires prises après 2010 rendent coûteux le suivi opérationnel des impacts de la réforme de 2010 au-delà de 2018.
 
 <!-- p. 194 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 194 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6313,7 +6120,6 @@ L’extension de l’accès aux carrières longues a permis à 2 915 fonctionnai
 Depuis 2012, les femmes sont davantage concernées par le dispositif. En 2010, moins de quatre départs sur dix concernaient des femmes contre plus d’un départ sur deux en 2019.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 195 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6332,7 +6138,6 @@ La loi n° 2014-40 du 20 janvier 2014 garantissant l'avenir et la justice du sys
 -Les autres mesures de la réforme devraient avoir un impact financier négligeable pour les dépenses de pensions de l’État.
 
 <!-- p. 196 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 196 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6356,7 +6161,6 @@ Tableau 116 : Amélioration de la situation financière des régimes de retraite
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 197 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6385,7 +6189,6 @@ Les revalorisations maîtrisée et différenciée de 2019 et 2020 n’ont pas é
 Afin de garantir le maintien du pouvoir d’achat des retraités dans un contexte marqué par une nette accélération des prix en fin d’année 2021 et début 2022, une revalorisation anticipée des pensions de retraite et d’invalidité de +4,0 % a pris effet au 1er juillet 2022. En tenant compte de cette revalorisation anticipé, les pensions de retraite ont ensuite été revalorisées de +0,8 % au 1er janvier 2023, et les pensions d’invalidité de +1,6 % au 1er avril 2023.
 
 <!-- p. 198 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 198 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6433,7 +6236,6 @@ versants de la fonction publique avec la mise en place d’un cadencement unique
 La mise en œuvre de ce protocole, qui a pour champ d’application l’ensemble des agents de la fonction publique, a été confirmée dans le cadre du rendez-vous salarial du 16 octobre 2017, selon un calendrier aménagé afin de garantir le financement de ces mesures (report de douze mois des mesures de revalorisation des grilles indiciaires initialement prévues pour les années 2018 à 2020).
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 199 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6450,7 +6252,6 @@ de 2016-2017 compte tenu de l’évolution des indices moyens à la liquidation,
 Au-delà du protocole « PPCR », la refonte des grilles des professions paramédicales et des personnels non-médicaux décidée dans le cadre des accords du Ségur de la santé du 13 juillet 2020 sur les carrières, les métiers et les rémunérations, qui intègrent le complément de traitement indiciaire de 49 points ouvrant un droit à pension depuis septembre 2020, a un impact de même nature sur la trajectoire financière des régimes de la fonction publique, en particulier à la CNRACL.
 
 <!-- p. 200 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 200 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6473,7 +6274,6 @@ Contrairement à ces précédents rapports de 2017 mais à l’instar de ceux pu
 [^135]: 135 Sous la convention EPR (« Equilibre permanent des régimes ») consistant à équilibrer le régime des retraites de l’État et les régimes spéciaux « équilibrés » chaque année. Elle correspond à la réglementation actuelle.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 201 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6496,7 +6296,6 @@ Les principaux résultats ont également été présentés dans le Jaune Pension
 Le rapport du COR présente depuis 2022 une vision du solde du système par groupe de régimes. Si les trois versants de la fonction publique ne sont pas distingués, nous pouvons tout de même noter la distinction du groupe « fonctionnaires et assimilés » avec l’isolement de la CNRACL.
 
 <!-- p. 202 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 202 -->
 
 PARTIE V : PERSPECTIVES
 
@@ -6507,12 +6306,10 @@ Source : Rapport de juin 2023 du COR
 En convention EPR, les besoins de financement varieraient de 0,2 % à 0,4 % du PIB sur toute la période de projection et quel que soit le scénario, avec une amélioration à partir des années 2040. Dans cette convention, ces besoins de financement correspondent principalement aux besoins de financement de la CNRACL ; les autres régimes étant équilibrés par construction à l’exception des régimes de la Cnieg et de la CRPCEN.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique 203 -->
 
 PARTIE V : PERSPECTIVES
 
 <!-- p. 204 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 204 -->
 
 # Annexes – Données statistiques et glossaire
 
@@ -6523,7 +6320,6 @@ Désormais, toutes les données et indicateurs du SRE intègrent les pensions d�
 En 2021, le SRE a appliqué un critère de paiement afin d’intégrer une pension au stock ou au flux de l’année. Une pension n’est donc comptabilisée que s’il y a eu au moins un paiement dans l’année. Les séries longues ne sont ajustées qu’à partir de 2015.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 205 -->
 
 ### Tableaux statistiques sur les pensions de retraite de la fonction publique
 
@@ -6572,7 +6368,6 @@ En 2021, le SRE a appliqué un critère de paiement afin d’intégrer une pensi
 - Tableau n°B-11 : Pensions de droit dérivé (réversion) entrées en paiement en 2022 dans les régimes des FP et des ouvriers d'État : principales caractéristiques
 
 <!-- p. 206 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 206 -->
 
 - Tableau n°B-12 : Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2011 à 2022
 
@@ -6617,7 +6412,6 @@ En 2021, le SRE a appliqué un critère de paiement afin d’intégrer une pensi
 - Tableau n°C-9 : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPH, entre 2015 et 2022, hors invalidité
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 207 -->
 
 ##### D/ SÉRIES SUR LA SITUATION FINANCIÈRE ET DÉMOGRAPHIQUE DES RÉGIMES DE RETRAITE EN 2022
 
@@ -6632,7 +6426,6 @@ En 2021, le SRE a appliqué un critère de paiement afin d’intégrer une pensi
 - Tableau n°D-5 : Évolution démographique de la branche des pensions civiles de l'État, de la CNRACL et du FSPOEIE
 
 <!-- p. 208 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 208 -->
 
 ### A/ Séries sur le stock de retraités en 2022
 
@@ -6673,7 +6466,6 @@ En 2021, le SRE a appliqué un critère de paiement afin d’intégrer une pensi
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 209 -->
 
 ##### TABLEAU N°A-2
 
@@ -6742,7 +6534,6 @@ Ventilation par tranche d'âge des retraités des régimes des pensions civiles 
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 210 -->
 
 ##### TABLEAU N°A-3
 
@@ -6809,7 +6600,6 @@ Ventilation par tranche d'âge des retraités des régimes des pensions civiles 
 rapports précédents.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 211 -->
 
 ##### TABLEAU N°A-5
 
@@ -6864,7 +6654,6 @@ rapports précédents.
 rapports précédents. (1) Jusqu’à l’année 2019, les effectifs de pensions de la CNRACL comprenait également les pensions en paiement en cours d’année et non pas uniquement au 31 décembre de l’année. n.c. : non communiqué
 
 <!-- p. 212 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 212 -->
 
 ##### TABLEAU N°A-7
 
@@ -6904,7 +6693,6 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) Pensi
 - pour les douaniers : article 93 (I) de la loi n° 2003-1312 du 30 décembre 2003 de finances rectificative pour 2003. Note : Les durées moyennes sont celles des seuls bénéficiaires, et sont exprimées en trimestres. Au sein de l'effectif de droit direct du régime, une personne peut avoir aucune, une ou plusieurs bonifications. n.s. : non significatif. n.d. : non disponible.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 213 -->
 
 ##### TABLEAU N°A-8
 
@@ -6947,7 +6735,6 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) Pensi
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
 
 <!-- p. 214 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 214 -->
 
 ### B/ Séries sur le flux de retraités en 2022 : effectifs, montant de pension, bonifications
 
@@ -7006,14 +6793,12 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) Pensi
 - pour les agents ayant plus de 15 ans de services, qui ont un enfant âgé de plus d'un an et atteint d'une invalidité d'au moins 80 % ;
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 215 -->
 
 - pour les agents ayant plus de 15 ans de services, qui sont (ou leur conjoint) atteints d'une infirmité ou d'une maladie incurable empêchant toute activité professionnelle ;
 
 - pour les fonctionnaires handicapés, qui ont validé, depuis la reconnaissance d'un handicap entraînant une incapacité permanente d'au moins 80 %, les durées d'assurance et de trimestres cotisés fixées par décret. Les données transmises par la CNRACL n'incluent pas cette quatrième situation. (4) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (5) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. Les taux moyens de liquidation sont calculés hors pensions portées au minimum garanti pour la Fonction Publique d’État. (6) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (7) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (8) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (9) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT (10) n.p. = non pertinent : seul 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. n.d. = non disponible. n.s. = non significatif
 
 <!-- p. 216 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 216 -->
 
 ##### TABLEAU N°B-2
 
@@ -7060,12 +6845,10 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) Pensi
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 217 -->
 
 (7) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (8) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (9) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. (10) n.p = non pertinent : moins de 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. n.d. = non disponible. n.s. = non significatif
 
 <!-- p. 218 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 218 -->
 
 ##### TABLEAU N°B-3
 
@@ -7125,12 +6908,10 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) Pensi
 - pour les fonctionnaires handicapés, qui ont validé, depuis la reconnaissance d'un handicap entraînant une incapacité permanente d'au moins 80 %, les durées d'assurance et de trimestres cotisés fixées par décret. (3) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (4) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. Les taux moyens de liquidation sont calculés hors pensions portées au minimum garanti pour la Fonction Publique d’État.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 219 -->
 
 (5) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (6) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (7) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (8) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. (9) On considère que les départs avec bénéfice d'une catégorie active ne concernent que les départs pour ancienneté.
 
 <!-- p. 220 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 220 -->
 
 ##### TABLEAU N°B-3BIS
 
@@ -7223,12 +7004,10 @@ Hommes (en %) 87,3% 16,0% 29,8%
 - pour les fonctionnaires handicapés, qui ont validé, depuis la reconnaissance d'un handicap entraînant une incapacité permanente d'au moins 80%, les durées d'assurance et de trimestres cotisés fixées par décret. Toutefois, pour le régime de la CNRACL, dans les tableaux de la série B, les départs pour handicap sont classés parmi les départs pour ancienneté. (4) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 221 -->
 
 (5) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (6) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (7) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (8) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (9) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. n.s. = non significatif
 
 <!-- p. 222 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 222 -->
 
 ##### TABLEAU N°B-4
 
@@ -7286,7 +7065,6 @@ Hommes (en %)
 (1) Pour les départs pour ancienneté uniquement, hors carrières longues. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (3) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Les taux moyens de liquidation sont calculés hors pensions portées au minimum garanti pour la Fonction Publique d’État. (4) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (5) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (6) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (7) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 223 -->
 
 ##### TABLEAU N°B-5
 
@@ -7344,7 +7122,6 @@ Hommes (en %)
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 224 -->
 
 ##### TABLEAU N°B-6
 
@@ -7394,7 +7171,6 @@ Hommes (en %)
 - pour les agents ayant plus de 15 ans de services, qui sont (ou leur conjoint) atteints d'une infirmité ou d'une maladie incurable empêchant toute activité professionnelle ; Les départs anticipés pour handicap sont ouverts aux fonctionnaires handicapés qui ont validé, depuis la reconnaissance d'un handicap entraînant une incapacité permanente d'au moins 80%, les durées d'assurance et de trimestres cotisés fixées par décret. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 225 -->
 
 ##### TABLEAU N°B-7
 
@@ -7440,7 +7216,6 @@ Hommes (en %)
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 226 -->
 
 ##### TABLEAU N°B-8
 
@@ -7484,7 +7259,6 @@ Hommes (en %)
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 227 -->
 
 ##### TABLEAU N°B-9
 
@@ -7527,7 +7301,6 @@ Hommes (en %)
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 228 -->
 
 ##### TABLEAU N°B-10
 
@@ -7592,7 +7365,6 @@ Hommes (en %)
 (1) Les pensions civiles sont ventilées par administration selon le code de rattachement des services des employeurs. Cette ventilation ne correspond pas nécessairement à celle des ministères. (2) Titulaires affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Service départemental d'incendie et de secours. Remarque : Comptabilisation La Poste-Orange : certaines années, la somme des lignes d’administration de La poste et d’Orange ne correspond pas à l’écart entre les lignes 5 et 6 (pensions civiles et pensions civiles hors La poste et Orange). Cela provient du fait que le classement par administration s’appuie sur l’analyse du libellé de l’administration, alors que les pensions La poste et Orange sont ciblées par des code service particulier. Néanmoins, sur le flux 2022, aucun écart n’est à constater.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 229 -->
 
 ##### TABLEAU N°B-11
 
@@ -7656,7 +7428,6 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1)  Les 
 les rapports précédents. (1) Pensionnés en titre définitif et avances depuis 2004. (2) Titulaires affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (3) Seules les pensions principales d'orphelin majeur infirme sont incluses.
 
 <!-- p. 230 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 230 -->
 
 ##### TABLEAU N°B-13
 
@@ -7683,7 +7454,6 @@ Durée moyenne de perception de la pension (en années) 22,2 18,8 24,6 15,9 9,8 
 Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 231 -->
 
 ##### TABLEAU N°B-14
 
@@ -7702,12 +7472,10 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires. (2)  Les données sont issues des titres définitifs uniquement. Les pensions en état d'avances ne sont pas prises en compte. (3) Pour les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont prises en compte.
 
 <!-- p. 232 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 232 -->
 
 (4) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (5)  à partir de 2016 : Hors pensions portées au minimum garanti. n.p = non pertinent ; n.s = non significatif ; seul 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. NB : La détermination du montant de la pension pour le premier mois (avantage principal) se calcule en multipliant la valeur du point par l’indice de liquidation et par le taux de liquidation lorsque la pension n'est pas soumise au minimum garanti.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 233 -->
 
 ##### TABLEAU N°B-15
 
@@ -7738,7 +7506,6 @@ FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires. 
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 234 -->
 
 ##### TABLEAU N°B-16
 
@@ -7767,7 +7534,6 @@ FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires. 
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 235 -->
 
 ##### TABLEAU N°B-17
 
@@ -7796,7 +7562,6 @@ FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires. 
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 236 -->
 
 ##### TABLEAU N°B-18
 
@@ -7825,7 +7590,6 @@ FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires. 
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 237 -->
 
 ##### TABLEAU N°B-19
 
@@ -7854,7 +7618,6 @@ FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires. 
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 238 -->
 
 ##### TABLEAU N°B-20
 
@@ -7916,7 +7679,6 @@ FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires. 
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 239 -->
 
 ##### TABLEAU N°B-22
 
@@ -7937,7 +7699,6 @@ FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires. 
 (2) Dans la FPE, attribuées aux policiers, agents de l'administration pénitentiaire, agents des douanes, ingénieurs du contrôle aérien. Pour les militaires : il s'agit des bénéfices d'étude dont bénéficient les officiers (les données ne concernent pas la rémunération des pensions afférentes au grade supérieur prévue à l'article 36 de la loi n° 2013-1168 du 18 décembre 2013 modifiée). NB : Les durées moyennes sont celles des seuls bénéficiaires, et sont exprimées en trimestres. Au sein de l'effectif de droit direct du régime, une personne peut avoir aucune, une ou plusieurs bonifications.
 
 <!-- p. 240 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 240 -->
 
 ### C/ Séries sur le flux de départs anticipés hors invalidité en 2022
 
@@ -8004,12 +7765,10 @@ FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires. 
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 241 -->
 
 (1) Les départs pour autres motifs comprennent : - les départs pour conjoint invalide, - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité (ces deux premiers motifs sont des départs pour motifs familiaux), - les départs pour handicap.
 
 <!-- p. 242 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 242 -->
 
 ##### TABLEAU N°C-2
 
@@ -8058,7 +7817,6 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 243 -->
 
 ##### TABLEAU N°C-4
 
@@ -8077,7 +7835,6 @@ flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 flux 2022 
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 244 -->
 
 ##### TABLEAU N°C-5
 
@@ -8125,7 +7882,6 @@ flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 flux 2022 
 -les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) Durée de services hors bonifications. NB : Les données des années 2011 à 2014 sont disponibles dans les rapports précédents.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 245 -->
 
 ##### TABLEAU N°C-7
 
@@ -8141,7 +7897,6 @@ flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 flux 2022 
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 246 -->
 
 ##### TABLEAU N°C-8
 
@@ -8189,7 +7944,6 @@ flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 flux 2022 
 -les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) Durée de services hors bonifications. NB : Les données des années 2011 à 2014 sont disponibles dans les rapports précédents.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 247 -->
 
 ### D/ Séries sur la situation financière et démographique des régimes de retraite en 2022
 
@@ -8242,7 +7996,6 @@ flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 flux 2022 
 CNRACL et FSPOEIE. (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Poids des dépenses de pension prises en charge par l'État, au sein des dépenses du budget général nettes des remboursements et dégrèvements (données d'exécution). Depuis 2006, ce poids est limité à la contribution de l'État au CAS Pensions. (3) Sont prises en compte les cotisations normales, les autres cotisations et produits affectées ainsi que l'exonération CCAS. En revanche, sont exclues les cotisations rétroactives. Cette annexe doit être distinguée de l'annexe D-4 qui, elle, comptabilise l'ensemble des cotisations et produits affectés de la CNRACL y compris les cotisations rétroactives.
 
 <!-- p. 248 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 248 -->
 
 ##### TABLEAU N°D-2
 
@@ -8277,7 +8030,6 @@ CNRACL et FSPOEIE. (1) Pensions attribuées aux titulaires de la FPT et FPH, don
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 249 -->
 
 ##### TABLEAU N°D-3
 
@@ -8335,7 +8087,6 @@ CNRACL et FSPOEIE. (1) Pensions attribuées aux titulaires de la FPT et FPH, don
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 250 -->
 
 ##### TABLEAU N°D-5
 
@@ -8351,7 +8102,6 @@ CNRACL et FSPOEIE. (1) Pensions attribuées aux titulaires de la FPT et FPH, don
 (2) Le ratio démographique est le rapport entre le nombre de cotisants et le nombre de pensionnés de droits directs au 31 décembre, ce qui correspond au rapport démographique présenté sur le site retraitesdeletat.gouv.fr. Avant l’édition annexée au PLF 2022, ce ratio était calculé à partir du nombre de l'ensemble des pensionnés, y compris de droits dérivés. (3) Le ratio démographique corrigé est le rapport entre le nombre de cotisants et le nombre de pensionnés de droits directs et de droits dérivés. Les pensionnés de droit dérivé sont pris en compte pour moitié seulement et hors pensions temporaires d'orphelins. Cette méthodologie est conforme à celle utilisée par le Conseil d’orientation des retraites (COR) pour ses comparaisons inter-régimes. (4) Suite à un changement de méthodologie et de traitement, le nombre de cotisants pour les pensions civiles de la FPE pour l'année 2010 était indéterminé. Cette donnée (approximation) est obtenue par comparaison et rapprochement des données issues des chroniques du SIASP. Avant 2015, le nombre de cotisants au régime des pensions civiles de l'État provient de la source SIASP. À partir de 2015, le nombre de cotisants est assimilé au nombre de comptes individuels retraites actifs, c'est-à-dire régulièrement alimentés par l'employeur. (5) Le nombre de cotisants au régime des pensions militaires de l'État est également assimilé au nombre de comptes individuels retraites actifs à partir de l’année 2016.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 251 -->
 
 ##### TABLEAU N°D-5 BIS
 
@@ -8402,7 +8152,6 @@ CNRACL et FSPOEIE. (1) Pensions attribuées aux titulaires de la FPT et FPH, don
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 252 -->
 
 ### E/ Glossaire
 
@@ -8439,7 +8188,6 @@ Au sein des régimes de retraite de la fonction publique, un ayant droit est un 
 Au sein des régimes de retraite de la fonction publique, un ayant cause est une veuve, un veuf, un orphelin ou encore un conjoint divorcé du fonctionnaire, militaire ou magistrat, en droit d’obtenir au décès de ce dernier la réversion de sa pension ou les droits à pension acquis par lui en cas de décès en activité.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 253 -->
 
 ## B
 
@@ -8474,7 +8222,6 @@ Compte individuel de retraite. Un CIR est constitué pour chaque fonctionnaire a
 La Caisse nationale de retraites des agents des collectivités locales (CNRACL) est la caisse de retraite des agents titulaires de la fonction publique territoriale et de la fonction publique hospitalière dont la durée hebdomadaire de travail est d’au minimum 28 heures (voir partie II)
 
 <!-- p. 254 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 254 -->
 
 ##### Compensation démographique
 
@@ -8513,7 +8260,6 @@ Total des trimestres validés dans un régime de retraite ou dans l’ensemble d
 Elle est égale à la durée de services réalisés en tant que fonctionnaire, augmenté d’éventuelles bonifications. Pour bénéficier d’une retraite des régimes de la fonction publique, une condition minimale de 2 ans (15 ans pour les militaires) de durée de services effectifs est nécessaire pour les fonctionnaires civils de l’État. Si cette durée n’est pas atteinte, le fonctionnaire est réaffilié rétroactivement au régime général,
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 255 -->
 
 ## F
 
@@ -8555,7 +8301,6 @@ Loi organique relative aux lois de finances. Puissant levier de réforme de l’
 Avantage supplémentaire en matière de retraite ouvert non pas du fait des cotisations, mais de la situation personnelle du bénéficiaire. La plupart des régimes prévoient des majorations - soumises à certaines conditions - portant soit sur la durée d'assurance (ex. : attribution de trimestres supplémentaires pour avoir élevé un enfant), soit sur le montant de la retraite (ex. : majoration pour aide constante d'une tierce personne).
 
 <!-- p. 256 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 256 -->
 
 ##### Minimum garanti
 
@@ -8588,7 +8333,6 @@ Unité de calcul de la retraite dans certains régimes. Les cotisations permette
 Possibilité donnée - sous conditions - de valider des trimestres n'ayant pas donné lieu à cotisations, en payant les cotisations correspondantes (ex. : rachat des trimestres correspondant aux études supérieures dans le cadre de la loi Fillon, rachats "Madelin" pour les non-salariés n'ayant pas validé quatre trimestres par année civile d'activité en raison de faibles revenus...).
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 257 -->
 
 ##### Radiation des cadres
 
@@ -8631,7 +8375,6 @@ Rapport entre le montant des pensions perçues au cours de la retraite et le mon
 Allocation s’ajoutant à la pension rémunérant les services, attribuée au fonctionnaire mis à la retraite pour invalidité lorsque la blessure ou maladie à l’origine de l’incapacité est reconnue imputable au service.
 
 <!-- p. 258 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 258 -->
 
 ##### Répartition
 
@@ -8670,7 +8413,6 @@ Fait de cotiser volontairement sur la base d'un salaire à temps plein reconstit
 Rapport entre le montant de la retraite (base et complémentaire) et celui du salaire de fin de carrière (dernier traitement, rémunération ou revenu perçu).
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2024 Rapport sur les pensions de retraite de la fonction publique ANNEXES 259 -->
 
 ##### Taux plein
 

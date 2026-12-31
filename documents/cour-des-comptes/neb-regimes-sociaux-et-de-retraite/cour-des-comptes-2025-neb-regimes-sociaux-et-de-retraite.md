@@ -96,7 +96,6 @@ Le dégel total de la réserve de précaution s’est toutefois avéré insuffis
 Les subventions aux régimes spéciaux de l’Opéra de Paris et de la Comédie-Française ont été transférées en 2024 à la mission Régimes sociaux et de retraite. En 2025, le régime d'allocation viagère des gérants de débits de tabac a lui aussi été transféré à la mission, à la suite de la suppression de l’affectation d’une fraction du droit d’accise sur les tabacs.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La mission recense ainsi l’intégralité des crédits budgétaires finançant les régimes spéciaux, à l’exception de ceux destinés à équilibrer le régime des pensions civiles et militaires de l’État (ainsi que le Fonds spécial des pensions des ouvriers des établissements industriels de l'État), gérés au sein du compte d’affectation spéciale (CAS) Pensions et, plus marginalement, les dépenses du régime de retraite du Conseil économique social et environnemental.
 
@@ -172,7 +171,6 @@ De plus, la loi de financement de la sécurité sociale (LFSS) pour 2024 prévoi
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Mission Régimes sociaux et de retraite
 
@@ -245,7 +243,6 @@ Sur ces points, des dispositions ont été prises en réponse aux recommandation
 [^3]: 3 Référé n° 2017-2207 relatif aux recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances adressé au ministre de l’action et comptes publics.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 - les crédits 2024 permettant le financement des régimes spéciaux de l’Opéra national de
 
@@ -284,7 +281,6 @@ La budgétisation initiale des crédits de la mission s’est attachée à prend
 Les crédits de la mission, programmés à hauteur de 5 995 M€ en projet de loi de finances (PLF) pour 2025, auraient dû être augmentés de 190 M€ en loi de finances initiale (LFI) et se situer à 6 185 M€. Ces 190 M€ se décomposent en 118,7 M€ pour tenir compte de cette revalorisation de 2,2 % (en année pleine) et 71,3 M€ au titre de l’élargissement de la mission au RAVGDT. Or, les crédits alloués à la mission lors du vote de la LFI pour 2025 ont été ramenés à 5 992 M€, en baisse de 3 M€ par rapport au PLF, et de 193 M€ par rapport à l’estimation précédente. Ce dernier écart représente une baisse d’environ 3 % des crédits de la mission. Il n’est pas documenté et constitue une sous-budgétisation qui a contribué à limiter le déficit à 5,4 % du PIB (contre 5,8 % l’année précédente). Il se répartit entre les trois programmes à hauteur de 34 M€ pour le programme 195, 20 M€ pour le programme 197 et 139 M€ pour le programme 198.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### D - Un nouveau schéma global de financement à compter de 2025
 
@@ -337,7 +333,6 @@ La Cour estime indispensable, dans l’objectif de garantir de respect dans le t
 - enfin, la subvention d’équilibre que l’État aurait versée à chacun des régimes spéciaux s’ils n’avaient pas été fermés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t150 pages=18 -->
 - **Titre** : Tableau n° 3 : subvention de l’État à la CNAV au titre des principaux régimes en LFI 2025 (M€)
@@ -403,7 +398,6 @@ La direction du budget considère que la réserve de précaution permet principa
 [^12]: 12 À l’exception de la réserve de précaution de 0,5 % sur la subvention pour charge de service public de l’ÉNIM qui a été maintenue (soit 64 629 € non versés à l’ÉNIM). 13 Article 51, 4° bis : « des mesures envisagées pour assurer en exécution le respect du plafond global des dépenses […] en particulier […] le taux de mise en réserve ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La Cour note de manière favorable que la mise en réserve pour l’année 2025 a été réduite à 0,5 %, correspondant au taux réduit applicable aux dépenses de personnel et aux missions qui portent très majoritairement des dépenses de prestations sociales.
 
@@ -451,7 +445,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t136 pages=22 -->
 - **Titre** : Tableau n° 6 : crédits autorisés et exécutés en 2025, par action (en M€)
@@ -532,7 +525,6 @@ LFI (AE) Exécution (AE)
 Source : Cour des comptes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### IV - Les perspectives associées à la trajectoire budgétaire
 
@@ -616,7 +608,6 @@ La LFI 2025 s’est accompagnée d’une révision budgétaire par rapport au PL
 Les crédits budgétaires se sont élevés à 875,0 M€ en PLF 2025. La seule prise en compte de la revalorisation aurait dû porter ce montant à 888,4 M€, mais ils se sont élevés à 859,3 € en LFI, pour une exécution de 881,7 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t136 pages=28 -->
 - **Titre** : Tableau n° 9 : compte de résultat du régime de retraite des mines en 2025 (en M€)
@@ -679,7 +670,6 @@ S’agissant du programme 197, la programmation initiale de la subvention à l�
 [^15]: 15 Il en est de même pour la CROPERA.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La prévision des dépenses de pensions en LFI était de 1 056,0 M€. L’exécution s’est élevée à 1 048,1 M€, soit une baisse de 7,9 M€.
 
@@ -739,7 +729,6 @@ Ce mode de compensation a pris fin à compter de 2025 à la suite de la mise en 
 [^16]: 16 Est également déduit le complément financier au titre de la compensation démographique.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En 2025, ces dispositifs de compensation sont intégrés au nouveau schéma de financement mais des régularisations au titre de 2024 ont été enregistrées en 2025 à hauteur de 8 M€ (cf. tableau n° 10 supra).
 
@@ -772,7 +761,6 @@ Note : la CNAV verse 3 606 – 39 = 3 567 M€ à la CPR PF pour assurer son éq
 [^19]: 19 Hormis la reprise de réserves.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : financement du déficit de la CPR PF de 3 347 M€ en 2025 (exécution)
 
@@ -855,7 +843,6 @@ Le dispositif prévoit ainsi, pour les fins de carrières, des périodes travail
 [^20]: 20 La LFRSS pour 2023 a prévu un recul de deux ans des âges d’ouverture des droits aux assurés du régime spécial de la SNCF. Ce recul est intervenu à la fin de la montée en charge décalée des réformes précédentes, soit à partir du 1er janvier 2025.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Dans l’hypothèse où le dispositif ne modifie pas les comportements de départ à la retraite, il est neutre pour le régime et donc pour le financement assuré par la CNAV (et, partant, l’État). Le poids financier de la cessation anticipée d’activité pèse uniquement sur les charges de l’entreprise SNCF.
 
@@ -910,7 +897,6 @@ Du point de vue de ce régime, l’État aurait dû verser à la CNAV 859 M€ p
 Du point de vue de ce régime, l’État a une créance envers la sécurité sociale de 27 M€, compensant la dette au titre de la SNCF.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t136 pages=38 -->
 - **Titre** : Tableau n° 14 : compte de résultat simplifié de la CRP RATP en 2025 (en M€)
@@ -967,7 +953,6 @@ Le premier indicateur a été étendu aux régimes entrés dans la mission en 20
 À défaut d’harmoniser les cibles, l’harmonisation des modalités de calcul de ces indicateurs permettrait de renforcer l’information sur ces programmes. Le coût unitaire d’une primo-liquidation de pension de retraite est ainsi mesuré, selon l’organisme, en charges de personnel (régimes des mines, de la RATP et de la SNCF) ou en charges de personnel y compris charges de personnel indirectes (régime des marins), tandis que le coût de gestion pris en compte pour être rapporté à la masse de prestations servies est calculé sur le fondement du budget de gestion (CPR PF, CRP RATP), sur celui de la rémunération versée pour cette gestion (à la Caisse des dépôts pour le régime de retraite des mines, à l’Association pour la prévoyance collective – APC – pour celui de la SEITA) et sur une estimation (régime des marins) – différences de méthode qui recoupent pour partie la différence de situation entre gestion directe et gestion déléguée à un tiers.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 D’une manière générale, les évolutions des indicateurs de performance, sur le passé récent et en prévision, mériteraient d’être plus précisément commentées.
 
@@ -1016,7 +1001,6 @@ L’ÉNIM gère l’ensemble de la protection sociale des marins (retraite, mala
 En 2025, les objectifs de la COG pour les dépenses de fonctionnement de l’ÉNIM ont été dépassés de 0,7 M€. Cela est pour l’essentiel imputable aux dépenses de personnel, celui-ci étant majoritairement composé de fonctionnaires, du fait des mesures intervenues en cours d’année (protection complémentaire des salariés et hausse du taux du CAS Pensions pour les fonctionnaires) ou décidées par l’État depuis l’élaboration de la COG (augmentation de la valeur du point d’indice en 2022 et 2023, diverses mesures catégorielles, etc.). Les dépenses de fonctionnement courant sont en dépassement par rapport à la COG, mais ce dépassement a été couvert par un report de crédits non consommés en 2024.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les pistes d’économies mises en œuvre dans le cadre de la trajectoire fixée par la COG ne peuvent avoir qu’un effet marginal pour le budget de l’État au regard du montant limité de la subvention pour charges de service public.
 
@@ -1078,7 +1062,6 @@ Le niveau de trésorerie au 31 décembre 2025 ne sera connu qu’à l’issue de
 Par ailleurs, l’État a gelé le paiement de la hausse du montant de la compensation des exonérations de charges patronales pour concurrence internationale, qui relève du programme 205 - Affaires maritimes, pêche et aquaculture, depuis 2021, concomitamment à la mise en place de la déclaration sociale nominative et à la bascule du recouvrement de l’ÉNIM vers l’URSSAF. Faute de diagnostic partagé sur les raisons de cette hausse entre la DGAMPA, la direction du budget et l’ACOSS, le gel n’a pas été levé.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t217 pages=44 -->
 - **Titre** : Tableau n° 17 : résultat et trésorerie de l’ÉNIM branche vieillesse, 2020-2025 (M€ courants)
@@ -1135,7 +1118,6 @@ L’atteinte des objectifs de coûts de gestion est retracée dans les bilans de
 Aucun fonds sans personnalité juridique n’est rattaché à cette mission.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### IV - L’évolution de la dépense totale (budgétaire, fiscale, extra-budgétaire) sur moyenne période
 
@@ -1194,7 +1176,6 @@ Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien a
 - schéma n° 3 agrandi ......................................................................................... 53
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques dans le champ de la mission
 
@@ -1221,7 +1202,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- p. 53 -->
 

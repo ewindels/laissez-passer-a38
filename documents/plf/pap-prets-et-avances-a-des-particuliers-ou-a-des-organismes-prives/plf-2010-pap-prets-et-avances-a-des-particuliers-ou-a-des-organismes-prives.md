@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -91,7 +90,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Prêts et avances à des particuliers ou à des organismes privés Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -132,7 +130,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 2° les « Avances aux agents de l’État pour l’amélioration de l’habitat » (ligne de recettes n° 02 et action n° 02 du programme n° 861) ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PLF 2010 -->
 
 3° les « Avances aux associations participant à des tâches d’intérêt général » (ligne de recettes n° 03 et action n° 03 du programme n° 861) ;
 
@@ -141,7 +138,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 La seconde section correspond aux « Prêts pour le développement économique et social » (ligne de recettes n° 06 et programme n° 862, qui retracent le versement et le remboursement de prêts consentis aux entreprises rencontrant des difficultés ponctuelles de financement, et aux prêts à la filière automobile.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Prêts et avances à des particuliers ou à des organismes privés 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -165,7 +161,6 @@ La seconde section correspond aux « Prêts pour le développement économique e
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2010 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -191,7 +186,6 @@ Le remboursement des prêts non contentieux est estimé en fonction des disposit
 Le remboursement des prêts bonifiés seront accordés dans le cadre des régimes notifiés à la commission suite à sa communication de décembre 2008 relative à des mesures temporaires sur les aides d’État. Conformément à cette communication, les prêts ne pourront être octroyés que jusqu’au 31/12/2010. Les prêts, qui ne seront pas participatifs, seront d’une durée de 7 ans à 10 ans au maximum (pour les prêts octroyés pour des projets de développement de lignes pilotes ou de production de préséries seront d’une durée maximale de 15 ans). Aussi, le remboursement du principal du prêt interviendra en une fois, à son terme. Le paiement des intérêts sera annuel. A cette étape de mise en œuvre du dispositif, l’État n’est pas en mesure d’estimer avec précision le montant des recettes 2010.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -215,7 +209,6 @@ Le remboursement des prêts bonifiés seront accordés dans le cadre des régime
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -237,7 +230,6 @@ Le remboursement des prêts bonifiés seront accordés dans le cadre des régime
 # PROGRAMME 861
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 Prêts et avances à des particuliers ou à des associations Programme n° 861 15 -->
 
 ### PROGRAMME 861
 
@@ -254,7 +246,6 @@ Le remboursement des prêts bonifiés seront accordés dans le cadre des régime
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -273,7 +264,6 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances à des particuliers ou à des associations 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -304,7 +294,6 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -333,7 +322,6 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances à des particuliers ou à des associations 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -346,7 +334,6 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -370,7 +357,6 @@ Action n°02 (9,09%)
 Action n°04 (90,91%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 861 Prêts et avances à des particuliers ou à des associations 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -389,7 +375,6 @@ ACTION n° 03 : Avances aux associations participant à des tâches d’intérê
 ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances à des particuliers ou à des associations Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -416,7 +401,6 @@ L'attributaire remet au préfet du département qui a accordé l'avance, dans un
 Le bénéficiaire de l'avance doit, pendant toute la durée de remboursement de l'avance, déclarer au préfet qui a accordé l'avance tout vol, destruction ou rétrocession du véhicule acquis ou loué avec option d'achat à l'aide de l'avance du Trésor.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 861 Prêts et avances à des particuliers ou à des associations 23 -->
 
 ### ACTION n° 02 Avances aux agents de l’État pour l’amélioration de l’habitat
 
@@ -449,7 +433,6 @@ Le montant de l’avance est égal à un pourcentage de la somme exigée par le 
 Les dossiers sont traités par la mission économique concernée ; le comptable assignataire est le contrôleur budgétaire et comptable ministériel du ministère du budget, des comptes publics, de la fonction publique et de la réforme de l’État.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances à des particuliers ou à des associations Programme n° 861 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -483,7 +466,6 @@ Le délai de traitement des dossiers correspond au nombre de jours entre la date
 Source des données : Ministère du budget : DGFiP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -500,7 +482,6 @@ Source des données : Ministère du budget : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p026-t173 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -523,7 +504,6 @@ Source des données : Ministère du budget : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -568,7 +548,6 @@ Source des données : Ministère du budget : DGFiP.
 Les demandes d’avances formulées par les agents de l’État au titre de l’amélioration de l’habitat sont en nette diminution depuis plusieurs années.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p028-t213 pages=28 -->
 - **Titre** : ACTION n° 03 : Avances aux associations participant à des tâches d’intérêt général
@@ -611,7 +590,6 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 # PROGRAMME 862
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 Prêts pour le développement économique et social Programme n° 862 31 -->
 
 ### PROGRAMME 862
 
@@ -628,7 +606,6 @@ Le nombre des demandes d’avance présentées par les agents de l’État à l�
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -649,7 +626,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -674,7 +650,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -697,7 +672,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -710,7 +684,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -724,7 +697,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 862 Prêts pour le développement économique et social 37 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -737,7 +709,6 @@ Pilotage : Les actions de ce programme sont mises en œuvre par la Direction gé
 ACTION n° 01 : Prêts pour le développement économique et social
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -746,7 +717,6 @@ ACTION n° 01 : Prêts pour le développement économique et social
 L’État met en œuvre un dispositif d’aide au développement économique et social en faveur des entreprises rencontrant des difficultés de financement. Cette action s’appuie sur le Comité interministériel de restructuration industrielle (CIRI) et les comités départementaux d’examen des problèmes de financement des entreprises (CODEFI). La médiation entre l'entreprise et ses partenaires est la forme privilégiée de l’action de l'État. Cependant, dans certains cas, l'octroi d'un financement public, par le moyen d'un prêt pour le développement économique et social, permet de trouver une solution globale de financement assurant la pérennité de l'entreprise. Le prêt n'est alors utilisé que pour finaliser un protocole d'accord avec les partenaires privés de l'entreprise et comme moyen de susciter un effet de levier sur des financements privés. Le prêt pour le développement économique et social est rémunéré à un taux égal ou supérieur à celui du marché. Ce taux ne peut être inférieur au taux de référence publié par la Commission européenne. Il s'agit d'exclure tout effet de substitution par rapport aux financements bancaires et de répondre à une problématique qui n'est pas celle du coût du crédit mais de l'accès au crédit. Les conditions du prêt ne doivent pas exposer l'État à des risques supérieurs à ceux supportés par les autres apporteurs de financements privés. En gestion, un budget opérationnel de programme unique correspond à cette action.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -795,7 +765,6 @@ Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiem
 Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -809,7 +778,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 41 -->
 
 <!-- tableau id=p041-t173 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -832,7 +800,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -864,7 +831,6 @@ Dans une situation où la confiance des tiers a été altérée, les prêts FDES
 # PROGRAMME 863
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 Prêts à la filière automobile Programme n° 863 45 -->
 
 ### PROGRAMME 863
 
@@ -881,7 +847,6 @@ Dans une situation où la confiance des tiers a été altérée, les prêts FDES
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la filière automobile Programme n° 863 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -900,7 +865,6 @@ La Commission européenne a donné son accord, le 28 février 2009, pour la mise
 INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 863 Prêts à la filière automobile 47 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -927,7 +891,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -952,7 +915,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 863 Prêts à la filière automobile 49 -->
 
 <!-- tableau id=p049-t237 pages=49 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -965,7 +927,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -986,7 +947,6 @@ Action n°01 (0,00%)
 Action n°02 (100,00%)
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 863 Prêts à la filière automobile 51 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -997,7 +957,6 @@ ACTION n° 01 : Prêts aux constructeurs automobiles
 ACTION n° 02 : Prêts pour le soutien à l’innovation de la filière automobile
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1012,7 +971,6 @@ L’action 01 a été créée en 2009 pour porter les prêts aux constructeurs a
 Les prêts pour le soutien à l’innovation visent à accompagner et à soutenir les acteurs de la filière automobile dans le développement de produits innovants. Ils permettront de renforcer leur capacité à financer les phases plus aval de développement de ces produits."
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 863 Prêts à la filière automobile 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1035,7 +993,6 @@ Le montant des prêts octroyés est rapporté au montant des financements privé
 Source des données : DGCIS.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1050,7 +1007,6 @@ Source des données : DGCIS.
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 55 -->
 
 <!-- tableau id=p055-t173 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1070,7 +1026,6 @@ Source des données : DGCIS.
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1116,7 +1071,6 @@ L’action 01 a été dotée en LFR 2009 de 6,5 Md€ destinés à soutenir la f
 Le pacte automobile, annoncé le 9 février 2009, par le Président de la République comporte d’une part, un ensemble de mesures relevant de la responsabilité des pouvoirs publics, et d’autre part, des engagements souscrits par les acteurs de la filière automobile, notamment les constructeurs. Les mesures du Pacte automobile complètent les dispositifs du plan de relance, notamment la prime à la casse, mise en place le 4 décembre 2009. Dans ce cadre,
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 57 -->
 
 250 M€, sous forme de prêts bonifiés, pourront être accordés pour accompagner des projets d’industrialisation de véhicules décarbonés et des équipements spécifiques
 

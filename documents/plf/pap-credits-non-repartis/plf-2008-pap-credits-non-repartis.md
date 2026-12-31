@@ -63,7 +63,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS Provisions Mission 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
@@ -80,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Provisions Mission RÉCAPITULATION DES CRÉDITS PLF 2008 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR DOTATION ET ACTION
 
@@ -94,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS Provisions Mission 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -112,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 Provision relative aux rémunérations publiques Programme n° 551 11 -->
 
 ## PROGRAMME 551
 
@@ -127,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -152,7 +147,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 Provision relative aux rémunérations publiques CRÉDITS DU PROGRAMME Programme n° 551 13 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -175,7 +169,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p014-t237 pages=14 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -190,7 +183,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 551 Provision relative aux rémunérations publiques 15 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -204,7 +196,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -213,7 +204,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 ACTION n° 01 : Provision relative aux rémunérations publiques
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 551 Provision relative aux rémunérations publiques 17 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -231,7 +221,6 @@ ACTION n° 01 : Provision relative aux rémunérations publiques
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -249,7 +238,6 @@ ACTION n° 01 : Provision relative aux rémunérations publiques
 La dotation « Provision relative aux rémunérations publiques » vise à permettre le financement des seules mesures générales en matière de rémunérations « dont la répartition par programme ne peut être déterminée avec précision au moment du vote des crédits » (article 7 de la LOLF). Cette provision est répartie en cours de gestion, dans la limite des crédits ouverts, par arrêté ministériel (article 11 de la LOLF). En PLF 2008, 150 millions € en autorisations d’engagement et en crédits de paiement sont inscrits sur cette dotation pour financer les exonérations de cotisations sociales sur les heures supplémentaires effectuées dans la fonction publique de l’État. Un décret ultérieur fixera le champ des indemnités concernées par ces exonérations.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2008 Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ## PROGRAMME 552
 
@@ -264,7 +252,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -289,7 +276,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 23 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -312,7 +298,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -325,7 +310,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 552 Dépenses accidentelles et imprévisibles 25 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -339,7 +323,6 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -348,7 +331,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 ACTION n° 01 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 552 Dépenses accidentelles et imprévisibles 27 -->
 
 # JUSTIFICATION AU PREMIER EURO
 

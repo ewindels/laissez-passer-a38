@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -77,7 +76,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Prévention de la délinquance et de la radicalisation
 
@@ -86,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -116,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation LA POLITIQUE TRANSVERSALE DPT 9 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -145,7 +141,6 @@ En 2017, le SG-CIPDR a mis en place une cellule d’appui aux préfectures compo
 De plus, dans le cadre d’une mission d’évaluation confiée au SG-CIPDR, il a été mise en place un pôle évaluation-programmation, en intégrant des expertises scientifique, juridique, financière et internationale. Il s’agit pour ce pôle d’aider à la professionnalisation des préfectures dans la conduite des actions de prévention de la délinquance et de la radicalisation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## Stratégie Nationale de Prévention de la Délinquance
 
@@ -184,7 +179,6 @@ Le Plan national de prévention de la radicalisation (PNPR) présenté le 23 fé
 ## 5) Adapter le désengagement.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation LA POLITIQUE TRANSVERSALE DPT 11 -->
 
 Ce volet préventif s’exerce au niveau départemental à travers la cellule de prévention de la radicalisation et d’aide aux familles – CPRAF- créée dans chaque préfecture. Les cellules examinent la situation des personnes signalées comme radicalisées ou en cours de radicalisation, et prescrivent les mesures de prise en charge adaptées  : suivi social - mise en place de référents parcours, parcours individualisé comprenant une prise en charge psychologique ou médicale, accompagnement à la réinsertion sociale et professionnelle. Un accompagnement est également proposé pour les familles qui le souhaitent et qui se trouvent démunies face aux situations de radicalisation de leurs proches.
 
@@ -217,7 +211,6 @@ En 2018, les crédits consacrés à la prévention de la radicalisation se sont 
 Se fondant sur les projets annuels de performance (PAP) des programmes contribuant directement ou indirectement à la prévention de la délinquance et de la radicalisation, il offre une présentation la plus cohérente possible de l’ensemble des actions de prévention engagées par les différents services de l’État et se traduisant par une dépense budgétaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## 17 programmes du budget général relevant de 10 missions ont été identifiés comme contributeurs à la politique transversale de prévention de la délinquance et de la radicalisation.
 
@@ -290,7 +283,6 @@ OBJECTIF DPT-888 : Mieux préparer et mieux prendre en charge les situations de 
 la protection de l'enfance et des personnes accueillies dans les établissements sociaux et médico sociaux
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation LA POLITIQUE TRANSVERSALE DPT 13 -->
 
 # AXE 1 : LE RÔLE DE LA SÉCURITÉ DANS LA PRÉVENTION DE LA DÉLINQUANCE
 
@@ -339,7 +331,6 @@ Afin d’atteindre un taux de service externe supérieur conforme à l’objecti
 - développe la politique de sécurité du quotidien axée sur la proximité avec la population et le contact avec les usagers.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## INDICATEUR P176-2191-10047
 
@@ -391,7 +382,6 @@ Mode de calcul : Les données (nature d’infraction et indexation 4001) sont 
 Les consolidations effectuées par le SSMSI après la remontée de données, ainsi que la requalification de procédures peuvent entraîner a posteriori des modifications de données des RAP et des PAP.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation LA POLITIQUE TRANSVERSALE DPT 15 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -447,7 +437,6 @@ Afin d’orienter à la baisse le nombre de victimes de violences physiques crap
 - la mobilisation des partenariats locaux, notamment avec les polices municipales.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuelles s’inscrit dans une stratégie de vigilance vis-à-vis du taux de plainte illustrée par :
 
@@ -507,7 +496,6 @@ développe les contrats opérationnels de protection dans le cadre de la police 
 - développe les partenariats opérationnels de coproduction de sécurité avec les polices municipales ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation LA POLITIQUE TRANSVERSALE DPT 17 -->
 
 - réactualise en permanence l’analyse des menaces, risques et vulnérabilités, et concentre ainsi les services externes sur les lieux et créneaux horaires sensibles en optant pour la visibilité ciblée (dissuasion) ou la discrétion (recherche de la flagrance) ;
 
@@ -565,7 +553,6 @@ Source des données
 Direction générale de la gendarmerie nationale [DGGN], mission du pilotage et de la performance [MPP].
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -596,7 +583,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 - la démarche de réponse systématique pour chaque violence intra-familiale [VIF] déclarée. Le nombre de victimes de VIF identifiées sur les 6 premiers mois 2019, supérieur à 33 000 dont près de 25 000 femmes, milite en faveur de sa poursuite.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE Prévention de la délinquance et de la radicalisation DPT 19 -->
 
 # AXE 2 : LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE
 
@@ -633,7 +619,6 @@ Mode de calcul du sous-indicateur 1 : le numérateur comptabilise la somme du no
 Mode de calcul du sous-indicateur 2 : la somme des masses salariales annuelles du travail en concession et au SEP-RIEP (en brut : rémunérations nettes et charges salariales).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE PLF 2020 -->
 
 Mode de calcul du sous-indicateur 3 : la somme des rémunérations (en net) du travail au service général.
 
@@ -670,7 +655,6 @@ Mode de calcul : le pourcentage de personnes détenues stagiaires de la formatio
 Le pourcentage de détenus bénéficiant d’une formation générale ou professionnelle comptabilise au numérateur le nombre de personnes écrouées hébergées bénéficiant d’une formation générale ou professionnelle. Le dénominateur comptabilise l’ensemble des personnes écrouées hébergées .
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE Prévention de la délinquance et de la radicalisation DPT 21 -->
 
 Le pourcentage de personnes détenues scolarisées par l’éducation nationale comptabilise au numérateur le nombre de personnes détenues prises en charge par l’éducation nationale. Le dénominateur comptabilise l’ensemble des personnes écrouées hébergées.
 
@@ -701,7 +685,6 @@ Par ailleurs, le nombre d’heures professeurs correspond aux heures attribuée
 Enfin, pendant l’année scolaire 2017-2018, l’encadrement a été assuré par 520 enseignants du premier ou du second degré, équivalent à 505,5 ETP (équivalents temps plein). Cette prise en charge est complétée par des heures supplémentaires et l’intervention de 1 227 vacataires ; cela représente 4 369 heures supplémentaires effectives par semaine (sur 36 semaines), soit 208 ETP du premier ou du second degré.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE PLF 2020 -->
 
 ## OBJECTIF DPT-906
 
@@ -747,7 +730,6 @@ Concernant le premier sous-indicateur, la cible pour l’année 2020 figurant da
 Concernant le second sous-indicateur, la valeur observée en 2018 est meilleure que la prévision pour 2019 figurant dans le PAP pour 2019, grâce à la mise en œuvre des changements organisationnels évoqués supra et à l’évolution des dispositifs dans certaines juridictions. Toutefois, comme une action volontariste en matière de conduite du changement est nécessaire et que la mise en œuvre des transformations organisationnelles est délicate et peut nécessiter davantage de temps que prévu, la progression traduite par la prévision actualisée pour 2019 et la prévision pour 2020 demeurent modérées.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE Prévention de la délinquance et de la radicalisation DPT 23 -->
 
 # AXE 3 : L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ
 
@@ -783,7 +765,6 @@ Source des données  : MENJ–DEPP
 Champ  : élèves de 3e des établissements de l’enseignement public dépendant du MENJ en France métropolitaine + DROM hors Mayotte
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE PLF 2020 -->
 
 Mode de calcul :
 
@@ -824,7 +805,6 @@ Dans le cadre du cycle triennal 2014-2016 des évaluations standardisées, les d
 Sur toute la durée de leur cycle 4, les élèves évalués en fin de 3 ème en juin 2019 auront travaillé sur les nouveaux programmes de cycles mis en place à la rentrée 2016 et clarifiés à la rentrée 2018 pour qu’ils puissent approfondir leur compréhension de la langue par des cours de grammaire, d’orthographe et de conjugaison, et maîtriser les enjeux de la démonstration mathématique. En 2019, les enseignants ont pu s’appuyer sur ces programmes clarifiés, sur le livret scolaire unique, sur les repères de progression annuels pour chaque cycle et sur les attendus de fin d'année, pour suivre les progrès de leurs élèves et choisir les outils les plus adaptés à leur accompagnement individuel. Les collèges, dans le cadre de la répartition des heures d’enseignements complémentaires obligatoires, peuvent, depuis la rentrée 2017, mettre l’accent sur l’accompagnement personnalisé lorsque les besoins de leurs élèves le justifient. L’utilisation de cette marge de manœuvre ainsi que la mise en place de la mesure « devoirs faits » depuis l’automne 2017 pour que les élèves volontaires puissent faire leurs devoirs au collège après la classe, doivent contribuer à la résorption progressive des difficultés scolaires sur tout le territoire, quel que soit le secteur, grâce à la mobilisation d'enseignants, d’assistants d’éducation et de bénévoles. Les prévisions pour 2019 anticipent ainsi une nette progression des acquis en fin de 3ème, quel que soit le secteur.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE Prévention de la délinquance et de la radicalisation DPT 25 -->
 
 Dans les secteurs de l’éducation prioritaire, les mesures pédagogiques (référentiel de l'éducation prioritaire) et structurelles (modification de la carte de l'éducation prioritaire, formation des enseignants, renforcement de la mixité sociale, allègement des effectifs des classes) sont complétées, depuis la rentrée 2017, par des mesures en faveur de la stabilité des enseignants et de la formation d’enseignants formateurs en REP+. Ces mesures devraient entraîner une amélioration des résultats des élèves de l'éducation prioritaire et contribuer à accentuer la réduction des écarts entre EP et hors EP dès les évaluations de 2019.
 
@@ -851,7 +831,6 @@ Les résultats des évaluations de fin de 3ème seront renseignés au RAP 2019.
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE PLF 2020 -->
 
 ## OBJECTIF DPT-868
 
@@ -903,7 +882,6 @@ L’attractivité des postes implantés dans les réseaux REP+ et REP et la stab
 Dans les REP+, le temps enseignant est organisé différemment grâce à une pondération des heures d'enseignement dans les collèges. Ainsi, en dehors des heures strictes d'enseignement, les personnels peuvent mieux se consacrer aux autres dimensions essentielles de leur métier : travailler collectivement et se former ensemble, concevoir et organiser le suivi des élèves, coopérer davantage avec les parents d'élèves.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE Prévention de la délinquance et de la radicalisation DPT 27 -->
 
 En 2017, un grade de classe exceptionnelle a été créé pour les corps enseignants, conseillers d'éducation et psychologues de l'éducation nationale. Il est prioritairement accessible à ceux qui ont exercé pendant au moins 8 ans en EP. Pour accentuer l'attractivité des postes de REP+ et la stabilité des équipes, et pour valoriser l'investissement collectif des équipes au service de la réussite de tous les élèves, cette mesure est complétée par l'allocation d'une revalorisation indemnitaire : après une première prime de 1 000 euros perçue en 2018-2019, les personnels exerçant en REP+ se verront octroyer 1 000 euros nets supplémentaires pour l’année 2019-2020 et l’effort de revalorisation sera poursuivi l’année suivante.
 
@@ -948,7 +926,6 @@ Cet indicateur mesure le taux de réussite au brevet des collèges des élèves 
 En 2015, sont entrées simultanément en vigueur la réforme de la géographie de l’éducation prioritaire (réseaux REP+ et REP), et celle de la géographie prioritaire de la politique de la ville. Les réformes se sont traduites par une convergence des géographies d’intervention du ministère chargé de la ville et du ministère de l’Éducation nationale, qui doit permettre de cibler plus efficacement les efforts sur les établissements les plus en difficulté. La réforme de la géographie de l’éducation prioritaire s’accompagne de moyens visant notamment à permettre d’alléger les classes et à augmenter les ressources pédagogiques.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE PLF 2020 -->
 
 La réalisation 2018 relative au taux de réussite au diplôme national du brevet semble présenter une évolution négative. De 2016 à 2018, la différence de taux de réussite au brevet des collèges des élèves scolarisés en collège REP + dans un QPV, par rapport aux élèves scolarisés hors QPV, est passée de 11,1 % à 12,6 % soit une augmentation de 1,5 points. Il est à noter que les conditions de passation du diplôme national du brevet (DNB) ont sensiblement évolué lors des sessions 2017 puis 2018 ; ainsi, la comparaison des résultats de la session 2018 du DNB avec ceux des sessions antérieures reste possible, mais doit être réalisée avec prudence.
 
@@ -995,7 +972,6 @@ Les deux autres sous-indicateurs sont calculés de façon analogue pour les lyc�
 Il s’agit de moyennes dont le niveau et l’évolution doivent être interprétés en tenant compte du fait que les établissements sont très inégalement touchés par l’absentéisme.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE Prévention de la délinquance et de la radicalisation DPT 29 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1040,7 +1016,6 @@ LEGT : lycées d’enseignement général et technologique.
 LP : lycées professionnels.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE PLF 2020 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1055,7 +1030,6 @@ Les équipes d’établissement qui s’engagent dans une démarche globale d’
 Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES Prévention de la délinquance et de la radicalisation DPT 31 -->
 
 # AXE 4 : L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES
 
@@ -1099,7 +1073,6 @@ Les priorités gouvernementales de santé publique, ainsi que la progression sig
 La première mission de la politique éducative de santé est de participer à la réussite scolaire des élèves, en cherchant à développer leurs compétences psychosociales, ce que le domaine 3 du socle commun, qui concerne la formation de la personne et du citoyen, et les actions d’éducation à la santé mises en œuvre doivent favoriser. La promotion de la santé contribue au bien-être des élèves et à la réduction des inégalités de santé par le développement des démarches de prévention.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention de la délinquance et de la radicalisation DPT L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES PLF 2020 -->
 
 La visite médicale dans la 6e année de l’enfant, qui permet notamment de repérer les troubles spécifiques du langage et des apprentissages, revêt une importance particulière avant l’entrée dans les classes élémentaires. La loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance énonce que cette visite est organisée dans des conditions fixées par voie réglementaire.
 
@@ -1140,7 +1113,6 @@ L’actualisation de la prévision 2019 et la cible 2020 ont été établies au 
 - le lancement en 2019 d’un second appel à projets par la MILDECA à destination des collectivités locales pour un montant de 1.05 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES Prévention de la délinquance et de la radicalisation DPT 33 -->
 
 ## INDICATEUR P129-264-12878
 
@@ -1173,7 +1145,6 @@ Les prévisions pour les années 2020-2021 sont donc portées à 74 et 75 %.
 L’évolution de cet indicateur est perçue comme un outil de pilotage de l’action interministérielle et permet d’ajuster l’action gouvernementale en matière de lutte contre les drogues et conduites addictives sur les cinq prochaines années.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention de la délinquance et de la radicalisation DPT L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES PLF 2020 -->
 
 ## L'ACTION SOCIALE EN FAVEUR DES FAMILLES
 
@@ -1214,7 +1185,6 @@ Le sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100
 Le second sous-indicateur permet de mesurer la proportion d’appels reçus par le SNATED qui peuvent donner lieu à une action des conseils départementaux au titre de leur compétence en matière de protection de l’enfance. La prévision a été ajustée à 50% pour 2019. La cible confirme la stabilisation du niveau de cet indicateur.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 35 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1271,7 +1241,6 @@ Le second sous-indicateur permet de mesurer la proportion d’appels reçus par 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1284,7 +1253,6 @@ P231 Vie étudiante
 P163 Jeunesse et vie associative
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 37 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1317,7 +1285,6 @@ La stratégie nationale de prévention de la délinquance fait l’objet d’une
 - actions en faveur de la prévention de la récidive des jeunes : 15,2 M€ en AE/CP. L’objectif est de maintenir les moyens alloués aux actions de prévention de la récidive, en particulier en matière d’insertion professionnelle. Il s’agit d’éviter le basculement ou l’enracinement dans la délinquance en proposant aux jeunes concernés des parcours personnalisés d’insertion sociale et professionnelle ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - prévention des violences faites aux femmes, des violences intrafamiliales et de l’aide aux victimes : 11,2 M€ en AE/CP. Dans cette enveloppe, le développement des postes d’intervenants sociaux en commissariat et gendarmerie constitue une priorité. Les actions de prévention des violences intrafamiliales et faite aux femmes comprennent principalement des actions d’accompagnement et d’accueil des femmes victimes, des actions de prise en charge des enfants témoins de la violence conjugale, des actions de prise en charge des auteurs de violence, des actions de sensibilisation et de formation des professionnels, et des postes de référents femmes victimes de violence ;
 
@@ -1352,7 +1319,6 @@ S’agissant des effectifs des préfectures, ils sont portés par le programme 3
 Les effectifs du secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation inscrits sur le programme 216 participent, dans leurs fonctions, au plan national de prévention de la radicalisation du 23 février 2018.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
 - **Titre** : P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
@@ -1388,7 +1354,6 @@ Les crédits ouverts en LFI 2019 et prévus au PLF 2020 restent stables.
 Le plan de lutte anti-terrorisme a vocation à financer, sur le programme 232, des dépenses de formation universitaire à destination des imams et des dépenses de recherche en islamologie et sur l'islam de France.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### 1/ Les diplômes universitaires de formation civile et civique
 
@@ -1420,7 +1385,6 @@ Le bureau central des cultes de la direction des libertés publiques et des affa
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 41 -->
 
 La politique de la ville intervient de manière territorialisée et mobilise autour d’elle de nombreux acteurs publics et privés ainsi que la société civile. La loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine prévoit diverses dispositions permettant d’outiller ce cadre d’intervention.
 
@@ -1457,7 +1421,6 @@ Ils reposent également sur trois axes transversaux :
 Les rapports annuels de l’observatoire national des zones urbaines sensibles (ONZUS), puis de l’observatoire national de la politique de la ville (ONPV)[1] dressent un portrait contrasté de la situation en matière de sécurité et de tranquillité publiques dans les quartiers prioritaires de la politique de la ville (QPV). Les enquêtes de victimation démontrent que le sentiment d’insécurité est plus prégnant chez les habitants des QPV par rapport aux habitants des unités urbaines environnantes : en 2016, 25 % des habitants des QPV déclarent se sentir souvent ou de temps en temps en insécurité dans leur quartier tandis que 13 % des personnes n’habitant pas en quartier prioritaire déclarent se sentir en insécurité dans leur quartier.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 En outre, sur ces territoires particulièrement fragiles, les risques d’exclusion sociale et le sentiment d’abandon ressentis par une partie de la population, notamment les plus jeunes, constituent des facteurs facilitant le passage vers la délinquance. Parce que la sécurité doit être assurée partout et constitue un droit fondamental pour l’ensemble des citoyens, une action soutenue doit être menée dans ces quartiers, à la fois pour combattre la délinquance sous toutes ses formes et pour la prévenir. Il s’agit également de diminuer le sentiment d’insécurité, d’encourager la participation des habitants à leur sécurité et de les rapprocher des institutions. La prévention de la délinquance, orientée en particulier vers les mineurs et les jeunes adultes, contribue à assurer la cohésion sociale dans les quartiers et le mieux vivre-ensemble tout en concourant au rétablissement de la tranquillité publique. C’est à ce titre que le ministère de la Cohésion des territoires apporte sa contribution à l’animation des politiques de prévention de la délinquance, à travers la mise en œuvre de programmes de cohésion sociale, urbaine et économique qui participent pleinement à la prévention dite « primaire » de la délinquance mais aussi de la radicalisation.
 
@@ -1482,7 +1445,6 @@ Le programme Ville Vie Vacances (VVV) a été financé à hauteur de 6 938 268 
 Le programme de réussite éducative (PRE) repose sur une approche globale des difficultés repérées et rencontrées par les enfants dans le cadre scolaire. Considéré par les acteurs locaux comme un complément efficace aux dispositifs d’aide individualisée et d’accompagnement éducatif développés notamment par le ministère de l’Education nationale, les projets locaux de réussite éducative organisent une cohérence avec l’offre d’activités périscolaires proposée au niveau local. Ils contribuent également à la prévention de l’absentéisme et du décrochage scolaires grâce à un accompagnement des élèves et de leur famille.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 43 -->
 
 Sur l’année scolaire 2017/2018,101 861 enfants ont été bénéficiaires de ce programme. Les résultats de l’enquête annuelle de suivi mise en place par le CGET indiquent que le champ « prévention du décrochage scolaire » » fait partie des 3 thématiques prioritaires pour 25% des PRE, soit environ 2,5 M€ en 2018.
 
@@ -1507,7 +1469,6 @@ Ce programme permet également l’amélioration des relations entre la police e
 France Médiation a été désignée par le 4ème plan interministériel de prévention et de lutte contre les violences faites aux femmes (2014-2016) pour mener une expérimentation nationale de marches exploratoires géolocalisées dans 12 villes (150 femmes y ont participé). En septembre 2016, le bilan de cette expérimentation a été rendu aux ministres en charge de la politique de la ville et en charge des droits des femmes  ; il a été alors proposé que chaque QPV puisse bénéficier de ces actions (plus de 30 sites nouveaux en 2017). En février 2017, France médiation a organisé un séminaire d’échanges et de partages d’expériences, soutenu par le CGET. Mi-2017, France médiation a relancé un appel à projets, soutenu par le CIPDR et le CGET, retenant 10 villes pour une expérimentation se terminant en juin 2018. Un bilan sera finalisé à l’automne 2018 et un comité de pilotage national se réunira à la suite afin de tirer les enseignements de cette expérimentation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## Actions pour améliorer la tranquillité publique (3ème programme d’action de la SNPD)
 
@@ -1546,7 +1507,6 @@ Enfin, une norme expérimentale du métier de la médiation sociale a vu le jour
 L’accompagnement des employeurs à l’obtention de la norme a commencé en mars 2017, financé par le CIPDR et le CGET ; il est mené par cinq réseaux nationaux de médiation sociale auprès de leurs adhérents dans un premier temps. En 2018, les services territoriaux de l’État ont été sollicités pour soutenir cette action au local. A ce jour, les DRJSCS des Hauts de France, de PACA, de la Nouvelle Aquitaine et de l’Île-de-France ont répondu positivement pour participer au financement de l’accompagnement des employeurs de médiateurs sociaux sur leur territoire. Les autres DRJSCS et DDCS/PP ont privilégié la conduite d’actions d’informations.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 45 -->
 
 En juin 2018, quatre structures de médiation sociale ont demandé l’audit permettant l’obtention de la norme. Ces structures seront auditées avant la fin de l’année. La montée en charge du nombre de structures auditées se fera en 2019-2020 (trentaine de demandes identifiées pour le début de l’année 2019).
 
@@ -1575,7 +1535,6 @@ L’expérimentation a été conduite dans une quinzaine de villes, situées dan
 Le ministère de la Cohésion des territoires (MCT) est concerné et intéressé par un nombre important de mesures mais est identifié comme chef de file sur 2 mesures qui s’inscrivent dans la continuité de l’action conduite par le ministère depuis la mise en place du PART du 9 mai 2015 :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - Le CGET a été mandaté par le Premier ministre en 2015 pour concevoir et déployer un plan de formation à l’attention des agents des fonctions publiques, des salariés et bénévoles qui sont au contact direct des publics : délégués du préfet, conseillers d’éducation populaire et de jeunesse, conseillers techniques et sportifs, éducateurs de prévention spécialisée, éducateurs sportifs, entraîneurs, animateurs, médiateurs, travailleurs sociaux, enseignants, conseillers en insertion sociale et professionnelle, Atsem, coordonnateurs de réussite éducative, cadres associatifs, gardiens d’équipements ou d’immeubles, policiers municipaux, personnels de mairies de quartier et de centres sociaux, etc.
 
@@ -1604,7 +1563,6 @@ La nécessité de poursuivre la généralisation des plans locaux de prévention
 La circulaire du ministère de l’Intérieur du 13 juillet 2018 détaillant le rôle des préfets dans la mise en œuvre du PNPR invite les Préfets de département à transmettre au SG-CIPDR et au CGET l’état d’avancement de l’élaboration de ces plans d’action pour chacun des contrats de ville de leur territoire, ainsi que toute éventuelle difficulté rencontrée dans la mise en œuvre. A ce stade, moins de 20% des contrats de ville intègrent un plan de prévention de la radicalisation sur le modèle de l’instruction du 13 mai 2016. Au regard des difficultés déjà identifiées pour l’élaboration et la mise en œuvre des plans d’action locaux de prévention de la radicalisation, le CGET et le SG-CIPDR travaillent à la mise en place d’un soutien aux territoires pour l’élaboration des plans de prévention de la radicalisation, sur la base notamment des bonnes pratiques recensées.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 47 -->
 
 ## SERVICES, ASSOCIATIONS ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -1638,7 +1596,6 @@ Au sein de ce programme, l’action 15 regroupe les crédits permettant d’impu
 Cette politique publique implique une vingtaine de départements ministériels et couvre de multiples volets qu’il s’agisse de la prévention, de la prise en charge sanitaire et sociale, de la réduction des risques, de la lutte contre les trafics, de la recherche et de la coopération internationale. Elle nécessite de ce fait une coordination interministérielle forte, réalisée par la Mission Interministérielle de Lutte contre les Drogues et les Conduites Addictives notamment à travers le plan national de mobilisation contre les addictions 2018-2022.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La politique publique de lutte contre les drogues et les conduites addictives se fonde sur une approche intégrée, combinant en particulier :
 
@@ -1673,7 +1630,6 @@ Les calculs des pourcentages et montants figurant dans le présent DPT sont effe
 La part des actions financées en 2018 par les crédits de la MILDECA et concourant à l’objectif de prévention de la délinquance est évaluée à 64 % du nombre global des actions financées par la MILDECA. Cet ensemble comprend en particulier des actions de prévention en milieu scolaire (programmes de renforcement des compétences psycho-sociales, en particulier) ainsi que des actions de lutte contre l’entrée dans le trafic et de lutte contre la récidive. Cette proportion est évaluée à 55% pour 2019 et 2020, dans la mesure où des programmes de renforcement des compétences psycho-sociales en milieu scolaire sont désormais financés par le Fonds national de lutte contre les addictions liées aux substances psychoactives, créé par la loi de financement de la sécurité sociale pour 2019.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 49 -->
 
 Pour la campagne 2019, et dans la poursuite des deux exercices précédents, afin de consolider le partenariat entre le SG CIPD et la MILDECA, une annexe commune aux circulaires que chacune d’elles adresse à son réseau territorial a été établie autour de deux axes majeurs : la lutte contre l’entrée dans le trafic et le renforcement du dispositif TAPAJ. La MILDECA a par ailleurs contribué aux travaux préparatoires de la nouvelle stratégie de prévention de la délinquance.
 
@@ -1703,7 +1659,6 @@ La prévention de la délinquance, garante de la cohésion sociale, est assurée
 La politique de prévention de la radicalisation en milieu scolaire s’intègre dans une démarche interministérielle. Le rôle de l'école dans la prévention primaire vise à développer la résilience des élèves et à diminuer les risques d'apparition de nouvelles situations de radicalisation. Il s’appuie sur la volonté de promouvoir l’éducation à la citoyenneté et les valeurs communes de liberté, de tolérance et de non-discrimination.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 LA PRÉVENTION DE LA DÉLINQUANCE
 
@@ -1732,7 +1687,6 @@ La durée de fréquentation de la classe relais peut varier de quelques semaines
 En renforçant l’action pédagogique et éducative, l’objectif est de réduire à moins de 10 % les écarts de résultats entre les élèves qui sont scolarisés dans les écoles et collèges qui accueillent majoritairement des élèves issus des milieux sociaux les plus fragilisés face à la scolarité, et ceux qui ne le sont pas. La géographie de l’éducation prioritaire a été actualisée pour s’adapter aux évolutions socio-économiques des territoires. Elle est maintenant plus juste et dans ces réseaux, les moyens humains sont renforcés de manière très significative (développement des CP et CE1 dédoublés, accueil des moins de trois ans, déploiement de la mesure « devoirs faits », augmentation du nombre d’infirmières, d’assistantes sociales…). L’action des personnels est guidée par le « référentiel de l’éducation prioritaire ». Il regroupe autour de six priorités les pratiques les plus efficaces et adaptées aux besoins des élèves pour construire une école plus compréhensible, plus exigeante et bienveillante en favorisant l’hétérogénéité des groupes, les modes d’évaluation valorisant les efforts et les progrès, le soutien aux élèves au sein des classes. Pour les mettre en œuvre, dans les REP+, les enseignants disposent de temps (par la pondération de leurs heures d’enseignement dans les collèges et 18 demi-journées libérées et remplacées dans les écoles) pour mieux se consacrer à la formation et au travail collectif, à l’organisation du suivi des élèves et aux relations avec les parents. Des formateurs ont été spécifiquement formés pour accompagner les équipes et les corps d’inspection sont particulièrement mobilisés.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 51 -->
 
 LA PRÉVENTION DE LA RADICALISATION
 
@@ -1763,7 +1717,6 @@ Enfin, la participation de l’éducation nationale à plusieurs groupes de trav
 Le plan national de formation du ministère de l’éducation nationale et de la jeunesse offre à ses référents « prévention de la radicalisation » et au personnel d’encadrement, des séminaires de formation de manière régulière et soutenue (4 séminaires interacadémiques en 2017-2018 par exemple). Les acteurs de l’éducation nationale se sont appropriés les différentes phases de repérage, de signalement et de prise en charge des élèves en voie de radicalisation, et les circuits d’informations. Ces séminaires ont pour objectif, par capillarité, de toucher l’ensemble des communautés éducatives, et d’aider les référents prévention de la radicalisation à construire une politique de prévention, de repérage et d'accompagnement des situations et des établissements en lien avec l’IA-DASEN, les préfets, les procureurs et les autres partenaires, notamment associatifs. Ces séminaires ont permis de renforcer la coordination des acteurs pour une prise en charge globale du jeune et de sa famille.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le bilan prévention de la radicalisation 2018-2019 réalisé auprès des référents académiques de la prévention de la radicalisation a permis de confirmer que ce plan national de formation et de professionnalisation des acteurs a été décliné de façon académique et/ou départementale. Sous des formats divers, l’ensemble des académies a bénéficié de formations sur des thématiques de repérage, de signalement, puis de suivi. L’objectif est également de former des personnels qui seront des personnes ressources sur la prévention de ce phénomène localement au niveau du bassin, du district ou de l’unité d’enseignement.
 
@@ -1788,7 +1741,6 @@ CRÉDITS CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 Les crédits du programme 230 correspondent à la valorisation de la rémunération des conseillers principaux d'éducation (CPE), des personnels sociaux et de santé, des psychologues de l’éducation nationale, ainsi que des assistants d'éducation, y compris les assistants de prévention et de sécurité (APS), dont la rémunération est imputée sur le hors titre 2. Les crédits afférents au fonds de vie lycéenne, au comité d'éducation à la santé et à la citoyenneté, à l'école ouverte et aux associations sportives concourent également à cette politique.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 53 -->
 
 LA PRÉVENTION DE LA DÉLINQUANCE
 
@@ -1819,7 +1771,6 @@ La mission de lutte contre le décrochage scolaire (MLDS) a pour objectif princi
 Dans le domaine de l’activité dite de compensation, les personnels de la MLDS développent au sein des réseaux FOQUALE une activité de conseil, d'expertise et d'ingénierie de formation. Ils contribuent à l'élaboration des bilans de positionnement et collaborent à la mise en place et au suivi des actions de formation et des parcours individualisés en lien avec les établissements d'accueil.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## Prévenir la violence en milieu scolaire
 
@@ -1846,7 +1797,6 @@ Depuis la rentrée scolaire 2016, une application nationale sécurisée et valid
 Des dispositifs de prévention de la violence dans les écoles et établissements scolaires sont développés et coordonnés avec ceux déjà existants (notamment ceux propres à l’éducation prioritaire) au sein des zones de sécurité prioritaire (ZSP) où le volet éducatif occupe une place importante. Les chefs d’établissement peuvent participer en tant que membres aux séances de travail du conseil local de sécurité et de prévention de la délinquance (CLSPD). Parallèlement, divers dispositifs (école ouverte…) sont mis en place au sein de l’établissement pour apporter des réponses éducatives et prévenir les phénomènes de déviance ou contribuer à une meilleure insertion scolaire des élèves.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 55 -->
 
 ## Favoriser l’engagement de tous les élèves
 
@@ -1881,7 +1831,6 @@ La déclinaison des prises en charge en milieu scolaire et des parcours de jeune
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La progression des crédits consacrés par le programme 101 « Accès au droit et à la justice  » à la prévention de la délinquance de 2018 à 2020 a pour origine, concertant le titre 3, l’accroissement du nombre de personnes bénéficiant du dispositif de téléassistance grave danger (TGD) et, concernant le titre 6, l’augmentation régulière des subventions versées aux conseils départementaux de l’accès au droit (CDAD) et aux associations locales d’aide aux victimes.
 
@@ -1912,7 +1861,6 @@ La politique d’aide aux victimes tend à apporter, le plus rapidement possible
 Les associations d’aide aux victimes participent à l’évaluation des besoins particuliers de protection des victimes (EVVI), prévue à l’article 10-5 du code de procédure pénale « afin de déterminer si elles ont besoin de mesures spécifiques de protection au cours de la procédure pénale». Cet article, introduit par la loi n° 2015-993 du 17 août 2015 portant adaptation de la procédure pénale au droit de l'Union européenne, favorise la prise en considération de la situation de la victime au cours de la procédure, des investigations au jugement, afin de détecter sa vulnérabilité et de déterminer l’étendue des mesures de protection nécessaires pour éviter représailles ou victimisation secondaire. En 2018, 2 100 victimes (soit une progression de 20 % en un an) ont été reçues à ce titre par 78 associations d’aide aux victimes.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 57 -->
 
 Deux dispositifs comportent une forte dimension de prévention de la délinquance :
 
@@ -1944,7 +1892,6 @@ La part du programme 101 contribuant à la prévention de la délinquance est es
 La variation de la consommation des crédits entre 2018 et 2019 s'explique par l'augmentation des activités mises en place pour prévenir les actes de délinquance et contribuant à la stratégie nationale de prévention de la délinquance.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -1981,7 +1928,6 @@ Sous l'autorité du garde des sceaux, ministre de la justice, et avec le concour
 Elle est l'une des cinq directions du ministère de la justice. Outre l'administration centrale, 187 établissements pénitentiaires et une centaine de services pénitentiaires d'insertion et de probation constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte en outre deux services à compétence nationale (le service national du renseignement pénitentiaire et l’agence du travail d’intérêt général et l’insertion professionnelle des personnes placées sous main de justice) et une école de formation (l'ENAP). Elle prend en charge près de 250 000 personnes, dont environ 165 000 en milieu ouvert et près de 82 000 sous écrou.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 59 -->
 
 ## CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
@@ -2024,7 +1970,6 @@ Le développement des prises en charge collectives est inscrit dans la politique
 + au développement et à la diversification des aménagements de peine, la sortie anticipée offrant une possibilité de continuité de suivi encadrée en milieu ouvert qui permet non seulement de préparer un projet de sortie mais également de bénéficier d’un encadrement en milieu ouvert pour accompagner la mise en œuvre du projet, et donc limite le risque de récidive. La loi de programmation pour la justice du 23 mars 2019 va encore plus loin dans le développement des aménagements de peine. En effet, elle pose, pour les peines de 1 à 12 mois, le principe de l’exécution de la peine sous le régime d’un aménagement, de préférence ab initio. L’aménagement de peine ne sera, de plus, plus conditionné par l’exigence de garanties de réinsertion de la part du condamné.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 S’agissant des peines de prison plus longues, leur durée permettra un travail approfondi en vue de la préparation d’un projet de sortie cohérent. De plus, l’exception liée à la récidive qui prévoyait un abaissement du plafond à 1 an pour pouvoir bénéficier d’un aménagement de peine après incarcération est supprimée.
 
@@ -2059,7 +2004,6 @@ Dans cette perspective, l’administration pénitentiaire développe et diversif
 - bénéficier de dispositifs d’accompagnement à la sortie (logement, accompagnement social, etc.).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 61 -->
 
 En permettant aux personnes placées sous main de justice de retrouver une place au sein du corps social, ces politiques concourent efficacement au processus de sortie de délinquance.
 
@@ -2100,7 +2044,6 @@ Cette participation active et volontaire des membres du parquet constatée dans 
 L’objectif central est l’établissement de diagnostics partagés entre différents responsables publics et la détermination en commun d’actions prioritaires pour mieux prévenir la délinquance dans le cadre des priorités de politique pénale fixées par le ministère public.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La participation de l’autorité judiciaire aux politiques publiques locales traitant, notamment, de prévention de la délinquance contribue pleinement à l’effort développé en commun avec d’autres acteurs institutionnels pour mieux prévenir la délinquance et favorise plus particulièrement :
 
@@ -2121,7 +2064,6 @@ Par ailleurs, l’institution judiciaire est associée à la mise en place de la
 Le ministère de la justice a diffusé une dépêche le 15 mars 2019 portant sur la circulaire d'orientation de l’emploi des crédits du FIPD pour 2019 (circulaire adressée aux préfets le 28 février 2019 par le SG-CIPDR). Cette dépêche expose les orientations thématiques prioritaires d’emploi des fonds et préconise une méthodologie permettant à l'institution judiciaire d'encourager le développement d'actions partenariales en vue de mobiliser des co-financements au titre du FIPD. Elle prévoit notamment que les crédits FIPD devront bénéficier en priorité aux actions de prévention en direction des territoires concernés par une zone de sécurité prioritaire, un quartier de reconquête républicaine et des quartiers bénéficiant d’un contrat de ville.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 63 -->
 
 Annoncée lors du Comité interministériel de prévention de la délinquance et de la radicalisation du 11 avril 2019, une phase de concertation élargie avec les associations d’élus locaux s’est ouverte le 4 juin 2019, en vue notamment de prévenir la délinquance des mineurs dans le cadre de la future stratégie de prévention de la délinquance.
 
@@ -2144,7 +2086,6 @@ Les crédits de ce programme n’apparaissent pas dans l’annexe financière da
 Arrêté d’habilitation nationale du 21 février 2017 renouvelant l’habilitation nationale de la Croix-Rouge Française, le Secours catholique et La Poste SA et arrêté d’habilitation nationale du même jour habilitant Emmaüs France, les Restaurants du Cœur-Les Relais du Cœur et l’Association nationale pour la formation professionnelle des Adultes (AFPA).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p064-t152 pages=64 -->
 - **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
@@ -2182,7 +2123,6 @@ Elle se donne pour ambition de garantir la continuité du parcours éducatif de 
 Elle positionne le service intervenant dans l’environnement naturel du mineur (service de milieu ouvert) comme garant de la cohérence de l’intervention éducative et affirme le nécessaire travail d’articulation entre les différents intervenants au bénéfice des jeunes confiés. Elle affirme, en outre, l’importance d’une gouvernance rénovée et à ce titre confirme la place et le rôle des directions interrégionales (DIR) et territoriales (DT) dans le pilotage et la participation aux politiques transversales en faveur de la jeunesse dans les champs judiciaire, social ou éducatif.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 65 -->
 
 ## CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
@@ -2215,7 +2155,6 @@ Par ailleurs, la DPJJ déploie une action éducative à destination des mineurs 
 Le travail interinstitutionnel et pluridisciplinaire est un enjeu essentiel dans l’élaboration des projets éducatifs individualisés. L’action éducative de la DPJJ doit prendre en compte des risques éducatifs, sociaux et sanitaires accrus (rupture des liens familiaux, du parcours scolaire, passage à l’acte auto ou hétéro-agressif, troubles psychiques, etc.) engendrés par l’incarcération.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Dans le cadre de la politique de la prévention de la récidive, la DAP et la DPJJ promeuvent la qualité du travail pluridisciplinaire. Des instructions ont été données afin que les projets d’établissements prévoient les modalités d’intervention et d’échange d’informations entre les acteurs.
 
@@ -2234,7 +2173,6 @@ Concernant la formation professionnelle des jeunes pris en charge, les interlocu
 La DPJJ participe au comité stratégique en charge du pilotage national de l’accord qui impulse et suit sa déclinaison dans les territoires. Par ailleurs, la DPJJ a été impliquée dans le déploiement de l’expérimentation garantie jeunes, mise en œuvre par les missions locales et coordonnée par la délégation générale à l’emploi et à la formation professionnelle. La participation des services déconcentrés de la DPJJ aux commissions locales de suivi relatives au dispositif favorise l’accès des jeunes suivis à la garantie jeunes, désormais inscrite dans le code du travail, conduisant à une meilleure coordination des partenariats.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 67 -->
 
 - Dans le champ de la prévention de la radicalisation
 
@@ -2265,7 +2203,6 @@ Par ailleurs, les conclusions d’une étude sur le phénomène de radicalisatio
 Des formations sur la prévention de la radicalisation, régulièrement réactualisées au fil de l’avancée des connaissances théoriques (chercheurs, associations, ministère de l’intérieur, DAP) et pratiques (au fil des   prises en charges concrètes de personnes radicalisées ou de personnes de retour de zone), sont proposées par le SG-CIPDR aux professionnels de la PJJ (SP et SAH). Par ailleurs, l’ENPJJ propose régulièrement des journées d’études sur les dérives sectaires liées à l’islam, sur les enjeux sociétaux et les réponses de la République en matière de prévention de la radicalisation.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Une note du 15 juin 2016 de la DIR Île-de-France Outre-Mer formalise les modalités d’organisation des prises en charges en milieu ouvert pour les mineurs déférés devant le pôle spécialisé en matière de lutte contre le terrorisme. L’unité éducative auprès du tribunal de Paris (service territorial éducatif de milieu ouvert (STEMO) - Centre de Paris) est la seule unité du territoire national[12] à réaliser les recueils de renseignements socio-éducatifs pour les mineurs mis en examen dans le cadre d’AMT ou d’entreprise individuelle terroriste. Les mesures judiciaires d’investigation éducative (MJIE) s’effectuent dans ce cadre autour de l’évaluation des relations intra familiales (des entretiens familiaux systémiques sont menés afin d’affiner la compréhension de la dynamique familiale et de soutenir la parentalité) et de l’environnement social du jeune (famille élargie, scolarité, fréquentations de tous ordres, usage des réseaux sociaux, etc.). Il s’agit d’aider le jeune à sortir d’une éventuelle emprise mentale.
 
@@ -2290,7 +2227,6 @@ Le secrétariat du comité est confié au SG-CIPDR. Il permet de faire le point 
 Le programme 150 rassemble l’intégralité des moyens (crédits et emplois) consacrés par l’État aux missions de formation et de recherche dévolues aux établissements d’enseignement supérieur.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 69 -->
 
 ## CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -2323,7 +2259,6 @@ La politique de ce programme s’inscrit dans l’axe stratégique de la préven
 - le développement du soutien aux projets étudiants dans les domaines artistiques ou sportifs destinés à lutter contre les discriminations et à promouvoir le « vivre ensemble » par l’intermédiaire du réseau des œuvres universitaires et du soutien ministériel ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - la reconnaissance (par l’attribution notamment de crédits ECTS) des compétences acquises par les étudiants lors d’engagements citoyens en rapport avec la lutte contre les discriminations dans le cadre de la loi n°2017-86 du 27 janvier 2017 relative à l’égalité et à la citoyenneté ;
 
@@ -2361,7 +2296,6 @@ Les ETPT correspondent principalement :
 45 brigades de prévention de la délinquance juvénile (BPDJ) présentes en métropole et en outre-mer ont pour objectifs de lutter contre le basculement des mineurs dans la délinquance et de lutter contre leur réitération et leur récidive. A cet effet, les militaires de ces unités cherchent notamment à identifier les mineurs les plus vulnérables en développant des liens privilégiés avec les services de l’État concernés (éducation nationale, protection judiciaire de la jeunesse,…).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 71 -->
 
 Dans le milieu scolaire, la gendarmerie met spécifiquement en œuvre le dispositif SAGES (Sanctuarisation globale de l’espace scolaire) en partenariat avec les élus locaux et les responsables d'établissements scolaires. Il vise à définir une manœuvre globale de sécurisation des emprises et de leurs abords concourant à prévenir la commission d’infractions. Les 1740 correspondants territoriaux prévention de la délinquance (CTP) et les militaires des BPDJ ainsi que les 350 formateurs relais anti-drogue (FRAD) sont particulièrement engagés dans ce dispositif. La gendarmerie œuvre aussi pour un usage plus sûr d'Internet. Ainsi, l'opération « permis Internet », organisée à destination des 9/11 ans, permet de conseiller les enfants et leurs parents sur la meilleure façon de parcourir la toile. Deux millions de permis ont été distribués depuis sa création..
 
@@ -2388,7 +2322,6 @@ Il s'agit ensuite des actions spécifiques des officiers adjoints prévention de
 Les Correspondants Territoriaux de Prévention de la délinquance (CTP), positionnés dans chaque unité territoriale depuis septembre 2015 participent à la conception, à l'animation et au contrôle du service dans le domaine de la prévention de la délinquance. Le champ d’action des CTP englobe les missions anciennement dévolues Au correspondant « sécurité école » et référents « aînés violences intrafamiliales ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le dispositif « participation citoyenne », destiné à sensibiliser la population en l'associant à la protection de son propre environnement se fonde sur le lien social et l’échange d’informations avec la population. Au 1 er janvier 2019, la gendarmerie recensait 4900 protocoles formalisés avec les communes engagées dans ce dispositif.
 
@@ -2421,7 +2354,6 @@ Par ailleurs, la gendarmerie a mis en place un officier de liaison au sein du mi
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 73 -->
 
 La police nationale a pour missions d’assurer la sécurité des personnes, des biens et des institutions sur tout le territoire national et de mettre à disposition de la justice les auteurs d’infractions. Elle assure également une mission d’identification, d’anticipation et d’information des autorités gouvernementales et administratives dans tous les domaines susceptibles d’intéresser l’ordre public.
 
@@ -2456,7 +2388,6 @@ Existant depuis 2008, le dispositif s’est renforcé en 2012 avec la mise en pl
 Au 31 juillet 2019, on recensait 215 DCPP dont 176 délégués en périmètre sécurité publique et 39 DCPP dans le ressort de compétence de la préfecture de police.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Dans le cadre du plan national de formation pour 2018, la direction centrale du recrutement et de la formation de la police nationale (DCRFPN) met à la disposition des DCPP, depuis la fin du premier semestre 2018, une formation rénovée.
 
@@ -2485,7 +2416,6 @@ Au sein des ZSP du ressort de compétence de la DGPN, les résultats de l’ann�
 Au sein des ZSP relevant de la DSPAP, la lutte contre les stupéfiants constitue un objectif prioritaire. En 2018, le nombre d’infractions révélées en la matière est en hausse de 22 %. La mise au jour et le démantèlement de trafics en particulier a progressé de 31 %, signe d’une activité judiciaire en profondeur. A titre d’illustration, dans ces ZSP, 144 kilos de cannabis et plus de 800 000€ d’avoirs criminels ont été saisis en 2018. Si l’activité policière progresse dans les ZSP, la délinquance acquisitive et la violence également : les atteintes volontaires à l’intégrité physique ont augmenté de 28% en 2018 et les atteintes aux biens de 19%.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 75 -->
 
 <!-- tableau id=p075-t114 pages=75 -->
 | Bilan 2018 de la délinquance sur les ZSP du ressort de la DSPAP | Nombre de faits constatés | Evolution 2017/ 2018 |
@@ -2516,7 +2446,6 @@ La vidéoprotection constitue un outil majeur de prévention, de dissuasion et d
 Dans la capitale, la préfecture de police peut s’appuyer sur les caméras déployées et les partenariats passés avec les acteurs locaux (collectivités et opérateurs) dans le cadre du Plan de Vidéoprotection de la Préfecture de Police (PVPP). En juillet 2019, 3 130 caméras (1 347 orientables et 1 783 fixes) étaient en fonction.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## 3) La mise en place de dispositif police-population en partenariat avec les polices municipales
 
@@ -2541,7 +2470,6 @@ Créé en 2014, le service central du renseignement territorial (SCRT), rattach�
 Créée en 1984, l’Unité de coordination de la lutte contre la radicalisation (UCLAT) est engagée depuis la publication du 1er plan de lutte contre la radicalisation en 2014 dans la prévention et la lutte contre la radicalisation. Cette mission figure dans le décret du 2 août 2018 portant organisation de l’unité de coordination de la lutte antiterroriste. Depuis son ouverture le 29 avril 2014, l’UCLAT accueille le Centre national d’assistance et de prévention de la radicalisation (CNAPR) en charge du recueil des signalements de radicalisation reçus au numéro vert et sur le site internet du ministère de l’intérieur. Du lundi au vendredi de 9H00 à 18H00, des réservistes de la police nationale, issus des services de police judiciaire ou de renseignement, placés sous l’autorité d’un officier de police et secondés par des psychologues contractuels, assurent une permanence téléphonique du numéro 0 800 005 696. L’UCLAT centralise les demandes de mesures de police administrative destinées à prévenir les actes liés au terrorisme et la radicalisation et participe à leur mise en œuvre. L’UCLAT réalise également en complément et en coordination avec le SCRT des actions de sensibilisation à la détection de la radicalisation au profit des acteurs publics et privés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 77 -->
 
 A Paris, la prévention de la radicalisation est conduite par la Préfecture de police en partenariat avec d’autres acteurs institutionnels qui œuvrent dans le champ de la prévention.
 
@@ -2568,7 +2496,6 @@ Cette contribution réside notamment dans :
 - les opérations de lutte contre la récidive des jeunes à Paris. Depuis le 16 mai 2011, la Préfecture de police accueille des jeunes volontaires ou des jeunes devant exécuter une condamnation pénale (TIG ou réparation pénale) sur la base d’un engagement de partenariat avec la protection judiciaire de la jeunesse de Paris et le jeune concerné. Encadré par un adulte référent le jeune effectue plusieurs passages dans différents services de la Préfecture de police aux fins de découverte de l’institution, de mise en situation de travail et de respect des règles de la vie en société. En 2018, 83 entretiens d’accueil ont été réalisés par la section afin de définir avec le jeune et son éducateur le parcours et autant d’entretiens de fin de mesure ont été réalisés en associant autant que possible les parents du jeune.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## 3) La prévention en matière de violences faites aux femmes
 
@@ -2589,7 +2516,6 @@ Ces partenariats complètent et mobilisent les dispositifs de prévention techni
 La direction centrale la sécurité publique (DCSP) comptait, au 31 décembre 2018, 273 référents sûreté (soit un renfort de 21 référents par rapport à 2017) et 680 correspondants sûreté (soit 44 correspondants supplémentaires). L’activité des référents et correspondants sûreté de la préfecture de police a représenté pour sa part 37 ETPT.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 79 -->
 
 <!-- tableau id=p079-t164 pages=79 -->
 - **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
@@ -2626,7 +2552,6 @@ Le programme 137 « Égalité entre les femmes et les hommes » vise à impulser
 Le programme 137 participe à la prévention de la délinquance à travers l’action 21 « Politiques Publiques – Accès aux droits ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE DE PREVENTION DE LA DELINQUANCE
 
@@ -2657,7 +2582,6 @@ Les actions sont plus particulièrement conduites par les 106 CIDFF prenant appu
 Cette politique regroupe les annonces faites par le Président de la République à l’occasion du 25 novembre 2017, celles prévues sur ce champ par le comité interministériel pour l’égalité entre les femmes et hommes du 8 mars 2018 ainsi que les actions mises en œuvre dans les plans triennaux précédents ayant fait la preuve de leur intérêt. La tenue d’un Grenelle de la lutte contre les violences conjugales le 3919. Annoncé le 7 juillet 2019 par la Secrétaire d’Etat en charge de l’égalité entre les femmes et les hommes et la lutte contre les discriminations, viendra compléter cette action en vue d’une future stratégie quinquennale.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 81 -->
 
 ## Au niveau national
 
@@ -2678,7 +2602,6 @@ Une contribution a été également apportée, exceptionnellement, à des action
 Un soutien est aussi apporté aux actions visant à accompagner les personnes victimes de prostitution et de traite des êtres humains à des fins d’exploitation sexuelle (maraudes, permanences d’accueil, accompagnement dans l’accès aux droits), y compris dans le cadre du parcours de sortie de la prostitution. Par ailleurs, des actions de formation des professionnels et de sensibilisation des jeunes aux risques prostitutionnels sont également menées.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## SERVICE ET OPÉRATEURS PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2707,7 +2630,6 @@ Lieux de proximité proposant une réponse inconditionnelle et  immédiate, les
 Des travaux interministériels et partenariaux ont été engagé à partir de l’automne 2014 pour rénover le dispositif PAEJ. Ces travaux ont été prolongés par la stratégie nationale de prévention et de lutte contre la pauvreté qui renforce les crédits de l’Etat en soutien à ces structures : le budget annuel qui leur est consacré passe ainsi de 5 M€ en 2018 à 9 M€/an à partir de 2019 et jusqu’en 2022.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 83 -->
 
 Il ressort d’une étude commanditée en 2015 par le ministère des Solidarités et de la Santé que les PAEJ étaient, en 2015, plus de 350. Ils offraient des prestations en renfort des moyens d’action de droit commun. On note en particulier que :
 
@@ -2736,7 +2658,6 @@ Le numéro d’appel 119 « Allo Enfance en Danger » géré par le SNATED peu
 Des crédits d’intervention sont également mobilisés pour venir en appui aux associations nationales intervenant dans le domaine de l’enfance et de la jeunesse, et qui participent à la prévention de la délinquance : aide au départ en vacances, maintien des liens entre enfants et parents lorsqu’un des parents est détenu, lutte contre la maltraitance, information sur la contraception et prévention des grossesses adolescentes, maintien du lien entre parents et enfants après la séparation du couple parental, prévention des dangers liées aux technologies d'information et de communication, etc.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le montant inscrit en LFI 2019 pour le soutien aux associations s’établit à 1,2 M€.
 
@@ -2773,7 +2694,6 @@ Le champ de l’animation de la jeunesse et de l’éducation populaire peut êt
 - les fédérations, associations de l’éducation populaire.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 85 -->
 
 ## Missions et actions
 
@@ -2818,7 +2738,6 @@ SERVICES, ASSOCIATIONS ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRA
 - Services déconcentrés : DR(D)DJSCS, DJSCS, DDCS(PP)
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p086-t152 pages=86 -->
 - **Titre** : P219 SPORT
@@ -2846,7 +2765,6 @@ En premier lieu, le ministère prend en charge cette politique de prévention à
 En second lieu, le ministère dispose d’une ligne budgétaire spécifique sur l’action 3 (265 000 € en 2019 contre 135  761 € en 2018), qui contribue à la prévention de la délinquance. Elle servira notamment à la réalisation de plusieurs « tours de France » de sensibilisation auprès des 21 établissements sous tutelle (17 CREPS, 3 Ecoles Nationales, INSEP). Une sensibilisation qui s’effectue grâce à des partenariats passés avec notamment l’association Colosse aux pieds d’argile, la LICRA, la compagnie théâtrale le Trimaran. Ces actions portent sur la prévention des violences sexuelles, le bizutage, le racisme et l’antisémitisme, la haine LGBTI.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 87 -->
 
 En troisième lieu, le ministère soutient financièrement, dans le cadre des Conventions Pluriannuelles d’Objectifs, les projets des fédérations sportives directement associés à la préservation de l’Éthique et la prévention des incivilités (230 167 € en 2019). Ce soutien étant désormais assuré par l’Agence nationale du sport (ANS), créée en mars 2019, la prévision des moyens 2020 est basée sur le réalisé 2019 au titre de la prévention de la délinquance et de la radicalisation, sous réserve des délibérations budgétaires de l’ANS.
 
@@ -2879,7 +2797,6 @@ Le ministère des sports est pleinement engagé dans la prévention de la radica
 Ce plan s’adresse, plus spécifiquement aux services déconcentrés, il vise également à déployer de nouvelles actions en direction du mouvement sportif et des opérateurs du sport afin que ceux-ci s’impliquent pleinement dans la prévention de ces phénomènes et soient en capacité de répondre aux situations de radicalisation auquel le sport doit faire face au même titre que l’ensemble de la société.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Les actions menées dans le cadre de chacune des mesures, pour l’année 2018, sont détaillées ci-dessous :
 
@@ -2918,7 +2835,6 @@ Au sein du ministère des sports, le dossier est piloté par la direction des sp
 [1] Le volet incivilités, violences et discriminations est, en effet, explicitement inséré dans l’action 3 du programme 219. Néanmoins, les politiques visées trouvent aussi une réponse dans la cadre de l’action 1 relative à la promotion du sport pour le plus grand nombre.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 89 -->
 
 [2] 5ème Plan de mobilisation et de lutte contre toutes les violences faites aux femmes 2017-2019 du 25 novembre 2016 ;
 
@@ -2959,7 +2875,6 @@ Ce mouvement de mutualisation et de gestion interministérielle participe de la 
 Composé de 5 actions, le programme 307 participe à la politique transversale de prévention de la délinquance à travers les actions 1 « Coordination de la sécurité des personnes et des biens » et 4 « Pilotage territorial des politiques gouvernementales ».
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 A travers les activités de sécurité publique et civile exercées par les préfectures et sous-préfectures, l’action 1 regroupe les activités de maintien de l'ordre public et de prévention de la délinquance telles que la vidéoprotection, les conseils locaux de sécurité et de prévention de la délinquance, la prévention du décrochage scolaire et la gestion des crédits du fonds interministériel de prévention de la délinquance (FIPD). La gestion du FIPD a été étendue au financement des actions de prévention de la radicalisation au regard notamment de l’accélération des départs des ressortissants français vers la zone syro-irakienne et de la nécessité de prendre en charge les personnes signalées pour radicalisation.
 

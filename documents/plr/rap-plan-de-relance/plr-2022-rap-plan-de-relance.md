@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -159,7 +158,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Plan de relance
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan de relance Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -186,7 +184,6 @@ L’objectif de célérité de déploiement du plan au service du soutien à l�
 Cette mission est structurée autour de trois programmes, dont la direction du budget est responsable sous l’autorité du ministre de l’Économie, des Finances et de la Souveraineté Industrielle et Numérique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Plan de relance Mission 9 -->
 
 Le programme 362 « Écologie » retrace les crédits qui contribuent à la transition écologique de l’économie pour générer une croissance durable et juste. À ce titre, il porte un grand plan de rénovation énergétique des bâtiments, ciblant tant le bâti public que les logements privés, le logement social ou les locaux de TPE et PME. L’évolution des modes de transport constitue également un enjeu central, qui se traduit par des moyens sans précédent au sein des actions relatives aux infrastructures et mobilités vertes, ainsi qu’aux technologies vertes, avec des mesures d’investissement en infrastructures, de soutien à la transformation des filières ferroviaires, automobile et aéronautique, et à la demande en véhicules propres. Ce programme porte une ambition renouvelée pour limiter l’impact écologique de l’activité humaine, qu’il s’agisse de la mer, de la biodiversité et de l’artificialisation des sols, de la décarbonation de l’industrie, ou de l’accélération de la transition agricole.
 
@@ -212,7 +209,6 @@ Si la responsabilité des trois programmes est centralisée sous l’autorité d
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan de relance Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Commentaires techniques
 
@@ -261,7 +257,6 @@ Les données nécessaires à la détermination de la réalisation de cet indicat
 L’objectif de France Relance était de faire baisser dès 2021 le niveau du chômage. Or l’emploi salarié en France a dépassé son niveau d’avant crise dès le deuxième trimestre 2021. Selon l’Insee, le taux de chômage était, au quatrième trimestre 2021, de 7,4 % de la population active. Il était inférieur de 0,8 point à son niveau d’avant crise (fin 2019) et à son plus bas niveau depuis 2008 si l’on excepte la baisse ponctuelle en «  trompe l’œil » du printemps 2020, liée à la crise sanitaire. Fin décembre 2021, l’emploi salarié privé a dépassé de 3,3  % par rapport à décembre 2020 (soit +648 200 emplois) et de 1,5 % (soit +297 300 emplois) son niveau d’avant-crise (c’est-à-dire celui de fin 2019). Le taux d’emploi, à 67,8 % au quatrième trimestre 2021, est au plus haut depuis 50 ans (1975).Les résultats obtenus sur le front de l’emploi en 2022, pour la deuxième année pleine de mise en œuvre du plan de relance, confirment les bons résultats de 2021.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Plan de relance Mission 11 -->
 
 Le soutien à l’emploi a constitué un axe majeur du plan France Relance, notamment au travers du plan 1 jeune, 1 solution. En effet, quatre millions de jeunes ont directement bénéficié de ce plan pour se former ou être accompagnés vers l’emploi, notamment grâce à l’aide exceptionnelle aux employeurs d’apprentis qui a permis un flux d’entrées en apprentissage d’un niveau inédit, à hauteur de plus de 732 000 jeunes à fin 2021, pour un total de 1 100 000 contrats d’apprentissage entre 2020 et 2021 : cette croissance s’est poursuivie en 2022, avec plus de 800 000 entrées en apprentissage recensées dans le seul secteur privé.. De nombreux autres dispositifs ont connu un succès significatif, à l’image de l’aide à l’embauche des jeunes (plus de 490 000 demandes d’aides accordées), des dispositifs du plan d’investissement dans les compétences ou encore des parcours contractualisés d’accompagnement vers l’emploi et l’autonomie. De surcroît, les taux d’insertion dans l’emploi des salariés ayant bénéficié de contrats d’apprentissage ou de professionnalisation, pour les moins de 26 ans, ont connu une progression notable sur la période (cf. partie performance du programme 364 « Cohésion »).
 
@@ -278,14 +273,12 @@ Ainsi, sur son volet « Écologie », le plan France Relance a notamment consa
 Le plan a également permis un renforcement considérable du soutien à la demande de véhicules propres  : le nombre de bonus attribués en 2022 s’élève ainsi à 326 000 dont 71 % pour des véhicules électriques neufs (y compris véhicules à moteur à deux ou trois roues et quadricycles à moteur), 8 % pour des véhicules électriques d’occasion et 21 % pour des véhicules hybrides rechargeables neufs. Cela représente une hausse de près de 20  % par rapport aux bonus attribués en 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Plan de relance Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Le plan France Relance a aussi assuré le financement de multiples projets de recherche, d’innovation et d’investissements pour développer les technologies nécessaires à la transition écologique, au travers du soutien à la recherche et au développement dans l’aéronautique civile, du soutien à la production d’hydrogène, ou encore des mobilités durables. Un effort significatif a été engagé en faveur de la transition agricole, avec, en particulier, un soutien aux exploitations pour assurer la conversion des agroéquipements. Enfin, des appels à projet et un guichet dédié ont été mis en place en faveur de la décarbonation de l’industrie.
 
 A ce stade, les données nécessaires à la détermination de la réalisation de cet indicateur n’ont pu être intégralement établies, en particulier sur le périmètre global du plan de relance. Néanmoins, de premières évaluations détaillées ont été conduites par le comité d’évaluation : les résultats provisoires de ces analyses, portant notamment sur MaPrimeRénov’, le soutien aux véhicules propres ou encore la décarbonation de l’industrie, ont été publiés dans le deuxième rapport du comité, en décembre 2022.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Plan de relance Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -324,7 +317,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Plan de relance Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -386,10 +378,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Plan de relance Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Plan de relance Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -447,7 +437,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Plan de relance Mission 17 -->
 
 <!-- p. 19 -->
 
@@ -456,7 +445,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 362 : Écologie
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Écologie Programme n° 362 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -475,7 +463,6 @@ La rénovation énergétique constitue une première action majeure. Elle passe 
 La relance de l’investissement dans les infrastructures et mobilités vertes constitue un autre axe central de la relance de l’économie et de sa transformation vers une économie moins carbonée. Les infrastructures moins polluantes sont ainsi encouragées, avec une attention particulière portée sur les mobilités du quotidien : aménagements de réseaux cyclables, soutien au secteur ferroviaire et développement de transports collectifs constituent les trois piliers des nouvelles infrastructures financées dans le cadre du plan de relance. Le développement de la part modale des modes alternatifs à la route constitue un objectif en soi qui fait l’objet d’un suivi dédié. En outre, l’achat de véhicules propres est soutenu de façon accrue, grâce au bonus automobile et à la prime à la conversion. L’effort de renouvellement du parc automobile de l’État engagé dès 2020 est également amplifié et poursuivi sur ce programme (police nationale, gendarmerie, pénitentiaire et douanes), afin qu’il soit moins polluant. Il est attendu de l’ensemble de ces mesures une accélération de la réduction des émissions moyennes de CO2 des véhicules neufs. Par ailleurs, pour répondre au besoin du maintien en bon état des écosystèmes terrestres, littoraux, maritimes et aquatiques, de manière à permettre aux territoires de s’adapter aux effets du changement climatique et d’être plus résilients, le programme «  Écologie » intervient en faveur de la biodiversité et de la lutte contre l’artificialisation des sols. Cette action a pour objectif de réaliser des opérations de réparation écologique et d’aider les territoires et les filières dans leur transition écologique. Ces projets peuvent comprendre l’adaptation d’infrastructures routières et ferroviaires, des conurbations ou des barrages, des actions de désimperméabilisation et de désartificialisation. Un fonds en particulier finance des opérations de recyclage des friches urbaines et industrielles. L’objectif de cette action est également d’aider les collectivités locales à construire plus dense en versant une prime aux maires accordant des permis de construire permettant de limiter l’artificialisation et l’étalement urbain. Si l’Outre-mer peut bénéficier de l’ensemble des mesures, une partie des moyens de cette action est spécifiquement consacrée à l’Outre-mer, au titre du renforcement des infrastructures antisismiques aux Antilles (en priorité les hôpitaux et bâtiments publics), ou encore de la modernisation des réseaux d’eau.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 362 Écologie 21 -->
 
 Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pour notre agriculture, il importe également d’accélérer la transition de notre modèle agricole vers des systèmes plus résilients  : l’importance de notre souveraineté alimentaire, qui se traduit notamment par le plan protéines, ou encore les demandes pour des produits locaux, qui se retrouvent dans le développement d’une alimentation saine, sûre, durable, de qualité et locale dans les cantines scolaires des petites communes, ou encore au travers des projets alimentaires territoriaux (PAT), n’ont fait que confirmer ce besoin. L’effort d’investissement dans le renouvellement des agro-équipements ainsi que sur le secteur forestier vise à contribuer à une modernisation et une transformation durable du secteur ainsi qu’à la réduction de la pollution. Une attention particulière est enfin portée sur l’élevage et le bien-être animal. Le renforcement de la performance environnementale et sociale du secteur agricole s’étend aux activités de pêche et de culture marine, avec des mesures spécifiques intégrées à une action dédiée à la mer. Celle-ci vise également à soutenir le développement de solutions vertueuses dans l’ensemble des dimensions du développement durable, par une action ciblée sur la modernisation d’infrastructures et d’équipements portuaires ainsi que la flotte de navires des affaires maritimes.
 
@@ -504,7 +491,6 @@ Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le d
 ##### INDICATEUR 5.1 : Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie Programme n° 362 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -549,7 +535,6 @@ La programmation initiale en CP était fondée sur les besoins exprimés par les
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 362 Écologie 23 -->
 
 Commentaires techniques
 
@@ -574,7 +559,6 @@ La prévision d’économie d’énergie attendue est estimée de manière prude
 La logique du programme repose sur des prévisions correspondant aux résultats attendus une fois l’ensemble des opérations réalisées. Le respect de ces objectifs fait l’objet d’un suivi par la DIE et les préfets de région au travers de l’outil de suivi, mais également dans le cadre du dispositif du suivi renforcé pour accompagner les projets complexes à enjeux.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Écologie Programme n° 362 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Améliorer la qualité énergétique du parc de logements
 
@@ -607,7 +591,6 @@ En 2022, la valeur de l’indicateur couvre les bonus « sortie de passoire the
 À compter de 2023, l’entrée en vigueur de certaines dispositions de la loi Climat & Résilience (obligation de réaliser un audit énergétique dans le cadre de la vente des logements en monopropriété classés F ou G notamment) et la mise en place d’une collecte des étiquettes DPE disponibles dans le cadre des forfaits «  MaPrimeRénov’ » permettront de renforcer le suivi du parc des passoires thermiques et de l’indicateur 3.1.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 362 Écologie 25 -->
 
 #### OBJECTIF 4 – Développer la part des modes alternatifs à la route
 
@@ -649,7 +632,6 @@ Dans un contexte de reprise progressive de l’activité après la crise sanitai
 [^1]: [1] Nouvelle dénomination du rapport de la Commission des Comptes des Transports de la Nation, suite à la suppression de cette Commission.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Écologie Programme n° 362 Objectifs et indicateurs de performance PLR 2022 -->
 
 Même si une augmentation 2020/2021 est constatée pour tous les modes de transport, l’évolution 2019/2021 est de -13,1 %, les niveaux de trafic d’avant la crise n’ont donc pas été retrouvés.
 
@@ -678,7 +660,6 @@ L’absence d’enquête de recensement en 2021 pour cause de crise sanitaire ne
 La Plateforme nationale des fréquentations, administrée par l’association Vélo & Territoires, révèle un usage du vélo à +8 % en 2022 par rapport à 2021, et +31 % par rapport à 2019 (tous motifs de déplacement). Ces chiffres montrent que la croissance de la pratique du vélo, stimulée par la crise sanitaire, se pérennise au-delà.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 362 Écologie 27 -->
 
 #### OBJECTIF 5 – Réduction des émissions moyennes de CO2 des véhicules neufs
 
@@ -703,7 +684,6 @@ Les chiffres portés dans le tableau s’entendent par rapport à la norme WLPT 
 Les émissions moyennes des voitures particulières neuves, stables autour de 120 g CO2/km en norme WLPT, ont augmenté ensuite pour se stabiliser en 2019 à 121 g CO2/km du fait notamment de la hausse des ventes de véhicules de gamme moyenne supérieure et supérieure, parmi lesquels, en particulier, les véhicules utilitaires de sport (« SUV »). Ces trois dernières années ont été marquées par une forte baisse des émissions moyennes de CO 2 des voitures particulières neuves grâce d’une part, au durcissement du barème du malus, visant à maintenir son effet incitatif (baisse de son seuil de déclenchement de 5 g/km par an et relèvement de son plafond de montant de 10 000 € par an), et, d’autre part, à l’application de l’objectif européen contraignant de réduction des émissions moyennes de CO2 des voitures particulières neuves s’appliquant aux constructeurs automobiles qui ont, combinés aux aides mises en place, entraîné notamment une forte augmentation des ventes de véhicules électrifiés.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Écologie Programme n° 362 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -770,7 +750,6 @@ Les émissions moyennes des voitures particulières neuves, stables autour de 12
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 362 Écologie 29 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -802,7 +781,6 @@ Les émissions moyennes des voitures particulières neuves, stables autour de 12
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Écologie Programme n° 362 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p030-t136 pages=30 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -858,7 +836,6 @@ Les émissions moyennes des voitures particulières neuves, stables autour de 12
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 362 Écologie 31 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -902,7 +879,6 @@ Les émissions moyennes des voitures particulières neuves, stables autour de 12
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Écologie Programme n° 362 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p032-t136 pages=32 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -913,7 +889,6 @@ Les émissions moyennes des voitures particulières neuves, stables autour de 12
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 33 -->
 
 ## Justification au premier euro
 
@@ -962,7 +937,6 @@ Les émissions moyennes des voitures particulières neuves, stables autour de 12
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -987,7 +961,6 @@ Ont été transférés du P362 au programme 149 « Compétitivité et durabilit
 15 M€ en AE et CP ont été transférés du P362 au programme 203 « Infrastructures et services de transports » pour financer des dépenses dans le secteur du ferroviaire.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 35 -->
 
 <!-- tableau id=p035-t164 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1021,12 +994,10 @@ Ont été transférés du P362 au programme 149 « Compétitivité et durabilit
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 La présentation du montant maximal des CP nécessaires après 2023 pour couvrir des engagements non couverts au 31/12/2022 (P6) repose sur l’estimation, conventionnelle, d’un montant de CP 2023 mobilisés pour couvrir des engagements non couverts au 31/12/2022 (P5) qui correspond aux crédits ouverts en loi de finances initiale pour 2023. L’estimation de ce qui correspond à des restes à payer fin 2023 pourra évoluer et être constatée à un niveau inférieur en fin d’année, notamment en fonction du rythme de consommation des CP qui ont fait l’objet d’un report de 2022 sur 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 37 -->
 
 ### Justification par action
 
@@ -1069,7 +1040,6 @@ L’action rénovation énergétique regroupe les dépenses du plan de relance e
 Dans le cadre de l’appel à projets pour le volet rénovation thermique des bâtiments publics de l’État et de ses opérateurs, 2,7 Md€ d’AE et 1 192 M€ de CP ont été ouverts en LFI 2021, puis 729 M€ en LFI 2022 : cette enveloppe a vocation à financer 4 214 projets sélectionnés par le Premier ministre lors d’une conférence nationale de l’immobilier public le 14 décembre 2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 Avec plus de 16 000 marchés notifiés dès 2021, pour plus de 2,4 Md€, la direction de l’immobilier de l’État (DIE) a atteint son objectif d’engagement de la quasi-totalité des marchés sur la première année du plan.
 
@@ -1106,7 +1076,6 @@ Le dispositif « Rénovation énergétique des équipements sportifs  » a bé
 La dotation totale de cette mesure, sur 2021 et 2022, s’élève ainsi à 100 M€ pour une consommation totale de 100 M€ en AE et 62,75 M€ en CP. Les 37,25 M€ en CP restants sont ouverts en LFI 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 39 -->
 
 ##### Aide à la rénovation énergétique des logements privés :
 
@@ -1129,7 +1098,6 @@ Le plan de relance 2021-2022 a permis le lancement d’une nouvelle aide à la r
 La mise en œuvre de MaPrimeRénov’ Copros a également permis la création d’une prime «  sortie de passoire thermique » (500 euros par logement en cas de sorties après travaux des étiquettes F ou G) et d’une prime «  BBC » en cas d’atteinte d’un niveau de performance énergétique particulièrement élevé (500 euros par logement en cas d’atteinte de l’étiquette A ou B après travaux) et l’octroi d’une prime de 3  000 euros par logement pour certaines copropriétés fragiles ou en difficulté.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 - Intensification des plans nationaux portés par l’Anah : l’Anah déploie et anime le « Plan Initiative Copropriétés » en faveur du redressement et du traitement des copropriétés dégradées ou en difficultés et développe dans ce cadre de nouveaux outils d’intervention et de financement ou de soutien à l’ingénierie.
 
@@ -1156,7 +1124,6 @@ Le volet tremplin pour la transition écologique des PME a permis d’engager d
 Le pack « Écoconception » mis en place comprenait 3 volets d’aides très performants. Après un démarrage relativement lent de la mesure, près de 1000 projets ont finalement été financés.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : ACTION 02 – Biodiversité, lutte contre l'artificialisation
@@ -1197,7 +1164,6 @@ Le fonds friches favorisant la réalisation des opérations de recyclage foncier
 L’ensemble des objectifs 2021 et 2022 a été atteint, les conventions ont toutes été engagées avec la consommation de la totalité de l’enveloppe d’autorisation d’engagement avant fin 2022 que cela soit pour le volet «  Ademe » ou le volet « appels à projets régionaux ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 ##### Fonds de recyclage des friches - Enveloppe anciens sites industriels pollués à responsable défaillant : 37 M€ en AE et 16,4 M€ en CP
 
@@ -1216,7 +1182,6 @@ Au 31 décembre 2022, 132,6 M€ d’aide ont été versés sur les 181,5 M�
 L’ARCD, après la mise en place de l’aide réduite pour les communes qui ont atteint au moins 85 % de leur objectif déclenchant l’aide (en cours d’instruction par les préfets) devrait finalement bénéficier à environ 530 communes, pour un peu plus de 122 000 logements éligibles, soit au total près de 141 M€ d’aides.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 43 -->
 
 ##### Restauration écologique : 7,6 M€ en AE et 23,1 M€ en CP
 
@@ -1247,7 +1212,6 @@ L’arrêté préfectoral d’autorisation de construction a été publié le 3 
 - Agences de l’eau : 61 projets ont été recensés fin 2022, dont 6 sont terminés, avec 60 % de paiements effectués sur les opérations aidées. Les projets concernent notamment des travaux d’aménagement ou de rétablissement de la continuité écologique sur des ruisseaux par effacement d’obstacles (effacements de déversoirs de moulins par exemple), ou de seuils, l’équipement de franchissement de centrale hydraulique, l’amélioration de passes à poissons sur des barrages, la création de mini-forêts urbaines à Abbeville, le développement de la nature en ville à Arras, ou encore la restauration de zones humides (marais). Certaines agences de l’eau ont ainsi initié des appels à projets en matière de « continuité écologique ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 - Office Français de la Biodiversité (OFB) : Ce volet regroupe les programmes « Atlas de la biodiversité communale » et « MobBiodiv Restauration » mis en œuvre sous forme d’appels à projets nationaux, ainsi que le financement d’actions concernant les façades maritimes. 289 projets ont été recensés fin 2022, dont 92 sont terminés. L’OFB a soutenu 180 projets au global sur les deux années.
 
@@ -1273,7 +1237,6 @@ Par ailleurs, l’OFB a accompagné 8 nouveaux projets de restauration écologiq
 - Services déconcentrés (DREAL et DEAL) : en 2022 3,6 M€ d’AE ont été engagés et 2,8 M€ de CP payés, soit en cumulé depuis 2021 22 M€ d’AE et 9,4 M€ de CP. L’écart en AE avec le montant global de l’enveloppe initiale résulte de retraits d’engagement. 349 projets ont été engagés depuis 2021, dont 59 sont terminés, et concernent notamment les travaux de restauration des réserves naturelles nationales (RNN), de rénovation des « Maisons de la réserve » et d’entretien de sentiers (notamment à visée pédagogique ou d’interprétation de la biodiversité). Il s’agit également de travaux de pose et de rénovation de signalétique, d’aménagements de protection des espèces au sein des aires protégées (mise en tranquillité des gîtes cavernicoles à chauves-souris, aménagement d’un réseau de gîtes à Chiroptères, rénovation ou création d’observatoires de la faune, aménagement d’un point d’eau en faveur de la faune sauvage par exemple), de limitation d’accès à un site protégé et d’encadrement ou de signalement de la fréquentation, de conception d’outils pédagogiques et plus globalement des projets d’éducation à l’environnement, de rénovation des muséographies et d’aménagement des paysages dans les maisons de réserve, de réaménagement des portes d’entrée de ces espaces, de restauration des équipements pour la gestion pastorale, d’entretien des balises et des mouillages, d’accompagnement des éleveurs pour la mise en œuvre de pratiques favorables à la préservation de la biodiversité liée aux prairies naturelles, de nettoyage des macro-déchets, ou encore de désimperméabilisation de parties d’anciennes routes. Il a été procédé en cours de gestion 2022 à des redéploiements d’AE entre les trois sous-mesures (restauration écologique, aires protégées, plan eau-DOM) en fonction de la dynamique des projets des services déconcentrés, ce qui explique l’actualisation de l’enveloppe à 22 010 492 € au lieu de 22 000 000 €. Par ailleurs, on constate globalement une sous-exécution en CP par rapport aux prévisions du fait de l’avancement moins rapide que prévu des travaux par les porteurs de projets.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 45 -->
 
 - OFB : 113 projets ont été recensés fin 2022, dont 22 sont terminés. Parmi les nouveaux projets menés en 2022, peuvent être notamment citées les opérations suivantes :
 
@@ -1294,7 +1257,6 @@ Dès à présent, plusieurs projets sont d’ores et déjà terminés tel que le
 - Parcs nationaux : En 2022, les parcs nationaux ont consommé au total 11 M€ en AE et 6,8 M€ en CP. Sur la période cumulée 2021-2022, les consommations totales s’élèvent à 18 M€ en AE (environ 95 % de l’enveloppe totale) et 9,5 M€ en CP (environ 50 % de l’enveloppe). La mise en œuvre du plan de relance a constitué un axe de travail prioritaire pour les parcs nationaux en 2022, mobilisant très fortement les équipes, à travers 161 projets au total : travaux sur des refuges et des maisons de parcs, réhabilitation et aménagements de sentiers, nombreux aménagements pour l’accueil du public, projets de restauration écologique et de protection du patrimoine… Sur les 11 parcs nationaux, seuls le parc national des Calanques et le parc national des Cévennes n’ont pas consommés la totalité de leurs AE (exécution des AE respectivement de 77 % et de 72 %). Sur les 161 projets recensés fin 2022, 34 sont terminés. Les écarts de consommations en AE et CP entre les parcs s’expliquent par le fait que ces 11 établissements publics ont été confrontés à des aléas très différents. Par exemple, le parc amazonien de Guyane est confronté à des problèmes d’accessibilité des chantiers en pirogue qui engendrent des retards d’approvisionnement. Le parc national des Cévennes, quand à lui, est confronté à la difficulté de trouver des entrepreneurs localisés sur un territoire très rural. Enfin, certaines opérations nécessitant le lancement d’appels à projet (une minorité parmi les projets des parcs nationaux) ont été plus longues à mettre en œuvre.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 ##### Protection du littoral : 13 M€ en AE et 9,8 M€ en CP
 
@@ -1334,7 +1296,6 @@ Les études de maîtrise d’œuvre sont finalisées pour les 75 projets financ�
 - Le dispositif des projets partenariaux d’aménagement (PPA) consacré au recul du trait de côte vise à accompagner la recomposition des territoires littoraux soumis à l’érosion. Trois territoires (Gouville-sur-mer/Agon-Coûtainville, Lacanau Océan et Saint-Jean-de-Luz) ont été sélectionnés après appel à manifestation d’intérêt au regard de la maturité des projets, de la solidité de la gouvernance locale et de la compatibilité des projets avec l’outil des PPA. Ces projets sont les premiers à bénéficier des outils juridiques mis en place par la loi « Climat et Résilience ». L’année 2022 a été consacrée au lancement des premières actions de ces PPA, en particulier le montage puis le lancement des études préalables à la réalisation des travaux de relocalisation (stratégie foncière, plan-guide pour la recomposition spatiale). Plusieurs marchés ont été attribués et notifiés et d’autres sont en cours d’attribution. Le PPA de Lacanau est le premier à amorcer sa phase opérationnelle. Les PPA de Gouville-sur-mer et Saint-Jean-de-Luz sont en pleine phase étude en vue du lancement des premières actions opérationnelles dans les deux ans à venir. L’ensemble des AE a été engagé dans le calendrier prévu.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 47 -->
 
 ##### Renforcement des barrages : 7,8 M€ en AE et 6,5 M€ en CP
 
@@ -1359,7 +1320,6 @@ Depuis 2021, les deux opérations concernant les bâtiments de la préfecture en
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p048-t146 pages=48 -->
 - **Titre** : Le tableau ci-dessous récapitule les dépenses effectuées au niveau des budgets des opérateurs :
@@ -1397,7 +1357,6 @@ Cette mesure vise à soutenir la modernisation des réseaux d’eau potable, la 
 - Services déconcentrés (DEAL) : Les services déconcentrés financent essentiellement des études et également des opérations de lutte contre les déperditions d’eau sur le réseau de distribution d’eau potable du Syndicat mixte de gestion de l’eau et de l’assainissement (SMGEAG) en Guadeloupe avec pour objectif à terme de rétablir une distribution permanente de l’eau sur l’ensemble de son territoire, la remise en état des unités de potabilisation dans les écoles du cirque de Mafate et l’amélioration de la qualité de l’eau. Il a été procédé en cours de gestion 2022 à des redéploiements d’AE entre les trois sous-mesures (restauration écologique, aires protégées, plan eau-DOM) en fonction de la dynamique des projets des services déconcentrés, ce qui explique l’actualisation de l’enveloppe à 2 830 378 € au lieu de 3 000 000 €. Cela a représenté 37 projets recensés fin 2022, dont 7 sont terminés.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 49 -->
 
 <!-- tableau id=p049-t180 pages=49 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Décarbonation de l'industrie
@@ -1437,7 +1396,6 @@ Les crédits retracés en 2022 sur le programme 362 au titre de la décarbonatio
 Le nombre de bénéficiaires au titre de ces trois dispositifs est respectivement de 51 lauréats (pour 607,2  M€ d’engagements prévisionnels), 138 lauréats (pour 570 M€ d’engagements) et 1007 dossiers (pour 44,4 M€ d’engagements prévisionnels).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p050-t180 pages=50 -->
 - **Titre** : ACTION 04 – Économie circulaire et circuits courts
@@ -1479,7 +1437,6 @@ L’intégralité des dispositifs d’aide de l’Ademe pour ce volet est déplo
 Un plan d’accompagnement de la filière plastique pour mener à bien la transition a en outre été mis en place, opéré par BPI France. Un total de 2,8 M€ d’AE a été engagé en 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 51 -->
 
 ###### Modernisation des centres de tri/recyclage et valorisation des déchets :
 
@@ -1531,7 +1488,6 @@ L’action Transition agricole du plan de relance vise à accélérer la transfo
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
@@ -1566,7 +1522,6 @@ Ce dispositif totalement engagé en 2021 (10 M€) et ayant fait l’objet d’
 Cette mesure est mise en œuvre par l’ADEME qui a agréé 38 opérateurs capables de réaliser ces diagnostics. Elle doit permettre de réaliser entre 4000 et 5000 « bons » sur 2021-2022. Une première « tranche », d’un montant de 9,7 M€, a été contractualisée avec les lauréats. Les paiements interviendront au fur et à mesure de la réalisation effective des audits, à présent programmés.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 53 -->
 
 ##### Plan protéines
 
@@ -1599,7 +1554,6 @@ Le volet A, mis en œuvre dans le cadre des programmes de développement rural r
 Ce dispositif a totalement été engagé en 2021 (consommation en AE : 115 M€). 28,1 M€ de CP ont été consommés en 2022 sur ce dispositif dont les paiements s’échelonnent sur la durée avec la livraison progressive des travaux accompagnés, qui peuvent porter sur le bâti.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 ##### Soutien à l’accueil animaux abandonnés et en fin de vie
 
@@ -1638,7 +1592,6 @@ Ce dispositif dont l’engagement total est de 4,9 M€ n’a pas consommé de 
 Cette mesure d’accompagnement dédiée aux secteurs des agroéquipements et du biocontrôle, contribuant à la transition agroécologique est mis en œuvre par Bpifrance, avec qui une convention a été signée le 17 mai 2021. Un avenant a été signé pour ajuster le montant aux besoins réels.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 55 -->
 
 FORÊT
 
@@ -1683,7 +1636,6 @@ Destinée à aider les petites communes rurales à mettre en œuvre les objectif
 La mission « flash » du CGAAER de juin 2021 a mis en évidence que les paramètres de la mesure sont bien calibrés, mais qu’il était nécessaire en particulier de mieux accompagner les communes ciblées et de prolonger la période d’ouverture du dispositif pour améliorer le succès de la mesure. Le guichet de cette mesure, initialement clôturée au 30 juin 2022, a ainsi été prolongé jusqu’au 31 octobre 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 Au 31 décembre 2022, le montant engagé auprès des bénéficiaires finaux par l’ASP s’élève à 25 208 531 € en AE (dont 8 696 299 € en 2022) et le montant payé auprès des bénéficiaires finaux s’élève à 10 349 731 € (dont 6 864 581 € en 2022).
 
@@ -1720,7 +1672,6 @@ Cette mesure veille à soutenir les acteurs locaux et nationaux œuvrant pour l�
 Pour les projets nationaux, la mesure vise à soutenir les projets structurants et innovants de têtes de réseaux qui permettent sur tout le territoire l’accès du plus grand nombre aux produits locaux, durables et de qualité. Il s’agit des têtes de réseau des associations pour le maintien d’une agriculture paysanne. A date, 4,1  M€ ont été engagés et 3,1 M€ payés.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 57 -->
 
 Pour les projets locaux, la mesure vise à soutenir les acteurs autour de 3 thèmes principaux :
 
@@ -1761,7 +1712,6 @@ L’action Mer vise à soutenir le développement de solutions vertueuses dans l
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 ##### Verdissement des ports et de la flotte
 
@@ -1803,7 +1753,6 @@ Il a été transféré à France AgriMer (FAM) 42,5 M€ en AE et 16,89 M€ e
 L’action Infrastructures et mobilités vertes finance des solutions de mobilité plus respectueuses de l’environnement ; elle s’inscrit dans la logique des propositions portées par la Convention Citoyenne pour le Climat. En cohérence avec les objectifs définis par la loi d’orientation des mobilités (LOM), l’action concerne à la fois les transports individuels et les transports collectifs, afin d’avoir un impact positif pour le plus grand nombre d’utilisateurs. Les mesures portées par cette action permettront de diminuer l’empreinte carbone et environnementale des transports et de développer la part modale des modes de transports non routiers (ferroviaire et vélo notamment) tout en répondant aux problématiques d’accessibilité et de desserte des territoires.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 59 -->
 
 <!-- tableau id=p059-t152 pages=59 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1859,7 +1808,6 @@ Ces crédits ont été confiés à l’Agence des services de paiement (ASP).
 316 dossiers ont été déposés, représentant 2 436 points de recharge, dont 2 118 de plus de 150 kW, et environ 95 M€ de subventions demandées. La quasi totalité (89 %) des aires de service du réseau autoroutier concédé étaient équipées en station de recharge haute puissance. Les dernières devraient l’être courant 2023.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 ###### Ligne ferroviaire Lyon-Turin, voies navigables, voies réservées
 
@@ -1900,7 +1848,6 @@ En 2021 et 2022, 128 dossiers ont été financés pour 50 M€ de crédits cons
 -52 opérations d’installations de bornes de recharge de véhicules électriques, en complément du dispositif de droit commun (12,8 M€).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 61 -->
 
 <!-- tableau id=p061-t161 pages=61 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Énergies et technologies vertes
@@ -1945,7 +1892,6 @@ Les aides ont porté sur les investissements et les équipements permettant le d
 Au titre de l’action consacrée au soutien à l’innovation et à la recherche et développement dans la filière nucléaire, le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) a bénéficié d’une subvention de 39  M€, afin de soutenir ses dépenses d’investissements destinés à des projets de développement de ses plateformes expérimentales. Deux projets sont concernés par cette action :
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 - le projet NEWTAM, qui a pour objectif d’augmenter les capacités de la plateforme expérimentale TAMARIS dédiée à la qualification sismique des équipements de l’industrie électronucléaire ;
 
@@ -1970,7 +1916,6 @@ Cette action de soutien à la modernisation industrielle et au renforcement des 
 - d’autre part, le développement et renforcement des compétences de la filière nucléaire (2,4 M€ d’AE engagées en 2022) : il s’agit de soutenir les initiatives de formation et d’excellence de la filière dans les métiers critiques, comme le soudage. Cette action permet de préserver les gestes techniques nécessaires à la bonne exploitation des installations nucléaires et de poursuivre les efforts de reconstitution et de développement des compétences des entreprises de la filière. Cette mesure a fait notamment l’objet d’un AAP « Renforcement des compétences de la filière nucléaire » opéré par Bpifrance. En 2022, le financement du dispositif de bourse d’étude nucléaire mis en œuvre par l’association « Université des métiers du nucléaire » (UMN) a entraîné une consommation d’AE à hauteur de 2,4 M€. Au total, en 2022 au titre de l’année scolaire 2021-2022, 50 élèves ont bénéficié de bourses au sein de 10 lycées pilotes pour un montant total de 0,27 M€.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 362 Écologie 63 -->
 
 ##### Plans de soutien aéronautique et automobile : -19 M€ en AE et 64,1 M€ en CP
 
@@ -2010,7 +1955,6 @@ Cette enveloppe, dédiée aux régions, permet à ces dernières d’engager not
 La DRI porte uniquement des dépenses d’intervention concernant le projet d’extension portuaire de Port-la-Nouvelle, ainsi que les restes à payer de l’enveloppe de 600 M€ engagée en 2021. La dépense de fonctionnement évoquée dans le tableau résulte d’une erreur d’imputation.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2195,7 +2139,6 @@ La DRI porte uniquement des dépenses d’intervention concernant le projet d’
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Écologie Programme n° 362 Justification au premier euro PLR 2022 -->
 
 <!-- p. 69 -->
 
@@ -2204,7 +2147,6 @@ La DRI porte uniquement des dépenses d’intervention concernant le projet d’
 # PROGRAMME 363 : Compétitivité
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compétitivité Programme n° 363 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2237,7 +2179,6 @@ Un objectif spécifique de relocalisation de la production industrielle dans les
 Par ailleurs, un plan de soutien à l’export (action n° 3) est déployé : un accompagnement est apporté aux PME et ETI dans leur stratégie à l’export, dans un contexte de reprise de l’activité sur certains marchés internationaux afin d’améliorer la balance commerciale française. L’intensité et le ciblage de ces mesures additionnelles de soutien à l’export s’illustre en particulier par le nombre de missions de volontariats internationaux débutées dans les PME et ETI grâce à la mise en place du chèque relance V.I.E et par l’impact sur le courant d’affaires du chèque export. En outre, les crédits du plan de relance pour le financement de fonds d’étude et d’aide au secteur privé (FASEP) permettent de renforcer le soutien aux entreprises françaises qui souhaitent se positionner en amont de grands projets d’infrastructures ou de services dans les pays en développement ou les accompagner dans leur transition écologique.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 363 Compétitivité 71 -->
 
 La mise à niveau numérique de l’État, des territoires et des entreprises (action n°  4), ainsi que la modernisation des administrations régaliennes, constituent un enjeu central de modernisation au service de l’objectif de compétitivité porté par le programme. Un grand plan d’action pour moderniser les infrastructures numériques de l’État, des territoires et des entreprises est ainsi financé, notamment par le biais d’appels à projets, avec deux objectifs distincts  : monter en gamme pour les TPE, PME et ETI, grâce à un accompagnement vers les technologies de l’industrie du futur ou encore les solutions d’intelligence artificielle ; améliorer le service public pour l’État et les collectivités, à la fois par la qualité de vie au travail, par l’efficacité de l’action publique et par l’amélioration de la relation entre les usagers et ces services, par le biais d’un effort sans précédent en faveur des infrastructures et des équipements sur tous les territoires pour le confort des agents et des usagers.
 
@@ -2270,7 +2211,6 @@ Enfin, le secteur culturel (action n° 5) fait l’objet de mesures spécifique
 ##### INDICATEUR 5.1 : Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2314,7 +2254,6 @@ La programmation initiale en CP était fondée sur les besoins exprimés par les
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 73 -->
 
 Commentaires techniques
 
@@ -2375,7 +2314,6 @@ L’objectif de cet indicateur est de montrer que l’action de Bpifrance s’in
 Le résultat 2022 n’était pas disponible à la date de rédaction du RAP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Indicateur 2.2
 
@@ -2431,7 +2369,6 @@ Le résultat 2022 de l’indicateur n’était pas disponible à la date de réd
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 75 -->
 
 Commentaires techniques
 
@@ -2494,7 +2431,6 @@ Périmètre : variable selon les indicateurs, PME ou toutes les entreprises de 
 Modalités de calcul : les résultats sont issus de l’enquête TIC Entreprises INSEE/Eurostat de l’année N-1. Les sous-indicateurs choisis ont évolué en 2021, rendant l’indicateur caduc.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2509,7 +2445,6 @@ Au-delà du fait que le mode de calcul a évolué entre 2020 et 2022, les résul
 - Le DESI concerne les entreprises de 10 salariés et plus, alors que les actions de France NUM concernent essentiellement les entreprises de moins de 10 salariés. Le baromètre France NUM 2022 fait apparaître une progression de la numérisation des TPE et PME : en 2022, 86 % des PME et TPE avaient au moins une solution de visibilité en ligne (+5 points par rapport à 2021) et 68 % un site internet (+2 points par rapport à 2021). Par ailleurs, 81 % des entreprises ont investi dans un outil de cybersécurité (+5 points par rapport à 2021).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 363 Compétitivité 77 -->
 
 ## Présentation des crédits
 
@@ -2564,7 +2499,6 @@ Au-delà du fait que le mode de calcul a évolué entre 2020 et 2022, les résul
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Compétitivité Programme n° 363 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2611,7 +2545,6 @@ Au-delà du fait que le mode de calcul a évolué entre 2020 et 2022, les résul
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 363 Compétitivité 79 -->
 
 <!-- tableau id=p079-t354 pages=79 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2639,7 +2572,6 @@ Au-delà du fait que le mode de calcul a évolué entre 2020 et 2022, les résul
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Compétitivité Programme n° 363 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2689,7 +2621,6 @@ Au-delà du fait que le mode de calcul a évolué entre 2020 et 2022, les résul
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 81 -->
 
 ## Justification au premier euro
 
@@ -2732,7 +2663,6 @@ Au-delà du fait que le mode de calcul a évolué entre 2020 et 2022, les résul
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2741,7 +2671,6 @@ Les annulations réalisées sur le programme 363 s’inscrivent dans un schéma 
 Ces annulations ont porté principalement sur les dispositifs de préservation de l’emploi R&D  (-134 M€) et de mise à niveau numérique (-61 M€), compte tenu du rythme et des perspectives d’engagement. Des ajustements plus marginaux ont également été réalisés sur les dispositifs du ministère de la culture (-9 M€), industrie du futur (-15 M€) et sur la compensation du forfait social (-5 M€ sur la base des dernières estimations). Les marges dégagées en fin de gestion sur les engagements au niveau de la mission ont également permis de sécuriser l’abondement et le financement de dispositifs de secours en mer (4 M€), du projet Pix-Édu (2,5 M€) et à destination des écoles d’architecture (2,3 M€).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 83 -->
 
 <!-- tableau id=p083-t164 pages=83 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2775,12 +2704,10 @@ Ces annulations ont porté principalement sur les dispositifs de préservation d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 La présentation du montant maximal des CP nécessaires après 2023 pour couvrir des engagements non couverts au 31/12/2022 (P6) repose sur l’estimation, conventionnelle, d’un montant de CP 2023 mobilisés pour couvrir des engagements non couverts au 31/12/2022 (P5) qui correspond aux crédits ouverts en loi de finances initiale pour 2023. L’estimation de ce qui correspond à des restes à payer fin 2023 pourra évoluer et être constatée à un niveau inférieur en fin d’année, notamment en fonction du rythme de consommation des CP qui ont fait l’objet d’un report de 2022 sur 2023.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 85 -->
 
 ### Justification par action
 
@@ -2821,7 +2748,6 @@ Cette dépense s’inscrit dans l’objectif du Plan de relance de mobiliser l�
 150 M€ ont de même été mobilisés auprès de Bpifrance pour octroyer une garantie en fonds propres aux fonds de capital-investissement qui investissent dans des PME et ETI, afin de garantir jusqu’à 1,1 Md€ de financements.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 ##### Abondement des fonds régionaux d’investissement : 13 M€ en AE et en CP
 
@@ -2855,7 +2781,6 @@ En 2022, le Plan de relance a financé pour 140 M€ en AE et en CP la recherch
 De plus, fin 2022, 4 M€ d’AE ont été consommés pour la commande de drones de surveillance maritime.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 87 -->
 
 <!-- tableau id=p087-t152 pages=87 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2892,7 +2817,6 @@ La cible initialement fixée de 2 000 personnels de R&D bénéficiaires n’a p
 En 2022, le dispositif a bénéficié à plus de 1 300 personnels de R&D impliqués dans des collaborations de recherche associant plus de 100 structures de recherche et plus de 800 entreprises.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p088-t161 pages=88 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Plan de soutien à l'export
@@ -2939,7 +2863,6 @@ Ces crédits financent la mise en place, de 2020 à 2022 par l’opérateur, des
 Les deux chèques relance export et VIE mentionnés ont permis d’accompagner, en 2020 et 2021, 5 691 entreprises bénéficiaires. Le CRE a bénéficié à 96 % à des PME et 4 % d’ETI, et le CRVIE à 98 % à des PME-ETI. Ces dispositifs font état d’excellents taux de satisfaction des entreprises puisqu’elles déclarent une note moyenne de satisfaction de 8,8/10. Par ailleurs, 56 % des bénéficiaires estiment que les CRE les ont décidés à recourir à une prestation d’accompagnement à l’international.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 89 -->
 
 ##### Bpifrance Assurance Export : 6,80 M€ en CP
 
@@ -2981,7 +2904,6 @@ Le dispositif a donné lieu à la consommation de 4,39 M€ en CP sur le titre 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 - Ministère des armées
 
@@ -3010,7 +2932,6 @@ L’écoulement budgétaire relatif aux travaux DGFIP a par ailleurs été const
 Or, la connaissance précise des travaux à mener, particulièrement au titre des lots 1 et 2 (les plus coûteux), n’a été effective qu’au moment du cadrage définitif intervenu au cours du deuxième semestre 2022, avec l’achèvement d’une étude générale, d’une étude technique sur la structuration des données et la réception des expressions de besoins métiers.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 91 -->
 
 L’utilisation de prestataires externes (assistance à MOA et MOE) a donc été différée et leur activité adaptée aux nouvelles exigences du projet conformément à son niveau de maturité.
 
@@ -3057,7 +2978,6 @@ Accompagnement et formation au numérique des enseignants
 Le déploiement du socle numérique des écoles élémentaires (SNEE) se poursuit auprès des 12 810 écoles publiques et privées, représentant 81 334 classes, et autant d’enseignants en écoles élémentaires qui vont être équipés de matériels, services et ressources numériques. Afin de soutenir ce passage à l’échelle des usages du numérique, un dispositif national d’appui a été également mis en place.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 Pour la mise en place de ce volet, le MENJ a signé trois conventions :
 
@@ -3104,7 +3024,6 @@ La LFI 2022 n’a pas ouvert des crédits au titre de cette mesure, seuls les re
 La consommation totale, en 2021 et 2022, sur cette mesure s’établit à 919 287 M€ en AE=CP, soit 92 % des crédits.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 93 -->
 
 - Ministère de l’enseignement supérieur et de la recherche
 
@@ -3137,7 +3056,6 @@ Sur ces crédits reportés, la consommation 2022 s’est élevée à 23,7 M€ 
 22,5 M€ en AE et 20,9 M€ en CP en dépenses de fonctionnement (titre 3) et 1,2 M€ en AE et 8,4 M€ en CP en dépenses d’investissement (titre 5) ont été consacrés à la poursuite du financement de divers projets numériques (ex :
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 LOG MI, Plainte en ligne, Reverse 112, Sécurisation des réseaux du service du haut-fonctionnaire de défense, projet SIC élections, Marcus 112, résilience des datacenters, résilience du plan de vidéoprotection de la préfecture de police, etc). 2 M€ de CP en dépenses de fonctionnement (titre 3) ont été consacrés par la gendarmerie nationale au paiement de restes à payer de caméras piétons (0,5 M€) et d’équipements spécialisés d’intervention (1,5 M€) commandés en 2021.
 
@@ -3166,7 +3084,6 @@ La LFI 2022 a ouvert 17,8 M€ en AE et 16,3 M€ en CP afin de permettre aux 
 L’intégralité de ces crédits ont été transférés en gestion 2022 sur le programme 176 « police nationale ».
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 95 -->
 
 ###### 6. Diverses mesures
 
@@ -3211,7 +3128,6 @@ Le cadrage du dispositif prévoyait initialement que la totalité des AE et la m
 En d’autres termes, l’accélération, en 2022, des octrois et des engagements, si elle a permis d’atteindre l’objectif de consommation d’AE (226 M€ engagés sur une ressource de 243,7 M€), n’a pas permis aux projets de tous se faire sur l’année 2022. Cela tient particulièrement à la volonté de maintenir la stratégie de sélectivité évoquée ci-avant.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 ##### 1. Sac à dos numérique de l’agent public : 140,7 M€ de CP en LFI 2022
 
@@ -3262,7 +3178,6 @@ Ce dispositif a donné lieu à une consommation totale de 158,8 M € d’AE et
 Les consommations du dispositif MTFP sont réparties entre les titres 3 (fonctionnement opéré par la DINUM, l’ANCT et la DITP) ; Titre 6 (dépenses d’intervention opérées par la DINUM, les collectivités, l’ANCT et la DITP), Titre 5 (dépenses d’investissement), et titre7 (dotation en fonds propres).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 97 -->
 
 <!-- tableau id=p097-t114 pages=97 -->
 | Dispositif | Redéploiements | Ressources › AE | Ressources › CP | Titres | AE › Réalisation | CP › Réalisation |
@@ -3303,7 +3218,6 @@ Des dépenses pour des projets, en administration centrale ou en déconcentré a
 L’enveloppe la plus faible qui a été attribuée, de 90 000 €, concernent un projet d’automatisation d’une fonction de contrôle de pièces par le Service de retraite de l’État. La moyenne du financement s’élève à 1 M€. Certains de ces projets, comme 100 projets d’innovation, ont permis le financement de projets d’une taille plus modeste que la moyenne des projets financés. La majorité des projets financés concernent l’administration centrale, sur l’ensemble des sphères ministérielles. Des projets des services déconcentrés ont été également sélectionnés, comme le projet Reg@te des services déconcentrés de Bretagne, qui vise à installer une relation omnicanale afin de faciliter les relations entre les administrations déconcentrées de l’État dans le Finistère et ses usagers (citoyens, entreprises, autres administrations).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 Le FITN7 est un fond orienté uniquement sur les collectivités territoriales. Il comporte 3 volets :
 
@@ -3340,7 +3254,6 @@ Les crédits 2022 non consommés (1,13 M€ en AE et 18,61 M€ en CP) font l�
 - 58 609 076 € en CP.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 99 -->
 
 Les dispositifs de l’ANSSI bénéficiant de la mesure ont été :
 
@@ -3367,7 +3280,6 @@ Ce dispositif a permis de développer et d’acquérir les matériels et logicie
 Ce dispositif vise également à allouer des crédits aux collectivités territoriales (8,3 M€ en AE et 6,6 M€ en CP) qui s’impliquent dans le projet de création d’un centre régional dédié à la cybersécurité (remontée des alertes, aide à la réponse à incident auprès des bénéficiaires des différents territoires). Cinq régions ont été subventionnées en 2022 pour la création d’un tel centre, en complément des 7 régions déjà soutenues en 2021. Un soutien a également été apporté en outre-mer pour le soutien à la création de centres de ressources cyber, dans la zone Caraïbes, pour la Réunion et pour la Nouvelle-Calédonie. Deux autres centres ont été créés pour le secteur aérien (via la DGAC) ainsi que pour CNES.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p100-t175 pages=100 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Culture
@@ -3409,7 +3321,6 @@ Le dispositif « Monuments historiques non État » a été initialement doté
 La consommation s’est élevée à 1 003 846 euros en AE et 8 530 811 euros en CP sur le titre 6. La surconsommation en AE a été permise par le redéploiement de crédits sur d’autres enveloppes MH du P363 en 2022. Toutes les opérations relevant de ce dispositif ont été lancées. La consommation de crédits de cette enveloppe correspond essentiellement au versement par les DRAC de subventions d’investissement à des collectivités ou à des personnes privées propriétaires de monuments historiques.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 101 -->
 
 Le dispositif « Autres équipements patrimoniaux », initialement doté 10 000 000 euros en CP en LFI 2022, a bénéficié de 3 472 164 euros en AE et 5 892 837 euros en CP de ressources supplémentaires (reports depuis l’exercice précédent).
 
@@ -3430,7 +3341,6 @@ La consommation s’est élevée à 2 697 580 euros en AE et 3 822 207 euros
 - Le dispositif « Fonds de transition écologique – Institutions de la Création en région », initialement doté de 10 000 000 euros en AE et en CP en LFI 2022 et a donné lieu à la consommation de 4 645 153 euros en AE et de 6 950 644 euros en CP sur le titre 6 et a bénéficié à plus de 150 structures. Entre 2021 et 2022, l’ensemble des AE a bien été engagé. En revanche, certains chantiers ayant pris du retard, des CP seront consommés en 2023 pour solder les projets.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 ##### DGMIC
 
@@ -3469,7 +3379,6 @@ Le plan en faveur de l’audiovisuel public, initialement doté de 5 000 000 
 Le dispositif « Rénovation du réseau des écoles d’architecture et de création », a donné lieu en 2022 à la consommation de 14 141 717 € en AE et 36 717 924 en CP sur les titres 5, 6 et 7. Les délégations de crédits ont été opérées au fil du besoin opérationnel, soit à l’OPPIC quand la maîtrise d’ouvrage lui est déléguée, soit directement aux écoles.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 103 -->
 
 <!-- tableau id=p103-t178 pages=103 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Commandes militaires
@@ -3501,7 +3410,6 @@ Ce dispositif a été doté de 41,6 M€ de CP en LFI 2022 (titre 5), dont 40 
 La consommation 2022 s’établit à 2,7 M€ en AE et 106,3 M€ en CP, dont 0,1 M€ en AE et 100 M€ en CP pour la gendarmerie nationale et 2,5 M€ en AE et 6,4 M€ en CP pour la sécurité civile, conformément à l’échéancier de paiement défini et actualisé par la direction générale de l’armement (DGA) du ministère des armées.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3764,7 +3672,6 @@ La consommation 2022 s’établit à 2,7 M€ en AE et 106,3 M€ en CP, dont 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 109 -->
 
 - Ministère des armées
 
@@ -3773,7 +3680,6 @@ Concernant la recherche duale au titre de la souveraineté technologique, les fi
 - Le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) a perçu une subvention pour charges de service public de 21,3 M€ (titre 3). Dans le domaine des sciences du vivant, l’effort de recherche s’est concentré sur la détection des agents de la menace biologique et chimique et les contre-mesures médicales (lutte contre les menaces NRBC-E), ainsi que sur l’antibiorésistance et le sens olfactif. Dans le domaine des sciences et techniques de l’information et de la communication, la recherche a mis l’accent sur les composants et technologies quantiques, la photonique et la cybersécurité. Par ailleurs, le CEA a réalisé des travaux de recherche dans le domaine des systèmes énergétiques embarqués en mettant l’accent sur la conversion et le stockage de l’hydrogène, les batteries et les carburants durables.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 - Le Centre national d’études spatiales (CNES) a reçu 35,6 M€ de subvention pour charges de service public (titre 3) et 83,1 M€ de dotation en fonds propres (titre 7). Dans le domaine aérospatial, les principaux projets portés par le CNES ont concerné la télécommunication par satellites (CASTOR) et la prochaine génération de charges utiles des satellites de communication, l’observation de la Terre (CO3D et OTOS), la surveillance du spectre électromagnétique par nano satellite (NESS), la surveillance de l’espace, les opérations de proximité et l’exploitation des données spatiales.
 
@@ -3802,7 +3708,6 @@ EPPD - Établissement public du palais de la porte Dorée : en 2022 l’établi
 Centre national du livre (CNL) : Le CNL a reçu en 2022 une dotation de 3 000 000 € en AE = CP, destinée à la poursuite de la mise en œuvre du dispositif d’aide à l’acquisition auprès des librairies de livres imprimés par les collectivités territoriales pour leurs bibliothèques, dispositif doté d’une enveloppe totale de 10  M€ en 2021-2022. Le CNL a consommé la quasi intégralité de cette enveloppe, laissant un reliquat de 35 000 €.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 363 Compétitivité 111 -->
 
 Centre national de la musique (CNM) : Le CNM a reçu en 2022 une dotation de 30 000 000 € en AE = CP, destinée à la poursuite de la mise en œuvre des dispositifs initiés en 2021 :
 
@@ -3845,7 +3750,6 @@ Des subventions pour charges de service public ont été versées, au titre de l
 - 0,5 M€ au Centre national d’enseignement à distance (CNED). Le CNED a été en charge de réaliser la surveillance des sessions de certification à distance permettant d’accueillir 10 000 candidats, parmi les publics suivants : enseignants en activité ou stagiaires, personnels de direction, personnels académiques, étudiants se destinant au métier enseignant.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Compétitivité Programme n° 363 Justification au premier euro PLR 2022 -->
 
 Le dispositif « Transformation numérique – fédérations sportives  » a donné lieu, en 2022, à un transfert de crédits à l’opérateur Agence nationale du sport (ANS) de 4 M€ en AE et en CP.
 
@@ -3872,7 +3776,6 @@ Au total, en 2021 et 2022, l’ANS a bénéficié de 8 M€ sur 2021 et 2022 (4
 # PROGRAMME 364 : Cohésion
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Cohésion Programme n° 364 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3903,7 +3806,6 @@ Par ailleurs, le soutien aux personnes précaires est renforcé, par l’interm�
 - la modernisation du réseau routier national et le renforcement des ponts.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 364 Cohésion 115 -->
 
 Enfin, des efforts sont également consentis en faveur de la recherche (action n° 5) et de la coopération sanitaire (action n° 8) : des crédits additionnels à la trajectoire de la loi de programmation pour la recherche sont prévus dans le cadre du plan de relance au sein de ce programme pour accélérer la montée en charge des interventions de l’Agence nationale de la recherche ; des actions de soutien à des projets dans le secteur de la sécurité sanitaire et pour l’accès à un vaccin seront mises en place dans les pays en développement.
 
@@ -3926,7 +3828,6 @@ Enfin, des efforts sont également consentis en faveur de la recherche (action n
 ##### INDICATEUR 3.1 : Faciliter l'insertion dans l'emploi des jeunes
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Cohésion Programme n° 364 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3976,7 +3877,6 @@ Il s'agit du nombre d'entreprises ayant formulé au moins une demande d'indemnis
 La donnée est produite par la DGEFP.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 364 Cohésion 117 -->
 
 #### INDICATEUR
 
@@ -4027,7 +3927,6 @@ La fin progressive de la crise sanitaire et des difficultés économiques qui lu
 - un effet spécialisation : un quart des entreprises de plus de 250 salariés ont eu recours à l’APLD, particulièrement mobilisée par certains secteurs (l’aéronautique, l’automobile notamment), contre 10 % des entreprises de moins de 50 salariés.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Cohésion Programme n° 364 Objectifs et indicateurs de performance PLR 2022 -->
 
 - un effet statistique : les entreprises de plus de 250 salariés ont une plus grande probabilité d’avoir au moins un salarié en activité partielle comparativement à une entreprise de moins de 50 salariés.
 
@@ -4064,7 +3963,6 @@ Point d’attention   : les entreprises ayant jusqu’à six mois après leur f
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 364 Cohésion 119 -->
 
 Commentaires techniques
 
@@ -4117,12 +4015,10 @@ Le taux d’insertion dans l’emploi des salariés ayant bénéficié d’un co
 Cependant, la progression du taux d’insertion dans l’emploi de près de 5 points, quel que soit le genre du salarié, prouve l’excellence de cette filière et la reconnaissance de sa qualité par les employeurs. En effet, une fois leur titre ou diplôme obtenu, les salariés ayant bénéficié d’un contrat d’apprentissage disposent des compétences nécessaires pour s’intégrer aisément en milieu professionnel, ce qui facilite leur entrée sur le marché du travail notamment par rapport aux sortants de la voie scolaire. Il s’agit donc d’un résultat très satisfaisant compte tenu de sa forte progression, et l’écart avec la cible tend à se réduire.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Cohésion Programme n° 364 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le taux d’insertion dans l’emploi des salariés de moins de 26 ans ayant bénéficié d’un contrat de professionnalisation pour l’année 2022 démontre l’efficience de cette voie de formation pour les employeurs. Bien que les chiffres se trouvent être légèrement en deçà des prévisions, ils doivent être mis en regard avec les tensions de recrutement persistant sur le marché de l’emploi. En effet, bien qu’une reprise économique soit intervenue à la suite de la crise sanitaire, la plupart des secteurs sont aujourd’hui en difficultés de recrutement  : les métiers en forte ou très forte tension représentent deux-tiers des salariés et ceux-ci se montrent plus attentifs vis-à-vis des conditions de travail et des rémunérations les engageant à effectuer des recherches d’emplois parfois plus longues. La structuration du marché du travail a également évolué cette année avec une très grande mobilité de la population active entre entreprises ou entre secteurs.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 364 Cohésion 121 -->
 
 ## Présentation des crédits
 
@@ -4185,7 +4081,6 @@ Le taux d’insertion dans l’emploi des salariés de moins de 26 ans ayant bé
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Cohésion Programme n° 364 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4215,7 +4110,6 @@ Le taux d’insertion dans l’emploi des salariés de moins de 26 ans ayant bé
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 364 Cohésion 123 -->
 
 <!-- tableau id=p123-t164 pages=123 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -4266,7 +4160,6 @@ Le taux d’insertion dans l’emploi des salariés de moins de 26 ans ayant bé
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Cohésion Programme n° 364 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4308,7 +4201,6 @@ Le taux d’insertion dans l’emploi des salariés de moins de 26 ans ayant bé
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 125 -->
 
 ## Justification au premier euro
 
@@ -4359,7 +4251,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Le programme a fait l’objet pendant les débats à l’Assemblée nationale d’un amendement de 270 M€ en AE et de 100 M€ en CP (amendement n° 932, adopté en nouvelle lecture à l’initiative du Gouvernement). Cet amendement a porté sur l’action jeunes, pour abonder les crédits dédiés à l’apprentissage et contribuer au financement de la prolongation jusqu’en juin 2022 des primes pour le recrutement d’un apprenti. Cet amendement était gagé, à l’échelle de l’enveloppe globale du plan, par la sous-consommation anticipée de la part Unédic au titre des dépenses d’activité partielle de longue durée.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4374,7 +4265,6 @@ Les annulations réalisées sur le programme 364 s’inscrivent dans un schéma 
 - d’annulations complémentaires sur des dispositifs affichant un retard de consommation ou des sous-exécutions confirmées, comme le service civique ou la poursuite d’études des néobacheliers.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 127 -->
 
 <!-- tableau id=p127-t164 pages=127 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4408,12 +4298,10 @@ Les annulations réalisées sur le programme 364 s’inscrivent dans un schéma 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 La présentation du montant maximal des CP nécessaires après 2023 pour couvrir des engagements non couverts au 31/12/2022 (P6) repose sur l’estimation, conventionnelle, d’un montant de CP 2023 mobilisés pour couvrir des engagements non couverts au 31/12/2022 (P5) qui correspond aux crédits ouverts en loi de finances initiale pour 2023. L’estimation de ce qui correspond à des restes à payer fin 2023 pourra évoluer et être constatée à un niveau inférieur en fin d’année, notamment en fonction du rythme de consommation des CP qui ont fait l’objet d’un report de 2022 sur 2023.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 129 -->
 
 ### Justification par action
 
@@ -4450,7 +4338,6 @@ Le dispositif d’APLD est mis en œuvre par la voie de la négociation collecti
 Cet accord ou document unilatéral est soumis à la validation/homologation de l’autorité administrative. La décision d’homologation ou de validation de l’administration vaut autorisation d’activité partielle de longue durée pour une durée de six mois. L’autorisation est renouvelée par période de six mois, au vu notamment d’un bilan portant sur le respect des engagements de l’employeur et d’un diagnostic actualisé de la situation économique et des perspectives d’activité de l’établissement, transmis au moment de la demande de renouvellement.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 Le taux horaire de l’allocation versée à l’employeur en APLD est égal à 60 % de la rémunération horaire brute calculée selon les modalités prévues à l’article R. 5122-12 du code du travail. L’allocation est plafonnée à 60  % de 4,5 fois le taux horaire du SMIC. Le salarié placé en activité partielle de longue durée reçoit, quant à lui, une indemnité horaire, versée par son employeur, correspondant à 70 % de sa rémunération brute. Ce mécanisme permet à l’employeur de bénéficier d’un reste à charge de 15 %.
 
@@ -4488,7 +4375,6 @@ Le recours à l’APLD a nettement reflué en 2022 par rapport à 2021 (-61 %, 
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 131 -->
 
 - Ministère de l’Éducation nationale et de la Jeunesse et Ministère des Sports et des Jeux Olympiques et Paralympiques : 106,6 M€ en AE et 106,1 M€ en CP en 2022
 
@@ -4517,7 +4403,6 @@ Le financement des postes étant triennal, les crédits restants ont été inscr
 L’enveloppe initiale consacrée au service civique (201 M€ en 2022) a été revue à la baisse afin de tenir compte d’un plus faible nombre de volontaires que prévus (147 000 contre 200 000) et du niveau de trésorerie de l’Agence du service civique (ASC). 141 M€ ont ainsi été redéployés vers d’autres dispositifs du Plan de relance.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 60 M€ en AE=CP ont été consommés en 2022 et s’ajoutent aux 362,8  M€ versés en 2021. Au total, l’ASC a bénéficié de 422,8 M€ de crédits issus du Plan de relance pour 104 040 volontaires.
 
@@ -4554,7 +4439,6 @@ Cette aide s’est ainsi substituée depuis juillet 2020, et pour la première a
 Elle s’adresse aux employeurs d’apprentis préparant un diplôme ou un titre à finalité professionnelle jusqu’au niveau  7 du cadre national des certifications professionnelles (c’est-à-dire jusqu’au niveau master) et concerne les entreprises de moins de 250 salariés ainsi que les entreprises de 250 salariés et plus respectant un taux minimal de contrats favorisant l’insertion.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 133 -->
 
 Cette aide, ainsi que les évolutions portées par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, ont contribué à la forte dynamique des entrées en apprentissage sur la période. En dépit de la crise sanitaire, le nombre d’entrées en apprentissage dans le secteur privé a ainsi connu un doublement entre 2019 et 2021, passant de près de 360 000 à plus de 700 000. Cette croissance s’est poursuivie en 2022, avec plus de 800 000 entrées en apprentissage recensées dans le secteur privé.
 
@@ -4587,7 +4471,6 @@ Plusieurs fois prolongée, l’aide exceptionnelle aux contrats de professionnal
 Le financement de la prime exceptionnelle aux contrats de professionnalisation sur le programme 364 concerne le financement des contrats conclus entre le 1er juillet 2020 et le 30 juin 2022, celui des contrats concernés par la seconde prolongation intervenue pour 2022 (contrats conclus du 1er juillet 2022 au 31 décembre 2022) étant porté sur le programme 103 « Accompagnement des mutations économiques et développement de l’emploi » de la mission « Travail et emploi ».
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 Afin de financer cette prolongation de l’aide exceptionnelle pour les contrats signés entre le 1 er janvier et le 30 juin 2022, les crédits ouverts en LFI (267,7 M€ en CP) ont été complétés par l’ouverture de crédits en loi de finances rectificative à hauteur de 101,2 M€ en AE et 66 M€ en CP. Le niveau d’exécution sur le programme 364 pour ce dispositif atteint en 2022 101,2 M€ en autorisations d’engagement et 375 M€ en crédits de paiement.
 
@@ -4616,7 +4499,6 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 Face aux conséquences anticipées sur les plans économique et social de la crise sanitaire une aide à l’embauche des jeunes de moins de 26 ans a été instaurée par le décret n° 2020-982 du 5 août 2020, dans le cadre du plan de relance pour les jeunes #1jeune1solution.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 135 -->
 
 Cette aide consiste en une prime d’un montant maximal de 4 000 € (pour un contrat à temps plein d’une durée minimale d’un an) accordée aux employeurs pour l’embauche d’un jeune de moins de 26 ans en CDI ou en CDD pour une période d’au moins trois mois et dont la rémunération est inférieure ou égale à deux SMIC. Cette aide couvrait les contrats conclus entre le 1er août 2020 et le 31 mars 2021. Celle-ci a par la suite fait l’objet d’une prolongation au titre de contrats conclus jusqu’au 31 mai 2021 (cf. décret n° 2021-363 du 31 mars 2021).
 
@@ -4647,7 +4529,6 @@ Les nouvelles places en instituts de formation de soins infirmiers (IFSI), en in
 Deux régions supplémentaires ont conventionné avec l’État 2022 : Pays de la Loire et Guadeloupe. Ainsi seize régions au total ont conventionné depuis le début du dispositif sur l’ensemble du territoire national.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 Les crédits de paiement 2022 ont également permis de solder les montants qui n’avaient pas pu être versés au cours de l’année 2021 en raison de délais de négociation des conventions et des signatures intervenues trop tardivement par rapport au calendrier des opérations de fin de gestion. Ainsi, 9,9 M€ en CP sont liés à des places créées et occupées en 2021. En complément, 96,5 M€ en CP ont été consommés pour les places créées et occupées en 2022. Une Région, victime d’une cyber-attaque en fin d’année 2022, n’a pas été en capacité de fournir les chiffres de création de places. La situation sera régularisée en 2023.
 
@@ -4684,7 +4565,6 @@ Cette nouvelle aide visait à réduire le coût du travail pour les contrats con
 L’aide a été attribuée aux structures des secteurs marchand et non marchand, quels que soient leur taille et leur secteur d’activité, qui ont embauché un salarié ayant une reconnaissance de la qualité du travailleur handicapé (RQTH), en CDI ou CDD de 3 mois et plus pour un salaire jusqu’à 2 fois le SMIC.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 137 -->
 
 L’aide en question était cumulable avec l’offre de services et d’aides financières de l’AGEFIPH visant à sécuriser les parcours professionnels des personnes handicapées et à compenser le handicap dans l’emploi.
 
@@ -4719,7 +4599,6 @@ En 2022 dans les suites de la circulaire précitée, il s’est agi de déployer
 - Harmonisant les pratiques encore hétérogènes à deux niveaux : la gestion des crédits dédiés à l’emploi accompagné par les ARS (encourager la pluri-annualité) et les pratiques des plateformes elles-mêmes concernant l’accompagnement vers et dans l’emploi
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 - Lançant les travaux en vue de l’élaboration d’un référentiel de l’emploi accompagné
 
@@ -4759,7 +4638,6 @@ Les crédits concernés ont fait l’objet de 2 vagues d’arrêtés de versemen
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 139 -->
 
 - Ministère du travail, de l’emploi et de l’insertion
 
@@ -4797,7 +4675,6 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 Renforcement de l’ANR : dotée de 428 M€, cette mesure majore la contribution à l’ANR de +286 M€ en AE et CP 2021 et +142 M€ en AE et CP 2022.
 
@@ -4840,7 +4717,6 @@ Avec la relance, les moyens de l’ANR ont été renforcés et les résultats on
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 141 -->
 
 S’agissant des crédits relatifs à l’inclusion numérique, 125 M€ ont été ouverts en LFI 2022. Ce dispositif a fait l’objet d’un report n-1 à hauteur de 27,38 M€ en AE et 35,6 M€ de CP portant le total de la ressource disponible, sur le programme, à 27,83 M€ en AE et 160,6 M€ de CP.
 
@@ -4877,7 +4753,6 @@ Lancé en 2022, le soutien aux manufactures de proximité vise à subventionner 
 - 0,8 M€ en AE/CP versés à l’ANCT, au titre du soutien en ingénierie de l’ensemble du dispositif.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p142-t178 pages=142 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Soutien aux personnes précaires
@@ -4914,7 +4789,6 @@ Un avenant à la convention de délégation de gestion, signé le 7 juillet 2021
 - un redéploiement de 7,5 M€ de CP de l’action 3 « Soutien à l’emploi accompagné » vers les autres dispositifs de l’action 8 « Soutien aux personnes précaires », à savoir les appels à manifestation d’intérêt pour la mise en œuvre de dispositifs d’hébergement pour les grands marginaux et de tiers-lieux d’alimentation, compte tenu de leur mise en œuvre accélérée (avance de trésorerie d’un an).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 143 -->
 
 Suite à ces ajustements, et conformément aux objectifs du Plan de relance, les crédits en AE ont été engagés quasiment dans leur totalité fin 2021 (montant reporté en 2022 : 555 k€) et les CP non consommés ont été également reportés sur l’exercice budgétaire 2022 pour un montant de 23 319 k€.
 
@@ -4923,7 +4797,6 @@ Depuis l’ouverture des crédits en 2021, les dépenses se répartissent de la 
 Comme pour l’exercice 2021, les conditions de réalisation de subventions d’investissement ont été perturbées par des facteurs extérieurs (rupture et difficultés d’approvisionnement en matières premières et en produits manufacturés, perturbation des chaînes logistiques) auxquels s’ajoute le décalage dans le temps de la réalisation des projets, de nombreuses conventions ayant fait l’objet d’un avenant au cours de l’exercice 2022 pour prolonger ces dernières jusqu’en 2023. Les CP restant ont donc été demandés en report sur 2023 pour clôturer les dernières conventions.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4986,7 +4859,6 @@ Comme pour l’exercice 2021, les conditions de réalisation de subventions d’
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 364 Cohésion 145 -->
 
 - Ministère de l’Éducation nationale et de la Jeunesse et Ministère des Sports et des Jeux Olympiques et Paralympiques : 80 M€ en AE et CP en 2022
 
@@ -5007,7 +4879,6 @@ Fin 2022, 2 197 emplois ont été financés, dont 56 % situés en territoires 
 Au total, l’ANS a reçu, sur 2021 et 2022, 40 M€ à ce titre.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Cohésion Programme n° 364 Justification au premier euro PLR 2022 -->
 
 - Ministère du travail, de l’emploi et de l’insertion
 

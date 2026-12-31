@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -100,7 +99,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Agriculture, pêche, alimentation, forêt et affaires rurales Mission 7 -->
 
 ### MISSION
 
@@ -113,7 +111,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Agriculture, pêche, alimentation, forêt et affaires rurales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -138,7 +135,6 @@ La maîtrise globale des risques couvre toutes les étapes de la production et c
 Le développement équilibré, dynamique et durable des forêts est la priorité du programme 149 « Forêt ». Dans le cadre du programme forestier national de 2006, du plan d’action « Forêt » de l’Union européenne et des orientations fixées par le Président de la République le 19 mai dernier à Urmatt, les objectifs de ce programme sont d’accroître la récolte de bois et d’améliorer la compétitivité économique de la filière, d’améliorer la gestion durable des forêts ainsi que de développer la prévention des risques. En 2010, afin de ne pas menacer l’atteinte de ces objectifs malgré le passage de la tempête Klaus le 24 janvier 2009, le ministère a mis en place les crédits supplémentaires nécessaires pour accompagner et renforcer la filière bois.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Agriculture, pêche, alimentation, forêt et affaires rurales 9 -->
 
 Programme support, le programme 215 « Conduite et pilotage des politiques de l’agriculture » permet d’assurer la mise en œuvre des politiques du ministère. Celles-ci sont menées dans un environnement marqué par les réformes engagées aux différents échelons d’activité du ministère dans le cadre de la révision générale des politiques publiques (RGPP). En 2009, le resserrement de l’administration centrale, le renforcement du pilotage des politiques du ministère au sein d’une direction régionale unique, le développement de l’interministérialité au niveau départemental et le regroupement des établissements publics sous tutelle, avec d’une part la création de l’Agence de services et de paiement (ASP) et d’autre part la fusion des offices d’intervention agricoles au sein de l’établissement national des produits de l’agriculture et de la mer (France AgriMer), ont permis d’optimiser les moyens humains et financiers et d’améliorer le service rendu aux usagers. Cette logique se poursuit en 2010 avec les fusions prévues des Haras Nationaux et de l’École nationale d’équitation (ENE), de l’Office national des forêts (ONF) et de l’Inventaire forestier national (IFN), du Centre national professionnel de la propriété forestière (CNPPF) et des Centres régionaux de la propriété forestière (CRPF) et enfin de l'Agence française de sécurité sanitaire des aliments (AFSSA) et de l'Agence française de sécurité sanitaire de l'environnement et du travail (AFSSET).
 
@@ -161,7 +157,6 @@ La masse salariale de la mission pour 2010 hors CAS pensions s'élève à 740,1 
 La dotation du programme 154 s’établit à 1 663,4 M€ en AE et 1 693,3 M€ en CP, soit une progression de 86,3 M€ en AE et une diminution de 62,4 M€ en CP par rapport à la LFI 2009. Dans un contexte de baisse du revenu des agriculteurs et conformément aux engagements pris vis-à-vis des éleveurs, l’État a décidé de maintenir la prime nationale supplémentaire à la vache allaitante au niveau de la LFI 2009 (165 M€) et de revaloriser l’indemnité compensatoire de handicaps naturels (+19 M€ par rapport à la LFI 2009, soit un total de 248,1 M€). Par ailleurs, un soutien exceptionnel a été mis en place en faveur des céréaliers, sous forme d’une aide rotationnelle de 300 M€ sur 5 ans qui se traduit dans le budget 2010 par un abondement de 135 M€ en AE et 27 M€ en CP, le solde étant couvert par des crédits communautaires du FEADER (cofinancement à 55 %). La prime herbagère agro-environnementale est par ailleurs maintenue sur le second pilier de la PAC. Les crédits nationaux consacrés à la PHAE s’élèvent à 60,3 M€ en 2010 (en CP), la baisse de 60 M€ par rapport à 2009 étant intégralement compensée par une augmentation du taux de cofinancement communautaire qui passe de 55 à 75%. L’augmentation du taux de cofinancement par le FEADER concerne également les mesures agro-environnementales Natura 2000, pour lesquelles 60,6 M€ (en CP) sont inscrits dans le PLF 2010, soit une baisse de 10 M€ compensée par l’augmentation du taux de cofinancement. Enfin, l’engagement du ministère en faveur de l’agriculture biologique est renforcé, avec une enveloppe supplémentaire de 15 M€ sur 5 ans pour la conversion à l’agriculture biologique au titre des « nouveaux défis », soit 3 M€ en CP dès 2010. Ces moyens nouveaux viennent s’ajouter aux 3 M€ en AE=CP consacrés au fonds de structuration des filières de l'agence BIO et aux 12 M€ en AE et 6 M€ en CP pour la mise en œuvre du plan de développement de l'agriculture biologique. L’indicateur « Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée », en constante augmentation depuis 2007, témoigne de l’impact positif de ces différentes mesures. En dehors des mesures liées au bilan de santé de la PAC, la priorité donnée par le ministère à l'installation des agriculteurs est confirmée par une dotation pour les prêts à l’installation et la DJA qui augmente de 3 M€ en AE et 4,5 M€ en CP par rapport à 2009. L’indicateur « Taux de renouvellement des chefs d’exploitation » démontre par ailleurs l’efficacité de cette politique : en 2010, le taux attendu est de 49 %, soit une hausse de 4 points par rapport à 2009 et de 6,5 points par rapport à 2008. Conformément aux engagements pris par le ministère, la dotation au titre des aides aux filières de production sucrière des départements d’outre-mer est portée à 90 M€ en AE=CP. Ces aides, essentielles pour l’agriculture et l’emploi dans les DOM, sont en particulier destinées à compenser la baisse progressive du prix du sucre décidée dans le cadre de la réforme de l’OCM sucre. La montée en puissance de l'assurance-récolte, instrument efficace de prévention des risques, se poursuit avec la hausse programmée de la dotation qui passe à 38,1 M€. L’indicateur « Taux de pénétration de l’assurance récolte » confirme le succès de ce dispositif avec un taux en constante augmentation depuis 2007 pour les grandes cultures, les cultures fruitières, les vignes et le maraîchage. Les crédits consacrés à la gestion des crises sont par ailleurs stables par rapport à la LFI 2009 : 11 M€ en AE et 13 M€ en CP pour le fonds d'allègement des charges (FAC) et le dispositif AGRIDIFF. Les moyens de fonctionnement des opérateurs du programme 154 sont en hausse de 4 M€ en AE=CP par rapport à la LFI 2009. Cette augmentation résulte d’une part de nouveaux besoins liés par exemple à des investissements informatiques au sein de l’ASP afin d’optimiser la gestion des aides PAC ou à la mise à niveau de la subvention pour charges de service public de l’ASP afin de tenir compte du périmètre actualisé de ses missions et d’autre part des efforts de productivité demandés aux différents établissements. Les crédits destinés au plan pour une pêche durable et responsable (PPDR), lancé par le gouvernement en 2008, ont été inscrits comme prévu dans les budgets 2008 et 2009. De ce fait, les crédits 2010 de l’action « Gestion durable des pêches et de l’aquaculture » apparaissent en diminution de 110 M€ en AE et 49 M€ en CP par rapport à l’année précédente. Cependant, l’étalement dans le temps de la réalisation de certaines des actions entreprises dans le cadre du PPDR entraîne une consommation d’une partie des crédits 2009 au cours de l’année 2010. Ainsi, par le biais de reports au sein du budget de deux opérateurs du ministère (Agence de Services et de Paiement et France AgriMer) et au sein du programme 154 (action pêche), le financement des actions du PPDR sera poursuivi en 2010. Au delà du PPDR, les crédits 2010 dévolus au secteur de la pêche et de l’aquaculture permettront d'accompagner les projets économiques visant à améliorer la compétitivité des filières pêche et aquaculture dans le respect de l'environnement, notamment en contrepartie des crédits du fonds européen pour la pêche (FEP) ainsi qu'à renforcer les contrôles, la collecte de données et l’expertise halieutique. Enfin, dans le cadre de la politique du gouvernement de faire de l’écologie une priorité nationale, le MAAP a souhaité que les secteurs de l’agriculture et de la pêche participent à la réduction des pollutions issues de l'émission de dioxyde de carbone. C'est la raison pour laquelle il a été décidé que ces deux secteurs seraient soumis à la taxe carbone. Toutefois, s'agissant d’activités dont la productivité repose sur des investissements lourds (engins motorisés et chauffage des bâtiments notamment) et dont le remplacement ou la modernisation ne peut être envisagé que sur plusieurs années, les agriculteurs et les pêcheurs bénéficieront du remboursement, en 2010, des trois quarts de la taxe carbone qu’ils acquitteront.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Agriculture, pêche, alimentation, forêt et affaires rurales 11 -->
 
 Dans le même temps, et précisément pour préparer la transition vers une agriculture et une pêche soucieuses de minimiser leurs émissions polluantes, le gouvernement a décidé de consacrer de très importants moyens pour orienter agriculteurs et pêcheurs vers des pratiques respectueuses de l’environnement :
 
@@ -176,7 +171,6 @@ La dotation du programme 206 hors crédits de personnel s’établit à 255,7 M�
 - s’assurer que les conditions de production des végétaux et les conditions de vie et d’utilisation des animaux garantissent la santé publique et la protection de l’environnement ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Agriculture, pêche, alimentation, forêt et affaires rurales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 - améliorer et préserver l’état sanitaire du cheptel dans l’intérêt de la santé publique et du développement des filières animales ;
 
@@ -187,7 +181,6 @@ La dotation du programme 206 hors crédits de personnel s’établit à 255,7 M�
 La dotation du programme 215 hors crédits de personnel s’établit à 160,7 M€ en AE et 161,6 M€ en CP, soit une progression de 4,8 M€ en AE et de 6,7 M€ en CP par rapport à la LFI 2009. La mesure du plan de relance de l’économie visant à porter les avances sur marchés publics de 5 à 20 % a conduit à basculer 1,2 M€ de CP de 2010 vers 2009. Le recensement général agricole qui se déroulera en 2010 mobilisera 6,8 M€ en AE et 8,3 M€ en CP en plus des crédits de personnel prévus. Ces moyens permettront de financer les dépenses de fonctionnement nécessaires à la bonne conduite de cette opération obligatoire pour tous les États membres de l'Union européenne. La poursuite des principaux projets informatiques engagés par le ministère (AGORHA, CONTINUUM, etc.) se traduit par une évolution à la hausse des besoins en AE (+8,8 M€) et à la baisse pour les CP (-1 M€). Parmi ces crédits informatiques, 2 M€ en AE et 1,2 M€ en CP sont prévus pour la mise en place d’un système d’information de l’alimentation unique réunissant les anciens systèmes d’information relatifs au domaine animal et au domaine phytosanitaire. Les capacités stratégiques du ministère sont par ailleurs renforcées avec la création d'un service de la statistique, de la stratégie et de la prospective au sein du secrétariat général qui s’accompagne d’une hausse de 0,2 M€ des crédits d’étude. Il convient enfin de noter la baisse substantielle de la dotation en AE destinée à l’administration centrale (-13,8 M€) à la suite du renouvellement en 2009 du bail de l'immeuble occupé par la direction générale de l’alimentation rue de Vaugirard et la hausse importante des moyens des services déconcentrés (+10,7 M€ en AE=CP) compte tenu de l’extension du périmètre des loyers budgétaires.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Agriculture, pêche, alimentation, forêt et affaires rurales 13 -->
 
 Pour mémoire, le montant des mesures de transfert et de périmètre hors titre 2 s'élève à +9,3 M€ en AE et +5,6 M€ en CP.
 
@@ -206,7 +199,6 @@ Haras Nationaux sur ses seules missions de service public et son évolution vers
 - la fusion de l'Agence française de sécurité sanitaire des aliments (AFSSA) avec l'Agence française de sécurité sanitaire de l'environnement et du travail (AFSSET). Les directions régionales de l’alimentation, de l’agriculture et de la pêche (DRAAF), véritables pilotes des politiques publiques du MAAP en régions, ont été créées le 1er janvier 2009. Leurs missions ont été étendues, avec en particulier la création des services régionaux de l’alimentation qui regroupent dorénavant la protection des végétaux et l’offre alimentaire. Enfin, les délégations régionales de France AgriMer ont été intégrées aux DRAAF. La création de cette nouvelle direction régionale s’inscrit dans la démarche de la RGPP d’un resserrement de l’échelon régional de l’État autour d’un nombre limité de services. Cette rationalisation de la représentation du ministère en région sera source de simplification pour la profession agricole, qui disposera d’un interlocuteur unique, et source d’économies pour l’État, grâce à la mutualisation des fonctions supports et au regroupement des différents services sur un site unique. A l’échelon départemental, les fusions entre les directions départementales de l'agriculture et de la forêt (DDAF) et les directions départementales de l'équipement (DDE) ont été étendues à 55 départements début 2009, avec la création des directions départementales de l’équipement et de l’agriculture (DDEA). A compter de 2010 et dans tous les départements, ces DDEA seront intégrées aux nouvelles directions départementales des territoires (DDT). L’intervention des DDT dans le domaine de l’ingénierie concurrentielle seront supprimées d’ici fin 2011. Les économies réalisées à ce titre (environ 250 ETP/an) contribueront aux diminutions d’emplois en services déconcentrés et aux redéploiements vers les missions prioritaires, notamment celles relatives à l'agriculture durable et la valorisation de la biomasse issues du Grenelle de l’environnement.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Agriculture, pêche, alimentation, forêt et affaires rurales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 Les missions aujourd’hui assurées par les directions départementales des services vétérinaires (DDSV) seront exercées, dès 2010 également, au sein des nouvelles directions départementales en charge de la protection des populations (DDPP) ou directions départementales en charge de la cohésion sociale et de la protection des populations (DDCSPP), en fonction des caractéristiques et des besoins locaux. Enfin, les réformes portant sur les dispositifs d’intervention de la mission sont mises en œuvre conformément aux prévisions du budget triennal et génèrent les économies escomptées en 2010 :
 
@@ -245,7 +237,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 [^1]: 1 Hors charges d’entretien des ouvrages domaniaux dont le ministère est propriétaire et investissements dédiés à la Compagnie d’aménagement des coteaux de Gascogne dans le cadre de la concession d’État dont elle bénéficie.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 Agriculture, pêche, alimentation, forêt et affaires rurales INDICATEURS PRINCIPAUX DE LA MISSION Mission 15 -->
 
 ## INDICATEURS PRINCIPAUX DE LA MISSION
 
@@ -280,7 +271,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Agriculture, pêche, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -317,10 +307,8 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 Agriculture, pêche, alimentation, forêt et affaires rurales RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Agriculture, pêche, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -361,7 +349,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 # PROGRAMME 154
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 21 -->
 
 ### PROGRAMME 154
 
@@ -382,7 +369,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -399,7 +385,6 @@ Le programme 154 a pour finalité de contribuer au développement de la compéti
 1- développer et promouvoir la production agricole sous signes officiels de qualité et l’agriculture biologique ; 2 - renforcer l’organisation économique et assurer la compétitivité des acteurs des filières agricoles et agroalimentaires sur les marchés national et international ; 3 - concilier activité économique et préservation des milieux ; 4 - favoriser l’attractivité des territoires ruraux et maintenir une occupation des territoires les plus fragiles ; 5 - mettre en œuvre les politiques agricoles communautaires et nationales dans des conditions optimales de coût et de qualité de service.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires PROJET ANNUEL DE PERFORMANCES Programme n° 154 23 -->
 
 Le compromis final du bilan de santé de la PAC, finalisé sous présidence française, permet de maintenir les instruments de régulation des productions dans les secteurs des céréales et des produits laitiers, de doter la PAC d’une « boite à outils » qui a permis à la France de rééquilibrer les soutiens en faveur des systèmes herbagers et à destination des secteurs en difficulté, de développer des systèmes de prévention des risques contre les aléas climatiques et sanitaires et de renforcer, à travers une modulation accrue, les financements du 2ème pilier octroyés aux mesures relatives aux nouveaux défis (énergie, biodiversité, eau…). Enfin les axes stratégiques retenus tiennent pleinement compte des dernières évolutions du contexte économique et institutionnel. La mise en œuvre du Grenelle de l’environnement affermit par ailleurs la légitimité des soutiens octroyés en faveur des produits de qualité ou de l’agriculture biologique (30 % de la production agricole française sont assurés sous signe de qualité) ainsi que des incitations aux pratiques agricoles préservant l’environnement (mesures agro-environnementales notamment). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -438,7 +423,6 @@ Le compromis final du bilan de santé de la PAC, finalisé sous présidence fran
 ### INDICATEUR 5.3 Taux de pénalité financière (refus d’apurement) au titre de la politique agricole commune (PAC)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -473,7 +457,6 @@ Le compromis final du bilan de santé de la PAC, finalisé sous présidence fran
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 25 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -506,7 +489,6 @@ Le compromis final du bilan de santé de la PAC, finalisé sous présidence fran
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -529,7 +511,6 @@ Le compromis final du bilan de santé de la PAC, finalisé sous présidence fran
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 27 -->
 
 ### DÉPENSES FISCALES2
 
@@ -679,20 +660,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 27 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 [^3]: 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 31 -->
 
 <!-- tableau id=p031-t137 pages=31 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (8)
@@ -743,7 +720,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -776,7 +752,6 @@ Action n°15 (16,51%)
 Action n°16 (3,15%)
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 154 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -799,7 +774,6 @@ Conformément à son orientation stratégique, le programme vise à intervenir e
 - de l’INAO, du GIP BIO, de l’ODARC et des Haras nationaux. La mise en œuvre de certaines de ces actions est assurée par les services déconcentrés du MAP, dont les moyens sont retracés dans le programme 215 « Conduite et pilotage des politiques de l’agriculture ». Dans le domaine des pêches maritimes, le programme développe une politique ambitieuse et cohérente avec les objectifs généraux de la politique commune de la pêche (PCP) qui vise à une exploitation durable des ressources halieutiques conciliant préservation de la biodiversité et rentabilité des entreprises de pêche, dans le respect des équilibres territoriaux. Il s’inscrit dans le contexte de l’adaptation de la filière pêche à la raréfaction de la ressource des pêcheries sensibles. L’action « Gestion durable des pêches et de l’aquaculture » permet, entre autres, de mettre en œuvre les actions prévues par le plan pour une pêche durable et responsable (PPDR) afin d’améliorer la connaissance scientifique, la sélectivité des techniques de pêche, la sécurité des navires et la compétitivité des entreprises.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -816,7 +790,6 @@ ACTION n° 15 : Moyens de mise en oeuvre des politiques publiques et gestion des
 ACTION n° 16 : Gestion durable des pêches et de l’aquaculture
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 154 35 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -861,7 +834,6 @@ Outre la valorisation et la promotion des produits à l'international, le volet 
 Le coût de certaines mesures prévues par les organisations communes de marchés (intervention, aides à la transformation, promotion, etc.) n’est que partiellement pris en charge par le financement communautaire, certains éléments restant à la charge du budget national (coûts de stockage, d’analyse, etc.). Des charges d’intervention complémentaires sont donc induites par la mise en œuvre des interventions communautaires, notamment dans le secteur de l’élevage.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### ACTION n° 12 Gestion des crises et des aléas de la production
 
@@ -876,7 +848,6 @@ Cette action vise à assurer la pérennité de l'agriculture et contribue, de ce
 Le renouvellement des exploitations passe également par un soutien à la modernisation des exploitations. A ce titre, deux mesures ont été mises en place : le plan de modernisation des bâtiments d'élevage (PMBE) et le plan végétal pour l'environnement (PVE). Le PMBE a été mis en place en 2005 pour répondre aux besoins de modernisation et de mise aux normes des exploitations d'élevage. Il s'applique à tout le territoire et concerne, pour la partie financée par les crédits de l'Etat, les productions bovines, ovines et caprines. Le plan est cofinancé par l'Union européenne et complété par des financements des collectivités territoriales. Pour les filières végétales, un PVE a été mis en place en 2006 pour aider aux investissements à vocation environnementale dans les secteurs des grandes cultures et des cultures spécialisées. Il est également cofinancé par l'Union européenne, les collectivités territoriales ainsi que les agences de l'eau, en raison de son impact positif sur la qualité de l'eau.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 154 37 -->
 
 Parallèlement aux actions en faveur de l'installation à la modernisation, des dispositifs d’aide à la cessation d’activité ont été mis en place au profit des exploitants en difficulté. Ces aides revêtent plusieurs formes. Supprimée en 2009 en cohérence avec la politique du Gouvernement en faveur de l’emploi des seniors, la préretraite en faveur des agriculteurs en difficulté reste maintenue dans les départements d'outre mer. Dans ces départements, la préretraite est inscrite dans les plans de développement ruraux régionaux (PDRR) et dans le plan chlordécone. Des aides à la réinsertion professionnelle sont versées aux agriculteurs justifiant de 5 ans d'activité agricole et dont l'exploitation est reconnue en difficulté et sans perspective de redressement par la Commission départementale d'orientation en agriculture (CDOA). La mesure comporte une prime forfaitaire et, éventuellement, une aide à la formation pour ceux qui ne peuvent bénéficier d'une formation rémunérée au niveau régional. Fermée en 1990, l'indemnité viagère de départ (IVD) a également été un volet essentiel de la politique de restructuration agricole des 40 dernières années ; ce dispositif donne toujours lieu à des paiements pour les dossiers approuvés avant 1990. ACTION n° 14 Gestion équilibrée et durable des territoires
 
@@ -891,7 +862,6 @@ Ces interventions prennent la forme d’une contribution financière du MAAP au 
 - des réseaux régionaux, copilotés par le préfet de région et le président du conseil régional, qui pilotent les actions en région et regroupent les organismes régionaux ou infra-régionaux. Ce réseau vise à décloisonner les relations entre acteurs du monde rural, à faciliter la conception de projets intégrés et à améliorer la qualité des projets et leur valorisation. Les actions financées sont les suivantes : l’inventaire et l’analyse des bonnes pratiques identifiées en milieu rural, l’organisation d’échanges d’expériences et de savoir faire via le financement de différents outils d’animation, la mise en œuvre de programmes de formation et le développement d’actions de coopération entre les groupes d’action locale (GAL) dans le cadre de la démarche Leader.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### Gestion durable de l’eau et des sols
 
@@ -910,7 +880,6 @@ Le cheval est une composante importante du développement des territoires ruraux
 Cette action a également pour objectif d'assurer une occupation équilibrée du territoire, un entretien de l'espace et des paysages et une amélioration des pratiques agricoles respectueuses de l'environnement, en priorité dans les zones à enjeu (Natura 2000), par la mise en œuvre des mesures suivantes.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 154 39 -->
 
 Les mesures agroenvironnementales (MAE) donnent lieu à un contrat passé entre un exploitant agricole, l'État et le cas échéant, des collectivités territoriales pour une durée de cinq ans. Elles rémunèrent les surcoûts et les manques à gagner liés à la mise en place de pratiques plus respectueuses de l'environnement. Le dispositif agroenvironnemental français s’articule autours de deux types de mesures. 1. Des mesures généralistes qui ont vocation à être réparties sur l’ensemble du territoire : c’est le cas en particulier de la Prime Herbagère Agro Environnementale (PHAE), dont l’objectif est d’assurer le maintien de l’ouverture des espaces à gestion extensive et de favoriser l’extensification des exploitations d’élevage ainsi que la biodiversité ordinaire des milieux. Par ailleurs, en 2010, dans le cadre de la mise en œuvre du bilan de santé de la PAC, un nouveau dispositif rotationnelle sera déployé avec un cahier des charges renouvelé ; 2. Des mesures mises en œuvre au niveau régional, comme les mesures de soutien à la conversion à l’agriculture biologique ou des mesures territorialisées, ciblées en particulier sur des zones à enjeux prioritaires au regard de la gestion de l’eau  ou de la biodiversité (sites Natura 2000). Le maintien d'une activité agricole dans les zones à handicaps naturels ou défavorisées s'appuie sur l'indemnité compensatoire de handicap naturel (ICHN). Cette indemnité est versée dans les zones de montagne et les autres zones défavorisées, afin de compenser les surcoûts liés aux handicaps. D’autres mesures à caractère environnemental permettent de répondre à des problématiques spécifiques. Il s’agit des mesures de prévention contre les grands prédateurs (ours, loup), de l’aide à l’animation biologique et enfin des opérations groupées d’aménagement du territoire (OGAF) mises en œuvre dans les collectivités d’outre mer. ACTION n° 15 Moyens de mise en oeuvre des politiques publiques et gestion des interventions
 
@@ -937,7 +906,6 @@ Cette action regroupe les moyens de fonctionnement de l'ensemble des opérateurs
 Cette action s’inscrit dans le cadre des objectifs généraux de la politique commune de la pêche (PCP) visant à favoriser une exploitation durable des ressources aquatiques. Elle a pour objet l’accompagnement du secteur de la pêche et de l’aquaculture face aux défis environnementaux, sociaux et économiques auxquels il est confronté, afin de garantir à ce secteur un développement durable et de contribuer ainsi à une politique harmonieuse d’aménagement du territoire. La réalisation de cette action passe en particulier par la définition et la mise en œuvre de mesures d’organisation de la production, en concertation étroite avec les professionnels, dans le cadre des règlements communautaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Cette action vise également à favoriser l’adaptation de la flotte à la ressource disponible ainsi que la modernisation des navires au regard, notamment, des enjeux énergétiques et de sécurité. Elle est également assurée par diverses interventions conduites notamment par FranceAgriMer, dont la mission est de contribuer à une meilleure organisation économique des marchés et à une meilleure valorisation des productions. Les actions de cet établissement visent en particulier à renforcer le rôle des organisations de producteurs et à appuyer leurs interventions dans la régulation du marché, à promouvoir les produits et à favoriser les investissements améliorant leur qualité, enfin à appuyer la modernisation des équipements à terre. Elle regroupe en outre les dispositifs mis en œuvre afin de soutenir le développement du secteur de l’aquaculture, en favorisant notamment la modernisation des entreprises, la restructuration des bassins conchylicoles et les investissements de renouvellement. La plupart des mesures de cette action sont cofinancées par le budget européen, principalement dans le cadre du Fonds européen pour la pêche (FEP). L’Organisation commune de marché (OCM) pour la pêche (financement des retraits, du stockage, des aides compensatrices allouées à certains produits…) est financée, pour sa part, par le FEAGA. Parmi l’ensemble des missions dont elle a la charge pour le secteur de la pêche et de l’aquaculture, la Direction des pêches maritimes et de l’aquaculture (DPMA) du MAAP est en charge de la définition de la politique de contrôle des pêches. Elle la met en œuvre avec des moyens relevant d’autres départements ministériels, principalement le ministère chargé des transports et de la mer (Direction des affaires maritimes), mais aussi le ministère du budget, des comptes publics, de la fonction publique et de la réforme de l’État (Direction générale des douanes et droits indirects) et le ministère de la défense (Gendarmerie et Marine nationale). Une partie des crédits nationaux alloués au secteur est contractualisée dans le cadre des Contrats de projets État-régions (CPER) et fait donc l’objet de financements complémentaires de la part des collectivités territoriales. Financements européens pour la gestion durable de la pêche
 
@@ -959,7 +927,6 @@ Cette action vise également à favoriser l’adaptation de la flotte à la ress
 Unité : millions d’euros Les chiffres indiqués pour 2009 et 2010 sont les montants prévisionnels transmis à la Commission européenne Sources : MAAP – SAFSL - Les concours publics aux pêches maritimes et aux cultures marines ; MAAP – DPMA pour les prévisions. (*) Mareyage, IAA et développement de la consommation des produits de la mer
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -990,7 +957,6 @@ Précisions méthodologiques
 Sources des données : Les données sont issues, d’une part, des statistiques produites par le SSP (S.A.U.), d’autre part, des statistiques élaborées par l’Agence bio sur la base des notifications de surfaces transmises par les agriculteurs en application de la réglementation communautaire. NB : compte tenu du calendrier de disponibilité des données statistiques, la valeur de la SAU retenue au dénominateur est celle de l’année N-1. La valeur de la surface cultivée en agriculture biologique est, quant à elle, une estimation provisoire pour l’année N.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### OBJECTIF n° 2 : Renforcer l’organisation économique et assurer la compétitivité des filières agricoles et agroalimentaires sur les marchés national et international
 
@@ -1027,7 +993,6 @@ Précisions méthodologiques
 Sources des données : DGPAAT Explications sur la construction de l’indicateur : Cet indicateur est alimenté sur la base du recensement des démarches de regroupement d’organisations de producteurs (fusions, unions,…) faisant l’objet d’une demande de reconnaissance officielle. Son évolution reflète ainsi directement la réponse des acteurs concernés à la politique conduite en faveur de l’organisation économique. Afin d’assurer la reproductibilité de la mesure et d’éviter les biais éventuels liés à des dépôts de demandes non finalisées, sont comptabilisées les demandes ayant abouti à une reconnaissance officielle au cours de l’année. La présentation sous forme de ratio a pour objectif de relativiser l’importance du nombre de ces démarches au regard du nombre d’organisations de producteurs (OP). Toutefois, compte tenu du biais lié à l’évolution du dénominateur du fait même de ces regroupements, sa valeur ne sera pas actualisée et est fixée, par convention, au nombre d’OP reconnues, tous secteurs confondus, au 01/01/2003 (soit 1 031 OP). Le nombre de producteurs concernés permet d’apprécier l’ampleur de ces démarches.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 43 -->
 
 ### INDICATEUR 2.2 : Taux de pénétration de l’assurance récolte
 
@@ -1065,7 +1030,6 @@ Précisions méthodologiques
 Les mesures agro-environnementales (MAE) sont destinées à rémunérer les exploitants agricoles pour des surcoûts ou manques à gagner liés à la mise en place des pratiques plus respectueuses de l'environnement. Elles contribuent à la préservation des zones NATURA 2000 en incitant les exploitants à adopter des pratiques respectueuses du milieu naturel. L'indicateur permet de mesurer le ciblage des crédits MAE sur les zones prioritaires NATURA 2000, conformément aux recommandations communautaires pour la mise en œuvre du FEADER. Sources des données : ASP, FranceAgriMer, MEEDDM
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 3.2 : Contrôles menés dans le cadre de la politique commune des pêches
 
@@ -1112,7 +1076,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 45 -->
 
 Précisions méthodologiques
 
@@ -1150,7 +1113,6 @@ Le calcul de cet indicateur prend en compte les aides suivantes : DJA, stages, P
 La majeure partie des soutiens publics apportés à l’agriculture en France l’est dans le cadre des dispositifs et financements communautaires prévus par la politique agricole commune. La mise en œuvre de ces dispositifs mobilise des moyens importants au sein du ministère de l’alimentation, de l’agriculture et de la pêche au travers de son administration centrale (DGPAAT en particulier), de ses services déconcentrés ainsi que des établissements publics sous tutelle agréés comme organismes payeurs (ASP, FranceAgriMer et ODEADOM) L’enjeu lié à la mise en œuvre de ces financements est triple : assurer les paiements dans des conditions optimales de délai, de conformité avec la réglementation communautaire (risque de pénalités financières) et de coût, ce dernier intégrant tant les coûts de gestion proprement dits que le coût des pénalités financières. L’atteinte de cet objectif repose notamment sur la réingénierie et la simplification des procédures de gestion et la réorganisation du dispositif de contrôles sur place.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 5.1 : Coût de gestion des aides PAC
 
@@ -1193,14 +1155,12 @@ Source des données : DGPAAT Explications sur la construction de l’indicateur 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 47 -->
 
 Précisions méthodologiques
 
 Source des données : DGPAAT Explications sur la construction de l’indicateur : Cet indicateur rend compte de l’importance relative des pénalités financières (refus d’apurement reposant sur l’appréciation par les services de la Commission du respect des critères de gestion et de contrôle imposés par la réglementation communautaire) par rapport au montant des aides versées au cours de l’exercice sur la gestion duquel portent ces pénalités. Il est mis à jour annuellement en cumulant, par campagne communautaire, le montant des refus d’apurement notifiés jusqu’au 1er octobre de l’année en cours. L’exercice budgétaire communautaire (ou « campagne ») N couvre la période du 16 octobre N au 15 octobre N + 1. Cet indicateur n’est disponible qu’avec 4 à 8 ans de retard. Les données chiffrées présentées ici correspondent en conséquence à la réalisation N-4 (la colonne 2008 correspond ainsi aux pénalités relatives à la campagne 2004) et restent susceptibles d’évoluer. En effet, au-delà des délais liés à la programmation et à la réalisation des contrôles eux-mêmes, la réglementation n’impose pas à la Commission de délais pour le traitement des rapports et la notification de ses conclusions définitives à l’issue de la procédure contradictoire. Celles-ci sont donc souvent notifiées avec plusieurs années de décalage par rapport à l’exercice contrôlé. A titre d’illustration les corrections notifiées en 2008 portent sur des dépenses relatives aux exercices 2004, 2005, 2006 et 2007. Ce ratio doit être considéré comme un indicateur indirect de la qualité de la gestion des aides communautaires au cours de l’année N. En effet, d’une part, certaines corrections peuvent être liées au jugement porté par la Commission sur l’organisation même du système de gestion, reposant elle-même sur des choix bien antérieurs à l’exercice au cours duquel les dépenses ont été contrôlées. Ainsi, les corrections ne portent généralement que sur les deux années précédant la mission de contrôle, ce qui ne signifie pas, bien entendu, que les défaillances relevées par la Commission n’existaient pas bien avant ces deux années. Cela ne signifie pas non plus que les remarques de la Commission auront pu être automatiquement intégrées pour les années suivantes. D’autre part, le montant des corrections notifiées au titre d’une année donnée est fortement dépendant de l’intensité et de l’objet des contrôles réalisés au titre de cet exercice. Le contexte actuel est au durcissement des contrôles de la Commission.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1237,12 +1197,10 @@ Source des données : DGPAAT Explications sur la construction de l’indicateur 
 En 2010, il est prévu d’affecter 33 M€  en autorisations d’engagements pour l’action 11 (compétitivité des filières, plan serres), 70 M€ pour l’action 13 (PMBE, PVE, modernisation Corse-DOM, préretraites dans les DOM, FICIA, stages à l’installation), 7 M€ pour l’action 14 (hydraulique, cheval, mesures agroenvironnementales) au titre des contrats de projets Etat-région et 0,8 M€ pour l’action 16 (interventions économiques liées à la pêche). En application des décisions prises dans le cadre de la révision générale des politiques publiques, les autorisations d’engagement au titre de l’hydraulique (action 14) soit 7,5 M€ par an et de la préretraite hors DOM (action 13) soit 14 M€ par an ont été annulées, y compris les opérations inscrites dans le cadre des CPER.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 49 -->
 
 Il convient de préciser que le montant indiqué sur l’action 13 pour la prévision d’AE engagées au 31/12/2009 correspond en réalité au total des engagements prévus à cette date au titre des actions 13, 14 et 16. Les montants en CP n’ont pu être renseignés du fait de la difficulté à identifier les deux générations de CPER 2000-2006 et 2007-2013. Un travail est en cours pour améliorer ce suivi.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p050-t173 pages=50 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1285,7 +1243,6 @@ INAO, Agence Bio) 260M€;
 - la dotation aux jeunes agriculteurs 55 M€ ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 51 -->
 
 - l’indemnité viagère de départ 53,3 M€;
 
@@ -1320,7 +1277,6 @@ PHAE et des mesures agro-environnementales Natura 2000 par le FEADER, ce taux es
 - du taux de chute constaté sur certains dispositifs : plusieurs dispositifs pluriannuels payés par les opérateurs, et en particulier les prêts bonifiés, enregistrent un taux de chute significatif (de 5 à 15 % selon les dispositifs). La constatation de ces taux de chute devra donner lieu à des désengagements dans les systèmes d’information comptable.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1363,7 +1319,6 @@ Ces dépenses correspondent à l’organisation de manifestations à caractère 
 Compte tenu de l’ouverture des marchés français et européen, la santé des filières agricoles et agroalimentaires dépend pour une large part des exportations. Celles-ci représentent 30% en valeur de la production agroalimentaire nationale. L’agriculture et l’agroalimentaire génèrent par ailleurs 10% de l’emploi en France. Afin d’améliorer l’efficacité de l’utilisation des crédits destinés à la promotion, le ministère a mis en place un cadre stratégique qui définit les orientations et les priorités de l’État en termes de pays cible, de filières et d’actions régaliennes à engager, à travers le Plan sectoriel export agroalimentaire (PSEAA).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 53 -->
 
 Ces crédits financent les conventions passées avec des organismes nationaux suivants qui ont pour objet la réalisation d’actions de promotion collectives, d’appui à l’exportation, d’influence et de solidarité afin de permettre aux entreprises françaises de faire face à une compétition mondiale toujours plus vive :
 
@@ -1388,7 +1343,6 @@ Le dispositif génétique français a été remodelé par la loi d'orientation a
 - désengagement progressif de manière à laisser le temps à l’interprofession « France génétique élevage » de dégager des ressources nouvelles, - maintien de la diversité du patrimoine zoogénétique français et de l’élevage dans les régions défavorisées, notamment par le biais de la reconduction du service universel de l’insémination artificielle pour la période 2010-2014, - maintien de la cohésion collective du dispositif génétique français et garantie de la fiabilité des informations mises à la disposition des éleveurs. La réforme de l’intervention de l’État doit être poursuivie durant les deux prochaines années.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p054-t117 pages=54 -->
 | Objet de la dépense | Autorisations d’engagement | Crédits de paiement |
@@ -1417,7 +1371,6 @@ Ce fonds finance l’ensemble des actions en faveur des entreprises de transform
 - 1 000 000 € pour le lancement d’opérations spécifiques en faveur des entreprises de transformation de produits agricoles. Ce dispositif est payé par l’ASP pour la partie FISIAA. Aides aux filières de production des départements d’outre-mer : AE = 90 000 000 € CP = 90 000 000 € La filière canne à sucre est un des piliers de l’économie des DOM, en particulier pour la Réunion et la Guadeloupe où la canne occupe respectivement 26 000 ha soit 60% de la surface agricole utile (SAU) et 14 000 ha soit 33% de la SAU. Dans les trois DOM concernés, les quelques 5 500 exploitations agricoles dont l’orientation technico-économique est la canne emploient l’équivalent de 7 100 personnes à temps plein. Les sucreries de la Réunion emploient plus de 500 personnes, celles de la Guadeloupe 300 et celle de la Martinique plus de 100.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 55 -->
 
 Dans ce cadre, il a été décidé une aide du Programme d’Option Spécifiques à l'Éloignement et à l’Insularité (POSEI) pour la filière canne-sucre-rhum des DOM d’un montant total de 64,5 M€ en 2008, 71,3 M€ en 2009 et 74,9 M€ à partir de 2010. Ce soutien communautaire se décompose en 3 aides :
 
@@ -1450,7 +1403,6 @@ Dans ce cadre, il a été décidé une aide du Programme d’Option Spécifiques
 Les prêts spéciaux d’élevage et les prêts aux productions végétales spéciales ne font plus l’objet d’attribution depuis le 31 décembre 2005. Ces charges de bonification concernent des prêts destinés au financement d’investissements réservés à certaines filières (élevage, arboriculture et viticulture). La dotation en CP correspond aux charges de bonification à verser aux établissements de crédit au titre des prêts réalisés jusqu’en 2005. Ce dispositif est payé par l’ASP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS AE = 5 344 000€ CP = 5 344 000 €
 
@@ -1473,7 +1425,6 @@ Il s’agit de contributions volontaires de la France portant sur des thèmes ch
 - Organisation des Nations unies pour l’agriculture et l’alimentation (FAO), - Organisation mondiale du commerce (OMC), - Banque mondiale, - Office international des épizooties (OIE), - Organisation des Nations unies pour le développement industriel (ONUDI), - Commission séricicole internationale (CSI), - Association internationale d’essai de semences (ISTA), - Union internationale pour la protection des obtentions végétales (UPOV), - Organisation pour la coopération et le développement économique (OCDE), - Office international de la vigne et du vin, - Comité consultatif du Coton (ICAC), - Droit de paissance en Pays de Quint, - Groupe d’Étude du Caoutchouc (IRSG).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 57 -->
 
 <!-- tableau id=p057-t151 pages=57 -->
 - **Titre** : ACTION n° 12 : Gestion des crises et des aléas de la production
@@ -1515,7 +1466,6 @@ Ce dispositif a été remplacé en 2009 par un dispositif d’allègement des ch
 L’État appuie le développement de contrats d’assurances récolte innovants couvrant la plupart des risques climatiques auxquels sont confrontées les exploitations agricoles (gel, grêle, sécheresse, inondation ou excès d’eau), afin d’offrir de meilleurs niveaux de couverture aux agriculteurs et de leur proposer des produits plus adaptés à la situation particulière de leur exploitation. Le soutien au développement de l’assurance contribue à l’amélioration, au travers de procédures simples, de l’efficacité et de la rapidité des appuis financiers aux exploitations touchées par les aléas climatiques ou les calamités agricoles, ainsi qu’à l’objectif d’impliquer plus fortement les agriculteurs dans la gestion et la prévention des risques auxquels sont confrontées leurs exploitations. Les crédits 2010 seront versés aux assureurs au titre des contrats souscrits au titre des récoltes 2009 conformément au cahier des charges défini par le Ministère et les assureurs. Ces crédits tiennent compte d’une prise en charge à hauteur de 25 % (30% pour les jeunes agriculteurs) des primes d’assurance pour le secteur des grandes cultures et à hauteur de 40 % (45%  pour les jeunes agriculteurs) pour les autres secteurs. ACTION n° 13 : Appui au renouvellement et à la modernisation des exploitations agricoles
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p058-t202 pages=58 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -1558,7 +1508,6 @@ Ces crédits permettent le financement des dépenses liées aux engagements de l
 Ces crédits sont consacrés au financement des charges de bonification relatives aux prêts à moyen et long termes, bonifiés par l'État, et destinés au financement de l'installation des jeunes agriculteurs (MTS - JA) ou d'autres bénéficiaires (MTS - autres). Les taux réglementaires en zone défavorisée sont de 1%  pour les JA et 2% pour les autres ; en zone plaine, les taux sont de 2,5%  pour les JA et 3,5% pour les autres. Dans le cadre du PDRH 2007-2013, les charges de bonification des MTS - JA sont cofinancées à 50% par l'Union européenne via le FEADER jusqu'en 2015.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 59 -->
 
 ### Dotation aux jeunes agriculteurs (AE = 55 000 000 € ; CP = 54 825 582 €)
 
@@ -1577,7 +1526,6 @@ Ce dispositif regroupe quatre mesures :
 - Le Plan végétal pour l'environnement (PVE, 5 M€ d’AE), destiné à financer des agro-équipements à vocation environnementale pour le secteur végétal. Il vise à accompagner les exploitants dans l'adaptation de leur système d'exploitation aux nouvelles exigences environnementales, notamment en termes de reconquête de la qualité des eaux (lien avec la directive cadre eau, plan de réduction de la pollution contre les produits phytosanitaires). Il s'inscrit donc parfaitement dans le cadre du Grenelle de l'environnement. Il est également proposé à la contractualisation dans le cadre des CPER. Les crédits 2010 devraient permettre la modernisation de 2000 exploitations pour un coût moyen de 2 500€ pour l’État.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - Le Plan de performance énergétique (PPE, 38 M€ d’AE et 25,8 M€ de CP). Ce dispositif lancé en 2009 vise à encourager l'autonomie énergétique des exploitations agricoles et la production d'énergie renouvelable. Il permet de financer le diagnostic énergétique de l'exploitation et les investissements. Un effort particulier lui est consacré en 2010 afin de préparer la transition vers une agriculture soucieuse de minimiser ses émissions polluantes.
 
@@ -1611,7 +1559,6 @@ Les crédits permettent de financer la réalisation d’études (expertise techn
 Ces crédits sont consacrés au financement d’études dont l'objectif global vise à améliorer la prévention des risques professionnels des travailleurs ruraux, par des études prospectives et des mesures d'amélioration techniques, organisationnelles ou de communication. De plus, il convient de donner au public un accès aux normes réglementaires. Les mesures ainsi financées entrent dans le cadre des actions programmées dans le plan d'amélioration des conditions de travail en cours d'élaboration dans le cadre des Assises de l'agriculture. En fonction des modalités pratiques de mise en œuvre de cette participation (subventions autres que pour charge de service public notamment), une partie de ces crédits est exécutée en crédits d’intervention.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 61 -->
 
 ### Élections aux baux ruraux CP = 2 700 000 €
 
@@ -1652,7 +1599,6 @@ Le programme de maîtrise de la pollution d'origine agricole est une aide aux in
 Les indemnités compensatoires de handicaps naturels (ICHN) ont vocation à maintenir des exploitations agricoles durables dans les zones défavorisées (simples ou de montagne). Pour ce faire, il est nécessaire de compenser les désavantages économiques encourus du fait des handicaps. Au total, 75 départements sont concernés. Les ICHN sont attribuées aux hectares de superficies fourragères et à certaines cultures sèches de montagne exploitées par des agriculteurs des zones défavorisées (dans la limite de 50 ha). Le bénéficiaire doit respecter la conditionnalité des aides PAC. Des dispositions particulières s'appliquent pour les élevages ovins et caprins. En 2010 dans le cadre du bilan de santé de la PAC la revalorisation des 25 premiers hectares sera portée à 50% dans l’ensemble des zones défavorisées. La dotation nationale du dispositif passe ainsi de 235 M€ en 2009 à 248,1 M€. Cette mesure bénéficie d’un cofinancement FEADER de 55 % (jusqu'à 85% pour les DOM) et bénéficie à 100 000 exploitations en moyenne par an. Ce dispositif est payé par l’ASP ou, en Corse, par l’ODARC.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### Boisement des terres agricoles (BTA) : 1 450 000 € en CP
 
@@ -1669,7 +1615,6 @@ La PHAE vise à soutenir la gestion extensive des prairies ainsi que le maintien
 La mesure rotationnelle a pour objectif d'éviter la simplification des assolements dans les régions de grandes cultures et de favoriser les rotations, ce qui permet un moindre recours aux produits phytosanitaires et améliore les conditions d'expression de la biodiversité.  Dans un marché mondial particulièrement favorable aux céréales, elle n’a rencontré en 2007 qu’un succès modéré auprès des agriculteurs potentiellement concernés. En 2010, dans le cadre de la mise en œuvre du bilan de santé de la PAC, le dispositif sera relancé avec un cahier des charges renouvelé. La demande de
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 63 -->
 
 CP correspond aux paiements des contrats antérieurs à 2007 (2,5 M€) et aux nouveaux contrats 2010 (27 M€). La mesure est engagée sur 5 ans, d’où le montant des AE. La mesure est cofinancée à 55 % dans le cadre du PDRH. Les montants demandés pour 2010 correspondent donc à 60M€ de paiements pendant 5 ans soit 300 M€ de coût total Etat et FEADER. Ce dispositif est payé par l’ASP ou, en Corse, par l’ODARC.
 
@@ -1708,7 +1653,6 @@ Financement des investissements d’hydraulique agricole (modernisation des rés
 Les crédits permettent de financer la réalisation d’études (expertise technique) pour le compte du ministère de l’agriculture dans le domaine de la gestion quantitative de l’eau (irrigation, pollutions diffuses), de la connaissance des sols, de la préservation de la biodiversité en lien avec les activités agricoles ou encore des relations entre l’agriculture et le changement climatique (adaptation, réduction des émissions, etc.). Les résultats de ces études et leur large diffusion contribuent à concilier l’activité économique et la protection des milieux. Ils permettent d’orienter les choix décisionnels de niveau central ou dans les services déconcentrés. Ces dépenses correspondent à des conventions passées avec les organismes prestataires de service dans ce domaine (INRA, CEMAGREF, GIS sol). En fonction des modalités pratiques de mise en œuvre de cette participation (subventions autres que pour charge de service public notamment), une partie de ces crédits est exécutée en crédits de fonctionnement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### Formation et information des syndicats agricoles 5 708 000 € en AE = CP
 
@@ -1735,7 +1679,6 @@ Ces crédits financent la prise en charge des dossiers engagés dans le cadre du
 Une partie de ces crédits, à hauteur de 7,4 M€, finance les aides à la filière menées via les Haras Nationaux. Celles-ci permettent d’aider les éleveurs, les associations de races et de financer les concours et les manifestations qu’elles organisent ainsi que, de manière générale, tout ce qui a trait à l’amélioration génétique des équidés. Ces crédits permettent également, pour 1,622 M€, le financement d'opérations de vulgarisation autour des différentes fonctions du cheval et des activités socio-économiques qui lui sont associées. Ils permettent de soutenir l'action de structures nationales d'émanation professionnelle ou sur lesquelles le MAAP exerce une cotutelle (par exemple l'École nationale d'équitation ou la Fédération française d'équitation). Certaines actions ciblées dans des domaines spécifiques, tels que la lutte contre le dopage, l'insertion des personnes handicapées, la protection des équidés, ou encore le développement de disciplines comme le dressage ou les courses amateurs sont financées par ces crédits.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 65 -->
 
 ### Actions locales en faveur du cheval – CPER : 930 000 en AE = CP
 
@@ -1772,7 +1715,6 @@ Ces crédits ont pour objet de permettre au ministère de l’agriculture de com
 Cette dotation est destinée à assurer le financement des dépenses de personnel, de fonctionnement et d'investissement de l'établissement public des haras nationaux (EPHN). Cet établissement public a été créé en 1999 et il fait l'objet des articles R. 653-13 et suivants du Code rural. C'est une structure essentielle pour la filière du cheval car elle joue simultanément plusieurs rôles dévolus, dans d'autres filières agricoles, à des structures distinctes (instituts techniques…). En outre, les haras nationaux ont un rôle en matière d'identification des équidés et d'amélioration génétique, incluant le maintien de la biodiversité. Le Conseil de modernisation des politiques publiques du 11 juin 2008 a prescrit un rapprochement de cet établissement avec l'École nationale d'équitation (ENE), après que les HN aient recentré leurs activités sur leurs missions relevant du service public. Un rapport conjoint du ministère de l'agriculture et de la pêche (MAP- CGAAER) et du ministère de la santé, de la jeunesse, des sports et de la vie associative (IGJS), a été élaboré et remis aux ministres commanditaires en novembre 2008. Le montant de subvention pour charges de service public (SCSP) qu'il est prévu d'allouer en 2010 aux haras nationaux s'élève à 42,6 M€.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Il convient de rappeler que l'établissement dispose de ressources propres relativement importantes et mobilise des cofinancements des collectivités territoriales pour la mise en œuvre de partenariats sur les sites qu'il occupe.
 
@@ -1814,7 +1756,6 @@ La dotation est destinée à couvrir les dépenses de personnel et de fonctionne
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 67 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1847,7 +1788,6 @@ Ces moyens concourent, avec ceux des ministères chargés de l’équipement, de
 Seul un contrôle in situ sur les navires permet de vérifier la véracité des déclarations de capture de thons rouges selon les modalités fixées par l’Union européenne. Il est à noter que la pêcherie de thon rouge fait l’objet d’un suivi renforcé au niveau international et communautaire. Afin de se conformer aux obligations des instances internationales (CICTA) et de la Commission européenne, il est indispensable de mener ce programme. Un manquement à cette obligation entraînerait des risques contentieux. Le montant annuel du programme d’observateur « Thon rouge » correspond à une campagne d’une durée de 2 520 jours au coût journalier de 600 € (2 520 x 600 € =  1 512 000 €).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - L’installation de journaux de bord (ou log books) électroniques (12 455 447 € AE et 10 873 020 en CP) - Règlement 1966/2006 du Conseil du 21 décembre 2006 et du règlement 1566/2007 du 21 décembre 2007.
 
@@ -1892,7 +1832,6 @@ Ces crédits sont destinés à assurer :
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 69 -->
 
 ### TRANSFERTS AUX ENTREPRISES : AE = 28 287 248 € - CP = 60 223 675 €
 
@@ -1938,7 +1877,6 @@ Les CPER ne couvrent pas la totalité des contreparties du fonds européen pour 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Le montant inscrit pour 2010 en AE représente 60,12 % de l’enveloppe annuelle des crédits affectés aux mesures cofinancées par le FEP hors CPER. L’utilisation des reports énoncée ci-dessus doit permettre de mettre en place la totalité de la part annuelle de l’État (5,24 M€) nécessaire à la mise en place des contreparties communautaires et de solder les engagements antérieurs à 2010.
 
@@ -1977,14 +1915,12 @@ Autres dépenses d’assistance et d’appui technique : 1 479 000 € AE =CP Ce
 La gestion du FEP (500 000 €) Elle a été confiée à l’Agence de Services et de Paiement (ASP) pour l’ensemble de la période 2007-2013. Cette prestation comprend le paiement des dossiers, la certification des dépenses et les appels de fonds auprès de la Commission  Européenne. Les crédits sont versés sur la base de la convention cadre de gestion du FEP liant l’établissement et le ministère de l’alimentation, de l’agriculture et de la pêche.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 71 -->
 
 Les Conseils Consultatifs régionaux (CCR) (199 000 €) Six CCR concernent les pêches françaises (mer du Nord, stocks pélagiques, eaux occidentales septentrionales, eaux occidentales australes, pêche lointaine et Méditerranée). Ces conseils consultatifs ont pour vocation de renforcer les échanges entre professionnels, administrations et scientifiques. Le montant proposé représente le soutien au fonctionnement des CCR (50 000 €/ an) et 149 000 € pour permettre à la France l’organisation de réunions plénières.
 
 Les organisations internationales (780 000 €) Depuis 2008, la DPMA prend en charge la contribution française aux diverses organisations internationales de pêche (OPANO, CTOI, CIEM, CICTA, CGPM, ....).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -2019,7 +1955,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Les chiffres apparaissant dans la colonne Budget prévisionnel 2009 correspondent aux chiffres inscrits dans le PAP 2009 et ne tiennent pas compte de nombreux ajustements techniques réalisés postérieurement à la rédaction du PAP 2009. Les corrections apportées pour 2009 conduisent à un total de 5.088 ETP rémunérés par les opérateurs, dont 4.829 ETP sous plafond, 219 ETP hors plafond et 40 ETP au titre des contrats aidés (cf. infra).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 73 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -2043,7 +1978,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. Les emplois apparaissant dans la colonne Prévision 2009 correspondent aux chiffres du PAP 2009. Toutefois de nombreux ajustements techniques ont été réalisés postérieurement à la rédaction du PAP 2009 si bien que les plafonds 2009 de l’EPHN, de l’ASP et de FranceAgriMer ont évolué sensiblement par rapport aux prévisions du PAP 2009. Des précisions sont apportées dans les commentaires relatifs à chaque opérateur.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2062,7 +1996,6 @@ Les Haras nationaux ont été créés par le décret n°99-556 du 2 juillet 1999
 - définir et mettre en œuvre toutes actions de formation en rapport avec ses missions. Les Haras nationaux jouent à la fois le rôle d’intervenant direct de terrain (étalonnage, aides à l’élevage) et d’expert de proximité, au profit aussi bien des services de l’État que de la filière. Le contrat d'objectifs, signé par l'État (ministères chargés de l'agriculture et du budget) et l'établissement public pour la période 2004 à 2008, est arrivé à son terme. Durant cette période, une mutation de l'établissement a été conduite, lui donnant un mode opératoire nouveau en appui à la filière et aux professionnels. Le 3ème Conseil de modernisation des politiques publiques (CMPP) du 11 juin 2008 a décidé que la politique du cheval, son financement et ses conditions de mise en œuvre devaient être mieux définis et qu'à cette fin, devront être engagés un recentrage des Haras Nationaux sur ses seules missions de service public, au travers d’un plan progressif sur cinq ans, et son évolution vers un office du cheval permettant de mieux structurer la filière. Le CMPP a également décidé qu'un rapprochement des Haras nationaux avec l’École nationale d’équitation (ENE) devait être envisagé. Dans ce cadre, une mission a été confiée en août 2008 au Conseil général de l'agriculture, de l'alimentation et des espaces ruraux (CGAAER) et à l'Inspection générale de la jeunesse et des sports, par les ministres chargés de l'agriculture, des sports et du budget. Un Comité de préfiguration a été mis en place qui, à l'issue de ses travaux qui ont duré de janvier à juin 2009, a transmis plusieurs propositions aux ministres commanditaires. Un nouveau contrat pluriannuel d'objectifs est en cours d'élaboration, en parallèle de la modification des textes réglementaires. Il prendra notamment en compte le recentrage du nouvel établissement sur les missions de service public. La création du nouvel établissement, issu du rapprochement entre "Les Haras nationaux" et l'ENE, est prévue au 1er janvier 2010. L'établissement public "Les Haras nationaux" participe à la mise en œuvre des actions 14 "Gestion équilibrée et durable des territoires" et 15 "Moyens de mise en œuvre des politiques publiques et gestion des interventions" du programme 154.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 75 -->
 
 <!-- tableau id=p075-t144 pages=75 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2112,7 +2045,6 @@ Les Haras nationaux ont été créés par le décret n°99-556 du 2 juillet 1999
 Les données 2009 sont celles issues de la décision modificative n°1 du 9 juillet 2009. Les dépenses prévisionnelles 2009 (87,3 M€) augmentent de 3,3 M€ par rapport à la réalisation 2008, soit + 4 % malgré la réduction des effectifs (- 42 ETP en 2009).  Les charges de personnel, en augmentation de 3,5 %, sont largement impactées par la hausse du taux de cotisations au CAS Pensions. Hormis cette augmentation, les charges de personnel sont quasiment stables ; la baisse des effectifs compensant les augmentations liées au point d'indice, au GVT et aux mesures catégorielles. L'augmentation des autres charges de fonctionnement de 1,3 M€, soit + 4,2 %, résulte notamment des dépenses de formation et d'accompagnement des personnels engagées dans le cadre de la mise en œuvre de la réforme de l'établissement. Les recettes se caractérisent par une augmentation plus élevée des ressources de l'État (+ 4,6 %) que celle des autres ressources (+ 2,3 %) de l'établissement. Parmi les autres ressources, les ventes de produits fabriqués, de prestations de services et de marchandises, en diminution de 1,6 M€ (soit – 6,9 %), marquent une inflexion significative due, notamment, à la diminution des recettes d'étalonnage. Le compte de résultat 2009 prévisionnel de l'établissement est en équilibre.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 ### Tableau de financement
 
@@ -2143,7 +2075,6 @@ Les dépenses d'investissement 2009 s'élèvent à 16,4 M€, dont 8,9 M€ corr
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Les emplois 2009 correspondent au chiffre présenté dans le PAP 2009 mais ce plafond a fait l’objet d’une correction technique concernant les auxiliaires de monte postérieurement à la rédaction du PAP 2009. Le plafond au 31/12/2009 a ainsi été fixé à 941 ETP. Les effectifs en ETP au 31 décembre n'incluent pas les auxiliaires de monte (35 ETPT en 2008), qui ne sont pas présents au mois de décembre, du fait de la saisonnalité de leur activité concentrée sur la période estivale. Les 6 emplois non rémunérés directement par l'opérateur en 2009 sont des agents du GIAT (Groupement industriel des armements terrestres) mis à disposition des Haras Nationaux dans le cadre d'un plan social, sur son site de Tulle. Ces agents continuent à être rémunérés par le GIAT, que les HN remboursent partiellement sur la base d'un SMIC par agent MAD.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 77 -->
 
 ### INAO - INSTITUT NATIONAL DE L’ORIGINE ET DE LA QUALITÉ
 
@@ -2171,7 +2102,6 @@ L’Institut national de l’origine et de la qualité (INAO) a été créé le 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 La subvention pour charges de service public qu’il est prévu d’allouer à l’INAO en 2010, intègre :
 
@@ -2212,7 +2142,6 @@ La subvention pour charges de service public qu’il est prévu d’allouer à l
 Le budget de l'INAO en 2009 est de l'ordre de 20,5 millions €. Les recettes sont essentiellement constituées d'une dotation du ministère de l’Alimentation, de l’agriculture et de la pêche, reconduite en 2009 à hauteur de 15 M€ et de ressources propres (divers droits, remboursements de dépenses pour le traitement des manquements aux cahiers des charges, frais de dossiers plantations, redevances pour délivrance d’attestations…). Le rapport entre le financement de l’Etat et les financements professionnels reste inchangé par rapport à 2008 : ¾ / ¼. Les recettes provenant des droits INAO sont estimées pour 2009 à 3,794 M€, en diminution de 3,6 % par rapport à l’exécution 2008 (3,936 M€). Cette diminution est à rapprocher de celle du volume de la récolte de vins pour la campagne 2008 / 2009. Les dépenses de personnel sont estimées à 14,9 M€ et sont intégralement couvertes par la dotation du ministère de l'Alimentation, de l'agriculture et de la pêche. S’agissant des dépenses de fonctionnement, le budget 2009 intègre un objectif de diminution de 4 % par rapport aux prévisions 2008, diminution portée à 5,2 % par rapport à l’exécution 2008. Les investissements visent à poursuivre la modernisation de l’Institut conformément aux actions prévues dans le contrat d’objectifs : achèvement du déploiement du système d’information géographique, mise en place du système de conférence électronique…
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 79 -->
 
 Le niveau du fonds de roulement est stable à 1,6 M€.
 
@@ -2243,7 +2172,6 @@ Le niveau du fonds de roulement est stable à 1,6 M€.
 Le 12 décembre 2007, le Conseil de modernisation des politiques publiques (CMPP) a décidé de poursuivre et d'accélérer la réforme de certains établissements publics en charge de la mise en œuvre de politiques publiques, notamment agricoles, au niveau national et communautaire. Ainsi, il a notamment été décidé de créer un organisme unique de paiement pour le secteur agricole : l'agence de services et de paiement (ASP), issue de la fusion du centre national pour l'aménagement des structures des exploitations agricoles (CNASEA) et de l'agence unique de paiement (AUP). La loi n° 2009-179 du 17 février 2009 pour l'accélération des programmes de construction et d'investissement publics et privés, l'ordonnance n° 2009-325 du 25 mars 2009 et le décret n° 2009-340 du 27 mars 2009, sont les textes fondateurs de l'ASP qui a été effectivement mise en place à compter du 1er avril 2009. L'ASP est un établissement public interministériel à caractère administratif, placé sous la tutelle des ministères chargés de l'agriculture et de l'emploi. Son régime financier et comptable est basé sur celui des établissements publics à caractère industriel et commercial (EPIC). L’agence contribue à la mise en œuvre de politiques publiques ou de services d’intérêt collectif, dans des secteurs très variés tels que l’agriculture, l’aquaculture, la forêt, la pêche, l’emploi, l’éducation et la formation professionnelle, l’insertion, l’intégration, la solidarité et l’action sociale, l’aménagement du territoire, le développement local et rural, la protection de l’environnement et la promotion du développement durable, l’aménagement foncier outre mer. Les missions assurées par l’agence pour le compte de ses donneurs d’ordre (État, Union européenne, collectivités territoriales et autres organismes publics) sont la gestion administrative et financière d’aides publiques (instruction, paiement, contrôle), l’ingénierie administrative et l’assistance technique à la mise en œuvre de politiques publiques, notamment par le développement d’outils informatiques ainsi que par la formation et l’assistance aux acteurs concernés, l'évaluation et le suivi de politiques publiques, notamment par l’analyse et la valorisation des données.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 Un contrat pluriannuel d'objectifs et de moyens entre l'État et l’ASP sera prochainement élaboré. L'objectif est de mettre en œuvre les dispositions de ce contrat dès 2010. L'ASP est administrée par un conseil d'administration constitué majoritairement de représentants de l'État et dirigée par un Président directeur général. Les ressources de l'agence sont principalement constituées par les versements effectués par l'État et l’Union européenne. Elles peuvent être complétées par la rémunération des prestations effectuées pour le compte d'autres personnes publiques ou gestionnaires de services publics. Les personnels employées dans les établissements publics exerçant les compétences transférées à l'ASP sont transférées à cet établissement et placés sous l'autorité de son PDG. Les agents recrutés en contrat à durée déterminée restent soumis à leur contrat jusqu'à son terme. Les agents bénéficiaires d'un engagement contractuel à durée indéterminée pourront opter soit pour l'intégration dans un corps de fonctionnaires du ministère de l'Alimentation, de l'agriculture et de la pêche, soit pour le bénéfice de dispositions réglementaires communes définies par décret, qui viendront se substituer aux statuts de droit public existants. Par ailleurs, l'article 6 du décret du 27 mars 2009 suscité prévoit, afin de faciliter la mobilité, que les agents qui n'optent pas pour l'intégration dans un corps de fonctionnaires et qui sont recrutés par un engagement à durée indéterminée, pourront être affectés (en position normale d'activité) sur des emplois permanents des administrations et des établissements publics de l'État, tout en conservant le bénéfice des dispositions qui leur sont applicables dans leur établissement d'origine. Les agents appartenant à des corps propres de fonctionnaires des anciens offices d'intervention agricoles, seront quant à eux intégrés dans les corps homologues du MAAP. En 2009, l'ASP participe à la mise en œuvre de 14 missions de l'État réparties sur 25 programmes différents. S'agissant de la mission "Agriculture, pêche, alimentation, forêt et affaires rurales", l'ASP participe à la mise en œuvre des programmes 149 "Forêt" et 154 "Économie et développement durable de l'agriculture, de la pêche et des territoires".
 
@@ -2317,7 +2245,6 @@ Un contrat pluriannuel d'objectifs et de moyens entre l'État et l’ASP sera pr
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 ### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -2362,7 +2289,6 @@ Compte tenu de la création en cours d'année (au 1er avril 2009) de l'Agence de
 - Pondération au taux de 9/12ème pour les dispositifs nationaux payés sur l'ensemble de l'année ainsi qu'aux crédits FEP (géré sur l'année civile) ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 83 -->
 
 - Pondération au taux de 6,5/12ème pour les crédits communautaires (FEADER, FEAGA et FEOGA) dont l'exercice comptable est géré du 16/10 de l'année n au 15/10 de l'année (n+1) ;
 
@@ -2377,7 +2303,6 @@ Compte tenu de la création en cours d'année (au 1er avril 2009) de l'Agence de
 4- Prendre en compte les conséquences de l'assujettissement partiel de l'ASP à la TVA depuis le 1er avril 2009. Certaines activités de l'ASP relèvent de la sphère concurrentielle et doivent, à ce titre, être soumises à la TVA. S'agissant des recettes, les encaissements réalisés par l'ASP comportent désormais de la TVA pour ce type d'activités, qui doit être reversée au Trésor. L'impact budgétaire de cette modification d'assujettissement à la TVA se traduit par une baisse des recettes de 2,944  M€ et une diminution des dépenses de 0,836 M€, soit un impact net négatif sur le résultat de 2,108 M€. Il convient également de noter que la subvention pour charges de service public versée par le MAAP à l'Agence (93,2 M€) a été revue à la hausse (+ 1 M€) dans la DM n° 1 pour assurer le financement des 13 ETP supplémentaires accordés pour les contrôles administratifs – Visites sur place Prêts bonifiés. Au total, après la DM n° 1, l'EPRD 2009 de l'ASP ressort en déficit de 7,444 M€, à comparer à un déficit de 3,454 M€ pour l'EPRD approuvé au 1er avril 2009. Dans le budget de référence 2009, la capacité d'autofinancement 2009 de l'Agence (1,8 M€) ne permet pas de couvrir les opérations en capital prévues au titre de l'exercice. Le complément de financement se fait donc par un prélèvement sur le fonds de roulement de l'établissement (21 M€). S'agissant de l'EPRD de l'ASP sur 9 mois, le déficit de 3,454 M€ conduit à une capacité d'autofinancement de 1,370 M€ et à un prélèvement sur le fonds de roulement de 15,756 M€.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 La DM n° 1 de juin 2009 a également permis d'apporter des modifications significatives à l'EPRD approuvé le 1er avril 2009. Ces modifications concernent notamment :
 
@@ -2419,7 +2344,6 @@ La DM n° 1 de juin 2009 a également permis d'apporter des modifications signif
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 85 -->
 
 <!-- tableau id=p085-t352 pages=85 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2437,7 +2361,6 @@ La DM n° 1 de juin 2009 a également permis d'apporter des modifications signif
 (1) La réalisation 2008 reprend la présentation du RAP 2008. S'agissant de la réalisation 2008, la distinction présentée entre emplois sous plafond et emplois hors plafond n'a qu'une valeur indicative, cette distinction n'étant officiellement intervenue qu'à compter de 2009. Les emplois figurant dans la colonne 2009 correspondent au chiffre figurant dans le PAP 2009. De nombreux ajustements techniques (distinction entre les emplois sous plafond et hors plafond -qui n’avait pu être réalisée au moment de la préparation des PAP 2009-, mesures de transfert, répartition du schéma de réduction des effectifs entre l’ASP et FranceAgriMer) sont toutefois intervenus postérieurement à la rédaction des PAP 2009. Compte tenu de ces ajustements techniques, les emplois 2009 rémunérés par l’opérateur figurant dans le budget de référence 2009 qui a servi de base pour l'élaboration de l'EPRD 2009 de l'Agence de services et de paiement sur 9 mois (cf. supra), approuvé par l'arrêté interministériel du 1er avril 2009, s’élevaient à 2.461 ETP et se décomposaient en 2.202 ETP sous plafond, 219 ETP hors plafond et 40 ETP au titre des contrats aidés. Ces effectifs ont été revus à la hausse (+ 96,71 ETP) dans le cadre de la décision modificative n° 1 qui a été approuvée par le conseil d'administration de l'ASP dans sa séance du 25 juin 2009. Cette révision à la hausse a permis d'intégrer les besoins résultant de la mise en œuvre du Plan de relance (+ 119,4 ETP), les besoins en matière de contrôles dans le secteur agricole (+ 13 ETP) et les effectifs supplémentaires relatifs à 2 conventions avec des collectivités territoriales (Languedoc-Roussillon et Guadeloupe). Ces hausses ont été en partie compensées par un ajustement technique à la baisse sur le champ de l'ex-AUP (- 40 ETP) et par une diminution de 13,76 ETP sur le champ des missions confiées à l'ASP par Pôle Emploi. Les emplois sous plafond recouvrent les emplois consacrés à la réalisation de missions conduites pour le compte de l'État tandis que les emplois hors plafond correspondent aux emplois à durée déterminée intégralement financés par des ressources propres de l'opérateur (en provenance essentiellement des collectivités territoriales). Ces effectifs hors plafond ne sont mentionnés dans le PAP qu'à titre indicatif.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 Les prévisions 2010 intègrent :
 
@@ -2468,7 +2391,6 @@ Le 12 décembre 2007, le Conseil de modernisation des politiques publiques (CMPP
 - de mettre en œuvre les mesures communautaires. Les missions de FranceAgriMer s'étendent aux animaux d’élevage, au lait et produits laitiers, aux fruits et légumes et productions spécialisées, aux produits de l'horticulture, aux vins, aux céréales, aux oléagineux, protéagineux et cultures textiles, au sucre, aux plantes à parfum, aromatiques et médicinales, et aux produits de la mer et de l’aquaculture.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 87 -->
 
 Dans la nouvelle organisation, les délégations régionales des Offices disparaissent en tant qu'échelons déconcentrés des anciens établissements. Les services des Directions régionales de l’alimentation, l’agriculture et la forêt (DRAAF) sont mis en tant que de besoin, à la disposition de l'établissement FranceAgriMer. Ils constituent les échelons régionaux de l'établissement. Les activités de l'établissement s'inscrivent dans un contrat pluriannuel conclu avec l'État qui sera prochainement élaboré. Ce contrat devra préciser les orientations de gestion et d'intervention de FranceAgriMer ainsi que les moyens de mise en œuvre de ses actions nationales et communautaires. L'objectif est une mise en œuvre des dispositions de ce contrat dès 2010. FranceAgriMer est doté d'un Conseil d'administration qui comprend, outre son Président, trente-quatre membres, et de onze conseils spécialisés : Céréales ; Élevage hors-sol ; Fruits et légumes ; Horticulture ; Lait et produits laitiers ; Oléo-protéagineux ; Plantes à parfum, aromatiques et médicinale ; Produits de la mer, de l'aquaculture et de la pêche professionnelle en eau douce ; Ruminants et équidés ; Sucre et Vins. L'établissement est dirigé par un Directeur général. Les ressources de FranceAgriMer sont principalement constituées par les versements effectués par l'État et la Communauté européenne, et par le produit de taxes affectées. Les personnels en activité affectés dans un emploi des établissements publics exerçant les compétences transférées à FranceAgriMer, sont transférés à cet établissement et placés sous l'autorité de son DG. Les agents recrutés sur contrat à durée déterminée restent soumis à leur contrat jusqu'à son terme. Les agents bénéficiaires d'un engagement contractuel à durée indéterminée pourront opter :
 
@@ -2499,7 +2421,6 @@ Dans la nouvelle organisation, les délégations régionales des Offices dispara
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 S'agissant du PLF 2010 et de l'action 11 du PGM 154, il convient de préciser qu'à ce stade seul le total "FranceAgriMer + ODEADOM" (151,630 M€ en AE et 137,517 M€ en CP) est à considérer. En effet, la ventilation figurant dans le tableau ci-dessus se contente de reconduire les poids respectifs des 2 établissements dans le total de l'action 11, observés en LFI 2009. Elle est donc purement théorique et indicative. Le montant et la répartition de l'action 11 ne seront connus de manière définitive qu'à la fin de l'année 2009, après la réunion du CSO (Conseil Supérieur d'Orientation et de coordination de l'économie agricole et alimentaire) et le vote de la loi de finances par le Parlement.
 
@@ -2534,12 +2455,10 @@ S'agissant du PLF 2010 et de l'action 11 du PGM 154, il convient de préciser qu
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 89 -->
 
 Compte tenu de la création en cours d'année de l'Établissement national des produits de l'agriculture et de la mer (FranceAgriMer), plusieurs précisions doivent être apportées quant au contenu des tableaux ci-dessus. Tout d'abord, s'agissant de l'exécution de l'année 2008, les chiffres retenus correspondent à la simple somme des comptes financiers 2008 des anciens Offices d'intervention agricoles constitutifs de FranceAgriMer : Office de l'élevage, VINIFLHOR, ONIGC, ONIPPAM et OFIMER. En conséquence, ils différent de ceux figurant dans le RAP 2008 qui recouvraient un champ différent correspondant aux Offices et Agence relevant du PGM 227, c'est à dire l'Office de l'élevage, VINIFLHOR, l'ONIGC, l'ONIPPAM, l'Agence unique de paiement (AUP) et l'ODEADOM. S'agissant ensuite de l'année 2009, les données correspondent à l'État prévisionnel des recettes et des dépenses (EPRD) 2009 de FranceAgriMer – période du 1er avril au 31/12/2009 - approuvé par arrêté interministériel du 22 avril 2009, majoré de l'exécution des budgets des anciens établissements constitutifs de FranceAgriMer, pour la période du 1er janvier au 31 mars 2009. Cette démarche permet de présenter un budget reconstitué sur 12 mois. L'élaboration du budget 2009 de FranceAgriMer a été réalisée à partir de la consolidation des budgets des 5 établissements constitutifs de FranceAgriMer, retraitée de l'exécution constatée entre le 1er janvier et le 31 mars, et corrigée d'opérations croisées entre les différents établissements et d'ajustements budgétaires. Ces opérations croisées et ces ajustements budgétaires résultent notamment de la substitution de l'ONIGC à l'AUP à compter du 1er janvier 2009 pour ce qui concerne le portage des fonctions communes de l'Arborial de Montreuil. Parmi ces fonctions communes, une partie ne donnait pas lieu à refacturation entre établissements (frais de personnel des agents transférés au titre de ces fonctions communes, frais informatique et logistique) ce qui a nécessité un ajustement des dotations de fonctionnement entre l'ONIGC et l'AUP. Cet ajustement s'est élevé à 10,1 M€ et a été réalisé dès les budgets 2009 primitifs de l'ONIGC et de l'AUP. Au-delà de ces dépenses, le portage des fonctions communes concernait également les prestations qui faisaient l'objet de refacturation de l'ONIGC vers les autres établissements présents sur le site de Montreuil (notamment les dépenses relatives au loyer), pour lesquelles les refacturations entre établissements constitutifs de FranceAgriMer ont été neutralisées dans la construction de l'EPRD 2009. Le montant correspondant s'élève à 8,32 M€ et a été déduit de consolidation des budgets tant en dépenses qu'en recettes. Il convient également de noter qu'une révision à la baisse de 3,57 M€ des dépenses de personnel est intervenue entre les budgets primitifs des anciens Offices et la construction du budget initial 2009 de FranceAgriMer. Les recettes fiscales 2009 (73,853 M€) recouvrent : la TFA céréales (21,153 M€), la TFA pêche (4,9 M€) et la taxe d'abattage (47,8 M€). Les autres subventions d'exploitation (70,387 M€) regroupent 68,487 M€ de recettes au titre de la campagne de vaccination FCO et 1,9 M€ en provenance du FEP. Les autres ressources propres (47,444 M€) intègrent notamment 13,212 M€ au titre des reprises sur provisions et 21,608 M€ au titre de la vente de produits et de prestations de services. Au total, l'EPRD 2009 de FranceAgriMer retraité sur 12 mois est en déséquilibre de 4,3 M€. En ce qui concerne le tableau de financement, le budget 2009 fait apparaître un prélèvement sur le fonds de roulement de 19,1 M€, à rapprocher d'un niveau de fonds de roulement à fin 2008 de l'ensemble des établissements constitutifs de FranceAgriMer d'environ 100 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2577,7 +2496,6 @@ Compte tenu de la création en cours d'année de l'Établissement national des p
 Dans le cadre de la Réforme générale des politiques publiques (RGPP), il a été décidé d’opérer une nouvelle phase de regroupement des offices agricoles en créant, le 1er avril 2009, d’une part, l’Agence de services et de paiement (ASP – fusion de l’AUP et du CNASEA), chargée notamment de verser les aides de masse relevant de la Politique agricole commune (1er et 2ème pilier) et d’autre part, l'Etablissement national des produits de l'agriculture et de la mer (FranceAgriMer), pour le suivi des filières agricoles métropolitaines (fusion des offices agricoles à l’exception de l’ODEADOM). Dans ce contexte, le décret n° 2009-340 du 27 mars 2009 institue un nouveau chapitre IV du titre VIII du livre VI du code rural relatif à l’Office de développement de l'économie agricole d'outre-mer (ODEADOM), établissement public à caractère administratif placé sous la tutelle des ministères chargés de l'agriculture et de l'outre-mer.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 91 -->
 
 Créé historiquement en 1984, l'ODEADOM est chargé d'œuvrer au développement durable de l'économie agricole des quatre départements d'outre-mer : Guadeloupe, Guyane, Martinique et Réunion ; et de quatre collectivités d'outre-mer : Mayotte, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon. Office aux compétences régionales et multisectorielles, l'ODEADOM intervient en faveur de l'ensemble des filières agricoles des régions françaises d'outre-mer (à l'exception des territoires ultramarins du Pacifique). L'économie agricole de ces régions est caractérisée par l'existence de deux grandes cultures traditionnelles d'exportation : la canne à sucre et la banane. Il s'agit non seulement de les préserver, en raison du rôle vital qu'elles remplissent, mais aussi, en complément du soutien apporté par l'Union européenne, de les aider à améliorer leur compétitivité économique au sein de marchés de plus en plus ouverts à la concurrence. Lieu d'échange et de réflexion sur les filières agricoles et agroalimentaires, l'ODEADOM a pour mission de favoriser la concertation entre les professionnels et l'administration. Il offre un lieu de discussion permettant de confronter les expériences des acteurs du monde agricole ultramarin au niveau régional, et d'adapter les soutiens nationaux et communautaires aux contextes technique, commercial et économique des producteurs locaux. Le siège de l'ODEADOM se situe à Montreuil sous Bois (93). L'établissement emploie une quarantaine d'agents régis, pour la quasi totalité, par les dispositions du décret n° 83-1267 du 30 décembre 1983 portant statut particulier du personnel des Offices d'intervention agricoles. Les agents de l'ODEADOM pourront bénéficier des dispositions prévues par l'article 5 de l'ordonnance n0 2009-325 du 25 mars 2009 relative à la création de l'ASP et de FranceAgriMer (cf. les parties relatives à ces deux opérateurs). Le régime financier et comptable applicable à l'ODEADOM est le même que celui de FranceAgriMer institué par le décret du 27 mars 2009 suscité et codifié aux articles R. 621-39 et suivants du code rural.
 
@@ -2597,7 +2515,6 @@ Créé historiquement en 1984, l'ODEADOM est chargé d'œuvrer au développement
 S'agissant du PLF 2010 et de l'action 11 du PGM 154, il convient de préciser qu'à ce stade seul le total "FranceAgriMer + ODEADOM" (151,630 M€ en AE et 137,517 M€ en CP) est à considérer. En effet, la ventilation figurant dans le tableau ci-dessus se contente de reconduire les poids respectifs des 2 établissements dans le total de l'action 11, observés en LFI 2009. Elle est donc purement théorique et indicative. Le montant et la répartition de l'action 11 ne seront connus de manière définitive qu'à la fin de l'année 2009, après la réunion du CSO (Conseil Supérieur d'Orientation et de coordination de l'économie agricole et alimentaire) et une fois le vote de la loi de finances par le Parlement, intervenu.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLF 2010 -->
 
 ### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -2640,7 +2557,6 @@ S'agissant de l'année 2008, le compte de résultat de l'ODEADOM fait apparaîtr
 - 1,760 M€ au titre des dépenses d'intervention. Même si le montant de la subvention reçue au titre des dépenses d'intervention doit être majoré des reprises sur provisions pour charges constituées en 2007 (3,142 M€)), le montant total reste inférieur aux autre années (4,8 M€ en 2007 et 5,99 M€ en 2009), le MAAP, en accord avec la direction de l'établissement, ayant décidé en gestion 2008 de réduire le niveau des réserves de cet Office. Le fonds de roulement de l'ODEADOM s'établit au 31/12/2008 à 36,734 M€ à comparer à 9,219 M€ fin 2007, soit un apport de 27,515 M€. Il convient de préciser que cette forte augmentation du niveau du fonds de roulement résulte presque exclusivement des écritures comptables passées au titre de la transformation de l'avance de 32,5 M€ en subvention, compensée par une créance équivalente sur l'État en bas de bilan, ainsi que des provisions constituées sur les créances de l'actif circulant. En ce qui concerne l'année 2009, les chiffres repris dans les tableaux sont ceux de l'État prévisionnel des recettes et des dépenses (EPRD) primitif, adopté par le Conseil de direction de l'ODEADOM dans sa séance de novembre 2008. Le compte de résultat est équilibré avec 268,052 M€ de dépenses et de recettes, dont 257,921 M€ au titre des opérations communautaires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 93 -->
 
 Le montant des subventions allouées par le ministère de l'alimentation, de l'agriculture et de la pêche s'établit à 10,008 M€ dont 4,018 M€ au titre de la subvention pour charges de service public avant mise en réserve qui a été fixée à 0,082 M€. Le tableau de financement est équilibré, le montant prévisionnel des investissements étant financé par la capacité d'autofinancement.
 
@@ -2667,7 +2583,6 @@ Le montant des subventions allouées par le ministère de l'alimentation, de l'a
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Les effectifs de l'ODEADOM sont stables et s'établissent à 39,7 ETP en prévisions aux 31/12/2009 et 2010, faisant suite à une réalisation 2008 de 37,3 ETP. Il convient de signaler par ailleurs que dans le PAP 2009, les effectifs de l’ODEADOM étaient comptabilisés avec ceux des autres offices agricoles. La présentation a évolué dans le PAP 2010 : FranceAgriMer et l’ODEADOM sont présentés séparément pour plus de clarté.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2796,7 +2711,6 @@ ECHANGES
 ### ET MER
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2010 Économie et développement durable de l’agriculture, de la pêche et des territoires ANALYSE DES COÛTS Programme n° 154 95 -->
 
 <!-- tableau id=p095-t147 pages=95 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2834,7 +2748,6 @@ Les actions de ce programme comprennent la majeure partie des financements natio
 Les actions de politique publique de ce programme reçoivent leur quote-part des moyens des services déconcentrés et de l’administration centrale du ministère de l’Alimentation, de l’Agriculture et de la Pêche (programme soutien « Conduite et pilotage des politiques de l’agriculture »). Ces déversements sont estimés à 59 % du total des ventilations externes du programme soutien. L’action « Gestion équilibrée et durable des territoires » intègre également une grande partie des activités d’ingénierie publique. L’action « Gestion durable des pêches et de l’aquaculture » recourt à des prestations assurées par les services du ministère de l’écologie, de l’énergie, du développement durable et de la mer (MEEDDM) en matière de police de la pêche maritime. Ces moyens émanent du programme « Sécurité et affaires maritimes ». L’action reçoit aussi l’appui des services de la concurrence, de la consommation et de la répression des fraudes et des services des douanes (programmes « Développement des entreprises et de l’emploi » et « Facilitation et sécurisation des échanges ») pour la mise en œuvre du régime de contrôle applicable à la politique commune de la pêche ; les moyens consacrés au contrôle des pêches sont appréhendés par l’évaluation des coûts relatifs à cette action supportés par les autres ministères.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 ANALYSE DES COÛTS PLF 2010 -->
 
 Par ailleurs, l’action « Moyens de mise en œuvre des politiques publiques et gestion des interventions » intègre l’ensemble des dotations de fonctionnement (subventions pour charge de service public) des opérateurs rattachés au programme ainsi que la gestion des activités de versement des aides des premier et second piliers de la PAC. Le regroupement des offices agricoles et la fusion de l’Agence Unique de Paiement (AUP) et du Centre National pour l’Aménagement des Structures des Exploitations Agricoles (CNASEA) pour créer l’Agence de Services et de Paiement (ASP), établissement unique chargé du paiement et du contrôle des aides aux exploitations agricoles, ont pris effet au 1er avril 2009. Si les opérateurs interviennent majoritairement dans la mise en œuvre des mécanismes et le paiement des aides de la PAC, une partie de leur activité contribue également à la réalisation d’actions de politique publique. Une partie des crédits correspondant à ce type de missions est donc ventilée vers ces actions, sur la base d’une enquête d’activités au sein de ces établissements, par une affectation des crédits de fonctionnement directement imputables (déplacements, applications informatiques spécifiques, …) et une répartition des autres crédits au prorata des ETP.
 
@@ -2847,7 +2760,6 @@ Les crédits directs du PLF 2010 s’élèvent à 1 694,7 M€. Les ventilations
 # PROGRAMME 149
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2010 Programme n° 149 Forêt 99 -->
 
 ### PROGRAMME 149
 
@@ -2868,7 +2780,6 @@ Les crédits directs du PLF 2010 s’élèvent à 1 694,7 M€. Les ventilations
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Forêt Programme n° 149 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2889,7 +2800,6 @@ Le Gouvernement entend privilégier un développement équilibré, dynamique et 
 - le développement de la pleine valorisation de la ressource en bois par l'amélioration de la compétitivité, - le renforcement de la capacité de la forêt à résister aux incendies et aux risques naturels, - la promotion d'une gestion forestière développant la qualité environnementale et le rôle social des forêts, - le renforcement de la contribution positive de la biomasse forestière au bilan national des émissions/absorptions de gaz à effet de serre, notamment grâce à l'utilisation énergétique du bois, - le soutien à l'effort de recherche du secteur de la forêt et du bois.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 149 Forêt 101 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2910,7 +2820,6 @@ Le Gouvernement entend privilégier un développement équilibré, dynamique et 
 ### INDICATEUR 4.1 Taux d’extinction des feux de forêt « naissants »
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Forêt Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2941,7 +2850,6 @@ Le Gouvernement entend privilégier un développement équilibré, dynamique et 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 149 Forêt 103 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2970,7 +2878,6 @@ Le Gouvernement entend privilégier un développement équilibré, dynamique et 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Forêt Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p104-t237 pages=104 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2992,7 +2899,6 @@ Le Gouvernement entend privilégier un développement équilibré, dynamique et 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 149 Forêt 105 -->
 
 ### DÉPENSES FISCALES4
 
@@ -3050,15 +2956,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Forêt Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 149 Forêt 105 -->
 
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Forêt Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p106-t435 pages=106 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -3079,7 +2982,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 149 Forêt 107 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3106,7 +3008,6 @@ Action n°03 (36,56%)
 Action n°04 (10,58%)
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Forêt Programme n° 149 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3121,7 +3022,6 @@ ACTION n° 03 : Amélioration de la gestion des forêts
 ACTION n° 04 : Prévention des risques et protection de la forêt
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 149 Forêt 109 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -3140,7 +3040,6 @@ La valorisation marchande du bois, et accessoirement d’autres produits ou serv
 Les forêts du domaine privé de l’État (forêt domaniale) et des collectivités publiques sont gérées conformément à un régime spécial - le régime forestier - qui assure à la fois leur protection et leur valorisation, selon des principes de gestion durable conciliant, selon les enjeux et les potentialités, les fonctions économique, sociale et environnementale des forêts. Le régime forestier (établissement des aménagements, élaboration des programmes de travaux et de coupes, surveillance…) est mis en œuvre par l’ONF, établissement public à caractère industriel et commercial, qui assure également, pour le compte de l’État, l’entretien et les travaux en forêt domaniale et certaines missions d’intérêt général. Les forêts publiques représentent environ 25 % de la superficie totale des forêts françaises, mais contribuent à près de 40 % de la récolte de bois. Les caractéristiques du régime forestier et ses sujétions d’intérêt public conduisent l’État à prendre en charge une part des frais réels de gestion des forêts des collectivités, par le biais d’un versement compensateur à l’ONF. Par ailleurs, l’État, conformément aux engagements pris dans le contrat d’objectifs signé avec l’ONF en 2006 pour la période 2007-2011, a été conduit à financer les travaux de reconstitution après tempête dont les paiements seront échelonnés jusqu’en 2011. Les finalités de la gestion du patrimoine forestier public sont celles prévalant pour l’ensemble de la filière (améliorer la compétitivité économique de la filière forêt-bois et accroître la récolte de bois), auxquelles s’ajoute la volonté d’assurer la gestion durable des forêts relevant du régime forestier.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Forêt Programme n° 149 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 L’ONF est l’opérateur de l’État en la matière. La Fédération nationale des communes forestières est l’interlocuteur privilégié de l’ONF pour toutes les questions relevant de la mise en œuvre du régime forestier ou des actions conventionnelles dans les forêts des collectivités. ACTION n° 03 Amélioration de la gestion des forêts
 
@@ -3155,7 +3054,6 @@ Les forêts privées représentent la grande majorité des forêts françaises, 
 Cette action vise un double objectif : développer la prévention des risques et améliorer la protection de la forêt. La forêt assure un rôle de protection des sols et de régulation du régime des eaux dans les zones sensibles à l’érosion, particulièrement en montagne. Les « séries Restauration des terrains en montagne », notamment, sont des zones reboisées au XIXè siècle pour stabiliser les sols et contenir l’érosion. Aujourd’hui, la forêt contribue également à maintenir la qualité et la régularité des ressources en eaux. Sur les dunes littorales, la végétation forestière permet de réguler la dynamique d’avancée des sables et de protéger les habitations et les infrastructures. La politique de restauration des terrains en montagne (RTM) consiste en des travaux de génie biologique (reboisement et reverdissement, entretien de l’état boisé) et de génie civil (ouvrages d’art) pour stabiliser les sols sensibles à l’érosion et maîtriser les phénomènes dangereux (crues, coulées de boue, avalanches, chutes de pierres…). Un service spécialisé rattaché à l’ONF, le service RTM, est principalement chargé du suivi et de l’entretien des 392 000 hectares de terrains que l’État a acquis et placés sous servitude d’utilité publique en application des dispositions du code forestier. Le service RTM intervient également comme expert en dehors de ces terrains afin de valoriser les compétences techniques acquises et largement reconnues (zonage des risques, procédures administratives liées au droit des sols, gestion de crise, dossiers de catastrophes naturelles). Si la forêt a un rôle protecteur essentiel, elle est aussi vulnérable aux incendies (particulièrement en zone méditerranéenne et en Aquitaine). Le MAAP conduit la politique de prévention des incendies, qui passe par la diminution de la combustibilité des forêts, leur meilleure valorisation économique, la recherche d’un équilibre entre zone agricole et zone forestière, la réalisation et l’entretien d’équipements de prévention au sein des massifs forestiers (points d’eau, tours de guet, voies d’accès) et l’information du public. Afin de signaler et de contrôler rapidement les feux naissants, le MAAP mène également une politique active en matière de débroussaillement obligatoire, de surveillance des massifs et d’intervention rapide sur les départs de feu. Ces actions sont notamment confiées à des agents spécialisés : forestiers-sapeurs cofinancés avec les Conseils généraux, ouvriers forestiers rapatriés d’Afrique du Nord (OFRAN), auxiliaires de protection de la forêt méditerranéenne (APFM), agents de l’État et de l’ONF. Le MAAP soutient également des études concernant les essences adaptées et les modes de gestion contribuant à améliorer la résistance à l’incendie. Dans le sud-est, l’essentiel de ces actions est réalisé via le Conservatoire de la forêt méditerranéenne, avec une coordination par la Délégation à la protection de la forêt méditerranéenne, sous l’égide du Préfet de la Zone Sud. La collaboration est étroite avec le ministère de l’Intérieur, chargé de la lutte active, en particulier dans le domaine de la recherche des causes de feux et l’établissement de données statistiques. Enfin, la protection de la forêt est indissociable de la protection des éléments remarquables de la biodiversité. Des procédures spéciales sont mises en œuvre pour la sauvegarde des milieux naturels remarquables : classement en forêt de protection de massifs forestiers pour des raisons écologiques ou de bien-être de la population, création de réserves biologiques, domaniales et communales, entretien de collections d’arbres (arboretum), protection sanitaire et surveillance de l’état sanitaire des forêts, gestion des dunes et des cordons littoraux, éducation du public. Cette action est menée, outre les services déconcentrés départementaux du MAAP en charge de la forêt, par l’ONF et les Services départementaux d’incendie et de secours, en concertation avec les directions régionales en charge de l’environnement et la Délégation à la forêt méditerranéenne.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Forêt Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3184,7 +3082,6 @@ Cet indicateur a été introduit dans le projet annuel de performances 2009 suit
 Les documents de gestion (documents d’aménagement pour les forêts publiques ou plans simples de gestion pour les forêts privées) sont approuvés par l’État. Ils comprennent une analyse de l’état et du potentiel de la forêt et ils planifient, à échéance d’une quinzaine d’années, les interventions à prévoir. Les coupes et les travaux doivent être conformes à ces documents qui, dans le cas d’aléas majeurs (climatiques, parasitaires…), font l’objet de procédures de révision ou de modifications. Les forêts publiques relèvent du régime forestier, qui vise à la conservation et la mise en valeur du patrimoine, pour répondre aux différentes attentes de la société. La gestion de chaque forêt doit être conforme au document d’aménagement forestier en vigueur.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 149 Forêt 113 -->
 
 Ces forêts publiques sont gérées par l’ONF dont le contrat, signé avec l’État en 2006, fixe des objectifs en termes de performance économique et de productivité.
 
@@ -3220,7 +3117,6 @@ Précisions méthodologiques
 Sans un Plan simple de gestion (PSG) agréé, un propriétaire soumis à l’obligation de présenter un tel plan ne peut pas effectuer de coupe sans une autorisation préalable, ni bénéficier des aides de l’État. La présentation d’un PSG est la garantie d’un engagement du propriétaire dans une démarche de gestion durable de son patrimoine. Les statistiques d’approbation des PSG (source CNPPF) et les statistiques sur la structure de la propriété privée (source SSP) permettent de calculer l’indicateur. A terme, l’indicateur pourra intégrer les autres garanties de bonne gestion introduites par la dernière loi d’orientation sur la forêt, dont la mise en place est en cours (code de bonnes pratiques sylvicoles ou règlement type de gestion). Comme pour l’indicateur de l’objectif précédent, les PSG ont également une durée de vie limitée dans le temps. Sources des données : CNPPF, CRPF, IFN, SSP.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Forêt Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### OBJECTIF n° 4 : Développer la prévention des risques et améliorer la protection de la forêt
 
@@ -3241,7 +3137,6 @@ Précisions méthodologiques
 L’indicateur représente le nombre de départs des feux qui ont été éteints avant de dépasser la surface d’un hectare, sur le nombre total de départs de feux déclarés. Il tient compte uniquement des feux de forêt et non des feux de l’espace rural et périurbain. De plus, il ne prend pas en compte les reprises de feu. Enfin, les feux à objectif de prévention (brûlage dirigé, feux tactiques) ne sont pas comptabilisés. Les départs de feux de forêt qui nécessitent l’intervention des services de secours sont répertoriés et décrits dans les bases de données tenues par les ministères chargés de l’intérieur et de l’agriculture. Ces feux sont statistiquement répartis en classes de surface : moins de 1 ha, de 1 à 10 ha, de 10 à 100 ha, plus de 100 ha. Les feux de moins d’un hectare représentent la catégorie des « petits feux », ou feux « naissants », éteints avant de prendre de l’ampleur. Sources des données : base de données nationale « feux de forêts » du MAAP, alimentée par les DDEA, DDT et l’ONF.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3285,7 +3180,6 @@ L’indicateur représente le nombre de départs des feux qui ont été éteints
 La nomenclature d’exécution et les outils de paiement ne permettent pas d’effectuer la distinction entre les paiements réalisés au titre de l'ancienne génération de CPER 2001-2006 et les paiements au titre de la nouvelle génération 2007-2013. Il serait nécessaire de réaliser une enquête auprès de l’ensemble des services déconcentrés pour connaître cette ventilation. Le montant de CP réalisés au 31/12/2009, affiché dans le tableau ci-dessus, est donc supérieur aux AE engagées au 31/12/2009 car ce montant comprend également les CP payés au titre des CPER 2000-2006. Ce tableau ne permet donc pas de déterminer le solde des engagements à couvrir après 2009.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p116-t173 pages=116 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3314,7 +3208,6 @@ La nomenclature d’exécution et les outils de paiement ne permettent pas d’e
 - Inventaire forestier national (12,4 M€). 21 % des CP 2010 sont consacrés à des paiements sur engagements antérieurs à 2010 correspondant aux dispositifs dont les échéanciers de paiement sont étalés sur plusieurs années (par exemple, les plans de reconstitution des forêts après tempêtes). Par ailleurs, il convient de noter que la prévision du solde des engagements non couverts par des paiements au 31/12/2010 est surestimée à hauteur d’environ 75 M€, notamment à cause du taux de chute observé sur plusieurs dispositifs comme le « plan chablis » mis en place à la suite de la tempête en 1999.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 117 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3358,7 +3251,6 @@ L’IFN est un établissement public de l’État qui a pour mission l’inventa
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### TRANSFERTS AUX ENTREPRISES AE = 8 000 000 € CP = 11 162 901 €
 
@@ -3381,7 +3273,6 @@ Le FCBA est un centre technique placé sous la double tutelle des ministères ch
 Le CNDB est une association créée en 1989 pour assurer la promotion et la valorisation du matériau bois. Les actions du CNDB, à destination des architectes et des maîtres d’ouvrage notamment, concourent à développer l’usage du bois dans la construction. L’augmentation du taux d’incorporation du bois est recherchée pour ses qualités d’écomatériau renouvelable, sa faible consommation d’énergie et pour le stockage de carbone, qui permet de contribuer à la lutte contre le changement climatique. Les actions mises en œuvre par le FCBA et le CNDB s’inscrivent parfaitement dans le cadre des orientations de politique forestière annoncées par le Président de la République, à l’occasion de son discours à Urmatt le 19 mai 2009, tout particulièrement dans son volet relatif au développement des utilisations du bois et notamment du bois-construction. Contribution à l’OIBT : 67 000 € en AE=CP
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 119 -->
 
 Depuis 2009, les crédits relatifs à la contribution obligatoire de la France à l'Organisation internationale des bois tropicaux (OIBT) sont financés par le programme 149. Le montant de cette contribution est calculé à partir, notamment, des importations de bois tropicaux. L’OIBT a été créée sous l’égide des Nations Unies en 1986, alors que le sort des forêts tropicales suscitait des préoccupations croissantes dans le monde. Elle élabore des textes d'orientation ayant fait l'objet d'un accord international et visant à favoriser la gestion forestière durable et la conservation des forêts. Elle aide les pays membres producteurs à adapter ces orientations aux conditions locales et à les mettre en œuvre par des projets sur le terrain. En outre, l'OIBT rassemble, analyse et diffuse des données relatives à la production et au commerce des bois tropicaux et finance une gamme de projets et d’autres actions qui visent à développer des entreprises à différentes échelles. Évaluations et prospectives forestières AE : 1 109 447 € en AE et 2 871 153 € en CP
 
@@ -3411,7 +3302,6 @@ La filière bois est en pleine évolution pour répondre, aujourd'hui et dans le
 La mise en œuvre du régime forestier dans les forêts appartenant aux collectivités publiques, État et collectivités territoriales, est confiée à l’Office national des forêts (ONF). Cette mission de service public garantit une gestion durable de ce patrimoine forestier et permet de répondre aux attentes de la société, comme la protection de l’environnement et l’accueil du public, tout en assurant la pérennité des forêts concernées. Le régime forestier comprend la gestion foncière, la surveillance générale, l’aménagement forestier, le règlement et le marquage des coupes ainsi que leur mise en vente. En ce qui concerne les forêts du domaine privé de l’État en métropole, l’ONF assure la gestion durable des forêts domaniales pour le compte du MAAP. S’agissant des forêts des collectivités territoriales, principalement des communes forestières, la Fédération nationale des communes forestières (FNCOFOR) et l’ONF ont établi de longue date un dialogue et un partenariat actifs pour la mise en œuvre du régime forestier. Les ressources de l’ONF doivent permettre de faire face à l’ensemble de ses charges d’exploitation et d’équipement correspondant aux missions qui lui sont confiées (article L.123-1 du code forestier). En ce qui concerne la mise en œuvre du régime forestier dans les forêts des collectivités, ces ressources comprennent :
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - les frais de garderie versés par les communes forestières qui correspondent à un pourcentage de l’ensemble des produits forestiers (bois, chasse, concessions…) de l’année n-1. Ce pourcentage est fixé par l’article 92 de la loi de finances pour 1996 (loi n°95-1346 du 30 décembre 1995) à 10 % pour les forêts situées dans les communes ou parties de communes classées en zone de montagne et à 12 % pour les autres communes.
 
@@ -3444,7 +3334,6 @@ Les crédits nécessaires aux acquisitions de forêts par l'État (opérations d
 Ces crédits sont nécessaires à la couverture des engagements passés avec l’ONF dans le cadre de conventions qui déterminent le programme des travaux à engager dans les forêts domaniales pour poursuivre leur reconstitution suite à la tempête de décembre 1999. Depuis 2007, les nouveaux programmes mis en œuvre pour la reconstitution des forêts domaniales sont intégralement financés par l’ONF, notamment grâce au produit des ventes de bois, conformément au contrat d’objectifs signé entre l’État et l’établissement pour la période 2007-2011. Une partie des engagements couverts par ces crédits est éligible au FEADER et bénéficiera, à ce titre, d’un cofinancement communautaire. ACTION n° 03 : Amélioration de la gestion des forêts
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 121 -->
 
 <!-- tableau id=p121-t202 pages=121 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -3484,7 +3373,6 @@ Ces crédits sont consacrés aux subventions pour charges de service public vers
 Les charges de bonification sont versées aux établissements de crédit, au titre des prêts bonifiés à 1,5 % mis en place au début de l’année 2009, suite à la tempête Klaus qui a touché le nord-ouest de la France en janvier 2009. Ces prêts visent à financer, principalement, les coûts de mobilisation et de stockage des bois issus des parcelles sinistrées par la tempête dans les régions Aquitaine, Midi-Pyrénées et Languedoc-Roussillon. Des prêts bonifiés sont également accordés, sous certaines conditions, aux producteurs de semences et de plants forestiers, aux entreprises de reboisement ainsi qu’aux communes forestières des zones sinistrées pour le gel des coupes ou le report des ventes de coupes. Une garantie de l’État est apportée sur les prêts bonifiés à la mobilisation ou au stockage. La gestion de la garantie a été confiée à la Caisse française de développement industriel (CFDI). Les crédits de paiement visent également, de façon très marginale, à couvrir les engagements antérieurs correspondant aux prêts bonifiés accordés à la suite de la tempête de décembre 1999. Plan chablis 1999 : 17 000 000 € en CP
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les crédits de paiement visent à couvrir les engagements antérieurs pris au titre du plan chablis qui avait pour objet d’aider financièrement les propriétaires forestiers autres que l’État à reconstituer leurs forêts suite à la tempête de 1999, celle-ci ayant entraîné des dégâts sans précédent dans les forêts des trois quarts des départements français. Les bois abattus ont été évalué à 4 années de récolte de bois commerciaux et 500 000 hectares de peuplements ont été détruits. Compte tenu de l’ampleur des dégâts et des travaux nécessaires, l’engagement du Gouvernement s’est traduit sous la forme d’un plan de moyen terme, avec des aides pour le nettoyage, le boisement et le reboisement à engager sur 10 ans. S‘agissant de travaux lourds sur les peuplements forestiers, ceux-ci s’étalent généralement sur plusieurs années, générant des demandes de paiements réparties sur plusieurs exercices. Ce plan est cofinancé par l’Union européenne. Dessertes forestières : 5 000 000 € en AE et 6 615 000 € en CP
 
@@ -3503,7 +3391,6 @@ Ces crédits permettent de financer des actions destinées à favoriser l’évo
 - formation et information des acteurs locaux. L'action menée au niveau local, en partenariat entre les services déconcentrés de l'État et les autres acteurs (notamment les CRPF, les interprofessions locales et les entreprises), permet de mettre en place les stratégies régionales à l'échelle adaptée pour organiser les zones d'approvisionnement, que ce soit pour la mobilisation du bois d'œuvre mais aussi, et cela sera crucial dans les années à venir, pour le bois énergie. Suite à la tempête Klaus, une enveloppe de 2 M€ (AE=CP) est destinée à la participation de l’État au renforcement des moyens en personnel des structures d’animation et d’appui technique de la filière forêt-bois (notamment les CRPF) des régions sinistrées afin notamment d’évaluer les dégâts, de déblayer les routes et pistes forestières, d’engager le nettoyage et la reconstitution des parcelles sinistrées. Nettoyage suite à la tempête Klaus : 55 300 000 € en AE et 30 300 000 € en CP
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 123 -->
 
 Ces aides sont destinées aux propriétaires forestiers des trois régions du sud-ouest sinistrées par la tempête Klaus, afin de nettoyer leurs parcelles atteintes à plus de 40 %. Les estimations de l’Inventaire Forestier National font état de 234 000 hectares sinistrés à plus de 40 % dans les trois régions sinistrées, dont 223 000 hectares en Aquitaine, 7 000 hectares en Midi-Pyrénées et 4 000 hectares en Languedoc-Roussillon. Avec la montée en puissance du dispositif, les chantiers de nettoyage devraient concerner 40 000 hectares en 2010. Ce montant sera complété par les crédits alloués au titre du Fonds de solidarité de l’Union européenne. Reconstitution suite à la tempête Klaus : 40 000 000 € en AE et 10 000 000 € en CP
 
@@ -3520,7 +3407,6 @@ Ces crédits concernent le financement des actions d’animation menées par l�
 - au développement et à l’informatisation des documents de gestion et de la planification des opérations qu’ils prévoient, - au développement des énergies renouvelables, - au développement des échanges d’informations informatisées relatives à la gestion forestière, à la réalisation des chantiers forestiers et aux propriétés des adhérents. Ce programme s'inscrit pleinement dans le cadre du plan d'actions défini lors des Assises de la forêt.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p124-t151 pages=124 -->
 - **Titre** : ACTION n° 04 : Prévention des risques et protection de la forêt
@@ -3563,7 +3449,6 @@ Les MIG sont confiées à l'ONF par l'État en conformité avec le code forestie
 - la protection des forêts contre les incendies en région méditerranéenne (DFCI), - la restauration des terrains en montagne (RTM),
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 125 -->
 
 - les travaux d'investissement sur les dunes littorales, - l'exercice des missions des services forestiers de l'État dans les DOM.
 
@@ -3609,7 +3494,6 @@ Il s’agit de subventions accordées aux départements pour le fonctionnement d
 Ces crédits correspondent à des aides pour la mise en œuvre de traitements phytosanitaires ou de luttes sylvicoles, notamment contre les scolytes.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Forêt Programme n° 149 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -3660,7 +3544,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 149 Forêt 127 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3697,7 +3580,6 @@ Les 18 CRPF sont des établissements publics à caractère administratif à comp
 - l'élaboration des schémas régionaux de gestion sylvicole et des codes de bonnes pratiques sylvicoles, l'agrément des plans simples de gestion et l’approbation de règlements types de gestion, qui sont les documents d’orientation et de gestion des forêts privées. En outre, ils concourent au développement durable et à l’aménagement rural, pour ce qui concerne les forêts privées. Un contrat d'objectifs a été signé le 8 décembre 2006 pour la période 2007-2011.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Forêt Programme n° 149 OPÉRATEURS PLF 2010 -->
 
 Ces centres sont alimentés par quatre sources de revenus :
 
@@ -3751,7 +3633,6 @@ Ces centres sont alimentés par quatre sources de revenus :
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 149 Forêt 129 -->
 
 Le budget prévisionnel 2009 des centres de la propriété forestière, par souci d'homogénéité avec le compte de résultat 2008, est établi sur la base des budgets primitifs consolidés du CNPPF et des CRFPF, et d'une estimation, pour l'année 2009, des ressources externes et des dépenses correspondantes. Les prévisions 2009 font ainsi apparaître un prélèvement sur le fonds de roulement à hauteur de 1,122 M€, qui fait suite à un apport au fonds de roulement de 1,249 M€ en 2008 et de 3,553 M€ en 2007.
 
@@ -3788,7 +3669,6 @@ L’Office national des forêts (ONF) est un établissement public à caractère
 - la gestion des forêts domaniales L'État reste propriétaire des forêts et gère les ventes et les achats des terrains domaniaux. L'ONF, pour sa part, assure la programmation et la mise en œuvre des récoltes, l'organisation des ventes de bois, les travaux, la surveillance générale, la gestion de la chasse. La gestion des forêts domaniales recouvre également les missions d'intérêt général qui lui sont rattachées telles que l'information et l'accueil du public et les actions de protection de la nature non spécifiques (notamment le réseau de réserves biologiques domaniales).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Forêt Programme n° 149 OPÉRATEURS PLF 2010 -->
 
 - la gestion des forêts des collectivités L'ONF est chargé par la loi de l'application du "régime forestier" aux forêts des collectivités. A ce titre, il exerce la surveillance de ces forêts, la programmation et le suivi des récoltes et des travaux et la commercialisation du bois. L’ONF assure, d'autre part, sur conventions, la mise en œuvre de travaux patrimoniaux.
 
@@ -3807,7 +3687,6 @@ L’Office national des forêts (ONF) est un établissement public à caractère
 - missions d’intérêt général en matière de prévention des risques naturels, partiellement autofinancées par l’office. L’ONF, en sa qualité d’EPIC, doit poursuivre sa recherche de gains de productivité. Ses effectifs seront arrêtés annuellement en fonction de sa capacité à générer de la valeur ajoutée. Le suivi d'exécution du contrat est assuré par un ensemble d'indicateurs tant financiers que physiques. L’Inventaire Forestier National (IFN) a été créé en 1958 pour mieux connaître les potentialités des forêts françaises et est devenu un établissement public à caractère administratif sous tutelle du ministre chargé des forêts en 1994. L'IFN a pour mission l’inventaire de la ressource forestière sur l’ensemble du territoire métropolitain, la mesure de l’accroissement de cette ressource et sa répartition, quel que soit le statut de la propriété (publique ou privée). Cette mission principale intègre également la cartographie et peut être complétée par des commandes particulières, comme les études de disponibilité de la ressource, les études environnementales basées sur la prospection et l’analyse du milieu forestier ou le renseignement des indicateurs de gestion durable en forêt sur commande publique ou privée. En application de la décision du 11 juin 2008 du Conseil de la modernisation des politiques publiques, l’IFN sera intégré à l’Office national des forêts. Les textes réglementaires sont en cours de modification. La fusion de l'IFN avec l'ONF est envisagée au 1er janvier 2010. Les montants indiqués ci-dessous concernent les deux établissements fusionnés.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 149 Forêt 131 -->
 
 <!-- tableau id=p131-t144 pages=131 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3864,7 +3743,6 @@ L’Office national des forêts (ONF) est un établissement public à caractère
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Forêt Programme n° 149 OPÉRATEURS PLF 2010 -->
 
 ### Le budget 2009
 
@@ -3904,7 +3782,6 @@ L'évolution des investissements de 2008 à 2009 (89,8 M€ en 2009 contre 113,4
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 149 Forêt 133 -->
 
 <!-- tableau id=p133-t143 pages=133 -->
 - **Titre** : Par opérateur, les effectifs sont les suivants:
@@ -3922,7 +3799,6 @@ L'évolution des investissements de 2008 à 2009 (89,8 M€ en 2009 contre 113,4
 ONF: Les effectifs sous-plafond de l'ONF sont en diminution de -1,5 % en 2009 et en 2010, évolution de référence figurant dans le contrat d'objectifs 2007-2011. Cette hypothèse correspond à un  remplacement pour deux départs à la retraite. De plus, l'effectif 2009 intègre 5 ETP du programme 142 au titre de l'intégration de l'Arboretum des Barres à l'ONF. IFN: Suite à la tempête Klaus de janvier 2009, 9 ETPT supplémentaires ont été accordés à l'IFN. Cependant, cet effectif  "tempête" est sans incidence sur l'effectif 2009 en ETP, puisque ces agents ne seront plus rémunérés par l'IFN au 31/12/2009.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Forêt Programme n° 149 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3973,7 +3849,6 @@ Prévention des risques et protection de la forêt
 Prévention des risques et protection de la forêt
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 149 Forêt 135 -->
 
 <!-- tableau id=p135-t171 pages=135 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -4004,7 +3879,6 @@ Après déversement, les actions de ce programme intègrent l’ensemble des dé
 # PROGRAMME 206
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2010 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 137 -->
 
 ### PROGRAMME 206
 
@@ -4025,7 +3899,6 @@ Après déversement, les actions de ce programme intègrent l’ensemble des dé
 <!-- /sommaire -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4038,7 +3911,6 @@ Après déversement, les actions de ce programme intègrent l’ensemble des dé
 L’intervention des gestionnaires publics de la « sécurité et qualité alimentaires » s’inscrit dans un contexte dominé par la mondialisation. Les produits alimentaires et leurs matières premières, les animaux et les plantes circulent d’un continent à l’autre provoquant, outre un évident brassage culturel, une mise en commun des risques dont l’augmentation oblige à une surveillance plus large et plus réactive. Ce brassage entraîne également la mondialisation des alertes. Une erreur ou une fraude à l’autre bout du monde peut mettre en cause la sécurité alimentaire française. La veille sanitaire est devenue une composante majeure de la sécurité. La mondialisation touche également les règles sanitaires applicables aux produits échangés qui ne sont plus déterminées par les seules autorités françaises. L’Organisation mondiale de la santé animale, le Codex alimentarius, la Convention internationale pour la protection des végétaux deviennent des prescripteurs incontournables. Le droit communautaire, qui depuis 1964 marquait de plus en plus profondément le droit national, est devenu, en matière de sécurité sanitaire alimentaire, le fondement juridique unique depuis l’entrée en application du nouveau dispositif juridique européen dénommé « paquet hygiène » initié par le règlement n° 178/2002 du Parlement européen et du Conseil du 28 janvier 2002 établissant les principes généraux et les prescriptions générales de la législation alimentaire, instituant l’Autorité européenne de sécurité des aliments et fixant les procédures relatives à la sécurité des denrées alimentaires. Les contrôles y sont normalisés dans leur quantité comme dans leur nature. Leur réalisation selon ces standards est la condition de la crédibilité des garanties sanitaires que la France donne à ses produits alimentaires exportés. La France tire désormais les bénéfices des efforts accomplis pour améliorer la situation sanitaire de son important cheptel. La brucellose, la tuberculose, la rage et même l’encéphalopathie spongiforme bovine (ESB) peuvent être considérées comme éradiquées. Il faut veiller à préserver cet acquis que les mouvements des hommes, des animaux, des produits alimentaires et des plantes menacent chaque jour un peu plus. La réactivité des services de contrôle est essentielle pour que l’éventuelle contamination d’une exploitation ou d’un système de fabrication ne prenne une ampleur nationale. L’influenza aviaire en est l’illustration du moment, succédant en cela à la fièvre aphteuse ou la dioxine. La fièvre catarrhale ovine (FCO) démontre quant à elle que la santé du cheptel n’est jamais acquise et que nous devrons être capables de nous adapter à de nouvelles affections endémiques. Par ailleurs, le consommateur français ne cesse de réaffirmer son double souci d’une part de la maîtrise du risque alimentaire et de l’amélioration de son sentiment de sécurité et d’autre part du respect du monde dans lequel il vit et dont sont issues les matières premières de son alimentation. Il porte ainsi une attention renforcée à la protection de l’environnement et au traitement de l’animal. Il souhaite voir mises en œuvre les techniques de production les plus respectueuses du fait biologique. Ainsi se confirme la pertinence de l’approche systémique de la sécurité sanitaire résumée dans la formule « du champ à l’assiette » qui constitue désormais une norme internationale où le contrôle s’exerce depuis le stade de la production primaire de la matière première agricole ou aquacole jusqu’à celui de la remise au consommateur, en passant par toutes les étapes de l’élaboration des produits alimentaires. Ce contrôle ne concerne pas seulement le produit mais les conditions dans lesquelles lui et ses matières premières sont élaborés. L’analyse des processus d’élaboration devient la clé de voûte de l’analyse des risques. La volonté de la direction générale de l’alimentation d’assurer une maîtrise globale des risques sanitaires et phytosanitaires sous les différents angles de la veille sanitaire, des contrôles, de la promotion de modes de production répondant aux attentes sociales et de la modernisation des services a été le fondement de son projet stratégique 2007-
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 139 -->
 
 \2009. L’année 2010 permettra de construire un nouveau plan stratégique pour la direction prenant en compte la réforme de l’échelon départemental des services déconcentrés. Cette même volonté inspire le pilotage du programme « sécurité et qualité sanitaires de l’alimentation » resserré autour des quatre objectifs décrits ci-après. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4058,7 +3930,6 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4095,7 +3966,6 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 141 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4130,7 +4000,6 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p142-t237 pages=142 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4155,7 +4024,6 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 143 -->
 
 ### DÉPENSES FISCALES6
 
@@ -4179,7 +4047,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 7 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4215,14 +4082,12 @@ Action n°06 (56,69%)
 Action n°08 (0,55%)
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 145 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
 Parce que la santé de l'homme est étroitement liée à son alimentation et que la qualité de celle-ci dépend beaucoup de l'état de santé des végétaux et des animaux dont elle est issue, ce programme vise à contribuer à l'amélioration de la qualité sanitaire des productions agricoles pour préserver la santé des consommateurs. Ainsi, dans le domaine de la sécurité des aliments, de la santé et de la protection des animaux et des végétaux, le Ministère de l’alimentation, de l’agriculture et de la pêche (MAAP) conduit des actions destinées à assurer la maîtrise des risques sanitaires et phytosanitaires, promouvoir la qualité et la diversité des produits alimentaires, garantir la transparence sur la composition, l’origine et le mode de production des denrées et des aliments pour animaux, notamment par la mise en œuvre de contrôles et d’inspections. Dans le domaine de la production végétale, il accompagne la mise en œuvre de modes de production plus respectueux de la santé humaine et de l’environnement par des actions préventives de surveillance et en veillant, par des procédures appropriées, à garantir que les techniques utilisées ou les méthodes de lutte sont acceptables au regard des risques pour la santé et pour l’environnement. Ces actions sont conduites sur la base d’une évaluation scientifique des risques et font appel à l’appui scientifique et technique d’établissements publics et à un réseau de laboratoires. Ce programme s’inscrit dans un environnement contraint par un corpus législatif et réglementaire national (code rural, code de la santé publique, code de l’environnement, code de la consommation) qui pour une grande part trouve son origine dans des dispositions communautaires et internationales (Convention internationale pour la protection des végétaux, Codex alimentarius, Organisation mondiale de la santé animale), à l’évolution duquel le ministère contribue activement. La part des risques sanitaires et phytosanitaires liés aux échanges s’accroît régulièrement avec le développement de ceux-ci et impose une vigilance renforcée et des mesures de maîtrise et de lutte parfois lourdes. Certaines de ces actions s’inscrivent dans le cadre d’une programmation communautaire bénéficiant d’un cofinancement de l’Union européenne : c’est principalement le cas des opérations relevant de la lutte contre l’ESB et les autres encéphalopathies spongiformes subaiguës transmissibles (ESST) comme la tremblante. Le programme est piloté au niveau central par le directeur général de l’alimentation (DGAL) du MAAP. S’agissant d’actions ayant un caractère éminemment régalien, les acteurs en sont naturellement les unités de la direction générale et, au niveau local, sous l’autorité des préfets, d’une part les services de contrôles vétérinaires qui mettent en œuvre les actions relatives à l’hygiène et à la sécurité des denrées animales ou d’origine animale, ainsi qu’à la santé et à la protection des animaux, et d’autre part les services de contrôles phytosanitaires qui mettent en œuvre les actions relevant de la protection sanitaire des végétaux et des produits végétaux. Les directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), créées le 1er janvier 2009, ont notamment pour mission de coordonner les actions sanitaires à l’échelon de la région. Le programme comporte les moyens alloués à l’Agence française de sécurité sanitaire des aliments (AFSSA), opérateur chargé de conduire l’évaluation du risque sanitaire et d’apporter un appui scientifique et technique (notamment au travers d’un réseau de laboratoires nationaux) pour la définition des mesures de gestion du risque. Le programme articule ses actions avec d’autres politiques publiques relatives notamment à l’enseignement supérieur et à la recherche agricoles (programme 142). Concernant plus particulièrement les missions d’inspection sanitaire de la direction, la collaboration interministérielle s’effectue principalement avec le ministère de l’économie, de l’industrie et de l’emploi (direction générale de la consommation, de la concurrence et de la répression des fraudes) ainsi qu’avec le ministère de la santé, de la jeunesse et des sports (direction générale de la santé). Cette articulation se formalise au 1er janvier 2010, à l’échelon départemental, par la mise en place de directions départementales interministérielles associant les services de contrôles vétérinaires et phytosanitaires, les unités départementales de la répression des fraudes et le champ de l’action sociale relevant de l’action sanitaire et sociale, de la jeunesse et des sports sous l’angle commun de la protection des populations.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -4241,7 +4106,6 @@ ACTION n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sani
 ACTION n° 08 : Qualité de l’alimentation et offre alimentaire
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 147 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -4260,7 +4124,6 @@ La convention internationale pour la protection des végétaux (CIPV), adoptée 
 prévention et de protection de la forêt sont coordonnées par le département de la santé des forêts (DSF) dont les missions sont la surveillance de la santé des forêts, le diagnostic et le conseil en matière de gestion des problèmes phytosanitaires. Le DSF assure le fonctionnement du réseau de correspondants-observateurs. L’Office national des forêts (ONF) et le Centre national professionnel de la propriété forestière (CNPPF)
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 participent également à ce réseau. De plus, la contribution du programme à un organe de la convention de Genève (International co-operative program on assessment and monitoring of air pollution effects on forests – ICP Forests) permet de suivre les effets de la pollution atmosphérique à longue distance sur la santé des forêts.
 
@@ -4277,7 +4140,6 @@ Les informations diffusées résultent de la valorisation du réseau de surveill
 Cette action vise à assurer la maîtrise des maladies animales dangereuses pour l’homme et/ou pour l’économie de l’élevage, à surveiller la bonne utilisation des substances administrées à l’animal et à veiller à ce que ses conditions de vie et d’utilisation respectent les règles de bientraitance pour les animaux de rente comme de compagnie. Pour protéger la santé animale, une surveillance constante des maladies animales est assurée. Toute suspicion ou déclaration de l’un de ces maladies par un vétérinaire ou un éleveur déclenche un dispositif opérationnel de lutte préétabli (veille-alerte nationale pouvant conduire à la mise en œuvre des plans d’urgence sanitaires). En outre, un contrôle de l’état sanitaire des animaux importés est assuré ainsi que la certification sanitaire des animaux exportés. Pour surveiller l’utilisation des substances administrées à l’animal, des prélèvements sont réalisés dans le cadre de plans de surveillance ainsi que des contrôles dans les lieux de fabrication et de distribution de ces substances. Pour contrôler les règles de bientraitance des animaux, des visites inopinées sont réalisées dans les lieux de détention ou lors des transports d’animaux ainsi que dans le cadre de l’instruction des plaintes déposées par des particuliers et des associations. En outre des procédures d’agrément préalable de certaines installations ou de certaines personnes pour l’exercice d’activités particulières contribuent à cet objectif (recherche scientifique,…). Cette action est menée par les services vétérinaires en étroite relation avec les groupements de défense sanitaire (GDS), groupements d’éleveurs dont la vocation est de participer à la mise en œuvre des actions à caractère sanitaire dans les élevages de bétail (notamment concernant les maladies pour lesquelles les mesures de lutte sont réglementées et dirigées par l’État). Les services vétérinaires travaillent aussi avec les groupements techniques vétérinaires qui animent le réseau des vétérinaires sanitaires, en particulier ruraux, en partenariat étroit avec les GDS. Enfin, un réseau de plus de 100 laboratoires spécialisés dépendant pour la plupart des conseils généraux, permet de réaliser dans des conditions réglementaires appropriées les analyses nécessaires à la mise en œuvre de cette action. La présente action est encadrée par un corpus législatif et réglementaire harmonisé à l’échelle communautaire qui s’appuie sur des règles internationales (Office international des épizooties et Conseil de l’Europe). Les principaux textes sont repris dans le code rural (Livre II, titre I concernant "la garde et la circulation des animaux et produits animaux" notamment le chapitre IV relatif à "la protection des animaux" et le titre II concernant "la lutte contre les maladies des animaux") ainsi que le code de la santé publique (5ème partie, titre IV du Livre I concernant "les médicaments vétérinaires"). Les principaux axes d’intervention sont les suivants :
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 149 -->
 
 ### - La lutte contre les encéphalopathies spongiformes subaiguës transmissibles (ESST), notamment
 
@@ -4292,7 +4154,6 @@ l’encéphalopathie spongiforme bovine (ESB), maladie dont la transmission à l
 - La protection des animaux de rente et de compagnie, sujet dont la sensibilité médiatique est reconnue et pour lequel le citoyen est de plus en plus exigeant à l’égard de l’implication des pouvoirs publics compte tenu de l’évolution constatée des rapports entre l’homme et l’animal. Aussi, les conditions d’élevage, d’abattage et de transport font l’objet de règles relatives à la bientraitance des animaux au travers de textes harmonisés à l’échelle européenne.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### - Le contrôle de l’alimentation animale et du médicament vétérinaire nécessite la mise en place de plans de
 
@@ -4317,7 +4178,6 @@ Cette action vise à assurer une protection sanitaire optimale des consommateurs
 - L’inspection dans les autres établissements de la “ chaîne alimentaire ” permet une approche globale qui suit la chaîne d’élaboration et de commercialisation des produits et tient compte des interférences entre les différents stades qui multiplient les risques. La diversité et le nombre de ces établissements (environ 27 000 bénéficient d’un agrément sanitaire pour la mise sur le marché communautaire) ont conduit la DGAL à expérimenter un système de programmation des inspections reposant sur une méthode d’analyse des risques permettant d’utiliser au mieux les moyens disponibles, une attention particulière étant accordée aux établissements pour lesquels l’État délivre un agrément sanitaire. C’est dans ce cadre qu’est réalisée la surveillance sanitaire des zones de production des coquillages destinés à la consommation humaine.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 151 -->
 
 - Les contrôles à l’importation en provenance des pays tiers sont imposés par des directives européennes très précises. Les animaux vivants et les produits animaux et d’origine animale en provenance des pays tiers doivent être introduits dans l’Union Européenne par des postes d’inspection frontaliers agréés où ils sont soumis à un contrôle vétérinaire. Ces contrôles (près de 70 000/an) conduisent à une décision d'autorisation d'introduction, de refoulement vers le pays de provenance ou de destruction du lot lorsque celui-ci présente un risque pour la santé publique ou la santé animale.
 
@@ -4336,7 +4196,6 @@ Cette action vise à permettre à l’État de disposer de la capacité d’expe
 5 janvier 2006 d’orientation agricole.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Concernant le dernier point, l’Afssa est chargée depuis le 1er juillet 2006 de l’évaluation des demandes d’autorisation de mise sur le marché des produits phytopharmaceutiques, matières fertilisantes et supports de culture dont le financement est réalisé depuis 2007 au moyen d’une taxe fiscale affectée. L’appui scientifique et technique à la gestion des risques inclut :
 
@@ -4359,7 +4218,6 @@ Cette action, qui constitue la fonction "support" du programme, regroupe des cr�
 ### « Prévention et gestion des risques inhérents à la production végétale » ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 153 -->
 
 ### - 1 284 ETPT concourant à la réalisation de l’action 2 « Lutte contre les maladies animales et protection des
 
@@ -4388,7 +4246,6 @@ Il s’agit de construire avec les collectivités territoriales volontaires un p
 Il s’agit de rendre obligatoire des exigences minimales de qualité des repas en restauration scolaire en synergie et en cohérence avec des actions de sensibilisation des enfants autour du fait alimentaire. Les agents du MAAP incluront désormais ces contrôles d’équilibre nutritionnel des repas dans leur mission d’inspection sanitaire en restauration collective.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 - Inciter et accompagner les filières agroalimentaires en vue de l’amélioration de la qualité nutritionnelle des produits Les acteurs économiques, sous l’impulsion de l’État, ont un rôle fondamental à jouer pour rétablir la confiance du consommateur. Ils sont ainsi appelés à améliorer la qualité de l’offre et l’information sur les produits au travers de chartes d’engagement de progrès nutritionnel. Ces engagements portent sur l’évolution de la composition nutritionnelle des produits (sucres, fibres, matières grasses, …) et sur les modalités de vente et de consommation (présentation des produits, information, …). Les pouvoirs publics, garants de la crédibilité du système, ont mis en place un observatoire de la qualité alimentaire (OQALI), instrument d’évaluation et de suivi des efforts faits par les filières alimentaires. Cet observatoire permettra de suivre les caractéristiques nutritionnelles de l’offre alimentaire et ses évolutions selon les segments de marché.
 
@@ -4399,7 +4256,6 @@ L’aide aux plus démunis est une priorité à la fois nationale et européenne
 - la hausse des prix des denrées alimentaires, qui accroît le problème de leur accessibilité, - le déséquilibre nutritionnel et le problème de la qualité de l’alimentation. Les populations les plus démunies sont particulièrement touchées par cette double injustice. En complément du suivi du plan européen d’aide aux plus démunis dont le ministère assure l’interface, il s’agit d’améliorer la qualité nutritionnelle et organoleptique des produits distribués gratuitement dans le cadre de l’aide alimentaire aux plus démunis et de développer des outils informatifs et ludiques (ateliers culinaires et d’éveil sensoriel) pour accompagner la distribution de fruits et légumes aux populations défavorisées.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 155 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4414,7 +4270,6 @@ Les pratiques agricoles mises en œuvre par les agriculteurs font largement appe
 - de vérifier l’utilisation raisonnée des antibiotiques chez les porcins et le respect de l’interdiction des activateurs de croissance chez les veaux de boucherie et les jeunes bovins. Ces substances font l’objet d’une attention particulière des pouvoirs publics compte tenu de la sensibilité des citoyens à l’utilisation frauduleuse de substances interdites et aux trafics dont elles peuvent faire l’objet (activateurs de croissance) et des risques d’antibiorésistance évoqués en santé publique humaine.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 1.1 : Taux des non conformités au regard de l’application de la réglementation en matière d’utilisation des produits phytosanitaires
 
@@ -4467,7 +4322,6 @@ Cet indicateur est un indicateur d’effet plus que de résultat étant donné q
 - calcul réalisé en administration centrale par la DGAL sur la base des résultats transmis par les services déconcentrés - calcul réalisé en administration centrale par la DGAL sur la base des résultats transmis par les services déconcentrés.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 157 -->
 
 Mode de calcul de l’indicateur :
 
@@ -4496,7 +4350,6 @@ La couverture vaccinale élevée garantit la faible incidence de la maladie. La 
 L’objectif vise à mesurer l’impact sur les contaminations par les « zoonoses alimentaires » des mesures prises par les services de contrôle avec l’ambition d’élargir l’indicateur aux 2 ou 3 principales zoonoses qui feront l’objet de mesures de lutte en application de la réglementation européenne. Pour l’instant, l’indicateur proposé est limité aux affections à Salmonella Enteriditis dont la réduction du taux d’infection est le résultat des différentes actions entreprises. Les leviers d’action permettant d’atteindre la cible fixée sont les suivants : contrôles officiels dans les élevages de poules pondeuses (vérification des mesures de protection sanitaire et de la réalisation des autocontrôles dépistant précocement les éventuelles contaminations), l’abattage et l’indemnisation des troupeaux détectés positifs pour éviter la propagation et la mise sur le marché d’œufs potentiellement contaminés.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 3.1 : Taux d’infection à Salmonella Enteriditis des élevages de poules pondeuses
 
@@ -4529,7 +4382,6 @@ Précisions méthodologiques
 Ce coût est un coût complet par inspection qui intègre : la masse salariale, les frais de fonctionnement (essence, véhicule, matériel informatique, formation continue, …), le coût (masse salariale et fonctionnement) des fonctions support (gestion des ressources humaines, comptabilité, logistique générale…) et le coût des analyses réalisées dans le cadre des plans de surveillance et des plans de contrôles. Source des données : SIGAL, données budgétaires (PLF, LFI, loi de règlement) Mode de calcul : coût des inspections réalisées sous démarche assurance qualité/nombre d’inspections réalisées sous démarche assurance qualité.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 159 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4571,7 +4423,6 @@ Ce coût est un coût complet par inspection qui intègre : la masse salariale, 
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p160-t147 pages=160 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -4598,7 +4449,6 @@ Le plafond d'emplois du programme s'élève pour 2010 à 5 336 ETPT, dont 2,6% e
 Toutes catégories confondues, 151 départs sont prévus dont 100 au titre des départs en retraite. Les autres mouvements correspondent à des départs en détachements, disponibilités, congés parentaux, congés longue durée, etc. La date moyenne de sortie est estimée au mois de juillet. Les hypothèses de recrutements externes ont été déterminées à minima (49 ETP) afin de permettre au ministère de réaliser les suppressions d’emplois prévues en 2010. Les dates moyennes d'entrée sont estimées au mois de septembre pour les agents de catégorie A administratifs, au mois d'Avril pour les agents de catégorie A techniques et mi-juillet  pour les autres catégories.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 161 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4653,7 +4503,6 @@ Le programme est composé de 7 actions.  Seule l'action 6 "mise en œuvre de la 
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Pour tenir compte de l’importance relative du corps des ingénieurs du génie rural, des eaux et des forêts (IGREF) au sein du MAAP (les IGREF représentent 1% des effectifs du programme 206), seule une partie de la fusion des corps des IGREF et des ingénieurs de ponts et chaussées est financée dans l’enveloppe de retour catégoriel aux agents. Parmi les facteurs de la catégorie « Autres » expliquant l’évolution de la masse salariale se trouve un financement supplémentaire pour cette fusion, à hauteur de 0,07 M€. Les coûts moyens d'entrée et de sortie en année pleine sont  estimés comme suit. Ils ont notamment été retenus pour valoriser le schéma d'emploi (coûts d'entrée) et calculer l'incidence de l'effet de Noria. Ces coûts s'entendent hors contribution employeur au compte d'affectation spéciale "pensions".
 
@@ -4674,7 +4523,6 @@ Pour tenir compte de l’importance relative du corps des ingénieurs du génie 
 Le PLF 2010 a été construit avec une hypothèse de valeur moyenne du point fonction publique de 55,42 € intégrant une hausse de 0,73 % en masse, soit 996 444 €. Par ailleurs, la mise en œuvre du dispositif de garantie individuelle du pouvoir d'achat (GIPA) s'élève à  216 218 €, connaissant ainsi une diminution de 7,7 % par rapport à 2008.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 163 -->
 
 <!-- tableau id=p163-t135 pages=163 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4704,7 +4552,6 @@ Les mesures catégorielles mises en œuvre par le MAP ont deux objectifs princip
 Le GVT solde est estimé à +1,82% en 2010 (soit 3 109 068 €), dont +1,9% de GVT positif (soit 3 004 672 €), et 0,08% de GVT négatif (soit 104 396 €).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p164-t150 pages=164 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -4746,7 +4593,6 @@ Le montant des allocations suivantes est variable en fonction du montant des res
 - Séjours en centre de vacances spécialisés : l’allocation est de 18,82 € par jour et par enfant.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 165 -->
 
 <!-- tableau id=p165-t173 pages=165 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4779,7 +4625,6 @@ Le montant des allocations suivantes est variable en fonction du montant des res
 - 0,2 M€ au titre de la gestion immobilière des services déconcentrés (baux pluriannuels).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Le montant prévisible des engagements non couverts en CP à fin 2010 se décompose comme suit :
 
@@ -4792,7 +4637,6 @@ Le montant prévisible des engagements non couverts en CP à fin 2010 se décomp
 - 33,3 M€ correspondant à des opérations engagées mais qui ne donneront pas lieu à paiement effectif (opérations n’ayant pas fait l’objet d’une clôture dans les systèmes d’information).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 167 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4822,7 +4666,6 @@ Le montant prévisible des engagements non couverts en CP à fin 2010 se décomp
 Aux termes de la Convention Internationale pour la Protection des végétaux (CIPV), adoptée en 1951 et ratifiée par la France en 1958, le ministère chargé de l'agriculture est responsable de la mise en œuvre de mesures destinées à prévenir la dissémination et l’introduction d’organismes nuisibles aux végétaux et aux produits végétaux. La surveillance biologique s’exerce sur les végétaux et sur les produits végétaux (prospection des organismes nuisibles de quarantaine), sur la qualité des eaux et des sols (pesticides persistants, métaux lourds, dioxines) et sur les organismes génétiquement modifiés (biovigilance). Elle s’appuie sur l’expertise du laboratoire national de protection des végétaux (LNPV). Le LNPV est constitué d’un réseau de laboratoires spécialisés dans la mise au point de méthodes de détection. Ces unités spécialisées réalisent les analyses à caractère réglementaire et participent aux analyses de risque. A ce réseau s’ajoutent deux stations de quarantaine (ligneux et plantes herbacées). L’état sanitaire des cultures peut être menacé par l’introduction de nouveaux organismes de quarantaine et de leur possible acclimatation sur le territoire français. Aussi, pour se prémunir contre ces infestations est-il nécessaire de mettre en œuvre des plans de contrôle représentatifs des différentes situations pédo-climatiques. Lutte préventive contre les ennemis de la culture (860 000 €) : La surveillance du territoire vise à la prévention des risques phytosanitaires. Elle permet notamment de mener une lutte préventive raisonnée ainsi qu'une lutte curative efficace dans le cadre de la réalisation de plans de surveillance du territoire et de la certification de la qualité des végétaux (ex : délégation de service public auprès du groupement national interprofessionnel des semences et des plants pour les actions de contrôle relatives à la délivrance du passeport phytosanitaire européen) Par ailleurs, le plan « Banane propre », initié en 2009, sera poursuivi en 2010 (200 000 € en AE=CP) afin de trouver des solutions alternatives non chimiques au traitement aérien des bananeraies. Effets non intentionnels des pratiques agricoles (1 165 900 €) : Les crédits affectés à la gestion des risques biotechnologiques doivent permettre d’assurer une surveillance renforcée des végétaux composés en tout ou partie d'OGM disséminés dans l'environnement ou mis sur le marché.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Cette surveillance doit permettre :
 
@@ -4856,7 +4699,6 @@ Dans le domaine des intrants, il s’agit de s’assurer que les pratiques de di
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 169 -->
 
 ### Promotion des modes de production respectueux de l’environnement : AE = CP = 1 083 085 €
 
@@ -4884,7 +4726,6 @@ Mise en œuvre du plan Ecophyto 2018 (1 000 000 €) À la suite du Grenelle de 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### Laboratoire national de la protection des végétaux : AE = CP = 3 372 163 €
 
@@ -4928,7 +4769,6 @@ Créé en 1989, le département de la santé des forêts a pour mission de surve
 Dans le domaine de la santé végétale, la gestion des foyers consiste à assurer non seulement le traitement obligatoire des productions végétales mais également l’indemnisation des producteurs. En cas d’arrachage ordonné par l’administration par mesure de précaution, une indemnisation peut être opérée dans les conditions prévues à l’article L. 251-9 du code rural qui prévoit, notamment, de responsabiliser les professionnels quant à la qualité sanitaire de leurs productions via la mise en place de caisses de solidarité. Dans le secteur de la filière maïs, les modalités de participation de l'État aux frais nécessairement occasionnés par la lutte contre Diabrotica virgifera virgifera (Le Conte) ont été récemment fixées par un arrêté du 24 juillet 2009 conformément aux dispositions du code rural précitées.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 171 -->
 
 ### Promotion des modes de production : AE = CP = 348 485 €
 
@@ -4957,7 +4797,6 @@ Avertissements agricoles : 178 430 € Les informations diffusées sont de natur
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### Suivi des risques sanitaires et phytosanitaires FREDON : AE = CP = 5 507 000 €
 
@@ -5007,7 +4846,6 @@ Ces crédits concernent la gestion des maladies animales (EST et hors EST). S'ag
 - faune sauvage : 115 000 € pour la lutte contre différentes maladies (tuberculose pour le gibier, fièvre West-Nile pour les oiseaux sauvages, echinococcose et rage pour les renards).
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 173 -->
 
 2 100 000 € sont également programmés afin de développer les réseaux sanitaires. Les actions correspondent à la formation des vétérinaires sanitaires, à la mise en place de réseaux d’épidémiosurveillance, à des achats de matériels (cartes) et à la mise en place de télé-procédures pour les visites sanitaires en élevage. Enfin, 210 000 € sont également prévus pour les développements informatiques du système d'information destiné à prendre en charge la gestion informatisée de l'ensemble des activités des directions départementales des services vétérinaires (DDSV). Lutte contre les EST : AE = CP = 20 244 131 €
 
@@ -5033,7 +4871,6 @@ Les mesures financées concernent la surveillance et l’élimination des grande
 - filière ovine et caprine : Les dépenses concernent principalement la lutte contre la brucellose (prise de sang, visites cheptels animaux réagissant, actes de police sanitaire à la suite d’avortements, analyses…) et contre la fièvre catarrhale ovine.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - filière porcine et sangliers : Les actions concernent la lutte contre la maladie d’Aujeszky, la réalisation d’enquêtes sur la prévalence de la trichinellose et la lutte contre les pestes porcines. Une campagne de vaccination orale des sangliers contre la peste porcine classique (PPC) est à nouveau programmée en 2010. L’objectif d’éradication de cette maladie dans la faune sauvage des départements de la Moselle et du Bas-Rhin n’est pas encore atteint, mais la maladie ne circule désormais plus qu’à très bas bruit.
 
@@ -5054,7 +4891,6 @@ Les mesures financées concernent la surveillance et l’élimination des grande
 La maîtrise d’une épizootie se déclarant sur le territoire national nécessite une très grande réactivité, non seulement des directions départementales des services vétérinaires, mais également des éleveurs et des vétérinaires sanitaires au travers de la mise en œuvre d’un plan d’action préétabli dénommé « plan d’urgence ».
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 175 -->
 
 Afin de disposer de moyens d'éradication opérationnels en cas de découverte d’épizootie, un marché public a été conclu avec une société afin d’assurer l’euthanasie des oiseaux atteints ou contaminés. Ce marché comporte une veille 24h/24, 7j/7, 365j/an, des exercices et le cas échéant une intervention réelle.
 
@@ -5105,7 +4941,6 @@ Il est prévu la conception d’un DVD relatif à "une opération d’abattage e
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les visites sanitaires obligatoires doivent permettre à chaque éleveur de bénéficier des conseils d’un vétérinaire sanitaire dans le domaine de la santé publique vétérinaire, à savoir les pratiques de maîtrise de la qualité sanitaire de la production. Ceci permet d’envisager des solutions aux éventuels problèmes, avant que ceux-ci ne soient générateurs de dangers pour le consommateur ou les animaux, mais aussi avant que ceux-ci ne soient relevés par un contrôle officiel de l’administration. Identification et traçabilité des animaux : AE = CP = 9 672 000€
 
@@ -5130,7 +4965,6 @@ Les conditions d’élevage des animaux font de plus en plus l’objet de règle
 Pour assurer la sécurité des aliments, l’Union européenne a exigé des États membres la mise en place de plans de contrôle pour la recherche et le dosage de résidus de substances interdites (activateurs de croissance, certains antibiotiques) ou de résidus de médicaments vétérinaires chez l’animal ou ses produits (viandes, lait, œufs). Des plans de surveillance des substances indésirables (résidus de médicaments, résidus chimiques) dans les aliments pour animaux sont également réalisés. Comme en 2009, des plans expérimentaux seront prévus sur certaines substances interdites telles que les promoteurs de croissance. Ceux-ci permettront de valider ou diffuser de nouvelles méthodes, ou d’identifier de nouvelles problématiques.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 177 -->
 
 <!-- tableau id=p177-t117 pages=177 -->
 |  | AE | CP |
@@ -5208,7 +5042,6 @@ Le paiement des indemnisations aux éleveurs est réalisé en compensation des a
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### TRANSFERT AUX AUTRES COLLECTIVITÉS : AE = CP = 5 157 012 €
 
@@ -5241,7 +5074,6 @@ Une subvention annuelle est accordée aux établissements départementaux de l�
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 179 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5280,7 +5112,6 @@ Inspection dans les autres établissements : 1 022 400 € en AE=CP Ces établis
 Au cours de l'opération « Alimentation vacances 2008 », 19 573 contrôles ont été effectués, entraînant 67 fermetures d’établissements. Ces inspections ont donné lieu à 592 procès verbaux, 1 559 saisies d'aliments non conformes pour une quantité totale saisie de 38,9 tonnes. Les contrôles portent à titre d’exemple sur l’hygiène des denrées alimentaires, la gestion des invendus, le respect des températures de conservation des produits, le respect des procédures de nettoyage et la formation du personnel aux règles générales d'hygiène des aliments.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### Contrôle à l’importation en provenance des pays tiers : AE = CP = 442 000 €
 
@@ -5331,7 +5162,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 181 -->
 
 ### Surveillance de la contamination des denrées, gestion des alertes : AE = CP = 3 155 000 €
 
@@ -5355,7 +5185,6 @@ Qualité sanitaire des ressources aquacoles : 3 165 000 € en AE=CP en 2010 La 
 - la surveillance (phycotoxines, phycoplancton, microbiologie, métaux lourds), 2 118 000 € - des analyses virales et microbiologiques du laboratoire national de référence (LNR), soit 500 000 € - la surveillance zoosanitaire (analyses des pathologies des mollusques), soit 300 000 € - des études (études sur les contaminations par les métaux lourds, validation des tests chimiques, études de zones en vue du classement, sur les mollusques), soit 247 000 €
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Conventions identification des risques sanitaires : 585 858 € en AE=CP La DGAL est amenée à conclure des conventions d’identification des risques sanitaires avec des partenaires comme le CEMAFROID et l’AFSSA afin de financer des actions d’appui à l’identification de risques sanitaires ou/et de lutte contre les risques sanitaires dans les établissements agroalimentaires. Ces conventions doivent permettre d’adapter les mesures de maîtrise des risques aux risques émergents ou aux nouvelles conditions de production en agroalimentaire (exemple : mise en place d'un programme de recherche confiée à l'AFSSA sur le bassin d'Arcachon sur la contamination par des micro-algues toxiques en milieu ostréicole en partenariat avec la DPMA). Plan national d'action PCB : 510 000 € en AE=CP Conformément au plan interministériel d'actions sur les polychlorobiphényles mis en place par les ministères en charge de la santé, de l'agriculture et de la pêche et de l'écologie, le programme 206 supporte des actions relatives au renforcement de la surveillance des milieux aquatiques et à l'adoption des mesures de gestion des risques appropriées. Achat et étalonnage de thermomètres : 222 260 € en AE=CP Afin d'effectuer les contrôles prescrits par la réglementation communautaire et nationale (règlement CE n° 854/2004), la DGAL a conclu un marché national relatif à l'acquisition de matériels techniques (thermomètres) ainsi qu’à leur vérification périodique.
 
@@ -5374,7 +5203,6 @@ La mobilisation de crédits d’intervention correspond à la lutte contre les s
 Les dépenses d’intervention concernent le dispositif juridique d’indemnisation des éleveurs de troupeaux de volailles faisant l’objet d’un abattage sanitaire et/ou d’opérations de nettoyage et de désinfection renforcées, sur ordre de l’administration, suite à la mise en évidence de salmonelles. L’indemnisation varie en fonction de la valeur des animaux abattus et/ou des mesures de nettoyage et de désinfection à appliquer avant la réintroduction d’animaux sains. En ce qui concerne les filières de reproduction dinde et Gallus gallus, ainsi que la filière de production d’œufs de consommation, seuls les troupeaux adhérant à la charte sanitaire (convention avec l’État conditionnée par le respect de règles de bio-sécurité en élevage) bénéficient de l'indemnisation d’élimination et de nettoyage-désinfection.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 183 -->
 
 Le tableau suivant donne le détail des transferts aux entreprises prévus pour 2010 dans le cadre de la lutte contre les salmonelles en élevages de volailles, en fonction du taux de contamination estimé :
 
@@ -5436,7 +5264,6 @@ Le MAAP finance, au moyen de conventions, les laboratoires nationaux de référe
 - du développement, de l'optimisation et de la validation de méthodes d'analyse et de la participation à leur normalisation, - de la réalisation d'analyses officielles et notamment de la confirmation de résultats d'analyses réalisées par des laboratoires agréés ou reconnus, - d'assurer une veille scientifique et technique.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p184-t117 pages=184 -->
 |  | AE | CP |
@@ -5453,7 +5280,6 @@ Le MAAP finance, au travers de conventions, des programmes permettant de faire �
 La DGAL assure le secrétariat de 2 instances de consultation : le conseil national de l'alimentation, consulté sur la définition de la politique alimentaire du gouvernement et le haut conseil des biotechnologies. Le fonctionnement de ces instances entraîne des besoins en matière notamment de locations de salles, d'interprétariat et de fonctionnement courant. Le Conseil national de l’alimentation : 140 000 € en AE=CP Le Conseil national de l’alimentation est une instance consultative placée auprès des Ministres chargés de l’agriculture, de la santé et de la consommation. Il peut se prononcer sur les différents types de sujets concernant la politique alimentaire, qu’il s’agisse de qualité, de sécurité, de nutrition ou d’information des consommateurs. Sur la base de son organisation actuelle prévue par le décret n° 85-1282 du 27 novembre 1985, le CNA regroupe tous les partenaires de la filière alimentaire. Il est composé de 47 membres, représentant 7 « collèges » (association de consommateurs et d’usagers, producteurs agricoles, transformation et artisanat, distribution, restauration, syndicats des salariés de l’agriculture, de l’agroalimentaire et de la distribution, personnalités scientifiques qualifiées, représentants des ministères concernés, de l’AFSSA, de l’INRA, de l’IFREMER qui participent aux débats avec voix consultative). Le CNA a pris position ces dernières années sur un nombre croissant de sujets élaborés avec l’aide d’experts des diagnostics. Il a favorisé l’élaboration de solutions nouvelles et consensuelles entre tous les acteurs et rendu des avis sur la politique nutritionnelle (restauration scolaire, prévention de l’obésité infantile) ou la législation alimentaire (préparation de l’entrée en vigueur du règlement 178/2002 et du «Paquet hygiène») et proposé la mise en place d’outils de gouvernance de l’alimentation. Le Haut Conseil des biotechnologies : 200 000 € en AE=CP La loi du 25 juin 2008 relative aux OGM a doté la France d’une capacité d’expertise indépendante et pluridisciplinaire dans le domaine des biotechnologies, conformément aux recommandations du Grenelle de l’environnement. Les missions du Haut Conseil des biotechnologies sont d’éclairer le gouvernement sur toutes questions intéressant les organismes génétiquement modifiés ou toute autre biotechnologie. Le Haut Conseil des biotechnologies formule des avis en matière d’évaluation du risque pour l’environnement et la santé publique en cas d’utilisation confinée ou de dissémination volontaire des organismes génétiquement modifiés, ainsi qu’en matière de surveillance biologique du territoire prévue à l’article L. 251-1 du code rural, sans préjudice des compétences exercées par l’Agence française de sécurité sanitaire des aliments et l’Agence française de sécurité sanitaire des produits de santé. Structuré en deux comités, l’un scientifique et l’autre économique, éthique et social, le Haut Conseil des biotechnologies est chargé de questions transversales ou génériques ainsi que d’une mission de veille scientifique et d’information du public. Appui à la politique de normalisation et accès à l’information : 361 528 € en AE = CP
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 185 -->
 
 L’appui à la politique de normalisation et accès à l’information concerne :
 
@@ -5479,7 +5305,6 @@ La qualification «Agriculture raisonnée» est une démarche volontaire de l’
 Créée par la loi du 1er juillet 1998 afin de renforcer la veille et la sécurité sanitaires, l’Agence française de sécurité sanitaire des aliments (AFSSA) est un établissement public administratif. La dotation du MAAP permet de financer le fonctionnement des laboratoires de l’AFSSA, les deux tiers du fonctionnement des instances sous tutelle des ministères chargés de l’agriculture, de la consommation et de la santé, la moitié du fonctionnement de l’Agence nationale du médicament vétérinaire (ANMV) sous tutelle des ministères chargés de l’agriculture et de la santé et une partie des investissements des laboratoires consacrés à l’appui scientifique et technique et aux activités de recherche. Depuis juillet 2006, sur le fondement de l’article 70 de la loi n° 2006-11 du 5 janvier 2006 d’orientation agricole, l’établissement a une nouvelle mission en matière d’évaluation des intrants pour le végétal (produits phytopharmaceutiques, adjuvants, matières fertilisantes et supports de culture), ceci afin de séparer l’évaluation de la gestion des risques et de renforcer la capacité d’expertise. Cette nouvelle mission est financée par une taxe fiscale affectée. Les éléments de présentation et de justification de cette subvention figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p186-t151 pages=186 -->
 - **Titre** : ACTION n° 05 : Elimination des farines et des coproduits animaux
@@ -5511,7 +5336,6 @@ Le marché public de l’équarrissage, arrivé à son terme le 17 juillet 2009,
 - le déstockage supplémentaire de 130 000 tonnes (9,2 M€),
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 187 -->
 
 - la location des sites restant à déstocker ou nettoyer (10 M€), - la remise en état des sites (3,5 M€). ACTION n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation
 
@@ -5560,7 +5384,6 @@ Les actions sanitaires et sociales menées en faveur des agents des services cha
 Les crédits de formation continue servent à financer les plans locaux de formation. Ils contribuent au remboursement des frais de stage des agents (stages nationaux ou régionaux) et participent au financement d’actions organisées localement. Les secteurs vétérinaires et phytosanitaires se caractérisent par une très forte pression réglementaire (interne et européenne) et par une forte exposition aux aléas épidémiologiques. Les années 2009-2011 marqueront un moment charnière pour les services chargés de la mise en œuvre du programme 206 car elles correspondent à la finalisation et au déploiement de la démarche qualité, ainsi qu’aux projets suivants :
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - l'application du projet stratégique de la DGAL, - la mise en place des conclusions de la révision générale des politiques publiques, dont un des leviers d'action réside dans l'organisation de formations axées sur tous les services déconcentrés. Ces formations s'inscrivent dans la perspective d'une professionnalisation toujours plus grande des agents et des services ainsi que d'une évaluation continue de leur action (réglementation évolutive, meilleur ciblage des contrôles pour généraliser l'analyse de risque et la programmation).
 
@@ -5591,7 +5414,6 @@ Ces prévisions de dépenses comprennent les transferts suivants :
 - 718 800 € depuis le programme 215 pour la création des secrétariats généraux des directions départementales de la protection des populations (dans les départements de plus de 400 000 habitants) et des directions départementales de la cohésion sociale et de la protection des populations, - 102 579 € depuis le programme 215 au titre des moyens de fonctionnement des agents des services régionaux de la protection végétale (SRPV) transférés vers le programme 206 (complément au transfert réalisé en PLF 2009), - 78 030 € vers le programme 215 au titre de la contribution du programme 206 au Fonds d’insertion aux personnes handicapées (FIPH), - 43 110 € vers le programme 215, au titre des moyens de fonctionnement liés au transfert des inspecteurs généraux en charge de l’appui aux personnes et aux structures (IGAPS) pour la constitution des plates-formes de réseau d’appui aux structures et aux services, - 49 635 € depuis le programme 215, afin de couvrir les moyens de fonctionnement liés au redéploiement des ingénieurs d’appui territorial (IAT) dans les services régionaux de l’alimentation (SRAL) au titre de la politique de nutrition.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 189 -->
 
 ### Gestion immobilière des services de l’alimentation : 6 281 585 € en AE et 6 484 918 € en CP
 
@@ -5638,7 +5460,6 @@ Ces dépenses concernent deux types d’équipements :
 - Les dépenses pour les équipements informatiques et télématiques lourds (serveurs, autocommutateurs) sont estimés à 0,4 M€ en AE=CP.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p190-t173 pages=190 -->
 - **Titre** : ACTION n° 08 : Qualité de l’alimentation et offre alimentaire
@@ -5665,7 +5486,6 @@ Afin de mieux répondre aux attentes du consommateur et du citoyen, le ministèr
 - augmenter la consommation de fruits et de légumes, - améliorer la qualité de l'offre en restauration collective, - inciter et accompagner les filières agroalimentaires en vue de l'amélioration de la qualité nutritionnelle des produits, - permettre aux plus démunis d’accéder à une alimentation équilibrée et de qualité, - mieux connaître la perception par le consommateur de son alimentation et comprendre les comportements des consommateurs, rapprocher le consommateur du producteur, - développer des outils pour améliorer la transparence sur le suivi des actions et leur impact. Les dépenses de fonctionnement correspondent principalement au financement de l'observatoire de la qualité de l'alimentation (cofinancement avec le ministère de la santé), à la mise en place d'actions d'envergure nationale en relation avec les associations de consommateurs et les collectivités territoriales, à la conclusion de conventions d’expertises sur le comportement et la qualité de l'offre alimentaire, au financement de projets pilotes menés à titre expérimental et destinés à être étendus si les résultats sont satisfaisants et à la réalisation d’opérations de communication.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 191 -->
 
 <!-- tableau id=p191-t126 pages=191 -->
 - **Titre** : Liste des activités programmées AE=CP
@@ -5701,7 +5521,6 @@ Les dépenses d’intervention de l’action 8 correspondent à la mise en œuvr
 - mettre en place des actions relatives à l'offre alimentaire notamment pour des populations ciblées (scolaires, étudiants, personnes âgées...), - répondre aux besoins d'information des consommateurs, de formation à la nutrition, - améliorer l’accès des populations les plus précaires à une alimentation équilibrée et en quantité suffisante en développant des outils informatifs (ateliers culinaires et d'éveil sensoriel) pour accompagner la distribution de fruits et légumes aux populations défavorisées, - mettre en place des actions pour augmenter la consommation de fruits, légumes, féculents, poissons.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -5751,7 +5570,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2010 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 193 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5776,7 +5594,6 @@ Créée par la loi n° 98-535 du 1er juillet 1998 relative au renforcement de la
 - le niveau technique : constitution de groupes de travail spécifiques sur des sujets précis.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLF 2010 -->
 
 Le contrat d’objectifs et de moyens signé le 4 avril 2007 pour 4 ans (2007-2011) entre l’État et l’Agence définit 10 orientations stratégiques et 50 objectifs opérationnels. Le suivi annuel de son exécution est assuré par le conseil d’administration de l’agence. La loi n° 2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires a posé le principe selon lequel Gouvernement est autorisé à prendre par ordonnance, dans un délai de six mois à compter de la date de publication de cette loi, toutes mesures afin notamment d'instituer un nouvel établissement public reprenant l'ensemble des missions exercées par l'AFSSA et l'Agence française de sécurité sanitaire de l'environnement et du travail, AFSSET, ainsi que les biens, personnels, droits et obligations de ces agences, notamment les obligations de l'employeur à l'égard des personnels.
 
@@ -5801,7 +5618,6 @@ Le contrat d’objectifs et de moyens signé le 4 avril 2007 pour 4 ans (2007-20
 La subvention pour charges de service public (SCSP) s'élève pour le programme 206 à 55 468 000 € en AE = CP pour 2010, contre 52 755 555 € en AE = CP en LFI 2009. Cette évolution traduit une stricte application du contrat d’objectifs et de moyens, qui conduit à assurer le financement de l’évolution inéluctable des dépenses. Elle conduit l’opérateur à accroître sa part d’autofinancement, notamment pour la tranche 2010 du plan pluriannuel d’investissement. Suite à un changement de nomenclature, la subvention qui était versée jusqu’en 2008 par le programme 228 est désormais portée par le programme 204 (qui englobe notamment l’ancien programme 228). La subvention 2010 inscrite sur le programme 204 s’établit à 8 500 000 €. Elle finance, dans le strict  respect des engagements pris par l’Etat dans le contrat d’objectifs et de moyens 2007-2011 (COM), la mise en œuvre des orientations prévues par le COM. Il est à noter que la SCSP présentée dans ce tableau intègre désormais en base le transfert à l’AFSSA de 10,5 ETP au 1er janvier 2008 dans le cadre de la fusion du laboratoire central des services vétérinaires et du laboratoire de Rungis (500 K€ en 2009)  ainsi que le transfert vers l’AFSSA de 7 ETP au 1er janvier 2009 du laboratoire d’étude sur les résistances du service de protection des végétaux rattaché à la direction régionale de l'alimentation, de l’agriculture et de la forêt de Lyon (670 K€ en 2009 comprenant également les dépenses de fonctionnement et d’investissement correspondantes et 520 K€ en 2010).
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2010 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 195 -->
 
 ### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -5840,7 +5656,6 @@ Le budget 2009 de l’opérateur AFSSA a été établi en application du contrat
 Le montant des investissements en 2009 de 12,8 M€ représente, d'une part, la tranche 2009 des opérations engagées au cours des exercices précédents pour 4,9 M€ et, d'autre part, la tranche nouvelle en 2009 pour 7,6 M€. Les principales opérations nouvelles en 2009 concernent la rénovation des laboratoires, 3,2 M€, les dépenses informatiques pour 1,9 M€ et l'acquisition de divers matériels scientifiques nécessaires au maintien du niveau de performance des laboratoires pour 2,2 M€. Le budget prévisionnel 2009 fait apparaître à ce stade un prélèvement sur le fonds de roulement de 7,9 M€ qui fait suite à un apport au fonds de roulement de 0,9 M€ en 2008 et de 4,9vM€ en 2007
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLF 2010 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5872,7 +5687,6 @@ Les montants présentés ci-dessus dans le tableau des dépenses par destination
 (1) La réalisation 2008 reprend la présentation du RAP 2008. La réalisation 2008 intègre l’ensemble des ETP rémunérés en 2008, y compris les 50,2 ETPT dévolus au traitement du stock de dossiers transférés à la DIVE et correspond à une sous-consommation du plafond de 49 ETP (plafond 2008 à 1100 ETP). Pour 2009, les emplois sous plafond rémunérés par l'opérateur sont de 1 107 ETP, soit par rapport au plafond 2008, +7 ETP supplémentaires liés au transfert du laboratoire du service régional de la protection des végétaux de Lyon à l'AFSSA. L'effectif 2009 hors plafond, 43 ETP, correspond à des emplois sur conventions avec l'Union européenne, les collectivités locales et d’autres établissements publics administratifs. Les emplois 2009 non rémunérés par l'opérateur en fonction dans l'opérateur (38 ETPT) correspondent à des agents mis à disposition par d’autres EPA et par des collectivités locales (dont 33 agents mis à disposition par le conseil général des côtes d'Armor qui ont vocation à être intégrés à l'AFSSA en 2010 – catégorie « emplois rémunérés par l’opérateur hors plafond »). La prévision 2010 des emplois sous plafond rémunérés par l'opérateur, 1 069 ETP, prend en compte l’achèvement de l’apurement du stock de dossiers transférés à l’AFSSA en 2006 (-60 ETP), l'augmentation du flux de nouveaux dossiers (+ 28 ETP), la dernière étape du plan pluriannuel de renforcement de l'ANMV (+ 1 ETP) et la non-reconduction de 7 emplois ouverts en 2009 au titre de l'examen des dossiers communautaires de limite maximal de résidus (LMR), (- 7 ETP). L’augmentation de 33 emplois de 2010 hors plafond financés sur conventions et la diminution de 33 emplois non rémunérés par l'opérateur en fonction dans l'opérateur représente le transfert à l'AFSSA des 33 agents auparavant mis à disposition par le conseil général des Côtes d'Armor.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2010 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 197 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5971,7 +5785,6 @@ URBANISME, PAYSAGE, EAU ET BIODIVERSITÉ
 URBANISME, PAYSAGE, EAU ET BIODIVERSITÉ
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 ANALYSE DES COÛTS PLF 2010 -->
 
 <!-- tableau id=p198-t168 pages=198 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -6008,7 +5821,6 @@ Les actions de ce programme intègrent l’ensemble des dépenses de personnel, 
 Le programme dispose d’une action « Mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation » qui regroupe les crédits de personnel et de fonctionnement des services de contrôles vétérinaires, des services régionaux de l’alimentation (SRAL) au sein des directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), dont le transfert des effectifs du programme soutien « Conduite et pilotage des politiques de l’agriculture », initié au début de l’année 2009, sera achevé en 2010 ainsi que les crédits de la direction générale de l’alimentation relatifs aux actions de communication. Ces moyens sont intégralement répartis entre les actions « Prévention et gestion des risques inhérents à la production végétale » (12%), « Lutte contre les maladies animales et protection des animaux » (26 %), « Prévention et gestion des risques sanitaires liés aux denrées alimentaires » (56 %), « Qualité de l’alimentation et offre alimentaire » (moins de 1 %) et les actions des programmes « Prévention des risques » et « Urbanisme, paysages, eau et biodiversité » de la mission « Écologie, développement et aménagement durables » (6%).
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2010 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 199 -->
 
 Un déversement est également opéré de l’action « Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires » vers l’action « Recherche, développement et transfert de technologie » du programme « Enseignement supérieur et recherche agricoles ». Ce déversement reflète les prestations de recherche de l’agence française de sécurité sanitaire des aliments (AFSSA) correspondant à la convention passée au titre de l’étude alimentation totale et à la masse salariale du laboratoire équin de Dozulé. Les actions du présent programme reçoivent leur quote-part des moyens des services déconcentrés, des moyens de l’administration centrale et des moyens communs du ministère de l’alimentation, de l’agriculture et de la pêche relevant du programme soutien « Conduite et pilotage des politiques de l’agriculture ». Ces déversements sont estimés à 8 % du total des ventilations externes opérées depuis le programme soutien. L’action « Élimination des farines et des coproduits animaux » bénéficie des moyens de fonctionnement de l’agence de services et de paiement (ASP) consacrés au service public de l’équarrissage, inscrits dans le programme « Économie et développement durable de l’agriculture, de la pêche et des territoires ». Le programme « Facilitation et sécurisation des échanges » de la mission « Gestion des finances publiques et des ressources humaines », le programme « Prévention et sécurité sanitaire » de la mission « Santé » et le programme « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, intégration et égalité des chances » participent à la mise en œuvre de l’action « Prévention et gestion des risques sanitaires liés aux denrées alimentaires », sans que cela donne lieu, à ce stade, à déversement en analyse des coûts.
 
@@ -6021,7 +5833,6 @@ Les crédits directs du PLF 2010 s’élèvent à 589 M€. Les ventilations maj
 # PROGRAMME 215
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture Programme n° 215 201 -->
 
 ### PROGRAMME 215
 
@@ -6042,7 +5853,6 @@ Les crédits directs du PLF 2010 s’élèvent à 589 M€. Les ventilations maj
 <!-- /sommaire -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage des politiques de l’agriculture Programme n° 215 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6055,7 +5865,6 @@ Les crédits directs du PLF 2010 s’élèvent à 589 M€. Les ventilations maj
 Le ministère de l'alimentation, de l'agriculture et de la pêche (MAAP), volontairement engagé dans une vaste réorganisation de ses services, doit faire face à un périmètre de missions sensiblement transformé par le contexte de la RGPP, les évolutions de la politique agricole commune et le Grenelle de l’environnement. Il doit par ailleurs s'assurer de l’adaptation qualitative de l'ensemble de ses métiers et de ses compétences aux enjeux qu'il a à relever afin de garantir à tous les citoyens une politique alimentaire, agricole et rurale qui préserve le développement économique et les équilibres écologiques, la sécurité sanitaire et l'excellence alimentaire. Dans ce contexte, les agents et les services du ministère sont au cœur du dispositif de performance et des leviers d'action mobilisés pour offrir à l'ensemble des usagers, sur la base de fonctions support et de pilotage renouvelées et professionnalisées,  un service public de qualité. Pour atteindre cet objectif, le ministère poursuit donc la démarche exigeante menée antérieurement sur ses actions prioritaires, en continuant à porter avec ambition la logique d'efficience des fonctions de pilotage et de support qui a été la sienne depuis la mise en œuvre de la LOLF. Il développe par ailleurs la cohérence des fonctions portées par les différentes entités du ministère (administration centrale, services déconcentrés et établissements publics) et réinvestit dans leur contenu. L'implication du ministère dans les nombreux chantiers interministériels relevant des domaines de la GRH, des systèmes d'information, des achats, de l'immobilier ou encore de la logistique a ainsi nourri le dispositif d'accompagnement qui permettra en 2010 la création, sur le territoire, de 240 nouvelles directions départementales interministérielles (direction départementale de la protection des populations, direction départementale de la cohésion sociale et de la protection des populations ou direction départementale des territoires), faisant suite notamment à l'expérimentation en 2009 des 55 premières directions départementales de l’équipement et de l’agriculture (DDEA). Dans cette même perspective, au niveau de l'administration centrale, les capacités d’analyses stratégiques du service de la statistique, de la stratégie et de la prospective, créé en 2008 au sein du secrétariat général, sont confortées en 2010, avec la volonté de fournir à l'ensemble des services du ministère des études et des outils de pilotage dans les différents domaines publics complexes dont ils ont la responsabilité, qu'il s'agisse de l'alimentation et de la nutrition, du développement durable, des biotechnologies, de la politique agricole commune ou encore du domaine des risques et de leur gestion. Les quatre axes majeurs de la stratégie du programme sont les suivants : La politique de simplification administrative et de dématérialisation par développement de téléservices, portée par le service de la modernisation, s'inscrit durablement comme le vecteur de la politique du ministère au bénéfice de ses usagers. A ce titre, en 2010, dans le cadre des travaux de  la statistique agricole et du réseau d'information comptable agricole, qui permettent notamment de fournir à l'ensemble des usagers du ministère, tant au niveau national qu'européen, les principaux indicateurs de l'agriculture française, le MAAP a décidé d'adopter pour le recensement de l'agriculture, opération majeure de  2010, la saisie mobile comme mode de recueil de l'information auprès des exploitants agricoles. Les aspects novateurs de ce mode de collecte participent fortement au processus général de dématérialisation en cours au ministère, et impactent significativement l'ensemble des étapes du processus : de la collecte mutualisée des données à la constitution de l'entrepôt de données du ministère. Ils serviront, à partir du RAP 2010, à généraliser les enquêtes statistiques selon les mêmes méthodes innovantes.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 215 Conduite et pilotage des politiques de l’agriculture 203 -->
 
 Le plan "Emplois Métiers Horizon 2012" (EMH 2012) piloté par le service des ressources humaines, place les agents au cœur du dispositif de transformation du ministère. Le plan "EMH 2012", initié en 2009, permet au ministère d'entrer dans une démarche pluriannuelle très active de gestion des emplois et des métiers, en identifiant les ressources disponibles, les opportunités de redéploiement interne et externe et les besoins de recrutement. Le MAAP vise ainsi, dans un cadre de réduction d'emplois contraint, à anticiper les besoins des services, à renforcer la professionnalisation des agents et à organiser les mobilités adaptées au développement des missions. Pour la conduite de ce plan, le responsable de programme a mis en place dès juin 2009 un réseau d’appui aux parcours professionnels et au management des structures (RAPS). Il est composé de missions territoriales, interrégionales et d’une tête de réseau nationale. Ces acteurs nationaux et locaux ont un rôle déterminant à jouer dans la réussite de ce plan, notamment dans le déploiement du dispositif d’accompagnement individualisé des agents sur lequel il se fonde. Le Plan Administration Exemplaire (PAE) du MAAP, sous l'impulsion du service des affaires financières, sociales et logistiques, structure la démarche éco-citoyenne des services du ministère. Des objectifs quantifiés de développement durable, cohérents avec la stratégie ministérielle de développement durable (SMDD), vont devoir ainsi trouver rapidement leur traduction dans le fonctionnement courant de l'administration centrale et des services déconcentrés du ministère. Les  résolutions du plan, définies de manière complémentaire au bilan carbone, donnent le cadre ministériel des actions prévues par la circulaire du Premier ministre du 3 décembre 2008 ;  il sera alimenté par des actions locales particulières proposées par les services déconcentrés du ministère. En phase avec le PAE, le programme conduit par ailleurs une politique immobilière volontariste de rationalisation des implantations des services du ministère. Le projet de création d'un second pôle parisien sur le site de Picpus s'inscrit dans cet objectif. Des 7 sites actuels, seul le site de Varenne sera conservé. L’enjeu de ce projet comme pour ceux des services déconcentrés est de mettre fin à la dispersion des sites, afin de diminuer les coûts de fonctionnement courants et d’offrir des conditions de travail fonctionnelles aux agents. L'approche en coût global est privilégiée, en intégrant très en amont des projets les dimensions environnementales et de performances énergétiques des constructions. Sur le territoire régional, les directions régionales deviennent les structures pivot de l'intervention et de la mise en œuvre efficace de l'ensemble des politiques ministérielles ; pour atteindre cet objectif, les fonctions d'appui sont réorganisées et les capacités de pilotage et de gestion concertée des services sont regroupées et élargies. La création en 2009 des directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF) renforce la cohésion du ministère en matière d’accompagnement des politiques agricoles, alimentaires et de développement des territoires ruraux. Les fonctions de pilotage des DRAAF sont élargies à l'ensemble des services départementaux et des établissements publics intervenant en région dans les domaines de  compétences du ministère : les DRAAF devront présenter en 2010 une vision stratégique partagée du territoire régional. En matière de gestion, le déploiement dès 2010 de CHORUS, nouveau système financier et comptable de l'Etat, dans un cadre interministériel mutualisé constituera également un enjeu de premier ordre pour les DRAAF. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6072,7 +5881,6 @@ Le plan "Emplois Métiers Horizon 2012" (EMH 2012) piloté par le service des re
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et pilotage des politiques de l’agriculture Programme n° 215 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ### INDICATEUR 3.3 Ratio d’efficience bureautique
 
@@ -6081,7 +5889,6 @@ Le plan "Emplois Métiers Horizon 2012" (EMH 2012) piloté par le service des re
 ### INDICATEUR 4.1 Efficience des services régionaux et départementaux du ministère de l’agriculture et de la pêche
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 215 Conduite et pilotage des politiques de l’agriculture 205 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6112,7 +5919,6 @@ Le plan "Emplois Métiers Horizon 2012" (EMH 2012) piloté par le service des re
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et pilotage des politiques de l’agriculture Programme n° 215 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6141,7 +5947,6 @@ Le plan "Emplois Métiers Horizon 2012" (EMH 2012) piloté par le service des re
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 215 Conduite et pilotage des politiques de l’agriculture 207 -->
 
 <!-- tableau id=p207-t237 pages=207 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6169,7 +5974,6 @@ Le plan "Emplois Métiers Horizon 2012" (EMH 2012) piloté par le service des re
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et pilotage des politiques de l’agriculture Programme n° 215 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -6196,7 +6000,6 @@ Action n°03 (60,47%)
 Action n°04 (10,22%)
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 215 Conduite et pilotage des politiques de l’agriculture 209 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -6211,7 +6014,6 @@ ACTION n° 03 : Moyens des directions régionales de l’alimentation, de l’ag
 ACTION n° 04 : Moyens communs
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conduite et pilotage des politiques de l’agriculture Programme n° 215 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -6242,7 +6044,6 @@ Cette action regroupe l'ensemble des moyens de personnel et de fonctionnement de
 - « Action sanitaire et sociale » et « Formation continue » individualisent des moyens qui contribuent de manière stratégique à la mise en œuvre de la gestion des ressources humaines. Les crédits dédiés à l'action sanitaire et sociale du ministère contribuent à l'amélioration de l'environnement professionnel des agents, au financement d'équipements sociaux ou à la réponse aux situations sociales d'urgence. Les moyens consacrés aux actions de formation continue (hors dépenses de personnel) visent à assurer l'adaptation à l'emploi des personnels, à renforcer les compétences techniques et administratives ou à faciliter la promotion interne par les formations aux concours et examens.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 215 Conduite et pilotage des politiques de l’agriculture 211 -->
 
 ### ACTION n° 02 Évaluation de l’impact des politiques publiques et information économique
 
@@ -6263,7 +6064,6 @@ Depuis l'année 2000, un programme d'évaluation est établi chaque année par l
 La statistique agricole rassemble, traite, analyse et diffuse les données statistiques relatives à l'agriculture, la forêt, la pêche, les industries agricoles et alimentaires, l'occupation du territoire, les équipements et l'environnement en zone rurale. Les services de statistique agricole regroupent un service central, dont une partie a été délocalisée à Toulouse, et des échelons régionaux spécialisés. Ils réalisent, tous les dix ans, de grandes opérations statistiques comme les recensements agricoles (le prochain aura lieu en 2010, des crédits spécifiques ont été positionnés au budget triennal 2009-2011) ou l'inventaire des équipements. Plus régulièrement, ces services mènent des enquêtes auprès des agriculteurs (structures des exploitations, productions animales et végétales, pratiques culturales, résultats comptables, environnement…), auprès des entreprises agroalimentaires (production, commercialisation, résultats économiques…), auprès des collectivités territoriales (gestion des déchets et de l'eau, équipements…), sur le territoire national (occupation de l'espace…). Ils exploitent, à des fins statistiques, des documents administratifs (PAC, BDNI…). Ils établissent, en liaison avec l'INSEE, les comptes de l'agriculture et un grand nombre d'indices économiques (indice des prix de gros, indice des prix d'achat des moyens de production, …).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conduite et pilotage des politiques de l’agriculture Programme n° 215 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 La production de la statistique agricole donne lieu à des analyses et études, diffusées dans les publications AGRESTE et sur le site Internet. Ces études couvrent les différents domaines du champ de compétence du ministère et sont réalisées à différents niveaux géographiques : départemental, régional, national et européen. La statistique agricole élabore et diffuse régulièrement des diagnostics conjoncturels, ainsi que des prévisions à court terme. La statistique agricole est une composante de la statistique publique française et tous ses travaux sont réalisés en concertation avec les partenaires économiques et sociaux dans le cadre du conseil national de l'information statistique (CNIS). De plus, la statistique agricole est fortement réglementée au niveau européen. L'essentiel des travaux et des résultats obtenus font l'objet de règlements de la Commission européenne. Les enquêtes et analyses sont à la charge financière des Etats, sauf pour les recensements et le réseau d’information comptable agricole (RICA) qui bénéficient d’une contribution de la Commission européenne (pour une très faible part). ACTION n° 03 Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt; directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt
 
@@ -6286,7 +6086,6 @@ Cette action regroupe l’ensemble des moyens communs qui ne relèvent pas spéc
 -garantir une formation initiale et une formation permanente de qualité et accompagner les évolutions fonctionnelles et sectorielles des agents ; - optimiser la communication interne et externe du ministère ; - améliorer la performance des systèmes d’information ; - renforcer l’action de la politique immobilière afin d’adapter les infrastructures aux missions du ministère ; - défendre l’intérêt de l’État devant les juridictions.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 215 Conduite et pilotage des politiques de l’agriculture 213 -->
 
 ### Acteurs
 
@@ -6299,7 +6098,6 @@ L'action comporte les postes suivants :
 -La formation initiale des agents de l'État qui individualise les charges de rémunération des élèves et des stagiaires en formation. Sont notamment concernés les ingénieurs élèves du génie rural, des eaux et des forêts affectés à l'ENGREF, les inspecteurs élèves de la santé publique vétérinaire affectés à l'ENSV, les élèves ingénieurs de l’agriculture et de l’environnement (IAE) affectés dans les ENIT, les techniciens supérieurs des services affectés à l'Institut de formation des techniciens du ministère chargé de l'agriculture (INFOMA). - Les dépenses de personnel des agents mis à disposition par le ministère et au bénéfice du ministère (remboursement de personnel mis à disposition du MAAP). - Les moyens de personnel et de fonctionnement de l'INFOMA, établissement d'application exclusivement dédié à la formation des fonctionnaires. Les moyens des autres écoles de formation sont inscrits dans le programme « Enseignement supérieur et recherche agricoles», dans la mesure où leur vocation première est de former des personnels civils, formation sanctionnée par une délivrance de titre. - Les crédits relatifs à la politique informatique  qui participent à la réalisation des objectifs ministériels, c’est à dire plus particulièrement au développement des projets informatiques structurants et aux infrastructures techniques. - Les crédits relatifs à la politique immobilière, tant au niveau central qu’au niveau des services déconcentrés, qui portent sur la réhabilitation, la rénovation, les achats et les constructions. - La politique d’information et de communication interne et externe du ministère mise en œuvre par la délégation à l’information et à la communication. - Les crédits relatifs aux frais judiciaires et réparations civiles. - Le fonds pour la réforme de l’État qui finance toutes les mesures relatives à l’adaptation et à la modernisation des services, des structures et des méthodes de travail.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6314,7 +6112,6 @@ Les systèmes d'information sont au cœur des stratégies et de la modernisation
 - réduire les coûts d’informatisation, notamment dans le cadre d’une bonne intégration des systèmes du ministère et ceux des principaux établissements publics partenaires. Sur un plan technique, afin de fédérer l’ensemble des télé démarches du ministère et de disposer d'un point d’accès unique pour l’administration électronique du ministère à destination des usagers, un « portail usagers » www.mesdemarches.agriculture.gouv.fr a été ouvert en juillet 2008. Ce portail, qui donne accès aux formulaires et aux procédures administratives dématérialisées (télé procédures) et met en ligne des informations personnalisées (télé services) permet de se rapprocher de l'usager, d'améliorer le service qui lui est rendu et de porter à sa connaissance les informations et le suivi des dossiers le concernant. Dans le domaine agricole, Télépac constitue un projet emblématique au bénéfice des agriculteurs. Ce type d'application a vocation à inclure tous les régimes d'aides gérés par le MAAP. Il permet aux exploitants qui le souhaitent de saisir et de mettre à jour leur registre parcellaire graphique et de réaliser en ligne leur déclaration de surface, dans le cadre de leur demande d'aides agricoles communautaires. 400 000 demandeurs sont concernés. Ce dispositif présente des avantages à la fois pour l’exploitant, grâce à des aides et des contrôles en ligne, et pour les services départementaux du ministère, avec des gains de temps, moins de saisies et une diminution des taux d'erreurs dans les dossiers. Pour la campagne 2009, Télépac a été complété : de manière à offrir aux agriculteurs la possibilité de télé déclarer l’ensemble des types d’aides directes dites de masse et de suivre en ligne l’avancement de l’instruction de leurs dossiers et des paiements ainsi que de déposer leur demande d'aide consécutive à une calamité agricole (Telecalam). Une importante campagne de communication a été réalisée. Une progression significative de l’usage a pu être constatée avec 30% de télé déclaration. Le ministère conduit plusieurs autres projets en matière de dématérialisation. Plus d'une dizaine d’applications sont d'ores et déjà opérationnelles. On peut citer, le dossier de demande de bourse d'étude d'enseignement supérieur, le titre d'emploi simplifié agricole, la déclaration de salaires, les déclarations d'activité liées à la mise en place du "paquet hygiène", les procédures liées à l'abattage des bovins ou aux exportations … Dans le domaine de l'enseignement agricole, les télé procédures développées concernent les Etablissements publics et portent sur le la gestion des examens, les pré-inscriptions, le recueil des notes et la consultation des résultats (120 000 actes/ans, 100%), la diffusion des résultats (160 000 actes/an, 100%). Dans le domaine de l'alimentation, elles portent sur les échanges avec les équarrisseurs (220 000 actes/an, 100%), les demandes et résultats d'analyses avec les laboratoires (20 000 000 actes/an, 72%).
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 215 Conduite et pilotage des politiques de l’agriculture 215 -->
 
 Dans la relation du MAAP avec ses agents, les agents ont accès à leur dossier individuel (30 000 dossiers, 85%), et ils pourront prochainement accéder à des nouveaux services en ligne (demande de mobilités, demande de formations...).
 
@@ -6353,7 +6150,6 @@ Précisions méthodologiques
 - Explications sur la construction de l’indicateur : L'indicateur mesure en pourcentage le nombre d'agents affectés à la gestion du personnel (N1) au sens large (gestion statutaire et gestion de proximité), rapporté au nombre total d'agents gérés par le ministère (N2). Les prévisions et cibles de cet indicateur ont été revues à la hausse pour tenir compte de la mise en œuvre le plan « Emplois Mobilités Horizon 2012 », et plus particulièrement des efforts de mobilisation RH pour accompagner l'évolution des métiers et des compétences et organiser les mobilités adaptées aux besoins des services. Le nouveau réseau des IGAPS, qui vient en appui de ce plan, renforce les effectifs dédiés à la RH. Une amélioration du ratio est attendue par la suite, en lien avec le nouveau SIRH et la mise en place de l'opérateur national de paye. OBJECTIF n° 3 : Optimiser la gestion des moyens de fonctionnement
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Le ministère a décidé d'élaborer son plan administration exemplaire (PAE) en complémentarité avec son bilan carbone. Il a pris en 2009 des dispositions pour inciter tous ses services à se montrer exemplaires au quotidien et à appliquer à leur fonctionnement interne des objectifs en matière de responsabilité environnementale et sociale, qu’ils promeuvent auprès de l’ensemble des acteurs professionnels du ministère. Les services déconcentrés sont associés à l'élaboration du PAE du ministère et des actions particulières peuvent donc être proposées localement. Ces actions concernent la quasi totalité des dépenses de fonctionnement courant des services : solutions d'impression, gestion des déchets, achats de véhicules, choix de déplacements ou encore dépenses d'éclairage et marchés mobiliers et bureautiques…… En matière immobilière, le schéma pluriannuel de stratégie immobilière du MAAP approuvé par le conseil immobilier de l'État est en cohérence avec le PAE. Ce schéma prévoit pour les services parisiens du MAAP une localisation recentrée sur deux pôles à partir de 2013 : l'un maintenu sur le site historique (rue de Varenne, 7è arrondissement) et l'autre dans le 12è arrondissement, le pôle Picpus regroupant six sites d'implantation. Par rapport à la prolongation spontanée des tendances sur les cinq ans qui viennent, la construction de ce deuxième pôle devrait permettre une économie de 18% du coût moyen d'exploitation du poste de travail en administration centrale. En effet, il est prévu que ce coût, qui aurait atteint tendanciellement 13 071€ sans cette restructuration immobilière, soit contenu à 10 713€.
 
@@ -6384,7 +6180,6 @@ le coût du poste de travail en administration centrale.
 - diminution de l’effectif de 1,5% par an. La cible est fixée à l'année 2013 car c'est à cette date que sera terminée l'opération de relocalisation sur deux sites des services parisiens du ministère.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 215 Conduite et pilotage des politiques de l’agriculture 217 -->
 
 ### INDICATEUR 3.2 : Dépense moyenne de fonctionnement courant par agent (hors loyers et charges immobilières)
 
@@ -6435,7 +6230,6 @@ Précisions méthodologiques
 Après la mise en place des BOP régionaux, dès le début de gestion 2008, permettant de déléguer des responsabilités budgétaires importantes au niveau régional avec la répartition des moyens d’intervention et de fonctionnement des services déconcentrés sur l’ensemble du territoire régional, il a été décidé de créer en 2009 des nouvelles directions régionales de l'alimentation de l'agriculture et de la forêt (DRAAF) et de confier ainsi au niveau régional la coordination locale de l’ensemble des politiques du MAAP, mises en œuvre tant par les services déconcentrés du ministère que par ses établissements publics. Ces DRAAF ont en particulier pour mission, la préparation et la mise en œuvre des stratégies partenariales en région et l’animation du réseau des services : ensemble des services départementaux interministériels appliquant les politiques du MAAP, y compris ceux portant les enjeux de sécurité sanitaire et alimentaire, au sein des directions départementales de la protection des populations (DDPP) et des directions départementales de la cohésion sociale et de la protection des populations (DDCSPP). A partir de 2010, les efforts de mutualisation de fonctions, traditionnellement portés dans un cadre essentiellement ministériel, comme par exemple la création des DRDAF de chef lieu de région et la constitution de secrétariats généraux communs entre DDSV et DDAF, font l’objet d’une nouvelle impulsion et s'inscrivent de manière particulièrement volontariste dans un schéma interministériel, dont la traduction immédiate sera la création de nouvelles directions départementales interministérielles (DDI), y compris dans le domaine vétérinaire (DDPP ou DDCSPP) et l'obligation pour les directions départementales des territoires (DDT), issues de l'expérience des premières DDEA, de mettre en œuvre avec efficience et lisibilité les politiques publiques portées par le ministère chargé de l’agriculture et le ministère chargé de l’écologie, afin de répondre aux nouveaux enjeux, liés notamment à l’évolution de la PAC et au Grenelle de l’Environnement.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 4.1 : Efficience des services régionaux et départementaux du ministère de l’agriculture et de la pêche
 
@@ -6458,7 +6252,6 @@ L’indicateur présenté porte sur l’efficience de la fonction support, il es
 - fonctions de pilotage (hors études et production de données statistiques des SRISE) - fonctions de communication - fonctions juridiques - fonctions RH - fonctions financières logistiques et immobilières, - fonctions informatiques et bureautiques Toutes les fonctions identifiées font l'objet d'une réorganisation et redistribution significative sur l'ensemble du territoire (entre échelon régional et départemental, entre secteur alimentaire et secteur agricole notamment). Les fonctions de pilotage régional sont élargies à toutes les compétences et à tous les services intervenant dans le champ ministériel, celles du niveau départemental sont partagées au sein de DDI en interministériel, dans le cadre de la nouvelle organisation de l'administration territoriale de l'État voulue par la RGPP. Les fonctions de communication et les fonctions juridiques ainsi que les fonctions de contrôle de gestion s'appuient désormais sur un réseau régional de personnes ressources en cours de professionnalisation, relais du niveau central et intervenant localement sur l'ensemble du champ des missions ministérielles. Les agents en charge des fonctions RH, financières, logistiques et immobilières et des fonctions informatiques, ont été particulièrement sollicités dans le cadre de la création des nouvelles directions régionales et départementales, pour mettre en œuvre les activités des services dans des conditions de périmètre et de travail totalement renouvelées. Ils sont par ailleurs, engagés dans un profond processus de transformation de leurs méthodes de travail, dont la cartographie et la réingénierie des procédures, constituent pour 2010 l'illustration, dans le cadre de la constitution des plates-formes interministérielles, notamment dans les domaines RH, budgétaires et comptables.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 219 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6497,7 +6290,6 @@ L’indicateur présenté porte sur l’efficience de la fonction support, il es
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p220-t147 pages=220 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -6524,7 +6316,6 @@ l'effet en année pleine des suppressions intervenues en 2009, soit – 117 ETPT
 Toutes catégories confondues, 597 départs (ETP) sont prévus dont 360 au titre des départs en retraite. Les autres mouvements correspondent à des départs en détachements, disponibilités, congés parentaux, congés longue durée, etc. La date moyenne de sortie est estimée au mois de juillet. Les hypothèses de recrutements externes ont été déterminées a minima (343 ETP) afin de permettre au ministère de réaliser les suppressions d’emplois de titulaires prévues en 2010 (-254 ETP). Par ailleurs, 150 ETP de vacataires seront supprimés en 2010. Les dates moyennes d'entrée sont estimées au mois de juin pour les agents de catégorie A administratifs, au mois d'août  pour les agents de catégorie A, B et C techniques et juillet pour les autres catégories.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 221 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6559,7 +6350,6 @@ L’action 01 regroupe l’ensemble des effectifs de l’administration centrale
 -120 ETPT pour le programme 206 pour la création des secrétariats généraux des DDPP (directions départementales de la protection des populations)  et des DDPPCS (directions départementales de la protection des populations et de la cohésion sociale) ; +9 ETPT en provenance du programme 206 pour la mise en place du réseau d'appui aux parcours professionnels et au management des structures (RAPS) ;
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 +1 ETPT pour la mise en œuvre des recrutements de l'enseignement agricole (depuis le programme 142) ; -15 ETPT redéployés sur le programme 206 pour le renforcement de la  politique de nutrition ; -31 ETPT correspondant aux agents des SRPV transférés vers le programme 206 (complément au transfert en PLF2009) +52 ETPT depuis le plafond d’emplois de l’Agence de services et de paiements (ASP) pour la prise en charge des agents mis à disposition du MAAP au titre de la convention cadre ayant accompagné la délocalisation du siège du CNASEA à Limoges (49 ETPT) et le transfert de trois contrôleurs généraux de l’AUP ; +5 ETPT depuis les plafonds d’emplois de l’ASP et France AgriMer pour la gestion des agents de ces établissements qui opteront pour la titularisation dans les corps du MAAP ; -5 ETPT pour la mise en place de nouvelles structures au sein des services du Premier Ministre (plates-formes RH, Union pour la Méditerranée, service des achats de l’État, haut commissariat à la diversité) ; -23 ETPT pour le transfert des postes de chargés de mission des secrétariats généraux pour les affaires régionales (SGAR)  vers les services du Premier Ministre ; -1 ETPT vers le Ministère de l'intérieur : pour la mise en place du service des achats de l'État (échelon régional) -1 ETPT à destination du centre national des archives de Pierrefitte ; -4 ETPT pour le transfert du service facturier au CBCM du MAAP.
 
@@ -6591,7 +6381,6 @@ L’action 01 regroupe l’ensemble des effectifs de l’administration centrale
 Pour tenir compte de l’importance relative du corps des ingénieurs du génie rural, des eaux et des forêts (IGREF) au sein du MAAP, seul une partie de la fusion des corps des IGREF et des ingénieurs de ponts et chaussées est financée dans l’enveloppe de retour catégoriel aux agents. Parmi les facteurs de la catégorie « Autres » expliquant l’évolution de la masse salariale se trouve un financement supplémentaire pour cette fusion, à hauteur de 2,6 M€. Les coûts moyens d'entrée et de sortie en année pleine sont  estimés comme suit. Ils ont notamment été retenus pour valoriser le schéma d'emploi (coûts d'entrée) et calculer l'incidence de l'effet de Noria. Ces coûts s'entendent hors contribution employeur au compte d'affectation spéciale "pensions".
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 223 -->
 
 <!-- tableau id=p223-t113 pages=223 -->
 | Catégorie d’emploi | Coûts d’entrée (1) | Coûts de sortie (1) |
@@ -6638,7 +6427,6 @@ L'effet extension année pleine est financé par le retour catégoriel à hauteu
 4) Mesures liées à la réorganisation des services de l'État : création du corps des IPEF (ingénieurs des ponts, des eaux et des forêts).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - la levée de freins à la mobilité qui rendent difficiles l'optimisation de l'allocation des moyens humains nécessaires pour soutenir l'effort de réduction et mettre en œuvre les réformes de structure décidées dans le cadre de la RGPP passe en particulier par la poursuite de l'harmonisation indemnitaire notamment entre les secteurs et filières d'emploi du ministère. Elles s'inscrivent dans le cadre du retour aux agents de la moitié des économies liées au non-remplacement de départs. La fusion des corps des ingénieurs du génie rural, des eaux et des forêts (GREF) et des ponts et chaussées (PC) est financée en partie seulement dans l’enveloppe de retour aux agents (0,6 M€). Le hors retour catégoriel représente ainsi 2 570 223 € en 2010, dont 753 289 € d’effet extension année pleine.
 
@@ -6680,7 +6468,6 @@ Le montant des allocations suivantes est variable en fonction du montant des res
 -Séjours en centre de vacances avec hébergement, - Séjours en centre de loisirs sans hébergement, - Séjours en maison familiale de vacances et gîte de France, - Séjours dans le cadre éducatif, - Séjours linguistiques.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 225 -->
 
 ### Enfance Handicapée
 
@@ -6715,7 +6502,6 @@ Agorha, projet de modernisation du système d'information des ressources humaine
 - étendre le périmètre du SIRH à de nouveaux domaines (gestion prévisionnelle des effectifs, gestion de la formation, des mobilités...).
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Ce projet concerne tous les secteurs d'emploi du ministère en administration centrale, en services déconcentrés et en établissements d'enseignement. Les populations impactées sont :
 
@@ -6745,7 +6531,6 @@ Ce projet concerne tous les secteurs d'emploi du ministère en administration ce
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 227 -->
 
 #### Explication des notes attribuées :
 
@@ -6778,7 +6563,6 @@ Ce projet concerne tous les secteurs d'emploi du ministère en administration ce
 - Rentabilité C : le produit ne remplace pas une application existante et de ce fait, il est difficile de chiffrer précisément les impacts métiers. Pour autant, des gains de productivité et d'efficacité sont attendus.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p228-t166 pages=228 -->
 - **Titre** : SYSTEME D’INFORMATION DE L’ALIMENTATION
@@ -6794,7 +6578,6 @@ Le MAAP exerce des compétences relatives à l'alimentation, à la santé des pl
 - conforter la sécurité et la qualité sanitaires de l'alimentation - renforcer l'évaluation et le pilotage des politiques - développer les échanges d'informations entre les acteurs partie prenante dans les politique de l'alimentation - renforcer l'efficience des services d'inspection - renforcer le lien entre les aspects métier et financier. L'étude a pour objectif d'élaborer les architectures fonctionnelle et technique cibles. Les conclusions seront disponibles en octobre 2009. Les blocs fonctionnels feront l'objet d'analyses MAREVA.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 229 -->
 
 <!-- tableau id=p229-t173 pages=229 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6831,7 +6614,6 @@ Le MAAP exerce des compétences relatives à l'alimentation, à la santé des pl
 - divers dispositifs et marchés pluriannuels (recensement agricole, restauration collective, nettoyage, impression, communication, etc.) pour 4,9 M€ ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 2) 38,5 M€ d’engagements non couverts surestimés du fait :
 
@@ -6844,7 +6626,6 @@ Le MAAP exerce des compétences relatives à l'alimentation, à la santé des pl
 - d’opérations d'investissement (10,5 M€) : en 2010, plusieurs opérations immobilières de construction et de réhabilitation et des projets informatiques vont être lancés sur le programme 215. Les AE correspondantes seront positionnées sur une opération d'investissement sans pour autant être formellement engagées dans leur intégralité sur des marchés dès 2010.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 231 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6874,7 +6655,6 @@ Les moyens de fonctionnement de l’administration centrale regroupent les dépe
 Ces crédits concernent le paiement des dépenses obligatoires et inéluctables (loyers, charges, fluides et autres dépenses) afférentes aux sites occupés par l'administration centrale. Pour la partie locative, il s'agit en majorité de baux de type "3, 6 et 9 ans". Par rapport à 2009, on constate une forte diminution des besoins en AE (- 15,5 M€ par rapport à la LFI 2009). Cette baisse  s'explique par l’engagement en 2009 de trois années de loyers du site de Vaugirard. Par ailleurs, l'estimation retenue afin d’appréhender les montants dus en 2010 est de 5,5 % pour l'augmentation annuelle des loyers, soit l'évolution de l'indice moyen du coût de la construction sur les quatre derniers trimestres, et de 3 % pour les charges. Comparativement à la LFI 2009, le montant des loyers budgétaires de l’administration centrale subit une augmentation de 1 148 390 € dont 809 622 € correspondent à une mesure de périmètre et 338 768 € à l’indexation de 2,7% des loyers budgétaires.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p232-t138 pages=232 -->
 - **Titre** : Le tableau ci-dessous précise l'affectation des crédits (en millions d'euros) :
@@ -6916,7 +6696,6 @@ Cette action couvre l’ensemble des moyens budgétaires destinés à financer l
 -les conventions avec les écoles et instituts sous tutelle du MAAP permettent l'accès des agents aux formations techniques plus spécifiques. Sont concernés tous les agents du ministère dans les domaines déclarés prioritaires par le comité d'orientation pour la formation continue ; - la réforme liée à la mise en application progressive de la formation professionnelle tout au long de la vie nécessite la professionnalisation du réseau des délégués régionaux et des responsables locaux de formation et son animation. Cette dépense incompressible est par ailleurs gage de meilleure efficacité, à terme, du dispositif au bénéfice de toute la communauté de travail du ministère. La différence entre les AE et les CP provient d’un marché relatif à la formation d’adaptation statutaire, engagé en majeure partie en 2009.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 233 -->
 
 L'accompagnement des réformes issues de la révision générale des politiques publiques mobilise 310 000 € en AE et 331 190 € en CP. La révision générale des politiques publiques (RGPP) se traduit en effet en administration centrale par des réorganisations de structures et des évolutions dans les métiers. Dans ce contexte, le service des ressources humaines fera porter l’effort sur deux points essentiels :
 
@@ -6959,7 +6738,6 @@ La différence entre autorisations d’engagement et crédits de paiement est de
 -le marché nettoyage des locaux pour 1M€ - le marché "affranchissement" pour 0,68 M€ - le marché reprographie pour 0,38 M€ - le marché abonnement pour 0,8M€
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les dépenses de logistique commune comprennent :
 
@@ -6994,7 +6772,6 @@ Il s’agit de divers achats dont le montant est supérieur à 10 000 € (mobil
 Il s’agit du versement de subventions à l'académie d’agriculture de France et à l’académie vétérinaire de France.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 235 -->
 
 <!-- tableau id=p235-t151 pages=235 -->
 - **Titre** : ACTION n° 02 : Évaluation de l’impact des politiques publiques et information économique
@@ -7047,7 +6824,6 @@ Les crédits consacrés au fonctionnement de la statistique agricole et du rése
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Légende : ce : enquête demandée par la communauté européenne ; cnis : enquête demandée par le conseil national de l’information statistique Recensement agricole  AE = 6 757 969 €  CP = 8 237 469 €
 
@@ -7058,7 +6834,6 @@ Le prochain recensement de l'agriculture (RA) aura lieu en 2010. Cette opératio
 Les études servent à fonder le rôle stratégique et politique que l'Etat doit exercer dans le pilotage de l'économie nationale. Ceci est renforcé, dans le cas du ministère de l’Alimentation, de l'agriculture et de la pêche, par la dimension internationale de la politique agricole commune. Dès 2009 ont débuté d'intenses réflexions sur la politique agricole de l'après 2013, dans un contexte mondial totalement inédit de prix agricoles en hausse et de crise économique. Le ministère s'est doté en 2008 d'une sous-direction de la prospective et de l'évaluation pour être en mesure de conduire les études appropriées. Les crédits doivent permettre de programmer une vingtaine d'études d'un coût moyen unitaire de 40 000 euros. Les études s'étalent en général sur deux exercices. Les consommations de crédits de paiement sont donc échelonnées. Il a été constaté sur les exercices précédents qu'environ 30 % de chaque programme étaient payés dans l'année, 60 % l'année suivante et 10 % l’année N+2. C'est ce pourcentage qui a été appliqué pour les prévisions de paiements.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 237 -->
 
 ### Évaluation des politiques publiques AE = 258 063 CP = 234 313 €
 
@@ -7091,7 +6866,6 @@ Il s’agit de divers achats dont le montant est supérieur à 10 000 € (mobil
 L’action 03 comprend 7.623 ETPT. Elle regroupe les personnels affectés dans les directions régionales de l’alimentation, de l’agriculture et de la forêt, dans les directions départementales de l’agriculture et de la forêt, dans les directions de l'agriculture et de la forêt et dans les directions départementales de l'équipement et de l'agriculture. Pour cette action les autorisations d’engagement et les crédits de paiement des dépenses de personnels s’élèvent à 450.023.746 €.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7133,7 +6907,6 @@ Les dépenses d’action sociale couvertes par les DRAAF, DDAF, DDEA et DAF sont
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 239 -->
 
 ### Formation continue 3 326 933 € AE=CP
 
@@ -7165,7 +6938,6 @@ Ces crédits servent à financer le fonctionnement courant des directions dépar
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### Fonds de concours
 
@@ -7213,7 +6985,6 @@ L’action 04 comprend 519 ETPT. Elle regroupe les personnels mis à disposition
 Les moyens communs regroupent les dépenses relatives à la politique informatique, à la politique d'information et de communication, à la réforme de l’État, aux frais judiciaires et réparations civiles. Ils couvrent également le financement de personnels spécifiques ainsi que le remboursement d'agents mis à disposition du ministère.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 241 -->
 
 ### DÉPENSES DE FONCTIONNNEMENT COURANT AE=24 962 192 € CP=24 307 137 €
 
@@ -7267,7 +7038,6 @@ Les charges de fonctionnement, qui permettent le maintien opérationnel des syst
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Ces crédits sont destinés à permettre le maintien de l’existant et ne concernent aucune action nouvelle de communication. Le décalage entre les AE et les CP provient du marché d’impression et de routage des magasines du ministère et du marché de revue de presse qui ont été engagés en 2008 pour 3 années. Réforme de l’État 770 000 €  AE=CP
 
@@ -7284,7 +7054,6 @@ Les crédits contribuent à assurer le paiement des conventions de mise à dispo
 Les crédits ont pour finalité le remboursement de personnel MSA mis à disposition du ministère de l’alimentation, de l'agriculture et de la pêche. Il fait l'objet d'une convention entre le MAAP et la CCMSA. En 2007, une nouvelle convention de remboursement des personnels des caisses de MSA mis à disposition du ministère a été signée pour cinq ans. Cette période a été couverte dans son intégralité en AE. De ce fait, seuls les crédits de paiement sont programmés. Du fait du transfert en 2009 d'une partie des agents des caisses de la MSA vers le ministère en charge du travail, un transfert des crédits correspondant à cette convention a été réalisé pour le PLF 2010.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 243 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC AE=CP = 1 800 000 €
 
@@ -7333,7 +7102,6 @@ Les dépenses d'investissement sont en augmentation par rapport aux prévisions 
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### Politique immobilière - Rénovation AE = 12 328 131 € CP = 6 885 858 €
 
@@ -7372,7 +7140,6 @@ Les crédits visent à assurer la maintenance courante des bâtiments et à pour
 Il est prévu en 2010 un rattachement de 2 700 000 € en AE et de 600 000 € de fonds de concours « investissement » en CP. Ils correspondent à la participation du conseil général des Yvelines pour la construction de la direction départementale de l’équipement et de l’agriculture dans le département.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 245 -->
 
 <!-- tableau id=p245-t154 pages=245 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7386,7 +7153,6 @@ Il est prévu en 2010 un rattachement de 2 700 000 € en AE et de 600 000 € d
 Les crédits d’intervention de cette action (760 000 € en AE=CP) sont répartis entre le versement d'une subvention au Gouvernement de la Polynésie pour le transfert sans remplacement de personnel de l'Etat en poste dans l'administration territoriale polynésienne (700 000 €) et le versement des subventions à des associations œuvrant pour la promotion de l’agriculture (Centre d’accueil de la presse étrangère : 30 000 €, Association française des journalistes agricoles : 20 000 €, Association des membres de l’ordre du mérite agricole : 5000 €, Écrivains paysans : 5 000 €).
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -7436,7 +7202,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture OPÉRATEURS Programme n° 215 247 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7456,7 +7221,6 @@ Le décret 97-570 du 19 mars 1997 portant création et organisation de l’Insti
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OPÉRATEURS PLF 2010 -->
 
 ### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -7513,7 +7277,6 @@ Le décret 97-570 du 19 mars 1997 portant création et organisation de l’Insti
 (1) La réalisation 2008 reprend la présentation du RAP 2008. La réalisation 2008 ne retient que les emplois rémunérés par l’opérateur correspondant au personnel permanent, à savoir le directeur, une documentaliste et un agent de service. Les prévisions 2009 et 2010 intègrent les vacations accordées à l'INFOMA, transformées en ETP. Les emplois rémunérés par l’État sont des agents administratifs ainsi que des intervenants pour les formations.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture ANALYSE DES COÛTS Programme n° 215 249 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7636,7 +7399,6 @@ URBANISME, PAYSAGE, EAU ET BIODIVERSITÉ
 URBANISME, PAYSAGE, EAU ET BIODIVERSITÉ
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage des politiques de l’agriculture Programme n° 215 ANALYSE DES COÛTS PLF 2010 -->
 
 <!-- tableau id=p250-t171 pages=250 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -7673,7 +7435,6 @@ Ce programme regroupe les services ayant en charge les fonctions transversales d
 Ces actions se déversent dans les autres actions des différents programmes du ministère de l’alimentation, de l’agriculture et de la pêche (MAAP) ainsi que dans deux programmes du ministère de l’écologie, de l’énergie, du développement durable et de la mer (MEEDDM). Le personnel des actions de soutien est réparti entre les actions par des clés obtenues en projetant celles observées en 2008 à partir d’enquêtes d’activités. Ces enquêtes indiquent la part du temps de travail passée sur chaque activité, transposée en action au sens de la LOLF. La répartition des moyens de l’administration centrale, en dehors de ceux affectés à l’action « Gestion durable des pêches et de l’aquaculture » du programme « Économie et développement durable de l’agriculture, de la pêche et des territoires » qui sont particulièrement renforcés, est essentiellement prolongée de manière tendancielle.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’agriculture ANALYSE DES COÛTS Programme n° 215 251 -->
 
 Dans les directions régionales, il est à noter la fin du transfert en 2010 des emplois consacrés à la protection des végétaux vers le programme 206 « Sécurité et qualité sanitaires de l’alimentation ». Au niveau départemental, les faits marquants de 2010 sont l’accélération de la baisse des moyens consacrés à l’ingénierie publique avec une diminution de 250 ETP par an, sur 3 ans, et le transfert vers le programme 206 d’agents pour la création des secrétariats généraux des directions départementales de la protection des populations (DDPP) et des directions départementales de la cohésion sociale et de la protection des populations (DDCSPP). Les fonctions d’état-major (cabinet, corps d’inspection) ne sont pas réparties : leurs crédits restent affectés à l’action « Moyens de l’administration centrale ». L’action « Évaluation de l’impact des politiques publiques et information économique » intègre l’ensemble des dépenses de personnel, fonctionnement et intervention liées à la production d’informations économiques et statistiques, ainsi qu’à l’évaluation des politiques et à la prospective de l’agriculture. La mobilisation des informations statistiques et économiques ainsi que les évaluations conduites sur les politiques mises en œuvre contribuent à la définition de l’ensemble des politiques de l’agriculture. Toutefois, les informations produites par cette action sont destinées à un public plus large composé de professionnels, de collectivités, de chercheurs et de particuliers. Par ailleurs, les travaux de statistiques agricoles sont réalisés en concertation avec les partenaires économiques et sociaux dans le cadre du Conseil national de l’information statistique (CNIS) et fortement réglementés au niveau européen. C’est pourquoi il a été décidé de ne pas répartir les crédits alloués à cette action entre les autres programmes. En ce qui concerne les déversements vers ou en provenance de programmes ne relevant pas du MAAP, trois sont affichés dans le PAP 2010. D’une part, les directions départementales effectuent des missions de contrôle et d’instruction, en particulier dans le domaine de l’eau et des milieux naturels, au titre des programmes « Urbanisme, paysages, eau et biodiversité » et  « Prévention des risques » relevant du MEEDDM. D’autre part, un déversement est opéré du programme 309 « Entretien des bâtiments de l’État », qui assure le pilotage de la politique de l’entretien lourd des bâtiments de l’État, vers l’action « Moyens communs » en contrepartie de la réduction de la dotation initiale de cette action ; cette contribution reste répartie sur les actions des programmes.
 

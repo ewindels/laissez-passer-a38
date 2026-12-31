@@ -69,7 +69,6 @@ errata:
 # Présentation générale
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ## Introduction
 
@@ -98,7 +97,6 @@ La partie 2 « Liste des dépenses fiscales », également diffusée dans un for
 Enfin, la partie 3 « Annexe » propose d’abord une répartition des dépenses fiscales selon la mission et le programme auxquels elles sont rattachées à titre principal dans la version papier ainsi qu’à titre subsidiaire dans la version dématérialisée, puis une table de correspondance juridique.
 
 <!-- p. 7 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 7 -->
 
 ## Sous-partie I – Le concept de dépense fiscale
 
@@ -125,7 +123,6 @@ La notion de dépense fiscale doit être distinguée de celles de « rembourseme
 A titre d’exemple, la dépense fiscale « Crédit d’impôt au titre de l’emploi d’un salarié à domicile », qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’impôt sur le revenu au regard de la quotité d’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. Le crédit d’impôt donne lieu d’autre part, pour la part excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’État, constitue une « dépense en atténuation de recette » imputée sur les recettes fiscales brutes de l’État. Le coût de la dépense fiscale constitue la somme de ces deux composantes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### PRÉSENTATION DE LA NORME PAR IMPÔT
 
@@ -160,7 +157,6 @@ L’impôt sur les sociétés touche l’ensemble des bénéfices réalisés en 
 - au taux réduit de 15 % pour une fraction des bénéfices sous réserve de respecter plusieurs conditions dont un plafond de chiffre d’affaires, qui fait partie intégrante de la norme, dans la mesure où elle prend ainsi en compte la capacité contributive particulière et les charges des plus petites entreprises.
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 9 -->
 
 Par ailleurs, les modalités de calcul de l’IS intègrent plusieurs dispositions permettant d’aménager l’application du taux d’imposition, sans pour autant constituer des dépenses fiscales visant un public particulier ou destinées à inciter un comportement spécifique. Elles participent de la rationalité économique de cet impôt et trouvent généralement leur équivalent chez nos principaux partenaires étrangers.
 
@@ -199,7 +195,6 @@ Ainsi, conformément à l’article 98 de la directive précitée, peuvent être
 En France sont définis plusieurs taux :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 - le taux normal de 20 % ;
 
@@ -244,7 +239,6 @@ En revanche, l’application du taux réduit de TVA pour soutenir économiquemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 11 -->
 
 #### L’accise sur les énergies
 
@@ -267,7 +261,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 [^1]: [1] Quatrième rapport au Président de la République relatif à l’impôt sur le revenu, 1979, Journaux officiels.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 [^2]: [2] En application de l’article 32 de la loi de finances pour 1980 : « Chaque année, dans le fascicule « Voies et moyens » annexé au projet de loi de finances, le Gouvernement retracera l’évolution des dépenses fiscales en faisant apparaître de manière distincte, les évaluations initiales, les évaluations actualisées, ainsi que les résultats constatés. Les dépenses fiscales seront ventilées, de manière détaillée, par nature de mesures, par catégories de bénéficiaires et par objectifs. »
 
@@ -278,7 +271,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 [^5]: [5] Lorsque le tarif réduit concerne la majorité des produits d’une catégorie fiscale, il ne constitue plus une dérogation par rapport au tarif normal mais devient le régime normal et ne peut donc plus être budgétairement comptabilisé comme une dépense. De même, la non-application d’une majoration de taxe, ou l’application d’une majoration à un niveau inférieur à son niveau maximum, ne constitue pas une dépense fiscale.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 13 -->
 
 ## Sous-partie II – Chiffres-clés
 
@@ -323,7 +315,6 @@ Pour 2025, l’écart s’explique par :
 - des révisions de prévision, à hauteur de +7,0 Md€, liées à certaines évolutions à la hausse constatées supra, auxquelles s’ajoutent pour 2025 les deux tarifs réduits d’accise sur le GNR à usage agricole ou non-agricole (+0,5 Md€ au total), l’abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites (+0,4 Md€) et le crédit d’impôt en faveur de la recherche (+0,3 Md€). Ces hausses ne sont que partiellement compensées par des révisions à la baisse concernant principalement l’exonération pour les véhicules de tourisme pour les véhicules hybrides électriques présentant une autonomie en mode tout électrique supérieure à 50 km (-0,6 Md€) et la déduction pour épargne de précaution (-0,2 Md€).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 En tenant compte des mesures proposées en PLF 2026, le nombre des dépenses fiscales apparaissant dans le tome II des Voies et moyens annexé au PLF pour 2025 s’élève à 465, dont 82 sont en cours d’extinction. Depuis la publication du tome II des Voies et moyens annexé au PLF pour 2025 ont été votées 9 créations et 4 suppressions de dépenses fiscales.
 
@@ -367,7 +358,6 @@ Il est également demandé de présenter, pour chaque mission, l’évaluation d
 (en millions d’euros)
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 15 -->
 
 <!-- tableau id=p015-t107 pages=15-16 -->
 - **Unité** : millions d’euros
@@ -409,7 +399,6 @@ Il est également demandé de présenter, pour chaque mission, l’évaluation d
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p016-t415 pages=16 -->
 - **Titre** : Dépenses fiscales par impôt
@@ -439,7 +428,6 @@ Il est également demandé de présenter, pour chaque mission, l’évaluation d
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 17 -->
 
 ### Bilan des mesures législatives modifiant le coût des dépenses fiscales depuis le précédent PLF
 
@@ -638,10 +626,8 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 25 -->
 
 ### Dépenses fiscales les plus coûteuses
 
@@ -670,7 +656,6 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Dépenses fiscales dont le fait générateur est éteint
 
@@ -749,10 +734,8 @@ Le tableau ci-dessous détaille l’ensemble des dépenses fiscales dont le fait
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 29 -->
 
 ## Sous-partie III – Évolution depuis le précédent PLF
 
@@ -790,7 +773,6 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### DÉPENSES FISCALES PARVENUES À ÉCHÉANCE
 
@@ -840,7 +822,6 @@ Les dépenses fiscales échues sont définies comme les mesures dont le fait gé
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### DÉPENSES FISCALES SUPPRIMÉES PAR LE LÉGISLATEUR
 
@@ -865,7 +846,6 @@ Comme il y avait été invité par la commission des finances de l’Assemblée 
 #### Classements
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 33 -->
 
 Les dépenses fiscales classées se définissent comme les mesures créées avant la parution de la précédente annexe Dépenses fiscales et regardées pour la première fois comme des dépenses fiscales.
 
@@ -891,7 +871,6 @@ Au titre du présent Voies et moyens tome II, aucune renumérotation n’a été
 [^1]: [1] Cf. Rapport d’information sur Les niches fiscales de la commission des finances de l’Assemblée nationale, présenté par MM. Didier Migaud, Président, Gilles Carrez, Rapporteur général, Jean-Pierre Brard, Jérôme Cahuzac, Charles de Courson et Gaël Yanno, rapport n° 946, 5 juin 2008.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ## Sous-partie IV – Évolution proposée dans le présent PLF
 
@@ -940,7 +919,6 @@ Le PLF 2026 propose la suppression de 12 dépenses fiscales.
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 35 -->
 
 #### DIMINUTIONS
 
@@ -966,7 +944,6 @@ Le tableau suivant recense les diminutions de dépenses fiscales proposées en P
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ## Sous-partie V – Méthodologie de chiffrage des dépenses fiscales
 
@@ -1004,7 +981,6 @@ Pour chaque dépense chiffrée, la fiabilité de l’estimation est précisée d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 37 -->
 
 Par ailleurs, ce chiffrage n’intègre pas les effets secondaires d’une dépense fiscale qu’il est impossible de prendre en compte. En effet, une aide fiscale peut inciter les contribuables à modifier leur comportement, ce qui peut avoir des conséquences sur d’autres impôts ou d’autres dépenses fiscales. Les coûts qui figurent dans le présent document ne représentent donc que la conséquence immédiate et directe de la mesure concernée, sans effet comportemental.
 
@@ -1043,7 +1019,6 @@ Une estimation des diminutions de recettes de TVA avant transferts demeure publi
 La norme fiscale de référence utilisée pour chiffrer le coût de chaque dépense fiscale est présentée pour chacune d’entre elles. Elle consiste à ne pas tenir compte de l’avantage procuré par la dépense fiscale lors de la détermination de l’impôt.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Principes de numérotation des dépenses fiscales
 
@@ -1116,10 +1091,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ## Sous-partie VI – Indicateurs de performance
 
@@ -1185,10 +1158,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 41 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p042-t107 pages=42-43 -->
 | industries culturelles 1.1 | Programme 180 : Presse et médias |
@@ -1266,10 +1237,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 43 -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p044-t107 pages=44 -->
 | P172-2.2 | Mesures de l’impact du crédit d’impôt recherche (CIR) |
@@ -1303,7 +1272,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 45 -->
 
 ## Sous partie VII – Programme d'évaluation
 
@@ -1336,7 +1304,6 @@ Pour l’année 2026, le programme d’évaluation se concentre sur les thémati
 # Liste des dépenses fiscales
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ## Impôt sur le revenu
 
@@ -1397,7 +1364,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 49 -->
 
 ##### 100105 – Déduction des avantages en nature consentis en l'absence d'obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable
 
@@ -1480,7 +1446,6 @@ Finalité : Aider les personnes modestes âgées ou invalides
 <!-- /champs -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 100202 – Abattement en faveur des contribuables ayant des enfants mariés ou chargés de famille rattachés à leur foyer fiscal
 
@@ -1565,7 +1530,6 @@ Finalité : Aider les anciens combattants
 <!-- /champs -->
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 51 -->
 
 ##### 110104 – Demi-part supplémentaire pour les contribuables invalides
 
@@ -1646,7 +1610,6 @@ Finalité : Aider les personnes ayant des enfants invalides à charge
 <!-- /champs -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 110110 – Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés
 
@@ -1729,7 +1692,6 @@ Finalité : Aider les organisations syndicales
 <!-- /champs -->
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 53 -->
 
 ##### 110203 – Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans
 
@@ -1810,7 +1772,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 110211 – Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés
 
@@ -1891,7 +1852,6 @@ Finalité : Aider les familles
 <!-- /champs -->
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 55 -->
 
 ##### 110216 – Réduction d'impôt au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital de PME [européennes]
 
@@ -1972,7 +1932,6 @@ Finalité : Favoriser le versement de la prestation compensatoire sous forme de 
 <!-- /champs -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 110224 – Réduction d'impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités d'outre-mer
 
@@ -2053,7 +2012,6 @@ Finalité : Favoriser les reprises d'entreprises
 <!-- /champs -->
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 57 -->
 
 ##### 110236 – Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur de l'aide aux personnes
 
@@ -2134,7 +2092,6 @@ Finalité : Aider le secteur sylvicole
 <!-- /champs -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 110242 – Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur
 
@@ -2215,7 +2172,6 @@ Finalité : Orienter l'épargne vers le capital des PME d’un territoire donné
 <!-- /champs -->
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 59 -->
 
 ##### 110246 – Crédit d'impôt au titre de l'emploi d'un salarié à domicile
 
@@ -2296,7 +2252,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 110250 – Réduction d'impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle (dispositif Censi-Bouvard)
 
@@ -2377,7 +2332,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 61 -->
 
 ##### 110256 – Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les collectivités d'outre-mer et en Nouvelle-Calédonie
 
@@ -2458,7 +2412,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 110260 – Réduction d’impôt au titre de la souscription de parts de fonds d’investissement de proximité investis dans des sociétés qui exercent leurs activités dans les départements et collectivités d’outre-mer (FIPOM)
 
@@ -2539,7 +2492,6 @@ Finalité : Aider le secteur sylvicole
 <!-- /champs -->
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 63 -->
 
 ##### 110263 – Réduction d'impôt accordée au titre des souscriptions en numéraire au capital d'entreprises de presse
 
@@ -2620,7 +2572,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 110268 – Crédit d’impôt destiné à l’acquisition et à la pose de systèmes de charge pour véhicule électrique
 
@@ -2701,7 +2652,6 @@ Finalité : Orienter l’épargne des ménages vers le capital des jeunes entrep
 <!-- /champs -->
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 65 -->
 
 ##### 110271 – Réduction d’impôt sur le revenu au titre des souscriptions au capital de jeunes entreprises innovantes qui réalisent un pourcentage de dépenses de recherche supérieur à 30 %
 
@@ -2784,7 +2734,6 @@ Finalité : Aider les secteurs artistique et sportif
 <!-- /champs -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 110308 – Décharge de paiement d'impôt sur le revenu en cas de décès du fait d'actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation
 
@@ -2869,7 +2818,6 @@ Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 67 -->
 
 ##### 120108 – Exonération des sommes versées au titre de la participation, de l'intéressement, de l'abondement, d'un partage de plus-value, des primes de partage de la valeur, d’un plan de partage de la valorisation de l’entreprise, aux plans d'épargne salariale et aux plans d'épargne retraite d'entreprise collectifs ou obligatoires
 
@@ -2951,7 +2899,6 @@ Finalité : Aider les entreprises à financer la restauration de leurs salariés
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 120112 – Exonération de la contribution patronale et de la participation financière du comité d'entreprise et des organismes à caractère social au financement des chèques vacances
 
@@ -3032,7 +2979,6 @@ Finalité : Aider les allocataires de la médaille d'honneur du travail
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 69 -->
 
 ##### 120117 – Exonération totale pour les prestations et rentes viagères servies aux victimes d'accidents du travail et de maladies professionnelles et à hauteur de 50 % pour les indemnités temporaires
 
@@ -3113,7 +3059,6 @@ Finalité : Aider les expatriés (salariés)
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 120126 – Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits et de certaines prestations versées aux orphelins de guerre
 
@@ -3194,7 +3139,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 71 -->
 
 ##### 120129 – Exonération de l'aide financière versée par l'Etat aux créateurs ou repreneurs d'entreprises (art. L. 5141-2 du code du travail)
 
@@ -3275,7 +3219,6 @@ Finalité : Aider les étudiants qui travaillent. Développer l'emploi estudiant
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 120133 – Exonération des indemnités versées aux victimes de l'amiante
 
@@ -3356,7 +3299,6 @@ Finalité : Favoriser la rupture conventionnelle du contrat de travail
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 73 -->
 
 ##### 120139 – Exonération des sommes correspondant à des jours de congés non-pris ou prélevées sur un compte épargne-temps (CET) pour alimenter un PERCO ou un plan d'épargne retraite d'entreprise collectif ou obligatoire, dans la limite de dix jours par an
 
@@ -3437,7 +3379,6 @@ Finalité : Accompagner la politique de redéploiement des armées
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 120142 – Exonération de la prise en charge directe à titre de pensions alimentaires des dépenses d'hospitalisation ou d'hébergement en établissement : - des ascendants privés de ressources suffisantes par leurs enfants ou petits-enfants ; - des enfants majeurs infirmes dénués de ressources par leurs parents
 
@@ -3518,7 +3459,6 @@ Finalité : Aider les militaires
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 75 -->
 
 ##### 120145 – Exonération de l’impôt sur le revenu de l’indemnité journalière d’absence temporaire versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles
 
@@ -3599,7 +3539,6 @@ Finalité : Aider les exploitants agricoles allocataires d'indemnités pour acci
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### Exonérations des prestations familiales et sociales
 
@@ -3682,7 +3621,6 @@ Finalité : Aider les allocataires de prestations d'assistance et d'assurance
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 77 -->
 
 ##### 120204 – Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
@@ -3764,7 +3702,6 @@ Finalité : Aider les personnes handicapées
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### Abattements
 
@@ -3849,7 +3786,6 @@ Finalité : Aider les assistants maternels
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 79 -->
 
 ##### 120503 – Imposition, sous certaines conditions, aux taux forfaitaires de 41%, 30 % ou 18 % des gains de levée d'options de souscription ou d'achat d'actions attribuées avant le 28 septembre 2012
 
@@ -3930,7 +3866,6 @@ Finalité : Développer la distribution d'actions gratuites
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 120508 – Imposition au taux forfaitaire des prestations de retraite versées sous forme de capital : 12,8 % pour la part correspondant aux produits provenant d'un plan d'épargne retraite ; 7,5 % pour les autres prestations de retraite servies sous forme de capital
 
@@ -4011,7 +3946,6 @@ Finalité : Favoriser la croissance des entreprises en alignant les intérêts d
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 81 -->
 
 ### Revenus fonciers
 
@@ -4098,7 +4032,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 130208 – Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré
 
@@ -4179,7 +4112,6 @@ Finalité : Augmenter l'offre de logements loués dans certaines zones
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 83 -->
 
 ##### 130213 – Déduction des dépenses d'amélioration afférentes aux propriétés non bâties
 
@@ -4260,7 +4192,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 130217 – Déduction des intérêts d'emprunt supportés par les nus-propriétaires de logements dont l'usufruit est détenu temporairement par un bailleur social (opérations "d'usufruit locatif social")
 
@@ -4343,7 +4274,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 85 -->
 
 ##### 130304 – Doublement du plafond du déficit foncier imputable sur le revenu global pour les propriétaires bailleurs réalisant des travaux de rénovation énergétique
 
@@ -4428,7 +4358,6 @@ Finalité : Orienter l'épargne vers l'immobilier social
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 140103 – Exonération des intérêts des livrets bleus
 
@@ -4509,7 +4438,6 @@ Finalité : Favoriser l'épargne des contribuables modestes
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 87 -->
 
 ##### 140106 – Exonération des intérêts des livrets jeune
 
@@ -4590,7 +4518,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 140119 – Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d'assurance-vie
 
@@ -4671,7 +4598,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 89 -->
 
 ##### 140123 – Exonération des produits des plans d'épargne populaire
 
@@ -4752,7 +4678,6 @@ Orienter l’épargne des ménages vers le capital des entreprises contribuant a
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### Dispositions diverses
 
@@ -4839,7 +4764,6 @@ Finalité : Favoriser l'acquisition de logements
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 91 -->
 
 ##### 150117 – Exonération des plus-values de cession réalisées par des titulaires de pensions de vieillesse ou de la carte « mobilité inclusion » portant la mention « invalidité », sous conditions de revenus et de patrimoine
 
@@ -4920,7 +4844,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 150120 – Exonération des plus-values immobilières au titre de la première cession d'un logement sous condition de remploi par le cédant d'une fraction du prix de cession à l'acquisition ou la construction d'un logement affecté à son habitation principale
 
@@ -5003,7 +4926,6 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 93 -->
 
 ##### 150211 – Dispense de reprise des amortissements admis en déduction dans le calcul de la plus-value de cession de locaux d’habitation loués meublés à titre non professionnel en faveur des logements situés dans certaines résidences ou établissements à destination des étudiants, des personnes âgées ou en situation de handicap
 
@@ -5086,7 +5008,6 @@ Finalité : Renforcer l'attractivité du marché de l'art en France
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 150406 – Exonération temporaire des plus-values de cession d'un droit de surélévation réalisées par les particuliers en vue de la réalisation par le cessionnaire de locaux destinés à l'habitation
 
@@ -5169,7 +5090,6 @@ Finalité : Favoriser la transmission d'entreprises
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 95 -->
 
 #### Gains de cessions de valeurs mobilières : Exonérations
 
@@ -5252,7 +5172,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 150706 – Exonération des plus-values réalisées à l'occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions
 
@@ -5333,7 +5252,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 97 -->
 
 ##### 150710 – Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
@@ -5414,7 +5332,6 @@ Orienter l’épargne des ménages vers le capital des entreprises contribuant a
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Bénéfices non commerciaux
 
@@ -5501,7 +5418,6 @@ Finalité : Réduire les zones à faible densité médicale
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 99 -->
 
 ##### 160205 – Exonération, dans la limite de 14,5 % d'un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs
 
@@ -5586,7 +5502,6 @@ Finalité : Inciter les médecins au conventionnement avec la sécurité sociale
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 160302 – Déduction forfaitaire de 3 % déclarée par les médecins conventionnés
 
@@ -5669,7 +5584,6 @@ Finalité : Aider le secteur artistique (jeunes artistes plastiques)
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 101 -->
 
 ### Bénéfices agricoles
 
@@ -5754,7 +5668,6 @@ Finalité : Limiter les effets sur la détermination du résultat imposable des 
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### Abattements
 
@@ -5840,7 +5753,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 103 -->
 
 ### Bénéfices industriels et commerciaux
 
@@ -5927,7 +5839,6 @@ Finalité : Aider le secteur immobilier
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 180310 – Régime micro-BIC - Abattement supplémentaire de 21% pour les activités de locations meublées touristiques classées, lorsque celles-ci sont situées dans des zones ne se caractérisant pas par un déséquilibre important entre l’offre et la demande de logements et lorsque le chiffre d’affaires tiré de l’activité de location meublée est inférieur à 15 000 €
 
@@ -5986,7 +5897,6 @@ Finalité : Aider les dirigeants d'entreprises individuelles partant à la retra
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 105 -->
 
 ##### 190212 – Exonérations des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
@@ -6015,7 +5925,6 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ## Impôt sur le revenu et impôt sur les sociétés
 
@@ -6076,7 +5985,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 107 -->
 
 ##### 200310 – Crédit d'impôt en faveur de l'innovation
 
@@ -6159,7 +6067,6 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 200402 – Déduction exceptionnelle en faveur des acquisitions de véhicules de 2,6 tonnes et plus fonctionnant exclusivement au gaz naturel, ou au biométhane, ou au carburant ED95, ou au B100, ou au dual fuel de type 1 A
 
@@ -6214,7 +6121,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 109 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6301,7 +6207,6 @@ Finalité : Aider les entreprises ayant subi un sinistre
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 210308 – Crédit d'impôt famille
 
@@ -6382,7 +6287,6 @@ Finalité : Aider à l'acquisition de son logement
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 111 -->
 
 ##### 210315 – Crédit d'impôt au titre des dépenses engagées pour la formation du chef d'entreprise
 
@@ -6463,7 +6367,6 @@ Finalité : Aider le secteur artistique
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 210321 – Crédit d'impôt "Eco prêt à taux zéro"
 
@@ -6544,7 +6447,6 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 113 -->
 
 ##### 210325 – Crédit d'impôt à raison des investissements productifs réalisés dans les départements d'outre-mer
 
@@ -6625,7 +6527,6 @@ Finalité : Favoriser les créations d'entreprises
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 210328 – Crédit d’impôt au titre des dépenses engagées par les PME pour la rénovation énergétique de leurs bâtiments à usage tertiaire
 
@@ -6706,7 +6607,6 @@ Finalité : Favoriser les créations d'entreprises
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 115 -->
 
 ##### 210331 – Réduction d’impôt « Prêt à taux zéro » pour l’acquisition de véhicules légers peu polluants
 
@@ -6788,7 +6688,6 @@ Finalité : Clarifier et adapter temporairement le traitement fiscal de l’amor
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 210334 – Crédit d'impôt au titre des prêts avance mutation ne portant pas intérêt
 
@@ -6873,7 +6772,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 117 -->
 
 ##### 220108 – Exonération de l’aide aux entreprises particulièrement touchées par les conséquences économiques résultant de la situation hydrique de Mayotte
 
@@ -6958,7 +6856,6 @@ Finalité : Favoriser la construction de logements
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 230102 – Déduction exceptionnelle en faveur de l’investissement des PME dans la robotique et la digitalisation industrielles
 
@@ -7039,7 +6936,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 119 -->
 
 ##### 230105 – Déduction exceptionnelle en faveur de l’investissement des entreprises utilisatrices d’engins fonctionnant au GNR dans l’acquisition de matériels fonctionnant avec des carburants alternatifs
 
@@ -7122,7 +7018,6 @@ Finalité : Aider les bénéficiaires de subventions de développement
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### Provisions
 
@@ -7205,7 +7100,6 @@ Finalité : Aider le secteur des assurances
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 121 -->
 
 ##### 230411 – Provision pour risque d’intervention du fonds de garantie des dépôts et de résolution
 
@@ -7290,7 +7184,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 230602 – Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d’aide à finalité régionale (ZAFR) ou qui sont créées entre le 1er janvier 1995 et le 31 décembre 2010 dans les zones de revitalisation rurale (ZRR) et de redynamisation urbaine (ZRU)
 
@@ -7371,7 +7264,6 @@ Finalité : Accompagner la politique de redéploiement des armées
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 123 -->
 
 ##### 230606 – Exonération d’impôt sur les bénéfices pour les entreprises qui exercent ou créent une activité dans les bassins d’emploi à redynamiser (BER)
 
@@ -7452,7 +7344,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 230609 – Exonération d’impôt sur les bénéfices pour les entreprises créées dans les zones de développement prioritaire (ZDP)
 
@@ -7481,7 +7372,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 125 -->
 
 ## Impôt sur les sociétés
 
@@ -7542,7 +7432,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 300106 – Exonération des sociétés immobilières pour le commerce et l'industrie et des sociétés agréées pour le financement des télécommunications
 
@@ -7624,7 +7513,6 @@ Finalité : Soutenir l'économie sociale
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 127 -->
 
 #### Exonérations de produits
 
@@ -7707,7 +7595,6 @@ Finalité : Harmoniser la situation des personnes qui ont la disposition d'un li
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 300206 – Exonérations des produits retirés par les sociétés d'investissements immobiliers cotées, ainsi que par leurs filiales ou des filiales de sociétés de placement à prépondérance immobilière à capital variable ou des filiales conjointes de ces dernières sociétés, et provenant de la location d'immeubles, de la sous-location des immeubles pris en crédit bail ou dont la jouissance a été conférée à titre temporaire par l'Etat, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession
 
@@ -7788,7 +7675,6 @@ Finalité : Aider le secteur des mutuelles
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 129 -->
 
 ##### 300210 – Exonération des sociétés de placement à prépondérance immobilière à capital variable (SPPICAV)
 
@@ -7871,7 +7757,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Provisions et amortissements
 
@@ -7959,7 +7844,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 131 -->
 
 #### 320115 – Non-assujettissement à l'impôt sur les sociétés des résultats des activités des associations conventionnées (art. L. 5132-7 du code du travail) et des associations de services aux personnes agréées (art. L. 7232-1 du code du travail) ou autorisées (art. L. 313-1 du code de l'action sociale et des familles) et taxation au taux réduit des revenus de leur patrimoine foncier, agricole et mobilier
 
@@ -8040,7 +7924,6 @@ Finalité : Aider l'acquisition d'œuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### 320119 – Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires
 
@@ -8121,7 +8004,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 133 -->
 
 #### 320128 – Crédit d'impôt pour la production phonographique
 
@@ -8203,7 +8085,6 @@ Finalité : Aider le secteur de la presse
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### 320135 – Crédit d'impôt pour les entreprises de création de jeux vidéos
 
@@ -8284,7 +8165,6 @@ Finalité : Favoriser le renforcement des fonds propres des sociétés coopérat
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 135 -->
 
 #### 320140 – Crédit d'impôt pour dépenses de production exécutive d'œuvres cinématographiques et audiovisuelles étrangères
 
@@ -8365,7 +8245,6 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### 320143 – Réduction d'impôt pour mise à disposition d'une flotte de vélos
 
@@ -8446,7 +8325,6 @@ Finalité : Aider le développement économique des collectivités d'Outre-mer e
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 137 -->
 
 #### 320147 – Créance à l’impôt sur les sociétés en faveur des investisseurs institutionnels qui détiennent des logements locatifs intermédiaires
 
@@ -8527,7 +8405,6 @@ Finalité : Encourager l’achat en France de carburants d’aviation durables p
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ## Autres impôts directs
 
@@ -8590,7 +8467,6 @@ Finalité : Aider les dirigeants d'entreprise
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 139 -->
 
 ##### 440102 – Exonération partielle des bois et forêts, des parts de groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA
 
@@ -8671,7 +8547,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### Réductions de droits
 
@@ -8702,7 +8577,6 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 141 -->
 
 ## Droits d'enregistrement et de timbre
 
@@ -8761,7 +8635,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Dispositions communes aux mutations à titre gratuit et à titre onéreux
 
@@ -8822,7 +8695,6 @@ Finalité : Aider certains organismes publics et collectivités locales
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 143 -->
 
 ##### 520105 – Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature
 
@@ -8903,7 +8775,6 @@ Finalité : Aider la famille des victimes d'opérations militaires ou d'actes de
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 520109 – Exonération partielle de droits de mutation des bois et forêts, des sommes déposées sur un compte d'investissement forestier et d'assurance (CIFA), des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
@@ -8984,7 +8855,6 @@ Finalité : Aider les associations de protection de l'environnement ou des anima
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 145 -->
 
 ##### 520112 – Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse
 
@@ -9065,7 +8935,6 @@ Finalité : Aider les sapeurs-pompiers
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 520118 – Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
@@ -9146,7 +9015,6 @@ Finalité : Aider les familles des policiers, gendarmes et agents des douanes d�
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 147 -->
 
 ##### 520123 – Exonération de droits de succession sur les immeubles non bâtis ou les droits portant sur ces immeubles, de faible valeur et indivis au sein d'une parcelle cadastrale, pour lesquels le droit de propriété du défunt n'a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété
 
@@ -9227,7 +9095,6 @@ Finalité : Aider les personnes victimes d’actes terroristes
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 520128 – Exonération temporaire de certaines mutations portant sur les immeubles et les droits immobiliers situés à Mayotte réalisées entre le 1er janvier 2018 et le 31 décembre 2025
 
@@ -9308,7 +9175,6 @@ Finalité : Accompagner la restitution aux ayants-droit du défunt des biens spo
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 149 -->
 
 #### Abattements
 
@@ -9393,7 +9259,6 @@ Finalité : Aider les anciens combattants
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### Déductions de l'actif
 
@@ -9476,7 +9341,6 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 151 -->
 
 ### Mutations à titre onéreux - Taxe de publicité foncière
 
@@ -9563,7 +9427,6 @@ Finalité : Inciter les collectivités locales à participer au financement de l
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 530203 – Exonération des cessions de parts de fonds communs de placement à risques, de certains fonds professionnels spécialisés, de fonds professionnels de capital investissement et de sociétés de libre partenariat
 
@@ -9645,7 +9508,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 153 -->
 
 ##### 530208 – Exonération des acquisitions et des cessions réalisées par les SAFER.
 
@@ -9726,7 +9588,6 @@ Finalité : Aider les formes particulières de transmission de titres financiers
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 530214 – Exonération des acquisitions de droits sociaux réalisées dans le cadre du rachat de ses propres titres par une société destinés à être cédés aux adhérents d’un plan d’épargne entreprise
 
@@ -9807,7 +9668,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 155 -->
 
 ##### 530217 – Exonération des cessions de fonds agricoles
 
@@ -9890,7 +9750,6 @@ Finalité : Favoriser la réorganisation des copropriétés
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### 550104 – Exonération du droit de partage de 2,5 % pour les actes de partage de succession et les licitations de biens héréditaires survenus entre le 1er janvier 2017 et le 31 décembre 2037 à hauteur de la valeur des immeubles situés en Corse
 
@@ -9971,7 +9830,6 @@ Finalité : Favoriser l’activité de financement de certains organismes de pla
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 157 -->
 
 ### Droits dus par les sociétés
 
@@ -10032,7 +9890,6 @@ Finalité : Aider l'acquisition d’œuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### 580103 – Application d'un abattement d'assiette proportionnel de 20% aux contrats d'assurance-vie en unités de compte dénommés "vie-génération" dont les actifs sont investis en partie dans le logement social ou intermédiaire, l'économie sociale et solidaire, le capital-risque ou dans des entreprises de taille intermédiaire
 
@@ -10091,7 +9948,6 @@ Finalité : Favoriser l'investissement vers des actifs plus risqués et plus cib
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 159 -->
 
 ## Taxe sur la valeur ajoutée
 
@@ -10150,7 +10006,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### 710103 – Niveau des taux en Guadeloupe, en Martinique et à La Réunion (8,5 % pour le taux normal et 2,1 % pour le taux réduit)
 
@@ -10231,7 +10086,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 161 -->
 
 #### 710108 – Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes effectuant une croisière
 
@@ -10312,7 +10166,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Exonérations
 
@@ -10398,7 +10251,6 @@ Finalité : Aider la garde des jeunes enfants
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 163 -->
 
 #### Autres exonérations
 
@@ -10481,7 +10333,6 @@ Finalité : Aider l'acquisition d’œuvres par les institutions culturelles
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Assiette et taux
 
@@ -10567,7 +10418,6 @@ Finalité : Aider le secteur de la restauration collective
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 165 -->
 
 ##### 730208 – Taux de 10% pour les prestations de soins dispensées par les établissements thermaux autorisés
 
@@ -10648,7 +10498,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 730213 – Taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien, autres que les travaux de rénovation énergétiques soumis au taux de 5,5 % en application de l’article 278-0 bis A, portant sur les logements achevés depuis plus de deux ans
 
@@ -10729,7 +10578,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 167 -->
 
 ##### 730218 – Taux de 5,5% pour la fourniture par réseaux d'énergie calorifique d'origine renouvelable
 
@@ -10810,7 +10658,6 @@ Finalité : Développer l'offre de logements intermédiaires
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 730223 – Taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés
 
@@ -10891,7 +10738,6 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 169 -->
 
 ##### 730227 – Taux de 5,5 % dans le secteur social et médico-social
 
@@ -10972,7 +10818,6 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 730231 – Taux de 5,5 % applicable aux droits d’entrée dans les théâtres, les cirques, les concerts, les spectacles de variété, les salles de cinéma, les parcs zoologiques et les compétitions de jeux vidéos
 
@@ -11053,7 +10898,6 @@ Finalité : Aider le secteur audiovisuel
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 171 -->
 
 ##### 730234 – Taux de 5,5 % pour les prestations de pose, d’installation et d’entretien d’infrastructures de recharge pour véhicules électriques
 
@@ -11134,7 +10978,6 @@ Finalité : Favoriser l’installation dans les logements des équipements de pr
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### Taux particuliers
 
@@ -11217,7 +11060,6 @@ Finalité : Aider le secteur de la presse
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 173 -->
 
 ##### 730306 – Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse
 
@@ -11300,7 +11142,6 @@ Finalité : Aider le secteur artistique
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### 740105 – Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas un seuil de chiffre d'affaires, indexé, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances de l'année
 
@@ -11355,7 +11196,6 @@ Finalité : Soutenir les opérateurs ayant une activité agricole de faible ampl
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 175 -->
 
 ## Accise sur les énergies
 
@@ -11416,7 +11256,6 @@ Finalité : Favoriser le secteur du transport fluvial
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 800119 – Tarif réduit (nul) pour les produits énergétiques (hors gaz naturels et charbons) destinés aux moteurs d'aéronefs et de navires lorsqu'ils sont utilisés dans le cadre de la construction, du développement, de la mise au point, des essais ou de l'entretien des aéronefs et navires et de leurs moteurs
 
@@ -11499,7 +11338,6 @@ Finalité : Soutenir les services d’incendie et de secours
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 177 -->
 
 ##### 800209 – Tarif réduit (remboursement) pour les gazoles utilisés pour les engins à l’arrêt équipant les véhicules de transport de marchandises et les véhicules à usages spéciaux (dépanneuses, camions-grues…)
 
@@ -11580,7 +11418,6 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 800215 – Tarif particulier pour le B100, carburant diesel synthétisé à partir d'acides gras
 
@@ -11661,7 +11498,6 @@ Finalité : Aider le secteur des taxis
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 179 -->
 
 ##### 800221 – Tarif réduit (remboursement) pour les gazoles utilisés comme carburant par les véhicules routiers de transport de marchandises d'au moins 7,5 tonnes
 
@@ -11742,7 +11578,6 @@ Finalité : Aider les entreprises de transport public
 <!-- /champs -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 800225 – Tarif réduit pour les gazoles utilisés pour le transport ferroviaire de personnes ou de marchandises sur le réseau ferré national ou sur toute autre ligne ferroviaire ouverte à la circulation publique
 
@@ -11823,7 +11658,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 181 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 181 -->
 
 ##### 800228 – Minoration de tarif d’accise normal pour les essences et les gazoles commercialisés en Corse
 
@@ -11906,7 +11740,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Électricité
 
@@ -11991,7 +11824,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 183 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 183 -->
 
 ##### 820204 – Tarif réduit pour l’électricité consommée par les transports collectifs ferroviaires et routiers (train, métro, tramway, câble, autobus hybride rechargeable et électrique, trolleybus)
 
@@ -12072,7 +11904,6 @@ Finalité : Aider le secteur numérique
 <!-- /champs -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 820207 – Tarif réduit pour l’électricité directement fournie, lors de leur stationnement à quai dans les ports, aux navires utilisés à des fins commerciales ou pour les besoins des autorités publiques
 
@@ -12154,7 +11985,6 @@ Finalité : Soutenir l’électrification du secteur du transport aérien
 <!-- /champs -->
 
 <!-- p. 185 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 185 -->
 
 ##### 820210 – Tarif particulier d’accise sur l’électricité d’origine renouvelable produite par de petites installations pour la part consommée par le producteur ou par les consommateurs participant à une opération d'autoconsommation collective
 
@@ -12241,7 +12071,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 830202 – Tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d'énergie exerçant une activité considérée comme fortement exposée à la concurrence internationale (niveau d'intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
@@ -12322,7 +12151,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 187 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 187 -->
 
 ### Charbons
 
@@ -12383,7 +12211,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ## Autres droits
 
@@ -12448,7 +12275,6 @@ Finalité : Diminuer le coût d’utilisation des véhicules pour certaines miss
 <!-- /champs -->
 
 <!-- p. 189 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 189 -->
 
 ##### 930102 – Exonération pour les véhicules de collection
 
@@ -12533,7 +12359,6 @@ Finalité : Diminuer les coûts d’acquisition des véhicules pour les personne
 <!-- /champs -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 940102 – Exonération pour les véhicules dont la source d’énergie est exclusivement l'électricité, l'hydrogène ou une combinaison des deux
 
@@ -12614,7 +12439,6 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 <!-- /champs -->
 
 <!-- p. 191 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 191 -->
 
 #### Dispositions diverses
 
@@ -12697,7 +12521,6 @@ Finalité : Éviter d’entraver la production de certains véhicules lourds
 <!-- /champs -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 940204 – Abattement de malus masse au profit des véhicules hybrides non rechargeables
 
@@ -12780,7 +12603,6 @@ Finalité : Aider les personnes handicapées
 <!-- /champs -->
 
 <!-- p. 193 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 193 -->
 
 #### 970103 – Réduction des émissions de CO2, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 40 %, ou de deux CV, pour certains véhicules de tourisme dont la source d'énergie comprend le superéthanol E85
 
@@ -12861,7 +12683,6 @@ Finalité : Favoriser le transport collectif
 <!-- /champs -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### 970107 – Exonération pour les véhicules exclusivement affectés aux missions de protection des services d’incendie et de secours et des associations agréées de protection civile
 
@@ -12921,7 +12742,6 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 <!-- /champs -->
 
 <!-- p. 195 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 195 -->
 
 #### Tarifs réduits
 
@@ -13005,7 +12825,6 @@ Finalité : Diminuer le coût de gestion des déchets en Corse
 <!-- /champs -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 #### Exonérations
 
@@ -13037,7 +12856,6 @@ Finalité : Soutien aux procédés de productions recourant à la co-incinérati
 <!-- /champs -->
 
 <!-- p. 197 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 197 -->
 
 ## Impôts locaux
 
@@ -13098,7 +12916,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 040108 – Abattement en faveur des entreprises dont les établissements situés dans les départements d’outre-mer peuvent bénéficier d’un abattement sur leurs bases nettes imposables à la CFE
 
@@ -13179,7 +12996,6 @@ Finalité : Aider le secteur de la presse
 <!-- /champs -->
 
 <!-- p. 199 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 199 -->
 
 ##### 040111 – Exonération en faveur des établissements créés dans un bassin urbain à dynamiser (BUD) pouvant bénéficier de l’exonération de CFE
 
@@ -13260,7 +13076,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Taxe foncière sur les propriétés bâties
 
@@ -13345,7 +13160,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 201 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 201 -->
 
 ##### 050107 – Abattement en faveur des immeubles antisismiques des départements d'outre-mer
 
@@ -13426,7 +13240,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 050111 – Exonération des immeubles situés dans un bassin urbain à dynamiser (BUD) et rattachés à un établissement implanté dans un BUD pouvant bénéficier de l’exonération de CFE
 
@@ -13507,7 +13320,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 203 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 203 -->
 
 #### Dégrèvements à la charge de l'Etat
 
@@ -13590,7 +13402,6 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 <!-- /champs -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 050204 – Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM
 
@@ -13675,7 +13486,6 @@ Finalité : Aider le secteur sylvicole
 <!-- /champs -->
 
 <!-- p. 205 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 205 -->
 
 ##### 060104 – Exonération totale en faveur des terres agricoles situées en Corse
 
@@ -13756,7 +13566,6 @@ Finalité : Favoriser la protection des espaces naturels
 <!-- /champs -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 060108 – Exonération partielle des terres agricoles situées dans les départements d'outre-mer
 
@@ -13839,7 +13648,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 207 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 207 -->
 
 ##### 060203 – Dégrèvement d'office jeunes agriculteurs
 
@@ -13924,7 +13732,6 @@ Finalité : Faciliter le retour en France des non-résidents provenant d’une z
 <!-- /champs -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Cotisation foncière des entreprises
 
@@ -14009,7 +13816,6 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 <!-- /champs -->
 
 <!-- p. 209 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 209 -->
 
 ##### 090108 – Abattement sur la base nette imposable des établissements situés dans les départements d'outre-mer
 
@@ -14090,7 +13896,6 @@ Finalité : Aider le secteur de la presse
 <!-- /champs -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ##### 090111 – Exonération en faveur des établissements créés dans un bassin urbain à dynamiser (BUD)
 
@@ -14171,7 +13976,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 211 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 211 -->
 
 ##### 090114 – Exonération en faveur des établissements exerçant une activité commerciale dans une zone de revitalisation des commerces en milieu rural (ZoRCoMiR)
 
@@ -14204,7 +14008,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 # Annexes
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ## Répartition des dépenses fiscales par mission et programme
 
@@ -14270,7 +14073,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 215 -->
 
 ### Aide publique au développement
 
@@ -14284,7 +14086,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Culture
 
@@ -14330,7 +14131,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 217 -->
 
 ### Défense
 
@@ -14427,7 +14227,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p220-t393 pages=220 -->
 - **Titre** : P305 – Stratégies économiques
@@ -14494,7 +14293,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 ### Enseignement scolaire
 
@@ -14541,7 +14339,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 223 -->
 
 ### Médias, livre et industries culturelles
 
@@ -14590,7 +14387,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p224-t150 pages=224 -->
 - **Titre** : P158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
@@ -14649,7 +14445,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 225 -->
 
 ### Recherche et enseignement supérieur
 
@@ -14675,7 +14470,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p226-t137 pages=226 -->
 - **Titre** : P192 – Recherche et enseignement supérieur en matière économique et industrielle
@@ -14729,7 +14523,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 227 -->
 
 ### Sécurités
 
@@ -14778,7 +14571,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p228-t152 pages=228 -->
 - **Titre** : P157 – Handicap et dépendance
@@ -14824,7 +14616,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 229 -->
 
 <!-- tableau id=p229-t284 pages=229 -->
 - **Titre** : P163 – Jeunesse et vie associative
@@ -14875,7 +14666,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p230-t583 pages=230 -->
 - **Titre** : P205 – Affaires maritimes, pêche et aquaculture
@@ -14890,7 +14680,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 231 -->
 
 <!-- tableau id=p231-t137 pages=231 -->
 - **Titre** : P113 – Paysages, eau et biodiversité
@@ -14961,10 +14750,8 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- p. 233 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 233 -->
 
 <!-- tableau id=p233-t137 pages=233 -->
 - **Titre** : P345 – Service public de l'énergie
@@ -15015,7 +14802,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p234-t152 pages=234 -->
 - **Titre** : P111 – Amélioration de la qualité de l'emploi et des relations du travail
@@ -15109,10 +14895,8 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- p. 237 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 237 -->
 
 <!-- tableau id=p237-t137 pages=237-238 -->
 - **Titre** : P112 – Impulsion et coordination de la politique d'aménagement du territoire
@@ -15149,7 +14933,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p238-t247 pages=238 -->
 - **Titre** : P147 – Politique de la ville
@@ -15180,7 +14963,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 239 -->
 
 ## Correspondance juridique des dépenses fiscales et des modalités de calcul de l'impôt
 
@@ -15664,7 +15446,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p250-t437 pages=250 -->
 | Code des douanes | Dépense fiscale |
@@ -15740,7 +15521,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p252-t217 pages=252 -->
 | Bulletin Officiel des Finances Publiques | Dépense fiscale |

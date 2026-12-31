@@ -60,7 +60,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - III - Des dépenses d’apprentissage qui excèdent largement les recettes disponibles — p. 72
@@ -106,7 +105,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La présente enquête, qui s’est déroulée de février à novembre 2021,
 
@@ -155,7 +153,6 @@ Pour tirer de premiers enseignements sur les effets de ces mesures, les juridict
 Entre 2016 et 2021, le nombre d’entrées de jeunes en alternance est passé de 438 000 à près de 800 000, soit une hausse de 82 %, largement imputable aux années 2019 à 2021. Si les entrées des jeunes en contrat de professionnalisation se sont effondrées (- 57 % entre 2019 et 2021), les entrées en apprentissage ont augmenté de 98 % entre 2019 et 2021, soutenues par les aides exceptionnelles versées aux employeurs d’alternants pour faire face à la crise.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les facteurs de cette forte croissance sont doubles :
 
@@ -192,7 +189,6 @@ Le premier exercice de détermination, par les branches professionnelles et Fran
 Le financement de l’investissement est désormais une préoccupation majeure des CFA. Il est nécessaire de prévoir un ajustement de la dotation annuelle que France compétences verse pour ce faire aux régions, en cohérence avec l’évolution des effectifs en apprentissage. En outre, la mise en place d’une conférence des financeurs en région associant la région et les Opco permettrait de coordonner les choix et les calendriers des projets d’investissement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### Un déséquilibre financier de France compétences préoccupant qui appelle à définir une stratégie nationale de développement et de financement de l’alternance
 
@@ -225,7 +221,6 @@ En outre, l’accès à l’apprentissage reste difficile pour les jeunes décro
 [^3]: 3 Conséquences de l’orientation générale visant à éviter les redoublements.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### De nouveaux risques concernant l’adéquation de l’offre de formation aux besoins des entreprises et des territoires
 
@@ -260,7 +255,6 @@ et proportionner le financement effectif des CFA à la durée de la formation et
 \4. Mettre fin aux aides exceptionnelles versées aux employeurs d’alternants (ministère du travail, de l'emploi et de l'insertion, ministère chargé des comptes publics).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### Développement de l’entrée en apprentissage des populations cibles
 
@@ -299,7 +293,6 @@ La réforme a supprimé au 1er janvier 2019 l’autorisation d’ouverture de ce
 [^4]: 4 Les diplômes du CAP et du baccalauréat professionnel peuvent être préparés sous statut scolaire ou par la voie de l’apprentissage (en centre de formation d’apprentis ou au sein d’un lycée professionnel). Sur les difficultés du lycée professionnel, voir Cour des comptes, Le lycée professionnel, référé publié le 12 mars 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 29 ans révolus, ne font plus l’objet d’un enregistrement par les chambres consulaires, mais par les nouveaux opérateurs de compétences, créés à compter du 1er avril 2019, qui deviennent également les premiers financeurs de l’apprentissage.
 
@@ -344,7 +337,6 @@ Le développement de la formation des jeunes en alternance est un axe fort des p
 L’apprentissage, de tradition ancienne, s’est d’abord développé aux niveaux infrabac dans les professions artisanales, le bâtiment et l’industrie, avant de s’étendre à l’enseignement supérieur et aux services. Les périodes de formation, représentant au moins 25 % de la durée du contrat, s’effectuent dans des centres de formation des apprentis (CFA), des lycées professionnels ou des établissements d'enseignement supérieur, le reste du temps étant passé chez l’employeur. Cette voie de formation initiale, désormais ouverte aux jeunes âgés de 16 à 29 ans révolus, permet d’obtenir un diplôme d’État ou un titre à finalité professionnelle inscrit au répertoire national des certifications professionnelles (RNCP). La rémunération minimale de l’apprenti varie selon son âge et l’année d’exécution du contrat : entre 27 % et 78 % du Smic entre 16 et 25 ans, 100 % du Smic à partir de 26 ans.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le contrat de professionnalisation, créé par la loi du 4 mai 20046, est le
 
@@ -381,7 +373,6 @@ La direction de l’évaluation, de la prospective et de la performance (Depp) a
 [^7]: 7 Benoît Cart, Alexandre Léné, Marie-Hélène Toutin-Trelcat, « À l'aube de la réforme de la formation professionnelle, retour sur 20 ans d'insertion des apprentis », Céreq Bref n° 370, 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ce dispositif de suivi a été profondément revu à la suite de la loi du
 
@@ -414,7 +405,6 @@ La plus-value de l’apprentissage se maintient dans le temps. Pour les titulair
 [^8]: 8 Béatrice Le Rhun, « Insertion professionnelle des apprentis et des lycéens. Comparaison sur le champ des spécialités communes », Éducation & Formations, n° 94, septembre 2017, pp. 117-148. 9 Prisca Kergoat, Mesure et analyse des discriminations d’accès à l’apprentissage, rapport remis le 30 juin 2017. Le rapport évoque aussi l’autocensure et le manque de ressources familiales. 10 Voir Thomas Couppié, Céline Gasquet, « Débuter en CDI : le plus des apprentis », Céreq Bref n° 406, 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 L’apprentissage ne constitue cependant pas en soi une garantie d’emploi. En cas de retournement de la conjoncture, la situation des apprentis devient moins favorable. Indépendamment même du contexte économique, pour les niveaux infrabac, « quand les perspectives d’embauche par l’entreprise formatrice ou dans le métier ciblé par la formation se réduisent, la formation par apprentissage perd de son avantage »13. Dans un contexte de croissance forte des effectifs en apprentissage et d’évolution de l’offre de formation, il importe de veiller à préserver ces facteurs favorables à l’insertion professionnelle en renforçant la relation avec le monde économique pour élargir le vivier des entreprises d’accueil et ainsi favoriser l’accès à des entreprises susceptibles de garder leur apprenti après l’obtention du diplôme. La qualité de l’orientation est essentielle pour favoriser une bonne adéquation entre qualification et emploi.
 
@@ -443,7 +433,6 @@ L’insertion professionnelle de jeunes en contrat de professionnalisation, moin
 [^15]: 15 Benoît Cart, Alexandre Léné, Marie-Hélène Toutin-Trelcat, op. cit. 16 Boris Ménard, Une meilleure insertion sur le marché du travail pour les diplômés par la voie de l’alternance, Note flash n° 8, SIES, mai 2021. 17 Macoura Touré, Quelle insertion professionnelle après un contrat de professionnalisation ? Dares analyses n° 60, octobre 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### 3 - Différents modèles d’alternance en Europe pour favoriser l’insertion professionnelle des jeunes
 
@@ -480,7 +469,6 @@ Il ne s’agit cependant pas d’offrir un tremplin à la réintégration de dé
 [^19]: 19 Ministère de l’éducation nationale, de la jeunesse et des sports (Depp), « 5.05 Les origines scolaires des apprentis du second degré », Repères et références statistiques, 2021.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 L’apprentissage permet également des parcours de montée en qualification pour les apprentis – minoritaires – déjà diplômés poursuivant leurs études, même s’il existe peu de travaux statistiques à l’appui de cette assertion. Une étude du service statistique de la Dreets Grand Est sur les diplômes préparés entre 2016 et 2019 (voir annexe n° 2) illustre deux phénomènes :
 
@@ -509,7 +497,6 @@ Les apprentis sont surreprésentés dans les secteurs de l’artisanat et de la 
 [^23]: 23 D’après les données Dares (2017), en 2015, moins de 10 % des TPE y recouraient contre près de 40 % des entreprises de plus de 250 salariés. 24 Antoine Bonleu, Olivier Joseph, Emmanuel Sulzer, Marie-Hélène Toutin-Trelcat, Construire les compétences de demain dans le BTP, Céreq Bref n° 389, 2020.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : répartition sectorielle de l’emploi salarié et des entrées en apprentissage à fin 2020
 
@@ -534,7 +521,6 @@ L’apprentissage apparaît aujourd’hui comme un moyen d’accès à l’ensei
 [^25]: 25 Loi n° 87-572 du 23 juillet 1987 modifiant le titre Ier du code du travail et relative à l'apprentissage. 26 Kady Marie-Danielle Sorho-Body, « Le travail salarié a-t-il un impact sur la réussite en première année de licence ? », Formation emploi n° 142, 2018, pp. 211-230 (sur des données 1992-2002 et 1995-2007).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### La transformation des DUT en BUT constitue-t-elle un frein à l’apprentissage ?
 
@@ -559,7 +545,6 @@ Enfin, dans un contexte de raréfaction des moyens issus de la subvention pour c
 [^29]: 29 À travers la représentation des employeurs et des employés dans les conseils de l’établissement, aussi bien les conseils centraux que ceux de composante ou ceux plus directement chargés du suivi des formations : les conseils de perfectionnement, dont l’une des missions consiste à garantir la pertinence des maquettes de formation en vue de l’insertion professionnelle des diplômés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## II - Une croissance des effectifs sans précédent associée à une évolution du profil des apprentis
 
@@ -598,7 +583,6 @@ UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS C
 Le nombre d’apprentis en formation au 31 décembre avait baissé entre 2012 et 2015 jusqu’à atteindre un minimum de 405 000. Depuis 2016, il est en augmentation continue, avec une très forte accélération en 2020 pour atteindre le niveau inédit de 630 000 apprentis. Si la hausse des effectifs en apprentissage est sensible pour tous les niveaux de diplôme, elle est beaucoup plus forte dans les niveaux supérieurs au baccalauréat : l’effectif d’apprentis préparant un diplôme de niveau bac+2 a augmenté de 78 %, tandis que le nombre d’apprentis préparant un diplôme de niveau bac+5 et au-delà a été multiplié par plus de 2 et celui des apprentis préparant un diplôme de niveau bac+3 par presque 3. En revanche, les effectifs préparant des diplômes de niveaux CAP ou baccalauréat sont restés presque constants entre 2014 et 2019 ; l’essor marqué de 2020 (+ 15 % entre 2018 et 2020, soit près de 40 000 apprentis en plus) leur permet seulement de retrouver leur niveau d’il y a dix ans.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution entre 2010 et 2020 du nombre d’apprentis présents en CFA au 31 décembre par niveau de diplôme30 préparé
 
@@ -633,7 +617,6 @@ montée en qualification des diplômes préparés
 Les hommes restent majoritaires (56,4 % en 2021) dans les entrées en apprentissage, même si la part des femmes a progressé de 9,4 points depuis 2016. Celle-ci varie selon le niveau du diplôme préparé, en lien avec les spécialités de formation : si la répartition est pratiquement paritaire dans le domaine des services, le domaine de la production demeure très majoritairement masculin. Or, le poids relatif des formations du domaine de la production est en baisse et celui des services augmente (69 % d’entrées en apprentissage dans ce secteur en 2020 contre 61% en 2016), tandis que le niveau de diplôme s’élève, faisant mécaniquement augmenter la part des apprenties. Ainsi, si elle était de 27,1 % au niveau 3, elle atteignait 50,4 % au niveau 6 en 2020.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t210 pages=40 -->
 - **Titre** : Tableau n° 2 :  évolution de la répartition des entrées en apprentissage par genre de 2016 à 2021
@@ -679,7 +662,6 @@ L’un des objectifs de la réforme de 2018 est d’accroître l’accueil de ce
 [^33]: 33 Selon l’Insee, 3,8 % des personnes de 15 à 64 ans en emploi en 2019 disposent d’une reconnaissance administrative de leur handicap, mais cette proportion augmente avec l’âge.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### B - Un développement facilité par la réforme et accéléré par les aides exceptionnelles aux employeurs d’alternants
 
@@ -712,7 +694,6 @@ La réforme de 2018 a également cherché à développer l’appétence des entr
 [^34]: 34 Directions régionales de l’économie, de l’emploi, du travail et des solidarités. 35 Des organismes formant déjà des salariés, des jeunes ou des demandeurs d’emploi ont ainsi pu également accueillir des apprentis.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Enfin, la réforme a élargi le vivier des jeunes potentiellement candidats à un contrat d’apprentissage en relevant l’âge limite d’entrée en apprentissage de 26 à 29 ans révolus, avec un effet encore limité comme on l’a vu ci-avant. Ce relèvement de l’âge, conjugué au principe d’entrées et sorties permanentes et grâce aux marges importantes d’adaptation des parcours de formation pour les apprentis déjà titulaires de qualifications, devait permettre de rapprocher fortement l’apprentissage des modalités de formation professionnelle continue.
 
@@ -757,7 +738,6 @@ Dans le cadre de son activité de médiation, la CCI Alsace a identifié des pra
 - promesse de remboursement des frais de scolarité si l’apprenti trouve une entreprise, laquelle ignore cet arrangement et refuse de prendre en charge le montant des frais de scolarité en amont de la date de démarrage du contrat.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 b) Les aides exceptionnelles à l’embauche de jeunes en contrat d’apprentissage et en contrat de professionnalisation
 
@@ -792,7 +772,6 @@ Si l’effet de la suppression des aides à l’été 2022 reste incertain, on p
 [^40]: 40 Clément Brébion, Formation professionnelle et relations professionnelles en France et en Allemagne, Thèse soutenue le 27 novembre 2019, pp. 162-167. 41 Clément Brébion, ibid., pp. 192-205.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -823,7 +802,6 @@ Dans toute l’Union européenne, le financement de l’apprentissage relève d�
 [^42]: 42 Cedefop, Financing apprenticeships in the EU, Publications Office, Luxembourg, 2020. https://www.cedefop.europa.eu/files/4192_en.pdf.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 - un modèle de financement partagé dans lequel les coûts de la formation hors temps de travail sont essentiellement pris en charge par l'État et les coûts sur le lieu de travail par les employeurs d’apprentis (Allemagne, Autriche, Pologne) ;
 
@@ -860,7 +838,6 @@ Le produit total de la contribution, estimé à environ 9,6 Md€ en 2022, est a
 [^43]: 43 Le taux applicable dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle est de 0,44 %. 44 L’alternance regroupe les contrats d’apprentissage, les contrats de professionnalisation et le dispositif de reconversion ou de promotion par l’alternance (Pro-A) au bénéfice des salariés. 45 La loi du 5 septembre 2018 a prévu le versement d’une dotation annuelle par France compétences à l’État pour contribuer au financement de la formation des demandeurs d’emploi. Le montant de cette dotation est fixé par décret. 46 Le conseil d’administration est tenu de fixer ces enveloppes dans le cadre de fourchettes fixées par décret.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Depuis 2009, les CFA bénéficient également du financement issu de la contribution supplémentaire à l’apprentissage (CSA)47.
 
@@ -924,7 +901,6 @@ Pour le financement de leur politique d’apprentissage, les régions étaient f
 La loi a profondément réformé le système de financement des CFA en retirant aux régions, à compter du 1er janvier 2020, la charge principale du financement des CFA au profit des opérateurs de compétences et en instituant un financement à l’activité (cf. schémas ci-après). Les CFA reçoivent désormais un financement pour chaque apprenti selon le niveau de prise en charge du diplôme préparé ; ce niveau de financement est défini par la branche professionnelle dont relève l’entreprise accueillant l’apprenti ou, par défaut, par l’État sur proposition de France compétences.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : évolution du financement des CFA
 
@@ -951,7 +927,6 @@ Avant la réforme de 2018, l’État avait mis en place des dispositifs d’aide
 Dans le cadre des mesures prises pour soutenir la formation en alternance pendant la crise sanitaire, cette aide unique été remplacée, pour la première année de la formation en alternance, par une aide exceptionnelle aux employeurs d’apprentis. Cette nouvelle aide représente un coût très élevé pour le budget de l’État : 0,6 Md€ en 2020 et 4 Md€ en 2021. Entre 2016 et 2021, le coût des différentes aides aux employeurs est passé de 1,9 Md€ à 5,2 Md€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t198 pages=56 -->
 - **Titre** : Tableau n° 6 :  les aides aux employeurs d’apprentis de 2016 à 2021
@@ -1008,7 +983,6 @@ Le coût de l’apprentissage est constitué des dotations allouées aux CFA, de
 En 2018, pour 448 00 apprentis présents au 31 décembre, le coût total de l’apprentissage était de 5,5 Md€ : 1,9 Md€ au titre de la ressource régionale pour l’apprentissage principalement affectée au financement des CFA par les régions (dont 1,7 Md€ financé par la taxe d’apprentissage via un compte d’affectation spéciale), 1,9 Md€ au titre des aides aux employeurs, 465 M€ au titre des aides aux apprentis financées par l’État et 1,2 Md€ de taxe d’apprentissage versée par les employeurs d’apprentis.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le bouleversement de l’organisation du financement ne permet pas d’obtenir des données consolidées pour 2019. En 2020, pour 629 635 apprentis en fin d’année, le coût total n’était que de 5,4 Md€. Pour l’État, il était évalué à 2,6 Md€ d’aides, dont 2,1 Md€ au titre des aides aux employeurs et 540 M€ au titre des aides aux apprentis. En outre, les CFA ont reçu 2,5 Md€ de financement des Opco. France compétences a versé également 0,3 Md€ aux régions au titre de leurs compétences résiduelles de financement des CFA : une enveloppe de 138 M€ leur permet de majorer le niveau de prise en charge des contrats d’apprentissage pour certains établissements dans une perspective d’aménagement du territoire ou de soutien à certaines filières économiques et une autre de 180 M€ est destinée au financement des investissements des CFA.
 
@@ -1055,7 +1029,6 @@ UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 #### E - Un coût des contrats de professionnalisation en baisse sur 2020 par rapport à 2019
 
@@ -1096,7 +1069,6 @@ Les CFA présentaient des modèles économiques très différents selon leur sta
 [^52]: 52 Union des industries et des métiers de la métallurgie.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 - CFA parapublics (portés par les chambres consulaires) : si ces CFA bénéficiaient à la marge de contributions de leurs organismes gestionnaires (les chambres elles-mêmes au niveau départemental ou régional), ils étaient avant tout marqués par la faiblesse des contributions obligatoires des entreprises. Interprofessionnelles, les chambres de métiers et de l’artisanat et les chambres de commerce et d’industrie offrent des formations destinées à des apprentis dont les employeurs sont souvent des TPE53 ; ce sont des entreprises agricoles en ce qui concerne les chambres d’agriculture ;
 
@@ -1129,7 +1101,6 @@ La détermination des niveaux de prise en charge des contrats d’apprentissage 
 [^54]: 54 L’article D. 6332-78 du code du travail définit les frais que doit couvrir la prise en charge des contrats d’apprentissage par les opérateurs de compétences : la conception et la réalisation des enseignements, ainsi que l’évaluation des compétences acquises par les apprentis ; la réalisation des missions d'accompagnement et de promotion de la mixité ; la mise en place de la démarche qualité des CFA ; les charges d’amortissement du matériel pédagogique dont la durée d’amortissement n’excède pas trois ans.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Les travaux ont été lancés très rapidement après la promulgation de la loi du 5 septembre 2018. Les CPNE devaient transmettre leurs propositions afin que France compétences définisse ses recommandations avant le 15 mars 2019. Les branches ont ensuite disposé d’un mois pour modifier si nécessaire leurs propositions. Finalement, le premier référentiel national des niveaux de prise en charge a été publié en septembre 2019. Il comprend les valeurs définies par les CPNE et les valeurs de carence déterminées par France compétences, qui s’appliquent lorsque la CPNE n’a pas proposé de valeur ou qu’elle n’a pas respecté les recommandations de France compétences.
 
@@ -1164,7 +1135,6 @@ Le bilan de ce premier exercice de détermination des niveaux de financement des
 L’analyse réalisée par France compétences n’a pas permis de fiabiliser les propositions des branches pour deux raisons principales : un manque de connaissance du coût réel des formations, en l’absence d’une analyse préalable approfondie du coût de revient des formations, et un manque de temps qui a conduit à retenir une analyse statistique très simple pour déterminer les valeurs de carence et les fourchettes. On peut regretter que France compétences n’ait pas utilisé de comparaisons de coût de revient moyen par type de diplôme et par secteur, ce qui aurait permis d’identifier les valeurs atypiques et de réduire les écarts de niveau de prise en charge, en particulier lorsque peu de branches s’étaient positionnées sur un diplôme.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### 2 - Une augmentation du coût des formations due à la réforme
 
@@ -1230,7 +1200,6 @@ Même si la méthode présente quelques limites, la comparaison entre la ressour
 [^56]: 56 Sans tenir compte des 1,7 % de mentions complémentaires et en prenant comme hypothèse simplificatrice que les taux effectifs moyens par niveau restent inchangés.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Selon l’analyse réalisée en 2021 par France compétences des données de la comptabilité analytique des CFA, les niveaux de prise en charge des contrats d’apprentissage seraient surévalués d’environ 20 % par rapport au coût estimé des formations57. Ces premières conclusions confirment que la définition des niveaux de prise en charge réalisée en 2019 a entraîné une hausse du coût unitaire de l’apprentissage, qui s’est combinée à un effet volume massif.
 
@@ -1269,7 +1238,6 @@ Le deuxième point concerne le financement reçu par les établissements publics
 [^58]: 58 En outre, la possibilité offerte de choisir le niveau de financement au titre du premier semestre 2020 pour les contrats signés entre le 1er septembre 2019 et le 31 décembre 2019 entre les anciens coûts préfectoraux et les niveaux de prise en charge des branches a permis aux CFA d’optimiser leur financement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 #### D - La nécessité de clarifier le financement de l’investissement des CFA
 
@@ -1308,7 +1276,6 @@ En conséquence, contrairement au système mis en place par la loi du 5 septembr
 [^59]: 59 En effet, ces dépenses s’imputent sur les dépenses « non éligibles à la péréquation inter-branches », qui sont plafonnées à 10 % de la collecte des opérateurs de compétences nette des frais de gestion. Le montant maximum voté par un Opco pour 2020 est de 42 M€ (Opco 2i).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Le ministère du travail n’envisage pas à ce stade d’évolution des enveloppes régionales, considérant que les CFA doivent être en mesure de rechercher d’autres ressources. Compte tenu de la difficulté à obtenir celles-ci, il semble au contraire nécessaire d’envisager à moyen terme une évolution des enveloppes régionales en cohérence avec les objectifs de développement de l’apprentissage et en tenant compte d’un objectif de rattrapage de certaines régions si les pouvoirs publics font le choix de continuer à soutenir un développement aussi massif de l’apprentissage.
 
@@ -1343,7 +1310,6 @@ Le pilotage financier du système d’alternance est complexe et le financement 
 [^60]: 60 Igas, IGF, Conséquences financières de la réforme de l’apprentissage et de la formation professionnelle, avril 2020. 61 Mettre en œuvre sans délai la minoration des niveaux de prise en charge des contrats sur une base forfaitaire fixée entre 50 % et 75 % pour l’ensemble des classes mixtes ; réaliser sur quatre ans une baisse annuelle de 3 % du niveau moyen de prise en charge des contrats d’apprentissage par une méthode décentralisée aux branches en commençant dès la rentrée 2020 ; plafonner le niveau de prise en charge des formations de l’enseignement supérieur (niveaux 6 et 7) ; prévoir la possibilité d’une actualisation des niveaux de prise en charge tous les ans après 2023.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ##### 1 - Un déficit comptable préoccupant de France compétences dès la mise en œuvre de la réforme
 
@@ -1378,7 +1344,6 @@ Les différentes hypothèses présentées en conseil d’administration de Franc
 À l’issue de la gestion 2020, le déficit comptable cumulé des sections alternance des opérateurs de compétences était estimé à 5,8 Md€ (revu à 5,6 Md€ fin 2021) : un engagement du même montant a donc été inscrit en charges dans les comptes de France compétences au titre de la péréquation interbranches63. Le total des charges au titre de l’alternance a atteint 6,2 Md€ dans les comptes 2020 de France compétences64. Compte tenu de l’importance de ses principales charges (alternance 6,2 Md€, plan d’investissement dans les compétences 1,6 Md€ et compte personnel de formation 1,2 Md€) au regard de ses ressources (5,1 Md€), France compétences a présenté un déficit comptable global de 4,6 Md€ en 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### 2 - Une situation aggravée en 2021
 
@@ -1405,7 +1370,6 @@ Une deuxième subvention exceptionnelle65 de 2 Md€ a été votée en loi de fi
 [^65]: 65 Celle-ci est cette fois-ci portée par le programme 103 de la mission Travail et emploi.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Ce déficit de grande ampleur pour 2021, qui apparaît alors que l’effet dû à la mise en œuvre de réforme de l’apprentissage a disparu et que l’établissement a bénéficié d’importantes subventions exceptionnelles, révèle l’ampleur du déséquilibre du système de financement de la formation professionnelle et de l’alternance, dû notamment à la forte dynamique des dépenses de l’apprentissage et du compte personnel de formation.
 
@@ -1452,7 +1416,6 @@ Sous réserve que le coût d’engagement moyen reste constant68 et si l’on in
 [^66]: 66 Contrats de professionnalisation (660 M€), Pro-A (100 M€), dépenses non éligibles à la péréquation (300 M€), frais de fonctionnement des Opco (470 M€), enveloppes régionales (318 M€), Financement du CNFPT pour l’apprentissage dans le secteur public (30 M€). 67 Résultats de l’enquête Flash alternance décembre 2020 sur les contrats engagés en 2020. 68 Cette hypothèse conduit à minorer le coût d’engagement total car la déformation des entrées vers l’enseignement supérieur entraîne une augmentation du coût moyen d’engagement. 69 Les estimations financières de la Dares et de France compétences sont fondées sur un taux de rupture moyen de 20 %. Or, en parallèle, les acteurs sont engagés à améliorer l’accompagnement des apprentis afin d’éviter les ruptures, ce qui pourrait avoir pour conséquence une baisse de ce taux moyen. En outre, le taux de rupture diminue nettement avec l’élévation du niveau de diplômes préparés. Le développement actuel de l’apprentissage vers l’enseignement supérieur aura nécessairement pour conséquence une baisse du taux moyen de rupture de contrat.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t267 pages=80 -->
 - **Titre** : Tableau n° 12 :  estimation de la soutenabilité des entrées en apprentissage (secteur privé) en 2022 dans les conditions actuelles de financement en fonction du nombre d’entrées
@@ -1501,7 +1464,6 @@ Sur la base d’une hypothèse de 700 000 entrées en 2022, une baisse globale d
 [^70]: 70 Cour des comptes, « Le plan #1jeune1solution en faveur de l’emploi des jeunes », rapport public annuel, février 2022. 71 Évaluée, comme on l’a vu supra, par les juridictions financières à au moins 17 % et à environ 20 % par France compétences.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Toutefois, la régulation ne viserait pas une réduction uniforme des niveaux actuels de prise en charge, mais une redéfinition approfondie de de ceux-ci. Contrairement à ce qui s’est produit en 2019, France compétences pourrait s’appuyer sur la base des données de comptabilité analytique transmises par les CFA à l’été 2021 et une comparaison avec les coûts moyens des diplômes de même niveau dans le même domaine de spécialité. L’opérateur définirait ainsi le coût de revient de chaque diplôme et proposerait aux branches de fixer sur cette base le niveau de prise en charge. Les valeurs de carence retenues doivent être cohérentes en matière de coût selon le niveau et le secteur du diplôme, afin notamment de tenir compte d’une différence de coût de l’infrastructure et des équipements.
 
@@ -1536,7 +1498,6 @@ Une option écartée lors du débat parlementaire sur le projet de loi pour la l
 [^72]: 72 Ce montant pouvait être majoré à 8 000 € pour les contrats à destination des publics prioritaires (personnes de 16 à 25 ans sans diplôme de l’enseignement technologique ou professionnel, demandeurs d’emploi de plus d’un an, bénéficiaires des minima sociaux) et à 12 000 € pour ceux conclus avec des groupements d’employeurs pour l’insertion et la qualification (arrêté du 2 septembre 2020).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 En particulier, les exonérations en vigueur dans les départements du Haut-Rhin, du Bas-Rhin et de la Moselle, issues historiquement du droit local, apparaissent désormais difficiles à justifier.
 
@@ -1569,7 +1530,6 @@ L’ampleur inédite de cette dégradation financière impose de prendre des mes
 En matière de dépenses, les aides aux employeurs pourraient être modulées en fonction des objectifs de développement de l’apprentissage. En matière de recettes, plusieurs pistes sont envisageables, comme la suppression des exonérations de taxe d’apprentissage, le recours à des contributions conventionnelles définies par accord collectif de branche, le développement de restes à charge pour certains employeurs. Une augmentation de la contribution des entreprises comme la création d’une subvention annuelle de l’État à France compétences pourraient également être envisagées, si l’objectif consiste à poursuivre le développement de l’apprentissage dans des proportions aussi importantes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Compte tenu de la situation globale des finances publiques, il est particulièrement important que la stratégie nationale de l’alternance veille à l’efficience de la dépense publique en priorisant les situations où l’apprentissage apporte une réelle plus-value et en évitant les effets d’aubaine.
 
@@ -1608,7 +1568,6 @@ C’est pour les jeunes diplômés des niveaux CAP et baccalauréat professionne
 [^73]: 73 Pour le niveau 3 (principalement CAP aujourd’hui), le nombre d’apprentis a baissé de 245 000 à la rentrée scolaire 2000 à 163 000 à la rentrée scolaire 2017 selon les
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 #### A - Des difficultés spécifiques pour l’accès à l’apprentissage des jeunes d’âge scolaire
 
@@ -1653,7 +1612,6 @@ L’entrée en apprentissage ne se fait plus que minoritairement directement apr
 Cette évolution, qui n’est pas toujours suffisamment prise en compte dans les analyses de l’apprentissage, est l’une des raisons pour lesquelles le ministère de l’éducation nationale développe des « passerelles » facilitant les réorientations en cours de scolarité et retarde dans beaucoup de filières le choix de la spécialisation du baccalauréat professionnel à la fin de classe de seconde, ce qui peut faciliter l’accès à l’apprentissage car les élèves sont alors plus âgés qu’en fin de classe de troisième.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ##### 2 - Une attractivité de l’apprentissage moins forte pour les apprentis les plus jeunes et leurs employeurs
 
@@ -1696,7 +1654,6 @@ Cette différenciation sociale a au moins deux effets majeurs sur l’orientatio
 - d’autre part, la recherche d’entreprise peut s’avérer plus difficile en raison d’un certain manque de relations des parents et d’une possible moindre aisance sociale des jeunes, d’où l’importance des dispositifs d’accompagnement décrits infra (prépa-apprentissage, accompagnement dans la recherche d’entreprise, etc.).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Parmi les objectifs de la politique de la ville figure le doublement du nombre d’apprentis issus des quartiers prioritaires de la politique de la ville pour le porter à 35 000 en 202275. Pour ce faire, l’ouverture de nouveaux CFA et le développement des préparations à l’apprentissage sont recherchés.
 
@@ -1737,7 +1694,6 @@ Malgré tout, les études consultées et les avis d’apprentis recueillis au co
 [^76]: 76 L’Onisep (Office national d’information sur les enseignements et les professions) est un établissement public sous tutelle du ministère chargé de l’éducation nationale qui élabore et diffuse l’information sur les métiers et les formations auprès des élèves, des parents et des équipes éducatives. Il joue un rôle central en matière d’information sur les formations scolaires et professionnelles.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 c) Une multiplicité d’intervenants au détriment
 
@@ -1780,7 +1736,6 @@ Une des difficultés traditionnelles de l’orientation des élèves en fin de t
 [^80]: 80 En particulier pour les jeunes préparant un brevet professionnel, qui forment plus du tiers des apprentis de niveau 4. En effet, le brevet professionnel nécessite l’obtention préalable d’un CAP et propose une formation plus axée sur la pratique professionnelle pour un niveau de qualification égal au baccalauréat professionnel. Le brevet professionnel se prépare en deux ans, uniquement sous statut d’apprenti.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 En ce sens, non seulement le discours officiel a récemment changé et la décision finale d’orientation est de plus en plus prise en cohérence avec les préférences exprimées par les familles83, mais l’indicateur du pourcentage d’élèves orientés vers la voie générale et technologique a aussi été retiré des critères d’évaluation des principaux de collège et des proviseurs.
 
@@ -1813,7 +1768,6 @@ La loi pour la liberté de choisir son avenir professionnel du 5 septembre 2018 
 [^85]: 85 Observations définitives en appui du référé sur le lycée professionnel de mars 2020. 86 Service public régional de l’orientation (SPRO).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Par ailleurs, en ce qui concerne spécifiquement les jeunes d’âge scolaire, on peut noter que la mission d’orientation, antérieurement du ressort de l’État, a été confiée aux régions alors que les interlocuteurs naturels de la majorité de ces jeunes dépendent de l’État (enseignants, conseillers d’éducation, proviseurs, etc.) et que les principales structures d’orientation dépendent aussi de l’État (CIO avec les PsyEN pour les conseils personnalisés, Onisep pour l’information plus générale, etc.). Cette situation pourrait présenter certains risques :
 
@@ -1848,7 +1802,6 @@ Malgré les efforts consacrés par l’éducation nationale aux passerelles et a
 [^87]: 87 Depp, « Les réorientations dans l’enseignement professionnel sont majoritairement de la voie scolaire vers l’apprentissage », Note d'information, n° 21.08, février 2021.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### 3 - Des efforts à amplifier pour faciliter l’accès des jeunes décrocheurs à l’apprentissage
 
@@ -1895,7 +1848,6 @@ Aucune évaluation globale n’a été pour l’heure menée sur ce nouveau disp
 [^89]: 89 Au niveau national, il y a eu 5 967 entrées en 2019 et 15 074 en 2020. Une montée en charge importante du dispositif est prévue en 2021 compte tenu des mesures d’ouverture de la rémunération aux bénéficiaires du dispositif ainsi que de la possibilité pour les lauréats de prescrire à leurs bénéficiaires des périodes de mise en situation professionnelle (PMSMP) sans l’intermédiaire d’un acteur du service public de l’emploi.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 2 900 jeunes en Provence-Alpes-Côte d’Azur, 2 400 en Nouvelle-Aquitaine, 2 100 en Pays de la Loire, 1 370 en Normandie et 1 100 en Grand Est.
 
@@ -1930,7 +1882,6 @@ Depuis septembre 2019, une mission confiée à M. Guillaume Houzel, inspecteur g
 Introduit progressivement dans les grilles horaires de lycée puis de collège depuis 2010, l’accompagnement personnalisé doit apporter une réponse ciblée aux besoins de chaque élève, via des heures de remédiation identifiées dans les emplois du temps. La Cour des comptes avait constaté dans son rapport de 2015 sur le suivi individualisé des élèves92 et dans ses observations définitives de 2020 sur le lycée professionnel que sa mise en place en lycée professionnel se heurte encore à de nombreux obstacles.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Dans les CFA, « l’accompagnement personnalisé » tel que dispensé dans les lycées n’existe pas sous forme normée et obligatoire. Selon leurs moyens, les CFA prévoient des heures de remédiation ou ont développé des outils d’accompagnement individualisé dans le cadre des 14 missions qui leur ont été assignées par la loi du 5 septembre 2018. Trois de ces missions concernent en effet l’aide à la recherche d’une entreprise, cinq l’accompagnement pédagogique et trois l’accompagnement social et éducatif. Leur mise en œuvre est contrôlée en particulier lors des audits de certification qualité, mais on peut se demander, au vu du niveau anormalement élevé des taux de rupture de contrat, si ce dispositif est suffisant pour les plus jeunes.
 
@@ -1963,7 +1914,6 @@ Les régions avaient mis en place des dispositifs d’aide financière aux famil
 [^93]: 93 À noter à cet égard que la réforme de 2018 a créé des médiateurs consulaires compétents sur l’ensemble des CFA de leur territoire pour renforcer la prévention des ruptures de contrat. Cette fonction semble toutefois peiner à trouver sa place, les médiateurs étant pour l’heure saisis trop rarement et souvent trop tard, alors que la situation est déjà trop dégradée. 94 En première année de contrat d’apprentissage, le salaire minimum réglementaire perçu par l’apprenti mineur est de 27 % du Smic, contre 43 % pour l’apprenti âgé de 18 ans à 20 ans, et respectivement 53 % et 100 % du salaire minimum conventionnel de l’emploi occupé pour les apprentis âgés de 21 ans à 26 ans et de plus de 26 ans. 95 Difficulté pour les plus jeunes d’effectuer des trajets quotidiens longs et nécessité d’avoir des solutions d’internat pas toujours disponibles. Il convient également de noter, comme il a déjà été mentionné supra, que les études supérieures sont souvent concentrées dans les villes avec des contrats d’apprentissage beaucoup plus souvent à proximité dans le secteur des services. La distance entre le lieu de formation et l’entreprise est donc en moyenne inférieure pour les étudiants apprentis, de même que les coûts de transport.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 - selon les CFA, certains apprentis ont pu perdre l’accès à l’aide à la restauration et à l’hébergement, faute que ces frais soient supportés par le CFA (ou que ce dernier arrive à produire les titres) ;
 
@@ -2004,7 +1954,6 @@ La politique générale menée en faveur de l’apprentissage doit, dans ces dir
 La réforme de 2018 se fonde sur une politique de l’offre pour développer les formations en alternance : en libéralisant la création des places en apprentissage, elle a constitué un marché des formations en alternance. Dans le même temps, elle a prévu des mécanismes de régulation pour assurer l’adéquation de l’offre et la prise en compte des besoins des jeunes, des entreprises et des territoires, tels que la publication des taux d’insertion professionnelle des CFA, des prix administrés pour les frais de formation ou des financements complémentaires pour favoriser l’équilibre territorial, sans éviter certains risques.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 #### A - La nécessité de maintenir une concertation sur l’offre de formation
 
@@ -2035,7 +1984,6 @@ Ainsi, en Pays de la Loire, parmi les 69 nouveaux CFA (54 CFA existaient avant l
 En revanche, les secteurs traditionnels de l’apprentissage n’ont pas bénéficié de cette forte croissance : en Grand Est, loin de la hausse globale de 29 % du nombre d’apprentis entre la rentrée 2019 et la rentrée 2020, les sept CFA de l’artisanat et les cinq CFA du BTP ont enregistré une augmentation de leurs effectifs limitée à 3,4 % et les trois CFA de l’industrie une stagnation de leurs effectifs. Ainsi, alors que certains métiers connaissent des tensions fortes, comme la construction, l’industrie et certains métiers de l’artisanat (boucherie, poissonnerie, etc.), le développement de l’apprentissage ne permet pas d’y répondre compte tenu du déficit d’attractivité de ces métiers pour les jeunes, qui préfèrent se tourner vers des formations tertiaires.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Définir une offre de formation pouvant occasionner des orientations subies des jeunes conduisant à des échecs n’est bien sûr pas souhaitable, mais il est nécessaire de veiller à l’équilibre de l’offre au regard des besoins des entreprises et des territoires, et non uniquement des souhaits des candidats à l’apprentissage. Sinon, il existe un risque que la réforme entraîne une évolution de l’offre principalement tirée par la demande des jeunes et l’intérêt économique des CFA. De ce point de vue, on s’éloignerait de l’esprit de la réforme de 2018 qui a confié le pilotage de l’apprentissage aux branches professionnelles pour mieux répondre aux besoins du monde économique.
 
@@ -2072,7 +2020,6 @@ La mise en place d’une concertation régionale et le fléchage des fonds de l�
 [^98]: 98 Fin octobre 2021, la Dreets des Pays de la Loire signalait que le secteur du BTP manquerait d’environ 1 500 places d’accueil en CFA pour satisfaire la demande à la fois des entreprises et des jeunes, les équipements étant largement saturés dans les départements concernés.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 #### B - La reconfiguration de l’offre publique de formation en apprentissage
 
@@ -2116,7 +2063,6 @@ Au-delà de l’organisation du pilotage, les rectorats ont été conduits à re
 [^101]: 101 Greta / EPLE ; Greta / GIP / EPLE ; association / EPLE ; GIP / Greta / EPLE.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Le rapport de l’Igen-IGAENR de juillet 2016 cité supra recense les nombreux freins au développement de la mixité des publics. Trois aspects ont encore été particulièrement soulignés lors de l’enquête des juridictions financières en région :
 
@@ -2149,7 +2095,6 @@ Le choix de la structure du CFA entraîne des conséquences financières signifi
 [^102]: 102 Le Mesri a lancé en 2017 un appel à manifestation d’intérêt « SHS », qui doit servir de socle méthodologique pour développer la culture de la professionnalisation en SHS au sein des universités.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Depuis 2018, le mouvement d’appropriation, en particulier par les universités, de la politique d’apprentissage s’est accéléré104. À l’instar de l’université de Cergy, certains établissements mettent un terme aux conventionnements, parfois historiques, existant avec des CFA extérieurs, pour reprendre l’activité directement en régie105 ; d’autres ont simplement renouvelé leur convention pour des périodes plus courtes. Cette entreprise s’accompagne généralement d’une mutualisation au sein des services, à divers degrés. Des « pôles de la formation continue et de l’apprentissage » sont créés, permettant de mettre en commun les moyens de ces deux services ayant des objectifs voisins, et nécessitant des compétences proches. Certaines universités ont créé des CFA inter-universitaires à mi-chemin entre internalisation et externalisation, à l’instar du CFA Ensup-LR, qui regroupe l’ensemble des établissements du Languedoc-Roussillon. Un CFA commun à l’échelle d’un site offre souvent des garanties satisfaisantes : il est un moyen de communication entre les établissements, il permet d’avoir une vision globale et de rationnaliser l’offre de formation et il crée normalement des économies d’échelle.
 
@@ -2178,7 +2123,6 @@ Dans les années précédant la réforme, les régions avaient développé une p
 [^106]: 106 En l’état actuel des textes, un semestre à l’étranger implique la suspension du contrat d’apprentissage (sauf si l’entreprise a une filiale à l’étranger), et ce même si l’entreprises accepte de financer l’apprenti.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Les régions travaillaient avec les services académiques d’inspection de l’apprentissage (Saia) des différentes académies dont les missions principales étaient l’inspection pédagogique des CFA, dans une logique d’animation et d’accompagnement, et le contrôle des apprentis en entreprise, cette deuxième mission était moins mise en œuvre. Les Saia consacraient une part importante de leurs ressources à l’instruction des nombreuses autorisations ou demandes d’avis du recteur prévues par les codes du travail et de l’éducation et aux habilitations au contrôle en cours de formation.
 
@@ -2211,7 +2155,6 @@ D’autres contrôles ne relevant pas de la sphère pédagogique existent :
 - le contrôle administratif et financier assuré par les services régionaux de contrôle (SRC), au sein des Dreets, notamment pour vérifier la réalisation des actions de formation et l’usage des financements perçus ; le suivi de la déclaration d’activité par la Dreets, pour le compte de la préfecture de région, qui demeure valide sur production d’un bilan pédagogique et financier annuel.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 S’agissant, enfin, de la transparence sur les résultats des formations, son effectivité est incertaine. Elle passe par la mise à disposition sur une plateforme nationale des indicateurs de l’appariement InserJeunes, réalisé par la Dares et la Depp, pour chaque formation du CFA, comme prévu à l’article L. 6111-8 du code du travail. Ce travail de grande ampleur demeure concurrencé par les baromètres « maison » que les CFA continuent de réaliser, de manière plus ou moins proactive selon leur démarche commerciale. Il conviendra donc d’évaluer l’accès des familles et des jeunes à la plateforme nationale et la bonne compréhension des indicateurs. Ces dispositifs de qualité sont centrés sur les niveaux infrabac et bac+2. En effet, les indicateurs de résultat ne sont pas déclinés au-delà. En outre, une partie significative des centres intervenant sur les niveaux postbac échappent à la certification « Qualiopi » et la MCPA n’est pas compétentes pour les diplômes ne relevant pas de l’éducation nationale.
 
@@ -2238,7 +2181,6 @@ L’enjeu pour les régions est à présent de trouver leur place dans une gouve
 Les Carif-Oref, cofinancés par l’État et les régions, continuent également d’assurer leurs missions d’aide à la décision en recensant l’offre de formation en alternance et en analysant la relation emploi-formation. Parmi ces travaux, figurent des analyses territoriales, des analyses sectorielles, des tableaux de bord et des enquêtes d’insertion et de suivi de parcours. Ils ont été confortés dans leur rôle d’établissement du catalogue des formations ouvertes en apprentissage.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 Toutefois, la bonne connaissance des besoins et des enjeux de la formation en alternance par les régions pourrait s’étioler avec le temps, faute d’une coordination réellement institutionnalisée entre les différents acteurs et de systèmes d’information suffisamment interconnectés, alors que du fait des enveloppes déléguées de France compétences, elles doivent conserver une expertise en la matière pour faire les meilleurs arbitrages. D’ores et déjà, leurs services admettent une connaissance trop limitée de la nouvelle offre.
 
@@ -2271,7 +2213,6 @@ La gouvernance politique du système lui échappe largement - les choix stratég
 [^109]: 109 La discussion politique a lieu dans le cadre de la négociation paritaire et de la concertation entre la ministre chargée du travail et les partenaires sociaux, en dehors du conseil d’administration de France compétences.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Il reste à conforter le lien entre les travaux réalisés dans les commissions de France compétences, les sujets débattus au sein de son conseil d’administration et le niveau politique d’élaboration de la politique nationale d’alternance, pour que celle-ci se nourrisse davantage des éléments clés du pilotage, au-delà du seul volet financier : politique de certification ; identification des filières de formation et adéquation avec les compétences recherchées ; études et évaluation, y compris au niveau territorial.
 
@@ -2304,7 +2245,6 @@ Ainsi, dans un objectif d’homogénéité et de mesure de la performance de la 
 [^110]: 110 Le service statistique de la Dreets n’a accès qu’à la commune de résidence des apprentis, mais pas à l’adresse complète.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ## IV - Une complexité administrative pour les principaux acteurs
 
@@ -2343,7 +2283,6 @@ Toutefois, si, au cours de l’enquête, presque tous les CFA sollicités ont ci
 [^112]: 112 Si la réglementation fixe quatre points de contrôle (âge de l’apprenti, âge du maître d’apprentissage, éligibilité de la formation, conformité de la rémunération aux conditions légales), certains Opco effectuent d’autres contrôles et demandent des données supplémentaires avant accord de prise en charge, pour définir le montant à décaisser, assurer le dépôt dans la base Deca et tenir compte des règles de validation des dossiers d’aide aux employeurs par l’ASP.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 L’enjeu est désormais d’accompagner l’harmonisation et l’uniformisation des procédures. À cette fin, les opérateurs de compétences ont développé avec l’appui du ministère des groupes de travail avec les têtes de réseaux des CFA créés au fil de l’eau, en fonction des problématiques rencontrées.
 
@@ -2370,7 +2309,6 @@ La mise en œuvre de cette réforme d’ampleur, dans un contexte de crise sanit
 Enfin, l’adaptation des systèmes statistiques à la suite de la réforme entraîne pour l’instant un recul de la connaissance locale de l’alternance, en particulier par les services déconcentrés de l’État et des régions. Il est important d’assurer l’accès de ces acteurs aux données régionales et infra-régionales issues des systèmes d’information nationaux.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Les juridictions financières formulent en conséquence les recommandations suivantes :
 
@@ -2401,7 +2339,6 @@ La hausse inédite des entrées en apprentissage en 2020 et 2021, au-delà de to
 Malgré le faible recul sur la mise en œuvre de la réforme, il apparaît aussi que l’alternance connaît une impasse financière : le niveau actuel des ressources du système d’alternance et de formation professionnelle ne permet pas de financer un nombre aussi élevé de contrats d’apprentissage. Des mesures fortes doivent être prises à court terme pour équilibrer le financement, portant à la fois sur la maîtrise des dépenses (essentiellement par la redéfinition des niveaux de prise en charge des contrats et par la suppression des aides exceptionnelles aux employeurs d’apprentis) et le niveau de ressources. Il importe aussi de préciser la stratégie de développement de l’alternance pour les prochaines années et de lui associer une stratégie de financement adaptée.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 En outre, avec un développement très marqué vers l’enseignement supérieur, en particulier dans le secteur tertiaire, et en développant peu les secteurs à fort besoin de main d’œuvre (BTP, industrie), l’apprentissage s’éloigne de plus en plus de son objectif initial d’amélioration de l’insertion professionnelle des jeunes les moins qualifiés et de réponse aux besoins de qualification des secteurs en ayant fait la principale voie d’accès à leurs métiers. Seul le suivi de l’évolution de la situation aux cours des prochaines années permettra de constater les effets de la réforme sur l’offre de formation, notamment pour les formations a priori peu rentables, sur le développement économique par sa capacité à répondre aux besoins de qualification des entreprises et sur l’insertion professionnelle des nombreux jeunes qui ont intégré l’apprentissage pendant la crise sanitaire.
 
@@ -2412,7 +2349,6 @@ En outre, avec un développement très marqué vers l’enseignement supérieur,
 Affelnet ........ Procédure d'affectation des élèves par le NET API ............... Application programming interface BEP .............. Brevet d’études professionnelles BTP .............. Bâtiment et travaux publics BTS .............. Brevet de technicien supérieur BUT .............. Bachelor universitaire de technologie Carif ............. Centre animation ressources d'information sur la formation CAS FNDMA Compte d’affectation spéciale Financement national du développement et de la modernisation de l’apprentissage CCI ............... Chambre de commerce et d’industrie CCF .............. Contrôle en cours de formation CDD ............. Contrat à durée déterminée CDI ............... Contrat à durée indéterminée CSA .............. Contribution supplémentaire à l’apprentissage Cufpa ............ Contribution unique à la formation professionnelle et à l’alternance CEP .............. Conseil en évolution professionnelle Céreq ............ Centre d'études et de recherche sur les qualifications Cerfa ............. Centre d'enregistrement et de révision des formulaires administratifs CFA .............. Centre de formation d'apprentis CIO ............... Centre d’information et d’orientation CMA ............ Chambre des métiers et de l’artisanat Cnefop .......... Comité national de l'emploi, de la formation et de l'orientation professionnelle CPF .............. Compte personnel de formation CPNE ........... Commission paritaire nationale emploi et formation professionnelle CQP  ............. Certificat de qualification professionnelle Crefop  ......... Comité régional de l'emploi, de la formation et de l'orientation professionnelle Dares  ........... Direction de l'animation de la recherche, des études et des statistiques Depp ............. Direction de l’évaluation, de la prospective et de la performance
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Dima  ............ Dispositif d'initiation aux métiers en alternance Direccte  ....... Directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi Dreets ........... Directions régionales de l’économie, de l’emploi, du travail et des solidarités DUT ............. Diplôme universitaire de technologie EPLE  ........... Établissement public local d'enseignement Erasmus Pro  European Action Scheme for the Mobility of University Students - formation professionnelle GIP ............... Groupement d’intérêt public Greta ............. Groupement d’établissements InserJeunes ...  Enquête insertion professionnelle des jeunes IPA ............... Enquête Insertion professionnelle des apprentis IUT ............... Institut universitaire de technologie IVA .............. Enquête Insertion dans la vie active Onisep .......... Office national d’information sur les enseignements et les professions Opca  ............ Organisme paritaire collecteur agréé Opco ............. Opérateur de compétences Oref .............. Observatoire régional emploi formation PIA  .............. Programme d'investissements d'avenir PME ............. Petites et moyennes entreprises RNCP  .......... Répertoire national des certifications professionnelles Saio  ............. Service académique de l’information et de l’orientation Sies ............... Systèmes d’information et études statistiques SPRO  ........... Service public régional de l’orientation TICPE .......... Taxe intérieure sur la consommation des produits énergétiques TPE .............. Très petites entreprises UIMM .......... Union des industries et métiers de la métallurgie
 
@@ -2436,7 +2372,6 @@ Dima  ............ Dispositif d'initiation aux métiers en alternance Direccte  
 <!-- /sommaire -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ### Annexe n° 1 : les caractéristiques des contrats d’alternance
 
@@ -2470,7 +2405,6 @@ ANNEXES
 Lecture : les 18 % d’apprentis avec un niveau bac+2 à l’entrée préparent soit un diplôme de niveau bac+2 (ce groupe représente 4 % des apprentis) soit un niveau bac+3 ou 4 (11 % des apprentis). En vert, proportion qui augmente, en jaune proportion qui diminue entre 2016 et 2019. Source : Dreets Grand Est.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ### Annexe n° 3 : indicateurs des évolutions de l’alternance de 2016 à 2020
 
@@ -2493,7 +2427,6 @@ Sources : Depp-MENJS-MESRI, enquête SIFA Référence : Note d’Information, n�
 Sources : Depp-MENJS-MESRI, enquête SIFA ; Insee, traitement Depp  pour les effectifs de population Référence : Note d’Information, n° 21.30
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 <!-- tableau id=p140-t222 pages=140 -->
 - **Titre** : Tableau n° 16 :  répartition des entrées en contrat de professionnalisation selon le mode de reconnaissance de la qualification entre 2016 et 2020
@@ -2539,7 +2472,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 <!-- tableau id=p142-t210 pages=142 -->
 - **Titre** : Tableau n° 18 :  répartition des entrées en contrat de professionnalisation par secteur d’activité entre 2016 et 2020
@@ -2622,7 +2554,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Source : Dares
 
@@ -2674,7 +2605,6 @@ ANNEXES
 [^115]: 115 Sur la base du Smic en octobre 2021. 116 En tenant compte de la mise en œuvre de l’aide unique aux employeurs d’apprentis. 117 En tenant compte de la mise en œuvre de l’aide unique aux employeurs d’apprentis.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 <!-- tableau id=p146-t194 pages=146 -->
 | Niveau | Âge | Contrat de professionnalisation › Taille de l'entreprise › 1-10 salariés › Avant | Contrat de professionnalisation › Taille de l'entreprise › 1-10 salariés › Après | Contrat de professionnalisation › Taille de l'entreprise › 1-10 salariés › Évolution | Contrat de professionnalisation › Taille de l'entreprise › 20-249 salariés › Avant | Contrat de professionnalisation › Taille de l'entreprise › 20-249 salariés › Après | Contrat de professionnalisation › Taille de l'entreprise › 20-249 salariés › Évolution |
@@ -2724,7 +2654,6 @@ En Pays de la Loire, la région avait fait le choix de transmettre au préfet de
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ### Annexe n° 7 : la réforme de la taxe d’apprentissage
 
@@ -2769,7 +2698,6 @@ Jusqu’à fin 2021, les opérateurs de compétences étaient chargés de la col
 [^119]: 119 Le taux applicable dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle est de 0,44 %.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 La déclaration devient mensuelle pour la part principale de la taxe
 
@@ -2812,7 +2740,6 @@ Ces éléments financiers, issus des comptes des CFA, ne retracent pas l’ensem
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Le tableau suivant présente la répartition des enveloppes affectées à l’investissement par région120. Certains territoires ont bénéficié de moyens complémentaires, le ministère du travail ayant estimé que la méthode de détermination des enveloppes au moment du transfert de compétences avait conduit à des montants « inférieurs aux besoins réels en la matière ». Des crédits supplémentaires ont été ainsi inscrits au contrat de plan État-région de Corse, ainsi qu’aux mandats de révision des contrats de convergence et de transformation (CCT) guyanais, martiniquais et mahorais, afin de porter les crédits annuels disponibles pour chacun de ces territoires à 500 000 €121.
 
@@ -2864,7 +2791,6 @@ ANNEXES
 À la demande des régions, le décret n° 2021-1850 du 28 décembre 2021 prévoit de manière encadrée que la région peut affecter une fraction des ressources qui lui sont allouées au titre du fonctionnement des CFA aux dépenses d’investissement des CFA.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ### Annexe n° 9 : analyse du référentiel des niveaux de prise en charge
 
@@ -2917,7 +2843,6 @@ Le niveau de prise en charge du diplôme national supérieur professionnel d’a
 [^122]: 122 Pour chaque CPNE, le niveau de prise en charge (NPEC) a la même pondération.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 La majorité des certifications présentées dans le tableau correspond à une situation où très peu de branches se sont positionnées, ce qui a conduit à accepter directement les valeurs proposées par les branches.
 
@@ -2978,7 +2903,6 @@ De façon plus générale, l’examen des 4 466 diplômes révèle que :
 Les niveaux de prises en charge pour une même certification restent encore très hétérogènes selon les branches, en particulier lorsque peu de branches se sont positionnées sur une certification. Le calcul d’une valeur moyenne et la détermination d’une fourchette définie par les positionnements le plus faible et le plus élevé ne conduit pas suffisamment à la convergence des niveaux de prise en charge.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ###### Des différences injustifiées pour un même diplôme
 
@@ -3034,7 +2958,6 @@ CPNEFP commerces de détail de papeterie, fournitures de bureau, de bureautique 
 - 5 995 € : valeur de carence du niveau de prise en charge (toutes les autres branches) ;
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 - 6 000 € : CPNE de la métallurgie, CPNE du commerce de détail et de gros à prédominance alimentaire ;
 
@@ -3077,7 +3000,6 @@ Pour les entrants en apprentissage, d’après leurs déclarations, 40 % ont pri
 [^123]: 123 Service d’information et d’études statistiques (Sies) du ministère chargé de l’enseignement supérieur. 124 Cf. Émilie Cupillard, Sébastien Durrier et Alexandra Louvet, « Les conditions d’accès à l’apprentissage dans le secondaire en 2018 à la sortie de la classe de troisième. Premiers résultats de l’enquête Oripa », Céreq Échanges, février 2021.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 La recherche d’entreprise a paru difficile à une majorité des jeunes, la difficulté principale étant pour la moitié d’entre eux une trop faible offre de contrats en apprentissage : ils déclarent qu’il y avait peu ou pas d’entreprises près de chez eux dans leurs domaines d’intérêt. Viennent ensuite des difficultés liées à leur profil (sentiment d’être trop jeunes, d’avoir un niveau scolaire insuffisant ou un niveau de diplôme trop faible) et des difficultés d’approche des employeurs (savoir comment se comporter et par quels moyens les contacter). Les difficultés avec la langue française et les ressentis de discrimination sont plus rares mais non négligeables.
 
@@ -3142,7 +3064,6 @@ Si l’enveloppe a pu servir en 2020 à financer des restes à charge au titre d
 [^125]: 125 Décret n° 2020-1476 du 30 novembre 2020 relatif aux versements de France compétences aux régions pour le financement des centres de formation d'apprentis.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 En Nouvelle-Aquitaine, seuls les CFA labellisés par la région peuvent y prétendre ; les critères d’attribution sont très convergents avec l’esprit de la loi : offre de formation de proximité, formations stratégiques pour l’économie régionale, nouvelles formations pour accompagner la transformation de l’économie régionale. 86 % des dossiers déposés concernent des formations de niveau bac ou infrabac, majoritairement situées dans des établissements en situation de vulnérabilité financière.
 
@@ -3165,7 +3086,6 @@ Passés les premiers temps du confinement, les CFA semblent avoir été résilie
 À l’issue du confinement, les CFA se sont fortement mobilisés pour assurer la réussite des apprentis aux examens, notamment pour rattraper le temps de pratique, y compris dans les secteurs durablement fermés sur décision administrative, comme l’hébergement et la restauration. L’assouplissement par les ministères certificateurs des durées minimales de formation (en CFA et en entreprise) prévues dans les référentiels pour tenir compte du confinement a été salué comme efficace.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 L’année 2020-2021 : les confinements suivants ont été plus faiblement ressentis par les CFA, à l’exception de l’annonce tardive des règles à appliquer, dès lors qu’ils pouvaient « accueillir les stagiaires pour les besoins de la formation professionnelle, lorsqu'elle ne peut être effectuée à distance », le ministère donnant une interprétation très large à la disposition. Ainsi, les élèves ont pu, sous réserve du respect des jauges et par priorité (des plus jeunes ou moins qualifiés aux plus âgés), continuer à se rendre en atelier, tandis que les fermetures administratives étaient plus limitées. Ainsi, le délai de six mois pour signer un contrat d’apprentissage comme la garantie de formation de la région ont été finalement peu mobilisés à l’échelle du nombre d’entrées (moins de 10 % des apprenants).
 
@@ -3214,7 +3134,6 @@ Il me semble néanmoins important d’apporter quelques précisions s’agissant
 La Cour souligne  que « France compétences a mis en œuvre un processus qui a permis de définir les niveaux de prise en charge en temps et en heure », mais elle regrette que « l’ensemble du processus repose sur des bases très fragiles ». Ainsi, elle estime que « L’analyse réalisée par France compétences n’a pas permis de fiabiliser les propositions des branches pour deux raisons principales : un manque de connaissance du coût réel des formations, en l’absence d’une analyse préalable approfondie du coût de revient des formations, et un manque de temps qui a conduit à retenir une analyse statistique très simple pour déterminer les valeurs de carence et les fourchettes. On peut regretter que France compétences n’ait pas utilisé de comparaisons de coût de revient moyen par type de diplôme et par secteur, ce qui aurait permis d’identifier les valeurs atypiques et de réduire les écarts de niveau de prise en charge, en particulier lorsque peu de branches s’étaient positionnées sur un diplôme. »
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Il est exact que, afin de mettre pleinement en œuvre dans les meilleurs délais, avec les résultats positifs constatés par la Cour en termes de développement massif de l’apprentissage, France compétences a mené la procédure de détermination des niveaux de prise en charge des contrats d’apprentissage dans un temps record.
 
@@ -3253,7 +3172,6 @@ Les branches professionnelles devront s’appuyer sur l’observation et expliqu
 - « Sur le fond, l’article D. 6332-78 du code du travail précise les charges de gestion administrative et les charges de production que les NPEC doivent intégrer. À ce titre, les éléments communiqués par France compétences, en particulier les éléments d’observation des charges, devront être pris en compte par les commissions paritaires dans la détermination de leurs NPEC. Nous attirons votre attention sur la nécessité de déterminer vos NPEC sur une base objective, notamment pour prévenir tout risque de positionnement artificiellement haut ou bas ayant pour effet de défavoriser ou favoriser des certifications.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 - (...) Une note précisant les règles ou méthodes de calcul utilisées en application de l’article D. 6332-78 par la commission paritaire pour fixer les NPEC devra être annexée à la délibération.
 
@@ -3282,7 +3200,6 @@ En attendant que les mesures qui seront prises produisent leurs effets, France c
 Il sera nécessaire de définir une stratégie nationale en matière de développement de l’alternance ainsi qu’une trajectoire pluriannuelle de retour à l’équilibre de France compétences, dont la mise en œuvre devra
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 <!-- tableau id=p176-t154 pages=176 -->
 |  |
@@ -3320,7 +3237,6 @@ S’il apparait souhaitable de réduire les écarts éventuels entre prise en ch
 -Que cette régulation soit menée sur la base d’éléments robustes en termes d’observation des coûts, ce qui n’est pas encore le cas pour l‘études des remontées des comptabilités analytiques des CFA réalisées par France Compétences ; ainsi des écarts ont pu être identifiés entre les coûts de certains CFA et leur prise en compte dans les remontées. De même de nombreuses certifications n’étaient associées à aucune remontée ou à des valeurs absurdes. La robustesse des données semble dépendre encore fortement de la volumétrie de contrats concernés par une même certification et des modalités de réponse adoptées par chaque CFA, ce qui ne permet pas pour l’instant d’en faire un support irréfutable. - Que cette régulation ne cible pas spécifiquement les formations de niveau supérieur à bac + 2 ou bac +3, mais l’ensemble des certifications ouvertes à l’apprentissage. En effet, la majorité des contrats d’apprentissage engagés en 2021 sur le périmètre d’Atlas sont portés par des entreprises de moins de 50 salariés qui ne disposent pas de ressources importantes pour compléter le coût de la formation, en plus de la rémunération dans la perspective d’une disparition des aides au recrutement (dans la mesure où elles ne sont de toute façon pas éligibles à l’aide unique initiale qui ne prend pas en compte les contrats sur des niveaux supérieurs au Bac). Le développement de l’apprentissage étant portée à ce jour par des entreprises de moins de 50 salariés, voire moins de 11 salariés, il semble préférable, en cas d’arbitrage financier sur les aides au recrutement, de privilégier le critère de la taille (ex : + 250 salariés) que celui du niveau de formation, pour limiter le périmètre des aides.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 Enfin le rapport développe une analyse qui semble assez systématiquement plus favorable à l’approche précédemment développée par les Régions quand elles disposaient de la compétences Apprentissage, et critique sur le traitement par les Opco sur la base de cette nouvelle compétence (frais annexes, appui aux CFA…).
 
@@ -3349,7 +3265,6 @@ Contrairement à ce que semble donner à penser les synthèses régionales, les 
 Nous avons pris connaissance du rapport public « La formation en alternance : une voie en plein essor, un financement à définir » que vous avez bien voulu nous adresser et nous vous en remercions vivement.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 Par courrier en date du 9 février 2022, nous vous avions fait part de nos remarques sur le Relevé d’observations provisoires sur les formations en alternance à destination des jeunes. Or, dans le Rapport que vous nous avez communiqué, nous ne retrouvons pas mention des points que nous avions soulevés dans notre courrier précité et que nous nous permettons de vous rappeler ci-après :
 
@@ -3374,7 +3289,6 @@ Pour autant, nous sommes parfaitement en phase sur la nécessité impérieuse de
 Effectivement, le succès de ce volet de la loi de 2018 a surpris à plusieurs titres. Et de fait, plus de contrats en alternance signifie plus de coûts, ou d’investissements dans la jeunesse de notre pays.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 Nous avons lu avec attention tous les constats et les pistes que vous dégagez.
 
@@ -3403,7 +3317,6 @@ Dans le cadre de l’enquête sur la formation des jeunes en alternance, la Cour
 Nous souscrivons globalement au constat dressé par la Cour et à l’ensemble des projets de recommandations faits.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 L’Opco EP souhaite saluer, à travers sa contribution, la qualité des échanges avec la Cour des comptes tout au long de ses travaux. En effet, au cours des échanges contradictoires avec la Cour des comptes, l’Opco EP a pu valablement faire valoir ses observations dont la Cour a tenu compte en partie.
 
@@ -3436,7 +3349,6 @@ Plus précisément, la méthode élaborée par OCAPIAT a consisté à détermine
 S’agissant du pilotage de l’apprentissage et de la gestion des CFA, il convient de noter qu’OCAPIAT a la volonté de construire des partenariats avec les régions afin de fixer des priorités sur les besoins des branches professionnelles et d’optimiser les enveloppes régionales de l’apprentissage. Nous avons ainsi signé des conventions d’objectifs et de moyens avec les conseils régionaux du Centre Val de Loire, Pays de Loire, Normandie, Hauts de France, Bourgogne Franche-Comté, Auvergne-Rhône-Alpes et Occitanie (les autres régions sont en cours de négociation). Ces conventions visent à définir des projets communs en matière d’orientation et d’informations sur les métiers, à développer l’innovation dans les parcours de formation en alternance, à partager des données relatives aux branches professionnelles relevant du périmètre d’OCAPIAT, à étudier les complémentarités de financement des CFA et à accompagner les entreprises en proximité. En matière de gestion des CFA, les flux administratifs liés à la gestion de l’apprentissage sont à présent dématérialisés à plus de 99 % dans une logique d’interopérabilité avec les autres OCPO, conformément à la décision prise par le Conseil d’administration d’OCAPIAT.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 <!-- tableau id=p186-t154 pages=186 -->
 |  |
@@ -3486,7 +3398,6 @@ Dans l'introduction du cahier régional, le rapport indique qu'« Entre 2016 et 
 La région tient à citer à nouveau la remarque qu'elle avait formulée au moment des observations provisoires. En Pays de la Loire, il faut souligner que la progression du nombre d'apprentis aurait été très amoindrie si les effectifs infra-bac, largement majoritaires, n'avaient pas évolué durant la période du pilotage régional. La préoccupation d'un développement équilibré de l'apprentissage, tous niveaux confondus, était un axe fort de la politique d'ouvertures de formation de la région. Entre 2016 et 2019, années d'application du plan de relance régional, les effectifs en CAP, Baccalauréat professionnel et brevet professionnel ont connu une hausse de 16 %.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 le rapport conclut ceci au sujet du contrat d'objectifs instauré par la Région pour le pilotage et l'évaluation des CFA : « Dans un cadre financier contraint, il n'est cependant pas aisé de déterminer le degré de prise en compte des résultats des centres dans l'allocation des moyens, au regard, par exemple, des critères dominants que sont les effectifs et les ouvertures ou fermetures de formations. »
 

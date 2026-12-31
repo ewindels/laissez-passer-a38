@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -125,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Financement des aides aux collectivités pour l'électrification rurale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -140,7 +138,6 @@ a) les aides liées au financement d’une partie du coût des travaux de déve
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Financement des aides aux collectivités pour l'électrification rurale Bilan de la programmation pluriannuelle Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -169,7 +166,6 @@ Ce décret, opposable à partir du 1er janvier 2021 (à l’exception des dispos
 La plate-forme de dématérialisation des demandes de subvention et de paiement mise en production en 2021 a connu en 2022 de nombreux perfectionnements : meilleure compatibilité avec Chorus, fiabilisation des process, suivi de certaines demandes de financement…
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -201,7 +197,6 @@ L’indicateur passe en 2022 en-deça du montant 2020, avec une voit sa valeur e
 Les modifications réglementaires prises dans le cadre du décret n° 2020-1561 du 10 décembre 2020 relatif aux aides pour l’électrification rurale expliquent en partie l’amélioration des indicateurs de consommation de crédits, notamment en réduisant le délai imparti pour le dépôt des demandes de crédits relatifs aux dotations départementalisées.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Financement des aides aux collectivités pour l'électrification rurale Équilibre du compte et recettes Mission 11 -->
 
 ## Équilibre du compte et recettes
 
@@ -228,7 +223,6 @@ Après traitement des retraits d’engagement, la consommation effective en AE e
 Les sous-programmes faisant l’objet d’une dotation départementalisée et représentant 94 % des crédits sur la base de la LFI (renforcement, extension, enfouissement et sécurisation fils nus) ont été engagées à 98.5 %. Les autres sous-programmes ont été engagés à plus de 80 %. 4,5 M€ n’ont pas été affectés sur les intempéries et 4.4 M€ sur installations de proximité en ZNI en raison de la suspension pendant six mois de l’année de la délivrance des autorisations d’électrification suite à la mise à jour du SCoT de la Réunion.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission Équilibre du compte et recettes PLR 2022 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -249,7 +243,6 @@ Le travail de coordination entre les services de la DGEC et ceux de la DGFIP a p
 L’écart entre les recettes perçues en 2022 et le montant des dépenses prévues en LFI, soit 17.9  M€ a pour objet de combler le déficit de recettes lié à l’ouverture d’AE techniques lors de la création du CAS Facé en 2012 sans CP associés transférés au CAS. L’écart positif entre les recettes et les dépenses devrait contribuer à résorber à terme le déficit cumulé du CAS, en assurant la couverture de l’ensemble des engagements réalisés sur le CAS. A noter qu’à cette somme se rajoute le montant des REJB annulés en 2022 pour un montant de 2,3 M€ venant également réduire le « déficit » du Cas Facé.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Financement des aides aux collectivités pour l'électrification rurale Récapitulation des crédits et des emplois Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -283,7 +276,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Financement des aides aux collectivités pour l'électrification rurale Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -325,7 +317,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Financement des aides aux collectivités pour l'électrification rurale Récapitulation des crédits et des emplois Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -358,7 +349,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 793 : Électrification rurale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -381,7 +371,6 @@ La réforme de la réglementation de l’électrification rurale mise en place e
 Plus largement les crédits 2022 du programme 793 ont été majoritairement engagés à l’exception de 4,5 M€ sur le sous-programme intempéries.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Électrification rurale Programme n° 793 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -392,7 +381,6 @@ Plus largement les crédits 2022 du programme 793 ont été majoritairement enga
 ##### INDICATEUR 1.2 : Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -439,7 +427,6 @@ Les données portant sur le stock de fils nus et le nombre de fils nus déposés
 Le soutien aux autorités organisatrices assurant la maîtrise d’ouvrage sur les réseaux publics de distribution d’électricité consiste à cofinancer des travaux susceptibles d’améliorer la qualité de la distribution d’électricité en zone rurale, en vue d’accroître et d’étendre l’amélioration de l’alimentation électrique, en promouvant notamment l’enfouissement et en résorbant les fils nus.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Électrification rurale Programme n° 793 21 -->
 
 L’objectif est mesuré par deux indicateurs, l’un ciblé sur l’évolution des départs mal alimentés (DMA) résorbés grâce aux subventions du CAS Facé, l’autre ciblé sur la part de fils nus déposés grâce aux aides du CAS. La part d’amélioration du réseau issue des travaux réalisés par les AODE sans l’aide du CAS est également renseignée à des fins de comparaison.
 
@@ -452,7 +439,6 @@ On peut penser que l’action sur les fils nus a été jugée plus prioritaire q
 Pour les deux indicateurs on souligne la contribution essentielle des aides du Facé pour améliorer la qualité de la distribution d’électricité en milieu rural.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -519,7 +505,6 @@ Pour les deux indicateurs on souligne la contribution essentielle des aides du F
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Électrification rurale Programme n° 793 23 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -551,7 +536,6 @@ Pour les deux indicateurs on souligne la contribution essentielle des aides du F
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p024-t178 pages=24 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -598,7 +582,6 @@ Pour les deux indicateurs on souligne la contribution essentielle des aides du F
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Électrification rurale Programme n° 793 25 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -620,7 +603,6 @@ Pour les deux indicateurs on souligne la contribution essentielle des aides du F
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -667,7 +649,6 @@ S’agissant des AE, l’exécution 2022 représente 97,3 % des crédits ouvert
 S’agissant des CP, les montants consommés en 2022 sont stables par rapport à 2021 mais restent à un niveau modéré au regard du stock de subventions accordées et en attente de versements.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Électrification rurale Programme n° 793 27 -->
 
 <!-- tableau id=p027-t136 pages=27 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -680,7 +661,6 @@ S’agissant des CP, les montants consommés en 2022 sont stables par rapport à
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p028-t164 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -714,7 +694,6 @@ S’agissant des CP, les montants consommés en 2022 sont stables par rapport à
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Électrification rurale Programme n° 793 29 -->
 
 Le montant estimé de 299,1 M€ de CP 2023 qui serviront à couvrir des engagements de 2022 et d’années antérieures, est réparti entre les différentes actions pour les montants suivants :
 
@@ -729,7 +708,6 @@ Le montant estimé de 299,1 M€ de CP 2023 qui serviront à couvrir des engage
 - 7,9 M€ sur l’action « Intempéries ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Électrification rurale Programme n° 793 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -762,7 +740,6 @@ Les exécutions en AE comme en CP s’effectuent avec un taux de chute faible. L
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Électrification rurale Programme n° 793 31 -->
 
 <!-- tableau id=p031-t161 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Extension des réseaux
@@ -806,7 +783,6 @@ Cette action a pour objet d’aider les travaux réalisés pour des raisons esth
 Le niveau des engagements est légèrement moindre par rapport à la LFI en raison de transferts de crédits ayant eu lieu du sous-programme enfouissement vers celui de renforcement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Électrification rurale Programme n° 793 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p032-t172 pages=32 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -843,7 +819,6 @@ Le sous-programme ne fait plus l’objet de programmation nouvelle depuis 2021. 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Électrification rurale Programme n° 793 33 -->
 
 <!-- tableau id=p033-t161 pages=33 -->
 - **Titre** : ACTION 07 – Sécurisation des fils nus de faible section
@@ -886,7 +861,6 @@ Ces frais sont en totalités imputés sur le programme 793, bien que concernant 
 Le développement du nouveau système de gestion informatisé des aides débuté en 2018, a été mis en production en 2021 et connaît depuis le développement de nouvelles fonctionnalités.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Électrification rurale Programme n° 793 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p034-t172 pages=34 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -925,7 +899,6 @@ L’avis du gestionnaire de réseaux concerné est requis et le commencement des
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Électrification rurale Programme n° 793 35 -->
 
 <!-- tableau id=p035-t178 pages=35 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Intempéries
@@ -969,7 +942,6 @@ Le nouveau sous-programme regroupe dorénavant les deux anciennes rubriques de f
 Le montant des engagements prend en compte des transferts de subventions du sous-programme extension vers celui de la sécurisation fils nus.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Électrification rurale Programme n° 793 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t175 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -989,7 +961,6 @@ Le montant des engagements prend en compte des transferts de subventions du sous
 # PROGRAMME 794 : Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1014,7 +985,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engagement proche de 81  %, nettement supérieur à celui rencontré habituellement. Principalement les crédits non engagés sont ceux du sous-programme d’installations de proximité en ZNI pour un montant de 4,4 M€, les opérations concernées portant sur la mesure d’électrification du Cirque de Mafate à la Réunion et n’ayant pu être autorisées en raison de la mise à jour du SCoT de la Réunion.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Présentation des crédits et des dépenses fiscales dans les zones non interconnectées Programme n° 794 39 -->
 
 ## Présentation des crédits
 
@@ -1073,7 +1043,6 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1096,7 +1065,6 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Présentation des crédits et des dépenses fiscales dans les zones non interconnectées Programme n° 794 41 -->
 
 <!-- tableau id=p041-t164 pages=41 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1132,7 +1100,6 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1154,7 +1121,6 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 43 -->
 
 ## Justification au premier euro
 
@@ -1199,7 +1165,6 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p044-t164 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1233,7 +1198,6 @@ Au cours de l’exercice 2022, le programme spécial a connu un niveau d’engag
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 45 -->
 
 Le montant estimé de 7,1 M€ de CP 2023 qui serviront à couvrir des engagements de 2022 et d’années antérieures, est réparti entre les différentes actions pour les montants suivants :
 
@@ -1246,7 +1210,6 @@ Le montant estimé de 7,1 M€ de CP 2023 qui serviront à couvrir des engageme
 - et 1,8 M€ pour l’action transition énergétique.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1283,7 +1246,6 @@ L’engagement s’est réalisé pour un montant moyen au regard de celui des au
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 47 -->
 
 <!-- tableau id=p047-t161 pages=47 -->
 - **Titre** : ACTION 03 – Installations de proximité en zone non interconnectée
@@ -1323,7 +1285,6 @@ Le montant des crédits affectés comprend en sus des reports de l’exercice an
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLR 2022 -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 133 709 €.
 
@@ -1358,7 +1319,6 @@ Le montant engagé constitue un niveau moyen.
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 49 -->
 
 <!-- tableau id=p049-t161 pages=49 -->
 - **Titre** : ACTION 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)
@@ -1394,7 +1354,6 @@ Le sous-programme a été créé en 2021. Il est abondé par des crédits de rep
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p050-t161 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Appel à projets innovants

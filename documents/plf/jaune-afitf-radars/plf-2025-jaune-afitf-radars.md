@@ -39,14 +39,12 @@ errata: []
 # 2025
 
 <!-- p. 2 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 2 -->
 
 L’article 160 de la LFI 2017 dispose que : « le Gouvernement présente, en annexe générale au projet de loi de finances de l'année, un rapport précisant pour l'exercice budgétaire précédent, l'exercice en cours d'exécution et l'exercice suivant, l'utilisation par l'Agence de financement des infrastructures de transport de France et par les collectivités territoriales du produit des recettes qui leur est versé par le compte d'affectation spéciale « Contrôle de la circulation et du stationnement routiers ». Cette annexe générale est déposée sur le bureau des assemblées parlementaires et distribuée au moins cinq jours francs avant l'examen par l'Assemblée nationale, en première lecture, de l'article d'équilibre du projet de loi de finances de l'année. »
 
 Cet article est la traduction législative de la mesure D24 adoptée lors du comité interministériel de sécurité routière (CISR) présidé par le Premier ministre le 2 octobre 2015.
 
 <!-- p. 3 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 3 -->
 
 # SOMMAIRE
 
@@ -78,7 +76,6 @@ Cet article est la traduction législative de la mesure D24 adoptée lors du com
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 4 -->
 
 ## ANNEXE 6 : PROJETS RETENUS EN 2023 AU TITRE DU FONDS DE MONDERNISATION ET
 
@@ -88,7 +85,6 @@ Cet article est la traduction législative de la mesure D24 adoptée lors du com
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 5 -->
 
 # INTRODUCTION : les recettes du contrôle automatisé et des autres amendes de la police de circulation et leur répartition
 
@@ -115,7 +111,6 @@ En 2008, les règles de répartition ont été modifiées. Si le déploiement du
 5 100 M€ en 2008, puis 160 M€ en 2011, 170 M€ en 2013, 75 M€ en 2018, 21 M€ en 2019, 39 M€ en 2020, 36 M€ en 2021.
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 6 -->
 
 La loi de finances pour 20116 a modifié la structure du CAS en intégrant la répartition du produit des amendes forfaitaires majorées et la répartition des autres amendes de la police de circulation. Le produit de l’ensemble de ces amendes se répartit entre l’État et les collectivités territoriales selon une règle invariable depuis 2011 : 53 % pour les collectivités territoriales afin qu’elles réalisent des opérations destinées à améliorer les transports en commun et la circulation, 47 % pour l’État au titre de son désendettement, ce montant étant minoré des sommes nécessaires au déploiement du procès-verbal électronique.
 
@@ -134,7 +129,6 @@ Les crédits du CAS « contrôle de la circulation et du stationnement routier �
 6 Loi n°2010-1657 du 29 décembre 2010.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 7 -->
 
 -du ministère de la justice qui traite le contentieux routier ;
 
@@ -163,7 +157,6 @@ des recettes sont affectées à la mission de lutte contre l’insécurité rout
 - à la délégation à la sécurité routière (DSR) qui utilise ces crédits pour déployer, maintenir les systèmes automatiques de contrôle et de sanction, financer le système de gestion des points du permis de conduire, y compris l’expédition des lettres relatives à l’information des contrevenants sur les points dont ils disposent, et financer des dispositifs de prévention de sécurité routière (études et communication). Il est rendu compte de l’utilisation de ces crédits dans le rapport annuel de performances annexé au projet de loi de règlement chaque année ;
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 8 -->
 
 - à l'Agence de financement des infrastructures de transport de France (AFIT France) dont l’emploi est détaillé en première partie de ce rapport ;
 
@@ -180,12 +173,10 @@ I.2. Les amendes majorées issues du contrôle automatisé (218 M€) se répart
 issues du contrôle automatisé (965 M€) est la suivante :
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 9 -->
 
 79,1% des recettes issues des radars automatiques sont affectées directement à la mission de lutte contre l’insécurité routière ou à ses conséquences, par l’intermédiaire de la DSR, de l’AFITF, des collectivités territoriales ou du FMIS (ex fonds de modernisation des établissements de santé public ou privé (FMESPP)). Pour la quatrième année, 26 M€ provenant des amendes issues du contrôle automatisé sont réservés aux établissements de santé pour la prise en charge des blessés de la route conformément à la mesure n°4 du CISR de 2018. Ces crédits représentent 2,7 % des recettes issues des radars automatiques. Comme le démontre le graphique ci-dessous, l’effort financier de l’Etat en faveur de la sécurité routière (4,6 milliards d’euros par an selon le document de politique transversale « Sécurité routière ») est près de cinq fois supérieur aux recettes des radars automatiques (965 M€ en 2023).
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 10 -->
 
 II. L’affectation des autres amendes de la police de circulation (1 111 M€) Les autres amendes de la police de circulation sont affectées de la façon suivante :
 
@@ -194,7 +185,6 @@ II. L’affectation des autres amendes de la police de circulation (1 111 M€) 
 territoriales pour 53 % des recettes (551 M€) et l’Etat pour 47 % des recettes afin de contribuer à son désendettement (489 M€). Ainsi, l’affectation des autres amendes de la police de circulation a été la suivante pour l’année 2023 :
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 11 -->
 
 # III. L’affectation de l’ensemble des recettes
 
@@ -216,7 +206,6 @@ territoriales pour 53 % des recettes (551 M€) et l’Etat pour 47 % des recett
 ## En M€
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 12 -->
 
 Les crédits affectés à l’AFITF et aux collectivités territoriales s’élèvent à 949 M€ en 2023 et représentent 45,7 % des recettes totales (amendes liées au contrôle automatisé et autres amendes de la police de circulation).
 
@@ -225,7 +214,6 @@ Les crédits affectés à l’AFITF et aux collectivités territoriales s’él�
 L'Agence de financement des infrastructures de transport de France (AFIT France) a été créée par le décret n° 2004-1317 du 26 novembre 2004 dans le but d'apporter la part de l’État au financement des projets d'infrastructures nationales décidés par le comité interministériel d'aménagement et de développement du territoire (CIADT) du 18 décembre 2003 qui avait planifié les infrastructures de transport majeures à réaliser en France d'ici 2025. Le périmètre des compétences de l'Agence a connu depuis plusieurs évolutions et élargissements. Le décret n° 2006-894 du 18 juillet 2006 a étendu le domaine d'intervention de l'AFIT France au financement des projets faisant l'objet d'une contractualisation entre l’État et les régions dans le cadre des contrats de plan, puis des contrats de projets et des procédures contractuelles assimilées, ainsi qu'à un certain nombre de projets d'investissements sur les réseaux routier, ferroviaire et fluvial, les ports maritimes, les équipements de transport combiné, d'aménagement et la protection du littoral. De nouveaux objectifs et une première trajectoire financière ont été indiqués par la loi d’orientation des mobilités (LOM) promulguée le 24 décembre 2019. Ces objectifs sont le renforcement des offres de déplacements du quotidien, l’accélération de la transition énergétique et la lutte contre la pollution, la contribution à l’objectif de cohésion des territoires et l’amélioration de l’efficacité des transports de marchandises. Dans le cadre de la LOM, l’AFIT France s’est vue dotée d’un premier contrat d’objectifs et de performance (COP) pour la période 2019-2023. En termes de recettes, l’AFIT France bénéficiait au BI 2023 :
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 13 -->
 
 -du produit de la redevance domaniale versée par les sociétés concessionnaires d'autoroutes (SCA) prévue à l'article R122-27 du code de la voirie routière (370 M€ en 2023); - du produit de la taxe due par les SCA, dite taxe d'aménagement du territoire (TAT), en application de l'article 302 bis ZB du code général des impôts (561 M€ en 2023) ; - de fraction d’accise sur les produits énergétiques (ex taxe intérieure sur la consommation des produits énergétiques – TICPE) (1 908 M€ en 2023) ; - d’une partie du produit des amendes forfaitaires perçues par la voie de contrôles
 
@@ -244,7 +232,6 @@ Chaque année, un décalage entre les recettes affectées à l’AFITF en année
 Les recettes totales de l’agence se sont élevées en 2023 à 3 689 M€ contre 3 239 M€ en 2022, 3 152 M€ en 2021 et 2 824 M€ en 2020. L’agence contribue de façon significative à la lutte contre l’insécurité routière par les investissements qu’elle finance, bien au-delà des recettes issues du contrôle automatisé. Les
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 14 -->
 
 <!-- tableau id=p014-t135 pages=14 -->
 - **Titre** : dépenses de l’agence réalisées en 2023 afin d’améliorer le réseau routier existant et sa sécurité se synthétisent de la façon suivante :
@@ -261,14 +248,12 @@ Les recettes totales de l’agence se sont élevées en 2023 à 3 689 M€ contr
 # L’AFIT France a ainsi investi en 2023 plus d’un milliard d’euros de crédits de paiement dans le réseau routier existant afin de le régénérer, de le sécuriser et de l’améliorer. A) Les principales opérations financées en 2023 dans le cadre du programme d'actions de régénération du réseau routier national sont les suivantes :
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 15 -->
 
 # B) Les principales opérations financées en 2023 dans le cadre du volet mobilité 2023-2027 des contrats de plan Etat Région (CPER) 2021-2027 :
 
 Les ressources ont également permis de réaliser des études dont les principales sont les suivantes :
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 16 -->
 
 # C) Les principales opérations financées en 2023 dans le cadre du programme de mise en sécurité des tunnels du réseau routier national sont les suivantes :
 
@@ -281,7 +266,6 @@ de Fresnes, Antony et Fontenay ; - les travaux de mise en sécurité du tunnel d
 # E) Les principales actions financées en 2023 dans le cadre du programme d'actions d'amélioration de la gestion du trafic et de l'information des usagers sur le réseau routier national non concédé sont les suivantes :
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 17 -->
 
 Des opérations ont également été financées en 2023 dans le domaine des voies réservées et du contrôle sanction automatisé via les crédits du plan de Relance. F) Autres actions financées dans le cadre de conventions spécifiques
 
@@ -292,7 +276,6 @@ Les principales opérations, financées au titre de l’exercice 2023 dans le ca
 Route Centre-Europe Atlantique : En 2023, l’intégralité des 55 M€ d’AE programmées d’AFITF France a été affectée. Les affectations d’AE ont exclusivement concerné la phase 2 pour l’aménagement de la RN79 entre La Fourche et le Col des Vaux. Alternative à l’A45 : En 2023, l’intégralité des 17 M€ d’AE programmées d’AFIT France a été consommées. Les AE ont concerné les opérations suivantes :
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 18 -->
 
 En 2023, l’AFIT France a ainsi consacré 339,6 M€ en AE et 351,7 M€ en CP au financement des contrats de plan État-Région (programmes de développement et de modernisation d'itinéraires, et décroisement), 93,1 M€ en AE et 150,9 M€ en CP au financement des opérations particulières et 691 M€ en AE et 637 M€ en CP au financement des interventions sur le réseau existant. L’AFIT France, avec l’appui des recettes issues du contrôle automatisé, contribue donc pleinement à la lutte contre l’insécurité routière en modernisant le réseau routier et en sécurisant des itinéraires sur l’ensemble du territoire national. Au total, ce sont 1 229,3 M€ qui ont été consacrés par l’AFIT France à l’amélioration, et donc la sécurisation, du réseau routier. Ce sont 32,7 % de la dépense totale de l’agence (3 586 M€ en 2023) et près de sept fois plus des recettes issues du contrôle automatisé qui lui sont affectées. La loi ne prévoit pas que l’AFIT France consacre spécifiquement les recettes issues des amendes forfaitaires du contrôle automatisé à l’amélioration de la sécurité des infrastructures routières, les recettes vont alimenter son budget général. Cependant, de facto, l’agence dépense bien au-delà des crédits qui lui sont ainsi affectés à l’amélioration et à la sécurisation du réseau routier. En 2023, alors que l’apport des recettes issues des amendes des radars automatiques a été de 211 M€, l’agence a dépensé près de six fois fois plus, soit 1 229 M€, à l’amélioration et à la sécurisation du réseau. Par ailleurs, les investissements de l’AFIT France, en dehors du domaine routier, dans le domaine du développement du transport ferroviaire, fluvial ou multimodal contribuent à diminuer la densité du trafic sur les routes et par conséquent diminue le risque d’accidents potentiels tout en contribuant aux objectifs nationaux de protection environnementale.
 
@@ -301,7 +284,6 @@ En 2023, l’AFIT France a ainsi consacré 339,6 M€ en AE et 351,7 M€ en CP 
 Les principales opérations financées, au titre de l’exercice 2023, dans le cadre de la sécurité des transports ferroviaires et guidés (passages à niveau et tunnels) ont notamment permis de poursuivre les études et la suppression des passages à niveau (PN) les plus dangereux par la construction d'ouvrages d'art et d’améliorer la sécurité par l’étude et la mise en place d’équipements supplémentaires permettant une meilleure perception de leur approche. Pour les PN du réseau routier national, 2,1 M€ ont été engagés dont 1,4 M€ pour supprimer le PN 30 de Lagny le Sec (60). Pour les PN hors réseau routier national,1,4 M€ en AE a été engagé en 2023 pour la suppression par ouvrage d’art du PN 189 bis de Toulouse (volet foncier)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 19 -->
 
 Le dialogue de gestion mené avec les DREAL a aussi permis le financement de projets d’aménagement de passages à niveau (mesure n° 8 du plan d’actions pour améliorer la sécurisation des passages à niveau) pour un montant total de 7,3 M€. Parmi les opérations financées figurent par exemple l’amélioration de la sécurité des cheminements piétons ou modes doux à l’endroit des PN, l’amélioration de la voirie à proximité des PN ou des platelages, des automatisations ou encore l’amélioration de la visibilité ou de la perception du PN (signalisation verticale et horizontale, etc.).
 
@@ -318,14 +300,12 @@ Des crédits ont par ailleurs été mis à disposition par l’AFIT France afin 
 Des crédits ont également été mis à disposition par l’AFIT France afin de financer le PITE Guyane. Les opérations concernent notamment la RN2 (Pont sur Comté et rectification des virages), l’aménagement Balata et le nouveau pont du Larivot.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 20 -->
 
 PARTIE II : Les recettes affectées aux collectivités territoriales Conformément à l’article 49 de la loi de finances n°2005-1719 du 30 décembre 2005, les recettes versées aux collectivités territoriales proviennent pour 71 M€ des amendes forfaitaires issues du contrôle automatisé et, après prélèvement de 45 M€ pour le budget général et de 26,2 M€ pour le déploiement du PVe, de 53 % des amendes forfaitaires majorées du contrôle automatisé et des autres amendes de la police de circulation. I. La répartition par collectivité du produit des amendes de la circulation La répartition du produit des amendes de la police de circulation est régie par les dispositions des articles L. 2334-24, L. 2334-25, L. 2334-25-1, R. 2334-10 à R. 2334-12, R. 4414-1 et R. 4414-2 du code général des collectivités territoriales7, ainsi que par l’article 2 du décret du 26 avril 2013 relatif aux dotations de l'Etat aux collectivités territoriales et à la péréquation des ressources fiscales. Les sommes mises en répartition au titre des amendes de police et versées annuellement aux collectivités territoriales correspondent, pour ce qui concerne les communes et EPCI, au produit effectivement recouvré au cours de l’exercice précédent. A cet effet, un crédit d'un montant prévisionnel est inscrit en loi de finances initiale de l'année n, calculé à partir d'une estimation du produit des amendes à recouvrer, et un ajustement est effectué en loi de règlement, afin de prendre en compte le produit encaissé au titre de l’année. La répartition est proportionnelle au nombre de contraventions à la police de la circulation constatées l’année précédente sur le territoire de chacune des collectivités bénéficiaires. La dépénalisation et la décentralisation du stationnement payant intervenues au 1er janvier 2018 ont modifié les modalités de répartition conformément aux dispositions de l’article 78 de la LFR pour 2016, codifiées notamment à l’article L. 2334-25-1 du CGCT. Les collectivités qui le souhaitaient ont pu mettre en place un service de contrôle des paiements, et fixer, dans les limites prévues par la réglementation, le montant des redevances ainsi que des « forfaits post-stationnement ». De ce fait, les produits liés aux anciennes amendes de stationnement n’abondent plus le CAS depuis 2018. C’est la raison pour laquelle les effets de la réforme sur les mécanismes de répartition se sont produits pleinement pour la première fois en 2020. En 2023, le produit des amendes de police encaissé en 2022 est réparti au prorata des amendes dressées en n-2, c’est-à-dire en 2021. Le législateur a accompagné la réforme en modifiant les règles de répartition du CAS. Désormais, les communes et groupements de moins de 10 000 habitants perçoivent une fraction du produit des amendes de police à travers une enveloppe départementale. Cependant, à compter de la répartition effectuée en 2019, le montant des enveloppes départementales (hors Île-de-France) est au moins égal à la moyenne des trois derniers exercices connus. Pour la répartition 2023, il s’agit des exercices 2020, 2021 et 2022.
 
 7 Cf. annexe 2
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 21 -->
 
 - les communes de plus de 10 000 habitants perçoivent la totalité du produit correspondant aux amendes de police dressées sur leur territoire (NB: hors stationnement payant), y compris en Ile-de-France (ce n’était pas le cas auparavant).
 
@@ -344,21 +324,18 @@ une minoration des crédits du programme 754 de 5,49 M€ ;
 en réserve et inutilisés en 2022, ainsi que la constitution d’une réserve pour rectification au titre de 2023. Pour l’année 2022, une réserve initiale de 800 000 € a été constituée. Au 31 décembre 2023, les crédits inutilisés de cette réserve s’établissent à 800 012 €. Au titre de la gestion 2024, il est proposé de porter cette réserve à 800 000€. Compte tenu de l’ensemble de ces éléments, le produit des amendes forfaitaires pour 2023 à répartir par le comité des finances locales s’établissait ainsi à 737,89  M€ dont 64 M€ au profit des départements, des collectivités à statut particulier (collectivités uniques d’outre-mer, collectivité de Corse, métropole de Lyon, Ville de Paris), des régions d’outre-mer, et des métropoles   et 673,89 M€ au profit des communes et EPCI. C’est le comité des finances locales (CFL), instance composée de 64 membres élus titulaires et suppléants (assemblées parlementaires et collectivités territoriales) et de 11 représentants de l’État et leurs suppléants, qui procède chaque année à la répartition du produit des amendes de la police de circulation conformément aux textes en vigueur. Deux répartitions sont effectuées :
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 22 -->
 
 -une première répartition de 64 M€ en faveur des départements, des collectivités à statut particulier (collectivités uniques d’outre-mer, collectivité de Corse, métropole de Lyon, Ville de Paris), des régions d’outre-mer, et des métropoles. Cette répartition est effectuée en fonction de la longueur de la voirie appartenant à chaque bénéficiaire au 1er janvier de l’année précédant la répartition, conformément aux dispositions combinées de l’article 40 de la loi n°2007-1822 du 24 décembre 2007 pour 2008 modifiant l’article 49 de la loi n°2005-1719 du 30 décembre 2005 de finances pour 2006, du décret n°2009-115 du 30 janvier 2009, de l’article 26 de la loi n°2014-58 du 27 janvier 2014 de modernisation de l'action publique territoriale et d'affirmation des métropoles (MAPTAM), de l’article 85 de la loi n°2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 et de l’article 2 du décret n°2013-363 du 26 avril 2013 ; - une seconde répartition, pour le solde des produits des amendes de la police de la
 
 circulation affecté aux collectivités territoriales, proportionnelle au nombre de contraventions à la police de la circulation constatées l'année précédente sur le territoire de chacune des collectivités bénéficiaires. Les attributions revenant aux communes et groupements de communes de plus de 10 000 habitants leur sont versées directement. Les sommes correspondant aux communes et groupements de communes de moins de 10 000 habitants sont réparties par les conseils départementaux qui établissent la liste des bénéficiaires et fixent le montant des attributions selon l'urgence et le coût des travaux à réaliser. En Île-de-France, il est retranché de ces sommes une contribution au bénéfice d’Ile-de-France Mobilités (IDFM) et de la région Ile-de-France (RIF). Celle-ci est strictement égale aux montants prélevés sur les attributions des communes franciliennes en 2018 et qui correspondaient à 50 % et 25 % du produit des amendes de police dressées sur leur territoire Conformément à ces dispositions, le comité des finances locales, lors des réunions du 7 novembre 2023 et du 11 juin 2024, a procédé à la répartition suivante pour le produit des amendes de la police de circulation de 2023 revenant aux collectivités territoriales :
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 27 -->
 
 # II. L’utilisation par les collectivités territoriales du produit des amendes de la
 
 circulation L’utilisation par les collectivités territoriales du produit des amendes de la circulation est encadrée, pour les communes et EPCI, par l’article R. 2334-12 du code général des collectivités territoriales qui dispose : « Les sommes allouées en application des articles R. 2334-10 et R. 2334-11 sont utilisées au financement des opérations suivantes : 1° Pour les transports en commun : a) Aménagements et équipements améliorant la sécurité des usagers, l'accueil du public, l'accès aux réseaux, les liaisons entre réseaux et avec les autres modes de transport ; b) Aménagements de voirie, équipements destinés à une meilleure exploitation des réseaux ; c) Equipements assurant l'information des usagers, l'évaluation du trafic et le contrôle des titres de transport. 2° Pour la circulation routière : a) Etude et mise en œuvre de plans de circulation ; b) Création de parcs de stationnement ; c) Installation et développement de signaux lumineux et de la signalisation horizontale ; d) Aménagement de carrefours ; e) Différenciation du trafic ; f) Travaux commandés par les exigences de la sécurité routière ; g) Etudes et mise en œuvre de zones à circulation restreinte prévues à l'article L. 2213-4-1 du code général des collectivités territoriales. » h) Réalisation, aménagement, rénovation et sécurisation d’itinéraires cyclables ou piétons. Pour bénéficier de ces attributions, les EPCI à fiscalité propre doivent exercer la totalité des compétences en matière de voies communales, de mobilités et de parcs de stationnement. Pour les départements et métropoles bénéficiaires, le produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et sanction est destiné, aux termes du décret modifié du 30 janvier 2009 relatif aux investissements susceptibles d'être financés par le produit des amendes de police perçues par la voie de systèmes automatiques de contrôle et de sanction versé aux départements en application de l'article 40 de la loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008 l’article 9 de la loi n°2005-1719 du 30 décembre 2005 pour 2006, au financement des investissements suivants : « a) Aménagements et équipements améliorant la sécurité des usagers et l'accès aux réseaux de transport en commun, y compris la création, l'amélioration ou l'aménagement de points d'arrêt pour les usagers ; b) Aménagements de sécurisation des infrastructures et de leurs équipements, aménagement de carrefours, différenciation du trafic ; c) Equipements assurant l'information des usagers et la gestion du trafic ; d) Réalisation, aménagement, rénovation et sécurisation d'itinéraires cyclables ou piétons.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 28 -->
 
 Les investissements réalisables portent donc sur les aménagements et équipements améliorant la sécurité des usagers et l’accès aux réseaux de transport en commun, mais également les aménagements de sécurisation des infrastructures et de leurs équipements, les aménagements de carrefours, les équipements assurant l’information des usagers et la gestion du trafic ainsi que les aménagements d’itinéraires cyclables ou piétons. L’intégralité de ces opérations participe à l’objectif global de lutte contre l’insécurité routière. En application des dispositions du décret n°94-336 du 10 mai 1994, IDFM perçoit 50 % du produit des amendes de circulation collectées en Ile-de-France. L’ancien Syndicat du transport d’Ile-de-France (STIF) devenu IDFM a ainsi perçu 138,770 M€ en 2023 au titre du produit des amendes de circulation. Ces crédits ont été exécutés à hauteur de 138,776 M€, soit un taux d’exécution de 100 %. Cette dotation exécutée représente 4,9 % des recettes réelles d’investissement d’IDFM en 20238.  Elle a été utilisée en 2023 pour le financement des opérations définies aux articles R 2334-12 et R 4414-2 du code des collectivités territoriales, à savoir des opérations d'aménagement et d'équipement concourant notamment à l'amélioration de la sécurité, l'accueil des voyageurs, l'accès aux réseaux, ainsi que le financement du matériel roulant. Les dépenses effectuées par IDFM en matière d’intermodalité et de matériel roulant bus participent notamment aux aménagements et équipements qui permettent d’améliorer la sécurité des usagers et l’accès aux réseaux de transport en commun. IDFM a notamment réalisé des investissements à hauteur de 3,6 Md€. Près de 82 % de ces dépenses, soit 2,97 Md€, correspond à des dépenses liées aux grands projets de matériels roulants, qualité de service et infrastructures. Ces dépenses consacrées aux transport en commun dépassent bien largement la part accordée par le programme 754. Elles sont présentées en annexe de ce rapport et sont par ailleurs détaillées dans le rapport financier 2022 d’IDFM. La région Île-de-France a également perçu en 2023 une part du produit des amendes de police correspondante à 25 % du produit des amendes de circulation collectées en Ile-de-France, soit   69,39 M€9. Les dépenses réalisées à partir de ces recettes sont inscrites dans le compte administratif (annexe 5). L’affectation par les collectivités territoriales des recettes issues de la répartition des amendes de la police de circulation pour 2023 n’est pas encore connue. En revanche, l’affectation du produit des amendes de police pour l’exercice 2022 a été déjà été réalisée. Les produits destinés aux conseils départementaux, collectivités à statut particulier, régions d’outre-mer, et métropoles, et ceux affectés aux communes de plus de 10 000 habitants et aux groupements éligibles leur sont versés directement. En revanche, comme indiqué supra, les produits destinés aux communes de moins de 10 000 habitants sont attribués par les conseils départementaux qui arrêtent la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l'urgencee et du coût des opérations à réaliser. L’étude des délibérations d’attribution des conseils départementaux permet donc d’avoir une vision fine de l’utilisation que les communes ont faite du produit des amendes de la circulation routière. Ce sont plus de 6 500 opérations qui sont financées par ce biais.
 
@@ -367,7 +344,6 @@ Les investissements réalisables portent donc sur les aménagements et équipeme
 9 Délibération n° CR 2024-029 du 29 mai 2024 relatif au compte financier unique 2023 du Conseil régional d’Ile-de-France.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 29 -->
 
 La répartition par nature de dépense (en dehors des opérations liées aux transports en commun) est retracée dans le graphique ci-dessous10 :
 
@@ -380,12 +356,10 @@ Source : délibérations des départements au titre de la répartition du produi
 11 Surélévateur de chaussée utilisé pour faire respecter les limitations de vitesse aux automobilistes, notamment les zones 30. Compte tenu de ses dimensions et de sa forme trapézoïdale, le coussin berlinois ne gêne pas les bus, ni les motards, ni les cyclistes. Le coussin est dit « berlinois » car il a été testé pour la première fois à Berlin.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 30 -->
 
 S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observatoire des finances et de la gestion publique locales (OFGL), publié au mois de juillet 2024 ne permet pas de savoir combien les communes de 10 000 habitants ou plus ont consacré en 2023 dans l’investissement relatif aux voiries et aux routes. Toutefois, ce rapport précise que les communes de 3 500 habitants ou plus ont consacré en 2023 près de 2 478 M€ dans l’investissement relatif aux voiries et aux routes. A l’instar de l’AFIT France, ces collectivités ont donc investi dans l’amélioration et la sécurisation du réseau routier largement plus que les recettes perçues au titre de la police de la circulation. Il s’agit de multiples opérations de sécurisation quotidienne décidées au niveau local, d’ampleur financière parfois modeste. Les niveaux communaux et départementaux sont les plus à même de déterminer les besoins les plus prégnants en raison de leur connaissance des réseaux acquise en tant que gestionnaire de voirie. Plusieurs exemples d’opérations financées par les collectivités sont produits en annexe 3.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 31 -->
 
 # PARTIE III: Les recettes affectées aux établissements de santé.
 
@@ -400,12 +374,10 @@ Le FMIS finance des dépenses de modernisation et d’investissement des établi
 L'enveloppe de 26 millions d'euros a été reconduite en 2020 et en 2021. Cependant compte tenu de la crise sanitaire, aucun appel à projet n’a été lancé en 2020. En effet, la période de confinement et surtout la mobilisation des établissements de soins et des ARS par l'état d'urgence sanitaire n'ont pas permis de mettre en œuvre de nouvel appel à projet en 2020. Les 26 M€ de l’enveloppe de 2020 ainsi que ceux de 2021 ont été versés sur le fonds détenu par la Caisse des Dépôts et Consignations. A la suite de l’appel à projets de 2021, 130 projets ont été retenus au profit d’établissements hospitaliers.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 32 -->
 
 Le dernier processus de sélection a été lancé le 28 juin 2022 pour deux annuités, soit 52 M€. Il a permis de retenir 283 projets. La liste des projets retenus est communiquée en annexe. Un nouvel appel à projets sera lancé dans les prochaines semaines cumulant les dotations de 2023 et de 2024, soit une enveloppe globale de 52 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 33 -->
 
 # ANNEXES ANNEXE 1 : Article 49 loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 (version modifiée par la loi n°2023-1322 du 29 décembre 2023) :
 
@@ -434,7 +406,6 @@ a) Une fraction du produit des amendes forfaitaires perçues par la voie de syst
 b) Le produit des autres amendes forfaitaires et des amendes forfaitaires majorées de la police de la circulation, autres que celles sanctionnant les infractions aux règles de circulation arrêtées en application de l'article L. 2213-4-1 du code général des collectivités territoriales. Ce produit est minoré d'une fraction de 45 millions d'euros ;
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 34 -->
 
 2° En dépenses :
 
@@ -453,12 +424,10 @@ c) Les versements au profit du budget général, pour une part de 47 % des recet
 II.-Le produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et sanction, autres que ceux prévus à l'article L. 2213-4-2 du code général des collectivités territoriales, est affecté au compte d'affectation spéciale " Contrôle de la circulation et du stationnement routiers " dans la limite de 509,95 millions d'euros. Ce produit est affecté successivement à hauteur de 339,95 millions d'euros à la première section " Contrôle automatisé ", puis à hauteur de 170 millions d'euros à la deuxième section " Circulation et stationnement routiers ".
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 35 -->
 
 Le solde de ce produit est affecté successivement au fonds pour la modernisation et l'investissement en santé mentionné à l'article 40 de la loi de financement de la sécurité sociale pour 2001 (n° 2000-1257 du 23 décembre 2000) à hauteur de 26 millions d'euros, puis à l'Agence de financement des infrastructures de transport de France.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 36 -->
 
 # ANNEXE 2 : Articles du code général des collectivités territoriales relatifs à la répartition et à l’utilisation des amendes de police de la circulation
 
@@ -483,7 +452,6 @@ Ce décret fixe les modalités de répartition de ces recettes ainsi que les tra
 Les pertes nettes de recettes résultant des I à V de l'article 63 de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l'action publique territoriale et d'affirmation des métropoles sont compensées pour l'Etat et pour les collectivités territoriales de moins de 10 000 habitants définies au 2° de l'article R. 2334-10. A compter du 1er janvier 2019, les sommes allouées en application du second alinéa de l'article R. 2334-11 sont, pour chaque département, au moins égales à la moyenne des sommes allouées au titre des trois derniers exercices. Pour les départements d'Ile-de-France, des prélèvements fixés respectivement à 50 % et 25 % des sommes calculées conformément à l'article R. 2334-10 en 2018 sont opérés au bénéfice du Syndicat des transports d'Ile-de-France et de la région d'Ile-de-France. Si, pour un département, la minoration excède le montant perçu au titre du second alinéa de l'article R. 2334-11, la différence est prélevée sur le produit des amendes mentionnées au a du 1° du B du I de l'article 49 de la loi n° 2005-1719 du 30 décembre 2005 précitée.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 37 -->
 
 A compter du 1er janvier 2019, pour les communes et les groupements de la région d'Ile-de-France mentionnés au 1° de l'article R. 2334-10, des prélèvements fixés respectivement à 50 % et 25 % des sommes calculées conformément au même article R. 2334-10 en 2018 sont opérés au bénéfice du Syndicat des transports d'Ile-de-France et de la région d'Ile-de-France. Si, pour une commune ou un groupement, la minoration excède le montant perçu au titre du premier alinéa de l'article R. 2334-11, la différence est prélevée sur les douzièmes prévus à l'article L. 2332-2.
 
@@ -506,7 +474,6 @@ III. - Pour l'application de la présente section, la population à prendre en c
 Sous réserve des dispositions des articles R. 4414-1 et R. 4414-2, les sommes revenant aux établissements publics de coopération intercommunale à fiscalité propre comptant au moins 10 000 habitants ainsi qu'aux communes de 10 000 habitants et plus visés au 1° du I de l'article R. 2334-10 leur sont versées directement. Une commune de 10 000 habitants et plus membre d'un groupement de collectivités territoriales qui ne remplit pas les conditions énoncées au 1° du I de l'article R. 2334-10, et ce groupement peuvent convenir d'un versement à ce groupement de sommes réparties au bénéfice de la commune, suivant une clé de répartition exprimée en pourcentage de ces sommes et qui est définie par délibérations concordantes des deux collectivités. Ces délibérations peuvent être pluriannuelles. Pour être applicables, ces délibérations doivent avoir été adoptées lors de l'année civile précédant celle de la répartition ou au plus tard avant le 15 avril de l'année de la répartition. Si ces délibérations ont été adoptées dans les conditions précitées, le préfet procède à la notification des attributions revenant respectivement à la commune et au groupement conformément à la clé de répartition précitée.
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 38 -->
 
 Les sommes revenant aux groupements de moins de 10 000 habitants ainsi qu'aux communes de moins de 10 000 habitants sont d'abord partagées entre les départements proportionnellement au nombre de contraventions dénombrées l'année précédente sur le territoire de ces communes et groupements, puis réparties dans chaque département entre les communes et groupements qui ont à faire face à des travaux mentionnés à l'article R. 2334-12. La répartition est faite par le conseil départemental qui arrête la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l'urgence et du coût des opérations à réaliser. La liste des bénéficiaires peut également comprendre des groupements ne remplissant pas les conditions énoncées au 2° du I à l'article R. 2334-10 pour la réalisation d'opérations sur le territoire des communes et groupements mentionnés à ce 2°. Si le conseil départemental n'a pas arrêté de liste de bénéficiaires dans les conditions énoncées au présent alinéa ni au cours de l'année civile précédant celle de la répartition au plus tard au 1er septembre de l'année de la répartition, le préfet peut arrêter cette liste pour l'ensemble des crédits restant à attribuer.
 
@@ -519,7 +486,6 @@ Les sommes allouées en application des articles R. 2334-10 et R. 2334-11 sont u
 Dans la région d'Ile-de-France, des prélèvements fixés respectivement à 50 % et 25 % des sommes calculées conformément à l'article R. 2334-10 sont opérés au bénéfice d'Ile-de-France Mobilités et de la région d'Ile-de-France.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 39 -->
 
 ## Article R. 4414-2
 
@@ -528,27 +494,22 @@ Les sommes allouées en application de l'article R. 4414-1 sont utilisées au fi
 Ile-de-France Mobilités peut en outre utiliser ces sommes pour subventionner l'acquisition et la rénovation de matériel roulant des transporteurs.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 40 -->
 
 # ANNEXE 3 : QUATRE EXEMPLES DE DECISIONS DEPARTEMENTALES D’AFFECTATION DES RECETTES DES AMENDES DE LA POLICE DE CIRCULATION
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 76 -->
 
 # ANNEXE 4 : DEPENSES D’INVESTISSEMENT 2023 REALISEES PAR ILE-DE-FRANCE-MOBILITES
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 77 -->
 
 # ANNEXE 5 : DEPENSES REALISEES PAR LA REGION ILE-DE-FRANCE EN 2023 A PARTIR DE LA RECETTE AMENDES DE POLICE
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 81 -->
 
 # ANNEXE 6 : PROJETS RETENUS EN 2023 AU TITRE DU FONDS DE MONDERNISATION ET D’INVESTISSEMENT EN SANTE
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 87 -->
 
 # ANNEXE 7 : AMENDE FORFAITAIRE, AMENDE FORFAITAIRE MINOREE ET AMENDE FORFAITAIRE MAJOREE
 
@@ -577,7 +538,6 @@ Les infractions aux règles de la circulation et du stationnement sont, dans la 
 - 33€ au lieu de 11€ ou 17€ pour les autres contraventions de 1ère classe ;
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 88 -->
 
 - 75€ au lieu de 35€ pour les contraventions de 2nde classe ;
 

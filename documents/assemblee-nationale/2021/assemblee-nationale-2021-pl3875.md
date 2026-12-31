@@ -148,7 +148,6 @@ T PAR Mm nistre de
 ## tion écolo
 
 <!-- p. 3 -->
-<!-- entete-page: – 3 – -->
 
 EXPOSÉ DES MOTIFS
 
@@ -161,7 +160,6 @@ Avec ce projet de loi, complémentaire du plan France Relance, de dispositions v
 Les « 150 » citoyens ont été associés à la réalisation de ce projet de loi. Au cours d’échanges avec les partenaires sociaux, les acteurs économiques, les collectivités territoriales ou encore les associations, et de groupes de travail rassemblant notamment citoyens et parlementaires, ils ont pu transmettre l’esprit de leurs mesures au Législateur et partager avec le
 
 <!-- p. 4 -->
-<!-- entete-page: – 4 – -->
 
 Gouvernement leurs attentes et leur volonté de préserver l’ambition qu’ils ont portée durant neuf mois.
 
@@ -172,7 +170,6 @@ Ce texte répond à leur engagement et à leurs préconisations. Il est aujourd�
 Au-delà de l’innovation démocratique qui l’inspire, ce projet de loi vise à accélérer la transition de notre modèle de développement vers une société neutre en carbone, plus résiliente, plus juste et plus solidaire voulue par l’Accord de Paris sur le Climat. Il a l’ambition d’entraîner et d’accompagner tous les acteurs dans cette indispensable transition.
 
 <!-- p. 5 -->
-<!-- entete-page: – 5 – -->
 
 Ce projet de loi va tout d’abord permettre d’accompagner les entreprises en favorisant la décarbonation des modes de production ainsi que l’économie circulaire.
 
@@ -187,7 +184,6 @@ Alors que la planète est déjà confrontée aux impacts du dérèglement climat
 Ce projet de loi prévoit, en six titres, cette transformation sans précédent dans l’histoire de notre pays : consommation, production et travail, déplacements, logement, alimentation, évolution du droit.
 
 <!-- p. 6 -->
-<!-- entete-page: – 6 – -->
 
 Cette loi va ainsi agir pour transformer les modes de consommation (titre Ier). Nos habitudes de consommation, voire de surconsommation, ont en effet un impact important sur l’environnement. Les comportements des consommateurs ont évolué ces dernières années, avec une transition en cours vers le “moins mais mieux”. Ce titre accompagne cette tendance en la renforçant et en donnant à tous les citoyens, des plus jeunes aux adultes, les clefs et les outils pour s’informer, se former et faire des choix de consommation éclairés.
 
@@ -208,7 +204,6 @@ Elle va aussi renforcer la protection des écosystèmes et participer au dévelo
 Cette loi va par ailleurs amplifier la transformation de nos déplacements (titre III), déjà engagée par la loi d’orientation des mobilités.
 
 <!-- p. 7 -->
-<!-- entete-page: – 7 – -->
 
 Ainsi, en réponse aux propositions de la Convention citoyenne pour le climat, ce texte promeut les alternatives à la voiture individuelle et la transition vers un parc de véhicules moins carbonés. La loi modifie ainsi les modes d’organisation du transport en ville en développant les parkings relais et en encourageant la création de nouvelles zones à faibles émissions pour désengorger les centres-villes et réduire la pollution, ou encore en généralisant les voies réservées ; elle vise à la mise en place de tarifs permettant de favoriser l’usage des transports collectifs par rapport aux transports individuels ; elle précise la trajectoire visant la fin de vente des véhicules thermiques en 2040 prévue par la loi d’orientation des mobilités, en instaurant un jalon intermédiaire à horizon 2030.
 
@@ -223,7 +218,6 @@ En parallèle, cette loi va aussi agir sur la manière dont nous vivons en Franc
 Elle va accélérer la rénovation de nos logements pour atteindre la neutralité carbone d’ici 2050 - le bâtiment représentant un quart des émissions annuelles de la France – et permettre que les Français vivent dans des logements décents où ils n’ont pas froid l’hiver et chaud l’été. L’objectif du Gouvernement et de la Convention citoyenne pour le climat est d’atteindre un parc de logements de niveau basse consommation (« BBC – réno ») en moyenne d’ici 2050. Cela requiert un soutien fort et une mobilisation de tous pour éradiquer l’ensemble des passoires thermiques d’ici 2028 comme prévu par la loi Énergie Climat, en particulier pour les propriétaires bailleurs, et un accompagnement des ménages modestes dans des travaux dont le temps de retour sur investissements peut être conséquent.
 
 <!-- p. 8 -->
-<!-- entete-page: – 8 – -->
 
 La loi permet également de mettre la France sur la trajectoire du zéro artificialisation nette, pour mettre fin aux 20 000 à 30 000 hectares d’espaces naturels, agricoles ou forestiers qui disparaissent chaque année en France, dont la moitié du fait de l’étalement des logements. Pour cela, la France se fixe par la loi un objectif de division par deux du rythme d’artificialisation sur la décennie à venir par rapport à la consommation des sols observée ces dernières années. Cette ambition, partagée avec « les 150 », nécessite de repenser les modèles urbains d’aménagement, hérités du siècle dernier et dont les conséquences économiques, sociales et environnementales sont aujourd’hui dénoncées (éloignement de l’emploi et des services publics, coûts de déplacement, ségrégation spatiale, moindre stockage de carbone dans le sol, augmentation des ruissellements, érosion de la biodiversité, perte de fertilité agronomique etc.). Cette loi change le cap en plaçant la lutte contre l’artificialisation au cœur de l’aménagement du territoire : dans les schémas régionaux de planification et dans les documents d’urbanisme, dans la requalification des friches existantes, ou encore avec le frein au développement de zones commerciales en périphérie des villes, avec la réversibilité des bâtiments et le réemploi, le recyclage et la valorisation constante des matériaux en cas de démolition. Elle prévoit aussi des dispositions permettant d’adapter les territoires littoraux au recul du trait de côte qui est un phénomène amplifié par le changement climatique avec la hausse du niveau des océans et la multiplication des évènements climatiques extrêmes.
 
@@ -234,7 +228,6 @@ En encourageant les alternatives végétariennes dans la restauration collective
 La loi va enfin soutenir la transition du secteur agricole vers des pratiques plus respectueuses de l’environnement et du climat avec l’alignement de la déclinaison nationale de la future Politique agricole commune avec la stratégie nationale bas carbone, ou encore l’instauration de cibles annuelles de réduction des engrais azotés dont la non-atteinte éventuelle donnerait lieu à la mise en place d’une taxe incitative.
 
 <!-- p. 9 -->
-<!-- entete-page: – 9 – -->
 
 Cette loi entend enfin renforcer la répression pénale des atteintes à l’environnement (titre VI). Il s’agit de permettre à la justice de contribuer plus efficacement au grand défi de notre siècle dans la continuité de la loi Parquet européen et justice pénale spécialisée. Cette loi renforce les peines en cas d’atteinte à l’environnement, en créant un délit de mise en danger de l’environnement lorsque la violation d’une réglementation peut entraîner une pollution grave et durable ou encore en renforçant le délit général de pollution des eaux, des sols et de l’air. Dans sa forme la plus grave, lorsque les dommages à l’environnement sont irréversibles, ce délit est qualifié d’écocide.
 
@@ -249,7 +242,6 @@ Le chapitre Ier contient des mesures pour mieux informer les consommateurs sur l
 L’article 1er vise à améliorer l’information du consommateur de l’empreinte carbone des produits - un élément important pour faire des choix éclairés. Il complète ainsi le dispositif déjà prévu par la loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire (AGEC). Il ajoute à ces dispositions l’impératif de clarté sur l’impact carbone de l’affichage environnemental ainsi que la possibilité de rendre obligatoire cet affichage selon les catégories de biens ou services déterminés après expérimentation. Cela permettra à terme d’assurer une meilleure information des consommateurs sur l’impact carbone des produits et services sur l’ensemble de leur cycle de vie et d’orienter leur acte d’achat vers les produits et services les plus vertueux sur un plan environnemental. Enfin, il s’appuie sur l’affichage environnemental pour définir ce que serait un produit dont l’impact climat pourrait être jugé excessif.
 
 <!-- p. 10 -->
-<!-- entete-page: – 10 – -->
 
 L’article 2 vise à affirmer le rôle fondamental et continu de l’éducation au développement durable, du primaire jusqu’au lycée, et d’en fixer l’objectif.  Il définit le caractère transversal de cet enseignement particulier pour préparer les élèves à devenir des citoyens responsables, en dispensant tout au long de la formation, les connaissances, compétences et comportements liés à l’environnement et au développement durable.
 
@@ -262,7 +254,6 @@ L’article 4 marque un changement culturel majeur. À l’instar de la loi Evin
 En complément des interdictions de publicités de l’article 4, l’article 5 prévoit la mise en œuvre d’un code de bonne conduite qui transcrirait les engagements pris au sein d’un “contrat climat” conclu entre les médias et les annonceurs d’une part et le Conseil supérieur de l’audiovisuel, d’autre part, afin de réduire la publicité pour les produits polluants, par des engagements volontaires ambitieux. Un processus de suivi de ces engagements est institué. La mesure consacre ainsi dans la loi le principe de co-régulation, sur le modèle de ce qui a été fait s’agissant de la Charte alimentaire, le CSA étant alors garant du respect des engagements des filières.
 
 <!-- p. 11 -->
-<!-- entete-page: – 11 – -->
 
 L’article 6 décentralise le pouvoir de police de la publicité, qui sera désormais exercé par le maire, que la commune dispose ou non d’un règlement local de publicité. Pour agir sur la publicité extérieure, qu’elle soit papier ou numérique, aspiration exprimée par la Convention citoyenne pour le climat et une part grandissante de la société, le maire, proche du terrain et des citoyens, est en effet le plus à même de produire et faire respecter des réglementations adaptées à son territoire et à ses réalités.
 
@@ -277,7 +268,6 @@ L’article 10 vise à interdire la distribution d’échantillons de produits s
 Le chapitre III renforce la lutte contre les emballages plastiques à usage unique en accélérant le développement du vrac et la mise en place de consigne pour le recyclage et le réemploi du verre.
 
 <!-- p. 12 -->
-<!-- entete-page: – 12 – -->
 
 L’article 11 fixe un objectif de 20 % de surfaces de ventes consacrées à la vente en vrac d’ici 2030 dans les grandes et moyennes surfaces, c’est-à-dire les commerces de plus de 400 m² de surface de vente. Le développement du vrac contribue à la réduction des déchets, notamment plastiques. En fixant des échéances de moyen terme, le Gouvernement souhaite ainsi permettre aux entreprises de s’adapter.
 
@@ -294,7 +284,6 @@ La loi anti-gaspillage pour l’économie circulaire prévoit déjà l’obligat
 L’article 14 inscrit dans la loi la nécessité de cohérence entre la stratégie nationale bas carbone et la stratégie nationale de recherche.  Il souligne l’importance des objectifs de la stratégie nationale bas carbone dans la définition des priorités stratégiques de la recherche à l’instar de celle donnée à la stratégie nationale en santé.
 
 <!-- p. 13 -->
-<!-- entete-page: – 13 – -->
 
 L’article 15 impose aux acheteurs publics de prendre en compte, dans les marchés publics, les considérations liées aux aspects environnementaux des travaux, services ou fournitures achetés.
 
@@ -311,7 +300,6 @@ Cet article permettra par ailleurs de renforcer les négociations relatives à l
 L’article 17 ajoute au comité régional de l’emploi, de la formation et de l’orientation professionnelle (CREFOP), deux personnalités qualifiées compétentes en matière de transition écologique. Il s’agit en effet d’assurer la coordination entre les acteurs des politiques d’orientation, de formation professionnelle et d’emploi et la cohérence des programmes de formation dans la région pour saisir les enjeux de la transition écologique en termes d’emplois et de compétences et y apporter les réponses adéquates.
 
 <!-- p. 14 -->
-<!-- entete-page: – 14 – -->
 
 L’article 18 confie aux opérateurs de compétences (OPCO) la mission d’information et de soutien aux petites et moyennes entreprises et aux branches professionnelles, sur les enjeux liés à l’environnement et au développement durable afin de les accompagner dans leurs projets d’adaptation à la transition écologique, notamment par l’analyse et la définition de leurs besoins en compétences.
 
@@ -330,7 +318,6 @@ L’article 22 permettra de décliner la programmation pluriannuelle de l’éne
 L’article 23 ajoute le développement des communautés d’énergies renouvelables aux volets que doit traiter la programmation pluriannuelle de l’énergie (PPE). La PPE étant le document programmatique qui cadre l’évolution du système énergétique national, la mesure permettra d’y inclure une feuille de route pour le développement des communautés d’énergies renouvelables et des communautés énergétiques citoyennes, afin de favoriser l’implication des citoyens, des collectivités territoriales et des PME dans les projets d’énergies renouvelables et d’autoconsommation.
 
 <!-- p. 15 -->
-<!-- entete-page: – 15 – -->
 
 L’article 24 étend l’obligation prévue à l’article L. 111-18-1 du code de l’urbanisme d’installer des systèmes de production d’énergies renouvelables ou des toitures végétalisées sur les surfaces commerciales et les entrepôts – actuellement fixée à 1 000 m², en abaissant le seuil à 500 m². L’article étend également le champ d’application aux extensions de bâtiments et aux constructions destinées au commerce de gros. Elle permettra notamment le développement du photovoltaïque sur ce type de bâtiment, en permettant d’accélérer le développement des ENR pour atteindre les objectifs de la programmation pluriannuelle de l’énergie sans consommer de foncier.
 
@@ -347,7 +334,6 @@ Dans cette droite ligne, cette disposition prévoit que d’ici le 1er janvier 2
 L’article 26 prévoit de favoriser le report modal de la voiture vers les transports collectifs en entrée de ville en intégrant le développement des parkings-relais dans les objectifs des plans de mobilité élaborés par les collectivités territoriales. Il permet aussi au maire de réserver certaines places de stationnement pour les usagers des transports en commun. L’objectif est celui d’une meilleure appropriation des sujets de l’intermodalité et du stationnement par les autorités organisatrices de la mobilité et d’un questionnement sur la place de la voiture en ville.
 
 <!-- p. 16 -->
-<!-- entete-page: – 16 – -->
 
 L’article 27 étend l’obligation de mise en place des zones à faibles émissions mobilité (ZFE-m) aux agglomérations métropolitaines de plus 150 000 habitants d’ici le 31 décembre 2024. Ces mesures ont pour objet, d’une part, de réduire le nombre de personnes exposées à la pollution atmosphérique par l’amélioration de la qualité de fond de l’air extérieur des zones les plus densément peuplées du territoire et, d’autre part, de diminuer la contribution du transport routier au réchauffement global. L’article prévoit en outre des dispositions encadrant les restrictions de circulation dans les territoires en dépassement fort des seuils de pollution.
 
@@ -358,7 +344,6 @@ L’article 28 prévoit d’expérimenter pour trois ans la mise en place de voi
 L’article 29 prévoit que les régions, dans la fixation des tarifs des services de transport ferroviaire de voyageurs d’intérêt régional (TER), doivent veiller à proposer des tarifs permettant de favoriser l’usage des transports collectifs par rapport aux transports individuels. L’objectif est de généraliser les mesures tarifaires attractives déjà pratiquées par certaines régions pour rendre l’usage du train financièrement intéressant en comparaison de la voiture, tout en laissant la liberté aux régions d’en fixer les modalités.
 
 <!-- p. 17 -->
-<!-- entete-page: – 17 – -->
 
 Le chapitre II prévoit des mesures ambitieuses, tant au niveau national que local, afin d’optimiser le transport routier de marchandises et réduire ses émissions.
 
@@ -371,7 +356,6 @@ L’article 32 prévoit une habilitation à légiférer par ordonnance pour perm
 L’article 33 vise à généraliser l’obligation de prendre en compte les postes significatifs d’émissions générées du fait de l’activité des entreprises « chargeurs », entendues comme les commanditaires de prestations de transport de marchandises, et de fixer des objectifs de réduction d’émissions de gaz à effet de serre. Cette obligation d’information existe pour les entreprises d’une certaine taille, mais peut être précisée pour les entreprises « chargeurs ». Il s’agit notamment d’ancrer le fait que pour les entreprises chargeurs, les postes d’émissions liées au transport amont et au transport aval doivent être considérés comme significatifs.
 
 <!-- p. 18 -->
-<!-- entete-page: – 18 – -->
 
 Le chapitre III contient des dispositions pour organiser mieux les déplacements au niveau local avec les entreprises et les administrations, en y associant plus étroitement les salariés et citoyens, au plus proche de leurs préoccupations du quotidien.
 
@@ -384,7 +368,6 @@ L’article 35 énonce l’objectif que se fixe l’État de voir le transport a
 L’article 36 interdit l’exploitation de services aériens sur des liaisons intérieures au territoire national, dès lors qu’un trajet alternatif, par un autre moyen de transport collectif, moins émetteur de CO2, existe en moins de 2h30. Un décret fixera les conditions dans lesquelles des aménagements à l’interdiction sont prévus pour les services aériens qui assurent majoritairement le transport de passagers en correspondance ou qui offrent un transport aérien majoritairement décarboné. En complément, un travail a été engagé conjointement par les entreprises du secteur aérien et ferroviaire afin d’améliorer la qualité de l’offre intermodale air/fer dans les aéroports équipés de gares TGV.
 
 <!-- p. 19 -->
-<!-- entete-page: – 19 – -->
 
 L’article 37 encadre le développement des capacités aéroportuaires pour les rendre compatibles avec nos objectifs de lutte contre le changement climatique. La mesure, au-delà de ses impacts sur les émissions de gaz à effet de serre, contribuera également à limiter la consommation de nouvelles surfaces et l’artificialisation des sols. Les adaptations et aménagements nécessaires aux aéroports à l’intérieur de leurs emprises restent possibles pour leur permettre un développement aéroportuaire plus frugal ou lorsqu’ils sont rendus nécessaires par des raisons de sécurité, de défense ou de mise aux normes réglementaires.
 
@@ -399,7 +382,6 @@ Le chapitre Ier rassemble les dispositions législatives nécessaires pour accé
 L’article 39 vise à donner une assise législative aux étiquettes du diagnostic de performance énergétique (DPE), qui pourront ainsi constituer des références pour les différentes dispositions fixées dans la loi. Les étiquettes du DPE sont en effet les repères les plus lisibles pour les Français et une telle architecture assurera la cohérence entre les références figurant dans les lois et les textes réglementaires ainsi que les futures évolutions des techniques et des méthodes de calcul du DPE. Cette orientation bénéficiera de la refonte et de la fiabilisation en cours du DPE, dont l’entrée en vigueur est prévue au 1er juillet 2021 et donnera un caractère opposable au DPE.
 
 <!-- p. 20 -->
-<!-- entete-page: – 20 – -->
 
 L’article 40 adapte les obligations d’audit énergétique et de diagnostic de performance énergétique (DPE) en ciblant les personnes morales ou physique en capacité de décider d’engager des travaux de rénovation énergétique (acquéreur d’un bâtiment en monopropriété, syndicat de copropriété, …). Ainsi, l’article procède à d’adaptation de l’audit énergétique sur les bâtiments résidentiels en monopropriété dont la consommation énergétique est excessive (classes F et G du DPE selon l’article 39), à l’occasion des transactions immobilières. Cette mesure s’inscrit dans l’objectif de faciliter le passage à l’acte pour les monopropriétés en éclairant le propriétaire sur les travaux à entreprendre.
 
@@ -410,7 +392,6 @@ L’article 41 consiste à interdire lors du renouvellement d’un bail ou de la
 L’article 42 transforme, à compter du 1er janvier 2025, le critère de performance énergétique minimal prévu par l’article 6 de la loi n° 89-462 du 6 juillet 1989, dans le cadre de la définition de la décence des logements, en un niveau de performance minimal, afin que la définition de la décence d’un logement s’appuie désormais sur les seuls niveaux de performance définis à l’article 39 du projet de loi, et non plus sur un seuil de consommation maximal exprimé uniquement en énergie finale, comme l’avait disposé l’article 17 de la loi relative à l’énergie et au climat.
 
 <!-- p. 21 -->
-<!-- entete-page: – 21 – -->
 
 De plus, à compter du 1er janvier 2028, l’article prévoit que ce niveau doit correspondre à un niveau supérieur ou égal à celui définissant les logements très peu performants (classe E du DPE selon l’article 39).
 
@@ -427,7 +408,6 @@ L’article 46 permet de subordonner la délivrance par les collectivités des a
 Le chapitre III lutte contre l’artificialisation des sols et l’étalement urbain en faisant évoluer les modes d’urbanisation, pour protéger durablement nos espaces naturels, agricoles et forestiers et pour réduire les mobilités contraintes.
 
 <!-- p. 22 -->
-<!-- entete-page: – 22 – -->
 
 L’article 47 inscrit dans la loi l’objectif programmatique de réduction par deux du rythme d’artificialisation sur les dix prochaines années par rapport à la décennie précédente.
 
@@ -442,7 +422,6 @@ L’article 51 rend obligatoire la détermination d’une densité minimale pour
 L’article 52 fixe un principe général d’interdiction de création de nouvelles surfaces commerciales qui entraîneraient une artificialisation des sols. Par dérogation, la commission départementale d’aménagement commercial pourra, à titre exceptionnel, et sous la réserve qu’aucun foncier déjà artificialisé ne soit disponible, autoriser un projet d’une surface de vente inférieure à 10 000 m², à condition que la dérogation soit justifiée au regard des caractéristiques du territoire et en particulier de la vacance commerciale constatée, du type d’urbanisation du secteur et de la continuité du projet avec le tissu urbain existant, ou d’une éventuelle opération de revitalisation du territoire, ainsi que des qualités urbanistiques et environnementales du projet présenté, notamment si celui-ci introduit de la mixité fonctionnelle. Cette exception est également possible dans le cas d’une compensation par la transformation d’un sol artificialisé en sol non artificialisé.
 
 <!-- p. 23 -->
-<!-- entete-page: – 23 – -->
 
 En complément, l’article 53 propose que les intercommunalités, compétentes en matière de développement économique, actualisent au minimum tous les six ans un inventaire des zones d’activités économiques. L’inventaire sera transmis aux autorités compétentes en matière d’urbanisme et de programmation de l’habitat. Pour faciliter, sécuriser et accélérer les actions ou opérations de traitement et de requalification de zones d’activités déqualifiées, il est proposé de doter le préfet et les autorités compétentes de pouvoirs supplémentaires pour imposer des travaux d’office pour la réhabilitation des locaux vacants aux propriétaires dans les ZAE situées dans le périmètre d’un projet partenarial d’aménagement (PPA) ou d’une opération de revitalisation du territoire (ORT). En outre, les dispositions organisant la constitution d’associations foncières sont clarifiées pour confirmer la possibilité la participation de personnes publiques à ces associations foncières, en précisant que le recours à l’hypothèque légale pour favoriser le paiement des charges liées à l’ensemble immobilier ne trouve pas à s’appliquer à l’endroit des personnes publiques propriétaires.
 
@@ -451,7 +430,6 @@ L’article 54 a pour objectif de fournir aux maîtres d’ouvrage un outil d’
 L’article 55 habilite le Gouvernement à légiférer par ordonnance pour compléter les principales mesures proposées, en assurant un renforcement des conditions liées à l’urbanisation en matière d’urbanisme et d’aménagement et, à l’instar et dans le prolongement des documents de planification régionale et d’urbanisme, en permettant d’introduire des objectifs dans d’autres documents, comme le programme local de l’habitat (PLH) et le plan de mobilité. Il permet également des mesures destinées à faciliter les constructions plus denses, afin de limiter l’étalement urbain.
 
 <!-- p. 24 -->
-<!-- entete-page: – 24 – -->
 
 Le chapitre IV sanctuarise les zones naturelles protégées et sensibles afin de renforcer leur protection face au risque d’artificialisation.
 
@@ -460,7 +438,6 @@ L’article 56 prévoit d’inscrire dans la loi les objectifs de la stratégie 
 L’article 57 redonne aux titulaires du droit de préemption dans les espaces naturels sensibles mentionnés aux articles L. 215-4 à L. 215-8 du code de l’urbanisme la capacité d’exercer ce droit dans les périmètres sensibles créés par l’État avant l’entrée en vigueur de la loi n° 85-729 du 18 juillet 1985 relative à la définition et à la mise en œuvre de principes d’aménagement instituant les espaces naturels sensibles. Il assure également la validation législative de l’ensemble des décisions de préemption intervenues dans des périmètres sensibles depuis le 1er janvier 2016 (dispositions non codifiées). Cette suppression à partir du 1er janvier 2016 du droit de préemption dans les périmètres sensibles a en effet non seulement réduit les capacités des gestionnaires pour protéger la biodiversité et contribuer à l’atteinte des objectifs fixés par le Gouvernement en matière de lutte contre l’artificialisation, mais elle a également fait courir des risques juridiques et financiers importants pour les établissements publics et collectivités concernés. En effet, entre le 1er janvier 2016 et un arrêt du Conseil d’État de juin 2020 confirmant la suppression de base légale à ce droit de préemption, de nombreuses opérations ont été menées sur cette base, par les conseils départementaux ou leurs délégataires, pour plusieurs millions d’euros.
 
 <!-- p. 25 -->
-<!-- entete-page: – 25 – -->
 
 L’article 58 prévoit une habilitation afin d’autoriser le Gouvernement à prendre par voie d’ordonnance des mesures pour permettre aux collectivités territoriales de s’emparer du sujet de la nécessaire adaptation des territoires littoraux au recul du trait de côte. Il s’agit de mobiliser des outils permettant aux collectivités de mener des projets d’adaptation et de recomposition urbaine, articulée avec leur politique en matière de maintien du trait de côte (ouvrages de protection, solutions fondées sur la nature, mais aussi suppression d’ouvrages, etc.) et de prendre en compte le recul du trait de côte dans les documents d’urbanisme au travers de zones spécifiques et y appliquer des règles de constructibilité adaptées et planifier l’adaptation des territoires au recul du trait de côte en conséquence.
 
@@ -475,7 +452,6 @@ L’article 59 introduit une expérimentation, dans les collectivités locales v
 L’article 60 renforce la portée des dispositions du code rural et de la pêche maritime relatives à la qualité des repas proposés dans les services de restauration des personnes publiques, qui prévoient que les produits acquis dans ce cadre devront comporter à l’échéance du 1er janvier 2022 au moins 50 % de produits durables et de qualité dont au moins 20 % de produits issus de l’agriculture biologique, en les entendant à compter de 2025 à la restauration collective privée.
 
 <!-- p. 26 -->
-<!-- entete-page: – 26 – -->
 
 L’extension à la restauration collective privée concerne également l’obligation d’informer, une fois par an, les usagers des restaurants collectifs de la part de ces produits entrant dans la composition des repas, ainsi que l’obligation de mettre en place un plan pluriannuel de diversification des sources de protéines pour les restaurants servant plus de deux cents couverts par jour en moyenne.
 
@@ -490,7 +466,6 @@ L’article 64 permet la communication des données douanières nécessaires à 
 L’article 65 vise à imposer la compatibilité des objectifs du futur plan stratégique national, prévu par la réglementation européenne réformant la politique agricole commune (PAC) et élaboré par l’État en lien avec les régions, avec les stratégies nationales en matière d’environnement. Il prévoit la réalisation d’évaluations régulières de l’atteinte des objectifs poursuivis et la transmission annuelle d’un bilan de sa mise en œuvre au Parlement et au Conseil économique, social et environnemental pour plus de transparence. Le plan stratégique national viendra en effet préciser les modalités de mise en œuvre de la PAC s’agissant des aides directes aux agriculteurs, du nouveau paiement incitatif de l’Eco-programme, des programmes de soutien sectoriel et des aides au développement rural, qui constituent un levier important pour le développement de pratiques agricoles favorables au climat et à l’environnement ou à moindre impact. Ces mesures, qui refléteront l’ambition que souhaite donner le Gouvernement à la transition agro-écologique, participeront pleinement à la mise en œuvre de la stratégie nationale bas-carbone, de la stratégie nationale pour la biodiversité, du plan national de prévention des risques pour la santé liés à l’environnement et de la stratégie nationale de lutte contre la déforestation importée.
 
 <!-- p. 27 -->
-<!-- entete-page: – 27 – -->
 
 Afin de s’assurer que tous les consommateurs aient accès aux bonnes informations concernant les impacts de leurs choix de consommation et pour renforcer l’impact en terme de développement durable du Commerce équitable en particulier dans le secteur agricole (85 % des produits labellisés), l’article 66 vise à rendre obligatoire le recours à un label pour les entreprises se revendiquant du commerce équitable, en s’appuyant sur une reconnaissance publique de ces derniers telle que prévue par l’article 60 de la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises. Ainsi, dès que la commission compétente (aujourd’hui commission de concertation du commerce dite 3C) aura reconnue des labels ou systèmes de garanties, seuls les produits labellisés par ces derniers pourront se prévaloir de l’appellation « équitable ». Ces labels devront par ailleurs recouvrir des pratiques en faveur de l’environnement, en particulier l’agroécologie. Pour donner un signal aux acteurs et du temps pour que la commission se prépare à instruire les labels, la mesure est appelée à entrer en vigueur au 1er janvier 2023.
 
@@ -499,7 +474,6 @@ Afin de s’assurer que tous les consommateurs aient accès aux bonnes informati
 Le titre VI renforce le droit pénal de l’environnement pour le rendre plus dissuasif en durcissant l’échelle des peines existantes et en complétant l’arsenal judiciaire pour prévenir et punir plus fermement et plus efficacement les atteintes à l’environnement.
 
 <!-- p. 28 -->
-<!-- entete-page: – 28 – -->
 
 En premier lieu, l’article 67 concerne la mise en danger de l’environnement. Il s’agit de punir plus fermement, avec une peine maximale de 3 ans de prison et de 300 000 euros d’amende, les comportements illicites qui exposent la faune, la flore ou la qualité de l’eau à un risque immédiat de dégradation grave et durable, c’est-à-dire susceptible de durer au moins 10 ans
 
@@ -510,7 +484,6 @@ Ce délit de pollution opère une gradation des peines encourues selon l’inten
 Enfin, l’article 69 prévoit que le délit de pollution décrit à l’article 64 peut faire l’objet d’une condamnation par le tribunal de procéder à la restauration du milieu naturel.
 
 <!-- p. 29 -->
-<!-- entete-page: – 29 – -->
 
 PROJET DE LOI
 
@@ -533,7 +506,6 @@ Par le Premier ministre : La ministre de la transition écologique
 Signé : Barbara POMPILI
 
 <!-- p. 30 -->
-<!-- entete-page: – 30 – -->
 
 TITRE IER
 
@@ -568,7 +540,6 @@ L’article 15 de la loi n° 2020-105 du 10 février 2020 relative à la lutte c
 « III. – Un décret fixe la liste des catégories de biens et services pour lesquelles, au terme des expérimentations mentionnées au II, l’affichage est rendu obligatoire. Pour les autres catégories de biens et services, l’affichage volontaire se conforme aux prescriptions contenues dans les décrets mentionnés au II.
 
 <!-- p. 31 -->
-<!-- entete-page: – 31 – -->
 
 # 6
 
@@ -611,7 +582,6 @@ L’article L. 421-8 du même code est ainsi modifié :
 3° Il est ajouté un alinéa ainsi rédigé :
 
 <!-- p. 32 -->
-<!-- entete-page: – 32 – -->
 
 # 7
 
@@ -654,7 +624,6 @@ Le chapitre Ier du titre VIII du livre V du code de l’environnement est ainsi 
 « Art. L. 581-35-1. – Le fait de ne pas respecter les interdictions prévues à la section 6 du présent chapitre est puni d’une amende de 30 000 € pour une personne physique et de 75 000 € pour une personne morale.
 
 <!-- p. 33 -->
-<!-- entete-page: – 33 – -->
 
 # 9
 
@@ -701,7 +670,6 @@ I. – Le chapitre Ier du titre VIII du livre V du code de l’environnement est
 2° À l’article L. 581-6, les mots : « et du préfet » sont supprimés ;
 
 <!-- p. 34 -->
-<!-- entete-page: – 34 – -->
 
 # 6
 
@@ -760,7 +728,6 @@ b) Au dernier alinéa, les mots : « L’autorité compétente en matière de po
 12° L’article L. 581-31 est ainsi modifié :
 
 <!-- p. 35 -->
-<!-- entete-page: – 35 – -->
 
 # 20
 
@@ -813,7 +780,6 @@ Le chapitre Ier du titre VIII du livre V du code de l’environnement est ainsi 
 1° La sous-section 4 de la section 2 est complétée par un article ainsi rédigé :
 
 <!-- p. 36 -->
-<!-- entete-page: – 36 – -->
 
 # 3
 
@@ -842,7 +808,6 @@ Le dernier alinéa de l’article L. 581-26 du code de l’environnement est com
 À titre expérimental et pendant une durée de trois ans, la distribution à domicile d’imprimés papiers ou cartonnés à visée commerciale non adressés, lorsque l’autorisation de les recevoir ne fait pas l’objet d’une mention expresse et visible sur la boîte aux lettres ou le réceptacle du courrier, est interdite. Cette expérimentation a pour but d’évaluer l’impact d’une telle mesure sur la production et le traitement des déchets papiers, ses conséquences sur l’emploi et sur les comportements des consommateurs et ses éventuelles difficultés de mise en œuvre. Elle est mise en place dans des collectivités territoriales ou des groupements de collectivités territoriales ayant défini un programme local de prévention des déchets ménagers et assimilés en application de l’article L. 541-15-1 du code de l’environnement. La liste de ces collectivités et groupements est définie par décret.
 
 <!-- p. 37 -->
-<!-- entete-page: – 37 – -->
 
 # 2
 
@@ -875,7 +840,6 @@ L’action des pouvoirs publics tend à ce que, d’ici le 1er janvier 2030, 20 
 Le II de l’article L. 541-10-11 du code de l’environnement est complété par un alinéa ainsi rédigé : « Dans les mêmes conditions, l’obligation de mise en place d’une consigne pour les emballages en verre, de manière à ce qu’ils soient lavables et réutilisables, pourra être généralisée. Cette généralisation ne peut entrer en vigueur avant le 1er janvier 2025. ».
 
 <!-- p. 38 -->
-<!-- entete-page: – 38 – -->
 
 TITRE II
 
@@ -914,7 +878,6 @@ II. – Le I entre en vigueur le 1er janvier 2022.
 Au deuxième alinéa de l’article L. 111-6 du code de la recherche, après les mots : « notamment en matière de risques pour la santé liés à l’environnement », sont insérés les mots : « , ainsi qu’avec la stratégie nationale de développement à faible intensité de carbone, dénommée « stratégie nationale bas-carbone », mentionnée à l’article L. 222-1 B du code de l’environnement ».
 
 <!-- p. 39 -->
-<!-- entete-page: – 39 – -->
 
 ## Article 15
 
@@ -971,7 +934,6 @@ I. – Le code de la commande publique est ainsi modifié :
 « Art. L. 2352-1-1. – Le marché est attribué au soumissionnaire ou, le cas échéant, aux soumissionnaires qui ont présenté l’offre économiquement la plus avantageuse sur la base d’un ou plusieurs critères objectifs, précis et liés à l’objet du marché ou à ses conditions d’exécution. Les modalités d’application du présent alinéa sont prévues par voie réglementaire.
 
 <!-- p. 40 -->
-<!-- entete-page: – 40 – -->
 
 # 14
 
@@ -1036,7 +998,6 @@ d) Le dernier alinéa constitue un IV ;
 4° L’article L. 2312-17 est complété par un alinéa ainsi rédigé :
 
 <!-- p. 41 -->
-<!-- entete-page: – 41 – -->
 
 # 11
 
@@ -1079,7 +1040,6 @@ Après le premier alinéa de l’article L. 210-1 du code de l’environnement, 
 « Le respect des équilibres naturels implique la préservation et, le cas échéant, la restauration des fonctionnalités naturelles des écosystèmes aquatiques et de leurs interactions. Ces fonctionnalités sont essentielles à la reconquête de la biodiversité, à l’adaptation au changement climatique ainsi qu’à l’atténuation de ses effets et participent à la lutte contre les pollutions. À ce titre, les écosystèmes aquatiques constituent des éléments essentiels du patrimoine naturel et paysager de la nation. »
 
 <!-- p. 42 -->
-<!-- entete-page: – 42 – -->
 
 ## Article 20
 
@@ -1132,7 +1092,6 @@ f) Après le mot : « agricoles », sont insérés les mots : « et halieutiques
 « Lorsqu’à défaut de déclaration, l’autorité administrative entend prescrire d’office les mesures nécessaires, en application de l’article L. 163-2, elle soumet préalablement ces mesures à la même procédure de participation du public et à la consultation des conseils municipaux des communes concernées. » ;
 
 <!-- p. 43 -->
-<!-- entete-page: – 43 – -->
 
 # 13
 
@@ -1167,7 +1126,6 @@ f) Après le mot : « agricoles », sont insérés les mots : « et halieutiques
 « Art. L. 171-3. – Lorsque l’explorateur ou l’exploitant est une société filiale au sens de l’article L. 233-1 du code de commerce et qu’une procédure de liquidation judiciaire a été ouverte ou prononcée à son encontre, le liquidateur, le ministère public ou le représentant de l’État dans le département peut saisir le tribunal ayant ouvert ou prononcé la liquidation judiciaire pour faire établir l’existence d’une faute caractérisée commise par la société mère qui a contribué à une insuffisance d’actif de la filiale et pour lui demander, lorsqu’une telle faute est établie, de mettre à la charge de la société mère tout ou partie du financement des mesures d’arrêt des travaux du ou des sites en fin d’activité, ou des mesures nécessaires à la réparation des dommages mentionnés à l’article L. 155-3 du présent code.
 
 <!-- p. 44 -->
-<!-- entete-page: – 44 – -->
 
 # 21
 
@@ -1200,7 +1158,6 @@ b) Instaurant un registre national minier, numérique et cartographique, ouvert 
 2° Améliorer la prise en compte des enjeux environnementaux liés aux activités minières à tous les stades et de rénover la participation du public et des collectivités territoriales en :
 
 <!-- p. 45 -->
-<!-- entete-page: – 45 – -->
 
 # 6
 
@@ -1239,7 +1196,6 @@ h) Étendant les opérations couvertes par les garanties financières prévues p
 i) Permettant le transfert à un nouvel explorateur ou exploitant d’obligations revenant à l’État au titre d’une exploitation ancienne ;
 
 <!-- p. 46 -->
-<!-- entete-page: – 46 – -->
 
 # 15
 
@@ -1294,7 +1250,6 @@ h) Abrogeant la redevance tréfoncière ;
 a) Révisant les dispositions relatives au schéma départemental d’orientation minière de Guyane, et en renforçant l’association des communautés d’habitants aux décisions sur les demandes de titres ou d’autorisations miniers en Guyane ;
 
 <!-- p. 47 -->
-<!-- entete-page: – 47 – -->
 
 # 28
 
@@ -1357,7 +1312,6 @@ a) L’extension de l’application, l’adaptation et la coordination des dispo
 b) L’adaptation et la coordination de ces mêmes dispositions pour leur application en Guadeloupe, en Guyane, en Martinique, à La Réunion, à
 
 <!-- p. 48 -->
-<!-- entete-page: – 48 – -->
 
 Mayotte, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon ;
 
@@ -1404,7 +1358,6 @@ I. – Le chapitre Ier du titre IV du livre Ier du code de l’énergie est ains
 II. – Au deuxième alinéa de l’article L. 4251-1 du code général des collectivités territoriales, après les mots : « de lutte contre le changement climatique, » sont insérés les mots : « de développement de l’exploitation des énergies renouvelables et de récupération, ».
 
 <!-- p. 49 -->
-<!-- entete-page: – 49 – -->
 
 # 7
 
@@ -1441,7 +1394,6 @@ I. – Le II de l’article L. 111-18-1 du code de l’urbanisme est remplacé p
 « II. – Les obligations prévues au présent article s’appliquent, lorsqu’elles créent plus de 500 mètres carrés d’emprise au sol, aux constructions à usage commercial, industriel ou artisanal, ainsi qu’aux constructions d’entrepôts, de hangars non ouverts au public faisant l’objet d’une exploitation commerciale et de parcs de stationnement couverts accessibles au public. »
 
 <!-- p. 50 -->
-<!-- entete-page: – 50 – -->
 
 # 3
 
@@ -1480,7 +1432,6 @@ L’article 73 de la loi du 24 décembre 2019 d’orientation des mobilités est
 2° Le III devient le IV.
 
 <!-- p. 51 -->
-<!-- entete-page: – 51 – -->
 
 Section 2
 
@@ -1523,7 +1474,6 @@ I. – L’article L. 2213-4-1 du code général des collectivités territoriale
 2° Le I est complété par deux alinéas ainsi rédigés :
 
 <!-- p. 52 -->
-<!-- entete-page: – 52 – -->
 
 # 4
 
@@ -1562,7 +1512,6 @@ I. – L’article L. 2213-4-1 du code général des collectivités territoriale
 « Pour l’application du présent article, les mots : “véhicules diesel et assimilés” désignent les véhicules ayant une motorisation au gazole ainsi que les véhicules combinant une motorisation électrique et une motorisation au gazole. Les mots : “véhicules essence et assimilés” désignent les véhicules ayant une motorisation essence ainsi que les véhicules combinant une motorisation électrique et essence. »
 
 <!-- p. 53 -->
-<!-- entete-page: – 53 – -->
 
 # 13
 
@@ -1593,7 +1542,6 @@ Chaque création de voie réservée dans le cadre de cette expérimentation fait
 I. – L’avant dernier alinéa de l’article L. 2121-3 du code des transports est ainsi modifié :
 
 <!-- p. 54 -->
-<!-- entete-page: – 54 – -->
 
 # 2
 
@@ -1634,7 +1582,6 @@ I. – Pour le gazole routier utilisé pour la propulsion des véhicules lourds 
 II. – À l’issue de la présidence française de l’Union européenne en 2022, le Gouvernement présente au Parlement un rapport proposant une trajectoire permettant d’atteindre l’objectif mentionné au I, notamment par l’accélération de la convergence de la fiscalité énergétique au niveau européen, et sur le développement de l’offre de véhicules lourds à motorisation alternative au gazole d’origine fossile mis sur le marché et des réseaux correspondants d’avitaillement en énergie.
 
 <!-- p. 55 -->
-<!-- entete-page: – 55 – -->
 
 Section 2
 
@@ -1665,7 +1612,6 @@ Un projet de loi de ratification est déposé est déposé devant le Parlement d
 I. – Le deuxième alinéa du III de l’article L. 225-102-1 du code de commerce est complété par la phrase suivante : « Les informations relatives aux conséquences sur le changement climatique mentionnées ci-dessus comprennent les postes d’émissions directes et indirectes liées aux activités de transports amont et aval de l’activité, ainsi qu’un plan d’action visant à les réduire. »
 
 <!-- p. 56 -->
-<!-- entete-page: – 56 – -->
 
 # 2
 
@@ -1706,7 +1652,6 @@ I. – Le premier alinéa de l’article L. 1231-5 du code des transports est ai
 II. – Le présent article entre en vigueur le 1er janvier 2022.
 
 <!-- p. 57 -->
-<!-- entete-page: – 57 – -->
 
 CHAPITRE IV
 
@@ -1749,7 +1694,6 @@ I. – L’article L. 6412-3 du code des transports est ainsi modifié :
 « II. – Sont interdits, sur le fondement des dispositions de l’article 20 du règlement (CE) n° 1008/2008 mentionné au I, les services réguliers de transport aérien public de passagers concernant toutes les liaisons aériennes à l’intérieur du territoire français dont le trajet est également assuré par les voies du réseau ferré national sans correspondance et par plusieurs liaisons quotidiennes de moins de deux heures trente.
 
 <!-- p. 58 -->
-<!-- entete-page: – 58 – -->
 
 # 5
 
@@ -1782,7 +1726,6 @@ I. – Après l’article L. 122-2 du code de l´expropriation pour cause d’ut
 « III. – Les conditions d’application du présent article sont fixées par décret en Conseil d’État. Ce décret précise notamment les modalités, d’une part, de détermination des travaux et ouvrages susceptibles d’entraîner une augmentation des capacités d’accueil des aérodromes et, d’autre part, d’appréciation du respect de la condition relative à l’augmentation des émissions de gaz à effet de serre prévue au I. Cette appréciation tient compte notamment de l’évolution prévisionnelle à moyen terme du trafic aérien par rapport à la date prévue d’achèvement de l’opération, des émissions des aéronefs et de leur compensation. »
 
 <!-- p. 59 -->
-<!-- entete-page: – 59 – -->
 
 # 5
 
@@ -1825,7 +1768,6 @@ I. – Au chapitre IX du titre II du livre II du code de l’environnement, il e
 # 9
 
 <!-- p. 60 -->
-<!-- entete-page: – 60 – -->
 
 # 10
 
@@ -1864,7 +1806,6 @@ I. – Au chapitre IX du titre II du livre II du code de l’environnement, il e
 « Le recouvrement de l’amende est effectué au profit du Trésor public comme en matière de créances étrangères à l’impôt et au domaine.
 
 <!-- p. 61 -->
-<!-- entete-page: – 61 – -->
 
 # 19
 
@@ -1923,7 +1864,6 @@ Au code de la construction et de l’habitation, dans sa rédaction issue de l�
 « – très performants « classe A ») ;
 
 <!-- p. 62 -->
-<!-- entete-page: – 62 – -->
 
 # 10
 
@@ -1968,7 +1908,6 @@ I. – Le code de la construction et de l’habitation, dans sa rédaction issue
 « Art. L. 126-31. – Tout bâtiment d’habitation collective dont le permis de construire a été déposé avant le 1er janvier 2013 dispose d’un diagnostic de performance énergétique réalisé dans les conditions prévues à l’article L. 126-26.
 
 <!-- p. 63 -->
-<!-- entete-page: – 63 – -->
 
 # 10
 
@@ -2015,7 +1954,6 @@ III. – La loi n° 2019-1147 du 8 novembre 2019 relative à l’énergie et au 
 « En Guadeloupe, en Martinique, en Guyane, à La Réunion et à Mayotte, les I et II du présent article entrent en vigueur au plus tard le 1er janvier 2025. » ;
 
 <!-- p. 64 -->
-<!-- entete-page: – 64 – -->
 
 # 21
 
@@ -2060,7 +1998,6 @@ I. – La loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports lo
 « III. – Les révision et majoration de loyer prévues aux I et II ne peuvent pas être appliquées dans les logements extrêmement consommateurs d’énergie ou très consommateurs d’énergie au sens de l’article L. 173-1-1 du code de la construction et de l’habitation » ;
 
 <!-- p. 65 -->
-<!-- entete-page: – 65 – -->
 
 # 5
 
@@ -2107,7 +2044,6 @@ II. – Le deuxième alinéa du VI de l’article 140 de la loi n° 2018-1021 du
 III. – Les dispositions des articles 17, 17-1, 17-2, 18, 25-3, 25-9 et 25-12 de la loi n° 89-462 du 6 juillet 1989 et de l’article 140 de la loi n° 2018-1021 du 23 novembre 2018, dans leur rédaction résultant du I et du II du présent article, s’appliquent aux contrats de location conclus, renouvelés ou tacitement reconduits un an après la date d’entrée en vigueur de la présente loi. En Guadeloupe, en Martinique, en Guyane, à La Réunion et à Mayotte, ces dispositions s’appliquent aux contrats de location conclus, renouvelés ou tacitement reconduits après le 1er juillet 2023.
 
 <!-- p. 66 -->
-<!-- entete-page: – 66 – -->
 
 ## Article 42
 
@@ -2150,7 +2086,6 @@ Le code de l’énergie est ainsi modifié :
 1° À l’article L. 232-1, après les mots : « Le service public de la performance énergétique de l’habitat » sont insérés les mots : « vise à accroître le nombre de projets de rénovation énergétique et à faciliter leur planification. Il » ;
 
 <!-- p. 67 -->
-<!-- entete-page: – 67 – -->
 
 # 3
 
@@ -2199,7 +2134,6 @@ a) Au début du premier alinéa est ajoutée la mention : « I. - » ;
 b) L’article est complété par un alinéa ainsi rédigé :
 
 <!-- p. 68 -->
-<!-- entete-page: – 68 – -->
 
 # 5
 
@@ -2242,7 +2176,6 @@ b) L’article est complété par un alinéa ainsi rédigé :
 « Le syndic inscrit à l’ordre du jour de l’assemblée générale des copropriétaires les modalités d’élaboration du projet de plan pluriannuel de travaux qui sont votées à la majorité des voix exprimées des copropriétaires présents, représentés ou ayant voté par correspondance.
 
 <!-- p. 69 -->
-<!-- entete-page: – 69 – -->
 
 # 15
 
@@ -2273,7 +2206,6 @@ b) L’article est complété par un alinéa ainsi rédigé :
 3° Après l’article 14-2, il est ajouté un article 14-2-1 ainsi rédigé :
 
 <!-- p. 70 -->
-<!-- entete-page: – 70 – -->
 
 # 22
 
@@ -2316,7 +2248,6 @@ b) L’article est complété par un alinéa ainsi rédigé :
 « II. – L’assemblée générale se prononce sur la question de la suspension des cotisations au fonds de travaux lorsque son montant excède le montant du budget prévisionnel mentionné à l’article 14-1. Lorsqu’un plan pluriannuel de travaux a été adopté par l’assemblée générale, celle-ci se prononce sur cette suspension lorsque le montant du fonds de travaux excède, en outre, 50 % du montant des travaux prévus dans le plan adopté.
 
 <!-- p. 71 -->
-<!-- entete-page: – 71 – -->
 
 # 32
 
@@ -2359,7 +2290,6 @@ II. – Le code de la construction et de l’habitation est ainsi modifié :
 a) Après le 5° du II sont insérés deux alinéas ainsi rédigés :
 
 <!-- p. 72 -->
-<!-- entete-page: – 72 – -->
 
 # 42
 
@@ -2414,7 +2344,6 @@ IV. – Au 1° bis de l’article 2374 du code civil et à l’article 3 de la l
 V. – Les dispositions du présent article entrent en vigueur :
 
 <!-- p. 73 -->
-<!-- entete-page: – 73 – -->
 
 # 55
 
@@ -2455,7 +2384,6 @@ I. – Dans les conditions prévues à l’article 38 de la Constitution, le Gou
 Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de l’ordonnance.
 
 <!-- p. 74 -->
-<!-- entete-page: – 74 – -->
 
 # 3
 
@@ -2492,7 +2420,6 @@ CHAPITRE II
 Le premier alinéa de l’article L. 2122-1 du code général de la propriété des personnes publiques est complété par une phrase ainsi rédigée :
 
 <!-- p. 75 -->
-<!-- entete-page: – 75 – -->
 
 # 2
 
@@ -2545,7 +2472,6 @@ L’article L. 101-2 du code de l’urbanisme est ainsi modifié :
 3° La qualité urbaine ainsi que la préservation et la reconquête de la biodiversité et de la nature en ville ;
 
 <!-- p. 76 -->
-<!-- entete-page: – 76 – -->
 
 # 8
 
@@ -2598,7 +2524,6 @@ II. – Le code de l’urbanisme, dans sa rédaction issue des ordonnances n° 2
 1° L’article L. 123-1 est complété par un alinéa ainsi rédigé :
 
 <!-- p. 77 -->
-<!-- entete-page: – 77 – -->
 
 # 10
 
@@ -2641,7 +2566,6 @@ II. – Le code de l’urbanisme, dans sa rédaction issue des ordonnances n° 2
 a) Au quatrième alinéa, après les mots : « de lutte contre l’étalement urbain », sont ajoutés les mots : « permettant d’atteindre l’objectif de réduction du rythme de l’artificialisation des sols fixé par le schéma de cohérence territoriale ou, en l’absence de schéma de cohérence territoriale, par le schéma régional d’aménagement, de développement durable et d’égalité des territoires, le schéma d’aménagement régional, le plan d’aménagement et de développement durable de la Corse ou le schéma directeur de la région Ile-de-France. » ;
 
 <!-- p. 78 -->
-<!-- entete-page: – 78 – -->
 
 # 20
 
@@ -2680,7 +2604,6 @@ IV. – Afin d’assurer l’intégration de l’objectif de réduction de l’a
 1° Si le schéma régional d’aménagement, de développement durable et d’égalité des territoires en vigueur ne satisfait pas à l’objectif mentionné au septième alinéa de l’article L. 4251-1 du code général des collectivités territoriales, dans sa rédaction résultant du 1° du I du présent article, sa modification selon la procédure définie au I de l’article L. 4251-9 du même code doit être engagée dans un délai de six mois à compter de l’entrée en vigueur de la présente loi ou dans un délai compatible avec l’évolution engagée, le cas échéant, en application de l’article L. 4251-10 du même code ;
 
 <!-- p. 79 -->
-<!-- entete-page: – 79 – -->
 
 # 29
 
@@ -2703,7 +2626,6 @@ IV. – Afin d’assurer l’intégration de l’objectif de réduction de l’a
 6° Une modification du plan local d’urbanisme doit être engagée dans les conditions prévues aux articles L. 153-45 à L. 153-48 du code de l’urbanisme dans un délai de trois mois à compter de l’entrée en vigueur du schéma de cohérence territoriale, modifié selon la procédure décrite au 5° du V du présent article. En l’absence de schéma de cohérence territoriale, la modification du plan local d’urbanisme doit être engagée dans un délai de trois mois à compter de l’entrée en vigueur du schéma régional d’aménagement, de développement durable et d’égalité des territoires ou du plan d’aménagement et de développement durable de la Corse ou du schéma d’aménagement régional ou du schéma directeur de la région Ile-de-France, modifié pour intégrer l’objectif mentionné aux 1°, 2° et 3° du I et au 1° du II du présent article ou, lorsque ce document satisfait déjà à cet objectif, dans un délai de trois mois à compter de l’entrée en vigueur de la présente loi ;
 
 <!-- p. 80 -->
-<!-- entete-page: – 80 – -->
 
 # 34
 
@@ -2714,7 +2636,6 @@ IV. – Afin d’assurer l’intégration de l’objectif de réduction de l’a
 8° Si le schéma régional d’aménagement, de développement durable et d’égalité des territoires, le plan d’aménagement et de développement durable de la Corse, le schéma d’aménagement régional, le schéma directeur de la région Île-de-France n’a pas intégré l’objectif mentionné aux 1°, 2° et 3° du I et au 1° du II dans un délai de dix-huit mois, le schéma de cohérence territorial, ou, en l’absence de schéma de cohérence territoriale ayant intégré l’objectif mentionné au 2° du II du présent article dans le délai prescrit au 5° du présent IV, le plan local d’urbanisme, la carte communale ou le document en tenant lieu, intègre directement, selon les modalités prévues aux 5°, 6° et 7° du présent IV, l’objectif de réduction d’artificialisation des sols pour les dix années suivant l’entrée en vigueur de la loi n°        , qui ne peut pas dépasser la moitié de la consommation d’espace réelle observée sur les dix dernières années précédant l’entrée en vigueur de cette loi.
 
 <!-- p. 81 -->
-<!-- entete-page: – 81 – -->
 
 # 36
 
@@ -2757,7 +2678,6 @@ Après le titre II du livre II de la deuxième partie du code général des coll
 « Le rapport et l’avis du conseil municipal ou de l’assemblée délibérante font l’objet d’une publication dans les conditions prévues au dernier alinéa de l’article L. 2131-1.
 
 <!-- p. 82 -->
-<!-- entete-page: – 82 – -->
 
 # 9
 
@@ -2794,7 +2714,6 @@ Après le IV de l’article L. 752-6 du code de commerce, il est ajouté un V ai
 « 2° Le type d’urbanisation du secteur et la continuité du projet avec le tissu urbain existant ;
 
 <!-- p. 83 -->
-<!-- entete-page: – 83 – -->
 
 # 6
 
@@ -2849,7 +2768,6 @@ I. – Le code de l’urbanisme est ainsi modifié :
 « 2° L’identification des occupants de la zone d’activité économique ;
 
 <!-- p. 84 -->
-<!-- entete-page: – 84 – -->
 
 # 10
 
@@ -2884,7 +2802,6 @@ I. – Le code de l’urbanisme est ainsi modifié :
 « Lorsque le ou les propriétaires n’ont pas manifesté dans un délai de trois mois la volonté de se conformer à la mise en demeure ou lorsque les travaux de réhabilitation n’ont pas débuté dans un délai d’un an, l’expropriation des locaux peut être engagée, dans les conditions prévues par le code de l’expropriation pour cause d’utilité publique, au profit de l’État, de la commune, de l’établissement public de coopération intercommunale ou d’un établissement public d’aménagement créé en application des articles L. 321-14 ou L. 326-1.
 
 <!-- p. 85 -->
-<!-- entete-page: – 85 – -->
 
 # 18
 
@@ -2921,7 +2838,6 @@ I. – Le livre Ier du code de la construction et de l’habitation, dans sa ré
 « Art. L. 122-1-1. – Préalablement aux travaux de construction d’un bâtiment, il est réalisé une étude du potentiel de changement de destination et d’évolution futurs de celui-ci. La personne morale ou physique chargée de la réalisation de cette étude remet au maître d’ouvrage un document attestant sa réalisation. Le maître d’ouvrage transmet cette attestation au ministre en charge de la construction avant le dépôt de la demande de permis de construire.
 
 <!-- p. 86 -->
-<!-- entete-page: – 86 – -->
 
 # 4
 
@@ -2966,7 +2882,6 @@ Dans les conditions prévues à l’article 38 de la Constitution, le Gouverneme
 4° Rationaliser les procédures d’autorisation prévues dans le code de l’urbanisme et le code de l’environnement pour accélérer les projets sur des terrains déjà artificialisés, dans les périmètres d’opérations de revitalisation des territoires, de grandes opérations d’urbanisme ou d’opérations d’intérêt national.
 
 <!-- p. 87 -->
-<!-- entete-page: – 87 – -->
 
 # 6
 
@@ -3001,7 +2916,6 @@ I. – Après l’article L. 215-4 du code de l’urbanisme, il est inséré un 
 « Art. L. 215-4-1. – Le droit de préemption prévu à l’article L. 215-4 est applicable à l’intérieur des zones fixées par l’autorité administrative en application de l’article L. 142-1, dans sa rédaction antérieure à la loi n° 85-729 du 18 juillet 1985 relative à la définition et à la mise en œuvre de principes d’aménagement et aux textes pris pour son application, qui n’ont pas été intégrées dans les zones de préemption pouvant être instituées par délibération du conseil départemental au titre des espaces naturels sensibles.
 
 <!-- p. 88 -->
-<!-- entete-page: – 88 – -->
 
 # 3
 
@@ -3042,7 +2956,6 @@ I. – Dans les conditions prévues à l’article 38 de la Constitution, le Gou
 4° Pour celles des zones exposées au recul du trait de côte dans lesquelles la réalisation de constructions, installations et aménagements serait autorisée sous réserve de leur démolition à terme, de prévoir les conditions et modalités selon lesquelles cette démolition est organisée ;
 
 <!-- p. 89 -->
-<!-- entete-page: – 89 – -->
 
 # 6
 
@@ -3081,7 +2994,6 @@ L’article L. 230-5-6 du code rural et de la pêche maritime est complété par
 « Sous réserve de respecter des conditions fixées par voie réglementaire garantissant l’équilibre nutritionnel des repas servis et le respect d’exigences adaptées aux besoins des usagers, et notamment à l’âge des enfants pour la restauration scolaire, à titre expérimental les collectivités territoriales volontaires proposent quotidiennement dans les services de restauration collective dont elles ont la charge le choix d’un menu végétarien.
 
 <!-- p. 90 -->
-<!-- entete-page: – 90 – -->
 
 # 3
 
@@ -3126,7 +3038,6 @@ II. – Le 3° du I entre en vigueur le 1er janvier 2023.
 # 8
 
 <!-- p. 91 -->
-<!-- entete-page: – 91 – -->
 
 # 9
 
@@ -3167,7 +3078,6 @@ II. – L’article L. 3231-1 du code de la santé publique est ainsi modifié :
 III. – Les I et II entrent en vigueur le 1er juillet 2023.
 
 <!-- p. 92 -->
-<!-- entete-page: – 92 – -->
 
 CHAPITRE II
 
@@ -3202,7 +3112,6 @@ Un décret définit une trajectoire annuelle de réduction des émissions de pro
 Le chapitre III du titre II du code des douanes est complété par un article 59 quindecies ainsi rédigé :
 
 <!-- p. 93 -->
-<!-- entete-page: – 93 – -->
 
 # 2
 
@@ -3233,7 +3142,6 @@ I. – L’article 60 de la loi n° 2005-882 du 2 août 2005 en faveur des petit
 1° Au deuxième alinéa du 3° du II, après le mot : « filières », sont insérés les mots : « valorise des modes de production et d’exploitation respectueux de l’environnement et de la biodiversité, tels que l’agroécologie, lorsqu’il s’agit de filières alimentaires et » ;
 
 <!-- p. 94 -->
-<!-- entete-page: – 94 – -->
 
 # 3
 
@@ -3282,7 +3190,6 @@ II. – L’article L. 1252-5 du code des transports est ainsi modifié :
 « Sont considérés comme durables, au sens du présent article, les atteintes susceptibles de durer au moins dix ans.
 
 <!-- p. 95 -->
-<!-- entete-page: – 95 – -->
 
 # 9
 
@@ -3343,7 +3250,6 @@ III. – Le livre II du code de l’environnement est complété par un titre II
 « Art. L. 230-1. – Le fait, en violation manifestement délibérée d’une obligation particulière de prudence ou de sécurité prévue par la loi ou le règlement, d’émettre dans l’air, de jeter, déverser ou laisser s’écouler dans les eaux superficielles, souterraines ou les eaux de la mer dans la limite des eaux territoriales, directement ou indirectement, une ou des substances dont l’action ou les réactions entraînent des effets nuisibles graves et durables sur la santé, la flore, la faune, à l’exception des dommages visés aux articles L. 218-73 et L. 432-2, ou des modifications graves du régime normal d’alimentation en eau, est puni de cinq ans d’emprisonnement et d’un million d’euros d’amende, ce montant pouvant être porté jusqu’au quintuple de l’avantage tiré de la commission de l’infraction.
 
 <!-- p. 96 -->
-<!-- entete-page: – 96 – -->
 
 # 14
 
@@ -3378,7 +3284,6 @@ III. – Le livre II du code de l’environnement est complété par un titre II
 « Constituent également un écocide les infractions prévues au II de l’article L. 173-3 et à l’article L. 230-2 lorsqu’elles sont commises en ayant connaissance du caractère grave et durable des dommages sur la santé, la flore, la faune ou la qualité de l’air, de l’eau ou des sols, susceptibles d’être induits par les faits.
 
 <!-- p. 97 -->
-<!-- entete-page: – 97 – -->
 
 # 22
 
@@ -3419,7 +3324,6 @@ Le titre III du livre II du code de l’environnement est complété par un arti
 « 1° Le tribunal peut également imposer au condamné de procéder à la restauration du milieu naturel dans le cadre de la procédure prévue par l’article L. 173-9 ;
 
 <!-- p. 98 -->
-<!-- entete-page: – 98 – -->
 
 # 4
 

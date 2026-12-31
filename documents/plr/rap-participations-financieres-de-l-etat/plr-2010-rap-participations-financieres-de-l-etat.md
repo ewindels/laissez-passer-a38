@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -93,7 +92,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -108,7 +106,6 @@ a) tout produit des cessions par l’État de titres, parts ou droits de sociét
 a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de  l’État ; b) les dotations au Fonds de réserve pour les retraites ; c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; d) les achats et souscriptions de titres, parts ou droits de sociétés ; e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au  a) du 1° (recettes) ainsi qu’aux b) et au c) du 2° (dépenses).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -140,7 +137,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -169,7 +165,6 @@ Le Commissaire aux participations de l’État, à ce titre directeur général 
 \2. Le reversement de produits de cession d’actifs détenus par l’intermédiaire d’entreprises ou d’entités contrôlées par l’État : lorsque la cession d’un actif est opérée par une entreprise contrôlée par l’État, le reversement de la recette sur le compte est possible mais doit soit être expressément autorisé par les organes sociaux, soit faire l’objet d’une disposition législative ; cette recette doit avoir une relation directe avec cette cession et ne pas constituer une opération de gestion courante à l’image du versement d’un dividende.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 #### 3. Les reversements de dotations en capital, produits de réduction de capital ou de liquidation.
 
@@ -214,7 +209,6 @@ Ligne 03 :
 Le reversement de dotation en capital et de produits de réduction de capital ou de liquidation, pour un total de 318,5 M€, correspond à la réduction de capital de GIAT Industries (300 M€) et de la SOFIRAD (18,5 M€).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 11 -->
 
 Ligne 04 :
 
@@ -249,7 +243,6 @@ Les produits proviennent essentiellement de versements des programmes du budget 
 En outre, 60 M€ ont été versés depuis le programme « Entretien des bâtiments de l’État » de la mission « Gestion des finances publiques et des ressources humaines » en vue d’effectuer une dotation en capital à la SOVAFIM.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -272,7 +265,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -291,7 +283,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -310,7 +301,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 731
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État Programme n° 731 17 -->
 
 ### PROGRAMME 731
 
@@ -327,7 +317,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -362,7 +351,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 ### INDICATEUR 2.2 Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -409,7 +397,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -448,7 +435,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -468,7 +454,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -509,7 +494,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 731 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -536,7 +520,6 @@ Action n°04 (6,07%)
 Action n°05 (0,00%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -569,7 +552,6 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -619,7 +601,6 @@ Industrie de défense : Entités comptabilisées par intégration globale : DCI,
 Infrastructures de Transport : Entités comptabilisées par intégration globale : ADP, Aéroports de province (Bordeaux, Lyon, Nice, Toulouse et Montpellier), ATMB, SFTRF, CNA, Grands Ports Maritimes (du Havre, de Rouen, de Bordeaux, de Nantes, de Dunkerque, de Marseille), Ports autonomes (de Paris, de la Guadeloupe et de La Rochelle) et RFF – Entité comptabilisée par mise en équivalence : aéroport de Bâle-Mulhouse (50,00 %).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Transport : Entités comptabilisées par intégration globale : SNCF et RATP – Entité comptabilisée par mise en équivalence : Air France KLM (15,95 %).
 
@@ -667,7 +648,6 @@ Résultats sectoriels
 Hors effets de périmètre suite à la sortie de Gaz de France (- 1,7 Md€), et effet non récurrent 2008 de RFF (- 9,1 Md€) et de Charbonnage de France (- 2,5 Md€), le résultat net combiné connaît une baisse de l’ordre de 27 %. Cette baisse est principalement due à la mauvaise conjoncture sur les secteurs Transports et Autres industries avec la baisse du résultat net de la SNCF (- 1,6 Md€) et de Renault (- 0,6 Md€) ainsi que dans le secteur Industrie de défense avec la baisse de EADS et Thalès. A noter enfin l’amélioration du résultat net de France Télévisions qui fait nettement progresser le ratio du secteur Médias.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 27 -->
 
 ### INDICATEUR 1.3 : Marge opérationnelle
 
@@ -731,7 +711,6 @@ Résultats sectoriels
 L’augmentation du ratio global de soutenabilité de l’endettement s’explique principalement par la progression de la dette nette chez EDF et chez SNCF. La principale baisse concerne le secteur Infrastructures de transport et est due à une progression de l’EBITDA plus importante que celle de la dette nette.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### INDICATEUR 1.5 : Distribution de dividendes
 
@@ -770,7 +749,6 @@ Indicateur 1.4 : La soutenabilité de l’endettement s’est dégradée passant
 Indicateur 1.5 : La différence entre prévision et réalisation est essentiellement due à un tout premier versement de 200 M€ de l’Agence française de développement ainsi qu’à des résultats meilleurs que prévus pour EDF et France Télécom.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 29 -->
 
 ### OBJECTIF n° 2 : Assurer le succès des opérations de cessions des participations financières
 
@@ -817,7 +795,6 @@ Source des données :Avis publiés par la Commission des participations et des t
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Commentaires techniques
 
@@ -838,7 +815,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 - pour 2010 : la cession de 67 % de la Caisse de développement de la Corse (CADEC). La Commission des participations et des transferts (CPT) a émis un avis favorable sur le choix des acquéreurs et le montant négocié de la cession correspond à la valeur fixée par la CPT.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -864,7 +840,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p032-t184 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -908,7 +883,6 @@ Le solde du CAS PFE à la fin de 2010 est égal au solde du programme 731 (1 889
 Un arrêté de report du 4 mars 2011 a réparti ces 2 143 M€ : 1 889 M€ sur le programme 731 et 254 M€ sur le programme 732.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -945,7 +919,6 @@ Les opérations de l’année 2010 intéressent principalement les entreprises s
 - Fonds européen de stabilité financière (FESF) : l'État a décidé de souscrire à l’augmentation de capital de la société anonyme de droit Luxembourgeois à hauteur de 3,8 M€. Sa quote-part est de 20,38 %. Cette société est un Special Purpose Vehicle (« véhicule spécial » ou Fonds commun de créances) approuvé par les 27 états membres de l'Union européenne le 9 mai 2010, visant à préserver la stabilité financière en Europe en fournissant une assistance financière aux États de la zone euro en difficulté économique.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En outre, l’action a contribué au financement d’opérations de nature exceptionnelle :
 
@@ -989,7 +962,6 @@ Ces opérations intéressent principalement les entreprises suivantes :
 Luxembourgeois, l’État contribué à hauteur de 6 317 € à la constitution de la société, représentant 20,38 % de son capital.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
 <!-- tableau id=p035-t178 pages=35 -->
 - **Titre** : ACTION n° 04 : Autres investissements financiers de nature patrimoniale
@@ -1042,7 +1014,6 @@ Cette dépense de 5 € correspond aux frais liés à la cession des actions Tec
 # PROGRAMME 732
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 37 -->
 
 ### PROGRAMME 732
 
@@ -1059,7 +1030,6 @@ Cette dépense de 5 € correspond aux frais liés à la cession des actions Tec
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1082,7 +1052,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 ### INDICATEUR 1.2 Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1115,7 +1084,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1144,7 +1112,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 41 -->
 
 <!-- tableau id=p041-t236 pages=41 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1162,7 +1129,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 (*) y.c. FDC et ADP
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1189,7 +1155,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Désendettement de l’État et d’établissements publics de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 732 43 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1203,7 +1168,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1216,7 +1180,6 @@ Le responsable du programme est le Commissaire aux participations de l’État, 
 ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1273,7 +1236,6 @@ Sources des données : Bloomberg, Consensus Forecast et Agence France Trésor (A
 En l’absence d’opérations de désendettement, les réalisations 2010 des deux indicateurs sont nulles.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1293,7 +1255,6 @@ En l’absence d’opérations de désendettement, les réalisations 2010 des de
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 47 -->
 
 <!-- tableau id=p047-t184 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1334,7 +1295,6 @@ Le solde du CAS PFE à la fin de 2010 est égal au solde du programme 731 (1 889
 Un arrêté de report du 4 mars 2011 a réparti ces 2 143 M€ : 1 889 M€ sur le programme 731 et 254 M€ sur le programme 732.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 

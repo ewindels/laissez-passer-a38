@@ -46,7 +46,6 @@ par M. Bruno LE MAIRE Ministre de l’économie, des finances et de la souverain
 et par M. Thomas CAZENAVE Ministre délégué chargé des comptes publics
 
 <!-- p. 4 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### TABLE DES MATIÈRES
 
@@ -79,7 +78,6 @@ et par M. Thomas CAZENAVE Ministre délégué chargé des comptes publics
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- sommaire -->
 - ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE — p. 51
@@ -96,12 +94,10 @@ et par M. Thomas CAZENAVE Ministre délégué chargé des comptes publics
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Un effort de maîtrise des dépenses a permis d’atténuer les effets du ralentissement économique sur les recettes fiscales
 
@@ -128,7 +124,6 @@ Enfin, plusieurs annexes valorisant les données issues de la comptabilité gén
 -la balance générale des comptes de l’État qui retrace l’ensemble des balances d’entrée, débits, crédits et balances de sorties inscrits dans les comptes au 31 décembre de l’année à laquelle la loi se rapporte.
 
 <!-- p. 8 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Un dispositif innovant de datavisualisation des comptes de l’État a été déployé sur le site budget.gouv.fr pour permettre de prendre plus facilement connaissance de leur contenu. Il donne accès à une version illustrée du bilan et du compte de résultat de l’État, ainsi qu’à une lecture par missions.
 
@@ -139,7 +134,6 @@ L’année 2023 est caractérisée par une normalisation de l’exécution des d
 [^1]: 1 L’agrégat « Périmètre des dépenses de l’État » (PDE) est défini à l’article 10 de la loi de programmation des finances publiques pour les années 2023 à 2027.
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 # 1. Le déficit public s’établit à 5,5 % en 2023 mais le ratio de dette publique diminue
 
@@ -150,14 +144,12 @@ En 2023, l’économie mondiale a ralenti : la croissance mondiale a atteint + 3
 En 2023, l’économie française a connu une croissance de + 0,9 % (après + 2,5 % en 2022). Ce chiffre est très proche de la prévision du projet de loi de finances (PLF) 2023 (+ 1,0 %). L’économie française a bien résisté à l’accumulation des chocs (crise énergétique, inflation élevée et hausse des taux d’intérêts), en dépit d’un ralentissement au second semestre. La croissance a été portée par le dynamisme du commerce extérieur et de l’investissement des entreprises. Malgré la hausse des taux d’intérêt, l’investissement des entreprises a continué de croître rapidement (+ 2,7 %), porté en particulier par la forte hausse des investissements liés à la transition numérique ; à l’inverse, l’investissement des ménages (en baisse de 5,1 %) a été très affecté par l’impact du durcissement des conditions de financement sur la construction neuve et les transactions dans l’ancien. En dépit de l’environnement international peu porteur, les exportations (+ 1,5 %) ont été nettement mieux orientées que les importations (- 0,1 %), grâce notamment au rebond des livraisons d’Airbus. Enfin, la consommation des ménages a augmenté de 0,6 %, retrouvant un peu d’allant au second semestre dans un contexte de reflux progressif de l’inflation. Le marché du travail est resté bien orienté en 2023. Ainsi, en moyenne annuelle, 280 000 emplois salariés ont été créés. Depuis la fin 2019, l’économie française a créé 1,3 million d’emplois salariés. Le taux de chômage s’établit à 7,5 % au quatrième trimestre 2023 et reste proche de son niveau le plus bas depuis 40 ans, en hausse de +0,4 point sur un an mais en baisse de -0,7 point par rapport à fin 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 L’inflation a reflué tout au long de l’année et a atteint + 4,9 % en moyenne annuelle en 2023 (après + 5,2 %). Après le choc initial sur les prix de l’énergie en 2022, l’inflation s’est progressivement transmise aux autres composantes de l’indice des prix à la consommation. En 2023, elle a ainsi été largement portée par les prix des produits alimentaires et des services. L’inflation a atteint son pic en début d’année (+ 6,3 % en février en glissement annuel) puis a connu une trajectoire décroissante tout au long de l’année, pour s’établir à + 3,7 % en glissement annuel en décembre. L’action du Gouvernement a permis de préserver les revenus des ménages et les marges des entreprises. Le pouvoir d’achat des ménages a ainsi progressé en 2023 (+ 0,8 %) grâce aux mesures visant à limiter le choc d’inflation, en particulier le bouclier tarifaire, et à la bonne tenue du marché du travail. Le taux de marge des entreprises a atteint 32,7 % : elles ont en particulier bénéficié en 2023 de la première tranche de suppression de la CVAE. 1.3. Le déficit public atteint 5,5 % du PIB, et le ratio de dette publique se replie
 
 En 2023, le déficit de l’ensemble des administrations publiques atteint 5,5 % du PIB, après 4,8 % du PIB en 2022. Cette évolution intervient après une amélioration significative du déficit public depuis 2020, où il s’établissait à 8,9 % du PIB. Le ralentissement de la croissance explique à hauteur de 0,3 point de PIB la hausse du déficit public en 2023. Cet effet de la conjoncture est proche de ce qui était attendu dans la LPFP 2023-2027 (0,2 point de PIB). En effet, bien que la croissance ait résisté en 2023 et demeure proche des prévisions retenues pour la LFI 2024 et la LPFP 2023-2027 (0,9 % contre 1,0 % prévu), elle évolue à un rythme inférieur à celui de la croissance potentielle (+ 1,35 %). L’augmentation du déficit par rapport à 2022 s’explique également par une baisse de près de 0,5 point de PIB du solde structurel, celui-ci passant à - 4,6 % en 2023. Cette dégradation du solde structurel résulte du faible dynamisme des recettes qui est lié principalement à une évolution spontanée des prélèvements obligatoires nettement plus faible que la croissance en valeur du PIB. Cet effet a été, pour une grande part, compensé par l’extinction progressive des mesures exceptionnelles mises en place pour faire face à la crise sanitaire puis à la hausse du prix de l’énergie, et par le reflux de la charge de la dette liée aux titres indexés sur l’inflation. L’écart entre le solde 2023 publié par l’INSEE et celui inscrit en LPFP 2023-2027 s’élève au total à - 15 Md€. Cet écart s’expliquerait à hauteur de - 4 Md€ par le changement de méthodologie lié au passage des comptes nationaux en base 2020 opéré par l’INSEE. Cet impact sur le solde public est principalement dû à la sortie de l’Etablissement de retraite additionnelle de la fonction publique (ERAFP), structurellement excédentaire, du champ des administrations publiques. Ce seul reclassement a conduit à une dégradation du déficit public d’environ -2,6 Md€ en 2023. Hors l’effet estimé du changement de base des comptes nationaux, l’écart s’élève donc à - 11 Md€. Il s’explique principalement par un niveau de recettes de prélèvements obligatoires inférieur aux prévisions (environ - 21 Md€). En outre, les dépenses des collectivités locales ont été plus dynamiques qu’anticipé dans la LPFP (- 4 Md€ d’effet sur le solde public). En sens inverse, les dépenses ont été moindres qu’anticipé sur le budget de l’État (environ + 6 Md€ d’effet sur le solde public) et des organismes divers d’administration centrale (+ 2 Md€ sur le solde public). Par ailleurs, les recettes hors prélèvements obligatoires ont été plus élevées que prévu (environ + 5 Md€ sur l’ensemble des administrations publiques, sans inclure les effets du changement de base). Au total, l’écart entre le solde résultant de l’exécution 2023 et le solde inscrit dans la LPFP 2023-2027 est de - 0,6 point de PIB, dont - 0,49 point de PIB en termes de solde structurel. En corrigeant des effets du changement de base des comptes nationaux (- 0,14 point de PIB), afin de comparer les résultats dans le même référentiel de comptabilité nationale, l’écart de solde structurel à prendre en considération par rapport aux objectifs de la LPFP est à - 0,35 point de PIB potentiel.
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p011-t081 pages=11 -->
 | Solde des administrations publiques (Md€) | 2022 | 2023 |
@@ -182,7 +174,6 @@ En 2023, le déficit de l’ensemble des administrations publiques atteint 5,5 %
 en diminution par rapport à 2022 où elle s’établissait à 111,9 % du PIB. Malgré le niveau du déficit public, le ratio de dette baisse en raison de la vigueur de la croissance nominale (+ 6,2 % en 2023).
 
 <!-- p. 12 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## 2. Une détérioration du déficit par rapport aux prévisions de la loi de fin de gestion expliquée par le ralentissement économique
 
@@ -197,7 +188,6 @@ Par rapport à la loi de finances de fin de gestion, le déficit budgétaire con
 Le résultat patrimonial de l'exercice 2023 s’améliore de 33,0 Md€ par rapport à l’exercice 2022 pour s’établir à - 124,9 Md€. Cette évolution s’explique essentiellement par une baisse significative des charges nettes (- 34,1 Md€), les produits régaliens nets demeurant relativement stables (- 1,0 Md€). La diminution des charges nettes est principalement liée à celle des charges financières nettes (- 21,6 Md€) et des charges de fonctionnement nettes (- 8,2 Md€).
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p013-t097 pages=13 -->
 - **Titre** : Compte de résultat 2023
@@ -229,7 +219,6 @@ Les produits régaliens nets s’élèvent à 315,9 Md€ (- 1,0 Md€ par rappo
 - la taxe intérieure de consommation sur les produits énergétiques (- 1,4 Md€) à la suite de la hausse des transferts à l'Agence de financement des infrastructures de transport de France.
 
 <!-- p. 14 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Cette diminution des produits fiscaux nets est atténuée notamment par la hausse du produit brut des droits de mutation à titre gratuit (+ 2,5 Md€).
 
@@ -270,7 +259,6 @@ La trésorerie active diminue fortement en 2023 (- 46,7 Md€) du fait notamment
 Le passif de l’État augmente de 128,9 Md€, principalement en raison de la progression des dettes financières (+ 149,0 Md€), consécutive à l’augmentation des titres négociables à moyen et long termes (+ 125,5 Md€) et des intérêts courus et assimilés (+ 7,4 Md€). Cette augmentation du passif est inférieure de 29,6 Md€ à celle constatée entre 2021 et 2022 (+ 158,5 Md€).
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les dettes non financières enregistrent une diminution de 13,6 Md€ par rapport à fin 2022, principalement sous l’effet de la forte baisse des primes constatées sur les émissions d’obligations assimilables du Trésor.
 
@@ -293,7 +281,6 @@ Pour l’exercice 2023, le résultat patrimonial s’établit à - 124,9 Md€, 
 Le graphique ci-dessous illustre le poids de la dette dans le passif de l’État. La situation nette, qui constitue la différence entre l’actif et le passif de l’État, se dégrade de 117,1 Md€ entre 2022 et 2023.
 
 <!-- p. 16 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le tableau ci-dessous illustre le poids de la dette financière de l’État dans la dette publique au sens du Traité de Maastricht (toutes administrations confondues). La dette financière de l’État constitue, en effet, l’essentiel de la dette publique, qui comprend également la dette des autres administrations publiques (organismes divers d’administration centrale, administrations publiques locales et administrations de sécurité sociale), des éléments de trésorerie passive de l’État, dont les dépôts des correspondants du Trésor, ainsi que les dettes de l’État à l’égard d’organismes tiers.
 
@@ -312,7 +299,6 @@ Le compte général de l’État recense les engagements hors bilan donnés par 
 Le graphique ci-après présente l’évolution comparée des soldes d’exécution des lois de finances, des résultats patrimoniaux ainsi que des déficits constatés en comptabilité nationale pour les exercices 2021 à 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 2.3. Un déficit en comptabilité nationale moins prononcé que le déficit budgétaire, en raison des opérations financières
 
@@ -328,7 +314,6 @@ L’écart entre les deux soldes recouvre tout d’abord les opérations budgét
 - Enfin, la restitution à l’État, en 2023, par BPI France Participations, de dotations en numéraire d’actions EDF accordées en 2018 et 2020 n’est pas reprise en comptabilité nationale pour un effet de - 3,5Md€. Cette décision résulte du fait que les dotations initiales de l’État vers l’établissement n’avaient pas non plus été comptabilisées. De même, la rebudgétisation des opérations de stabilisation des taux d’intérêt de prêts à l’export, auparavant gérées par Natixis, s’accompagne d’un transfert de trésorerie qui n’est pas repris en recette en comptabilité nationale (- 0,8 Md€).
 
 <!-- p. 18 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### Les corrections au titre des droits constatés
 
@@ -358,7 +343,6 @@ Les comptabilités budgétaire et nationale diffèrent également dans l’enreg
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 # 3. Un niveau de recettes inférieur aux prévisions en raison du ralentissement économique
 
@@ -375,14 +359,12 @@ Les recettes de la taxe sur la valeur ajoutée nette sont en moins-value de -1,4
 Les autres recettes fiscales nettes sont en légère moins-value à hauteur de -0,8 Md€ par rapport à la LFG 2023. Cet écart résulte principalement de la moins-value constatée sur les recettes de la contribution sur la rente infra-marginale de la production d’électricité (-2,2 Md€), qui est en partie atténuée par la hausse des droits de mutation à titre gratuit (DMTG ; +1,4 Md€) en raison d’une dynamique favorable et de plusieurs opérations exceptionnelles.
 
 <!-- p. 20 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Par rapport à l’exécution 2022, les recettes fiscales nettes sont en baisse de 7,4 Md€. Cette baisse s’explique pour moitié par leur évolution spontanée (- 3,6 Md€), dès lors que le ralentissement de la croissance du bénéfice fiscal 2022 a généré un repli des recettes d’impôt sur les sociétés par rapport à 2022, malgré l’impact positif des mesures nouvelles.
 
 Les mesures nouvelles, de périmètre et de transfert, expliquent l’autre moitié (- 3,7 Md€) de la baisse des recettes fiscales nettes par rapport à 2022. Les recettes de TVA nette sont affectées par de nouveaux transferts (- 8,7 Md€), notamment au profit des collectivités territoriales en compensation de la suppression progressive de la contribution sur la valeur ajoutée des entreprises (CVAE), tandis que la disparition définitive du crédit d’impôt pour la compétitivité et l’emploi (CICE) a contribué à atténuer la baisse des recettes d’impôt sur les sociétés (+ 5,8 Md€).
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 3.2. Les recettes non fiscales baissent également de 1,4 Md€ par rapport à la LFG
 
@@ -393,7 +375,6 @@ Les recettes non fiscales sont en baisse par rapport à la prévision sous-jacen
 - une baisse des produits de la vente de biens et services (-0,3 Md€) en raison de moindres recettes issues des quotas carbone (-0,1 Md€) et de moindres remboursements par l’Union européenne des frais d’assiette et de perception des impôts et taxes perçus au profit de son budget (-0,1 Md€) en lien avec le ralentissement du commerce international en fin d’année.
 
 <!-- p. 22 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 3.3. Le solde des comptes spéciaux est en légère dégradation par rapport à la LFG
 
@@ -410,7 +391,6 @@ Cette dépréciation est principalement portée par le solde des comptes de conc
 - le CCO « Soutien financier au commerce extérieur » (-0,2 Md€), en lien avec des dépenses plus élevées que prévu.
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 # 4. Des dépenses nettes contenues malgré les aléas économiques et géopolitiques
 
@@ -445,7 +425,6 @@ Cette norme permet d’appréhender les dépenses sur lesquelles des arbitrages 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.1. Des mesures de régulation ont été mises en œuvre face aux aléas
 
@@ -472,7 +451,6 @@ Sur les crédits ministériels du budget général, l’exécution est inférieu
 En gestion, le taux de mise en réserve a été maintenu à un niveau différencié, avec un taux réduit de 0,5 % pour les crédits de masse salariale mais aussi pour les programmes portant des prestations sociales peu modulables, afin de la positionner pour l’essentiel sur des dépenses pilotables.
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.3. Des reports de crédits en baisse depuis 2022
 
@@ -495,7 +473,6 @@ Après un pic significatif lié à la crise sanitaire, le niveau des reports de 
 En rupture avec les gestions antérieures, la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 a été votée avec un solde d’annulations nettes sur le PDE.
 
 <!-- p. 26 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Sur les crédits des ministères, les annulations brutes se sont élevées à - 5,2 Md€ en AE et CP, principalement sur les missions :
 
@@ -530,7 +507,6 @@ Les ouvertures brutes se sont élevées à + 5,9 Md€ sur le PDE, principalemen
 - « Immigration, asile et intégration » (+ 339 M€ en AE et CP) afin de couvrir les dépenses d’accueil et d’hébergement des réfugiés d’Ukraine.
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p027-t095 pages=27 -->
 - **Titre** : Détail des ouvertures et annulations (LFI, LFG)
@@ -570,7 +546,6 @@ Les ouvertures brutes se sont élevées à + 5,9 Md€ sur le PDE, principalemen
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Aux mesures exposées précédemment se sont ajoutées des mesures de gestion à caractère réglementaire. Celles-ci peuvent être classées en deux groupes.
 
@@ -601,7 +576,6 @@ Les décrets n° 2023-476 du 19 juin 2023, n° 2023-576 du 6 juillet 2023 et n°
 Le décret n° 2023-883 du 18 septembre 2023 a procédé à une annulation de crédits sur le périmètre du ministère de l'économie, des finances et de la souveraineté industrielle et numérique, dans le but de sécuriser la trajectoire budgétaire votée en loi de finances pour 2023 et s'inscrivant dans le prolongement du surgel de crédits de 1 % décidé en mai 2023. Ces annulations, d’un montant de 4,8 Md€ en AE et 5 Md€ en CP, se répartissaient sur les missions « Crédits non répartis » (0,7 Md€ en AE et CP), « Économie » (4 Md€ en AE et CP, liés à une révision à la baisse de la prévision d'exécution de l'aide visant à compenser la hausse des coûts d'approvisionnement en énergie des entreprises particulièrement affectées par les conséquences économiques et financières de la guerre en Ukraine) et le compte d’affectation spéciale « Gestion du patrimoine immobilier de l'État » (0,1 Md€ en AE et 0,3 Md€ en CP).
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### Les arrêtés d’ouverture
 
@@ -626,7 +600,6 @@ Les charges à payer, notion de comptabilité générale, recouvrent les dépens
 Les dettes fournisseurs, notion de comptabilité générale, recouvrent les dépenses pour lesquelles le service fait a été certifié et pour lesquelles la facture est parvenue, la mise en paiement n’ayant toutefois pas eu lieu avant le 31 décembre N.
 
 <!-- p. 30 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 4.5.1. Une légère baisse du montant des restes à payer 2023 de 1,8 Md€
 
@@ -647,7 +620,6 @@ La hausse est majoritairement portée par deux programmes :
 L’augmentation des restes à payer entre 2022 et 2023 porte principalement sur le programme 110 « Aide économique et financière au développement » (718 M€) en raison, d’une part, de la poursuite de la hausse des engagements des bonifications des prêts de l’Agence française de développement et, d’autre part, de la reconstitution de la contribution au Fonds vert pour le climat et au Fonds africain de développement, ce qui se traduit dans les deux cas par des autorisations d’engagement supérieures aux crédits de paiement. Sur le programme 209 « Solidarité à l’égard des pays en développement » (547 M€), les restes à payer s’expliquent principalement par le rythme de décaissement des contributions internationales, avec en particulier en 2023 la reconstitution triennale du Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMSTP), du Partenariat mondial pour l’éducation et de Gavi, l’alliance du vaccin.
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### « Écologie, développement et mobilité durables » (+ 1 Md€)
 
@@ -674,7 +646,6 @@ La baisse la plus importante des restes à payer sur cette mission est portée p
 Le montant des restes à payer sur la mission « Plan de relance » poursuit sa décroissance, passant de 17,1 Md€ en 2021 à 12,7 Md€ en 2022 et s’établit désormais à 8,6 Md€ en 2023. Cette diminution des restes à payer résulte du déploiement spécifique du Plan, dont les engagements ont été concentrés et soutenus sur 2021-2022, laissant désormais la priorité aux décaissements. Le montant des restes à payer demeure important sur le programme 362 « Ecologie » (6,0 Md€), en raison de la nature des projets portés, notamment d’investissement, qui justifie des décaissements sur plusieurs années (rénovation énergétique des bâtiments publics ; décarbonation de l’industrie, stratégie hydrogène ; mobilité du quotidien), ou de retards dans les projets liés aux conséquences des différentes crises successives (problème d’approvisionnement notamment).
 
 <!-- p. 32 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### « Travail et emploi » (- 1 Md€)
 
@@ -689,7 +660,6 @@ L’évolution des charges à payer et dettes fournisseur en 2023 est en hausse 
 Les charges à payer sont en très légère hausse de 2,3 % entre 2022 et 2023 (+ 0,3 Md€) et les dettes fournisseurs sont en hausse de 38,7 % (+ 1,2 Md€).
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### Les principales hausses se concentrent sur les missions suivantes :
 
@@ -702,7 +672,6 @@ En ce qui concerne le programme 146 « Équipement des forces », l’augmentati
 La variation à la hausse entre 2022 à 2023 porte à titre principal sur le programme 103 « Accompagnement des mutations économiques et développement de l’emploi » et, à titre accessoire, sur le programme 102 « Accès et retour à l’emploi ». Le solde relève des programmes 111 « Amélioration de la qualité de l’emploi et des relations de travail » et 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail ». La hausse d’un exercice à l’autre découle de la conjonction de deux facteurs, le plus important étant les effets de la réforme des modalités de versement à l’Agence de services et de paiement (ASP) mise en œuvre en 2023, consistant à remplacer un système de financement par avances par une facturation à terme échu. Cette réforme entraîne une augmentation « mécanique » du montant des charges à payer sur les programmes 102 et 103 puisque les dépenses relatives au mois de décembre 2023 pour les dispositifs confiés à l’ASP ont été connues et payées en janvier 2024. Ce facteur explique la quasi-totalité des écarts constatés sur le programme 102 et environ 80 % de la progression sur le programme 103. Le second facteur est plus limité et réside dans la variation des compensations d’exonération de charges sociales.
 
 <!-- p. 34 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### « Recherche et enseignement supérieur » (+ 361 M€)
 
@@ -733,7 +702,6 @@ Sur les programmes 362 « Écologie », 363 « Compétitivité » et 364 « Coh�
 L’évolution à la baisse la plus significative sur cette mission porte sur le programme 176 « Police nationale » qui, avec une diminution de 171 M€ des charges à payer, retrouve un montant comparable à celui des années antérieures à 2022.
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ###### « Solidarité, insertion et égalité des chances » (- 167 M€)
 
@@ -744,7 +712,6 @@ La baisse constatée sur les charges à payer de la mission « Solidarité, inse
 L’essentiel de la diminution est porté par le programme 109 « Aide à l’accès au logement » qui voit ses charges à payer diminuer de 139 M€. Cette forte baisse entre 2022 et 2023 s’explique par l'évolution de l'écart entre le coût de la mesure et les financements reçus pour les dispositifs d'aide personnalisée au logement (APL), d'allocation de logement à caractère social (ALS) et d'allocation au logement à caractère familial (ALF).
 
 <!-- p. 36 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p036-t238 pages=36 -->
 | (en M€) | Prévisions des lois de finances initiale et de fin de gestion | Décrets d'annulation n°2023-883 du 18 septembre 2023 | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
@@ -780,7 +747,6 @@ L’essentiel de la diminution est porté par le programme 109 « Aide à l’ac
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p037-t226 pages=37 -->
 | Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours et attributions de produits | M odifications de crédits liées à des plus-values de recettes | Recyclage d'AE | Crédits ouverts | Reports à la gestion suivante | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Consommation | Projet de loi de règlement › Ajustements de crédits › Ouvertures | Annulations |
@@ -800,7 +766,6 @@ L’essentiel de la diminution est porté par le programme 109 « Aide à l’ac
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.6. L’évolution de la masse salariale et des emplois
 
@@ -818,7 +783,6 @@ Nettes des rattachements de fonds de concours et attributions de produits, les d
 - Justice (+ 0,4 Md€ dont + 0,3 Md€ HCAS, soit + 5,84 %) ;
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Économie, finances et souveraineté industrielle et numérique (+ 0,2 Md€ dont + 0,2 Md€ HCAS, soit + 1,8 %). Ces augmentations sont à relier aux effets des lois de programmation sur les ministères régaliens et sur le ministère de l’éducation nationale, à la revalorisation historique des enseignants à la rentrée 2023.
 
@@ -833,12 +797,10 @@ Le plafond des autorisations d’emplois en LFI 2023 s’établissait à 1 961 0
 [^2]: 2 La consommation des emplois 2022 est présentée hors P340 – « Haut Conseil des finances publiques » supprimé en 2023 (6 ETPT et 2 ETP)
 
 <!-- p. 40 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le schéma d’emploi réalisé en 2023 (+ 8 975 ETP) est en ligne avec le schéma d’emploi prévu en 2023 (+8 960 ETP). L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de façon détaillée, programme par programme, dans les rapports annuels de performances.
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 En 2023, la vacance sous plafond, c’est-à-dire l’écart entre les plafonds d’emplois votés par le Parlement pour chaque ministère et la consommation effective des emplois, s’établit à 1,9 % pour l’ensemble des ministères (budget général).
 
@@ -851,14 +813,12 @@ Le solde de la mission « Plan d'urgence face à la crise sanitaire » reste tr�
 Hors plan d’urgence, le solde débiteur de la mission « Travail et Emploi » réduit de 28 M€ (de 72 M€ à 44 M€), en raison principalement d’un dynamisme moindre qu’attendu sur les dépenses liées à l’apprentissage (-18 M€) et à l’exonération sur les heures supplémentaires (-98 M€) qui compense le dynamisme des autres dépenses. Inversement, le solde créditeur de la mission « Solidarité, insertion et égalité des chances » augmente de 23 M€ (de 82 M€ à 105 M€) et le solde débiteur de la mission « Agriculture, alimentation, forêt et affaires rurales » se stabilise (de 142 M€ à 152 M€).
 
 <!-- p. 42 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 La mission « Outre-mer » a fait l’objet de plusieurs mouvements contraires, incluant un plan d’apurement total de sa dette (- 161 M€), un redéploiement de fin de gestion (+ 60 M€) et une réévaluation à la hausse du coût prévisionnel du dispositif « LODEOM » (+ 47 M€), aboutissant à une réduction limitée de son solde débiteur de 54 M€ (de 161 M€ à 107 M€). Enfin, les prestations (aides au logement) de la mission « Cohésion des territoires » expliquent l’accroissement du solde créditeur de l’État envers la Sécurité sociale, en passant d’un solde créditeur de 1 M€ à un solde créditeur de 245 M€. Cet accroissement résulte d’une dynamique des dépenses d’aides au logement assez inférieure aux prévisions.
 
 ###### Évolution du solde de l’État vis-à-vis de la Sécurité sociale (ROBSS) depuis 2006
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.8. Les transferts financiers de l’État aux collectivités territoriales en 2023
 
@@ -883,14 +843,12 @@ o Le filet de sécurité 2022 au profit du bloc communal visait à compenser des
 [^3]: 3 Le périmètre des concours financiers hors mesures exceptionnelles a été défini à l’article 14 de la loi de programmation des finances publiques (LPFP) 2023-2027 pour retraiter les mesures prises sur l’exercice 2023. Concernant la MRCT, sont exclus : la DSIL exceptionnelle, le fonds tempête Alex, et les crédits apprentissage. Sur les PSR-CT, sont exclus : les deux filets de sécurité 2022 et 2023. 4 Les « filets de sécurité » 2022 et 2023 ont un impact budgétaire sur deux exercices : en année N, en raison du mécanisme d’acompte sur demande des collectivités qui s’estiment éligibles, et en année N+1, celle du versement de la compensation une fois les comptes administratifs adoptés.
 
 <!-- p. 44 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 o Le filet de sécurité 2023 au profit de toute collectivité dont l’épargne brute diminue de plus de 15 % en 2023 par rapport à 2022, sous conditions de potentiel financier, visait à compenser la hausse des dépenses d’énergie (+ 10 M€ au titre du « filet de sécurité » des acomptes versés en 2023).
 
 ###### Concours financiers de l’État aux collectivités locales en 2023 (AE, en M€)
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.9. L’évolution de la contribution au budget européen
 
@@ -903,7 +861,6 @@ L’exécution finale du PSR-UE pour 2023, troisième année du cadre financier 
 - en premier lieu, l’augmentation des droits de douane versés au budget de l’UE sous l’effet de l’inflation (+ 2 Md€, soit + 10 % par rapport au budget adopté) ;
 
 <!-- p. 46 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - les effets asymétriques de l’inflation au sein de l’UE, qui se traduisent par une baisse relative de la part française dans le revenu national brut (RNB) européen, principale clé de contribution au budget de l’UE ;
 - un solde reporté plus important qu’anticipé, en raison de l’augmentation de droits de douane en fin d’exercice 2022 ainsi que de sous-exécutions importantes sur le budget européen en 2022 ;
@@ -920,7 +877,6 @@ En outre, le dispositif d’évaluation de la qualité de la dépense s’est en
 Enfin, la plateforme de visualisation de données continue d’être enrichie. Elle donne accès, de manière interactive, aux grands agrégats budgétaires et aux résultats de la performance. Elle permet ainsi au Parlement et aux citoyens de s’approprier les résultats de l’action publique en amont du débat sur le PLRG. Cette année, outre les missions du budget général et le budget vert, sont également disponibles les budgets annexes et les comptes spéciaux.
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 4.11. Présentation de l’exécution 2023 du budget de l’État cotée avec la méthodologie du « budget vert »
 
@@ -933,7 +889,6 @@ Cette partie présente, de manière agrégée, l’exécution des dépenses budg
 - Autres : les autres dépenses favorables à l’environnement sont composées principalement des dépenses de recherche dans le domaine de l’environnement (2,1 Md€, dont 0,9 Md€ de subvention à l’Agence nationale de la recherche), d’une partie du plan « Investir pour la France de 2030 » (1,5 Md€), d’une partie de l’aide publique au développement (1,3 Md€, en baisse de 0,2 Md€ par rapport à la LFI), d’une partie des dépenses de personnel du ministère de la transition écologique (0,8 Md€), de la subvention pour charge de service public de l’ADEME (0,7 Md€), du plan France très haut débit (0,4 Md€), de la prévention des risques (0,4 Md€), ou encore du fonds d’accélération de la transition écologique dans les territoires (« fonds vert » (0,3 Md€).
 
 <!-- p. 48 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les dépenses mixtes vis-à-vis de l’environnement exécutées en 2023 s’élèvent à 2,0 Md€, stables par rapport à la LFI 2023. Elles sont principalement composées des dépenses pour les nouvelles infrastructures ferroviaires et fluviales réalisées par l’Agence de financement des infrastructures de transport de France (0,8 Md€) et la Société des Grands Projets (0,9 Md€). Hors mesures exceptionnelles face à la hausse des prix de l’énergie, les dépenses défavorables à l’environnement s’élèvent à 4,0 Md€, et sont principalement constituées du soutien à la production d’énergie fossile dans les zones non interconnectées au titre de la péréquation tarifaire (2,4 Md€), la recherche dans le domaine spatial (0,7 Md€), le soutien au transport aérien (0,3 Md€) et à la construction de routes par l’Agence de financement des infrastructures de transport de France (0,4 Md€). Précision méthodologique : les chiffres indiqués sont à titre indicatif. Ils ont fait l’objet d’un retraitement des fonds de concours et attributions de produits ; les montants des fonds de concours et attribution de produits retraités correspondent, sauf exception, aux montants rattachés au cours de l’année 2023.
 
@@ -942,7 +897,6 @@ Les dépenses mixtes vis-à-vis de l’environnement exécutées en 2023 s’él
 ###### exécution 2022, et exécution 2023, par secteur
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 #### DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001
 
@@ -981,7 +935,6 @@ Conformément à l’article 37 modifié de la loi organique relative aux lois d
 2° Ouvre, pour chaque programme ou dotation concerné, les crédits nécessaires pour régulariser les dépassements constatés résultant de circonstances de force majeure dûment justifiées et procède à l’annulation des crédits n’ayant été ni consommés ni reportés : articles 4 (budget général), 5 (budgets annexes), 6 (comptes spéciaux - comptes à crédits) ;
 
 <!-- p. 50 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 3° Majore, pour chaque compte spécial concerné, le montant du découvert autorisé au niveau du découvert constaté : article 6 (comptes spéciaux non dotés de crédits – comptes à découverts) ;
 
@@ -1020,7 +973,6 @@ e) Le montant des dépenses fiscales ;
 -7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, une évaluation des engagements hors bilan de l’État ainsi que la liste des contrats de partenariat et des baux emphytéotiques avec leurs montants et leurs dates d’échéance. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice ;
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 -8 – L'avis du Haut Conseil des finances publiques mentionné au I de l’article 62 ;
 
@@ -1045,12 +997,10 @@ Selon les dispositions de l’article 58 de la LOLF modifiée, la mission d’as
 -La certification de la régularité, de la sincérité et de la fidélité des comptes de l’Etat au regard des règles mentionnées à l’article 30. Cette certification est annexée au projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l’année et accompagnée du compte rendu des vérifications opérées.
 
 <!-- p. 52 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ## ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 54 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 #### PROJET DE LOI
 
@@ -1063,7 +1013,6 @@ Selon les dispositions de l’article 58 de la LOLF modifiée, la mission d’as
 Le Premier ministre, Sur le rapport du ministre de l’économie, des finances et de la souveraineté industrielle et numérique, Sur le rapport du ministre délégué auprès du ministre de l’économie, des finances et de la souveraineté industrielle et numérique, chargé des comptes publics, Vu l’article 39 de la Constitution ; Vu la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances modifiée ; Vu la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques ; Vu la loi organique n° 2013-906 du 11 octobre 2013 relative à la transparence de la vie publique ; Vu la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques ; Décrète : Le présent projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l’année 2023, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre délégué chargé des comptes publics qui sera chargé d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article liminaire
 
@@ -1097,7 +1046,6 @@ L’augmentation du déficit par rapport à 2022 s’explique également par une
 - des mesures nouvelles en prélèvements obligatoires (achèvement de la suppression de la taxe d’habitation sur les résidences principales et suppression de la moitié de la contribution à valeur ajoutée des entreprises) qui ont pesé à hauteur de -0,2 point de PIB potentiel sur l’ajustement structurel.
 
 <!-- p. 56 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Ces impacts ont été pour partie importante compensés par l’extinction progressive des mesures d’urgence et de soutien mises en place pendant la crise sanitaire (+0,6 point), ainsi que par la baisse du coût des mesures pour lutter contre la hausse du prix de l’énergie (+0,3 point) et par le reflux de la charge de la dette liée aux titres indexés sur l’inflation (+0,3 point).
 
@@ -1114,7 +1062,6 @@ L’écart entre le solde inscrit en PLRG 2023 et celui inscrit en LPFP 2023-202
 Cet écart de -11 Md€ s’explique principalement par une moins-value sur les recettes de prélèvements obligatoires (environ -21 Md€). En outre, les dépenses des collectivités locales ont été plus dynamiques qu’anticipé dans la LPFP (-4 Md€ d’effet sur le solde public). En sens inverse, les dépenses ont été moindres qu’anticipé sur le budget de l’Etat (environ +6 Md€ d’effet sur le solde public) et des Odac (+2 Md€ sur le solde public). Par ailleurs, les recettes hors prélèvements obligatoires ont été plus élevées que prévu (environ +5 Md€ sur l’ensemble des administrations publiques, sans inclure les effets du changement de base).
 
 <!-- p. 57 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 1er Résultats du budget de l’année 2023
 
@@ -1161,7 +1108,6 @@ I – Le résultat budgétaire de l’État en 2023, hors opérations avec le Fo
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Le solde budgétaire de l’exercice 2023 s’établit à - 173,0 Md€, soit une dégradation de 1,7 Md€ par rapport à la prévision de la loi de fin de gestion pour 2023 (- 171,2 Md€) et de 8,0 Md€ par rapport au déficit prévu par la loi de finances initiale pour 2023 (- 164,9 Md€). Cette évolution s’explique par un montant de recettes fiscales nettes du budget général moindre qu’escompté, ce faible dynamisme reflétant le ralentissement économique observé au cours de la seconde moitié de l’exercice. La diminution des ressources a été en partie compensée par une maîtrise des dépenses nettes du budget général.
 
@@ -1178,7 +1124,6 @@ Exposé des motifs : Le solde budgétaire de l’exercice 2023 s’établit à -
 Par souci de cohérence de lecture entre les exercices, les remboursements et dégrèvements d’impôts locaux de l’exercice 2022 ont été retraités et considérés comme des dépenses, et non comme des moindres recettes, conformément aux dispositions de la loi organique du 21 décembre 2021 entrées en vigueur en 2023. Les recettes nettes du budget général s’établissent à 279,9 Md€ (286,4 Md€ avec fonds de concours), soit un total moindre de 7,8 Md€ que celui prévu en loi de fin de gestion pour 2023. Cette diminution est due principalement à un total de recettes fiscales nettes moindre qu’escompté (- 7,7 Md€), qui s’explique principalement par un plus faible montant d’impôt sur les sociétés net (- 4,4 Md€), lié à un acompte de décembre minoré. Le montant total de TVA perçu est inférieur de 1,4 Md€ à la prévision. Le rendement de l’impôt sur le revenu net recule quant à lui de 1,4 Md€ en raison d’un dynamisme plus faible qu’attendu des revenus 2022 et 2023 déclarés en 2023, du fait d’une masse salariale privée moins élevée que prévu. Les dépenses nettes du budget général s’établissent à 448,1 Md€ (454,6 Md€ avec fonds de concours), traduisant une consommation moindre de 6,4 Md€ qu’anticipée en loi de fin de gestion pour 2023, et inférieure aux crédits ouverts aux ministères en loi de finances. Sur le périmètre des dépenses de l’État, cette sous-consommation tient d’une part au pilotage de fin de gestion des crédits de la mission « Défense » (- 1,6 Md€), et d’autre part aux sous-exécutions identifiées sur plusieurs missions, dont la mission « Économie » (- 3,6 Md€), en lien avec le guichet « aide aux entreprises énergo-intensives » et les opérations sur le programme abondant le compte d’affectation spéciale « Participations financières de l’État ». Enfin, le prélèvement sur recettes au profit des collectivités territoriales est moins mobilisé, en raison d’un moindre recours au « filet de sécurité » déployé pour faire face à l’augmentation des prix de l’énergie (-1,3 Md€). Enfin, le solde des opérations des comptes spéciaux (hors FMI) s’établit à - 5,1 Md€, en dégradation de -0,5 Md€ par rapport la loi de fin de gestion pour 2023. Cette inflexion résulte d’une diminution des recettes du CAS « Pensions » (- 0,3 Md€), du fait d’un montant de cotisations perçues moindre que ce qui était attendu, en raison de difficultés rencontrées par certains ministères dans leur recrutement.
 
 <!-- p. 59 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 2 Tableau de financement de l’année 2023
 
@@ -1221,7 +1166,6 @@ Les ressources de financement comprennent en premier lieu 270,0 Md€ d’émiss
 La contribution du compte du Trésor à la Banque de France s’est élevée à 47,6 Md€, diminuant ainsi à due concurrence la trésorerie disponible en fin d’année, contre une contribution de 24,5 Md€ anticipée en LFI.
 
 <!-- p. 60 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Les fonds déposés au Trésor par les correspondants ont diminué de 11,5 Md€ par rapport à fin 2022, contre une stabilisation anticipée en LFI. Ces dépôts incluent notamment l’essentiel des trésoreries des collectivités locales et des établissements publics, centralisées au Trésor. Les entités déposantes étant nombreuses et autonomes, il n’est généralement pas possible d’anticiper avec précision les variations de cette ressource en trésorerie.
 
@@ -1232,7 +1176,6 @@ Par ailleurs, la dotation de la Caisse de la dette publique consacrée à l’am
 La variation nette de la dette négociable de l’État d’une durée supérieure à un an s’établit à 125,5 Md€ en valeur faciale sur l’année 2023, soit un niveau conforme au plafond fixé par la LFI.
 
 <!-- p. 61 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 3 Résultat de l’exercice 2023 Affectation au bilan et approbation du bilan et de l’annexe
 
@@ -1287,7 +1230,6 @@ I. – Le compte de résultat de l’exercice 2023 est approuvé tel que présen
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p062-t107 pages=62 -->
 - **Titre** : Tableau des produits régaliens nets :
@@ -1328,7 +1270,6 @@ II. – Le résultat comptable de l’exercice 2023 est affecté au bilan à la 
 3
 
 <!-- p. 63 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1392,7 +1333,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2023 est appr
 5
 
 <!-- p. 64 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Le résultat patrimonial de l’exercice 2023 s’établit à -124,9 Md€, soit une amélioration de 33,0 Md€ par rapport à l’exercice 2022 notamment du fait de la diminution significative des charges nettes.
 
@@ -1405,7 +1345,6 @@ Exposé des motifs : Le résultat patrimonial de l’exercice 2023 s’établit 
 - L’augmentation du passif de l’État (+128,9 Md€) se poursuit, mais à un rythme plus faible qu’en 2022 (+4,2 % contre +5,5 %). Les dettes financières progressent de 6,4 % (soit 149,0 Md€) par rapport à fin 2022, pour atteindre 2 476,8 Md€ au 31 décembre 2023. Les dettes non financières enregistrent une diminution de 13,5 Md€ par rapport à fin 2022, principalement sous l’effet de la forte baisse des primes constatées sur les émissions d’obligations assimilables du Trésor. Les provisions pour risques et charges augmentent de 8,4 Md€ par rapport à 2022 du fait de l’augmentation des provisions pour transferts, plus spécifiquement de celles au titre des boucliers tarifaires gaz et électricité (+16,3 Md€). Le passif de l’État augmentant plus vite que l’actif, il en résulte une détérioration de 117,1 Md€ de la situation nette de l’État, qui s’établit à -1 875,1 Md€, contre -1 757,9 Md€ fin 2022.
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 4 Budget général – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -1591,10 +1530,8 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 70 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2023 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -1778,10 +1715,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 75 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Les dépenses brutes du budget général ont atteint en exécution 591,9 Md€ et sont en hausse de 12,8 Md€ par rapport à 2022. La loi de fin de gestion pour 2023 a augmenté de 4,5 Md€ les crédits ouverts initialement, notamment pour faire face à l’effet de la hausse des taux d’intérêts et à l’augmentation de la provision pour charge d’indexation, qui a entraîné une hausse de la charge de la dette (+3,2 Md€). En loi de fin de gestion, la prévision totale de dépenses nettes, c’est-à-dire hors remboursements et dégrèvements d’impôts, atteignait 459,7 Md€, cependant les dépenses constatées ont été maintenues à un niveau inférieur à celui-ci, soit 454,6 Md€. L’analyse de l’exécution 2023 montre que les principales missions portant les dépenses sont les suivantes (contributions aux pensions comprises) :
 
@@ -1814,7 +1749,6 @@ Exposé des motifs : Les dépenses brutes du budget général ont atteint en ex�
 -la hausse des investissements sur la mission « Défense » ; en effet, la loi de programmation militaire (LPM) 2019-2025 constitue un effort financier soutenu pour permettre aux armées de s’adapter à un contexte international stratégique dégradé et incertain, avec pour priorités l’investissement dans les équipements des forces, l’espace, le renseignement, le cyber et l’entretien des matériels.
 
 <!-- p. 76 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 5 Budgets annexes – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -1857,12 +1791,10 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2023 sont
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : La modification apportée par la loi n°2021-1836 du 28 décembre 2021 à la loi organique n° 2001-692 du 1er août 2021 relative aux lois de finances (LOLF) a entraîné un changement dans la méthode de détermination des soldes des budgets annexes, applicable pour la première fois aux lois de finances afférentes à l’année 2023. Désormais seules les opérations budgétaires sont prises en compte pour déterminer les soldes des budgets annexes, ce qui exclut les opérations relatives au financement de l’activité. Celles-ci font toutefois l’objet d’une présentation spécifique au sein de l’annexe à la présente loi « Développement des opérations constatées aux comptes spéciaux et aux budgets annexes ». Le solde du budget annexe « Contrôle et exploitation aériens » (BACEA) ressort à 245,8 M€ en 2023, soit une amélioration de 129,1 M€ par rapport à la loi de fin de gestion pour 2023.Les recettes d’activité se sont établies à 2 351 M€ et sont composées principalement de redevances de route (1 518,8 M€), de la part de la taxe sur le transport aérien de marchandises et de la taxe sur le transport aérien de passagers (484,6 M€) ainsi que de redevances pour services terminaux de la circulation aérienne pour la métropole (227,4 M€). Les dépenses liées à l’activité courante se sont élevées à 2 105,3 M€ et comprennent principalement des dépenses de personnel (1 258,8 M€), de fonctionnement (628,9 M€ et d’investissement (195,7 M€). L’exercice 2023 a été marqué par la reprise économique du secteur aérien malgré un contexte durablement incertain, et par la poursuite des efforts entamés en matière de transition écologique de l’aviation civile. Le solde du budget annexe « Publications officielles et information administrative » (BAPOIA) ressort à + 42,1 M€ en 2023, soit une amélioration de 26,9 M€ par rapport à la prévision rectifiée inscrite en LFG pour 2023, ses recettes s’élevant à 184,7 M€ et ses dépenses à 142,6 M€. Au total, les budgets annexes améliorent le solde budgétaire de l’État à hauteur de 287,9 M€.
 
 <!-- p. 78 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 6 Comptes spéciaux – Dispositions relatives aux autorisations d’engagement, aux crédits de paiement et aux découverts autorisés.
 
@@ -1933,10 +1865,8 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 80 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2023, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -2005,10 +1935,8 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2023, p
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 82 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p082-t078 pages=82 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi relative aux résultats de la gestion et portant approbation des comptes de l'année (en euros) › Majorations du découvert |
@@ -2033,7 +1961,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2023, p
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2024 sont arrêtés, à la date du 31 décembre 2023, aux sommes ci-après :
 
@@ -2088,7 +2015,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2024 à l’excepti
 monnaies métalliques » ;
 
 <!-- p. 84 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 e) d’un solde débiteur de 133 083 810,37 € concernant le compte d’opérations monétaires « Pertes et
 
@@ -2117,7 +2043,6 @@ Au total, le découvert complémentaire demandé dans la présente loi relative 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 La loi relative aux résultats de la gestion et portant approbation des comptes de l’année procède au report du solde des comptes spéciaux, à l’exception des comptes mentionnés ci-dessous :
 
@@ -2134,7 +2059,6 @@ Sur le compte d’opérations monétaires « Pertes et bénéfices de change »,
 Par ailleurs, s’agissant des comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 86 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 7 Affectation du résultat patrimonial de l’exercice 2021 au report des exercices antérieurs du bilan de l’État
 
@@ -2153,7 +2077,6 @@ Le résultat patrimonial de l’exercice 2021, qui s’élève à - 142,1 Md€ 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 8 Affectation du résultat patrimonial de l’exercice 2022 au report des exercices antérieurs du bilan de l’État
 
@@ -2171,7 +2094,6 @@ Le résultat patrimonial de l’exercice 2022, qui s’élève à - 160,0 Md€,
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 ###### Article 9 Règlement du compte spécial « Participation de la France au désendettement de la Grèce »
 
@@ -2188,7 +2110,6 @@ Conformément au 4° du IV de l’article 37 de la loi organique relative aux lo
 Cette opération initialement prévue par l’article 7 du projet de loi de règlement 2022 n’a pu être réalisée en raison de la non-adoption de cette même loi. Le contenu de l’article 7 précité est donc repris à l’identique dans le présent article.
 
 <!-- p. 89 -->
-<!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2023 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Fait à Paris, le M. Gabriel ATTAL Par le Premier ministre : Le Ministre de l’économie, des finances et de la souveraineté industrielle et numérique
 

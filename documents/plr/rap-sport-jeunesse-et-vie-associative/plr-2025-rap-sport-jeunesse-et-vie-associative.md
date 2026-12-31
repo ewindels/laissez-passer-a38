@@ -161,7 +161,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sport, jeunesse et vie associative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -184,7 +183,6 @@ Ces résultats consacrent les efforts déployés par l’État en faveur du dév
 2025 a été une année charnière concernant les jeux olympiques et paralympiques. Elle a marqué la fin des financements de Paris 2024 et le début de ceux permettant une préparation optimale des jeux de 2030 dans les Alpes françaises. Le comité d’organisation des jeux olympiques et paralympiques (COJOP) et la société de livraison des ouvrages olympiques (SOLIDEO) ont ainsi été créés afin de structurer l’organisation de ces nouveaux JOP. Plus largement, l’objectif du soutien de l’État à la haute performance sportive, au travers notamment des crédits délégués à cet effet à l’Agence nationale du sport, est de permettre à la France d’assurer un classement durable dans le top 5 des médailles olympiques et de progresser encore dans celui des médailles paralympiques (8e rang mondial en 2024). Toutes les actions menées, que cela soit par l’État ou par ses opérateurs, concourent et participent à l’ancrage du sport et de sa pratique dans notre société faisant de la France une nation sportive, en accord avec les valeurs républicaines qu’elle promeut. Ces actions contribuent, in fine, au rayonnement de la France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 ##### JEUNESSE ET VIE ASSOCIATIVE
 
@@ -215,7 +213,6 @@ Plusieurs évolutions sont intervenues en 2025 au sein de la mission « sport, j
 La mise en extinction du SNU au cours de l’année 2025, a entraîné un renouvellement de l’orientation stratégique de la politique de l’engagement qui vise à favoriser la démarche collective et individuelle d’engagement en consolidant les dispositifs existants, en s’appuyant sur la démarche interministérielle, le réseau territorial des référents engagement et sur les outils numériques. Dans l’objectif d’atteindre un public éloigné de la pratique sportive, le Pass’sport a été partiellement recentré et son montant a été revalorisé à 70 euros. L’assiette intégrant les 6-13 ans a été maintenue pour les jeunes en situation de handicap, de même que pour celle des étudiants boursiers jusque 30 ans.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -267,7 +264,6 @@ Cet indicateur traduit le maillage territorial se mettant en place autour des 56
 Les données de l’année N sont connues via une enquête annuelle qui est lancée au 1er trimestre N+1.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -302,7 +298,6 @@ Commentaires techniques
 Source des données : Agence nationale du Sport – Pôle Haute performance
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 Mode de calcul
 
@@ -345,7 +340,6 @@ Commentaires techniques
 Source des données : Agence du Service civique
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 Sous-indicateur 1.1.1
 
@@ -384,7 +378,6 @@ La part des volontaires percevant l’indemnité complémentaire en mission de S
 La part de la population des jeunes issus des quartiers prioritaires de la politique de la ville (QPV) représente 13,8 % des jeunes de 15 à 24 ans selon l’Agence Nationale de la Cohésion des Territoires (ANCT). L’indicateur pour 2025 atteint 13,8 %, un niveau proche de celui observé en 2024 (14,1 %).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -429,7 +422,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -471,7 +463,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -537,14 +528,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 <!-- p. 19 -->
 
 # PROGRAMME 219 : Sport
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -575,7 +564,6 @@ La politique nationale du sport développe un partenariat étroit avec les colle
 - En s’adressant à tous les publics, notamment les plus éloignés de la pratique sportive Pour les 6-17 ans, l’Organisation mondiale de la santé (OMS) recommande 60 minutes d’activités physique d’intensité modérée à soutenue par jour. En France, la moitié des garçons et un tiers des filles âgés de 6 à 17 ans atteignent ces recommandations (résultats de l’enquête EnCLASS menée en 2022). Des mesures sont mises en œuvre pour promouvoir une activité physique régulière chez les enfants et les jeunes :
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 Le pass’sport, a été redéfini en 2025 pour s’adresser à la population des 14-30 ans, identifiée comme étant particulièrement éloignée de la pratique sportive. Cette redéfinition s’est accompagnée d’une revalorisation faciale du coupon de 50 à 70 €. Plus de 440 000 pass ont été activés en 2025 pour une dépense de 36,7 M€.
 
@@ -596,7 +584,6 @@ Le développement de la pratique sportive féminine s’est également poursuivi
 Outre les bienfaits en matière de santé, le sport est porteur de valeurs universelles qui favorisent la cohésion nationale et le lien social. Le ministère des sports, par les actions qu’il mène, porte cette ambition avec détermination notamment à travers les liens forts qu’il entretient avec les acteurs essentiels du sport que sont le mouvement sportif et associatif, dont le secteur bénévole qui doit être valorisé, les fédérations délégataires, dont les agréments ont été renouvelés dans le respect des conditions de la loi du 22 mars 2022 visant à démocratiser le sport, et les collectivités. Le sport est, et doit rester, un facteur essentiel dans la concrétisation du pacte républicain.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -629,7 +616,6 @@ Outre les bienfaits en matière de santé, le sport est porteur de valeurs unive
 ##### INDICATEUR 5.1 : Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -671,7 +657,6 @@ Le champ géographique est la France entière pour l’ensemble des taux de lice
 Les chiffres indiqués regroupent dorénavant les licences annuelles pour l’ensemble des sous-indicateurs. Les personnes peuvent avoir plusieurs licences si bien que les taux présentés correspondent au nombre de licences annuelles pour 100 personnes et non de la part de personnes disposant d’une licence annuelle. Les autres licences et autres titres de participation (ATP), délivrés le plus souvent pour une pratique sportive occasionnelle, ne sont pas comptabilisés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 Les données définitives sont disponibles au mois de juillet de l’année n+1. Le nombre de licences est obtenu à partir d’un recensement annuel effectué auprès des fédérations sportives par la mission « Enquêtes, données et études statistiques » (MEDES) de l’Institut national de la jeunesse et de l’éducation populaire (INJEP), service statistique ministériel en charge de la jeunesse et des sports, qui contrôle la cohérence interne et l’évolution des données transmises par les fédérations. Cet indicateur rend compte de la pratique sportive licenciée dans un club sportif affilié à une fédération française sportive agréée mais il ne permet pas de mesurer la totalité de la pratique sportive.
 
@@ -702,7 +687,6 @@ S’agissant de l’indicateur 1.1, les données de 21 des 119 fédérations spo
 Le taux de licences annuelles des jeunes de 14 à 20 ans, au regard de la population totale de la même classe d’âge, est estimé en 2025 à 49,5 % (2,9 millions de licences annuelles pour 5,9 millions d’habitants). Pour les séniors de plus de 55 ans, au regard de la population totale de la même classe d’âge, le taux est de 10,9 % (2,5 millions de licences annuelles pour 22,9 millions d’habitants).
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 Le taux de licences annuelles féminines au regard de la population totale féminine est estimé en 2025 à 19,2 % (6,8 millions de licences annuelles féminines pour 35,4 millions d’habitantes).
 
@@ -741,7 +725,6 @@ Mode de calcul :
 - Sous-indicateur 1.2.3 : Statistique OSIRIS « Quartiers politique de la ville (QPV) », « Communes ZRR », « Quartier Ultra Prioritaire (PNRU) », « autres territoires ruraux / et urbains carencés en Outre-mer », « Communes ZRR./bassins de vie pop > 5 % ZRR » et « Communes en contrats de ruralité » dans la rubrique « statut du territoire ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 - Sous-indicateur 1.2.4 : Statistique OSIRIS « Emploi » / « Emploi 1 jeune 1 solution » dans la rubrique « Sous-types de financement » (les aides à l’apprentissage ne sont pas comptabilisées dans cette statistique).
 
@@ -764,7 +747,6 @@ Pour l’ensemble des sous-indicateurs, le ratio rapporte les crédits consacré
 S’agissant plus spécifiquement de l’emploi, l’objectif n’a pas pu être atteint puisque, dès le début de la campagne, la part totale des crédits emploi prévue dans le budget 2025 s’élevait à 37,8 % (52,9 M€ sur 139,9 M€), soit 2,2 points de moins que l’indicateur cible (40 %). Le sous-indicateur est néanmoins en amélioration. L’enveloppe 2025 n’a pas été totalement utilisée en raison essentiellement d’un reliquat enregistré sur plusieurs régions (AURA, IDF).
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 #### OBJECTIF 2 – Promouvoir la rigueur financière et l'efficacité des fédérations sportives
 
@@ -810,7 +792,6 @@ Les facteurs de risques ont été identifiés ainsi :
 Le changement de méthodologie intervenue en 2025 a engendré une analyse plus fine des situations financières des fédérations. Cette méthodologie a mis en avant de nouvelles fédérations dégradées ou fragiles au sein des fédérations sportives françaises par rapport à 2024. Les six fédérations considérées comme dégradées sont : la Fédération française d’athlétisme, la Fédération française de hockey, la Fédération française de lutte, la Fédération française de pentathlon moderne, la Fédération française de rugby et l’UCPA Sports loisirs. Les neuf fédérations considérées en situation fragile sont la Fédération française des échecs, la Fédération française de football américain, la Fédération française de hockey sur glace, la Fédération française de karaté, la Fédération française de la randonnée pédestre, la Fédération française de ski nautique et wakeboard, la Fédération française de surf, la Fédération française de taekwondo et la Fédération française de triathlon.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -840,7 +821,6 @@ Les données financières des fédérations agréées, bénéficiant d’un sout
 La cible fixée au premier sous-indicateur relatif au nombre de fédérations présentant un taux d’autofinancement inférieur à 50 % a été atteinte en 2025, la fédération considérée comme fragile étant la Fédération française de pentathlon moderne. En effet, cette fédération olympique ne compte que 2 730 licenciés. De par sa structuration, elle n’a pas la capacité à développer un projet lui permettant de devenir plus autonome vis à vis de l’État. En revanche, le nombre de fédérations dont le taux d’autofinancement atteint ou dépasse 80 % (deuxième sous-indicateur) excède sensiblement la cible fixée. Cela peut s’expliquer par l’augmentation des partenariats privés signés par les fédérations pour les JOP 2024, ainsi que l’augmentation du nombre global de licenciés constaté (3,8 % source INJEP).
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 #### OBJECTIF 3 – Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
@@ -887,7 +867,6 @@ Pour les sous-indicateurs 3.1.1 et 3.1.2 : Sans objet pour 2025.
 L’objectif a été atteint conformément aux prévisions. Il est à noter une amélioration du classement de la France (4e au classement des médailles aux championnats de monde sur les disciplines d’été en 2025) par rapport aux JO de Paris sur les mêmes disciplines (5e). La prise en compte des résultats des disciplines d’hiver (7e au classement des médailles aux championnats de monde sur les disciplines d’hiver en 2025) aboutit à une 5e place au total du classement des nations (ce ne sont pas les mêmes pays sur le podium été et hiver avec, par l’exemple, la Norvège qui a obtenu 11 médailles d’or en hiver et 2 médailles d’or en été).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -916,7 +895,6 @@ Le résultat de cette année (95 %) s’explique notamment par les nombreux spor
 Le renforcement de l’accompagnement du suivi socio professionnel des sportifs de haut niveau par la mise en œuvre de nombreux dispositifs d’insertion et de soutien à la formation par le ministère chargé des sports, en collaboration avec l’ANS et les autres ministères concernés, a contribué à obtenir un pourcentage élevé des résultats pour cet indicateur. Les JOP 2024 à Paris ont permis d’améliorer les conditions de reconversion relatives au statut de sportif de haut niveau. Cette mobilisation a donné lieu à plusieurs mesures de renforcement de la protection sociale des sportifs de haut niveau, avec notamment l’élargissement des aides personnalisées, l’augmentation du nombre de dispositifs de soutien à l’emploi, le financement des projets de formation, une meilleure prise en compte de la maternité et la création de cellules régionales dédiées à l’insertion professionnelles des sportifs de haut niveau. À noter que pour les 6 fédérations ayant un secteur professionnel développé (basketball, cyclisme, football, handball, rugby, volley), on constate toujours que les sportifs concernés restent majoritairement en activité même après leur sortie des listes.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 #### OBJECTIF 4 – Renforcer le respect de l'éthique dans le sport et préserver la santé des sportifs
 
@@ -951,7 +929,6 @@ Enfin, il est important de noter que deux biais sont à considérer : le premier
 Sans objet compte rendu du faible nombre de fédérations sportives ayant répondu (voir précisions méthodologiques).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -983,7 +960,6 @@ Dans des proportions équivalentes à celles des exercices précédents, 75 % de
 En 2025, l’effort a été particulièrement porté sur le programme de contrôle de la délégation française aux Jeux de Milano Cortina d’Ampezzo de février et mars 2026. A ce titre, en 2025, des contrôles de 700 échantillons ont été effectués, dans 14 disciplines olympiques et 4 paralympiques. Parallèlement, au sein du programme de contrôle, la part des sportifs qui ne sont pas du niveau national a été maintenue au niveau antérieur à la préparation des JOP de Paris 2024 Ce maintien en valeur absolue de la part de sportifs « infranationaux » contrôlés depuis ces dernières années s’explique par l’objectif de protection de la santé publique au vu des alertes reçues par l’Agence mondiale antidopage (AMA). La stratégie de contrôle continue de reposer sur le traitement du renseignement collecté par l’AFLD, notamment dans le cadre des investigations facilitées en 2021 par l’octroi de nouvelles prérogatives d’enquêtes.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 #### OBJECTIF 5 – Adapter la formation aux évolutions des métiers
 
@@ -1014,7 +990,6 @@ Sont interrogés les titulaires d’un des diplômes délivrés par les services
 Pour l’année 2025, la collecte des données est encore en cours au moment de la rédaction de ce document (15 % collectés). La dernière valeur connue reste celle de 2024 et s’élève à 65,9 %.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1061,7 +1036,6 @@ Pour l’année 2025, la collecte des données est encore en cours au moment de 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1130,7 +1104,6 @@ Pour l’année 2025, la collecte des données est encore en cours au moment de 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t487 pages=36 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1157,7 +1130,6 @@ Pour l’année 2025, la collecte des données est encore en cours au moment de 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t269 pages=37 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -1197,7 +1169,6 @@ Pour l’année 2025, la collecte des données est encore en cours au moment de 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t136 pages=38 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -1217,7 +1188,6 @@ Pour l’année 2025, la collecte des données est encore en cours au moment de 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1250,10 +1220,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ## Justification au premier euro
 
@@ -1296,7 +1264,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Divers mouvements réglementaires ont modifié le montant des crédits ouverts.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 Titre 2 :
 
@@ -1329,7 +1296,6 @@ La loi de finances de fin de gestion n° 2025-1173 du 8 décembre 2025 a annulé
 L’arrêté du 19 février 2025 portant report de crédits de fonds de concours a abondé les crédits du programme à hauteur de +13 127 € en AE=CP, au titre des crédits issus de fonds de concours non consommés en 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 - Rattachements 2025 : +1 800 300 € en AE=CP
 
@@ -1367,7 +1333,6 @@ La réserve de précaution initiale sur le HT2 s’élevait, en début de gestio
 Le décret n° 2025-374 du 25 avril 2025 portant annulation de crédits a annulé la totalité des crédits initialement mis en réserve.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 Des surgels ont eu lieu, concomitamment au décret d’annulation du 25 avril 2025, et en fin de gestion, afin de contribuer à la maîtrise des dépenses publiques, portant le montant des crédits mis en réserve à -141 930 642 € en AE et -46 430 642 € en CP.
 
@@ -1401,7 +1366,6 @@ Une fongibilité asymétrique de 39 150 € en AE=CP a été mise en œuvre en 2
 L’exécution 2025 extraite de l’outil Chorus est égale à 1 402,86 ETPT. Néanmoins, cette exécution doit être corrigée de +14,07 ETPT qui correspondent aux différents aléas de gestion rencontrés au cours de 2025, soit une exécution de 1 416,93 ETPT. Cette dernière est issue d’un suivi individuel des conseillers techniques sportifs (CTS) effectué par fédération sportive. L’impact du schéma d’emplois pour 2025 est égal à -25,72 ETPT. Compte tenu des mois moyens d’entrées et de sorties, l’impact du schéma d’emplois 2025 sur 2025, exprimé en ETPT, est égal à -25,60 ETPT.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t165 pages=45 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS A PERIMETRE CONSTANT
@@ -1456,7 +1420,6 @@ La réorganisation des directions techniques nationales post Jeux olympiques et 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 La répartition par action est issue de l’exploitation des lettres de missions des CTS.
 
@@ -1515,7 +1478,6 @@ La répartition par action est issue de l’exploitation des lettres de missions
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 La ligne « Débasage de dépenses au profil atypique » correspond principalement au retraitement en 2025 de mouvements constatés en 2024 mais non reproductibles, dont l’indemnisation des jours de compte épargne temps (CET) pour -3,2 M€ et les rappels de RIFSEEP dus au titre de 2023 mais versés en 2024 pour -3,1 M€.
 
@@ -1545,7 +1507,6 @@ Les autres variations (-0,43 M€) concernent notamment les dépenses liées aux
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1581,7 +1542,6 @@ Les autres variations (-0,43 M€) concernent notamment les dépenses liées aux
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t171 pages=49 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1615,7 +1575,6 @@ Les autres variations (-0,43 M€) concernent notamment les dépenses liées aux
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2025 s’élève à 58,3 M€. Les restes à payer, pour un total de 40,3 M€, feront l’objet d’un paiement, en 2026, sur les dispositifs suivants :
 
@@ -1632,7 +1591,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2025 s�
 Il subsiste un solde de 18,1 M€ de restes à payer théoriques concernant le dispositif de la billetterie « COVID ». La procédure d’indus est arrivée à son terme et les engagements existants, et non couverts, doivent être apurés.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 ### Justification par action
 
@@ -1677,7 +1635,6 @@ Corrigée des erreurs d’imputation, l’exécution des crédits hors-titre 2 d
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 12 603 021 € en AE et 13 321 236 € en CP (9,83 M€ en AE et 9,93 M€ en CP en LFI).
 
@@ -1720,7 +1677,6 @@ Il s’agit de la subvention de fonctionnement de l’opérateur dans son volet 
 - Musée national du sport (MNS) : 3,2 M€ en AE=CP Cette subvention est destinée au fonctionnement de l’établissement (1,7 M€) et à la rémunération du personnel du musée (1,5 M€).
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 - Institut national du sport, de l’expertise et de la performance (INSEP) : 0,2 M€ en AE=CP
 
@@ -1757,7 +1713,6 @@ Parmi ces 444 023 activations, 35 308 concernent des bénéficiaires de l’allo
 Il s’agit du financement des actions menées par les pôles ressources nationaux (PRN) Sport innovations et Sport de nature. Ces structures sont des outils de conseil et d’expertise qui agissent comme tête de réseau, non seulement au bénéfice des établissements et des services du ministère mais aussi des fédérations sportives, des associations, des collectivités et des autres ministères.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 Les autres dépenses d’intervention ont notamment concerné :
 
@@ -1789,7 +1744,6 @@ Les autres dépenses d’intervention ont notamment concerné :
 Corrigée des erreurs d’imputation, l’exécution des crédits hors-titre 2 de l’action 2 s’élève à 237 545 437 € en AE et 237 196 916 € en CP, soit -14,1 M€ en AE et -12,7 M€ en CP par rapport à la LFI 2025.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t170 pages=55 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1833,7 +1787,6 @@ La consommation des crédits est conforme à la prévision.
 Cette subvention supporte majoritairement la masse salariale de l’établissement (20,3 M€ en AE=CP).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 4,4 M€ ont été versés au titre :
 
@@ -1872,7 +1825,6 @@ Cette catégorie de dépenses vise à couvrir, depuis 2023, les charges liées �
 Les crédits d’intervention dédiés à cette action s’élèvent à 188,3 M€ en AE et 187 M€ en CP et ont couvert pour l’essentiel :
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 - la subvention versée à l’ANS au titre de la haute performance et du haut niveau : 96,4 M€ en AE=CP
 
@@ -1905,7 +1857,6 @@ Il s’agit du dispositif de couverture des accidents du travail et des maladies
 - l’économie du sport, et notamment les actions entreprises en matière de promotion de la sportech (0,6 M€ en AE et 0,5 M€ en CP).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t167 pages=58 -->
 - **Titre** : ACTION 03 – Prévention par le sport et protection des sportifs
@@ -1956,7 +1907,6 @@ Plusieurs actions de communication et de sensibilisation ont été réalisées d
 - contrôle et conformité des conditions de pratique de l’activité physique et sportive (0,02 M€ en AE=CP).
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ##### SUBVENTION POUR CHARGES DE SERVICE PUBLIC : 0,17 M€ en AE=CP (0,02 M€ en AE=CP en LFI)
 
@@ -1987,7 +1937,6 @@ Il est à noter que le Fonds interministériel pour l’amélioration des condit
 Le plan regroupe principalement les actions nationales de prévention, qui sont dédiées au développement d’opérations spécifiques de prévention du dopage (comprenant, outre des actions de communication et de formation, le développement de la recherche et le fonctionnement d’un observatoire du dopage et des conduites dopantes). 0,2 M€ ont été exécutés au titre des actions de prévention du dopage réalisées par les services déconcentrés.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t180 pages=60 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Promotion des métiers du sport
@@ -2029,7 +1978,6 @@ Ces jurys contribuent notamment à la promotion des métiers du sport avec les c
 Dans le domaine de la montagne, le service national des métiers de l’encadrement du ski et de l’alpinisme (SNMESA), service à compétence nationale rattaché à la direction des sports, a consacré 0,7 M€ en AE et 0,38 M€ en CP à ce dispositif. Les services déconcentrés, pour les autres domaines, ont dépensé 0,16 M€ en AE et 0,19 M€ en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 0,16 M€ en AE=CP a été alloué à l’INSEP au titre d’une prestation pour le développement, pour le compte du SNMESA, du nouvel outil Portail Montagne.
 
@@ -2066,7 +2014,6 @@ Le montant des dépenses d’intervention est conforme au montant de la LFI. Ces
 - les actions de promotion du sport pour tous (0,24 M€ en AE et 0,20 M€ en CP).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2118,7 +2065,6 @@ Le montant des dépenses d’intervention est conforme au montant de la LFI. Ces
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2175,7 +2121,6 @@ Un redéploiement d’emplois a été effectué en début de gestion entre les d
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 Le schéma d’emplois 2025 atterrit à -3 ETP, décomposés en -1 ETP sur l’Agence nationale du sport, -1 ETP sur le Musée national du sport et -1 ETP sur l’INSEP.
 
@@ -2192,7 +2137,6 @@ Le schéma d’emplois 2025 atterrit à -3 ETP, décomposés en -1 ETP sur l’A
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ## Opérateurs
 
@@ -2225,7 +2169,6 @@ Le plan Génération 2024 a été mis en œuvre en 2024 et 2025 par l’ANS avec
 L’Agence nationale du sport a par ailleurs perçu 214,3 M€ de recettes de taxes affectées en 2025.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -2279,7 +2222,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t166 pages=67 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -2340,7 +2282,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t151 pages=68 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2380,7 +2321,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t151 pages=69 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -2408,7 +2348,6 @@ Le contrat d’objectifs et de performance (COP) actuel de l’ENVSN, qui couvre
 Le COP actuel de l’ENSM couvre la période 2024-2028 et a été signé le 5 novembre 2024. L’activité de la formation professionnelle est la première mission de l’établissement. La Cour des comptes a notamment souligné la promotion de la filière des sports de montagne réalisée par l’activité de formation de l’ENSM dans son rapport relatif aux exercices 2019-2024 de l’École, publié le 8 décembre 2025. Cette activité a été fortement impactée depuis 2023 par la réforme de la formation professionnelle initiée par le ministère chargé des sports, avec l’entrée en vigueur de nouveaux formats de diplômes à organiser sur trois exercices (2023, 2024, 2025). Cet accroissement d’activités opéré depuis 2023, a nécessité des aménagements structurels et organisationnels.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t165 pages=70 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2444,7 +2383,6 @@ Le COP actuel de l’ENSM couvre la période 2024-2028 et a été signé le 5 no
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -2498,7 +2436,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Le niveau de trésorerie final s’élève à 6,4 M€ pour l’ENSM et 5,8 M€ pour l’ENVSN, soit un total de 12,2 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t180 pages=72 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -2555,7 +2492,6 @@ Le niveau de trésorerie final s’élève à 6,4 M€ pour l’ENSM et 5,8 M€
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t151 pages=73 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2601,7 +2537,6 @@ En 2025, l’ENVSN est en pleine mutation, avec la mise en place de nouveaux par
 Au 31 décembre 2025, le solde budgétaire (0,2 M€) et le résultat comptable (0,2 M€) de l’ENVSN sont excédentaires et sont en baisse par rapport à 2024. La capacité d’autofinancement de l’opérateur s’est améliorée (0,4 M€) par rapport à 2024.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t177 pages=74 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -2637,7 +2572,6 @@ Le schéma d’emploi est neutre en 2025 (0 ETP).
 Le contrat d’objectifs et de performance (COP) de l’INSEP, qui a été signé le 3 décembre 2019, a été prolongé d’une année, jusqu’en 2025, notamment pour l’articuler avec le projet d’établissement et le bilan des JOP 2024. L’année 2025 a également été marquée par la préparation du nouveau COP pour la période 2026-2030. L’établissement a poursuivi son travail d’accompagnement avec 814 sportifs de haut niveau (510 permanents et 304 partenaires d’entraînement), soit +29 sportifs par rapport à 2024, répartis dans 16 Pôles France. L’INSEP a continué d’animer le Grand INSEP, réseau de centres œuvrant pour le sport de haut niveau sur l’ensemble du territoire. Il a également apporté son concours central aux initiatives en matière de recherche scientifique, médicale, technologique appliquée aux activités physiques et sportives et à la performance.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t165 pages=75 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2688,7 +2622,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t141 pages=76 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2737,7 +2670,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t130 pages=77 -->
 - **Unité** : (en milliers d'euros)
@@ -2796,7 +2728,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t127 pages=78 -->
 - **Unité** : (en milliers d'euros)
@@ -2855,7 +2786,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 L’écart entre le solde budgétaire du compte financier 2025 et le budget initial 2025 s’explique par plusieurs facteurs tels que la baisse de la consommation des crédits de personnel, un montant plus élevé de ressources propres et la diminution du solde de recettes fléchées (principalement les soldes dus par l’Agence nationale de la recherche).
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 Au 31 décembre 2025, la trésorerie de l’établissement atteint 8,1 M€. Compte-tenu des charges courantes de l’établissement prévu en budget initial 2026, cette trésorerie correspond à 82 jours de fonctionnement global (dépenses de personnel et de fonctionnement).
 
@@ -2883,7 +2813,6 @@ La fréquentation globale du Musée national du sport (MNS) s’est établie, en
 L’année 2025 s’est également caractérisée par la poursuite d’une programmation diversifiée autour du sport et la préparation de la future exposition sur l’Héritage de Paris 2024 qui sera proposée dès 2026 pour une période de 4 ans dans la perspective des Jeux d’hiver de 2030.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t165 pages=80 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2932,7 +2861,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t141 pages=81 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2977,7 +2905,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t130 pages=82 -->
 - **Unité** : (en milliers d'euros)
@@ -3043,7 +2970,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t210 pages=83 -->
 - **Unité** : (en milliers d'euros)
@@ -3083,7 +3009,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 # PROGRAMME 163 : Jeunesse et vie associative
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3112,7 +3037,6 @@ En 2025, l’emploi associatif a été particulièrement soutenu grâce au finan
 L’appui au secteur associatif se traduit également par un cadre juridique et fiscal adapté ainsi que des mesures de simplification permises par le développement des services numériques dédiés à la vie associative. La France est ainsi dotée de dispositifs fiscaux parmi les plus favorables au monde, en matière d’incitation aux dons en faveur des associations d’intérêt général (cf. dépenses fiscales).
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 Créé en 2010, l’Agence du service civique (ASC) mobilise chaque année un nombre de jeunes important. Le service civique a vocation à faire émerger une génération de citoyens souhaitant consacrer du temps au service de l’intérêt général à travers une expérience reconnue et valorisée dans leur parcours. Le nombre de volontaires s’établit à plus de 136 000 en 2025, conformément à l’objectif gouvernemental fixé à 135 000 missions.
 
@@ -3135,7 +3059,6 @@ Le plan « 1 jeune 1 mentor » a pour objectif majeur de favoriser l’autonomie
 Par ailleurs, la mobilité européenne et internationale a été naturellement identifiée comme un outil pertinent d’émancipation, d’acquisition de compétences sociales et professionnelles, d’engagement et de citoyenneté des jeunes et des adultes tout au long de la vie.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 Les jeunes les plus éloignés de la mobilité et, de manière générale, les jeunes issus de milieux défavorisés sont des publics prioritaires pour l’ensemble des opérateurs impliqués dans cette politique.
 
@@ -3160,7 +3083,6 @@ Enfin, dans tous les domaines d’intervention évoqués précédemment, la ques
 ##### INDICATEUR 3.1 : Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3207,7 +3129,6 @@ Mode de calcul : nombre de missions démarrant en année n des jeunes issus des 
 Les Quartiers Prioritaires de la Ville (QPV) sont définis par la loi du 21 février 2014 de programmation pour la Ville et pour la cohésion urbaine.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3244,7 +3165,6 @@ Source des données : l’Office franco-allemand pour la Jeunesse (OFAJ), l’Of
 Mode de calcul : nombre de jeunes bénéficiaires ayant moins d’opportunité (JAMO) / nombre total de jeunes bénéficiaires soutenus par l’OFAJ, l’OFQJ et l’AEFJS. La qualification est opérée par les Offices. Par JAMO on entend des jeunes peu ou pas diplômés, des jeunes issus des quartiers prioritaires ou de zones rurales enclavées ou encore des jeunes scolarisés en réseaux d’éducation prioritaires. La notion de jeunes ayant moins d’opportunités est tirée du droit communautaire : elle est appréciée par rapport à leurs pairs dans une situation réputée comparable. La définition en est donnée dans le guide du programme européen Erasmus+ Jeunesse : « les jeunes ayant moins d’opportunités sont ceux qui se trouvent dans une situation dévalorisée par rapport à leurs pairs, parce qu’ils sont confrontés à une ou plusieurs situations ou obstacles ne leur permettant pas d’accéder de façon satisfaisante à l’éducation formelle et non formelle, à la mobilité transnationale et à la participation, la citoyenneté active, l’épanouissement personnel et l’intégration dans la société dans son ensemble ».
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3281,7 +3201,6 @@ Le taux moyen de 28,4 % recouvre par ailleurs une grande diversité entre les pr
 Fondé sur l’évaluation de la représentation des jeunes issus des quartiers populaires de la politique de la ville (QPV) au sein des séjours de cohésion, ce nouvel indicateur permet de mesurer la contribution du SNU au renforcement de la cohésion nationale. Le calcul s’appuie sur la géographie prioritaire de la politique de la ville définie par l’ANCT, antérieure au décret du 28 décembre 2023. Il est établi à partir du nombre de jeunes présents à l’arrivée des séjours de cohésion.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 La cible n’a pas été atteinte. En effet, les bons résultats de cet indicateur dépendent du nombre de lycées professionnels engagés dans le dispositif classes lycées engagés (CLE), lequel est moins attractif pour ces établissements (période estivale, période d’alternance professionnelle incompatibles avec des absences pour les CLE).
 
@@ -3326,7 +3245,6 @@ numérateur : nombre d’associations employant au plus deux salariés parmi cel
 dénominateur : nombre total d’associations ayant bénéficié d’une subvention au titre du FDVA dans le cadre du soutien au fonctionnement et aux innovations des associations.
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3345,7 +3263,6 @@ Le nombre d’associations bénéficiaires et de projets soutenus a cru fortemen
 L’augmentation de la dotation sur les deux dernières années, grâce à un prélèvement plus importants sur les comptes bancaires inactifs déchus, a permis une croissance des bénéficiaires de 37 % par rapport à 2023. La proportion d’associations non-employeuses ou avec au plus 2 salariés parmi celles ayant bénéficié d’une subvention au titre du fonds pour le développement de la vie associative (FDVA) dans le cadre du soutien au fonctionnement et aux innovations des associations est de 83 %. Ce taux est plus élevé d’un point qu’en 2024 mais il se situe néanmoins à 4 points en-dessous de la cible fixée.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Renforcer le contrôle et le suivi des risques au sein des accueils collectifs de mineurs (ACM)
 
@@ -3386,7 +3303,6 @@ Pour la première année, en 2025, le périmètre couvert par l’indicateur val
 La réalisation 2025 porte sur l’année scolaire 2024-2025. Le taux de contrôle des accueils collectifs de mineurs (ACM) s’établit à 6,93 %, soit une amélioration de près d’1 point par rapport au réalisé 2024 mais en deçà de la cible fixée (8 %). L’amélioration de ce taux constitue une priorité du ministère, qui a décidé de renforcer les moyens humains consacrés à l’inspection-contrôle-évaluation des accueils collectifs de mineurs.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3433,7 +3349,6 @@ La réalisation 2025 porte sur l’année scolaire 2024-2025. Le taux de contrô
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -3498,7 +3413,6 @@ La réalisation 2025 porte sur l’année scolaire 2024-2025. Le taux de contrô
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t435 pages=97 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3523,7 +3437,6 @@ La réalisation 2025 porte sur l’année scolaire 2024-2025. Le taux de contrô
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -3574,7 +3487,6 @@ La réalisation 2025 porte sur l’année scolaire 2024-2025. Le taux de contrô
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 <!-- tableau id=p099-t136 pages=99 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -3594,7 +3506,6 @@ La réalisation 2025 porte sur l’année scolaire 2024-2025. Le taux de contrô
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -3631,10 +3542,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3675,7 +3584,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 La commission mixte paritaire a minoré les crédits du programme 163 tels qu’inscrits au PLF 2025 de -89 200 000 € en AE=CP dans le cadre des efforts demandés aux différents ministères afin de contenir le déficit public à 5 % du PIB.
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -3716,7 +3624,6 @@ L’arrêté du 19 février 2025 portant report de crédits de fonds de concours
 Les rattachements des fonds de concours et des attributions de produits ont abondé le programme 163 (hors titre 2) pour un montant de +52 969 741 € en AE=CP :
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 - 52 834 516 € au titre du fonds 1-2-00418 « Participations financières privées ou publiques au financement d’actions en faveur de la vie associative » ;
 
@@ -3761,7 +3668,6 @@ Les rattachements des fonds de concours et des attributions de produits ont abon
 La réserve de précaution initiale sur le T2 s’élevait à -136 620 € en AE=CP. L’ensemble des crédits de titre 2 mis en réserve a fait l’objet d’un dégel lors des travaux de préliquidation de la paie.
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 ###### Hors titre 2
 
@@ -3801,7 +3707,6 @@ Deux mesures de fongibilité, pour un montant de 19 967 283 € en AE=CP, ont é
 Le plafond d’emplois du programme 163 a été fixé à 859 ETPT pour 2025, exclusivement dédiés à l’encadrement du SNU. Il couvre l’emploi des personnels (chefs de centre, adjoints, cadres et tuteurs) encadrant les jeunes dans le cadre des séjours de cohésion. Le plafond d’emplois exécuté s’élève à 130 ETPT dont 26 ETPT en CDD et 104 ETPT en CEE.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 La sous-exécution du plafond d’emplois s’explique par :
 
@@ -3855,7 +3760,6 @@ Les CEE ont représenté 104 ETPT et les CDD 26 ETPT.
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 Les emplois présentés ci-dessus sont destinés à la rémunération des personnels appelés à encadrer les jeunes en SNU lors des séjours de cohésion. En 2025, 130 ETPT ont ainsi été consommés à ce titre. Le recrutement des personnels intervenant dans ces centres a été effectué au niveau déconcentré.
 
@@ -3889,7 +3793,6 @@ La totalité des emplois alloués et consommés sur le programme 163 sont destin
 L’écart entre la prévision LFI 2025 et l’exécution s’explique principalement par deux mouvements de fongibilité asymétrique à destination du hors titre 2 de 19 967 283 € en AE=CP en vue du financement de dépenses d’encadrement intégrées dans les marchés de délégation globale du service national universel.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p108-t165 pages=108 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -3912,7 +3815,6 @@ L’écart entre la prévision LFI 2025 et l’exécution s’explique principal
 L’écart entre la prévision LFI 2025 et l’exécution s’explique principalement par deux mouvements de fongibilité asymétrique, de 19 967 283 € en AE=CP, en vue du financement de dépenses d’encadrement intégrées dans les marchés de délégation globale.
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 ### Dépenses pluriannuelles
 
@@ -3948,7 +3850,6 @@ L’écart entre la prévision LFI 2025 et l’exécution s’explique principal
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3988,7 +3889,6 @@ L’État soutient les dirigeants bénévoles dans leurs tâches et démarches a
 Corrigée des erreurs d’imputation, les dépenses relatives à l’action 1 s’élèvent à 72 791 830 € en AE et 73 194 155 € en CP (72 858 928 € en AE et 73 265 230 € hors réimputation ; 55 589 128 € en AE= CP en LFI 2025).
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 Les dépenses de fonctionnement s’élèvent à 3 713 977 € en AE et 4 146 774 € en CP corrigées des erreurs d’imputation (3 824 158 € en AE et 4 246 610 € en CP hors réimputation ; 4 215 304 € en AE=CP en LFI 2025) et sont entièrement dédiées à l’activité « fonctionnement et numérique de la vie associative ».
 
@@ -4009,7 +3909,6 @@ En 2025, les indicateurs évoluent positivement : près de 6 900 utilisateurs (+
 - La plateforme JeVeuxAider.gouv.fr et l’API engagement : 2 814 983 € en AE et 3 117 883 € en CP Les crédits exécutés sur le programme s’élèvent à 2 814 983 € en AE et 3 117 883 € en CP. Ces crédits correspondent, en AE, à 2,2 M€ au titre de la start-up d’État, 0,5 M€ pour développer des actions relatives au service civique (dont 0,1 M€ pour soutenir la création d’une offre dédiée aux 16-18 ans) et 0,1 M€, à titre exceptionnel, financés par France Travail, pour promouvoir le bénévolat dans les parcours de retour à l’emploi des bénéficiaires du Revenu de Solidarité Active (RSA). La plateforme numérique « JeVeuxAider.gouv.fr » et « l’API (application programming interface) engagement » sont deux services publics numériques destinés à développer et organiser l’engagement civique bénévole en France. Dans le cadre des politiques prioritaires du Gouvernement, JeVeuxAider.gouv.fr permet à toute personne âgée de plus de 16 ans de s’engager dans des missions de bénévolat proposées par des acteurs publics ou associatifs. JeVeuxAider.gouv.fr est aujourd’hui un outil de mobilisation dans le cadre de grandes causes de la solidarité : crise sanitaire, guerre en Ukraine, cyclone Chido à Mayotte, etc.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 Depuis le lancement de la plateforme, plus de 820 000 bénévoles (dont 155 000 en 2025) et 20 500 organisations (dont 4 000 en 2025 - associations, collectivités territoriales, organisations publiques, etc.) se sont inscrits partout en France. Le nombre de mises en relation en 2025 est supérieur à 154 000 pour un objectif de 145 000 en politique prioritaire du gouvernement (PPG).
 
@@ -4032,7 +3931,6 @@ Les crédits prévus en LFI 2025 étaient de 33,1 M€ en AE=CP auxquels s’ajo
 - Formation des bénévoles - Fonds de développement de la vie associative (FDVA) : 10 865 419 € en AE et 10 859 427 € en CP (8 075 852 € en AE=CP en LFI 2025)
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 En 2025, le FDVA Formation a permis le financement de plus de 2 414 associations dont 600 en convention pluriannuelle d’objectifs (CPO) pour former 150 000 bénévoles, élus ou responsables d’activité au travers de 4 290 projets de formation soutenus dont 1032 dans un cadre pluriannuel.
 
@@ -4053,7 +3951,6 @@ L’obtention de l’autorisation permet par ailleurs d’obtenir des subvention
 Les crédits consommés au programme s’élèvent en 2025 à 2,9 M€ en AE=CP. Les dépenses totales en 2025 au titre de Guid’Asso s’élèvent à 7,1 M€, elles comprennent outre les crédits du programme, les crédits constatés dans les comptes du FONJEP pour 4,2 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p114-t167 pages=114 -->
 - **Titre** : ACTION 02 – Actions en faveur de la jeunesse et de l'éducation populaire
@@ -4075,7 +3972,6 @@ L’action de l’État en faveur de la jeunesse et de l’éducation populaire 
 Le ministère attribue également, via ses directions régionales, des subventions à des associations locales JEP.
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 <!-- tableau id=p115-t170 pages=115 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4110,7 +4006,6 @@ En 2025, des crédits ont été consacrés à diverses dépenses liées aux acti
 L’Agence Erasmus+ France Jeunesse & Sport spécialisée dans l’éducation non formelle et l’engagement, fait partie de l’Agence du Service civique (cf. infra action 4). La contribution pour charges de service public versée par le Programme 163 à l’ASC contribue à financer les fonctions transversales aux deux activités de l’Agence, et contribue à ce titre au bon fonctionnement des programmes Erasmus et du Corps européen de solidarité. Par ailleurs, le ministère des Sports, de la jeunesse et de la vie associative doit, en qualité d’autorité nationale des programmes Erasmus+ Jeunesse & Sport et Corps européen de solidarité, faire auditer annuellement ces deux programmes. Cet audit suppose le recours à un organisme indépendant qui travaille selon les procédures définies par la Commission européenne (84 000 €).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses d’intervention s’élèvent à 143 053 586 € en AE et 150 320 662 € en CP (142 671 210 € en AE et 149 602 216 € en CP hors réimputation ; 145 802 794 € en AE=CP en LFI 2025). Elles se répartissent comme suit :
 
@@ -4139,7 +4034,6 @@ Les associations et fédérations agréées « jeunesse et éducation populaire 
 Les crédits prévus en LFI 2025 s’élevaient à 9,9 M€ en AE=CP. L’écart avec l’exécution s’explique par l’impact de l’annulation de crédits intervenue en cours de gestion (décret d’annulation du 25 avril 2025).
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 - Soutien national aux associations agréées Jeunesse et éducation populaire (JEP) : 8 184 500 € en AE=CP (7 328 585 € en AE=CP en LFI 2025) L’éducation populaire vise à assurer à chacun une formation tout au long de la vie, en dehors des institutions de formation classique initiale ou continue et en complément de l’enseignement formel. Elle ouvre l’accès à l’autonomie, développe la citoyenneté et repose sur un enseignement par les pairs.
 
@@ -4160,7 +4054,6 @@ Les crédits prévus en LFI s’élevaient à 5,8 M€ en AE=CP. L’écart avec
 L’intégralité des crédits disponibles consacrés aux PEDT/plan mercredi ont été dépensés.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Les métiers de l’animation : 960 649 € en AE et 976 707 € en CP (1 273 319 € en AE=CP)
 
@@ -4185,7 +4078,6 @@ L’Office Franco-allemand pour la jeunesse (OFAJ) est un organisme bi-gouvernem
 L’instrument principal de la coopération en faveur de la francophonie en matière de jeunesse est la Conférence des ministres de la jeunesse et des sports de la Francophonie (CONFEJES) qui joue à la fois le rôle d’une conférence ministérielle permanente chargée de dégager des orientations en matière de politique de jeunesse et le rôle d’un opérateur chargé de mettre en œuvre des programmes d’actions en faveur des jeunes francophones des pays du Sud. En 2025, le ministère a contribué à hauteur de 0,2 M€ au financement de ces programmes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 Par ailleurs, le ministère subventionne également divers organismes internationaux intervenant dans le domaine de la jeunesse tels que le Conseil de l’Europe, Commission nationale française pour l’UNESCO, et le GIP France Volontaires, et réalisent des dépenses relatives à la maintenance du site Découvrir le monde et à la promotion de mobilité internationale.
 
@@ -4208,7 +4100,6 @@ En 2025, l’aide financière apportée à l’information jeunesse s’établit
 L’exécution 2025 s’explique pour partie par le financement de l’association Infos jeunes France (IJF) pour un montant de 0,3 M€ et de l’association Freeform pour 0,2 M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t167 pages=120 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Développement du service civique
@@ -4243,7 +4134,6 @@ Le Service Civique jouit d’une forte notoriété. Il est ainsi connu par 91 % 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 La subvention pour charges de service public (SCSP) prévue en LFI 2025 s’élevait à 579 359 187 € en AE=CP.
 
@@ -4263,7 +4153,6 @@ Le nombre de volontaires s’établit à 136 200 en 2025, soit un niveau légèr
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t170 pages=122 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4301,12 +4190,10 @@ Cette baisse du coût par jeune s’explique principalement par les économies r
 Sur les dépenses spécifiques de titre 2, l’écart entre la LFI et l’exécution s’explique essentiellement par une exécution sur le HT2 des dépenses d’encadrement intégrées dans le cadre de marchés de délégation globale à des prestataires de l’organisation du séjour (encadrement, hébergement, restauration, activités) pour 17 716 jeunes sur 32 115. Ces dépenses ont pu être exécutées grâce à deux mouvements de fongibilité asymétrique pour un montant de 20 M€.
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 De plus, au 1er janvier 2026, un reliquat de 0,5 M€ est conservé dans les comptes de l’Agence de Services et de Paiement (ASP), chargé du paiement des Contrats d’Engagement Éducatifs (CEE). Ce reliquat est en baisse de 0,9 M€ par rapport au 31 décembre 2024. Ces crédits seront recouvrés en 2026.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4355,7 +4242,6 @@ L’écart de -30,5 M€ par rapport aux crédits ouverts en LFI 2025 s’expliq
 - l’annulation dans le cadre de la loi n° 2025-1173 de finances de fin de gestion pour 2025 de -20,9 M€ en AE et -1,9 M€ en CP.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4401,7 +4287,6 @@ Un ETPT, provenant du programme 150 « Formations supérieures et recherche univ
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -4433,7 +4318,6 @@ Sur l’ensemble de l’année 2025, la durée moyenne des contrats avant ruptur
 L’écart entre la subvention effectivement versée à l’ASC au titre du programme 163 (544,6 M€ en AE=CP) et les crédits ouverts (-34,8 M€) s’explique principalement par l’annulation et le redéploiement de crédits en gestion ainsi que par les crédits dédiés à l’animation territoriale (4,3 M € en AE=CP). De ce fait, l’objectif initial de 150 000 volontaires a été revu à la baisse à 135 000, cible qui a été atteinte (136 200 volontaires).
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 Le programme 219 « Sport » a contribué à hauteur de 0,05 M€ au financement du point national d’information du volet Sport du programme Erasmus+ porté par l’Agence du Service Civique.
 
@@ -4466,7 +4350,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p128-t141 pages=128 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4504,7 +4387,6 @@ Elles représentent 93,1 % du total des charges (contre 93,4 % au COFI 2024). Ce
 - pour un montant de 501,31 M€ aux versements effectués par l’ASP des indemnités dues aux jeunes (et aux structures) en Service Civique et aux cotisations sociales associées, ainsi qu’aux financements en lien avec des appels à projet ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 - aux dépenses enregistrées pour l’exécution des programmes européens, Erasmus+ Jeunesse et Sport et le Corps européen de solidarité.
 
@@ -4536,7 +4418,6 @@ La SCSP au titre du programme 163 finance les activités en lien avec le Service
 - 14,10 M€ au titre du Corps européen de solidarité (CES).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t154 pages=130 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -4611,7 +4492,6 @@ La SCSP au titre du programme 163 finance les activités en lien avec le Service
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t363 pages=131 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4651,7 +4531,6 @@ La SCSP au titre du programme 163 finance les activités en lien avec le Service
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p132-t151 pages=132 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -4688,7 +4567,6 @@ Un ETPT, provenant du programme 150 « Formations supérieures et recherche univ
 # PROGRAMME 350 : Jeux olympiques et paralympiques 2024
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4719,7 +4597,6 @@ Grâce à sa gestion rigoureuse, la SOLIDEO a pu restituer à ses principaux co-
 ##### Au fil de l’année 2025, 15 conventions d’objectifs qui prévoyaient des travaux en phase héritage ont été clôturées, concernant notamment la Marina de Marseille, le Centre aquatique olympique à Saint-Denis, le PRISME à Bobigny
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 ou encore la colline d’Élancourt. Les 9 dernières devront l’être à partir de 2026, dont deux seulement nécessitent encore des travaux : l’aménagement des abords du village olympique (livraison cette année) et le groupe scolaire de Saint-Denis (réception des travaux en 2027).
 
@@ -4740,7 +4617,6 @@ Au cours de cette phase, la SOLIDEO reste un établissement doté d’une person
 ##### INDICATEUR 1.2 : Nombre d’ouvrages financés par la SOLIDEO dont l’équilibre budgétaire est préservé
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4775,7 +4651,6 @@ SOLIDEO
 Les prévisions et les valeurs cibles des deux premiers sous-indicateurs retenues initialement dès le PAP 2021 (élaboré au printemps et à l’été 2020) se voulaient volontaristes et, par construction, n’ont pu tenir compte de la maquette budgétaire de la SOLIDEO approuvée lors de son Conseil d’administration (CA) du 13 octobre 2020. Celle-ci a fixé à 62 le nombre d’ouvrages placés sous sa maîtrise d’ouvrage ou sous sa supervision, nombre relevé à 64 lors du CA du 28 mars 2022, puis à 68 lors du CA du 19 juillet 2023 et enfin à 70 lors de celui du 25 octobre 2023. Ce périmètre est donc beaucoup plus large que celui qui avait été identifié à l’origine, puisqu’il intègre notamment la rénovation de 19 sites d’entraînement et une participation financière de la SOLIDEO à la construction d’ouvrages totalement nouveaux, suite à des arbitrages annoncés en 2020 (construction d’un mur d’escalade au Bourget, participation au financement des travaux du Pôle de Référence Inclusif Sportif Métropolitain – PRISME – à Bobigny, par exemple).
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 S’agissant du 1er sous-indicateur (notification du marché), la cible est désormais atteinte.
 
@@ -4813,7 +4688,6 @@ SOLIDEO
 Au cours de l’année 2025, aucun besoin complémentaire n’a été nécessaire pour finaliser les ouvrages.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -4860,7 +4734,6 @@ Au cours de l’année 2025, aucun besoin complémentaire n’a été nécessair
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -4920,7 +4793,6 @@ Au cours de l’année 2025, aucun besoin complémentaire n’a été nécessair
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -4952,7 +4824,6 @@ Au cours de l’année 2025, aucun besoin complémentaire n’a été nécessair
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 <!-- tableau id=p141-t228 pages=141 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4963,7 +4834,6 @@ Au cours de l’année 2025, aucun besoin complémentaire n’a été nécessair
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5010,7 +4880,6 @@ Le programme est clôturé au 31 décembre 2025.
 L’arrêté du 11 mars 2025 portant report de crédits a reporté 125 966 € en CP sur le programme 350 au titre des crédits généraux non consommés en 2024.
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 - Loi de finances de fin de gestion : -2 500 000 € en AE et -21 891 991 € en CP La loi de finances de fin de gestion n° 2025-1173 du 8 décembre 2025 a annulé -2 500 000 € en AE et -21 891 991 € en CP.
 
@@ -5042,7 +4911,6 @@ Un surgel de -20 306 755 € en CP est intervenu le 25 avril 2025, concomitammen
 Le programme 350 a été concerné par divers mouvements de dégel pour un montant total de +74 558 € en AE et +10 647 321 € en CP.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5078,12 +4946,10 @@ Le programme 350 a été concerné par divers mouvements de dégel pour un monta
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 Un reliquat de 30,9 M€ d’autorisations d’engagement (issu d’engagements juridiques non soldés) a été annulé par la suppression du programme en loi de finances pour 2026.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5121,7 +4987,6 @@ DÉPENSES D’INVESTISSEMENT
 Les dépenses d’investissement (3,75 M€ en CP) concernent des infrastructures liées aux Jeux olympiques, propriétés de l’État (l’échangeur de l’A86, le mur anti-bruit à Saint-Denis et d’autres aménagements de voies appartenant à l’État).
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -5161,7 +5026,6 @@ Les dépenses de fonctionnement (-20 000 € en AE et 94 761 € en CP) concerne
 - -20 000 € en AE = CP au titre du remboursement de France Stratégie dans le cadre de sa participation au financement de l’étude d’impact JOP 2024 (description des publics des JOP 2024).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5216,7 +5080,6 @@ Les dépenses de fonctionnement (-20 000 € en AE et 94 761 € en CP) concerne
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 ## Opérateurs
 
@@ -5243,7 +5106,6 @@ Au cours de l’année 2025, la SOLIDEO a pleinement assumé la phase d’hérit
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -5295,7 +5157,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t177 pages=151 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -5341,7 +5202,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 # PROGRAMME 385 : Jeux olympiques et paralympiques d'hiver 2030
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -5378,7 +5238,6 @@ Association sous régime de la loi de 1901, le comité d’organisation a pour m
 Créé par décret le 10 février 2025, cet établissement public industriel et commercial placé sous la tutelle de l’État, est très fortement inspiré, dans sa gouvernance comme dans ses missions, de la SOLIDEO créée en 2017 en vue des Jeux de Paris 2024. Il a son siège à Marseille, mais dispose également, depuis l’automne, de trois directions de sites à Chambéry (pour les clusters de Savoie et Haute-Savoie), à Briançon et à Nice. Il comptait 40 salariés à la fin de l’année 2025.
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 La SOLIDEO Alpes 2030 a pour mission de coordonner la livraison de tous les ouvrages pérennes et la réalisation de l’ensemble des opérations d’aménagement nécessaires à l’organisation des JOPH de 2030 (par distinction avec les équipements temporaires, qui relèvent du COJOP) et de veiller à la destination de ces ouvrages et de ces opérations à l’issue des Jeux.
 
@@ -5397,7 +5256,6 @@ A cet effet, sur un total d’une quarantaine d’équipements ou d’aménageme
 - Un total de 90 M€ au titre des frais de fonctionnement de l’établissement, auquel s’ajoute une TVA estimée à 120 M€ sur les opérations dont la SOLIDEO est maître d’ouvrage, ces deux montants étant intégralement financés par l’État. Le 26 novembre 2025, le COJOP 2030 et la SOLIDEO Alpes 2030 ont signé avec les huit organisations syndicales représentatives, patronales et salariales, la charte sociale, économique et environnementale des Jeux d’hiver. Très inspiré du document analogue élaboré en vue des Jeux de Paris 2024, ce texte se donne quatre priorités : « Soutenir l’emploi local et les clauses sociales adaptées aux TPE PME, garantir des conditions de travail exemplaires sur les chantiers, encourager l’économie circulaire et la sobriété énergétique et préserver les écosystèmes et la biodiversité alpins ».
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -5440,7 +5298,6 @@ A cet effet, sur un total d’une quarantaine d’équipements ou d’aménageme
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -5485,7 +5342,6 @@ A cet effet, sur un total d’une quarantaine d’équipements ou d’aménageme
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p158-t164 pages=158 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5496,7 +5352,6 @@ A cet effet, sur un total d’une quarantaine d’équipements ou d’aménageme
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 ## Justification au premier euro
 
@@ -5535,7 +5390,6 @@ A cet effet, sur un total d’une quarantaine d’équipements ou d’aménageme
 Le programme 385 « Jeux olympiques et paralympiques d’hiver 2030 » a été créé par l’amendement n° II-1163. Les crédits ouverts en LFI 2025 pour le programme se sont élevés à 20 000 000 € en AE et 9 200 000 € en CP.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -5571,7 +5425,6 @@ La mise en réserve de crédits pour 2025 a été effectuée conformément aux d
 La réserve de précaution initiale sur le programme 385 s’élevait à -994 600 € en AE et -400 600 € en CP. La réserve de précaution a été dégelée en intégralité en fin de gestion.
 
 <!-- p. 161 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 161 -->
 
 ### Dépenses pluriannuelles
 
@@ -5607,12 +5460,10 @@ La réserve de précaution initiale sur le programme 385 s’élevait à -994 60
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 Le montant des restes à payer de 10 206 000 € concernent uniquement la SOLIDEO Alpes 2030 et correspond au solde entre les engagements 2025 (18 505 400 €) et les paiements 2025 (8 299 400 €).
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 ### Justification par action
 
@@ -5653,7 +5504,6 @@ Les dépenses de fonctionnement (1,83 M€ en AE = CP) concernent la masse salar
 Les dépenses d’investissement (13 M€ en AE et 5,05 M€ en CP) ont permis de lancer les études relatives aux futures infrastructures liées aux Jeux olympiques, propriétés de l’État.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 DÉPENSES D’INTERVENTION
 

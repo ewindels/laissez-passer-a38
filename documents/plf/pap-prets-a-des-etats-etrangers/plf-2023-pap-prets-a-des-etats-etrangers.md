@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -120,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts à des États étrangers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -169,7 +167,6 @@ La quatrième section est débitée du montant des prêts consentis aux États m
 Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Prêts à des États étrangers Mission 9 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -210,7 +207,6 @@ Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (articl
 (+ : excédent ; - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -247,7 +243,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 Le montant total de recettes restant à recouvrer fin 2022 sera donc de 9,7 Md€ en tenant compte du remboursement anticipé en 2022 des échéances initialement programmées en 2023. La dernière échéance de remboursement est prévue en septembre 2041.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Prêts à des États étrangers Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -273,7 +268,6 @@ Le montant total de recettes restant à recouvrer fin 2022 sera donc de 9,7 Md�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -311,7 +305,6 @@ Le montant total de recettes restant à recouvrer fin 2022 sera donc de 9,7 Md�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Prêts à des États étrangers Mission 13 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -344,7 +337,6 @@ Le montant total de recettes restant à recouvrer fin 2022 sera donc de 9,7 Md�
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -377,7 +369,6 @@ Le programme, doté de crédits évaluatifs, prévoit en 2023 de stabiliser ses 
 ##### INDICATEUR 2.1 : Pourcentage de projets engagés qui répondent à un objectif climatique (atténuation et/ou adaptation au changement climatique) au sens des marqueurs de Rio (en % des engagements totaux hors projets militaires)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Objectifs et indicateurs de performance Programme n° 851 France 17 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -420,7 +411,6 @@ La période de deux ans a été choisie en référence au délai de validité de
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -461,7 +451,6 @@ Numérateur : nombre d’engagements liés au climat sur l’année n-1
 Dénominateur : nombre d’engagements totaux sur l’année n-1
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Objectifs et indicateurs de performance Programme n° 851 France 19 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -472,7 +461,6 @@ L’indicateur rend compte de la mobilisation effective des fonds correspondant 
 La prévision actualisée pour 2022 est de 73 %. La prévision 2023 est fixée à 55 %.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -501,7 +489,6 @@ La prévision actualisée pour 2022 est de 73 %. La prévision 2023 est fixée 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Présentation des crédits et des dépenses fiscales Programme n° 851 France 21 -->
 
 <!-- tableau id=p021-t226 pages=21 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -532,7 +519,6 @@ La prévision actualisée pour 2022 est de 73 %. La prévision 2023 est fixée 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -548,7 +534,6 @@ La prévision actualisée pour 2022 est de 73 %. La prévision 2023 est fixée 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Justification au premier euro Programme n° 851 France 23 -->
 
 ### Dépenses pluriannuelles
 
@@ -579,7 +564,6 @@ La prévision actualisée pour 2022 est de 73 %. La prévision 2023 est fixée 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Justification au premier euro PLF 2023 -->
 
 La clé prévisionnelle de décaissement des CP est de : 0,5 % la première année, puis 15,5 % les trois années suivantes, puis 20 % pendant deux ans et 13 % la dernière année.
 
@@ -590,7 +574,6 @@ Par ailleurs, la plupart de ces opérations s’exécutent sur plusieurs années
 Enfin, un travail d’apurement des autorisations d’engagement est effectué annuellement afin de ne conserver que des protocoles « vivants », l’objectif étant, ainsi, de fiabiliser le montant des restes à payer.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la Justification au premier euro Programme n° 851 France 25 -->
 
 ### Justification par action
 
@@ -628,7 +611,6 @@ Sur le plan sectoriel, la prédominance des transports et de l’énergie s’ex
 L’engagement juridique de l’État intervient lors de la signature de l’accord intergouvernemental de financement. L’impact budgétaire pour l’État est pluriannuel puisque les besoins de financement se matérialisent par des versements qui interviendront tout au long de la réalisation du projet financé. La concrétisation de décisions de financement liées à des interventions dans des États étrangers dépend fortement de facteurs exogènes (forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation et de réalisation des marchés, recours in fine à des crédits de marché, etc.) faisant peser un aléa important sur les délais d’engagement et de versement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Justification au premier euro PLF 2023 -->
 
 ##### Autorisations d’engagement (AE) :
 
@@ -653,7 +635,6 @@ En 2023, les principaux décaissements prévus concernent les secteurs des trans
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -680,7 +661,6 @@ Par ailleurs, un accord de restructuration de la dette de la République du Suri
 ##### INDICATEUR 1.1 : Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Prêts à des États étrangers pour consolidation de dettes envers la France Objectifs et indicateurs de performance Programme n° 852 29 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -719,7 +699,6 @@ Mode de calcul :
 Rapport entre le nombre de pays en situation de dette soutenable et le nombre total de pays ayant franchi le point d’achèvement de PPTE, en retenant uniquement les pays pour lesquels la France était l’un des cinq plus importants créanciers.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Objectifs et indicateurs de performance PLF 2023 -->
 
 La soutenabilité de la dette du pays considéré est évaluée à partir des analyses de soutenabilité de la dette réalisées par le Fonds monétaire international (FMI) et la Banque mondiale. Ces analyses permettent de classer les pays en trois catégories de risque de surendettement  : fort, moyen ou faible. Dans une vision prospective, on considère que le critère de soutenabilité est rempli pour les pays classés dans les catégories à risque faible de surendettement (aucun dépassement des plafonds d’endettement sur les 20 ans à venir) ou à risque moyen (dépassement des plafonds uniquement en cas de chocs exogènes). En revanche, un pays présentant aujourd’hui des ratios satisfaisants mais étant considéré comme à fort risque de surendettement (dépassement des seuils plafonds dans tous les scénarios étudiés) est considéré comme ne remplissant pas le critère de soutenabilité.
 
@@ -734,7 +713,6 @@ Cette dégradation générale de la soutenabilité de la dette est en partie due
 Dans ce contexte très incertain, cette tendance à des vulnérabilités accrues sur la dette publique, observée en 2022, pourrait se poursuivre en 2023.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Prêts à des États étrangers pour consolidation de dettes envers la France Présentation des crédits et des dépenses fiscales Programme n° 852 31 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -763,7 +741,6 @@ Dans ce contexte très incertain, cette tendance à des vulnérabilités accrues
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p032-t226 pages=32 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -794,7 +771,6 @@ Dans ce contexte très incertain, cette tendance à des vulnérabilités accrues
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Prêts à des États étrangers pour consolidation de dettes envers la France Justification au premier euro Programme n° 852 33 -->
 
 ## Justification au premier euro
 
@@ -822,7 +798,6 @@ Les recettes sont constituées des remboursements en capital qui sont effectués
 S’agissant des opérations d’annulation de créances, des crédits budgétaires du programme 110 « Aide économique et financière au développement » de la mission « Aide publique au développement » sont sollicités pour indemniser l’AFD au titre des annulations relevant du cadre de traitements par le Club de Paris ou de décisions françaises (par exemple  : dispositions des lois de finances pour 1990 et pour 1995, dites respectivement « Dakar 1 » et « Dakar 2 », annulant les créances d’APD sur certains pays d’Afrique sub-saharienne). Pour les créances portées directement par le Trésor, les annulations figurent dans le solde non reporté en loi de règlement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -858,7 +833,6 @@ S’agissant des opérations d’annulation de créances, des crédits budgétai
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Prêts à des États étrangers pour consolidation de dettes envers la France Justification au premier euro Programme n° 852 35 -->
 
 ### Justification par action
 
@@ -898,7 +872,6 @@ Les montants d’AE et de CP pour 2023 correspondent pour l’essentiel aux hyp
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -923,7 +896,6 @@ D’autres programmes du compte de concours financiers (programmes 851 et 852), 
 Dans la mesure où les crédits du présent programme complètent les crédits de bonification versés via le programme 110 pour le financement de l’activité de prêts bonifiés de l’AFD, les objectifs structurants et les indicateurs de performance correspondants sont communs aux programmes 110 et 853. Ils sont intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Présentation des crédits et des dépenses fiscales Programme n° 853 39 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -952,7 +924,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p040-t226 pages=40 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -983,7 +954,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Justification au premier euro Programme n° 853 41 -->
 
 ## Justification au premier euro
 
@@ -999,7 +969,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1037,7 +1006,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 À la suite du reclassement par l’INSEE des dépenses de RCS en dépense publique maastrichtienne, effectué dans le cadre de son examen du compte provisoire 2017, il a été décidé de ne pas apporter d’autorisations d’engagement supplémentaires à l’exception des opérations de soutien exceptionnel à l’Ukraine et à la Moldavie en 2022 réalisées sur crédits évaluatifs du programme. Les crédits de paiement viennent couvrir des autorisations d’engagement des années antérieures.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Justification au premier euro Programme n° 853 43 -->
 
 ### Justification par action
 
@@ -1079,7 +1047,6 @@ Aucune autorisation d’engagement n’est inscrite dans le PLF pour 2023. La de
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1102,7 +1069,6 @@ Le mouvement en recettes attendu en 2022 sur ce compte au titre des remboursem
 Aucun mouvement en recettes n’est donc attendu pour 2023.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Présentation des crédits et des dépenses fiscales Programme n° 854 47 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1127,7 +1093,6 @@ Aucun mouvement en recettes n’est donc attendu pour 2023.
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p048-t226 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1148,7 +1113,6 @@ Aucun mouvement en recettes n’est donc attendu pour 2023.
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Justification au premier euro Programme n° 854 49 -->
 
 ## Justification au premier euro
 
@@ -1164,7 +1128,6 @@ Aucun mouvement en recettes n’est donc attendu pour 2023.
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1200,7 +1163,6 @@ Aucun mouvement en recettes n’est donc attendu pour 2023.
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Justification au premier euro Programme n° 854 51 -->
 
 ### Justification par action
 

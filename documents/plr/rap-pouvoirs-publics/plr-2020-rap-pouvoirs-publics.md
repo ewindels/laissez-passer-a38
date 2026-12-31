@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -78,7 +77,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # POUVOIRS PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLR 2020 -->
 
 # RÉCAPITULATION DES CRÉDITS
 
@@ -122,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 9 -->
 
 # PRÉSIDENCE DE LA RÉPUBLIQUE
 
@@ -153,7 +150,6 @@ Le référentiel comptable de la présidence de la République résulte du princ
 Le plan comptable de la présidence se distingue du plan comptable de l’État en raison des spécificités de l’action de la présidence de la République comme l’action diplomatique en France (accueil d’autorités étrangères) et à l’international ou l’activité nationale, en lien avec les élus et les citoyens.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLR 2020 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -195,7 +191,6 @@ Pour mémoire, le budget élaboré lors de la LFI prévoyait un prélèvement su
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 11 -->
 
 <!-- tableau id=p011-t114 pages=11 -->
 | RECETTES (en €) | 2019 › Budget initial (LFI) | 2019 › Recettes encaissées | 2020 › Budget initial (LFI) | 2020 › Recettes encaissées |
@@ -248,7 +243,6 @@ L’augmentation des dépenses de personnel est toutefois restée contenue pour 
 - la diminution des allocations chômage d’aide au retour à l’emploi de 0,15 M€ (soit - 20,4 %).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLR 2020 -->
 
 ## B - Les dépenses de déplacement (6,99 M€ en AE et 8,79 M€ en CP)
 
@@ -283,7 +277,6 @@ La présentation des dépenses de fonctionnement courant par destination (La nom
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 13 -->
 
 La rubrique « Action présidentielle » représente les dépenses liées aux réceptions. Elle comprend différentes manifestations récurrentes (les Journées européennes du patrimoine, les cérémonies de vœux) et des réceptions liées à la diplomatie et à l’actualité (déjeuners avec des chefs d’État, déjeuners avec les élus, etc.). Ces dépenses représentent 2,06 M€ en 2020 en CP, soit 13 % des dépenses de fonctionnement et 1,93 % du budget de la présidence.
 
@@ -314,7 +307,6 @@ Les dépenses d’investissement sont très nettement supérieures (+56,91 %) �
 - la mise en place du SIRH (0,06 M€ en AE et 0,07 M€ en CP).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLR 2020 -->
 
 ## S’agissant des investissements immobiliers (4,34 M€ en AE et 3,64 M€ en CP), les principaux projets étaient en 2020 :
 
@@ -372,7 +364,6 @@ Les recettes liées aux événements diminuent de 0,70 M€ et s’établissent
 Les recettes du restaurant administratif s’élèvent à hauteur de 0,39 M€ en 2020, en diminution de 0,19 M€ par rapport à 2019, soit une baisse de 33 %. Cette diminution est essentiellement due à une diminution de la fréquentation du restaurant en raison de la crise sanitaire et un recours accru au télétravail.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 15 -->
 
 Les produits locatifs sont en hausse (+ 7,6 %) quant à eux, dans le cadre de la mise en œuvre du règlement intérieur des logements sur le site du palais de l’Alma et de l’augmentation du nombre de conventions d’occupation soumises au paiement d’une redevance.
 
@@ -399,7 +390,6 @@ Le poste des « Autres produits » comptabilise notamment le reversement suite 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLR 2020 -->
 
 ## PRÉSENTATION COMPTABLE
 
@@ -450,7 +440,6 @@ La diminution de ces charges est toutefois atténuée pour deux raisons principa
 - une augmentation des autres charges de gestion liée à la hausse des prestations informatiques (0,2 M€) et à l’augmentation des taxes (0,19 M€).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 17 -->
 
 A noter, que l’enveloppe budgétaire des dépenses de personnel se situe à 70,97 M€ contre 69,32 M€ pour les charges de personnel en raison d’un niveau de remboursements important en 2020 des traitements des agents mis à disposition, conformément à ce que prévoient les conventions signées avec les administrations d’origine.
 
@@ -487,7 +476,6 @@ Pour mémoire, le montant de la dotation inscrite en loi de finances initiale 20
 Les produits propres ou produits avec contrepartie directe représentaient 1,94 M€ en 2020 (2,48 M€ en 2019), soit - 22 % par rapport à 2019. Cette diminution des recettes a pour principale origine la baisse des remboursements de dépenses liées à des événements ; ces remboursements ont été plus importants en 2019 du fait notamment de l’organisation du G7 par la France.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLR 2020 -->
 
 <!-- tableau id=p018-t114 pages=18 -->
 | Produits avec contrepartie directe ou produits propres (en €) | 2020 | 2019 | ÉVOLUTION |
@@ -526,7 +514,6 @@ L’exécution budgétaire présente un excédent de trésorerie à hauteur de 2
 ## L’exécution comptable présente, quant à elle, un résultat comptable bénéficiaire de 8 409 808,88 €.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 19 -->
 
 # ASSEMBLÉES PARLEMENTAIRES
 
@@ -544,7 +531,6 @@ L’utilisation de la dotation de l'Assemblée nationale et les résultats de so
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics Mission SÉNAT PLR 2020 -->
 
 ## SÉNAT
 
@@ -562,7 +548,6 @@ L’utilisation de la dotation du Sénat et les résultats de son exécution bud
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 LA CHAÎNE PARLEMENTAIRE Pouvoirs publics Mission 21 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -579,7 +564,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pouvoirs publics Mission CONSEIL CONSTITUTIONNEL PLR 2020 -->
 
 # CONSEIL CONSTITUTIONNEL
 
@@ -618,7 +602,6 @@ Dans le cadre de la crise sanitaire, le Conseil a dû engager des dépenses de f
 Parallèlement, un certain nombre de projets prévus en section d’investissement sont en phase d’étude, ce qui a limité les montants en section d’investissement alors qu’augmentaient les frais d’études et de recherches en section de fonctionnement.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 COUR DE JUSTICE DE LA RÉPUBLIQUE Pouvoirs publics Mission 23 -->
 
 # COUR DE JUSTICE DE LA RÉPUBLIQUE
 

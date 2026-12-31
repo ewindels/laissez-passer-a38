@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -67,7 +66,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -78,7 +76,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -110,7 +107,6 @@ Récapitulation des crédits 8
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2013 -->
 
 ### PRÉSENTATION DES COMPTES DE LA PRÉSIDENCE DE LA RÉPUBLIQUE
 
@@ -148,7 +144,6 @@ Les charges et les produits 2013 sont retracés dans le tableau ci-dessous. Pour
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 11 -->
 
 ### DESCRIPTION DES CHARGES
 
@@ -186,7 +181,6 @@ En 2013, la masse salariale se décompose entre :
 - 49,48 M€ pour les fonctionnaires et agents publics mis à disposition, – 11,15 M€ pour les contractuels, dont 0,7 M€ au titre des allocations d’aide au retour à l’emploi, – 6,98 M€ au titre des indemnités de sujétions.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2013 -->
 
 ### DÉPLACEMENTS PRÉSIDENTIELS (14,75 M€)
 
@@ -215,7 +209,6 @@ La politique de maîtrise des coûts repose en effet depuis mi 2012 sur un ensem
 - les avions de l'ETEC : 6 560 942 € contre 6 723 579 € en 2012. Cette réduction, constatée malgré la programmation de déplacements éloignés et plus nombreux, tient essentiellement à la systématisation du choix du moyen de transport le moins onéreux, mais aussi au fait qu’aucun avion « spare » n’a voyagé à vide et qu’aucune avarie n’a justifié ni la reconfiguration de l’avion de la délégation, ni le décollage de l’appareil de secours en alerte sur l’aérodrome de départ.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 ### CHARGES DE FONCTIONNEMENT COURANT (14,71 M€)
 
@@ -262,7 +255,6 @@ La progression de 13,8 % des dépenses relatives aux fluides (+0,2 M€) recouvr
 - Le doublement de la consommation d’eau tient au rétablissement de factures antérieures liquidées par le distributeur à partir d’estimations. L’augmentation du gaz et des combustibles s’explique, pour sa part, par les conditions climatiques de l’hiver 2012-2013. La consommation électrique est maîtrisée puisqu’elle ne progresse que de 0,2 % en kWh, ce qui représente toutefois une facturation en augmentation de 4,9 %.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2013 -->
 
 - La réduction de la flotte de véhicules de la présidence de la République, le remplacement des grosses cylindrées par des véhicules plus modestes, les nouvelles conditions tarifaires de l’UGAP, ainsi qu’une optimisation des modalités de déplacements, expliquent la baisse significative des dépenses de carburant. Le coût complet de l’utilisation des véhicules de la présidence de la République est maîtrisé : 0,34 €/km (en moyenne annuelle) pour 1 265 237 km parcourus et 109 718 litres de carburants consommés, contre 0,36 €/km en 2012 pour 1 542 061 km et 152 177 litres consommés.
 
@@ -307,7 +299,6 @@ Les autres services extérieurs recouvrent des dépenses de natures diverses :
 - Les dépenses consacrées aux cadeaux diplomatiques représentent 0,126 M€, contre 0,187 M€ en 2012, soit une réduction de 33 % ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 - La recherche de réduction des coûts des manifestations et évènements récurrents s’est poursuivie en 2013 :
 
@@ -348,7 +339,6 @@ Ce poste de dépenses, d’un montant total de 4 331 764 €, regroupe :
 - une provision pour gros entretien de 1 100 000 €.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2013 -->
 
 ### CHARGES EXCEPTIONNELLES
 
@@ -383,7 +373,6 @@ Après restitution de 2,25 M€ en LFR au budget de l’État, le résultat réa
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2013 -->
 
 ## ASSEMBLEE NATIONALE
 
@@ -396,7 +385,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## SÉNAT
 
@@ -412,7 +400,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2013 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -433,7 +420,6 @@ L'utilisation de la dotation de la chaîne parlementaire et les résultats des s
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2013 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -488,7 +474,6 @@ La dépense est supérieure à la prévision (49 427,16 €, soit +26,73 %) du f
 Les dépenses consacrées aux relations extérieures sont très proches de la prévision (+2,97 %). Le dépassement s’explique par des déplacements lointains, donc coûteux (Canada, Brésil, …).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 23 -->
 
 <!-- tableau id=p023-t139 pages=23 -->
 - **Titre** : Action IV : Entretien et travaux
@@ -539,7 +524,6 @@ Solde général global 1 607 939,88
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2013 -->
 
 Les crédits alloués à la Cour de justice de la République sont destinés à permettre le fonctionnement continu de l’institution en toute sécurité. L’ensemble des dépenses effectives a été conforme aux dépenses prévisionnelles avec une nette diminution du poste loyer. Le budget total alloué était de 921 725 € dont 780 225 € pour les frais de fonctionnement, 70 000 € pour les frais de justice et 71 500 € pour frais de procès.
 
@@ -558,7 +542,6 @@ Sur cet excédent, une somme de 28 454,99 € a été reversée au paiement du n
 - 53 714,06 € excédent frais de fonctionnement et excédent frais de justice. L’exécution budgétaire 2013 s’est effectuée sans aléa.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 27 -->
 
 <!-- tableau id=p027-t139 pages=27 -->
 - **Titre** : Comparatif prévisions / dépenses réelles courantes sur l’année 2013

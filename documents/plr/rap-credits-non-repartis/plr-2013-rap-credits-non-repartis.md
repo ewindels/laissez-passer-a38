@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -67,7 +66,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Provisions
 
@@ -78,7 +76,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Provisions Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -101,7 +98,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PROGRAMME 551 -->
 
 # Provision relative aux rémunérations publiques
 
@@ -118,14 +114,12 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Provision relative aux rémunérations publiques Programme n° 551 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
 Ce programme, créé en application de l’article 7 de la loi organique relative aux lois de finances (LOLF), est une dotation pour mesures générales en matière de rémunérations dont la répartition par programme ne peut être déterminée avec précision au moment du vote des crédits.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 551 Provision relative aux rémunérations publiques 11 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -145,7 +139,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 (*) hors FDC et ADP pour les montants de la LFI La dotation pour mesures générales en matière de rémunérations vise à permettre le financement de mesures en matière de rémunérations « dont la répartition par programme ne peut être déterminée avec précision au moment du vote des crédits » (article 7 de la LOLF). Cette provision est répartie en cours de gestion, dans la limite des crédits ouverts, par arrêté ministériel (article 11 de la LOLF). La loi de finances pour 2013 ne comportait pas de crédits inscrits sur cette dotation. En effet, les crédits destinés à la rémunération des agents de l’Etat en 2013 ont été intégralement répartis entre les missions et les programmes supportant des crédits de masse salariale.
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 552 -->
 
 # Dépenses accidentelles et imprévisibles
 
@@ -162,14 +155,12 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Dépenses accidentelles et imprévisibles Programme n° 552 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
 Ce programme, créé en application de l’article 7 de la loi organique relative aux lois de finances (LOLF), est une dotation pour dépenses accidentelles, destinée à faire face à des calamités ou des dépenses imprévisibles dont la répartition par programme ne peut être déterminée au moment du vote de la loi de finances initiale.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 552 Dépenses accidentelles et imprévisibles 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -202,7 +193,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -231,7 +221,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 552 Dépenses accidentelles et imprévisibles 17 -->
 
 <!-- tableau id=p017-t236 pages=17 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -249,7 +238,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 (*) y.c. FDC et ADP
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -273,7 +261,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 552 Dépenses accidentelles et imprévisibles 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 

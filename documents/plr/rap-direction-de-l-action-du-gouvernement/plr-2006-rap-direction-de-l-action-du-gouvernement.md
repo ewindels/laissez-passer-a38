@@ -89,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -122,7 +121,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -147,7 +145,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -174,7 +171,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Coordination du travail gouvernemental Programme n° 129 11 -->
 
 ## PROGRAMME 129
 
@@ -193,7 +189,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -210,7 +205,6 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 - améliorer l’information du citoyen sur les actions du Gouvernement, - faciliter l’accès des usagers à l’information administrative à moindre coût, - améliorer l’information administrative du public, diffusée par la documentation française et les centres interministériels de renseignement administratif, - assurer la progression de la diffusion des ouvrages édités par la documentation française, - maîtriser le coût de la fonction soutien assurée par la direction des services administratifs et financiers. Le résultat du premier objectif est conforme à la cible qui avait été prévue dans le PAP 2006 puisque le pourcentage de personnes interrogées déclarant avoir l’impression de voir, lire ou entendre régulièrement ou de temps en temps des campagnes de communication faites par les pouvoirs publics est conforme à la cible. L’efficacité de l’action administrative dans ce domaine semble atteinte. Cependant, le service d’information du Gouvernement souligne que l’indicateur choisi, à savoir la visibilité des campagnes de communication gouvernementale, n’est pas très pertinent puisqu’il ne rend pas compte du rôle de coordination joué par le service d’information du Gouvernement. En effet, il n’y a que très peu de chances que les citoyens interrogés dans le cadre du baromètre fassent la distinction entre les campagnes coordonnées par le service d’information du Gouvernement et les autres. Aussi, bien que l’indicateur actuel ait fait l’objet de modifications dans le PAP 2007, un nouvel indicateur plus représentatif d’une activité de coordination et de conception interministérielle croissante du service d’information du Gouvernement sera proposé pour le PAP 2008. Les résultats du deuxième objectif sont globalement satisfaisants dans la mesure où le coût unitaire du renseignement administratif disponible sur « service-public.fr » a fortement diminué (même si celui du renseignement administratif sur « Allô 3939 » a légèrement augmenté), ce qui renforce le constat de la capacité de la documentation française à assumer un rôle pilote dans le domaine de l’information administrative en étant simultanément l’opérateur de plusieurs sites Internet grand public. D’une façon générale, ces résultats viennent également conforter l’appréciation que l’engagement d’amélioration de la qualité de gestion de la documentation française pour l’ensemble de ses activités a été tenu. Le résultat du troisième objectif est également positif dans la mesure où les visiteurs du portail « service-public.fr » sont satisfaits de l’information administrative à laquelle ils ont accès, ce qui souligne les efforts faits par la documentation française pour améliorer la qualité de service dans ce domaine. Faute de moyens appropriés (impossibilité de lancer une enquête de satisfaction auprès des usagers), la qualité de service du renseignement administratif par téléphone et par là même des centres interministériels de renseignement administratif n’a pu être mesurée en 2006. Le résultat du quatrième objectif est en deçà de la prévision en raison de la hausse du nombre de titres nouveaux publiés (marque de la volonté de renouvellement de la documentation française) conjuguée à la baisse du nombre d’exemplaires de publications vendues (cette légère baisse venant après les tirages exceptionnels liés au référendum européen). Néanmoins, la documentation française fait observer que l’effort effectué en matière de nouveaux titres de publication sera récompensé par de meilleures ventes au cours de l’année 2007. Les résultats du cinquième objectif sont mitigés. Cet objectif comporte trois indicateurs relatifs aux achats, aux coûts de gestion de l’immobilier et à l’efficience de la gestion des ressources humaines. S’agissant des achats, les économies réalisées par la globalisation n’ont pu être mesurées en raison de problèmes internes (mise en place de l’organisation et des structures permettant la professionnalisation des achats notamment) et externes (le retard pris par certaines opérations de mutualisation comme la téléphonie mobile par exemple). En revanche, sur les deux autres points, la capacité de la direction des services administratifs et financiers à maîtriser les dépenses immobilières dans son périmètre de soutien ainsi que l’efficience constatée en matière de gestion des ressources humaines doivent être soulignées. Toutefois, ces deux derniers indicateurs seront revus pour le PAP 2008 afin de mettre en place des dispositifs de mesure de l’efficience plus conformes aux standards interministériels. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 129 Coordination du travail gouvernemental 13 -->
 
 ## OBJECTIF 1 : Améliorer l’information du citoyen sur les actions du Gouvernement
 
@@ -229,14 +223,12 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 - INDICATEUR 4.1 : Diffusion commerciale des nouveaux ouvrages édités par la Documentation française
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## OBJECTIF 5 : Maîtriser le coût de la fonction de soutien assurée par la direction des services administratifs et financiers (DSAF)
 
 - INDICATEUR 5.1 : Economies réalisées par la globalisation des achats - INDICATEUR 5.2 : Dépenses immobilières par m² - INDICATEUR 5.3 : Effectifs gérés (en nombre d’agents) par gestionnaire de ressources humaines
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 15 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -270,7 +262,6 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p016-t131 pages=16 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -300,7 +291,6 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -343,7 +333,6 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -369,7 +358,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 19 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -395,7 +383,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -434,7 +421,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 21 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -481,7 +467,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p022-t137 pages=22 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -519,7 +504,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 23 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -567,7 +551,6 @@ Action n°10 (19,12%)
 Action n°11 (4,70%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -590,7 +573,6 @@ Présentation générale du programme : Les services du Premier ministre constit
 - un BOP soutien sous la responsabilité du DSAF (Directeur des services administratifs et financiers) regroupe les dépenses de rémunérations, fonctionnement et d’investissement des structures du programme non dotées d’un BOP spécifique.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 25 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -617,7 +599,6 @@ ACTION n° 10 : Soutien
 ACTION n° 11 : Stratégie et prospective
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -644,7 +625,6 @@ Commentaires techniques : Il s’agit du pourcentage de personnes interrogées d
 Commentaires techniques :
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 27 -->
 
 L’indicateur est obtenu à partir du ratio : coût complet annuel de service-public.fr / nombre de consultations. Le coût complet doit être entendu au sens de la comptabilité d’analyse des coûts, i.e. intégrant notamment les coûts de développement et de gestion du site (outils logiciels, par exemple), les coûts de consultation (liaisons spécialisées, hébergement), et, bien évidemment, les coûts de personnel imputables à la gestion et à la consultation du portail. Les données de calcul sont extraites des systèmes de comptabilité analytique de la Documentation française. Analyse des résultats et des écarts : Le coût unitaire évalué provisoirement pour 2006 est à nouveau moins élevé que prévu pour 2 raisons :
 
@@ -673,7 +653,6 @@ Commentaires techniques : Pour le calcul du coût d’un renseignement administr
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Commentaires techniques : L’indicateur « nombre total de visites satisfaites » est calculé selon les modalités suivantes : nombre annuel de visites X taux moyen de satisfaction des usagers. Cet indicateur prend en compte la progression du nombre de visites des internautes, suivie mensuellement depuis novembre 2000, qui peut par ailleurs être comparée à celle d’autres sites de l’administration ou de sites d’information. La Documentation française publie aussi le nombre de pages vues, pour chacune des rubriques du portail. Le degré de satisfaction des usagers a été recueilli par une enquête externe menée en décembre 2006 auprès de plus de 2000 usagers. Analyse des résultats et des écarts : Le nombre des visites sur le portail « Service-Public.fr » a progressé de +6% en 2006, à 31,5 millions de visites, mais reste inférieur à ce qui a été prévu. Le taux de satisfaction des usagers a atteint à nouveau 97%. Le nombre de « visites satisfaites » s’élève ainsi à 30,6 millions, soit 93% de la prévision antérieure, contre 28,8 millions en 2005. Une campagne d’information a été entamée en fin d’année 2006 pour faire connaître le portail à de nouveaux publics potentiels. Les indicateurs techniques (taux de disponibilité de la page d’accueil, temps moyen de chargement, etc.) sont très élevés. La lettre d’information (hebdomadaire) de Service-Public, qui incite les usagers à venir consulter les nouveaux renseignements mis à jour sur le site, compte 125 000 abonnés. Les prévisions pour 2007 sont maintenues, mais une nouvelle prévision pour les années 2008 et 2009 sera établie dans le cadre de la préparation du PLF 2008.
 
@@ -698,7 +677,6 @@ Commentaires techniques : L’indicateur de qualité de service du renseignement
 Commentaires techniques :
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 29 -->
 
 L’indicateur est calculé selon les modalités suivantes : total des exemplaires d’ouvrages et périodiques diffusés à titre payant sur l’année N / nombre total des nouveaux titres d’ouvrages et périodiques édités par la Documentation française cette même année N. La valeur brute du ratio calculée pour l’année 2004 (soit un total de 2040) constitue la base 100. Il s’agit donc d’une valeur dont la signification est purement arithmétique, car elle ne traduit par aucune grandeur réelle, et qui doit être analysée au regard exclusif de ses variations pluriannuelles. Les données sont issues des statistiques de vente et diffusion extraites du progiciel commercial Documentation française (Harmonie). Analyse des résultats et des écarts : Le résultat 2006 confirme la forte sensibilité (« volatilité ») de cet indicateur aux variations du nombre de nouveautés éditées pendant l’année. De fait, la forte augmentation du nombre de nouveautés éditées en 2006 (+21%), par rapport à 2005, provoque une baisse mécanique de l’indicateur à la valeur 84 ; cette baisse étant accentuée par la baisse du nombre d’exemplaires de publications vendues pendant l’année 2006 (-16%), par rapport à l’exceptionnelle année 2005 (au cours de laquelle 2 titres sur la constitution européenne avaient représenté 17% des ventes). Il convient de nuancer la baisse de cet indicateur en 2006 pour les 2 raisons suivantes : on assiste, en effet, à une meilleure « dispersion » des ventes et à une progression sectorielle du nombre d’exemplaires vendus par titre pour les ouvrages au-delà des 20 meilleures ventes et, par ailleurs, l’accroissement du nombre de nouveautés publiées au second semestre de l’année 2006 devrait favoriser les ventes de l’année 2007. OBJECTIF n° 5 : Maîtriser le coût de la fonction de soutien assurée par la direction des services administratifs et financiers (DSAF) (du point de vue du contribuable)
 
@@ -727,7 +705,6 @@ Commentaires techniques : Cet indicateur vise à mesurer la réduction du coût 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Commentaires techniques : Ce ratio rapporte l’ensemble des dépenses immobilières engagées et réalisées, sur le titre 3 et le titre 5, à la surface globale des implantations gérées par le bureau de la gestion immobilière de la DSAF (soit 50 634 m2). Les données sont issues du bureau des affaires immobilières de la division du patrimoine et de la logistique de la DSAF. Analyse des résultats et des écarts : Crédits de paiement versés en 2006 :
 
@@ -744,7 +721,6 @@ Commentaires techniques : Ce ratio rapporte l’ensemble des dépenses immobili�
 Commentaires techniques : Cet indicateur est mesuré par le quotient de l’effectif réel dans le périmètre du BOP soutien auquel s’ajoute celui de l’ENA et des IRA dont la DSAF gère les fonctionnaires et celui de la DIACT dont elle gère l’ensemble des personnels (soit 2 038 ETPT) sur l’effectif de gestionnaires de la sous-direction des ressources humaines (soit 57 ETPT). Analyse des résultats et des écarts : Le résultat constaté pour l’année 2006 est très proche de la prévision faite dans le cadre du PAP 2007. Par ailleurs, par rapport à 2005, il est observé une certaine stabilité du ratio (36 en 2005 contre 35,75 en 2006). Cet indicateur est cependant insuffisant pour illustrer l’ensemble de la fonction de soutien RH car, comme l’a notamment souligné le CIAP dans son rapport d’audit sur la mission « direction de l’action du gouvernement » de décembre 2006, il ne prend pas en compte l’ensemble des agents qui assurent la gestion du personnel. Il y manque ainsi la totalité des services de gestion de proximité des grandes directions. Par ailleurs, ce ratio ne tient pas compte non plus d’un grand nombre d’actes de gestion qui portent sur des emplois ne décomptant pas le plafond ministériel d’emplois : 500 personnels mis à disposition gratuitement et autant de collaborateurs à l’acte ou à la tâche. Il ne prend pas en considération non plus les personnels gérés par la DSAF à la suite de fusions de corps, et dont les effectifs ne figurent pas au plafond d’emploi ministériel. Il sera donc proposé un indicateur qui d’une part, reflètera mieux l’activité de gestion de personnel dans les services, et, d’autre part, autorisera une comparabilité interministérielle.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 31 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -780,7 +756,6 @@ Commentaires techniques : Cet indicateur est mesuré par le quotient de l’effe
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p032-t131 pages=32 -->
 - **Titre** : CONSOMMATION
@@ -829,7 +804,6 @@ Commentaires techniques : Cet indicateur est mesuré par le quotient de l’effe
 ### Pour ce qui concerne le périmètre du BOP « Soutien » : A - La répartition initiale des effectifs
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 33 -->
 
 En LFI pour 2006, le périmètre des services généraux du Premier ministre (budget opérationnel de programme soutien du programme 129) a évolué en raison du transfert sortant des services de la réforme de l’État. Le périmètre du BOP « soutien » est constitué des sous actions figurant dans le tableau ci-dessous.
 
@@ -864,7 +838,6 @@ TOTAL 1895,26
 Les emplois de catégories A représentent environ 25 % de l’effectif total, ce sont des emplois dévolus à des missions de conception et de coordination du travail gouvernemental qui constituent l’essentiel des fonctions des services et directions du BOP « soutien ». La catégorie C représente 38 % des effectifs, les tâches de cette catégorie d’emplois sont principalement dédiées aux fonctions de soutien de l’ensemble des services et plus particulièrement des cabinets ministériels. Un quart des agents sont des non titulaires et ce, en raison de fonctions spécifiques pour l’exercice desquelles il n’existe pas de filière corps de fonctionnaires notamment, dans les métiers de l’édition et de la publication mais aussi les métiers de la communication, ou du fait de la rareté des fonctionnaires formés à ces métiers (informaticiens notamment). B - Sorties réalisées en 2006 403 départs sont intervenus en 2006, dont 29 départs à la retraite. Ces départs ont eu lieu à la date moyenne du 29/07/2006. En outre, 16 transferts sortants du BOP soutien ont été enregistrés, dont 13 au profit du ministère des affaires étrangères, 2 du ministère de l’intérieur et 1 du ministère de la culture. Il s’agit d’emplois de la réserve interministérielle du corps des administrateurs civils. C - Entrées réalisées en 2006 492 entrées sont intervenues en 2006, dont 197 recrutements de titulaires et 295 de non titulaires. Ces entrées ont eu lieu à la date moyenne du 08/06/2006. Le solde des entrées-sorties s’établit donc à 113,12 ETPT, en 2006. En raison des nombreux accueils en détachements de personnels d’autres ministères ainsi que des personnels de France Télécom et La Poste réalisés dans le courant de l’année 2006.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p034-t113 pages=34 -->
 |  | PRÉVU | RÉALISÉ |
@@ -908,7 +881,6 @@ Les sorties ont été conformes aux prévisions. Concernant les entrées, l'éca
 ### Pour ce qui concerne le périmètre du BOP « Soutien » :
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 <!-- tableau id=p035-t113 pages=35 -->
 | ARTICLE D’EXÉCUTION ET INTITULÉ DE L’ACTION | + | LFI 2006 (ETPT) | TRANSFERT DE GESTION (ETPT) | RÉALISATION 2006 (ETPT) |
@@ -938,7 +910,6 @@ Pour ce qui concerne le périmètre du BOP « Soutien » : A - Coût moyen par c
 - Catégorie A+ : 85 525€ - Catégorie A : 53 254€ - Catégorie B : 37 835€ - Catégorie C : 30 944€ - Contractuels : 48 337€ B - Mesures générales La valeur moyenne du point fonction publique a augmenté de 1,21% en 2006 par rapport à 2005. En conséquence, la masse salariale du programme a cru de 0,68 M€ hors CAS Pensions. En outre, l’attribution d’un point uniforme au 1er novembre 2006 a représenté 0,01 M€ sur les deux derniers mois de l’année 2006, hors CAS Pensions. C - Mesures catégorielles Les mesures catégorielles ministérielles mises en œuvres en 2006 n’ont concerné que les mesures indemnitaires pour un montant total de 1,5 M€, consacrés à la revalorisation des taux moyens et à la mise en place de l’ARR (allocation de responsabilité et de résultats) pour les catégories A.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 En outre, l’application en novembre 2006 des accords du 25 janvier 2006 relatifs à la promotion professionnelle et à l’amélioration des carrières dans la fonction publique a induit une dépense de 0,01 M€ en 2006 (hors cotisation au CAS Pensions). D - Glissement - Vieillesse - Technicité En 2006, le GVT positif est estimé à 1,6 %, ce qui a représenté une progression de la masse salariale de 0,73 M€ (hors contribution employeur au CAS Pensions). En 2006, le GVT négatif est estimé à -2,7 %, ce qui a représenté une diminution de la masse salariale de 1,25 M€ (hors contribution employeur au CAS Pensions).
 
@@ -947,7 +918,6 @@ En outre, l’application en novembre 2006 des accords du 25 janvier 2006 relati
 Pour ce qui concerne le périmètre du BOP « Soutien » : A - Compte d’affectation spéciale des pensions En 2006, le contribution employeur au compte d’affectation spéciale « Pensions » s’est élevée à 13,82 M€ au titre des agents titulaires civils (taux de 50,2 % y compris allocation temporaire d’invalidité). B - Prestations sociales relevant du Titre 2 Les prestations sociales obligatoires distribuées aux agents en 2006 ont représenté un montant total de 0,05 M€ portant sur les natures de dépenses suivantes : rentes d’accidents du travail, accidents du travail, allocations pour enfants handicapés, garde de jeunes enfants, séjours d'enfants. Les prestations sociales facultatives distribuées aux agents en 2006 ont représentées un montant total de 0,11 M€ portant sur les aides financières aux agents et le coût des chèques cadeaux offerts à Noël pour les enfants des agents.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 37 -->
 
 <!-- tableau id=p037-t174 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -974,7 +944,6 @@ Pour ce qui concerne le périmètre du BOP « Soutien » : A - Compte d’affect
 Analyse des résultats de l’échéancier de consommation des CP En 2006, les consommations de CP, en administration centrale, du programme 129 « Coordination du travail gouvernemental » se sont élevées à 315 386 113 €, dont 301 659 487 € ont porté sur des engagements 2006 et 13 726 626 € sur des engagements antérieurs à 2006. Les dépenses de personnel, 159 199 206 €, ne portent que sur des engagements 2006. Hors dépenses de personnel, les consommations de CP des services se répartissent comme indiquées ci-dessous : La DSAF a consommé 90 849 615 € de CP, dont 86 084 780 € de CP sur engagements 2006 et 4 764 835 € sur engagements antérieurs à 2006. Le SIG présente des consommations de 4 958 924 €, dont 4 780 776 € sur engagements 2006 et 178 148 € sur engagements antérieurs à 2006. En ce qui concerne le SGDN, l’échéancier des crédits de paiements est le suivant :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 7 897 214 € de crédits de paiements pour couvrir des engagements juridiques antérieurs à 2006. Ces crédits de paiements se décomposent en :
 
@@ -1001,7 +970,6 @@ Analyse des résultats de l’échéancier de consommation des CP En 2006, les c
 - 201 498 € pour la CNDS (Commission nationale de déontologie de la sécurité). Les consommations 2006 de CP délégués au niveau déconcentré se sont quant à elles élevées à 23 952 214 €, dont l’essentiel, 22 148 310 €, effectuées par la Commission interministérielle de la politique immobilière (CIPI) dans le cadre des travaux d’investissement qu’elle mène, notamment dans les cités administratives. La répartition de la consommation des CP 2006 de la CIPI relève majoritairement des engagements juridiques sur engagements antérieurs à 2006, 20 492 393 €, tandis que 1 655 917 € de CP sont rattachés à des engagements 2006, au titre de l’enveloppe régionale déléguée afin de couvrir les opérations nouvelles.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 39 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1037,7 +1005,6 @@ Les cabinets ministériels rattachés au Premier ministre ainsi que le secrétar
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 TOTAL 6,9 6,6 6,9 4,9
 
@@ -1075,7 +1042,6 @@ Sont regroupés dans cette action, les subventions accordées par le Premier min
 Pour le SGDN :
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 41 -->
 
 ## DÉPENSES DE PERSONNEL ET ETPT
 
@@ -1107,7 +1073,6 @@ Par ailleurs,
 - Les crédits d’action sociale se sont élevés à 126 176 € en AE et 85 584 € en CP. Ce montant est principalement destiné à la participation aux frais du restaurant inter administratif auquel a accès le personnel du SGDN.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## DÉPENSES D’IMMOBILIER
 
@@ -1139,7 +1104,6 @@ Les dépenses consacrées à l’informatique s’élèvent à 1 312 913 € en 
 Pour le SGDN : Les principales dépenses du budget d’investissement du SGDN se répartissent sur 4 domaines spécifiques : 1 - la recherche et le développement dans la prévention des risques nucléaires, radiologiques, biologiques et chimiques : 2 926 000 € en AE et 604 427 € en CP ont été consacrés à l’acquisition de matériels spécifiques ainsi qu’à la recherche et au développement dans ces domaines. 2 - les transmissions et réseaux sécurisés :
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 43 -->
 
 8 721 360 € en AE et 8 574 656 € en CP ont permis de financer les projets relatifs aux transmissions et aux réseaux sécurisés. L’importance de ces dépenses s’explique par :
 
@@ -1168,7 +1132,6 @@ Les subventions accordées par le Premier ministre à l’IFRI (Institut frança
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## VENTILATION DES EFFECTIFS
 
@@ -1199,7 +1162,6 @@ Les crédits de personnel inscrits en LFI s’élèvent à 8 205 910 €. Le mon
 Les crédits de fonctionnement inscrits en LFI s’élèvent à 71 617 € et correspondent à la reconduction, à niveau égal et par voie de transfert de crédits, des crédits alloués par le MINEFI au SGAE en 2005. Un abondement en cours de gestion par l’action n°10 « Soutien » a permis de porter ces crédits, après déduction de la réserve de précaution, à 148 729 €. La dotation 2006 du SGAE a permis de couvrir les dépenses relatives à certains frais de réception, des petites fournitures hors marché, des achats de journaux pour la revue de presse, des déplacements professionnels d’agents, soit un total de 147 040 €. Parallèlement, le SGAE a engagé des dépenses correspondant à des déplacements professionnels d’agents remboursés par le Conseil de l’Union européenne par l’intermédiaire d’un fonds de concours. Ces dépenses de 39 809 € au titre de 2005 et 51 026 € au titre de 2006, soit 90 835 €, ont été prises en charge sur le budget du MINEFI. Initialement la quote-part du SGAE avait été estimée respectivement à 45 000 € et 50 000 €. Pour mémoire les fonds de concours du Conseil de l’UE se sont respectivement élevés en 2005 et 2006 à 386 732 € et 381 085 €. Ils ont fait l’objet d’un transfert de crédits de 514 085 € au profit de différents programmes pour les dépenses de l’année 2005 et du 1er semestre 2006.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 45 -->
 
 <!-- tableau id=p045-t186 pages=45 -->
 - **Titre** : ACTION n° 04 : Coordination sectorielle
@@ -1240,7 +1202,6 @@ La dépense de personnel, CAS Pensions inclus, s’est élevée en 2006 à 15,1 
 *(le montant remboursé par le compte de commerce au budget général est de 5 054 541,84 € car n’avait pas été budgétée la charge de 553 280,29 € du CAS Pensions).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1267,7 +1228,6 @@ Concernant les Centres interministériels de renseignements administratifs (CIRA
 Les engagements juridiques et les liquidations effectués en 2006 par la Documentation française s’élèvent respectivement en 2006 à 526 165 € d’AE et à 406 467 € de CP pour des dotations de 1 392 317 € d’AE et de 489 499 € de CP. Le solde de 866 152 € correspond pour l’essentiel au montant des AE affectées non engagées en 2006 sur des opérations d’investissement et fera l’objet d’un report en 2007. Divers évènements (suspicion de présence d’amiante impliquant des expertises sur les bâtiments à rénover, incendie dans le bâtiment prévu pour y accueillir la cantine, infructueux pour les marchés liés aux changements d’ascenseurs) ont causé de forts retards ayant empêché l’exécution de travaux budgétés. Le montant total des AE affectées non engagées sur opérations d’investissement s’élève à 1 174 739,48 €.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
 <!-- tableau id=p047-t147 pages=47 -->
 - **Titre** : ACTION n° 06 : Instances indépendantes
@@ -1302,7 +1262,6 @@ Les consommations constatées pour le Comité consultatif national d’éthique 
 Les crédits de personnel à prendre en compte en 2006 sont ceux inscrits en LFI à hauteur de 3 169 452 € auxquels il convient d’ajouter 2 759 714 € concernant des emplois transférés à l’action 10 en LFI puis ventilés en début de gestion sur l’action 07, soit un total de crédits de personnel de 5 929 166 €. En 2005, le Médiateur de la République disposait de 5 ETPT (collaborateurs de cabinet) et de 25 transferts correspondant aux agents déjà rémunérés sur crédits de l’institution. En LFI 2006, le Médiateur de la République dispose de 33 autorisations d'emploi comptabilisées en ETPT qui correspondent aux emplois créés pour accueillir les agents déjà rémunérés sur crédits de la médiature (30) auxquels ont été ajoutés les 3 emplois créés en 2006. Le Médiateur de la République a bénéficié par ailleurs, toujours en LFI 2006, du transfert de 46 ETPT correspondant à des emplois jusque là mis à sa disposition gratuitement par différents ministères, ce qui porte le plafond 2006 à 79 ETPT.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 A ces chiffres, s’ajoutent les MAD (remboursés ou non) d’autres fonctions publiques ou d’autres services publics (CNAF, CPAM, CRAMIF…) destinés à assurer le fonctionnement de l’Institution, ce qui porte ses effectifs au nombre de 105 agents. le Médiateur a contracté des conventions de délégation de gestion pour le remboursement des rémunérations versées par leurs ministères d’origine aux agents MAD, dont les emplois ont été transférés à l’Institution en LFI 2006. La mise en œuvre de ces conventions a parfois été très longue. La question du remboursement aux ministères concernés des sommes versées aux agents depuis le mois de janvier 2006 jusqu'à la mise en oeuvre effective du dispositif a conduit dans certain cas à des écarts. Par ailleurs, la masse salariale transférée en 2006 (sur une estimation établie au 3ème trimestre 2005 à partir de valeurs moyennes des corps) correspondait à une structure d’emplois qui a évolué au cours de 2006. ETPT 2006
 
@@ -1330,7 +1289,6 @@ A ces chiffres, s’ajoutent les MAD (remboursés ou non) d’autres fonctions p
 Hors ressources humaines, les dépenses liées aux locaux demeurent le premier poste budgétaire de l’institution : 30,74% de la dotation et 45% des dépenses réelles de fonctionnement y sont consacrées. Par ailleurs, l’Institution a connu une évolution des dépenses de fonctionnement due à la présence des délégués du Médiateur dans les établissements pénitentiaires. Prévue pour durer dix-huit mois, la phase d’expérimentation s’est achevée en septembre 2006, le rythme annuel est de l’ordre de 700 saisines, le principe de la généralisation de cette expérience est d’ores et déjà acquis. Il est envisagé de créer en 2007 vingt-cinq nouvelles permanences en milieu carcéral, pour couvrir, fin 2007, 60% de la population visée et la quasi-totalité en 2010. Le budget 2006 du Médiateur de la République a bénéficié de 140 000 euros versés par les deux assemblées sur la réserve parlementaire ainsi que de la prise en charge par le Ministère de la justice d’une partie des frais afférents à l’expérimentation des délégués en milieu carcéral. Il est à noter que les crédits 2006 baissent par rapport à 2005 de 9,1% en CP et de 8,6% en AE.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 49 -->
 
 <!-- tableau id=p049-t163 pages=49 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1365,7 +1323,6 @@ Les crédits de personnel inscrits en LFI à hauteur de 3 328 672 € ont fait l
 La consommation effective de la CNDS à l’issue de la gestion 2006 était de 238 805 € en AE et 201 498 € en CP sur une dotation en LFI de 375 168 €. Les dépenses de fonctionnement étant directement liées à l’activité des personnels en activité, celles-ci sont restées en deçà des prévisions, les moyens humains n’étant mis en place qu’à la fin de l’année 2006.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les crédits 2006 de la CNCIS, ouverts en LFI, s’élèvent à 97 758 € en AE et CP. Ils ont été consommés à hauteur de 39 660 € en AE et CP. La CNCIS s’est vue prélever 10 000 € en fin d’année au profit de l’action 10 « Soutien » afin de s’acquitter de ses charges immobilières. La Commission consultative du secret de la défense nationale (CCSDN) a quant a elle consommé 20 160 € en AE et CP de sa dotation de 62 276 €.
 
@@ -1399,7 +1356,6 @@ La CNCIS a dû faire face à des dépenses d’investissement non budgétées su
 ECART - 1,4
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 51 -->
 
 <!-- tableau id=p051-t113 pages=51 -->
 | CATÉGORIES D’EMPLOIS | PLAFOND LFI 2006 | RÉALISATION 2006 | ECART |
@@ -1430,7 +1386,6 @@ Les écarts observés entre les crédits alloués en LFI et la consommation de c
 - A contrario, il a été observé une consommation supérieure des crédits liés aux autres dépenses de fonctionnement par rapport à la prévision en raison du paiement différé à 2006 des nouveaux outils de planification dont le conseil s’est doté afin d’une part de gérer les données administratives et techniques nécessaires à la planification fréquences de radiodiffusion et, d’autre part, d’effectuer les calculs pour l’attribution de fréquences en France ou pour des accords de coordination avec d’autres administrations, françaises ou étrangères. La subvention d’investissement est versée à l’ANFR (Agence nationale des fréquences) dans le cadre de la convention passée en application de l’article 43 de la loi n° 2006-961 du 1er août 2006 relative au droit d'auteur et aux droits voisins dans la société de l'information. La fourniture de prestations relative au site Internet du réseau des instances de régulation méditerranéennes a entraîné un encaissement de recettes supplémentaires de l’ordre de 28%, portant ainsi le montant des produits à 102 478 €.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p052-t150 pages=52 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1470,7 +1425,6 @@ Les dépenses de fonctionnement courant retracent notamment les dépenses de fou
 Pour les dépenses qualifiées de « petit investissement » (mobilier, équipements informatiques, logiciels, locations de matériels de photocopies), on constate une consommation de 1 851 592 € en AE et de 1 081 480 € en CP, soit des montants inférieurs de 2 866 408 € en AE et de 2 808 520 € en CP aux prévisions du PAP 2006.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
 Ces différences sont à minorer en raison de la requalification comptable en dépenses d’investissements (titre 5), en cours d’année, des dépenses d’acquisition de matériels informatiques et de télécommunications ainsi que des dépenses de logiciels. Les dépenses d’équipements informatiques sont supérieures aux prévisions (+ 438 915 € en AE et + 1 486 209 € en CP) de même que celles inhérentes, hors investissement, aux logiciels (+ 295 880 € en CP), au mobilier (+ 133 490 € en CP), et aux locations de matériel de photocopies (+ 315 770 € en AE et + 313 286 € en CP).
 
@@ -1502,7 +1456,6 @@ Les dépenses informatiques (2 222 124 € en AE et 1 104 600 € en CP) sont re
 Les dépenses d’investissement constatées en 2006 sont de 6 528 466 € en AE et 2 968 041 € en CP, dont 5 476 868 € en AE et 1 819 135 € en CP au titre des dépenses immobilières. Les dépenses d’acquisition de matériels informatiques et de télécommunications ainsi que celles liées aux logiciels initialement prévues en fonctionnement ont été requalifiées en dépenses d’investissement au même titre que les dépenses d’achat de véhicules.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p054-t147 pages=54 -->
 - **Titre** : ACTION n° 11 : Stratégie et prospective
@@ -1534,7 +1487,6 @@ Les dépenses d’investissement constatées en 2006 sont de 6 528 466 € en AE
 L’année 2006 a constitué une année de transition pour l’action « Stratégie et prospective », avec la prise en charge du Conseil d’orientation pour l’emploi, la création du Centre d’analyse stratégique, et le développement d’une coopération renforcée au sein des services du Premier ministre. Le Conseil d’orientation pour l’emploi, créé par le décret n°2005-326 du 7 avril 2005, a été intégré en 2006 à l’action « Stratégie et prospective ». En raison de sa création récente, il n’existait aucun exercice budgétaire de référence ; les dépenses de personnel ont suivi la mise en place de cette instance. Le décret n°2006-260 du 6 mars 2006 a institué le Centre d’analyse stratégique. Sa création répond au besoin de disposer d’un organisme capable d’apporter, dans des délais compatibles avec l’action gouvernementale, une expertise pluridisciplinaire et de haut niveau, et de contribuer à la définition et à la mise en œuvre des orientations stratégiques du Gouvernement. Dans cette perspective, une nouvelle organisation a été arrêtée le 17 mars 2006. Outre le Secrétariat général qui assure le soutien administratif et financier et met en œuvre la politique de ressources humaines, cinq départements, structurés autour de plusieurs pôles de compétence et disposant chacun d’un programme de travail clairement défini, ont été créés. Conformément au décret n°2006-260, l’activité du Centre d’analyse stratégique répond, d’une part, aux saisines du Premier ministre, d’autre part au programme de travail établi après avis du Comité d’orientation, arrêté pour l’année 2006 le 31 mai. Pour satisfaire les besoins en expertises nouvelles qu’ont fait émerger les nouvelles missions du Centre d’analyse stratégique, une politique de recrutement et de mobilité a été mise en œuvre. Le recours à de nouvelles collaborations externes n’a pu intervenir qu’après l’établissement du programme de travail, alors qu’au cours de la même période, seize cadres ont quitté l’institution. Dans un souci de rationalisation des moyens, les conditions dans lesquelles étaient assurées précédemment les fonctions de soutien ont été analysées. Une convention de mutualisation des moyens avec la Direction des services administratifs et financiers (DSAF) a été signée le 29 juillet 2006. Cette convention prévoit une coopération renforcée au sein des services du Premier ministre. Dans ce cadre, dix agents ont quitté le Secrétariat général du Centre d’analyse stratégique en 2006, huit postes étant transférés à la DSAF. Sur un plan plus général, le Centre d’analyse stratégique avait déjà pris en charge le Conseil de l’emploi, des revenus et de la cohésion sociale et le Conseil d’orientation pour l’emploi. Cette mise en synergie se développe en 2007, au profit du Conseil d’orientation des retraites, du Conseil d’analyse économique et du Conseil d’analyse de la société.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1575,7 +1527,6 @@ L’acquisition et la maintenance des matériels, mobiliers et fournitures ont d
 Les dépenses d’informatique et de télécommunications ont donné lieu à une consommation s’élevant à 0,45 M€ en AE, et à 0,44 M€ en CP. Dans la perspective d’un raccordement téléphonique et informatique au réseau de Matignon d’une partie importante des services de l’action (CEPII et CERC non concernés) au 1er janvier 2007, aucun projet informatique nouveau n’a fait l’objet de développements au cours de cet exercice. Les dépenses dans ce domaine se sont limitées à la maintenance et au remplacement des équipements et logiciels existants.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## Dépenses immobilières
 
@@ -1602,7 +1553,6 @@ Aucune dépense de titre 5 n’avait été initialement projetée. Mais le Centr
 Une subvention d’un montant de 3,24 M€ a été versée à l’Institut de recherches économiques et sociales (IRES) en 2006.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 57 -->
 
 # OPÉRATEURS
 
@@ -1636,7 +1586,6 @@ Le montant total des dépenses effectuées pour les opérateurs en 2006 est de 7
 - une subvention d’investissement de 680 000 € versée sur l’action 09 par le Conseil supérieur de l’audiovisuel à l’ANFR (Agence nationale des fréquences) dans le cadre de la convention passée en application de l’article 43 de la loi n°2006-961 du 1er août 2006 relative au droit d'auteur et aux droits voisins dans la société de l'information.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2006 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1647,7 +1596,6 @@ Missions de l’IHEDN : Donner dans des sessions nationales ou régionales, à d
 Une subvention a été versée à l’Institut des hautes études de défense nationale (IHEDN) à hauteur de 6 112 357 € (AE=CP) en 2006. L’Institut, établissement public administratif, se consacre au développement de l’esprit de défense et à donner une information approfondie sur les grands problèmes qui intéressent la défense. En 2006, le nombre de journées-auditeurs a été de 21 610 ce qui ramène la subvention à 283 € en moyenne par journée d’auditeur.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 59 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1758,7 +1706,6 @@ AMENAGEMENT DU TERRITOIRE
 AMENAGEMENT DU TERRITOIRE
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p060-t147 pages=60 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1809,7 +1756,6 @@ Les règles de déversement des dépenses de soutien ont été améliorées et a
 - ETPT ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 61 -->
 
 - postes téléphoniques fixes et portables ;
 
@@ -1852,14 +1798,12 @@ Les règles de déversement retenues pour les ventilations externes sont les sui
 - le programme « fonction publique » : les dépenses de fonctionnement de la direction générale de l’administration et de la fonction publique (DGAFP) ainsi que la masse salariale des agents de cette direction sont réparties en fonction des ETPT affectés au soutien de ses actions ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2006 -->
 
 - les programmes « chaîne française d’information internationale » et « presse » : les dépenses de fonctionnement de la direction du développement des médias (DDM) ainsi que la masse salariale des agents de cette direction sont réparties en fonction des ETPT affectés au soutien de ses actions. De l’action « instances indépendantes » vers le programme « indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale » : la masse salariale et la totalité des dépenses de fonctionnement de la commission de l’indemnisation des victimes de spoliations (CIVS) sont déversées sur ce programme. De l’action « coordination du travail gouvernemental » vers le programme « aménagement du territoire » : les dépenses de personnel des membres du cabinet du Premier ministre et du secrétariat général du Gouvernement qui interviennent dans le pilotage de la politique d’aménagement du territoire sont déversées sur ce programme. De l’action « soutien » vers le programme « aménagement du territoire » : les rémunérations des agents de la DSAF affectés à la gestion des personnels de la délégation interministérielle à l’aménagement et à la compétitivité des territoires (DIACT) sont déversées sur ce programme. ANALYSE DES RÉSULTATS
 
 Le déversement sensiblement plus important que prévu de l’action « soutien » vers les autres actions du programme « coordination du travail gouvernemental » entraîne mécaniquement une augmentation du déversement externe vers les programmes précédemment cités, à l’exception du programme « aménagement du territoire ». Ce constat est amplifié par la prise en compte du soutien de la DDM, non prévue dans le cadre de la LFI. Au final, les dépenses complètes du programme sont très inférieures à la prévision, essentiellement du fait de l’exécution budgétaire en elle-même. Pour autant, l’analyse des coûts amende ce résultat, en inversant notablement l’écart pour l’action « coordination du travail gouvernemental » et en l’accroissant pour l’action « information administrative ».
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 63 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1900,7 +1844,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les charges n’ayant pas donné lieu à décaissement, constatées pour le programme « coordination du travail gouvernemental », sont les dotations aux amortissements et les charges à payer. Les actifs intégrés au bilan se limitant au parc immobilier, aux véhicules terrestres et aux logiciels, il en découle que les dotations aux amortissements ne couvrent pas les matériels courants et le matériel informatique. Ceci pourrait en partie expliquer l’écart, pour l’action « coordination de la sécurité et de la défense », entre la dépense exécutée et le coût direct. Le coût complet de cette action est ainsi inférieur de 10 % à sa dépense complète. A l’inverse, le coût direct de l’action « soutien » est supérieur de 30% à la dépense directe. En effet, bien que les dépenses d’investissement ne soient pas incluses dans le périmètre des charges directes, les charges à payer et dotations aux amortissements sont concentrés en très grande partie sur cette action. Toutes proportions gardées, il en est de même pour l’action « stratégie et prospective ». Toutes les charges (qu’elles correspondent ou non à un décaissement) ont été déversées selon leur nature avec les mêmes clés que celles utilisées par nature de dépenses pour les données budgétaires. Mis à part les actions « coordination de la sécurité et de la défense » et « stratégie et prospective » précitées, les coûts complets des autres actions sont du même ordre de grandeur que leurs dépenses complètes respectives.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 Fonction publique Programme n° 148 67 -->
 
 ## PROGRAMME 148
 
@@ -1919,7 +1862,6 @@ Les charges n’ayant pas donné lieu à décaissement, constatées pour le prog
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1940,7 +1882,6 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 - amélioration de la gestion des carrières par l’intermédiaire, notamment, de la déconcentration de la gestion des corps (objectif 2) dont les finalités sont d’accroître les responsabilités des gestionnaires locaux et de développer le dialogue social au niveau local. La maîtrise de l’indicateur associé relevant de chacun des ministères et pas directement de la DGAFP (Direction générale de l’administration et de la fonction publique), celui-ci n’a pas été maintenu au titre du projet annuel de performance 2007. Par ailleurs, la mise en place de la loi organique du 1er août 2001 relative aux lois de finances montre que la première priorité, pour favoriser la responsabilisation des gestionnaires, passe par l’organisation d’un dialogue de gestion effectif entre les directeurs de ressources humaines et les responsables de programme et de budgets opérationnels de programme, sur la capacité donnée à chaque niveau de peser sur les choix en termes de répartition des ressources, de transformation d’emplois, de priorisation des recrutements et avancements. La consolidation d’une véritable logique de « déconcentration managériale » est souvent un préalable à la redistribution en tant que besoin des compétences pour la prise des actes de gestion. Enfin, l’efficacité d’une telle redistribution peut également dépendre de l’étendue des assiettes de gestion et de la rationalisation des périmètres statutaires, aujourd’hui trop souvent encore morcelés entre de multiples corps. Aussi, un nouvel indicateur portant sur la réduction du nombre de corps de fonctionnaires par fusion de corps, intégration de corps dans d’autres, ou alignement sur des statuts types qui doit concourir, entre autres, à développer cette déconcentration, pourrait être intégré dans un prochain PAP, et préciser l’action du ministère en matière d’amélioration de l’architecture statutaire. L’effort de simplification sans précédent engagé en 2006 (portant jusqu’à 25 % des corps existants) doit désormais être clairement mesuré et consolidé.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 148 Fonction publique 69 -->
 
 - promotion de la reconnaissance des résultats au sein de la fonction publique avec l’instauration, à titre expérimental, d’un dispositif de rémunération à la performance pour certains cadres de l’administration (objectif 3). En ce qui concerne la formation interministérielle, la politique conduite par le ministère a visé à optimiser les actions menées à la fois en matière de formation initiale et de formation continue. Cet effort s’est traduit notamment par :
 
@@ -1955,7 +1896,6 @@ M. Serge LASVIGNES, qui a été nommé secrétaire général du Gouvernement à 
 - la maîtrise des coûts associés à la gestion des prestations d’action sociale et facturées par les prestataires externes chargés de celles-ci (objectif 9). La part du coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations dans le coût total de l’Etat a diminué entre 2005 et 2006 de 11%. Il pourrait, par ailleurs, être envisagé de mettre en place un indicateur précisant le taux de pénétration de la prestation du chèque emploi-service universel qui traduirait également l’action du ministère en matière d’action sociale.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 Les ajustements proposés ci-avant au titre des projets annuels de performance pour 2007 et les années suivantes prennent en compte les recommandations formulées, d’une part, dans le cadre de l’examen des PLF 2006 et 2007, par les parlementaires, et d’autre part, dans le cadre du l’audit du CIAP portant sur la mission «  Direction de l’action du gouvernement », par les auditeurs du CIAP.
 
@@ -2002,7 +1942,6 @@ Les ajustements proposés ci-avant au titre des projets annuels de performance p
 - INDICATEUR 9.1 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 148 Fonction publique 71 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2045,7 +1984,6 @@ Les ajustements proposés ci-avant au titre des projets annuels de performance p
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Fonction publique Programme n° 148 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2070,7 +2008,6 @@ Les ajustements proposés ci-avant au titre des projets annuels de performance p
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 148 Fonction publique 73 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2087,7 +2024,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Fonction publique Programme n° 148 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2104,7 +2040,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 148 Fonction publique 75 -->
 
 <!-- tableau id=p075-t237 pages=75 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2137,7 +2072,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Fonction publique Programme n° 148 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2179,7 +2113,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 148 Fonction publique 77 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2200,7 +2133,6 @@ Action n°01 (54,41%)
 Action n°02 (45,59%)
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Fonction publique Programme n° 148 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2221,7 +2153,6 @@ ACTION n° 01 : Formation des fonctionnaires
 ACTION n° 02 : Action sociale interministérielle
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 79 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2250,7 +2181,6 @@ La DGAFP a notamment pour mission d’assurer, en liaison avec l’observatoire 
 Le résultat est conforme aux prévisions portant sur un exercice particulièrement important puisqu’il s’agissait de la première approche effectuée en mode LOLF. Dans l’avenir, cet indicateur pourrait être remplacé par un nouvel indicateur rendant compte de la diversification, au-delà des données quantitatives, des démarches de gestion prévisionnelles des effectifs, des emplois et des compétences (GPEEC) et du lien plus étroit désormais attendu entre GPEEC et politiques de GRH des ministères. Le nouvel indicateur prendrait en compte la dimension prévisionnelle et stratégique de la politique RH des ministères en identifiant les actions de GRH qui paraissent les plus significatives et sont évoquées lors des conférences de GPRH entre la DGAFP et les ministères.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 2 : Déconcentrer la gestion des corps (du point de vue du citoyen)
 
@@ -2267,7 +2197,6 @@ La déconcentration permet tout à la fois de responsabiliser les gestionnaires 
 A défaut des contributions des ministères, dont la déconcentration des actes de gestion relève de leur responsabilité, la direction générale de l’administration et de la fonction publique n’a pas été en mesure de renseigner l’indicateur. Par ailleurs, la simple quantification des actes juridiquement déconcentrés, demeure à ce stade insuffisante pour mesurer la réalité de la démarche de « déconcentration managériale », qui est le premier enjeu et donne lieu à une appréciation dans le cadre des conférences de gestion prévisionnelle des ressources humaines. Par conséquent, il a été décidé de supprimer cet indicateur du projet annuel de performance au titre de 2007. Il pourrait être remplacé dans un prochain PAP par un nouvel indicateur portant sur la réduction du nombre de corps de fonctionnaires par fusion de corps, intégration de corps dans d’autres, ou alignement sur des statuts types qui doit concourir, entre autres, à développer la déconcentration de la gestion des actes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 81 -->
 
 ## OBJECTIF n° 3 : Développer la reconnaissance des résultats (du point de vue du citoyen)
 
@@ -2294,7 +2223,6 @@ L’ensemble des effectifs intéressés par le dispositif de rémunération au m
 Sources des données : bureau des politiques de recrutement et de formation de la DGAFP. La DGAFP, en liaison avec les IRA, a défini en 2004 une méthode de comptabilité analytique, commune aux cinq établissements, permettant de dégager un coût complet par élève. La méthode consiste à identifier, à partir du compte financier des établissements, les charges directement imputables aux deux missions principales des IRA (la formation initiale et la formation continue) et à ventiler la totalité des charges indirectes au prorata de la répartition primaire des charges (charges de structures et amortissements compris). Précision et fiabilité de l’évaluation de la réalisation 2006 : cet indicateur, renseigné à partir des comptes financiers des établissements, est d’une grande fiabilité et est calculé par les IRA depuis plusieurs années.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p082-t154 pages=82 -->
 - **Titre** : INDICATEUR 4.2 : Dépenses consacrées à la formation initiale à l’ENA
@@ -2309,7 +2237,6 @@ Précisions méthodologiques : le coût d’un élève est calculé en effectuan
 Dépenses consacrées à la formation initiale dans les IRA La prise en compte dans le calcul du coût complet d'un élève des dépenses imputées sur le fonds de roulement des instituts à compter de 2006 a conduit à la révision de l'ensemble des données de l'indicateur. La réalisation 2006 est légèrement inférieure à la prévision 2006 actualisée au PAP 2007, ce qui traduit les efforts de maîtrise des charges de structure réalisés par les cinq établissements. La cible 2007 devra être révisée à 47 000 € pour prendre en compte notamment l'impact de mesures générales telles que les augmentations de la valeur du point fonction publique et l'augmentation du taux de contribution au CAS Pensions des établissements publics. Dépenses consacrées à la formation initiale à l’ENA L’année 2006, au cours de laquelle la réforme de l’école dans le cadre de son transfert à Strasbourg s’est poursuivie, s’est caractérisée, comme prévu, par des surcoûts conjoncturels, liés notamment à la superposition de promotions d’élèves suivant des rythmes de scolarité différents. Mais ces surcoûts se sont avérés moins importants que prévus, suite à la combinaison de plusieurs facteurs : en premier lieu, les prévisions budgétaires relatives à la nouvelle scolarité étaient par construction délicates, le calendrier et le contenu de cette scolarité ayant subi plusieurs évolutions au cours de la première année de sa mise en œuvre ; en outre, le nombre d'élèves de la promotion Aristide Briand (83 présents au lieu de 90 prévus, du fait de démissions ou de reports de scolarité) a eu un impact fort sur l'organisation matérielle des cours et les coûts afférents (nombre de groupes d'élèves inférieur à la prévision 2006, ce qui a induit moins d'intervenants, moins de déplacements, moins de locations extérieures de salles…); enfin, l'Ecole a réussi à réaliser des économies substantielles ayant un impact direct sur le coût d’un élève : renouvellement de marchés, diminution des frais de déplacement, diminution des indemnités de résidence,…. Des mesures de rationalisation et d’évolution des moyens de l’école, dans le cadre de son transfert, ont donc permis de compenser des surcoûts moins importants que prévus et de neutraliser l’effet de ceux-ci sur le coût par élève. Ces éléments expliquent, au final, l’écart constaté entre la prévision et la réalisation 2006 et que le coût par élève en 2006 soit même en légère diminution par rapport à son niveau de 2005.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 83 -->
 
 ## OBJECTIF n° 5 : Améliorer la formation délivrée dans les IRA (du point de vue de l’usager)
 
@@ -2336,7 +2263,6 @@ Compte tenu du niveau élevé du pourcentage obtenu (96 % en 2006), une modifica
 Entre le moment où l’administration lance un concours de recrutement et le moment où les nouveaux recrutés sont affectés dans leur service s’écoule une période dont la durée peut paraître relativement élevée. La mise en place en 2007 de nouvelles modalités d’organisation des concours permet d’envisager de réduire ce délai en confiant une large part des opérations de gestion et d’organisation des concours aux instituts. Précisions méthodologiques : le délai est calculé entre la date de lancement des inscriptions et celle du début de la formation. Il faut souligner que ce délai inclut les deux mois de préavis obligatoire permettant aux lauréats de quitter leur employeur. Sources des données : bureau des politiques de recrutement et de formation de la DGAFP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Précision et fiabilité de l’évaluation de la réalisation 2006 : la mesure de cet indicateur est très précise puisque le délai est calculé à partir de deux dates (ouverture du concours, début de la formation) sanctionnées par des actes paraissant au JORF. ANALYSE DES RÉSULTATS
 
@@ -2365,7 +2291,6 @@ Précisions méthodologiques : sont comptabilisées dans le calcul les seules ac
 Les objectifs sont atteints, la réalisation étant quasiment conforme aux prévisions. S’agissant de la dépense moyenne au niveau déconcentré, qui avait été fixé de 60 € par jour stagiaire, elle devait permettre d’accroître significativement le contenu des formations proposées. Le résultat est juste un peu inférieur en raison d’une déconcentration tardive des crédits aux préfectures de région. Ces indicateurs n’ont pas été maintenus dans le projet annuel de performance 2007. Un nouvel indicateur portant sur la part des actions de formation interministérielle organisées au niveau déconcentré consacrées aux priorités fixées par la circulaire annuelle des ministres chargés de l’intérieur et de la fonction publique sera mis en place à compter de 2008. OBJECTIF n° 8 : Déconcentrer l’action sociale interministérielle (du point de vue du citoyen)
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 85 -->
 
 <!-- tableau id=p085-t295 pages=85 -->
 - **Titre** : INDICATEUR 8.1 : Part des crédits d’action sociale gérée par les préfets de région.
@@ -2380,7 +2305,6 @@ Cette action, lancée en 2004 et qui devait s’achever en 2007, visait à déco
 En 2006, les crédits d’investissement destinés aux opérations de rénovation des restaurants inter administratifs n’ont pas été délégués aux préfets de région, mais ont fait l’objet d’un décret de transfert au ministère de l’équipement, qui les a délégués aux conducteurs d’opération. Par ailleurs, les ministères ont souhaité conserver la maîtrise des crédits de fonctionnement des restaurants inter administratifs inscrits sur leurs budgets propres. Par conséquent, en 2006, seuls les crédits d’action sociale interministérielle destinés à la mise en œuvre des projets proposés par les sections régionales interministérielles d’action sociale (SRIAS) ont été délégués aux préfets de région. L’évolution du périmètre des crédits ayant vocation à être délégués aux préfets de région est à l’origine du décalage entre la prévision 2006 et la réalisation 2006. Compte tenu du rattachement des crédits ministériels destinés aux opérations de rénovation et de remise en conformité des RIA au programme « Fonction publique » à compter de 2007, l’ensemble des crédits d’investissement seront effectivement délégués au niveau local et l’objectif de déconcentration atteint. Par conséquent, cet indicateur a été remplacé dans le cadre du PAP 2007 par un indicateur relatif au « pourcentage des restaurants inter administratifs de la région Centre dont le coût de revient d’un repas est ajusté aux normes habituelles de la profession en matière de restauration collective ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 9 : Optimiser la gestion des prestations d’action sociale (du point de vue du contribuable)
 
@@ -2397,7 +2321,6 @@ La DGAFP fait appel à un prestataire extérieur, la mutualité fonction publiqu
 En 2006, les frais de gestion versés par l’Etat à MFP Services représentent 8,86 % du coût total des prestations, contre 9,93 % en 2005. Cet indicateur a évolué à la baisse, mais dans des proportions moins importantes que celles initialement prévues dans le PAP 2006. En effet, en 2006, en dehors de toute révision des frais de gestion au dossier facturés par MFP Services – la convention du 1er avril 2005 entre l’Etat et MFP Services, conclue pour une période initiale de 18 mois, a été reconduite pour une durée et dans des conditions équivalentes à compter du 1er octobre 2006 – seuls l’évolution du nombre de dossiers et le montant des aides versées aux agents ont eu un effet sur l’indicateur. L’accord sur l’évolution de l’action sociale dans la fonction publique 2006-2008 prévoit la mise en place de nouvelles prestations interministérielles d’action sociale : le « CESU – garde d’enfant » et le « prêt-mobilité ». L’indicateur initialement limité au coût de gestion de MFP Services a, par conséquent, été étendu, dans le PAP 2007, aux frais de gestion facturés par les autres prestataires, sélectionnés par appels d’offres.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 87 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2443,7 +2366,6 @@ Catégorie Prévision LFI Consommation Prévision LFI Consommation
 Telles que présentées dans le projet annuel de performances pour 2006, les demandes arrêtées au titre du programme « Fonction publique » s’établissaient à 138 404 749 € en AE et CP. L’adoption d’amendements d’origine parlementaire et gouvernementale lors du débat parlementaire du projet de loi de finances pour 2006 a conduit à une minoration de ces demandes de 730 391 € en AE et CP.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Le programme « Fonction publique » a été doté en loi de finances pour 2006 de 137 674 358 € en AE et CP. Cette dotation s’est répartie par action comme suit :
 
@@ -2458,7 +2380,6 @@ Le programme « Fonction publique » a été doté en loi de finances pour 2006 
 - deux décrets de transfert portant, d’une part, annulation de 3 223 228 € en AE et 1 951 590 € au titre de la mise en œuvre du plan de remise en conformité des restaurants inter administratifs (transfert vers le programme 217 « Conduite et pilotage des politiques d’équipement ») et, d’autre part, ouverture de 150 000 € en AE et CP au titre de la rénovation de la bourse interministérielle de l’emploi public (transfert provenant du programme 221 « Stratégie économique et financière et réforme de l’Etat »). Par ailleurs, par la voie de la procédure du rétablissement de crédits, la dotation du programme a été abondée de 230 000 €. Cette enveloppe correspond au remboursement par la Caisse des dépôts et consignations des frais de formation des élèves des instituts régionaux d’administration affectés à l’issue de leur scolarité dans cette structure. Le montant des engagements (AE) opérés au cours de l’exercice 2006 a été arrêté à 126 868 748 €, soit un taux d’engagement des AE ouvertes de 99 %. Une enveloppe d’AE de 1 584 055 € n’a fait l’objet d’aucun engagement en 2006. La mise en place progressive des nouveaux dispositifs en matière d’action sociale au titre de la mise en œuvre du protocole d’accords du 26 janvier 2006 relatif à l’action sociale ainsi que la mise à disposition tardive par mouvement réglementaire (décret de transfert du 6 décembre 2006 publié au JO du 7 décembre 2006) d’une enveloppe de 150 000 € au titre de la rénovation de la bourse interministérielle de l’emploi public ont conduit à une très légère sous-consommation (1 % des AE disponibles) de la dotation ouverte. Le montant des consommations (CP) opérées au cours de l’exercice 2006 a été arrêté à 124 236 219 €, soit un taux de consommations des CP ouvertes de 96 %. Une enveloppe de CP de 5 488 222 € n’a fait l’objet d’aucune consommation en 2006. Compte tenu du différentiel AE/CP du décret de transfert pris au bénéfice du programme 217 « Conduite et pilotage des politiques d’équipement » au titre de la rénovation des restaurants inter administratifs estimé à 1 271 638 € (3 223 228 € en AE - 1 951 590 € en CP), de l’ouverture tardive par mesure réglementaire, évoquée ci-dessus, d’une enveloppe de 150 000 €, et des engagements non mandatés durant l’exercice budgétaire estimés à 2 632 529 € , le montant effectif des CP sans emploi est établi à 1 434 055 €, soit moins de 1% des CP ouvertes.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 89 -->
 
 <!-- tableau id=p089-t174 pages=89 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2485,7 +2406,6 @@ Le programme « Fonction publique » a été doté en loi de finances pour 2006 
 Le solde des engagements non couverts par des paiements au 31 décembre 2006 est de 17,86 M€, en légère augmentation de 17% par rapport au solde arrêté au 31 décembre 2005. Cette majoration résulte d’un montant de restes à payer au 31 décembre 2006 supérieur à celui constaté au 31 décembre 2005.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2524,7 +2444,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2006 est
 Une subvention de fonctionnement de 29,35 M€ a été attribuée à l’ENA au titre de l’année 2006, pour l’accomplissement de l’ensemble de ses missions qui sont multiples : l’aide à la préparation aux concours administratifs, la formation initiale et la formation continue des cadres de l’administration, l’activité de recherche et de coopération internationale. Compte tenu de la mise en réserve, la subvention a été légèrement inférieure à la dotation fixée en LFI. La minoration de 5% de l’enveloppe a pu être compensée, néanmoins, par un prélèvement sur le fonds de roulement de l’Ecole (2,93 M€) mais aussi par des économies importantes en matière de dépenses de personnel et de fonctionnement. La forte diminution des dépenses de personnel par rapport aux prévisions s’explique par la diminution conjoncturelle du nombre d’élèves par rapport aux prévisions par des gels d’emplois et par des différés prolongés de recrutement sur les postes demeurés vacants. S’agissant des dépenses de fonctionnement, elles ont été fortement comprimées dans le cadre d’une politique volontariste de recherche d’économies. Une gestion très rigoureuse des dépenses courantes, et la renégociation de nombreux contrats et marchés ont ainsi permis de dégager des économies supplémentaires et d’atténuer le prélèvement sur le fonds de roulement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 91 -->
 
 <!-- tableau id=p091-t152 pages=91 -->
 - **Titre** : IRA
@@ -2565,7 +2484,6 @@ Les crédits destinés à la formation interministérielle ont concouru au finan
 - de la mauvaise imputation comptable de la subvention annuelle attribuée à l’Institut européen d’administration publique en tant que dépense de fonctionnement alors qu’il s’agissait d’une dépense d’intervention
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p092-t139 pages=92 -->
 - **Titre** : COMMUNICATION ET ETUDES
@@ -2619,7 +2537,6 @@ La dotation destinée aux actions de communication et d’études de la directio
 Les dépenses initialement identifiées dans le PAP 2006 comme des dépenses d’intervention ont été en cours d’exercice budgétaire traitées comme des dépenses de fonctionnement. Ces crédits ont contribué au financement des opérations prévues dans le PAP 2006: apporter un soutien financier aux 26 instituts et centres de préparation à l’administration générale, ainsi que, dans une moindre proportion, à certains organismes, tels que l’Institut européen d’administration publique de Maastricht, et à des écoles du service public. SUBVENTIONS AUX ORGANISATION SYNDICALES
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 93 -->
 
 <!-- tableau id=p093-t177 pages=93 -->
 | Crédits | Autorisations d’engagement | Crédits de paiement |
@@ -2663,7 +2580,6 @@ Les organisations syndicales représentatives de fonctionnaires de l'Etat au niv
 a.- Chèque vacances La dotation fixée en LFI 2006 était de 30,65 M€. Une enveloppe de 28,89 M€ a été effectivement consacrée à ce dispositif en 2006. Les dépenses réelles en la matière (35,4 M€) ayant été supérieures à cette enveloppe, un prélèvement sur le fonds de roulement du prestataire, la mutualité fonction publique services (MFPS), a été nécessaire afin que l’ensemble des dépenses ouvertes au titre cette prestation puisse être financé. b.- Chèque emploi service universel (CESU) – Aide à domicile par titre emploi service (ad-TES)
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 L’Etat a mis en place, en 2006, une nouvelle prestation d’action sociale destinée à prendre en charge une partie des frais de garde des enfants âgés de moins de trois ans. L’Etat-employeur attribue à ses agents des chèques emploi service universel leur permettant de rémunérer les assistantes maternelles et gardes à domicile et de payer les frais de garde en crèche pour leurs enfants de moins de trois ans. Cette nouvelle prestation est ouverte à tous les agents de l’Etat et son montant varie en fonction du revenu fiscal de référence du ménage. Cette prestation ayant été mise en place en fin d’année 2006, et compte tenu de la montée en charge progressive du dispositif, seule une partie de l’enveloppe initialement prévue au titre du CESU en 2006 a été consommée. Par ailleurs, au titre de sa politique d’action sociale en tant qu’employeur, l’Etat a mis en place, à l’automne 2005, à titre expérimental dans trois régions (Nord-Pas-de-Calais, Franche-Comté et Auvergne) et pour une durée de deux ans,  une nouvelle prestation individuelle : l’aide à domicile par titres emploi service (adTES). L’adTES permet à des agents de l'Etat placés dans des situations particulières (grossesse, hospitalisation, horaires atypiques, formation éloignée, handicap) de bénéficier de titres emplois services (devenus CESU le 1er janvier 2006) à moindre coût pour les aider à financer des services d’aide à la personne. Le montant total des crédits consacrés à ces deux prestations s’est élevé à 1,7 M€ en AE. AIDE AUX RETRAITÉS
 
@@ -2679,7 +2595,6 @@ L’Etat a mis en place, en 2006, une nouvelle prestation d’action sociale des
 a.- Aide ménagère à domicile La dotation fixée en LFI 2006 était de 15,23 M€. Une enveloppe de 20,51 M€ a été effectivement consacrée à ce dispositif en 2006. Les crédits supplémentaires ont été obtenus par redéploiement d’une partie des dotations non affectées qui étaient initialement destinés aux prestations CESU – garde d’enfant et AIP (Aide à l’installation des personnels). Les dépenses réelles (25,3 M€) en la matière ayant été supérieures à cette enveloppe, un prélèvement sur le fonds de roulement du prestataire, la mutualité fonction publique services, a été nécessaire afin que l’ensemble des dépenses ouvertes au titre cette prestation puisse être recouverte. b.- Participation de l’Etat au financement de la caisse nationale de solidarité pour l’autonomie Le montant de la participation annuelle de l’Etat au financement de la caisse nationale de solidarité pour l’autonomie (CNSA) est revalorisé chaque année par arrêté du ministre chargé de la sécurité sociale, conformément à l’évolution prévisionnelle des prix à la consommation hors tabac, prévue dans le rapport économique et financier annexé à la loi de finances pour l’année considérée (article L. 14-10-4 du Code de l’action sociale et des familles). Le montant de la participation de l’Etat pour 2006 a été fixé à 1 895 839 €.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 95 -->
 
 <!-- tableau id=p095-t139 pages=95 -->
 - **Titre** : RESTAURATION ET LOGEMENT
@@ -2706,7 +2621,6 @@ a.- Aide à l’installation des personnels de l’Etat et prêt à l’installa
 Des crédits sont délégués chaque année aux vingt-six préfectures de région, afin de financer les projets d’action sociale initiés par les sections régionales interministérielles d’action sociale (SRIAS). Chaque SRIAS peut ainsi mettre en œuvre son propre programme d’action sociale au bénéfice des agents de l’Etat dans la région et répondre plus particulièrement aux besoins identifiés localement. Ces crédits délégués permettent, notamment, de financer des actions en faveur des enfants (ex : séjours d’enfants), en faveur des retraités, des actions d’information et de sensibilisation, ou encore des actions tendant à faciliter l’accès des agents de l’Etat aux pratiques et manifestations culturelles, sportives et de loisirs. La dotation fixée en LFI 2006 était de 2 M€. Compte tenu notamment du redéploiement d’une partie de cette enveloppe en faveur de l’AdTES (0,29 M€), la dotation disponible a été arrêtée au titre de l’année 2006 à 1,61 M€ en AE et CP.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Une enveloppe de 1,47 M€ a été déléguée au bénéfice des préfectures de région afin de leur permettre de financer leurs projets d’action sociale. En sus des dépenses de fonctionnement, les actions entreprises par les services déconcentrés ayant donné lieu également à des dépenses d’investissement et d’intervention, le montant des crédits consommés au titre de l’année 2006 est de 1,44 M€ en AE et de 1,33 M€ en CP. La dotation déléguée aux préfectures de région pour mettre en œuvre les projets d’action sociale proposés par les SRIAS a vocation normalement à ne financer exclusivement que des dépenses de fonctionnement.
 
@@ -2743,7 +2657,6 @@ La dotation destinée à la rénovation des restaurants inter administratifs ava
 Comme évoqué ci-avant, bien que l’intégralité des crédits ouverts en LFI au bénéfice des sections régionales interministérielle d’action sociale l’ait été au titre du fonctionnement, les actions entreprises par les services déconcentrés ont donné lieu également à de petites dépenses d’investissement.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 97 -->
 
 <!-- tableau id=p097-t150 pages=97 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2767,7 +2680,6 @@ Comme évoqué ci-avant, bien que l’intégralité des crédits ouverts en LFI 
 Comme évoqué ci-avant, bien que l’intégralité des crédits ouverts en LFI au bénéfice des sections régionales interministérielle d’action sociale l’ait été au titre du fonctionnement, les actions entreprises par les services déconcentrés ont donné lieu également à des dépenses d’intervention.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Fonction publique Programme n° 148 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -2793,7 +2705,6 @@ Comme évoqué ci-avant, bien que l’intégralité des crédits ouverts en LFI 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 148 Fonction publique 99 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2815,7 +2726,6 @@ Ses missions sont définies par le Titre Ier du décret n° 2002-49 du 10 janvie
 En application de la communication au conseil des ministres du 22 octobre 2003, une vaste réforme s’effectue, depuis 2004, à un rythme accéléré. Après le transfert à Strasbourg de la totalité des cycles supérieurs à un mois, et l’intégration du Centre des études européennes de Strasbourg (CEES) au 1er janvier 2005, la refonte totale à compter du 1er janvier 2006 de l’ensemble de la scolarité en formation initiale (mise en place d’une alternance marquée entre la période d’études et de stages, autour de trois grands semestres thématiques : Europe, territoires et gestion publique) a été rendue possible grâce à la modification intervenue le 31 décembre 2005 du décret n°2002-50 du 10 janvier 2002 relatif aux conditions d’accès et aux régimes de formation. Enfin, un module de formation commun aux élèves de l’ENA et de l’INET (Institut national des études territoriales) a été mis en œuvre pour la première fois au cours du deuxième semestre 2006. 3. Les liens de la tutelle avec l’opérateur
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Fonction publique Programme n° 148 OPÉRATEURS PLR 2006 -->
 
 L’ENA est un EPA, doté de l'autonomie financière, placé sous la tutelle du Premier ministre, créée par l’ordonnance n°45-2283 du 9 octobre 1945. Son siège est à Strasbourg. Elle est dotée d’un conseil d’administration présidé par le vice-président du Conseil d'État. Son directeur est nommé par décret pour une période de 5 ans renouvelable une fois.
 
@@ -2857,7 +2767,6 @@ En 2006, l’autorisation d'engagement correspond à une subvention arrêtée à
 Le budget de l’Ecole est constitué d’un budget général et d’un budget annexe qui concerne le Centre des études européennes de Strasbourg (CEES). Les ressources propres relatives aux prestations délivrées par l'Ecole en formation permanente et coopération internationale ont été réalisées à un niveau moins important que prévu, en raison d’un report d’actions sur le premier semestre 2007.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 148 Fonction publique 101 -->
 
 ## DÉPENSES DE L’OPÉRATEUR
 
@@ -2905,7 +2814,6 @@ En 2006, les emplois rémunérés autorisés pour l’ENA sont de 229, mais les 
 L’année 2006 a été une année complexe. Les activités pédagogiques ont été marquées par la coexistence de trois promotions d'élèves avec des scolarités de rythmes très différents : la promotion 2004-2006 "Simone Veil" a achevé son cursus fin mars 2006 ; la promotion 2005-2007 "République", de retour d'une année de stage, a effectué une année d'étude complète à Strasbourg selon la scolarité classique ; la promotion 2006-2008 "Aristide Briand" a inauguré la scolarité réformée sur le mode de l'alternance études-stages autour des modules "Europe" et "Territoires". Les équipes administratives ont fait l'objet d'un renouvellement significatif d'agents avec la fin du dispositif des agents en surnombre. Les opérations immobilières ont atteint un montant exceptionnel avec les opérations de réhabilitation du site de l’Observatoire en vue d’accueillir au début de l’année 2007 les activités exercées sur le site de l’Université à Paris. Malgré de fortes contraintes, le budget exécuté en 2006 fait apparaître une forte diminution des dépenses de personnel par rapport aux prévisions. Cette baisse s’explique par la diminution conjoncturelle du nombre d’élèves par rapport aux prévisions (199 au lieu de 206 en ETP), mais surtout des différés prolongés de recrutement sur les postes demeurés vacants. S’agissant des dépenses de fonctionnement, elles ont été fortement comprimées dans le cadre d’une politique volontariste de recherche d’économies. Une gestion très rigoureuse des dépenses courantes, et la renégociation de nombreux contrats et marchés ont ainsi permis de dégager des économies supplémentaires. La progression des dépenses d’investissement s’explique par les travaux supplémentaires nécessités par la réhabilitation du site de l’Observatoire.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Fonction publique Programme n° 148 OPÉRATEURS PLR 2006 -->
 
 ## INSTITUTS RÉGIONAUX D’ADMINISTRATION
 
@@ -2918,7 +2826,6 @@ Les cinq instituts régionaux d’administration (Bastia, Lille, Lyon, Metz et N
 - Les cinq instituts prennent part à des actions de coopération administrative internationale et transfrontalière. Ces actions se traduisent par la participation à des missions à l’étranger, par l’accueil de délégations et d’auditeurs étrangers et par des partenariats avec des écoles de service public étrangères. Nature des liens avec les IRA : La tutelle des IRA est exercée par la direction générale de l’administration et de la fonction publique (DGAFP), qui est représentée au sein de chacun des conseils d’administration des établissements. Le pilotage des opérateurs de l’État que constituent les IRA a été formalisé, en 2004, par une convention triennale d’objectifs et de gestion signée par le directeur général de l’administration et de la fonction publique et les directeurs des cinq établissements. Le renouvellement de cette convention doit être engagé au second semestre 2007. Parallèlement, les IRA ont mené une démarche conduisant à la présentation à leur conseil d’administration respectif d’un projet d’établissement.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 148 Fonction publique 103 -->
 
 ## Objectifs et indicateurs associés aux IRA dans le programme « Fonction publique »
 
@@ -2962,7 +2869,6 @@ Les IRA sont des établissements publics dont la tutelle est exercée par la DGA
 La subvention pour charges de service public versée par l’Etat aux instituts représente l’essentiel (près de 95%) des ressources des instituts régionaux d’administration.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Fonction publique Programme n° 148 OPÉRATEURS PLR 2006 -->
 
 ## DÉPENSES DE L’OPÉRATEUR
 
@@ -3004,14 +2910,12 @@ Les dépenses sont ventilées par destination (formation initiale et formation c
 Les personnels en fonctions au sein des cinq instituts sont directement rémunérés sur le budget des établissements. En prenant en compte la quotité de temps de travail de ces personnels et les vacances d’emplois, leur nombre s’est élevé en 2006 à 117 ETPT. Figurent dans la rubrique « Autres emplois en fonction dans l’opérateur », les élèves en formation, qui sont également directement rémunérés sur le budget des instituts. Leur nombre en diminution par rapport à la prévision s’explique par la baisse du nombre de lauréats des concours organisés pour le recrutement de la promotion 2005-2006 (638 élèves recrutés pour 666 postes offerts) et par la prise en compte, prorata temporis, des démissions d’élèves intervenues en cours de scolarité.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 OPÉRATEURS Programme n° 148 Fonction publique 105 -->
 
 ## ANALYSE DES RÉSULTATS
 
 Les subventions pour charges de service public définies en LFI 2006 (32,52 M€) ont fait l’objet d’une régulation budgétaire en 2006 sur la base du taux de 5%, soit 1,626 M€. En dépit des efforts menés par les instituts en matière de maîtrise des frais de structure et des crédits dégagés par les démissions d’élèves en cours de scolarité, cette minoration de la subvention n’ayant pu être supportée par les instituts, la subvention annuelle a été abondée par la mise en œuvre de mesures de redéploiement de crédits au sein du programme « Fonction publique » d’une enveloppe de 1,6 M€.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Fonction publique Programme n° 148 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3056,7 +2960,6 @@ Action sociale interministérielle
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 148 Fonction publique 107 -->
 
 ## DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -3089,14 +2992,12 @@ L’écart figurant dans le tableau ci-dessus résulte pour 7,95 M€ des mesure
 Les dépenses de politique publique de la direction générale de l’administration et de la fonction publique (DGAFP) sont directement imputées au programme « Fonction publique ». En revanche, les dépenses de personnel et de fonctionnement de la DGAFP sont rattachées à l’action « Coordination sectorielle » du programme « Coordination du travail gouvernemental ». Elles font l’objet du déversement exposé ci-dessus. Une partie de ces dépenses, 4,30 M€, est répartie entre les deux actions du programme « Fonction publique » (au prorata des ETPT de la DGAFP qui leur sont affectés). L’autre partie de ces dépenses, rattachée aux actions de régulation et d’Etat-major de la direction générale, estimée à 11,76 M€, est ventilée au sein du programme
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Fonction publique Programme n° 148 ANALYSE DES COÛTS PLR 2006 -->
 
 « Coordination du travail gouvernemental ». Au total, les dépenses de personnel et de fonctionnement de la DGAFP sont estimées au titre de l’année 2006 à 16,06 M€. ANALYSE DES RÉSULTATS
 
 L’écart constaté par rapport à la prévision (LFI 2006) résulte pour l’essentiel de l’exécution budgétaire précédemment évoquée. A l’inverse, 0,56 M€ sont imputables au déversement externe en provenance du programme « Coordination du travail gouvernemental », un peu plus élevé que prévu. Les dépenses légèrement plus élevées de l’action « Soutien » de ce programme, déversées vers les autres actions, ont entraîné mécaniquement une augmentation du déversement externe vers le programme « Fonction publique », dont une partie des crédits de soutien est rattachée à l’action « Coordination sectorielle » du programme « Coordination du travail gouvernemental ». A compter de 2008, les crédits de personnel de la DGAFP étant susceptibles d’être rattachés au programme « Fonction publique », le montant des dépenses déversées du programme « Coordination du travail gouvernemental » vers le programme « Fonction publique » pourrait être fortement minoré. Le montant de la dépense complète du programme ne devrait cependant pas être sensiblement modifié, tout au moins en ce qui concerne l’analyse des coûts.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 148 Fonction publique 109 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

@@ -110,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Anciens combattants, mémoire et liens avec la Nation
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -131,7 +130,6 @@ Levier essentiel du lien armées-Nation, la journée défense citoyenneté (JDC)
 - 14,4 M€ (CP) pour l’INI.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) à hauteur de 11,3 M€ (CP) qui tient compte de la poursuite du programme pluriannuel de travaux de rénovation des infrastructures de l’établissement. L’ONaCVG bénéficiera également d’une SCI exceptionnelle à hauteur de 0,7 M€.
 
@@ -165,7 +163,6 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -227,10 +224,8 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -276,7 +271,6 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -313,7 +307,6 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 ##### MINISTRE CONCERNE : SEBASTIEN LECORNU, MINISTRE DES ARMEES ET ANCIENS COMBATTANTS
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -340,7 +333,6 @@ Le Plan Blessés prévoit également le financement de prothèses et d’équipe
 Par ailleurs, l’effort de solidarité en faveur des rapatriés, dont à titre principal, les supplétifs, leurs conjoints survivants et leurs enfants, se poursuit en particulier à travers le financement du droit à réparation introduit par la loi du 23 février 2022 portant reconnaissance de la Nation envers les harkis et les autres personnes rapatriées d’Algérie anciennement de statut civil de droit local et réparation des préjudices subis par ceux-ci et leurs familles. À ce titre, l’ONaCVG, en lien avec la commission nationale indépendante pour les Harkis (CNIH), procédera, au bénéfice des ayant-droits dont le dossier a déjà été liquidé, au paiement des montants complémentaires compte tenu de la décision rendue par la Cour européenne des droits de l’Homme (CEDH) le 4 avril 2024. L’instruction des nouveaux dossiers tiendra également compte de cette décision. La subvention pour charges de service public (SCSP) de l’ONaCVG tient compte des dépenses engagées pour le soutien du dispositif ATHOS, le fonctionnement de la commission d’indemnisation des harkis et le soutien aux travaux des lieux de mémoire. Par ailleurs, l’action sociale de l’ONaCVG bénéficie de la pérennisation de la mesure adoptée en 2024 en faveur des pupilles de la Nation et orphelins de guerre majeurs.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 La subvention pour charge d’investissement de l’Institution nationale des invalides (INI) tient compte de la poursuite des travaux d’infrastructure permettant d’organiser, pour la blessure physique et psychique, des parcours de soins et de réhabilitation post-traumatique du blessé de guerre.
 
@@ -373,7 +365,6 @@ Enfin, la politique de mémoire bénéficiera de crédits qui permettront de mai
 ##### INDICATEUR 3.2 : Taux de volontaires stagiaires ayant achevé leur parcours SMV
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 4 : Régler les prestations de soins médicaux gratuits avec la meilleure efficience possible
 
@@ -390,7 +381,6 @@ Enfin, la politique de mémoire bénéficiera de crédits qui permettront de mai
 ##### INDICATEUR 6.1 : Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -446,7 +436,6 @@ Source des données : données issues du système d’information MOPATE (cf. su
 Explications sur la construction de l’indicateur : en fin de JDC, il est demandé aux jeunes de réagir à la question suivante : « La JDC a amélioré l’image que j’avais de la défense et des armées ? » : « d’accord ; plutôt d’accord ; plutôt plutôt pas d’accord ; pas d’accord ». Les réponses « tout à fait d’accord » et « plutôt d’accord » sont prises en compte au numérateur de l’indicateur. Le dénominateur prend en compte le nombre de réponses enregistrées dans MOPATE pour cette question.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -507,7 +496,6 @@ La cible de 130 € a été ré-estimée pour 2025 à 2027 en tenant compte du g
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 Précisions méthodologiques
 
@@ -544,7 +532,6 @@ L’objectif est de mesurer le délai d’instruction des dossiers de pension mi
 Pour y parvenir, la sous-direction des pensions (SDP) s’est engagée dans une démarche qualité, qui a conduit à examiner puis valider chacune des étapes des processus de traitement des PMI, pour en garantir l’efficience.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR mission
 
@@ -585,7 +572,6 @@ Par mesure de prudence et au vu d’un déficit conjoncturel de la ressource mé
 L’objectif porté par le service militaire volontaire (SMV), service à compétence nationale mis en place fin 2015 et pérennisé à compter du 1er janvier 2019 (LPM 2019-2025) consiste à permettre une insertion socio-professionnelle de la jeunesse française métropolitaine éloignée de l’emploi. Les cinq centres/régiments et leurs deux antennes interagissent étroitement au niveau local, en lien avec les partenaires de la formation professionnelle, afin de recruter et former les jeunes volontaires, en adéquation avec les bassins d’emplois.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 Deux indicateurs sont associés à cet objectif : d’une part, le taux d’insertion professionnelle des volontaires-stagiaires du SMV, d’autre part, le taux de volontaires-stagiaires ayant achevé leur parcours SMV.
 
@@ -642,7 +628,6 @@ Le taux de volontaires calcule le rapport entre :
 - au dénominateur : le nombre de volontaires stagiaires rayés, toutes causes confondues
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 Cet indicateur mesure la part des volontaires-stagiaires (VS) du service militaire volontaire (SMV) ayant achevé leur parcours. Il comptabilise, hors attrition (jeunes quittant prématurément le dispositif sans insertion professionnelle ou offre de formation, le tout sur justificatif) le taux de volontaires stagiaires ayant achevé leur parcours de formation. Dans le cas présent, l’achèvement du parcours de formation n’est pas uniquement entendu au sens juridique de fin de contrat d’engagement. Les volontaires stagiaires ayant achevé leur parcours SMV, avec ou sans débouché professionnel dans les 6 mois qui suivent la fin de leur contrat et les volontaires ayant trouvé une insertion professionnelle qui motive la fin de leur contrat sont considérés comme ayant achevé leur parcours SMV.
 
@@ -685,7 +670,6 @@ La comptabilisation des actes de gestion est unitaire. Chaque acte de gestion en
 Source de données : données issues des applications informatiques de la CNMSS.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -727,7 +711,6 @@ Sources des données : services départementaux, d’outre-mer et d’Afrique du
 A compter de 2025, les cibles sont revues à la baisse en raison de la diminution de l’engagement des troupes dans les opérations extérieures. Cette baisse de volume des attributions des cartes et titres entraîne une diminution du nombre de dossiers de cartes et titres traités par agent.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -778,7 +761,6 @@ La population étant relativement stable, l’évolution de cet indicateur a pou
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 Précisions méthodologiques
 
@@ -801,7 +783,6 @@ Dès lors, les ressources relatives aux redevances et forfaits soins n’atteign
 Par ailleurs, une nouvelle baisse du taux d’occupation du centre des pensionnaires est à prévoir dans le cadre des travaux de réhabilitation du bâtiment de Robert de Cotte dès 2025 qui induiront une diminution de la capacité d’accueil.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -853,7 +834,6 @@ Par ailleurs, une nouvelle baisse du taux d’occupation du centre des pensionna
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t136 pages=29 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : CREDITS DE PAIEMENTS
@@ -901,7 +881,6 @@ Par ailleurs, une nouvelle baisse du taux d’occupation du centre des pensionna
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t157 pages=30 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -956,7 +935,6 @@ Par ailleurs, une nouvelle baisse du taux d’occupation du centre des pensionna
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -989,7 +967,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1022,7 +999,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 ### Dépenses pluriannuelles
 
@@ -1052,7 +1028,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1093,7 +1068,6 @@ Les principaux intervenants dans la gestion des droits liés aux pensions milita
 Les articles L. 212-1 et R. 211-2 du Code des pensions militaires d’invalidité et des victimes de la guerre (CPMIVG) disposent que l’État doit gratuitement aux titulaires d’une pension d’invalidité les prestations médicales, paramédicales, chirurgicales, pharmaceutiques et de cures thermales nécessitées par les infirmités qui donnent lieu à pension ou appareillage. Le suivi sanitaire des anciens militaires est également pris en charge par l’État.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 Les articles L. 213-1 et R. 211-2 du CPMIVG disposent que les invalides pensionnés au titre du Code ont droit aux appareils nécessités par les infirmités qui ont motivé la pension. Les appareils et accessoires sont fournis, réparés et remplacés aux frais de l’État tant que l’infirmité en cause nécessite l’appareillage.
 
@@ -1146,7 +1120,6 @@ La valeur du point PMI retenue au 1er janvier 2025 est estimée à 16,05 €. Po
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t275 pages=36 -->
 - **Titre** : Évolution des crédits consacrés à l’appareillage des mutilés (y compris les crédits dédiés au CERAH jusqu’en 2009)
@@ -1179,7 +1152,6 @@ Pour 2025, la dotation correspondant aux expertises en métropole, en Afrique du
 La dotation 2025 de 4,7 M€, est en hausse par rapport à la LFI 2024 (4,4 M€). Il s’agit d’un montant comparable à l’exécution 2023, à périmètre constant. Pour mémoire, les charges de personnels ont représenté en gestion 2023 plus de 90 % des dépenses de gestion de la CNMSS pour l’exécution des missions déléguées.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ###### 5) Affections présumées imputables au service (APIAS) :
 
@@ -1224,7 +1196,6 @@ La sous-action ne fait pas l’objet de mesure nouvelle cette année.
 La dotation 2025 est maintenue à 1,7 M€, comparable à celle de 2024. Après une consommation en forte diminution en 2020 (crise sanitaire) et maintenue à un faible niveau en 2021, la facture 2023 pour les voyages effectués en 2022 s’est avérée être en forte hausse. Les factures reçues en 2023 et 2024 ont été plus élevées. Cette augmentation est liée à une hausse tarifaire et une hausse du trafic.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1274,7 +1245,6 @@ Dans un contexte de décroissance constante des effectifs (3 297 au 31 décembre
 La sous-action 24 recouvre les dépenses relatives au paiement des pensions militaires d’invalidité des victimes de guerre (PMIVG). Ces crédits sont versés au CAS « Pensions » dont le programme 743 assure le règlement des PMI (centres régionaux des pensions et centre de la trésorerie générale pour l’étranger). Le PLF 2025 est construit avec une hypothèse d’une valeur du point de PMI de 16,05 € au 1er janvier 2025.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ##### PRINCIPALES MESURES DE L’ANNEE
 
@@ -1328,7 +1298,6 @@ Pour 2025, la subvention pour charges de service public (SCSP) en T3 de l’INI 
 En investissement, le PLF 2025 intègre un engagement exceptionnel de 7,2 M€ au titre de la subvention pour charge d’investissement (SCI) en T5, pour un financement complémentaire de l’opération afférente au schéma directeur d’infrastructure (SDI) de l’établissement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OPERATION STRATEGIQUE : RECONNAISSANCE ET REPARATION
 
@@ -1372,7 +1341,6 @@ Au titre de la participation financière de l’État au programme de travaux d�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 #### ACTION (44,7 %)
 
@@ -1420,7 +1388,6 @@ La sous-action ne fait pas l’objet de mesure nouvelle cette année.
 La dotation 2025, fixée à 211,51 M€, est en hausse de +16,55 M€ par rapport à la LFI 2024 (194,96 M€).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 En effet, la hausse du taux de revalorisation des majorations légales s’est fortement accélérée avec +5,4 % pour les rentes servies en 2023 (+1,4 % pour les rentes servies en 2022). La diminution des effectifs, pourtant maintenue à un niveau de variation à la baisse, ne permet plus d’atténuer l’effet amplificateur de la revalorisation des taux de majoration légale. Et cette situation devrait se poursuivre en 2025.
 
@@ -1467,7 +1434,6 @@ Le soutien au fonctionnement des associations d’anciens combattants et victime
 Autorisations d’engagement et crédits de paiement (en €) : 360 000 en AE et en CP
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 En application de l’alinéa 16 de l’article 179 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 modifié par l’article 264 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, le récapitulatif des crédits attribués au cours de l’année précédente aux associations régies par la loi du 1er juillet 1901 relative au contrat d’association est annexé au projet de loi de finances. Ce jaune budgétaire est intitulé « Effort financier de l’État en faveur des associations ».
 
@@ -1506,7 +1472,6 @@ Cette sous-action retrace le montant de la subvention d’action sociale versée
 L’action sociale mise en œuvre par l’Office s’adresse aux ressortissants qui rencontrent des difficultés financières et/ou psycho sociales, temporaires ou de longue durée. Grâce à son maillage territorial, fort de son réseau d’assistantes de service social et de gestionnaires de solidarité, l’Office accompagne 20 000 ressortissants chaque année.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t149 pages=44 -->
 - **Titre** : PRINCIPALES MESURES DE L’ANNEE
@@ -1548,7 +1513,6 @@ Autorisations d’engagement et crédits de paiement (en €) : 66 366 169 € e
 La subvention pour charges de service public fait l’objet d’une mesure exceptionnelle au titre de l’exercice 2025 de 3,2 M€, par rapport à la LFI 2024, notamment destiné à couvrir le soutien de la commission d’indemnisation des harkis, la stabilisation du dispositif de réhabilitation militaro-sociale ATHOS (1,12 M€), les travaux des hauts lieux de le mémoire nationale (1 M€) et l’acquisition de nouveaux serveurs informatiques (0,24 M€).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 #### SOUS-ACTION
 
@@ -1611,7 +1575,6 @@ La dotation inscrite au projet de budget pour 2025 s’élève à 505,05 M€ co
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (6,8 %)
 
@@ -1648,7 +1611,6 @@ La France a pris acte de la décision rendue par la Cour européenne des droits 
 Dans ce cadre, l’ONaCVG amorcera le réexamen des dossiers à réparation déjà liquidés afin d’ajuster, comme le demande la CEDH, le montant de l’indemnisation versée.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 ##### OPERATION STRATEGIQUE : RECONNAISSANCE ET REPARATION
 
@@ -1694,7 +1656,6 @@ Le droit à réparation : la hausse globale des crédits (+0,6 M€ par rapport 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (2,3 %)
 
@@ -1724,7 +1685,6 @@ Enfin, le directeur du service national et de la jeunesse est le président de l
 L’action 8 est composée de deux opérations stratégiques (OS) : JDC et SMV. Le BOP DSNJ dédié à l’action 8 garantit notamment la préparation et la mise en œuvre de la JDC pour l’ensemble d’une classe d’âge sur l’ensemble du territoire national (métropole et outremers) et le fonctionnement du SMV. Deux fonds de concours ont été rattachés à l’UO SMV en 2019 et 2021 en vue d’accueillir les contributions des régions à la formation professionnelle des volontaires ainsi que les subventions issues du fonds social européen (FSE).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 ##### PRINCIPALES MESURES DE L’ANNEE
 
@@ -1749,7 +1709,6 @@ Les crédits de l’OB « Soutien général » s’élèvent à 14,88 M€ en AE
 Les crédits de l’OB « Autres actions en faveur de la jeunesse » s’élèvent à 0,88 M€ en AE et en CP. Ce montant est relativement stable par rapport à 2024. Ces crédits ont vocation à financer le soutien à la politique en faveur de la jeunesse, et des dispositifs afférents, et les actions mises en œuvre par le secrétariat général de la commission armées-jeunesse (CAJ). Enfin, ces crédits permettent le recrutement de volontaires du service civique et de stagiaires, conformément à la politique du MINARM en faveur des jeunes.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 2. Aspects financiers :
 
@@ -1795,7 +1754,6 @@ Depuis 2021, le fonds de concours dédié aux subventions de la formation profes
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : SYNTHESE ACTION 08
@@ -1845,7 +1803,6 @@ Depuis 2021, le fonds de concours dédié aux subventions de la formation profes
 La politique de mémoire des conflits du XXe siècle contribue à renforcer le lien entre les armées et la Nation, à consolider l’adhésion des concitoyens aux objectifs et aux choix de défense définis démocratiquement, à soutenir la cohésion et la résilience de la Nation comme le rappelle la loi de programmation militaire pour les années 2024 à 2030. Elle vient en soutien des fondations de mémoire et des associations du monde combattant.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Elle s’adresse plus largement à tous les Français par la voie :
 
@@ -1884,7 +1841,6 @@ Outre les objets habituellement financés par l’action 9, deux mesures spécif
 - Une mesure nouvelle exceptionnelle de 1 M€ pour soutenir les actions des institutions mémorielles de la Shoah.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t141 pages=53 -->
 - **Titre** : OPÉRATION STRATEGIQUE : MEMOIRE
@@ -1928,7 +1884,6 @@ Publications et actions pédagogiques Comme en 2024, une dotation de 0,46 M€ e
 Le budget des subventions et transferts s’élève à 4,3 M€ (contre 3,5 M€ en 2024). Il soutient des actions de mémoire menées par des partenaires du ministère des armées :
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 - 2,41 M€ serviront au soutien de projets mémoriels d’intérêt national de natures diverses (commémorations, représentations théâtrales, expositions, création ou rénovation d’espaces mémoriels) réalisés par des acteurs publics ou privés (associations, fondations, collectivités territoriales, établissements d’enseignement, etc.) et d’actions d’enseignement de défense ;
 
@@ -1968,7 +1923,6 @@ Au sein de cette dotation, les crédits alloués à l’ONaCVG sont fixés à 13
 Enfin, l’enveloppe dédiée au développement des partenariats avec les territoires dans le cadre du tourisme de mémoire est fixée à 0,95 M€ (montant identique à 2024). Les crédits permettront de finaliser les dossiers pour lesquels l’État s’est engagé les années précédentes et de débuter de nouveaux partenariats avec les collectivités territoriales et les associations pour la création et surtout la rénovation d’équipements mémoriels.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ##### Fonds de concours et attribution de produits
 
@@ -2003,7 +1957,6 @@ La SCSP est stable par rapport à 2024.
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : ÉCHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
@@ -2024,7 +1977,6 @@ La SCSP est stable par rapport à 2024.
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2064,7 +2016,6 @@ La SCSP est stable par rapport à 2024.
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t151 pages=58 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -2085,7 +2036,6 @@ La SCSP est stable par rapport à 2024.
 Le PLF 2025 prévoit une stabilité des emplois des opérateurs du programme.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ## Opérateurs
 
@@ -2120,7 +2070,6 @@ L’article 13 précise les missions de l’Ordre de la Libération, tout en con
 Le décret n° 2024-159 du 28 février 2024 fait évoluer la composition du conseil d’administration de l’établissement, en prévoyant la présence, comme administrateurs, d’un représentant du ministre chargé de l’Éducation nationale en la personne du directeur général de l’enseignement scolaire ou son représentant, en cohérence avec la mission dévolue à l’Ordre à l’égard des générations futures, et du directeur général de la sécurité extérieure ou son représentant, en tant que directeur du service héritier du bureau central de renseignements et d’action. L’article 3 fait évoluer certaines modalités de fonctionnement du CA, en rendant compétent le grand chancelier de la Légion d’honneur, membre du conseil d’administration, représentant du président de la République et garant du respect des principes fondateurs de l’Ordre, pour demander à titre exceptionnel la réunion du conseil.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 La composition du conseil d’administration est désormais la suivante :
 
@@ -2169,7 +2118,6 @@ Participation de l’opérateur au plan de relance Sans objet.
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2207,7 +2155,6 @@ Les orientations stratégiques de l’INI sont fixées par son contrat d’objec
 Le COP 2022-2026 décline, sur le plan technique, tous les axes d’orientations stratégiques du projet médical reposant sur le nouveau schéma d’organisation de l’Institution et sur la mise en œuvre du projet médical partagé avec le service de santé des armées (SSA). Ce dernier désigne l’INI comme co-acteur de la mise en œuvre du parcours dédié aux militaires blessés. Cet engagement s’appuie sur un pôle fonctionnel inter-établissement permettant la prise en charge des militaires blessés au sein d’un parcours de soins spécifique. Dans ce cadre, une convention inter partenaires décrit les modalités respectives de fonctionnement de ce nouveau projet médical partagé avec le SSA. Cette convention de coopération entre les hôpitaux d’instruction des armées Percy et Bégin et l’INI a été signée par la secrétaire d’État chargée des anciens combattants et victimes de guerre et la présidente du conseil d’administration de l’INI le 25 novembre 2019. Elle pose le cadre de la mise en œuvre d’un parcours de soins et de réhabilitation post-traumatique pour la prise en charge des blessés physiques et psychiques bénéficiaires du code des pensions militaires d’invalidité et des victimes de guerre et aux blessés susceptibles de relever des dispositions dudit code.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 Grâce au renforcement et à la structuration de la coopération entre l’INI et le SSA, la convention tend également à permettre l’émergence d’un centre de référence pour la prise en charge de ce type de victimes.
 
@@ -2240,7 +2187,6 @@ La SCI 2025 en AE prend en compte les dépenses nouvelles au titre du schéma di
 La SCI 2025 en CP représente l’annuité des crédits de paiement afférents aux AE consommées en gestions antérieures et au début des paiements des opérations d’infrastructures.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2286,7 +2232,6 @@ En 2025, l’ONaCVG prend en compte la montée en puissance de ses nouvelles mis
 - la mise en œuvre de la loi n° 229 du 23 février 2022 portant reconnaissance de la Nation envers les harkis et les autres personnes rapatriés d’Algérie anciennement de statut civil de droit local, et réparation des préjudices subis par ceux-ci et leurs familles du fait de l’indignité de leurs conditions d’accueil et de vie dans certaines structures sur le territoire français ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 - le pilotage du dispositif ATHOS, depuis le 1er juillet 2023, précédemment à la charge de l’armée de terre, en lien avec l’IGESA qui conserve la gestion opérationnelle des maisons ;
 
@@ -2326,7 +2271,6 @@ La subvention pour charges de service public est en augmentation de 3,2 M€, do
 Les transferts entre l’annuité 2024 et l’annuité 2025 augmentent très légèrement concernant le dispositif du droit à réparation (69,8 M€ en LFI 2024, 70,0 M€ en 2025). Cette hausse traduit la prise en compte de l’augmentation du montant d’indemnisation suite à l’arrêt de la Cour européenne des droits de l’homme en faveur de la famille Tamazount.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 Les crédits dédiés à la mise en œuvre de l’allocation viagère (AV) sont en hausse de 1,6 M€ (21,7 M€ contre 19,9 M€), de même que ceux dédiés à l’allocation reconnaissance (AR), en hausse de 8,8 M€ (de 21,8 M€ à 31,1 M€). Cette augmentation permet de prendre en compte les reliquats des dossiers de forclusion pour les AV et de nouveaux ayant-droit AV, après disparition de ressortissant bénéficiaire d’une AR. Pour les AR, la création de la nouvelle rente viagère au 1er janvier 2024 est également financée (article 218 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024). L’action sociale de l’ONaCVG bénéfice de la consolidation de la mesure adoptée en 2024 en faveur des pupilles de la Nation et orphelins de guerre majeurs (4 M€).
 
@@ -2356,7 +2300,6 @@ Les crédits finançant la rénovation des sépultures et lieux de mémoire pass
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2381,7 +2324,6 @@ Le programme « Indemnisations des victimes des persécutions antisémites et de
 ##### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2421,7 +2363,6 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 - délai moyen exprimé en mois entre la date de réception de la recommandation visée (DSAF) et la date de notification à l’ONaC-VG des décisions d’indemnisation;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 - délai moyen exprimé en mois entre la date de réception des décisions d’indemnisation par l’ONaC-VG et la date de versement des indemnités.
 
@@ -2444,7 +2385,6 @@ Toutefois, les missions élargies de la CIVS, telles que définies, par le décr
 Les délais moyens constatés ont diminué grâce aux efforts conjoints des services en charge de la gestion du dispositif. Ils sont toutefois difficilement compressibles, compte tenu des délais nécessaires au retour des justificatifs bancaires des bénéficiaires et de la nécessité de maintenir la qualité des contrôles nécessaires à la couverture du risque juridique.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2487,7 +2427,6 @@ Les délais moyens constatés ont diminué grâce aux efforts conjoints des serv
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t157 pages=72 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -2538,7 +2477,6 @@ Les délais moyens constatés ont diminué grâce aux efforts conjoints des serv
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -2577,7 +2515,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2604,7 +2541,6 @@ Afin d’améliorer la lisibilité de l’utilisation des crédits du programme,
 L’action 02 correspond au dispositif du décret n° 2004-751 du 27 juillet 2004 instituant une aide financière en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Seconde Guerre mondiale.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -2643,7 +2579,6 @@ Aucune création d’emplois n’est prévue en 2025.
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t128 pages=76 -->
 - **Unité** : (en ETP)
@@ -2692,7 +2627,6 @@ Les trois postes à l’étranger correspondent à l’antenne de la CIVS à Ber
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 9,6 k€ au titre de la protection sociale complémentaire.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t156 pages=77 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -2740,7 +2674,6 @@ Il n’est pas prévu de mesure catégorielle nouvelle en 2025.
 L’action sociale du programme 158 (hors titre 2) est prise en charge par l’action 10 « Soutien » du programme 129 « Coordination du travail gouvernemental ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2778,7 +2711,6 @@ Totaux 83 764 803 937 264 0 0
 Conformément à la convention cadre conclue entre l’ONaCVG et la DSAF le 27 février 2023, un avenant de fin de gestion sera pris au mois de novembre 2024 sur la base des crédirentiers vivants présenté dans la situation mensuelle de l’ONaCVG d’octobre et prenant acte de l’ajournement d’un dossier de la CIVS préalablement estimé à 10 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ### Justification par action
 
@@ -2815,7 +2747,6 @@ Cette action recouvre les dispositifs mis en place par les décrets de 2024 et 2
 Cette sous-action comprend les crédits dédiés à la restitution des biens et l’indemnisation des victimes de spoliations antisémites et pris en application des articles L. 115-3, L. 115-4 et L. 451-10-1 du code du patrimoine (n° 2024-11 du 5 janvier 2024).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE
 
@@ -2842,7 +2773,6 @@ Le montant des crédits prévus au titre des spoliations s’élève à 9,3 M€
 Cette sous-action comprend les crédits dédiés au décret n° 2000-657 du 13 juillet 2000 instituant une mesure de réparation pour les orphelins dont les parents ont été victimes de persécutions antisémites. Pour ces orphelins, l’aide financière prend la forme, au choix du bénéficiaire, d’une indemnité en capital de 27 440,82 € ou d’une rente viagère mensuelle dont le montant est revalorisé chaque année depuis le 1er janvier 2009 en application du décret n° 2009-1003 du 24 août 2009. Le montant de l’indemnité était de 662,38 € en 2023, 678,94 € en 2024 et sera de 695,91 € en 2025.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE
 
@@ -2878,7 +2808,6 @@ Le bénéfice de cette indemnisation est également ouvert aux personnes mineure
 En revanche, ce dispositif d’indemnisation n’est pas ouvert aux personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche à raison des mêmes faits.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2891,7 +2820,6 @@ Pour ces orphelins, l’aide financière prend la forme, au choix du bénéficia
 Les montants demandés sont en légère diminution par rapport aux crédits fixés en loi de finances initiale pour 2024, soit 46,49 M€ en 2025. Le nombre de crédirentiers attendus et de décisions nouvelles diminuent. Néanmoins, de nouvelles demandes continuent d’être déposées. En parallèle, le montant des rentes est revalorisé de 2,5 % chaque année depuis le 1er janvier 2009 conformément au décret n° 2004-751 du 27 juillet 2004 modifié. Le montant de la rente mensuelle pour l’année 2025 s’élèvera ainsi à 695,91 € (pour mémoire l’indemnité était de 662,38 € et en 2023, 678,94 € en 2024), pour un coût d’arrérage annuel s’élevant à 8 350,92 € par crédirentier.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

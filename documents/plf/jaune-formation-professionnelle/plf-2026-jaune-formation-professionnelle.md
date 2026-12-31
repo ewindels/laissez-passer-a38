@@ -5673,7 +5673,6 @@ Graphique 2 : Nombre d’entrées en formations entre 1999 et 2024, hors apprent
 * Données provisoires Source : Bilans pédagogiques et financiers ; traitement Dares. Champ : Formations dispensées par les organismes de formation déclarant un bilan pédagogique et financier avec un chiffre d’affaires non nul pour l’année considérée, y compris apprentissage. En cas de sous-traitance, les formations sont attribuées à l’organisme donneur d’ordre.
 
 <!-- p. 258 -->
-<!-- entete-page: PLF 2025 256 -->
 
 Formation professionnelle
 
@@ -5694,7 +5693,6 @@ Spécifique (34 % des formations certifiantes, contre 27 % pour l’ensemble des
 Cette partie s’appuie sur les bilans pédagogiques et financiers (BPF) que les organismes de formation doivent transmettre annuellement pour retracer leur activité en matière de formation professionnelle. Toute entreprise, association ou organisme public réalisant des actions de formation continue, de bilans de compétence ou de validation des acquis de l’expérience a l’obligation de renseigner un bilan pédagogique et financier. Les organismes de formation ayant commencé à dispenser des actions de formation en apprentissage suite à la loi du 5 septembre 2018 doivent déclarer celles-ci dans le cadre de leur bilan pédagogique et financier. Les centres de formation des apprentis préexistants sont soumis à la même obligation depuis l’exercice portant sur 2022. En 2024, suite à l’application du décret 2023-1350, la déclaration d’un BPF est désormais requise afin d’obtenir la certification Qualiopi pour les sous-traitants d'organismes donneurs d'ordres certifiés pour des actions éligibles au CPF. Cela conduit à une rupture de série entre 2023 et 2024 sur les effectifs d’organismes de formation. En revanche, le chiffre d’affaires global est peu affecté car ces organismes en représentent une faible part.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2025 257 -->
 
 Formation professionnelle
 
@@ -5715,7 +5713,6 @@ Au titre de ses missions de service public, l’Afpa participe :
 -A la formation et à la qualification des personnes les plus éloignées de l’emploi et contribue à leur insertion sociale et professionnelle ; - A la politique de certification menée par le ministère du travail ; - A l’égal accès des femmes et des hommes à la formation professionnelle et à la promotion de la mixité des métiers ; - A l’égal accès, sur l’ensemble du territoire, aux services publics de l’emploi et de la formation.
 
 <!-- p. 260 -->
-<!-- entete-page: PLF 2025 258 -->
 
 Formation professionnelle
 
@@ -5738,7 +5735,6 @@ En qualité d’organisme de formation, l’Afpa dispense des formations ouverte
 De manière continue, l’activité de l’Afpa est majoritairement dédiée aux demandeurs d’emploi. Après une baisse du poids des salariés en 2020 pendant la crise sanitaire, la remontée dans le total des entrées en 2024 à 48% des salariés dans le total des personnes formées à l’Afpa s’explique donc uniquement par l’effondrement des entrées des demandeurs d’emplois.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2025 259 -->
 
 Formation professionnelle
 
@@ -5747,7 +5743,6 @@ Les heures travaillées stagiaires (HTS), mesure quantitative de l’activité d
 [^69]: 69 MHTS : millions d’heures travaillées stagiaires.
 
 <!-- p. 262 -->
-<!-- entete-page: PLF 2025 260 -->
 
 Formation professionnelle
 
@@ -5762,7 +5757,6 @@ Lieu de rencontre entre les mondes académique et professionnel, le Conservatoir
 Il propose plus de 600 parcours de formation dans les domaines des sciences exactes, techniques et tertiaires. Ces parcours professionnalisants débouchent sur une certification, un titre ou un diplôme et répondent aux besoins des adultes (salariés, demandeurs d’emploi, travailleurs indépendants, décrocheurs infra et post bac…) qui souhaitent évoluer professionnellement, trouver ou retrouver un emploi, actualiser leurs connaissances et développer leurs compétences. Le Cnam dispose de 227 diplômes ou titres à finalité professionnelle actuellement enregistrés au RNCP : 11 au niveau 4, 13 au niveau 5, 65 au niveau 6 et 105 au niveau 7 (incluant les diplômes d’ingénieur) ainsi que deux certifications enregistrées au répertoire spécifique. Le
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2025 261 -->
 
 Formation professionnelle
 
@@ -5777,7 +5771,6 @@ Le Conservatoire est aussi à l’écoute des grands enjeux sociétaux et écono
 Le Cnam contribue enfin à la diffusion de la culture scientifique et technique notamment grâce au Musée des arts et métiers, de rang mondial et dont les collections sont inestimables, mais aussi grâce à l’organisation d’expositions, de manifestations et de conférences destinées à tous les publics.
 
 <!-- p. 264 -->
-<!-- entete-page: PLF 2025 262 -->
 
 Formation professionnelle
 
@@ -5798,7 +5791,6 @@ FCIP consiste à exercer des fonctions supports pour le réseau des GRETA, en fi
 Les GIP FCIP interviennent dans l’accompagnement à la validation des acquis de l’expérience (VAE) par le biais des DAVA (dispositifs académiques de validation des acquis). Ils peuvent être référencés sur le portail France VAE en tant que structure « Architecte Accompagnateur de Parcours » (AAP). Ils assurent également le portage d’autres types d’actions de formation professionnelle, notamment le dispositif bilan orientation et mobilité (DABM) qui permet d’accompagner toute personne souhaitant faire un diagnostic en vue d’une transition professionnelle. Leur activité recense aussi les prestations de services en matière de formation en direction des établissements scolaires ou d’autres structures de l’éducation nationale. Dans la plupart des académies, les GIP FCIP interviennent dans la captation de fonds européens dans le cadre de la gestion des programmes européens portant sur la
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2025 263 -->
 
 Formation professionnelle
 
@@ -5815,7 +5807,6 @@ Certaines académies ont donc fait le choix d’intégrer l’apprentissage au s
 En 2023, les 91 GRETA (soit une fermeture de 10 structures par rapport à 2022) et les 30 GIP FCIP ont accueilli près de 389 000 stagiaires qui ont bénéficié collectivement d’un total de plus de 70 Mheures de formation. Les heures stagiaires réalisées ont augmenté de 1 % sur un an et le nombre des stagiaires a diminué de 3 %. La durée moyenne des parcours atteint 182 heures, compte tenu du développement de l’apprentissage. En hausse par rapport à 2022 (+ 4 %), les produits réalisés en 2023 au titre de la formation professionnelle ont à nouveau dépassé le milliard d’€, soit 1,08 Md€ (1,04 Md€ en 2022). Cette augmentation est alimentée par les commanditaires privés (64 % de l’activité, soit une augmentation de 3 points par rapport à 2022). La part des commanditaires publics dans le financement des actions des GRETA et des GIP FCIP représente 36 %, soit une baisse de 3 points par rapport à 2022. Pour l’essentiel, les commanditaires publics financent des actions qui ciblent des publics spécifiques,
 
 <!-- p. 266 -->
-<!-- entete-page: PLF 2025 264 -->
 
 Formation professionnelle
 
@@ -5826,7 +5817,6 @@ dont les demandeurs d’emploi qui constituent toujours le premier public des GR
 Ces données sont collectées et travaillées par la direction de l’évaluation de la prospective et de l’évaluation (DEPP) du ministère chargé de l’éducation nationale.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2025 265 -->
 
 Formation professionnelle
 
@@ -5849,7 +5839,6 @@ Les formations professionnelles du Cned sont finançables via plusieurs disposit
 - Autres financeurs : selon le statut, d’autres dispositifs sont possibles : OPCO (financement par la branche professionnelle), Transition Pro (ex-FONGECIF), France Travail, fonds d’assurance formation pour les indépendants, collectivités, entreprises, etc. Le Cned étant certifié Qualiopi, ces formations sont éligibles aux financements publics et mutualisés, tels que le CPF ou d’autres dispositifs de prise en charge. Cela garantit également que les dispositifs proposés répondent aux exigences des financeurs publics en matière d’acquisition de compétences et d’accompagnement, confortant ainsi le
 
 <!-- p. 268 -->
-<!-- entete-page: PLF 2025 266 -->
 
 Formation professionnelle
 
@@ -5872,12 +5861,10 @@ Les formations du Cned les plus sollicitées via le CPF en 2024 sont :
 2025.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2025 267 -->
 
 Formation professionnelle
 
 <!-- p. 270 -->
-<!-- entete-page: PLF 2025 268 -->
 
 Formation professionnelle
 
@@ -5886,7 +5873,6 @@ Formation professionnelle
 ## Le contrôle de la formation professionnelle
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2025 269 -->
 
 Formation professionnelle
 
@@ -5905,7 +5891,6 @@ Cette compétence de contrôle induit d’autres activités.
 Ainsi, les services déconcentrés (services régionaux de contrôle – voir § 1.2 ci-dessous) assurent le traitement et le suivi des déclarations des organismes de formation : 43 619 demandes d’enregistrement ont été traitées en 2024 dont 28 929 ont été enregistrées et 14 672 demandes ont été refusées, 108 788 bilans pédagogiques et financiers ont été transmis et réceptionnés par les services en 2025 au titre de 2024 dont 6 934 néants ; enfin 14 382 caducités de déclarations d’activité ont été prononcées en 2024.
 
 <!-- p. 272 -->
-<!-- entete-page: PLF 2025 270 -->
 
 Formation professionnelle
 
@@ -5928,7 +5913,6 @@ Les contrôles s’exercent dans le cadre d’une procédure contradictoire pré
 - Le rapport de contrôle identifie les écarts entre les situations examinées et les règles de droit, il peut formuler des recommandations et proposer aux autorités des sanctions administratives ou financières ;
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2025 271 -->
 
 Formation professionnelle
 
@@ -5943,7 +5927,6 @@ Formation professionnelle
 Le contrôle des opérations cofinancées par le Fonds social européen fait l’objet d’une procédure contradictoire spécifique (cf. point 2.2).
 
 <!-- p. 274 -->
-<!-- entete-page: PLF 2025 272 -->
 
 Formation professionnelle
 
@@ -5976,7 +5959,6 @@ Enfin, l’activité de contrôle génère une activité de traitement du conten
 Les contrôles administratifs et financiers ont pour objet de s’assurer que les fonds reçus par les différents acteurs de la formation professionnelle et de l’apprentissage ont bien été utilisés à cette fin.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2025 273 -->
 
 Formation professionnelle
 
@@ -5997,7 +5979,6 @@ Les critères à retenir dans les programmations régionales de contrôle étaie
 - Les actions financées par les fonds de la formation susceptibles de poursuivre d’autres buts que ceux assignés à la formation professionnelle ;
 
 <!-- p. 276 -->
-<!-- entete-page: PLF 2025 274 -->
 
 Formation professionnelle
 
@@ -6068,7 +6049,6 @@ En 2024, 145 contrôles ont donné lieu à des décisions financières préfecto
 #### 2.1.2. Le contrôle des demandes d’enregistrement des nouveaux organismes de formation
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2025 275 -->
 
 Formation professionnelle
 
@@ -6123,7 +6103,6 @@ Par ailleurs, les services ont constaté que 14 382 organismes de formation n’
 Pour la période 2014-2020, la France bénéficie d’un montant total de fonds structurels de 16 Md€. Sur ce total, les financements du Fonds social européen (FSE) alloués à la France s’élèvent à 6,5 Md€ répartis entre 32 programmes opérationnels
 
 <!-- p. 278 -->
-<!-- entete-page: PLF 2025 276 -->
 
 Formation professionnelle
 
@@ -6148,7 +6127,6 @@ Le rapport provisoire est adressé aux parties concernées. Le rapport définiti
 Ces audits peuvent conclure à des constats d’irrégularités des dépenses déclarées et révéler d’éventuelles erreurs systémiques. Ces constats doivent donner lieu à des mesures correctrices : récupération des indus et éventuellement reprise des opérations de contrôle de service fait en cas d’erreurs systémiques.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2025 277 -->
 
 Formation professionnelle
 
@@ -6181,7 +6159,6 @@ L’activité de contrôle génère une activité contentieuse à la fois dans l
 - 18 jugements de tribunaux administratifs (dont 10 favorables, 6 partiellement favorables et 2 défavorables).
 
 <!-- p. 280 -->
-<!-- entete-page: PLF 2025 278 -->
 
 Formation professionnelle
 
@@ -6190,7 +6167,6 @@ Au total, 93 % des décisions sont favorables ou partiellement favorables à l�
 Les contentieux portent très majoritairement sur des décisions administratives sanctionnant des dépenses non justifiées ou sans lien avec l’activité de formation professionnelle, l’inexécution d’actions de formation ou encore le fait d'établir des documents de nature à obtenir une prise en charge financière indue. Quelques contentieux concernent le refus d’enregistrement par l’administration de la déclaration d’activité d’un organisme.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2025 279 -->
 
 Formation professionnelle
 
@@ -6213,7 +6189,6 @@ Les organismes sont audités à partir de sept critères :
 Un guide de lecture apporte des précisions sur les modalités d’audit associées au référentiel de certification qualité. Il mentionne pour chaque indicateur : le niveau attendu pour valider l’indicateur, des éléments de preuve donnés à titre d’exemple et
 
 <!-- p. 282 -->
-<!-- entete-page: PLF 2025 280 -->
 
 Formation professionnelle
 
@@ -6226,7 +6201,6 @@ Ces travaux ont conduit la DGEFP à préciser et encadrer davantage les modalit�
 En parallèle, des travaux ont été menés pour clarifier les attendus du guide de lecture du référentiel national qualité (RNQ) disponible sur le site du ministère et faciliter ainsi son appréhension par les acteurs. Il apporte des précisions sur les modalités d’audit, en indiquant pour chaque indicateur le niveau attendu, les éléments de preuves et le traitement des non-conformités. Il a par ailleurs été adapté pour les prestataires qui interviennent en tant que sous-traitants. Ces documents sont disponibles sur le site du ministère qui dédie une page au dispositif : https://travail-emploi.gouv.fr/formation-professionnelle/acteurs-cadre-et-qualite-de-la-formation-professionnelle/article/qualite-de-la-formation-les-fondamentaux. Enfin, un arrêté publié en mars 2024 pris en application du Décret n° 2023-1396 du 28 décembre 2023 relatif à l’activité des organismes certificateurs et au contrôle exercé par les organismes financeurs en matière de formation professionnelle est venu définir les informations que devront communiquer les organismes certificateurs à compter de mars 2025. Ces travaux qui avaient pour objet de renforcer la qualité de l’offre de formation sont une première étape pour développer une culture de l’amélioration continue de la qualité auprès des prestataires d’actions concourant au développement des compétences. Dans la même perspective, des groupes de travail ont été menés tout au long de l’année 2024 en associant l’ensemble des financeurs, organismes de formation et acteurs publics afin d’identifier des propositions de révision du référentiel. Concernant l’évolution du référentiel Qualiopi, les ministères chargés de l’Education nationale, de l’Enseignement supérieur, du Travail, de la Santé, des Solidarités et des
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2025 281 -->
 
 Formation professionnelle
 
@@ -6248,14 +6222,12 @@ En date du 20 août 2025, 37 organismes certificateurs sont autorisés ou accré
 Ces chiffres témoignent de la bonne appropriation du dispositif par l’ensemble de l’écosystème, de la visibilité de la marque Qualiopi qui tend à devenir, au-delà de l’obligation légale, une norme de marché et de la stabilité globale de l’offre.
 
 <!-- p. 284 -->
-<!-- entete-page: PLF 2025 282 -->
 
 Formation professionnelle
 
 ## Annexes
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2025 283 -->
 
 Formation professionnelle
 
@@ -6284,7 +6256,6 @@ Formation professionnelle
 - Contribution à la formation professionnelle (CFP) : La CFP atteint 6,8 Md€, contre 6,5 Md€ en 2023, soit une hausse de +4,6 %. Elle repose sur un taux de 0,55 % pour les entreprises de moins de 11 salariés et 1 % pour celles de 11 salariés et plus.
 
 <!-- p. 286 -->
-<!-- entete-page: PLF 2025 284 -->
 
 Formation professionnelle
 
@@ -6303,7 +6274,6 @@ Cette contribution est fixée par la loi au taux de 1 % sur la masse salariale d
 La CSA vise à inciter les entreprises à développer l’alternance. Les entreprises de 250 salariés ou plus ne respectant pas un seuil d’effectifs sous contrats favorisant l’insertion professionnelle (CFIP) au sein de leur effectif sont assujetties à une contribution supplémentaire à l’apprentissage (CSA) assise sur les rémunérations retenues pour l’assiette de la taxe d’apprentissage. Ce seuil est de 5 %. En regard, les entreprises de 250 salariés ou plus dépassant ce seuil de CFIP bénéficient d’un dispositif particulier de créance. L’assujettissement à la CSA est dégressif selon l’écart au seuil de 5 % (de 0,05 % à 0,6 % hors départements du Bas-Rhin, du Haut-Rhin et de la Moselle pour lesquels le taux varie de 0,026 à 0,312 %). La loi du 5 septembre 2018 a élargi le périmètre des CFIP en intégrant dans la détermination du seuil, pour un an, les contrats
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2025 285 -->
 
 Formation professionnelle
 
@@ -6318,7 +6288,6 @@ Les URSSAF collectent également la contribution sur les rémunérations des int
 La contribution, fixée au taux de 0,15 %, est recouvrée par les URSSAF. En 2024, son montant s’est élevé à 16,8 M€.
 
 <!-- p. 288 -->
-<!-- entete-page: PLF 2025 286 -->
 
 Formation professionnelle
 
@@ -6369,7 +6338,6 @@ Décret n°2025-800 du 12 août 2025 relatif au fonctionnement des commissions
 professionnelles consultatives chargées d'examiner les projets de création, de
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2025 287 -->
 
 Formation professionnelle
 
@@ -6412,7 +6380,6 @@ Décret n° 2025-860 du 29 août 2025 fixant les niveaux de prise en charge des 
 d'apprentissage
 
 <!-- p. 290 -->
-<!-- entete-page: PLF 2025 288 -->
 
 Formation professionnelle
 
@@ -6435,7 +6402,6 @@ Les Opérateurs de compétences (Opco) sont en charge du dépôt des contrats d�
 Le Système d’Information sur l’Apprentissage (SIA Dares) est développé par la Dares pour permettre le suivi statistique des contrats d’apprentissage. Il s’appuie sur les données du système d’information Deca, complétées par les données issues de la Déclaration sociale nominative (DSN). Les contrats de professionnalisation : Deca et SIP
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2025 289 -->
 
 Formation professionnelle
 
@@ -6464,7 +6430,6 @@ L’unité de comptage de la base est le stage de formation et non l’individu.
 Le nombre de stagiaires comptabilisés dans la base Brest peut être différent de celui qu’enregistrent directement les financeurs pédagogiques. La base Brest permet d’identifier le commanditaire de la formation. Il s'agit de l'organisme qui passe la
 
 <!-- p. 292 -->
-<!-- entete-page: PLF 2025 290 -->
 
 Formation professionnelle
 
@@ -6488,7 +6453,6 @@ Aucune condition juridique particulière n’est imposée pour exercer une activ
 Depuis 2019, tout organisme effectuant des actions de formation par apprentissage doit également souscrire à cette déclaration. Les CFA créés avant la loi du 5 septembre 2018 sont exemptés de cette obligation jusqu’en 2022. Il effectue cette déclaration dès la conclusion de la première convention ou du premier contrat de formation professionnelle avec des tiers. La déclaration devient caduque si aucune activité de formation n’a été déclarée. S’il souhaite de nouveau réaliser des actions de formation,
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2025 291 -->
 
 Formation professionnelle
 
@@ -6505,7 +6469,6 @@ Les bilans sont collectés par les services régionaux de contrôle des Directio
 Cette enquête obligatoire de la statistique publique est conduite annuellement auprès des entreprises et des associations employeuses du secteur privé. Après une première édition portant sur la France métropolitaine (2020), le champ de l’enquête a été étendu aux DROM (éditions 2021 et ultérieures). L'enquête vise à suivre dans le temps les pratiques de formation continue des entreprises et des associations, et à prendre en compte leurs attentes et difficultés dans ce domaine. Palliant l’absence de données administratives sur les pratiques de formation des employeurs depuis 2015 suite à la suppression des formulaires 24-83, elle aide à outiller les partenaires sociaux, l’État, et les instances internationales, en s’inscrivant dans le cadre des statistiques de l’Union Européenne sur la formation tout au long de la vie. Enquête menée conjointement par la Dares, service des études et statistiques du ministère du Travail, de l’Emploi et de l’Insertion, France compétences, instance nationale de financement et de régulation de la formation professionnelle, et le Céreq, organisme public d’études et de recherches.
 
 <!-- p. 294 -->
-<!-- entete-page: PLF 2025 292 -->
 
 Formation professionnelle
 
@@ -6514,7 +6477,6 @@ Formation professionnelle
 Chaque Opérateur de compétences, association Transitions pro et FAF de non-salariés a l’obligation de transmettre chaque année au ministre chargé de la formation professionnelle (DGEFP - sous-direction des politiques de formation et du contrôle) un état comportant des renseignements statistiques et financiers relatifs à son activité (article R6332-31 du code du travail). Cet état statistique et financier (ESF) est constitué d’informations permettant de suivre le fonctionnement de ces organismes et d’apprécier l’utilisation des fonds collectés auprès des entreprises, par dispositif (apprentissage, professionnalisation, plan de développement des compétences des entreprises (sur fonds légaux, conventionnels ou volontaires), formation des non-salariés, le reliquat des dépenses pour le congé individuel de formation CDI et CDD, et le CPF, ainsi que les fonds transmis à France compétences pour la péréquation). Le contenu de l’ESF est élaboré par les services de l’État en fonction de la législation en vigueur. Le portail disponible sur mesdemarches.emploi.gouv.fr, qui remplace PACTOLE (Portail des Applications du Contrôle et de Télédéclaration des Organismes Collecteurs) depuis 2017, permet l’échange des formulaires qui composent l’ESF entre les organismes et les services de l’État : chaque organisme télécharge via le portail les formulaires à renseigner concernant son activité, et retourne ensuite ces formulaires complétés grâce à cette application à fins de contrôle et d’exploitation par les services de l’État.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2025 293 -->
 
 Formation professionnelle
 
@@ -6543,7 +6505,6 @@ Les missions de France compétences sont listées à l’article L. 6123-5 du m�
 Enfin, en application de l’article L. 6123-11 précité, une convention triennale d’objectifs et de performance est conclue entre l’Etat et France compétences. Cette convention
 
 <!-- p. 296 -->
-<!-- entete-page: PLF 2025 294 -->
 
 Formation professionnelle
 
@@ -6562,12 +6523,10 @@ Sa composition réunit les principaux acteurs en Région, notamment, l’Etat, l
 Une commission paritaire interprofessionnelle régionale est agréée par région, dotée de la personnalité morale. Elle autorise et prend en charge financièrement les projets de transition professionnelle, atteste du caractère réel et sérieux des projets professionnels pouvant donner lieu à des demandes d’indemnisation des démissionnaires, exerce une mission de suivi de la mise en œuvre du CEP sur le territoire régional, procède à une analyse des besoins en compétences, en connaissance et en qualification sur le territoire et la conclusion de partenariats régionaux et organise des actions d’information et des sessions de validation de la certification CléA dans la région. A titre transitoire, les Fongecif ont assuré, en 2019, les missions des commissions paritaires interprofessionnelles régionales. Les 18 CPIR ont été agréées par l’Etat à compter du 1er janvier 2020.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2025 295 -->
 
 Formation professionnelle
 
 <!-- p. 298 -->
-<!-- entete-page: PLF 2025 296 -->
 
 Formation professionnelle
 
@@ -6632,7 +6591,6 @@ CNAM : Conservatoire national des arts et métiers
 CNCP : Commission nationale de la certification professionnelle
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2025 297 -->
 
 Formation professionnelle
 
@@ -6699,7 +6657,6 @@ FEM : Fonds européen d’ajustement à la mondialisation
 FIPHFP : Fonds pour l’insertion des personnes handicapées dans la fonction publique
 
 <!-- p. 300 -->
-<!-- entete-page: PLF 2025 298 -->
 
 Formation professionnelle
 
@@ -6768,7 +6725,6 @@ PRIC : Pactes régionaux d’investissement dans les compétences
 PRITH : Plans régionaux pour l’insertion des travailleurs handicapés
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2025 299 -->
 
 Formation professionnelle
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à divers services de l'État ou organismes gérant des services publics
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -122,7 +119,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 Avances à divers services de l'État ou organismes gérant des services BILAN DE LA PROGRAMMATION PLURIANNUELLE publics Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -158,7 +154,6 @@ Précisions méthodologiques
 Source des données : Direction générale du Trésor. Mode de calcul : (a) Sur le programme 824, les avances successivement accordées permettent de rembourser une partie du capital et intérêt des avances passées. (b) En décembre 2012, un deuxième rééchelonnement a été accordé à l’AFITF pour le remboursement de son avance afin de décaler la majorité du remboursement en 2014. (c) En janvier 2014, un nouveau rééchelonnement a été accordé à l’AFITF pour le remboursement de son avance afin de décaler la moitié du remboursement en 2015. (d) En février 2015, un dernier rééchelonnement a été accordé à l’AFITF afin de décaler le reliquat du remboursement de son avance en 2016.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l'État ou organismes gérant des services publics Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 L'objectif retenu est celui d'un respect des règles d'emploi des avances.
 
@@ -189,7 +184,6 @@ L'indicateur donne le nombre d’avances ayant donné lieu à :
 L'objectif reste celui du strict respect des règles de durée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET RECETTES publics Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -212,7 +206,6 @@ L'objectif reste celui du strict respect des règles de durée.
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2015 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -247,7 +240,6 @@ En 2015, les recettes en exécution s’élèvent à 30,1 M€ contre une estima
 - d’une consommation partielle de la réserve de 50 M€ prévue en LFI 2015, qui fera l’objet d’un remboursement à partir de 2016.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET RECETTES publics Mission 13 -->
 
 #### Ligne n°04 :
 
@@ -258,7 +250,6 @@ L’estimation du montant des recettes se fonde sur l’échéancier de rembours
 L’avance octroyée à l’ONIAM en LFI pour 2015 n’a fait l’objet d’aucun tirage.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -288,7 +279,6 @@ L’avance octroyée à l’ONIAM en LFI pour 2015 n’a fait l’objet d’aucu
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS publics Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -306,7 +296,6 @@ L’avance octroyée à l’ONIAM en LFI pour 2015 n’a fait l’objet d’aucu
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -324,7 +313,6 @@ L’avance octroyée à l’ONIAM en LFI pour 2015 n’a fait l’objet d’aucu
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 821 -->
 
 # Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
@@ -341,7 +329,6 @@ L’avance octroyée à l’ONIAM en LFI pour 2015 n’a fait l’objet d’aucu
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -356,7 +343,6 @@ Conformément aux règles financières applicables en matière d’avances, fix�
 En 2015, le taux des titres d’État de maturité équivalente étant négatif, c’est le taux plancher de 5 points de base qui a été appliqué.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Avances à l'Agence de services et de paiement, au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -391,7 +377,6 @@ En 2015, le taux des titres d’État de maturité équivalente étant négatif,
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -418,7 +403,6 @@ En 2015, le taux des titres d’État de maturité équivalente étant négatif,
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 Avances à l'Agence de services et de paiement, au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -436,7 +420,6 @@ En 2015, le taux des titres d’État de maturité équivalente étant négatif,
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -467,7 +450,6 @@ En 2015, le taux des titres d’État de maturité équivalente étant négatif,
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 23 -->
 
 <!-- tableau id=p023-t161 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -502,7 +484,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -542,7 +523,6 @@ Le remboursement de l’avance a été réalisé le 8 janvier 2016 grâce au rec
 Le schéma de préfinancement des aides agricoles communautaires combine ainsi avance du Trésor et emprunt bancaire. Le but est de concilier le besoin de financement de l’ASP, en minimisant ses frais financiers, avec les contraintes de trésorerie de l’État.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 823 -->
 
 # Avances à des organismes distincts de l'État et gérant des services publics
 
@@ -559,7 +539,6 @@ Le schéma de préfinancement des aides agricoles communautaires combine ainsi a
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -572,7 +551,6 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 L’Agence France Trésor (AFT) est chargée de mettre en œuvre les avances décidées par le ministre. Elle n’assure pas la tutelle des organismes bénéficiaires de l’avance. A ce titre,elle dispose de moyens limités pour contraindre un service bénéficiaire au remboursement de l’avance. Aussi, l’AFT veille dans la limite de ses prérogatives au respect des règles d’utilisation des avances du Trésor, notamment leur remboursement à la date prévue.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -607,7 +585,6 @@ L’Agence France Trésor (AFT) est chargée de mettre en œuvre les avances dé
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -632,7 +609,6 @@ L’Agence France Trésor (AFT) est chargée de mettre en œuvre les avances dé
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -650,7 +626,6 @@ L’Agence France Trésor (AFT) est chargée de mettre en œuvre les avances dé
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -681,7 +656,6 @@ L’Agence France Trésor (AFT) est chargée de mettre en œuvre les avances dé
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 31 -->
 
 <!-- tableau id=p031-t161 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -716,7 +690,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -750,7 +723,6 @@ En 2015, cette réserve de 50 M€ a permis d’accorder une avance de 5,2 M€ 
 b) à des besoins de trésorerie identifiés et prévisibles, dont le remboursement est assuré par une ressource certaine. Ainsi, la LFI 2015 a octroyé des avances de moyen ou long terme plafonnées à 6 M€ à l’Agence pour l’enseignement français à l’étranger (AEFE) afin de financer des projets d’investissements votés par le conseil d’administration dans des établissements scolaires français à l’étranger. Cette avance a été mobilisée à hauteur de 4,7 M€ par un unique tirage le 18 décembre 2015. Cette avance fera l’objet de remboursements entre 2016 et 2027, financés par les huit établissements bénéficiaires. Cette avance répond à l’interdiction faite à l’Agence pour l’enseignement français à l’étranger (AEFE) depuis le 1er janvier 2011 de recourir à un emprunt bancaire supérieur à 12 mois (article 12 de la loi n°2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014).
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 824 -->
 
 # Avances à des services de l'État
 
@@ -767,7 +739,6 @@ b) à des besoins de trésorerie identifiés et prévisibles, dont le remboursem
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des services de l'État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -776,7 +747,6 @@ Bruno BÉZARD Directeur général du Trésor Responsable du programme n° 824 : 
 L’objet du programme est de permettre à l’État d’octroyer des avances à certains de ses services. Dans le cadre des règles financières applicables en matière d’avances, fixées par la loi organique relative aux lois de finances (LOLF : art. 24), le respect des règles d’emploi des avances du Trésor, à savoir des conditions de financement et de durée, constitue la mesure essentielle de la performance de ce programme. En 2015, l’avance accordée au budget annexe “contrôle et exploitation aériens” est conforme aux règles d’emploi fixées dans la LOLF.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -811,7 +781,6 @@ L’objet du programme est de permettre à l’État d’octroyer des avances à
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des services de l'État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -838,7 +807,6 @@ L’objet du programme est de permettre à l’État d’octroyer des avances à
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 37 -->
 
 <!-- tableau id=p037-t237 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -856,7 +824,6 @@ L’objet du programme est de permettre à l’État d’octroyer des avances à
 (*) y.c. FDC et ADP
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -887,7 +854,6 @@ L’objet du programme est de permettre à l’État d’octroyer des avances à
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 39 -->
 
 <!-- tableau id=p039-t161 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -922,7 +888,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -948,7 +913,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Pour couvrir son besoin de financement, le budget annexe « Contrôle et exploitation aériens » bénéficie d’avances du Trésor. Jusqu’en 2004 inclus, le recours à l’emprunt par le BACEA s’effectuait auprès d’établissements bancaires. À partir de décembre 2005, l’emprunt auprès du secteur bancaire a été remplacé par le recours à des avances du Trésor. En substituant ainsi à un financement bancaire à taux élevés une ressource levée au taux moyen de la dette négociable de l’État de même maturité, l’État réduit sa charge d’intérêt et limite la fragmentation de la dette publique. Les crédits ouverts en loi de finances pour 2015 à hauteur de 167,856 M€ ont été intégralement consommés au titre des avances du Trésor au BACEA.
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 825 -->
 
 # Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex
 
@@ -965,7 +929,6 @@ Pour couvrir son besoin de financement, le budget annexe « Contrôle et exploit
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -978,7 +941,6 @@ Les avances de ce programme sont exonérées d’intérêts par décret. Aussi, 
 En 2015, cette avance n’a fait l’objet d’aucun tirage.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1011,7 +973,6 @@ En 2015, cette avance n’a fait l’objet d’aucun tirage.
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1036,7 +997,6 @@ En 2015, cette avance n’a fait l’objet d’aucun tirage.
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 45 -->
 
 <!-- tableau id=p045-t237 pages=45 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1054,7 +1014,6 @@ En 2015, cette avance n’a fait l’objet d’aucun tirage.
 (*) y.c. FDC et ADP
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1084,7 +1043,6 @@ En 2015, cette avance n’a fait l’objet d’aucun tirage.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de JUSTIFICATION AU PREMIER EURO l'indemnisation des victimes du Benfluorex Programme n° 825 47 -->
 
 <!-- tableau id=p047-t161 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1119,7 +1077,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 

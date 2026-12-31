@@ -58,7 +58,6 @@ errata:
 ### Programme 224 – Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CULTURE 3 -->
 
 #### Sommaire
 
@@ -115,7 +114,6 @@ Le programme 175-Patrimoines pâtit en gestion d’une budgétisation extrêmeme
 La loi de finances initiale (LFI) pour 2012 n’a pas complètement retracé les crédits de la mission Culture. Outre la gratuité des musées et monuments pour les jeunes de 18-25 ans qui n’a pas été inscrite en LFI (inscription seulement en 2013), le remboursement de la mise à disposition dans les écoles d’architecture et les services territoriaux de l’architecture et du patrimoine des agents du ministère du développement durable, de l’écologie et de l’énergie fait systématiquement l’objet d’un transfert de crédits en cours de gestion.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CULTURE 5 -->
 
 Sur le programme 131-Création, l’obtention de 45 M€ de CP pour la Philharmonie dans le PLF 2012 au lieu des 54,3 M€ demandés par le ministère de la culture et de la communication n’a pas donné lieu à un redéploiement interne des crédits au sein du programme afin de combler l’impasse de financement pourtant constatée.
 
@@ -158,7 +156,6 @@ Au regard de la performance : la Cour invite le ministère à poursuivre le trav
 Au regard de la soutenabilité : si l’arrêt de grands projets d’investissement doit contribuer à desserrer la contrainte budgétaire pesant sur la mission Culture, la soutenabilité des dépenses ne peut être considérée comme acquise sur le prochain triennal (contrôle des grands travaux en cours, emploi des opérateurs, évolution rapide des dépenses fiscales…).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CULTURE 7 -->
 
 ________ PRINCIPALES RECOMMANDATIONS  _______ La Cour formule cinq principales recommandations au titre de l’exercice 2012 :
 
@@ -173,7 +170,6 @@ ________ PRINCIPALES RECOMMANDATIONS  _______ La Cour formule cinq principales r
 -Recommandation n° 5: fiabiliser la comptabilisation des restes et charges à payer de manière à permettre une meilleure classification des dépenses selon leur degré de rigidité (caractère obligatoire ou inéluctable).
 
 <!-- p. 8 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 ## Introduction
 
@@ -198,7 +194,6 @@ Outre les crédits budgétaires susmentionnés, la mission Culture bénéficie d
 - taxes affectées estimées à 823,23 M€ en 2012 dont bénéficient cinq opérateurs : le Centre national du cinéma et de l’image animée (CNC), l’Association pour le soutien du théâtre privé (ASTP), le Centre national de la chanson, des variétés et du jazz (CNV), le Centre des monuments nationaux (CMN) et l’Institut national de recherches en archéologie préventive (INRAP) (cf. tableau n° 2 relatif à l’évolution des taxes affectées depuis 2008).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CULTURE 9 -->
 
 En 2012, la mission Culture compte 75 opérateurs (contre 76 en 2011) qui sont destinataires de 30 % des crédits de la mission.
 
@@ -223,7 +218,6 @@ La mission Culture ne saurait à elle seule rendre compte de l’ensemble des cr
 [^1]: 1 Effort financier de l’Etat dans le domaine de la culture et de la communication
 
 <!-- p. 10 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 <!-- tableau id=p010-t173 pages=10 -->
 | En millions d’euros et en % | PLF 2012 › Montants (en M€) | PLF 2012 › Part dans le financement de la culture | PLF 2013 › Montants (en M€) | PLF 2013 › Part dans le financement de la culture |
@@ -264,7 +258,6 @@ MISSION CULTURE 11
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 ###### I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -298,7 +291,6 @@ La baisse des CP consommés en 2012 est majoritairement imputable à la baisse d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CULTURE 13 -->
 
 <!-- tableau id=p013-t203 pages=13 -->
 - **Titre** : Tableau n° 4 : Evolution des crédits consommés par nature de dépenses en CP (2011-2012)
@@ -349,7 +341,6 @@ COUR DES COMPTES
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CULTURE 15 -->
 
 ###### A - La programmation des crédits
 
@@ -372,7 +363,6 @@ Ainsi, sur le programme 131 – Création, le budget a été construit sur la ba
 Sur le programme 175-Patrimoines, le budget a été construit sur la base d’une diminution des crédits alloués à la construction du centre des archives de Pierrefitte-sur-Seine, le chantier touchant à sa fin. Cela explique en partie la diminution des CP sur l’action 04 Patrimoine archivistique et célébrations nationales (- 16,5 M€). A contrario, l’action 03 Patrimoine des musées de
 
 <!-- p. 16 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 France a été abondée en CP (+ 10,7 M€) en raison des travaux en cours sur le MuCEM (aménagement du Fort St-Jean) et dans le Musée Picasso.
 
@@ -393,7 +383,6 @@ Dans son visa de la programmation budgétaire initiale (PBI), comme dans son avi
 Au-delà des seuls crédits dédiés aux monuments historiques, le programme 175 – Patrimoines pâtit d’une budgétisation fragile. A ce titre, plusieurs faiblesses ont été mises en exergue par le CBCM dans son avis sur les documents prévisionnels de gestion (DPG) : l’absence de toute réserve pour aléas de gestion2, l’incertitude inhérente au respect de l’enregistrement en comptabilité budgétaire des engagements juridiques réels de l’Etat, les interrogations persistantes sur l’absence de financement pour certaines opérations (Tour Utrillo, Médiathèque de Charenton), l’affirmation peu étayée du ministère selon laquelle aucun dépassement de coût n’apparaîtra sur les opérations immobilières en cours.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CULTURE 17 -->
 
 D’une manière générale, sur l’ensemble de la mission, si certaines dépenses sont d’ores et déjà budgétées selon une logique pluriannuelle, notamment les conventions de mandat en titre 5, la budgétisation en AE ≠ CP reste encore perfectible.
 
@@ -412,7 +401,6 @@ Pour les trois programmes de la mission Culture, la réserve de précaution init
 [^2]: 2 Contrairement à la réserve pour régulation, la constitution d’une réserve pour aléas de gestion est une possibilité laissée à la discrétion du responsable de programme. 3 Circulaire DF-1BE-11-3146 du 2 décembre 2011 relative à la mise en œuvre des mesures visant à assurer le respect en gestion du plafond des dépenses globales de la LFI pour 2012 4 Conformément à la circulaire n°5451/SG du Premier Ministre du 11 mars 2010, ces crédits sont dégelés en fonction des performances du ministère en matière environnementale. 5 Conformément à la circulaire n° 5507 SG du Premier ministre du 27 décembre 2010, ces crédits sont dégelés si les objectifs de recrutement des travailleurs handicapés assignés au ministre dans le plan pluriannuel 2010-2013 sont atteints.
 
 <!-- p. 18 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 Dans la majeure partie des cas, un gel homothétique de 6 % a été appliqué à l’ensemble des dépenses des programmes hors titre 2.
 
@@ -429,7 +417,6 @@ Une partie du financement de ce nouveau gel a été fléché vers les crédits d
 Confronté, à titre exceptionnel, à une mise en réserve complémentaire, le ministère de la culture et de la communication a subi, comme les autres ministères, une contrainte forte. Cependant, étant structurellement affaibli par sa fragile méthode de budgétisation, les gels et annulations ont entraîné des tensions dans l’exécution des dépenses, notamment sur le programme 175-Patrimoines.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CULTURE 19 -->
 
 c) La restitution des crédits dégelés
 
@@ -469,7 +456,6 @@ COUR DES COMPTES
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CULTURE 21 -->
 
 d) La  reconstitution des crédits du spectacle vivant, « un dégel différé »
 
@@ -496,7 +482,6 @@ b) Les mouvements opérés en cours d’année
 Les ouvertures de crédits opérées en LFR, d’un montant très modeste de 311 000 € en AE=CP, l’ont été principalement au titre de la réserve parlementaire. L’exercice 2012 marque, de ce point de vue, une rupture avec l’exercice 2011 où les deux LFR avaient au contraire majoré les crédits de la mission Culture de 121,9 M€ en AE et de 38,4 M€ en CP.
 
 <!-- p. 22 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 Les trois lois de finances rectificatives des 14 mars, 16 août et 29 décembre 2012 ont minoré les crédits de la mission Culture de 34,1 M€ en AE et de 36,1 M€ en CP. Cette annulation représente 1,31 % des crédits ouverts en loi de finances initiale en AE et 1,32 % en CP. La diminution de crédits a prioritairement affecté le programme 175 - Patrimoines avec une diminution de 21,1 M€ en AE et 23,1 M€ en CP, suivi par le programme 224 – Transmission des savoirs et démocratisation de la culture avec une minoration de 10,66 M€ en AE=CP et, dans une bien moindre mesure, le programme 131 – Création, qui demeure relativement épargné avec une annulation de 3,5 M€ en AE=CP. La majeure partie de ces annulations a porté sur les subventions pour charges de service public attribuées par le ministère à ses opérateurs.
 
@@ -511,7 +496,6 @@ Les annulations d’AE opérées par ce décret d’avance ont été réparties 
 -6,2 M€ d’annulations relatives à divers projets d’investissement d’administration centrale, notamment le déménagement des archives nationales sur le site de Pierrefitte (l’opération étant finalement moins onéreuse qu’au terme de sa budgétisation initiale).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CULTURE 23 -->
 
 ###### 3- Globalisation et fongibilité asymétrique
 
@@ -543,7 +527,6 @@ La forte concentration des reliquats de crédits sur le programme 175 – Patrim
 Outre les AE affectées et non engagées et les AE et CP non consommés au titre des fonds de concours et attributions de produits qui sont reportables de droit (hors plafond de 3 %), les demandes de reports de 2012 vers 2013 concernent :
 
 <!-- p. 24 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 -pour le programme 175 – Patrimoines : la totalité des AE et des CP non consommés dont notamment le report de 50 M€ de CP au titre des monuments historiques (report arbitré dépassant le plafond de 3 % autorisé ayant fait l’objet d’une autorisation en loi de finances (cf. partie régularité). Au cours de l’instruction, le ministère de la culture et de la communication a indiqué que le taux de consommation des CP reportés avait fait l’objet d’un suivi. A la date du 5 mars 2013, 41,6 M€ des CP reportés avaient été consommés, soit 83 % du report.
 
@@ -577,7 +560,6 @@ Comme les deux exercices précédents, l’année 2012 a été marquée par une 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CULTURE 25 -->
 
 Source : LFI pour les données prévisionnelles, RAP 2009 à 2011 pour les données d’exécution (opérateurs), RAP 2009-2010, ODE (2011) et chiffres d’exécution non définitifs (2012) pour les données d’exécution (ministère) ; le plafond d’emplois des opérateurs pour l’année 2012 renvoie à la loi de finances initiale pour 2012.
 
@@ -588,7 +570,6 @@ Il n’est pas à exclure que les réductions successives du plafond d’emplois
 Au-delà des sommes en jeu dont l’estimation demeure limitée, l’impact d’une telle situation sur le plafond d’emplois mérite d’être souligné, dès lors que la modification du statut des intervenants actuellement employés sous vacations pourrait conduire à comptabiliser les effectifs correspondant sous plafond d’emplois du ministère ou de ses opérateurs.
 
 <!-- p. 26 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 Le budget triennal 2011-2013 a été construit sur la base d’un nombre total de départs en retraite estimé à 881 ETP sur la période. Ces prévisions de départs étaient réparties de la manière suivante : 286 ETP en 2011, 298 ETP en 2012 et 297 ETP en 2013.
 
@@ -617,7 +598,6 @@ Les départs en retraite réalisés en 2012 se sont élevés à 363 ETP, parmi l
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CULTURE 27 -->
 
 surplus 2009 sur 2011 - 2013 Assouplissement : sanctuarisation des enseignants des écoles d’architecture
 
@@ -656,7 +636,6 @@ Les charges futures résultant de l’application de la loi du 12 mars 2012 dit 
 [^6]: 6 Loi n° 2012-347 du 12 mars 2012 relative à l’accès à l’emploi titulaire et à l’amélioration des conditions d’emploi des agents contractuels dans la fonction
 
 <!-- p. 28 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 La filialisation des activités des opérateurs du ministère de la culture représente un autre risque de charge future en termes de masse salariale. Depuis le début des années 2000, un nombre croissant d’opérateurs ont en effet externalisé une partie de leur activité au sein de filiales, sociétés privées dont les établissements publics détiennent seuls ou conjointement le capital. Au 1er avril 2012, le ministère dénombrait 11 filiales d’opérateurs : Château de Versailles spectacles, la salle Pleyel, Opéra de Paris production, France muséums, le Vieux Colombier, le Studio théâtre, la Géode, BnF partenariats, Art Lys, RMN-Musée du Luxembourg et RMN-GP distribution.
 
@@ -669,7 +648,6 @@ Sur les 560 organismes composant le périmètre des opérateurs de l’État en 
 publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique. 7 Près de 1 340 agents pourraient être concernés, actuellement répartis au sein de la BnF (637 agents éligibles), du musée du Louvre (357 agents éligibles), du musée et du domaine national de Versailles (145 agents), de l’école nationale supérieure des arts décoratifs (87 agents), du conservatoire national de musique et de danse de Lyon (80 agents) et du musée d’Orsay et de l’Orangerie (30 agents). 8 Aux termes de l’article 1er de la loi « Sauvadet », « par dérogation à l’article 19 de la loi (…) du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’Etat, l’accès aux corps de fonctionnaires de l’Etat dont les statuts particuliers prévoient un recrutement par la voie externe peut être ouvert par la voie de modes de recrutement réservés valorisant les acquis professionnels (…), pendant une durée de quatre ans à compter de la date de publication de la présente loi. » 9 Source : jaune « opérateurs » 2012 10 Sont pris en compte les seuls emplois sous plafond rémunérés par les opérateurs plafond « opérateurs » de l’Etat) et d’effort financier11 (3,4 % de l’effort financier apporté par l’Etat à ses opérateurs) est moindre.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CULTURE 29 -->
 
 L’action conduite par le ministère de la culture et de la communication demeure néanmoins fortement marquée par le poids de ses opérateurs. Ceux-ci concentrent en effet près de 47 % de l’effort financier de la mission Culture et près de 75 % des emplois sous plafonds (plafonds ministériels et opérateurs confondus).
 
@@ -701,7 +679,6 @@ a. La réduction des crédits de fonctionnement courant
 Confrontés à des subventions en stagnation ou en diminution (cf. infra), les opérateurs de la mission Culture ont mis en œuvre des plans d’économie et de maîtrise de leurs dépenses de fonctionnement. A titre d’exemples, le ministère de la culture cite le musée du Louvre, qui s’est engagé dès 2011 dans la construction d’un budget 2011-2013 respectant la baisse de 10 %, ou le centre Pompidou, qui a diminué ses 11 Sont pris en compte les subventions pour charges de service public, les dotations en fonds propres, les transferts et les taxes affectées aux opérateurs.
 
 <!-- p. 30 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 dépenses de fonctionnement de 6 % entre le budget primitif 2010 et le compte financier 2011.
 
@@ -720,7 +697,6 @@ b. La réduction des effectifs
 Le ministère indique que « les emplois des opérateurs ont diminué au rythme du non remplacement d’un départ à la retraite sur deux, conformément aux orientations gouvernementales. » L’analyse des données communiquées dans le cadre de l’instruction révèle néanmoins que le volume de l’emploi des opérateurs n’a globalement pas connu de réduction, alors même que l’application du principe de non-remplacement d’un départ à la retraite sur deux, arrêté en 2011 pour les opérateurs, aurait dû se traduire par une diminution de leurs effectifs de 1,5 % chaque année :
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CULTURE 31 -->
 
 -les effectifs sous plafond d’emploi « Etat » et affectés aux opérateurs ont effectivement enregistré un léger recul en 2012 (41 emplois, soit -1 %) ; - les effectifs sous plafond des opérateurs ont, en revanche, connu, en 2012 et pour la troisième année consécutive, une augmentation. A cet égard, l’augmentation de 447 emplois entre 2011 et 2012 doit être nuancée par le fait que les données 2012, issues de la LFI, comptabilisent des postes vacants.
 
@@ -729,7 +705,6 @@ Plus globalement, la situation de l’emploi des opérateurs s’explique par le
 -la transformation de services à compétence nationale, dont les emplois étaient considérés comme des emplois du ministère, en établissements publics, considérés comme opérateurs sur le plan budgétaire12 ; - l’apparition de nouveaux établissements publics, qui se traduit par la création d’emplois publics. Ainsi la création du MuCEM s’est accompagnée de l’ouverture de 10 postes en LFI 2012 et de 33 postes en LFI 2013, portant le plafond d’emplois de l’opérateur à 63 ETPT (donc 20 redéploiements internes à la mission)13 ; de la même façon, l’ouverture de la Philharmonie en 2014 devrait générer de l’emploi public ; - la réintégration d’emplois dans le plafond des opérateurs, alors qu’ils étaient préalablement exclus du plafond d’emplois (apprentis RMN en 2011, agents de l’INRAP en contrat d’activité en 2011, réintégrés en CDD en 2012 à la suite de la suppression du contrat d’activité) ; - l’extension des missions confiées aux opérateurs (transfert de la mission de maîtrise d’ouvrage au Centre des monuments nationaux en 2009) ; - dans une moindre mesure, des transferts « techniques » d’emplois de l’Etat vers les opérateurs (modifications statutaires, plan d’extinction de corps d’enseignement). 12 Ainsi la création en 2010 de l’établissement public de Sèvres - Cité de la céramique s’est traduite par « l’ouverture » de 183 ETPT rémunérés par l’État et 15 ETPT rémunérés par l’opérateur ; celle de l’établissement public du château de Fontainebleau par 112 ETPT rémunérés sur des crédits « État ». 13 Le ministère a indiqué qu’ « aucune création complémentaire n’est prévue en 2014 et 2015. »
 
 <!-- p. 32 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 <!-- tableau id=p032-t221 pages=32 -->
 - **Titre** : Tableau n° 11 :  Evolution des emplois sous plafond de la mission Culture, à périmètre constant, entre 2007 et 2012 (en ETPT)
@@ -751,7 +726,6 @@ Au total, l’évolution de l’emploi dans l’ensemble des opérateurs culture
 Les opérateurs de la mission Culture sont donc bien à l’origine de la création d’emplois publics. Cette évolution présente un double risque en termes de soutenabilité : d’une part, la création d’opérateurs se traduit systématiquement, à court terme, par la création nette d’emplois publics, d’autre part, elle conduit à multiplier, à moyen terme, les structures présentant une taille critique limitée, cette situation constituant un frein structurel à la réduction de l’emploi public.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CULTURE 33 -->
 
 Le ministère a indiqué que dans le cadre budget triennal 2013-2015, des réductions d'emplois sont encore programmées sur un ensemble d'opérateurs pour un total de 175 ETPT en LFI 2013.
 
@@ -768,7 +742,6 @@ Au 1er février 2013, 38 établissements sont inscrits dans une démarche de per
 [^14]: 14 Ratio calculé sur la base des subventions pour charges de service public et des dotations en fonds propres demandées pour les opérateurs concernés en PLF 2013, soit 334,3 M€ pour un total de 808,1 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 <!-- tableau id=p034-t203 pages=34 -->
 - **Titre** : Tableau n° 12 : Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2011 et 2012
@@ -791,7 +764,6 @@ Une partie des contrats de performance étant parvenue à échéance en 2012 aur
 Au total, le nombre des opérateurs couverts par des contrats de performance continue à augmenter tendanciellement. Il peut donc être donné acte au ministère des progrès en cours de réalisation, sous réserve de la signature rapide et effective des 16 contrats d’objectifs en préparation (17 en 2011).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CULTURE 35 -->
 
 ###### 2. Les subventions aux opérateurs
 
@@ -806,7 +778,6 @@ En 2012, la mise en réserve des crédits au sein de la mission Culture a finale
 [^15]: 15 La part des subventions aux opérateurs du programme 175 mise en réserve n’a pas fait l’objet de dégel. En revanche, le dégel opéré au niveau du programme 175 a permis de financer la compensation aux opérateurs du coût de la mesure de gratuité pour les citoyens âgés de 18 à 25 ans, à hauteur de 20 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 ###### Tableau n° 13 : Régulation en gestion des subventions pour charges de service public des opérateurs de la mission Culture en 2012
 
@@ -832,7 +803,6 @@ Sur la base de la maquette de la mission en 201116, le total des subventions att
 Comme en 2011, le ministère n’a pas été en mesure d’atteindre les objectifs qu’il s’était fixés en termes de baisse de subventions à ses 16 Les opérateurs transférés en 2011 vers la mission Médias, livre et industries culturelles – Bibliothèque nationale de France (BNF), Cinémathèque française, Bibliothèque publique d’information (BPI) et centre national du livre (CNL) – ne sont pas pris en compte.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CULTURE 37 -->
 
 opérateurs. En 2012, les subventions pour charges de service public avaient été prévues en LFI à hauteur de 808 M€17, ce qui devait se traduire par une baisse de 112 M€ par rapport à l’exécution 2011 (- 12,2 %). En gestion, les subventions aux opérateurs dépassent de 23 M€ (+ 2,8 %) le montant prévu en LFI 2012. Ces dépassements s’expliquent principalement par le versement de compléments de subventions aux musées nationaux au titre de la compensation de la gratuité pour les citoyens de l’Union européenne âgés de 18 à 25 ans (20 M€). En effet, en 2012 comme pour les années précédentes, cette mesure n’était pas budgétée en LFI mais financée en gestion.
 
@@ -853,7 +823,6 @@ Dans le cadre de la programmation budgétaire triennale 2013-2015, l’ensemble 
 [^17]: 17 Source : « Vert » budgétaire 2012
 
 <!-- p. 38 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 Au total, ces baisses pérennes de subventions représenteront une économie de 12,7 M€ et de 37,4 M€ sur la période 2013-2105, en partie absorbée par les coûts de fonctionnement liés aux nouveaux grands projets (13,7 M€ pour la seule année 2013 et 18,4 M€ pour la période 2013-2015 au titre de la Philharmonie et du MuCEM). En outre, certains opérateurs sont soumis à des prélèvements exceptionnels venant s’ajouter aux baisses de subventions en base. Ces baisses exceptionnelles ont donné lieu à des autorisations de déficit à due concurrence au budget 2013 dont une partie s’est traduite par des prélèvements sur le fonds de roulement des opérateurs. Certains opérateurs ont néanmoins réussi à absorber partiellement le niveau de baisse exceptionnelle qui leur incombait.
 
@@ -866,7 +835,6 @@ Conformément aux dispositions de la loi de programmation pour les finances publ
 [^18]: 18 La loi de programmation pour les finances publiques 2011-2014 a prévu « un effort collectif de baisse de 10 % des dépenses de fonctionnement, en commençant par 5 % dès 2011, au sein de l’Etat et de ses opérateurs. »
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION CULTURE 39 -->
 
 <!-- tableau id=p039-t226 pages=39 -->
 - **Titre** : Tableau n° 15 : Evolution, en euros constants, des dépenses de fonctionnement (catégorie 31) de la mission Culture entre 2010 et 2013 (en €)
@@ -899,7 +867,6 @@ Durant la programmation budgétaire 2011-2013, les dépenses d’intervention so
 En effet, le volume global des dépenses d’intervention de la mission s’est stabilisé en 2012 par rapport à son niveau de 2011, alors même que ces dépenses sont constituées en quasi-totalité d’opérations discrétionnaires, donnant lieu à des décisions attributives de subventions par acte unilatéral ou convention. La diminution du montant global des dépenses d’intervention masque même une légère augmentation des dépenses discrétionnaires, compensée par la diminution des dépenses « de guichet »19.
 
 <!-- p. 40 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 Une analyse à périmètre constant20 met notamment en évidence le poids des crédits du spectacle vivant et des arts plastiques dans les dispositifs d’intervention de la mission Culture. Ces crédits, qui représentent 57 % des dépenses d’intervention de la mission, ont en effet régulièrement augmenté depuis 2009, alors même que les dispositifs d’intervention ont connu une baisse significative sur les autres programmes.
 
@@ -923,7 +890,6 @@ L’entretien et la restauration des monuments historiques (hors grands projets)
 [^19]: 19 Seules les bourses d’études accordées aux étudiants des établissements d’enseignement supérieur sous tutelle du ministère présentent le caractère de dépenses de « guichet », à caractère obligatoire pour le ministère dès lors que les conditions sont remplies par le bénéficiaire potentiel. Ces dépenses sont passées de 30,23 M€ en 2011 à 27,99 M€ en 2012, soit une réduction de 2,24 M€. 20 Compte tenu de l’évolution de la maquette budgétaire en 2011, l’examen de l’évolution des crédits du titre 6 du ministère a nécessité des retraitements au titre des années antérieures. Il a été réalisé sur la base du périmètre de la mission Culture en 2011, les dépenses liées au livre et aux industries culturelles étant retirées de celles comptabilisées avant 2011. L’examen a porté sur les exercices 2009-2011. 21 Les données d’exécution de l’exercice 2012 ne sont pas encore disponibles.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION CULTURE 41 -->
 
 -principalement, des dépenses d’intervention (120 M€ en 2011), correspondant aux aides de l’Etat à l’entretien et à la restauration des monuments dont il n’est pas propriétaire (soit 97 % du parc des monuments inscrits et classés) ;
 
@@ -936,7 +902,6 @@ Chaque année, l’Etat consacre, par l’intermédiaire de la mission Culture, 
 Dès lors, pour éviter une dilution excessive des soutiens publics, il apparaît souhaitable que le ministère poursuive la réduction du flux des arrêtés de protection des monuments historiques, évolution amorcée au début des années 2000. Il pourrait apparaître souhaitable d’interrompre, pour les prochaines années, le flux de nouvelles inscriptions et de nouveaux classements à l’inventaire des monuments historiques, à l’exception des biens exceptionnels que l’Etat souhaiterait prendre en propriété. Cette période pourrait être mise à profit pour déterminer avec précision le coût des charges futures liées aux dépenses d’entretien et de restauration du parc monumental d’ores et déjà constitué.
 
 <!-- p. 42 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 #### Tableau n° 17 : Evolution du nombre d’arrêtés annuels de protection des monuments historiques entre 1960 et 2010
 
@@ -949,7 +914,6 @@ La réduction des dépenses d’intervention apparaît néanmoins inévitable à
 Recommandation n°2 : Aligner la trajectoire des dépenses d’intervention de la mission Culture sur les engagements de réduction inscrits dans le budget triennal. Dans ce cadre, pourrait notamment être instauré un moratoire sur les nouveaux classements et inscriptions des monuments historiques pendant cinq ans (hors cas d’extrême péril) ; cette mesure aurait, à moyen terme, un impact sur les dépenses de restauration et d’entretien des monuments historiques appartenant à des propriétaires autres que l’Etat, comptabilisés en dépenses d’intervention.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION CULTURE 43 -->
 
 ###### E - Les dépenses d’investissement
 
@@ -964,7 +928,6 @@ Le prélèvement de 150 M€ sur le fonds de roulement du CNC, inscrit au profit
 [^22]: 22 D’après le budget primitif du CNC pour 2012, les dépenses relatives au plan numérique devaient s’élever, pour la période 2010-2015, à 371,8 M€, répartis en quatre enveloppes : - la numérisation des salles (120,3 M€) ; - la numérisation des œuvres (117,5 M€) ; - le soutien conjoncturel à la production audiovisuelle pour les réseaux numériques (36,5 M€) ; - les investissements liés à la diffusion et à la conservation numériques (63,5 M€).
 
 <!-- p. 44 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 dépenses d’investissement exécutées en 2012 se caractérisent par une diminution sensible des AE et une maîtrise des crédits de paiement.
 
@@ -996,7 +959,6 @@ Les annulations et reports de chantiers décidés en 2012 n’ont pas permis de 
 Dans le cadre du triennal 2013-2015, en revanche, ces décisions conduisent à des économies substantielles au sein de la mission Culture. Les projets abandonnés permettent ainsi de générer une économie potentielle de 304 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION CULTURE 45 -->
 
 <!-- tableau id=p045-t215 pages=45 -->
 - **Titre** : Tableau n° 19 : Impact de l’annulation des projets d’investissement majeurs du ministère de la culture et de la communication sur le budget triennal 2013-2015 (en M€)
@@ -1020,7 +982,6 @@ En vue de pérenniser la contribution de 304,74 M€ à la réduction des dépen
 Sans être abandonnés, plusieurs autres projets d’investissement majeurs ont été reportés ou ont vu leur enveloppe budgétaire considérablement réduite dans le cadre du triennal 2013-2015. Si ces évolutions permettent d’afficher de nouvelles économies, elles conduisent le ministère, depuis maintenant plusieurs années, à reporter les travaux d’investissement des écoles d’architecture, faisant peser le risque d’un effet d’éviction massif sur les investissements de la mission, lorsque l’état des bâtiments rendra indispensable et urgente la réalisation des travaux.
 
 <!-- p. 46 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 <!-- tableau id=p046-t221 pages=46 -->
 - **Titre** : Tableau n° 20 : Evolution des crédits obtenus pour le budget triennal 2013-2015 en vue du financement des principaux projets d’investissement et des coûts de fonctionnement associés (en M€)
@@ -1052,7 +1013,6 @@ Ces évolutions font également naître un doute sérieux quant à la capacité 
 La conséquence potentielle d’une sous-budgétisation des opérations d’investissement pourrait être le décalage dans le temps des opérations, impliquant un report de charges pour les années postérieures à 2015.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION CULTURE 47 -->
 
 ###### F - Les dépenses fiscales
 
@@ -1071,7 +1031,6 @@ En réponse aux notes d’exécution budgétaire précédentes, le ministère av
 [^24]: 24 Une seule dépense fiscale est rattachée à titre subsidiaire à la mission Culture : le crédit d’impôt pour les entreprises de création de jeux vidéo 25 Estimation actualisée dans le PAP 2013
 
 <!-- p. 48 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 Les éléments obtenus au cours de la présente instruction semblent montrer que le ministère a abandonné la perspective d’une telle étude.
 
@@ -1114,7 +1073,6 @@ Les 27 dispositifs fiscaux sont répartis sur les trois programmes de la mission
 Programme 131 Programme 175 Programme 224
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION CULTURE 49 -->
 
 Source : Cour des comptes d’après données du ministère de la culture et de la communication ; RAP 2011 pour les exercices 2010 et 2011, PAP 2013 pour les exercices 2012 et 2013
 
@@ -1131,7 +1089,6 @@ L’application d’un taux super-réduit de TVA à la billetterie de certains s
 [^26]: 26 Créé en 1977, l’ancien dispositif « Malraux » a fait l’objet d’une profonde réforme en 2008.
 
 <!-- p. 50 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 <!-- tableau id=p050-t221 pages=50 -->
 - **Titre** : Tableau n° 22 :  Evolution du coût du taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles, entre 2006 et 2012 (en M€)
@@ -1163,7 +1120,6 @@ dégradés
 La loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion instaure, en son article 25, un programme national de 27 L’intégration du dispositif « Malraux II » dans le « coup de rabot » a conduit, en pratique, à réduire le taux de l’avantage fiscal consenti à 36 % (27 % en AMVAP ou aire de mise en valeur de l’architecture et du patrimoine) des dépenses engagées.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION CULTURE 51 -->
 
 requalification des quartiers anciens dégradés (PNRQA) qui cible les habitations indignes des zones anciennes dont les habitants sont dans une situation socio-économique difficile ou dont les logements sont souvent vacants.
 
@@ -1178,7 +1134,6 @@ Interrogé par la Cour, le ministère n’a pas été en mesure d’expliquer l�
 [^28]: 28 Celle-ci recommandait de plus d’opérer une décote de 25 % dans les dépenses déclarées au Malraux pour le cas des locaux en ZPPAUP et « quartiers dégradés » (mais non pas en secteurs sauvegardés) dont le loyer n’aurait pas été conventionné.
 
 <!-- p. 52 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 ###### III - Régularité, performance, soutenabilité
 
@@ -1208,7 +1163,6 @@ En l’absence de tout arbitrage écrit concernant cette opération, 23,2 M€ d
 Finalement, un dégel des crédits du programme 131 – Création est intervenu le 30 novembre 2012, soit cinq mois après l’annonce de la reconstitution des crédits du spectacle vivant, pour un montant de 36,55 M€ en AE et de 43,88 M€ en CP, permettant de couvrir le paiement des soldes de subvention aux opérateurs, notamment les crédits qui avaient été gagés.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION CULTURE 53 -->
 
 Le modus operandi utilisé pour débloquer les crédits du spectacle vivant est critiquable à plusieurs titres :
 
@@ -1227,7 +1181,6 @@ La Cour observe que la procédure excessivement complexe retenue pour la reconst
 Afin d’éviter une annulation massive des crédits alloués aux monuments historiques en raison d’une sous-consommation importante observée en fin d’année, le programme 175 – Patrimoines a obtenu, par arrêté du 22 janvier 2013, un déplafonnement exceptionnel de ses reports de crédits de 2012 sur 2013, au-delà de la limite des 3 % du programme de provenance29 permise par l’article 15 de la LOLF. 50 M€ de CP ont ainsi été obtenus au titre de la restauration et de l’entretien des monuments historiques.
 
 <!-- p. 54 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 Conformément au II du 2° de l’article 15 de la LOLF qui dispose que le « plafond (de 3 %) peut être majoré par une disposition de loi de finances », ce report déplafonné a bien fait l’objet d’une autorisation en loi de finances (article 70 de la loi n°2012-1509 du 20 décembre 2012 de finances pour 2013).
 
@@ -1242,7 +1195,6 @@ Bien que d’un montant moins important, une autre mesure pérenne mériterait d
 [^29]: 29 Article 15-II-2° de la LOLF : « Les crédits inscrits sur les autres titres (autres que le titre 2) du programme bénéficiant du report peuvent être majorés dans la limite globale de 3 % de l'ensemble des crédits initiaux inscrits sur les mêmes titres du programme à partir duquel les crédits sont reportés. Ce plafond peut être majoré par une disposition de loi de finances. »
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION CULTURE 55 -->
 
 ###### B- La démarche de performance
 
@@ -1275,7 +1227,6 @@ Le ministère a fait preuve d’une grande stabilité dans le choix des indicate
 -la part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle, rattachée au programme 224 – Transmission des savoirs et démocratisation de la culture.
 
 <!-- p. 56 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 ###### 2- L’analyse globale des résultats
 
@@ -1296,7 +1247,6 @@ Comme la Cour l’a précédemment relevé, la prise en considération des résu
 Il serait par exemple intéressant que le ministère s’interroge sur les conséquences à tirer au niveau budgétaire d’un dépassement systématique de certaines cibles.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION CULTURE 57 -->
 
 A titre d’exemple, la part des crédits d’entretien par rapport aux crédits de rénovation fixée à 15 % a été largement dépassée en 2010 (19,02 %) comme en 2011 (19,2 %). Ce dépassement doit-il se traduire budgétairement par une réduction des crédits alloués aux dépenses d’entretien ou, au contraire, par une augmentation des crédits destinés à la rénovation afin de faire baisser la part relative des crédits d’entretien dans le ratio crédits d’entretien/crédits de rénovation ? La réponse n’est pas tranchée par le ministère.
 
@@ -1311,7 +1261,6 @@ En 2012, cette situation s’est inversée, principalement en raison des annulat
 Dans sa note d’exécution budgétaire 2011, la Cour soulignait qu’en dépit d’un budget triennal plutôt favorable sur la période 2011-2013, la crédibilité de la programmation était d’ores et déjà atteinte en raison des dépassements de dépenses intervenus dès 2011 (+ 225,92 M€ en AE et + 75,64 M€ en CP). A l’aune des résultats de l’exercice précédent, l’exécution 2012 marque donc une inflexion positive qui rompt nettement avec les exercices passés.
 
 <!-- p. 58 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 <!-- tableau id=p058-t239 pages=58 -->
 - **Titre** : Tableau n° 24 : Ecart avec l'exécution du budget triennal 2011- 2013, en AE (M€)
@@ -1350,7 +1299,6 @@ Le solde des engagements non couverts par des CP à la fin 2012 s’établit à 
 - 134,72 M€ pour le programme 131 – Création, soit une diminution de 30,8 % par rapport à fin 2011 (194,71 M€). Cette importante diminution entre 2011 et 2012 est en grande partie due aux CP consommés sur la Philharmonie de Paris en 2011. La prévision de consommation de CP en 2013 sur AE engagées antérieurement s’élève pour le programme 131 à 93,13 M€, soit 12 % des CP demandés en 2013 dont 73,45 M€ (soit 78,87 %) devraient permettre de financer de grands projets immobiliers tels que la Philharmonie (50 M€), la restructuration du théâtre national de Chaillot (3 M€) et la mise aux normes d’accessibilité de la Comédie française (2,52 M€) ;
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION CULTURE 59 -->
 
 - 601,84 M€ de restes à payer pour le programme 175 – Patrimoines, soit une diminution de 2,68 % par rapport à fin 2011 (618,41 M€). La prévision de consommation de CP en 2013 sur AE engagées antérieurement s’établit à 171,89 M€, soit 22 % des CP demandés en 2013 dont 149,41 M€ (soit 86,92 %) devraient permettre de financer des opérations d’investissement menées en DRAC, principalement au titre de la restauration des monuments historiques. En outre, 23,48 M€ (soit 13,66 %) devraient financer les grands projets d’investissement comme le MuCEM (8,83 M€), les premiers équipements et la mise en service du Centre des archives nationales de Pierrefitte-sur-Seine (4,95 M€) et les travaux de restructuration de la Médiathèque de l’architecture et du patrimoine (4 M€).
 
@@ -1370,7 +1318,6 @@ Le solde des engagements non couverts par des CP à la fin 2012 s’établit à 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 Comme le relevait la Cour dans sa NEB 2011, au-delà de l’étude du solde annuel en nette diminution cette année (-10 %), l’appréciation des restes à payer au regard de la soutenabilité budgétaire est tributaire de trois facteurs :
 
@@ -1406,7 +1353,6 @@ Deux traits distinctifs, déjà identifiés en 2011, méritent d’être soulign
 Bien qu’il reste d’un niveau limité, le montant des charges à payer au niveau central a progressé rapidement. Il a plus que doublé en l’espace d’un an, passant de 3 M€ à un niveau proche de 7 M€. Cette hausse, majoritairement imputable au programme 224 (4,330 M€) et, dans une moindre mesure, au programme 175 (2,652 M€), devra faire l’objet d’un contrôle attentif par le ministère.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION CULTURE 61 -->
 
 En résumé, si le montant global des charges à payer fin 2012 ne présente pas de risque majeur pour la soutenabilité du budget 2013, il n’en demeure pas moins qu’une véritable action de fiabilisation des charges à payer demeure nécessaire, notamment sur le programme 175 – Patrimoines.
 
@@ -1423,7 +1369,6 @@ Recommandation n° 5: Fiabiliser, avec l’aide du CBCM, la comptabilisation des
 c. L’examen des autorisations d’engagement affectées non engagées
 
 <!-- p. 62 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 ###### Tableau n° 28 : Analyse détaillée des reliquats d’AE fin 2012 (en €)
 
@@ -1447,7 +1392,6 @@ Parmi les reliquats d’AE non engagées (161,03 M€), 123,19 M€ (soit 76,5 %
 11,79 M€ d’AE correspondant à des AE non engagées et non mouvementées depuis deux ans doivent être supprimées. Afin de diminuer ce stock d’AE perdues, le ministère doit améliorer le mode de budgétisation de ses autorisations d’engagement, en veillant notamment à un meilleur suivi du rattachement des engagements juridiques aux AE et à une approche la plus restrictive possible des AE affectées reportables qui résultent d’une pratique antérieure à la LOLF mais ne sont pas formellement prévues par la loi organique.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION CULTURE 63 -->
 
 d.  L’analyse des déterminants et des facteurs de rigidité de la dépense La masse salariale (630,88 M€ exécutés en 2012) représente environ un quart des crédits de la mission : 24,8 % des AE et 23,8 % des CP consommées en 2012. Malgré leur poids important, les dépenses du titre 2 ne présentent pas de risque majeur de soutenabilité dans la mesure où le plafond d’emplois (10 995 ETPT programmés, 10 711 exécutés en 2012) comme le schéma d’emplois (-93 ETP programmés et -93 ETP exécutés en 2012) semblent bien contrôlés par le ministère.
 
@@ -1468,7 +1412,6 @@ Située au sein du parc de la Villette, la Philharmonie de Paris devrait compren
 Le coût total prévisionnel de cette opération était estimé en octobre 2007 à 204 M€, réévalué à 374 M€ en décembre 2009, 336,5 M€ en octobre 2011.
 
 <!-- p. 64 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 La participation financière de l’Etat dans ce projet devait alors s’élever à 158 M€. Le dernier coût actualisé (octobre 2012) est estimé à 386,5 M€.
 
@@ -1495,7 +1438,6 @@ Ce n’est que grâce au dégel d’une partie des crédits du programme 131 –
 Reprenant les estimations réalisées en décembre 2009 par la mission conjointe IGF-IGAC, le rapport du sénateur Yann Gaillard30 sur la Philharmonie de Paris indique que le déficit prévisionnel de la structure se situerait vraisemblablement au-delà de 51 % et que le besoin de financement 30 Commission des finances du Sénat, Rapport d’information sur la Philharmonie de Paris, enregistré à la présidence du Sénat le 17 octobre 2012, p. 108 public minimal serait fixé à 17,4 millions d’euros par an, à répartir entre 7,8 millions d’euros à la charge de l’Etat (45 %), 7,8 millions d’euros à la charge de la Ville de Paris (45 %) et 1,7 million d’euros à la charge de la région Ile-de-France.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION CULTURE 65 -->
 
 S’associant aux réserves du rapport conjoint IGF-IGAC, le sénateur indique que ce besoin de financement prévisionnel repose sur des prévisions « fragiles et optimistes » et invite le ministère à actualiser au plus vite le chiffrage des coûts de fonctionnement prévisionnels.
 
@@ -1523,7 +1465,6 @@ Alors même qu’un tel chiffrage dépendra, in fine, des discussions actuelleme
 Par ailleurs, les éléments communiqués au cours de l’instruction montrent que le ministère a inscrit, en prévisions de dépenses à l’horizon 2014-2015, 76,33 M€ complémentaires en CP sur l’opération « Philharmonie », ce qui porterait le total des crédits de paiement sur ce projet à 259,7 M€, soit un dépassement de plus de 100 M€ de la participation financière de l’Etat par rapport à l’épure retenue en octobre 2011.
 
 <!-- p. 66 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 Dans son rapport public annuel de février 2012 sur les grands chantiers culturels31,  la Cour soulignait déjà la dérive des coûts de certains grands chantiers culturels dont la Philharmonie de Paris. En outre, la Cour invitait le ministère de la culture et de la communication (recommandation n°6) à « fiabiliser les budgets de fonctionnement et les statuts de la Philharmonie de Paris »
 
@@ -1542,7 +1483,6 @@ Recommandation n° 4 : Produire, dans les PAP et les RAP, un tableau de synthès
 La Cour avait formulé cinq recommandations dans le cadre de la NEB 2011. Une a été suivie d’effet (recommandation n°3), deux ont été partiellement suivies d’effet (recommandations n°1 et n°5) et deux n’ont pas été suivies d’effet en 2012 (recommandations n°2 et n°4). 31 Rapport public annuel 2012, Tome II, « Les grands chantiers culturels, l’hypothèque budgétaire », pp. 231 - 255
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION CULTURE 67 -->
 
 ###### B- Récapitulatif des recommandations de la Cour
 
@@ -1559,7 +1499,6 @@ Recommandation n° 4 : Produire, dans les PAP et les RAP, un tableau de synthès
 Recommandation n° 5: Fiabiliser la comptabilisation des restes et charges à payer de manière à permettre une meilleure classification des dépenses selon leur degré de rigidité (caractère obligatoire ou inéluctable).
 
 <!-- p. 68 -->
-<!-- entete-page: COUR DES COMPTES -->
 
 <!-- tableau id=p068-t198 pages=68 -->
 - **Titre** : Annexe

@@ -125,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Médias, livre et industries culturelles
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -148,7 +147,6 @@ Les objectifs de la mission concernant le secteur de la presse sont dans la cont
 Présentes également sur tout le territoire, au plus près des populations, les radios associatives constituent, depuis la libéralisation des ondes au début des années 1980, un acteur essentiel du paysage médiatique français, qui là encore contribue de manière décisive à l’expression du pluralisme et à la cohésion sociale. Le fonds de soutien à l’expression radiophonique locale (FSER) a vu ses moyens renforcés pour la troisième année consécutive en 2023, dans un contexte d’augmentation constante du nombre de radios éligibles autorisées à émettre par l’Autorité de régulation de la communication audiovisuelle et numérique, non seulement en FM mais aussi, désormais, en DAB+. La dotation du dispositif a ainsi été portée à 34,8 M€ en 2023 (+1,7 M€).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Face au succès des deux premières éditions, l’État a lancé en 2023 un troisième appel à projets destiné aux autrices et auteurs de podcasts et de créations radiophoniques. Ce dispositif expérimental vise à accompagner les auteurs dans l’écriture ou la réécriture d’œuvres sonores originales, qu’il s’agisse de fictions, de documentaires ou de formats hybrides innovants. L’objectif de cette aide est de favoriser la diversité et la qualité éditoriale en suscitant de nouveaux projets et d’améliorer la rémunération et la professionnalisation des auteurs. Un bilan de cette aide sera réalisé en 2024. Les crédits consacrés à ce dispositif n’ont pas été reconduits par la loi de finances initiale pour 2024. S’agissant du livre et de la lecture, la politique de l’État a pour objectif fondamental de soutenir le développement et la diversité de la création littéraire et de promouvoir la diffusion la plus large possible du livre et des pratiques de lecture. La régulation de l’économie du livre et les interventions en faveur du secteur ont ainsi pour ambition, dans un environnement évolutif, de préserver la diversité et la qualité de la création en maintenant les équilibres vertueux qui prévalent entre les différents acteurs de la filière, une attention renforcée étant portée au réseau des librairies indépendantes. Le développement de la lecture sur tout le territoire et en faveur de tous les publics, en particulier dans les territoires insuffisamment couverts, est également l’une des priorités du ministère de la culture, de même que l’adaptation de la Bibliothèque nationale de France (BnF) à un environnement en mutation et la valorisation du patrimoine des bibliothèques territoriales, qui constituent des enjeux de long terme. Enfin, l’accompagnement des projets de développement numérique, portés aussi bien par les acteurs de la création (éditeurs) et de la diffusion (libraires) que par les institutions patrimoniales, reste un des axes forts de la politique ministérielle en faveur du livre et de ses usages. Les politiques en faveur des industries culturelles visent quant à elles à promouvoir la diversité et le renouvellement de la création dans un contexte toujours fortement marqué par la mutation numérique et le transfert de la valeur.
 
@@ -165,7 +163,6 @@ Le programme 180 « Presse et médias » regroupe l’ensemble des moyens budgé
 [^1]: [1] Les actions en faveur de l’entrepreneuriat culturel, financées en 2023, pour l’essentiel, sur les crédits du programme 361 « Transmission des savoirs
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, les crédits disponibles du programme 180 affichent un taux d’exécution de 97 % en CP, soit une consommation bien supérieure à celle de 2022, en raison notamment de la réforme des aides au transport de la presse (dite « Giannesini ») et de la mise en œuvre d’une aide exceptionnelle en soutien aux éditeurs confrontés à une forte hausse du prix du papier dans un contexte inflationniste.
 
@@ -174,7 +171,6 @@ Dans un contexte de crise pérenne du marché des médias, l’État a poursuivi
 Pour les bibliothèques, l’année 2023 a vu la poursuite de la reprise d’activité amorcée en 2021. Alors que la fréquentation était revenue, à la fin 2022, à 80-85 % de celle enregistrée en 2019, la baisse précédemment constatée et causée par la crise sanitaire est aujourd’hui effacée, même si ce constat global masque des disparités selon les types d’établissement. Pour accompagner ce retour vers les médiathèques, le ministère de la Culture s’est employé à leur donner davantage de notoriété, grâce à une campagne nationale de communication à l’automne 2023 : « Ma bibliothèque : le monde à portée de main », et en les incitant à proposer leur offre culturelle sur le Pass Culture. Néanmoins, cette appréciation positive ne saurait dissimuler un sujet d’inquiétude qui réside dans les contraintes financières pesant sur les collectivités territoriales, confrontées à l’inflation et à une baisse de certaines de leurs recettes. En témoigne le ralentissement de la dynamique de la politique d’extension des horaires d’ouverture des bibliothèques. Si l’objectif de 500 opérations aidées par l’État à la fin de la première mandature a été dépassé, le nombre de nouveaux projets décroît chaque année : de 81 opérations lancées en 2021, nous sommes passés à une soixantaine en 2022 et à une quarantaine en 2023. Le ministère de la culture a donc décidé de donner un nouveau souffle à son soutien aux collectivités territoriales en engageant en 2024 la stratégie « Lecture et territoires ». La relance des extensions d’ouverture, les territoires prioritaires (au premier chef, la ruralité) et la jeunesse en constituent les axes principaux. Les acquis sont solides : la politique contractuelle entre l’État et les collectivités demeure dynamique, avec 240 contrats territoire lecture (CTL) signés avec le bloc communal, qui favorisent une mutualisation au niveau intercommunal, et 64 contrats départementaux lecture (CDL), qui visent à soutenir l’accroissement de l’offre de services des bibliothèques départementales au bénéfice des bibliothèques rurales. La priorité politique donnée à la ruralité conduit à mettre l’accent sur le renforcement des CDL, avec pour objectif, d’ici à la fin de la seconde mandature, de contractualiser avec tous les départements. Une attention particulière sera aussi apportée au développement de la lecture dans les territoires ultra-marins et au renforcement de l’offre de services de médiathèques en quartiers politique de la ville (QPV). S’agissant de l’éducation artistique et culturelle (EAC), la dynamique reposera là aussi sur deux dispositifs qui ont fait leur preuve, pour sensibiliser au livre les tout-petits et les familles éloignées de la lecture. On dénombrait, fin 2023, 71 opérations « Premières pages », dont 60 avec des départements, et 207 opérations « Des livres à soi » (initiative du Centre de promotion de la littérature de jeunesse soutenue par le ministère de la culture). La nouveauté tiendra au lancement en 2024 d’un dispositif expérimental « Lecture loisir », pour soutenir des initiatives visant à développer la lecture dans les accueils péri et extra-scolaires et à mieux former les animateurs à ces enjeux. Si l’éducation artistique et culturelle (EAC) est au cœur du développement de la lecture, deux autres champs sont explorés. Les actions du Centre national du livre (CNL) s’adressent aux publics éloignés de la lecture (par exemple, en prison) et visent à renforcer la présence des auteurs dans la Cité. Par ailleurs, le Gouvernement met en œuvre le plan visant à faciliter l’accès à la lecture des personnes handicapées, avec deux mesures : la création d’un portail national de l’édition accessible et adaptée, confiée à la Bibliothèque nationale de France (BnF) et qui ouvrira en 2026, et le développement d’un plan de production de documents adaptés, piloté par l’Institut national des jeunes aveugles (INJA). Le chantier de la formation des professionnels des bibliothèques territoriales se poursuit sur la base d’une feuille de route conçue en 2021 avec les partenaires (associations d’élus, associations professionnelles, organismes de formation). Après la publication en 2022 d’un « Référentiel national de compétences en bibliothèque territoriale » et, en partenariat avec le CNFPT, de « Chiffres-clés sur les personnels des bibliothèques territoriales et leur pratique de la formation », l’année 2023 a été consacrée à trois chantiers : l’élaboration de deux nouveaux outils de communication pour favoriser l’attractivité des métiers des bibliothèques (parution en février 2024) ; la préparation de la rénovation des statuts d’emplois de la fonction publique territoriale, pour les adapter à la transformation des bibliothèques ; le développement dans chaque région d’une offre de formation régionalisée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 La rénovation de la Bibliothèque publique d’information (Bpi) est désormais intégrée au projet, technique et culturel, du Centre Pompidou, qui devrait rouvrir en 2030. Le programme architectural prévoit un renforcement de l’articulation de la Bpi avec le Centre. Par ailleurs, la Bpi a commencé, en 2023, la préparation de son déménagement vers le site qui l’accueillera dans le 12e arrondissement de Paris, durant la fermeture du Centre pour travaux (2025-2030). Cette solution transitoire permettra de maintenir une offre de lecture de qualité au public francilien et parisien, notamment aux étudiants (qui représentent plus des deux-tiers du public de la Bpi), en particulier à des moments (en soirée, le dimanche, durant les vacances) où la Bpi est l’une des rares bibliothèques ouvertes.
 
@@ -183,7 +179,6 @@ Après la réouverture en septembre 2022 du quadrilatère Richelieu de la Biblio
 Enfin, l’année 2023 a vu des avancées majeures pour la future Maison du dessin de presse, projet piloté par le ministère de la Culture : sur la base des programmes scientifique, puis architectural, validés au premier semestre 2023, l’OPPIC a pu organiser, au second semestre, la procédure négociée visant à choisir l’architecte du projet. Le dépôt du projet de permis de construire et la finalisation de l’accord entre l’État et la Ville de Paris sur le futur bail marqueront, au 1er semestre 2024, des étapes déterminantes dans un calendrier prévisionnel, fixant en 2026 l’ouverture.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Le ministère de la culture a par ailleurs poursuivi son action en faveur des différents acteurs de la chaîne du livre, qui s’appuie traditionnellement, à la fois sur des interventions directes, sur des mesures de régulation et sur des études intéressant le secteur du livre :
 
@@ -208,7 +203,6 @@ Enfin, l’année 2023 a vu des avancées majeures pour la future Maison du dess
 Sur le champ du soutien au secteur de la musique enregistrée, la création du Centre national de la musique (CNM) a permis de regrouper et renforcer de nombreux leviers d’action publique en matière musicale jusqu’alors dispersés entre différentes structures. L’établissement reprend également des dispositifs anciennement opérés par la DGMIC, tels que l’aide à l’innovation et à la transition numérique de la musique enregistrée, ainsi que la gestion des deux crédits d’impôt bénéficiant à la production phonographique et au spectacle vivant. Un troisième crédit d’impôt créé en 2022 au bénéfice des éditeurs de musique, et dont l’instruction est également confiée au CNM, complète cet arsenal. Les trois premières années d’existence du Centre national de la musique (CNM), créé le 1er janvier 2020, ont été marquées par une extrême mobilisation visant à la mise en œuvre des mesures de secours et de soutien à l’ensemble des structures de la filière musicale, très impactée par le contexte sanitaire. En 2023, des reports et reliquats lui ont permis d’opérer un budget d’intervention de l’ordre de 65 M€, traduisant une forte évolution des besoins de la filière entre la création de l’établissement et l’après-crise. Cette évolution a justifié la conduite d’un rapport parlementaire sur le financement de l’établissement et plus globalement du soutien à la filière, et l’introduction en loi de finances pour 2024 d’une nouvelle ressource fiscale affectée au CNM.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -248,7 +242,6 @@ L’évolution du nombre de visites des sites d’actualité ou d’information 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -259,7 +252,6 @@ L’année 2023 a globalement permis le retour à la fréquentation d’avant cr
 L’année 2023 a marqué à plusieurs titres une évolution historique pour la BnF avec plusieurs succès incontestables à son actif : ses salles de lecture ont accueilli plus de 1 100 000 entrées, soit 42 % de plus qu’en 2022 et presque autant que la Bpi (1 125 000 entrées dans les salles de lecture). Ce succès tient beaucoup à la salle de lecture grand public du site Richelieu, à l’accès gratuit, tandis que le pass Culture a permis à beaucoup de jeunes de découvrir le Haut-de-jardin sur le site de Tolbiac. S’est donc accentuée une transformation majeure du lectorat : le grand public représente désormais 77 % de la fréquentation, contre 23 % pour les chercheurs. Dans le même temps, la BnF a enregistré 19,7 millions de visites pour Gallica, là aussi un niveau historique pour sa bibliothèque numérique.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -293,7 +285,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -321,7 +312,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -361,7 +351,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 180 : Presse et médias
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -388,7 +377,6 @@ En 2023, les crédits du programme 180 affichent une exécution de 399 M€ en A
 Dans un contexte de crise pérenne du marché des médias, l’État a poursuivi son soutien à l’Agence France-Presse (AFP) pour assurer la soutenabilité de son modèle économique. Le conseil d’administration de l’Agence a adopté en décembre 2023 un nouveau contrat d’objectifs et de moyens (COM) pour la période 2024-2028. Se classant parmi les trois grandes agences de presse mondiales, l’AFP représente à la fois un vecteur du rayonnement international de la France et un rempart contre la désinformation, son indépendance et son expertise reconnues apportant le gage d’une information certifiée et de qualité. Avec la signature en 2021 d’un accord historique avec Google, l’AFP se positionne en outre comme un acteur pionnier en matière de défense de la rémunération des droits voisins. Les aides à la diffusion des titres aux abonnés ont fait l’objet en 2022 d’une réforme majeure, proposée par Emmanuel Giannesini, conseiller maître à la Cour des comptes. Répondant à un enjeu démocratique d’accès à la presse sur l’ensemble du territoire, cette réforme vise à changer le modèle du transport postal face à un contexte d’attrition des volumes de presse postés. La réforme, formalisée par un protocole d’accord signé le 14 février 2022 entre l’État, La Poste, l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) et les représentants du secteur de la presse, prévoit la création d’une aide unique à l’exemplaire comportant deux barèmes, selon que l’exemplaire est porté ou posté, en lieu et place du système précédent comprenant des tarifs postaux privilégiés pour la presse d’IPG et une aide au portage. L’objectif est ainsi de parvenir à un juste équilibre entre le portage, qui est le mode de diffusion ayant vocation à être privilégié et développé, et le postage, qui demeure indispensable dans les zones peu denses. L’aide à l’exemplaire pour les titres de presse postés ou portés a été instituée par le décret n° 2023-132 du 24 février 2023 à la suite de l’autorisation de la Commission européenne. Pour demeurer pertinent et efficient, le système des aides à la presse continue, par ailleurs, d’évoluer. Les dernières années ont ainsi été marquées par l’adaptation des aides existantes afin de les rendre plus efficaces et d’en faire de réels leviers d’impulsion du développement de la presse et de diversification de l’offre éditoriale. En outre, deux nouvelles aides pérennes au pluralisme ont été créées en 2021 pour soutenir d’une part la presse en outre-mer et d’autre part les services de presse tout en ligne.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 Enfin, dans le but de soutenir le secteur de la presse écrite face à l’inflation, le décret n° 2023-331 du 3 mai 2023 a institué une aide exceptionnelle dotée de 30 M€ visant à compenser la hausse de certains coûts de production des publications imprimées des entreprises éditrices de presse particulièrement affectées par les conséquences économiques et financières de la guerre en Ukraine. Ainsi, 506 publications (204 IPG et 302 non IPG) éditées par 168 sociétés éditrices détenues par 111 groupes ont bénéficié de ce soutien pour un montant moyen de 58 500 €par publication (92 300 € k€ pour les publications IPG et 35 600 € pour les publications non IPG).
 
@@ -399,7 +387,6 @@ En 2023, un troisième appel à projet destiné aux autrices et auteurs de podca
 Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédits alloués à la radio franco-marocaine Médi1, par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT), afin d’assurer la couverture des coûts salariaux des journalistes français y travaillant. Née d’une volonté commune de la France et du Maroc, Médi1 (Radio Méditerranée Internationale) est détenue à 86,3 % par les partenaires marocains (à 43,15 % par la Banque marocaine du commerce extérieur et à 4,15 % par le SFG) et à 13,7 % par la France, par l’intermédiaire de la CIRT. Cette radio bilingue franco-marocaine diffuse au Maroc et en Algérie des programmes d’information et de divertissement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -426,7 +413,6 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédits
 ##### INDICATEUR 4.1 : Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -476,7 +462,6 @@ L’AFP enregistre des opérations dans 90 devises différentes environ, chaque 
 Source des données : AFP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -508,7 +493,6 @@ Le sous-indicateur 2.1.1 représente la diffusion de la presse écrite d’infor
 Il est mesuré en indice et sur une base 100 en 2007, année précédant l’apparition de la crise de 2008, pour apporter une parfaite lisibilité des évolutions de la presse d’IPG. Les prévisions et la cible sont établies à partir de régressions linéaires simples en projections à court terme pour la presse écrite payante. La régression linéaire de l’indicateur 2.1 a été effectuée à partir de 2009 et non 2007, pour exclure le pic de diffusion observable en 2008, qui pouvait fausser la trajectoire baissière à l’œuvre. Pour la presse gratuite, dont la régression linéaire est impactée par la forte diminution ces dernières années (disparition de CNEWS et la diminution de distribution de 20 Minutes), elle est estimée par une baisse identique à celle observée en 2022.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 Le sous-indicateur 2.1.2 représente la fréquentation des sites en ligne d’actualité et d’information généraliste, exprimés en milliards de visites.
 
@@ -543,7 +527,6 @@ L’indicateur présente la part des titres de presse d’information politique 
 L’évolution des cibles répond à trois facteurs : une correction du champ des publications prises en compte (par rapport au PAP 2023), le décalage d’un an de l’entrée en vigueur de la réforme et l’évolution de l’équilibre économique du secteur.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -588,7 +571,6 @@ Le deuxième indicateur (3.2) mesure la part que représentent les aides attribu
 En 2023, 99 % des aides directes ont profité aux titres d’information politique et générale, cette proportion restant globalement stable sur les dernières années.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 #### OBJECTIF 4 – Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
@@ -625,14 +607,12 @@ Cet indicateur est complété par des indicateurs de suivi supplémentaires, non
 La subvention sélective est conçue comme un outil incitatif, spécialement dédié au développement de la mission de communication sociale de proximité des radios associatives. La réforme en 2015 du décret régissant le FSER a permis notamment de mettre fin à l’augmentation du nombre de bénéficiaires de la subvention sélective directement liée au critère de la part de programmes produits par la radio demandeuse, qui avait été constatée entre 2007 et 2014. En effet, la part des radios bénéficiant d’une subvention sélective, qui s’élevait à 90,6 % en 2014, est passée à 54,4 % en 2023 avec 406 subventions sélectives accordées, contre 55,6 % et 411 en 2022, traduisant des résultats conformes à l’objectif de sélectivité renforcée fixé par la réforme de 2015.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires (indicateur de suivi)
 
 Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l’aide (plus de 700) à développer leurs ressources propres pour les rendre moins dépendantes des subventions publiques attribuées par le FSER. L’indicateur retenu rend compte des efforts effectués par les radios pour diversifier leurs ressources propres, entendues ici comme l’ensemble des ressources autres que celles provenant du FSER. Symétriquement, il permet de prendre la mesure de l’importance de l’aide versée aux radios associatives. Depuis plusieurs années, la part moyenne des ressources propres des radios associatives est stable autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -683,7 +663,6 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -726,7 +705,6 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t223 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -748,7 +726,6 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -788,7 +765,6 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -820,7 +796,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t150 pages=34 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -855,7 +830,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 ## Justification au premier euro
 
@@ -898,7 +872,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits inscrits en loi de finances initiale pour 2023 pour le programme 180 « Presse et médias » se sont établis à 372 049 399 € en AE et 371 009 279 € en CP, soit le même montant que celui inscrit en projet de loi de finances.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t151 pages=36 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -920,7 +893,6 @@ Les crédits gelés initialement au titre de la réserve de précaution à haute
 - un dégel de fin de gestion du 15 novembre 2023 à hauteur de 9 602 470 € en AE et 9 550 464 € en CP, soit le montant restant de la réserve de précaution.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t171 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -954,7 +926,6 @@ Les crédits gelés initialement au titre de la réserve de précaution à haute
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 Dans le cadre du fonds stratégique pour le développement de la presse (FSDP), les subventions accordées et engagées au titre de ces aides ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes, conformément aux règles sur les subventions d’investissement. Les opérations de paiement s’étalent donc généralement sur plusieurs années, en fonction du rythme d’investissement des entreprises. Les CP demandés pour la période postérieure à 2023, sur les engagements non couverts au 31/12/2023, correspondent donc aux crédits de paiement prévisionnels nécessaires aux versements aux éditeurs des subventions après réalisation des projets aidés, sur le fondement d’un échéancier estimatif de paiements. Dans le cadre du fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP), les versements sont effectués en deux fois (bourses d’émergence, programmes d’incubation) ou trois fois (programmes de recherche et développement), après remise d’un rapport d’étape par les bénéficiaires, ce qui peut aboutir à des paiements sur plusieurs années.
 
@@ -977,7 +948,6 @@ Le montant estimé des CP 2024 sur engagements non couverts par des paiements au
 - pour 50 146 € à l’aide aux SPTEL.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 ### Justification par action
 
@@ -1007,7 +977,6 @@ Le montant estimé des CP 2024 sur engagements non couverts par des paiements au
 Le cadre de relations entre l’État et l’Agence France-Presse (AFP), défini par le premier contrat d’objectifs et de moyens (COM) et la convention d’abonnements respectivement signés entre l’État et l’Agence en juin et en septembre 2015, établit une séparation entre, d’une part, la compensation des missions d’intérêt général (MIG) confiées à l’Agence, qui relève de la catégorie 62 (transferts aux entreprises) et, d’autre part, les abonnements des administrations de l’État aux services d’informations générales de l’AFP, qui relèvent de la catégorie 31 (dépenses de fonctionnement autres que celles de personnel). Conformément à cette distinction, en LFI 2023, seul a été inscrit sous la catégorie 31 le montant correspondant à l’abonnement commercial de l’État à l’AFP, soit 21 655 380 €. Le montant versé correspond au coût de la prestation achetée par l’État à l’Agence, soit la fourniture en continu de fils d’information pour l’ensemble de l’administration centrale de l’État (tous ministères confondus) et de ses services déconcentrés. L’identification des besoins de l’État a fait l’objet d’un travail dans chaque ministère, service par service. La tarification appliquée à ces besoins est identique à celle appliquée par l’Agence à ses autres clients mais un rabais commercial a été appliqué compte tenu de l’importance du contrat pour l’Agence. La convention d’abonnement a été prorogée par tacite reconduction pour une période de 5 ans à compter du 31 décembre 2018. Le montant de la dotation a été intégralement versé en 2023.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1041,7 +1010,6 @@ Le plan filière presse s’est vu finalement allouer un montant de 8 327 670 �
 Ces deux premières mesures étant des dispositifs de soutien à l’investissement dont le paiement est conditionné à l’avancée des projets soutenus, des versements sont encore attendus pour les exercices budgétaires 2024 et suivants, avec des restes à payer qui totalisent 26,4 M€ en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t157 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1077,7 +1045,6 @@ Aides à la diffusion – Sous-action n° 1 : aide au transport postal de la pre
 Avec l’entrée en vigueur de la réforme du transport postal au 1er janvier 2023, 73,75 M€ ont été versés à La Poste au titre de l’aide à l’exemplaire pour les titres de presse postés. Cette aide, prenant pour assiette les volumes enregistrés au cours du mois précédent, n’a effectivement été payée que sur 11 mois (premier paiement en février au titre des volumes de janvier et dernier paiement en décembre au titre des volumes de novembre). Les volumes de décembre 2023 seront pris en compte en 2024.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 - Sous-action n° 5 : aide au portage de la presse
 
@@ -1109,7 +1076,6 @@ En LFI 2023, la dotation destinée aux quotidiens est en augmentation de +1,2 M�
 S’agissant des publications hebdomadaires à trimestrielles, la dotation, inscrite en LFI 2023 à hauteur de 4 M€ en AE=CP, était la même qu’en 2022. Elle a été consommée intégralement, pour 55 publications bénéficiaires.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 - Sous-action n° 8 : aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces
 
@@ -1136,7 +1102,6 @@ La seconde section de l’aide à la distribution de la presse a pour objet de s
 Par ailleurs, une aide exceptionnelle visant à compenser la hausse de certains coûts de production des publications imprimées des entreprises éditrices de presse particulièrement affectées par les conséquences économiques et financières de la guerre en Ukraine, instituée par le décret n° 2023-331 du 3 mai 2023, a été versée sur cette sous- action faute d’activité dédiée dans la nomenclature budgétaire. Confié à l’Agence de services et de paiement (ASP), ce dispositif a fait l’objet d’un versement de 29,65 M€ en AE et CP au titre des dépenses d’intervention (ainsi que 0,3 M€ au titre des dépenses de fonctionnement mentionnées supra). 506 publications éditées par 168 sociétés éditrices détenues par 111 groupes ont bénéficié de ce soutien pour un montant moyen de 58,5 k€ par publication.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 Cette aide, dotée d’un montant total de 30 M€, a été financée, en premier lieu, par une ouverture de crédits de 5 M€ en AE = CP en loi de finances rectificative pour 2022 (un arrêté du 24 février 2023 a reporté ces crédits sur le budget 2023 du programme 180), en deuxième lieu, par les reliquats du plan de restructuration des imprimeries régionales (PRIM) à hauteur de 16 M€ en AE = CP (le décret n° 2023-511 du 27 juin 2023 portant transfert de crédits les a transférés depuis le programme 103 Accompagnement des mutations économiques et développement de l’emploi) , en troisième lieu, par un dégel anticipé de la réserve de précaution du programme en date du 9 novembre 2023 à hauteur de 7,57 M€ en AE et 3,4 M€ en CP, dans l’attente d’une ouverture de crédits en fin de gestion. Celle-ci, par la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023, s’est finalement élevée à 1,43 M€ en AE et 5,6 M€ en CP pour le programme 180. L’ensemble des crédits de cette aide a été consommé en 2023, modulo un reliquat de 50 k€ dont le report a été demandé sur le budget 2024 afin de régler les frais de gestion de l’ASP en charge de la gestion de l’aide.
 
@@ -1153,7 +1118,6 @@ La dotation du fonds stratégique a été fixée en LFI 2023 à 16,47 M€ en AE
 En 2023, sur 149 dossiers examinés, 132 dossiers ont été attribués (92 dossiers ont été attribués en 2022). Le reliquat, demandé en report, a vocation à couvrir, d’une part, les engagements des derniers comités d’attribution 2023 ainsi que ceux des dossiers reçus en 2023 dont l’instruction n’est pas terminée et, d’autre part, les paiements échelonnés dans le temps des aides attribuées en 2023 et les années antérieures dont les dossiers ne sont pas clôturés.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 - Sous-action n° 17 : fonds de soutien à l’émergence et l’innovation dans la presse
 
@@ -1162,7 +1126,6 @@ Le fonds de soutien à l’émergence et l’innovation dans la presse (FSEIP) e
 Après les mouvements intervenus en cours de gestion (reports et redéploiements en gestion entre dispositifs), le disponible final pour le FSEIP s’est établi à 4,19 M€ en AE et 2,95 M€ en CP. Le montant total exécuté en 2023 s’élève à 2,27 M€ en AE et à 1,75 M€ en CP. Le report des AE aura vocation à couvrir les engagements au titre des attributions des derniers comités 2023 non conventionnés avant la clôture budgétaire tandis que le report des CP couvrira les paiements échelonnés dans le temps des aides attribuées en 2023 et les années antérieures dont les dossiers ne sont pas clôturés. En 2023, sur 83 dossiers examinés, 42 dossiers ont été attribués (en 2022, sur 41 projets examinés, 20 ont été attribués).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t161 pages=46 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Soutien aux médias de proximité
@@ -1199,7 +1162,6 @@ En 2023, 131 médias ont été soutenus (contre 135 en 2022). Ainsi, après repo
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t157 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1227,7 +1189,6 @@ Ainsi, au 31 décembre 2022, date des dernières données validées par l’Auto
 L’aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, est attribuée par le ministre de la Culture et versée dans le cadre du FSER. Cette aide publique est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d’affaires total. Chaque année, plus de 700 radios associatives (752 en 2023) bénéficient de l’aide du FSER.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 L’origine des recettes des radios est variable :
 
@@ -1260,7 +1221,6 @@ En 2023, 98,6 % des radios associatives autorisées ayant sollicité l’aide du
 - 7 999 848 € au titre de la subvention sélective à l’action radiophonique (en faveur de 406 radios), contre 7 195 396 € en 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 La différence entre le montant des aides accordées au titre de 2023 (34 596 064 €) et le montant des crédits consommés en 2023 (34 832 639 €) correspond essentiellement à un décalage de trésorerie hérité du fonctionnement du compte d’affectation spéciale qui finançait le FSER jusqu’au 31 décembre 2008.
 
@@ -1297,7 +1257,6 @@ Les charges prévisionnelles de la CIRT se sont élevées, pour cette année, à
 Pour cet exercice, l’activité de la société a pu se poursuivre jusqu’à fin décembre grâce au versement de la subvention annuelle, qui a permis de couvrir les charges d’exploitation de la société. Selon les dernières estimations (les comptes 2023 n’étant pas encore disponibles), le versement de la subvention d’exploitation et la mobilisation du report à nouveau devraient permettre à la société d’atteindre l’équilibre.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1323,7 +1282,6 @@ Pour cet exercice, l’activité de la société a pu se poursuivre jusqu’à f
 # PROGRAMME 334 : Livre et industries culturelles
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1350,7 +1308,6 @@ En complément de ces mesures, la poursuite de la généralisation du dispositif
 L’accessibilité des livres numériques a connu en 2023 une nouvelle étape à travers la transposition de la directive (UE) 2019/882 du 17 avril 2019 relative aux exigences en matière d’accessibilité applicables aux produits et services. Les acteurs du livre en France connaissent désormais avec précision leurs obligations pour proposer aux personnes en situation de handicap, à compter de juin 2025, une offre de livres numériques tenant compte de leurs besoins. Ce cadre juridique s’inscrit dans les travaux menés par le comité interministériel pour le développement d’une offre de livres numériques nativement accessibles, dénommé « COPIL LINA25 » (www.lina25.fr), qui se réunit chaque année pour conduire un plan stratégique avec l’ensemble des parties prenantes.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 Pour les bibliothèques, l’année 2023 a vu la poursuite de la reprise d’activité amorcée en 2021. Alors que la fréquentation était revenue, à la fin 2022, à 80-85 % de celle enregistrée en 2019, on peut considérer qu’aujourd’hui, la perte de fréquentation causée par la crise sanitaire, est effacée. Cette appréciation globale masque des situations diverses selon les établissements, voire au sein d’un même réseau ou établissement, selon les implantations. Le ministère de la Culture a contribué à redonner plus de visibilité aux bibliothèques, en organisant une campagne nationale de communication en septembre 2023 : « Ma bibliothèque : le monde à portée de main ».
 
@@ -1365,7 +1322,6 @@ Après la réouverture en septembre 2022 du quadrilatère Richelieu de la Biblio
 En matière de développement de la lecture, on citera en 2023 la poursuite de deux actions particulières : le développement d’actions originales du Centre national du livre (CNL), par exemple autour de la lecture à haute voix et d’une meilleure insertion des auteurs dans l’éducation artistique et culturelle, et le début de mise en œuvre du plan visant à faciliter l’accès à la lecture des personnes handicapées. Ce plan se décline en deux mesures : la création d’un portail national de l’édition accessible et adaptée, confiée à la BnF et qui ouvrira en 2026, et le développement d’un plan de production de documents adaptés, piloté par l’Institut national des jeunes aveugles (INJA). Enfin, l’année 2023 a vu des avancées majeures pour la future Maison du dessin de presse, projet piloté par le ministère de la Culture : validation, au début de l’année, du programme scientifique et culturel, préparé par l’équipe de préfiguration ; élaboration par l’OPPIC au printemps du programme architectural, puis organisation à l’automne de la procédure négociée visant à choisir l’architecte du projet. Le dépôt du projet de permis de construire et la finalisation de l’accord entre l’État et la Ville de Paris sur le futur bail marqueront, au printemps 2024, des étapes déterminantes pour le projet, dont l’avancement respecte le calendrier prévisionnel prévoyant une ouverture en 2026.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 Dans le champ plus spécifique du soutien au secteur de la musique enregistrée, le ministère de la Culture assure la tutelle du Centre national de la musique (CNM), créé le 1er janvier 2020, et qui réunit en son sein cinq structures actives dans le champ de la filière musicale dans son ensemble (spectacle vivant, production phonographique, édition musicale, etc.). Conformément à la loi du 30 octobre 2019 portant sa création, l’établissement a désormais compétence en matière de soutien à la création, la distribution, l’exportation ou encore l’innovation pour l’ensemble du secteur musical et des variétés. Il délivre également, pour le compte du ministre chargé de la Culture, les agréments du crédit d’impôt au titre des dépenses de production et de développement d’œuvres phonographiques, des dépenses de production de spectacle vivant, et des dépenses d’édition d’œuvres musicales, tous trois prorogés en loi de finances pour 2024 jusqu’au 31 décembre 2027. La fin des crédits exceptionnels obtenus en réponse à la crise sanitaire, les profondes transformations induites par la crise sanitaire sur le secteur musical et les risques pesant sur le schéma initial de financement du CNM (incertitudes relatives à la taxe sur les billetteries dans le contexte des Jeux Olympiques de 2024, contribution limitée des OGC suite aux conséquences de l’arrêt RAAP) ont nourri de fortes préoccupations au sein de la filière. Pour y répondre, la première ministre a confié en octobre 2022 au sénateur Julien Bargeton une mission relative au financement de la filière et à l’articulation entre les différents dispositifs de soutien existants. Sur le fondement des conclusions de cette mission, la Parlement a introduit en loi de finances 2024 la mise en place d’une contribution obligatoire assise sur le chiffre d’affaires des plateformes de streaming musical, gratuites et payantes. Cette nouvelle ressource permet un rééquilibrage du financement du CNM et le renforcement pérenne de ses interventions en direction de la filière. Celles-ci feront l’objet d’une refonte générale courant 2024 pour mettre au service des professionnels du secteur musical des programmes de soutien adaptés et performants.
 
@@ -1384,7 +1340,6 @@ Dans le champ plus spécifique du soutien au secteur de la musique enregistrée,
 ##### INDICATEUR 2.2 : Part de marché des librairies indépendantes
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1425,7 +1380,6 @@ Sources des données :
 3e ligne : Rapports annuels des bibliothèques municipales traités dans la base de données du Service du livre et de la lecture.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1454,7 +1408,6 @@ Le développement de la pratique de la lecture dans notre pays constitue un enje
 De manière générale, la tendance de fond en matière de fréquentation des bibliothèques, observée dans la plupart des pays dans le monde, se caractérise par un tassement de cette fréquentation. Cette tendance s’explique notamment en raison du développement permanent des nombreuses possibilités de recherche à distance (catalogues, bibliothèques numériques, services numériques aux lecteurs) désormais proposées par les bibliothèques. Dans le même temps, la fréquentation des bibliothèques répond à des attentes de plus en plus diversifiées de la part de la population, du fait de l’élargissement des missions des bibliothèques dans les champs culturel, éducatif, social ou numérique. Si des pratiques classiques comme l’emprunt de livres régressent de façon certaine, d’autres activités comme la lecture sur place, les usages de groupe et la participation aux activités culturelles ou ludiques proposées par les bibliothèques se développent. On peut considérer que l’année 2023 a globalement permis le retour à la fréquentation antérieure à la crise sanitaire. Cette appréciation globale cache des situations différentes selon les bibliothèques : certaines ont dépassé les flux observés en 2019, d’autres n’y sont pas encore parvenues, notamment des bibliothèques d’étude. Il est néanmoins difficile à ce stade de trouver des explications à ces évolutions, qui peuvent répondre à des situations locales ou à une tendance de fond. Ainsi, la progression des ressources numériques mises à disposition des chercheurs, soit nativement, soit après numérisation, qui se confirme (la bibliothèque numérique Gallica de la BnF a atteint un record historique de 19,7 millions de visites en 2023), peut expliquer le moindre besoin pour ces publics de venir consulter en bibliothèque. Il est tout aussi délicat de mesurer à ce stade l’impact qu’a pu avoir la campagne nationale de communication conduite par le ministère de la culture en faveur des bibliothèques à la rentrée 2023. Tout juste peut-on noter que sa réception a été très appréciée par les professionnels territoriaux qui évoluent aujourd’hui dans un contexte de fortes contraintes budgétaires.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 - S’agissant de la Bibliothèque nationale de France (BnF), en 2023, 1 450 000 personnes ont été accueillies sur l’ensemble de ses sites (salles de lecture, musée, expositions, manifestations). Le pic historique atteint en 2019, année ayant précédé la crise sanitaire qui avait enregistré plus de 1 300 000 personnes accueillies, est ainsi dépassé en 2023. Pour les seules salles de lecture, plus de 1 100 000 entrées ont été enregistrées : 475 000 pour la bibliothèque tous publics, 255 000 pour les salles de la bibliothèque de recherche et 380 000 pour la salle Ovale. Ce succès tient avant tout à l’ouverture de la nouvelle salle grand public du site Richelieu (salle Ovale), à une bonne fréquentation de la bibliothèque tous publics du site François Mitterrand, alors que les salles de recherche peinent à retrouver leur public.
 
@@ -1467,7 +1420,6 @@ De manière générale, la tendance de fond en matière de fréquentation des bi
 À fin 2023, le nombre total de monographies directement accessibles en texte intégral dans Gallica et Gallica intramuros s’élève à près de 640 000 titres, correspondant à 730 000 volumes différents (monographies en plusieurs volumes). Ce total inclut à la fois les monographies numérisées issues des fonds de la BnF et celles de bibliothèques partenaires. Cet indicateur devient néanmoins moins pertinent d’année en année, dans la mesure où la numérisation se déplace du livre, déjà largement couvert, vers la presse ancienne, qui constitue désormais l’objectif majeur du ministère de la culture, à la BnF comme en régions.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Soutenir la création et la diffusion du livre
 
@@ -1517,7 +1469,6 @@ Sources des données : Enquête Kantar réalisée auprès d’un échantillon re
 La diversité, la vitalité et la plus large diffusion possible de la création constituent les principales finalités de la politique culturelle de l’économie du livre. À ce titre, l’indicateur 2.1 relatif au renouvellement de la création éditoriale permet de recenser la population nouvellement bénéficiaire d’aides à la création (premier sous-indicateur) et de refléter le dynamisme de la création auquel les politiques publiques peuvent contribuer à travers le contexte réglementaire ou encore les aides publiques (second sous-indicateur). Par ailleurs, il importe de souligner le rôle de la librairie indépendante dans la viabilité économique des projets éditoriaux. Une surveillance de sa part de marché (indicateur 2.2) est nécessaire au pilotage des politiques publiques du secteur.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 ###### 1. Renouvellement de la création éditoriale (indicateur 2.1)
 
@@ -1534,7 +1485,6 @@ A l’inverse ces segments de « vente lente » ont vu leur production croître 
 Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies indépendantes (hors vente en ligne) apparaît en légère progression en 2023, à environ 20 % des sommes dépensées, d’après les données d’un panel de consommateurs. Face à une vive concurrence – vente en ligne et grandes surfaces – et dans un marché en léger recul en termes d’exemplaires achetés en 2023, les librairies évoluent dans un cadre soutenu par les pouvoirs publics à travers notamment l’entrée en vigueur en octobre 2023 de la tarification minimale des frais de livraison, la poursuite de « Jeunes en librairie » et du Pass Culture ainsi que des aides des services déconcentrés du ministère de la culture et du CNL.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1573,7 +1523,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1604,7 +1553,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t222 pages=62 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1632,7 +1580,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1673,7 +1620,6 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1705,7 +1651,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 ## Justification au premier euro
 
@@ -1744,7 +1689,6 @@ Les crédits ouverts en 2023 s’élevaient ainsi sur le programme 334, après r
 Le reliquat de crédits disponibles sur crédits ouverts s’élève, au terme de la gestion 2023, à 762 278 € en AE (compte tenu des REJB) et 1 555 850 € en CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t136 pages=66 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1776,7 +1720,6 @@ Un surgel en mai 2023, est venu augmenter la réserve de précaution du programm
 Avant mise en place du schéma de fin de gestion qui prévoyait son dégel intégral assorti de l’annulation de 3 034 836 € en AE et 3 827 206 € en CP, la réserve de précaution du programme 334 s’élevait donc à 11 470 586 € en AE et 11 681 387 € en CP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -1813,7 +1756,6 @@ Avant mise en place du schéma de fin de gestion qui prévoyait son dégel inté
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t171 pages=68 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1847,7 +1789,6 @@ Avant mise en place du schéma de fin de gestion qui prévoyait son dégel inté
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 Le montant des engagements non couverts par des paiements au 31/12/2022, soit 56 020 551 €, se décompose comme suit :
 
@@ -1876,7 +1817,6 @@ Le montant prévisionnel des CP 2024 sur engagements non couverts au 31/12/2023,
 -148 780 € au titre des autres restes à payer (livre et lecture).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1900,7 +1840,6 @@ Le montant prévisionnel des CP 2024 sur engagements non couverts au 31/12/2023,
 Les crédits attribués au Centre national du livre dans le cadre du Plan de relance (12,16 M€ en 2021 et 3 M€ en 2022 en AE et CP), afin que l’établissement mette en œuvre des mesures de soutien aux librairies et à l’achat de livres par les bibliothèques, ont été consommés par l’établissement à l’issue de l’année 2023 selon les proportions détaillées ci-dessous.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 <!-- tableau id=p071-t157 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1946,7 +1885,6 @@ Les dépenses de fonctionnement exécutées en 2023 correspondent par ailleurs a
 - à la réalisation du baromètre des prêts en bibliothèques (36 750 € en AE et en CP) ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 - à diverses dépenses de fonctionnement pour l’impression et la diffusion de l’Atlas des bibliothèques, du guide des aides à la librairie et du vade-mecum de l’achat public de livres à l’usage des bibliothèques (49 663 € en AE et 30 340 € en CP) ;
 
@@ -1975,7 +1913,6 @@ Les crédits dédiés à la subvention pour charges de service public attribuée
 Par ailleurs, dans le cadre du projet de création du portail national du livre accessible et adapté qui a démarré en 2023, 480 000 € de crédits de fonctionnement ont été versés à la BnF (cf. infra sur les dépenses d’opérations financières pour le détail de l’échéancier de financement). Les crédits dédiés à la subvention pour charges de service public attribuée à la Bibliothèque publique d’information (Bpi) sont intégrés à la sous-action 3 « Développement de la lecture et des collections » de l’action 1 du programme. L’écart entre la subvention effectivement versée (7 093 858 € en AE et 8 917 191 € en CP) et la prévision initiale (7 096 558 €) tient à un report de crédits de 2023 vers 2024 (55 934 €), afin de compenser pour 2023 les évolutions du point d’indice intervenues au 1er juillet 2022, à un transfert de crédits pour des mesures catégorielles (12 672 €), à l’annulation partielle de la réserve de précaution du programme ainsi qu’au transfert vers la section de fonctionnement des crédits fléchés pour le financement du relogement temporaire de la structure durant les travaux du Centre Pompidou initialement prévus sur titre 7 (1 823 333 € en CP). Les crédits dédiés à la subvention pour charges de service public attribuée au Centre national du livre (CNL) sont intégrés à la sous-action 4 « Édition, librairies et professions du livre » de l’action 1 du programme. L’écart entre la subvention effectivement versée (27 322 560 €) et la prévision initiale (28 369 564 €) tient à un report de crédits de 2023 vers 2024 (155 104 €) afin de compenser pour 2023 les évolutions du point d’indice intervenues au 1er juillet 2022, à un transfert de crédits pour des mesures catégorielles (21 470 €), ainsi qu’à l’annulation partielle des crédits de la réserve de précaution.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -2012,7 +1949,6 @@ Les crédits d’intervention, prévus à hauteur de 25 635 899 € en AE et 23 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 SOUS-ACTION 03 : DÉVELOPPEMENT DE LA LECTURE ET DES COLLECTIONS
 
@@ -2047,7 +1983,6 @@ Ces crédits sont consacrés à la mise en œuvre de programmes ministériels et
 S’agissant de la sous-action 3 « Développement de la lecture et des collections », des mouvements de fongibilité en provenance des crédits centraux du programme ont permis une exécution supérieure au montant initialement programmé pour cette sous-action (5 090 790 € en AE et en CP) ; ce supplément de crédits a contribué à renforcer le soutien à différents projets en faveur du développement de la lecture.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 D’une manière générale, les crédits d’intervention délégués aux directions régionales des affaires culturelles (DRAC) au titre de la sous-action 3 ont été mobilisés selon les axes définis dans le PAP 2023, parmi lesquels figurent :
 
@@ -2078,7 +2013,6 @@ Les crédits consommés au titre de la sous-action 4 ont principalement permis :
 - l’aide aux manifestations littéraires et aux actions de promotion de la littérature qui constituent des lieux privilégiés pour la diffusion des ouvrages, et permettent notamment la rencontre entre les auteurs et le public (820 831 €) ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 - le financement de projets dans le cadre de la mise en œuvre du dispositif Jeunes en librairie (625 351 €).
 
@@ -2137,7 +2071,6 @@ Conformément à la recommandation formulée par la Cour dans le cadre de la not
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t114 pages=77 -->
 |  | AE | CP |
@@ -2181,7 +2114,6 @@ Le plan en faveur des industries culturelles et créatives (ICC) s’est vu allo
 Par ailleurs, les crédits attribués au Centre national de la musique dans le cadre du Plan de relance (175 M€ en 2021 et 30 M€ en 2022 en AE et CP), afin que l’établissement mette en œuvre un ensemble de mesures destinées au soutien à la filière musicale fortement impacté par la crise sanitaire, ont été consommés par l’établissement à l’issue de l’année 2023 selon les proportions détaillées ci-dessous.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t306 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2220,7 +2152,6 @@ Le montant des engagements tient compte de l’application de REJB à hauteur de
 - aux aides versées, dans le domaine du soutien à l musique enregistrée, aux Allumés du jazz (65 000 €), à l’association des Victoires de la musique (75 440 €), à la Fédération nationale des labels indépendants (70 000 €), à la Guilde des artistes de la musique (60 000 €) et à l’association MEWEM (5 000 €) ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 - à la contribution au financement de différentes structures ou conventions professionnelles de la filière musicale, telles que le MaMA (50 000 €) ou le Midem (2 500 €).
 
@@ -2229,7 +2160,6 @@ SOUS-ACTION 04 : SOUTIEN À L’ENTREPRENEURIAT CULTUREL Crédits centraux (331 
 Ces dépenses correspondent à la contribution française au financement de l’observatoire européen de l’audiovisuel (331 691 €).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2272,7 +2202,6 @@ Ces dépenses correspondent à la contribution française au financement de l’
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2337,7 +2266,6 @@ Ces dépenses correspondent à la contribution française au financement de l’
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2352,7 +2280,6 @@ Dans le cadre du contrat d’objectifs et de performance (COP) 2022-2026, trois 
 Berceau historique de la BnF, le site Richelieu a bénéficié d’un projet de rénovation totale achevé en 2022, avec une ambition de modernité et d’ouverture plus large au public. En complément des salles de lecture Recherche, le public accède désormais à la salle Ovale, joyau architectural entièrement restauré, à la fois salle de lecture et lieu de visite et de découverte, en accès libre et gratuit. Le nouveau musée de la BnF dévoile près de 900 œuvres représentatives de la richesse des fonds de la Bibliothèque. Le public a confirmé la bonne fréquentation du site Richelieu depuis sa réouverture en 2022 (plus de 614 000 lecteurs et visiteurs). Plus généralement, en 2023, l’ensemble des sites de la BnF a bénéficié de près de 1 500 000 visites (salles de lecture, musée, expositions, manifestations). Le pic historique atteint en 2019, avant la crise sanitaire, avec 1 300 000 personnes accueillies, a ainsi été dépassé en 2023. Par ailleurs, 2023 a été marquée par une très bonne dynamique des usages distants (42 millions de visites sur les sites de la BnF, Gallica et Retronews). L’ensemble des sites Gallica a recueilli près de 19,7 millions de visites, progressant de 7 % par rapport à 2022. Ce résultat constitue un record historique pour la bibliothèque numérique qui a fêté ses 20 ans en 2023. La mise en œuvre progressive de la collecte de documents nativement numériques permet la continuité du dépôt légal, mission première de la BnF et socle historique de l’enrichissement des collections patrimoniales nationales. Après plusieurs années d’expérimentation, la loi n° 2021-1901 du 30 décembre 2021 « visant à améliorer l’économie du livre et à renforcer l’équité entre ses acteurs » est venue renforcer le cadre juridique de son action. Elle instaure en effet le dépôt légal des documents numériques. Dans l’attente de la publication du décret d’application, la BnF continue de procéder, sur la base de conventions, à des expérimentations avec des déposants volontaires. Le portail DÉLIA qui sert de guichet commun pour la collecte des œuvres audiovisuelles a également été ouvert en collaboration avec le CNC. La construction d’ici à 2029 d’un nouveau centre de conservation incluant la création d’un conservatoire national de la presse constitue le troisième grand projet du COP. Plusieurs étapes ont été franchies telles que la validation du pré-programme et du programme architectural, fonctionnel, technique et financier, finalisés au second semestre 2023. La BnF a dans ce cadre engagé un travail important sur les collections de presse. Les préoccupations de sauvegarde de ces supports nécessitent leur numérisation rapide et leur conservation au sein du futur pôle de conservation. La presse est également au cœur de la relation de la BnF avec ses publics (actions de valorisation, d’éducation artistique et culturelle (EAC) et d’éducation aux médias (EMI), adaptation des outils numériques de recherche et de fouille des articles). La BnF, comme l’ensemble des établissements publics, est parvenue à maintenir la qualité de son activité de service public dans un contexte économique de forte inflation. L’État a apporté son soutien financier à l’opérateur pour lui permettre de faire face à une conjoncture défavorable.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2397,7 +2324,6 @@ Ses quatre axes stratégiques sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 - 8,1 M€ au titre du dégel (7 M€ pour couvrir l’inflation et 1,1 M€ le CAS Pensions associé à l’augmentation du point intervenue au 1er juillet 2022) ;
 
@@ -2436,7 +2362,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t141 pages=85 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2485,7 +2410,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t130 pages=86 -->
 - **Unité** : (en milliers d'euros)
@@ -2549,7 +2473,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t127 pages=87 -->
 - **Unité** : (en milliers d'euros)
@@ -2584,7 +2507,6 @@ Les dépenses de fonctionnement en CP (62,47 M€) sont supérieures aux prévis
 Les dépenses d’investissement apparaissent en diminution par rapport aux prévisions (-8,2 M€ en AE et – 6,1 M€ en CP) ; cette diminution s’explique principalement par le cadencement de projets exceptionnels : la grande commande photographique, dont l’essentiel des AE a été inscrit en 2022 (4,4 M€) et qui présente une baisse de -1,8 M€ en CP en 2023, et l’achèvement de la rénovation du site Richelieu (-0,9 M€ en AE et -1,5 M€ en CP en 2023).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p088-t151 pages=88 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2620,7 +2542,6 @@ Les entrées à la Bpi sont en augmentation de +4,4 % par rapport à 2022. 1 176
 - S’agissant de la programmation de la Cinémathèque du documentaire, la Bpi a organisé 332 séances dans les salles de cinéma du Centre Pompidou, réunissant plus de 16 000 spectateurs.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2662,7 +2583,6 @@ L’année 2023 a été marquée par la signature du bail avec le propriétaire 
 - le versement d’une subvention complémentaire pour des mesures catégorielles (12,5 k€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 En investissement, l’écart de -1844 k€ s’explique d’une part par le versement en fonctionnement des crédits initialement inscrits en investissement en LFI 2023 pour financer les loyers, charges et taxes du lieu provisoire (-1 823 k€) et d’autre part, par l’application de la réserve de précaution (-21 k€), non dégelée en fin de gestion.
 
@@ -2714,7 +2634,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 Le résultat positif de l’année 2023 (+2 M€) s’explique notamment par le versement, en gestion, de crédits de fonctionnement destinés à financer les loyers, charges et taxes du lieu provisoire qui accueillera la Bpi durant la période de fermeture du Centre Pompidou.
 
@@ -2768,7 +2687,6 @@ Le montant élevé de ce résultat patrimonial a un effet direct sur le niveau d
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t151 pages=92 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2830,7 +2748,6 @@ Le montant élevé de ce résultat patrimonial a un effet direct sur le niveau d
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 Les dépenses de personnel s’élèvent à 2,93 M€ en AE = CP. Le taux de consommation apparaît en légère diminution par rapport au CF 2022 (97,7 % soit -40 k€ contre 100 % en 2022) du fait du décalage de recrutements en 2024, lié aux calendriers de concours.
 
@@ -2858,7 +2775,6 @@ L’enveloppe d’investissement (0,53 M€ en AE et 0,59 M€ en CP) est exécu
 Le schéma d’emplois 2023 de l’établissement au 31/12/2023 est nul.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CNM - Centre national de la musique
 
@@ -2877,7 +2793,6 @@ Le décret n° 2019-1445 du 24 décembre 2019 relatif au Centre national de la m
 Il est prévu que le premier contrat d’objectifs et de performance (COP) du CNM soit conclu avec l’État à la fin du premier semestre 2024. Celui-ci pourra s’appuyer sur les orientations stratégiques 2023-2025 approuvées par le Conseil d’administration en fin d’année 2022.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t165 pages=95 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2917,7 +2832,6 @@ PLAN DE RELANCE
 S’agissant des crédits attribués au Centre national de la musique dans le cadre du Plan de relance (175 M€ en 2021 et 30 M€ en 2022 en AE et CP), qui ont permis à l’établissement de mettre en œuvre un ensemble de mesures destinées au soutien à la filière musicale fortement impacté par la crise sanitaire, ils ont été consommés par l’établissement à l’issue de l’année 2023 selon les proportions détaillées ci-dessous.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -2963,7 +2877,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t164 pages=97 -->
 - **Titre** : TRÉSORERIE
@@ -3017,7 +2930,6 @@ Le niveau final de trésorerie 2023 est toutefois en amélioration par rapport a
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t151 pages=98 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3079,7 +2991,6 @@ Le niveau final de trésorerie 2023 est toutefois en amélioration par rapport a
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES
 
@@ -3107,7 +3018,6 @@ Le budget exécuté 2023 détaillé ci-dessus se compose de 89,9 M€ de recette
 Exprimé en ETP, l’effectif sous plafond au 31/12/2023 s’élève à 111,31 contre 106,3 au 31/12/2022, soit un schéma d’emploi de +5,01 ETP sur l’année 2023.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CNL - Centre national du livre
 
@@ -3143,7 +3053,6 @@ Le CNL est dirigé, depuis le 18 novembre 2020, par une Présidente, Mme Régine
 En LFI 2023, la subvention pour charges de service public (SCSP) s’est élevée à 28,4 M€ (27,14 M€ net de gel) et la subvention pour charges d’investissement (SCI) à hauteur de 82 k€ (78 k€ net de gel). Par ailleurs, le CNL a bénéficié, par voie de reports (PLFR 2 pour 2022), de la compensation pour 2023 de l’augmentation du point d’indice intervenue au 1er juillet 2022 (hors CAS).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 En fin de gestion 2023, la SCSP a fait l’objet d’un abondement complémentaire +21,5 k€ afin de compenser des mesures indemnitaires ministérielles. La subvention finale s’élève donc à 27,3 M€.
 
@@ -3178,7 +3087,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t141 pages=102 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3215,7 +3123,6 @@ L’augmentation des recettes (notamment des SCSP) constatée au CF 2023 couplé
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t166 pages=103 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3276,7 +3183,6 @@ L’augmentation des recettes (notamment des SCSP) constatée au CF 2023 couplé
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t151 pages=104 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3333,7 +3239,6 @@ L’augmentation des recettes (notamment des SCSP) constatée au CF 2023 couplé
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 62,69 ETPT ont été consommés sur le titre 3 ainsi que 2 ETPT hors plafond, correspondant à l’emploi d’apprentis, qui sont consommés à 1,61 ETPT.
 
@@ -3358,7 +3263,6 @@ S’agissant des faits marquants de l’activité de l’établissement au cours
 - la poursuite de la mise en œuvre du plan Action ! pour une politique publique de transition écologique et énergétique dans les secteurs du cinéma, de l’audiovisuel et de l’image animée. À travers ce plan, le CNC poursuit deux objectifs : accompagner la filière pour répondre aux défis climatiques et en faire un moteur de la transformation écologique et énergétique de la France. L’année 2023 a notamment vu l’entrée en vigueur de l’éco-conditionnalité, puisque l’accès aux soutiens à la production cinématographique et audiovisuelle se retrouve subordonné à la fourniture de bilans carbone des œuvres. L’observatoire de la transition écologique du Centre a en outre réalisé en 2023 une étude sur l’impact environnemental des studios de tournage de cinéma. De plus, le CNC a créé et financé en partenariat avec BNP Paribas et Audiens un module de sensibilisation aux enjeux climatiques et à la production responsable des œuvres pour les étudiants et les enseignants de première année des écoles de cinéma, de l’audiovisuel et aux autres arts de l’image animée ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 - la poursuite des formations visant à prévenir et agir contre les violences sexistes et sexuelles au cours de l’année 2023. Elles ont pour objet d’accompagner les employeurs des secteurs du cinéma, de l’audiovisuel et du jeu vidéo dans la mise en place d’actions de prévention des comportements inappropriés dans les écoles, sur les tournages, dans les studios et pendant la promotion des œuvres. À ce jour, plus de 5 000 professionnels, producteurs et exploitants, sont inscrits ou ont déjà suivi la formation, animée par l’Association européenne contre les violences faites aux femmes au travail (AVFT). Fin 2023, le Centre a annoncé une étape supplémentaire dans la lutte contre ces violences avec la conception d’un module de formation dont le contenu sera spécifiquement destiné aux équipes de tournage de films français. Cette formation se déroulera en partie sur le lieu même du tournage, et elle sera financée par l’AFDAS (l’Assurance formation des activités du spectacle). La mise en œuvre de cette formation deviendra une condition d’accès aux aides du Centre.
 
@@ -3393,7 +3297,6 @@ Le contrôle de la Cour des comptes portant sur la gestion de l’établissement
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 L’écart entre la LFI 2023 et l’exécution 2023 sur le programme 334 – Livre et industries culturelles (+38k €) se décomposant comme suit :
 
@@ -3434,7 +3337,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p108-t141 pages=108 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3502,7 +3404,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t151 pages=109 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3568,7 +3469,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t136 pages=110 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3600,7 +3500,6 @@ Par ailleurs, le nombre de séances a été réduit, d’une part afin de s’ad
 La programmation des expositions temporaires a également été modifiée dans une logique d’optimisation des coûts, avec deux expositions à l’affiche en 2023 au lieu de trois. L’exposition TOP SECRET, Cinéma et espionnage, ouverte en octobre 2022 a cumulé 66 000 visiteurs sur une durée extensive de 8 mois, dont 36 000 visiteurs sur 2023. La fréquentation totale de l’exposition se situe dans la moyenne des bonnes expositions à la Cinémathèque. En revanche la durée extensive d’exploitation a induit une attrition du nombre de visiteurs moyen par jour, avec 360 visiteurs par jour contre une moyenne de 500 visiteurs par jour pour les expositions d’une durée inférieure avec une fréquentation globale équivalente.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 L’exposition consacrée à Agnès Varda, VIVA VARDA ! a ouvert ses portes en octobre, la fréquentation a été supérieure aux attentes avec 32 000 visiteurs sur 2023, soit 450 visiteurs par jour.
 
@@ -3634,7 +3533,6 @@ Le renouvellement du SPSI et l’élaboration d’un PPI en lien avec ses tutell
 L’écart entre la LFI 2023 et l’exécution 2023 sur le programme 361 – Transmission des savoirs et démocratisation de la culture (+11 865 €) correspond au soutien apporté par la DRAC Île-de-France depuis plusieurs années aux enseignements obligatoires et facultatifs d’option cinéma auprès de lycées de l’académie de Paris.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t151 pages=112 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION

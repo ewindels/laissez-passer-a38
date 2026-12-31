@@ -123,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -142,7 +141,6 @@ La Stratégie nationale pour la mer et le littoral (SNML), définie aux articles
 #### La Stratégie nationale pour la mer et le littoral 2024-2030 a été adoptée par décret le 10 juin 2024. Celle-ci prévoit plusieurs grandes priorités d’ici 2030 :
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 - D’atteindre le bon état écologique de ses eaux marines en réduisant les pressions exercées par les activités en mer, en consolidant la performance de son réseau d’aires marines protégées (dont 10 % sous protection forte) efficacement gérées dans l’ensemble des eaux marines, et des actions de restauration écologique des milieux dégradés. La sobriété des usages terrestres, littoraux et maritimes, sources des principales pressions sur le milieu marin, contribue à cette priorité ;
 
@@ -177,7 +175,6 @@ OBJECTIF DPT-39 : Développer la part des modes alternatifs à la route: l'activ
 OBJECTIF DPT-120 : Renforcer la protection de l'environnement
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 OBJECTIF DPT-33 : Mieux contrôler les activités de pêche
 
@@ -192,7 +189,6 @@ OBJECTIF P162-10936 : Réduire l'exposition des populations de Martinique et de 
 OBJECTIF DPT-118 : Renforcer la sécurité maritime
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -291,10 +287,8 @@ OBJECTIF DPT-118 : Renforcer la sécurité maritime
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### AUTRES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -305,7 +299,6 @@ P424 Financement des investissements stratégiques
 # AXE 1 : Préserver le milieu marin et les littoraux
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -334,7 +327,6 @@ Les objectifs de la SNML correspondant à cet axe sont :
 - Favoriser les comportements et les pratiques respectueuses des milieux et des habitats, et leur restauration;
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 - Intégrer la dimension du changement climatique à la politique de conservation;
 
@@ -351,7 +343,6 @@ Les objectifs de la SNML correspondant à cet axe sont :
 - Poursuivre la réduction des pollutions anthropiques, notamment plastiques, de la terre vers la mer et mesurer leurs impacts• Renforcer la protection de l’environnement ultramarin et notamment des écosystèmes remarquables (récifs coralliens et mangroves), et en faire un atout pour les populations locales.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -396,7 +387,6 @@ En application de ce décret, l’indicateur est amené à évoluer :
 L’évolution du taux de couverture national progresse régulièrement mais la cible nationale est difficile à atteindre au regard de la faible représentativité surfacique des zones concernées vu l’immensité des espaces maritimes français. La progression 2024 s’explique essentiellement par l’extension des réserves du parc naturel de la mer de Corail en Nouvelle-Calédonie. D’autres créations ou extensions d’aires protégées de protection forte (réserves naturelles, arrêtés de protection, réserves biologiques) sont également intervenues en 2024 sur le territoire terrestre (ex : extension des réserves naturelles Dunes marchand, Marais d’Yves). Autre levier d’action : L’article 243 de la loi n° 2023-1322 de finances pour 2024 institue la « dotation de soutien aux communes pour les aménités rurales », portée par le programme budgétaire 119 « Concours financiers aux collectivités territoriales et à leurs groupements » de la mission « Relations avec les collectivités territoriales ». D’un montant initial de 100 M€ (AE = CP) en LFI 2024, elle est portée à 110 M€ (AE = CP) en LFI 2025 et en PLF 2026. Elle permet de faire évoluer l’ancienne dotation budgétaire de soutien aux communes pour la protection de la biodiversité, dite « dotation biodiversité ». L’évolution porte sur deux points : le montant, qui passe de près de 40 M€ à 100 M€, et les critères d’attribution, qui ciblent les communes rurales engagées dans la valorisation des aménités rurales et la contribution aux objectifs de la stratégie nationale des aires protégées. Les modalités de calcul de la dotation prévoiront notamment une bonification pour la protection forte. Ce dispositif devra notamment inciter les collectivités à s’engager dans la contribution aux réseaux de ZPF qui pourront être labellisée dans le cadre du dispositif de reconnaissance au cas par cas.
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 19 -->
 
 ### OBJECTIF P162-2391 Reconquérir la qualité de l'eau en Bretagne-
 
@@ -429,7 +419,6 @@ Le calcul de l’indicateur est effectué en deux temps : moyenne par baie des c
 Dans le cadre de la mise en œuvre du « plan de lutte contre les algues vertes » (PLAV) en Bretagne, chaque « baie algues vertes » identifiée par le schéma directeur d’aménagement et de gestion des eaux (SDAGE) Loire-Bretagne a élaboré un projet de territoire, validé par l’État et co-financé par l’État, le conseil régional de Bretagne, l’agence de l’eau Loire-Bretagne et les conseils départementaux des Côtes d’Armor et du Finistère, qui fixe un objectif de réduction de la teneur en nitrates et définit les actions à conduire pour y parvenir. Chaque territoire vise ainsi un objectif pour 2027 en termes de concentration en nitrates, ce qui permet de définir la trajectoire prévisionnelle et les valeurs cibles pour chaque année. L’atteinte de cet objectif passe par une évolution de l’agriculture vers des systèmes de production à très basses fuites d’azote. Les outils mobilisés sont : l’accompagnement des agriculteurs pour l’élaboration d’un projet individuel d’évolution par de l’animation collective et du conseil individuel, le développement des systèmes herbagers, les aides aux investissements structurants, l’aménagement du paysage, etc. La cible 2025 traduit la poursuite de l’amélioration souhaitée en vue d’atteindre les objectifs différenciés fixés par les projets de territoire dans chacune des huit baies « algues vertes ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les nitrates transitant par le sol et par les nappes souterraines avant de rejoindre les cours d’eau et le littoral, il faut entre cinq et quinze ans pour que la réduction des fuites d’azote à la source produise des effets complets sur les flux de nitrates vers le littoral. C’est un point essentiel à prendre en compte pour toute évaluation des actions réalisées dans le cadre du PLAV, qui doivent être conduites dans la durée. Cette inertie des milieux a été soulignée par la Cour des comptes en 2021 dans son rapport d’évaluation du PLAV et la nécessité d’une action dans la durée, a minima jusqu’en 2027, horizon du SDAGE.
 
@@ -438,7 +427,6 @@ Les nitrates transitant par le sol et par les nappes souterraines avant de rejoi
 # AXE 2 : Assurer la résilience et le développement harmonieux des littoraux
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -475,7 +463,6 @@ Les objectifs de la SNML correspondant à cet axe sont :
 # AXE 3 : Mobiliser la formation, la recherche et l’innovation
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -508,7 +495,6 @@ Les objectifs de la SNML correspondant à cet axe sont :
 - Promouvoir la sensibilisation, l’éducation et l’implication du public dans la connaissance des enjeux maritimes;
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 #### « Affirmer les dimensions sociale et durable des activités maritimes et consolider les formations initiales et continues pour répondre à l’évolution des besoins »
 
@@ -521,7 +507,6 @@ Les objectifs de la SNML correspondant à cet axe sont :
 - Créer ou maintenir des conditions saines et de concurrence dans le transport maritime.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -561,7 +546,6 @@ L’indicateur traduit la capacité de la prévision d’ensemble AROME à prév
 L’indicateur exprimé en pourcentage mesure la concordance entre les fréquences prévues et les fréquences observées dans les pavés de 50 km de côté pour chacun des évènements météorologiques. Il considère les prévisions jusque 48 h d’échéance. Il combine des évènements de l’ensemble de l’année
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -584,7 +568,6 @@ En l’absence d’un historique suffisant sur ce nouvel indicateur permettant d
 # AXE 4 : Soutenir l’économie bleue et accompagner la durabilité des activités
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -599,7 +582,6 @@ Aussi, le besoin de mixité énergétique est guidé par les principes de sécur
 La SNML ambitionne également de sécuriser l’approvisionnement en ressources minérales non énergétiques dans un cadre de gestion durable en visant la préservation de l’accès aux gisements et la pérennité des terminaux de déchargement, dont la production nette de granulats marins s’élève à 5 841 876 tonnes en 2023. L’identification des ressources en granulats marins est également essentielle pour maintenir le potentiel d’extraction et adapter l’offre de production à la demande de matériaux.
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 Les objectifs de la SNML correspondant à cet axe sont : « Soutenir et promouvoir un modèle de pêche durable et une aquaculture performante et respectueuse de l’environnement, pour améliorer notre souveraineté alimentaire »
 
@@ -634,7 +616,6 @@ Les objectifs de la SNML correspondant à cet axe sont : « Soutenir et promouvo
 - Assurer la sécurité d’approvisionnements durables en granulats marins des territoires littoraux de l’Hexagone et des Outre-mer par une meilleure connaissance des gisements, par une planification adaptée et par la facilitation des dessertes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -676,7 +657,6 @@ Les cibles 2024 à 2026 sont révisées à 12,5 %. Cet objectif correspond à la
 La situation actuelle est marquée par le rééquilibrage entre les ports du range nord, qui sont plus fortement impactés du fait de leur plus grande dépendance aux économies russe et allemande, et les ports du range sud bénéficiant de la bonne croissance et de la plus grande résistance de l’économie ibérique. Les premières données 2024 font état d’une bonne tenue des ports français en phase avec la cible 2024 révisée. La cible 2027 est toutefois fixée en légère baisse du fait de l’incertitude liée à la baisse des trafics carbonés (produits pétroliers) et à la mise en place de trafics de substitution compensateurs.
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 ##### 3.2.2 - Trafic conteneurisé des ports français rapporté aux ports européens de référence
 
@@ -714,7 +694,6 @@ Sous-indicateur 2.1.1 : Taux d’emploi des élèves sortis de l’ENSM Le taux 
 Sous-indicateur 2.1.2 : Taux d’emploi des élèves sortis des lycées professionnels maritimes Le taux d’emploi correspond à la part des élèves inscrits en dernière année d’un cycle d’études professionnelles qui sont en emploi salarié 6 mois après leur sortie d’études et qui ne sont plus en études à la rentrée suivante. A l’issue d’un CAP ou d’un baccalauréat professionnel, et, dans une moindre mesure, d’un BTS, les élèves ont la possibilité de poursuivre leurs études. La nouvelle définition de l’indicateur met en évidence ainsi en évidence deux situations favorables pour les élèves après l’obtention d’un premier diplôme au sein des lycées professionnels maritimes : une poursuite d’études ou une première insertion professionnelle. D’autre part, le calcul du taux d’emploi parmi les anciens élèves des 6 mois après leur sortie de formation est réalisé à partir d’enquêtes dont le taux de réponse est faible. Les lycées professionnels maritimes devraient à terme intégrer le dispositif interministériel Inserjeunes, permettant ainsi de consolider le calcul de cet indicateur et d’harmoniser les pratiques relatives à l’analyse de l’insertion professionnelle des jeunes diplômés entre ministères.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La formation dans les lycées maritimes implique une constante adaptation aux attentes des acteurs maritimes : répondre aux besoins des employeurs sur la qualification des marins, développer les carrières des marins et ouvrir la formation à de nouveaux publics. Sa qualité est reconnue par les armements mais également par l’ensemble des employeurs des activités maritimes ou para-maritimes, pour lesquels la seconde carrière des navigants constitue une voie essentielle de recrutement. Le taux d’activité est néanmoins très sensible à la conjoncture économique et à la situation dans le domaine du transport maritime. L’objectif est donc de proposer une cible à 70 % pour le taux d’emploi des anciens élèves issus des formations des lycées professionnels maritimes.
 
@@ -758,7 +737,6 @@ L’hypothèse d’une hausse plus nette reposerait sur les possibilités suivan
 Sous-indicateur 2.2.2 Taux de connexion des usagers professionnels aux systèmes d’information des affaires maritimes : une hausse du taux des marins et armateurs connectés aux portails SI est souhaitée pour la période triennale 2025-2027.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 Sous-indicateur 2.2.3_ Nombre total de navires de commerce sous pavillon français :
 
@@ -804,7 +782,6 @@ Source des données : pour le nombre d’inspections effectuées, la source des 
 Une cible de 100 % est attribuée à cet indicateur, l’objectif étant que les diverses administrations atteignent à 100 % le nombre d’inspections en mer et à terre établi chaque année dans les plans de contrôle des pêches.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P205-865-17695
 
@@ -849,7 +826,6 @@ Cet indicateur vise à refléter le bon ciblage des contrôles, en se basant sur
 L’atteinte de cette cible à 60 % constituerait déjà un niveau satisfaisant car la réalisation de cet indicateur est dépendante d’une part de la bonne adéquation du plan de contrôle avec les réalités du terrain et d’autre part des situations et conditions réelles de contrôle rencontrées dans l’année par les unités. Or, ces deux éléments sont soumis à de nombreux aléas.
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 ### OBJECTIF DPT-120 Renforcer la protection de l'environnement
 
@@ -886,7 +862,6 @@ L’indicateur 3.3. est le ratio entre la cible des contrôles décidée en comi
 # AXE 5 : Porter la voix de la France à l’international et soutenir les Outre-mer
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -915,7 +890,6 @@ Les objectifs de la SNML correspondant à cet axe sont :
 - Mettre les populations ultramarines au cœur de leur développement durable.
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -958,7 +932,6 @@ Les plans de surveillance sont centrés sur les denrées les plus susceptibles d
 # AXE 6 : Assurer la sécurité en mer et le contrôle des activités maritimes
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -967,7 +940,6 @@ L’axe 6 du DPT est transversal à l’ensemble de la SNML. Il ne se rattache p
 C’est en poursuivant les actions de surveillance dans le domaine de l’Action de l’État en mer, en renforçant la fonction d’appui et les moyens du Centre d’appui au contrôle de l’environnement marin (CACEM) et en facilitant les systèmes de financements basés sur les principes de pollueurs-payeurs que la SNML peut disposer de moyens de contrôle de l’État en mer pour assurer son suivi.
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1012,7 +984,6 @@ Il permet d’établir un ratio comparable entre les dispositifs mis en œuvre p
 La cible >98 constitue un seuil admis en dessous duquel, s’il se maintient sur deux années successives, un processus global d’évaluation du dispositif de recherche et de sauvetage doit être mis en œuvre.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P205-857-860
 
@@ -1070,7 +1041,6 @@ Précisions méthodologiques
 Source des données : Statistiques des centres régionaux opérationnels de surveillance et de sauvetage (CROSS)
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 Mode de calcul : Nombre de pollutions confirmées et infirmées / nombre total de signalements) x 100
 
@@ -1089,7 +1059,6 @@ L’objectif cible supérieur ou égal à 40 % permet de s’axer sur l’indica
 # Présentation des crédits par programme
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
@@ -1136,7 +1105,6 @@ La France fait partie des organisations internationales suivantes, qui concouren
 - Organisation maritime internationale (OMI) : CO de 462 265 € en exécution 2024 et de 500 866 € en LFI 2025 ainsi que CV de 420 000 € en exécution 2024 et de 140 000 € en LFI 2025.
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 Les CV OMI 2024 ont contribué à financer l’assistance technique pour sécuriser le corridor maritime de l’Ukraine en mer Noire (200 000 €), le fonds d’affectation spéciale multidonateurs visant à faciliter la participation des pays en développement aux réunions du MEPC et de l’ISWG-GHG et le fonds de la coopération technique (Fonds TC) visant à financer des projets de coopération, en priorité dans le domaine climat/environnement (220 000 €).
 
@@ -1177,7 +1145,6 @@ Les CV AIFM 2024 ont contribué à soutenir les activités de l’Autorité en f
 A noter que l’ensemble de ces montants est exprimé en AE = CP. Au global, entre l’exécution 2024 et la LFI 2025, les crédits de contributions internationales dédiés à la politique maritime de la France ont augmenté de 64 %, en grande majorité portés par la contribution volontaire pour l’organisation de l’UNOC. A noter, le montant attribué au Programme pour l’environnement des Caraïbes (PNUE-F-790 PEC) qui a connu une hausse de 64 %. Les contributions aux organisations TIDM, AIFM et CBI ont également fait l’objet d’augmentations, dans une moindre mesure (14 %, 17 % et 13 % respectivement) tandis que celles à l’OMI sont en baisse (-27 %).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La Conférence des Nations Unies sur l’Océan (UNOC) s’est tenue du 9 au 13 juin 2025 à Nice. La Secrétaire générale, Anne DE BLIC, nommée en février 2025 en relève de Fabien SUDRY, a assuré la préfiguration et l’organisation du sommet avec une équipe de 7 personnes, recrutées pour l’occasion. Afin de l’appuyer dans ses missions, son enveloppe de frais de missions a été créditée à hauteur de 103 965 € pour l’année 2025 par le secrétariat du Programme 105. Cette enveloppe s’accompagne de crédits de frais de représentation d’un montant de 4 000 € en 2025. A ce stade de l’année ont été dépensés 3 248 € en frais de représentation et 56 606 € en frais de missions. En 2024, ces montants s’élevaient à 31 849 € en frais de missions, et à 467 € en frais de représentation.
 
@@ -1199,7 +1166,6 @@ Dans le même cadre, l’Envoyé spécial du Président de la République pour l
 Le programme 110 « Aide économique et financière bilatérale » du ministère de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique participe au financement du Fonds français pour l’environnement mondial (FFEM) qui cofinance dans les pays émergents et en développement des projets liés à la prévention du changement climatique, à la protection de la biodiversité et à la gestion des eaux internationales. Depuis sa création, il a permis de soutenir plus de 400 projets pilotes dans plus de 120 pays, dont plus des deux tiers en Afrique. Le FFEM tire des enseignements de ces projets-pilotes pour que les solutions les plus efficaces puissent être déployées dans d’autres lieux ou à plus grande échelle. Entre 1994 et 2024, le FFEM a engagé 46 projets soit 11 % des fonds dans le domaine des eaux internationales, ce qui représente un montant cumulé de 56,2 MEUR sur un total de 528 MEUR. Aucun projet dans ce domaine n’est engagé en 2023 et en 2024. Le périmètre « eaux internationales » inclut des projets pouvant porter sur les trois thématiques suivantes : résilience des écosystèmes aquatiques, conservation et valorisation de la biodiversité ; solutions circulaires et lutte contre les pollutions (cas des projets d’aires marines protégées, de réduction et gestion des déchets plastiques par exemple).
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 Le FFEM est également actif sur la composante « économie bleue », qui a une dimension plus large que la simple protection des océans. L’économie bleue désigne à la fois les opportunités de développement économique liées à l’exploitation des ressources marines et côtières et la préservation de l’océan. Les activités économiques sont très diverses et recouvrent le tourisme littoral et marin, les produits de la mer (pêche et aquaculture) ou encore le transport maritime. Entre 1994 et 2024, le FFEM a consacré 104 M€ à l’ensemble des écosystèmes aquatiques (nationaux et internationaux), avec une forte hausse sur le quadriennum 2019-2022. Pour le quadriennum en cours (2023-2026), les financements se sont élevés à 9,1 M€ sur la période 2023-2024, soit 24,3 % du portefeuille de projets sur cette période.
 
@@ -1232,7 +1198,6 @@ Entre 1994 et 2024, le FFEM a engagé 46 projets soit 11 % des fonds dans le dom
 En outre, plusieurs projets sont enregistrés dans les domaines du Changement climatique, de la Biodiversité et des Pollutions et concernent la thématique des Écosystèmes aquatiques, côtiers et marins. Au total, sur le dernier quadriennum 2023-2026, le FFEM a investi 9,1 MEUR (soit 24,3 % du portefeuille) servant l’objectif de promouvoir une vision française de la préservation de l’environnement et le développement durable sur des écosystèmes marins et côtiers. Plus de 80 projets sur les écosystèmes aquatiques ont été financés par le FFEM depuis 1995, l’un des premiers projets du FFEM étant d’ailleurs consacré à l’amélioration de la gestion des ressources en eau dans le bassin du Jourdain. Ces projets portent aujourd’hui notamment sur la préservation des écosystèmes côtiers par les solutions fondées sur la nature dans les îles du Pacifique, la lutte contre l’érosion côtière des littoraux en Afrique de l’Ouest ou encore sur la réduction du bruit sous-marin par les transports et services maritimes dans l’océan Indien.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La dernière reconstitution du FFEM a eu lieu en 2023 avec un volume d’engagements de 132 M€ pour la période 2023-2026. Les autorisations d’engagement correspondantes ont été engagées en totalité en 2024. Le versement des crédits de paiement est pluriannuel : il est prévu sur le cycle 2023 – 2026. Les montants de crédits de paiement indiqués dans le tableau ci-dessus correspondent aux crédits exécutés en 2024 et aux crédits prévus en LFI 2025 pour le FFEM, la gestion intégrée et la résilience des zones littorales et maritimes étant l’un des cinq domaines d’intervention prioritaires du fonds.
 
@@ -1260,7 +1225,6 @@ Le partenariat contractuel stratégique avec les territoires se caractérise par
 Créée par la loi n° 2019-753 du 22 juillet 2019 portant création de l’Agence nationale de la cohésion des territoires, l’ANCT répond au souhait des élus de disposer d’un accès renforcé à l’ingénierie des services de l’État et des différents opérateurs qui interviennent dans les territoires pour soutenir leurs projets. En regroupant plusieurs acteurs (Commissariat général à l’égalité des territoires, Agence du numérique et Établissement public national d’aménagement et de restructuration des espaces commerciaux et artisanaux), et en conventionnant avec cinq partenaires (l’Agence nationale pour la rénovation urbaine (ANRU), l’Agence nationale de l’habitat (ANAH), le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA), l’Agence de la transition écologique (ADEME), et la Caisse des dépôts et consignations), l’ANCT permet de fédérer les moyens de l’État et de ses opérateurs, en complément des outils développés par les collectivités.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 L’ANCT apporte une aide « sur mesure », en ciblant en priorité les territoires les plus fragiles, qu’ils soient urbains ou ruraux, et en tenant compte des spécificités de chacun. Son organisation est déconcentrée puisque les préfets de département en sont les délégués territoriaux et que l’Agence intervient lorsque les moyens nécessaires ne sont pas disponibles au niveau local, conformément au principe de subsidiarité de l’agence.
 
@@ -1287,7 +1251,6 @@ Aujourd’hui, la politique d’aménagement est prioritairement orientée vers 
 - Le programme « Action Cœur de Ville » : lancé en décembre 2017, ce programme national est destiné à renforcer et développer l’attractivité des villes moyennes, en faisant le choix d’investir prioritairement dans la revitalisation des centres-villes.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT
 
@@ -1327,7 +1290,6 @@ Par ailleurs et comme indiqué précédemment, l’Agence nationale de la cohés
 La contribution du programme 113 « Paysages, eau et biodiversité » participe à trois axes de la politique maritime de la France, dont les objectifs sont les suivants :
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 #### AXE 1 : Préserver le milieu marin et les littoraux
 
@@ -1380,7 +1342,6 @@ Fin 2023, le Gouvernement a lancé la 3e stratégie nationale biodiversité (SNB
 Adoptés en mai 2022, les plans d’action des documents stratégiques de façade mis en œuvre sur la période 2022-2027 intègrent les programmes de mesures environnementales au titre du deuxième cycle de mise en œuvre de la DCSMM (directive cadre sur les milieux marins). Ces travaux sont conduits grâce aux partenariats que le ministère a noués avec les partenaires historiques en matière de milieux marins – OFB, IFREMER, SHOM, CEDRE, MNHN, CEREMA, BRGM, etc.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En complément avec la mise en œuvre de la DCSMM, le ministère porte la politique de gestion durable du domaine public maritime naturel (DPMn) dont le maintien de l’intégrité relève de la responsabilité de l’État. C’est l’un des plus vastes domaines publics propriété de l’État. Il présente de multiples enjeux avec une diversité d’usages et de ressources recensées sur le rivage et sur le sol et le sous-sol de la mer territoriale qui le composent
 
@@ -1413,7 +1374,6 @@ En ce qui concerne les milieux marins, la SNB 2030 permettra, en complément des
 Pour répondre au constat du recul de près d’un quart du littoral du fait de l’érosion côtière accélérée et amplifiée par les effets du changement climatique (élévation du niveau marin et augmentation de la fréquence et de l’intensité des évènements météorologiques extrêmes), la France s’est dotée d’une stratégie nationale de gestion intégrée du trait de côte (SNGITC) qui est en cours de révision. L’objectif de cette stratégie est d’anticiper l’évolution du trait de côte et de conduire les territoires à opérer des choix d’aménagement adaptés à ces évolutions. Le développement de la connaissance et sa large diffusion auprès des élus et des citoyens constitue un objectif majeur de cette stratégie qui poursuit l’ambition de renforcer la prise de conscience sur les phénomènes en cours et leurs impacts et de favoriser la mobilisation de tous pour engager l’adaptation des territoires littoraux aux effets du changement climatique.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 Dans la continuité de cette stratégie nationale, la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, dite loi « Climat et résilience » comporte un chapitre dédié à l’adaptation des territoires littoraux aux effets du dérèglement climatique.
 
@@ -1442,7 +1402,6 @@ L’OFB est coordonnateur national de la mise en œuvre de la directive cadre po
 - la réserve nationale de chasse et de faune sauvage du golfe du Morbihan. L’OFB appuie également les collectivités du Pacifique (Polynésie française, Nouvelle-Calédonie et Wallis-et-Futuna), autonomes sur la compétence environnementale, pour la définition et la mise en œuvre de leur politique de création et de gestion d’AMP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour sensibiliser le jeune public à la protection du milieu marin, l’OFB pilote l’initiative Aires marines éducatives (AME).
 
@@ -1461,7 +1420,6 @@ La taxe sur les passagers maritimes embarqués à destination d’espaces nature
 [3] Les tortues marines aux Antilles, en Guyane et dans l’Océan Indien, l’esturgeon d’Europe protégé par la loi depuis 1982, l’albatros d’Amsterdam, le Dugong, le Puffin des Baléares, etc. [4] Par ailleurs, le MTEBFMP assume l’indemnisation des frais engagés par les opérateurs lors de la gestion de crise par pollutions hydrocarbures en mer et sur le littoral (par décision du CIADT post-Érika de février 2000). [5] L’établissement est affectataire de 28 fortifications militaires et de 9 phares des « caps et îles », véritables marqueurs du paysage littoral, qui se trouvent à proximité ou sur des espaces naturels qu’il protège (notamment les phares de Senetosa en Corse, du Stiff à Ouessant ou de la Pointe des Chats sur l’île de Groix). Il protège également l’essentiel des sites bordant les plages du débarquement en Normandie : Utah Beach, la Pointe du Hoc, Omaha
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 Beach, les batteries de Longues-sur-Mer, de Merville-Franceville-Plage et du Mont Canisy (Benerville-sur-Mer), les Fonderies de Tracy-sur-Mer, les marais de Ver-sur-mer et de Graye-sur-Mer. Ceux-ci constituent des espaces naturels de mémoire restaurés et valorisés pour l’accueil du public.
 
@@ -1501,7 +1459,6 @@ Ce concours est rattaché à la sous-section 02 « DGD – Concours particulier 
 L’article 22 de la loi n° 2015-991 du 07 août 2015 portant nouvelle organisation territoriale de la République, dite « loi NOTRé », a ouvert la possibilité de transferts de compétence complémentaires en matière de gestion portuaire des départements vers d’autres collectivités territoriales et groupements. Ceux-ci n’affectent toutefois pas le droit à compensation dû par l’État aux collectivités territoriales concernées par le transfert initial des ports. L’article 89 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 est venue spécifiquement préciser que la compensation financière des transferts de ports issus de la loi NOTRé est assurée par le versement, par le département concerné, d’une dotation de compensation des charges transférées déterminée dans le cadre d’une commission locale d’évaluation des charges et des ressources transférées (CLECRT). Pour l’année 2025, les crédits afférents à ce concours, libres d’emploi par les 34 collectivités territoriales ou groupements bénéficiaires, s’élèvent à 53,6 M €.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La DGD des ports maritimes fait régulièrement l’objet d’ajustements de compensation résultant de mouvements d’agents. Dans le cadre de l’élaboration du projet de loi de finances pour 2026 et sur ce fondement, un ajustement de compensation est prévu à la baisse à hauteur de 112 252 €, (un ajustement de compensation non pérenne avait été introduit en loi de finances pour 2025 et n’a pas vocation à être reconduit en 2026).
 
@@ -1533,7 +1490,6 @@ AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur les
 Le programme 123 finance les crédits qui soutiennent la politique maritime de la France, notamment via l’action 2 «  Aménagement du territoire  », l’action 3 «  Continuité territoriale  » et l’action 8 «  Fonds exceptionnel d’investissement  ».
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 #### Action 2 – Aménagement du territoire
 
@@ -1564,7 +1520,6 @@ Enfin, l’action 8 « Fonds exceptionnel d’investissement » (FEI) du program
 - 0,02 M€ en CP pour des aménagements au port de commerce de Mata-Utu à Wallis-et-Futuna.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
@@ -1601,7 +1556,6 @@ Le SGMer exerce également la direction du Centre opérationnel de la fonction g
 La masse salariale du SGMer, inscrite en loi de finances initiale, est intégrée à l’enveloppe globale allouée aux commissions rattachées aux services centraux (sous-action : « commissions rattachées aux services centraux »).
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 #### Action 10 – SOUTIEN – crédits HT2
 
@@ -1637,7 +1591,6 @@ AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur les
 Les POM, intégrés dans l’activité « Patrouilleur futur », sont destinés à l’action de l’État en mer dans les zones maritimes de Nouvelle-Calédonie, de la Réunion et de Polynésie française. Équipés de drones, ils permettent de naviguer dans les grands espaces océaniques. Ces bâtiments ont une longueur de 79,9 mètres, un tonnage d’environ 1 300 tonnes et une vitesse maximale de 24 nœuds. Sur les six POM commandés en décembre 2019, deux ont été livrés respectivement en 2023 et 2024, le reste des livraisons s’étalant jusqu’en 2027 au rythme d’une en 2025 et
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 2026 et de deux unités en 2027 au lieu de 2026 en raison de délais de production industrielle. Ces difficultés de production expliquent l’écart observable entre l’exécution 2024 et la loi de finances pour 2024.
 
@@ -1674,7 +1627,6 @@ AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur les
 - Axe 5 : Porter la voix de la France à l’international et soutenir les Outre-mer
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 - Axe 6 : Assurer la sécurité en mer et le contrôle des activités maritimes
 
@@ -1705,7 +1657,6 @@ Formation spécialisée de la gendarmerie nationale placée pour emploi auprès 
 Elle concourt ainsi activement aux missions de contrôle des pêches, en mer et sur le littoral, dans le cadre de son service courant, selon les objectifs fixés par le comité directeur de la fonction « garde-côtes » pour les contrôles en mer et le comité national « contrôle des pêches » pour les contrôles à terre. Son action s’exerce en complément des unités et moyens déployés au profit de la police de pêche.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au contact des acteurs du monde maritime, les unités de la gendarmerie maritime garantissent le continuum terre - mer ou mer - terre et cyber maritime de l’action de l’État, où elles agissent sur la totalité du spectre missionnel. Elles recherchent et constatent les infractions à l’environnement lors des missions de surveillance maritime en mer ou sur le littoral, sous la coordination des préfectures maritimes, mais aussi lors d’opérations inter services favorisant ainsi la synergie entre administrations concourant à l’action de l’État en mer. Sur la période 2021-2024, les unités de la gendarmerie maritime ont réalisé en moyenne annuelle :
 
@@ -1726,7 +1677,6 @@ En outre, depuis 2022, le CESAN et l’OCLAESP sont engagés aux côtés du CUFA
 #### Objectif : renforcer la sécurité et la sûreté maritime
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 Le renforcement de la sécurité maritime constitue l’un des objectifs principaux des unités nautiques de la gendarmerie départementale et de la gendarmerie maritime. Leur action en matière de protection des personnes s’exerce selon plusieurs aspects.
 
@@ -1760,7 +1710,6 @@ Le programme 159 « Expertise, information géographique et météorologie » re
 Ce programme contribue à la politique maritime de la France à travers l’action menée par l’opérateur Météo France.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur les axes suivants :
 
@@ -1781,7 +1730,6 @@ Météo-France poursuit sa participation au fonctionnement du réseau de houlogr
 L’Établissement assure la coordination du programme E-SURFMAR d’Eumetnet (bouées dérivantes) et la conception de bouées dérivantes en matériel biodégradable (bois, biopolymer). Météo-France expérimente aussi d’autres sources de données issues de caméras ou de réseaux partenaires pour surveiller le trait de côte en temps réel. Enfin, Météo France poursuit sa collaboration avec la DGEC, concernant les études de dérisquage des futures zones d’implantation des éoliennes offshore. Le nouveau contrat a été signé l’année dernière, pour couvrir la période 2024-2028, et visant à évaluer les risques météorologiques dans les zones ayant vocation à accueillir des projets éoliens en mer, nécessaires à l’exécution de la programmation pluriannuelle de l’énergie de 2024-2033 et de la loi n° 2023-175 du 10 mars 2023 relative à l’accélération de la production d’énergies renouvelables. Depuis le démarrage du contrat, des bouées sont mises à l’eau sur les différentes façades, permettant des mesures sur site et les études statistiques associées.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 ### PROGRAMME P161 – Sécurité civile
 
@@ -1811,7 +1759,6 @@ Actuellement le littoral métropolitain compte dix bases (Le Havre, Granville, Q
 Hormis les opérations de secours, qui incluent les missions de recherche, d’assistance spécialisée (interventions sur phares et balises par exemple), de reconnaissance/prévention/surveillance sur le littoral, en mer et sur les îles, les hélicoptères de la sécurité civile peuvent également être sollicités en tant que moyens concourant dans le cadre d’opérations spécifiques (POLMAR, police maritime, etc.). En 2024, ces bases ont réalisé 8 119 missions pour 7 279 heures de vol dont 2 222 de nuit et ont permis de secourir 6 347 personnes. Les opérations en mer (excluant les missions sur les îles, dans les ports et estuaires, les interventions sur phares en falaise, plage et les vols dits de « marée »), représentent 854 heures de vol, qui se répartissent en 309 heures de vol de secours au profit de 227 victimes et 545 heures techniques d’entraînement et de formation au profit des équipages et des partenaires secouristes. Les coûts relatifs à la préparation et aux interventions en mer des appareils représentent une dépense d’environ 4,9 M€ pour 2024. Une doctrine de formation à l’appontage au profit de l’ensemble des bases mer a été définie en 2022.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2025, est poursuivie la formation à l’appontage des équipages suite à la signature de conventions avec les principaux armateurs de métropole et outre-mer afin d’élargir les capacités d’intervention des hélicoptères EC145 de la DGSCGC.
 
@@ -1842,7 +1789,6 @@ L’action 09 – Plan Littoral 21 traduit la mobilisation de l’État en faveu
 L’action 13 – Sargasses, porte à compter du 1er janvier 2023 une partie du plan national de lutte contre les Sargasses aux Antilles. Les crédits portés par le PITE se déclinent en 3 axes : l’action préventive, la réponse opérationnelle et la gouvernance
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur les axes suivants :
 
@@ -1887,7 +1833,6 @@ L’action 08 est spécifiquement dédiée à la mise en œuvre des plans d’ac
 - Axe 5 : mesures du plan chlordécone IV.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les trois premiers plans d’action (2008-2010 ; 2011-2013 et 2014-2020) ont permis d’améliorer les connaissances sur l’impact sanitaire de la chlordécone, engager des actions pour protéger la population (recherche et surveillance des denrées) et accompagner les professionnels fortement concernés (pêcheurs par exemple), et créer les conditions d’un développement durable de la qualité de vie sur le plan économique, sanitaire, social et culturel.
 
@@ -1916,7 +1861,6 @@ Cette action du PITE concerne le plan d’action de lutte contre les Sargasses. 
 - s’inscrit dans un cadre pluriannuel, dans lequel toutes les actions prévues seront effectivement mises en œuvre. Un cadre unifié des interventions de l’État est également plus propice à la mobilisation des autres contributeurs potentiels : collectivités locales et fonds européens. Trois territoires sont concernés : la Guadeloupe, la Martinique et Saint-Martin. Face à ces enjeux, et dans la suite du plan national de prévention et de lutte contre les sargasses de 2018, le plan « Sargasses II », établi pour la période 2022-2025, propose une réponse opérationnelle et structurante, dont une partie est portée par le PITE. Son objectif vise une approche nationale et local, de passer du curatif au préventif, en allant chercher les sargasses en mer, de répondre aussi aux enjeux du stockage, de la façon la plus industrielle possible, et travailler aussi sur la valorisation de ces algues et enfin de se doter d’une doctrine au niveau national et d’aider les collectivités en mobilisant des financements.
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 Le plan compte ainsi 26 mesures, et se structure autour de 5 axes :
 
@@ -1953,7 +1897,6 @@ L’année 2025 constitue sa troisième et dernière année de mise en œuvre ce
 Le programme 172 constitue un instrument majeur pour le pilotage du système français de recherche et d’innovation, ainsi que pour la mise en œuvre des politiques nationales afférentes placées sous l’égide du ministère de l’enseignement supérieur et de la recherche, chef de file de la politique de recherche mise en œuvre par l’intermédiaire de l’ensemble des programmes de la mission interministérielle (MIRES). Le programme 172 vise à soutenir la production de connaissances et de savoir-faire dans tous les champs disciplinaires, et favoriser leur diffusion auprès de l’ensemble des acteurs économiques et de la société, dans un contexte international de plus en plus compétitif.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur l’axe suivant :
 
@@ -1980,7 +1923,6 @@ L’AAP SIOMPA – ANR/P172 – (Connectivité écologique pour maximiser la con
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -2029,7 +1971,6 @@ Plusieurs projets éoliens en mer en France ont été développés ou sont en co
 Ces derniers projets (AO4 à 9) ont été lancés conformément à la PPE 2019-2028 qui prévoit l’attribution de projets éoliens (posés et flottants) pour une puissance cumulée entre 3,85 et 4,35 GW, dont au moins 750 MW en flottant et 2,5 à 3 GW en posé entre 2019 et 2023, puis au moins 1 GW par an ensuite. La PPE sera révisée courant 2025 et les objectifs de développement de l’éolien en mer devraient être revus à la hausse.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En parallèle des procédures de mise en concurrence, l’État conduit les études techniques et environnementales pour dérisquer les zones d’implantation des projets. Le financement de ces études de dérisquage par l’État contribue à améliorer les offres des candidats du fait d’une meilleure connaissance des conditions techniques et environnementales du projet.
 
@@ -2052,7 +1993,6 @@ Annoncé par le Premier Ministre en août 2021, l’Observatoire national de l�
 L’Observatoire a lancé un certain nombre de travaux destinés à améliorer et valoriser la connaissance du milieu marin et sur les effets de l’éolien en mer sur l’écosystème maritime :
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 - L’Observatoire a lancé les 3 premiers projets lauréats retenus à la première relève de l’appel à projets de recherche lancé en 2023, pour un total de 2,3 millions d’euros. Ces projets devront permettre d’améliorer la connaissance sur les effets du bruit générés par les éoliennes en mer sur plusieurs compartiments de la biodiversité (poissons, mammifères marins, espèces benthiques) ainsi que sur les impacts potentiels générés sur le fonctionnement des écosystèmes. Ces projets ont démarré en 2024 et se poursuivront jusqu’en 20262027. En 2024, ce sont également les nouveaux projets lauréats sélectionnés à la seconde relève de l’appel à projets qui ont démarré, pour un total d’environ 6 millions d’euros, afin de traiter des impacts des parcs sur plusieurs compartiments de la biodiversité comme le grand dauphin, les écosystèmes pélagiques, ou encore les invertébrés benthiques, mais également des impacts cumulés sur les oiseaux marins ou encore l’effet récif sur le zooplancton et le phytoplancton.
 
@@ -2084,7 +2024,6 @@ La politique de l’État en matière de patrimoines s’articule autour des obj
 - S’appuyer sur le développement des synergies avec les différents acteurs des politiques culturelles et tout particulièrement sur les partenariats entre l’État et les collectivités territoriales.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiques destinées à constituer, étudier, préserver, enrichir et mettre en valeur le patrimoine monumental, muséal, archivistique, archéologique et immatériel ainsi que l’architecture et à assurer la diffusion de ces patrimoines auprès du public le plus large.
 
@@ -2133,7 +2072,6 @@ Au sein du Programme 175 « Patrimoines », l’action 9 « Patrimoine archéolo
 Le programme 175 contribue ainsi à la politique maritime de la France à travers les actions menées par le département des recherches archéologiques subaquatiques et sous-marines (DRASSM), rattaché à la direction générale des patrimoines et de l’architecture, et par l’Institut national de recherches archéologiques préventives, établissement public qui assure, la réalisation des opérations de diagnostics qui lui sont confiées dans le domaine maritime et les évaluations en mer dont il a en partie la charge.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 Le DRASSM, implanté sur site de l’Estaque à Marseille, est un service à compétence nationale (SCN). Il est chargé, en métropole comme en outre-mer, d’inventorier, d’étudier, de protéger, de conserver et de valoriser le patrimoine archéologique présent dans le domaine public maritime (soit plus de 10 000 km de côtes). Il est chargé du contrôle de l’application de la réglementation sur les recherches et découvertes archéologiques sous-marines. Il exerce à ce titre les compétences de prescription, d’autorisation et de contrôle scientifique et technique des opérations archéologiques. Ses missions consistent également à diffuser les connaissances. Il a été doté en juillet 2021 d’un deuxième navire hauturier de recherches archéologiques sous-marines, l’Alfred Merlin, financé sur le programme 175 pour assurer la présence du service sur chaque façade maritime de l’Hexagone ainsi qu’en Outre-mer et assurer la protection du patrimoine archéologique immergé dans un contexte d’intensification des aménagements dans le milieu maritime qui génèrent une augmentation des opérations archéologiques préventives.
 
@@ -2162,7 +2100,6 @@ AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur les
 - Axe 6 : Assurer la sécurité en mer et le contrôle des activités maritimes
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE Action 02 : Sécurité et paix publiques
 
@@ -2187,7 +2124,6 @@ Par ailleurs, la sécurité publique dispose de plusieurs brigades spécifiqueme
 - le contrôle réglementaire des mesures de sûreté mises en œuvre sur les installations portuaires à passagers, en matière de protection périmétrique, contrôle d’accès et inspection filtrage. En tant que référent sûreté, la PAF est également amenée à participer à certaines commissions préfectorales et groupes d’experts le cas échéant. Cette mission est actuellement exercée sur les installations portuaires à passagers de 8 ports : Calais, Dunkerque, Le Havre, Cherbourg, Saint-Malo, Sète, Marseille et Boulogne sur Mer.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 Pour ces actions, les services de la PAF ont employé 314 agents dont 13 effectifs dédiés spécifiquement à la sûreté en 2023, 315 effectifs en 2024 dont 15 effectifs dédiés, et pour 2025, un effectif de 310 agents est envisagé avec 15 agents dédiés.
 
@@ -2217,7 +2153,6 @@ Sur la façade maritime Nord, l’usage des « small boats » (petites embarcati
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -2252,7 +2187,6 @@ La sécurité et la sûreté maritimes sont également des enjeux fondamentaux d
 - en répondant aux enjeux croissants de sécurisation du transport maritime par le déploiement des pelotons de sûreté maritime et portuaire (PSMP) de la Gendarmerie maritime. Ces derniers agissent dans les six ports civils d’intérêt majeur et contribuent à la sûreté des navires et des installations portuaires au travers :
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 - des patrouilles de surveillance à l’ouverture des grands ports maritimes français (eaux intérieures, zones d’attente et mer territoriale) ;
 
@@ -2299,7 +2233,6 @@ Le programme intervient sur les axes suivants :
 - Axe 3 : Mobiliser la formation, la recherche et l’innovation
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2322,7 +2255,6 @@ Les crédits mobilisés pour la prévention des risques d’origine marine relè
 - Le financement d’opérations de prévention des risques, notamment des actions menées par les collectivités territoriales dans le cadre de PAPI, des acquisitions amiables de biens exposés, la réduction de la vulnérabilité de biens d’habitation et l’élaboration de PPRN littoraux. A titre d’exemple, l’augmentation des dépenses prévues pour 2026 résulte d’acquisitions de biens menacés par l’aléa submersion marine à Miquelon dans le cadre du projet de déplacement du village ;
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 - La participation à l’achat et à la maintenance d’équipements pour la surveillance des niveaux marins (houlographes et autres dispositifs) dans le cadre d’un réseau national d’observation.
 
@@ -2368,7 +2300,6 @@ AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur l�
 Le programme 190 réunit les moyens de financement par l’État du centre national d’alerte aux tsunamis (CENALT) exploité par le Commissariat à l’énergie atomique et aux énergies alternatives (CEA). Le CENALT est opérationnel depuis le 1 er juillet 2012 en Méditerranée et depuis juillet 2013 en Atlantique Nord-Est. Il fonctionne en permanence et permet de diffuser une alerte aux autorités de sécurité civile dans les 15 minutes qui suivent un événement sismique pouvant conduire à un tsunami sur les côtes françaises métropolitaines. Depuis septembre 2016, le CENALT est accrédité auprès de l’UNESCO en tant que « tsunami service provider » pour les pays riverains du bassin méditerranéen et de l’Atlantique Nord-Est.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le CEA, opérateur du programme 190 « Recherche dans les domaines de l’énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur » a participé à la création du Centre National d’Alerte aux Tsunamis (CENALT) et en assure l’exploitation depuis 2009.
 
@@ -2397,7 +2328,6 @@ Ce programme assure le financement des activités nationales et bilatérales du 
 Par ailleurs, l’ESA assure, pour le compte de l’Union Européenne, la maîtrise d’ouvrage des satellites de navigation Galileo et des satellites Sentinels du programme Copernicus et, pour le compte d’Eumetsat, celle des satellites météorologiques Meteosat en orbite géostationnaire, Metop en orbite polaire et Sentinel 6 sur l’orbite de référence altimétrique.
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur les axes suivants :
 
@@ -2420,7 +2350,6 @@ Les satellites, combinés à des données in-situ, jouent depuis les années 199
 La France a su s’appuyer sur des partenariats à l’échelle internationale pour développer des missions océanographiques de premiers plans avec l’Inde (SARAL - Satellite avec Argos et Altika - mission altimétrique lancée en 2013 ou la future mission TRISHNA pour, entre autres, le suivi des eaux côtières et continentales), la Chine (CFOSat - China France Oceanography Satellite - lancé en 2018) et surtout les États-Unis. En effet, dans la continuité de la mission franco-américaine TOPEX/Poséidon lancée en 1992, le programme Jason 1 (initié par le CNES et la NASA, EUMETSAT et la NOAA (National Oceanic and Atmospheric Administration)) a été lancé en 2001. Ont suivi Jason2, Jason3 avec l’arrivée des partenaires ESA et EUMETSAT, puis récemment Sentinel6A-Michael Freilich (anciennement Jason-Continuity Service) en vol depuis fin 2021 et est devenu satellite altimétrique de référence depuis avril 2022. La coopération de plus de 30 ans entre la France et les États-Unis dans le domaine de l’altimétrie s’est renouvelée en termes d’innovation au travers du satellite SWOT (Surface Water and Ocean Topography), lancé fin 2022 avec le premier altimètre à large fauchée et qui fournit des mesures inédites permettant par exemple d’observer la circulation océanique une résolution améliorée d’un facteur 10, de mieux analyser et de comprendre les effets de la circulation côtière sur les écosystèmes, ou encore en hydrologie, d’évaluer les évolutions du stockage d’eau des zones humides, lacs et réservoirs... Cette mission opérée par le CNES est pour partie financée par un budget issu du Programme d’investissements d’avenir (PIA). Le fort potentiel applicatif de la mission a justifié la création du programme SWOT aval. Ce programme catalyseur, qui fédère la communauté des hydrologues (au sens large) en élargissant la communauté des océanographes, doit permettre de diffuser la donnée spatiale en hydrologie et de travailler sur le continuum hydro/côtier/océan. L’Union Européenne joue également à présent un rôle majeur dans le secteur spatial en finançant notamment le programme Copernicus. Ce programme européen d’observation et de surveillance de la Terre repose sur des satellites dédiés (Sentinel) et des missions contributrices. Les maîtres d’œuvres français bénéficient d’une position importante au sein des missions en cours et notamment celles en lien avec l’océan (en particulier réalisation de la maîtrise d’œuvre satellite et des instruments Sentinels 3 et 6 par Thales Alenia Space, et de l’instrument d’imagerie optique sur Sentinel-2 par ADS). Après la décision en 2019 de 6 nouvelles familles de Sentinel Expansion, la nouvelle génération des Sentinels 1 et 3 topographie (ces derniers déclinant le concept de large fauchée de SWOT) a fait l’objet de souscription au Conseil au niveau Ministériel de l’ESA fin 2022 (CMIN22). Les prototypes de ces futures missions Sentinel seront suivis par des satellites récurrents financés par l’Union Européenne. La France a remporté de nombreux contrats pour ces futures missions comme celui pour l’instrument de la mission CRISTAL (Copernicus Polar Ice and Snow Topography Altimeter) qui permettra de mesurer et de surveiller les changements dans la hauteur des calottes glaciaires et des glaciers dans le monde entier. Ces mesures serviront aux opérations maritimes dans les océans polaires et, à plus long terme, aideront à la planification d’activités dans les régions polaires. Le programme Copernicus inclut également des services de base chargés d’élaborer les produits génériques pour faciliter le développement de services applicatifs spécialisés. Parmi ces services Copernicus, celui dédié à l’océan, le Copernicus Marine Environment Monitoring Service (CMEMS) est piloté par la France (Mercator Ocean International – Organisation intergouvernementale depuis juin 2025 reprenant les actifs des partenaires historiques français (CNRS, Ifremer, IRD, Meteo France et le SHOM) et d’autres entités en Europe. Ce service fournit des informations de référence régulières et systématiques sur l’état physique et biogéochimique, la variabilité et la dynamique de l’océan et des écosystèmes marins pour l’océan mondial et les mers régionales européennes, avec près de 300 produits disponibles en 2025. Ces observations offrent de multiples applications dans le domaine maritime : amélioration des services de navigation maritime, support aux opérations de recherche et de sauvetage (de manière complémentaire au système international COSPAS-SARSAT d’alerte et de géolocalisation par satellite de balises, dont la France, représentée par le CNES, est membre fondateur), protection et gestion durable des ressources marines vivantes, surveillance de la qualité de l’eau, évaluation de l’érosion côtière, prévision météorologique, climatique et saisonnière…
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’exploitation des missions Copernicus Sentinel-3 et Sentinel-6 de surveillance des océans a été confiée par l’Union Européenne à Eumetsat. En parallèle, Eumetsat fournit des données essentielles à l’océanographie opérationnelle et aux prévisions météorologiques via ses propres satellites Metop et Meteosat. Les satellites de nouvelle génération de ces deux programmes, sont Meteosat Third Generation (MTG) et Meteorological Operational Satellite - Second Generation (METOP-SG). Le premier satellite imageur MTG-I1 a été lancé en décembre 2022, tandis qu’en juillet et août 2025 seront lancés les satellites MTG-S1 et Metop-SG A1. Ce dernier embarquera en particulier un sondeur atmosphérique infrarouge développé sous maîtrise d’ouvrage CNES, qui joue un rôle central dans la mission. Au niveau du sol, Eumetsat dispose d’un réseau de huit centres d’applications satellitaires (SAF) dont le Centre d’applications satellitaires océans et glaces de mer (SAF OSI) piloté par Météo-France. Ce centre fournit une gamme de produits décrivant l’interface océan/atmosphère et offre aux communautés océanographiques des produits en temps réel et différé, portant notamment sur les vents de surface, la température de surface, les flux radiatifs et les glaces de mer.
 
@@ -2431,7 +2360,6 @@ Par ailleurs, au travers de leurs contributions à l’infrastructure de recherc
 La concrétisation actuelle de l’apport de la donnée spatiale a amené le CNES, avec la volonté du Gouvernement, à initier dans le cadre des UNOC (Conférences des Nations Unies sur l’Océan), l’initiative « Space For Ocean (S4O) Alliance ». Signée le 9 juin 2025 à Nice, c’est le cercle d’échange entre tous les acteurs du spatial mondial et tous les acteurs du maritime pour donner accès à tous (dont les SIDS, petits états îliens en développement), aux apports du spatial dans la protection de l’Océan et une planification soutenable de la vie humaine sur les bandes côtières. A cette occasion le Président de la République a également évoqué la mission spatiale ’Corsaire’ à vocation internationale, présentée comme un acte fort en faveur de la protection des océans.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 Au-delà des enjeux de recherche, les technologies satellitaires, soutenues entre autres par le P193, contribuent aussi aux missions de sécurité et sûreté maritime (ex. surveillance de domaine maritime ou de flottes d’intérêt, collecte de données SSAS - Ship Security Alert System, VMS - Vessel Monitoring System, LRIT - Long-Range Identification and Tracking...), de lutte contre les pollutions (ex. prévision de la dérive des nappes...) et d’intelligence économique (ex. aide à la décision pour les managers de flottes de navires...). Ainsi, depuis les années 2000, la société CLS, filiale du CNES et de CNP, propose des services à forte valeur ajoutée aux autorités internationales (douanes, garde-côtes, marines nationales, agences pluri-Étatiques de sécurité maritime) et aux acteurs privés du domaine maritime (compagnies de pêcheurs, compagnies de fret, assureurs, acheteurs, etc.). On peut citer l’outil opérationnel SAMtool qui peut aider à suivre et anticiper la collecte à terre et en mer des algues sargasses (à l’aide de données satellite) dont la mise en œuvre aux Caraïbes va pouvoir profiter à d’autres régions menacées. CLS est aussi le fournisseur exclusif des données du système de localisation et de collecte de données par satellite qui permet de suivre, dans le monde entier, n’importe quelle plate-forme fixe ou mobile équipée d’un émetteur balise. Ainsi, environ 8 000 balises Argos sont utilisées dans le monde pour le suivi d’animaux (ex. grandes migrations d’oiseaux), 4 000 pour le suivi des bateaux de pêche et 5 000 équipent des bouées dérivantes pour des programmes d’océanographie et de climatologie. Suite à la démonstration effectuée par le CNES d’une nouvelle génération de charge utile Argos-Neo à bord du nanosatellite Angels, la société KINEIS (filiale de CLS) a déployé depuis 2024 une constellation d’une vingtaine de nanosatellites en orbite basse dont les nouveaux services sont ouverts à partir de l’été 2025.
 
@@ -2446,7 +2374,6 @@ Cette part du programme de développement de l’écosystème spatial au profit 
 L’ensemble des besoins de ces partenaires, allié à des capacités d’accompagnement, a motivé des startups comme e-odyn, Open Ocean, i-Sea, HyTech imaging, ... à développer des nouveaux services pour, entre autres, la surveillance des milieux naturels littoraux, la fourniture de données météo-océaniques en temps réel, la cartographie des fonds marins de faible profondeur, etc…
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Afin de décliner l’action de Connect by CNES, le CNES signe également des conventions avec les territoires ultramarins dont la ZEE représente 92 % du territoire français, afin d’accompagner la mise en place de compétences qui vont permettre une gestion plus autonome des besoins en spatial et une extension des solutions dans ces régions (Forum Pacifique, Océan Indien, Bassin caribéen et plateau des Guyanes, Terre-Neuve ...). La position socio-économique de ces territoires français dans leurs voisinages en sortira renforcée, comme présenté dans le DPT outremer.
 
@@ -2474,7 +2401,6 @@ Le programme 197 « Régimes de retraite et de sécurité sociale des marins » 
 Le programme assure également la contribution de la solidarité nationale pour les pensions des marins. Le statut de l’ENIM est organisé par le décret n° 2010-1009 du 30 août 2010, son organisation est celle d’un établissement public administratif placé sous la triple tutelle de la ministre de la transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche, du ministre du budget et de la ministre de la santé. Son siège est localisé à Périgny depuis 2012. Le régime de sécurité sociale des marins est un régime spécial au sens de l’article L. 711.1 du code de la sécurité sociale, pour lequel le programme 197 verse une subvention de charges de service public de gestion au gestionnaire du régime, ainsi qu’une subvention pour le versement des pensions.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur les axes suivants :
 
@@ -2491,7 +2417,6 @@ Les dépenses de l’établissement sont constituées à 98 % de dépenses de pr
 Depuis le 1er janvier 2021, le recouvrement des cotisations des marins est désormais assuré par l’Urssaf de Poitou-Charentes, sauf la compétence résiduelle de l’ENIM dans les COM (hors Saint-Barthélemy). Il bénéficie également de compensations, transferts, prises en charge de cotisations par l’État et produits divers qui viennent s’ajouter aux produits des cotisations spécifiques au régime (près de 10 % des recettes). La convention d’objectifs et de gestion (COG) portant sur la période 2022-2026, a notamment pour ambition la consolidation de la qualité de service aux assurés avec la mise en place d’un service public simple et accessible. En outre, la digitalisation de l’offre de service constitue l’engagement métier majeur avec le développement de services en ligne plus intuitifs.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P203 – Infrastructures et services de transports
 
@@ -2537,7 +2462,6 @@ Elle permet ainsi de développer la part des modes alternatifs à la route grâc
 Les crédits de cette sous-action 43-01 sont, comme évoqué supra, issus de fonds de concours (FDC) versés principalement par l’AFITF sur le programme 203 pour l’investissement dans les infrastructures portuaires. Ils recouvrent les types d’opérations suivants :
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 - la part de l’État pour les opérations portuaires relevant des contrats de plan État-Région (CPER) ou contrats de convergence et de transformation (CCT) pour l’outre-mer ;
 
@@ -2566,7 +2490,6 @@ Le rôle de l’État en matière de politique maritime est aussi de faire appli
 Les crédits prévus pour cette sous-action 43-02 en 2025 (82,5 M€ d’AE et de CP) sont en diminution par rapport à 2024 (87,5 M€ d’AE et de CP) en raison des mesures de régulation budgétaires mises en œuvre par le Gouvernement.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
@@ -2614,7 +2537,6 @@ A travers ses 7 actions, le programme 205 « Affaires maritimes, pêche et aquac
 En matière de lutte contre les pollutions marines accidentelles (marées noires), le programme 205 maintient les moyens du plan POLMAR Terre tout en travaillant à la modernisation de son organisation. Les systèmes des centres régionaux opérationnels de surveillance et de sauvetage (CROSS) visent en outre à permettre une identification des navires pollueurs responsables.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 Le dispositif de contrôle et de surveillance (DCS) réalise, au bénéfice de la DGAMPA, la majorité des contrôles des pêches maritimes effectués dans les eaux françaises et au débarquement. Par ses projets portés par l’action 4, le DCS participe de manière déterminante à une gestion durable des stocks halieutiques aussi bien qu’au développement durable du secteur de la pêche.
 
@@ -2629,7 +2551,6 @@ L’administration maritime est responsable de la délivrance de brevets attesta
 À la suite d’un premier cycle d’élaboration des Documents Stratégiques de Façade (DSF) entre 2019 et 2022, leur composante stratégique – la stratégie de façade maritime – fait actuellement l’objet d’une révision. Une consultation publique a eu lieu jusqu’au 5 août 2025 afin de recueillir les contributions des parties prenantes. Les nouvelles versions, intégrant ces retours ainsi que les avis des instances compétentes, devraient être adoptées à l’automne 2025. Ce champ de politique publique qui répond à des obligations réglementaires monte donc en puissance.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 5/ Porter la voix de la France à l’international et soutenir les Outre-mer
 
@@ -2648,7 +2569,6 @@ Composante essentielle du sauvetage en mer, la Société Nationale de Sauvetage 
 Les centres de sécurité des navires (CSN) effectuent le contrôle de la sécurité des navires français. S’y ajoute pour les navires de commerce effectuant une navigation internationale, le contrôle des plans de gestion de la sécurité et des plans de sûreté des compagnies et des navires. L’activité de contrôle des navires incombant à la DGAMPA, elle est amenée à s’investir en faveur de la qualité de l’air et de la santé publique, en travaillant à la réduction des émissions d’oxydes d’azote (NOx) et de soufre (SOx) des navires, en mer et à quai. L’action 4 « Action interministérielle de la mer » du programme se consacre à l’action civile de l’État en mer (AEM), coordonnée localement par le représentant de l’État en mer et au niveau national par le secrétariat général de la mer. Sur près de 45 missions assignées à l’AEM, le ministère en charge de la mer en participe à plus de 40, et en coordonne une quinzaine. Dans ce cadre, les services relevant de la direction générale des affaires maritimes, de la pêche et de l’aquaculture (DGAMPA) mettent en œuvre les politiques relatives au contrôle et à la surveillance des activités maritimes (pour le compte des différents ministères intéressés), au contrôle et à la surveillance des pêches maritimes, et à la coordination exercée par les DIRM.
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 En outre, de manière générale, le programme 205 intervient, par son action 5 « Soutien et systèmes d’information » pour l’amélioration de la gouvernance et la poursuite de la modernisation de l’action publique. Ces objectifs, pour lesquels des travaux de longue haleine ont été engagés afin de simplifier les procédures du transport maritime et de la pêche, trouvent à présent une concrétisation avec notamment la suppression du rôle d’équipage et la création du permis d’armement, les travaux sur l’encadrement de la sécurité constructive des navires, la création de portails qui accélèrent la dématérialisation des procédures, tels que le portail du marin et bientôt le portail des armateurs.
 
@@ -2675,7 +2595,6 @@ AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT Le programme intervient sur les
 - Axe 4 : Soutenir l’économie bleue et accompagner la durabilité des activités
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE Action 2 : Lutte contre les maladies animales et protection des animaux Sous-action 20.01 : Gestion des maladies animales (hors ESST) / contrôles officiels et gestion des foyers assurés par les services de l’État : Cette activité regroupe les mesures qui visent à la prévention, à la surveillance et à la lutte contre les maladies animales autres que les ESST, dont les maladies des poissons, des mollusques et des crustacés. La filière aquacole s’inscrit dans un contexte réglementaire complexe et international. Elle est souvent considérée comme une filière d’avenir, mais elle est encore fragile sur sa capacité à faire face aux enjeux sanitaires.
 
@@ -2692,7 +2611,6 @@ Sous-action 37 : Appui à la gestion des risques sanitaires liés aux aliments e
 - la surveillance de la qualité sanitaire des coquillages (de pêche ou d’élevage) : sont financées par ce biais diverses conventions avec l’Institut français de recherche pour l’exploitation de la mer (IFREMER), le laboratoire national de référence en microbiologie des coquillages, ainsi que différents réseaux d’épidémiosurveillance dans les zones de production de coquillages.
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 L’enveloppe affectée à l’IFREMER sera fortement revalorisée. En effet, le taux de prise en charge par l’État doit évoluer pour les missions de laboratoire national de référence. Les missions de LNR avoisinent 1 M€. Le taux de prise en charge passera de 50 à 100 % par la DGAL. Autrement dit, il s’agit de garantir la couverture des coûts de fonctionnement des laboratoires nationaux de référence, nécessaires pour respecter la réglementation nationale (article R. 202-2 du code rural et de la pêche maritime) et européenne (règlement contrôles officiels (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017). Le règlement d’exécution (UE) 2019/627 prévoit un classement des zones de production de coquillages et un suivi régulier des zones classées. Depuis 2018, et la réorientation de ses activités sur ses missions d’expertise, l’IFREMER conserve son rôle de laboratoire national de référence pour la microbiologie des coquillages et poursuit ses actions d’études et d’appui méthodologique dans ce domaine. L’établissement possède en effet une expertise reconnue en matière de surveillance du milieu marin et d’analyses bactériologiques et virologiques sur des échantillons de coquillages, notamment lors des épisodes de toxi-infections alimentaires collectives liées à la consommation de coquillages. La DGAL alloue également de la DO pour la lutte contre les algues vertes (les données du tableau sont en ETPT) :
 
@@ -2715,7 +2633,6 @@ Le programme 209 « Solidarité à l’égard des pays en développement » part
 - La coopération bilatérale, directement gérée par le ministère de l’Europe et des Affaires étrangères au travers de l’aide humanitaire (aide alimentaire, Fonds d’urgence humanitaire), du Fonds Équipe France (FEF), du soutien aux dispositifs de volontariat, de l’appui à la société civile et à la coopération décentralisée, mais également via des opérateurs, en particulier l’Agence française de développement (don-projet et don-ONG), Expertise France, Canal France International, l’Institut Pasteur, l’IRD et le CIRAD ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - La coopération multilatérale, avec les contributions volontaires aux agences et programmes de l’Organisation des Nations unies, à l’Organisation internationale de la francophonie (OIF) et aux opérateurs de la Francophonie, ainsi qu’aux fonds multilatéraux ;
 
@@ -2744,7 +2661,6 @@ CLEN – Sous-direction de l’environnement et du climat L’océan, essentiel 
 Le P209 porte une partie des contributions françaises aux organisations internationales et, par le biais de l’UNESCO, à la Commission océanographique intergouvernementale (COI-UNESCO) ainsi qu’à Mercator Océans dans le cadre de la décennie océanographique. La COI est un organe de coopération intergouvernementale pour l’étude des océans. Ses travaux ont trait à la gestion, au développement durable, à la protection de l’environnement marin, et aux processus de décision au sein de ses États membres. Le ministère de l’Europe et des Affaires étrangères avait porté sa contribution à hauteur de 300 k€ en 2024, en lien avec les engagements de la COI pour la mise en œuvre des Objectifs de Développement Durable (ODD). Cette contribution n’est pas renouvelée en 2025, en raison des contraintes budgétaires. La contribution à Mercator Océans, une organisation fournissant des services d’intérêt général basés sur l’océanographie et axés sur la conservation et l’utilisation durable des océans, des mers et des ressources marines, s’élevait à 100 k€ en 2024. Cette contribution n’est pas renouvelée en 2025 en raison des mêmes contraintes. Pour 2026, le renouvellement des contributions à la COI et à Mercator Océans sera demandé afin de soutenir et de renforcer la politique internationale française dans l’étude des océans. Cela permettra d’assurer la continuité du Bureau UNESCO pour la région Méditerranée, dirigé par un français, M. Orens Pasqueron de Fommervault, mis en place en 2022 par Monaco et financé par les contributions volontaires de certains États (Monaco, États-Unis) à la COI/UNESCO. Cela assurera aussi le rapprochement, à moyen terme, du panel international d’experts sur la durabilité de l’océan (IPOS) et de la COI. Enfin, cette contribution soutiendra les activités du Mercator Océans, alors que la convention internationale établissant son nouveau statut d’organisation intergouvernementale a été signée à Nice en juin 2025. Le MEAE a par ailleurs soutenu en 2024 la préparation de la troisième Conférence des Nations Unies sur l’Océan (UNOC3), qui s’est tenue à Nice en 2025, à hauteur de 200 k€ sur le programme 209, couvrant (i) les missions de préparation de la Conférence (ii) les activités de l’Envoyé spécial du Secrétaire général des Nations Unies sur l’océan (iii) le soutien aux Petits États insulaires en voie de développement, via l’organisation Forum mondial des îles.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 SPP – Secrétariat Permanent pour le Pacifique Le fonds de coopération économique, sociale et culturelle, dit « Fonds Pacifique », est régi par un décret interministériel de 2004. Son objet est de concourir à l’insertion régionale des territoires français du Pacifique (Nouvelle-Calédonie, Polynésie française et Wallis-et-Futuna). A ce titre, les projets retenus à la suite d’un appel à projets annuel doivent associer ces territoires et d’autres pays de la zone ou des organisations régionales. La subvention accordée ne peut dépasser la moitié du coût total d’un projet. Les appels à projets indiquent des thématiques prioritaires (environnement et changement climatique, sécurité sanitaire et alimentaire, économie durable) mais ces derniers ne sont pas exclusifs et les projets retenus peuvent donc porter sur d’autres thèmes.
 
@@ -2765,7 +2681,6 @@ Dans ce domaine, trois projets ont été subventionnés par le fonds Pacifique, 
 - Un colloque sur l’alimentation en Océanie organisé par le Campus des métiers et Qualifications du Pacifique (18 k€).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Un projet mené par l’IFREMER de promotion de l’ostréiculture dans les trois territoires français en lien avec la Nouvelle-Zélande (35 k€).
 
@@ -2786,7 +2701,6 @@ Pour 2025, deux nouvelles conventions de subvention sont en cours d’instructio
 L’AFD perçoit l’océan de manière intersectorielle, à la croisée des enjeux climat, biodiversité, de résilience des territoires, de réduction des inégalités et de gouvernance démocratique. Elle a actualisé sa stratégie Océan en 2025 qui vise à conforter la place de l’Océan dans ses interventions, à clarifier ses contributions aux agendas internationaux et à préciser les moyens d’action et mécanismes de redevabilité. Cette stratégie s’articule autour de 3 grandes priorités qui sont respectivement : améliorer la gouvernance des espaces et ressources marin(e)s et côtier(e)s ; promouvoir une économie océanique durable, inclusive et régénérative et enfin, conserver les écosystèmes marins et côtiers et maîtriser les pressions anthropiques. A ces trois priorités s’ajoutent deux axes transversaux : (i) le renforcement des écosystèmes, des populations et des infrastructures littorales au changement climatique et autres vulnérabilités littorales en favorisant les solutions fondées sur la nature (ii) le soutien aux territoires insulaires et ultramarins. La mise en œuvre opérationnelle de ces orientations est structurée autour de trois objectifs principaux : maximiser les impacts positifs de l’action du Groupe sur l’Océan (« faire mieux »), contribuer à la mobilisation des acteurs internationaux pour accroître le volume de la finance bleue (« faire plus »), et faire évoluer les pratiques internes pour assurer cohérence, efficacité et exemplarité. L’AFD promeut une approche régionale (par bassin océanique dans les territoires insulaires), afin de traiter de manière adéquate les problématiques transfrontalières et d’y apporter une réponse adaptée. Par nature, les problématiques océaniques ne peuvent être traitées uniquement sur le plan local si on souhaite y apporter une réponse efficace. En 2024, le total des engagements « océan » de l’AFD s’élève à 964 M€, répartis en 110 projets. Ce montant représente 7,5 % de l’activité du groupe, et est principalement issu de l’activité en prêts (84 % de la finance océan, soit 811 M€), et dans une moindre mesure par les subventions (16 % de la finance océan, soit 153 M€).
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 #### 2. Exemples de projets Océan – dans ou impliquant les Outre-mer
 
@@ -2799,7 +2713,6 @@ Dans l’océan Pacifique, l’Initiative Océan (CZZ 3525), dotée de 8 M€ (d
 [1] Accord se rapportant à la Convention des Nations Unies sur le droit de la mer et portant sur la conservation et l’utilisation durable de la diversité biologique marine des zones ne relevant pas de la juridiction nationale (dit « Accord BBNJ »)
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
@@ -2834,7 +2747,6 @@ Le programme 212 attribue des subventions pour charges de service public (SCSP) 
 Le MNM est un établissement public à caractère administratif (EPA) placé sous la tutelle du ministère des Armées. Il comprend un échelon central implanté depuis 1943 au Palais de Chaillot (Paris), cinq sites portuaires implantés à Brest, Port-Louis, Rochefort (deux sites) et Toulon ainsi qu’un centre de conservation et de ressources, réunissant sa médiathèque, ses réserves ainsi que ses ateliers de restauration, situé à Dugny. Après sept années de fermeture, le site du Palais de Chaillot a rouvert au public en novembre 2023 avec une muséographie complètement renouvelée qui a été distinguée par plusieurs récompenses[1]. Le musée a désormais pour objectif de maîtriser le modèle économique de son nouveau bâtiment, notamment en fidélisant ses visiteurs. En 2024, première année pleine d’exploitation du site parisien, 291 626 visiteurs se sont ainsi rendus au Palais de Chaillot, ce qui correspondait à la cible fixée par le contrat d’objectifs et de performance (COP). L’enjeu est également d’intégrer les sites portuaires à cette dynamique. Ces derniers ont ainsi accueilli 275 758 visiteurs en 2024. La fréquentation totale de l’établissement a ainsi atteint 567 384 visiteurs.
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 #### 1) L’année 2024
 
@@ -2867,7 +2779,6 @@ La SCI versée au SHOM en 2024 était de 2 M€ en AE et 0,2 M€ en CP. Elle a 
 Alors que le contrat d’objectifs et de performance (COP) 2021-2024 a été rempli, le nouveau COP 2025-2029 a été approuvé par le Conseil d’Administration du SHOM fin 2024.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Une signature conjointe du ministre des Armées, du chef d’état-major de la Marine, du président du Conseil d’Administration et du directeur général du SHOM aura lieu en 2025.
 
@@ -2909,7 +2820,6 @@ Il porte la majeure partie des effectifs du pôle ministériel dont ceux en char
 Ce programme œuvre en faveur de la transition écologique pour un développement durable en permettant la définition et l’évaluation des politiques publiques et en portant une organisation et un pilotage de services en adéquation avec ce projet.
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 ##### AXES DU DPT SUR LESQUELS LE PROGRAMME INTERVIENT
 
@@ -2943,7 +2853,6 @@ En 2025, les effectifs sont en légère diminution sur l’action 11, passant de
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -2976,7 +2885,6 @@ La réalisation de cette mission implique une capacité :
 - analyse ; la DNGCD s’est dotée d’une capacité d’établir et surtout d’analyser des situations de surface pour être en capacité de détecter le plus en amont possible les comportements suspects en mer grâce à une structure spécifique, le centre d’analyse des situations de surface (CNASS) ; elle participe aussi avec ses partenaires nationaux ou européens au développement d’outils informatiques utilisant les technologies de l’IA et du data mining ;
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 - d’intervention ; la DNGCD dispose de personnels spécialisés et qualifiés, d’équipements performants et de moyens juridiques efficaces qui lui permettent de mener à bien sa mission de protection des frontières
 
@@ -3009,7 +2917,6 @@ a) La gestion de la crise migratoire dans le PDC
 La DNGCD engage régulièrement ses moyens aériens et navals dans les opérations de surveillance des départs et d’accompagnement ou de secours aux migrants dans le Pas-de-Calais dans le but soit de réaliser de la surveillance des flux, soit de sécuriser au maximum la traversée.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 b) La protection de l’environnement maritime
 
@@ -3042,7 +2949,6 @@ Depuis le 1er janvier 2020, le programme 354 regroupe :
 - d’autre part, les crédits de fonctionnement et d’investissement du réseau des préfectures, des sous-préfectures, des SGAR, des directions départementales interministérielles (DDI) et des directions régionales
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 (DR) sous l’autorité des préfets en France métropolitaine et dans les départements, régions, collectivités uniques d’outre-mer, les hauts commissariats et les administrations supérieures et la préfecture de police pour le département des Bouches-du-Rhône.
 
@@ -3075,7 +2981,6 @@ Depuis la création du programme 354 en 2020, les crédits alloués à cette pol
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -3116,7 +3021,6 @@ S’agissant de la modernisation des infrastructures des CROSS, les crédits rel
 S’agissant de la transformation numérique, les projets phares financés dans le cadre du plan de relance sont l’espace numérique maritime (ENM) et la rénovation des données « Systèmes d’information ». A titre d’information, l’administration de la mer dispose d’une centaine d’applicatifs).
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 ### PROGRAMME P380 – Fonds d'accélération de la transition écologique dans les territoires
 
@@ -3151,7 +3055,6 @@ La mesure « transition écologique maritime » a été intégrée au programme 
 La répartition des crédits entre mesures résulte de l’application de critères définis par les différentes directions générales en charge du déploiement des mesures, permettant de définir une répartition équitable entre les régions au regard de leurs spécificités. Les programmations régionales définies par les services déconcentrés sur leurs BOP respectifs permettent de préciser les consommations attendues en fin d’année sur chaque mesure. La dernière enquête réalisée en juin 2025 sur toutes les programmations indique une prévision de consommation de 8,9 M€ en AE sur l’adaptation au recul du trait de côte et de 10 M€ pour la transition écologique maritime.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La programmation n’est pas effectuée en CP, les crédits étant fongibles et dont la consommation dépendra de la nature des projets financés.
 
@@ -3174,7 +3077,6 @@ La mesure d’accompagnement à la transition écologique maritime contribue au 
 Au-delà de ces deux mesures dédiées à la réalisation d’opérations spécifiques, le Fonds vert comprend également une ligne d’accompagnement en ingénierie, permettant de financer des études ou travaux de recherche en lien avec l’adaptation ou la préservation écologique des territoires. En synthèse, le programme accompagne la réalisation de projets à forte valeur environnementale dont les impacts sont transversaux et bénéficient à tous les territoires, y compris littoraux ou à proximité immédiate des espaces maritimes.
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 [1] https ://www.ecologie.gouv.fr/dossiers/fonds-vert-accelerer-transition-ecologique-territoires/cahiers-vous-accompagner-chacun
 
@@ -3199,7 +3101,6 @@ En vertu de l’article 8 de la loi n° 2010-237 du 9 mars 2010 de finances rect
 Les mers et océans couvrent 71 % de la planète. La plus grande majorité (couvrant 65 % du globe) sont dénommés « grands fonds », avec une profondeur supérieure à 200 m. La profondeur peut atteindre environ 11 000 m, mais l’essentiel des fonds se situent entre 200 m et 6 000 m. En dépit d’explorations menées depuis des décennies, les grands fonds marins sont très peu connus : moins de 3 % ont été explorés avec précision. Pourtant, ces fonds sont déjà vitaux pour l’économie mondiale, car les câbles qui y cheminent transportent 99 % des données intercontinentales. Les ressources y sont potentiellement immenses, minérales mais aussi biologiques. Toutefois, ces grands fonds, leur rôle dans le fonctionnement global des océans, leur biodiversité ou encore les ressources qu’ils recèlent restent très largement méconnus. Une accélération de l’exploration est un prérequis à la connaissance de ces milieux, à la qualification de leur potentiel et la mesure de leur fragilité. Le défi est donc avant tout celui de la connaissance scientifique des grands fonds marins, dernier espace inexploré de la planète. France 2030 soutient le développement de la connaissance scientifique des grands fonds marins en faisant émerger et en renforçant un pôle d’industriels français, compétitifs au niveau mondial, capable de fournir les engins et services nécessaires à cette exploration scientifique et partager les connaissances issues de ces explorations. A horizon 2030, les principales cibles sont les suivantes :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - 10 objets technologiques innovants développés et testés à la mer, parmi lesquels :
 

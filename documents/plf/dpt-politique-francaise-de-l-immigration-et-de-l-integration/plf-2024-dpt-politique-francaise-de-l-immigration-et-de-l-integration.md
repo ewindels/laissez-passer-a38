@@ -104,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique française de l'immigration et de l'intégration DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ### Présentation stratégique de la politique transversale
 
@@ -129,7 +128,6 @@ Un effort important est réalisé dans le cadre de la lutte contre l’immigrati
 Deux initiatives visant à contrôler davantage les flux de migration irrégulière peuvent être soulignées :
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française de l'immigration et de l'intégration DPT 9 -->
 
 - l’expérimentation, depuis l’été 2023, d’une « Force frontière » dans les Alpes-Maritimes et dans les Hautes-Alpes visant à un meilleur emploi des ressources disponibles ;
 
@@ -152,7 +150,6 @@ Concernant en particulier les bénéficiaires de la protection internationale (B
 Le droit d’asile est une exigence constitutionnelle, un engagement international au titre de la convention de Genève et une obligation du droit de l’Union européenne. Le système d’asile en France garantit l’examen impartial de la demande par un établissement public, l’Office français de protection des réfugiés et apatrides (OFPRA), sous le contrôle d’une juridiction spécialisée, la Cour nationale du droit d’asile (CNDA), il assure aux demandeurs d’asile un droit au maintien sur le territoire le temps de l’instruction de leur demande ainsi que, sous certaines conditions, une prise charge sociale sous la forme notamment d’une proposition d’hébergement et de l’allocation pour demandeur d’asile (ADA).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique française de l'immigration et de l'intégration DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Parmi les objectifs du plan d’action gouvernemental « garantir le droit d’asile et mieux maîtriser les flux migratoires » du 12 juillet 2017, figure celui d’améliorer le traitement des demandes d’asile et les conditions d’accueil des demandeurs. Il prévoit de ramener le délai global de traitement des demandes d’asile, de la présentation à la décision définitive, à six mois en moyenne.
 
@@ -181,7 +178,6 @@ Le DPT présente l’action des différents ministères qui, en assumant leurs m
 - garantir l’exercice du droit d’asile.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française de l'immigration et de l'intégration DPT 11 -->
 
 Ces trois axes sont déclinés en cinq objectifs, documentés par un choix d’indicateurs provenant des projets annuels de performance des différents programmes.
 
@@ -216,7 +212,6 @@ L’élaboration et la mise en œuvre de la politique d’intégration doit trou
 Au niveau régional, l’enjeu est la mise en place d’une politique plus lisible, adaptée à la réalité de chaque région et qui concentre les efforts des différents acteurs locaux en les fédérant autour d’objectifs communs. Le dialogue et la concertation en sont un préalable.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique française de l'immigration et de l'intégration DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ##### Une politique européenne
 
@@ -265,7 +260,6 @@ OBJECTIF DPT-2524 : Veiller au respect de la législation en matière d'entrée 
 OBJECTIF DPT-2303 : Adapter l'immigration régulière au contexte économique et social actuel
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique française de l'immigration et de l'intégration DPT 13 -->
 
 ##### AXE : Réussir l'intégration des personnes immigrées en situation régulière
 
@@ -280,7 +274,6 @@ OBJECTIF DPT-1432 : Réduire les délais de traitement des demandes d'asile
 OBJECTIF DPT-1431 : Renforcer l'efficience de la prise en charge des demandeurs d'asile dans les CADA
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique française de l'immigration et de l'intégration DPT Évaluation des crédits consacrés à la politique transversale PLF 2024 -->
 
 ### Évaluation des crédits consacrés à la politique transversale
 
@@ -344,14 +337,12 @@ OBJECTIF DPT-1431 : Renforcer l'efficience de la prise en charge des demandeurs 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Évaluation des crédits consacrés à la politique transversale Politique française de l'immigration et de l'intégration DPT 15 -->
 
 <!-- p. 17 -->
 
 # AXE 1 : Assurer une gestion adaptée et équilibrée des flux migratoires
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique française de l'immigration et de l'intégration DPT Assurer une gestion adaptée et équilibrée des flux migratoires PLF 2024 -->
 
 ### Présentation
 
@@ -372,7 +363,6 @@ Cet axe de politique publique recouvre deux objectifs :
 Pour remplir ces objectifs sont mis à contribution les programmes suivants : 111 – Amélioration de la qualité de l’emploi et des relations du travail, 150 – Formations supérieures et recherche universitaire, 151 – Français à l’étranger et affaires consulaires, 152 – Gendarmerie nationale, 176 – Police nationale, 183 – Protection maladie et 303 – Immigration et asile.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Assurer une gestion adaptée et équilibrée des flux migratoires Politique française de l'immigration et de l'intégration DPT 19 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -424,7 +414,6 @@ Précisions méthodologiques
 Source des données :
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique française de l'immigration et de l'intégration DPT Assurer une gestion adaptée et équilibrée des flux migratoires PLF 2024 -->
 
 Données administratives recueillies via le Système d'information sur le suivi de l'étudiant (SISE) – MESRI – Sous-direction des systèmes d'information et des études statistiques – SD– SIES
 
@@ -467,7 +456,6 @@ Source des données :
 Source : Direction des Français de l’étranger et de l’administration consulaire (DFAE) - Infocentre OSCAR et France Visas. Les données qui permettent le calcul de cet indicateur sont le nombre de visas et le nombre d’ ETPT dédiés à ces activités, tels qu’issus de l’infocentre OSCAR.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Assurer une gestion adaptée et équilibrée des flux migratoires Politique française de l'immigration et de l'intégration DPT 21 -->
 
 La lecture de cet indicateur suppose des précautions méthodologiques car il ne tient compte ni des spécificités du traitement des demandes en poste (type de documents délivrés, contexte local lié au risque migratoire ou sécuritaire, à la fraude documentaire, etc.), ni de la structure des équipes consulaires (télétravail potentiellement imposé par les confinements locaux, etc.). A noter que les cibles « visas » 2023, 2024 et 2025 sont calculées sur la base d’un effectif complet dans les services des visas.
 
@@ -512,7 +500,6 @@ Les cibles sur la période 2024-2026 sont fixées pour répondre à l’ambition
 Des mesures en faveur de l’attractivité sont inscrites dans la loi n° 2016-274 du 7 mars 2016 relative au droit des étrangers en France qui crée notamment la carte pluriannuelle « passeport talent ». D’une durée maximum de 4 ans, cette carte pluriannuelle est proposée dès la première année de séjour du chercheur étranger sur le territoire national (art. L. 313-20 du Code de l’entrée et du séjour des étrangers et du droit d’asile). Les décrets d’application sont entrés en vigueur le 1er novembre 2016. Cette évolution réglementaire, confortée par les messages d’ouverture portés par les autorités, devraient avoir des conséquences favorables à terme sur les recrutements de chercheurs étrangers.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique française de l'immigration et de l'intégration DPT Assurer une gestion adaptée et équilibrée des flux migratoires PLF 2024 -->
 
 La proportion d’étrangers dans les recrutements d’enseignants-chercheurs a connu une augmentation entre 2021 et 2022, qui peut s’expliquer par la sortie de la crise sanitaire liée au COVID-19.
 
@@ -549,7 +536,6 @@ Pour 2023, la prévision est établie à 7200, confortant la reprise des retours
 Pour 2024, la prévision est établie à 8000, confortant la reprise des retours et renvois aidés et des départs volontaires en 2023 et avec une amplification des éloignements aidés qui sera accompagnée par la refonte de l’aide au retour volontaire, pour la rendre plus incitative.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Assurer une gestion adaptée et équilibrée des flux migratoires Politique française de l'immigration et de l'intégration DPT 23 -->
 
 #### INDICATEUR DPT-2524-7951
 
@@ -606,7 +592,6 @@ Mode de calcul  : Moyenne des délais enregistrés dans les caisses primaires d
 Le délai moyen d’instruction des demandes d’AME a diminué, passant de 33 jours en 2021 à 28 jours en 2022. Cette trajectoire baissière devrait se poursuivre pour 2023 pour se stabiliser les années suivantes.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique française de l'immigration et de l'intégration DPT Assurer une gestion adaptée et équilibrée des flux migratoires PLF 2024 -->
 
 Ce résultat tient au renforcement des équipes dédiées à l’instruction des demandes d’AME qui a été opéré au regard du volume de dossiers à traiter et du temps nécessaire pour les instruire, compte tenu notamment des nouveaux contrôles induits par les mesures de lutte contre les détournements, entrées en vigueur en 2020. Ainsi, un quatrième pôle d’instruction des demandes d’AME a été mis en place au sein de la caisse primaire d’assurance maladie de Poitiers, afin de mobiliser des ressources supplémentaires pour le traitement des dossiers et contribuer au développement d’une meilleure expertise et à l’augmentation de la capacité de travail sur les dossiers d’AME.
 
@@ -640,7 +625,6 @@ Sous-indicateur 1 : Nombre total d’interventions sur la LTI par rapport au no
 Sous-indicateur 2 : Nombre d’interventions sur la LTI ayant conduit à PV par rapport au nombre total d’interventions en LTI
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Assurer une gestion adaptée et équilibrée des flux migratoires Politique française de l'immigration et de l'intégration DPT 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -679,7 +663,6 @@ Pour maintenir à la hausse le nombre de procédures réalisées à l’encontre
 Depuis le 1er janvier 2023, l’Office de lutte contre le trafic de migrants (OLTIM) remplace l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST) en renforçant sa dimension interministérielle et le pilotage opérationnel et stratégique. Placé sous l’autorité du directeur national de la police aux frontières, cet office rassemblera à terme des policiers, gendarmes, douaniers, fonctionnaires de la direction générale des finances publiques, de TRACFIN, du ministère de la Justice, de l’inspection du travail et de l’URSSAF, avec l’objectif de mieux partager les informations et renseignements criminels, d’intensifier la coopération nationale et internationale et de mieux identifier les flux financiers générés par ces trafics.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique française de l'immigration et de l'intégration DPT Assurer une gestion adaptée et équilibrée des flux migratoires PLF 2024 -->
 
 #### INDICATEUR DPT-2524-2691
 
@@ -712,7 +695,6 @@ En 2022, 43 889 dossiers ont fait l’objet d’un contrôle a priori et, parmi
 Pour l’année 2023, il a été demandé aux services de l’agent comptable de contrôler 14 % des dossiers. La cible pour 2024 et jusqu’en 2026 demeure fixée à 14 %, sachant que l’augmentation du volume des dossiers traités, comme cela est constaté ces dernières années, conduit en pratique à une augmentation du nombre de dossiers contrôlés.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Assurer une gestion adaptée et équilibrée des flux migratoires Politique française de l'immigration et de l'intégration DPT 27 -->
 
 #### INDICATEUR DPT-2524-2708
 
@@ -755,7 +737,6 @@ La prévision initiale visait une cible d’exécution de 55 % et ne tenait pas
 ##### Prévision 2024
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique française de l'immigration et de l'intégration DPT Assurer une gestion adaptée et équilibrée des flux migratoires PLF 2024 -->
 
 La disparition de la contrainte sanitaire, l’intensité des efforts diplomatiques et politiques en vue de renforcer la coopération avec les États de destination et les résultats obtenus en 2023 conduisent à envisager une augmentation de la cible qui est portée à 50 % en 2024.
 
@@ -793,7 +774,6 @@ Pour cet indicateur également, l’utilisation de données issues de WIKI’T, 
 # AXE 2 : Réussir l'intégration des personnes immigrées en situation régulière
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique française de l'immigration et de l'intégration DPT Réussir l'intégration des personnes immigrées en situation régulière PLF 2024 -->
 
 ### Présentation
 
@@ -814,7 +794,6 @@ Cet axe de politique publique recouvre deux objectifs :
 Pour remplir ces objectifs, le programme 104 - Intégration et accès à la nationalité française - est mis à contribution.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Réussir l'intégration des personnes immigrées en situation régulière Politique française de l'immigration et de l'intégration DPT 31 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -855,7 +834,6 @@ Base de données de l’Office français de l’immigration et de l’intégrati
 Depuis sa création en 2020, cet indicateur n’a jamais atteint la cible requise, pour des raisons reposant en partie sur des facteurs externes à l’OFII, l’inscription effective du signataire du CIR au service public de l’emploi local durant la durée du CIR relevant d’une démarche personnelle du signataire. A la suite de l’accord-cadre renouvelé en 2021 entre l’État, l’Office français de l’immigration et de l’intégration (OFII) et Pôle emploi (PE), et élargi au réseau de l’Union nationale des missions locales (UNML), du Conseil national handicap et emploi des organismes de placement spécialisés (CHEOPS/Cap emploi) et de l’Association pour l’emploi des cadres (APEC), une feuille de route nationale a été élaborée entre l’OFII et PE pour la mise en place d’actions telles que la participation du service public de l’emploi à la journée 4 de la formation civique obligatoire pour les étrangers primo-arrivants, le déploiement d’un outil de traduction «  Trad’emploi » équipant 47 000 conseillers Pôle emploi, ainsi que l’expérimentation d’actions d’aller-vers du SPE dans les directions territoriales de l’OFII, visant à l’inscription en ligne à Pôle emploi sur les plateformes d’accueil de l’OFII par des volontaires en service civique recrutés à cet effet et formés par Pôle emploi (avec des résultats intéressants en matière d’inscription des femmes primo-arrivantes).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique française de l'immigration et de l'intégration DPT Réussir l'intégration des personnes immigrées en situation régulière PLF 2024 -->
 
 Pour 2024, 2025 et 2026, il est donc proposé de conserver la cible à 75 %.
 
@@ -905,7 +883,6 @@ La baisse en 2022 du taux d’atteinte du niveau A1 s’explique en partie par l
 ##### Sous-indicateur 2 :
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Réussir l'intégration des personnes immigrées en situation régulière Politique française de l'immigration et de l'intégration DPT 33 -->
 
 La baisse en 2022 du taux de conformité aux exigences de la grille d’évaluation des modules de formation constaté pour les organismes audités s’explique en partie par le renouvellement des organismes retenus dans le cadre du nouveau marché et la montée en volume du nombre d’audits réalisés. Pour 2024, il est convenu d’atteindre le palier des 85 % des organismes ayant obtenu 15/20 lors des audits, qui ne sera pas atteint en 2023, et de le faire progresser de 5 % en 2025 afin de le stabiliser à 90 % en 2026.
 
@@ -948,7 +925,6 @@ L’objectif est une progression du taux de sortie positive sur la période.
 Le programme AGIR, inscrit aux politiques prioritaires du Gouvernement (PPG), a vocation à se substituer progressivement aux divers dispositifs d’intégration des BPI préexistants.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique française de l'immigration et de l'intégration DPT Réussir l'intégration des personnes immigrées en situation régulière PLF 2024 -->
 
 #### OBJECTIF DPT-2206 Offrir les conditions propices à une intégration réussie
 
@@ -998,7 +974,6 @@ La réduction des délais de traitement des décisions défavorables se poursuit
 # AXE 3 : Garantir l'exercice du droit d'asile
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique française de l'immigration et de l'intégration DPT Garantir l'exercice du droit d'asile PLF 2024 -->
 
 ### Présentation
 
@@ -1021,7 +996,6 @@ Cet axe de politique publique recouvre deux objectifs :
 Pour remplir ces objectifs sont mis à contribution les programmes suivants : 165 – Conseil d’État et autres juridictions administratives et 303 – Immigration et asile.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Garantir l'exercice du droit d'asile DPT 37 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -1074,7 +1048,6 @@ Source des données :
 Les données sont issues de l’infocentre des juridictions administratives et des logiciels de gestion des ressources humaines.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique française de l'immigration et de l'intégration DPT Garantir l'exercice du droit d'asile PLF 2024 -->
 
 Mode de calcul  :
 
@@ -1117,7 +1090,6 @@ Nombre d’affaires réglées devant la Cour nationale du droit d’asile au cou
 A la Cour nationale du droit d’asile, le nombre d’affaires réglées en 2022 par rapporteur est en baisse par rapport aux résultats observés en 2021. Cette évolution s’explique par le fait que la productivité de la Cour a été altérée par un taux de renvoi élevé dû à un mouvement de protestation des avocats ayant duré 5 mois en début d’année. Cet indicateur devrait se rapprocher progressivement de la cible fixée à compter de 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Garantir l'exercice du droit d'asile DPT 39 -->
 
 #### INDICATEUR DPT-1432-8952
 
@@ -1171,7 +1143,6 @@ Les données statistiques sont établies par le secrétariat Général de la Cou
 Mode de calcul  :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique française de l'immigration et de l'intégration DPT Garantir l'exercice du droit d'asile PLF 2024 -->
 
 Le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les décisions de la Cour nationale du droit d’asile, donnant une satisfaction partielle ou totale au requérant.
 
@@ -1222,7 +1193,6 @@ Le 2e indicateur permet d’évaluer la productivité annuelle des agents inst
 Le 3e indicateur traduit le délai moyen de traitement d’une demande d’asile en jours. La baisse du délai traduit une plus grande efficacité de l’établissement dans le traitement des demandes d’asile. Le délai de traitement, en réalisation, est aussi corrélé à l’âge du stock, dépendant lui-même des modalités de gestion du stock par l’opérateur. Le traitement d’un stock de dossiers, en particulier lorsqu’il est ancien, tend à allonger mécaniquement le délai moyen de traitement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Garantir l'exercice du droit d'asile DPT 41 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1255,7 +1225,6 @@ Précisions méthodologiques
 Cet indicateur ne comprend pas les personnes qui, bien qu’elles ne soient plus en cours de demande d’asile, sont autorisées à se maintenir temporairement dans les lieux d’hébergement, conformément à l’article R. 552-13 du code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA). Il s’agit des personnes ayant obtenu le statut de réfugié ou la protection subsidiaire et des déboutés du droit d’asile. Ces personnes ont été exclues du champ de l’indicateur parce qu’elles ne relèvent plus de la demande d’asile, même si elles peuvent continuer à se maintenir temporairement dans un hébergement dédié aux demandeurs d’asile.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique française de l'immigration et de l'intégration DPT Garantir l'exercice du droit d'asile PLF 2024 -->
 
 Source des données :  DNA (dispositif national d’accueil) géré par l’Office français de l’immigration et de l’intégration (OFII) et prévisions de la direction de l’asile.
 
@@ -1302,7 +1271,6 @@ La mise en œuvre de ces différents leviers permettra d’augmenter le nombre d
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Garantir l'exercice du droit d'asile DPT 43 -->
 
 Précisions méthodologiques
 
@@ -1341,7 +1309,6 @@ La cible est ainsi fixée à 86 % en 2024, à 87 % en 2025 et 91 % en 2026
 # Présentation des crédits par programme
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P303 – Immigration et asile
 
@@ -1378,7 +1345,6 @@ Le droit d’asile participe des valeurs auxquelles notre tradition républicain
 L’Office français de protection des réfugiés et apatrides (OFPRA) puis, en cas de recours, la Cour nationale du droit d’asile (CNDA) relevant du programme 165 « Conseil d’État et autres juridictions administratives » de la mission « Conseil et contrôle de l’État », instruisent les demandes d’asile. Par ailleurs, l’Office français de l’immigration et de l’intégration (OFII) est chargé de l’appariement des bénéficiaires et des places du dispositif national d’accueil (DNA) des demandeurs d’asile.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 47 -->
 
 Les crédits relevant de cette action permettent de financer l’accueil et l’hébergement des demandeurs d’asile éligibles (en centre d’accueil pour demandeurs d’asile (CADA) ou en hébergement d’urgence pour demandeurs d’asile (HUDA)). Ils permettent aussi de financer l’hébergement temporaire de personnes vulnérables qui ont récemment obtenu une protection internationale et qui ne peuvent plus continuer à être hébergés dans des lieux d’hébergement pour demandeurs d’asile (places de centres provisoires d’hébergement pour réfugiés (CPH) ou d’autres dispositifs d’hébergement analogues dédiés à ce public)[1].
 
@@ -1405,7 +1371,6 @@ Néant
 ##### Exécution 2022
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 À la suite de l’invasion de l’Ukraine par les forces armées russes le 24 février 2022, le Conseil de l’Union européenne a décidé d’actionner le dispositif exceptionnel de protection temporaire pour faire face aux déplacements des populations dans les pays membres de l’Union. Ce dispositif vise à octroyer aux personnes concernées une protection internationale immédiate à laquelle sont associés un certain nombre de droits, évitant ainsi la saturation des dispositifs d’asile nationaux.
 
@@ -1452,7 +1417,6 @@ En 2023, ces dépenses sont financées par le dégel des deux programmes de la m
 [1] Les 11 768 places d’hébergement pour réfugiés qui étaient inscrites sur l’action 15 du programme 104 (118,7 M€ en LFI 2023) ont été transférées sur l’action 02 du programme 303. Ces places représentent en effet des sas de sorties du dispositif national d’accueil des demandeurs d’asile dont elles sont devenues une extension permanente. Elles permettent à ce titre de prolonger de quelques mois l’accompagnement des bénéficiaires d’une protection internationale vers le logement ou vers une autre solution d’hébergement dès lors que ces personnes ne sont plus autorisées à se maintenir dans leur lieu d’hébergement pour demandeurs d’asile. Ce transfert permet ainsi de regrouper l’ensemble des places d’hébergement du dispositif national d’accueil au sein de l’action 02 du programme 303. Les autres crédits de l’action 15 du programme 104 (3,3 M€ en LFI 2023) ont été transférés sur l’action 12 « Intégration des étrangers primo-arrivants » du programme 104. Ce transfert permet d’achever de regrouper sur l’action 12 tous les crédits hors hébergement du programme 104 destinés à la prise en charge des réfugiés vulnérables (21,5  M€ avaient déjà été transférés en PLF 2022).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 49 -->
 
 ##### Action 03 – Lutte contre l’immigration irrégulière
 
@@ -1485,7 +1449,6 @@ Le responsable du programme est le directeur général des étrangers en France.
 Les politiques portées par le programme 303 « immigration et asile » sont mises en œuvre par les services des préfectures et notamment les services de l’immigration et de l’intégration (SII), les directions régionales des entreprises de la concurrence de la consommation du travail et de l’emploi (DIRRECTE), l’office français de protection des réfugiés et apatrides (OFPRA), l’office français de l’immigration et de l’intégration (OFII), ainsi que par le réseau des ambassades et consulats.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### SUIVI DES CRÉDITS LIES À LA LUTTE CONTRE L’EPIDEMIE DE COVID-19
 
@@ -1518,7 +1481,6 @@ Des dépenses exceptionnelles ont été prises en charge en 2020 dans le cadre d
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 51 -->
 
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
@@ -1541,7 +1503,6 @@ L’action 11 porte le financement de l’office français de l’immigration et
 Concernant l’accueil et l’accompagnement des étrangers dont l’obtention d’un premier titre de séjour leur donnant vocation à séjourner durablement en France ou l’obtention du statut de réfugié bénéficiaire de la protection internationale, l’étranger primo-arrivant s’engage dans un parcours personnalisé d’intégration républicaine, concrétisé par la signature d’un contrat d’intégration républicaine (CIR) sur les plateformes de l’OFII qui en constitue une première étape. Construit dans l’objectif de réunir les conditions d’une intégration réussie, le CIR comprend, outre un entretien d’orientation, des cours de langue française et une formation civique. Le comité interministériel à l’intégration (C2I) du 5 juin 2018 a arrêté une série de mesures en faveur de l’intégration des étrangers primo-arrivants comprenant notamment le doublement des cours de langue et de formation civique ainsi que la mise en place d’un entretien de bilan de fin de CIR. La loi  pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie du 10 septembre 2018 a renforcé ce parcours d’intégration, notamment par la mise en place d’un conseil en orientation professionnelle et d’un accompagnement destiné à favoriser l’insertion professionnelle de l’étranger, en association avec le service public de l’emploi.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 Le renouvellement des marchés publics de formation civique et linguistique en 2022 a permis d’intégrer de nouvelles améliorations notamment : une évaluation plus fine du niveau de langue confiée à des professionnels, des parcours de formation linguistique renforcés en faveur des non-lecteurs/non scripteurs, une certification linguistique jusqu’au niveau B1 du CECRL, une plus grande fluidité vers les niveaux A2 et B1 de l’OFII, avec un doublement du forfait B1, le recentrage de la 4e journée de formation civique sur l’insertion professionnelle.
 
@@ -1566,7 +1527,6 @@ L’insertion professionnelle est en effet un élément essentiel de l’autonom
 À cet égard, la dimension territoriale de l’insertion professionnelle des étrangers a été réaffirmée par le comité interministériel à l’intégration (C2I) du 5 juin 2018. Le comité interministériel à l’immigration et à l’intégration (C3I) du 6 novembre 2019 a renforcé le volet emploi de cet accueil en faisant figurer parmi les 20 mesures de son plan d’action une orientation relative, d’une part, à la clarification et à l’accompagnement des primo-arrivants dans les systèmes de reconnaissance des diplômes, de qualifications et de compétences professionnelles et, d’autre part, à l’insertion des femmes primo-arrivantes, qui sont particulièrement éloignées de l’emploi.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 53 -->
 
 L’appui aux territoires pour une meilleure prise en compte de cette politique interministérielle en direction des étrangers primo-arrivants et des réfugiés constitue un axe prioritaire et permet de développer les actions d’accompagnement à l’insertion professionnelle (formation linguistique à visée professionnelle notamment) et d’accompagnement global des primo-arrivants, en lien avec les acteurs du monde économique, ainsi que d’approfondir le partenariat avec les collectivités locales.
 
@@ -1585,7 +1545,6 @@ Les crédits alloués à l’action 12 permettront de consolider, d’une part, 
 Pour 2024, la direction de l’intégration et de l’accès à la nationalité (DIAN) de la DGEF priorise la réussite du déploiement d’AGIR, l’amélioration de l’insertion professionnelle des étrangers primo-arrivants, donc celle des formations linguistiques, notamment à visée professionnelle, ainsi que l’extension de la couverture territoriale des CTAI.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### Action 14 : Accès à la nationalité française
 
@@ -1616,7 +1575,6 @@ Les politiques portées par le programme 104 « Intégration et accès à la na
 ##### SUIVI DES CRÉDITS LIES À LA LUTTE CONTRE L’EPIDEMIE DE COVID-19
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 55 -->
 
 Néant
 
@@ -1651,7 +1609,6 @@ Sans objet
 Préciser les mesures exceptionnelles mises en œuvre, y compris leurs montants, le cas échéant.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P151 – Français à l'étranger et affaires consulaires
 
@@ -1687,7 +1644,6 @@ Le programme 151 contribue à la politique de l’immigration et de l’intégra
 En outre, le comité stratégique migrations, qui a réuni les ministres de l’Europe et des affaires étrangères et de l’Intérieur et des Outre-mer le 16 janvier dernier, a validé un plan d’action conjoint MEAE/MIOM afin de concilier les objectifs de contrôle sécuritaire et migratoire avec les enjeux de notre politique d’attractivité visant notamment à renforcer notre compétitivité. Le rapport Hermelin portant sur la politique de délivrance des visas est venu compléter cette réflexion avec une série de recommandations visant à assurer un meilleur traitement des publics prioritaires de notre politique d’attractivité.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 57 -->
 
 Effectuée en poste par les moyens en personnels mis en œuvre par le programme 151, l’instruction des demandes de visa s’inscrit dans le cadre d’un processus de nature européenne et d’une action interministérielle. Par la diversité des types de visas délivrés et des motifs de séjours, elle concerne des domaines aussi variés que le tourisme, l’économie et l’emploi, l’éducation nationale et l’enseignement supérieur, la jeunesse et les sports, l’immigration et d’une façon générale la politique extérieure de la France.
 
@@ -1727,7 +1683,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
@@ -1770,7 +1725,6 @@ Les crédits correspondent à une partie des dépenses de fonctionnement de la D
 Le programme 216 « Conduite et pilotage des politiques de l’intérieur » porte les fonctions de pilotage du ministère de l’intérieur au travers des activités d’état-major, d’expertise, de conseil et de contrôle qu’il assure. Il veille à la cohérence du soutien apporté par les fonctions support à dimension transversale exercées par le secrétariat général, assurant une gestion mutualisée de différentes prestations au profit des directions et services du ministère. Il regroupe l’ensemble des crédits relatifs aux affaires juridiques et contentieuses du ministère ainsi que ceux du fonds interministériel de prévention de la délinquance (FIPD).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 59 -->
 
 La stratégie pour 2024 est structurée autour de quatre axes :
 
@@ -1809,7 +1763,6 @@ Le responsable du programme est le secrétaire général du ministère de l’in
 ##### SUIVI DES CRÉDITS LIES À LA LUTTE CONTRE L’EPIDEMIE DE COVID-19
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### RAS
 
@@ -1847,7 +1800,6 @@ La mise en œuvre des programmes 140 et 141, placés sous la responsabilité du 
 Les centres académiques pour la scolarisation des élèves allophones nouvellement arrivés et des enfants issus de familles itinérantes et de voyageurs (CASNAV) apportent, sous l’autorité des recteurs et des DASEN, leur expertise pédagogique aux établissements qui scolarisent des élèves allophones nouvellement arrivés (EANA).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 61 -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1882,7 +1834,6 @@ La présence d’élèves réfugiés ukrainiens s’est maintenue à un niveau �
 L’impact sur les moyens mobilisés a donc perduré pour cette année scolaire. Des problématiques spécifiques liées à cette population (traumatismes psychologiques, désir initial de retour rapide en Ukraine) ont eu pour conséquence une entrée plus tardive dans l’apprentissage du français. Ce constat justifie le maintien d’un apprentissage renforcé du français langue seconde pour ces élèves au-delà de la première année de scolarisation en France.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 <!-- tableau id=p062-t198 pages=62 -->
 - **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans les premier et second degrés au cours des six dernières années :
@@ -1908,7 +1859,6 @@ NSA : non scolarisés antérieurement
 Les nouvelles modalités d’enquête pour l’année 2016 - 2017 permettent de distinguer le mode d’accompagnement (UPE2A = 12h/semaine minimum ; module de suivi = moins de 12h/semaine). En raison de la crise sanitaire, l’enquête 2019-2020 n’a pas pu être menée.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 63 -->
 
 #### PROGRAMME P141 – Enseignement scolaire public du second degré
 
@@ -1946,7 +1896,6 @@ Les centres académiques pour la scolarisation des élèves allophones nouvellem
 ##### PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 Enseignement scolaire public du premier degré (140) et Enseignement scolaire public du second degré (141)
 
@@ -1979,7 +1928,6 @@ La présence d’élèves réfugiés ukrainiens s’est maintenue à un niveau �
 L’impact sur les moyens mobilisés a donc perduré pour cette année scolaire. Des problématiques spécifiques liées à cette population (traumatismes psychologiques, désir initial de retour rapide en Ukraine) ont eu pour conséquence une entrée plus tardive dans l’apprentissage du français. Ce constat justifie le maintien d’un apprentissage renforcé du français langue seconde pour ces élèves au-delà de la première année de scolarisation en France.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 65 -->
 
 <!-- tableau id=p065-t186 pages=65 -->
 - **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans les premier et second degrés au cours des six dernières années :
@@ -2005,7 +1953,6 @@ NSA : non scolarisés antérieurement
 Les nouvelles modalités d’enquête pour l’année 2016 - 2017 permettent de distinguer le mode d’accompagnement (UPE2A = 12h/semaine minimum ; module de suivi = moins de 12h/semaine). En raison de la crise sanitaire, l’enquête 2019-2020 n’a pas pu être menée.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P230 – Vie de l'élève
 
@@ -2039,7 +1986,6 @@ Le dispositif s’articule autour de 3 axes :
 - la connaissance du fonctionnement et des attentes de l’école vis-à-vis des élèves et des parents afin de donner à ces derniers les moyens de mieux suivre la scolarité des enfants.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 67 -->
 
 #### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
@@ -2085,7 +2031,6 @@ Comme l’indique son intitulé, la politique financée par le programme 150 pou
 - en second lieu, ce programme vise au développement de la formation à la recherche, ainsi qu’à la constitution d’un potentiel national de recherche scientifique et technologique de niveau mondial, en symbiose avec les différents organismes de recherche.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 Le programme est structuré en neuf actions. Les trois premières déclinent l’architecture Licence Master Doctorat des formations dans le cadre de la construction de l’espace européen de l’enseignement supérieur. L’action de la recherche universitaire (action 17 du programme 150), couvre l’ensemble des champs thématiques de la recherche. Deux actions spécifiques concernent les bibliothèques et la diffusion des savoirs. Une action transversale porte sur l’immobilier (constructions, équipement, maintenance, sécurisation, entretien et fonctionnement courant des bâtiments). Une action support regroupe le pilotage, l’animation du système universitaire et la coopération internationale. Enfin, une action regroupe les subventions versées aux établissements d’enseignement supérieur privés.
 
@@ -2106,7 +2051,6 @@ En conséquence, la part d’étudiants étrangers en mobilité internationale d
 Les étudiants en mobilité internationale sont surreprésentés en université et en écoles de commerce  : près des deux tiers des étudiants en mobilité internationale sont inscrits à l’université contre six étudiants français sur dix et 15 % des étudiants en mobilité internationale sont en écoles de commerce contre 9 % des étudiants français.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 69 -->
 
 Les étudiants originaires d’Amérique retrouvent leur niveau de 2019-2020 (+5,9 % par rapport à l’an dernier), les étudiants originaire d’Afrique hors Maghreb et d’Asie-Océanie voient également leurs effectifs croître (respectivement +3,3 % et +1,9 %) tandis que le nombre d’étudiants mobiles originaires du Maghreb reste stable. Les étudiants marocains sont les étudiants en mobilité internationale les plus représentés en France (37 700, -3 %), devant les étudiants algériens (25 900, +1 %) et les Chinois (22 800, -8 %). Si la baisse d’effectifs est marquée pour les étudiants chinois, les mobilités d’étudiants provenant d’autres pays d’Asie reprennent sensiblement (+11 %), tous comme ceux d’Amérique du Nord (+15 %). Le contexte de reprise des mobilités post-covid présente donc un état contrasté en fonction des zones géographiques avec notamment une reprise plus lente depuis les pays de la zone indo-pacifique qui constituent la première des priorités pour maintenir la France dans le concert des grands pays d’attractivité malgré un relatif recul par rapport à des pays beaucoup plus offensifs (Allemagne, Australie, Canada, Pays du Golf, Turquie…).
 
@@ -2127,7 +2071,6 @@ et 2e pays non anglophone.
 Cette stratégie, que la crise du Covid-19 n’a pas remise pas en question, se fonde sur trois piliers, dont le troisième, consacré à l’accompagnement de la projection internationale des établissements d’enseignement supérieur français, est piloté par le ministère de l’Europe et des affaires étrangères, en collaboration avec le MESR et l’agence française de développement (AFD).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 Le premier pilier de cette stratégie consiste à améliorer l’accueil des étudiants en mobilité. Plusieurs axes d’amélioration ont été identifiés : facilité d’obtention des visas long séjour et des cartes de séjour, accès au logement, facilitation des démarches administratives à l’arrivée, intégration dans les communautés étudiantes, cours et accueil plurilingues dans les établissements, cours de français langue étrangère (FLE). Certains sujets, par nature interministériels, ont fait l’objet de travaux en étroite collaboration avec les ministères de l’intérieur et de l’Europe et des affaires étrangères. Des améliorations ont d’ores et déjà pu être obtenues : harmonisation des pièces justificatives pour obtenir un visa étudiant, simplification des démarches pour l’accueil des doctorants, dématérialisation de la validation du visa étudiant, intensification des relations entre les préfectures et les établissements pour créer des bureaux d’accueil, guichets uniques ou autres dispositifs adaptés.
 
@@ -2140,7 +2083,6 @@ La Stratégie « Bienvenue en France » fait l’objet d’une nouvelle impuls
 Quatre ans après le lancement de la stratégie Bienvenue en France, des exercices de bilan ont permis d’identifier de nouvelles pistes de travail qui font l’objet de groupes de travail transversaux (ministères, opérateurs, postes diplomatiques, établissements…) : logement, précarité, accueil des doctorants internationaux, offre de formation en anglais, préparation à l’arrivée des étudiants internationaux, formation à distance.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 71 -->
 
 ##### RESPONSABLE DU PROGRAMME, SERVICES ET OPÉRATEURS PARTICIPANT A CES ACTIONS
 
@@ -2157,7 +2099,6 @@ L’EPIC Campus France, sous tutelle du ministère de l’Europe et des affaires
 [1] Les étudiants étrangers en mobilité internationale sont des étudiants de nationalité étrangère titulaires d’un diplôme de fin d’études secondaires étranger ou d’un baccalauréat français à l’étranger (lycées du réseau de l’Agence pour l’enseignement français à l’étranger (AEFE).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P165 – Conseil d'État et autres juridictions administratives
 
@@ -2198,7 +2139,6 @@ Il est à noter également qu’en AE 2023 sont inscrits les renouvellements plu
 Le programme a pour finalité de veiller au respect du droit par l’administration, dans les relations que celle-ci entretient avec les administrés. Cette mission générale inclut : le jugement des différends opposant l’administration et les administrés, le conseil aux autorités publiques dans l’élaboration des projets de loi et d’ordonnance et des principaux projets de décrets, la réalisation d’études et d’expertises en matière juridique au profit de l’administration.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 73 -->
 
 ##### ACTION CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
@@ -2229,7 +2169,6 @@ Les décisions rendues sans audience (ordonnances) :
 - Soit en application du 5° de l’article R. 532-3 du CESEDA, lorsque le recours ne présente « aucun élément sérieux susceptible de remettre en cause la décision de l’Office français de protection des réfugiés et des apatrides », mais avec la possibilité pour le requérant de prendre connaissance des pièces du dossier, et après examen de ce dernier par un rapporteur.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 La CNDA est une juridiction nationale qui concentre la totalité du contentieux généré par les décisions de refus opposées par l’OFPRA aux demandeurs d’asile. Le taux de refus (d’environ 71 % en 2022), ainsi que le taux élevé de recours, contre ces décisions (plus de 81 % en 2022), placent la juridiction dans la dépendance directe des fluctuations d’activité de l’OFPRA et, d’une façon plus générale, du nombre d’étrangers demandeurs d’asile. La CNDA ne dispose donc d’aucun pouvoir d’autorégulation de son activité juridictionnelle, celle-ci étant la conséquence presque mécanique du nombre de demandeurs d’asile qui se présentent en France. Or, ce nombre est fluctuant et dépend des événements géopolitiques qui se produisent dans le monde.
 
@@ -2267,7 +2206,6 @@ Le relogement de la juridiction sur un site unique, dans les anciens locaux de l
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 75 -->
 
 Précisions :
 
@@ -2304,7 +2242,6 @@ Il en est de même s’agissant des personnes vivant en France et ressortissante
 Les personnes de nationalité étrangère ne vivant pas en France peuvent par ailleurs se voir accorder l’aide juridictionnelle dans les conditions de droit commun en application de conventions bilatérales ou accords multilatéraux conclus par la France et des États étrangers, tels l’accord européen sur la transmission des demandes d’assistance judiciaire conclu le 27 janvier 1977 dans le cadre du conseil de l’Europe, ou bien la convention de La Haye du 25 octobre 1980 tendant à faciliter l’accès international à la justice et conclue dans le cadre de la convention de La Haye relative au droit international privé.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 2° Selon la nature du contentieux :
 
@@ -2337,7 +2274,6 @@ L’action 01 « aide juridictionnelle » est mise en œuvre par l’administr
 L’action 02 est mise en œuvre au niveau déconcentré par les cours d’appel qui attribuent des crédits aux CDAD et aux CAD.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 77 -->
 
 #### PROGRAMME P354 – Administration territoriale de l'État
 
@@ -2368,7 +2304,6 @@ Depuis le 1er janvier 2020, le programme 354 regroupe :
 - D’autre part, les crédits de fonctionnement du réseau des préfectures, des sous-préfectures, des SGAR, des DDI et des DR sous l’autorité des préfets en France métropolitaine et dans les départements, régions, collectivités uniques d’outre-mer, les hauts commissariats et les administrations supérieures et la préfecture de police pour le département des Bouches-du-Rhône. Enfin, il porte également les crédits d’investissement dans les préfectures, sous-préfectures et hauts commissariats.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 Les moyens de fonctionnement de l’ensemble des services de l’État, placés sous l’autorité des préfets, sont désormais rassemblés autour d’un support budgétaire unique permettant de renforcer la cohérence et la lisibilité de l’action publique locale. Ce mouvement de mutualisation et de gestion interministérielle opéré depuis le 1er janvier 2020 participe de la construction du nouvel État territorial.
 
@@ -2399,7 +2334,6 @@ La direction des étrangers en France du ministère de l’intérieur et des out
 Dans un contexte migratoire en tension, les services des préfectures en charge des ressortissants étrangers ont fait l’objet de plusieurs plans de renfort en personnel depuis 2017. La mise en place de services de l’immigration et de l’intégration (SII), au sein des préfectures les plus confrontées aux flux migratoires, a marqué le renforcement de la professionnalisation des personnels des préfectures dans le domaine du droit des étrangers.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 79 -->
 
 Par ailleurs, plusieurs changements d’organisation sont intervenus ces dernières années dans une logique de spécialisation et de mutualisation à même d’améliorer la mise en œuvre des politiques d’immigration et d’intégration. Les plateformes d’accès à la nationalité française créées en 2013 et les guichets uniques d’accueil des demandeurs d’asile (GUDA) créés en 2015 ont été pérennisés. Sur ce modèle, des pôles régionaux métropolitains spécialisés pour le traitement de la procédure Dublin ont été mis en place fin 2018.
 
@@ -2428,7 +2362,6 @@ S’agissant des dépenses de personnels, deux plans de renfort spécifiques ont
 En 2023, la problématique de l’accueil des réfugiés ukrainiens a été intégrée dans l’analyse des moyens nécessaires des services séjours et asile des préfectures dès la dotation initiale.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P176 – Police nationale
 
@@ -2471,7 +2404,6 @@ Les montants de l’action 04 «  Police des étrangers et sûreté des transp
 La valorisation financière de la contribution du programme 176 à la politique transversale comprend, par ailleurs, la part correspondante des crédits de l’action 06 «  Commandement, ressources humaines et logistique  », suivant la clef de répartition adoptée dans le cadre de la comptabilité d’analyse des coûts. Elle valorise ainsi les fonctions de soutien qui ont pour finalité de contribuer à la réalisation de l’action 04 (commandement, études, gestion des ressources humaines, formation et soutien des personnels, gestion des moyens). Les crédits portent sur les dépenses de personnel (Titre 2) et hors dépenses de personnels (HT2).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 81 -->
 
 ##### RESPONSABLE DU PROGRAMME, SERVICES ET OPÉRATEURS PARTICIPANT A CES ACTIONS
 
@@ -2496,7 +2428,6 @@ Au 1er semestre 2023, 14 641 (+23,4 % par rapport au 1er semestre 2022) person
 Si les infractions les plus courantes en matière de situation irrégulière ont perdu leur caractère pénal en 2011, les autres incriminations ont néanmoins donné lieu à 18 683 mesures de garde à vue en 2022, soit 73 % du nombre total de personnes interpellées.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 - Direction des compagnies républicaines de sécurité :
 
@@ -2527,7 +2458,6 @@ L’efficacité de l’action de la PAF trouve son origine dans  :
 janvier 2023 et placé au sein de la DNPAF, remplace l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST). L’objectif d’améliorer la lutte contre les réseaux criminels transnationaux de passeurs de migrants sera poursuivi. Néanmoins, l’OLTIM renforce sa dimension interministérielle et le pilotage opérationnel et stratégique. Il rassemblera à terme des policiers, des gendarmes, des douaniers, des agents de la DGFIP, de TRACFIN, du ministère de la Justice, de l’inspection du travail et de l’URSSAF afin de mieux partager les informations et renseignements criminels, d’intensifier la coopération nationale et internationale, notamment avec les pays source et de transit et de mieux identifier les flux financiers générés par ces trafics.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 83 -->
 
 Sous sa direction officie l’unité de coordination opérationnelle de la lutte contre le trafic et l’exploitation des migrants (UCOLTEM) qui a en charge l’exploitation et la collecte du renseignement criminel au niveau national et international et est le point d’entrée de la coopération internationale en matière de lutte contre l’immigration irrégulière.
 
@@ -2544,7 +2474,6 @@ En raison du renforcement des moyens techniques et humains à la frontière fran
 L’unité de recherches opérationnelles franco-britannique (URO), créée en novembre 2020 et basée à Coquelles, traite du renseignement opérationnel destiné à prévenir les départs et identifier les individus susceptibles de se livrer à des actes criminels liés au trafic de migrants organisant les traversées maritimes de part et d’autre de la Manche. Participent également à cette unité la Belgique, l’Allemagne, les Pays-Bas et Europol.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 La présence d’observateurs britanniques au sein des unités en charge du contrôle de la frontière côtière française avec le Royaume-Uni est un instrument supplémentaire pour maîtriser les flux irréguliers. Cette unité a contribué depuis lors, par les informations recueillies et transmises aux services judiciaires, au démantèlement de 18 filières et à l’interpellation de 81 trafiquants de migrants, en plus d’une production écrite dense et largement partagée avec les antennes et détachements OLTIM.
 
@@ -2567,7 +2496,6 @@ Afin d’améliorer le niveau d’expertise des enquêteurs de la sécurité pub
 Les services de la police nationale portent une attention particulière aux départements et collectivités d’outre-mer, dont certains s’avèrent confrontés à des formes spécifiques de délinquance, liées aux réseaux d’immigration clandestine ainsi qu’aux trafics de stupéfiants et d’armes.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 85 -->
 
 Une réorganisation des services de police a été opérée entre janvier 2020 et janvier 2022 dans les principaux territoires ultra-marins (Guyane, Mayotte, Nouvelle-Calédonie, Réunion, Guadeloupe, Martinique et Polynésie-Française). Elle vise à regrouper au sein d’une même direction territoriale (DTPN) cinq directions d’emploi  : la sécurité publique, la police aux frontières, la police judiciaire, le renseignement et la formation ainsi qu’un service de gestion des ressources et un état-major. Les services territoriaux de la police aux frontières au sein des DTPN sont souvent le premier maillon de la chaîne des services en charge de combattre ces filières et ces trafics.
 
@@ -2592,7 +2520,6 @@ La direction nationale du renseignement territorial (DNRT, direction à part ent
 Au titre de la lutte contre la radicalisation et la prévention du terrorisme, les services départementaux du renseignement territorial travaillent en collaboration avec les services préfectoraux dans l’établissement des dossiers relatifs aux obligations de quitter le territoire français (OQTF) ou les arrêtés préfectoraux de reconduite à la frontière (APRF). A l’échelon central, la DNRT analyse la faisabilité des arrêtés ministériels d’expulsion (APE), sur demande ou d’initiative, et rédige des interdictions administratives du territoire (IAT). En 2022, le renseignement territorial a proposé 25 AME (22 en 2021) et 38 IAT (50 en 2021).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### 2) Une activité constante :
 
@@ -2626,7 +2553,6 @@ L’action de la Gendarmerie nationale a pour objet principal d’assurer la pai
 La gendarmerie nationale contribue donc à la politique française de l’immigration et de l’intégration à travers l’axe stratégique du DPT « assurer une gestion adaptée et équilibrée des flux migratoires ».
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 87 -->
 
 ##### CONTRIBUTION DU PROGRAMME À LA POLITIQUE française de l’immigration et de l’intégration
 
@@ -2662,7 +2588,6 @@ En Outre-mer, en revanche, l’action de la gendarmerie a conduit au contrôle d
 Cette action est menée dans un cadre interministériel, tant sur mer (à Mayotte) que sur terre (en Guyane, à Mayotte, en Guadeloupe et en Martinique). Ainsi, afin de renforcer le contrôle des flux et faire ainsi face aux atteintes à la souveraineté nationale, les effectifs ultra-marins de la gendarmerie ont été renforcés de +27 ETP en 2021 dont +19 pour Mayotte, +4 ETP en 2022 et +24 ETP en 2023 (hors plan 200 brigades)).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 A Mayotte notamment, plusieurs mesures peuvent être relevées :
 
@@ -2685,7 +2610,6 @@ Afin d’étendre son réseau de spécialistes, la gendarmerie nationale a mis e
 - sur la thématique de l’immigration irrégulière : depuis 2021, la formation de formateurs relais en immigration irrégulière (FRIIR) est dispensée par la gendarmerie nationale. Ces nouveaux formateurs ont vocation à former des enquêteurs en immigration irrégulière (EIIR) tout en constituant un niveau régional de « sachant ». L’objectif est ainsi de densifier le maillage territorial des militaires formés au contrôle des étrangers quel que soit leur situation administrative. Afin de les accompagner dans cette mission, la gendarmerie est dotée d’une application de gestion et d’aide au traitement des étrangers (@Gate) inédite au sein des forces de sécurité intérieure françaises.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 89 -->
 
 Le contexte actuel (lutte contre le terrorisme, pression migratoire que connaît l’espace Schengen sur ses frontières extérieures, organisation de grands événements internationaux) induit pour la gendarmerie la continuité du renforcement de son action dans la mission de surveillance aux frontières se traduisant :
 
@@ -2704,7 +2628,6 @@ Au niveau central, la coordination de la lutte contre les filières d’immigrat
 Par définition, ces infractions ne concernent pas les ressortissants d’États-tiers à l’UE, mais ceux-ci peuvent néanmoins être concernés via la délivrance d’autorisations de travail dans un État de l’UE qui permet ensuite à leur employeur de les insérer dans des mécanismes de détachement intra-européen frauduleux (ex. d’entreprises de travailleurs saisonniers dans le secteur agricole). Cette typologie d’infraction fait l’objet de l’attention d’EUROPOL, plusieurs États-Membres étant concernés par le sujet.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 Par ailleurs, la dématérialisation des formalités d’introduction de la main d’œuvre étrangère (hors UE) via les plateformes en ligne pilotées par la direction générale des étrangers en France (DGEF) ouvre une fenêtre de vulnérabilité nouvelle : le détournement du système, par le biais de fausses déclarations et attestations difficiles à contrôler, permet l’entrée régulière de candidats à l’immigration, dans l’optique d’un maintien irrégulier ou d’exploitation par le travail. À la suite de la détection de cas de fraudes, notamment en provenance des pays du Maghreb, une approche commune avec la DGEF, et plus spécifiquement la plateforme chargée du travail saisonnier, a permis à l’OCLTI d’orienter les contrôles menés dans le cadre des « Joint Action Days » européens dédiées à la traite des êtres humains (TEH) en vue de l’exploitation par le travail, via le ciblage d’opérateurs économiques présentant des facteurs de risque particuliers en la matière.
 
@@ -2729,7 +2652,6 @@ A ce jour, les signalements en la matière demeurent anecdotiques et ne mettent 
 [2] Ainsi de l’association « Vies de Paris », qui sous couvert d’aide aux travailleurs sans papiers avait mis en place à leur détriment un vaste système d’exploitation et d’escroquerie à la formation et à la domiciliation ; les dirigeants sont condamnés en juin 2022 par le tribunal correctionnel de Paris qui prononce la dissolution de l’association dont les locaux avaient été fermés par décision administrative.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 91 -->
 
 #### PROGRAMME P183 – Protection maladie
 
@@ -2772,7 +2694,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T2,
 Toute précision méthodologique sur le calcul de la participation financière du programme est souhaitable
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 Les montants indiqués ci-dessus regroupent le financement des trois sous-actions de l’action « Aide médicale de l’État » (AME) :
 
@@ -2809,7 +2730,6 @@ Du point de vue des intéressés, les conventions de sécurité sociale permette
 Pour ce qui concerne l’exercice d’une activité économique en France par un ressortissant étranger qui y est habilité, la législation française a vocation à s’appliquer : le ressortissant étranger contribue au système social sur les revenus tirés de son activité en France, y réside et perçoit, en contrepartie, les prestations sociales. Par ailleurs, les ressortissants étrangers admis régulièrement pour des raisons autres que touristiques à séjourner en France peuvent prétendre à certaines prestations sociales versées sur un principe de résidence légale, indépendamment de tout exercice d’une activité économique (notamment pour les étudiants, membres de famille et pensionnés).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 93 -->
 
 Depuis le 1er janvier 2020, les droits à l’assurance maladie sont maintenus sur une période de six mois après l’expiration des titres de séjour et attestations de demande d’asile des assurés. Ainsi, à l’expiration d’un document de séjour, les droits restent maintenus pour un délai raisonnable permettant l’accomplissement des démarches de renouvellement de titres sans rupture dans l’accès aux soins.
 
@@ -2834,7 +2754,6 @@ Au moment de l’ouverture des droits, les organismes de sécurité sociale cont
 - les ressources. Pour ce qui concerne les ressortissants étrangers bénéficiaires de prestations sous condition de ressources, il s’agit pour l’essentiel d’appréhender l’intégralité des ressources qu’ils ont perçues en France ou à l’étranger ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 - l’identité et lutter contre la fraude documentaire. Pour ce qui concerne les ressortissants étrangers, il s’agit de vérifier l’identité et l’état civil de la personne ainsi que la régularité de son séjour.
 
@@ -2869,7 +2788,6 @@ Les premiers contrôles sont réalisés au moment de l’ouverture des droits. L
 Une fois le droit accordé, le titre d’admission à l’AME est remis en mains propres, permettant de confronter le titulaire du titre à la photo transmise.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 95 -->
 
 Le service du contrôle médical de l’assurance maladie peut être sollicité pour accorder la prise en charge de certains soins. En effet, l’article 264 de la loi de finances pour 2020 prévoit que le bénéfice de certaines prestations, programmées et non urgentes, pour les majeurs, est soumis à un délai d’ancienneté à l’AME, fixé à neuf mois. Dans les cas où un défaut de prise en charge pourrait entraîner, pour le bénéficiaire, des conséquences vitales ou graves et durables, il peut néanmoins être dérogé à ce délai d’ancienneté après accord du service du contrôle médical de l’assurance maladie.
 
@@ -2896,7 +2814,6 @@ Les dépenses de « soins urgents » sont soumises à une demande préalable d
 Ces contrôles sont renforcés dans le cadre du projet de centralisation du traitement des factures de «  soins urgents ». Ainsi, à fin juin 2020, le contrôle et la liquidation des factures de « soins urgents » de l’ensemble de la métropole sont assurés par les caisses de Paris et de Calais. 10 % des dossiers sont ainsi contrôlés, en aléatoire ou ciblés sur les plus forts montants. Le rattachement des caisses d’outre-mer s’est effectué en 2021.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### RESPONSABLE DU PROGRAMME, SERVICES ET OPÉRATEURS PARTICIPANT A CES ACTIONS
 
@@ -2931,7 +2848,6 @@ Pour éviter les ruptures de droits et de prise en charge durant la crise sanita
 Par ailleurs, le périmètre des soins urgents a été élargi aux transports sanitaires des personnes concernées des centres d’hébergement COVID vers les établissements de santé. Le recours aux soins urgents a également été facilité en permettant aux établissements de santé de facturer directement en soins urgent sans faire une demande d’AME au préalable.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 97 -->
 
 L’impact de ces mesures exceptionnelles, ainsi que l’impact de la crise sur le recours aux soins (AME et soins urgents) fait l’objet d’un suivi régulier. Néanmoins, l’estimation des évolutions du coût est délicate à réaliser compte tenu de la mise en œuvre concomitante de plusieurs mesures de renforcement des contrôles sur l’AME.
 
@@ -2946,7 +2862,6 @@ Néanmoins, pour les personnes en provenance d’Ukraine dont les droits ne sont
 Les effets de cette mesure ne sont pas encore estimés à ce jour, mais devraient en tout état de cause avoir un impact limité sur les dépenses de soins urgents.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P124 – Conduite et soutien des politiques sanitaires et sociales
 
@@ -2984,7 +2899,6 @@ Par ailleurs, en gestion 2022, des agents ont été recrutés dans les services 
 Aucun crédit de l’action 21 du programme 124 pour le DPT « politique française de l’immigration et de l’intégration » n’a vocation à apparaître en LFI 2023, ni en PLF 2024. Les crédits de l’exécution 2022 de l’action 21 couvrent les rémunérations des agents recrutés en renforts pour l’accompagnement des déplaces ukrainiens. Les autorisations et compensations à ce titre ont été autorisées pour les gestions 2022 et 2023. Aucun crédit n’apparait donc dans une loi de finances initiale.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 99 -->
 
 ##### CONTRIBUTION DU PROGRAMME À LA POLITIQUE française de l’immigration et de l’intégration
 
@@ -3013,7 +2927,6 @@ Toute précision méthodologique sur le calcul de la participation financière d
 Dans le prolongement de la gestion 2022, afin de mettre en œuvre la politique interministérielle d’accueil et d’hébergement des déplacés ukrainiens, des agents sont recrutés au sein des DDETS et des DREETS en 2023. L’enveloppe des crédits de masse salariale 2023 pour assurer la rémunération de ces renforts temporaires est estimée à environ 4,5 M€.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P147 – Politique de la ville
 
@@ -3054,7 +2967,6 @@ A ce titre, le programme 147 se rattache à l’axe 2 de la politique transversa
 La contribution du programme 147 de la mission « Cohésion des territoires » se situe aux franges de la politique d’intégration.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 101 -->
 
 <!-- tableau id=p101-t142 pages=101 -->
 - **Titre** : La population étrangère représente 21,8 % de la population totale des quartiers prioritaires.
@@ -3094,7 +3006,6 @@ Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction 
 Les habitants des QPV font toujours face à des difficultés multiples : sociale, économique, taux de chômage élevé, sur-occupation des logements ou encore isolement des personnes âgées. Ces difficultés, qui ont été exacerbées par la crise sanitaire, sont particulièrement fortes pour les jeunes, les femmes, les étrangers et les immigrés.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 La crise sanitaire liée à l’épidémie de Covid-19 a particulièrement touché les quartiers prioritaires de la politique de la ville. Afin de répondre aux besoins des habitants de ces quartiers, de nouveaux dispositifs ont été créés en 2020 et reconduits chaque année depuis, notamment « quartiers d’été », « quartiers solidaires » et « vacances apprenantes ».
 
@@ -3142,7 +3053,6 @@ Le programme 111 « Amélioration de la qualité de l’emploi et des relations
 ##### CONTRIBUTION DU PROGRAMME À LA POLITIQUE française de l’immigration et de l’intégration
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme 103 DPT -->
 
 La contribution du programme 111 à la politique française de l’immigration et de l’intégration s’inscrit principalement sous l’angle de la lutte contre le travail illégal, dans le cadre d’une action spécifique du programme, l’action 04 – « lutte contre le travail illégal », principalement mise en œuvre par les services des directions régionales de l’économie, de l’emploi, du travail et des solidarités – DREETS. Cette action sous-tend l’action de l’inspection du travail, dont les crédits de rémunération et les moyens de fonctionnement sont portés désormais par le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » de la mission « travail et emploi ».
 
@@ -3165,7 +3075,6 @@ Outre son effet indirect sur les flux migratoires, la lutte contre le travail il
 L’objectif des interventions des inspecteurs du travail est de rétablir les travailleurs en situation irrégulière dans leurs droits notamment en termes de rémunération et de conditions de travail et/ou rupture du contrat de travail.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 En effet, la participation des agents de l’inspection du travail à ce type d’action est marquée par une triple particularité :
 
@@ -3201,7 +3110,6 @@ La responsabilité du programme incombe au directeur général du travail. Il s�
 La politique d’hébergement et d’accès au logement des personnes sans abri ou mal logées, soutenue par le programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables », vise à permettre l’accès au logement tout en garantissant une réponse aux situations d’urgence qui soit la plus adaptée aux besoins. Cette politique s’inscrit dans un contexte où la demande de mise à l’abri exprimée demeure très élevée en raison de la crise économique et l’intensité des flux migratoires observés en France ces dernières années.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme 105 DPT -->
 
 Fondée sur les principes d’égalité de traitement, d’inconditionnalité de l’accueil et de continuité de la prise en charge, cette politique vise à :
 
@@ -3237,7 +3145,6 @@ De plus, le programme 177 finance, à hauteur de 100 000 €, un opérateur (l
 L’objectif de l’action est de mettre en adéquation les besoins de logements de réfugiés statutaires ou bénéficiant de la protection subsidiaire actuellement hébergés avec une offre de logements disponibles dans toute la France, dans le cadre d’une plateforme nationale pour le logement des réfugiés.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 Ce dispositif participe à l’amélioration de la fluidité des dispositifs d’hébergement généralistes et spécialisés très saturés.
 
@@ -3264,7 +3171,6 @@ Cette prise en charge par défaut dans les dispositifs généralistes participe 
 Pour assurer la fluidité des parcs et permettre aux demandeurs d’asile et réfugiés de bénéficier des dispositifs qui leur sont dédiés, la loi du 10 septembre 2018 pour une immigration maîtrisée et un droit d’asile effectif prévoit que les services intégrés d’accueil et d’orientation (SIAO), chargés de la régulation des places d’hébergement généralistes (CHRS, centres d’hébergement d’urgence, hôtels), transmettent chaque mois à l’OFII la liste des demandeurs d’asile et des réfugiés hébergés dans ces dispositifs.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme 107 DPT -->
 
 ##### SUIVI DES CRÉDITS LIES A L’ACCUEIL DES REFUGIES UKRAINIENS
 
@@ -3303,7 +3209,6 @@ Opérateurs concernés :
 Le programme 304, concourt à la mise en œuvre de dispositifs contribuant à la lutte contre la pauvreté, à l’inclusion sociale et la protection des personnes. Parmi l’ensemble des dispositifs financés par ce dernier, seule la prise en charge des mineurs non accompagnés participe de façon directe et indirecte à la stratégie nationale concernant les flux migratoires.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 L’action 17 du programme 304 « Protection et accompagnement des enfants, des jeunes et des familles vulnérables » intervient ainsi au soutien de plusieurs dispositifs de proximité mis en place par l’État, en lien avec les collectivités territoriales et le monde associatif. En vertu des dispositions de l’article L. 221-2-4 du Code de l’action sociale et des familles – CASF-, les mineurs non accompagnés relèvent de la protection de l’enfance du département dans lequel ils résident. Les crédits dédiés aux mineurs non accompagnés financent deux dispositifs distincts :
 

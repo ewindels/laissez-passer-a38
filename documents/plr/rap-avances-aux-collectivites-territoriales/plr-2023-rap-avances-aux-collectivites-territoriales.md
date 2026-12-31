@@ -111,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances aux collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -124,7 +123,6 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 - la troisième section retrace les « Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -157,7 +155,6 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 Les crédits de paiement (CP) affichés à 20 625 172 €, au titre du programme 834, sont imputables à une opération de fin d’exercice, laquelle a eu pour effet de fausser le solde budgétaire global du compte, en conséquence d’une difficulté comptable. Le montant à retenir est de –1 364 146 €.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -195,7 +192,6 @@ Les montants indiqués en loi de finances (LFI) pour 2023, dans le tableau ci-de
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -232,7 +228,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -260,7 +255,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -291,7 +285,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 832 : Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -312,7 +305,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 - à la Nouvelle-Calédonie. Le programme 832 n’a pas été sollicité en 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ## Présentation des crédits
 
@@ -357,7 +349,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -409,7 +400,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ## Justification au premier euro
 
@@ -448,7 +438,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p020-t171 pages=20 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -482,7 +471,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ### Justification par action
 
@@ -519,7 +507,6 @@ Aucune avance n’a été octroyée au titre de l’année 2023
 Aucune avance n’a été octroyée au titre de l’année 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p022-t181 pages=22 -->
 - **Titre** : ACTION 03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
@@ -549,7 +536,6 @@ Aucune avance n’a été octroyée au titre de l’année 2023.
 # PROGRAMME 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -578,7 +564,6 @@ Le programme 833 a pour finalité de garantir aux collectivités territoriales e
 ##### INDICATEUR 2.1 : Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -613,7 +598,6 @@ Ces résultats sont issus d’une enquête annuelle auprès des services de chaq
 L’automatisation de la mise à disposition des avances aux collectivités, par le biais d’une liaison informatique entre les applications comptables, a permis de sécuriser le versement à date prévue, et d’améliorer en conséquence les indicateurs de performance. Les dysfonctionnements informatiques des applicatifs comptables, ainsi que des considérations relatives à la gestion des personnels expliquent les rares défaillances de versement dans les délais.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
@@ -644,7 +628,6 @@ Le nombre des avances hors délai résulte d’une enquête annuelle auprès des
 L’automatisation de la mise à disposition des avances aux collectivités depuis 2022 a nettement amélioré cet indicatif qui tend dorénavant vers les 100 %. Les 0,22 points qui le séparent de la cible de 100 % s’expliquent par les rares dysfonctionnements informatiques des applicatifs comptables, ainsi que par des considérations relatives à la gestion des personnels.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ## Présentation des crédits
 
@@ -691,7 +674,6 @@ L’automatisation de la mise à disposition des avances aux collectivités depu
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -730,7 +712,6 @@ L’automatisation de la mise à disposition des avances aux collectivités depu
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 <!-- tableau id=p029-t223 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -766,7 +747,6 @@ L’automatisation de la mise à disposition des avances aux collectivités depu
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -807,7 +787,6 @@ Les prévisions de recettes et de dépenses intègrent, en effet, chaque année 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 <!-- tableau id=p031-t184 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -841,7 +820,6 @@ Les prévisions de recettes et de dépenses intègrent, en effet, chaque année 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -871,7 +849,6 @@ Ces dispositifs, très nombreux, peuvent être classés en trois catégories en 
 Ces prélèvements, représentant un montant global d’environ 7 Md€, sont sans incidence sur le solde du compte d’avances. Une description des principaux prélèvements sur fiscalité est présentée au sein du rapport organique sur la situation des finances publiques locales, annexé chaque année au projet de loi de finances.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 <!-- tableau id=p033-t157 pages=33 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -907,7 +884,6 @@ Enfin, à compter de 2023, la suppression en deux temps de la CVAE sera compens�
 Cette action finance la compensation au profit des départements du transfert de la gestion et du paiement du revenu minimum d’insertion (RMI) prévue par l’article 59 de la loi de finances pour 2004, et depuis le 1er juin 2009, du revenu de solidarité active (RSA). L’action finance également une compensation versée au département de Mayotte en contrepartie des charges nouvelles résultant pour cette collectivité du processus de départementalisation (RSA, financement des formations sociales initiales et des aides aux étudiants inscrits dans ces formations et gestion et financement du fonds de solidarité pour le logement).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p034-t208 pages=34 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -943,7 +919,6 @@ Ces nouvelles ressources sont réparties entre départements en fonction de crit
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 <!-- tableau id=p035-t208 pages=35 -->
 - **Titre** : ACTION 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
@@ -973,7 +948,6 @@ Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2
 # PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de Covid-19
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -994,7 +968,6 @@ Le programme 834 mis en place dès 2020 pour répondre au ralentissement économ
 ##### INDICATEUR 1.2 : Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1033,7 +1006,6 @@ Pour 2022, le taux de 93,81 % résulte du rapport entre le total des rembourseme
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Commentaires techniques
 
@@ -1044,7 +1016,6 @@ Cet indicateur vise à suivre le remboursement des avances de DMTO (Droits de mu
 Pour 2022, le taux de 93,81 % résulte du rapport entre le total des remboursements réalisés de 2020 à 2022 (via le programme 833) et le total des avances réalisées en 2020 et 2021 (via le programme 834). Cet indicateur élevé illustre les remboursements importants faits par les collectivités en raison d’une dynamique forte des recettes perçues au titre des DMTO. Pour 2023, cet indicateur est de 94,13 %. Ainsi, il reste à rembourser, au 31 janvier 2023, 5,87 % du montant alloué initialement, soit 24,58 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ## Présentation des crédits
 
@@ -1079,7 +1050,6 @@ Pour 2022, le taux de 93,81 % résulte du rapport entre le total des rembourseme
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1119,7 +1089,6 @@ Pour 2022, le taux de 93,81 % résulte du rapport entre le total des rembourseme
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ## Justification au premier euro
 
@@ -1142,7 +1111,6 @@ Pour 2022, le taux de 93,81 % résulte du rapport entre le total des rembourseme
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p044-t171 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1178,7 +1146,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Une opération de fin d’exercice mal enregistrée fausse le solde budgétaire global. Ainsi, les engagements <2022 non couverts par des paiements au 31/12/2022 s’élèvent en réalité de 1 364 146 €.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ### Justification par action
 

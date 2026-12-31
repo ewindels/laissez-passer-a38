@@ -128,7 +128,6 @@ Enfin, une dernière partie (partie 6) apporte des précisions méthodologiques 
 [^1]: 1 securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2023/2023-09-CCSS.pdf
 
 <!-- p. 8 -->
-<!-- entete-page: Les prévisions rectifiées pour l’exercice 2024 -->
 
 #### PARTIE 1 - Les prévisions rectifiées pour l’exercice 2024
 
@@ -157,7 +156,6 @@ Les impôts, taxes et autres contributions sociales hors CSG augmenteraient de 2
 [^1]: 1 Inflation en moyenne annuelle glissante sur la période novembre 2022 à octobre 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: Les prévisions rectifiées pour l’exercice 2024 -->
 
 Enfin, les transferts diminueraient de 4,0 %, du fait de la baisse de 1,2 Md€ des contributions publiques au titre du financement européen du « Ségur de la santé » (neutre sur le solde).
 
@@ -178,7 +176,6 @@ Les prestations hors ONDAM sont supérieures de 0,3 Md€ à la prévision de la
 Les autres facteurs améliorent le solde de 0,3 Md€, soit une réduction de 0,5 Md€ de l’effet favorable constaté à la clôture 2023 en lien avec la non reprise en base du contentieux avec le laboratoire Servier (0,3 Md€ en 2023). Par ailleurs, le solde financier a contribué à l’amélioration du solde de 0,4 Md€ en 2023, mais sa contribution ne serait plus que de 0,1 Md€ en 2024.
 
 <!-- p. 10 -->
-<!-- entete-page: Les prévisions rectifiées pour l’exercice 2024 -->
 
 <!-- tableau id=p010-t054 pages=10 -->
 | Tableau 2 ● Principaux écarts à la LFSS pour 2024 (Md€) |  |  |
@@ -228,7 +225,6 @@ Transferts 0,2 0,4
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: Les prévisions pour l’exercice 2025 -->
 
 #### PARTIE 2 - Les prévisions pour l’exercice 2025
 
@@ -270,7 +266,6 @@ Les mesures du PLFSS pour 2025 dans le champ de l’ONDAM contribueraient à dim
 A l’inverse, la branche maladie verrait ses dépenses se réduire de 2,6 Md€, principalement à la faveur de la hausse du ticket modérateur sur les médecins et sage-femmes, de la baisse du plafond des indemnités journalières de 1,8 à 1,4 SMIC et des mesures de maitrise tarifaire des produits de santé.
 
 <!-- p. 12 -->
-<!-- entete-page: Les prévisions pour l’exercice 2025 -->
 
 S’agissant de la branche vieillesse, le PLFSS prévoit le décalage, de manière pérenne, de la date de revalorisation annuelle des pensions et des autres prestations d’assurance vieillesse, ainsi que des rémunérations servant au calcul des pensions, au 1er juillet au lieu du 1er janvier, à l’exception de l’Allocation de solidarité aux personnes âgées (ASPA) et des allocations de solidarité vieillesse (ASV). Ce décalage permettrait de générer 3,1 Md€ d’économie brute sur le solde ROBSS+FSV, et de 2,9 Md€ après effet de rétroaction via la CSG remplacement.
 
@@ -287,7 +282,6 @@ Les autres mesures de recettes permettraient d’accroître les recettes de 1,1 
 Enfin, le transfert reçu par la CNAM en provenance de la CNAM-AT au titre de la sous-déclaration des accidents du travail verrait son niveau augmenter de 0,4 Md€.
 
 <!-- p. 13 -->
-<!-- entete-page: Les prévisions pour l’exercice 2025 -->
 
 <!-- tableau id=p013-t087 pages=13 -->
 - **Titre** : Tableau 4 ● Tableau d’équilibre financier pour 2025 (en Md€)
@@ -315,7 +309,6 @@ Enfin, le transfert reçu par la CNAM en provenance de la CNAM-AT au titre de la
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: Les prévisions pour l’exercice 2025 -->
 
 ###### 2.2. Prévisions de recettes et de dépenses de l’ensemble des régimes de base et du FSV pour 2025
 
@@ -350,7 +343,6 @@ A noter que la LFSS pour 2024 a prévu l’équilibrage par la CNAV des régimes
 La branche famille serait à l’équilibre en 2025, en dégradation de 0,4 Md€ par rapport à 2024. L’effet des mesures serait légèrement positif (0,1 Md€) sous l’effet des mesures de rationalisation des exonérations sociales et de hausse des taux de l’évaluation forfaitaire de l’avantage en nature relative aux véhicules de fonction. Les recettes affectées à la CNAF connaîtraient ainsi une croissance modérée (+2,5 %).
 
 <!-- p. 15 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 Les charges de prestations légales ralentiraient (+2,5 % après +3,5 %) en raison d’une revalorisation légale d’un niveau moins élevé (+1,9 % au 1er avril 2025, soit une revalorisation de 2,6 % en moyenne annuelle après 3,9 %) et de la poursuite de la diffusion à l’ensemble des prestations des effets de la baisse des naissances en 2023 et à nouveau en 2024, malgré le léger rebond des naissances retenu en 2025 (+0,3 %). Les charges de prestations extralégales conserveraient une croissance forte (+9,9 %), liée à la montée en charge des dépenses en faveur du service public de la petite enfance portées par le fonds national d’action sociale (FNAS).
 
@@ -420,7 +412,6 @@ Les ressources des régimes de sécurité sociale se décomposent en huit grande
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 CSG
 
@@ -477,7 +468,6 @@ La sécurité sociale perçoit d’autres impôts et taxes de toutes natures. Il
 [^1]: 1 Articles L.136-1-1 et L. 242-1 du code de la sécurité sociale.
 
 <!-- p. 17 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 -de la contribution des complémentaires au financement forfaitaire des médecins traitants ;
 
@@ -576,7 +566,6 @@ Source : DSS
 [^1]: 1 Les rapports d’évaluation des politiques de sécurité sociale (REPSS) fournissent des éléments détaillés sur l’ensemble des mesures ayant affecté la structure des recettes de la sécurité sociale.
 
 <!-- p. 18 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Graphique 2 ● Structure des recettes brutes des régimes de base et du FSV de 2002 à 2023
 
@@ -654,7 +643,6 @@ Les recettes destinées à compenser les allégements de cotisations sont, depui
 Au total en 2023, sur le champ des régimes de base, la part du financement assise sur des recettes fiscales s’est élevée à 31 % pour la branche maladie tandis qu’elle est trois fois moindre pour les branches famille (11 %), vieillesse (9 %) et autonomie (11 %), et nulle pour la branche AT-MP.
 
 <!-- p. 19 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Graphique 3 ● Structure par branche des recettes brutes des régimes de base et du FSV en 2023
 
@@ -723,7 +711,6 @@ Les principaux facteurs explicatifs de ces évolutions sont détaillés par gran
 [^1]: 1 A noter que le poids important des produits en provenance du secteur privé (plus de 60%) dans l’ensemble des recettes des ROBSS et du FSV fait de la masse salariale du secteur privé son déterminant macroéconomique majeur.
 
 <!-- p. 20 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Tableau 7 ● Détail des montants et de l’évolution des produits nets consolidés, par type de recette (champ ROBSS +FSV)
 
@@ -748,7 +735,6 @@ Après avoir augmenté de 4,3 % en 2023, les cotisations sociales brutes des ré
 En 2023, portée par les revenus des salariés, les cotisations sociales brutes se sont établies à 295,3 Md€. L’évolution des cotisations assises sur les revenus d’activité (+4,4 %) a été soutenue par celle de la masse salariale soumise à cotisations du secteur privé (+5,7 % après +8,7 % en 2022), qui se décompose en une hausse de l’emploi salarié de 1,3 % et une progression du SMPT de 4,3 %. Cette progression de la composante salaire de l’assiette de cotisations a été tirée par la forte inflation (+4,8 % en 2023 au sens de l’IPCHT), qui a pour effet non seulement d’augmenter mécaniquement le Smic du fait de l’indexation de ce dernier sur la hausse des prix, mais aussi de favoriser la hausse de l’ensemble des niveaux de salaires. Les cotisations des non-salariés ont quant à elles baissé (-3,2 %). La forte inflation a joué significativement en sens opposé via les allégements généraux (incluant les dispositifs « bandeaux » famille et maladie) qui ont augmenté de 10,0 % sur le champ des régimes de base venant ainsi réduire le rendement des cotisations. Les cotisations sur les revenus de remplacement ont progressé de +5,4% (+50 M€), tandis que les autres cotisations sociales ont chuté de 5,5 % (­0,1 Md€). Les cotisations sur les revenus de remplacement ont progressé de +5,4 % (+50 M€), tandis que les autres cotisations sociales ont chuté de 5,5% (-0,1 Md€).
 
 <!-- p. 21 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 En 2024, les cotisations brutes seraient toujours aussi dynamiques (+4,2 % après +4,3 %), portées par les cotisations des salariés qui progresseraient également de +4,2 % après +4,9 %, soit une croissance inférieure de 0,7 point par rapport à 2023. Les rendements des cotisations du secteur privé ralentiraient (+4,8 % après +5,3 %), principalement sous l’effet d’une moindre progression de l’assiette déplafonnée (+3,2 % après +5,7 %). Toutefois, la faible progression tendancielle aussi bien du coût des dispositifs d’exonérations (+0,6 %) que des allègements généraux (+0,7 %) en 2024 sur le champ des régimes de base contribuerait pour 0,8 point à la croissance des cotisations du secteur privé. En particulier, le coût des bandeaux maladie et famille, qui concernent respectivement toutes les rémunérations inférieures à 2,5 SMIC et à 3,5 SMIC, connaîtrait une progression modérée, par ailleurs ralentie par la mesure de gel de leur point de sortie adoptée dans le cadre de la LFSS 2024. En conséquence, l’augmentation des pertes de cotisations imputables à l’application de taux réduits serait limitée à 1,1 % pour les cotisations maladie, pour un coût de 27,0 Md€ et à 3,0 %, pour un coût de 9,7 Md€, pour les cotisations famille. Par ailleurs, vient s’ajouter le rendement de cotisations supplémentaires de +0,4 Md€ découlant de la mesure du PLFSS pour 2025 prévoyant la prise en compte de la prime de partage de la valeur versée aux salariés dans le calcul du taux des allégements généraux.
 
@@ -785,7 +771,6 @@ Le rendement de la CSG relevant du champ des régimes de base et du FSV (cf. tab
 En 2023, les recettes nettes de CSG ont crû de 4,4 % après 8,0% en 2022. Les deux tiers de la CSG sur les revenus d’activité ont été prélevés sur la masse salariale du secteur privé, 18 % sur celle du secteur public, 11 % sur les rémunérations des travailleurs indépendants et moins de 4 % sur d’autres rémunérations (régime agricole et autre secteurs spécifiques). La CSG sur les revenus de remplacement est assise à plus de 90% sur les pensions versées par les régimes d’assurance vieillesse (de base et complémentaires), à 7 % sur les pensions d’invalidité et les indemnités journalières et à 2% sur les indemnités d’assurance chômage. Enfin, le rendement de la CSG sur les revenus du capital provient à 57 % des revenus de placement et à 43 % de ceux du patrimoine.
 
 <!-- p. 22 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 La CSG sur les revenus d’activité, par sa place prépondérante et son dynamisme (+4,4 %), explique l’essentiel de l’évolution de la recette totale, avec une contribution de 3,0 points. La CSG assise sur les revenus du secteur privé, qui représente les deux tiers de la CSG activité et 47 % de la recette totale de CSG, a contribué à hauteur de 3,6 points à la hausse globale de la recette sur l’activité en 2023. Cela reflète la dynamique de la masse salariale du secteur privé qui est demeurée forte en 2023 (+5,7 %) au regard des autres secteurs.
 
@@ -821,7 +806,6 @@ Hors mesures, la croissance spontanée est plus faible que celle de 2022 (+3,1 %
 Ce sont les deux taxes les plus importantes affectées au champ de la sécurité sociale qui expliquent cette tendance. D’une part, la TVA a continué d'être le principal moteur de la croissance spontanée avec une hausse spontanée de 3,2 % et a en plus bénéficié de mesures augmentant son rendement de manière conséquente ; sa dynamique a toutefois été nettement en-deçà de celle enregistrée par le PIB en valeur (6,4 %). D’autre part, la taxe sur les salaires qui s’est inscrite en progression de 3,8 %, alimentée par les hausses de salaires sur le marché du travail pris globalement, et dans les secteurs qui y sont plus spécifiquement redevables.
 
 <!-- p. 23 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 En 2024, les impôts, taxes et contributions sociales diverses atteindraient 109,9 Md€ en 2024, en hausse de 2,8 %. Hors mesures des précédentes lois financières, leur évolution spontanée ralentirait (+2,3 % après +3,0 % en 2023) sous l’effet principalement du recul de l’inflation (+2,0 % attendue contre +4,8 % en 2023 au sens de l’IPCHT). Ainsi, malgré la mesure de récupération des économies engendrées par la réforme des retraites à la FPE (+0,2 Md€), la dynamique de la TVA serait deux fois moindre qu’en 2023 (+2,0 % après +4,3 %), le ralentissement des emplois taxables s’ajoutant à celui de l’inflation.
 
@@ -845,7 +829,6 @@ Hors ces effets, l’évolution spontanée des impôts et taxes s’établirait 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### 1.4. Schéma de la répartition des impositions affectées à la sécurité sociale en 2024
 
@@ -944,7 +927,6 @@ La branche ATMP n’est pas présente sur ce schéma car elle est
 [^22]: 22 • PLFSS 2025 - Annexe 3
 
 <!-- p. 25 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### 1.4.2. Schéma des impositions affectées à l’assurance maladie
 
@@ -1015,7 +997,6 @@ La branche ATMP n’est pas présente sur ce schéma car elle est
 PLFSS 2025 - Annexe 3 • 23
 
 <!-- p. 26 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### 1.4.3. Schéma des impositions affectées à la CNSA
 
@@ -1042,7 +1023,6 @@ PLFSS 2025 - Annexe 3 • 23
 - Patrimoine (1 602 M€)
 
 <!-- p. 27 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### 1.4.4. Schéma des impositions affectées à l’assurance vieillesse
 
@@ -1099,7 +1079,6 @@ PLFSS 2025 - Annexe 3 • 23
 - C3S (5 361 M€)
 
 <!-- p. 28 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### 1.4.5. Schéma des impositions affectées à l a CNAF
 
@@ -1158,7 +1137,6 @@ PLFSS 2025 - Annexe 3 • 23
 - Droits de licence sur la rémunération des débitants de tabac
 
 <!-- p. 29 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### 1.4.6. Schéma des impositions affectées aux autres organismes
 
@@ -1810,7 +1788,6 @@ Ce dispositif était déjà effectif depuis 2019, l’article 28 de la LFSS pour
 Un dispositif analogue est prévu à l’article 13 de la LFSS 2024 au bénéfice des attributaires de la MSA.
 
 <!-- p. 49 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 #### PARTIE 5 - Le recours à l’emprunt
 
@@ -1841,7 +1818,6 @@ En l’absence de levier d’optimisation du calendrier des flux financiers pour
 Aussi, en 2024, les excédents et disponibilités du régime des industries électriques et gazières (IEG) permettent de réduire le besoin de financement de l’ACOSS, celui-ci pouvant alors prêter à hauteur équivalente aux régimes nécessitant des avances de trésorerie. L’ACOSS souscrit également des titres de la CADES et de l’Agence France Trésor (AFT) lorsque ces entités ont des disponibilités, ce qui permet de diminuer son recours à l’emprunt sur les marchés.
 
 <!-- p. 50 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 Cette mutualisation permet de réduire les financements bancaires et de diminuer ainsi les frais financiers afférents à la gestion de trésorerie.
 
@@ -1852,7 +1828,6 @@ En complément, il peut toutefois être nécessaire de couvrir un besoin de tré
 Le recours aux instruments bancaires permet de constituer un socle de financement plus long que le dispositif actuel de mutualisation entre caisses qui est limité aux avances infra-mensuelles (à l’exception de la CCMSA et de la CANSSM qui ne sont pas concernées par cette borne de financement auprès de l’ACOSS, en application des dispositions de l’article L. 225-1-4). Toutefois, au regard des conditions potentiellement coûteuses de ces financements, le principe est de n’y avoir recours qu’en complément des capacités de l’ACOSS, les avances de cette dernière devant constituer le socle de financement.
 
 <!-- p. 51 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 Encadré 6 ● La gestion de trésorerie de l’ACOSS La trésorerie des différentes branches du régime général est gérée par l’ACOSS. Elle est affectée non seulement par les opérations d’encaissement et de décaissement au profit des branches, mais également par un certain nombre d’opérations pour compte de tiers dont le volume a fortement crû au cours de la dernière décennie, notamment du fait des transferts de recouvrement aux URSSAF. L’intégralité de cette gestion de trésorerie s’opère via un compte courant ouvert auprès de la Caisse des dépôts et consignations (CDC). Depuis 2010, le financement des besoins de trésorerie du régime général se caractérise par la diversification de ses instruments de financement et le recours accru aux instruments de marché que sont les negotiable european commercial papers (Neu CP – ex-BT) et les euro commercial papers (ECP). En effet, alors qu’en 2010, la part des concours bancaires via la Caisse des dépôts et consignations représentait encore 72 % du financement des besoins de l’ACOSS, elle n’y a plus recours depuis 2021. À l’inverse, les instruments de marché contribuent à hauteur de 98 % à couvrir les besoins de trésorerie. En outre, le marché des ECP offre davantage de profondeur avec des possibilités en devises, plus adaptées à la volumétrie d’emprunt de l’ACOSS. L’évolution des montants moyens des concours par type d’instrument, ainsi que celle du coût de financement (taux d’intérêts, frais financiers, etc.), sont détaillées dans le cadre de l’indicateur « Veiller à l’efficience de la gestion financière de l’ACOSS » du rapport d’évaluation des politiques de sécurité sociale (REPSS), annexé au PLACSS pour 2023.
 
@@ -1867,7 +1842,6 @@ Afin d’optimiser la gestion des excédents ponctuels de trésorerie ainsi dég
 Afin de limiter ses charges financières nettes, l’ACOSS est également autorisée à déposer des fonds sur un compte ouvert à la Banque de France. Elle réalise cependant la majorité de ses placements sur le compte courant qu’elle détient à la Caisse des Dépôts et Consignations.
 
 <!-- p. 52 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### 2. Le niveau de recours à l’emprunt demeurera constant en 2024
 
@@ -1896,7 +1870,6 @@ Plafond ratifié  ou rectifié en LFSS suivante 95
 Source : DSS/ACOSS
 
 <!-- p. 53 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### 2.1.1. Les instruments financiers mobilisés par l’ACOSS confirment la tendance du recours quasi exclusif au financement sur les marchés financiers
 
@@ -1931,7 +1904,6 @@ En plus de ses émissions de titres sur les marchés, l’ACOSS place des Neu CP
 Ainsi, l’Agence France Trésor (AFT) a, dans une logique d’optimisation et de mutualisation de la gestion des trésoreries publiques, réalisé ces dernières années plusieurs opérations ponctuelles d’achat de titres pour faire face aux points les plus bas du profil de trésorerie de l’ACOSS, notamment pour le passage de fin d’année (en moyenne, de 2 à 5 Md€ par an, et jusqu’à 9,5 Md€ en
 
 <!-- p. 54 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 2020 compte tenu de la crise sanitaire). La trésorerie étant sécurisée à plus d’un mois afin de se prémunir contre les risques liés à la crise sanitaire, ces financements n’ont toutefois pas été mobilisés depuis 2021.
 
@@ -1950,7 +1922,6 @@ Après avoir été considérablement augmenté lors de l’épidémie de Covid-1
 Source : ACOSS/DSS
 
 <!-- p. 55 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 7 ● Profils de trésorerie prévisionnels 2025 du régime général en net et en brut
 
@@ -1983,7 +1954,6 @@ On constate pour l’année 2024, outre un solde de trésorerie qui s’élèver
 Pour l’exercice 2025, le solde moyen prévisionnel de trésorerie de la CANSSM s’établirait à - 338,2 M€, avec un point bas à - 435,22 M€, et une variation de trésorerie de - 80,17 M€ sur l’année.
 
 <!-- p. 56 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 En conséquence, il est proposé d’habiliter la CANSSM à recourir à des ressources non permanentes dans la limite de 450 M€.
 
@@ -2023,7 +1993,6 @@ En 2025, le solde moyen de trésorerie s’élèverait à – 122,17 M€, tandi
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 9 ● Evolution du profil de trésorerie de la SNCF 2023-2024 (en M€)
 
@@ -2050,7 +2019,6 @@ En 2025, le solde prévisionnel moyen de trésorerie s’élèverait au 31 déce
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 10 ● Évolution du profil de trésorerie de la CNRACL 2024-2025 (en M€)
 
@@ -2073,7 +2041,6 @@ Afin de faire face à ces nouvelles reprises, l’horizon d’amortissement de l
 Dans ce nouveau cadre, le décret n° 2024-176 du 6 mars 2024 a organisé la quatrième et dernière reprise de déficits de la loi DSA à hauteur de 8,8 Md€ pour l’année 2024 au titre des déficits des branches maladie et vieillesse du régime général de l’année 2023. À fin 2024, la CADES aura repris 396,6 Md€ de dette.
 
 <!-- p. 59 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 11 ● Trajectoire d’amortissement de la dette portée par la CADES jusqu’en 2033
 
@@ -2106,7 +2073,6 @@ Le rendement annuel du FRR permet, d’une part, de participer à l’amortissem
 Ce rendement permet, d’autre part, d’investir dans d’autres actifs financiers dont la valorisation à terme sur les marchés, minorée des versements annuels à la CADES et des frais de gestion, constitue le surplus.
 
 <!-- p. 60 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 <!-- tableau id=p060-t070 pages=60 -->
 - **Titre** : Tableau 24 ● Actifs du FRR
@@ -2123,12 +2089,10 @@ Ce rendement permet, d’autre part, d’investir dans d’autres actifs financi
 La valeur de marché des actifs du FRR au 31 décembre 2023 était de 21,2 Md€, après déduction du versement de 2,1 Md€ à la CADES. Davantage que la valeur du portefeuille d’actifs, le marge de couverture du passif, qui se définit comme la différence entre l’actif et le passif, représente de manière optimale la situation patrimoniale du FRR. Elle s’établit à 7,7 Md€ à la fin de l’année 2023 (contre 6,4 Md€ fin 2022).
 
 <!-- p. 61 -->
-<!-- entete-page: Appendice -->
 
 #### PARTIE 6 - Appendice
 
 <!-- p. 62 -->
-<!-- entete-page: Appendice -->
 
 ###### 1. Evolution de la répartition des impositions affectées à la sécurité sociale
 
@@ -2152,7 +2116,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2023 était de 21,2 Md€
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: Appendice -->
 
 <!-- tableau id=p063-t071 pages=63 -->
 | NATURE IMPOSITION Organisme en charge du recouvrement Montants prévisions 2025 Montants prévisions 2024 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 Contribution sociale de solidarité des sociétés (art. L 651-5 CSS) ACOSS 5 361 5 195 CNAV CNAVTS CNAMTS : 27,3 % CNAVTS : 41,7 % CCMSA non salariés : 31 % CNAMTS : 13,3 % CNAVTS : 41,7 % FSV : 14 % CCMSA non salariés : 31 % Contribution sur les avantages de préretraite d'entreprise (art. L. 137-10 CSS) ACOSS 42 46 Contribution sur les indemnités de mise à la retraite (art L 137-12 CSS) ACOSS 745 719 Contribution patronale sur les attributions d'options de souscription ou d'achat des actions et les attributions d'actions gratuites (art. L 137-13 CSS) ACOSS 1 015 1 025 CNAF CNAF CNAF CNAF Forfait social (art. L 137-15 CSS) ACOSS 6 804 6 578 CNAV CNAVTS CNAVTS Taux 8 % CNAVTS : 6,4 pts FSV : 1,6 pts Taux 20 % CNAVTS : 16 pts FSV : 4 pts IMPOTS, TAXES ET CONTRIBUTIONS SUR LES SALAIRES ET LES ACCESSOIRES DE REMUNERATION CNAV CNAVTS CNAVTS CNAVTS |  |  |  |  | CNAV › CNAV CNAF › CNAV | CNAV › CNAV CNAF › CNAV | CNAV › CNAV CNAF › CNAV | CNAV › CNAV CNAF › CNAV | CNAV › CNAV CNAF › CNAV | CNAV › CNAV CNAF › CNAV | CNAVTS › CNAVTS CNAF › CNAVTS |  |  |  |
@@ -2164,7 +2127,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2023 était de 21,2 Md€
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: Appendice -->
 
 <!-- tableau id=p064-t071 pages=64-65 -->
 | NATURE IMPOSITION | Organisme en charge du recouvrement | Montants prévisions 2025 | Montants prévisions 2024 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 |
@@ -2197,10 +2159,8 @@ La valeur de marché des actifs du FRR au 31 décembre 2023 était de 21,2 Md€
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: Appendice -->
 
 <!-- p. 66 -->
-<!-- entete-page: Appendice -->
 
 <!-- tableau id=p066-t071 pages=66 -->
 |  |  |  |  |  |
@@ -2230,7 +2190,6 @@ charge du recouvrement
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: Appendice -->
 
 <!-- tableau id=p067-t071 pages=67 -->
 |  | NATURE IMPOSITION › CSG ET CRDS | Organisme en charge du recouvrement › CSG ET CRDS | Montants prévisions 2025 › CSG ET CRDS | Montants prévisions 2024 › CSG ET CRDS | CSG ET CRDS | 2025 › CSG ET CRDS | CSG ET CRDS | 2024 › CSG ET CRDS | CSG ET CRDS | 2023 › CSG ET CRDS | CSG ET CRDS | 2022 › CSG ET CRDS | CSG ET CRDS | 2021 › CSG ET CRDS | CSG ET CRDS | 2020 › CSG ET CRDS | CSG ET CRDS | 2019 › CSG ET CRDS | CSG ET CRDS | 2018 › CSG ET CRDS | 2017 › CSG ET CRDS | 2017 › CSG ET CRDS | 2016 › CSG ET CRDS | 2016 › CSG ET CRDS | 2015 › CSG ET CRDS | 2015 › CSG ET CRDS |

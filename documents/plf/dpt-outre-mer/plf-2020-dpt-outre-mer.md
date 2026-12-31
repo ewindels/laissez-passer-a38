@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Outre-mer
 
@@ -111,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### OUTRE-MER
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -252,10 +249,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 13 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -288,7 +283,6 @@ En 2020, la politique transversale de l’État outre-mer est portée par 90 pro
 Le document de politique transversale comprend, en annexe, une territorialisation de l’effort budgétaire de l’Etat. Pour l’appréciation des comparaisons inter-territoriales qui peuvent être réalisées sur cette base, il convient là encore, de prendre en compte les différences de nature entre les données budgétaires fournies pour chaque exercice (cf. ci-dessus) mais aussi le fait que certaines dépenses ne peuvent pas être déclinées par territoire. En effet certaines dépenses, notamment les dépenses « de guichet » ou encore certaines dépenses d’intervention, ne peuvent faire l’objet, à ce stade, d’une répartition territoriale dans la mesure où il est impossible de préjuger des demandes qui seront présentées ou des décisions restant à intervenir.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ### Le montant total des contributions budgétaires qui ont été communiquées par les responsables de programme s’élève à 22,05 Md€ en AE et 21,5 Mds€ en CP en PLF 2020 (contre respectivement 21,9 Mds€ en AE et 21,5 Mds€ en CP en LFI 2019 et 21,6 Mds€ en AE et 21,2 Mds€ en CP en 2018).
 
@@ -325,7 +319,6 @@ Aussi, vingt et un programmes relevant de neuf missions contribuent à ce premie
 ### Axe n°2 « Offrir une véritable égalité des chances à la jeunesse outre-mer »
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 15 -->
 
 ### Les Outre-mer sont caractérisés par la jeunesse de leur population, dont le tiers a moins de 20 ans. A ce titre, l’éducation, la formation, l’insertion professionnelle, ou encore les sports demeurent des enjeux majeurs et essentiels pour l’épanouissement de la jeunesse.
 
@@ -358,7 +351,6 @@ En vue d’inscrire les Outre-mer dans une perspective de développement et d’
 ### L’axe 5 mobilise ainsi 1 objectif assorti de 1 indicateur.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ### Axe n°6 « Valoriser les atouts des Outre-mer »
 
@@ -427,7 +419,6 @@ de tués sur les routes
 OBJECTIF DPT-1551 : Favoriser la réinsertion
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 17 -->
 
 ### AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER
 
@@ -458,7 +449,6 @@ OBJECTIF DPT-959 : Donner des bases économiques et professionnelles solides à 
 OBJECTIF DPT-960 : Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Outre-mer DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET PAR PRÉLÈVEMENT SUR RECETTE PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET PAR PRÉLÈVEMENT SUR RECETTE
 
@@ -601,7 +591,6 @@ OBJECTIF DPT-960 : Augmenter la fréquentation du public dans les lieux culturel
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Outre-mer DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET PAR PRÉLÈVEMENT SUR RECETTE PLF 2020 -->
 
 ### AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -612,7 +601,6 @@ P126 Conseil économique, social et environnemental
 P302 Facilitation et sécurisation des échanges
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 23 -->
 
 ## AXE 1 : DÉVELOPPER L’EMPLOI, LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER
 
@@ -659,7 +647,6 @@ L’amélioration de la compétitivité des entreprises et le renforcement de la
 Le renforcement de la compétitivité des entreprises passe, en premier lieu, par des dispositifs adaptés de réduction des cotisations sociales afférentes aux salaires et aux revenus tirés d’activités indépendantes. Profondément reformées par la loi pour le développement des outre-mer de 2009, concentrées par réformes successives (2014, 2016 et 2017) sur des secteurs prioritaires, les très petites entreprises (TPE) qui forment 96 % des entreprises des DOM et les bas salaires, elles connaissent une importante modification de périmètre en 2019. En effet, elles voient la disparition du crédit d’impôt pour la compétitivité et l’emploi (CICE) et sa transformation en allègement de charges sociales.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 La politique de soutien à l’emploi se traduit également par plusieurs actions visant à corriger les déséquilibres du marché du travail.
 
@@ -700,7 +687,6 @@ Ainsi, vingt programmes relevant de neuf missions contribuent à ce premier axe 
 [^1]: 1 Eurostat : PIB régional par habitant
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 25 -->
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -739,7 +725,6 @@ La LFI 2019 présente les crédits délégués à la suite des dialogues de gest
 Le MAA poursuit sa politique de soutien à l’immobilier de ses directions de l’agriculture, de l’alimentation et de la forêt (DAAF) d’outre-mer dont les conditions d’hébergement sont souvent dégradées (bâtiments vétustes, services répartis sur plusieurs sites, etc.).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 En 2015, le MAA a terminé le regroupement sur un site unique de l’ensemble des agents de la DAAF de Guyane. L’opération a consisté à construire un bâtiment neuf venant compléter l’immeuble existant. En 2016, des travaux ont été effectués concernant la consolidation du parking et la sécurisation des logements de fonction. En 2020, la Guyane souhaiterait poursuivre les travaux de mises aux normes et de sécurisation des logements de fonction, ainsi que des travaux portant sur l’extension et la réorganisation d’une partie de ses locaux.
 
@@ -778,7 +763,6 @@ Les prêts de l’AFD aux collectivités financent notamment des infrastructures
 S’agissant des prêts bonifiés destinés aux PME, le cœur de cible des interventions de l’AFD reste les très petites entreprises, notamment dans les collectivités du Pacifique afin de soutenir leur développement. Les projets appuyés respectent les règles communautaires, lorsqu’elles trouvent à s’appliquer, notamment en ce qui concerne les secteurs éligibles et les conditions de cumul avec d’autres aides en application des règles directrices de la Commission européenne.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 27 -->
 
 Depuis 2010, les nouveaux engagements au titre de la présente ligne relèvent du programme 123 « Conditions de vie Outre-mer ». Seuls les CP correspondant à des engagements antérieurs à 2010 sont couverts par le programme 110. Ainsi la consommation de CP en 2018 s’est établie à 7,8 M€. La prévision d’exécution 2019 s’établit à 6,9 M€ de CP au titre du programme 110. Pour l’exercice 2020, le besoin de CP à ce titre s’établit à 5,7 M€.
 
@@ -807,7 +791,6 @@ Le comité directeur du Fonds Pacifique se réunit en formation plénière au co
 Le comité directeur se prononce sur l’affectation des crédits en sélectionnant les projets subventionnés et en décidant du montant de la subvention allouée à chacun. Pour être retenu, un projet doit concerner à la fois un ou plusieurs pays du Pacifique et au moins une des collectivités françaises. Par ailleurs, les cofinancements du Fonds Pacifique ne doivent pas dépasser la moitié du coût d’un projet (en moyenne les subventions sont inférieures au tiers du montant des projets).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE OUTRE-MER
 
@@ -838,7 +821,6 @@ Fonds de coopération économique, sociale et culturelle pour le Pacifique
 Concrètement, le Fonds Pacifique soutient des actions de coopération régionale et apporte également un appui à certaines actions menées par les organisations régionales océaniennes dans la mesure où toutes ces opérations contribuent « à l’insertion régionale de la Nouvelle-Calédonie, de la Polynésie française et des Îles Wallis & Futuna  » (cf. décret 2004-268 du 24 mars 2004 relatif au comité directeur institué pour la répartition des crédits inscrits au titre du Fonds de coopération économique, sociale et culturelle pour le Pacifique).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 29 -->
 
 Il cofinancera en 2019 plus de 50 opérations, notamment dans trois domaines prioritaires : la sécurité sanitaire et alimentaire, la lutte contre le changement climatique et la prévention des risques de catastrophe, les projets économiques et de développement durables. Les autres projets cofinancés concernent des opérations de coopération régionale dans les domaines culturel ou social qui relèvent des attributions traditionnelles du Fonds Pacifique (par exemple : soutien à des festivals culturels ou à des compétitions sportives à caractère régional).
 
@@ -865,7 +847,6 @@ Le programme est piloté par la direction générale de la mondialisation, de la
 L’opérateur pivot en charge de la mise en œuvre de la politique française de coopération et de développement, l'Agence française de développement (AFD), participe à la politique interministérielle Outre-mer, la gestion administrative et financière lui étant déléguée. En ce qui concerne le fonds Pacifique, toutefois, seule une petite part des crédits (environ 10 %) est gérée sur le plan comptable par l’AFD, plusieurs ambassades de France dans la région et les deux hauts commissariats de la République (Polynésie française et Nouvelle-Calédonie) assurant la gestion directe de la plus grande part de ces crédits.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p030-t152 pages=30 -->
 - **Titre** : P164 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
@@ -910,7 +891,6 @@ Les chambres régionales et territoriales des comptes ultramarines sont situées
 - à Mayotte, où exercent des agents de la chambre régionale des comptes de La Réunion, chambre dont le président et le procureur financier ont également autorité sur le site mahorais. Les coûts afférents sont indiqués sur la ligne Réunion dans l’annexe budgétaire ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 31 -->
 
 - en Nouvelle-Calédonie, siège de la chambre territoriale des comptes ;
 
@@ -945,7 +925,6 @@ En outre-mer, le programme répond aux mêmes objectifs que ceux cités ci-dessu
 Les établissements des Antilles-Guyane, de La Réunion et de Mayotte effectuent, comme en métropole, des missions de collecte, d’exploitation et de diffusion de statistiques et d’études. Ils remplissent notamment les missions régaliennes de l’Insee, via la réalisation du recensement, la tenue des répertoires des entreprises et des personnes physiques, la mise à jour du fichier électoral et la production de l’indice des prix à la consommation. Ils participent à la réalisation d’enquêtes pérennes, comme l’enquête statistique annuelle sur les entreprises (ESANE), l’enquête emploi, l’enquête sur les loyers et les charges, ainsi que d’enquêtes ponctuelles. Pour la réalisation de ces travaux, les établissements des outre-mer répondent aux mêmes critères de performance que ceux de la métropole.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 ### PRINCIPALES RÉALISATIONS DE L’ANNÉE 2019 ET DE L’ANNÉE 2020 EN MATIÈRE D’INVESTISSEMENT OU D’INTERVENTIONS
 
@@ -976,7 +955,6 @@ Dans ce cadre contractuel, les prestations fournies par l’IEDOM sont les suiva
 - la mise en circulation des monnaies métalliques dans les départements et collectivités territoriales de Guadeloupe, Guyane, Martinique, Mayotte, La Réunion, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 33 -->
 
 - les secrétariats des commissions de surendettement dans les départements et collectivités territoriales de Guadeloupe, Guyane, Martinique, Mayotte, La Réunion ;
 
@@ -1018,7 +996,6 @@ Les dépenses afférentes à ces prêts sont constituées :
 - d’une part, de bonifications d’intérêts versées au titre des prêts relevant de régimes antérieurs à 1977, dont des prêts accordés en outre-mer. Au titre de cette dépense, il n’est pas prévu de dépenses en 2020 alors qu’il est prévu 426 000 € en AE et CP en LFI 2019 ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 - d’autre part d’une commission de gestion de 0,84 % due au titre des prêts DOM (commission de gestion versée sur certaines catégories de prêts -ILM-DOM- et reversée à l’Agence Française de Développement). Au titre de cette dépense, il est prévu une dotation budgétaire de 64 173 € en AE et CP en 2020 contre 334 000 € en AE et CP en 2019.
 
@@ -1055,7 +1032,6 @@ En 2018, la DGFiP a consacré 2 681 ETPT pour l’exercice de ses missions en 
 La baisse des crédits prévue entre 2018 et 2020 est liée à la réduction de la masse salariale dans les directions d’outre-mer, qui contribuent, comme l’ensemble des services et directions locales de la DGFiP, à la réalisation des suppressions d’emplois du programme 156.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 35 -->
 
 Le programme 156 est structuré autour de 8 actions de politique publique qui contribuent chacune à mettre en œuvre l’axe n° 1 « Développer l’emploi, la production et l’investissement outre-mer ». A titre principal :
 
@@ -1102,7 +1078,6 @@ L’année 2017 a été marquée en outre-mer par des intempéries d’ampleur d
 Parallèlement, un abondement de près de 200 000 € a été réalisé afin de financer les travaux de réparation des dégâts provoqués par le cyclone MARIA dans les locaux des services de la DGFiP en Guadeloupe.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 En 2018, la DGFiP a bénéficié d’une enveloppe de crédits immobiliers spécifique au titre de la transformation de son réseau. La DRFiP de la Guyane a été concernée par cette mesure au titre du projet de rénovation d’un site implanté à Cayenne.
 
@@ -1148,7 +1123,6 @@ Les actions mises en œuvre par le programme 138 s’inscrivent dans cette prior
 Deux des quatre actions du programme 138 contribuent à l’axe 1 « Développer l’emploi, la production et l’investissement outre-mer » :
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 37 -->
 
 - Action n°01 « Soutien aux entreprises » : cette action finance les politiques publiques destinées à réduire les handicaps structurels des territoires ultramarins afin d’améliorer la compétitivité de leurs entreprises et d’encourager la création d’emplois pérennes.
 
@@ -1185,7 +1159,6 @@ Le programme 138 est géré au moyen de trois budgets opérationnels de programm
 1L’INSEE calcule dorénavant les taux de chômage des jeunes sur la classe d’âge 15-29 ans, et non plus sur les 15-24 ans. Cette tranche d’âge correspond notamment à l’âge maximum légal pour débuter une formation en alternance et au périmètre retenu par l’Union européenne pour définir les jeunes ni en emploi, ni en formation, ni en études (NEET).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 2Sur l’action 1 du programme 138 sont désormais imputés exclusivement les dispositifs d’allègement et d’exonération de cotisations patronales de sécurité sociale.
 
@@ -1232,7 +1205,6 @@ Cette action vise à contribuer au développement économique et social des terr
 - la politique contractuelle État-collectivités : elle concerne, d’une part, la génération de contrats de projet État-régions (CPER) 2015-2020 des départements d’outre-mer (DOM), auxquels la mission outre-mer participe en partenariat avec les autres ministères et d’autre part, les contrats de développement et de projets avec les autres collectivités d’outre-mer (COM) : Saint-Pierre-et-Miquelon, Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna et Saint-Martin.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 39 -->
 
 Un an après la publication du Livre bleu outre-mer, qui traduit l’ensemble des travaux réalisés au cours des Assises des outre-mer, les CPER et la plupart des contrats de développement et de projets (hormis celui de la Nouvelle-Calédonie et de la Polynésie française dont les travaux ont été différés du fait notamment du calendrier électoral) sont désormais remplacés par les contrats de convergence et de transformation (CCT), signés le 8 juillet 2019 pour une durée de quatre ans. Ces CCT voient leur périmètre de contractualisation élargi :
 
@@ -1265,7 +1237,6 @@ Le programme « Impulsion et coordination de la politique d’aménagement du t
 Il se caractérise par une forte dimension interministérielle tant dans les réflexions préparatoires que dans la nature des actions engagées. Il concourt, dans le cadre d’une vision nationale et dans une perspective de développement durable, à la réalisation de deux objectifs :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 - renforcer l’attractivité économique et la compétitivité des territoires ;
 
@@ -1298,7 +1269,6 @@ Les CPER ont permis la réalisation de projets structurants pour les territoires
 Les crédits des CPER rattachés à l’axe 1 de la politique transversale concernent principalement les actions liées à la politique d’aménagement numérique, aux interventions économiques ainsi qu’au renforcement des petites et moyennes villes. À titre d’exemple, peuvent être cités pour l’année 2018, les projets de création d’une plate-forme d’échanges et de commerce à Baillif en Guadeloupe et l’aménagement du front de mer de Mamoudzou à Mayotte.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 41 -->
 
 ### LES CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -1341,7 +1311,6 @@ L’écart entre le PLF2020 et l'exécution 2018, soit environ - 140 M€, peut 
 Tous ces chiffrages restent bien sûr des projections par nature assez fragiles.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 ### PROGRAMME 102 - ACCES ET RETOUR E L'EMPLOI
 
@@ -1368,7 +1337,6 @@ Cette recherche de complémentarité connaîtra une impulsion nouvelle dans le c
 - renforcer la coordination des différents acteurs du SPE dont l’action est aujourd’hui éclatée, grâce à une meilleure articulation entre Pôle emploi, les missions locales et les Cap emploi. L’objectif sera à la fois de simplifier le fonctionnement du SPE pour les usagers, de favoriser les mutualisations et d’accélérer la mise en œuvre des transformations structurelles nécessaires à la lutte contre le chômage ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 43 -->
 
 - améliorer l’offre de service de Pôle emploi en direction des demandeurs d’emploi (offre personnalisée, notamment pour les personnes les plus éloignées de l’emploi avec un effort accru vers l’accompagnement global, mutation vers une approche de compétence) et des entreprises (mobilisation renforcée face aux difficultés de recrutement) ;
 
@@ -1393,7 +1361,6 @@ Par ailleurs, le renforcement du volet qualitatif passera par le déploiement de
 Insertion par l’activité économique
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 En contribuant à l’accès à l’emploi des personnes les plus vulnérables, les structures de l’insertion par l’activité économique (IAE) constituent un maillon essentiel de la politique de lutte contre le chômage et la pauvreté tout en contribuant au développement économique des territoires. À ce titre, les moyens déployés par l’État sont significativement augmentés dès l’année 2019 dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, qui vise à permettre à près de 100 000 personnes supplémentaires de bénéficier du dispositif à l’horizon 2022.
 
@@ -1418,7 +1385,6 @@ Le Gouvernement a choisi d’investir massivement dans la formation des jeunes �
 Il est également prévu en 2020 dans la continuité de l’année 2019, une augmentation significative de l’allocation PACEA, destinée à donner un « coup de pouce » aux jeunes ayant conclu un « Parcours contractualisé d’accompagnement vers l’emploi et l’autonomie » (PACEA).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 45 -->
 
 Enfin, plusieurs programmes du Plan d’investissement dans les compétences renforceront l’efficacité de ces démarches, parmi lesquelles : les actions prévues pour le repérage des jeunes les plus en difficulté, le développement de sas de préparation à l’apprentissage pour en maximiser l’efficacité et limiter les ruptures en cours de formation, ou encore le financement de parcours supplémentaires au sein du réseau des écoles de la 2ème chance (E2C) ou de l’Établissement pour l'insertion dans l'emploi (EPIDE). Des mesures spécifiques et temporaires à destination des jeunes étrangers et bénéficiaires de la protection internationale seront également mises en œuvre. Ces mesures, initiées en 2019, prendront leur pleine mesure au cours de l’année 2020.
 
@@ -1441,7 +1407,6 @@ L’expérimentation vise le déploiement d’entreprises à but d’emploi pour
 Fin juin 2019, 11 entreprises à but d’emploi ont été créées au total sur les dix territoires expérimentateurs ; elles comptent 744 salariés (656 ETP contractuels).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p046-t152 pages=46 -->
 - **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
@@ -1472,7 +1437,6 @@ A fin août 2019, plus de 2,2 millions de dossiers CPF ont été validés (en cu
 Annoncé en 2017 et lancé au cours de l’année 2018, le plan d’investissement dans les compétences mobilise, à travers un effort sans précédent, près de 14 Md€ entre 2018 et 2022 à destination des jeunes et des demandeurs d’emploi faiblement qualifiés. Cet investissement est un instrument majeur au service de l’insertion professionnelle de ces publics. Le PIC concourt à la transformation de l’offre de formation afin de mieux répondre aux attentes des demandeurs d’emploi ainsi qu’aux besoins en compétences des entreprises, grâce à un travail d’analyse territoriale et à une offre plus agile.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 47 -->
 
 A la fin août 2019, 476 351 attestations d’inscription en stage (AIS) ont été comptabilisées contre 371 101 à la même période en 2018, soit une augmentation de 28.4%. Une dynamique est donc lancée et, en parallèle des Pactes régionaux et des dispositifs nationaux, des fonds dédiés seront déployés en 2020 pour expérimenter de nouvelles modalités d’intervention des politiques publiques (orientation tout au long de la vie, reconnaissance et montée en compétence, appariement sur le marché du travail) qui devront permettre de capter les effets des actions engagées et les différences significatives engendrées pour les bénéficiaires de la politique de l’emploi et de la formation professionnelle.
 
@@ -1501,7 +1465,6 @@ Les choix d’orientation vers l’apprentissage pour les jeunes et leur famille
 2020 finalisera la transformation de l’apprentissage engagée depuis 2018, avec la mise en œuvre opérationnelle des nouvelles modalités de financement de la formation en apprentissage qui relève désormais de la responsabilité des branches professionnelles via les opérateurs de compétences.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 - Intensifier l’action de l’État en direction des habitants des quartiers prioritaires de la politique de la ville par l’expérimentation des emplois francs.
 
@@ -1530,7 +1493,6 @@ Le programme 111 a pour objectif l’amélioration des conditions d’emploi et 
 Sa responsabilité incombe au directeur général du travail, qui s'appuie notamment sur les services déconcentrés, parmi lesquels, pour l’Outre-mer, les directions des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIECCTE), ainsi que la collectivité territoriale de Saint-Pierre-et-Miquelon.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 49 -->
 
 Améliorer la qualité de l’emploi permet de garantir aux salariés des conditions de rémunération et de travail conformes aux normes collectives et de protéger leur santé et leur sécurité au travail. Améliorer la qualité des relations du travail, c’est contribuer à la résorption des discriminations, et favoriser l’accompagnement des mutations économiques ainsi que l’instauration d’un dialogue social dynamique et équilibré.
 
@@ -1571,7 +1533,6 @@ Les crédits d'interventions du programme 111 permettent de financer :
 Le programme 155 porte les moyens de fonctionnement des politiques publiques mises en œuvre au titre de la mission « Travail et Emploi » placée sous l’autorité de la ministre du travail. Pour ce faire, le programme porte, pour les directions d’administration centrale relevant de la ministre chargée du travail et pour ses services déconcentrés - les directions (régionales) des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DI(R)ECCTE) - et pour l’Institut National du Travail de l’Emploi et de la Formation Professionnelle (INTEFP), l’intégralité de la masse salariale et une partie des moyens de fonctionnement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 En effet, une large part des moyens de fonctionnement de ces services a été transférée en loi de finances vers d’autres programmes :
 
@@ -1602,7 +1563,6 @@ Par ailleurs, une enveloppe budgétaire de crédits HT2 sera allouée au PLF 202
 Le SITAS assure des missions relevant de l'inspecteur du travail et intervient dans le domaine de la formation professionnelle, de l'emploi et de l'insertion professionnelle mais également dans le domaine des affaires sociales. Depuis le décroisement des compétences entre l'Etat et le Territoire des Iles Wallis et Futuna en 2017 le ministère du travail a pris en charge les rémunérations de 5 agents exerçant des missions pour l'Etat au sein du SITAS, mais ces crédits T2 n’ont pas été accompagnés de crédits de fonctionnement HT2. En conséquence, les dépenses de fonctionnement sont assurées principalement sur le budget de la collectivité du Territoire des Îles Wallis et Futuna et de manière résiduelle sur le programme 307 relevant du ministère de l'Intérieur. Aussi, afin d’assurer une cohérence de gestion, une enveloppe de 50 000€ de crédits HT2 est portée au PLF 2020.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 51 -->
 
 Enfin, il n’y a pas d’opérateurs en outre-mer financés par le programme 155.
 
@@ -1641,7 +1601,6 @@ Les actions financées par le programme 775 relèvent :
 Le programme 775 permet ainsi aux différents acteurs du développement agricole et rural d'engager des actions de fond visant à décliner le projet agro-écologique, notamment dans les domaines de la protection des milieux, de la soutenabilité des modes de production ou encore de l'évolution des systèmes d'exploitation et des pratiques techniques vers la double performance économique et environnementale
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 ### CONTRIBUTION DU PROGRAMME À L’AXE 1 DE POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -1688,7 +1647,6 @@ Action 27 : moyens de mise en œuvre des politiques publiques et gestion des int
 Action 28 : pêche et aquaculture
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 53 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -1730,7 +1688,6 @@ Le MAA a publié en novembre 2018 son document de politique pour les Outre-mer q
 Le ministère s'attache à contractualiser avec les PTOM pour la mise en œuvre de ses ambitions. Ainsi, une convention-cadre a été signée avec la Polynésie française en septembre 2018. Une autre le sera en septembre 2019 avec Wallis-et-Futuna. Pour Saint-Pierre et Miquelon, la mise en œuvre des crédits du 149 est effective depuis le 1 er janvier 2019 par convention en compte de tiers.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 Compte-tenu de l'hétérogénéité des situations tant au niveau institutionnel qu'à celui du développement   du secteur agricole, la déclinaison des ambitions doit être effectuée au niveau des territoires.
 
@@ -1763,7 +1720,6 @@ L'ODEADOM met en œuvre des aides nationales financées sur deux enveloppes dist
 - les crédits relevant du CIOM : l'enveloppe agricole du CIOM est utilisée pour intervenir au profit des productions locales de diversification et du développement endogène, en complément national du dispositif européen POSEI. ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 55 -->
 
 - les autres crédits, dont le niveau demeure stable, s'élèvent à 6,1 M€ en 2019. Une partie importante de ces crédits participe au financement de dispositifs mis en œuvre dans le cadre du FEADER. En effet, l’ODEADOM intervient en contrepartie nationale aux cinq programmes de développement rural (PDR) ;
 
@@ -1808,7 +1764,6 @@ Les rhums traditionnels des DOM bénéficient d'un dispositif fiscal dérogatoir
 \6. recherche & développement, connaissance des forêts tropicales et des territoires.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p056-t152 pages=56 -->
 - **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
@@ -1849,7 +1804,6 @@ A ce titre, la DGCCRF est particulièrement mobilisée pour vérifier l’applic
 En effet, afin de lutter contre la vie chère, cette loi, ainsi que son décret d’application du 26 décembre 2012, prévoient la négociation annuelle, entre l’Etat et les professionnels de la distribution, d’une liste de produits de consommation courante à prix modérés. La DGCCRF, au sein des pôles C des DIECCTE, est chargée d’en vérifier les conditions d’application dans les départements concernés (Guyane, Martinique, Guadeloupe, La Réunion et Mayotte).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 57 -->
 
 Les magasins de ces départements sont inspectés régulièrement par des agents de la DGCCRF.
 
@@ -1872,7 +1826,6 @@ En parallèle, la DGCCRF a renforcé ses actions de contrôle des coûts pertine
 Des difficultés récurrentes demeurent cependant en ce qui concerne la fixation des marges des opérateurs de la distribution des carburants au stade du détail. En particulier, les gérants de stations-services en contrat de location avec un fournisseur grossiste ont fait part de difficultés financières à l’issue de leur contrat de location-gérance du fait de la suppression, par la réforme de 2013, du régime d’indemnisation interprofessionnel préexistant. Suite à la mission menée par l’IGF sur cette question en 2017, la DGCCRF a apporté son concours technique à la DGOM, en lien avec la DIECCTE de Guadeloupe, pour la rédaction et la mise en œuvre d’un protocole propre à la Guadeloupe signé le 1er février 2018. Cette démarche se poursuivra avec les autres départements ultramarins à l’échéance de leurs protocoles.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 Dans le cadre du soutien au réseau des DIECCTE, la DGCCRF continue d’apporter son expertise et son savoir-faire aux agents des pôles C, afin de les accompagner dans l’exercice de contrôle du cadre réglementaire de fixation des prix des carburants et du gaz. Ainsi, à la demande formulée par les DIECCTE de La Réunion et de Mayotte, une formation a été menée en juillet 2018 en associant plus largement leurs agents et les préfectures.
 
@@ -1905,7 +1858,6 @@ Business France participe à deux actions du « Livre bleu des outre-mer » :
 - 24.14 : valoriser les outre-mer comme lieux d’accueil d’investissements directs extérieurs ; Business France s’engage à fournir des packs de communication adaptés aux différents territoires, à mettre en place des prestations permettant d’aider les territoires à structurer leurs démarches d’attractivité, à organiser les étapes d’un « road show » dans différents pays et villes ciblant les investisseurs directs étrangers ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 59 -->
 
 - 24.15 : diffuser la culture de l’export dans les outre-mer, notamment par la mise en place d’un plan de communication spécifique aux lycées et aux établissements d’enseignement afin de permettre aux jeunes ultramarins de s’approprier le dispositif « Volontaire internationaux en entreprise » (VIE) reconnu comme un tremplin pour une carrière à l’export.
 
@@ -1934,7 +1886,6 @@ La douane contribue également à la perception des fonds affectés au budget de
 S’agissant des échanges de marchandises, en 2020, la douane réaffirmera son engagement dans l’accompagnement du développement des entreprises des départements, régions et collectivités d’outre-mer (DROM-COM) à l’international. Dans ce cadre, elle s’efforcera de promouvoir les autorisations permettant à la fois de faciliter et sécuriser les opérations du commerce international. Une attention particulière sera accordée à la délivrance des rescrits.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 Par ailleurs, des mesures spécifiques à chaque DROM-COM sont mises en œuvre. Ainsi, la DGDDI a accompagné le territoire de la Polynésie comme assistance à la maîtrise d’ouvrage dans le cadre du développement du nouveau système de dédouanement dématérialisé « Fenix ». Ce projet a abouti le 27 juin 2019 après 5 ans de travail. Ainsi, après le lancement de la « Taxation des voyageurs » à l’aéroport en 2017 proposé par la douane, les volets « fret express », fret maritime et aérien sont opérationnels. Ce nouveau logiciel permet de gagner du temps en dématérialisant la déclaration en douane, l’application étant disponible sur Internet. Des simplifications ont été proposées par la douane afin de permettre des opérations de dédouanement plus rapides. La douane a accompagné les opérateurs à travers des formations et des réunions de suivi tout au long du projet.
 
@@ -1969,7 +1920,6 @@ Les projets portés par les collectivités d’outre-mer soumises au code des po
 Dans le cadre du premier objectif, l’Etat a mis en place un nouvel appel à projets « Cohésion numérique des territoires » (CNT), pour un montant de 100 M€ (pour l’ensemble du territoire français). Ce dispositif permet de soutenir l’équipement des foyers dont l’accès à internet à bon haut débit par une technologie filaire n’est pas possible et ne le sera pas, selon les prévisions de déploiement actuelles, d’ici fin 2020. Ce dispositif est mis en place en partenariat avec les opérateurs de communications électroniques qui proposent des offres d’accès à Internet par satellite, boucle locale radio ou 4G fixe.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 61 -->
 
 Dans le cadre du second objectif, l’Etat était engagé, au 31 décembre 2018, à hauteur de 150 millions d’euros, pour soutenir le déploiement de réseaux d’initiative publique ultramarins dans le cadre de l’appel à projets « France très haut débit - réseaux d’initiative publique » (RIP). Ces initiatives portées par les collectivités d’outre-mer connaissent des états d’avancement variés. En effet, certains territoires ont signé des conventions de financement avec la Caisse des dépôts et consignations, ou devraient le faire dans les prochaines semaines (Martinique, Saint-Pierre-et-Miquelon, etc.). D’autres devraient bénéficier d’une décision de financement du Premier ministre d’ici la fin de l’année 2019 (Guadeloupe, Saint-Barthélemy, La Réunion), préalable à la mise en place d’une telle convention de financement. Enfin, des difficultés spécifiques aux territoires de la Guyane, de Saint-Martin et de Mayotte ont justifié la mise en place de dispositifs de soutien complémentaires (cf. « Les plans d’urgence en faveur de la Guyane, etc »).
 
@@ -1994,7 +1944,6 @@ Par ailleurs, spécifique aux territoires ultramarins l'appel à projets « Con
 Le livre bleu de l’Outre-mer avait listé les problématiques de plusieurs territoires, y compris de ceux d’entre eux qui, hors champ d’application du codes des postes et des communications électroniques, n’étaient pas éligibles aux différents fonds du PFTHD (CNT, CTN, RIP) mais souhaitaient cependant bénéficier d’un soutien pour le déploiement d’équipements structurants, indispensables à leur développement. Ainsi, les territoires de Wallis-et-Futuna et de la Polynésie Française, sur lesquels le CPCE ne s’applique pas, bénéficieront d’un soutien de l’ordre de 13,4  millions d’euros pour leurs déploiements de câbles sous-marins et de réseaux de fibres optiques. Le livre bleu prévoit également, la construction de 4 pylônes de téléphonie mobile sur la RN1 en Guyane et d’infrastructures pérennes pour l’accueil de réseaux de fibre optique sur Saint-Martin à hauteur de 6,5 millions d’euros, dont au maximum 5M€ de fonds de l’Etat.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 Une proposition a également été retenue concernant la mise en place d’un programme exceptionnel de renforcement de la couverture mobile sur fonds publics dans les DOM, faute pour ceux-ci de pouvoir bénéficier du dispositif de couverture ciblée de métropole (convenu avec les opérateurs dans le cadre du New Deal mobile en échange de l’abandon de recettes sur les attributions de fréquence en métropole uniquement). Une enveloppe de 10 millions d’euros a été sécurisée pour ce programme, afin de répondre au cas par cas aux problèmes spécifiques de couverture mobile outre-mer. Un diagnostic de couverture est actuellement en cours de réalisation par les collectivités sur chacun de leur territoire.
 
@@ -2029,7 +1978,6 @@ Il comprend 4 actions :
 3 : avances de Frais de TFPB revenant aux départements et collectivités territoriales uniques ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 63 -->
 
 4 : avances de TICPE et Frais (de CFE, TH, CVAE) revenant aux régions, collectivités territoriales uniques et au Département de Mayotte.
 
@@ -2077,7 +2025,6 @@ Pour 2020, la prévision nationale ne sera connue que lors de la finalisation du
 [^1]: [1] Il s’agit des produits nets (lissés suite à la révision des valeurs locatives des locaux professionnels) issus des rôles.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -2115,7 +2062,6 @@ L’indicateur concerne la Guadeloupe, la Guyane, la Martinique et la Réunion. 
 Sous-indicateur n° 1 : l’écart, exprimé en nombre de points, est mesuré en calculant la différence entre d’une part, le taux de croissance d’une année sur l’autre de l’emploi salarié dans les entreprises exonérées de cotisations sociales au titre de la législation spécifique à l’outre-mer et d’autre part, le taux de croissance global de l’emploi salarié outre-mer durant la même période.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 65 -->
 
 Sous-indicateur n° 2 : les entreprises analogues prises en compte dans l’hexagone sont celles des secteurs d’activité éligibles outre-mer au dispositif d’exonérations de cotisations sociales et celles de moins de 11 salariés. L’écart, exprimé en nombre de points, est mesuré en calculant la différence entre d’une part, le taux de croissance d’une année sur l’autre de l’emploi salarié dans les secteurs et entreprises exonérés de cotisations sociales au titre de la législation spécifique à l’outre-mer et d’autre part, ce même taux dans les entreprises analogues (secteurs d’activité éligibles outre-mer, entreprises de moins de 11 salariés) de l’hexagone.
 
@@ -2150,7 +2096,6 @@ L’action du SMA se caractérise par deux démarches complémentaires concouran
 2) la seconde démarche du SMA se caractérise par une insertion dans l’emploi en proposant chaque année un volume défini de contrats d’embauche d’un à trois ans de volontaires techniciens au titre d’une première expérience professionnelle.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 L’indicateur 2.1 (qui est également indicateur de la mission) mesure l’insertion des volontaires du SMA dans chacune des collectivités d’outre-mer où ce dispositif est présent. Il est composé de deux sous-indicateurs.
 
@@ -2200,7 +2145,6 @@ En 2018, le SMA a accueilli 5 970 bénéficiaires. Elle a marqué une phase de s
 Considérant les résultats obtenus en 2018, la prévision du taux d’insertion de 2019 est actualisée à hauteur de 80 (contre 78 % inscrit au PAP 2019). Pour atteindre cette performance, le SMA pourra s’appuyer sur la dynamique de son réseau entrepreneurial, le développement de l’offre de formation qualifiante en outre-mer, et un partenariat renforcé avec LADOM.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 67 -->
 
 La cible de 2020 est en revanche maintenue à hauteur de 78 compte tenu d’une réévaluation du mode de calcul prévue en 2020 en vue d’harmoniser la construction des deux indicateurs de l’objectif 2 du programme 138 (taux d’insertion calculé notamment sur la base de l’obtention d’un CDD d’au moins 6 mois contre 1 mois actuellement).
 
@@ -2237,7 +2181,6 @@ Pour 2019 et 2020, les cibles sont donc augmenté à hauteur de 61 % puis 62 %
 - le renforcement des compétences des conseillers et de nouveaux outils méthodologiques pour accompagner le stagiaire : LADOM met en œuvre un plan de formation renforcé de ses équipes de conseillers afin de leur apporter de nouvelles compétences liées au suivi individualisé pour un parcours vers l‘emploi ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 - un suivi accru des situations au terme du parcours en mobilité.
 
@@ -2280,7 +2223,6 @@ Pour 2019 et 2020, les cibles sont donc augmenté à hauteur de 61 % puis 62 %
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER Outre-mer DPT 69 -->
 
 <!-- tableau id=p069-t118 pages=69 -->
 | niveau IV et V - La Réunion | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
@@ -2332,7 +2274,6 @@ La loi « pour la liberté de choisir son avenir professionnel » comprend des
 Les effets de la mise en œuvre de la loi seront pleinement constatés en 2020 compte tenu des mesures d’application déployées en 2019. S’agissant d’une réforme systémique dont l’ensemble des acteurs doit désormais s’emparer, une prévision de hausse modérée est affichée sur l’année 2020.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
 La part des apprentis préparant un diplôme de niveau IV et V est fixée à 71% afin de prendre en compte l’effet de la mise en œuvre à compter du 1er janvier 2019 de l’aide unique aux employeurs d’apprentis.
 
@@ -2369,7 +2310,6 @@ Par ailleurs, la loi a permis de porter à trois ans, au lieu de 24 mois, la pos
 Ainsi, les prévisions relatives aux taux d’insertion dans l’emploi en contrat de professionnalisation sont à la hausse sur l’année 2020.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 71 -->
 
 ## AXE 2 : OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER
 
@@ -2428,7 +2368,6 @@ Mayotte dispose d’un Centre universitaire de formation et de recherche.
 Ces universités pluridisciplinaires proposent une offre de formation générale jusqu’au niveau de la licence, qui se réduit ensuite, au niveau master et doctorat, sur des formations spécialisées, ciblées au regard des besoins et de l’environnement spécifique des collectivités.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Une mobilité pour les étudiants souhaitant poursuivre leurs études supérieures dans d’autres filières est mise en œuvre par le Passeport-mobilité Études (PME) financé par le ministère des Outre-mer. Cette politique est poursuivie et son efficience améliorée dans le cadre du fonds de continuité territoriale instauré par la loi du 27 mai 2009 pour le développement économique des Outre-mer (LODEOM).
 
@@ -2467,7 +2406,6 @@ Aussi, contribuent à ce deuxième axe quatorze programmes relevant de 5 mission
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 73 -->
 
 ### PROGRAMME N°167 - LIENS ENTRE LA NATION ET SON ARMÉE
 
@@ -2502,7 +2440,6 @@ Enfin, les CSN ultramarins assurent la conservation et la gestion des archives d
 ### Action 2 « Politique de mémoire » :
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Les services de proximité de l’ONAC-VG outre-mer participent localement à l’organisation de chaque journée nationale commémorative ainsi qu’aux commémorations exceptionnelles liées au calendrier mémoriel annuel. Ils organisent également sur leur territoire des concours scolaires pour l’enseignement primaire « Les petits artistes de la mémoire, la Grande Guerre vue par les enfants » et pour le secondaire avec un concours de bande dessinée « Bulles de mémoire ».
 
@@ -2531,7 +2468,6 @@ L’enjeu majeur de l’Ecole en outre-mer est la maîtrise de la lecture et des
 A l’occasion des ateliers locaux des Assises des outre-mer réunis d’octobre 2017 à avril 2018 sur l’ensemble des territoires d’outre-mer, les ultramarins ont placé l’enseignement en tête de leurs préoccupations pour la jeunesse. Dans le Livre Bleu issu de ces Assises et remis en juin 2018, le Gouvernement a retenu comme priorité l’accès de tous à une éducation de qualité, qui suppose un accompagnement renforcé des élèves dans et hors l’école. A ce titre, l’année scolaire 2018-2019 a été mise à profit pour préparer le déploiement, à la rentrée scolaire 2019, d’un dispositif inspiré de "Devoirs faits" dès l’école élémentaire dans tous les territoires d’outre-mer.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 75 -->
 
 L’objectif de cette mesure est de réduire les écarts entre les outre-mer et la métropole dans la maîtrise des savoirs fondamentaux : lire, écrire, compter et respecter autrui, et ce dès le plus jeune âge. En outre, ce dispositif s’inscrit dans le prolongement de l’accompagnement éducatif déjà mis en place dans les écoles d’outre-mer et sera pris en charge par des enseignants, des volontaires du service civique ainsi que par des associations répertoriées. Il permettra à tous les élèves de l’école primaire qui le souhaitent, de bénéficier d’une aide au travail personnel après la classe.
 
@@ -2560,7 +2496,6 @@ Par ailleurs, un effort particulier a été fait sur le recrutement et la format
 La mise en œuvre du Livre Bleu outre-mer permettra d’évaluer le dispositif des ILM de Guyane dans le cadre d’une démarche d’évaluation plus globale des dispositifs déjà mis en œuvre dans les DROM et à Wallis-et-Futuna pour prendre en compte le plurilinguisme dans les apprentissages.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 ### LE PLAN D'ACTION EN FAVEUR DE MAYOTTE
 
@@ -2595,7 +2530,6 @@ Ce programme regroupe l’ensemble des moyens affectés par l’Etat à l’exer
 Le programme 141 contribue à la mission du système éducatif de faire progresser l’égalité scolaire, de garantir à tous les élèves l’acquisition d’un socle commun de connaissances, de compétences et de culture indispensables à chacun pour développer ses talents et atteindre ses objectifs personnels et professionnels.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 77 -->
 
 L’enseignement du second degré public concourt à la réalisation des objectifs que la Nation a fixé au système éducatif, en outre-mer comme en métropole, à savoir :
 
@@ -2620,7 +2554,6 @@ La Polynésie française et la Nouvelle-Calédonie vont également appliquer les
 Pour la seconde fois en 2018, les épreuves écrites des baccalauréats général et technologique passées par les candidats de Nouvelle-Calédonie ont été corrigées en Nouvelle-Calédonie permettant ainsi une reconquête du temps scolaire du mois de décembre pour les élèves.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 ### LE PLAN D'ACTION EN FAVEUR DE MAYOTTE
 
@@ -2655,7 +2588,6 @@ Le programme « Vie de l’élève » regroupe l’ensemble des moyens affect�
 Les conditions de vie de l’élève à l’école ont une importance majeure pour favoriser les apprentissages. Cet environnement est porteur en lui-même de formation et contribue à l’acquisition du socle commun de connaissances, de compétences et de culture.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 79 -->
 
 L’aide aux devoirs (« devoirs faits »), mis en place en 2017, se poursuit pour les collégiens qui le souhaitent ou qui ont été identifiés par les équipes éducatives, ce qui leur permet de bénéficier d’études accompagnées après la classe.
 
@@ -2676,7 +2608,6 @@ Enfin, l’ouverture des établissements scolaires sur leur environnement géogr
 L’outre-mer a été définie comme priorité territoriale en termes de contrats aidés. Les collectivités d’outre-mer (Guadeloupe, Guyane, La Réunion, Martinique, Mayotte) ont ainsi bénéficié d’un traitement particulier dans la gestion des contrats aidés : en 2019, après transformation de contrats aidés en AESH (accompagnants d'élèves en situation de handicap) comme dans les autres académies, le contingent Education nationale de contrats aidés destinés à la vie scolaire a été maintenu à 1 500 pour l’outre-mer.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 ### LE PLAN D'ACTION EN FAVEUR DE MAYOTTE
 
@@ -2713,7 +2644,6 @@ La principale contribution porte sur les crédits du titre 2 et concerne la pris
 Outre cette prise en charge, l’Etat verse chaque année à la Polynésie française une subvention de 1 M€ pour le financement des dépenses effectuées par les établissements d’enseignement privés qui y sont implantés. Il participe également aux dépenses des écoles primaires de Wallis et Futuna et verse ainsi à la Mission catholique, à laquelle a été concédé l’enseignement primaire, une subvention annuelle de 1,4 M€. Il contribue également aux dépenses de rémunérations des personnels non enseignants afférents à l’externat des collèges et des lycées sous contrat d’association par le versement du forfait d’externat à la Polynésie française (12 M€), à Mayotte (0,5 M€) et à Saint-Pierre et Miquelon (0,3 M€).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 81 -->
 
 Le processus de contractualisation à Mayotte, département depuis le 31 mars 2011, a permis au sein d’un établissement d’enseignement adapté d’augmenter le nombre de classes bénéficiant d’un contrat de 6 (65 élèves) à la rentrée 2011 à 13 (204 élèves) à la rentrée 2018.
 
@@ -2760,7 +2690,6 @@ Dans le cadre de la départementalisation, par dérogation au régime de droit c
 Pour la période 2019-2022, l’enveloppe prévue dans le contrat de convergence pour les constructions scolaires du second degré à Mayotte s’élève à 334 M€ soit un montant moyen de l’ordre de 83,5 M€ par an. Le montant annuel permet, outre les nouvelles constructions, de financer dans différents établissements des opérations relatives à la sécurisation, à la maintenance, au premier équipement, à la rénovation des infirmeries, aux blocs sanitaires, aux plateaux sportifs, à la restauration et aux stations d’épuration. Ces opérations d’investissement sont soumises à des aléas (disponibilité du foncier sur l’île, conditions climatiques) qui peuvent entraîner un retard dans le calendrier prévisionnel de réalisation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Les opérations en cours devraient permettre l’ouverture en 2019 du collège de Bouéni, de l’hôtel d’application du LPO de Kawéni, et la poursuite de l’extension du collège de Sada et du lycée de Kahani 2.
 
@@ -2795,7 +2724,6 @@ Les crédits sont versés sous forme de subventions aux collectivités locales. 
 La presque totalité des crédits de paiement mis à disposition en 2018, soit 1,990 M€, a été rendue au SAAM en 2018 en raison d’un arrêt de chantier de plusieurs mois dû à la mise en place de la Collectivité Territoriale de Guyane (CTG) et au manque de budget de la collectivité. 995 464 € ont à nouveau été mis à disposition en 2019.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 83 -->
 
 A Cayenne, le projet de la caserne Loubère, porté par le préfet, intègre le transfert de 12 agents du rectorat dans le cadre de la nouvelle organisation des services de l’Etat voulue par le Président de la République.
 
@@ -2830,7 +2758,6 @@ L'enseignement agricole a plus particulièrement pour mission, dans les départe
 Le programme 143 contribue à l’axe 2 « Offrir une véritable égalité des chances à la jeunesse outre-mer ».
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Depuis 2019, une attention particulière est portée par le ministère de l'agriculture et de l'alimentation sur   l'offre en enseignement agricole de ces territoires avec une volonté affirmée d'ouvrir des classes là où elle est sous-dimensionnée (Mayotte, Guyane).
 
@@ -2871,7 +2798,6 @@ Dans l’océan indien (Mayotte et La Réunion), on dénombre en septembre 2019
 - dans le privé rythme approprié : 7 établissements scolaires et 5 de formation continue.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 85 -->
 
 Enfin, dans le secteur pacifique, les collectivités d'outre-mer (Polynésie française, Nouvelle-Calédonie et Wallis) comptent en septembre 2019 des établissements d'enseignement agricole qui diffusent, dans des conditions similaires, les mêmes enseignements et formations agricoles du deuxième degré :
 
@@ -2936,7 +2862,6 @@ Enfin, dans le secteur pacifique, les collectivités d'outre-mer (Polynésie fra
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 1 : en Nouvelle-Calédonie et à Wallis et Futuna, les élèves peuvent bénéficier de bourses de la collectivité territoriale. D'où l'absence de boursiers connus au ministère de l'agriculture et de l'alimentation.
 
@@ -2973,7 +2898,6 @@ Par le financement de la recherche universitaire et en imbrication étroite avec
 Au service de ces objectifs nationaux, les opérateurs du programme sont amenés à consolider leur positionnement européen et international et, par ailleurs, à améliorer l’efficience de leur gestion.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 87 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -3002,7 +2926,6 @@ L’application stricte de l’ordonnance n° 2014-806 du 17 juillet 2014 partic
 La visibilité de l’UA sera d’autant plus grande que l’établissement sera en mesure de se construire une identité propre. Il s’agit donc d’encourager et d’accompagner, sur chacun des deux pôles universitaires qui composent l’UA, les projets de formation et de recherche de qualité qui mettent en valeur ses compétences particulières.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 L’attractivité de l’UA repose sur un accroissement de ses interactions avec les décideurs économiques et les acteurs de la recherche présents sur les territoires de Guadeloupe et de Martinique. De ces interactions, naîtront des formations innovantes à fort potentiel d’insertion professionnelle et des réalisations et collaborations scientifiques qui contribueront au rayonnement de la recherche.
 
@@ -3038,7 +2961,6 @@ Le CUFR de Mayotte effectuera sa première contractualisation en vague E (2020-2
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 89 -->
 
 Les universités ultra-marines sont partenaires des actions ci-dessus souvent par le biais des équipes de recherche présentes sur leur territoire. Seule l’action NCU TREC – Trajectoire réussite des étudiants en Calédonie, est portée directement par une université ultra-marine (dotation : 6M€).
 
@@ -3088,7 +3010,6 @@ Le programme 150 participe à l’investissement en Outre-mer, essentiellement �
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p090-t206 pages=90 -->
 - **Titre** : Par ailleurs dans les contrats Etat-collectivités qui ont été signés en Nouvelle-Calédonie et Polynésie Française, le MESRI participe financièrement sur le programme 150 comme suit :
@@ -3127,7 +3048,6 @@ L’outil principal de pilotage des opérateurs est le contrat pluriannuel pass�
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 91 -->
 
 <!-- tableau id=p091-t114 pages=91 -->
 | Licence |  |  |  |  |  |  |  |  |
@@ -3167,7 +3087,6 @@ Aussi, à côté des indicateurs bruts, des taux simulés sont calculés par ét
 - âge au baccalauréat (4 modalités : à l’heure ou en avance, en retard d’un an, en retard de plus d’un an, non bachelier)
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 - ancienneté d’obtention du baccalauréat (4 modalités : baccalauréat obtenu l’année de l’entrée à l’université, obtenu un an avant, obtenu deux ans avant ou plus, non bachelier)
 
@@ -3204,7 +3123,6 @@ Le programme 231 « vie étudiante » est doté de crédits destinés principa
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 93 -->
 
 Les étudiants ultramarins bénéficient de l’ensemble des aides accordées aux étudiants en métropole qu’il s’agisse des aides :
 
@@ -3246,7 +3164,6 @@ La répartition par territoire, au 19 juin 2019, des bourses sur critères socia
 - Polynésie française : 1 607
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Pour un total de : 25 457
 
@@ -3287,7 +3204,6 @@ Le montant LFI 2019 de l’opérateur (ASC) est estimatif : un taux d’évolut
 Les crédits versés par le programme « Jeunesse et vie associative » aux départements et collectivités d’outre-mer sont destinés au soutien du réseau information jeunesse, au soutien des politiques partenariales locales et, depuis 2017, au développement et à l’animation du service civique (crédits auparavant gérés par l’Agence du service civique). Le montant de cette contribution correspond aux montants délégués par le MENJ aux services de l’Etat en outre-mer chargés de l’animation du service civique.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 95 -->
 
 Au-delà des financements directs du programme, l’action de l’agence du service civique est sensible dans les territoires ultra-marins. En 2018, 7 345 volontaires ont réalisé une mission Outre-mer, soit 8,8 % des nouveaux volontaires recrutés au titre de cette année.
 
@@ -3316,7 +3232,6 @@ Le ministère en charge de la jeunesse s’appuie sur deux acteurs nationaux pou
 Au-delà du soutien financier apporté à ces deux têtes de réseau (une CPO pluriannuelle conclue avec l’UNIJ (95  000 euros par an) et une avec le CIDJ (1,2 millions d’euros par an)), le programme 163 permet également de soutenir financièrement les Centres Régionaux d’Information Jeunesse (CRIJ), dont ceux présents en Outre-mer, qui animent un réseau de proximité constitué de structures infrarégionales Information jeunesse appelées historiquement Bureaux informations jeunesse (BIJ) et Points informations jeunesse (PIJ).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Les politiques de jeunesse ont vocation à être co-construites avec les jeunes concernés et l’ensemble des partenaires. C’est tout le sens de la loi dite « Égalité et Citoyenneté » et de son article 54.
 
@@ -3343,7 +3258,6 @@ Le même de crédits a été délégué en 2019 suite au vote de la loi de finan
 Par ailleurs, le gouvernement a créé, au sein du Programme investissements d'avenir (PIA), une action intitulée ≪ Projets innovants en faveur de la jeunesse . L’agence nationale pour la rénovation urbaine (ANRU) en est ≫ l’opérateur par convention et la direction de la jeunesse, de l’éducation populaire et de la vie associative (DJEPVA) assure la présidence du comité de pilotage de l’action. 54 millions d’euros ont été dédiés au développement de projets par le biais d’un appel à projets publié entre février 2015 et juillet 2016.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 97 -->
 
 Parmi les seize projets retenus, deux portent sur des territoires ultramarins :
 
@@ -3382,7 +3296,6 @@ Le FEJ s’investit dans la production de publications capitalisant les enseigne
 En 2019 deux nouveaux appels à projets sont prévus, l’un concernant l’île de la Réunion sur les questions d’insertion professionnelle des jeunes et de soutien à la vie associative, le second concernant les autres territoires ultra-marins et traitant de la prévention des pratiques à risque en matière de santé.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3423,7 +3336,6 @@ Concernant le développement des pratiques, l’ANS agira au plus près des coll
 [^1]: [1] Données issue d’Elisa au 09/07/2019. La donnée a évolué par rapport à 2015. Sont comptabilisés ici l’ensemble des volontaires ayant débuté une mission de service civique dans les territoires d’Outre-mer entre 1er janvier et le 31 décembre 2018.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer DPT 99 -->
 
 ### Politiques de développement de la haute performance et financement du haut niveau
 
@@ -3470,7 +3382,6 @@ Parmi celles-ci, deux mesures phares sont mises en exergue et ont, dans un premi
 - La mise en œuvre de la mesure de financement des schémas territoriaux de développement du sport est également entamée, puisqu’une première dotation complémentaire a été faite au département de Mayotte fin 2018, et une seconde est d’ores-et-déjà engagée pour la collectivité de Saint-Pierre-et-Miquelon.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 La promotion d’un tel outil est conforme au nouveau modèle de gouvernance nationale du sport français, collégiale et partagée, qui doit permettre d’améliorer l’attractivité des territoires, et la définition d’une offre sportive plus adaptée aux besoins de leurs populations.
 
@@ -3497,7 +3408,6 @@ En 2018, le CNDS a attribué 6 670 000 € dans le cadre de l’enveloppe Outre-
 De plus 4 projets d’équipement de proximité en accès libre ont fait l’objet d’attribution de subventions à hauteur de 617 000 € au titre de l’enveloppe Héritage & Société. Avec les 15 000 € attribués à la mise en accessibilité d’un équipement sportif de Nouvelle Calédonie, l’aide aux équipements sportifs en outre-mer s’est porté au total, en 2018, à 7 302 000€.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 101 DPT -->
 
 ### LES ACTIONS « POST IRMA » EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN
 
@@ -3540,7 +3450,6 @@ Soit un financement de 56 M€ sur 4 ans pour la réalisation d’équipements s
 En dehors de l’enveloppe Outre-mer et Corse, les territoires ultramarins peuvent émarger sur d’autres enveloppes de l’Agence nationale du sport comme sur le Plan Aisance aquatique pour les projets de piscines ou sur l’enveloppe relative à la mise en accessibilité des équipements sportifs et sur l’enveloppe des Équipements structurants nationaux notamment pour les travaux relatifs aux CREPS.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 ### Concernant les subventions attribuées au plan local
 
@@ -3569,7 +3478,6 @@ L’établissement a reçu 226 projets (dont 6 situés en Outre-mer) pour un tot
 La « Fête du sport » a été conçue comme le point culminant et la contribution à l’objectif d’augmenter de 3 millions le nombre de pratiquants d’activités physiques et sportives. Afin d’accompagner la dynamique insufflée par l’organisation des Jeux Olympiques et Paralympiques de Paris 2024, la « Fête du Sport » a ainsi permis, de mettre en mouvement l’ensemble des citoyens et de susciter l’envie de pratiquer une activité physique et sportive. Elle a été organisée du vendredi 21 au dimanche 23 septembre 2018, sur des créneaux à la convenance des porteurs de projets. Cette opération a suscité un véritable engouement en Outre-mer avec 130 projets déposés et 84 structures soutenues pour un montant de 576 800 €.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 103 DPT -->
 
 - Soutien aux grands événements sportifs internationaux
 
@@ -3609,7 +3517,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T2,
 (3) Les montants 2020 de l’opérateur du programme, l’ANS, ne peuvent être mentionnés car non connus à ce stade et afin de respecter l’autonomie budgétaire de ce GIP, et notamment le vote de son conseil d’administration. Dans cette attente, les montants 2019 du P219 pour les dépenses de fonctionnement courant (catégorie 31) et d’intervention (titre 6) sont donc reconduites sur 2020, à structure constante, sans tenir compte des dispositifs transférés du P219 vers l’ANS.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Les indicateurs retenus pour l’outre-mer permettent de mesurer les efforts entrepris par le ministère en faveur de l’outre-mer dans deux domaines :
 
@@ -3661,7 +3568,6 @@ Institut National de la Jeunesse et de l'Éducation Populaire (INJEP).
 INDICATEUR 27.2 : Proportion des crédits déconcentrés de l’agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires  [Programme 219] (du point de vue de l’usager)
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 105 DPT -->
 
 <!-- tableau id=p105-t114 pages=105 -->
 | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision DPT 2019 | 2019 Prévision actualisée | 2020 Prévision |
@@ -3714,7 +3620,6 @@ Les prévisions actualisées 2019 se basent, s’agissant des actions en faveur 
 [^1]: [1] Hors crédits attribués dans le cadre de transferts indirects à la Corse, Polynésie Française et Wallis et Futuna.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p106-t152 pages=106 -->
 - **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
@@ -3761,7 +3666,6 @@ L'évolution des crédits en CP s’explique essentiellement par une sous consom
 Eu égard à la part des crédits affectés aux constructions scolaires au titre du fonds exceptionnel d’investissement qui va croissant d’année en année, l’action 8 est désormais comptabilisée.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 107 DPT -->
 
 ### ACTIONS SUR LESQUELLES SONT IMPUTÉS LES CRÉDITS
 
@@ -3790,7 +3694,6 @@ Concernant l’action n°04 « Sanitaire, social, culture, jeunesse et sports 
 Concernant l’action n°04, le ministère des Outre-mer apporte son soutien aux associations œuvrant dans les champs de la prévention sanitaire et de la lutte contre les discriminations liées au genre. Il participe également au financement du Plan national de lutte contre le VIH/SIDA et autres maladies sexuellement transmissibles. En outre, il contribue au financement de grandes manifestations sportives ultramarines ou s’inscrivant dans l’environnement géographique des collectivités d’outre-mer et à des actions éducatives favorisant l’autonomie, la citoyenneté et l’insertion des jeunes, pour des actions structurantes.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Ainsi, en 2018, plus d’une trentaine de projets ont été soutenus dans le champ de la jeunesse et des sports soit 446 500 € versés aux associations ultra-marines sur ces thématiques. A titre d’exemple, dans le secteur du sport :
 
@@ -3843,7 +3746,6 @@ Ces investissements ont concerné principalement les domaines suivants :
 - désenclavement du territoire ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 109 DPT -->
 
 - infrastructures numériques ;
 
@@ -3903,7 +3805,6 @@ Le maintien et la création d’emplois ainsi que l’amélioration de l’emplo
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Il est également à noter dans les DOM un nombre important de bénéficiaires du RSA (11% du total des bénéficiaires en 20172) et que 20,6%3 des jeunes âgés de 18 ans 25 ans ont prématurément quitté le système d’éducation et de formation.
 
@@ -3938,7 +3839,6 @@ Afin de mener à bien les missions qui lui sont confiées, l’agence bénéfici
 Par ailleurs, le service de l’inspection du travail et des affaires sociales de Wallis et Futuna (SITAS) gère les actions de formation professionnelle en faveur des salariés souhaitant se perfectionner ou compléter leurs connaissances professionnelles en vue de leur maintien dans l’emploi et/ou de leur progression professionnelle et des jeunes demandeurs d’emploi. En 2018, une dotation de 174 899 € en AE/CP lui a été allouée pour le financement de ces actions de formation localement, en Nouvelle-Calédonie ou dans l’hexagone. Un effectif total de 117 stagiaires a ainsi été formé.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 111 DPT -->
 
 Il existe par ailleurs des programmes spécifiques en Nouvelle-Calédonie et à Wallis et Futuna parmi lesquels :
 
@@ -3961,7 +3861,6 @@ Les étudiants bénéficient d’un suivi pédagogique spécifique afin de perme
 Par ailleurs, Les « chantiers de développement local » (CDL) s’adressent à la fois aux adultes et aux jeunes de Nouvelle-Calédonie, de Polynésie française et des îles Wallis-et-Futuna. Les titulaires de CDL sont des stagiaires de la formation professionnelle qui bénéficient d’une aide à la réinsertion sociale et professionnelle, d’une connaissance du monde du travail ainsi que des possibilités d’accès futur à un emploi, en contrepartie d’un travail d’intérêt général. 1 582 671 € en AE=CP ont été consommés en 2018. La LFI 2019 prévoit 1 300 000 € en AE/CP.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Au titre de l’exercice 2018, à Wallis et Futuna, les travaux réalisés dans le cadre des chantiers de développement ont porté notamment sur le nettoyage des villages et l’entretien des « falés ». Ces chantiers sont attribués par chacune des trois circonscriptions bénéficiaires de subventions (UVEA, ALO et SIGAVE) ainsi que par le service de l’inspection, du travail et des affaires sociales (SITAS) qui, à lui seul, a permis à 765 personnes de bénéficier de contrats (648 adultes, 117 jeunes). En Polynésie française, les crédits ont permis de financer le versement d’indemnités auprès de 270 personnes dont 91 jeunes (de 18 à 25 ans), alors qu’en Nouvelle-Calédonie, ils ont permis d’attribuer 143 mois CDL.
 
@@ -3984,7 +3883,6 @@ Le Service militaire adapté (SMA) est un dispositif militaire d’insertion soc
 Le SMA constitue, de par son héritage et son engagement au profit des jeunes et de l’emploi, une composante unique et majeure du dispositif d’insertion dans les départements et collectivités d’outre-mer. Il est aussi de par son action dans le suivi médical, psychologique, social et physique des jeunes, un acteur central de la santé publique dans les territoires. Dans ce contexte, les sept unités du SMA accueillent, forment et accompagnent les volontaires dans un cadre militaire structurant centré sur l’acquisition d’une autonomie et d’une responsabilité citoyenne concrétisée par un emploi ou une sortie positive (par exemple, une poursuite de formation).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 113 DPT -->
 
 Cette formation globale, d’une durée moyenne de 10 mois, repose sur les règles de vie et de discipline militaires, renforcées par un accompagnement socio-éducatif permanent et un suivi individualisé de chaque volontaire. Dans ce domaine, la lutte pour sortir les jeunes de l’illettrisme (40 % d’illettrés en 2018) est une absolue priorité.
 
@@ -4019,7 +3917,6 @@ Le Service de l’inspection du travail et des affaires sociales (SITAS) de Wall
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 ### ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES (142)
 
@@ -4050,7 +3947,6 @@ Enfin, en lien avec les universités d’outre-mer, des licences professionnelle
 - « Qualité, hygiène, sécurité et environnement dans les filières agroalimentaires et biologiques » (La Réunion).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 115 DPT -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -4098,7 +3994,6 @@ L’application du décret n° 2014-1377 du 18 novembre 2014 relatif au suivi 
 Par ailleurs, le développement des stages de réussite (en particulier pour les élèves de CM2), la redéfinition des cycles, notamment le cycle 3 « CM1-CM2-sixième », et le renforcement du conseil école-collège constituent de puissants leviers pour favoriser la continuité des apprentissages et renforcer la cohérence éducative entre l’école et le collège, leviers qui produisent progressivement leurs effets.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Les réalisations pour l’année 2018 font état d’une diminution générale et significative de la proportion d’élèves en retard à l’entrée en sixième. En éducation prioritaire, cette baisse est très significative, si bien que la cible 2020 est dépassée : 14,8 % « en REP+ » pour une cible à 15% et 11,4% « en REP » pour une cible à 12% ; de ce fait, les prévisions actualisées 2019 et les prévisions 2020 sont révisées à la baisse. Au niveau « total » et « hors REP+/REP », la tendance à la baisse observée justifie de maintenir en l’état les prévisions initiales pour 2019 et de fixer les prévisions 2020 au niveau des cibles 2020.
 
@@ -4157,7 +4052,6 @@ Les taux de poursuite en BTS et en IUT ne sont pas concernés par les doubles in
 Les remontées des effectifs d’étudiants dans l'enseignement supérieur sont réalisées à partir d’une dizaine d’enquêtes qui se déroulent en avril N+1. La synthèse de toutes les données recueillies concernant l’année scolaire N/N+1 (pour les élèves qui ont obtenu leur bac l’année N) est effectuée en juin N+1. C’est à partir de cette synthèse que l’on calcule le taux de poursuite des bacheliers dans l’enseignement supérieur, disponible en juin N+1.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 117 DPT -->
 
 - Taux de poursuite dans les 4 principales filières de l'enseignement supérieur des nouveaux bacheliers issus de familles appartenant à des PCS défavorisées
 
@@ -4224,7 +4118,6 @@ SI SIFA – les apprentis + SI OCEAN – examens et concours
 Le taux global de poursuite d'études est relativement stable entre 2016 et 2017. L'année de réalisation 2018 marque une rupture de série car, à partir de 2018, le taux de poursuite global et par sexe, est calculé hors doubles inscriptions licence-CPGE (ce qui fait baisser le taux de 3,8 points). La prévision actualisée 2019 est donc revue à la baisse tout comme la prévision 2020. Il n'en reste pas moins que ces prévisions restent ambitieuses au regard de la réalisation 2018. Elles reflètent en effet, la volonté du ministère de fournir aux élèves les pré-requis nécessaires à la réussite de leurs études et à leur insertion professionnelle, grâce à une orientation choisie et réussie et à une modernisation de l'offre de formation.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Cette politique d’orientation des lycéens vers l'enseignement supérieur est mise en œuvre dans le cadre d’un continuum de formation qui articule les trois années qui précèdent et les trois années qui suivent le baccalauréat (Bac-3/ Bac+3). Elle est déployée sur le territoire académique et régional dans une perspective de renforcement du niveau de la qualification des jeunes. Les « parcours Avenir » dès le collège, le stage professionnel de cinq jours en 3ème, mais surtout l'accompagnement de l'orientation au lycée, notamment dans le cadre du dispositif Parcoursup et le « droit au retour en formation » sont des leviers, qui permettent de donner à chaque jeune la possibilité de construire son avenir professionnel, conformément à son potentiel et ses goûts, y compris pour les jeunes qui ont interrompu leur parcours de formation en cours de cursus. Ce sont des défis majeurs auquel répond également le plan de lutte contre le « décrochage » scolaire.
 
@@ -4241,7 +4134,6 @@ Le taux de poursuite des bacheliers professionnels vers un BTS connaît une amé
 La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'en 2017 est suivie d'une augmentation de 0,8 point entre 2017 et 2018. Les prévisions 2019 et 2020 restent ambitieuses.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 119 DPT -->
 
 ### OBJECTIF DPT-971
 
@@ -4288,7 +4180,6 @@ La première mission de la politique éducative de santé est de participer à l
 La visite médicale dans la 6e année de l’enfant, qui permet notamment de repérer les troubles spécifiques du langage et des apprentissages, revêt une importance particulière avant l’entrée dans les classes élémentaires.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 La gouvernance de la politique éducative sociale et de santé, à tous les échelons du système éducatif, les missions et les moyens des personnels de santé alloués aux académies, le travail partagé à construire avec les personnels de la protection maternelle et infantile et les professionnels de santé libéraux, dans le cadre de la mise en place du parcours « santé-accueil-éducation », contribuent à améliorer le repérage et la prise en charge précoces des troubles et maladies de l’enfant.
 
@@ -4335,7 +4226,6 @@ Précisions méthodologiques
 Le champ est limité aux départements d’outre-mer, Ces données sont obtenues à partir d’une enquête annuelle effectuée auprès des fédérations sportives nationale agréées, qui délivrent les licences, par la mission des études, de l’observation et des statistiques (MEOS), service statistique ministériel des champs jeunesse et sports, qui contrôle la cohérence interne et l’évolution des données transmises par les fédérations. Les chiffres indiqués regroupent les licences stricto sensu. Les données correspondant à la réalisation 2018 sont temporaires. Les prévisions sont discutées chaque année avec les directions départementales d’outre-mer lors des dialogues de gestion. Cet indicateur rend compte de la pratique sportive licenciée dans un club sportif affilié à une fédération française sportive agréée mais il ne permet pas de mesurer la totalité de la pratique sportive. Ainsi, l’enquête réalisée en 2010 sur la pratique physique et sportive en France permet d’estimer que plus des 2/3 des pratiquants de plus de 15 ans ne sont pas adhérents d’une structure (association ou club privé marchand).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER Outre-mer 121 DPT -->
 
 Le taux de licenciation par rapport à la population de ces départements d’outre-mer s’établit à 16,7% en 2018 contre 17,5% en 2017. Il est inférieur à celui constaté en métropole : 24,5% en 2018 contre 24,6% en 2017. L’importance de la pratique non encadrée, le manque d’équipements et d’encadrement qualifié et le coût des licences sont fréquemment avancés pour expliquer cet écart.
 
@@ -4376,14 +4266,12 @@ Le champ recouvre les départements et les collectivités d’Outre-mer (hors Po
 [^109]: [109 940 296 €]). Il convient, par ailleurs, d’y ajouter les aides ponctuelles à l’emploi d’un montant de 289 670 € (1 652 605 € au niveau national) et les aides à l’apprentissage d’un montant de 99 500 € (2 937 578 € au niveau national).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 Les prévisions actualisées 2019 se basent, s’agissant des actions en faveur des personnes en situation de handicap, des femmes, de la professionnalisation du mouvement sportif et du sport santé, sur une progression régulière de la fraction de la part territoriale. S’agissant de 2020, la fiabilité de la prévision doit être appréciée au regard de la généralisation de la mise en place du dispositif relatif aux «  projets sportifs fédéraux (PSF) » qui consiste à responsabiliser les fédérations dans la déclinaison de leur projet de développement fédéral. La cible initiale 2020 du sous indicateur « Moyens financiers consacrés à des actions en direction des territoires socialement défavorisés / total des moyens mobilisés  » fixée dans le DPT 2019 à 49,5% a été portée à 61%, soit une valeur égale à la prévision 2020. De même, pour le sous indicateur «  Moyens financiers consacrés à des actions en direction du « sport santé » / total des moyens mobilisés », où la cible 2020 a été portée de 5,5% à 15%.
 
 [^1]: [1] Hors crédits attribués dans le cadre de transferts indirects à la Corse, Polynésie Française et Wallis et Futuna.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 123 DPT -->
 
 ## AXE 3 : GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER
 
@@ -4414,7 +4302,6 @@ Face à ces phénomènes d’ampleur, une mise à niveau en termes d’équipeme
 Le volet assurantiel constitue une réponse importante et attendue des populations. Le régime d’assurance des risques de catastrophes naturelles prévu aux articles L. 125-1 à L. 125-6 du code des assurances est applicable aux outre-mer. Ces territoires bénéficient en plus de l’aléa cyclonique. Tous les assurés ayant un contrat d’assurance dommages aux biens ou aux véhicules terrestres à moteur bénéficient de plein droit d’une garantie couvrant les dommages matériels directs causés notamment par des catastrophes naturelles. En complément, le fonds de secours pour l’outre-mer (FSOM) est un dispositif permettant d’indemniser les sinistrés ultramarins suite à un événement climatique d’intensité exceptionnelle. Néanmoins, contrairement au régime de catastrophe naturelle, il ne s’applique qu’aux biens non-assurés ou non assurables. Depuis 2014, il est doté en loi de finances initiale de 10 M€ et inscrit à l’action 6 du programme ministériel 123.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Une amélioration de ces deux régimes constitue un axe de progrès et de travail majeur. Concernant le FSOM, la direction générale des outre-mer (DGOM) s’est engagée avec les ministères concernés dans un processus de révision. Il vise à permettre aux sinistrés d’émarger aux dispositifs indemnitaires de droit commun qui présentent un taux d’indemnisation plus avantageux. Il s’agit de limiter les effets adverses du dispositif actuel en délimitant strictement ses modalités d’intervention aux situations non couvertes par un autre dispositif indemnitaire, afin de ne pas dissuader les bénéficiaires de recourir à l’assurance privée. Par ailleurs, le régime d’indemnisation des catastrophes naturelles, il s’agit de le rendre plus rapide, plus transparent et mieux articulé avec les autres garanties. La réforme doit également permettre de simplifier le système de franchises pour le rendre plus incitatif et plus adapté aux différentes catégories d’assurés.
 
@@ -4439,7 +4326,6 @@ La coordination entre les forces de police et de gendarmerie sur un même territ
 Les flux migratoires clandestins importants sont de nature à déstabiliser fortement le fonctionnement des services publics et menacent le pacte social, avec notamment des risques forts d’affrontements inter-communautaires. À ce titre, la lutte contre l’immigration clandestine à terre et en mer est une priorité pour l’ensemble des services de sécurité intérieure. A Mayotte où ce problème est particulièrement sensible, un plan civilo-militaire a été mis en place à l’été 2019 afin de renforcer l’action de lutte contre les migrants clandestins (opération Shikandra) arrivant par bateau en provenance des Comores ou de Madagascar mais aussi depuis peu, de la région des Grands Lacs. Deux des opérateurs du ministère de l’intérieur, la police aux frontières et la gendarmerie nationale, ont dans ce cadre, reçus des renforts significatifs en hommes et en moyens nautiques. L’action des forces de sécurité intérieure s’accompagne d’une collaboration inter services et bénéficie des échanges diplomatiques de coopération.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 125 DPT -->
 
 Les trafics de stupéfiants prospèrent dans les trois océans : au large des Antilles à destination de l’Europe occidentale et de l’Amérique, dans l’océan indien qui est une route pour l’héroïne d’Afghanistan vers l’Afrique de l’Est et l’île Maurice et enfin, dans l’océan pacifique où les îles sont devenues des lieux de passage du trafic de cocaïne entre le continent américain et l’Australie ou la Nouvelle-Zélande. Par ailleurs, la Guyane et la Polynésie française subissent un trafic in corpore, par le biais de mules. En plus d’une stratégie de coopération internationale et régionale, une coopération opérationnelle a été articulée autour de l’office central pour la répression du trafic illicite de stupéfiants (OCRTIS) implanté dans l’arc caribéen et en Guyane, sans oublier les acteurs de l’action d’Etat en mer (AEM). La filière guyanaise fait par ailleurs l’objet d’un traitement spécifique avec la signature d’un protocole entre différents ministères pour intensifier la lutte contre le phénomène des mules.
 
@@ -4464,7 +4350,6 @@ En effet, la situation en matière de sécurité routière est particulièrement
 Ce constat nécessite une action forte et ciblée des pouvoirs publics.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### IV- La coopération régionale
 
@@ -4515,7 +4400,6 @@ Aussi, contribuent à ce troisième axe vingt programmes relevant de :
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 127 DPT -->
 
 ### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
 
@@ -4548,7 +4432,6 @@ Les crédits relatifs aux contributions obligatoires dédiées à la politique t
 En outre, l’action 7 « Réseau diplomatique » héberge les crédits relatifs à l’action de la représentation permanente de la France auprès de la Communauté du Pacifique.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -4584,7 +4467,6 @@ Les forces de souveraineté assurent, sur et à partir du territoire des départ
 En plus de leurs missions de défense, elles sont largement impliquées dans les missions de soutien de l’État au profit de ses représentants (préfets et hauts-commissaires), par les missions de service public, d’action de l’État en mer (dont la marine nationale est le principal contributeur) et de soutien des populations.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 129 DPT -->
 
 Elles contribuent de façon déterminante à la lutte contre le développement de nombreux trafics (trafic maritime de stupéfiants dans les Caraïbes, en océan Indien et dans le Pacifique, orpaillage illégal en Guyane, immigration clandestine à Mayotte, pêche étrangère illégale en Guyane, en Nouvelle-Calédonie, et dans les Terres australes et antarctiques françaises (TAAF)).
 
@@ -4615,7 +4497,6 @@ La sécurisation du centre spatial Guyanais (opération TITAN) nécessite un dé
 Pour assurer la surveillance et le contrôle des vastes espaces maritimes ultramarins, la marine nationale s’appuie sur ses forces (navires et aéronefs) prépositionnées dans sept bases navales outre-mer [1], sur des moyens satellitaires (2 M€ par an), et sur le renfort de moyens aéromaritimes basés en métropole.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 À Mayotte, elle a positionné en 2017 une seconde vedette de gendarmerie maritime ; en 2019, elle renouvellera son intercepteur et elle contractualisera un marché de maintien en condition opérationnelle (MCO) pour l’ensemble des intercepteurs des administrations.
 
@@ -4640,7 +4521,6 @@ Concernant l’océan indien, l’armée de l’air y est présente à travers l
 Enfin, la base aérienne 367 – Cayenne-Rochambeau assure principalement la défense aérienne du Centre spatial guyanais. Elle concourt également aux missions de service public au profit des populations isolées (évacuation sanitaires, distribution de courriers et colis aux communes éloignées) et assure la mission quotidienne d’aéromobilité et de soutien logistique de la lutte contre l’orpaillage illégal (HARPIE).
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 131 DPT -->
 
 <!-- tableau id=p131-t417 pages=131 -->
 - **Titre** : P205 AFFAIRES MARITIMES
@@ -4669,7 +4549,6 @@ L’action n°01 « Sécurité et sûreté maritimes » recouvre le cœur régal
 [^1]: [1] Antilles, Guyane, St Pierre et Miquelon, Mayotte, La Réunion, Nouvelle-Calédonie, Tahiti.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Le volet enseignement de l’action n°02 « Gens de mer et enseignement maritime » est assuré outre-mer par des centres agréés de formation maritime. Le volet sanitaire et social de cette action est exercé, comme sur le territoire métropolitain, par les services locaux des affaires maritimes avec pour objectifs la protection des marins par l’amélioration de leurs conditions de travail, la préservation de la santé et la lutte contre le dumping social.
 
@@ -4694,7 +4573,6 @@ Les crédits d’intervention sont principalement ceux à destination des centre
 L’action du dispositif de contrôle et de surveillance (DCS) a été renforcée par l’acquisition de 2 moyens nautiques de 7,5mts et d’un 4X4 pour un montant total de 642 k€, avec la création d’une ULAM bilocalisée à Cayenne et Saint Laurent du Maroni. Cette action rejoint une priorité citée dans le livre bleu des outre-mer.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 133 DPT -->
 
 ### ACTIONS EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN APRÈS LE PASSAGE DE L'OURAGAN IRMA
 
@@ -4729,7 +4607,6 @@ A l’interface d’enjeux divers, la particularité du programme réside dans s
 Le programme 181 contribue à l’axe 3 de la politique transversale, qui vise à garantir la sécurité des citoyens des territoires d’outre-mer. Outre les engagements internationaux et communautaires (directive inondation notamment) qu’il décline, le programme inclut la réalisation d’une série de plans d’action gouvernementaux dont le Plan climat, le Plan séisme Antilles (PSA) et les plans de prévention des risques technologiques (PPRT). L’élaboration des plans de prévention des risques naturels (PPRN), les Programmes d’Actions de Prévention des Inondations (PAPI) et les actions réalisées dans les DOM par son opérateur, l’Agence de l’environnement et de la maîtrise de l’énergie
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 (ADEME), participent également de la prévention et de la réduction des risques. Ces actions du programme 181 et de son opérateur s’inscrivent dans le cadre des piliers du Livre bleu : territoires à vivre, territoires accompagnés et territoires pionniers.
 
@@ -4759,7 +4636,6 @@ L’engagement financier de l’ADEME dans les CCT des 5 DOM représente près d
 Ces crédits ont vocation à accompagner, en partenariat avec les collectivités « majeures » (à l’exception de la Guyane, la collectivité territoriale n’ayant pas souhaité s’engager) des opérations sur deux programmes principaux que sont l’énergie et le changement climatique (26 M€) et la gestion des déchets et l’économie circulaire (27,3 M€). On notera que le CCT de Guyane ne porte que sur le volet « gestion des déchets ». L’ADEME a souhaité par ailleurs inscrire des crédits sur la question de la gestion des sargasses (3,48 M€) dans les CCT de Guadeloupe et de Martinique. En recherchant systématiquement l’équilibre des crédits ADEME avec ceux des collectivités «  majeures » (hors Guyane), c’est un peu plus de 115 M€ qui seront affectés sur ces programmes.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 135 DPT -->
 
 Le principe d’intervention de l’ADEME repose davantage sur l’identification d’enveloppes financières par programme que sur un ciblage fin des projets d’investissement. Cela offre plus de souplesse mais aussi et surtout permet d’accompagner la montée en compétences des acteurs du territoire, la création de relais ou encore des projets innovants ou expérimentaux. Toutefois, les projets identifiés lors des assises de l’outre-mer, seront nécessairement instruits dans le cadre de ces contractualisations.
 
@@ -4808,7 +4684,6 @@ Illustrations :
 L’ADEME est principalement concernée par le plan d’actions en faveur de Mayotte concourant notamment à la mise en place d’un réseau de 8 déchetteries, d’une plateforme de compostage et la création d’un centre de valorisation des déchets du BTP pour un montant de 7 M€ dont 5,75 de crédits valorisés dans le CCT.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 A noter que l’ADEME n’est pas partie prenante du CTT de Saint Martin mais qu’une enveloppe de 0,9 M€ est indiquée en crédits valorisés.
 
@@ -4843,7 +4718,6 @@ Elle structure son activité autour de partenariats élaborés avec des acteurs 
 - intégration de volets « emplois » dans les filières alternatives créées.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 137 DPT -->
 
 ### PRINCIPALES REALISATIONS DE L’ANNEE 2019 ET DE L’ANNEE 2020 EN MATIERE D’INVESTISSEMENT
 
@@ -4886,7 +4760,6 @@ La DGDDI contribue à l’action de l’Etat outre-mer selon deux orientations 
 - garantir la sécurité des citoyens outre-mer.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE OUTRE-MER
 
@@ -4911,7 +4784,6 @@ Afin de conserver sa capacité d’action en outre-mer, la douane a initié en 2
 Sur le plan immobilier, la douane participe au projet interministériel de création d’un pôle naval étatique sur le site de la pointe Fouillole, à Pointe-à-Pitre, en Guadeloupe. Sa contribution au financement s’élève à 0,8 M€ en 2019 et 1,2 M€ en 2020.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 139 DPT -->
 
 ### PLAN D'URGENCE EN FAVEUR DE LA GUYANE
 
@@ -4952,7 +4824,6 @@ Dans les territoires d’outre-mer, la France présente, en raison de sa prospé
 Les caractéristiques et les contraintes particulières aux départements d’outre-mer justifient des adaptations des règles du code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA) applicables. Pour les autres collectivités, qui sont soumises au principe de spécialité législative, les conditions d’entrée et de séjour des étrangers sont régies par des textes spécifiques qui reprennent en partie les dispositions du CESEDA en les adaptant.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Le programme 303 qui comporte deux volets principaux, la garantie de l’exercice du droit d’asile et la lutte contre l’immigration irrégulière, porte ces ajustements nécessaires aux réalités de l’Outre-mer.
 
@@ -4977,7 +4848,6 @@ La loi n° 2016-274 du 7 mars 2016 relative au droit des étrangers en France
 - la possibilité, pour le procureur de la République, d’ordonner la destruction ou l’immobilisation des embarcations et véhicules ayant servi à l’aide à l’entrée et au séjour irréguliers (infractions mentionnées aux articles L. 622-1 et L. 622-2 du CESEDA) a été étendue à Mayotte et à la Martinique ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 141 DPT -->
 
 - enfin, ni la systématisation du bénéfice du jour franc avant réacheminement pour les mineurs étrangers isolés placés en zone d’attente, ni la possibilité de placer des mineurs dans un local de rétention administrative ne s’appliquent à Mayotte.
 
@@ -5010,7 +4880,6 @@ L’état-major opérationnel de lutte contre l’immigration clandestine (EMOLI
 Ces efforts ont déjà commencé à porter leurs fruits, puisque le nombre d’éloignements a atteint un nombre record depuis début 2019 (plus de 8 000 éloignements par mois) grâce aux moyens dédiés.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### LES PLAN D'URGENCE EN FAVEUR DE LA GUYANE, PLAN D’ACTION EN FAVEUR DE MAYOTTE ET LES ACTIONS « POST IRMA » EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN
 
@@ -5053,7 +4922,6 @@ Les crédits de personnel prévus pour 2019 sont en augmentation de 1 % par rapp
 Les services judiciaires ont pour mission de rendre la justice, en matière civile, pénale, commerciale et sociale. À cet effet, les juridictions tranchent les litiges après avoir tenté de concilier les parties. En matière pénale, le parquet impulse une politique générale de lutte contre la délinquance en liaison avec les préfets et les administrations concernées ; il dirige, contrôle les enquêtes et décide des suites qui peuvent leur être réservées : les juridictions de jugement se prononcent ensuite sur la culpabilité des personnes poursuivies et sur les peines qui leur seront, le cas échéant, appliquées. Elles statuent également sur le dédommagement des victimes.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 143 DPT -->
 
 En ce que les juridictions font partie intégrante de la conduite des politiques de prévention et de dissuasion de la délinquance tout en favorisant la réinsertion, le programme 166 « Justice judiciaire » s'inscrit dans le premier axe stratégique du Livre Bleu « territoires à vivre ».
 
@@ -5085,7 +4953,6 @@ Les BOP concourent d’une part aux actions à vocation opérationnelle :
 D’autre part, ils concourent à l’action n° 8 « support à l’accès au droit et à la justice », en appui du programme 101 « Accès au droit et à la justice ».
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### OPÉRATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER (BOP 166-CIMM)
 
@@ -5118,7 +4985,6 @@ Les études préalables à la création d’un palais de justice à Mamoudzou s�
 Le tribunal foncier de Papeete a été livré en juillet 2018. 814 K€ de CP ont été consommés à ce titre.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 145 DPT -->
 
 Deux opérations portent sur le palais de justice de Papeete et concernent la poursuite de la mise en sûreté avec construction d’une guérite (CFE : 283 K€) ainsi que la création d’un service d'accueil unique du justiciable - SAUJ (CFE : 320 K€) pour laquelle il est prévu la totalité des AE en 2019. 153 K€ de CP en 2019 et 250 K€ en 2020 sont prévus pour ces opérations.
 
@@ -5151,7 +5017,6 @@ La chambre détachée de la cour d’appel de Basse-Terre à Saint-Martin a ét�
 La construction du nouveau palais de justice à Pointe-à-Pitre a été réalisée par l’APIJ sur le site de l’ancienne maison d’arrêt, mis à disposition de l’État par le conseil général. Les travaux ont commencé le 4 décembre 2015 pour une réception du bâtiment le 6 août 2018 et une ouverture au public le 22 octobre 2018. L'inauguration par la garde des Sceaux est intervenue le 2 mai 2019. Le CFE de cette opération s’élève à 37,2 M€. Il a été délégué 12,7 M€ de CP en 2018 et il est prévu de déléguer 2,1 M€ en 2019 et 0,8 M€ en 2020.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 La réhabilitation du palais de justice historique de Pointe-à-Pitre s’inscrit dans le cadre de la loi de programmation 2018-2022 et de réforme de la justice et a été confiée à l’APIJ. Dans le prolongement de la construction du nouveau palais de justice et afin d’optimiser les implantations immobilières des juridictions, il est envisagé de regrouper les autres services dans le palais historique. Des diagnostics sont réalisés en 2019 pour en confirmer cette faisabilité technique et économique. Les travaux s'effectueraient en deux phases : le désamiantage, le déplombage et le curage du bâtiment, puis, les travaux de rénovation du bâtiment (en y intégrant le confortement sismique).
 
@@ -5176,7 +5041,6 @@ La réhabilitation du palais de justice de Fort-de-France s’inscrit dans le ca
 S’agissant de la mission d’assistance de la Guyane, il est prévu de déléguer à l’APIJ, en CP, 410 K€ en 2019 et 140 K€ en 2020. Les travaux de remise en état sur le site Lalouette à Cayenne (TI CPH) se sont achevés en janvier 2019. Des travaux de mise aux normes accessibilité des personnes handicapées à la chambre détachée de Saint-Laurent du Maroni (CFE : 100 K€) et sur le site Lalouette (CFE : 90 K€) sont prévus fin 2019 et début 2020. Des diagnostics amiante sont réalisés en 2019.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 147 DPT -->
 
 L’opération de restructuration et de réhabilitation du TGI de Cayenne a été initiée en 2014. Elle vise à redéployer le tribunal de grande instance dans le palais de justice et à remédier aux désordres mis en évidence par l’étude préalable qui compromettent la pérennité et la sécurité du palais de justice. Après la réalisation des travaux d'urgence en 2015 et des travaux de grosses réparations en 2016, les travaux de réagencement ont débuté en mars 2017. En 2019, dans le cadre des travaux supplémentaires, un diagnostic avant travaux a révélé la présence de matériaux amiantés. Plusieurs actions ont été menées depuis cette découverte : mesures conservatoires pour isoler certaines zones du bâtiment dans un premier temps et mesures d'empoussièrement dans tout le palais de justice qui ont montré l’absence de fibres d'amiante dans l'air. En raison des travaux, un nettoyage fin de tous les locaux et de tous les dossiers a été réalisé afin de supprimer toutes les poussières susceptibles de contenir de l'amiante. Cette opération s’est terminée en juillet 2019. Les juridictions sont relogées provisoirement, majoritairement dans un bâtiment à Larivot pendant les travaux de désamiantage et de restructuration. Le CFE avait été porté à 7,13 M€ compte tenu des difficultés rencontrées et de travaux complémentaires rendus nécessaires (augmentation de 1,7 M€ d’AE affectées en 2018). 1,3 M€ de CP ont été délégués en 2018 et il est prévu de déléguer 2,27 M€ en CP en 2019 et 1,03 M€ en 2020.
 
@@ -5205,7 +5069,6 @@ Sur les crédit de titres 2, l'augmentation entre la LFI 2019 et le PLF 2020 est
 Le programme « Administration pénitentiaire » est l'un des six programmes de la mission « Justice ».
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Sous l'autorité du garde des sceaux, ministre de la justice, et avec le concours des autres services de l'État, des collectivités territoriales, des associations et d'autres personnes publiques ou privées, la direction de l'administration pénitentiaire assure le service public pénitentiaire ; à ce titre, elle participe à l'exécution des décisions pénales, elle contribue à l'insertion ou à la réinsertion des personnes qui lui sont confiées par l'autorité judiciaire, à la prévention de la récidive et à la sécurité publique dans le respect des intérêts de la société, des droits des victimes et des droits des personnes détenues.
 
@@ -5242,7 +5105,6 @@ Les établissements ultramarins sont confrontés à une surpopulation beaucoup p
 La répartition des dotations entre les centres de coût est déterminée sur la base de différents ratios pondérés et définis en fonction de l’activité : surface SHON, nombre de journées de détention (JDD), ETPT et nombre de personnes placées sous main de justice.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 149 DPT -->
 
 Les spécificités de l’organisation administrative de l’Etat au niveau des départements et des collectivités d’outre-mer ont rendu nécessaire une adaptation de l’organisation budgétaire de l’Etat dans les départements et les collectivités d’outre-mer. Ainsi, l’organisation budgétaire se décline en centres de coûts sur chaque département ou territoire. Le traitement des demandes d’achat et des paiements s’organisent au sein de quatre plateformes (centres de services partagés) : en Martinique (zone atlantique), à La Réunion (zone océan indien), en Nouvelle-Calédonie et en Polynésie Française.
 
@@ -5273,7 +5135,6 @@ Le budget consacré à la poursuite des opérations menées par l’APIJ et aux 
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 La variation du programme 182 sur la LFI 2019 en AE sur le titre 5 « dépenses d'investissement » concerne l'opération qui a été engagée en 2010 pour la création d'un UEHC en Guadeloupe et qui s'est terminée en 2018. De plus, toujours sur cette brique, le PLF 2020 est nul car aucune opération immobilière de plus de 60 000 € n'est prévue.
 
@@ -5306,7 +5167,6 @@ La DPJJ est présente dans l’ensemble des 5 départements d’outre-mer avec d
 Les DT implantées sur ces territoires sont rattachées à la DIR Île-de-France – outre-mer (IDF-OM). L’activité outre-mer représente 18,6 % de l’activité de l’inter-région (en mesures suivies). Les principales priorités d’action sont travaillées et inscrites dans le plan stratégique interrégional 2018-2022 et déclinées de manière concomitante dans les projets territoriaux et dans ceux des établissements et services des territoires ultramarins.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 151 DPT -->
 
 En 2018, la DPJJ a pris en charge en outre-mer 6 560 jeunes : 5 239 dans le secteur public et 1 321 dans le secteur associatif habilité (SAH).
 
@@ -5357,7 +5217,6 @@ Dans cette dynamique la DIR IDF-OM a participé pour l’administration en 2019 
 - l’inauguration d‘un établissement de placement éducatif et d’insertion (EPEI) de Guadeloupe au Lamentin en janvier 2018 et l’installation des équipes au premier trimestre 2018 ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 - la diversification des modalités de prise en charge dans les unités éducatives d’hébergement collectif (UEHC) par le placement familial, l’accueil séquentiel et l’expérimentation du placement à domicile, permettant une meilleure individualisation des parcours[6] ;
 
@@ -5398,7 +5257,6 @@ Cette mise à niveau doit se poursuivre en 2019 notamment par :
 - le renforcement en cours de l’action d’éducative auprès des mineurs incarcérés et le développement dans ce cadre d’un ensemble d’activités socialisantes et de formation : développement d’actions en lien avec le service pénitentiaire d'insertion et de probation et la direction des affaires culturelles dans tous les territoires[7] ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 153 DPT -->
 
 - le renforcement à Mayotte du quartier mineur de 30 places, ouvert en octobre 2015, pourvu de 2 postes d’éducateur supplémentaires ;
 
@@ -5429,7 +5287,6 @@ La DIR IDF-OM consolide par ailleurs son partenariat avec d’autres ministères
 La DIR IDF-OM participe aux travaux en cours sur la stratégie nationale de la protection de l’enfance qui comprend un volet dédié aux territoires ultra-marins. Le conseil national pour la protection de l’enfance a récemment créé un groupe de travail spécifique pour les DOM-COM au sein duquel la DPJJ siège et participe aux travaux afférents.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### La mise en œuvre du dispositif citoyenneté – laïcité :
 
@@ -5466,7 +5323,6 @@ Ainsi, en Guadeloupe les consommations de produits toxiques licites et surtout i
 - Participation aux manifestations nationales
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 155 DPT -->
 
 Sur la zone océan Indien, des projets de participation aux manifestations nationales se sont réalisés en 2019 à la Réunion et à Mayotte. Ainsi, une équipe de jeunes Mahorais préparés et encadrés par l’UEAJ de Mamoudzou est venue participer au « Parcours du goût »[8] à Cagnes-sur-Mer. L’ambition éducative de ces projets a été accentuée en intégrant une dimension citoyenne, républicaine et humaniste visant à la lutte contre les discriminations par des visites de sites emblématiques comme le Sénat, le mémorial de la Shoah et l’Institut du monde arabe.
 
@@ -5515,7 +5371,6 @@ Cette action est principalement mise en oeuvre par les services de la direction 
 [^8]: [8] Concours culinaire national créé en 1999, les Parcours du goût réunissent une trentaine d’équipes venues de toute la France composées de jeunes et de professionnels de la PJJ et permettent de faire découvrir à a fois les missions de la PJJ et le potentiel des jeunes qu’elle prend en charge.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 La direction centrale de la police judiciaire (DCPJ) est également présente dans les départements et collectivités d’outre-mer au travers de la direction interrégionale de la police judiciaire (DIPJ) de Pointe-à-Pitre, compétente sur les trois départements de la Guadeloupe, de la Martinique et de la Guyane, ainsi que dans la collectivité de Saint-Martin. Cette direction peut s'appuyer, au sein de ces territoires, sur l'antenne de l'office central pour la répression du trafic illicite des stupéfiants (OCRTIS) de Fort-de-France et sur ses trois détachements.
 
@@ -5548,7 +5403,6 @@ Ces mesures ont été complétées dans le cadre du plan « Avenir de Mayotte 
 S'agissant de Mayotte, l'affectation de 10 agents de sécurité publique supplémentaires a donné lieu à la création d'une compagnie départementale d'intervention de 51 personnels. Ce dispositif a pour objectif de renforcer la présence de voie publique et, en cas de troubles à l'ordre public, les capacités d'intervention de la direction départementale de sécurité publique (DDSP) de Mayotte. Sa création a également donné lieu à un renfort d'équipements, tant en armements (livraison de 2 HK UMP, 4 lanceurs Cougar, 4 pistolets à impulsion électrique et 4 lanceurs de balle de défense) qu'en moyens de protection (60 casques pare balles et de maintien de l'ordre, 30 gilets de protection pare-coups, 30 boucliers et 20 masques à gaz) et effets d'habillement destinés au maintien de l'ordre.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 157 DPT -->
 
 Ces renforts ont été complétés en juin 2019 par la création à Mamoudzou d'un groupe d'enquête sur la lutte contre l'immigration clandestine (GELIC) rattaché à la direction départementale de la police aux frontières (DDPAF). La police nationale participe au fonctionnement de cette structure interministérielle dédiée au traitement économique et financier de l'immigration irrégulière à hauteur de 3 effectifs de la police aux frontières et 2 effectifs de sécurité publique.
 
@@ -5573,7 +5427,6 @@ Aux Antilles et en Guyane, les forces de police sont confrontées à une crimina
 Avec 1 002 personnes mises en cause en 2018 pour trafic ou revente de produits stupéfiants dans les territoires d'outre-mer (738 en 2017, 705 en 2016 et 646 en 2015), et 481 mis en cause au premier semestre de l'année 2019, la lutte menée par la police nationale contre ce type de criminalité continue d'être portée par des efforts soutenus de la part des services. 603 procédures ont par ailleurs été enregistrées en matière d'aide à l'entrée, à la circulation et au séjour irrégulier d'un étranger (707 en 2017).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Les sept groupes d'intervention régionaux (GIR) d'outre-mer, parmi lesquels figurent deux groupes rattachés à la police nationale (DCPJ pour le GIR de Guadeloupe et DCSP pour le GIR de la Réunion), complètent le dispositif de lutte contre les délinquances organisées et l'économie souterraine qu'elles génèrent. Interministériels et pluridisciplinaires, les GIR déploient leurs actions dans tous les départements, ainsi qu'en Nouvelle-Calédonie et en Polynésie française.
 
@@ -5600,7 +5453,6 @@ Dans le cadre de la politique de sécurité du quotidien et de la mise en place 
 S’agissant plus particulièrement du trafic de cocaïne en provenance de Guyane, par l’intermédiaire des passeurs de stupéfiants (« mules ») en fond de bagage ou in corpore, la police nationale s’engage dans la mise en œuvre d’un plan d’action interministériel spécifique, signé le 27 mars 2019. Ce plan a notamment pour objectifs l’infensification des contrôles à l’aéroport de Cayenne, en accentuant le ciblage des passeurs de drogue, ainsi que le renforcement des opérations de dissuasion à ses abords.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 159 DPT -->
 
 A cette fin, une action concertée a été mise en œuvre par la direction locale de la police aux frontières et les services du Préfet de Guyane. En amont du passage des aubettes et des portiques, les agents de la police aux frontières en poste à l’aéroport Félix Eboué procèdent à un repérage des passeurs potentiels, qu’ils soumettent à un contrôle d’identité. Ils bénéficient à cette fin du ciblage effectué par les services de la douane. Les quatre premiers mois de mise en œuvre de cette nouvelle stratégie ont donné lieu à des résultats significatifs : 398 individus ont fait l’objet d’un arrêté d'interdiction d'embarquement et 1 748 voyages réservés n’ont pas été effectués (soit le double de l’année précédente sur la même période). Après une année 2018 marquée par l'interpellation de 580 individus et la saisie de 1 tonne de cocaïne, les interpellations de passeurs et les quantités de cocaïne saisies ont connu des diminutions sensibles dans le cadre de l'application de ce plan.
 
@@ -5635,7 +5487,6 @@ La performance des services judiciaires de la zone Antilles-Guyane a été renfo
 - le développement de la coopération policière avec les Etats voisins de la zone Caraïbe (La Dominique, Saint-Vincent-et-les-Grenadines et Sainte-Lucie); le projet IGUANA, piloté par l'antenne OCRTIS et mis en place pour une durée de trois ans, permet de consolider un réseau de professionnels de la répression du trafic de stupéfiants et de procéder à des échanges réguliers de renseignements opérationnels.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Les groupes d'intervention de la police nationale d'outre mer (GIPN) ont été intégrés à la chaîne de commandement de l'unité de recherche, d'assistance, d'intervention et de dissuasion de la police nationale (RAID) par arrêté du 16 avril 2018. Les trois nouvelles antennes RAID de Nouméa, Pointe-à-Pitre et Saint-Denis (la Réunion) sont désormais placés sous l'autorité directe du directeur général de la police nationale.
 
@@ -5666,7 +5517,6 @@ Les principaux investissements engagés par le programme 176 « Police nationale
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 161 DPT -->
 
 ### GENDARMERIE NATIONALE (P152)
 
@@ -5697,7 +5547,6 @@ Outre-mer, la gendarmerie agit dans cinq zones de sécurité prioritaires (troi
 ### Une délinquance toujours aussi violente outre-mer avec des taux de criminalité élevés.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 En 2018, la gendarmerie outre-mer connaît une légère baisse de sa délinquance globale. Les AVIP progressent néanmoins de 5,5 % tandis que les AAB reculent de 8,3 %. Outre-mer, l’action de la gendarmerie doit être analysée à l’aune de traits singuliers de la délinquance par rapport à la métropole :
 
@@ -5722,7 +5571,6 @@ Enfin, la gendarmerie poursuit son action afin de limiter les flux criminels sus
 - le trafic de stupéfiants : la zone Antilles-Guyane est marquée par l'impact des drogues en provenance de l'Amérique du sud et des Caraïbes et la structuration des trafics vers la métropole (problématique des mules en Guyane). Les zones de l'Océan Indien ou du Pacifique sont d'abord des zones de culture et de consommation d'herbe de cannabis, même si des trafics d'autres drogues sont organisés (Ice, héroïne et cocaïne). Acteur important de la lutte, notamment pour les trafics locaux, la gendarmerie cible les trafics et cherche à éduquer les plus jeunes par le biais de ses BPDJ. Ces actions restent cependant limitées, notamment par les difficultés de coopération internationale et l'ampleur des zones de culture.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 163 DPT -->
 
 ### LES INVESTISSEMENTS STRUCTURANTS DU PROGRAMME OUTRE-MER
 
@@ -5757,7 +5605,6 @@ Aussi, le programme contributeur est invité à compléter la partie littéraire
 A noter que la réduction du volume de GM déployés outre-mer entre 2017 et 2019 (-69 GM), soit l’équivalent du volume d’un EGM, avec un format pourtant constant d’EGM outre-mer (21) s’explique par la décision de la DGGN (avril 2018) de réduire le format de chaque EGM projeté (ramené à 72 GM) ; les possibilités récentes accordées par la
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 DGGN à chaque EGM de se projeter outre-mer dans un format à 68 GM étant à ce jour sans conséquence (format à 72 GM privilégié).
 
@@ -5794,7 +5641,6 @@ Les propositions du préfet de Mayotte (courrier de décembre 2017) et les annon
 Le COMGEND : Le comgend Mayotte est un des départements dit « les mieux accompagnés » dans le cadre de la PSQ (1 des 20 départements ciblés et 1 des 2 outre-mer). Il est renforcé dans le cadre de la POLEFF 2018 à hauteur de 2 OG (Comgend et BOE), 6 SOG en UT (1 BTA M’Tsamboro, 2 à M’Zaouazia, 1 à Sada, 2 à Mamoudzou), 6 SOG en U-Envir (4 pour la création BPDJ Mamoudzou, 1 CORG, 1 SR Pamandzi), 2 CSTAGN (1 à cellule réserve et 1 à cellule Soutien Finance) soit + 16 (11 dans le cadre du plan Mayotte, 5 au titre de la PSQ). 26 gendarmes renforceront les unités du comgend dans le cadre de la Poleff 2019.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 165 DPT -->
 
 La stratégie territoriale PSQ du COMGEND repose sur la redéfinition de son empreinte territoriale :
 
@@ -5849,7 +5695,6 @@ Le bilan des cinq DOM, qui regroupent 3 % de la population française, est le s
 La diminution de - 5 % de l’accidentalité dans les DOM entre 2017 et 2018 masque une baisse sensible en Guadeloupe (- 8 tués) et en Martinique (- 8 tués) et une forte hausse en Guyane (+ 10 tués).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Le bilan des 5 COM et de la Nouvelle-Calédonie, qui représentent 1 % de la population française, est le suivant :
 
@@ -5880,7 +5725,6 @@ Les usagers vulnérables (piétons, cyclistes et usagers de deux-roues motorisé
 Au cours de la période 2016-2018, parmi les accidents dont l’alcoolémie est connue, 49 % des personnes tuées en Outre-mer le sont dans un accident avec un conducteur au taux d’alcoolémie supérieur ou égal à 0,5 g/l de sang, alors que ce taux est de 30 % en métropole en 2018. C’est en Polynésie française (61 %) et en Nouvelle-Calédonie (60 %) que l’on observe les plus fortes proportions de personnes tuées dans les accidents impliquant un conducteur alcoolisé.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 167 DPT -->
 
 Sur 2016-2018, 58 % des personnes tuées en véhicule carrossé (VT, VU, PL et autocars) en Outre-mer ne portaient pas de ceinture, contre 20 % en métropole. Ce taux atteint 74 % en Nouvelle-Calédonie et 67 % en Martinique. De plus, 31 % des usagers de deux-roues motorisés tués ne portaient pas de casque, contre seulement 5 % en métropole. Cette proportion est de 53 % en Martinique, 43 % en Guadeloupe et 42 % en Guyane.
 
@@ -5927,7 +5771,6 @@ L’action 01 « observation, prospective, réglementation et soutien au program
 L’action 02 « démarches interministérielles et communication » du programme 207 permet de financer des actions locales, notamment les opérations de communication de proximité, la prévention auprès des usagers vulnérables et la formation des acteurs locaux de la sécurité routière.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 L’action 03 « éducation routière » du programme 207 met en œuvre une formation continue à la sécurité routière pour l’ensemble des concitoyens. Elle développe notamment des actions locales de sensibilisation scolaires. Elle finance par ailleurs les cellules locales d’éducation routière en charge d’assurer le passage des examens du permis de conduire.
 
@@ -5964,7 +5807,6 @@ Il s’agit essentiellement de dépenses de personnel (titre 2) et de fonctionne
 - la sous-action n°2 regroupe l’ensemble des missions des formations militaires de la sécurité civile (ForMiSC). Les unités d'instruction et d'intervention de la sécurité civile (UIISC) sont capables de mener des missions sur un très court préavis dans des domaines variés (feux de forêt, catastrophes naturelles et technologiques, crises sanitaires, assistance aux populations et participation à la gestion de crise). L’action des ForMiSC outre-mer consiste notamment en l’envoi programmé ou inopiné de renforts - en astreinte permanente en métropole - au profit des acteurs locaux. 48 heures après le déclenchement de l’alerte, les détachements projetés peuvent être à pied d’œuvre, grâce à une projection par voie aérienne. Les moyens nationaux terrestres (Réserve Nationale) entretiennent par ailleurs, en lien avec les états-majors interministériels, des stocks de matériels de la réserve nationale prépositionnés dans les zones de défense et de sécurité des
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 169 DPT -->
 
 Antilles et de La Réunion. Les FORMISC peuvent participer aussi à la politique de formation des personnels des collectivités locales ou de certains acteurs du secours soit par des missions d'assistance programmée et planifiée (FDF en Nouvelle-Calédonie ou sur l'ile de la Réunion) soit par des appuis réguliers à des formations professionnelles (deux formations par an au RSMA de la Martinique).
 
@@ -5999,7 +5841,6 @@ Le déploiement des 12 sirènes est prévu durant l’année 2020 pour un montan
 Dans le cadre de l’action 13, les principaux investissements programmés concernent la participation du programme 161 aux travaux de complément de l'infrastructure nationale partagée des transmissions (INPT). Les projets ANTARES (adaptation nationale des transmissions aux risques et aux secours) adossé au réseau QUARTZ (réseau de communication commun police-gendarmerie) visent une mutualisation et une meilleure interopérabilité des systèmes de communication des forces de sécurité – police, gendarmerie, sécurité civile, services d’aide médicale d’urgence (SAMU) – en donnant accès au même système de communication au sein d’une même zone géographique.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 En 2019, les compléments de couverture lancés pour la Martinique sont en cours d’achèvement, il en est de même pour le réseau à Mayotte qui est désormais opérationnel pour les pompiers.
 
@@ -6034,7 +5875,6 @@ Les ForMiSC ont engagé 100 sapeurs sauveteurs à la Réunion dans la lutte anti
 Les principales variations concernent la Nouvelle Calédonie et la Polynésie française. Il s'agit pour la Nouvelle Calédonie  d'une  baisse  des besoins de crédits liée au phasage du projet  de rénovation du siège.  A contrario le budget pour la Polynésie  augmente dans le contexte du lancement de l'opération de rénovation du bâtiment administratif  situé  sur l'aérodrome de Tahiti Faaa.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 171 DPT -->
 
 ### SOUTIEN AUX PRESTATIONS DE L’AVIATION CIVILE (P613)
 
@@ -6076,7 +5916,6 @@ L’objectif des activités délivrées par l’ENAC, passée sous statut d’é
 L'ENAC contribue ainsi à la sécurité du transport aérien par la formation pratique continue des personnels techniques de la DGAC (métropole et outre-mer), et notamment par la location d’aéronefs, à l’entretien de la pratique au pilotage.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p172-t152 pages=172 -->
 - **Titre** : P612 NAVIGATION AÉRIENNE
@@ -6111,7 +5950,6 @@ Enfin, les plateformes aéroportuaires et les services de navigation aérienne s
 La politique du transport aérien ultramarin est fortement assortie d’un objectif de connectivité des territoires, dans un premier temps avec la métropole, et dans un second temps dans son bassin régional De même, le livre bleu de l’Outre- mer a repris le thème du développement aéroportuaire local pour les Outre-mer, indispensable pour soutenir la connectivité des îles.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 173 DPT -->
 
 De manière générale, l’aviation civile et la navigation aérienne en particulier développent leurs plans de navigation aérienne de manière avec leurs voisins dans le cadre des  régions aéronautiques instaurées par l’OACI. La politique de la navigation aérienne en Outre-mer satisfait aux objectifs que les bureaux régionaux de celle-ci ont coordonnés avec les Etats membres concernés. Ainsi concertés, les efforts de modernisation technique et opérationnelle à déployer dans le futur sont fortement orientées vers l’accompagnement au développement du transport aérien régional, et de là le renforcement de la connectivité par bassin.
 
@@ -6148,7 +5986,6 @@ Au titre de 2019 et 2020 seront poursuivies particulièrement les interventions 
 - La rénovation des communications sous IP de tous les organismes ultramarins. A noter l’effort pour assurer l’inter connectivité des centres antillais entre eux et avec leur voisin caribéen de Trinidad et Tobago, ainsi que la sécurisation des fréquences VHF par doublement des liaisons air/sol possibles en Nouvelle Calédonie ;
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 - Les extensions des salles techniques de Nouméa et de Faa’a ;
 
@@ -6187,7 +6024,6 @@ Des crédits spécifiques sont également délégués sur le titre 3 pour le fin
 Les dépenses réalisées outre-mer sont de même nature que celles exécutées par l’ensemble des directions interrégionales de la DSAC : il s’agit en effet principalement de maintenir un niveau de compétence nécessaire et indispensable aux métiers et aux missions de la surveillance. C’est la raison pour laquelle la formation et les déplacements constituent les deux postes de dépenses prioritaires.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 175 DPT -->
 
 La consommation 2018 par les services Outre-mer de la DSAC a été de 2,64 M€ en AE et 3,45 M€ en CP dont 2,16 M€ en AE et 2,13 M€ en CP sur le T3.
 
@@ -6233,7 +6069,6 @@ Le programme 751 « Structures et dispositifs de sécurité routière » (CAS co
 La politique de déploiement des radars automatiques, décidée en 2002, a fortement contribué, à la baisse de la mortalité constatée depuis novembre 2003.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Le déploiement des radars contribue également à la politique de la sécurité routière dans les départements d’outre-mer. (Cf. tableau ci-dessous « état du parc de radars fixes et mobiles dans les départements d’outre-mer pour 2018 et 2019 »)
 
@@ -6300,7 +6135,6 @@ Le coût comprend :
 L’action 01 « Dispositifs de contrôle » porte sur les moyens nécessaires au déploiement des dispositifs de contrôle, à leur maintien en condition opérationnelle et à leur pilotage.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 177 DPT -->
 
 <!-- tableau id=p177-t172 pages=177 -->
 - **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
@@ -6341,7 +6175,6 @@ L’action n°06 «  Collectivités territoriales », en finançant les action
 Il s’agit principalement de soutenir les projets d’investissement relatifs à l’amélioration de la prévision et de l’alerte des risques majeurs (mise en place et maintien en conditions opérationnelles de marégraphes, de dispositifs d’alerte des populations…) et de renforcer les capacités opérationnelles des services participant aux missions de sécurité civile dans ces territoires (outils de gestion de crise, équipements des services locaux d’incendie et de secours…). 482 601 € en AE=CP ont été ouverts en LFI 2019.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Le ministère des outre-mer participe également dans ce cadre aux coûts d’utilisation et de maintenance de deux hélicoptères Dauphin de la marine nationale stationnés en Polynésie française. La publication d’un décret de transfert est à attendue.
 
@@ -6374,7 +6207,6 @@ Le réseau préfectoral assure les missions du ministère de l’intérieur rela
 Le regroupement de ressources ministérielles HT2 sur le seul programme 354 doit faciliter les différentes actions de mutualisations, de convergence et d'harmonisation menées sous l'autorité des préfets, et optimiser les dépenses de fonctionnement courant et immobilières des services déconcentrés sous l’autorité des préfets.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 179 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE OUTRE-MER
 
@@ -6405,7 +6237,6 @@ L’action 4 du P354 contribue à l’ensemble des piliers et actions définies 
 - L’action 4 « Pilotage territorial des politiques gouvernementales » recouvre à la fois la coordination des services de l’État et la conduite de politiques publiques spécifiques nécessitant une forte coordination interministérielle (actions de convergence et transformation, stratégie de lutte contre la pauvreté, accompagnement et suivi des mutations économiques, développement de l’économie circulaire, aménagement et attractivité des territoires…).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Les actions 5 et 6 du P354 concourent enfin également à l’ensemble des piliers et actions définis par les assises de l’outre-mer, ces dépenses ayant pour objet de soutenir dans leurs fonctions supports les services civils du périmètre soutenu :
 
@@ -6440,7 +6271,6 @@ Ces montants financeront également les actions suivantes :
 Au regard du contexte migratoire guyanais en tension, la Guyane a bénéficié de 2 postes pérennes supplémentaires au titre du renforcement des missions prioritaires sur les questions de sécurité et au sein des services étrangers. Dans la continuité de cette démarche engagée, la Guyane a également bénéficié d’un renfort de 2 emplois en début de gestion 2019.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 181 DPT -->
 
 ### PLAN D’ACTION EN FAVEUR DE MAYOTTE
 
@@ -6457,7 +6287,6 @@ En termes d’effectifs, la Guadeloupe a bénéficié de 4 ETP supplémentaires 
 [^1]: [1] Direction de l’alimentation, de l’agriculture et de la forêt, Directions des affaires culturelles, Directions de l’environnement, de l’aménagement et du logement, Directions des entreprises, de la concurrence, de la consommation, du travail et de l'emploi, Direction de la jeunesse, des sports et de la cohésion sociale, Délégation régionale aux droits des femmes et à l'égalité, Délégations régionales à la recherche et à la technologie
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -6509,7 +6338,6 @@ Précisions complémentaires : en 2020, l’indicateur a changé de périmètre
 S’agissant des PPI, la prévision est maintenue à 80 % pour 2020, afin de tenir compte des évolutions permanentes de la réglementation, qui assujettit les sites à l'obligation de réalisation d’un PPI. Il faut noter que certains départements sont dotés de nombreux sites soumis à ces exercices, ce qui rend difficile la réalisation de la totalité des exercices sur un an.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 183 DPT -->
 
 L’objectif cible de 2020 de 80 % est cohérent au regard des résultats obtenus les années précédentes et des résultats réalisables. Cet objectif est celui applicable au programme.
 
@@ -6563,7 +6391,6 @@ Précisions complémentaires : en 2020, l’indicateur a changé de périmètre
 La valeur cible 2020 est fixée à 96 % pour prendre en compte l’objectif de qualité des visites et les imprévus liés aux crises qui peuvent retarder les commissions de sécurité, ainsi que les difficultés liées au recrutement des pompiers ou autres spécialistes préventionnistes. La direction générale de la sécurité civile et de la gestion des crises (DGSCGC) poursuit son effort de rehaussement de l’attractivité de ce métier en visant à organiser un véritable processus qualifiant.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### INDICATEUR DPT-371-7911
 
@@ -6617,7 +6444,6 @@ Source des données
 Source des données : Les préfectures saisissent les dates d’approbation des PPRN grâce au logiciel GASPAR, consultable depuis l’administration centrale. Une base de données mise à jour en permanence est accessible à tous en temps réel sur le site www. Georisques.gouv.fr
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 185 DPT -->
 
 ### OBJECTIF DPT-1571
 
@@ -6669,7 +6495,6 @@ Afin d’orienter à la baisse les faits constatés en matière de violences phy
 Les forces de sécurité ont enregistré au cours de l’année 2018 une baisse significative des atteintes volontaires à l’intégrité des personnes (AVIP) dans plusieurs territoires d’Outre-mer.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 En 2018, les Antilles, la Guyane et Mayotte ont connu des résultats favorables dans ce domaine. La Guyane, notamment, a été marquée par une baisse conséquente des AVIP (-26,54 %) au regard des résultats de l’année précédente. En Guadeloupe, les AVIP ont également diminué à hauteur de de -6,81 % en 2018. Même constat en Martinique où cet indicateur a connu un fléchissement de -7,80 %. Enfin, à Mayotte, ces infractions ont chuté de - 22,59%.
 
@@ -6719,7 +6544,6 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages et en
 - la poursuite des actions partenariales, à travers les instances locales de coproduction de sécurité et de prévention (notamment les conseils locaux de prévention de la délinquance), les conventions de coordination entre la police nationale et les polices municipales, ainsi que les conventions passées avec les autres partenaires institutionnels locaux (Justice, Pôle emploi, chambres de commerce et d’industrie).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 187 DPT -->
 
 ### Commentaires :
 
@@ -6768,7 +6592,6 @@ Entre 2017 et 2018, Les vols par effraction ont significativement diminué dans 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -6825,7 +6648,6 @@ Direction centrale de la police judiciaire (DCPJ), service statistique ministér
 Afin de poursuivre les efforts concernant les taux d'élucidation des vols avec violence, des cambriolages et des homicides, la police nationale encourage la formation de policiers "polyvalents" compétents en matière de constatations et développe des bases techniques départementales pour un recours plus systématique à la police technique et scientifique. Elle peut s’appuyer également sur l’expertise de l’institut national de police scientifique (INPS).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 189 DPT -->
 
 ### Commentaires :
 
@@ -6868,7 +6690,6 @@ A l’inverse, un seul des 23 homicides enregistrés en Guyane en 2018 relève d
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### INDICATEUR DPT-2792-9139
 
@@ -6919,7 +6740,6 @@ Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus
 Les Antilles et la Guyane représentent par leur situation géographique des zones de transit majeures de la cocaïne produite en Amérique Latine. La zone caraïbe fait notamment face au trafic de deux substances illicites, l’herbe de cannabis et la cocaïne.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 191 DPT -->
 
 L’essentiel de la cocaïne qui transite par les Antilles est exporté de l’Amérique du Sud par le Vénézuéla, pays stratégique pour les trafiquants du fait de la crise sécuritaire et politique vénézuélienne. Depuis le début des années 2000 et la réorientation du trafic de cocaïne en direction de l’Europe, les Antilles françaises sont devenues à la fois une zone de rebond et de stockage de la cocaïne detinée à la France et à l’Europe.
 
@@ -6966,7 +6786,6 @@ Source des données
 ONISR – Fichier national des accidents corporels
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7012,7 +6831,6 @@ Ce défi de santé publique, qui alimente également la délinquance, est partic
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 193 DPT -->
 
 ### OBJECTIF DPT-1551
 
@@ -7033,7 +6851,6 @@ Ce défi de santé publique, qui alimente également la délinquance, est partic
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ## AXE 4 : AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER
 
@@ -7102,7 +6919,6 @@ En matière sanitaire et sociale, des déséquilibres persistent encore avec l�
 - un rattrapage en termes d’équipements ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 195 DPT -->
 
 - la modernisation des infrastructures ;
 
@@ -7163,7 +6979,6 @@ Aussi, contribuent à ce quatrième axe vingt-huit programmes relevant de :
 ### L’axe 4 mobilise 5 objectifs assortis de 7 indicateurs.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -7190,7 +7005,6 @@ S’agissant de la DGF des départements, elle bénéficie aux cinq DOM ainsi qu
 Les dotations financées par prélèvement sur recettes avaient permis de verser en 2017 au titre de la DGF des régions aux quatre régions d’outre-mer et à Mayotte une enveloppe de 42,2 M€. Cette DGF a été remplacée, à compter de
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 197 DPT -->
 
 2018, par une fraction de TVA.
 
@@ -7231,7 +7045,6 @@ S’agissant de la politique transversale outre-mer, le programme CPPI contribue
 [^1]: [1] Permettant à l’ensemble des communes des DOM et des COM de bénéficier de la péréquation, ce qui n’est pas le cas pour les communes de métropole.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE OUTRE-MER
 
@@ -7260,7 +7073,6 @@ Le Conseil national des activités privées de sécurité (CNAPS), opérateur ra
 Le CNAPS compte 4 délégations territoriales en outre-mer (Martinique, La Réunion, Nouvelle-Calédonie et Polynésie française).
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 199 DPT -->
 
 ### PRINCIPALES REALISATIONS DE L’ANNEE 2019 ET DE L’ANNEE 2020 EN MATIERE D’INVESTISSEMENT
 
@@ -7303,7 +7115,6 @@ Le programme 232 est composé de cinq actions :
 - l’action n°05 « Vie associative » regroupe les activités liées au respect de la législation relative aux associations et aux établissements d’utilité publique. Les dépenses de cette action sont effectuées en titre 3 et en titre 5 (pour l’application informatique relative au répertoire national des associations).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -7336,7 +7147,6 @@ En 2020, le calendrier électoral sera dense. Le projet de loi de finance 2020 p
 S’agissant de l’aide publique aux partis et groupements politiques d’outre-mer, le montant versé reste relativement stable d’une année sur l’autre.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 201 DPT -->
 
 <!-- tableau id=p201-t152 pages=201 -->
 - **Titre** : P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
@@ -7363,7 +7173,6 @@ L’agriculture des régions d’outre-mer est assujettie à des contraintes sp�
 Dans un espace foncier agricole restreint, et compte tenu du fait que l’agriculture tient une place importante dans le tissu économique des régions d’outre-mer, une agriculture de qualité, durable, permettant des conditions viables à l’exploitation des terres agricoles, en même temps qu’une production de qualité pour les consommateurs, est une nécessité.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 En matière de maladies animales, la prévention des maladies contagieuses pouvant atteindre les élevages doit être contrôlée avec le plus grand soin, en particulier s’agissant de milieux insulaires et donc fermés. La modernisation des exploitations est encouragée, en s’inscrivant dans une logique incitative de bonnes pratiques agricoles, et en veillant par exemple à améliorer la gestion des effluents d’élevage, source de risques sanitaires pour la production et pour les consommateurs.
 
@@ -7390,7 +7199,6 @@ Les tribunaux administratifs ont été créés en 1953. Ils sont, depuis cette d
 Il existe 11 tribunaux administratifs (TA) d’outre-mer : en Guyane, en Martinique, à La Réunion, en Nouvelle-Calédonie, en Guadeloupe, à Saint-Pierre et Miquelon, en Polynésie française, à Mayotte, à Mata-Utu, à Saint-Barthélemy et à Saint-Martin. Toutes ces juridictions sont rattachées au ressort de la cour administrative d’appel de Bordeaux, à l’exception des tribunaux administratifs de Polynésie française, de Wallis-et-Futuna, ainsi que de Nouvelle-Calédonie qui sont rattachés au ressort de la cour administrative d’appel de Paris.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 203 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -7423,7 +7231,6 @@ La majeure partie des câblages de la juridiction circulent dans un vide entre l
 Le tribunal administratif de Nouvelle-Calédonie est actuellement logé dans des locaux principalement domaniaux, complétés par une extension locative et contiguë. En l’état, ces locaux répondent aux besoins de la juridiction, mais ne sont pas accessibles aux personnes à mobilité réduite. Quelques adaptations sont indispensables, principalement au niveau de la banque d’accueil. Des solutions sont à l’étude pour lever les obstacles techniques, et le cas échéant, mener les travaux dès que possible.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -7465,7 +7272,6 @@ L’action outre-mer imputée à l’administration centrale a représenté en 2
 L'action sociale outre-mer est mise en œuvre au niveau local par cinq échelons sociaux interarmées. Les crédits concernés couvrent principalement la prestation interministérielle liée au handicap « allocation pour enfant handicapé » (APEH) ou jeune adulte handicapé, l’allocation d’éducation de l’enfant handicapé (AEEH), l’aménagement de postes de travail pour les travailleurs handicapés, la prestation de restauration, l’habillement des personnels de service social, la documentation technique et l'entretien immobilier des établissements sociaux à la charge de la direction des ressources humaines du ministère de la défense (DRH-MD). En cas de circonstances exceptionnelles, d'événements imprévus et graves (notamment catastrophes naturelles), les crédits peuvent être ponctuellement abondés par l'échelon central pour financer des actions en faveur des ressortissants du ministère.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 205 DPT -->
 
 Sur le volet formation, les dépenses correspondent essentiellement à la formation continue des personnels en poste en outre-mer.
 
@@ -7510,7 +7316,6 @@ En Guyane, 7,3 M€ pour la construction d’un bâtiment de bureaux à Cayenne
 En Polynésie Française, 1,5 M€ consacrés à la rénovation des moyens de surveillance sur l’Atoll de MORUROA.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 En Nouvelle-Calédonie, 1,2 M€ pour les travaux de réfection de l’alimentation électrique Haute tension-Basse tension à Bourail ; 1 M€ pour la construction d’un point unique de restauration au Mont Dore, +0,6 M€ pour l’aménagement de studios en logement familiaux à Kuto ; 0,3 M€ au titre de la réutilisation du quai des frégates et l’aménagement des infrastructures portuaires pour l’accueil du bâtiment multi-missions (B2M) à Nouméa.
 
@@ -7551,7 +7356,6 @@ S'agissant des opérations des contrats de convergence visées par les AE 2019, 
 - pour Saint-Pierre-et-Miquelon :
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 207 DPT -->
 
 - 6,5 M€ pour le renforcement des digues du port de Saint-Pierre (action 43 - titre 5).
 
@@ -7595,7 +7399,6 @@ Ainsi, en LFI 2019, les actions du programme 203 contribuant à l’axe n° 4 de
 - action 52 : Transport aérien 27.4%
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### LES INVESTISSEMENTS STRUCTURANTS ET DISPOSITIFS D’INTERVENTION EN OUTRE-MER
 
@@ -7632,7 +7435,6 @@ Enfin, la piste de l’aérodrome de Wallis-Hihifo sera refaite sur les années 
 Afin de permettre le désenclavement de la collectivité, l’État compense financièrement le déficit des liaisons aériennes existantes entre l’archipel de Saint-Pierre-et-Miquelon et le Canada, ainsi que le déficit des vols directs, exploités en été entre Saint-Pierre et Paris.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 209 DPT -->
 
 Ce financement est assuré à travers une convention pluriannuelle de délégation de service public (DSP) signée avec la compagnie Air Saint-Pierre. Pour chaque période annuelle d’exploitation, sont versés des acomptes et un solde, déterminé ex-post en fonction des recettes et dépenses réellement enregistrées pendant la période.
 
@@ -7667,7 +7469,6 @@ Le plan d’action annoncé à Mayotte par le ministre des outre-mer affirme l�
 La contribution de l’AFITF à l’amélioration des conditions de vie des citoyens outre-mer intervient via des versements de fonds de concours sur le programme 203 ainsi que par des dépenses propres, principalement, pour la période concernée, à destination de la nouvelle route du littoral de La Réunion.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p210-t152 pages=210 -->
 - **Titre** : P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
@@ -7708,7 +7509,6 @@ Cette allocation, en cours d'extinction, concerne encore au 31 décembre 2018, 
 - Action 12
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 211 DPT -->
 
 La responsabilité de l’État est toute particulière en matière d’hébergement et de logement autonome car elle est l’une des dernières politiques sociales qui ne soit pas décentralisées.
 
@@ -7739,7 +7539,6 @@ Ces crédits permettent d’accompagner les acteurs de terrain (services déconc
 Ces axes d’action ont guidé l’élaboration du programme qui met l’accent sur des objectifs de qualité des services offerts par les dispositifs d’hébergement et de logement autonome.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p212-t172 pages=212 -->
 - **Titre** : P109 AIDE À L'ACCÈS AU LOGEMENT
@@ -7770,7 +7569,6 @@ Un récent rapport du Conseil général de l'environnement et du développement 
 Concernant le département de Mayotte, le barème des allocations de logement applicable sera aligné de façon progressive sur le barème des allocations de logement actuellement applicable dans les autres départements d'outre-mer (DOM). Cet alignement se fera via une revalorisation annuelle, de 2017 à 2022 inclus, au 1er octobre en 2017, puis au 1er janvier les années suivantes, pour parvenir en 2022 à un barème identique aux autres DOM.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 213 DPT -->
 
 <!-- tableau id=p213-t152 pages=213 -->
 - **Titre** : P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
@@ -7805,7 +7603,6 @@ Les politiques urbaines trouvent un écho spécifique dans les DROM soumis à d�
 L’action n°07 « Urbanisme et aménagement » recouvre les activités régaliennes de l’État dans le champ de l’urbanisme (les besoins relatifs au contentieux de l’urbanisme étant couverts par l’action n°4) ainsi que les crédits permettant une meilleure prise en compte des enjeux de la transition écologique dans les documents d’urbanisme. Elle a pour objectif de favoriser un aménagement de l’espace répondant aux attentes des collectivités territoriales et des usagers, dans le respect des politiques de l’État pour ses domaines de compétence (logement, environnement, sécurité et développement durable, notamment par l’élaboration de stratégies de développement territorial intégrant les enjeux de l’aménagement durable portés par les Éco quartiers).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Cette action couvre l’activité d’élaboration et d’évaluation des politiques nationales dans le cadre législatif et réglementaire défini par le code de l’urbanisme. Elle est mise en œuvre par les services de l’État qui accompagnent les collectivités dans l’élaboration des documents d’urbanisme (notamment Schémas d’Aménagement Régionaux). Elle est le support pour l’organisation d’actions de sensibilisation et de mobilisation des collectivités et des acteurs locaux aux enjeux de l’aménagement durable. Elle porte également l’activité des services déconcentrés pour l’observation des territoires, la conduite de réflexions stratégiques, d’études et d’expertise en appui aux missions de l’État, d’aide à l’émergence de projets locaux, l’assistance et le conseil auprès des collectivités territoriales, la contribution à des actions locales interministérielles et la gestion des crédits associés (Fonds européen de développement régional - FEDER -, Fonds national d’aménagement et de développement du territoire - FNADT -).
 
@@ -7832,7 +7629,6 @@ Par ailleurs, la loi n° 2015-1268 du 14 octobre 2015 ci-dessus mentionnées eng
 Les DOM-COM sont aujourd’hui largement investies dans les démarches de ville durable, notamment avec le lancement et l’accompagnement de plusieurs Éco quartiers. Dans ce cadre, les services de l’Etat sont en charge de l’animation de clubs régionaux Éco quartiers au travers de l’organisation de groupes de travail, de séminaires et colloques et de formations à l’attention des collectivités locales. Pour mettre en œuvre ces actions et soutenir les collectivités locales, un budget de 75 K€ a été mobilisé et réparti entre les Directions de l’environnement, de l’aménagement et du Logement (DEAL) de Guyane, Martinique, Guadeloupe, Réunion et Mayotte en fonction de leur programme de travail.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 215 DPT -->
 
 Le Haut-commissariat en Nouvelle-Calédonie a reçu, pour sa part, une dotation de 5 000 €, lui permettant de pérenniser le travail engagé depuis 2013 auprès des collectivités et des acteurs de l’aménagement et de consolider le rapprochement avec la Polynésie française.
 
@@ -7871,7 +7667,6 @@ Par ailleurs, le FUL aura été mobilisé pour permettre la réparation des domm
 - Agence Nationale de Contrôle du Logement Social (ANCOLS).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p216-t152 pages=216 -->
 - **Titre** : P147 POLITIQUE DE LA VILLE
@@ -7910,7 +7705,6 @@ Les territoires d’outre-mer couverts par la politique de la ville présentent 
 - l’importance de certains problèmes socio-sanitaires, dont la consommation et le trafic de drogue, qui connaissent des niveaux identiques à ceux de l’Ile-de-France ;
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 217 DPT -->
 
 - une croissance démographique importante sur certains territoires (Guyane, Mayotte, La Réunion) qui peut provoquer un développement rapide et souvent difficilement contrôlable de l'urbanisation (Guyane, Mayotte essentiellement). Les logements insalubres représentent une part non négligeable de l'habitat dans un cadre marqué par l'existence de risques naturels (météorologiques, sismologiques, infectieux). Cette situation implique de mettre en œuvre, avec un soin tout particulier, des actions de renouvellement urbain volontaristes, bien articulées avec les actions de rénovation de l'habitat insalubre telles que prévues par la loi n° 2011-725 du 23 juin 2011, et capables de produire une offre adaptée aux particularités de la demande sociale et de la géographie, tant dans le parc existant que dans les nouveaux quartiers ;
 
@@ -7946,7 +7740,6 @@ Conformément aux dispositions de la loi du 21 février 2014, les décrets n° 2
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### SERVICES ET OPERATEURS PARTICIPANT A LA MISE EN OEUVRE DU PROGRAMME
 
@@ -7971,7 +7764,6 @@ Chaque année, environ 100 000 étrangers issus des pays tiers à l’Union euro
 Le programme 104 est structuré autour de cinq actions : accueil des primo-arrivants, accompagnement des étrangers en situation régulière, accès à la nationalité française, accompagnement des réfugiés, et accompagnement du plan de traitement des foyers de travailleurs migrants.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 219 DPT -->
 
 Il participe à la politique outre-mer par ses deux premiers axes. En 2018, dans les départements d’outre-mer (hors Mayotte). 2 682 personnes ont bénéficié d’un CIR.
 
@@ -8000,7 +7792,6 @@ Pour mettre en œuvre la politique d’accueil et d'intégration des primo-arriv
 L’enjeu sur les territoires est d’organiser la complémentarité des actions et des financements qui proviennent de l’État et de ses différents programmes ou des collectivités locales en vue de l’intégration des étrangers primo-arrivants.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p220-t152 pages=220 -->
 - **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
@@ -8037,7 +7828,6 @@ La Martinique compte 7 PAD (PAD : palais de justice, Point Info Famille de l’U
 La Guyane compte 6 PAD (2 à Cayenne dont un au tribunal de grande instance ; Saint-Georges-de-l’Oyapock ;
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 221 DPT -->
 
 Kourou ; Maripasoula ; centre pénitentiaire de Rémire-Montjoly).
 
@@ -8066,7 +7856,6 @@ L’aide aux victimes d’infractions pénales a pour objectif d’améliorer la
 Entre le passage du cyclone Irma et le 1er août 2019, l'association d'aide aux victimes implantée à Saint-Martin, ainsi que les associations de Guadeloupe et la fédération France Victimes, qui se sont déployées sur les zones frappées par l'ouragan IRMA, ont reçu au total 600 658 € de subventions afin de soutenir les sinistrés présents aux Antilles. Des associations intervenant sur l'hexagone ont reçu 45 399 € pour accompagner des sinistrés repliés en métropole. En 2018, l’ensemble des associations ont reçu 1 500 sinistrés.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p222-t152 pages=222 -->
 - **Titre** : P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
@@ -8107,7 +7896,6 @@ Alors que les deux premiers plans d’action (2008-2010 et 2011-2013) ont permis
 Le plan chlordécone III est renforcé par un plan d’actions 2019-2020 qui prévoit la mise en œuvre de mesures pour répondre à l’objectif global de réduction du risque d’exposition de la population à la chlordécone, identifiées lors du colloque scientifique et d’information sur la chlordécone qui s’est tenu en Martinique et en Guadeloupe du 16 au 19 octobre 2018. Il s’agit notamment d’accélérer la cartographie des zones polluées afin de pouvoir adapter le type de production, y compris chez les particuliers, de développer une politique soutenue de contrôles sur les denrées alimentaires et de communiquer sur ses résultats, d’améliorer la traçabilité des produits et de rétablir la confiance du consommateur vis-à-vis des productions locales, d’accompagner les agriculteurs et les pêcheurs sur la voie du zéro chlordécone et d’impliquer davantage les populations.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 223 DPT -->
 
 L’action 10 – fonds interministériel pour la transformation de la Guyane traduit les engagements de l'État dans le cadre de l'application des Accords de Cayenne (21 avril 2017) et de la visite du Président de la République en Guyane (octobre 2017) d'une part, et de l'adoption du contrat de convergence et de transformation (CCT) pour la Guyane signé le 8 juillet 2019 d'autre part. Elle s’articule autour des 5 axes suivants :
 
@@ -8146,7 +7934,6 @@ L’action « Aide médicale de l’État » (AME) correspond au remboursement p
 - L’aide médicale de droit commun prévue aux trois premiers alinéas de l'article L. 251-1 du code de l'action sociale et des familles : l’AME de droit commun est entrée en vigueur le 1er janvier 2000 pour assurer la protection de la santé des personnes étrangères résidant en France de manière ininterrompue depuis plus de trois mois, mais ne remplissant pas la condition de régularité du séjour exigée pour l’admission à la protection universelle maladie, et dont les ressources sont inférieures au plafond de ressources de la couverture maladie universelle complémentaire (CMU-C). Elle participe pleinement des politiques de santé avec un triple objectif : humanitaire, sanitaire et financière. D’une part, elle protège les personnes concernées en leur permettant l’accès aux soins préventifs et curatifs. D’autre part, elle joue un rôle important en matière de santé publique, en évitant que des affections contagieuses non soignées ne s’étendent dans la population. Enfin, elle permet de maîtriser les dépenses publiques en évitant les surcoûts liés à des soins retardés et pratiqués dans l’urgence. En 2019, ce dispositif représente 95 % de la dépense totale d'AME et est financièrement à la charge de l’État. Il est géré par l’assurance maladie ;
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 - Les « soins urgents » : Les soins « dont l’absence mettrait en jeu le pronostic vital ou pourrait conduire à une altération grave et durable de l’état de santé », dispensés aux patients étrangers qui résident en France en situation irrégulière sans pouvoir bénéficier de l’AME , sont pris en charge au titre des « soins urgents » (art. L 254-1 du code de l’action sociale et des familles). Le financement de ce dispositif est assuré par l’assurance maladie et fait l’objet d’une prise en charge forfaitaire par l’Etat de 40 M€ ;
 
@@ -8177,7 +7964,6 @@ Le nombre de bénéficiaires de l’AME en Outre-mer a augmenté de 12 % par ra
 La dépense d’AME de droit commun dans les quatre départements d’Outre-mer où elle est applicable représente également 10 % de la dépense France entière en 2018. Le montant des dépenses exécutées sur les premiers mois de l’année 2019 s’élève à 40,5 M€ dont 12 % relèvent des prestations hospitalières.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 225 DPT -->
 
 Les procédures de contrôle des droits à l’AME menées sur ce territoire sont identiques à celles appliquées en métropole.
 
@@ -8224,7 +8010,6 @@ Il poursuit notamment les finalités générales suivantes :
 - améliorer la maîtrise des risques sanitaires ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 - renforcer la capacité à répondre aux urgences et aux situations exceptionnelles et à gérer les dangers et les crises pouvant menacer la santé de la population ;
 
@@ -8259,7 +8044,6 @@ Par ailleurs, le contrat de convergence et de transformation pour Wallis et Futu
 - la transition technologique et numérique ;
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 227 DPT -->
 
 - la préservation de l’environnement ;
 
@@ -8310,7 +8094,6 @@ La stratégie nationale de santé de 2018 comporte en sus des mesures communes, 
 - plan drépanocytose ;
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 - feuille de route santé sexuelle 2018-2022.
 
@@ -8333,7 +8116,6 @@ L’accès à l’eau potable et à un assainissement adapté et à un habitat s
 Par ailleurs, afin de contribuer à la recherche des origines des expositions au plomb en Guyane, une enquête relative à l’exposition au plomb des enfants de Trois Sauts par la voie alimentaire, notamment pour des enfants présentant des imprégnations supérieures au seuil de déclaration obligatoire à partir de la technique des « repas dupliqués », a été financée à hauteur de 15 000 euros en 2017 et 2018.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 229 DPT -->
 
 \1. Plan Chlordécone aux Antilles
 
@@ -8350,7 +8132,6 @@ Ainsi, deux études épidémiologiques menées par l’Institut national de la s
 Outre ces travaux financés directement par le ministère chargé de la santé, des actions de prévention sont également menées depuis plusieurs années dans le cadre du programme JAFA (JArdins FAmiliaux) piloté par les ARS de Martinique et de Guadeloupe sur le programme 162 « Interventions territoriales de l'Etat » (PITE). Elles permettent de limiter l’exposition des populations potentiellement (sur)exposées et les plus sensibles grâce à des analyses de sols et la délivrance de conseils agronomiques et alimentaires aux familles auto-consommatrices.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 \1. Programme national nutrition santé (PNNS)
 
@@ -8385,7 +8166,6 @@ Pour information, les crédits relatifs aux structures médico-sociales d’addi
 Dans le cadre de la politique de prévention du suicide, des expérimentations d’actions probantes sont menées telles que définies par l’Organisation mondiale de la santé.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 231 DPT -->
 
 En Martinique, un dispositif de veille suicidaire dénommé VigilanS se poursuit en 2018 et continuera de se développer en 2019. Il a pour objectif de contribuer à une baisse de la mortalité et de la morbidité par suicide. L’action est construite en liaison avec l’agence régionale de santé, dans la dynamique des parcours de soins. Il est mis en place des procédures d’alerte dans les centres d’urgence des hôpitaux.
 
@@ -8418,7 +8198,6 @@ Des crédits FIR sont alloués en 2019 aux ARS ultra marines pour décliner des 
 Ces crédits permettront de financer des projets déjà initiés ou de réaliser des appels à projets pour accompagner l’action au plus près des besoins et enjeux locaux en engageant une dynamique partenariale avec les collectivités territoriales.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 La Guyane participe à l’expérimentation du programme de prévention en santé sexuelle à destination des jeunes de moins de 25 ans (PASS Préservatif) dans l’objectif d’une diminution du taux d’IST et d’infections au VIH ainsi que les grossesses précoces ou non désirées, en agissant sur deux leviers :
 
@@ -8475,7 +8254,6 @@ Les indicateurs de participation 2019 au programme national de dépistage organi
 Les indicateurs d’évaluation de la performance du programme en 2017 et 2018, seront calculés France entière, DROM compris (Martinique, Guadeloupe, Guyane, La Réunion) et publiés à l’automne 2020 pour chaque département,
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 233 DPT -->
 
 DROM, région et le niveau national. Un rapport sur l’évolution de ces indicateurs de performance entre 2006 et 2016 pour les 4 DROM (Martinique, Guadeloupe, Guyane, La Réunion) sera publié fin 2020.
 
@@ -8506,7 +8284,6 @@ L’expérimentation « Accompagnement à l’autonomie en santé » (article 
 Deux projets sont situés à La Réunion et portent, pour le premier, sur la capitalisation et la formalisation d’outils et de pratiques pour l’accompagnement à l’autonomie en santé des personnes atteintes de maladies neuromusculaires et, pour le second, sur la mise en place d’un accompagnement proposé aux personnes porteuses de maladies chroniques, et notamment les personnes vivant avec le VIH, un cancer ou la maladie de Parkinson. Un autre projet est situé en Guyane et concerne l’accompagnement à l’autonomie en santé des personnes vivant avec le VIH. Enfin, un programme de prévention du diabète de type 2 sera expérimenté en Guadeloupe. Une enveloppe de 2,425 M€ sur 5 ans est consacrée à ces quatre expérimentations.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 - Couverture vaccinale en outremer
 
@@ -8535,7 +8312,6 @@ En réponse à l’alerte lancée par Santé publique France (SpF) en 2017 sur l
 Sur les 23 955 enfants s’étant présentés dans les centres de vaccination provisoires lors de cette campagne, plus de la moitié ont nécessité un rattrapage vaccinal pour un à trois des vaccins proposés (l’hexavalent (= diphtérie, tétanos, coqueluche, poliomyélite (DTCP), Haemophilus influenzae b (Hib), hépatite B), le ROR (rougeole, oreillons, rubéole) et le pneumocoque. La couverture vaccinale (CV) était insuffisante, quel que soit l’âge des enfants. Elle atteignait des taux inquiétants chez les moins de 2 ans (plus de 80 % des enfants non à jour). Les taux de CV pour les premiers rappels étaient insuffisants pour tous les antigènes chez les enfants âgés de 15 mois et plus : 76 % pour le DTPC, 70 % pour Hib, 77 % pour l’hépatite B et moins de 50 % pour le pneumocoque. Seuls 70 % des enfants de 24 mois et plus avaient reçu les deux doses de ROR. La vaccination contre le BCG, majoritairement administrée au Centre hospitalier de Mayotte à la naissance, était la seule à montrer des résultats satisfaisants : 89 % des enfants avaient reçu une dose.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 235 DPT -->
 
 Ainsi, en 2019, malgré les rattrapages vaccinaux effectués pendant cette campagne, le risque lié aux maladies à prévention vaccinale persiste et le réarmement fonctionnel de la PMI de Mayotte demeure un enjeu majeur de santé publique.
 
@@ -8570,7 +8346,6 @@ Actions en faveur de Saint-Barthélemy et Saint-Martin et à proximité de la Gu
 - mise en place d’une stratégie de lutte contre l’apparition d’épidémies et les risques environnementaux (renforcement de la surveillance épidémiologique et de la surveillance du réseau d’eau, lutte anti vectorielle et lutte contre les nuisibles, etc.) ;
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 - contribution à la phase de reconstruction sous l’égide du délégué interministériel pour la reconstruction de SaintMartin (réalisation d’audit de fonctionnement, nomination d’un chef de projet santé dédié à la reconstruction…).
 
@@ -8607,7 +8382,6 @@ L’Anses et santé publique France mobilisent également leurs ressources d’e
 Les crédits inscrits dans le programme 204 ne sont pas mobilisés en matière d’investissement, quel que soit le territoire ultramarin considéré.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 237 DPT -->
 
 <!-- tableau id=p237-t152 pages=237 -->
 - **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
@@ -8644,7 +8418,6 @@ La prime d’activité est entrée en vigueur à la même date qu’en métropol
 Prime d’activité DOM (Mayotte compris) : 252 M€ de prestations versées en 2018 par la CNAF (données MSA non disponibles).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Les dépenses pour l’Outre-mer de la prime d’activité sont d’environ 180 M€ fin juin 2019. Les prévisions de dépenses peuvent être estimées, pour l’année 2019, à 360M€.
 
@@ -8677,7 +8450,6 @@ La recentralisation du RSA à La Réunion a été annoncée par la Ministre de l
 Par mesure de solidarité à l’égard des ménages les plus modestes, le versement d’une aide exceptionnelle de fin d’année, dite « prime de Noël », a été instauré en 1998. Cette aide a été depuis reconduite chaque année, par voie réglementaire. Depuis 2013, le financement de ces aides est inscrit en projet de loi de finances initiale. Cette aide est versée par les CAF et par Pôle emploi.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 239 DPT -->
 
 #### Action 14 « Aide alimentaire » :
 
@@ -8700,7 +8472,6 @@ Concernant les crédits déconcentrés de l’aide alimentaire en 2019, 1,716 M�
 Les mesures de protection juridique des majeurs, prononcées par le juge des tutelles, concernent les personnes qui ne sont pas en mesure de pourvoir à leurs intérêts en raison d’une altération médicalement constatée de leurs facultés mentales ou corporelles de nature à empêcher l’expression de leur volonté. La personne chargée d’exécuter la mesure de protection peut être un membre de la famille de la personne protégée ou un mandataire judiciaire à la protection des majeurs (MJPM).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Le décret n° 2015-1864 du 30 décembre 2015 a permis de simplifier le financement des mandataires judiciaires à la protection des majeurs au niveau national par un transfert de l’ensemble des financements du dispositif à l’État chargé de son pilotage. En outre, il a été procédé en 2018 à une réforme du barème de participation financière des personnes sous mesure de protection qui vise à dégager un rendement supplémentaire afin de financer une progression des budgets des services plus conforme à l’évolution des besoins du secteur sans surcoût pour l’Etat. Parallèlement, il a été décidé de lancer, avec l’appui de l’IGAS, une étude portant sur les coûts des mesures de protection juridique afin de déterminer le coût horaire des mesures de protection à partir de la charge de travail liée aux missions de MPJM et ce, quel que soit le MJPM qui exerce les mesures et la détermination du coût des mesures de protection à partir des charges MJPM. Par ailleurs depuis 2017, le dispositif d’information et de soutien aux tuteurs familiaux bénéficie d’un financement dans l’objectif de développer l'information et le soutien aux tuteurs familiaux afin d’encourager la gestion familiale des mesures de protection et de limiter le nombre de mesures confiées aux professionnels.
 
@@ -8725,7 +8496,6 @@ Ces travaux ont été prolongés par la stratégie nationale de prévention et d
 La politique de protection de l’enfance en danger participe également à la prévention et au repérage des conduites à risques par la connaissance des situations de vie d’enfants et d’adolescents exposés à des violences ou en risque de maltraitance ou de négligence. Cette mission relève de la responsabilité partagée des départements et de l’Etat.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 241 DPT -->
 
 La politique de protection de l’enfance s’appuie sur plusieurs instruments dont le principal, au niveau national, est le Groupement d’intérêt public « Enfance en danger », gestionnaire du service national d’accueil téléphonique de l’enfance en danger (SNATED) et de l’observatoire national de l’enfance en danger (ONED). Son financement est assuré à parité par l’Etat et par les départements.
 
@@ -8766,7 +8536,6 @@ Enfin, des crédits de la contractualisation sont réservés à certains territo
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Les montants indiqués en LFI 2018 et LFI 2019 reprennent ceux de l'exécution 2017 car il n'est à ce stade pas possible de déterminer l'évolution des dépenses selon les dispositifs (AAH, GRTH). Toutefois, il est déjà certain que le montant de crédits alloués aux Outre-mer sera en augmentation en 2018 et 2019 notamment du fait des revalorisations exceptionnelles de l'AAH et de l'indexation de la rémunération des travailleurs handicapés sur le SMIC.
 
@@ -8787,7 +8556,6 @@ Ainsi le P157 finance :
 Les versements effectifs des caisses d’allocations familiales se sont élevés en 2018 à :
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 243 DPT -->
 
 Le travail partenarial pour parvenir à une harmonisation des pratiques d’attribution et à une réduction dans l’attribution de cette allocation des disparités territoriales se poursuit. Un nouvel outil d’accompagnement à disposition des services déconcentrés de l’Etat siégeant en commission des droits et de l'autonomie des personnes handicapées (CDAPH) et de l’ensemble des acteurs concernés a été élaboré. Regroupant un ensemble de cas pratiques inspirés de cas réels, ce guide a pour objectif de faciliter l’appréciation de la situation de la personne en vue de l’attribution de la prestation en explicitant la démarche à suivre. Il doit ainsi permettre d’harmoniser les pratiques d’attribution.
 
@@ -8804,7 +8572,6 @@ La maltraitance des personnes vulnérables reste encore sous-estimée, s’agiss
 La promotion de la bientraitance comme le renforcement de la lutte contre la maltraitance des personnes âgées et des personnes handicapées constituent des objectifs prioritaires permanents du programme 157. A ce titre, le programme finance un dispositif national d’écoute téléphonique et de suivi des situations de maltraitance envers les personnes âgées et les adultes handicapés. Il s’agit d’une plateforme nationale d’accueil téléphonique à laquelle toute personne peut accéder à partir d’un numéro national unique, le 3977.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Cette plateforme est articulée avec un réseau de proximité constitué qui s’appuie sur un réseau d’antennes locales à la Guadeloupe (1), à la Martinique (1) et à La Réunion (1), pour un total de 31 500 € (7 500€ par antenne). Depuis juin 2016, un réseau local s’est développé à Saint-Pierre-et-Miquelon (1), permettant aux personnes d’être écoutées par la plateforme nationale. Ces antennes sont chargées, selon la nature des appels reçus, de prendre en charge les situations qui leur sont signalées : écoute approfondie et échanges téléphoniques, analyse des situations et participation à leur traitement en relation avec les acteurs locaux.
 
@@ -8829,7 +8596,6 @@ Le programme 137 « Égalité entre les femmes et les hommes » vise à impulser
 Les enjeux de l’égalité entre les femmes et les hommes sont essentiels à la fois en termes d’acquis démocratique, de cohésion sociale et de performance économique pour construire une société fondée sur l’égalité. D’importants progrès ont eu lieu mais il reste encore de nombreux domaines où cette égalité n’est pas concrétisée. Le service des droits des femmes et de l’égalité entre les femmes et les hommes au travers de ses délégations régionales et de ses partenaires (collectivités, associations, entreprises, organismes consulaires…), coordonne l’action des pouvoirs publics en faveur de l’égalité entre les hommes et les femmes dans les collectivités d’outre-mer, en prenant en compte les spécificités locales dans tous les domaines de la vie professionnelle, économique, politique et sociale. En cela, le programme 137 se rattache à l’axe « améliorer les conditions de vie des citoyens outre-mer » du DPT Outre-mer.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 245 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -8852,7 +8618,6 @@ Plus nombreuses dans la population, les femmes demeurent surreprésentées dans 
 Les actions en faveur de l’entreprenariat des femmes ont été articulées autour de formations à l’« empowement », de prix mettant en lumière les bonnes pratiques (Prix de la femme digitale avec la CTM ; prix de la femmes cheffe d’entreprise avec le club SORPOTIMISTE de Fort-de-France) ou en aidant des initiatives innovantes comme celle de MAMAN POULE, visant à rompre l’isolement social des jeunes mères, et de KALEIDOSCOPE, accompagnant la création d’entreprises du champs de l’ESS par des femmes en reconversion. Enfin, la DRDFE a contribué à l’élaboration par l’ONISEP d’un guide sur la mixité dans les filières.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Autre caractéristique, les familles monoparentales sont surreprésentées (près de 110 000 familles : 42%) en Martinique et le taux de chômage des femmes seules avec enfants (34 %, contre 21 % pour celles sans enfants). Leur entrée dans la vie professionnelle est retardée par rapport aux jeunes hommes. La conférence inversée du 7 mars 2019 a donné lieu à des initiatives en matière de lutte contre le non-recours, d’engagements des services publics à un meilleur accès aux droits, avec l’aide d’associations comme Culture Egalité qui déploie de nouveau son accueil spécifique des femmes en recherche d’accompagnement pour toutes sortes de démarches, sur fond de crises intrafamiliales bien souvent (KAY FANM).
 
@@ -8885,7 +8650,6 @@ La mise en place par le Procureur de stage de citoyenneté porte l'espoir d'une 
 Un dispositif d'évacuation des victimes en cas de crise par taxi est toujours valable sur toute l’île grâce à une convention revisitée en 2017.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 247 DPT -->
 
 Enfin en 2018 a été créé l'observatoire territorial des violences faites aux femmes en Martinique grâce à la collaboration du ministère des Outre-mer, la préfecture (FIPD et la DRDFE. Celle de la Collectivité Territoriale de Martinique est attendue. Cet organisme a mis en place une base de données, coordonné des conférences en lien avec l’université des Antilles pendant toute l’année universitaire et pilote la campagne de lutte contre les violences de novembre.
 
@@ -8912,7 +8676,6 @@ En Guadeloupe, les référents.es de plusieurs directions (DEAL, DAAF, DAC, Rect
 Cette année, des administrations publiques ont participé pour la première fois, comme dans le secteur privé, à la semaine de la qualité de vie au travail (QVT) pilotée par l'ARACT qui s'est déroulée du 17 au 21 juin 2019 en
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Guadeloupe. À titre d’exemple :
 
@@ -8957,7 +8720,6 @@ Les faits déclarés ne montrent pas l’étendue de la réalité des violences 
 Des structures sont financées et peuvent faire l'objet de mobilisation de crédits d’autres dispositifs tels que le Fonds interministériel de prévention contre la délinquance. A ce titre peut citer le dispositif d'accueil de jour pour les femmes victimes de violences service DRDFE (convention triennale de 48  0000 euros avec l’association Forces) et le financement du Centre d'information sur les droits des femmes et de la famille (32 000 euros avec une convention non encore renouvelée pour cette année).
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 249 DPT -->
 
 Différentes actions sont menées en lien avec les partenaires, souvent dans le cadre des CLSPD ou COPIL comme par exemple, le déploiement de la carte interactive avec l'Observatoire Féminin afin d'identifier les différents partenaires et professionnels.
 
@@ -8986,7 +8748,6 @@ La récente signature du plan de convergence et de transformation devrait contri
 Il n’en demeure pas moins que les actions de sensibilisation et de lutte contre les violences faites aux femmes, et les dispositifs de mise à l’abri des femmes victimes de violence ne peuvent fonctionner que si les familles refusent les violences intrafamiliales en les dénonçant, par des dépôts de plainte.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 La lutte contre les violences sexistes se précise. Un séminaire a été organisé en partenariat avec le CNFPT le 15 mars à la Médiathèque du Lamentin avec la participation de M. Robert Sabatier ancien secrétaire général du Haut-Conseil à l'égalité entre les femmes et les hommes.
 
@@ -9039,7 +8800,6 @@ Les éléments transmis pour l'année N-1 restent d'actualité, les actions des 
 La politique d’égalité entre les femmes et les hommes s’est renforcée grâce à une démarche intégrée de l’action publique locale tant en matière de lutte contre les violences faites aux femmes qu’en faveur de l’égalité professionnelle. Aussi la mobilisation d’un réseau d’acteurs et d’actrices initiée il y a quelques années est renforcée dans le cadre de la politique intégrée de l’égalité entre les femmes et les hommes et est motivée par la volonté des pouvoirs publics de diffuser largement la culture de l’égalité entre les femmes et les hommes à La Réunion.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 251 DPT -->
 
 Les accords locaux impliquant plusieurs partenaires au bénéfice de la promotion de la mixité, de l’entreprenariat au féminin, de l’accès des femmes au marché de l’emploi se poursuivent.
 
@@ -9058,7 +8818,6 @@ Devant la fréquence et la gravité des violences faites aux femmes, la créatio
 L’Observatoire réunit l’ensemble des acteurs et professionnels dans l’optique de partager une culture commune des violences faites aux femmes, de favoriser une meilleure connaissance du phénomène et des réponses apportées, de développer ensemble des actions innovantes pour faire reculer efficacement les violences. En complément des partenaires financiers habituels de l’ORVIFF (Ministère des droits des femmes et la CAF), d’autres contributeurs se sont associés depuis 2018 (Europe FSE, Ville de Saint-Pierre, Conseil Départemental). Au 1 er semestre 2019, ce sont
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 41 personnes qui ont déjà été sensibilisées aux violences conjugales, et une vingtaine de femmes victimes de violences ont suivi le programme d’écriture bienveillante visant à accompagner l’expression d’émotions, l’apaisement des souffrances et la culture de la bienveillance et ont produit plus de 130 textes remis dans un recueil «  Cris du cœur ». D’autres sessions de sensibilisation seront conduites au 4ème trimestre à destination du réseau d’acteurs du contrat local contre les violences conjugales, sexistes et sexuelles signé le 26 août 2019. Par ailleurs, une étude relative aux féminicides et tentatives de féminicides commis à La Réunion de 2006 à 2018 est en cours et les résultats attendus en novembre 2019. Elle s’appuie sur l’analyse des dossiers d‘assises déjà jugés et l’analyse des pratiques de prise en charge des femmes victimes de violences conjugales via des entretiens auprès des acteurs associatifs et institutionnels.
 
@@ -9083,7 +8842,6 @@ Concernant l’égalité professionnelle, suite à l’application du code du tr
 Le plan d’action régional pour l’entrepreneuriat au féminin a par ailleurs été renouvelé en décembre 2018 et insiste sur l’accompagnement le mentoring et le réseautage des entrepreneures afin de les soutenir dans le développement de leurs entreprises. En 2018, France active a expérimenté la garantie égalité avec une association locale en attendant l’implantation de sa structure sur le territoire. Nous sommes actuellement en attente des bilans et de l’opportunité de porter le dispositif localement.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 253 DPT -->
 
 Les partenariats avec le vice-rectorat se poursuivent avec des interventions de femmes actives dans les établissements scolaires, la participation de la délégation à la fête des sciences et des actions de communication sur des success story au féminin.
 
@@ -9122,7 +8880,6 @@ Malgré la petitesse du territoire, l’archipel de Saint-Pierre et Miquelon n�
 Un hébergement d’urgence destiné au profit des femmes victimes de violences est existant sur le territoire. Il est depuis sa création en 2016, soutenu annuellement par les services de l’État/DDF et géré par l’association «  le Clef » (seule association de ce type sur le territoire) qui gère également le CHRS et le LEAO. Ce dernier est fréquemment sollicité. Il est envisagé d’avoir annuellement à disposition un deuxième logement dédié. Dans l’urgence, il est toujours très difficile de trouver une solution pour mettre à l’abri les femmes victimes de violence, la solution restante étant les hôtels, ce qui a un coût élevé et qui parfois peut être compliqué (taux d’occupation avoisinant les 100 % en période estivale).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 En matière de lutte contre les stéréotypes sexistes et sexuels, afin d’avoir une forte mobilisation sur la thématique, une réflexion entre plusieurs structures sera organisée : l’éducation nationale, l’accueil collectif pour mineurs dont la gestion est assurée par la municipalité et la collectivité territoriale, les associations sportives, l’association AFC intervenant dans la formation continue et les établissements médico-sociaux.
 
@@ -9147,7 +8904,6 @@ Il est à noter l’accueil amélioré fait aux victimes de violences pour les d
 - WALLIS ET FUTUNA
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 255 DPT -->
 
 Wallis et Futuna un seul territoire composé de deux îles séparées de 200 km l’une de l’autre et où l’on vit quand même quelques différences. Petit territoire mais où la violence est présente et en même temps silencieuse.
 
@@ -9178,7 +8934,6 @@ Outre les associations locales, des têtes de réseaux nationales, relayées par
 - Le Collectif féminin contre le viol (n° d’appel national joignable depuis les DOM, dans les mêmes conditions de gratuité). L’association gère depuis le 8 mars 1986 la permanence téléphonique « Viols-Femmes-Informations », numéro vert (gratuit en France et dans les DOM-TOM depuis un poste fixe) ouvert du lundi au vendredi, de 10 h à 19 h. Cette permanence téléphonique est destinée aux femmes victimes de violences sexuelles, à leur entourage et aux professionnels concernés ;
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 - Le Mouvement français pour le Planning familial. Le planning familial, à travers l’animation d’un réseau de 76 associations départementales (dont Guadeloupe, Guyane, La Réunion, Martinique, Mayotte) et de 12 fédérations régionales, agit pour l’amélioration des droits personnels des femmes, leur plein exercice et lutte contre toutes les formes de violences à leur encontre ;
 
@@ -9213,7 +8968,6 @@ En outre, le financement de ces établissements sera conditionné à la conclusi
 Le programme 137 ne dispose pas de crédits d’investissement.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 257 DPT -->
 
 <!-- tableau id=p257-t164 pages=257 -->
 - **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
@@ -9254,7 +9008,6 @@ Le personnel des ARS rassemble des agents de statuts différents : fonctionnaire
 Pour le financement de leur fonctionnement et leurs dépenses de personnel, les ARS perçoivent des ressources constituées par une subvention de l’État inscrite à l’action 17 du programme 124 et par des contributions des régimes obligatoires d’assurance maladie. Ces dernières sont déterminées par arrêté des ministres chargés de la santé, de la sécurité sociale et de l’agriculture.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 La dynamique de la dépense des ARS ultra-marines, comme pour les ARS métropolitaines est fortement portée en 2019 par les coûts salariaux et plus particulièrement la prise en compte du glissement vieillesse technicité « GVT ». En 2019, une attention particulière a été portée aux ARS ultra-marines dans la déclinaison des efforts au titre du schéma d’emplois 2019 pour tenir compte de la taille des territoires et de leurs spécificités.
 
@@ -9297,7 +9050,6 @@ Ce transfert, d’un montant total de 2 982 344 € en AE et CP, répond à un o
 Ainsi, en 2020, pour les cinq DJSCS, les crédits alloués par le programme 124 correspondent uniquement :
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 259 DPT -->
 
 - aux frais d’organisation des sessions de concours dans le cadre de la validation des acquis de l’expérience
 
@@ -9344,7 +9096,6 @@ Au 1er janvier 2020, l'agence régionale de santé Océan Indien sera divisée e
 En remarque préalable, le programme 345 n'a pas d'action spécifique outre-mer mais une action relative à la péréquation tarifaire dans les zones non interconnectées au réseau métropolitain. Ainsi cette action concerne également la Corse et les îles bretonnes donc le montant total de l'action indiqué dans la LFI ne correspond pas au total indiqué ici qui ne concerne que l'outre-mer. Les montants sont ceux des délibérations de la Commission de régulation de l'énergie en année N-1 sur les charges prévisionnelles au titre de l'année N.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Le programme 345 « service public de l’énergie » est rattaché à la mission Écologie, développement et mobilité durables. Il regroupe les missions suivantes :
 
@@ -9381,7 +9132,6 @@ Plus précisément, les charges liées à la production d’électricité dans l
 - des surcoûts d’achat d’électricité dans le cadre de contrats conclus entre les producteurs tiers et les fournisseurs historiques, dans le cadre de contrats de gré à gré. Cela concerne principalement les installations thermiques de production d’électricité (charbon, fioul). Le soutien aux énergies renouvelables dans ces territoires est, quant à lui, financé par le programme 764 du CAS « Transition énergétique ».
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 261 DPT -->
 
 <!-- tableau id=p261-t152 pages=261 -->
 - **Titre** : P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
@@ -9425,7 +9175,6 @@ Les dépenses du programme 169 retracées dans le tableau ci-dessus corresponden
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Le programme " Opérations immobilières et entretien des bâtiments de l’État " a vocation à retracer le financement, grâce aux recettes issues des produits de cessions d’actifs immobiliers et des produits de redevances domaniales ou de loyers perçus par l’État, des opérations immobilières structurantes ainsi que des dépenses d’entretien à la charge du propriétaire, réalisées sur le parc immobilier propriété de l’État ou qui figure à l'actif de son bilan. Il porte prioritairement sur les immeubles propriété de l’État constitués majoritairement de bureaux et occupés par des services de l’État. Ce programme est constitué de BOP ministériels et de BOP régionaux (un par région, département ou collectivité d’Outre-mer).
 
@@ -9464,7 +9213,6 @@ Pour 2018, la principale opération devait concerner la construction de la DEAL 
 Le programme 723 portant en priorité sur des biens dont la propriété appartient à l’État et occupés par des services de l’État, aucun opérateur, sauf cas exceptionnel, ne bénéficie de crédits de ce programme.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 263 DPT -->
 
 <!-- tableau id=p263-t152 pages=263 -->
 - **Titre** : P793 ÉLECTRIFICATION RURALE
@@ -9499,7 +9247,6 @@ Les travaux d’électrification financés par le programme 793 relèvent de l�
 Les montants de crédits renseignés dans le tableau infra ne relèvent que du titre 6, les crédits étant versés par le ministère aux autorités organisatrices de la distribution d’électricité (AODE), responsables de la maîtrise d'ouvrage des travaux de développement des réseaux publics de distribution d'électricité prévus au septième alinéa du I de l’article L. 2224-31 du Code général des collectivités territoriales.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### PRINCIPALES REALISATIONS DE L’ANNEE 2019 ET DE L’ANNEE 2020 EN MATIERE D’INVESTISSEMENT
 
@@ -9530,7 +9277,6 @@ Par ailleurs, un budget complémentaire exceptionnel de 9,2 M€ a d'ores et dé
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 265 DPT -->
 
 Les montants sur les trois exercices n'ont pas fait l'objet de ventilation par territoire par le responsable de programme.
 
@@ -9569,7 +9315,6 @@ La finalité du programme 123 est d’améliorer les conditions de vie des popul
 - la continuité territoriale.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 L’amélioration des conditions de vie se traduit aussi par la définition d'un environnement :
 
@@ -9620,7 +9365,6 @@ La pénurie de foncier aménagé dans les départements d’outre-mer est un fre
 - la mise en œuvre du dispositif de cession gratuite des terrains du domaine privé de l’État ;
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 267 DPT -->
 
 - l’abondement, via la ligne budgétaire unique (LBU), du budget de l’établissement public foncier et d’aménagement de Mayotte, et l’apport d’une subvention à l’établissement public foncier et d’aménagement de Guyane pour les études liées à l’opération d’intérêt national (OIN);
 
@@ -9647,7 +9391,6 @@ A travers cette action, le programme 123 contribue notamment au budget du régim
 Sur la base des recommandations de la mission d’appui sur le système de santé et de solidarité polynésien rendu en 2014, une convention a été signée le 16 avril 2015 entre l’État et le Pays pour la période 2015-2017 et prorogée en 2018 dans les mêmes termes financiers, par laquelle l’État s’engage, en contrepartie de l’engagement pris par le gouvernement polynésien de mener les réformes nécessaires au redressement durable de son système social, à contribuer au financement de ce régime de solidarité. Ainsi, 12 M€ en AE=CP ont été délégués et intégralement consommés.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 Dans le cadre de la poursuite du partenariat Etat/Pays, envisagée par l’Accord pour le développement de la Polynésie française1, le Président de la Polynésie française a demandé une mission d’appui des trois inspections générales dans le domaine de la santé et de la solidarité en Polynésie française.
 
@@ -9690,7 +9433,6 @@ Ces investissements ont concerné principalement les domaines suivants :
 - équipements publics de proximité dans le domaine sanitaire et social ;
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 269 DPT -->
 
 - équipements sportifs ;
 
@@ -9729,7 +9471,6 @@ Les moyens votés ou portés en gestion sur le programme 217 et qui contribuent 
 Il convient de noter que les crédits du programme 217 n’ont pas vocation à participer aux contrats de convergence et de transformation (CCT).
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p270-t114 pages=270 -->
 | Numéro et intitulé du programme ou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
@@ -9773,7 +9514,6 @@ Le programme 310 contribue à la politique transversale en faveur des Outre-mer 
 Les crédits concourant à la politique transversale de l’Etat en outre-mer demeurent généralement stables d’une année à l’autre et sont répartis entre les dépenses de personnel (titre 2) et les dépenses de fonctionnement (titre 3).
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 271 DPT -->
 
 L’ensemble des crédits du programme 310 dédiés à l’outre-mer sont consacrés à l’action n° 10 «  Action sociale ministérielle ». Le ministère de la justice met en œuvre une politique d’action sociale au profit de l’ensemble des personnels ministériels (agents actifs et retraités) présents dans les DOM-COM.
 
@@ -9804,7 +9544,6 @@ En ce qui concerne le soutien socio-culturel, l’enveloppe dédiée aux associa
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### PROGRAMME 138 - EMPLOI OUTRE-MER
 
@@ -9847,7 +9586,6 @@ Dans une logique de mutualisation et de rationalisation, les dépenses d’infra
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 273 DPT -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -9893,7 +9631,6 @@ Sous-indicateur 1.1.2 « Taux de mobilité dans le parc social » : l’indic
 Le sous-indicateur se calcule de la manière suivante : N1/N2
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 N1 = Somme des emménagements dans les logements locatifs proposés à la location en service depuis au moins un an.
 
@@ -9933,7 +9670,6 @@ La prévision est maintenue à 9 % pour 2019.
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 275 DPT -->
 
 ### INDICATEUR DPT-952-9173
 
@@ -9982,7 +9718,6 @@ Les études pré opérationnelles ont permis d’identifier des opérations prog
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
 ### INDICATEUR DPT-1797-8574
 
@@ -10031,7 +9766,6 @@ A l’inverse, les plans de surveillance, pris en compte ici, concernent l’ens
 Les valeurs cibles diffèrent selon le type d’aliment considéré, compte tenu de sensibilités différentes des denrées à la contamination des sols et des eaux par la chlordécone, et au vu de l’évolution des connaissances sur la migration de la molécule de chlordécone dans les organismes vivants. Les plans de surveillance ont notamment été recentrés, depuis 2017, sur les denrées les plus susceptibles d’être contaminées (légumes racines et cives  ; espèces côtières pour la production halieutique) afin d’exclure les produits et espèces que l’on sait ne pas accumuler la molécule de chlordécone (agrumes, tomates, bananes, etc.; grands pélagiques). Ce recentrage des contrôles explique la révision des cibles à compter de 2018.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 277 DPT -->
 
 Les prévisions pour les denrées végétales traduisent la diminution progressive attendue, notamment suite au renforcement des contrôles visant à dissuader les revendeurs de s'approvisionner auprès des réseaux informels.
 
@@ -10075,7 +9809,6 @@ Source des données
 Base de données de l’Office français de l’immigration et de l’intégration (OFII).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 ## AXE 5 : FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS
 
@@ -10124,7 +9857,6 @@ Aussi, des prélèvements sur recettes (PSR) et sept programmes relevant de cinq
 \5. Transition énergétique.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 279 DPT -->
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -10160,7 +9892,6 @@ Le financement de la production d’électricité à partir d’énergies renouv
 Le financement des énergies renouvelables en outre-mer concerne en 2020 278 M€ sur les 5,41 Md€ de crédits du programme 764 inscrits dans le projet de loi de finances. Ces montants seront versés aux fournisseurs  d’électricité supportant des surcoûts liés aux dispositifs de soutien de ces énergies renouvelables (contrats d’achat, appels d’offres, complément de rémunération).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 Le financement des énergies renouvelables dans les zones non interconnectées contribue à l’axe n°5 « Favoriser la transition énergétique des territoires en partenariat avec les collectivités ». Le développement des énergies renouvelables et le soutien à la sécurité d’approvisionnement des zones non interconnectées contribuent en effet directement au développement durable des territoires.
 
@@ -10203,7 +9934,6 @@ Ce programme s’inscrit dans la réalité géographique et économique des dép
 - de leur éloignement ;
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 281 DPT -->
 
 - de leur dimension réduite.
 
@@ -10243,7 +9973,6 @@ Cette action vise à contribuer au développement économique et social des terr
 - le financement d’actions dans le domaine de la protection de l’environnement et de préservation de la biodiversité ou du développement économique.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 64,1M€ en AE et 41,1M€ en CP ont été inscrits en LFI 2019, alors qu’en 2018, le programme 123 a consacré 42,9M € en AE et 16,4M € en CP à la politique liée à la transition écologique.
 
@@ -10276,7 +10005,6 @@ Trois grands objectifs sont assignés à l’Agence française de développement
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 283 DPT -->
 
 #### AXE 5 « FAVORISER LE DEVELOPPEMENT DURABLE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITES »
 
@@ -10305,7 +10033,6 @@ Le troisième dispositif concerne les contrats de ruralité, dont les crédits r
 Le quatrième dispositif concerne les subventions de fonctionnement versé par l’Etat via le FNADT aux maisons de services au public (MSAP). Véritable outil de promotion de l’accès aux services publics, les MSAP proposent une large gamme de prestations à destination des usagers, allant de la délivrance d’informations simples jusqu’à l’accompagnement à la réalisation de démarches spécifiques, au moyen de techniques de médiation impliquant aujourd’hui un recours croissant aux différents outils numériques, en raison de l’accélération du mouvement de dématérialisation des démarches administratives.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 Le Président de la République a annoncé le 25 avril 2019 la mise en place d’un réseau France Service. Outre l’ouverture de nouvelles implantations, cette mise en place s’appuiera sur une refonte complète du réseau existant des MSAP, l’objectif étant de renforcer le maillage territorial du réseau tout en renforçant et homogénéisant l’offre de services proposée par chaque structure.
 
@@ -10334,7 +10061,6 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 Plus précisément, les études et les CPER sont respectivement gérés par la direction des stratégies territoriales et la mission « contractualisation et partenariats territoriaux ».
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 285 DPT -->
 
 <!-- tableau id=p285-t152 pages=285 -->
 - **Titre** : 3138 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE LA POLYNÉSIE FRANÇAISE
@@ -10371,7 +10097,6 @@ Afin de protéger ce patrimoine naturel, des mesures de conservation et de resta
 Cette stratégie se traduit budgétairement au travers du programme 113 « Paysages, eau et biodiversité » qui constitue donc le support central des actions engagées au titre de cette responsabilité de la France en matière de biodiversité.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -10402,7 +10127,6 @@ Un plan d’action pour la reconquête des paysages et de la nature en ville est
 L’action 7 « gestion des milieux et biodiversité » a pour finalités de lutter contre la perte de biodiversité, de reconquérir la qualité des espaces sensibles et d’atteindre le bon état des eaux. À ce titre, elle participe à l’effort en matière d’atténuation des impacts du changement climatique, par exemple via la gestion de la ressource en eau.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 287 DPT -->
 
 Les subventions accordées au titre de l’action 7 sont donc essentiellement dirigées vers le soutien à l’adaptation, par exemple, par la protection des récifs coralliens et des mangroves, dont le rôle est déterminant dans la protection du littoral contre les submersions marines, ou la protection des espèces animales contre le développement de nouvelles maladies liées au réchauffement climatique.
 
@@ -10445,7 +10169,6 @@ La première période de programmation de ces contrats (qui se substituent aux C
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 ### LE LIVRE BLEU / INVESTISSEMENTS ET INTERVENTIONS EN OUTRE-MER
 
@@ -10478,7 +10201,6 @@ En 2018, le MTES a contribué à hauteur de 614 490 € en AE et 603 772,50 € 
 - Programme Carthaforum pour le suivi des habitats boisés
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 289 DPT -->
 
 Le programme Carthaforum pour le suivi des habitats boisés permet, en Guadeloupe, une expérimentation visant l’élaboration d’une méthodologie. Des travaux d’inventaires forestiers de territoires ultramarins seront ensuite à engager. Un tel inventaire permettrait de constituer la base d’un dispositif de surveillance, utile pour le rapportage des directives communautaires, fournir des données régulières sur la biodiversité et la création d’indicateurs de gestion durable des forêts. Le ministère chargé de l’environnement organisera ensuite avec le ministère chargé de l’agriculture les modalités d’application, l’idée étant de créer au sein du GIP Ecofor un pôle national « forêt outre-mer » qui nouera des partenariats territoriaux (Guadeloupe, Martinique Guyane, Réunion, Mayotte, Saint-Pierre-et-Miquelon).
 
@@ -10507,7 +10229,6 @@ Le pilotage du programme 113 relève de la compétence du directeur général de
 - interviennent également des associations dont le Centre de documentation, de recherche et d’expérimentations sur les pollutions accidentelles des eaux (CEDRE), l’Office international de l’eau (OIE), les réserves naturelles de France (RNF).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 ### CELRL
 
@@ -10530,7 +10251,6 @@ Des moyens importants sont consacrés à la reconquête du domaine public placé
 Des travaux d'aménagement d'aires d'accueil en Guyane ou en Guadeloupe (construction de pontons d'accès à une crique, installation de plots anti-franchissement), ainsi que des travaux de sécurisation de sites (installation de garde-corps, carbets par exemple) ont également eu lieu en 2018. En Guadeloupe, des travaux de sécurisation ont été effectué sur plusieurs bâtiments du Fort-L'Olive à Vieux-Fort qui ont subi des dégâts importants lors du passage du cyclone Maria en septembre 2017. Des éléments de signalétique (panneau d'information et de sensibilisation au respect de la zone humide) ont été mis en place en Guadeloupe en 2018. Dans le prolongement de l'atlas du patrimoine réalisé en 2017 en Guadeloupe, des travaux de restauration et de valorisation de vestiges patrimoniaux ont été engagés sur plusieurs sites parmi lesquels la restauration de la Poudrière du Houëlmont (Gourbeyre) qui se poursuit par une mise en scène des vestiges, la restauration de l'indigoterie de la Pointe du Vent (Saint-François) ou la Batterie du Fer à Cheval (Terre-de-Bas).
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 291 DPT -->
 
 ### ONCFS
 
@@ -10555,7 +10275,6 @@ Pour ce qui concerne Mayotte, l’Agence française pour la biodiversité (AFB) 
 Concernant les actions en faveur des îles de Guadeloupe, Saint-Barthélemy et Saint-Martin après le passage des cyclones et ouragans Irma et Maria en septembre 2017, un dispositif d’interventions concernant ces territoires et la Martinique a été mis en place par l’AFB afin de contribuer à la restauration des infrastructures, équipements et milieux naturels dégradés ou détruits, pour un montant d’environ 5 M€ en 2017 dont 80 % ciblés sur les opérations indispensables au rétablissement de l’eau potable et de la salubrité.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 L’AFB a maintenu son action dans les Outre-Mers sur plusieurs autres volets : portage de projets dans le cadre du programme européen BEST (ex : projet COPRA bénéficiant de fonds BEST dans le Parc naturel marin des Glorieuses entre 2017 et 2019) et préparation de son implication financière pour la période 2018-2020 du programme (LIFE4BEST), poursuite des activités du centre de ressources TeMeUM à destination des gestionnaires d’espaces naturels, appui aux collectivités d’outre-mer pour le déploiement d’aires marines protégées, domaine relevant de leur compétence.
 
@@ -10580,7 +10299,6 @@ Parc national de la Guadeloupe (PNG) : protocoles de suivi des espèces et des 
 Parc national de la Réunion (PNRun) : déploiement d’une première version de la plateforme baptisée régionale du SINP « Borbonica » sur les espèces rares (50 000 données intégrées), soutien du parc aux fouilles archéologiques des sites des Lataniers et de Cotte et déploiement de l’application mobile Rando Tec-Tec (outil numérique de valorisation des patrimoines réunionnais au travers d’itinéraires de randonnée).
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 293 DPT -->
 
 \2. Protéger et restaurer un patrimoine naturel, culturel et paysager exceptionnel : 4,2 M€ en 2018
 
@@ -10611,7 +10329,6 @@ PAG : poursuite du programme « Amazonie pour tous » qui vise à une meilleu
 PNG : sensibilisation et éducation du public scolaire (réalisation de 12 projets portant sur la biodiversité marine et terrestre et 50 interventions ponctuelles dans les écoles, sensibilisation du public scolaire à l’occasion de l’organisation d’évènements culturels mondiaux comme les journées mondiales des zones humides de la mangrove), animation d’ateliers thématiques (Exposition village découverte, exposition « réchauffement climatique », atelier RecycleArt, randonnées nocturnes, animations-nature, rando-bivouac),  réalisation et gestion des infrastructures d’accueil du public (évaluation et réparation des dégâts causés par l’Ouragan Maria, rénovation de la maison du Volcan, plateforme d’observation de la 3eme chute du Carbet, entretien des sentiers et des mouillages).
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 PNRun : actions de promotion des missions du parc national (offre de découverte des patrimoines avec une exposition permanente à la Maison du Parc à la Plaine des Palmistes), développement des actions et outils pédagogiques pour le public scolaire (accompagnement des projets de classe, développement des outils pédagogiques), participation à de grands évènements internationaux (Nuits sans Lumière, Fête de la Nature, Journées européennes du patrimoine, Rendez-vous du Parc sur des sites remarquables).
 
@@ -10650,7 +10367,6 @@ Les actions du Conservatoire du littoral contribuent à la mise en œuvre des vo
 - Restauration et valorisation auprès du public de vestiges patrimoniaux en Martinique (Grand-Rivière, Trois-Ilets), La Réunion (Saint-Leu), Guyane (Montsinéry-Tonnégrande) et en Guadeloupe (Gourbeyre, Vieux-Fort, Terre de Bas, Saint-François
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 295 DPT -->
 
 #### LES PLAN D'URGENCE EN FAVEUR DE LA GUYANE, PLAN D’ACTION EN FAVEUR DE MAYOTTE ET LES ACTIONS « POST IRMA » EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN
 
@@ -10687,7 +10403,6 @@ Les coûts totaux supportés par l’établissement public en 2017 et 2018 s’�
 Le programme 119 poursuit les mêmes objectifs que ceux auparavant assignés aux anciens programmes 119, 120 et 121 du regroupement desquels il est issu, c'est-à-dire : le soutien à l’investissement local, la couverture et la compensation des charges des collectivités territoriales et de leurs groupements, et le renforcement de la péréquation.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 Les services dont les activités sont retracées par les actions de ce programme sont ceux de la direction générale des collectivités locales (sous-direction des finances locales et de l’action économique).
 
@@ -10708,7 +10423,6 @@ Les sous-actions de l’action n°1 « Soutien aux projets des communes et grou
 Afin de soutenir l’investissement public local, a été créée par l’article 159 de la loi de finances pour 2016, une dotation de soutien à l’investissement local (DSIL), reconduite en 2017 et pérennisée en 2018. D’un montant de  570  M€ en 2019, elle est désormais répartie en une enveloppe unique et est destinée aux projets à soutenir des communes et EPCI s’inscrivant dans le cadre d’un contrat de ruralité ou de « grandes priorités d’investissement » (rénovation thermique, transition énergétique, développement des énergies renouvelables, mise aux normes et sécurisation des équipements publics, développement d’infrastructures en faveur de la mobilité, développement d’infrastructures en faveur de la construction de logements, de développement du numérique et de la téléphonie mobile, de la création, la transformation et la rénovation des bâtiments scolaires, de la réalisation d’hébergements et d’équipements publics rendus nécessaires par l’accroissement du nombre d’habitants). L’outre-mer a bénéficié de 20,4 M€ en 2019. La LFI 2020 prévoit de nouveau une DSIL à 570 M€, montant qui sera maintenu en PLF 2020.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 297 DPT -->
 
 - La dotation forfaitaire "titres sécurisés" bénéficie enfin aux départements et territoires d’outre-mer à hauteur de 1,9 M€ en 2019. Ce montant était de 1,1 M€ en 2017 avant la majoration du montant de la dotation décidée en LFI 2018 et maintenue en PLF 2019. En PLF 2020, le montant de la dotation sera majoré (+ 6 M€ au global) pour tenir compte du déploiement de nouvelles stations sur le territoire ;
 
@@ -10731,7 +10445,6 @@ L’action n°4 « Dotation générale de décentralisation des départements »
 Au titre de l’action 5 « Dotation générale de décentralisation des régions »,  les quatre régions d’outre-mer (Guadeloupe, Guyane, Martinique, la Réunion) et Saint-Pierre-et-Miquelon bénéficient de 144,5 M€ en 2019.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 Rattachée au programme 119 depuis le 1er janvier 2015, l’action 6 « Dotation générale de décentralisation concours particuliers » participe à la compensation financière des transferts de compétences concernant plusieurs niveaux de collectivités. En 2019, 13,4M€ ont été délégués au profit de collectivités ultra-marines.
 
@@ -10768,7 +10481,6 @@ Les services dont les activités sont retracées par les actions de ce programme
 Le programme 122 contribue à l’axe « Favoriser le développement durable des territoires en partenariat avec les collectivités ».
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 299 DPT -->
 
 ### LES DISPOSITIFS D’INTERVENTION OUTRE-MER
 
@@ -10791,7 +10503,6 @@ En 2019, le total des dotations outre-mer de l’action 04 du programme 122 insc
 La dotation globale de construction et d’équipement des collèges en Nouvelle-Calédonie (12,35 M€ en 2016) a été transférée du programme 122 sur le programme 123 « conditions de vie outre-mer », à compter du 1er janvier 2016.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Outre-mer DPT FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS PLF 2020 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -10848,7 +10559,6 @@ Dénominateur : montant de l’intervention État sur le 3ème instrument
 Action 08 – Fonds exceptionnel d’investissement (FEI)
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 301 DPT -->
 
 Source des données : préfectures, hauts-commissariats et administration supérieure
 
@@ -10861,7 +10571,6 @@ Dénominateur : montant de la subvention FEI du programme 123
 Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de l’effet levier des investissements de l’État. Conscient des contraintes financières des collectivités territoriales, le ministère s’emploie à rechercher un élargissement de l’assiette des financements des opérations d’aménagement et de développement auprès de l’ensemble des partenaires privés et publics, notamment de l’Union européenne. Le ministère table sur un effet d’apprentissage continu des dispositifs.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 ## AXE 6 : VALORISER LES ATOUTS DES OUTRE-MER
 
@@ -10924,7 +10633,6 @@ Face à ces risques, l’État et les collectivités mettent à disposition leur
 Ces investissements en matière d'énergies renouvelables symbolisent la prise de conscience collective de ces enjeux. Ces atouts naturels et historiques prédisposent les outre-mer à devenir des territoires d’excellence en matière d’innovation et de recherche énergétique.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 303 DPT -->
 
 Dans le domaine de la culture, le ministère de la culture a pour mission fondamentale de favoriser l’accès des citoyens à la culture, en s’attachant notamment à développer l’éducation artistique et culturelle, à encourager les pratiques et à mener des politiques ciblées tant à l’égard de catégories de publics spécifiques que dans les zones défavorisées, dont les habitants sont éloignés de l'offre culturelle pour des raisons géographiques, économiques ou sociales.
 
@@ -10957,7 +10665,6 @@ Aussi, quatorze programmes relevant de neuf missions contribuent à ce sixième 
 \9. Aide publique au développement.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -10997,7 +10704,6 @@ Cinq projets sont en cours :
 - une action d’accompagnement qui commencera en 2019, pour permettre à Armefhor de préparer un programme pluri-annuel dans le cadre du prochain PNDAR
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 305 DPT -->
 
 Ces programmes de recherche appliquée participent à l’adaptation du monde agricole et rural vers une agriculture plus durable et mieux adaptée au changement climatique et aux attentes de la société (mesure 20 du livre bleu).
 
@@ -11035,7 +10741,6 @@ Les crédits du programme 142 correspondent au fonctionnement du centre de Kouro
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2,T3, T5 et T6)
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 ### PRÉSENTATION DU PROGRAMME CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -11078,7 +10783,6 @@ L’amélioration des conditions de vie se traduit aussi par la définition d'u
 - culturel valorisé.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 307 DPT -->
 
 Ce programme s’inscrit dans la réalité géographique et économique des départements et collectivités d’outre-mer, différente de celle des régions métropolitaines en raison notamment.
 
@@ -11123,7 +10827,6 @@ Par ailleurs, à la suite de la recrudescence de l’échouage sur le littoral a
 Le secteur du tourisme constitue l'un des principaux axes de développement économique des territoires ultramarins. En complément de l’action des collectivités, l’État intervient ainsi à différents niveaux pour permettre le développement du tourisme et apporter une réponse cohérente au niveau de la demande et de l’offre. Par exemple  : diversification de la clientèle (campagnes de promotion à destination de la clientèle européenne), action sur l’offre (facilitation de l’accès aux financements bancaires, poursuite des incitations fiscales à l’investissement).
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 Pour mettre en œuvre certaines de ces actions, le ministère des Outre-mer conventionne avec l’agence de développement touristique de la France (Atout France) pour la mise en œuvre d’actions de communication et de promotion touristique d’une part, et d’ingénierie, d’observation et de stratégie d’autre part. Un «  cluster tourisme des outre-mer » est porté par le ministère et contribue à la promotion des destinations ultramarines à l’étranger par des actions communes de marketing/communication à destination du grand public, des professionnels et de la presse. Des conventions en matière d’ingénierie permettent également de mener des travaux communs pour les territoires ultramarins.
 
@@ -11166,7 +10869,6 @@ L'action n°07 « Insertion économique et coopération régionale » vise à 
 Les montants engagés pour ces trois actions sont de 7 711 001 € et les montants mandatés sont de 8 477 020 €. La LFI pour 2019 prévoit en AE et 5 509 656 € et en CP 5 507 406 €.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 309 DPT -->
 
 <!-- tableau id=p309-t152 pages=309 -->
 - **Titre** : P159 EXPERTISE, ÉCONOMIE SOCIALE ET SOLIDAIRE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
@@ -11207,7 +10909,6 @@ A la suite du passage de l’Ouragan Irma, une unité territoriale renforcée à
 Les DEAL ont ainsi été sollicitées dans le cadre de la reconstruction des îles de Saint-Barthélemy et de Saint-Martin.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 ### Institut national de l’information géographique et forestière (IGN)
 
@@ -11244,7 +10945,6 @@ Les activités exercées en outre-mer concernent les travaux suivants :
 À Saint-Mandé, un agent responsable du pôle outre-mer est l’interlocuteur privilégié des acteurs de l’outre-mer. Il organise les comités régionaux de programmation et toutes les actions nécessaires permettant de remplir les missions de description du territoire et les missions d’appui aux politiques publiques (ateliers techniques, formations, partenariats de productions...), avec la contribution d’experts.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 311 DPT -->
 
 ### En 2018 :
 
@@ -11283,7 +10983,6 @@ L’IGN n’est pas concerné
 L’IGN n’est pas concerné
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 ### LES PLAN D'URGENCE EN FAVEUR DE LA GUYANE, PLAN D’ACTION EN FAVEUR DE MAYOTTE ET LES ACTIONS « POST IRMA » EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN
 
@@ -11314,7 +11013,6 @@ Plusieurs projets de financement relevant de contrats de convergence et de trans
 En Outre-mer, le rôle joué par Météo-France pour garantir la sécurité des citoyens est fondamental compte-tenu du caractère souvent extrême des phénomènes météorologiques qui s’y déroulent.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 313 DPT -->
 
 Pour remplir ses missions, Météo-France s’appuie notamment sur un réseau d’observations météorologiques dense comprenant des stations automatiques de mesure au sol et des stations de radiosondage en altitude, des postes pluvio-thermométriques, des radars de mesure des précipitations ainsi que des stations de réception d’images satellitaires.
 
@@ -11343,7 +11041,6 @@ Météo-France rémunère aujourd’hui 329 agents techniques ou administratifs 
 La science météorologique, qui exige un échange permanent des données entre les États, est un modèle de coopération internationale. Les 4 directions interrégionales de Météo-France Outre-Mer y contribuent activement, facilitant ainsi le rayonnement de la France et l’insertion des départements et des collectivités d’Outre-mer dans leur environnement régional. Ainsi, il convient de signaler, en 2018, l’organisation en Martinique d’un comité des ouragans réunissant tous les pays d’Amérique du Nord, d’Amérique Centrale et des Caraïbes soumis au risque cyclonique.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 En outre, la direction de Météo-France à La Réunion exerce des responsabilités particulières puisqu’elle assure, pour le compte de l’Organisation Météorologique Mondiale, le rôle de Centre Météorologique Régional Spécialisé pour le sud-ouest de l’Océan Indien avec une compétence spécifique dans le domaine des cyclones tropicaux.
 
@@ -11376,7 +11073,6 @@ Le programme 131 poursuit son soutien au développement des territoires ultra-ma
 5.  Développement d’actions interdisciplinaires : l’histoire de ces territoires nécessite que soit prise en compte la valorisation du patrimoine culturel immatériel, des arts traditionnels et métiers d'art, en articulation, avec la création contemporaine. Aussi, le ministère soutient également la diffusion des savoir-faire traditionnels et leur transmission (céramiques, vanneries, textiles, etc.), ainsi que les danses et musiques traditionnelles, qui s’expriment également dans les festivals ;
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 315 DPT -->
 
 6.  Valorisation du patrimoine matériel et immatériel dans ses déclinaisons contemporaines : organisation de collectes orales et numérisation de fonds sonores, dans le respect des différentes identités des populations concernées. Ces actions ont pour but de favoriser la prise en compte de ces identités dans les festivals de musique, de danse et de théâtre. Ces actions prennent également en considération le conte, marqué par une forte tradition orale.
 
@@ -11405,7 +11101,6 @@ En 2019, la principale opération engagée dans les territoires ultramarins port
 - Enfin, en Guyane, la DGCA a financé l’opération du Toucan (Saint Laurent du Maroni), pour laquelle elle a accordé à la DAC 900K€ en AE en 2018.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 ### FONCTIONNEMENT
 
@@ -11442,7 +11137,6 @@ En matière de conservation patrimoniale, le ministère de la culture vise à as
 En Outre-mer, encore davantage que sur le reste du territoire en raison des conditions climatiques et des risques sismiques, l’entretien du patrimoine bâti est une priorité. S’agissant des monuments historiques, le ministère de la culture participe à la restauration et à la mise en valeur d’anciennes habitations coloniales et de leurs cases d’esclaves (habitation La Grivelière en Guadeloupe), de forts (conjointement avec le ministère des armées comme le fort Saint-Louis en Martinique, le fort Delgrès en Guadeloupe), de maisons créoles (expertises de maisons créoles en Guyane), d’édifices religieux (église de Saint-André à Morne-à-l’eau, église de Vieux-Habitants et cathédrale Notre-Dame en Guadeloupe, cathédrale de Saint-Denis de la Réunion, mosquée Tsingoni à Mayotte, église du Mouillage à Saint-Pierre et église Sainte-Thérèse à Fort-de-France en Martinique), de patrimoine maritime ou industriel, du bâti vernaculaire (habitation l’Enclos à La Case Pilote en Martinique). À Miquelon, l’intervention de l’État a permis la finalisation en 2018, des travaux de restauration de l’église Notre-Dame des Ardilliers.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 317 DPT -->
 
 Parallèlement à la restauration des monuments historiques, le ministère poursuit un objectif d’encouragement des opérations de conservation préventive afin de réduire les interventions curatives souvent plus coûteuses. Le ministère s’engage à fixer à 15 % ou plus la part des crédits des monuments historiques alloués à la conservation préventive par rapport aux crédits alloués à la restauration. Les directions des affaires culturelles (DAC) d’Outre-mer sont concernées par cette problématique au titre des 108 monuments historiques classés et inscrits qui se trouvent en Guadeloupe, 76 en Guyane, 108 en Martinique, 7 à Mayotte et 190 à la Réunion. Par ailleurs, 12 monuments historiques sont protégés à Saint-Pierre-et-Miquelon.
 
@@ -11459,7 +11153,6 @@ Sur le plan archéologique, le ministère soutient aussi bien des recherches rel
 Le ministère de la culture accorde un intérêt tout particulier au patrimoine linguistique d’Outre-mer. La délégation générale à la langue française et aux langues de France (DGLFLF) met en œuvre une politique des langues spécifique aux Outre-mer qui prend en compte la diversité et la vitalité linguistique de ces territoires. Cette politique s’appuie sur un document d’orientation, intitulé « Éléments pour une politique linguistique dans les Outre-mer », élaboré pour synthétiser l’ensemble des quatre-vingt-dix-neuf recommandations de la Déclaration de Cayenne en dix préconisations et trente-cinq mesures, et fondé sur les savoirs scientifiques et sur les retours d’expériences des représentants de la société civile, tels qu’ils se sont exprimés aux États généraux du multilinguisme dans les Outre-mer en 2011.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 Ces éléments pour une politique linguistique dans les Outre-mer dessinent des orientations qui s’articulent autour des objectifs suivants :
 
@@ -11488,7 +11181,6 @@ En 2018, l’ancien entrepôt de l’usine a été sélectionné par la Mission 
 Les 0,07 M€ prévus sur le CCT sont destinés à restaurer et aménager l’entrepôt de l’usine sucrière et ses annexes (piste et embarcadère) à des fins de création d’un centre d’interprétation du patrimoine et de la nature, valorisant à la fois le patrimoine naturel local et l’histoire du site.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 319 DPT -->
 
 ### LE LIVRE BLEU OUTRE MER / INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -11513,7 +11205,6 @@ Le plan d’urgence en faveur de la Guyane ne comporte pas de mesures spécifiqu
 Plusieurs monuments historiques ont été touchés par les ouragans IRMA et MARIA. Le montant du sinistre a été évalué à 4,1 M€. Un soutien a été demandé au fonds de solidarité de l’Union européenne.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 La Direction des affaires culturelles de Guadeloupe a réagi rapidement pour évaluer les dégâts suites aux deux ouragans. Des crédits exceptionnels ont été mobilisés pour la mise en sécurisation des sites qui le nécessitait.
 
@@ -11548,7 +11239,6 @@ Le programme 224 contribue au « soutien aux échanges et à la diffusion des c
 [^1]: [1] Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 321 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -11591,7 +11281,6 @@ Le livre bleu remis suite aux assises des outre-mer en juin 2018 reprend les ori
 Les principaux crédits d’investissement en outre-mer sur le programme 224 ont été contractualisés dans les contrats de convergence et de transformation.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 Les crédits d’intervention ont permis la mise en œuvre de projets adaptés sur chacun des territoires, en fonction des besoins.
 
@@ -11616,7 +11305,6 @@ Saint-Martin a été fortement touché par l’ouragan IRMA. Le théâtre la Sal
 Les crédits de personnel de la mission Culture sont positionnés sur le programme 224, qui comptait à ce titre 125,6 ETPT fin 2018 dans les départements et collectivités d’outre-mer.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 323 DPT -->
 
 <!-- tableau id=p323-t152 pages=323 -->
 - **Titre** : P334 LIVRE ET INDUSTRIES CULTURELLES
@@ -11659,7 +11347,6 @@ Parmi les réalisations marquantes de l’exercice 2018, il convient de noter, �
 Le programme 334 n’est pas directement concerné par la signature des contrats de convergence et de transformation.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 ### LE LIVRE BLEU OUTRE MER / INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -11698,7 +11385,6 @@ Elle coordonne les administrations affectataires de fréquences. Elle contribue 
 [^2]: [2] L’écart entre 2018 et 2019 s’explique principalement par une erreur d’imputation concernant Mayotte : les crédits dédiés à l’Agence régionale pour le livre et la lecture de Mayotte ont été imputés par erreur sur les crédits du P224 pour un montant de 45 375 €.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 325 DPT -->
 
 Elle assure également dans le domaine audiovisuel, le traitement des réclamations des téléspectateurs
 
@@ -11741,7 +11427,6 @@ Cet axe est travaillé au travers de la mise en place de séminaires - formation
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 ### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (N°172)
 
@@ -11776,7 +11461,6 @@ Quelques exemples de recherche spécifiques à des problématiques à l’outre-
 - sur le chlordécone et les Sargasses aux Antilles ;
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 327 DPT -->
 
 - sur les ressources marines.
 
@@ -11819,7 +11503,6 @@ L’action 18 « Recherches scientifiques et technologiques dans le domaine de 
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 Parmi les initiatives soutenues par le programme 172 qui se déploient outre-mer, les quatre initiatives suivantes méritent d’être signalées.
 
@@ -11840,7 +11523,6 @@ Le Livre Bleu des outre-mer, publié en juin 2018, à l’issue des Assises du m
 Ces mesures sont en cours de réalisation et mobilisent notamment les alliances, les DRRT et l’ANR.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 329 DPT -->
 
 Les alliances Allenvi, Aviesan et Athena ont été sollicitées conjointement en vue de déterminer des sujets « d’importance » en matière de recherche pour chaque bassin géographique. Ces sujets seront ensuite analysés par des coordinateurs afin de faciliter le choix d’un sujet phare par bassin.
 
@@ -11885,7 +11567,6 @@ En termes d’opérateurs, sans prétendre à l’exhaustivité, les principaux 
 - l’Institut de recherche pour le développement (IRD) dont la mission est spécifiquement orientée vers les pays de Sud et les outre-mer ;
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 - le Bureau des ressources géologiques et minières (BRGM) ;
 
@@ -11932,7 +11613,6 @@ Pour 2019-2020, des opérations de rénovation/modernisation immobilières et de
 [^1]: [1] La multiplicité des sujets traités et des modalités d’intervention, le caractère distribué ou mobile (notamment la flotte) des infrastructures, les synergies avec les recherches pour le développement et les partenariats avec les pays du Sud, rendent très complexe la définition d’un périmètre spécifique à l’outre-mer, et par conséquent l’élaboration de données analytiques sur les budgets consacrés. La part des budgets alloués aux unités géographiquement localisées en outre-mer ne donnerait pas une image fidèle de la réalité de l’investissement sur les thématiques s’appuyant sur des observations ou pouvant avoir des retombées en outre-mer.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 331 DPT -->
 
 <!-- tableau id=p331-t152 pages=331 -->
 - **Titre** : P193 RECHERCHE SPATIALE
@@ -11969,7 +11649,6 @@ La Guyane est ainsi au cœur de la capacité européenne d’accès à l’espac
 Le CSG contribue très largement à l’économie de la Guyane. Ainsi, 1 700 salariés permanents sont présents sur le Centre spatial guyanais (dont 33 % d’ingénieurs et cadres et 55 % de techniciens supérieurs ; 77 % des employés de la base sont recrutés localement) et l’activité spatiale représente une valeur ajoutée d’environ 450M€, soit environ 15 % du PIB guyanais. Cette activité génère environ 2 700 emplois indirects et induits dans le secteur privé. Par ailleurs, il convient d’ajouter les salariés employés provisoirement sur les chantiers de développement et de renouvellement des installations : jusqu’à 600 salariés supplémentaires ont ainsi travaillé sur les chantiers des ensembles de lancement Soyouz et Vega. Cette activité se poursuit avec le nouveau chantier du pas de tir ELA4 pour Ariane 6. On notera à ce sujet que le contrat conclu avec le groupe Eclair 6 (Eiffage) prévoit un volet insertion qui permet l’intégration de jeunes Guyanais.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 Toujours en Guyane, le CNES contribue au contrat de projets État-Région et aux Programmes opérationnels de l’Union européenne. Dans le cadre du plan « PHEDRE II » mis en place après les mouvements sociaux de 2017, le CNES a renforcé son soutien dans les domaines de l’éducation et de la recherche et a signé deux conventions de partenariat avec l’Université et le rectorat de Guyane., Des conventions bilatérales de partenariats entre le CNES et chacune des communes de Guyane font l’objet de financements du CNES. Des cessions de terrains (30  % de son emprise, au total) ont aussi eu lieu pour soutenir le développement agricole et le développement de la ville de Kourou. Le CNES contribue également à la diffusion de la culture scientifique et technique et à l’attrait des carrières scientifiques et techniques, en partenariat avec le rectorat de Guyane, au travers des visites scolaires (tous les élèves de CM1 visitent le CSG, soit 7 000 élèves), du soutien aux enseignants dans leurs projets pédagogiques, de déplacements dans les écoles et collèges éloignés, du soutien aux étudiants guyanais qui poursuivent des études supérieures (bourses CSG, Institut universitaire de technologie - IUT de Kourou), de l’ouverture au grand public du site (deux visites gratuites par jour) et des points d’observation lors des lancements.
 
@@ -11999,7 +11678,6 @@ Sous l'égide de l’État, et suite aux mouvements sociaux de mars et avril 201
 - rendre plus lisible et plus efficace la contribution du secteur spatial.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 333 DPT -->
 
 ### Accroître le montant de la contribution du secteur spatial à l’économie et à la société guyanaises
 
@@ -12030,7 +11708,6 @@ Le CNES souhaite pleinement s’intégrer dans la démarche initiée par l’Ét
 De manière immédiate, le CNES a apporté une contribution ciblée aux opérateurs afin de résorber la zone blanche entre Kourou et Sinnamary.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 #### Valorisation de sites touristiques
 
@@ -12045,7 +11722,6 @@ Le Centre national d’études spatiales (CNES) est un établissement public à 
 Le CNES est implanté sur quatre centres : deux sites sur Paris avec l’agence de programmes et les relations internationales au siège et la direction des lanceurs en co-localisation avec les équipes lanceurs de l’Agence spatiale européenne (développement du lanceur « Ariane » pour le compte de l’Agence spatiale européenne, missions de prospective et de recherche sur les nouveaux concepts de lanceurs et de propulsion)  ; le Centre spatial de Toulouse (conduite des projets de systèmes orbitaux et développement des systèmes spatiaux complets) ; le Centre spatial guyanais (CSG) de Kourou (port spatial de l’Europe). Le CNES assure la responsabilité du CSG pour le compte de la France et représente la France au sein de l’exécutif de l’ESA.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 335 DPT -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -12086,7 +11762,6 @@ N2 = Somme des CP exécutés en DRAC et en DAC sur les titres 5 et 6 (investisse
 Les résultats obtenus sont conformes à la cible que le ministère s’est fixée (15,43% en 2018). Sur le long terme, depuis 2011, il faut souligner non seulement que les valeurs obtenues sont systématiquement supérieures au seuil de 15 %, mais aussi qu’elles ont marqué une grande progression par rapport à celles de la période précédente (2007-2010) durant laquelle elles se sont situées entre 5,7 % et 7,7 %.   Le résultat de 2018 reflète une situation contrastée selon les DAC (voir tableau infra). Elle résulte d’une allocation importante de crédits en 2018 à des projets importants de restauration d’une part, tels que l’habitation La Grivelière et l'Eglise Saint-André à Morne-à-l’eau en Guadeloupe, l’ancien tribunal de Saint Pierre et la Chapelle de l'Immaculée Conception à Saint Denis à La Réunion, ou de nouvel équipement, tel que le site de Rémire-Montjoly à Cayenne en Guyane ; à des opérations d’aménagement (tribune de la cathédrale Notre-Dame en Guadeloupe), d’entretien (beffroi de Saint-Denis à La Réunion) et de réparation (réfection de la toiture d’un ancien Arsenal en Guadeloupe) d’autre part. Au global, l’indicateur tant au niveau des DRAC que du CMN reste supérieur à la cible qui est fixée au niveau national.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Outre-mer DPT VALORISER LES ATOUTS DES OUTRE-MER PLF 2020 -->
 
 ### OBJECTIF DPT-959
 
@@ -12135,7 +11810,6 @@ Périmètre
 Outre-mer.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 337 DPT -->
 
 Sources des données
 
@@ -12158,7 +11832,6 @@ L’évolution de la fréquentation dépend d’une saison à l’autre du succ�
 Le ministère de la Culture souhaite par ailleurs maintenir un objectif de fréquentation ambitieux pour les lieux consacrés aux arts visuels, en conservant un seuil supérieur à 3 200 000 visiteurs.
 
 <!-- p. 339 -->
-<!-- entete-page: ANNEXES -->
 
 # Outre-mer
 
@@ -12167,7 +11840,6 @@ Le ministère de la Culture souhaite par ailleurs maintenir un objectif de fréq
 ### OUTRE-MER
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Outre-mer DPT ANNEXES PLF 2020 -->
 
 ### LES DÉPENSES FISCALES OUTRE-MER
 
@@ -12194,14 +11866,12 @@ Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 341 DPT -->
 
 ### DÉPENSES FISCALES RELEVANT DU PROGRAMME 1233
 
 ### Avertissement
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Outre-mer DPT ANNEXES PLF 2020 -->
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
 
@@ -12232,7 +11902,6 @@ Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Outre-mer DPT ANNEXES PLF 2020 -->
 
 <!-- tableau id=p346-t240 pages=346-347 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (5)
@@ -12249,7 +11918,6 @@ Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 347 DPT -->
 
 Coût total des dépenses fiscales relevant de la mission Outre-mer(programme 123 et 138) 4100 4496 4515 4466
 
@@ -12268,7 +11936,6 @@ Coût total des dépenses fiscales relevant de la mission Outre-mer(programme 12
 [^5]: 5 1 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nec »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Outre-mer DPT ANNEXES PLF 2020 -->
 
 ### LES DÉPENSES SOCIALES OUTRE-MER
 
@@ -12297,7 +11964,6 @@ Note :
 Rupture de série : En 2016, la Caisse nationale des allocations familiales (CNAF) a amélioré son système de production statistique sur les bénéficiaires de prestations légales. Aussi, les données à partir de 2016 ne sont pas comparables avec les données des années précédentes. Afin de permettre l'étude des évolutions, les données 2016 (ancienne série) comparables à l'ancien système de production statistique sont également présentées.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 349 DPT -->
 
 2-Les bénéficiaires de l’allocation compensatrice pour tierce personne (ACTP) et de la prestation de compensation du handicap (PCH) qui sont âgés de 60 ans ou plus sont comptabilisés dans les bénéficiaires de l'aide aux personnes handicapées.
 
@@ -12336,7 +12002,6 @@ L’aide sociale aux allocataires du RSA et du RSO est le principal poste des d�
 Dans les départements et régions ultramarins, les dépenses nettes liées au RSA connaissent une baisse de 5  % en euros constants2 en un an et ce pour la première fois depuis 2011. Elles passent de 1 282 millions d’euros en 2016 à 1 234 millions d’euros en 2017. Parmi ces dépenses, le versement de l’allocation du RSA – quasi stable par rapport à 2016 – a contribué à hauteur de 1 211 millions d’euros.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Outre-mer DPT ANNEXES PLF 2020 -->
 
 L’ensemble des dépenses nettes d’aide sociale aux personnes âgées s’élève dans les DROM à 323 millions d’euros en 2017, en hausse de 5 % en euros constants par rapport à 2016. L’Allocation personnalisée d'autonomie (APA) représente 64 % des dépenses brutes3 d’aide aux personnes âgées. Avec les dépenses d’accueil en établissement 4
 
@@ -12365,7 +12030,6 @@ Enfin, les dépenses nettes d’aide sociale aux personnes handicapées s’él�
 4 Hors Allocation personnalisée d'autonomie (APA).
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 351 DPT -->
 
 ### DISPOSITIFS ET MESURES D’AIDES FISCALES SPÉCIFIQUES AUX DOM
 
@@ -12400,7 +12064,6 @@ Les dispositifs d’aide à l’investissement outre-mer font l’objet d’un e
 3) Le régime fiscal des DOM est caractérisé par l’existence de taux spécifiques en matière de taxe sur la valeur ajoutée (TVA) ; qu’il s'agisse d'exonérations de certains produits importés ou de la réduction des taux 1, ces dispositifs assurent une neutralité fiscale pour les importations et les productions locales dans un système d'équilibre avec l’octroi de mer.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Outre-mer DPT ANNEXES PLF 2020 -->
 
 L’exonération de TVA à l’importation a été modifiée très sensiblement par la loi LODEOM, qui lui a donné une base législative et qui l’a recentré sur les seuls biens d’investissements neufs.
 
@@ -12439,7 +12102,6 @@ Le dispositif des ZFA a été créé par la LODEOM en 2009 afin d’apporter une
 Il permettait aux entreprises éligibles à la défiscalisation de bénéficier d’un abattement sur le bénéfice taxable à l’impôt sur le revenu ou à l’impôt sur les sociétés, afin de réduire l’écart de compétitivité existant entre elles et leurs concurrentes directes dans leur environnement régional.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 353 DPT -->
 
 Le taux de l’abattement était majoré conformément à des critères géographiques ou sectoriels. Il concernait alors des entreprises relevant de secteurs jugés prioritaires pour le développement des DOM. Le texte définissait des secteurs prioritaires identiques en Guadeloupe, à la Martinique et à La Réunion. La Guyane et Mayotte bénéficiaient de taux majorés.
 
@@ -12478,7 +12140,6 @@ A partir du 1er janvier 2019
 - Extinction du taux majoré pour les entreprises signataires d’une convention avec un organisme de recherche ou une université.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Outre-mer DPT ANNEXES PLF 2020 -->
 
 <!-- tableau id=p354-t140 pages=354 -->
 - **Titre** : Augmentation des taux d’abattement :
@@ -12524,7 +12185,6 @@ La loi de finances pour 2015 prévoit également la mise en place d’un taux ma
 Antérieurement, le taux du CIR était fixé à 30 % pour la fraction des dépenses de recherche inférieure ou égale à 100 millions d’euros, dans les départements d’outre-mer (DOM).
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 355 DPT -->
 
 Pour les dépenses de recherche exposées à compter du 1er janvier 2015 dans des exploitations situées dans les DOM, ce taux est porté de 30 % à 50%.
 
@@ -12533,7 +12193,6 @@ L’instauration d’un taux majoré pour le CIR doit permettre de dynamiser la 
 1 Taux zéro provisoire en Guyane.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Outre-mer DPT ANNEXES PLF 2020 -->
 
 ### LA PÉRÉQUATION HORIZONTALE DANS LES COLLECTIVITÉS TERRITORIALES
 
@@ -12572,7 +12231,6 @@ Les collectivités territoriales d’outre-mer participent à la péréquation h
 L’article 144 de la loi de finances pour 2012 (articles L.2336-1 et suivants du CGCT) a créé un nouvel outil de péréquation horizontale : le fonds national de péréquation des ressources intercommunales et communales (FPIC). Il s’agit d’un mécanisme de péréquation horizontale pour le secteur communal (communes et établissement public de coopération intercommunal - EPCI). Il consiste à prélever une fraction des ressources fiscales de certaines collectivités pour la reverser à des collectivités moins favorisées. Le montant des ressources du FPIC est fixé ex ante dans la loi de finances (un milliard d’euros depuis 2016). Pour la répartition du FPIC, les ensembles intercommunaux (EPCI et communes membres) sont considérés comme l’échelon de référence. La mesure de la richesse se fait de façon consolidée à l’échelon intercommunal, par le biais du Potentiel financier agrégé (PFIA).
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 357 DPT -->
 
 Le fonds est alimenté par un prélèvement sur les ressources des ensembles intercommunaux et des communes isolées dont le potentiel financier agrégé (PFIA) par habitant est supérieur à 90% du PFIA par habitant moyen au niveau national.
 
@@ -12622,7 +12280,6 @@ L’enveloppe revenant aux communes et EPCI des DOM est répartie dans les condi
 Les ensembles intercommunaux et communes isolées des COM et de Mayotte sont exemptées de prélèvement et éligibles de droit au reversement.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Outre-mer DPT ANNEXES PLF 2020 -->
 
 La quote-part destinée aux COM est répartie entre la Nouvelle-Calédonie, la Polynésie française, Saint-Pierre-et-Miquelon, Wallis-et-Futuna et Mayotte proportionnellement à leurs populations INSEE.
 
@@ -12662,7 +12319,6 @@ L’article 123 de la loi de finances pour 2011 a mis en place un fonds départe
 Chacun de ces deux prélèvements est toutefois limité à 5 % du montant total des DMTO perçus par le département.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 359 DPT -->
 
 Le fonds est ensuite réparti entre les départements dont le potentiel financier par habitant est inférieur à la moyenne, ou dont le revenu par habitant est inférieur à la moyenne, selon trois parts :
 
@@ -12703,7 +12359,6 @@ Le fonds national de péréquation de la Cotisation sur la valeur ajoutée des e
 \2. un second prélèvement sur « flux » prenant en compte la dynamique de progression des recettes de CVAE d’un département.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Outre-mer DPT ANNEXES PLF 2020 -->
 
 Le fonds de péréquation de la cotisation sur la valeur ajoutée des entreprises (CVAE) perçue par les départements a été doté de 55,5 M€ en 2019. Les cinq départements d’outre-mer y sont éligibles, mais pas les collectivités d’outre-mer. Une quote-part destinée aux départements d’outre-mer est calculé en appliquant au montant des ressources du fonds le double du rapport, majoré de 10 %, entre la population des départements d'outre-mer et la population de l'ensemble des départements.
 
@@ -12747,7 +12402,6 @@ En 2019, la masse totale répartie au titre du fonds de solidarité des départe
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 361 DPT -->
 
 ### LE FONDS DE PÉRÉQUATION DES RÉGIONS
 
@@ -12789,7 +12443,6 @@ Le FSID vise à une meilleure répartition des ressources au bénéfice des dép
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Outre-mer DPT ANNEXES PLF 2020 -->
 
 ### L’AGENCE DE L’OUTRE-MER POUR LA MOBILITÉ (LADOM)
 
@@ -12814,7 +12467,6 @@ Dans ce cadre, LADOM peut également attribuer une aide financière au déplacem
 - le Passeport pour la Mobilité des Études (PME) finance tout ou partie du coût des titres de transport des étudiants (ou élèves dans les collectivités de Saint-Pierre-et-Miquelon et Saint-Barthélemy) devant se rendre en métropole ou dans l'Espace économique européen pour y suivre une formation initiale dont l'offre sur place est inexistante ou saturée. Ce dispositif est mis en œuvre par l'Agence depuis le 1er juin 2010 dans les départements et collectivités uniques d'outre-mer, à Saint-Barthélemy et à Saint-Martin ;
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 363 DPT -->
 
 - I'Aide à la Continuité Territoriale (ACT) finance une partie du coût des titres de transport des résidents des départements d'outre-mer, entre leur collectivité de résidence et le territoire métropolitain, à travers l'octroi d'une aide simple ou majorée suivant le niveau de ressources du bénéficiaire. Ce dispositif est mis en œuvre depuis le 19 novembre 2010 dans les départements et collectivités uniques d'outre-mer, à Saint-Barthélemy et à Saint-Martin. La loi n°2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique a complété le dispositif ACT qui finance désormais une partie des titres de transport des résidents habituels régulièrement établis en France hexagonale lorsque la demande d'aide est justifiée par un déplacement pour se rendre aux obsèques d'un parent au premier degré, de leur conjoint ou de leur partenaire lié par un pacte civil de solidarité dans un territoire ultramarin.
 
@@ -12837,7 +12489,6 @@ L’analyse du taux d’insertion professionnelle est réalisée à partir des d
 77.4 % des participants à une action en mobilité ont validé une certification, un titre ou un diplôme. Ce taux est en léger recul par rapport à l’exercice 2017 (78.3%).
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Outre-mer DPT ANNEXES PLF 2020 -->
 
 L’indicateur d’insertion s’établit pour sa part à 59.7 %, en légère baisse par rapport à l’exercice 2017 (64.8 %). Ce retrait est en grande partie dû à la diminution de la part des sortants inscrits en filière sanitaire et sociale par rapport à l’ensemble de l’activité, cette filière enregistrant habituellement un fort taux d’accès à l’emploi.
 
@@ -12868,7 +12519,6 @@ Pour 2019, l’orientation stratégique prioritaire portera sur le renforcement 
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 365 DPT -->
 
 ### LE DÉTAIL ET LE COÛT DES COMPLÉMENTS DE RÉMUNÉRATIONS, DE PENSIONS, ET D’INDEMNITÉS TEMPORAIRES DES FONCTIONNAIRES EN POSTE OUTRE-MER
 
@@ -12916,7 +12566,6 @@ Kerguelen, Crozet, Terre Adélie : 1,73
 .
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Outre-mer DPT ANNEXES PLF 2020 -->
 
 ### 2 - Le versement d'une indemnité de sujétion géographique en Guyane, dans les îles du nord de la Guadeloupe et à Saint-Pierre-et-Miquelon ; d'une prime spécifique d'installation en métropole ; et d’une indemnité d’éloignement dans les autres collectivités d'outre-mer
 
@@ -12948,7 +12597,6 @@ Dans les Terres Australes et Antarctiques Françaises (T.A.A.F.) les chefs de di
 Les agents du siège qui accomplissent une « mission » ou une « tournée » dans les différents districts perçoivent une indemnité interdistricts sur la base de 14/12e calculée au prorata du nombre de jours réellement passés sur place et l’indexation de leur traitement en fonction du ou des districts où ils ont séjourné. (Loi n°50-772 du 30 juin 1950, décret
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 367 DPT -->
 
 N°51-511 du 5 mai 1951 – personnels civils, décret n°51-1185 du 11 octobre 1951 – personnels militaires, décret n°52-1122 du 6 octobre 1952).
 
@@ -12979,19 +12627,16 @@ Il faut noter que les dispositions du décret de 1996 ne s’appliquent pas aux 
 Selon les situations (article 41 du décret n°98-844 du 22 septembre 1998), notamment s’il s’accompagne d’un changement de résidence administrative, le déplacement résultant du congé administratif ouvre droit à la prise en charge par l’Etat des frais de transport des agents et de leur famille.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Outre-mer DPT ANNEXES PLF 2020 -->
 
 ### Tableau A – Compléments de rémunération 2018 dans les DOM par missions et programmes :
 
 Commentaires de la Direction du Budget : les crédits non-répartis correspondent aux montants payés par les TG de métropole, soit en raison d’une gestion centralisée de la paye (par exemple au ministère de l’Agriculture), soit pour des agents effectivement affectés en métropole (congés bonifiés, PSI, majorations et indemnités versées avec retard, etc.).
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 369 DPT -->
 
 ### Tableau B – Compléments de rémunération 2018 dans les COM par missions et programmes
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Outre-mer DPT ANNEXES PLF 2020 -->
 
 ### Tableau C – Compléments de rémunération 2018 dans les DOM/COM par nature :
 
@@ -13000,7 +12645,6 @@ Commentaires de la Direction du Budget : les crédits non-répartis corresponden
 ### Tableau E – Evolution des compléments de rémunération versés entre 2012 et 2018 par territoire :
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 371 DPT -->
 
 ### ANNEXE 1 - tableau récapitulatif des bases juridiques des sur rémunérations des fonctionnaires de l’Etat outre-mer :
 
@@ -13015,7 +12659,6 @@ Source : Cour des Comptes
 Base juridique : décret n° 50-1258 du 6 octobre 1950
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Outre-mer DPT ANNEXES PLF 2020 -->
 
 - d’une indexation de la solde de base outre-mer pour les personnels affectés à la Réunion qui correspond à 13,8 % de la solde de base nette mensuelle déduction faite des retenues pour pensions ;
 
@@ -13070,7 +12713,6 @@ Bases juridiques : décret n° 51-1185 du 11 octobre 1951 ;
 décret n° 52-1122 du 6 octobre 1952.
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 373 DPT -->
 
 Au 31 décembre 2018, les missions Défense et Anciens combattants comptabilisaient  8 127 ETP outre-mer
 
@@ -13091,7 +12733,6 @@ Ce programme permet ainsi, d’une part, de budgéter en coût complet des dépe
 Conformément aux dispositions de l’article 2 du décret n° 2013-255 du 26 mars 2013 fixant les modalités d’application du IX de l’article 64-1 de la loi n° 2001-616 du 11 juillet 2001 relative à Mayotte, les pensions dues par la caisse de retraite des fonctionnaires et agents des collectivités publiques de Mayotte (CRFM) sont versées depuis 2013 par le service des retraites de l’État pour les assurés qui occupaient, au moment où ils ont cessé d’être affiliés à la CRFM, un emploi qui aurait donné lieu à affiliation au service des retraites de l’État.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Outre-mer DPT ANNEXES PLF 2020 -->
 
 Le programme 743 regroupe les pensions dues au titre du code des pensions militaires d’invalidité et des victimes de guerre (PMIVG) ainsi qu’aux autres régimes ou équivalents versant des pensions dont l’État est directement redevable. Les deux premières actions de ce programme, concernant principalement les PMIVG et les retraites du combattant, recouvrent plus de 98% des dépenses de ce programme.
 
@@ -13110,7 +12751,6 @@ Les pensionnés qui pouvaient prétendre à l’ITR avant le 13 octobre 2008 en 
 Au 31 juillet 2018, 33 869 personnes bénéficiaient d’une indemnité temporaire de retraite contre 34 016 à fin décembre 2017.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Outre-mer DPT ANNEXES PLF 2020 -->
 
 [^1]: [1] (Données)
 
@@ -13121,7 +12761,6 @@ Au 31 juillet 2018, 33 869 personnes bénéficiaient d’une indemnité tempora
 [^4]: [4] Décret n°87-482 du 14 juillet 1987 (FPH) et décret n°88-168 du 15 février 1988 (FPT).
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 377 DPT -->
 
 ### FONDS EXCEPTIONNEL D’INVESTISSEMENT (FEI) OUTRE-MER
 
@@ -13166,7 +12805,6 @@ Sur la base des travaux d’instruction menés par les services déconcentrés e
 - Tourisme
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Outre-mer DPT ANNEXES PLF 2020 -->
 
 Pour 2019 le coût total des projets s’élève à 160,2 M€, le montant des subventions accordées par l’intermédiaire du FEI s’élève, quant à lui, à 83,07 M€ soit un cofinancement moyen de 51,85 %.
 
@@ -13189,7 +12827,6 @@ A titre d’exemple, En 2019 le FEI a permis la mise en chantier des opérations
 - la reconstruction du pont de la Dumbéa sur la route territoriale 1 (Nouvelle Calédonie) ;
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 379 DPT -->
 
 - la construction des réseaux eau et assainissement – Secteur Paul Lebailly (Saint-Pierre-et-Miquelon) ;
 
@@ -13202,7 +12839,6 @@ A titre d’exemple, En 2019 le FEI a permis la mise en chantier des opérations
 1 Programmation 2019
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Outre-mer DPT ANNEXES PLF 2020 -->
 
 ### LA MISE EN OEUVRE DU PRINCIPE DE CONTINUITÉ TERRITORIALE
 
@@ -13231,7 +12867,6 @@ le versement d’une aide financière au déplacement ;
 le financement des frais liés à la formation ;
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 381 DPT -->
 
 le versement d'une aide financière mensuelle pendant la durée de la formation ;
 
@@ -13272,7 +12907,6 @@ En LFI 2019, l’enveloppe budgétaire consacrée aux trois dispositifs de conti
 1) Dans le secteur aérien, l’État apporte un soutien financier, au titre de la continuité territoriale aux entreprises et collectivités territoriales. En LFI 2019, ont été inscrits 2 500 000 € pour, notamment,  participer au fonctionnement de la desserte entre les îles Wallis et Futuna
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Outre-mer DPT ANNEXES PLF 2020 -->
 
 La desserte aérienne entre les iles Wallis et Futuna fait l’objet d’une nouvelle délégation de service public (DSP) depuis le 1er mars 2018 et ce, jusqu’au 30 décembre 2023, par laquelle le territoire délègue à la compagnie aérienne Air Caledonie International l’exploitation de la desserte aérienne intérieure à la collectivité. Cette desserte permet d’assurer la continuité territoriale entre l’île de Wallis et celle de Futuna et de garantir la satisfaction des besoins essentiels des populations nécessitant un déplacement par voie aérienne.
 
@@ -13289,7 +12923,6 @@ Une délégation de service public (DSP) relative au transport international (lo
 .
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 383 DPT -->
 
 ### ÉVALUATION DU COÛT NET DES DIVERS DISPOSITIFS D’EXONÉRATIONS DE COTISATIONS SOCIALES EN VIGUEUR OUTRE-MER
 
@@ -13330,7 +12963,6 @@ Une première réforme du dispositif a été réalisée par la LFI pour 2014, en
 Outre-mer, le taux du CICE a été porté à 9 % au 1er janvier 2016 contre 6 % dans l’hexagone.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Outre-mer DPT ANNEXES PLF 2020 -->
 
 L’intensité de l’aide apportée aux entreprises ultramarines au titre des exonérations, a alors été modulée en fonction de leur éligibilité ou non au CICE. De ce fait, le dispositif d’exonérations spécifique aux outre-mer est passé de trois catégories d’entreprises à six catégories.
 
@@ -13361,7 +12993,6 @@ De ce fait c’est un niveau de zéro charges patronales qui est atteint au nive
 - soit, sont situés en Guyane et exercent une activité principale relevant de l'un des secteurs d'activité éligibles à la réduction d'impôt prévue à l'article 199 undecies B du code général des impôts, ou correspondant à l'une des activités suivantes : comptabilité, conseil aux entreprises, ingénierie ou études techniques,
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 385 DPT -->
 
 - une exonération totale jusqu’à 1,7 SMIC, le maintien de l’exonération calculée pour un salaire de 1,7 SMIC jusqu’au seuil de 2,5 SMIC, seuil à partir duquel elle est dégressive avec un point de sortie fixé à 3,5 SMIC pour la catégorie des employeurs occupant moins de 250 salariés et ayant réalisé un chiffre d'affaires annuel inférieur à 50 M€, au titre de la rémunération des salariés concourant essentiellement à la réalisation de projets innovants dans le domaine des technologies de l'information et de la communication.
 
@@ -13392,7 +13023,6 @@ Ce dispositif est également applicable à Saint-Martin, à Saint-Barthélemy et
 Enfin, pour mémoire, le contrat d’accès à l’emploi (le CAE - DOM), qui permettait aux employeurs ultramarins de bénéficier d’une exonération totale de leurs cotisations patronales de sécurité sociale jusqu’au seuil de 1,3 SMIC et dont la compensation se trouve également imputée sur cette même ligne budgétaire du programme 138, a été supprimé et remplacé par le contrat initiative emploi (le CIE) par ordonnance du 3 décembre 2015.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Outre-mer DPT ANNEXES PLF 2020 -->
 
 La dépense constatée correspond au report de charges destiné au financement des contrats en cours.
 
@@ -13437,7 +13067,6 @@ En 2019, c’est une dépense globale de 1 505 447 963 € en AE=CP qui est pré
 Ces différents dispositifs sont reconduits à l’identique pour l’exercice 2020. Au total, les crédits ouverts sur le programme 138 pour assurer en 2020 le financement de l’ensemble des dispositifs d’exonération de charges sociales applicables en outre-mer s’élèvent à 1 470 736 744 € en AE et en CP.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 387 DPT -->
 
 ### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER
 
@@ -13468,7 +13097,6 @@ La baisse des dotations sur ces deux missions s’expliquent essentiellement par
 - la prise en charge sur Prélèvement sur recettes de la dotation globale au bénéfice de la Polynésie (-90,5 M€) et la diminution de la charge liée à la compensation des exonérations de charges sociales (-34,7 M€ ), pour la mission Outre-mer ;
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Outre-mer DPT ANNEXES PLF 2020 -->
 
 - l’achèvement en 2020 (21,9 M€) de l’effort en matière d’investissement sur le programme 107 « Administration pénitentiaire » qui s’était poursuivi en 2019 (170,8 M€).
 
@@ -13479,7 +13107,6 @@ Les autres missions rassemblent les missions : Action extérieure de l’État 
 Le total des crédits d’un territoire résulte de l’agrégation des crédits de 90 programmes qui mettent en œuvre des actions récurrentes mais aussi des programmes d’investissement avec une périodicité moins régulière. La combinaison de ces opérations réalisées par les différents programmes, entraîne des variations dans le total des crédits d’un territoire. Comme pour le DPT de 2019 les montants de certains dispositifs ne sont pas territorialisés pour 2019, notamment les compensations aux organismes sociaux des charges spécifiques à l’Outre-mer (1,47 milliards d’euros).
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 389 DPT -->
 
 Sources  : Ministères
 
@@ -13500,17 +13127,14 @@ Les trois missions les plus consommatrices de crédits hors T2 outre-mer sont le
 La mission qui enregistre la plus forte hausse relative en PLF 2020 est la mission «Administration générale et territoriale de l’Etat » (109,8%, soit 31,8 M€ supplémentaires), tandis que la mission « Écologie » connaît la hausse la plus significative en valeur absolue (+128,6 M€). Comme indiqué précédemment, les missions « Outre-mer » et « Justice » contribuent quant à elles majoritairement à la baisse du HT2 enregistrée entre 2019 et 2020.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Outre-mer DPT ANNEXES PLF 2020 -->
 
 Sources  : Ministères
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 391 DPT -->
 
 Les autres missions rassemblent les missions  : Action extérieure de l’État ; Administration générale et territoriale de l’État ; Agriculture, alimentation, forêt et affaires rurales ; Aide publique au développement ; Anciens combattants, mémoire et liens avec la Nation  ; Conseil et contrôle de l'Etat ; Contrôle et exploitation aériens ; Culture ; Défense ; Économie; Immigration, asile et intégration ; Justice ; Cohésion des territoires; Santé ; Sécurités ; Sport, jeunesse et vie associative ; Engagements financiers de l’État ; Transition énergétique ; Contrôle de la circulation et du stationnement routiers et Direction de l’action du Gouvernement.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Outre-mer DPT ANNEXES PLF 2020 -->
 
 ### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER (DÉPENSES DE PERSONNEL)
 
@@ -13529,101 +13153,81 @@ La mission qui enregistre la plus forte variation en pourcentage entre 2019 et 2
 En variation absolue, entre 2018 et 2019 les missions « Enseignement scolaire » et «Sécurités » sont les deux missions qui enregistrent la plus forte progression puisqu’elles augmentent respectivement de 83,1 M€ et de 54,3 M€.
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 393 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 2 – PERSONNEL
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 395 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 3 – FONCTIONNEMENT
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 397 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 5 – INVESTISSEMENT
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 399 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 6 – INTERVENTION
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 401 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 7 – OPÉRATIONS FINANCIÈRES
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 403 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – HORS TITRE 2
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 405 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 407 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L'EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA GUADELOUPE
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 409 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L'EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA GUYANE
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 411 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L'EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA MARTINIQUE
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 413 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L'EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA NOUVELLE-CALÉDONIE
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 415 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L'EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA RÉUNION
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 417 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L'EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À MAYOTTE
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 419 DPT -->
 
 ### ÉTAT RÉCAPITULATIF DE L'EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA POLYNÉSIE FRANÇAISE
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 421 DPT -->
 
 ### ETAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À SAINT-BARTHÉLEMY
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 423 DPT -->
 
 ### ETAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À SAINT-MARTIN
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 425 DPT -->
 
 ### ETAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À SAINT-PIERRE-ET-MIQUELON
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 427 DPT -->
 
 ### ETAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 429 DPT -->
 
 ### ETAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À WALLIS-ET-FUTUNA
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2020 ANNEXES Outre-mer 431 DPT -->
 
 ### ETAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À L’OUTRE-MER (CRÉDITS NON RÉPARTIS)

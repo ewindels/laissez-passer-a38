@@ -92,7 +92,6 @@ Ce programme a également bénéficié de mesures générales et catégorielles 
 Le plafond d’emplois reste cependant sous exécuté à hauteur de 1 573 ETPT, le ministère ne parvenant pas à recruter à hauteur des emplois créés, notamment pour le programme 107 - Administration pénitentiaire. Le renforcement de l’attractivité du ministère doit rester une priorité, notamment dans le contexte de la création de nouvelles places au sein des établissements pénitentiaires.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Des dépenses d’investissement sous-exécutées en raison de difficultés de déploiement des programmes immobiliers
 
@@ -167,7 +166,6 @@ La mission représente 2,06 % du budget général de l’État en LFI (2,05 % en
 [^3]: 3 Il ne comprend pas les juridictions administratives, dont les crédits sont inscrits au programme 165 - Conseil d’État et autres juridictions administratives de la mission Conseil et contrôle de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n°1. les dépenses de la mission Justice par programme - exécution 2023 (CP, en M€)
 
@@ -224,7 +222,6 @@ Tous les programmes ont connu une augmentation de leurs crédits en AE et en CP 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t151 pages=12 -->
 - **Titre** : Tableau n° 2 :  crédits ouverts en LFI compte d’affectation spéciale (CAS) pensions compris pour 2023 par programme à périmètre constant en Md€
@@ -255,7 +252,6 @@ Le ministère bénéficie d’un partenariat d’expertise4 avec les services de
 [^4]: 4 Le partenariat d’expertise permet d’alléger certaines contraintes du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable notamment en exonérant le ministère de l’élaboration d’un document de répartition initiale des crédits et des emplois par BOP intégrant la réserve de précaution. Un contrôle a posteriori s’exerce néanmoins avec des correctifs possibles dans le cadre des comptes-rendus de gestion.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 La CBCM alertait, d’une part, sur l’évolution très dynamique des frais de justice qui ont nécessité de mobiliser des crédits de la réserve de précaution dès le début de l’année. D’autre part, elle appelait à améliorer la programmation immobilière sur la durée de la loi de programmation judiciaire de façon à mieux en faire apparaître la soutenabilité. L’exécution budgétaire a confirmé la pertinence de ce diagnostic s’agissant notamment des frais de justice (voir infra).
 
@@ -279,7 +275,6 @@ La CBCM alertait, d’une part, sur l’évolution très dynamique des frais de 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n°2. de la LFI à l’exécution (CP en M€)
 
@@ -292,7 +287,6 @@ S’agissant de l’aide juridictionnelle, la hausse continue de la dotation all
 [^5]: 5 Rapport de la Cour des comptes sur l’aide juridictionnelle, octobre 2023.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 ### La gestion des crédits et sa régularité
 
@@ -325,7 +319,6 @@ Le programme 166 - Justice judiciaire a mis en œuvre des mouvements de fongibil
 Le programme 310 - Conduite et pilotage de la politique de justice sous exécute ses AE du fait de mesures d’évolution des calendriers des opérations immobiliers et de l’annulation de crédits décidée en gestion pour l’investissement informatique. Le niveau des charges à payer reste élevé, s’agissant de ces dépenses (cf. infra).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### La fongibilité
 
@@ -361,7 +354,6 @@ L’ensemble de la mission a contribué à des décrets de transfert à hauteur 
 Le budget de la mission a été réduit en LFG de 178 M€ en AE et de 71 M€ en CP. Les baisses les plus fortes ont porté sur le programme 310 - Conduite et pilotage de la justice
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 (117,6 M€ et 14,8 M€ en CP) et le programme 107 - Administration pénitentiaire (40 M€ en AE et 25 M€ en CP).
 
@@ -388,7 +380,6 @@ Un abondement a également été effectué en faveur des « dépenses de l’occ
 Un redéploiement de 0,34 M€ du programme 107 vers l’Ecole nationale de l’administration pénitentiaire (ENAP) a également été mis en œuvre, correspondant à la masse salariale associée au transfert de 5 ETP du schéma d’emplois du programme vers cet opérateur.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Des crédits ont par ailleurs été redéployés en faveur l’action n°2 du programme 107, qui détient notamment l’ensemble des crédits dédiés au fonctionnement des établissements en gestion publique et en gestion déléguée, afin de financer les effets de l’inflation (notamment sur les fluides, le carburant et l’alimentation des personnes détenues).
 
@@ -415,7 +406,6 @@ Pour les attributions de produits, les deux principaux programmes récipiendaire
 - le programme 166 qui a bénéficié d’attributions de produits à hauteur d’un million d’euros en AE et en CP. Ces montants comprennent l’attribution de la mission appui au patrimoine immatériel de l’État (APIE) pour un montant de 0,4 M€ et l’attribution de produits de cessions de biens mobiliers pour un montant de 0,4 M€.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 ### L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -482,7 +472,6 @@ Source : données Chorus
 Le taux de consommation des AE au regard des montants prévus en LFI est de 94,4 %. Il est en baisse par rapport à 2022 (99,4 %).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n°5. LFI et exécution 2019-2023 (CP, Md€)
 
@@ -548,7 +537,6 @@ Source : données Chorus
 S’élevant à 6,6 Md€ en AE=CP, les dépenses de personnel ont cru de 5,7 % entre 2022 et 2023. Le poids relatif des dépenses du titre 2 - bien que toujours majoritaire - a reculé passant de 58,4 % du total des CP en 2022 à 58 %.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 D’un montant de 2,92 Md€ en CP, les dépenses de fonctionnement ont augmenté de 12,7 % tandis que leur poids relatif est passé à 25,8 % du total des CP, en légère augmentation par rapport à 2022 (+24,2 %).
 
@@ -577,7 +565,6 @@ Le schéma d’emplois correspond au solde des créations et des suppressions d'
 Le plafond d’emplois de la mission Justice a évolué dans le sens d’une augmentation en cours de gestion en 2023 comme en 2022 (voir tableaux ci-dessous), témoignant d’un fort dynamisme des besoins et de la priorité donnée aux programmes Justice judiciaire et Administration pénitentiaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t185 pages=22 -->
 - **Titre** : Tableau n° 6 :  évolution du plafond d’emplois au cours de l’année 2022 (en ETPT)
@@ -604,7 +591,6 @@ Le plafond d’emplois de la mission Justice a évolué dans le sens d’une aug
 Le plafond d’emplois de la mission, tel qu’approuvé par le Parlement et défini par la LFG, a ainsi bénéficié en 2023 de 1 390 ETPT supplémentaires (soit + 1,5 % en un an), constituant une nouvelle hausse après celle déjà enregistrée l’année précédente (+ 1 469 ETPT en 2022).
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### Graphique n°7. évolution et exécution du plafond d’emplois de 2020 à 2023 (en ETPT)
 
@@ -653,7 +639,6 @@ Cette augmentation, qui témoigne de la priorité donnée à la mission Justice,
 C’est principalement le programme 107 qui sous-exécute son plafond d’emplois (- 1 160 ETPT en 2023) en raison d’un manque d’attractivité (cf. infra). Pour les autres programmes la situation est moins accentuée. S’agissant du programme 166, la sous-exécution (- 154 ETPT en 2023) traduit la difficulté à recruter et à fidéliser le personnel de greffe (cf. infra). S’agissant du programme 182 et du programme 310, la sous exécution est également significative puisqu’elle s’établit respectivement à - 198 ETPT et - 57 ETPT.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t138 pages=24 -->
 - **Titre** : Tableau n° 7 :  évolution du plafond d’emplois en ETPT
@@ -679,7 +664,6 @@ Une réduction s’applique automatiquement en LFI de l’année n+1 si la sous 
 Cette situation montre que l’attractivité de l’administration pénitentiaire et, plus largement, de l’ensemble des professions de la mission justice reste stratégique et prioritaire compte tenu des perspectives d’accroissement des emplois d’ores et déjà programmées par la LOPJ 2023-2027.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ###### Le schéma d’emplois
 
@@ -739,7 +723,6 @@ Dépenses de personnel (T2)
 Source : données Chorus
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En 2023, le ministère indique une exécution du titre 2 (hors CAS pensions) à hauteur de 4 639 M€ correspondant à 98,9 % du montant programmé (soit une augmentation de 6,5 % par rapport à 2022). Le montant des crédits exécutés en intégrant le CAS pension s’élève à 6,58 Md€.
 
@@ -771,7 +754,6 @@ Les mesures générales s’élèvent à 106,5M€ pour l’ensemble de la missi
 - Le programme 166 a bénéficié des mêmes mesures générales pour un montant de 45 M€ dont 2,8 M€ au titre de la garantie individuelle du pouvoir d’achat (GIPA), 26,5 M€ au titre de l’extension en année pleine de la revalorisation du point d’indice intervenue en 2022, 11,7 M€ au titre de la revalorisation du point d’indice intervenue en juillet 2023, 3,9 M€ au titre des mesures pour les bas salaires permettant de couvrir les hausses successives de l’indice minimum de traitement.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Les mesures catégorielles d’un montant total de 102,3 M€ concernent majoritairement :
 
@@ -798,7 +780,6 @@ En 2023, bien que la LFI ait prévu des crédits de paiement à hauteur de 2 713
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Les frais de justice du programme 166
 
@@ -821,7 +802,6 @@ Le programme 310 a exécuté ses crédits de fonctionnement à hauteur de 400 M�
 Le programme 182 exécute les montants programmés en CP à hauteur de 105 M€ contre 98 M€ inscrits en LFI. Les frais liés à l’immobilier du locataire, ainsi que les dépenses de fluides, expliquent ce dynamisme. Les dépenses informatiques accusent en revanche une baisse de - 27 % en raison d’un ralentissement des opérations prévues au titre d’une délégation de gestion au service du numérique ministériel (SNUM).
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 #### Les dépenses d’investissement
 
@@ -859,7 +839,6 @@ Le programme 310 s’élève en exécution à 46,8 M€ en AE et 38,7 M€ en CP
 Les données relatives au titre 5 de la mission justice produites à la Cour par le ministère de la justice ont été significativement différentes des montants issus de l’application Chorus, en particulier pour le programme 166. Cette situation témoigne tout à la fois d’un pilotage insuffisant des investissements et d’une fiabilisation insuffisante des données en fin d’exercice.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Les réalisations immobilières en maîtrise d’ouvrage publique
 
@@ -880,7 +859,6 @@ La gestion 2023 du titre 5 du programme 107 est par ailleurs marquée par le niv
 [^6]: 6 Circulaire du Premier ministre n° 6374/SG du 29 septembre 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 « 15 000 », il a été considéré que cette opération n’avait pas avancé suffisamment pour justifier un engagement en phase opérationnelle.
 
@@ -907,7 +885,6 @@ Les crédits octroyés en LFI pour l’« immobilier – dépenses du propriéta
 La sous-consommation en AE s’explique par des affectations sur tranches fonctionnelles ne conduisant qu’à engager 16,8 M€ des travaux du site de Rivery, de la rénovation sur les sites d’Olympe de Gouge et Vendôme. 29,8 M€ en AE ont dû être reportés dans le cadre des travaux reportés à partir de 2024.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En CP, le montant de 13,56 M€ correspond aux redevances de crédit-bail immobilier du site Olympe de Gouges.
 
@@ -941,7 +918,6 @@ S’agissant des dépenses liées à la maintenance des ouvrages réalisés en P
 [^7]: 7 Arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 a) Programme 107 – Administration pénitentiaire
 
@@ -966,7 +942,6 @@ La décomposition fournie par le ministère montre qu’elles relèvent principa
 Les dépenses d’intervention relèvent aussi, pour 14,9 M€, du programme 107 – administration pénitentiaire (versements directs aux personnes détenues sans ressources suffisantes) et des programmes 166 – justice judiciaire et 310 – conduite et pilotage de la politique de la justice (subventions diverses). Les dépenses de guichet du programme 166, qui s’élèvent à 23,6 M€, sont en forte baisse par rapport à 2022 (où elles s’élevaient à 60,6 M€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t138 pages=34 -->
 - **Titre** : Tableau n° 14 :  évolution des dépenses d’intervention (CP en M€)
@@ -999,7 +974,6 @@ Les dépenses d’intervention pour l’ensemble du programme se sont élevées 
 Les dépenses liées au secteur associatif habilité ont été réalisées à hauteur de 273 M€ en AE=CP (contre une prévision en LFI de 294,4 M€ en AE=CP), ce qui constitue la plus forte dépense en titre 6 du programme.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 ###### Programme 310 : Conduite et pilotage de la politique de la justice
 
@@ -1054,7 +1028,6 @@ Les indicateurs de performance retenus pour le PLF 2023 figurent en annexe.
 La réalisation du schéma d’emplois de l’année 2023 correspondait à la première année du quinquennal 2023-2027 prévoyant à terme le recrutement de 10 000 emplois supplémentaires dont 1 500 magistrats, 1 800 greffiers et 1 100 attachés de justice, ainsi que la revalorisation des rémunérations. En 2023, l’exécution du schéma d’emplois dépasse la cible globale fixée en
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 LFI à 1 220 ETP et atteint 1 226 ETP sur le programme 166 (soit + 6 ETP par rapport à la LFI) en regard d’une sous-exécution du schéma d’emplois de l’École nationale de la magistrature (ENM) à hauteur de 6 ETP.
 
@@ -1089,7 +1062,6 @@ Cette évolution, qui s’explique pour partie par la technicité croissante des
 [^10]: 10 À travers un projet de décret modifiant le décret n°2105-1277 du 13 octobre 2015 fixant l’échelonnement indiciaire applicable aux membres du corps des directeurs des services de greffe judiciaires, aux emplois de directeur fonctionnel des services judiciaires, aux membres du corps des greffiers des services judiciaires et aux emplois de greffiers fonctionnels des services judiciaires. 11 La constitution initiale de ce corps concerne une volumétrie de 3200 greffiers sur 3 ans : 1200 la première année et 1000 les deux années suivantes. 12 En particulier s’agissant de l’activité « Enquête sociale rapide » dont la dépense est passée de 12,7 M€ à 20,7 M€. 13 L’arrêté du 7 septembre 2021 modifie l’article A43-6 du code de procédure pénale et revalorise les tarifs des expertises psychiatriques qui passent à 507 € HT (contre 429 €) en métropole et à 526,50 € (contre 448,50 €) pour les expertises psychiatriques en cas d’infractions sexuelles.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Dans ce contexte, la DSJ a mis en place en 2023 un plan d’actions qui se décline de la façon suivante :
 
@@ -1130,7 +1102,6 @@ L’immobilier est resté en 2023 une priorité du programme 107 à travers le d
 À la date de l’examen par la Cour des comptes, 19 établissements ont été livrés, dont huit en 2023, soit 6 074 places brutes et 4 101 places nettes, une fois prises en compte les fermetures d’établissements. Dix établissements sont en travaux pour un total de 2 233 places nettes. Cinq opérations sont en phase étude de conception, sept opérations en appel d’offres en vue du choix du groupement constructeur et neuf opérations en études préalables, pour un total de 9 525 places nettes environ.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les travaux n’ont toujours pas commencé pour 21 établissements. Plusieurs projets sont ralentis par des contentieux (par exemple, s’agissant de la SAS d’Orléans, avec la communauté de communes), des négociations avec les élus (à propos par exemple des établissements de Magnanville ou de Noiseau) ou encore des contraintes environnementales (s’agissant par exemple de l’établissements de Rivesaltes). La direction de l’administration pénitentiaire (DAP) fait ainsi part de difficultés pour faire accepter un nombre significatif de projets au niveau local sans annoncer pour autant, à ce stade, un retard dans le déploiement global du programme.
 
@@ -1183,7 +1154,6 @@ Cette situation s’explique par des difficultés persistantes de recrutement. E
 [^16]: 16 Sauf en 2020 où des départs moins importants que prévus ont été observés en raison de la crise sanitaire. 17 Ces données correspondent à l’écart entre RAP et cibles en gestion, telles que reprises dans les RAP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t138 pages=44 -->
 - **Titre** : Tableau n° 16 :  résultats du concours de surveillant 2022-2023
@@ -1243,7 +1213,6 @@ Le programme 310, porté par le secrétariat général du ministère, a bénéfi
 [^18]: 18 Rapport sur « Les centres éducatifs fermés et les établissements pénitentiaires pour mineurs », juillet 2023. 19 Varenne-le-Grand sur le SAH et Mayotte sur le SP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les dépenses informatiques représentent 44,7 % des dépenses du programme, soit 103 M€ en CP pour les crédits de fonctionnement et 161,4 M€ en CP pour les crédits d’investissement. Les dépenses d’investissement sont en baisse de 15,5 % par rapport à 2022.
 
@@ -1282,7 +1251,6 @@ S’agissant de la mise en œuvre de cette recommandation, le ministère soulign
 Bien que les travaux sur la mesure de la récidive aient été initiés en 2022, ceux-ci n’ont ainsi toujours pas abouti alors même que cet indicateur de contexte est central pour le citoyen. Il l’est également pour appréhender les résultats des politiques menées par le ministère, dont une part très significative des actions vise à prévenir la récidive et la réitération L’importance de cet indicateur pour la mesure de la performance de la mission Justice nécessite que les travaux sur la mesure de la récidive aboutissent.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### Programme 107 – Administration pénitentiaire
 
@@ -1315,7 +1283,6 @@ La réduction des délais moyens de prise en charge constitue l’une des priori
 La DPJJ indique par ailleurs que, s’agissant de la mise en service du lot 2 de PARCOURS, celle-ci ne pourra pas être atteinte en 2024. L’insertion, qui constitue une autre priorité de la mission, est mesurée par le taux d’inscription des jeunes pris en charge dans un dispositif d’insertion sociale et professionnelle ou de formation (hors investigation, TIG et réparations). Ce taux a atteint 74 % en 2023 contre une cible de 90 %. La direction indique qu’une cible de 90 % est maintenue pour 2024 en raison du déploiement du lot 2 de l’application PARCOURS fin 2024 qui devrait améliorer le niveau de saisie des données liées aux parcours scolaires, professionnels et d’insertion des mineurs pris en charge, celui-ci n’étant actuellement pas optimal.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1367,7 +1334,6 @@ Les trois autres mesures fiscales sont négligeables et ne font pas l’objet d�
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le ministère de la justice exerce une tutelle directe sur cinq opérateurs : l’APIJ, l’agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC), le groupement d’intérêt public Institut des études et de la recherche sur le droit et la justice (IERDJ). L’école nationale de la magistrature (ENM), et l’ENAP.
 
@@ -1480,7 +1446,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- p. 59 -->
 
@@ -1499,7 +1464,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- p. 61 -->
 
@@ -1514,7 +1478,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t144 pages=62 -->
 - **Titre** : Annexe n° 2 : PLF 2023 – Mission justice – maquette des indicateurs de performance

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l'État
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -128,7 +125,6 @@ L’année 2014 a été mise à profit pour progresser vers ces objectifs.
 Le service France Domaine a maintenu en 2014 une implication forte pour accompagner la mise en œuvre de la loi n° 2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social. Son action s’est portée à trois niveaux. France Domaine a d'abord assuré un exercice de pédagogie à l'égard de ses services locaux, que ce soit pour les former au dispositif prévu par les textes ou pour leur donner des instructions sur la manière de les mettre en œuvre. Des directives ont été transmises notamment sur la conduite à tenir à l'égard des biens de l'État en matière de logements cessibles, non éligibles à la décote, et sur la fiabilisation des listes régionales prévues par la loi du 18 janvier 2013. France Domaine a ensuite contribué à la rédaction du premier bilan annuel de la mobilisation du foncier public en faveur du logement présenté par la Commission Nationale de l'Aménagement de l'Urbanisme et du Foncier (CNAUF) à la Ministre chargée du Logement le 7 janvier 2015. Enfin, le cœur de l'action de France Domaine réside dans le traitement des dossiers de cessions de biens de l'État en faveur de la production de logements, pour débloquer les difficultés et conduire à des cessions dans des délais optimaux.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 9 -->
 
 Cette mobilisation a ainsi permis, en 2014, que 11 dossiers fassent l'objet de la signature d'un acte de vente dans lequel l'État a consenti des décotes s'échelonnant entre 26 % et 84 % de la valeur des fonciers.
 
@@ -149,7 +145,6 @@ Par ailleurs, dans le prolongement du discours du ministre chargé du Domaine de
 S’agissant de la professionnalisation de la gestion du domaine de l'État, à côté des outils informatiques déjà déployés par France Domaine sur la période récente (Outil de Suivi des Cessions permettant d'améliorer le suivi des procédures de cession des immeubles de l'État et la qualité des évaluations de recettes issues des cessions immobilières encaissées sur le CAS immobilier ; Infocentre immobilier qui permet de croiser et de restituer selon de nombreux axes les données relatives au parc immobilier de l'État et de ses opérateurs), le service France Domaine a lancé, en 2014, les travaux de conception et de réalisation d'un outil de programmation immobilière (OPI). Cette application qui vise à améliorer et harmoniser le dialogue entre responsables de programme et de BOP sur la gestion des budgets consacrés à l’entretien des immeubles de bureaux de l’État (programme 309) et des opérations structurantes immobilières (programme 723 alimenté par les produits de cession du CAS immobilier) sera déployée en 2015. Par ailleurs, les travaux visant à la mise à disposition à terme d'un outil de gestion des contrats immobiliers (OGCI), qui permettra d'optimiser la gestion et le suivi des conventions d’utilisation (et des loyers budgétaires éventuellement associés), des titres d’occupation du domaine de l’État et des redevances domaniales ainsi que des prises à bail externes, ont été lancés en 2014, en liaison avec l'Agence pour l'Informatique Financière de l'État (AIFE). Enfin, des études ont été initiées en vue de la mise en place d'un Portail Immobilier de l'État, comportant notamment des fonctionnalités d'échange de données au profit des services du Domaine et des différents interlocuteurs (administrations, opérateurs...).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 En parallèle, le service France Domaine (service central) de la direction générale des finances publiques s'est réorganisé en fin d'année 2014, afin de renforcer son efficacité sur des missions caractérisées par une forte pluridisciplinarité et exigeant un niveau d’expertise de plus en plus élevé, tout en améliorant sa lisibilité interne et externe. Cette réorganisation du service central s'accompagne d'un renforcement des synergies avec la direction nationale d’interventions domaniales (DNID), service à compétence nationale directement rattaché à la cheffe du Service France Domaine de la DGFiP.
 
@@ -162,7 +157,6 @@ S’agissant des opérateurs de l’État, le suivi de la mise en œuvre de leur
 Par ailleurs, France Domaine va élaborer, en concertation avec les tutelles, une nouvelle instruction du ministre en charge du Domaine pour la mise en œuvre et le suivi de la stratégie immobilière des opérateurs. Cette nouvelle instruction permettra notamment de  mieux préciser les rôles des acteurs concernés et de renforcer la collaboration interministérielle dans le domaine de l'immobilier des opérateurs.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -182,7 +176,6 @@ Par ailleurs, France Domaine va élaborer, en concertation avec les tutelles, un
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -202,7 +195,6 @@ En neutralisant les recettes qui ne constituent pas stricto sensu des produits d
 Deux ministères dépassent 10 % du montant total des encaissements (Défense : 45 %, Affaires étrangères : 19 %) ; les produits de cession mutualisés pour le financement de la réforme de l'administration territoriale de l’État (REATE) ont représenté 9 % du total des produits encaissés.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 Gestion du patrimoine immobilier de l'État RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -226,7 +218,6 @@ Deux ministères dépassent 10 % du montant total des encaissements (Défense : 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -240,7 +231,6 @@ Deux ministères dépassent 10 % du montant total des encaissements (Défense : 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 Gestion du patrimoine immobilier de l'État RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -257,7 +247,6 @@ Deux ministères dépassent 10 % du montant total des encaissements (Défense : 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution au désendettement de l'État
 
@@ -275,7 +264,6 @@ Deux ministères dépassent 10 % du montant total des encaissements (Défense : 
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l'État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -310,7 +298,6 @@ Au total, le montant de la contribution au désendettement payée sur la gestion
 ### INDICATEUR 1.2 Ecart type des écarts relatifs entre prix de cession et estimation domaniale
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Contribution au désendettement de l'État Programme n° 721 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -359,7 +346,6 @@ Source des données : France Domaine au travers du logiciel Outil de suivi des c
 Mode de calcul : Écart type de la différence entre le prix de vente et l’estimation domaniale des immeubles cédés dans l’année concernée, et qui sont recensés dans l’Outil de suivi des cessions, rapportée au prix de vente de ces immeubles.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l'État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le périmètre de cet indicateur porte sur les ventes de l’année recensées dans l’Outil de suivi des cessions, hors cessions aux collectivités territoriales et aux cessions auxquelles une décote est appliquée dans le cadre de la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement. Les éventuelles indemnisations résultant de changement d’utilisation internes à l’État sont également exclues.
 
@@ -394,7 +380,6 @@ En ce qui concerne l’indicateur 1.1, les cessions aux collectivités territori
 En ce qui concerne l’indicateur 1.2, son calcul porte sur le même périmètre que celui de l’indicateur 1.1. Le calcul de l’écart type permet de connaître la dispersion des valeurs par rapport à la moyenne. Dans le cas présent, il évalue la dispersion des écarts entre prix de vente et évaluations domaniales par rapport à la moyenne des écarts. Le résultat de l’année 2013 a été recalculé et s’établit à 0,70. La valeur obtenue pour l’année 2014 s’élève à 0,54. Ce résultat est supérieur par rapport à la prévision fixée de 0,45 pour l’année 2014 et traduit une plus grande dispersion des valeurs par rapport à la moyenne que celle qui était attendue. Par contre, l’écart type est moins important cette année qu’en 2013. L’échantillon de valeur est donc plus homogène que l’an passé, ce qui traduit une amélioration de la qualité des évaluations domaniales.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution au désendettement de l'État Programme n° 721 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -429,7 +414,6 @@ En ce qui concerne l’indicateur 1.2, son calcul porte sur le même périmètre
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -456,7 +440,6 @@ En ce qui concerne l’indicateur 1.2, son calcul porte sur le même périmètre
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution au désendettement de l'État Programme n° 721 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -473,7 +456,6 @@ En ce qui concerne l’indicateur 1.2, son calcul porte sur le même périmètre
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -494,7 +476,6 @@ En ce qui concerne l’indicateur 1.2, son calcul porte sur le même périmètre
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Contribution au désendettement de l'État Programme n° 721 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -525,7 +506,6 @@ En ce qui concerne l’indicateur 1.2, son calcul porte sur le même périmètre
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p026-t161 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -560,7 +540,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Contribution au désendettement de l'État Programme n° 721 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -582,7 +561,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Contribution aux dépenses immobilières
 
@@ -600,7 +578,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -625,7 +602,6 @@ Les principales opérations immobilières financées sur le programme en 2014 so
 La part mutualisée des recettes de cessions, qui s’établit sauf exception  à 20 % de ces produits, a permis depuis 2009 de financer des opérations présentant un caractère interministériel. Ainsi, dans le cadre de la mutualisation de leur financement, les investissements dans les parties communes des cités administratives ont été assurés sur l’enveloppe mutualisée en 2014 comme en 2013.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Contribution aux dépenses immobilières Programme n° 723 31 -->
 
 De même, conformément au dispositif en place depuis 2010, les produits de cession d’immeubles précédemment utilisés par les administrations entrant dans le champ de la RéATE ont été en 2014 mutualisés pour assurer le financement des projets immobiliers des administrations déconcentrées de l’État, préalablement validés par l’Instance Nationale d’Examen des projets Immobiliers (INEI).
 
@@ -638,7 +614,6 @@ De même, conformément au dispositif en place depuis 2010, les produits de cess
 ### INDICATEUR 1.2 Rendement d'occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -685,7 +660,6 @@ Mode de calcul : France Domaine recense, au sein d’un logiciel dédié, les fi
 Chaque année, les fiches SPSI permettront d’obtenir la moyenne des nombres de m² de SUN par poste de travail pour les immeubles de bureaux occupés par les services de l’État (en propriété ou en location). Le service France Domaine fera retraiter et agréger ces fiches dans un logiciel informatique dédié, « QlikView ».
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Contribution aux dépenses immobilières Programme n° 723 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -710,14 +684,12 @@ Sur la base des données des 7 479 fiches d’informations exploitées, dont l'a
 Ainsi, le résultat en 2014 s’élève à 14,33 m² par poste de travail. Ce ratio est donc meilleur que celui prévu pour l’année 2014 à 15,37 m² par poste. Ce rendement d’occupation s’améliore également par rapport à l’année 2013 dont le résultat s’élevait à 14,36 m² par poste.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Ces bons résultats, qui se rapprochent progressivement de la norme fixée par l’État propriétaire de 12 m² par poste de travail, démontrent les efforts soutenus et continus sur plusieurs années que mènent les gestionnaires afin de tendre vers la rationalisation immobilière et l’optimisation des conditions d’occupation prônées par les circulaires du Premier Ministre du 16 janvier 2009. Ces orientations générales du gouvernement, mises en œuvre par le service France Domaine, visent une stratégie immobilière axée sur « moins de surfaces du fait notamment de la réduction des effectifs publics, mieux entretenues, moins chères et plus fonctionnelles ».
 
 Par ailleurs, il convient de compléter la lecture du résultat de cet indicateur avec le Document de Politique Transversale (DPT) 2015 dédié à l’immobilier de l’État qui détaille pour chaque ministère et pour chaque opérateur les surfaces utilisées.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution aux dépenses immobilières Programme n° 723 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -752,7 +724,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -779,7 +750,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution aux dépenses immobilières Programme n° 723 37 -->
 
 <!-- tableau id=p037-t237 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -818,7 +788,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -858,7 +827,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution aux dépenses immobilières Programme n° 723 39 -->
 
 <!-- tableau id=p039-t138 pages=39 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -869,7 +837,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -898,7 +865,6 @@ Le montant des crédits mis à disposition des BOP en 2014 ou reportés de 2013 
 Ainsi, les crédits consommés susvisés représentent 73 % des AE à disposition des responsables de BOP et 80 % des CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 41 -->
 
 Le ministère de la Défense a disposé de l’enveloppe la plus importante (250 223 968 € d’AE, dont 4 143 642 € d’AE-ANE, et 216 610 980 € de CP). Ces montants ont été principalement affectés à des opérations d’investissement.
 
@@ -925,7 +891,6 @@ La part des dépenses d’opérations financières est importante cette année (
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p042-t161 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -961,14 +926,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 43 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’évaluation de la part des CP consommés en 2014 sur les engagements 2014 (P4 : 334 954 104 €) prend en compte, comme pour les gestions précédentes, un taux d’écoulement des CP de 33 % par an. Ce taux est toutefois appliqué aux dépenses dites ordinaires (305 298 835 €). Les consommations de CP 2014 relatives à des engagements antérieurs à 2014 (P3 : 164 344 731 €) s’établissent à 32,92 % de la consommation totale. La part des CP sur les engagements antérieurs à 2014 non couverts par des paiements au 31/12/2014 (R4 : 103 533 503 €) sera acquittée en 2015 à hauteur des deux tiers. Les CP correspondant aux engagements 2014 non couverts par des paiements au 31 décembre 2014 (R5 : 207 661 307 €) seront acquittés à hauteur d’un tiers en 2015 et en 2016 pour le reliquat. Le tableau suivant présente les restes à payer par BOP au 31 décembre 2014. Les ministères de la Défense, de l’Économie et des Finances, de l’Intérieur, des Affaires étrangères et le BOP Cités représentent 67,77 % des restes à payer. Les BOP régionaux, considérés globalement, représentent 20,32 % de la totalité des restes à payer, dont 67,83 % sont générés par quatre BOP (Provence-Alpes-Côte d’Azur, Poitou-Charentes, Bretagne et Languedoc-Roussillon).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1020,7 +983,6 @@ L’évaluation de la part des CP consommés en 2014 sur les engagements 2014 (P
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: ANNEXE -->
 
 # Suivi des prises à bail et des acquisitions de l'État et des opérateurs de l'État au cours de l'année 2014
 
@@ -1029,7 +991,6 @@ L’évaluation de la part des CP consommés en 2014 sur les engagements 2014 (P
 ### SUIVI DES PRISES À BAIL ET DES ACQUISITIONS DE L'ÉTAT ET DES OPÉRATEURS DE L'ÉTAT AU COURS DE L'ANNÉE 2014
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Suivi des prises à bail et des acquisitions de l'État et des opérateurs de l'État au cours de l'année 2014 Annexe PLR 2014 -->
 
 L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint au projet de loi de règlement une annexe récapitulant les acquisitions immobilières de l’État et de ses opérateurs et leurs principaux baux réalisés au cours de l'année. Il s'agit de récapituler les acquisitions de plus de 0,5 million d'euros hors taxes et les prises à bail de l’État et de ses opérateurs dont le loyer est supérieur à un million d'euros hors taxes dans la région Île-de-France et à 0,5 million d'euros hors taxes dans les autres régions.
 
@@ -1046,7 +1007,6 @@ L'État poursuit ses actions de professionnalisation de la gestion de ses baux a
 La gestion des prises à bail doit par ailleurs tenir compte de la réorganisation territoriale des administrations de l’État et s’inscrire de manière pérenne et pertinente dans les Schémas Directeurs Immobiliers Régionaux (SDIR) des administrations occupantes. Elle cherche à profiter des opportunités du marché immobilier.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 Suivi des prises à bail et des acquisitions de l'État et des opérateurs de l'État au cours de l'année 2014 Annexe 47 -->
 
 ### TABLEAU DES ACQUISITIONS DE BIENS IMMOBILIERS PAR L’ÉTAT EN 2014
 
@@ -1063,7 +1023,6 @@ La gestion des prises à bail doit par ailleurs tenir compte de la réorganisati
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Suivi des prises à bail et des acquisitions de l'État et des opérateurs de l'État au cours de l'année 2014 Annexe PLR 2014 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL EN 2014
 

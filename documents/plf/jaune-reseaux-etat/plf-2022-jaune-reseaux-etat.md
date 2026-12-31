@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022
 
@@ -65,7 +64,6 @@ errata: []
 ÉLÉMENTS COMPLÉMENTAIRES
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 5 -->
 
 # INTRODUCTION GÉNÉRALE
 
@@ -98,7 +96,6 @@ Le périmètre retenu pour cette première phase est le suivant :
 - quatre opérateurs sous plafond : Atout France, Business France, Centre de coopération internationale en recherche agronomique pour le développement (CIRAD), Institut de recherche pour le développement (IRD).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 Les objectifs de réduction des dépenses dans le cadre d’AP2022 pour les réseaux de l’État à l’étranger ont été validés lors de la réunion interministérielle du 25 janvier 2019. Ils se décomposent de la manière suivante selon les administrations concernées :
 
@@ -136,7 +133,6 @@ Total ministères + opérateurs 12 910 -90,6 -7,9%
 L’ensemble de cette première vague d’engagements doit permettre de dégager une économie de masse salariale de 90 M€ d’ici 2022, soit l’équivalent de 7,9 % de la masse salariale de l’État et de ses opérateurs à l’étranger au début de la réforme, ce qui contribuera à l’effort de maîtrise de la dynamique de masse salariale à l’étranger et plus globalement de la dépense publique.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 7 -->
 
 Un groupe de travail interministériel présidé par le ministère de l’Europe et des affaires étrangères (MEAE) a été créé afin de suivre la mise en place des réformes. Il a examiné les difficultés qui ont pu être signalées par les chefs de services des autres ministères. Il travaille, par ailleurs, à l’harmonisation du fonctionnement administratif et des réglementations applicables à tous les réseaux internationaux de l’État (exemples : frais de déplacement, prestations logistiques, traduction, etc.). Dans cette perspective, des modifications de la réglementation à réaliser afin de concrétiser le plan d’adaptation des réseaux de l’État à l’étranger peuvent être proposées dans le cadre du groupe de travail interministériel pendant toute la durée de mise en place des réformes.
 
@@ -155,7 +151,6 @@ Ce document constitue la troisième édition du rapport relatif à la mise en œ
 En 2020, la mise en œuvre de la réforme des réseaux a subi l’impact de la crise sanitaire de la Covid-19 qui a fortement mobilisé les réseaux à l’étranger autant dans les modalités de son fonctionnement que dans la nature de ses missions. Une mobilisation sans précédent des services consulaires avec l’appui des autres services des ambassades a été nécessaire pour contribuer au retour de plus de 200 000 Français en déplacement temporaire à l’étranger. De même, les Services économiques ont contribué à l’identification de fournisseurs de biens matériels médicaux et à la sécurisation des chaînes d’approvisionnement logistique et ont réalisé des études comparatives pour préparer au mieux les phases de confinement et de déconfinement.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 # PREMIÈRE PARTIE
 
@@ -182,7 +177,6 @@ L’adaptation du réseau, qui s’inscrit aujourd’hui dans le cadre d’AP202
 Au-delà de l’ajustement du cadre institutionnel de notre représentation, nos modes d’action et les métiers de notre diplomatie s’adaptent dans le sens d’une plus grande anticipation et de davantage de réactivité. La création d’un réseau de postes d’appui régional, la constitution d’équipes de renfort pouvant être déployées rapidement depuis l’administration centrale, ou l’organisation du travail en une « seule équipe » viennent répondre aux besoins de réaction rapide pour faire face aux crises.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 9 -->
 
 ## 2. Positionnement de nos moyens en fonction de nos priorités
 
@@ -228,7 +222,6 @@ En dehors du ministère de la justice, exempté du fait de la taille restreinte 
 Les postes déployés dans les Amériques et dans l’Union européenne sont les plus affectés par ces mesures de rationalisation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 <!-- tableau id=p010-t130 pages=10 -->
 - **Titre** : Répartition prévisionnelle des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
@@ -267,7 +260,6 @@ Les postes déployés dans les Amériques et dans l’Union européenne sont les
 * Les tableaux ci-dessus correspondent aux objectifs prévisionnels fixés sur la période 2018-2022. Il convient toutefois de noter que, en raison de la crise sanitaire qui a fortement mis à contribution le réseau de l’État à l’étranger, le PLF pour 2021 prévoit une stabilisation des effectifs du MEAE au lieu du schéma d’emplois de -85 ETP initialement envisagé. Le PLF 2022 confirme cette stabilisation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 11 -->
 
 # DEUXIÈME PARTIE
 
@@ -296,7 +288,6 @@ Cette réforme de mutualisation des moyens de support des services des ambassade
 -la maîtrise des consommations (énergie et fluide, téléphonie, consommables informatiques) avec en particulier des appels à projets « ambassade verte » pour inciter à optimiser la maintenance et la recherche d’économie d’énergie. Les ambassades privilégient les dispositifs à faible consommation (ampoule LED) et conduisent des travaux d’isolation des bâtiments ; - le pilotage des achats au meilleur tarif (remise en concurrence systématique des contrats tous les 3 ou 4 ans, achat des billets d’avion par internet avec les cartes achats, harmonisation des parcs de photocopieurs pour unifier les contrats de maintenance) ; - la réduction des prestations notamment grâce à la dématérialisation (réduction de la fréquence de la valise diplomatique en particulier à l’occasion de la généralisation du nouveau logiciel de gestion budgétaire et comptable CROCUS qui permet de dématérialiser l’envoi des comptabilités des postes à compter de janvier 2022) ; - la demande de remboursement par les agents de leurs consommations privées (téléphonie).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 ### c) le pilotage par l’administration centrale avec notamment :
 
@@ -320,7 +311,6 @@ Entre mai et juin 2018, une étude a été conduite par le MEAE auprès de l’e
 411 ETPT ont été identifiés initialement comme relevant de la fonction soutien et devant été transférés au MEAE. Concernant le réseau des trésoreries, le transfert réalisé en 2019 sera complété de vagues ultérieures, au rythme des fermetures des trésoreries auprès des ambassades de France (TAF), avec une cible totale à 34 ETP pour ces mouvements complémentaires. Pour l’ensemble des administrations concernées, une évaluation a été conduite au premier semestre 2019 pour étudier l’impact des transferts réalisés et ajuster, le cas échéant, le socle déjà transféré en LFI 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 13 -->
 
 <!-- tableau id=p013-t130 pages=13 -->
 - **Titre** : Effectifs soutien transférés
@@ -354,7 +344,6 @@ Au total, dans le cadre d’AP2022 :
 Par rapport au schéma initialement envisagé, le MINARM a transféré 5 ETPT de plus en raison de la fermeture de l’antenne de l’ONAC de Tunis.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 ### 1.2 Transfert des fonctions soutien
 
@@ -395,7 +384,6 @@ Des économies ont été recherchées sur les fonctions soutien. Il est prévu u
 Par ailleurs, le  mouvement dit d’« ADLisation » des fonctions soutien est poursuivi, ainsi que la mutualisation des achats locaux qui est devenue désormais la règle pour rechercher des économies d’échelle (déplacements, téléphonie fixe et mobile, entretien des matériels et des véhicules, assurance, achats de fournitures et de reprographie etc.).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 15 -->
 
 ## 2. Réformes relatives aux fonctions diplomatique et économique - une expérimentation sur l’articulation chancelleries /services économiques
 
@@ -424,7 +412,6 @@ Le MEAE veillera à ce que les évolutions interviennent au fur et à mesure des
 S’agissant du réseau consulaire l’examen des mesures suivantes est prévu : fermeture de certains consulats dont le niveau d’activité consulaire ne justifie plus le maintien (fermeture de la chancellerie détachée à Port-Gentil (Gabon) au 30 novembre 2021, projet de fermeture en 2022 de la section consulaire à Tallinn (Estonie) en vue du transfert  des compétences consulaires à la section consulaire d’Helsinki (Finlande) ; fusion des fonctions de consul et de directeur de l’antenne locale de l’Institut français (après Saint-Pétersbourg et Alexandrie en 2020, de nouvelles fusions sont prévues pour les postes de Bilbao, Agadir, Fès et Tanger à échéance de 2022/2023) ; réduction du nombre de guichets consulaires en Europe, où la libre circulation et la déterritorialisation permettent d’effectuer des démarches en dehors du pays de résidence, en lien avec la numérisation progressive des processus.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 ## 4. Réformes relatives aux fonctions culturelles et de coopération
 
@@ -453,7 +440,6 @@ Il existe par ailleurs un plafond d’emplois propre aux établissements à auto
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 17 -->
 
 <!-- tableau id=p017-t130 pages=17 -->
 - **Titre** : 2019
@@ -490,7 +476,6 @@ Les emplois faisant l’objet de suppressions nettes sont principalement des pos
 L’ensemble des mouvements de 2020 a représenté, au titre d’AP22, une économie de 11,26 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 Le schéma d’emplois pour 2020 à l’échelle du ministère s’est élèvé à -81 ETP. Le nombre de postes d’ADL supprimé est très inférieur aux prévisions initiales en raison des créations rendues nécessaires dans le domaine des visas afin de compenser notamment la suppression des postes de volontaires internationaux dans le secteur consulaire. Comme en 2019, les emplois faisant l’objet de suppressions nettes sont principalement des postes de travail de secrétaire (agents de catégorie C), de conducteur automobile, d’agent administratif et comptable, d’agent d’accueil, de standardiste, d’agent de service et de personnel de résidence. Parmi les suppressions de postes de travail d’agents de catégorie A et à titre d’exemple les postes de n°2 d’ambassade et de conseiller de coopération et d’action culturelle ont été fusionnés à Manama et à Mascate. Quelques secrétariats généraux d’ambassade ont été renforcés par une création de poste en catégorie B, en catégorie C ou en ADL.
 
@@ -514,7 +499,6 @@ La neutralité du schéma d’emplois du MEAE en 2021 et 2022 lui permettra ains
 La répartition de l’effort en ETP par zone géographique pour 2020 est globalement proche des prévisions. Les pays de l’Union européenne, particulièrement mis à contribution en 2019 ont vu leur effort atténué en 2020. Les Amériques, la Direction de l’Union européenne (DUE) et la Direction de l’Afrique et de l’Océan indien (DAOI) sont sur les trois années les zones qui ont le plus contribué à l’atteinte des objectifs d’AP2022.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 19 -->
 
 ## 6. Réformes concernant les différents ministères participant à l’action extérieure pour atteindre leurs objectifs de réduction de la masse salariale en ajustant leur réseau sur les fonctions métiers
 
@@ -552,7 +536,6 @@ Les services de la Direction générale des Finances publiques (DGFiP) à l'étr
 Les attachés fiscaux sont installés à Berlin, Bruxelles, Londres, Washington et Pékin et représentent la DGFiP à l’étranger. Ils ont pour mission de faciliter la coopération avec les administrations fiscales étrangères. Ils sont plus particulièrement en charge de l’échange de renseignements à des fins fiscales ainsi que des études comparatives ou prospectives sur des sujets du ressort de la DGFiP. Ponctuellement, ils peuvent être amenés à réaliser des études pour le compte d’autres directions du ministère de l’économie, des finances et de la relance. En 2018, le poste d’attaché fiscal à Rome a été fermé (suppression de 2 ETP). Il en a été de même l’année suivante avec le poste basé à Madrid (- 2 ETP). En 2020 le réseau des attachés fiscaux n'a pas évolué, et aucune fermeture n’est également envisagée en 2021 à ce stade.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 Par ailleurs, le réseau international de trésoreries comptait 12 postes comptables en 2017 et encore 7 en 2019.Ce réseau, dont les implantations revêtent partiellement une dimension historique, exerce une mission de comptable pour les services de l’État présents au sein des ambassades (paiement des dépenses et encaissements des recettes – tenue des comptes). Certaines trésoreries participent par ailleurs aux missions de paiement des pensions dans les pays à forts enjeux (Maghreb) et au traitement des opérations comptables de bases militaires à l’étranger (Djibouti, Libreville et Dakar).
 
@@ -581,7 +564,6 @@ Les suppressions d’emplois et les économies budgétaires suivent les fermetur
 Enfin, la dématérialisation totale des comptabilités de l’ensemble des Instituts français à l’étranger a pu être déployée au 1er janvier 2020 dans le cadre d’un projet piloté par la Direction générale de la mondialisation, de la culture, de l’enseignement et du développement international (DGM) et la DSFIPE. Cette dématérialisation, qui donne toute satisfaction aux acteurs, a permis d’assurer avec succès la continuité des opérations dans un contexte de crise sanitaire.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 21 -->
 
 <!-- tableau id=p021-t114 pages=21 -->
 - **Titre** : Suppressions nettes de postes de la DGFIP
@@ -615,7 +597,6 @@ L’empreinte géographique de la DGDDI évoluerait donc dans le sens d’une st
 Ces évolutions interviennent dans un contexte d’enjeux renouvelés : dégradation de l’accès aux marchés étrangers par des barrières tarifaires ou réglementaires (notamment dans le contexte de la crise économique), mutation des menaces liées aux trafics divers, dégradation probable de la sécurité aux frontières en particulier dans des zones en sortie de crise (Sahel, Amérique latine), sortie du Royaume-Uni de l’Union européenne et ses conséquences, etc.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 <!-- tableau id=p022-t114 pages=22 -->
 - **Titre** : Suppressions nettes de postes de la DGDDI
@@ -645,7 +626,6 @@ Les autres mesures d’économie ont pour principaux effets de réduire le forma
 Après les efforts consentis par le ministère des Armées au titre de la mutualisation des soutiens (18 des 23 postes de fonctionnaires transférés par le ministère au MEAE, et la quasi-totalité – 128 ETP – de ses agents de droit local), sa contribution quantitative à la cible globale d’économie du chantier AP2022 mérite d’être mise en perspective.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 23 -->
 
 Pour mémoire, le réseau des missions de défense, qui représente 3% des effectifs de l’État à l’étranger, a connu, avant cette réforme, une réduction de 34% depuis 2008, du fait principalement de la ponction opérée sur ce réseau pour armer les postes insérés à l’OTAN, après la décision de pleine intégration dans le commandement militaire de l’Alliance. Les deux tiers de nos missions de défense sont au format minimal (un officier assisté d’un sous-officier). Sur les 166 pays actuellement couverts par ce réseau, près de la moitié le sont en non résidence.
 
@@ -671,7 +651,6 @@ Enfin, le réseau des attachés de défense reste particulièrement et durableme
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 ### 6.3 Le réseau du ministère de l’Intérieur
 
@@ -703,7 +682,6 @@ Les priorités, définies par le Président de la République et déclinées par
 -pour le ministère des solidarités et de la santé, la suppression de 2 postes de conseiller aux affaires sociales (CAS) sur la zone « USA-Canada » et d’1 poste d’adjoint de CAS sur la zone « Union européenne », permet d’atteindre l’objectif fixé. Dans ce cadre, le poste multilatéral de CAS à la MPONU New York a été supprimé le 1er septembre 2019 générant une économie de 250 k€ et l’un des deux postes bilatéraux de CAS à Washington a été supprimé le 1er septembre 2021, induisant une économie de 200 k€. - pour le ministère de l’agriculture et de l’alimentation, le réseau en ambassade est passé de 50 agents en 2018 à 42 en 2021. Cette réduction à 42 agents est effective depuis 2021. À ces efforts, s'ajoute un engagement du ministère à sélectionner, lorsque cela est pertinent, des profils parfois moins séniors, impliquant de moindres dépenses en termes de masse salariale. Le réseau des conseillers agricoles et agroalimentaires, présents dans les ambassades au sein des services économiques, permet non seulement de défendre à l'international les positions françaises, en particulier au niveau européen dans le cadre des négociations sur la politique agricole commune, mais également d’apporter un appui direct à nos exportations en contribuant à la levée des barrières commerciales et pour développer des partenariats durables avec les pays prioritaires. Pour mémoire, les exportations de produits et équipements agricoles et agroalimentaires représentent près de 76 Mds d'euros et concernent près de 100 000 emplois directs en France.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 25 -->
 
 -pour les ministères de la transition écologique (MTE)/de la cohésion des territoires et des relations avec les collectivités territoriales (MCTRCT)/de la mer (MM), trois postes dans le réseau des conseillers développement durable ont été supprimés en 2018, 2019 et 2020 au service économique régional (SER) Bakou, au SER Brasilia et au SER de Buenos Aires. Un quatrième poste a été supprimé en juin 2021 au SER de Zagreb au vu d'une baisse d'activité dans le pays, après l'achèvement des travaux liés à la tenue de la présidence Croate du Conseil de l'UE au 1er semestre 2020. Un poste de conseiller sera également supprimé à la Représentation permanente de l’Union européenne (RPUE) à Genève en août 2022, à la fin de la co-présidence française de la plate-forme sur les déplacements liés aux catastrophes (PDD). Ces ajustements du réseau des conseillers permettent de cibler la présence à l'étranger du pôle ministériel MTE / MCTRCT / MM vers nos principaux pays ou institutions partenaires pour traiter les sujets de lutte contre le changement climatique, biodiversité, risques, transports, énergie, mer, et contribuer au verdissement des politiques publiques.
 
@@ -730,7 +708,6 @@ Par ailleurs, les mesures suivantes ont été mises en œuvre :
 - les économies pour Atout France, qui a procédé au déménagement de son siège à Paris et de huit bureaux situés à Francfort, Amsterdam, Sao Paulo, New-York, Los Angeles, New Delhi Tokyo, Hong-Kong (générant une économie de 1,8 M€). Atout France a également réduit ses dépenses de fonctionnement couranteset sa masse salariale. Un plan de rupture conventionnelle collective a été mis en place devant conduire à 450 k€ d’économie. L’opérateur a également développé le recours aux VIE pour répondre à ses missions (objectif de 9 VIE à l’automne 2020), contribuant ainsi au développement du dispositif piloté par Business France.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 <!-- tableau id=p026-t114 pages=26 -->
 - **Titre** : Business France : Suppressions nettes de postes
@@ -763,7 +740,6 @@ Par ailleurs, les mesures suivantes ont été mises en œuvre :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 27 -->
 
 ### CIRAD et IRD
 
@@ -782,7 +758,6 @@ Dans le cadre d’AP2022, un objectif de rationalisation de la masse salariale d
 -Plusieurs actions ont été conduites en ce sens :le renforcement des mutualisations avec d’autres organismes de recherche français à l’étranger : l’IRD a proposé et acté des mutualisations avec le CIRAD, le Muséum national d'Histoire naturelle (MNHN), le CNRS ; la révision des indemnités de résidence à l’étranger (IRE) : l’IRD a procédé à une nouvelle évolution du barème des IRE, par arrêté publié le 15 novembre applicable à compter du 1er janvier 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 Cette révision a permis un alignement des groupes IRE sans considération du corps et grade de l’agent, et sans affecter les catégories les plus basses, ainsi qu’un niveau de groupe permettant de limiter le niveau de baisse par agent.
 
@@ -823,7 +798,6 @@ Ce faisant, il a été constaté un rééquilibrage relatif des moyens dévolus 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 29 -->
 
 ## 8. Indicateurs de performance
 
@@ -854,7 +828,6 @@ Mode de calcul : L’indicateur est calculé en rapportant le nombre d’agents 
 Dans le cadre de la réforme des réseaux de l'État à l'étranger, 411 ETP soutien des autres ministères ont été transférés au MEAE, avec un objectif de mutualisation et de réduction progressive du ratio des effectifs soutien rapportés aux effectifs de l'État à l'étranger (hors opérateurs). Le ratio cible de 26,4 % a été atteint dès 2020, et devrait se maintenir en 2022 à son niveau de 2021 (25,6 %). Les effectifs soutien ont été réduits dans une proportion plus forte que l’ensemble des effectifs (baisse du numérateur supérieure à la baisse du dénominateur afin d’obtenir une diminution du ratio). Cette baisse devrait s’élever à 10% en 2022. Le rythme de réduction globale des effectifs repris dans le tableau est celui qu’ont réalisé les ministères ayant un réseau à l’étranger (jusqu’à 2021) ou sur lequel ils se sont engagés (prévisions 2022). La baisse des effectifs soutien comprend la réduction d’effectifs liée au transfert de charge des trésoreries des ambassades de France vers les régisseurs du MEAE. À noter que le périmètre des effectifs soutien exclut les personnels de sécurité diplomatique, qui relèvent d’une fonction « métier » à part entière.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 ### 8. 2 Dématérialisation des services consulaires
 
@@ -890,7 +863,6 @@ L’année 2021 a vu la mise en œuvre de la première phase du projet RECE, vis
 Dès le début de la crise sanitaire, les Français de l’étranger on été invités à privilégier les démarches en ligne telle que l’inscription au registre des Français établis hors de France sur le site www.service-public.fr. En raison des confinements imposés localement, cette démarche a remporté un certain succès. En 2021, on observe qu’elle baisse légèrement puisqu’on estime que 40% des demandes d’inscription au registre seront réalisées en ligne. La cible devrait néanmoins repartir à la hausse en 2022, année de scrutin présidentiel, qui génère habituellement une hausse des inscriptions au registre des Français établis hors de France.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 31 -->
 
 ## 9. Bilan de la réforme
 
@@ -933,7 +905,6 @@ Certains services de l’État ont atteint dès 2021 leur objectif final (MTES, 
 Les cibles 2022 ayant été globalisées pour le CIRAD et l’IRD d’une part (-10 M€) et pour Business France et Atout France d’autre part (-15 M€), il n’est pas possible de déterminer le taux d’effort individualisé pour chaque opérateur.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 ### 9.2 En ETP
 
@@ -959,7 +930,6 @@ Les économies de masse salariale ont été notamment réalisées par des suppre
 Pour les opérateurs, cf. éléments de bilan présentés au point 7 ci-dessus.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 33 -->
 
 # TROISIÈME PARTIE
 
@@ -990,7 +960,6 @@ Des principes de vente ont été présentés en CIME : un appartement à Rome re
 La valeur des biens transférés avait été estimée à  80 M € par cumul de valeurs comptables datant de 2005, et non par cumul de valeur de marché. Au total, le MEAE n’estime pas pouvoir dégager à moyen terme plus de 15 M € de produits de cession cumulés pour une vingtaine d’immeubles ou logements par suite de la rationalisation du parc transféré de 215 biens. Pour l’essentiel, les biens transférés sont nécessaires à notre implantation globale dans les villes concernées. Et certains biens sont à classer sous la rubrique de « ventes très difficiles »  car situés dans des pays où le marché immobilier est inexistant voire sinistré.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2022 -->
 
 # ÉLÉMENTS COMPLÉMENTAIRES
 

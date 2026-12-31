@@ -80,7 +80,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - ANNEXES — p. 55
@@ -115,7 +114,6 @@ Le bilan du plan d’action mis en place afin de maitriser les dépenses liées 
 Les dépenses informatiques ne sont pas suffisamment suivies par projet et par nature de dépenses, ce qui empêche l’identification des coûts, comme le pilotage des projets.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Enfin, l’indicateur de contexte « récidive », introduit dans le PAP 2023 de la mission Justice, suit une méthodologie différente de celle usuellement adoptée par le ministère, ce qui est préjudiciable à la lisibilité de la politique conduite.
 
@@ -170,7 +168,6 @@ La mission Justice fait partie des missions prioritaires depuis 2012 et connait 
 Programme 166 – Justice judiciaire Programme 107 – Administration pénitentiaire Programme 182 – Protection judiciaire de la jeunesse Programme 101 – Accès au droit et à la justice Programme 310 – Conduite et pilotage de la justice Programme 335 – Conseil supérieur de la magistrature
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : mission Justice - exécution 2022 (CP, en Md€)
 
@@ -235,7 +232,6 @@ Les mesures de transfert concernent 6 ETPT, dont 4 entrants dans le cadre de la 
 [^1]: 1 Les éléments de la direction du budget mentionnés dans le PAP 2022 mentionnent également 6 ETPT mais de nature sortante.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### B - L’évolution tendancielle et les mesures nouvelles
 
@@ -284,7 +280,6 @@ Elle demande par ailleurs des mesures correctrices sur les sujets suivants :
 [^2]: 2 Avis sur la soutenabilité et la qualité de la programmation budgétaire du DPU 2022 pour la mission « Justice » en date du 1er avril 2022.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -299,7 +294,6 @@ En 2022, la mission Justice a consommé 12,69 Md€ d’AE (soit + 24,4 % par ra
 Sur les crédits HT2, le taux de consommation des AE est de 97,36 % par rapport aux crédits votés en LFI et de 91,00 % par rapport aux crédits disponibles. Le taux de consommation des CP reste élevé. Il est respectivement de 96,13 % par rapport aux crédits votés en LFI et de 99,42 % par rapport aux crédits disponibles. Les mouvements intervenus en gestion ont consolidé la ressource à hauteur de 7,1 Md€ d’AE HT2 et de 4,46 Md€ de CP HT2.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t124 pages=14 -->
 - **Titre** : Tableau n° 3 :  crédits HT2 consommés par rapport aux crédits votés en LFI et aux crédits disponibles en M€
@@ -332,7 +326,6 @@ En revanche, la consommation des crédits de la brique immobilier occupant s’e
 En 2022, les surcoûts liés à la gestion de la crise sanitaires sont estimés à 5 M€ (contre 50,95 M€ en 2021) et se concentrent sur les postes de dépenses suivants :
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 - les prestations de nettoyage renforcé et de désinfection à hauteur de 1,6 M€ ;
 
@@ -365,7 +358,6 @@ Sur le HT2, des transferts de 13,93 M€ d’AE et 16,11 M€ de CP sont interve
 [^3]: 3 Décret n°2022-1513 du 2 décembre 2022 portant virement de crédits.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Sur le périmètre du titre 2, le solde des décrets de transfert entrant et sortant s’élève à 1,13 M€. Ils proviennent principalement du programme 147 – Cohésion des territoires au bénéfice du programme 182 pour un montant de 1,30 M€ en AE et CP.
 
@@ -396,7 +388,6 @@ S’agissant des attributions de produits, les deux principaux programmes récip
 La CBCM indique qu’il lui est difficile d’assurer le suivi de la consommation des fonds de concours et des attributions de produits.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ### III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -434,7 +425,6 @@ Source : Cour des comptes
 Le taux de consommation des AE, par rapport à la loi de finances initiale, augmente sensiblement par rapport à 2021 (99,37 % contre 84,5 % en 2021).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : LFI et exécution 2018-2022 (CP, Md€)
 
@@ -465,7 +455,6 @@ LFI (CP) Exécution (CP)
 Source : Cour des comptes
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 ###### Graphique n° 5 : les dépenses 2018-2022 de la mission par titre (CP, en Md€)
 
@@ -516,7 +505,6 @@ Avec 0,82 Md€ en CP, les dépenses d’investissement ont enregistré 26,1 % d
 Le ministère a bénéficié en 2022, au titre de la LFI, de 720 ETP supplémentaires dans la continuité des dispositions de la trajectoire prévue par la loi de programmation 2018-2022 et de réforme pour la justice du 23 mars 2019. En effet, 500 ETP avaient été recrutés par anticipation en 2021 au titre de la justice civile de proximité. Toutefois, dès le document prévisionnel de gestion et emplois et des crédits de personnel (DPGECP), la programmation annuelle présentait une insuffisance de 22 M€ sur les crédits de titre 2 (hors CAS pension) pour le programme 166
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 (18,6 M€) et le programme 107 (3,6 M€). Il en résultait un besoin de financement pour le programme 166 d’un montant de 7,4 M€ hors CAS par rapport aux crédits attendus. Des évolutions intervenues en gestion sont liées :
 
@@ -545,7 +533,6 @@ Les mouvements suivants ont permis de faire face aux besoins de financement des 
 - l’ouverture par deux arrêtés de répartition de crédits issus du programme 551 – provision relative aux rémunérations publiques d’un montant global de 101,1 M€, dont le montant a été calibré au regard des besoins de la paye de décembre 2022 a permis de faire face au plus près des besoins.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### 1 - Le plafond d’emplois
 
@@ -567,7 +554,6 @@ L’effectif de la mission Justice s’élevant à 91 358 ETPT (soit un écart d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -620,7 +606,6 @@ Le schéma d’emplois de la LFI 2022 prévoyait une hausse de 720 ETP. Le dépa
 Les emplois concernés par les arbitrages portaient sur la mise en place de l’intermédiation financière des pensions alimentaires (90 ETP et le recours à un renfort de 110 vacataires qui ne sont pas pris en compte dans le plafond d’emplois). La direction des services judiciaires mentionne par ailleurs l’embauche de 30 agents de catégorie B sur cette politique publique. En outre la pérennisation des contractuels recrutés dans le cadre de la lutte contre les violences intrafamiliales (105 ETP), et celle des contractuels recrutés dans le cadre du volet civil de la justice de proximité civile (500 ETP) est intervenue en 2022. En tout, le programme 166 a bénéficié d’un relèvement du schéma d’emploi de 695 ETP en plus des 40 programmés en LFI.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 <!-- tableau id=p023-t134 pages=23 -->
 - **Titre** : Tableau n° 5 :  évolution et exécution du schéma d’emplois de 2020 à 2022 (en ETP)
@@ -646,7 +631,6 @@ En 2022, l’exécution du titre 2 (hors CAS pensions) de la mission Justice s�
 [^4]: 4 Lors de la contradiction la direction du budget a indiqué ne pas disposer de ces indications.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t110 pages=24 -->
 - **Titre** : Tableau n° 6 :  facteurs d’évolution de la masse salariale entre 2021 et 2022 (en M€)
@@ -670,7 +654,6 @@ En 2022, l’exécution du titre 2 (hors CAS pensions) de la mission Justice s�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Les facteurs d’évolution de la masse salariale sont résumés dans le tableau suivant.
 
@@ -698,7 +681,6 @@ Pour mémoire, en 2017, un effort de maitrise des dépenses avait été prévu e
 En 2022, bien que la LFI prévoit des crédits de paiement à hauteur de 2 519,71 M€ (+ 249 M€ par rapport à la LFI de 2021), cela n’a pas été suffisant, puisque la consommation est supérieure à la programmation de 67 M€. L’augmentation de la consommation des crédits traduit des réalités différentes selon les programmes. En effet, certains ont moins consommé que ce qui était prévu en LFI (mais plus cependant qu’en 2021), comme le programme 107 et le programme 166, en raison de la réserve de précaution.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t123 pages=26 -->
 - **Titre** : Tableau n° 8 : Évolution des dépenses de fonctionnement de la mission Justice (CP)
@@ -729,7 +711,6 @@ La CBCM a encore cette année émis des réserves sur la soutenabilité du progr
 [^5]: 5 En réalité, 656 M€ du fait du transfert budgétaire de 8 M€ pour les mémoires du service national de police scientifique, SNPS, à destination du programme 176.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Pour mémoire, afin de permettre à terme une meilleure visibilité sur le brique « frais de justice », l’article 236 de la loi de finances pour 2021 a réintroduit le fait que « la demande en paiement au titre des frais de justice doit être présentée à l’autorité judiciaire dans le délai d’un an à compter de l’achèvement de la mission » (article 800 du code de procédure pénale). Une fiche pratique relative aux délais de forclusion est communiquée aux prestataires. Malgré cela, 2 526 mémoires ont été rejetés en 2022, pour un montant de 0,99 M€. Il est encore trop tôt pour évaluer les impacts de cette réforme. La DSJ a indiqué qu’elle devait réaliser un bilan qualitatif du rétablissement du délai de forclusion.
 
@@ -746,7 +727,6 @@ Dans l’attente de la réalisation d’un bilan, la recommandation, reformulée
 \1. (DSJ) Dresser un bilan du plan d’action de maitrise des frais de justice mis en œuvre afin de poursuivre les efforts en optimisant les outils de gestion. (Recommandation renouvelée)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### 2 - Les dépenses de fonctionnement courant des juridictions6
 
@@ -775,7 +755,6 @@ Sur le programme 310 - Conduite et pilotage de la politique de la justice, les d
 [^6]: 6 Pour mémoire, ce poste avait été revalorisé en 2017, suite à un rapport de l’IGF-IGJ, permettant ainsi la réduction des charges à payer pour tendre vers leur quasi-maîtrise en 2021. 7 Afin d’homogénéiser le traitement des PPP, investissement et fonctionnement sont traités dans la même partie. 8 Les dépenses informatiques de titre 3 comportent de nombreuses dépenses d’investissement exécutées en fonctionnement par convention. 9 En hausse de 77 %, cf. 3.2.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Enfin de façon plus marginale, mais en augmentation de 166 %, 8,57 M€ sont consommés sur le programme 101- Accès au droit et à la justice (doublement du dispositif de téléassistance dit « grave danger » notamment et numéro d’appel téléphonique 116 006 ouvert aux victimes) et 1,77 M€10 sur le programme 335- Conseil supérieur de la magistrature.
 
@@ -802,7 +781,6 @@ En 2022, ont été livrés le centre de détention de Koné (120 places) ainsi q
 [^10]: 10 À noter que la consommation exceptionnelle d’AE à hauteur de 8,37 M€, s’explique par le renouvellement du bail des locaux du CSM.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En 2023, 10 nouveaux établissements, représentant 1 958 places, seront livrés : les centres pénitentiaires de Troyes-Lavau et de Caen-Ifs, le centre de détention de Fleury-Mérogis ainsi que sept structures d’accompagnement vers la sortie (SAS Valence, Avignon, Meaux, Osny, Le Mans-Coulaines, Noisy-le-Grand et Toulon).
 
@@ -831,7 +809,6 @@ Le ministère de la justice précise que le retrait d’engagement de 6,6 M€ s
 Comme lors des exercices précédents, le ministère effectue sa programmation annuelle des dépenses de fonctionnement et de financement relatives aux PPP en AE=CP, en vertu des prescriptions de la direction du budget11. Cette dernière justifie la méthode mise en œuvre par le fait que les dépenses de titre 3 liées aux PPP n’ont pas de caractère ferme à la date de livraison des ouvrages et que leur engagement global créerait un doublon avec le montant du dédit et ne permettrait pas de tenir compte de la variation, sur la durée du contrat, des indices sur lesquels la facturation des loyers d’exploitation et de maintenance est indexée.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 La Cour maintient cependant que cette comptabilisation n’est pas conforme à la législation12, le montant de l’engagement programmé ne correspondant effectivement pas à la réalité des engagements que le ministère a pris auprès des prestataires puisqu’il n’intègre ni les remboursements du financement (dont le montant est pourtant arrêté), ni ceux se rapportant au fonctionnement alors que leur caractère obligatoire découle du contrat. Elle formule ainsi cette recommandation depuis 2014, sans que cette dernière soit reprise dans les arrêtés budgétaire et comptable. Au regard du poids financier que ces dépenses constituent pour la mission, la recommandation est reconduite.
 
@@ -859,15 +836,12 @@ Elles relèvent principalement des programmes 101 – Accès au droit et à la j
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 [^11]: 11 Arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. 12 Article 8 de la LOLF et article 159 du décret 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. 13 Dont 34 M€ consommés sur l’action 2 – conduite de la politique pénale et jugement des affaires pénales, alors qu’aucun montant n’était prévu en LFI. 14 Pour le P310 : politiques RH transverses (pour 0,83 M€), dont 0,51 M€ de subvention versée à Orpheopolis, suite à une convention, et action sociale, diverses cotisations... 15 Les dépenses du P182 concernent les secteur associatif habilité et le secteur public.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après Chorus, les LFI et le ministère de la justice
 
@@ -886,7 +860,6 @@ La trésorerie des Carpa à fin 2022 s’élevait à 53,2 M€ (en baisse de 20,
 [^16]: 16 En liaison avec le département comptable ministériel et avec la DGFiP, le service de l'accès au droit et à la justice et de l'aide aux victimes (SADJAV) a pour objectif de rendre opérationnelle la mise en recouvrement de l’aide juridictionnelle dont ont bénéficié les personnes admises à ce dispositif. En 2022, 8,78 M€ ont été effectivement recouvrés, contre 10 M€ en 2021. 17 Référé du 23 décembre 2016 « La gestion et financement de l’aide juridictionnelle et des aides à l’intervention de l’avocat ».
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 ###### 2 - La justice des mineurs
 
@@ -913,7 +886,6 @@ Ces crédits d’intervention soutiennent, au titre de l’accès au droit, les 
 [^18]: 18 Un certain nombre de places dans ces structures a été occupé pour des placements par l’ASE de mineurs non accompagnés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Ils soutiennent, d’autre part, la médiation familiale et le développement des espaces de rencontre parents-enfants qui améliorent le règlement des conflits familiaux et s’inscrivent dans la loi de programmation et de réforme de la justice. Les crédits consommés s’élèvent à 11,02 M€, en progression par rapport à l’année précédente (+ 1,44 M€). Cette hausse résulte de l’augmentation des espaces de rencontre qui traduit ainsi la volonté gouvernementale de pallier la saturation de ces structures spécialisées, mais elle résulte également des premiers effets de l’article 14 de la loi 2022-140 du 7 février 2022 relative à la protection de l’enfance, qui a ouvert au juge des enfants la possibilité de proposer à des parents une médiation familiale en lien avec une mesure d’assistance éducative qu’il a ordonnée
 
@@ -938,7 +910,6 @@ Les charges à payer concernent les dépenses qui ont été engagées, dont la p
 Elles s’élèvent à 244,66 M€ (contre 374,1 M€ en 2021 et 405,2 M€ en 2020) dont 89,86 M€ au titre des frais de justice. Ce montant n’intègre pas la dette économique du BOP central correspondant notamment à des charges non facturées et non comptabilisées dans Chorus au 31 décembre 2022 mais pour lesquelles des états (qui ne sont pas des factures) sont transmis par les prestataires notamment pour les interceptions judiciaires. Compte tenu de ces éléments la direction du budget invite à considérer ces éléments chiffrés comme non définitifs.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 #### B - La soutenabilité budgétaire à moyen terme reste fragilisée par des restes à payer liés aux opérations immobilières qui progressent
 
@@ -977,7 +948,6 @@ Même si le ministère de la justice fait valoir que ce montant ne présente pas
 [^19]: 19 Ce montant n’était alors pas encore totalement stabilisé et a ensuite évolué.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### 2 - Des reports d’autorisation d’engagement
 
@@ -996,7 +966,6 @@ Dans le cadre de la contradiction, le ministère de la justice signale le dimens
 La Cour formule les recommandations suivantes :
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 \2.  (Recommandation renouvelée) : conformément à l’article 8 de la LOLF, prévoir que les autorisations d’engagement correspondant aux opérations immobilières financées en partenariat public-privé (PPP) couvrent, au plus tard à la livraison, l’intégralité de l’engagement de l’État, investissements et loyers de financement et d’exploitation (DSJ, DAP) ;
 
@@ -1025,7 +994,6 @@ Toutefois cet indicateur de contexte sur la récidive n’a pas été repris dan
 Cet indicateur a été réintroduit dans le cadre du PAP 2023, comme indicateur de contexte au niveau de la mission Justice. La Cour salue cette réintroduction même si elle regrette qu’il s’agisse d’un indicateur de contexte et non de performance.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Par ailleurs, la méthodologie élaborée retient la notion de récidive légale dans les deux ans en utilisant les données du casier judiciaire national. Le taux de récidive qui en découle est de l’ordre de 10-11 %.
 
@@ -1068,7 +1036,6 @@ De surcroît, les premières projections issues de cette table de pondération d
 [^20]: 20 La direction du budget a précisé dans la contradiction que ce nombre intègre les embauches au sein des opérateurs.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### II - Programme 107
 
@@ -1134,7 +1101,6 @@ Entré en vigueur le 30 septembre 2021, le CJPM poursuit l’objectif d’une li
 Quatre types d’intervention auprès des jeunes délinquants peuvent être prescrits (insertion, réparation, santé et placement) afin de répondre à l’objectif d’individualisation des parcours et à une meilleure anticipation des propositions de placement. À tous les stades de la procédure, ces prescriptions peuvent être mises en œuvre, modifiées ou levées pour s’adapter à l’évolution du mineur tout en restant à l’appréciation du magistrat.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 On constate, avec l’entrée en vigueur du CJPM, un infléchissement de la part des mineurs prévenus et à une augmentation progressive de la part de condamnés dans un contexte de diminution globale du nombre de mineurs incarcérés. Par ailleurs, le prononcé systématique d’une mesure éducative judiciaire provisoire (MEJP) lors de l’incarcération d’un mineur favorise la mobilisation rapide des services de milieu ouvert, en articulation avec les services éducatifs en détention, au soutien de l’élaboration d’un projet de sortie individualisé pour le mineur.
 
@@ -1175,7 +1141,6 @@ Le secrétariat général a bénéficié de nouveaux emplois liés au PTN défin
 [^21]: 21 Nombre de jeunes (hors investigation, TIG et réparations) inscrits dans un dispositif d'insertion sociale et professionnelle ou de formation sur nombre total de jeunes pris en charge.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Ce plan s’articule autour de trois axes : un axe « infrastructures et équipements », un axe « projets applicatifs » et un axe « gouvernance et appui aux utilisateurs ».
 
@@ -1246,7 +1211,6 @@ Aucun indicateur de performance n’est associé aux dépenses fiscales.
 [^24]: 24 cf. article 293 B du CGI.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ### II - Les opérateurs et les taxes affectées
 
@@ -1324,7 +1288,6 @@ La gestion 2022 du GIP a été marquée par la mise en œuvre de la fusion entre
 Le GIP a emménagé dans de nouveaux locaux rue des vinaigriers, à Paris, à compter du mois d’octobre 2022
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t144 pages=52 -->
 - **Titre** : Tableau n° 16 :  plafond d’emplois prévisionnels et exécutés par les opérateurs en ETPT
@@ -1371,7 +1334,6 @@ dépense budgétaire dépenses fiscales dépense extrabudgétaire
 Source : Cour des comptes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : les moyens de la politique publique de la justice en 2022
 
@@ -1384,7 +1346,6 @@ Source : Cour des comptes (données LFI 2022)
 ## Annexes
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1414,7 +1375,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t086 pages=58 -->
 |  |  | novembre 2012 relatif à la gestion budgétaire et comptable publique ». |  |  |
@@ -1436,7 +1396,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- p. 61 -->
 

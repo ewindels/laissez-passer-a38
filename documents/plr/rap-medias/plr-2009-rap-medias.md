@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -89,7 +88,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Mission Médias 7 -->
 
 ### MISSION
 
@@ -100,7 +98,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits 12
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -117,7 +114,6 @@ Dans un environnement de plus en plus concurrentiel et marqué par d’important
 La loi de programmation des finances publiques pour la période 2009-2011 a prévu que les crédits alloués à la mission « Médias » s’élèvent à 1 012,2 M€ en 2009, 1 000,6 M€ en 2010 et 989,1 M€ en 2011.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Médias 9 -->
 
 En ce qui concerne la presse, la mise en oeuvre des mesures décidées par le Président de la République à l’issue des États généraux de la presse écrite se traduit par l’engagement financier de l’État sur trois ans à partir de 2009 en vue de permettre aux entreprises de presse la réalisation des réformes structurelles d’importance. L’effort consenti en 2009 s’est traduit par une ouverture de crédits supplémentaires de 163,3 M€ en loi de finances rectificative (LFR) en avril et décembre 2009, auxquels il faut ajouter 8,4 M€ de reports de crédits conduisant à une dotation au titre de l’action « Aides à la presse », de 338 M€ en 2009 contre une dotation de 166,3 M€ initialement votée en loi de finances pour 2009. Cet effort, qui sera poursuivi au cours de l’année 2010, conduit à un dépassement du plafond fixé par le budget triennal pour 2010. Les crédits du programme « Presse » en 2009 ont enregistré une hausse de 62% par rapport aux crédits inscrits en loi de finances pour 2009, soit 449,4 M€ contre 277,7 M€ en LFI 2009. Il a été inscrit 171,7 M€ de crédits supplémentaires par rapport au montant prévu en 2009 par la programmation triennale (277,7 M€). Concernant l’audiovisuel, l’exécution 2009 est conforme à la loi de finances initiale (LFI) mais avec une répartition entre programmes et entre bénéficiaires différente. Dans le détail :
 
@@ -140,19 +136,16 @@ En ce qui concerne la presse, la mise en oeuvre des mesures décidées par le Pr
 La mission « Médias » est marquée par des réformes ambitieuses sur la période 2009-2011, qui ont d’ores et déjà connu des étapes importantes. Le programme « Presse » rassemble les crédits permettant de mettre en place le plan de réforme de la presse décidé à l’issue des États généraux de la presse écrite. Ce plan sur trois ans (2009-2011) comprend des mesures structurelles, destinées à surmonter les handicaps français en matière de distribution et d’impression, à favoriser la lecture de la presse et à inventer un cadre pour le développement numérique de la presse. Les mesures issues des États généraux de la presse écrite regroupent à la fois des dispositifs de soutien exceptionnel lié à la conjoncture économique et des réformes en profondeur des structures du secteur. La première année de ce plan s’est traduite par la mise en oeuvre de mesures phares telles le plan massif d’aide au développement du portage ou l’invention d’un nouveau cadre au développement numérique, avec la création d’un statut d’éditeur de presse en ligne et celle du fonds d’aide au développement de services de presse en ligne ouvert aux sites de presse en ligne n’éditant pas de version papier, les « pure players », afin de contribuer au financement de leurs projets de développement numérique. En matière de distribution, les réformes visent à augmenter la capillarité du réseau avec l’ouverture de points de vente supplémentaires et à mieux organiser les relations entre les différents niveaux de la chaîne de distribution (messageries, dépositaires et diffuseurs). Les crédits du programme « Presse » permettent également de fidéliser ou de conquérir de nouveaux lecteurs pour la presse. Outre l’augmentation des crédits du fonds d’aide au portage qui permet d’assurer le développement du portage de la presse à domicile, l’abonnement de chaque jeune de 18 ans à un quotidien de son choix, un jour par semaine pendant un an, constitue une mesure d’encouragement à la lecture pour les jeunes. Le programme «Action audiovisuelle extérieure », qui réunit les crédits destinés à la société holding Audiovisuel Extérieur de la France et à travers elle France 24, RFI et TV5 Monde, permet de regrouper les crédits nécessaires à la mise en oeuvre de la réforme de l’audiovisuel extérieur de la France, décidée par le Président de la République. Cette réforme vise à améliorer la cohérence, la lisibilité et l’efficacité de la politique audiovisuelle extérieure française. Elle a également pour objectif de moderniser et mieux coordonner les actions des sociétés France 24, RFI et TV5 Monde, en particulier à travers la mise en place de synergies entre ces trois sociétés. Cette réforme est aujourd’hui largement engagée : la constitution du groupe audiovisuel extérieur de la France autour de la société holding AEF, qui nécessitait des réorganisations capitalistiques, est désormais effective. La société holding AEF, créée en avril 2008, détient donc 100 % de RFI et France 24, ainsi que 49 % de TV5 Monde. Par ailleurs, la loi n° 2009-258 du 5 mars 2009 relative à la communication audiovisuelle et au nouveau service public de la télévision a marqué une étape importante de la réforme, puisqu’elle réaffirme le rôle de pilotage stratégique et de coordination d’AEF qui devient la société nationale de programmes chargée de l’audiovisuel extérieur de la France, et lui donne ainsi toute légitimité pour être l’instrument principal de la mise en oeuvre de cette réforme. Le programme « Soutien à l’expression radiophonique locale » connaîtra également une réforme importante avec la création d’aides spécifiques destinées aux radios associatives qui seront diffusées en mode numérique, afin de garantir leur présence dans le futur paysage radiophonique. Enfin, le programme « Contribution au financement de l’audiovisuel public » correspond à deux actions publiques majeures :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 - la réforme de la télévision publique : l’année 2009 est pour France Télévisions celle de la mise en place de la réforme d’ampleur annoncée par le Président de la République en janvier 2008 : suppression de la publicité (en soirée dès 2009 sur les services nationaux), réorganisation de l’entreprise et renouveau de son ambition éditoriale. Cette réforme s’est traduite, dans les textes, par la loi n° 2009-258 du 5 mars 2009 relative à la communication audiovisuelle et au nouveau service public de la télévision, par le nouveau cahier des charges publié le 25 juin 2009 et par l’élaboration d’un avenant, pour la période 2009-2012, au contrat d’objectifs et de moyens (COM) signé par France Télévisions et l’Etat le 24 avril 2007 (pour la période 2007-2010) ;
 
 - le passage à la télévision tout numérique, qui a démarré en 2009 avec les opérations pilotes de Coulommiers (2 février 2009), Kaysersberg (27 mai 2009) et le Nord-Cotentin (18 novembre 2009). Le succès de ces opérations a été confirmé par les opérations régionales qui ont suivi : Alsace le 2 février 2010 et Basse-Normandie le 9 mars 2010. Dans l’ensemble de ces régions, aucune difficulté substantielle n’a été rencontrée et la couverture presse a été dans une très large mesure positive. En particulier, les difficultés de couverture par la TNT (« zones d’ombres »), qui avaient précédemment fait l’objet de certaines inquiétudes, ont dans les faits été extrêmement réduites. L’expérience acquise à l’occasion du passage de ces premières régions permet en outre au GIP France Télé Numérique d’affiner davantage le dispositif opérationnel pour les régions suivantes.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Médias 11 -->
 
 Dans chacune des régions concernées, le taux des foyers encore dépendants de la diffusion analogique hertzienne terrestre a été réduit à un niveau très faible au moment du passage à la télévision tout numérique, ce qui témoigne du succès du dispositif d’information et d’accompagnement mis en place par le GIP France Télé Numérique. Ce succès se traduit également par la forte pénétration de l’équipement numérique à l’échelle nationale, qui atteint d’ores et déjà près de 80  % des foyers métropolitains plus de 18 mois avant l’arrêt total de la diffusion analogique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias Mission RÉCAPITULATION DES CRÉDITS PLR 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -188,7 +181,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS Mission Médias 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -222,7 +214,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias Mission RÉCAPITULATION DES CRÉDITS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -268,7 +259,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 180
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Programme n° 180 Presse 17 -->
 
 ### PROGRAMME 180
 
@@ -286,7 +276,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -299,7 +288,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 La presse écrite contribue de manière essentielle à l’information des citoyens et à la diffusion des courants de pensées et d’opinions. Ce support permet en effet une appropriation active de l’information, une mise en perspective des événements, une confrontation des commentaires et des analyses et, à travers cela, la construction d’une véritable conscience culturelle et politique. Sa vitalité et son avenir sont ainsi des enjeux majeurs de notre vie démocratique. C'est la raison pour laquelle l’État s’attache, de longue date, à soutenir ce secteur stratégique. Une loi du 4 thermidor an IV posait déjà les principes de l’aide postale au transport de presse en reconnaissant à cette dernière un tarif privilégié. Bien évidemment, les dispositifs d’aide à la presse ont continûment évolué depuis. Plusieurs objectifs principaux les animent aujourd’hui : garantir la liberté de la presse, soutenir le développement de sa diffusion, conforter les conditions de son pluralisme et de son indépendance et favoriser sa modernisation. La modernisation du secteur constituant un objectif intermédiaire, la stratégie de l’État en matière d’aides à la presse poursuit en définitive deux objectifs fondamentaux : le développement de la diffusion de la presse et la préservation de son pluralisme et de sa diversité. Ces axes majeurs de la politique publique en faveur de la presse se retrouvent dans les principaux objectifs de performance retenus pour le programme. L’année 2009 a été marquée par l’adoption d’un ensemble de mesures en faveur de la presse décidées par le Président de la République en conclusion des États généraux de la presse écrite. L’effort de l’État se traduit par l’engagement sur trois ans d’un programme de modernisation et d’investissement dans le secteur de la presse, permettant de mettre en œuvre des réformes structurelles d’importance. L’effort consenti en 2009 s’est traduit par une augmentation supérieure à 100% des crédits alloués à l’action « aides à la presse », soit une dotation de 338 M€ contre une dotation de 166,3 M€ initialement votée en loi de finances initiale pour 2009. Afin de favoriser la diffusion de la presse d’information politique et générale, un plan massif d’aide au développement du portage à hauteur de 70 M€ accessible également aux publications qui apportent régulièrement des informations et commentaires sur l’actualité de l’ensemble des disciplines sportives, a été mis en œuvre à partir de 2009 afin de développer cette activité qui contribue à la fidélisation des lecteurs. Par ailleurs, l’effort pour privilégier davantage les aides aux projets engagé au cours des dernières années s’est poursuivi avec un soutien accru aux projets permettant au secteur d’entrer définitivement dans l’ère du numérique. Après la création d’un statut d’éditeur de presse en ligne, le fonds d’aide au développement des services de presse en ligne doté de 20 M€, ouvert aux sites de presse en ligne n’éditant pas de version papier, les « pure players » a succédé au fonds d’aide au développement des services en ligne des entreprises de presse. S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de moyens (COM), liant l’agence à l’État pour la période 2009-2013, a été signé le 18 décembre 2008. Il a pour objectif principal de l’aider à opérer un tournant stratégique et technologique important afin de conforter son statut d’agence d’information à vocation mondiale. Pour ce faire, le COM doit lui permettre d’améliorer sa rentabilité en accroissant notamment ses recettes commerciales, et de se doter des moyens technologiques et financiers nécessaires pour affronter le nouvel environnement numérique et économique mondial.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 180 Presse 19 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -334,7 +322,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 ### INDICATEUR 5.2 Part de l’aide publique globale accordée à la presse quotidienne d’information politique et générale
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -373,7 +360,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 180 Presse 21 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -404,7 +390,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -421,7 +406,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 180 Presse 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -444,7 +428,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -483,7 +466,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 180 Presse 25 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -516,7 +498,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p026-t137 pages=26 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -532,7 +513,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 180 Presse 27 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -553,7 +533,6 @@ Action n°01 (25,25%)
 Action n°02 (74,75%)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -580,7 +559,6 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 ACTION n° 02 : Aides à la presse
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -625,7 +603,6 @@ Le premier indicateur rend compte des performances commerciales de l’Agence en
 Le second indicateur mesure l’impact financier de la dynamique commerciale engagée par l’Agence.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 S’agissant du premier indicateur, la comparaison entre 2008 et 2009 fait apparaître une progression brute de 7,9 % du chiffre d’affaires provenant des marchés à fort potentiel de croissance et de 10,6 % pour le chiffre d’affaires provenant de l’offre multimédia.
 
@@ -668,7 +645,6 @@ Les indicateurs de cet objectif s’appuient sur les données financières les p
 Le résultat net 2009 est très supérieur à celui de 2008 et au budget prévisionnel de 2009. Il faut toutefois rappeler que le résultat 2008 intégrait une provision exceptionnelle de 5 M€ relative à un plan de sauvegarde de l’emploi, qui en l’absence d’accord avec les organisations représentatives du personnel, n’a pas été mis en place. Cette provision est en conséquence reprise dans le résultat 2009.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 31 -->
 
 L’excédent brut d’exploitation progresse légèrement par rapport à 2008 (+1,9 %), grâce aux efforts de maîtrise des charges, notamment de la masse salariale. OBJECTIF n° 3 : Contribuer au développement de la diffusion de la presse
 
@@ -707,7 +683,6 @@ La cible retenue pour ces deux indicateurs, à savoir la stabilité de la diffus
 S’agissant du premier indicateur, l’évolution entre 2008 et 2009 de la diffusion des titres les plus aidés est négative (-3,22 %) mais reste très proche de celle de l’ensemble des titres aidés ou non (-2,76 %). Les titres aidés qui sont les titres les plus en difficulté subissent inévitablement plus fortement les effets de la conjoncture économique. Nombre de titres ont immédiatement subi les effets de la crise et ont cessé de paraître dès la fin de l’année 2008. Par ailleurs, il y a également eu moins de créations de titres en 2009. En outre, le phénomène de crise empêche nécessairement toute progression et impacte la diffusion.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 L’année 2009 a été marquée par une baisse des ventes de la presse payante (- 3,30 %) plus forte qu’en 2008 (- 2,20 %) (données OJD).
 
@@ -744,7 +719,6 @@ Sources des données : Commission paritaire des publications et agences de press
 L’objectif de maintien du pluralisme assigné à la politique publique des aides directes à la presse est décliné à travers deux indicateurs qui visent à faire apparaître la diversité des titres de presse contribuant le plus significativement à l’information du citoyen et au débat démocratique. Sont ainsi observées : d’une part, l’évolution du nombre total de titres nationaux et locaux d’information politique et générale, toutes périodicités confondues ; d’autre part, l’évolution du nombre de quotidiens nationaux et locaux d’information politique et générale. Le rôle de l’État en la matière ne saurait être d’agir directement sur la création de titres nouveaux, et se limite par conséquent à préserver les conditions actuelles d’expression du pluralisme en luttant contre les disparitions de titres. C’est pourquoi la cible minimale assignée aux deux indicateurs retenus est là encore la stabilité. En 2009, le nombre de titres d’information politique et générale a augmenté de 0,5 % par rapport à 2008 tandis que celui des quotidiens d’information politique et générale a baissé de 5,2 %. Cette érosion de la presse quotidienne est essentiellement due à des fusions de titres. Cette année est marquée par la vitalité de la presse hebdomadaire régionale avec la création de 9 titres. OBJECTIF n° 5 : Améliorer le ciblage et l’efficacité des dispositifs d’aide
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 33 -->
 
 ### INDICATEUR 5.1 : Effet de levier des aides directes à la presse
 
@@ -779,7 +753,6 @@ En application de l’article 39 bis A du code général des impôts, sont assim
 Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides publiques à la presse est au cœur de la démarche du programme « Presse ». Deux indicateurs s’efforcent de mesurer le degré d’atteinte de cet objectif. Le premier mesure l’effet de levier des principales aides au projet accordées dans le cadre du programme « Presse » : l’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale, l’aide au développement des services en ligne des entreprises de presse, l’aide à la modernisation des diffuseurs de presse. La part des aides couvertes par cet indicateur représente 11,3 % des aides à la presse en 2009. On constate ainsi qu’avec un euro d’argent public, on finance des projets d’un montant trois fois supérieur en 2009, avec un impact déterminant sur la capacité du secteur à mettre en œuvre les réformes nécessaires de ses processus de production. La comparaison entre 2008 et 2009 fait apparaître une stabilisation de l’effet de levier. Le second mesure la part des aides attribuées chaque année aux quotidiens d’information politique et générale sur l’ensemble des aides. Faisant l’objet d’une adaptation constante afin de donner une vue plus complète de la politique de soutien à la presse, l’indicateur distingue aujourd’hui entre aides directes et aides indirectes. S’agissant des aides directes, du fait du resserrement progressif des dispositifs d’aide sur cette catégorie de titres, ce taux s’établit cette année à un niveau de 92%. Ce taux est en légère augmentation par rapport à 2008. Une évolution est à prévoir en 2010 du fait de la montée en charge du dispositif d’aide aux services de presse en ligne ouvert à toutes les catégories de presse. Le bénéfice des aides indirectes est en revanche moins concentré sur la presse quotidienne d’information politique et générale.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -802,7 +775,6 @@ Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides pub
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p036-t184 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -842,7 +814,6 @@ Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides pub
 Les crédits de paiement consommés en 2009 sur des engagements juridiques antérieurs à 2009 correspondent au versement à La Poste du reliquat au titre de 2008 pour le transport postal de la presse (1,2 M€) et au versement aux éditeurs des subventions au titre de l’aide à la modernisation de la presse, après réalisation des projets aidés (20,7 M€). S’agissant des engagements antérieurs non couverts par des paiements au 31/12/2009, le montant de 75,4 M€ s’explique par la gestion de l’aide à la modernisation de la presse (70,6 M€), le reliquat pour l’aide au transport postal qui sera versé en 2010 (2,1 M€) ainsi que le reliquat de l’aide exceptionnelle aux diffuseurs de presse qui sera versé en 2010 (2,7 M€). Concernant le fonds d’aide à la modernisation de la presse, les subventions accordées et engagées au titre de cette aide ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes. Les opérations de paiement s’étalent donc sur plusieurs mois voire plusieurs années selon le rythme d’investissement des entreprises. Les CP demandés sur AE antérieures à 2010 et les estimations de CP 2011, 2012 et après 2012 sur les engagements non couverts au 31/12/2010 correspondent donc aux crédits de paiement prévisionnels nécessaires au versement aux éditeurs des subventions au titre de l'aide à la modernisation de la presse, après réalisation des projets aidés. (À noter : ces prévisions s'appuient sur la moyenne des % des CP dépensés sur les AE de chaque année entre 1999 et 2009 avec prise en compte de la liquidation des 5 M€ de CP du projet « abonnements jeune » la même année que les engagements correspondants). Le tableau ci-après correspond à la dernière prévision réalisée par la DGMIC de l’échéancier des besoins en CP sur des engagements antérieurs à 2010 pour le fonds d’aide à la modernisation de la presse :
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 37 -->
 
 <!-- tableau id=p037-t214 pages=37 -->
 |  | CP sur engagements antérieurs à 2006 | CP sur engagements 2006 | CP sur engagements 2007 | CP sur engagements 2008 | CP sur engagements 2009 | CP sur engagements 2010 | Total CP sur engagements antérieurs |
@@ -865,7 +836,6 @@ Le montant prévisionnel des besoins en CP sur des engagements réalisés en 201
 - des abandons de projet qui ne donneront lieu à aucun paiement à hauteur de 2 M€ d’AE.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -912,7 +882,6 @@ Commentaires techniques
 Les dépenses de fonctionnement correspondent au paiement des frais de gestion de l’organisme Deloitte, chargé de la gestion de l’aide à la modernisation de la diffusion ainsi que de l’aide exceptionnelle aux diffuseurs.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -943,7 +912,6 @@ Le report implique que les tarifs appliqués en 2009 sont les mêmes que ceux de
 En 2009, le niveau des crédits de paiement consommés s’établit à 107 511 261 €. Il correspond d’une part au montant versé au titre du reliquat de 2008 de l’aide au pluralisme (1 233 987 €), d’autre part au montant de la part forfaitaire de l’aide inscrite sur le programme « Presse » (83 000 000 €), et enfin à la compensation intégrale du manque à gagner pour La Poste liée au moratoire sur les tarifs postaux de presse en 2009 (23 277 273 €). Le reliquat au titre de cette compensation sera versé au second trimestre 2010. Pour mémoire, le niveau des crédits de paiement consommés pour ce dispositif sur le programme « Développement des entreprises et de l’emploi » s’établit en 2009 à 159 000 000 €.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### - Sous action n° 1-2 : Réduction du tarif SNCF pour le transport de presse
 
@@ -972,7 +940,6 @@ Outre le soutien aux abonnements et ventes au numéro à tarif privilégié, le 
 Le montant total de crédits nécessaires pour financer cette aide en 2009 fixé à 1 950 000 € en LFI, a été consommé en totalité : 850 000 € pour la 1re section et 1 100 000 € pour la 2nde section.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 41 -->
 
 <!-- tableau id=p041-t113 pages=41 -->
 | Bénéficiaires de la 1re section | Nombre de bénéficiaires | Aide totale versée en 2009 | Part de l’aide versée | Aide moyenne par bénéficiaire |
@@ -1007,7 +974,6 @@ Initialement fixée à 8,25 M€ en LFI, la dotation de cette aide a été abond
 La formule de calcul retenue pour l’année N est : (nombre d’exemplaires portés en N-1 – nombre d’exemplaires portés en N-2) x taux d’aide au flux + nombre d’exemplaires portés en N-1 x taux d’aide au stock.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p042-t151 pages=42 -->
 - **Titre** : A cette formule de calcul est appliqué un écrêtement : un exemplaire porté ne peut toucher une aide supérieure à 0,30 €.
@@ -1049,7 +1015,6 @@ L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens qu
 L’aide dotée initialement de 7 055 000 € a été abondée de 5 946 492 € par décision ministérielle en février 2009, pour tenir compte de la situation très fragilisée des publications bénéficiaires portant le montant total de crédits pour le fonds d’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires à 13 001 492 €. Cet abondement a été rendu possible par un redéploiement de crédits au sein du BOP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 43 -->
 
 L’intégralité des crédits disponibles pour 2009 a été consommée. Elle est répartie comme suit : 12 970 692 € au titre de la 1re section, et 30 800 € au titre de la 2nde section.
 
@@ -1092,7 +1057,6 @@ Les règles régissant le fonds d’aide à la presse hebdomadaire régionale so
 La 1re section du fonds est destinée à favoriser la diffusion des publications vendues au numéro et respectant un certain nombre de conditions posées par le décret n° 2004-1312 du 26 novembre 2004 (principalement en matière de contenu, de nombre de parutions et de prix de vente). L’aide attribuée à chaque titre est calculée en multipliant le taux unitaire de subvention (1,25 € en 2009) par le nombre moyen d’exemplaires effectivement vendus au numéro au cours de l’année précédant l’année d’attribution de l’aide.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La 2nde section est réservée aux publications qui, ayant satisfait aux conditions de la 1re section, sont majoritairement diffusées par abonnement postal et dont les numéros pèsent moins de 100 grammes. L’aide attribuée à chaque titre est calculée en multipliant le taux unitaire de subvention (0,61 € en 2009) par le nombre d’exemplaires effectivement vendus par abonnement postal au cours de l’année précédant l’année d’attribution de l’aide. Les aides versées au titre de la 2nde section peuvent se cumuler avec les aides versées au titre de la 1re.
 
@@ -1121,7 +1085,6 @@ En 2009, la participation de l’État au coût des départs anticipés pour la 
 Finalement, 24,9 M€ ont été consommés en AE et en CP au titre de l’année 2009, auxquels s’ajoutent 6 673 975 € de reliquat de trésorerie des organismes gestionnaires (AUDIENS et CAPSAG) soit un total de  31,014 M€ réparti entre la PQN (9 975 143 €) et la PQR (21 039 837 €).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 45 -->
 
 ### - Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse quotidienne nationale
 
@@ -1148,7 +1111,6 @@ Pour 2009, la dotation initiale de l’aide à la modernisation des diffuseurs d
 La réforme du dispositif, entrée en vigueur en juin 2009, a deux effets directs qui se combinent pour majorer le montant total de subventions attribuées. L’augmentation des taux et plafonds de l’aide a, d’une part, un effet direct sur la majoration du montant attribué par subvention de 32 % (celui-ci évolue de 2 162 € à 2 865 €) et, d’autre part, un effet incitatif avec une augmentation de 30 % du nombre de dossiers déposés de juin à décembre 2010 par rapport à la même période l’année précédente. En raison des délais d’instruction des dossiers, la réforme n’a eu un impact qu’en fin d’année sur la consommation des crédits.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p046-t169 pages=46 -->
 - **Titre** : La consommation finale des crédits en CP s’est donc élevée à 7 012 586 € et se répartit comme suit :
@@ -1191,7 +1153,6 @@ L’aide au développement des services en ligne a pour objet de soutenir les pr
 Le fonds d’aide au développement des services en ligne des entreprises de presse, qui succède au fonds « presse et multimédia », a été créé par le décret n° 2004-1313 du 26 novembre 2004.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 47 -->
 
 Pour 2009, la dotation budgétaire avait été fixée à 500 000 € en LFI.
 
@@ -1218,7 +1179,6 @@ La dotation budgétaire prévue en LFI 2009, compte tenu des besoins de modernis
 En 2009, une ouverture de crédits complémentaire de 5 000 000 € a été opérée par la loi de finances rectificative du 20 avril 2009 pour financer la mise en œuvre de la mesure annoncée par le Président de la République de « permettre à tout jeune de 18 ans de bénéficier, l’année de sa citoyenneté, d’un abonnement gratuit à un quotidien de son choix ». Par conséquent les crédits disponibles au titre de l’année 2009 se sont élevés à 30 000 000 € en AE, et 25 000 000 € en CP. Les organisations professionnelles ont présenté un projet collectif en ce sens qui bénéficie à 200 000 jeunes de 18 à 24 ans. Les abonnements sont financés à 50 % par les éditeurs de presse et à 50 % par l’enveloppe Jeunesse du fonds de modernisation à hauteur de 5,4 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La consommation de ces crédits en 2009 s’est élevée à 23 466 584 € en AE et à 28 602 318€ en CP. 63 projets ont été aidés par le fonds, l’aide allouée aux trois principaux bénéficiaires représentant 38,7 % du fonds. Le montant moyen des aides octroyées en 2009 s’élève ainsi à 472 952 €.
 
@@ -1260,7 +1220,6 @@ Pour 2009, les investissements relatifs à la chaîne de fabrication ont représ
 Ces dépenses correspondent aux avances versées en 2009 au titre de l’aide aux services en ligne des entreprises de presse.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 180 Presse 49 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1315,7 +1274,6 @@ Aides à la presse
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse Programme n° 180 ANALYSE DES COÛTS PLR 2009 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1364,7 +1322,6 @@ Les crédits en provenance du programme 224 « Transmission des savoirs et démo
 L’écart entre la LFI et la dépense complète résulte essentiellement de l’exécution budgétaire (reports et consommation de crédits en cours d’année), liée à la mise en œuvre des mesures en faveur de la presse décidées par le Président de la République à l’issue des États généraux de la presse écrite. Le résultat n’est que très légèrement amendé par le déversement depuis le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 180 Presse 51 -->
 
 Par ailleurs, par rapport au PLF 2009, un déversement a été créé dans la LFI 2009 entre le programme 224 et le programme 180 « Presse », afin de prendre en compte les coûts des fonctions de soutien du programme 180 supportés par ce programme suite au rattachement de la direction générale des Médias et des industries culturelles au ministère de la culture et de la communication. Ce déversement s’élève à 877 467 € et se répartit entre l’action 1 et l’action 2 au prorata du nombre d’ETP comme le montrent les tableaux ci-dessus. COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1392,7 +1349,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts complets du programme 180 « Presse » comprennent des charges de fonctionnement ainsi que le solde des charges à payer à rattacher à l’exercice 2009 (2 122 727 €) au titre du moratoire sur l’augmentation des tarifs postaux de presse prévus par le protocole d’accord État-Presse-La Poste du 23 juillet 2008, ainsi que les provisions pour charges nettes des reprises. Ces dernières correspondent aux sommes engagées en 2009 au titre de l’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale et non encore réglées au 31 décembre 2009, soit une somme de 21 877 857 €. S’y ajoutent des provisions d’un montant de 2 762 254 € au titre de l’aide exceptionnelle aux diffuseurs de presse créée pour 2009 dont le service fait pour solder l’aide n’est constaté qu’au premier trimestre 2010. Elles incluent les dotations aux provisions pour charges d’un montant de 25 400 000 € correspondant aux crédits inscrits en 2009 sur le programme 180 pour compenser à La Poste le manque à gagner lié au report d’un an de la hausse des tarifs prévus par le protocole d’accord État-Presse-La Poste.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Presse Programme n° 180 ANALYSE DES COÛTS PLR 2009 -->
 
 Le montant total des charges à payer et des provisions pour charges ainsi calculé explique l’essentiel de l’écart avec la dépense complète puisque le déversement des charges de personnel et de fonctionnement depuis le programme 224 « Transmission des savoirs et démocratisation de la culture » est effectué selon les mêmes règles que celles appliquées aux dépenses. Le périmètre et les coûts de fonctionnement du programme 180 n’ont pas changé par rapport au PAP 2009 mais le rattachement de la DDM au ministère de la culture et de la communication a conduit à valoriser le coût de la fonction support par agent ainsi que les coûts d’implantation et d’entretien des bâtiments qui n’avaient pas été mentionnés dans le PAP 2009.
 
@@ -1401,7 +1357,6 @@ Le montant total des charges à payer et des provisions pour charges ainsi calcu
 # PROGRAMME 312
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 Soutien à l’expression radiophonique locale Programme n° 312 55 -->
 
 ### PROGRAMME 312
 
@@ -1418,7 +1373,6 @@ Le montant total des charges à payer et des provisions pour charges ainsi calcu
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Soutien à l’expression radiophonique locale Programme n° 312 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1431,7 +1385,6 @@ Le montant total des charges à payer et des provisions pour charges ainsi calcu
 Créé en 1982, comme un élément essentiel de la politique de libéralisation des ondes radiophoniques, le fonds de soutien à l’expression radiophonique locale (FSER) est chargé de la gestion de l'aide publique aux radios locales associatives accomplissant une mission de communication sociale de proximité. Les radios associatives ont une place particulière dans le paysage radiophonique français. Seul média de proximité qui couvre l’ensemble du territoire national, elles s’adressent en priorité à des populations isolées et ont un rôle social primordial. Elles interviennent en effet comme un élément unificateur, animant la vie locale et réservant une large part de leur programmation à des cultures minoritaires, de nouveaux talents artistiques ou encore à des campagnes d’intérêt général. Elles remplissent également des missions d’intégration et de formation et emploient près de 2 000 personnes. Au regard des différentes subventions distribuées par le FSER, l’objectif poursuivi dans le cadre du programme de soutien à l’expression radiophonique locale est de contribuer à la pérennité d’un secteur radiophonique de proximité non concurrentiel qui participe au pluralisme, à l’équilibre du paysage radiophonique français et au maintien du lien social. L’année 2009 a été marquée par la budgétisation des crédits du programme qui étaient, jusqu’au 31 décembre 2008, retracés au sein d’un compte d’affectation spéciale (« Cinéma, audiovisuel et expression radiophonique locale »). Le montant de ces crédits correspondait au produit d’une taxe sur les recettes publicitaires des radios et télévisions, selon une logique de redistribution des produits du marché publicitaire auquel les radios associatives n’ont que très peu accès. Depuis le 1er janvier 2009, les crédits destinés au soutien à l’expression radiophonique locale sont donc retracés au sein du programme 312 de la mission « Médias ». La performance du programme « Soutien à l’expression radiophonique locale » s’articule autour de deux objectifs : « Soutenir les efforts des radios associatives dans leurs missions sociales de proximité » et « Diversifier les ressources des radios locales associatives ». Ces objectifs, et les indicateurs qui y sont associés, permettent, d’une part, d’engager les radios associatives à amplifier leurs efforts qualitatifs dans des domaines sensibles, particulièrement essentiels au maintien de la cohésion nationale, et, d’autre part, d’inciter les associations bénéficiaires de l’aide, environ 600, à développer leurs ressources propres et de circonscrire ainsi le niveau de subvention publique attribuée par le FSER. Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 25 août 2006 portant réforme de la gestion du fonds, les services de radio peuvent se voir accorder trois subventions à caractère automatique (subvention d’installation, subvention d’exploitation et subvention d’équipement) ainsi qu’une subvention à caractère sélectif (subvention sélective à l’action radiophonique). Cette nouvelle subvention a pour principal objectif d’inciter les radios à s’engager dans des domaines particulièrement essentiels pour l’intérêt général.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 312 Soutien à l’expression radiophonique locale 57 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1446,7 +1399,6 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 ### INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Soutien à l’expression radiophonique locale Programme n° 312 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1485,7 +1437,6 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 312 59 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1516,7 +1467,6 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Soutien à l’expression radiophonique locale Programme n° 312 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p060-t236 pages=60 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1535,7 +1485,6 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 (*) y.c. FDC et ADP
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 312 61 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1564,7 +1513,6 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Soutien à l’expression radiophonique locale Programme n° 312 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1585,7 +1533,6 @@ Action n°01 (99,95%)
 Action n°02 (0,05%)
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 312 Soutien à l’expression radiophonique locale 63 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1604,7 +1551,6 @@ ACTION n° 01 : Soutien à l’expression radiophonique locale
 ACTION n° 02 : Fonction support
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Soutien à l’expression radiophonique locale Programme n° 312 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1639,7 +1585,6 @@ Source des données : Direction générale des médias et des industries culture
 Le soutien aux radios associatives tel que prévu à l’article 80 de la loi du 30 septembre 1986 a pour objectif d’aider les radios qui accomplissent une mission sociale de proximité. Une subvention d’exploitation leur est ainsi attribuée en fonction de leurs produits d’exploitation courante. Une subvention sélective à l’action radiophonique est attribuée aux radios en fonction de la diversification de leurs ressources, de leur participation à des actions collectives en matière de programmes, de la part de programmes propres au sein de leur grille, de leurs actions en matière de formation professionnelle et de consolidation des emplois, de leurs actions culturelles et éducatives, et de leurs efforts en faveur de l’intégration, de la lutte contre les discriminations, de l’environnement et du développement local. Depuis 2007, première année d’application de la réforme, le nombre de bénéficiaires de la subvention sélective à l’action radiophonique a fortement augmenté par rapport au système de majoration antérieure. Cette augmentation est notamment due à l’introduction de nouveaux critères d’attribution de la subvention sélective (notamment le critère de la part de programmes produits par la radio). Cette augmentation du nombre de bénéficiaires a conduit mécaniquement à l’augmentation de l’indicateur « Part des radios bénéficiant d’une subvention sélective » à partir de 2007 et l’a porté au-delà de la cible préalablement fixée à 80. Seule une modification du décret régissant le FSER permettrait de mettre fin à l’effet inflationniste mentionné ci-dessus, constaté depuis 2007 et vérifié en 2009.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 312 Soutien à l’expression radiophonique locale 65 -->
 
 ### OBJECTIF n° 2 : Diversifier les ressources des radios locales associatives
 
@@ -1660,7 +1605,6 @@ Sources des données : DDM, Secrétariat général du FSER Modalités de calcul 
 La part moyenne des ressources propres des radios dans les produits d’exploitation permet de prendre la mesure de l’importance de l’aide versée aux radios associatives. Il tend à circonscrire le niveau de subvention publique et à mesurer les efforts effectués par les radios pour diversifier leurs ressources.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Soutien à l’expression radiophonique locale Programme n° 312 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1683,7 +1627,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 312 Soutien à l’expression radiophonique locale 67 -->
 
 <!-- tableau id=p067-t180 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1718,7 +1661,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Soutien à l’expression radiophonique locale Programme n° 312 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1754,7 +1696,6 @@ Depuis sa création, en 1982, le FSER a permis la consolidation d’un secteur a
 - 0,44 M€ au titre de la subvention d’équipement, contre 0,42 M€ en 2008 ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 312 Soutien à l’expression radiophonique locale 69 -->
 
 - 20,77 M€ au titre de la subvention d’exploitation (en faveur de 596 radios), contre 20, 48 M€ en 2008 ;
 
@@ -1790,7 +1731,6 @@ Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’étu
 # PROGRAMME 313
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 Contribution au financement de l’audiovisuel public Programme n° 313 71 -->
 
 ### PROGRAMME 313
 
@@ -1806,7 +1746,6 @@ Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’étu
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contribution au financement de l’audiovisuel public Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1825,7 +1764,6 @@ Par ailleurs, l’exclusion à partir de 2010, en loi de finances rectificative 
 Les dotations versés en 2009 depuis le programme 313 constituant des compléments de celles versées depuis le compte de concours financiers, la mesure de la performance est traitée, à l’image du PAP 2009, dans les RAP des programmes 841 « France Télévisions », 843 « Radio France » et 846 « Passage à la télévision tout numérique » du compte de concours financiers « Avances à l’audiovisuel ».
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 Contribution au financement de l’audiovisuel public CRÉDITS DU PROGRAMME Programme n° 313 73 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1860,7 +1798,6 @@ Les dotations versés en 2009 depuis le programme 313 constituant des complémen
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Contribution au financement de l’audiovisuel public Programme n° 313 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p074-t236 pages=74 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1879,7 +1816,6 @@ Les dotations versés en 2009 depuis le programme 313 constituant des complémen
 (*) y.c. FDC et ADP
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 Contribution au financement de l’audiovisuel public CRÉDITS DU PROGRAMME Programme n° 313 75 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1900,7 +1836,6 @@ Les dotations versés en 2009 depuis le programme 313 constituant des complémen
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Contribution au financement de l’audiovisuel public Programme n° 313 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1914,7 +1849,6 @@ Les dotations versés en 2009 depuis le programme 313 constituant des complémen
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 313 Contribution au financement de l’audiovisuel public 77 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1951,7 +1885,6 @@ Par ailleurs, Radio France a entrepris de développer de nouveaux services rendu
 Enfin, Radio France est un acteur culturel de premier plan, du fait de la programmation de ses chaînes, mais aussi grâce à ses quatre formations musicales et à ses activités d’édition.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Contribution au financement de l’audiovisuel public Programme n° 313 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### - GIP France Télé Numérique (non prévu au PAP 2009)
 
@@ -1972,7 +1905,6 @@ En 2009, le GIP France Télé Numérique a conduit avec succès plusieurs opéra
 ACTION n° 01 : Contribution au financement de l’audiovisuel public
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 Contribution au financement de l’audiovisuel public JUSTIFICATION AU PREMIER EURO Programme n° 313 79 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1993,7 +1925,6 @@ ACTION n° 01 : Contribution au financement de l’audiovisuel public
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Contribution au financement de l’audiovisuel public Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p080-t180 pages=80 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2028,7 +1959,6 @@ ACTION n° 01 : Contribution au financement de l’audiovisuel public
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 Contribution au financement de l’audiovisuel public JUSTIFICATION AU PREMIER EURO Programme n° 313 81 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2067,7 +1997,6 @@ Le montant de 450 M€, fixé à l’été 2008 dans le PAP 2009, correspondait 
 La disparition progressive de la publicité sur les antennes de France Télévisions a été actée par la loi n° 2009-258 du 5 mars 2009 relative à la communication audiovisuelle et au nouveau service public de la télévision. Ainsi, depuis janvier 2009, les programmes diffusés entre vingt heures et six heures des services nationaux de télévision de France Télévisions (programmes régionaux et locaux exclus) ne comportent pas de messages publicitaires autres que ceux pour des biens ou services présentés sous leur appellation générique. Cette disposition ne s'applique pas aux campagnes d'intérêt général. Elle ne s’applique pas non plus aux sites internet de France Télévisions.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Contribution au financement de l’audiovisuel public Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La réalité des encaissements de publicité et de parrainage de France Télévisions s’est révélée au cours de l’année 2009 bien supérieure aux prévisions qui avaient fondé le plan d’affaires 2009-2012 sur lequel l’Etat et l’organisme s’étaient entendus. L’écart favorable sur l’année 2009 était estimé, en juillet 2009, à +70 M€, puis, en septembre 2009, à +105 M€.
 
@@ -2100,7 +2029,6 @@ L’apport d’un financement complémentaire de 35 M€ en cours d’année 200
 Ce versement de 35 M€ répond à une anticipation des besoins de financement de 2010 et a été effectué sur les sections relatives aux fonds d’aides aux populations les plus fragiles et à celles se trouvant dans des zones privées de télévision numérique terrestre. Il n’a été que très partiellement consommé par le GIP France Télé Numérique en 2009. Ce versement, cohérent avec la convention constitutive du GIP France Télé Numérique approuvée par l’arrêté du 26 avril 2007, a fait l’objet d’une convention signée entre le GIP et le ministère de la culture et de la communication.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 Contribution au financement de l’audiovisuel public JUSTIFICATION AU PREMIER EURO Programme n° 313 83 -->
 
 Le détail de la situation financière du GIP France Télé Numérique est présenté dans le RAP du programme 846.
 
@@ -2111,7 +2039,6 @@ NB : les catégories « Transferts aux entreprises » et « Transferts aux colle
 # PROGRAMME 115
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 Action audiovisuelle extérieure Programme n° 115 85 -->
 
 ### PROGRAMME 115
 
@@ -2128,7 +2055,6 @@ NB : les catégories « Transferts aux entreprises » et « Transferts aux colle
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2153,7 +2079,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 - réalisation des premières synergies entre les entités, sur le plan des contenus avec par exemple la constitution d’un pôle arabophone entre Monte Carlo Doualiya (MCD), filiale arabophone de RFI, de la distribution ou encore des études.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 115 Action audiovisuelle extérieure 87 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2174,7 +2099,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 ### INDICATEUR 2.4 Frais généraux rapportés aux dépenses totales
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Action audiovisuelle extérieure Programme n° 115 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2209,7 +2133,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 89 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2236,7 +2159,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Action audiovisuelle extérieure Programme n° 115 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2252,7 +2174,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 91 -->
 
 <!-- tableau id=p091-t236 pages=91 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2270,7 +2191,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Action audiovisuelle extérieure Programme n° 115 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2301,7 +2221,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 93 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2315,7 +2234,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Action audiovisuelle extérieure Programme n° 115 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2334,7 +2252,6 @@ La chaîne française d’information internationale France 24 offre à un publi
 Radio France Internationale est chargée de contribuer à la diffusion de la culture française, par la conception et la programmation d’émissions de radio en français ou en langue étrangère destinées aux auditoires étrangers ainsi qu’aux Français résidant à l’étranger. Cette société assure une mission d’information relative à l’actualité française, francophone, européenne et internationale. La radio diffuse essentiellement de l’information, des magasines d’actualité et des programmes musicaux.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 95 -->
 
 ### TV5MONDE
 
@@ -2353,7 +2270,6 @@ Cette radio bilingue franco-marocaine diffuse au Maroc et en Algérie des progra
 ACTION n° 01 : Action audiovisuelle extérieure
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2402,7 +2318,6 @@ Commentaires techniques
 - Institut : TNS Sofres, sur commande de France 24
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 97 -->
 
 - Source des résultats 2009 : sondages effectués en janvier 2009 pour le Sénégal, la Côte d’Ivoire, le Gabon, le Maroc, l’Algérie et la Tunisie et novembre 2009 pour l’Egypte - Méthodologie : les études ont été réalisées auprès d’un panel global de 100 leaders d’opinion par pays (cadres d’entreprise, élus et hauts fonctionnaires, journalistes, universitaires, artistes et intellectuels).
 
@@ -2448,7 +2363,6 @@ Précisions méthodologiques Le pourcentage de notoriété totale est obtenu en 
 Précisions méthodologiques Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque TV5MONDE, ne serait-ce que de nom, par le nombre total de personnes interrogées. Pour l’Afrique francophone les chiffres proviennent d’Africascope, sauf pour Kinshasa 2007 (institut IMMAR). Sources des données : Afrique :TNS Sofres/Africascope, Europe : EMS.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 1.2 : Nombre de visiteurs uniques du ou des sites Internet
 
@@ -2489,7 +2403,6 @@ En Afrique francophone, France 24 progresse sur sa cible des leaders d’opinion
 Au Maghreb, la notoriété de France 24 auprès des leaders d’opinion a progressé de 8 points en moyenne entre 2008 et 2009, et son audience mensuelle a augmenté de 10 points en moyenne.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 99 -->
 
 Autres résultats d’audience pour 2009 – France 24
 
@@ -2523,7 +2436,6 @@ A Bamako, l’audience de TV5MONDE a progressé de 39,3% à 48,8% en mesure cumu
 En Algérie, l’étude de référence nationale pour l’audience TV crédite TV5MONDE d’une audience cumulée hebdomadaire en progression de 2,2 points soit +320 000 téléspectateurs entre janvier – juin 2008 et janvier – juin 2009. Son audience progresse pour la seconde année consécutive tandis que les autres chaînes francophones poursuivent leur recul (consécutif en partie à l’arrêt de TPS). Seulement 1,5 point la sépare désormais de M6 et 5 points de TF1 (source : IMMAR Panel TV).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### NOMBRE DE VISITEURS UNIQUES DU OU DES SITES INTERNET
 
@@ -2546,7 +2458,6 @@ Pour sa première année (lancement en avril 2009), le site mobile m.tv5monde.co
 A noter parmi les progressions d’audience : la rubrique info a enregistré près de 10 millions de visites en 2009 soit une augmentation de +8% par rapport à 2008. La rubrique « Apprendre et Enseigner » compte pour l’année 2009 plus de 2 millions de visites, soit une progression de +9% par rapport à 2008 et +11% en pages vues. Les « Jeux et divertissement » voient leurs visites augmenter de 7% entre 2008 et 2009 pour atteindre cette année les 5,5 millions de visites. La « Jeunesse » enregistre +7% de visites en 2009 et +9% de pages vues.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 101 -->
 
 ### OBJECTIF n° 2 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -2592,7 +2503,6 @@ Commentaires techniques
 La masse salariale prend en compte le total des salaires, des indemnités, des primes et des charges sociales correspondantes, ainsi que les provisions pour congés payés, RTT, etc. et les cotisations sociales. La masse salariale correspond donc aux charges enregistrées dans les comptes généraux 64. Ce ratio rapporte la masse salariale aux  charges d’exploitation. Cet indicateur ne prend pas en compte en 2009 les coûts liés aux restructurations sur l’ensemble des filiales composant l’AEF (réorganisation des Directions Générales, coût du plan social et de modernisation de RFI).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 <!-- tableau id=p102-t130 pages=102 -->
 - **Titre** : Indicateur de contexte 2-2-1 : Part de l’emploi non permanent dans l’emploi total
@@ -2648,7 +2558,6 @@ Commentaires techniques
 Le montant des frais généraux comprend les charges suivantes : loyers et charges locatives, communication institutionnelle, frais de gestion, taxes et contributions, coûts des fonctions supports et de la direction générale.etc…. Le ratio présenté par l’indicateur est égal au montant des frais généraux rapporté aux dépenses totales. Cet indicateur ne prend pas en compte en 2009 des coûts liés aux restructurations sur l’ensemble des filiales composant l’AEF. Sources des données : Audiovisuel Extérieur de la France, France 24, RFI et TV5 Monde
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 103 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2675,7 +2584,6 @@ Concernant RFI, l’évolution du ratio masse salariale / charges d’exploitati
 TV5MONDE maîtrise l'évolution de la masse salariale face aux dépenses de la chaîne; ce ratio est en baisse par rapport à 2008.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 La part des emplois non permanents de TV5MONDE progresse en 2009, pour trois raisons :
 
@@ -2698,7 +2606,6 @@ L’amélioration de ce ratio, concernant France 24 et RFI, traduit la gestion r
 Le ratio des frais généraux de TV5MONDE présente une légère progression en raison principalement de l’augmentation des loyers indexés sur l’indice du coût à la construction (+8,85%), mais aussi de la forte augmentation des taxes foncières (+46%). Pour rappel, TV5 Monde avait bénéficié en 2007 d’une franchise de loyers de 6 mois et d’un partage des coûts de fonctionnement avec CFI consécutifs à la Présidence commune (facteurs non reconductibles à compter de 2008).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 105 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2719,7 +2626,6 @@ Le ratio des frais généraux de TV5MONDE présente une légère progression en 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p106-t180 pages=106 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2754,7 +2660,6 @@ Le ratio des frais généraux de TV5MONDE présente une légère progression en 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 107 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2793,7 +2698,6 @@ Dans le cadre de la réforme de l’audiovisuel extérieur de la France, de nouv
 En 2009, France 24 a continué à imposer sa marque et à accroître son audience dans un univers concurrentiel de plus en plus compétitif et recense 19 millions de téléspectateurs par semaine dont 6,1 millions sur sa cible stratégique, les leaders d’opinion.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 L’année 2009 a été marquée par la mise en œuvre d’une nouvelle phase de développement éditorial de France 24 :
 
@@ -2830,7 +2734,6 @@ RFI a continué le développement d’ORDISPACE (équipement permettant à des r
 Enfin, sur l'ensemble des villes sondées au cours de l'année 2009, toutes montrent une évolution favorable des audiences par rapport à 2008 à l'exception de deux d’entre elles, Cotonou et Kinshasa.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 109 -->
 
 ### 4 - L’activité de TV5MONDE en 2009 : une mise en œuvre active du plan stratégique de la chaîne
 
@@ -2863,7 +2766,6 @@ Les sites de TV5MONDE ont comptabilisé, en 2009, 57,8 millions de visites, soit
 L’année 2009 a donné naissance à de nouvelles synergies, approuvées par le CA de TV5MONDE, avec les autres entités de l’Audiovisuel Extérieur de la France : RFI et France 24. Les principales concernent les études d’audience, permettant d’élargir le périmètre des études à budget constant, la météo sur Internet, et la distribution en Asie, TV5MONDE ayant reçu mandat, via son bureau de Hong Kong, de distribuer France 24 dans cette zone.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### Renforcement de l’identité des contenus
 
@@ -2892,7 +2794,6 @@ La chaîne a vu la presse internationale se mobiliser autour de ses opérations 
 En 2009, la CIRT a poursuivi son soutien à la radio franco marocaine Médi1, en mettant à disposition de la radio 19 journalistes francophones, afin d’assurer la diffusion en langue française de 50% de la grille de programmes de Médi1.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 111 -->
 
 ### LA SITUATION FINANCIÈRE
 
@@ -2948,7 +2849,6 @@ France 24 affiche un résultat net positif en 2009 d’un montant de 65 K€.
 L’ensemble des critères de la convention de subvention a été respecté en 2009.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### 3 - La situation financière de RFI en 2009 : une situation financière assainie mais toujours déficitaire
 
@@ -2981,7 +2881,6 @@ Le compte de résultat prévisionnel ci-dessous, consolidé pour l’ensemble du
 Le résultat net du groupe de l’AEF à fin décembre 2009 se monterait provisoirement à hauteur d’une perte de l’ordre de -28 M€. Ce résultat tient compte à fin 2009, du coût du PSE de RFI pour un montant global de l’ordre de -40,9 M€, encore à expertiser, et dont l’État a déjà financé à fin 2009 9,9 M€. Hors coût de ce plan, le déficit serait de -2,4 M€, imputable au retard pris sur la mise en œuvre du plan global de modernisation de RFI qui n’a pas pu intervenir en 2009, les autres sociétés étant à l’équilibre.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 113 -->
 
 <!-- tableau id=p113-t183 pages=113 -->
 - **Titre** : AUDIOVISUEL EXTERIEUR DE LA France COMPTE DE RESULTAT 2009 Détail par Société PROVISOIRE

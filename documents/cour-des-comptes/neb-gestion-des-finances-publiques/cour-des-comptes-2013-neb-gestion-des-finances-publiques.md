@@ -122,7 +122,6 @@ MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMA
 [^2]: 2 Ce décret a permis aux agents ayant débuté leur carrière à 18 et 19 ans de partir en retraite avant d’atteindre l’âge légal.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 -un nombre plus élevé que prévu de départs à la retraite qui a conduit la DGFIP à recruter davantage que la prévision, sans véritable examen préalable de solutions alternatives (rationalisation de l’organisation des services, etc.), ni motivation explicite de cette orientation (les recutements n’ayant pas été modulés mais concentrés sur la seule catégorie C), alors même que le cadrage 2013 en termes de réductions d’emplois était moins contraint que les années précédentes ; l’opportunité que constituait l’augmentation des départs à la retraite, intervenue notamment à la suite de la réforme des retraites de 2012, aurait dû être mise à profit pour durcir, en cours d’année, les objectifs fixés en matière de suppression d’emplois, et ainsi réduire encore davantage les dépenses de titre 2 ;
 
@@ -165,7 +164,6 @@ Les recommandations de 2012
 Au titre de son contrôle sur l’exécution budgétaire 2012, la Cour a formulé trois recommandations. Elle renouvelle deux d’entre elles, la troisième étant devenue sans objet.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Appréciation d’ensemble sur l’exécution 2013
 
@@ -208,7 +206,6 @@ Elle se compose de six programmes qui peuvent être classés en deux grandes cat
 [^4]: 4 Le programme 218 supporte les crédits des directions et services suivants : cabinets ministériels, bureau des cabinets, secrétariat général, médiateur des ministères économiques et financiers, haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’Etat (APIE), TRACFIN, service des achats de l’Etat (SAE), inspection générale des finances (IGF), contrôle général économique et financier (CGEFI), direction des affaires juridiques (DAJ), service commun des laboratoires (SCL).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - le programme 309 - Entretien des bâtiments de l’Etat retrace, sous la responsabilité du service France Domaine de la DGFIP, les crédits d’entretien lourd des bâtiments appartenant à l’Etat et occupés par des services de l’Etat ;
 
@@ -221,7 +218,6 @@ Le pilotage de la masse salariale représente le principal enjeu de la mission, 
 [^5]: 5 Le programme 221 supporte les crédits des directions et services suivants : direction du budget, agence pour l'informatique financière de l'État (AIFE), opérateur national de paye (ONP), direction générale de l’administration et de la fonction publique (DGAFP), autorité de régulation des jeux en ligne (ARJEL). 6 En 2013, 137 ETPT étaient affectés à la DGME, dont les crédits de paiement s’établissaient à 47,6 M€ (source : PAP 2013).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 11 -->
 
 ### II - Les dépenses de l’exercice et la gestion des crédits
 
@@ -253,7 +249,6 @@ En 2013, l’exécution des dépenses de la mission GFPRH est restée contenue d
 Tous les programmes de la mission ont respecté les crédits de la LFI, à l’exception du programme 302. Ce dernier a dépassé l’enveloppe initiale tant en AE (+ 4,4 M€) qu’en CP (+ 0,5 M€).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### 2 - Des dépenses en légère diminution par rapport à 2012, malgré la hausse de la masse salariale
 
@@ -285,7 +280,6 @@ A périmètre constant7, la consommation totale des crédits de la mission a ét
 La loi de finances pour 2013 prévoyait 2 198 suppressions d’emplois pour la mission. Il s’agit d’un volume en retrait des exercices précédents : - 1,61 % de l’effectif au 1er janvier 2013, contre - 2,17 % en 2011. 7 Les chiffres 2012 ont été retraités pour exclure les crédits de la DGME, dans la mesure où cette dernière a été rattachée, en 2013, à la mission Direction de l’action du gouvernement.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 13 -->
 
 Cette évolution tient principalement au schéma d’emploi des deux principaux programmes de la mission :
 
@@ -300,7 +294,6 @@ Alors qu’en 2012 le nombre prévisionnel de départs à la retraite au niveau 
 [^8]: 8 Autrement appelée « taxe poids-lourds » (TPL), ou « éco-taxe ». 9 130 agents administratifs pour le service national TPL à Metz et 170 agents de la branche de la surveillance. 10 4 483 départs prévus contre 4 108 départs réalisés.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t189 pages=14 -->
 - **Titre** : Prévisions de départs à la retraite pour la mission GFPRH
@@ -325,7 +318,6 @@ S’agissant de la DGDDI, le nombre de départs à la retraite était initialeme
 [^11]: 11 Les données 2012 et 2013 sont à périmètre constant, c’est-à-dire hors DGME. 12 Ce décret a permis aux agents ayant débuté leur carrière à 18 et 19 ans de partir en retraite avant d’atteindre l’âge légal.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 15 -->
 
 Sans méconnaître que l’estimation précise des flux de départs, qui repose sur le travail concerté des services budgétaires et des services de ressources humaines des directions, est aujourd’hui rendue plus difficile par l’évolution de la législation sur les retraites ainsi que par l’évolution des statuts au sein des ministères économiques et financiers – tous éléments qui rendent plus incertaines les projections à partir des départs constatés les années précédentes – cette importante divergence de prévisions entre la DGFIP et la DGDDI concernant le nombre de départs à la retraite est difficilement explicable, dans la mesure où il s’agit de deux directions à réseaux, relevant d’une même mission. Il est regrettable qu’il n’y ait pas eu d’harmonisation des méthodes de prévisions sous l’égide du secrétaire général dans la mesure où la fiabilité des prévisions de départs constitue une condition essentielle de la solidité de la budgétisation des crédits de titre 2.
 
@@ -353,7 +345,6 @@ La budgétisation du programme 302 est apparue dès le début de l’exercice 20
 [^13]: 13 Le socle d’exécution (n-1) correspond à la prévision d’exécution en (n-1) de la masse salariale hors CAS Pensions. Cette prévision est faite dans le PLF (n) et sert à calculer la masse salariale prévisionnelle de l’année (n), compte tenu des effets de périmètre, des mesures nouvelles et des mesures non reconductibles.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le CBCM avait identifié le risque pesant sur l’exécution du titre 2 de la DGDDI dès le début de l’année 2013. Il a rendu, le 6 mars 2013, dans le cadre de l’examen des documents prévisionnels de gestion, un avis défavorable sur le programme 30214. Il a également appelé l’attention, dans son visa sur les documents prévisionnels de gestion des crédits de titre 2 du ministère de l’économie et des finances, sur la situation dégradée de la DGDDI en titre 2, cette dernière ne paraissant pas en mesure « de mettre en place un dispositif d’auto-assurance » et devant donc « faire l’objet d’un suivi particulièrement vigilant ».
 
@@ -370,7 +361,6 @@ Contrairement aux deux années précédentes, la mission n’a pas eu besoin, en
 [^14]: 14 Le CBCM a souligné, dans son avis, « qu’avant même la prise en compte du surgel, le programme 302 n’apparaissait d’ores et déjà pas soutenable, tant en crédits de titre 2 qu’en crédits hors titre 2 ».
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 17 -->
 
 <!-- tableau id=p017-t192 pages=17 -->
 - **Titre** : Prévisions et exécution du titre 2 de la mission GFPRH15
@@ -389,7 +379,6 @@ Une partie de la sous-exécution des crédits de titre 2 s’explique par l’an
 [^15]: 15 Les chiffres 2012 ont été retraités pour exclure les crédits de la DGME.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t185 pages=18 -->
 - **Titre** : Exécution 2013 du titre 2
@@ -423,7 +412,6 @@ La sous-exécution des crédits de titre 2 du programme 156, qui s’explique la
 [^16]: 16 En vertu du principe d’auto-assurance posé par la loi du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017, les dépassements sur un programme doivent être gagés par des économies sur la mission au cours de l’année concernée.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 19 -->
 
 ##### 2 - Une gestion des crédits hors titre 2 rendue complexe par les gels du début d’année
 
@@ -452,7 +440,6 @@ Les gestionnaires soulignent la forte contrainte exercée en 2013 sur les dépen
 [^17]: 17 Décret du 9 décembre 2013 portant virement de crédits au profit du programme 302.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### III - Les grandes composantes de la dépense
 
@@ -481,7 +468,6 @@ En 2013, l’exécution est inférieure à la quote-part de la mission dans le p
 [^18]: 18 Le plafond d’emplois, comme le schéma d’emplois, est un objectif ministériel. Sa répartition par programme et par mission est indicative. 19 Equivalent temps plein travaillé.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
 <!-- tableau id=p021-t215 pages=21 -->
 - **Titre** : Plafond d'emploi, écart relatif au nombre d'ETPT autorisé
@@ -518,7 +504,6 @@ Prévision et réalisation du schéma d’emplois
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En revanche, la mission n’a pas respecté l’objectif de réduction d’emplois de la DGDDI corrigé en cours d’année conformément à la lettre de cadrage du Premier ministre du 8 mars 201320 (- 144 ETP au lieu de – 61 ETP en LFI21).
 
@@ -527,7 +512,6 @@ Pour le programme 156, la DGFIP a respecté la cible de suppressions d’emplois
 [^20]: 20 La lettre de cadrage concernant le budget 2014 adressée au ministre de l’économie et des finances lui demande de « veiller à ce que les retards qui seraient constatés sur la réalisation des schémas d’emplois de 2012 soient rattrapés en 2013 ». 21 L’objectif de réduction d’emplois de la Douane a été durci en cours d’année afin de combler la non-réalisation, en 2012, des objectifs de réduction d’emplois à hauteur de 83 ETP.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 23 -->
 
 Le bilan de l’exécution par le programme 302 de son objectif de suppressions d’emplois est moins favorable. En LFI, la réduction du nombre des emplois de ce programme était limitée à 61 ETP, compte tenu de la création de 300 emplois au titre de la mise en place de la taxe nationale sur les véhicules de transport de marchandises. Cependant, la demande du Premier ministre de rattraper sur 2013 les retards sur la réalisation des schémas d’emplois de 2012 a porté l’objectif de réduction d’emplois de la Douane à 144 ETP, en raison de la sous-exécution de son schéma d’emploi en 2012 (83 ETP). Au surplus, les prévisions de départ en retraite pour 2013 se sont avérées rapidement trop élevées23. Ces difficultés se sont trouvées amplifiées par une réduction des autres départs attendus. Elles ont amené le CBCM à émettre un avis défavorable sur le document prévisionnel de gestion des crédits et des emplois du programme 302.
 
@@ -540,7 +524,6 @@ Les programmes 218 et 221 n’ont pas respecté le nombre de réductions d’emp
 [^22]: 22 En cas de départs à la retraite plus élevés que prévu, un tel objectif, s’il n’est pas durci en cours d’année, permet aux administrations concernées de recruter davantage que prévu alors qu’elles pourraient supprimer davantage d’emplois. 23 492 agents douaniers ont fait valoir leur droit à la retraite en 2013, au lieu d’une évaluation initiale de 660 ETP. S’agissant des autres départs, la prévision était de 274 (départs définitifs et non définitifs confondus) ; la réalisation est de 209 ETP. 24 La Douane a renoncé à 281 recrutements.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les réductions d’emplois réalisées ont été inférieures de 19 ETP par rapport aux prévisions pour le programme 218, alors même que les départs ont été plus importants que prévus (+ 44 ETP). Les objectifs de réductions d’emplois de ce programme sont sous-exécutés depuis trois exercices. En 2012, le nombre de membres de cabinets ministériels a été plus important que prévu. En 2013, les facteurs d’explication sont plus divers et tiennent à des aléas de gestion inhérents au programme (allers et retours d’agents du ministère détachés ou mis à disposition et transitant par ce programme support de l’administration centrale, rattachement de nombreuses petites structures au programme). Il est regrettable que ces aléas de gestion n’aient pas été mieux anticipés dans la programmation.
 
@@ -570,7 +553,6 @@ Entre 2012 et 2013, la masse salariale a progressé de 70 M€, ce qui est la r�
 ###### En 2013, comme en 2012, le titre 2 hors CAS Pensions est en retrait par rapport à l’exercice précédent (- 0,42 %). Les effectifs ont
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 25 -->
 
 diminué de 2 534 ETPT entre 2012 et 2013 (- 1,9 %) et le coût moyen (hors contribution au CAS Pensions) d’un ETPT a continué de progresser en 2013 (45 487 €), mais à un rythme moins rapide (+ 1,45 % après 1,7 % en 2012). Ce constat est, en partie, à relier avec la réduction sensible de l’enveloppe des mesures catégorielles de la mission entre 2012 et 2013, qui fait suite aux orientations du Premier ministre pour stabiliser en valeur les dépenses de personnel sur la période 2013-201525. Cette réduction serait d’environ 60 %, ce chiffre devant cependant être considéré davantage comme un ordre de grandeur compte tenu d’incertitudes méthodologiques sur la frontière entre les mesures catégorielles et les autres composantes de la masse salariale. Cette réduction a été largement appliquée à la DGFIP (-67 %). Elle est, en revanche, quasi nulle à la Douane (-9 %) en raison à la fois du non-respect des objectifs de réduction des emplois de ce programme en 2012 et 2013 (voir supra) et du coût des mesures prévues par les accords sur les retours catégoriels conclus avec les organisations syndicales en novembre 2008 et février 2012 (accords dits « de Montreuil 1 et 2 »).
 
@@ -583,7 +565,6 @@ Comme indiqué supra, la consommation de crédits du titre 2 par la mission GFPR
 [^25]: 25 Jusqu’en 2012, la moitié des économies liées aux suppressions d’emplois étaient consacrées au financement de mesures catégorielles. Or, la méthode de valorisation des économies liées aux suppressions d’emplois appliquée jusqu’au PLF 2012 au sein du ministère de l’économie et des finances était spécifique : elle conduisait à surévaluer les gains liés aux suppressions d’emplois. Depuis 2013, il n’existe plus de lien entre l’enveloppe des mesures catégorielles et les économies réalisées suite aux réductions d’effectifs. A compter de 2013, les modalités de valorisation de l’impact des suppressions d’emplois et du GVT négatif au sein du ministère de l’économie et des finances ont donc été alignées sur celles applicables aux autres administrations. Dans sa lettre de cadrage aux ministres de juin 2012, le Premier ministre avait fixé un objectif de réduction de 50 % des mesures catégorielles à horizon 2015. Cette orientation a été appliquée, dès 2013, au ministère de l’économie et des finances (lettre plafond du 31 juillet 2012), cette application anticipée pouvant être considérée comme une contrepartie du traitement plus favorable des années précédentes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Comme en 2012, ce programme a dû faire appel à des crédits supplémentaires pour assurer la soutenabilité de son budget. La Douane n’a pu assurer le paiement de ses dépenses de personnel que grâce à un virement de crédits du programme 156, d’un montant de 16,2 M€. Cette situation est paradoxale dans la mesure où, comme il a été indiqué supra, le nombre de réductions d’emplois en 2013 (- 109 ETP) est supérieur au schéma d’emploi initial de ce programme (- 61 ETP).
 
@@ -605,7 +586,6 @@ En tenant compte d’un solde de crédits de 2,6 M€ non consommés en fin d’
 L’insuffisance des crédits du titre 2 hors CAS s’explique principalement par l’impact d’un nombre moins élevé que prévu de départs à la retraite (GVT négatif moins élevé que prévu à hauteur de 4,6 M€ ; économies liées aux suppressions d’emplois inférieures de 1,8 M€ à la prévision, en dépit du dépassement de l’objectif initial) et par une sous-évaluation du solde d’exécution 2012 en programmation 2013 d’environ 3,1 M€, déduction faite des mesures exceptionnelles non reconductibles. Divers autres écarts expliquent l’insuffisance des crédits pour 0,8 M€. Le dépassement des contributions au CAS Pensions de 3,3 M€ par rapport aux crédits ouverts en LFI après correction technique en LFR témoigne également d’une mauvaise évaluation des besoins. Sans ignorer les difficultés liées à la présence dans les effectifs de cette administration de personnels à statuts diversifiés, singulièrement entre les branches de la surveillance et des opérations commerciales, ce constat invite, comme la Cour l’avait déjà noté en 2012, à une amélioration de la prévision et du pilotage de la masse salariale à la Douane26.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
 #### B - Des dépenses de fonctionnement et d’investissement en réduction27
 
@@ -629,7 +609,6 @@ En 2013, des gains d’efficience ont pu être trouvés grâce à la poursuite d
 Certains investissements, initialement prévus en 2013, ont dû être reportés sur 2014 ou annulés. Ces reports d’investissement 26 En 2013, la DGDDI a mis en place des actions visant à fiabiliser la prévision et le suivi de l’exécution de la masse salariale du programme 302 dont il est encore trop tôt pour évaluer l’impact : amélioration du calcul du socle d’exécution prévisionnel N ; modification des modalités de calcul des coûts moyens ; demandes de remboursement auprès des administrations bénéficiaires pour les personnels mis à disposition ; approfondissement des échanges d’information entre les bureaux RH et budgétaires de la Douane. 27 Les données présentées dans cette partie ont été retravaillées pour être à périmètre constant (c’est-à-dire en excluant les dépenses de la DGME, transférée à compter de la LFI 2013 auprès des services du Premier ministre). 28 Les dépenses de fonctionnement (titre 3), autres que la masse salariale, et les dépenses d’investissement (titre 5) peuvent difficilement faire l’objet d’une analyse séparée, en raison de ré-imputations budgétaires entre les deux titres correspondants en cours d’année.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 concernent plus particulièrement la fonction informatique. On peut citer à titre d’exemples : la ralentissement des dépenses de l’ONP et notamment la non-notification du marché SID29 dans le cadre des audits conduits sur le projet du SI-Paye (programme 221) ; l’annulation d’un projet dédié à l’organisation des réunions à distance de haute qualité, pour un montant de 0,23 M€ (programme 218) ; le décalage sur 2014 et 2015 d’un projet de téléphonie par internet (programme 218) ; le décalage partiel sur 2014 du passage en haute définition du centre de conférences Pierre Mendès-France des services centraux de Bercy (programme 218) ; le renoncement, comme en 2012, à l’acquisition d’une vedette garde-côte par la DGDDI, soit une économie de 5,2 M€ en AE et 1,18 M€ en CP (programme 302) ou encore, pour ce même programme, l’étalement du calendrier de déploiement de certains chantiers informatiques pourtant porteurs de gains d’efficience, tels que la télédéclaration et le télépaiement des impôts et taxes recouvrés par la DGDDI.
 
@@ -642,7 +621,6 @@ Cette amélioration provient en partie d’importantes annulations de crédits (
 [^29]: 29 SID : système d’information décisionnel. 30 La régionalisation a progressé en 2013 : les opérations relevant de la DGFIP et des services du ministère de la justice s’intègrent aux unités opérationnelles (UO) mutualisées des départements dans lesquels se situent les bâtiments entretenus ; s’agissant des opérations de la DGDDI, un dispositif transitoire reposant sur la création d’UO spécifiques « Douanes » sur les BOP régionaux siège des directions inter-régionales de la DGDDI a été retenu. 31 Information continue des RBOP sur les taux de consommation, renforcement du suivi et du dialogue de gestion avec les RBOP, réallocation dynamique des crédits en fonction des taux de consommation des BOP.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 29 -->
 
 #### C - Des dépenses d’intervention en diminution
 
@@ -671,7 +649,6 @@ Les opérateurs de la mission correspondent à six écoles de formation de fonct
 [^32]: 32 Ces opérateurs mobilisent une part significative des crédits du programme (33 % des CP consommés en 2013). 33 LFI 2013.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 1 - Les dispositifs de maîtrise de la dépense
 
@@ -688,7 +665,6 @@ La LPFP pour 2011-2014 retenait un objectif de diminution des effectifs des opé
 En 2013, les subventions aux IRA et à l’ENA se sont élevées à 66,8 M€ en 2013, en retrait de 11,5 % par rapport à leur niveau de 2010. Cette réduction sensible est, en partie, apparente. Elle tient à la mesure de surgel de 8,3 M€ qu’a subi le programme 148 en début d’année 2013 : le choix ayant été fait de préserver autant que possible les crédits d’action sociale interministérielle, le surgel a pu être absorbé en mettant à contribution les fonds de roulement des opérateurs à hauteur de 5,3 M€. En 2014, les crédits destinés aux opérateurs devraient s’établir à 72,5 M€, soit un montant légèrement inférieur à celui du RAP 2012 (73,5 M€). Sur la période 2011-2014, les crédits destinés aux opérateurs devraient baisser de près de 5 %, sous l’effet des économies réalisées sur les moyens de fonctionnement et sur l’emploi sous plafond des écoles.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 31 -->
 
 <!-- tableau id=p031-t198 pages=31 -->
 - **Titre** : Evolution des subventions versées aux opérateurs de la mission (en M€)
@@ -725,7 +701,6 @@ La Cour a estimé, dans le rapport sur l’exécution budgétaire 2011, que la d
 [^34]: 34 Source : Fascicule Voies et Moyens II joint au PLF 2014.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ### IV - Régularité, performance, soutenabilité budgétaires
 
@@ -746,7 +721,6 @@ La démarche de performance peut, par ailleurs, avoir un véritable impact pour 
 [^35]: 35 Parmi ces engagements figurent, par exemple, le taux de traitement des courriers en 15 jours ouvrés, le taux de traitement des courriels en 15 jours ouvrés, le taux d’appels aboutis en moins de 5 sonneries, etc.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 33 -->
 
 ##### 2 - La faiblesse persistante des indicateurs de performance
 
@@ -765,7 +739,6 @@ Les indicateurs de la mission gagneraient à davantage refléter, par-delà la d
 On peut enfin regretter l’insuffisante différenciation des indicateurs en fonction des différents niveaux concernés (mission, 36 L’action n°4 relative au dédouanement ne représente que 15,4 % des crédits de la DGDDI inscrits en PLF 2013 alors que l’action n°5 relative aux missions fiscales représente 26 ,2 % du total, et l’action n°1 relative à la lutte contre la fraude 28,1 %.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 programmes et BOP). Au sein de la mission GFPRH, l’indicateur de mission « taux de déclaration et de paiement des impôts » est ainsi repris, sans changement, comme indicateur du programme 156 et de ses BOP locaux.
 
@@ -784,7 +757,6 @@ Les cibles assignées à certains indicateurs sont parfois révisées. Ainsi, da
 [^37]: 37 Le taux d’intervention rapporte les coûts des différents métiers de la DGFIP aux masses financières que celle-ci est chargée de collecter. 38 La Cour a noté que cet indicateur pose des difficultés, notamment parce que l’augmentation des recettes fiscales (du fait de la conjoncture économique ou d’un changement de législation) fait mécaniquement baisser le ratio.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 35 -->
 
 \2013. En effet, l’incertitude liée à la conjoncture économique, voire des modifications dans l’organisation des systèmes d’information de la DGFIP, avaient conduit la DGFIP à fixer, dans le PAP 2013, des cibles 2015 prudentes et mesurées. La réalisation 2012 ayant été, dans certains cas, supérieure à la prévision, la cible 2015 a, in fine, été revue à la hausse dans le PAP 201439. A l’inverse, la cible de l’indicateur 1.1. « taux de reconnaissance des projets ou actions ministériels par le grand public » du programme 21840, régulièrement sous-exécutée en raison, selon le responsable de programme, de la forte diminution des crédits consacrés aux campagnes de communication, a été révisée à la baisse en cours d’année (56 % pour la prévision actualisée 2013 inscrite dans le PAP 2014, contre une cible de 66,6 % pour 2013 dans le PAP 2013).
 
@@ -793,7 +765,6 @@ Les cibles correspondent parfois davantage à des prolongements de tendance qu�
 Plusieurs indicateurs permettent difficilement d’évaluer la gestion menée. Ainsi, s’agissant du programme 218, certains indicateurs dépassent le seul champ de la mission GFPRH, ce qui ne facilite pas l’identification d’une performance spécifique du programme. C’est le cas, par exemple, de l’indicateur relatif à l’efficience de la gestion des ressources humaines42 qui concerne l’ensemble des agents du ministère de l’économie et des finances, et donc également les agents affectés à la mission Economie. Il en est de même pour les indicateurs relatifs à la fonction achat, à l’efficience bureautique et immobilière. Il n’existe pas de distinction nette entre ce qui relève de la performance de la mission, ce qui tient à la performance du ministère ou même, pour les politiques publiques interministérielles portées par la mission, ce qui est imputable à la performance globale de l’Etat. La clarification des responsabilités en 39 Ainsi, la cible 2015 du nombre de déclarations de revenus déposées en ligne a été révisée de 14 000 000 (PAP 2013) à 15 500 000 (PAP 2014), car plus de 12,8 millions de déclarations de revenus ont été déposées en ligne en 2012 (pour un objectif de 12,5 millions). 40 Cet indicateur mesure l’appropriation par les citoyens des chantiers portés par le ministère de l’économie et des finances et pour lesquels le service de la communication du secrétariat général réalise des opérations de communication. 41 Le résultat 2013 n’est pas encore disponible. 42 Ce ratio rapporte le nombre d’agents gestionnaires dans le domaine des RH au nombre d’agents gérés au sein des ministères économiques et financiers.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 matière de performance,  ponctuellement entamée dans les PAP 2013 et 2014, doit être poursuivie.
 
@@ -829,7 +800,6 @@ S’agissant du programme 302, le CBCM alerte, dans sa note du 31 décembre 2013
 [^43]: 43 S’agissant du programme 156, qui porte le volume le plus importante de « restes à payer », le solde des engagements non couverts par des paiements au 31/12/2013 concerne notamment des opérations immobilières (baux, opérations de rénovation, etc.), des opérations informatiques (frais de maintenance de logiciels et des matériels, des prestations informatiques, etc.) et des dépenses de fonctionnement courant (marchés à prix forfaitaires à tranches fermes, etc.).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 37 -->
 
 S’agissant du programme 309 Entretien des bâtiments de l’Etat, la réduction sensible de son enveloppe en LFI 2014 (- 26 % en AE et – 17 % en CP), alors même que ce programme avait été créé en 2009 pour sanctuariser les crédits destinés aux travaux d’entretien « lourd » à la charge du propriétaire, notamment de respect des normes de sécurité, conduira mécaniquement soit à reporter certaines opérations, soit à les faire supporter par des programmes ministériels. L’enveloppe d’AE prévue en LFI 2014 (159 M€) ne représente que 0,6 % de la valeur du parc d’immeubles de bureau de l’Etat44. Même si cette enveloppe était intégralement consacrée au financement de travaux dits « lourds », de mise en conformité des immeubles avec des réglementations nouvelles (hygiène, sécurité des biens et des personnes, etc.) ou de remise en état suite à une dégradation continue d’un bien, le ratio entretien lourd/m²45 serait inférieur aux pratiques du secteur. Or, une dégradation du patrimoine immobilier de l’Etat peut impliquer, à moyen terme, des dépenses supplémentaires. Il convient donc de veiller, dans la programmation pluriannuelle des crédits du programme 309, à la prise en compte du maintien de la valeur de ce patrimoine.
 
@@ -838,7 +808,6 @@ La loi n° 2012-347 du 12 mars 2012 relative à l’accès à l’emploi titulai
 [^44]: 44 Le parc immobilier non spécifique de l’Etat, inscrit au bilan de l’Etat pour une valeur de 51,2 Md€, est constitué pour près de la moitié d’immeubles de bureaux (soit une valeur d’environ 25,6 Md€). Pour être financées sur le programme 309, les dépenses d’entretien lourd doivent concerner les immeubles contrôlés par l’Etat, et prioritairement ceux assujettis à loyer budgétaire (immeubles propriété de l’Etat, constitués majoritairement de bureaux et occupés par des services de l’Etat). 45 Environ 7,15 €/m², sur la base d’une surface du périmètre prioritaire du programme 309 de 22,2 Mm² SHON (surface hors œuvre nette).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### 3 - L’enjeu de l’évolution de la masse salariale
 
@@ -855,7 +824,6 @@ La Cour avait formulé dans son rapport sur l’exécution 2011 quinze recommand
 [^46]: 46 371 agents sont concernés, dont une large majorité de contractuels de catégorie C. 47 L’effet report sur 2015 est évalué à 2,1 M€. 48 Les promotions inter-catégorielles, soit les promotions exceptionnelles de C en B et de B en A s’ajoutant aux possibilités statutaires pour le passage aux corps supérieurs, qui sont financées sur l’enveloppe des mesures catégorielles nouvelles, ont baissé en 2013, au niveau de l’ensemble du ministère, de 40 % par rapport au volume des promotions autorisées au titre de la période 2012. Ceci explique en partie la baisse de l'enveloppe de mesures catégorielles au niveau de la mission en 2013. S’agissant des promotions intra-catégorielles, soit les promotions réalisées à l’intérieur des corps de catégories C, B et A, qui sont comptabilisées au niveau du glissement vieillesse-technicité (GVT) par la direction du budget et non sur l’enveloppe des mesures catégorielles nouvelles, les taux dits « pro-pro », fixant dans un arrêté le rapport entre le nombre de promus et celui de promouvables, sont, pour certains corps, en baisse en 2013 par rapport à 2012.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 39 -->
 
 \1. Transférer aux services du Premier ministre les dépenses de sécurité dans le secteur des communications électroniques.
 
@@ -878,7 +846,6 @@ Au titre de son contrôle sur l’exécution budgétaire 2012, la Cour a formul�
 [^49]: 49 Le solde des CP inscrits en LFI 2014 a vocation à apurer les restes à payer (à hauteur d’environ 90 M€).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La qualité des prévisions de départs s’est améliorée dans le cadre de la programmation et de l’exécution 2013. Il reste cependant des marges substantielles de progrès, en particulier s’agissant de certains programmes de la mission. Il est souhaitable de conférer, à cette fin, une fonction d’harmonisation des méthodes au secrétariat général.
 

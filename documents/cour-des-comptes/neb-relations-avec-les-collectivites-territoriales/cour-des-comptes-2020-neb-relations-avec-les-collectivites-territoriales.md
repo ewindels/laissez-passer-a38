@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 1 -->
 
 # Mission Relations avec les collectivités territoriales
 
@@ -31,14 +30,12 @@ errata: []
 # 2020
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Avant-propos
 
 En application des dispositions des articles L. 143-1 et L. 143-4 du code des juridictions financières, la Cour rend publiques ses observations et ses recommandations, au terme d’une procédure contradictoire qui permet aux représentants des organismes et des administrations contrôlées, aux autorités directement concernées, notamment si elles exercent une tutelle, ainsi qu’aux personnes éventuellement mises en cause de faire connaître leur analyse.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 3 -->
 
 ## Mission Relations avec les collectivités territoriales
 
@@ -49,7 +46,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 ##### Graphique n° 1 : Mission Relations avec les collectivités territoriales - exécution 2020 (CP, en M€)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -68,7 +64,6 @@ Les dépenses de la mission Relations avec les collectivités territoriales se s
 Source : Cour des comptes
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 5 -->
 
 La dynamique observée sur les AE en 2020, qui ne concerne que le programme 119 (+ 590 M€), résulte principalement de deux dispositifs créés en réponse à la crise sanitaire : la dotation de soutien à l’investissement local (DSIL) exceptionnelle (+ 571 M€) et le concours exceptionnel pour l’achat de masques (+ 134 M€). Les dotations d’investissement de droit commun ont pour leur part été sous-exécutées, principalement en raison de l’absence de dégel sur ces lignes, à l’inverse de l’année 2019.
 
@@ -87,7 +82,6 @@ Annoncé au premier semestre 2020, le remboursement à hauteur de 50 % des achat
 [^1]: 1 Mobilisés par fongibilité, puisqu’aucun CP n’était ouvert pour la DSIL exceptionnelle en 2020.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 En définitive, 134 M€ AE et 129 M€ de CP ont été consommés en 2020 au titre de cette contribution. Selon la direction générale des collectivités locales (DGCL), le montant total des demandes de remboursement éligibles pourrait atteindre 228 M€, ce qui correspondrait à un besoin de financement de 13 M€ en AE et 93 M€ en CP non couverts par les crédits ouverts en LFI pour 2021.
 
@@ -137,7 +131,6 @@ Source : Cour des comptes
 Dans sa note d’exécution budgétaire 2019, la Cour constatait la hausse des restes à payer et recommandait de veiller à la fiabilité des prévisions de besoins de crédits de paiement. Si des efforts ont été entrepris pour la fiabilisation des échéanciers, l’importance des restes à payer et leur accentuation par la DSIL exceptionnelle conduisent à recommander de nouveau une poursuite des efforts de prévision des besoins de crédit de paiement de ces dotations afin de garantir leur soutenabilité.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 7 -->
 
 ##### Des montants modestes au regard de l’ensemble des transferts de l’État aux collectivités, la nécessité d’une vision d’ensemble de ces financements
 
@@ -152,7 +145,6 @@ Comme le recommande ce rapport, à cadre constitutionnel constant, il serait pos
 [^2]: 2 Les données en rouge dans la présente note reposent sur des estimations provisoires, en l’attente de la communication des données définitives par la direction du budget. 3 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance. La Documentation française, novembre 2020, 159 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -167,7 +159,6 @@ Projet de recommandation n° 4 (réitérée) : Regrouper les crédits de fonctio
 Projet de recommandation n° 5 (reformulée) : Supprimer le taux réduit de 10 % de TVA applicable aux prestations de déneigement des voies publiques rattachées à un service public de voirie communale. (DGFiP)
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 9 -->
 
 ## Sommaire
 
@@ -186,7 +177,6 @@ Introduction ...................................................................
 3.1 La poursuite de la progression des transferts financiers de l’État aux collectivités en 2020 ............................................ 44 3.2 La nécessité d’une vision globale des modalités de financement des collectivités territoriales ............................ 51
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 11 -->
 
 ## Introduction
 
@@ -213,7 +203,6 @@ Source : Cour des comptes – Données DGCL
 Les dépenses de la mission Relations avec les collectivités territoriales se sont élevées à 4 411 M€ en AE et 3 618 M€ en CP en 2020, soit respectivement 14,7 % (+ 565 M€) et 5,2 % (+ 178 M€) de plus qu’en 2019.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Cette dynamique, qui ne concerne que le programme 119, résulte principalement des mesures exceptionnelles de soutien aux collectivités en réponse à la crise sanitaire et économique.
 
@@ -222,7 +211,6 @@ En particulier, la création d’une dotation de soutien à l’investissement l
 Par ailleurs, 134 M€ AE et 129 M€ de CP ont été consommés en 2020 au titre du dispositif de la contribution aux achats de masques des collectivités et le fonds de stabilisation des départements a été réactivé à hauteur de 200 M€ en AE=CP, dont 85 M€ reportés sur 2021.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 13 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -253,7 +241,6 @@ Une partie des crédits relatifs aux systèmes d’information de la DGCL – so
 La dotation globale de compensation versée à la Polynésie française au titre des services et établissements publics transférés a également été majorée de 0,9 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 1.1.2 Une hypothèse d’évolution tendancielle modérée
 
@@ -272,7 +259,6 @@ La dotation de soutien à l’investissement des départements (DSID) représent
 [^4]: 4 Soit 1 046 M€ pour la DETR, 570 M€ pour la DSIL, 150 M€ pour la DPV.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 15 -->
 
 Concernant le programme 122, la variation tendancielle est estimée à - 75 M€ en CP par rapport à la LFI pour 2019. Deux lignes budgétaires expliquent cette variation.
 
@@ -289,7 +275,6 @@ Une dotation de protection fonctionnelle a ainsi été créée sur le programme 
 Par ailleurs, la dotation Natura 2000 inscrite au programme 119 a été étendue aux communes couvertes par un parc national ou un parc naturel marin et abondée de 5 M€ (AE=CP). Cette hausse a été gagée par une diminution du même montant de la dotation globale de fonctionnement (DGF) (cf. NEB 2020 relative aux prélèvements sur recettes au profit des collectivités territoriales).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### 1.2 Des crédits sensiblement abondés en lois de finances rectificatives au titre des mesures de soutien
 
@@ -304,7 +289,6 @@ Source : Cour des comptes
 En 2020, le taux de la réserve de précaution initiale sur les crédits de la mission Relations avec les collectivités territoriales a été fixée à 4 %, soit 193,2 M€ en AE et 133,6 M€ en CP, contre 3 % en 2019.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 17 -->
 
 Ce taux de 4 % a été appliqué à l’ensemble des crédits à l’exception de la part de la dotation de soutien à l’investissement local (DSIL) consacrée au Grand plan d’investissement, qui n’a pas fait l’objet de mise en réserve5, et du fonds de soutien à la collectivité de Saint-Martin du programme 122 (50 M€ en AE, aucun CP), qui a fait l’objet d’une mise en réserve intégrale afin de provisionner toute demande de la collectivité dans le cadre de la reconstruction à la suite de l’ouragan Irma.
 
@@ -333,7 +317,6 @@ Dans sa note d’exécution budgétaire de 2019, la Cour réitérait sa recomman
 [^5]: 5 Conformément à la circulaire du Premier ministre du 3 janvier 2018. 6 Avis du 10 février 2020 sur la programmation initiale pour 2020 des crédits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Bien qu’elle recueille de nouveau l’accord de la DGCL et de la direction du budget, pour le document de répartition initiale des crédits et des emplois (DRICE) et la programmation 2021, la réserve de précaution est toujours calculée sur une assiette incluant les dotations juridiquement dues aux collectivités. En l’absence de mise en œuvre, la recommandation est donc maintenue.
 
@@ -359,7 +342,6 @@ Les montants les plus significatifs portent sur le programme 122. Ainsi, 13,8 M�
 Le fonds de soutien à la collectivité de Saint-Martin a donné lieu au report de 8,9 M€ en AE=CP, soit le solde de l’avenant 2019 au protocole financier négocié entre l’État et la collectivité pour la reconstruction après l’ouragan Irma. En effet, sur les 25 M€ prévus par le protocole, 16,1 M€ ont été versés en 2019 sur la base d’une évaluation menée par l’Agence française de développement.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 19 -->
 
 Ces deux reports représentent 95 % (AE) et 92 % (CP) du total des crédits de la mission, reportés sur 2020.
 
@@ -376,7 +358,6 @@ La crise sanitaire a conduit à majorer les crédits de la mission Relations ave
 Si les mesures liées à la crise sanitaire ne portent que sur le programme 119, les aléas climatiques ont toutefois conduit à abonder le programme 122 à la marge.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t192 pages=20 -->
 - **Titre** : Tableau n° 5 : Crédits ouverts en lois de finances rectificatives
@@ -404,7 +385,6 @@ La loi a également créé un concours exceptionnel à l’achat des masques pou
 [^7]: 7 Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020. 8 Loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020. 9 Créé par la loi de finances initiale pour 2019, le fonds de stabilisation des départements est un dispositif vertical de soutien aux départements de métropole et d'outre-mer connaissant une situation financière dégradée au regard des charges induites par le financement des allocations individuelles de solidarité. L’article 261 de la loi de finances initiale pour 2019 précisait les modalités de répartition de ce fonds, créé pour les années 2019 à 2021 et doté, selon ce même article, de 115 M€ par an.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 21 -->
 
 Premier ministre en début de crise et dont les conditions de mise en œuvre avaient été précisées par une instruction du 6 mai 2020.
 
@@ -429,7 +409,6 @@ Le programme 122 a fait l’objet d’une attribution de produit par arrêté du
 [^10]: 10 Deuxième tamponné de dégel, daté du 16 novembre 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Des transferts sortants de crédits en gestion ont été réalisés depuis la ligne Dotations outre-mer à hauteur de 0,6 M€ en AE=CP vers le programme Infrastructures et services de transports du ministère de la transition écologique et solidaire, destinés au financement de la restitution des crédits transférés à hauteur des deux tiers en raison du report de transfert des trois aérodromes à la Polynésie française à compter du 1er octobre 2020.
 
@@ -440,7 +419,6 @@ Des transferts ont également eu lieu depuis la ligne Administration de la DGCL 
 Les crédits de la mission Relations avec les collectivités territoriales ont été consommés à hauteur de 4 411 M€ en AE et 3 618 M€ en CP, soit respectivement 86 % et 97 % des crédits disponibles.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 23 -->
 
 <!-- tableau id=p023-t204 pages=23 -->
 - **Titre** : Tableau n° 6 : Consommation des crédits de la mission Relations avec les collectivités territoriales
@@ -472,7 +450,6 @@ Les sous-consommations d’AE ont également porté sur la dotation de solidarit
 [^11]: 11 Les montants d’AE affectés aux dotations à l’investissement « historiques » (DETR, DSIL, DPV, DSID) ont été consommés dans leur quasi-intégralité en 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les 131 M€ de sous-consommation de crédits de paiement portent principalement sur le fonds de stabilisation des départements précédemment mentionné (85 M€), la DSEC (20 M€) et dans une moindre mesure, sur la dotation frais de garde issue de la loi Engagement et proximité (7 M€), la contribution aux achats de masques (6 M€) et la DPV (6 M€).
 
@@ -483,7 +460,6 @@ Selon la DGCL, la crise sanitaire et plus particulièrement le confinement ont p
 L’exécution des crédits de la mission Relations avec les collectivités territoriales s’est élevée à 4,41 Md€ en AE et 3,62 Md€ en CP, soit respectivement 14,7 % (+ 565 M€) et 5,2 % (+ 178 M€) de plus qu’en 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 25 -->
 
 ##### Graphique n° 5 : Exécution 2016-2020 (Md€)
 
@@ -496,7 +472,6 @@ Les dotations d’investissement de droit commun (DETR, DSIL, DSID) ont pour leu
 S’agissant du programme 122, la consommation d’AE diminue de 25 M€. Cette progression s’explique d’une part par la non consommation du fonds exceptionnel de soutien à la collectivité de Saint-Martin (- 16 M€), d’autre part par la baisse de 7 M€ en AE de la dotation de solidarité évènements climatiques (DSEC), tandis que les CP correspondant à cette dotation ont augmenté (voir ci-après).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### Graphique n° 6 : LFI et exécution 2016-2020 (AE, Mds €)
 
@@ -513,7 +488,6 @@ Les dotations d’investissement progressent quant à elle de 67 M€ en CP sous
 [^12]: 12 Mobilisés par fongibilité, puisqu’aucun CP n’était ouvert pour la DSIL exceptionnelle en 2020.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 27 -->
 
 ##### Graphique n° 7 : LFI et exécution 2016-2020 (CP, Md€)
 
@@ -528,7 +502,6 @@ Le montant des restes à payer constaté au terme de l’exercice 2019 s’élev
 Les consommations respectives d’AE et de CP en 2020 conduisent à des montants de restes à payer au 31 décembre 2020 de 4,99 Md€ pour le programme 119 et 123 M€ pour le programme 122, soit une hausse globale de 793 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t192 pages=28 -->
 - **Titre** : Tableau n° 7 : Restes à payer au 31 décembre 2020
@@ -553,7 +526,6 @@ Si la couverture de ces engagements fait l’objet d’un échéancier, présent
 Les reports de crédits demandés de 2020 à 2021 s’élèvent à 615 M€ en AE et 131 M€ en CP. Ces montants, significativement supérieurs à ceux de l’exercice précédent (24 M€ en AE, 21 M€ en CP), résultent en grande partie des dispositifs de soutien lié à la crise sanitaire.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 29 -->
 
 Leur niveau dépassant le seuil des 3 % des crédits ouverts en loi de finances initiale, les reports ont été déplafonnés par l’article 102 de la loi de finances pour 2021, afin notamment de reporter les crédits du fonds de stabilisation des départements, et de tirer les conséquences de la crise sanitaire.
 
@@ -582,7 +554,6 @@ D’autres reports de moindre importance ont également été demandés. Ils por
 [^13]: 13 Montants inscrits en « mouvements certains » dans le document de répartition initiale des crédits et des emplois (DRICE) pour 2021, visé par le contrôleur budgétaire et comptable ministériel le 8 janvier 2021.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les reports demandés pour le programme 122 s’élèvent à 98.9 M€ d’AE et 32,5 M€ de CP. Cette demande porte uniquement sur les crédits 2020 restés sans emploi à la fin de l’exercice.
 
@@ -593,7 +564,6 @@ Le programme 122 a fait l’objet d’autres demandes de reports de montants moi
 [^14]: 14 Mission interministérielle d’inspection missionnée par les ministres Barbara Pompili et Gerald Darmanin suite aux dégâts provoqués par la tempête Alex les 2 et 3 octobre 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 31 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -622,7 +592,6 @@ Dans le même temps, la part des « dépenses de guichet » de la dotation de so
 [^15]: 15 Dépenses dont le paiement intervient automatiquement dès lors que les bénéficiaires potentiels remplissent les critères d'éligibilité. 16 Dépenses donnant lieu à une décision attributive de subvention, qui peut être un acte unilatéral ou une convention.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 L’accroissement de la part des dépenses discrétionnaires a été en partie compensé par le dispositif de remboursement des achats de masques, consommé à hauteur de 134 M€ en AE et 124 M€ en CP en 2020.
 
@@ -641,7 +610,6 @@ La loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 (LFR 
 Ce montant est particulièrement conséquent, puisqu’il correspond à près du double des AE annuelles de DSIL votés en loi de finances depuis 2017 (570 M€). En revanche, si la totalité des AE a été ouverte en 2020 afin de faciliter leur consommation, ce mécanisme n’a été assorti d’aucun crédit de paiement supplémentaire : l’impact budgétaire de cette mesure portera essentiellement sur les exercices à venir, le rythme de consommation des CP correspondant à celui de la réalisation des projets subventionnés.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 33 -->
 
 L’échéancier prévisionnel initial, qui reposait sur l’hypothèse d’une consommation de la totalité des AE en 2020, prévoyait ainsi une répartition des CP sur les exercices 2021 à 2024, avec un maximum de 400 M€ en 2022 et 202317.
 
@@ -688,7 +656,6 @@ Au premier semestre 2020, dans la perspective de sortie du premier confinement, 
 [^17]: 17 100 M€ en 2021, 400 M€ en 2022, 400 M€ en 2023 et 100 M€ en 2024. 18 9,5 M€ de CP ont été consommés et financés via des redéploiements au sein du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le financement de cette mesure a été progressif et tardif. Les deux premières lois de finances rectificatives, promulguées en mars et avril, ne prévoyaient pas de crédits spécifiques pour ce nouveau dispositif.
 
@@ -712,7 +679,6 @@ Ces sommes étant insuffisantes au regard des collectivités éligibles, le disp
 En définitive, 134 M€ AE et 129 M€ de CP ont été consommés en 2020 au titre de cette contribution exceptionnelle, occasionnant des reports de 1 M€ en AE et 6 M€ en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 35 -->
 
 <!-- tableau id=p035-t204 pages=35 -->
 - **Titre** : Tableau n° 11 : Crédits supplémentaires prévisionnels pour le remboursement des achats de masques
@@ -740,7 +706,6 @@ La lettre plafond pour 2020 prévoyait l’ouverture en gestion de ces 115 M€ 
 [^19]: 19 Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 De nouveau, l’incidence budgétaire de cette mesure sera effective en 2021, exercice pour lequel le fonds de stabilisation se verra attribuer 200 M€ de crédits contre 115 M€ les exercices précédents.
 
@@ -759,7 +724,6 @@ Les AE relatives à ces dotations ont fortement progressé en 2020, leur consomm
 [^20]: 20 Bien que la DPV soutienne des dépenses de fonctionnement et d’investissement, elle figure dans le budget opérationnel de programme « soutien à l’investissement ». 21 La part péréquation de la DSID, qui est versée en AE=CP, n’occasionne pas de reste à payer.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 37 -->
 
 <!-- tableau id=p037-t204 pages=37 -->
 - **Titre** : Tableau n° 12 : Dotation de soutien à l’investissement (AE consommées)
@@ -796,7 +760,6 @@ La consommation des crédits de paiement a progressé de manière beaucoup plus 
 La nature même de ces dotations de soutien à l’investissement conduit à un décalage de consommation entre les AE et les CP qui se cumule d’année en année. Sur la période 2016-2020, les consommations
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t143 pages=38 -->
 |  |
@@ -820,7 +783,6 @@ Si ces efforts sont à souligner et s’il peut être considéré que la mise en
 [^22]: 22 Le vote de la DSIL exceptionnelle en cours d’exercice, en troisième loi de finances rectificative, augmente mécaniquement l’écart entre AE et CP consommés en 2020.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 39 -->
 
 #### Projet de recommandation n° 2. : (reformulée) Fiabiliser les prévisions de besoins de crédits de paiement relatifs aux dotations d’investissement (DETR, DSIL, DPV et DSID) (DGCL-DB)
 
@@ -843,7 +805,6 @@ Elle ne porte toujours que sur une partie des concours, puisqu’aucun objectif 
 [^23]: 23 L’effet de levier est mesuré en rapportant le montant total des subventions accordées au montant total des investissements engagés par les bénéficiaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les cibles de taux de subvention (entre 25 et 35 % pour la DETR, 22 % pour la DSIL, 33 % pour la DPV) ne sont pas justifiées, et ne tiennent pas compte de la grande hétérogénéité des situations locales (taille et richesse de la collectivité maître d’ouvrage, caractère structurant du projet). Surtout, il ne s’agit que de ratios de financement, qui ne permettent pas de vérifier que les concours accordés évitent une concentration exagérée ou un saupoudrage.
 
@@ -856,7 +817,6 @@ Ce constat conduit à formuler une nouvelle recommandation visant à la prise en
 Projet de recommandation n° 3. Réformer la démarche de performance relative aux concours de l’État à l’investissement local dans les PAP et les RAP pour qu’elle intègre l’ensemble des concours, mesure la cohérence de la stratégie d’aide de l’État aux acteurs locaux, et évalue l’impact des projets aidés en termes de développement local (DGCL).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 41 -->
 
 ### 2.2 Programme n°122 - Concours spécifiques et administration
 
@@ -887,7 +847,6 @@ Cette dotation était de 40 M€ d’AE et 30 M€ de CP en loi de finances init
 Le montant estimé des dégâts étant sans commune mesure avec les événements climatiques survenus au cours des dernières années, les crédits de la dotation ont dû être abondés.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Un dégel intégral de la réserve de précaution initiale a eu lieu en fin de gestion, le 16 novembre, à hauteur de 57,7 M€ en AE et 8 M€ en CP, et a été entièrement affecté à la DSEC. Pour rappel, le fonds exceptionnel de soutien à la collectivité de Saint-Martin, doté de 50 M€ d’AE en loi de finances initiale, avait fait l’objet d’un gel intégral en début de gestion 24.
 
@@ -915,7 +874,6 @@ Les dépenses de la mission demeurent en 2020 principalement des dépenses d’i
 [^24]: 24 Ce fonds exceptionnel était destiné à contribuer au financement des travaux de reconstruction de la collectivité de Saint-Martin à la suite des dégâts causés par l’ouragan Irma en septembre 2017. Le protocole financier, signé en 2017, a fait l’objet d’un avenant signé le 23 décembre 2019. En 2020, aucun crédit n’a été consommé au titre de ce fonds, lequel a vocation à s’éteindre au 31 décembre 2020.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 43 -->
 
 En 2020, la création de la direction du numérique du ministère de l’intérieur a conduit au regroupement d’une partie des crédits informatiques. La DGCL maintient cependant son opposition au motif que ces crédits sont liés au financement des comités de représentation des élus locaux et que le fonctionnement des organismes nationaux relatifs aux collectivités territoriales fait en effet partie des missions de la DGCL.
 
@@ -930,7 +888,6 @@ Le programme 122 dispose, dans son programme de performance, d’un unique objec
 En 2019, le délai s’était allongé (10 mois contre 8 mois en 2018) en raison d’un nombre important de dossiers dont les dégâts éligibles étaient supérieurs à un million d’euros. En effet, ces circonstances imposent l’intervention d’une mission d’évaluation, menée par le conseil général de l’environnement et du développement durable, qui dispose de deux mois pour rendre son rapport.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 # 3 LES MOYENS CONSACRÉS PAR L’ÉTAT AU FINANCEMENT DES COLLECTIVITES TERRITORIALES
 
@@ -945,7 +902,6 @@ La mission Relations avec les collectivités territoriales ne représente qu’u
 Source : Cour des comptes
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 45 -->
 
 D’un point de vue budgétaire, ces transferts relèvent conjointement de prélèvements sur recettes, de crédits de missions budgétaires dont la mission Relations avec les collectivités locales, des crédits de comptes spéciaux et de transferts de fiscalité.
 
@@ -960,7 +916,6 @@ Les concours financiers directs de l’État aux collectivités (43 % des transf
 Enfin, le total des transferts financiers de l’État aux collectivités inclut, outre les concours financiers directs, les subventions ministérielles et les dégrèvements d’impôts locaux, la fiscalité transférée (36,7 Md€) et le financement budgétaire de la formation professionnelle et de l’apprentissage (1,2 Md€).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ##### Schéma n° 1 : Décomposition des transferts financiers de l’État aux collectivités territoriales (AE, PLF 2020)
 
@@ -973,7 +928,6 @@ Pris dans leur globalité, les transferts financiers de l’État à destination
 [^25]: 25 Transferts financiers aux collectivités territoriales, annexe au projet de loi de finances pour 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 47 -->
 
 ##### Graphique n° 10 : Transferts de l’État aux collectivités territoriales entre 2015 et 2020 (en Md€)
 
@@ -1015,7 +969,6 @@ Le montant des concours financiers à destination des collectivités, qui regrou
 Les prélèvements sur recettes à destination des collectivités territoriales ont en effet connu une forte progression en 2020 (+ 1,1 Md€). Ainsi que développé dans la note d’exécution budgétaire correspondante, celle-ci résulte principalement de la hausse des dépenses du fonds de compensation de la taxe sur la valeur ajoutée (FCTVA) en fin de cycle électoral (+ 457 M€) ainsi que des PSR exceptionnels mis en place au titre du soutien aux collectivités face à la crise. Ces derniers ont conduit à un surplus de dépenses de 668 M€, dont 425 M€ à destination d’Île-de-France Mobilités.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La hausse des concours concerne également la mission Relations avec les collectivités territoriales, dont les dépenses se sont élevées à 4,41 Md€ en AE et 3,62 Md€ en CP, soit respectivement 565 M€ et 178 M€ de plus qu’en 2019. Ainsi que développé ci-avant, ces hausses sont principalement la conséquence de la création de la DSIL exceptionnelle dans le cadre du plan de relance (+ 578 M€ AE sur 2020) et du concours exceptionnel pour l’achat de masques dont l’exécution s’élève à 134 M€ AE et 129 M€ en CP en 2020.
 
@@ -1032,7 +985,6 @@ Le principal facteur d’augmentation des transferts financiers aux collectivit�
 [^26]: 26 La troisième loi de finances rectificative a permis aux départements éligibles de bénéficier d’avances sur leurs recettes de DMTO. La quatrième loi de finances rectificative a créé un dispositif d’avances remboursables destiné à compenser les pertes de recettes des autorités organisatrices de la mobilité. 27 Ainsi que le suggère le jaune budgétaire relatifs aux transferts de l’État aux collectivités annexé au PLF 2021. Du reste, ce même document présente le calcul des variables d’ajustement comme étant établi sur la base des lois de finances initiales. Or toutes les mesures exceptionnelles de 2020 ont été prises en lois de finances rectificatives.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 49 -->
 
 Entre 2018 et 2020, l’État s’est progressivement substitué aux contribuables éligibles – soit 80 % des foyers fiscaux - pour le paiement de la taxe sur les résidences principales, à hauteur de 30 % en 2018, 65 % en 2019 et 100 % en 2020. Les contreparties de dégrèvements augmentent ainsi de 4,02 Md€ en 2020, après des hausses de 3,81 Md€ en 2018 et 3,18 Md€ en 2019.
 
@@ -1043,7 +995,6 @@ Hors fiscalité transférée et formation professionnelle, les transferts de l�
 [^28]: 28 Loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t204 pages=50 -->
 - **Titre** : Tableau n° 17 : Transferts de l’État aux collectivités territoriales entre 2015 et 2020 (en Md€)
@@ -1076,7 +1027,6 @@ Hors fiscalité transférée et formation professionnelle, les transferts de l�
 Dans sa note d’exécution budgétaire de 2019, la Cour réitérait la recommandation de supprimer la dépense fiscale n°730220 Taux de 10 % de TVA applicable aux prestations de déneigement des voies publiques rattachées à un service public de voirie communale.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 51 -->
 
 Cette recommandation reposait sur l’appréciation portée par le comité d’évaluation des dépenses fiscales et des niches sociales qui avait, en 2011, noté l’inefficacité de cette mesure, en lui attribuant un score égal à zéro au titre d’une « absence d’atteinte de l’objectif principal poursuivi et d’effet direct recherché ». Aucune étude ni analyse n’avait été faite depuis lors, et la DGCL et la direction du budget avaient indiqué être favorables à cette suppression.
 
@@ -1093,7 +1043,6 @@ Projet de recommandation n° 5. (reformulée) Supprimer le taux réduit de 10 % 
 La Cour s’est exprimée à plusieurs reprises, notamment dans le cadre des notes d’exécution budgétaire sur les prélèvements sur recettes, sur la complexité des flux financiers entre l’État et les collectivités territoriales. Dans sa note d’exécution budgétaire de 2019, la Cour recommandait ainsi de supprimer les prélèvements sur recettes d’un faible montant et attribués à un nombre restreint de collectivités territoriales en inscrivant, le cas échéant, les crédits correspondants dans une mission existante du budget de l’État.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Dans un récent rapport consacré au cadre organique et à la gouvernance des finances publiques29, la Cour a de nouveau souligné la fragmentation marquée des finances publiques nationales, source de liens financiers croisés et croissants entre administrations publiques, préjudiciables à l’appréhension et au contrôle par les parlementaires et les citoyens des moyens alloués à une politique publique.
 
@@ -1106,12 +1055,10 @@ Source : Cour des comptes30
 [^29]: 29 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance. La Documentation française, novembre 2020, 159 p., disponible sur www.ccomptes.fr. 30 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance. La Documentation française, novembre 2020, 159 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 53 -->
 
 Au sein de cette nouvelle mission, la répartition des moyens entre les différents instruments juridiques (dotations budgétaires et prélèvements sur recettes) pourrait évoluer avec le temps, dans le sens d’une rationalisation du financement des collectivités territoriales. À titre d’illustration, le regroupement des différents fonds de soutien aux investissements locaux pourrait être envisagé au sein d’un programme de crédits d’investissement.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

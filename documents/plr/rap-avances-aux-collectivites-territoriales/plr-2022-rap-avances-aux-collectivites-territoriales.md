@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -124,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances aux collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -137,7 +135,6 @@ Ce compte de concours financiers est composé de trois sections :
 - la troisième section retrace les avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Avances aux collectivités territoriales Mission 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -166,7 +163,6 @@ Ce compte de concours financiers est composé de trois sections :
 (+ : excédent ; - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission Équilibre du compte et recettes PLR 2022 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -190,7 +186,6 @@ Ce compte de concours financiers est composé de trois sections :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Avances aux collectivités territoriales Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -227,7 +222,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -255,7 +249,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Avances aux collectivités territoriales Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -288,7 +281,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 832 : Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -309,7 +301,6 @@ Placé sous la responsabilité du Directeur général du Trésor, ce programme e
 Le programme 832 n’a pas été sollicité en 2022.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Avances aux collectivités et établissements publics, et à la Nouvelle-Présentation des crédits et des dépenses fiscales Programme n° 832 Calédonie 17 -->
 
 ## Présentation des crédits
 
@@ -354,7 +345,6 @@ Le programme 832 n’a pas été sollicité en 2022.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -391,7 +381,6 @@ Le programme 832 n’a pas été sollicité en 2022.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Avances aux collectivités et établissements publics, et à la Nouvelle-Présentation des crédits et des dépenses fiscales Programme n° 832 Calédonie 19 -->
 
 <!-- tableau id=p019-t222 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -407,7 +396,6 @@ Le programme 832 n’a pas été sollicité en 2022.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -446,7 +434,6 @@ Le programme 832 n’a pas été sollicité en 2022.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Avances aux collectivités et établissements publics, et à la Nouvelle-Justification au premier euro Programme n° 832 Calédonie 21 -->
 
 <!-- tableau id=p021-t164 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -480,7 +467,6 @@ Le programme 832 n’a pas été sollicité en 2022.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -517,7 +503,6 @@ Aucune avance n’a été octroyée au titre de l’année 2022.
 Aucune avance n’a été octroyée au titre de l’année 2022.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Avances aux collectivités et établissements publics, et à la Nouvelle-Justification au premier euro Programme n° 832 Calédonie 23 -->
 
 #### ACTION
 
@@ -551,7 +536,6 @@ Aucune avance n’a été octroyée au titre de l’année 2022.
 # PROGRAMME 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -586,7 +570,6 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 ##### INDICATEUR 2.1 : Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Objectifs et indicateurs de performance Programme n° 833 27 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -625,7 +608,6 @@ La progression significative de cet indicateur, lequel s’élève à 98,46 % e
 Ce taux très légèrement en deçà de l’objectif cible de 2022 de 100 % résulte, à la marge, de dysfonctionnements informatiques et de problèmes résiduels de gestion des personnels.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF
 
@@ -660,7 +642,6 @@ Cet indicateur atteint un niveau très élevé en 2022 (99,78 %) qui est très 
 Seuls quelques rares incidents informatiques et des difficultés marginales de gestion des personnels justifient ce taux très légèrement inférieur à 100 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Présentation des crédits et des dépenses fiscales Programme n° 833 29 -->
 
 ## Présentation des crédits
 
@@ -707,7 +688,6 @@ Seuls quelques rares incidents informatiques et des difficultés marginales de g
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -746,7 +726,6 @@ Seuls quelques rares incidents informatiques et des difficultés marginales de g
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Présentation des crédits et des dépenses fiscales Programme n° 833 31 -->
 
 <!-- tableau id=p031-t222 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -783,7 +762,6 @@ Seuls quelques rares incidents informatiques et des difficultés marginales de g
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -826,7 +804,6 @@ Les prévisions de recettes et de dépenses intègrent chaque année une « mar
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Justification au premier euro Programme n° 833 33 -->
 
 <!-- tableau id=p033-t164 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -860,7 +837,6 @@ Les prévisions de recettes et de dépenses intègrent chaque année une « mar
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -890,7 +866,6 @@ Ces dispositifs, très nombreux, peuvent être classés en trois catégories en 
 Ces prélèvements, représentant un montant global de 7 Md€, sont sans incidence sur le solde du compte d’avances. Une description des principaux prélèvements sur fiscalité est présentée au sein du jaune budgétaire «  Transferts financiers de l’État aux collectivités territoriales » annexé chaque année au projet de loi de finances ou du rapport organique sur la situation des finances publiques locales.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Justification au premier euro Programme n° 833 35 -->
 
 <!-- tableau id=p035-t152 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -928,7 +903,6 @@ L’action finance également une compensation versée au département de Mayott
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t161 pages=36 -->
 - **Titre** : ACTION 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties
@@ -967,7 +941,6 @@ Ces nouvelles ressources sont réparties entre départements en fonction de crit
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Justification au premier euro Programme n° 833 37 -->
 
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les régions, la collectivité territoriale de Corse et le département de Mayotte bénéficient de nouvelles ressources fiscales dynamiques en substitution de la dotation générale de décentralisation relative à la formation professionnelle.
 
@@ -998,7 +971,6 @@ Le montant de ces ressources fiscales dynamiques (frais de gestion de CFE et de 
 # PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1027,7 +999,6 @@ La stratégie de performance de ce dispositif d’avances remboursables de DMTO 
 ##### INDICATEUR 1.2 : Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Objectifs et indicateurs de performance Programme n° 834 41 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1070,7 +1041,6 @@ Cet indicateur vise à suivre le remboursement des avances de DMTO (Droits de mu
 L’objectif de la mise à disposition rapide d’avances remboursables de DMTO était de permettre aux départements et collectivités concernés de faire face à la baisse momentanée de leurs recettes de DMTO du fait de la crise sanitaire liée à la Covid-19.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Objectifs et indicateurs de performance PLR 2022 -->
 
 Indicateur 1.1 - Taux de consommation des crédits
 
@@ -1083,7 +1053,6 @@ Le taux de remboursement cumulé 2020/2021 des crédits, calculé pour 2021, s�
 Dans ce cadre, au 31/12/2022, le taux de remboursement est de 93,81 % (Indicateur calculé sur la base des remboursements effectués en 2020, 2021 et 2022 par rapport aux seules avances remboursables de DMTO de 2020 et 2021) et le solde restant à rembourser s’élève désormais à 25,9 M€, ce qui confirme le maintien du dynamisme des recettes de DMTO.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les Présentation des crédits et des dépenses fiscales conséquences économiques de l'épidémie de covid-19 Programme n° 834 43 -->
 
 ## Présentation des crédits
 
@@ -1118,7 +1087,6 @@ Dans ce cadre, au 31/12/2022, le taux de remboursement est de 93,81 % (Indicate
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1158,7 +1126,6 @@ Dans ce cadre, au 31/12/2022, le taux de remboursement est de 93,81 % (Indicate
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Justification au premier euro Programme n° 834 45 -->
 
 ## Justification au premier euro
 
@@ -1181,7 +1148,6 @@ Dans ce cadre, au 31/12/2022, le taux de remboursement est de 93,81 % (Indicate
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p046-t164 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1215,7 +1181,6 @@ Dans ce cadre, au 31/12/2022, le taux de remboursement est de 93,81 % (Indicate
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Justification au premier euro Programme n° 834 47 -->
 
 ### Justification par action
 

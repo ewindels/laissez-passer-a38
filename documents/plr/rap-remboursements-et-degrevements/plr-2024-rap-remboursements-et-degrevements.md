@@ -113,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Remboursements et dégrèvements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -136,14 +135,12 @@ Deux des trois indicateurs de performance retenus pour ce programme ont atteint 
 Le programme 201 « Remboursements et dégrèvements d’impôts locaux » finance quant à lui les dépenses correspondant aux dégrèvements d’impôts locaux ou à des opérations comptables (remises gracieuses, annulations, admissions en non-valeur). L’exécution 2024 des dépenses du programme 201 s’est soldée par un niveau de remboursements et de dégrèvements supérieur de 15,5 % au montant prévisionnel inscrit en loi de finances initiale et inférieur de 2,0 % au montant prévisionnel inscrit en loi de finances de fin de gestion, essentiellement en raison d’une forte hausse des remboursements et dégrèvements de taxe d’habitation, encore non observée lors de la confection de la loi de finances initiale.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 Les dépenses du programme 201 ont en 2024 été inférieures de 3,3 % à l’exécution 2023, après trois années de forte baisse. Cette évolution de -0,2 Md€ résulte essentiellement de la baisse des remboursements liés à la contribution économique territoriale (-0,8 Md€), qui a été partiellement compensée par la hausse des remboursements et dégrèvements de taxe d’habitation sur les résidences secondaires (0,6 Md€). Ce dernier phénomène est essentiellement lié à une insuffisante appropriation par les contribuables de la nouvelles obligations déclaratives concernant les situations d’occupation des logements. Ces dépenses supplémentaires sont néanmoins la contrepartie de recettes elles-aussi en hausse.
 
 L’unique indicateur du programme 201 (« taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux ») couvre près du tiers du contentieux traité par les services locaux de la Direction générale des Finances publiques. En 2024, cet indicateur atteint sa cible avec une plus large marge encore qu’en 2023, ce qui atteste de la réactivité et de la mobilisation constante de l’administration sur le traitement du contentieux de masse.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -177,7 +174,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -205,7 +201,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -245,7 +240,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 200 : Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -282,7 +276,6 @@ Les remboursements liés à la mécanique de l’impôt ont ralenti en 2024, aug
 - la progression des restitutions de prélèvement à la source lors du solde d’impôt sur le revenu a elle aussi ralenti (+1,1 Md€, contre +1,7 Md€ entre 2022 et 2023) en raison du faible dynamisme des revenus, taxés selon un barème qui avait été indexé sur l’inflation.
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 Les remboursements liés à des politiques publiques ont baissé d’environ 0,2 Md€ entre 2023 et 2024, tandis que ceux liés à la gestion des produits de l’État ont augmenté de 1,7 Md€, essentiellement en raison des dégrèvements et restitutions de sommes indûment perçues à l’impôt sur le revenu (+1,3 Md€).
 
@@ -305,7 +298,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 ##### et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -342,7 +334,6 @@ Le processus de traitement des demandes de remboursement de crédits de TVA (RCT
 Pour les RCTVA, l’indicateur de performance est largement respecté, assurant aux usagers le bénéfice de leurs droits le plus rapidement possible afin de ne pas pénaliser leur trésorerie. La proportion de demandes ayant reçu une suite favorable ou partiellement favorable en moins de 30 jours s’établit en effet à 91,3 % en 2024 (contre 89,1 % en 2023). L’indicateur est ainsi en amélioration, et se rapproche des résultats records enregistrés pendant la crise sanitaire (respectivement 92,7 % et 91,9 % en 2020 et 2021) qui avait été marquée par la décision temporaire de traiter les demandes de RCTVA de manière prioritaire.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 La hausse de près de 1 %, constatée en 2024, du nombre total de demandes de remboursement traitées (1 993 263 en 2024 contre 1 977 190 en 2023) confirme que les services se sont pleinement approprié les modalités d’exécution comptable des RCTVA introduites depuis 2015, lesquelles ont permis la rationalisation du circuit de la dépense et un traitement plus rapide sur des volumes croissants.
 
@@ -377,7 +368,6 @@ La cible, ambitieuse, de l’indicateur, avait été arrêtée à 60 jours, et n
 Si l’objectif fixé n’est pas atteint, le délai de traitement de 67 jours permet aux services de contrôle de mener à bien l’analyse approfondie des demandes orientées en circuit long, et ainsi de limiter les risques sur les remboursements les plus significatifs et les plus complexes tout en permettant une restitution aux entreprises de leurs créances qui reste relativement rapide.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -408,7 +398,6 @@ En matière d’IR, 763 000 décisions (hors contrôle fiscal externe) ont été
 Enfin, la composante portant sur le prélèvement à la source a représenté 12 000 affaires traitées en 2024 (contre 11 000 en 2023), dont 96,7 % sous 30 jours.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ## Présentation des crédits
 
@@ -481,7 +470,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 12
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p020-t410 pages=20-21 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -550,7 +538,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 12
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -618,10 +605,8 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 12
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t136 pages=23-24 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -687,7 +672,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 12
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t321 pages=24 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -721,7 +705,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 12
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 <!-- tableau id=p025-t136 pages=25 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -732,7 +715,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 12
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -807,7 +789,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 12
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t514 pages=27 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -820,7 +801,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 12
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -856,7 +836,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 12
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ### Justification par action
 
@@ -911,7 +890,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -940,7 +918,6 @@ Cette sous-action n’a enregistré aucun mouvement en 2024.
 La sous-action avait été créée en 2013 afin d’accueillir les remboursements et dégrèvements de contribution sociale sur les bénéfices, associée à l’impôt sur les sociétés. Depuis 2024, la sous-action enregistre désormais aussi les restitutions de CVAE, auparavant imputées au programme 201.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 L’exécution de la sous-action s’élève à 0,7 Md€ en 2024, contre 0,4 Md€ en 2023, 0,2 Md€ prévus en loi de finances initiale et 0,6 Md€ prévus en loi de finances de fin de gestion. L’évolution par rapport à 2023 et l’écart à la loi de finances initiale s’expliquent essentiellement par l’intégration des restitutions de CVAE, pour un montant de 0,3 Md€.
 
@@ -988,7 +965,6 @@ L’exécution s’établit en 2024, comme en 2023, à 0,5 Md€, et correspond 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t395 pages=32 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1024,7 +1000,6 @@ L’exécution s’établit en 2024, comme en 2023, à 0,5 Md€, et correspond 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 #### SOUS-ACTION
 
@@ -1055,7 +1030,6 @@ L’exécution 2024 s’établit à 2,0 Md€, en ligne avec la prévision de lo
 Cette sous-action comprend les remboursements de la taxe intérieure sur la consommation de gaz naturel aux exploitants agricoles.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution 2024 s’établit à 0,1 Md€, en hausse marginale par rapport à 2023 et à la prévision de loi de finances initiale.
 
@@ -1087,7 +1061,6 @@ L’exécution 2024 s’est établie à 0,1 Md€, comme prévu en loi de financ
 Cette sous-action permet de suivre les dépenses du crédit d’impôt contemporain relatif aux services à la personne.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 En raison de l’élargissement du dispositif, la dépense de cette sous-action était prévue à 1,9 Md€ en loi de finances initiale pour 2024, après une exécution 2023 de 0,8 Md€. L’adoption par les contribuables éligibles de ce dispositif optionnel ayant toutefois été moins répandue qu’anticipé, la dépense avait été révisée à 1,4 Md€ en loi de finances de fin de gestion. L’exécution 2024 s’est établie à 1,3 Md€.
 
@@ -1129,7 +1102,6 @@ En raison de l’élargissement du dispositif, la dépense de cette sous-action 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t152 pages=36 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1169,7 +1141,6 @@ En raison de l’élargissement du dispositif, la dépense de cette sous-action 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t113 pages=37 -->
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 1 349 689 1 293 003 |
@@ -1212,7 +1183,6 @@ Cette sous-action regroupe notamment les dégrèvements, restitutions et déchar
 - d’impôt sur la fortune immobilière,
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 - et de taxe sur les salaires.
 
@@ -1253,7 +1223,6 @@ Cette sous-action concerne :
 - et les versements aux organismes gestionnaires de titres simplifiés.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 La prévision de la loi de finances initiale pour 2024 était de 0,7 Md€ et a été revue à la hausse en loi de finances de fin de gestion (1,2 Md€) pour tenir compte d’opérations exceptionnelles (annulations de crédits de fonds de concours) qui se sont finalement avérées inférieures à la prévision. L’exécution 2024 s’est établie à 0,9 Md€, après 1,4 Md€ en 2023.
 
@@ -1282,7 +1251,6 @@ L’exécution 2024 de la sous-action est en ligne avec la prévision de loi de 
 Cette sous-action retrace les dégrèvements de prélèvement à la source faisant suite à des contentieux avant émission des rôles. L’exécution 2024 de la sous-action est, comme en 2023, de 0,1 Md€ et correspond à la prévision de la loi de finances initiale pour 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1312,7 +1280,6 @@ Cette sous-action retrace les dégrèvements de prélèvement à la source faisa
 # PROGRAMME 201 : Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1339,7 +1306,6 @@ La forte diminution des dépenses de contribution économique territoriale est p
 L’indicateur de performance du programme a été défini en cohérence avec son double objectif de qualité et de rapidité : permettre aux usagers de bénéficier de leurs droits en matière de remboursements et dégrèvements d’impôts locaux le plus rapidement possible, tout en garantissant le bien-fondé des dépenses au regard de la législation. Du point de vue des usagers, notamment professionnels, il s’agit de pouvoir gérer de manière fluide leur trésorerie pour éviter des frais financiers inutiles. L’indicateur 1.1 « taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux » couvre presque un tiers du contentieux traité par les services locaux de la Direction générale des Finances publiques. En 2024, cet indicateur a atteint sa cible, la dépassant encore davantage qu’en 2023, ce qui atteste une nouvelle fois de la réactivité et de la mobilisation constante de la Direction générale des Finances publiques sur le traitement du contentieux de masse.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1348,7 +1314,6 @@ L’indicateur de performance du programme a été défini en cohérence avec so
 ##### INDICATEUR 1.1 : Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1379,7 +1344,6 @@ L’indicateur 1.1 du programme 201 mesure le taux net de réclamations contenti
 Ces résultats sont d’autant plus probants qu’ils interviennent dans un contexte de poursuite de la reprise de l’activité contentieuse en matière de taxe d’habitation : déjà en hausse de 12 % en 2023, elle a de nouveau augmenté de 9 % en 2024. Cette croissance du contentieux s’explique principalement par les erreurs de qualification des locaux entre résidences principales, secondaires, ou vacantes.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ## Présentation des crédits
 
@@ -1442,7 +1406,6 @@ Ces résultats sont d’autant plus probants qu’ils interviennent dans un cont
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1472,7 +1435,6 @@ Ces résultats sont d’autant plus probants qu’ils interviennent dans un cont
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t136 pages=47 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -1517,7 +1479,6 @@ Ces résultats sont d’autant plus probants qu’ils interviennent dans un cont
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -1539,7 +1500,6 @@ Ces résultats sont d’autant plus probants qu’ils interviennent dans un cont
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 ## Justification au premier euro
 
@@ -1586,7 +1546,6 @@ Ces résultats sont d’autant plus probants qu’ils interviennent dans un cont
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1622,7 +1581,6 @@ Ces résultats sont d’autant plus probants qu’ils interviennent dans un cont
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 ### Justification par action
 
@@ -1664,7 +1622,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1712,7 +1669,6 @@ Entre 2023 et 2024, la sous-action a connu une baisse d’exécution de 0,8 Md�
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 #### SOUS-ACTION
 
@@ -1742,7 +1698,6 @@ La dépense de cette sous-action est restée stable à 2,1 Md€ en 2023 et en 2
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t157 pages=54 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1764,7 +1719,6 @@ La dépense a augmenté de 0,6 Md€ entre 2023 et 2024, passant de 0,7 Md€ à
 Ce ressaut de dégrèvement est lié à la mise en œuvre du nouveau processus de taxation à la taxe d’habitation sur les résidences secondaires (THRS). Celui-ci s’appuie désormais sur les déclarations des propriétaires quant à l’occupation de leurs locaux d’habitation : ils sont tenus de préciser s’ils les utilisent eux-mêmes à titre de résidence principale ou secondaire, ou si des locataires tiers les occupent. Pour les occupants en location, les recoupements opérés avec l’adresse de leur domicile principal déclarée à l’impôt sur le revenu permettent en théorie de déterminer s’il s’agit pour eux d’une résidence principale ou secondaire. Les traitements de taxation sont donc désormais liés à la qualité des éléments déclarés par les propriétaires (dans les déclarations d’occupation) et des locataires (dans les déclarations d’impôt sur le revenu). En cas de défaillances ou d’erreurs déclaratives, la DGFiP a pu taxer à tort des locaux à la THRS. Cette situation se rencontre particulièrement dans les grands centres urbains où un nombre important de locataires ont été taxés à tort en raison d’un déménagement récent déclaré ni par leur bailleur, ni par eux-mêmes. Elle se traduit par un nombre élevé de réclamations contentieuses qui aboutissent à un dégrèvement de THRS. Ces éléments n’étaient pas connus lors de la préparation de la loi de finances initiale pour 2024 en octobre 2023 après la suppression de la taxe d’habitation sur les résidences principales, et expliquent le surcroit de dépenses de 1 Md€. Ces dépenses sont néanmoins la contrepartie de recettes elles-aussi sous estimées.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t161 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Admission en non valeur d'impôts locaux

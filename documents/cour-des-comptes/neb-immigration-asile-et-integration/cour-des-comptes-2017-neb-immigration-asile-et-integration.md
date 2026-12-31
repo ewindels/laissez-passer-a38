@@ -34,7 +34,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## MISSION IMMIGRATION, ASILE,
 
@@ -45,7 +44,6 @@ errata: []
 ###### Programme 104 – Intégration et accès à la nationalité française
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 3 -->
 
 ## Synthèse
 
@@ -54,7 +52,6 @@ errata: []
 ###### 0,4 % du budget général hors R & D
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 5 -->
 
 ###### Nombre de dépenses fiscales : 0
 
@@ -67,7 +64,6 @@ errata: []
 La mission Immigration, asile et intégration est composée, depuis sa création en 2008, de deux programmes :
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 - Le programme 303 - Immigration et asile finance la garantie de l’exercice du droit d’asile, la politique des visas et la lutte contre l’immigration irrégulière. Il représente 1 419,1 M€ de crédits consommés en autorisations d’engagement (AE) et 1 272,2 M€ en crédits de paiement (CP). À périmètre constant, c’est ce programme qui regroupe la grande majorité des crédits ouverts, disponibles et consommés de la mission.
 
@@ -84,7 +80,6 @@ Un des facteurs clés de l’évolution des dépenses de la mission est donc le 
 [^1]: 1 Article 16 de la loi de programmation des finances publiques.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 7 -->
 
 Le niveau des dépenses est conditionné par la rapidité de traitement des dossiers de demandes d’asile (recours juridictionnel compris). L’amélioration par l’OFPRA et la CNDA des délais de traitement des demandes d’asile a constitué un levier d’action au cours des dernières années. A cette fin, les effectifs de l’OFPRA ont été substantiellement renforcés. L’Office a bénéficié de renforts importants en cours d’année 2016, qui se reflètent sur son plafond d’emplois en LFI pour 2017. Le plafond d’emplois exécuté de l’opérateur, qui s’élevait à 620 ETPT fin 2016, a été porté à 780 (773 exécuté).
 
@@ -95,7 +90,6 @@ En dépit de cette  hausse du nombre de demandeurs, l’OFPRA a pu, grâce à la
 [^2]: 2 Un CADA est un dispositif spécifique d’hébergement des demandeurs d’asile durant le temps d’examen de leur demande. Depuis la loi n°2006-911 du 24 juillet 2006 relative à l’immigration et à l’intégration, ils sont retirés de la catégorie des centres d’hébergement et de réinsertion sociale (CHRS). Ils constituent une catégorie spécifique d’établissement et service social et médico-social (ESSMS) relevant de l’article L. 312-1 13° du code de l’action sociale et des familles (CASF). 3 Voir encadré § 3.2.4.1.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 En conséquence, la Cour nationale du droit d’asile a enregistré une augmentation des recours en cours d’année 2017 et le délai moyen de jugement augmente de nouveau, après une baisse en 2016, pour s’établir en délai prévisible moyen4 à 6 mois et 12 jours contre 5 mois et 15 jours fin 2016. Pourtant la Cour a pris 11,3 % de décisions supplémentaires en 2017 (47 814 en 2017 contre 42 968 en 2016).
 
@@ -110,7 +104,6 @@ La majeure partie de la dette contractée auprès de Pôle Emploi au titre de l�
 [^4]: 4 Le délai prévisible moyen correspond au nombre de dossiers en stock en fin d’année divisé par le nombre de décisions rendues. Le délai moyen constaté global correspond à la somme des délais de jugement de toutes les affaires traitées sur une période donnée, divisée par le nombre de dossiers effectivement jugés dans la même période (il prend en compte l’ancienneté des dossiers). 5 Voir encadré § 3.2.4.1.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 9 -->
 
 En continuité avec l’exercice 2016, la LFI 2017 consacre un effort de réduction de la sous-budgétisation du programme 303 constatée par la Cour les années précédentes. Néanmoins, cet effort n’a pas été suffisamment corrélé à l’augmentation constatée du nombre des demandeurs d’asile.
 
@@ -129,7 +122,6 @@ Les prévisions budgétaires de la politique de l’asile tendent à être calcu
 Cette augmentation du flux s’est traduite, sur le plan budgétaire, par une croissance des dépenses d’allocation pour demandeur d’asile et des dépenses d’hébergement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 En ce qui concerne les dépenses de l’ADA, au 31 décembre 2017, ce sont plus de 122 000 bénéficiaires qui percevaient l’allocation.
 
@@ -156,14 +148,12 @@ Recommandation n°2 (DGEF) : Conformément aux objectifs de performance assigné
 [^6]: 6 Le règlement du Parlement et du Conseil européens n°604-2013 fait normalement reposer la prise en charge des demandeurs d’asile sur les pays par lesquels ils sont entrés dans l’Union européenne.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 11 -->
 
 Recommandation n°3 (DGEF) : Afin de réduire les délais d’examen de la situation des demandeurs d’asile et le coût de ces procédures, accélérer l’enregistrement des demandeurs en amont de la procédure d’instruction à l’OFPRA et renforcer l’échange de communication entre les « guichets uniques » et l’OFPRA.
 
 Recommandation n°4 (DGEF, DEPAFI, direction du budget): Poursuivre l’apurement de la dette auprès de Pôle emploi sans attendre l’extinction des droits acquis des bénéficiaires de l’ATA résiduelle.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -186,7 +176,6 @@ Introduction ...................................................................
 4.1 Le suivi des recommandations formulées au titre de l’exercice 2016 ...................................................................................... 75 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 79
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 13 -->
 
 ## Introduction
 
@@ -201,7 +190,6 @@ Les dépenses de « guichet » représentent, en crédits de paiement, la moiti�
 [^7]: 7 Cf. décret n°2013-728 du 12 août 2013, modifié par le décret n° 2015 – 1711 du 21 décembre 2015. 8 La prise en charge des mineurs non accompagnés relève de la compétence des conseils départementaux au titre de l’aide sociale à l’enfance (voir en ce sens ordonnance du Conseil d’État du 14 juin 2017 n°402890, association des départements de France, au sujet de l’évaluation de minorité). 9 Au sein de la DGEF, la directrice de l’accueil, de l’accompagnement des étrangers et de la nationalité était jusqu’en décembre 2016 responsable du programme 104.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 # 1 LA MAÎTRISE DES DÉPENSES
 
@@ -224,7 +212,6 @@ Dans un contexte de hausse de la demande d’asile (+ 27 % dans les « guichets 
 [^10]: 10 Guichets uniques d’accueil des demandeurs d’asile (GUDA) : unité de temps et de lieu pour la préfecture et l’OFII depuis la réforme de l’asile de 2015. 11 Cf. Voir encadré § 1.1.1.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 15 -->
 
 La LFI pour 2017 marque un effort vers une programmation plus réaliste de la mission dans la mesure où celle-ci voit ses crédits augmenter de 36 %  à périmètre constant :
 
@@ -241,7 +228,6 @@ Cette problématique a été soulignée de façon constante par la Cour. Dans le
 [^12]: 12 Référé du Premier président au Premier ministre n° S 2015 0977 1, en date du 30 juillet 2015 sur l’accueil et l’hébergement des demandeurs d’asile.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’augmentation du nombre de demandeurs relevant du règlement dit de « Dublin III » qui pèse durablement sur les crédits consacrés à l’ADA et à l’hébergement pouvait en particulier être anticipée compte tenu des flux 2015 de personnes entrées en Europe (plus d’1 million) et des « mouvements secondaires » qui en ont résulté13. En effet, en 2016, 22 500 personnes (mineurs inclus) placées sous procédure Dublin avaient été recensées, soit environ 25 % des premières demandes d’asile en décembre 2016 contre 10 % en janvier de la même année. La tendance se poursuit : en 2017 ces demandeurs sont au nombre de 41 350 alors que les premières demandes en procédure normale s’élèvent à  46 150 (mineurs inclus). Ils représentent 36 % des premières demandes (tous types de procédure14) et 34 % du total des demandes (y compris réexamen).
 
@@ -252,7 +238,6 @@ L’objectif était d’atteindre 61 200 places dédiées aux demandeurs d’asi
 [^13]: 13 Mouvements des demandeurs d’asile des pays de premier accueil dans l’Union vers d’autres États-membres. 14 Trois procédures sont possibles pour évaluer une première demande : normale, accélérée ou « Dublin ». Les demandes placées en procédure accélérée sont instruites « dans un délai de quinze jours » suivant l'introduction de la demande (article R. 723-4 du CESEDA) contre un délai de 6 mois pour la procédure normale (article R. 723-2 sur la base des paragraphes 3 et 4 de l'article 31 de la directive 2013/32/UE du Parlement européen et du Conseil du 26 juin 2013 relative à des procédures communes pour l'octroi et le retrait de la protection internationale). La demande sous procédure « Dublin » implique que le demandeur d’asile est susceptible d’être soumis à la responsabilité d’un autre État que la France –si cette hypothèse est avérée un transfert vers le pays de première entrée sera organisé. Après 6 mois sur le territoire national à compter de la décision de transfert, le demandeur peut à nouveau solliciter l’asile en France. 15 Les dispositifs d’hébergement d’urgence sont divers : appartements, centres collectifs ou chambres d’hôtel. Tous ces lieux sont accessibles uniquement aux demandeurs d’asile et à leur famille directe. 16 Voir encadré § 3.2.4.1.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 17 -->
 
 2017 à 79 276 places réellement ouvertes. La différence entre la prévision et l’exécution s’explique essentiellement par le transfert des CAO sur le programme 303 (environ 10 000 places), le début de concrétisation du marché PRAHDA et la création des CAES, dont l’effet sera surtout visible en 2018 puisque ces centres ont été ouverts en application de l’instruction du 4 décembre 2017 relative à l’évolution du parc d’hébergement pour les demandeurs d’asile.
 
@@ -275,7 +260,6 @@ In fine, la ressource disponible s’est élevée à 191, 3 M€ en AE et 191,4 
 [^17]: 17 Cour des comptes, L’hébergement des personnes sans domicile : des résultats en progrès, une stratégie à préciser, rapport public annuel 2017.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Ces crédits ont notamment permis à l’OFII d’assurer l’accueil des primo-arrivants et de financer la politique de l’intégration.
 
@@ -305,7 +289,6 @@ Ces crédits ont notamment permis à l’OFII d’assurer l’accueil des primo-
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 19 -->
 
 Le tableau ci-dessus retrace, en exécution, les différents mouvements de crédits au cours de l’exercice 2017.
 
@@ -330,7 +313,6 @@ L’action 02 « Garantie de l’exercice du droit d’asile » (titre 6 et titr
 -+ 128,81 M€ d’AE/CP au titre de l’ADA ; - + 103,65 M€ en AE et + 93,45 M€ en CP au titre de l’hébergement d’urgence ; - - 6,24 M€ en AE/CP au titre des CADA ; - + 2,81 M€ en AE et + 2,89 M€ en CP au titre de l’aide aux communes (fin du dispositif).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’action 03 « Lutte contre l’immigration irrégulière » (titre 3, 5 et 6) est en sous-exécution de 9,70 M€ en AE et de 13,07 M€ en CP. Cet écart se décompose principalement comme suit :
 
@@ -347,7 +329,6 @@ L’action 04 « Soutien » (titre 3 et 5) présente une sous-exécution de 3,22
 [^18]: 18 Les retours peuvent être forcés, aidés ou spontanés. Pour 2017, selon les statistiques publiées le 16 janvier 2018 par le ministère de l’intérieur, on compte 14 859 retours forcés contre 12 961 en 2016 soit une augmentation de 14,6 %.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 21 -->
 
 1.2.1.2 La comparaison par nature de dépenses entre la LFI 2017 et l’exécution au 31 décembre 2017 fait apparaître les écarts suivants (hors fonds de concours) :
 
@@ -362,7 +343,6 @@ Le programme 104 présente une sous-exécution par rapport à la LFI 2017 de 59,
 -l’action 11 « Actions nationales d'accueil des étrangers primo-arrivants et de formation linguistique » (titre 3 pour la subvention pour charges de service public de l’OFII et titre 6) présente une sous-exécution à hauteur de 49,2 M€ en AE et CP, entièrement due aux mesures de régulation intervenues en gestion ; - l’action 12 « Action d’intégration des étrangers en situation régulière » (titre 6) présente une sous-exécution à hauteur de 5,54 M€ en AE et 5,57 M€ en CP ; - l’action 14 « Naturalisation et accès à la nationalité » (titre 3) s’inscrit en très faible sous-exécution : 0,11 M€ en AE et 0,03 M€ en CP ; - l’action 15 « Actions d'intégration des réfugiés » présente une sous-exécution de l’ordre de 1,12 M€ en AE/CP principalement en raison des mesures de régulation intervenues en gestion ; - l’action 16 « Accompagnement du plan de traitement des foyers de travailleurs migrants » (titre 6) est sous-exécutée à hauteur de 3,78 M€ en AE/CP, principalement à cause des mesures de régulation intervenues en gestion.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 1.2.2.2 La comparaison par nature de dépenses entre la LFI 2017 et l’exécution au 31 décembre 2017 fait apparaître les écarts suivants (hors fonds de concours) :
 
@@ -446,7 +426,6 @@ MISSION IMMIGRATION, ASILE, INTÉGRATION 23
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 25 -->
 
 ### 1.3 L’évolution de la dépense
 
@@ -480,7 +459,6 @@ Si le fonctionnement de la sous-direction des visas (action 1) est stable, les a
 La crise des migrants a nécessité une adaptation du dispositif existant, notamment des places d’hébergement d’urgence (+ 75 M€ en CP) et des CADA (+ 29,5 M€ en CP). Enfin, l’allocation pour demandeur d’asile a subi les effets de l’augmentation du nombre de demandeurs d’asile et a nécessité une adaptation en LFI 2017 de 71,2 M€ en CP par rapport à la LFI 2016 et de + 95,1 M€ en CP par rapport à la LPFP (annuité 2017).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 L’impact du contexte migratoire se retrouve également en matière de lutte contre l’immigration irrégulière. La gestion des campements du Calaisis et du Dunkerquois a nécessité une augmentation des crédits de 10,7 M€ par rapport à la LPFP. L’activité « éloignement » a également évolué à la hausse (+ 12 M€ CP).
 
@@ -536,7 +514,6 @@ Source : Dépafi et DGEF, février 2018
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### 1.4 La soutenabilité budgétaire
 
@@ -578,7 +555,6 @@ MISSION IMMIGRATION, ASILE, INTÉGRATION 29
 (*) Inclus les fonds britanniques en exécution Source : DEPAFI et DGEF, février 2018
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En effet, la dépense principale concernant les demandeurs d’asile (ADA et logement dédié) obéit à deux sous-jacents :
 
@@ -606,7 +582,6 @@ L’augmentation de près de 135 % de la demande d’asile entre 2008 et 2017, s
 Or, les crédits initialement inscrits en LFI sur ces deux postes de dépenses ont été systématiquement en-deçà des besoins de financement précédemment constatés. Des ressources complémentaires importantes ont dû être recherchées. Les besoins ont été couverts annuellement de 2010 à 2017 grâce à une levée de la mise en réserve de la totalité des crédits gelés au programme 303 et à l’ouverture de crédits complémentaires dans le cadre d’un décret d’avance ou d’une loi de finances rectificative.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 31 -->
 
 Le tableau ci-après retrace les dépenses relatives à l’ADA et au logement des demandeurs d’asile depuis 2011.
 
@@ -637,7 +612,6 @@ S’agissant de l’ADA, en 2017 l’effort significatif de 2016 a été poursui
 Dans la LFI 2017, les crédits d’hébergement d’urgence incluent une augmentation de 59,9 M€ par rapport à la LFI 2016 pour s’établir à 171,4 M€ en CP, prenant le contrepied de l’évolution 2016 qui avait vu une diminution de ces crédits (-24,5 M€ par rapport à 2015). Le transfert des CAO pour 53,4 M€ et la création des hébergements du programme PRAHDA à hauteur de 28 M€ au détriment des HUDA déconcentrés classiques (- 20 M€) sont les principales causes de cette évolution.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En 2017, 280 M€ ont été alloués au financement du parc des CADA (soit une augmentation de 5,6 % par rapport à la LFI 2016).
 
@@ -654,7 +628,6 @@ Comme l’indique le tableau présenté ci-dessous, 100 412 dossiers de demandes
 [^19]: 19 Un mineur est dit accompagnant lorsqu'il se trouve sur le territoire français accompagné d'au moins l'un de ses deux parents demandeur d'asile. Ces mineurs ne formulent pas de demande individuelle ; ils sont inscrits dans le dossier de leurs parents jusqu'à leur majorité. Ils peuvent ensuite faire une demande d'asile à titre individuel.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 33 -->
 
 <!-- tableau id=p033-t194 pages=33 -->
 - **Titre** : Tableau n° 8 :  Les demandes d’asile enregistrées à l’OFPRA
@@ -679,7 +652,6 @@ Une grande partie de ces demandes relève de la procédure Dublin III. Elles pro
 En l’occurrence, le nombre de demandes déposées dans les guichets uniques des préfectures a progressé de façon soutenue (+  27 %). 41 350 premières demandes relevant de la procédure de Dublin ont été recensées. Au total pour 2017, le système informatique « asile », crée par la loi du 29 juillet 2015, fournit le tableau ci-après s’agissant des premières demandes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Tableau n° 9 : Premières demandes enregistrées dans le SI asile
 
@@ -709,7 +681,6 @@ Selon des données provisoires fournies par l’OFII, les sous-jacents de la dé
 -le nombre moyen d’individus bénéficiaires de l’allocation par mois s’élève à 112 500 en 2017 contre 95 000 en 2016. En 2017, le seuil des 110 000 individus bénéficiaires a été dépassé à partir de juillet et le pic annuel a été atteint en décembre avec près de 122 000 individus ; - les paiements se sont élevés à 29,2 M€ en moyenne par mois en 2017 contre 25,6 M€ en 2016. En 2017, ils sont devenus supérieurs à 30 M€ à partir du mois d’août et le plus haut niveau a été constaté en décembre (31,5 M€) ; - les paiements mensuels d’allocation ont augmenté de 13 % entre janvier (27,9 M€) et décembre 2017 (31,5 M€) ;
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 35 -->
 
 -le montant moyen mensuel versé par individu bénéficiaire en 2017 est de 259 € (361 € en moyenne par mois par ménage bénéficiaire) contre 269 € par individu en 2016 (373 € par ménage).
 
@@ -724,7 +695,6 @@ Le versement du dernier appel de fonds de l’ADA a été fractionné en deux pa
 [^20]: 20 La définition du montant des appels de fonds trimestriels s’appuie sur des déterminants structurants (coût moyen glissant des trois derniers mois de l’allocation, solde prévisionnel des entrées et sorties de ménages allocataires, impact d’éventuelles mesures de revalorisation). Sont également prises en compte les opérations ponctuelles organisées par l’OFII pour maîtriser la dépense, comme les campagnes de vérification de la situation administrative des personnes relevant du dispositif « Dublin ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 1.4.3 Une gestion sous tension de l’hébergement d’urgence déconcentré dédié
 
@@ -741,7 +711,6 @@ En conséquence, les délégations de crédits aux services déconcentrés pour 
 Le tableau ci-après retrace les dotations en loi de finances initiale de 2011 à 2017 au titre de l’allocation temporaire d’attente et de l’allocation pour les demandeurs d’asile.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 37 -->
 
 ###### Tableau n° 10 : Les dotations initiales inscrites en LFI pour
 
@@ -772,7 +741,6 @@ Les efforts de rebasage relatifs à l’ADA et à l’hébergement d’urgence) 
 21Les crédits de la mission IAI connaissent une augmentation significative (+ 25,78 % en CP) entre la LFI 2017 et la LFI 2018. Les crédits consacrés aux dépenses relatives à l’allocation des demandeurs d’asile (ADA) traduisent une augmentation de près de 97,7 M€, soit + 44,4 %, en LFI 2018, remettant la dotation initiale au niveau des dépenses constatées pour l’ADA, malgré la forte hausse de ces dépenses. La LFI 2018 rebase également l’hébergement d’urgence (+ 128,9 M€, soit + 75,2 %) et l’intégration des réfugiés (+ 16,4 M€ soit de + 61,5 %).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DÉPENSE
 
@@ -802,7 +770,6 @@ Le plafond d’emplois de l’OFPRA a été fixé en loi de finances initiale 20
 Ces 140 ETPT comprennent l’extension en année pleine du renfort de 100 emplois accordés à l’OFPRA fin 2016 pour faire face à la hausse de la demande d’asile et la création de 40 ETPT supplémentaires en vue d’accroitre la capacité d’instruction de l’office. Ce plafond n’a pas fait l’objet d’ajustement en cours d’année 2017.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 39 -->
 
 Par ailleurs, l’Office a obtenu le recrutement anticipé dès le 1er novembre 2017 de 15 emplois supplémentaires d’agents contractuels (9A, 3B et 3C), inscrits en loi de finances initiale 2018.
 
@@ -832,7 +799,6 @@ Les 40 emplois ouverts au budget 2017 ont été ventilés de la façon suivante 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### 2.1.3 L’Office français de l’immigration et de l’intégration
 
@@ -847,7 +813,6 @@ Au plafond d’emplois voté en LFR pour 2016 (970 ETPT), la LFI 2017 a ajouté 
 Le schéma d’emplois pour 2017 s’est donc élevé à 45 ETP. A ce stade de l’exécution, il ressort que l’exercice 2017 devrait se traduire par sa pleine exécution : sur les 45 créations d’emplois autorisées pour 2017, 43 recrutements sont finalisés au 31 décembre de l’année.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 41 -->
 
 ### 2.2 Les dépenses de fonctionnement de l’État
 
@@ -874,7 +839,6 @@ Entre la LFI et l’exécution 2017, les dépenses de fonctionnement sur le prog
 -les frais de fonctionnement de la sous-direction des visas (SDV) (+ 0,05 M€ en AE/CP) sont stables ; - les dépenses de fonctionnement réalisées en centres de rétention administrative (CRA) sont relativement stables (+ 1,99 M€ en AE et - 0,02 M€ en CP) mais incluent des fonds de concours ; - les dépenses relatives à l’éloignement sont difficiles à prévoir car elles ne peuvent être constatées qu’à l’issue de la procédure. Les crédits programmés ont été sous-exécutés de 3,57 M€ en AE et de 3,75 M€ en CP ; - les frais de fonctionnement courant (- 0,02 M€ en AE et - 0,1 M€ en CP) restés sur le programme 303 et ceux relatifs à l’informatique (- 2,24 M€ en AE et – 1,41 M€ en CP) sont en légère baisse.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Le programme 104 présente également une très légère sous-exécution des dépenses de fonctionnement (0,11 M€ en AE et 0,03 M€ en CP).
 
@@ -905,7 +869,6 @@ En ce qui concerne le programme 104, en LFI 2017, les crédits de l’action 11 
 [^22]: 22 L’écart entre les crédits de l’action 11 du P104 inscrits en LFI 2017 (173,5 M€) et ceux inscrits au budget initial 2017 de l’OFII (177,5M€) provient de la prise en compte par l’OFII du montant de la SCSP prévu au PLF 2017 (+ 8,4 M€ par rapport à la LFI 2017) minoré de 8% de mise en réserve au lieu des 9% finalement appliqués.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 43 -->
 
 Sur ces crédits, 133 M€ correspondent à la budgétisation de l’ensemble des taxes et redevances dont le portage budgétaire est assuré par le programme 104 et 10,5 M€ à des crédits d’intervention. Différentes mesures de régulation sont intervenues :
 
@@ -928,7 +891,6 @@ La dépense exécutée, plus élevée que les crédits prévus en LFI (220 M€)
 - un décret d’avance n° 2017-1182 du 20 juillet 2017 qui a permis d’ouvrir 217,7 M€ en autorisations d’engagement (AE) et 206,2 M€ en crédits de paiement (CP) ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - l’ouverture en LFR de 166,62 M€ en AE et 161,29 M€ en CP.
 
@@ -949,7 +911,6 @@ Le programme 104 est quant à lui en sous-exécution de ses dépenses d’interv
 Les mesures de régulation budgétaires intervenues en gestion ont contraint l’exécution budgétaire. Certaines dépenses d’intervention ont ainsi été sous-exécutées, notamment les actions d’accompagnement des étrangers primo-arrivants (- 5,57 M€), les foyers pour travailleurs migrants (FTM ; - 3,78 M€) et dans une moindre mesure les centres provisoires d’hébergement (CPH ; - 1,88 M€).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 45 -->
 
 Les dépenses discrétionnaires sont également en augmentation depuis 2014 (+ 151,32 M€ et + 130,8 M€ entre 2016 et 2017) du fait de la pression migratoire qui impacte globalement l’hébergement d’urgence et les actions d’intégration des étrangers en situation régulière, ainsi que le dispositif transitoire de l’aide aux communes mis en place pour 2016 et 2017. De plus, les crédits spécifiques pour le Calaisis et le Dunkerquois mis en place en 2017, ainsi que la mise en place de crédits d’intervention pour l’OFII en 2016 accélèrent cette augmentation.
 
@@ -987,7 +948,6 @@ Les bénéficiaires de dépenses d’intervention sont principalement des associ
 Les dépenses de « guichet », systématiquement plus élevées en exécution qu’en programmation, rigidifient de façon importante les dépenses du programme 303 puisqu’elles constituent 45,36 % des dépenses d’intervention exécutées par la mission en CP. L’hébergement est un autre facteur de rigidité.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 L’évolution de ces dépenses dépend principalement des flux de la demande d’asile, qui est une donnée exogène, et des délais de traitement des demandes par l'Office français de protection des réfugiés et apatrides et par la Cour nationale du droit d’asile.
 
@@ -1006,7 +966,6 @@ Le ministère de l’intérieur détermine les conditions d’éligibilité et l
 [^23]: 23 Cf. Référé du 30 juillet 2015 du Premier président de la Cour des comptes au Premier ministre sur l’accueil et l’hébergement des demandeurs d’asile. 24 Cf. OFII, Mission audit, protocole de contrôle ADA – présentation COMEX du 10 mars 2016.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 47 -->
 
 Par ailleurs, l’article 147 de la LFI 2018 prévoit la suppression du versement d’un mois supplémentaire d’ADA après le mois suivant le rejet définitif de la demande d’asile. Alors que l’allocation était jusqu’ici versée un mois suivant le rejet définitif de la demande d’asile, l’allocation sera versée, à partir de 2018, jusqu’au terme du mois de la date de rejet définitif de la demande d’asile.
 
@@ -1051,7 +1010,6 @@ L’augmentation du nombre de places d’hébergement permet de diminuer le mont
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 49 -->
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
@@ -1072,7 +1030,6 @@ Cette hausse est principalement due au passage de crédits de fonctionnement ver
 Le reste des dépenses d’investissement (immobilier des CRA) est en légère hausse (+ 1,5 M€ en AE et +0,7 M€ en CP).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Entre la LFI 2017 et l’exécution 2017 (hors fonds de concours), les dépenses d’investissement de la mission sont légèrement sous-exécutées de 0,77 M€ en AE et 1,38 M€ en CP.
 
@@ -1093,7 +1050,6 @@ Une partie des investissements réalisés sur les crédits du programme 303 peut
 Ces crédits versés par la Commission européenne à la France sont rattachés par voie de fonds de concours sur le programme 303 et viennent en remboursement de dépenses déjà réalisées.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 51 -->
 
 ### 2.5 Le financement consacré aux opérateurs
 
@@ -1120,7 +1076,6 @@ La subvention pour charges de service public versée par le ministère de l’in
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 53 -->
 
 ### 2.6 Le programme d’investissements d’avenir
 
@@ -1149,7 +1104,6 @@ En février 2017, le CBCM a formulé les appréciations suivantes  :
 La programmation 2017 est nettement plus élevée que le niveau d'exécution 2016 (275,5 M€ prévus en CP à comparer à une exécution 2016 de 87,5 M€ en CP) en raison principalement de la mesure de rebudgétisation au sein du programme 104 du montant des taxes et redevances précédemment affectées à l'OFII pour un montant de 133 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 - Pour le programme 303, la programmation recueille un avis favorable « assorti de fortes réserves liées à une insoutenabilité subie dont l'ampleur reste à évaluer au regard notamment de l'évolution des flux migratoires ».
 
@@ -1164,7 +1118,6 @@ Pour autant, la Cour note qu’en 2017, comme en 2016, les règles de droit budg
 ###### 3.1.1.2 Une diminution des impayés à Pôle emploi
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 55 -->
 
 Dette à l’égard de Pôle emploi
 
@@ -1187,7 +1140,6 @@ L’État a remboursé 177,4 M€ (la dette 2016 et les dépenses 2017) en deux 
 [^26]: 26 Selon la Convention de New York du 28 septembre 1954, ce terme s'applique à "toute personne qu'aucun État ne considère comme son ressortissant par application de sa législation". L'Ofpra est chargé de reconnaître le statut aux apatrides qui en font la demande en France et de leur assurer une protection juridique et administrative.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 La prévision de la dépense ATA pour l’année 2018 est de 11 M€ pour un nombe d’allocataires estimé à 2 862 en moyenne annuelle. En tenant compte de la dette résiduelle constatée au 31 décembre 2017 (8,1 M€), la prévision de la dette due à Pôle emploi au 31 décembre 2018 est de 19,1 M€. En 2019, 1,7 M€ devraient être versés à 436 bénéficiaires.
 
@@ -1216,7 +1168,6 @@ Les tableaux suivants précisent le coût prévisionnel de l’ATA et le nombre 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 57 -->
 
 ##### 3.1.2 La soutenabilité budgétaire
 
@@ -1239,7 +1190,6 @@ Ces indicateurs reflètent globalement les différents champs d’intervention d
 La démarche de performance est illustrée ci-après par les actions de la direction générale des étrangers en France, par la réduction des délais de traitement de la demande d’asile, ainsi que par le contrôle et le suivi de l’ADA.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t210 pages=58 -->
 - **Titre** : Tableau n° 20 : Indicateurs de performance – exercice 2017
@@ -1271,7 +1221,6 @@ La DGEF se définit principalement comme une « administration d’état-major �
 Dans le cadre de ses relations avec les préfets de région responsables de BOP déconcentrés pour les deux programmes de la mission (programmes 303 et 104) la DGEF anime des dialogues de gestion avec chaque préfet de région ou ses représentants dans les domaines couverts par les indicateurs, soit principalement le domaine de l’asile et de l’immigration irrégulière, et le volet accompagnement sanitaire des retenus dans les centres de rétention administrative des régions concernées.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 59 -->
 
 En outre, plusieurs textes encadrent l’exercice par la DGEF de sa tutelle sur l’OFPRA et l’OFII 27.
 
@@ -1288,7 +1237,6 @@ Un nouveau contrat d’objectifs et de performance (COP) a été signé le 12 ja
 [^27]: 27 Circulaire du Premier ministre du 26 mars 2010 relative au pilotage stratégique des opérateurs de l’État, circulaire du Premier ministre du 23 juin 2015 relative au « pilotage des opérateurs et autres organismes publics contrôlés par l’État », instruction ministérielle du 9 mai 2016 relative au renforcement de l’exercice de la tutelle et au pilotage stratégique des opérateurs du ministère de l’intérieur.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Le contrat d’objectifs et de performance OFPRA 2016-2018
 
@@ -1319,7 +1267,6 @@ L’office contribue aux indicateurs de performance du programme 104 « intégra
 Le contrat d’objectifs et de performance 2013-2015 de l’OFII a été actualisé en 2014. Il s’agissait d’adapter l’établissement aux orientations fixées par le Gouvernement.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 61 -->
 
 <!-- tableau id=p061-t176 pages=61 -->
 |  |
@@ -1336,7 +1283,6 @@ L’indicateur majeur de la mission concerne le délai moyen d’instruction des
 La quasi-totalité des mesures du plan d’action précité (cf. supra § 3.2.1.1.) est aujourd’hui en vigueur : création d’un comité d’harmonisation, de groupes thématiques concernant les vulnérabilités, d’un portail métier rassemblant les outils d’aide à l’instruction et à la protection, mutualisation des principaux flux représentant 30 % de la demande, instauration d’un traitement adapté de la demande d’asile, délégation de signature à des officiers de protection, généralisation de la numérisation des dossiers, modernisation du management, développement de la mobilité et de la transparence des postes, enrichissement des tâches et des parcours des agents de catégorie B et C.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Le plan d’action a été adapté pour favoriser la mise en œuvre des évolutions apportées par la loi n° 2015-925 du 29 juillet 2015 portant réforme du droit d’asile et prendre en compte les effets de la crise migratoire sur la hausse des flux de demandes.
 
@@ -1347,7 +1293,6 @@ La nécessité de développer la gestion mutualisée des principaux flux de dema
 Enfin, pour répondre au plan gouvernemental du 12 juillet 2017, l’OFPRA a renforcé dès l’été 2017 sa présence territoriale par l’intensification de ses « missions foraines » prioritairement dans les métropoles de Metz et de Lyon. Ce dispositif à caractère expérimental est reconduit en 2018.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 63 -->
 
 Nouvelles garanties procédurales
 
@@ -1370,7 +1315,6 @@ Des mesures relatives à l’organisation et au traitement de la demande d’asi
 -les nouveaux outils d’orientation préalable et d’affectation intégralement dématérialisée des dossiers de demande d’asile ont été pleinement mis en place à partir des convocations de juin 2017. Ce dispositif représente l’aboutissement d’une démarche engagée dès 2010, avec la numérisation systématique et exhaustive du dossier de demande d’asile ; - L’investissement dans ces nouveaux outils a définitivement déchargé les différents acteurs de l’office de la manipulation du dossier papier, améliorant la productivité de ses agents, ce qui a permis de limiter le nombre de recrutements supplémentaires nécessaires au respect des objectifs du nouveau cadre d’instruction des demandes déterminés par la loi du 29 juillet 2015 et déclinés par le COP 2016/2018 ; - l’office a également modifié le pilotage de son activité de manière à s’adapter au passage d’une gestion de stock à une gestion de flux (adaptation des outils de prévision, des outils numériques, des compétences métier, réunions de pilotage, etc.).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### 3.2.2.1 Le délai de traitement de la demande d’asile par l’OFPRA s’est nettement amélioré au cours de l’année 2017
 
@@ -1394,7 +1338,6 @@ Le stock dit « réel » de dossiers en cours d’instruction à l’OFPRA (les 
 En période de résorption des stocks de dossiers de demandes, situation que connait l’OFPRA depuis 2016, l’indicateur dit de « délai moyen d’instruction », calculé sur la base du nombre de jours écoulés entre les dates d’introduction de la demande à l’office et de décision, est mathématiquement amené à s’accroître. Pour la DGEF il reste à ce jour l’indicateur principal de mesure de la performance de l’OFPRA (inscrit dans le COP). Pour autant, il n’est plus représentatif à lui seul de la performance actuelle de l’office.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 65 -->
 
 Cette résorption du stock des demandes a en effet eu pour conséquence de retarder la réduction des délais d’instruction. En moyenne sur l’année 2017, le délai de traitement de l’office (toutes procédures confondues), s’élève à 185,3 jours, contre 183,3 jours en 2016 (6 mois et 1 jour). L’âge moyen du stock ayant cependant été réduit de manière importante suite à ce « déstockage », le délai mensuel constaté à partir de septembre a pu ensuite diminuer de 46 jours lors des trois derniers mois de l’année. Ainsi, le délai d’instruction constaté à date au 31 décembre 2017 a atteint 160,5 jours contre 178,8 au 31 décembre 2016.
 
@@ -1403,7 +1346,6 @@ Les délais de traitement ont donc entamé une phase de réduction en 2017 mais 
 Le schéma ci-après, transmis par la DGEF, présente les délais de traitement de la demande d’asile ainsi que les cibles du plan d’action de juillet 2017.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 -->
 
 ###### Frises des délais de traitement de la demande d’asile – Moyenne de l’année 2017
 
@@ -1486,7 +1428,6 @@ migratoire
 après enregistrement en GUDA)
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 67 -->
 
 ###### 3.2.2.2 L’augmentation du nombre de décisions rendues par l’OFPRA a entraîné mécaniquement une augmentation des recours adressés à la CNDA28
 
@@ -1507,7 +1448,6 @@ En 2017, le taux de protection s'établit à 27 % à l'OFPRA et à 36 % en prena
 [^28]: 28 Cf. CNDA rapport d’activité année 2017, février 2018. 29Le délai prévisible moyen correspond au nombre de dossiers en stock en fin d’année divisé par le nombre de décisions rendues. Le délai moyen constaté global correspond à la somme des délais de jugement de toutes les affaires traitées sur une période donnée, divisée par le nombre de dossiers effectivement jugés dans la même période (il prend en compte l’ancienneté des dossiers).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### 3.2.3 Le contrôle et le suivi de l’ADA
 
@@ -1528,7 +1468,6 @@ L’intégration de la démarche de contrôle interne au fonctionnement quotidie
 L’OFII avait ouvert en 2016, en lien avec la DGEF, plusieurs chantiers de rationalisation des processus de gestion de l’allocation.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 69 -->
 
 Les principales actions de rationalisation
 
@@ -1553,7 +1492,6 @@ L’augmentation du nombre de places relevant du dispositif national d’accueil
 [^30]: 30 Par exemple : mieux identifier les demandeurs hébergés dans les structures financées par le programme 177.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Ces évolutions permettent d’accélérer l’entrée dans la procédure des demandeurs d’asile et rendent possible une gestion plus fluide de leurs parcours.
 
@@ -1566,7 +1504,6 @@ Les places en hébergement d’urgence au titre de « l’Accueil temporaire –
 Les places en hébergement d’urgence gérées par les services déconcentrés sont au nombre de 18 514 (dont 49 % en hôtel). L’exécution au 31 décembre 2017 s’élève à 120,2 M€, soit un écart de + 119 % par rapport à la LFI 2017. Cette augmentation en cours d’exercice est une constante (+ 45 % en 2016). Cependant son ampleur est inédite. La LFI 2017 prévoyait au titre de cette catégorie d’hébergement 54,4 M€ soit 49,54 % de moins que les dépenses exécutées en 2016.  Cette baisse devait être compensée par l’absorption des CAO et la création des places dans le dispositif PRAHDA pour 81,4 M€ (total HUDA déconcentré : 135,9 M€ en LFI contre 139,1 M€   dépensés en 2016). Ces prévisions ne se sont pas réalisées et l’exécuté 2017 de l’hébergement d’urgence dédié déconcentré s’élève à 268,3 M€ dont 120,6 M€ de places d’urgence déconcentrées.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 71 -->
 
 L’hébergement d’urgence en CAO compte 9 697 places pour un montant exécuté de 102,6 M€ en augmentation de  92,13 % par rapport à la LFI.
 
@@ -1585,7 +1522,6 @@ I - Les CADA appartiennent à la catégorie des établissements sociaux et médi
 II - L’HUDA est quant à lui soumis à une réglementation plus souple, puisqu’il fait partie des structures soumises à déclaration, relevant de l’article L. 322-1 du CASF. Ce parc, qui a connu des évolutions importantes avec la création de plusieurs nouveaux dispositifs entre 2015 et 2017, comprend :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 1 - l’HUDA déconcentré : géré par les services de l’État dans les
 
@@ -1596,7 +1532,6 @@ territoires, ce dispositif constitue une variable d’ajustement face à la satu
 4 - le PRAHDA (programme d’accueil et d’hébergement des demandeurs d’asile) : mis en place en 2017 dans le cadre d’une procédure de commande publique, ce dispositif comprend 5 351 places, dont l’objectif est d’assurer l’accueil d’un plus grand nombre de demandeurs d’asile. Les PRAHDA ont notamment vocation à accueillir des personnes placées sous procédure « Dublin », dans l’attente de leur transfert vers l’État responsable de l’examen de leur demande d’asile. Le recours à la procédure d’appel d’offres a constitué une démarche novatrice dans le domaine de l’hébergement des demandeurs d’asile. La mise en concurrence des soumissionnaires a permis une amélioration des prestations proposées, notamment au regard des nuitées hôtelières dépourvues d’accompagnement social auxquelles les places de PRAHDA ont pour partie vocation à se substituer, et ce pour un coût maîtrisé sur les cinq prochaines années (17,50 € par place et par jour en Ile-de-France et 16,50 € dans les autres régions). L’ensemble du marché a été remporté par la SAEM ADOM ;
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 73 -->
 
 ###### 5 - les CAES (centres d’accueil et d’examen des situations) : initiés
 
@@ -1609,7 +1544,6 @@ Une note d’information publiée à la fin de l’exercice budgétaire 2017 vis
 [^31]: 31 Information INTV1732719J du 4 décembre 2017 relative à l'évolution du parc d'hébergement des demandeurs d'asile et des réfugiés.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### 3.2.4.2 Une rationalisation des coûts d’hébergement à poursuivre32
 
@@ -1628,7 +1562,6 @@ Les hébergements permettent d’offrir aux demandeurs un accompagnement différ
 [^32]: 32 Cf. Référé du Premier Président de la Cour des comptes au Premier ministre n° S 2015 0977 1 du 30 juillet 2015 sur l’accueil et l’hébergement des demandeurs d’asile.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 75 -->
 
 -3ème niveau : accompagnement renforcé en centres d’accueil pour demandeurs d’asile  (CADA) pour les demandeurs d’asile en procédure normale.
 
@@ -1649,7 +1582,6 @@ Recommandation n°3 : Apurer l’ensemble des impayés des prestations ATA vis-�
 La première de ces recommandations a été mise en œuvre de manière incomplète. Elle doit être modifiée pour tenir compte d’une part de la pression migratoire persistante et d’autre part des récentes décisions du Conseil d’État.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Des efforts de rebasage ont été réalisés dans la loi de finances initiale pour 2017 par rapport à la LFI 2016 en ce qui concerne l’ADA, l’hébergement et l’OFPRA :
 
@@ -1660,7 +1592,6 @@ Cependant les crédits prévus en LFI 2017 au titre l’action 2 du programme 30
 Le budget 2017 a en effet été construit sur l’hypothèse d’une évolution à la hausse de 10 % de la demande d’asile par rapport à 2016. Or, l’évolution des flux a été supérieure à cette prévision (+ 22 % d’enregistrements de demandes d’asile par les guichets uniques et + 17 % de demandes introduites auprès de l’OFPRA (hors mineurs accompagnants). Cette augmentation a eu pour conséquence d’accroître le besoin de financement des conditions matérielles d’accueil des demandeurs d’asile et a justifié les ouvertures en décret d’avance pour l’ADA et l’hébergement d’urgence des demandeurs d’asile (CAO et HUDA déconcentré).
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 77 -->
 
 ###### Les personnes relevant de la procédure dite de « Dublin III »
 
@@ -1675,7 +1606,6 @@ S’agissant de l’ADA, le nombre moyen de bénéficiaires par mois s’élève
 Dans sa décision précitée du 23 décembre 2016 le Conseil d’État a ordonné la revalorisation du montant additionnel à verser aux demandeurs d’asile. Cette revalorisation, qui n’avait pas été prévue dans le budget 2017, a justifié une partie des insuffisances de crédits constatées pour l’ADA. Le versement du « pécule » est évalué à près de 130 M€ en année pleine sur la base de la règlementation actuellement. Ce coût sera encore supérieur de plusieurs millions d’euros avec la prise en compte de la revalorisation décidée par le Conseil d’Etat dans son arrêt du 17 janvier 2018 qui devra entrer en vigueur le premier juin de cette année.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Le bilan des actions engagées en 2016  par l’OFII, en lien avec la DGEF et l’OFPRA, afin de rationaliser sa gestion et de générer des économies est encore partiel.
 
@@ -1692,7 +1622,6 @@ Le stock ayant été réduit, les délais devraient continuer à baisser en 2018
 [^33]: 33 Article 9 du projet de loi « pour une immigration maîtrisée et un droit d’asile effectif ».
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 79 -->
 
 Les délais préalables à l’introduction de la demande de l’asile auprès de l’OFPRA restent cependant insatisfaisants.
 
@@ -1713,6 +1642,5 @@ Recommandation n°2 (DGEF) : Conformément aux objectifs de performance assigné
 Recommandation n°3 (DGEF) : Afin de réduire les délais d’examen de la situation des demandeurs d’asile et le coût de ces procédures, accélérer l’enregistrement des demandeurs en amont de la procédure d’instruction à l’OFPRA et renforcer l’échange de communication entre les « guichets uniques » et l’OFPRA.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Recommandation n°4 (DGEF, DEPAFI, direction du budget): Poursuivre l’apurement de la dette auprès de Pôle emploi sans attendre l’extinction des droits acquis des bénéficiaires de l’ATA résiduelle.

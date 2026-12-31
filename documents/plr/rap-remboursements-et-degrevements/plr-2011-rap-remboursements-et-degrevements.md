@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -77,7 +76,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements Mission 7 -->
 
 ### MISSION
 
@@ -88,7 +86,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits 9
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -111,7 +108,6 @@ En 2011, la cible de l'indicateur 1.1 " taux de réclamations contentieuses rela
 Par ailleurs, l'exécution 2011 s'est soldée pour le programme 201 par un niveau de remboursements et de dégrèvements supérieur de 3,1 % aux montants prévisionnels inscrits en LFI mais inférieur de 2,0 % par rapport aux montants inscrits en LFR IV. L'écart observé entre l'exécution et la prévision de la LFI résulte notamment du dynamisme des remboursements relatifs à l'action 01 " taxe professionnelle et contribution économique territoriale ". L'objectif partagé par ces deux programmes est de permettre aux usagers de bénéficier de leurs droits en matière de remboursements et dégrèvements d'impôts le plus rapidement possible, tout en garantissant le bien fondé des dépenses au regard de la législation. L'amélioration de la qualité du service rendu se traduit notamment pour les usagers professionnels par une gestion plus souple de leur trésorerie qui améliore leur compétitivité. La poursuite de cet objectif s'inscrit dans une démarche d'efficience et s'appuie sur la recherche de  simplifications, la réorganisation des processus, et le recours aux nouvelles technologies.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS Mission Remboursements et dégrèvements 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -135,7 +131,6 @@ Par ailleurs, l'exécution 2011 s'est soldée pour le programme 201 par un nivea
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -163,7 +158,6 @@ Par ailleurs, l'exécution 2011 s'est soldée pour le programme 201 par un nivea
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS Mission Remboursements et dégrèvements 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -196,7 +190,6 @@ Par ailleurs, l'exécution 2011 s'est soldée pour le programme 201 par un nivea
 # PROGRAMME 200
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 13 -->
 
 ### PROGRAMME 200
 
@@ -213,7 +206,6 @@ Par ailleurs, l'exécution 2011 s'est soldée pour le programme 201 par un nivea
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -234,7 +226,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts d’É
 ### INDICATEUR 1.3 Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -284,7 +275,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts d’É
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p016-t113 pages=16 -->
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -297,7 +287,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts d’É
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 17 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -347,7 +336,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts d’É
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p018-t236 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -369,7 +357,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts d’É
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -394,7 +381,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts d’É
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -418,7 +404,6 @@ Action n°12 (13,62 %)
 Action n°13 (8,51 %)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 200 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -433,7 +418,6 @@ ACTION n° 12 : Remboursements et dégrèvements liées à des politiques publiq
 ACTION n° 13 : Remboursements et dégrèvements liés à la gestion des produits de l’Etat
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -472,7 +456,6 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 Source des données : Les résultats de l’indicateur sont collectés à partir des applications informatiques de la DGFiP. Les sources sont les mêmes que celles servant au calcul de la composante TVA de l’indicateur n° 1.1 du présent programme.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 23 -->
 
 ### INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
@@ -501,7 +484,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours. Pour ce qui est de cet indicateur, la DGFiP s'est engagée depuis plusieurs années dans une démarche résolue d'accélération de ses délais de traitement pour faire bénéficier les usagers de leurs droits le plus rapidement possible. Le processus de traitement des demandes de remboursements de crédits de TVA poursuit toutefois un double objectif qui est, d'une part, de permettre aux usagers de bénéficier de leurs droits dans les meilleurs délais et, d'autre part, de garantir le bien-fondé des décisions au regard de la législation. Ainsi, le niveau cible de cet indicateur est un point d'équilibre entre ces deux axes, garant à la fois de la qualité de service et du respect de la législation et donc de l'intégrité budgétaire. Approcher ou atteindre une performance de 100 % serait inapproprié du fait du risque budgétaire que représenteraient des remboursements insuffisamment contrôlés, dans un contexte où la fraude portée par des demandes de remboursement de crédits de TVA doit être surveillée avec attention. L'objectif prioritaire de traiter, dans un délai inférieur ou égal à 30 jours, 80 % des demandes de remboursement de crédits de TVA et de restitutions d'acomptes ou de trop versé d'impôt sur les sociétés a été reconduit en 2011. À fin 2011, 89,52 % des demandes de remboursement de crédit TVA et de restitutions d'acomptes ou de trop versé d'IS ont été remboursés en moins de 30 jours, proportion en léger repli par rapport à 2010 (91,46 %) cette baisse étant essentiellement imputable à la diminution de la composante TVA de l'indicateur.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 La composante TVA de l'indicateur À fin décembre 2011, l'indicateur atteint 88,91 %, en baisse de près de deux points par rapport à fin décembre 2010 (90,89 %) mais son niveau reste très supérieur à l'objectif assigné de 80 %. Ce recul de l'indicateur s'explique essentiellement par l'augmentation du nombre de demandes de remboursements de crédits de TVA reçues entre 2010 et 2011 (plus 6,3 %). Dans ces conditions, le nombre de demandes ayant reçu une suite favorable ou partiellement favorable dans un délai inférieur ou égal à 30 jours évolue lui-aussi sensiblement entre les deux années (1,49 million de demandes en 2011 contre 1,40 million en 2010). De manière plus subsidiaire, la mise en œuvre, depuis septembre 2011, de nouvelles modalités d'exécution comptable des remboursements de crédit de TVA qui se traduisent par de nouvelles missions dévolues aux cellules comptables des Services des Impôts des Entreprises (SIE) contribue également au léger recul de l'indicateur. La composante IS de l'indicateur Le taux de la composante IS de l'indicateur qui indique le pourcentage des demandes de restitution d'excédent de versement d'impôt sur les sociétés ayant reçu une suite favorable ou partiellement favorable dans un délai inférieur ou égal à 30 jours, s'établit, pour l'année 2011, à 93,58 % contre 94,68 % en 2010. En 2011, 212 086 des 226 647 demandes de restitution ayant reçu une suite favorable ou partiellement favorable ont été satisfaites dans un délai inférieur ou égal à 30 jours. L'évolution observée entre 2010 et 2011 traduit un retour progressif aux résultats obtenus avant la mise en œuvre du plan de relance qui avait introduit un dispositif de remboursement accéléré des excédents d'acomptes d'impôt sur les sociétés. Le taux demeure toutefois très supérieur à l'objectif assigné de 80 % et témoigne du maintien de la réactivité et de l'efficacité des services dans le traitement des demandes. Le rapport n° 1967 de l'Assemblée nationale - annexe n° 39 Remboursements et dégrèvements - produit par le rapporteur spécial Monsieur Cousin dans le cadre du PLF 2010, a émis une série de recommandations. Deux d'entre elles sont traitées dans le présent document. Recommandation n° 1 Distinguer au sein de l'indicateur 1.1 (REMB) les remboursements d'IS et de TVA.
 
@@ -525,7 +507,6 @@ Recommandation n° 2 - Préciser la part des crédits remboursés et celle des c
 - en imputation comme moyen de paiement - en restitution au titre des excédents remboursés (figurant au Programme 200).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 25 -->
 
 - Restitutions d'acomptes d'IS : préciser le montant des versements réalisés par les entreprises au moment de la régularisation en raison du trop faible montant des acomptes versés (solde brut). Les montants de solde brut versés sont les suivants :
 
@@ -552,12 +533,10 @@ INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non
 Au 31 décembre 2011, avec un résultat de 97,99 %, l'objectif de l'indicateur, fixé pour 2011 à 96,22 %, est assez largement dépassé. Ce bon résultat de l'indicateur atteste de la mobilisation des services locaux et de la maîtrise de l'activité contentieuse de masse dans un contexte de stabilisation du flux annuel des réclamations contentieuses (- 0,2 %, soit 3 595 réclamations de moins) et d'augmentation des demandes gracieuses (+ 6,3 %, soit 25 993 demandes supplémentaires) portant sur l'IR et la CAP entre 2010 et 2011. En effet, si les réclamations portant sur la contribution à l'audiovisuel public diminuent de 2,7 % (- 12 720 affaires) sur cette période, celles portant sur l'impôt sur le revenu augmentent de 0,7 % (+ 9 125 affaires). Le contentieux IR hors PPE progresse de + 3,7 % (37 757 réclamations supplémentaires) alors que le contentieux PPE poursuit sa décrue (- 10,1 %, soit – 28 632 réclamations). Même si l'indicateur ne couvre pas les demandes gracieuses, avec plus d'un million de demandes annuelles, le traitement de ces dernières représente une charge non négligeable dans l'activité des services. A ce titre, si les demandes portant sur l'IR sont stables en 2011 (177 172 demandes reçues contre 176 996 en 2010), celles relatives à la CAP augmentent de 10,9 % (soit 25 817 affaires supplémentaires).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Pour information, au niveau national, tous impôts confondus, avec 3 539 937 affaires reçues en 2011 contre 3 562 011 en 2010, le flux contentieux diminue légèrement (- 0,6 %, soit – 22 074 affaires). Le flux gracieux suit la même tendance (1 087 297 demandes reçues en 2011 contre 1 096 866 en 2010, soit - 0,9 %). Ainsi, avec 4 627 234 affaires reçues en 2011, le flux total (contentieux-gracieux) diminue légèrement pour la deuxième année consécutive (- 0,7 % par rapport à 2010, soit 31 643 affaires de moins). Dans ce contexte, la cible 2012 (96,3 %) reste ambitieuse et réaliste ; elle tient compte des contraintes liées au niveau déjà élevé de l'indicateur, du volant incompressible d'affaires qui nécessitent un délai d'instruction supplémentaire pour garantir le bien fondé juridique de la décision, de la forte sensibilité de l'activité contentieuse à des dispositifs législatifs parfois complexes (certains crédits d'impôts d'IR et la PPE) et de la restructuration du réseau de la DGFiP dans le cadre de la fusion.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -605,7 +584,6 @@ Pour information, au niveau national, tous impôts confondus, avec 3 539 937 aff
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p028-t113 pages=28 -->
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
@@ -620,7 +598,6 @@ Pour information, au niveau national, tous impôts confondus, avec 3 539 937 aff
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 <!-- tableau id=p029-t170 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -656,7 +633,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -685,7 +661,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 La consommation de crédits de cette action au titre de l’exercice 2011 s’établit à 9 707 M€ alors que l’autorisation d’engagement inscrite en LFI était fixée à 10 300 M€, la prévision ayant été revue à 9 792 M€ en LFR II. Pour mémoire, l’exécution était de 11 059 M€ en 2010. Le montant des restitutions d’excédents d’acompte dépend non seulement de l’évolution du bénéfice fiscal, qui détermine le montant net d’impôt sur les sociétés, mais également de la volatilité de ce bénéfice fiscal autour de l’évolution moyenne : pour une évolution donnée du bénéfice fiscal moyen, plus la volatilité des bénéfices fiscaux individuels autour de cette moyenne est grande, plus il y a de restitutions d’excédents d’acompte. L’évolution du bénéfice fiscal 2010 (+5,1%) est in fine inférieure à ce qui avait été anticipé en LFI, et il semblerait que la volatilité soit également plus faible. La révision à la baisse de la prévision de la recette nette d’impôt sur les sociétés intervenue dans le cadre de la LFR I pour 2011 (de 43 097 M€ à 40 902 M€) n’a pas impacté la prévision des remboursements d’excédents d’acomptes d’IS : l’abaissement correspondant à la reprise en base des moins-values constatées fin 2010 a été intégralement imputé sur l’impôt brut. À l’occasion de la LFR II, la prévision de la recette nette de l’impôt sur les sociétés a, à nouveau, été révisée à la baisse (-2,2 M€) par rapport à la prévision de la LFR I pour 2011, pour atteindre 40 902 M€ (y compris l’effet des mesures de redressement décidées en LFR II alors estimées à 820 M€). Cette prévision, retenue également dans le cadre du projet de loi de finances pour 2012, correspondait à une progression spontanée de l’IS net de 7,6 % en 2011 par rapport à l’exécution 2010 et était établie sur la base d’une hypothèse de croissance du bénéfice fiscal 2010 de +5,1 %, estimée à partir des recouvrements de solde net (avril 2011) et de deuxième acompte (juin 2011). Les prévisions de restitutions d’excédents d’acompte ont été revues à la baisse à cette occasion, en cohérence avec le niveau des décaissements alors constatés. Par rapport cette prévision, maintenue en LFR III et en LFR IV, l’exécution est en légère plus-value (85 M€), le montant du solde d’IS et les remboursements des excédents ayant été simultanément supérieurs aux montants anticipés (volatilité plus grande de l’évolution du bénéfice fiscal des sociétés clôturant en cours d’année). De manière marginale, les remboursements de contributions sur les revenus locatifs s’élèvent à 12 M€ en 2011 (10 M€ en 2010), les remboursements de contribution sociale sur les bénéfices sont de 1,4 M€ en 2011.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 ### Sous-action 11-02 : taxe sur la valeur ajoutée
 
@@ -703,7 +678,6 @@ Le coût budgétaire du bouclier fiscal pour 2011 a été estimé à 665 M€ en
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -737,7 +711,6 @@ La baisse de l’exécution entre 2010 et 2011 est essentiellement due :
 En sens inverse, les parts restituées du crédit d’impôt au titre des intérêts d’emprunt supportés à raison de l’acquisition ou de la construction de l’habitation principale (effet de génération) et du crédit pour frais de garde d’enfant (augmentation des dépenses entre 2009 et 2010) augmentent légèrement entre 2010 et 2011.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 33 -->
 
 ### Sous- action 12-03 : impôt sur les sociétés
 
@@ -770,7 +743,6 @@ Enfin, cette sous-action concerne également les remboursements forfaitaires ré
 Cette sous-action a été exécutée à hauteur d’environ 3 M€ en 2011 (2 M€ en 2010).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Sous-action 12-06 : contribution à l'audiovisuel public (CAP)
 
@@ -816,7 +788,6 @@ Cette baisse est constatée sur plusieurs postes :
 En revanche, il convient de noter une hausse des intérêts moratoires entre 2010 et 2011 : 248 M€ en 2011 contre 179 M€ en 2010.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 35 -->
 
 <!-- tableau id=p035-t150 pages=35 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -849,7 +820,6 @@ En revanche, les dégrèvements de taxe sur les salaires, bien qu’en légère 
 Pour mémoire, les remboursements d’impôt dus aux collectivités de Saint-Martin et de Saint-Barthélemy (2,5 M€ en 2011), les dégrèvements d’ISF et de taxe sur les bureaux et les restitutions de contribution sur la valeur ajoutée des entreprise (CVAE) au bénéfice de La Poste figurent également au sein de cette sous-action.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Sous-action 13-04 : taxe sur la valeur ajoutée : dégrèvements et restitutions
 
@@ -870,7 +840,6 @@ La LFI prévoyait une cible à 149 M€. Le montant dégrevé s’élève in fin
 # PROGRAMME 201
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 39 -->
 
 ### PROGRAMME 201
 
@@ -887,7 +856,6 @@ La LFI prévoyait une cible à 149 M€. Le montant dégrevé s’élève in fin
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -904,7 +872,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts locaux
 ### INDICATEUR 1.1 Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -931,7 +898,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts locaux
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -953,7 +919,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts locaux
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 43 -->
 
 <!-- tableau id=p043-t236 pages=43 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -974,7 +939,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts locaux
 (*) y.c. FDC et ADP
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -997,7 +961,6 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts locaux
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 201 45 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1024,7 +987,6 @@ Action n°03 (29,83 %)
 Action n°04 (3,96 %)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1051,7 +1013,6 @@ ACTION n° 03 : Taxe d’habitation
 ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 47 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1074,7 +1035,6 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 En 2011, le taux des réclamations contentieuses traitées dans le délai d'un mois en matière de taxe d'habitation progresse encore, atteignant 98,2 % (97,3 % en 2010). Avec environ 892 000 réclamations reçues contre 872 000 l'année précédente, le contentieux TH qui avait sensiblement fléchi en 2010 et 2009 progresse légèrement en 2011 (+ 1,6 %, soit environ 14 200 réclamations supplémentaires par rapport à 2010). Représentant un tiers du flux contentieux total des particuliers, ce contentieux demeure important en volume, les erreurs d'affectation à la suite d'une non déclaration ou d'une mauvaise gestion des déménagements constituant, comme les années précédentes, le motif le plus fréquent des réclamations (59 % du nombre de dégrèvements et 61 % des montants dégrevés en TH sont fondés sur ce motif). Par ailleurs, le nombre de demandes gracieuses s'accroît à nouveau entre 2010 et 2011 (+ 3,4 % soit environ 13 200 affaires supplémentaires). Cette évolution, imputable sans aucun doute au contexte économique dégradé, s'explique également par la disparition du dégrèvement spécifique accordé aux allocataires du RMI non totalement couverts, pour les allocataires du RSA par le dégrèvement de droit commun de plafonnement de la taxe d’habitation en fonction des revenus. En effet, au cours de l’année 2011, environ 38 000 remises de TH ont été prononcées sur ce motif.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1101,7 +1061,6 @@ En 2011, le taux des réclamations contentieuses traitées dans le délai d'un m
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 49 -->
 
 <!-- tableau id=p049-t170 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1137,7 +1096,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1172,7 +1130,6 @@ La prévision retenue en LFI 2011 s’élevait à 6 458 M€, et a été revue �
 - Le plafonnement de la taxe professionnelle en fonction de la valeur ajoutée et, plus marginalement, les dégrèvements TP résiduels se sont avérés d’un niveau plus élevé qu’attendu. Au total, l’écart de 341 M€ par rapport à la dernière cible résulte d’une surestimation des dégrèvements liés aux nouveaux impôts économiques locaux (dont plafonnement à la valeur ajoutée, dégrèvements barémiques et transitoires, non compensés par la sous-estimation des autres dégrèvements) partiellement compensée par une sous-estimation du niveau des dégrèvements liés à la taxe professionnelle.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 51 -->
 
 <!-- tableau id=p051-t149 pages=51 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -1211,7 +1168,6 @@ L’autorisation d’engagement inscrite en LFI pour 2011 était de 750 M€. Ce
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

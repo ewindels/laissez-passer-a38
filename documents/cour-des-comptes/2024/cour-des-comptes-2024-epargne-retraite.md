@@ -63,7 +63,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - B - Des performances de long terme décevantes pour les produits assis sur l’assurance-vie — p. 58
@@ -112,7 +111,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 L’indépendance institutionnelle des juridictions financières et l’indépendance statutaire de leurs membres garantissent que les contrôles effectués et les conclusions tirées le sont en toute liberté d’appréciation.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La contradiction implique que toutes les constatations et
 
@@ -167,7 +165,6 @@ On peut y trouver des variables telles que les versements volontaires sur des pl
 L’objectif des traitements réalisés était de dresser le profil des cotisants à un plan d’épargne retraite comparativement à la population générale (âge, revenu, situation du foyer fiscal), ainsi que d’obtenir des montants globaux de versements volontaires. Le second objectif était d’estimer le coût pour les finances publique du dispositif d’épargne retraite.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le projet de rapport a été délibéré le 16 juillet 2024 par la première chambre, présidée par Mme Camby et composée de M. Barbé, M. Turenne, M. Vareille, M. Von Lennep, conseillers maîtres, ainsi que, en tant que rapporteurs, Mme Bouzanne des Mazery, conseillère maître, M. Huart, conseiller maître, M.  d’Hondt, conseiller référendaire en service extraordinaire et en tant que contre-rapporteur, M. Giannesini,  conseiller maître.
 
@@ -190,7 +187,6 @@ La France étant dotée d’un système de retraite obligatoire par répartition
 [^1]: 1 Directive européenne IORP II (Institutions of Occupationnal Retirement Provisions) du 14 décembre 2016 concernant les activités et la surveillance des institutions de retraite professionnelles (IRP). Elle vise à limiter l’activité des IRP aux prestations de retraite et aux activités qui en découlent afin notamment que, en cas de faillite de l’entreprise d’affiliation, les actifs de l’IRP soient sauvegardés dans l’intérêt des affiliés et des bénéficiaires.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Quatre ans après les modifications opérées par la loi Pacte et dans une période où les finances publiques sont soumises à de fortes contraintes, la Cour des comptes a jugé utile de procéder à une évaluation du dispositif d’épargne retraite. Elle s’est notamment appuyée sur les données de la direction générale du Trésor (DGT) et de la direction de la recherche, des études, de l’évaluation et des statistiques (Drees).
 
@@ -223,7 +219,6 @@ Le système français d’épargne retraite par capitalisation est donc conçu e
 [^3]: 3 Un adhérent peut être titulaire d’un contrat, mais ne pas cotiser.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### La loi Pacte a-t-elle favorisé une plus large diffusion de l’épargne retraite dans la population française ?
 
@@ -252,7 +247,6 @@ L’analyse par produits réalisée par la Cour à partir des données transmise
 La pondération en actions des placements réalisés sur les fonds d’épargne salariale sur lesquels émargent les PER collectifs d’entreprise atteint 24 % (32 % en tenant compte de la part action des placements diversifiés), sans qu’il soit possible de distinguer entre ce qui correspond aux plans d’épargne entreprise (PEE) ou aux plans d’épargne retraite collectifs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Quelques années après l’adoption de la loi Pacte, qui avait entre autres objectifs celui de favoriser l’investissement dans l’économie productive, les placements auxquels donnent lieu l’épargne retraite assurantielle demeurent donc caractérisés par une prédominance des fonds euros et, pour l’épargne retraite compte-titres, par une forte pondération en produits de taux. La propension à porter du risque en actions pourrait être accentuée par une invitation plus forte à investir dans les PME/ETI, comme la loi Industrie verte d’octobre 2023 enjoint de le faire.
 
@@ -283,7 +277,6 @@ L’épargne retraite a certes connu un développement significatif ces dernièr
 [^4]: 4 Directive européenne IORP II (Institutions of Occupationnal Retirement Provisions) du 14 décembre 2016 concernant les activités et la surveillance des institutions de retraite professionnelles (IRP). Elle vise à limiter l’activité des IRP aux prestations de retraite et aux activités qui en découlent afin notamment que, en cas de faillite de l’entreprise d’affiliation, les actifs de l’IRP soient sauvegardés dans l’intérêt des affiliés et des bénéficiaires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Sans modifier les fondements du système d’épargne supplémentaire, la loi Pacte du 22 mai 2019 a eu pour objectif d’orienter davantage les placements vers le financement de l’économie productive et de dynamiser la collecte grâce à une simplification et une homogénéisation des produits. Le dynamisme actuel de l’épargne retraite est surtout le fait du nouveau produit créé par la loi, le PER (pour Plan d’épargne retraite), qui simplifie et rend plus attractif le dispositif proposé aux épargnants, notamment individuels. Encouragé par les pouvoirs publics, qui espèrent favoriser ainsi la constitution d’une épargne longue dirigée vers les fonds propres des entreprises, ce dynamisme est réputé sans effet sur les finances publiques, les déductions fiscales des cotisations annuelles n’étant plus répertoriées parmi les dépenses fiscales depuis 2011. L’argument fiscal semble cependant déterminant dans la décision de souscription de ce produit, ce qui amène à s’interroger sur cette supposée neutralité fiscale.
 
@@ -322,7 +315,6 @@ Principalement défini et organisé comme un système de collecte d’une éparg
 Peu outillé, le suivi de ce dispositif est surtout réalisé par les administrations relevant du ministère de l’économie et des finances, au premier rang desquelles la direction générale du Trésor. Son évaluation est rendue difficile par la pluralité de ses objectifs, pour la plupart non explicités, aucune cible n’étant identifiée en matière de complément de retraite.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ## I - Une sédimentation historique de dispositifs disparates, une simplification opérée par la loi Pacte
 
@@ -359,7 +351,6 @@ Le contrat « article 39 » enfin, était un contrat collectif de retraite « à
 [^9]: 9 Les versements volontaires du salariés (hors CET) sont plafonnés à 25 % de sa rémunération annuelle brute. L’abondement de l’entreprise ne peut dépasser 16 % du plafond annuel de la sécurité sociale, soit 7038,72 € en 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 3 - Les recommandations formulées par la Cour en 2011
 
@@ -402,7 +393,6 @@ Aussi l’exposé des motifs de la loi Pacte met-il en avant quatre justificatio
 - offrir de meilleures perspectives de rendement aux épargnants en favorisant l’investissement de long terme. Dans ce but, la généralisation de la gestion pilotée comme option par défaut doit favoriser une stratégie de placement majoritairement en actions lorsque le départ en retraite est lointain, puis, progressivement en supports dont le rendement est garanti (fonds en euros ou en obligations) à mesure que se rapproche l’échéance du départ en retraite ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - accroitre le nombre de bénéficiaires et les montants épargnés en simplifiant le nombre de dispositifs et en améliorant leur transférabilité;
 
@@ -441,7 +431,6 @@ Alors qu’une présentation « par produit » distingue les trois déclinaisons
 [^15]: 15 Voir I.D.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les règles fiscales du PER sur les versements volontaires permettent de bénéficier de la déductibilité des sommes épargnées des revenus imposables quelle que soit la déclinaison du produit, individuel, collectif ou obligatoire, comme cela s’appliquait notamment sur les PERP et les contrats Madelin. En contrepartie, lors du versement des prestations, les rentes ou le versement en capital sont imposés et soumis à des prélèvements sociaux à la sortie. Les rentes sont soumises au barème progressif de l’impôt sur le revenu et aux prélèvements sociaux. Le versement en capital est soumis au barème de l’IR et exonéré de prélèvements sociaux. Les gains (intérêt et plus-values) sont soumis au prélèvement forfaitaire unique (PFU) de 30 %.
 
@@ -476,7 +465,6 @@ S’il est avéré que la préférence pour la liquidité crée un frein à l’
 16Marie Brière, Améliorer l’attractivité des plans d’épargne  Supplément Revue Banque, n° 88 1er juin 2023 17 Les règles diffèrent si le décès du bénéficiaire intervient avant ou après 70 ans.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 modalités de rachat anticipé visent à rendre le produit plus attractif, avec pour double objectif de favoriser le développement d’une épargne de long terme contribuant au financement de l’économie et de développer un système complémentaire aux régimes obligatoires de retraite ».
 
@@ -521,7 +509,6 @@ Le poids des prestations de retraite supplémentaire est encore plus faible. Il 
 [^18]: 18 En 2010, la baisse de la proportion de cotisations épargne retraite rapportée à la retraite obligatoire est concentrée dans les articles 39.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : part de la retraite supplémentaire dans les cotisations et les prestations
 
@@ -548,7 +535,6 @@ L’existence d’un système de retraite par répartition explique la modestie 
 De par sa composition, l’épargne retraite est fortement dépendante, en termes de flux annuels et d’encours, des paramètres qui influent sur l’ensemble de l’épargne financière que sont les taux d’intérêt, les sommes distribuées par les entreprises dans le cadre de l’épargne salariale, le taux d’épargne, la croissance et l’aversion au risque des ménages.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : flux de placements financiers et épargne des ménages
 
@@ -601,7 +587,6 @@ De 2019 à 2022, l’épargne retraite est passée de 246 Md€ à 284,5 Md€, 
 L’évolution de l’encours de l’épargne retraite assurantielle, qui représente 91 % de l’épargne retraite totale (259 Md€ sur 284,5 Md€ en 2022), accroît sensiblement la part de celle-ci dans l’assurance vie puisqu’elle est passé de 11 % en 2019 à 14 % en 2022, sous l’effet d’un léger renforcement du poids de l’épargne retraite dans les supports en unités de compte20 (UC), et d’un renforcement plus significatif (trois cent trente points de base) de sa part dans les fonds euros, alors que les encours d’assurance vie en fonds euros21 ont eu tendance à se contracter en 2022 et 2023.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’encours de l’assurance-vie a atteint 1 923 Md€ à la fin 2023, au terme d’une année marquée par une collecte nette positive de 30 Md€ sur les unités de compte, et une décollecte nette de 27,6 Md€ sur les fonds euros. Les encours de l’épargne retraite assurantielle en unités de compte ont été impactés à la hausse (+ 18,1 % par rapport à fin 202222) en raison d’une collecte nette positive en unités de compte (+ 7,4 Md€) et d’un effet positif de la valorisation en raison de la bonne tenue des marchés financiers, tandis que les provisions mathématiques en fonds euros demeuraient stables. On constate donc une certaine dissociation entre les mouvements affectant l’assurance vie et l’épargne retraite assurantielle, dont la part investie en fonds euros est relativement épargnée par la décollecte qui touche l’ensemble des fonds euros.
 
@@ -632,7 +617,6 @@ Les données fournies par la Drees, et exploitées chaque année dans la publica
 [^23]: 23 Le communiqué du ministre du 3 octobre 2023, met en avant l’encours estimé à près de 85 Mds € et à plus de 7,4 M de titulaires en mars 2023. 24 Enquête ACEMO-PIPA
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le GIP Union retraite dispose quant à lui des données individuelles recueillies auprès des organismes gestionnaires. Il dispose ainsi des données de 16 millions d’adhérents. En 2023, les données disponibles pour tous portent sur l’existence ou non d’un contrat de retraite supplémentaire mais le montant individuel des encours n’est pas encore disponible pour tous les épargnants. Cette donnée est renseignée progressivement par les organismes gestionnaires et devrait être disponible pour chaque épargnant en 2024. Les données collectées par le GIP Union retraite ne sont à ce stade pas utilisées par les administrations et ne donnent pas lieu à une publication. Elles devraient pourtant constituer à terme une source majeure d’information, ce que confirme la direction générale du Trésor en indiquant que les travaux avec le GIP Union retraite sont en cours afin « d’exploiter cette source d’information pour le suivi des contrats, notamment ceux « dormant », et pour d’éventuelles évolutions réglementaires ».
 
@@ -667,7 +651,6 @@ La formulation de questions évaluatives rappelées en introduction à l’aide 
 Un des apports principaux du travail mené par la Cour est de proposer, au chapitre suivant, une estimation du coût de la dépense fiscale associée à l’épargne retraite. Ce chiffrage inédit a été rendu possible par l’exploitation de la base de données extraite des liasses fiscales de déclaration à l’impôt sur le revenu.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -700,7 +683,6 @@ Dans un contexte de taux d’épargne des ménages en hausse en 2020 et 2021 pen
 Alors qu’au milieu des années 2010, le dynamisme de l’épargne retraite marquait le pas, la loi Pacte a permis une accélération du nombre d’adhésions et une reprise des cotisations, notamment individuelles, portées par le nouveau PER. Cela a entraîné une augmentation des encours totaux, qui tangentent les 300 Md€ fin 2023.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### A - Une épargne retraite individuelle en forte croissance suite à la loi Pacte
 
@@ -744,7 +726,6 @@ Une augmentation du rapport entre le nombre de cotisants et le nombre d’adhér
 [^27]: 27 La loi Pacte permettant les transferts d’anciens dispositifs vers les nouveaux, la DREES souligne que les chiffres de cotisation peuvent avoir été artificiellement gonflé par la comptabilisation de ces transferts au titre de cotisations nouvelles. 28 Il s’agit des adhérents « actifs », c’est-à-dire ceux qui cotisent l’année considérée 29 En euros courants. 30 + 88,9 % en euros constants. 31 + 49 % en euros constants.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Depuis la mise en œuvre de la loi Pacte on constate donc une augmentation du nombre d’adhérents, une augmentation du nombre d’adhérents actifs (cotisants) et une augmentation du montant annuel moyen cotisé.
 
@@ -789,7 +770,6 @@ Si le montant total des cotisations a moins augmenté sur les produits de l’é
 [^34]: 34 Le nombre d’adhérents dont il est question ici exclut les dispositifs l’article 39 du CGI (produits à prestation définie, réservés à certaines catégories de salariés).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : évolution du nombre d’adhérents
 
@@ -828,7 +808,6 @@ L’analyse des prestations versées au titre des nouveaux produits d’épargne
 [^36]: 36 Hors dispositifs « article 39 ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### D - L’évolution des encours est portée par les nouveaux produits et par les transferts
 
@@ -861,7 +840,6 @@ La spécificité de l’épargne retraite tient à la possibilité pour les épa
 [^37]: 37 Jusqu’au 31 décembre 2022, le transfert de l’assurance-vie vers les nouveaux PER était possible. Hors assurance-vie, le transfert des anciens produits vers les nouveaux est toujours possible.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Considérée jusqu’en 2011 comme une dépense fiscale, les déductions de cotisations d’épargne retraite ont été déclassées à la suite de la remise d’un rapport de l’inspection générale des finances (IGF sur les dépenses fiscales, dont l’annexe plus particulièrement consacrée à l’épargne retraite n’est malheureusement plus accessible. Deux raisons à ce déclassement ont sans doute été avancées : la déduction d’impôt n’est pas définitive, contrairement à celle qui vise l’épargne salariale dirigée vers les PEE (plans d’épargne entreprises) et les Perco, qui demeure cataloguée comme une dépense fiscale ; la déductibilité des cotisations du revenu imposable ne fait que transposer à la retraite supplémentaire par capitalisation l’exonération des cotisations sociales vieillesse qui financent la retraite obligatoire par répartition. Le régime fiscal particulier dont bénéficie l’épargne retraite hors épargne salariale est de ce fait présenté depuis 2011 comme une simple « modalité de calcul de l’impôt ».
 
@@ -900,7 +878,6 @@ une part de 15,7 % de l’épargne retraite dans les stocks d’épargne salaria
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Pour calculer le montant de la dépense, la DGFIP applique à la plus grande partie des flux de l’année le taux marginal moyen des foyers imposables déclarant des salaires, qui était de 21,28 % en 202138. En l’absence d’informations sur les revenus des bénéficiaires de l’épargne salariale, il n’est pas possible de proposer une alternative qui refléterait plus précisément les profils d’imposition des épargnants bien qu’il soit probable que l’appartenance majoritaire de ces derniers au monde des grandes entreprises les situe, en termes de taux marginal d’imposition, au-dessus de la moyenne des salariés.
 
@@ -943,7 +920,6 @@ Un travail sur les liasses fiscales permet d’établir un lien entre les déduc
 [^39]: 39 Taux souverains 14.12. 2023 : OAT 5 ans 2,5 % ; OAT 10 ans 2,8 % ; OAT 15 ans 3 % ; OAT 20 ans 3,2 % ; OAT 30 ans 3,3 %. 40 Dans un but de simplification, il a été considéré que les départs en retraite entraînaient une liquidation totale et immédiate de l’épargne retraite.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Cette hypothèse ne tient pas compte du fait que le salaire des épargnants les plus jeunes aura tendance à progresser au cours de leur carrière, ce qui relèvera mécaniquement le taux de remplacement calculé à partir des salaires perçus en 2022. Les épargnants de la tranche 18-39 ans sont cependant beaucoup moins nombreux que ceux de la tranche 40-64 ans (dans une proportion de 1 à 4), et la tranche des plus âgés concentre l’essentiel des cotisations déductibles (87 %), dont une part est acquittée par des épargnants au revenu élevé dont le taux de remplacement approche 50 %42. S’il est possible que le taux de remplacement global soit inférieur à 72 % (sachant que ce taux devrait diminuer au cours des prochaines décennies), il ne doit pas lui être supérieur, cette hypothèse tendant donc à minorer le coût de la déduction fiscale pour les finances publiques.
 
@@ -990,7 +966,6 @@ Cette croissance devrait se poursuivre au fur et à mesure de la montée en puis
 [^43]: 43 Le Perp permettait notamment de choisir une sortie mixée entre 20 % de capital et 80 % de rente.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### 3 - Des exemptions d’assiette de cotisations sociales limitées à la part épargne salariale de l’épargne retraite
 
@@ -1047,7 +1022,6 @@ Ce coût est certes composé à hauteur de 812 M€ d’exonérations fiscales e
 Dans le même temps, l’impossibilité de chiffrer la dépense fiscale générée par l’épargne obligatoire d’entreprise, en l’absence d’informations fiables délivrées par les liasses fiscales, minore d’autant l’estimation réalisée.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ## III - Des rendements minorés par des frais de gestion significatifs
 
@@ -1092,7 +1066,6 @@ La dispersion des frais perçus selon les distributeurs, les sociétés d’assu
 En comparaison, les PER compte-titres, qui n’offrent pas la garantie des fonds euros pour l’épargnant et qui font intervenir moins d’intermédiaires (en l’absence notamment d’une société d’assurance dont les fonds propres doivent être rémunérés), semblent entraîner des frais moins importants. Dans l’unique PER compte-titres étudié dans le rapport du CCSF de 2021, les frais du plan (frais sur versement, frais d’arbitrage, droits de garde, etc.) étaient peu élevés, et les frais des supports (frais facturés par les organismes de placements collectifs ou OPC) représentaient au maximum 1,3 % de l’encours.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### B - Des performances de long terme décevantes pour les produits assis sur l’assurance-vie
 
@@ -1129,7 +1102,6 @@ L’accord de place conclu en février 2022 renforce les obligations de transpar
 [^47]: 47 Article 36 de la loi 2023-973 du 23 octobre 2023 relative à l'industrie verte.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Si des progrès ont été constatés en matière de transparence, avec une présentation assez systématique sur Internet des grilles tarifaires appliquées, l’information communiquée demeure souvent difficile à appréhender, faute d’un récapitulatif faisant la somme des différents frais. Les indications sur la performance annuelle sont souvent lacunaires, avec des actifs comparés de date à date, dont doivent pour partie être retranchées les cotisations de l’année, et une difficulté à identifier les résultats bruts, les résultats nets d’inflations et les résultats nets d’inflation et de frais de gestion.
 
@@ -1174,7 +1146,6 @@ Il apparaît que le poids de l’épargne retraite est globalement limité, mêm
 [^49]: 49 Voir paragraphe 1.2.2.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ## I - Des épargnants âgés, aux revenus élevés et aux retraites proportionnellement plus faibles
 
@@ -1221,7 +1192,6 @@ Les nouveaux contrats d’épargne retraite présentent des caractéristiques di
 [^50]: 50 La composition du patrimoine des ménages évolue peu à la suite de la crise sanitaire - Insee Première - 1899.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : répartition par âge des adhérents en fonction des produits
 
@@ -1254,7 +1224,6 @@ Les données relatives aux revenus ou au patrimoine des ménages adhérents à u
 [^51]: 51 Voir 3.2.3.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 En cohérence avec les informations fournies par la Drees, les chiffres de l’Insee montrent des taux de détention d’une épargne retraite faibles, notamment quand on les compare à d’autres type d’épargne financière. 15 % environ des ménages52, possèdent une épargne retraite, contre 83,4 % qui possèdent un livret défiscalisé ou 40 % une assurance vie53.
 
@@ -1287,7 +1256,6 @@ Les publications du Conseil d’orientation des retraites (COR)55 permettent de 
 [^54]: 54 Le taux de remplacement se définit par le rapport entre un montant de pension et un montant de revenu d’activité. 55 Conseil d’orientation des retraites, rapport annuel, Évolution et perspectives des retraites en France, juin 2023.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Le COR conclut en effet que les taux de remplacement sont décroissants avec le niveau de revenu. Dans le secteur privé, la situation des non cadres56 montre qu’ils ont un taux de remplacement supérieur aux cadres. Dans la fonction publique, au-delà du statut de cadre ou de non cadre, c’est la proportion des primes dans la rémunération qui est déterminante puisqu’un cadre avec un faible niveau de primes aura un taux de remplacement supérieur à celui d’un fonctionnaire de catégorie B, mieux rémunéré en primes durant sa période d’activité.
 
@@ -1320,7 +1288,6 @@ Source : Cour des comptes à partir des fichiers POTE 2022
 Les montants moyens de cotisation donnent aussi une indication sur les différences qui existent en fonction des TMI. En moyenne, en 2022, les déclarants soumis à un TMI de 45 % cotisent presque neuf fois plus que les cotisants soumis à un TMI de 11 % sur les nouveaux PER individuels : la cotisation moyenne pour les épargnants soumis à un TMI de 45 % est de 25 937 € et celle des contribuables imposés à un TMI de 11 % est de 3 016 €.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### 2 - Les nouveaux produits concernent des populations aux revenus de plus en plus élevés
 
@@ -1347,7 +1314,6 @@ Source : Cour des comptes, POTE 2022
 Afin d’appréhender la question de la répartition de l’épargne retraite collective issue de l’épargne salariale et souscrite dans le cadre de l’entreprise, il convient de se reporter aux études effectuées par la DARES et notamment à l’enquête annuelle ACEMO-PIPA58 dont les résultats disponibles vont jusqu’en 2021. Cette enquête porte sur les entreprises de 10 salariés et plus, et identifie les cotisations au titre de l’épargne retraite. Les deux plans d’épargne retraite concernés sont le PERCO, introduit en 2003, et le PERCOL, issu de la loi Pacte, qui peuvent être alimentés par des versements du salarié59 ou par un abondement de l’entreprise60.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Pour 2021, la DARES comptabilise 1,4 million de cotisants sur les plans d’épargne retraite d’entreprise. Alors que la part des salariés cotisants a progressé régulièrement jusqu’au milieu des années 2010, la progression est moindre et irrégulière depuis. La part des salariés cotisants est croissante avec la taille des entreprises. Alors que 5,8 % seulement des salariés des entreprise de 10 à 49 salariés cotisaient en 2021, ce sont 56,6 % des salariés des entreprises de plus de 1 000 salariés qui avaient accès à cette épargne.
 
@@ -1383,7 +1349,6 @@ Ainsi, les salariés ont davantage accès à des plans d’épargne retraite qua
 Malgré les écarts entre les données issues des liasses fiscales de l’impôt sur le revenu et celles de la DREES, ces données fiscales attestent d’un comportement d’épargne assez régulier pour une part significative des cotisants à l’épargne retraite individuelle. A l’inverse, elles font également ressortir des comportements ponctuels d’optimisation, avec des déductions de montant élevé autorisées par un mécanisme de plafonnement qui apparaît peu contraignant.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 #### A - Un outil d’épargne régulière
 
@@ -1429,7 +1394,6 @@ Il serait en effet souhaitable de mener à bien un travail de réconciliation de
 Un travail mené à partir des liasses fiscales fait ressortir une certaine stabilité dans les comportements de demandes de déductions sur deux ans. Tous types de produits d’épargne retraite confondus (nouveaux PER, anciens produits d’épargne retraite individuelle, épargne retraite collective), 75 % des demandeurs de déduction fiscale au titre de l’épargne retraite en 2020 ont également fait une demande en 2021.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t222 pages=78 -->
 - **Titre** : Tableau n° 12 : nombre de foyers faisant deux années consécutives une demande de déduction fiscale au titre de l’épargne retraite (2020-2021)
@@ -1485,7 +1449,6 @@ Pour les PER d’entreprises collectifs, moins de la moitié des adhérents coti
 Alors que la moitié des demandes de déductions annuelles sont inférieures à 1 700 € pour les PER individuels (1 140 € pour les anciens produits d’épargne retraite individuelle), certaines affichent des montants élevés, reflétant soit des rémunérations annuelles particulièrement hautes, soit l’utilisation des plafonds pluriannuels pour diminuer le montant imposable en plaçant sous forme d’épargne retraite un excédent d’épargne ou une somme libre d’emploi (produit d’un héritage ou d’une vente).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### 1 - Un plafonnement assez peu contraignant pour l’épargne individuelle
 
@@ -1527,7 +1490,6 @@ L’exploitation des liasses fiscales permet d’identifier un volant de demande
 [^62]: 62 Pour saturer le plafond maximal, un contribuable salarié devait avoir un revenu d’activité supérieur à 351 940 € annuels en 2023, ou supérieur à 1 339 200 € sur les quatre dernières années s’il n’avait pas utilisé son plafond au cours des années précédentes. Il appartenait donc à la catégorie des 0,1 % personnes les plus aisées de la population française d’après l’enquête Insee sur les très hauts revenus de 2021 (le quantile 99,9 correspondait à un revenu de 309 110 €).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t210 pages=82 -->
 - **Titre** : Tableau n° 15 : déductions sur les PER individuels hors indépendants en 2022
@@ -1568,7 +1530,6 @@ L’exploitation des liasses fiscales montre un faible recours à ce dispositif 
 Le risque d’un détournement du dispositif à des fins étrangères à l’épargne retraite a conduit à sa suppression par la loi de finances pour 2024. La souscription et le versement de sommes sur les PER d’enfants mineurs sont donc désormais impossibles.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1593,7 +1554,6 @@ Dans son suivi de l’épargne retraite, la direction générale du Trésor pré
 [^64]: 64 Gestion dont l’exposition au risque évolue en fonction de l’horizon de placement, et diminue donc à mesure que l’échéance de la retraite approche
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Cette présentation fait masse des investissements en actions, qui contribuent au renforcement des fonds propres des entreprises, et des investissements en obligations privées, qui certes financent les plus grandes entreprises mais qui n’impliquent pas, au-delà du risque de signature, une participation au risque entrepreneurial. La classification appliquée par la direction générale du Trésor est donc trop englobante pour apprécier la contribution de l’épargne retraite à l’économie productive, dans une période marquée par l’abondance des financements bancaires mais par un apport en capital parfois insuffisant, en particulier au bénéfice des PME.
 
@@ -1626,7 +1586,6 @@ Pour répondre à la question de l’impact de l’épargne retraite sur le fina
 [^67]: 67 Les informations sur les placements transmises dans le cadre du reporting répondant aux exigences européennes détaillent les différents actifs sans établir de lien avec les engagements dont ils sont la contrepartie (engagements d’épargne retraite et engagements d’assurance hors épargne retraite, fonds propres et passifs assimilés, engagements hors France pris via les succursales, affaires en libre prestation de service, etc.). 68 L’épargne retraite issue de l’épargne salariale est investie dans des fonds communs de placement d’entreprise (FCPE) dits « diversifiés », car ne devant pas détenir une part importante de titres de l’entreprise employeuse (ils se différencient en cela des fonds d’actionnariat salarié).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ## II - Un éclairage partiel sur l’épargne retraite assurantielle donné par les nouveaux organismes de retraite professionnelle spécialisés
 
@@ -1670,7 +1629,6 @@ La création de ces entités générant des coûts administratifs, leur montée 
 [^69]: 69 Le contrat dit « euro-croissance » est un support intermédiaire entre le fonds euro et les unités de compte, dédié à l’investissement à horizon de moyen terme et offrant une perspective de rendement plus élevée.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ###### Graphique n° 17 : évolution du nombre et du total de bilan des ORPS
 
@@ -1701,7 +1659,6 @@ Source : ACPR
 En 2022, le portefeuille obligataire des ORPS se différencie toujours de celui des assureurs par sa maturité résiduelle plus longue, avec un encours d’une durée résiduelle de huit ans et plus représentant 27 % du total, contre 13 % pour les assureurs. La maturité moyenne résiduelle des obligations détenues par les ORPS atteint ainsi 4,8 ans à la fin 2022, soit un an de plus de celle des obligations détenues par les assureurs.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 La proximité de la structure de placements de l’assurance vie et des ORPS n’est pas surprenante, les ORPS s’étant constitués par le transfert d’encours d’épargne retraite auparavant logés dans le bilan des entreprises d’assurance.
 
@@ -1736,7 +1693,6 @@ Source : France Assureurs. Calculs Cour des comptes
 Cette première comparaison débouche sur un constat paradoxal en première analyse : alors que l’épargne retraite assurantielle est assortie d’un horizon d’investissement en principe plus long que celui de l’assurance vie, autorisant une prise de risque plus importante, la répartition des provisions mathématiques entre fonds euros et supports unité de compte dénote une aversion au risque un peu plus élevée pour l’épargne retraite.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Ce constat paradoxal disparaît cependant à la lumière d’une analyse plus détaillée des encours d’épargne retraite, distinguant entre phase de constitution de l’épargne et phase de liquidation, et entre produits antérieurs ou postérieurs à la loi Pacte.
 
@@ -1767,7 +1723,6 @@ Elle est en revanche plus faible pour les produits antérieurs à la loi Pacte, 
 [^76]: 76 Contrairement aux contrats d’entreprise obligatoire article 83 et 82, qui ont ne sont plus commercialisés et qui trouvent leur équivalent dans les PER obligatoires, les contrats article 39 sont maintenus en parallèle aux nouveaux PER. Ils sont néanmoins profondément modifiés, avec la suppression de l’obligation de demeurer dans l’entreprise jusqu’au départ en retraite (le contrat était alors dit « à droits aléatoires »), et le plafonnement des versements à un montant de droit acquis représentant annuellement 3 % de la rémunération du salarié, et sur l’ensemble de la carrière 30 %.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### Graphique n° 21 : répartition des provisions mathématiques entre fonds € et supports UC pour les produits antérieurs et postérieurs à la loi Pacte fin 2022
 
@@ -1800,7 +1755,6 @@ Les similitudes constatées entre les profils de risques de l’assurance vie et
 L’extrapolation réalisée à partir de la structure des placements des unités de compte et des fonds euros donne les résultats suivants :
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ###### Graphique n° 23 : allocation d’actifs des différents produits d’épargne retraite fin 2022
 
@@ -1833,7 +1787,6 @@ Les sommes issues de la participation et de l’intéressement dont les salarié
 - Les FCPE d’actionnariat salarié dont les ressources sont investies à plus d’un tiers en titres de l’entreprise ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 - Les FCPE diversifiés dont un tiers des ressources au maximum peut être investi en titres de l’entreprise (article L.214-164 du CMF), et qui sont seuls habilités à recevoir les versements de l’épargne retraite d’origine salariale (PER COL et Perco), pour des raisons visant à protéger l’épargnant en cas de faillite de l’entreprise dont il est salarié77. Les fonds diversifiés sont également alimentés par des plans d’épargne entreprise (PEE) dont la durée minimale de détention par les salariés est de 5 ans.
 
@@ -1864,7 +1817,6 @@ En sus des statistiques sur les placements, communes aux PEE et aux PERCO, l’A
 [^78]: 78 Il s’agit dans certains cas d’OPCM étrangers, dont la mise en transparence n’a pu être réalisée.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Cette enquête fait tout d’abord ressortir une pondération en actions un peu plus importante (27 %79) que celle qui ressort de l’analyse statistique des placements des FCPE accueillant plans d’épargne d’entreprise et épargne retraite (24 %).
 
@@ -1895,7 +1847,6 @@ L’impact de la gestion pilotée sur le niveau de risque des placements dépend
 L’avantage de la gestion pilotée en termes de placements dans des entreprises dépend donc de la pyramide des âges des épargnants. La surreprésentation de la tranche des 50-59 ans parmi ces derniers en atténue le bénéfice. Présenter la gestion pilotée comme un instrument favorisant les placements plus risqués dans le tissu productif alors que l’épargne retraite attire une population plutôt âgée constitue à cet égard une contradiction de la réforme votée en 2019.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ## V - Une diversification souhaitable dans des actifs plus risqués
 
@@ -1934,7 +1885,6 @@ Il n’est cependant pas acquis que la diffusion de la gestion pilotée, gestion
 Partant d’une allocation d’actifs assez proche de celle de l’assurance vie, avec des incitations à investir dans les entreprises qui restent peu contraignantes, la contribution de l’épargne retraite au financement de l’économie productive doit encore être confortée.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1969,7 +1919,6 @@ Les objectifs assignés à cet outil demeurent ambivalents, entre encouragement 
 L’évaluation réalisée montre que les déductions fiscales dont bénéficient l’épargne retraite ont un coût important pour les finances publiques, estimé à 1,8 Md€ en 2022 sans tenir compte de l’épargne retraite collective obligatoire, alors même que les cotisations ont connu un regain au cours des dernières années.  L’évaluation met également en lumière la concentration du bénéfice de cette dépense sur les contribuables des tranches d’âge élevées et aisées, avec une accentuation de ces caractéristiques pour les nouveaux PER de la loi Pacte. Cette répartition a pour corollaire l’existence de comportements d’optimisation fiscale, alors que certaines catégories moins aisées sont peu aidées. Une étude de l’impact d’une diminution de l’avantage fiscal attaché à l’épargne retraite, qui pourrait passer par une réforme du régime des plafonds de déduction, serait aujourd’hui opportune.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 En dépit de l’évolution du paysage institutionnel, qui a vu apparaître des entités juridiques spécialisées dans l’épargne retraite, les ORPS, sortes de fonds de pension à la française, les placements réalisés en contrepartie de cette épargne demeurent difficiles à distinguer de ceux de l’épargne salariale et de l’assurance vie. Quelques signes d’un allongement de l’horizon de placement et d’une propension un peu plus forte à porter du risque en actions étaient décelables à la fin 2022, mais il reste difficile de distinguer ce qui dans cette évolution est imputable aux nouveaux produits d’épargne retraite, et ce qui tient à la relative désaffection à l’égard des fonds euros80 dans un contexte de relèvement des taux d’intérêt.
 
@@ -2036,7 +1985,6 @@ ACPR  .......... Autorité de contrôle prudentiel et de résolution AFG  ......
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ### Annexe n° 1 : les anciens dispositifs d’épargne retraite antérieurs à la loi PACTE
 
@@ -2077,7 +2025,6 @@ Alors que la loi PACTE a entrainé la fin de la commercialisation des contrats p
 [^86]: 86 Les versements volontaires du salariés (hors CET) sont plafonnés à 25 % de sa rémunération annuelle brute. L’abondement de l’entreprise ne peut dépasser 16 % du plafond annuel de la sécurité sociale, soit 7038,72 € en 2023. 87 Les cotisations sont déductibles du revenu déclaré dans la limite de 10% des revenus d’activité et la rente viagère est soumise à l’impôt sur le revenu (IR) selon le régime des rentes viagères à titre gratuit (RVTG).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Le contrat « article 39 », enfin, était un contrat collectif de retraite « à prestations définies », parfois dénommé « retraite chapeau », destiné notamment au public des cadres dirigeants, dans lequel le montant du complément de retraite versé est librement choisi, sous forme de rente uniquement. Les cotisations étaient déductibles de l’IS et non soumises à l’IR. Ce dernier contrat subsiste mais a été profondément modifié : son existence est soumise à l’adhésion pour l’entreprise à un PERCOL ou à un PEROBL pour l’ensemble des salariées ; les droits aux rentes sont maintenus même si le salarié n’achève pas sa carrière dans l’entreprise (transférabilité) ; les droits à la retraite représentent un pourcentage de la rémunération annuelle du salarié et limité à 3% de celle-ci.
 
@@ -2106,14 +2053,12 @@ Dans le paysage des produits d’épargne, l’épargne retraite bénéficie d�
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 <!-- p. 119 -->
 
 [^88]: 88 Proposée mais pas obligatoire. La contrepartie d’une déduction à l’entrée est l’imposition en sortie. 89 Déblocages possibles en cas d’accidents de la vie et d’achat de la résidence principale.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -2140,7 +2085,6 @@ Tout en simplifiant les règles fiscales des plans d’épargne retraite, la loi
 [^91]: 91 L’abondement de l’employeur et la monétisation du CET ne sont exonérées que s’ils sont inférieurs à 3 fois le versement volontaire du salarié et inférieur à 16 % du PASS de l’année 92 Le forfait social est de 0 % pour les entreprises de moins de 50 salariés, de 20 % pour les entreprises de plus de 250 salariés et de 0 % pour l’intéressement uniquement si l’entreprise compte de 50 à 250 salariés. Le forfait social est réduit à 16% sir le PER collectif comporte une gestion pilotée par défaut prévoyant que 10 % des sommes seront placées sur des titres de PME-ETI. 93 Rentes soumises au barème progressif de l’IR après un abattement de 10 % 94 Mêmes tranches d’âge que le RVTO 95 Seule une fraction des rentes est soumise à l’IR après un abattement : 30 % pour les moins de 50 ans, 50 % entre 50 et 59 ans, 60 % entre 60 et 69 ans, 70 % pour les 70 ans et plus 96 Le prélèvement forfaitaire unique correspond à l’impôt sur le revenu à hauteur de 12,8 % et aux prélèvements sociaux à hauteur de 17,2 %
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ### Annexe n° 4 : comité d’accompagnement de la présente évaluation de politique publique sur l’épargne retraite
 
@@ -2177,7 +2121,6 @@ Ordre du jour :
 -Présentation au comité d’un « document blanc » préfigurant le rapport final - Discussion sur les constats ainsi que sur les préconisations envisagées par les rapporteurs.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ### Annexe n° 5 : annexe méthodologique sur le coût de l’épargne retraite
 
@@ -2204,7 +2147,6 @@ ANNEXES
 Il en résulte pour 2022 un coût lié à la diminution du TMI de 365,2 M€ pour l’épargne retraite individuelle hors indépendants (289 M€ pour les PER, 76,2 M€ pour les produits d’épargne retraite individuelle antérieurs à la loi Pacte).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 <!-- tableau id=p126-t176 pages=126 -->
 | coût lié à la différence de TMI | z6n...cotisations.versées.sur.les.nouveaux.PER | z6r...cotisations.perp.et.assimilés | montant cotisé * différence de TMI à la retraite | montants_z6n...cotisations.versées.sur.les.nouveaux.PER | montants_z6r...cotisations.perp.et.assimilés | Extraction POTE 2022 (M€) | différence de taux marginal d'imposition | taux marginal d'imposition après réfaction d'assiette de 28% | taux marginal d'imposition actuel | taux moyen d'imposition ou TMOI |
@@ -2242,7 +2184,6 @@ a) Taux d’intérêt : 3 % ; b) Age de départ en retraite : 64 ans ; c) Liquid
 1) Extraction de la base POTE 2022 des montants cotisés par tranche de TMI, calcul des recettes qui auraient été perçues sans déduction fiscale (1 642 M€), dont sont déduites les recettes dont la perte peut être considérée comme définitive, calculées dans le 1) (365 M€). Il en résulte un taux de pertes temporaires/cotisations de 23 % pour les nouveaux PER et de 18 % pour les anciens produits d’épargne retraite ; 2) Extraction de la base POTE 2022 des montants cotisés par tranche d’âge des déclarants ; 3) Application des taux de pertes de recettes temporaires aux montants cotisés par tranche d’âge ; 4) Calcul pour chaque tranche d’âge de la durée moyenne restant à courir jusqu’au départ en retraite ; 5) Abattement appliqué à cette durée moyenne pour tenir compte des liquidations anticipées ; 6) Calcul de la charge d’intérêts (en pourcentage du capital) supportée par l’État pour se refinancer durant la période allant de la cotisation à la liquidation ; 7) Application de cette charge d’intérêt aux pertes de recettes temporaires par tranche d’âge calculées à l’étape 3).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Il en résulte un coût de 365 M€, décomposé en 307 M€ pour les PER individuels hors indépendants, et 58 M€ pour les anciens produits d’épargne retraite individuelle hors indépendants.
 
@@ -2267,7 +2208,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 3) Effet d’une suppression des reports de plafond de cotisation annuelle sur les exercices suivants
 

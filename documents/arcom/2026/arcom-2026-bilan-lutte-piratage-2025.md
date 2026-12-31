@@ -36,7 +36,8 @@ Mars 2026
 ##### 04 SOUTIEN DE L’OFFRE LÉGALE
 
 <!-- p. 3 -->
-<!-- entete-page: LES OUTILS DE LUTTE CONTRE LE PIRATAGE DÉVOLUS À L’ARCOM -->
+
+#### LES OUTILS DE LUTTE CONTRE LE PIRATAGE DÉVOLUS À L’ARCOM
 
 ##### Un dispositif de lutte contre le piratage reposant sur deux grands piliers
 
@@ -77,7 +78,8 @@ des mesures judiciaires)
 ### GRANDES TENDANCES DE LA CONSOMMATION ILLICITE
 
 <!-- p. 5 -->
-<!-- entete-page: LES GRANDES TENDANCES DE LA CONSOMMATION ILLICITE -->
+
+#### LES GRANDES TENDANCES DE LA CONSOMMATION ILLICITE
 
 ##### Baisse constante de l’audience des services et applications illicites depuis 2021
 
@@ -100,7 +102,6 @@ Population internaute 52,6 53,0 53,0 53,4 54,3 55,1 56,0 56,5
 2018 2019 2020 2021 2022 2023 2024 2025
 
 <!-- p. 6 -->
-<!-- entete-page: LES GRANDES TENDANCES DE LA CONSOMMATION ILLICITE -->
 
 #### L’audience diminue tous protocoles d’accès confondus depuis 2021
 
@@ -175,7 +176,8 @@ IPTV 12 % - 9 %
 ### PROCÉDURE DE RÉPONSE GRADUÉE
 
 <!-- p. 8 -->
-<!-- entete-page: PROCÉDURE DE RÉPONSE GRADUÉE -->
+
+#### PROCÉDURE DE RÉPONSE GRADUÉE
 
 ###### Bilan de l’année 2025
 
@@ -202,7 +204,6 @@ Source : Données Arcom et baromètre de l’impact de la réponse graduée 2025
 ###### 48 % des dossiers transmis ont donné lieu à des sanctions pécuniaires (amendes ou équivalents)
 
 <!-- p. 9 -->
-<!-- entete-page: PROCÉDURE DE RÉPONSE GRADUÉE -->
 
 <!-- figure id=p009-f01 pages=9 -->
 - **Titre** : Chiffres clés
@@ -220,7 +221,6 @@ Source : Données Arcom et baromètre de l’impact de la réponse graduée 2025
 A chaque phase de la procédure, près de 75 % des abonnés ne réitèrent pas
 
 <!-- p. 10 -->
-<!-- entete-page: PROCÉDURE DE RÉPONSE GRADUÉE -->
 
 <!-- tableau id=p010-t095 pages=10 -->
 - **Titre** : Détail des suites judiciaires portées à la connaissance de l’Arcom en 2025
@@ -271,7 +271,8 @@ Avertissements pénaux probatoires
 ### LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS)
 
 <!-- p. 12 -->
-<!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
+
+#### LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS)
 
 <!-- tableau id=p012-t118 pages=12 -->
 - **Titre** : Près de 15 200 noms de domaine bloqués à la demande de l’Arcom depuis 2022
@@ -301,7 +302,6 @@ bloqués depuis 2022 en tout (incluant la demande du tribunal judiciaire)
 2 fois plus de blocages miroirs entre 2023 et 2025
 
 <!-- p. 13 -->
-<!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
 
 ##### Sites miroirs (culture) : Evolution mensuelle des saisines reçues et des services notifiés par l’Arcom
 
@@ -420,7 +420,6 @@ dont services IPTV notifiés
 0
 
 <!-- p. 14 -->
-<!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
 
 ##### Sport : Evolution mensuelle des saisines reçues et des services notifiés par l’Arcom
 
@@ -541,7 +540,6 @@ dont services IPTV notifiés
 [^275]: 275 263
 
 <!-- p. 15 -->
-<!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
 
 ###### Sport : implication accrue de l’ensemble des intermédiaires
 
@@ -612,7 +610,6 @@ FAI Moteurs de recherche DNS alternatifs VPN
 18
 
 <!-- p. 16 -->
-<!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
 
 ###### Sport : une exécution variable selon les intermédiaires
 
@@ -639,7 +636,6 @@ injonctions de l’Arcom
 #### Inexécution totale ou partielle pour les autres intermédiaires (ex : Cloudflare, Quad9, NordVPN, CyberGhost, ProtonVPN)
 
 <!-- p. 17 -->
-<!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
 
 <!-- tableau id=p017-t105 pages=17 -->
 - **Titre** : Sport : demandes d’actualisation et noms de domaine notifiés par ayant droit en 2025
@@ -679,7 +675,6 @@ Services reçus Services notifiés
 [^91]: 91 %
 
 <!-- p. 18 -->
-<!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
 
 ##### Temps forts et chiffres clés en 2025
 
@@ -718,7 +713,8 @@ Signature d’un avenant à l’accord FFT/APPS, sous l’égide de l’Arcom, e
 # SOUTIEN À L’OFFRE LÉGALE 04
 
 <!-- p. 20 -->
-<!-- entete-page: SOUTIEN DE L’OFFRE LÉGALE -->
+
+## SOUTIEN DE L’OFFRE LÉGALE
 
 ##### Evaluation des mesures techniques d’identification des œuvres (MTI) : enseignements clés
 
@@ -735,7 +731,6 @@ L. 137-1 (DeviantArt, Pearltrees, SnapChat, Twitch et X) ; ▶9 n’ont pas rép
 - L’évaluation de MediaMatch, outil de reconnaissance de contenus de TikTok, a permis de mesurer sa capacité à identifier les contenus audiovisuels (en cours)
 
 <!-- p. 21 -->
-<!-- entete-page: SOUTIEN DE L’OFFRE LÉGALE -->
 
 ###### La promotion de l’offre légale (article L. 331-17 du CPI)
 
@@ -802,7 +797,6 @@ Photos / images Jeu vidéo Livre numérique Musique Podcast Réalité virtuelle 
 consultées
 
 <!-- p. 22 -->
-<!-- entete-page: SENSIBILISATION AU DROIT D’AUTEUR -->
 
 ###### L’Arcom a étendu en 2025 ses actions en matière d’éducation aux médias, à l’information et à la citoyenneté numérique
 
@@ -810,7 +804,7 @@ consultées
 
 63 000
 
-#### au droit d’auteur
+#### SENSIBILISATION AU DROIT D’AUTEUR
 
 élèves sensibilisés au droit
 

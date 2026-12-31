@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -126,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Relations avec les collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -153,7 +151,6 @@ L’année 2022 a été marquée par la poursuite du soutien aux collectivités 
 Pour les dotations établies pour la compensation des compétences transférées comme, par exemple, les différentes composantes de la dotation générale de décentralisation, l’État ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Enfin, l’État assume une mission d’aide aux collectivités confrontées à des circonstances exceptionnelles, par exemple des événements climatiques de grande ampleur. Ces aides, liées le plus souvent à la mise en œuvre de la solidarité nationale, sont susceptibles de bénéficier à tous les niveaux de collectivités : elles sont donc rattachées à un programme transversal.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Relations avec les collectivités territoriales Mission 9 -->
 
 ##### CONTRIBUTION AU PLAN FRANCE RELANCE
 
@@ -190,7 +187,6 @@ L’indicateur n° 1.1 mesure la part de projets qui ont bénéficié d’un tau
 En 2022, l’indicateur atteint 90 %, en hausse de 4 points par rapport à l’exercice 2021 et au-delà de la cible de 85  %. Cette évolution traduit la volonté des préfets de département d’accompagner de nombreux projets (en moyenne 213 projets par département), sans pour autant disséminer les crédits (seuls 4,6 % des projets ont un taux de subvention inférieur à 20 %), et en conservant un effet de levier conséquent (seuls 5,6 % des projets ont un taux de subvention qui dépasse les 50 %).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### OBJECTIF 2 : Assurer la péréquation des ressources entre collectivités
 
@@ -249,7 +245,6 @@ Mode de calcul :
 - pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés, au numérateur, le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée aux communes et EPCI à fiscalité propre (hors dotation des groupements touristiques) ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Relations avec les collectivités territoriales Mission 11 -->
 
 - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées, au numérateur, les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la dotation globale de fonctionnement (DGF) notifiée aux départements.
 
@@ -288,7 +283,6 @@ Si les valeurs de ces indicateurs progressent s’agissant de la péréquation d
 Cet indicateur traduit l’effort spécifique fourni en faveur de la redistribution pour chaque niveau de collectivités. Les dotations de péréquation sont réparties en fonction d’indicateurs de ressources et de charges reflétant la diversité des situations des territoires ; schématiquement, elles conduisent à attribuer des montants plus importants aux collectivités dont les ressources sont relativement plus faibles et les charges plus élevées. Elles sont donc plus efficaces pour réduire les inégalités que les dotations forfaitaires, réparties en fonction de la population et cristallisant souvent des compensations fiscales anciennes. L’augmentation du poids relatif des dotations de péréquation se traduit donc par un renforcement structurel de la portée péréquatrice de la DGF.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Le sous-indicateur correspondant au poids de la péréquation verticale dans la DGF du bloc communal traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes et intercommunalités. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit trois fois plus les inégalités qu’un euro de dotation forfaitaire. La capacité correctrice de cette dernière décroît au fil des années en raison de l’intégration de certaines compensations fiscales (et notamment de la compensation de la suppression de la part salaires de la taxe professionnelle).
 
@@ -311,7 +305,6 @@ Les modalités de la péréquation régionale ont été revues à compter de 202
 (ii) Sur les sommes redistribuées par le fonds de solidarité régional (FSR), soit 9 764 420 € en 2022.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Relations avec les collectivités territoriales Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -345,7 +338,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -381,7 +373,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Relations avec les collectivités territoriales Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -417,7 +408,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 119 : Concours financiers aux collectivités territoriales et à leurs groupements
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -460,7 +450,6 @@ Six nouveaux dispositifs exceptionnels de compensation ont été créés, dont d
 Enfin, l’exercice 2022 a été marqué par la disparition progressive des dispositifs exceptionnels mis en place en 2020 et 2021 pour faire face aux conséquences de la crise sanitaire : l’action n° 8 « concours exceptionnel masques » et l’action n° 9 « DSIL exceptionnelle » ne sont ainsi plus abondées en AE, seule cette dernière faisant encore l’objet de paiements.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Bilan stratégique Programme n° 119 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -481,7 +470,6 @@ Enfin, l’exercice 2022 a été marqué par la disparition progressive des disp
 ##### INDICATEUR 1.7 : Effet de levier de la DETR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -526,7 +514,6 @@ Source des données  : préfectures
 Explications sur la construction de l’indicateur  : l’indicateur est égal au rapport entre le nombre de projets soutenus par la DETR et la DSIL concourant à la transition écologique et le nombre total de projets financés par ces dotations. Le calcul s’appuie sur les bilans annuels des projets financés par la DETR et la DSIL communiqués respectivement par 96 préfectures de département et 17 préfectures de région, fiabilisés par la DGCL. Le caractère écologique de chaque projet est apprécié par les services déconcentrés responsables de l’instruction des dossiers et fait l’objet d’une fiabilisation par la DGCL.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Objectifs et indicateurs de performance Programme n° 119 21 -->
 
 #### INDICATEUR
 
@@ -587,7 +574,6 @@ Source des données  : préfectures
 Explications sur la construction de l’indicateur  : Les données de l’indicateur sont établies à partir d’une comptabilisation du montant annuel de l’investissement total des projets subventionnés au titre de la dotation politique de la ville (DPV), par l’ensemble des préfets, et du montant annuel total des subventions accordées par ceux-ci. Le premier chiffre est divisé par le second pour obtenir l’effet de levier annuel de la dotation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -634,7 +620,6 @@ L’indicateur n° 1.1 mesure la part de projets qui ont bénéficié d’un tau
 En 2022, l’indicateur atteint 90 %, en hausse de 4 points par rapport à l’exercice 2021 et au-delà de la cible de 85  %. Cette évolution traduit la volonté des préfets de département d’accompagner de nombreux projets (en moyenne 213 projets par département), sans pour autant disséminer les crédits (seuls 4,6 % des projets ont un taux de subvention inférieur à 20 %), et en conservant un effet de levier conséquent (seuls 5,6 % des projets ont un taux de subvention qui dépasse les 50 %).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Objectifs et indicateurs de performance Programme n° 119 23 -->
 
 L’indicateur 1.2 mesure la part des projets financés par la DETR et la DSIL concourant à la transition écologique. Son calcul est établi sur la base des bilans annuels des projets financés établis par les préfectures de département (DETR) et de région (DSIL). Pour chaque projet subventionné, les services déconcentrés sont chargés d’apprécier si celui-ci présente ou non les caractéristiques d’une opération « verte ». Les projets favorables à l’environnement portent sur la rénovation thermique des biens des collectivités, le développement des énergies renouvelables, le recyclage des déchets ou encore la mobilité. Cette cotation a été réalisée à l’échelle déconcentrée, sans qu’une méthodologie nationale n’ait été précisée.
 
@@ -649,7 +634,6 @@ L’indicateur 1.3 porte sur le délai séparant la décision de subvention de l
 Les indicateurs 1.4 à 1.7 mesurent respectivement l’effet de levier de la DSIL, de la DPV, de la DSID et de la DETR. Ils sont calculés en rapportant le coût total des opérations subventionnées au montant total des subventions attribuées. En 2022, 1 € de subvention accordé par l’État au titre de l’une de ces quatre dotations conduit ainsi à l’investissement de 2,7 € à 4,7 € par les collectivités bénéficiaires. L’effet de levier progresse pour la DSIL et la DETR, ce qui s’explique par la préservation de la capacité d’investissement des communes en dépit de la crise sanitaire et du contexte inflationniste, ainsi que par le lancement d’un nouveau cycle d’investissement après le renouvellement des exécutifs locaux en 2020. Le niveau de levier relativement plus faible observé pour la DPV (2,7 en 2022 contre 3 en 2021) s’explique par la nature de cette dotation, qui finance des projets inscrits dans les contrats de ville et pour lesquels les taux de subvention moyens sont plus élevés. Enfin l’effet de levier de la DSID progresse légèrement à 3,9 et s’établit à un niveau proche de la cible, fixée à 4.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -712,7 +696,6 @@ Les indicateurs 1.4 à 1.7 mesurent respectivement l’effet de levier de la DSI
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Présentation des crédits et des dépenses fiscales Programme n° 119 25 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -742,7 +725,6 @@ Les indicateurs 1.4 à 1.7 mesurent respectivement l’effet de levier de la DSI
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p026-t136 pages=26 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -789,7 +771,6 @@ Les indicateurs 1.4 à 1.7 mesurent respectivement l’effet de levier de la DSI
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Présentation des crédits et des dépenses fiscales Programme n° 119 27 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -830,7 +811,6 @@ Les indicateurs 1.4 à 1.7 mesurent respectivement l’effet de levier de la DSI
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -879,7 +859,6 @@ Les indicateurs 1.4 à 1.7 mesurent respectivement l’effet de levier de la DSI
 L’amendement n° 1259, adopté en première lecture à l’Assemblée nationale, a opéré plusieurs ajustements sur les compensations financières versées aux collectivités au titre des dotations générales de décentralisation (DGD), pour un montant total de 636 173 € en AE=CP.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 29 -->
 
 L’amendement n° 1278, adopté en première lecture à l’Assemblée nationale, a créé une dotation pour la rénovation des écoles de Marseille, Cette dotation exceptionnelle a été dotée en 2022 de 254 M € en AE et 6 M € en CP.
 
@@ -907,7 +886,6 @@ En AE, les montants mis en réserve se sont élevés à 105,4 M € pour le BOP
 En CP, 83,6 M € ont été mis en réserve sur le BOP n° 1 et 74,6 M € sur le BOP n° 2, portés exclusivement par la DGD communale « SCHS ». Les dotations d’investissement du BOP n° 1 ont porté chacune une fraction du gel en fonction de leur volume respectif : 37,5 M€ sur la DETR, 22,5 M € sur la DSIL, 6 M€ sur la DSID, 5,5 M € sur la DPV, 0,4 M € sur le plan d’action pour la Seine-Saint-Denis et 0,2 M € pour le plan pour Marseille. Il en a été de même des CP ouverts pour la DSIL exceptionnelle (11,5 M €).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2022 -->
 
 Un dégel (daté du 23 novembre 2022) a permis de libérer une partie de la réserve de précaution qui pesait sur les AE (100 M€, les 80 M € restants ayant été annulé) et la totalité de la réserve en CP (soit 158,2 M €).
 
@@ -922,7 +900,6 @@ Ces crédits ont été utilisés pour :
 - L’engagement et la mise en paiement de la DGD « SCHS » (à hauteur de 74,6 M€ en AE=CP des crédits dégelés), soit 74,6 M€ en AE=CP.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 31 -->
 
 <!-- tableau id=p031-t164 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -956,7 +933,6 @@ Ces crédits ont été utilisés pour :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2022 -->
 
 Les engagements non couverts par des paiements à la fin de l’année 2022 s’élèvent à 5 667,8 M €. Les dispositifs concernés par les restes à payer au 31 décembre 2022 sont pour l’essentiel les dotations de soutien à l’investissement des collectivités territoriales, dont les AE peuvent générer des CP jusqu’à neuf années après l’engagement juridique initial :
 
@@ -989,7 +965,6 @@ Les autres sous-actions du programme 119 font l’objet d’une délégation en 
 - En 2020 et en 2021, la DSIL exceptionnelle a également généré des restes à payer.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 33 -->
 
 ### Justification par action
 
@@ -1027,7 +1002,6 @@ L’engagement et la consommation des crédits est répartie entre les différen
 En LFI 2022, 1,046 Md € d’AE et 902,1 M € de CP ont été ouverts, parmi lesquels 32,2 M € d’AE et 37,5 M € de CP ont été placés en réserve de précaution initiale. Sur ces montants de mise en réserve, 14,4 M  € d’AE et 37,5 M € de CP ont été libérés en fin de gestion, ce qui a permis de financer des compléments d’enveloppe pour certains projets d’investissement et de demander des crédits en report sur 2023 pour la dotation titres sécurisés (DTS). Au 31 décembre 2022, la quasi-totalité des AE disponibles a été engagée pour un montant de 1 014,1 Md €, soit un taux d’engagement de 99,98 %.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2022 -->
 
 Plus de 97 % des CP disponibles a également été consommée à hauteur de 879,3 M €, soit un niveau supérieur aux crédits ouverts en début de gestion une fois la réserve de précaution appliquée. L’exécution 2022 des CP de la DETR est en hausse par rapport à 2019 et 2021 (respectivement de +37 M € et +26.4 M €), et se situe dans le même ordre de grandeur que l’exécution 2020 (pour rappel, 881,8 M € de CP avaient été consommés en 2020). Ce dynamisme de la consommation de la DETR en 2022 confirme une nouvelle fois l’efficacité de la gestion de cette dotation et son haut niveau de sollicitation par les collectivités pour mener à bien leurs projets d’investissement.
 
@@ -1054,7 +1028,6 @@ Dans le détail, la répartition des ouvertures de la loi de finances initiale p
 a/ La dotation de soutien aux communes pour la protection de la biodiversité, pour un montant de 24,3 M € en AE=CP (soit +14,3 M € par rapport à 2021). Cette dotation traduit l’engagement du Gouvernement d’accompagner les communes qui font face à des charges résultant de leur appartenance à une zone protégée, au titre du dispositif « Natura 2000 » ou des parcs nationaux ou marins. Au 31 décembre 2022, 100 % des crédits ont été consommés ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 35 -->
 
 b/ La dotation « protection fonctionnelle  », pour un montant de 3 M € en AE=CP. Cette dotation assure, pour les communes de moins de 3 500 habitants, la compensation de l’obligation de souscrire une assurance destinée à couvrir les coûts engendrés par l’octroi de la protection fonctionnelle, selon un barème fixé par décret. Cette mesure, issue de la loi « engagement et proximité », permet de sécuriser les élus locaux dans l’exercice de leur mandat. La totalité des AE et des CP ont été engagés au cours de l’exercice. Le reliquat de 87 € en AE et 189 € en CP, non consommé en 2021 et obtenu en report sur 2022, a également été consommé ;
 
@@ -1071,7 +1044,6 @@ La LFI 2022 a ouvert 254 M € en AE et 6 M € en CP pour la mise en œuvre d
 Au 31 décembre 2022, 1 M € en AE et 800 k € en CP ont été consommés, soit respectivement 0,39 % et 13,33 % des crédits disponibles. En effet, l’élaboration des documents de cadrage juridique de la dotation, préalables au versement des crédits, n’ont pas pu être signés avant la fin de gestion. Outre la signature de l’accord-cadre de marché de partenariat et la publication de l’évaluation socio-économique, la DGCL a conditionné le versement des crédits à la signature d’une convention de gestion, afin de sécuriser juridiquement l’emploi de cette dotation ad hoc, laquelle devrait être signée dans le courant du premier semestre 2023. La préfecture des Bouches-du-Rhône a donc sollicité le report des crédits non consommés – soit 253 M € en AE et 5,2 M € en CP – sur 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t178 pages=36 -->
 - **Titre** : ACTION 02 – Dotation générale de décentralisation des communes
@@ -1116,7 +1088,6 @@ Pour rappel, ce dernier concours fait l’objet d’une répartition progressive
 Les crédits non consommés restants, soit 0,5 M € en AE=CP, correspondent à un manque de documents d’urbanisme à accompagner. Cette dynamique, récurrente depuis le ralentissement des procédures de modifications de documents d’urbanisme observé en 2020 dans un contexte électoral et sanitaire contraint, devrait s’inverser d’ici 2027 suite aux dispositions de la loi Climat et résilience (intégration de l’objectif de réduction de l’artificialisation des sols dans les documents d’urbanisme).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 37 -->
 
 <!-- tableau id=p037-t239 pages=37 -->
 - **Titre** : ACTION 03 – Soutien aux projets des départements et des régions
@@ -1148,7 +1119,6 @@ La DSID regroupe désormais les deux anciennes parts « péréquation » et «
 Au titre de la DSID, la loi de finance initiale pour 2022 a ouvert 212 M € en AE et 143,5 M € en CP. La baisse en volume des CP programmés par rapport à 2021 s’explique par la réforme de la DSID, qui conduit à reporter dans le temps le décaissement des crédits correspondant à l’ancienne part « péréquation », auparavant gérée en AE = CP. La mise en réserve initiale s’est élevée en 2022 à 10,9 M € en AE et 6 M € en CP. Enfin, 50 k€ en AE et 2 M€ en CP ont été obtenus en report 2021 sur 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2022 -->
 
 Au 31 décembre 2022, 201,9 M € d’AE ont été engagées, soit 100,46 % des crédits disponibles. Comme pour la DSIL, la fongibilité interne depuis les autres lignes du programme a permis de répondre à des demandes d’enveloppe complémentaire en toute fin de gestion, pour un total de 1,1 M €.
 
@@ -1184,7 +1154,6 @@ L’action n° 4 du programme 119 regroupe les crédits affectés en 2022 à la
 En 2022, la consommation de ces crédits a été intégrale en AE et en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 39 -->
 
 <!-- tableau id=p039-t178 pages=39 -->
 - **Titre** : ACTION 05 – Dotation générale de décentralisation des régions
@@ -1229,7 +1198,6 @@ La consommation des crédits de la DGD des régions a été intégrale en AE = C
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p040-t152 pages=40 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1275,7 +1243,6 @@ Enfin, 91,3 M € en AE=CP ont été consommés au titre des compensations fisc
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 41 -->
 
 <!-- tableau id=p041-t176 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1313,7 +1280,6 @@ En 2020, un milliard d’euros en AE de DSIL ont, à titre exceptionnel, été o
 La loi de finances initiale pour 2022 a ouvert 276,1 M € de CP, dont 11,5 M € ont été mis en réserve et dégelés en fin d’exercice. Il faut ajouter à cela 330 079,90 € de CP reportés sur 2022. Enfin, le décret n° 2022-415 du 23 mars 2022 portant transfert de crédits a annulé 23 M € de CP pour venir abonder le programme 123. Au 31 décembre 2022, les AE restantes ont été engagées et 184,4 M€ de CP ont été consommés, soit 73 % des crédits disponibles.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1354,7 +1320,6 @@ La loi de finances initiale pour 2022 a ouvert 276,1 M € de CP, dont 11,5 M 
 # PROGRAMME 122 : Concours spécifiques et administration
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1381,7 +1346,6 @@ Le programme 122 « Concours spécifiques et administration » est doté d’u
 ##### INDICATEUR 1.1 : Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Concours spécifiques et administration Programme n° 122 45 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1416,7 +1380,6 @@ En 2022, le délai moyen de versement de la DSEC s’est établi à 11,45 mois, 
 Ce décalage s’explique par un nombre important de dossiers présentant des dégâts supérieurs à 1  M€, pour lesquels la procédure d’instruction est plus longue car elle nécessite l’intervention d’une mission du CGEDD, voire d’une mission interministérielle lorsque le montant des dégâts est supérieur à 6 M€, comme pour les intempéries survenues dans le sud-ouest de la France en décembre 2021 et en janvier 2022.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 Objectifs et indicateurs de performance PLR 2022 -->
 
 Ainsi, en 2022, les événements climatiques ou géologiques ayant fait l’objet de subvention se répartissent selon les strates suivantes de montant de dégâts éligibles par événement :
 
@@ -1431,7 +1394,6 @@ Si l’on exclut les deux dossiers concernant des intempéries de fin 2019 et de
 En outre, les délais d’instruction et de versement ne sont pas incompatibles avec le versement, en amont de la décision finale d’attribution, d’avances au titre de la dotation si la situation des collectivités concernées le justifie.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Concours spécifiques et administration Programme n° 122 47 -->
 
 ## Présentation des crédits
 
@@ -1474,7 +1436,6 @@ En outre, les délais d’instruction et de versement ne sont pas incompatibles 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1509,7 +1470,6 @@ En outre, les délais d’instruction et de versement ne sont pas incompatibles 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Concours spécifiques et administration Programme n° 122 49 -->
 
 <!-- tableau id=p049-t222 pages=49 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1541,7 +1501,6 @@ En outre, les délais d’instruction et de versement ne sont pas incompatibles 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours spécifiques et administration Programme n° 122 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1582,7 +1541,6 @@ En outre, les délais d’instruction et de versement ne sont pas incompatibles 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Concours spécifiques et administration Programme n° 122 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1603,7 +1561,6 @@ En outre, les délais d’instruction et de versement ne sont pas incompatibles 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1644,7 +1601,6 @@ En 2022, les ressources disponibles sur le programme 122 (LFI, rattachement de f
 Une partie des crédits non consommés (28,6 M€ en AE et 79,4 M€ en CP) a ainsi vocation à être reportée pour honorer les engagements pris par l’État dans le cadre de la reconstruction des vallées sinistrées dans les Alpes-Maritimes à la suite du passage de la tempête Alex, mais également pour faire face aux besoins prévisibles de crédits à décaisser au regard de la multiplication d’événements climatiques de grande ampleur. L’article 140 de la loi de finances pour 2023 a, en conséquence, déplafonné le montant des crédits susceptibles d’être reportés sur le programme 122.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Concours spécifiques et administration Programme n° 122 53 -->
 
 <!-- tableau id=p053-t202 pages=53 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1679,7 +1635,6 @@ Les crédits reportés se décomposent de la manière suivante :
 - 18 989 858 € en CP correspondant au solde des crédits restant à consommer afin d’indemniser les collectivités ayant subi des dégâts importants à la suite de la tempête Alex d’octobre 2020 survenue dans les Alpes-Maritimes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2022 -->
 
 - 7 368 204 € en AE et 1 999 923 € en CP au titre du reliquat restant sur la ligne DSEC, afin de pouvoir faire face, d’une part aux dépenses importantes prévisionnelles au regard des événements de grande ampleur qui avaient été identifiés en fin de gestion 2021 et dont les rythmes de décaissement sont en général plus soutenus, et d’autre part, aux surcoûts imprévisibles des travaux à la suite des conséquences d’un glissement de terrain au lieu-dit « Pas-de-l’Ours » dans le département des Hautes-Alpes à hauteur de 2 M€.
 
@@ -1710,7 +1665,6 @@ Les crédits reportés se décomposent de la manière suivante :
 - 33 M€ en AE et en CP de dotation exceptionnelle pour 2022 au profit de la collectivité territoriale de Corse, afin de contribuer au financement des délégations de service public maritime et aérienne dans un contexte de forte inflation.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Concours spécifiques et administration Programme n° 122 55 -->
 
 - 8 M€ en AE et en CP d’aides exceptionnelles aux communes en vue de contribuer à la revalorisation des personnels employés dans les centres municipaux de santé. Ces crédits, ne pouvant être engagés en 2022, ont été demandés en report en 2023.
 
@@ -1749,7 +1703,6 @@ Des mouvements de fongibilité interne ont été réalisés depuis la ligne rela
 - Prestations intellectuelles liées à des projets informatiques majeurs et structurants pour la DGCL assurées par la direction du numérique du ministère de l’intérieur (DNUM) : 800 000 € en AE et 500 000 € en CP pour financer des besoins complémentaires. En outre, cette ligne a également fait l’objet d’une fongibilité entrante de 36 868 € en AE depuis d’autres lignes de l’action 02 « Administration des relations avec les collectivités locales ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p056-t164 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1783,7 +1736,6 @@ Des mouvements de fongibilité interne ont été réalisés depuis la ligne rela
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Concours spécifiques et administration Programme n° 122 57 -->
 
 Les dispositifs comportant des restes à payer au 31 décembre 2022 sur le programme sont : la dotation « catastrophes naturelle » (DSEC), les reliquats des travaux divers d’intérêt local (TDIL - ancienne réserve parlementaire dont les engagements passés sont en cours d’extinction), le fonds de concours du FSUE, le fonds de reconstruction exceptionnel à la suite de la tempête Alex, les projets informatiques structurants de la DGCL assurés par la DNUM, le dispositif de carte des maires.
 
@@ -1792,7 +1744,6 @@ Les restes à payer des TDIL sont établis par le bureau des cabinets du minist�
 Un important travail de fiabilisation des restes à payer de la DSEC a été réalisé en 2019 et poursuivi depuis. Un recensement exhaustif de l’ensemble des événements pour lesquels des engagements non couverts subsistent a été réalisé auprès des préfectures, qui a donné lieu à la réalisation d’un échéancier plus robuste.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1841,7 +1792,6 @@ La consommation effective des crédits s’est élevée à 181 590 643 € en
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Concours spécifiques et administration Programme n° 122 59 -->
 
 ##### Dépenses d’intervention
 
@@ -1872,7 +1822,6 @@ En 2022, les 47 481 463 € de crédits ouverts en AE sur la ligne « dotati
 - 7,48 M€ de report 2021 sur 2022.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2022 -->
 
 10 267 138 € ont été délégués aux préfectures et 10 237 858 € ont été engagés au niveau local.
 
@@ -1917,7 +1866,6 @@ En 2022, 1 M€ en AE et en CP ont été versés à 128 communes forestières q
 L’action n° 01 porte aussi les crédits d’intervention consacrés aux subventions pour travaux divers d’intérêt local (TDIL) mis à disposition des parlementaires. Parallèlement à l’extinction du dispositif de réserve parlementaire, prévue par la loi organique n° 2017-1338 du 15 septembre 2017 pour la confiance dans la vie politique, le Gouvernement a décidé de ne plus avoir recours au procédé dit « de la réserve ministérielle ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Concours spécifiques et administration Programme n° 122 61 -->
 
 3 219 868 € de crédits en CP ont été ouverts en LFI 2022 sur cette ligne. Au 31 décembre, la consommation de CP s’élevait à 4 405 922 €. Au regard des besoins en gestion qui se sont révélés in fine supérieurs au montant prévu en LFI, le dégel de la réserve de précaution sur cette ligne à hauteur de 0,129 M€ de CP a été nécessaire. Par ailleurs, les crédits obtenus en report en 2022 à hauteur de 5,6 M€ ont permis de couvrir également le besoin complémentaire en gestion 2022.
 
@@ -1952,7 +1900,6 @@ A la suite de la tempête Alex survenue dans les Alpes-Maritimes en octobre 2020
 - 10,5 M€ de report 2021 sur 2022.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2022 -->
 
 En 2022, la consommation s’élève à 93,7 M€ en AE et 31,6 M€ en CP. L’intégralité des crédits non consommés a été demandée en report en 2023, afin de maintenir le montant cumulé des crédits disponibles au niveau total de 150 M€.
 
@@ -1990,7 +1937,6 @@ Les crédits du BOP « Administration des relations avec les collectivités ter
 Les montants des dépenses de fonctionnement et d’investissement respectivement inscrits en AE et CP ne correspondent pas aux dépenses réelles en AE et CP. La différence observée s’explique par une imputation partielle des crédits informatiques en fonctionnement, alors qu’il s’agit de dépenses d’investissement, à hauteur de 1 705 910 € en AE et 1 294 839 € en CP, sans incidence sur les montants totaux exécutés du BOP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Concours spécifiques et administration Programme n° 122 63 -->
 
 <!-- tableau id=p063-t172 pages=63 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2025,7 +1971,6 @@ Les crédits informatiques relevant des dépenses d’investissement et non de f
 Comme chaque année, un versement a été effectué au profit de la mission opérationnelle transfrontalière (MOT) pour 23 000 € en AE=CP, qui ont été intégralement consommés.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -2065,7 +2010,6 @@ La quasi-totalité des crédits en AE et CP a été consommée en 2022. Cette ac
 # ANNEXES
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLR 2022 -->
 
 ## Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -2088,7 +2032,6 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 Ils se voient néanmoins appliquer un dispositif de mesure de la performance adapté à leur spécificité, reflétant la manière dont ils sont mis en œuvre par l’administration centrale ou leur capacité à atteindre les objectifs généraux assignés par le législateur. Le dispositif de mesure de la performance de ces concours a d’ailleurs été enrichi à partir du projet annuel de performance pour 2021.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de résultats des prélèvements sur recettes Relations avec les collectivités territoriales Annexes 67 -->
 
 ##### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -2126,7 +2069,6 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 Mode de calcul : Les dates indiquées correspondent à la date de mise en ligne du montant des dotations sur le site collectivites-locales.gouv.fr
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2151,7 +2093,6 @@ Elle a par ailleurs créé un fonds de solidarité des départements d’Île-de
 La loi de finances pour 2020 a procédé à un travail de rationalisation de la péréquation départementale assise sur les droits de mutation à titre onéreux en fusionnant les trois fonds préexistants (fonds de péréquation des DMTO, fonds de solidarité en faveur des départements, fonds de soutien interdépartemental). Cette réforme s’est aussi accompagnée d’un renforcement sensible de la péréquation à destination des départements les plus fragiles, les volumes prélevés passant en effet de 1,54 Md€ en 2019 à 1,66 Md€ en 2021 et 1,89 Md€ en 2022.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de résultats des prélèvements sur recettes Relations avec les collectivités territoriales Annexes 69 -->
 
 ##### La péréquation des collectivités du bloc communal
 
@@ -2182,7 +2123,6 @@ Des dispositifs de péréquation horizontale, comme le fonds de péréquation de
 Le fonds national de péréquation des ressources perçues par les régions (FPRR – 41,2 M€ en 2021), qui poursuivait essentiellement un objectif de régulation de la dynamique des recettes fiscales perçues par les régions depuis 2011 et la réforme de la fiscalité professionnelle, a été mis en extinction à partir de la suppression, en 2021, de la contribution sur la valeur ajoutée perçue par les régions. En conséquence, l’article 194 de la loi de finances initiale pour 2022 prévoit le remplacement du fonds de péréquation des ressources des régions (FPRR) par un nouveau fonds de solidarité dont le montant est assis sur la dynamique de la fiscalité régionale et complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE (voir plus bas).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLR 2022 -->
 
 <!-- tableau id=p070-t183 pages=70 -->
 - **Titre** : INDICATEUR 2.1 : Contribution de la péréquation à la réduction des écarts de richesse mission (du point de vue du citoyen)
@@ -2220,7 +2160,6 @@ Pour les départements, la péréquation verticale inclut la dotation de fonctio
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de résultats des prélèvements sur recettes Relations avec les collectivités territoriales Annexes 71 -->
 
 Précisions méthodologiques
 
@@ -2261,7 +2200,6 @@ L’indicateur 2.1 relatif à la péréquation verticale traduit l’effort spé
 Par exemple, le sous-indicateur correspondant au poids de la péréquation verticale dans la DGF du bloc communal traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes et intercommunalités. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit trois fois plus les inégalités qu’un euro de dotation forfaitaire. La capacité correctrice de cette dernière décroît au fil des années en raison de l’intégration de certaines compensations fiscales (et notamment de la compensation de la suppression de la part salaires de la taxe professionnelle).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLR 2022 -->
 
 Il s’agit donc de mesurer, par le biais de ce sous-indicateur, le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
@@ -2284,7 +2222,6 @@ Les modalités de la péréquation régionale ont été revues à compter de 202
 (ii) Sur les sommes redistribuées par le fonds de solidarité régional (FSR), soit 9 764 420 € en 2022.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de résultats des prélèvements sur recettes Relations avec les collectivités territoriales Annexes 73 -->
 
 ##### OBJECTIF 3 : RENFORCER ET ACHEVER LA COUVERTURE DU TERRITOIRE PAR L’INTERCOMMUNALITÉ
 
@@ -2315,7 +2252,6 @@ Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Relations avec les collectivités territoriales Annexes Concours financiers de l'État aux collectivités territoriales PLR 2022 -->
 
 ## Concours financiers de l'État aux collectivités territoriales
 
@@ -2392,4 +2328,3 @@ Le présent tableau retrace les concours financiers de l’État aux collectivit
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Concours financiers de l'État aux collectivités territoriales Relations avec les collectivités territoriales Annexes 75 -->

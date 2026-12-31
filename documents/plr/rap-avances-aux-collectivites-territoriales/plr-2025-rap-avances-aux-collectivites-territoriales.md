@@ -122,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances aux collectivités territoriales et aux collectivités régies par les articles 73, 74 et 76 de la Constitution
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -135,7 +134,6 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 - le troisième programme, le P834, retrace les « Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -170,7 +168,6 @@ Entre la LFI 2025 et l’exécuté 2025, le solde du compte de concours financie
 Ce différentiel trouve son origine, en premier lieu, dans l’exécution du programme P832. En effet, la totalité des avances consenties en 2024 a été remboursée en N+1, pour un montant de 154 M€, tandis qu’aucune dépense n’a été enregistrée en 2025, améliorant le solde du compte de +360 M€. Deuxièmement, la sous-exécution de l’action 1 du P833 à hauteur de -1,2 Md€ en raison de moindres dépenses sur la taxe d’habitation sur les résidences secondaires (-0,5 Md€), la taxe foncière sur les propriétés bâties (-0,3 Md€) et la taxe d’enlèvements des ordures ménagères (-0,2 Md€), en partie compensée par la baisse des recettes de la section « Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes » de -0,7 Md€ expliquée par de moindres recettes de taxes foncières (-0,5 Md€) et de cotisation foncière des entreprises (-0,2 Md€), contribuent à améliorer le solde du compte de +468 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -197,7 +194,6 @@ Ce différentiel trouve son origine, en premier lieu, dans l’exécution du pro
 Sur la section « Avances aux collectivités et établissements publics, et aux collectivités régies par l’article 74 de la Constitution », l’écart en recettes de +154 M€ par rapport à la LFI 2025 provient du fait que l’intégralité des avances consenties en 2024 à la Nouvelle-Calédonie a été remboursée en N+1. Ce remboursement en année N+1 a été rendu possible par la mobilisation de prêts de l’AFD afin de refinancer des opérations de court terme contractées en 2024. Sur la section « Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes », l’écart en recettes est de -0,7 Md€ (hors marge prudentielle) par rapport à la prévision sous-jacente à la LFI. Il s’explique par de moindres recettes de taxes foncières (-0,5 Md€) et de cotisation foncière des entreprises (-0,2 Md€).
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -234,7 +230,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -264,7 +259,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -295,7 +289,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 832 : Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -314,7 +307,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 - à la Nouvelle-Calédonie.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ## Présentation des crédits
 
@@ -363,7 +355,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -406,7 +397,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 <!-- tableau id=p019-t152 pages=19 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -422,7 +412,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -463,7 +452,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ### Dépenses pluriannuelles
 
@@ -499,7 +487,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -534,7 +521,6 @@ Aucune avance n’a été octroyée en 2025.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 <!-- tableau id=p023-t161 pages=23 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -576,7 +562,6 @@ Aucune avance n’a été octroyée en 2025.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p024-t200 pages=24 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -598,7 +583,6 @@ Aucune avance n’a été octroyée en 2025.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 <!-- tableau id=p025-t183 pages=25 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -621,7 +605,6 @@ Il en résulte que ce programme présente, pour l’exercice 2025, un solde exc�
 # PROGRAMME 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -648,7 +631,6 @@ Enfin, ce programme, est mis en œuvre, sous la responsabilité de la directrice
 [^1]: 1 La loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 a modifié les composantes de l’action 4 de ce programme. En effet, dans le cadre d’une réforme d’ensemble du financement de la formation professionnelle des régions prévue à l’article 41 de la LFI pour 2014 : les frais de gestion de la CFE, les dotations budgétaires de compensation (compensation de la suppression des frais de gestion de la TH et de la CVAE) ou d’accompagnement financier (dotation de compensation de la baisse des frais de gestion de la CVAE et de la CFE) ainsi que la part fixe de TICPE ont été regroupés et unifiés au sein d’une part fixe du produit de l’accise sur les énergies revenant à l’État dont le montant revenant à chaque région est prévu au XIV de l’article 133 de la loi de finances pour 2024 qui vient modifier l’article 41 de la LFI pour 2014. Ce montant est fixe depuis 2024.
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -661,7 +643,6 @@ Enfin, ce programme, est mis en œuvre, sous la responsabilité de la directrice
 ##### INDICATEUR 2.1 : Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -700,7 +681,6 @@ Ces résultats sont issus d’une enquête annuelle auprès des services de chaq
 L’automatisation de la mise à disposition des avances aux collectivités, par le biais d’une liaison informatique entre les applications comptables, a permis de sécuriser le versement à date prévue, et d’améliorer en conséquence les indicateurs de performance. Les dysfonctionnements informatiques des applicatifs comptables, ainsi que des considérations relatives à la gestion des personnels expliquent les rares défaillances de versement dans les délais.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 #### OBJECTIF 2 – Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
@@ -735,7 +715,6 @@ Le nombre des avances hors délai résulte d’une enquête annuelle auprès des
 L’automatisation de la mise à disposition des avances aux collectivités depuis 2022 a nettement amélioré cet indicatif qui tend vers les 100 %. La très légère baisse entre les années 2023 et 2024 s’explique par de rares dysfonctionnements informatiques des applicatifs comptables, ainsi que par des considérations relatives à la gestion des personnels. En 2025, ce taux a dépassé le taux historique de 2023 de +0,07 points.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -782,7 +761,6 @@ L’automatisation de la mise à disposition des avances aux collectivités depu
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -831,7 +809,6 @@ L’automatisation de la mise à disposition des avances aux collectivités depu
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p034-t113 pages=34 -->
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2024 | Autorisations d'engagement › Ouvertes Consommées* en 2025 en 2025 | Crédits de paiement › Consommés* en 2024 | Crédits de paiement › Ouverts Consommés* en 2025 en 2025 -856 256 819 |
@@ -862,7 +839,6 @@ L’automatisation de la mise à disposition des avances aux collectivités depu
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ## Justification au premier euro
 
@@ -901,7 +877,6 @@ L’automatisation de la mise à disposition des avances aux collectivités depu
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -937,7 +912,6 @@ L’automatisation de la mise à disposition des avances aux collectivités depu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ### Justification par action
 
@@ -965,7 +939,6 @@ Ces dispositifs, très nombreux, peuvent être classés en trois catégories en 
 Ces prélèvements, représentant un montant global d’environ 7,6 Md€, sont sans incidence sur le solde du compte d’avances. Une description des principaux prélèvements sur fiscalité est présentée au sein du rapport organique sur la situation des finances publiques locales, annexé chaque année au projet de loi de finances.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p038-t157 pages=38 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -999,7 +972,6 @@ Enfin, à compter de 2023, la suppression en deux temps de la CVAE est compensé
 Cette action finance la compensation au profit des départements du transfert de la gestion et du paiement du revenu minimum d’insertion (RMI) prévue par l’article 59 de la loi de finances pour 2004, et depuis le 1er juin 2009, du revenu de solidarité active (RSA). L’action finance également une compensation versée au département de Mayotte en contrepartie des charges nouvelles résultant pour cette collectivité du processus de départementalisation (RSA, financement des formations sociales initiales et des aides aux étudiants inscrits dans ces formations et gestion et financement du fonds de solidarité pour le logement).
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 <!-- tableau id=p039-t222 pages=39 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1025,7 +997,6 @@ Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2
 Ces nouvelles ressources sont réparties entre départements en fonction de critères de péréquation qui sont fonction d’un indicateur de ressources fiscales et financières, du revenu moyen par habitant, du taux de taxe foncière sur les propriétés bâties, ainsi que de la charge liée à la gestion du revenu de solidarité active, de l’allocation personnalisée d’autonomie et de la prestation de compensation du handicap.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p040-t157 pages=40 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1051,7 +1022,6 @@ Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2
 À compter de 2023, dans le cadre de la suppression de la CVAE, les régions, qui bénéficiaient d’une recette assise sur les frais de gestion perçus au titre de cette taxe, sont également compensées par le biais d’une dotation budgétaire à hauteur de 91 M€. Le montant de ces ressources fiscales dynamiques (frais de gestion de CFE et de CVAE) est directement corrélé à l’évolution moyenne des impôts locaux auxquels se rapportent les frais de gestion. Ces nouvelles ressources sont réparties entre les régions au prorata de ce que chacune d’entre elle recevait au titre de la dotation générale de décentralisation relative à la formation professionnelle en 2013, conformément aux obligations constitutionnelles de compensation des charges découlant des compétences transférées.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 La loi de finances pour 2024 a modifié les composantes de l’action 4 de ce programme, dans le cadre d’une réforme d’ensemble du financement de la formation professionnelle des régions prévue à l’article 41 de la LFI pour 2014 : les frais de gestion de la CFE, les dotations budgétaires de compensation (compensation de la suppression des frais de gestion de la TH et de la CVAE) ou d’accompagnement financier (dotation de compensation de la baisse des frais de gestion de la CVAE et de la CFE) ainsi que la part fixe de TICPE ont été regroupés et unifiés au sein d’une part fixe du produit de l’accise sur les énergies revenant à l’État dont le montant fixe revenant à chaque région est prévu au XIV de l’article 133 de la loi de finances pour 2024 à hauteur de 1 113 666 148 €.
 
@@ -1070,7 +1040,6 @@ La loi de finances pour 2024 a modifié les composantes de l’action 4 de ce pr
 # PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1093,7 +1062,6 @@ Au 31/12/2025, ce programme budgétaire ne concerne plus qu’un département. L
 ##### INDICATEUR 1.1 : Taux de remboursement des crédits par les collectivités bénéficiaires
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1120,7 +1088,6 @@ Cet indicateur vise à suivre le remboursement des avances de DMTO (Droits de mu
 Au 31 décembre 2025, cet indicateur s’élève à 94,48 %. Un département est encore redevable à cette date, la Ville de Paris. Le département de la Guadeloupe a, au cours de l’année 2025, procédé au remboursement de sa créance qui s’élevait à 103 288 €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1169,7 +1136,6 @@ Au 31 décembre 2025, cet indicateur s’élève à 94,48 %. Un département est
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 <!-- tableau id=p047-t113 pages=47 -->
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
@@ -1204,7 +1170,6 @@ Au 31 décembre 2025, cet indicateur s’élève à 94,48 %. Un département est
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1237,7 +1202,6 @@ Au 31 décembre 2025, cet indicateur s’élève à 94,48 %. Un département est
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ### Dépenses pluriannuelles
 
@@ -1273,7 +1237,6 @@ Au 31 décembre 2025, cet indicateur s’élève à 94,48 %. Un département est
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 

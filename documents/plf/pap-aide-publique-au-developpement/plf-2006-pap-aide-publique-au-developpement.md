@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNAD.doc 30/09/05 08:32 -->
 
 # Projet de loi de finances
 
@@ -100,12 +99,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Aide publique au développement -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Aide publique au développement -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -119,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Aide publique au développement -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -144,7 +140,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Aide publique au développement -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -176,14 +171,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 # Programme 110 :
 
 # Aide économique et financière au développement
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -212,7 +205,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -239,7 +231,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -262,7 +253,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -286,7 +276,6 @@ Action n°02 (56,49%)
 Action n°03 (7,54%)
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ### Présentation du programme
 
@@ -347,7 +336,6 @@ Le programme est organisé autour de trois actions complémentaires :
 \1. une action d'aide économique et financière multilatérale qui regroupe nos participations dans les banques et les fonds sectoriels multilatéraux; 2. une action d'aide économique et financière bilatérale; 3. une action regroupant les activités de traitement de la dette des pays pauvres ou à revenu intermédiaire.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ### Présentation des actions
 
@@ -380,7 +368,6 @@ Par ailleurs, une partie des crédits du programme sont consacrés au renforceme
 Cette aide au renforcement des capacités des pays en développement passe notamment par des dons (en particulier via l'instrument FASEP-études) pour l'aide à la réalisation de projets d'investissement, tout en assurant la promotion du savoir-faire et des technologies françaises. Ces dons permettent notamment de financer des études de faisabilité, réalisées par des consultants français, pour des projets de développement d’infrastructures. La direction générale du Trésor et de la politique économique, qui instruit les dossiers et les soumet à un comité interministériel pour décision, s’attache à sélectionner les projets qui ont les meilleures chances d’être ensuite réalisés, soit grâce aux ressources propres du pays concerné, soit en faisant appel aux sources de financements disponibles, notamment auprès des banques multilatérales. L'instruction s'attache également à vérifier que des entreprises françaises sont susceptibles de participer à la réalisation de fait du projet, afin de promouvoir à l’international les savoir-faire et les technologies françaises en plus de contribuer au développement des pays bénéficiaires.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 Le lancement des négociations de l’Organisation Mondiale du Commerce (OMC) en 2001, dites « Cycle de Doha pour le Développement », s’est accompagné de l’engagement des pays développés d’accroître leur aide au renforcement des capacités commerciales des pays en développement. Concrètement, le CICID  a créé en 2002 le Programme Français de Renforcement des Capacités commerciales (PRCC), cogéré par l’AFD et le Ministère de l’Economie, des Finances et de l’Industrie. Les projets, identifiés par les agences de l’AFD et les missions économiques, en lien avec les pays bénéficiaires (et leur plan stratégique de réduction de la pauvreté), permettent par des dons de renforcer très concrètement les capacités commerciales de ces pays (création d’une indication géographique, mise aux normes sanitaires d’une unité de production, etc).
 
@@ -421,7 +408,6 @@ Les indicateurs suivis et présentés ci-après mesurent les résultats d'action
 Les objectifs de performance du programme « Prêts à l’AFD en vue de favoriser le développement économique et social dans des Etats étrangers » de la mission « Prêts à des Etats étrangers » étant proches de ceux du présent programme, le choix a été fait de développer des indicateurs communs aux deux programmes, retracés ci-après. Ainsi, tous les indicateurs du programme "Aide économique et financière au développement" représentatifs de l'activité de l'AFD retracent la performance globale de cette activité, qu’elle soit mise en œuvre à travers les crédits du programme "Aide économique et financière au développement" ou ceux du programme « Prêts à l’AFD en vue de favoriser le développement économique et social dans des Etats étrangers ».
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ###### Objectif n° 1 (du point de vue du citoyen et du contribuable) : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux.
 
@@ -463,7 +449,6 @@ La détermination de cibles pour ces deux indicateurs est rendue particulièreme
 [^1]: 1 Y compris l'Afghanistan.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 En ce qui concerne la cible sectorielle, l'objectif est de veiller à ce qu'au moins 80% de l'aide multilatérale demeure globalement tournée vers les secteurs considérés comme prioritaires. Une ventilation de cette cible par secteur prioritaire ne serait pas pertinente ni représentative eu égard aux différentes nomenclatures en cours au sein des différentes banques et fonds.
 
@@ -504,7 +489,6 @@ Conforter ou rétablir la stabilité macro-économique et créer les conditions 
 La Déclaration de Paris sur l'efficacité de l'aide au développement (mars 2005) a dessiné plusieurs pistes d'amélioration, en particulier en ce qui concerne l'harmonisation entre les différents bailleurs. C'est pourquoi l'indicateur mesure la part de l'aide budgétaire harmonisée. Cet effort d'harmonisation des bailleurs permet une réduction des coûts de transaction de l'aide et une amélioration de son efficacité. La cible de résultat, ambitieuse, est de multiplier par deux entre 2005 et 2008 la part de l'aide française harmonisée.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 <!-- tableau id=p019-t143 pages=19 -->
 - **Titre** : Indicateur n° 1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
@@ -555,7 +539,6 @@ Sources des données : Etats financiers et plan d'affaires de l’AFD et justifi
 [^2]: 2 au sens de l'indicateur n°9 de la Déclaration de Paris
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ###### Construction de l’indicateur :
 
@@ -606,7 +589,6 @@ Construction de l’indicateur : s'agissant de l'AFD, l'indicateur mesure la par
 La finalité principale de l'action des pouvoirs publics en matière d'aide au développement est bien entendu la réduction de la pauvreté et l'atteinte d'ici 2015 des objectifs du millénaire. Toutefois, à l'intérieur de ce cadre, la promotion de l'expertise française est également recherchée. Ainsi, il est cohérent d'aider les maîtres d’ouvrage des pays destinataires de l'aide à faire aboutir leurs projets d'investissement grâce à des études amont plus complètes et plus conformes aux standards internationaux, tout en recherchant lorsque cela est possible et pertinent une forte implication des technologies et du savoir-faire français.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 Quatre indicateurs sont associés à cet objectif : les deux premiers portent sur l'activité du Groupement d'intérêt public Assistance au Développement des Echanges en Technologies Economiques et Financières (ADETEF), en charge de la coopération technique économique et financière du MINEFI ; les deux derniers indicateurs ont pour objet les études réalisées en amont de projets par le FASEP-études.
 
@@ -649,7 +631,6 @@ Mode de calcul : Nombre de jours consacrés par le MINEFI à l'assistance techni
 Mode de calcul : Montant des recettes prévues pour l'ensemble des activités sur contrats (UE, IFIs, MAE, etc.) et jumelages de l'UE (EPRD annuel initial) / Montant de la dotation budgétaire de l'ADETEF (EPRD annuel initial).
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 <!-- tableau id=p022-t097 pages=22 -->
 - **Titre** : Indicateur n° 3 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet d’investissement.
@@ -680,7 +661,6 @@ Source des données : Secrétariat du Comité interministériel d’examen FASEP
 Mode de calcul : Nombre d'études terminées ayant donné lieu à la réalisation du projet étudié avec la participation d'au moins une entreprise française / Nombre total d'études terminées ayant donné lieu à la réalisation du projet d’investissement.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ## Projet annuel de performances :
 
@@ -723,7 +703,6 @@ Association internationale de Développement (AID)
 L'Association internationale de Développement est le fonds multilatéral de la Banque Mondiale reconstitué tous les trois ans afin d'octroyer des dons et des prêts concessionnels aux pays en développement éligibles. L'AID est l'un des principaux bénéficiaires de l'aide économique et financière française au développement. La France s'est engagée le 22 février 2005 à verser 1073 M€ d’AE, soit 7,2% du fonds (ce qui fait de la France le cinquième contributeur). Le versement s'effectuera en trois années successives pour des montants respectifs de 363,20 M€, 357,30 M€ et 352,50 M€ en CP.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 FMI – bonification FRPC
 
@@ -756,7 +735,6 @@ Le FMI a établi cinq centres régionaux d'assistance technique, dont le Centre 
 AFRITAC
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 Dans le cadre de cette même initiative, deux centres régionaux d'assistance technique (AFRITAC) ont été créés en Afrique : l'un en Afrique de l'Ouest (couvrant le champ des 8 Etats membres de l'Union économique et monétaire ouest africaine ainsi que la Guinée, la Mauritanie et le Ghana), l'autre en Afrique de l'Est (Érythrée, Éthiopie, Kenya, Ouganda, Rwanda et Tanzanie). Sur la période 2003-2005, AFRITAC Ouest a été financé par la France à hauteur de 1 M€ en AE. Il est d'ores et déjà prévu que le FMI sollicite la France courant 2006 pour continuer à aider ce centre à hauteur de 1 M€ sur trois ans, soit un montant identique à la première phase triennale de notre soutien.
 
@@ -789,7 +767,6 @@ Créé en décembre 2001, le fonds NDEP a pour objet de conduire des projets de 
 Chernobyl Shelter Fund (CSF)
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 Les difficultés techniques rencontrées dans la réalisation du projet de sarcophage sur le réacteur endommagé de la centrale de Tchernobyl ont rendu nécessaire une reconstitution du fonds CSF. Faite sur la base des contributions historiques, la part de la France s'élève à 10,70 M€  supplémentaires et a été annoncée le 11 mai 2005. 4,50 M€ de crédits de paiement ont été demandés pour 2006 au titre de cet engagement.
 
@@ -838,7 +815,6 @@ Banque africaine de développement (BAD) La France s'est engagée à participer 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ##### Action n° 02 : Aide économique et financière bilatérale
 
@@ -862,7 +838,6 @@ Rémunération de l'AFD
 La rémunération de l'AFD est une fonction exacte de la moyenne des engagements et des décaissements sur les trois outils d'intervention suivants:
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 - les dons projets (rémunération égale à 10% de l'assiette), qui dépendent du programme du Ministère des Affaires Etrangères "Solidarité à l'égard des pays en développement";
 
@@ -897,7 +872,6 @@ Dotation GIP ADETEF
 L’Adetef (Assistance au Développement des Echanges en Technologies Economiques et Financières), opérateur du programme, est un groupement d’intérêt public dont la tutelle est exercée par la Direction Générale du Trésor et de la Politique Economique (DGTPE). Cette agence de coopération technique apporte aux pays partenaires l'expertise du ministère dans la réalisation de leurs projets de développement économique et de réforme institutionnelle. Elle intervient dans les pays émergents, en transition ou en développement sous de multiples formes : conseil, assistance à court, moyen et long terme, méthodologie et ingénierie pédagogique et audit dans des domaines tels que la procédure budgétaire, l'optimisation des systèmes fiscaux et la prévision. En 2006, la subvention versée au GIP ADETEF est de 4,55 M€ en AE=CP.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -934,7 +908,6 @@ Aide budgétaire à destination des Etats d'Afrique et de l'Océan Indien
 L'aide budgétaire permet d'apporter des financements pour la mise en oeuvre de politiques sectorielles des Etats bénéficiaires. Dans le cadre des efforts visant à améliorer l'efficacité de l'aide au développement française, la DGTPE souhaite prendre un engagement pluriannuel pour certains des bénéficiaires de ce type d'outil d'intervention, pour un montant total de 10 M€. Sur la base d'un engagement sur 3 ans (année 2006 comprise), le montant des autorisations d'engagement  2006 doit alors être rehaussé de 20 M€ par rapport au montant des crédits de paiement demandé, pour un total de 85 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ###### Coopération technique et ingénierie
 
@@ -965,7 +938,6 @@ Le Programme de renforcement des capacités commerciales (PRCC) est un dispositi
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ##### Action n° 03 : Traitement de la dette des pays pauvres
 
@@ -1005,7 +977,6 @@ Les négociations sur la reconstitution du fonds multilatéral pour les créance
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 <!-- tableau id=p032-t218 pages=32 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -1042,7 +1013,6 @@ Les 228,70 M€ de crédits de paiement qui devront être ouverts après 2006 au
 - à la participation française à l'Initiative pour l'approvisionnement en eau et l'assainissement en milieu rural de la Banque africaine de développement
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 16 M€ seront décaissés après 2006 pour un engagement total de 40 M€, compte tenu des 14 M€ et des 10 M€ qui seront dépensés respectivement en 2005 et 2006.
 
@@ -1053,7 +1023,6 @@ La France s'est engagée en 2003 et 2004 à hauteur de 40 M€ auprès du fonds 
 En 2005, la France s'est engagée à verser une contribution de 10,70 M€ en AE au fonds CSF. 4,5 M€ de crédits de paiement sont prévus à ce titre pour 2006 ; les dépenses ultérieures s'élevant à 6,20 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ## Projet annuel de performances :
 
@@ -1095,7 +1064,6 @@ Il s’agit des crédits versés à groupement d’intérêt public « Assistanc
 ##### ADETEF
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 L’ADETEF est un groupement d’intérêt public dont la tutelle est exercée par la Direction Générale du Trésor et de la Prévision Economique (DGTPE).
 
@@ -1162,7 +1130,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 <!-- tableau id=p036-t102 pages=36 -->
 - **Unité** : (en milliers d’euros)
@@ -1186,7 +1153,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1232,7 +1198,6 @@ REFORME DE L’ETAT
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 <!-- tableau id=p038-t078 pages=38 -->
 |  |  |
@@ -1291,7 +1256,6 @@ La répartition est effectuée selon la méthode décrite supra.
 Pour mémoire  : 5,49% dont :
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
 
 1,78 % sur l’action « Aide économique et financière multilatérale »;
 
@@ -1300,14 +1264,12 @@ Pour mémoire  : 5,49% dont :
 1,65 % sur l’action « Aide économique et financière bilatérale »;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 # Programme 209 :
 
 # Solidarité à l’égard des pays en développement
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1342,7 +1304,6 @@ Pour mémoire  : 5,49% dont :
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1375,7 +1336,6 @@ Pour mémoire  : 5,49% dont :
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 <!-- tableau id=p044-t131 pages=44 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1404,7 +1364,6 @@ Pour mémoire  : 5,49% dont :
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 #### Évaluation des dépenses fiscales3
 
@@ -1420,7 +1379,6 @@ Pour mémoire  : 5,49% dont :
 [^3]: 3 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1453,7 +1411,6 @@ Action n°05 (49,49%)
 Action n°06 (2,34%)
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ### Présentation du programme
 
@@ -1512,7 +1469,6 @@ Pour mettre en œuvre ce programme, le MAE s’appuie sur :
 \4. Le responsable du programme est le directeur général de la coopération internationale et du développement.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 <!-- tableau id=p048-t103 pages=48 -->
 - **Titre** : Annexe 1 – Liste des bénéficiaires de l’aide publique au développement établie par le CAD – 1er janvier 2003*
@@ -1545,7 +1501,6 @@ Pour mettre en œuvre ce programme, le MAE s’appuie sur :
 * Dernière liste validée par le CAD.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ### Présentation des actions
 
@@ -1576,7 +1531,6 @@ Les SCAC, sous l’autorité de l’Ambassadeur et dans le cadre du plan d’act
 Dans la ZSP, ils ont également pour mission de coordonner et d’appuyer les actions de coopération au développement.
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### Action n° 02 : Affirmation de la dimension culturelle du développement
 
@@ -1615,7 +1569,6 @@ La mise en œuvre de ces objectifs, à la fois culturels et commerciaux, repose 
 Le MAE s’appuie, dans les pays concernés, sur un réseau de 79 centres et instituts culturels et de 147 alliances françaises. Ces établissements ne sont pas seulement des lieux d’enseignement du français ou de diffusion de la culture française. Ils constituent de véritables instruments de coopération dans des domaines tels que la lecture publique, la formation des artistes et des professionnels de la culture, la valorisation des cultures locales ou la diffusion de la culture scientifique et technique.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### Action n° 03 : Promotion de l’enseignement supérieur et recherche au service du développement
 
@@ -1652,7 +1605,6 @@ Dans les pays bénéficiant de notre APD, l’action de la France repose sur une
 Le MAE intègre ses actions sectorielles dans des stratégies globales de lutte contre la pauvreté. Pour cela, il s’appuie sur des documents stratégiques de réduction de la pauvreté (DSRP) élaborés par les pays concernés dans le cadre de leur dialogue avec les donateurs conduits par la Banque mondiale. Il vise à renforcer leurs capacités institutionnelles et à améliorer l’accès des populations les plus pauvres aux services sociaux de base et aux services publics locaux. Les secteurs principalement ciblés sont la santé (soins primaires, accès aux médicaments, lutte contre les endémies avec priorité au SIDA), l’éducation (enseignement de base), l’agriculture (sécurité alimentaire et organisation des filières de production), les entreprises (création d’un environnement juridique favorable, développement du secteur productif local avec un appui aux PME-PMI et aux plus petites entreprises), les ressources naturelles (gestion équitable et efficace), l’aménagement du territoire.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 Cette action incorpore les subventions pour les dons-projets mis en œuvre par l’AFD dans les secteurs dont elle a la charge (agriculture et développement rural, santé et éducation de base, formation professionnelle, environnement, secteur privé, infrastructures et développement urbain).
 
@@ -1691,7 +1643,6 @@ Les pays ACP reçoivent ainsi chaque année plus de 2,5 milliards d’€ au tit
 Le système des Nations-Unies, en particulier ses fonds, programmes et institutions spécialisées, joue un double rôle : normatif, c’est-à-dire la définition des normes et objectifs dans les domaines économique, social et environnemental (en particulier, Déclaration du Millénaire, Objectifs de Développement du Millénaire, déclarations et plans d’action des grandes conférences) ; opérationnel, c’est-à-dire l’assistance à la mise en œuvre des normes et objectifs définis dans tous les domaines de compétence de fonds, programmes et institutions spécialisées.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 Dans le cadre de l’ONU, les modes d’action du MAE sont de trois ordres :
 
@@ -1732,7 +1683,6 @@ Le fonds d’urgence humanitaire, doté en 2005 de 9,2 millions d’euros, finan
 L’action regroupe également les activités du MAE dites de « sortie de crise », qui procurent un appui direct, ou par  le biais de la société civile, aux populations touchées, et visent à la mise en place d’un environnement favorable à la reconstruction. Elles peuvent prendre la forme de contributions à des programmes multilatéraux (par exemple,
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 UNICEF), de financement de programmes d’appui aux processus électoraux ou d’aide à des micro-projets de reconstruction, menés par des ONG françaises et étrangères ou via la coopération décentralisée.
 
@@ -1761,7 +1711,6 @@ Ce programme est chef de file pour la politique transversale d’aide publique a
 Définis en tenant compte des orientations du CICID, présidé par le Premier ministre, et des priorités articulées par le Président de la République, les objectifs et indicateurs de ce programme rendent compte de la contribution du Ministère des affaires étrangères à la politique de solidarité avec les pays en développement. Celle-ci repose sur les priorités suivantes :
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 - rendre l’aide plus efficace ;
 
@@ -1802,7 +1751,6 @@ Les neuf secteurs prioritaires sont :
 ###### -L'agriculture et la sécurité alimentaire, en contribuant à l'objectif de réduire de moitié entre 1990 et 2015 la proportion de population souffrant de la faim.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 -La protection de l'environnement et de la biodiversité dans les pays en développement, notamment dans le domaine forestier.
 
@@ -1860,7 +1808,6 @@ Seuls les engagements bilatéraux du MAE sont comptabilisés, à l'exclusion des
 Numérateur : Décaissements annuels de l’aide publique au développement consacrée à chacune des priorités sectorielles françaises définies au CICID.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 Dénominateur : Décaissements annuels totaux APD du MAE.
 
@@ -1909,7 +1856,6 @@ La Banque Mondiale détermine l’allocation de ressources en faveur des pays b�
 Dans cette perspective, la France participe activement à la formation des cadres, de l'État comme des pouvoirs décentralisés, des pays bénéficiant de l’aide publique au développement. Les opérations associent également la société civile des pays  au pilotage et à l’évaluation des projets. Cette approche permet de favoriser, au sein de la population, une meilleure diffusion de l’aide, qui, ainsi, ne passe pas seulement par des canaux étatiques parfois aléatoires, et permet de promouvoir la participation de la société civile aux politiques de développement du pays, selon l’approche consacrée par la communauté des bailleurs de fonds. Le travail en étroite collaboration avec les ONG et collectivités territoriales françaises vise à favoriser les échanges avec leurs partenaires étrangers, faire bénéficier ceux-ci de compétences spécifiques et, ainsi, fournir une aide adaptée aux besoins locaux.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 Ces conditions du développement permettent à la société civile de s’exprimer, de se faire entendre et de participer aux projets de développement du pays concerné, et aux différents pouvoirs, judiciaire par exemple, de fonctionner de façon crédible. C’est un volet important de l’aide publique au développement mise en œuvre par la France tel que le reflète l’indicateur n°2.
 
@@ -1951,7 +1897,6 @@ En application de cette approche, un volet caractéristique de la politique fran
 Les quatre indicateurs suivants, sur le nombre d’élèves et d’étudiants inscrits dans les sections et filières bilingues nationales et dans les établissements culturels, sur le nombre d’inscrits aux diplômes et certifications de français ainsi que la qualité des programmes de recherche, illustrent la performance des programmes du MAE en faveur de la formation des ressortissants de pays bénéficiant de l’ APD, à l’étranger et en France.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 Il s’agit de mesurer, d’une part, l’engagement des structures nationales (systèmes éducatifs) des pays concernés par le programme à l’aune de la constitution de filières d’enseignement secondaire et supérieur, critère de partenariat sur le long terme, d’autre part, l’attractivité des cours de langues dispensés par les établissements culturels et, enfin, par le biais de l’offre de certification, l’intérêt des apprenants pour la maîtrise d’une langue améliorant leurs compétences professionnelles.
 
@@ -2010,7 +1955,6 @@ Source des données : Etablissements culturels.
 ###### (indicateur figurant également dans le DPT)
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 Les inscriptions aux sessions d’examens permettant l’obtention des diplômes et certifications étant payantes, le nombre de candidats fournit une information fiable sur l’intérêt professionnel généré par la reconnaissance officielle de la maîtrise de la langue française. Pour la valeur de référence 2003, seules les inscriptions aux diplômes proposés par le CIEP (DELF, DALF, etc.) sont comptabilisées.
 
@@ -2068,7 +2012,6 @@ Dénominateur : Nombre de projets éligibles à notation - Données recueillies 
 Pour les trois ou quatre années à venir, l'enveloppe de l'indicateur restera celle indiquée ci-dessus. La collecte des données pour le périmètre défini sera disponible annuellement. Ce périmètre n'est pas exhaustif de l'activité, notamment FSP, mais il est représentatif et suffisamment stable pour établir des séries fiables.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 La baisse de l'indicateur entre 2003 et 2004 est liée à la fois à :
 
@@ -2116,7 +2059,6 @@ Elaboré à partir des données fournies par les institutions concernées.
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 L’indicateur mesure :
 
@@ -2150,7 +2092,6 @@ L’indicateur permet de mesurer l’efficacité globale du réseau, en comparan
 Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention sur projets décaissés dans l’année Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention + montants des cofinancements obtenus sur projets décaissés dans l’année Dont recettes propres des Etablissements à autonomie financière Dont cofinancements obtenus des collectivités locales françaises Dont cofinancements obtenus des bailleurs multilatéraux Précisions méthodologiques : indicateur en cours d’élaboration. Les premières données, relatives à l’année 2006, seront disponibles dans le PAP joint au PLF 2008.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ## Projet annuel de performances :
 
@@ -2190,7 +2131,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### Éléments sur les effets de structure
 
@@ -2235,7 +2175,6 @@ La prévision ministérielle de recrutement sera stabilisée pour 2006 à partir
 ##### AUTRES EFFETS DE STRUCTURE
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 L’impact du GVT solde pour le ministère a été déterminé à hauteur de 1 M€, soit une incidence de 0,04 M€ sur le programme 209.
 
@@ -2272,7 +2211,6 @@ Le montant global du titre 2 du programme (y compris prestations sociales et all
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### LA RÉPARTITION DES EFFECTIFS
 
@@ -2325,7 +2263,6 @@ relevant respectivement des actions 5 et 6. Il est à noter que l’ensemble des
 chargés de la mise en œuvre de la coopération bilatérale avec les pays et institutions partenaires. Les personnels expatriés de ces services sont très majoritairement des agents de catégorie A détachés d’autres administrations ou non titulaires dans les secteurs de l’éducation, de l‘enseignement supérieur et de la recherche. Les SCAC emploient par ailleurs des agents recrutés localement, généralement affectés à des tâches administratives.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ###### de 79 établissements culturels, établissements à autonomie financière
 
@@ -2348,7 +2285,6 @@ En 2005, l’effectif s’établit à environ 1.410 ETPT, dont 1.200 agents sous
 Le montant du titre 2 du programme hors masse salariale est de 1.199.273 €.
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 <!-- tableau id=p068-t078 pages=68 -->
 |  | Nb de bénéficiaires | Coût unitaire (base 2004) | Dotations 2006 Titre 2 |
@@ -2375,7 +2311,6 @@ L’action sociale ministérielle se traduit par deux dispositifs principaux :
 -Le dispositif « secours » correspond aux aides individualisées attribuées principalement à des recrutés locaux en activité ou à la retraite pour régler des frais médicaux.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### Coûts synthétiques transversaux
 
@@ -2410,7 +2345,6 @@ En LFI 2005, le FSP a bénéficié d’un total de 164 M€ en CP (+ 10 M€ en 
 Les crédits de paiement de l’AFD se sont élevés à 110 M€ en 2005. En 2006, des crédits de paiement à hauteur de 184 M€ ont été programmés (y compris le transfert de 11 M€ de l’assistance technique) pour répondre aux besoins du portefeuille de projets de l’AFD, sur la base des prévisions communiquées par cette agence.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ### Justification par action
 
@@ -2454,7 +2388,6 @@ Le montant de la subvention de fonctionnement versée au GIP FCI (Groupement d�
 Le montant des crédits de titre 6 affecté à cette action est de 1,260 M€ (AE=CP).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 Ces crédits ont essentiellement  vocation à financer les subventions du Cabinet de la ministre déléguée à la coopération, au développement et à la francophonie (1,260 M€).
 
@@ -2495,7 +2428,6 @@ Ces crédits ont essentiellement  vocation à financer les subventions du Cabine
 L’AFAA (Association française d’action artistique) a bénéficié en 2005 d’une subvention de 6,287 M€, au titre du programme « Solidarité à l’égard des pays en développement ».
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 La DGCID a versé 210.000 € à l’ADPF (Association pour la diffusion de la pensée française) en 2005 au titre du fonctionnement de la cinémathèque Afrique.
 
@@ -2536,7 +2468,6 @@ Ce portail s’adresse aux élites francophones et/ou aux francophiles du monde 
 - l’Internet se développe à grande vitesse comme un véritable mass média au Nord : Amérique du Nord, Europe de l’Ouest, Japon, Corée, Australie et Nouvelle-Zélande, et comme un instrument encore réservé à certaines élites au Sud pays en développement et pays émergents. Aussi, comme la consommation du portail sera plus forte au Nord, le financement du portail, évalué à 2,5 M€, est réparti à hauteur de 1,9 M€ sur le programme 185 et le solde (0,6 M€) sur le programme 209.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ###### Autres opérations d’intervention
 
@@ -2590,7 +2521,6 @@ Dans le domaine de la coopération culturelle et audiovisuelle, les opérations 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 Fonctionnement des centres de recherche : En LFI 2005, 21 centres de recherche ont bénéficié d’une subvention de fonctionnement, ce qui représente un montant total de 5,7 M€. En 2006, ces subventions sont reconduites à hauteur du même montant.
 
@@ -2632,7 +2562,6 @@ Autres subventions et prestations : Ces dépenses devraient représenter en 2005
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2659,7 +2588,6 @@ En LFI 2005, la subvention à l’association française des volontaires du prog
 Pour 2006, les AE s’élèvent à 585,762 M€ et les CP à 443,270 M€. Ces montants correspondent à des projets relevant de la compétence du Ministère suite aux décisions du CICID, en particulier dans le secteur de la gouvernance - prioritaire - ainsi que dans le secteur de la coopération avec les organisations multilatérales et régionales. L’aide alimentaire est reconduite en 2006 (28,6 M€, hors aide alimentaire d’urgence). L'engagement de la France, pris dans le cadre européen, est de 200.000 TEC (Tonnes équivalent céréales) par an. Le coût de la TEC varie en fonction des opérations entre 200 à 500 €, avec des montants plus élevés si les conditions sont difficiles (coûts logistiques plus élevés). Les moyennes annuelles les plus récentes se situaient entre 250€/TEC et 350€/TEC Sur cette base, la France devrait pouvoir réaliser 200 000 TEC en 2005. Pour mémoire, le budget 2004 était de 36,4 M€ et le budget 2005 de 31,8 M€ (y compris l’aide alimentaire d’urgence). Les actions menées dans le cadre du Fonds de coopération pour le Pacifique devraient s’élever à 3,2 M€ en prévision d’exécution 2005. L’appui aux processus démocratiques (élections notamment) devrait s’établir à 15 M€ en prévision d’exécution 2005. Transferts aux ménages (19,48 M€ en AE=CP) Bourses : dépense évaluée à 20,6 M€ pour 2005 dans le cadre de l’appui aux politiques de formation. Invitations et missions d’experts : dépense évaluée à 10,8 M€ en prévision d’exécution 2005.
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 Transferts aux collectivités territoriales (11,5 M€ en AE=CP) L’appui à la coopération décentralisée mise en œuvre par les collectivités territoriales françaises concerne des projets de développement ainsi que des actions conduites par des associations de collectivités. Les projets correspondent à des actions de formation des élus, à la professionnalisation des fonctionnaires territoriaux et au renforcement des services publics gérés par les collectivités étrangères.  Une partie des crédits 2006 (2M€) relève de la dernière tranche des contrats de Plan État Régions 2000-2006. Les crédits de paiement pour les projets du FSP s’élèvent à 4,5 M€ (AE=CP). Transferts aux autres collectivités (412,29M€ en CP 2006) Transferts aux organisations non gouvernementales de solidarité internationale (ONG/OSI) : Le Président de la République s’est engagé à doubler en 5 ans les crédits de coopération mis en œuvre par les ONG. Les actions en direction de la jeunesse, de l’éducation au développement et à la solidarité internationale seront également poursuivies. L’appui aux plateformes et collectifs d’ONG vise à leur permettre de coordonner des actions de taille modeste en capitalisant les expériences dans des domaines prioritaires pour l’État et en permettant l’accès à des financements multilatéraux. Le renforcement des sociétés civiles des pays partenaires rejoint l’objectif de bonne gouvernance. Pour que les ONG françaises puissent atteindre une taille comparable à celle de leurs consœurs européennes qui remportent plus facilement les appels à propositions internationaux, la DGCID devrait étendre le programme des conventions d’objectifs avec un nombre réduit d’ONG qui le désirent. Le cofinancement des projets de terrain se ferait par délégation aux postes diplomatiques pour les actions de taille moyenne correspondant à l’objectif de la coopération de proximité. La DGCID testera les appels à propositions quand les ONG offrent des compétences spécifiques pour la mise en oeuvre des priorités géographiques et sectorielles du CICID. Enfin, l’Association française des volontaires du progrès (AFVP) signera avec le ministère des affaires étrangères une convention par objectifs qui complétera la convention–cadre 2005-2007. Un effort important de rationalisation budgétaire est attendu de l’AFVP dès 2006 et sur les années à venir. La loi n° 2005-159 du 23 février 2005 permettant désormais de suivre l’évolution des effectifs des volontaires, d’autres associations seront également concernées par cet effort de rationalisation budgétaire. Les crédits de paiement des projets FSP mis en œuvre dans les domaines des stratégies sectorielles décidées par le CICID et de la gouvernance démocratique sont évalués en prévision d’exécution 2005 respectivement à 73 M€ et 40 M€. Pour 2006, 107,102 M€ d’AE et 80,61 M€ de CP sont prévus pour financer les projets FSP relevant de l’action 4. Les crédits de paiement pour l’aide-projet mise en œuvre par l’AFD (Agence française de développement) sont de 184 M€ (110 M€ en LFI 2005). Pour 2006, le montant des AE pour les dons projets de l’AFD est de 300 M€, correspondant aux évaluations établies par l’Agence. L’augmentation des AE destinées aux projets nouveaux mis en œuvre par l’AFD est conforme aux conclusions du CICID, notamment pour ce qui concerne l’élargissement de ses domaines d’intervention. Les crédits inscrits en 2006 pour les C2D (15 M€) permettront d’honorer les C2D déjà signés qui se poursuivront en 2006 au bénéfice du Mozambique, l’Ouganda, la Tanzanie, le Nicaragua, Madagascar, le Ghana et la Bolivie. Deux C2D devraient être signés en 2006 (Honduras et Rwanda), ces deux pays ayant atteint le point d’achèvement. Les C2D non encore conclus (Cameroun et République démocratique du Congo) n’ont pas été budgétés en raison d’un très fort degré d’incertitude sur leur réalisation effective et faute d’indications fiables sur leur coût. Les autres subventions et prestations devraient totaliser 32 M€ en prévision d’exécution 2005 (politiques sectorielles/intégration régionale). Ceci concerne pour une large part les crédits déconcentrés aux postes (23 M€ pour environ 590 opérations), et d’autre part des crédits affectés à l’intégration régionale : organisations régionales (4 M€) et réseaux (3 M€).
 
@@ -2675,7 +2603,6 @@ Transferts aux collectivités territoriales (11,5 M€ en AE=CP) L’appui à la
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2718,7 +2645,6 @@ Les contributions aux programmes multilatéraux pour la francophonie seront reco
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2759,7 +2685,6 @@ Les contributions volontaires aux organismes des Nations Unies s’élèvent à 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ## Projet annuel de performances :
 
@@ -2801,7 +2726,6 @@ Les opérateurs  EGIDE et FCI sont également présents dans le programme 185 «
 ### Présentation des principaux opérateurs
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### GIP - France coopération internationale
 
@@ -2828,7 +2752,6 @@ Le FCI se rattache d’une part à l’action « Aide en faveur du développemen
 Un contrat d’objectifs et de moyens entre l’opérateur et le Ministère des affaires étrangères est en cours de négociation et devrait prendre effet pour l’exercice 2006.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 <!-- tableau id=p081-t130 pages=81 -->
 - **Titre** : Financements de l’État
@@ -2882,7 +2805,6 @@ Budget prévisionnel 2005
 Les autres emplois correspondent à des agents mis à disposition. L’entrée en vigueur de la LOLF en 2006 conduit à anticiper un impact défavorable sur le nombre d’agents mis à disposition sans qu’il soit encore possible de le chiffrer avec certitude. Par ailleurs, le nombre d’ETPT prévu pour 2006 est susceptible d’évoluer compte tenu de l’extension des missions du GIP décidées par le CICID du 18 mai 2005.
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ##### EGIDE - Centre français pour l’accueil et les échanges internationaux
 
@@ -2909,7 +2831,6 @@ EGIDE se rattache d’une part aux actions « Affirmation de la dimension cultur
 Un contrat d’objectifs et de moyens entre l’opérateur et le Ministère des affaires étrangères est en cours de négociation et devrait prendre effet dans le courant de l’exercice 2006.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 <!-- tableau id=p083-t102 pages=83 -->
 - **Titre** : Financements de l’État
@@ -2955,7 +2876,6 @@ Les prévisions de dotation pour le PLF 2006, fournies à titre indicatif, ne pe
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 <!-- tableau id=p084-t102 pages=84 -->
 - **Titre** : Consolidation des emplois de l’opérateur
@@ -2968,7 +2888,6 @@ Les prévisions de dotation pour le PLF 2006, fournies à titre indicatif, ne pe
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3003,7 +2922,6 @@ Participation aux débats sur les enjeux globaux et aux dispositifs multilatéra
 Aide aux populations touchées par les crises
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 <!-- tableau id=p086-t106 pages=86 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -3047,7 +2965,6 @@ Les modes de ventilations retenus sont détaillés ci-après. Ils sont fonction 
 - la clé de ventilation retenue sachant que les deux principales sont d’une part, la part relative du poids budgétaire des actions et d’autre part, les ETP (équivalents temps pleins), ces derniers ayant été répartis analytiquement afin de vider les actions « Soutien » des programmes,
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
 
 - et enfin, la destination, c’est-à-dire la sélection des actions politiques sur lesquelles ces crédits sont ventilés.
 

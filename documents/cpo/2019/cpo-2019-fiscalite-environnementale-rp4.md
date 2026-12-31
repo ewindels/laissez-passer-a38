@@ -40,7 +40,6 @@ errata: []
 ##### Juin 2019
 
 <!-- p. 3 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ## SOMMAIRE
 
@@ -71,7 +70,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 #### SECONDE PARTIE
 
@@ -109,7 +107,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- sommaire -->
 - 4. ENSEIGNEMENTS DES MODELISATIONS REALISEES AVEC LE MODELE THREEME — p. 90
@@ -131,7 +128,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ## SYNTHÈSE
 
@@ -150,7 +146,6 @@ errata: []
 6] Un certain nombre d’éléments liés au contexte international influencent l’impact de la taxe sur le PIB. Au-delà de la question des prix des hydrocarbures, dont la hausse peut à la fois contrarier l’activité mais augmenter la rentabilité des investissements de transition énergétique, c’est l’enjeu de la coopération internationale qui se pose. Celle-ci est notamment susceptible de faciliter l’émergence de technologies bas-carbone à moindre coût et de limiter les risques de perte de compétitivité que pourrait induire une action isolée de la France.
 
 <!-- p. 7 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 7] Les simulations décrites dans la littératures et basées sur les modèles macroéconomiques les plus utilisés en France pour évaluer la transition énergétique concluent qu’un renforcement de la taxe carbone aurait un impact positif sur l’activité en France et permettrait de réduire les émissions, lorsque les recettes fiscales sont recyclées. De nombreuses études empiriques portant sur des pays ayant introduit une taxe carbone, avec des modalités de taux et d’assiettes variées, montrent qu’une telle taxe permet de réduire les  émissions de façon significative. En outre, plusieurs travaux suggèrent que l’effet sur les comportements d’une hausse du prix des produits carbonés est plus fort s’il est lié à une taxe plutôt qu’à une variation du prix hors taxe.
 
@@ -165,7 +160,6 @@ errata: []
 11] L’impact sur le PIB et sur l’emploi, comparé à un scénario sans hausse de la fiscalité des énergies fossiles, est négligeable ou seulement légèrement positif : de l’ordre du dixième de point de PIB à horizon 2030 et 2050 dans le cas d’une taxe atteignant 100 €2030/t en 2030, et moins d’un point de PIB à horizon 2030 et 2050, même dans le cas d’une taxe carbone atteignant 250 €2018/t en 2030. Ces impacts macroéconomiques sont d’un ordre de grandeur plus faible que les coûts du changement climatique moyens qu’il est possible d’anticiper sur la base des travaux du GIEC, et bien plus faibles que l’évolution tendancielle du PIB anticipée d’ici 2030 ou 2050. En outre, ils ne reflètent pas nécessairement l’évolution du bien-être des agents comparé au scénario sans hausse de la fiscalité. Celui-ci dépend en effet du gain lié au changement climatique évité et de la manière dont les préférences des agents sont susceptibles d’évoluer dans le contexte de la transition écologique.
 
 <!-- p. 8 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 12] Cet impact légèrement positif sur le PIB s’explique par le fait que les recettes supplémentaires sont recyclées sous la forme d’une baisse d’autres prélèvements obligatoires ou une hausse de dépenses publiques. Les effets anticipés via les simulations traduisent donc essentiellement une modification de la structure des prélèvements et/ou des dépenses. Ils dépendent peu des modalités envisagées d’utilisation des recettes.
 
@@ -176,7 +170,6 @@ errata: []
 -d’autre part, la fiscalité carbone une fois recyclée n’a pas d’impact négatif sur le PIB et l’emploi, mais ne permet pas non plus de procurer un double dividende important.
 
 <!-- p. 9 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ## INTRODUCTION
 
@@ -191,19 +184,16 @@ errata: []
 18] La première partie du rapport présente les éléments théoriques et les résultats de la littérature : elle décrit les principaux canaux par lesquels l’introduction d’une taxe carbone influe sur les grandeurs macroéconomiques et les émissions de gaz à effet de serre et souligne l’importance de certains paramètres dans l’interprétation des résultats (section 1), et met en évidence comment l’utilisation des recettes et un certain nombre de politiques structurelles jouent un rôle déterminant sur l’impact macroéconomique (section 2). Elle propose également une revue des principaux résultats de simulations et résultats empiriques sur le sujet (section 3). La seconde partie décrit les résultats des simulations réalisées pour le CPO : elle présente le cadrage transversal aux rapports microéconomique et macroéconomique (section 1) et les hypothèses spécifiques au rapport macroéconomiqu (section 2), puis expose les résultats des différentes simulations réalisées avec le modèle ThreeME (section 3), avant d’en tirer les principaux enseignements (section 4) et de souligner les limites des simulations réalisées (section 5).
 
 <!-- p. 10 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 19] Les auteurs du présent rapport remercient Hervé Gouedard (Ademe), Pierre Vannetzel (CGDD), Thibault Guyon, Nathalie Georges, Emmanuel Bétry, Edouard Chrétien, Florian Jacquetin et Nicolas Lancesseur (DG Trésor) pour leur contribution à l’élaboration de celui-ci.
 
 <!-- p. 11 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 # Première partie
 
 # Analyse théorique et revue de littérature
 
 <!-- p. 13 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1. Les effets macroéconomiques de la taxe carbone et leur modélisation
 
@@ -222,7 +212,6 @@ errata: []
 [^3]: 3 C’est-à-dire le fait que l’amélioration de l’efficacité énergétique d’une technologie peut conduire à une utilisation accrue de celle-ci, et donc à une moindre baisse des émissions qu’anticipé. Par exemple, si un logement est mal isolé, le ménage peut limiter le nombre de pièces qu’il chauffe, alors qu’une fois l’isolation réalisée, il peut décider de chauffer toutes les pièces. Ainsi, les émissions finales sont plus
 
 <!-- p. 14 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 25] L’analyse de l’impact macroéconomique se fait en écart à un scénario de référence (appelé « scénario contrefactuel ») qui décrit l’évolution de l’économie en l’absence de la taxe. Dans l’idéal, ce scénario contrefactuel devrait tenir compte des coûts liés à la non-action contre le changement climatique5, par exemple les coûts d’investissements nécessaires pour s’adapter au changement climatique, la baisse de la productivité du travail, la modification des rendements agricoles, l’impact sur la santé, la baisse de la biodiversité, etc.6.
 
@@ -231,7 +220,6 @@ errata: []
 élevées que ce qui aurait pu être anticipé en appliquant seulement un facteur d’efficacité énergétique brut à la consommation initiale. 4 Ce rapport se concentre sur l’impact de la taxe sur les quantités de gaz à effet de serre physiquement émises sur le territoire national (approche dite « de l’inventaire national », qui est retenue dans la définition des cibles officielles françaises, en particulier dans la stratégie nationale bas carbone), et non sur les émissions induites par la demande finale intérieure du pays (approche dite « de l’empreinte carbone » qui, comparée à l’approche précédente, inclut les émissions liées à la fabrication de produits importés mais pas celles liée à la fabrication de produits exportés). Pour plus de détail, il y a lieu de se reporter rapport du gouvernement sur les nouveaux indicateurs de richesse 2018 (28 février 2019). 5 Cf par exemple le dernier rapport du GIEC (GIEC, 2018) 6 Il faut notamment ajouter à ces conséquences les migrations induites par le changement climatique, mal documentées à ce stade d’après le rapport du GIEC. 7 Cette incertitude sur l’importance à accorder aux dommages liés au réchauffement climatique a d’ailleurs historiquement justifié le fait que l’on s’intéresse à l’impact économique de la taxe carbone hors prise en compte des coûts du changement climatique : l’objectif était d’évaluer si une telle taxe était une politique « sans regret », c’est-à-dire présentant des avantages, même dans le cas où il n’y aurait pas de réel coût du changement climatique (Assouline & Fodha, 2011). 8 (Burke, Davis, & Diffenbaugh, 2018)
 
 <!-- p. 15 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1.2. Les principaux canaux de transmission d’une taxe carbone
 
@@ -246,7 +234,6 @@ errata: []
 [^9]: 9 En l’absence de réduction des marges. 10 Plus précisément, différents dispositifs permettent de protéger certains secteurs d’une hausse de TICPE, ce qui se traduit de fait par une exonération des hausses de composantes carbone. Ainsi, la dépense fiscale n°800210 protège les installations grandes consommatrices d’énergies et soumises à l’ETS (500 M€ en 2018) et la dépense fiscale n°800211 protège les installations grandes consommatrices d’énergie exposées à un risque important de fuite de carbone. 11 D’après l’Ademe, 88 % des émissions sont exonérées car elles sont soumises au système ETS, et 4 % le sont car elles sont hors ETS mais soumises à des risques de fuites de carbone (Callonnec, Gouëdard, & Jolivet, 2019). 12 Plus précisément, les transports sont également en partie protégés (dépenses fiscales n°800117 pour le transport de marchandises sur les voies navigables intérieures, n°800403 pour les véhicules de transport routier de marchandises de plus de 7,5 t, et n°800404 pour les véhicules de transport public collectif de voyageurs, auquel il faut ajouter l’aviation hors espace économique européen – les vols intracommunautaires étant soumis au système ETS- et le fret maritime). 13 En 2016, la part du chiffre d’affaires à l’exportation est plus faible dans le tertiaire (entre 17,4 % et 30,4 % selon les secteurs) que dans l’industrie (44,3%).Toutefois, les exportations de service ne sont pas négligeables : le chiffre d’affaires à l’exportation était de 230 Md€ dans le commerce, le transport/entreposage et les services aux entreprises, contre 400 Md€ dans l’industrie (source : INSEE) 14 Dépenses fiscales n° 800201 et n°800218. 15 Il faut néanmoins tenir compte du fait qu’elle renchérit le coût des consommations intermédiaires en service des producteurs de biens manufacturés, ce qui pénalise leur compétitivité.
 
 <!-- p. 16 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 30] Du point de vue de la demande, une hausse de taxe carbone non compensée réduit le pouvoir d’achat des ménages, directement via la hausse des prix des carburants et du chauffage, et indirectement via la hausse des prix des biens et services évoquée supra. Elle pénaliserait la consommation qui est le principal moteur de la croissance économique en France. De même que pour les entreprises, les hausses de coûts supportées par les ménages dépendent de l’existence et du coût d’options de substitution à l’utilisation d’énergie fossiles.
 
@@ -261,7 +248,6 @@ errata: []
 [^16]: 16 A lui-seul, cet effet ne peut toutefois pas annuler la hausse de coût des entreprises, sans quoi celles-ci auraient intérêt à procéder aux ajustements de leur structure de production correspondant même en l’absence de taxe carbone. 17 ie la somme actualisée des réductions de factures énergétiques compense le coût initial de leurs investissements 18 A fortiori, le fait d’inciter à accroître les investissements de transition énergétique via la taxe carbone permet de réduire l’exposition à ces hausses de prix futurs. 19 Cf. par exemple le document de travail de la DG Trésor sur la rénovation énergétique (Camilier-Portal, Loublier, Perrot, & Souletie, 2017) 20 Cf. pour la France (CGDD, Trajectoires de transitionbas carbone au moindre coût, 2016) et à l’international (McKinsey, 2009) 21 Ce raisonnement ne s’applique pas pour les investissements qui sont rendus rentables par la mise en place de la taxe carbone, car ceux-ci représentent un surcoût par rapport à la situation initiale, ce qui rédui,t toutes choses étant égales par ailleurs, le revenu disponible des ménages. 22 (CGDD, Bilan énergétique de la France pour 2017, 2018)
 
 <!-- p. 17 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1.2.2. La redistribution des recettes ouvre la possibilité d’un impact positif, sans la garantir
 
@@ -276,7 +262,6 @@ errata: []
 [^23]: 23 (Boitier, et al., 2015) 24 L’impact précis de diverses modalités d’utilisation des recettes est examiné en section 2.
 
 <!-- p. 18 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Encadré 1 : la théorie de la perte sèche avec recyclage des recettes de la taxe carbone
 
@@ -293,7 +278,6 @@ Le schéma présente la situation où l’effet négatif de la taxe est exacteme
 39] Dans le cas où l’introduction d’une taxe carbone stimule l’activité, la hausse des taux d’intérêt qui s’ensuit est susceptible de limiter l’expansion de l’investissement. En effet, le renforcement de l’activité peut conduire la banque centrale à relever les taux d’intérêt si elle anticipe des pressions inflationnistes. Cela freine la demande d’investissement supplémentaire, qu’il s’agisse d’investissements de transition énergétique ou d’autres investissements, ainsi que la demande de consommation supplémentaire. L’effet modérateur sur l’investissement pourrait être en partie atténué par une entrée de capitaux en provenance du reste du monde, attirés par la hausse des taux d’intérêt réels25. En tout état de cause, cet effet modérateur ne pourra pas conduire à une baisse du PIB. A contrario, si l’économie est en bas de cycle, la banque centrale peut maintenir une politique monétaire accommodante et ainsi permettre un financement massif d’investissements supplémentaires, que ce soit via le crédit bancaire ou via les marchés obligataires.
 
 <!-- p. 19 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 40] En outre, l’impact macroéconomique est fortement influencé par l’état initial du marché du travail et les hypothèses faites sur son fonctionnement26. Les hypothèses concernant la flexibilité des salaires et l’élasticité de la demande de travail des entreprises aux salaires réels sont ainsi  déterminantes pour évaluer l’impact macroéconomique à long terme.
 
@@ -314,7 +298,6 @@ Le schéma présente la situation où l’effet négatif de la taxe est exacteme
 [^25]: 25 En règle générale, on considère cependant que cet effet est de second ordre. 26 Le détail de l’analyse est présenté en annexe 1. 27 On ne considère pas ici le cas où les recettes de la taxe carbone seraient spécifiquement utilisées pour stimuler l’emploi (cf. section 2). 28 Une augmentation de la demande globale, sous l’effet d’une hausse des investissements d’efficacité énergétique et la baisse des importations de combustibles fossiles peut entraîner une augmentation de la demande et donc de la production des entreprises, en plus de l’effet direct de substitution des entreprises des énergies fossiles vers le travail, sous l’effet de la hausse de prix des premières.
 
 <!-- p. 20 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1.2.3.2. Comportement des autres pays
 
@@ -331,7 +314,6 @@ Le schéma présente la situation où l’effet négatif de la taxe est exacteme
 [^29]: 29 Toutes choses égales par ailleurs, et en particulier en ne supposant pas que les recettes de la taxe sont spécifiquement utilisées pour soutenir la compétitivité des entreprises. 30 Sauf si la taxe est là pour corriger une défaillance de marché, comme évoqué plus haut. 31 (IEA, 2017)
 
 <!-- p. 21 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1.2.4. Synthèse des canaux de transmission d’une taxe carbone
 
@@ -352,7 +334,6 @@ Source : rapporteurs
 [^32]: 32 Au sens de « service énergétique » et non de « consommation d’énergie » : ainsi, l’efficacité énergétique peut être un levier pour répondre à un service énergétique. 33 Cf par exemple TIMES et POLES, présentés dans le rapport VAC.
 
 <!-- p. 22 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 54] La prise en compte des coûts du changement climatique dans les modèles macroéconomiques est complexe34. Elle nécessite d’abord d’identifier les effets du climat sur l’économie (besoin d’investissement, modification de la productivité du travail, évolution des rendements agricoles) (cf. supra), avec une difficulté particulière pour tenir compte des hétérogénéités entre zones géographiques et des points de rupture au-delà desquels les effets du changement climatique sur l’économie s’emballent35. Cela nécessite également de trancher la question des taux d’actualisation à retenir pour valoriser les dommages futurs – cette question a notamment suscité de forts débats lors de la présentation du rapport Stern en 200636. Les modèles de type IAM (integrated assessment models) intègrent cette analyse des coûts du changement climatique. En revanche, les modèles les plus couramment utilisés en France n’en tiennent pas compte, en raison des difficultés techniques mentionnées et aussi parce qu’il est difficile de raisonner en termes de dommages climatiques lorsque l’on étudie isolément la politique d’un seul pays représentant une part significative mais non déterminante des émissions mondiales : en effet, les baisses d’émissions dans ce pays n’auront toutes choses égales par ailleurs qu’un impact marginal sur l’atténuation du changement climatique.
 
@@ -369,7 +350,6 @@ Source : rapporteurs
 [^34]: 34 Cf. par exemple l’étude réalisé par Ernst and Young pour le compte de l’Ademe (EY, 2015) 35 En outre, la prise en compte de l’ensemble des risques nécessiterait d’intégrer à l’analyse les questions de migrations et de conflits d’origine climatique. 36 (Stern, 2006)
 
 <!-- p. 23 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Encadré 2 : avantages et limites de Mésange
 
@@ -400,7 +380,6 @@ Limites
 - Il ne permet pas de faire des prévisions à long terme pour la même raison qu’il est incapable de représenter des changements de comportement.
 
 <!-- p. 24 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1.3.2.2. Modèles Imaclim
 
@@ -413,7 +392,6 @@ Limites
 [^37]: 37 Le système de comptabilité intègre également une description fine de la distribution secondaire du revenu et de l’équilibre comptable des transactions entre agents institutionnels (ménages, entreprises, administrations publiques et reste du monde)
 
 <!-- p. 25 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p025-t094 pages=25 -->
 - **Titre** : Encadré 3 : avantage et limites d’Imaclim
@@ -433,7 +411,6 @@ Limites
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1.3.2.3. Modèle NEMESIS
 
@@ -452,7 +429,6 @@ secteurs d’activité) élaboré pour chacun des vingt-huit Etats membres de l�
 65] Le modèle NEMESIS dispose également d’une description très précise des impôts collectés auprès des différents agents (ménages, entreprises, reste du monde) et reçus par le secteur des administrations publiques. Ce bloc fiscal permet au modèle NEMESIS de pouvoir simuler la plupart des évolutions fiscales (baisse ou hausse des cotisations sociales à la charge des employeurs ou des salariés, évolution des différents taux de TVA, des différents taux de CSG, évolution de l’IS ou de l'IR, évolution des différents impôts de production selon leurs assiettes, de la fiscalité sur le capital, contribution climat énergie ou "taxe carbone", etc ...).
 
 <!-- p. 27 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 66] Les évolutions de la fiscalité ont des conséquences tant sur les comportements des agents (épargne et consommation des ménages, investissement des entreprises, demande de travail des entreprises, demande de consommations intermédiaires énergie) que sur l’équilibre budgétaire des administrations publiques. Les évolutions fiscales ont bien entendu des conséquences différentes selon les différents secteurs de l'économie en fonction des différentes élasticités estimées ou bien du recours à des mix de facteurs de production différents. Il est ainsi possible de vérifier si une mesure équilibrée budgétairement ex ante l'est encore ex post après bouclage macroéconomique et réaction des agents.
 
@@ -479,7 +455,6 @@ Limites
 - Il dépend des hypothèses microéconomiques sous-jacentes, et les révisions de ces hypothèses, sur la formation des prix selon que les entreprises sont supposées plus ou moins « price taker » ou « price maker », peuvent conduire à des révisions des résultats, d’où une certaine sensibilité.
 
 <!-- p. 28 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 - Un seul ménage est représenté. Il ne peut pas prendre en compte des inégalités ni des effets des mesures de redistributions.
 
@@ -492,7 +467,6 @@ Limites
 69] Three-Me est aussi un modèle multisectoriel « hybride » qui juxtapose un bloc macroéconomique classique et un bloc « hybride » permettant de modéliser la demande d’énergie de façon fine et réaliste en considérant l’énergie comme complémentaire au moyen de transport et au logement ou comme un facteur de production pour les entreprises. Ce choix de modélisation le rend particulièrement pertinent pour évaluer l’impact de la politique énergétique ou de la SNBC, dans le sens où il permet d’envisager une transition énergétique où les agents investissent pour réduire leur facture énergétique à long terme. Dans ce bloc hybride sont également modélisés des parcs de véhicules et de logements ventilés par classe d’efficacité permettant de mesurer très finement les émissions de CO2 de l’économie.
 
 <!-- p. 29 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Encadré 5 : avantages et limites de Three-ME
 
@@ -525,7 +499,6 @@ o Le calibrage du modèle repose sur une année de base 2006, dont la pertinence
 70] Le modèle ThreeMe est utilisé afin de réaliser des simulations spécifiques pour le CPO, dont il est rendu compte dans la seconde partie du présent rapport.
 
 <!-- p. 30 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 2. Certains modes d’utilisation des recettes de la taxe carbone permettent de rendre plus favorable l’impact macroéconomique
 
@@ -546,7 +519,6 @@ Le concept de double dividende recouvre le fait que la fiscalité environnementa
 [^38]: 38 La présentation de l’usage des recettes en France est faite à l’annexe 3. 39 Toutefois à long terme cela permet une baisse de la charge de la dette et donc des prélèvements obligatoires sur les entreprises et les ménages, susceptible d’accroître le PIB. 40 Pour une présentation plus détaillée, cf. en particulier (Assouline & Fodha, 2011) et (CEDD, 2018) 41 (Goulder, 1995) 42 Certaines études estiment que ce n’est pas le cas lorsqu’il existe de nombreuses distorsions (Babiker, Metcalf, & Reilly, 2003)
 
 <!-- p. 31 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Certaines études en équilibre général estiment que la recherche du bénéfice climatique peut empêcher la recherche de l’efficacité économique, car l’érosion de la base fiscale induite par la taxe carbone réduit les recettes disponibles pour améliorer l’efficacité du système fiscal43. En outre il est possible que la taxe carbone décourage l’offre de travail. A contrario, d’autres estiment qu’utiliser les recettes de fiscalité environnementale pour réduire des impôts distorsifs permet simultanément d’obtenir des gains environnementaux et d’augmenter l’efficacité économique44. L’existence d’un double dividende (au sens d’impact sur le PIB et l’emploi) est également mise en avant par les simulations réalisées à partir de modèles macroéconométriques, notamment dans le cas de la France (cf. 3.1). L’existence d’un double dividende ne semble donc pas être un résultat général et des études ont cherché à mesurer les conditions dans lesquelles il peut apparaître. Ces conditions peuvent être résumées de la manière suivante : « le double dividende peut seulement apparaître si l’état initial de l’économie est sous-optimal, ie s’il existe d’importante distorsions fiscales » et « les conditions d’obtention d’un double dividende dépendent de l’existence d’un facteur de production ou d’une catégorie d’agents sur lesquels le fardeau de la taxe environnementale puisse être reporté » 45. En outre, il est plus probable si
 
@@ -559,7 +531,6 @@ Certaines études en équilibre général estiment que la recherche du bénéfic
 [^44]: 44 Par exemple (Pearce, 1991) 45 (Assouline & Fodha, 2011)
 
 <!-- p. 32 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 74] Ces objectifs peuvent être atteints par différents leviers : baisse d’impôt sur les entreprises ou sur les ménages, hausse des transferts aux ménages ou aux entreprises, hausse des soutiens à des investissements spécifiques, etc. Chaque levier influe simultanément sur les différents objectifs, positivement ou négativement. Il convient donc d’examiner l’impact de chaque levier pour pouvoir sélectionner le ou les modes d’utilisation des recettes le plus en phase avec les objectifs poursuivis. Cette sous-section se concentre sur les conséquences macroéconomiques et en termes de réduction des gaz à effet de serre.
 
@@ -580,10 +551,8 @@ Certaines études en équilibre général estiment que la recherche du bénéfic
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- p. 34 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 2.1.1. Les recettes de la taxe carbone peuvent être utilisées pour baisser d’autres prélèvements obligatoires
 
@@ -600,7 +569,6 @@ Certaines études en équilibre général estiment que la recherche du bénéfic
 [^51]: 51 A moyen terme, le fait de cibler les cotisations employeurs ou salariés est indifférent puisque l’incidence fiscale est in fine liée au pouvoir de négociation du salaire brut par les employeurs et les employés. Toutefois, à court terme, c’est-à-dire avant renégociation des salaires, le fait de cibler les cotisations employeurs permet de réduire le coût du travail pour l’entreprise, contrairement à une baisse des cotisations salariées. 52 Toutefois, les secteurs exposés bénéficient indirectement de ces baisses de cotisations via la possible baisse du coût des intrants intensifs en main d’œuvre. 53 Ce chiffre reflète une situation moyenne, car les cotisations pour les accidents du travail et les maladies professionnelles dépendent en réalité de l’activité et de la sinistralité des entreprises. Le taux retenu pour la contribution au versement transport (pour les entreprises de 11 salariés et plus) est le taux maximum appliqué (soit 2,95 %) mais peut être inférieur en pratique.
 
 <!-- p. 35 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 2.1.1.2. D’autres baisses de prélèvements obligatoires peuvent être envisagées
 
@@ -617,7 +585,6 @@ Certaines études en équilibre général estiment que la recherche du bénéfic
 [^58]: 58 Comme les producteurs étrangers ne sont par ailleurs pas soumis à la taxe carbone, un tel mode de recyclage des recettes augmenterait l’écart de prix relatif entre production domestique et importée.
 
 <!-- p. 36 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 2.1.2. Les recettes de la taxe carbone peuvent aussi permettre de financer de nouvelles dépenses
 
@@ -636,7 +603,6 @@ Certaines études en équilibre général estiment que la recherche du bénéfic
 [^59]: 59 Cependant, il augmenterait notre propension à importer et renforcerait la contrainte extérieure à terme. 60 Un tel mode de recyclage est différent d’une baisse des taux d’impôt sur le revenu présenté supra car il n’est pas directement lié au montant d’impôt dû. 62 par exemple, transfert par unité de consommation similaire pour tous les ménages, ou pour les ménages sous un certain niveau de vie, ou transfert calibré sur la consommation d’énergie carbonée avant la mise en œuvre de la taxe 63 Notamment au titre des règles européennes sur les aides d’Etat.
 
 <!-- p. 37 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 2.1.2.3. Soutien à des investissements de transition énergétique
 
@@ -657,7 +623,6 @@ Le gain pour la collectivité ne se résume pas à l’accroissement des profits
 [^64]: 64 (Faure & De Perthuis, 2018)
 
 <!-- p. 38 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 2.1.2.4. Soutien à des dépenses améliorant la compétitivité de l’économie
 
@@ -680,7 +645,6 @@ Comme présenté dans le rapport particulier microéconomique, le mode d’utili
 [^68]: 68 Deux dimensions sont à distinguer lorsque l’on parle d’équité, car l’une n’implique pas nécessairement l’autre : d’une part, la possibilité que la taxe et son mode de redistribution réduisent les inégalités (vision « indice de Gini »), et d’autre part, la possibilité qu’elles augmentent le niveau de vie des plus défavorisés (vision « rawlsienne »). En outre, on peut distinguer les inégalités entre générations ou au sein de la même génération. 69 Cf. par exemple (Fullerton & Monti, 2013) 70 (Bureau, 2019)
 
 <!-- p. 39 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 L’impact en termes d’équité peut aussi être lié aux effets macroéconomiques : ainsi, une utilisation exclusive des recettes sous forme de baisse de cotisations sociales employeurs d’une taxe carbone ne permet pas de soutenir directement le pouvoir d’achat des ménages mais génère un impact positif sur l’activité et la baisse du chômage qui profite entre autres aux plus modestes71. Ce mode d’utilisation est plus favorable aux actifs qu’aux retraités, ces derniers ne bénéficiant pas directement de la hausse de l’emploi mais payant la hausse de taxe carbone.
 
@@ -695,7 +659,6 @@ De manière générale, via leurs effets macroéconomiques, les mesures de compe
 [^71]: 71 (Combet, Ghersi, Hourcade, & Thubin, 2010) 73 (Combet, Ghersi, Hourcade, & Thubin, 2010) 75 C’est-à-dire qu’une hausse de 10% du prix TTC des carburants induit à court terme une baisse de la consommation entre 2,5% et 3,5%. Il faut noter que cette définition de la réaction de la consommation à une variation en pourcentage du prix TTC n’est pas partagée par tous les auteurs, certains préférant commenter les évolutions de prix en valeur (cf. point 2).
 
 <!-- p. 40 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 3. Les études empiriques et les simulations existantes suggèrent qu’il est possible d’obtenir un effet positif sur le PIB, tout en réduisant les émissions
 
@@ -716,7 +679,6 @@ De manière générale, via leurs effets macroéconomiques, les mesures de compe
 [^75]: 75 C’est-à-dire qu’une hausse de 10% du prix TTC des carburants induit à court terme une baisse de la consommation entre 2,5% et 3,5%. Il faut noter que cette définition de la réaction de la consommation à une variation en pourcentage du prix TTC n’est pas partagée par tous les auteurs, certains préférant commenter les évolutions de prix en valeur (cf. point 2). 76 (Calvet & Marical, 2011)
 
 <!-- p. 41 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 CAE77, qui estime que la « crainte sur la capacité du signal-prix à orienter les comportements » est infondée, « la demande de carburant décroît quand son prix augmente ».
 
@@ -739,7 +701,6 @@ CAE77, qui estime que la « crainte sur la capacité du signal-prix à orienter 
 [^83]: 83 Taxes implicites, c’est-à-dire intégrant l’ensemble de la fiscalité de l’énergie au sens de l’OCDE [référence OCDE] 84 (Morley, 2012)
 
 <!-- p. 42 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Perkins85 suggèrent qu’au niveau européen l’essentiel de la réduction vient d’une amélioration de l’efficacité énergétique à énergie donnée, et non d’un changement du type d’énergie utilisé86.
 
@@ -754,7 +715,6 @@ Perkins85 suggèrent qu’au niveau européen l’essentiel de la réduction vie
 [^85]: 85 (Jeffrey & Perkins, 2015) 86 Toutefois ce résultat doit être interprété avec prudence car il intègre dans une certaine mesure le rôle de l’ETS. Sans en tenir compte, la taxe joue aussi sur le changement de type d’énergie. 87 (Li & Lin, The effect of carbon tax on per capita CO2 emissions, 2011) 88 (Rivers & Schaufele, 2014) 8989 (Andersson, 2017) 90 les résultats peuvent être présentés soit en termes de réduction d’émissions l’année finale comparé au contrefactuel, soit en écart moyen annuel au contrefactuel sur la période de mise en œuvre de la taxe, la différence venant alors de la montée en charge progressive de la taxe et du fait que les effets de celles-ci sont progressifs. Ainsi, Anderson estime que la taxe a réduit la consommation d’environ 9 % en 2005, mais d’environ 6 % en moyenne annuelle entre 1990 et 2005, comparé au contrefactuel. 91 Cette étude souligne que l’effet aurait été plus important en l’absence de compensation de la hausse de fiscalité carbone par un baisse des accises sur le transport entre 2000 et 2005.
 
 <!-- p. 43 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 110] Même si l’estimation varie selon la méthode utilisée, la plupart des études concluent à un impact significatif de la taxe carbone sur les émissions, à condition de mesurer les réductions d’émissions sur l’assiette effectivement concernée par la fiscalité carbone. Ce résultat est d’autant plus intéressant qu’il ne tient probablement pas entièrement compte des effets de substitution à long terme que permet un niveau de taxe carbone donné : ainsi, l’effet sur la baisse des émissions en 2005 de la taxe carbone mise en œuvre en Suède entre 1990 et 2005 ne reflète probablement pas entièrement l’impact de la taxe carbone, celui-ci étant probablement plus fort en 2010, une fois que davantage de substitutions auront pu avoir lieu.
 
@@ -771,7 +731,6 @@ Quatre arguments sont invoqués, à l’appui de ces constats, pour expliquer la
 [^92]: 92 (Li, Lin, & Muehlegger, Gasoline Taxes and Consumer Behavior, 2014) 93 (Andersson, 2017) 94 (Rivers & Schaufele, 2014) 95 (Li, Lin, & Muehlegger, Gasoline Taxes and Consumer Behavior, 2014) 96Cependant, les anticipations des prix futurs des carburants par les consommateurs sont insuffisamment documentées pour pouvoir confirmer l’hypothèse liée à la continuité.
 
 <!-- p. 44 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Cette distinction entre effet de la taxe et effet du prix hors taxe est importante pour concevoir une taxe carbone répondant aux objectifs climatiques fixés. D’une part, la bonne prise en compte de ces éléments permet de mieux calibrer le niveau nécessaire de taxe  pour donner les bonnes incitations : l’effet sur les émissions d’un niveau de taxe donné pourrait être plus important qu’anticipé par une modélisation basée sur des élasticités-prix classiques97, ce qui signifie corollairement que pour atteindre une cible de réduction donnée, une taxe plus faible pourrait suffire. En outre, ces éléments permettent de mettre en avant des arguments cruciaux pour assurer l’efficacité de la taxe : elle doit être visible, stable et prévisible.
 
@@ -786,7 +745,6 @@ Cette distinction entre effet de la taxe et effet du prix hors taxe est importan
 [^97]: 97 De manière similaire les travaux mentionnés supra appellent une attention particulière sur l’anticipation des différentes composantes du prix de l’énergie par les agents lorsque l’on modélise les réductions d’émissions via une approche en coûts d’abattement ou en VAN d’un projet.
 
 <!-- p. 45 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 3.2. Des simulations montrent qu’une taxe carbone a un effet légèrement favorable à l’activité économique en France, tout en permettant la réduction des émissions
 
@@ -827,7 +785,6 @@ Tableau 3 : impact en milliers d'emplois d'une taxe carbone de 1 % du PIB compen
 [^98]: 98 (Boitier, et al., 2015) 99 La simulation de baisse des cotisations sociales n’est pas donnée pour le modèle Némésis. Le modèle Mésange ne fournit pas une vision détaillée du secteur énergétique comparé aux autres modèles présentés. Seuls les résultats pour les modèles ThreeME et Imaclim sont donc présentés ici. 100 Si les salaires progressent quand le niveau de chômage est faible (et non seulement quand le chômage se réduit), l’impact est plus négatif car le chômage a tendance à revenir vers son niveau initial.
 
 <!-- p. 46 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 117] Ces travaux ne permettent pas d’évaluer précisément l’impact d’une taxe carbone redistribuée sous la forme de baisse des cotisations sociales employeurs sur les réductions d’émissions. En effet, elle donne l’impact d’une taxe carbone sur les émissions, qui inclut à la fois l’impact de la substitution des énergies carbonées à d’autres facteurs ou produits et l’impact sur les émissions de la baisse de PIB lié à l’effet négatif sur l’activité de la taxe non compensée. Il faudrait également intégrer à la simulation l’impact sur les émissions de la hausse du PIB permise par une baisse de cotisations sociales, mais ce chiffre n’est pas présenté dans l’étude. L’impact sur les émissions d’une taxe carbone non compensée est tout de même présenté à titre indicatif dans le tableau ci-dessous.
 
@@ -856,7 +813,6 @@ Tableau 4 : impact sur les émissions (en % par rapport au scénario contrefactu
 [^102]: 102 (Callonnec, Gouëdard, & Jolivet, 2019) 103 (Quinet, 2019)
 
 <!-- p. 47 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Encadré 10 : Impact simultané de plusieurs mesures, dont la taxe carbone
 
@@ -875,14 +831,12 @@ D’après ces simulations, la transition énergétique procurerait un suppléme
 [^104]: 104 Des évaluations ont également été réalisées pour la première SNBC, qui permettaient de mettre en évidence des effets environnementaux et économiques positifs (cf. (CGDD, Stratégie nationale bas carbone : une évaluation macroéconomique, 2016).
 
 <!-- p. 49 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 # Deuxième partie
 
 # Présentations des résultats des simulations réalisées pour le CPO
 
 <!-- p. 51 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1. Hypothèses transversales aux scénarii retenus pour les simulations microéconomiques et macroéconomiques
 
@@ -903,7 +857,6 @@ D’après ces simulations, la transition énergétique procurerait un suppléme
 6] Les taux de taxe intérieure sur la consommation de produits énergétiques intégrant la composante carbone de l’essence E5 (jusqu’à 5 % d’éthanol intégré) et du gazole projetés (par la LFI 2018) et réels sont rappelés dans le tableau ci-dessous.
 
 <!-- p. 52 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p052-t095 pages=52 -->
 - **Titre** : Tableau 5 : Tarifs de TICPE
@@ -928,7 +881,6 @@ Source : rapporteurs à partir des documents budgétaires (PLF et LFI) et de l�
 [^105]: 105 Au 1er janvier 2019, le nombre de bénéficiaires du chèque énergie a été élargi (l’assiette concerne désormais de l’ordre de 20 % des ménages) et les montants de chèques distribués ont été augmenté (de l’ordre de 50€ en moyenne pour les bénéficiaires de l’ancienne assiette).
 
 <!-- p. 53 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 11] Pour les micro-simulations, il est proposé de comparer les impacts des scénarii de hausse de la fiscalité directement avec la situation 2019. Cela permet une lecture plus aisée et immédiate de l’impact pour chaque catégorie de ménage de la hausse des taxes : l’écart est présenté par rapport à leur facture actuelle plutôt que par rapport à une facture future si le ménage n’avait pas subi de hausse de taxe (facture fictive qui, en réalité, diminue entre 2019 et 2023 en euros constants dans le scénario de référence, car la composante carbone est maintenue à son niveau de 2019 en euros courants sans être indexée sur l’inflation).
 
@@ -957,7 +909,6 @@ Source : rapporteurs à partir des documents budgétaires (PLF et LFI) et de l�
 [^108]: 108 Programme de stabilité 2019-2022 du ministère de l’économie et des finances (avril 2019), prolongé en 2023. 2019 : +1,3 % ; 2020 : +1,3 % ; 2021 : +1,5 % ; 2022 : +1,75 %.
 
 <!-- p. 54 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1.2. Les hypothèses proposées pour le scénario « central »
 
@@ -970,7 +921,6 @@ Source : rapporteurs Tarifs donnés hors TVA.
 21] Cette hausse de composante carbone est supposée s’appliquer à l’assiette actuelle de la composante carbone. 22] À partir de ce scénario central, plusieurs variantes sont définies.
 
 <!-- p. 55 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 #### 1.3. Les variantes communes aux rapports microéconomique et macroéconomique
 
@@ -985,7 +935,6 @@ Source : rapporteurs Tarifs donnés hors TVA.
 [^111]: 111 La modélisation macroéconomique de la SNBC retient une valeur de composante carbone de 225 € constants/t en 2030, qui progresse ensuite jusqu’à 600 € constants /t en 2050. Cf. synthèse du scénario de référence de la stratégie française pour l’énergie et le climat, DGEC, mars 2019
 
 <!-- p. 56 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 2 : Trajectoire de composante carbone réalisée et simulées (€ courants/tCO2*)
 
@@ -1002,7 +951,6 @@ Externalités comparées de l’essence et du diesel Le rapport de la Cour des c
 [^112]: 112 +2,6 centimes d’euros par an sur le gazole pendant 4 ans. 113 En s’appuyant sur l’étude de l’OCDE “Differences in the Tax Treatment of Gasoline and Diesel for road use” de 2014.
 
 <!-- p. 57 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 28] Cette hausse supplémentaire de TICPE sur le diesel concerne uniquement le diesel routier utilisé par les particuliers et les professionnels hors taxis, transport routier de marchandises de plus de 7,5 t et transport de voyageurs, qui bénéficient actuellement de remboursements les protégeant des hausses de fiscalité du diesel114.
 
@@ -1019,7 +967,6 @@ Externalités comparées de l’essence et du diesel Le rapport de la Cour des c
 [^115]: 115 Le prix moyen de vente hors taxes du gazole est obtenu à partir de la base de données du MTES : https://www.ecologique-solidaire.gouv.fr/prix-des-produits-petroliers.
 
 <!-- p. 58 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 4 : Impacts des hypothèses sur le prix TTC du gazole sur la base des prix HT moyens de 2018
 
@@ -1030,14 +977,12 @@ Source : rapporteurs.
 30] L’hypothèse est faite que la TVA n’est pas redistribuée et constitue un gain fiscal net pour l’État. 31] Concernant les recettes de TICs, une hypothèse principale est retenue de manière conventionnelle pour ces simulations : 50 % des recettes supplémentaires collectées auprès des ménages sont redistribués directement aux ménages sous la forme de compensations monétaires, et le solde des recettes supplémentaires est recyclé en baisses d’impôt sur les sociétés (pour les simulations macroéconomiques).
 
 <!-- p. 59 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 32] Cette hypothèse ne constitue pas nécessairement un optimum de l’usage des recettes, dans le sens où d’autres modalités de redistribution pourraient apporter un gain de PIB ou de bien-être supplémentaire. Elle représente une situation illustrative d’un usage qui peut prétendre à l’obtention d’un double dividende (voir partie 1 du rapport macroéconomique). 33] La simulation macroéconomique présente également les impacts sur le PIB et l’emploi d‘options contrastées de redistribution des recettes : recyclage à 100 % vers les ménages, recyclage à 100 % des recettes au bénéfice des entreprises par une baisse du taux d’impôt sur les sociétés116, recyclage de 50 % des recettes collectées auprès des ménages directement aux ménages et du solde sous forme de baisse de cotisations sociales, recyclage réparti entre ménages et entreprises au prorata des recettes prélevées. 34] Dans les micro-simulations concernant les ménages, les mécanismes de compensation ne concerneront que les 50 % des ménages les plus modestes (cinq premiers déciles de population en termes de revenus). Cette hypothèse est fixée conventionnellement. Elle s’appuie notamment sur les travaux académiques existant sur le sujet, qui ont montré que diriger les mesures de compensation vers les revenus les plus faibles est l’option qui demande le moins de recyclage du revenu de la taxe, tout en permettant d’annuler les effets négatifs de la régressivité de la composante carbone (cf. rapport micro-économique).
 
 [^116]: 116 La baisse de taux est calibrée de sorte à représenter un montant égal aux recettes supplémentaires de la composante carbone. Par ailleurs, Three-ME ne permet pas de distinguer les taux de cotisations sociales par niveau de rémunération, ce qui empêche de modéliser un ciblage plus fin. De même, Three-ME ne permet pas de simuler la baisse d’impôt sur la production (essentiellement taxe sur les salaires, taxe sur le foncier), ceux-ci étant implicitement regroupés avec les cotisations sociales et l’impôt sur les sociétés.
 
 <!-- p. 60 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 1.5. Récapitulatif des variantes transversales aux deux simulations
 
@@ -1056,7 +1001,6 @@ Source : rapporteurs.
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 2. Hypothèses spécifiques retenues pour les simulations macroécononiques
 
@@ -1079,7 +1023,6 @@ Source : rapporteurs.
 [^117]: 117 Une partie du recul en € constants s’explique en outre par le fait que les TICs sont fixées en euros courants.
 
 <!-- p. 62 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Graphique 6 : Recettes de TICs sur les énergies fossiles dans le scénario central (M€2015)
 
@@ -1096,7 +1039,6 @@ Source : rapporteurs.
 [^121]: 121 Une partie de l’écart est également due à une assiette d’émissions plus faible dans le scénario central, du fait de la composante carbone plus élevée.
 
 <!-- p. 63 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Graphique 7 : Recettes de composante carbone par rapport à 2019 (M€2015)
 
@@ -1109,7 +1051,6 @@ Source : rapporteurs.
 [^123]: 123 Mais pas par rapport à 2019.
 
 <!-- p. 64 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p064-t108 pages=64 -->
 - **Titre** : Tableau 8 : Montant de recettes recyclé et consolidation budgétaire implicite dans le scénario central (en M€ 2019)
@@ -1127,7 +1068,6 @@ Source : rapporteurs.
 ##### 40] Le principe retenu pour le recyclage est le même pour la variante examinant une composante carbone haute, atteignant 250 €/t en 2030. Le montant de recettes recyclées et la consolidation budgétaire implicite sont donnés par le tableau suivant.
 
 <!-- p. 65 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p065-t121 pages=65 -->
 - **Titre** : Tableau 9 : Montant de recettes recyclé et consolidation budgétaire implicite dans le scénario central (en M€ 2019)
@@ -1149,7 +1089,6 @@ Source : rapporteurs.
 [^125]: 125 Calibrée de telle sorte qu’un choc d’investissement public d’un point de PIB se traduise par une hausse des taux d’intérêt de 0,5 pt de pourcentage.
 
 <!-- p. 66 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 2.3. Variantes spécifiques à la modélisation macroéconomique
 
@@ -1166,7 +1105,6 @@ Source : rapporteurs.
 [^127]: 127 Avec mesures existantes.
 
 <!-- p. 67 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 2.3.3. Option de recyclage des recettes modélisées
 
@@ -1189,7 +1127,6 @@ Source : rapporteurs.
 [^128]: 128 Même si la composante carbone simulée se stabilise en 2030, tous les investissements rentabilisés par ce niveau de composante carbone ne sont pas déclenchés dès 2030, car un certain nombre d’entre eux sont appelés à remplacer des équipements préexistants qui ne sont pas encore amortis et dont le renouvellement n’est pas immédiat.
 
 <!-- p. 68 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 3. Résultats des simulations : impact PIB, emploi, émissions de gaz à effet de serre
 
@@ -1208,7 +1145,6 @@ La simulation montre une réduction progressive des émissions annuelles dans le
 [^131]: 131 C’est-à-dire un risque de perte de compétitivité à la suite d’une hausse du prix de l’énergie susceptible d’entraîner une délocalisation de la production.
 
 <!-- p. 69 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p069-t095 pages=69 -->
 - **Titre** : Tableau 10 : réduction des émissions annuelles dans le scénario central
@@ -1228,7 +1164,6 @@ La simulation montre une réduction progressive des émissions annuelles dans le
 61] L’impact sur le PIB est très faible à court terme, mais croît au fil de la hausse progressive de la taxe carbone recyclée, jusqu’à atteindre +0,2 pt entre 2030. Les effets macroéconomiques s’estompent ensuite pour ne plus atteindre que 0,1 pt de PIB en 2050.
 
 <!-- p. 70 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 9 : impact du scénario central sur le PIB, en écart au scénario de référence (en pt de pourcentage du PIB du scénario de référence)
 
@@ -1237,7 +1172,6 @@ Source : modélisation ThreeME.
 62] Ce gain de PIB s’explique à parts égales par une hausse de l’investissement et de la consommation des ménages, en partie annulées par une dégradation des exportations nettes. 63] L’investissement total est supérieur de 0,5 % à partir du milieu des années 2020 jusqu’à l’horizon de la simulation en 2050. La progression est particulièrement forte pour l’investissement des ménages, atteignant des niveaux supérieurs au scénario contrefactuel de plus de 1 % entre le milieu des années 2025 et le début des années 2030, du fait notamment des investissements dans le logement. Cette tendance s’inverse toutefois à partir des années 2040, l’investissement devenant même inférieur à celui du scénario de référence à partir du milieu des années 2040. Ce moindre investissement des ménages en fin de période est probablement dû au fait qu’une partie des investissements de rénovation intervenant tard dans le scénario contrefactuel est avancée du fait de la taxe carbone. 64] A contrario, la hausse de l’investissement des entreprises est moins marquée jusqu’au milieu des années 2030, mais l’investissement supplémentaire des entreprises reste stable à partir de 2035, autour de +0,7 % par rapport au scénario de référence. Cette dynamique résulte de la moindre exposition des entreprises à la hausse de composante carbone (qui peut expliquer une réaction de l’investissement moins forte), de cycles d’investissement plus longs pour les entreprises et de l’impact de la hausse de l’activité.
 
 <!-- p. 71 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 10 : investissement des entreprises et des ménages (écart au scénario de référence en %)
 
@@ -1250,14 +1184,12 @@ Source : rapporteurs.
 [^132]: 132 Il est supposé dans le modèle que la hausse du revenu liée à la hausse des dividendes est soumise au même taux d’épargne que le revenu initial. Néanmoins, le taux d’épargne devrait progresser avec le revenu des agents, ce qui est susceptible de conduire à surestimer la hausse de consommation dans ThreeME.
 
 <!-- p. 72 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 [^133]: 133 Cet effet est relativement similaire à l’effet d’une taxe aux frontières.
 
 [^134]: 134 Seules les recettes supplémentaires en écart à 2019 le sont (cf. supra).
 
 <!-- p. 73 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p073-t108 pages=73 -->
 - **Titre** : Tableau 11 : résultat du scénario de central (écart au scénario de référence en %, sauf mention du contraire)
@@ -1291,7 +1223,6 @@ Source : rapporteurs.
 72] Le secteur des services est exposé à la composante carbone, mais voit tout de même sa valeur ajoutée progresser légèrement par rapport au scénario contrefactuel. Cette hausse s’explique par l’utilisation des recettes en baisse d’impôt sur les sociétés, qui atténue l’effet de la composante carbone, et par le surcroît d’activité dans l’économie. 73] A contrario, les secteurs énergétiques basés majoritairement sur des énergies carbonées voient leur valeur ajoutée diminuer par rapport au scénario de référence car ils sont fortement pénalisés par la composante carbone. Ainsi, le secteur des carburants perd près de 2 % de valeur ajoutée, le secteur du gaz et de la chaleur perd plus de 6 % de valeur ajoutée, et le secteur du charbon perd 10 % de valeur ajoutée.
 
 <!-- p. 74 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 11 : impact du scénario central sur la valeur ajoutée par secteur (écart entre le scénario central et le scénario de référence, en % de la valeur ajoutée l’année 2018)
 
@@ -1304,7 +1235,6 @@ Source : rapporteurs.
 75] La différence entre scénario central et variante en terme d’impact sur les émissions de gaz à effet de serre est très faible, sauf dans la variante consistant à aligner la composante carbone sur la valeur de l’action pour le climat en 2030. Cette dimension n’est donc commentée que pour cette variante.
 
 <!-- p. 75 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p075-t108 pages=75 -->
 - **Titre** : Tableau 12 : synthèse des résultats des variantes (impact sur le PIB)
@@ -1347,7 +1277,6 @@ Source : rapporteurs.
 76] L’absence de recyclage des recettes sous forme de baisse d’autres prélèvements obligatoires ou de hausse de dépenses publiques a un effet légèrement négatif sur le PIB, de l’ordre de – 0,1 pt de PIB à l’horizon 2030, du fait de la hausse des prix à l’exportation et à la consommation, qui pénalise la demande extérieure et la demande intérieure. Toutefois, l’investissement progresse sous l’effet de la hausse de la taxe. A long terme l’impact sur le PIB est quasiment nul. Cela s’explique notamment par le fait que les salaires sont tirés à la baisse par la chute de l’activité, ce qui permet d’atténuer la hausse des prix.
 
 <!-- p. 76 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Tableau 13 : Résultats macroéconomiques en cas d’absence de recyclage des recettes sous
 
@@ -1384,7 +1313,6 @@ Tableau 13 : Résultats macroéconomiques en cas d’absence de recyclage des re
 [^135]: 135 Euros 2018, comme défini dans le rapport Quinet 2019 (rapport de la commission sur la valeur de l’action pour le climat, 2019).
 
 <!-- p. 77 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p077-t119 pages=77 -->
 - **Titre** : Tableau 14 : Réduction des émissions annuelles dans la variante « composante carbone haute »
@@ -1402,7 +1330,6 @@ Tableau 13 : Résultats macroéconomiques en cas d’absence de recyclage des re
 81] Les impacts économiques vont dans le même sens que le scénario central mais sont largement amplifiés : à court terme, l’impact par rapport au contrefactuel reste quasiment nul, mais à moyen terme il est nettement plus important (+0,7 pt en 2030, contre +0,2 dans le scénario central), de même que l’impact de long terme (+0,7 pt en 2050, contre +0,1 dans le scénario central). Cette amplification s’explique par le fait qu’une composante carbone plus élevée incite davantage aux investissements dans l’efficacité énergétique et les énergies décarbonées, : ainsi, l’investissement est supérieur de 1 % au niveau du contrefactuel dès 2025 et dépasse même +3 % en 2050, alors qu’aux mêmes dates il n’est dans le scénario central supérieur au contrefactuel que d’environ 0,5 %. La consommation et l’emploi sont également plus importants, avec à moyen terme une hausse de la consommation de près de 1 % (contre 0,2 % dans le scénario central) et une hausse de l’emploi de 120 000 (contre moins de 35 000 dans le scénario central).
 
 <!-- p. 78 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 12 : impact sur le PIB de la variante « composante carbone haute » (% d’écart au scénario de référence)
 
@@ -1413,7 +1340,6 @@ Source : rapporteurs.
 [^136]: 136 Le salaire net réel des ménages diminue sous l’effet de la hausse des prix à la consommation (malgré une certaine progression du salaire nominal à partir du milieu des années 2020), mais le revenu disponible réel est soutenu par le fait que les ménages bénéficient des modalités de recyclage des recettes de la composante carbone, soit directement via le transfert aux ménages, soit indirectement via la baisse d’impôt sur les sociétés, qui se répercute sur les dividendes versés aux ménages.
 
 <!-- p. 79 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 13 : impact d’une composante carbone haute sur le PIB en écart au scénario de référence (en pt de pourcentage du PIB du scénario de référence)
 
@@ -1433,7 +1359,6 @@ Source : rapporteurs.
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### 3.2.2.2. Ajout d’une convergence entre fiscalité du diesel et fiscalité de l’essence
 
@@ -1455,7 +1380,6 @@ Source : rapporteurs.
 84] En outre, l’investissement des ménages est plus dynamique que dans le scénario central en début de période, traduisant une évolution du parc de véhicules.
 
 <!-- p. 81 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 14 : Investissement des ménages dans le scénario central et la variante rattrapage diesel-essence (% d’écart au scénario de référence)
 
@@ -1466,7 +1390,6 @@ Source : rapporteurs.
 85] La suppression de la niche sur le GNR a des effets macroéconomiques similaires à ceux du scénario central, dans la mesure où le poids fiscal additionnel est limité d’un point de vue macroéconomique, de l’ordre de 500 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p082-t108 pages=82 -->
 - **Titre** : Tableau 17 : comparaison scénario central/variante suppression de la niche GNR sur le BTP
@@ -1492,7 +1415,6 @@ Source : rapporteurs.
 88] Dans le cas où le recyclage est entièrement au bénéfice des ménages, l’impact sur le PIB est le même que dans le scénario central quel que soit l’horizon temporel considéré.
 
 <!-- p. 83 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Tableau 18 : comparaison scénario central/variante recyclage intégralement au bénéfice direct
 
@@ -1516,7 +1438,6 @@ Tableau 18 : comparaison scénario central/variante recyclage intégralement au 
 [^137]: 137 Même si la baisse d’impôt sur les sociétés bénéficiait également en partie aux ménages in fine, sous forme de dividende accrus, une partie permettait de réduire le prix des exportations et ne bénéficiait donc pas directement aux ménages.
 
 <!-- p. 84 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Source : rapporteurs.
 
@@ -1531,7 +1452,6 @@ Source : rapporteurs.
 91] Ce mode de recyclage des recettes conduit à des résultats légèrement moins favorables que ceux du scénario central à moyen terme (2030), en termes de PIB, de consommation et d’emploi. Cela provient du fait que les ménages ne bénéficient qu’indirectement de la baisse de l’impôt sur les sociétés, ce qui limite le soutien à la consommation comparé au soutien direct. Toutefois, à long terme les résultats sont similaires.
 
 <!-- p. 85 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p085-t108 pages=85 -->
 - **Titre** : Tableau 19 : comparaison scénario central/variante recyclage intégralement en baisse d’impôt sur les sociétés
@@ -1549,7 +1469,6 @@ Source : rapporteurs.
 92] L’investissement est globalement le même que dans le scénario central, mais avec des dynamiques légèrement différentes côté ménages et entreprises. En particulier, l’investissement des entreprises, initialement plus faible que dans le scénario central, devient supérieur à partir du début des années 2030.
 
 <!-- p. 86 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 17 : investissement des entreprises et des ménages (en pt de % par rapport au scénario de référence)
 
@@ -1560,7 +1479,6 @@ Source : rapporteurs.
 93] Cette variante teste le cas où l’intégralité des recettes prélevées sur les ménages leur sont redistribuées, le reste étant utilisé sous forme de baisse d’impôt sur les sociétés.
 
 <!-- p. 87 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p087-t120 pages=87 -->
 - **Titre** : Tableau 20 : comparaison scénario central/variante recyclage au prorata ménages-entreprises sous la forme d’une baisse d’impôt sur les sociétés pour la part entreprises
@@ -1578,7 +1496,6 @@ Source : rapporteurs.
 94] L’impact de cette variante est très proche du scénario central, où seules 50% des recettes prélevées sur les ménages leur sont redistribuées, et est même légèrement plus favorable sur la consommation. L’effet sur l’emploi est plus important à la marge, mais il est possible d’accentuer l’effet sur l’emploi en passant d’une baisse d’impôt sur les sociétés à une baisse de cotisations sociales pour la partie des recettes non-redistribuée directement aux ménages.
 
 <!-- p. 88 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p088-t122 pages=88 -->
 - **Titre** : Tableau 21 : comparaison scénario central/variante recyclage au prorata ménages-entreprises sous la forme d’une baisse de cotisations sociales pour la part entreprises
@@ -1600,7 +1517,6 @@ Source : rapporteurs.
 95] Le fait de permettre une hausse des taux d’intérêt alors que celui-ci est figé dans le scénario central conduit à modérer très légèrement l’impact positif sur l’investissement et l’emploi à long terme. Néanmoins, la hausse de fiscalité étudiée est d’une ampleur trop faible pour que cet effet conduise à modérer la hausse de PIB.
 
 <!-- p. 89 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p089-t108 pages=89 -->
 - **Titre** : Tableau 22 : comparaison scénario central/test de sensibilité sur l’évolution des taux d’intérêt
@@ -1622,7 +1538,6 @@ Source : rapporteurs.
 97] Les simulations montrent bien un dynamisme des salaires nominaux plus important à long terme que dans le scénario central (cf. graphique infra). Cependant, la hausse de fiscalité simulée ici est trop faible pour que cela ait un impact réellement visible, même si on constate que l’emploi est effectivement moins stimulé à long terme dans la variante que dans le scénario central. 98] Avec la courbe de Philips, le gain de PIB continue de décroître au-delà de 2050 pour tendre vers zéro, alors qu’il se stabilisait autour de 0,1 % dans le scénario central.
 
 <!-- p. 90 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ###### Graphique 18 : salaires nominaux (% d’écart au scénario de référence)
 
@@ -1646,7 +1561,6 @@ Source : rapporteurs.
 99] Cette variante simule des prix des énergies fossiles importées  plus élevés  de 10 %que dans le scénario contrefactuel et dans le scénario avec hausse de la composante carbone. Comme la hausse du prix des énergies fossiles importées s’applique également dans le scénario de référence, elle ne génère pas en elle-même un écart sur l’activité, l’emploi ou l’investissement entre le scénario contrefactuel et le scénario avec hausse de la composante carbone. En revanche, elle pourrait rendre plus difficile les substitutions à réaliser sous l’effet de la hausse de la composante carbone, dans le sens où un certain nombre d’investissements qui auraient pu être rendus rentables par la composante carbone sont déjà déclenchés dans le contrefactuel par la hausse de prix des énergies, et ne peuvent donc plus être réalisés.
 
 <!-- p. 91 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 100] Toutefois, pour les mouvements fiscaux envisagés et la hausse du prix des énergies fossiles prise en compte dans la variante, les résultats macroéconomiques sont inchangés.
 
@@ -1664,7 +1578,6 @@ Source : rapporteurs.
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 4. Enseignements des modélisations réalisées avec le modèle ThreeME
 
@@ -1681,7 +1594,6 @@ Source : rapporteurs.
 [^139]: 139 Callonnec, Gouëdard, Jolivet, La contribution climat-solidarité, fiche technique de l’Ademe, mars 2019
 
 <!-- p. 93 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 104] Quelle que soit la décision sur la composante carbone, des mesures seront également nécessaires pour permettre la baisse des émissions sur le secteur non soumis à la composante carbone, afin de respecter les engagements de baisse d’émissions en 2030, aujourd’hui fixé à 40 % par la loi de transition énergétique pour une croissance verte de 2015. En outre, des mesures complémentaires pourraient également être nécessaires sur le champ des émissions soumises à la composante carbone pour que celle-ci puisse être pleinement effective, en particulier des subventions et normes pour corriger des défaillances de marché. 105] Les cibles françaises en termes de réduction des émissions sont essentiellement formulées en termes de baisse des émissions sur le sol national. Toutefois, il est important de vérifier que les mesures de politique publique adoptées à ces fins ne conduisent pas à une hausse parallèle des émissions dans le reste du monde du fait d’une hausse des importations de biens générant des émissions lors de leur fabrication. Il est donc souhaitable de raisonner également en « empreinte carbone140 » lorsque sont évaluées les politiques de réduction des émissions. L’encadré ci-dessous présente des résultats indicatifs en termes d’empreinte carbone obtenus lors des simulations réalisées sur ThreeME.
 
@@ -1710,7 +1622,6 @@ Source : rapporteurs d’après les estimations du contenu carbone des importati
 140 Métrique intégrant les émissions générées sur le sol national et les émissions liées à la fabrications des produits importés, auxquelles sont retranchées les émissions sur le sol national liées à la fabrication de produit exportés.
 
 <!-- p. 94 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 L’empreinte carbone est un indicateur des émissions causées par la demande intérieure (consommation et investissement) sur le territoire national et dans le reste du monde. Le contenu carbone des importations a été estimé par l’OFCE dans le cadre d’un appel à projet financé par l’ADEME, sur la base des données des matrices input/ouput internationales (MRIO) d’exiobase. On suppose dans cet exercice que le contenu carbone de nos importations reste fixe. L’empreinte carbone de la France diminue sous l’effet de l’augmentation du taux de taxe carbone. Cependant, elle est inférieure à la baisse des émissions de CO2 générées sur le territoire. En effet, dans le scénario « composante carbone haute » les émissions natioanles diminuent de 56 Mt alors que l’empreinte ne se contracte que de 40 Mt. Ceci s’explique par l’augmentation des importations de produits manufacturés induite par la hausse de l’activité et de la consommation. Cette différence, dénommée « fuite de carbone », représente près du tiers de la baisse des émissions de CO2 enregistrées sur le territoire. Elle serait bien inférieure si l’on supposait que le reste du monde réalise les mêmes efforts que la France.
 
@@ -1727,7 +1638,6 @@ L’empreinte carbone est un indicateur des émissions causées par la demande i
 [^141]: 141 The 2018 Ageing Report – Underlying Assumptions & Projection Methodologies, Commission européenne, institutional paper 065, novembre 2017.
 
 <!-- p. 95 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 4.3. L’importance de l’évaluation de la situation initiale de l’économie dans les résultats de la modélisation
 
@@ -1744,7 +1654,6 @@ L’empreinte carbone est un indicateur des émissions causées par la demande i
 [^143]: 143 Ce qui correspond aux estimations du réchauffement qui résulterait de la continuation des politiques actuelles.
 
 <!-- p. 96 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p096-t108 pages=96 -->
 - **Titre** : Tableau 25 : synthèse des impacts sur le PIB et l’emploi en fonction de l’utilisation des recettes
@@ -1778,7 +1687,6 @@ o faire passer la part des recettes reversées directement aux ménages de 50 % 
 sociétés ou une baisse de cotisations sociales. Toutefois, l’impact sur l’emploi est plus favorable si le recyclage passe par une baisse des cotisations sociales. A contrario, la consommation domestique est moins soutenue dans le cas d’une baisse des cotisations sociales, le PIB étant en revanche plus soutenu par les exportations.
 
 <!-- p. 97 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 4.5. Comparaison avec les résultats trouvés dans la littérature académique
 
@@ -1801,7 +1709,6 @@ sociétés ou une baisse de cotisations sociales. Toutefois, l’impact sur l’
 [^146]: 146 La modélisation sous Imaclim donnait quant à elle un impact négatif à court terme et positif à long terme.
 
 <!-- p. 98 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### 5.2. Prise en compte du coût du changement climatique
 
@@ -1820,7 +1727,6 @@ sociétés ou une baisse de cotisations sociales. Toutefois, l’impact sur l’
 [^148]: 148 De ce fait, ce rapport ne présente pas différents scénarii contrefactuels de politique climatique des autres pays.
 
 <!-- p. 99 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 125] Ces considérations montrent en outre que l’application d’un prix du carbone adapté à l’objectif de décarbonation en France dépend du niveau de coopération internationale, comme souligné par le rapport Quinet149.
 
@@ -1839,7 +1745,6 @@ sociétés ou une baisse de cotisations sociales. Toutefois, l’impact sur l’
 [^151]: 151 A fortiori, ThreeME ne permet pas de tenir compte des possibles effets des inégalités sur la croissance. Outre la prise en compte de l’impact de la taxe carbone et de son recyclage sur les inégalités, cela nécessiterait une modélisation très spécifique.
 
 <!-- p. 100 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 129] La description de la fiscalité dans ThreeME ne permet pas de simuler des baisses de certains impôts sur la production (taxe sur les salaires, versement transport, etc.), sur le chiffre d’affaires (contribution sociale de solidarité sur les sociétés), sur la valeur ajoutée des entreprises ou  sur le foncier.
 
@@ -1860,7 +1765,6 @@ sociétés ou une baisse de cotisations sociales. Toutefois, l’impact sur l’
 [^154]: 154 Toutefois ce raisonnement ne s’applique pas de manière uniforme : pour certaines technologies liées à l’exploitation d’un gisement dépendant d’un périmètre géographique (par exemple la géothermie, ou l’éolien en mer), il est possible que les gisements les moins coûteux soient mobilisés en premier. Dans ce cas, le coût des installations progresse au fur et à mesure de la généralisation de la technologie, hors effet du progrès technique.
 
 <!-- p. 101 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 #### ANNEXE 1: BIBLIOGRAPHIE
 
@@ -1881,7 +1785,6 @@ solidaire. CGDD. (2016). Stratégie nationale bas carbone : une évaluation macr
 ##### EU28. EY. (2015). Benchmark des études et outils macroéconomiques emploi-croissance et économies de CO2. Faure, & De Perthuis. (2018). Loi de finances 2018 : vers une taxe carbone "à la suédoise"? Policy brief de la chaire économie du climat.
 
 <!-- p. 102 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ##### Fullerton, & Monti. (2013). Can pollution tax rebates protect low-wage earners? Journal of
 
@@ -1902,7 +1805,6 @@ and. International tax and public finance. Quinet. (2019). Rapport sur la valeur
 ##### consumption. Journal of Environmental Economics and Management. Stern. (2006). Stern Review.
 
 <!-- p. 103 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 #### ANNEXE 2 : FONCTIONNEMENT DU MARCHE DU TRAVAIL ET EQUILIBRE DE LONG TERME
 
@@ -1915,7 +1817,6 @@ salaires
 [^155]: 155 Théoriquement, l’offre de travail des individus augmente avec les salaires réels et la demande de travail des entreprises diminue si les coûts salariaux s’élèvent. 156 On ne considère pas ici le cas où les recettes de la taxe carbone seraient spécifiquement utilisées pour stimuler l’emploi (cf. section 2).
 
 <!-- p. 104 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Une hausse de la taxe carbone entraîne une augmentation des investissements d’efficacité énergétique et une diminution des importations de combustibles fossiles. Cela provoque une augmentation de la demande globale domestique. Sur le schéma 1 la courbe DG se déplace vers la droite de DG en DG1. Toutes choses égales par ailleurs, cela provoque une hausse de l’activité de Y en Y1.
 
@@ -1934,7 +1835,6 @@ Du fait de l’ajustement des taux et des salaires, l’équilibre revient à sa
 [^157]: 157 Tant que le salaire équilibrant offre et demande reste sous le coût du travail au niveau du salaire minimum.
 
 <!-- p. 105 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Encadré 12 Cas d’un marché du travail avec un chômage involontaire
 
@@ -1947,7 +1847,6 @@ Sur le schéma 1 la courbe DG se déplace vers la droite de DG en DG1. Toutes ch
 En conséquence, la demande de travail des entreprises s’élève. Sur le schéma 4, la courbe de demande de travail se déplace également vers la droite. L’emploi augmente de L en L1, à salaires réels inchangés. La hausse de l’emploi est durable.
 
 <!-- p. 106 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Cas 2 : chômage involontaire lié à une insuffisance de demande
 
@@ -1958,7 +1857,6 @@ Dans un tel contexte, une baisse du salaire nominal W entraînerait un déplacem
 4] L’absence de flexibilité des prix sur le marché des biens peut également aggraver le sous-emploi. Si les prix n’équilibrent pas instantanément l’offre et la demande de biens de consommation, les entreprises peuvent être confrontées à une insuffisance de débouchés à court terme. C’est généralement le cas lorsque la concurrence est imparfaite et qu’il existe de nombreux secteurs monopolistiques et ou oligopolistiques. Ceux-ci ont tendance à ajuster les quantités produites à la baisse plutôt que leur prix pour maximiser leurs profits (cf. théorie de la rente monopolistique). En pareil cas, les entreprises refuseront d’embaucher même si le coût du travail est inférieur à la productivité marginale du travail.
 
 <!-- p. 107 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ## ANNEXE 3 : DES MESURES STRUCTURELLES PEUVENT AMELIORER L’IMPACT MACROECONOMIQUE D’UNE TAXE
 
@@ -1969,14 +1867,12 @@ Dans un tel contexte, une baisse du salaire nominal W entraînerait un déplacem
 [^158]: 158 Certains mécanismes spécifiques permettent également de contraintes des entreprises à fournir des subventions privées aux ménages : c’est notamment le cas du dispositif des certificats d’économie d’énergie, qui impose aux fournisseurs d’énergie de cofinancer un certain volume de travaux d’économie d’énergie.
 
 <!-- p. 108 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 9] Favoriser le progrès technique dans le domaine de l’efficacité énergétique et des énergies renouvelables 10] Le progrès technique dans les énergies renouvelables permet de faire baisser le coût des énergies de substitution et donc de favoriser une décarbonation à moindre coût. Au-delà de la taxe carbone, qui tend à renforcer la rentabilité de la R&D dans les énergies décarbonées, les politiques de soutien (R&D, expérimentations) peuvent être nécessaires pour encourager ce progrès technique160. Ces politiques peuvent être financées par les recettes de la taxe carbone, mais ce n’est pas une nécessité. 11] En tout état de cause, il est important de veiller à ce que ces politiques ne conduisent pas à un effet d’enfermement technologique dans certaines technologies, qui ferait courir le risque de se priver par la suite d’options plus efficaces.
 
 [^159]: 159 (Parisot, 2019) 160 (Acemoglu, Aghion, Bursztyn, & Hemous, 2012)
 
 <!-- p. 109 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 ## ANNEXE 2 : L’UTILISATION DES RECETTES DE LA COMPOSANTE CARBONE EN FRANCE
 
@@ -2005,7 +1901,6 @@ Dans un tel contexte, une baisse du salaire nominal W entraînerait un déplacem
 [^166]: 166 Source : avis n°113 du Sénat sur le projet de loi de finances pour 2018, tome I « fiscalité de la transition écologique » 167 A partir de la LFR 2015, CSPE désigne la taxe résultant de la fusion de l’ancienne CSPE et de la TICFE. 168 La LFI 2018 indique que ces ressources atteignent 1 M€ concernant la TICC et 17 M€ concernant les garanties d’origine. Pour une présentation du mécanisme des garanties d’origine et de la manière dont
 
 <!-- p. 110 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 5] Les versements aux collectivités locales ont vocation à compenser des transferts de compétences. En particulier, le transfert aux départements correspond à une compensation du transfert du RMI/RSA et dans le cadre de l’acte de II de la décentralisation.
 
@@ -2022,7 +1917,6 @@ Dans un tel contexte, une baisse du salaire nominal W entraînerait un déplacem
 l’Etat en tire des revenus, cf. par exemple Observatoire de l’industrie électrique, « Traçabilité des EnR : les garanties d’origine », avril 2018). 169 Directement via la CSPE jusqu’en 2015, puis via la taxe issue du regroupement de la CSPE et de la TICFE, qui a alimenté le CAS transition énergétique en 2016. 170 Le CAS transition énergétique a été créé en LFR 2015, ses recettes provenant essentiellement de la fiscalité sur l’électricité en 2016, puis de la TICPE à partir de 2017.
 
 <!-- p. 111 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 10] Enfin, lors du renforcement de la trajectoire de composante carbone en LFI 2018, il était indiqué dans l’exposé des motifs de l’article 9 du PLF 2018 que « dans un objectif de rendement budgétaire, le présent article tire les conséquences sur les tarifs des TIC, de la trajectoire de la valeur de la tonne de carbone pour la période courant de 2018 à 2022 ». Aucune précision n’est donnée sur l’utilisation spécifique des recettes supplémentaires, mais le Programme de stabilité 2018 les replace dans un contexte général de modification de la structure et du niveau des prélèvements obligatoires171, tout en précisant que certaines mesures d’accompagnement sont prévues.
 
@@ -2041,7 +1935,6 @@ Les dispositions de la loi de finances pour 2010 qui instauraient une taxe carbo
 [^171]: 171 La baisse des prélèvements obligatoires se poursuivra, avec un taux de 44,3 % du PIB en 2022. Elle bénéficiera aussi bien aux entreprises qu’aux ménages. Pour les entreprises, la baisse des prélèvements obligatoires sera marquée par la transformation, en 2019, du CICE en un allè- gement pérenne de cotisations, qui ciblera davantage les bas salaires, mais aussi par la poursuite de la baisse du taux d’impôt sur les sociétés pour atteindre 25% en 2022, soit la moyenne des pays de l’Union européenne. Pour les ménages, la baisse des prélèvements obligatoires mettra en œuvrela poursuite du dégrèvement en trois ans de la taxe d’habitation, et la mise en place d’exonérations de cotisations sociales surles heures supplémentaires.Cette baisse nette des prélèvements obligatoires tient compte de lahausse de la fiscalité carbone ainsi que de la poursuite de la convergence de la fiscalité entre le diesel et l’essence, qui permettront d’accélérer la conversion écologique. 172 En outre, l’article 7 du même projet de loi instaurait un remboursement aux trois quarts de la taxe carbone pour les agriculteurs, « en raison des conditions particulières d’insertion des activités agricoles dans la concurrence internationale » et du besoin de « délais plus longs pour permettre au monde agricole de s’adapter au renchérissement des dépenses énergétiques résultant de l’instauration de la taxe carbone (exposé des motifs de l’article 7) ».
 
 <!-- p. 113 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 #### ANNEXE 5 : ELEMENTS SUR LE MODELE THREEME
 
@@ -2058,19 +1951,16 @@ Graphique : structure de production dans le modèle ThreeME
 [^173]: 173 (Callonnec, Landa Rivera, Malliet, Saussay, & Reynès, 2016)
 
 <!-- p. 114 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 Source : cahier de variantes ThreeME. La substitution entre les différents facteurs de production est donnée par des élasticités de substitution pour chacun des trois niveaux. Elles sont données dans le tableau ci-dessous. Tableau : élasticité de substitution dans la fonction de production des entreprises dans le modèle ThreeME
 
 Source : cahier de variantes ThreeME ThreeMe comporte un bloc permettant de modéliser la demande d’énergie des ménages de façon fine et réaliste en considérant l’énergie comme complémentaire au moyen de transport et au logement. Dans ce bloc, sont notamment modélisés des parcs de véhicules et de logements ventilés par classe d’efficacité permettant de mesurer très finement les émissions de CO2. Le choix des ménages entre les autres biens de consommation est quant à lui simulé via une élasticité de substitution (égale à 0,5). La simulation du comportement des ménages est basée sur un agent représentatif. Le modèle ne peut donc pas prendre en compte l’effet d’une hausse de taxe ou de mesures de redistributions sur les inégalités entre ménages. En outre, la réaction de l’offre de travail aux salaires n’est pas explicitement modélisée : ainsi, le chômage est involontaire, et est déterminé par la demande de travail et la dynamique des salaires.
 
 <!-- p. 115 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 133] Ce choix de modélisation le rend particulièrement pertinent pour évaluer l’impact d’une évolution de la composante carbone, car il permet de tenir compte à la fois - des effets de substitution entre énergies, - des effet de substitution entre énergie et d’autres facteurs de production (capital ou travail), - des investissements dans l’efficacité énergétique - et des comportement de sobriété énergétique, c’est-à-dire de renoncement à une consommation d’énergie.
 
 <!-- p. 116 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p116-t146 pages=116 -->
 - **Titre** : ANNEXE 6 : RECAPITULATIF DES SCENARII EXAMINES DANS LES RAPPORTS SUR LES IMPACTS MICROECONOMIQUES ET MACROECONOMIQUES
@@ -2088,7 +1978,6 @@ Source : cahier de variantes ThreeME ThreeMe comporte un bloc permettant de mod�
 - 114 -
 
 <!-- p. 117 -->
-<!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
 
 <!-- tableau id=p117-t086 pages=117 -->
 |  |  | Scénario "central" + | idem scénario central | 50% des recettes supplémentaires acquittées par les ménages reversées aux 5 premiers déciles |  |  |

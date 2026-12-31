@@ -135,7 +135,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Santé
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -150,7 +149,6 @@ Le programme 204 « Prévention, sécurité sanitaire et offre de soins » contr
 La sécurité sanitaire est un champ essentiel du programme et vise à garantir la protection de la population face à des évènements sanitaires graves. La gestion de la crise Covid-19 en témoigne. Depuis 2022, le programme 204 via le fonds de concours Covid a été abondé afin de poursuivre le soutien aux actions menées dans le cadre de la lutte contre la pandémie. La prévention et l’éducation pour la santé sont ainsi au cœur des politiques du programme. Leur efficacité est mesurée à moyen, voire à long terme mais aussi à court terme. C’est pourquoi, les indicateurs réunis sous l’objectif « Améliorer l’état de santé de la population et réduire les inégalités territoriales et sociales de santé » permettent notamment de mesurer l’efficacité de la politique de prévention sur des sujets de prévention primaire : lutte contre les addictions, entendues sur un spectre élargi, extension de la couverture vaccinale qui en constitue une priorité, mais également secondaire avec les dépistages des cancers. Pour les années couvertes par la crise, la pandémie de Covid-19 a eu un impact sur certains indicateurs de santé, notamment l’espérance de vie qui est désormais repartie à la hausse.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Les agences sanitaires nationales apportent leur concours à la réalisation des objectifs de santé publique. A ce titre, le programme 204 verse à deux d’entre elles (Agence Nationale de Sécurité Sanitaire de l’alimentation, de l’environnement et du travail – ANSéS – et Institut National du Cancer – INCa) une subvention pour charges de service public. Pour mémoire, les autres agences sanitaires œuvrant sur le périmètre sont financées par le sixième sous-objectif de l’Ondam, dans le cadre du Projet de Loi de Finances de la Sécurité Sociale (Santé publique France, Agence de la biomédecine, Agence Nationale de Sécurité du médicament, Établissement Français du Sang). Le programme 183 « Protection maladie » porte la participation budgétaire à l’effort de solidarité nationale en faveur de l’accès aux soins et de l’indemnisation des victimes d’une exposition à l’amiante. Il finance essentiellement l’aide médicale de l’État (AME) qui vise à assurer une couverture maladie aux personnes étrangères en situation irrégulière résidant en France, en poursuivant une double finalité de santé publique et de solidarité. Par ailleurs, le Fonds d’indemnisation des victimes de l’amiante (FIVA) bénéficie d’une contribution de l’État, minoritaire à l’échelle de ses ressources, via le programme 183.
 
@@ -179,7 +177,6 @@ Ces crédits ont notamment permis de financer principalement :
 - Les dépenses de communication : plateformes téléphoniques et numéros verts, systèmes de prises de rendez-vous vaccinaux, sites internet dédiés. Malgré cette crise, et contrairement au constat effectué antérieurement, le PNSE 4 (validé en mai 2021) ainsi que les autres plans d’actions à dimension nationale ont été progressivement activés ou réactivés, notamment sur le champ de la santé mentale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 Les temps réguliers d’échange et de réflexion avec les agences sanitaires, progressivement ramenés à leur niveau d’avant crise et réorganisés en 2023, visent à améliorer leur pilotage et à favoriser les synergies entre elles au service de la stratégie nationale de santé.
 
@@ -194,7 +191,6 @@ En 2020 et 2021, le Gouvernement a renforcé la lutte contre les abus et les dé
 Dans le contexte de la discussion parlementaire de la loi du 26 janvier 2024 pour contrôler l’immigration, améliorer l’intégration, MM. Claude Évin et Patrick Stefanini ont mené une mission d’évaluation de l’AME en fin d’année 2023. Dans leur rapport publié en décembre 2023, ils font le constat d’« un dispositif sanitaire utile, maîtrisé pour l’essentiel ». Ils estiment que l’AME n’apparaît pas comme un facteur d’attractivité pour les candidats à l’immigration mais formulent plusieurs propositions d’évolutions destinées à renforcer la confiance dans le fonctionnement du dispositif et l’efficience des soins. Leurs recommandations sont étudiées dans le cadre de la préparation de la réforme réglementaire de l’AME prévue en 2024.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -233,7 +229,6 @@ Début 2021, l’état de santé psychique des actifs s’était fortement dégr
 Cette dégradation s’est poursuivie en 2022 au sortir de la crise de la Covid-19 avec une baisse de près de 3 points dans le pourcentage de la population qui déclare être en bonne ou très bonne santé (67,9 % en 2021 versus 65,1 % en 2022). A mesure que les conséquences de la crise de Covid-19 s’éloignent, on peut espérer une légère reprise de la santé perçue comme bonne ou très bonne, de l’ordre de 66 %.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Indicateur 1.2 : Espérance de vie en bonne santé
 
@@ -271,7 +266,6 @@ Cet indicateur est basé sur des données auto-déclarées et est donc, dans une
 L’espérance de vie en bonne santé reflète d’une certaine manière la performance d’un système de santé notamment dans sa capacité à maintenir la population en dehors de la maladie et des incapacités. Si l’espérance de vie à la naissance et, plus encore, à 65 ans est en France parmi les plus élevées des pays de l’OCDE, il n’en n’est pas de même de l’espérance de vie en bonne santé. Nous vieillissons souvent avec une, voire des, pathologies chroniques en France et nous affichons aussi un nombre de décès prématurés évitables trop important. On estime ainsi à 109/100 000 habitants le nombre de décès évitables chaque année par de la prévention et à 51/100 000 habitants le nombre de décès évitables chaque année par un meilleur accès aux soins (OCDE panorama de la santé – données 2021). En matière de prévention, cela reflète notamment les prévalences du tabagisme, de la consommation d’alcool à risque, et de la sédentarité, encore trop élevées en France.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -310,7 +304,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -350,7 +343,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -400,7 +392,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 204 : Prévention, sécurité sanitaire et offre de soins
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -423,7 +414,6 @@ La Stratégie nationale de santé (SNS) 2018-2022 soulignait la nécessité de p
 Pour 2023, outre le suivi des différents appels à projets de recherche, l’essentiel de l’activité de recherche a consisté à coordonner et suivre les différents projets de recherche en priorité sur les déterminants comportementaux et environnementaux de la santé (Institut pour la recherche en santé publique, IReSP) et les maladies infectieuses émergentes (Agence nationale de recherche sur le sida et les hépatites virales – Maladies infectieuses émergentes, ANRS-MIE). Par ailleurs, un Prix de thèse en santé publique a été organisé par la DGS en 2023 et sera reconduit en 2024. L’année 2023 a été aussi l’occasion de poursuivre les travaux sur les modalités d’organisation de la recherche en temps de crise dans la suite des expériences vécues lors de la gestion de la crise Covid. Ces travaux organisationnels ont été menés dans différents cadres au sein de la stratégie d’accélération MIE (Maladies infectieuses émergentes et Menaces nucléaires, radiologiques, biologiques et chimiques), de l’ANRS-MIE et plus récemment dans le cadre de travaux de préfiguration d’un nouveau service, rattaché à la DGS, dédié à la préparation et à la réponse aux crises sanitaires.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 ##### 3. Améliorer la gestion des crises sanitaires et des situations d’urgence
 
@@ -440,7 +430,6 @@ Pour préparer la réponse à l’occasion des grands événements passés et à
 Dans un contexte de tensions sur le système de santé, en particulier sur les ressources humaines, la démarche de territorialisation de l’organisation des soins et des parcours s’appuyant sur le décloisonnement des acteurs revêt une importance majeure. Cette approche se concrétise notamment par le déploiement du Service d’accès aux soins (SAS) qui, après une phase pilote conduite dans 22 territoires, couvre désormais 80 % de la population afin de répondre aux besoins de soins non programmés. De même, le renforcement des dispositifs d’exercice coordonné, tels que les Communautés professionnelles territoriales de santé (CPTS), dont 800 ont déjà été créées, doit contribuer à apporter une réponse plus adaptée aux besoins locaux et constitue un facteur d’attractivité des territoires. La modernisation du système de santé implique également une optimisation plus forte des processus à l’instar du système d’information national dédié à la dématérialisation de la gestion des étudiants du 3e cycle des études de médecine, odontologie et pharmacie (Système d’Information de Internes en Médecine, Odontologie, Pharmacie - SIIMOP), ainsi que l’amélioration de la performance « achats » des établissements de santé dans le cadre du programme PHARE (Performance Hospitalière pour des Achats Responsables. Une attention particulière est aussi prêtée aux spécificités des outre-mer, notamment en matière d’amélioration de la performance de l’offre de soins, afin que les outils de modernisation de cette offre soient adaptés aux besoins des populations ultra-marines. L’Agence de santé de Wallis-et-Futuna a ainsi continué à bénéficier d’un soutien financier sans précédent. Les études préalables au lancement des travaux de reconstruction des hôpitaux de Wallis et Futuna initiées en 2022 se sont poursuivies en 2023, la priorité étant donnée à la reconstruction de l’hôpital de Futuna.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -459,7 +448,6 @@ Dans un contexte de tensions sur le système de santé, en particulier sur les r
 ##### INDICATEUR 2.2 : Pourcentage de signalements traités en 1h
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -496,7 +484,6 @@ L’indicateur est constitué par le rapport entre le nombre de personnes âgée
 La couverture vaccinale est en légère baisse par rapport à la saison précédente. Les taux de couverture vaccinale avaient connu une augmentation importante au cours de la pandémie mais depuis 2022, on observe une baisse progressive probablement liée à une lassitude vaccinale ou à une baisse de perception du risque face au virus de la grippe. Malgré cette baisse, le taux de couverture vaccinale en 2023 reste supérieur aux taux observés durant la période pré-pandémique (+3,7 points par rapport à 2020).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -537,7 +524,6 @@ La standardisation permet, en appliquant une même structure d’âge et de sexe
 L’année 2023 montre une augmentation du taux de participation au dépistage organisé du cancer colorectal, qui s’établit à 35,3 % (+1 point par rapport à 2022). Cette augmentation est à mettre en regard des nouvelles modalités de remise du kit de dépistage du cancer colorectal, comme la possibilité à toute personne éligible de recevoir gratuitement un test de dépistage à domicile. De surcroît, depuis le 1er avril 2022, le kit de dépistage du cancer colorectal peut être remis par un pharmacien d’officine. Ce nouveau procédé, inscrit dans la stratégie décennale (2021-2030) de lutte contre les cancers, vient compléter les autres dispositifs en place afin de rendre plus accessible le dépistage colorectal. Le taux de participation 2023 reste plus élevé chez les femmes (36,7 %) que chez les hommes (33,8 %) et augmente globalement avec l’âge (de 33,5 % chez les femmes de 50-54 ans à 39,7 % chez celles de 70-74 ans et de 31 % chez les hommes de 50-54 ans à 39,2 % chez ceux de 70-74 ans). Il varie également selon les départements.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -578,7 +564,6 @@ Cette prévalence reste toutefois trop élevée et se traduit par des inégalit�
 En 2023, un nouveau programme national de lutte contre le tabac (PNLT) a été élaboré pour 2023-2027, reposant sur tous les leviers : économiques, sanitaires et sociaux Il comprend 5 engagements : protéger les jeunes du tabagisme ; accompagner les fumeurs, en particulier les plus vulnérables ; préserver notre environnement de la pollution liée au tabac ; transformer les métiers du tabac et lutter contre les trafics ; améliorer la connaissance sur les dangers liés au tabac et les interventions pertinentes. Le cap 2032 de la première génération débarrassée du tabac (moins de 5 % des jeunes de 18 ans fumeur quotidien) est maintenu. De nouvelles cibles ont été fixées : diminuer à 22 % la part des fumeurs quotidiens chez les 18-75 ans en 2025 et à 20 % en 2027. Ces cibles seront suivies par une gouvernance renforcée au niveau national et régional avec notamment des indicateurs de prévalence régionale tous les 2 ans afin de mieux identifier les actions à mettre en place selon les spécificités régionales.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Prévenir et maîtriser les risques sanitaires
 
@@ -619,7 +604,6 @@ Cette évolution peut être liée à une meilleure gestion des installations, no
 En 2023, les résultats sont en très légère dégradation avec 10,3 % des UDI d’eau potable ayant présenté des dépassements des limites de qualité microbiologique ; la cible est néanmoins atteinte. Cet indicateur, reposant sur les résultats de près de 400 000 analyses réalisées en 2023 dont 1 % sont non conformes, témoigne globalement d’un haut niveau de qualité microbiologique de l’eau.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -660,7 +644,6 @@ Depuis le 27 janvier 2020, le centre de crise sanitaire est activé pour répond
 Les missions traditionnelles du Centre opérationnel de régulation et de réponse aux urgences sanitaires et sociales (Corruss) ont cependant été préservées pour répondre aux signaux autres que ceux liés au Covid-19. Ainsi, le Corruss a dû traiter en 2020 plusieurs situations sanitaires exceptionnelles importantes : épisode de canicule, épidémie de dengue en Outre-mer.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -723,7 +706,6 @@ Les missions traditionnelles du Centre opérationnel de régulation et de répon
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -753,7 +735,6 @@ Les missions traditionnelles du Centre opérationnel de régulation et de répon
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t177 pages=28 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -805,7 +786,6 @@ Les missions traditionnelles du Centre opérationnel de régulation et de répon
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t170 pages=29 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -844,7 +824,6 @@ Les missions traditionnelles du Centre opérationnel de régulation et de répon
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -893,7 +872,6 @@ Les missions traditionnelles du Centre opérationnel de régulation et de répon
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -925,7 +903,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -972,7 +949,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1011,7 +987,6 @@ Elles concernent principalement :
 Les dépenses liées à la communication, liées à des engagements antérieurs à 2023, s’établissent en 2023 à 3,15 M€ en CP, soit 15 % des dépenses 2023 sur le fonds de concours.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 Elles correspondent aux deux principaux numéros verts nationaux dédiés à la gestion de la crise sanitaire :
 
@@ -1039,7 +1014,6 @@ Les autres dépenses exécutées sur le fonds de concours en 2023 ont principale
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t171 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1073,7 +1047,6 @@ Les autres dépenses exécutées sur le fonds de concours en 2023 ont principale
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1110,7 +1083,6 @@ Enfin, l’action 11 supporte l’ensemble des frais liés aux actions juridique
 Actions de pilotage, de soutien et de partenariats pour relayer la politique de santé publique (1,99 M€ en AE et 3,91 M€ en CP dont 0,03 M€ en AE et en CP au titre du fonds de concours de l’Union Européenne pour le financement de l’innovation dans le domaine de la santé).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 Par nature très transversale, cette sous-action regroupe notamment une partie du subventionnement associatif, le financement d’études et recherches en santé publique, ainsi que le financement d’actions internationales et de communication. Les principales dépenses effectuées en 2023 sont les suivantes :
 
@@ -1133,7 +1105,6 @@ Des crédits ont ainsi été alloués pour des actions de prévention et de prom
 Elles concernent en particulier l’amélioration des dispositifs d’observation et de connaissance des états de santé des populations ultramarines, des déterminants comportementaux ou socio-environnementaux, notamment en matière de lutte contre le surpoids et l’obésité, ainsi que le renforcement et l’appui de la coopération régionale. Protéger notre environnement en privilégiant une production et une consommation alimentaire saine, durable et responsable ; veiller au maintien de son bon état de santé, de ses capacités physiques et respiratoires, de son bienêtre et à la limitation des comportements sédentaires grâce à l’activité physique et sportive (APS) sont des enjeux majeurs aujourd’hui pour l’ensemble de la population, en particulier dans les territoires outre-mer.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 Une participation a été apportée également au financement d’une étude concernant les comportements alimentaires des populations de l’intérieur en Guyane.
 
@@ -1166,7 +1137,6 @@ Des crédits ont permis des actions de communication afin de rendre visible, val
 - Recommandations sanitaires pour les voyageurs du Haut conseil de la santé publique ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 - Études et recherches (0,75 M€ en AE et 0,13 M€ en CP) Ces crédits ont permis de financer :
 
@@ -1195,7 +1165,6 @@ Ces crédits ont été dédiés au fonctionnement du Haut Conseil de la santé p
 Les crédits inscrits permettent de financer les études nécessaires pour accompagner le HCSP dans son expertise.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 - Développement et exploitation des systèmes d’information de santé publique (12,13 M€ en AE et 12,77 M€ en CP de crédits budgétaires ainsi que -0,70 M€ en AE et 1,69 M€ en CP au titre du fonds de concours de la gestion COVID)
 
@@ -1222,7 +1191,6 @@ Cette enveloppe a été exécutée comme suit :
 - la poursuite du déploiement technique de la plateforme nationale de dématérialisation des certificats de décès CertDC (simplification administrative au profit des familles, des collectivités, des opérateurs funéraires et de l’État), mesure inscrite au Top 250 des démarches en ligne de l’État ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 - le maintien en conditions opérationnelles et la conduite des évolutions indispensables du fait des évolutions au plan réglementaire d’une dizaine de SI de santé publique : Santé Habitat, Hopsy Web, VADIM, Bio2/BioMED, SI Amiante, Transparence Santé, SISAC, Vadim, ajustements de la plateforme des 3 premiers certificats de santé de l’enfant (CSE) selon la politique des « 1000 1ers jours » de la vie, déploiement de Géo’DAE (marque État déposée), conformément aux dispositions de la Loi n° 2018-527 du 28 juin 2018 ;
 
@@ -1253,7 +1221,6 @@ En 2023, les sommes suivantes ont été versées :
 - Benfluorex : 0,8 M€
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t161 pages=42 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 12 – Santé des populations
@@ -1287,7 +1254,6 @@ L’exécution est légèrement supérieure aux prévisions. Ces crédits ont é
 L’exécution est légèrement inférieure aux prévisions. Les crédits imputés sur la sous-action 12.03 (santé de la mère et de l’enfant) ont notamment été utilisés pour financer la coordination nationale des réseaux de santé en périnatalité et améliorer la connaissance sur la mortalité infantile. Des actions concernant la prévention et la prise en charge de la douleur de l’enfant ont également été soutenues.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 - Traumatismes et violences (0,10 M€ en AE et en CP)
 
@@ -1322,7 +1288,6 @@ Les orientations des différents plans mis en œuvre dans ce cadre (stratégie n
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Les maladies neurodégénératives et maladies liées au vieillissement (0,09 M€ en AE et en CP)
 
@@ -1347,7 +1312,6 @@ La présentation détaillée de l’INCa figure dans la partie « Opérateurs »
 Le siège du Centre international de la recherche contre le cancer (CIRC) est implanté à Lyon depuis 1972. Fruit d’une initiative française, le CIRC est l’agence spécialisée de l’Organisation mondiale de la Santé pour le cancer. La vétusté des bâtiments actuels a conduit le CIRC, la Métropole du Grand-Lyon, la Région et l’État à rechercher une solution de relocalisation. Une convention-cadre signée en décembre 2015 prévoit la répartition des financements du projet entre l’État (17 M€), la Région (13 M€) et la Métropole du Grand-Lyon (18 M€), cette dernière assurant également la maîtrise d’ouvrage du projet. La contribution du ministère chargé de la santé s’établit à 5,333 M€, à part égale avec le ministère chargé de l’Europe et des affaires étrangères et le ministère de l’enseignement supérieur, de la recherche et de l’innovation. Le montant financé en 2021 s’établit à 2 M€ en CP. Il s’agit de la dernière année de versement.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 Prévention des addictions (3,39 M€ en AE et 3,07 M€ en CP)
 
@@ -1366,7 +1330,6 @@ Ces dépenses contribuent à la mise en œuvre de la feuille de route « santé 
 L’ensemble des crédits prévus pour soutenir les opérateurs et acteurs associatifs (18) concourant à la promotion et à la prévention en santé mentale ont été consommés. Les thématiques qui ont été soutenues sont les suivantes : promotion de la santé mentale, lutte contre la stigmatisation, prévention du mal-être et du suicide, accompagnement du deuil, promotion de la remédiation cognitive et de la réhabilitation psychosociale, prévention et accompagnement dans les champs de l’anorexie et de la boulimie, promotion du sommeil. Des actions concernant la prévention du suicide et la prévention et la prise en charge de la souffrance psychique des enfants et des jeunes ont été particulièrement soutenues, notamment dans le contexte post Covid-19.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 Autres maladies chroniques (1,13 M€ en AE et 1,15 M€ en CP)
 
@@ -1394,7 +1357,6 @@ L’action n° 15 regroupe les crédits affectés aux mesures de prévention des
 Ces crédits regroupent principalement des dépenses d’intervention sous forme de transferts vers des organismes spécifiques en matière de nutrition et santé (collectivités territoriales, observatoire de la qualité de l’alimentation, INRAE) et en matière de santé environnement (ANSES, SpF, OMS, INSERM, réseau national de surveillance aérobiologique et Fredon France, …) pour la mise en œuvre ou la poursuite de plans (plan priorité prévention, plan national santé-environnement, programme national nutrition santé, plan chlordécone) et la production d’expertises scientifiques ou de réalisation de mesures dans le domaine des risques sanitaires liés à l’environnement, à la nutrition 5alimentation et activité physique). Ces crédits ont également vocation à soutenir des politiques européennes et internationales dans ce domaine, l’information du public et des actions de communication.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 Ils sont également constitués de dépenses de fonctionnement destinées essentiellement au développement de normes et de référentiels techniques et à la réalisation de mesures ou d’études prévues par certains plans et réglementations (plan national santé environnement, plan radon, plan d’action interministériel amiante, plan interministériel de lutte contre les punaises de lit). La subvention pour charges de service public versée à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses) fait également partie de ces dépenses de fonctionnement.).
 
@@ -1420,7 +1382,6 @@ Les crédits ont contribué pleinement à la mise en œuvre du Programme nationa
 En partenariat avec le ministère de l’agriculture et de la souveraineté alimentaire, le ministère de la santé et de la prévention a participé et a financé en 2023 l’appel à projets du « Programme National pour l’Alimentation (PNA) 2022-2023 - Vers une Stratégie nationale pour l’alimentation, la nutrition et le climat (SNANC) » dont les résultats ont été annoncés au salon international de l’agriculture en mars 2023. Dans ce cadre, le ministère de la santé et de la prévention a soutenu plus particulièrement des projets alimentaires territoriaux (PAT) aux enjeux nutritionnels forts, contribuant à la promotion et à l’accès à une alimentation favorable à la santé, à la pratique au quotidien de l’activité physique, et à la lutte contre la sédentarité tout en réduisant les inégalités sociales et territoriales de santé. Ce partenariat permet dès à présent de préfigurer ce que pourrait être un des outils de mise en œuvre de la future Stratégie Nationale pour l’Alimentation, la Nutrition et le Climat (SNANC) (0,47 M€).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 Il s’agit également de favoriser le développement du Nutri-Score, mais également de permettre l’émergence de bonnes pratiques en matière de nutrition dans les collectivités territoriales et dans les entreprises en mutualisant leurs expériences et en mettant à leur disposition des outils de formation au PNNS. Les travaux sur les impacts de la consommation d’aliments ultra transformés et le financement notamment de l’étude de cohorte NutriNet-Santé qui permet d’étudier les relations nutrition-santé ainsi que des débats citoyens organisés par le Conseil national de l’alimentation seront poursuivis ; des « nudges » seront aussi mis en œuvre pour orienter les consommations alimentaires (0,314 M€). Le Codex Alimentarius a mis en place un comité dédié à la définition des procédures formelles et des bonnes pratiques de fonctionnement afin que les normes soient établies dans un cadre intergouvernemental inclusif et transparent : ce comité sur les principes généraux (CCGP) est présidé par la France. La 33e session du CCGP s’est déroulée en 2023 et a été financée par trois ministères dont le ministère de la santé et de la prévention (0,03 M€). Les études de l’alimentation totale (EAT) sont reconnues comme l’une des méthodes les plus pertinentes d’un point de vue coûts – bénéfices pour évaluer les expositions alimentaires d’une population à un grand nombre de substances et mener à bien des évaluations des risques sanitaires. Ces études ont déjà montré leur utilité pour la gestion des risques, notamment au cours de la gestion des conséquences de l’incendie de l’usine Lubrizol en 2019.Ainsi, le financement de l’EAT 3 porte sur des questions d’importance pour les tutelles comme les produits bio, les produits phytosanitaires ou les effets des perturbateurs endocriniens (0,06 M€).
 
@@ -1449,7 +1410,6 @@ Ces crédits ont permis de financer les actions suivantes :
 - la participation française aux travaux de l’OMS sur santé environnement (European Environment and Health Task Force, EHTF) et au processus OMS-ONU santé environnement transport (Transport, Health and Environment Pan-European Programme - THE PEP).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 ##### Prévention des risques à destination de publics particuliers :
 
@@ -1492,7 +1452,6 @@ Agence nationale de sécurité sanitaire de l’alimentation, de l’environneme
 La subvention pour charges de service public allouée à l’ANSES est définie en fonction de l’évolution des missions et de l’activité de l’opérateur. Cette dotation tient compte des économies prévues sur les dépenses de fonctionnement de l’opérateur.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 Il convient de noter que l’Anses a bénéficié en 2020 d’une augmentation de sa subvention pour charges de service public issue du programme 204 pour la compensation de la suppression de la taxe vapotage, soit 8 M€ (attribués en rebasage et par conséquent maintenus dans la SCSP pour les exercices à venir).
 
@@ -1516,7 +1475,6 @@ En 2023, la SCSP versée à l’Anses a été augmentée de 0,45 M€ par rappor
 Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » permettent de poursuivre quatre objectifs principaux, à savoir l’organisation de la veille et des vigilances sanitaires, l’élaboration et la mise en application d’actions de prévention des risques infectieux émergents, la conduite d’une politique de préparation des crises sanitaires et, enfin, lors de situations sanitaires exceptionnelles, la gestion des alertes et des crises sanitaires. Une attention particulière est également apportée à la démarche qualité du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS), à la base de données du système d’alerte des établissements de santé et aux travaux de préfiguration d’un nouveau service « centre de crises sanitaires » qui nécessitera en 2024 un investissement sur la formation et la spécialisation des agents. En février 2023, la France s’est vu attribuer un budget important par la Commission européenne pour constituer et maintenir des stocks de contremesures face aux risques NRBC (nucléaires, radiologiques, biologiques et chimiques). Le projet interministériel est coordonné par la DGS.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t152 pages=51 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1548,7 +1506,6 @@ La lutte anti-vectorielle (paludisme, dengue, chikungunya, Zika, etc.) est un en
 Des actions en faveur du développement de mesures de prévention ou d’intervention autour des cas ont été mises en œuvre par le financement de partenaires impliqués sur des projets importants dans ce domaine, y compris dans le champ de la formation aux actions à mettre en place pour faire face à des épidémies d’arbovirose. Par ailleurs, en plus de la prévention des risques infectieux émergents, les crédits dédiés concourent à la recherche sur la maladie de Lyme, conformément au plan d’action de lutte contre cette maladie.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 Gestion des alertes et des crises sanitaires (2,70 M€ AE et 18,53 M€ en CP dont 2,49 M€ en AE et 18,36 M€ en CP au titre du fonds de concours de la gestion COVID)
 
@@ -1578,7 +1535,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 - l’élaboration de recommandations de bonnes pratiques, de référentiels normatifs européens pour la réalisation des actes et des pratiques de soins ou pour l’encadrement des actes à visée esthétique ou de bien être ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 - l’organisation et la coordination du fonctionnement des comités de protection des personnes dans la recherche impliquant la personne humaine, dans le cadre de l’entrée en vigueur en 2020 des règlements européens relatifs aux essais cliniques de médicaments et aux essais cliniques sur les dispositifs médicaux avec en particulier la mise en place des portails européens ;
 
@@ -1614,7 +1570,6 @@ Ces crédits ont notamment permis de poursuivre des actions de soutien et de par
 - avec l’Association des parents d’enfants souffrant du syndrome de l’anticonvulsivant (APESAC) pour la participation au financement d’une action de prévention et d’information lié à l’embryofoetopathie aux antiépileptiques. Résistance aux antibiotiques et infections liées aux soins (0,06 M€ en AE / CP ; n’inclut pas la mission antibiorésistance - action 11).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 Prévention des infections et lutte contre l’antibiorésistance Les crédits permettent de :
 
@@ -1638,7 +1593,6 @@ En 2024, la DGS poursuivra également ses partenariats associatifs avec la Soci�
 L’action 18 du programme 204 était dédiée aux crédits du fonds d’intervention régional (FIR) versés aux agences régionales de santé, jusqu’en 2017 où le financement du FIR a été transféré à l’assurance maladie. En 2021, l’État a signé une convention avec le conseil régional d’Auvergne-Rhône-Alpes afin de fixer les modalités de financement du volet immobilier de la nouvelle académie de santé de l’OMS à Lyon, en compléments des crédits déjà versés par l’État pour l’académie de santé (cf. action 11 du présent document, partie « affaires européennes et internationales »). Par cette convention, l’État s’est engagé à contribuer à hauteur de 14,65 M€ au financement de ce projet immobilier avec une répartition à parts égales entre les ministères chargés de l’enseignement supérieur, de l’Europe et de la santé (soit un tiers à la charge du ministère de la Santé).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t157 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1668,7 +1622,6 @@ Pour ce faire, l’État doit veiller à ce que l’offre de soins soit accessib
 Cette action, qui finance notamment l’Agence de santé du territoire des îles Wallis-et-Futuna et le groupement d’intérêt public « Agence du Numérique en Santé » (ANS), lequel est essentiellement porté par des crédits inscrits dans la loi de financement de la sécurité sociale (LFSS), participe ainsi à la réalisation de ces divers objectifs.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t157 pages=56 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1702,7 +1655,6 @@ Ces crédits ont enfin permis, à hauteur de 1,8 M€ en AE et 3 M€ en CP, de 
 Frais de jury de certification des diplômes sanitaires (1,64 M€ en AE et CP) Ces crédits sont destinés au financement de l’Agence de Services et de Paiement (ASP) qui est chargée de la gestion des tâches administratives et logistiques liées au processus de délivrance des certifications professionnelles dans le champ sanitaire (Validation des Acquis de l’Expérience (VAE) et certification initiale).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 DÉPENSES D’INTERVENTION (53,02 M€ en AE et 54,33 M€ en CP)
 
@@ -1731,14 +1683,12 @@ Ces crédits ont permis notamment de financer, pour un montant de 140 000 €, d
 Une subvention d’un montant de 40 000 € portant sur la mise en place d’une mission exploratoire de Revue morbi-mortalité périnatale avec l’appui de la Fédération Française des Réseaux de Santé en Périnatalité ainsi qu’une subvention d’un montant de 40 000 € à la Fédération Hospitalière de France dans le cadre du déploiement du site « Choisir le Service Public » à la fonction publique hospitalière ont également été versées en 2023.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Les dépenses d’opérations financières (0,5 M€ en AE et en CP)
 
 Une subvention d’investissement d’un montant de 500 000 € a été versée à l’Agence de santé de Wallis et Futuna afin que celle-ci puisse finaliser la construction de l’unité d’hémodialyse de Futuna et financer l’achat de matériels et équipements indispensables pour la prise en charge des patients dans des conditions de sécurité et de qualité suffisantes.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1784,7 +1734,6 @@ Une subvention d’investissement d’un montant de 500 000 € a été versée 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 Pour l’ANSèS, le Programme 204 a versé 22,5 M€ au titre de la subvention pour charge de service public, auxquels s’ajoutent 3 M€ de financements fléchés dans le cadre de conventions État, en hausse de 0,7 M€ par rapport aux prévisions à la suite de la perception anticipée du financement 2024 relatif au mandat de référence relatif à la détection du SARS-COV-2 dans les eaux usées). Ces financements portent sur la réalisation :
 
@@ -1828,7 +1777,6 @@ La subvention pour charges de services publics de l’Inca a été rehaussée de
 Compte tenu du roulement des effectifs de personnel constaté sur le premier semestre de l’année 2023 et du délai de recrutement très long sur certains postes très techniques dans un contexte du marché du travail tendu, le budget révisé 2023 a revu à la baisse le budget de la masse salariale à 14,5 M€ au lieu de 15,2 M€ pour 131 ETP au budget initial de l’année 2023 et identique à celui de l’année 2022.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t140 pages=61 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1845,7 +1793,6 @@ Compte tenu du roulement des effectifs de personnel constaté sur le premier sem
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -1874,7 +1821,6 @@ La loi du 8 mars 2019 a confié de nouvelles missions à l’Institut, notamment
 - s’assurer que les progrès bénéficient à tous.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 Le suivi de la stratégie décennale est assuré dans le cadre des instances de gouvernance suivantes :
 
@@ -1916,7 +1862,6 @@ L’exercice 2023 est à mi-parcours de la première feuille de route 2021-2025 
 Les subventions du ministère visant à couvrir des actions de recherche (62 M€) n’ont en revanche pas été comptabilisés au titre de la SCSP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -1963,7 +1908,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le solde budgétaire s’établit à -33,2 M€, soit une amélioration de 2,2 M€ par rapport au déficit inscrit au BI.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t164 pages=65 -->
 - **Titre** : TRÉSORERIE
@@ -2015,7 +1959,6 @@ La trésorerie est portée de 57,6 M€ à 24,8 M€, dont 24,3 M€ de trésore
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t141 pages=66 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2071,7 +2014,6 @@ La trésorerie est portée de 57,6 M€ à 24,8 M€, dont 24,3 M€ de trésore
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t127 pages=67 -->
 - **Unité** : (en milliers d'euros)
@@ -2125,7 +2067,6 @@ Le niveau final de trésorerie est de 24,9 M€. La trésorerie fléchée a dimi
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 La trajectoire 2023 passe de 131 ETPT au budget initial 2023 à 124,30 emplois sous-plafond au compte financier de l’année 2023.
 
@@ -2136,7 +2077,6 @@ Les 24 emplois hors plafond correspondent à des CDD à objet défini dont le co
 # PROGRAMME 183 : Protection maladie
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2159,7 +2099,6 @@ Afin de fournir au Parlement une vision plus complète de l’efficience des dis
 Concernant l’AME, le délai moyen d’instruction des demandes s’est ainsi établi à 24 jours en 2023 contre 28 jours en 2022. La réduction de ce délai résulte des améliorations de l’outil de gestion des demandes d’AME qui ont permis de faciliter le traitement des dossiers par les caisses d’assurance maladie. Le second indicateur du programme porte sur les actions de contrôle menées sur les dossiers AME. Il a été recentré depuis 2018 sur les contrôles effectués par les services de l’agent comptable, en prenant en compte à la fois le volume de contrôles le plus élevé et les actions ciblées sur le principal « risque » du dispositif que constituerait une attribution à tort des droits. Ainsi, un échantillon significatif de dossiers déjà instruits est soumis à un contrôle aléatoire et approfondi des services de l’agent comptable, portant sur l’ensemble des conditions d’octroi de l’AME. En 2022, le taux de dossiers contrôlés s’établit à 15,4 %. D’autres actions de contrôle des bénéficiaires de l’AME sont également menées. Elles ne relèvent pas de l’indicateur mais sont néanmoins détaillées dans le cadre de ce rapport annuel.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 En ce qui concerne le FIVA, le nombre global de demandes d’indemnisation se tasse un peu par rapport à 2022 (17 418 demandes enregistrées en 2023 contre 18 164 l’année précédente, soit un recul de 4 %) mais demeure néanmoins supérieure à celui de 2021 (17 214 demandes enregistrées cette année-là). Le nombre de nouvelles victimes suit le même mouvement mais de manière plus modérée. En effet, avec 2 652 nouveaux dossiers enregistrés en 2023, la baisse n’est que de 1,7 % par rapport aux 2 699 unités de 2022. Les charges d’indemnisations marquent une augmentation de +30,5 % à 341 M€. Cette forte hausse s’explique, d’une part, par une hausse de 30 % des dossiers de rente suite à un revirement de jurisprudence de la Cour de Cassation ; elle s’explique, d’autre part et dans une moindre mesure, par la revalorisation de 10,5 % du barème des préjudices extra patrimoniaux, entrée en vigueur au 1er octobre 2023. L’activité de production a suivi une évolution comparable à celle de la demande globale avec 16 886 décisions envoyées en 2023 contre 17 404 en 2022 soit un recul 3 %. Le délai moyen de décision est très nettement en deçà du délai légal de 6 mois. Il s’améliore de 3 semaines par rapport à 2022 et s’établit à 4 mois et 2 semaines.
 
@@ -2180,7 +2119,6 @@ Le traitement totalement dématérialisé des acceptations par les bénéficiair
 ##### INDICATEUR 2.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2229,7 +2167,6 @@ Commentaires techniques
 Source des données : CNAM
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 Mode de calcul :
 
@@ -2250,7 +2187,6 @@ Grâce à la centralisation de l’instruction des demandes d’AME en métropol
 - Ayant accès à l’outil Visabio depuis l’été 2020, les caisses peuvent détecter les dissimulations de visas et vérifier que les demandeurs de l’AME ne disposent pas de ce titre et sont donc bien en situation irrégulière. En 2023, les caisses ont interrogé Visabio 291 753 fois et trouvé un visa dans 9 590 dossiers, soit 3,3 % des cas. Le visa détecté pouvant être en cours ou échu, le contrôle a conduit à un rejet effectif de 110 dossiers d’AME. Il convient de préciser que l’identification d’une situation de régularité ne repose pas exclusivement sur la consultation de Visabio. Depuis 2021, le service du contrôle médical de l’assurance maladie peut être sollicité pour accorder la prise en charge de certains soins. En effet, le bénéfice de certaines prestations, programmées et non urgentes, est soumis pour les majeurs à une condition d’ancienneté à l’AME, fixée à neuf mois. Dans les cas où un défaut de prise en charge pourrait entraîner, pour le bénéficiaire, des conséquences vitales ou graves et durables, une dérogation à cette condition est possible après accord du service du contrôle médical de l’assurance maladie. De 2021 à 2023, les caisses ont reçu 25 demandes d’accord préalable. Sur ce total, 18 demandes ont été considérées comme infondées en raison d’une ancienneté à l’AME supérieure à neuf mois ou parce qu’il s’agissait d’une prestation dont la prise en charge n’est pas soumise à cette procédure.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 En outre, les bénéficiaires de l’AME sont inclus dans les programmes nationaux de contrôle de la CNAM, menés a posteriori :
 
@@ -2287,7 +2223,6 @@ Les offres « présentées » correspondent aux demandes transmises au FIVA, tra
 Si le délai légal de 6 mois porte sur l’ensemble des dossiers, le présent indicateur se concentre sur les victimes de pathologies lourdes, en cohérence avec la priorité fixée dans les contrats d’objectifs et de performance successifs.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 La crise sanitaire liée au Covid-19 avait eu un fort impact sur l’activité du fonds pour les exercices récents, avec un recul de cet indicateur au cours de la période 2020-2022 (71 % en 2022 contre 77 % en 2019).
 
@@ -2326,7 +2261,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais de paiement en mois
 Les offres « payées » correspondent aux offres acceptées par le demandeur, validées par l’agence comptable et versées à la victime.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2335,7 +2269,6 @@ La mise en œuvre depuis 2020 d’un processus entièrement numérique de prise 
 Ce résultat est d’autant plus satisfaisant qu’il convient de rappeler que pour un certain nombre de dossiers, le FIVA reste toujours dépendant de la transmission par la victime des pièces nécessaires au paiement, ce qui est de nature à allonger le délai de paiement au-delà du seuil réglementaire de 2 mois.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2374,7 +2307,6 @@ Ce résultat est d’autant plus satisfaisant qu’il convient de rappeler que p
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2405,7 +2337,6 @@ Ce résultat est d’autant plus satisfaisant qu’il convient de rappeler que p
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 <!-- tableau id=p079-t222 pages=79 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2445,7 +2376,6 @@ Ce résultat est d’autant plus satisfaisant qu’il convient de rappeler que p
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2474,7 +2404,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 ## Justification au premier euro
 
@@ -2520,7 +2449,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t171 pages=82 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2554,7 +2482,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 ### Justification par action
 
@@ -2590,7 +2517,6 @@ Les montants indiqués comme ayant été consommés en titre 3 correspondent en 
 L’AME de droit commun a été instaurée le 1er janvier 2000 pour assurer la protection de la santé des personnes étrangères démunies, vivant en France en situation irrégulière vis-à-vis du droit au séjour, et ne pouvant donc être prises en charge par la protection universelle maladie, en vertu du devoir de solidarité nationale de l’État envers les personnes les plus précaires. Au 30 septembre 2023 (dernières données disponibles), 446 532 personnes en étaient bénéficiaires.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 Les prestations de ville constituent 35 % des dépenses en 2023, dont 36 % de dépenses de médicaments et dispositifs médicaux, 41 % d’honoraires des médecins généralistes et spécialistes, de chirurgiens-dentistes et d’auxiliaires médicaux, 7 % de frais d’analyse de biologie médicale et 7 % de frais de transports. Les soins en établissements hospitaliers représentent, en 2023, 65 % de la dépense totale engagée par l’assurance maladie [5]. D’après l’OMS, les mauvaises conditions de vie lors des transits ou dans les pays d’accueil sont responsables de la dégradation de leur état de santé, d’où la nécessité de favoriser l’accès au soin de ces personnes.
 
@@ -2609,7 +2535,6 @@ La prévision des dépenses de l’AME de droit commun repose sur une combinaiso
 Il est à noter que certaines inflexions des dépenses d’AME interviennent parfois tardivement dans l’année, et ne peuvent pas être intégrées dans la budgétisation pour l’année suivante ou dans le schéma de fin de gestion. En effet, le montant définitif des dépenses d’AME n’est connu qu’en début d’exercice suivant compte tenu des délais de clôture des comptes de l’assurance maladie (en mars de l’année N+1), et ne peut dès lors être intégralement pris en compte au moment de la budgétisation initiale. Cela explique notamment l’écart entre l’exécution et la dépense totale supportée par la CNAM, qui peut donner lieu à l’accroissement de la dette entre l’État et la CNAM ou à sa résorption.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 Les données sur les bénéficiaires au 31 décembre sont quant à elles disponibles au début du mois de mai de l’année suivante.
 
@@ -2630,7 +2555,6 @@ Toutefois, cette donnée peut être approchée par le biais du nombre d’hospit
 Ces éléments sont transmis par l’Agence technique de l’information sur l’hospitalisation (ATIH) qui fournit également des informations sur les soins consommés et ces patients. Ainsi, en 2022, plus de la moitié de ces séjours concernent le champ de la médecine et un quart sont des séjours obstétricaux. En 2022, 76 % des séances concernent la dialyse et 16 % la chimiothérapie. L’état de santé des personnes prises en charge apparaît fortement dégradé, comme en témoigne la proportion de séjours sévères (séjours longs présentant certaines complications ou comorbidités associées), qui s’élève à 34 % des séjours en 2022. Ces séjours sévères représentent les trois quarts du volume économique [5] total des séjours MCO pris en charge au titre des soins urgents. Ainsi, quelle que soit la tranche d’âge, le nombre moyen de journées d’hospitalisation par séjour est plus élevé parmi les patients pris en charge au titre des « soins urgents » que parmi l’ensemble des assurés en population générale (respectivement 7,7 journées et 4,7 journées).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 Dans un souci d’efficience de gestion, le traitement des factures de « soins urgents » est centralisé depuis le 11 juin 2018 au sein de deux CNSU (Centres nationaux de traitement des soins urgents) :
 
@@ -2651,7 +2575,6 @@ Les dépenses relevant de décisions discrétionnaires du Ministre chargé de la
 Huit dossiers ont fait l’objet d’un refus de prise en charge en 2023 à ce titre car les conditions d’octroi de cette aide n’étaient pas respectées (absence d’assurance ou maladie préexistante au séjour en France notamment). Aucune dépense n’a donc été engagée pour ce dispositif en 2023.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 Les crédits alloués en 2023 à ces dispositifs n’ont pas été consommés et feront l’objet d’un report à concurrence des dépenses constatées en 2024, en lien avec le transfert de la gestion de ces dispositifs de la DSS à la CNAM à compter du 1er janvier 2023, qui a impliqué une évolution de la nomenclature budgétaire. Le règlement à la Cnam des factures relatives à l’année 2023 sera ainsi réalisé en 2024.
 
@@ -2698,10 +2621,8 @@ La dotation de l’État au FIVA s’élevait à 8 M€ en LFI. La réserve de p
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 [^1]: [1] Pour 2023, les données seront disponibles à l’automne 2024.
 
@@ -2714,7 +2635,6 @@ La dotation de l’État au FIVA s’élevait à 8 M€ en LFI. La réserve de p
 [^5]: [5] Le volume économique est obtenu en valorisant les séjours selon les tarifs nationaux des GHS en vigueur depuis mars 2022. La valorisation des extrêmes, des suppléments journaliers et des coefficients Ségur et de reprise sont pris en compte dans le calcul du volume économique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 Lecture du tableau : les charges sont constituées des versements aux victimes directes et aux ayants-droit, ainsi que des charges administratives. Les produits sont constitués des dotations respectives de l’État et de la branche AT/MP de la sécurité sociale (comptabilité générale et non d’encaissements). Les reprises sur provisions correspondent à des offres émises n’ayant pas été acceptées au cours de l’année précédente. 1) Le montant des charges du FIVA s’élève à351,3 M€ en AE et 352 M€ en CP en 2023 (389,5 M€ en droits constatés)
 
@@ -2729,7 +2649,6 @@ Les autres charges s’élèvent à 10 M€ en AE et 10,8 M€ en CP en 2023 (re
 La contribution de la branche AT/MP se monte à 220 M€, à isopérimètre par rapport 2022. Le Fiva perçoit également des recettes propres, issues principalement des recours subrogatoires qu’il exerce contre les responsables des dommages indemnisés (en cas de faute inexcusable de l’employeur), pour un montant total de 34,1 M€ en 2023 (-2,3 M€). Le solde budgétaire s’établit à -108,8 M€ tandis que le résultat patrimonial au titre de l’exercice 2023 s’élève à -80,9 M€. Le fonds de roulement, qui était de 110,4 M€ fin 2022, s’élève à 22,7 M€ fin 2023, soit un peu moins d’un mois de dépenses d’indemnisation. La forte hausse des dépenses d’indemnisation liée au revirement de jurisprudence de la Cour de Cassation en janvier 2023 (ainsi, dans une moindre mesure, qu’au relèvement exceptionnel du barème) n’avait en effet pas pu être anticipée au moment de la construction de la dotation 2023).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t113 pages=89 -->
 |  | Demandes d’indemnisation relatives aux préjudices des victimes | Dont demandes supplémentaires de victimes | Demandes des ayants-droits pour leurs préjudices propres | Total des demandes |
@@ -2764,7 +2683,6 @@ Il convient de noter que le stock des dossiers n’ayant donné lieu à aucune o
 # au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR)
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2799,7 +2717,6 @@ Pour ce qui concerne la mise en œuvre du plan de relance, le volet investisseme
 ##### INDICATEUR 2.1 : Nombre de places construites ou rénovées en établissement d’hébergement pour personnes âgées
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2842,7 +2759,6 @@ L’enveloppe consacrée aux investissements du quotidien s’élève au total �
 [^10]: 10 établissements concernés en cible 2024 au lieu de 20 initialement, conformément au tableau des cibles et jalons revu en avril 2023.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 Le soutien aux investissements courants (projets d’équipements pérennes destinés à l’amélioration des services de soins, petites rénovations) doit notamment permettre de réduire les inégalités territoriales en favorisant le renouvellement des équipements et le maintien d’un outil de production de qualité au sein des structures présentant les plus forts besoins.
 
@@ -2863,7 +2779,6 @@ L’enveloppe consacrée au financement des projets d’investissement prioritai
 L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la Commission européenne dans le cadre du PNRR (10 projets au T4 2024 ; 30 projets au T2 2026), dont l’atteinte conditionne le versement des recettes par la Facilité pour la reprise et la résilience.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 #### OBJECTIF 2 – Assurer le déploiement du volet « médico-social » du Ségur Investissement en cohérence avec le plan national de relance et de résilience
 
@@ -2886,7 +2801,6 @@ L’enveloppe consacrée au financement de la construction ou rénovation de pla
 Le pilotage opérationnel du dispositif est assuré par la Caisse nationale de solidarité pour l’autonomie (CNSA) au travers du plan annuel d’investissements (PAI). La sélection des investissements et la régulation des projets définis à l’échelle nationale permettront d’assurer leur cohérence avec d’une part, les objectifs du plan national de relance et de résilience et d’autre part, les orientations nationales concernant le grand âge et l’autonomie. L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la Commission européenne dans le cadre du PNRR (32 200 places à l’horizon 2026 au lieu de 36 000 initialement), dont l’atteinte conditionne le versement des recettes par la Facilité pour la reprise et la résilience. L’atteinte de ce jalon fixé par le PNRR ne pourra être mesurée qu’à l’échéance 2026, il n’y a donc pas de cible fixée pour 2023.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -2925,7 +2839,6 @@ Le pilotage opérationnel du dispositif est assuré par la Caisse nationale de s
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2956,7 +2869,6 @@ Le pilotage opérationnel du dispositif est assuré par la Caisse nationale de s
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t222 pages=98 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2994,7 +2906,6 @@ Le pilotage opérationnel du dispositif est assuré par la Caisse nationale de s
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 ## Justification au premier euro
 
@@ -3033,7 +2944,6 @@ Le pilotage opérationnel du dispositif est assuré par la Caisse nationale de s
 190 M€ ont été ouverts en loi de finances de fin de gestion au titre de la compensation des dons de vaccins à des pays tiers.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t171 pages=100 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3067,7 +2977,6 @@ Le pilotage opérationnel du dispositif est assuré par la Caisse nationale de s
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 ### Justification par action
 
@@ -3104,7 +3013,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le montant de la dotation pour 2023 au titre du reversement des recettes de la Facilité pour la reprise et la résilience (FRR) de l’Union européenne dédiées au volet investissement du Ségur de la Santé s’élève à 1 930,4 M€. Elle correspond à 15,2 % de l’enveloppe prévisionnelle de la FRR pour 2023 (12,7 Mds) conformément à l’article 6 de la convention du 28 octobre 2022 relative au « plan national pour la relance et la résilience » (PNRR) conclue entre le Ministre de l’économie, des finances et de la souveraineté industrielle et numérique et le Ministre de la santé et de la prévention.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t157 pages=102 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

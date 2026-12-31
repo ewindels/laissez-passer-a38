@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Égalité des territoires, logement et ville
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Égalité des territoires, logement et ville Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -129,7 +126,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 La mission « Égalité des territoires, logement et ville » correspond au périmètre du ministère de l’égalité des territoires et du logement. Elle répond au besoin d’articuler, au service de l’égalité des territoires, les politiques de l’aménagement, du logement, de l’urbanisme et de la ville, ainsi que celles de l’hébergement et de la lutte contre l’exclusion. Au sein de cette mission, la politique menée par l’État en faveur du logement repose sur une articulation des aides personnelles à l’accès au logement avec les aides à la construction de logements, notamment de logements locatifs sociaux, mais aussi avec les aides aux personnes les plus défavorisées qu’il faut accompagner vers et dans le logement, dans un but de prévention et de lutte contre l’exclusion, notamment par la mise en œuvre du droit au logement opposable. La construction de logements nécessite un terreau apporté par une politique d’aménagement et d’urbanisme dynamique, qui doit être articulée avec une politique de la ville inclusive. Le développement équilibré des territoires passe par des règles d’urbanisme et de planification et des politiques qui répondent à une logique d’aménagement équilibré, concerté et durable des territoires, notamment ceux à forts enjeux, qu’ils soient relatifs à la tension en matière de logement, à la préservation des ressources naturelles, de risques ou encore à l’insuffisance de gouvernance et/ou d’ingénierie. Il s’agira de concilier des objectifs de production de logements et de développement durable dans des documents de planification, d'urbanisme et de l’habitat à des échelles plus larges, de mettre en œuvre l’évaluation environnementale en matière d’urbanisme et d’aménagement, et, pour les territoires à forts enjeux et enjeux nationaux, d’assurer et de participer à un aménagement volontariste et de qualité. Les enjeux résident dans la bonne échelle de gouvernance en matière d’urbanisme et de planification, l’échelle intercommunale devra être privilégiée. Sur ces territoires, l’enjeu est de répondre aux besoins en logement des Français et à leurs attentes. La construction de 500 000 logements par an, dont 150 000 logements sociaux, a été annoncée par le Président de la République lors du lancement, le 21 mars 2013, du Plan d’investissement pour le logement (PIL). Cet effort sera particulièrement important dans les zones où la demande est la plus forte et où les loyers privés sont les plus élevés. Pour la mise en œuvre effective du droit au logement opposable, un effort marqué pour le développement de l’offre de logements très sociaux sera réalisé. Le renforcement des obligations de production de logement social réalisé par la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement constitue une condition essentielle du développement de la mixité sociale et de l’équilibre entre les territoires. Les aides au développement de l’offre, sa rénovation et son adaptation aux besoins sont complétées par des aides fiscales ciblées et s’inscrivent dans le cadre d’un partenariat renforcé avec les organismes de logement social formalisé par le pacte d’objectifs et de moyens 2013 2015 conclu avec l’État. Les aides accordées aux personnes qui rencontrent des difficultés pour accéder à un logement décent ou s’y maintenir durablement, qui participent à la mise en œuvre du droit au logement, constituent ensuite le principal effort financier de la politique du logement principalement entre l’État, les régimes de prestations familiales et les cotisations des employeurs. L’État s’assure de l’efficacité de ces actions et veille à leur cohérence. Il s’agit en particulier d’articuler ces actions avec la politique d’hébergement et d’accès au logement des personnes sans abri ou mal logées, dont la finalité est de permettre l’accès au logement, tout en garantissant une réponse aux situations d’urgence, la plus adaptée aux besoins. Ainsi, les dispositifs d’accompagnement vers et dans le logement seront développés pour aider les ménages fragiles dans la recherche d’un logement adapté à leur situation, soutenir leur installation dans le logement et son environnement et prévenir ou gérer les éventuels incidents de parcours. Les démarches de programmation territoriale de l’offre d’hébergement au regard d’un diagnostic partagé avec les collectivités territoriales et les acteurs de terrain seront rénovées et relancées.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Égalité des territoires, logement et ville 9 -->
 
 La modernisation du dispositif d’hébergement/accès au logement s’appuiera en 2014 sur la poursuite de la démarche de contractualisation en favorisant, avec les opérateurs dans le cadre des dialogues de gestion, la signature de contrats portant sur des objectifs pluriannuels d’évolution des activités privilégiant l’accès et l’accompagnement vers le logement. Face à des facteurs explicatifs de la pauvreté et de l’exclusion souvent multiples et à des mécanismes d'interaction complexes, l’État joue un rôle essentiel d’animation et de pilotage des politiques publiques ainsi que d’observation et d’analyse des phénomènes de précarité et de pauvreté. Il s’agit de créer les conditions favorables à une sortie de la pauvreté, de répondre à l’urgence tout en soutenant la professionnalisation des intervenants, notamment du secteur social, et de renforcer le partenariat avec les acteurs chargés de l’aide directe auprès des personnes. La responsabilité de l’État se traduit par la fixation par le Gouvernement d’un double objectif d’accès plus rapide au logement et d’une meilleure réponse aux personnes en situation d’exclusion par un accueil de proximité dans le cadre du Plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale adopté le 21 janvier 2013. Ce Plan pluriannuel vise à permettre, conformément à l’engagement présidentiel, un ensemble d’actions cohérentes, structurantes pour l’ensemble du quinquennat. Le maintien de l’effort budgétaire consenti en 2013 permettra à la fois d’accroître les places d’hébergement et de développer le logement adapté aux besoins des personnes en grande difficulté sociale. L’État doit en effet pouvoir assurer un accueil de proximité pour mettre à l’abri et accompagner ces personnes, permettre leur accès au logement et prévenir les situations d’exclusion par le logement. L’égalité des territoires passe enfin par l’amélioration des conditions de vie dans les quartiers prioritaires de la politique de la ville, marqués par l’obsolescence de leur offre d’habitat et par l’inadaptation des commerces et des services. Il s’agira de rénover et mieux insérer ces quartiers dans la dynamique urbaine de leurs agglomérations, et de réduire la vulnérabilité sociale et économique de leurs habitants. De nombreux acteurs participent à cette politique partenariale, dans le cadre du programme national de rénovation urbaine (PNRU). Ainsi, les collectivités locales, les bailleurs sociaux et les partenaires associatifs sont largement impliqués, chacun selon leurs compétences, dans la réalisation effective des objectifs du programme. Conformément aux décisions prises par le Comité interministériel des villes du 19 février 2013, un projet de loi a été présenté en conseil des ministres le 2 août 2013 en vue de réformer profondément le champ d’intervention et la gouvernance de la politique de la ville. Dans la perspective de la réforme de la géographie prioritaire de la politique de la ville, les contrats conclus entre l’État et les communes ou les EPCI ont été prolongés jusqu’au 31 décembre 2014. Une nouvelle génération de contrats de ville sera développée sur la période 2014-2020 ; ils intégreront des actions de cohésion sociale, des opérations de renouvellement urbain et une mobilisation renforcée des politiques de droit commun. Enfin, conformément aux décisions du CIMAP (comité interministériel pour la modernisation de l’action publique) du 17 juillet 2013, un commissariat général à l’égalité des territoires sera créé début 2014. Il regroupera la délégation interministérielle à l’aménagement du territoire et à l’attractivité régionale (DATAR), le SGCIV et l’ACSé.
 
@@ -147,7 +143,6 @@ La modernisation du dispositif d’hébergement/accès au logement s’appuiera 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Égalité des territoires, logement et ville Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 <!-- tableau id=p010-t147 pages=10 -->
 - **Titre** : PLAFONDS DE LA MISSION
@@ -184,7 +179,6 @@ Fondée sur les principes d’égalité de traitement, d’inconditionnalité de
 - les dispositifs d’accompagnement vers et dans le logement seront développés pour aider les ménages fragiles à accéder à un logement adapté et les accompagner dans leur installation ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Égalité des territoires, logement et ville 11 -->
 
 - les Services intégrés d’accueil et d’orientation (SIAO) seront renforcés. Ainsi, le projet de loi relatif à la loi pour l’accès au logement et un urbanisme rénové consacrera juridiquement les services intégrés d’accueil et d’orientation et permettra de consolider leur place d’acteur central de la politique d’hébergement et leurs missions d’évaluation, d’orientation et de coordination des attributions de places pour adapter au mieux la réponse aux besoins des personnes sans abri ou mal logées, ainsi que toutes les personnes qui éprouvent des difficultés à se maintenir dans un logement. Le déploiement d’outils informatiques doit contribuer à la connaissance des besoins et à l’élaboration des stratégies locales pour favoriser la fluidité du dispositif d’hébergement, faciliter l’accès au logement et in fine offrir un meilleur service à l’usager ;
 
@@ -216,7 +210,6 @@ Sauf dans son volet « rénovation urbaine » qui ne peut à lui seul traiter l�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Égalité des territoires, logement et ville Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ### OBJECTIF : Aider les ménages modestes à faire face à leurs dépenses de logement
 
@@ -262,7 +255,6 @@ Indicateur 109-1.1 : Taux d’effort net moyen des ménages en locatif (avec cha
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Égalité des territoires, logement et ville 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -299,7 +291,6 @@ Indicateur 109-1.1 : Taux d’effort net moyen des ménages en locatif (avec cha
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Égalité des territoires, logement et ville Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -331,7 +322,6 @@ Indicateur 109-1.1 : Taux d’effort net moyen des ménages en locatif (avec cha
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 177 -->
 
 # Prévention de l’exclusion et insertion des personnes vulnérables
 
@@ -350,7 +340,6 @@ Indicateur 109-1.1 : Taux d’effort net moyen des ménages en locatif (avec cha
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -369,7 +358,6 @@ Le programme 177 regroupe les crédits de la politique d’hébergement et d’a
 - privilégier la prévention pour éviter les situations de rupture amenant à la perte du logement. En 2014, les outils de pilotage et les dispositifs de régulation du secteur de l’accueil, de l’hébergement et de l’insertion seront mobilisés au service de ces objectifs et au moyen des diagnostics et états des lieux qui seront réalisés au niveau territorial. Ainsi, les services intégrés d’accueil et d’orientation (SIAO) poursuivront leur mission d’évaluation, d’orientation et de coordination des attributions de places pour adapter au mieux la réponse aux besoins des personnes sans abri ou mal logées. Les dispositifs d’accompagnement vers et dans le logement seront développés pour aider les ménages fragiles dans la recherche d’un logement adapté à leur situation, soutenir leur installation dans le logement et son environnement et prévenir ou gérer les éventuels incidents de parcours. Les outils de programmation territoriale de l’offre d’hébergement au regard d’un diagnostic partagé avec les collectivités territoriales et les acteurs de terrain seront rénovés ou relancés, avec un cadre plus général commun au logement et à l’hébergement. Enfin, la modernisation du dispositif d’hébergement / accès au logement s’appuiera en 2014 sur la poursuite de la démarche de contractualisation en favorisant, avec les opérateurs dans le cadre des dialogues de gestion, la signature de contrats portant sur des objectifs pluriannuels d’évolution des activités privilégiant l’accès et l’accompagnement vers le logement. Le développement d’un outil informatique au second semestre 2013 doit permettre d’analyser puis exploiter les données recueillies dans le cadre des travaux de l’Enquête nationale des coûts (ENC), de relancer le processus auprès des opérateurs n’ayant pas encore transmis les informations pour leurs structures et de compléter le référentiel des prestations existant. A partir de 2014, le déploiement du système d’information de l’ENC (SI ENC) permettra d’apporter des éléments d’appréciation précieux aux dialogues de gestion entre l’État et les opérateurs de l’hébergement, dans une logique de responsabilisation et de contractualisation pluriannuelle.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables PROJET ANNUEL DE PERFORMANCES Programme n° 177 17 -->
 
 ### Présentation du programme
 
@@ -384,7 +372,6 @@ Face à des facteurs explicatifs de la pauvreté et de l’exclusion souvent mul
 - Le renforcement du rôle des services intégrés d’accueil et d’orientation (SIAO). Ainsi, le projet de loi relatif à l’accès au logement et un urbanisme rénové (ALUR) prévoit de consacrer juridiquement l’existence des SIAO. Il consolidera ainsi leur place d’acteurs centraux de la politique d’hébergement en raison de leurs missions d’évaluation, d’orientation et de coordination des attributions de places, pour adapter au mieux la réponse aux besoins des personnes sans abri ou mal logées, et de toutes les personnes qui éprouvent des difficultés à se maintenir dans un logement. Le déploiement d’un système d’information commun à l’ensemble des SIAO (le SI-SIAO) et d’une base de données d’observation sociale (BDOS) doit contribuer à la connaissance des besoins et à l’élaboration des stratégies locales pour favoriser la fluidité du dispositif d’hébergement, faciliter l’accès au logement et in fine offrir un meilleur service à l’usager.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 - Le renforcement des dispositifs d’accompagnement vers et dans le logement et des solutions diversifiées de logement adapté aux besoins des personnes sans abri ou mal logées. A ce titre, l'élargissement du périmètre des actions pouvant être financées par le FNAVDL (loi n°2012-1509 du 29 décembre 2012 de finances pour 2013, art. 105), initialement destiné à financer des actions d'accompagnement et de gestion locative adaptée favorisant le relogement des ménages bénéficiaires du droit au logement opposable (DALO), permettra le financement d’actions à destination de personnes ou de familles non bénéficiaires du DALO qui éprouvent des difficultés d'accès à un logement indépendant, afin de soutenir leur installation et prévenir ou gérer les éventuels incidents de parcours. Les dispositifs développant des modes de logements accompagnés seront renforcés afin d’augmenter les capacités d’accès aux personnes (résidences sociales, maisons-relais / pensions de famille, et intermédiation locative dite durable pour les publics DALO).
 
@@ -399,7 +386,6 @@ En dépit des différents dispositifs développés depuis la loi d’orientation
 Le pilotage du programme ainsi que l’animation interministérielle et partenariale des politiques de lutte contre l’exclusion, dont la politique d’accueil, d’hébergement et d’insertion constitue un axe majeur, sont confiés à la direction générale de la cohésion sociale (DGCS). Elle les exerce, notamment, à travers le secrétariat du comité interministériel de lutte contre l’exclusion (CILE), du conseil national des politiques de lutte contre la pauvreté et l’exclusion sociale (CNLE) et sa participation aux travaux de l’Observatoire national des politiques de lutte contre la pauvreté et l’exclusion (ONPES). La DGCS est responsable du document de politique transversale (DPT) « inclusion sociale » annexé au projet de loi de finances depuis 2006. Elle travaille en étroite coordination avec le délégué interministériel pour l'hébergement et l'accès au logement des personnes sans abri ou mal logées (DIHAL) et la DHUP.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables PROJET ANNUEL DE PERFORMANCES Programme n° 177 19 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -416,7 +402,6 @@ Le pilotage du programme ainsi que l’animation interministérielle et partenar
 ### INDICATEUR 1.5 Écart type des coûts moyens régionaux d’une place en CHRS
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -447,7 +432,6 @@ Cet indicateur permet d’observer le poids respectif des différents motifs de 
 Source des données : la remontée d’informations est effectuée au moyen de l’enquête dématérialisée, grâce au questionnaire CINODE (collecte d’informations par l’outil décisionnel), adressé à chaque structure.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 21 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -475,7 +459,6 @@ Le service intégré d’accueil et d’orientation (SIAO) est une organisation 
 Cet indicateur s’inscrit dans le contexte de montée en puissance de l’activité des SIAO dans leur mission de régulation des orientations des personnes sans abri en demande d’hébergement et de logement. Il mesure la capacité des SIAO à répondre par l’attribution d’une place d’hébergement ou de logement aux demandes qui leur sont adressées. En revanche, il ne mesure pas la croissance de la part des demandes d’hébergement qui transitent par les SIAO, dans le cadre de leur généralisation sur l’ensemble du territoire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 La subdivision de cet indicateur à compter du PAP 2013 correspond aux objectifs de la politique : développer en priorité des solutions de logement, notamment adapté, et proposer des solutions d’hébergement seulement lorsque cela est nécessaire pour répondre aux situations d’urgence ou transitoires.
 
@@ -512,7 +495,6 @@ Au dénominateur : l’ensemble des places d’hébergement, incluant les places
 Source des données : ces données seront fournies par l’enquête nationale de la DGCS sur les capacités au 31 décembre 2013.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -536,7 +518,6 @@ Précisions méthodologiques
 L’indicateur vise à mesurer la montée en charge de la contractualisation entre les opérateurs du champ Accueil Hébergement Insertion (AHI) et l’État, à la suite de la circulaire du 4 mars 2011 et de celle du 20 février 2012. Cette contractualisation représente un élément fort du dialogue de gestion entre les opérateurs AHI et l’État et s’inscrit dans la perspective du Référentiel national des prestations (circulaire du 16 juillet 2010) et des travaux relatifs à l’Enquête nationale des coûts. Elle a fait l’objet en 2011-2012 d’une mission d’accompagnement de la Direction générale de la modernisation de l’État (DGME) auprès des services déconcentrés de l’État. En 2013-2014, la dynamique enclenchée avec les opérateurs se poursuit voire s’amplifie grâce au déploiement de certains outils issus de l’enquête nationale des coûts et doit favoriser l’implication des opérateurs dans la stratégie territoriale de transformation de l’offre d’hébergement pour favoriser l’accès au logement. La conclusion de CPOM et CPO pluriannuels traduisent les engagements de l’État et des opérateurs sur la base d’objectifs partagés. Mode de calcul : Sous indicateur 1 : Taux de contractualisation entre les opérateurs locaux et l’État Numérateur : nombre de contrats signés. Dénominateur : nombre total d'opérateurs AHI (stock, sur la base des dernières données disponibles). Sous-indicateur 2 : Ratio des crédits couverts par la contractualisation Numérateur : montant des crédits couverts par les contrats signés Dénominateur : montant total des crédits couverts par la cible des contrats à signer Sous-indicateur 3 : Taux d’opérateurs ayant signé avec l’État un contrat pluriannuel Numérateur : nombre d’opérateurs ayant signé avec les services de l’État un contrat pluriannuel. Ces contrats peuvent être des contrats pluriannuels d’objectifs et de moyens (CPOM, définis par l’article L. 313-11 du code de l’action sociale et des familles) ou des conventions pluriannuelles d’objectifs (CPO, encadrées par la circulaire du Premier ministre du 18 janvier 2010). Dénominateur : nombre total d’opérateurs du champ Accueil, hébergement et insertion (soit 1 700 opérateurs environ). Ce nouveau sous-indicateur correspond à une orientation prise par la démarche de contractualisation en 2012, qui a vocation à se renforcer au cours des prochaines années. Sous-indicateur 4 : Ratio des crédits couverts par un contrat pluriannuel Numérateur : montant total des crédits versés par le programme aux opérateurs ayant signé avec les services de l’État un contrat pluriannuel (contrat pluriannuel d’objectifs et de moyens ou convention pluriannuelle d’objectifs). Dénominateur : montant total des crédits versés par le programme aux opérateurs du champ Accueil, hébergement et insertion. Ce nouveau sous-indicateur correspond à une orientation prise par la démarche de contractualisation en 2012, qui a vocation à se renforcer au cours des prochaines années. La contractualisation est établie sur la base d’un contrat par opérateur. Un opérateur peut gérer plusieurs établissements ou services (par exemple deux centres d’hébergement et de réinsertion sociale (CHRS), un accueil de jour, le 115).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Un contrat peut donc concerner une ou plusieurs activités, certaines financées sous subvention et d’autres sous dotation globale de fonctionnement (DGF). Un contrat peut ainsi couvrir l’ensemble du champ d’activité d’un opérateur et donc concerner des financements sous dotation globale mais aussi sous subvention. Les contrats sont de nature diverse : soit des contrats pluriannuels d’objectifs et de moyens, soit des contrats de type protocoles d’accord. Les contrats finalisés sont les contrats dont le contenu est définitivement validé et pour lesquels il ne reste que la signature formelle. Sources des données : recensement DGCS auprès des directions départementales de la cohésion sociale (DDCS) et des directions départementales de la cohésion sociale et de la protection des populations (DDCSPP), enquête CINODE.
 
@@ -573,7 +554,6 @@ Source des données : arrêté fixant les dotations régionales, exécution des 
 La cible a été déterminée par l’application d’une baisse linéaire de l’écart type entre 2012 et 2015, en ayant pour cible 2016 un écart type à 1 800 €.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 Prévention de l’exclusion et insertion des personnes vulnérables 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -602,7 +582,6 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -631,7 +610,6 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 Prévention de l’exclusion et insertion des personnes vulnérables 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -647,7 +625,6 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### DÉPENSES FISCALES1
 
@@ -731,15 +708,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 Prévention de l’exclusion et insertion des personnes vulnérables 29 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -755,7 +729,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 31 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -820,7 +793,6 @@ Totaux 1 313 268 421 0 0 0
 La budgétisation du programme 177 est établie en AE = CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -846,7 +818,6 @@ S’agissant des actions en faveur des gens du voyage, les crédits du programme
 Ces crédits permettent également d’apporter un soutien financier aux têtes de réseaux associatifs intervenant dans le domaine de la lutte contre les exclusions ou dans un cadre d’intervention sociale afin de maintenir ou de restaurer le lien social. Ils soutiennent en outre au niveau déconcentré des initiatives associatives locales qui ont notamment pour objectif de lutter contre l’exclusion de la population des gens du voyage, en favorisant l’accès aux droits, la préscolarisation et la scolarisation des enfants, la médiation, la formation des intervenants ou l’orientation de ces publics vers des formations adaptées.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 33 -->
 
 <!-- tableau id=p033-t149 pages=33 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -876,7 +847,6 @@ Les dispositifs financés par cette action se décomposent comme suit : Les allo
 - Les actions en faveur des gens du voyage : Les crédits du programme 177 permettent principalement de cofinancer, avec la Caisse nationale d’allocations familiales (CNAF), l’aide au logement temporaire 2 (« ALT2 »), qui subventionne le fonctionnement des aires d'accueil des gens du voyage. L’ALT2 est versée par les CAF chaque mois, directement à l’organisme gestionnaire (communes, établissements publics de coopération intercommunale ou opérateurs privés gérant une ou plusieurs aires permanentes d'accueil destinées aux gens du voyage itinérants). En 2014, dans le cadre de réformes des politiques à destination des gens du voyage ayant entre autres pour finalité le respect par les communes de leurs obligations en matière de création des aires, les modalités de calcul de cette aide versée aux collectivités et organismes gérant des d’aires d’accueil des gens du voyage feront l’objet d’une réforme. Le projet de loi de finances comporte ainsi un article prévoyant à compter du 1er juillet 2014 une modulation de l’aide en fonction du taux d’occupation effectif des aires d’accueil.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - Une partie des crédits permet en outre d’apporter un soutien financier aux têtes de réseaux associatifs intervenant en faveur des gens du voyage, dans le cadre d’interventions sociales ou de la lutte contre les exclusions. Ces crédits permettent également le soutien au niveau déconcentré d‘initiatives associatives locales qui ont notamment pour objectif de lutter contre l’exclusion de la population des gens du voyage, en favorisant l’accès aux droits, la préscolarisation et la scolarisation des enfants, la médiation, la formation des intervenants ou l’orientation de ces publics vers des formations adaptées. ACTION n° 12 Hébergement et logement adapté
 
@@ -918,7 +888,6 @@ Au 31 décembre 2012, le parc d’hébergement généraliste comptait :
 - 20 727 places en hôtels.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 35 -->
 
 Au total, ces différentes formes d’hébergement représentent 81 960 places (chiffre qui exclut les places hivernales, les résidences sociales et les maisons-relais). En outre, le parc de maison-relais / pensions de famille s’établissait à 11 527 places ouvertes et financées au 31 décembre 20123.
 
@@ -929,7 +898,6 @@ La DGCS est compétente pour l’ensemble du dispositif d’accueil généralist
 3Les données de ce document peuvent différer de celles présentées dans le RAP 2012. Pour garantir la transmission des données les plus à jour, elles ont, en effet, été actualisées pour tenir compte des modifications apportées par certaines régions à leurs réponses à l'enquête DGCS portant sur les capacités du secteur de l’accueil, de l’hébergement et de l’insertion au 31 décembre 2012. Ces modifications n’étaient pas encore intervenues au moment de la publication du RAP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Proposer une offre de services renouvelée et adaptée aux besoins suppose d’avoir une connaissance objectivée des activités, de la qualité et des coûts de prestations proposées aux personnes. Le référentiel national des prestations et des coûts constitue un socle de référence pour définir au plus près des bénéficiaires les prestations qui sont servies par les associations et déterminer à quel coût elles le sont. Il sert ainsi de base à l’analyse de l’activité des opérateurs de l’hébergement et à leur classement en groupes homogènes d’activité et de missions (GHAM). Le développement d’un outil informatique au second semestre 2013 doit permettre d’analyser puis exploiter les données recueillies dans le cadre des travaux de l’étude nationale des coûts (ENC). Ce travail permettra à terme de favoriser la convergence des coûts dans le secteur de l’hébergement. En 2014, la mise à disposition du système d’information de l’ENC constituera un des éléments d’appréciation lors des dialogues de gestion entre l’État et les opérateurs de l’hébergement, dans une logique de responsabilisation et de contractualisation pluriannuelle. Enfin, la modernisation du dispositif d’hébergement/accès au logement s’appuiera en 2014 sur la poursuite et le renforcement de la démarche de contractualisation en favorisant, avec les opérateurs dans le cadre des dialogues de gestion, la signature de contrats pluriannuels portant sur des objectifs d’évolution des activités privilégiant l’accès et l’accompagnement vers le logement, et portant sur leurs moyens. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -958,7 +926,6 @@ La veille sociale permet de connaître et soutenir les personnes sans abri en é
 - Les accueils de jour, dont les missions principales sont de proposer un premier accueil et des aides matérielles pour les personnes sans abri (douche, vestiaire, restauration…). Toutes ces structures peuvent bénéficier d’un cofinancement apporté par les collectivités territoriales.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 37 -->
 
 L’enveloppe attribuée à la veille sociale en 2014 s’élève à 88,69 M€ en AE=CP, soit une hausse de 3,3 % (équivalent à +2,8 M€) par rapport à la LFI 2013 : cette hausse résulte de la mise en œuvre du plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale, qui prévoit un effort supplémentaire destiné à renforcer ces dispositifs. En 2014, une attention particulière sera notamment portée aux publics spécifiques, tels que les migrants, les femmes victimes de violence, les jeunes en difficultés et les personnes placées sous main de la justice. Par ailleurs, la mise en place d’un système d’information commun aux SIAO (le SI-SIAO) se poursuivra en 2014. La qualité de la gestion, le suivi de l’activité et le pilotage global des SIAO seront grandement améliorés en 2014 par :
 
@@ -975,7 +942,6 @@ Le dispositif d’hébergement d’urgence et les CHRS font l’objet d’une pr
 - L’hébergement d’urgence : 321,9 M€ La stratégie nationale de prise en charge des personnes sans abri ou mal logées vise à sortir d’une logique centrée essentiellement sur l’urgence (caractérisée par une prise en charge immédiate de toute personne et pour une durée de quelques jours) pour privilégier l’accueil des personnes sans domicile dans des structures permettant leur réinsertion et un accès au logement (parc social, parc privé ou logement adapté) le plus rapidement possible. Toutefois et malgré l’augmentation des capacités, les dispositifs d’hébergement d’urgence continuent d’être fortement sollicités. L’essentiel de ces crédits porte en effet sur des dispositifs d’accueil inconditionnel régis par l’article L. 345-2-2 du code de l’action sociale et des familles. Les flux des personnes accueillies sont difficilement maîtrisables. Le dispositif d’hébergement généraliste doit faire face à l’augmentation de certains publics avec des situations administratives particulièrement complexes, qui ne permettent pas de les orienter vers des solutions pérennes (demande de titre de séjour en cours, déboutés de la demande d’asile ou de leur demande de titre de séjour) et dont le nombre, qui dépasse les capacités de réponse actuelles, explique le recours à l’hôtel.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 On constate de surcroît des besoins accrus dans de nombreux départements, en particulier les plus urbanisés, qui résultent pour partie de l’évolution du public hébergé (familles avec enfants, migrants) et pour partie de la tension sur le logement. Ainsi, les crédits de l’hébergement d’urgence sont en hausse de 17,1 % (équivalent à +46,9 M€) par rapport à la LFI 2013, atteignant 321,9 M€ en 2014. Par rapport à la LFI 2013, ces crédits intègrent la création ou la pérennisation de 3 600 places supplémentaires :
 
@@ -1006,7 +972,6 @@ On constate de surcroît des besoins accrus dans de nombreux départements, en p
 - L’adaptation à la vie active et l'insertion sociale et professionnelle. Le financement des CHRS s’effectue au travers d’une dotation globale de fonctionnement versée aux établissements concernés. Pour chaque établissement, son niveau est arrêté aux termes de la campagne tarifaire annuelle. Les crédits 2014 s’élèvent à 623 M€, soit une hausse de 2,1 % (équivalent à +12,96 M€) par rapport à la LFI 2013. Cette hausse s’explique par le passage sous le statut de CHRS d’un nombre significatif de places d’hébergement d’urgence, actuellement estimé à environ 1 400 places, ce qui augmentera d’autant le nombre total de places de CHRS financées.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 39 -->
 
 Ces crédits prennent en compte à la fois des économies attendues sur le secteur de l’hébergement, résultant du travail de référencement des coûts et du développement de la pratique du conventionnement, et la poursuite de la réorientation des activités des CHRS visant à faciliter la sortie de l'hébergement et l'accompagnement vers et dans le logement. Ils comprennent par ailleurs la pérennisation sous le statut de CHRS de 1 400 places d’hébergement d’urgence dans le cadre des mesures du plan pluriannuel, sur la base d’un coût à la place moyen annuel d’environ 9 000 €. Dans la continuité des mesures visant à transformer durablement et en profondeur la politique de l’hébergement et de l’accès au logement, l’objectif est en effet de pouvoir autoriser d’autres activités mises en œuvre par des opérateurs gestionnaires de CHRS, notamment l’hébergement d’urgence, à l’exception des nuitées hôtelières. Ce mouvement doit s’inscrire dans le cadre d’un renforcement de la contractualisation pluriannuelle avec le déploiement de nouveaux contrats pluriannuels d’objectifs et de moyens (CPOM) qui constituent un levier essentiel pour réorienter l’activité des établissements vers la priorité donnée à l’accès au logement et le recours privilégié au droit commun. Il permettra d’améliorer la régulation de ces dépenses tant en amont (planification, appel à projets et autorisation) qu’en aval (tarification, contrôle et évaluation des structures) et de renforcer le pilotage de ce programme tout en respectant la diversité des besoins. Les crédits CHRS sont destinés :
 
@@ -1021,7 +986,6 @@ Ces crédits prennent en compte à la fois des économies attendues sur le secte
 - L’intermédiation locative : 70,1 M€ L’intermédiation locative permet d’aider des associations ou des organismes de logement social à prendre à bail des logements du parc privé et à les sous-louer à un tarif social à des ménages défavorisés, notamment des ménages hébergés qui sont en capacité d’occuper un logement. La dépense couvre le différentiel de loyer entre un loyer social et le prix du marché (en sous-location), ainsi que l’ensemble des charges de fonctionnement pour les opérateurs (prospection, prise à bail, gestion sociale, équipement des logements) et l’accompagnement social des ménages bénéficiaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 L’enveloppe 2014 à hauteur de 70,1 M€ est en forte augmentation par rapport à la LFI 2013 (37,4 M€) compte tenu du développement important de ce dispositif en tant qu’alternative à l’hébergement d’urgence pour de nombreuses familles hébergées en hôtel, et ce conformément aux engagements du triennal 2013-2015. De plus, la mise en œuvre des mesures du Plan pluriannuel de lutte contre la pauvreté permet de développer, à partir du parc privé, une offre locative nouvelle destinée à accueillir, de manière pérenne ou temporaire, des ménages en difficulté (conformément à la circulaire n°DGCS/DIHAL/DHUP/02 :2013 du 04/01/2013 relative aux premières dispositions pour 2013 issues du plan de lutte contre la pauvreté et pour l’inclusion sociale et aux plans territoriaux de sortie de l’hiver et à la circulaire de campagne n° DGCS/5A/2013/186 du 3 mai 2013 relative au secteur AHI). Pour les publics DALO, ce plan prévoit également que l’occupant puisse rester jusqu’au terme du bail pris par l’association (3 ans) avec la possibilité de devenir, par glissement de bail, locataire en titre. En outre, l’accompagnement social sera renforcé afin de conduire ces ménages vers une complète autonomie locative. Au total, 6 500 places supplémentaires en alternative à l’hébergement sont ainsi créées en 2014 dans le cadre du plan de lutte contre la pauvreté et pour l’inclusion sociale auxquelles s’ajoutera la captation de logements supplémentaires pour les publics DALO.
 
@@ -1030,7 +994,6 @@ L’enveloppe 2014 à hauteur de 70,1 M€ est en forte augmentation par rapport
 - L’aide à la gestion locative sociale (AGLS) : 15 M€ L’AGLS est une aide mise en œuvre par l’État pour aider les gestionnaires de résidences sociales, nouvelles ou issues de la transformation soit d’un foyer de jeunes travailleurs (FJT), soit d'un foyer de travailleurs migrants (FTM) dans le cadre du plan de traitement des FTM, à mettre en place des réponses adaptées aux besoins des populations accueillies (personnes en difficulté d’insertion). L’aide est accordée en fonction du projet social de la structure qui définit les publics accueillis, lesquels peuvent être très divers (personnes isolées, jeunes en insertion professionnelle, travailleurs migrants…), et précise les moyens à mettre en œuvre pour répondre à leurs besoins (retour à l’autonomie, accompagnement dans le parcours résidentiel ou aide à l’accès au logement de droit commun). En 2012, 642 résidences sociales ont bénéficié d’un financement AGLS. Son montant plafond annuel est établi en fonction d'un barème lié au nombre de logements de la résidence sociale : 12 200€ pour moins de 50 logements, 20 400€ entre 50 et 100 logements et 25 000€ pour plus de 100 logements. Au niveau national, au 31 décembre 2012, il existe environ 975 résidences sociales qui offrent plus de 57 498 places, auxquelles s’ajoutent 57 239 places en foyers (foyers de travailleurs migrants et foyers de jeunes travailleurs) qui ont vocation à moyen terme à être transformés en résidences sociales. Toutes les résidences sociales ne sont cependant pas bénéficiaires de cette aide : l’attribution est fonction des publics accueillis et des actions effectivement mises en œuvre.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 41 -->
 
 En 2014, le montant prévu pour l’AGLS est de 15 M€. Cette hausse des crédits par rapport à ceux de la LFI 2013 (11 M€) correspond au renforcement de ce dispositif prévu dans le cadre du plan pluriannuel. Il s’agit de soutenir les créations de places de résidences sociales et de développer l’offre en direction des publics cibles, notamment par transformation de FJT et de FTM, afin de favoriser les sorties des dispositifs d’hébergement jusqu’au logement ordinaire. Ce renforcement s’inscrit par ailleurs dans le cadre de la circulaire N° DGCS/DIHAL/DHUP/2013/219 du 30 mai 2013 relative au soutien et au développement de l’offre de logement accompagné par un renforcement de l’Aide à la gestion locative sociale (AGLS) des résidences sociales, qui a permis de donner de la visibilité à ce dispositif en reprécisant les missions financées par l’AGLS, de clarifier les modalités d’attribution et de revaloriser les barèmes.
 
@@ -1048,7 +1011,6 @@ En 2014, le montant prévu pour l’AGLS est de 15 M€. Cette hausse des crédi
 La diversité et la complémentarité des intervenants constituent les caractéristiques de l’approche française de la lutte contre la précarité et l’exclusion. Depuis la loi du 29 juillet 1998 la lutte contre l’exclusion est un impératif national, auquel tous concourent, de l’État aux citoyens eux-mêmes. Cette nécessaire mobilisation a été rappelée lors de la conférence contre la pauvreté et pour l’inclusion sociale des 11 et 12 décembre 2012. L’objectif est donc de mobiliser l’ensemble de ces acteurs, dans le respect de leurs compétences respectives.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 La DGCS, en s’appuyant sur un travail interministériel et en concertation avec les instances consultatives de la lutte contre l’exclusion, a pour mission de garantir la prise en compte de la lutte contre l’exclusion dans l’ensemble des politiques sectorielles, d’améliorer la lisibilité globale des actions conduites et de suivre l’effort global de l’État en faveur de la politique de lutte contre l’exclusion, grâce à la mise en place d’outils de mesure des résultats et des performances. La DGCS est également chargée d’organiser les modalités du pilotage des politiques de prévention et de lutte contre l’exclusion par les services déconcentrés de l’État (DRJSCS / DDCS ou DDCSPP). Elle élabore, avec les partenaires ministériels également concernés, les rapports nationaux de stratégie protection sociale / inclusion sociale dans le cadre européen de stratégie 2020, notamment le volet relatif à l’inclusion sociale. La DGCS assure la coordination des travaux d’élaboration du document de politique transversale (DPT) relatif à l’inclusion sociale.
 
@@ -1071,7 +1033,6 @@ Un montant de 0,2 M€ est inscrit, en dépense de fonctionnement, au titre, not
 Les dépenses d’intervention se décomposent quant à elle de la façon suivante :
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 43 -->
 
 - Le pilotage et l’animation du secteur AHI (Accueil, hébergement et insertion) : 10,7 M€ (AE=CP) Ces crédits permettent de financer le soutien aux têtes de réseaux intervenant dans le domaine de la lutte contre les exclusions ou dans un cadre d’intervention sociale afin de maintenir ou de restaurer du lien social. Environ 50 associations sont subventionnées et 20 conventions pluriannuelles d’objectifs sont conclues dans ce cadre avec les organismes têtes de réseau. Le montant des subventions accordées à ce titre représente 6,5 M€. Les crédits de cette sous-action sont stables par rapport à la LFI 2013, afin de poursuivre le plan d’accompagnement au changement et de modernisation du secteur de l’accueil, de l’hébergement et de l’insertion.
 
@@ -1094,7 +1055,6 @@ Dans le cadre du dispositif interministériel du fonds de coopération de la jeu
 Les crédits versés au fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) aident les associations à salarier des personnels permanents qui exercent principalement des fonctions d’encadrement et jouent un rôle dynamique de développement des actions de terrain menées par les associations. Les modalités du soutien financier de l’État ont été profondément rénovées en 2011 en vue de renforcer le pilotage régional du dispositif (possibilités de modulation plus grande du niveau des aides notamment). Le montant des crédits prévu en 2014 reste quant à lui inchangé par rapport à 2013.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1153,7 +1113,6 @@ associative
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables ANALYSE DES COÛTS Programme n° 177 45 -->
 
 ### OBSERVATIONS
 
@@ -1184,7 +1143,6 @@ Le programme reçoit des déversements du programme 124 « Conduite et soutien d
 Les déversements reçus par le programme 177 ne représentant que de l’équivalent de 3 % de ses crédits directs, la comptabilité d’analyse des coûts a un impact très limité sur le programme et ne modifie pas l’équilibre entre les actions.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 109 -->
 
 # Aide à l’accès au logement
 
@@ -1203,7 +1161,6 @@ Les déversements reçus par le programme 177 ne représentant que de l’équiv
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide à l’accès au logement Programme n° 109 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1236,7 +1193,6 @@ Enfin, l’État apporte son soutien au fonctionnement des associations qui, pri
 Outre les concours financiers qu’il apporte, l’État s’assure de l’efficacité de ses actions via notamment la réglementation sur les aides personnelles au logement (conditions d’octroi, barèmes), et plus généralement dans le domaine de l’accès au logement. Il veille également à la cohérence de ses actions et à leur articulation avec celles des collectivités locales et des autres acteurs du secteur.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 109 Aide à l’accès au logement 49 -->
 
 À cet égard, l’effectivité du droit au logement repose notamment sur le bon fonctionnement des outils que l’État est chargé, conjointement avec les conseils généraux, de mettre en œuvre, tels que les plans départementaux d’action pour le logement des personnes défavorisées (PDALPD) qui visent à coordonner l’action des pouvoirs publics et des acteurs du logement pour permettre l’accès au logement de ces ménages (développement de l’offre à bas loyers et politiques d’attribution) et leur maintien dans le logement (prévention des expulsions). Les commissions de coordination des actions de prévention des expulsions locatives (CCAPEX) permettent également de renforcer le dispositif de prévention et la cohérence des actions des différents partenaires concernés. Ces actions sont menées en coordination avec les outils pilotés par les conseils généraux, responsables des fonds de solidarité pour le logement (FSL).
 
@@ -1265,7 +1221,6 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 ### INDICATEUR 3.1 Taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL)
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide à l’accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1321,7 +1276,6 @@ Ces valeurs sont actualisées de la manière suivante :
 Pour les prévisions 2014, il est prévu un maintien au niveau de 2013 des paramètres représentatifs de la dépense de logement (disposition prévue dans le projet de loi de finances pour 2014).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 109 Aide à l’accès au logement 51 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1348,7 +1302,6 @@ Source des données : Ministère de l'égalité des territoires et du logement/D
 L’indicateur mesure l’approche orientée vers l’accueil dans le parc de logements conventionnés, et donc les efforts faits pour l’accueil des personnes en situation de précarité de logement dans le parc social. Si une personne sur trois sortant de centres d'hébergement CHRS accède au logement social, de nombreux locataires issus du parc privé, de personnes hébergées par leur famille, de personnes vivant à l’hôtel, en résidence sociale ou en sous-location y accèdent également. Les sortants de structures d’hébergement représentent donc moins de 4 %. L’objectif est d’augmenter ce taux grâce aux différentes actions entreprises, notamment l’affectation de logements sociaux aux personnes en grande difficulté à travers le contingent réservé de l’Etat, et l'intégration des sortants d’hébergement dans les accords locaux passés avec Action logement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide à l’accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### OBJECTIF n° 3 : Veiller à une bonne information du public dans le domaine du logement
 
@@ -1375,7 +1328,6 @@ Les données sont établies sur la base d’une enquête annuelle de satisfactio
 L'introduction, à compter de l'année 2012, d'un indicateur de performance dans le calcul de 10 % de la part variable de la subvention accordée chaque année aux ADIL a été de nature à maintenir élevé ce taux de satisfaction des usagers ayant recours aux services des ADIL. Cet indicateur tient en effet compte d’actions, réalisées l’année précédant celle au titre de laquelle la subvention est versée, au nombre desquelles figurent le nombre de consultations en face à face, le nombre de consultations portant sur l’accession à la propriété et le nombre de consultations des publics en difficulté. Par le biais de cet indicateur, les ADIL sont incitées à donner une priorité à ces actions tournées vers le public. La cible fixée à 98 % est une cible ambitieuse qui illustre la mobilisation des ADIL à apporter, même aux publics les plus exigeants, une réponse précise et de qualité.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 109 Aide à l’accès au logement 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1404,7 +1356,6 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1431,7 +1382,6 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 109 Aide à l’accès au logement 55 -->
 
 <!-- tableau id=p055-t237 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1446,7 +1396,6 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### DÉPENSES FISCALES4
 
@@ -1490,7 +1439,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 5 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1524,7 +1472,6 @@ Le programme 109 porte les crédits destinés au financement des aides personnel
 - d’une diminution de la contribution exceptionnelle de la PEEC, fixée en 2014 à 300 M€ contre 400 M€ en LFI 2013. Les crédits des actions 2 « Information relative au logement et accompagnement des publics en difficulté » et 3 « Garantie des risques locatifs » restent globalement stables par rapport à la LFI 2013.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p058-t170 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1557,7 +1504,6 @@ Le programme 109 porte les crédits destinés au financement des aides personnel
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1585,7 +1531,6 @@ Les aides personnelles au logement, qui sont très sensibles aux ressources des 
 - dans le secteur locatif : les logements ou les logements-foyers conventionnés, financés par les prêts locatifs à usage social (PLUS), des prêts locatifs sociaux (PLS) ou des prêts PAP ou PC locatifs, les logements conventionnés à l’occasion de l’attribution de subventions à l’amélioration (prime à l’amélioration des logements à usage locatif et à occupation sociale – PALULOS – ou subventions de l’Agence nationale de l’habitat) ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d’habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État. Son financement est principalement assuré par des contributions du fonds national des prestations familiales (FNPF), de la caisse centrale de mutualité sociale agricole (CCMSA), ainsi que par une contribution de l’État inscrite dans le programme «Aide à l’accès au logement » et par des cotisations versées par les employeurs.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les aides personnelles au logement sont versées mensuellement aux bénéficiaires par les caisses d'allocations familiales pour le régime général et par les caisses de mutualité sociale agricole pour le régime agricole. Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés concernant les aides personnelles au logement. Tableau 1 : financement des aides personnelles au logement en 2012 (compte financier du FNAL arrêté au 31/12/2012)
 
@@ -1636,7 +1581,6 @@ Les aides personnelles au logement sont versées mensuellement aux bénéficiair
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 61 -->
 
 ### Contribution de l’État au financement du fonds national d’aide au logement
 
@@ -1687,7 +1631,6 @@ Les prévisions de recettes du FNAL tiennent compte :
 - d’une augmentation des recettes issues du prélèvement de solidarité sur les revenus du patrimoine et les produits de placement.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p062-t139 pages=62 -->
 - **Titre** : Les modalités d’équilibre du FNAL pour 2014 sont détaillées dans le tableau ci-après :
@@ -1720,7 +1663,6 @@ Les prévisions de recettes du FNAL tiennent compte :
 L’État, qui est un acteur majeur du droit au logement aux côtés des collectivités territoriales, s’implique dans le fonctionnement et la mise en œuvre des dispositifs destinés à promouvoir l’accès au logement des personnes qui, sans intervention publique, en seraient exclues (mise en œuvre des plans départementaux d’action pour le logement des personnes défavorisées (PDALPD), pour lutter contre les exclusions, assurer les hébergements d’urgence et accompagner les personnes en situation de précarité financière et sociale). Le rôle des associations, au côté de celui joué par les pouvoirs publics, est déterminant pour promouvoir l’insertion par le logement des personnes en difficulté. Celles-ci disposent, en effet, de nombreuses possibilités d’intervention : accompagnement social lié au logement, gestion de places d’accueil et d’hébergement d’urgence et temporaire, médiation locative, maîtrise d’ouvrage de logements d’insertion, etc. Afin d’aider au développement de ces réseaux et, plus particulièrement, à leur professionnalisation, le ministère chargé du logement apporte chaque année des subventions de fonctionnement à leurs instances nationales. Les missions confiées conjointement depuis 1975 par les pouvoirs publics (État et conseils généraux) à l’Agence nationale pour l’information sur le logement (ANIL) et aux 79 agences départementales d’information sur le logement (ADIL) sont elles aussi fondamentales pour favoriser l’accès au droit au logement des personnes et des familles les plus modestes. L’activité principale du réseau ANIL/ADIL consiste à fournir des informations dans le domaine du logement et de l’habitat : droits et devoirs du locataire, conditions d’accès à l’aide personnalisée au logement, possibilités d’accession sociale à la propriété, conditions et procédures pour le bénéfice du prêt à taux zéro, etc. L’information délivrée doit être neutre, objective, personnalisée et gratuite. Le caractère d’intérêt général de l’activité d’information de l’ANIL et des ADIL relève de l’article L. 366-1 du code de la construction et de l’habitation, qui confère à ces organismes une nouvelle assise juridique (clauses types précisant les conditions de neutralité exigées pour leur mission, procédure d’agrément ministériel). Les ADIL ont assuré, en 2012, 840 000 consultations, dont environ un tiers sur place.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 63 -->
 
 La part des consultations relatives à la location est globalement en augmentation (+2,3 %). Avec la mise en place d’un numéro vert spécifique, le décret d’encadrement des loyers, intervenu en juillet 2012, explique sans doute en partie cette augmentation. Parmi les consultations ayant trait au développement durable, près de 90 % concernent le financement de travaux d’amélioration de la performance énergétique dans les logements existants. Les collectivités territoriales et leurs établissements publics, qui sont amenés à participer de plus en plus directement à la mise en œuvre de la politique du logement, font également appel aux ADIL pour s’approprier les outils réglementaires et mettre en place des dispositifs locaux (traitement de l'insalubrité, aides à l'accession, contribution aux plans départementaux d'action pour le logement des personnes défavorisées, prévention des expulsions, etc.). Les ADIL participent à la mise en œuvre du droit au logement opposable (DALO). Certaines d’entre elles (Hérault, Seine-Saint-Denis, Val-de-Marne entre autres) apportent en effet leur expertise juridique, économique et financière pour l’instruction des dossiers soumis à la commission de médiation, sans toutefois porter atteinte à leur mission première d’information et de conseil. Les ADIL et l’ANIL sont par ailleurs fortement impliquées dans la mise en œuvre du réseau des observatoires locaux des loyers (cf. programme 135). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1741,7 +1683,6 @@ Depuis 1975, l’État apporte son soutien au fonctionnement de l’ANIL et des 
 L’État apporte, chaque année, son soutien financier à environ 30 fédérations ou associations qui concourent, sur le plan national, à la mise en œuvre des politiques du logement. Plusieurs d’entre elles sont signataires d’une convention d’objectifs pluriannuelle. Il s’agit, pour l’essentiel, d’organismes promouvant l’insertion par le logement des personnes défavorisées, aidant au logement des personnes handicapées ou participant à la défense des droits des locataires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 03 Garantie des risques locatifs
 
@@ -1771,7 +1712,6 @@ Les crédits de cette action contribuent au financement de la « GRL 2 ». Le fi
 - pour les locataires éligibles État ou Action Logement, à savoir ceux dont le taux d’effort est situé entre 28 % et 50 % ou qui appartiennent à une catégorie prioritaire, des compensations sont versées aux assureurs qui distribuent des contrats « GRL 2 » à travers le fonds de garantie universelle des risques locatifs (GURL) géré par l’Union d’économie sociale pour le logement (UESL). Lorsque les sinistres dépassent un seuil de sinistralité « normale » exprimé en proportion des primes, les règles de fonctionnement et de gestion du fonds sont fixées par le décret n° 2009-1620 du 23 décembre 2009, pris en application de l’article L. 313-20 du code de la construction et de l’habitation.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 65 -->
 
 L’État n’intervient pas directement auprès des compagnies d’assurance, mais rembourse l’année suivante à l’UESL, par l’intermédiaire du fonds GURL, la part des compensations versées par cette dernière aux entreprises d’assurance, à raison de l’excédent de sinistralité constaté sur les publics « État ». Le montant inscrit en PLF 2014 correspond donc au règlement des sinistres constatés en 2013. Pour les locataires éligibles « Action Logement », le financement est assuré sur les ressources d’Action Logement. Pour l’exercice 2014, une dotation de 9 M€ en AE = CP est prévue pour financer la part « État » due au fonds GURL. Cette estimation repose sur les hypothèses suivantes :
 
@@ -1794,7 +1734,6 @@ Logement » ;
 - un seuil de sinistralité « normale », défini par décret en Conseil d’État, de 55 %.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aide à l’accès au logement Programme n° 109 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1867,7 +1806,6 @@ P309 Entretien des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 109 Aide à l’accès au logement 67 -->
 
 <!-- tableau id=p067-t123 pages=67 -->
 - **Unité** : (en milliers d’euros)
@@ -1924,7 +1862,6 @@ Le programme reçoit des déversements du programme 217 « Conduite et pilotage 
 - de la totalité des effectifs pour les crédits liés aux études, à l'informatique et à la formation.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Aide à l’accès au logement Programme n° 109 ANALYSE DES COÛTS PLF 2014 -->
 
 ### ÉVOLUTION DU MODÈLE
 
@@ -1935,7 +1872,6 @@ L’évolution de l’analyse des coûts du programme est constituée par les d�
 Les crédits de rémunérations et de soutien déversés sur le programme 109 ne représentant que 1,1 % de ses crédits directs, l’impact de l’analyse des coûts sur ce programme est, au plus, marginal, bien qu’ils se concentrent sur l’action 02 (qui reçoit 96 % des déversements).
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 135 -->
 
 # Urbanisme, territoires et amélioration de l’habitat
 
@@ -1955,7 +1891,6 @@ Les crédits de rémunérations et de soutien déversés sur le programme 109 ne
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1980,19 +1915,16 @@ L’enjeu est également de répondre aux besoins des Français et à leurs atte
 Cet objectif sera favorisé par la construction de 500 000 logements par an, dont 150 000 logements sociaux, prioritairement mis en œuvre dans les zones où la demande est la plus forte et où les loyers privés sont les plus élevés, ainsi que dans les communes n’ayant pas atteint le seuil légal de 20 % ou de 25 % de logements sociaux, récemment renforcé par loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social. Ce renforcement des obligations dans certaines communes constitue une condition essentielle du développement de la mixité sociale et de l’équilibre entre les territoires. Par ailleurs, pour la mise en œuvre effective du droit au logement opposable, un effort marqué en faveur du développement de l’offre de logements très sociaux sera réalisé. L’accession sociale à la propriété sera également soutenue pour permettre à tous les ménages de disposer du plus grand choix possible dans leur parcours résidentiel.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 71 -->
 
 Ainsi, l’un des objectifs essentiels du programme est d’accroître l’offre de logements là où sont les besoins, en particulier de logements sociaux, pour fluidifier la chaîne du logement et débloquer les parcours résidentiels, en privilégiant la densité urbaine plutôt que l’étalement. L’enjeu est notamment de permettre que les demandes de logements sociaux soient satisfaites dans les meilleurs délais, grâce à un effort soutenu de construction et à l’amélioration de la rotation dans le parc. Pour atteindre ces objectifs, l’État s’appuiera notamment sur un partenariat renforcé avec les organismes de logement social formalisé par le pacte d’objectifs et de moyens 2013-2015 conclu entre l’État et les organismes, et une optimisation de l’utilisation de l’ensemble des ressources disponibles. Par ailleurs, dans les secteurs moins tendus, l’objectif est principalement de reconquérir les centres-bourgs, de revitaliser les centres anciens, d’éradiquer l’habitat indigne tout en rénovant thermiquement les logements et en les adaptant au vieillissement de la population. Les personnes les plus défavorisées, dont les moyens ne leur permettent pas d’accéder à un logement, se sont vu reconnaître un droit au logement opposable (DALO). Au 1er janvier 2012, une nouvelle étape a été franchie avec l’ouverture des recours contentieux à l’ensemble des demandeurs de logements sociaux dont la demande dépasse un délai anormalement long. La mise en œuvre de ce droit renforcé doit amener l’État, qui en est le garant et le responsable, à accentuer en 2014 la mobilisation de l’ensemble des acteurs (bailleurs sociaux, Action logement, opérateurs de l’État...). Dans cet esprit, les différents contingents de logements sociaux (État, collectivités locales, Action logement) seront mobilisés pour répondre aux besoins de logements des personnes dont la situation a été déclarée prioritaire et urgente par une commission de médiation. En complément du développement de l’offre de logements, la rénovation et l’amélioration du parc existant seront fortement encouragées avec l’objectif d’atteindre le rythme de 500 000 logements rénovés par an à l’horizon 2017. Dans les projets de rénovation, une attention particulière sera portée à l’amélioration de l’efficacité énergétique des bâtiments. En particulier, compte tenu de la charge énergétique pesant sur les ménages et de l’impératif de réduction des émissions de gaz à effet de serre, la rénovation énergétique des logements sera un axe fort de la politique de rénovation du parc privé et du parc public. En 2014, la lutte contre l’habitat indigne, soutenue par l’Agence nationale de l’habitat (Anah), sera un objectif majeur de la politique du logement dans le parc privé. Les interventions globales de l’Agence seront, en outre, complétées d’interventions spécifiques en matière de lutte contre la précarité énergétique au travers du programme « Habiter mieux ». Les interventions de l’Anah vis-à-vis des copropriétés en difficulté seront également renforcées, tout comme ses actions en faveur de l’adaptation du logement à la dépendance pour les propriétaires occupants. L’action développée par l’Anah en matière de rénovation énergétique dans le parc privé sera complétée par les aides généralistes dans ce domaine (construction et rénovation) et les actions développées par les organismes HLM pour le parc public. L’ensemble de ces mesures, auxquelles s’ajoutent les actions en matière de recherche et d’innovation, la mise en œuvre obligatoire de la réglementation thermique 2012 pour tous les permis de construire déposés depuis le 1er janvier 2013 et la mobilisation des professionnels du bâtiment, contribuent à la politique de développement durable menée par l’État, le bâtiment étant l’une des principales sources de l’émission de gaz à effet de serre. Il s’agit de répondre aux orientations ambitieuses qui ont été fixées par la loi de programmation relative à la mise en œuvre du Grenelle de l’environnement : s’agissant des constructions neuves, l’objectif est de généraliser dès aujourd’hui les bâtiments basse consommation (BBC) et les bâtiments à énergie positive à l’horizon 2020 ; s’agissant des logements privés anciens, l’objectif est de diminuer de 38 % les consommations d’énergie du parc de bâtiments existants à l’horizon 2020. Ainsi, l’objectif global poursuivi est de doter d’une isolation thermique de qualité 1 million de logements par an, neufs et anciens. Le programme 135 regroupe ainsi les crédits d’aménagement et d’accompagnement des collectivités pour un développement durable des territoires, ainsi que les crédits dits d’aides à la pierre pour la construction de logements sociaux et l’amélioration de l’habitat. Ces aides au développement de l’offre, sa rénovation et son adaptation aux besoins sont complétées par des aides fiscales ciblées.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ### Favoriser la synergie entre les différents acteurs
 
 La mise en œuvre du programme, piloté par le directeur général de l’aménagement, du logement et de la nature (DGALN), implique de multiples acteurs. En matière d’urbanisme et d’aménagement, les collectivités locales sont responsables de l’urbanisme et de l’aménagement de leur territoire. L’État soutient les collectivités, notamment en matière de planification, pour un développement durable des villes et des territoires. Sur certains territoires d’importance nationale, l’État a créé des établissements publics d’aménagement et fonciers, ainsi que des opérations d’intérêt national qui doivent contribuer à leur développement. En matière de développement et d’amélioration du parc locatif social, les collectivités locales jouent également un rôle très important, notamment les établissements publics de coopération intercommunale (EPCI) et les conseils généraux auxquels peut être déléguée la délivrance des aides de l’État en faveur du logement locatif social et de l’amélioration du parc privé ; dans ce cas, une convention est conclue entre l’État et la collectivité ou l’EPCI délégataire afin de fixer les objectifs à atteindre et les moyens financiers correspondants. Dans ce domaine, les autres partenaires de l’État sont, pour l’essentiel, les organismes d’habitations à loyer modéré (HLM), les sociétés d’économie mixte de construction et les associations agréées qui portent les opérations, ainsi que les établissements de crédits et la Caisse des dépôts et consignations (CDC), qui accordent des prêts aux opérateurs de logement social, les collectivités territoriales, qui peuvent verser des subventions et accorder des garanties, et enfin le réseau Action logement, qui apportera en 2014 un concours financier essentiel au développement et à l’amélioration de l’offre de logements. Outre ces acteurs incontournables de la politique d’aménagement et de logement, trois opérateurs publics contribuent également à la mise en œuvre des politiques portées par le programme 135. L’Agence nationale de l’habitat (Anah) a vocation à intervenir sur l’ensemble du parc privé. Les aides de l’agence, versées sous forme de subventions, sont destinées à faciliter le financement de travaux de réhabilitation et d’amélioration des logements. En outre, dans le cadre des investissements d’avenir, l’agence gère le fonds d’aide à la rénovation thermique des logements du parc privé (FART) et anime le programme « Habiter mieux » destiné à aider sur la période 2010-2017 les propriétaires occupants modestes de logements énergivores à mener à bien des travaux d’amélioration de la performance énergétique de leur logement. La Caisse de garantie du logement locatif social (CGLLS), soumise à la réglementation applicable aux institutions financières spécialisées, garantit les prêts de la Caisse des dépôts et consignations (CDC) consentis aux organismes constructeurs de logements locatifs sociaux. Elle accorde également des concours financiers aux organismes HLM pour prévenir leurs difficultés financières et pour les aider à assurer leur redressement ou leur réorganisation. Elle gère en outre un fonds de péréquation entre les organismes de logement social afin de contribuer au financement de la construction de logements locatifs sociaux dans les zones les plus tendues, par voie de fonds de concours vers le programme 135, ainsi qu’au financement de la rénovation urbaine. La CGLLS gère aussi le fonds national d’accompagnement vers et dans le logement (FNAVDL), créé par l’article 60 de la loi n° 2011-900 du 30 juillet 2011 de finances rectificative pour 2011 pour financer des actions d’accompagnement social et de gestion locative adaptée à destination des ménages ayant engagé une procédure dans le cadre du DALO. Elle gère enfin le fonds national de développement d'une offre de logements locatifs très sociaux (FNDOLLTS), créé par la loi du 18 janvier 2013 et alimenté par les pénalités versées par les communes ne respectant pas leurs obligations de production triennale de logements sociaux. Ce fonds est exclusivement destiné au financement de la réalisation de logements locatifs sociaux à destination des ménages très modestes. La Société du Grand Paris (SGP) a pour mission principale de « concevoir et d'élaborer le schéma d'ensemble et les projets d'infrastructures composant le réseau de transport public du Grand Paris et d'en assurer la réalisation », laquelle comprend la construction des lignes, la construction et l'aménagement des gares, l'acquisition des matériels roulants. L’établissement a également une mission d’assistance auprès du préfet de la région Ile-de-France pour la préparation et la conclusion des contrats de développement territorial (CDT). Il peut, en outre, dans les conditions définies par la loi, conduire des opérations d’aménagement et de construction.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 73 -->
 
 <!-- tableau id=p073-t153 pages=73 -->
 | RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
@@ -2020,7 +1952,6 @@ La mise en œuvre du programme, piloté par le directeur général de l’aména
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2049,7 +1980,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 75 -->
 
 Précisions méthodologiques
 
@@ -2060,7 +1990,6 @@ Sous-indicateur « Pression de la demande sur le logement social » Source des d
 En ce qui concerne le sous-indicateur sur la pression de la demande, comme prévu lors de la création de cet indicateur, les résultats s’améliorent compte tenu de la meilleure prise en compte des attributions dans le système. Cette tendance devrait se poursuivre en 2014. Le ratio, aujourd’hui surestimé, notamment en zone A, devrait donc encore légèrement diminuer. Cependant au-delà de cet effet, la baisse du ratio de pression de la demande dans les zones tendues devrait être relativement limitée sur le triennal, malgré le recentrage des aides sur les zones tendues depuis plusieurs années. En effet, compte tenu du délai entre les engagements des opérations de LLS et les mises en service, l'impact des financements des dernières années sur la pression de la demande sur le logement social en zone tendue ne devrait pas être significatif avant les années 2014-2015 et ce d’autant plus que les logements ainsi financés étaient des logements existants, généralement occupés, alors qu’en parallèle la demande ne cesse d’augmenter dans ces zones, impactant le ratio en sens inverse. La tendance baissière constatée permet d’envisager une continuité sur la cible 2015, compte tenu des éléments précités. S’agissant de l’indicateur relatif à la mobilité dans le parc social, la différence de mobilité entre zones tendues (A et B1) et zones détendues (B2, C) devrait se réduire dans les prochaines années sous l'effet de l’effort de recentrage des aides directes sur les zones les plus tendues depuis ces dernières années. La fluidité devrait se rééquilibrer à moyen terme sur l'ensemble des segments du marché, compte tenu du délai (de l’ordre de 4 ans) entre financement et mise en service d’un logement social. Ainsi, l’impact de la programmation sur la mobilité du parc en zone tendue ne pourra pas être significatif avant la fin de la période 2014-2015. La stabilité de la mobilité au niveau global (tous zonages confondus) à un niveau légèrement supérieur à 2012, traduit ainsi des évolutions opposées entre d’une part les zones les plus tendues  (en hausse du fait du recentrage des aides), et d’autre part les zones les plus détendues. Les perspectives d’évolution s’avèrent toutefois délicates à envisager au delà de la période 2013-2015, compte tenu d’une part, des difficultés à produire du logement social dans les zones les plus tendues où le foncier est rare et cher, et d’autre part, en raison du contexte économique et du vieillissement de la population qui peuvent avoir un impact significatif sur la demande.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux financés (en PLUS, PLAI) et agréés (en PLS) par zone
 
@@ -2095,7 +2024,6 @@ Après le renforcement très sensible du recentrage de la production de logement
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 77 -->
 
 Précisions méthodologiques
 
@@ -2110,14 +2038,12 @@ Sous-indicateur « Part des personnes logées parmi les personnes ayant déposé
 Depuis l’année 2012, on observe une recrudescence des recours (environ + 6% par an) alors que la tendance était à la stabilisation depuis 2009.  Ainsi, malgré l’augmentation du nombre de relogements, le dénominateur de l'indicateur a donc crû plus rapidement que le numérateur, ce qui explique la baisse de l’indicateur en 2012. Les efforts continus des services de l’État pour augmenter encore le relogement devraient permettre une amélioration, malgré des prévisions de recours toujours à la hausse. La cible 2015 est donc fixée au niveau de 2011, dans le but de parvenir à compenser la recrudescence des recours par davantage de relogements. Les cibles ultérieures sont amenées à croître.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### OBJECTIF n° 2 : Mieux répartir les logements sociaux au sein des agglomérations
 
 L’article 55 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi « SRU »), codifié aux articles L. 302-5 et suivants du code de la construction et de l’habitation, vise à promouvoir la mixité sociale au sein des agglomérations et établissements publics à coopération intercommunale (EPCI). C’est pourquoi la loi susvisée faisait obligation aux communes d’au moins 3 500 habitants (1 500 en Île-de-France) des agglomérations et EPCI de plus de 50 000 habitants comprenant au moins une commune de plus de 15 000 habitants, de disposer d’un seuil minimal de 20 % de logements sociaux. Ce taux légal de logements sociaux a été porté à 25 % par la loi n° 2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social, sauf pour certaines communes dont la situation ne justifie pas un effort de production supplémentaire et pour lesquelles le taux légal est maintenu à 20 %. Par ailleurs, l’application du taux légal de logements sociaux a été étendue par la même loi aux communes isolées hors EPCI ou agglomérations de plus de 15 000 habitants et en forte croissance démographique. Enfin, la loi du 18 janvier 2013 a fixé à 2025 l'échéance assignée aux communes pour atteindre le taux obligatoire de logements sociaux. Ainsi, ce nouveau taux à 25 % sera applicable à compter de 2014 (sur la base d’un inventaire des logements locatifs sociaux au 1er janvier 2013), les données correspondantes seront connues à compter de 2014. L’application de ces dispositions renforcées doit permettre d’augmenter l’offre locative sociale et d’en rééquilibrer la répartition entre les communes. Cet objectif doit conduire l’État et, depuis la loi du 13 août 2004 relative aux libertés et responsabilités locales, les collectivités locales à qui la compétence logement a été déléguée, à cibler prioritairement les financements apportés aux opérations situées dans les communes « déficitaires » dans l’exercice de programmation des aides au logement social. Il convient de souligner que la part des logements sociaux sur les communes soumises à l’article 55 de la loi SRU est restée relativement stable depuis 2001 puisqu’elle n’a augmenté que d’un point pour atteindre 14 % au 1er janvier 2012. Une des explications est l’augmentation parallèle des résidences principales qui vient diminuer la progression de la part des logements sociaux dans le parc de logements malgré les efforts engagés par les communes. Si l’effort, à l’échelle nationale, des communes pour construire plus de logements sociaux est certain, l’effort de production reste hétérogène suivant les communes, certaines d’entre elles ne respectant pas les objectifs de rattrapage que leur assigne la loi. C’est pour lutter contre cette hétérogénéité et inciter les communes insuffisamment mobilisées pour garantir la mixité sociale à leur échelle, que la loi du 18 janvier 2013 a renforcé les obligations de production de logement locatif social et durci les conditions de majoration des prélèvements des communes en état de carence qui ne respectent pas leurs objectifs de rattrapage triennaux.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 79 -->
 
 ### INDICATEUR 2.1 : Atteinte des objectifs de production de logements sociaux (LLS) dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi SRU)
 
@@ -2148,7 +2074,6 @@ Sous-indicateur 2.1.1 : « Pourcentage de logements locatifs sociaux financés d
 - Dénominateur : Nombre de résidence principales pour les communes soumises l’article 55 de la loi SRU.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2157,7 +2082,6 @@ S’agissant du financement des logements locatifs sociaux (sous-indicateur 2.1.
 La loi n°2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi « SRU ») a défini la notion de logement décent et fait de la lutte contre l’habitat indigne un objectif fort de la politique du logement. La loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et de la lutte contre les exclusions a précisé la définition juridique de l'habitat indigne et renforcé les dispositifs d'action de l'Anah. La lutte contre l‘habitat indigne est mise en œuvre grâce à l'articulation de procédures coercitives et d'actions incitatives : traitement de l’habitat insalubre ou dangereux et du risque de saturnisme infantile, mise en sécurité des équipements communs, amélioration de l'habitat très dégradé, lutte contre le surpeuplement accentué et les hôtels meublés vétustes que leurs services effectifs et leurs conditions d’occupation rendent indignes, réalisation de travaux d'office, actions foncières, etc. La prévention et le redressement des copropriétés dégradées constituent également un enjeu majeur de la politique d’amélioration du parc privé. Cette action suppose d’agir sur la gouvernance et la santé financière de ces ensembles, c’est notamment l’un des objectifs que se fixe le projet de loi pour l’accès au logement et un urbanisme rénové présenté le 26 juin 2013 devant le Conseil des ministres. Elle suppose également d’accompagner et d’aider les copropriétaires dans la réalisation des travaux nécessaires pour remédier aux dysfonctionnements et dégradations de leurs immeubles. Parmi les facteurs qui influent fortement sur les conditions de vie, la consommation énergétique et le confort thermique des logements sont également des enjeux essentiels pour les ménages, qui peinent parfois à payer leurs factures d’énergie. Le Gouvernement a ainsi décidé de faire de la lutte contre la précarité énergétique et de l’amélioration de la performance énergétique des logements l’une des priorités de sa politique d’amélioration du parc privé. Pour cette raison, le programme de rénovation énergétique de l’habitat prévu dans le plan d’investissement pour le logement présenté le 21 mars 2013 par le Président de la République devra permettre la rénovation thermique annuelle de 500 000 logements, dont 380 000 logements privés. Enfin, le vieillissement de la population constitue également un facteur déterminant à prendre en compte dans la détermination des besoins d’amélioration de l’habitat privé. Afin de prévenir la perte d’autonomie, l’adaptation des logements au vieillissement et au handicap est une priorité du Gouvernement. En diminuant le coût des travaux restant à la charge des propriétaires, les aides accordées par l’Agence nationale de l'habitat (Anah) aux propriétaires occupants, aux bailleurs et aux syndicats de copropriété jouent un rôle déterminant dans la décision de réaliser les travaux. L’articulation avec les collectivités territoriales est aussi fondamentale, compte tenu de l’importance des moyens financiers qu’elles apportent en complément de ceux de l’Anah et de l’intervention de leurs services sociaux et/ou de santé.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 81 -->
 
 La lutte contre l’habitat indigne et le redressement des copropriétés dégradées, la lutte contre la précarité énergétique, et l’adaptation des logements privés à l’âge et au handicap, font partie des priorités de l’Anah, ce qui justifie en conséquence un ciblage de la part des aides qui y sont consacrées.
 
@@ -2179,7 +2103,6 @@ Précisions méthodologiques
 N.B. : Les indicateurs ont été ajustés pour le PLF 2014. Les valeurs de l’indicateur ont été renseignées suivant cet ajustement. Sous-indicateur « Nombre total de logements aidés par l’Anah  » Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre) Mode de calcul : Nombre total de logements aidés par l’Anah = Total annuel du nombre de logements aidés par l’Anah (hors RHI) Sous-indicateur «Taux de logements aidés par l’Anah en faveur de la lutte contre l’habitat indigne» Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : N1/N2 (hors RHI) N1 : nombre de logements subventionnés par l'Anah en faveur de la lutte contre l’habitat indigne (hors RHI) N2 : nombre total de logements aidés par l'Anah tous travaux confondus  (hors RHI) Calcul avec le nouvel indicateur : y compris « Très dégradés » en 2013 Sous-indicateur «Taux de logements aidés par l’Anah en vue d’une adaptation aux besoins des personnes âgées ou handicapées » Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : N1/N2 N1 : nombre de logements subventionnés par l'Anah en vue d'une adaptation aux besoins des personnes âgées ou handicapées N2 : nombre total de logements aidés par l'Anah tous travaux confondus Sous-indicateur « Taux de logements aidés par l’Anah dans le cadre de la lutte contre la précarité énergétique » Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : N1/N2 N1 : nombre de logements aidés par l'Anah dans le cadre de la lutte contre la précarité énergétique N2 : nombre total de logements aidés par l'Anah tous travaux confondus Le nombre de logements aidés par l’Anah dans le cadre de la lutte contre la précarité énergétique désigne ici les logements dont le programme de travaux aidés comportait une thématique énergie spécifique, hors travaux de lutte contre l’habitat indigne ou très dégradé. Par conséquent, jusqu’en 2012 inclus, ces travaux ont uniquement concerné des logements de propriétaires occupants dont ils ont permis une amélioration de la performance énergétique de 25 % au moins (en moyenne le gain énergétique réalisé est de 38 %). A partir de 2013, le nombre de logements relatifs aux catégories « propriétaires bailleurs » et « aides aux syndicats » seront également comptabilisés dans l’indicateur lorsque le gain énergétique atteint sera supérieur à 35 %. Les prestations d’ingénierie n’ont été prises en compte ni pour le nombre de logements aidés par l’Anah dans le cadre de la lutte contre la précarité énergétique, ni pour le nombre total de logements aidés par l’Anah.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2188,7 +2111,6 @@ Les adaptations décidées en 2011 et 2013 du régime d’aides mis en œuvre pa
 [^6]: 6 Les évolutions prises par le conseil d’administration lors de la séance du 13.03.2013 et le doublement de la prime FART applicable depuis le 12.07.2013 sont des facteurs d’accélération du programme qui devrait permettre d’atteindre en 2013 un résultat de l’ordre de l’objectif de 22 000 logements pour les propriétaires occupants. 7 L’objectif en 2015 est de réaliser 50 000 logements.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 83 -->
 
 ### INDICATEUR 3.2 : Pourcentage des subventions accordées par l’Anah en fonction des principales priorités
 
@@ -2209,7 +2131,6 @@ Précisions méthodologiques
 Sous-indicateur « Montant total des subventions accordées par l’Anah tous travaux confondus (hors humanisation, ingénierie et RHI) » Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : Montant total des subventions accordées par l’Anah tous travaux confondus (hors humanisation, ingénierie et RHI) Certains dossiers peuvent faire l’objet de plusieurs types d’intervention. Par conséquent, le total des indicateurs peut dépasser 100%. Sous-indicateur « Pourcentage des subventions accordées par l’Anah en faveur de la lutte contre l’habitat indigne» Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : N1/N2 N1 : montant des subventions accordées par l’Anah pour des travaux permettant d’améliorer l’habitat privé en matière de lutte contre l’insalubrité, le péril et le saturnisme, ainsi qu’à titre préventif, de l'habitat privé très dégradé. N2 : montant total des subventions accordées par l’Anah tous travaux confondus (hors RHI, ingénierie, humanisation) Sous-indicateur « Pourcentage des subventions accordées par l’Anah en vue d’une adaptation aux besoins des personnes âgées ou handicapées» Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : N1/N2 N1 : montant des subventions accordées par l'Anah en vue d'une adaptation des logements aux besoins des personnes âgées ou handicapées N2 : montant total des aides de l'Anah tous travaux confondus (hors RHI, humanisation, ingénierie) Sous-indicateur « Pourcentage des subventions accordées par l’Anah dans le cadre de la lutte contre la précarité énergétique» Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : N1/N2 N1 : montant des subventions accordées par l'Anah dans le cadre de la lutte contre la précarité énergétique N2 : montant des aides de l'Anah tous travaux confondus (hors RHI, Fonds d’humanisation, Ingénierie) Sous-indicateur «  Pourcentage des subventions accordées par l’Anah pour l’amélioration des copropriétés en difficulté et dégradées» Source des données : Les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. (Tableau de bord sous Infocentre). Les prévisionnels sont issus des projections du budget triennal de l’Anah. Mode de calcul : N1/N2 (y compris LHI et précarité énergétique) N1 : montant des subventions accordées par l’Anah pour des travaux permettant l’amélioration des parties communes de copropriétés en difficulté et copropriétés dégradées (incluant habitat indigne et très dégradé et amélioration énergétique). N2 : montant total des subventions accordées par l’Anah tous travaux confondus (hors RHI, humanisation, ingénierie)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2220,7 +2141,6 @@ Il convient cependant de constater que nombre de collectivités locales ont main
 Cet objectif vise à rendre compte de la politique menée en matière d’accession sociale à la propriété afin que les ménages, en particulier ceux des classes modestes et moyennes, puissent avoir le choix, s’ils le souhaitent, d’accéder à la propriété. Elle s’appuie, pour l’essentiel, sur la mise en place d’outils juridiques et/ou financiers propres à lever les obstacles qui empêchent ces ménages d’acquérir leur résidence principale. Le « prêt à taux zéro + » (PTZ+) en est le dispositif central. En majorant l’aide de l’État pour les ménages aux revenus modestes et moyens, d’une part, et dans les zones caractérisées par une tension du marché immobilier, d’autre part, le PTZ+ a pour objectif d’aider les ménages pour lesquels l’aide publique s’avère décisive pour concrétiser leur projet de première accession à la propriété. L’indicateur 4.1, qui mesure la part des ménages primo-accédants rapportée au total des accédants, rend compte des effets de cette politique de l’État visant à élargir le choix des ménages dans leur parcours résidentiel. L’indicateur 4.2, qui mesure le pourcentage des bénéficiaires du PTZ+ par catégorie de revenus, permet de s’assurer que cette aide privilégie les accédants à revenus modestes ou moyens, pour lesquels le PTZ+ constitue une aide décisive.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 85 -->
 
 ### INDICATEUR 4.1 : Part des ménages primo-accédants sur le total des accédants
 
@@ -2260,7 +2180,6 @@ Source de données : Ministère de l'égalité des territoires et du logement / 
 - revenus compris dans la tranche 1, pour les revenus « modestes » - revenus compris dans les tranches 2 à 5, pour les revenus « moyens » L’indicateur a été modifié au PAP 2014 et la tranche 6 correspondant aux revenus « élevés » a été supprimée. En 2011, les revenus n’étant pas plafonnés pour l’éligibilité au PTZ+, et les revenus élevés étaient représentés par la tranche 6 (ainsi que les revenus supérieurs aux plafonds). En 2012, les revenus élevés étaient représentés par la tranche 6, dont le seuil supérieur constituait le plafond de ressources du dispositif. Les objectifs ont été renseignés jusqu’en 2015, même s’il convient de noter qu’en application de l’article 90 de la loi de finances initiale pour 2011, le PTZ+ devrait s’éteindre le 31 décembre 2014. Pour assurer la continuité des séries, la répartition des bénéficiaires par tranche est présentée au vu de la définition des tranches pour l’année 2013. Par ailleurs, seules les opérations dans le neuf sont comptabilisées.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2280,7 +2199,6 @@ Promouvoir le développement durable devient aujourd’hui un objectif majeur à
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 87 -->
 
 Précisions méthodologiques
 
@@ -2301,7 +2219,6 @@ Dans le respect des compétences des collectivités territoriales, l’État vei
 La maîtrise du développement urbain repose en premier lieu sur les documents de planification territoriaux. En particulier, l’élaboration des schémas de cohérence territoriale (SCoT) à la bonne échelle territoriale traduit le dynamisme des politiques locales relatives à l’aménagement et au développement durable, et l’engagement soutenu des services de l’État dans ce sens. Elle est un enjeu particulièrement important pour l’État sur les zones littorales. De même, la constitution de pôles de développement urbain sur des sites stratégiques (grandes opérations d’urbanisme) est un enjeu économique et social pour le rayonnement national et européen ou la constitution des grandes métropoles. Grâce à la mobilisation d’établissements publics d’aménagement de caractère national, l’intervention de l’État, dans un cadre partenarial établi avec les collectivités territoriales concernées, a un effet de levier important sur les investisseurs privés. En particulier, cet effet de levier doit se traduire par la création d’emplois et la production significative de logements, facteurs clefs de développement des territoires concernés. Les critères d’évaluation de la performance de la dépense publique sont déclinés, en termes d’objectifs, sur chacun des sites, en les modulant selon les enjeux qui s’y attachent.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 6.1 : Indice de maîtrise spatiale du développement urbain
 
@@ -2343,14 +2260,12 @@ Source des données : Ministère de l'égalité des territoires et du logement /
 DOM). Pour les DOM où il n’y a pas d’aire urbaine, ce sont directement les unités urbaines de plus de 50 000 habitants qui sont prises en compte. Une modification du mode de calcul aurait dû intervenir dès 2010, la loi SRU prévoyant que les schémas directeurs non révisés et remplacés à la date du 14 décembre 2010 seraient caducs. La loi portant engagement national pour l’environnement du 12 juillet 2010 dite Grenelle 2 a reporté au 1er janvier 2013 la date de caducité si l’établissement public compétent a tenu le débat relatif aux orientations du projet d’aménagement et de développement durable (PADD). La base de calcul a été modifiée par la caducité de certains schémas directeurs au 31 décembre 2010 et par l’actualisation de la liste des communes périurbaines par l’INSEE.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 89 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Tous deux complémentaires, ces sous-indicateurs mesurent le taux de couverture des zones urbaines, notamment littorales, par les documents d’urbanisme (SCoT et schémas directeurs en vigueur), ces derniers étant considérés comme les plus à même de faire prendre les bonnes décisions en matière d’aménagement durable et de mise en place des politiques, notamment en matière de logement, d’environnement ou de transports. Les territoires concernés par une façade littorale sont considérés comme des territoires « à enjeux » au sens de la loi relative à la solidarité et au renouvellement urbains (SRU) du 13 décembre 2000 qui incite très fortement à couvrir ces zones par des documents de planification. Les prévisions pour 2013 ont été actualisées compte tenu de la réforme de l’intercommunalité.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 91 -->
 
 ### INDICATEUR 6.3 : Capacité d’accueil salariés et habitants sur les pôles de développement urbain d’intérêt national
 
@@ -2378,7 +2293,6 @@ Les objectifs fixés aux grandes opérations d’urbanisme (GOU) et aux établis
 Le périmètre concerné porte sur les 221 communes relevant en tout ou partie des 13 pôles actuellement existants (y.c. Alzette - Belval créé en 2012 mais désormais hors Nord-Isère dont l’EPA a été dissous fin 2011). Pour les prévisions, le nombre de logements de l’année (N+1) est estimé en multipliant le nombre de logements de l’année N par le taux d’évolution constaté entre l’année N et l’année (N-1). En s’étalonnant à 1 000 habitants, ce sous-indicateur doit permettre d’éliminer l’impact des changements de périmètres des GOU et donc de comparer les résultats d’une année sur l’autre. L’année 2012 a été très particulière sur le plan de la commercialisation des charges foncières de logements puisqu’à partir du mois de septembre les ventes ont fortement diminué. L’effet de report annuel est donc particulièrement fort sur cette année-là et conduit à relativiser fortement le taux de croissance entre les logements autorisés en 2011 et en 2012. Cette atonie du marché du logement est donc anticipée comme particulièrement forte en 2013, et perdure de manière atténuée en 2014.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### OBJECTIF n° 7 : Assurer aux usagers et aux collectivités locales, un service de qualité en privilégiant l’assistance à maîtrise d’ouvrage et l’aide aux petites communes
 
@@ -2412,12 +2326,10 @@ Sous-indicateur  « Indicateur de respect des délais » Source des données : M
 S’agissant de l’indicateur de respect des délais, celui-ci, conforme à la réforme de l’application du droit des sols entrée en vigueur en octobre 2007, permet d’apprécier la qualité du travail des services de l’État. Il présente le pourcentage de dossiers (permis de construire, permis de démolir, permis d’aménager) pour lesquels l’instruction permet de proposer une décision sept jours avant la date limite d’instruction. Ce délai de sept jours permet l’envoi du projet au service compétent en urbanisme, la réception et la présentation pour signature à l’autorité compétente (le maire ou le président de l’EPCI) avant la date limite d’instruction. Il correspond au délai que l’administration s’impose à elle-même pour assurer le respect des délais garantis dans la lettre de premier mois.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 93 -->
 
 Sur l’ensemble du territoire, les services instructeurs de l’État maintiennent un haut niveau de qualité de service : 92 % des demandes d’autorisation sont instruites sept jours avant la date limite d’instruction. Un certain nombre de projets de décisions sont transmis avant la date limite d’instruction (DLI) mais entre 7 et 3 jours avant la DLI et sont donc dans les 8 % restants. Le taux « cible » de 92 % semble être une cible ambitieuse. L’indicateur de sécurité juridique calcule le pourcentage de décisions d’annulation et donnant acte d’un désistement, prononcées par les tribunaux administratifs, pour les autorisations instruites par les services déconcentrés de l’Etat et ayant fait l’objet d’un recours pour excès de pouvoir. Le pourcentage correspond au nombre d'annulations rapporté au nombre de décisions et de désistements pris la même année par le juge. Les annulations de l’année N correspondent à des recours déposés au préalable, en moyenne l’année N-1. En cas d’appel, les décisions du tribunal ne sont pas définitives. Le taux est à interpréter avec prudence compte tenu du décalage dans le temps des affaires jugées. L’intérêt de comparer le nombre d’annulations par rapport au nombre de jugements et désistements est de détecter un taux d’annulation qui révélerait un problème contentieux conjoncturel ou structurel. La cible fixée jusqu’à 2015 est de ne pas dépasser 25 % d’annulations. Le mode de calcul de l’indicateur prend en compte la totalité des actes et non les seuls permis de construire.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2454,7 +2366,6 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 95 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2489,7 +2400,6 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p096-t237 pages=96 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2511,7 +2421,6 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 97 -->
 
 ### DÉPENSES FISCALES8
 
@@ -2752,15 +2661,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 97 -->
 
 [^8]: 8 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p102-t510 pages=102 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
@@ -2782,7 +2688,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^9]: 9 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 103 -->
 
 <!-- tableau id=p103-t137 pages=103 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
@@ -2819,7 +2724,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2843,7 +2747,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Les crédits inscrits au programme 135 diminuent par rapport à la LFI 2013, sur l’ensemble des actions, afin de contribuer à l’effort de redressement des finances publiques. Concernant les aides financières en faveur du développement et de l’amélioration du parc locatif social, dites « aides à la pierre », les autorisations d’engagement diminuent de 50 M€, passant de 498 à 450 M€. La forte diminution des crédits de paiement (-155 M€ en crédits budgétaires) sera compensée par le rattachement, par voie de fonds de concours du fonds mentionné à l’article L. 452-1-1 du code de la construction et de l’habitation, de crédits à hauteur de +173 M€ permettant de couvrir les besoins projetés en 2014, soit 443 M€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 105 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2912,7 +2815,6 @@ De manière complémentaire, les actions en faveur de l’accueil des gens du vo
 L’essentiel des autres crédits (moyens de fonctionnement notamment) font en revanche l’objet d’une inscription en AE=CP, mais peuvent contribuer à la marge aux engagements non couverts par des paiements.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2942,7 +2844,6 @@ Les aides financières en faveur du développement et de l’amélioration du pa
 - aides d’Action logement, dont le volume exceptionnel d’équivalent subvention au logement social en 2013 sera reconduit en 2014, soit 950 M€. En outre, la loi n°2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social a institué, aux articles L. 302-9-3 et L. 302-9-4 du code de la construction et de l’habitation, le Fonds national de développement d’une offre de logements locatifs très sociaux (FNDOLLTS). Ce fonds est alimenté par la majoration des prélèvements effectués sur les budgets des communes n’ayant pas atteint sur leurs territoires le taux légal de logements sociaux en application des dispositions des articles L.302-5 et suivants du code précité. Il sera destiné à financer par voie de fonds de concours, en complément des financements apportés directement par le programme 135, des logements locatifs sociaux à loyers maîtrisés pour des ménages cumulant des difficultés financières et d’insertion sociale. Il est prévu un abondement à hauteur de 8 M€ en 2014.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 107 -->
 
 Les principaux organismes éligibles aux subventions de l'État sont les organismes d’HLM et les sociétés d'économie mixte (SEM) de construction. Des associations agréées peuvent également assurer la maîtrise d'ouvrage d’opérations très sociales, financées à l’aide du PLAI. Les collectivités locales peuvent enfin, notamment en cas de carence d'autres opérateurs, prendre en charge la réhabilitation ou l'acquisition-amélioration de logements existants ainsi que la construction de logements très sociaux. Sur cette enveloppe est également imputé, pour une faible partie, des dépenses liées au fonctionnement du système national d’enregistrement de la demande locative sociale, créé par la loi n° 2009-323 du 25 mars 2009, dit « numéro unique ». Cette enveloppe correspond aux dépenses relatives à la maîtrise d’œuvre d’utilité sociale (MOUS) dans le cadre des actions d’accompagnement de mise en place des fichiers et à la gestion du fichier unique de la demande à travers notamment la prise en charge de l’envoi des courriers simples et recommandés concernant les renouvellements de demandes de logement social, les actions d’accompagnement nationales et les développements du système informatique. Il faut cependant noter que le ministère a engagé plusieurs actions en 2012/2013 visant à baisser ces coûts d’accompagnement à l’horizon 2015, par notamment :
 
@@ -2957,7 +2858,6 @@ Les principaux organismes éligibles aux subventions de l'État sont les organis
 La loi n° 2000-614 du 5 juillet 2000 relative à l'accueil et à l'habitat des gens du voyage a prévu l’élaboration, dans chaque département, d’un schéma départemental pour l’accueil des gens du voyage. Dans ce cadre, des subventions sont accordées par l’État aux collectivités territoriales (communes et EPCI compétents) pour la réalisation ou la réhabilitation d'aires d'accueil des gens du voyage et pour la réalisation d’aires de grand passage. Fin 2012, 69 % des places en aires d’accueil prescrites dans ces schémas ont été financées. Ces schémas doivent être révisés tous les six ans à compter de leur publication. Au 1er juillet 2013, deux départements n'avaient pas encore engagé la révision de leur schéma départemental. Par ailleurs, 60 départements avaient déjà approuvé leur schéma révisé, les autres prévoyant de l’approuver fin 2013. Dans le cadre de la révision des schémas départementaux, l’État continue d’apporter son soutien aux collectivités qui n’étaient pas inscrites dans les précédents schémas (population insuffisante ou absence de besoin alors) afin de réaliser des aires d'accueil et des aires de grand passage destinées à répondre aux besoins de déplacement des gens du voyage en grands groupes. Il peut également financer l’aménagement de terrains dits familiaux destinés à accueillir les gens du voyage en voie de sédentarisation. En complément de ce dispositif, l’État participe également au financement des dépenses de fonctionnement de ces aires d’accueil (aide au logement temporaire) dont les crédits figurent au sein du programme 177 « Prévention de l’exclusion et insertion des personnes vulnérables » de la présente mission.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p108-t149 pages=108 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2977,7 +2877,6 @@ La loi n° 2000-614 du 5 juillet 2000 relative à l'accueil et à l'habitat des 
 En 2014, la production de 150 000 logements locatifs sociaux devrait être financée, se décomposant en 33 000 prêts locatifs aidés d’intégration (PLAI), 69 000 prêts locatifs à usage social (PLUS) et 48 000 prêts locatifs sociaux (PLS). Les objectifs en faveur du développement de l’offre nouvelle, identiques par rapport à ceux fixés pour l’année 2013, sont très élevés au regard des réalisations des années antérieures (+46 % par rapport aux résultats obtenus en 2012). Ces objectifs s’accompagnent d’un fléchage social fort ainsi que d’un fléchage territorial permettant de mieux adapter l’offre à la demande. L’effort en faveur des ménages modestes prendra notamment la forme de solutions en matière de logement intermédiaire entre hébergement et logement autonome. Pour accompagner ces publics, les actions d’accompagnement et d’ingénierie sociale dans le cadre de maîtrises d’œuvre urbaines et sociales (MOUS) permettront une plus grande efficacité dans la prise en charge des personnes. Les PLAI répondent à des besoins spécifiques qui mobilisent des subventions publiques d’un montant en général plus élevé que la moyenne observée pour les logements ordinaires (PLUS et a fortiori PLS). À titre d’exemple, les restructurations lourdes de foyers de travailleurs migrants (FTM) ou encore les nouvelles structures d’hébergement, créées dans le cadre du plan d’humanisation des centres d’hébergement, sont financées en PLAI ou en « produit spécifique hébergement » (assimilé au PLAI). La rénovation des centres d’hébergement existants, menée dans le cadre du plan d’humanisation, est quant à elle financée par l’Anah. Il en est fait mention dans la partie « Opérateurs » du présent document. Par ailleurs, l’effort de recentrage de la construction vers les zones les plus tendues du territoire, là où le déséquilibre du marché du logement est le plus fort, est maintenu. Afin de continuer à favoriser cette territorialisation, la ligne « surcharge foncière » a vocation à permettre l’équilibre des opérations pour compenser le coût du foncier sur les territoires les plus tendus, et reste en 2014 à un niveau très significatif (de près de 42 % supérieure au réalisé 2012). Ce recentrage est effectué hors établissements pour personnes âgées et handicapées puisque ces établissements répondent à des problématiques spécifiques, différentes de celles du logement social classique, et qu’ils doivent continuer à pouvoir être agréés en zone détendue. Enfin, la production sera également réorientée afin de s’adapter aux évolutions de la société française, en termes de nombre de pièces notamment. La mise en œuvre du numéro unique d’enregistrement de la demande locative sociale permet aujourd’hui de connaître plus précisément le profil des demandeurs de logements sociaux et donc d’affiner l’adaptation de l’offre à la demande. Comme pour les PLAI et les PLUS, les objectifs PLS seront également maintenus en 2014 : ce produit indispensable permet en effet de développer, outre une offre nouvelle de logements ordinaires à des loyers très en-deçà du marché en zone très tendue, une offre pour des besoins spécifiques tels les établissements pour personnes âgées ou handicapées et les logements étudiants (en lien avec le plan quinquennal du Ministère de l’enseignement supérieur et de la recherche qui prévoit 40 000 logements étudiants supplémentaires).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 109 -->
 
 Enfin, sont prévues des interventions en matière de démolition de logements sociaux (1 000 logements concernés), qui viennent en complément de celles financées par l’ANRU dans le cadre de la rénovation urbaine. Les coûts de ces interventions restent maîtrisés, le développement de l’offre nouvelle étant privilégié. Le tableau suivant reprend de manière synthétique la décomposition des 450 M€ d’AE prévus pour 2014
 
@@ -3017,7 +2916,6 @@ En 2014, afin de poursuivre la politique d’accueil des gens du voyages et de v
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Sur les 5 M€ d’AE prévus pour 2014, 1,5 M€ d’engagements (soit 30 %) devrait donner lieu à des mandatements dès 2014. Le solde des engagements, soit 3,5 M€, donnera lieu à des mandatements ultérieurs. Sur les 12 M€ prévus en CP, ce sont donc 10,5 M€ qui sont consacrés au mandatement d’engagements antérieurs.
 
@@ -3052,7 +2950,6 @@ Cette action retrace les crédits budgétaires relatifs à la politique de souti
 - le prêt social de location-accession (PSLA), qui est dédié au financement des opérations de location-accession (soutenu notamment par une dépense fiscale rattachée à ce même programme) ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 111 -->
 
 - la TVA à taux réduit applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine (dépense fiscale rattachée au programme 147 « Politique de la ville » de la présente mission). Le projet de loi de finances pour 2014 prévoit que la TVA à taux réduit s’applique désormais à un périmètre de 300 mètres autour des zones de rénovation urbaine ;
 
@@ -3084,7 +2981,6 @@ La dotation prévue en 2014 pour ces commissions de gestion de la SGFGAS s’él
 L’habitat indigne recouvre, selon les termes de la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l'exclusion, « les locaux et installations utilisés aux fins d’habitation et impropres par nature à cet usage ainsi que les logements dont l’état, ou celui du bâtiment dans lequel ils sont situés, expose les occupants à des risques manifestes pouvant porter atteinte à leur sécurité physique ou à leur santé ». D’un point de vue opérationnel, ce champ englobe notamment toutes les situations dont le traitement relève des pouvoirs de police exercés par les maires et les préfets au titre de la salubrité et de la sécurité (toutes les formes d’insalubrité, risque plomb, péril, sécurité des hôtels meublés et des équipements communs, etc.). L’Anah finance désormais l’essentiel des interventions publiques nationales dans ce domaine (voir partie « Opérateurs » ») visant, en amont des procédures coercitives, à inciter les propriétaires à réaliser les travaux permettant de sortir les logements d’une situation d’indignité. Toutefois, les activités relatives à l’exercice de la compétence de l’État en matière de mise en œuvre des pouvoirs de police du préfet (lutte contre le saturnisme et l’habitat insalubre essentiellement) restent à la charge de l’État. Ce sont ces dépenses qui sont retracées au sein de la présente action. Les logements concernés sont principalement situés à Paris et en proche banlieue, mais également dans les agglomérations marseillaise, lyonnaise et lilloise.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p112-t149 pages=112 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3109,7 +3005,6 @@ Les diagnostics et contrôles réalisés au titre de la lutte contre le risque p
 En matière de lutte contre l’insalubrité, la durée moyenne d’hébergement variant entre 2 à 8 mois, le coût de ces mesures peut être estimé à 7 000 € par ménage. Pour le risque plomb, les travaux ne sont généralement pas réalisés en site occupé et nécessitent donc d’héberger temporairement les familles pendant la durée de l’opération. Le coût de cet hébergement est estimé à 1 000 € par famille Les autres mesures : 0,59 M€ Il s’agit d’actions à mettre en œuvre aux différents stades de la procédure, telles que les prestations d'accompagnement social et juridique des ménages, de conditions de sécurité pour les occupants, les frais de prestations juridiques et d’actes administratifs relatifs à la conservation des hypothèques.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 113 -->
 
 <!-- tableau id=p113-t143 pages=113 -->
 - **Titre** : Le tableau suivant récapitule les objectifs et coûts prévisionnels en AE=CP pour 2013 :
@@ -3157,7 +3052,6 @@ Dans le domaine de l’habitat, peuvent être sources de frais de contentieux:
 - l’application des réglementations en vigueur dans le domaine de l’habitat.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 L’application des mesures de la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable (DALO) conduit à des condamnations pécuniaires de l’État essentiellement au titre du recours contentieux spécifique prévu à l’article L 441-2-3 ouvert depuis le 1er décembre 2008. La dotation prévue en 2014 pour faire face aux condamnations est de 34,3 M€ dont 2,4 M€ au titre des frais irrépétibles. Ces montants tiennent compte du décalage entre le prononcé du jugement par le juge et la liquidation des astreintes. Les autres contentieux génèrent, le plus souvent, peu de dépenses contentieuses. L’évaluation du risque sur ces contentieux conduit à retenir une dotation à 0,7 M€.
 
@@ -3192,7 +3086,6 @@ Le programme d’études concernera notamment la mise en œuvre des objectifs de
 Il sera complété par des actions menées par le Plan Urbanisme, Construction, Architecture (PUCA – service à vocation interministérielle), afin de développer des programmes de recherche incitative, de recherche-action, d’expérimentation. Il apporte son soutien à l’innovation et à la valorisation scientifique et technique sur la construction durable, l’aménagement de la ville et des quartiers, l’architecture et la cohésion sociale globale. Les programmes et actions 2013-2015 seront regroupés, comme en 2013, en deux plans d’action : « Bâtiment durable » et « territoires accessibles ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 115 -->
 
 ### Observatoires du logement : 5 M€ en AE = CP
 
@@ -3232,7 +3125,6 @@ Cette action regroupe les crédits budgétaires qui concourent globalement à la
 - des activités de formation continue des agents, notamment des agents des services déconcentrés avec les frais de déplacement. L’action regroupe également, pour 2014, les dotations relatives à la mission interministérielle d'inspection du logement social (Miilos), au haut comité pour le logement des personnes défavorisées (HCLPD) et, en partie, à la délégation interministérielle pour l’hébergement et l’accès au logement (DIHAL) des personnes sans abri ou mal logées.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p116-t149 pages=116 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3259,7 +3151,6 @@ La dotation sera consacrée à des actions d’information et de sensibilisation
 Le programme national de formation à destination des services déconcentrés est défini suivant les orientations de la DGALN en matière de développement des compétences pour les agents des services déconcentrés. Les centres de valorisation des ressources humaines (CVRH), regroupés au sein d’un service à compétence nationale, le centre ministériel de valorisation des ressources humaines (CMVRH), assurent la maîtrise d’œuvre des formations programmées. En ce qui concerne le logement, l’exercice 2014 se déroulera dans la continuité des exercices précédents, à savoir la poursuite de l’adaptation des compétences des agents aux modifications institutionnelles et réglementaires intervenues dans le domaine du logement et de la rénovation urbaine, mais aussi l’amélioration des compétences en matière de contractualisation et de mobilisation pour le logement et la lutte contre l'exclusion. Le parcours de professionnalisation autour de la lutte contre le logement indigne, prévu en 2013, devrait être mis en place en 2014. Enfin, les enjeux du développement durable en matière de construction continueront à être pris en compte dans le programme de formation. Par exemple, le parcours de professionnalisation « bâtiment durable » sera doublé d’un parcours « contrôle des règles de construction ».
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 117 -->
 
 S’agissant de l’aménagement et de l’urbanisme, le parcours de formation « planification de l’urbanisme », dont la partie « fondamentaux de la planification de l’urbanisme » a été lancée en 2013, sera complété par des modules spécifiques en 2014. Un parcours « aménagement durable » sera mis en œuvre afin de permettre aux agents concernés de maîtriser les réglementations et d’adopter les postures nouvelles en tant que représentant de l’État. Enfin, un parcours de professionnalisation sera développé en direction des agents de la filière ADS, dont les missions sont recentrées (instruction des permis État, fiscalité de l’urbanisme, conseil amont et expertise…). De même, un dispositif d’appui à la nouvelle filière du conseil aux territoires sera mis en œuvre, alliant actions de formation et animation de réseaux.
 
@@ -3280,7 +3171,6 @@ Cette dotation financera les diverses applications informatiques permettant de d
 - le répertoire du parc locatif social (RPLS), qui recense les logements constituant le parc locatif social, devrait évoluer pour intégrer des données supplémentaires, afin de permettre notamment une meilleure mobilisation du contingent réservé de l'État (contingent préfectoral) ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - le système de gestion des aides à la pierre (GALION) devrait voir sa fonctionnalité permettant aux organismes de logement social de déposer, en ligne, une demande de financement, actuellement expérimentée en Pays de la Loire, étendue au reste du territoire national, après une extension du territoire d'expérimentation ;
 
@@ -3316,7 +3206,6 @@ Cette action rassemble les crédits relatifs aux :
 - architectes-conseils et paysagistes-conseils missionnés pour apporter conseil et expertise sur les projets d’architecture et d’urbanisme les plus importants et les plus complexes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 119 -->
 
 Les crédits de cette action participent également à l’intervention directe de l’État à travers les grandes opérations d’urbanisme en cours (villes nouvelles de Sénart et Marne-la-Vallée, La Défense-Seine Arche, Euroméditerranée, Mantois-Seine-Aval et Plaine de France), ainsi qu’aux opérations d’intérêt national engagées plus récemment à Saint-Étienne, Orly-Rungis-Seine-Amont, Nice-Plaine du Var, Saclay, Bordeaux ou Alzette-Belval, toutes créées depuis 2007. Ces interventions sont intégrées dans les contrats de projets État-Région (CPER) 2007-2013 ou dans des protocoles financiers ad hoc, pour les opérations décidées postérieurement à 2007. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3343,7 +3232,6 @@ Les besoins à satisfaire varient en fonction des régions et de la complexité 
 Des efforts sont déployés par l’État pour promouvoir une planification stratégique de qualité sur l’ensemble du territoire national et aboutir à une nouvelle génération de documents de planification (SCoT, PLUi) qui prennent en compte les enjeux de développement durable, si possible à une échelle intercommunale.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Pour accompagner les collectivités compétentes dans l’émergence en 2014 de SCoT ruraux et de PLUi, l’action de l’État s’appuie notamment sur la mise en place d’un club des PLUi. Cette action se traduit par l’animation d’un réseau qui regroupe l’ensemble des EPCI se lançant dans l’élaboration d’un PLUi ainsi que les lauréats de l’appel à projets que l’État conduit depuis quatre ans et qui sera prolongé et renouvelé dans le cadre des deux prochaines années. Dans ce cadre, l’État finance des actions de mutualisation des pratiques, des outils de partage de la connaissance (site Intranet), des sessions de formations, des groupes de travail de type juridique, financier ou thématique, des séminaires ou des rencontres d’experts. Cette promotion des PLUi est d’autant plus d’actualité qu’avec le projet de loi ALUR, les PLUi devraient devenir les documents de planification de référence. Des crédits sont par ailleurs prévus pour financer des actions d’accompagnement des collectivités dans leur démarche d’élaboration des documents de planification territoriale, en particulier les PLUi ou les SCoT (notamment en milieu rural). Dans le cadre d’appels à projets, l’État soutient des démarches volontaires d’EPCI en finançant les études et les procédures au travers de subventions :
 
@@ -3358,7 +3246,6 @@ Le plan « ville durable » constitue l’une des priorités du ministère pour 
 - de mettre en place de façon opérationnelle l’évaluation des opérations labellisées afin d’en mesurer l’impact sur les enjeux internationaux, notamment sur la lutte contre le changement climatique, et nationaux, comme la construction de 500 000 logements par an et la redynamisation économique des territoires français, y compris outre-mer. Les remontées d’informations viendront alimenter un observatoire de la ville durable et permettront de préparer la conférence internationale sur l’environnement prévue en France en 2015 ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 121 -->
 
 - d’animer de façon dynamique le club national EcoQuartier lancé en décembre 2009, par le biais de journées de formation ou de sensibilisation sur des thèmes prégnants, le comité des partenaires, garant de la diffusion, de l’appropriation et de la cohérence de la démarche avec les politiques et les outils des acteurs de la ville et de l’aménagement durables et le comité scientifique, garant de la pertinence et de la validité scientifique de la démarche avec les domaines de recherche de l’urbain ;
 
@@ -3373,7 +3260,6 @@ Les agences d’urbanisme permettent à l’État de disposer d’une part d’u
 Dans le cadre des CPER 2007-2013, l’engagement de l’État s’élève, après révision à mi-parcours, à 184 M€ en Île-de-France, 44 M€ en Rhône-Alpes, 19,7 M€ en PACA, 0,9 M€ en Languedoc-Roussillon et 0,5 M€ en Bourgogne, soit un engagement total de 249,1 M€. Les crédits engagés de 2007 à 2013, soit 181,7 M€, permettront d’atteindre un taux d’exécution de 73 % à fin 2013. La réflexion en cours sous l’égide de la DATAR conduit à considérer 2014 comme une année de transition, permettant tout à la fois d’achever les opérations relevant des actuels CPER et de préparer la future contractualisation. La dotation inscrite au PLF 2014 sera répartie en fonction de l’avancement des projets relevant de ces CPER, sur lesquels sont prévus de l’ordre de 18 M€ de financements, ou des protocoles ad hoc pour les grandes opérations d’urbanisme créées depuis 2007. L’exécution de la dépense sera cohérente avec les projets en cours, notamment dans le cadre du Grand Paris et du Plan Ville Durable.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### 1) Île-de-France
 
@@ -3384,7 +3270,6 @@ L'État apporte son soutien, en cohérence avec le projet du Grand Paris, à la 
 L’État intervient sur un nombre restreint de territoires stratégiques dont certains font l’objet d’une opération d’intérêt national (OIN). C’est notamment le cas de la ville de Saint-Etienne, du secteur Euroméditerranée à Marseille, de l’opération Bordeaux – Euratlantique, de la Plaine du Var ou encore d’Alzette-Belval, à la frontière luxembourgeoise. L'État apporte également son soutien aux établissements publics fonciers de l’Ouest Rhône-Alpes (EPORA) et du Languedoc-Roussillon pour traiter les friches industrielles et urbaines de ces régions et y soutenir la production de logements. Par ailleurs, dans le cadre du programme exceptionnel d’investissements en faveur de la Corse (PEI), le programme soutient l’établissement public foncier de Corse. 9,2 M€ provenant de la liquidation de l’Établissement d’aménagement Nord Isère (EPANI) devraient être affectés au Centre scientifique et technique du bâtiment (CSTB) pour le financement d’actions en faveur de la ville et des bâtiments durables, en particulier pour l’observation et la modélisation autour de la ville durable et le financement de l’accueil par la France en 2014 de la manifestation internationale SOLAR DECATHLON qui se déroulera à Versailles. Afin d'aider les collectivités locales dans la mise en œuvre de leurs politiques d’intervention foncière et de planification, ainsi que pour équilibrer les opérations d’aménagement pénalisées par des coûts élevés de mobilisation du foncier (sols pollués, démolitions…), des subventions ont été accordées dans le cadre des contrats de projets État-Régions 2000-2006. Les crédits prévus pour 2014 sont destinés au paiement d’engagements antérieurs pris par l’État dans les conventions foncières État-régions, soit 1,5 M€ en CP concernant principalement l’Île-de-France. Enfin, certaines collectivités de villes nouvelles ont bénéficié de la part de l’État, dans le cadre du contrat de projets État-Régions 2000-2006, d’avances remboursables avec différé d’amortissement leur permettant de diminuer la charge des emprunts qu’elles souscrivent pour leurs investissements liés à leur urbanisation. L’année 2013 a été la dernière année de versement de crédits de paiement par l’État au titre de ces aides. Désormais, les flux financiers s’inversent et correspondent à la perception par l’État de ces remboursements, estimés à 4,8 M€ pour 2014, pour un reste à percevoir total de 151 M€ jusqu’en 2045.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat OPÉRATEURS Programme n° 135 123 -->
 
 ## OPÉRATEURS
 
@@ -3435,7 +3320,6 @@ L’État intervient sur un nombre restreint de territoires stratégiques dont c
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OPÉRATEURS PLF 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3456,7 +3340,6 @@ Dans le cadre des Investissements d’avenir, l’Anah est chargée de la mise e
 Conformément à la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, l’État peut déléguer aux établissements publics de coopération intercommunale (EPCI) et aux départements la compétence pour l’attribution des aides publiques au logement, notamment les aides en faveur de la rénovation de l’habitat privé. Les EPCI et les départements qui sollicitent cette délégation de compétence doivent également conclure avec l’Anah une convention déterminant les conditions de gestion par l’agence ou, à leur demande, par l’EPCI ou le département, des aides destinées aux propriétaires privés. Cette convention peut prévoir la gestion par l’agence, au nom et pour le compte de l’EPCI ou du département, des aides destinées à l’habitat privé qu’ils apportent sur leur budget propre.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat OPÉRATEURS Programme n° 135 125 -->
 
 Les articles L.321-1 et suivants et R.321-1 à R.321-36 du code de la construction et de l’habitation (CCH) définissent l’organisation et le fonctionnement de l’Anah ainsi que certaines règles d’attribution des subventions. Ce dispositif réglementaire est complété par le règlement général de l’agence approuvé par arrêté interministériel, qui précise les conditions d’attribution, de versement et de remboursement des aides.
 
@@ -3501,12 +3384,10 @@ En 2014, le programme prévisionnel des capacités d’engagement de l'Anah, don
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OPÉRATEURS PLF 2014 -->
 
 Aide aux propriétaires occupants (hors habitat indigne) : lutte contre la précarité énergétique et adaptation du logement aux besoins des personnes âgées ou handicapées. Ces actions s’adressent à des ménages à faibles ressources. En 2014, l’objectif est de financer, hors traitement de l’habitat insalubre, 37 950 logements, selon deux types d’actions : La première, dans le cadre de la lutte contre la précarité énergétique et du programme « Habiter Mieux », consiste à traiter 22 950 logements, contre 15 400 logements prévus en 2013. Une convention a été signée à cette fin le 14 juillet 2010 entre l’État et l’Anah. Cette convention, ainsi que le règlement général de l’Agence, ont été modifiés, respectivement en juin et mars 2013, pour revaloriser les aides et en élargir le nombre de bénéficiaires. La convention ainsi modifiée fixe un objectif de 100 000 logements rénovés entre 2013 et 2015, dont 66 000 logements de propriétaires occupants. L’amélioration du niveau des aides et l’augmentation du nombre de logements rénovés induisent une augmentation d’une cinquantaine de millions d’euros du budget consacré par l’Anah à cette priorité par rapport à 2013. Un diagnostic préalable permettra de s’assurer que les travaux réalisés génèrent bien 25 % d’économies d’énergie en moyenne. Les propriétaires bénéficient aussi d’un accompagnement social et technique : appui au montage des dossiers (obtention des devis et choix des entreprises) et aux démarches permettant d’obtenir le paiement des subventions et de solliciter les différentes aides complémentaires existantes (prêts et crédits d’impôts). En 2014, comme en 2013, la seconde action consiste à financer l’adaptation de 15 000 logements aux besoins des personnes âgées ou handicapées. Au-delà de ces logements, des travaux d’adaptation peuvent également être réalisés dans des logements bénéficiant d’améliorations thermiques ou relevant de la lutte contre l’habitat indigne et dégradé. Pour répondre au mieux aux besoins des personnes, ces aides sont accordées sur la base d'un diagnostic. La Caisse nationale d’assurance vieillesse (CNAV) et la Mutualité sociale agricole (MSA) ont signé avec l’Anah et l’État une convention prévoyant notamment l’harmonisation des instruments de mise en œuvre (liste commune des travaux finançables, référentiel commun des missions demandées et financées). Lutte contre l’habitat indigne Depuis la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion, l’Anah a renforcé son action dans la lutte contre l’habitat indigne (LHI) et très dégradé. Les objectifs en la matière qui étaient jusqu’alors considérés comme des interventions complémentaires aux actions en faveur de la production de logements à loyer maîtrisé sont devenus des objectifs prioritaires. Pour 2014, l’objectif en matière de lutte contre l’habitat indigne, dégradé et très dégradé est à l’instar de 2013, de 18 400 logements traités. En complément de cette action curative, l'agence poursuivra son intervention préventive par ses aides aux propriétaires bailleurs sur les logements présentant un niveau significatif de dégradation. L’action en faveur des propriétaires occupants modestes est également un levier pour lutter plus efficacement contre l'habitat indigne, dans la mesure où près de la moitié du parc potentiellement indigne est occupé par des propriétaires impécunieux. Les aides concernées ont été rendues plus incitatives grâce à une revalorisation des plafonds de travaux en 2011. En cas de très forte dégradation du logement, le nouveau régime des aides donne accès à des aides majorées. Dans un tiers des cas, des financements interviennent au titre du programme « Habiter Mieux », qui permettent de mieux solvabiliser les ménages concernés. Une articulation plus étroite avec ce programme a été opérée en 2013 pour améliorer le repérage des propriétaires vivant en habitat indigne, ainsi que le financement des travaux. Pour mettre en œuvre la transition énergétique, l’Anah déploiera en 2014 une nouvelle aide pour les propriétaires bailleurs dans les logements fortement énergivores. Il est ainsi prévu de traiter 1 900 logements de ce type. Opérations de résorption de l’habitat insalubre (RHI). Depuis 2009, l’Anah prend en charge le financement des opérations de résorption de l’habitat insalubre (RHI) et le traitement d’immeubles acquis sous opération de restauration immobilière (THIRORI). Ces interventions sont financées sur une enveloppe nationale, après une instruction locale et l’avis d’une commission nationale, ce qui permet de mobiliser de multiples outils de traitement de l’habitat dégradé, y compris lorsque ce dernier requiert une acquisition publique.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat OPÉRATEURS Programme n° 135 127 -->
 
 Traitement des copropriétés en difficulté Dans la ligne des préconisations du rapport de Dominique BRAYE, président de l’Anah, plusieurs mesures ont été prises en 2012 pour améliorer et élargir l’intervention de l’Agence : mise en place, au sein de l’Anah, d’un Pôle national d’appui et de connaissance (observatoire des copropriétés et expertise apportée aux acteurs locaux), accompagnement des politiques locales préventives conduites en faveur des copropriétés fragiles, extension des possibilités de financement de l’Anah aux travaux de résidentialisation et aux travaux nécessaires à la scission. Comme en 2013, l’Anah prévoit d’intervenir en 2014 sur environ 20 000 logements. En complément, les aides à la rénovation thermique ont été ouvertes aux syndicats de copropriété des copropriétés en grande difficulté : 18 000 logements devraient être rénovés à ce titre sur la période 2013-2015. L’action de l’Agence est centrée sur les aspects préventifs et curatifs, grâce au financement de missions d’ingénierie pour les collectivités locales dans le cadre de la mise en place d’actions programmées, au financement de missions d’expertise et d’aide à la gestion des copropriétés, au versement d’aides aux syndicats de copropriétaires pour faciliter la prise de décision, au financement de travaux pour les copropriétaires à titre individuel, et au financement des travaux d’office pour les collectivités. L’Anah apporte en complément une expertise grâce à la mise à disposition d’outils méthodologiques, à l’animation, à l’accompagnement des acteurs locaux, et au partage d’expérience. Dans le cadre de la lutte contre l’habitat indigne, l’Anah prévoit également d’intervenir sur 6 500 logements. Humanisation des centres d’hébergement La programmation et le pilotage de cette action relèvent de la délégation interministérielle pour l’hébergement et l’accès au logement. L’Anah met aussi à disposition des moyens d’assistance aux maîtres d’ouvrage, de manière expérimentale. La conduite de telles opérations nécessite en effet des compétences spécifiques et le développement de la technicité des opérateurs apparaît comme un point clé de réussite. Il est prévu de réserver dix millions d’euros dans le budget 2014 de l’Anah pour cette action. Ingénierie La réforme du régime des aides de 2011 et le déploiement du programme « Habiter mieux » en 2012 ont permis de renforcer l’accompagnement des propriétaires pour les faire bénéficier d’une ingénierie technique, sociale et financière et privilégier les diagnostics préalables et l’assistance à maîtrise d’ouvrage.
 
@@ -3534,7 +3415,6 @@ Conformément aux orientations du Premier ministre, l’Anah va poursuivre en 20
 (1) voté
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p128-t157 pages=128 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3581,7 +3461,6 @@ Conformément aux orientations du Premier ministre, l’Anah va poursuivre en 20
 (1) Sur la base des conventions d’attribution signées du CGI. (1) Sur la base des conventions d’attribution signées du CGI (2) Cf. avenant n°1 du 26 juin 2013 à la convention du 14 juillet 2010 entre l’État et l’Anah. Cette programmation tient compte du transfert de 135 M€ du FART vers le Fonds de soutien à la rénovation énergétique de l’habitat (FSREH) géré par l’Agence de services et de paiement (ASP).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat OPÉRATEURS Programme n° 135 129 -->
 
 Plusieurs mesures ont été prises au 1er semestre 2013 pour accélérer le rythme de réalisation du programme, notamment une augmentation des plafonds de ressources des propriétaires occupants éligibles aux aides du programme, une majoration du montant de la prime complémentaire financée par les Investissements d’avenir, ainsi qu’un élargissement du programme aux propriétaires bailleurs et aux syndicats des copropriétés en difficulté bénéficiaires d’une aide de l’Anah. CGLLS - CAISSE DE GARANTIE DU LOGEMENT LOCATIF SOCIAL
 
@@ -3600,7 +3479,6 @@ Les missions de la CGLLS sont principalement financées par deux cotisations ins
 - le fonds prévu à l’article L.452-1-1 du CCH, dit fonds de péréquation. Il est alimenté, d’une part, par une fraction des cotisations dues à la CGLLS, plafonnée à 70 M€ par an, et d’autre part, par une taxe sur les plus-values immobilières instituée par l’article 1609 nonies G du code général des impôts. Ce fonds, administré par une commission composée de représentants de l’État, contribue à la rénovation urbaine, ainsi qu’au développement et à l’amélioration du parc de logements locatifs sociaux;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OPÉRATEURS PLF 2014 -->
 
 - le fonds national d’accompagnement vers et dans le logement (FNAVDL), créé par la loi n°2011-900 du 29 juillet 2011 de finances rectificative pour 2011. Ce fonds, administré par un comité de gestion composé de représentants de l’Etat, est alimenté par le produit des condamnations prononcées contre l’État, dans le cadre du droit au logement opposable. Il finance des actions d’accompagnement personnalisé et de gestion locative adaptée, en faveur des publics reconnus prioritaires et auxquels un logement doit être attribué en urgence au sens de la loi sur le droit au logement opposable, ainsi que de toute personne ou famille éprouvant des difficultés particulières en raison, notamment, de l'inadaptation de ses ressources ou de ses conditions d'existence, pour accéder à un logement décent et indépendant ou s'y maintenir ;
 
@@ -3619,7 +3497,6 @@ Les produits de la cotisation et de la cotisation additionnelle se sont respecti
 - 66 plans conclus les années antérieures en suivi. La commission de réorganisation s’est réunie quatre fois en 2012. Dans l’année, 10,4 M€ d’aides ont été validés par cette commission, dont 4,98 M€ d’aides ont été signés et donc engagés en 2012. 8 M€ ont été payés en 2012 au titre de l’activité de réorganisation. Enfin, 9,9 M€ ont été engagés et payés pour les primes à l'amélioration des logements à utilisation locative et à occupation sociale (PALULOS) prévues dans les plans d’aide. 2/ En 2012, 174 opérations ont été garanties pour un montant de 194 M€ afin de permettre aux organismes de logement social d’emprunter auprès de la Caisse des dépôts et consignation en vue de développer l’offre de logement. Le montant total de l’encours des garanties accordées par la CGLLS représente désormais 2 848 M€. Il est à noter qu’aucun appel de garantie n’a eu lieu en 2012. 3/ 100 M€ ont été versés à l’Agence nationale pour la rénovation urbaine en 2012 : 30 M€ au titre de 2012 en application de la loi n° 2009-323 modifiée du 25 mars 2009 de mobilisation pour le logement et la lutte contre l'exclusion et 70 M€ via le fonds défini à l’article L. 452-1-1 du code de la construction au titre du prélèvement sur le potentiel financier des organismes HLM. 4/ Le financement des fédérations professionnelles du secteur et associations agréées pour la maîtrise d’ouvrage d’insertion s’est élevé à 21,6 M€ afin de prévenir le plus en amont possible les difficultés des organismes, dans le souci de limiter les cas d’intervention de la CGLLS par des plans d’aides ou de besoin d’accord de garanties.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat OPÉRATEURS Programme n° 135 131 -->
 
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
@@ -3669,7 +3546,6 @@ Les produits de la cotisation et de la cotisation additionnelle se sont respecti
 Les dépenses d’interventions se composent en 116,2 M€ pour les politiques publiques et aides accordées aux fédérations, 78,2 M€ d’aides aux organismes et 24,5 M€ de garanties.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p132-t137 pages=132 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3703,7 +3579,6 @@ Au cours du premier semestre de l’année 2013, le projet « Grand Paris » a �
 - l’approfondissement des études préliminaires sur les autres tronçons, afin notamment de consolider les pistes d’optimisation ouvertes dans la définition du programme d’économies de -3 milliards d’euros ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat OPÉRATEURS Programme n° 135 133 -->
 
 - la négociation d’acquisitions foncières pour un total de 22 millions d’euros à fin juin 2013 avec, en particulier, l’acquisition du terrain d’assiette de la future gare d’Arcueil Cachan et un parking silo pour la gare de Bois-Colombes, sans omettre la cession à titre gratuit par le département du Val-de-Marne de l’emprise de la future gare de Villejuif IGR : 7500 m² au parc des Hautes Bruyères. Au cours du second semestre 2013, la SGP prévoit notamment :
 
@@ -3741,7 +3616,6 @@ La SGP ne reçoit pas de subvention de l’État. Elle est financée par des res
 (1) voté
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p134-t131 pages=134 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3780,7 +3654,6 @@ Les charges de personnel sont évaluées à 17,6 M€ pour un effectif de 105 ET
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. L’effectif de la SGP en 2013 reste stable à hauteur de 105 ETP. En 2014, le plafond d’emplois de la SGP est relevé de + 23 ETP afin d’accompagner la montée en puissance de l’établissement.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat ANALYSE DES COÛTS Programme n° 135 135 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3845,7 +3718,6 @@ P309 Entretien des bâtiments de l’Etat
 déconcentrées
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p136-t180 pages=136 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3898,7 +3770,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat ANALYSE DES COÛTS Programme n° 135 137 -->
 
 ### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
@@ -3941,7 +3812,6 @@ L’évolution de l’analyse des coûts du programme est constituée par les d�
 Les déversements nets reçus par le programme 135 représentent l’équivalent de 101 % de ses crédits directs pour les rémunérations et 56 % de ses crédits directs pour le soutien ministériel et interministériel. Les modalités de répartition de ces déversements, basées sur les effectifs, expliquent notamment que l’équilibre entre les actions du programme est bouleversé par la comptabilité d’analyse des coûts. Ainsi, le poids de l’action 01 (parc locatif) passe de 80 % dans les crédits directs à 41 % dans les crédits complets, et celle de l’action 07 (urbanisme et aménagement) de 7 % à 48 %.
 
 <!-- p. 139 -->
-<!-- entete-page: PROGRAMME 147 -->
 
 # Politique de la ville
 
@@ -3961,7 +3831,6 @@ Les déversements nets reçus par le programme 135 représentent l’équivalent
 <!-- /sommaire -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Politique de la ville Programme n° 147 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3988,7 +3857,6 @@ Conformément aux décisions du comité interministériel de l’action publique
 Le caractère interministériel de la politique de la ville a par ailleurs été renforcé par la signature de conventions d’objectifs avec 13 ministères dans le but de concentrer les moyens de droit commun dans les quartiers en difficulté. Elles prévoient des actions concrètes et structurelles telles que le ciblage des mesures pour l’emploi avec, par exemple, 30 % des emplois d’avenir mobilisés à l’horizon 2015 pour les jeunes des quartiers, ou encore le développement de centres et maisons de santé dans les quartiers confrontés à un déficit d’offre de soin. Signées dans le courant de l’année 2013, elles prendront leur plein effet en 2014. Les ministères concernés sont notamment le ministère de l’intérieur, le ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social, le ministère de la santé et des affaires sociales, le ministère du droit des femmes, le ministère de l’Éducation nationale et le ministère de la justice.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 147 Politique de la ville 141 -->
 
 L’année 2014 sera également marquée par la montée en puissance de l’expérimentation des « emplois francs » initiée en 2013 pour une durée de 3 ans. Ce dispositif consiste en une aide forfaitaire de 5 000 € pour les employeurs qui embauchent des jeunes actifs de moins de 30 ans résidant dans les ZUS et faisant face à des difficultés particulières d’accès à l’emploi. Cette expérimentation porte sur dix sites classés en ZUS en 2013. Plusieurs opérateurs interviennent dans le cadre du programme 147 :
 
@@ -4014,7 +3882,6 @@ Le ministère en charge de la ville assure également la cotutelle de l’établ
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4062,7 +3929,6 @@ Sous l’effet de la crise, dont les effets sont plus prononcés dans les territ
 Compte tenu du fait que le dispositif ZFU arrive à échéance au 31 décembre 2014, il a été décidé de maintenir la cible 2015 au même niveau que celle affichée dans le PAP 2013.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 143 -->
 
 ### OBJECTIF n° 2 : Améliorer l’encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
@@ -4097,7 +3963,6 @@ Sources des données : réussite au brevet des collèges : DEPP – ministère d
 - d’autre part, entre les établissements des ZUS et les établissements hors ZUS. Commentaire : L’évolution de l’indicateur est influencée par l’extension progressive du champ géographique couvert par les équipes de réussite éducative. Au sein des ZUS, les quartiers les plus en difficulté ont été prioritairement ciblés au début du programme. Des problèmes de géoréférencement des établissements en ZUS n’ont pas permis, pour 2011, d’isoler les taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE. Les informations à la ZUS ou à l’établissement, nécessaires à l’identification des établissements bénéficiant d’une ERE, ne seront disponibles qu’en septembre 2013.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 2.2 : Efficience de l’allocation de moyens consacrés à la réussite éducative et aux internats d’excellence
 
@@ -4120,7 +3985,6 @@ En 2011, les écarts entre les collèges en ZUS et les autres collèges restent 
 L’ACSé et l’ANRU, opérateurs du programme, ont pour mission de traiter les quartiers les plus vulnérables et de concentrer leur action sur les secteurs présentant les caractéristiques urbaines, sociales et économiques les plus préoccupantes. Les difficultés des quartiers sont graduées par cercles successifs de priorité.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 145 -->
 
 ### INDICATEUR 3.1 : Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales).
 
@@ -4159,7 +4023,6 @@ On observe une certaine stabilité de la concentration des crédits gérés par 
 Les conditions de salubrité des logements sont moindres en ZUS que hors ZUS : près de 25 % des logements subissent des défaillances du système de chauffage en période de froid et 20 % de logements souffrent de problèmes d’infiltration, soit des taux supérieurs de 10 points à ceux des logements hors ZUS. La qualité de l’environnement y est moins bonne que dans les autres quartiers de l’agglomération, les logements étant plus fréquemment exposés aux nuisances sonores, à la pollution, etc. L’objectif est donc d’intervenir aussi bien sur le bâti que sur l’environnement. Pour renforcer l’attractivité du logement en ZUS, il convient, en priorité, de traiter le parc social. En effet, en moyenne, plus de 60 % des logements des ZUS sont des logements locatifs sociaux. De plus, d’après les données du dernier recensement de la population, le parc HLM est plus ancien en ZUS qu’ailleurs : près de 80 % des logements sociaux y ont été construits entre 1949 et 1974.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Pour rendre l’habitat en zone urbaine sensible plus attractif et maintenir et diversifier l’occupation sociale, les enjeux opérationnels sont les suivants :
 
@@ -4209,7 +4072,6 @@ Mode de calcul des deux premiers sous-indicateurs :
 - au dénominateur : nombre de logements programmés au titre de la réhabilitation / de la résidentialisation de 2004 au 31/12 de chaque année.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 147 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4220,7 +4082,6 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différents sous-indicateurs montrent naturellement une croissance continue liée au déploiement du programme dans le temps. Le projet de loi relatif à la ville et à la cohésion urbaine portant le terme du PNRU à 2015, l’ensemble des engagements devront être réalisés au terme de cette année.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4251,7 +4112,6 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 147 Politique de la ville 149 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4280,7 +4140,6 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p150-t237 pages=150 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4299,7 +4158,6 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 147 Politique de la ville 151 -->
 
 ### DÉPENSES FISCALES10
 
@@ -4338,7 +4196,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^10]: 10 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 11 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p152-t137 pages=152-153 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (10)
@@ -4395,10 +4252,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 147 Politique de la ville 153 -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4415,7 +4270,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 155 -->
 
 <!-- tableau id=p155-t114 pages=155 -->
 | Unités de budgétisation |  | CP du PLF 2014 (en M€) | SG-CIV › CP | ANRU › CP | ACSÉ › CP | Ventilation thématique des CUCS |
@@ -4461,7 +4315,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p156-t170 pages=156 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4492,7 +4345,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 157 -->
 
 Sur le périmètre du programme 147 « Politique de la Ville », le montant des engagements antérieurs à 2014 présente un reste à payer estimé à 9 227 132 € au 1er janvier 2014. Ce montant comprend les engagements non couverts au titre de l’ex fonds d’intervention pour la ville (FIV), les engagements non couverts au titre des grands projets de ville (GPV) ainsi qu’une évaluation des engagements de crédits de fonctionnement du SG-CIV devant intervenir en fin d’année. Le solde des engagements sur années antérieures au titre de l’ANRU, d’un montant de 1,6 milliard d’euros non couvert par des crédits de paiement, a été annulé pour tenir compte des évolutions des sources de financement de l’ANRU qui sont principalement :
 
@@ -4503,7 +4355,6 @@ Sur le périmètre du programme 147 « Politique de la Ville », le montant des 
 - la dotation de 30 millions d’euros annuels de la Caisse de garantie du logement locatif social instaurée par l’article 5 de la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion. En ce qui concerne l’ex-FIV investissement, les 2,5 M€ de restes à payer résiduels au 1er janvier 2014 pourraient être résorbés par le retrait des engagements sur des opérations qui n’ont pas abouti et par les reports de crédits de la gestion 2013 sur la gestion 2014. Enfin, le lancement de la rénovation des collèges dégradés par l’ANRU en 2010 et le programme exceptionnel d’investissements sportifs dans le département de Seine Saint Denis par le CNDS en 2011 ont conduit à la création de restes à payer estimés à 5,6 M€ au 31 décembre 2013. Le paiement de ces engagements est prévu jusqu’en 2015.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4521,12 +4372,10 @@ Sur le périmètre du programme 147 « Politique de la Ville », le montant des 
 L’action 1 regroupe l’ensemble des crédits gérés par l’ACSé à destination des quartiers de la politique de la ville dans le cadre de contrats urbains de cohésion sociale (CUCS) ou de dispositifs spécifiques tels que la réussite éducative, les adultes-relais, l’opération « ville vie vacances », les internats d’excellence et les écoles de la deuxième chance (E2C). Les moyens de cette action sont principalement mis en œuvre au travers des contrats urbains de cohésion sociale (CUCS) conclus en 2006 et 2007. Les 497 CUCS signés dans 100 départements ont été prorogés jusqu’en 2014. Ces contrats permettent de contractualiser des actions, notamment au bénéfice des domaines d’intervention suivants : - lien social, citoyenneté et participation à la vie publique ; - éducation et accès aux savoirs de base ; - emploi et développement économique ; - prévention de la délinquance ; - santé et accès aux soins ; - accès aux droits et lutte contre les discriminations ; - culture et expression artistique. Le pilotage des CUCS est assuré par une instance politique réunissant l’ensemble des partenaires et par une instance de mise en œuvre technique, chargée de la préparation et de l’exécution des décisions du comité de pilotage politique. L’action des préfets et à leurs côtés, des préfets délégués pour l’égalité des chances ou des sous-préfets chargés de mission pour la politique de la ville et des délégués du préfet, permet, dans le cadre d’un partenariat avec les collectivités territoriales, une mobilisation au plus près des habitants des quartiers défavorisés. La prolongation des CUCS jusqu’en 2014 a constitué une opportunité pour expérimenter, sur un nombre limité de sites et de champs thématiques, des modes d’organisation et de travail permettant de mobiliser plus efficacement le droit commun. Le comité interministériel des villes du 18 février 2011 a ainsi lancé une expérimentation concernant la mobilisation des politiques de droit commun sur 33 quartiers couverts par un CUCS. Cette expérimentation porte sur des thématiques prioritaires que sont l’emploi, l’insertion et le développement économique, la sécurité et la prévention de la délinquance et l’éducation. Elle démontre, d’ores et déjà, pour les politiques concernées, la possibilité de définir avec précision les objectifs sur lesquels les partenaires s’engagent, ainsi que les indicateurs qui permettront de suivre la mise en œuvre de ces objectifs. Cette expérimentation donne lieu à une évaluation et permettra de dégager les pratiques susceptibles d’être généralisées à l’ensemble des CUCS. Les actions menées dans les CUCS en matière de développement économique complètent le dispositif d’exonérations fiscales et sociales accordées dans les zones franches urbaines et les zones de redynamisation urbaine présenté dans l’action 2. Conformément aux dispositions arrêtées par le comité interministériel des villes (CIV) du 26 juin 2008, les écoles de la deuxième chance (E2C) sont développées en priorité dans les quartiers les plus difficiles, avec une cible potentielle d’accueil de 20 000 à 25 000 jeunes. Elles visent l’insertion professionnelle des jeunes sans diplôme ou qualification âgés de plus de 16 ans. Ainsi en 2012, 107 sites-écoles ont permis d’accueillir 13 036 jeunes dont 36 % sont originaires des quartiers de la politique de la ville.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 159 -->
 
 Le dispositif « adultes-relais », créé par le CIV du 14 décembre 1999, favorise le lien social par des actions de médiation sociale, culturelle, de prévention de la délinquance et de tranquillité de l’espace public dans les sites de la politique de la ville. Ces actions permettent notamment : - un accès facilité aux droits et aux soins, aux services publics et aux institutions, mais aussi aux loisirs ; - la régulation des conflits dans les espaces et les transports publics, la diminution du sentiment d’insécurité, l’amélioration de la tranquillité publique ; - dans le champ scolaire, la diminution de l’absentéisme, l’amélioration des résultats scolaires, l’implication des parents dans la scolarité de leurs enfants. Les adultes-relais interviennent en complément des actions traditionnelles, notamment en matière d’aide sociale, d’éducation, de prévention, d’ouverture de droits et permettent à chacun des professionnels de se recentrer sur son champ d’intervention.  Environ 3500 adultes-relais assurent des fonctions de médiation en lien avec les thématiques prioritaires de la politique de la ville (accès aux droits, champ scolaire, prévention) et les programmes par ailleurs mis en œuvre (programme de réussite éducative, soutien à la parentalité, gestion urbaine de proximité…). 40 000 personnes sont mises en relation avec les institutions chaque mois grâce aux adultes-relais, plus de 12 000 familles sont suivies dans le cadre de la médiation scolaire, 7 500 dysfonctionnements sont constatés annuellement dans le cadre de la veille technique, 12 000 situations conflictuelles sont traitées chaque mois (enquête TNS Sofres 2012). Pour 2014, 500 postes supplémentaires d’adultes relais seront déployés dans les quartiers prioritaires de la politique de la ville. Instauré par la loi de programmation du 18 janvier 2005 pour la cohésion sociale, le programme de réussite éducative (PRE) repose sur l’approche globale des difficultés rencontrées par les enfants repérés dans le cadre scolaire par une équipe pluridisciplinaire de soutien. La construction de parcours individualisés d’accompagnement social et éducatif pour les enfants (2 à 16 ans), avec leur famille, vise à surmonter ou atténuer les obstacles sociaux, familiaux, psychologiques ou sanitaires qui s’opposent à la réussite scolaire et éducative des jeunes concernés. 530 programmes de réussite éducative sont déployés dans toute la France (718 communes, et 1436 quartiers prioritaires sont couverts par le dispositif). Ces programmes s’appuient sur 1714 équipes pluridisciplinaires de soutien. Depuis la création du dispositif en 2005, ce sont 630 030 enfants qui en ont bénéficié. Pour 2011, ce sont 122 148 enfants qui ont bénéficié de la réussite éducative. On constate que le nombre de parcours individualisés est passé de 59 600 en 2010 à 62 635 en 2011. Pour la première fois depuis la mise en œuvre du dispositif, la part des parcours individualisés est supérieure à la part des enfants bénéficiant d’actions collectives pris en charge dans l’année. Le CIV du 18 février 2011 a décidé de pérenniser ce programme. Concernant le développement des internats d’excellence, 10 306 places d’internats d’excellence sont offertes depuis la rentrée 2011, avec notamment 26 nouveaux internats ouverts. 326 cordées de la réussite permettent de favoriser l’accès des jeunes de familles modestes, principalement issus des quartiers prioritaires, aux grandes écoles et à l’enseignement supérieur. Depuis septembre 2010, les classes préparatoires aux grandes écoles accueillent 30 % d’élèves boursiers. Près de 450 jeunes sont répartis dans une vingtaine de classes préparatoires « intégrées » dans les écoles de la fonction publique. A la suite des opérations « prévention été », le programme « ville vie vacances » (VVV) développe depuis 1995 des actions destinées prioritairement aux jeunes sans activité âgés de 11 à 18 ans, vivant dans les quartiers sensibles, permettant à ceux-ci de bénéficier d’un accès à des activités culturelles, sportives et de loisirs mais aussi d’une prise en charge éducative adaptée à leur situation, durant leur temps de vacances. Ce dispositif mobilise les services déconcentrés des ministères de la justice, de la culture, des affaires étrangères et européennes, de la défense, de l’intérieur, de la santé et des sports. Les caisses d’allocations familiales, l’agence nationale des chèques-vacances et les collectivités locales sont également impliquées. Chaque année 3960 actions organisées en faveur d’environ 400 000 jeunes.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p160-t149 pages=160 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4569,7 +4418,6 @@ Aucun crédit n’est prévu dans le projet de loi de finances pour 2014 pour so
 Le SG-CIV assure la gestion de ces crédits en liaison avec les responsables des BOP et d’UO du programme.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 161 -->
 
 ### ACTION n° 02 Revitalisation économique et emploi
 
@@ -4585,7 +4433,6 @@ Le SG-CIV assure la gestion de ces crédits en liaison avec les responsables des
 L’action 2 regroupe les crédits dédiés à la compensation auprès des régimes de sécurité sociale des exonérations de charges sociales en zones franches urbaines (ZFU) et en zones de redynamisation urbaine (ZRU), les emplois francs, et à la subvention pour charge de service public de l’établissement public d’insertion de la défense (EPIDe). Les dispositifs menés dans le cadre des CUCS en faveur du développement économique et de l’insertion professionnelle sont, quant à eux, rattachés à l’action 1 de ce programme. Créées en 1996, les zones franches urbaines (ZFU) constituent un dispositif important du volet économique de la politique de la ville, elles visent à développer et diversifier l’activité économique, à renforcer la mixité fonctionnelle des quartiers et à créer de l’activité économique et de l’emploi pour leurs habitants. Les entreprises d’au plus 50 salariés qui sont installées, qui s’implantent ou se créent dans les quartiers sensibles (de plus de 8 500 habitants depuis la loi n°2006-396 du 31 mars 2006 pour l’égalité des chances) bénéficient à ce titre d’exonérations fiscales et de cotisations sociales. Les exonérations de cotisations patronales  durent cinq ans à taux plein lorsque le salaire horaire brut est inférieur ou égal à 1,4 SMIC ; les exonérations sont partielles entre 1,4 et 2 SMIC et nulles à partir de 2 SMIC depuis 2011. Au-delà de 5 ans, la durée d’exonération est à taux dégressif, selon la taille de l’entreprise (3 ans si l’entreprise a 5 salariés et plus, et 9 ans si elle a moins de 5 salariés). En contrepartie de cet avantage, les entreprises bénéficiaires doivent satisfaire une clause d’embauche : un tiers des recrutements est réservé aux habitants des ZUS de l’agglomération (article 13 de la loi n°96-987 du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville, et modifiée par la loi n°2006-396 du 31 mars 2006). Le dispositif ZFU qui arrivait à échéance le 31 décembre 2011 a été prorogé jusqu’au 31 décembre 2014 (article 157 de la loi de finances pour 2012). Dans ce cadre, la clause d’embauche a été portée à un salarié sur deux et il a été introduit une nouvelle condition de couplage de l’exonération de l’impôt sur les bénéfices avec l’exonération sociale pour les entreprises d’au moins un salarié; ces nouvelles dispositions ne s’imposent qu’aux entreprises qui se créent ou s’implantent dans une ZFU à compter du 1er janvier 2012, les entreprises installées en ZFU avant cette date continuant de bénéficier des dispositions antérieures, même au titre des embauches faites à compter du 1er janvier 2012. On compte 100 zones franches urbaines (ZFU). Les 44 ZFU de la première génération (1997) ont été suivies de 41 ZFU supplémentaires à la suite de la loi n°2003-710 d’orientation et de programmation pour la ville et la rénovation urbaine du 1er août 2003, puis de 15 nouvelles ZFU, créées en 2006 par la loi n°2006-396 du 31 mars 2006 pour l’égalité des chances. Plus de 62 000 établissements sont en activité en ZFU au 1er janvier 2011 et près de 305 000 emplois sont recensés. Le nombre d’établissements bénéficiant d’exonérations de charges patronales est de 13 000 en 2011, et le nombre total de salariés dans ces établissements bénéficiant de l’exonération est de plus de 74 000. Dans les ZRU, l’exonération des cotisations sociales patronales ne dure que 12 mois. En complément des exonérations accordées en fonction du lieu d’implantation de l’entreprise (ZFU, ZRU), le gouvernement a décidé lors du CIV du 19 février 2013, d’expérimenter dès juillet 2013 et sur 10 agglomérations, un dispositif d’« emplois francs », fondé sur le lieu de résidence du salarié. Cette mesure est destinée à lutter contre le chômage des jeunes des quartiers (supérieur à 40 %) et contre les discriminations dont sont parfois victimes ces jeunes dans l’accès à l’emploi. Elle consiste en une aide forfaitaire à l’embauche de 5 000 euros, versée en deux fois, à l’issue de la période d’essai et au bout du dixième mois d’exécution du contrat. Pôle emploi met en œuvre cette mesure pour le compte de l’Etat. L’expérimentation sera conduite sur 3 ans et bénéficiera globalement à 10 000 jeunes. Son évaluation en continu déterminera les conditions éventuelles de généralisation de la mesure.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 L’action 2 permet également de financer l’établissement public d’insertion de la défense (EPIDe). Celui-ci contribue à l’insertion sociale et professionnelle de jeunes adultes volontaires, de 18 à 22 ans, sans qualification ni emploi et en voie de marginalisation. Une deuxième chance est offerte à des jeunes désireux de consacrer les efforts nécessaires à leur inclusion dans la vie sociale et le marché du travail. L'implantation territoriale de  L’EPIDe  est nationale et le siège social de l'établissement coordonne les missions des 18 centres qui ont accueilli  2 884 jeunes en 2012, dont 37 % sont originaires des quartiers de la politique de la ville ; le CIV du 19 février 2013 a fixé à 50 % l’objectif à atteindre en 2015 en faveur des jeunes résidents des ZUS. Cet établissement est placé sous la tutelle conjointe du ministère de la défense, du ministère chargé de l’emploi et du ministère de la ville. Un contrat d’objectifs et de performance sera conclu d’ici à la fin 2013. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4625,7 +4472,6 @@ Nouveau dispositif lancé en juin 2013, le dispositif « emplois francs » prend
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 163 -->
 
 L’action 3 regroupe certains crédits de fonctionnement du secrétariat général du comité interministériel des villes (SG-CIV), les dotations aux centres de ressources et les crédits dédiés aux mesures expérimentales. Ces crédits sont gérés par le SG-CIV. Cette action se compose également des crédits d’évaluation, de formation et d’accompagnement des acteurs gérés par l’agence nationale pour la cohésion sociale et l’égalité des chances (ACSé) ainsi que les crédits du partenariat national, gérés par l’ACSé pour l’essentiel, et subsidiairement par le SG-CIV. L’action « stratégie, ressources et évaluation » sert de cadre à l’ensemble des fonctions d’animation de la politique de la ville. Cette action est mise en œuvre, au niveau central, par le SG-CIV et, au niveau local, par les préfets, en partenariat avec les collectivités locales et le tissu associatif. Cette action comprend :
 
@@ -4634,7 +4480,6 @@ L’action 3 regroupe certains crédits de fonctionnement du secrétariat géné
 - L’animation de la politique de la ville Des crédits « partenariat national » sont réservés aux financements accordés aux associations « têtes de réseau » ou aux fédérations nationales. Ils sont majoritairement gérés par l’ACSé, le SG-CIV n’intervenant plus que pour soutenir quelques réseaux nationaux de partenaires de la politique de la ville. Le financement du fonctionnement (déplacements et équipements) des délégués des préfets est transféré au ministère de l’Intérieur depuis 2011. Seule la formation des délégués des préfets continue d’être gérée par le SG-CIV. Le financement des « mesures expérimentales » permet de soutenir l’expérimentation de dispositifs innovants et joue un rôle de capitalisation et de diffusion des expériences auprès des professionnels. Le SG-CIV participe à l’activité des instances européennes définissant les actions de l’Union européenne dans le champ des politiques urbaines, ainsi qu’aux travaux interministériels y participant. Il assure, au nom du Gouvernement français, le rôle d’autorité de gestion du programme européen URBACT. La dotation d’études du comité d’évaluation et de suivi de l’ANRU est gérée par le SG-CIV.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p164-t149 pages=164 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4667,7 +4512,6 @@ Ces crédits financent :
 Cette subvention est destinée à couvrir les dépenses de personnels et le fonctionnement courant de l’ACSé. Elle intègre le financement de la réforme du statut du personnel de l’ACSé, opéré en octobre 2012.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 165 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -4698,7 +4542,6 @@ Cette enveloppe permet :
 - leur possible prise en charge sur des moyens de droit commun au terme de la période d’expérimentation.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p166-t159 pages=166 -->
 - **Titre** : ACTION n° 04 Rénovation urbaine et amélioration du cadre de vie
@@ -4728,7 +4571,6 @@ Le financement total apporté par l’État est de 19 M€ mobilisés sur la pé
 L’engagement du SG-CIV porte sur un montant global de 6 M€ entre 2011 et 2014 pour des opérations relatives à la construction, la rénovation et la mise en accessibilité des équipements sportifs situés dans les communes de Seine-Saint-Denis ayant conclu un CUCS. Le Centre national de développement du sport (CNDS) assure la gestion de ces crédits pour le compte du SG-CIV et cofinance le programme à hauteur de 9 M€.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 147 Politique de la ville 167 -->
 
 ## OPÉRATEURS
 
@@ -4777,7 +4619,6 @@ L’engagement du SG-CIV porte sur un montant global de 6 M€ entre 2011 et 201
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4798,7 +4639,6 @@ Conformément à la décision du comité interministériel de modernisation de l
 Dans une logique de territorialisation des actions mises en place, le législateur a prévu une organisation fortement déconcentrée faisant des préfets les délégués départementaux et régionaux de l’Agence. Dans le cadre des orientations définies au plan national, le préfet décide, en lien avec l’ensemble des partenaires des CUCS, de l’attribution des subventions, en suit l’exécution et en contrôle les résultats. Il dispose à cet effet d’une enveloppe de crédits délégués (ou d’une dotation en postes pour les adultes relais et les postes Fonjep), dont il est l’ordonnateur secondaire. L’outil informatique et comptable de l’agence (GIS-PRO) permet de suivre de manière très détaillée ces financements. Les procédures d’attribution des subventions sont simplifiées pour assurer des versements rapides aux bénéficiaires. L’utilisation d’une nomenclature commune par thématique a favorisé le suivi et l’analyse des données financières. Un système homogène de contrôle de l’utilisation des financements (contrôle interne, contrôle de gestion, audit) a été développé au cours des derniers exercices, ainsi que des programmes de suivi et d’évaluation des dispositifs gérés par l’ACSé. Une réflexion a été engagée afin que ces acquis soient préservés dans le cadre du futur pôle Ville.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 147 Politique de la ville 169 -->
 
 Les programmes de l’Agence sont territorialisés, et les crédits concentrés sur les territoires retenus dans les CUCS, la priorité étant donnée aux quartiers CUCS de priorité 1, afin de contribuer à la cohésion sociale et territoriale. A titre exceptionnel, certaines actions relevant de la promotion de l’égalité des chances, en particulier les actions de prévention et de lutte contre les discriminations, peuvent toutefois concerner des territoires plus larges que les quartiers prioritaires.
 
@@ -4837,7 +4677,6 @@ Concernant l’emploi, les financements, complémentaires aux dispositifs de dro
 - l'accompagnement vers l'emploi (11,7 M€ en 2012) ;
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
 - le soutien au parrainage (1,9 M€ en 2012). Il s’agit de renforcer les dispositifs d’aide à l’insertion professionnelle afin de faciliter l’accès et/ou le maintien dans l’emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, au travers d’un accompagnement individuel et dans la durée réalisé par des personnes bénévoles. Le cofinancement apporté par le programme 147 est maintenu à 305€ maximum par filleul en 2013. Ce programme qui a permis le financement en 2011 de près de 5 000 parrainages d’habitants des quartiers prioritaires répond aux priorités du comité interministériel des villes qui souhaite faire progresser la part des jeunes de ZUS parmi les bénéficiaires. Le taux de sorties positives a atteint 58 %.
 
@@ -4866,7 +4705,6 @@ Trois évolutions qualitatives doivent être relevées :
 - les modalités de mise en œuvre se sont diversifiées : à l’approche collective traditionnelle en termes d’éducation, s’est substituée la nécessité de mieux cibler le public et de proposer, dans la mesure du possible, des réponses individualisées (individualisation des actions pour les "cordées de la réussite" et des parcours pour le programme de réussite éducative, accompagnement éducatif, aide personnalisée …) ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 147 Politique de la ville 171 -->
 
 - la frontière traditionnelle entre temps scolaire et temps périscolaire s’est estompée, un nombre croissant d’actions étant proposé par le ministère en charge de l’éducation nationale hors temps scolaire (dispositif « école ouverte », accompagnement éducatif, stages de remise à niveau pendant les congés scolaires, etc.).
 
@@ -4895,7 +4733,6 @@ Trois programmes principaux concourent à cet objectif :
 Les cordées de la réussite consistent aujourd’hui en une mise en réseau d’établissements d’enseignement supérieur, « tête de cordée », et d’établissements d’enseignement secondaire. Les actions des « cordées de la réussite » mettent en œuvre un accompagnement soutenu de lycéens par des étudiants des grandes écoles ou universités. En 2013, 341 cordées de la réussite sont recensées et devraient être financées à hauteur de 3,5 M€. Les cordées de la réussite ont pour objectif principal de favoriser l’expression du potentiel ou de l’ambition des élèves. Le financement de la politique de la ville permet de prendre en charge les actions (tutorat, manifestations, autres) menées en faveur des élèves issus des quartiers prioritaires de la politique de la ville. Il est complété par un financement assuré par le ministère de l’enseignement supérieur et de la recherche, à hauteur de 1 M€ (enveloppe 2013) et d’un autre de 0,5 M€ venant du ministère de l’éducation nationale. En outre, des financements sont également octroyés par les établissements eux-mêmes, ou par des fondations.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
 En 2014, le dispositif « cordées de la réussite » doit être redéfini par les ministères concernés, notamment pour mettre l’accent sur les métiers scientifiques et techniques, ainsi que l’apprentissage.
 
@@ -4932,7 +4769,6 @@ Ces financements sont destinés notamment :
 Ces crédits constituent le volet santé des CUCS dont le double objectif est d’améliorer l’état de santé de la population des quartiers (programme de prévention, de promotion de la santé, d’accessibilité aux soins) et de réduire les inégalités sociales de santé entre territoires. Ils sont consacrés aux mesures suivantes :
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 147 Politique de la ville 173 -->
 
 a. Ingénierie des ateliers santé ville (ASV) : 6,5 M€
 
@@ -4959,7 +4795,6 @@ Depuis 2013, l’ensemble des actions de prévention de la délinquance est port
 Cette stratégie nationale a vocation à s’appliquer sur l’ensemble du territoire national, mais les ressources du Fonds interministériel de prévention de la délinquance (FIPD) sont prioritairement orientés vers les zones de sécurité prioritaires et les quartiers de la politique de la ville (QPV). A titre indicatif, pour 2013, les fonds du FIPD ont été orientés à 80 % vers ces quartiers de la politique de la ville.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
 La circulaire annuelle du secrétariat général du comité interministériel de prévention de la délinquance fixera pour 2014 les priorités d’affectation du FIPD. L’ACSé, gestionnaire du fonds, est chargée de mettre en œuvre ces priorités. 5. Le volet " habitat et cadre de vie" des CUCS : 5 M€
 
@@ -4978,7 +4813,6 @@ Il s’agit de financer des actions autour de quatre orientations principales :
 - le développement et la pérennisation d’une offre culturelle diversifiée (3,5 M€) ouverte aux populations qui en sont éloignées pour des raisons sociales, économiques ou territoriales. Il s’agit notamment de l’opération « les Portes du temps » (56 sites, 19 régions et 25 577 jeunes en 2012) et de projets d’établissements patrimoniaux ou d’équipements culturels subventionnés pour l’accueil des jeunes, ces actions touchant 900 000 bénéficiaires et représentant 25 % des actions financées ;
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 147 Politique de la ville 175 -->
 
 - le renforcement de la cohésion sociale par la valorisation des modes d’expression et de création issus des quartiers prioritaires, en veillant aux conditions de rencontres, d’échanges et de relations entre les publics, les générations et les territoires (1,5 M€). On notera l’importance des actions liées à la mémoire et à la transmission des cultures des habitants avec un objectif de mixité culturelle et générationnelle ;
 
@@ -5005,7 +4839,6 @@ Les financements concernent :
 En matière d’accès aux droits, les financements de l'ACSé concernent les publics peu couverts par des services de droit commun et résidant dans des quartiers prioritaires de la politique de la ville. Il s’agit de soutenir l’orientation des personnes vers des structures plus appropriées pour faire valoir leurs droits, de les conseiller et les accompagner éventuellement dans leurs démarches administratives et juridiques, et de leur faire bénéficier de consultations juridiques ou de l’assistance d’un tiers qualifié. Les interventions de l’ACSé dans ce domaine ne visent pas les structures ou les actions généralistes de droit commun. Sont privilégiées les actions qui facilitent l’accessibilité géographique aux services publics et tendant à améliorer la qualité de l’accueil et de l’information apportée par les agents de ces services ;
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
 - la prévention et la lutte contre les discriminations (8 M€)
 
@@ -5024,7 +4857,6 @@ Les postes sont réservés à des personnes sans emploi ou bénéficiant d’un 
 Afin de renforcer la logique d’insertion professionnelle, des financements sont accordés pour permettre un accompagnement professionnel des adultes relais (avec une priorité en faveur des 30-50 ans), géré au niveau régional. Il favorise la formation aux métiers de la médiation et facilite la mobilité en fin de contrat. La mise en place de ce plan a déjà produit des effets positifs puisqu’une large partie du retard de formation des adultes-relais a été désormais rattrapée. Ainsi, l’enquête menée par l’ACSé en 2012 montre que les adultes-relais ont largement accès à des formations professionnelles : 70 % des adultes-relais en poste ont bénéficié d’au moins une formation en 2011, dans près de 88 % des cas ces formations étaient supérieures à 20 heures. Cette démarche d’appui à la professionnalisation des adultes-relais se poursuivra en 2014.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 147 Politique de la ville 177 -->
 
 ### 10. Programme « ville vie vacances » : 9 M€
 
@@ -5053,7 +4885,6 @@ Cette dotation est destinée à couvrir les dépenses de fonctionnement (personn
 Les crédits rattachés à cette action en 2013 sont désormais imputés sur l’action 1.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p178-t144 pages=178 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5113,7 +4944,6 @@ Les crédits rattachés à cette action en 2013 sont désormais imputés sur l�
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 147 Politique de la ville 179 -->
 
 <!-- tableau id=p179-t137 pages=179 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5129,12 +4959,10 @@ Les crédits rattachés à cette action en 2013 sont désormais imputés sur l�
 L'Agence nationale pour la rénovation urbaine (ANRU) est un établissement public à caractère industriel et commercial (EPIC) créé par l’article 10 de la loi n°2003-710 du 1er août 2003 d'orientation et de programmation pour la ville et la rénovation urbaine pour financer et conduire le programme national de rénovation urbaine (PNRU), dont le cadre de la mise en œuvre est fixé par cette même loi. Elle apporte ainsi son soutien aux collectivités, aux établissements publics et organismes privés ou publics conduisant des opérations de restructuration urbaine, dans un objectif de mixité sociale et de développement durable, tant en matière de construction ou réhabilitation de logements sociaux que d’aménagement des quartiers prioritaires de la politique de la ville. Les statuts de l’Agence sont fixés par le décret n°2004-123 du 9 février 2004. Le programme national de rénovation urbaine Le programme national de rénovation urbaine (PNRU), mis en œuvre par l’Agence nationale pour la rénovation urbaine (ANRU), a été créé par la loi n°2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine. Il prévoit, dans un objectif de développement durable et de mixité sociale, le financement de projets globaux de rénovation des quartiers. Ces projets portent notamment sur l’amélioration des conditions de vie dans les quartiers, le renouvellement de l’offre de logements sociaux, le renforcement de la mixité sociale dans les ZUS et la réduction de la spécialisation fonctionnelle de ces quartiers. Les territoires visés par le PNRU sont les quartiers classés en zones urbaines sensibles (ZUS) et, à titre exceptionnel et après avis conforme du maire ou du président de l’EPCI concerné et accord du ministre chargé de la ville et du ministre chargé du logement, ceux présentant des caractéristiques économiques et sociales comparables. Au 30 juin 2013, ce sont 397 projets globaux qui ont été approuvés par l’Agence et dont les conventions ont été signées. Ces projets concernent 490 zones urbaines sensibles (ZUS) ou zones définies au titre de l’article 6 de la loi du 1er août 2003, 4 millions d’habitants et un montant estimé d’investissement de 45 milliards d’euros. Ils sont financés par une participation de l’ANRU d’environ 11,7 milliards d’euros. Ces projets portent sur la reconstitution de 141 000 logements sociaux, la réhabilitation de 331 000 logements sociaux, la démolition de 148 000 logements sociaux, la résidentialisation de 354 000 logements, mais aussi le financement d’aménagements, d’équipements, de requalification d’habitat privé dégradé en quartiers anciens, de changement d’usage, de l’ingénierie. La participation financière de l’ANRU prend en compte l’ambition du projet pour la rénovation urbaine du quartier, appréciée au regard du diagnostic et de la stratégie d’action présentés par le porteur de projet. Le montant de cette aide est aussi conditionné par l’effort de la collectivité locale et des autres partenaires financiers, et modulé en fonction de la situation financière de ceux-ci. Les règles appliquées par l’ANRU pour déterminer le montant de sa participation au financement des projets sont précisées dans son règlement général approuvé par arrêté du ministre en charge de la ville. Depuis 2012, d’importantes modifications ont été apportées quant aux ressources dont dispose l’ANRU. La loi n°2013-61 du 18 janvier 2013 a ainsi supprimé le prélèvement sur le potentiel financier des organismes HLM mis en place par la LFI 2011. La loi de finances rectificatives pour 2012 a instauré une surtaxe sur les plus-values de cession immobilières alimentant un fonds géré par la Caisse de garantie du logement locatif social (CGLLS), et qui contribue à la rénovation urbaine.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
 Enfin, l’Etat et l’Union des entreprises et salariés pour le logement (UESL) ont signé le 12 novembre 2012 une lettre d’engagement mutuel qui acte le retour à un mode contractuel de gestion de l’emploi des fonds issus de la participation des employeurs à l’effort de construction (PEEC). Ce point fait l’objet d’une disposition du projet de loi pour l’accès au logement et un urbanisme rénové déposé à l’Assemblée nationale le 26 juin 2013. La lettre d’engagement prévoit que la PEEC contribue au financement de l’ANRU pour un montant annuel minimum de 800 M€ sur le triennal 2013-2015. Le décret enveloppe n°2013-777 a fixé les montants à 800 M€ en 2013 et 900 M€ en 2014. En 2013, le gouvernement a décidé d’une part, la suppression du prélèvement sur le potentiel financier des bailleurs sociaux, qui a été remplacé par les recettes prévues à l’article 1609 nonies G du code général des impôts (CGI) et d’autre part, la modification du décret du 12 mars 2012 relatif aux enveloppes minimales et maximales des emplois de la participation des employeurs à l’effort de construction (PEEC). Le nouveau décret n°2013-777 du 27 août 2013 modifiant le décret n°2012-353 du 12 mars 2012 relatif aux enveloppes minimales et maximales des emplois de la participation des employeurs à l'effort de construction et relatif aux clauses types applicables aux sociétés immobilières mentionnées à l'article L.313-27 du code de la construction et de l'habitation, pris après concertation avec les partenaires sociaux, fixe le financement de l’ANRU par Action logement à hauteur de 800 M€ en 2013 et de 900 M€ en 2014. Les autres programmes La loi de mobilisation pour le logement et de lutte contre l’exclusion a défini le cadre du programme national de requalification des quartiers anciens dégradés (PNRQAD) qui a pour objectif de traiter les quartiers anciens concentrant les situations d’habitat indigne, sociales et urbaines les plus difficiles au moyen d’une action globale et intégrée de transformation durable. L’ANRU contribue à la mise en œuvre de ce programme et a bénéficié à ce titre de ressources apportées par la contribution d’Action logement. Pour la période 2009-2016, ce programme prévoit la réalisation de 25 000 logements locatifs conventionnés et de 5 000 places de logements adaptés ou d’hébergement, la réhabilitation de 60 000 logements privés, le traitement d’immeubles en recyclage foncier, les travaux d’aménagement de proximité et d’équipements publics, les actions d’ingénierie avec l’aide à la conduite générale de projet par les communes ou EPCI. Les moyens financiers alloués à la mise en œuvre de ce programme, dans son périmètre actuel, s’élèvent à 400 M€, dont 150 M€ apportés par l’ANRU. La loi de finances rectificative n°2010-237 du 9 mars 2010 a défini les nouveaux programmes des investissements d’avenir et  les conditions de leur gestion. 500 M€ ont été réservés pour le programme internats d’excellence et égalité des chances dont la mise en œuvre a été confiée à l’ANRU, à hauteur de 452 M€. 400 M€ seront consacrés aux opérations de création, extension et revitalisation des internats d’excellence et 100 M€ seront consacrés au développement de la culture scientifique et technique. La convention organisant les relations entre l’État et l’ANRU a été signée le 20 octobre 2010. Elle définit les modalités de gouvernance du dispositif et concerne les deux actions prévues au programme. Un budget annexe a été créé au sein de l’ANRU afin d’assurer l’étanchéité entre les procédures liées aux investissements d’avenir et celles qui relèvent des autres missions de l’ANRU. L’agence gère pour le compte du secrétariat général du comité interministériel des villes le programme concernant les collèges dégradés qui constitue une mesure de la dynamique « espoir banlieues ». Suite aux décisions du comité interministériel des villes du 19 février 2013, le Premier ministre a annoncé le 9 juillet 2013, dans le cadre du plan « Investir pour la France », le lancement d'un nouveau programme national de renouvellement urbain. Ce nouveau programme s'inscrira pleinement dans la réforme de la politique de la ville mise en place par le projet de loi sur la ville et la cohésion urbaine présenté le 2 août 2013 en Conseil des ministres. A ce titre, les nouveaux projets de renouvellement urbain, qui concerneront exclusivement les futurs quartiers prioritaires de la politique de la ville, s'inscriront dans le cadre fixé par les contrats de ville 2014-2020, et s'articuleront avec leurs autres objectifs. Les moyens affectés à ANRU pour la mise en œuvre du programme national de renouvellement urbain sont fixés à 5 milliards d’euros. En cohérence avec l'exigence de concentration des moyens de la politique de la ville, il visera en premier lieu, en termes de concours financiers, les quartiers présentant les dysfonctionnements urbains les plus importants. Il pourra s'agir de quartiers déjà concernés par le PNRU en cours, et qui nécessitent des interventions complémentaires pour conforter la dynamique engagée ou l'étendre à des secteurs non traités, ou de quartiers qui n'ont pas encore fait l'objet d'interventions conséquentes. Les modalités d'intervention et de financement de l'ANRU seront optimisées afin d'accroître l'efficience de l'intervention publique. Les projets concourront à l'intégration des quartiers dans les dynamiques de leurs agglomérations et à la production d'une ville durable. Ils porteront des exigences fortes en termes de mixité fonctionnelle et de l'habitat, de lutte contre la ségrégation socio-spatiale, de performance énergétique, de mobilité, de fonctionnement urbain. L'association des habitants à la définition et la mise en œuvre des actions sera un pré-requis. Organisation
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 147 Politique de la ville 181 -->
 
 L’Agence est placée sous la tutelle du ministre chargé de la politique de la ville et sous la tutelle financière du ministre chargé du budget. Un contrat d’objectifs et de performance, signé en février 2011 par les ministres en charge du logement et de la ville, par le secrétaire d’État au logement et par l’ANRU a formalisé les objectifs concernant le PNRU, le PNRQAD et le programme des internats d’excellence.
 
@@ -5179,7 +5007,6 @@ Les préfets sont par ailleurs ordonnateurs délégués du directeur général d
 (1) voté
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p182-t157 pages=182 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5235,7 +5062,6 @@ Les préfets sont par ailleurs ordonnateurs délégués du directeur général d
 (1) Sur la base des conventions d’attribution signées du CGI.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 147 Politique de la ville 183 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5306,7 +5132,6 @@ P333 Moyens mutualisés des administrations
 déconcentrées
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique de la ville Programme n° 147 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p184-t157 pages=184 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5355,7 +5180,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 147 Politique de la ville 185 -->
 
 <!-- tableau id=p185-t139 pages=185 -->
 - **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
@@ -5388,7 +5212,6 @@ L’évolution de l’analyse des coûts du programme est constituée par les d�
 Les déversements nets reçus par le programme 147 représentent l’équivalent de 12 % de ses crédits directs pour les rémunérations et 3 % de ses crédits directs pour le soutien ministériel et interministériel. L’équilibre entre les actions du programme n’est pas fondamentalement modifié par la comptabilité d’analyse des coûts. Seul le poids de l’action 04 (rénovation urbaine) passe de 1 % dans les crédits directs à 7 % dans les crédits complets, cette action étant la seule à recevoir des déversements des programmes 135, 217, 309, 333 et 337.
 
 <!-- p. 187 -->
-<!-- entete-page: PROGRAMME 337 -->
 
 # Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville
 
@@ -5406,7 +5229,6 @@ Les déversements nets reçus par le programme 147 représentent l’équivalent
 <!-- /sommaire -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5429,7 +5251,6 @@ Il s’inscrit, d’un point de vue stratégique, dans la poursuite des priorit�
 -Action 1 « Urbanisme, aménagement, logement et habitat » ; - Action 2 « Conduite et pilotage des politiques de l'égalité des territoires, du logement et de la ville ». En gestion, l’ensemble des moyens de ce programme est transféré vers le programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » relevant du MEDDE, prenant ainsi en compte le rattachement commun aux deux ministères de nombreux services, en administration centrale et en services déconcentrés, les communautés de travail qui en découlent et l’origine statutaire des agents qui contribuent aux politiques ministérielles. Dans ce contexte, les indicateurs de performance du programme attachés à ces moyens sont ceux du programme 217.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 337 189 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5456,7 +5277,6 @@ Il s’inscrit, d’un point de vue stratégique, dans la poursuite des priorit�
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5481,7 +5301,6 @@ Il s’inscrit, d’un point de vue stratégique, dans la poursuite des priorit�
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 337 191 -->
 
 <!-- tableau id=p191-t237 pages=191 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5498,7 +5317,6 @@ Il s’inscrit, d’un point de vue stratégique, dans la poursuite des priorit�
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5540,7 +5358,6 @@ L’effet des corrections techniques pour 2014 correspond à l’ajustement de l
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville JUSTIFICATION AU PREMIER EURO Programme n° 337 193 -->
 
 <!-- tableau id=p193-t149 pages=193 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -5575,7 +5392,6 @@ Le PAE du programme « CPPETLV » voté en LFI 2013 s'élevait à 14 194 ETPT. E
 Les dates moyennes d’entrée et de sortie sont les dates moyennes constatées en 2011, retenues dans le cadre du triennal. Les hypothèses de flux sont présentées après mesures de transfert et hors changement de catégorie d’emplois (concours interne, liste d’aptitude, examen professionnel, etc.). Ainsi, le solde entrées/sorties par catégorie d'emplois correspond strictement au schéma d'emplois arrêté par catégorie d'emplois.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Pour les Ouvriers des parcs et ateliers, les flux sont ventilés sur les catégories d'emploi A, B et C en fonction de leur niveau global de rémunération.
 
@@ -5616,7 +5432,6 @@ L’administration centrale comprend : les effectifs de l’action 2 (partie MET
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville JUSTIFICATION AU PREMIER EURO Programme n° 337 195 -->
 
 <!-- tableau id=p195-t137 pages=195 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5662,7 +5477,6 @@ Le Gouvernement a engagé une négociation avec les organisations syndicales afi
 Les dépenses liées à la GIPA sont évaluées pour 2014 à 2,5 M€. Le coût des mesures destinées au relèvement des bas salaires est estimé à 0,9 M€ HCAS sur 2014.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p196-t135 pages=196 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5686,7 +5500,6 @@ L’enveloppe catégorielle dont bénéficieront les agents du METL en 2014 est 
 Le GVT positif indiciaire est évalué à 1,72 % des rémunérations principales de l’ensemble des agents du programme, y compris ceux mis à disposition des collectivités locales dans le cadre de la loi Liberté et responsabilités locales, ce qui représente une progression de la masse salariale de 6,7 M€ hors CAS. Le GVT négatif pour les agents du périmètre non transféré aux collectivités locales représente une réduction de la masse salariale du programme évaluée à 3,3 M€ hors CAS.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville JUSTIFICATION AU PREMIER EURO Programme n° 337 197 -->
 
 <!-- tableau id=p197-t150 pages=197 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -5724,7 +5537,6 @@ Pour 2014, le montant des dépenses de prestations sociales en faveur des agents
 Les dépenses au titre de l’action sociale hors titre 2 sont présentées dans la JPE du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ».
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p198-t170 pages=198 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5783,7 +5595,6 @@ Totaux 0
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville JUSTIFICATION AU PREMIER EURO Programme n° 337 199 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5813,7 +5624,6 @@ Le développement d'un aménagement équilibré et durable des territoires et le
 Pour ce qui concerne les politiques du logement, l'accent sera mis, à l'instar des années précédentes, sur le développement de l'offre de logements sociaux, en vue de favoriser l'accès au logement des publics les plus défavorisés, et l'amélioration du parc existant, tant public que privé (rénovation urbaine, éradication de l'habitat indigne, lutte contre la précarité énergétique, amélioration des performances énergétiques...).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 02 Personnels oeuvrant au soutien du programme Conduite et pilotage de l’égalité des territoires, du logement et de la ville
 
@@ -5853,7 +5663,6 @@ Les effectifs des services déconcentrés regroupent principalement les agents e
 - les effectifs du secrétariat général du ministère.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville ANALYSE DES COÛTS Programme n° 337 201 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5920,7 +5729,6 @@ P147 Politique de la ville
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 ANALYSE DES COÛTS PLF 2014 -->
 
 ### OBSERVATIONS
 

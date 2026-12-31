@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 3 -->
 
 ## Mission Remboursements et dégrèvements
 
@@ -43,7 +42,6 @@ errata: []
 Source : Chorus
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -64,7 +62,6 @@ Les remboursements et dégrèvements ont fortement progressé en 2020 pour attei
 Afin de venir en aide aux entreprises en difficulté, des restitutions de créances des entreprises ont été accélérées pesant sur les dépenses de la mission. À l’inverse, le ralentissement du fonctionnement des services de contrôle fiscal et de gestion des contentieux a pu ralentir les restitutions.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 5 -->
 
 ##### Les dépenses de la mission ont atteint un pic en 2020
 
@@ -75,7 +72,6 @@ Après avoir atteint un très haut niveau en 2020, les remboursements et dégrè
 L’amélioration du premier indicateur de performance, relatif à la rapidité du traitement des dossiers de remboursements de crédit de TVA et de restitutions de trop versé d’IS ayant reçu une suite favorable, traduit la volonté de la DGFiP d’accélérer le traitement des dossiers et de cibler les investigations sur les cas présentant des anomalies manifestes ou une présomption de fraude. Les autres indicateurs se sont dégradés en raison du ralentissement du fonctionnement des services pendant la crise sanitaire.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -86,7 +82,6 @@ Recommandation n°2 (DGFiP) : Prévoir dans la programmation de l’évolution d
 #### Recommandation n°3 (DB, DGFiP) : Comptabiliser les remboursements et dégrèvements d’impôts locaux en dépenses budgétaires de l’État (recommandation reformulée).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 7 -->
 
 ## Sommaire
 
@@ -111,7 +106,6 @@ Introduction ...................................................................
 5.1 Le suivi des recommandations formulées au titre de la gestion 2019 ...................................................................................... 37 5.2 Récapitulatif des recommandations formulées au titre de la gestion 2020 ......................................................................... 39
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 9 -->
 
 ## Introduction
 
@@ -130,7 +124,6 @@ Les raisons pour lesquelles l’État peut être amené à restituer des sommes 
 - des raisons liées à la gestion de l’impôt : corrections apportées au calcul initial de l’impôt à l’avantage du contribuable (suite à la constatation d’une erreur matérielle par exemple) ; remboursements de sommes à la suite d’une décision judiciaire, éventuellement accompagnés du paiement d’intérêts moratoires ; reversements d’impôts perçus dans le cadre de conventions fiscales avec des pays étrangers.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Cette dernière catégorie gestion de l’impôt rassemble également les situations dans lesquelles l’État effectue « l’apurement comptable » d’une créance sans l’avoir recouvrée. Cet apurement conduit à enregistrer une recette comme si la créance était recouvrée. Cette recette « pour ordre » est compensée par l’enregistrement d’une dépense « pour ordre » du même montant sur la mission Remboursements et dégrèvements. Cette procédure s’applique à différents types d’opérations :
 
@@ -151,14 +144,12 @@ Le montant des remboursements et dégrèvements (R&D) est affecté par un grand 
 Les prévisions sont donc difficiles à réaliser. Pour les impôts au plus fort rendement (TVA, IS, IR), les services du ministère des finances prévoient directement les recettes fiscales nettes des remboursements et dégrèvements puis, pour les documents budgétaires, décomposent leurs estimations en une prévision des recettes fiscales brutes et une évaluation des R&D. Par ailleurs, les remboursements et dégrèvements sont des dépenses qui, pour l’essentiel, s’imposent à l’État et ne sont donc pas pilotables en cours de gestion. C’est le cas notamment des remboursements de crédits de TVA, des régularisations de trop versés d’impôt, des restitutions de crédits d’impôt, des décisions de justice.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 11 -->
 
 En conséquence de la difficulté de prévoir les dépenses et de les piloter en cours de gestion, les crédits de la mission Remboursements et dégrèvements sont des crédits évaluatifs (article 10 de la LOLF du 1er août 2001). En cours d’année, les plafonds de crédits des deux programmes peuvent être ajustés, parfois significativement, comme cela a été le cas en 2020, à l’occasion des lois de finances rectificatives, en fonction des dépenses constatées.
 
 Les remboursements et dégrèvements ont augmenté sur longue période passant de 69,4 Md€ en 2005 à 151,0 Md€ en 2020. Cette croissance (+ 117,6 %) excède très largement celle du produit intérieur brut (+ 29,7 %). Sur cette période, ils ont connu une forte croissance depuis 2005 avec un pic en 2009, une phase de décrue jusqu’en 2013, et augmentent de nouveau depuis. Ils s’établissent en 2020 à 6,6 % du PIB.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1 LA CRISE SANITAIRE A CONDUIT À MAJORER LES CRÉDITS DE LA MISSION INSCRITS EN LFI
 
@@ -197,7 +188,6 @@ Si le vote de la LFR 1 (144,9 Md€) a revu à la hausse les crédits ouverts en
 La forte révision de la prévision en LFR 4 (+ 9,8 Md€) provient d’une réévaluation des dépenses de l’action mécanique de l’impôt (+ 5,3 Md€) et de l’action gestion des produits de l’État (+ 4,1 Md€) du programme 200 – Remboursements et dégrèvements d’impôts d’État. Les ouvertures de crédits de la LFR 4 ont été l’occasion de prendre en compte les dynamiques mensuelles observées sur les premiers mois de l’année1. Les inscriptions des trois premières LFR ont été en effet réalisées parfois de manière conventionnelle dans l’urgence, avec une très faible visibilité des effets de la crise et par des administrations dont le fonctionnement a été très fortement perturbé par le premier confinement.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 13 -->
 
 <!-- tableau id=p013-t267 pages=13 -->
 - **Titre** : Tableau n° 1 :  crédits ouverts et consommés de la mission (Md€)
@@ -219,7 +209,6 @@ Plus précisément, les remboursements de crédits de TVA ont été revus de 5,0
 [^1]: 1 Par exemple, il a fallu attendre la LFR 4 pour que soit inscrit le montant effectif des avances de crédits d’impôt à l’IR pourtant décaissées en janvier 2020.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t199 pages=14 -->
 - **Titre** : Tableau n° 2 :  crédits ouverts et consommés de la sous-action mécanique de l’impôt du programme 200
@@ -242,7 +231,6 @@ L’ouverture de crédits de 4,1 Md€ entre la LFR 3 et la LFR 4 sur l’action
 -quelques dégrèvements d’un montant cumulé de 2 Md€ à la suite d’erreurs déclaratives dans la déclaration, en 2020, des revenus de 2019. Ces erreurs, compensées par une hausse à due concurrence des recettes brutes, sont neutres sur les recettes nettes d’IR ; - des reversements à des États étrangers conformément aux conventions internationales. Ainsi, 0,5 Md€, soit une révision de 0,2 Md€ entre LFR 3 et LFR 4, ont été restitués à la Suisse, l’Allemagne et la Belgique correspondant à des compensations fiscales concernant les retraités ou les travailleurs frontaliers. - des remboursements dans le cadre du contentieux OPCVM revus en hausse de 1,1 Md€ entre la LFR 3 et la LFR 4 en raison du 2 Le montant comptabilisé dans les actions mécanique de l’impôt et politiques publiques est fonction de l’ordre, conventionnel, d’imputation des acomptes versés et des crédits d’impôt sur l’impôt dû.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 15 -->
 
 rythme de traitement des dossiers plus rapide que ce qui était anticipé.
 
@@ -271,7 +259,6 @@ En complément des reports qu’il a accordés pour le versement des impôts, l�
 Une mesure législative, votée à l’article 5 de la LFR 3, a permis aux entreprises de mobiliser plus rapidement leur créance de report en arrière de déficits. Le report en arrière d’un déficit sur le bénéfice de l’exercice précédent, dans la limite d’un million d’euros fait en effet naître une créance qui peut être utilisée pour le paiement de l’IS des cinq années suivantes. Si la créance n’a pas été utilisée dans ce délai de cinq ans, l’entreprise peut en demander le remboursement. La LFR 3 a aménagé cette règle pour permettre le remboursement immédiat du stock de créances existant. Ce dispositif, dont le coût était évalué à 0,4 Md€3 n’a été que très peu mobilisé par les entreprises (environ 50 M€4) sans qu’il soit possible de déterminer si cette faible activation provient d’une méconnaissance du dispositif ou d’une volonté de ne pas y recourir.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La LFR 3 a également été l’occasion de permettre aux communes et établissements publics de coopération intercommunale de voter un dégrèvement à hauteur des deux tiers de la cotisation foncière des entreprises de 2020 au bénéfice des entreprises de certains secteurs particulièrement touchés par la crise (tourisme, hôtellerie, restauration, sport, culture, transport aérien, évènementiel). Ce dégrèvement destiné aux entreprises ayant réalisé un chiffre d’affaires inférieur à 150 M€ en 20185, a été adopté par une minorité de collectivités (35 % des EPCI et 4 % des communes). Son coût, retracé dans la première action du programme 201, s’est établi à 0,1 Md€
 
@@ -284,7 +271,6 @@ La DGFiP a d’abord accéléré le traitement des demandes de remboursement de 
 [^3]: 3 Évaluation préalable de l’article 2 du PLFR 3 pour 2020. 4 Donnée provisoire. 5 Dans le cas général.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 17 -->
 
 -le rehaussement du seuil financier pris en compte dans la décision de procéder au traitement automatisé de la demande. Les SIE ont mis à jour ce seuil décidé par leur direction locale en fonction des enjeux financiers, du tissu fiscal et des moyens humains disponibles ; - l’adoption de traitements plus rapides pour certaines demandes orientées en circuit long6 ; - une augmentation des seuils de délégation pour permettre aux SIE de prendre des décisions pour certaines demandes relevant jusque-là de la compétence de la direction locale.
 
@@ -295,7 +281,6 @@ Les restitutions se sont ainsi très fortement accrues au mois de mars 2020 (8,6
 [^6]: 6 Selon le risque et les enjeux, les demandes de remboursement de crédits de TVA sont expertisées selon un circuit court (par les SIE) ou selon un circuit long (dans les pôles de compétence et d’expertise – PCE). En pratique, les SIE vérifient la régularité formelle d’une demande en circuit court tandis que les PCE procèdent à une instruction au fond des demandes en circuit long.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### Graphique n° 3 : évolution mensuelle des remboursements de crédits de TVA par rapport au même mois de l’année 2019
 
@@ -350,7 +335,6 @@ Faisant suite à l’annonce du report de l’acompte de l’IS payable au 15 ma
 Toujours en matière d’IS, des consignes ont été données aux services gestionnaires pour traiter de manière accélérée les demandes de remboursement de crédit d’impôt.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 19 -->
 
 ##### Graphique n° 4 : évolution mensuelle des remboursements de crédits d’impôts à l’IS par rapport au même mois de l’année 2019
 
@@ -423,14 +407,12 @@ Certaines activités qualifiées de non prioritaires dans le plan de continuité
 [^7]: 7 Arrêté du 18 mars 2020 relevant temporairement les plafonds de délégation de signature s’agissant des demandes de remboursement de crédit de taxe sur la valeur ajoutée et de remboursement de crédit d’impôt.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Par ailleurs, le ralentissement de l’activité des services de la publicité foncière (SPF) a allongé les délais de mise à jour du fichier immobilier et majoré les contentieux d’attribution en matière de taxe foncière (cf. infra 2.2).
 
 Enfin, les retards de mise à jour des occupants des locaux a également entraîné un surcroît de dépenses contentieuses en matière de taxe d’habitation.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 21 -->
 
 # 2 LES DÉPENSES ONT FORTEMENT PROGRESSÉ EN 2020 PAR RAPPORT À 2019
 
@@ -466,7 +448,6 @@ La progression des dépenses de remboursements et dégrèvements d’impôts d�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Source : DGFiP
 
@@ -491,7 +472,6 @@ Les dépenses de l’action 200-11 - mécanique de l’impôt progressent de 10,
 Les remboursements de crédit de TVA ont progressé sensiblement (+ 5,2 %) pour atteindre 60,0 Md€ (après 57,1 Md€ en 2019) en dépit d’un recul de la TVA brute collectée (- 3,5 %). Cet accroissement s’explique, d’une part par une hausse des dépôts de demande de remboursement (2,0 Md€) et d’autre part par l’accélération du rythme de traitement des 8 Le crédit d’impôt modernisation du recouvrement (CIMR) efface l’impôt dû au titre des revenus courants 2018 (année blanche) inclus dans le champ de la réforme du prélèvement à la source. Une partie complémentaire du CIMR (BIC, BNC, BA, revenus de dirigeants) pouvait être déclarée au titre des revenus 2019 et donner lieu à un crédit d’impôt en 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 23 -->
 
 demandes (0,9 Md€). Si ce dernier effet émane d’une volonté de l’administration de faire bénéficier les entreprises au plus vite de leur créance (cf. supra), la hausse du dépôt des demandes concomitantes à la chute de TVA collectée s’explique par deux phénomènes.
 
@@ -536,7 +516,6 @@ Source : Documents budgétaires et DGFiP
 Ces accroissements de dépenses de l’action mécanique de l’impôt ont été, en partie, compensés par le repli de 3,9 Md€ des remboursements d’excédents d’impôt sur les sociétés. Ce recul s’explique d’une part, par la forte accélération du bénéfice fiscal en 2019 (+ 19,4 % de croissance contre 3,8 % en 2018) due essentiellement aux allégements de cotisations sociales accordés en substitution du CICE et, d’autre part, par la suppression du CICE.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 A contrario, le remboursement du premier acompte déjà acquitté (cf. supra 1.2.1) a raffermi les dépenses (0,8 Md€). Ces décaissements sont neutres sur les recettes nettes d’IS puisqu’une écriture de recette leur est associée.
 
@@ -567,7 +546,6 @@ La baisse des remboursements de crédits d’impôt pour prêts à taux zéro (0
 À l’inverse, la forte progression des restitutions de crédit d’impôt recherche (4,9 Md€ après 4,2 Md€ en 2019 soit + 15,0 %) n’a pas été compensée par une baisse des montants imputés. Au contraire, les imputations ont également progressé (+ 0,5 Md€) de sorte que les entreprises ont davantage utilisé en 2020 ce dispositif (7,7 Md€ pour la somme des fractions imputées et restituées contre 6,6 Md€ en 2019).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 25 -->
 
 <!-- tableau id=p025-t192 pages=25 -->
 - **Titre** : Tableau n° 8 :  crédits d’impôts à l’IS (en M€)
@@ -606,7 +584,6 @@ Les remboursements et dégrèvements de l’action gestion des produits de l’�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Lecture : AID : autres impôts directs et taxes assimilées – ENR : enregistrement, timbre, autres contributions et taxes indirectes – IM : intérêts moratoires.
 
@@ -633,7 +610,6 @@ Le dénouement de ces contentieux exceptionnels, souvent anciens, explique la fo
 Source : DGFiP Lecture : Si le graphique représente les intérêts moratoires, remises de débets et dations en paiement, les intérêts moratoires représentent une fraction très majoritaire 9 Ce chiffre, ainsi que le suivant, est hors intérêts moratoires.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 27 -->
 
 de l’ensemble (92 % en 2020) si bien que la dynamique de la série est celle des intérêts moratoires versés.
 
@@ -666,7 +642,6 @@ La dépense relative à la première sous-action « Taxe professionnelle et cont
 [^10]: 10 Cf page 17 de la note d’exécution budgétaire de 2019 de la mission Remboursements et dégrèvements, disponible sur www.ccomptes.fr, pour une description détaillée.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 (6,1 Md€ après 6,2 Md€ en 2019) en raison de l’évolution opposée de ses deux principales composantes : le plafonnement sur la valeur ajoutée (1,2 Md€ en 2020 soit + 65 M€ par rapport à 2019) et le dégrèvement barémique de cotisation sur la valeur ajoutée des entreprises (CVAE – 4,5 Md€ en 2020 soit - 45 M€).
 
@@ -713,7 +688,6 @@ Cette progression provient, d’une part, du renchérissement du coût du dégr�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 29 -->
 
 Cette situation s’explique par la hausse du délai moyen de mise à jour du fichier immobilier en 2020 (142 jours soit presque cinq mois contre 130 jours en 2019) en raison du ralentissement de l’activité des services de la publicité foncière (SPF) durant la période de confinement.
 
@@ -737,12 +711,10 @@ Les dégrèvements de taxe d’habitation continuent de croître (14,5 Md€ en 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Enfin, les admissions en non-valeur sur les impôts locaux n’ont pas varié entre 2019 et 2020 (0,5 Md€).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 31 -->
 
 # 3 LA DEPENSE DEVRAIT DECROÎTRE À PARTIR DE 2021
 
@@ -769,7 +741,6 @@ Source : document budgétaires, comptes nationaux
 Plusieurs raisons expliquent ce fort dynamisme. D’abord, la création du CICE dopant sensiblement les restitutions d’IS à partir de 2014 (10,6 Md€ remboursés en 2019 avant sa suppression) a plus que compensé la disparition de la prime pour l’emploi qui atteignait 2,0 Md€ en 2015 avant sa suppression. Ensuite, la mise en place du prélèvement à la source de l’impôt sur le revenu, conduisant à la mise en place de versements d’acomptes, ne prenant pas en compte les réductions et crédits d’impôts, et d’un solde a accru les restitutions d’IR d’environ 15 Md€. L’émergence de contentieux de série (précompte, OPCVM, taxe à 3 % sur les dividendes) a, dans le même temps, soutenu la dépense.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### Graphique n° 9 : remboursements et dégrèvements liés à la gestion de l’impôt (en Md€)
 
@@ -806,7 +777,6 @@ Après avoir beaucoup progressé depuis une décennie, la dépense devrait très
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 33 -->
 
 Source : DGFiP
 
@@ -838,7 +808,6 @@ Les remboursements et dégrèvements d’impôts locaux se replieront fortement 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 # 4 LE FONCTIONNEMENT RALENTI DES SERVICES PENDANT LA CRISE EXPLIQUE LA DEGRADATION DE LA PLUPART DES INDICATEURS DE PERFORMANCE
 
@@ -859,7 +828,6 @@ L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de cr�
 Cette hausse retraçant la volonté de soutenir la trésorerie des entreprises dans le contexte de crise peut être rapprochée de celle observée en 2009, l’indicateur avait alors atteint 93,4 %.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 35 -->
 
 ##### Graphique n° 10 : part des restitutions de crédit de TVA et de trop versé d’IS ayant reçu une suite favorable ou partiellement favorable traitées dans un délai égal ou inférieur à 30 jours
 
@@ -942,7 +910,6 @@ L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TV
 L’indicateur 1.3 « Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux » a également régressé (94,4 % après 95,6 % en 2019) pour s’établir à un niveau proche de la cible fixée (94,6 %).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t226 pages=36 -->
 - **Titre** : Tableau n° 18 :  valeurs de l’indicateur 1.3 du programme 200
@@ -971,7 +938,6 @@ Le maintien de la taxe d’habitation pour les seules résidences secondaires d�
 Il serait souhaitable de le supprimer et de créer, à la place, un indicateur favorisant un meilleur suivi de la gestion des régularisations d’impôt sur le revenu. Cela permettrait de compléter le premier indicateur du programme 200 – Remboursements et dégrèvements d’impôts d’État qui ne retrace les restitutions qu’aux seules entreprises.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 37 -->
 
 # 5 LES RECOMMANDATIONS DE LA COUR
 
@@ -994,7 +960,6 @@ L’administration s’est déclarée défavorable à cette recommandation pour 
 - les outils informatiques ne permettent d’effectuer que des décompositions partielles (l’année de mise en recouvrement d’une créance d’impôt auto-liquidé faisant l’objet d’une admission en non-valeur n’est pas connue).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Face aux difficultés du système d’information à satisfaire pleinement dans l’immédiat cette recommandation, la Cour la reformule. Celle-ci participe en effet d’un souci d’améliorer l’information apportée au Parlement face aux enjeux financier, d’égalité devant l’impôt et d’efficacité de l’action publique que recouvrent ces ANV.
 
@@ -1019,7 +984,6 @@ La DGFiP s’est déclarée également défavorable à cette recommandation pour
 Le rattachement des dégrèvements d’impôts locaux à une mission de dépense budgétaire regroupant également le prélèvement sur recettes aux collectivités territoriales, la fiscalité partagée et les dépenses de l’actuelle mission Relations avec les collectivités territoriales permettrait une clarification importante du financement des collectivités comme l’a souligné le rapport public thématique de novembre 2020 de la Cour relatif à la gouvernance des finances publiques11. La Cour maintient donc sa recommandation en la reformulant.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 39 -->
 
 ### 5.2 Récapitulatif des recommandations formulées au titre de la gestion 2020
 
@@ -1032,7 +996,6 @@ Recommandation n°3 (DB, DGFiP) : Comptabiliser les remboursements et dégrèvem
 [^11]: 11 ²Cour des comptes, Rapport public thématique, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, novembre 2020, 159 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1041,7 +1004,6 @@ Cour des comptes, Note d’analyse de l’exécution budgétaire 2019 de la miss
 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, novembre 2020, disponible sur www.ccomptes.fr.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 41 -->
 
 <!-- tableau id=p041-t232 pages=41 -->
 - **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2019
@@ -1054,7 +1016,6 @@ Cour des comptes, Les finances publiques : pour une réforme du cadre organique 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Désaccord de la DGFiP pour les raisons suivantes : - analogie avec la comptabilisation des PSR ; - en comptabilité nationale, les remboursements et dégrèvements d’impôts locaux sont des moindres recettes ; - la lisibilité et le pilotage des dépenses seraient affectés ; - l’effort de l’État en faveur des collectivités est déjà présenté dans une annexe budgétaire.
 

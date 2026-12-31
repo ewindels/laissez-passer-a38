@@ -176,7 +176,6 @@ R É P U B L I Q U E F R A N Ç A I S E
 # Exposé général des motifs
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 #### Orientations générales et équilibre budgétaire du projet de loi de finances pour 2018
 
@@ -205,7 +204,6 @@ Le Gouvernement a, dès son entrée en fonction, demandé à la Cour des comptes
 Le présent projet de loi de finances corrige les sous-budgétisations sous-jacentes à la loi de finances initiale pour 2017. L’ampleur des impasses révélées par la Cour des comptes a rendu nécessaire un décret d’avance et un décret d’annulation, conduisant à rehausser significativement, sur la base d’une analyse fine des besoins des ministères, une partie des crédits ministériels afin de financer les dépenses obligatoires omises dans la loi de finances. Au total les mesures de redressement prises à l'été s’élèvent à 4,2 Md€.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 9 -->
 
 Les sous-budgétisations concernant pour une large part des dépenses obligatoires récurrentes, la mise à niveau des crédits est nécessaire au-delà de 2017. Pour cette raison, le Gouvernement a veillé à ce que chacune des sous-budgétisations identifiées par la Cour des comptes soit remise à niveau, en rehaussant le niveau de crédits correspondants. Le Gouvernement revoit par ailleurs le niveau des provisions : la mission « Agriculture, alimentation, forêt et affaires rurales » porte en 2018, pour la première fois, une provision pour risques et aléas de 300 M€ ; la provision pour opérations extérieures (OPEX) de la mission « Défense » est augmentée de 200 M€ par an dès 2018, pour atteindre 1,1 Md€ en 2020.
 
@@ -224,7 +222,6 @@ La décélération des dépenses de l’État sera poursuivie et amplifiée tout
 ###### Évolution des crédits entre 2016 et 2022
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 Pour ce qui est du périmètre, plus large, de l’objectif de dépenses totales de l’État (ODETE), la dépense progresserait de 0,6 %, en volume, en moyenne entre 2017 et 2022. Le dynamisme plus important des dépenses totales de l’État se justifie par les contraintes propres aux autres dépenses, n’entrant pas dans le champ de la norme des dépenses pilotables, comme les pensions, la charge de la dette ou le prélèvement sur recettes à destination de l’Union européenne (PSR UE). La trajectoire de charge de la dette, en particulier, est assise sur une remontée régulière et progressive des taux d’intérêt sur la période couverte.
 
@@ -243,7 +240,6 @@ Cette réforme permet d’alléger la charge résultant de cet impôt, dont le p
 La baisse des cotisations sociales, financée par la hausse de la contribution sociale généralisée (CSG), augmentera de 7 Md€ le pouvoir d’achat des actifs. Dans le cadre du projet de loi de financement de la sécurité sociale pour 2018, 0,75 point de cotisation maladie et 1,45 point de cotisation chômage seront supprimés pour les salariés dès le 1er janvier 2018. Les cotisations chômage seront ensuite intégralement supprimées à compter du 1er octobre, grâce à la suppression supplémentaire des 0,95 point de cotisation restant. Les travailleurs indépendants bénéficieront d’une baisse des cotisations sociales assises sur leurs revenus d’activité qui compensera totalement, pour tous, le surcoût de la CSG (suppression de la cotisation d’allocations familiales pour la très grande majorité des travailleurs indépendants). En outre, une exonération dégressive des cotisations d’assurance maladie et maternité se traduira par un gain de pouvoir d’achat pour 75 % des travailleurs indépendants, ceux dont les revenus annuels nets sont inférieurs à 43 000 € environ. Ces baisses de charges, financées par une hausse de 1,7 point de la contribution sociale généralisée due par un ensemble plus large de contribuables et sur un champ plus large de revenus, auront pour effet d’augmenter le pouvoir d’achat des salariés et de renforcer la justice du financement de notre protection sociale. En année pleine, le gain pour les actifs s’élèvera à 7 Md€. Le maintien de celui des agents de la fonction publique d’État sera garanti par la suppression de la contribution exceptionnelle de solidarité (CES), prévue dans le présent projet de loi de finances et par les autres mesures de compensation qui seront discutées avec les organisations syndicales dans le cadre du « Rendez-vous salarial » de cet automne.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 11 -->
 
 Le pouvoir d’achat des salariés les plus modestes sera augmenté par la revalorisation de la prime d’activité. Portée par la mission « Solidarité, égalité des chances et insertion », la prime d’activité, entrée en vigueur le 1er janvier 2016, sera progressivement revalorisée de 80 € par mois, dont 20 € dès le 1er octobre 2018, soit un effort budgétaire supplémentaire de 1,2 Md€ sur le quinquennat. En parallèle, le barème et les ressources prises en compte pour le calcul de la prime d’activité seront modifiées pour assurer un meilleur ciblage des prestations destinées au soutien à l’activité.
 
@@ -264,7 +260,6 @@ Le Gouvernement active de nouvelles protections en renforçant le soutien à des
 L'allègement du coût du travail sera amélioré grâce à la transformation du crédit d’impôt pour la compétitivité et l’emploi (CICE) et du crédit d’impôt de taxe sur les salaires (CITS) en allègement pérenne de cotisations sociales patronales à compter de 2019. En effet, si ces dispositifs visant à alléger le coût du travail ont contribué à la restauration des marges des entreprises et au soutien à l’emploi, le mécanisme du crédit d'impôt aboutit à ce que les sommes correspondantes soient versées aux entreprises l'année suivant l'exercice y ouvrant droit. Ils seront remplacés par un dispositif de réduction des cotisations sociales sur les salaires inférieurs à 2,5 SMIC, qui sera renforcé sur les bas salaires. Ce dispositif conduira à un allègement immédiat et à ainsi qu’à un meilleur ciblage sur les bas salaires et sera donc plus efficace pour l’emploi.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 Le projet de loi de finances pour 2018 comporte, conformément aux engagements du Gouvernement, une trajectoire ambitieuse de baisse du taux de l'impôt sur les sociétés qui sera ramené à 25 % d'ici 2022. Les PME continueront de bénéficier d'un soutien particulier grâce à la préservation du taux réduit de 15 % sur les 38 120 premiers euros de bénéfices pour celles dont le chiffre d'affaires est inférieur à 7,63 M€ et au maintien, pour toutes les sociétés, sur les exercices 2018 et 2019, du taux de 28 % sur la part des bénéfices inférieurs à 500 000 €.
 
@@ -289,7 +284,6 @@ Dès 2018, l’impôt de solidarité sur la fortune (ISF), singularité françai
 Le projet de loi de finances pour 2018 porte également une réforme globale du régime d’imposition des revenus de l’épargne, dans une logique de simplification des dispositifs existants, afin d’en améliorer la lisibilité et la prévisibilité. Il instaure, ainsi, un taux forfaitaire unique d’imposition des revenus mobiliers de 30 % (qui se décompose en 17,2 % des cotisations sociales et 12,8 % d’impôt sur le revenu) applicable aux produits et gains de cession dégagés par les investissements mobiliers des particuliers. Cette réforme permet d’harmoniser le taux et les modalités d’imposition de la majeure partie des revenus de l’épargne mobilière et de rapprocher la France des règles fiscales en vigueur dans beaucoup d’États européens. En réduisant les taux marginaux d’imposition, la réforme contribuera également à améliorer l’allocation de l’épargne vers le capital des entreprises, placement présentant un niveau plus élevé de risque et de rendement. En outre, les contribuables les plus modestes, dont le niveau d’imposition résultant de l’ancien régime serait plus favorable, conserveront la possibilité d’opter pour la soumission de leurs revenus mobiliers au barème de l’impôt sur le revenu.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 13 -->
 
 Les produits d’épargne populaire (livret A, LDD, contrat d'assurance-vie des assurés pour lesquels le montant total des encours est inférieur à 150 000 €) et les produits fortement investis en actions (PEA, PEA-PME) conserveront leur régime fiscal favorable.
 
@@ -310,7 +304,6 @@ Le soutien à l’investissement des collectivités territoriales sera poursuivi
 Le présent projet de loi de finances porte la première année de l’application du Plan Climat décidé par le Gouvernement. 20 Md€ du Grand plan d’investissement (GPI) seront dédiés à l’accélération de la transition écologique, en poursuivant des objectifs d’une ambition inédite, notamment dans la rénovation thermique et les énergies renouvelables. La programmation retenue permet des mesures fortes d’accompagnement des citoyens dans la transition écologique. Ainsi, le chèque énergie sera généralisé dès 2018 et revalorisé à partir de 2019 et la prime à la conversion des véhicules polluants souhaitée par le Président de la République sera mise en place dès 2018.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 En matière de transports, le présent projet de loi de finances traduit la priorité accordée aux transports du quotidien par la hausse des moyens accordés à l’entretien et à la régénération du réseau routier national non concédé et du réseau fluvial, de même que par la pause réalisée sur les grands projets d’infrastructure.
 
@@ -331,7 +324,6 @@ L’État accompagne également les investisseurs afin de développer l’offre 
 De même, le dispositif du prêt à taux zéro (PTZ), également applicable jusqu'au 31 décembre 2017, constitue un outil de soutien à l’accession à la propriété des ménages à revenus modestes et intermédiaires. Le projet de loi de finances pour 2018 proroge pour quatre années supplémentaires ce dispositif, soit jusqu’au 31 décembre 2021. Il sera recentré, pour les acquisitions-rénovations dans l’ancien, sur les zones qui ne sont pas marquées par un déséquilibre entre l'offre et la demande de logements et, pour les constructions neuves, dans les zones où les besoins en logements sont les plus importants.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 15 -->
 
 ###### g. Soutenir nos armées, soutenir l’effort de sécurité et de justice
 
@@ -350,7 +342,6 @@ Conformément aux engagements présidentiels, 10 000 emplois supplémentaires vi
 En 2017, le déficit de l’État devrait être supérieur de 7,2 Md€ à la prévision initiale. Cet écart résulte des surévaluations de recettes et surtout des sous-budgétisations et risques sur les dépenses identifiés par la Cour des comptes dans son audit des finances publiques de juin 2017. La Cour des comptes avait estimé que les risques sur les dépenses pourraient excéder jusqu’à 6,6 Md€ la budgétisation initiale. Grâce au plan de redressement d’une ampleur inédite mis en œuvre en juillet dernier, pour 4,2 Md€ dont 3,3 Md€ par annulation de crédits, ces dépassements devraient être ramenés à 2,4 Md€ au-dessus de la loi de finances initiale pour 2017 (hors part de la recapitalisation du secteur énergétique financée par crédits du budget général). Ensuite, les prévisions de recettes sont revues à la baisse d’environ 2,8 Md€ (y compris excédents de recettes prévus sur le compte d’affectation spéciale « Transition énergétique » et sur le compte d’avances aux collectivités territoriales), afin de tenir compte de la réalité des encaissements. Enfin les recapitalisations des entreprises du secteur de l’énergie conduisent à dégrader le déficit budgétaire de 2,1 Md€ supplémentaires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 Le déficit de l’État sera l’an prochain supérieur de 6,4 Md€ à celui prévu en exécution 2017 et se situerait à 82,9 Md€. L’État supportant l’intégralité de l’impact des baisses de prélèvements obligatoires, son déficit est appelé à se dégrader en 2018, tandis que les soldes des administrations de sécurité sociale et des collectivités territoriales s’améliorent. Ainsi, les principales mesures nouvelles en recettes seraient financées par l’État, pour un coût global d’environ 10 Md€. L’évolution spontanée des recettes fiscales (10,2 Md€) serait partiellement consommée par la rebudgétisation de la contribution exceptionnelle de solidarité (coût de 1,5 Md€ supporté par le budget de l’État), par la dynamique du prélèvement sur recettes au profit de l’Union européenne (en hausse de 2,3 Md€) et par les premiers décaissements au titre du troisième volet du programme d’investissements d’avenir (coût de 1,1 Md€ en 2018). La progression des dépenses pilotables serait limitée à seulement 1,7 Md€ par rapport à l’exécution prévisible en 2017.
 
@@ -367,7 +358,6 @@ Au sein de cet agrégat, plusieurs évolutions doivent être distinguées :
 - les dépenses pilotables des comptes spéciaux et les dépenses des budgets annexes seront stables, à 13,3 Md€.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 17 -->
 
 ###### 3. Les recettes
 
@@ -394,7 +384,6 @@ Au sein de cet agrégat, plusieurs évolutions doivent être distinguées :
 - par ailleurs, les mesures de transfert entre sous-secteurs représentent un solde de + 0,2 Md€ ; ce montant recouvre, d’une part, le transfert de TVA aux régions en remplacement d’une partie de la dotation globale de fonctionnement (- 4,1 Md€) et, d’autre part, les transferts à destination des administrations de sécurité sociale qui sont diminués de 4,3 Md€ via l’affectation à l’État du rendement des prélèvements de solidarité, jusqu’alors affectés au Fonds de solidarité vieillesse (+ 2,6 Md€), et la diminution de la fraction de TVA affectée aux organismes de sécurité sociale (+ 1,7 Md€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 Les recettes non fiscales s’établiraient à 13,0 Md€ en 2017 et à 13,2 Md€ en 2018. À la suite des remarques formulées par la Cour des comptes dans son audit, les prévisions initiales ont été corrigées afin de tenir compte de la réalité des encaissements, notamment en ce qui concerne les reversements au titre des garanties sur le commerce extérieur (prévision revue à 0,3 Md€ en 2017 et à 0,6 Md€ en 2018) et les amendes prononcées par l’Autorité de la concurrence (prévision revue à 0,5 Md€ en 2017 et en 2018).
 
@@ -411,7 +400,6 @@ Cette révision résulte principalement des deux éléments suivants :
 - les contrecoups constatés sur le solde du compte retraçant les participations financières de l’État (+ 2,1 Md€), sur le solde du compte de commerce « Soutien financier au commerce extérieur » (- 3,8 Md€) et sur le solde du compte d’affectation spéciale « Transition énergétique » (- 0,5 Md€) qui reviendraient à l’équilibre en 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 19 -->
 
 ##### III. L’évolution des effectifs de l’État et de ses opérateurs dans le projet de loi de finances pour 2018
 
@@ -436,7 +424,6 @@ Le schéma d’emplois prévu pour 2018 contribue à hauteur de - 682 équivalen
 - l’effet en année pleine des hausses d’effectifs intervenues en 2017 (+ 10 392 ETPT). Cet effet report est particulièrement prononcé au ministère de l’éducation nationale (+ 7 774 ETPT), où les recrutements interviennent en septembre et pèsent pour les deux tiers sur l’année suivante.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 ###### 3. Les plafonds d’emplois des opérateurs sont en diminution à périmètre constant, en cohérence avec les suppressions d’emplois prévues pour 2018.
 
@@ -467,7 +454,6 @@ Les normes de dépenses fixées sur le périmètre hors charge de la dette et pe
 Le prélèvement sur recettes à destination de l’Union européenne n’est pas intégré à la nouvelle norme de dépenses pilotables de l’État. Il était, jusqu’ici, décompté au sein de la norme hors charge de la dette et pensions. Il s’agit pourtant d’une dépense contrainte par les cadres financiers pluriannuels européens négociés tous les six ans et, annuellement, par l’exécution effective du budget de l’Union européenne qui connaît de fortes variations à la fois d’année en année (rattrapage, par exemple, de la sous-exécution des plafonds du cadre financier pluriannuel) et au cours de l’année (à la suite de l’adoption de budgets rectificatifs). Selon les années, les variations du PSR UE ont pu constituer des effets d’aubaine pour les autres dépenses ou au contraire des contraintes insurmontables. En raison de ces aléas et de son caractère non pilotable, ce prélèvement n’est donc pas intégré à la nouvelle norme de dépenses pilotables de l’État.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 21 -->
 
 Le prélèvement sur recettes à destination des collectivités territoriales n’est pas intégré à la nouvelle norme de dépenses pilotables de l’État. L’inclusion de ces concours dans la norme hors charge de la dette et pensions a pesé dans les choix de limitation des concours à l’inflation, puis à la stabilisation en valeur et enfin à une baisse dans le cadre du plan d’économies engagé en 2014. Le Gouvernement a fait le choix d’un nouveau mode de relation avec les collectivités territoriales, fondé sur une approche contractuelle. Il est ainsi assumé de demander un effort aux collectivités territoriales en contrepartie de la stabilité de leurs dotations, indépendamment des choix faits sur les autres dépenses de l’État.
 
@@ -500,7 +486,6 @@ L’objectif de dépenses totales de l’État (ODETE) comprend, outre le périm
 Les éventuels flux financiers entre ces différents agrégats sont retraités.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 ###### 2. Les changements de périmètre affectant le projet de loi de finances pour 2018
 
@@ -531,7 +516,6 @@ Les mesures de périmètre liées à une évolution de la fiscalité ou assimil�
 - la compensation de la taxe sur la valeur ajoutée payée à partir de la mission « Recherche et enseignement supérieur » à la suite du nouvel assujettissement des établissements publics à caractère industriel et commercial.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 23 -->
 
 ###### Les mesures de périmètre relatives aux prélèvements sur recettes.
 
@@ -552,7 +536,6 @@ La suppression du fonds de solidarité, et la reprise sur le budget de l’État
 La compensation de la baisse des cotisations maladie des exploitants agricoles avait par ailleurs donné lieu à mesure de périmètre dans le PLF pour 2017 à la suite du rehaussement de crédits de la mission « Agriculture, alimentation, forêt et affaires rurales ». L’arrêt de cette compensation, parallèlement à l’unification du barème de ces cotisations avec celui applicable aux autres travailleurs indépendants, donne lieu par symétrie à la prise en compte d’une mesure de périmètre négative sur cette même mission de 350 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 <!-- tableau id=p024-t148 pages=24 -->
 - **Titre** : 3.  Typologie des changements de périmètre depuis 2014
@@ -579,7 +562,6 @@ La compensation de la baisse des cotisations maladie des exploitants agricoles a
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 25 -->
 
 ##### V. Mesures envisagées pour assurer en gestion le respect du plafond global des dépenses du projet de loi de finances pour 2018
 
@@ -592,7 +574,6 @@ Au total, un niveau de réserve d’environ 4 Md€ en crédits de paiement sera
 Le Gouvernement souhaite par ailleurs renforcer le rôle du Parlement lors de l’examen de la loi de règlement. Les débats sur la gestion passée doivent en effet permettre de nourrir davantage la préparation de la loi de finances. En 2018, le Gouvernement s’engage ainsi à rénover les usages pour que ce texte financier soit davantage exploité pour éclairer le débat public sur la situation des finances publiques.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
 #### Évaluation des recettes du budget général
 
@@ -626,7 +607,6 @@ Le Gouvernement souhaite par ailleurs renforcer le rôle du Parlement lors de l�
 # Articles du projet de loi et exposé des motifs par article
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 # PROJET DE LOI
 
@@ -643,7 +623,6 @@ Décrète :
 Le présent projet de loi, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l'économie et des finances et par le ministre de l'action et des comptes publics, qui sont chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 29 -->
 
 ###### Article liminaire : Prévisions de solde structurel et de solde effectif de l’ensemble des administrations publiques de l’année 2018, prévisions d’exécution 2017 et exécution 2016
 
@@ -675,7 +654,6 @@ En 2017, le solde public atteindrait - 2,9 % du PIB, un niveau qui, combiné ave
 En 2018, le déficit public serait de - 2,6 %, soit une amélioration de 0,4 point de PIB par rapport à 2017. Cette amélioration serait portée, en partie, par la conjoncture (pour 0,2 point) et par une amélioration du solde structurel de 0,1 point. L’amélioration structurelle serait portée par un effort en dépense de 0,4 point, en partie compensé par l’impact des baisses de prélèvements obligatoires prévues en faveur des ménages et des entreprises (0,3 point de PIB potentiel) ainsi que par la prise en compte de la composante non discrétionnaire, qui pénaliserait l’ajustement structurel à hauteur de 0,1 point de PIB potentiel, principalement en raison du faible dynamisme des recettes hors prélèvements obligatoires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ## PREMIÈRE PARTIE : CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 
@@ -702,7 +680,6 @@ En 2018, le déficit public serait de - 2,6 %, soit une amélioration de 0,4 poi
 Cet article reprend l’autorisation annuelle de percevoir les impôts et produits existants et fixe, comme chaque année, les conditions de l’entrée en vigueur des dispositions qui ne comportent pas de date d’application particulière.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 31 -->
 
 #### B. – Mesures fiscales
 
@@ -729,7 +706,6 @@ Ces dispositions s’appliqueront pour l’imposition des revenus de l'année  2
 Le coût de la mesure est évalué à 1 100 millions d’euros.
 
 <!-- p. 32 -->
-<!-- entete-page: Article 3 : 32 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Dégrèvement de la taxe d'habitation sur la résidence principale
 
@@ -788,7 +764,6 @@ Le coût de la mesure est évalué à 1 100 millions d’euros.
 (27) « 1° Les revenus mentionnés au I s'apprécient dans les conditions prévues au IV de l'article 1391 B ter ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 33 -->
 
 (28) « 2° Le taux global de taxe d'habitation comprend le taux des taxes spéciales d'équipement additionnelles à la taxe d'habitation ainsi que celui de la taxe pour la gestion des milieux aquatiques et la prévention des inondations.
 
@@ -847,7 +822,6 @@ Le coût de la mesure est évalué à 1 100 millions d’euros.
 (55) 3° Le b du 2°, le 3°, le 4°, le b du 5°, le b du 7°, le a du 8°, le a du 9°, les a et c du 10° du I et le 3° du II s'appliquent à compter des impositions établies au titre de 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ##### Exposé des motifs
 
@@ -864,7 +838,6 @@ Pour les foyers dont les ressources se situent entre ces limites et celles de 28
 De façon à préserver l'autonomie financière des collectivités, l’Etat prendra en charge les dégrèvements, dans la limite des taux et des abattements en vigueur pour les impositions de 2017, les éventuelles augmentations de taux ou d’abattements étant supportées par les contribuables. Un mécanisme de limitation des hausses de taux décidées ultérieurement par les collectivités et de prise en charge de leurs conséquences, de manière à garantir un dégrèvement complet, en 2020, pour les foyers concernés, sera discuté dans le cadre de la conférence nationale des territoires. Dans ce cadre sera également mise à l'étude une refonte plus globale de la fiscalité locale.
 
 <!-- p. 35 -->
-<!-- entete-page: Article 4 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 35 -->
 
 ###### Aménagement de l'assiette de taux réduit de TVA applicable aux services de presse en ligne
 
@@ -889,7 +862,6 @@ La mise en œuvre de ces règles s’effectue ainsi sous le contrôle de l’adm
 Afin d’apporter cette sécurité et d’assurer de bonnes conditions de concurrence, tout en préservant le soutien que représente le taux particulier de 2,10 % au développement et au pluralisme de la presse ainsi que la simplicité dans la gestion de l'impôt pour les opérateurs, la mesure proposée a pour objet de prévoir des règles spécifiques objectives de ventilation d'assiette, à l'instar de celles prévues pour les offres de services de télécommunication comprenant un service de télévision, en fixant l'assiette du taux réduit applicable aux services de presse en ligne à raison du coût d'acquisition de ces services de presse.
 
 <!-- p. 36 -->
-<!-- entete-page: Article 5 : 36 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Exonération de TVA et d'IS : services à la personne
 
@@ -908,7 +880,6 @@ Depuis l’entrée en vigueur de la loi ASV, l’agrément dont la détention su
 Le présent article modifie ainsi le CGI afin d’éviter que les associations de services à la personne qui obtiennent une telle autorisation ne perdent le bénéfice des exonérations d’IS et de TVA qui leur étaient jusqu’à présent applicables.
 
 <!-- p. 37 -->
-<!-- entete-page: Article 6 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 37 -->
 
 ###### Extension de l'exonération de TVA applicable aux psychothérapeutes et psychologues
 
@@ -927,7 +898,6 @@ Pour les psychologues et psychothérapeutes, le bénéfice de cette exonération
 L’exonération s’appliquera désormais également aux soins dispensés par les psychologues et psychothérapeutes qui, après examen de leur situation individuelle par l’autorité administrative compétente, se voient reconnaître les qualifications professionnelles requises pour l’usage du titre et sont donc enregistrés sur le système d’information national des professionnels relevant du code de la santé publique (registre ADELI).
 
 <!-- p. 38 -->
-<!-- entete-page: Article 7 : 38 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Aménagement des modalités de calcul et de répartition de la CVAE
 
@@ -968,12 +938,10 @@ D'une part, pour favoriser les territoires accueillant des établissements indus
 [^1]: 1 Décision no 2017-629 QPC.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 39 -->
 
 D'autre part, l’article 51 de la loi de finances rectificative pour 2016 prévoit, à compter de 2018, une répartition de la valeur ajoutée des entreprises membres d’un groupe fiscal en fonction des valeurs locatives foncières et des effectifs salariés de l’ensemble des établissements des entreprises membres du groupe. Or, l’application de ces nouvelles modalités conduirait à une variation de la CVAE perçue par les collectivités territoriales décorrélée de l’activité économique de leur territoire, à une perte de lisibilité et de prévisibilité, en matière de perception de la CVAE, pour ces mêmes collectivités et au renforcement des obligations déclaratives de près de 50 000 entreprises. Pour ces raisons, le présent article propose l’abrogation de l’article 51 de la loi de finances rectificative pour 2016.
 
 <!-- p. 40 -->
-<!-- entete-page: Article 8 : 40 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Prorogation et aménagement du crédit d'impôt pour la transition énergétique (CITE)
 
@@ -1014,7 +982,6 @@ A cet égard, il est proposé de supprimer l'éligibilité au CITE de certains �
 1/ D'une part, le rapport, prévu par l'article 23 de la loi de finances pour 2017, dont les conclusions figurent dans le jaune budgétaire « Revues de dépenses » du présent projet de loi de finances et rendu par la mission conduite par l'Inspection générale des finances et le Conseil général de l'environnement et du développement durable (IGF - CGEDD) sur les aides à la rénovation énergétique des logements privés, relève que le crédit d'impôt pour les dépenses de parois vitrées, mais aussi de portes d’entrée donnant sur l’extérieur et de volets isolants, est d’une moindre efficience que d'autres composantes du CITE.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 41 -->
 
 En effet, alors que les dépenses afférentes au remplacement de fenêtres constituent le premier poste de dépenses du CITE, elles présentent une efficacité faible lorsque l'on met en regard les montants engagés au titre du crédit d'impôt et les économies d'énergies réalisées.
 
@@ -1035,7 +1002,6 @@ Cependant, des dispositions transitoires sont également prévues, afin de maint
 Enfin, le taux réduit de 5,5 % de la TVA sera maintenu sans discontinuité pour les travaux portant sur la pose, l’installation et l’entretien des matériaux et équipements que le présent article exclut du bénéfice du CITE.
 
 <!-- p. 42 -->
-<!-- entete-page: Article 9 : 42 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation
 
@@ -1113,10 +1079,8 @@ Enfin, le taux réduit de 5,5 % de la TVA sera maintenu sans discontinuité pour
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 43 -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 <!-- tableau id=p044-t113 pages=44 -->
 | Gaz naturel à l'état gazeux : |  |  |  |  |  |  |  |
@@ -1157,7 +1121,6 @@ Enfin, le taux réduit de 5,5 % de la TVA sera maintenu sans discontinuité pour
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 45 -->
 
 lubrification, destiné à l’alimentation des moteurs
 
@@ -1214,7 +1177,6 @@ Afin de réaliser le rapprochement de la fiscalité applicable au gazole et à l
 Enfin, le tarif de la contribution au service public de l’électricité (CSPE) n’étant prévu dans la loi que jusqu’à fin 2017, une disposition est nécessaire pour le fixer sur la période 2018-2022.
 
 <!-- p. 46 -->
-<!-- entete-page: Article 10 : 46 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Augmentation des seuils des régimes d'imposition des micro-entreprises
 
@@ -1275,7 +1237,6 @@ Enfin, le tarif de la contribution au service public de l’électricité (CSPE)
 (28) b) Le 3 est abrogé ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 47 -->
 
 (29) c) A la deuxième phrase du second alinéa du 5, après les mots : « chaque année », est inséré le mot : « civile » ;
 
@@ -1320,14 +1281,12 @@ Le présent article propose d'augmenter le premier seuil et de ne retenir qu'un 
 Les seuils de chiffre d'affaires ou de recettes des régimes du micro-entrepreneur et du micro-social, qui font référence aux seuils des régimes micro-BIC et BNC, augmenteront automatiquement dans les mêmes proportions et seront applicables aux prélèvements dus au titre des périodes courant à compter du 1er janvier 2018. Les limites prévues pour le régime de la franchise en base de TVA resteront inchangées.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 Le présent article prévoit par ailleurs les mesures de coordination rendues nécessaires par cette réforme, notamment s'agissant du calcul de l'assiette de la cotisation sur la valeur ajoutée des entreprises (CVAE) au régime micro-BIC.
 
 Par ailleurs, à l'occasion de cette modification, il est proposé de mettre à jour les dispositions légales relatives aux opérations de location de matériels ou de biens de consommation durable, la doctrine autorisant déjà le bénéfice du régime micro-BIC pour de telles opérations.
 
 <!-- p. 49 -->
-<!-- entete-page: Article 11 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 49 -->
 
 ###### Mise en oeuvre du prélèvement forfaitaire unique
 
@@ -1382,7 +1341,6 @@ Par ailleurs, à l'occasion de cette modification, il est proposé de mettre à 
 (25) « 2. Les I et V de l’article 125 A sont applicables aux produits mentionnés au I attachés à des primes versées à compter du 27 septembre 2017 » ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (26) « Le taux du prélèvement appliqué à ces produits est fixé à :
 
@@ -1449,7 +1407,6 @@ Par ailleurs, à l'occasion de cette modification, il est proposé de mettre à 
 (57) 1° Au I, les mots : « sont assujetties au prélèvement prévu audit I, aux taux fixés au III bis de ce même article » sont remplacés par les mots : « ou de produits et gains mentionnés au II du présent article attachés à des primes versées à compter du 27 septembre 2017 sont assujetties au prélèvement prévu au I de l’article 125 A, aux taux fixés selon les cas au III bis de ce même article ou au 2 du II de l’article 125-0 A » ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 51 -->
 
 (58) 2° Au premier alinéa du II :
 
@@ -1502,7 +1459,6 @@ Par ailleurs, à l'occasion de cette modification, il est proposé de mettre à 
 (82) a) Au troisième alinéa, les mots : « et appliqué lors de cette cession » sont remplacés par les mots : « , quelle que soit la date à laquelle est intervenue la cession à laquelle il se rapporte, lorsque les conditions prévues, selon le cas, au 1 ter ou au 1 quater du présent article sont remplies » ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (83) b) Au quatriéme alinéa, après les mots : « de l’article 163 bis G » sont  insérés les mots : « , ni au reliquat du gain net imposable après application de l’abattement fixe prévu au 1 du I de l’article 150-0 D ter » ;
 
@@ -1559,7 +1515,6 @@ Par ailleurs, à l'occasion de cette modification, il est proposé de mettre à 
 (109) « 1° Aux gains nets de cession ou de rachat de parts ou d'actions d'organismes de placement collectif en valeurs mobilières ou de placements collectifs, relevant des articles L. 214-24-24 à L. 214-32-1, L. 214-139 à L. 214-147 et L. 214-152 à L. 214-166 du code monétaire et financier, ou d'entités de même nature constituées sur le fondement d'un droit étranger, ou de dissolution de tels organismes, placements ou entités ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 53 -->
 
 (110) « 2° Aux distributions mentionnées aux 7 et 7 bis, aux deux derniers alinéas du 8 du II de l'article 150-0 A, à l'article 150-0 F et au 1 du II de l'article 163 quinquies C, y compris lorsqu'elles sont effectuées par des entités de même nature constituées sur le fondement d'un droit étranger ;
 
@@ -1608,7 +1563,6 @@ Par ailleurs, à l'occasion de cette modification, il est proposé de mettre à 
 (132) « b) Avoir détenu directement ou par l’intermédiaire d’une société qui relève des articles 8 à 8 ter ou par l'intermédiaire de son conjoint ou partenaire lié par un pacte civil de solidarité ou de leurs ascendants ou descendants ou de leurs frères et sœurs, de manière continue pendant les cinq années précédant la cession, au moins 25 % des droits de vote ou des droits dans les bénéfices sociaux de la société dont les titres ou droits sont cédés ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (133) « c) Cesser toute fonction dans la société dont les titres ou droits sont cédés et faire valoir ses droits à la retraite dans les deux années suivant ou précédant la cession ;
 
@@ -1667,7 +1621,6 @@ Par ailleurs, à l'occasion de cette modification, il est proposé de mettre à 
 (157) « 3. 1° Les revenus de capitaux mobiliers pris en compte dans l'assiette du revenu net global comprennent les revenus mentionnés au 1 du II de l’article 125-0 A et au II de l’article 125 D n’ayant pas supporté le prélèvement libératoire prévu par ces mêmes dispositions ainsi que tous les autres revenus mentionnés au premier alinéa du a du 1° du 1 de l'article 200 A pour lesquels l'option globale prévue au 2 du même article est exercée. » ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 55 -->
 
 (158) b) Au 2° :
 
@@ -1718,7 +1671,6 @@ Par ailleurs, à l'occasion de cette modification, il est proposé de mettre à 
 (181) 2° La seconde phrase du premier alinéa est supprimée ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (182) 3° Au deuxième alinéa, les mots : « au 2 de l’article 200 A » sont remplacés par les mots : « au 1 ou au 2 de l’article 200 A ».
 
@@ -1783,7 +1735,6 @@ Par ailleurs, à l'occasion de cette modification, il est proposé de mettre à 
 (212) « 2° 12,8 % pour les bénéficiaires personnes physiques. »
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 57 -->
 
 (213) Y. – Au b du 4 du I de l’article 197 :
 
@@ -1832,7 +1783,6 @@ L'impôt retenu à la source est imputé sur l'imposition à taux forfaitaire da
 (233) « – au taux mentionné au a, lorsque le montant des primes versées par l’assuré sur l'ensemble des bons ou contrats de capitalisation ou placements de même nature qu’il a souscrits et qui, au 31 décembre de l’année qui précède le fait générateur d’imposition des produits concernés, n’ont pas déjà fait l'objet d'un remboursement en capital, excède le seuil de 150 000 € ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (234) « – au taux de 35 % pour les contrats d’une durée inférieure à quatre ans et de 15 % pour ceux d’une durée égale ou supérieure à quatre ans, lorsque le montant des primes tel que défini à l’alinéa précédent n’excède pas le seuil prévu à ce même alinéa. » ;
 
@@ -1877,7 +1827,6 @@ L'impôt retenu à la source est imputé sur l'imposition à taux forfaitaire da
 « au premier alinéa de l’article 124 B ».
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 59 -->
 
 (252) Z ter. – Au premier alinéa du 1 du I de l’article 223 sexies, les mots : « au 1 de l’article 150-0 D » sont remplacés par les mots : « au 1 ter ou au 1 quater de l’article 150-0 D ».
 
@@ -1940,7 +1889,6 @@ sont remplacés par les mots : « au 1 du II et au II bis de l’article 125-0 A
 (279) B. – A l’article L. 765-13, dans sa rédaction issue du V de l’article 17 de l’ordonnance n° 2016-1635 du 1er décembre 2016 renforçant le dispositif français de lutte contre le blanchiment et le financement du terrorisme :
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (280) 1° Au deuxième alinéa, la référence : « L. 561-14-1 » est remplacée par la référence : « L. 561-15 » ;
 
@@ -1989,7 +1937,6 @@ sont remplacés par les mots : « au 1 du II et au II bis de l’article 125-0 A
 (302) 2° Aux bons de souscription de parts de créateur d’entreprise mentionnés à l’article 163 bis G du code général des impôts attribués à compter du 1er janvier 2018.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 61 -->
 
 ##### Exposé des motifs
 
@@ -2026,7 +1973,6 @@ La réforme ne modifie ni le calendrier ni les modalités de recouvrement de l�
 Ainsi, le mécanisme actuel du prélèvement forfaitaire obligatoire (PFO) non libératoire de l’IR applicable aux intérêts et distributions l’année de leur perception sera maintenu. Le taux de ce prélèvement sera aligné sur celui du taux de l’imposition forfaitaire. Le mécanisme existant de dispense de prélèvement sous condition de seuils de revenu fiscal de référence (RFR) sera maintenu dans les conditions actuelles. Dans un souci d’harmonisation, les produits d’assurance vie entrant dans le champ de la réforme (produits des primes versées à compter du 27 septembre 2017) seront intégrés à ce mécanisme, en tenant compte du taux dérogatoire applicable aux contrats ouverts depuis plus de 8 ans.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 L’imposition forfaitaire définitive sera établie sur la base des revenus et gains concernés mentionnés sur la déclaration d’ensemble des revenus souscrite l’année suivant leur perception ou réalisation. Lors de cette déclaration, les contribuables les plus modestes pourront opter pour l’imposition de l’ensemble desdits revenus et gains suivant le barème de l’IR.
 
@@ -2053,14 +1999,12 @@ Par ailleurs, afin de tenir compte de la situation spécifique du dirigeant part
 \4. Par ailleurs, le présent article met fin au régime fiscal dérogatoire de l’anonymat applicable à certains bons ou titres détenus au porteur en permettant à l’administration fiscale de connaître l’identité des souscripteurs ou bénéficiaires de l’ensemble des droits financiers. Cette identité est connue des établissements financiers au regard des obligations relatives à la lutte contre le blanchiment des capitaux et le financement des activités terroristes, prévues aux articles L. 561-1 et suivants du code monétaire et financier, qui les obligent à obtenir l’identité des bénéficiaires de ces bons, titres et valeurs tout au long de la relation d’affaires. Il n’est donc pas cohérent de conserver un « anonymat fiscal ». Cette mesure découle directement de l’engagement international de la France en faveur de la transparence fiscale, notamment concernant la connaissance des bénéficiaires effectifs des revenus. Elle participe en outre de la mise en œuvre de la norme mondiale d’échange automatique d’informations sur les comptes financiers à compter de 2017.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 63 -->
 
 \5. Enfin, le projet du Gouvernement comporte plusieurs ajustements techniques visant à simplifier et à harmoniser les régimes d’imposition des revenus du capital, notamment en ce qui concerne les différents régimes de report d’imposition des gains de cession de valeurs mobilières.
 
 Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 
 <!-- p. 64 -->
-<!-- entete-page: Article 12 : 64 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Création de l'impôt sur la fortune immobilière et suppression de l'ISF
 
@@ -2107,7 +2051,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (21) « 3° Aucun rehaussement n'est effectué si le redevable, de bonne foi, démontre qu’il n'était pas en mesure de disposer des informations nécessaires à l’estimation de la fraction de la valeur des parts ou actions mentionnées au premier alinéa du 2° du présent article représentative des biens ou droits immobiliers qu’il détient indirectement.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 65 -->
 
 (22) Cette disposition ne s’applique pas si le redevable contrôle, au sens du 2° du III de l'article 150-0 B ter, les sociétés ou organismes composant la chaîne de participations au travers de laquelle il détient les biens ou droits immobiliers considérés ; ou si l'une des personnes mentionnée au 1° se réserve, en fait ou en droit, la jouissance des biens ou droits immobiliers que le redevable détient indirectement.
 
@@ -2144,7 +2087,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (38) « Art. 972. – La valeur de rachat des contrats d'assurance rachetables exprimés en unités de compte visées au deuxième alinéa de l'article L. 131-1 du code des assurances est incluse dans le patrimoine du souscripteur, à hauteur de la fraction de leur valeur représentative des actifs mentionnés à l'article 965 appréciée dans les conditions prévues à ce même article.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (39) « Section III Règles de l’évaluation des biens
 
@@ -2187,7 +2129,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (58) « Art. 975. – I. Sont exonérés les biens ou droits immobiliers mentionnés au 1° de l'article 965 et les parts ou actions mentionnées au 2° du même article représentatives de ces mêmes biens ou droits, lorsque ces biens ou droits immobiliers sont affectés à l’activité principale industrielle, commerciale, artisanale, agricole ou libérale des personnes mentionnées au 1° de l'article précité.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 67 -->
 
 (59) « Les biens ou droits mentionnés au premier alinéa affectés à différentes activités pour lesquelles le redevable remplit les conditions prévues à l'alinéa précédent sont également exonérés lorsque les différentes activités professionnelles exercées sont soit similaires, soit connexes et complémentaires. Toutefois, pour l'application du présent alinéa, la condition d'activité principale s'apprécie au regard de l'ensemble des activités précitées.
 
@@ -2220,7 +2161,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (73) « 2. Sont également exonérés les biens ou droits immobiliers mentionnés au 1 affectés à l’activité industrielle, commerciale, artisanale, agricole ou libérale d’une société soumise, de droit ou sur option, à l’impôt sur les sociétés détenue directement par le gérant nommé conformément aux statuts d'une société à responsabilité limitée ou en commandite par actions, le président, le directeur général, le président du conseil de surveillance ou le membre du directoire d'une société par actions, qui remplit les conditions prévues au 1° du 1, lorsque la valeur des titres qu’il détient dans cette société excède 50 % de la valeur brute du patrimoine total du redevable, y compris les biens ou droits immobiliers précités.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (74) « IV. – 1. Sont également exonérés les biens ou droits immobiliers mentionnés au 1° de l'article 965 et les parts ou actions mentionnées au 2° du même article représentatives de ces mêmes biens ou droits, lorsque ces biens et droits immobiliers sont affectés à l’activité industrielle, commerciale, artisanale, agricole ou libérale de plusieurs sociétés soumises, de droit ou sur option, à l’impôt sur les sociétés lorsque chaque participation, prise isolément, satisfait aux conditions prévues au III. Toutefois, la condition de rémunération prévue à la seconde phrase du second alinéa du 1° du 1 du III est respectée si la somme des rémunérations perçues au titre des fonctions énumérées au premier alinéa du même 1° dans les sociétés dont le redevable possède des parts ou actions représente plus de la moitié des revenus mentionnés à la même phrase.
 
@@ -2249,7 +2189,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (86) « Les biens ruraux et les parts de groupements fonciers agricoles et de groupements agricoles fonciers représentatives de ces mêmes biens, donnés à bail dans les conditions prévues au premier alinéa du III lorsqu'ils sont mis à la disposition d'une société mentionnée à l’alinéa précédent ou lorsque le droit au bail y afférent est apporté à une société de même nature, dans les conditions prévues respectivement aux articles L. 411-37 et L. 411-38 du code rural et de la pêche maritime, sont exonérés dans les mêmes proportions et sous les mêmes conditions que celles définies au premier alinéa.»
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 69 -->
 
 (87) « Section VI Calcul de l’impôt
 
@@ -2297,7 +2236,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (103) « Lorsque les dons et versements ont été effectués au profit d'un organisme non agréé dont le siège est situé dans un Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales, la réduction d'impôt obtenue fait l'objet d'une reprise, sauf lorsque le contribuable a produit dans le délai de dépôt de déclaration les pièces justificatives attestant que cet organisme poursuit des objectifs et présente des caractéristiques similaires aux organismes dont le siège est situé en France répondant aux conditions fixées par le présent article.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (104) « Un décret fixe les conditions d'application des douzième et treizième alinéas et notamment la durée de validité ainsi que les modalités de délivrance, de publicité et de retrait de l'agrément.
 
@@ -2338,7 +2276,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (122) « II. – Un décret détermine les modalités d'application du I, notamment les obligations déclaratives incombant aux redevables et aux sociétés ou organismes mentionnés à l'article 965.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 71 -->
 
 (123) « Art. 983. – Les personnes possédant des actifs mentionnés à l'article 965 situés en France sans y avoir leur domicile fiscal ainsi que les personnes mentionnées au 2 de l'article 4 B peuvent être invitées par le service des impôts à désigner un représentant en France dans les conditions prévues à l'article 164 D.
 
@@ -2389,7 +2326,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (146) – au premier alinéa du 2°, les mots : « biens et droits autres que les placements financiers mentionnés à l'article 885 L situés en France et des produits capitalisés » sont remplacés par les mots : « actifs mentionnés au 2° de l’article 964 » ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (147) – au quatrième alinéa, les mots : « bien, droits et produits capitalisés » sont remplacés par les mots : « actifs mentionnés  aux 1° et 2° » ;
 
@@ -2452,7 +2388,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (176) 30° L'article 1723 ter-00 A est abrogé.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 73 -->
 
 (177) II. – Le livre des procédures fiscales est ainsi modifié :
 
@@ -2509,7 +2444,6 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (203) 2° Au dernier alinéa de l’article L. 214-121, la référence : « 885 H » est remplacée par la référence : « 976 ».
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (204) V. – L'article L. 122-10 du code du patrimoine est abrogé.
 
@@ -2544,7 +2478,6 @@ Parallèlement, le présent article abroge l'impôt de solidarité sur la fortun
 [^2]: 2 En ce sens, notamment les décisions du Conseil constitutionnel n° 2010-44 QPC du 29 septembre 2010, n° 2010-99 du 11 février 2011 et n° 2014-707 du 29 décembre 2014.
 
 <!-- p. 75 -->
-<!-- entete-page: Article 13 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 75 -->
 
 ###### Suppression de la contribution de 3% sur les revenus distribués
 
@@ -2567,7 +2500,6 @@ Le présent article supprime, à compter du 1er janvier 2018, la contribution de
 Cette mesure met ainsi en conformité la législation française avec le droit de l’Union européenne. Associée à la baisse du taux normal de l’IS, elle vise en outre à renforcer l’attractivité de notre territoire et l’incitation à y investir.
 
 <!-- p. 76 -->
-<!-- entete-page: Article 14 : 76 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Suppression du dispositif d'encadrement de la déductibilité des charges financières afférentes à l'acquisition de certains titres de participation
 
@@ -2588,7 +2520,6 @@ Ainsi, ce dispositif interdit actuellement la déduction de telles charges lorsq
 Compte tenu des doutes sur la compatibilité de ce dispositif avec la liberté d'établissement garantie par le Traité sur le fonctionnement de l'Union européenne (TFUE) et par l'accord sur l'Espace économique européen (EEE) et de la portée limitée de ce mécanisme du fait de l'existence d'autres dispositifs de limitation de la déductibilité des charges financières, le présent article propose de supprimer les dispositions du IX de l'article 209 du CGI.
 
 <!-- p. 77 -->
-<!-- entete-page: Article 15 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 77 -->
 
 ###### Modification de l'assiette de la taxe sur les transactions financières
 
@@ -2605,7 +2536,6 @@ Il est donc proposé d’abroger les dispositions prévues à l’article 62 de 
 Ces dispositions s’appliquent à compter du 1er janvier 2018.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 #### II. – RESSOURCES AFFECTÉES
 
@@ -2662,7 +2592,6 @@ Ces dispositions s’appliquent à compter du 1er janvier 2018.
 (24) « À compter de 2018, les taux d'évolution fixés depuis 2008 et jusqu'à 2017 sont appliqués à la même compensation. »
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 79 -->
 
 (25) H. - Le dernier alinéa du B de l'article 4 de la loi n° 96-987 du 14 novembre 1996 précitée, le dernier alinéa du III de l'article 52 de la loi n° 95-115 du 4 février 1995 d'orientation pour l'aménagement et le développement des territoires, l'avant-dernier alinéa du B du III de l'article 27 de la loi n° 2003-710 du 1er août 2003 précitée, le huitième alinéa du III de l'article 95 de la loi n° 97-1269 du 30 décembre 1997 de finances pour 1998 et le neuvième alinéa du B du IV de l'article 29 de la loi n° 2006-396 du 31 mars 2006 précitée sont complétés par une phrase ainsi rédigée :
 
@@ -2709,7 +2638,6 @@ Ces dispositions s’appliquent à compter du 1er janvier 2018.
 (46) « 1.6. Minoration de la dotation de compensation de la réforme de la taxe professionnelle au profit des communes et établissements publics de coopération intercommunale à fiscalité propre.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (47) « À compter de 2018, le montant de la dotation de compensation versée au titre du 1.1 est minoré pour chaque collectivité et établissement public concerné par application du taux prévu pour 2018 au X de l'article □□ de la loi n° 2017-□□□□ du □□ décembre 2017 de finances pour 2018. » ;
 
@@ -2740,7 +2668,6 @@ Le présent article fixe le niveau de la dotation globale de fonctionnement (DGF
 Par conséquent, l’évolution du montant de la DGF par rapport au montant voté en loi de finances pour 2017 (LFI pour 2017) s’explique principalement par une modification de la nature des ressources octroyées aux régions, et non, comme depuis 2014, par l’application d’une contribution au redressement des finances publiques. Le transfert d’une fraction de taxe sur la valeur ajoutée, avec son dynamisme, que l’article 149 de la LFI pour 2017 a substituée à plusieurs ressources perçues par les régions, dont la dotation forfaitaire et la dotation de péréquation des régions à hauteur de 3,9 Md€ au total, sera bien mis en place en 2018. Le montant de la DGF en 2018 se trouve donc minoré à due concurrence de cette substitution de ressources. Toutefois, dans un contexte de stabilisation des dotations de l’État aux collectivités, le II du présent article retire de la base de TVA transférée aux régions les 450 M€ supplémentaires qui correspondaient à l’intégration du montant du fonds exceptionnel de soutien à destination des régions créé en 2017.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 81 -->
 
 Cette évolution de la DGF s’explique, en deuxième lieu, par une augmentation nette de 95 M€ destinée à financer la moitié de la progression des dotations de péréquation verticale (90 M€ pour les communes et 5 M€ pour les départements). L’autre moitié étant financée par écrêtement en interne des composantes forfaitaires de la DGF, son impact est neutre sur le montant de celle-ci.
 
@@ -2769,7 +2696,6 @@ Enfin, à compter de 2018, les allocations compensatrices d’exonérations de f
 Par conséquent, les variables d’ajustement soumises à minoration (et concernées par l’application du taux annuel issu des LFI pour 2018 et suivantes) seront constituées de la dotation pour transferts de compensation d’exonérations de fiscalité directe locale (DTCE dite « dot carrée »), de la dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP) et des dotations figées issues de la réforme de la taxe professionnelle (FDPTP et la totalité de la DCRTP).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 Le III liste l’ensemble des allocations compensatrices d’exonération de fiscalité directe locale (dont le taux sera désormais figé) et les dotations de compensation composant les variables d’ajustement :
 
@@ -2798,7 +2724,6 @@ Le III liste l’ensemble des allocations compensatrices d’exonération de fis
 Les points IV à X définissent les montants cibles des variables d’ajustement pour 2018 permettant d’établir le taux global de minoration pour cet exercice suite au gage des différentes hausses des concours financiers de l’État précisées supra. Ce taux, de -9,2 % en PLF pour 2018, est évalué par rapport au montant des variables d’ajustement inscrit en loi de finances pour 2017, sur un périmètre prenant en compte l’élargissement proposé en PLF.
 
 <!-- p. 83 -->
-<!-- entete-page: Article 17 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 83 -->
 
 ###### Compensation des transferts de compétences aux régions et aux départements par attribution d’une part du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
 
@@ -2873,7 +2798,6 @@ Les points IV à X définissent les montants cibles des variables d’ajustement
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ».
 
@@ -2896,7 +2820,6 @@ Dans ce cadre, le présent article contient les dispositions visant :
 Au total, le présent article se traduit par un transfert de ressources fiscales depuis l’État vers les collectivités à hauteur de 54,7 M€ en 2018.
 
 <!-- p. 85 -->
-<!-- entete-page: Article 18 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 85 -->
 
 ###### Évaluation des prélèvements opérés sur les recettes de l'État au profit des collectivités territoriales
 
@@ -2949,7 +2872,6 @@ Le présent article évalue les prélèvements sur les recettes de l’État au 
 La baisse de 4,1 Md€ constatée par rapport au montant évalué en LFI pour 2017 (44,4 Md€) s’explique principalement par les évolutions suivantes :
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 - Conformément à l’article 149 de la LFI pour 2017, une fraction du produit net de la taxe sur la valeur ajoutée (TVA) est substituée à plusieurs recettes actuellement allouées aux régions, dont leur part de dotation globale de fonctionnement (DGF). En 2018, cette fraction de TVA s'élève à 4,1 Md€ et fait plus que compenser la baisse de DGF de 3,9 Md€ notifiée aux régions ;
 
@@ -2964,7 +2886,6 @@ La baisse de 4,1 Md€ constatée par rapport au montant évalué en LFI pour 20
 - Le prélèvement sur les recettes de l’État au titre de la compensation des pertes de recettes liées au relèvement du seuil d’assujettissement des entreprises au versement transport est légèrement réévalué (82 M€ contre 81,5 M€ en LFI pour 2017).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 87 -->
 
 #### B. – Impositions et autres ressources affectées à des tiers
 
@@ -3050,7 +2971,6 @@ Chambres des métiers et de l’artisanat »
 »
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (29) 25° La soixante-neuvième ligne est supprimée ;
 
@@ -3103,7 +3023,6 @@ Chambres des métiers et de l’artisanat »
 Cet article a pour objet de faire contribuer à la réduction de la dépense publique dans la richesse nationale les organismes financés par de la fiscalité affectée et non des subventions de l’État. En effet, de nombreux opérateurs de l’État et organismes chargés de missions de service public sont financés, partiellement ou intégralement, par des impositions de toutes natures qui leur ont été directement affectées en application des articles 2 et 36 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF). Afin de mieux contrôler le niveau de ces ressources affectées, d’assurer leur adéquation avec les besoins liés aux missions de service public qui sont confiées aux bénéficiaires et de les faire participer au redressement des finances publiques via une modération ou une réduction de leurs dépenses, la loi de finances initiale (LFI) pour 2012 a introduit, pour la première fois, en son article 46, un mécanisme de plafonnement de certaines de ces taxes.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 89 -->
 
 Depuis le projet de loi de finances pour 2013, le Gouvernement a, chaque année, proposé des extensions de ce mécanisme de plafonnement à de nouvelles affectations. Après prise en compte des dispositions du présent projet d’article, ce sont 9 Md€ de recettes affectées qui entreront dans le champ de ce mécanisme, contre 3 Md€ en LFI pour 2012.
 
@@ -3122,7 +3041,6 @@ Le présent projet d’article met ainsi en œuvre ces orientations selon plusie
 - réintégration au sein du budget général de l’État du produit de la taxe générale sur les activités polluantes jusqu’alors affectée à l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) qui sera désormais financée par crédits budgétaires ainsi que, dans une logique de clarification et de rationalisation, d’une taxe finançant le Centre national pour le développement du sport (CNDS).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 #### C. – Dispositions relatives aux budgets annexes et aux comptes spéciaux
 
@@ -3137,7 +3055,6 @@ L’article 16 de la loi organique du 1er août 2001 relative aux lois de financ
 En conséquence, l’objet de cet article est de confirmer pour 2018 les affectations résultant des lois de finances antérieures, sous réserve des dispositions de la présente loi.
 
 <!-- p. 91 -->
-<!-- entete-page: Article 21 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 91 -->
 
 ###### Relèvement du plafond de recettes de la section « Contrôle automatisé » du compte d'affectation spéciale « Contrôle de la circulation et du stationnement routiers »
 
@@ -3156,7 +3073,6 @@ Cette section finance notamment l’installation et l’entretien des radars rou
 La dynamique des recettes du contrôle automatisé permet par ailleurs de rehausser ce plafond de recettes sans diminuer les ressources des autres bénéficiaires : collectivités territoriales, Agence de financement des infrastructures de transport de France (AFITF) et désendettement de l’État.
 
 <!-- p. 92 -->
-<!-- entete-page: Article 22 : 92 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Modification du financement des trains d’équilibre du territoire via le compte d’affectation spéciale « Services nationaux de transport conventionnés de voyageurs »
 
@@ -3179,7 +3095,6 @@ Par ailleurs, l’État s’est engagé à diminuer, sur la période 2017-2022, 
 Afin de respecter ces engagements, il est nécessaire de relever le montant de la part de la taxe d’aménagement du territoire (TAT), déjà affectée au compte d’affectation spéciale précité, et en lien direct et par nature avec la dépense du compte, à hauteur de 141,2 M€ en 2018.
 
 <!-- p. 93 -->
-<!-- entete-page: Article 23 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 93 -->
 
 ###### Fixation des recettes et élargissement des dépenses du compte d’affectation spéciale « Transition énergétique »
 
@@ -3220,14 +3135,12 @@ Le présent article vise à fixer un montant de recettes du compte d’affectati
 Le présent article propose, à cette occasion, de substituer un montant à un pourcentage de la taxe intérieure sur les houilles, les lignites et les cokes (TICC) et de la taxe intérieure de consommation sur les produits énergétiques (TICPE) afin de s’affranchir des aléas de prévisions de rendement de cette taxe, alors que les dépenses du CAS sont en grande partie des compensations de charges qui, en l’absence de versement, entraînent des pénalités financières pour l’État sous la forme d’intérêts.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 Le dispositif proposé prévoit, en outre, d’élargir les recettes du CAS TE, en intégrant les revenus tirés de la mise aux enchères des garanties d’origine prévue à l’article L. 314-14-1 du code de l’énergie. L’ajout de ces revenus dans les recettes du CAS se justifie par le fait que les garanties d’origine mises aux enchères correspondent à de l’électricité d’origine renouvelable bénéficiant des mécanismes de soutien nationaux qui sont financés par les consommateurs à travers la fiscalité énergétique (TICPE et TICC). Il paraît donc logique que les revenus que l’État tire de la mise aux enchères de ces garanties d’origine puissent venir diminuer l’effort consenti par ces consommateurs pour financer cette énergie renouvelable. Le montant de ces recettes dépendra du prix de réserve que fixera la mise aux enchères et de la concurrence s’exerçant entre les différents fournisseurs d’électricité verte qui sont les principaux intéressés par ces garanties d’origine. Sur la base du prix actuel connu de la garantie d’origine (0,5 €/MWh) et du volume total qui pourra être mis aux enchères (de l’ordre de 35 à 40 TWh), les recettes associées devraient s’élever à environ 17 M€ par an.
 
 Le présent article vise, enfin, à matérialiser l’engagement de la France, issu de la note des autorités françaises (NAF) du 23 novembre 2016, auprès de la Commission européenne dans le cadre de la notification des dispositifs de soutien aux énergies renouvelables électriques afin de rendre compatible le financement de ces mécanismes de soutien au titre de l’année 2016 avec les articles 30 et 110 du Traité sur le fonctionnement de l’Union européenne (TFUE), qui interdisent l’instauration de taxes d’effet équivalent à un droit de douane. Pour supprimer toute discrimination au titre du TFUE, les États membres doivent s’assurer que l’électricité verte importée bénéficie des recettes de la taxe (en l’occurrence de la CSPE) dans la même mesure que l’électricité produite sur le territoire national, ce qui est le cas lorsqu’une partie des revenus de la taxe, correspondant à la part des revenus venant des imports d’électricité, est allouée à un dispositif bénéficiant spécifiquement aux produits importés. Dans le cas de l’électricité, la Commission européenne admet que ces sommes soient utilisées dans des projets visant à développer les interconnexions entre réseaux de transport d’électricité. En effet, le développement de ces interconnexions doit permettre de favoriser les importations d’électricité, venant atténuer les effets des distorsions de concurrence subies par le passé par l’électricité verte importée. Aussi la France s’est-elle engagée à consacrer, sur plusieurs années, une somme totale de 42,7 M€, représentative de la discrimination supposée, à des projets de développement des interconnexions. Cet engagement figure dans la décision de la Commission européenne de compatibilité des mécanismes de soutien.
 
 <!-- p. 95 -->
-<!-- entete-page: Article 24 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 95 -->
 
 ###### Modification du barème du malus automobile (compte d'affection spéciale « Aides à l'acquisition de véhicules propres »)
 
@@ -3310,7 +3223,6 @@ Le présent article vise, enfin, à matérialiser l’engagement de la France, i
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 » ;
 
@@ -3344,7 +3256,6 @@ Dans le cadre de sa politique en faveur de la transition écologique, le Gouvern
 Le nouveau barème de malus proposé pour 2018 permet d’équilibrer budgétairement le compte d’affectation spéciale « Aides à l’acquisition de véhicules propres », afin notamment de financer la prime à la conversion du programme présidentiel, tout en garantissant l’incitation économique à la baisse des émissions de CO2 des véhicules neufs vendus. Un recentrage des bonus accompagne cette mesure de redressement afin de concentrer les aides sur le soutien aux véhicules les moins émetteurs de CO2 et de limiter la hausse des malus.
 
 <!-- p. 97 -->
-<!-- entete-page: Article 25 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 97 -->
 
 ###### Reconduction et actualisation du dispositif de garantie des ressources de l’audiovisuel public (compte de concours financiers « Avances à l'audiovisuel public »)
 
@@ -3359,7 +3270,6 @@ Le nouveau barème de malus proposé pour 2018 permet d’équilibrer budgétair
 Le présent article vise à actualiser, au regard des prévisions d’encaissements nets et de dégrèvements de la contribution à l’audiovisuel public pour 2018, les données relatives au compte de concours financiers « Avances à l’audiovisuel public » et à reconduire le dispositif de garantie de ressources liées à la contribution audiovisuelle publique des organismes du secteur public de l’audiovisuel.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 #### D. – Autres dispositions
 
@@ -3406,7 +3316,6 @@ Le présent article vise à actualiser, au regard des prévisions d’encaisseme
 (20) IV. - Une fraction égale à 5,64 % du produit de la taxe sur la valeur ajoutée brute budgétaire, déduction faite des remboursements et restitutions effectués pour l'année en cours par les comptables assignataires, est affectée en 2018 à l’Agence centrale des organismes de sécurité sociale au titre de sa mission mentionnée au 7° de l’article L. 225-1-1 du code de la sécurité sociale.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 99 -->
 
 (21) V. - Le présent article entre en vigueur le 1er janvier 2018.
 
@@ -3451,7 +3360,6 @@ Le présent article tient compte de plusieurs mouvements entre l’État et l’
 L’équilibre est obtenu, d’une part, par l’affectation à l’État du prélèvement de solidarité sur les produits de placement et les revenus du patrimoine, actuellement affecté au Fonds de solidarité vieillesse (FSV), et, d’autre part,  par un ajustement de la fraction de taxe sur la valeur ajoutée (TVA) affectée à la sécurité sociale. Le niveau de cette fraction tient également compte de la compensation de l’exonération des cotisations d’assurance chômage, qui sera transitoirement assurée en 2018 par l’Agence centrale des organismes de sécurité sociale (ACOSS), tout en étant neutre sur le solde des branches et des organismes du régime général.
 
 <!-- p. 100 -->
-<!-- entete-page: Article 27 : 100 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Évaluation du prélèvement opéré sur les recettes de l'État au titre de la participation de la France au budget de l'Union européenne
 
@@ -3474,7 +3382,6 @@ S’agissant des dépenses, l’estimation est fondée sur une hypothèse relati
 L’estimation de la contribution française prend également en compte, pour un montant de 68 M€ en 2018, le financement de la facilité pour les réfugiés en Turquie, conformément au certificat de contribution établissant l’échéancier de paiement envoyé par la France à la Commission européenne le 31 mars 2016.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 101 -->
 
 ### TITRE II : DISPOSITIONS RELATIVES À L’ÉQUILIBRE DES RESSOURCES ET DES CHARGES
 
@@ -3519,7 +3426,6 @@ L’estimation de la contribution française prend également en compte, pour un
 * Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (3) II. - Pour 2018 :
 
@@ -3570,7 +3476,6 @@ L’estimation de la contribution française prend également en compte, pour un
 (15) Il y a constatation de tels surplus si, pour l’année 2018, le produit des impositions de toute nature établies au profit de l’État net des remboursements et dégrèvements d’impôts, révisé dans la dernière loi de finances rectificative de l’année 2018 ou, à défaut, dans le projet de loi de finances pour 2018, est, à législation constante, supérieur à l’évaluation figurant dans l’état A mentionné au I du présent article.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 103 -->
 
 ##### Exposé des motifs
 
@@ -3599,12 +3504,10 @@ Les dispositions relatives à la stabilisation du service d’emprunt des établ
 Le III de l’article fixe le plafond autorisé des emplois pour 2018, exprimé en équivalents temps plein travaillé, rémunérés par l’État.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 Le IV de l’article précise, enfin, les modalités d’utilisation des éventuels surplus de recettes constatés par rapport aux évaluations de la présente loi de finances, en prévoyant l’affectation par principe de ces surplus à la réduction du déficit budgétaire.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 105 -->
 
 ## SECONDE PARTIE : MOYENS DES POLITIQUES PUBLIQUES ET DISPOSITIONS SPÉCIALES
 
@@ -3625,7 +3528,6 @@ Les tableaux de comparaison, par mission et programme, des crédits ouverts en 2
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la discussion des crédits du budget général donne lieu à un vote par mission ; les votes portent à la fois sur les autorisations d’engagement et sur les crédits de paiement.
 
 <!-- p. 106 -->
-<!-- entete-page: Article 30 : 106 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Crédits des budgets annexes
 
@@ -3638,7 +3540,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des budgets annexes sont votés par budget annexe.
 
 <!-- p. 107 -->
-<!-- entete-page: Article 31 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 107 -->
 
 ###### Crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -3651,7 +3552,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des comptes spéciaux sont votés par compte spécial.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 #### II. – AUTORISATIONS DE DÉCOUVERT
 
@@ -3668,7 +3568,6 @@ Les autorisations de découvert au titre des comptes de commerce et des comptes 
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les découverts sont votés par compte spécial.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 109 -->
 
 ### TITRE II : AUTORISATIONS BUDGÉTAIRES POUR 2018 – PLAFONDS DES AUTORISATIONS D'EMPLOIS
 
@@ -3716,7 +3615,6 @@ Pour 2018, le solde des créations et des suppressions d’emplois s’élève �
 - des suppressions nettes d’emplois dans les autres ministères, à hauteur de 3 712 ETP, dont notamment 1 648 ETP dans les ministères économiques et financiers, 828 ETP au ministère de la transition écologique et solidaire, 450 ETP à l’Intérieur hors sécurité, 258 ETP au ministère des solidarités et de la santé, 239 ETP au ministère du travail, 130 ETP à celui de l’agriculture, 110 ETP à celui de la culture et 100 ETP au ministère de l’Europe et des affaires étrangères.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 Le schéma d’emplois prévu pour 2018 contribue à hauteur de - 682 ETPT à l’évolution des plafonds annuels d’autorisations d’emplois. Toutefois, ceux-ci augmentent de 16 008 ETPT par rapport aux plafonds autorisés par la loi de finances initiale pour 2017, car ils intègrent également les éléments suivants :
 
@@ -3729,7 +3627,6 @@ Enfin, il convient de noter que l’essentiel des effectifs en charge des politi
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les plafonds des autorisations d’emplois font l’objet d’un vote unique.
 
 <!-- p. 111 -->
-<!-- entete-page: Article 34 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 111 -->
 
 ###### Plafonds des emplois des opérateurs de l'État
 
@@ -3823,7 +3720,6 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ##### Exposé des motifs
 
@@ -3832,7 +3728,6 @@ Le présent article fixe le plafond des autorisations d’emplois des opérateur
 L’évolution courante des autorisations d’emplois des opérateurs entre la loi de finances initiale pour 2017 et le projet de loi de finances pour 2018 aboutit à une augmentation de 5 792 emplois, en équivalent temps plein travaillé (ETPT).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 113 -->
 
 Cette évolution intègre :
 
@@ -3847,7 +3742,6 @@ Cette évolution intègre :
 Le plafond des autorisations d’emplois autorisé par programme dans le tableau du présent article et décliné par opérateur ou catégorie d’opérateurs dans les projets annuels de performances constituera le mandat des représentants de l’État lors du vote des budgets initiaux 2018 des opérateurs.
 
 <!-- p. 114 -->
-<!-- entete-page: Article 35 : 114 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Plafonds des emplois des établissements à autonomie financière
 
@@ -3873,7 +3767,6 @@ Les EAF sont des établissements et organismes de diffusion culturelle ou de rec
 Comme en 2017, ce plafond s’applique aux seuls agents de droit local recrutés à durée indéterminée.
 
 <!-- p. 115 -->
-<!-- entete-page: Article 36 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 115 -->
 
 ###### Plafonds des emplois de diverses autorités publiques
 
@@ -3905,7 +3798,6 @@ Si la loi n° 2017-55 du 20 janvier 2017 est venue modifier le champ des AAI et 
 Aussi le présent article fixe-t-il, pour 2018, des plafonds couvrant l’ensemble des emplois rémunérés directement par les autorités concernées, hors emplois mis à disposition faisant l’objet d’un remboursement. Le plafond total est arrêté à 2 577 ETPT, marquant une hausse de 4 emplois, qui résulte d’une augmentation du plafond applicable au Haut Conseil du commissariat aux comptes, pour la mise en œuvre des nouvelles missions issues de l’ordonnance du 16 juin 2016 modifiant la loi dite « loi Jardé ».
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ### TITRE III : REPORTS DE CRÉDITS DE 2017 SUR 2018
 
@@ -3936,7 +3828,6 @@ Le présent article fixe la liste des programmes bénéficiant d’une telle exc
 - « Vie politique, cultuelle et associative » de la mission « Administration générale et territoriale de l'État », compte tenu des délais de remboursements des dépenses de campagne des candidats aux élections présidentielle, législatives et sénatoriales, qui ne pourront pas en totalité être finalisés sur l’exercice 2017.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 117 -->
 
 ### TITRE IV : DISPOSITIONS PERMANENTES
 
@@ -3973,7 +3864,6 @@ Enfin, la CSG afférente aux gains de cessions de valeurs mobilières ou provena
 L’ensemble de ces modifications s’applique à compter de l’imposition des revenus de l’année 2018.
 
 <!-- p. 118 -->
-<!-- entete-page: Article 39 : 118 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Prorogation et recentrage de la réduction d'IR en faveur de l'investissement locatif intermédiaire (dispositif "Pinel")
 
@@ -4016,7 +3906,6 @@ Pour ce faire, le bénéfice du dispositif « Pinel » sera réservé, à compte
 Ainsi, cette prorogation pour quatre années du dispositif « Pinel », recentré sur les zones les plus tendues, est une composante importante de la stratégie pour le logement du Gouvernement, présentée le 20 septembre 2017 par le ministre de la cohésion des territoires.
 
 <!-- p. 120 -->
-<!-- entete-page: Article 40 : 120 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Prorogation et réforme du prêt à taux zéro (PTZ)
 
@@ -4067,7 +3956,6 @@ Le dispositif du prêt à taux zéro (PTZ) s'éteint au 31 décembre 2017. Or, l
 Le présent article vise également à recentrer le PTZ pour les logements neufs sur les zones les plus tendues, où les besoins en logements sont les plus importants.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 121 -->
 
 Ainsi, le présent article propose de restreindre progressivement le PTZ pour les logements neufs aux zones les plus tendues selon le calendrier suivant : exclusion de la zone C en 2018 et de la zone B2 en 2019.
 
@@ -4078,7 +3966,6 @@ Enfin, en l’état actuel du texte, l’application des critères de dérogatio
 Ces évolutions interviendront à plafond de dépense générationnelle constant, maintenu à 2,1 milliards d’euros. Le présent article prévoit également que le Gouvernement remet au Parlement un rapport d’évaluation du dispositif à mi-parcours, soit en 2019.
 
 <!-- p. 122 -->
-<!-- entete-page: Article 41 : 122 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Diminution du taux normal de l'IS
 
@@ -4141,7 +4028,6 @@ Ces évolutions interviendront à plafond de dépense générationnelle constant
 (29) D. – Le 2° du F du I s'applique aux exercices ouverts à compter du 1er janvier 2022.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 123 -->
 
 ##### Exposé des motifs
 
@@ -4162,7 +4048,6 @@ Par conséquent, le présent article vise à ramener progressivement le taux nor
 Le présent article prévoit par ailleurs les mesures de coordination induites par cette évolution, parmi lesquelles figure l’actualisation des taux de retenues à la source et de prélèvement applicables sur certaines prestations ou profits réalisés en France par les non-résidents ou sur les distributions que ces derniers perçoivent de sociétés françaises.
 
 <!-- p. 124 -->
-<!-- entete-page: Article 42 : 124 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Baisse du taux du CICE en 2018 et suppression du crédit d'impôt à compter du 1er janvier 2019
 
@@ -4205,7 +4090,6 @@ Cet allègement, qui sera instauré dans le projet de loi de financement de la s
 Afin d’organiser la transition d’un système à l’autre, le taux du crédit d'impôt sera ramené de 7 % à 6 % pour les rémunérations versées à compter du 1er janvier 2018, soit le taux applicable en 2016.
 
 <!-- p. 125 -->
-<!-- entete-page: Article 43 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 125 -->
 
 ###### Suppression du crédit d'impôt de taxe sur les salaires
 
@@ -4220,7 +4104,6 @@ Le présent article vise à supprimer à compter de l’année 2019 le crédit d
 La transformation du CICE en allègement de cotisations sociales en 2019 provoquera à elle seule un gain supérieur à 1 milliard d'euros (Md€) au profit du secteur non lucratif et supprimera la différence de traitement induite par le CICE entre structures lucratives et non lucratives. La raison d’être du CITS disparaît donc.
 
 <!-- p. 126 -->
-<!-- entete-page: Article 44 : 126 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Suppression du taux supérieur de la taxe sur les salaires
 
@@ -4235,7 +4118,6 @@ Le présent article a pour objet d’alléger la charge fiscale induite par la t
 La mesure proposée consiste dans la suppression de la tranche additionnelle de 20 % de TS, créée en 2013, applicable à la fraction des rémunérations excédant 152 279 €. Ces sommes seront donc taxées à 13,60 %, comme c’était le cas jusqu’en 2013.
 
 <!-- p. 127 -->
-<!-- entete-page: Article 45 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 127 -->
 
 ###### Exonération de la cotisation minimum de CFE des redevables réalisant un très faible chiffre d'affaires
 
@@ -4266,7 +4148,6 @@ La mesure proposée consiste dans la suppression de la tranche additionnelle de 
 (13) III. – Les I et II s'appliquent à compter des impositions établies au titre de 2019.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ##### Exposé des motifs
 
@@ -4285,7 +4166,6 @@ Afin de permettre la réalisation des aménagements des systèmes d'information 
 En outre, en l'absence de CFE minimum, les personnes réalisant un chiffre d'affaires ou de recettes inférieur ou égal à 5 000 € seront également exonérées des droits additionnels afférents à la CFE pour le financement des chambres consulaires.
 
 <!-- p. 129 -->
-<!-- entete-page: Article 46 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 129 -->
 
 ###### Modification du champ de l’obligation de certification des logiciels de comptabilité et de gestion et des systèmes de caisse
 
@@ -4326,7 +4206,6 @@ Face à l’inquiétude exprimée par les entreprises quant à la mise en œuvre
 La redéfinition du périmètre de l'obligation permettra d'alléger les charges et la complexité induites par les opérations de mise en conformité sans pour autant réduire l'efficacité de ce dispositif dans la lutte contre les fraudes facilitées par les logiciels permettant d'effacer des recettes enregistrées.
 
 <!-- p. 130 -->
-<!-- entete-page: Article 47 : 130 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Suppression de la contribution exceptionnelle de solidarité
 
@@ -4355,7 +4234,6 @@ La contribution exceptionnelle de solidarité (CES), au taux de 1 %, est prélev
 La suppression de la CES ne constitue qu’un premier pas pour la compensation de la hausse de la CSG pour les agents et les salariés du secteur public ou parapublic. Les modalités plus complètes de cette compensation seront discutées avec les organisations syndicales dans le cadre du « Rendez-vous salarial » de l’automne et seront traduites, pour ce qui concerne les fonctionnaires de l’État, par amendement au présent projet de loi de finances.
 
 <!-- p. 131 -->
-<!-- entete-page: Article 48 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 131 -->
 
 ###### Introduction d’un jour de carence pour la prise en charge des congés de maladie des personnels du secteur public
 
@@ -4382,7 +4260,6 @@ En second lieu, cette mesure s’inscrit dans une logique d’équité, le réta
 Ce dispositif s’impose à toute disposition différente ou contraire prévue par les statuts ou quasi-statuts régissant les personnels des administrations et des établissements publics.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 #### II. – AUTRES MESURES
 
@@ -4407,7 +4284,6 @@ L’assiette sociale des exploitants agricoles se déduisant de l’assiette fis
 Les mesures du projet de loi de financement de la sécurité sociale pour 2018 en faveur des indépendants pourraient avoir pour conséquence d’ôter au dispositif son intérêt financier pour ses bénéficiaires. L’évolution des circonstances ayant présidé à l’institution de ce dispositif en justifie l’extinction, sans préjudice des engagements dus au titre des cotisations sociales 2017 payés par les exploitants. Cette mesure de rationalisation et d’efficience se traduira par une économie de 25 M€ au titre de la période 2018 2021.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 133 -->
 
 ##### Anciens combattants, mémoire et liens avec la nation
 
@@ -4428,7 +4304,6 @@ Les mesures du projet de loi de financement de la sécurité sociale pour 2018 e
 Le présent article vise à revaloriser de 100 € les deux types d’allocations versées aux anciens membres des formations supplétives et à leurs conjoints et ex-conjoints survivants, dont le nombre de bénéficiaires est estimé à environ 5 500 personnes en 2018. L’augmentation de 100 € proposée est appliquée aux montants prévus dans les derniers arrêtés  d’indexation des allocations sur l’évolution des prix.
 
 <!-- p. 134 -->
-<!-- entete-page: Article 51 : 134 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Alignement des pensions militaires d’invalidité au taux du grade
 
@@ -4447,7 +4322,6 @@ La loi de finances rectificative du 31 juillet 1962 a introduit pour l’avenir 
 La présente mesure vise donc à mettre fin à cette inégalité de traitement en prévoyant de réviser au taux du grade les pensions versées au taux du soldat à compter du 1er janvier 2018.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 135 -->
 
 ##### Cohésion des territoires
 
@@ -4499,7 +4373,6 @@ La présente mesure vise donc à mettre fin à cette inégalité de traitement e
 (17) « Les plafonds de ressources mensuelles ouvrant droit à la réduction de loyer de solidarité sont fixés par arrêté conjoint des ministres chargés du logement et du budget dans la limite des montants fixés de la manière suivante pour l’année 2018 :
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (18) «
 
@@ -4554,7 +4427,6 @@ La présente mesure vise donc à mettre fin à cette inégalité de traitement e
 (35) IV. - 1° La réduction de loyer de solidarité prévue au 4° du I créant l’article L. 442-2-1 du code de la construction et de l’habitation est applicable aux contrats en cours ;
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 137 -->
 
 (36) 2° L’indexation au 1er octobre des paramètres du barème de l’aide personnalisée au logement, de l’allocation de logement familiale et de l’allocation de logement sociale, prévue respectivement au troisième alinéa du 3° de l’article L. 351-3 du code de la construction et de l’habitation, au deuxième alinéa de l’article L. 542-5 et au troisième alinéa de l’article L. 831-4 du code de la sécurité sociale, n’est pas appliquée en 2018 ;
 
@@ -4583,7 +4455,6 @@ Versées directement aux bailleurs sociaux, les aides personnalisées au logemen
 Ce dispositif conduit les bailleurs sociaux à fixer les loyers à des niveaux qui peuvent être considérés comme élevés au regard des moyens des locataires concernés et de la vocation même de ces organismes sociaux chargés d’une mission de service public sans but lucratif. Il en résulte des niveaux de marge importants dégagés par les organismes de logement social, qu’il s’agisse de l’excédent brut d’exploitation (10,4 Md€, soit 50 % des loyers), de l’autofinancement net (2,2 Md€, soit 10,4 % des loyers) ou de l’autofinancement global (3,3 Md€, soit 15,8 % des loyers). La trésorerie du secteur a par ailleurs atteint 11 Md€ fin 2014, soit l’équivalent de 7 mois de loyers et charges.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 Cette situation est renforcée par la diminution des charges financières qui découle des taux bas actuels – le taux du livret A est passé de 2,25 % en 2012 à 0,75 % depuis août 2015. Or, cette dernière n’est pas restituée aux locataires sous forme d’une diminution de leur loyer, mais se traduit par l’accroissement du résultat des bailleurs. A titre illustratif, une diminution du taux du livret A de 0,25 point allège la charge d’intérêts annuelle du secteur de 300 à 400 M€ selon les niveaux d’encours actuels. Entre 2012 et 2014, la forte baisse du taux du livret A a ainsi permis la diminution des charges financières des organismes de logement social de 600 M€, et l’autofinancement global du secteur a augmenté d’autant (passage de 2,7 à 3,3 Md€).
 
@@ -4604,7 +4475,6 @@ Par ailleurs, pour permettre de répartir équitablement les effets de la mesure
 Ce dispositif d’ensemble poursuit un objectif d’intérêt général suffisant, l’accès au logement des plus modestes, pour permettre son application à l’ensemble des baux en cours (n° 2009-578 DC du 18 mars 2009).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 139 -->
 
 Il est par ailleurs centré sur les bailleurs qui bénéficient de l’ensemble des aides publiques en faveur du logement social et dont l’activité se déploie dans un environnement réglementé qui régit les modes de financement, de fixation des loyers et de versement de l’aide personnelle dans le logement social. Il permet également de rétablir un des principes d’origine édicté lors de la création de l’aide personnalisée au logement, basé sur la participation des bailleurs sociaux à l’équilibre de gestion financière de ces aides spécifiquement conçues pour le secteur HLM.
 
@@ -4615,7 +4485,6 @@ L’article porte par ailleurs extinction du bénéfice de l’APL pour les acc�
 Enfin, outre les dispositions destinées à renforcer le supplément de loyer de solidarité, le présent article prévoit que la révision annuelle des loyers plafonds applicables dans le parc social, prévue chaque année au 1er janvier, n’interviendra pas en 2018. De même la révision annuelle du barème de calcul des APL, prévue chaque année au 1er octobre n’interviendra pas en 2018.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ##### Écologie, développement et mobilité durables
 
@@ -4634,7 +4503,6 @@ Enfin, outre les dispositions destinées à renforcer le supplément de loyer de
 Le présent article vise à réformer le dispositif existant d’exonération de cotisations sociales pour les entreprises d’armement maritime en ciblant le dispositif sur celles d’entre elles qui emploient des équipages à bord de navires de transports de passagers, qui sont celles qui, au sein du secteur, comptent le plus d’emplois peu qualifiés. Cette mesure s’inscrit dans le cadre de la rationalisation des dispositifs de réduction du coût du travail engagée par le Gouvernement. Elle répond, par ailleurs, à la nécessité de remédier à l’incertitude juridique entourant la dernière évolution du dispositif, qui n’a pas fait l’objet, à ce jour, d’une validation par la Commission européenne au titre des aides d’État.
 
 <!-- p. 141 -->
-<!-- entete-page: Article 54 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 141 -->
 
 ###### Création d’une contribution des agences de l’eau au bénéfice d’opérateurs de l’environnement
 
@@ -4655,7 +4523,6 @@ Le présent article vise à instituer une contribution annuelle des agences de l
 Il fixe un montant, compris dans une fourchette, de ces contributions et précise les modalités de leur liquidation, de leur ordonnancement et de leur recouvrement. Ce mécanisme se substitue à celui qui prévalait précédemment pour financer l’Office national de l’eau et des milieux aquatiques (ONEMA), intégré depuis au sein de l’AFB.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ##### Engagements financiers de l'État
 
@@ -4700,14 +4567,12 @@ Le dispositif des majorations légales des rentes viagères est donc fermé et a
 Il apparaît que l’avantage concédé par l’État aux organismes débirentiers après la Seconde Guerre mondiale dans un contexte de forte inflation n’est, désormais, plus justifié.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 143 -->
 
 Aussi, dans ces conditions, au regard de l’effort de redressement des comptes publics, le présent article vise à supprimer les remboursements aux organismes débirentiers assurés par le programme « Majoration de rentes » à compter du 1er janvier 2018. Cette disposition, sans incidence sur les bénéficiaires des rentes viagères concernées, aura un impact sur le résultat des compagnies d’assurance intéressées, compatible avec leur situation financière. Une disposition transitoire est, par ailleurs, prévue afin d’éviter tout effet rétroactif de la mesure. Ainsi, un remboursement sera versé par l’État, avant la fin du premier semestre 2018, au titre des majorations servies par les organismes débirentiers en 2017.
 
 Les majorations de rentes au profit des anciens combattants et victimes de guerre prévues à l’article L. 222 2 du code de la mutualité et financées par le programme « Reconnaissance et réparation en faveur du monde combattant » ainsi que les majorations de rentes allouées en réparation d’un préjudice et prises en charge, pour les rentes allouées au titre des accidents survenus avant le 1er janvier 2013, par le fonds de garantie des assurances obligatoires de dommages (FGAO) en vertu du IV de l’article L. 421-1 du code des assurances, ne sont pas concernées par le présent article.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ##### Immigration, asile et intégration
 
@@ -4732,7 +4597,6 @@ L’entrée en vigueur de ces dispositions au 1er janvier 2018 fixée par la loi
 L’objet des Assises de l’outre-mer annoncées par le Président de la République sera précisément d’identifier de manière précise les attentes spécifiques de la population de chaque territoire ultra-marin, notamment sur les questions migratoires. La situation particulière de Mayotte sur ces questions impose à l’État de mettre en œuvre des solutions adaptées. Le report de l’entrée en vigueur progressive du contrat d’intégration républicaine du 1er janvier 2018 au 1er janvier 2020 est ainsi pleinement justifié par le temps nécessaire à la concertation puis à la conception et à la mise en place de modalités spécifiques, adaptées au contexte local.
 
 <!-- p. 145 -->
-<!-- entete-page: Article 57 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 145 -->
 
 ###### Réduction de la durée de versement de l’allocation pour demandeur d’asile (ADA) des personnes n’étant plus demandeur d’asile
 
@@ -4755,7 +4619,6 @@ Cette mesure de rationalisation s’accompagne d’une adaptation pour les perso
 Enfin, cette nouvelle rédaction assure une coordination nécessaire en prévoyant que tous les autres motifs qui mettent fin du droit au maintien (article L.743-2 du code de l’entrée et du séjour des étrangers et du droit d’asile) entraînent l’arrêt du versement de l’allocation.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ##### Relations avec les collectivités territoriales
 
@@ -4774,7 +4637,6 @@ Dans le cadre des revues des dépenses au sens de l’article 72 de la loi de pr
 Le Gouvernement a retenu une réforme consistant à automatiser la gestion du FCTVA par un recours à une base comptable des dépenses engagées et mises en paiement permettant une dématérialisation quasi-intégrale de la procédure d’instruction, de contrôle et de versement. Il est ainsi proposé de modifier le code général des collectivités territoriales en ce sens.
 
 <!-- p. 147 -->
-<!-- entete-page: Article 59 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 147 -->
 
 ###### Dotation de soutien à l’investissement local
 
@@ -4817,7 +4679,6 @@ Le Gouvernement a retenu une réforme consistant à automatiser la gestion du FC
 (19) « E. - Le refus d’attribution de subventions au titre de cette dotation ne peut être fondé sur le cumul, le cas échéant, de cette dotation avec d’autres dotations ou subventions, dans le respect des règles d’attribution de ces dernières et de l’article L. 1111-10 du code général des collectivités territoriales, sur le faible nombre d’habitants des collectivités territoriales et de leurs groupements mentionnés au premier alinéa du présent article ou sur le faible montant de l’opération envisagée. »
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ##### Exposé des motifs
 
@@ -4828,7 +4689,6 @@ Le présent article vise à poursuivre l’effort engagé par l’État en 2015 
 - Une seconde enveloppe, de 50 M€, aura vocation à attribuer des subventions supplémentaires à des communes ou des établissements publics de coopération intercommunale qui se sont engagés, dans le cadre d’un contrat conclu avec le préfet de région, à maîtriser leurs dépenses de fonctionnement dans le cadre d’un projet de modernisation.
 
 <!-- p. 149 -->
-<!-- entete-page: Article 60 : PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 149 -->
 
 ###### Répartition de la dotation globale de fonctionnement (DGF)
 
@@ -4877,7 +4737,6 @@ Le présent article vise à poursuivre l’effort engagé par l’État en 2015 
 (22) 7° Au dernier alinéa de l’article L. 3334-4, l'année : « 2017 » est remplacée par l'année : « 2018 » et les montants : « 20 millions d’euros » et : « 10 millions d’euros » sont remplacés, respectivement, par les montants : « 10 millions d’euros » et : « 5 millions d’euros » ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 (23) 8° À l’article L. 3663-9 :
 
@@ -4906,14 +4765,12 @@ Le projet d’article présente plusieurs dispositions visant à :
 5° Ajuster la distribution interne des produits de cotisation sur la valeur ajoutée des entreprises (CVAE) au sein de la métropole de Lyon dans le calcul des indicateurs financiers : pour le calcul des indicateurs financiers, l’article prévoit d’adapter les clefs de partage de la CVAE perçue sur le territoire de la métropole de Lyon entre le niveau intercommunal et le niveau départemental de manière à tenir compte du transfert de 25 points de CVAE aux régions.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 151 -->
 
 6° Reconduire le prélèvement sur la fiscalité des collectivités qui ont acquitté une part de leur contribution au redressement des finances publiques par ce vecteur : le projet d’article prévoit également trois dispositions reconduisant le prélèvement opéré en 2017 sur la fiscalité de certaines communes, de certains EPCI à fiscalité propre et de certaines régions au titre de la contribution au redressement des finances publiques. Ce prélèvement est opéré en cas d’insuffisance du vecteur prioritaire de contribution, à savoir la dotation forfaitaire pour les communes et les régions et la dotation d’intercommunalité pour les EPCI. La mesure proposée permet d’éviter une rupture d’égalité à compter de 2018 entre les collectivités pour lesquelles la contribution est intégralement basée dans une dotation et qui accusent donc une diminution pérenne de plusieurs points de recettes et celles pour lesquelles une partie ou la totalité de cette contribution serait de fait annulée à compter de 2018 puisque acquittée par le biais d’une minoration des douzièmes de fiscalité. La mesure proposée restaure l’égalité entre les collectivités en pérennisant la contribution de ces dernières collectivités.
 
 7° Abonder, par une allocation d’une part de la DGF aux communes, le Fonds d’aide pour le relogement d’urgence (FARU) à destination des communes et des établissements publics locaux : une augmentation de 1 M€ du montant de la DGF est prévue au I de l’article relatif à la fixation pour 2018 de la DGF du présent projet de loi de finances pour 2018, de manière à pouvoir abonder le FARU. L’abondement du FARU permettra, ainsi, de continuer à indemniser les communes ayant eu à faire face à des situations ponctuelles nécessitant le relogement d’urgence des personnes après leur évacuation.
 
 <!-- p. 152 -->
-<!-- entete-page: Article 61 : 152 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Modification des règles de répartition des dispositifs de péréquation horizontale
 
@@ -4962,7 +4819,6 @@ Afin de réduire les inégalités de ressources entre collectivités territorial
 - revoir le mécanisme de garantie de reversement au sein du FPIC en 2018 et 2019 afin de prévoir une entrée en vigueur plus progressive du régime de droit commun en 2020 pour l’ensemble des bénéficiaires ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 153 -->
 
 - adapter les modalités de répartition du fonds de péréquation de la contribution sur la valeur ajoutée des entreprises (CVAE) des départements et du fonds de péréquation des ressources des régions pour tenir compte du transfert de 25 points de CVAE aux régions en 2017 ;
 
@@ -4979,7 +4835,6 @@ L’article crée également un mécanisme permettant de rectifier les attributi
 Enfin, le regroupement des deux départements de Haute-Corse et de Corse-du-Sud ainsi que de la collectivité territoriale de Corse au sein de la collectivité de Corse, collectivité territoriale unique, intervient au 1er janvier 2018. La création de cette collectivité nécessite d’expliciter les modalités de calcul des  fonds de péréquation à la situation de cette nouvelle collectivité. Sont notamment explicitées les règles permettant de définir les valeurs relatives à l’année précédant la fusion.
 
 <!-- p. 154 -->
-<!-- entete-page: Article 62 : 154 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 ###### Revalorisation de la dotation pour les titres sécurisés
 
@@ -5002,7 +4857,6 @@ Telles sont les raisons pour lesquelles le Gouvernement a souhaité les accompag
 - institution d’une nouvelle composante de la dotation pour titres sécurisés versées aux seules communes enregistrant une activité importante de recueil et délivrance des cartes nationales d’identité.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 155 -->
 
 ##### Solidarité, insertion et égalité des chances
 
@@ -5031,7 +4885,6 @@ Cette revalorisation sera mise en œuvre en deux étapes :
 A l’occasion de ces revalorisations, qui interviendront par voies règlementaire et législative ultérieures, le présent article met fin, à compter du 1er janvier 2018, à la prise en compte en tant que revenus professionnels pour calculer le montant de la prime d’activité des pensions, des rentes d’invalidité et des rentes accident du travail et maladie professionnelle (AT-MP). Cette prise en compte dérogatoire de revenus qui ne sont pas directement liés à la reprise ou à l’exercice d’une activité, initialement introduite pour faciliter l’accès de certains publics à la prime d’activité, n’a pas été utilisée par un grand nombre de bénéficiaires. La prise en compte de l’allocation aux adultes handicapés (AAH) comme revenu professionnel dans le calcul de la prime d’activité est, quant à elle, maintenue.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2018 -->
 
 Fait à Paris, le 27 septembre 2017.
 
@@ -5052,7 +4905,6 @@ Gérald DARMANIN
 # États législatifs annexés
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
 #### ÉTAT A (Article 28 du projet de loi) Voies et moyens
 
@@ -5104,7 +4956,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 159 -->
 
 <!-- tableau id=p159-t130 pages=159-161 -->
 - **Unité** : (en euros)
@@ -5252,10 +5103,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 161 -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
 <!-- tableau id=p162-t178 pages=162 -->
 - **Titre** : Récapitulation des recettes du budget général
@@ -5288,7 +5137,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 163 -->
 
 <!-- tableau id=p163-t178 pages=163 -->
 - **Titre** : BUDGETS ANNEXES
@@ -5332,7 +5180,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
 <!-- tableau id=p164-t178 pages=164-167 -->
 - **Titre** : COMPTES D'AFFECTATION SPÉCIALE
@@ -5463,10 +5310,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 167 -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
 <!-- tableau id=p168-t178 pages=168-169 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -5514,10 +5359,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 169 -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
 #### ÉTAT B (Article 29 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
@@ -5737,10 +5580,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 175 -->
 
 #### ÉTAT C (Article 30 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
@@ -5763,7 +5604,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
 #### ÉTAT D (Article 31 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -5817,10 +5657,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 177 -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
 <!-- tableau id=p178-t178 pages=178 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -5859,7 +5697,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 179 -->
 
 #### ÉTAT E (Article 32 du projet de loi) Répartition des autorisations de découvert
 
@@ -5901,7 +5738,6 @@ Gérald DARMANIN
 # Informations annexes
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 #### Présentation des recettes et dépenses budgétaires pour 2018 en une section de fonctionnement et une section d’investissement
 
@@ -5949,7 +5785,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 183 -->
 
 #### Tableaux d’évolution des dépenses et observations générales
 
@@ -6122,10 +5957,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 187 -->
 
 <!-- tableau id=p187-t221 pages=187 -->
 - **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2018 à ceux votés pour 2017 (hors fonds de concours)
@@ -6152,7 +5985,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- tableau id=p188-t117 pages=188-189 -->
 - **Unité** : (en euros)
@@ -6237,10 +6069,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 189 -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- tableau id=p190-t117 pages=190-191 -->
 - **Unité** : (en euros)
@@ -6337,10 +6167,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 191 -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- tableau id=p192-t117 pages=192 -->
 - **Unité** : (en euros)
@@ -6394,7 +6222,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 193 -->
 
 <!-- tableau id=p193-t117 pages=193 -->
 - **Unité** : (en euros)
@@ -6409,7 +6236,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- tableau id=p194-t128 pages=194 -->
 - **Unité** : (en euros)
@@ -6423,7 +6249,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 195 -->
 
 <!-- tableau id=p195-t130 pages=195-196 -->
 - **Unité** : (en euros)
@@ -6509,10 +6334,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 197 -->
 
 <!-- tableau id=p197-t130 pages=197-198 -->
 - **Unité** : (en euros)
@@ -6611,10 +6434,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 199 -->
 
 <!-- tableau id=p199-t130 pages=199 -->
 - **Unité** : (en euros)
@@ -6667,7 +6488,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- tableau id=p200-t130 pages=200 -->
 - **Unité** : (en euros)
@@ -6678,7 +6498,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 201 -->
 
 <!-- tableau id=p201-t130 pages=201-202 -->
 - **Unité** : (en euros)
@@ -6738,10 +6557,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 203 -->
 
 #### 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2018 à ceux votés pour 2017 (budget général ; hors fonds de concours)
 
@@ -6779,7 +6596,6 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- tableau id=p204-t199 pages=204-205 -->
 - **Titre** : 4. Tableau d’évolution des plafonds d’emplois
@@ -6862,10 +6678,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 205 -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- tableau id=p206-t212 pages=206-208 -->
 - **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2018 à celles de 2017
@@ -6970,10 +6784,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 209 -->
 
 <!-- tableau id=p209-t212 pages=209-211 -->
 - **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2018 par programme du budget général
@@ -7124,10 +6936,8 @@ Gérald DARMANIN
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 211 -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
 #### Tableaux de synthèse des comptes spéciaux
 

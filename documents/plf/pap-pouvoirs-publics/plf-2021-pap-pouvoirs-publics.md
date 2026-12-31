@@ -34,7 +34,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -86,7 +85,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # POUVOIRS PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLF 2021 -->
 
 # RÉCAPITULATION DES CRÉDITS
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 9 -->
 
 # PRÉSIDENCE DE LA RÉPUBLIQUE
 
@@ -143,7 +140,6 @@ Un effort pluriannuel de résorption du retard en matière d’investissement es
 Des progrès en termes de synergie, d’efficacité et de mutualisation sont déjà constatés et renforcés dans les différents domaines d’activité pour les années à venir : sécurité, déplacements, réceptions, fonctionnement général des services. Ainsi, de nombreux efforts ont été réalisés au sein de la direction des opérations  : une anticipation des réservations de vols et d’hébergement, des tableaux de suivi du format des événements et des dépenses gérées en temps réel avec les ambassades lors de déplacements à l’étranger, une accélération du processus de dématérialisation (devis, bons de commande…), etc.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLF 2021 -->
 
 En 2021, les directions veilleront à mobiliser les leviers de de performance qui leur seront assignés à travers des objectifs dans le cadre de la notification des crédits en début d’année et à dégager des marges de manœuvre pertinentes, dans la continuité de ce qui a été initié en 2020.
 
@@ -158,7 +154,6 @@ Les crédits nécessaires, dont le détail vous est présenté infra, ont été 
 Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de loi de finances initiale pour 2021 s’établit à 105,300 M€. Il est équivalent au montant sollicité en 2020 conformément aux engagements pris par la présidence de la République.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 11 -->
 
 <!-- tableau id=p011-t190 pages=11 -->
 - **Titre** : PRÉSENTATION DU BUDGET 2021
@@ -203,7 +198,6 @@ Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLF 2021 -->
 
 ## LES DÉPENSES
 
@@ -241,7 +235,6 @@ Ces dépenses présentées par destination se répartissent essentiellement en 
 - Les dépenses rattachées à l’administration de la présidence : fournitures, ameublement, frais postaux, abonnements, documentation, dépenses de fluides, entretien et conservation des bâtiments, impôts et taxes, frais de télécommunications, installations et licences informatiques, sécurité des personnes et des biens, action sociale interne.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 13 -->
 
 Les dépenses de fonctionnement enregistreront une baisse de 3% entre 2020 et 2021 à la faveur d’actions de maîtrise pérennes et portant sur plusieurs champs : rationalisation de certains postes de dépenses (parc automobile, dépenses de téléphonie…), renforcement de la mise en concurrence et extension de la couverture par des marchés, définition d’une stratégie achats, mise en œuvre des recommandations du contrôleur de gestion … Ces mesures sont complétées par la mise en application d’un plan de performance décliné au sein de chaque direction. Ce plan comprend la redéfinition du dialogue de gestion et le renforcement du pilotage budgétaire, le rapprochement de la fonction achats d’avec les services utilisateurs et le renforcement de son rôle de conseil, l’identification et la mise en œuvre de leviers de performance (la notification des crédits en début d’année s’accompagne d’objectifs de maîtrise de la dépense contresignés par les directeurs concernés).
 
@@ -270,7 +263,6 @@ Ces crédits représentent, en 2021, 8,08 % du budget total en AE contre 6,71 % 
 La répartition de cette dotation est décrite infra.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLF 2021 -->
 
 ## Les télécommunications, l’informatique, le numérique et les moyens audiovisuels de communication (2,725 M€ en AE, 2,875 M€ en CP)
 
@@ -321,7 +313,6 @@ Les crédits d’investissement affectés à la sécurité visent à conforter o
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 15 -->
 
 ## La communication numérique (0,497 M€ en AE et 0,497 M€ en CP)
 
@@ -365,7 +356,6 @@ Cette dotation, renforcée des recettes propres de la présidence de la Républi
 Cet effort d’investissement sera prolongé en 2022, couplé à une nouvelle diminution du prélèvement sur trésorerie (prévu à 1,000 M€ en 2022) permise par la consolidation de la maîtrise de la dépense.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2021 -->
 
 # ASSEMBLÉES PARLEMENTAIRES
 
@@ -398,7 +388,6 @@ Les budgets des Assemblées ne comprennent pas, en ressources, les prévisions d
 [^1]: 1 La commission commune a été créée par l’article 7 de l’ordonnance n° 58-1100 du 17 novembre 1958 relative au fonctionnement des assemblées parlementaires qui dispose que «les crédits nécessaires au fonctionnement des assemblées parlementaires font l’objet de propositions préparées par les questeurs de chaque assemblée et arrêtées par une commission commune composée des questeurs des deux assemblées. Cette commission délibère sous la présidence d’un président de chambre à la Cour des comptes désigné par le premier président de cette juridiction. Deux magistrats de la Cour des comptes désignés par la même autorité assistent à la commission ; ils ont voix consultative dans ses délibérations. » Au titre du budget 2021, les deux magistrats désignés étaient M. Hervé Boullanger, conseiller maître et M. Jérôme Véronneau, conseiller référendaire.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 17 -->
 
 Les nomenclatures budgétaires (contenu des différentes lignes de compte) peuvent différer de celles utilisées dans la comptabilité budgétaire de l’État et ne pas être identiques entre les deux Assemblées. Les dépenses sont présentées principalement par nature (achats, personnel…) et non par destination (les actions qu’elles permettent de mettre en œuvre). Les chiffres des emplois correspondent à des effectifs physiques, les assemblées ne suivant pas leurs effectifs en équivalents temps plein (ETP).
 
@@ -413,7 +402,6 @@ Pour l’année 2021, les deux Assemblées ont décidé, pour la dixième année
 Elles ont également dû prévoir, comme lors des exercices antérieurs, de couvrir les besoins de trésorerie supplémentaires liés à leur solde budgétaire par prélèvement sur les disponibilités financières dont elles disposent.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2021 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -442,7 +430,6 @@ Pour financer le solde de ses dépenses budgétaires non couvertes par la dotati
 4De fait, les comptes de l’Assemblée nationale sont in fine à l’équilibre, alors que ses dépenses budgétaires sont nettement supérieures à ses recettes budgétaires.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 19 -->
 
 ## Graphique n° 1 : Dépenses de l’Assemblée nationale en budget initial et en exécution (2012-2019)
 
@@ -465,7 +452,6 @@ L’impact de la crise sanitaire liée à l’épidémie de Covid-19 a fait l’
 5Certaines dépenses non réalisées pouvant toutefois être reportées au cours du second semestre 2020 et en 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2021 -->
 
 ## LE PROJET DE BUDGET POUR 2021
 
@@ -515,7 +501,6 @@ Malgré leur baisse de budget à budget, les dépenses de fonctionnement restera
 [^7]: 7 Le budget présenté par la Commission commune des crédits de l’Assemblée nationale et du Sénat pour 2019 présentait un résultat budgétaire prévisionnel négatif de 46,94 M€. Postérieurement au rapport de la Commission, le résultat prévisionnel a été légèrement dégradé pour arriver - 47,06 M€, du fait d’une augmentation de 0,12 M€ des dépenses de fonctionnement.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 21 -->
 
 Compte tenu de ressources budgétaire propres s’élevant à 1,83 M€, en hausse de 0,42 M€ (+ 29,6 %), et d’une dotation envisagée au même niveau que les années précédentes (517,89 M€), le solde budgétaire de l’Assemblée nationale pour 2021 serait de - 42,9 M€, en amélioration de 12,6 % par rapport solde prévisionnel pour 2020. Il serait cependant nettement moins bon que le solde réalisé de 2019 (- 42,9 M€ contre - 22,8 M€).
 
@@ -538,7 +523,6 @@ L’Assemblée nationale réfléchit à l’établissement d’une programmation
 Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2021 -->
 
 ## LES DÉPENSES
 
@@ -573,7 +557,6 @@ Il s’agit des dépenses au titre de l’indemnité parlementaire de base, de l
 [^12]: 12 Qui correspondait à la 5ème année de la précédente mandature, tout comme 2021 pour l’actuelle.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 23 -->
 
 Les charges parlementaires diverses pour un montant de 25,24 M€, soit 8,4 % du total.
 
@@ -598,7 +581,6 @@ Ce montant devrait être suffisant à condition que les députés n’utilisent 
 [^14]: 14 L’OPECST ne dispose pas d’une autonomie budgétaire. Les personnels travaillant pour l’Office font partie des effectifs de leurs assemblées respectives dont le coût est donc inclus dans les charges de personnel de chacune des assemblées. Le budget de l’Office permet de financer des études, des déplacements, des auditions publiques et la participation à des colloques. Il est géré par l’assemblée qui assure, alternativement tous les trois ans, la présidence, l’autre assemblée lui remboursant en fin d’exercice la moitié des sommes dépensées. À partir de l'automne 2020, la présidence sera assurée par l’Assemblée nationale ; il lui appartiendra donc de régler les dépenses de l’Office, la moitié des crédits consommés en 2021 devant être remboursée par le Sénat à l’Assemblée nationale au début de l’année 2022.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2021 -->
 
 ## Charges de personnel
 
@@ -629,7 +611,6 @@ Du fait des évolutions en sens contraires affectant les cotisations reçues et 
 [^16]: 16 Idem supra.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 25 -->
 
 La charge budgétaire de la caisse de retraites du personnel pour l’Assemblée nationale, qui agrège la contribution et la subvention, peut être estimée à 49,46 M€ en 2021, contre 48,25 M€ prévu en 2020 (+ 2,5 %) et 45,63 M€ réalisé en 2019 (+ 8,4 %). Cette hausse continue de la charge budgétaire afférente aux retraites des personnels est appelée à se poursuivre, compte tenu de la structure d’âge du personnel statutaire de l’Assemblée.
 
@@ -668,7 +649,6 @@ Les charges liées au recours à l’intérim et au remboursement des frais de m
 [^19]: 19 Sapeurs-pompiers de Paris pour l’essentiel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2021 -->
 
 Les subventions et indemnités repas devraient baisser de 9,3 % en 2021 pour s’établir à 1,17 M€, contre 1,29 M€ en 2020. Ce mouvement résulterait d’une baisse de 0,2 M€ des remboursements effectués par l’Assemblée nationale à l’Association de gestion des restaurants de l’Assemblée nationale (AGRAN) au titre de ses frais de personnel. En sens inverse, la subvention de repas versée à l’AGRAN, allouée pour chaque repas servi et d’un montant variable selon les catégories de personnel, augmente quant à elle de 0,1 M€, du fait de la nouvelle répartition tarifaire de la prise en charge des différentiels repas et de la prévision de revalorisation annuelle des tarifs de l’AGRAN de 1 % (la subvention de repas octroyée à l’AGRAN passe ainsi de 0,65 M€ en 2020 à 0,75 M€ pour 2021).
 
@@ -706,7 +686,6 @@ Il est à noter que la programmation ne fait pas actuellement de distinction ent
 [^21]: 21 Ces outils de pilotage pluriannuel des investissements immobiliers constituent des acquis de gestion, qui pourraient être étendus à d’autres types de dépenses.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 27 -->
 
 Les investissements pour les systèmes d’information passent de 6,84 M€ dans le budget pour 2020 à 7,61 M€ en 2021, soit une hausse de 11,2 %.
 
@@ -737,7 +716,6 @@ Il convient de rappeler que la définition du solde budgétaire utilisée par l�
 Ainsi, le solde budgétaire de 2019 (- 22,8 M€) est différent du résultat comptable pour ce même exercice (- 10,1 M€) et il est très probable qu’il en sera de même en 2020, 2021 et 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2021 -->
 
 <!-- tableau id=p028-t140 pages=28 -->
 - **Titre** : Tableau n° 4 : Passage des données budgétaires au résultat comptable (2017-2019)
@@ -786,7 +764,6 @@ L’Assemblée nationale est engagée dans une réflexion sur la manière de fac
 [^27]: 27 Sa valeur liquidative au 5 juin 2020 était de 274,9 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 29 -->
 
 ## CONCLUSION
 
@@ -799,7 +776,6 @@ La baisse effective des dépenses qui sera constatée en 2020 devrait permettre 
 28 Alors que les charges de retraite des députés et des personnels représentaient 19,7 % des dépenses de l’Assemblée nationale en 2012, ce ratio était de 22,6 % en 2019. Si elles n’en constituent que 21,3 % dans le budget initial pour 2021, il faut tenir compte de l’écart usuel entre la prévision et l’exécution, qui minore leur poids réel. Ce poids accru est un enjeu de premier ordre pour l’Assemblée nationale car, contrairement au Sénat où les caisses de retraite ne sont pas dans le périmètre budgétaire et sont adossées à des réserves, les charges de retraite font partie intégrante de son budget.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pouvoirs publics Mission SÉNAT PLF 2021 -->
 
 ## SÉNAT
 
@@ -828,7 +804,6 @@ Conformément à ce même règlement, les dépenses et les ressources budgétair
 L’ensemble de l’exécution 2019 a été marqué par une hausse de 1,76 % (333,6 M€ contre 327,8 M€), soit une progression de 5,8 M€ par rapport à l’exécution 2018. Cette évolution traduit une hausse des dépenses de fonctionnement supérieure à la baisse des dépenses d’investissement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 SÉNAT Pouvoirs publics Mission 31 -->
 
 Les dépenses de fonctionnement s’élèvent à 315,2 M€, en euros courants, en progression de 2,27 % par rapport à l’exercice 2018. La tendance générale depuis 2012, année de la décision prise par le Sénat de réduire de 3 % la dotation de l’État, est cependant à la baisse (en 2011, les crédits consommés s’établissaient à 333,17  M€). En raison de l’impact cyclique du renouvellement sénatorial, cette tendance connaît des années de baisse plus significative (- 3,9 % en 2018, - 1,37% en 2015) et des années de reprise (+ 1,17%, c’est-à-dire + 5M€ en 2017). L’évolution récente, quant à elle, est affectée par la transformation du régime des « aides à l’exercice du mandat », les deux derniers exercices étant notablement impactés par les reversements d’indemnité représentative de frais de mandat (IRFM) et par le changement des modalités de prise en charge (augmentation de 10 % du crédit collaborateur).
 
@@ -855,7 +830,6 @@ Les ressources : la dotation de l’État couvre 97,01 % des dépenses totales
 Pour financer le solde des dépenses non couvertes par la dotation de l’État, soit 9,98 M€, le Sénat a utilisé la totalité de ses produits budgétaires, qui s’élèvent à 8,99 M€ (+ 1,32 M€ par rapport à 2018), du fait d’un produit exceptionnel (1,25 M€) correspondant à la récupération de TVA sur les investissements effectués dans le cadre de l’opération de construction du nouveau restaurant libre-service au 36 rue de Vaugirard. Pour compléter le financement, un prélèvement sur les disponibilités a été effectué à hauteur de 0,99 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pouvoirs publics Mission SÉNAT PLF 2021 -->
 
 ## Graphique n° 1 : Dépenses du Sénat en budget initial et en exécution
 
@@ -872,7 +846,6 @@ Les dépenses d’investissement, en augmentation de 1,15 M€ (+ 4,34 %), so
 Les ressources comprennent la dotation de l’État, les produits attendus et un prélèvement sur disponibilités. La dotation de l’État, stable par rapport aux huit années antérieures, couvre 89,96 % des dépenses prévisionnelles de l’exercice contre 91,4 % en 2019 et 92,1 % en 2018. Les produits attendus sont équivalents à ceux de 2019 (5,47  M€). Le prélèvement sur disponibilités prévu est donc en augmentation (30,66 M€ inscrits en 2020 alors qu’en 2019
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 SÉNAT Pouvoirs publics Mission 33 -->
 
 24,98 M€ étaient inscrits et 0,99 M€ finalement prélevés en exécution). Le niveau définitif de ce prélèvement dépend du montant des produits et du résultat de l’exécution des dépenses, dont le rythme, toujours incertain en période de grands travaux, sera probablement inférieur à celui de 2019 en raison de la période de confinement liée à la crise sanitaire de la Covid-19.
 
@@ -895,7 +868,6 @@ Le total des dépenses exposées dans le projet de Budget 2021 (350,07 M€) est
 Source : Sénat, présentation Commission commune des crédits de l’Assemblée nationale et du Sénat
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pouvoirs publics Mission SÉNAT PLF 2021 -->
 
 Les crédits d’investissement s’établissent en baisse à 21,01 M€ marquant la décélération du vaste programme d’investissement lancé en 2017 (27,6 M€ de dépenses inscrites en 2020, 26,5 M€ en 2019, 28 M€ en 2018 et 35,05 M€ en 2017) contre des montants 2 à 3 fois inférieurs les cinq années antérieures au lancement de ce programme.
 
@@ -916,12 +888,10 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblé
 [^2]: 2 Dans le tableau, les budgets 2012 à 2020 sont les budgets répartis, le budget 2021 est le budget initial.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 SÉNAT Pouvoirs publics Mission 35 -->
 
 ## Tableau n° 3 : Répartition des crédits inscrits aux budgets 2020 et 2021 entre les trois actions
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pouvoirs publics Mission SÉNAT PLF 2021 -->
 
 ## ACTION N° 01 : SÉNAT
 
@@ -944,7 +914,6 @@ Les deux principaux postes de la section de fonctionnement sont les dépenses en
 Outre les indemnités versées aux sénateurs, ces dépenses au titre des 348 sénateurs comprennent les charges de sécurité sociale, de prévoyance, de pensions et les accessoires de pensions et les aides à l’exercice du mandat parlementaire. C’est ce dernier poste qui connaît les variations périodiques les plus significatives (hausse les années de renouvellement). Pour 2021, il baisse donc et permet aux dépenses liées au mandat parlementaires de retrouver un niveau proche de celui du budget exécuté 2019 à 149 731 187 €, en baisse de 3,39 % par rapport au budget 2020.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 SÉNAT Pouvoirs publics Mission 37 -->
 
 <!-- tableau id=p037-t178 pages=37 -->
 - **Titre** : Tableau n° 5 : dépenses liées au mandat parlementaire
@@ -976,7 +945,6 @@ La dotation à l’AGAS est en baisse de 9,78 % par rapport à l’exercice pré
 [^3]: 3 Pour mémoire, les régimes de retraites du Sénat qui se caractérisent par un système mixte entre répartition et capitalisation, équilibrent leurs charges à court, moyen et long termes sans solliciter de subvention de la part de l’État. Les actifs financiers qui viennent en couverture des engagements de retraite et avantages similaires sont par nature distincts des disponibilités telles que décrites précédemment.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pouvoirs publics Mission SÉNAT PLF 2021 -->
 
 Le montant inscrit pour 2021 de 25 051 680 € au titre de l’avance pour frais de mandat des sénateurs est inchangé par rapport à celui prévu dans le budget initial pour 2020. Une diminution de 1 M€ avait été effectuée dans le budget réparti.
 
@@ -1003,7 +971,6 @@ Elles sont groupées pour leur plus grande partie sous deux rubriques « travaux
 [^4]: 4 Le Sénat utilise la somme des points rémunérés sur l’exercice (masse indiciaire) pour calculer les traitements et indemnités, et les charges qui s’y rapportent.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 SÉNAT Pouvoirs publics Mission 39 -->
 
 Dans le budget prévisionnel pour 2021, le total des comptes 61 et 62 atteint 34 664 050 € contre 32 451 352 € dans le budget réparti pour 2020, soit une progression de 6,82 %. Les principaux comptes en masse financière sont le compte 615 (entretien, réparation et restauration : 21,5 % du total soit 7,5 M€), le compte 622 (rémunération d’intermédiaires et honoraires : 15,5 % du total soit 5,35 M€) et le compte 625 (déplacements, missions et réceptions : 26,1 % du total soit 9 M€).
 
@@ -1044,7 +1011,6 @@ L’exercice 2021 comprend ainsi au titre des investissements :
 - la création d’un nouveau site internet du Sénat pour 1 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pouvoirs publics Mission SÉNAT PLF 2021 -->
 
 Après ce cycle de mise aux normes des bâtiments, un nouveau cycle d’investissement est anticipé, celui-là attaché à l’entretien du patrimoine du Sénat dans sa dimension historique. En première analyse, ce cycle pourrait susciter une dépense annuelle de l’ordre de 5 M€.
 
@@ -1076,7 +1042,6 @@ Les immobilisations financières mobilisables du Sénat (Réserve Spéciale d’
 [^5]: 5 Le produit des placements accroît chaque année le montant des disponibilités lorsqu’il représente un montant supérieur au montant du prélèvement sur disponibilités. Ainsi en 2019, le prélèvement a été de 1 M€ tandis que la réserve spéciale d’intervention (RSI) générait un produit de 1,4 M€ ce qui a maintenu le niveau de la RSI.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 SÉNAT Pouvoirs publics Mission 41 -->
 
 ## ACTION N° 02 : JARDIN DU LUXEMBOURG
 
@@ -1099,7 +1064,6 @@ Les dépenses de fonctionnement s’établissent à 11 294 400 €, en baisse de
 Le montant des produits attendus est en forte progression de 50,83 % par rapport à 2020, pour s’établir à 636 500 €. Cette évolution est pour l’essentiel due aux recettes des redevances domaniales versées par les 17 exploitants titulaires de concessions dans le Jardin du Luxembourg (475 000 €, + 58,33 %), montant reflétant l’importance prise par la « part fixe » à acquitter par les concessionnaires depuis la réforme du mode de calcul de ces redevances. Le solde est couvert par un prélèvement sur disponibilités.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pouvoirs publics Mission SÉNAT PLF 2021 -->
 
 ## ACTION N° 03 : MUSÉE DU LUXEMBOURG
 
@@ -1139,7 +1103,6 @@ Le résultat budgétaire prévu pour 2021 est un déficit – qui nécessite un 
 Il convient de rappeler que la définition du résultat budgétaire utilisée par le Sénat est sensiblement différente de celle de résultat comptable. D’une part, le résultat budgétaire agrège aux dépenses de fonctionnement tous les investissements de l’exercice, qui en comptabilité générale ne figurent que pour les amortissements constatés. D’autre part, le résultat comptable tient compte de divers produits et charges (notamment les amortissements) qui ne figurent pas dans le résultat budgétaire. Enfin, il ne peut être rapproché du résultat budgétaire que les données relatives aux comptes du Sénat pour son entité institutionnelle, à l’exclusion des comptabilités annexes constituées des régimes sociaux.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 SÉNAT Pouvoirs publics Mission 43 -->
 
 Ainsi, le résultat budgétaire réalisé de 2019 (- 1 M€), sur lequel l’impact des investissements est très important (près de 20 M€ par exercice), est différent du résultat comptable pour ce même exercice (+ 9,87 M€) et il est très probable qu’il en sera de même en 2020, 2021 et 2022. Cette information ne permet nullement de considérer si le Sénat dispose des moyens durables de financer l’entretien de son patrimoine institutionnel.
 
@@ -1181,7 +1144,6 @@ Les disponibilités du Sénat sont inscrites à l’actif du bilan du Sénat « 
 La valeur nette des disponibilités du Sénat en valeur de marché s’élève à 133 M€. Le Sénat ne dispose pas d’autres disponibilités. À la clôture 2019, en valeur comptable, les actifs mobilisables s’élèvent à 146,39 M€ (immobilisations financières nettes ou RSI, créances diverses et autres disponibilités) desquels il faut déduire les dettes à court terme (notamment factures non parvenues à la clôture) pour 21,8 M€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pouvoirs publics Mission SÉNAT PLF 2021 -->
 
 ## LES PERSPECTIVES
 
@@ -1200,7 +1162,6 @@ La troisième hypothèse concernait l’ampleur des travaux patrimoniaux à mene
 Source : Sénat, présentation Commission commune des crédits de l’Assemblée nationale et du Sénat
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 SÉNAT Pouvoirs publics Mission 45 -->
 
 ## CONCLUSION
 
@@ -1213,7 +1174,6 @@ L’exercice de projection pluriannuelle interroge la soutenabilité d’un mod�
 L’établissement d’une analyse budgétaire fonctionnelle sous la forme d’une action spécifique permettant d’identifier les travaux relevant de la mission d’entretien patrimonial confié au Sénat par la Nation permettrait de mieux appréhender les besoins de financement nouveaux suscités par cet entretien.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pouvoirs publics Mission LA CHAÎNE PARLEMENTAIRE PLF 2021 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -1236,7 +1196,6 @@ Après un exercice attendu en léger déficit en 2020 (- 0,09 M€), le résulta
 [^2]: 2 Le report à nouveau correspond à la fraction des bénéfices qui n’est ni distribuée sous forme de dividendes, ni affectée en réserves légales ou facultatives.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 LA CHAÎNE PARLEMENTAIRE Pouvoirs publics Mission 47 -->
 
 Les dépenses de LCP-AN se répartissent comme indiqué dans le tableau ci-après3.
 
@@ -1261,7 +1220,6 @@ Les coûts liés à l’antenne (13,31 M€) présentent une augmentation des ch
 [^5]: 5 Cette orientation permet à la chaîne de bénéficier des droits de diffusion afférents sur les différents supports.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pouvoirs publics Mission LA CHAÎNE PARLEMENTAIRE PLF 2021 -->
 
 Les frais généraux sont en nette diminution par rapport au budget 2020 révisé et passent de 2,56 M€ à 2,43 M€ (-4,9 %), la chaîne ayant dû réaliser cette année des achats et travaux liés à la Covid-19 pour assurer la sécurité de ses salariés.
 
@@ -1296,7 +1254,6 @@ Trois objectifs concernent la prise en compte des enjeux éditoriaux, trois vise
 L’objectif n° 10 vise à « Respecter la stabilité budgétaire en recherchant des leviers de développement propres ». Compte tenu du contexte de forte contrainte budgétaire, le COM 2019-2021 prévoyait une dotation stable en valeur nominale à son niveau fixé pour 2019, à 17,648 M€ par an pendant les trois années.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 LA CHAÎNE PARLEMENTAIRE Pouvoirs publics Mission 49 -->
 
 L’objectif n° 10 est assorti de deux indicateurs :
 
@@ -1350,7 +1307,6 @@ Le tableau suivant récapitule les crédits demandés pour 2021 par l’Assembl�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 CONSEIL CONSTITUTIONNEL Pouvoirs publics Mission 51 -->
 
 # CONSEIL CONSTITUTIONNEL
 
@@ -1382,7 +1338,6 @@ Les dépenses d’investissement correspondent en particulier à des investissem
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pouvoirs publics Mission COUR DE JUSTICE DE LA RÉPUBLIQUE PLF 2021 -->
 
 # COUR DE JUSTICE DE LA RÉPUBLIQUE
 
@@ -1426,7 +1381,6 @@ La somme de 118 000 € est demandé pour l’exercice 2021, des travaux de câ
 La gardienne qui assure également l’entretien des locaux envisage un départ à la retraite à la fin de l’année 2021. Dans l’hypothèse où elle quitterait son poste de façon anticipée il faudra budgéter l’entretien des locaux et les faire réaliser par une entreprise privée.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 COUR DE JUSTICE DE LA RÉPUBLIQUE Pouvoirs publics Mission 53 -->
 
 ## - FRAIS DE JUSTICE
 

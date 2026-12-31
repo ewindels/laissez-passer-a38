@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aide publique au développement
 
@@ -111,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -140,7 +137,6 @@ Le CICID est l’instance de coordination interministérielle de la politique fr
 [^2]: 2 La France finance également la politique d’aide de l’Union européenne (UE) à travers la contribution française au budget de l’UE, qui fait l’objet d’un prélèvement sur recettes (PSR) de l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Aide publique au développement Mission 9 -->
 
 La cohérence d’ensemble de la mission « aide publique au développement », dans le cadre de la mise en œuvre de ces objectifs et des stratégies sectorielles et géographiques, est en outre assurée par la participation des ministères concernés à plusieurs instances de coordination, dont les principales sont :
 
@@ -169,7 +165,6 @@ L’écart à la LFI en CP est principalement lié à l’action 2 « Aide écon
 [^4]: 4 Les annuités qui débuteront à partir de 2018 seront moins élevées que prévu au regard de l’échéancier transmis par l’AFD fin 2017 (61,4 M€ contre 115 M€ engagés en 2015).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 Concernant les AE, l’écart constaté entre la LFI et l’exécution concerne principalement les actions 1 et 3 : la contribution en dons de la France a été légèrement plus faible qu’attendu pour les deux principaux fonds (AID et FAD) à l’occasion de leur reconstitution (- 31,9 M€) couvrant respectivement les périodes 2018/2020 et 2017/2019 (action 1). Cette baisse est venue compenser en partie la hausse de notre engagement inconditionnel vis-à-vis de ces deux institutions au titre de l’IADM (action 3), liée en particulier à l’évolution du taux de change euro-dollar (cf. ouverture de 35,8 M€ en LFR 2017).
 
@@ -192,7 +187,6 @@ Ces objectifs ont depuis été revus significativement à la hausse en termes de
 Le CICID de 2016 a confirmé l’augmentation de l’activité du groupe Agence française de développement (AFD), avec plus de 4 Md€ supplémentaires de capacité d’intervention d’ici 2020, dont 2 Md€ sur le climat, pour porter les niveaux d’engagements de l’AFD de 8,5 Md€ à 12,5 Md€ annuels ; et près de 400 M€ de dons bilatéraux additionnels d’ici à 2020. Au lendemain de l’adoption de l’Accord de Paris sur le climat, ratifié en cours d’année 2017, une place importante a été accordée à l’accroissement des moyens d’action pour lutter contre les dérèglements climatiques.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Aide publique au développement Mission 11 -->
 
 Si l’AFD apparaît, au regard de ses performances réalisées en 2017, en bonne position pour tenir ses cibles d’augmentation du volume d’activité en prêts, en particulier sur le climat, la mise en œuvre de la hausse des dons bilatéraux a été retardée du fait des annulations de crédits en cours d’année, sachant que la France devait par ailleurs tenir ses engagements budgétaires européens. L’ajustement de la loi de finances rectificative a porté intégralement, s’agissant du programme 209, sur le don projet de l’AFD, du fait du manque de flexibilité des engagements multilatéraux.
 
@@ -222,7 +216,6 @@ Au 31 décembre 2017, le solde du FSD est de +0,6 M€.
 Par ailleurs, en 2017 comme en 2018, l’Agence française de développement (AFD) a bénéficié de l’affectation directe de 270 M€ de TTF. A partir de cette ressource, 55 M€ ont été décaissés par l’Agence en 2017, hors rémunération.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ### Recettes et dépenses du Fonds de solidarité pour le développement (FSD), 2017 et 2018
 
@@ -239,7 +232,6 @@ Par ailleurs, en 2017 comme en 2018, l’Agence française de développement (AF
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Aide publique au développement Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -273,7 +265,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -305,7 +296,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Aide publique au développement Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -347,7 +337,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aide publique au développement Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ## ANALYSE DES COÛTS
 
@@ -370,7 +359,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 Après ventilation, les crédits de soutien en provenance du programme 218 de la Mission « Gestion des finances publiques et des ressources humaines » continuent à représenter une part marginale (0,2 % des dépenses au RAP 2017) du montant total des dépenses complètes du programme 110 « Aide économique et financière au développement ».
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 ANALYSE DES COÛTS Aide publique au développement Mission 17 -->
 
 Les dépenses de masse salariale en provenance du programme 305 « Stratégie économique et fiscale » de la Mission « Économie » représentent 68 % des déversements externes de ce programme, mais seulement 0,3 % des crédits du programme 110 après ventilation.
 
@@ -391,7 +379,6 @@ Au RAP 2017, les dépenses complètes du programme sont en baisse de  3,5 % par 
 Les dépenses complètes du RAP 2017 pour le programme 209 sont inférieures de 4,8 % aux crédits complets de la LFI pour un montant de 82,7 M€. Cette baisse s’explique principalement par la moindre consommation des crédits d'intervention au titre de la coopération bilatérale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide publique au développement Mission ANALYSE DES COÛTS PLR 2017 -->
 
 <!-- tableau id=p018-t163 pages=18 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -443,7 +430,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 ANALYSE DES COÛTS Aide publique au développement Mission 19 -->
 
 ### Programme 110 « Aide économique et financière au développement »
 
@@ -462,7 +448,6 @@ Les principales provisions sur le programme 110 en 2017 concernent le dispositif
 L'écart entre les coûts directs et les dépenses directes en 2017, qui s'élève à 559 M€, s'explique essentiellement par les provisions. Les dotations pour provisions les plus significatives concernent les dons projets ONG à hauteur de 400 M€. Les reprises sur provisions concernent principalement les dons projets ONG (196 M€) et le FED (742 M€) pour un montant total de 959 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 110 -->
 
 # Aide économique et financière au développement
 
@@ -478,7 +463,6 @@ L'écart entre les coûts directs et les dépenses directes en 2017, qui s'élè
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -497,7 +481,6 @@ Le programme 110 dont les crédits s’élevaient pour 2017 à 2 154,1 M€ en A
 Au niveau multilatéral, l’Association internationale de développement (AID) et le Fonds africain de développement (FAD), qui sont respectivement les guichets de financement concessionnel de la Banque mondiale et de la Banque africaine de développement, représentent un peu plus de la moitié des crédits de paiement (CP). Ces paiements correspondent à des autorisations d’engagement (AE) datant de 2014 pour l’AID et 2017 pour le FAD. Les contributions à ces deux grands fonds sont établies sur une base triennale.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement RAPPORT ANNUEL DE PERFORMANCES Programme n° 110 23 -->
 
 Au plan bilatéral, le programme contribue à financer l’activité de prêts aux États étrangers de l’AFD au travers des crédits de bonification de prêts. L’effort en faveur de l’Afrique subsaharienne mobilise également un autre outil, les Aides budgétaires globales (ABG), instrument d’aide programme permettant de renforcer l’appropriation de l’aide par les pays partenaires, l’harmonisation entre bailleurs et l’alignement sur les procédures locales.
 
@@ -522,7 +505,6 @@ La France s’assure ainsi d’une réelle complémentarité entre son action bi
 ### INDICATEUR 2.2 Capacité de l'AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -558,7 +540,6 @@ En 2017, la part des ressources subventionnées des Banques multilatérales de d
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 25 -->
 
 ### OBJECTIF N° 2
 
@@ -600,7 +581,6 @@ Source des données : DG Trésor / AFD
 Mode de calcul : Afin de disposer d’un échantillon suffisamment représentatif de projets, l’indicateur est calculé de manière glissante sur la base des projets achevés durant les trois dernières années. Sont retenus les projets jugés satisfaisants ou très satisfaisants dans la réalisation de leurs objectifs de développement. Cet indicateur concerne les projets de l’AFD dans les États étrangers. Les projets conduits sur mandats spécifiques ne font pas l’objet d’un rapport d’achèvement de projet et ne sont donc pas pris en compte dans cette notation. C’est le cas des ex-projets du Fonds de solidarité prioritaire, des financements relevant de l’Initiative en faveur des pays pauvres très endettés (PPTE), des aides budgétaires globales (ABG), des sous-participations de l’AFD à PROPARCO et des fonds d’études. Cet indicateur, qui figure dans le Contrat d’objectifs et de moyens (COM) entre l’État et l’AFD pour la période 2014-2016 (indicateur n° 28) a été reconduit par défaut pour 2017 dans l’attente de la signature du nouveau COM.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Le 2e sous-indicateur mesure la part de projets de la Banque mondiale qui sont jugés au moins satisfaisants et dont l'appréciation doit être faite sur une base pluriannuelle. Afin de disposer d’une cohorte de projets suffisante, il est calculé sur la base d’une moyenne sur trois ans. Du fait d’un faible nombre de projets achevés l’année fiscale n-1 et dont l’évaluation est terminée en début d’année n, le sous-indicateur 2 de l’indicateur 2.2 est calculé sur la base d’une moyenne sur trois ans (pour l’année 2017, moyenne des résultats des années 2014, 2015 et 2016).
 
@@ -619,7 +599,6 @@ L’objectif de 80 % des volumes de financement allant à des projets évalués 
 En 2017, le taux de satisfaction (part des projets de la Banque mondiale jugés au moins satisfaisants dans la réalisa - tion de leurs objectifs de développement) calculé en estimation glissante sur trois ans est de 75 %, soit une progres-sion de 4,6 points de pourcentage par rapport à 2016, atteignant pratiquement la cible indicative de 80 % qui avait été fixée.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -662,7 +641,6 @@ En 2017, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -697,7 +675,6 @@ En 2017, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -720,7 +697,6 @@ En 2017, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -767,7 +743,6 @@ En 2017, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 31 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -790,7 +765,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -839,7 +813,6 @@ Un amendement visant à respecter la norme de dépenses de l’État a été ado
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
 <!-- tableau id=p033-t161 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -875,7 +848,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -925,7 +897,6 @@ Compte-tenu des engagements pluriannuels du programme 110 (fonds multilatéraux,
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -973,7 +944,6 @@ Après un premier engagement en 2008, la France a décidé en 2014 de renouveler
 Lancé en octobre 2012 et hébergé par la Banque mondiale, le Fonds de transition a pour objectif de financer des projets d’assistance technique pour consolider les institutions publiques et améliorer le climat des affaires dans les pays en transition à la suite du « printemps arabe » (Maroc, Libye, Tunisie, Égypte, Jordanie, Yémen). Le Fonds de transition est devenu l’outil le plus visible du Partenariat de Deauville, initiative lancée par la France en 2011 lors de sa Présidence du G8. Il concentre, de ce fait, de fortes attentes de la part des pays arabes en transition, pays avec lesquels la France entretient des relations bilatérales étroites.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Après avoir contribué en 2012 et en 2013 à hauteur de 10 M€, la France a décidé d’apporter une contribution complémentaire de 1,8 M€ en 2017 afin de permettre au Fonds d’atteindre la cible initiale de capitalisation de 250 M$, essentielle pour la crédibilité du G7 mais également pour conserver la confiance des pays en transition dans une optique de redynamisation du Partenariat de Deauville. Cette dépense, non budgétée en loi de finances initiale, a été réalisée en mobilisant des marges de gestion sur le programme 110 en cours d’année.
 
@@ -1017,7 +987,6 @@ Le Middle East Regional Technical Assistance Center (METAC) est le centre d’as
 La France soutient, depuis leur création, deux centres d’assistance technique du FMI en Afrique : l’un en Afrique de l’Ouest (couvrant le champ des huit États membres de l’Union économique et monétaire ouest africaine (UEMOA) ainsi que la Guinée, la Mauritanie et le Ghana), l’autre en Afrique Centrale. Ces deux centres ont finalement décalé la reconstitution de leurs fonds, qui était prévue pour 2016, en particulier grâce à une contribution de l’Union européenne. La reconstitution est intervenue en 2017 à hauteur de 6 M€ pour la période 2017-2021 et les crédits de paiement relatifs à l’année 2017 ont été versés (1,2 M€, soit respectivement 0,8 M€ pour l’Afrique de l’Ouest et 0,4 M€ pour l’Afrique centrale).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
 ### ENVIRONNEMENT
 
@@ -1068,7 +1037,6 @@ Le Fonds du sarcophage de Tchernobyl, géré par la Banque européenne pour la r
 La France soutient, via sa contribution à la Facility for Investment climate Advisory Services (FIAS), la mise en œuvre des réformes portées par l’Organisation pour l’harmonisation et la modernisation du droit des affaires en Afrique (OHADA). L’OHADA a été créée en 1993 et compte aujourd’hui 17 membres : Bénin, Burkina Faso, Cameroun, République centrafricaine, Tchad, Comores, République démocratique du Congo, Congo, Côte d’Ivoire, Guinée Équatoriale, Gabon, Guinée, Guinée-Bissau, Mali, Niger, Sénégal et Togo. L’objectif de l’OHADA est de soutenir le commerce et les investissements à l’intérieur et entre les pays membres en développant et en mettant en œuvre des lois régionales (actes uniformes) qui assurent un cadre législatif stable et identique dans tous les pays. Cette participation à l’OHADA s’inscrit dans la stratégie économique française en Afrique (recommandation du rapport Védrine de décembre 2013), dans son volet d’accompagnement de l’intégration régionale de l’Afrique. Les projets ainsi financés s’articulent sur le terrain avec les programmes de coopération française du ministère de l’Europe et des
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Affaires étrangères (MEAE). Cette contribution permet, dans une zone prioritaire en matière de développement, de promouvoir les positions françaises sur l’approfondissement et l’amélioration de la coordination régionale et s’inscrit également dans la stratégie française d’influence par le droit. Après s’être engagée à trois reprises depuis 2010, la France a renouvelé son engagement de 2 M€ en 2016 sur 2 ans dont 1 M€ en 2016 et 1 M€ en 2017. La contribution devrait être renouvelée en 2018.
 
@@ -1110,7 +1078,6 @@ Contrairement au fonds de Doha, le fonds Cadre intégré renforcé (CIR), créé
 La ligne du programme relative à la lutte contre les juridictions non-coopératives contribue à l’action de la France pour promouvoir la transparence dans les domaines fiscal et prudentiel, ainsi qu’en matière de lutte contre le blanchiment d’argent et le financement du terrorisme. Il s’agit de conforter et renforcer notre présence au sein des organismes inter - gouvernementaux compétents pour chacun de ces trois volets (en particulier le Forum mondial en matière fiscale, le GAFI en matière de blanchiment d’argent et de financement du terrorisme, et le Conseil de stabilité financière (CSF) en matière prudentielle). Cette ligne permet également d’apporter une assistance technique de manière ciblée aux pays qui doivent se mettre en conformité avec les standards internationaux émis par ces organismes.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
 Plusieurs projets pourraient faire l’objet d’une participation française, notamment une assistance destinée aux pays ou ensemble de pays particulièrement vulnérables au blanchiment et au financement du terrorisme. L’adhésion de la France au GAFIC, groupe régional du GAFI pour les Caraïbes (zone géographique rassemblant des juridictions qui nécessitent une vigilance particulière), a été reportée en raison d’un retard pris dans les discussions avec l’institution. Les crédits nécessaires, destinés intégralement à la fourniture d’assistance technique en matière de lutte contre le blanchiment et le financement du terrorisme aux pays de la zone, ont donc fait l’objet d’un report de 2017 à 2018 (soit 0,12 M€ en AE et 0,04 M€ en CP).
 
@@ -1149,7 +1116,6 @@ Le prêt de l’AFD, d’un montant de 203 M€ (équivalent de 300 M$ à la dat
 Les bonifications d’intérêt versées par l’État à l’AFD sur la présente ligne du programme 110 ont pour objet de neutraliser le coût pour l’AFD de ce prêt, puisqu’il s’agit d’une opération mise en œuvre pour le compte de l’État. Les CP 2017 correspondant aux bonifications du prêt au CTF représentent 5,2 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p040-t132 pages=40 -->
 - **Titre** : Bonifications pour le prêt au Fonds vert pour le climat
@@ -1188,7 +1154,6 @@ Les ressources de l'Association internationale de développement (AID), guichet 
 Sur l’année fiscale 2017 (1er juillet 2016 - 30 juin 2017), les engagements de l’AID ont atteint 16,2 Md$. Conformément aux priorités françaises, l’Afrique est la région qui a proportionnellement le plus bénéficié des engagements de l’Asso - ciation, avec 10,7 Md$, soit 55 % des engagements de l’AID. Les régions Asie du Sud (3,8 Md$) et Asie de l’Est et Pa-cifique (2,7 Md$) ont aussi bénéficié d’une part importante des engagements, suivies par les régions Europe et Asie centrale (739 M$), Amérique latine et Caraïbes (503 M$) et Moyen-Orient et Afrique du Nord (1 011 M$). Les engage-ments au titre des infrastructures - notamment dans les secteurs Énergie et mines, Transports, Eau, assainissement et gestion des déchets, et Technologies de l’information et de la communication) - ont représenté 7,8 Md$. Des engage-ments importants ont également été affectés aux secteurs Santé et services sociaux (3,2 Md$) et Administrations pu-bliques (2,0 Mds$).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 41 -->
 
 #### Contribution de la France à l’AID
 
@@ -1218,7 +1183,6 @@ La France s’est engagée à contribuer à hauteur de 445 M€ (via un don de 3
 [^3]: 3 L’Unité de compte (UC) est l’unité de mesure mise en place par la Banque africaine de développement. Le taux de change de cette unité de mesure par rapport aux différentes monnaies des pays d’intervention ou actionnaires est disponible à l’adresse suivante : http://www.afdb.org/fr/documents/financial-information/exchange-rates.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p042-t132 pages=42 -->
 - **Titre** : Fonds asiatique de développement (FAsD)
@@ -1266,7 +1230,6 @@ Le FIDA constitue pour la France l’un des principaux piliers de la lutte contr
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
 ### 1 - INTERVENTIONS D’AIDE BILATÉRALE RELEVANT DE L’AGENCE FRANÇAISE DE DÉVELOPPEMENT (AFD)
 
@@ -1295,7 +1258,6 @@ La présente ligne couvre la rémunération de l’Agence française de dévelop
 Cette dotation finance les évaluations rétrospectives des actions bilatérales et multilatérales d’aide au développement lancées par la Direction générale du Trésor. Ces évaluations, soumises aux procédures d’appel d’offres, sont réalisées par des consultants externes et pilotées par l’Unité d’évaluation des activités de développement (UEAD) de la Direction générale du Trésor. Par ailleurs, un groupe de référence comprenant des représentants de l’administration et des per - sonnalités qualifiées est constitué pour orienter et enrichir les travaux d’évaluation. Les évaluations nécessitent des travaux de traduction et d’interprétariat, en particulier lorsque des partenaires locaux y sont associés. Les évaluations font l’objet d’une publication en français et en anglais et, pour les plus importantes d’entre elles, d’une présentation of - ficielle (rapport au Parlement, réunions de restitution, séminaires…). S’agissant du volet bilatéral, l’UEAD évalue des projets financés par les Prêts du Trésor concessionnels (ex-Réserve pays émergents - RPE) et le Fonds d’étude et d’aide au secteur privé, ainsi que des programmes bilatéraux (aides budgétaires globales, programme de renforcement des capacités commerciales). Elle procède également à l’évaluation des politiques multilatérales (dotations aux fonds fiduciaires ouverts auprès des banques de développement, dotations aux organisations multilatérales), en amont de la reconstitution des fonds, telle l’évaluation du partenariat de la France avec le Fonds international de développement agricole (FIDA) dont les conclusions ont été présentées dans les locaux de l’Assemblée nationale en novembre 2017. En 2017, les crédits ont été exécutés à hauteur de 0,584 M€ en AE et 0,344 M€ en CP. Une évaluation dure plusieurs mois et se déroule généralement sur deux exercices budgétaires. Cette durée est variable en fonction du thème de l’évaluation et de la complexité du sujet, en particulier dans le cas d’évaluations conjointes avec le ministère de l’Eu - rope et des Affaires étrangères (MEAE) et/ou l’Agence française de développement (AFD) (ex. revue conjointe de la contribution de la France aux fonds multi bailleurs en contexte de crise et post-crise en cours, évaluation de la coopé - ration de la France avec le Vietnam également en cours). Outre le fait que plusieurs évaluations sont généralement réalisées à cheval sur deux exercices budgétaires, voire sur trois comme celle de la coopération avec le Vietnam, les écarts entre la prévision et l’exécution, tant en consommation d’AE que de CP, résultent également du fait que l’exécu - tion du contrat des prestataires s’effectue en plusieurs tranches, en fonction de l’avancement de leurs travaux. Cer-tains paiements sont ainsi décalés par rapport à l’exercice au cours duquel les AE ont été engagées. Enfin l’importance des AE en 2017 s’explique par le fait que deux évaluations, préparées courant 2016 et dont les consultants avaient été sélectionnés avant la fin de l’année, n’avaient pas pu faire l’objet d’un engagement au titre de 2016 mais avaient été engagées début 2017.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### 2 - GESTION DES OPÉRATIONS DES PRÊTS DU TRÉSOR CONCESSIONNELS & NON CONCESSIONNELS ET DES DONS AUX ÉTATS ÉTRANGERS
 
@@ -1347,7 +1309,6 @@ Les crédits concernés par cette ligne servent principalement à rémunérer le
 L’intervention de l’AFD outre-mer se fait essentiellement par le biais de prêts à taux d’intérêt bonifié par l’État, en fa - veur des collectivités publiques et des petites et moyennes entreprises (PME). Les prêts aux collectivités financent no - tamment des infrastructures, des projets environnementaux et des équipements scolaires. Pour les collectivités du Pa - cifique, s’ajoutent des investissements dans le secteur de l’agriculture, de l’élevage et de la pêche. S’agissant des prêts bonifiés destinés aux PME, le cœur de cible des interventions de l’AFD reste les très petites entreprises, notam - ment dans les collectivités du Pacifique afin de soutenir leur développement. Depuis l’exercice 2010, les AE ont été intégralement transférées au programme 123 « Conditions de vie Outre-mer » du ministère chargé des Outre-mer, de même que les CP, à l’exception de ceux qui sont appelés sur des AE engagées les années antérieures à 2010. La consommation 2017 de 10,2 M€ de CP correspond pour la totalité à des engage-ments antérieurs à 2010. Les bonifications au titre d’un prêt donné sont versées à l’AFD tout au long de la période d’amortissement de ce prêt. La différence entre le montant prévu en LFI et le montant réellement exécuté s’explique par des ajustements de calendrier de remboursement des dispositifs considérés.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 45 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1376,7 +1337,6 @@ Les bonifications de taux d’intérêt versées par l'État français à l’Ag
 Le Fonds français pour l’environnement mondial est un fonds public bilatéral créé en 1994 et constitue l’un des instru - ments au service de la politique française de coopération et de développement en matière d’environnement. Il a été re - constitué en 2015 pour la période 2015-2018, à hauteur de 90 M€ d’AE. En 2017, la consommation de CP s’élève à 20,59 M€, contre une prévision de 23 M€, la différence étant due notam-ment à un décalage dans le décaissement de certains projets.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p046-t132 pages=46 -->
 - **Titre** : Aides budgétaires globales (ABG)
@@ -1414,7 +1374,6 @@ L’aide au renforcement des capacités des pays en développement passe notamme
 L’Agence française d’expertise technique internationale, dite « Expertise France » a été créée le 1er janvier 2015 par fusion de 6 opérateurs publics (dont ADETEF - qui bénéficiait déjà d’une subvention sur le programme 110, ADECRI, FEI, GIP Esther, GIP International et GIP SPSI). Cet EPIC, dont la tutelle est assurée conjointement par la direction générale du Trésor (pour le ministère de l’Économie et des Finances) et la Direction générale de la mondialisation, du développement et des partenariats (pour le ministère de l’Europe et des Affaires étrangères), est désormais l’opérateur public de référence pour l’expertise technique internationale française. Il a vocation à apporter aux pays partenaires une expertise pour la mise en place de politiques publiques dans de nombreux domaines (développement durable, fi - nances publiques, gouvernance et droits humains, emploi, santé, etc.).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 47 -->
 
 Il intervient dans les pays émergents, en transition ou en développement sous de multiples formes : conseil, assistance à court, moyen et long terme, méthodologie et ingénierie pédagogique, audit dans des domaines tels que la procédure budgétaire, l'optimisation des systèmes budgétaires, fiscaux, de la prévision économique et de l’information statistique. S’agissant de la dotation à Expertise France au titre de l’année 2017, les crédits exécutés ont été légèrement supé - rieurs à la prévision car outre la subvention initiale de 3,85 M€, la part à la charge de la DG Trésor de la subvention de transformation 2017 prévue par le Contrat d’objectifs et de moyens (COM) de l’établissement, d’un montant global de 2 M€ à répartir entre trois ministères, avait été estimée au tiers de cette somme (0,67 M€) et fut finalement de 40 % (soit 0,8 M€). Ce surcroît de dépenses a été financé par redéploiement au sein de l’action 2 du programme.
 
@@ -1440,7 +1399,6 @@ En 2017, deux versements de 1,5 M€ ont été effectués au titre des PRCC 3 et
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p048-t181 pages=48 -->
 - **Titre** : ACTION N° 03 Traitement de la dette des pays pauvres
@@ -1483,7 +1441,6 @@ Le montant inclut des échéances AFD annulées en 2017 de manière bilatérale 
 -10,66 M€ au titre de l’accord Dakar I. Les pays bénéficiaires sont le Bénin, le Burkina-Faso, le Burundi, la Ré - publique Centrafricaine, les Comores, Djibouti, la Guinée, la Guinée Équatoriale, Madagascar, le Mali, la Mau - ritanie, le Niger, le Sénégal, le Tchad et le Togo ; - 26,08 M€ au titre de l’accord Dakar II. Les pays bénéficiaires sont le Bénin, le Burkina-Faso, la République de Centrafrique, les Comores, la Côte d’Ivoire, la Guinée Équatoriale, le Mali, le Niger, le Sénégal, le Tchad et le Togo ; - 0,10 M€ au titre de la Conférence de Paris (Haïti uniquement).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 49 -->
 
 Il inclut par ailleurs l’indemnisation de l’AFD au titre des annulations de dettes multilatérales intervenues en Club de Paris (pays pauvres très endettés - PPTE) concerne en 2017 la Mauritanie à hauteur de 0,71 M€ en CP au titre de l’ac-cord bilatéral du 26 mai 2003. Le montant total de ces traitements de dette s’établit donc à 37,55 M€ en CP uniquement.
 
@@ -1522,7 +1479,6 @@ La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette d
 Le montant de CP pour l’année 2017 s’est élevé à 23,21 M€ et correspond au douzième versement de la France. L’écart constaté entre la prévision et l’exécution tient au calendrier révisé de l’institution transmis en toute fin d’an - née 2016 avant le vote de la LFI 2017.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 209 -->
 
 # Solidarité à l'égard des pays en développement
 
@@ -1538,7 +1494,6 @@ Le montant de CP pour l’année 2017 s’est élevé à 23,21 M€ et correspon
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Solidarité à l'égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1565,7 +1520,6 @@ L'année 2017 a également été marquée par d'importants ajustements en cours 
 Des transferts ont par ailleurs été effectués en cours de gestion, notamment pour abonder le Fonds d'urgence humanitaire (FUH), à partir de l'aide projet. Le budget 2018 intègre d'ores et déjà cette nécessité de mieux anticiper les moyens nécessaires à l'aide humanitaire, dans le cadre d'une trajectoire de croissance jusqu'en 2022, afin de garantir une exécution plus conforme à la loi de finances initiale.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 53 -->
 
 ### En dépit des contraintes propres à l'année 2017, le cap a été maintenu dans la mise en œuvre des objectifs du programme :
 
@@ -1586,7 +1540,6 @@ En 2017, le programme 209 a été au centre des efforts pour construire ce conti
 - à travers le Fonds européen de développement, auquel le programme 209 contribue à hauteur de 742 M€ en 2017, soit la moitié des crédits de paiement hors dépenses de personnel. Financé principalement par le FED, le Fonds fiduciaire d’urgence en faveur de la stabilité et de la lutte contre les causes profondes de la migration irrégulière et du phénomène des personnes déplacées en Afrique (FFU) constitue l’instrument financier privilégié d'un partenariat global avec les pays africains. Le FFU dispose à ce jour d’un budget de 3,4 Md€. Le FFU répond à une exigence de rapidité et de flexibilité face à l’importance croissante des flux migratoires en Méditerranée centrale. Il constitue un outil permettant de décloisonner les instruments européens d’action extérieure pour financer des actions de développement, de stabilisation, de gouvernance et de sécurité, et ce dans un temps record. Depuis sa création, la France est fortement impliquée dans ce fonds dans la mesure où ses opérateurs mettent en œuvre 28 projets pour un montant total de 289,4 M€ (11 projets mis en œuvre par l'AFD, 8 par CIVIPOL et 9 par Expertise France). En complément du FFU, le Conseil européen du 28 juin 2016 a appelé à la mise en place d’un « cadre de partenariat efficace pour la coopération avec les principaux pays d’origine et de transit » (pactes migratoires). L’objectif est de renforcer l’efficacité de la mise en œuvre du Plan d’action de La Valette avec cinq pays prioritaires (Sénégal, Mali, Niger, Nigeria et Éthiopie) par le recours à des mesures incitatives efficaces, mobilisant toutes les politiques et instruments de l’UE.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Solidarité à l'égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 Il convient également de souligner le lancement en 2017 de la Facilité d'atténuation des vulnérabilités (FAV), mise en œuvre par l'AFD, également connue sous le nom de facilité « Paix et résilience » abondée par des ressources de la taxe sur les transactions financières (TTF) pour un montant de 100 M€. La FAV intervient dans des contextes de fragilité, suivant des circuits courts et flexibles, au plus près des populations, avec un objectif de prévention et de réduction des vulnérabilités. Elle est actuellement mobilisée sur quatre théâtres d'opération : le Sahel, le Lac Tchad, la Centrafrique et le pourtour de la crise syrienne et irakienne. Une partie des crédits de la TTF ayant été transférés en fin d’année, l’évaluation des projets lancés sur l’année sera réalisée en 2018 . Le CICID de février 2018 a décidé du doublement de cette facilité en 2020.
 
@@ -1607,7 +1560,6 @@ La France situe son engagement dans un cadre collectif, celui des enjeux globaux
 Ainsi, le programme 209 porte la contribution française au Fonds européen de développement, instrument principal de l’action extérieure de l’UE auprès de 79 pays d’Afrique sub-saharienne, des Caraïbes et du Pacifique (ACP), et des pays et territoires d’outre-mer (PTOM). Demeurant hors budget de l’UE et abondé par des contributions volontaires des États membres, le 11e FED (entré en vigueur le 1er mars 2015) s’élève à 30,5 Md€, pour la période 2014-2020. Deuxième bailleur après l’Allemagne, avec une clef de répartition de 17,81 %, la contribution de la France au fonds s’élèvera à 5,43 Md€ sur 7 ans. En 2017, elle a atteint 742,4 M€. Les trois secteurs de concentrations prioritaires sont i) la gouvernance démocratique, ii) l’agriculture durable et la sécurité alimentaire et iii) les infrastructures.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 55 -->
 
 La France promeut une politique partenariale d'aide au développement qui reconnaît le rôle et la complémentarité de l’ensemble des acteurs impliqués dans la politique de développement et de solidarité internationale, notamment les collectivités territoriales, les organisations de la société civile (OSC) et les entreprises. En 2017, des crédits du programme 209 ont été alloués pour soutenir les projets initiés par les ONG françaises et internationales et les acteurs de la coopération décentralisée et du volontariat. Le MEAE veille à ce que les ONG françaises recevant un soutien public transfèrent leurs compétences aux ONG locales pour servir de levier au développement. En 2017, 80 % des projets soutenus associaient ONG françaises et étrangères.
 
@@ -1630,7 +1582,6 @@ La France souscrit par ailleurs aux principes d’efficacité et de transparence
 ### INDICATEUR 3.2 Concentration des subventions
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1672,7 +1623,6 @@ Source des données : AFD.
 Afin de disposer d’un échantillon suffisamment représentatif de projets, l’indicateur est calculé sur une base glissante et sur la base des projets achevés dans le courant des trois années antérieures. Sont retenus les projets jugés satisfaisants ou très satisfaisants dans la réalisation de leurs objectifs de développement. Les projets conduits sur mandats spécifiques – ex- Fonds social de développement (relevant du Fonds de solidarité prioritaire), initiative en faveur des pays pauvres très endettés (PPTE), aides budgétaires globales (ABG), sous participations Proparco et fonds d’études - ne font pas l’objet d’un rapport d’achèvement de projet et ne sont donc pas pris en compte dans cette notation.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 57 -->
 
 Sous-indicateur 1.1.4 « Part des autorisations d’engagement de l’AFD en subventions et en prêts dans les États étrangers ayant un objectif genre»
 
@@ -1705,7 +1655,6 @@ Après une année 2016 conforme aux objectifs en termes d’engagements ayant un
 - Un prêt de politique publique de 200 M€ en Colombie pour l’accompagnement du développement rural dans un contexte post conflit, favorisant l’accès des femmes au foncier, la participation des femmes dans les espaces de consultation et de prise de décision et le renforcement des organisations de femmes. En particulier, les femmes exploitantes agricoles auront un accès privilégié au crédit et aux subventions pour des projets de développement agricole.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 - Une subvention de 10 M€ pour l’accompagnement de la transition démographique au Niger qui vise en particulier à améliorer l’accès, la qualité et l’utilisation des services de santé et de reproduction (notamment de planification familiale) pour les adolescentes ; et à réduire les vulnérabilités en favorisant l’accès et le maintien des filles à l’école secondaire par l’extension des filets sociaux (allocations aux familles).
 
@@ -1741,7 +1690,6 @@ Sous-indicateur 2.1.2 « Nombre d'infections évitées (VIH, tuberculose, paludi
 Le sous-indicateur correspond à la quote-part de la France dans la réalisation de l’indicateur clé de performance n°1 du Fonds mondial (nombre d’infections évitées). Sources des données : Le Fonds Mondial de lutte contre le sida, la tuberculose et le paludisme Le calcul est : Nombre d’infections évitées tel que calculé par l’Indicateur de performance clé du Fonds mondial / quote-part de la France dans le financement du Fonds mondial pour le triennium en cours.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 59 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1778,7 +1726,6 @@ Sous-indicateur 3.1.1 « Taux de projets associant des ONG françaises à des pa
 Sources des données : MEAE / Direction générale de la mondialisation, du développement et des partenariats (MEAE/DGM) Mode de calcul : montant accordé par la division du partenariat avec les ONG de l’AFD aux projets associant les ONG françaises à des partenaires étrangers non-gouvernementaux / montant total accordé aux projets mis en œuvre par les ONG françaises.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### INDICATEUR 3.2 mission Concentration des subventions
 
@@ -1813,7 +1760,6 @@ Les priorités géographiques (indicateur 3.2)
 La part des subventions dans les États étrangers consacrée par l’AFD aux seize pays pauvres prioritaires atteint 76 % en 2017, en hausse par rapport à 2016 (74 %). La cible de deux-tiers des subventions fixée pour 2017 est donc une nouvelle fois largement atteinte.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1864,7 +1810,6 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux se
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1907,7 +1852,6 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux se
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 63 -->
 
 <!-- tableau id=p063-t237 pages=63 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1945,7 +1889,6 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux se
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1986,7 +1929,6 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux se
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 65 -->
 
 <!-- tableau id=p065-t138 pages=65 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -2022,7 +1964,6 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux se
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2075,7 +2016,6 @@ Les amendements suivants sont intervenus lors du vote de la LFI 2017 minorant le
 [^5]: 5 740 778
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 67 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -2110,7 +2050,6 @@ Enfin, dans le cadre de la réforme de l’expertise technique internationale, 5
 Quatre fonds de concours ont été abondés en AE & CP sur le programme 209 - N°1-2-00008 : contributions de tiers au profit de l’aide d’urgence aux victimes de catastrophes naturelles et de conflits à l’étranger : 985 076 € (dont 744 797 € de reports) - N°1-2-00263 : contributions des collectivités territoriales au profit de l’aide d’urgence aux victimes de catastrophes naturelles et de crises humanitaires à l’étranger :  680 271 € (dont 283 521 € de reports) - N°1-2-00287 : participation de gouvernements étrangers aux projets de coopération menés par la France : 4 000 000 € (dont 2 000 000 € de reports) - N°1-2-00391 : contribution de tiers métropolitains à l’action extérieure des collectivités locales : 120 000 €
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p068-t150 pages=68 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2160,7 +2099,6 @@ En 2017, 5 740 788 € ont été transférés du titre 2 vers le hors titre 2 en
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 69 -->
 
 <!-- tableau id=p069-t126 pages=69 -->
 - **Unité** : (en ETPT)
@@ -2199,7 +2137,6 @@ Par catégorie LOLF, l’exécution 2017 s’établit comme suit :
 - En catégorie G5, la consommation se situe à 4 736 ETPT, soit 99,40 % du plafond.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -2245,7 +2182,6 @@ La consommation exprimée en ETPT, qui reflète une moyenne annuelle, est foncti
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 71 -->
 
 En gestion 2017, toutes catégories d’emplois confondues, le schéma d’emplois a été respecté à 1 ETP près (arrondi inférieur)..
 
@@ -2284,7 +2220,6 @@ La répartition par corps des effectifs titulaires du MEAE (soit environ le tier
 AMB/Ambassadeur de France, MP/ministre plénipotentiaire, EF/emploi fonctionnel, CAE/conseiller des affaires étrangères, SAE/secrétaire des affaires étrangères, ASIC/attaché des systèmes d’information et de communication, SCH/secrétaire de chancellerie, SESIC/secrétaire des systèmes d’information et de communication, ADJCH/adjoint administratif de chancellerie, ADJTEC/adjoint technique de chancellerie
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### CONSOMMATION D’ETPT
 
@@ -2338,7 +2273,6 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 73 -->
 
 <!-- tableau id=p073-t154 pages=73 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2392,7 +2326,6 @@ Le montant versé au titre de l'indemnité dite de garantie individuelle de pouv
 Les revalorisations successives de 0,6 % de la valeur du point d'indice le 1er juillet 2016 et le 1er février 2017 se sont traduites par une dépense supplémentaire 0,52 M€ sur le programme 105.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 En 2017, le GVT positif (ou effet de carrière) s’est traduit par une augmentation de la masse salariale du programme 209 de 1,30 M€ tandis que le GVT négatif (ou effet de noria) a représenté une économie de -0,50 M€, soit un solde de 0,76 M€. Au niveau ministériel, les montants constatés en fin de gestion sont les suivants : 7,32 M€ (GVT positif), -2,89 M€ (GVT négatif), soit un solde de 4,43 M€.
 
@@ -2426,7 +2359,6 @@ La comparaison entre prévision et réalisation doit tenir compte du profil de r
 Pour les agents expatriés relevant des trois catégories d’emplois G2, G3 et G4, ces coûts intègrent les indemnités de résidence à l’étranger qui sont revues chaque trimestre, selon les évolutions monétaires de change et de prix de chaque pays, afin de maintenir constant le pouvoir d’achat des agents expatriés (en cas d’appréciation de l’euro, les indemnités sont diminuées pour neutraliser les effets d’aubaine, en cas de dépréciation, les indemnités sont augmentées pour compenser la perte de pouvoir d’achat). Par conséquent, les coûts sont susceptibles de varier d’une année sur l’autre de manière significative. Ainsi, en 2017, la hausse des coûts d'entrée et de sortie des G2 s'explique, d'une part, par les effets défavorables de change et de prix, d'autre part, dans le cadre de la politique de MAEDI XXI, au redéploiement progressif des agents dans les pays émergents du G20 où les indemnités de résidence à l'étranger sont plus élevées. Pour les contractuels G3, cette hausse s'explique à la fois par les effets de change et de prix et par le recrutement d'agents contractuels aux profils de rémunérations plus élevés.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 75 -->
 
 Pour la catégorie d'emploi G4 des militaires, outre les effets de change et de prix, l'augmentation des coûts se justifie également par un changement dans la méthodologie de calcul. La fiabilisation et l'harmonisation des fichiers de paie militaires, entreprises depuis deux ans, ont en effet permis de se baser sur les flux entrants et sortants réels des quatre armes. Les coûts entrants et sortants ainsi obtenus sont davantage cohérents avec la masse salariale que représente cette catégorie et au redéploiement des militaires des postes diplomatiques et consulaires de la zone Europe vers les zones sensibles de l'arc de crise où les indemnités de résidence à l'étranger sont fortes.
 
@@ -2455,7 +2387,6 @@ En 2017, sur l’enveloppe de 2,4 M€ (hors mesures d’application du protocol
 Comme les années précédentes, une part importante de l'enveloppe a été consacrée à la revalorisation des salaires des agents de droit local.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### GRANDS PROJETS TRANSVERSAUX
 
@@ -2501,7 +2432,6 @@ En 2017, les versements opérés par l'AFD correspondant à des dons-projets du 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 77 -->
 
 ### 2. Les projets ONG
 
@@ -2534,7 +2464,6 @@ En 2017, un montant de 22 445 890 € en AE et 29 434 647 € en CP a été cons
 [^733]: 733 de ces 34 projets retenus ont été mis en œuvre, le Mali ayant renoncé au sien
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Répartition de la consommation sur les projets FSP/FSPI par zone géographique (y compris Muskoka)
 
@@ -2563,7 +2492,6 @@ Le montant total des CP consommés en 2017 en poste est de :
 En 2017, hors FSP Muskoka et dépenses en centrale sur FSP Mobilisateurs, les mises à disposition de CP opérées ont concerné 79 projets FSP répartis dans 39 pays étrangers et 33 projets FSPI répartis dans 26 pays étrangers.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 79 -->
 
 ### FSP - RÉPARTITION DE LA CONSOMMATION DES CP 2017
 
@@ -2604,7 +2532,6 @@ En 2017, hors FSP Muskoka et dépenses en centrale sur FSP Mobilisateurs, les mi
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### SUBVENTIONS
 
@@ -2631,7 +2558,6 @@ Le montant des subventions accordées en 2017 sur le programme 209 varie de 5 00
 - IRD - Bond’Innov - Make Sens (249.420 €).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 81 -->
 
 <!-- tableau id=p081-t179 pages=81 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2656,7 +2582,6 @@ Le montant des subventions accordées en 2017 sur le programme 209 varie de 5 00
 La différence entre la consommation en catégorie 32 figurant dans la partie JPE par action du présent RAP (600 000 € en AE=CP) et le tableau de subvention aux opérateurs ci-dessus s’explique par un financement de 600 000€ effectué au bénéficie de l’AGENCE FRANCAISE D'EXPERTISE TECHNIQUE INTERNATIONALE en catégorie 32 (subvention pour charges de service public) alors que cette agence n’est pas un opérateur de l’État. Pour mémoire, seuls les opérateurs de l’État peuvent bénéficier de financement en catégories 32 ou 72 (dotations en fonds propres).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p082-t161 pages=82 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2692,14 +2617,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 83 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le solde des engagements ouverts non couverts par des paiements au 31 décembre 2017 s’élève à 976 M€. Il provient essentiellement de l’exécution de l’action 2 « Coopération bilatérale », notamment en raison de la nature pluriannuelle des instruments de coopération, tels les dons-projets (966 M€), gérés par l’Agence française de développement (et dont les clés de décaissement sont ajustées annuellement en fonction de l’avancement des projets) ou le Fonds de solidarité prioritaire (4,5 M€ de restes à payer). Ce solde comporte également la couverture de l’engagement de 52 M€ sur dix ans réalisé en 2010 au titre du loyer de la Maison de la Francophonie (jusqu'en 2020 inclus).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2748,7 +2671,6 @@ Après retraitement, il s'avère que les dépenses de fonctionnement concernent 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 85 -->
 
 Les crédits d'appui logistique aux projets de coopération, utilisés principalement par les postes, financent les achats de biens et services payés directement par l’État et pour lesquels il n’est pas possible d’identifier nominativement un bénéficiaire final distinct de l’État français (organisation de colloques, formations ou séminaires, achat d’ouvrages ou de matériel pédagogique).
 
@@ -2794,7 +2716,6 @@ Ces crédits sont versés à l’opérateur de mobilité Campus France pour la m
 - pour des formations offertes par l’École nationale d’administration et les Instituts régionaux d'administration (cycles longs ou courts, stages spécifiques) ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - pour une formation dans une autre structure publique (École nationale de la magistrature, Institut de la gestion publique et du développement économique, École nationale des douanes, Écoles des finances publiques…) ;
 
@@ -2841,7 +2762,6 @@ La totalité des crédits consommés au titre de la coopération décentralisée
 Par ailleurs, un redéploiement partiel des crédits de l’enveloppe de coopération décentralisée a permis d'abonder d’autres lignes prioritaires du programme 209 (0,8 M€), notamment  les bourses.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 87 -->
 
 La DAECT a modifié la procédure de délégation des crédits aux préfectures afin d’accélérer le cycle de versement des crédits aux CTF, assurer une meilleure traçabilité financière et renforcer le pilotage budgétaire. En comparaison de 2016, cela s'est traduit par une amélioration du niveau d'exécution par rapport à la LFI.
 
@@ -2889,7 +2809,6 @@ Le montant d’exécution s'élève à 17 279 671 € en AE=CP. Il est supérieu
 - le financement des ETI par Expertise France (postes transférés en 2016 et inscrit en LFI 2017) : 7 898 921 € en AE=CP ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - le financement du transfert des ETI vers Expertise France en gestion (vague 2017 non encore intégrée à la LFI) :5 651 229 € :
 - transfert de la masse salariale : 5 162 183 € ;
@@ -2930,7 +2849,6 @@ Le contrat d’objectifs de CFI, qui constitue sa feuille de route 2018-2020, a 
 En 2017, la rémunération de l’AFD s’est élevée à 23 562 991 € en AE=CP. Les fonds sont appelés par l’AFD en début d’année en fonction des crédits qui lui sont notifiés en matière de dons projets et des contrats de C2D en cours.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 89 -->
 
 Une régularisation est effectuée l'année suivante, en tenant compte des montants déjà payés par le MEAE et des crédits réellement décaissés par l’Agence. La rémunération payée en 2017 prend ainsi en compte la rémunération complémentaire de 2016 (1,4 M€). De même, la rémunération complémentaire de 2017 sera prise en charge en 2018 : les ressources versées à l'AFD en fin d'année suite au dégel doivent s'accompagner du paiement de frais de rémunération par le MEAE suivant la convention-cadre de 2007.
 
@@ -2974,7 +2892,6 @@ L’ensemble « dons projet » regroupe les autorisations d’engagements et les
 La sous-exécution de ces crédits s'explique en premier lieu par des redéploiements en cours d'année liés au contexte politique, et qui ont conduit à réévaluer de 17,5 M€ les crédits de gestion de crise mis en œuvre par le Centre de crise et de soutien (CDCS), dans le cadre du  continuum crise / stabilisation / reconstruction – les deux premières phases étant gérées par le CDCS et la dernière en aval par l'AFD. Cette sous-exécution se justifie aussi par l'annulation de crédits mentionnée plus haut (- 102 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Les dons-projets AFD
 
@@ -3021,7 +2938,6 @@ Concernant le canal multilatéral, la part allouée au programme alimentaire mon
 La programmation des aides budgétaires 2017 a été décidée en fonction des urgences politiques identifiées par le ministère.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 91 -->
 
 L'écart entre la consommation Chorus et la consommation réelle s'explique par le fait qu'une partie de ces crédits mise en œuvre par le Centre de crise et de soutien (CDCS) du MEAE a été imputée de manière erronée sur l'activité « fonds d'urgence humanitaire » . La consommation corrigée inclut donc ces 11 M€.
 
@@ -3055,7 +2971,6 @@ Dans ce contexte, plusieurs mouvements de fongibilité ont impacté, à la hauss
 - 0,2 M€ pour l'évaluation des projets FSP dans le domaine de la sécurité et de développement.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L'écart entre le montant de consommation brute et le montant de consommation corrigée s'explique par des erreurs d'imputation.
 
@@ -3106,7 +3021,6 @@ Le Fonds d’urgence humanitaire finance en 2017, des actions dans le domaine de
 La consommation brute Chorus inclut 11 M€ de dépenses imputées à tort sur le FUH car relevant de l'activité « aide budgétaire ». La consommation corrigée n'inclut donc pas ces 11 M€ (montant de la consommation avec les 11 M€ : 60 545 336 € en AE et 60 042 889 € en CP). Par ailleurs, plusieurs redéploiements sont venus abondés cette enveloppe à partir des crédits de l'aide-projet/rémunération de l'AFD : 17,5 M€ au premier semestre 2017, 15 M€ pour Raqqa et Mossoul.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 93 -->
 
 Pour une meilleure lisibilité, les crédits mis en œuvre par le CDCS sont présentés en deux parties ci-dessous.
 
@@ -3147,7 +3061,6 @@ Le Fonds d’urgence humanitaire a été mobilisé pour la première fois en Asi
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### b) Poids des principales crises dans le FUH
 
@@ -3184,7 +3097,6 @@ La MS intervient, pour l'essentiel, dans certains pays – à forte priorité po
 Deux thématiques font cependant exception à cette logique d'intervention ciblée dans un nombre défini de pays : le déminage qui bénéficie d'une enveloppe spécifique  et les processus électoraux en raison de l'absence pour l'instant d'autres intervenants français dans ce domaine. Ainsi à titre d'exemple, si, compte tenu des besoins, 50 % de l'enveloppe déminage ont été consacrés à l'Irak, des projets plus structurants, en coordination avec la DCSD, ont été menés au Bénin et au Liban pour appuyer des écoles de formation à vocation régionale. En matière d'élections, la MS a financé les « basket funds » dédiés du PNUD pour la Libye, mais aussi pour Madagascar.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 95 -->
 
 <!-- tableau id=p095-t114 pages=95 -->
 |  |  |  |
@@ -3228,7 +3140,6 @@ Pour le renforcement de la société civile (15 %) :
 - Droits de l’homme (1,3 M€) : réintégration d'ex-enfants soldats (Yémen, RCA) ; assistance aux personnes privées de liberté (Yémen, Cameroun) ; soutien aux minorités (Syrie et Irak) ; création de centres dédiés aux femmes victimes de violences (Yémen) ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - Lutte contre la radicalisation (1,3 M€) : réinsertion négociée des repentis et ex-détenus de Boko Haram (Niger) ; recherche-action sur la radicalisation (Niger) ; lutte contre la stigmatisation des femmes anciennement associées à BH (Nigéria) et des enfants talibés (Mali) ; prévention de l'extrémisme violent dans les écoles (Yémen) ; prévention de la radicalisation auprès des jeunes vulnérables (Cameroun) ;
 
@@ -3269,7 +3180,6 @@ En termes d’instruments, les actions sont portées par des ONG françaises (44
 Un montant de 1 349 948 € en AE et 1 339 348 € en CP a été consommé en 2017 au titre du Fonds Pacifique, soit une consommation très proche des prévisions initiales (1 380 000 € en AE=CP). Un total de 48 projets a été programmé  au cours de l’année 2017, à l’occasion de deux consultations du comité directeur du « Fonds Pacifique ». Un de ces projets ne pourra être finalisé et doit être considéré comme annulé. Restent donc 47 projets, sur lesquels 41 (42 moins celui annulé) ont été engagés sur les crédits disponibles au titre de l'exercice 2017.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 97 -->
 
 L’AFD assure la gestion comptable de 16 de ces projets, les crédits correspondant à la différence (31 projets) ayant fait l’objet de délégations directes de la part du MEAE :
 
@@ -3303,7 +3213,6 @@ Les crédits qui y sont destinés sont principalement mis en œuvre par deux op�
 Le MEAE soutient également les activités du Comité de liaison des ONG de volontariat (CLONG Volontariat) et différentes initiatives de communication et de valorisation des engagements volontaires (soutien à la plateforme de volontariat international Business France, subventions à quatre postes - Sénégal, Tunisie, Niger et Haïti - et à une association de jeunes professionnels). Le MEAE a également célébré pour la première fois la journée internationale des volontaires, le 5 décembre, en organisant à cette occasion un événement au centre de conférence ministériel qui a réuni 200 participants.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Dans le cadre de la convention cadre qui le lie au ministère, le FONJEP assure la gestion technique et administrative des dispositifs de volontariat international d’échange et de solidarité :
 
@@ -3324,7 +3233,6 @@ Les cofinancements du MEAE ont permis d’appuyer directement ou indirectement l
 Au moment de la rédaction du RAP 2017, les données 2017 ne sont pas encore disponibles.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 99 -->
 
 <!-- tableau id=p099-t162 pages=99 -->
 - **Titre** : ACTION N° 05 Coopération multilatérale
@@ -3374,7 +3282,6 @@ La consommation des crédits de paiement destinés au règlement du loyer de la 
 Il convient de noter que le loyer annuel de la Maison de la Francophonie est réévalué chaque année selon l'évolution de l'indice INSEE du coût de la construction.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p100-t150 pages=100 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3443,7 +3350,6 @@ Ces financements contribuent à répondre aux attentes formulées par la feuille
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 101 -->
 
 <!-- tableau id=p101-t426 pages=101 -->
 - **Titre** : Autres contributions volontaires
@@ -3473,7 +3379,6 @@ En cours de gestion, un certain nombre de redéploiements ont été décidés co
 Sur le plan multilatéral, la France soutient l’Organisation internationale de la Francophonie (OIF), les opérateurs de la Francophonie (AUF, Université Senghor d'Alexandrie et AIMF), et l’Assemblée parlementaire de la Francophonie (APF), qui est une instance de la Francophonie (assemblée consultative constituée de parlementaires). Tous concourent au renforcement du rôle de la Francophonie sur la scène internationale. Ces activités s’inscrivent dans le cadre des quatre missions principales assignées à l’OIF : promotion de la langue française et de la diversité culturelle ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 action politique en faveur de la paix, de la démocratie et des droits de l’homme ; éducation et formation ; développement durable et solidarité, qui sont complétées par des actions transversales en faveur des femmes et des jeunes. Les opérateurs de la Francophonie et l’APF participent, chacun selon son mandat, à la réalisation de ces objectifs.
 
@@ -3521,7 +3426,6 @@ En outre, 2 volontaires des Nations unies (VNU) « spécialistes » ont été fi
 Il convient de noter également qu'en cours d'année la ligne de dépenses a bénéficié d'un rétablissement de crédit de 53 892 € de la part de l'Organisation Mondiale de la Météorologie (OMM). En effet, l'agent placé auprès de cette organisation n'a pas effectué de 3ème année.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 103 -->
 
 <!-- tableau id=p103-t162 pages=103 -->
 - **Titre** : ACTION N° 07 Coopération communautaire
@@ -3558,7 +3462,6 @@ En 2017, la contribution de la France au FED est extrêmement proche de la LFI. 
 Le rapport financier 2017 ne sera disponible qu’à l’automne 2018. Les données présentées concernent celles de 2016. Ainsi, en 2016, la zone d’intervention principale du FED est l’Afrique sub-saharienne (80,1 % des décaissements pour les programmes nationaux et régionaux). En particulier, 29,6 % des décaissements 2016 ont été en faveur des 16 pays pauvres prioritaires de l'aide française au développement (ou 37,9 % des décaissements dans les 17 pays prioritaires, selon la liste annexée au relevé de décisions du CICID du 30 novembre 2016).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## Répartition géographique des décaissements du FED en 2016 (Millions d'euros)
 
@@ -3611,7 +3514,6 @@ En 2016, au sein de ces secteurs, l’aide au développement réalisée à parti
 - Les instruments financiers : Il s'agit notamment du mixage prêt-don grâce à la Facilité d’investissement pour les Caraïbes (CIF) et la Facilité d’investissement pour le Pacifique (IFP). Concernant l'Afrique, le Fonds européen de développement durable, premier pilier du Plan d’investissement externe de l’UE, est composé de deux plateformes régionales d’investissement (reprise des deux facilités de mixage prêts-dons existantes pour l’Afrique - Afif, et pour le voisinage – FIV) et d'un fonds de garantie. Par ailleurs, la BEI gère la facilité d'investissement ACP qui fournit des capitaux-risque et accorde des prêts au secteur privé ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2017 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 105 -->
 
 - Les fonds fiduciaires européens : Cet outil, conçu pour intervenir dans des contextes de crise afin de mobiliser différentes sources de financement de différents bailleurs et éviter ainsi la fragmentation de l’aide, a été utilisé en 2014 pour fonder le Fonds Békou en République centrafricaine. Le Fonds fiduciaire d’urgence en faveur de la stabilité et de la lutte contre les causes profondes de la migration irrégulière et du phénomène des personnes déplacées en Afrique (FFU) a quant à lui été créé en novembre 2015 afin de faire face à la crise migratoire ;
 
@@ -3652,7 +3554,6 @@ En 2016, au sein de ces secteurs, l’aide au développement réalisée à parti
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

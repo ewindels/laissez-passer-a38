@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -68,7 +67,6 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Mission Pouvoirs publics 7 -->
 
 ### MISSION
 
@@ -77,7 +75,6 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLR 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -106,14 +103,12 @@ Récapitulation des crédits 8
 La consommation de crédits de la dotation du Sénat n'est pas égale en 2009 à la prévision du fait du reversement au cours de cet exercice de 5 411 849 € au titre de l'exercice précédent.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 11 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES À LA
 
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2009 -->
 
 La présente annexe explicative est jointe au projet de loi de règlement, conformément aux termes du paragraphe II de l’article 115 de la loi de finances pour 2002. PRÉSENTATION DES COMPTES DE LA PRÉSIDENCE
 
@@ -141,7 +136,6 @@ Le budget 2008 était le premier budget issu de la consolidation des crédits re
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 13 -->
 
 ### DESCRIPTION DES CHARGES
 
@@ -186,7 +180,6 @@ S’agissant des équipements, si les achats de petit équipement électrique et
 Les marchés d’achat et de fournitures lancés en début 2010 permettront de poursuivre cette politique de maîtrise des coûts.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2009 -->
 
 - Les prestations extérieures
 
@@ -229,7 +222,6 @@ Pour l’ensemble de ces dépenses, les services de la Présidence ont recours a
 Les autres prestations concernant les déplacements sont constituées de dépenses d’hébergement (9,5 % du total), des locations de véhicules (7,3 %), de restauration (4,5 %) et d’aménagement de salles (4,5 %).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 15 -->
 
 Ce sont principalement les frais d’hébergement et les locations de véhicules qui progressent le plus, en relation avec un nombre de sommets plus importants. 3°) Les charges de personnel
 
@@ -272,7 +264,6 @@ Ce quasi triplement de ces dépenses est largement tourné vers le remplacement 
 A ce titre le secteur informatique est le premier concerné par l’acquisition de nouveaux serveurs et de matériels, de micro-ordinateurs et de stations de travail, de matériels de télécommunication.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2009 -->
 
 Le renouvellement partiel du parc automobile, pour sa tranche annuelle, avait été annulé en 2008. Il a été autorisé en 2009 (290 000 €).
 
@@ -319,14 +310,12 @@ Le résultat dégagé en 2009 est de 222 536 €.
 Il était, pour mémoire de 6000 € en 2007 et de 20 660 € en 2008.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES AUX
 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires RAPPORT RELATIF AUX DOTATIONS PLR 2009 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -339,7 +328,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 21 -->
 
 ## SÉNAT
 
@@ -355,7 +343,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires RAPPORT RELATIF AUX DOTATIONS PLR 2009 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -370,7 +357,6 @@ L'utilisation de la dotation de la chaîne parlementaire et les résultats des s
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 23 -->
 
 ## INDEMNITÉS DES REPRÉSENTANTS FRANÇAIS AU PARLEMENT EUROPÉEN
 
@@ -383,14 +369,12 @@ Depuis 2007, le service des «Indemnités des représentants français au Parlem
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 25 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES AU
 
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil constitutionnel RAPPORT RELATIF AUX DOTATIONS PLR 2009 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -427,7 +411,6 @@ La prévision budgétaire a été légèrement dépassée (3%), du fait essentie
 Au même titre que les actions I et IV, la dotation de l’action III a été dépassée (+22,87%), en raison de la révision constitutionnelle de 2008 (création de la question prioritaire de constitutionnalité). Ainsi, afin d’assurer le succès de cette nouvelle mission confiée au Conseil et d’informer au mieux les professionnels du droit, tant avocats que magistrats de tous ordres de juridiction, des séances de formation, l’édition de tables analytiques de l’intégralité de la jurisprudence du Conseil constitutionnel et leur diffusion ont entraîné des dépenses conséquentes, dont 94 903,89 € pour l’édition et la diffusion des tables analytiques tant en format papier que CD-Rom.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 27 -->
 
 Par ailleurs, l’année 2009 a vu l’achèvement des célébrations du 50e anniversaire de l’Institution. Notamment, se tenait le 30 janvier 2009 le colloque sur l’ouverture des archives du Conseil. Au total, le coût des dernières manifestations du cinquantenaire s’est élevé à 62 552,79 €.
 
@@ -456,7 +439,6 @@ La mise en œuvre de la révision constitutionnelle du 23 juillet 2008 a entraî
 La dotation budgétaire allouée en 2009 a donc été excédentaire de 1 857 614,19 €. Il convient néanmoins de préciser que, si le Conseil constitutionnel a engagé de façon anticipée des travaux préparatoires à la mise en œuvre de la révision constitutionnelle pour un total de 986 860,21 €, il a aussi affecté sans les avoir consommés au 31 décembre 2009 2 202 711,64 €, destinés aux travaux du 8 rue de Montpensier. Ainsi, le résultat réel s’élève à 641 762,76 €, permettant au Conseil constitutionnel de bénéficier d’un fonds de roulement qui aura été utile en début d’année du fait du versement très tardif de la première dotation trimestrielle 2010. Cet excèdent tient compte des recettes propres au Conseil, pour un total de 97 332,99 €. Celles-ci correspondent à des remboursements de frais engagés au bénéfice de membres, de prêts sociaux au personnel, aux versements subrogatoires au titre des arrêts maladie des collaborateurs du Conseil, aux précomptes de titres de restaurant et à la participation à l’organisation de colloques et manifestations qui se tiennent dans les locaux du Conseil. DÉPENSES 2009 – RÉPARTITION EN ACTIONS
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil constitutionnel RAPPORT RELATIF AUX DOTATIONS PLR 2009 -->
 
 <!-- tableau id=p028-t277 pages=28 -->
 | Actions | Membres › Prévision | Membres › Dépense | Personnels › Prévision | Personnels › Dépense | Fonctionnement › Prévision | Fonctionnement › Dépense | Totaux › Prévision | Totaux › Dépense |
@@ -477,14 +459,12 @@ Recettes diverses 97 333
 Solde général global 1 857 614
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 RAPPORT RELATIF AUX DOTATIONS Cour de justice de la République 31 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES À LA
 
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Cour de justice de la République RAPPORT RELATIF AUX DOTATIONS PLR 2009 -->
 
 <!-- tableau id=p032-t164 pages=32 -->
 - **Titre** : DOTATION 2009 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES

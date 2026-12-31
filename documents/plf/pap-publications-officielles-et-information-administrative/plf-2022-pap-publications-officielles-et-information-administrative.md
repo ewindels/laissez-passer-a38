@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -117,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -156,7 +154,6 @@ La DILA améliorera sa connaissance des usagers (de leurs pratiques mais aussi d
 Dans le prolongement de la refonte du site Légifrance, la modernisation de la chaîne régalienne continuera avec le déploiement des « Nouveaux outils de production normative » (NOPN). Ce projet d’envergure a pour objectif de dématérialiser et automatiser davantage la production des textes normatifs de bout en bout. Ce projet sera construit de manière à apporter des gains concrets aux usagers. Il intégrera dans sa trajectoire les évolutions en cours ou programmées sur les applications actuelles (projets SOLON2 NG, STILA NG, notamment).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Publications officielles et information administrative PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 9 -->
 
 La modernisation des systèmes d'information (SI) s’effectue en partenariat avec la direction interministérielle du numérique (DINUM) et d’autres acteurs notamment à travers un atelier « vision à cinq ans des SI de la DILA » qui sera organisé en 2022 afin de profiter des regards extérieurs sur l’évolution du numérique.
 
@@ -173,7 +170,6 @@ Les recettes du budget annexe, prévues à hauteur de 159 M€ en LFI 2021 – 
 Le projet de budget 2022 de la DILA présente donc un solde prévisionnel positif de 14,5 M€ grâce à un socle de recettes solides et des dépenses maîtrisées. Il vise à rendre un service de qualité aux usagers à un meilleur coût à travers des investissements (16,3 M€) soutenus destinés à moderniser les activités numériques et à développer de nouveaux services. Cependant, compte tenu des efforts réalisés et notamment de la poursuite du plan de départs anticipés des salariés de droit privé, les effectifs et les dépenses de personnel demeurent stables par rapport à 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 Ce projet de budget intègre deux transferts budgétaires. Le premier porte sur la poursuite du déploiement, par la DINUM, du nouveau hub d’échange en remplacement de l’actuelle plateforme d’échanges et de confiance (PEC) utilisée par les administrations dans le cadre de la mise en place des démarches en ligne. Les travaux de développement seront finalisés pour le deuxième semestre 2022 et le transfert – chiffré à 0,1 M€ en AE et 0,6 M€ en CP en HT2 en provenance du programme 623 - intègre le financement des coûts récurrents de maintenance. Le deuxième transfert (7 ETPT ainsi que la masse salariale correspondante estimée à 0,5 M€) est destiné à donner à la DILA les moyens humains d’assurer le développement du site unique de référence d’information et d’orientation des entreprises (SP Entreprise, également appelé « SP Pro »).
 
@@ -198,7 +194,6 @@ De nouveaux services sont aussi régulièrement mis en place, tels que des parco
 De nouvelles évolutions sont en préparation pour mieux répondre aux besoins des publics éloignés de l'administration ayant des difficultés avec la langue française, le langage administratif, le numérique, qui utilisent peu le site service-public.fr aujourd'hui.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Publications officielles et information administrative PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 11 -->
 
 Par ailleurs, le développement de la partie destinée aux entreprises de service-public.fr, prévu fin 2021 et d’ici mi 2022, va contribuer à élargir l’offre de services et à maintenir la dynamique de montée en puissance des visites.
 
@@ -240,7 +235,6 @@ Le trafic en 2021 continue à progresser de manière importante (+ 18 % sur les 
 L’année 2022 devrait se caractériser par un trafic moins marqué par la crise sanitaire mais dynamisé par l’élection présidentielle (accès à la démarche en ligne de demande d’inscription sur les listes électorales, au formulaire CERFA relatif au vote par procuration, vérification de sa situation électorale, etc.) et par le développement de la partie du site destinée aux entreprises.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 Pour continuer à atteindre un tel trafic, les trois axes identifiés ci-dessous demeurent les axes prioritaires de développement du site service-public.fr pour les trois années à venir :
 
@@ -263,7 +257,6 @@ En 2020, une nouvelle forme de mise en relation directe des usagers de service-p
 L’intégration progressive des différentes améliorations du site et la participation des usagers à la définition des nouvelles fonctionnalités devraient permettre de stabiliser le taux de satisfaction des visiteurs autour de 89,5% dès 2022. En complément du baromètre de satisfaction annuel, un système de notation sur chaque fiche d’information a été mis en place afin d’évaluer en continu la satisfaction des usagers sur la clarté de l’information administrative.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Publications officielles et information administrative PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 13 -->
 
 ### Indicateur 1.2 : Diffusion de la norme juridique
 
@@ -303,7 +296,6 @@ La prévision actualisée 2021 est en retrait du fait de plusieurs facteurs :
 La prévision 2022 et la cible 2023 prennent en compte le développement de ces nouveaux modes de consultation par API qui ont un effet négatif sur les visites mais qui devrait être compensé par l’introduction d’un compte utilisateur qui devrait avoir un effet positif sur la fréquentation du site.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 La version modernisée de Légifrance continuera à faire l’objet d’évolutions régulières pour élargir l’audience. Les objectifs pour les années à venir sont de :
 
@@ -343,7 +335,6 @@ Commentaires : le résultat 2019 prend en compte à la fois le nombre de visites
 Le site vie-publique.fr a pour missions d’informer et éclairer les citoyens sur les institutions et les politiques publiques. Son ambition est de toucher un public diversifié, allant du lycéen à l’expert. Pour cela, le site offre gratuitement des contenus avec différents niveaux d’expertise et de format pour permettre à chacun de trouver le niveau d’information sous la forme qui lui convient. En articulation avec les éditions papier, le site fournit des contenus adaptés aux nouveaux modes de lecture numériques.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Publications officielles et information administrative PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 15 -->
 
 Après un lancement réussi du site rénové vie-publique.fr, l’ambition est de faire de l’usager un acteur à part entière de son évolution : parcours de navigation optimisé pour que l’usager découvre toute la richesse du site, développement d’outils d’interaction et d’appropriation des contenus, formats multimédias adaptés aux usages.
 
@@ -372,7 +363,6 @@ Une étude sur la stratégie éditoriale des publications de La Documentation fr
 Avant la mise en place d'une nouvelle page d’accueil des publications sur le site vie-publique.fr d'ici la fin de l'année 2021, la progression prévue des consultations du catalogue suit le même rythme que les prévisions de visites du site. Après la mise en valeur des contenus ainsi que la mise en place d'actions de communication et de promotion, les prévisions sont plus ambitieuses pour les années 2022 et 2023.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission PRÉSENTATION BUDGÉTAIRE PLF 2022 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -386,7 +376,6 @@ Avant la mise en place d'une nouvelle page d’accueil des publications sur le s
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Publications officielles et information administrative ÉVOLUTION DES RECETTES Mission 17 -->
 
 ## ÉVALUATION DES RECETTES
 
@@ -445,7 +434,6 @@ Les recettes budgétaires du budget annexe « des publications officielles et i
 - et des recettes hors annonces relevant des missions d'édition publique dans les domaines politique, administratif, économique, social, juridique, international et d'information administrative.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission ÉVOLUTION DES RECETTES PLF 2022 -->
 
 L’impact de la reprise de l’activité économique dans tous les secteurs d’activité ainsi que la dynamique favorable des recettes du BAPOIA constatée au deuxième semestre 2020 ont conduit la DILA à ajuster en début de gestion la prévision de ses recettes à la hausse à hauteur de 180 M€ contre 159 M€ en loi de finances initiale (LFI).
 
@@ -486,7 +474,6 @@ La prévision globale des recettes hors annonces inscrite au PLF 2022 est identi
 Compte tenu de ce qui précède, la prévision globale des recettes retenue pour 2022 se chiffre à 164 M€, soit une augmentation de 5 M€ par rapport à la prévision inscrite en LFI 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 19 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -535,7 +522,6 @@ Compte tenu de ce qui précède, la prévision globale des recettes retenue pour
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES EMPLOIS
 
@@ -562,7 +548,6 @@ Compte tenu de ce qui précède, la prévision globale des recettes retenue pour
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -591,7 +576,6 @@ Plaçant l’usager au cœur de sa réflexion, la DILA poursuivra la transformat
 Après la refonte du site Légifrance, qui continuera à bénéficier d’évolutions régulières, le nouveau projet majeur du plan stratégique concerne la modernisation de l’ensemble des processus de production des textes normatifs. Ces « Nouveaux outils de production normative » (NOPN) ont pour objectif de dématérialiser et fluidifier toute la chaîne régalienne, de la rédaction à la publication du Journal officiel.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Édition et diffusion Programme n° 623 23 -->
 
 Cette modernisation, qui concerne l’ensemble des outils informatiques concourant à la mise en œuvre de la chaîne régalienne (Système d’organisation en ligne des opérations normatives - SOLON, Solution de traitement de l’information administrative - STILA, bases de données juridiques - BDJ…), sera profitable à tous :
 
@@ -610,7 +594,6 @@ Le secteur de l’édition a fait l’objet, dans le plan stratégique 2024, d�
 Au vu de la baisse des commandes en volume et de l’importance de la charge de la masse salariale, la DILA va continuer à réduire progressivement la voilure de son imprimerie, tout en poursuivant les efforts engagés visant une meilleure productivité et des produits de qualité. La production sera concentrée sur les machines feuilles et numériques et la rotative ne sera plus utilisée d’ici 2024. Des négociations seront ouvertes pour un nouveau plan de départs à la SACIJO.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Enfin, la DILA continuera à faire vivre une vision à long terme de ses systèmes d’information, qui s’était concrétisée en 2020 par l’élaboration de son premier schéma directeur informatique. La résilience, la sécurité et l’intégrité des systèmes d’information de même que la démarche d’innovation sont au cœur du plan stratégique 2024. Des dépenses importantes sont notamment prévues pour continuer à sécuriser l’hébergement informatique et le plan de continuité d’activité de la chaîne régalienne.
 
@@ -627,7 +610,6 @@ Les objectifs et indicateurs de performance du programme 623 restent inchangés 
 ### INDICATEUR 1.3 Améliorer la productivité et réduire l'impact environnemental
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -658,7 +640,6 @@ Pour favoriser l’accès aux données (le Journal officiel étant totalement nu
 Cet indicateur nouveau répond au renforcement du lien entre le dispositif de performance et la budgétisation environnementale en suivant en particulier l’impact environnemental de l’activité industrielle d'imprimerie de la DILA.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 L’imprimerie de la DILA a connu une évolution majeure depuis 2016 à la suite de l’arrêt de l’impression du Journal officiel en se tournant vers l’impression de livres et de revues pour des administrations mais également pour ses propres publications sous la marque La Documentation française. Elle offre une large gamme de produits grâce à un équipement étendu (rotative, machines feuilles, presses numériques), répondant aux différentes attentes de ses clients.
 
@@ -698,7 +679,6 @@ En 2021, les prévisions et la cible de la fréquentation du site ont été revu
 Cette diminution se justifie en partie par un phénomène technique. La mise en place du consentement relatif aux cookies imposé par la CNIL, en respect du RGPD, a un effet sur la comptabilisation des visites dans nos outils de mesure de fréquentation. En effet, si les usagers décident de refuser les traceurs (cookies) des outils de mesure de fréquentation, leurs visites ne sont plus prises en compte. L’impact est conséquent de l’ordre de 30% sur le premier semestre 2021, ce qui nécessite de revoir les prévisions annuelles. De plus, la sphère des acheteurs publics est peu extensible.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 27 -->
 
 Début 2022, une nouvelle version du site va être mise en service afin d’améliorer l’ergonomie et de faciliter la réutilisation des données. La DILA a initié en 2020 la refonte et la migration de tous les sites économiques sur la plateforme de diffusion d’OpenDataSoft. Les objectifs poursuivis par ces travaux sont :
 
@@ -743,7 +723,6 @@ Toutefois, l’objectif pour les prochaines années est de continuer à amélior
 À cet effet, jusqu’en 2022, des travaux majeurs sont engagés sur l’amélioration technique et la sécurisation des outils de production « SOLON (Système d’organisation en ligne des opérations normatives) et STILA (Solution de traitement de l’information légale et administrative), outil interne de publication de la DILA avec dans un premier temps des montées de version des briques techniques sous-jacentes, la mise en compatibilité avec les évolutions des suites bureautiques (Windows 10), des améliorations ergonomiques et de performance des applications.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Après la modernisation du site Légifrance destinée à améliorer l’accès des citoyens aux textes normatifs, et après ces travaux applicatifs, la transformation numérique de la chaîne régalienne sera poursuivie dans le cadre du démarrage d’un nouveau projet relatif aux nouveaux outils de production normative (NOPN), visant à construire un processus totalement dématérialisé et à fluidifier la production des textes normatifs depuis leur rédaction dans les ministères jusqu’à leur publication au Journal officiel. Ce processus devrait améliorer encore à l’avenir les conditions de production du Journal officiel.
 
@@ -780,7 +759,6 @@ Ces actions devraient permettre d’atteindre la cible de 6% d’ici 2023.
 Afin de réduire l’impact environnemental lié à l’utilisation du papier, une filière de recyclage est en place et la DILA est labélisée « Imprim’Vert » pour le recyclage de ses déchets industriels et « PEFC » pour la traçabilité des fibres utilisées (recyclées ou vierges). Les fibres de papier sont ainsi recyclées entre cinq et huit fois.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 29 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -819,7 +797,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -846,7 +823,6 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 31 -->
 
 En 2022, 58% des AE nouvelles devraient être couvertes par des paiements.
 
@@ -859,7 +835,6 @@ En fonctionnement, la majorité des engagements pluriannuels concernent le domai
 Parmi les investissements, les CP 2022 sur engagements antérieurs à 2022 portent sur les projets d'envergure tels que les « Nouveaux outils de production normative » (NOPN) pour 1 500 000 €, les évolutions sur l’application STILA pour 500 000 €, les évolutions du site service-public.fr pour 250 000 € ou encore les démarches en ligne engagées en 2021 pour 182 000 €.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -904,7 +879,6 @@ L’action 1 « Accès au droit et diffusion légale » du programme 623 recou
 ### Les opérations courantes
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 33 -->
 
 Estimées à 20 623 393 € en AE et 21 040 497 € en CP, les opérations courantes portent les crédits de fonctionnement nécessaires à la production et la diffusion de la norme juridique, au traitement de l’information légale et aux dépenses liées à l’infrastructure et la sécurité informatiques.
 
@@ -935,7 +909,6 @@ Les dépenses liées aux services d’infrastructures informatiques sont prévue
 - 7 610 997 € en AE et 7 530 843 € en CP d’hébergement applicatif comprenant notamment le forfait d’exploitation récurrent et les opérations de construction et modification de la plateforme technique. Les montants élevés en 2022 se justifient par le renouvellement des marchés publics d’hébergement des sites de la DILA. En raison du temps de construction important, du volume des sites à migrer et de la sensibilité extrême des sites et applications hébergées, des coûts transitoires supplémentaires sont nécessaires afin d'éviter une rupture de service ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - 300 000 € en CP pour l’hébergement nu qui couvre les prestations assurées par la Direction générale de la gendarmerie nationale (DGGN) sur les sites de Nogent-sur-Marne et Rosny-sous-Bois, qui accueillent l’infrastructure d’hébergement des applications sensibles de la DILA ;
 
@@ -972,7 +945,6 @@ Les développements des « Nouveaux Outils de Production Normative » (NOPN), 
 Les évolutions des bases de données juridiques (BDJ) et des applications de la chaîne régalienne dont notamment SOLON, STILA et SIGNALE sont budgétées pour un total de 1 165 000 € en AE et 2 040 000 € en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 La DILA poursuit également les évolutions continues du site Légifrance dont les travaux, estimés à 1 000 000 € en AE et CP en 2022, devraient permettre de proposer de nouvelles fonctionnalités aux usagers, notamment un compte utilisateurs. En complément de ces évolutions visant à favoriser, faciliter et personnaliser les usages du site, des mises en production se font régulièrement pour prendre en compte les retours des utilisateurs et pour répondre notamment aux critères des référentiels généraux de sécurité et d’accessibilité numérique.
 
@@ -997,7 +969,6 @@ Le projet Exadata porte sur l’acquisition d’une nouvelle infrastructure pouv
 Les autres dépenses d’investissement concernent les évolutions des outils de gestion pour 140  000 € en AE et en CP et l’acquisition de matériels divers (Switchs, infrastructure de télétravail, salle de réunion) pour un total de 150  000 € en AE et CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p036-t140 pages=36 -->
 - **Titre** : Le tableau ci-dessous retrace l’ensemble des projets programmés sur l’action 1 « Accès au droit et diffusion légale ».
@@ -1051,7 +1022,6 @@ Les autres dépenses d’investissement concernent les évolutions des outils de
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 L’action 2 « information administrative et vie publique » du programme 623 regroupe les crédits nécessaires à la conception et au fonctionnement de services d’information multicanale des citoyens et des entreprises. Elle porte également les dotations liées aux activités d’éditeur public de la DILA et aux frais de diffusion d’informations permettant la compréhension des grands enjeux des politiques publiques garantissant ainsi l’accès des citoyens à la vie et au débat public. Elle est estimée en 2022 à 17 944 253 € en AE et 16 132 013 € en CP.
 
@@ -1084,7 +1054,6 @@ Cette activité budgétaire finance la maintenance et le support des application
 Les crédits relatifs au système de transmission des démarches depuis service-public.fr vers les administrations et collectivités qui doivent les traiter sont estimés à 786 000 € en AE et 876 208 € en CP. À compter de 2022, la DILA pourra basculer ses démarches sur le hub d’échange qui sera mis en place par la DINUM et auquel la DILA contribue à travers un transfert au présent PLF de 550 000€ en AE et CP correspondant à la maintenance du hub pour le deuxième semestre 2022. Ce hub d’échange d’interministériel permettra le transfert de flux entre administrations. La DILA pourra s’appuyer dessus pour les démarches en lignes qu’elle gère (4,5 millions de flux annuels en moyenne) en lieu et place de la plateforme d’échanges et de confiance (PEC) qu’elle opère depuis 2014 et qui ne répondait plus aux standards et usages actuels.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### 3) Hébergement applicatif
 
@@ -1123,7 +1092,6 @@ Le montant estimé des dépenses de l’imprimerie se chiffre à 2 886 580 �
 - la sous-traitance d’impression pour 180 000 € en AE et 181 877 € en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 39 -->
 
 #### 2) Édition publique
 
@@ -1154,7 +1122,6 @@ Pour l’ensemble de ces services, les objectifs poursuivis sont les suivants :
 - Élargir les publics et développer la notoriété (traduction en plusieurs langues sur service-public.fr, vocalisation, expérimentation d’un forum, etc.).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant global des investissements imputés sur la sous-action 2 « É   dition publique, publications et imprimerie »   s’établit à 200 000 € en AE et 440 000 € en CP.  Ils concernent le paiement des investissements initiés en 2021 (automatisation du BAT en ligne pour 90 000 € en CP, encarteuse pour 250 000 € en CP) auxquels s’ajoute une enveloppe dédiée à améliorer les outils de production (achat ou remplacement de matériel, travaux de modernisation…) pour 200 000 € en AE et 100 000 € en CP.
 
@@ -1194,7 +1161,6 @@ Le montant global des investissements imputés sur la sous-action 2 « É   diti
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1225,7 +1191,6 @@ Le portage, amorcé dès 2021, par la DILA du site de référence d’informatio
 Les dépenses de la SACIJO, principalement constituées de dépenses de personnel, sont quant à elles assimilées à des prestations de service externalisées et par conséquent à des dépenses de fonctionnement. Leur financement est prévu à hauteur de 32,9 M€, en baisse de 3,2 M€, conséquence des départs des années précédentes.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Pilotage et ressources humaines Programme n° 624 43 -->
 
 La DILA et la SACIJO se mobilisent en faveur de l’emploi des personnes en situation de handicap. Une charte handicap porte ainsi les engagements des deux entités pour favoriser le recrutement, l’intégration et l’évolution professionnelle des personnes en situation de handicap. Elle vise aussi à sensibiliser l’ensemble des agents à leur intégration professionnelle et à renforcer l’achat responsable. Un bilan annuel des actions mises en œuvre sera ensuite présenté aux instances représentatives du personnel. Reconnue fin 2020 par l’AFNOR Certification, la double labellisation « Égalité / Diversité » de la DILA valorise les engagements pris en matière d’égalité professionnelle, de mixité et de prévention des discriminations. La DILA a ainsi amélioré le pourcentage de femmes au sein de l’encadrement supérieur (passant de 27 % en 2014 à 51 % en 2020), réduit les écarts de rémunération et sensibilisé les agents (80% des encadrants et personnels RH) aux enjeux de diversité et d’égalité professionnelle à travers des actions de formation.
 
@@ -1250,7 +1215,6 @@ Les indicateurs et objectifs de ce programme concernent l’optimisation des fon
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1297,7 +1261,6 @@ Au dénominateur : nombre total de postes de travail (fixes et portables) gér�
 Commentaires : Depuis le 1er janvier 2016, l’assistance bureautique est sous-traitée auprès d’un prestataire extérieur. La DILA a gardé la charge de l’achat de ses postes informatiques. Les dépenses de personnel en lien avec l’assistance et la maintenance auprès des utilisateurs ont été intégrées à partir de 2017.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 45 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1336,7 +1299,6 @@ Précisions méthodologiques
 Le ratio interministériel d’efficience de la gestion des ressources humaines rapporte les effectifs gérants (en ETPT), consacrant la majeure partie de leur temps à la gestion des RH (pilotage, recrutements, administration, formation, paye, conditions de travail…), aux effectifs gérés soit l’effectif physique moyen rémunéré, y compris les personnels temporaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Source des données  : département des ressources humaines et données RH issues de l’application de gestion Pléiades.
 
@@ -1385,7 +1347,6 @@ La DILA a un volume assez réduit de recrutements externes qui ne permet pas une
 Afin de faciliter le recrutement et l’intégration de personnes en situation de handicap, la DILA a créé en 2019 au sein du département des ressources humaines, un poste de chargé de recrutement / politique handicap. Depuis 2018, onze agents en situation de handicap ont été recrutés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 47 -->
 
 La DILA reste fortement engagée dans cette politique de soutien à l'emploi de personnes en situation de handicap au travers des actions suivantes :
 
@@ -1438,7 +1399,6 @@ En 2021, la DILA a restitué 109 m² de locaux du site « Ségur » en rapatri
 La DILA a engagé l’élaboration d’un schéma directeur immobilier pluriannuel, pour mettre son immobilier en cohérence avec les objectifs de son plan stratégique 2024.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR transversal *
 
@@ -1469,7 +1429,6 @@ Pour cela, une étude d’implantation des services a été lancée début 2021 
 Une attention particulière sera portée à la qualité du cadre de vie et au respect de l’environnement. Ces travaux s’étaleront sur plusieurs années et l’impact sur le ratio de la gestion immobilière se fera ressentir positivement à terme.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 49 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1514,7 +1473,6 @@ Une attention particulière sera portée à la qualité du cadre de vie et au re
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1561,7 +1519,6 @@ Le plafond d’emplois pour 2022 de la direction de l’information légale et a
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 51 -->
 
 Le schéma d’emplois résulte de :
 
@@ -1611,7 +1568,6 @@ Une estimation précise du nombre de départs annuels via ce dispositif reste to
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -1674,7 +1630,6 @@ Les prestations sociales et allocations diverses prévues en 2022 portent sur la
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 #### Mesure de transfert :
 
@@ -1705,7 +1660,6 @@ La ligne « Autres variations » s’élève à 1 329 373 € et se décompos
 - 250 000 € concernant la rémunération des personnels de droit privé dont 150 000 € au titre des conventions collectives de la presse quotidienne et 100 000 € pour la révision de la grille des cadres administratifs de droit privé.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Glissement, vieillesse-technicité
 
@@ -1756,7 +1710,6 @@ Cette dépense porte sur la participation aux frais de restauration des agents d
 - pour Ségur : 30 000 €.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 #### Famille, vacances :
 
@@ -1779,7 +1732,6 @@ Certaines dépenses de santé (visites médicales, soins…) sont prises en char
 Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emploi relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA sont estimés à 3 500 € en AE et en CP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1813,7 +1765,6 @@ Le programme 624 regroupe les activités dites « supports » de la DILA, les 
 Par ailleurs, les CP 2022 demandés pour couvrir des AE antérieures à 2022 serviront principalement aux paiements des engagements pluriannuels sur marchés relatifs à certaines prestations de gestion du parc ainsi que les conventions d’apprentissage.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 57 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1848,7 +1799,6 @@ Ces dépenses sont programmées au PAP pour l’année 2022 à hauteur de 8 558
 La programmation des opérations courantes de l’action 1 du programme 624 se chiffre à hauteur de 7 258 215 € en AE et 6 864 400 € en CP et se décompose en six grands postes de dépenses listées ci-après :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 1) Les dépenses de pilotage, gestion de la logistique et de l’immobilier
 
@@ -1877,7 +1827,6 @@ Le montant estimatif de l’enveloppe budgétaire destinée au financement des d
 - la consommation d’énergies et fluides évaluée à 1 475 000 € en AE et 990 000 € en CP.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 59 -->
 
 ### 2) Les dépenses de pilotage et de gestion des ressources humaines
 
@@ -1908,7 +1857,6 @@ Le montant total des dépenses relatives aux études générales est, quant à l
 Les crédits budgétés pour la couverture des dépenses « autres activités »   sont évalués pour 2022 à hauteur de 90 000 € en AE et de 100 000 € en CP. Ces crédits sont notamment destinés à couvrir le paiement des factures d’abonnement de lignes ADSL, de lignes fixes analogiques et les dépenses liées à l’utilisation de la carte achat (BNP Paribas), moyen de paiement à autorisation systématique pour des besoins récurrents à faible enjeux, à destination des agents publics, dans la limite des segments d’achat définis en amont.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Opérations en capital
 
@@ -1949,7 +1897,6 @@ Les travaux immobiliers portent notamment sur des opérations de sécurité ince
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 61 -->
 
 ### ACTION
 
@@ -1996,7 +1943,6 @@ Les travaux immobiliers portent notamment sur des opérations de sécurité ince
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’action 4 «      Convention État – Société anonyme de composition et d’impression des journaux officiels » du programme 624 retrace les crédits budgétaires relatifs aux dépenses de sous-traitance de la Société anonyme de composition et d’impression des Journaux officiels (SACIJO), prestataire historique de la DILA concernant le secteur de l’imprimerie. La DILA, unique client et financeur de la SACIJO, assure le paiement des factures qui permettent de couvrir :
 

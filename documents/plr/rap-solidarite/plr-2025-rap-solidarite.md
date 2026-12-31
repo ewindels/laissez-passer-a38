@@ -147,7 +147,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Solidarité, insertion et égalité des chances
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -170,7 +169,6 @@ Les programmes de la mission Solidarité, insertion et égalité des chances ont
 Sur le programme 304, la solidarité à la source a été déployée avec succès en 2025 : depuis le 1er mars 2025 pour le régime général et depuis le 1er septembre pour les ressortissants du régime agricole, les déclarations trimestrielles de ressources des bénéficiaires du revenu de solidarité active et de la prime d’activité sont préremplies à partir des données connues des administrations, réduisant ainsi la charge déclarative des allocataires et favorisant le juste droit. Parallèlement, dans le cadre de la lutte contre le non-recours aux prestations sociales, l’expérimentation « Territoires Zéro non-recours » - TZNR (action 23) s’est poursuivie sur les 39 territoires sélectionnés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 Le Gouvernement a accentué en 2025 son engagement en matière de lutte contre la précarité alimentaire : 10 M€ ont été mobilisés au sein du programme pour couvrir les situations d’urgence signalées par les associations et les préfets. Par ailleurs, le programme « Mieux manger pour tous », qui vise à assurer une alimentation saine et diversifiée aux personnes en situation de vulnérabilité économique ou sociale, a vu ses crédits s’accroître de 10 M€. L’État a continué d’accompagner financièrement les départements pour un montant total de 83,6 M€ en 2025 au travers de différents dispositifs : maintien dans les structures de l’aide sociale à l’enfance des jeunes majeurs, financement de la prime Ségur notamment pour les personnels des PMI.
 
@@ -183,7 +181,6 @@ La loi du 6 novembre 2025 visant à modifier la définition pénale du viol et d
 En outre, prévus par la LFI 2025, 7 M€ de crédits supplémentaires ont été mobilisés pour compenser l’extension de la prime « Ségur » pour les associations nationales et locales qui interviennent dans le champ de l’accès aux droits et de l’accompagnement des victimes de violences. L’index de l’égalité professionnelle entre les femmes et les hommes, qui permet de mesurer et publier les écarts de rémunérations, est désormais étendu aux trois versants de la fonction publique. Il évoluera à la suite de l’adoption en mai 2023 de la directive européenne sur la transparence salariale, qui doit être transposée en droit français d’ici fin 2026.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Le label Égalité professionnelle, décerné par l’État, continue de valoriser l’exemplarité des pratiques en matière d’égalité entre les femmes et les hommes : 109 structures sont labellisées au 31 décembre 2025, dont 56 % de structures publiques et 44 % de structures privées. Une évaluation de ce label a été lancée en 2025, 20 ans après sa création.
 
@@ -239,7 +236,6 @@ Source des données : fichiers de la Caisse nationale des allocations familiales
 Cet indicateur vise à analyser la part des foyers bénéficiaires du RSA en reprise d’activité qui accèdent à la prime d’activité (PA) et/ou se maintiennent dans l’emploi.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### 2.1.1. Taux de foyers bénéficiaires du RSA et sans emploi dont au moins l’un des membres reprend une activité et accède à la prime d’activité (PA) au trimestre suivant
 
@@ -285,7 +281,6 @@ Ce taux atteint 9,75 % en 2025, soit 2,75 points au-delà de la cible 2025 et un
 ##### 4.1.2. Le taux de services dont la VPS est supérieure à la valeur moyenne nationale majorée de 10 %
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 Ce taux atteint 13,5 % en 2025, soit 4 points au-delà de la cible 2025 et une augmentation de +2,4 points par rapport à 2024.
 
@@ -334,7 +329,6 @@ Sous-indicateur 3.1.3
 Mode de calcul : addition des deux sous-indicateurs précédents.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -351,7 +345,6 @@ En juin 2025, ce taux atteint 7,6 %, soit -0,9 point par rapport à la cible 202
 Compte tenu du développement des passerelles vers le milieu ordinaire, du moratoire en vigueur depuis 2013 sur les créations de places en ESAT pour concentrer les moyens sur l’accompagnement en milieu ordinaire et de l’augmentation du nombre de bénéficiaires de l’AAH, les cibles sont volontairement ajustées à la baisse.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -390,7 +383,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -438,7 +430,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -484,7 +475,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 304 : Inclusion sociale et protection des personnes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -511,7 +501,6 @@ Depuis 2022, le programme SEAA du FSE+ participe également à la lutte contre l
 ##### La lutte contre la pauvreté est également portée dans le cadre du Pacte des solidarités (action 23) par la contractualisation entre l’État et les collectivités locales mises en œuvre afin de répondre aux besoins identifiés sur
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 les territoires, le financement d’actions locales dans le cadre des pactes locaux des solidarités, ou encore les financements accordés aux communes qui mettent en place une tarification sociale des cantines.
 
@@ -538,7 +527,6 @@ Le dispositif de protection juridique des majeurs vise à garantir aux adultes v
 ##### Enfin, le dispositif d’information et de soutien aux tuteurs familiaux a vocation à répondre aux besoins d’accompagnement des familles désignées comme tutrices et à favoriser une prise en charge accrue des mesures
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 de protection par les familles. Le programme 304 finance également le développement du système d’information du secteur (Mandoline) dans l’objectif de faciliter l’ensemble des missions et activités. Lancé en 2018, les travaux se sont poursuivis en 2025 et devraient être finalisés en 2026 (registre des MJPM et modernisation du module dédié aux MJPM individuels).
 
@@ -569,7 +557,6 @@ Le programme 304 a poursuivi en 2025 le financement des actions de la DGCS pour 
 ##### INDICATEUR 4.1 : Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -608,7 +595,6 @@ L’étude menée par l’Institut IPSOS au printemps 2021 auprès de 3 000 comm
 - une augmentation de +15,4 % des collectivités engagées dans ce dispositif a été enregistrée (passage de 2 700 en 2023 à 3 115 en décembre 2025)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 - 19 millions de repas au tarif social ont été servis sur l’année scolaire 2024-2025 soit +3 % par rapport à l’année précédente
 
@@ -646,7 +632,6 @@ Calculs  : Les valeurs annuelles correspondent à la moyenne des quatre valeurs 
 Cet indicateur vise à analyser la part des foyers bénéficiaires du RSA en reprise d’activité qui accèdent à la prime d’activité (PA) et/ou se maintiennent dans l’emploi.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ###### 2.1.1. Taux de foyers bénéficiaires du RSA et sans emploi dont au moins l’un des membres reprend une activité et accède à la prime d’activité (PA) au trimestre suivant
 
@@ -693,7 +678,6 @@ Cet indicateur vise à apprécier la qualité des emplois occupés en comptabili
 Pour l’année 2025, ce taux s’élève à 90,9 %, soit -1,6 point en-deçà de la cible 2025 et en baisse par rapport à 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### 2.2.2. Taux de foyers bénéficiaires de la PA dont les deux membres bénéficient d’une bonification de la PA
 
@@ -730,7 +714,6 @@ L’indicateur 2.3 vise à évaluer si la PA atteint l’objectif fixé lors de 
 Le niveau de ce taux peut être impacté par les politiques mises en œuvre : un décalage des points de sortie se traduit automatiquement par une baisse des bénéficiaires de la PA dont les ressources dépassent le point de sortie. Par ailleurs, les hausses successives du niveau du SMIC ont conduit à un resserrement des salaires autour du SMIC. Ces éléments peuvent expliquer le fait que les foyers en sortent moins pour dépassement de ressources.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 #### OBJECTIF 3 – Améliorer le repérage des enfants en danger ou en risque de danger
 
@@ -774,7 +757,6 @@ Presque tous les appels présentés au 119 sont décrochés par un agent du pré
 En 2025 ce taux atteint 58,1 %, soit 1,6 point au-delà de la cible 2025 mais -0,5 point en deçà du taux atteint en 2024. Les appels traités par le service des écoutants (équipe pluridisciplinaire composée d’environ 50 professionnels de formations complémentaires : psychologues, juristes, travailleurs sociaux) donnent lieu soit à une information préoccupante qui sera transmise au département et/ou à une aide immédiate (conseil, orientation…).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
 
@@ -808,7 +790,6 @@ Ce taux atteint 9,75 % en 2025, soit 2,75 points au-delà de la cible 2025 et un
 Ce taux atteint 13,5 % en 2025, soit 4 points au-delà de la cible 2025 et une augmentation de +2,4 points par rapport à 2024. Les 2 indicateurs se dégradent en 2025 : Les résultats de ces indicateurs montrent la poursuite de la politique de convergence tarifaire malgré l’impact des revalorisations salariales sur la valeur du point service et sur les évolutions des ratios. En effet, la VPS des SMPJM augmente de +3 % par rapport à 2024 et de +6 % par rapport à 2023. Cette forte augmentation est liée à l’impact de la progression des budgets des services du fait des revalorisations salariales (prime dite « Ségur III » et l’augmentation de la rémunération des salariés de la branche de l’action sanitaire et sociale de 3 % correspondant à la retranscription de l’augmentation du point d’indice de la fonction publique de 3,5 %) et du recrutement d’ETP supplémentaires pour améliorer la qualité de la prise en charge des majeurs protégés (+200 ETP en année pleine en 2023).
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 Ces revalorisations ont impacté les évolutions des ratios pour les services dont la part des ETP délégués ou les charges de personnel sont élevées ou faibles par rapport à la moyenne. En effet, pour certains de ces services l’évolution des budgets et surtout de la masse salariale du fait de ces revalorisations a été plus importante ou moindre que l’évolution du nombre de points. Pour rappel la VPS se calcule en divisant les budgets par le nombre de points.
 
@@ -817,7 +798,6 @@ Ces revalorisations ont impacté les évolutions des ratios pour les services do
 - La part des services mandataires dont la VPS est inférieure à la valeur moyenne nationale minorée de 10 % a augmenté car certains services ont a contrario enregistré une augmentation de leur activité plus importante que celle de leur budget.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -892,7 +872,6 @@ Ces revalorisations ont impacté les évolutions des ratios pour les services do
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -928,7 +907,6 @@ Ces revalorisations ont impacté les évolutions des ratios pour les services do
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t136 pages=30 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -984,7 +962,6 @@ Ces revalorisations ont impacté les évolutions des ratios pour les services do
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t157 pages=31 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1028,7 +1005,6 @@ Ces revalorisations ont impacté les évolutions des ratios pour les services do
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t136 pages=32 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -1068,7 +1044,6 @@ Ces revalorisations ont impacté les évolutions des ratios pour les services do
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1104,10 +1079,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t150 pages=35 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (5)
@@ -1124,7 +1097,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1167,7 +1139,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t136 pages=37 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -1208,7 +1179,6 @@ Deux transferts sortants ont minoré le programme 304 en gestion 2025 :
 La loi n° 2025-1173 du 8 décembre 2025 a ouvert +440 M€ en AE et +446 M€ en CP sur les crédits HT2 du programme 304.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 Un total de -0,6 M€ de crédits de titre 2 a été inscrit sur le programme 204 au titre du financement de la valorisation des acquis de l’expérience pour les métiers du sanitaire.
 
@@ -1232,7 +1202,6 @@ Au cours de l’année 2025, 106,8 M€ en AE et CP ont été gelés (dont 70,8 
 L’intégralité de ces crédits gelés ont été dégelés en cours de gestion à l’exception de la réserve de précaution initiale appliquée aux crédits de titre 2 à hauteur de 17 000 €, qui n’a été ni dégelée ni annulée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -1268,7 +1237,6 @@ L’intégralité de ces crédits gelés ont été dégelés en cours de gestion
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1310,7 +1278,6 @@ L’exécution 2025 de la prime d’activité s’élève à 10 671 M€ (+4,6 %
 - Les frais de gestion versés à la Caisse nationale des allocations familiales et la Caisse centrale de la mutualité sociale agricole (36,6 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 - Les effets de la revalorisation du « barème et des ressources » (+5,3 %) ;
 
@@ -1359,7 +1326,6 @@ L’exécution 2025 s’élève à 1 697,9 M€ se décompose comme suit :
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t157 pages=42 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1394,7 +1360,6 @@ Les crédits de l’action 13 financent principalement les dépenses d’ingéni
 Après correction des erreurs d’imputation, les crédits consommés s’élèvent à 21,6 M€ en AE et 22,4 M€ en CP, soit 98 % en AE et 100 % en CP ouverts en LFI 2025.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t157 pages=43 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1433,7 +1398,6 @@ La subvention pour charges de service public correspond à une convention établ
 Il s’agit essentiellement des versements effectués aux structures prenant en charge les dispositifs « point conseil budget et Aide budget » et la lutte contre la précarité menstruelle ainsi qu’aux associations têtes de réseau pour l’accès aux droits et l’inclusion sociale
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES DÉPENSES PAR ACTIVITÉ 1°) Le financement des « points conseil budget » - PCB : 10,2 M€ en AE et CP
 
@@ -1460,7 +1424,6 @@ La dépense, à hauteur de 3,9 M€, a permis de financer des actions associativ
 La dépense, à hauteur de 3,6 M€, a permis de financer des interventions adaptées aux besoins locaux, en coordination avec les associations, établissements scolaires, structures sociales et collectivités.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ##### 3°) Le déploiement de différents systèmes d’information : 2,2 M€ en AE et 2,0 M€ en CP
 
@@ -1495,7 +1458,6 @@ Les crédits restants (0,1 M€ en AE et 0,2 M€ en CP) financent l’accompagn
 Depuis 2019, les personnes en situation de pauvreté représentent 50 % des membres du CNLE illustrant le « choc de participation » initié dans le cadre de la stratégie de lutte contre la pauvreté et l’exclusion en 2019-2022. Ces crédits financent également des études.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Le financement des associations du champ de l’accès aux droits et de l’inclusion sociale : 1,9 M€ en AE et 1,9 M€ en CP
 
@@ -1521,7 +1483,6 @@ Le Ministère du Travail et des Solidarités pilote la politique interministéri
 - Par ailleurs, dans le cadre de la lutte contre la pauvreté portée par le pacte des solidarités, plusieurs actions contribuent à la politique de lutte contre la précarité alimentaire : la tarification sociale des cantines et la distribution gratuite de petits déjeuners à l’école dans les zones de précarité, financés sur l’action 23 du programme et, depuis 2023, le programme « Mieux manger pour tous » (PMMPT), financé sur l’action 14 du programme.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 Les dépenses exécutées en 2025 sur l’action 14 s’élèvent à 156,9 M€ en AE et 157,7 M€ en CP, soit un taux d’exécution par rapport aux crédits ouverts en LFI de 105 % en AE et 106 % en CP. Les crédits de cette action ont en effet été abondés en cours de gestion par le biais d’un redéploiement de 10 M€ depuis l’action 23.
 
@@ -1560,7 +1521,6 @@ Les dépenses de fonctionnement hors personnel recouvrent principalement l’aid
 - 4,24 M€ pour financer ses dépenses de personnel et de fonctionnement, liées à son rôle d’organisme intermédiaire pour le programme FSE+2021/2027 « Soutien Européen à l’aide alimentaire » ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 - 10,2 M€ en AE et CP pour compenser les refus d’apurement de l’Union européenne et couvrir les intérêts d’emprunt auprès de l’Agence France Trésor ;
 
@@ -1595,7 +1555,6 @@ Au titre de l’exécution 2025, FAM a bénéficié de plusieurs financements :
 - 10,2 M€ au titre des dépenses inéligibles (dont 818 k€ au titre du remboursement des charges des emprunts pris auprès de l’agence France Trésor),
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 - 0,4 M€ au titre des dépenses réalisées dans le cadre de la convention pour les vérifications sur place (VSP),
 
@@ -1632,7 +1591,6 @@ Ce programme, initié en 2023 et inscrit dans le Pacte des solidarités, vise à
 - Couvrir des zones blanches de l’aide alimentaire. Ainsi, 1003 projets ont été financés en 2025 (dont 478 sélectionnés en 2023, 301 en 2024 et 441 en 2025).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, sur près de 21 000 tonnes de produits achetés (dont 43 % par les Restos du Cœur), 77 % étaient des fruits et légumes (dont 24 % bio), 19 % sont des produits sous labels (57 % bio) et 4 % des légumineuses (30 % bio). 42 % de l’ensemble des produits ont fait l’objet d’achats de proximité.
 
@@ -1659,7 +1617,6 @@ Cette ligne budgétaire comporte également un abondement spécifique de 3,6 M�
 En gestion 2025, un redéploiement de 10 M€ depuis l’action 23 a pu être opéré. Ces crédits ont pu être mis à disposition des D(R)EETS et répondre aux difficultés locales urgentes remontées par les associations et les préfets.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t167 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 15 – Qualification en travail social
@@ -1701,7 +1658,6 @@ Une large part des dépenses de ce dispositif sont intermédiées par l’Agence
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Analyse par nature de dépenses
 
@@ -1744,7 +1700,6 @@ La principale association bénéficiant d’un soutien financier (210 k€) est 
 - Participer à la connaissance et à l’accompagnement de l’appareil de formation en lien avec les politiques publiques portées par la DGCS.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 Les dépenses exécutées ont également permis le soutien de plusieurs associations dans leurs travaux en faveur de l’évolution des enseignements et des pratiques professionnelles des travailleurs sociaux comme le Conservatoire national des archives et de l’histoire de l’éducation spécialisée et de l’action sociale (CNAHES) et le Musée social (CEDIAS), qui contribuent à la constitution d’un corpus de connaissances ou encore la 25e image qui organise chaque année le festival du film social, participant ainsi à mettre en visibilité le travail social, et l’Institut national de recherche en sciences et technologies du numérique (INRIA) pour son étude sur l’intelligence artificielle dans le travail social.
 
@@ -1782,7 +1737,6 @@ La personne chargée d’exécuter la mesure de protection peut être un membre 
 Le financement du coût des mesures de protection se caractérise par un système de prélèvement sur les revenus des majeurs protégés, et, à titre subsidiaire, lorsque la participation financière de la personne protégée est inférieure au coût de sa mesure, un financement public.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 Les mandataires individuels sont financés uniquement par l’État et les services mandataires perçoivent un financement à hauteur de 99,7 % par l’État et de 0,3 % par les départements.
 
@@ -1824,7 +1778,6 @@ Les dépenses de fonctionnement correspondent principalement aux remboursements 
 - les transferts aux collectivités locales correspondent aux dépenses réalisées par 4 régions à leurs services tutélaires (1,5 M€ en AE et CP) ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 - Les transferts aux autres collectivités correspondent aux versements effectués par les D(R)(I)EETS aux SMPJM (786,66 M€ en AE et 785,70 M€ en CP) ;
 
@@ -1859,7 +1812,6 @@ La mise en place d’indicateurs tenant compte de la charge de travail des servi
 2025* : estimation
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 La complexité de prise en charge des mesures évalué par le « poids moyen de la mesure du majeur protégé » évolue peu depuis 2021 et est stable entre 2024 et 2025.
 
@@ -1893,7 +1845,6 @@ L’action 17 porte essentiellement :
 - La prise en charge des mineurs non accompagnés (MNA) : Contribution au financement de la mise à l’abri et de l’évaluation de la situation des personnes se présentant comme mineurs isolés
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 - Les politiques de protection de l’enfance et de soutien à la parentalité (plan de lutte contre les violences faites aux enfants, plan de lutte contre la prostitution des mineurs, cofinancement de l’aide sociale à l’enfance, plan 1000 premiers jours de l’enfant, cofinancement du service public de la petite enfance…)
 
@@ -1938,7 +1889,6 @@ Elles s’élèvent à 370,9 M€ en AE et 369,0 M€ en CP.
 - les crédits alloués aux conseils départementaux au titre de 3 dispositifs (la prévention des sorties sèches des jeunes majeurs de l’aide sociale à l’enfance (ASE), la participation au financement de la prime du Ségur médico-social des centres de protection maternelle et infantile, la participation au financement des revalorisations salariales à la charge des départements (soulte Castex) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 - les crédits alloués aux communes pour la mise en œuvre du service public à la petite enfance (SPPE) ;
 
@@ -1963,7 +1913,6 @@ En LFI 2025, l’enveloppe des crédits ouverts pour le financement de la contri
 a) Mise à l’abri et évaluation de la minorité (54 M€ en AE et CP)
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 Un total de 54 M€ a été versé à l’Agence des Services et Paiement en charge de la gestion de la contribution forfaitaire de l’État aux dépenses engagées par les départements au titre de la phase d’évaluation et de mise à l’abri pour le paiement de cette dernière ainsi que les frais de gestion afférents.
 
@@ -1988,7 +1937,6 @@ En 2025, un poste de coordination a été financé dans 123 Unités d’accueil 
 ##### b) La lutte contre l’exploitation sexuelle des mineurs (7,01 M€ en AE et 7,12 M€ en CP)
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 Conformément à l’axe 4 de la stratégie nationale de lutte contre le système prostitutionnel, un soutien financier est apporté pendant trois ans (2024-2026) aux projets lauréats des appels à projets lancés en 2024 portant, d’une part sur la prévention et la prise en charge des mineurs victimes d’exploitation sexuelle (56 projets sur l’ensemble du territoire dont 18 portés par des collectivités territoriales) et d’autre part, sur le développement et la structuration d’un réseau de lieux d’accueil pour la prise en charge de ces victimes (réseau Satouk).
 
@@ -2023,7 +1971,6 @@ Cet accompagnement financier est mis en œuvre au 1er janvier 2025 par l’État
 Il s’agit notamment des dépenses liées à la tutelle des pupilles de l’État (0,68 M€ alloués aux D(R)(I)EETS à cette fin en 2025). Ces crédits ont principalement permis de couvrir les frais de gestion de la tutelle (frais de notaires ne pouvant être pris sur la succession, …) ainsi que certains actes nécessaires à la gestion de la situation individuelle des pupilles ne relevant pas de la compétence du conseil départemental, et des évènements individuels ou collectifs à des moments clés de la vie d’un mineur.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ##### 7. Les dépenses de contentieux et de frais de justice (0,25 M€ en AE et CP)
 
@@ -2059,7 +2006,6 @@ Le montant mensuel maximal de l’aide s’élève à 726,36 € après la derni
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t157 pages=62 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2100,7 +2046,6 @@ Cette dépense, non budgétée en LFI 2025, a été financée à partir des sour
 L’exécution en AE, à hauteur de 521 852 €, correspond à des dépenses qui auraient dû être imputées sur l’action 13 (points conseils budgétaires, subventions, accès aux droits).
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t157 pages=63 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2142,7 +2087,6 @@ Les dépenses d’intervention s’élèvent à 5,13 M€ en CP. Elles concernen
 Les transferts aux collectivités territoriales ainsi qu’aux autres collectivités concernent le financement de la démarche territoire zéro non-recours (TZNR).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Analyse par destination de dépense
 
@@ -2180,7 +2124,6 @@ Ces dépenses recouvrent : 1. Le versement des allocations individuelles relevan
 - des prestations associées pour ces mêmes bénéficiaires : aide ménagère, frais de repas, ou allocation compensatrice pour tierce personne (ACTP).
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t157 pages=65 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2220,7 +2163,6 @@ L’essentiel des dépenses (90 %) exécutées sur l’action 21 concerne les pr
 Les allocations individuelles simples et différentielles représentent 2,5 M€ de dépense en 2025, soit 7 % des dépenses de l’action 21. 55 % des dépenses concernent les personnes âgées et 45 % les personnes handicapées.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t167 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 22 – Aide exceptionnelle de solidarité 3
@@ -2261,7 +2203,6 @@ Le Pacte des Solidarités est entré en vigueur au 1er janvier 2024, succédant 
 \5. Les Alliances locales et l’Institut National du Travail Social (INTS). De nombreux dispositifs du pacte sont financés sur le programme 304, dont le plus grand nombre est regroupé au sein de l’action 23 dédiée.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 Deux dispositifs du Pacte sont portés sur d’autres actions du programme 304 :
 
@@ -2300,7 +2241,6 @@ Une partie de l’écart entre consommation et crédits ouverts s’explique par
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ANALYSE DES DÉPENSES PAR NATURE 1 - Les dépenses de fonctionnement
 
@@ -2346,7 +2286,6 @@ Il s’agit principalement des dépenses relatives aux dispositifs suivants :
 Le FIPE (4,4 M€ en AE et 4,3 M€ en CP)
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 Ce dispositif, financé à part égale par l’État et la CNAF vise à renforcer le recours et l’offre d’accueil du jeune enfant, notamment des plus précaires.
 
@@ -2375,7 +2314,6 @@ Conformément à la loi, l’expérimentation fait l’objet d’une évaluation
 Afin d’alléger le poids des dépenses d’alimentation des familles les plus défavorisées et garantir l’accès à au moins un repas de qualité et équilibré par jour à leurs enfants, gage d’une meilleure réussite scoalaire, l’État a mis en place une aide financière auprès des communes rurales qui mettent en place une tarification sociale pour leur restauration collective scolaire avec une grille tarifaire comprenant au moins trois tranches, calculées selon les revenus et le nombre d’enfants dans le foyer, et dont au moins l’une d’elles est inférieure ou égale à 1 €. La participation forfaitaire de l’État est de 3 € pour chaque repas servis par les collectivités éligibles au dispositif à un tarif au plus égal à 1 €.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette contribution peut être complétée d’un bonus « ÉGALIM » de 1 € par repas servi si les communes concernées inscrivent leur(s) cantine(s) sur le site éponyme et s’engagent à télédéclarer leurs données relatives à l’atteinte des objectifs ÉGALIM dont 20 % de bio en valeur d’achat.
 
@@ -2400,7 +2338,6 @@ Cet axe porte principalement les dépenses liées aux programmes développés pa
 Un total de 4,8 M€ en AE et 4,2 M€ en CP a été consommé pour financer des mesures spécifiques (livres scolaires à Mayotte et médiateurs scolaires en Guyane) à destination des territoires ultra-marins. Ces dépenses concernent tous les axes du Pacte des solidarités mais sont par défaut imputées sur l’axe 1.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2451,7 +2388,6 @@ Un total de 4,8 M€ en AE et 4,2 M€ en CP a été consommé pour financer des
 # PROGRAMME 157 : Handicap et dépendance
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2482,7 +2418,6 @@ Pour mieux accompagner les personnes présentant un trouble du neurodéveloppeme
 Enfin, la politique de prévention et de lutte contre la maltraitance constitue désormais un cadre de référence structurant pour l’ensemble des acteurs intervenant dans les champs de l’enfance, du grand âge et du handicap. Elle s’impose comme un principe directeur de l’action sanitaire, sociale et médico-sociale.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 Portée par l’État et mise en œuvre localement par les services déconcentrés (DR/DDEETS), les agences régionales de santé (ARS) et les conseils départementaux (CD), la politique de prévention et de lutte contre la maltraitance poursuit un ensemble d’objectifs complémentaires. Elle vise d’abord à renforcer la prévention, le repérage, l’alerte et le traitement des risques ou situations de maltraitance, qu’ils surviennent à domicile ou en institution. Elle contribue également à soutenir les aidants et les professionnels et à assurer l’évaluation ainsi que le contrôle de la qualité de l’accompagnement délivré par les établissements et services sociaux et médico-sociaux (ESSMS). Elle a enfin pour objectifs d’améliorer la connaissance et la sensibilisation autour des différentes formes de maltraitances, de mieux comprendre leurs causes et mécanismes, et de renforcer la bientraitance ainsi que le respect des personnes accompagnées et de leurs droits. En 2025, un financement a été engagé sur le programme 157 pour la poursuite du développement du « système d’information réclamations national » (SIRENA) qui a pour objectif de permettre aux autorités de traitement (ARS, CD, DDETS) d’assurer la gestion des réclamations déposées par les usagers du système de santé, social et médicosocial dont les signalements de maltraitance. Par ailleurs, à l’issue d’une procédure de plusieurs mois, un marché public a été notifié en décembre 2025, confiant au prestataire sélectionné la gestion de la nouvelle plateforme téléphonique dédiée aux personnes majeures vulnérables, victimes de maltraitance. Dans ce cadre, un nouveau numéro court à 4 chiffres, le « 3133 » a été créé. Propriété de l’État, il se substitue à l’ancien numéro 3977, qui reste détenu par la Fédération 3977.
 
@@ -2501,7 +2436,6 @@ Les plateformes départementales d’emploi accompagné ont accompagné environ 
 En outre, le programme 157 a financé la masse salariale des enseignants intervenant dans les 5 instituts nationaux pour jeunes sourds ou aveugles, pour un montant de 16,3 M€ en 2025.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, les crédits du programme 157 ont permis la poursuite du soutien au développement du portail de l’édition accessible qui permettra de faciliter la vie quotidienne de millions de personnes, en les aidant à trouver rapidement dans le commerce mais aussi dans les bibliothèques, associations et librairies, des ouvrages qui leur sont accessibles ou, s’ils ne le sont pas, à s’en procurer une adaptation.
 
@@ -2522,7 +2456,6 @@ Enfin, les crédits du programme 157 ont permis la poursuite du soutien au déve
 ##### INDICATEUR 3.1 : Part des allocataires de l'AAH percevant une rémunération d'activité
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2571,7 +2504,6 @@ Les sous-indicateurs font apparaître des écarts type qui mesurent la dispersio
 L’équité territoriale dans l’attribution des droits et l’efficience de la gestion des demandes par les MDPH a été posée par l’engagement 34 de la COG conclue entre la CNSA et l’État en 2022, relatif à la mise en place d’une mission Contrôle interne et conformité (MCIC, libellée « mission d’appui et d’évaluation de la qualité » lors de la phase de préfiguration) chargée d’accompagner les départements et les MDPH dans l’attribution des droits et des prestations d’autonomie. Cet engagement a été confirmé par la loi du 8 avril 2024 portant mesures pour bâtir la société du bien-vieillir en France, qui crée une mission nationale d’accompagnement, de conseil et d’audit. Celle-ci a pour objectif de déployer des outils de contrôle interne et de maîtrise des risques, de garantir la qualité du service et de veiller à l’égalité de traitement des demandes de droits et de prestations de soutien à l’autonomie dont l’AAH. Rattachée à la CNSA, cette mission a vocation à intervenir auprès des MDPH, des départements et des maisons départementales de l’autonomie.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 La mission Contrôle interne et conformité a construit un réseau de contrôle interne reposant à la fois sur un groupe technique national ouvert à 20 MDPH se réunissant plusieurs fois par an depuis l’année 2023.
 
@@ -2620,7 +2552,6 @@ Mode de calcul : application de la formule de l’écart type.
 Les sous-indicateurs font apparaître des écarts type qui mesurent la dispersion d’une série de valeurs autour de leur moyenne, soit en l’espèce la dispersion des taux départementaux autour de la moyenne nationale. A noter toutefois qu’on ne distingue pas les premiers accords/renouvellements selon le taux d’incapacité permanente (plus ou moins de 80 %). De plus, de nombreux facteurs exogènes influencent les taux d’accord : structure socio-économique, tensions sur le marché du travail, offre de formation, état de l’accessibilité des moyens de transport en commun, prévalence du handicap chez des adultes, etc. Ainsi, l’écart type se lit comme étant l’écart entre le taux d’accord moyen d’un département et la moyenne nationale. Si l’ensemble des départements avait un taux d’accord identique, cette valeur serait nulle. Il est souhaité à la baisse.
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2659,7 +2590,6 @@ Sous-indicateur 2.1.2
 Source : extranet Esat de l’Agence de services et de paiement
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 Mode de calcul : nombre de femmes travailleuses handicapées ayant intégré un ESAT durant l’année N / nombre de travailleurs ayant intégré un ESAT sur la même année.
 
@@ -2702,7 +2632,6 @@ Ce nombre s’élève en 2025 à 1673, soit 2,5 fois plus que la cible, marquant
 En 2025, le taux atteint 9  %, soit un point en dessous de la cible mais deux points au-dessus du niveau 2024. La part des travailleurs mis à disposition devrait progresser grâce à la possibilité pour les ESAT de facturer l’ensemble des coûts induits.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 #### OBJECTIF 3 – Accompagner le retour vers l'emploi pour développer la part du revenu du travail dans les ressources des allocataires de l'allocation aux adultes handicapés (AAH)
 
@@ -2759,7 +2688,6 @@ Le Gouvernement œuvre pour permettre aux bénéficiaires de l’AAH d’accéde
 - Le dispositif d’emploi accompagné a vocation à inclure davantage de bénéficiaires de l’AAH en milieu ordinaire et de favoriser leur maintien dans l’emploi.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### 3.1.2 : Taux de bénéficiaires de l’AAH percevant une rémunération d’activité en milieu ordinaire
 
@@ -2770,7 +2698,6 @@ Ce taux atteint en 2025 13,5 %, soit +0,3 point au-delà de la cible 2025 et +0,
 Ce taux atteint en 2025 21,1 %, soit 0,6 point en-deçà de la cible 2025 et 0,1 point au-delà du réalisé 2024. Ce sous-indicateur retrace la proportion des bénéficiaires de l’AAH percevant des ressources d’activité, qu’elles proviennent du milieu ordinaire ou du milieu protégé. Ainsi, en 2025, 21,1 % des bénéficiaires de l’AAH ont perçu des ressources d’activité, en très légère amélioration par rapport à 2024.
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2809,7 +2736,6 @@ Ce taux atteint en 2025 21,1 %, soit 0,6 point en-deçà de la cible 2025 et 0,1
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2860,7 +2786,6 @@ Ce taux atteint en 2025 21,1 %, soit 0,6 point en-deçà de la cible 2025 et 0,1
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t157 pages=85 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2902,7 +2827,6 @@ Ce taux atteint en 2025 21,1 %, soit 0,6 point en-deçà de la cible 2025 et 0,1
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t136 pages=86 -->
 - **Titre** : DECRETS DE VIREMENT
@@ -2931,7 +2855,6 @@ Ce taux atteint en 2025 21,1 %, soit 0,6 point en-deçà de la cible 2025 et 0,1
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -2974,10 +2897,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t150 pages=89 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -3007,7 +2928,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t307 pages=90 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -3022,7 +2942,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 ## Justification au premier euro
 
@@ -3068,7 +2987,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3104,7 +3022,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 ### Justification par action
 
@@ -3138,7 +3055,6 @@ La ventilation par nature des crédits de l’action 12 n’étant pas connue lo
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t157 pages=94 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -3174,7 +3090,6 @@ Cette augmentation s’explique principalement par l’effet volume des entrées
 Au 31 décembre 2025 le nombre de bénéficiaires est estimé à 1 477 961 (données provisoires), contre 1 375 559 bénéficiaires 12 mois plus tôt (source CNAF/CCMSA). Le nombre de bénéficiaires de l’AAH au 31 décembre 2025 progresse donc de +7,44 %.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 * Les données au titre de 2025 sont provisoires sur 6 mois auxquelles il est ajouté pendant 6 mois les bénéficiaires pour lesquels on constate des droits a posteriori.
 
@@ -3195,7 +3110,6 @@ L’aide au poste est versée aux ESAT par l’intermédiaire de l’Agence des 
 Les crédits consommés en 2025, d’un montant de 1 595,3 M€ en AE et 1 595,1 M€ en CP, correspondent au financement de la compensation servie pour la rémunération des travailleurs handicapés orientés et accompagnés dans les 118 808 places d’ESAT autorisées (source Extranet ESAT). Ils prennent en compte les effets de la revalorisation du SMIC, de la hausse de la cotisation maladie et la baisse du taux de cotisation accidents du travail. Ils intègrent aussi les effets de la mesure d’annualisation du plafond de postes, entrée en vigueur en 2022 dans le cadre du plan ESAT, pour donner une plus grande souplesse de gestion du droit au retour à l’issue d’un contrat de travail et au remplacement de travailleurs absents pour une longue durée.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 Ces crédits couvrent également le financement de frais de gestion de l’ASP (dont la refonte de l’extranet ESAT) pour un montant de de 2,9 M€ en AE et 2,7 M€ en CP.
 
@@ -3212,7 +3126,6 @@ Ces décrets comprennent notamment des mesures relatives au parcours renforcé e
 Enfin, les travaux de refonte de l’extranet ESAT ont démarré début 2024 et devraient être finalisés pour le premier trimestre 2027. La dématérialisation complète de la gestion de l’aide au poste consiste à un pré remplissage des bordereaux par l’ASP des données de la rémunération versée par les ESAT aux travailleurs handicapés via un accès à la Déclaration sociale nominative (DSN) et à l’envoi électronique par les ESAT des bordereaux mensuels et des pièces justificatives qui les accompagnent. L’envoi est ailleurs sécurisé par l’utilisation d’un protocole de signature électronique (aujourd’hui, il s’agit de bordereaux papier). Ce nouveau SI constituera donc une véritable simplification pour la gestion de l’aide au poste aussi bien pour les ESAT que pour l’ASP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t167 pages=97 -->
 - **Titre** : ACTION 13 – Pilotage du programme et animation des politiques inclusives
@@ -3254,7 +3167,6 @@ La ventilation par catégorie des crédits de l’action 13 n’étant pas connu
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Instituts nationaux pour jeunes aveugles et pour jeunes sourds (INJA/S) (16,3 M€)
 
@@ -3290,7 +3202,6 @@ Afin de soutenir le projet associatif de la Fédération et le dispositif, des a
 - Assurer sur l’ensemble du territoire national une écoute spécialisée (accessibilité, renforcement du personnel écoutant et administratif de la plateforme d’écoute, visibilité du numéro etc.) ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 - Animer le réseau territorial des centres départementaux et interdépartementaux d’écoute, d’accompagnement et de conseil des appelants et assurer sa coordination avec la plateforme nationale d’écoute téléphonique (évolution et structuration du réseau, amélioration de l’articulation entre le 3977 – dispositif d’écoute – et les autorités administratives et judiciaires en charge du traitement des signalements, etc.) ;
 
@@ -3323,7 +3234,6 @@ L’ensemble des crédits afférents à ce marché pour les deux années, inclua
 Le « 3133 », un nouveau numéro à quatre chiffres à tarification gratuite dédié aux personnes majeures vulnérables victimes de maltraitance a été attribué par l’ARCEP dans le cadre du marché interministériel des numéros spéciaux passé avec SFR. Ce numéro a été attribué à compter du 21 novembre 2025. Propriété de l’État, ce numéro remplace l’ancien numéro 3977. Les crédits ont été totalement engagés en fin d’année 2025 et seront consommés en 2026 soit 0,01 M€.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 4. Des projets spécifiques nationaux de prévention et de lutte contre les maltraitances (30 576 € en 2025 en AE et CP)
 
@@ -3356,7 +3266,6 @@ Un montant de 1,45 M€ en AE et 1,42 M€ en CP a été dépensé sur cette lig
 Seize CREAI interviennent aujourd’hui dans le domaine du handicap, qui reste le cœur de leurs activités, mais aussi dans le champ de l’accompagnement des personnes âgées, de la protection de l’enfance et des majeurs, de l’exclusion. Ils exercent des fonctions de conseil et d’appui aux acteurs, d’observation, d’étude, d’évaluation et de formation conformément aux dispositions de l’article L.312-1 du CASF 11°.
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 ##### Financement à la formation des enseignants intervenant auprès des déficients sensoriels (0,19 M€)
 
@@ -3381,7 +3290,6 @@ Des crédits alloués en 2024 à la collectivité de l’Alsace (0,1 M€ en AE 
 Ainsi, en 2025, les crédits consommés s’élèvent à 5,1 M€ en AE et CP.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3412,7 +3320,6 @@ Ainsi, en 2025, les crédits consommés s’élèvent à 5,1 M€ en AE et CP.
 # PROGRAMME 137 : Égalité entre les femmes et les hommes
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3439,7 +3346,6 @@ Au-delà du programme 137, l’engagement de l’État, mesuré chaque année da
 Depuis le Grenelle de lutte contre les violences conjugales en 2019, cette priorité s’est notamment concrétisée par de nombreuses avancées législatives : lois du 28 décembre 2019 et du 30 juillet 2020 renforçant la prévention et la répression à l’encontre des actes de violences au sein du couple, loi du 18 mars 2024 visant à mieux protéger et accompagner les enfants victimes et co-victimes de violences intrafamiliales, loi du 13 juin 2024 renforçant l’ordonnance de protection, loi du 6 novembre 2025 visant à modifier la définition pénale du viol et des agressions sexuelles.
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 En LFI 2025, l’engagement en faveur de la prévention et de la lutte contre toute les formes de violences faites aux femmes s’est accru avec la mobilisation de 16,6 M€ de crédits supplémentaires par rapport à la LFI 2024, destinés pour moitié au financement de l’aide universelle d’urgence pour les victimes de violences conjugales (AUU). Entrée en vigueur fin 2023, cette aide vise à faciliter la séparation du conjoint violent en permettant aux victimes de violences conjugales de faire face aux dépenses immédiates au moment de leur départ. De décembre 2023 à décembre 2025, près de 68 500 personnes en ont bénéficié. En complément, le « Pack nouveau départ » propose une prise en charge accélérée des victimes de violences conjugales, avec un accompagnement personnalisé. Déployé à titre expérimental dans cinq territoires pilotes (Val-d’Oise, Lot-et-Garonne, La Réunion, Côte-d’Or et Bouches-du-Rhône), ce dispositif a déjà bénéficié à près de 1700 personnes. Il a été étendu à sept autres départements (Aube, Doubs, Loiret, Nord, Oise, Seine-Maritime et Vendée) fin 2025.
 
@@ -3462,7 +3368,6 @@ L’index de l’égalité professionnelle entre les femmes et les hommes, qui p
 ##### Le label Égalité professionnelle, décerné par l’État, continue de valoriser l’exemplarité des pratiques en matière d’égalité entre les femmes et les hommes : 109 structures sont labellisées au 31 décembre 2025, dont 56 % de
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 structures publiques et 44 % de structures privées. Une évaluation de ce label a été lancée en 2025, 20 ans après sa création.
 
@@ -3491,7 +3396,6 @@ Au sein de la direction générale de la cohésion sociale (DGCS), le service de
 ##### INDICATEUR 3.1 : Déploiement des parcours de sortie de prostitution (PSP)
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3532,7 +3436,6 @@ Gestion des appels :
 En 2024, on dénombrait 100 448 appels traités sur 113 731 appels traitables, soit une qualité de service (définie comme le ratio entre le nombre d’appels traités sur le nombre d’appels traitables) de 88 %. En 2025, 108 241 appels ont été traités par la plateforme téléphonique 3919, soit une hausse de +7,8 % par rapport à 2024, sur un total de 127 532 appels traitables. La qualité de service s’établit ainsi à 85 %.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 L’évolution constatée entre 2025 et 2024 (-3 points) s’explique par l’augmentation plus importante du nombre d’appels reçus et l’allongement des temps d’écoute, résultant de situations souvent plus complexes et de violences plus abondamment verbalisées. Enfin, il est à noter que la ligne a été particulièrement visée en 2025 par des appels « parasites » à très forte dimension masculiniste au détriment des publics pour lesquels cette ligne a été mise en service. En effet :
 
@@ -3571,7 +3474,6 @@ Précisions méthodologiques
 Méthodes de calcul : les sous-indicateurs sont calculés à partir du nombre de personnes informées individuellement, du nombre d’entretiens réalisés par des juristes, du nombre de demandes formulées par le public dans le cadre d’entretiens avec des juristes et du nombre d’ETP de juristes, le tout sur l’année N-1. On estime également que 60 % du temps des juristes est consacré à des entretiens, le temps restant étant mobilisé par des déplacements pour se rendre sur les permanences, et des temps d’animation d’ateliers collectifs (sensibilisations, formations). Les personnes informées lors des ateliers collectifs n’apparaissent pas dans ces données.
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t135 pages=109 -->
 - **Titre** : Les données d’activité utilisées sont les suivantes :
@@ -3599,7 +3501,6 @@ Enfin, il ne permet pas de prendre en compte la réalité de l’activité des C
 Les crédits du programme 137 permettent d’impulser des projets, en partenariat avec des collectivités territoriales et des acteurs locaux, pour concourir aux objectifs poursuivis en matière d’égalité entre les femmes et les hommes. L’engagement financier de l’État, et en premier lieu du programme 137, a vocation à produire un effet levier.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3639,7 +3540,6 @@ Ce sous-indicateur qui porte sur le taux de cofinancement des projets associatif
 137 doit permettre de mesurer l’effet levier M de ce programme tout en maîtrisant les dépenses, celui-ci n’ayant pas vocation à porter des dispositifs à titre exclusif. L’effet levier se mesure dans la durée et se traduit par une légère baisse suivie d’une stabilisation de la cible, ce qui doit être interprété comme la pérennisation et la structuration des autres partenariats financiers (hors crédits du P137) mobilisés par les porteurs de projets communs. Concernant les crédits mobilisés au niveau central, il apparaît pour 2025 un taux de cofinancement moyen de 24 %. Pour rappel, la trajectoire proposée envisage une diminution de la part constatée des financements centraux dans les projets soutenus, en lien avec l’effet levier de ces crédits, permettant l’engagement d’autres financeurs compte tenu des contraintes pesant actuellement sur le budget de l’État. Dès lors, le taux de 24 % observé pour 2025 apparaît comme bien plus avancé que celui fixé par la trajectoire initialement envisagée (42 %).
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 Compte-tenu des écarts constatés, une révision de la trajectoire de ces deux sous-indicateurs pourra être envisagée pour les années 2027 et suivantes.
 
@@ -3674,14 +3574,12 @@ Toutefois, certains facteurs permettent d’envisager un maintien, voire une lé
 - Une mobilisation accrue des acteurs concernés : le comité de suivi de la première stratégie nationale de lutte contre la prostitution, prévu mi-avril à l’occasion des 10 ans de la loi du 13 avril 2016, aura pour objectif de redynamiser l’engagement des acteurs concernés. Une circulaire interministérielle et un guide pratique, diffusés au 2ᵉ trimestre 2026, fourniront un cadre clair pour orienter et structurer leurs actions.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 - Un pilotage local clair : l’entrée en vigueur du décret n° 2025-1444 du 30 décembre 2025 portant modification des missions et de la composition des commissions départementales de lutte contre la prostitution, le proxénétisme et la traite des êtres humains aux fins d’exploitation sexuelle exige désormais des commissions départementales, qui sont chargées de l’animation d’une déclinaison départementale de la stratégie nationale, de se réunir au moins deux fois par an et autant que de besoin pour l’examen des dossiers individuels relatifs aux demandes d’engagement et de renouvellement du parcours de sortie de prostitution et d’insertion sociale et professionnelle notamment.
 
 Un soutien financier significatif : les crédits de fonds de concours issus de l’agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC), comme les années précédentes, viendront abonder les crédits du P137. Ils permettront de lancer des appels à projets régionaux renforçant les capacités de réponse et d’accompagnement des associations pour les personnes en situation de prostitution.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3728,7 +3626,6 @@ Un soutien financier significatif : les crédits de fonds de concours issus de l
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -3787,7 +3684,6 @@ Un soutien financier significatif : les crédits de fonds de concours issus de l
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 <!-- tableau id=p115-t323 pages=115 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3820,7 +3716,6 @@ Un soutien financier significatif : les crédits de fonds de concours issus de l
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t136 pages=116 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -3849,7 +3744,6 @@ Un soutien financier significatif : les crédits de fonds de concours issus de l
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -3879,7 +3773,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3924,7 +3817,6 @@ Les crédits ouverts en LFI 2025 s’élèvent à 94 M€ en AE et CP. Ils ont �
 Le programme n’a pas connu en 2025 de modification de sa maquette budgétaire.
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -3960,7 +3852,6 @@ La mise en réserve initiale représente 5,5 % des crédits ouverts en LFI 2025.
 Les crédits ainsi mis en réserve ont été ensuite en grande partie dégelés, à l’exception de 1,08 M€ qui ont vocation à être reportés sur l’exercice 2026 conformément à la loi de finances de fin d’année 2025 et au schéma de fin de gestion.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3996,7 +3887,6 @@ Les crédits ainsi mis en réserve ont été ensuite en grande partie dégelés,
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 ### Justification par action
 
@@ -4040,7 +3930,6 @@ L’écart entre la prévision en LFI et les dépenses réalisées s’expliquen
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 Au niveau central, les dépenses de communication exécutées en 2025 s’élèvent à 425 949 € en AE et 420 710 € en CP. Elles relèvent exclusivement du titre 3. Elles ont pour objet :
 
@@ -4068,7 +3957,6 @@ Au niveau central, les dépenses de communication exécutées en 2025 s’élèv
 Les financements inscrits au titre de l’action 24 visent prioritairement à soutenir les associations et projets favorisant l’innovation, le renforcement de la structuration du réseau associatif relatif à l’accès aux droits et l’émergence des initiatives pour l’égalité entre les femmes et les hommes. Le faible écart (+0,5 M€) entre la LFI 2025 et l’exécution 2025 tient à des mouvements internes intervenus en cours de gestion.
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t157 pages=123 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -4109,7 +3997,6 @@ En 2025, les crédits ont été consommés à hauteur de 26,8 M€, correspondan
 Les 98 CIDFF agréés par les préfets ont pour mission principale d’assurer gratuitement l’accès des femmes à l’information sur leurs droits dans les domaines juridique, économique, professionnel, social et familial et l’accompagnement des femmes victimes de violences. Les « services emploi » des CIDFF proposent un accompagnement individuel ou collectif destiné aux femmes qui sont les plus éloignées du marché du travail, en complémentarité avec le service public de l’emploi (SPE), pour lever les freins périphériques à l’emploi. Ils sont coordonnés par la fédération nationale des CIDFF (FNCIDFF) qui assure la direction stratégique, le soutien technique et le développement des CIDFF et des fédérations régionales. Près de 11 M€ ont été consacrés aux CIDFF en 2025 au titre de leurs missions d’accès aux droits. Un soutien financier particulier a été accordé afin de renforcer l’accompagnement juridique proposé par ces structures fortement implantées dans les territoires. Les CIDFF ont accueilli 197 274 personnes pour des informations individuelles et ont réalisé 320 431 entretiens.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2. Le soutien aux structures associatives œuvrant en faveur de l’accès effectif des femmes à la santé et à la maîtrise de leur santé reproductive (contraception et interruption volontaire de grossesse)
 
@@ -4124,7 +4011,6 @@ Dans le champ de l’emploi et de l’insertion sociale et professionnelle des f
 Les crédits alloués aux actions en faveur de l’insertion professionnelle des femmes les plus éloignées de l’emploi se sont élevés à 2,5 M€ en 2025. Ces crédits soutiennent notamment l’activité des « services emploi » portés par 88 CIDFF répartis sur l’ensemble du territoire. Ils interviennent pour favoriser l’autonomie économique des femmes et promouvoir l’égalité professionnelle, par des actions d’information, d’orientation et d’accompagnement individuels ou collectifs. L’approche holistique au cœur du dispositif permet de prendre en compte tous les aspects de la situation des femmes pouvant être un frein à sa (re)prise d’activité. Un montant de 1,7 M€ a été consacré à la mixité et l’entreprenariat des femmes en 2025. Ces crédits contribuent au financement d’associations favorisant l’égalité professionnelle entre les femmes et les hommes, l’insertion sur le marché de l’emploi, l’accès à la formation, ou encore d’articulation entre les temps de vie professionnelle et personnelle. Ces crédits visent également à soutenir des actions de lutte contre les stéréotypes de genre à l’école, dans l’enseignement supérieur et sur le marché du travail, à favoriser la mixité des métiers et à accroître le nombre de femmes créatrices d’entreprise. Ces actions s’inscrivent dans le cadre de la mise en œuvre d’accords-cadres nationaux : la convention interministérielle pour l’égalité entre les filles et les garçons, les femmes et les hommes dans le système éducatif, en cours de renouvellement et destinée à être déclinée dans les territoires ; l’accord-cadre en faveur de l’entrepreneuriat des femmes signé en 2021 pour une durée de 3 ans et prolongé en 2024-2025, et décliné en plans d’actions régionaux à l’entrepreneuriat par les femmes (PAREF). 2,7 M€ ont été mis à disposition des services déconcentrés et déployés afin de soutenir des actions locales en faveur de la promotion de la culture de l’égalité et de la prévention des stéréotypes sexistes, notamment en milieu scolaire et sur les temps extra et périscolaires, dans les domaines de la culture, du sport, des médias. Ces crédits ont contribué en outre à soutenir les initiatives en matière de santé des femmes, une expérimentation sur l’hygiène et la santé menstruelle dans des collèges et des lycées de plusieurs régions, avec des actions de sensibilisation et la mise à disposition de protections périodiques gratuites. Enfin, un appui financier a été apporté à l’activité de coordination des fédérations associatives régionales, ainsi qu’à l’animation de réseaux d’acteurs publics et privés.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 Enfin, les crédits consommés dédiés aux projets innovants en faveur de l’égalité s’élèvent à 0,9 M€. Ces crédits ont été déployés au profit d’expérimentations en faveur de populations spécifiques et mobilisés pour des recherches sur les droits des femmes et l’égalité entre les femmes et les hommes, ainsi que pour la conduite de diagnostics territoriaux.
 
@@ -4148,7 +4034,6 @@ L’exécution 2025 sur l’action 25 s’élève à 44 M€ en AE et en CP, soi
 Les crédits destinés à l’AFIS ont particulièrement évolué en cours de gestion 2025 : sur les 4 M€ ouverts en LFI, seuls 2,9 M€ sont restés disponibles et ont été consommés (réserve, surgel, dégel, mouvements internes au programme).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t157 pages=126 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -4185,7 +4070,6 @@ Les 166 lieux d’écoute, d’accueil et d’orientation (LEAO), répartis dans
 Afin de renforcer le pilotage de ce dispositif, un chantier de refonte des AJ et des LEAO a été lancé en 2025 dans l’objectif de clarifier les missions de ces deux dispositifs complémentaires, afin de les faire évoluer vers un dispositif commun, dans un souci de meilleure visibilité de l’offre, de lisibilité des interventions et de qualité de la prise en charge.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 ##### 2) Garantir l’offre globale d’écoute téléphonique à destination des femmes victimes de tous les types de violences proposées par la fédération nationale solidarité femmes (FNSF) et ses partenaires (5,4 M€).
 
@@ -4208,7 +4092,6 @@ En outre, la lutte contre les mutilations sexuelles féminines a été poursuivi
 Cette aide versée aux personnes s’engageant dans le parcours de sortie de la prostitution, et ne pouvant prétendre au bénéfice des minimas sociaux, est gérée par la caisse centrale de la mutualité sociale agricole (CCMSA) pour le compte de l’État. Le décret n° 2025-1152 du 1er décembre 2025 a permis la revalorisation de son montant, souhaitée par le législateur, au niveau du revenu de solidarité active (RSA).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 Le coût de l’AFIS s’est élevé en 2025 à plus de 2,9 M€. La sous-exécution observée par rapport à la LFI 2025 (4 M€) s’explique par la mise en œuvre en fin d’année de la revalorisation avec comme corollaire la minoration de l’enveloppe en cours de gestion (via un surgel de crédits).
 
@@ -4232,7 +4115,6 @@ Les crédits disponibles dédiés à l’AUU ont ainsi été portés à 29 M€ 
 Cette aide représente le 1er poste de dépenses du programme (28,9 % en CP).
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 <!-- tableau id=p129-t540 pages=129 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -4245,7 +4127,6 @@ Cette aide représente le 1er poste de dépenses du programme (28,9 % en CP).
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t152 pages=130 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4264,7 +4145,6 @@ Sur les 29 M€ de crédits consommés sur le programme, 28,5 M€ l’ont été
 De décembre 2023 à décembre 2025, 68 478 victimes ont bénéficié de l’AUU (dont 487 sous forme de prêt, soit 0,7 % des bénéficiaires), pour un montant total de 61,1 M€. Le montant moyen des aides versées s’est élevé à 878 euros en 2025 et 98,5 % des aides ont été versés par les CAF.
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

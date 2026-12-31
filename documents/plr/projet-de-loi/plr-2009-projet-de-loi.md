@@ -67,12 +67,10 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 5 -->
 
 # EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 7 -->
 
 ## I. LA SITUATION ÉCONOMIQUE1
 
@@ -91,7 +89,6 @@ Via le commerce mondial, le dynamisme retrouvé des économies émergentes est v
 (1) Source : INSEE – note de conjoncture (mars 2010)
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 LA SITUATION EN FRANCE
 
@@ -116,7 +113,6 @@ Les exportations françaises de biens et services ont ralenti au quatrième trim
 Au quatrième trimestre 2009, la hausse du chômage s’est poursuivie, à un rythme toutefois nettement ralenti par rapport au premier semestre 2009 : 9,6 % des actifs de France métropolitaine étaient sans emploi, soit plus de 2,7 millions de personnes. En un an, la hausse est de 1,8 point (+ 525 000 personnes). Elle est due aux pertes d’emplois qui se poursuivent malgré la reprise. Le taux de chômage remonte ainsi à son niveau de 1999.
 
 <!-- p. 9 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 9 -->
 
 ## II. LA SITUATION BUDGETAIRE
 
@@ -159,7 +155,6 @@ mesures réglementaires ; .  l’analyse détaillée des opérations exécutées
 Nota : En 2009, les rattachements de fonds de concours sont inférieurs aux recouvrements. Un fonds de concours s’élevant à 1 million € a été en effet recouvré en 2009 mais n’a pas été rattaché pour régulariser son imputation erronée en 2007.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 En 2009, le déficit hors FMI inscrit en loi de finances initiale (- 67 milliards €) s’établit en exécution à – 138 milliards € contre – 56,3 milliards € en LFI 2008.
 
@@ -190,7 +185,6 @@ Les comptes d’opérations monétaires présentent un solde excédentaire de 0,
 [^2]: 2 Situation en crédits de paiements.
 
 <!-- p. 11 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 11 -->
 
 <!-- tableau id=p011-t169 pages=11 -->
 - **Titre** : RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
@@ -227,7 +221,6 @@ Les comptes d’opérations monétaires présentent un solde excédentaire de 0,
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p012-t170 pages=12 -->
 - **Titre** : COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
@@ -245,7 +238,6 @@ Les comptes d’opérations monétaires présentent un solde excédentaire de 0,
 (D : Dépenses, R : Recettes, S : Solde)
 
 <!-- p. 13 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 13 -->
 
 #### B Éléments d’appréciation
 
@@ -303,7 +295,6 @@ L’exécution des lois de finances pour 2009 peut être appréciée par compara
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 ### 2. Evolution des autorisations et prévisions budgétaires
 
@@ -355,7 +346,6 @@ Cette loi de finances rectificative procède à la révision des recettes attend
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 15 -->
 
 S’agissant des comptes spéciaux, les évaluations de recettes du compte « Avances à divers services de l’État ou organismes gérant des services publics » sont révisées à la hausse de 61 millions €.
 
@@ -410,7 +400,6 @@ Les ouvertures de crédits supplémentaires portent sur un total de 15 038 milli
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 #### 2.2 La loi de finances rectificative n° 2009-431 du 20 avril 2009 2.2.1 Les ouvertures de crédits
 
@@ -482,7 +471,6 @@ La loi de finances rectificative du 30 décembre a procédé à la ratification 
 - opérations immobilières du ministère de la Défense (140 millions € en AE et 245 millions € en CP).
 
 <!-- p. 17 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 17 -->
 
 Ces ouvertures sont entièrement compensées par des annulations de crédits imputées sur le budget général et le budget annexe « Contrôle et exploitation aériens ».
 
@@ -532,7 +520,6 @@ Après les modifications apportés par les lois de finances rectificatives, le d
 Le tableau ci-après retrace la situation de la prévision budgétaire après les lois de finances rectificatives.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p018-t129 pages=18 -->
 - **Unité** : (En millions €)
@@ -581,7 +568,6 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 19 -->
 
 <!-- tableau id=p019-t135 pages=19 -->
 - **Unité** : (En millions €)
@@ -602,7 +588,6 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 21 -->
 
 #### B. Les mesures réglementaires
 
@@ -619,7 +604,6 @@ Viennent accroître les dotations, les crédits reportés de 2008 à 2009, les o
 Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 2009 les reports de crédits vers la gestion 2010 prononcés par arrêtés ministériels et les décrets d’annulations non associés aux décrets d’avances et aux lois de finances rectificatives.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p022-t139 pages=22 -->
 - **Titre** : FONDS DE CONCOURS, PAR
@@ -667,7 +651,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 23 -->
 
 <!-- tableau id=p023-t139 pages=23 -->
 - **Titre** : MISSION, POUR L’ANNEE 2009 (en euros)
@@ -711,7 +694,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p024-t162 pages=24 -->
 - **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
@@ -755,7 +737,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 25 -->
 
 <!-- tableau id=p025-t162 pages=25 -->
 - **Titre** : DE 2008 A 2009 ET DE 2009 A 2010 (en euros)
@@ -795,7 +776,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p026-t162 pages=26 -->
 - **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
@@ -821,7 +801,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 27 -->
 
 <!-- tableau id=p027-t161 pages=27 -->
 - **Titre** : DE 2008 A 2009 ET DE 2009 A 2010 (en euros)
@@ -843,7 +822,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p028-t182 pages=28 -->
 - **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
@@ -873,7 +851,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 (a) Chiffres déterminés sur la base des crédits répartis.
 
 <!-- p. 29 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 29 -->
 
 ## ET RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES
 
@@ -897,7 +874,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 #### C Modifications de crédits demandées dans le projet de loi de règlement
 
@@ -953,7 +929,6 @@ Les ouvertures de crédits complémentaires sur le budget général concernent u
 S’agissant des budgets annexes, on note des ouvertures de crédits de 111 millions € sur le budget annexe « Contrôle et exploitation aériens » et de 39 millions € sur le budget annexe « Publications officielles et information administrative » au titre de l’augmentation du fonds de roulement.
 
 <!-- p. 31 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 31 -->
 
 (En euros)
 
@@ -972,7 +947,6 @@ S’agissant des budgets annexes, on note des ouvertures de crédits de 111 mill
 S’agissant des comptes spéciaux, il est demandé l’ouverture de crédits complémentaires de 5 278,58 € au titre du compte d’affectation spéciale « Pensions » et de 32,4 millions € ouvertures de crédits complémentaires en AE sur les prêts à des Etats étrangers dotés de crédits évaluatifs. L’autorisation de découverts complémentaire porte sur le FMI, compte doté pour mémoire en loi de finances initiale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 ### 3. Analyse de l’exécution
 
@@ -985,7 +959,6 @@ L’exercice 2009 s’achève sur un déficit budgétaire de 138 milliards €, 
 - de meilleures rentrées fiscales constatées en fin d’année (+ 2,5 milliards € par rapport aux prévisions contenues dans le collectif budgétaire). 2 LE BUDGET GENERAL EST MARQUE PAR UNE DIMINUTION DES RECETTES ET UNE MAITRISE DES DEPENSES 2.1 Les recettes du budget général hors remboursements et dégrèvements d'impôts (R & D) sont supérieures de 2,6 milliards € aux prévisions faites en collectif ; elles s’inscrivent toutefois en forte baisse par rapport à 2008. Les recettes du budget général, (hors R&D), s'élèvent à 161 milliards € après 221,2 milliards € en 2008 (- 27,2 %). Hors fonds de concours, les recettes nettes des R&D et des prélèvements sur recettes du budget général (157,5 milliards €) s’inscrivent en augmentation de 2,4 milliards € par rapport aux prévisions du collectif, (+ 2,5 milliards € sur les recettes fiscales hors R&D et - 0,1 milliard € sur les recettes non fiscales). Pour leur part, les fonds de concours restent globalement à un niveau comparable en exécution (3,5 milliards €) et en prévision (3,3 milliards €), comme les prélèvements sur recettes (76,2 milliards € en exécution et en prévision).
 
 <!-- p. 33 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 33 -->
 
 Les recettes fiscales, hors R&D, s'établissent à 214,3 milliards € contre 259,9 milliards € en 2008 (- 17,5 %). Elles se composent de 325,9 milliards € de recettes brutes desquelles il faut déduire 111,7 milliards € de remboursements et dégrèvements.
 
@@ -1010,7 +983,6 @@ Les recettes fiscales, hors R&D, s'établissent à 214,3 milliards € contre 25
 [^3]: 3 Ceci concerne notamment les jeux exploités par la Française des jeux (1,8 milliard € en 2009), les jeux dans les casinos (0,8 milliard €) ainsi que les paris hippiques (0,7 milliard €).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 #### 2.2 Les recettes non fiscales restent en phase avec les prévisions
 
@@ -1027,7 +999,6 @@ Les recettes non fiscales, qui s’élèvent à 19,5 milliards €, affichent un
 - des recettes accidentelles à différents titres pour 0,7 milliard € contre 0,3 milliard € en 2008.
 
 <!-- p. 35 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 35 -->
 
 2.3 Hors dépenses réalisées au titre du plan de relance, la dépense a été contenue et s’établit en dessous du plafond voté par le Parlement en loi de finances initiale Appréciées sur un périmètre élargi aux prélèvements sur recettes, les dépenses du budget général (hors fonds de concours et attributions de produits) s’élèvent à 363,6 milliards €, soit près d’un milliard € de moins que la prévision arrêtée en collectif (364,5 milliards €). Hors dépenses du plan de relance de l’économie, la dépense s’établit à 348 milliards €, pour un plafond fixé à 348,2 milliards € en loi de finances initiale. La norme de dépense a ainsi été respectée.
 
@@ -1064,7 +1035,6 @@ supérieur
 La mission Plan de relance de l’économie enregistre à fin décembre des dépenses directes au titre du programme « Soutien exceptionnel à l’activité économique et à l’emploi » pour 5 432 millions €, du programme « Effort exceptionnel en faveur du logement et de la solidarité » pour 1 915 millions €, et du « Programme exceptionnel d’investissement public » pour 694 millions €. Ces montants ne retracent pas l’intégralité des dépenses liées au plan de relance, des dépenses ayant été comptabilisées sur d’autres missions (après des transferts de crédits depuis la mission « Plan de relance de l’économie ») ou au titre des prélèvements sur recettes (remboursement anticipé du FCTVA aux collectivités territoriales).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 #### Dépenses du budget général par titre (y compris fonds de concours et attributions de produits et hors R & D) :
 
@@ -1134,7 +1104,6 @@ L’exécution 2009 des dépenses de fonctionnement (43,1 milliards € sur le t
 - les subventions pour charges de service public (17,6 milliards € en 2009 après 16,1 milliards € en 2008). L’augmentation des dépenses entre 2008 et 2009 (+ 1,5 milliard €) se concentre sur la mission « Recherche et enseignement supérieur », évolution liée aux efforts consentis par l’État dans ce domaine d’une part, et sur la mission « Écologie, développement et aménagement durable » d’autre part (subvention à l’AFITF pour 1,2 milliard €, et efforts dans le cadre du Grenelle) ;
 
 <!-- p. 37 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 37 -->
 
 - et les dépenses de fonctionnement de l’État (20,1 milliards €). Elles concernent en premier lieu la mission « Défense » (9,5 milliards €) et augmentent par rapport à 2008 (+ 1,4 milliard €). Cette évolution est pour une large part imputable aux dépenses réalisées grâce aux crédits transférés depuis la mission « Plan de relance de l’économie » sur les autres missions du budget général.
 
@@ -1157,7 +1126,6 @@ Les fonds de concours, estimés à 3,3 milliards € en LFI, restent globalement
 Les prélèvements sur recettes s’élèvent à 76,2 milliards € après 69,9 milliards € en 2008, soit une augmentation de 6,3 milliards € (+ 9%) dont + 5 milliards € sur les prélèvements opérés au profit des collectivités territoriales qui atteignent 56,2 milliards € contre 51,2 milliards € en 2008, soit une augmentation de 9,8 %. Cette augmentation résulte essentiellement de la mesure prise au titre du plan de relance de l’économie accélérant les versements du Fonds de compensation de la TVA aux collectivités territoriales (+ 3,9 milliards €). L’évolution résiduelle se concentre sur la dotation globale de fonctionnement qui s’établit à 40,8 milliards € contre 39,6 milliards € en 2008. Les prélèvements sur recettes au profit de l’Union européenne (PSR UE) s’élèvent à 20 milliards € après 18,7 milliards € en 2008, soit une augmentation de 7 % (+ 1,3 milliard €). Cette évolution s’explique par le versement exceptionnel intervenu en juin 2009 au titre de la nouvelle décision « ressources propres » entrée en vigueur en mars 2009 (avec effet rétroactif en 2007 et 2008), augmentant la contribution de la France de + 1 milliard € par rapport à 2008.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 ### 3 LE SOLDE DES COMPTES SPÉCIAUX (HORS FMI) EST EN DEGRADATION EN RAISON DES PRETS A LA FILIERE AUTOMOBILE
 
@@ -1180,7 +1148,6 @@ Les opérations des comptes de commerce sont concentrées sur le compte « Gesti
 Les comptes d’opérations monétaires sont en excédent de recettes de 0,6 milliard € imputable aux opérations réalisées avec le FMI.
 
 <!-- p. 39 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 39 -->
 
 #### Dépenses et recettes des comptes spéciaux
 
@@ -1261,7 +1228,6 @@ collectivités territoriales
 En 2009, le budget de l’État compte deux budgets annexes : « Contrôle et exploitation aériens » (BACEA) et «Publications officielles et information administrative » (POIA) Depuis 2007, la mission « Publications officielles et information administrative » réunit au sein du budget annexe, la Direction des Journaux officiels et la Direction de la Documentation française. Pour l’année 2009, le montant des recettes courantes de ce budget annexe s’élève à 208 millions € pour une dépense de 163 millions € soit un excédent de 45 millions € constaté en fin de gestion. S’agissant de la mission « Contrôle et exploitation aériens », le déficit budgétaire passe de 40 millions € en 2008 à 58 millions € en 2009. Les dépenses budgétaires sont en augmentation de + 127 millions €, soit + 6,8 % par rapport à 2008. Par rapport à 2008, les recettes budgétaires affichent également une augmentation de + 110 millions €, + 6 %. Celle-ci est consécutive notamment, à la constatation sur l’année, d’un mécanisme correcteur  de redevance devenu négatif et qui a permis d’enregistrer une recette exceptionnelle de 49 millions €. Il convient de préciser que cette opération purement comptable n’a aucune incidence immédiate en trésorerie. Les moins values de recettes sont apparues très tôt dans l’année 2009 ce qui a contraint à une mobilisation très précoce de la ressource d’emprunt. L’emprunt initial prévu en LFI (117 millions €) a été mobilisé pour la première fois lors de la deuxième semaine du mois de février. Au cours de l’année, il s’est avéré nécessaire de solliciter un second emprunt de 100 millions €, puis un décret d’avance de 65 millions € a été mis en place en toute fin d’année.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p040-t165 pages=40 -->
 - **Titre** : 5 LES EFFECTIFS
@@ -1277,7 +1243,6 @@ En 2009, le budget de l’État compte deux budgets annexes : « Contrôle et ex
 Le plafond des autorisations d’emplois en loi de finances initiale pour 2009 s’établissait à 2 120 830 équivalents temps plein travaillés (ETPT), y compris les budgets annexes. La consommation d’emplois constatée au cours de l’année 2009 s’établit à 2 101 174 ETPT y compris les budgets annexes. Elle est inférieure de -19 656 ETPT au maximum autorisé par la loi de finances initiale pour 2009 et en diminution de -77 889 ETPT par rapport à la consommation constatée en 2008. La diminution des effectifs par rapport à 2008 s’explique en partie par l’impact des mesures de décentralisation et de transferts d’emplois à des opérateurs prévues en loi de finances initiale ou constatées en exécution, évalué à -52 794 ETPT (-52 179 ETPT en prévision de loi de finances initiale, y compris budgets annexes). Ces mesures concernent principalement le ministère de l’Enseignement supérieur et de la recherche (passage des universités à l’autonomie), ceux de l’Education nationale, de l’Ecologie, de l’énergie, du développement durable et de la mer, de l’Agriculture et de la pêche (pour l’essentiel, décentralisation des personnels techniciens, ouvriers et de service (TOS) vers les collectivités territoriales). Des corrections techniques à hauteur de -503 ETPT sont liées à des modifications du mode de décompte des emplois (sans impact sur les effectifs). La diminution réelle des effectifs est ainsi évaluée à -24 592 ETPT, soit un chiffre inférieur de 2 878 à l’incidence en ETPT du schéma d’emplois prévu en LFI 2009 (- 27 470 ETPT). En 2008, les suppressions d’effectifs avaient été supérieures de 5 300 ETPT aux prévisions de la loi de finances initiale.
 
 <!-- p. 41 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 41 -->
 
 Cette diminution des effectifs, inférieure à celle prévue en loi de finances initiale pour 2009, réside dans :
 
@@ -1286,7 +1251,6 @@ Cette diminution des effectifs, inférieure à celle prévue en loi de finances 
 - la diminution des départs en retraite pour l’année 2009 par rapport aux prévisions qui a rendu plus difficile la réalisation des schémas d’emplois. Cette baisse pourrait être un des effets du contexte économique incertain, qui semble avoir conduit un certain nombre d’agents de l’Etat à décaler leur départ en retraite. Il est donc difficile à ce stade d’extrapoler cette tendance pour en tirer des conclusions sur le niveau des départs en retraite en 2010 et au-delà. Il convient de noter que sur l’ensemble des deux années 2008 et 2009, le cumul des suppressions d’effectifs (ETPT) réalisées a été supérieur d’environ 2 400 aux prévisions des lois de finances initiales. L’écart entre la consommation des emplois et le plafond autorisé par le Parlement pour 2009 (- 19 656 ETPT) s’explique par ces différents facteurs d’évolution (modification technique du mode de décompte d’une catégorie de personnels du ministère de l’agriculture, écarts sur les mouvements de décentralisation des personnels) mais surtout par une surévaluation initiale des plafonds d’emplois au moment du passage à la LOLF. L’année 2008 s’était déjà caractérisée par un écart de 21 861 ETPT entre les effectifs réels et les plafonds d’emplois malgré la réalisation d’une première correction technique à hauteur de – 10 440 ETPT en LFI 2008. L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de manière détaillée, programme par programme, dans les rapports annuels de performances.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS -->
 
 ## III. LA SITUATION PATRIMONIALE
 
@@ -1297,7 +1261,6 @@ Le Compte Général de l’Etat et le Rapport de présentation annexés au proje
 - Le compte de résultat rend compte de l’activité de l’État au cours de l’année 2009. Il détermine un solde des opérations de l’exercice de – 97 710 millions €. Intégrant les apports de la comptabilité en droits constatés (notamment le rattachement des charges et produits à l’exercice et les dotations et reprises de provisions), il apporte une vision complémentaire du résultat budgétaire. Le total des charges nettes s’établit à 337 600 millions € après 344 689 millions € en 2008 soit une diminution de 2,1 %, essentiellement due à la diminution des charges financières qui avaient enregistré en 2008 un montant de 12 929 millions € correspondant à des reprises de dettes, opération sans équivalent en 2009. Elles se décomposent en charges de fonctionnement nettes (170 118 millions €), charges d’interventions nettes (141 566 millions €) et charges financières nettes (25 916 millions €). Le total des produits régaliens nets atteint 239 890 millions € (275 716 millions € en 2008, soit une diminution de 13 %) après déduction des ressources propres du budget de l’Union européenne basée sur le produit national brut et la taxe sur la valeur ajoutée (18 327 millions €). Les produits régaliens sont composés essentiellement par des produits fiscaux (97 % des produits régaliens avant déduction des contributions au budget de l’Union européenne). Les produits fiscaux sont présentés nets des remboursements et dégrèvements et enregistrent une diminution de 12,3 % imputable en premier lieu à la diminution des produits d’impôt sur les sociétés (- 20 471 millions €).
 
 <!-- p. 43 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 EXPOSE GENERAL DES MOTIFS 43 -->
 
 <!-- tableau id=p043-t151 pages=43 -->
 - **Titre** : IV. SYNTHESE GENERALE
@@ -1344,7 +1307,6 @@ Le Compte Général de l’Etat et le Rapport de présentation annexés au proje
 [^1]: 1 Chiffres déterminés sur la base de l’article relatif à l’équilibre des ressources et des charges 2 Chiffres déterminés sur la base des crédits répartis et des évaluations effectives de recettes
 
 <!-- p. 45 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 45 -->
 
 ## RAPPEL DES DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOUT 2001
 
@@ -1359,12 +1321,10 @@ Conformément à l’article 37 de la loi organique relative aux lois de finance
 L’article 54 de la LOLF établit la liste des annexes au projet de loi de règlement : 1er – Le développement des recettes du budget général : développement des recettes du budget général ; 2 – Des annexes explicatives, développant, par programme ou par dotation, le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications de crédits demandées. Elles présentent également l’écart entre les estimations et les réalisations au titre des fonds de concours : développement des crédits ouverts et des dépenses constatées au budget général ; 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et compor tant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ; 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures : rapports annuels de performance ; 5 - Des annexes explicatives développant, par programme ou par dotation, pour chaque budget annexe et chaque compte spécial, le montant définitif des recettes et des dépenses constatées, des crédits ouverts ou du découvert autorisé, ainsi que les modifications de crédits ou de découvert demandées. Ces annexes sont accompagnées du rapport annuel de performances de chacun d’entre eux, dans les conditions prévues au 4° : comptes des recettes et dépenses des budgets annexes ; développement des opérations constatées aux comptes spéciaux ; 6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performance ; 7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, ainsi qu’une évaluation des engagements hors bilan de l’État. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice : compte général de l’État ; rapport de présentation.
 
 <!-- p. 47 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 47 -->
 
 # ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE
 
 <!-- p. 49 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 49 -->
 
 # PROJET DE LOI
 
@@ -1381,7 +1341,6 @@ L’article 54 de la LOLF établit la liste des annexes au projet de loi de règ
 Le présent projet de loi de règlement des comptes et rapport de gestion pour l’année 2009, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le Ministre du Budget, des Comptes publics et de la Réforme de l’État qui sera chargé d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 51 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 51 -->
 
 ### Article 1er:
 
@@ -1433,12 +1392,10 @@ I – Le résultat budgétaire de l’État en 2009 est arrêté à la somme de 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Le I de l’article 37 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances dispose que « la loi de règlement arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle ». Les résultats définitifs de l’exécution de la loi de finances de l’année 2009 présentés dans le présent article sont à rapprocher de l’article 70 de la loi de finances initiale « Dispositions relatives à l’équilibre des ressources et des charges ». Pour mémoire, en 2009, les rattachements de fonds de concours sont inférieurs aux recouvrements. Un fonds de concours s’élevant à 1 million € a été en effet recouvré en 2009 mais n’a pas été rattaché pour régulariser son imputation erronée en 2007.
 
 <!-- p. 53 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 53 -->
 
 ### Article 2
 
@@ -1474,7 +1431,6 @@ Le montant définitif des ressources et des charges de trésorerie ayant concour
 Exposé des motifs : Conformément au II de l’article 37 de la loi organique n° 2001-692 du 1 er août 2001 relative aux lois de finances, la loi de règlement arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante, présenté dans un tableau de financement. Tel est l’objet du présent article. Le tableau de financement évalue le besoin de financement de l’État et les ressources mobilisées pour y répondre. Il retrace donc les flux de trésorerie ayant concouru à l'équilibre financier de l'État et non son équilibre comptable tel qu'il ressort de la comptabilité générale et budgétaire de l’État. Le besoin de financement s’établit in fine à 246,2 milliards € en 2009, avec un impact en trésorerie du solde de la gestion 2009 évalué dans le tableau de financement à 134,7 milliards €. (Pour mémoire, les différences de périmètres entre les référentiels comptables et les données mobilisées pour construire le tableau de financement empêchent la comparaison directe entre l’impact en trésorerie du solde de la gestion issu du tableau de flux de trésorerie et le solde en gestion issu du tableau de financement. Un exercice de rapprochement, mobilisant des données extra-comptables, permet de réconcilier les deux approches.) Compte tenu de la dégradation non anticipée du déficit budgétaire, qui a accru le besoin de financement de 66,6 milliards €, les émissions de titres à plus d’un an ont été portées de 135 milliards € en loi de finances initiale à 164,9 milliards € en exécution alors que la variation nette de l’encours de bons du Trésor à taux fixe a été revue à la hausse de 54,9 milliards € pour atteindre 75,8 milliards €. Inversement, le solde du compte du Trésor est resté quasi stable, alors qu’un repli de 19 milliards € était initialement anticipé. Par rapport à la loi n°2009-1674 du 30 décembre 200 9 de finances rectificative pour 2009, le besoin de financement de l’État s’est réduit de 6,5 milliards €, essentiellement du fait de la révision à la baisse de l’impact en trésorerie de l’exécution en gestion des opérations budgétaires. Cette révision résulte d’encaissements de recettes fiscales plus élevés qu’attendu et du report de certaines dépenses en période complémentaire. Ces événements ont mécaniquement contribué à l’augmentation du solde du compte du Trésor en fin d’année par rapport à la dernière loi de finances. Il en est de même de la hausse des dépôts des correspondants, attendus antérieurement en léger retrait (+1,5 milliard € par rapport à la dernière loi de finances rectificative). Par ailleurs, l’accroissement des émissions brutes de titres à moyen et long termes a contribué à réviser à la hausse les primes perçues. Enfin, la décision du président de la République, le 14 décembre 2009, d’utiliser le remboursement des banques pour le financement des investissements d’avenir et, pour ce faire, de maintenir les sommes correspondantes sur le compte, a conduit l’État à ajuster à la baisse la contribution du solde du compte aux ressources de financement. Enfin, la variation nette de bons du Trésor à taux fixe a été révisée à la hausse de 7 milliards €. Conformément à l’autorisation parlementaire accordée à l’article 8 de la loi n° 2009-1674 du 30 décembre 2009 de finances rectificative pour 2009, la variation nette, appréciée en fin d’année, de la dette négociable de l’État d’une durée supérieure à un an est restée inférieure au plafond de 54,8 milliards €, à 54,75 milliards €.
 
 <!-- p. 55 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 55 -->
 
 ### Article 3
 
@@ -1519,7 +1475,6 @@ Charges nettes
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p056-t143 pages=56 -->
 - **Titre** : Produits régaliens nets
@@ -1560,7 +1515,6 @@ Charges nettes
 II. – Le résultat comptable de l’exercice 2009 est affecté au bilan à la ligne « report des exercices antérieurs ». 3
 
 <!-- p. 57 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 57 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1621,7 +1575,6 @@ III - Le bilan, après affectation du résultat comptable, s’établit comme su
 5
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 IV – L’annexe du compte général de l’État de l’exercice 2009 est approuvée.
 
@@ -1638,7 +1591,6 @@ Exposé des motifs : Conformément au III de l’article 37 de la loi organique 
 - l’actif qui recense les éléments du patrimoine ayant une valeur positive pour l’État : actif immobilisé, actif circulant, trésorerie… - le passif constitué des obligations à l’égard des tiers qui existent à la date de clôture : dettes financières, dettes non financières, provisions pour risques et charges, trésorerie passive… En outre, le tableau de la situation nette présente deux particularités. Il isole le poste « trésorerie » à l’actif et au passif et il comporte un poste « situation nette » qui ne peut pas être rapproché des capitaux propres d’une entreprise puisqu’il ne comporte ni capital initial ni équivalent de ce dernier. Le compte de résultat et le bilan font l’objet d’analyses détaillées dans le compte général de l’État annexé à la présente loi, et dans le rapport de présentation qui l’accompagne.
 
 <!-- p. 59 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 59 -->
 
 ### Article 4
 
@@ -1827,10 +1779,8 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 63 -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2009 est arrêté par missions et programmes aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -2011,10 +1961,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 69 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 69 -->
 
 Exposé des motifs : Depuis 2008, les mouvements de crédits liés à la fongibilité asymétrique ne se traduisent plus par des ouvertures et annulations de crédits complémentaires en loi de règlement. Les mouvements de crédits afférents à la fongibilité asymétrique sont désormais intégrés dans les mouvements de crédits de l’année (le détail de ces mouvements, ventilés entre titre de personnel et autres titres, est développé dans l’annexe « Développement des crédits ouverts et des dépenses constatées au budget général » jointe à la présente loi, conformément au 2° de l’a rticle 54 de loi organique n° 2001-692 du 1 er août 2001 relative aux lois de finances). Dès lors, les montants d’ouvertures et d’annulations complémentaires présentés en loi de règlement sont « nettés » des mouvements liés à la fongibilité asymétrique. Il est rappelé que ces mouvements consistent en une annulation sur le titre 2 (dépenses de personnel) et une ouverture sur les autres titres (autres dépenses). L’ouverture de crédits de paiement complémentaires s’explique comme suit :
 
@@ -2028,7 +1976,6 @@ Exposé des motifs : Depuis 2008, les mouvements de crédits liés à la fongibi
 La présente loi contient des données relatives aux autorisations d'engagement consommées durant l'année qui peuvent différer de celles contenues dans les rapports annuels de performance. Le montant figurant dans la loi de règlement retrace en effet le montant global des AE consommées, minoré des retraits d'engagement sur années antérieures. Les rapports annuels de performance détaillent le montant des AE consommées par action et sous-action. Or, ce niveau d'exécution n'existait pas préalablement au 1er janvier 2006. Il n'a donc par construction pas été possible d'imputer rétrospectivement ces retraits d'engagement, que ce soit par destination (action et sous action) ou par nature (titre et catégorie). Il en résulte mécaniquement un écart entre le montant global des AE consommées figurant dans la loi de règlement et le montant des AE consommées par programme, action et sous action présentées dans les rapports annuels de performance annexés à la présente loi.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 ### Article 5
 
@@ -2063,7 +2010,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2009 sont
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 71 -->
 
 Exposé des motifs : L’origine des ouvertures complémentaires par programme est détaillée ci-dessous. En ce qui concerne les budgets annexes et conformément au 5° de l’article 54 de la loi organique n° 20 01-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
@@ -2079,7 +2025,6 @@ Exposé des motifs : L’origine des ouvertures complémentaires par programme e
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 ### Article 6
 
@@ -2119,7 +2064,6 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 73 -->
 
 <!-- tableau id=p073-t128 pages=73 -->
 | Désignation des comptes spéciaux | Désignation des comptes spéciaux › Comptes de concours financiers › Accords monétaires internationaux - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
@@ -2154,7 +2098,6 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2010 sont arrêtés, au 31 décembre 2009, par missions et programmes aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -2189,7 +2132,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 75 -->
 
 <!-- tableau id=p075-t133 pages=75 -->
 | Désignation des comptes spéciaux | Désignation des comptes spéciaux › Comptes de concours financiers › Accords monétaires internationaux › - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
@@ -2224,7 +2166,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p076-t125 pages=76 -->
 | Désignation des comptes spéciaux | Désignation des comptes spéciaux › Comptes de commerce B. COMPTES À DECOUVERT | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Majorations du découvert (en euros) | Ajustements de la loi de règlement › Majorations du découvert (en euros) |
@@ -2251,7 +2192,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 77 -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2010 sont arrêtés, au 31 décembre 2009, aux sommes ci-après :
 
@@ -2313,7 +2253,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2010 à l’excepti
 - d’un solde débiteur de 5 806 682,94 € afférent au compte d’opérations monétaires « Pertes et bénéfices de change ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p078-t169 pages=78 -->
 - **Titre** : Exposé des motifs : L’origine des ouvertures complémentaires est détaillée ci-dessous.
@@ -2343,12 +2282,10 @@ Le solde débiteur relatif aux comptes de concours financiers s’élevant à 31
 - 22 548 479,37 € concernant le compte de concours financiers « Prêts et avances à des particuliers ou à des organismes privés » au titre d’admissions en non valeur et de remises gracieuses.
 
 <!-- p. 79 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 79 -->
 
 Le solde débiteur de 7 251 031,75 € concernant le compte de commerce « Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes» correspond à des pertes sur avances remboursables sous conditions. Enfin, le solde débiteur de 5 806 682,94 € concernant le compte d’opérations monétaires « Pertes et bénéfices de change » n’est pas repris en balance d’entrée 2010. Il est soldé au 31 décembre de chaque année en application de l’article 20 de la loi n°49-310 du 8 mars 1949 relative aux comptes spéciaux du Trésor. Par ailleurs, en ce qui concerne les comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1 er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe jointe à la présente loi.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 ### Article 7
 
@@ -2359,7 +2296,6 @@ Le I de l’article 128 de la loi n° 2005-1720 du 30 décembre 2005 de finances
 Exposé des motifs : Le présent article vise à créer un document de politique transversale (DPT) consacré à la justice des mineurs. Cette politique publique concerne deux populations en situation d’extrême fragilité : l’enfance en danger et l’enfance délinquante. La création de ce document à laquelle s’est engagé le ministre de la justice et des libertés répond aux recommandations de la Cour des comptes et du Comité interministériel d'audit des programmes (CIAP). La justice des mineurs constitue une politique publique transversale par nature. Elle répond non seulement à ses propres finalités, dont le cadre procède de normes suprêmes (internationales et constitutionnelles) et à l’accomplissement desquelles s’emploient des politiques nationales et territoriales, mais elle constitue également le vecteur indispensable d’autres politiques publiques transversales. Elle peut ainsi être considérée comme constitutive de la dimension judiciaire des moyens consacrés par l’État aux politiques transversales de l’inclusion sociale, de la ville, de la prévention de la délinquance, et de celles en faveur de la jeunesse, dont les objectifs sont tous étroitement liés. La création de ce DPT intervient en outre dans le contexte de la réforme de la justice pénale des mineurs et au moment où l’application de la loi relative à la protection de l’enfance appelle de la part de l’État des actions tendant à renforcer la coopération avec les départements. Cette politique transversale porte sur toute la chaîne judiciaire, du signalement à la mise en œuvre de la décision de la juridiction pour mineurs. Elle implique, en plus de la mission Justice, les programmes « Gendarmerie nationale », « Police nationale », « Action en faveur des familles vulnérables », « Enseignement scolaire public du premier degré » et « Enseignement scolaire public du second degré », qui relèvent d’autres missions et ministères. Le DPT « Justice des mineurs » permettra ainsi de mieux appréhender le périmètre des moyens mis en œuvre par l’État au service de cette politique.
 
 <!-- p. 81 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 81 -->
 
 Fait à Paris, le 26 mai 2010 François FILLON PAR LE PREMIER MINISTRE : Le Ministre du Budget, des Comptes publics
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -66,7 +65,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits Pouvoirs publics Mission 7 -->
 
 # Récapitulation des crédits
 
@@ -108,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission Récapitulation des crédits PLF 2023 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -170,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présidence de la République Pouvoirs publics Mission 9 -->
 
 # Présidence de la République
 
@@ -199,7 +195,6 @@ Si le ralentissement de l’activité en 2021 avait permis des redéploiements d
 Les leviers de performance supplémentaires mis en œuvre par les directions permettraient d’engranger au moins 0,5 M€ d’économie sur la fin d’année 2022, dont des retours sur investissements (restitution de l’emprise du 14 rue de l’Élysée à l’État propriétaire, achats de chaudières à gaz performantes et de matériels techniques évitant des locations coûteuses) ou l’évaluation de gains achats estimés à 118 k€ à mi 2022.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pouvoirs publics Mission Présidence de la République PLF 2023 -->
 
 La mise en œuvre d’un plan de performance initié en 2020 se poursuit parallèlement à un renforcement du pilotage budgétaire, qui se traduit par un suivi plus fin et réactif de l’exécution au plus près des directions métiers.
 
@@ -232,7 +227,6 @@ Cette augmentation, de l’ordre de +4,90 % (110,459 M€), s’appuie sur un
 La prise en compte des augmentations structurelles des dépenses de personnel (augmentation du point d’indice +3,5 %, nouvelle politique de rémunérations des militaires, prise en charge des mutuelles, exécution du schéma d’emploi, …) aura également un impact notable sur le premier poste de dépense de la présidence.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présidence de la République Pouvoirs publics Mission 11 -->
 
 Enfin, un recalibrage réaliste de l’enveloppe de fonctionnement restée inchangée depuis 2017 est devenu indispensable en raison de la reprise intense de l’activité ainsi que des effets notables de l’inflation. Par ailleurs, l’enveloppe des déplacements internationaux spécifique à l’activité présidentielle est fortement impactée par l’inflation internationale, particulièrement notables aux États-Unis et en Asie.
 
@@ -281,7 +275,6 @@ Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics Mission Présidence de la République PLF 2023 -->
 
 ### LES DÉPENSES
 
@@ -319,7 +312,6 @@ Ces dépenses présentées par destination se répartissent essentiellement en 
 Les dépenses de fonctionnement enregistreront une hausse de 12.61 % en CP entre 2022 et 2023. Cette augmentation s’explique par un recalibrage réaliste devenu indispensable permettant de faire face aux coûts de gestion courante. Par ailleurs, comme dans les autres administrations (et plus largement les organisations, qu’elles soient publiques ou privées), on constate une augmentation tendancielle des dépenses de fonctionnement induite en particulier par une très forte inflation pour toutes les natures de dépenses de fonctionnement (fluides, denrées alimentaires, coûts des matériaux de construction, etc.) et par l’évolution des outils numériques qui se traduit notamment par une hausse des dépenses informatiques (accroissement du nombre des licences, opérations de maintenance préventive plus nombreuses et plus coûteuses, recours plus régulier aux services support des développeurs).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présidence de la République Pouvoirs publics Mission 13 -->
 
 Le budget de fonctionnement des années précédentes avait pu être particulièrement contenu en raison du ralentissement de l’activité présidentielle dû à la crise sanitaire.
 
@@ -348,7 +340,6 @@ Cet effort d’investissement portera en particulier sur la modernisation des in
 Après le pic des exercices 2020,2021, et 2022 le niveau de dépenses prévu pour 2023 devrait être maintenu à un niveau satisfaisant pour s’inscrire dans une politique pluriannuelle d’investissements de nature à lisser le montant annuel de ces dépenses, garantir qu’il ne soit pas une variable d’ajustement et se prémunir contre toute accumulation de retard dans ce domaine.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics Mission Présidence de la République PLF 2023 -->
 
 - Les télécommunications, l’informatique, le numérique et les moyens audiovisuels de communication (2,45 M€ en AE)
 
@@ -399,7 +390,6 @@ Les crédits nécessaires à l’exécution du budget 2023 s’élèvent à 114�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Présidence de la République Pouvoirs publics Mission 15 -->
 
 Les recettes propres sont issues :
 
@@ -414,7 +404,6 @@ Sans méconnaître les aléas liés au contexte inflationniste et au contexte in
 Le montant de la dotation demandée pour le fonctionnement des services de la présidence de la République en 2023 est de 110 459 700 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pouvoirs publics Mission Assemblée nationale PLF 2023 -->
 
 # Assemblées parlementaires
 
@@ -441,7 +430,6 @@ Le budget du Sénat s’inscrit dans un cadre pluriannuel triennal, l’Assembl�
 Les produits d’exploitation dans la nomenclature budgétaire des Assemblées sont appelés «  recettes budgétaires propres » à l’Assemblée nationale et « produits budgétaires divers » au Sénat. Les budgets des Assemblées ne comprennent pas, en ressources, les prévisions de produits financiers résultant du placement de la trésorerie et des disponibilités. Le montant de ces produits figure, en revanche, dans leurs comptes de résultat, soumis à certification et publiés.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Assemblée nationale Pouvoirs publics Mission 17 -->
 
 Les nomenclatures budgétaires (contenu des différentes lignes de compte) peuvent différer de celles utilisées dans la comptabilité budgétaire de l’État et ne pas être identiques entre les deux Assemblées. Les dépenses sont présentées principalement par nature (achats, personnel…) et non par destination (les actions qu’elles permettent de mettre en œuvre). Les chiffres des emplois correspondent à des effectifs physiques, les Assemblées ne suivant pas leurs effectifs en équivalents temps plein (ETP) ou en en équivalents temps plein travaillés (ETPT) contrairement aux autres programmes compris dans le budget de l’État.
 
@@ -452,7 +440,6 @@ Dans les faits, les crédits destinés aux deux chaînes font aujourd’hui l’
 [^1]: [1] Les deux magistrats désignés sont MM. Alain Levionnois, conseiller maître et Thibault de Cacqueray, auditeur.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics Mission Assemblée nationale PLF 2023 -->
 
 ## Assemblée nationale
 
@@ -479,7 +466,6 @@ Le résultat comptable montre que, dans le même temps le produit des valeurs mo
 [^3]: [3] De fait, les comptes de l’Assemblée nationale sont in fine à l’équilibre, alors que ses dépenses budgétaires sont nettement supérieures à ses recettes budgétaires.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Assemblée nationale Pouvoirs publics Mission 19 -->
 
 ### Graphique n° 1 : Dépenses de l’Assemblée nationale en budget initial et en exécution (2012-2021)
 
@@ -523,7 +509,6 @@ Les dépenses de fonctionnement augmentent de 6,5 % par rapport au budget initi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics Mission Assemblée nationale PLF 2023 -->
 
 Source : Assemblée nationale
 
@@ -546,7 +531,6 @@ Au-delà, sur longue période, les dépenses de fonctionnement comme d’investi
 [^5]: [5] Ce fonds accompagne les députés non réélus ne retrouvant pas d’emploi.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Assemblée nationale Pouvoirs publics Mission 21 -->
 
 Le tableau ci-après donne les principaux postes du budget et leur évolution depuis 2021.
 
@@ -591,7 +575,6 @@ Compte tenu de ressources budgétaires propres s’élevant à 1,9 M€, et d�
 Le graphique ci-après présente l’évolution pluriannuelle des dépenses depuis 2012.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pouvoirs publics Mission Assemblée nationale PLF 2023 -->
 
 ### Graphique n° 2 : Évolution des dépenses de l’Assemblée nationale depuis 2012
 
@@ -616,7 +599,6 @@ Les crédits pour charges parlementaires sont prévus à 333,60 M€, en baisse
 [^6]: [6] Il est précisé que l’analyse des dépenses se situe au niveau des comptes dits à « 3 chiffres », ce qui dans le plan comptable correspond au système dit de base.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Assemblée nationale Pouvoirs publics Mission 23 -->
 
 - les frais de secrétariat des députés (122,8 M€), qui agrègent l’ensemble des dépenses de rémunération des collaborateurs parlementaires[7], ainsi que les charges afférentes (cotisations sociales, frais de formation, etc.), en baisse de 1,2 M€ (1 %). Cette baisse s’explique essentiellement par celle du montant des charges sociales, dès lors que celui-ci inclut les charges pesant sur les sommes versées aux collaborateurs en cas de licenciement pour fin de mandat, elles-mêmes en forte diminution comme indiqué ci-dessus. Ce facteur d’évolution mis à part, les dépenses liées au « crédit collaborateur » augmenteraient de 2 M€ pour atteindre 78,8 M€ (hors charges sociales), en raison notamment de l’augmentation de 3,5 % du point d’indice de la fonction publique à partir du 1er juillet 2022[8] ;
 
@@ -649,7 +631,6 @@ Il s’agit des dépenses au titre de l’indemnité parlementaire de base, de l
 [^12]: [12] Le nombre de pensionnés et ayants droit, qui était passé de 1 794 à 2 019 entre 2016 et 2017, s’est établi à 1 934 en 2020 et 1 903 en 2021. Il est estimé à 2 000 en 2022 et 1 969 en 2023.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pouvoirs publics Mission Assemblée nationale PLF 2023 -->
 
 ### L’indemnité des membres du Parlement
 
@@ -684,7 +665,6 @@ Le remboursement donne lieu à l’émission d’un mandat, qui fait l’objet d
 [^13]: [13] Les « autres charges » se composent pour l’essentiel de la DMD (qui finance leurs frais de courrier, de téléphone et de taxi, ainsi que, depuis 2021, leurs frais d’équipement téléphonique et informatique et d’impressions et de mises sous pli de documents de communication parlementaire) et de la prise en charge de leurs frais d’hébergement (qui passeraient de 2,35 M€ à 2,30 M€), dans un cadre où la dotation individuelle d’hébergement des députés est passée de 900 € à 1 200 € par mois (+33 %) en 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Assemblée nationale Pouvoirs publics Mission 25 -->
 
 ### Les charges de personnel
 
@@ -718,7 +698,6 @@ Le coût total des agents contractuels de la présidence est évalué à 1,5 M�
 [^15]: [15] Dont le plafond individuel est passé, en 2020, de 15 500 € à 17 050 € (+10 %) pour les députés nouvellement élus en 2017 et de 13 000 € à 14 300 € pour les autres députés. Il s’agit d’une enveloppe de crédits consommable sur les cinq ans de la législature, qui permet l’achat de matériel (ordinateurs, téléphones portables, tablettes etc.), la création de sites internet, ainsi que les prestations associées (formations, hébergement, maintenance) pour les députés et leurs collaborateurs. Cette revalorisation faisait suite à celle précitée du crédit collaborateur, passé de 9 618 € à 10 581 € par mois (+10 %) en 2018 et à celle précitée de la dotation d’hébergement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pouvoirs publics Mission Assemblée nationale PLF 2023 -->
 
 Les charges sociales et diverses auxquelles se rattachent la subvention et les contributions de l’Assemblée au fonds de sécurité sociale des personnels et à la Caisse de retraites des personnels, diverses prestations directes (allocation décès, arrérages de pension des retraités de l’Union française, etc.), ainsi que les charges de recrutement et de formation professionnelle du personnel, s’établiraient à 65,8 M€, en hausse de 6,7 % par rapport à la prévision pour 2022 (61,6 M€).
 
@@ -761,7 +740,6 @@ Cette hausse résulte pour une large part des services extérieurs qui augmenten
 [^19]: [19] Ces montants cumulent la part patronale de la contribution employeur et la subvention d’équilibre versées.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Assemblée nationale Pouvoirs publics Mission 27 -->
 
 Les charges de prestations extérieures liées à la gestion immobilière de l’Assemblée nationale sont estimées à 17,82 M€ en 2023 contre 16,55 M€ en 2022 (+7,6 %). L’évolution des dépenses d’entretien et de réparation[20]
 
@@ -790,7 +768,6 @@ Les impôts et taxes[24], d’un montant de 4,7 M€, progressent de 3,4 %, so
 [^24]: [24] Il s’agit principalement du versement mobilité dû au syndicat des transports d’Île-de-France (3,5 M€) et des impôts locaux (1,1 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pouvoirs publics Mission Assemblée nationale PLF 2023 -->
 
 #### Les dépenses d’investissement
 
@@ -834,7 +811,6 @@ Les investissements relatifs aux systèmes d’information passent de 12,44 M�
 Celle-ci est la conséquence de la disparition en 2023 des dépenses exceptionnelles de 2022 liées au renouvellement de l’Assemblée nationale (acquisition de matériels informatiques pour équiper les députés de la XVI e législature d’ordinateurs portables et de tablettes à hauteur de 3,21 M€ et achat des logiciels et licences nécessaires pour 1,23 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Assemblée nationale Pouvoirs publics Mission 29 -->
 
 En 2023, les principales opérations prévues, qui peuvent combiner des dépenses de logiciels et de matériels, sont :
 
@@ -869,7 +845,6 @@ Par ailleurs, il convient de rappeler que la définition du solde budgétaire ut
 [^26]: [26] Cette opération de rénovation, la plus importante en montant durant la XVe législature, présente désormais un coût total prévisionnel de 29,55 M€, contre une estimation initiale, fin 2017, de 21,58 M€, soit une hausse de 36,9 %. La mise en service de cet immeuble acquis auprès de l’État, en 2016, pour 63 M€ présentera un coût total de l’ordre de 92,6 M€ pour l’Assemblée nationale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pouvoirs publics Mission Assemblée nationale PLF 2023 -->
 
 <!-- tableau id=p030-t154 pages=30 -->
 - **Titre** : Tableau n° 4 : Passage des données budgétaires au résultat comptable (2018-2021)
@@ -916,7 +891,6 @@ Si d’importants efforts d’économies ont été accomplis ces dernières ann�
 [^29]: [29] Sa valeur liquidative au 30 juin 2022 était de 252,8 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Assemblée nationale Pouvoirs publics Mission 31 -->
 
 Dans ces conditions, les prévisions de dépenses contenues dans le budget pour 2023, en baisse par rapport à 2022 (année particulière du fait du renouvellement de l’Assemblée) mais en hausse par rapport à 2021, dernier exercice comparable, ont conduit l’Assemblée nationale à demander une hausse de la contribution de l’État à ses dépenses de 51,3 M€, intégrant de fait le montant de la contribution exceptionnelle de 34,6 M€ accordée en 2022 et permettant de limiter à 26,7 M€ le prélèvement sur ses disponibilités en 2023.
 
@@ -931,7 +905,6 @@ De même, il conviendrait de tenir compte du taux d’exécution des charges de 
 [^30]: [30] Représentant désormais un peu plus du cinquième des dépenses de l’Assemblée nationale, ce poids accru est un enjeu de premier ordre pour celle-ci, car, contrairement au Sénat où les caisses de retraite ne sont pas dans le périmètre budgétaire et sont adossées à des réserves, les charges de retraite font partie intégrante de son budget.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pouvoirs publics Mission Sénat PLF 2023 -->
 
 ## Sénat
 
@@ -968,7 +941,6 @@ Les dépenses d’investissement s’inscrivent dans un cycle exceptionnel de tr
 Les principaux chantiers de 2021 ont porté, notamment, sur la restructuration des immeubles des 26-36 rue de Vaugirard (5,25 M€), l’équipement de moyens permanents de captation audiovisuelle des neuf salles de commissions et délégations (0,90 M€), la rénovation de la fontaine Médicis (0,85 M€), la rénovation des grilles du Jardin (0,92 M€).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Sénat Pouvoirs publics Mission 33 -->
 
 <!-- tableau id=p033-t154 pages=33 -->
 - **Titre** : Évolution des dépenses constatées du Sénat (ensemble des trois actions)
@@ -999,7 +971,6 @@ Pour financer le solde des dépenses non couvertes par la dotation de l’État,
 [^1]: [1] Qui n’est jamais budgété, au vu de son caractère essentiellement aléatoire.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pouvoirs publics Mission Sénat PLF 2023 -->
 
 ### Dépenses du Sénat (ensemble des trois actions) en budget initial et en exécution
 
@@ -1024,7 +995,6 @@ Le prélèvement sur disponibilités prévu serait en diminution (17,84 M€ in
 Si les dépenses de fonctionnement prévues sont exécutées conformément au budget réparti, le programme d’investissements sera financé pour 28,98 % par la dotation et pour le solde par les produits et le prélèvement sur disponibilités.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Sénat Pouvoirs publics Mission 35 -->
 
 L’augmentation du point d’indice de la fonction publique au 1er juillet 2022 augmentera les dépenses de fonctionnement de 2022 de 4,1 M€. En sens inverse, les difficultés d’approvisionnement seront un facteur de sous-exécution de certaines dépenses, en particulier des investissements.
 
@@ -1055,7 +1025,6 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblé
 [^3]: [3] Le coût total de l’opération est désormais évalué à 55,18 M€, en raison de l’augmentation de l’annuité 2023, qui passerait de 3,25 M€ à 6,43 M€ (+3,18 M€, dont 1,3 M€ imputable à l’inflation).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pouvoirs publics Mission Sénat PLF 2023 -->
 
 ### Dépenses inscrites aux budgets 2022 et 2023 pour les trois actions[4]
 
@@ -1078,7 +1047,6 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblé
 [^5]: [5] La remarque de la note précédente s’applique également aux ressources.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Sénat Pouvoirs publics Mission 37 -->
 
 ### Évolution du budget depuis 2012 (ensemble des trois actions)[6]
 
@@ -1089,7 +1057,6 @@ Les crédits alloués pour 2023 pour l’ensemble des trois actions regroupées 
 [^6]: [6] Dans le graphique, les budgets 2012 à 2022 sont les budgets répartis, le budget 2023 est le budget initial.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pouvoirs publics Mission Sénat PLF 2023 -->
 
 ### SÉNAT (ACTION N° 1)
 
@@ -1112,7 +1079,6 @@ Les deux principaux postes de la section de fonctionnement sont les dépenses li
 Outre les indemnités versées aux Sénateurs, ces dépenses au titre des 348 Sénateurs comprennent les charges de sécurité sociale et de retraite et les aides à l’exercice du mandat parlementaire. Le total des crédits liés au mandat parlementaire augmente de 7,46 %.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Sénat Pouvoirs publics Mission 39 -->
 
 ### Dépenses liées au mandat parlementaire
 
@@ -1141,7 +1107,6 @@ Les principales dépenses sont la dotation versée à l’association pour la ge
 [^8]: [8] Pour mémoire, les régimes de retraites du Sénat, qui se caractérisent par un système mixte entre répartition et capitalisation, équilibrent leurs charges à court, moyen et long termes sans solliciter de subvention de la part de l’État. Les actifs financiers qui viennent en couverture des engagements de retraite et avantages similaires sont par nature distincts des disponibilités du Sénat.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pouvoirs publics Mission Sénat PLF 2023 -->
 
 <!-- tableau id=p040-t132 pages=40 -->
 - **Titre** : Contribution à l’évolution des aides à l’exercice du mandat parlementaire
@@ -1196,7 +1161,6 @@ Le montant prévu pour l’avance spécifique informatique connaît une forte au
 Cette forte hausse, qui n’est pas synonyme d’une augmentation du montant perçu par les Sénateurs sur la durée de leur mandat, s’explique par la conjonction du renouvellement sénatorial de 2023 et de la réforme du calendrier de versement de cette avance pour les Sénateurs élus à partir du 1er octobre 2021[9].
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Sénat Pouvoirs publics Mission 41 -->
 
 ### Les autres avances
 
@@ -1237,7 +1201,6 @@ Dans le budget prévisionnel pour 2023, le total des comptes 61 et 62 atteint 36
 [^11]: [11] Et qui seront accrues en 2023 du fait de la mise en service de trois nouvelles régies de production télévisuelle.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pouvoirs publics Mission Sénat PLF 2023 -->
 
 ### 1.2. Les dépenses d’investissement
 
@@ -1266,7 +1229,6 @@ Le montant de la dotation de l’État de 2022, de 327,23 M€, et les produits
 [^12]: [12] Les montants indiqués ci-après correspondent au coût total en 2023, et non aux seules dépenses d’investissement.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Sénat Pouvoirs publics Mission 43 -->
 
 ### JARDIN DU LUXEMBOURG (ACTION N° 2)
 
@@ -1291,7 +1253,6 @@ Les dépenses de fonctionnement s’élèvent à 12,04 M€ (+1,00 M€, soit 
 Le montant des produits attendus est stable par rapport à 2022, pour s’établir à 646 500 €. Il comprend les produits des prises de vue dans le Jardin, les redevances versées par les exploitants titulaires de concessions dans le Jardin du Luxembourg, ainsi que des recettes attendues au titre des défilés à l’Orangerie Férou et des expositions photographiques sur les grilles du Jardin. Le solde est couvert par un prélèvement sur disponibilités.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pouvoirs publics Mission Sénat PLF 2023 -->
 
 ### MUSÉE DU LUXEMBOURG (ACTION N° 3)
 
@@ -1324,7 +1285,6 @@ De 2012 à 2021, le montant de la dotation versée par l’État au Sénat pour 
 L’article 3 du règlement budgétaire et comptable du Sénat prévoit qu’avant le 30 mai de chaque année, « les Questeurs présentent devant le Bureau du Sénat les orientations budgétaires, qui donnent lieu à un débat  ». Lors de ce débat d’orientation budgétaire, qui s’est tenu le 18 mai 2022, il était prévu de reconduire le montant de la dotation à son niveau de 2022, ce qui représentait, dans un scénario de reprise de l’inflation, une diminution d’autant de l’effort demandé aux contribuables.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Sénat Pouvoirs publics Mission 45 -->
 
 Toutefois, la forte accélération de l’inflation observée, conjuguée à une augmentation de la valeur du point d’indice de 3,5 %, ne permettent plus de maintenir en 2023 la dotation à un niveau inchangé par rapport à 2022.
 
@@ -1345,7 +1305,6 @@ Le budget 2023 prévoit d’importantes dépenses d’honoraires préparatoires 
 ### Budget du Sénat, du Jardin et du Musée – projection triennale 2023-2025
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pouvoirs publics Mission Sénat PLF 2023 -->
 
 ### CONCLUSION
 
@@ -1364,7 +1323,6 @@ L’exercice de projection pluriannuelle repose sur la poursuite du programme d�
 Comme le rapport de la commission commune de l’an passé le rappelait, l’établissement d’une analyse budgétaire fonctionnelle sous la forme d’une action spécifique permettant d’identifier les travaux relevant de la mission d’entretien patrimonial confié au Sénat par la Nation permettrait de mieux appréhender les besoins de financement nouveaux suscités par cet entretien. Pour les années à venir, l’évolution de la dotation pourrait être évaluée en fonction du double impératif d’entretien du Palais du Luxembourg et de la nécessité de maintenir les disponibilités à un niveau prudentiel adapté.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 La Chaîne parlementaire Pouvoirs publics Mission 47 -->
 
 ## La Chaîne parlementaire
 
@@ -1385,7 +1343,6 @@ Selon les informations communiquées par la société, les dépenses à financer
 Après un exercice attendu en déficit en 2022 (-0,81 M€), le résultat de l’exercice 2023 est attendu moins fortement négatif (-0,33 M€), les reports des résultats positifs antérieurs comblant ce déficit. Cette prévision, qui conduit LCP-AN à utiliser une nouvelle fois son « report à nouveau »[44] en 2022 et 2023, continue de poser la question des modalités de la restauration de ses équilibres financiers. En effet, dans un contexte de stabilité globale des recettes issues de la dotation de l’État et de la faiblesse structurelles des ressources propres, toute nouvelle dépense de fonctionnement ou d’investissement, en l’absence de la recherche de synergies avec Public Sénat, ne peut reposer que sur une contraction d’un autre poste de dépense.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pouvoirs publics Mission La Chaîne parlementaire PLF 2023 -->
 
 Les dépenses de LCP-AN se répartissent comme indiqué dans le tableau ci-après[45].
 
@@ -1406,7 +1363,6 @@ Les ressources propres de la chaîne se situeraient à 0,48 M€, en forte augm
 [^45]: [45] Depuis 2020, à la différence des exercices antérieurs, le budget de LCP-AN est présenté selon une nomenclature nouvelle proche de celle d’une comptabilité d’entreprise.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 La Chaîne parlementaire Pouvoirs publics Mission 49 -->
 
 ### ACTION N° 2 : LA CHAÎNE PARLEMENTAIRE - PUBLIC SÉNAT
 
@@ -1445,7 +1401,6 @@ Le budget d’investissement, stable par rapport à 2022, s’établit à 530 0
 - le renouvellement du parc de caméras des journalistes reporteurs d’images.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pouvoirs publics Mission La Chaîne parlementaire PLF 2023 -->
 
 ### ENSEMBLE DES BUDGETS DU PARLEMENT
 
@@ -1471,7 +1426,6 @@ Le tableau suivant récapitule les crédits demandés pour 2023 par l’Assembl�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Conseil constitutionnel Pouvoirs publics Mission 51 -->
 
 # Conseil constitutionnel
 
@@ -1514,7 +1468,6 @@ Les dépenses d’investissement correspondent en particulier à des investissem
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pouvoirs publics Mission Cour de justice de la République PLF 2023 -->
 
 # Cour de justice de la République
 
@@ -1556,7 +1509,6 @@ La somme de 135 000 € est demandée pour l’exercice 2023, le nombre de fon
 Le nouveau gardien, ancien membre de la gendarmerie nationale a pris ses fonctions le 15 janvier 2022. Le nettoyage qui était effectué par la précédente gardienne est à présent réalisé par une entreprise extérieure.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Cour de justice de la République Pouvoirs publics Mission 53 -->
 
 Suite à l’audit de sûreté réalisé fin 2021 par les services de la Préfecture de police de Paris, des travaux de sécurisation du site ont été effectués, notamment par la pose de vitres pare-balles au rez-de-chaussée.
 
@@ -1609,7 +1561,6 @@ Des travaux d’aménagement devront être envisagés avant que ces locaux puiss
 Le contrat de bail prévoit la possibilité de dénoncer la location à tout moment en respectant un préavis de 9 mois. Dans l’hypothèse du déménagement ou de la suppression de la Cour de justice de République, ce délai devra être respecté.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pouvoirs publics Mission Cour de justice de la République PLF 2023 -->
 
 Ce délai de six mois permettra, le cas échéant, de procéder à toutes les formalités d’ordre technique afférentes à ce déménagement ou à cette suppression :
 

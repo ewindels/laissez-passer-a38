@@ -139,7 +139,6 @@ _______________________________
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: Projet de loi de finances 9 -->
 
 ### ARTICLE 2 : Prorogation de la contribution différentielle sur les hauts revenus
 
@@ -182,7 +181,6 @@ II. – L’article 10 de la loi n° 2025-127 du 14 février 2025 de finances po
 III. – Le I et le 1° du II sont applicables à l’imposition des revenus de l’année 2026.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances -->
 
 ## Évaluation préalable de l’article
 
@@ -221,7 +219,6 @@ Par ailleurs, pour tenir compte de la situation conjugale des contribuables, le 
 Des modalités spécifiques de prise en compte des revenus exceptionnels sont prévues, tant pour l’appréciation du seuil d’entrée dans le dispositif que pour le calcul de la contribution. Les revenus qui peuvent être définis comme exceptionnels par leur nature et par leur montant, sont pris en compte pour un quart de ce montant dans le revenu utilisé pour apprécier le seuil d’entrée dans la contribution différentielle et pour son assiette imposable. L’IR se rapportant à ces revenus exceptionnels, pris en compte pour le calcul de la contribution, est également retenu pour le quart de son montant. Pour l’appréciation de la condition relative au montant, et en cas de modification de la situation de famille du contribuable au cours de l’année d’imposition ou des deux années précédentes, les règles prévues au 2 du II de l’article 223 sexies du CGI sont applicables en retenant, pour chaque année, le revenu de référence mentionné au II de l’article 224 du CGI.
 
 <!-- p. 11 -->
-<!-- entete-page: Projet de loi de finances 11 -->
 
 Compte tenu des objectifs poursuivis, les avantages fiscaux destinés aux entreprises quoique logés, pour les entreprises individuelles, à l’IR, font l’objet d’un traitement particulier de sorte que la contribution différentielle, qui vise les particuliers et non les entreprises, fussent-elles individuelles, n’ait pas pour effet de les remettre en cause.
 
@@ -256,7 +253,6 @@ L’article 34 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectific
 Cet article tire les conséquences de la décision du Conseil constitutionnel n° 2016-538 QPC du 22 avril 2016 sur les régimes de report d’imposition en précisant les modalités de détermination et d’imposition des plus-values pour lesquelles le report d’imposition expire. Les plus-values d’apport placées en report d’imposition obligatoire (en application de l’article 150-0 B ter du CGI) doivent être imposées, au titre de l’année d’expiration du report, selon le taux d’imposition (à l’IR, à la CEHR et aux prélèvements sociaux) qui leur aurait été appliqué si elles avaient été imposées au titre de l’année de réalisation de l’opération d’apport. Les modalités de calcul de la CEHR, concernant ces plus-values, sont prévues au b du 2 ter de l’article 200 A du CGI.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -303,7 +299,6 @@ La mesure proposée affecte les ressources de l’État et se rattache donc à l
 Modification de l’article 224 du CGI ainsi que de l’article 10 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
 <!-- p. 13 -->
-<!-- entete-page: Projet de loi de finances 13 -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -360,7 +355,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances -->
 
 #### 4.1.5. Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -423,7 +417,6 @@ Les dispositions proposées ne requièrent pas la mise en œuvre d’autres moye
 Il s’agit d’une mesure applicable à l’imposition des revenus de l’année 2026.
 
 <!-- p. 15 -->
-<!-- entete-page: Projet de loi de finances 15 -->
 
 ### ARTICLE 3 : Instauration d'une taxe sur le patrimoine financier des holdings patrimoniales
 
@@ -470,7 +463,6 @@ I. – Le code général des impôts est ainsi modifié :
 « 2° Des intérêts, des produits des obligations, des créances, des dépôts et des cautionnements ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances -->
 
 « 3° Des redevances de cession ou de concession de licences d’exploitation, de brevets d’invention, de marques de fabrique, procédés ou formules de fabrication et autres droits analogues ;
 
@@ -511,7 +503,6 @@ I. – Le code général des impôts est ainsi modifié :
 « - une personne physique mentionnée au 2° du A du I du présent article qui exerce son activité dans les conditions prévues au I de l’article 975 ;
 
 <!-- p. 17 -->
-<!-- entete-page: Projet de loi de finances 17 -->
 
 « - une société dans laquelle une personne physique mentionnée au 2° du A du I du présent article exerce son activité dans les conditions prévues aux II à IV de l’article 975, dans les limites prévues au VI du même article.
 
@@ -554,7 +545,6 @@ I. – Le code général des impôts est ainsi modifié :
 « a) la valeur vénale de toute participation directe de la société dans une filiale dont le siège est établi en France ou hors de France, que la société contrôle directement ou indirectement dans les conditions mentionnées au 1 du B du présent III, dont les titres ne sont pas admis aux négociations sur un marché réglementé ou sur un système multilatéral de négociation et qui, à la date de clôture du dernier exercice de cette filiale, répond aux conditions prévues aux 1° et 3° du A du I ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances -->
 
 « b) la valeur vénale de toute participation directe de la société dans une société fille dont le siège est établi en France ou hors de France, dès lors que cette société fille intervient dans une chaîne de détention contribuant à ce que la société détienne, dans une filiale répondant aux conditions du a du présent 3, une participation de contrôle au sens du 1 du B du présent III. La valeur vénale mentionnée au présent b est plafonnée soit à la valeur vénale la plus faible de chacune des participations dans une société interposée à travers lesquelles la société détient indirectement une participation de contrôle dans ladite filiale soit, si elle est inférieure, à la valeur vénale de la participation directe dans cette filiale comprise dans cette chaîne de détention ;
 
@@ -589,7 +579,6 @@ I. – Le code général des impôts est ainsi modifié :
 « Le contrôle, au sens du premier alinéa du présent 1, peut être exercé à travers une détention indirecte, définie comme la détention des droits financiers ou droits de vote par l’intermédiaire d’une chaîne de droits financiers ou de droits de vote. Le pourcentage des droits financiers ou droits de vote est apprécié en multipliant entre eux les taux de détention desdits droits financiers ou des droits de vote successifs. Chaque société comprise dans la chaîne de détention est néanmoins regardée comme contrôlée lorsqu’un ou plusieurs de ses associés eux-mêmes contrôlés au sens de l’alinéa précédent la contrôlent au sens de ce même alinéa.
 
 <!-- p. 19 -->
-<!-- entete-page: Projet de loi de finances 19 -->
 
 « Pour l’appréciation du contrôle, la société est réputée constituer une seule personne avec la personne physique mentionnée au 2° du A du I au sens du 1 du B du même I, et avec les sociétés contrôlées au sens du présent 1 par cette personne physique. Il est fait masse des droits financiers ou des droits de vote que ces sociétés et cette personne physique détiennent directement ou indirectement.
 
@@ -634,7 +623,6 @@ I. – Le code général des impôts est ainsi modifié :
 « 2° Lorsqu’elle est due par les personnes physiques mentionnées au 2 du IV, sur la déclaration annuelle prévue à l’article 170 déposée au cours de l’année suivant celle de la clôture de l’exercice au titre duquel la taxe est due. Ces personnes indiquent la valeur des éléments mentionnés au A du III, les taux de participation directs et indirects qu’elles détiennent seules ou conjointement dans les conditions mentionnées au 2° du A du I et au 1 du B du I, et les valeurs de ces participations.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances -->
 
 « VII. – La taxe est recouvrée selon les mêmes règles et sous les mêmes sûretés, privilèges, garanties et sanctions :
 
@@ -671,7 +659,6 @@ Or, une baisse du taux moyen d’imposition au sein des revenus des 0,1 % les pl
 De fait, les sociétés holdings patrimoniales ne sont pas soumises à une imposition sur le patrimoine qui permettrait d’appréhender la valeur des actifs non affectés à une activité opérationnelle, tels que des immeubles, des biens meubles corporels ou des disponibilités non destinées au financement de cette activité. En effet, les revenus de ces biens sont imposés au taux fixe de 25 % de l’impôt sur les sociétés (IS) (voire 15 % sur la fraction de bénéfice n’excédant pas 42 500 € pour les petites et moyennes entreprises), et non au barème progressif de l’impôt sur le revenu.
 
 <!-- p. 21 -->
-<!-- entete-page: Projet de loi de finances 21 -->
 
 Or, ce type de structuration patrimoniale concerne en priorité les plus fortunés, à savoir les 4 000 ménages concernés par une perte de progressivité de l’imposition du revenu au regard de la réalité des sommes qu’ils ont à leur disposition. En effet, la quasi-intégralité des 75 ménages les plus riches détiennent une société de ce type, contre une minorité de ceux sous le seuil des 1 % les plus riches[2].
 
@@ -708,7 +695,6 @@ Cette mesure poursuit un objectif de rendement en taxant la valeur vénale de ce
 Elle vise donc à assurer une juste contribution et à répondre au décalage d’imposition observé pour les plus fortunés, pointant le rôle de l’interposition de holdings patrimoniales. C’est ce que confirment différentes études[3].
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances -->
 
 [3 Gabriel Zucman et al. « How much tax do US billionaires pay », NBER working paper series, août 2025 : « En Europe, l’impôt sur le revenu payé par les milliardaires est encore plus faible qu’aux États-Unis. Comme montré par Ring et al. (2025), cela peut s’expliquer par l’utilisation à grande échelle de sociétés holdings patrimoniales, qui permettent aux ultra-riches en Europe d’échapper à l’impôt sur le revenu, une technique fortement combattue aux États-Unis depuis les années 1930 ». ]
 
@@ -739,7 +725,6 @@ Une imposition analogue, assise non pas sur le patrimoine financier détenu par 
 Sous des formes voisines, cette solution d’une imposition des holdings patrimoniales a été mise en œuvre de longue date par d’autres États. Au sein de l’Union européenne, le régime irlandais des « close companies » prévoit une surtaxe à la charge des sociétés irlandaises contrôlées par un maximum de cinq personnes physiques ou contrôlées par leurs dirigeants, et à la charge des sociétés dont 50 % des distributions reviennent directement ou indirectement à cinq personnes au maximum. La surtaxe s’applique aux revenus passifs non distribués dans les dix-huit mois suivant la fin de l’exercice comptable, ce qui constitue là aussi une assiette bien plus étroite, avec un taux de 20 %.
 
 <!-- p. 23 -->
-<!-- entete-page: Projet de loi de finances 23 -->
 
 Malgré une différence notable avec les précédents précités en ce qu’il ne décourage pas la création de holdings patrimoniales, le régime luxembourgeois des sociétés de gestion de patrimoine familial (SPF) peut également être mentionné. Ce régime prévoit une « taxe d’abonnement » assise sur le capital libéré, les primes d’émission, et une partie des dettes qui excède l’octuple du capital libéré et des primes d’émission, de manière à éviter qu’une sous-capitalisation réduise la taxe. Peuvent se placer sous ce régime les sociétés constituées sous certaines formes (SA ou SARL, ou SCA, ou société coopérative organisée sous forme de SA), ayant pour objet exclusif l’acquisition, la détention, la gestion et la réalisation d’actifs financiers et qui réservent leurs actions ou parts (qui ne peuvent pas être cotées) à des personnes physiques agissant dans le cadre de la gestion de leur patrimoine privé (ou à une entité patrimoniale agissant exclusivement dans l’intérêt du patrimoine privé d’une ou plusieurs personnes physiques, ou à un intermédiaire agissant pour le compte des deux catégories d’investisseurs précités).
 
@@ -778,7 +763,6 @@ Il est proposé d’appliquer la présente taxe au titre des exercices clos à c
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances -->
 
 <!-- tableau id=p024-t132 pages=24 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer
@@ -829,7 +813,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 25 -->
-<!-- entete-page: Projet de loi de finances 25 -->
 
 #### 4.1.7. Incidences sur la jeunesse
 
@@ -866,7 +849,6 @@ La mesure proposée ne nécessite aucune consultation obligatoire.
 Les associations représentatives des entreprises ont été consultées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -883,7 +865,6 @@ Une annexe à la déclaration de résultat devra être créée, pour détailler 
 La disposition proposée est d’application pérenne.
 
 <!-- p. 27 -->
-<!-- entete-page: Projet de loi de finances 27 -->
 
 ### ARTICLE 4 : Prorogation en 2026 avec division par deux des taux de la contribution exceptionnelle sur les bénéfices des grandes entreprises
 
@@ -924,7 +905,6 @@ Afin de contribuer à l’effort d’assainissement des comptes publics en déga
 L’article 48 de la loi de finances n° 2025-127 du 14 février 2025 de finances pour 2025 a instauré une contribution exceptionnelle sur les bénéfices des grandes entreprises d’un an, pour le premier exercice clos à compter du 31 décembre 2025.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances -->
 
 Sont redevables de cette contribution, les redevables de l’impôt sur les sociétés mentionnés à l’article 205 du CGI qui réalisent un chiffre d’affaires supérieur ou égal à 1 Md€ au titre de l’exercice au titre duquel la contribution est due ou au titre de l’exercice précédent.
 
@@ -955,7 +935,6 @@ Par ailleurs, l’article 235 ter ZC met à la charge des sociétés qui réalis
 L’article 145 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques a ajouté à la liste des participations non prises en compte pour la détermination de ce pourcentage de 75 % celles des sociétés de libre partenariat.
 
 <!-- p. 29 -->
-<!-- entete-page: Projet de loi de finances 29 -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -998,7 +977,6 @@ En outre, le 2° du I de l’article 34 de la loi organique n° 2001-692 du 1er 
 La mesure proposée se rattache donc à la première partie de la loi de finances.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances -->
 
 ### 3.2. Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -1055,7 +1033,6 @@ La contribution exceptionnelle ne concernera que les plus grandes entreprises.
 Sans objet.
 
 <!-- p. 31 -->
-<!-- entete-page: Projet de loi de finances 31 -->
 
 #### 4.1.4. Incidences sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -1112,7 +1089,6 @@ Les dispositions proposées ne requièrent pas la mise en œuvre d’autres moye
 La mesure proroge d’une année la contribution exceptionnelle sur les bénéfices des grandes entreprises qui s’appliquera donc au titre des deux premiers exercices clos à compter du 31 décembre 2025.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances -->
 
 ### ARTICLE 5 : Diverses suppressions et rationalisations de dépenses fiscales
 
@@ -1181,7 +1157,6 @@ II. – Le code des impositions sur les biens et services est ainsi modifié :
 1° Au tableau du second alinéa de l’article L. 312-79 :
 
 <!-- p. 33 -->
-<!-- entete-page: Projet de loi de finances 33 -->
 
 a) La troisième ligne est supprimée ;
 
@@ -1222,7 +1197,6 @@ L’évaluation des voies et moyens tome II annexée dénombre 474 dépenses fis
 Les dépenses fiscales correspondent à des écarts à la norme. Les dépenses fiscales peuvent déroger de la norme par un calcul d’assiette différent (abattements, exonérations, suramortissements ou amortissements accélérés…), des taux ou tarifs différents, un mélange des deux (mécanisme du quotient pour l’imposition des revenus exceptionnels à l’impôt sur le revenu par exemple). Il peut également s’agir de réductions d’impôts, de crédits d’impôts voire d’exonérations d’impôt.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -1271,7 +1245,6 @@ Sans objet.
 L’article, qui ne vise pas à transposer en droit français des normes juridiques européennes, est compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 35 -->
-<!-- entete-page: Projet de loi de finances 35 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -1334,7 +1307,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -1374,7 +1346,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances -->
 
 <!-- tableau id=p038-t383 pages=38 -->
 - **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en milliards d’euros.
@@ -1409,7 +1380,6 @@ La modification des tarifs particuliers d’accise sur certains biocarburants de
 Sans objet.
 
 <!-- p. 39 -->
-<!-- entete-page: Projet de loi de finances 39 -->
 
 ### 5.2. Consultations facultatives
 
@@ -1430,7 +1400,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances -->
 
 ### ARTICLE 6 : Création d'un abattement forfaitaire en faveur des personnes retraitées
 
@@ -1483,7 +1452,6 @@ Cet abattement de 10 %, qui s’applique sur le montant brut des pensions ou ret
 - être inférieur à un minimum qui s’applique au montant brut des pensions ou retraites perçues par chaque retraité ou pensionné membre du foyer fiscal et qui ne peut excéder le montant brut des pensions et retraites (ce minimum ne peut donc avoir pour effet de créer un déficit). Pour l’imposition des revenus de l’année 2024, ce minimum est fixé à 450 € ;
 
 <!-- p. 41 -->
-<!-- entete-page: Projet de loi de finances 41 -->
 
 - excéder un plafond qui s’applique au montant total des pensions et retraites perçues par l’ensemble des membres du foyer fiscal. Ce plafond s’apprécie donc par rapport à la somme des abattements de 10 %, éventuellement portés au minimum, calculés, pour chaque titulaire, sur l’ensemble des pensions et retraites qu’il a perçues. Pour l’imposition des revenus de l’année 2024, ce plafond est fixé à 4 399 €.
 
@@ -1526,7 +1494,6 @@ Par ailleurs, en se superposant à d’autres dispositifs spécifiques aux perso
 En ce qui concerne plus particulièrement l’abattement de 10 % sur les pensions de retraite, les motifs ayant présidé à son instauration en 1978 sont aujourd’hui discutés. D’une part, la pression fiscale perçue comme particulièrement haute l’année suivant la liquidation de la retraite est aujourd’hui tempérée par l’existence du prélèvement à la source.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances -->
 
 D’autre part, ce dispositif participait d’un soutien à la situation économique des personnes âgées, perçue comme plus difficile que celle des personnes en activité, alors que la situation a entretemps évolué.
 
@@ -1565,7 +1532,6 @@ En revanche, les retraités percevant, en plus de leurs pensions de retraite, de
 L’option 3 est retenue car elle constitue une option intermédiaire entre les options 1 et 2, et permet, dans le cadre du redressement des comptes publics, de répondre à l’objectif poursuivi de rationalisation des avantages fiscaux dont bénéficient les personnes âgées, tout en faisant peser prioritairement les effets de la réforme sur les plus aisés.
 
 <!-- p. 43 -->
-<!-- entete-page: Projet de loi de finances 43 -->
 
 ### 3. Dispositif juridique
 
@@ -1616,7 +1582,6 @@ La mesure s’appliquera à compter de l’imposition des revenus de l’année 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -1673,7 +1638,6 @@ Cette mesure n’a pas d’incidence sur l’emploi public et la charge administ
 Le chiffrage a été réalisé à partir des revenus 2022. Sur la base d’un échantillon représentatif de 500 000 déclarations d’IR de 2023 et, majoritairement, de 2024 vieillis 2025, le rendement pourrait atteindre 2 Md€.
 
 <!-- p. 45 -->
-<!-- entete-page: Projet de loi de finances 45 -->
 
 ### 5. Consultations menées
 
@@ -1700,7 +1664,6 @@ Les dispositions proposées ne requièrent pas la mise en œuvre d’autres moye
 La disposition proposée est d’application pérenne.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances -->
 
 ### ARTICLE 7 : Réforme du régime d'aide fiscale à l'investissement productif outre-mer
 
@@ -1745,7 +1708,6 @@ e) Les deux derniers alinéas sont ainsi rédigés :
 « Lorsque la réduction d’impôt mentionnée au présent I est acquise dans les conditions prévues au vingt-sixième alinéa et que la fraction de la réduction d’impôt rétrocédée à l’entreprise locataire est de 56 %, les taux de 27,25 % et 34,9 % mentionnés au dix-septième alinéa sont, respectivement, portés à 33,12 % et 41,95 % et le taux de 42,55 % mentionné à la sixième phrase du même alinéa est porté à 41,95 % et 50,77 %. Dans les mêmes conditions, les taux de 42,55 et 35,9 % mentionnés au dix-huitième alinéa sont portés à 50,77 et 41,95 %. » ;
 
 <!-- p. 47 -->
-<!-- entete-page: Projet de loi de finances 47 -->
 
 2° A la deuxième phrase du dernier alinéa du I ter, le taux : « 38 % » est remplacé par le taux : « 27 % » ;
 
@@ -1786,7 +1748,6 @@ e) La dernière phrase des neuvième et vingt-et-unième alinéas est complété
 2° Au II :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances -->
 
 a) A la première phrase du premier alinéa, les mots : « au montant » sont remplacés par les mots : « à 89 % du montant » ;
 
@@ -1839,7 +1800,6 @@ b) Le B est ainsi rédigé :
 « B. – 1. La réduction d’impôt prévue au A du présent I s’applique également aux travaux de rénovation et de réhabilitation d’hôtel, de résidence de tourisme et de village de vacances classés et aux travaux de réhabilitation lourde d’immeubles autres que ceux à usage d’habitation lorsque ces travaux constituent des éléments de l’actif immobilisé. Pour les constructions, les travaux de rénovation ou de réhabilitation d’hôtel, de résidence de tourisme et de village de vacances classés, une fraction, définie par décret, au moins égale à 5 % du prix de revient de ces investissements, portés à la connaissance du ministre chargé du budget dans les cas prévus au VI, doit correspondre à des dépenses supportées au titre de l’acquisition d’équipements de production d’énergie renouvelable, d’appareils utilisant une source d’énergie renouvelable, de matériaux d’isolation ou d’équipements concourant à la gestion durable du cycle de l’eau. Un arrêté conjoint des ministres chargés du budget, de l’écologie, de l’énergie, du développement durable et de l’outre-mer fixe la nature des dépenses d’équipements concernées.
 
 <!-- p. 49 -->
-<!-- entete-page: Projet de loi de finances 49 -->
 
 « 2. La réduction d’impôt prévue au A du présent I s’applique aux investissements consistant en l’acquisition de véhicules relevant des catégories M2, M3, N2 et N3 au sens de l’article R. 311-1 du code de la route, dans sa rédaction en vigueur au 4 juin 2025, respectant des niveaux d’émissions de polluants atmosphériques définis par décret. » ;
 
@@ -1884,7 +1844,6 @@ a) Lorsqu’ils portent sur des acquisitions de biens meubles corporels qui font
 b) Lorsqu’ils portent sur des constructions d’immeubles et des travaux ayant fait l’objet d’une déclaration d’ouverture de chantier déposée au plus tard le 31 décembre 2025, dès lors que ces investissements sont achevés au plus tard le 31 décembre 2027 ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances -->
 
 3° Les acquisitions de biens meubles corporels qui font l’objet d’une commande au plus tard le 31 décembre 2025 et pour lesquels des acomptes au moins égaux à 50 % de leur prix ont été versés à cette date ;
 
@@ -1925,7 +1884,6 @@ Le montant de la réduction d’impôt est soumis aux plafonnements prévus aux 
 - Déduction d’impôt sur les sociétés au titre des investissements productifs réalisés dans les DOM
 
 <!-- p. 51 -->
-<!-- entete-page: Projet de loi de finances 51 -->
 
 En application de l’article 217 undecies du CGI, les entreprises soumises à l’impôt sur les sociétés (IS) peuvent déduire de leurs résultats imposables le montant des investissements productifs, des investissements dans le secteur du logement locatif (intermédiaire ou de la location-accession à la propriété immobilière) qu’elles réalisent dans les DOM, ainsi que le montant des souscriptions au capital de sociétés qui réalisent de tels investissements.
 
@@ -1972,7 +1930,6 @@ La réduction d’impôt s’applique aux investissements réalisés jusqu’au 
 Les articles 34 et 35 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 portent, au regard des circonstances exceptionnelles ayant marqué ces territoires, le taux de la réduction d’impôt prévue à l’article 199 undecies B du CGI de 38,25 % à 45,9 % pour les investissements réalisés en Nouvelle-Calédonie et de 45,9 % à 46,9 % pour les investissements réalisés à Saint-Martin et consistant en la réalisation de travaux de rénovation et de réhabilitation d’hôtel, de résidence de tourisme et de village de vacances classés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances -->
 
 - Déduction d’impôt sur les sociétés au titre des investissements productifs outre-mer réalisés dans les DOM
 
@@ -1999,7 +1956,6 @@ Il a aussi ouvert le bénéfice de l’aide fiscale aux travaux de réhabilitati
 Enfin, il a élargi, sous conditions, le bénéfice des dispositifs d’aide fiscale à l’investissement productif aux investissements portant sur des installations de production d’électricité utilisant l’énergie radiative du soleil et prévu une assiette élargie pour les investissements consistant en l’acquisition de friches hôtelières ou industrielles en vue de leur réhabilitation.
 
 <!-- p. 53 -->
-<!-- entete-page: Projet de loi de finances 53 -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -2032,7 +1988,6 @@ Il apporte également plusieurs correctifs visant à réorienter le régime des 
 Enfin, pour une meilleure lisibilité de la norme fiscale, le présent article propose de supprimer la règle de plafonnement de l’assiette de l’aide en faveur des équipements d’énergie renouvelable. Ce plafond, instauré par l’article 16 de la loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer, devait être fixé par arrêté conjoint des ministres chargés du budget, de l’énergie, de l’outre-mer et de l’industrie pour chaque type d’équipement. Or, cet arrêté n’a jamais été publié et, partant, le plafond n’a jamais été appliqué.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -2079,7 +2034,6 @@ En outre, par le plafonnement des aides en faveur de l’hôtellerie de luxe et 
 Enfin, elle permet une meilleure visibilité de la norme fiscale, par la suppression de la règle de plafonnement de l’assiette de l’aide en faveur des équipements d’énergie renouvelable, qui n’a jamais été mise en œuvre.
 
 <!-- p. 55 -->
-<!-- entete-page: Projet de loi de finances 55 -->
 
 ### 3. Dispositif juridique
 
@@ -2112,7 +2066,6 @@ Pour certains dispositifs d’aide fiscale à l’investissement productif outre
 En outre, certains de ces dispositifs ne sont pas exemptés de l’obligation de notification à la Commission européenne, et ont été formellement approuvés par cette dernière. Pour ces dispositifs, l’article 108, paragraphe 3, du TFUE prévoit que « La Commission est informée, en temps utile pour présenter ses observations, des projets tendant à instituer ou à modifier des aides ». Selon l’article 4 du règlement (UE) n° 794/2004 de la Commission du 21 avril 2004 concernant la mise en œuvre du règlement (UE) 2015/1589 du Conseil portant modalités d’application de l’article 108 du traité sur le fonctionnement de l’Union européenne : « on entend par modification d’une aide existante tout changement autre que les modifications de caractère purement formel ou administratif qui ne sont pas de nature à influencer l’évaluation de la compatibilité de la mesure d’aide avec le marché commun ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -2167,7 +2120,6 @@ La mesure n’a pas d’impact sur les personnes en situation de handicap
 La mesure n’a pas d’incidence sociale.
 
 <!-- p. 57 -->
-<!-- entete-page: Projet de loi de finances 57 -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -2218,7 +2170,6 @@ Les modifications apportées aux articles 199 undecies B et 244 quater Y, en ce 
 Aucune consultation facultative n’a été menée.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -2239,7 +2190,6 @@ Les mesures proposées ne requièrent pas de moyen particulier pour leur mise en
 La mesure proposée a vocation à s’appliquer de manière pérenne.
 
 <!-- p. 59 -->
-<!-- entete-page: Projet de loi de finances 59 -->
 
 ### ARTICLE 8 : Modernisation de la réduction d’impôt sur le revenu « Madelin »
 
@@ -2304,7 +2254,6 @@ ii) Au 2°, après le mot : « alinéas », sont insérés les mots : « du II d
 c) Il est complété par un D ainsi rédigé :
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances -->
 
 « D. – Pour l’application du 3° du A du VI de l’article 199 terdecies-0 A, le quota d’investissement à respecter est celui prévu au I de l’article L. 214-30 du code monétaire et financier. L’actif du fonds commun de placement dans l’innovation peut, par dérogation aux dispositions du 1° du II de l’article L. 214-28 du même code, être constitué, dans la limite de 15 % mentionnée au même 1°, d’avances en compte courant consenties pour la durée de l’investissement à des sociétés dans lesquelles le fonds détient une participation inférieure à 5 % du capital. » ;
 
@@ -2339,7 +2288,6 @@ En matière d’impôt sur le revenu, les contribuables fiscalement domiciliés 
 - aux souscriptions en numéraire au capital initial ou aux augmentations de capital des JEI visées à l’article 44 sexies-0 A du CGI (depuis 2024) et aux souscriptions en numéraire de parts de FCPI qui investissent dans ces JEI (depuis 2025). La limite annuelle de versements directs ou intermédiés ouvrant droit à la réduction d’impôt est fixée à 75 000 € pour les contribuables célibataires, veufs ou divorcés et 150 000 € pour les contribuables mariés ou liés par un pacte civil de solidarité soumis à imposition commune ;
 
 <!-- p. 61 -->
-<!-- entete-page: Projet de loi de finances 61 -->
 
 - aux souscriptions au capital des JEI qui, outre le respect des conditions mentionnées à l’article 44 sexies-0 A du CGI, se caractérisent par une forte proportion de dépenses de recherche (supérieure à 30 % des charges) et peuvent ainsi être qualifiées de « particulièrement innovantes ». Ces dernières sont appelées jeunes entreprises d’innovation et de rupture (JEIR). La limite annuelle de versements ouvrant droit à la réduction d’impôt est fixée à 50 000 € pour les contribuables célibataires, veufs ou divorcés et 100 000 € pour les contribuables mariés ou liés par un pacte civil de solidarité soumis à imposition commune (depuis 2024).
 
@@ -2368,7 +2316,6 @@ La réduction d’impôt IR-PME pour l’investissement dans un FIP ou un FCPI e
 Un taux de réduction d’impôt de 30 % est prévu pour les investissements dans des FIP dont l’actif est constitué pour 70 % au moins de titres financiers émis par des sociétés qui exercent leurs activités exclusivement dans des établissements situés en Corse (FIP Corse) et outre-mer (FIP OM).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances -->
 
 L’article 74 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 limite la part des versements ouvrant droit à la réduction d’impôt à la part effectivement investie par les FIP et FCPI dans des PME éligibles, l’avantage fiscal était jusqu’alors accordé à hauteur de la totalité des versements.
 
@@ -2409,7 +2356,6 @@ Option n° 1 : Maintenir le dispositif en l’état.
 Option n° 2 : Concentrer l’accompagnement fiscal des particuliers épargnant dans les fonds investissant dans les JEI, et minimiser les sujétions à la réalisation de tels investissements dans le respect du cadre européen des aides d’État.
 
 <!-- p. 63 -->
-<!-- entete-page: Projet de loi de finances 63 -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -2458,7 +2404,6 @@ Les autres dispositions modifiant le code général des impôts sont des disposi
 Depuis le 1er janvier 2024 le volet du dispositif « IR-PME » portant sur les investissements directs dans les PME (ou par l’intermédiaire d’une société sous certaines conditions) est placé sous l’article 21 bis du règlement (UE) n° 651/2014 du 17 juin 2014 (RGEC) portant sur les « aides au financement des risques en faveur des PME sous forme d’incitations fiscales destinées à des investisseurs privés qui sont des personnes physiques », afin de tenir compte de la modification ciblée de ce règlement par le règlement (UE) n° 2023/1315 du 23 juin 2023.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances -->
 
 Les volets du dispositif portant respectivement sur les investissements indirects dans des PME via les FIP (FIP Corse et outre-mer), les FCPI (et notamment le FCPI-JEI) ainsi que sur les investissements directs dans les ESUS ont pour leur part été notifiés à la Commission européenne et approuvés par cette dernière sur le fondement des lignes directrices relatives aux aides d’État visant à promouvoir les investissements en faveur du financement des risques.
 
@@ -2501,7 +2446,6 @@ Les autres dispositions (suppression de la possibilité d’investir dans les FC
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: Projet de loi de finances 65 -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -2556,7 +2500,6 @@ Sans objet.
 Aucune consultation obligatoire n’est requise.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances -->
 
 ### 5.2. Consultations facultatives
 
@@ -2577,7 +2520,6 @@ Le dispositif ne requiert pas de moyen particulier pour sa mise en œuvre.
 La disposition proposée est d’application pérenne.
 
 <!-- p. 67 -->
-<!-- entete-page: Projet de loi de finances 67 -->
 
 ### ARTICLE 9 : Doublement de l'incitation fiscale à la générosité des particuliers en faveur des organismes d'aide aux plus démunis
 
@@ -2604,7 +2546,6 @@ En outre, la fraction des dons à ces mêmes organismes excédant ce plafond de 
 La dernière modification de l’article 200 du CGI a été opérée par les articles 5 et 6 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 qui ont, d’une part, pérennisé l’application du plafond de 1 000 € pour les versements effectués au profit d’organismes qui procèdent à la fourniture gratuite de repas à des personnes en difficulté, qui contribuent à favoriser leur logement ou qui procèdent, à titre principal, à la fourniture gratuite des soins et, d’autre part, étendu le bénéfice du dispositif « Coluche » aux versements effectués au profit d’organismes qui, à titre principal et gratuitement, accompagnent les victimes de violence domestique ou contribuent à favoriser leur relogement.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -2651,7 +2592,6 @@ L’article 34 de la Constitution dispose que l’assiette, le taux et les modal
 En outre, le 2° du I de l’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF) dispose que la loi de finances de l’année, dans sa première partie, doit comporter « les dispositions relatives aux ressources de l’État ».
 
 <!-- p. 69 -->
-<!-- entete-page: Projet de loi de finances 69 -->
 
 La mesure proposée affecte les ressources de l’État et se rattache donc à la première partie de la loi de finances.
 
@@ -2706,7 +2646,6 @@ La mesure proposée se traduit par une augmentation de l’économie d’impôt 
 La mesure proposée permet aux contribuables imposables qui effectuent des dons et versements au profit d’organismes d’intérêt général sans but lucratif apportant une aide gratuite aux personnes en difficulté ou accompagnant les victimes de violences domestiques de bénéficier, à hauteur de 2 000 € de dons par foyer fiscal, d’une réduction d’impôt de 75 %, soit une réduction d’impôt maximale de 1 500 €. En fonction du montant des dons consentis par les contribuables concernés, l’économie d’impôt supplémentaire procurée par la mesure peut dès lors atteindre 750 €.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances -->
 
 #### 4.1.3. Incidences en matière d’égalité entre les femmes et les hommes
 
@@ -2757,7 +2696,6 @@ La mesure proposée ne nécessite aucune consultation obligatoire.
 Aucune consultation facultative n’a été menée.
 
 <!-- p. 71 -->
-<!-- entete-page: Projet de loi de finances 71 -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -2774,7 +2712,6 @@ Les dispositions proposées ne requièrent pas de moyen particulier pour leur mi
 La disposition proposée est d’application pérenne.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances -->
 
 ### ARTICLE 10 : Ajustement de certains dispositifs de soutien au secteur agricole (prorogation de la dotation pour épargne de précaution et du CI en faveur de l'agriculture biologique, régime fiscal des indemnités d'abattage et régularisations diverses)
 
@@ -2825,7 +2762,6 @@ D. – Après l’article 208 septies, il est inséré un article 208 octies ain
 « Art. 208 octies. – I. – Le montant correspondant à la différence entre l’indemnité perçue en application de l’article L. 221-2 du code rural et de la pêche maritime au titre de l’abattage des animaux d’un cheptel affecté à la reproduction et la valeur nette à l’actif de ces animaux à la date de leur abattage est exonéré d’impôt sur les sociétés lorsque le montant de l’indemnité est employé, dans un délai d’un an à compter de la date de sa perception, à la reconstitution de ce cheptel affecté à la reproduction.
 
 <!-- p. 73 -->
-<!-- entete-page: Projet de loi de finances 73 -->
 
 « Dans le cas où le montant exonéré en application du premier alinéa est supérieur au montant d’indemnité affecté à la reconstitution de ce cheptel dans les conditions prévues à ce même alinéa, cette différence est rapportée au résultat de l’exercice suivant celui de la perception de l’indemnité.
 
@@ -2866,7 +2802,6 @@ Il est ainsi prévu que les sommes rapportées dans le cadre de la DEP sont exon
 - aléas climatiques mentionnés à l’article L. 361-4 A du même code entraînant des pertes de récoltes ou de cultures remplissant les conditions pour ouvrir droit à une indemnisation au titre des contrats d’assurance mentionnés à l’article L. 361-4 dudit code ou fondée sur la solidarité nationale ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances -->
 
 - apparition de calamités agricoles mentionnées à l’article L. 361-5 du même code entraînant des pertes de moyens de production remplissant les conditions pour ouvrir droit à une indemnisation en application du même article L. 361-5.
 
@@ -2905,7 +2840,6 @@ Des dispositifs d’étalement de l’imposition des profits sur stocks dégagé
 Cette situation est de nature à porter atteinte au potentiel productif des exploitations, et donc à leur pérennité, a fortiori dans un contexte de recrudescence des maladies animales et épizooties nécessitant des abattages.
 
 <!-- p. 75 -->
-<!-- entete-page: Projet de loi de finances 75 -->
 
 #### 1.1.4. Transmission à titre gratuit de biens ruraux loués par bail à long terme
 
@@ -2954,7 +2888,6 @@ Cet article a été modifié pour la dernière fois par l’article 10 de la loi
 - l’article 163-0 A du CGI permet, sur option, de bénéficier du système du quotient. Ce dispositif consiste, après avoir calculé l’impôt d’après le barème progressif sur le revenu net global « ordinaire » imposable du contribuable, à calculer l’impôt par l’application du même barème au total formé par le revenu net global « ordinaire » imposable et un quart du revenu exceptionnel. La différence entre ces deux résultats est multipliée par quatre, et cette somme est additionnée aux droits simples calculés sur le seul revenu net global « ordinaire » imposable.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances -->
 
 Cet article a été modifié pour la dernière fois par l’article 5 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
@@ -2995,7 +2928,6 @@ L’article 73 A du CGI prévoit actuellement que la provision pour augmentation
 Cette entrée en vigueur ne permet pas de rendre la mesure applicable aux exercices clos à compter du 1er janvier 2024, alors que la filière bovine traverse une situation économique difficile. Face à cette difficulté, le Gouvernement a admis, par communiqué de presse du 1er avril 2025, que les exploitants agricoles pouvaient pratiquer cette provision dès les exercices clos à compter du 1er janvier 2024. Cette tolérance a été reprise dans la doctrine administrative commentant le dispositif mais l’absence de légalisation de l’application anticipée du dispositif ne permet pas d’offrir une sécurité juridique suffisante aux agriculteurs.
 
 <!-- p. 77 -->
-<!-- entete-page: Projet de loi de finances 77 -->
 
 Or, il paraît nécessaire d’apporter un soutien immédiat aux éleveurs qui, confrontés au contexte inflationniste, connaissent depuis plusieurs années une forte décapitalisation de leurs cheptels.
 
@@ -3024,7 +2956,6 @@ Il résulte du D du III de l’article 70 de la loi de finances pour 2025 que le
 Ces modifications engendrent la coexistence de deux régimes distincts, selon la date de conclusion du bail, pour les transmissions intervenant à compter du 15 février 2025. En effet, les anciens seuils de 300 000 € et 600 000 € sont applicables pour les transmissions pour lesquelles le bail a été conclu avant le 1er janvier 2025, et les nouveaux seuils de 600 000 € et 20 000 000 € sont applicables aux transmissions pour lesquelles le bail a été conclu à compter du 1er janvier 2025.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances -->
 
 #### 1.3.5. Crédit d’impôt en faveur de l’agriculture biologique
 
@@ -3061,7 +2992,6 @@ La légalisation de cette application anticipée permet en outre de renforcer le
 Par ailleurs, la disposition relative au non cumul de la provision avec la déduction pour augmentation des stocks de vaches prévue par l’article 70 de la loi de finances pour 2024 permet de prévenir tout effet d’aubaine et d’éviter un cumul d’avantages fiscaux.
 
 <!-- p. 79 -->
-<!-- entete-page: Projet de loi de finances 79 -->
 
 #### 1.4.3. Exonération de la plus-value ou du profit sur stock résultant de la perception d’indemnités d’abattage d’animaux affectés à la reproduction du cheptel
 
@@ -3112,7 +3042,6 @@ Option n° 1 : Laisser s’éteindre le dispositif au 31 décembre 2025.
 Option n° 2 : Proroger le crédit d’impôt en faveur des entreprises agricoles utilisant le mode de production biologique jusqu’au 31 décembre 2027.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -3151,7 +3080,6 @@ Cette option, mal ciblée, présenterait un coût important pour les finances pu
 Option n° 2 : L’exonération de la seule différence positive entre le montant d’indemnité perçu et la valeur à l’actif du cheptel de souche abattu aurait un impact plus réduit sur les finances publiques.
 
 <!-- p. 81 -->
-<!-- entete-page: Projet de loi de finances 81 -->
 
 Cette option ne présenterait en outre pas les mêmes fragilités constitutionnelles que l’option n° 1 : en effet, l’exonération ne porterait que sur la différence entre le montant de l’indemnité perçue et la valeur à l’actif des animaux abattus. Il n’y aurait, dès lors, plus de « double avantage fiscal » consistant en la déduction d’une charge d’une part, et l’absence de constatation d’un produit imposable de l’autre, comme dans l’option n° 1. La charge constatée serait, en effet, neutralisée par la prise en compte du produit imposable que constitue l’indemnité perçue à hauteur de cette charge.
 
@@ -3194,7 +3122,6 @@ L’option n° 2 a été retenue.
 Elle permet de répondre pleinement à la demande du monde agricole de disposer de la trésorerie nécessaire à la reconstitution du cheptel de l’exploitation, de façon mieux ciblée et en ne présentant pas les fragilités constitutionnelles de l’option n° 1.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances -->
 
 #### 2.3.4. Transmission à titre gratuit des biens ruraux loués par bail à long terme
 
@@ -3243,7 +3170,6 @@ Les articles 51 de la loi de finances pour 2019 et 70 de la loi de finances pour
 Les modifications proposées dans le présent article ne visent pas à transposer en droit français des normes juridiques européennes.
 
 <!-- p. 83 -->
-<!-- entete-page: Projet de loi de finances 83 -->
 
 Par ailleurs, le bénéfice de la DEP est subordonné au respect du règlement (UE) n° 1408/2013 de la Commission du 18 décembre 2013 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne (TFUE) aux aides de minimis dans le secteur de l’agriculture, du règlement (UE) n° 717/2014 de la Commission du 27 juin 2014 concernant l’application des articles 107 et 108 du TFUE aux aides de minimis dans le secteur de la pêche et de l’aquaculture ou du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l’application des articles 107 et 108 du TFUE aux aides de minimis.
 
@@ -3288,7 +3214,6 @@ Enfin, le bénéfice de l’exonération des plus-values et profits sur stocks d
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -3323,7 +3248,6 @@ La modification permettra un traitement égal des contribuables qui, à ce jour,
 [^4]: 4 Ibid., p.9.]
 
 <!-- p. 85 -->
-<!-- entete-page: Projet de loi de finances 85 -->
 
 Le crédit d’impôt en faveur des entreprises agricoles utilisant le mode de production biologique constitue une aide non négligeable pour ces mêmes entreprises, au nombre de 34 180[5]. Ce crédit d’impôt bénéficie notamment aux exploitations avec de petites surfaces en agriculture biologique mais qui en retirent une part importante de leur chiffre d’affaires, notamment les exploitations de maraîchage et d’arboriculture, souvent de petite taille.
 
@@ -3376,7 +3300,6 @@ La mesure n’a pas d’incidence sur l’emploi public et la charge administrat
 [^9]: [9 INSEE, Transformations de l’agriculture et des consommations alimentaires, 2024, p. 36.]
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances -->
 
 La prorogation de la déduction pour une épargne de précaution n’a pas d’impact budgétaire en 2026 et entraîne pour les années suivantes un coût non chiffrable en raisons des fluctuations importantes de l’évaluation de l’année sur l’autre (coût moyen de l’ordre de 150 M€ depuis sa création).
 
@@ -3427,7 +3350,6 @@ Le dispositif codifié à l’article 208 octies du CGI s’applique à l’imp�
 Le crédit d’impôt prévu à l’article 244 quater L du CGI ainsi prorogé s’appliquera aux dépenses exposées jusqu’au 31 décembre 2027.
 
 <!-- p. 87 -->
-<!-- entete-page: Projet de loi de finances 87 -->
 
 ### ARTICLE 11 : Anticipation de la suppression progressive de la CVAE
 
@@ -3478,7 +3400,6 @@ L’article 62 de la loi de finances pour 2025 a décalé de trois ans la poursu
 Au titre de 2025, l’article 15 du projet de loi de finances pour 2025 prévoyait, comme pour 2026 et 2027, un maintien du taux de CVAE de 0,28 % au lieu de sa baisse prévue à 0,19 %. Ces dispositions ne pouvant être appliquées en raison de leur caractère rétroactif en l’absence d’adoption de la loi de finances pour 2025 au 1er janvier 2025, l’article 62 de la loi de finances pour 2025 compense, au titre de 2025, les dispositions initialement prévues. Ainsi, il institue une contribution complémentaire temporaire assise sur la CVAE due au titre de l’année 2025 dont le taux est fixé à 47,4 %, qui s’ajoute à la CVAE due au titre de l’année 2025 dont le taux est abaissé à 0,19 %. Les paramètres de cette contribution complémentaire permettent que les entreprises soient redevables en 2025 d’une imposition sur la valeur ajoutée équivalente à la CVAE due au titre de l’année 2024 au taux de 0,28 %. Cette contribution exceptionnelle ne s’applique que pour un exercice, clos entre le 15 février 2025 et le 14 février 2026. Les entreprises créées en cours d’année 2025 qui clôturent un exercice après le 15 février 2025 seront dans le champ d’application de la taxe mais leur assiette sera nulle.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances -->
 
 La chronique de suppression consolidée de la CVAE issue de la loi de finances pour 2025 (y compris la contribution complémentaire) est la suivante : 4 Md€ de 2025 à 2027, 2,6 Md€ en 2028, 1,3 Md€ en 2029 et 0 en 2030.
 
@@ -3513,7 +3434,6 @@ Depuis le 1er janvier 2024, la CVAE n’est pas due lorsque son montant annuel n
 Pour les entreprises dont la CVAE de l’année précédant celle de l’imposition est supérieure à 1 500 €, celle-ci est acquittée en deux acomptes à verser au plus tard les 15 juin et 15 septembre, représentant chacun 50 % de la cotisation due au titre de l’année d’imposition, calculée d’après la valeur ajoutée mentionnée dans la dernière déclaration de résultats exigée (article 1679 septies du CGI). Le second acompte doit être ajusté lorsque la déclaration de résultats a été déposée entre le paiement du premier acompte et le paiement du second acompte de manière à ce que la somme des deux acomptes corresponde à la valeur ajoutée mentionnée dans cette déclaration de résultats. Par exception, le redevable verse, au plus tard, le 15 septembre 2025, un acompte unique égal à 100 % de la contribution complémentaire à la CVAE due au titre de l’année 2025, et procède à sa liquidation définitive au plus tard le 5 mai 2026.
 
 <!-- p. 89 -->
-<!-- entete-page: Projet de loi de finances 89 -->
 
 ###### 1.1.3. S’agissant de la taxe additionnelle à la CVAE (TACVAE)
 
@@ -3544,7 +3464,6 @@ Corrélativement à la baisse du taux de CVAE de 1,5 % à 0,75 %, puis à 0,375 
 ###### 1.2.1. S’agissant du champ d’application et de l’assiette de la CVAE
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances -->
 
 Les modalités de calcul du taux de CVAE, progressif en fonction du chiffre d’affaires, sont prévues par le I de l’article 1586 quater du CGI et le dégrèvement complémentaire de 188 € est prévu par le II du même article. Avant le 1er janvier 2023, le taux théorique de CVAE était prévu par l’article 1586 ter du CGI.
 
@@ -3565,7 +3484,6 @@ L’article 1586 nonies du CGI établit que l’ensemble des exonérations facul
 L’article 1600 du CGI trouve son origine dans les articles 11, 13, 15 et 16 de la loi du 23 juillet 1820 relative à la fixation du budget des recettes qui prévoyaient les contributions spéciales à la charge des patentables destinées à subvenir aux dépenses des bourses et chambres de commerce. La dernière modification de cet article date de la loi n° 2023-1322 de finances pour 2024 (article 79 portant le taux de la TACVAE à 9,23 %).
 
 <!-- p. 91 -->
-<!-- entete-page: Projet de loi de finances 91 -->
 
 L’article 55 de la loi n° 2022-1726 de finances pour 2023, modifié par les articles 79 de la loi n° 2023-1322 de finances pour 2024 et 62 de la loi de finances pour 2025 prévoit la suppression de la TACVAE au 1er janvier 2030.
 
@@ -3605,7 +3523,6 @@ Par ordre décroissant, les secteurs d’activité les plus contributeurs sont p
 Le niveau des impôts sur la production reste cependant sensiblement supérieur à celui des autres États membres de l’Union européenne. Or, les entreprises industrielles sont particulièrement pénalisées par les impôts de production notamment en raison de leur exposition à la CVAE (24 % en 2021) qui est supérieure à ce qu’elles représentent dans la valeur ajoutée (13,6 %[4]).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances -->
 
 Ainsi, l’industrie française reste mal positionnée en comparaison de celle des grands pays européens y compris s’agissant des impôts de production. Sur ces derniers, qui représentent 3,6 % de la valeur ajoutée industrielle (nets des subventions), la France est encore loin devant l’Allemagne qui est à la moyenne de la zone euro (0,4 %). L’écart en impôts de production (nets) est ainsi de 3,2 points de valeur ajoutée, ce qui représente 10 Md€ pour l’industrie[5].
 
@@ -3650,7 +3567,6 @@ Option n° 1 : Cette option, qui maintient à court terme un niveau supérieur d
 Option n° 2 : Cette option permet un allègement d’impôt plus rapide pour les entreprises qui engendre un gain immédiat de compétitivité, en particulier pour les entreprises du secteur industriel qui sont les plus touchées par la CVAE, afin de les inciter à investir, en réduisant les distorsions de concurrence.
 
 <!-- p. 93 -->
-<!-- entete-page: Projet de loi de finances 93 -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -3703,7 +3619,6 @@ Cette mesure ne vise pas à transposer en droit français des normes juridiques 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -3754,7 +3669,6 @@ En avançant à 2028 la suppression totale de la CVAE, la mesure proposée accé
 Les impôts de production étant déductibles du résultat imposable, le coût net pour l’État de la présente mesure tient compte de l’impact sur les recettes d’impôt sur les sociétés (IS), via l’application d’un taux moyen d’IS de 20 % qui tient compte de la diversité des situations (notamment des entreprises en déficit).
 
 <!-- p. 95 -->
-<!-- entete-page: Projet de loi de finances 95 -->
 
 ### 5. Consultations menées
 
@@ -3781,7 +3695,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances -->
 
 ### ARTICLE 12 : Renforcement des dispositifs fiscaux de soutien à la géographie prioritaire de la politique de la ville
 
@@ -3814,7 +3727,6 @@ A. – Le 2 ter du II de la première sous-section de la section II du chapitre 
 « IV. – L’exonération prévue au I ne s’applique pas aux activités bénéficiant ou ayant bénéficié, au titre d’une ou de plusieurs des cinq années précédant l’année de la création ou de la reprise dans les quartiers prioritaires de la politique de la ville, des articles 44 sexies, 44 sexies A, 44 octies A, 44 duodecies, 44 terdecies, 44 quaterdecies, 44 quindecies, 44 quindecies A, 44 sexdecies ou 44 septdecies ou d’une prime d’aménagement du territoire.
 
 <!-- p. 97 -->
-<!-- entete-page: Projet de loi de finances 97 -->
 
 « L’exonération ne s’applique pas aux créations ou aux reprises d’activité consécutives au transfert, à la concentration ou à la restructuration d’activités précédemment exercées dans les quartiers prioritaires de la politique de la ville, sauf pour la durée restant à courir si l’activité reprise ou transférée bénéficie ou a bénéficié de l’exonération prévue au présent article.
 
@@ -3851,7 +3763,6 @@ C. – A l’article 44 terdecies :
 2° Au second alinéa du III, les références : « 44 sexies A, 44 octies A » sont remplacées par la référence : « 44 octies B » ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances -->
 
 D. – A l’article 44 quindecies A :
 
@@ -3908,7 +3819,6 @@ c) Les deux dernières phrases du quatrième alinéa sont remplacées par une ph
 d) Les alinéas cinq à dix sont remplacés par un alinéa ainsi rédigé :
 
 <!-- p. 99 -->
-<!-- entete-page: Projet de loi de finances 99 -->
 
 « L’exonération s’applique quand le contribuable remplit les conditions mentionnées au II de l’article 44 octies B » ;
 
@@ -3959,7 +3869,6 @@ L’articulation de l’ensemble de ces dispositifs, qui arrivent à échéance 
 ###### 1.1.1.1. Le zonage ZFU-TE
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances -->
 
 La loi n° 95-115 du 4 février 1995 d’orientation pour l’aménagement et le développement du territoire a posé le principe de la création des zones franches urbaines (ZFU), devenues ZFU-TE par l’article 48 de la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014. Ce texte s’inscrivait dans une logique de zonage. Ainsi, l’article 42 de la loi de 1995 dispose : « Des politiques renforcées et différenciées de développement sont mises en œuvre dans les zones caractérisées par des handicaps géographiques, économiques ou sociaux ».
 
@@ -3988,7 +3897,6 @@ En outre, les entreprises employant au moins un salarié étaient éligibles au 
 [^1]: [1 Rapport fait par M. Éric Raoult, président du groupe de travail « ZFU, développement économique et emploi dans les quartiers », juillet 2011.]
 
 <!-- p. 101 -->
-<!-- entete-page: Projet de loi de finances 101 -->
 
 Les créations d’activités en ZFU-TE consécutives à un transfert, une reprise, une concentration ou une restructuration d’activités préexistantes bénéficiant ou ayant bénéficié du régime d’exonération ne peuvent bénéficier de celui-ci que pour la durée restant à courir. En outre, l’exonération ne s’applique pas aux créations d’activités réalisées par un contribuable ayant bénéficié, au cours des cinq années précédant le transfert d’activités, des exonérations d’impôt sur les bénéfices applicables en zone France ruralités revitalisation.
 
@@ -4033,7 +3941,6 @@ Par ailleurs, ne sont pas considérées comme des activités industrielles, comm
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances -->
 
 On observe en ZFU-TE une dynamique de croissance des micro-entreprises puisqu’elles représentent plus du double des créations d’entreprises. Les professions médicales sont davantage présentes en ZFU-TE qu’en QPV. Elles représentent 12,6 % de l’activité, soit le 2e secteur le plus important après la construction, pour près de 66 % du coût des exonérations.
 
@@ -4062,7 +3969,6 @@ La durée des exonérations de CFE, CVAE et de TFPB est fixée à cinq ans, mais
 Par ailleurs, afin d’accompagner l’amélioration de l’habitation et du cadre de vie des QPV, les logements locatifs sociaux situés dans ces quartiers bénéficient d’un abattement de 30 % de la base d’imposition de TFPB (article 1388 bis du CGI) lorsque le propriétaire est signataire d’un contrat de ville et d’une convention, annexée au contrat de ville, relative à l’entretien et à la gestion du parc et ayant pour but d’améliorer la qualité du service rendu aux locataires.
 
 <!-- p. 103 -->
-<!-- entete-page: Projet de loi de finances 103 -->
 
 Le tableau ci-après récapitule les dispositifs concernés :
 
@@ -4115,7 +4021,6 @@ Ainsi, sont notamment considérés comme commerciaux au sens du I septies de l�
 [^3]: [3 Aux termes de l’article 1586 nonies du CGI, dans sa nouvelle rédaction issue de l’article 79 de la loi de finances pour 2024, il n’est plus possible pour
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances -->
 
 Sont notamment exclus du dispositif les activités industrielles, les activités de nature civile (gestion de patrimoine immobilier, gestion de portefeuille de valeurs mobilières, construction-vente d’immeuble), les activités de gestion ou de location d’immeubles nus ou meublés, excepté les locations qui peuvent être assimilées à des activités hôtelières ou para-hôtelières, les activités professionnelles au sens du 1 de l’article 92 du CGI. Il en est ainsi des professions libérales (médecin, avocat, expert-comptable et comptable agréé, géomètre-expert, architecte, ingénieur-conseil, etc.), des revenus des charges et offices dont les titulaires n’ont pas la qualité de commerçant (notaire, commissaire de justice, etc.), des profits provenant de diverses occupations, exploitations lucratives et sources (produits des droits d’auteurs, des opérations de bourse, etc.), les activités agricoles ou de pêche (exclusion en raison du règlement de minimis).
 
@@ -4158,7 +4063,6 @@ Les ZFU-TE ont été instaurées par la loi n° 96-987 du 14 novembre 1996 relat
 [^11]: 11 En outre, les études de la perception de l’état de santé se heurtent à certains biais « d’optimisme » dans les déclarations de santé perçue – et une sous-déclaration des maladies – chez les groupes à faible niveau d’éducation ou de revenu, et dans les catégories sociales les plus modestes (Devaux & al., 2008). ]
 
 <!-- p. 105 -->
-<!-- entete-page: Projet de loi de finances 105 -->
 
 L’exonération d’impôt sur les bénéfices prévue à l’article 44 octies A du CGI a été créée par l’article 29 de la loi n° 2006-396 du 31 mars 2006 pour l’égalité des chances. Elle a été modifiée par la loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises (article 12), qui a harmonisé les modalités d’appréciation de l’effectif de l’entreprise avec les autres seuils fiscaux.
 
@@ -4193,7 +4097,6 @@ Dans les ZFU-TE, les allègements fiscaux sont réservés aux entreprises de moi
 Cette réforme a donc conduit à une dispersion des aides fiscales et a abouti à ce que les entreprises n’aient pas accès aux mêmes exonérations selon leur taille, leur activité ou leur localisation. Certaines peuvent prétendre à des allègements d’impôt sur les bénéfices et d’impôts locaux, pendant que d’autres n’ont droit qu’à une partie de ces exonérations, soit parce qu’elles sont localisées dans un quartier couvert par un seul zonage, soit parce qu’elles ne remplissent les conditions que d’un seul dispositif, quand bien même elles sont situées dans un quartier classé conjointement en QPV et en ZFU-TE. Il en résulte une complexité des exonérations fiscales qui nuit à l’appropriation de ces dispositifs par les entreprises et donc à leur efficacité.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances -->
 
 Ainsi, les études économétriques montrent qu’avant la réforme de 2014, « le dispositif ZFU a permis dans nombre de quartiers un maintien ou un accroissement des activités économiques, artisanales, de commerce ou de service, ainsi que des progrès sensibles en termes de mixité fonctionnelle »[15]. Par la suite, l’enchevêtrement des QPV et des ZFU-TE et la marginalisation de ce dernier dispositif ont limité son impact sur l’emploi et la création d’établissements, en restreignant peu à peu les bienfaits du régime aux seules professions libérales, notamment les activités de santés, qui, si elles emploient peu de salariés, ont toutefois permis d’apporter une offre de soin dans des quartiers qui en sont souvent dépourvus.
 
@@ -4218,7 +4121,6 @@ Le montant des exonérations est fortement concentré sur certaines ZFU-TE. Ains
 Enfin, selon CMA France, 300 000 entreprises artisanales seraient à céder en France dans les dix ans, et la dynamisation des reprises artisanales constitue un enjeu stratégique pour l’avenir de nos territoires, afin de maintenir et créer des emplois, perpétuer des compétences et faire vivre des territoires en apportant des services aux populations locales. Parmi les 30 000 à 40 000 cessions d’entreprises artisanales attendues chaque année, celles situées dans les QPV revêtent une importance capitale pour le développement économique et l’attractivité de ces quartiers et s’inscrivent également dans un impératif d’équité territoriale en garantissant à tous les citoyens une offre de services artisanaux complète et adaptée à leurs besoins, même dans les quartiers urbains les plus fragilisés.
 
 <!-- p. 107 -->
-<!-- entete-page: Projet de loi de finances 107 -->
 
 [12 Les QPV sont situés en territoire urbain et sont caractérisés par un nombre minimal d’habitants et un écart de développement économique et social apprécié par un critère de revenu des habitants.
 
@@ -4251,7 +4153,6 @@ Ce nouveau dispositif s’applique jusqu’à la prochaine actualisation des QPV
 Le manque de cohérence de la géographie prioritaire de la politique de la ville peut s’expliquer par l’existence de deux zonages distincts, qui ne se recoupent pas totalement en raison des logiques différentes auxquelles ils répondent. Les QPV d’une part, conçus comme support de politiques publiques à destination des habitants, et les ZFU-TE d’autre part, visant avant tout à attirer la création d’entreprises et d’emplois dans certains quartiers défavorisés, se différencient tant dans les critères du périmètre de leur zonage que dans le champ d’application de leurs exonérations fiscales.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances -->
 
 S’agissant des QPV, le zonage a été mise à jour récemment. La réforme de la géographie prioritaire de France métropolitaine est entrée en vigueur au 1er janvier 2024 et celle des QPV ultramarins au 1er janvier 2025.
 
@@ -4284,7 +4185,6 @@ Pour réaliser pleinement cette unification et cette simplification des exonéra
 ###### 1.4.2.2. Aménagement des opérations éligibles au regard de l’objectif de maintenir ou de créer des activités commerciales, artisanales ou de services de santé
 
 <!-- p. 109 -->
-<!-- entete-page: Projet de loi de finances 109 -->
 
 Afin de répondre au plus près aux difficultés rencontrées par les territoires urbains, le dispositif rénové des QPV aura pour objectif non seulement d’appuyer les créations d’activité afin de soutenir le développement de nouvelles activités économiques, mais également de maintenir les activités existantes en incluant les reprises dans le dispositif pour mettre un terme au processus de désertification commerciale, artisanale et médicale qui frappe certains QPV. Favoriser la cession ou la transmission des commerces et des activités artisanales constitue donc un objectif majeur de la réforme des régimes zonés urbains et permet de lever un frein à la reprise d’entreprise.
 
@@ -4321,7 +4221,6 @@ L’option n° 2, en limitant les critères de zonage et en conservant le zonage
 L’option n° 1 consisterait simplement à ajouter une exonération d’impôt sur les bénéfices au dispositif d’exonération d’impôts locaux pour les activités commerciales en QPV. Si cette mesure a le mérite de la simplicité, elle ne permettrait pas d’améliorer ni d’alléger le régime actuel et laisserait de côté les activités artisanales et de santé, qui sont pourtant susceptibles de répondre aux besoins de populations souffrant d’un manque de services de proximité, d’un état de santé dégradé et d’un faible accès aux infrastructures médicales. Enfin, en réservant les exonérations aux seules créations d’activité, elle n’apporterait pas de solutions aux problématiques de fermeture et de transmission de commerces et d’activités artisanales et médicales auxquelles sont confrontés ces quartiers urbains.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances -->
 
 L’option n° 2, en allégeant et en élargissant les conditions d’éligibilité du dispositif d’exonérations en QPV, offrirait une plus grande lisibilité aux entreprises, tout en répondant aux enjeux de développement et de qualité de vie de ces quartiers. L’ouverture du régime d’exonération aux activités artisanales et de santé permettrait en effet d’apporter un soutien à des secteurs d’activité indispensables à la satisfaction des besoins des habitants de ces quartiers, y compris dans les départements et régions d’outre-mer. De surcroît, l’éligibilité des opérations de reprise d’activité servirait à enrayer les processus de désertification commerciale, artisanale et médicale en QPV.
 
@@ -4354,7 +4253,6 @@ Il convient de modifier les articles 44 duodecies, 44 terdecies, 44 quindecies A
 Il convient également de modifier l’article 42 de la loi n° 95-115 du 4 février 1995 d’orientation pour l’aménagement et le développement du territoire ainsi que l’article 40 de la loi n° 2025-797 du 11 août 2025 de programmation pour la refondation de Mayotte.
 
 <!-- p. 111 -->
-<!-- entete-page: Projet de loi de finances 111 -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -4403,7 +4301,6 @@ Seront incluses toutes les activités commerciales actuellement couvertes par le
 En comparaison des régimes zonés urbains actuels, la rationalisation de la géographie prioritaire de la politique de la ville et la simplification des conditions d’éligibilité permettront une augmentation du taux de recours au dispositif et donc une amélioration de la compétitivité des entreprises concernées.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -4456,7 +4353,6 @@ Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée e
 La mesure n’a pas d’incidence sur l’emploi public et la charge administrative.
 
 <!-- p. 113 -->
-<!-- entete-page: Projet de loi de finances 113 -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -4507,7 +4403,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 La mesure est d’application temporaire. Elle ne s’applique que pour les créations et les reprises d’activité réalisées dans un QPV jusqu’au 31 décembre 2030. La mise en œuvre de cette disposition sera retracée dans l’évaluation des voies et moyens (tome II), annexé au projet de loi de finances.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances -->
 
 ### ARTICLE 13 : Verdissement de la fiscalité sur les véhicules
 
@@ -4583,7 +4478,6 @@ BARÈME CO2, MÉTHODE DITE WLTP, POUR LES ANNÉES À COMPTER DE 2028
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: Projet de loi de finances 115 -->
 
 » ;
 
@@ -4617,7 +4511,6 @@ BARÈME EN PUISSANCE ADMINISTRATIVE POUR LES ANNÉES À COMPTER DE 2028
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances -->
 
 » ;
 
@@ -4675,7 +4568,6 @@ b) L’article L. 421-74 est abrogé ;
 « 2° Le véhicule hybride non rechargeable s’entend du véhicule hybride, autre que celui mentionné au 3°, dont la puissance maximale totale nette des moteurs électriques qui servent à la propulsion est supérieure ou égale à 30 kilowatts ;
 
 <!-- p. 117 -->
-<!-- entete-page: Projet de loi de finances 117 -->
 
 « 3° Le véhicule hybride rechargeable s’entend du véhicule hybride électrique rechargeable de l’extérieur dont l’autonomie équivalente en mode tout électrique en ville, déterminée lors de la réception, est supérieure à 50 kilomètres ;
 
@@ -4723,7 +4615,6 @@ BARÈME WLTP
 Fraction des émissions de CO2 Tarif marginal
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances -->
 
 <!-- tableau id=p118-t118 pages=118 -->
 | (en g/ km) | (en €) |
@@ -4784,7 +4675,6 @@ BARÈME EN PUISSANCE ADMINISTRATIVE
 11° L’article L. 421-132-5 est complété par un alinéa ainsi rédigé :
 
 <!-- p. 119 -->
-<!-- entete-page: Projet de loi de finances 119 -->
 
 « Aux fins du présent article, un véhicule qualifié de véhicule à faible empreinte carbone pendant une partie de l’année civile est réputé répondre à cette qualification pendant l’intégralité de cette année. » ;
 
@@ -4856,7 +4746,6 @@ b) Après le premier alinéa, il est inséré un alinéa ainsi rédigé :
 IV. – La loi n° 2025-127 du 14 février 2025 de finances pour 2025 est ainsi modifiée :
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances -->
 
 1° A l’article 27 :
 
@@ -4913,7 +4802,6 @@ Le tarif dépend, d’une part, de l’année de la première immatriculation du
 Le montant de la taxe est égal au produit d’un tarif unitaire par une fraction de la masse en ordre de marche, excédant un seuil minimal (1 600 kg en 2025, 1 500 kg à compter du 1er janvier 2026), dans la limite d’un plafond lié au tarif de malus CO2 (le montant du malus masse ne peut en effet excéder un seuil égal à la différence entre le tarif maximal du barème de malus CO2 applicable et le montant effectif de ce malus).
 
 <!-- p. 121 -->
-<!-- entete-page: Projet de loi de finances 121 -->
 
 Pour ces deux taxes, des abattements et exonérations sont prévus afin de tenir compte de certaines situations particulières (véhicules accessibles en fauteuil roulant, véhicules électriques ou à hydrogène, familles nombreuses, etc.).
 
@@ -4958,7 +4846,6 @@ Depuis le 1er mars 2025, les entreprises qui détiennent une flotte d’au moins
 L’article 39 decies A du CGI permet aux entreprises de pratiquer une déduction exceptionnelle au titre des véhicules acquis neufs dont le poids total autorisé en charge est supérieur ou égal à 2,6 tonnes et qui utilisent exclusivement une ou plusieurs énergies propres (parmi lesquelles notamment le gaz naturel ou le biogaz) et/ou une ou plusieurs énergies zéro émission (parmi lesquelles l’énergie électrique et l’hydrogène).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances -->
 
 L’assiette de la déduction correspond à la valeur d’acquisition du véhicule acquis neuf ou, pour les véhicules qui utilisent exclusivement des énergies zéro émission, aux coûts supplémentaires liés à l’acquisition du véhicule par rapport à ce qu’aurait été le coût d’acquisition d’un véhicule utilisant des énergies carbonées. Le taux de la déduction exceptionnelle dépend de la source d’énergie utilisée, du poids du véhicule et de sa date d’acquisition.
 
@@ -5003,7 +4890,6 @@ L’article 27 de la loi de finances pour 2025 a renforcé le barème de ces mal
 Par ailleurs, des exonérations et abattements de malus CO2 et de malus masse sont définis aux articles L. 421-65 à L. 421-70-1 et L. 421-76 à L. 421-81-1 :
 
 <!-- p. 123 -->
-<!-- entete-page: Projet de loi de finances 123 -->
 
 - les véhicules dont la source d’énergie est exclusivement l’électricité, l’hydrogène ou une combinaison des deux sont aujourd’hui exonérés aussi bien du malus CO2 que du malus masse (article L. 421-67 et L. 421-78). L’article 27 de la loi n° 2025-127 97 du 14 février 2025 de finances pour 2025 a néanmoins prévu qu’à compter du 1er juillet 2026, seuls les véhicules électriques à faible empreinte carbone (c’est-à-dire ceux atteignant un certain score environnemental) soient exonérés de malus masse. À compter de cette date, les véhicules électriques qui ne sont pas des véhicules à faible empreinte carbone seront donc taxés au malus masse, mais bénéficieront d’un abattement de 600 kg (article L. 421-78-1) ;
 
@@ -5038,7 +4924,6 @@ Certains tarifs particuliers sont prévus, à raison de certaines catégories de
 L’article 119 de la loi n° 2025-127 du 14 février 2025 a modifié l’article L. 421-49 afin de supprimer l’exonération de droit pour les véhicules dont la source d’énergie est exclusivement l’électricité, l’hydrogène, ou une combinaison des deux. Cette exonération de plein droit a été remplacée par une possibilité, pour les régions, d’instaurer un demi-tarif ou un tarif nul.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances -->
 
 #### 1.2.4. Fiscalité applicable aux véhicules de tourisme des entreprises
 
@@ -5081,7 +4966,6 @@ L’article 40 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 202
 L’article 77 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 a placé partiellement ce dispositif sous l’encadrement du règlement (UE) n° 651/2024 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur, pour les véhicules alimentés exclusivement à l’électricité ou à l’hydrogène. Les autres véhicules, qui ne sont pas à émission nulle, demeurent placés sous l’encadrement du règlement (UE) n° 2023/2831 de la Commission du 13 décembre 2023 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis.
 
 <!-- p. 125 -->
-<!-- entete-page: Projet de loi de finances 125 -->
 
 Ce changement d’encadrement a impliqué de modifier l’assiette de la déduction qui est dorénavant constituée par les coûts supplémentaires induits par l’acquisition d’un véhicule à émission nulle par rapport à ce qu’aurait été le coût d’acquisition d’un véhicule utilisant des énergies carbonées. Cette réduction significative d’assiette a été compensée par une hausse des taux de déduction applicables aux surcoûts générés par l’acquisition d’un véhicule utilisant exclusivement une énergie décarbonée :
 
@@ -5116,7 +5000,6 @@ Dans un contexte de hausse continue de la masse des véhicules (+30 % entre 1990
 L’instauration d’un malus masse, depuis le 1er janvier 2022, vise à lutter contre cette tendance à l’accroissement de la masse des véhicules, mais son seuil de déclenchement à 1 800 kg et le champ des exonérations aboutissaient à n’affecter qu’une proportion très limitée des immatriculations (de l’ordre de 1,9 %). La loi de finances pour 2025 a prévu d’abaisser le seuil d’entrée de la taxe à 1 500 kg à compter de 2026, avec un renforcement des tarifs.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances -->
 
 Le mécanisme de plafonnement du montant cumulé des deux malus à hauteur du tarif maximal du malus CO2 pourrait être supprimé, dès lors qu’il ne présente aucune finalité écologique et complexifie le calcul du malus masse.
 
@@ -5153,7 +5036,6 @@ Il est ainsi nécessaire de procéder à une modification du calcul de la puissa
 La taxe annuelle sur les émissions de CO2 a fait l’objet d’une trajectoire pluriannuelle de hausse à l’occasion de la loi de finances pour 2024. Cette trajectoire permet de favoriser l’acquisition de véhicules moins émetteurs par les entreprises, et ainsi d’encourager au verdissement des flottes, puisque le marché des ventes aux professionnels structure le marché de l’occasion des particuliers.
 
 <!-- p. 127 -->
-<!-- entete-page: Projet de loi de finances 127 -->
 
 À ce stade, cette trajectoire n’a cependant été fixée que jusqu’en 2027. Or la loi dite « climat et résilience » a fixé un objectif de fin de vente des véhicules émettant plus de 123 g/km de CO2 en 2030 (à l’exception de certains véhicules à usage spécifique). L’absence d’évolution des barèmes n’apparaît pas cohérente avec cet objectif.
 
@@ -5194,7 +5076,6 @@ Malgré une dynamique de baisse des émissions globales dans les transports ces 
 Dans ce contexte, la transition écologique dans le secteur du transport routier représente un défi prioritaire, dont le verdissement repose à titre principal sur l’électrification de la motorisation des véhicules, qui constitue le premier vecteur de décarbonation de la mobilité.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances -->
 
 Actuellement, l’augmentation mesurée des acquisitions de véhicules légers et de poids lourds électrifiés, constatée ces dernières années, ne permet d’atteindre ni les objectifs établis lors des travaux de planification écologique, à savoir un objectif pour 2030 de 50 % de part de marché des poids lourds neufs fonctionnant à l’électricité ou à l’hydrogène, ni les objectifs européens sur les normes d’émissions de CO₂ des véhicules utilitaires lourds prévoyant une réduction de 90 % en 2040.
 
@@ -5227,7 +5108,6 @@ Enfin, la modification de la formule de calcul de la puissance administrative de
 Les mesures d’évolution des taxes annuelles sur les émissions de CO2 et de polluants atmosphériques orientent le renouvellement du parc automobile des entreprises vers des véhicules plus performants sur le plan environnemental et contribuent ainsi au respect des objectifs européens et nationaux en matière de décarbonation des transports routiers légers.
 
 <!-- p. 129 -->
-<!-- entete-page: Projet de loi de finances 129 -->
 
 La prolongation, dès maintenant, de la trajectoire triennale de la taxe annuelle CO2 jusqu’en 2028 permettra d’offrir la visibilité nécessaire aux acteurs économiques et d’inciter les constructeurs à fabriquer des véhicules plus efficaces sur le plan énergétique, donc moins onéreux à l’usage.
 
@@ -5260,7 +5140,6 @@ Toutefois, afin de laisser un temps d’anticipation suffisant aux opérateurs �
 Option n° 1 : Attendre la fin de la trajectoire mise en place avec la loi de finances 2025 pour le malus CO2, en 2027, avant de prévoir une hausse du barème et une suppression du plafonnement et des abattements de malus masse. Procéder en revanche sans attendre aux mesures de clarification concernant les régimes successifs d’exonération et d’abattement, à la modification de calcul de la puissance administrative des poids lourds électriques, et au report d’entrée en vigueur de la taxation élargie de certains véhicules d’occasion.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances -->
 
 Option n° 2 : Poursuivre dès maintenant la trajectoire de baisse de seuil et hausse des tarifs du malus CO2 mise en place en loi de finances pour 2025, à l’horizon 2028, en prévoyant, à cette même date, une suppression de l’exonération applicable aux véhicules à hydrogène, ainsi que du mécanisme de plafonnement de malus masse à compter de 2026. Procéder en parallèle aux mesures de clarification concernant les régimes successifs d’exonération et d’abattement, et au report d’entrée en vigueur de la taxation élargie de certains véhicules d’occasion.
 
@@ -5299,7 +5178,6 @@ Les ajustements de TAIRAVLFE permettront de renforcer le caractère incitatif de
 Option n° 2 : Cette option permettrait d’annoncer dès le PLF 2026 la poursuite de la trajectoire pluriannuelle des taxes annuelles sur les émissions de CO2 et les émissions de polluants. Cela permettrait ainsi de maintenir la visibilité nécessaire aux acteurs économiques, et aux constructeurs de s’adapter. Le paramétrage proposé permettra en outre de renforcer l’incitation à acquérir des véhicules propres et moins nocifs pour l’environnement, tout en évitant une hausse significative et brutale des taxes annuelles.
 
 <!-- p. 131 -->
-<!-- entete-page: Projet de loi de finances 131 -->
 
 De la même manière que l’option 1, l’option 2 présenterait les mêmes bénéfices concernant la TAIRAVLFE.
 
@@ -5342,7 +5220,6 @@ S’agissant de la formule de calcul de la puissance administrative, les disposi
 S’agissant de la taxe sur les émissions de dioxyde de carbone (dite malus CO2), les dispositions à modifier sont les articles L. 421-62 (modification), L. 421-64 (modification) et L. 421-66 (modification) du code des impositions sur les biens et services.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances -->
 
 S’agissant de la taxe sur la masse en ordre de marche (dite malus masse), les dispositions à modifier sont les articles L. 421-74 (abrogation), L. 421-75 (modification), L. 421-77 (modification), L. 421-78 à L. 421-79-1 (modification) du code des impositions sur les biens et services.
 
@@ -5375,7 +5252,6 @@ Pour le reste, et à l’exception des modifications portant sur les articles L.
 Il est en effet prévu de faire figurer dans le code des impositions sur les biens et services, sans attendre, les barèmes et abattements qui seront applicables en 2027 et 2028 concernant la taxe sur les émissions de CO2 (malus CO2) et la taxe sur la masse en ordre de marche (malus masse).
 
 <!-- p. 133 -->
-<!-- entete-page: Projet de loi de finances 133 -->
 
 ### 4. Impact de la disposition envisagée
 
@@ -5424,7 +5300,6 @@ Une réduction des émissions de gaz à effet de serre et des émissions de poll
 Ces mesures n’ont pas d’impact sur la jeunesse.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Projet de loi de finances -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -5479,7 +5354,6 @@ Cette mesure présente un gain annuel pour l’État de 180 M€ à compter de 2
 La mesure n’a pas d’incidence sur l’emploi public et la charge administrative.
 
 <!-- p. 135 -->
-<!-- entete-page: Projet de loi de finances 135 -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -5520,7 +5394,6 @@ La doctrine administrative sera mise à jour afin de tenir compte du recentrage 
 Le dispositif de déduction exceptionnelle prévu à l’article 39 decies A du CGI ne sera plus applicable aux véhicules fonctionnant aux énergies carbonées à compter du 1er janvier 2027.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances -->
 
 ### ARTICLE 14 : Ajustements de la taxe sur l'utilisation par les poids lourds de certaines voies du domaine public routier (écotaxe alsacienne)
 
@@ -5573,7 +5446,6 @@ II. – Le chapitre XI du titre Ier du code de la voirie routière est ainsi mod
 « Art. L. 119-22-1. – L’État notifie à la Commission européenne la dérogation prévue par les deuxième à sixième alinéas du paragraphe 2 de l’article 7 octies de la directive Eurovignette. »
 
 <!-- p. 137 -->
-<!-- entete-page: Projet de loi de finances 137 -->
 
 III. – Le présent article entre en vigueur le 1er janvier 2027.
 
@@ -5606,7 +5478,6 @@ Dans le cadre des travaux conduits avec la CEA et la RGE en amont de la mise en 
 Actuellement, seuls certains véhicules dispensés de chronotachygraphe peuvent, après délibération des collectivités concernées, être exonérés de la taxe (cf. l’article L. 421-215, 2° à 5° du CIBS), alors que la directive Eurovignette permet d’exonérer tous les véhicules dispensés de chronotachygraphe en droit interne (article 7, §9, a).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances -->
 
 Dans ce contexte, les collectivités sont sollicitées par des demandes d’exonération de propriétaires de véhicules dispensés de chronotachygraphe mais qui ne sont pas mentionnés aux articles L. 421-215 à L. 421-217-2 du CIBS, parmi les véhicules éligibles à une exonération de la taxe.
 
@@ -5647,7 +5518,6 @@ Pour harmoniser les possibilités d’exonération des véhicules dispensés de 
 - la première consiste à déterminer directement dans la loi la liste des véhicules qui sont dispensés de chronotachygraphe en droit interne et qui, à ce titre, pourraient donc être exonérés de taxe sur délibération de la collectivité compétente ;
 
 <!-- p. 139 -->
-<!-- entete-page: Projet de loi de finances 139 -->
 
 - la seconde consiste à renvoyer à un décret d’État le soin de déterminer la liste de ces véhicules, laquelle figure déjà à l’article R. 3313-2 du code des transports.
 
@@ -5692,7 +5562,6 @@ S’agissant de la modulation du tarif d’infrastructure, l’option 2 est rete
 L’article 34 de la Constitution dispose que l’assiette, le taux et les modalités de recouvrement des impositions de toute nature sont du domaine de la loi.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances -->
 
 Le 2° du I de l’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF), tel que modifié par la loi organique n° 2021-1836 du 28 décembre 2021, dispose que la loi de finances de l’année, dans sa première partie, « comporte les dispositions relatives aux ressources de l’État ».
 
@@ -5747,7 +5616,6 @@ Les modifications proposées par le présent article sont conformes à la direct
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: Projet de loi de finances 141 -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -5800,7 +5668,6 @@ Sans objet.
 La taxe n’ayant pas encore été mise en place par les collectivités, la mesure proposée n’entraînera pas de diminution des recettes des collectivités concernées qui en sont affectataires, d’autant plus que les exonérations permises par le présent projet d’article dépendront en tout état de cause des délibérations prises par ces collectivités.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances -->
 
 <!-- tableau id=p142-t132 pages=142 -->
 - **Titre** : 4.2.2. Incidences sur l’emploi public et la charge administrative
@@ -5847,7 +5714,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 143 -->
-<!-- entete-page: Projet de loi de finances 143 -->
 
 ### ARTICLE 15 : Stabilité des prélèvements sur les transports au bénéfice d’Île-de-France Mobilités
 
@@ -5898,7 +5764,6 @@ La taxe frappe l’ensemble des véhicules, sous réserve de certaines exonérat
 - certaines catégories de véhicules (le tarif est nul pour les véhicules des catégories L1e et L2e et est réduit de moitié pour les véhicules des catégories L3e et L4e ; il est réduit de moitié pour tracteurs routiers de la catégorie N1 et les véhicules des catégories M2, M3, N2 et N3 ; enfin, les véhicules des catégories C, T, R et S et les machines agricoles automotrices n’ayant pas fait l’objet d’une réception européenne sont exonérés) ;
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances -->
 
 - certaines situations particulières (sont exonérés les véhicules acquis suite à des intempéries ou dans certaines situations familiales) ;
 
@@ -5943,7 +5808,6 @@ L’objectif est d’assurer la poursuite du financement d’Île-de-France Mobi
 Option n° 1 : Prévoir une augmentation du plafond légal de taxe sur l’immatriculation des véhicules de 13 €, spécifiquement pour la région Île-de-France.
 
 <!-- p. 145 -->
-<!-- entete-page: Projet de loi de finances 145 -->
 
 Option n° 2 : Instaurer une majoration de taxe sur le transport aérien de passagers (TTAP) dans la limite de 0,8 euros entre le 1er avril et le 31 décembre 2026 et de 0,6 euro à compter du 1er janvier 2027 sur tout embarquement ou débarquement (sans correspondance) de voyageurs dans les aéroports de Paris-Charles de Gaulle et de Paris-Orly. Cette majoration serait mise en œuvre à condition que le tarif de la taxe régionale sur l’immatriculation fixé par la région Île-de-France atteigne 60 €, soit le plafond légal actuel. Prévoir en outre une majoration spécifique de taxe régionale sur l’immatriculation dans la limite de 10 €, à la main de l’établissement Île-de-France Mobilités.
 
@@ -5982,7 +5846,6 @@ La taxe régionale sur l’immatriculation n’est pas harmonisée au niveau eur
 La mesure est d’application immédiate.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances -->
 
 ### 4. Impact de la disposition envisagée
 
@@ -6041,7 +5904,6 @@ Les estimations budgétaires sur lesquelles repose la définition du plafond de 
 Aucune consultation obligatoire n’est requise.
 
 <!-- p. 147 -->
-<!-- entete-page: Projet de loi de finances 147 -->
 
 ### 5.2. Consultations facultatives
 
@@ -6062,7 +5924,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances -->
 
 ### ARTICLE 16 : Renforcement des incitations à l’utilisation d’énergie renouvelable dans les transports
 
@@ -6119,7 +5980,6 @@ III. – L’article 105 de la loi n° 2023-1322 du 29 décembre 2023 de finance
 Les objectifs d’utilisation d’énergie renouvelable dans les transports sont harmonisés au niveau européen. La directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (ENR), dite directive « RED II », fixait jusqu’à récemment un objectif d’utilisation d’ENR de 14 % en 2030 dans le secteur des transports.
 
 <!-- p. 149 -->
-<!-- entete-page: Projet de loi de finances 149 -->
 
 En France, le principal levier fiscal permettant l’atteinte de ce dernier objectif est la taxe incitative relative à l’utilisation d’énergie renouvelable dans les transports (TIRUERT), dont les paramètres sont définis en vue de traduire les orientations européennes au niveau national.
 
@@ -6144,7 +6004,6 @@ Les principales modifications intervenues depuis 2017 sont les suivantes :
 - depuis le 1er janvier 2019 : réécriture de la taxe, renommée en TIRIB, afin de clarifier ses règles de calcul, augmentation des objectifs d’incorporation (+0,4 % pour les essences et +0,2 % pour les gazoles) et renforcement des conditions de traçabilité pour les huiles de cuisson usagées ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances -->
 
 - depuis le 1er janvier 2020 : augmentation des objectifs (+0,3 % pour les essences et +0,1 % pour les gazoles), exclusion des produits à base d’huile de palme, diminution du plafonnement du tallol et renforcement des obligations de traçabilité pour l’ensemble des matières premières faisant l’objet d’une comptabilisation avantageuse, notamment les résidus sucriers ;
 
@@ -6173,7 +6032,6 @@ En ce sens, l’article 105 de la loi n° 2023-1322 du 29 décembre 2023 de fina
 Dans ce cadre, la direction générale de l’énergie et du climat a lancé une consultation publique le 12 mai 2025 visant à permettre d’établir les contours d’un nouveau dispositif légal qui respecte ces différentes contraintes, en particulier celui d’assurer une progressivité de la transition. Deux éléments essentiels de ce dispositif sont, d’une part, qu’il n’aurait pas un caractère fiscal et, d’autre part, qu’il organise une articulation des différents critères plutôt qu’une juxtaposition de manière indépendante. Ces deux éléments sont incontournables afin d’assurer la robustesse du nouveau cadre juridique au jeu des différentes contraintes européennes (cadre propre aux énergies renouvelables, droit des aides d’État, droit fiscal harmonisé) et de disposer de la souplesse nécessaire pour gérer les différentes situations, en particulier préserver l’équilibre des filières et réagir face aux imprévus.
 
 <!-- p. 151 -->
-<!-- entete-page: Projet de loi de finances 151 -->
 
 Il ressort notamment des retours des acteurs publics que la date initialement envisagée au 1er janvier 2026 serait prématurée.
 
@@ -6210,7 +6068,6 @@ Option n° 1 : cette option est cohérente avec le calendrier initialement fixé
 Option n° 2 : cette option permet de mieux anticiper et de mieux préparer avec les acteurs la transition vers le nouveau dispositif.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -6243,7 +6100,6 @@ La directive RED précise notamment les différentes modalités de comptabilisat
 Par ailleurs, le 2 de l’article premier de la directive (UE) 2020/262 du Conseil du 19 décembre 2019 établissant le régime général d’accise permet de prélever des taxes additionnelles à l’accise sur les carburants à condition qu’elles poursuivent une finalité spécifique. La TIRUERT correspond au cas des taxes additionnelles précitées, sa finalité spécifique étant caractérisée par une structure de taxation qui traduit une finalité non budgétaire (arrêt de la Cour de justice de l’Union européenne du 27 février 2014, aff. C-82/12, point 32).
 
 <!-- p. 153 -->
-<!-- entete-page: Projet de loi de finances 153 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -6302,7 +6158,6 @@ Le renforcement du soutien aux énergies renouvelables contribue à sécuriser d
 Le recours accru aux énergies renouvelables, au détriment de l’énergie fossile, conduit directement à la réduction des émissions de gaz à effet de serre.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Projet de loi de finances -->
 
 Compte tenu de la priorité donnée aux matières premières avancées, la mesure favorisera spécifiquement le développement des solutions modernes et innovantes qui sont les plus performantes au plan environnemental.
 
@@ -6353,7 +6208,6 @@ Néant.
 Néant.
 
 <!-- p. 155 -->
-<!-- entete-page: Projet de loi de finances 155 -->
 
 ### ARTICLE 17 : Mesures diverses de correction, clarification et coordination en matière de fiscalité sectorielle
 
@@ -6420,7 +6274,6 @@ d) A la sixième ligne :
 i) A la deuxième colonne, le nombre : « 0,01 » est remplacé par le nombre : « 0,02 » ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances -->
 
 ii) A la troisième colonne, le nombre : « 0,01 » est remplacé par le nombre : « 0,02 » ;
 
@@ -6487,7 +6340,6 @@ c) Le III est remplacé par les dispositions suivantes :
 « 2° La prise de contrôle de la société titulaire de l’agrément.
 
 <!-- p. 157 -->
-<!-- entete-page: Projet de loi de finances 157 -->
 
 « La société acquéreuse est présumée exercer ce contrôle lorsqu’elle dispose, directement ou indirectement, d’une fraction des droits de vote ou des titres égale ou supérieure à 33,33 % et qu’aucun autre associé ou actionnaire ne détient, directement ou indirectement, une fraction supérieure à la sienne.
 
@@ -6540,7 +6392,6 @@ VI. – L’article 75 de la loi n° 2025-127 du 14 février 2025 de finances po
 « 13° Au 1er janvier 2027, l’article L. 312-106-1 est remplacé par les dispositions suivantes :
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances -->
 
 « « Art. L. 312-106-1. – Sans préjudice de l’article L. 180-1, sont applicables au contrôle de l’accise à laquelle sont soumis les produits autres que les charbons, les gaz naturels et l’électricité, les dispositions des articles 60 - 1 à 60 - 10, 61, 62 à 64 et 67 quinquies B du code des douanes. » » ;
 
@@ -6575,7 +6426,6 @@ En application de l’article 262-0 bis du code général des impôts (CGI), les
 Le marché de la détaxe avec l’introduction du système dit de la double-vente a permis l’émergence d’opérateurs de détaxe fournissant des prestations de services entièrement dématérialisées. Cette évolution nécessite cependant l’introduction de garanties supplémentaires encadrant l’exercice de leur activité, afin de prévenir les risques en matière de fraude à la TVA.
 
 <!-- p. 159 -->
-<!-- entete-page: Projet de loi de finances 159 -->
 
 Si le dispositif actuel prévoit des sanctions financières en cas de manquement aux obligations pesant sur les opérateurs agréés, aucune sanction équivalente n’est toutefois prévue à l’encontre des entités exerçant sans agrément, ou qui poursuivraient leur activité malgré le retrait de celui-ci par l’administration.
 
@@ -6608,7 +6458,6 @@ L’article 18 de la loi n° 2025-127 de finances pour 2025 a réformé les taxe
 Le livre I du CIBS prévoit les dispositions générales applicables, sauf mention contraire, à l’ensemble des taxes prévues par ce code. Alors que ces taxes étaient pour la plupart auto liquidées, de nouvelles taxes ont été introduites lors du dernier projet de loi de finances et ont rendu trop restrictives certaines dispositions de ce livre général, qui visaient spécifiquement les taxes donnant lieu à une déclaration pour les dispositions relatives aux acomptes.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances -->
 
 L’article 1647 du CGI définit les taux des prélèvements qui sont effectués par l’État au titre des frais d’assiette et de recouvrement sur le montant de divers droits, taxes, redevances et autres impositions qu’il recouvre au profit de comptes, fonds ou organismes divers. À défaut de dispositions spécifiques contraires, le b du I de cet article prévoit qu’un taux de prélèvement de 4 % s’applique au montant de ces recouvrements.
 
@@ -6653,7 +6502,6 @@ L’article 161 de la loi n° 2020-1721 du 29 décembre 2021 a complété l’ar
 L’ordonnance n° 2021-1843 du 22 décembre 2021 portant partie législative du CIBS et transposant diverses normes du droit de l’Union européenne a mis en œuvre le volet législatif de l’ensemble des transferts, à l’exception de celui des taxes gérées par le Centre national du cinéma et de l’image animée (CNC) et du recouvrement des amendes douanières juridictionnelles, et a créé le CIBS.
 
 <!-- p. 161 -->
-<!-- entete-page: Projet de loi de finances 161 -->
 
 L’article 128 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 a habilité le Gouvernement à légiférer par ordonnance pour finaliser les mesures afférentes au transfert, d’une part, et pour poursuivre la recodification des impositions sur les biens et services en l’étendant aux impositions non sectorielles que sont la TVA et les octrois de mer, d’autre part.
 
@@ -6682,7 +6530,6 @@ L’article 53 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 202
 Enfin, plusieurs habilitations sont intervenues pour permettre au Gouvernement de recodifier, à droit constant, la fiscalité sectorielle sur les biens et services par ordonnance, ce qui a permis de commencer à regrouper un certain nombre des taxes en question au sein du code des impositions sur les biens et services (cf. notamment le VII de l’article 111 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 adopté dans le prolongement d’une précédente habilitation). Par ailleurs, et dans la continuité de cet exercice, le XVI de l’article 75 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 a habilité le Gouvernement à prendre par ordonnance les mesures relevant du domaine de la loi à l’effet d’opérer la transcription en impositions de toutes natures des redevances perçues pour services rendus par l’État en matière de surveillance et de sécurité pour l’aviation civile.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -6713,7 +6560,6 @@ Cette situation avait déjà été rencontrée pour le cas des RAR de la TVA à 
 Au surplus, la quasi-totalité des RAR des accises sur les alcools et les tabacs et des autres prélèvements obéissant aux mêmes règles devraient correspondre à des cas de régularisation et donc rester de la compétence de recouvrement de la DGDDI.
 
 <!-- p. 163 -->
-<!-- entete-page: Projet de loi de finances 163 -->
 
 #### 1.3.3. Aménagement de l’exonération de taxe pour frais de chambres de commerce et d’industrie (TCCI) en faveur des artisans établis dans la circonscription d’une chambre de métiers et de l’artisanat
 
@@ -6744,7 +6590,6 @@ Elle permet également de renforcer les garanties financières en créant une al
 Les ajustements proposés visent à permettre :
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances -->
 
 - d’une part, la réalisation de contrôles effectifs en matière d’accise sur les énergies autres que les charbons, les gaz naturels et l’électricité et ainsi de lutter plus efficacement contre la fraude ;
 
@@ -6785,7 +6630,6 @@ Option n° 1 : Maintenir les règles en vigueur en matière fiscale, sans tenir 
 Option n° 2  : Tirer les conséquences de la création de l’EPCIC en lieu et place de la CCI de Corse par la loi n° 2025-640 du 15 juillet 2025 en adaptant l’application des exonérations et abattements dans la circonscription de l’EPCIC.
 
 <!-- p. 165 -->
-<!-- entete-page: Projet de loi de finances 165 -->
 
 #### 2.1.4. Diverses autres dispositions
 
@@ -6824,7 +6668,6 @@ Une modification législative est nécessaire pour modifier le taux de prélève
 Il en va de même de la prolongation des habilitations du Gouvernement à recodifier, à droit constant, la fiscalité sectorielle sur les biens et services et à transformer en taxes les redevances de sécurité aérienne.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -6875,7 +6718,6 @@ Décret n° 2020-68 du 30 janvier 2020, article 16.
 Arrêté déterminant le niveau de la garantie financière nécessaire pour obtenir l’agrément pour les sociétés nouvellement créées.
 
 <!-- p. 167 -->
-<!-- entete-page: Projet de loi de finances 167 -->
 
 #### 3.2.2. Ajustements des modalités de contrôle et de recouvrement des accises dans le cadre de leur transfert de la direction générale des douanes et droits indirects à la direction générale des finances publiques
 
@@ -6934,7 +6776,6 @@ Si l’accise sur les énergies est harmonisée au niveau européen, le droit de
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -6993,7 +6834,6 @@ Cette mesure présente un impact non-chiffrable pour les collectivités locales 
 Le taux actuel du prélèvement des frais d’assiette et de recouvrement est de 4 % (défini au I b de l’article 1647 du CGI) et produit un rendement de 0,7 M€.
 
 <!-- p. 169 -->
-<!-- entete-page: Projet de loi de finances 169 -->
 
 Le présent projet propose une diminution du taux à 2,5 %. Cette baisse présente un coût inférieur à 0,5 M€.
 
@@ -7024,7 +6864,6 @@ Aucun.
 Aucune, la mesure étant d’application pérenne.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances -->
 
 ### ARTICLE 18 : Rationalisation de la fiscalité sur les énergies de chauffage
 
@@ -7095,7 +6934,6 @@ c) Le tableau du deuxième alinéa est ainsi rédigé :
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: Projet de loi de finances 171 -->
 
 Entreprises et assimilées 20,04
 
@@ -7155,7 +6993,6 @@ b) Au 1° et au premier alinéa du 2°, les mots : « L’électricité » sont 
 « Lorsque ce moment intervient postérieurement à la fin de la cinquième année qui suit l’exigibilité, aucune accise n’est constatée. »
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Projet de loi de finances -->
 
 II. – L’article 1727 A du code général des impôts est ainsi rétabli :
 
@@ -7198,7 +7035,6 @@ Le mécanisme existant est fondé sur l’obligation pour les fournisseurs d’�
 Afin de répondre à ces défauts, le nouveau dispositif repose sur une acquisition directe, par le gestionnaire de réseau, des engagements de disponibilité correspondant à ses besoins auprès des producteurs. Le gestionnaire couvrira ses coûts par un prélèvement pesant sur les actuels obligés du mécanisme de capacité, à savoir les fournisseurs d’électricité. Cette nouvelle approche renforce l’efficacité du dispositif, en permettant d’ajuster la détermination des heures de pointe de manière plus dynamique et cohérente avec les enjeux de sécurité d’approvisionnement d’un système amené à intégrer davantage de moyens de production avec énergie fatale (c’est-à-dire l’énergie perdue si elle n’est pas utilisée au moment où elle est disponible). Elle assure aussi de manière pérenne la faculté de soutenir le stockage et l’effacement par des enchères pluriannuelles de capacité.
 
 <!-- p. 173 -->
-<!-- entete-page: Projet de loi de finances 173 -->
 
 Le montant de la nouvelle taxe est égal aux coûts supportés par le gestionnaire de réseau pour l’acquisition des engagements de disponibilité, réparti entre chaque fournisseur à hauteur des consommations à la pointe de son portefeuille. Elle a ainsi le caractère d’un impôt de répartition.
 
@@ -7237,7 +7073,6 @@ Le IV de l’article 19 de la loi de finances pour 2025 précise que ces disposi
 [^1]: [1 Cf. https ://www.impots.gouv.fr/actualite/consommation-denergie-tarifs-normaux-des-accises-en-2025 et l’arrêté du 24 juillet 2025 actualisant l’arrêté du 13 décembre 2022 constatant divers tarifs et seuils de régime d’impositions relatifs à certaines impositions sur les biens et services. ]
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances -->
 
 #### 1.2.2 Les tarifs normaux de l’accise sur les énergies de chauffage
 
@@ -7278,7 +7113,6 @@ L’indexation des tarifs normaux d’accise sur l’électricité et les énerg
 - d’autre part, les niveaux d’inflation peuvent être fortement affectés par des éléments volatils, dont les prix des énergies sur les marchés internationaux, ce qui peut conduire l’accise à accroître l’incertitude existant naturellement sur les prix.
 
 <!-- p. 175 -->
-<!-- entete-page: Projet de loi de finances 175 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -7315,7 +7149,6 @@ Option n° 1 : aligner la date d’indexation sur l’inflation de l’accise su
 Option n° 2 : aligner la date d’indexation sur l’inflation de l’accise sur l’électricité sur la date applicable pour l’indexation sur l’inflation de l’accise sur les combustibles et substituer, pour le calcul de l’inflation, l’indice d’inflation sous-jacente.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -7362,7 +7195,6 @@ Sont modifiés :
 Est par ailleurs créé dans le CIBS un article L. 312-99-1.
 
 <!-- p. 177 -->
-<!-- entete-page: Projet de loi de finances 177 -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -7415,7 +7247,6 @@ La prise en compte de la rémanence de TVA liée au mécanisme de capacité a un
 Cette mesure n’a pas d’incidence en matière d’égalité entre les femmes et les hommes.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances -->
 
 #### 4.1.4. Incidences sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre...)
 
@@ -7472,7 +7303,6 @@ Modification des textes suivants :
 - Arrêté modifiant l’arrêté du 13 décembre 2022 constatant divers tarifs et seuils de régime d’impositions relatifs à certaines impositions sur les biens et services modifié.
 
 <!-- p. 179 -->
-<!-- entete-page: Projet de loi de finances 179 -->
 
 ### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -7483,7 +7313,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 La mesure est d’application pérenne et ne requiert aucun suivi particulier.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances -->
 
 ### ARTICLE 19 : Majoration du tarif de l'IFER pour les centrales de production d'énergie électrique d'origine photovoltaïque installées avant 2021
 
@@ -7518,7 +7347,6 @@ Cette disposition qui s’applique aux impositions établies à compter du 1er j
 Le produit de la composante de l’IFER relative aux centrales de production d’énergie électrique d’origine photovoltaïque est réparti entre le bloc communal et le département. La fraction revenant au bloc communal varie selon la situation de la commune au regard de l’intercommunalité.
 
 <!-- p. 181 -->
-<!-- entete-page: Projet de loi de finances 181 -->
 
 En 2024, l’IFER portant sur les installations de production d’électricité d’origine photovoltaïque porte sur plus de 10 600 établissements, pour un produit total s’élevant à 68,7 M€. Plus de 6 600 établissements sont redevables du tarif normal de l’IFER pour les centrales mises en service jusqu’au 1er janvier 2021.
 
@@ -7557,7 +7385,6 @@ Option n° 2 : appliquer la hausse tarifaire à l’ensemble des centrales photo
 L’option n° 1, en ne ciblant que les centrales mises en service au plus tard le 1er janvier 2021, permet d’éviter de décourager les investissements dans la filière solaire et de cibler les installations les plus anciennes dont le soutien a un impact plus important pour les finances publiques et qui sont déjà totalement ou largement amorties. Le jalon du 1er janvier 2021 permet d’assurer une cohérence avec la loi de finances pour 2020 qui a instauré un tarif réduit pour les installations mises en service après le 1er janvier 2021, et de garantir aux contribuables exploitant une installation implantée depuis 2021 le bénéfice de la réduction escomptée du montant de leur imposition pendant vingt ans telle que prévue par les textes depuis cette date.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances -->
 
 L’option n° 2, en touchant indifféremment toutes les installations photovoltaïques, pourrait s’avérer d’un rendement supérieur, mais elle risque de pénaliser et décourager les investissements dans la filière solaire. Elle risque aussi de porter atteinte à la sécurité juridique de la mesure en privant les contribuables exploitant une installation mise en service après le 1er janvier 2021 d’un tarif réduit fixe d’IFER pendant une période de vingt ans. De surcroît, en l’absence de jalon temporel au-delà duquel les installations ne sont plus soumises à cette majoration, cette option pourrait renforcer l’incertitude des porteurs de projets et les amener à demander un niveau de soutien supérieur à l’avenir, ce qui pourrait renchérir le coût pour l’État du soutien au photovoltaïque.
 
@@ -7598,7 +7425,6 @@ Cette mesure ne vise pas à transposer en droit français des normes juridiques 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: Projet de loi de finances 183 -->
 
 <!-- tableau id=p183-t132 pages=183 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer
@@ -7658,7 +7484,6 @@ La mesure n’a pas d’incidence spécifique sur la jeunesse.
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances -->
 
 <!-- tableau id=p184-t120 pages=184 -->
 | Sécurité sociale |  |  |  |
@@ -7696,7 +7521,6 @@ Sans objet.
 La mesure est d’application temporaire. Elle s’appliquera pendant trois ans à compter de l’entrée en vigueur de la loi de finances pour 2026.
 
 <!-- p. 185 -->
-<!-- entete-page: Projet de loi de finances 185 -->
 
 ### ARTICLE 20 : Aménagement des redevances des agences de l'eau
 
@@ -7745,7 +7569,6 @@ b) Après le III, il est inséré un III bis ainsi rédigé :
 II. – Le présent article entre en vigueur le 1er janvier 2026.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances -->
 
 ## Évaluation préalable de l’article
 
@@ -7794,7 +7617,6 @@ Les dernières modifications de cette redevance sont issues des articles 101 de 
 En parallèle, les modifications apportées à l’article L. 213-11-6 du code de l’environnement, conduisent à la taxation d’office du redevable dans ces mêmes circonstances et partant à une majoration supplémentaire de son imposition.
 
 <!-- p. 187 -->
-<!-- entete-page: Projet de loi de finances 187 -->
 
 #### 1.2.2. Modalités d’indexation sur l’inflation des tarifs de la redevance pour prélèvement sur la ressource en eau
 
@@ -7833,7 +7655,6 @@ Toutefois, une même agence peut englober plusieurs bassins hydrographiques pour
 Les modifications apportées conjointement aux articles L. 213-10-2 et L. 213-11-6 du code l’environnement par l’article 101 de la loi de finances pour 2024 conduisent à dupliquer une sanction pour le redevable de la redevance sur la pollution de l’eau d’origine non domestique s’il méconnait l’obligation de suivi régulier de ses rejets.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances -->
 
 En effet, celui-ci est premièrement pénalisé par l’application de la majoration d’assiette de 40 % prévue au II ter de l’article L. 213-10-2 du code de l’environnement, et deuxièmement imposé selon une procédure de taxation d’office, conformément à L. 213-11-6 du code l’environnement, qui conduit à augmenter le montant de l’impôt dû à hauteur de 40 %.
 
@@ -7872,7 +7693,6 @@ Ainsi, afin d’aligner la qualité de redevable sur la capacité d’améliorer
 Un ajustement est alors nécessaire pour que la collectivité redevable puisse être remboursée de la part de redevance due au titre des volumes déversés facturés auprès des usagers du service d’assainissement collectif de l’autre collectivité.
 
 <!-- p. 189 -->
-<!-- entete-page: Projet de loi de finances 189 -->
 
 #### 1.3.5. Fixation par bassin hydrographique des tarifs de la redevance sur la consommation d’eau potable et des redevances dites de « performance »
 
@@ -7909,7 +7729,6 @@ Elles garantissent dès lors, dans ce cas spécifique où une convention de dév
 En outre, les nouveautés introduites à l’article L. 213-10-7 du code de l’environnement prévoient que ce redevable puisse être remboursé de cette charge fiscale à hauteur de la part de redevance due au titre des volumes facturés aux usagers du service d’assainissement collectif de la commune qui déverse les eaux usées.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances -->
 
 #### 1.4.5. Fixation par bassin hydrographique des tarifs de la redevance sur la consommation d’eau potable et des redevances dites de « performance »
 
@@ -7958,7 +7777,6 @@ L’option 2 est cohérente avec l’objectif poursuivi par la redevance sur la 
 Au contraire de l’option 2, l’option 1 méconnaît la nature comportementale de la taxe en vertu de laquelle le redevable doit être en mesure de diminuer le montant dû par son action.
 
 <!-- p. 191 -->
-<!-- entete-page: Projet de loi de finances 191 -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -8017,7 +7835,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -8078,7 +7895,6 @@ Sans objet.
 Plusieurs réunions ont été conduites avec les industriels concernés par la hausse des factures d’eau.
 
 <!-- p. 193 -->
-<!-- entete-page: Projet de loi de finances 193 -->
 
 Les cas de maîtrise d’ouvrage complexe pour l’application de la redevance pour la performance des systèmes d’assainissement collectif ont fait l’objet d’échanges avec les membres du Comité consultatif sur le prix et la qualité des services publics d’eau potable et du groupe de travail sur les conventions et contrats.
 
@@ -8097,7 +7913,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances -->
 
 ### ARTICLE 21 : Verdissement de la fiscalité sur les déchets
 
@@ -8148,7 +7963,6 @@ a) Au début du chapitre, il est ajouté une section 1 ainsi rédigée :
 b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigées :
 
 <!-- p. 195 -->
-<!-- entete-page: Projet de loi de finances 195 -->
 
 « Section 3
 
@@ -8209,7 +8023,6 @@ b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigé
 « 1° La réception de déchets en vue de leur stockage dans une installation classée autorisée au titre du stockage de déchets située sur le territoire de taxation mentionné à l’article L. 433-46 ;
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances -->
 
 « 2° Le transfert transfrontalier de déchets en vue de leur stockage depuis le territoire de taxation à destination d’une installation située hors de ce territoire et soumise à une réglementation équivalente à l’autorisation mentionnée au 1°.
 
@@ -8262,7 +8075,6 @@ b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigé
 « b) Il répond aux critères déterminés par arrêté conjoint du ministre chargé du budget et du ministre chargé de l’environnement caractérisant l’impossibilité technique de toute valorisation ;
 
 <!-- p. 197 -->
-<!-- entete-page: Projet de loi de finances 197 -->
 
 « 2° Le déchet dangereux issu du traitement thermique de déchets ayant fait l’objet d’une réception soumise à la taxe sur les déchets incinérés ou à une mesure équivalente sur un territoire étranger.
 
@@ -8324,7 +8136,6 @@ b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigé
 « Art. L. 433-61. – Lorsque l’opération intervient sur le territoire d’une collectivité relevant de l’article 73 de la Constitution, le tarif mentionné à l’article L. 433-56 pour les déchets non dangereux est minoré d’une proportion comprise entre 20 % et 80 %.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances -->
 
 « La proportion mentionnée au premier alinéa est déterminée par arrêté conjoint des ministres chargés du budget, de l’outre-mer et de l’environnement en fonction de l’ampleur des investissements éligibles en cours ou engagés en faveur du tri ou de la valorisation des déchets.
 
@@ -8393,7 +8204,6 @@ b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigé
 « Art. L. 433-72. – Les règles relatives au champ d’application de la taxe sur les déchets incinérés sont déterminées par les dispositions du titre I du livre Ier, par celles du titre I du livre IV et par celles de la présente sous-section.
 
 <!-- p. 199 -->
-<!-- entete-page: Projet de loi de finances 199 -->
 
 « Paragraphe 1
 
@@ -8468,7 +8278,6 @@ b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigé
 « Dispositions générales
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances -->
 
 « Art. L. 433-84. – Le montant de la taxe est égal, pour chaque réception ou transfert transfrontalier constitutif d’un fait générateur, au produit des facteurs suivants :
 
@@ -8526,7 +8335,6 @@ b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigé
 « Art. L. 433-90. – Pour les déchets réceptionnés dans une installation classée autorisée au titre du traitement thermique de déchets non dangereux et qui assure le traitement de déchets des ménages et assimilés, le tarif prévu au 2° de l’article L. 433-84 peut faire l’objet d’une majoration dont le montant est déterminé par la commune ou les communes mentionnées à l’article L. 2333-92 du code général des collectivités territoriales dans la limite de 2 € par tonne.
 
 <!-- p. 201 -->
-<!-- entete-page: Projet de loi de finances 201 -->
 
 « La majoration est fixée pour chaque année civile au plus tard le 14 octobre de l’année précédente.
 
@@ -8583,7 +8391,6 @@ b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigé
 « Art. L. 433-101. – Les règles relatives au paiement de la taxe sur les déchets incinérés sont déterminées par les dispositions du titre VI du livre Ier et par celles de la présente sous-section.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances -->
 
 « Art. L. 433-102. – La taxe est acquittée au moyen d’acomptes.
 
@@ -8642,7 +8449,6 @@ b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigé
 « Art. L. 433-112. – Le fait générateur de la taxe est constitué par l’achèvement de l’année civile au cours de laquelle les conditions cumulatives suivantes sont remplies :
 
 <!-- p. 203 -->
-<!-- entete-page: Projet de loi de finances 203 -->
 
 « 1° Une responsabilité élargie est mise en œuvre au titre de la production d’emballages en plastique ;
 
@@ -8711,7 +8517,6 @@ b) Après la section 2, sont insérées des sections 3, 4, 5 et 6 ainsi rédigé
 « Art. L. 433-120. – Le tarif mentionné au 2° de l’article L. 433-119 est égal au tarif mentionné à l’article L. 433-116.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances -->
 
 « Art. L. 433-121. – La part dans le marché national des bouteilles pour boissons de la responsabilité élargie mentionnée au 3° de l’article L. 433-15 s’entend du quotient entre :
 
@@ -8778,7 +8583,6 @@ d) Au 1er janvier 2029, au 1° de l’article L. 433-107, après les mots : « a
 e) Au 1er janvier 2030 :
 
 <!-- p. 205 -->
-<!-- entete-page: Projet de loi de finances 205 -->
 
 i) Au premier alinéa de l’article L. 433-61, après les mots : « relevant de l’article 73 de la Constitution », sont insérés les mots : « , à l’exception de La Réunion, » ;
 
@@ -8845,7 +8649,6 @@ ii) La seconde phrase est supprimée ;
 5° A l’article L. 2333-95 :
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances -->
 
 a) Les I et II sont abrogés ;
 
@@ -8924,7 +8727,6 @@ ix) Au trente-deuxième alinéa, la référence : « L. 433-8 » est remplacée 
 x) Au trente-cinquième alinéa, la référence : « L. 433-9 » est remplacée par la référence : « L. 433-15 » ;
 
 <!-- p. 207 -->
-<!-- entete-page: Projet de loi de finances 207 -->
 
 xi) Au trente-huitième alinéa, la référence : « L. 433-10 » est remplacée par la référence : « L. 433-16 » ;
 
@@ -9015,7 +8817,6 @@ l’article L. 433-7
 radioactifs
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances -->
 
 <!-- tableau id=p208-t114 pages=208 -->
 |  |
@@ -9087,7 +8888,6 @@ Les proportions prévues à l’article L. 433-61 et à l’article L. 433-92 du
 Jusqu’à l’intervention des textes pris pour l’application de l’article L. 161-1 du code des impositions sur les biens et services, sont déclarées dans les conditions prévues par le I de l’article 266 undecies du code des douanes, dans sa rédaction en vigueur le 31 décembre 2025, la taxe sur les déchets radioactifs métalliques stockés et autres déchets métalliques stockés avec ces derniers mentionnée à l’article L. 433-32 du code des impositions sur les biens et services, la taxe les déchets mis en décharge mentionnée à l’article L. 433-43 du même code et la taxe les déchets incinérés mentionnée à l’article L. 433-72 du même code.
 
 <!-- p. 209 -->
-<!-- entete-page: Projet de loi de finances 209 -->
 
 Les obligations mentionnées aux articles L. 433-41, L. 433-67 et L. 433-100 du code des impositions sur les biens et services restent régies, jusqu’à l’intervention des textes pris pour l’application de ces articles, par le III de l’article 266 undecies du code des douanes, dans sa rédaction en vigueur le 31 décembre 2025.
 
@@ -9124,7 +8924,6 @@ La loi de finances pour 2019 a simplifié cette taxe et fixé une trajectoire d�
 - un tarif de 7,5 euros pour les installations dont le rendement énergétique est supérieur ou égal à 0,70 et qui réalisent une valorisation énergétique des résidus à haut pouvoir calorifique issus des opérations de tri performantes (tarif réduit H).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances -->
 
 Sans toutefois permettre d’atteindre en 2025 l’objectif fixée par la LTECV, cette trajectoire s’est accompagnée d’une diminution du volume de déchets enfouis, puisqu’une baisse de 8 % par an est constatée entre 2020 et 2023. Dans le même temps, le volume de déchets incinérés est resté sensiblement constant, l’incinération ayant pu servir d’exutoire à l’enfouissement.
 
@@ -9161,7 +8960,6 @@ L’article 24 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 201
 - à supprimer les trois tarifs réduits applicables en fonction de la valorisation énergétique du biogaz capté ;
 
 <!-- p. 211 -->
-<!-- entete-page: Projet de loi de finances 211 -->
 
 - à passer le tarif normal de taxation de 41 € par tonne à 65 € par tonne.
 
@@ -9207,7 +9005,6 @@ En parallèle, le code des impositions sur les biens et services (CIBS) a été 
 Par exemple, l’article 18 de la loi de finances pour 2025 prévoit au titre III du livre IV du CIBS un nouveau chapitre III « Sûreté et déchets » dans lequel figurent, à compter du 1er janvier 2026, les articles relatifs à la taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances -->
 
 #### 1.3.2. Sur les tarifs de la TGAP applicables aux installations de stockage des déchets non dangereux
 
@@ -9252,7 +9049,6 @@ S’agissant de la gestion des déchets, la structure des taux de TVA est comple
 Tout en anticipant la suppression programmée de la TGAP dans le code des douanes, la mesure proposée vise à codifier la fiscalité relative aux déchets conformément aux standards modernes.
 
 <!-- p. 213 -->
-<!-- entete-page: Projet de loi de finances 213 -->
 
 Le positionnement de cette fiscalité au sein du CIBS permet de clarifier les dispositifs fiscaux existants en les présentant suivant un canevas commun aux impositions sur les biens et services. De même, dans un souci de lisibilité, la composante de la TGAP portant sur les déchets est scindée en trois nouvelles taxes adaptées à leur champ d’application respectif :
 
@@ -9289,7 +9085,6 @@ Enfin, la trajectoire de hausse serait plus prononcée pour le tarif applicable 
 Ce faisant, la trajectoire de hausse ainsi différenciée permettra d’encourager le recours à des installations de traitement thermique qui réalisent une valorisation énergétique des déchets non dangereux plutôt qu’à des installations qui incinèrent les déchets reçus sans les valoriser sous forme d’énergie.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances -->
 
 #### 1.4.4. Sur la taxation des emballages en plastique
 
@@ -9342,7 +9137,6 @@ L’option 1 est habituellement employée pour les exercices de recodification, 
 L’option 2 permet d’éviter que des modifications importantes des mêmes dispositifs interviennent successivement à des dates rapprochées, ce qui en affecterait la lisibilité pour les acteurs.
 
 <!-- p. 215 -->
-<!-- entete-page: Projet de loi de finances 215 -->
 
 #### 2.2.2. Sur les tarifs de la TGAP applicables aux installations de stockage des déchets non dangereux
 
@@ -9387,7 +9181,6 @@ L’option 2 est retenue dans la mesure où elle de nature à garantir une dimin
 L’option 2 est privilégiée puisqu’elle incite en premier lieu à recycler les déchets plutôt qu’à les brûler, tout en concourant en second lieu à l’amélioration de la production d’énergie par les installations d’incinération de déchets sans créer de complexité additionnelle ni d’effet pervers sur le comportement des acteurs.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Projet de loi de finances -->
 
 #### 2.3.4. Sur la taxation des emballages en plastique non recyclés
 
@@ -9428,7 +9221,6 @@ Les mesures proposées sont conformes à l’article 4 de la directive 2008/98/C
 La mesure proposée participe à l’atteinte des objectifs de recyclage fixés par la directive 94/62/CE du Parlement européen et du Conseil du 20 décembre 1994 relative aux emballages et aux déchets d’emballages.
 
 <!-- p. 217 -->
-<!-- entete-page: Projet de loi de finances 217 -->
 
 #### 3.3.3. Sur la TVA applicable aux prestations de collecte et de traitement des déchets
 
@@ -9481,7 +9273,6 @@ Cette mesure a également pour but d’améliorer le tri à la source et la coll
 La mesure proposée a une visée comportementale puisqu’elle conduit les éco-organismes à réaliser des investissements dans la collecte et le recyclage des emballages en plastique.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances -->
 
 L’approvisionnement supplémentaire en déchets d’emballage à recycler, qui en découlerait, permettrait de favoriser l’installation et le développement économique des unités de recyclage en France.
 
@@ -9544,7 +9335,6 @@ La mesure proposée incite au respect de la hiérarchie des modes de gestion des
 - Sur la taxation des emballages en plastique
 
 <!-- p. 219 -->
-<!-- entete-page: Projet de loi de finances 219 -->
 
 La mesure participe à l’atteinte par la France de ces objectifs de recyclage des emballages en plastique et de ses objectifs propres aux bouteilles.
 
@@ -9591,7 +9381,6 @@ L’impact de la baisse du taux de TVA sur les prestations de collecte et traite
 En parallèle, les collectivités bénéficieront de cet abaissement de TVA car il est fait l’hypothèse que cette baisse ne sera pas répercutée dans la redevance pour enlèvement des ordures ménagères.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Projet de loi de finances -->
 
 ### 5. Consultations menées
 
@@ -9618,7 +9407,6 @@ Sans objet.
 La disposition est d’application pérenne.
 
 <!-- p. 221 -->
-<!-- entete-page: Projet de loi de finances 221 -->
 
 ### ARTICLE 22 : Instauration d'une taxe relative aux frais de gestion des petits colis en provenance de pays tiers
 
@@ -9663,7 +9451,6 @@ XII. – Le présent article est abrogé à la date d’entrée en vigueur des d
 Depuis 2021, à la suite de l’entrée en vigueur du paquet TVA e-commerce les envois expédiés directement d’un pays tiers à un destinataire situé dans d’un État membre de l’Union européenne (UE) sont soumis à la taxe sur la valeur ajoutée quelle que soit leur valeur. En revanche, ce type d’envois d’une valeur inférieure à 150 € continue de bénéficier d’une franchise de droit de douane (article 23 du règlement (CE) n° 1186/2009 du Conseil du 16 novembre 2009 relatif à l’établissement du régime communautaire des franchises douanières).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Projet de loi de finances -->
 
 Les envois expédiés directement d’un pays tiers à un destinataire situé dans d’un État membre de l’Union européenne peuvent bénéficier d’une déclaration en douane simplifiée (déclaration H7). Cette déclaration composée d’un jeu de données réduit a été spécialement conçue pour ne pas créer une charge administrative disproportionnée pour les opérateurs. La déclaration H7 est la première déclaration en douane électronique entièrement fondée sur les nouveaux formats des annexes B des règlements délégués et d’exécution du code des douanes de l’Union. Ces déclarations sont traitées par la douane du point d’entrée dans l’Union européenne. La France, en particulier l’aéroport de Paris-Charles-de-Gaulle, est ainsi devenue ces dernières années une plateforme majeure d’entrée des produits du e-commerce en Europe.
 
@@ -9690,7 +9477,6 @@ L’augmentation des flux met sous forte tension la capacité de contrôle actue
 La croissance exponentielle des importations d’articles de faible valeur à destination des particuliers, conjuguée au faible jeu de données exigées par la réglementation européenne pour les articles d’une valeur inférieure à 150 €, ne permet pas à la douane d’exercer un niveau de contrôle suffisant. Outre la minoration de la valeur déclarée de ces articles, qui constitue une perte pour nos finances publiques, le risque de non-conformité au droit de la propriété intellectuelle et aux normes techniques, sanitaires et environnementales, avec des enjeux sous-jacents de santé publique pour le consommateur et de concurrence non faussée pour les entreprises françaises respectant les règles, s’avère extrêmement élevé.
 
 <!-- p. 223 -->
-<!-- entete-page: Projet de loi de finances 223 -->
 
 Ainsi, les contrôles opérés sur les flux déclarés en H7 mettent en évidence trois types d’infractions récurrents :
 
@@ -9733,7 +9519,6 @@ L’institution d’une taxe nationale transitoire permet une réponse rapide, c
 L’article 34 de la Constitution dispose que l’assiette, le taux et les modalités de recouvrement des impositions de toute nature sont du domaine de la loi.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Projet de loi de finances -->
 
 Le 2° du I de l’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF), tel que modifié par la loi organique n° 2021-1836 du 28 décembre 2021, dispose que la loi de finances de l’année, dans sa première partie, « comporte les dispositions relatives aux ressources de l’État ».
 
@@ -9776,7 +9561,6 @@ Dans le cadre des discussions sur la réforme de l’Union douanière, le Consei
 La présidence polonaise a obtenu un consensus au niveau de l’ECOFIN autour d’une redevance forfaitaire par article, dont le montant serait défini par un acte délégué, qui devrait correspondre aux coûts du service rendu par la future Autorité douanière européenne et les États membres en matière de dédouanement et de contrôle de conformité dans l’Union douanière telle qu’elle résultera du projet de réforme en cours.
 
 <!-- p. 225 -->
-<!-- entete-page: Projet de loi de finances 225 -->
 
 Le montant de 2 € par article est envisagé par la Commission européenne avec un montant réduit de 0,5 € bénéficiant à des futurs entrepôts dédiés « entrepôts e-commerce » permettant à des flux importés en grande quantité (conteneurs) et gérés par des opérateurs de confiance de faire l’objet d’une vente à distance sur le territoire de l’Union européenne.
 
@@ -9827,7 +9611,6 @@ La mesure bénéficiera aux consommateurs finals en permettant d’améliorer la
 Elle assurera également une meilleure équité entre, d’une part, le commerce de bien non importés ou importés selon les flux historiques et, d’autre part, le commerce de biens importés par l’intermédiaire de la déclaration douanière simplifiée.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances -->
 
 #### 4.1.3. Incidences en matière d’égalité entre les femmes et les hommes
 
@@ -9884,14 +9667,12 @@ Sans objet.
 Sans objet.
 
 <!-- p. 227 -->
-<!-- entete-page: Projet de loi de finances 227 -->
 
 ### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 La taxe s’applique jusqu’à l’entrée en vigueur d’un prélèvement européen du même type.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Projet de loi de finances -->
 
 ### ARTICLE 23 : Fiscalisation de l’ensemble des produits à fumer
 
@@ -9948,7 +9729,6 @@ B. – Au chapitre IV :
 3° L’article L. 314-4-1 est abrogé ;
 
 <!-- p. 229 -->
-<!-- entete-page: Projet de loi de finances 229 -->
 
 4° Après l’article L. 314-12, au sein du paragraphe 2 de la sous-section 1 de la section 3, il est créé un article L. 314-12-1 ainsi rédigé :
 
@@ -10017,7 +9797,6 @@ B. – Au chapitre IV :
 « 1° Ils comprennent du tabac coupé et fractionné ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Projet de loi de finances -->
 
 « 2° Ils sont conditionnés pour la vente au détail ;
 
@@ -10076,7 +9855,6 @@ B. – Au chapitre IV :
 « L’évolution annuelle qui en résulte ne peut ni être négative ni, pour le minimum de perception, excéder 3 %.
 
 <!-- p. 231 -->
-<!-- entete-page: Projet de loi de finances 231 -->
 
 « Les tarifs et minima de perception révisés sont arrondis au dixième d’euro par unité de taxation. La révision ultérieure est réalisée à partir du tarif non arrondi. » ;
 
@@ -10120,7 +9898,6 @@ B. – Au chapitre IV :
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances -->
 
 .
 
@@ -10167,7 +9944,6 @@ a) Après la section 2, il est inséré une section 2 bis ainsi rédigée :
 « Régime économique
 
 <!-- p. 233 -->
-<!-- entete-page: Projet de loi de finances 233 -->
 
 « Art. L. 3513-18-1. – Sont soumis à la présente section les produits assimilés aux tabacs manufacturés au sens de l’article L. 314-3-1 du code des impositions sur les biens et services qui sont des produits du vapotage au sens de l’article L. 3513-1 du présent code.
 
@@ -10218,7 +9994,6 @@ c) A l’article L. 3514-8, les mots : « à l’article L. 3513-18-2 » sont re
 a) A l’article L. 3515-2-1 :
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances -->
 
 i) Aux premier et deuxième alinéas, après la référence : « L. 3512-25 », sont insérés les mots : « , aux dispositions de la section 2 bis du chapitre III et de la section 2 du chapitre IV du présent titre » ;
 
@@ -10277,7 +10052,6 @@ IV. – A. - Les I, II et III, à l’exception des b du 2°, du c du 3° et iii
 Les agréments et autorisations résultant respectivement des articles L. 3513-18-2, L. 3513-18-3, L. 3514-8 et L. 3514-9 du code de la santé publique peuvent être sollicités auprès de l’administration et délivrés par cette dernière avant la date fixée par le décret mentionné au premier alinéa.
 
 <!-- p. 235 -->
-<!-- entete-page: Projet de loi de finances 235 -->
 
 B. – Les b du 2°, c du 3° et iii du c du 4° du III entrent en vigueur à une date fixée par décret qui ne peut être antérieure à la date d’entrée en vigueur prévue au premier alinéa du A du présent IV et au plus tard le premier jour du neuvième mois suivant l’achèvement de la procédure prévue par l’article 6 de la directive (UE) 2015/1535 du Parlement européen et du Conseil du 9 septembre 2015 prévoyant une procédure d’information dans le domaine des réglementations techniques et des règles relatives aux services de la société de l’information.
 
@@ -10314,7 +10088,6 @@ Le régime économique des tabacs manufacturés est prévu par les articles L. 3
 [^1]: [1 Considérant 43 de la directive 2014/40/UE du Parlement européen et du Conseil du 3 avril 2014 relative au rapprochement des dispositions législatives, réglementaires et administratives des États membres en matière de fabrication, de présentation et de vente des produits du tabac et des produits connexes.]
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Projet de loi de finances -->
 
 Conformément aux articles L. 3512-27 à L. 3512-29 du même code ce régime économique est adapté ou n’est pas applicable dans les collectivités régies par l’article 73 de la Constitution, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon :
 
@@ -10353,7 +10126,6 @@ La taxation est subordonnée au respect de critères caractérisant un usage put
 Conformément à l’article L. 311-2 du CIBS, l’accise est applicable sur le territoire de la métropole, sur celui constitué des territoires de la Guadeloupe et de la Martinique, sur celui de la Guyane, sur celui de la Réunion et sur celui de Mayotte, chacun de ces cinq territoires étant considéré comme un territoire distinct sur le plan fiscal. Les échanges entre ces territoires sont ainsi traités fiscalement comme des échanges avec des territoires tiers et assimilés à des importations.
 
 <!-- p. 237 -->
-<!-- entete-page: Projet de loi de finances 237 -->
 
 Les articles L. 314-13 à L. 314-18 du CIBS regroupent les produits en catégories fiscales, selon leur forme, leur présentation et leur usage présumé. Chaque produit est taxé à un niveau propre à la catégorie fiscale dont il relève. Huit catégories fiscales sont ainsi définies : 4 pour les produits à fumer (cigares/cigarillos, cigarettes, tabac fine coupe destiné à rouler les cigarettes et autres tabacs à fumer), 2 pour les tabacs à chauffer (tabacs à chauffer commercialisés en bâtonnets et autres tabacs à chauffer, étant entendu que le tabac pour pipe à eau est rattaché aux autres tabacs à fumer) et 2 pour les tabacs à priser ou à mâcher.
 
@@ -10388,7 +10160,6 @@ En cas d’usages potentiellement concurrents d’un même produit, le taux est 
 À cet égard, il convient de préciser qu’au titre du règlement (UE) n° 2015/2283 relatif aux nouveaux aliments, les produits pour lesquels il ne peut être établi d’historique de consommation avant 1997 sont soumis à un processus d’évaluation par l’EFSA et à une autorisation préalable à leur mise sur le marché par la Commission européenne. Aujourd’hui seules les graines de chanvre et leurs dérivés (huiles de graines de chanvre, farines de graines de chanvre…), ainsi que les feuilles exclusivement destinées à la préparation d’infusions aqueuses, peuvent être commercialisées, car ces denrées ont un historique de consommation. Toutes les autres parties de la plante sont considérées comme n’ayant pas d’historique de consommation et doivent donc, avant leur mise sur le marché, être autorisées, après avis ou évaluation par l’EFSA de leur sécurité.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -10425,7 +10196,6 @@ Sont créées trois nouvelles catégories fiscales au sein de l’accise, deux p
 Le niveau de taxation des produits du vapotage envisagé est inférieur aux minima de taxation prévus à ce stade pour le 1er janvier 2028 par la proposition de directive de la Commission européenne afin de permettre une adaptation progressive du marché national. Il s’établirait à 3 c€/ml pour les produits contenant jusqu’à 15 milligrammes de nicotine et 5 c€/ml au-delà.
 
 <!-- p. 239 -->
-<!-- entete-page: Projet de loi de finances 239 -->
 
 En outre, est mis en place un cadre légal et administratif assurant la constatation et la perception de l’accise au-delà du réseau des buralistes. Ce cadre comprend en premier lieu le placement sous régime suspensif d’accise de la production et de la fourniture en gros de ces produits, ce qui permet, à l’instar des tabacs manufacturés, une exigibilité de l’accise au stade de la distribution aux détaillants. En cohérence et en l’absence de prix réglementé, il est précisé que l’accise ad valorem est assise sur un prix maximum fixé par le distributeur pour la vente au détail, sans préjudice de la faculté pour le détaillant d’appliquer un prix plus faible. Il est complété par un dispositif d’agrément des détaillants, assorti de conditions de probité, de capacité juridique et de formation, qui permettra d’éviter la création d’un marché parallèle échappant à l’impôt ; les débitants de tabac disposeront de plein droit de cette autorisation dans le cadre de la gestion du débit. En outre, comme pour les tabacs manufacturés et compte tenu de leur dangerosité, la vente dans certains lieux proches de la jeunesse et la vente à distance sont interdites.
 
@@ -10464,7 +10234,6 @@ L’article 34 de la Constitution dispose que l’assiette, le taux et les modal
 Le 3° bis du I de l’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances dispose que la première partie de la loi de finances de l’année peut comporter des dispositions relatives à l’assiette, au taux, à l’affectation et aux modalités de recouvrement des impositions de toutes natures affectées à une personne morale autre que l’État.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Projet de loi de finances -->
 
 Les dispositions proposées portent sur l’assiette et le recouvrement de l’accise sur les tabacs, affectée à la branche maladie, maternité, invalidité et décès de la sécurité sociale ainsi qu’au régime d’allocations viagères des gérants de débits de tabac, et peuvent donc figurer dans la première partie de la loi de finances.
 
@@ -10503,7 +10272,6 @@ La TVA est régie par la directive 2006/112/CE du Conseil du 28 novembre 2006 re
 La directive 2014/40/UE relative au rapprochement des dispositions législatives, réglementaires et administratives des États membres en matière de fabrication, de présentation et de vente des produits du tabac et des produits connexes, et abrogeant la directive 2001/37/CE harmonise certaines règles relatives aux produits à fumer à base de plantes.
 
 <!-- p. 241 -->
-<!-- entete-page: Projet de loi de finances 241 -->
 
 Ces règles portent essentiellement sur les aspects suivants :
 
@@ -10552,7 +10320,6 @@ En revanche, l’interdiction de la vente dans certains lieux et de la vente à 
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Projet de loi de finances -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -10611,7 +10378,6 @@ La mesure a un impact sur la charge administrative des services de contrôle et 
 Le rendement est fondé sur les ventes en France dans les établissements physiques, sans prise en compte d’un effet comportemental, et se compose de la recette générée par les accises intégralement reversées à la sécurité sociale d’une part, et de la TVA répartie entre les administrations publiques d’autre part. Il est supposé une entrée en vigueur au quatrième trimestre 2026.
 
 <!-- p. 243 -->
-<!-- entete-page: Projet de loi de finances 243 -->
 
 ### 5. Consultations menées
 
@@ -10640,7 +10406,6 @@ La mise en place du dispositif nécessite que les services de la direction gén�
 La disposition est d’application pérenne et ne requiert aucun suivi particulier.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Projet de loi de finances -->
 
 ### ARTICLE 24 : Évolution de la taxe sur les services d'accès à des contenus audiovisuels à la demande
 
@@ -10683,7 +10448,6 @@ Le taux de la taxe est fixé à 5,15 %. Il est porté à 15 % pour la fraction d
 Le recouvrement ainsi que le contrôle et le contentieux de la taxe obéissent aux règles applicables en matière de taxes sur le chiffre d’affaires.
 
 <!-- p. 245 -->
-<!-- entete-page: Projet de loi de finances 245 -->
 
 Conformément au 4° de l’article L. 116-1 du code du cinéma et de l’image animée (CCIA), le produit de cette taxe est affecté au Centre national du cinéma et de l’image animée (CNC).
 
@@ -10722,7 +10486,6 @@ L’option n° 1 présente l’inconvénient de devoir opérer une distinction n
 L’option n° 2 présente l’inconvénient de modifier les obligations fiscales pour l’ensemble des services aujourd’hui taxés lorsqu’un distributeur agit comme intermédiaire, au-delà des seules plateformes en ligne dont la préservation du modèle économique est recherchée. Elle présente cependant l’avantage d’être neutre vis-à-vis des différents modèles économiques et de pouvoir se prévaloir de précédents.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Projet de loi de finances -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -10781,7 +10544,6 @@ La taxe n’est pas régie par le droit dérivé. L’exemption des petits acteu
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: Projet de loi de finances 247 -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -10830,7 +10592,6 @@ La mesure n’a pas d’incidences sur la jeunesse.
 La mesure est sans incidence budgétaire.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Projet de loi de finances -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -10861,7 +10622,6 @@ Mise à jour de la doctrine afférente.
 La disposition est d’application pérenne et ne requiert aucun suivi particulier.
 
 <!-- p. 249 -->
-<!-- entete-page: Projet de loi de finances 249 -->
 
 ### ARTICLE 25 : Ajustement du régime de franchise en base de taxe sur la valeur ajoutée
 
@@ -10907,7 +10667,6 @@ La directive UE/2020/285 du 18 février 2020 visant à harmoniser la franchise e
 À compter du 1er mars 2025, conformément aux dispositions du I de l’article 32 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025, les différents seuils nationaux de franchise ont été remplacés par un seuil unique de 25 000 €.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Projet de loi de finances -->
 
 Auparavant (au 1er janvier 2025) la législation prévoyait l’application de trois seuils nationaux (85 000 € en seuil de droit commun, 37 500 € pour les prestations de services autres que les ventes à consommer sur place et les prestations d’hébergement, 50 000 € en faveur de deux secteurs d’activités, à savoir d’une part, les avocats et d’autre part, les auteurs d’œuvres de l’esprit et les artistes interprètes.
 
@@ -10938,7 +10697,6 @@ En outre, il est proposé de donner son plein effet au dispositif de la retenue 
 Option n° 1 : Conserver le seuil unique de franchise en base de 25 000 €.
 
 <!-- p. 251 -->
-<!-- entete-page: Projet de loi de finances 251 -->
 
 Option n° 2  : Rehausser à 37 500 € le seuil de franchise en base de TVA de droit commun et créer un seuil spécifique de 25 000 € applicable au secteur d’activité des travaux immobiliers pour tenir compte du résultat des concertations intervenues au cours de l’année 2025 et ajuster le dispositif de retenue à la source pour permettre de donner un plein effet au dispositif de franchise en base.
 
@@ -10985,7 +10743,6 @@ La mesure proposée entrera en vigueur le 1er janvier 2026. Le dispositif propos
 Modalités d’application dans les départements et régions d’outre-mer :
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Projet de loi de finances -->
 
 <!-- tableau id=p252-t114 pages=252 -->
 |  |  |
@@ -11046,7 +10803,6 @@ La présente mesure n’a pas d’incidence en matière d’égalité entre les 
 La présente mesure n’a pas d’impact sur la stratégie d’ensemble relative aux personnes en situation de handicap.
 
 <!-- p. 253 -->
-<!-- entete-page: Projet de loi de finances 253 -->
 
 #### 4.1.5. Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -11103,7 +10859,6 @@ Néant.
 La présence mesure est d’application pérenne et ne nécessite aucun suivi particulier.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Projet de loi de finances -->
 
 ### ARTICLE 26 : Précisions apportées à l'imposition minimale mondiale des grandes entreprises multinationales
 
@@ -11158,7 +10913,6 @@ E. – L’article 223 VU sexies est ainsi rédigé :
 « B. – Pour l’application du présent article, sont entendus par :
 
 <!-- p. 255 -->
-<!-- entete-page: Projet de loi de finances 255 -->
 
 « 1° Solde non repris : au titre d’un exercice, les passifs d’impôts différés comptabilisés à compter de l’exercice de transition et qui n’ont pas fait l’objet de reprises.
 
@@ -11209,7 +10963,6 @@ G. – A l’article 223 WF :
 2° Après le IV est inséré un IV bis ainsi rédigé :
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Projet de loi de finances -->
 
 « IV bis. – Par dérogation au IV, pour l’impôt national complémentaire dû en raison de la sous-imposition des entités d’investissement et des entités d’investissement d’assurance mentionnées à l’article 223 WT, le groupe d’entreprises multinationales ou le groupe national désigne comme redevable une autre entité constitutive membre du même groupe, située en France et qui n’est elle-même ni une entité d’investissement ni une entité d’investissement d’assurance.
 
@@ -11248,7 +11001,6 @@ II. – Les A, B et le 3° du G du I s’appliquent aux exercices clos à compte
 Les C à F, 1° et 2° du G et le I du I s’appliquent aux exercices ouverts à compter du 31 décembre 2023.
 
 <!-- p. 257 -->
-<!-- entete-page: Projet de loi de finances 257 -->
 
 ## Évaluation préalable de l’article
 
@@ -11279,7 +11031,6 @@ En cas de sous-imposition (imposition effective inférieure à 15 % du résultat
 Sur la base de l’accord OCDE, l’impôt complémentaire ainsi déterminé peut être collecté en application de deux règles distinctes :
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Projet de loi de finances -->
 
 - en premier lieu, la règle d’inclusion du revenu (RIR), qui s’applique à titre principal. La RIR consiste à mettre à la charge de l’entité mère d’un groupe un impôt complémentaire lorsque ses entités constitutives, prises ensemble, situées dans un même État, qu’il s’agisse de la France ou d’un autre État, sont sous-imposées dans ce même État ;
 
@@ -11304,7 +11055,6 @@ Parmi les instructions administratives publiées le 17 juin 2024, figurent les p
 Par ailleurs, certains groupes d’entités se heurtent à des difficultés d’application de l’impôt complémentaire en raison de leurs caractéristiques juridiques et comptables spécifiques en droit français. Ces particularités sectorielles nécessitent des adaptations du dispositif d’impôt complémentaire afin de garantir la sécurité juridique de ces groupes. Sont concernés les groupes bancaires mutualistes et les groupes préparant des comptes combinés.
 
 <!-- p. 259 -->
-<!-- entete-page: Projet de loi de finances 259 -->
 
 S’agissant du secteur des banques mutualistes, ce type de groupe dispose d’une spécificité dans son organisation juridique du fait de l’inversion de sa structure capitalistique. L’entité consolidante est détenue par les entités qui lui sont affiliées. Bien que ce type de groupe entre effectivement dans le champ d’application de l’imposition mondiale des groupes, la définition actuelle d’entité mère ultime ne permet pas d’identifier clairement la tête de groupe au sein de ces structures en raison du critère de détention par l’entité mère ultime d’une participation conférant le contrôle dans les entités qu’elle détient. Or, cette identification est cruciale pour la détermination du redevable de l’impôt complémentaire au titre de la règle d’inclusion du revenu. Afin de sécuriser la situation juridique et fiscale de ces groupes, il convient de compléter ces définitions.
 
@@ -11335,7 +11085,6 @@ En matière déclarative, il est proposé d’ajouter une disposition prévoyant
 Option n° 1 : Conserver la rédaction actuelle du mécanisme de régularisation des passifs d’impôt différé qui autorise exclusivement le suivi des passifs d’impôt différé pris isolément pour la détermination du taux effectif d’imposition et, le cas échéant, le montant de l’impôt complémentaire, au titre du cinquième exercice précédent l’exercice en cours.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Projet de loi de finances -->
 
 Option n° 2 : Permettre aux groupes d’entreprises multinationales de suivre, sous conditions, par catégorie, les passifs d’impôt différé lorsqu’ils se rattachent à un ou plusieurs comptes du grand livre.
 
@@ -11370,7 +11119,6 @@ Option n° 1 : Ne pas ajouter de mention expresse à l’article 223 WW du code 
 Option n° 2 : Ajouter une mention à l’article 223 WW permettant de transposer l’article 9 bis de la directive (UE) 2025-872 du 14 avril 2025 modifiant la directive 2011/16/UE relative à la coopération administrative dans le domaine fiscal et qui précise le cadre juridique d’échange automatique des déclarations d’information relatives à l’impôt complémentaire au sein de l’Union européenne en ajoutant la possibilité d’un nouveau dépôt de la déclaration d’information en cas d’erreurs manifestes.
 
 <!-- p. 261 -->
-<!-- entete-page: Projet de loi de finances 261 -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -11403,7 +11151,6 @@ Option 1 : La clé de répartition de l’impôt national complémentaire (INC) 
 Option 2 : Une règle subsidiaire qui consiste à répartir l’INC en fonction de l’importance des bénéfices permettrait de sécuriser la détermination du redevable de l’INC sur le modèle existant en matière de règle d’inclusion du revenu (RIR).
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Projet de loi de finances -->
 
 #### 2.2.5 Adaptation des modalités d’imposition de certaines entités d’investissement (EI) et entités d’investissement d’assurance (EIA) visées à l’article 223 WT du CGI au titre de l’impôt national complémentaire
 
@@ -11440,7 +11187,6 @@ L’option 2 permet de parer aux situations dans lesquelles la clé de répartit
 L’option 2 de maintenir la compétitivité et l’attractivité du secteur financier français, en conformité avec les règles prévues par les instructions publiées par l’OCDE, en préservant, en toutes circonstances, la neutralité fiscale des entités d’investissement et entités d’investissement d’assurance visées à l’article 223 WT du CGI situées en France et en évitant une complexité et un coût administratif conséquents pour les groupes, qui risqueraient de les décourager de localiser ces entités en France.
 
 <!-- p. 263 -->
-<!-- entete-page: Projet de loi de finances 263 -->
 
 #### 2.3.6 Ajout d’une disposition permettant à l’administration de demander un nouveau dépôt de la déclaration d’information déposée au titre des articles 223 WW et 23 WW bis du CGI contenue dans la directive (UE) 2025 - 872.
 
@@ -11497,7 +11243,6 @@ Le considérant 24 de la directive (UE) 2022/2523 rappelle que celle-ci doit êt
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Projet de loi de finances -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -11544,7 +11289,6 @@ Sans objet.
 ###### 4.2.1.1 Intégration des précisions apportées par les instructions administratives du 17 juin 2024 s’agissant du mécanisme de régularisation des passifs d’impôt différé
 
 <!-- p. 265 -->
-<!-- entete-page: Projet de loi de finances 265 -->
 
 Cette mesure présente un impact non chiffrable ex ante, les modifications entourant les passifs d’impôts différés pouvant agir à la hausse comme à la baisse dans la détermination du taux effectif d’imposition et donc de l’éventuel impôt complémentaire dû.
 
@@ -11597,14 +11341,12 @@ Le dispositif fera l’objet de commentaires administratifs publiés dans la bas
 Les dispositions proposées ne requièrent pas la mise en œuvre d’autres moyens.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Projet de loi de finances -->
 
 ### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 Le dispositif est d’application pérenne.
 
 <!-- p. 267 -->
-<!-- entete-page: Projet de loi de finances 267 -->
 
 ### ARTICLE 27 : Ajustement de la mise en œuvre de la révision des valeurs locatives des locaux professionnels et de la révision des valeurs locatives des locaux d’habitation
 
@@ -11653,7 +11395,6 @@ F. – Après l’article 1518 A quinquies, il est inséré un article 1518 A qu
 « 2° La valeur locative des propriétés bâties mentionnées au I de l’article 1498 est augmentée des cinq sixièmes de la différence, lorsqu’elle est négative, entre, d’une part, la valeur locative actualisée résultant de l’application des dispositions du A du III de l’article 1518 ter et du I de l’article 1518 A quinquies au 1er janvier 2027 et, d’autre part, la valeur locative non actualisée à cette même date résultant de l’application des I et III de l’article 1518 A quinquies et de l’article 1518 A sexies dans leur rédaction en vigueur au 31 décembre 2026, puis réduite chaque année d’un sixième de cette différence.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Projet de loi de finances -->
 
 « II. – Lorsque le bâtiment ou terrain est concerné par l’un des changements mentionnés au I de l’article 1406, la réduction ou la majoration de la valeur locative définie au I du présent article cesse de s’appliquer pour la taxe foncière sur les propriétés bâties établie au titre de l’année qui suit la survenance de ce changement.
 
@@ -11702,7 +11443,6 @@ B. – Le D, le 2° du E et le H du I du présent article s’appliquent à comp
 C. – Le IV du présent article entre en vigueur le 31 décembre 2025.
 
 <!-- p. 269 -->
-<!-- entete-page: Projet de loi de finances 269 -->
 
 ## Évaluation préalable de l’article
 
@@ -11731,7 +11471,6 @@ En premier lieu, un coefficient de neutralisation, calculé pour chaque commune 
 Ce coefficient de neutralisation n’empêche cependant pas les transferts entre les contributions calculées pour chaque local révisé. Déterminé au 1er janvier 2017, année d’entrée en vigueur de la réforme, il n’évolue pas dans le temps et s’applique à tous les locaux professionnels, existants au 1er janvier 2017 ou créés à compter de cette date. Il ne fige pas les recettes fiscales des collectivités territoriales, qui continuent chaque année d’évoluer en fonction des valeurs locatives révisées, des créations ou des disparitions de locaux professionnels et des revalorisations annuelles.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Projet de loi de finances -->
 
 Il cessera de s’appliquer l’année de la prise en compte, pour l’établissement des bases imposables, de la révision des valeurs locatives des locaux d’habitation.
 
@@ -11756,7 +11495,6 @@ Toutefois, afin de s’assurer, dans le cadre de la RVLLP, que les valeurs locat
 Les travaux relatifs à la première actualisation sont intervenus en 2022 (l’article 134 de la loi de finances pour 2021 a décalé de 2021 à 2022 l’actualisation suivant les élections municipales de 2020).
 
 <!-- p. 271 -->
-<!-- entete-page: Projet de loi de finances 271 -->
 
 L’article 134 de la loi de finances pour 2021 a précisé le déroulement des travaux d’actualisation sexennale. En effet, le droit en vigueur, issu de l’article 34 de la loi de finances rectificative pour 2010 susmentionnée, ne décrivait pas de façon suffisamment précise les données sur lesquelles devaient se fonder les travaux d’actualisation à réaliser, notamment la nécessité ou non d’une nouvelle déclaration des propriétaires. Par ailleurs, une révision complète des évaluations et de la nomenclature des catégories de propriétés reposant sur une campagne déclarative d’envergure comparable à celle qui a été organisée en 2013, concernant trois millions de locaux, n’apparaissait pas indispensable à chaque actualisation sexennale. En conséquence, l’article 134 précité a, d’une part, prévu deux modalités d’actualisation des paramètres collectifs d’actualisation menées alternativement tous les douze ans, l’une allégée et l’autre renforcée, et, d’autre part, renvoyé à un décret en Conseil d’État la méthode d’élaboration des paramètres collectifs d’évaluation (décret n° 2022-127 du 5 février 2022).
 
@@ -11783,7 +11521,6 @@ L’intégration des résultats de l’actualisation dans les bases d’impositi
 Ce délai entre le début de la concertation en juillet 2023 et le 1er janvier 2025 a été considéré comme nécessaire afin, d’une part, de stabiliser les mesures législatives issues de cette concertation à présenter dans le projet de loi de finances pour 2024 pour une intégration en 2025, et d’autre part, de mener à bien en 2024 des travaux informatiques d’ampleur significative nécessaires à l’intégration en 2025 des paramètres départementaux actualisés et des nouveaux mécanismes d’atténuation dans les systèmes d’information de la DGFiP.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Projet de loi de finances -->
 
 En effet, la durée des développements informatiques indispensables à l’intégration est estimée à au moins une année complète, eu égard à la lourdeur des travaux et au calendrier de la fiscalité directe locale. Il est rappelé à ce sujet que pour une année N des éléments prévisionnels de taxation à communiqués aux collectivités affectataires doivent être constitués dès le début du mois de janvier N en taxe foncière et au dernier trimestre N-1 en cotisation foncière des entreprises.
 
@@ -11814,7 +11551,6 @@ La définition des locaux professionnels et la méthode tarifaire applicable son
 Les méthodes de détermination du coefficient de neutralisation et de la valeur du planchonnement sont prévues par l’article 1518 A quinquies du CGI. Cet article a été modifié en dernier lieu par l’article 63 de la loi de finances pour 2025, qui exclut du champ d’application de ces dispositions les locaux meublés non affectés à l’habitation principale et qui fixe la valeur du planchonnement au 1er janvier 2017.
 
 <!-- p. 273 -->
-<!-- entete-page: Projet de loi de finances 273 -->
 
 Le mécanisme de lissage des cotisations est prévu par l’article 1518 E du CGI. Cet article a été modifié en dernier lieu par l’article 110 de la loi de finances pour 2025 pour tenir compte de l’exclusion du champ d’application de ces dispositions aux locaux meublés non affectés à l’habitation.
 
@@ -11843,7 +11579,6 @@ Par ailleurs, le lissage prévu en 2017 consiste à lisser sur dix ans, à la ha
 Enfin, le planchonnement et le lissage s’appliquent aux seuls immeubles achevés au 31 décembre 2016. Les constructions nouvelles achevées postérieurement au 1er janvier 2017, ainsi que les immeubles ayant fait l’objet d’un changement de consistance, d’affectation et d’utilisation, depuis le 1er janvier 2017, sont donc évalués sans l’application de ces deux mécanismes atténuateurs.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Projet de loi de finances -->
 
 Les mécanismes correcteurs mis en œuvre dans le cadre de la RVLLP, figés à partir de la situation au 1er janvier 2017 ne permettront donc pas de contenir les évolutions attendues. Dans ce contexte, les dernières simulations de l’actualisation, réalisées pour la TFPB sur la base des travaux des CDVL montrent que l’application sans modification des mécanismes correcteurs définis en 2017, pourraient engendrer des évolutions de valeurs locatives et de cotisations parfois importantes.
 
@@ -11874,7 +11609,6 @@ Lancer les travaux de la RVLLH impliquerait de rendre la collecte des loyers de 
 - Lancer la RVLLH nécessite d’importants moyens techniques humains
 
 <!-- p. 275 -->
-<!-- entete-page: Projet de loi de finances 275 -->
 
 Le calendrier de la RVLLH ne doit pas se chevaucher avec celui de la RVLLP pour des raisons techniques et de moyens humains disponibles, ce qui implique de reporter le calendrier de la RVLLH.
 
@@ -11913,7 +11647,6 @@ Option n° 1 : Maintenir le calendrier de la RVLLH.
 Option n° 2 : Reporter l’ensemble du calendrier de la RVLLH après l’achèvement de l’actualisation sexennale des valeurs locatives des locaux professionnels.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Projet de loi de finances -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -11948,7 +11681,6 @@ Le calendrier serait ainsi le suivant :
 L’option n° 2 est retenue. Elle permet de mettre en œuvre l’actualisation des valeurs locatives des locaux professionnels en contenant efficacement, l’année de la prise en compte de l’actualisation des valeurs locatives dans les bases d’imposition, les variations de bases pour les collectivités comme pour les redevables tout en organisant la réduction progressive des mécanismes atténuateurs. En faisant coïncider la fin du dispositif de planchonnement et l’intégration des résultats de l’actualisation, elle permet de prévenir les forts ressauts d’imposition pour 2027 en lissant leurs conséquences sur six ans. Le dispositif de lissage pourra être adapté à l’issue de la période de six ans et éventuellement reproduit à l’occasion de chaque actualisation sexennale.
 
 <!-- p. 277 -->
-<!-- entete-page: Projet de loi de finances 277 -->
 
 En outre, le report d’un an de l’intégration dans les bases des valeurs locatives ainsi calculées garantit le caractère opérationnel des dispositifs prévus dans le cadre de l’actualisation pour lisser ses effets pour les contribuables, sécuriser les recettes des collectivités locales et maintenir la répartition de la charge fiscale entre locaux révisés et non révisés.
 
@@ -11994,7 +11726,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Projet de loi de finances -->
 
 Mayotte Application de plein droit
 
@@ -12053,7 +11784,6 @@ La mesure présente un impact non chiffrable pour l’État.
 Les simulations réalisées pour 2027 concernant les ajustements relatifs à la révision des valeurs locatives des locaux professionnels présentent les résultats suivants :
 
 <!-- p. 279 -->
-<!-- entete-page: Projet de loi de finances 279 -->
 
 <!-- tableau id=p279-t120 pages=279 -->
 | Simulation des nouveaux mécanismes atténuateurs proposés par l’article | Comparaison avec une simulation à mécanismes nouveaux inchangés par rapport au droit en vigueur |
@@ -12095,7 +11825,6 @@ Les simulations réalisées pour 2027 concernant les ajustements relatifs à la 
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Projet de loi de finances -->
 
 #### 4.2.2. Incidences sur l’emploi public et la charge administrative
 
@@ -12132,7 +11861,6 @@ Les services compétents de la direction générale des finances publiques seron
 Le dispositif relatif aux valeurs locatives des locaux professionnels s’applique à compter des impositions dues au titre de 2027 et le dispositif relatif à la révision des valeurs locatives des locaux d’habitation s’applique dès le lendemain de la publication de la loi de finances pour 2026.
 
 <!-- p. 281 -->
-<!-- entete-page: Projet de loi de finances 281 -->
 
 ### ARTICLE 28 : Modification des obligations des assujettis en matière de facturation électronique et de transmission électronique de données
 
@@ -12187,7 +11915,6 @@ ii) Les 1° à 4° sont remplacés par les dispositions suivantes :
 « a) Les livraisons de biens expédiés ou transportés à partir de la France à destination d’un autre État membre de l’Union européenne dans le cadre de ventes à distance intracommunautaires de biens qui sont réputées ne pas se situer en France en application du 1° du I de l’article 258 A ;
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Projet de loi de finances -->
 
 « b) Les livraisons de biens dont le lieu d’imposition est situé en France conformément à l’article 258 ;
 
@@ -12248,7 +11975,6 @@ b) Au 2°, les mots : « d’informations » sont remplacés par les mots : « d
 « Art. 290 B. – Les plateformes agréées qui assurent la transmission des factures électroniques ainsi que la transmission à l’administration des données mentionnées aux articles 290-0, 290 et 290 A sont les plateformes identifiées comme partenaires de l’administration dans l’annuaire central mentionné au III de l’article 289 bis ou la solution mutualisée prévue au premier alinéa de l’article L. 2192-5 du code de la commande publique pour les assujettis mentionnés au 1° et au 2° de cet article.
 
 <!-- p. 283 -->
-<!-- entete-page: Projet de loi de finances 283 -->
 
 « A cette fin, l’administration fiscale délivre aux plateformes agréées un numéro d’immatriculation pour une durée de trois ans renouvelable. Cette délivrance peut être assortie de réserves. Un décret en Conseil d’État détermine les conditions et modalités de délivrance et de renouvellement de ce numéro d’immatriculation. » ;
 
@@ -12299,7 +12025,6 @@ ii) Le 2° est remplacé par les dispositions suivantes :
 « 2° Lorsque l’administration a constaté le non-respect par une plateforme agréée des conditions auxquelles est subordonné la délivrance ou le renouvellement du numéro d’immatriculation prévu à l’article 290 B ou des obligations de transmission d’informations prévues au III de l’article 289 bis et que, l’administration l’ayant mise en demeure de se conformer à ses obligations dans un délai de trois mois, cette plateforme ne lui a pas communiqué dans ce délai tout élément de preuve de nature à établir qu’elle s’est conformée à ses obligations ou qu’elle a pris les mesures nécessaires pour assurer sa mise en conformité dans un délai raisonnable ; »
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Projet de loi de finances -->
 
 iii) Le I est complété par un 3° ainsi rédigé :
 
@@ -12338,7 +12063,6 @@ D. – A compter du 1er juillet 2030, au V de l’article 289 bis du code géné
 La notion de facture électronique n’est pas nouvelle dans le paysage législatif français.
 
 <!-- p. 285 -->
-<!-- entete-page: Projet de loi de finances 285 -->
 
 En effet, les dispositions de l’article 289 du CGI prévoient depuis plusieurs années la transmission de factures au format électronique et depuis le 1er janvier 2020, toutes les entreprises, quelle que soit leur taille, doivent transmettre leurs factures au format électronique à leurs clients publics au moyen du portail public de facturation Chorus Pro.
 
@@ -12377,7 +12101,6 @@ C’est pourquoi, en octobre 2024, l’État a choisi de sécuriser le déploiem
 - en pérennisant son rôle de concentrateur des données en provenance des plateformes agréées.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Projet de loi de finances -->
 
 Cette réorientation du projet implique désormais pour les entreprises qu’elles ne pourront plus recourir au portail public de facturation[1] pour les besoins de la réforme mais devront choisir une plateforme agréée parmi celles immatriculées par l’État pour échanger leurs factures et transmettre leurs données de facturation, de transaction et de paiement à l’administration fiscale.
 
@@ -12410,7 +12133,6 @@ Dans cette perspective, l’UE continue à avancer dans l’harmonisation des r�
 -1er janvier 2035 : harmonisation des régimes nationaux d’e-invoicing et de e-reporting existants avec le cadre de l’UE prévu par la directive. D’ici cette date, la Commission européenne devra présenter au Conseil de l’UE, le 31 mars 2033 au plus tard, un rapport d’évaluation intermédiaire sur le fonctionnement de la facturation électronique et du e-reporting.
 
 <!-- p. 287 -->
-<!-- entete-page: Projet de loi de finances 287 -->
 
 Dans les discussions pour un accord sur la directive ViDA, l’État a défendu une orientation du cadre de la directive aligné sur le modèle adopté en France. Cet alignement permettra aux entreprises concernées par leurs futures obligations intracommunautaires liées à la directive de satisfaire plus aisément à ces nouvelles obligations et de limiter corrélativement les besoins d’adaptation nécessaires pour la mise en œuvre pour ces obligations d’ici l’entrée en vigueur de ces nouvelles obligations au 1er juillet 2030.
 
@@ -12453,7 +12175,6 @@ L’action de l’administration poursuit les objectifs suivants :
 - Accompagner au mieux les entreprises en entendant leurs besoins et en prenant en compte leurs spécificités ;
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Projet de loi de finances -->
 
 L’État a financé la réactivation de la Commission de normalisation de facturation électronique administrée par l’AFNOR (agence française de normalisation), qui réunit les acteurs principaux de l’écosystème de la facturation électronique (plateformes agréées, opérateurs, entreprises et fédérations, professionnels de la dématérialisation, administrations). Les travaux au sein de la Commission AFNOR ont principalement pour objectif de normer les relations entre plateformes. Les entreprises et les fédérations professionnelles peuvent exposer dans les groupes de travail AFNOR leurs contraintes techniques et exprimer leurs besoins directement auprès des opérateurs et des plateformes agréées.
 
@@ -12488,7 +12209,6 @@ En troisième lieu, le présent article prévoit des mesures de sécurisation et
 Ainsi, est prévue une nouvelle obligation incombant aux plateformes agréées immatriculées par l’administration fiscale. Celles-ci devront disposer de l’accord formel d’un assujetti destinataire de factures avant de s’inscrire dans l’annuaire central comme sa plateforme de réception. Cette inscription ne peut en aucun cas être automatique : elle doit résulter d’un choix clair, volontaire et informé de l’assujetti concerné et ne vaut que pour la réception de factures. Il est également prévu que les plateformes agréées devront fournir un service minimum à leurs anciens clients après la fin de leur relation contractuelle. Les modalités de mise en œuvre de ces obligations feront l’objet d’un décret en Conseil d’État, qui notamment précisera le contenu du service minimum.
 
 <!-- p. 289 -->
-<!-- entete-page: Projet de loi de finances 289 -->
 
 Par ailleurs, le présent article prévoit des mesures de simplification du dispositif au bénéfice des entreprises. Ces simplifications résultent de demandes exprimées par les entreprises et les opérateurs dans le cadre de la concertation menée par la DGFiP.
 
@@ -12529,7 +12249,6 @@ Aux termes de l’article 91 de la loi de finances pour 2024, la généralisatio
 Toute date ultérieure fixée par décret ne peut être postérieure respectivement au 1er décembre 2026 et au 1er décembre 2027. L’obligation de recevoir des factures électroniques s’appliquera pour l’ensemble des entreprises soumises à la réforme au 1er septembre 2026. Une modification sera effective quant à elle au 1er septembre 2027 par mesure de simplification au bénéfice des entreprises (cf. supra).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Projet de loi de finances -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -12574,7 +12293,6 @@ Option n° 1 : Ne pas imposer la fourniture d’un service minimum aux plateform
 Option n° 2 : Imposer aux plateformes agréées de fournir à leurs anciens clients assujettis un service minimum, et notamment la transmission des statuts du cycle de vie des factures.
 
 <!-- p. 291 -->
-<!-- entete-page: Projet de loi de finances 291 -->
 
 #### 2.1.4. Recours à Chorus Pro comme plateforme obligatoire et unique des entités publiques
 
@@ -12625,7 +12343,6 @@ L’option 2 présente l’avantage de sécuriser les données d’adressage des
 L’option 1 permet aux plateformes agréées et aux entreprises de gérer et construire leur relation sans l’intermédiation de l’administration.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Projet de loi de finances -->
 
 Cependant, elle n’impose pas la transmission des statuts de cycle de vie des factures par une plateforme agréée après la fin de la relation contractuelle, exposant dès lors l’ancien client à des difficultés potentielles de gestion et de suivi de son activité commerciale.
 
@@ -12676,7 +12393,6 @@ L’option 2 est retenue pour les raisons suivantes :
 - elle participe à l’équilibre de la relation plateforme/assujetti et permet d’encadrer la période de transition suivant les ruptures contractuelles.
 
 <!-- p. 293 -->
-<!-- entete-page: Projet de loi de finances 293 -->
 
 #### 2.3.4. Recours à Chorus Pro comme plateforme obligatoire et unique des entités publiques
 
@@ -12723,7 +12439,6 @@ Cet article ne vise pas à transposer en droit interne des normes juridiques eur
 [^4]: [4 Cet article a abrogé et repris l’article 1er de l’ordonnance 56-2 du 2 janvier 1959.]
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Projet de loi de finances -->
 
 La mise en œuvre d’une obligation de facturation électronique suppose de déroger aux articles 218 et 232 de la directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée, lesquels prévoient, pour le premier, qu’une facture peut être constituée d’un document sur papier ou sous format électronique, et, pour le second, que le recours à la facturation électronique est soumis à l’acceptation du destinataire.
 
@@ -12768,7 +12483,6 @@ La taille d’une entreprise est définie à l’article 51 de la loi n° 2008-7
 Le dispositif global de généralisation de la facture électronique n’est pas applicable dans les départements et régions de Guyane et de Mayotte. En effet, dans ces deux départements et régions, la TVA n’est pas applicable. Les entreprises qui y sont établies ne sont donc pas assujetties à la TVA pour les opérations qu’elles réalisent sur le territoire de ces départements. Elles ne sont donc soumises ni à l’obligation d’émission et de réception des factures électroniques qui vise les transactions entre des assujettis à la TVA établis en France (obligation prévue à l’article
 
 <!-- p. 295 -->
-<!-- entete-page: Projet de loi de finances 295 -->
 
 289 bis du CGI), ni à l’obligation de transmission des données à l’administration qui vise les opérations dans le champ de la TVA (obligation prévue par les articles 290-0 -nouveau-, 290 et 290 A du CGI).
 
@@ -12819,7 +12533,6 @@ Les éventuels coûts liés à la réforme seront inférieurs aux gains attendus
 [^5]: [5 La croissance et l’activité, n° 2447, Assemblée nationale, amendement n° SPE1561(REC) présenté par le Gouvernement le 8 janvier 2015.]
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Projet de loi de finances -->
 
 #### 4.1.3. Incidences en matière d’égalité entre les femmes et les hommes
 
@@ -12866,7 +12579,6 @@ S’agissant de l’estimation des gains de la mesure proposée pour l’État, 
 [^6]: [6 Les évaluations sont détaillées infra au point 4.3.]
 
 <!-- p. 297 -->
-<!-- entete-page: Projet de loi de finances 297 -->
 
 ### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -12897,7 +12609,6 @@ La Commission européenne a évalué les gains que pourraient générer les mesu
 S’agissant de la France, l’administration fiscale a estimé que le manque à gagner de TVA dû à la sous-déclaration des entreprises déclarant de la TVA pouvait être compris entre 6 et 10 Md€ pour la période allant de 2010 à 2020[17]. En appliquant à ce montant le même taux de récupération du manque à gagner de TVA estimé par la Commission européenne, le gain en matière de recettes TVA en France lié aux obligations d’e-invoicing et d’e-reporting peut être estimé entre 3 et 5 Md€ par an[18].
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Projet de loi de finances -->
 
 Ces diverses estimations illustrent la difficulté à établir de manière précise les gains associés à la mise en œuvre de mesures d’e-invoicing et d’e-reporting, qu’il est de fait nécessaire d’appréhender avec prudence. En prenant une moyenne de ces différentes évaluations, l’État estime que le rendement de la réforme pour la France serait entre 2 et 3 Md€ par an à compter de 2028.
 
@@ -12950,7 +12661,6 @@ En 2020, une expérimentation a été menée auprès d’une centaine d’acteur
 Cette première expérimentation a contribué à la concrétisation du premier jalon fixé par l’article 153 de la loi de finances pour 2020 consistant à remettre au Parlement un rapport sur les conditions de mise en œuvre d’un dispositif de facturation électronique.
 
 <!-- p. 299 -->
-<!-- entete-page: Projet de loi de finances 299 -->
 
 Après la publication de ce rapport et jusqu’en 2024, des ateliers de travail, des panels d’entreprises (par taille), des groupes de travail avec des plateformes et des éditeurs de logiciels se sont constitués en vue d’élaborer la documentation relative à l’architecture du futur dispositif et des obligations d’e-invoicing et d’e-reporting, au socle minimum de services de la plateforme publique et modalités de mise en œuvre du modèle en Y, aux formats informatiques, aux spécifications externes du portail public (décrivant notamment le fonctionnement de l’annuaire et du concentrateur de données), aux leviers d’accompagnement des entreprises (par taille) et aux cas d’usage.
 
@@ -12989,7 +12699,6 @@ L’administration fiscale pilote la communauté des relais composée de 300 mem
 Des textes d’application seront nécessaires pour modifier le cadre réglementaire existant du dispositif (décret n° 2022-1299 du 7 octobre 2022 tel que modifié par le décret n° 2022-266 du 25 mars 2022, et arrêté du 7 octobre 2022 relatif à la généralisation de la facturation électronique dans les transactions entre assujettis à la taxe sur la valeur ajoutée et à la transmission des données de transaction). Les dispositions du cadre réglementaire sont codifiées dans les annexes II et IV au CGI.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Projet de loi de finances -->
 
 ### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -13000,7 +12709,6 @@ Néant.
 La mesure ne nécessite aucun suivi particulier.
 
 <!-- p. 301 -->
-<!-- entete-page: Projet de loi de finances 301 -->
 
 ### ARTICLE 29 : Modernisation et simplification de la gestion fiscale
 
@@ -13053,7 +12761,6 @@ c) Au dernier alinéa, après le mot : « propriétaires », sont insérés les 
 9° L’article 1681 sexies est complété par un 5 ainsi rédigé :
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Projet de loi de finances -->
 
 « 5. Les paiements afférents à l’impôt sur les sociétés dû à raison des revenus patrimoniaux mentionnés au 5 de l’article 206 sont effectués par virement directement opéré sur le compte du Trésor ouvert dans les écritures de la Banque de France. » ;
 
@@ -13096,7 +12803,6 @@ II. – Le livre des procédures fiscales est ainsi modifié :
 « 2° Mettre à disposition de l’administration, dans un délai de quinze jours suivant la formalisation par écrit de son choix, les copies des documents, données et traitements soumis à contrôle. Ces copies sont produites sur tous supports informatiques répondant aux normes établies par l’administration. L’administration communique au représentant de l’assujetti unique, sous forme dématérialisée, le résultat des traitements informatiques donnant lieu à des rehaussements au plus tard lors de l’envoi de la proposition de rectification mentionnée à l’article L. 57.
 
 <!-- p. 303 -->
-<!-- entete-page: Projet de loi de finances 303 -->
 
 « III. – Les noms et adresses administratives des agents par qui ou sous le contrôle desquels les opérations mentionnées au II sont réalisées sont communiqués au représentant de l’assujetti unique.
 
@@ -13139,7 +12845,6 @@ B. – L’ordonnance prévue au A est prise dans un délai d’un an à compter
 VII. – Les dispositions de l’article L. 47 AB du livre des procédures fiscales, dans leur rédaction résultant du 1° du II du présent article, s’appliquent aux contrôles engagés à compter du 1er janvier 2026.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Projet de loi de finances -->
 
 ## Évaluation préalable de l’article
 
@@ -13182,7 +12887,6 @@ Ces modalités d’intervention actuelles ont cependant permis en 2024, sur un v
 ###### 1.1.4 Aménagement des modalités de notification des mises en demeure de déposer une déclaration ou un acte
 
 <!-- p. 305 -->
-<!-- entete-page: Projet de loi de finances 305 -->
 
 Dans le système fiscal français, l’impôt est assis, en règle générale, sur les bases d’imposition mentionnées par les redevables eux-mêmes dans des déclarations ou des actes présentés à la formalité de l’enregistrement.
 
@@ -13225,7 +12929,6 @@ L’article 650 du CGI dispose que les secrétaires-greffiers, greffiers et gref
 Selon l’article 658 du CGI, la formalité de l’enregistrement est donnée sur les minutes, brevets ou originaux des actes. Des exceptions sont toutefois prévues par ce même article. Ainsi, la formalité peut être donnée sur une expédition intégrale des actes notariés à enregistrer (l’expédition est une copie littérale avec certification de la conformité à la minute par l’officier public dépositaire de celle-ci) ou sur une copie des actes sous seing privé signés électroniquement à enregistrer, à l’exception des promesses unilatérales de vente mentionnées à l’article 1589-2 du code civil.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Projet de loi de finances -->
 
 En l’absence d’exception prévue par la loi pour les décisions judiciaires, la formalité de l’enregistrement de ces décisions ne peut être donnée que sur les minutes.
 
@@ -13260,7 +12963,6 @@ Depuis le 1er janvier 2023, la taxe d’habitation sur les résidences principal
 À cette fin, les 34 millions de propriétaires concernés doivent donc, depuis 2023, pour chacun de leurs logements et à chaque changement de situation, déclarer en ligne, sur leur espace sécurisé accessible sur le site impots.gouv.fr, à quel titre ils les occupent et, quand ils ne les occupent pas eux-mêmes, préciser l’identité des occupants et la période d’occupation (I de l’article 1418 du CGI). La méconnaissance de cette obligation entraîne l’application d’une amende de 150 € par local pour lequel les informations requises n’ont pas été communiquées à l’administration. La même amende est due en cas d’omission ou d’inexactitude (article 1770 terdecies du CGI).
 
 <!-- p. 307 -->
-<!-- entete-page: Projet de loi de finances 307 -->
 
 Toutefois, lorsque le propriétaire a consenti un bail commercial à une société de gestion immobilière qui sous-loue le logement (résidences étudiantes, résidences seniors...), il ne connaît pas l’identité de la personne physique qui occupe le local. La société gestionnaire doit alors transmettre les renseignements concernant l’identité des locataires au propriétaire afin de permettre à ce dernier de remplir son obligation déclarative.
 
@@ -13299,7 +13001,6 @@ Les prélèvements sont recouvrés et contrôlés selon les mêmes procédures e
 Le recouvrement forcé est assuré par le service des impôts et des entreprises (SIE) ou la direction des grandes entreprises (DGE)[3] en cas de carence déclarative ou d’insuffisance de paiement.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Projet de loi de finances -->
 
 Les réclamations sont présentées, instruites et jugées selon les règles applicables à ces mêmes taxes.
 
@@ -13346,7 +13047,6 @@ L’article L. 92 du LPF, qui a son origine dans la loi du 22 frimaire an VII su
 L’article L. 96 H du LPF, créé en 2010, a fait l’objet d’une mesure de coordination par l’article 27 de l’ordonnance du 20 décembre 2023 portant création du titre V du livre IV du code des impositions sur les biens et services (CIBS) et portant diverses autres mesures de recodification de mesures non fiscales.
 
 <!-- p. 309 -->
-<!-- entete-page: Projet de loi de finances 309 -->
 
 L’article L. 98 E du LPF a été créé par l’article 71 de la loi du 29 décembre 2023 de finances pour 2024 dans le cadre de la modification apportée au crédit d’impôt en faveur de l’adaptation des logements dans la perspective de la mise en place de « MaPrimeAdapt’ ».
 
@@ -13389,7 +13089,6 @@ L’article 1671 A du CGI précise que les retenues opérées par le débiteur c
 Le contrôle du membre en sa qualité de représentant de l’assujetti unique ne porte que sur la détermination de la TVA (TVA collectée, TVA déductible, coefficient de déduction, etc.) indiquée sur la déclaration de l’assujetti unique prévue au 2 du III de l’article 256 C du CGI, et ses annexes prévues à l’article 41-0 bis de l’annexe IV du même code. Comme tout assujetti à la TVA, il doit être en mesure, au cours des opérations de contrôle, de présenter les justificatifs des opérations indiquées sur sa déclaration et ses annexes.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Projet de loi de finances -->
 
 Le représentant de l’assujetti unique doit, en outre, être en mesure de préciser, dans un ou plusieurs documents, les modalités de consolidation des données de l’assujetti unique, les choix méthodologiques faits pour la détermination des coefficients de déduction applicables au sein de l’assujetti unique et, pour le suivi des flux internes, le détail de ces différents coefficients de déduction, les modalités de contrôle des opérations internes ainsi que les pistes d’audit mises en place au sein de l’assujetti unique.
 
@@ -13428,7 +13127,6 @@ La jurisprudence administrative a récemment admis que la notification par voie 
 Parmi les rares exceptions à ce silence des textes sur les modalités de notification, figurent les dispositions relatives aux conséquences, en matière de sanctions, de l’envoi d’une mise en demeure de déposer un acte ou une déclaration.
 
 <!-- p. 311 -->
-<!-- entete-page: Projet de loi de finances 311 -->
 
 Ainsi, les a et b du 1, ainsi que le deuxième alinéa du 2 de l’article 1728 du CGI font mention expresse « d’une mise en demeure, notifiée par pli recommandé » : dès lors, la notification par voie électronique d’une MED fait obstacle à l’application des majorations de 10 % ou 40 % prévues par ce texte, quand bien même l’administration serait en mesure d’établir la date de sa réception effective par le contribuable.
 
@@ -13465,7 +13163,6 @@ Modalités de télédéclaration de succession via e-Enregistrement Notaires en 
 Le canal d’acquisition « e-Enregistrement Notaires », permettant aux notaires de déposer par voie dématérialisée les déclarations de succession qu’ils rédigent pour le compte de leurs clients ouvrira en plusieurs temps en commençant par les déclarations de succession ne comportant aucun droit de succession à régler (déclarations dites non-payantes) au deuxième semestre 2026.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Projet de loi de finances -->
 
 L’article 802 bis du CGI, créé en prévision de cette dématérialisation, prévoit que le notaire, mandaté par les ayants droit, transmet une copie de la déclaration prévue au I de l’article 800 au moyen d’un service en ligne mis à disposition par l’administration depuis une plateforme spécifique. Il appose alors sur cette copie les mentions de certification de l’identité des parties et de conformité à l’original.
 
@@ -13504,7 +13201,6 @@ Le chèque est un moyen de paiement présentant un risque de fraude (vols et fal
 L’assujetti unique, bien que redevable de la TVA ne dispose pas d’une comptabilité propre.
 
 <!-- p. 313 -->
-<!-- entete-page: Projet de loi de finances 313 -->
 
 Afin de remplir ses obligations en matière de TVA, le représentant doit avoir mis en place un dispositif de remontée des résultats de chacun des membres. Il doit consolider les informations transmises et peut ainsi élaborer la déclaration et les annexes récapitulant l’ensemble des opérations.
 
@@ -13553,7 +13249,6 @@ La refonte vise à actualiser, rationaliser et réorganiser les dispositions rel
 Ce travail s’inscrit dans la continuité de la mission de simplification dans toutes les branches du droit confiée au printemps 2024 par le Premier ministre au Conseil d’État, qui a proposé de consacrer un groupe de travail à la simplification du droit de communication fiscal, à des fins d’harmonisation et de meilleure lisibilité de l’ensemble disparate des droits de communication régis par le LPF.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Projet de loi de finances -->
 
 ###### 1.4.7 Adaptation des règles juridiques de la mission de l’enregistrement au déploiement de la dématérialisation
 
@@ -13598,7 +13293,6 @@ Il est proposé de passer du chèque au virement comme moyen de paiement des imp
 Le présent article a pour objet d’améliorer la procédure de contrôle de l’assujetti unique. Il doit permettre, d’une part, à l’administration de contrôler le processus de consolidation des informations transmises par les membres vers le représentant de l’assujetti unique et, d’autre part, de réaliser des traitements informatiques lorsque la remontée des résultats et la consolidation sont effectuées à partir de systèmes informatisés.
 
 <!-- p. 315 -->
-<!-- entete-page: Projet de loi de finances 315 -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -13665,7 +13359,6 @@ Option n° 2 : Rendre obligatoire la transmission au propriétaire des données 
 ###### 2.1.10 Sanction en cas de méconnaissance de l’obligation prévue au III de l’article 1418 du CGI
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Projet de loi de finances -->
 
 À la suite d’opérations de contrôle, l’administration fiscale peut identifier les situations de défaillance de tiers occupants d’une résidence secondaire et émettre des rôles supplémentaires de THRS. La sanction pour défaut déclaratif peut être émise soit à l’appui du rôle supplémentaire de THRS, soit à l’appui d’un rôle ad hoc.
 
@@ -13710,7 +13403,6 @@ En revanche, positionner le recours à un commissaire de justice au niveau du pr
 L’option n° 1 donnerait une base légale spécifique à la notification par voie électronique.
 
 <!-- p. 317 -->
-<!-- entete-page: Projet de loi de finances 317 -->
 
 L’option n° 2 autoriserait tout mode de notification de la mise en demeure.
 
@@ -13755,7 +13447,6 @@ L’amende de 150 € prévue par l’article 1770 terdecies du CGI, appliquée 
 La majoration de 10 % du montant total de la cotisation de THRS, de la majoration visée à l’article 1407 ter du CGI et des taxes annexes (taxes spéciales d’équipement, taxe pour la gestion des milieux aquatiques et la prévention des inondations) mis à la charge de l’occupant d’une résidence secondaire non déclarée apparaît plus dissuasive. De plus, par mesure de simplification, la sanction peut être mise en recouvrement en même temps que l’émission du rôle supplémentaire de THRS.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Projet de loi de finances -->
 
 ###### 2.2.11 Obligation de paiement par virement des impôts des professionnels
 
@@ -13806,7 +13497,6 @@ En outre, cette rédaction évite de créer un a contrario pouvant conduire à e
 Néant.
 
 <!-- p. 319 -->
-<!-- entete-page: Projet de loi de finances 319 -->
 
 ###### 2.3.6 Actualisation du droit de communication fiscal – Habilitation du Gouvernement à légiférer par voie d’ordonnance
 
@@ -13865,7 +13555,6 @@ L. 2333-55-2
 Abrogation des articles L. 166 du LPF et 1755 du CGI.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Projet de loi de finances -->
 
 ###### 3.2.3 Renforcement du rôle des commissaires de justice dans le recouvrement des amendes pénales et des droits fixes de procédure
 
@@ -13922,7 +13611,6 @@ La mesure nécessite la création dans le livre des procédures fiscales du nouv
 Cet article ne vise pas à transposer en droit français des normes juridiques et européennes. Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 321 -->
-<!-- entete-page: Projet de loi de finances 321 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -13985,7 +13673,6 @@ Dans une démarche éco-responsable, la possibilité de notifier par voie élect
 La mesure n’a pas d’incidence sur la jeunesse.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Projet de loi de finances -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -14038,14 +13725,12 @@ Les mentions de l’obligation de paiement par virement seront portées sur les 
 La mention du paiement par chèque sera également supprimée des imprimés n° 2494 et n° 2494 bis permettant de payer la retenue à la source prévue par les articles 182 A à 182 B du CGI. Les notices de ces formulaires préciseront les amendes encourues en cas de paiement par chèque.
 
 <!-- p. 323 -->
-<!-- entete-page: Projet de loi de finances 323 -->
 
 ### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 Dispositif pérenne.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Projet de loi de finances -->
 
 ### ARTICLE 30 : Diverses majorations de droits de timbre
 
@@ -14102,7 +13787,6 @@ II. – Le code général des impôts est ainsi modifié :
 « 4° Pour les procédures de traitement des situations de surendettement des particuliers et les procédures de redressement et de liquidation judiciaires ;
 
 <!-- p. 325 -->
-<!-- entete-page: Projet de loi de finances 325 -->
 
 « 5° Pour les procédures mentionnées aux articles 515-9, 515-13 et 515-13-1 du code civil ;
 
@@ -14165,7 +13849,6 @@ a) Après les mots : « Le montant et la répartition par barreau de cette dotat
 b) Les mots : « Elle est intégralement affectée » sont remplacés par les mots : « Cette dotation et cette contribution sont intégralement affectées ».
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Projet de loi de finances -->
 
 VI. – Au 2° du I de l’article 46-1 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, après le mot : « renouvellement », sont ajoutés les mots : « et l’échange ».
 
@@ -14200,7 +13883,6 @@ La loi de finances pour 2020 avait pris en compte certaines propositions formul�
 Cette baisse du niveau des taxes a induit, par rapport au régime tarifaire antérieur à 2020, une diminution des recettes pour le budget de l’État de l’ordre de 30 M€.
 
 <!-- p. 327 -->
-<!-- entete-page: Projet de loi de finances 327 -->
 
 La loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 a instauré par son article 161 un droit de timbre de 55 € perçu à l’occasion du dépôt des demandes de naturalisation, de réintégration dans la nationalité française ou des déclarations d’acquisition de la nationalité à raison du mariage. Par décret n° 2016-92 du 1er février 2016, modifiant le décret n° 81-778 fixant le tarif des droits à percevoir par les chancelleries diplomatiques et consulaires, et en territoire français par le ministère des Affaires étrangères et du Développement international, ce même montant a été exigé de ceux qui formulent une demande d’accès à la nationalité française depuis l’étranger. Enfin, la loi de finances pour 2017 a étendu la perception de ce droit de timbre aux déclarations souscrites à raison de la qualité d’ascendant ou de frère ou sœur de Français créées respectivement par les lois n° 2015-1776 du 28 décembre 2015 et n° 2016-274 du 7 mars 2016.
 
@@ -14237,7 +13919,6 @@ Les tarifs en vigueur nécessitent un rééquilibrage afin de mieux couvrir les 
 Si les tarifs de taxes sur les cartes de séjour sont variables selon les pays en fonction de la nature et de la durée des titres de séjour, il apparaît qu’un certain nombre de pays européens appliquent des tarifs plus élevés que ceux pratiqués actuellement par la France. Tel est le cas actuellement de la Belgique (368 € pour les demandes de régularisation pour raisons humanitaires ; 245 € pour les titres pour étudiants), de la Grèce (900 € pour un titre de 10 ans ; 450 € pour un titre de 3 ans), de la Hongrie (1102 € pour une demande de visa et de titre de séjour), la
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Projet de loi de finances -->
 
 Slovaquie (350 € pour un titre pour entrepreneurs), de l’Irlande (300 € pour un titre de séjour) et des Pays-Bas (où les tarifs peuvent atteindre 1 262 €).
 
@@ -14272,7 +13953,6 @@ Le financement de l’aide juridictionnelle (661 M€ d’AE et CP 2025) est act
 Dans ces conditions, on peut estimer qu’il faudrait dégager des ressources à hauteur de 50 à 60 M€ pour financer à la fois certains champs non couverts de l’aide juridictionnelle, comme la rétribution du débat contradictoire lors des renvois en comparutions immédiates, l’uniformisation des missions d’application des peines, l’aide juridictionnelle en matières civile et administrative, les frais de déplacement des avocats dans les îles Wallis et Futuna, les frais de déplacements des avocats intervenant au titre de l’aide juridictionnelle à Saint-Laurent du Maroni, tout en couvrant l’évolution tendancielle de la dépense.
 
 <!-- p. 329 -->
-<!-- entete-page: Projet de loi de finances 329 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -14317,7 +13997,6 @@ Option n° 1 : ne pas modifier le droit actuel. Cela paraîtrait inéquitable et
 Option n° 2 : créer et majorer les taxes et droits de timbres mentionnés ci-dessus.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Projet de loi de finances -->
 
 #### 2.1.2. Mise en place d’un droit de timbre (50 €) sur les procédures civiles en première instance et prud’hommales au profit de l’aide juridictionnelle
 
@@ -14370,7 +14049,6 @@ Ces mesures sont susceptibles de générer de nouvelles recettes de l’ordre de
 L’accroissement de la dépense budgétaire pour faire face à l’augmentation du coût prévisible de l’aide juridictionnelle n’est pas compatible avec la trajectoire des dépenses de l’État. Aussi, seule l’instauration d’une contribution au financement de l’aide juridique peut être retenue au regard de la dynamique de la dépense. Celle-ci s’inscrit en outre dans une logique de solidarité entre les usagers du service public de la justice.
 
 <!-- p. 331 -->
-<!-- entete-page: Projet de loi de finances 331 -->
 
 Seuls trois pays (Espagne, France et Luxembourg) sur les 27 États-membres de l’Union européenne ne disposent d’aucune contribution pour l’accès à la justice (rapport CEPEJ 2024, p. 93).
 
@@ -14413,7 +14091,6 @@ Il est également nécessaire de prévoir des dispositions spécifiques définis
 Des dispositions réglementaires seront nécessaires pour adapter les règles de procédure.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Projet de loi de finances -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -14438,7 +14115,6 @@ Les montants des droits demandés pour la délivrance du titre de séjour doiven
 L’étude de chaque dossier individuel implique ainsi de la part des services préfectoraux la mise en œuvre d’un certain nombre de vérifications et de consultations, particulièrement en ce qui concerne le contrôle des conditions de ressources, de l’ancienneté du séjour régulier, ainsi que des conditions relatives à l’intégration du requérant. Ces services peuvent effectuer des entretiens individuels destinés à examiner l’engagement personnel à respecter les principes qui régissent la République française, le respect effectif de ces principes et la connaissance de la langue française. L’instruction de chaque dossier nécessite enfin la consultation du maire de la commune de résidence du demandeur.
 
 <!-- p. 333 -->
-<!-- entete-page: Projet de loi de finances 333 -->
 
 Les diverses opérations administratives liées aux demandes de titres de séjour, dont le volume a nettement augmenté ces dix dernières années (de 220 817 titres en 2014 à 343 024 titres en 2024, soit une augmentation de +55 %), représentent ainsi un coût de traitement bien plus importants que ceux induits par exemple par la délivrance d’une carte nationale d’identité, pour laquelle le travail d’instruction est beaucoup plus réduit.
 
@@ -14471,7 +14147,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Projet de loi de finances -->
 
 <!-- tableau id=p334-t138 pages=334 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer
@@ -14528,7 +14203,6 @@ L’article est pleinement applicable dans l’ensemble des départements d’ou
 Ces mesures pourraient induire une modification des comportements des ressortissants étrangers. Elles pourraient contribuer à responsabiliser les ressortissants étrangers en situation irrégulière qui sollicitent et obtiennent la régularisation de leur séjour en ajustant leur participation aux frais de traitement de leur dossier, mais également en les faisant partiellement contribuer au financement des mesures d’aide et d’accompagnement à l’intégration dont ils sont bénéficiaires, via notamment les cours de langue française et les formations qui leur sont dispensés gratuitement dans le cadre du parcours d’intégration.
 
 <!-- p. 335 -->
-<!-- entete-page: Projet de loi de finances 335 -->
 
 L’écart actuel entre le montant du droit de timbre pour l’accès à la nationalité française et celui d’une carte de résident peut conduire à une certaine instrumentalisation de la demande d’acquisition de la nationalité, là où une réelle motivation, reflétée par un droit de timbre plus élevé (tout en étant à un niveau analogue à celui de nos voisins européens et notamment l’Allemagne), est, à l’inverse, requise. Ces mesures pourraient corriger cette incohérence.
 
@@ -14583,7 +14257,6 @@ Sans objet.
 Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Projet de loi de finances -->
 
 <!-- tableau id=p336-t113 pages=336 -->
 |  | 2026 | 2027 | 2028 | Augmentation pérenne (+) ou diminution pérenne (-) |
@@ -14628,7 +14301,6 @@ Cette contribution n’est pas due lorsque la partie est bénéficiaire de l’a
 1 684 782 affaires ont été introduites en 2024 en matière civile devant un tribunal judiciaire et prud’hommale. En en écartant les 619 417 affaires qui ne seraient pas assujetties à la contribution pour l’aide juridique (bénéficiaires de l’aide juridictionnelle, certaines procédures dans lesquelles le versement de la contribution apparaîtrait comme une entrave disproportionnée au droit d’accès à la justice ou ne répondrait pas à l’objectif de solidarité de la contribution), la contribution pour l’aide juridique porterait sur 1 065 365 affaires annuelles, soit un rendement d’environ 55 M€.
 
 <!-- p. 337 -->
-<!-- entete-page: Projet de loi de finances 337 -->
 
 Ce rendement sera néanmoins légèrement moindre la première année, du fait des modalités de mise en œuvre de la réforme. Si, à partir du 1er janvier 2026, le timbre est exigible dès l’introduction de l’instance, le demandeur peut bénéficier d’un délai pour justifier de l’acquittement de la contribution et régulariser le cas échéant sa situation, ce qui permet de s’assurer de son assujettissement effectif mais génère un décalage dans le recouvrement
 
@@ -14657,7 +14329,6 @@ Sans objet.
 Les représentants de la profession d’avocats ont été tenus informés du projet de mise en place d’une contribution pour l’aide juridique.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Projet de loi de finances -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -14682,7 +14353,6 @@ Sans objet
 Sans objet
 
 <!-- p. 339 -->
-<!-- entete-page: Projet de loi de finances 339 -->
 
 ### ARTICLE 31 : Fixation pour 2026 des montants de la dotation globale de fonctionnement (DGF) et des variables d'ajustement, rebudgétisation de la fraction régionale de taxe sur la valeur ajoutée (TVA) « ex-DGF » sur un prélèvement sur recettes
 
@@ -14727,7 +14397,6 @@ C. – Le deuxième alinéa du I de l’article 1648 A du code général des imp
 IV. – Pour chacune des dotations minorées en application de l’article 1648 A du code général des impôts, du XIX du 8 de l’article 77 ainsi que des 1.5 et 1.6 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, le montant de la minoration est réparti entre les collectivités territoriales ou les établissements bénéficiaires de la dotation au prorata des recettes réelles de fonctionnement de leur budget principal, telles que constatées dans les comptes de gestion afférents à l’exercice 2024. Si, pour l’une de ces collectivités ou l’un de ces établissements, la minoration de l’une de ces dotations excède le montant perçu en 2025, la différence est répartie entre les autres collectivités ou établissements selon les mêmes modalités. Pour la minoration de la dotation mentionnée au deuxième alinéa du I de l’article 1648 A du code général des impôts, les collectivités bénéficiaires, au sens de la première phrase du présent alinéa, s’entendent des départements.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Projet de loi de finances -->
 
 Les recettes réelles de fonctionnement mentionnées au premier alinéa du présent IV correspondent aux opérations budgétaires comptabilisées dans les comptes de classe 7, à l’exception des opérations d’ordre, et excluent en totalité les atténuations de produits et les produits des cessions d’immobilisations.
 
@@ -14760,7 +14429,6 @@ Chaque année et afin de participer à la maîtrise de la dynamique des concours
 Cette affectation a été instituée par l’article 149 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017. Son montant correspondait initialement aux montants perçus par les régions en 2017 au titre de la DGF, au titre de la dotation générale de décentralisation (DGD) de la collectivité territoriale de Corse et au titre de la pérennisation des moyens du fonds de 450 M€ destiné à soutenir l’action de développement économique des régions. De 2018 à
 
 <!-- p. 341 -->
-<!-- entete-page: Projet de loi de finances 341 -->
 
 2024, cette fraction de TVA versée aux régions a évolué en fonction de l’évolution du produit de la TVA perçu chaque année. Au titre de 2025, elle a connu un gel en valeur conformément à l’article 107 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
@@ -14791,7 +14459,6 @@ Ainsi, l’exonération sort le contribuable du rôle ou de son obligation d’a
 Lorsque les exonérations sont compensées, la compensation s’effectue au moyen de prélèvements sur recettes évalués en loi de finances de l’année. Une partie des compensations d’exonérations est minorée par l’application d’un coefficient afin de respecter l’évolution des concours financiers de l’État aux collectivités locales souhaitée par le Gouvernement. Cette minoration s’est appliquée depuis 2012 sur le périmètre issu de la réforme de la fiscalité directe locale (intégrant notamment les allocations compensatrices de cotisation sur la valeur ajoutée des entreprises (CVAE), dans le sillage de l’existant en matière de taxe professionnelle jusqu’en 2010).
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Projet de loi de finances -->
 
 L’article 33 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 a élargi le périmètre des variables d’ajustement à certaines dotations figées issues de la réforme de la taxe professionnelle. Ainsi, l’assiette des compensations soumises à minoration inclut la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) des régions et des départements, les fonds départementaux de péréquation de la taxe professionnelle (FDPTP) et la totalité de la dotation de compensation pour transferts des compensations d’exonération de fiscalité directe locale (DTCE dite « dotation carrée ») des régions et des départements.
 
@@ -14838,7 +14505,6 @@ A périmètre courant, l’évolution du montant de la DGF par rapport à 2025 r
 - La principale consiste à tenir compte de la réintégration, au sein de la DGF, des montants attribués depuis 2018 sous forme de fraction de TVA aux régions (5 172 394 431 €). Cette réforme, qui a vocation à faire bénéficier les régions d’une ressource plus stable et prévisible et leur permettre de contribuer à l’effort de rétablissement des finances publiques est portée également par les articles 35 (tableau d’évaluation des PSR) et 72 (Répartition de la DGF) du présent projet de loi de finances pour 2026.
 
 <!-- p. 343 -->
-<!-- entete-page: Projet de loi de finances 343 -->
 
 - Dans une moindre mesure, l’évolution du périmètre de la DGF résulte :
 
@@ -14881,7 +14547,6 @@ Le présent article trouve ainsi sa place en première partie de la loi de finan
 En ce qui concerne la fixation du montant de la DGF, l’article L. 1613-1 du CGCT doit être modifié.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Projet de loi de finances -->
 
 En ce qui concerne les variables d’ajustement, doivent être modifiés :
 
@@ -14940,7 +14605,6 @@ Sans objet.
 La DGF est une dotation globale et libre d’emploi, versée à la section de fonctionnement des collectivités. La DGF représente environ 18 % des transferts financiers de l’État aux collectivités territoriales. Elle représente environ 20 % des recettes du secteur communal (communes et EPCI) et 16 % de celles des départements.
 
 <!-- p. 345 -->
-<!-- entete-page: Projet de loi de finances 345 -->
 
 La minoration de la compensation afférente à l’abattement de 50 % sur les valeurs locatives des établissements industriels – à hauteur de 1,2 Md€ – se traduit, pour les collectivités locales, par une perte de ressources équivalente, et, corrélativement, pour l’État, par une économie du même montant sur le prélèvement sur recettes.
 
@@ -14997,7 +14661,6 @@ Il n’est pas prévu de consultation facultative. Cet article fera cependant, c
 En ce qui concerne le montant de la DGF, cet article fait traditionnellement l’objet d’un décret d’application, pris au printemps, et est précisé par des notes d’information, rédigées par la direction générale des collectivités locales (DGCL) et destinées aux préfectures.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Projet de loi de finances -->
 
 ### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -15008,7 +14671,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La présente mesure fera l’objet d’un suivi dans le cadre de l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales, prévu par l’article 52 de la LOLF.
 
 <!-- p. 347 -->
-<!-- entete-page: Projet de loi de finances 347 -->
 
 ### ARTICLE 32 : Modalités d’attribution du fonds de compensation pour la taxe sur la valeur ajoutée
 
@@ -15061,7 +14723,6 @@ V. – L’article L. 1615-11 est ainsi rétabli :
 « Le droit au bénéfice du Fonds de compensation pour la taxe sur la valeur ajoutée est acquis à compter de l’intégration de l’équipement public dans le patrimoine de la collectivité. Les attributions du Fonds de compensation pour la taxe sur la valeur ajoutée à ce titre sont déterminées par l’application du taux de compensation forfaitaire au montant des participations versées au titre des équipements intégrés dans le patrimoine de la collectivité. »
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Projet de loi de finances -->
 
 ## Évaluation préalable de l’article
 
@@ -15100,7 +14761,6 @@ Le rétablissement de l’article L. 1615-11 du CGCT rouvre également, pour les
 En matière de modulation du FCTVA, il est possible de modifier le taux, l’assiette, les bénéficiaires et le calendrier de versement.
 
 <!-- p. 349 -->
-<!-- entete-page: Projet de loi de finances 349 -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -15143,7 +14803,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Projet de loi de finances -->
 
 <!-- tableau id=p350-t138 pages=350 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -15215,7 +14874,6 @@ Au total, ces mesures présentent une diminution nette de -735 M€ par rapport 
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: Projet de loi de finances 351 -->
 
 #### 4.2.2. Incidences sur l’emploi public et la charge administrative
 
@@ -15250,7 +14908,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La présente mesure fera l’objet d’un suivi dans le cadre de l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Projet de loi de finances -->
 
 ### ARTICLE 33 : Maitrise de la dynamique de la taxe sur la valeur ajoutée (TVA) affectée aux collectivités locales et abondement du fonds de sauvegarde des départements
 
@@ -15281,7 +14938,6 @@ Fraction de TVA N =
 (perte à compenser / TVA nationale référence) * TVA nationale N-1
 
 <!-- p. 353 -->
-<!-- entete-page: Projet de loi de finances 353 -->
 
 ### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -15320,7 +14976,6 @@ En 2025, le fonds de sauvegarde n’a pas été mis en œuvre. La dynamique de l
 Pour l’année 2026, il est prévu que le montant du fonds de sauvegarde versé aux départements atteigne 300 M€. Ce montant sera atteint par l’affectation, en plus des sommes qui y ont été affectées au titre des exercices 2024 et 2025 (part « dynamique de TVA »), du produit de la dynamique écrêtée par le présent article.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Projet de loi de finances -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -15365,7 +15020,6 @@ Le taux de croissance des fractions de la TVA APUL demeure, dans l’option rete
 Le 3° bis du I de l’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF) dispose que la première partie de la loi de finances « peut comporter des dispositions relatives à l’assiette, au taux, à l’affectation et aux modalités de recouvrement des impositions de toutes natures affectées à une personne morale autre que l’État ».
 
 <!-- p. 355 -->
-<!-- entete-page: Projet de loi de finances 355 -->
 
 L’écrêtement du produit des fractions locales de taxe sur la valeur ajoutée se matérialisant, à titre principal, par un abondement du fonds de sauvegarde des départements ainsi qu’une majoration, à titre subsidiaire, des recettes budgétaires fiscales de l’État, il relève du 3° bis du I de l’article 34 de la LOLF et se rattache à la première partie.
 
@@ -15420,7 +15074,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Sans objet.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Projet de loi de finances -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -15485,7 +15138,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La présente mesure fera l’objet d’un suivi dans le cadre de l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales.
 
 <!-- p. 357 -->
-<!-- entete-page: Projet de loi de finances 357 -->
 
 ### ARTICLE 34 : Ajustement de divers dispositifs de compensations d’exonérations fiscales au profit des collectivités locales
 
@@ -15518,7 +15170,6 @@ Sur la compensation de l’allégement des droits de mutation sur les cessions d
 L’article 4 de la loi n° 93-859 du 22 juin 1993 de finances rectificative pour 1993 a instauré un prélèvement sur les recettes de l’État destiné à compenser à 80 % de la perte de recettes résultant de l’allégement des droits de mutation sur les cessions de fonds de commerce, tel que prévu par la loi n° 93-859 du 22 juin 1993. L’article 4 de la loi n° 93-859 du 22 juin 1993 de finances rectificative pour 1993 avait en effet pour objet de favoriser les cessions de fonds de commerce, en allégeant le coût des droits de mutation par un relèvement des tranches du barème d’imposition. L’article prévoyait ainsi de relever dans son premier alinéa le plafond de la première tranche d’imposition des droits de mutation sur les fonds de commerce (exonération totale) de 100 000 francs à 150 000 francs (23 000 €) et le plafond de la seconde tranche d’imposition (faisant alors l’objet d’une taxe de 6 %) de 500 000 à 700 000 francs (200 000 €). Cette disposition a eu une influence immédiate sur les collectivités locales puisque 80 % des cessions de fonds de commerce n’excédaient alors pas 700 000 francs. Cela explique l’ajout d’un troisième alinéa par voie d’amendement, visant à instaurer un prélèvement sur les recettes de l’État destiné à compenser 80 % de la perte de recettes pour les communes et les départements.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Projet de loi de finances -->
 
 ### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -15555,7 +15206,6 @@ La seule majoration des prélèvements sur recettes de l’État au profit des c
 Le budget général de l’État prend déjà à sa charge plus de 5 Md€ de prélèvements sur recettes au titre des compensations d’exonérations de fiscalité locale, qui s’alourdissent d’année en année sous l’effet du dynamisme des bases. Par souci d’équilibre des comptes publics, la remise en cause de dispositifs plus anciens est donc parallèlement nécessaire.
 
 <!-- p. 359 -->
-<!-- entete-page: Projet de loi de finances 359 -->
 
 ### 3. Dispositif juridique
 
@@ -15618,7 +15268,6 @@ Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours 
 Sans objet.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Projet de loi de finances -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -15677,7 +15326,6 @@ Il est possible de distinguer la part de la dotation versée aux départements (
 Sans objet.
 
 <!-- p. 361 -->
-<!-- entete-page: Projet de loi de finances 361 -->
 
 ### 5. Consultations menées
 
@@ -15704,7 +15352,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La présente mesure fera l’objet d’un suivi dans le cadre de l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales, prévu par l’article 52 de la LOLF.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Projet de loi de finances -->
 
 ### ARTICLE 36 : Dispositions relatives à l’affectation de ressources à des tiers
 
@@ -15735,10 +15382,8 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne B
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: Projet de loi de finances 363 -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Projet de loi de finances -->
 
 <!-- tableau id=p364-t114 pages=364 -->
 |  | Art. L. 143-11-4 et L. | Contribution des employeurs à l’association pour la | AGS - Association pour la gestion du |  |  |  |
@@ -15760,7 +15405,6 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne B
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: Projet de loi de finances 365 -->
 
 <!-- tableau id=p365-t114 pages=365 -->
 |  | Art. 1609 sexvicies I | Taxe pour le développement de la formation | ANFA - Association |  |  |  |
@@ -15781,7 +15425,6 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne B
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Projet de loi de finances -->
 
 <!-- tableau id=p366-t114 pages=366 -->
 |  | Art. L. 137-20 à L.137-22 du code de la sécurité sociale | Fraction des | ANSP - Agence |  |  |  |
@@ -15803,7 +15446,6 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne B
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: Projet de loi de finances 367 -->
 
 <!-- tableau id=p367-t114 pages=367-368 -->
 |  | Loi n° 87-517 du 10 juillet 1987 en faveur de l’emploi | Contribution annuelle au fonds de | AGEFIPH - Association de gestion du fonds |  |  |  |
@@ -15840,10 +15482,8 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne B
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Projet de loi de finances -->
 
 <!-- p. 369 -->
-<!-- entete-page: Projet de loi de finances 369 -->
 
 <!-- tableau id=p369-t114 pages=369-370 -->
 |  | Art. L. 453-13 du code des impositions sur les biens et services |  | CNC - Centre national |  |  |  |
@@ -15870,10 +15510,8 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne B
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Projet de loi de finances -->
 
 <!-- p. 371 -->
-<!-- entete-page: Projet de loi de finances 371 -->
 
 <!-- tableau id=p371-t114 pages=371 -->
 |  | Art. 1519 B et 1519 C | Taxe sur les installations de production d’électricité utilisant | Comité national des |  |  |  |
@@ -15892,7 +15530,6 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne B
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Projet de loi de finances -->
 
 <!-- tableau id=p372-t114 pages=372-374 -->
 |  | Art. 72 de la loi n° 2003-1312 du 30 décembre 2003 | Taxe pour le développement de | CTCPA - Centre |  |  |  |
@@ -15935,10 +15572,8 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne B
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Projet de loi de finances -->
 
 <!-- p. 375 -->
-<!-- entete-page: Projet de loi de finances 375 -->
 
 <!-- tableau id=p375-t114 pages=375-378 -->
 |  | Art. L. 6331-48 1° et | PEFPC : Participation au financement de la formation des professions non salariées (à l’exception des |  |  |  |  |
@@ -15991,10 +15626,8 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne B
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Projet de loi de finances -->
 
 <!-- p. 379 -->
-<!-- entete-page: Projet de loi de finances 379 -->
 
 <!-- tableau id=p379-t114 pages=379 -->
 |  | Art. 1599 quater A | Imposition forfaitaire sur le matériel roulant |  |  |  |  |
@@ -16022,7 +15655,6 @@ II. – L’article L. 137-24 du code de la sécurité sociale est remplacé par
 III. – Après le mot : « annuel », la fin du premier alinéa du I de l’article 1604 du code général des impôts est supprimée.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Projet de loi de finances -->
 
 IV. – A. – Au 3° de l’article 5-1 de la loi n° 78-654 du 22 juin 1978 concernant les comités professionnels de développement économique, après le mot : « hauteur », sont insérés les mots : « de 70 % ».
 
@@ -16073,7 +15705,6 @@ VIII. – Le tableau du troisième alinéa du 1 du III bis de l’article 46 de 
 A. Personne affectataire B. Part du plafond global
 
 <!-- p. 381 -->
-<!-- entete-page: Projet de loi de finances 381 -->
 
 <!-- tableau id=p381-t114 pages=381 -->
 |  |  |
@@ -16123,7 +15754,6 @@ XIII. – Le produit du tarif de base de la taxe sur les installations nucléair
 - S’agissant de l’Agence nationale de santé publique (ANSP) : les taxes sur les jeux, concours et paris sont définies aux articles L. 137-20 à L.137-22 du code de la sécurité sociale et regroupent les prélèvements sur les paris hippiques, les paris sportifs et les jeux de cercles. La loi n° 2010-476 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne prévoit le versement à l’Agence nationale de santé publique (ANSP) de 5 % sur le produit total des taxes affectées au financement de la prise en charge des joueurs pathologiques dans la limite d’un plafond fixé à 5 M€. L’article L.137-24 du code de la sécurité sociale en vigueur prévoit ainsi que le produit de ces prélèvements est affecté à concurrence de 5 % et dans la limite d’un plafond ANSP, le surplus du produit étant affecté à la Caisse nationale des allocations familiales. Le plafond fixé annuellement en loi de finances n’a pas évolué depuis la création de l’opérateur et s’élève à 5 M€.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Projet de loi de finances -->
 
 -S’agissant des chambres de métiers et de l’artisanat : la taxe pour frais de chambre de métiers (TFCM) est une taxe additionnelle à la cotisation foncière des entreprises (TA-CFE) définie à l’article 1601 du code général des impôts. En application de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, la TFCM est plafonnée depuis 2012. Elle représente 21 % des ressources des CMA en 2023.
 
@@ -16160,7 +15790,6 @@ Le plafond de recettes des agences de l’eau est relevé de +50 M€ en 2026, l
 - S’agissant du Conservatoire du littoral : la taxe annuelle sur les engins maritimes à moteur (TAEMUP) constitue la principale ressource du Conservatoire du littoral. Cette taxe est assise sur l’immatriculation des engins maritimes à moteur. Elle est calculée par la direction générale des affaires maritimes, de la pêche et de l’aquaculture (DGAMPA) et recouvrée par la direction générale des Finances publiques (DGFIP).
 
 <!-- p. 383 -->
-<!-- entete-page: Projet de loi de finances 383 -->
 
 La DGAMPA porte actuellement une réforme fiscale qui prévoit un rendement supérieur de la TAEMUP de l’ordre de 5 M€ par rapport au rendement constaté en 2024 et qui s’inscrit dans le cadre du PLF 2026.
 
@@ -16189,7 +15818,6 @@ Le CNM est financé à la fois par de la subvention, des taxes affectées, une c
 - S’agissant des établissements publics fonciers (EPF) de l’État : les établissements publics fonciers (EPF) de l’État interviennent dans les territoires où les enjeux d’intérêt général en matière d’aménagement et de développement durables le justifient. Pour le financement de leurs interventions, l’article 1607 ter du code général des impôts (CGI) institue des taxes spéciales d’équipement qui constituent des taxes additionnelles aux deux taxes foncières (sur les propriétés bâties et non bâties), à la taxe d’habitation et à la cotisation foncière des entreprises. Le produit de la taxe spéciale d’équipement, incluant la dotation budgétaire compensatoire à la TSE, est arrêté chaque année dans la limite d’un plafond fixé à 20 € par habitant résidant dans leur périmètre d’intervention selon le dernier recensement publié. Le montant de taxe spéciale d’équipement (TSE) affectée à chacun des dix EPF, à l’établissement public foncier et d’aménagement (EPFA) de Guyane, à l’établissement public de reconstruction et de développement de Mayotte, et à chacune des deux agences des cinquante pas géométriques (Guadeloupe et Martinique) est plafonné en loi de finances. Le produit de la taxe spéciale d’équipement est ensuite voté par le conseil d’administration de ces établissements.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Projet de loi de finances -->
 
 La réforme de la taxe d’habitation a conduit à une diminution de l’assiette des taxes spéciales d’équipement ; il a été fait le choix de compenser les établissements par dotation budgétaire sur le programme 135 « Urbanisme, territoires et amélioration de l’habitat », afin de ne pas reporter la charge fiscale sur les autres assujettis en application du H du V de l’article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Il en est de même pour la réforme des assiettes de la taxe foncière sur les propriétés bâties et de la cotisation foncière des entreprises évaluées selon les dispositions de l’article 1499 du code général des impôts, une dotation étant prévue par le 1 du B du III de l’article 29 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021.
 
@@ -16214,7 +15842,6 @@ La TFCA est supportée par les propriétaires de terrains non-bâtis, que ces te
 Par ailleurs, en 2025, l’article 1604 du CGI a été modifié par l’article 125 de la LFI pour 2025, qui prévoit désormais une revalorisation automatique du plafond de la taxe additionnelle à la taxe sur le foncier non bâti sur la base d’un coefficient déterminé annuellement, en application du dernier alinéa de l’article 1518 bis du code général des impôts. Cet alinéa prévoit qu’ « à compter de 2018, dans l’intervalle de deux actualisations prévues à l’article 1518, les valeurs locatives foncières sont majorées par application d’un coefficient égal à 1 majoré du quotient, lorsque celui-ci est positif, entre, d’une part, la différence de la valeur de l’indice des prix à la consommation harmonisé du mois de novembre de l’année précédente et la valeur du même indice au titre du mois de novembre de l’antépénultième année et, d’autre part, la valeur du même indice au titre du mois de novembre de l’antépénultième année ». Le réseau des chambres d’agriculture a obtenu cette revalorisation automatique sur l’inflation en LFI 2025 après trois années de revalorisations successives avec un taux d’augmentation porté par le ministère de l’agriculture et de la souveraineté alimentaire (MASA) (3 % en 2023, 7,1 % en 2024 et 3,9 % en 2025).
 
 <!-- p. 385 -->
-<!-- entete-page: Projet de loi de finances 385 -->
 
 - S’agissant du comité professionnel de développement économique de l’habillement (DEFI) et de l’Institut français du textile et de l’habillement (IFTH) : l’Institut Français du Textile et de l’Habillement (IFTH) (145 salariés) est le centre technique du textile et de l’habillement. Le DEFI (9 salariés) est le CPDE de l’habillement. Le projet de fusion entre l’IFTH et le DEFI vise à renforcer les synergies en matière de R&D, d’innovation et de transfert technologique dans l’habillement. Il poursuit l’objectif de disposer d’un centre performant consolidé financièrement, l’IFTH, qui est financé par dotation budgétaire de l’État, étant dans une situation financière fragile. Ce projet de fusion a pris du retard et ne parait réalisable qu’à l’échéance du 1er janvier 2027, compte tenu de la durée de mise en place moyenne d’un an à un an et demi d’une fusion.
 
@@ -16233,7 +15860,6 @@ En 2024, le montant de la taxe pour frais de chambres versé par CCI France à l
 -S’agissant des versements des agences de l’eau à l’Office français de la biodiversité : la loi n° 2019-773 du 24 juillet 2019 a porté création de l’Office français de la biodiversité (OFB) à compter du 1er janvier 2020. Le deuxième alinéa de l’article L. 131-14 du code de l’environnement prévoit que les ressources de l’OFB sont constituées notamment des taxes affectées provenant des agences de l’eau prévues au V de l’article L. 213-9-2 du même code.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Projet de loi de finances -->
 
 L’article 135 de la LFI pour 2018 modifié par l’article 125 de la LFI 2025 prévoit la fourchette de la contribution annuelle des agences de l’eau à l’Office français de la biodiversité.
 
@@ -16276,7 +15902,6 @@ Le CNC est financé uniquement par des taxes affectées :
 - la taxe sur le visa d’exploitation cinématographique et la taxe sur l’autorisation d’exercice de l’activité d’exploitant d’établissement de spectacles cinématographiques : 0,1 M€ en 2024.
 
 <!-- p. 387 -->
-<!-- entete-page: Projet de loi de finances 387 -->
 
 Par ailleurs, le CNC dispose d’un niveau de trésorerie qui devrait s’élever à 495 M€ à fin 2025, dont une part importante (114 M€) correspond à des contentieux fiscaux pendants. Le présent article prévoit une réduction de cette trésorerie à hauteur de 50 M€. Une mesure de même nature a déjà été prévue par l’article 125 de la loi de finances pour 2025 (à hauteur de 500 M€, correspondant pour l’essentiel – soit 436 M € – à la restitution de l’aide exceptionnelle reçue par le CNC du budget de l’État au moment de la crise du Covid).
 
@@ -16305,7 +15930,6 @@ Par ailleurs, la loi de finances pour 2025 a institué un prélèvement sur les 
 #### S’agissant spécifiquement des augmentations de plafond de taxes affectées
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Projet de loi de finances -->
 
 -S’agissant de l’Institut national de propriété intellectuelle (INPI) : la loi n° 2025-127 du 14 février 2025 de finances pour 2025 a fixé ce plafond à 94 M€ en 2025, montant constant par rapport à 2024.
 
@@ -16342,7 +15966,6 @@ L’article 1635 bis N du code général des impôts prévoit la perception du d
 #### -S’agissant de la Société des Grands Projets (SGP) :
 
 <!-- p. 389 -->
-<!-- entete-page: Projet de loi de finances 389 -->
 
 -La taxe additionnelle à la taxe de séjour, prévue à l’article L. 2531-17 du code général des collectivités territoriales est affectée à la SGP. Son plafond a été porté à 20 M€ dans la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
@@ -16373,7 +15996,6 @@ L’article 62 de la loi n° 2025-127 du 14 février 2025, a modifié pour la de
 Le montant de la contribution des agences de l’eau mentionnée à l’article 135 de la loi de finances pour 2018 modifié au profit de l’Office français de la biodiversité s’établit pour l’année 2025 à 417 894 272 euros. Ce montant est réparti comme suit :
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Projet de loi de finances -->
 
 <!-- tableau id=p390-t113 pages=390 -->
 | Agence de l’eau | Clé de répartition | Contribution à l’Office de la biodiversité |
@@ -16410,7 +16032,6 @@ Le forfait atteint désormais le montant maximal autorisé par la loi : tout nou
 - L’article L6241-1 du code du travail, qui a été modifié par la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
 <!-- p. 391 -->
-<!-- entete-page: Projet de loi de finances 391 -->
 
 - Le critère de redevabilité et l’exonération de la TA ont été introduits par l’article 159 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 dans le code général des impôts, puis dans le code du travail par l’ordonnance n° 2021-797 du 23 juin 2021 relative au transfert de la collecte de la CUFPA aux Urssaf et aux transpositions des textes relatifs à la TA.
 
@@ -16435,7 +16056,6 @@ Pour autant, les chambres de commerce et d’industrie poursuivent le financemen
 De même que pour les chambres des métiers et de l’agriculture, les missions exercées par les CCI en termes d’accompagnement des entreprises et financées par la TCCI font doublon avec les activités financées par l’État par l’intermédiaire d’autres opérateurs, par les collectivités ou par des acteurs privés et doivent être rationalisées. Ces doublons ont été soulignés par les revues de dépenses menées par l’Inspection générale des finances en 2023 et 2024 sur les aides à la transition écologique et aux entreprises, ainsi que par des rapports thématiques de la Cour des comptes, notamment sur l’accompagnement public à l’exportation en 2022.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Projet de loi de finances -->
 
 -S’agissant des personnes publiques ou privées exploitant des aérodromes : en dépit de l’augmentation, décidée par l’arrêté du 26 décembre 2023 modifiant l’arrêté du 23 février 2011 relatif au plafond du montant des prestations à prendre en considération en application du II de l’article R. 571-87 du code de l’environnement de 25 % du plafond d’aides auquel un riverain éligible à l’aide à l’insonorisation a droit, le montant des demandes d’indemnisation formulées aux aérodromes continue de diminuer, notamment au regard du nombre de dossiers déjà traités. Les aérodromes accumulent dès lors de la trésorerie sans qu’elle ne soit justifiée par les besoins présents et futurs d’indemnisation.
 
@@ -16466,7 +16086,6 @@ Les besoins de financement supplémentaire pour le Conservatoire se décomposent
 - 0,5 M€ pour contribuer à résorber « l’effet ciseau » auquel fait face l’établissement : la mission première du Conservatoire est de soustraire, par la maîtrise foncière, des espaces littoraux et lacustres aux pressions anthropiques. Son action contribue ainsi aux stratégies nationales biodiversité, d’adaptation au changement climatique, de gestion des zones humides et de la ressource en eau. L’accroissement de son domaine foncier (environ 2 500 ha supplémentaires par an) s’accompagne mécaniquement d’une hausse des besoins financiers (dépenses de personnels et de fonctionnement). La ressource budgétaire propre disponible à euros constants pour l’investissement (masse salariale et dépenses de fonctionnement déduites) provenant de la taxe affectée au Conservatoire du littoral a en réalité baissé de moitié (8,6 M€) en presque 10 ans alors que dans le même temps, le domaine protégé du Conservatoire augmentait de 31 % (51 723 ha) ;
 
 <!-- p. 393 -->
-<!-- entete-page: Projet de loi de finances 393 -->
 
 - 0,5 M€ pour l’action foncière : les parcelles acquises sont de plus en plus petites (14,7ha en moyenne par acte en 2015 contre 5,6 ha en 2021 - hors outre-mer), ce qui augmente mathématiquement le nombre d’actes pour atteindre la cible en surface (312 actes en 2015 contre 483 par an en moyenne ces 3 dernières années). Cette augmentation de la complexité de l’action foncière (plus de périmètres à prospecter, plus de DUP, plus de contentieux…) s’accompagne d’une augmentation de coût du foncier sur le littoral notamment dans les Outre-mer ;
 
@@ -16485,7 +16104,6 @@ La CUFPA ayant pour objet la mutualisation des participations des entreprises au
 #### - S’agissant des établissements publics fonciers (EPF) de l’État : Certains EPF présentent des besoins importants :
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Projet de loi de finances -->
 
 - EPF littoraux (hors EPF Hauts-de-France et EPFA) : +1 M€ pour couvrir les besoins en ingénierie et en acquisition pour la gestion du recul du trait de côte, soit 0,2 M€ chacun pour les EPF suivants : EPF Bretagne, EPF Normandie, EPF Nouvelle-Aquitaine, EPF Occitanie, EPF PACA et EPF Vendée ;
 
@@ -16524,7 +16142,6 @@ L’inflation foncière, le recentrage de leurs interventions en recyclage urbai
 - Une fois prises en compte les autres ressources de l’AFITF, la part de TICPE affectée à l’agence est déterminée de manière à financer la trajectoire d’investissement annoncée par le Gouvernement dans le domaine des infrastructures de transports ; pour l’exercice 2026, la fraction de TICPE affectée à l’AFITF s’élève à 1 619 M€.
 
 <!-- p. 395 -->
-<!-- entete-page: Projet de loi de finances 395 -->
 
 - Le relèvement du plafond d’affectation du tarif de solidarité sur les billets d’avion, proposé à 271 M€, a vocation à prendre en compte l’augmentation du rendement prévisionnel de la taxe en 2026 au profit de l’AFITF.
 
@@ -16549,7 +16166,6 @@ Or, l’article 1600 du CGI prévoit une répartition de la TCCI entre les seule
 L’encadrement réalisé par l’article L. 135 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 de la répartition entre agences de la contribution à l’OFB laisse de faibles marges de manœuvre d’adaptation. Or, la répartition de la contribution pourrait être utilisée pour rééquilibrer des trésoreries inégales entre agences et renforcer leurs marges de manœuvre financières, pour optimiser l’utilisation des financements en faveur de l’eau et de la biodiversité.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Projet de loi de finances -->
 
 En effet, les critères actuels présentent une assez faible variabilité d’une année sur l’autre par construction. C’est le cas du produit intérieur brut, du revenu des ménages par bassin et de la part de la population rurale par bassin. En outre, certaines données sources ne sont pas actualisées chaque année (cas du zonage INSEE permettant d’identifier les communes non incluses dans une zone urbaine).
 
@@ -16578,7 +16194,6 @@ Par ailleurs, pour mieux répartir l’effort entre contributeurs et inclure plu
 La mesure vise à assujettir l’ensemble des associations, organismes fondations, fonds de dotation, congrégations, syndicats à activités non lucratives à la taxe d’apprentissage en supprimant le critère fiscal de redevabilité de la taxe les concernant, à savoir la passibilité à l’impôt sur les sociétés ainsi que l’exonération ciblée prévue au 4° de l’article L.6241-1 du code du travail. Les évaluations ont démontré que cette exonération n’était pas justifiée, dès lors que les associations n’accusaient pas de retard dans le recours à l’apprentissage, leur taux de recours à l’apprentissage étant proche de la moyenne nationale. Par ailleurs, cette mesure vise à simplifier la réglementation relative à la taxe d’apprentissage qui fait l’objet de nombreuses dérogations, de nature géographique, de nature sectorielle ou liées à la taille de l’entreprise.
 
 <!-- p. 397 -->
-<!-- entete-page: Projet de loi de finances 397 -->
 
 Cette mesure permet d’augmenter les recettes affectées à France Compétences de manière à assurer sa soutenabilité financière, alors que l’institution enregistre un déficit cumulé de plus de 9 Md€ à la fin de l’année 2024, malgré le versement par l’État d’une subvention pour charges de service public annuelle. L’économie se traduira directement dans les comptes de l’État par une baisse de versement de la SCSP en 2026.
 
@@ -16611,7 +16226,6 @@ Cette diminution n’est pas de nature à fragiliser la situation financière de
 Il est proposé de mettre à jour la liste des redevances affectées aux agences de l’eau, en application des modifications intervenues en loi de finances pour 2024 avec la réforme des redevances et d’anticiper les nouvelles redevances portées en PLF 2026 . Il est important également de conserver la mention relative aux « anciennes » redevances (redevance pour pollution de l’eau d’origine domestique – contenue dans les « redevances pour pollution de l’eau » – et redevance pour modernisation des réseaux de collecte ainsi que redevance pour obstacle sur les cours d’eau) jusqu’à extinction des restes à encaisser.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Projet de loi de finances -->
 
 2°) Relèvement de plafond de recettes des agences de l’eau de 50 M€.
 
@@ -16648,7 +16262,6 @@ Compte tenu du calendrier prévisionnel de fusion, le transfert partiel de la ta
 - d’une part, la neutralité budgétaire de la création d’un établissement public du commerce et de l’industrie de Corse en lieu et place de la CCI de Corse en assurant l’affectation d’une partie de la TCCI à l’établissement public du commerce et de l’industrie de Corse en lieu et place de la CCI de Corse ;
 
 <!-- p. 399 -->
-<!-- entete-page: Projet de loi de finances 399 -->
 
 - d’autre part, de tirer les conséquences du maintien du nouvel établissement public dans le réseau national des CCI en préservant le mécanisme de péréquation entre les établissements du réseau.
 
@@ -16677,7 +16290,6 @@ L’imposition de toute nature (ITN) prévue à l’article L. 422-1 du code des
 La qualification d’impositions de toutes natures de certaines ressources affectées figurant au sein de ce tableau n’est pas entièrement acquise. Des travaux sont en cours afin de recenser les ressources affectées qui pourraient ne constituer pas de telles impositions.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Projet de loi de finances -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -16754,7 +16366,6 @@ Option 1 : maintien de la revalorisation automatique du plafond de la taxe, en l
 Option 2 (retenue) : suppression de la revalorisation automatique du plafond de la taxe.
 
 <!-- p. 401 -->
-<!-- entete-page: Projet de loi de finances 401 -->
 
 #### - S’agissant du comité professionnel de développement économique de l’habillement (DEFI) et de l’Institut français du textile et de l’habillement (IFTH) :
 
@@ -16807,7 +16418,6 @@ Option 1 : l’option proposée consiste à inscrire dans la loi une affectation
 Option 2 : une augmentation de la subvention pour charges de service public versée au CEA par des crédits budgétaires pourrait être envisagée, sans modification de la taxe INB.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Projet de loi de finances -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -16868,7 +16478,6 @@ Option 2 : réalisme du plafond des taxes affectées qui prend en compte le dyna
 #### -S’agissant de Voies navigables de France (VNF) :
 
 <!-- p. 403 -->
-<!-- entete-page: Projet de loi de finances 403 -->
 
 Option 1 : remise en cause des trajectoires des établissements financés par taxes affectées ;
 
@@ -16909,7 +16518,6 @@ Inversement, suivant l’article 8 de la LPFP 2023-2027, l’absence de plafonne
 #### -S’agissant du Centre national du cinéma (CNC) :
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Projet de loi de finances -->
 
 Option 1 :
 
@@ -16952,7 +16560,6 @@ Option 2 :
 - L’option 1 permet de garantir le financement du réacteur de recherche Jules Horowitz (RJH) en 2026, sans dégrader le solde budgétaire, en maintenant le principe selon lequel le secteur de la production d’électricité d’origine nucléaire, qui bénéficiera des services fournis par le RJH, continue de contribuer à son financement à partir de 2026, aux côtés de l’État ;
 
 <!-- p. 405 -->
-<!-- entete-page: Projet de loi de finances 405 -->
 
 - L’option 2 permet de garantir le financement du RJH en 2026 mais dégraderait le solde budgétaire.
 
@@ -16991,7 +16598,6 @@ Elle est aussi un gage de l’information du Parlement sur le niveau des ressour
 - S’agissant du comité professionnel de développement économique de l’habillement (DEFI) et de l’Institut français du textile et de l’habillement (IFTH) : compte tenu des freins rencontrés à la concrétisation de la fusion en raison de la complexité du processus (les statuts différents des deux centres, le défaut d’adhésion de certaines fédérations professionnelles), le transfert partiel de taxe constitue le moyen de soutenir l’activité de l’IFTH et d’introduire la fusion. En effet, le DEFI dispose de financements suffisants pouvant être réorientés vers l’innovation, sans préjudice majeur pour ses actions de soutien aux entreprises. A noter que la part de 30 % transférée a été calculée sur la base des dernières estimations de recettes 2025 et des recettes 2024, en préservant les dépenses les plus essentielles du DEFI, en raison de leur importance pour la filière telle que le financement du contrat stratégique de filière (CSF) mode et luxe etc. Première étape vers la fusion de l’IFTH et du DEFI, cette mesure permettra de recentrer les activités sur les priorités stratégiques d’innovation, tout en redressant l’IFTH.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Projet de loi de finances -->
 
 -S’agissant de l’EPCI Corse : l’option 2 a été retenue par souci de cohérence avec la loi portant création de l’établissement public du commerce et de l’industrie de Corse, qui maintient cet établissement dans le réseau national des CCI.
 
@@ -17022,7 +16628,6 @@ La présentation de la liste et du produit prévisionnel de l’ensemble des imp
 Quant au mécanisme de plafonnement, il consiste à verser à l’État la part du produit des taxes visées qui excède leur plafond. Il en résulte que les dispositions de cet article entraînent une variation des ressources de l’État en 2024, ce qui justifie un rattachement à la première partie de la loi de finances en application du 2° du I de l’article 34 de la LOLF. En outre, le relèvement d’un plafonnement relève du domaine exclusif des lois de finances en application du III de e l’article 2 de la LOLF puisque seule une loi de finances peut modifier l’affectation, totale ou partielle, d’une ressource établie au profit de l’État (en l’espèce, l’écrêtement est une recette de l’État).
 
 <!-- p. 407 -->
-<!-- entete-page: Projet de loi de finances 407 -->
 
 Les suppressions d’affectation ainsi que les modifications de bénéficiaires de taxes affectées relèvent de la loi de finances au titre du 3° bis du I de l’article 34 de la LOLF.
 
@@ -17069,7 +16674,6 @@ Cet article n’appelle pas de mesure transitoire. Compte tenu de leur nature, l
 Le niveau de ces plafonds a été fixé suivant des critères spécifiques à chaque entité dans le cadre de la procédure de préparation du budget, afin de limiter les ressources totales de chaque entité à ses besoins en dépenses. L’objectif général de ces écrêtements est, en effet, d’éviter les effets d’aubaine liés à la dynamique des recettes affectées et de permettre aux opérateurs et autres entités bénéficiaires de taxes affectées de participer au redressement des comptes publics en baissant leur niveau de dépenses, quelles que soient leurs modalités de financement. En raison de son mode de fixation, le plafond fixé en loi de finances n’est pas de nature à porter atteinte aux missions de service public confiées aux organismes dont certaines recettes sont plafonnées et partant, il est neutre sur les bénéficiaires de l’intervention publique (particuliers, entreprises, etc.)
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Projet de loi de finances -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -17104,7 +16708,6 @@ Les plafonds des taxes affectées prévus par le présent article, dès lors qu�
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: Projet de loi de finances 409 -->
 
 -S’agissant de la taxe additionnelle à la taxe sur foncier non bâti (TATFNB) : la mesure permet d’éviter une dynamique de revalorisation annuelle automatique de la TATFNB au profit d’une détermination annuelle d’un plafond en cohérence avec le niveau nécessaire au financement des missions de services publics du réseau des chambres d’agriculture. Les dernières revalorisations ont entrainé une hausse de l’impôt de 42,72 M€ en trois ans. Il est à rappeler que l’augmentation du plafond de la taxe aboutit à un alourdissement de la pression fiscale sur les contributeurs de cette taxe, payée majoritairement par les agriculteurs. En effet, même si cette taxe est prélevée sur les propriétaires de terrains non bâtis, et non directement sur les exploitants agricoles, la charge de la taxe est partagée pour moitié entre le propriétaire et l’usager de la terre imposée selon les dispositions du code général des impôts. On peut estimer qu’a minima 2/3 de la TATFNB est payée par des agriculteurs.
 
@@ -17139,7 +16742,6 @@ Par ailleurs, les assureurs devront procéder à une mise à jour de leur systè
 Sans objet.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Projet de loi de finances -->
 
 #### 4.1.4. Incidences sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre, etc.)
 
@@ -17184,7 +16786,6 @@ Les dispositions de modifications de bénéficiaires de taxes affectées n’ont
 -S’agissant du fonds de garantie des victimes d’actes de terrorisme et d’autres infractions (FGTI), France Assureurs estime à environ 3 millions le nombre de nouveaux contrats soumis à la taxe FGTI, soit une hausse d’environ 3 % par rapport à l’assiette actuelle (environ 100 millions de contrats). Cette hausse est relativement limitée dans la mesure où les contrats comportant une garantie de responsabilité civile sont souvent déjà taxés en raison du fait qu’ils contiennent une ou plusieurs garanties de dommages aux biens. En effet, l’essentiel des contrats d’assurance, tant particuliers que professionnels, comportent plusieurs garanties couvrant des dommages matériels et corporels (multi-risques habitation – « MRH » – ou multi-risques professionnels), dont les risques relatifs à la responsabilité civile du souscripteur. Par conséquent, seuls les contrats mono-garantie couvrant un risque de responsabilité civile seront ajoutés à l’assiette initiale. Comme le prévoit déjà la taxe actuelle, le montant effectif de la contribution sera fixé par le biais d’un arrêté au vu des besoins de financement du FGTI. Dans l’hypothèse où la taxe était maintenue à 6,5 €, la hausse du rendement de la contribution serait de 19,5 M€ par an (sur la base d’un rendement de 636 M€ en 2024). Cette évolution n’a pas d’incidence sur le budget de l’État.
 
 <!-- p. 411 -->
-<!-- entete-page: Projet de loi de finances 411 -->
 
 -S’agissant de l’assujettissement des associations à la taxe d’apprentissage : cette mesure en recette se traduit par une baisse de -220 M€ de la subvention pour charges de service public versée à France compétences (sur le programme 103 « Accompagnement des mutations économiques et développement des entreprises ») et un relèvement du plafond de la taxe affectée (CUFPA) à France compétences à due concurrence (+220 M€). Cette mesure est donc neutre sous le périmètre des dépenses de l’État.
 
@@ -17225,7 +16826,6 @@ Cette disposition n’est soumise à aucune consultation obligatoire.
 -S’agissant du fonds de garantie des victimes d’actes de terrorisme et d’autres infractions (FGTI), des consultatives facultatives auprès de France Assureurs et du FGTI ont été réalisées pour affiner la formule et l’assiette de la taxe.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Projet de loi de finances -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -17274,7 +16874,6 @@ Dans le cadre du budget 2026, les ressources affectées et plafonnées augmenten
 - de 1,0 Md€ d’augmentations de plafonds afin d’accompagner l’évolution des missions des affectataires concernés ou de tirer les conséquences d’une modification de leurs modalités de financement, étant précisé que l’évolution sous-jacente des rendements correspondant à ces plafonds représente une hausse de 2,1 Md€ ;
 
 <!-- p. 413 -->
-<!-- entete-page: Projet de loi de finances 413 -->
 
 - de 313 M€ de diminutions de plafonds des taxes affectées, afin notamment de faire contribuer leurs bénéficiaires à l’effort de redressement des comptes publics ;
 
@@ -17287,7 +16886,6 @@ Il relève en outre le plafond de la contribution par contrat au fonds de garant
 Enfin, le présent article détermine le montant du produit de taxe sur la valeur ajoutée (TVA) affecté au titre de l’année 2026 au compte de concours financiers (CCF) « Avances à l’audiovisuel public ».
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Projet de loi de finances -->
 
 ### ARTICLE 38 Relèvement du plafond de la première section du compte d'affectation spéciale « Contrôle de la circulation et du stationnement routiers »
 
@@ -17320,7 +16918,6 @@ La loi de finances pour 2024 a par ailleurs exclu de son champ d’application l
 De nouvelles dépenses s’imposent à la première section du CAS et devraient être suivies par de nouvelles recettes également une fois les radars collectivités installés et raccordés. Afin d’accorder les moyens nécessaires au programme 751 " « Structure et dispositifs de sécurité routière » pour assurer ce déploiement qui contribuera à la sécurité sur les routes des collectivités, il est nécessaire de relever son plafond de recettes.
 
 <!-- p. 415 -->
-<!-- entete-page: Projet de loi de finances 415 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -17365,7 +16962,6 @@ Seul l’article 49 de la loi n° 2005-1719 du 30 décembre 2025 de finances pou
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Projet de loi de finances -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -17420,7 +17016,6 @@ La présente mesure contribuera à une diminution du nombre d’accidents sur la
 Le relèvement du plafond de la section 1 du CAS doit permettre de mettre en œuvre les décisions du comité interministériel de la sécurité routière (CISR), dont l’objectif est de lutter contre l’accidentalité routière et de faire diminuer le nombre de morts et de blessés.
 
 <!-- p. 417 -->
-<!-- entete-page: Projet de loi de finances 417 -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -17476,7 +17071,6 @@ Cette mesure n’est soumise à aucune consultation obligatoire.
 Il n’a été procédé à aucune consultation facultative.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Projet de loi de finances -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -17493,7 +17087,6 @@ Ce dispositif ne nécessitera pas de mesures d’accompagnement particulières.
 La programmation et l’exécution des dépenses financées à l’aide des recettes affectées au compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » sont suivies, chaque année, dans le cadre des projets et rapports annuels de performance.
 
 <!-- p. 419 -->
-<!-- entete-page: Projet de loi de finances 419 -->
 
 ### ARTICLE 39 : Mise en conformité du texte constitutif du compte d’opérations monétaires « Émission des monnaies métalliques »
 
@@ -17534,7 +17127,6 @@ Option 1  : ne pas mettre en conformité l’article 3 de la loi de finances rec
 Option 2 (retenue) : mettre en conformité l’article 3 de la loi de finances rectificative pour 1960
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Projet de loi de finances -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -17591,7 +17183,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 421 -->
-<!-- entete-page: Projet de loi de finances 421 -->
 
 #### 4.1.5. Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -17642,7 +17233,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Projet de loi de finances -->
 
 ### ARTICLE 40 : Relations financières entre l'Etat et la sécurité sociale
 
@@ -17679,7 +17269,6 @@ L’article L. 131-8 du code de la sécurité sociale a été modifié en dernie
 Les mouvements entre l’État et la sécurité sociale emportent des conséquences financières qui nécessitent la modification de la fraction de TVA affectée à cette dernière, afin de garantir leur neutralité financière.
 
 <!-- p. 423 -->
-<!-- entete-page: Projet de loi de finances 423 -->
 
 Le présent article neutralise les effets de la suppression des réductions proportionnelles des cotisations d’assurance maladie et d’allocations familiales et la création de la réduction générale dégressive unique. Afin de neutraliser les effets redistributifs entre branches, la répartition de la TVA entre l’ACOSS et la CNAM est ainsi modifiée. Par ailleurs, eu égard aux excédents cumulés de l’Unédic, 4,1 Md€ sont restitués en 2026 au budget de l’État via une minoration du transfert de TVA et contribueront au financement des politiques visant le plein emploi. Le modèle en vigueur est particulièrement protecteur pour le régime d’assurance chômage alors que le contexte financier a beaucoup évolué depuis 2019. L’État, au travers de l’ACOSS, compense intégralement l’Unédic des pertes issues de la réduction générale des contributions patronales. Encore déficitaire en 2019 (-1,9 Md€), l’Unédic est depuis revenue à un solde excédentaire ou à l’équilibre, net des restitutions au budget de l’État (4,3 Md€ en 2022, 1,5 Md€ en 2023 et 0,0 Md€ en 2024). Cette amélioration tient, d’une part, à l’amélioration du marché de l’emploi, avec notamment 1,7 million de créations nettes d’emplois depuis six ans, qui ont mécaniquement rehaussé le rendement des cotisations patronales et de la contribution sociale généralisée (CSG) affectée à l’Unédic et, d’autre part, aux réformes du régime mises en place par le Gouvernement ces dernières années qui ont permis des gains importants pour le régime d’assurance chômage.
 
@@ -17714,7 +17303,6 @@ Le présent article modifie le niveau d’affectation d’une imposition de tout
 L’article L. 131-8 du code de la sécurité sociale, qui dispose de la répartition du produit des impôts et taxes affectés à la sécurité sociale, doit être modifié.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Projet de loi de finances -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -17773,7 +17361,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 425 -->
-<!-- entete-page: Projet de loi de finances 425 -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -17820,7 +17407,6 @@ Les dispositions proposées ne requièrent pas de consultation obligatoire.
 Aucune consultation facultative n’a été menée.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Projet de loi de finances -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -17839,7 +17425,6 @@ La convention relative aux impôts, taxes et contributions affectées à la séc
 La mise en œuvre des présentes dispositions sera retracée dans les documents budgétaires, notamment le « Bilan des relations financières entre l’État et la protection sociale » et l’annexe au projet de loi de financement de la sécurité sociale relative à l’équilibre des finances sociales : recettes, dépenses, soldes et relations financières avec les autres administrations publiques des régimes de base de sécurité sociale.
 
 <!-- p. 427 -->
-<!-- entete-page: Projet de loi de finances 427 -->
 
 ### ARTICLE 41 : Affectation du produit de la taxe sur l’utilisation de combustible nucléaire pour la production d’électricité au gestionnaire du réseau public de transport d’électricité
 
@@ -17886,7 +17471,6 @@ b) Au deuxième alinéa, après la première occurrence du mot : « application 
 7° Au tableau de l’article L. 363-7 du code de l’énergie, la ligne :
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Projet de loi de finances -->
 
 «
 
@@ -17934,7 +17518,6 @@ La taxe sur l’utilisation du combustible est prévue aux articles L. 321-1 à 
 La réforme « post-ARENH » instituée par l’article 17 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 qui entrera en vigueur le 1er janvier 2026 ne prévoit pas les détails techniques du canal de reversement du produit de la taxe aux consommateurs finals.
 
 <!-- p. 429 -->
-<!-- entete-page: Projet de loi de finances 429 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -17971,7 +17554,6 @@ Le 3° bis du I de l’article 34 de la loi organique n° 2001-692 du 1er août 
 Au sein du code des impositions sur les biens et services : i) création d’un article L. 322-82 et ii) modification des articles L. 322-1 et L. 322-69. Au sein du code de l’énergie : i) création des articles L. 321-17-3, L. 337-3-3-1 et ii) modification des articles L. 121-6, L. 152-7, L. 337-3-1 à L. 337-3-3, de l’article L. 337-3-6 et L. 363-7.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Projet de loi de finances -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -18016,7 +17598,6 @@ La mesure doit se conformer au droit européen sectoriel encadré par le règlem
 La présente mesure n’a pas d’impact distinct sur l’économie du dispositif « post-ARENH » déjà présent dans la loi, elle vient simplement en définir une modalité. Elle n’a donc pas d’incidence micro ou macro-économique.
 
 <!-- p. 431 -->
-<!-- entete-page: Projet de loi de finances 431 -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -18071,7 +17652,6 @@ La mesure proposée ne nécessite aucune consultation obligatoire.
 Aucune consultation facultative n’a été menée.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Projet de loi de finances -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -18088,7 +17668,6 @@ Néant.
 La disposition est d’application pérenne.
 
 <!-- p. 433 -->
-<!-- entete-page: Projet de loi de finances 433 -->
 
 ### ARTICLE 42 : Affectation d’une fraction des recettes de l’accise sur les carburants au financement des charges de service public de l’énergie, pour leur part liée à la cogénération et au biométhane
 
@@ -18121,7 +17700,6 @@ Depuis le 1er janvier 2021, la totalité des charges de service public de l’é
 Les CSPE sont financées par le budget de l’État en application des articles L. 121-6 du code de l’énergie tel que modifié par l’article 20 de la loi n° 2025-127 de finances pour 2025 du 14 février 2025 et L. 121-35 du même code. La loi de finances pour 2025 a codifié aux articles L. 337-3 à L.337-3-6 le versement nucléaire universel.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Projet de loi de finances -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -18158,7 +17736,6 @@ Par ailleurs, cette option a été choisie au regard des conditions posées à l
 En l’occurrence, les entités affectataires sont des personnes morales et sont chargées d’une mission de service public tirée de l’obligation d’achat d’énergie qui leur est imposée par le code de l’énergie. Enfin, il existe un lien objectif et direct entre l’accise sur les énergies et ces missions de service public reposant sur une logique de financement d’actions correctrices des externalités négatives produites par les activités taxées, ici la consommation de carburants émetteurs de gaz à effet de serre. Cette correction d’externalité est objective et directe pour la part prélevée sur les produits pétroliers en tant que combustibles.
 
 <!-- p. 435 -->
-<!-- entete-page: Projet de loi de finances 435 -->
 
 ### 3. Dispositif juridique
 
@@ -18213,7 +17790,6 @@ Aux termes des articles 28 et 30 du traité sur le fonctionnement de l’Union e
 Sans objet.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Projet de loi de finances -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -18269,7 +17845,6 @@ Sans objet.
 La délibération de juillet 2025 de la Commission de régulation de l’énergie a déterminé le montant des charges à compenser pour l’année 2026. Pour les énergies renouvelables électriques, celles-ci s’élèvent à 645,9 M€ pour le soutien à la cogénération et à 1 326,5 M€ pour le soutien à la production de biométhane. Selon le calendrier de compensation des charges déjà en vigueur, un mois donné est compensé le mois suivant. Ainsi, une entrée en vigueur au 1er mai 2026 de la mesure génèrera une moindre dépense en crédits budgétaires de 1 117,9 M€. En effet, cela correspond à 4/12e de la somme des montants correspondants.
 
 <!-- p. 437 -->
-<!-- entete-page: Projet de loi de finances 437 -->
 
 ### 5. Consultations menées
 
@@ -18296,7 +17871,6 @@ Néant.
 La mesure est d’application pérenne et ne requiert aucun suivi particulier.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Projet de loi de finances -->
 
 ### ARTICLE 43 : Prélèvement exceptionnel des soldes excédentaires de la taxe sur les nuisances sonores aériennes
 
@@ -18323,7 +17897,6 @@ Originellement codifiée à l’article 1609 quatervicies A du code général de
 Les principes du fonctionnement de l’aide aux riverains et du financement des travaux de réduction des nuisances sonores aériennes sont précisés par le code des transports (articles L. 571-14 à L. 571-17, également modifiés par l’ordonnance n° 2021-1843 du 22 décembre 2021). En effet, ces articles fixent le principe d’une contribution des exploitants d’aérodromes au financement de l’insonorisation, de l’élaboration des plans de gêne sonore et des commissions consultatives. L’article L. 571-17 détermine par ailleurs l’utilisation des recettes de la taxe, affectées aux exploitants d’aérodromes.
 
 <!-- p. 439 -->
-<!-- entete-page: Projet de loi de finances 439 -->
 
 Ce dispositif d’aide à l’insonorisation est enfin régi par le code des transports. L’article L. 6360-1, créé par l’ordonnance n° 2021-1843 du 22 décembre 2021, définit la classification des aérodromes en trois groupes (le premier groupe est constitué des aéroports de Nantes-Atlantique, Paris-Charles de Gaulle, Paris-Le Bourget et Paris-Orly, le deuxième groupe est constitué de l’aérodrome de Toulouse-Blagnac et le troisième groupe est constitué des aéroports excédant deux seuils en matière de nombre annuel de mouvements d’aéronefs, en fonction de leur masse au décollage) retenue pour l’application de la taxe sur les nuisances sonores aériennes. L’article L. 6360-2 du code des transports établit l’affectation des recettes de la taxe aux exploitants d’aérodromes, dans la limite d’un plafond défini annuellement en loi de finances, et ventilé entre les différents aérodromes affectataires des recettes de la taxe au prorata de leur contribution au rendement global. Cet article a fait l’objet d’une modification par la loi de finances rectificative pour 2022 (loi n° 2022-1157 du 16 août 2022), permettant la mutualisation des recettes de la taxe entre deux aérodromes lorsqu’il existe une intersection entre leurs plans de gêne sonore ou d’exposition au bruit. En pratique, cette disposition ne s’applique qu’aux aérodromes de Paris-Le Bourget et Paris-Charles de Gaulle.
 
@@ -18354,7 +17927,6 @@ Option 3 : un prélèvement sur la trésorerie excédentaire de certains exploit
 Option 1 : l’abaissement du plafond de la taxe permet de réduire le flux annuel abondant le stock de trésorerie et de générer un écrêtement au budget général. Toutefois, le niveau de décaissement annuel des aides à l’insonorisation, et donc le solde cumulé de la taxe sur les nuisances sonores aériennes, varie en fonction des aéroports. Aussi, il est nécessaire dans certains cas de maintenir un niveau de recettes suffisant. Une mesure d’abaissement du plafond est donc proposée parallèlement dans le cadre du projet de loi de finances pour 2026, mais dans une moindre mesure, afin d’assurer l’affectation de recettes suffisantes pour les aéroports dont le stock de TNSA est réduit et le flux annuel plus contraint. Par ailleurs, le rendement généré par l’écrêtement en cas d’abaissement du niveau du plafond est nettement inférieur au rendement généré par la présente mesure, pour un écart de 70 M€ environ, considérant la nécessité de préserver un niveau de recettes suffisant pour les aéroports dont le stock de trésorerie est plus faible et le flux annuel d’indemnisation plus conséquent.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Projet de loi de finances -->
 
 Option 2 : l’abaissement des tarifs de la taxe sur les nuisances sonores aériennes permet de prendre en compte la situation spécifique des différents aéroports (niveau de trésorerie, dynamisme de la demande) afin de procéder à des éventuelles réductions des tarifs. Toutefois, cette mesure est moins efficace du point de vue de l’apurement des stocks de trésorerie (puisque celui-ci dépendra du rythme de décaissement des aides, dépendant du dynamisme de la demande) et ne génère pas des recettes additionnelles pour le budget général. Par ailleurs, la taxe sur les nuisances sonores aériennes reposant sur un principe de pollueur-payeur, une révision à la baisse du niveau de taxation semble inopportune et sous-optimale du point de vue économique puisqu’elle reviendrait à réduire la couverture des externalités du transport aérien par la tarification de celui-ci. Or, celle-ci est déjà faible (34 % en moyenne).
 
@@ -18393,7 +17965,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: Projet de loi de finances 441 -->
 
 <!-- tableau id=p441-t187 pages=441 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -18444,7 +18015,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Projet de loi de finances -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -18495,7 +18065,6 @@ Sans objet.
 Aucune modalité particulière de suivi de la disposition n’est nécessaire.
 
 <!-- p. 443 -->
-<!-- entete-page: Projet de loi de finances 443 -->
 
 ### ARTICLE 44 : Mesures relatives au financement des missions de sûreté-sécurité des aéroports
 
@@ -18536,7 +18105,6 @@ Conformément à l’article L. 6328-3 du code des transports, les missions de s
 Au 1er janvier 2022, le tarif de sûreté et de sécurité et le tarif de péréquation aéroportuaire de la taxe sur le transport aérien de passagers ainsi que le tarif de sûreté et de sécurité de la taxe sur le transport aérien de marchandises, prévus par les articles L. 422-20 et suivants du CIBS, ont succédé à la taxe d’aéroport et sa majoration, qui étaient régies par l’article 1609 quatervicies du code général des impôts.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Projet de loi de finances -->
 
 La limite du tarif de péréquation aéroportuaire est actuellement fixée à 1,25 € par l’article L. 422-24 du CIBS. La dernière modification relative à cette limite s’est faite sous l’empire de la majoration de la taxe d’aéroport. Cette majoration avait été créée au 1er janvier 2008 par l’article 99 de la loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008 pour un montant d’un euro ; ce montant avait été augmenté à 1,25 € au 1er janvier 2010 par l’article 111 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010.
 
@@ -18559,7 +18127,6 @@ La répartition des recettes du tarif de péréquation est fixée annuellement p
 Malgré la reprise dynamique du trafic aérien à la suite de l’épidémie de COVID-19, les recettes du tarif de sûreté-sécurité de la taxe sur le transport aérien de passagers des aérodromes de classe 2 devraient rester insuffisantes pour couvrir les coûts annuels des missions de sûreté-sécurité, du remboursement des avances octroyées durant la crise sanitaire, et résorber les déficits cumulés sur les comptes des missions de sûreté-sécurité des différents aérodromes de la classe. Ainsi, à partir des hypothèses de trafic retenues et des tarifs fixés par l’arrêté du 12 mars 2025, le déficit cumulé des aéroports de classe 2 est estimé à 20 M€ en 2025.
 
 <!-- p. 445 -->
-<!-- entete-page: Projet de loi de finances 445 -->
 
 Afin de rééquilibrer le financement de ces missions d’intérêt général, il apparaît donc nécessaire d’augmenter les recettes des aérodromes de classe 2. Toutefois, le niveau de celles-ci est actuellement contraint par le plafond tarifaire de la classe à 9,50 €, saturé par l’intégralité des aérodromes de la classe (à une exception près). La mesure consiste donc à relever de 1 € par passager le plafond applicable aux aéroports de classe 2 afin de permettre l’augmentation des tarifs applicables lors de la fixation des tarifs au 1er avril 2026.
 
@@ -18600,7 +18167,6 @@ Option 2 : ne pas modifier la limite supérieure du T2S applicable aux aérodrom
 L’augmentation du tarif de péréquation est une mesure complémentaire à l’augmentation du tarif de sûreté-sécurité, à ce titre de nouveaux aéroports ont vu leur T2S augmenter à la suite de l’arrêté du 12 mars 2025. Toutefois, l’augmentation du tarif de sûreté-sécurité présente des inconvénients, justifiant l’augmentation complémentaire du tarif de péréquation : une augmentation du T2S se traduit par une hausse du coût de touchée facturé et in fine par un renchérissement du prix du billet, pouvant générer une éviction partielle du trafic. En effet, pour certains aéroports régionaux, exposés à une forte mise en concurrence exercée par les compagnies à bas coûts et permise par un maillage aéroportuaire dense, le levier tarifaire du T2S est fortement contraint, et les bénéfices d’une augmentation trop importante du T2S peuvent être annulés par un effet volume défavorable. À l’inverse, la hausse du tarif de péréquation est identique pour l’ensemble des aéroports et permet une redistribution des recettes prélevées auprès des aérodromes accueillant le plus de trafic au bénéfice de ceux soumis à une diminution structurelle du trafic depuis la crise sanitaire. Cette redistribution apparaît justifiée dès lors que les missions de sûreté-sécurité impliquent un niveau élevé de coûts fixes non soutenable pour des aéroports au trafic trop faible.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Projet de loi de finances -->
 
 La hausse du tarif de péréquation présente les inconvénients suivants : il s’ensuit une hausse du coût de touchée et donc du prix du billet ; celle-ci apparaît toutefois modérée au vu de l’augmentation proposée (+0,10 € par passager). Par ailleurs, certains acteurs du transport aérien soutiennent la suppression du tarif de péréquation, au titre de la distorsion de concurrence que celui-ci peut introduire. En effet, le montant de péréquation acquitté par les compagnies aériennes est comparativement plus élevé pour celles opérant principalement depuis les aérodromes accueillant le plus de trafic, et au bénéfice de compagnies opérant principalement depuis des aéroports régionaux de classes 3 et 4. À ce titre, la suppression de l’exonération du tarif de péréquation pour les aéroports de classe 4 également proposée permet de rétablir l’équité de traitement entre l’ensemble des aérodromes et des compagnies aériennes.
 
@@ -18633,7 +18199,6 @@ Il a été choisi de modifier la limite supérieure du tarif de sûreté et de s
 - S’agissant du tarif de péréquation et de l’affectation de son produit
 
 <!-- p. 447 -->
-<!-- entete-page: Projet de loi de finances 447 -->
 
 La modification de la limite supérieure du tarif de péréquation aéroportuaire de la taxe sur le transport aérien de passagers relève du domaine des lois de finances en application du 3° bis du I de l’article 34 de la de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF) selon lequel « I.- Dans la première partie, la loi de finances de l’année : (…) 3° bis Peut comporter des dispositions relatives à l’assiette, au taux, à l’affectation et aux modalités de recouvrement des impositions de toutes natures affectées à une personne morale autre que l’État ». En effet, la modification du plafond relève d’une modification du taux d’une recette fiscale affectée.
 
@@ -18686,7 +18251,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Projet de loi de finances -->
 
 ### 4. Incidence de la disposition envisagée
 
@@ -18741,7 +18305,6 @@ Sans objet.
 Les mesures tarifaires envisagées (hausse du plafond du tarif de péréquation et du tarif de sûreté-sécurité pour les aéroports de classe 2 et assujettissement des aéroports de classe 4 au tarif de péréquation) devraient générer des recettes additionnelles de l’ordre de 27 M€ au total, affectées au rééquilibrage du financement des missions de sûreté-sécurité.
 
 <!-- p. 449 -->
-<!-- entete-page: Projet de loi de finances 449 -->
 
 Concernant le tarif de péréquation, ces estimations ont été réalisées à partir des recettes de péréquation réalisées en 2024 et en y imputant une augmentation de 8 % (soit l’augmentation de 0,10 €), en prenant en compte une hypothèse de trafic de 2 % par an. Concernant l’assujettissement des aérodromes de classe 4, le trafic 2024 de ceux-ci a été multiplié par le tarif plafond de 1,35 € de péréquation.
 
@@ -18772,7 +18335,6 @@ Sans objet.
 Aucune modalité particulière de suivi de la disposition n’est nécessaire.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Projet de loi de finances -->
 
 ### ARTICLE 46 : Mise à la charge de tout ou partie des frais d’enquête pénale à la charge de la personne condamnée prévue à l’article 800-1 du code de procédure pénale
 
@@ -18815,7 +18377,6 @@ Les frais de justice en matière pénale mis à la charge des justiciables conda
 Les frais de justice des personnes physiques condamnées sont pour leur part pris en charge par l’État.
 
 <!-- p. 451 -->
-<!-- entete-page: Projet de loi de finances 451 -->
 
 ### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -18864,7 +18425,6 @@ L’aide juridictionnelle a pour objet notamment de permettre l’accès à la j
 L’article 6. 3. e. de la Convention européenne des droits de l’Homme dispose que « [t]out accusé a droit notamment à : […] se faire assister gratuitement d’un interprète, s’il ne comprend pas ou ne parle pas la langue employée à l’audience.  ». Aussi, une telle option ne peut pas être retenue.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Projet de loi de finances -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -18915,7 +18475,6 @@ Ces dispositions seront applicables sans adaptation sur l’ensemble du territoi
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: Projet de loi de finances 453 -->
 
 ### 4. Incidence de la disposition envisagée
 
@@ -18970,7 +18529,6 @@ Il ressort du rapport d’inspection conjoint de l’inspection générale des f
 Aucune consultation n’est obligatoire.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Projet de loi de finances -->
 
 ### 5.2. Consultations facultatives
 
@@ -18991,7 +18549,6 @@ Les dispositions du projet n’imposeront pas de moyens supplémentaires.
 Les évolutions techniques des applicatifs métiers (IDJ) notamment autoriseront la généralisation des procédures de recouvrement à compter de 2028 et permettront d’obtenir les économies maximales attendues de cet article de loi.
 
 <!-- p. 455 -->
-<!-- entete-page: Projet de loi de finances 455 -->
 
 ### ARTICLE 47 : Répartition entre les autorités de gestion de la prise en charge du coût des refus d’apurement de certaines dépenses du fonds européen agricole pour le développement rural (FEADER) par la Commission européenne
 
@@ -19022,7 +18579,6 @@ L’article L. 1511-1-2 du CGCT assigne aux régions, autorités de gestion, la 
 Or, la mise en œuvre de la politique agricole commune (PAC) 2014-2022 a entraîné une imbrication entre la responsabilité de l’État et celle des régions. En effet, les corrections financières peuvent potentiellement découler du cadre national fixé par l’État ou des conséquences de l’intervention des services déconcentrés de l’État et de l’agence de services et de paiement (ASP), en tant qu’organisme payeur, dans la gestion des interventions placées sous l’autorité de gestion des régions. Les modalités de calcul des corrections financières par la Commission européenne peuvent s’appuyer sur un mécanisme d’extrapolation des erreurs financières détectées sur les paiements opérés qui peut s’appliquer, de façon générique, à la fois à un ensemble d’interventions, c’est-à-dire de mesures d’aides dans le cadre de la PAC, et à l’ensemble des programmes de développement rural (PDR). Ces modalités de calcul ne tenant pas compte des situations spécifiques, il est difficile d’affecter précisément à l’État et à chaque région les montants de corrections financières pour leur part de responsabilité respective.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Projet de loi de finances -->
 
 De ce fait, l’État a assumé pour la programmation 2014-2022 l’intégralité de la charge des corrections financières. La concertation avec les régions et l’association Régions de France a permis d’aboutir ces derniers mois à un accord de principe sur une répartition forfaitaire de la charge de ces corrections pour la programmation 2014-2022 uniquement, ce qui, en permettant d’acter la prise en charge par l’État de certaines dépenses, ouvrirait la voie au remboursement à l’État par les régions des corrections financières dont ces dernières ont la responsabilité depuis le 1er janvier 2014, en application de l’article L. 1511-1-2 du CGCT, ce qui nécessite une disposition législative.
 
@@ -19049,7 +18605,6 @@ Option 1 : mise en place d’un mécanisme de répartition forfaitaire du coût 
 Option 2 : l’État, en application du cadre législatif actuel, met l’ensemble des corrections financières à la charge des régions en déterminant unilatéralement la répartition entre les différentes régions conformément à l’article L. 1511-1-2 du CGCT. Cette option suscitera probablement l’opposition de toute ou partie des régions, aura pour conséquence des recours contre les décisions correspondantes et repoussera sine die toute prise en charge même partielle par les régions des corrections financières.
 
 <!-- p. 457 -->
-<!-- entete-page: Projet de loi de finances 457 -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -19094,7 +18649,6 @@ Par suite, le soin de déterminer la charge finale des corrections financières 
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Projet de loi de finances -->
 
 <!-- tableau id=p458-t171 pages=458 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -19153,7 +18707,6 @@ Concernant la programmation 2014-2022, la disposition se traduira par de moindre
 A ce stade, six décisions d’exécution de la Commission européenne entraînant des corrections financières concernant le FEADER 2014-2022 (hors période de transition entre les programmations 2007-2013 et 2014-2022) sont intervenues depuis 2021. Ce montant n’est pas définitif dans la mesure où la Commission est susceptible de conduire des audits sur la programmation 2014-2022 pendant encore plusieurs années, pouvant se traduire par des corrections financières portant sur cette programmation après la fin des paiements relevant de la programmation 2014-2022.
 
 <!-- p. 459 -->
-<!-- entete-page: Projet de loi de finances 459 -->
 
 La part de ce montant imputable aux autorités de gestion régionales, et donc le coût total pour les régions, sera déterminée en application des dispositions qui seront définies par le décret d’application du présent article. Le coût des corrections financières est, par ailleurs, variable et ne constitue pas une dépense pérenne. A ce stade, le coût minimal potentiellement imputable aux autorités de gestion régionales sur la base des six décisions déjà prononcées par la Commission européenne est évalué à 21 M€. Il sera recouvré à compter de 2026.
 
@@ -19186,7 +18739,6 @@ Sans objet.
 La disposition proposée n’a pas de terme d’application mais vise essentiellement à permettre la bonne répartition forfaitaire du coût des corrections financières au titre de la programmation 2014-2022 du FEADER.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Projet de loi de finances -->
 
 ### ARTICLE 59 : Garantie de l'Etat à l'Unédic
 
@@ -19224,7 +18776,6 @@ Les dispositions de l’article 107 de la loi n° 2004-1485 du 30 décembre 2004
 Pour 2025, le plafond des émissions de l’Unédic garanti par l’État dans la loi n° 2025-127 du 14 février 2025 de finances pour 2025 avait été fixé à 4,0 Md€ en principal de manière à couvrir le remboursement de 3,0 Md€ de titres obligataires arrivant à échéance en 2025 et à réduire l’encours de dette à court terme et pourvoir aux besoins de financement de l’assurance chômage, alors que l’excédent de son solde financier avait alors été estimé à 3,0 Md€.
 
 <!-- p. 461 -->
-<!-- entete-page: Projet de loi de finances 461 -->
 
 En 2026, l’Unédic prévoit un solde financier estimé à -0,4 Md€. Ce solde ne permettra pas de rembourser sa dette à moyen et long terme arrivant à échéance (6,25 Md€). De plus, l’émission de dette obligataire à moyen et long terme au-delà de ces besoins de financement permettra de diminuer l’encours de dette de court terme qui est d’environ 12 Md€ à fin mai 2025, et qui représentera encore 18 % de l’endettement brut de l’Unédic fin 2025, après 20 % fin 2024 (Tableau 2), encore proche du niveau atteint en 2020 lors de la crise sanitaire. L’émission de dette à moyen et long terme pour un montant maximal de 10 Md€ en 2026 permettra ainsi de réduire de 3,35 Md€ l’encours de dette de court terme, qui représenterait alors 13 % de l’encours total de dette brute en fin d’année 2026.
 
@@ -19256,7 +18807,6 @@ Source : Unédic. Nota : dernier point juin 2025.
 L’article 107 de la loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004 soustrait l’Unédic à l’application des règles de l’article L. 213-15 du code monétaire et financier pour les émissions d’emprunt qui bénéficient de la garantie de l’État.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Projet de loi de finances -->
 
 Cette exemption permet à l’Unédic, même en cas d’inobservance des règles définies à l’article L. 213-15 susmentionné, d’émettre de nouveaux titres.
 
@@ -19303,7 +18853,6 @@ L’octroi des garanties par l’État et la fixation de leur régime relèvent 
 L’article proposé ne nécessite pas de modifier ou d’abroger des dispositions en vigueur.
 
 <!-- p. 463 -->
-<!-- entete-page: Projet de loi de finances 463 -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -19348,7 +18897,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Projet de loi de finances -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -19391,7 +18939,6 @@ Aucun autre moyen n’est nécessaire à la mise en place du dispositif.
 Aucune modalité de suivi spécifique n’est prévue s’agissant de la garantie de l’État aux emprunts contractés par l’Unédic.
 
 <!-- p. 465 -->
-<!-- entete-page: Projet de loi de finances 465 -->
 
 ### ARTICLE 60 : Garantie de l’Etat au bénéfice du Comité d’organisation des Jeux Olympiques et Paralympiques (COJOP) des Alpes 2030
 
@@ -19426,7 +18973,6 @@ Le Comité international olympique (CIO), réuni à Paris le 24 juillet 2024, a 
 La planification et la livraison des opérations des Jeux seront assurées par un Comité d’organisation des Jeux olympiques et paralympiques (COJOP), dont les membres fondateurs sont l’État, les Régions Auvergne-Rhône-Alpes et Provence-Alpes-Côte d’Azur, le Comité national olympique et sportif français (CNOSF) et le Comité paralympique sportif français (CPSF).
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Projet de loi de finances -->
 
 Le COJOP fera l’objet d’un financement par le CIO à hauteur de 500 M$, en complément des financements prévisionnels apportés par la billetterie, les sponsors internationaux et par les sponsors français. Un budget prévisionnel du COJOP a été élaboré dans le cadre du dossier de candidature et sera affiné au cours de l’automne 2025. Le montant de la contribution du CIO figure sur le contrat hôte signé par le CIO, les régions Auvergne Rhône-Alpes et Provence-Alpes-Côte d’Azur et le CNOSF. La contribution publique au COJOP s’élève à 362 M€ pour l’État et à 100 M€ pour les deux régions membres.
 
@@ -19463,7 +19009,6 @@ Option 3 : ajout d’un engagement de reprise, par l’État, de l’ensemble de
 Option 4 : ajout d’une garantie visant à combler tout déficit éventuel du COJOP, conditionnée à l’épuisement des autres suretés, recours, et provisions, et associée à la réduction du plafond de garantie afférent au remboursement des quoteparts de droits de diffusion télévisuelle et du montant des contributions publiques de l’État et des Régions.
 
 <!-- p. 467 -->
-<!-- entete-page: Projet de loi de finances 467 -->
 
 ### 2.2 Description des avantages et inconvénients des différentes options
 
@@ -19512,7 +19057,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Projet de loi de finances -->
 
 ### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -19567,7 +19111,6 @@ Le présent article n’a pas d’impact direct en matière d’égalité entre 
 Le présent article n’a pas d’impact direct sur la stratégie d’ensemble relative aux personnes en situation de handicap.
 
 <!-- p. 469 -->
-<!-- entete-page: Projet de loi de finances 469 -->
 
 Pour autant, il contribue directement à la bonne organisation des jeux paralympiques d’hiver qui participent à la promotion du handisport.
 
@@ -19616,7 +19159,6 @@ En particulier, et dans la perspective d’un événement international majeur (
 La garantie couvre, dans la limite de 515 M€, le mali de liquidation du COJOP correspondant à son éventuel déficit pluriannuel non couvert par les actifs de l’association et après épuisement des autres suretés recours et provisions.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Projet de loi de finances -->
 
 #### 4.2.1.3. Évaluation de l’espérance de coût de la garantie
 
@@ -19649,7 +19191,6 @@ Enfin, l’article 27 des statuts constitutifs de l’association, prévoit que 
 Le projet de loi olympique en cours d’examen par l’Assemblée nationale prévoit que le COJOP soit soumis, par dérogation à l’article L. 111-3 du code des juridictions financières, au contrôle de ses comptes et de sa gestion par la Cour des comptes. Ce contrôle est exercé dans les conditions et selon les procédures du code des juridictions financières applicables aux personnes de droit public.
 
 <!-- p. 471 -->
-<!-- entete-page: Projet de loi de finances 471 -->
 
 - L’Agence française anticorruption
 
@@ -19702,7 +19243,6 @@ Des consultations ont eu lieu avec la délégation interministérielle aux Jeux 
 Un arrêté octroyant effectivement la garantie autorisée par le présent article.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Projet de loi de finances -->
 
 Une convention conclue entre l’État, le comité d’organisation des jeux olympiques et paralympiques et les régions Auvergne-Rhône-Alpes et Provence-Alpes-Côte d’Azur.
 
@@ -19719,7 +19259,6 @@ Le mécanisme de suivi et de contrôle sera prévu par une convention de garanti
 Chaque année, le Gouvernement présentera au Parlement un rapport faisant état de la dernière projection pluriannuelle du budget du comité d’organisation des Jeux olympiques et paralympiques des Alpes 2030 en recettes et en dépenses et de son évolution depuis l’exercice précédent. Le rapport précise toutes les mesures mises en œuvre afin de limiter le risque d’appel en garantie.
 
 <!-- p. 473 -->
-<!-- entete-page: Projet de loi de finances 473 -->
 
 ### ARTICLE 61 : Garantie de l'Etat au bénéfice de l'Agence française de développement (AFD) pour l'initiative "Farm-secteur privé"
 
@@ -19744,7 +19283,6 @@ La convention relative au financement de cette initiative, signée le 20 décemb
 Le mécanisme budgétaire actuel, qui mobilise ex ante des crédits d’intervention malgré une sinistralité encore latente, n’apparaît pas comme le plus pertinent. En effet, sur la période 2023-2025, 64 M€ en crédits de paiement sur les programmes 110 « Aide économique et financière au développement » (48 M€) et 209 « Solidarité à l’égard des pays en développement » (16 M€) auront été versés à Proparco en anticipation afin de couvrir le défaut des contreparties qui pourrait se matérialiser de façon croissante avec le déploiement dans la durée des projets. À date, et alors que le portefeuille de projets est encore jeune, la sinistralité sur le dispositif est nulle, ce qui remet en cause la stratégie de budgétisation retenue initialement pour ce dispositif (engagement et versement de crédits de paiement). Si la convention existante prévoit certes une restitution à l’État des fonds non consommés à l’issue de l’achèvement des opérations (les projets ayant une durée de vie moyenne de 7 à 10 ans, soit une restitution des fonds à horizon 2030-2035), le versement anticipé de crédits et donc le recours jusqu’à présent au mécanisme décrit ci-dessus gagnerait à être revu.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Projet de loi de finances -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -19769,7 +19307,6 @@ Le maintien du mécanisme budgétaire actuel mobilise des crédits budgétaires 
 L’octroi d’une garantie de l’État permet de réduire la mobilisation immédiate de crédits budgétaires et évite à ce titre la dépense associée à la charge de la dette résultant de l’avance de trésorerie à Proparco.
 
 <!-- p. 475 -->
-<!-- entete-page: Projet de loi de finances 475 -->
 
 ### 3. Dispositif juridique
 
@@ -19808,7 +19345,6 @@ Les dispositions ne nécessitent pas de mesures d’application dans le temps ou
 N.A pour la France / quelques impacts microéconomiques pour les entreprises françaises pourvoyeuses d’intrants et d’équipements.
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Projet de loi de finances -->
 
 Impacts micro et macroéconomiques positifs pour les pays d’origine des contreparties. A titre d’exemple structuration de certaines filières dans les pays bénéficiaires : arachide, cacao, café, palmier à huile, poulet etc.
 
@@ -19853,7 +19389,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 477 -->
-<!-- entete-page: Projet de loi de finances 477 -->
 
 ### 5. Consultations menées
 
@@ -19882,7 +19417,6 @@ Sans objet.
 La garantie est accordée aux prêts octroyés jusqu’au 31 décembre 2027 dans le cadre du dispositif FARM-Secteur Privé. La sinistralité se matérialisant principalement après 2028, un suivi de l’octroi des garanties par les services de l’État est prévu.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Projet de loi de finances -->
 
 ### ARTICLE 62 : Sécurisation des prêts et dispositions relatives au financement de la collectivité de Nouvelle-Calédonie
 
@@ -19911,7 +19445,6 @@ La convention de crédit, signée le 1er avril 2025, renvoyait vers l’État la
 « Par ailleurs, le GNC s’engage à transmettre et le Congrès à adopter d’ici au 31 mai 2025 un programme détaillé de réformes budgétaires, sociales et fiscales permettant le retour à l’équilibre des comptes sociaux et le redressement pérenne des finances publiques de la collectivité de Nouvelle-Calédonie d’ici 2027, conformément au dernier alinéa de l’article 150 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 » […] « Un second octroi du prêt garanti d’un montant de 240 M€ sera versé avant la fin de l’année 2025 au fur et à mesure de l’adoption par le congrès de réformes et selon des modalités qui seront précisées dans une nouvelle convention conclue avant le 30 juin 2025. Le non-respect des engagements prévus à la présente convention entraîne l’absence de versement du second octroi du prêt garanti par l’État prévu à l’article 150 de la loi n° 2025-127. »
 
 <!-- p. 479 -->
-<!-- entete-page: Projet de loi de finances 479 -->
 
 Cette échéance du 31 mai a fait l’objet d’une première demande de report d’un mois, à laquelle l’État a répondu favorablement dans un contexte de mobilisation forte des élus locaux autour des discussions institutionnelles. Une tolérance tacitement accordée en juillet a finalement permis au GNC de finaliser, présenter et faire adopter par le Congrès de Nouvelle-Calédonie le 14 août 2025 un « plan détaillé des réformes budgétaires, sociales et fiscales visant à rétablir l’équilibre des comptes sociaux et à redresser les finances publiques de la Nouvelle-Calédonie ».
 
@@ -19948,7 +19481,6 @@ Il est donc proposé de repousser la date limite d’octroi de la garantie de l�
 L’objectif est de prolonger de douze mois la disponibilité de la garantie de l’État pour soutenir, dans la limite d’un milliard d’euros, les autorités locales dans le financement et la mise en œuvre du plan de réforme et de relance de l’économie néo-calédonienne.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Projet de loi de finances -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -20001,7 +19533,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: Projet de loi de finances 481 -->
 
 <!-- tableau id=p481-t154 pages=481 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -20060,7 +19591,6 @@ Incertain s’agissant d’une garantie. Sauf en cas d’appel de la garantie, c
 Sans objet.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Projet de loi de finances -->
 
 ### 5. Consultations menées
 
@@ -20087,7 +19617,6 @@ Signature d’une convention entre l’État, l’AFD et le Gouvernement ou les 
 Suivi de l’encours et du remboursement au titre du suivi des garanties.
 
 <!-- p. 483 -->
-<!-- entete-page: Projet de loi de finances 483 -->
 
 ### ARTICLE 63 : Souscription et augmentation de la part de la France au capital autorisé du Mécanisme européen de stabilité (MES)
 
@@ -20112,7 +19641,6 @@ Le décret n° 2014-91 du 31 janvier 2014 portant publication du traité institu
 Depuis 2014, la clé de capital du MES a évolué du fait de la fin des périodes dites « de transition » dont bénéficiaient certains États membres sur cette période (Slovénie, Malte, Slovaquie et Estonie), qui disposaient du droit de « sous-contribuer » au capital du MES à titre temporaire. L’arrivée à échéance de ces périodes de transition a entraîné une hausse de la part au capital du MES de ces États membres afin de refléter leur part dans le capital de la BCE, et a induit en conséquence une révision de la clé de capital du MES. En ces occasions, la part de la France au capital appelable et appelé du MES a diminué (quand celles de la Slovénie, de Malte, de la Slovaquie et de l’Estonie ont augmenté), conduisant la part française à passer respectivement des 142,7 Md€ aux 142,3 Md€ précités entre 2014 et 2025 (pour le capital appelable) et de 16 308 715 372 € en 2014 à 16 259 660 000 € en 2025 (pour le capital appelé, ayant conduit à des remboursements de la France par le MES à l’occasion de la fin de ces périodes temporaires). Ces évolutions n’ont pas donné lieu à de nouvelles dispositions juridiques en droit interne : elles ont en effet conduit à un amendement des annexes du traité MES (listant les parts respectives de chaque État membre au capital appelé et au capital appelable du MES) mais pas du traité MES lui-même. Or, les annexes peuvent être modifiées par décision du Conseil des Gouverneurs du MES (réunissant l’ensemble des ministres des finances de la zone euro), sans modification du traité.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Projet de loi de finances -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -20139,7 +19667,6 @@ La France pourrait également faire le choix de verser en deux temps cette contr
 L’inscription au compte général de l’État de l’augmentation de l’engagement hors bilan associé à la souscription de la France au capital autorisé du MES a en principe vocation à avoir lieu en une fois, dès lors qu’aucun décaissement effectif n’est attendu, ni en 2026, ni en 2027.
 
 <!-- p. 485 -->
-<!-- entete-page: Projet de loi de finances 485 -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -20178,7 +19705,6 @@ Les dispositions ne nécessitent pas de modalités d’application particulière
 Sans objet.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Projet de loi de finances -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -20234,7 +19760,6 @@ L’augmentation du capital autorisé n’a pas d’incidence budgétaire. L’h
 Sans objet.
 
 <!-- p. 487 -->
-<!-- entete-page: Projet de loi de finances 487 -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -20265,7 +19790,6 @@ Le présent dispositif ne nécessite pas d’autres mesures en droit interne.
 Le présent dispositif fera l’objet d’un suivi dans les engagements de l’État retranscrits par le compte général de l’État.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Projet de loi de finances -->
 
 ### ARTICLE 64 : Souscription à l’augmentation de capital de la Société interaméricaine d’investissement
 
@@ -20298,7 +19822,6 @@ La Banque souhaite se tourner vers un nouveau modèle d’affaires dans l’obje
 En participant à l’augmentation de capital strictement à hauteur de sa part actuelle au capital de BID Invest, la France soutient l’activité de BID Invest en faveur du développement en Amérique Latine et dans les Caraïbes, dans la mesure où l’action du groupe BID est alignée avec le discours de la France et le 4P (Pact for Prosperity, People and the Planet). Cette hausse de capital permettra également à la France de conserver son rang dans l’actionnariat de la banque.
 
 <!-- p. 489 -->
-<!-- entete-page: Projet de loi de finances 489 -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -20343,7 +19866,6 @@ La présente disposition ne nécessite pas d’adaptations aux collectivités d�
 L’Amérique latine et les Caraïbes sont confrontés à un triple défi : l’exigence de meilleurs services conjuguée à une baisse des inégalités, la faiblesse des investissements et de la productivité et les conséquences du changement climatique. Cependant, la région fait également partie de la solution aux défis mondiaux que sont la transition énergétique, l’insécurité alimentaire et la préservation de la nature et de la biodiversité. En tant que branche du secteur privé du groupe, BID Invest a un rôle à jouer pour aider la région à relever ce triple défi en répondant aux besoins de développement de chaque pays. Le nouveau modèle d’affaires de BID Invest vise à accroître l’efficacité des opérations en matière de développement, garantir que les investissements soient dirigés vers des projets susceptibles d’avoir un impact plus important dans chaque pays d’opération et augmenter le volume des investissements vers les projets dans la région.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Projet de loi de finances -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -20372,7 +19894,6 @@ L’augmentation de capital de BID Invest vise à atteindre l’objectif de 70 %
 A travers cette augmentation de capital, BID Invest souhaite renforcer sa capacité à soutenir l’agenda social des pays de la région. Le nouveau modèle d’affaires de BID Invest s’appuie sur un dialogue plus approfondi avec les pays afin d’identifier les domaines dans lesquels la Banque peut faire la différence. Il s’agit également de mettre en place les outils adéquats pour fournir le soutien nécessaire et d’identifier les indicateurs clés de performance pour fixer des objectifs et suivre les progrès accomplis. Une initiative dans le domaine social a notamment permis de soutenir une obligation portée sur la diversité et l’inclusion (« social bond ») de 20 millions de dollars en Équateur en 2023.
 
 <!-- p. 491 -->
-<!-- entete-page: Projet de loi de finances 491 -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -20415,7 +19936,6 @@ Aucune consultation facultative n’a été menée.
 Le présent dispositif ne nécessite pas d’autres textes d’application.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Projet de loi de finances -->
 
 ### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, etc.)
 
@@ -20426,7 +19946,6 @@ Le présent dispositif ne nécessite pas d’autres mesures en droit interne.
 Le présent dispositif fera l’objet d’un suivi dans le cadre des projets annuels de performances et des rapports annuels de performances associés au compte d’affectation spéciale « Participations financières de l’État », annexés respectivement aux projets de loi de finances et aux projets de loi relative aux résultats de la gestion et portant approbation des comptes de l’année.
 
 <!-- p. 493 -->
-<!-- entete-page: Projet de loi de finances 493 -->
 
 ### ARTICLE 65 : Suppression de la prise en charge par l’État des cotisations salariales des apprentis dans le secteur public non industriel et commercial
 
@@ -20461,7 +19980,6 @@ La mesure permet ainsi :
 - de limiter le périmètre de la prise en charge par l’État des autres cotisations et contributions salariales (seule la partie dont les apprentis sont exonérés sera désormais prise en charge par l’État).
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Projet de loi de finances -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -20512,7 +20030,6 @@ Article L. 6227-9 du code du travail
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 495 -->
-<!-- entete-page: Projet de loi de finances 495 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -20569,7 +20086,6 @@ Sans objet.
 Les apprentis concernés devront prendre en charge eux-mêmes les cotisations et contributions salariales ; la suppression de l’article L. 6227-9 du code du travail engendrerait une perte moyenne d’environ 177 € de rémunération nette mensuelle pour les apprentis de la fonction publique d’État.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Projet de loi de finances -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -20623,7 +20139,6 @@ Application de la hausse des cotisations salariales prévues par LFSS 2025 (plaf
 Aucune consultation n’est requise.
 
 <!-- p. 497 -->
-<!-- entete-page: Projet de loi de finances 497 -->
 
 ### 5.2. Consultations facultatives
 
@@ -20644,7 +20159,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Projet de loi de finances -->
 
 ### ARTICLE 66 : Report de la date limite d’engagement du nouveau programme national de renouvellement urbain (NPNRU)
 
@@ -20679,7 +20193,6 @@ Le report d’un an de la date limite d’engagement du NPNRU est nécessaire po
 A ce jour, l’État, qui contribue au NPNRU à hauteur de 1,2 Md€ a versé 154 M€ soit 12,8 % de sa contribution prévisionnelle totale. Les autres financeurs ont versé 41,2 % pour la CGLLS et 33,5 % pour Action Logement. La contribution de la CGLLS est directement prévue par l’article L. 452-1 du code de la construction et de l’habitation et celle d’Action Logement est encadrée dans une convention quinquennale 2023-2027 conclue avec l’État. Il en résulte que ni la CGLLS ni Action Logement ne sont susceptibles d’accroître leurs versements au titre du NPNRU en 2026 par rapport aux montants qui résultent de cet article et de cette convention. L’État est le seul financeur pouvant augmenter sa contribution pour combler le déficit de trésorerie de l’Agence nationale pour la rénovation urbaine (ANRU). Ainsi, le report de la date d’engagement évite une dépense à l’État à due concurrence.
 
 <!-- p. 499 -->
-<!-- entete-page: Projet de loi de finances 499 -->
 
 Les engagements restants au titre du NPNRU s’élèvent à 2 Md€ à compter du 1er janvier 2026. Compte tenu du montant des contributions prévues à date pour 2026, l’ANRU sera en impasse de trésorerie à la fin de l’année 2026. Pour éviter cette impasse, il est nécessaire de décaler a minima 0,5 Md€ d’engagements en 2027.
 
@@ -20708,7 +20221,6 @@ A l’inverse, l’autre option a pour conséquence de créer une insoutenabilit
 Compte tenu des prévisions, il a été privilégié l’adoption d’une mesure contribuant à équilibrer et sécuriser la trajectoire financière du NPNRU dans sa durée tout en assurant la maîtrise des dépenses publiques. Elle permet également aux collectivités de sécuriser leurs projets.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Projet de loi de finances -->
 
 ### 3. Dispositif juridique
 
@@ -20755,7 +20267,6 @@ Cet article n’appelle pas de mesure transitoire, il s’appliquera intégralem
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: Projet de loi de finances 501 -->
 
 ### 4. Impact de la disposition envisagée
 
@@ -20802,7 +20313,6 @@ En effet, les modalités d’application de l’échéancier de paiements des op
 L’acompte accordé au moment de l’engagement s’élève jusqu’à 20 % du montant de la subvention, pour la plupart des natures d’opérations (dont notamment les études et conduites de projets, la requalification en logements locatifs sociaux, la résidentialisation de logements, le portage massif en copropriétés dégradées, les équipements publics de proximité, l’immobilier à vocation économique).
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Projet de loi de finances -->
 
 A ce jour, 2 Md€ d’opérations du NPNRU restent à engager à partir du 1er janvier 2026. Les projections les plus récentes réalisées par l’ANRU concernant la trajectoire financière pluriannuelle de cette dernière font état d’une impasse de trésorerie d’ici 2026.
 
@@ -20848,7 +20358,6 @@ En 2025, le taux de versement de subvention à l’engagement s’est élevé à
 Cette mesure ne requiert pas de consultation obligatoire.
 
 <!-- p. 503 -->
-<!-- entete-page: Projet de loi de finances 503 -->
 
 ### 5.2. Consultations facultatives
 
@@ -20871,7 +20380,6 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 L’évaluation du dispositif interviendra dans le cadre des objectifs et indicateurs de performance associés au NPNRU dans le programme 147 « Politique de la ville ».
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Projet de loi de finances -->
 
 ### ARTICLE 67 : Stabilisation du montant des aides personnelles au logement (APL) et recentrage de celles versées aux étudiants extracommunautaires
 
@@ -20918,7 +20426,6 @@ Actuellement, les paramètres logement sont revalorisés à la date du 1er octob
 A partir du 1er janvier 2008, conformément à l’article 26 de la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale, les paramètres représentatifs de la dépense de logement entrant dans le calcul des aides personnelles au logement sont indexés chaque année, sur l’évolution de l’indice de référence des loyers (IRL). Auparavant, cette indexation n’était pas prévue par les textes et n’était donc pas systématique.
 
 <!-- p. 505 -->
-<!-- entete-page: Projet de loi de finances 505 -->
 
 Depuis le 1er janvier 2014, la revalorisation annuelle des paramètres de dépenses de logement a lieu au 1er octobre, et non plus au 1er janvier, conformément à l’article 121 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 et à l’article 77 de la loi n° 2013-1203 du 23 décembre 2013 de financement de la sécurité sociale pour 2014.
 
@@ -20953,7 +20460,6 @@ Option 1 (retenue) : Supprimer les aides personnelles au logement pour tous les 
 Option 2  : Maintenir la législation en vigueur en l’état. Ne pas supprimer les aides personnelles au logement pour tous les étudiants non boursiers et ne pas geler la revalorisation des paramètres logement APL.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Projet de loi de finances -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -21000,7 +20506,6 @@ Les dispositions envisagées sont conformes au droit européen en vigueur ou en 
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: Projet de loi de finances 507 -->
 
 <!-- tableau id=p507-t138 pages=507 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -21056,7 +20561,6 @@ Le gel de la revalorisation, dont le niveau dépendra du niveau exact de l’ind
 Sans objet.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Projet de loi de finances -->
 
 #### 4.1.4. Incidences sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre, etc.)
 
@@ -21113,7 +20617,6 @@ Aucune consultation facultative n’a été réalisée.
 Sans objet au titre de la présente mesure stricto sensu.
 
 <!-- p. 509 -->
-<!-- entete-page: Projet de loi de finances 509 -->
 
 Pour que le gel des dépenses APL soit effectif en 2026, une mesure réglementaire sera prise afin de déroger à la revalorisation des paramètres ressources prévus aux articles D. 823-17 et D. 822-21, D. 863-5 et D. 863-7.
 
@@ -21132,7 +20635,6 @@ Sans objet.
 Évaluation annuelle de la prestation dans le cadre des lois de finances.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Projet de loi de finances -->
 
 ### ARTICLE 68 : Validation législative de certaines décisions de rejet relatives à l’allocation spéciale des ingénieurs civils de la défense et à l’indemnité de fonctions techniques des techniciens supérieurs d'études et de fabrications
 
@@ -21159,7 +20661,6 @@ Toutefois, ces abrogations n’étant pas rétroactives, les agents des corps co
 Dans l’hypothèse vraisemblable d’une condamnation du ministère et en tenant compte de la prescription quadriennale, le coût des indemnités à verser est estimé à 147 M€ bruts. La présente mesure législative est destinée à valider les décisions administratives de rejet des demandes tendant à obtenir le versement des indemnités entre le 1er décembre 2016 et l’abrogation des textes relatifs à l’attribution de ces indemnités.
 
 <!-- p. 511 -->
-<!-- entete-page: Projet de loi de finances 511 -->
 
 ### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -21192,7 +20693,6 @@ Une mesure de validation a pour objectif d’avoir un effet rétroactif et de pu
 La mesure est ainsi destinée à obtenir du législateur la validation de l’abrogation à compter du 1er décembre 2016 des textes prévoyant le versement de ces primes.
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Projet de loi de finances -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -21231,7 +20731,6 @@ Le Conseil constitutionnel rappelle de façon constante depuis sa décision n° 
 En outre, la mesure de validation législative vise à mettre un terme aux effets d’aubaine dont bénéficient les ICD et TSEF puisque, depuis 2016, leur IFSE intègre entièrement les montants de la prime de rendement, de la prime informatique, de l’allocation spéciale et de l’IFT dont ils sollicitent le bénéfice. En obtenant le versement de l’allocation spéciale et de l’indemnité de fonctions techniques, et dès lors que le montant de ces indemnités leur a déjà été versé, ces agents bénéficieraient d’un double versement, estimé selon les situations de 20 661 à 31 380 €. La remédiation d’un tel effet d’aubaine a déjà été reconnue par le Conseil constitutionnel comme un motif d’intérêt général (Cons. const. décision n° 2023-1065 QPC du 26 octobre 2023, paragr. 9 à 15 ; Cons. const. décision n° 2019-774 QPC du 12 avril 2019, paragr. 28 à 32 ou encore Cons. const., décision n° 2020-813 DC du 28 décembre 2020, paragr. 44 et 45). La jurisprudence de la Cour européenne des droits de l’homme (CEDH) reconnait particulièrement le motif de la suppression des effets d’aubaine « dû[s] à la carence du pouvoir règlementaire », ou encore la volonté « d’assurer le respect de la volonté initiale du législateur » (CEDH, 27 mai 2004, requêtes n° 42219/98, 54563/00, Ogis-Institut Stanislas, Ogec St.P X et Autres et Blanche De Castille et Autres c. France). La CEDH affirme en outre qu’un requérant ne saurait arguer d’un « vide juridique créé par [une] erreur technique » ni « se plaindre de l’intervention du législateur pour corriger ces défauts » – correction qui constitue selon la Cour un motif impérieux d’intérêt général.
 
 <!-- p. 513 -->
-<!-- entete-page: Projet de loi de finances 513 -->
 
 Un tel motif peut ici être invoqué dans la mesure où les actes préparatoires aux dispositions réglementaires de création du RIFSEEP comportent des mentions explicites de la volonté du ministère de la défense d’abroger les dispositions en cause.
 
@@ -21277,7 +20776,6 @@ La Cour européenne des Droits de l’Homme (CEDH) considère « qu’en princip
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Projet de loi de finances -->
 
 Terres australes et antarctiques françaises OUI
 
@@ -21335,7 +20833,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: Projet de loi de finances 515 -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -21366,7 +20863,6 @@ En l’absence de validation législative, les services gestionnaires du personn
 La validation législative est de nature à éteindre les contentieux en cours, les motifs soulevés par les requérants relevant de l’objet de la mesure présentée.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Projet de loi de finances -->
 
 ### ARTICLE 69 : Déplafonnement des primes négatives des contrats d’énergie renouvelable et révision des tarifs de certains contrats de production photovoltaïque
 
@@ -21393,7 +20889,6 @@ II. – Au premier alinéa de l’article 225 de la loi n° 2020-1721 du 29 déc
 2° Après la dernière phrase, il est ajouté une phrase ainsi rédigée : « La date d’effet des mesures réglementaires prises sur le fondement du présent article est fixée au 1er janvier 2025. »
 
 <!-- p. 517 -->
-<!-- entete-page: Projet de loi de finances 517 -->
 
 ## Évaluation préalable de l’article
 
@@ -21434,7 +20929,6 @@ La réforme consiste à partager les gains imprévisibles générés par les én
 Afin de mettre fin à des rémunérations excessives issues de subventions publiques, cette réforme prévoit la possibilité pour les textes réglementaires pris en application de l’article 225 de la loi de finances pour 2021 de rétroagir jusqu’au 1er janvier 2025. Cette rétroactivité poursuit un objectif d’intérêt général en ce qu’elle vise à remédier à une situation de déséquilibre contractuel entre les producteurs et les distributeurs d’électricité et mettre un terme aux effets d’aubaine dont ont bénéficié certains producteurs, au détriment du bon usage des deniers publics et des intérêts financiers de l’État (Conseil constitutionnel, décision n° 2020-823 DC du 28 décembre 2020, cons. 28 à 42).
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Projet de loi de finances -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -21481,7 +20975,6 @@ Option 2 : L’avantage principal de permettre la rétroactivité des mesures r�
 Option 3 : Cette option présente les mêmes avantages et inconvénients que l’option 2, sous réserve des remarques suivantes. D’abord, cette option permet un rendement maximal en matière de baisse de la dépense publique. En revanche, ceci vient au prix d’un retour sur près de cinq années d’exécution des contrats et présente le plus fort degré de rétroactivité.
 
 <!-- p. 519 -->
-<!-- entete-page: Projet de loi de finances 519 -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -21540,7 +21033,6 @@ Concernant la rétroactivité permise par l’ajout d’un alinéa à l’articl
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Projet de loi de finances -->
 
 ### 4. Incidence de la disposition envisagée
 
@@ -21603,7 +21095,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: Projet de loi de finances 521 -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -21638,7 +21129,6 @@ Sans objet.
 La Commission de régulation de l’énergie intégrera la disposition à son évaluation des charges de service public de l’énergie.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Projet de loi de finances -->
 
 ### ARTICLE 70 : Suppression du versement de l’avance de la compensation des coûts indirects du carbone
 
@@ -21681,7 +21171,6 @@ L’article maintient par ailleurs le mécanisme d’ajustement consistant à d�
 Option 1  : maintenir le dispositif d’avance inchangé ;
 
 <!-- p. 523 -->
-<!-- entete-page: Projet de loi de finances 523 -->
 
 Option 2 : procéder à la suppression de l’avance, sans modification de la formule de calcul de l’aide principale ou du complément d’aide. La mesure proposée passe par une modification de l’article L. 122-8 du code de l’énergie en loi de finances ou en loi ordinaire ;
 
@@ -21740,7 +21229,6 @@ En cas de modification législative, une information à la Commission européenn
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Projet de loi de finances -->
 
 ### 4. Incidence de la disposition envisagée
 
@@ -21800,7 +21288,6 @@ La mesure proposée permet de générer des économies budgétaires de -74 M€ 
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: Projet de loi de finances 525 -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -21835,7 +21322,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Projet de loi de finances -->
 
 ### ARTICLE 71 : Dissolution de l'Institut national de la consommation (INC)
 
@@ -21880,7 +21366,6 @@ L’INC est régie par les dispositions du code de la consommation (articles L. 
 Les missions de l’établissement sont définies à l’article L. 822-2 et sont inchangées depuis 2010. L’article R. 822-1 du code de la consommation détaille les activités de l’INC.
 
 <!-- p. 527 -->
-<!-- entete-page: Projet de loi de finances 527 -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -21925,7 +21410,6 @@ La dissolution suivie d’une mise en liquidation de l’INC permet de limiter l
 Cette procédure permet également de poursuivre les démarches engagées pour la recherche d’un repreneur et permettront le cas échéant au liquidateur de réaliser la cession de l’activité de presse à un repreneur privé.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Projet de loi de finances -->
 
 ### 3. Dispositif juridique
 
@@ -21970,7 +21454,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 529 -->
-<!-- entete-page: Projet de loi de finances 529 -->
 
 #### 4.1.5. Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -22022,7 +21505,6 @@ Ainsi, en 2026, la dépense budgétaire est estimée à 6,16 M€ (8,00 – 1,84
 Pour les années 2027 et 2028, les dépenses budgétaires diminueront de 1,84 M€ par rapport à la LFI 2025, ce qui correspond au montant de la subvention annuelle de fonctionnement.
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Projet de loi de finances -->
 
 S’agissant des incidences sur l’emploi public, la dissolution entraînera la suppression de 50 équivalents temps plein (ETP) (avec le cas échéant le transfert de certains contrats de travail en cas de reprise du magazine).
 
@@ -22053,7 +21535,6 @@ Les modalités de la liquidation devront être définies par un décret en Conse
 Les opérations de liquidation devront démarrer au plus tard au cours du deuxième trimestre 2026 pour une clôture au 31 décembre 2026 (date qui sera définie par décret en Conseil d’État et qui pourra être prolongée en cas de besoin).
 
 <!-- p. 531 -->
-<!-- entete-page: Projet de loi de finances 531 -->
 
 ### ARTICLE 72 : Répartition de la dotation globale de fonctionnement (DGF)
 
@@ -22100,7 +21581,6 @@ c) Au 1 du II, les mots : « l’année précédente et constatée au 15 févrie
 10° Le dernier alinéa de l’article L. 2334-16 est supprimé ;
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Projet de loi de finances -->
 
 11° Au troisième alinéa de l’article L. 2334-18-3, les mots : « deux ans auparavant », sont remplacés par les mots : « la deuxième ou la troisième année qui précède » ;
 
@@ -22159,7 +21639,6 @@ b) A la deuxième phrase du second alinéa, les deux occurrences de l’année :
 2° Au premier alinéa du II de l’article L. 3334-3, après les mots : « le cas échéant, » sont insérés les mots : « les régularisations intervenues l’année précédente au titre de la dotation globale de fonctionnement des départements, » ;
 
 <!-- p. 533 -->
-<!-- entete-page: Projet de loi de finances 533 -->
 
 3° Au dernier alinéa de l’article L. 3334-4, l’année : « 2025 » est remplacée par l’année : « 2026 » ;
 
@@ -22210,7 +21689,6 @@ V. – Après la section 2 du chapitre II du titre III du livre III de la quatri
 « En 2026, la dotation globale de fonctionnement perçue par les régions, la Collectivité de Corse, le Département-région de Mayotte et les collectivités territoriales de Martinique et de Guyane est égale au montant perçu par chacune de ces collectivités au titre de l’année 2025, en application des modalités prévues aux II à VIII de l’article 149 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 dans sa version antérieure à la loi n° XXXX-XXX du XX de finances pour 2026.
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Projet de loi de finances -->
 
 « A compter de 2027, la dotation globale de fonctionnement perçue par chacune de ces collectivités est égale au montant perçu l’année précédente au titre de cette dotation.
 
@@ -22247,7 +21725,6 @@ La loi de finances (LFI) pour 2025 prévoyait une hausse de la péréquation com
 La péréquation départementale a également été augmentée de 10 M€, prélevés sur la dotation forfaitaire des départements.
 
 <!-- p. 535 -->
-<!-- entete-page: Projet de loi de finances 535 -->
 
 La péréquation verticale a atteint, en 2025, 6,13 Md€ pour les communes (contre 5,83 Md€ en 2024), 1,86 Md€ pour les EPCI à fiscalité propre (contre 1,77 Md€ en 2024) et 1,56 Md€ pour les départements (contre 1,55 Md€ en 2024).
 
@@ -22280,7 +21757,6 @@ Le montant de cette fraction de TVA correspondait en 2018 aux montants perçus p
 Au titre de l’année 2025, elle a connu un gel en valeur conformément à l’article 109 de la loi de finances pour 2025, pour se stabiliser à 5 172 394 431 €.
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Projet de loi de finances -->
 
 ### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -22333,7 +21809,6 @@ Aujourd’hui, le processus de versement des acomptes de la DGF n’est pas unif
 Les actuelles modalités de gestion des communes défusionnées se caractérisent par leur complexité, l’administration devant réaliser des opérations de calcul pour chaque donnée relative à ces communes (plusieurs dizaines de données étant utilisées pour répartir les dotations de l’État). Elles se traduisent par un calcul peu prévisible et peu lisible, dans la mesure où la dotation d’une commune issue d’une défusion résulte d’une multitude de sous-calculs pour la proratisation de l’ensemble de ses données.
 
 <!-- p. 537 -->
-<!-- entete-page: Projet de loi de finances 537 -->
 
 L’actuel prélèvement CCAS est un dispositif ancien et ne concerne qu’une dizaine de communes en France, pour un faible montant annuel.
 
@@ -22368,7 +21843,6 @@ Le Gouvernement favorise la montée en puissance des dispositifs de péréquatio
 Comme en 2025 et 2024, l’article propose que la DSR augmente de 150 M€, soit une progression de 6,3 % et la DSU de 140 M€, représentant une progression de 4,7 %. L’augmentation proposée permettrait d’augmenter le poids de la péréquation dans la DGF. Le montant total de la péréquation verticale versée aux communes dans la DGF atteindrait alors 6,42 Md€, après 6,13 Md€ en 2025. Sur la base des données disponibles, la péréquation représenterait en 2026 environ 50 % du total de la DGF des communes contre 48 % en 2025 et 36,7 % en 2017.
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Projet de loi de finances -->
 
 En 2025, il est proposé que ces progressions soient financées par redéploiement depuis la dotation forfaitaire des communes et la dotation de compensation des EPCI.
 
@@ -22403,7 +21877,6 @@ Le montant de cette DGF des régions sera égal, en 2026, au montant de la fract
 Cette dotation serait versée aux régions, à la Collectivité de Corse, au Département de Mayotte et aux collectivités territoriales de Martinique et de Guyane.
 
 <!-- p. 539 -->
-<!-- entete-page: Projet de loi de finances 539 -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -22462,7 +21935,6 @@ L’option 1 est retenue. Elle permet de poursuivre l’amélioration continue d
 L’option 1 est retenue. Elle permet de garantir une part de recette prévisible pour les régions, tout en faisant contribuer ces collectivités territoriales à l’effort de redressement des finances publiques.
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Projet de loi de finances -->
 
 ### 3. Dispositif juridique
 
@@ -22519,7 +21991,6 @@ Sans objet.
 La progression de la péréquation bénéficiera aux collectivités disposant de ressources insuffisantes ou assumant des charges plus lourdes que la moyenne au travers des DSU, DSR et dotations de péréquation des EPCI et des départements.
 
 <!-- p. 541 -->
-<!-- entete-page: Projet de loi de finances 541 -->
 
 #### 4.1.3. Impact en matière d’égalité entre les femmes et les hommes
 
@@ -22578,14 +22049,12 @@ Des notes d’information seront envoyées aux préfectures pour expliquer les n
 Aucun moyen supplémentaire n’est nécessaire.
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Projet de loi de finances -->
 
 ### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la publication de loi de finances pour 2026.
 
 <!-- p. 543 -->
-<!-- entete-page: Projet de loi de finances 543 -->
 
 ### ARTICLE 73 : Réforme de la dotation de solidarité en faveur de l'équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques (DSEC)
 
@@ -22638,7 +22107,6 @@ II. – Le chapitre V du titre III du livre II du code des communes de la Nouvel
 III. – Les îles Wallis et Futuna, la Nouvelle-Calédonie et ses provinces ainsi que les syndicats mixtes auxquels elles participent n’associant que des communes ou des syndicats de communes peuvent bénéficier de la dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques dans les conditions prévues à l’article L. 1613-6 du code général des collectivités territoriales dans sa rédaction résultant de la loi n° 2025-XXX du XX décembre 2025 de finances pour 2026.
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Projet de loi de finances -->
 
 ## Évaluation préalable de l’article
 
@@ -22679,7 +22147,6 @@ La mesure proposée vise à rationaliser et à harmoniser les règles d’indemn
 ##### Pour les communes et groupements des collectivités régies par l’article 74 de la Constitution et en Nouvelle-Calédonie :
 
 <!-- p. 545 -->
-<!-- entete-page: Projet de loi de finances 545 -->
 
 - En application du 1° et du 2° du II de l’article L. 1613-6 du CGCT, les deux communes de Saint-Pierre-et-Miquelon et leurs groupements pourront bénéficier de la dotation ;
 
@@ -22702,7 +22169,6 @@ L’intervention du législateur organique n’est pas requise pour la création
 - Pour la Nouvelle-Calédonie et ses provinces, en application des articles 84 et 180 de la loi n° 99-209 organique relative à la Nouvelle-Calédonie, les dotations de l’État peuvent abonder les budgets de la Nouvelle-Calédonie et des provinces. En application du principe de spécialité législative, mention d’une disposition « flottante » pour étendre les dispositions. Les syndicats mixtes composés exclusivement de la Nouvelle-Calédonie ou des provinces et de communes ou de syndicats intercommunaux peuvent bénéficier de la dotation.
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Projet de loi de finances -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -22751,7 +22217,6 @@ Il institue également un article L. 235-3 au sein du code des communes de la No
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 547 -->
-<!-- entete-page: Projet de loi de finances 547 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -22814,7 +22279,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Projet de loi de finances -->
 
 ### 5. Consultations menées
 
@@ -22841,7 +22305,6 @@ Sans objet.
 Les dispositions proposées s’appliqueront dès l’entrée en vigueur de la loi de finances pour 2026.
 
 <!-- p. 549 -->
-<!-- entete-page: Projet de loi de finances 549 -->
 
 ### ARTICLE 74 : Création d’un fonds d’investissement pour les territoires
 
@@ -22876,7 +22339,6 @@ I. – La deuxième partie du code général des collectivités territoriales es
 « 1° Dans un premier temps, une première enveloppe est affectée aux collectivités régies par l’article 74 de la Constitution et à la Nouvelle-Calédonie. Son montant est égal au produit, majoré de 10 %, de la quote-part ultramarine et du ratio entre la population des communes ou des circonscriptions de ces collectivités et la somme des populations de l’ensemble des communes et circonscriptions d’outre-mer, telles qu’elles résultent du dernier recensement de population au 1er janvier de l’année précédant celle de la répartition. Ce montant est réparti entre ces collectivités en fonction du rapport entre la population des communes ou des circonscriptions de chaque collectivité concernée et la population de l’ensemble des communes ou des circonscriptions des collectivités régies par l’article 74 de la Constitution et de Nouvelle-Calédonie.
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Projet de loi de finances -->
 
 « 2° Dans un second temps, le solde de la quote-part ultramarine est affecté aux collectivités territoriales régies par l’article 73 de la Constitution. Il est réparti entre elles en fonction de la population de chaque commune, pondérée par un indice synthétique égal à la somme :
 
@@ -22917,7 +22379,6 @@ I. – La deuxième partie du code général des collectivités territoriales es
 « - du rapport, pondéré par 40 %, existant entre le revenu par habitant moyen des communes du groupe démographique de la commune et le revenu par habitant de la commune.
 
 <!-- p. 551 -->
-<!-- entete-page: Projet de loi de finances 551 -->
 
 « Seule est prise en compte la population des neuf premiers dixièmes des communes classées en fonction de la valeur décroissante de l’indice synthétique défini au présent 3°.
 
@@ -22958,7 +22419,6 @@ VI. – En 2026 et en 2027, la part de chaque enveloppe départementale du fonds
 VII. – En 2026 et en 2027, la part de chaque enveloppe départementale du fonds d’investissement pour les territoires attribuée aux collectivités mentionnées aux deux premiers alinéas du c de l’article L. 2334-33 du même code ou éligibles en 2025 à la dotation politique de la ville doit être au moins égale à l’enveloppe de dotation politique de la ville mise à disposition du représentant de l’État dans le département en 2025.
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Projet de loi de finances -->
 
 VIII. – Les dispositions du a du 4° du I du présent article s’appliquent à compter du prochain renouvellement général des conseils municipaux.
 
@@ -23001,7 +22461,6 @@ La DSIL, prévue à l’article L. 2334-42 du CGCT, soutient les projets d’inv
 La DSIL est attribuée par le préfet de région aux projets répondant à l’une des six priorités thématiques fixées par la loi de manière large et précisées par circulaire en début d’exercice. Le montant de chaque enveloppe régionale est déterminé selon deux critères relatifs à la population des régions et à la population des communes situées dans une unité urbaine de moins de 50 000 habitants. Elle favorise ainsi les projets portés par les communes de taille intermédiaire.
 
 <!-- p. 553 -->
-<!-- entete-page: Projet de loi de finances 553 -->
 
 La LFI 2025 a ouvert 420 M€ en AE et 454 M€ en CP La DSIL permet de soutenir environ 3 000 projets chaque année.
 
@@ -23044,7 +22503,6 @@ Les enveloppes départementales sont calculées en fonction du classement des co
 Les trois quarts de l’enveloppe nationale de la DPV sont répartis entre toutes les communes éligibles en fonction de la valeur de leur indice synthétique multiplié par leur population. Le dernier quart est réparti selon les mêmes modalités, mais entre les seules communes situées dans la première moitié du classement. Les attributions ainsi calculées des communes éligibles sont enfin additionnées pour constituer les enveloppes départementales mises à la disposition de chaque préfet.
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Projet de loi de finances -->
 
 La LFI 2025 a ouvert 150 M€ en AE et 123 M€ en CP sur la DPV. Celle-ci permet de soutenir chaque année environ 800 projets.
 
@@ -23077,7 +22535,6 @@ Enfin, outre le seuil de 16 % fixé pour la part de population vivant en QPV, le
 La distinction entre les objectifs de chaque dotation apparait peu aisée car les dotations se chevauchent en grande partie : l’ensemble des communes et EPCI à fiscalité propre qui sont éligibles à la DETR sont également éligibles à la DSIL et les deux dotations peuvent ainsi se cumuler ou se substituer sur une même opération dans de nombreux cas, leurs objets se recoupant en grande partie. A l’inverse, sous réserve des priorités fixées par les commissions DETR, une grande partie des opérations subventionnées dans le cadre de la DSIL peuvent l’être dans le cadre de la DETR, 97,1 % des communes des départements de l’hexagone et d’outre-mer étant éligibles aux deux dotations.
 
 <!-- p. 555 -->
-<!-- entete-page: Projet de loi de finances 555 -->
 
 Par ailleurs, en 2025, 3 320 communes considérées comme urbaines au sens de la grille INSEE, dont 343 relevant de la catégorie « grands centres urbains », sont éligibles à la DETR et susceptibles de porter des projets représentant un volume financier important.
 
@@ -23120,7 +22577,6 @@ Option 3 : permet de simplifier le cadre d’intervention de l’État au soutie
 L’option 3 est la seule qui permette de simplifier les démarches des collectivités et d’améliorer la lisibilité et la cohérence du soutien de l’État à l’investissement local, sans remettre en cause les grands principes de ce soutien dirigé en premier lieu sur les collectivités rurales et les collectivités urbaines les plus fragiles.
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Projet de loi de finances -->
 
 ### 3. Dispositif juridique
 
@@ -23180,7 +22636,6 @@ Les III à VIII du présent article prévoient six mesures transitoires :
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: Projet de loi de finances 557 -->
 
 Terres australes et antarctiques françaises NON
 
@@ -23243,7 +22698,6 @@ Une consultation a été réalisée s’agissant de Saint-Pierre-et-Miquelon, de
 Cet article fera l’objet, comme l’ensemble des mesures du projet de loi de finances pour 2026 relatives aux collectivités locales, d’une présentation au Comité des finances locales (CFL).
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Projet de loi de finances -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -23260,7 +22714,6 @@ Des instructions seront adressées aux préfets en début d’année 2026 pour l
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la publication de loi de finances pour 2026.
 
 <!-- p. 559 -->
-<!-- entete-page: Projet de loi de finances 559 -->
 
 ### ARTICLE 75 : Ajustement du fonctionnement du dispositif de lissage conjoncturel des recettes fiscales des collectivités territoriales (DILICO 1)
 
@@ -23299,7 +22752,6 @@ En vertu du deuxième alinéa du V de l’article 186, les contributions des col
 Le VII de l’article 186 de la LFI 2025, dans sa rédaction en vigueur, dispose que « le produit de la contribution est reversé, les trois années suivant sa mise en réserve, à hauteur d’un tiers par année et dans la limite du montant du produit de la contribution pour l’année en cours ».
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Projet de loi de finances -->
 
 Ainsi, le reversement du prélèvement est actuellement conditionné à la mise en œuvre d’une nouvelle contribution. Ce passage de l’article constituait, lors de son vote au Sénat, une mesure de gage parlementaire qui a vocation à être supprimée, le Gouvernement s’étant engagé à reverser les prélèvements au titre de ce dispositif.
 
@@ -23342,7 +22794,6 @@ La réforme vise également à donner une base légale à un élargissement de l
 - L’impossibilité d’effectuer des reversements sans l’existence d’un prélèvement sur une année donnée
 
 <!-- p. 561 -->
-<!-- entete-page: Projet de loi de finances 561 -->
 
 Les dispositions proposées visent à supprimer la mention « dans la limite du montant du produit de la contribution pour l’année en cours », au VII de l’article 186 précité. Cette modification vise à sécuriser juridiquement le reversement des contributions en l’absence de prélèvement la même année, en cohérence avec l’intention du législateur et l’objectif à valeur constitutionnelle de clarté et d’intelligibilité de la loi.
 
@@ -23395,7 +22846,6 @@ Option 1 : Le choix de cette option laisserait persister une ambiguïté sur le 
 Option 2 : Le choix de cette option permettrait de clarifier la rédaction de l’article en ce qui concerne l’absence de caractère pluriannuel du prélèvement au tire du DILICO et de supprimer un gage devenu inutile.
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Projet de loi de finances -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -23454,7 +22904,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 563 -->
-<!-- entete-page: Projet de loi de finances 563 -->
 
 ### 4. Impact de la disposition envisagée
 
@@ -23513,7 +22962,6 @@ Ce projet ne requiert aucune consultation obligatoire.
 Il n’est pas prévu de consultation facultative. Cet article fera cependant, comme l’ensemble des mesures du projet de loi de finances pour 2026 relatives aux collectivités locales, l’objet d’une présentation au Comité des finances locales (CFL) avant son adoption en Conseil des ministres.
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Projet de loi de finances -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -23530,7 +22978,6 @@ Aucun.
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la promulgation de loi de finances pour 2026.
 
 <!-- p. 565 -->
-<!-- entete-page: Projet de loi de finances 565 -->
 
 ### ARTICLE 76 : Dispositif de lissage conjoncturel des recettes fiscales des collectivités territoriales (DILICO 2)
 
@@ -23569,7 +23016,6 @@ La contribution calculée afin d’atteindre le montant de 720 millions d’euro
 Pour chaque commune contributrice, la contribution ne peut excéder 2 % des recettes réelles de fonctionnement de son budget principal, minorées des atténuations de produits, des recettes exceptionnelles et du produit des mises à disposition de personnel facturées dans le cadre d’une mutualisation de services entre l’établissement public de coopération intercommunale à fiscalité propre et ses communes membres, telles que constatées au 1er janvier de l’année dans le compte de gestion afférent à l’antépénultième exercice. Pour les communes membres de la métropole du Grand Paris, les recettes réelles de fonctionnement sont en outre diminuées d’un montant correspondant à la dotation individuelle versée au fonds de compensation des charges territoriales en application du H du XV de l’article 59 de la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République, telle que constatée au 1er janvier de l’année de répartition dans le compte de gestion afférent à l’antépénultième exercice. Pour la Ville de Paris, ces recettes sont affectées d’un coefficient de 70,87 %.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Projet de loi de finances -->
 
 Lorsque la contribution calculée pour une commune excède ce plafond, la différence est répartie entre les autres communes contributrices selon les modalités définies au présent C. Lorsque la contribution calculée pour une commune est inférieure à 1 000 euros, la commune en est exonérée et l’ajustement est opéré sur la contribution supportée par les autres communes.
 
@@ -23596,7 +23042,6 @@ Lorsque, pour une collectivité, le montant de la contribution excède ce plafon
 IV. – A. – La troisième contribution, d’un montant de 500 millions d’euros, porte sur les ressources définies au V des régions, de la collectivité de Corse et des collectivités territoriales de Guyane et de Martinique.
 
 <!-- p. 567 -->
-<!-- entete-page: Projet de loi de finances 567 -->
 
 B. – La contribution calculée afin d’atteindre le montant mentionné au A du présent IV est répartie dans les conditions prévues au II de l’article L. 4332-9 du code général des collectivités territoriales, telles que mises en œuvre l’année précédente, sans que la contribution de chaque collectivité puisse dépasser 2 % des recettes réelles de fonctionnement de son budget principal, constatées au 1er janvier de l’année de répartition dans le compte de gestion afférent au pénultième exercice. Pour la collectivité de Corse, la collectivité territoriale de Guyane et la collectivité territoriale de Martinique, ces recettes sont affectées, respectivement, d’un coefficient de 56,56 %, 20,18 % et 18,42 %.
 
@@ -23625,7 +23070,6 @@ a) Les collectivités contributrices dont l’évolution des dépenses réelles 
 b) Les collectivités contributrices dont l’évolution des dépenses précitées est supérieure à la croissance du produit intérieur brut en valeur perçoivent le reversement prévu au 1°, pondéré par la différence, multipliée par cent, entre l’évolution du produit intérieur brut en valeur additionné d’un point de pourcentage et l’évolution de leurs dépenses précitées. Aucun solde n’est reversé en cas d’évolution des dépenses précitées supérieure d’un point de pourcentage à l’évolution du produit intérieur brut en valeur.
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Projet de loi de finances -->
 
 Pour l’application du présent D, les comptes de gestion sont ceux disponibles au 1er juillet de l’année de restitution. Pour la Ville de Paris, la collectivité de Corse, la métropole de Lyon, la collectivité territoriale de Guyane et la collectivité territoriale de Martinique, les dépenses sont affectées des coefficients mentionnés au C du II et aux B des III et IV relatifs à chaque collectivité.
 
@@ -23664,7 +23108,6 @@ Le régime du DILICO est défini à l’article 186 de la loi n° 2025-127 du 14
 L’article 16 du décret n° 2025-438 du 20 mai 2025 définit les recettes réelles de fonctionnement au sens de l’article 186 de la LFI 2025.
 
 <!-- p. 569 -->
-<!-- entete-page: Projet de loi de finances 569 -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -23703,7 +23146,6 @@ Ce doublement implique, en l’absence d’un relèvement du plafond de 2 %, un 
 En deuxième lieu, l’assiette du prélèvement est élargie : en cas d’insuffisance des ressources prélevées sur les douzièmes de fiscalité, le montant des contributions des collectivités concernées serait imputé sur le montant des fractions de taxe sur la valeur ajoutée (TVA) perçues par les collectivités via le compte d’avances aux collectivités territoriales en compensation de la suppression d’impositions locales puis, si nécessaire, sur le montant des attributions de dotation globale de fonctionnement (DGF) puis, le cas échéant, sur le prélèvement sur recettes (PSR) « Locaux industriels ».
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Projet de loi de finances -->
 
 En troisième lieu, la part du montant du prélèvement reversé à des fonds de péréquation horizontale passerait de 10 % à 20 % (soit 80 M€ par an pendant cinq ans) afin de renforcer la solidarité entre collectivités territoriales, en cohérence avec l’objectif prévu au dernier alinéa de l’article 72-2 de la Constitution.
 
@@ -23760,7 +23202,6 @@ Option 1 : Aucune conditionnalité.
 Option 2 : Conditionner à une évolution agrégée de leurs dépenses réelles de fonctionnement et d’investissement inférieure à la croissance du PIB en valeur, avec une appréciation individuelle en cas d’évolution inférieure à la croissance du PIB en valeur additionné d’un point de pourcentage.
 
 <!-- p. 571 -->
-<!-- entete-page: Projet de loi de finances 571 -->
 
 - Sur l’exemption des départements éligibles au FSD
 
@@ -23827,7 +23268,6 @@ L’option 3 est retenue. Elle permet, tout en stabilisant le cadre juridique ex
 - Sur le montant du DILICO en 2026
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Projet de loi de finances -->
 
 L’option 3 est retenue. Elle permet de renforcer l’efficacité du DILICO en doublant le montant.
 
@@ -23894,7 +23334,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 573 -->
-<!-- entete-page: Projet de loi de finances 573 -->
 
 ### 4. Impact de la disposition envisagée
 
@@ -23943,7 +23382,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Projet de loi de finances -->
 
 ### 5. Consultations menées
 
@@ -23970,7 +23408,6 @@ Sans objet.
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la publication de loi de finances pour 2026.
 
 <!-- p. 575 -->
-<!-- entete-page: Projet de loi de finances 575 -->
 
 ### ARTICLE 77 : Mise en œuvre du fonds de sauvegarde pour les départements en 2026
 
@@ -24011,7 +23448,6 @@ Le montant de cette fraction évolue chaque année comme le produit net de la TV
 - Une seconde part, correspondant à la dynamique du montant de la fraction de TVA affectée chaque année à un fonds de sauvegarde des départements.
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Projet de loi de finances -->
 
 Les modalités de répartition de ce fonds de sauvegarde étaient initialement prévues par le II de l’article 208 de la LFI 2020, mais n’ont pas été mises en œuvre faute de décret d’application.
 
@@ -24058,7 +23494,6 @@ Option 1 : Ne pas renouveler la mise en œuvre du fonds de sauvegarde des dépar
 Option 2 : Mettre en œuvre le fonds de sauvegarde des départements.
 
 <!-- p. 577 -->
-<!-- entete-page: Projet de loi de finances 577 -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -24113,7 +23548,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Projet de loi de finances -->
 
 ### 4. Impact de la disposition envisagée
 
@@ -24172,7 +23606,6 @@ Ce projet ne requiert aucune consultation obligatoire.
 Il n’est pas prévu de consultation facultative. Cet article fera cependant, comme l’ensemble des mesures du projet de loi de finances pour 2026 relatives aux collectivités locales, l’objet d’une présentation au Comité des finances locales (CFL).
 
 <!-- p. 579 -->
-<!-- entete-page: Projet de loi de finances 579 -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -24189,7 +23622,6 @@ Aucun.
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la publication de loi de finances pour 2026.
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Projet de loi de finances -->
 
 ### ARTICLE 78 : Réduction du périmètre d’application de l’obligation de recours à certaines expertises judiciaires
 
@@ -24224,7 +23656,6 @@ Le présent article vise à modifier les articles du CPP suivants :
 - l’article 804, dont la modification la plus récente a été portée par la loi n° 2025-623 du 9 juillet 2025 visant à renforcer la sécurité des professionnels de santé.
 
 <!-- p. 581 -->
-<!-- entete-page: Projet de loi de finances 581 -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -24257,7 +23688,6 @@ S’agissant des ESR, ont été étudiés :
 - la suppression de l’obligation de requérir une ESR en cas de déferrement en vue d’une CRPC ou d’une convocation par procès-verbal du procureur de la République (CPV), en l’absence de risque d’incarcération.
 
 <!-- p. 582 -->
-<!-- entete-page: 582 Projet de loi de finances -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -24298,7 +23728,6 @@ Modification à effectuer des articles 41, 804 et 706-47-1 du code de procédure
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 583 -->
-<!-- entete-page: Projet de loi de finances 583 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -24355,7 +23784,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 584 -->
-<!-- entete-page: 584 Projet de loi de finances -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -24403,7 +23831,6 @@ Le coût des expertises psychiatriques était de 38 M€ en 2023. La part liée 
 Le coût des enquêtes sociales rapides en vue d’une CRPC a été de 8,3 M€ en 2023 (55 283 ESR multiplié par le coût unitaire de 150 € pour les ESR réalisées par une personne morale). Il est estimé, sur la base de l’enquête réalisée par la mission auprès des magistrats, que la suppression proposée du caractère obligatoire des ESR dans cette hypothèse entraînerait une baisse comprise entre 5 et 15 % du volume de ces enquêtes, soit une économie au titre des frais de justice comprise entre 1,1 M€ et 3,3 M€ en 2026.
 
 <!-- p. 585 -->
-<!-- entete-page: Projet de loi de finances 585 -->
 
 ### 5. Consultations menées
 
@@ -24430,7 +23857,6 @@ Les dispositions du projet n’imposent pas de moyens supplémentaires.
 Disposition pérenne.
 
 <!-- p. 586 -->
-<!-- entete-page: 586 Projet de loi de finances -->
 
 ### ARTICLE 79 : Suppression de la prise en compte de l’allocation aux adultes handicapés en revenu professionnel dans le calcul de la prime d’activité
 
@@ -24465,7 +23891,6 @@ Depuis le 1er janvier 2016, le calcul de la PA fait l’objet d’une mesure sp�
 Cette règle est contestable à plusieurs titres :
 
 <!-- p. 587 -->
-<!-- entete-page: Projet de loi de finances 587 -->
 
 - La prime d’activité est une prestation nativement conçue pour garantir un gain au travail aux personnes modestes non handicapées, c’est-à-dire celles qui, en cas de ressources trop faibles touchent le revenu de solidarité active (RSA), et non l’AAH. Or, contrairement au RSA (qui est une prestation purement différentielle), le barème de l’AAH à lui seul intègre déjà cette dimension d’intéressement au travail, via des abattements spécifiques, si bien que le cumul de la prime d’activité et de l’AAH fait conceptuellement double emploi ;
 
@@ -24500,7 +23925,6 @@ Option 2  : L’option permet de mettre un terme à un régime dérogatoire qui 
 La suppression de la prise en compte de l’AAH en tant que revenu professionnel pour le calcul de la PA permet seule de mettre fin à un régime dérogatoire qui ne se justifie pas.
 
 <!-- p. 588 -->
-<!-- entete-page: 588 Projet de loi de finances -->
 
 ### 3. Dispositif juridique
 
@@ -24555,7 +23979,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La mesure proposée mettant fin à la prise en compte de l’AAH en tant que revenu professionnel dans le calcul de la prime d’activité pourrait avoir une incidence sur le marché du travail pour les travailleurs bénéficiaires de l’AAH en milieu ordinaire et en milieu protégé. En effet, la mesure vise à ce que les personnes ne soient plus financièrement découragées à augmenter leur quotité de travail.
 
 <!-- p. 589 -->
-<!-- entete-page: Projet de loi de finances 589 -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -24611,7 +24034,6 @@ Sans objet.
 En décembre 2024, on estimait à 108 000 le nombre de bénéficiaires cumulant de l’AAH et de la PPA et donc perdants à la réforme.
 
 <!-- p. 590 -->
-<!-- entete-page: 590 Projet de loi de finances -->
 
 La suppression de la prise en compte de l’AAH comme d’un revenu d’activité impacte ces allocataires à hauteur de 174 € par mois en moyenne. 87 % de ces allocataires sortent de la PA du fait de cette réforme
 
@@ -24638,7 +24060,6 @@ Aucune consultation obligation n’est requise.
 Aucune consultation facultative n’a été menée.
 
 <!-- p. 591 -->
-<!-- entete-page: Projet de loi de finances 591 -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -24655,7 +24076,6 @@ La mesure nécessite une adaptation des systèmes d’information de la caisse n
 Sans objet.
 
 <!-- p. 592 -->
-<!-- entete-page: 592 Projet de loi de finances -->
 
 ### ARTICLE 80 : Suppression de l'aide au permis de conduire apprentis
 
@@ -24692,7 +24112,6 @@ Il est à noter que :
 L’aide forfaitaire au permis de conduire n’est pas conditionnée au niveau de ressources de l’apprenti et n’est pas ajustée en fonction des autres aides qu’il perçoit. Par ailleurs, elle s’additionne avec d’autres dispositifs de soutien financés par l’État, via le compte personnel formation, ou les collectivités territoriales, se traduisant par des coûts budgétaires élevés dans un contexte budgétaire contraint, et induisant des effets d’aubaine importants.
 
 <!-- p. 593 -->
-<!-- entete-page: Projet de loi de finances 593 -->
 
 De plus, cette aide n’étant réservée qu’aux apprentis, elle conduit à une rupture d’égalité par rapport aux autres étudiants.
 
@@ -24733,7 +24152,6 @@ Par sa décision n° 2022-847 DC du 29 décembre 2022, le Conseil Constitutionne
 En l’occurrence, la mesure affecte donc directement les dépenses budgétaires de l’année et d’années ultérieures et relève donc du domaine des lois de finances au titre du b du 7° du II de l’article 34 de la loi organique relative aux lois de finances.
 
 <!-- p. 594 -->
-<!-- entete-page: 594 Projet de loi de finances -->
 
 ### 3.2. Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -24796,7 +24214,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 595 -->
-<!-- entete-page: Projet de loi de finances 595 -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -24854,7 +24271,6 @@ Aucune consultation facultative n’a été réalisée.
 Abrogation du décret n° 2019-1 du 3 janvier 2019 relatif à l’aide au financement du permis de conduire pour les apprentis et modification de l’article R. 6123-16 du code du travail.
 
 <!-- p. 596 -->
-<!-- entete-page: 596 Projet de loi de finances -->
 
 ### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, etc.)
 
@@ -24865,7 +24281,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 597 -->
-<!-- entete-page: Projet de loi de finances 597 -->
 
 ### ARTICLE 81 : Diverses mesures relatives à la régulation du financement du compte personnel de formation (CPF)
 
@@ -24910,7 +24325,6 @@ Poursuivant un objectif de sécurisation des parcours professionnels, le CPF ne 
 En 2025, plus de 38 millions de CPF ont été alimentés par la Caisse des dépôts et consignations (CDC), organisme gestionnaire de ce dispositif pour le compte de l’État. Cette gestion s’appuie sur les conditions générales d’utilisation de MonCompteFormation qui précisent les engagements souscrits par les titulaires de CPF et par les organismes de formation référencés sur le service (article L. 6323-9 du code du travail).
 
 <!-- p. 598 -->
-<!-- entete-page: 598 Projet de loi de finances -->
 
 Près de 24 millions de titulaires de CPF ont activé la visualisation de leur compte et donc accepté les conditions générales d’utilisation de la plateforme MonCompteFormation.
 
@@ -24955,7 +24369,6 @@ Toutefois, les contributions sont affectées au financement du CPF et du CPF tra
 - Recentrer le CPF vers le financement des actions de formation menant à l’obtention de certifications professionnelles
 
 <!-- p. 599 -->
-<!-- entete-page: Projet de loi de finances 599 -->
 
 Dans la continuité des mesures de la loi de finances pour 2025 qui ont recentré l’éligibilité des actions CPF sur celles menant à des certifications, il est proposé :
 
@@ -24998,7 +24411,6 @@ La mesure proposée sécurise la réception des contributions par France Compét
 L’article supprime l’éligibilité des bilans de compétences au financement du CPF, instaure la possibilité de plafonner la prise en charge via le CPF des actions de formations ne menant pas directement à une certification et sécurise la remontée à France compétences des fonds collectés par les OPCO au titre de contributions à la formation professionnelle ayant pour vocation le financement du CPF.
 
 <!-- p. 600 -->
-<!-- entete-page: 600 Projet de loi de finances -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -25037,7 +24449,6 @@ Ainsi, cette disposition se rattache au domaine des lois de finances aux termes 
 Le présent article modifie les articles L. 6123-5, L. 6323-6 et L. 6323-36 du code du travail et nécessitera l’abrogation de l’article D. 6323-6 du même code.
 
 <!-- p. 601 -->
-<!-- entete-page: Projet de loi de finances 601 -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -25098,7 +24509,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 602 -->
-<!-- entete-page: 602 Projet de loi de finances -->
 
 #### 4.1.5. Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -25155,7 +24565,6 @@ Aucune consultation n’est obligatoire.
 Aucune consultation facultative n’a été menée.
 
 <!-- p. 603 -->
-<!-- entete-page: Projet de loi de finances 603 -->
 
 ### 6. Mise en œuvre de la disposition
 

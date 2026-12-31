@@ -32,7 +32,6 @@ errata: []
 ##### MAI 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Compte d’affectation spéciale
 
@@ -43,7 +42,6 @@ errata: []
 ## Programme 732 – Désendettement de l’Etat et d’établissements publics de l’Etat
 
 <!-- p. 3 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 3 -->
 
 #### Sommaire
 
@@ -66,7 +64,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 4 -->
 
 # Synthèse
 
@@ -93,7 +90,6 @@ L’exercice 2012 fait apparaître un montant de recettes de 9 729 M€ et un mo
 Les lois de finances rectificatives successives adoptées par le Parlement en 2012 ont en effet bouleversé la programmation initiale de la
 
 <!-- p. 5 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 5 -->
 
 LFI 2012. La LFR votée le 14 mars 2012 a ainsi augmenté la prévision de recettes et les autorisations de dépense du CAS PFE à hauteur de 7 523 M€, dont 6 523 M€ étaient destinés au Mécanisme Européen de Stabilité (MES) et 1 000 M€ à la création de la Banque de l’industrie (seuls 365 M€ ont été dépensés dans le cadre d’une augmentation de capital d’Oseo). La seconde LFR 2012 en date du 16 août 2012 a annulé 4 Md€ d’autorisations de dépenses sur le programme 732 (désendettement) et de recettes sur le CAS PFE. La troisième LFR 2012 en date du 29 décembre 2012 a augmenté le plafond des recettes et des dépenses du CAS PFE de 2 585 M€, afin de souscrire à l’augmentation de capital de Dexia.
 
@@ -108,7 +104,6 @@ Des crédits sont à nouveau reportés sur l’exercice suivant. D’un montant 
 Afin de renforcer la sincérité de la programmation du CAS PFE, au regard du caractère aléatoire des recettes de cession, il pourrait être utile de prévoir une dotation en provenance du budget général permettant de couvrir ses dépenses incompressibles.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### 3 - Des dépenses liées à des engagements internationaux de la France
 
@@ -127,7 +122,6 @@ La programmation budgétaire 2012 reste, tant en recettes qu’en dépenses, dé
 La notion de performance est d’application limitée pour le CAS PFE. S’agissant en particulier de l’objectif 1 du programme 731-Opérations en capital intéressant les participations financières de l’Etat, les indicateurs sont conçus comme un outil d’évaluation de la performance des entreprises entrant dans le périmètre de l’APE et ne sont liés que marginalement aux mouvements effectués sur le CAS. Par ailleurs, le champ couvert par le CAS PFE est désormais de manière récurrente bien plus large que celui du périmètre de l’APE sur lequel sont centrés les indicateurs de performance. La mesure de la performance des politiques ainsi financées devrait être recherchée dans le cadre des programmes budgétaires qui les ont initiées.
 
 <!-- p. 7 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 7 -->
 
 A l’horizon 2014, le CAS PFE devra faire face à des dépenses certaines alors que ses recettes de cession sont aléatoires. Dès lors en l’absence de produits de cessions suffisants ou de report d’opérations, le CAS PFE devrait bénéficier de dotations complémentaires en provenance du budget général pouvant atteindre près de 900 M€, montant qui n’est pas programmé dans le budget triennal.
 
@@ -142,7 +136,6 @@ La Cour formule au titre de l’exercice 2012 les trois recommandations suivante
 - Recommandation n°3 : Mettre le CAS PFE en situation de doter l’établissement public de financement et de restructuration (EPFR) afin que ce dernier puisse rembourser la dette contractée vis-à-vis du Crédit Lyonnais d’ici à l’échéance du 31 décembre 2014.
 
 <!-- p. 8 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 8 -->
 
 # Introduction
 
@@ -155,7 +148,6 @@ La politique de l’Etat actionnaire est exercé par le Commissaire aux particip
 [^1]: 1 « Les opérations de nature patrimoniale liées à la gestion des participations financières de l’Etat, à l’exclusion de toute opération de gestion courante, sont, de droit, retracées sur un unique compte d’affectation spéciale. » 2 Le décret n° 2004-963 du 9 septembre 2004, portant création de l’APE, modifié par décret du 31 janvier 2011 comporte une annexe définissant le périmètre de l’APE. 3 David Azema a été nommé à compter du 1er septembre 2012. 4 « Le service à compétence nationale Agence des participations de l’État agit sous l’autorité conjointe du ministre de l’Économie et des Finances et du ministre du Redressement productif : - pour toute question relevant de la stratégie industrielle d’une entreprise ou d’un organisme figurant sur la liste annexée au décret du 9 septembre 2004 susvisé, à l’exception des entreprises relevant du secteur bancaire ou
 
 <!-- p. 9 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 9 -->
 
 Les résultats de cette politique font l’objet, depuis 2001, du rapport relatif à l’État actionnaire, annexe générale « jaune » au projet de loi de finances.
 
@@ -172,7 +164,6 @@ Institué par l’article 21 de la loi organique du 1er août 2001 relative aux 
 des assurances ; - pour l’ensemble des questions recouvrant des enjeux de politique industrielle et dont la portée excède le périmètre d’une seule des entreprises et organismes figurant sur la liste annexée au décret du 9 septembre 2004 susvisé. » 5 Selon les termes du rapport relatif à l’Etat actionnaire, « La politique conduite par l’État actionnaire a connu une évolution profonde, consistant à mettre au premier plan la vision industrielle du pilotage de ses participations et à affirmer pour les entreprises concernées une stratégie de développement industriel et économique claire de long terme, dans le respect des intérêts patrimoniaux de l’État et de l’objet social de chacune de ses participations. » 6 Loi de finances du 30 décembre 2005 pour 2006.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 \2. en dépenses, les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État, les dotations au Fonds de réserve pour les retraites, les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements, financiers, de nature patrimoniale de l’État, les achats et souscriptions de titres, parts ou droits de sociétés et les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées.
 
@@ -191,7 +182,6 @@ En recettes, ce compte peut, par exception prévue à l’article 21 de la LOLF,
 Le budget est construit de manière conventionnelle : tant les inscriptions de dépenses que de recettes s’élèvent depuis 2007 de façon forfaitaire à 5 Md€.
 
 <!-- p. 11 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 11 -->
 
 En recettes, le montant inscrit, composé quasi exclusivement de produit de cessions de participations7, demeure, exercice budgétaire après exercice budgétaire, invariablement le même et ne peut donc être qualifié de prévision.
 
@@ -206,7 +196,6 @@ Cette inscription apparaît comme théorique compte tenu de la mise en sommeil d
 [^7]: 7 4,98 Md€ de produits de cession sur 5,00 Md€ de recettes dans le PLF 2012. 8 Le portefeuille de participations cotées de l’État représentait 69 Md€ de capitalisation boursière au 1er septembre 2011. Sa valorisation est indiquée dans le rapport relatif à l’État actionnaire, annexe « jaune » au PLF. 9 La législation impose notamment à l’Etat de détenir plus de 70 % du capital d'Electricité de France, la majorité du capital d’ADP et plus du tiers du capital de Gaz de France.
 
 <!-- p. 12 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 12 -->
 
 <!-- tableau id=p012-t191 pages=12 -->
 - **Titre** : Prévisions de recettes et de crédits en 2012 (en €)
@@ -233,7 +222,6 @@ i. La LFR votée le 14 mars 2012 a augmenté la prévision de recettes et les au
 ii. La seconde LFR en date du 16 août 2012 a annulé 4 Md€ d’autorisations de dépenses sur le programme 732 et de recettes sur le CAS PFE.
 
 <!-- p. 13 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 13 -->
 
 iii. La dernière LFR en date du 29 décembre 2012 a augmenté le plafond des recettes et des dépenses du CAS PFE de 2 585 M€, afin de souscrire à l’augmentation de capital de Dexia. Cette dernière est intervenue le 31 décembre 2012.
 
@@ -256,7 +244,6 @@ Les deux premières tranches ont été libérées en 2009 pour un montant de 1 1
 Cependant, le capital du FSI appelable à la charge de l’Etat d’ici le 17 novembre 2014 s’élève 1 780 M€. La libération éventuelle d’une nouvelle tranche de l’augmentation de capital a été inscrite dans le PLF
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 2013 et pourrait intervenir eu égard aux besoins de la Banque Publique d’Investissement.
 
@@ -269,7 +256,6 @@ Par ailleurs, que le montant de l’engagement de l’Etat vis-à-vis du FSI soi
 [^10]: 10 En mars 2013, l’Etat a cédé 3,12 % du capital de Safran pour un montant de 448,5 M€. Le 15 avril 2013, EADS a par ailleurs annoncé être en discussion avec l’Etat afin de lui racheter 1,56 % de son capital pour 478 M€. 11 L’impasse pour financer l’augmentation de capital du FSI s’élève à 213 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 15 -->
 
 ## II - Une exécution marquée par des recettes de cession faibles et des dépenses importantes financées par des dotations budgétaires
 
@@ -302,7 +288,6 @@ Ces montants sont élevés au regard de la moyenne des cinq années précédente
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Dans la continuité des derniers exercices budgétaires, la mission de contribution au désendettement de l’Etat et de ses établissements publics a été mise entre parenthèses.
 
@@ -333,7 +318,6 @@ Pour le reste, les cessions ont été anecdotiques au regard du produit des cess
 − cession de la totalité de la participation de l’Etat soit 5 % dans la Semapa pour 275 000 € et des droits préférentiels de souscription des titres Technicolor pour un montant de 36 centimes.
 
 <!-- p. 17 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 17 -->
 
 ### B - Des dépenses de plus en plus éloignées du périmètre de l’APE
 
@@ -352,7 +336,6 @@ Les dépenses se sont élevées à 10 223,23 M€ sur le programme 731 pour une 
 − 0,97 M€ pour le rachat d’actions à Air France KLM permettant la régularisation de l’opération « échange salaire contre actions ». Le 11 avril 2005, dans le cadre de la mise en œuvre de l’article 51 II de la loi n°98-546 du 2 juillet 1998, l’Etat a transféré à Air France 12 Oseo ne fait pas parti du périmètre de l’APE tel que défini par le décret du 9 septembre 2004, portant création de l’APE, modifié par décret du 31 janvier 2011.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 12 612 671 actions Air France KLM destinés aux salariés ayant consenti à des réductions de leur salaire. Dans ce cadre, Air France KLM a versé le 11 avril 2007 à l’Etat la somme de 114,0 M€. En 2012, Air France a restitué à l’Etat 107 769 actions Air France KLM ;
 
@@ -373,7 +356,6 @@ Les dépenses se sont élevées à 10 223,23 M€ sur le programme 731 pour une 
 − Suite aux décisions prises dans le cadre du G20 de Londres (avril 2009), la part de la France à la recapitalisation du système des 13 Selon la DGFIP, l’Etat serait en effet redevable à la taxe sur les transactions financières.
 
 <!-- p. 19 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 19 -->
 
 banques multilatérales de développement se monte à environ 330 M€ appelés sur 5 ans. En 2012, 55,58 M€ ont été exécutés pour le versement de la contribution française aux augmentations de capital des banques multilatérales de développement - Banque asiatique de développement (11,93 M€), Banque africaine de développement (14,24 M€), Banque de développement des Etats de l'Afrique Centrale (0,38 M€), Banque interaméricaine de développement (4,92 M€) et Banque internationale pour la reconstruction et le développement (24,10 M€).
 
@@ -392,7 +374,6 @@ Il est vrai que l’objet du programme 732 est de contribuer au désendettement 
 [^14]: 14 Dissoute depuis par le décret n° 2010-1271 du 25 octobre 2010.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’EPFR, chargé de l’apurement des passifs du Crédit Lyonnais, devra rembourser les emprunts qu’il a souscrits - soit un encours de la dette de 4,48 Md€ - avant le 31 décembre 2014. Ce besoin de financement devrait être couvert par des recettes dégagées sur le compte d’affectation spéciale.
 
@@ -405,7 +386,6 @@ La Cour recommande de mettre le CAS PFE en situation d’abonder l’EPFR d’ic
 [^15]: 15 Il faut rappeler que le dernier versement réalisé au profit de cet établissement public date de 2006, pour un montant de 512,5 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 21 -->
 
 ## III - Des incertitudes sur la soutenabilité à moyen terme du CAS PFE
 
@@ -426,7 +406,6 @@ Les données définitives relatives aux comptes combinés 2012 ne seront disponi
 Compte tenu de l’absence de cessions d’actifs et de dépenses tendant au désendettement de l’État, l’analyse des résultats obtenus sur les indicateurs qui sont associés, respectivement à l’objectif 2 du programme 731 et à l’objectif unique du programme 732, est sans objet.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 De manière récurrente, le champ couvert par le CAS PFE est désormais bien plus large que celui du périmètre de l’APE sur lequel sont centrés les indicateurs de performance. L'inscription de ces dépenses au CAS PFE est imposée par la nature patrimoniale de ces opérations qui en vertu de la LOLF doivent être retracées sur un compte d’affectation spéciale unique. La mesure de la performance des politiques ainsi financées devrait plutôt être recherchée dans le cadre des programmes budgétaires qui les ont initiées.
 
@@ -439,7 +418,6 @@ L’alternative dans la programmation budgétaire pourrait être de reporter cer
 [^16]: 16 Les dépenses certaines en 2013 non couvertes par des dotations budgétaires s’élèvent à environ 700 M€. 17 Le CEAEA a exercé son option de vente de titres Areva au titre de l’exercice 2013 et il paraît par conséquent difficile pour l’Etat de décaler cette opération. Entre 2012 et 2014, le financement du démantèlement des installations nucléaires du CEAEA par le CAS PFE au travers l’achat de titres Areva devrait représenter une charge de 970 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 23 -->
 
 <!-- tableau id=p023-t191 pages=23 -->
 - **Titre** : Dépenses du CAS PFE à l’horizon 201418
@@ -475,7 +453,6 @@ Au titre de l'action 1 du programme 731 « Opérations en capital intéressant l
 [^18]: 18 Hors dotations déjà affectées pour les augmentations de capital du MES et de la BEI et hors remboursement de la dette de l’EPFR.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 − L’augmentation de capital de la Banque européenne d'investissement (BEI) pour un montant de 1 617 M€ doit intervenir avant le 31 mars 2013. Au titre de l'action 3 « Achats ou souscriptions de titres, parts ou droits de société » du programme 731, l'Etat prévoit d'acquérir, auprès du Commissariat à l'énergie atomique et aux énergies alternatives, des titres Areva, afin de participer au financement du démantèlement d'installations nucléaires, pour un montant de 418 M€. Ce montant a été revu à la baisse à 378 M€.
 
@@ -490,7 +467,6 @@ Pour 2013, 4 Md€ sont encore inscrits au programme 732 dédiés au désendette
 [^19]: 19 Les montants ont été fixés en dollar et sont par conséquent sensibles aux évolutions du taux de change.
 
 <!-- p. 25 -->
-<!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 25 -->
 
 ## V - Les recommandations de la Cour
 

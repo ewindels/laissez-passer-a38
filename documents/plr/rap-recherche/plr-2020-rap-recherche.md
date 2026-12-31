@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -284,7 +283,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -303,7 +301,6 @@ Au-delà des mesures gouvernementales, le personnel des établissements d’ense
 D’un point de vue budgétaire, plusieurs abondements de crédits sont intervenus en cours de gestion pour faire face à la crise. Au-delà du fonds d’urgence de 50 M€ créé en avril sur le programme 172, la troisième loi de finances rectificative a ouvert 200 M€ sur le programme 231 « Vie étudiante », pour apporter des aides aux étudiants confrontés au risque de paupérisation et appuyer le réseau des œuvres universitaires et scolaires (les CROUS) dans ses missions auprès des étudiants. En fin d’année, la quatrième loi de finances rectificative a ouvert près de 40  M€ de crédits sur le programme 231 en plus du dégel intégral de la réserve de précaution pour financer notamment l’aide exceptionnelle de 150 € versée à l’occasion de la mensualité des bourses de décembre (112 M€ versés à ce titre).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 11 -->
 
 ### BILAN STRATÉGIQUE
 
@@ -326,7 +323,6 @@ La réforme de l’accès aux études de santé a par ailleurs été engagée, d
 Le paysage institutionnel a continué à évoluer. Sur la base du décret n°2019-1200 du  20 novembre 2019, des recteurs délégués à l’enseignement supérieur, la recherche et l’innovation ont été mis en place dans 7 régions à partir de février 2020 en appui des recteurs de région académique. Ce renforcement du rôle du recteur de région académique porte notamment sur le suivi des politiques d’orientation bac-3/bac+3, la préparation des contrats de site et le dialogue stratégique et de gestion, dont le périmètre a été étendu en 2020 aux 80 établissements de plus de 2 500 étudiants bénéficiant des responsabilités et compétences élargies. Ce dialogue a notamment permis de mieux prendre en compte la situation particulière de chaque établissement dans l’allocation des moyens nouveaux.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Neuf sites se sont organisés autour d’un établissement expérimental, sur la base de l’ordonnance du 12 décembre 2018, qui permet de renforcer les coopérations et les mutualisations entre établissements.  Dans ce cadre, 2 ComUE et 8 universités ont été dissoutes. 10 autres ComUE et l’ensemble des chancelleries l’ont également été, à l’exception de celles de Paris, Versailles, Lyon et Toulouse.
 
@@ -345,7 +341,6 @@ A la rentrée 2020, les mesures destinées à lutter contre la précarité étud
 En parallèle de ces actions, la contribution de vie étudiante et de campus (CVEC) a permis d’attribuer des moyens financiers supplémentaires aux établissements d’enseignement supérieur et aux centres régionaux des œuvres universitaires et scolaires (CROUS) pour qu’ils développent leur politique de vie étudiante. 80 % des actions financées par la CVEC ont été consacrés à l’accompagnement social des étudiants. Les étudiants ont pu bénéficier d’aides de première nécessité, comme des aides alimentaires, des bons d’achat, des remboursements de courses alimentaires, des livraisons de paniers repas ou colis alimentaires. La CVEC a aussi permis la prise en charge de soins ou d’accompagnement psychologique pour des étudiants en précarité. Pour lutter contre l’isolement numérique, les établissements ont aussi mis en place des prêts ou dons d’ordinateurs, de tablettes, des prises en charge de forfait internet et des forfaits téléphoniques afin de rester en lien avec la famille, l’équipe pédagogique ou le personnel des établissements.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 13 -->
 
 ### Créer et rénover plus de logements destinés aux étudiants
 
@@ -370,7 +365,6 @@ Grâce à ce financement, la France s’est ainsi dotée d’une plateforme d’
 D’autre part, sur l’ensemble de la mission, le ministère a décidé de prolonger les contrats des doctorants et des personnels de recherche en contrats à durée déterminée qui travaillent chez les opérateurs qui relèvent de son périmètre. Cette mesure a été nécessaire pour soutenir tous ceux qui ont vu leurs travaux gelés et parfois détruits (cas de la recherche en biologie par exemple avec la destruction de cultures) pendant la période de confinement.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### Valoriser les succès
 
@@ -402,7 +396,6 @@ Enfin, au moyen d’un protocole d’accord signé avec les organisations syndic
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 15 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -452,7 +445,6 @@ Pour les diplômés de master, l’enquête a été réalisée à partir de déc
 Pour les titulaires du doctorat, l’enquête IPDOC est réalisée de décembre 2017 à avril 2018 auprès des 14 400 docteurs diplômés d’une école doctorale en 2014. La collecte est effectuée auprès de tous les établissements du supérieur co-accrédités pour une ou plusieurs écoles doctorales. Ils sont interrogés sur leur situation professionnelle au 1er décembre de l’année n, soit trois ans après l’obtention de leur doctorat. Le réalisé 2017 sera disponible en juin 2019.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### Indicateur 1.2 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale (P150)
 
@@ -486,7 +478,6 @@ Mode de calcul : la part de publications scientifiques de la France est le ratio
 Sources des données  : Base OST, Web of Science, calculs OST-HCERES (Observatoire des sciences et techniques - Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 17 -->
 
 ### Indicateur 2.2 : Performances bibliométriques des périmètres scientifiques portant les défis de la stratégie nationale de recherche (SNR)
 
@@ -527,7 +518,6 @@ L’observation de l’évolution de la position de la France par défi n’est 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 <!-- tableau id=p018-t114 pages=18 -->
 | Part européenne (UE 28) | Unité | 2002 réalisation | 2007 réalisation | 2012 réalisation | 2017 réalisation | 2018 Réalisation | 2019 Valeur semi définitive | 2020 Valeur estimée | Evolution 2020 / 2002 |
@@ -563,7 +553,6 @@ Mode de calcul : pour chaque défi de la SNR, un ensemble de revues est sélecti
 De ce fait, une même revue peut être sélectionnée dans le périmètre de plusieurs défis. Les périmètres retenus pour décrire les défis se recouvrant partiellement, les indicateurs ne peuvent être directement additionnés ou divisés. De plus, ces biais apportés par les recouvrements peuvent être variables d'une discipline à l'autre. Aussi, même si les indicateurs sont normalisés pour la dimension disciplinaire et ramenés à un même espace géographique de référence, leur comparaison directe doit être considérée avec prudence : c'est l'évolution des indicateurs qui constitue le signal le plus important pour apprécier la position de la France dans les publications scientifiques mondiales.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 19 -->
 
 Sources des données : Base OST, Web of Science, calculs OST-HCERES.
 
@@ -580,7 +569,6 @@ Pour la part mondiale de la France, seuls les défis Société de l’informatio
 Sur la part européenne, l'érosion de la part française est continue et 20 % de l’érosion observée depuis 2002 porte sur les trois derniers exercices 2018 à 2020. La part de la France au sein du bloc France-Allemagne-Royaume-Uni est en revanche stable sur les trois derniers exercices. Toujours à l’échelle européenne, seul le défi Santé connaît un ralentissement prononcé du phénomène d’érosion sur la seconde période 2012- 2020. Cette érosion a été accentuée pour la période 2012-2020 pour les défis énergie, renouveau industriel et société de l'information. En niveau, les défis Santé Énergie Renouveau Industriel et Société de l’information et de la communication présentent une part équivalente à la valeur moyenne observée pour cet indicateur au niveau européen. La part française de la production scientifique liée au défi « sociétés innovantes, intégrantes et adaptatives » est proportionnellement plus faible à l’échelle européenne que celle des autres défis. En effet, ce défi recouvre des champs disciplinaires plus sensibles à la barrière linguistique, les revues y étant essentiellement anglophones. De plus, ces disciplines se distinguent par une culture de publication propre qui induit qu'une part de la production scientifique ne s’y fait pas sous la forme d'articles publiés dans ces revues, mais sous celle de chapitres ou d'ouvrages.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 En comparaison avec des pays analogues tels que l’Allemagne et le Royaume-Uni, la dégradation de la position française porte ici essentiellement sur les trois derniers exercices. Dans cette dimension, le point de retournement apparaît autour de 2012. Seul le défi Santé connaît une stabilisation.
 
@@ -610,7 +598,6 @@ Taux de participation : participations d’équipes françaises dans les projets
 Taux de coordination : nombre de projets sélectionnés et financés par le PCRD coordonnés par une équipe française affiliée à l’un des opérateurs du programme. Le taux de coordination est calculé en divisant le nombre de projets retenus coordonnés par une équipe affiliée aux opérateurs du programme par le nombre total de projets retenus. Le décompte est fait sur les projets sélectionnés des appels à propositions clos lors de l’année considérée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 21 -->
 
 Source des données : Base eCORDA des projets (Grants) et des réponses aux appels à propositions (Proposals) de la Commission européenne, calculs OST-HCERES version d’octobre 2020.
 
@@ -631,12 +618,10 @@ Un rapport remis en février 2016 au Premier Ministre par une mission conjointe 
 Associant le Secrétariat général aux affaires européennes, des ministères, les régions, organismes, établissements, agences, et pôles de compétitivité, le plan d’action vise à enclencher une dynamique vertueuse de participation au programme cadre de recherche et d’innovation et à inciter davantage d’acteurs à participer au programme cadre, en optimisant l’accompagnement proposé aux déposants pendant toutes les étapes de préparation, de dépôt et de réalisation des projets, et en établissant une stratégie d’influence efficace vis-à-vis de la programmation. Dans le cadre de ce plan d’action, et à l’occasion du passage à Horizon Europe, le dispositif national d’accompagnement national est en cours de réforme, afin de permettre une meilleure intégration entre les actions d’influence et les actions d’accompagnement, et améliorer l’offre de service du réseau des Points de Contact Nationaux (PCN) du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 L’augmentation de la coordination de projets collaboratifs constitue une des priorités du plan d’action national. La baisse du taux de coordination par les entités britanniques, consécutive aux incertitudes engendrées par la sortie du Royaume-Uni de l’Union européenne, pourrait constituer une opportunité pour les acteurs français. Bien qu’il ne soit pas possible à ce stade de dégager une tendance s’agissant de la coordination des projets par les acteurs français, plusieurs actions sont menées pour inciter les acteurs à se positionner comme coordinateur : un appel à projet dédié à l’ANR, qui finance les coûts de montage en coordination de projets collaboratifs européens, et un trophée des Étoiles de l’Europe qui récompense des chercheurs et leur équipe ayant achevé avec succès la coordination d’un projet collaboratif européen.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 23 -->
 
 ### OBJECTIF 4 : Améliorer la part de la R&D des entreprises françaises dans l'effort national de recherche
 
@@ -676,14 +661,12 @@ En 2018, la dépense intérieure de recherche et développement expérimental (D
 En 2019, l’évolution de la DIRD devrait continuer de progresser (+1,3 % en volume) et atteindrait 53,2 Md€ en valeur. La DIRD des entreprises, comme celle des administrations devrait progresser à un rythme inférieur à celui de 2018  : d’une part, la DIRD des entreprises augmenterait de 1,6 % en volume pour s’établir à 34,9 Md€ et, d’autre part, la DIRD des administrations serait en hausse de 0,7 % en volume et s’élèverait à 18,2 Md€. L’accroissement de la DIRD serait néanmoins moins élevé que celui du PIB (+1,5 % en volume). Aussi, l’effort de recherche diminuerait légèrement, de 2018 à 2019, passant de 2,20 % à 2,19 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 La part des dépenses intérieures de R&D des entreprises (DIRDE) dans la dépense intérieure de R&D (DIRD, soit le ratio DIRDE/DIRD) s’est établie à 65,5 %, en 2018 (données semi-définitives) et s’établirait à 65,7 % en 2019. Pour 2020, en tenant compte des perspectives d’évolution des dépenses du secteur des administrations, comme dans de celui des entreprises, le ratio DIRDE/DIRD pourrait s’élever à 65,9 %. En 2021, ce ratio pourrait s’établir à 66,0 %.
 
 Là encore, la loi de programmation de la recherche devrait contribuer à changer la donne dans les années à venir et son impact sera pris en compte pour les prévisions qui seront affichées dans le cadre du prochain projet annuel de performance (PAP).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 25 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -754,10 +737,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 27 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -883,10 +864,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 29 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -998,7 +977,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 31 -->
 
 <!-- p. 33 -->
 
@@ -1009,7 +987,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1038,7 +1015,6 @@ S’agissant de la formation tout au long de la vie, plusieurs actions ont été
 Le paysage institutionnel a continué à évoluer. Sur la base du décret n°2019-1200 du 20 novembre 2019, des recteurs délégués à l’enseignement supérieur ont été mis en place dans 7 régions. Ce renforcement du rôle du recteur porte notamment sur le suivi des politiques d’orientation bac-3/bac+3, la préparation des contrats de site et le dialogue stratégique et de gestion, dont le périmètre a été étendu en 2020 aux 80 établissements de plus de 2 500 étudiants bénéficiant des responsabilités et compétences élargies. Ce dialogue a notamment permis de mieux prendre en compte la situation particulière de chaque établissement dans l’allocation des moyens nouveaux.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire BILAN STRATÉGIQUE Programme n° 150 35 -->
 
 L’INSA Haut-de-France a par ailleurs accédé aux responsabilités et compétences élargies, portant à 105 le nombre d’établissements placés sous ce régime, dont l’ensemble des universités depuis 2013. Ils ont ainsi une complète maîtrise des moyens pour conduire une politique d’établissement articulée avec la stratégie nationale, dans le cadre du contrat pluriannuel de site passé avec l’État. Le mouvement de dévolution du patrimoine s’est parallèlement poursuivi avec le transfert de propriété des biens immobiliers à l’université de Caen.
 
@@ -1075,7 +1051,6 @@ La crise sanitaire s’est parallèlement traduite par un ralentissement de cert
 ### INDICATEUR 4.1 Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Formations supérieures et recherche universitaire Programme n° 150 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### INDICATEUR 4.2 Montant des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
@@ -1098,7 +1073,6 @@ La crise sanitaire s’est parallèlement traduite par un ralentissement de cert
 ### INDICATEUR 6.3 Qualité de la gestion immobilière
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1141,7 +1115,6 @@ Le passage au LMD induit une suppression progressive des DEUG, ce qui conduit à
 Le résultat dépend étroitement de la pyramide des âges pour la tranche 17-33 ans, la révision de la série vient de la prise en compte des pyramides des âges publiées par l’Insee.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 <!-- tableau id=p038-t141 pages=38 -->
 - **Titre** : Historique des valeurs de l'indicateur :
@@ -1196,7 +1169,6 @@ Pour les diplômes de BTS, les données du dispositif Inserjeunes (cf. supra «�
 *Jusqu’en 2019 inclus, la source de l’indicateur était les enquêtes d’insertion IVA et IPA. Le passage au dispositif Inserjeunes à partir de 2020 implique une rupture de série importante, de l’ordre d’environ 10 points de pourcentage à la baisse. Cette rupture est liée à plusieurs changements méthodologiques : mode de collecte et de calcul (passage d’enquêtes déclaratives à des exploitations de fichiers administratifs), date d’observation (janvier au lieu de février), champ de l’emploi différent (emploi salarié uniquement contre ensemble de l’emploi précédemment).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 39 -->
 
 Pour les diplômés de DUT, licence professionnelle et master, l’enquête a été réalisée à partir de décembre 2019 auprès de 100 000 jeunes ayant obtenu en 2017 un diplôme de master, de licence professionnelle ou de DUT. La collecte a été effectuée par les universités dans le cadre d’une charte dont les dispositions visent à garantir la comparabilité des résultats entre les établissements. Ils sont interrogés sur leur situation professionnelle au 1er décembre de l’année n, soit 30 mois après l’obtention de leur diplôme. La valeur n de l’indicateur porte donc sur les diplômés de l’année universitaire n-3/n-2.
 
@@ -1257,7 +1229,6 @@ Même si les données ne sont aujourd’hui pas connues, on peut supposer que la
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Abréviations :
 
@@ -1296,7 +1267,6 @@ Le second sous-indicateur porte de manière plus restreinte sur les formations d
 A l’intérieur du périmètre couvert par le deuxième sous-indicateur, le troisième sous-indicateur observe la diplomation conférée par le dispositif de validation des acquis de l’expérience (VAE) créé par la loi n° 2002-73 du 17 janvier 2002. Il est calculé en faisant la somme des bénéficiaires de tout ou partie de diplômes par validation des acquis de l’expérience (décisions favorables prises au cours de l’année civile en matière de validations d’acquis de l’expérience ; les chiffres étant transmis par chaque établissement). Jusqu'au RAP 2016, l'indicateur ne portait que sur les validations en premier jury. A partir du PAP 2018, sont prises en compte toutes les VAE (tous jurys confondus). L'historique de ces données est possible depuis 2012.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 41 -->
 
 Les valeurs des trois sous-indicateurs pour l’année n sont disponibles au RAP de l’année n+1. Pour l’année 2019 les données relatives aux heures dispensées aux stagiaires et diplômés en formation continue sont encore provisoires car l’enquête FCU sur les données 2019 n’est pas encore close.
 
@@ -1319,7 +1289,6 @@ Cette politique s'inscrit dans le cadre communautaire stratégique et de coopér
 Depuis plusieurs années, l'accroissement du nombre de bacheliers est pour l’essentiel celui des bacheliers professionnels, qui sont les moins bien préparés à une entrée dans l'enseignement supérieur. Un travail spécifique a donc été entrepris vis-à-vis de cette population de bacheliers avec une phase d’orientation active favorisant une meilleure connaissance des filières de poursuites d’études, un accompagnement adapté dans l’ensemble de la période de formation du Bac-3 au Bac+3 pour leur donner les meilleures chances de réussite dans un parcours d’enseignement supérieur adapté. Ainsi l’augmentation continue et régulière du taux de diplômés du supérieur se poursuit avec un résultat enregistré en 2019 de 53,3 %.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Si le pourcentage de diplômés de l’enseignement supérieur dans une classe d’âge indique l’élévation globale des qualifications de la population qui entre en activité professionnelle, l’indicateur 1.2 caractérise la pertinence de ces formations dans le contexte économique global. Ainsi, dans un contexte de l’emploi tendu pour ceux qui ne poursuivent pas leurs études, l’insertion des diplômés de l’enseignement supérieur reste très favorable. Ainsi, les titulaires d'un BTS voient leurs taux d’insertion sept mois après leur diplôme encore progresser à 73,9 % en 2019. Si la poursuite d’études des titulaires de DUT, après un tassement en 2011 et 2012, atteint 91 % en 2019, le taux d'insertion professionnelle à 90 % reste très favorable en 2019.
 
@@ -1336,7 +1305,6 @@ Concernant le doctorat, la loi du 22 juillet 2013 relative à l'enseignement sup
 Plusieurs actions visent à renforcer le lien entre le monde académique et le monde socio-économique pour favoriser l’insertion professionnelle des étudiants diplômés. La loi du 5 septembre 2018 « liberté pour choisir son avenir professionnel » renforce cette orientation. Citons en particulier la démarche en termes de compétences qui contribue à donner de l’information sur les aptitudes des diplômés à occuper un poste ; c’est dans cet esprit qu’a été publié début 2015 un référentiel des compétences acquises au terme d’une licence générale ; la lisibilité des formations par le monde économique est également accrue par la nomenclature des mentions de diplômes nationaux publiée en 2014 (45 mentions pour les licences générales, 173 pour les licences professionnelles et 252 pour les masters). Concernant le doctorat, la rénovation du cadre régissant la formation doctorale publiée en 2016 et l’identification des compétences partagées par tous les docteurs devraient améliorer l’intérêt du diplôme pour les futurs employeurs des secteurs publics comme privés pour des fonctions au-delà des domaines de la recherche et de la formation.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 43 -->
 
 La formation continue (indicateur 1.3) contribue elle aussi significativement à la poursuite de l’objectif 1. Le sous-indicateur 1.3.2, centré sur le flux de diplômés de la formation continue, connaît un nouveau fléchissement en 2019 après une augmentation régulière et un pic en 2017 ; les innovations introduites par la loi du 5 septembre 2018 peuvent expliquer une forme d’attentisme dans un système très différent centré sur l’autonomie du salarié dans la démarche de formation. Quoi qu’il en soit des effets conjoncturels, la tendance indique la pertinence des actions engagées par les établissements pour accueillir et faire réussir les publics de la formation continue. Cette politique devrait se poursuivre au cours des prochaines années du fait de l’incitation ministérielle relayée dans le dialogue contractuel avec les établissements et bénéficiera également des incitations pour se former dont bénéficieront les salariés dans le cadre issu de la loi « liberté pour choisir son avenir professionnel » réformant la formation professionnelle et ses financements. Les appels à manifestation d’intérêt fin 2015 et début 2017, dotés de 40 ETP, destinés au développement de la formation tout au long de la vie, doivent permettre une progression de la présence de l’enseignement supérieur sur le marché de la formation continue. Au total, les 21 établissements sélectionnés depuis début 2016 ont été accompagnés par la DGESIP, permettant de rédiger divers vade-mecum diffusés auprès des services de formation continue.
 
@@ -1369,7 +1337,6 @@ Les données sont tirées d’une enquête INSEE auprès des ménages, l'enquêt
 Dans l’enquête emploi, l’échantillon de sortants ayant interrompu leurs études dans l’enseignement supérieur étant de faible dimension, il est nécessaire de regrouper trois années d’observation afin d’obtenir suffisamment d’individus. Les sortants de formation initiale sont définis comme les jeunes qui déclarent avoir interrompu pour la première fois leurs études l’année précédant celle de l’enquête. En conséquence, les sortants de l’année n ne sont disponibles qu’en mars n+1.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ainsi pour les sortants de l’année 2017 (moyenne des sortants 2016-2017-2018), on mobilise les enquêtes de 2017, 2018 et 2019, disponibles au premier semestre 2020.
 
@@ -1433,7 +1400,6 @@ La réussite au DUT en deux ans rapporte le nombre d’étudiants ayant obtenu u
 La dernière session disponible pour le RAP 2020 est celle de l’année 2019.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 45 -->
 
 Le champ du taux de réussite en licence en trois ans et quatre ans est constitué des universités françaises (y compris les CUFR et le grand établissement de Lorraine, la Nouvelle-Calédonie et la Polynésie française). L'Université de Dauphine est en revanche hors champ. Y sont retenus les étudiants entrant pour la première fois en première année de Licence à la rentrée universitaire n-4 (les étudiants ayant pris une inscription parallèle en CPGE ou en DUT sont exclus). La licence couvre la licence LMD et la licence professionnelle en troisième année et, pour les années plus anciennes, le DEUG, le DEUG IUP, et les anciennes licences
 
@@ -1478,7 +1444,6 @@ Limites et biais connus :
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 <!-- tableau id=p046-t120 pages=46 -->
 | unité 2011 2012 › Périodicité du suivi de la cohorte › Taux d’obtention de la Licence en 3 et 4 ans | unité 2011 2012 › 2008-2008-% 2011 2012 › % unité de mesure | unité 2011 2012 › 2008-2008-% 2011 2012 › 40,3 38,8 Réalisé Réalisé Réalisé Réalisé 2010 2011 2012 2013 | 2013 › 2009-2013 › 40,3 38,8 Réalisé Réalisé Réalisé Réalisé 2010 2011 2012 2013 | 2014 › 2010-2014 | 2014 › 2010-2014 › 39,8 Réalisé 2014 | 2015 › 2011-2015 | 2015 › 2011-2015 › 39,0 Réalisé 2015 | 2016 › 2012-2016 › 39,2 Réalisé 2016 | 2016 › 2012-2016 | 2017 › 2013-2017 › 39,6 Réalisé 2017 | 40,5 Réalisé 2018 | 2018 › 2014-2018 › 40,5 Réalisé 2018 | 2018 › 2014-2018 | 2019 › 2015-2019 › 42,2 Réalisé 2019 |
@@ -1521,7 +1486,6 @@ La loi n°2018-166 du 8 mars 2018 relative à l’orientation et à la réussi
 Le déploiement de Parcoursup marque ainsi le passage d’une logique de gestion des flux à une démarche d’accompagnement des futurs étudiants dans le choix de la poursuite d’études la plus adaptée à leur profil et à leur projet. En effet, la nouvelle application ne constitue pas seulement un outil d’affectation dans les formations post-baccalauréat, mais vise à permettre à chacun d’intégrer celle dans laquelle il a le plus de chances de réussite, au regard des attendus affichés par les responsables de ces formations et du regard porté par l’équipe pédagogique de la classe de terminale sur le parcours antérieur de l’élève et sur son projet de poursuite d’études. La mise en place de dispositifs d’accompagnement à l’université et la diversification des parcours prévue par l’arrêté du 30 juillet 2018 relatif au diplôme national de licence complète ce dispositif, qui articule orientation et formation.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 47 -->
 
 La réforme fixée par le cadre national des formations (CNF, arrêté modifié le 7 août 2018 fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master) prévue par la loi n°2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, place  les étudiants des cursus licences générale et professionnelle au cœur des dispositifs de formation au moyen de quatre leviers : une meilleure information préalable à l’entrée en formation et une orientation s’appuyant sur des étapes clés de formation depuis le baccalauréat jusqu’au diplôme de premier cycle, la réorganisation des parcours de formation favorisant une progressivité des apprentissages, la rénovation de la pédagogie et la préparation à l'insertion professionnelle, dans le cadre, notamment, du contrat pédagogique pour la réussite étudiante.
 
@@ -1534,7 +1498,6 @@ Les taux de réussite en DUT (sous-indicateur 2.2.2), bien qu’en progression s
 Concernant la réussite en licence (sous-indicateur 2.2.3), la part des licences obtenues en trois ans après une première inscription en L1 dans le total des licenciés a augmenté significativement en 2019 (42,2  % contre 39,6 % en 2017) confirmant une tendance haussière depuis 2012. Le renforcement de la politique d’orientation active ainsi que la mise en place de moyens spécifiques et en faveur des dispositifs d’encadrement pédagogique, de suivi plus personnalisé des étudiants (contrat de réussite pédagogique, directeurs des études) et des préparations aux réorientations dans des filières mieux adaptées devrait consolider encore cette tendance. La nouvelle organisation de la licence fondée sur le principe d’une spécialisation progressive mais aussi sur la personnalisation des parcours (arrêté du 30 juillet 2018) devrait renforcer la réussite en donnant le temps à l'étudiant de préciser son projet professionnel et en facilitant les réorientations sans redoublement. Enfin, les conventions liant les lycées accueillant des sections de l’enseignement supérieur et les universités, introduites par l’article L. 612-3 du code de l’éducation, doivent contribuer à la constitution de passerelles entre les différents parcours de formation disponibles dans une même académie.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Par ailleurs, la réussite au niveau master (sous-indicateur 2.2.4) a connu une nouvelle augmentation (58,2 % en 2019, 54,4 % en 2018 et 53,2 % en 2017). Cela est dû, en particulier, à la réforme du cycle master, qui garantit notamment à tout étudiant engagé dans le cursus d’accéder en master 2 sans repasser par un processus sélectif. Cette réforme introduite à la rentrée 2017 confirme le master comme diplôme de deuxième cycle de l’enseignement supérieur, en cohérence avec l’architecture européenne des diplômes.
 
@@ -1572,7 +1535,6 @@ La reconnaissance scientifique (quatrième sous-indicateur) est exprimée par l�
 L’indicateur est calculé à partir de la moyenne triennale glissante du nombre de publications et de citations : la valeur en année n est la moyenne des nombres de publications et de citations constatés en n, n-1 et n-2.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 49 -->
 
 Les indicateurs bibliométriques fournis pour le RAP2020 se basent sur l’actualisation de la base OST de 2020, dernière année de publication prise en compte 2019. L’OST a amélioré son système d’information sur les publications :
 
@@ -1617,7 +1579,6 @@ L’indicateur de la part des publications dans l’ensemble resserré sur la pr
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1656,7 +1617,6 @@ Les éléments suivants permettent également de mieux comprendre l’évolution
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 51 -->
 
 Commentaires techniques
 
@@ -1718,7 +1678,6 @@ Cet indicateur se calcule en faisant le rapport entre :
 - l'ensemble des ressources « recherche » des opérateurs du programme (y compris salaires et allocations) calculées à partir d'informations provenant d'une part de l'enquête sur les ressources globales des universités, d’autre part des autres enquêtes sur les dépenses et ressources de R&D.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Limites et biais connus :
 
@@ -1760,7 +1719,6 @@ Source des données :
 Données administratives recueillies via le Système d'information sur le suivi de l'étudiant (SISE) – MESRI – Sous-direction des systèmes d'information et des études statistiques – SD– SIES
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 53 -->
 
 Mode de calcul :
 
@@ -1822,7 +1780,6 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 <!-- tableau id=p054-t141 pages=54 -->
 - **Titre** : 2- Historique des données primaires – Effectifs et part des enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année  :
@@ -1880,7 +1837,6 @@ Pour le premier sous-indicateur, l'enquête est conduite au niveau des écoles d
 Pour le second sous-indicateur, le WoS est une base de données constituée à partir d’une large sélection de revues scientifiques (env. 21 000 dans le monde). Les revues sont incorporées dans la base à partir de critères tels que l’existence d’un processus de sélection des articles sur la base de rapport par des pairs et le nombre de citations reçues par la revue. Le WoS ne reflète donc pas la totalité de la production des opérateurs de recherche, notamment pour les publications de diffusion locale.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 55 -->
 
 Commentaire :
 
@@ -1925,7 +1881,6 @@ Taux de participation : on observe ici les participations de bénéficiaires ou
 Taux de coordination : on observe ici le nombre de projets sélectionnés et financés par le PCRI coordonnés par l’un des bénéficiaires opérateurs du programme. Le taux de coordination est calculé en divisant le nombre de projets retenus coordonnés par l’un des bénéficiaires opérateurs du programme par le nombre total de projets retenus. Le décompte est fait sur les projets sélectionnés des appels à propositions clos lors de l’année considérée, y compris les actions Marie Curie et les bourses du Conseil européen de la recherche. Le périmètre des programmes a été élargi à ces dernières dans un souci d’exhaustivité et de transparence. Le taux de coordination est calculé sur les projets «multi-bénéficiaires  », qui sont les projets à plusieurs participants qu’ils soient bénéficiaires ou tierce partie.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Les principaux opérateurs sont les établissements publics à caractère scientifique, culturel et professionnel (EPSCP) et certains établissements publics (établissements universitaires, écoles d’ingénieurs indépendantes sous tutelle du MESRI, les IEP, les ENS, les EFE, les observatoires de Paris et Nice).
 
@@ -1963,7 +1918,6 @@ Les réalisations 2020 font apparaître une légère baisse de la part des étud
 Ces faibles variations ne sont vraisemblablement que des fluctuations peu significatives d’une tendance de fond. La nouvelle stratégie "Bienvenue en France" était encore trop récente à la rentrée 2019 pour qu’une communication en amont ait pu véritablement être faite. La baisse continue du  nombre d’étudiants internationaux en master constitue une véritable préoccupation à laquelle la stratégie "Bienvenue en France" doit permettre de répondre dans les années à venir.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 57 -->
 
 L’attractivité internationale des établissements d’enseignement supérieur et de recherche est également appréhendée à travers la proportion d’étrangers dans les recrutements d’enseignants-chercheurs (indicateur 5.2). Le taux de réalisation de 2020 est sensiblement supérieur à celui de 2019 (+1,2 point) et à la prévision (+0,8 point) du fait d’une hausse du taux d’étrangers parmi les maîtres de conférences nouvellement recrutés (17,5 % en 2020 contre 16,2 % en 2019) et parmi les professeurs (11,9 % en 2020 contre 11,2 % en 2019).
 
@@ -1984,7 +1938,6 @@ Concernant l’indicateur 5.4, les résultats constatés depuis 2018, relatifs a
 Un rapport remis en février 2016 au Premier ministre par une mission conjointe conférence des grandes écoles-CGE, inspection générale de l'administration de l'éducation nationale et de la recherche - IGAENR et inspection générale des finances - IGF soulignait l’importance d’augmenter le nombre des candidatures françaises pour que la communauté française de recherche et d’innovation bénéficie pleinement de ce programme et du futur programme « Horizon Europe », et préconisait un éventail de mesures organisées autour de 3 axes : inciter, accompagner et influencer. Sur la base de ces conclusions, et à la suite d'un travail de concertation avec la communauté française de recherche et d’innovation, le MESRI pilote depuis octobre 2018 un plan d’action interministériel pour renforcer la participation française aux dispositifs de financements européens de recherche et d’innovation.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Associant le secrétariat général aux affaires européennes, des ministères, les régions, organismes, établissements, agences, et pôles de compétitivité, le plan d’action vise à enclencher une dynamique vertueuse de participation au programme cadre de recherche et d’innovation et à inciter davantage d’acteurs à participer au programme cadre, en optimisant l’accompagnement proposé aux déposants pendant toutes les étapes de préparation, de dépôt et de réalisation des projets, et en établissant une stratégie d’influence efficace vis-à-vis de la programmation. Dans le cadre de ce plan d’action, et à l’occasion du passage à Horizon Europe, le dispositif national d’accompagnement est en cours de réforme, afin de permettre une meilleure intégration entre les actions d’influence et les actions d’accompagnement, et améliorer l’offre de service du réseau des Points de Contact Nationaux (PCN) du programme.
 
@@ -2030,7 +1983,6 @@ Limites et biais :
 L’indicateur est très sensible aux effets de seuil, ce qui, en période de baisse tendancielle de la démographie étudiante, entraîne mécaniquement une évolution défavorable de la valeur de l’indicateur.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 59 -->
 
 La mention est complémentaire au domaine puisqu'elle précise celui-ci dans l'intitulé des diplômes qui figurent sur les arrêtés d'habilitation. L'observation porte donc sur l'agrégat domaine/mention. Il est à noter qu'à l’intérieur d'une mention l'enseignement des parcours est très souvent mutualisé ce qui permet une réduction des coûts. Le passage à la nouvelle nomenclature de mentions de master à partir de 2015 s’est accompagné de l’abandon des spécialités. Pour maintenir un affichage différencié, les anciennes mentions à multiples spécialités ont souvent été converties en plusieurs mentions de la nouvelle nomenclature. Le passage à la nouvelle nomenclature des masters a donc entraîné, de facto, l’augmentation du nombre de mentions, et, par conséquent, l’augmentation de la part de mentions à faible effectifs.
 
@@ -2082,7 +2034,6 @@ Sous-indicateur 1 : la fréquentation physique des bibliothèques est calculée 
 Sous-indicateur 2 : la consultation des ressources numériques est calculée comme le nombre d’unités vues ou téléchargées de la collection éditoriale (documentation acquise) + le nombre d’unités vues ou téléchargées de la documentation produite (collection numérisée + documentation pédagogique numérique + thèses, mémoires HDR, mémoires numériques + articles scientifiques) rapporté au nombre total d’usagers (nombre d’étudiants inscrits et enseignants-chercheurs des établissements couverts par l’enquête statistique sur les bibliothèques universitaires).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Les données sont obtenues par enquête annuelle par voie électronique (formulaires web) réalisée au premier semestre N+1 pour les informations de l’année N. L’enquête ESGBU sur l’activité 2020 est conduite entre le 15 février et le 14 mai 2021. Les indicateurs définitifs pour 2020 seront donc connus pour le PAP 2022 en juillet 2021.
 
@@ -2135,7 +2086,6 @@ Source des données :
 Mode de calcul :
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 61 -->
 
 Le premier sous-indicateur « taux d’occupation des locaux » est établi en deux étapes :
 
@@ -2172,7 +2122,6 @@ Dans le cadre du dialogue contractuel avec les équipes de direction des établi
 Ainsi, la part des mentions à faibles effectifs (inférieur à 50) en licence (sous-indicateur 6.1.1) poursuit en 2020 la tendance observée depuis 2018 et perd 3,4 points par rapport à 2019 (26,1 % en 2020 contre 29,5 % en 2019 et 30,8 % en 2018). Pour les mentions en master (sous-indicateur 6.1.2), la diminution envisagée des mentions à faibles effectifs ne s’est pas encore traduite dans les résultats constatés. Contrairement à toutes les années depuis 2015, l’année 2020 voit le nombre de mentions à faibles effectifs (inférieur à 30) diminuer avec la prise en compte de la cinquième et dernière vague d’établissements (vague D) ayant adopté la nouvelle nomenclature des masters (38,2 % en 2020 contre 43,4 % en 2019 et 41,0 % en 2018, pourcentages en hausse continue depuis 2014 où la part des mentions de master à faible effectif s’établissait à 27,6 %).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La rationalisation de l’offre de formation s’est concrétisée par la disparition des spécialités de master au profit de parcours types de formation. Avant la réforme de l’accréditation, on dénombrait 5 900 spécialités de master au sein d’environ 1 800 mentions. Contrairement à ce qui était attendu, la réforme a entraîné une augmentation du nombre de mentions. On en dénombre plus de 2 250 en 2020 (+25 %). En raison de la disparition des spécialités, la visibilité d’une formation est désormais portée par l’intitulé de la mention et les établissements ont souvent opté (dans la nomenclature) pour des intitulés de mention moins génériques qu’auparavant. Cette augmentation du nombre de mentions a un effet mécanique sur l’augmentation du nombre de mentions à faibles effectifs.
 
@@ -2193,12 +2142,10 @@ La baisse du taux d'occupation constatée en 2020 par rapport à la prévision e
 Le pourcentage de sites secondaires dont le nombre d'étudiants est inférieur à 1 000 (sous-indicateur 6.3.2) s'établit à 69,2 % en 2020 contre 68,6 % en 2019.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 63 -->
 
 Si chaque établissement détermine librement son offre territoriale de formation dans le cadre d’accréditations accordées par l’État, qui ne comportent pas la mention du site d’enseignement, les établissements sont incités par le ministère, notamment dans le cadre du dialogue contractuel, à la rationalisation de leurs implantations. À cet égard, les cahiers des charges des CPER 2015-2020 ont mis en avant les enjeux de mutualisation des équipements collectifs et de soutenabilité budgétaire de la stratégie patrimoniale, invitant les structures de coordination territoriale à porter des schémas directeurs immobiliers au niveau des sites. Dans le même sens, la mise en place du contrat de site à l’échelle académique voire inter-académique avec l’association à terme des collectivités territoriales doit conduire à mieux réguler cette situation grâce à la définition d’une stratégie de site partagée entre l’ensemble des acteurs.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2265,7 +2212,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2297,7 +2243,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p066-t136 pages=66 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -2357,7 +2302,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 67 -->
 
 <!-- tableau id=p067-t328 pages=67 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2391,7 +2335,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p068-t136 pages=68 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -2439,7 +2382,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 69 -->
 
 <!-- tableau id=p069-t136 pages=69 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -2477,7 +2419,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2507,7 +2448,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 71 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2550,7 +2490,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 La fongibilité asymétrique de 11,5 M€ réalisée en 2020 est technique et ne correspond pas à une baisse de la consommation des établissements : il s'agit de la traduction budgétaire du passage aux responsabilités et compétences élargies (RCE) de certains établissements au cours de l'année 2020, ce qui signifie que les consommations correspondantes en crédits et en emplois passent du titre 2 du programme 150 au hors titre 2.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p072-t136 pages=72 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -2601,7 +2540,6 @@ Trois arrêtés de reports de crédits 2019 sur 2020 ont été pris pour un mont
 - L’arrêté en date du 7 février 2020 a reporté 11,66 M€ en AE et 10,36 M€ en CP de crédits immobiliers correspondant à l’opération Campus de Nice, au campus hospitalo-universitaire Grand Paris-Nord ainsi qu’à d’autres crédits du programme relatifs à des marchés ou des dispositifs dont la mise en œuvre a été décalée.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 73 -->
 
 ### Loi de finances rectificative
 
@@ -2649,7 +2587,6 @@ Un montant de 644 352 € en AE a été annulé, pour l’année 2020, sur le 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### La mise en réserve initiale
 
@@ -2704,7 +2641,6 @@ La loi de finances rectificative n°2020-1473 du 30 novembre 2020 a annulé le s
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 75 -->
 
 <!-- tableau id=p075-t277 pages=75 -->
 - **Unité** : (en ETPT)
@@ -2742,7 +2678,6 @@ Il se décompose en:
 - 8 ETPT vers le programme 214 «Soutien de la politique de l’éducation nationale» de personnels de l’Inspection Générale des Bibliothèques (IGB) du programme 150 T2, à compter du 1er janvier 2020, au titre de la fusion en une inspection unique de l’inspection générale de l’éducation nationale (IGEN), l’inspection générale de l’administration de l’éducation nationale et de la recherche (IGAENR), l’inspection générale de la jeunesse et des sports (IGJS) et l’inspection générale de bibliothèques (IGB) ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La colonne "corrections techniques" se décompose en plusieurs mouvements au sein du programme 150, dont principalement des mouvements du T2 vers le HT2 pour -192 ETPT et -12,4 M€ (-9,3 M€ de HCAS) en raison de:
 
@@ -2784,7 +2719,6 @@ Cela signifie que les établissements non dissous, jusque-là gérés sur le T2 
 La rubrique "Autres" regroupe des entités rattachées à l'administration centrale du MESRI n'ayant pas la qualité d'opérateurs de l'État, comme le Haut-conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES), le bureau des longitudes, l'académie de médecine et l'institut de France.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 77 -->
 
 <!-- tableau id=p077-t136 pages=77 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2832,7 +2766,6 @@ Ces apprentis correspondent à ceux rémunérés sur l'administration centrale. 
 La baisse apparente des crédits de titre 2 en 2020 traduit principalement le passage de plusieurs établissements aux responsabilités et compétences élargies (RCE) en cours d'année 2020 : les consommations en emplois et crédits de ces établissements, précédemment réalisées sur le titre 2, se sont faites sur le hors titre 2 à hauteur de 12  M€ environ.  Historiquement, afin d’être effectués à un juste niveau, ces changements de périmètre sur le programme 150 sont pris en compte l'année suivante en PLF (PLF 2021 dans le cas présent). Cela explique en grande partie l'évolution constatée entre 2019 et 2020. A périmètre identique, l'exécution a augmenté en 2020.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p078-t114 pages=78 -->
 | En CP et en ETPT | LFI 2019 | Exec 2019 | LFI 2020 | Exec 2020 |
@@ -2883,7 +2816,6 @@ S'agissant de l'indemnisation du chômage, 23 ETP ont bénéficié d'allocations
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 79 -->
 
 La ligne « mesures de transferts et de périmètre » comptabilise notamment le transfert du T2 vers le HT2 des dépenses de masse salariale de l’ENS Chimie Lille et de ComUE au 1er janvier 2020 (accession aux RCE 2020).
 
@@ -2908,7 +2840,6 @@ Le GVT solde représente +1,09 % en pourcentage de la masse salariale (+2,47 %
 L'application du RIFSEEP et du protocole PPCR a eu un impact de 1,3 M€ en 2020.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2954,7 +2885,6 @@ La couverture des AE ouvertes sur cette génération de CPER a été soldée en 
 Le taux d’exécution du volet équipements scientifiques des CPER 2007-2013 est de 70,6 % à fin 2014 (98,1 M€ en AE et CP exécutés sur le programme 150 de 2007 à 2014).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 81 -->
 
 CONTRATS DE PLAN ÉTAT-RÉGIONS 2015-2020
 
@@ -2995,7 +2925,6 @@ Sur le programme 150, la consommation de CP État sur la période 2015 à 2020 s
 Ces montants correspondent aux crédits consommés hors fonds de concours.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -3035,7 +2964,6 @@ Le contrat de partenariat « formation-innovation » fait partie de l’Opéra
 - le site hospitalo-universitaire de Lille à Loos avec deux constructions : le Pôle Formation Santé (extension des locaux de formation de la Faculté de Médecine et création d’une bibliothèque centrale) et Eurasport (création de locaux pour une structure de recherche, développement, formation autour de l’activité physique adaptée) ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 83 -->
 
 - l’îlot Gare à Roubaix avec le Campus de la Distribution (regroupement de l’Institut du Marketing et du Management de la Distribution et des Langues Étrangères Appliquées - IMMD-LEA dans de nouveaux locaux permettant notamment l’abandon de bâtiments vétustes).
 
@@ -3044,7 +2972,6 @@ Le montant global de l’investissement s’est élevé à 53,2 M€ HT dont 12
 La mise à disposition des locaux, effectuée de façon échelonnée à partir de mi 2016, a impliqué le versement de redevances à partir de 2016. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 1,25 M€ en CP pour la part investissement et un montant de 1,77 M€ en AE et CP pour la part fonctionnement (0,82 M€) et frais financiers (0,95 M€).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p084-t126 pages=84 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -3085,7 +3012,6 @@ La mise à disposition des locaux a été échelonnée entre 2018 et 2019. Le ve
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 85 -->
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
 
@@ -3098,7 +3024,6 @@ Les AE mobilisées par l’État lors de la signature du contrat de 24 M€ cor
 La mise à disposition de locaux, intervenue entre mai et juin 2015, a impliqué le paiement de redevances à partir du 2e trimestre 2015. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 0,67 M€ en CP pour la part investissement et un montant de 0,93 M€ en AE et CP pour la part fonctionnement (0,04 M€) et frais financiers (0,89 M€).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p086-t126 pages=86 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -3137,7 +3062,6 @@ Le contrat de partenariat « UFR « Mathématiques-Informatique-Mécanique MI
 Le projet a permis le transfert de l’UFR MIM (Mathématiques - Informatique - Mécanique) et des 5 laboratoires (1 250 étudiants et 200 personnels) qui lui sont associés du campus du Saulcy vers le Technopôle de Metz dans deux bâtiments neufs, l’un de 9 973 m² pour MIM et l’autre de 3 561 m² pour le LEM3. L’État a participé à hauteur de
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 87 -->
 
 31,41 M€ au financement du coût global de l’investissement de 32,55 M€ HT. L’AE de 36,84 M€ ouverte en 2015 correspond à la participation du MESRI et au dédit. Les frais de procédure de 0,69 M€ ont été engagés et payés en 2014.
 
@@ -3174,7 +3098,6 @@ Le paiement des redevances a débuté en 2016, les locaux ayant été mis à dis
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
 
@@ -3206,7 +3129,6 @@ La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture
 Après une période de travaux lancée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 89 -->
 
 <!-- tableau id=p089-t126 pages=89 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -3246,7 +3168,6 @@ Toutes les opérations immobilières faisant l’objet de ces marchés de parten
 En 2020, le montant total des crédits versés par le MESRI pour les douze marchés de partenariat cités ci-dessus a représenté un montant total de 20,78 M€ en CP au titre de la part investissement et un total de 29,86 M€ en AE et CP pour la part fonctionnement (10,96 M€) et financement (18,90 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p090-t126 pages=90 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -3285,7 +3206,6 @@ Le contrat de partenariat de Sorbonne Université (ex Paris 4) est un « PPP hi
 Le projet de reconstruction du site Sorbonne-Clignancourt situé rue Francis de Croisset dans le 18 ème arrondissement de Paris a permis de porter les conditions d’enseignement de ce site au meilleur standard de qualité. Il a consisté en la démolition des bâtiments existants et la construction en deux phases d’un nouveau bâtiment de 21  000 m² qui abrite
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 91 -->
 
 8 amphithéâtres (dont un de 500 places), une bibliothèque de 4 500 m², un ensemble sportif de 1 500 m², un important pôle de musicologie et une cafétéria. Le coût d’investissement s’est élevé à 61,3 M€ dont 3,2 M€ de surcoût lié à la dépollution des sols et 4,5 M€ de premier équipement (hors crédits CPER de 12 M€).
 
@@ -3313,7 +3233,6 @@ L’AE de 202 M€ mise en place au moment de la signature du contrat correspon
 Le paiement de redevances a débuté en 2015 avec la mise à disposition de la première phase de travaux. En 2020, le MESRI a versé, au titre de sa participation au financement des redevances, un montant de 5,81 M€ en CP pour la part investissement et un montant de 7,18 M€ en AE et CP pour la part fonctionnement (1,217 M€) et frais financiers (5,97 M€) ainsi que 0,3 M€ en crédits d’ingénierie (études du refinancement du PPP).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p092-t126 pages=92 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -3352,7 +3271,6 @@ La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement de
 Le contrat de partenariat du campus numérique de l’université européenne de Bretagne a été signé le 25  novembre 2013 avec la société Breizh Connect avec un volet numérique d’une durée d’exploitation de 10  ans et un volet immobilier d’une durée d’exploitation de 25 ans. Il est porté depuis le 1er janvier 2020 par le GIP numérique de Bretagne en raison de la dissolution de la COMUE.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 93 -->
 
 Le projet UEB C@mpus a permis le partage entre tous les établissements bretons de ressources destinées à l’enseignement et à la recherche au moyen d’un ensemble d’équipements numériques installés pour partie sur des sites existants et pour partie dans les quatre nouveaux bâtiments construits dans le cadre du contrat.
 
@@ -3361,7 +3279,6 @@ L’État a financé sur le programme 150 uniquement le volet immobilier du cont
 Le premier versement de redevances est intervenu en 2015 à la mise à disposition des locaux. En 2020, la participation du MESRI au financement des redevances a représenté un montant de 0,98 M€ en CP pour la part investissement et un montant de 1,63 M€ en AE et CP pour la part fonctionnement (0,6 M€) et frais financiers (1,03 M€).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p094-t126 pages=94 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -3375,7 +3292,6 @@ Le premier versement de redevances est intervenu en 2015 à la mise à dispositi
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 95 -->
 
 <!-- tableau id=p095-t157 pages=95 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3416,7 +3332,6 @@ Le montant des restes à payer au 31/12/2020 est fixé à 1 062,84 M€. Ces r
 - 648,78 M€ au titre des marchés de partenariat (PPP) y compris ceux de l’opération Campus financés sur crédits budgétaires,
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 23,26 M€ au titre des opérations « campus prometteurs et innovants » réalisées sous maîtrise d’ouvrage publique (MOP),
 
@@ -3427,7 +3342,6 @@ Le montant des restes à payer au 31/12/2020 est fixé à 1 062,84 M€. Ces r
 - 4,00 M€ représentant le besoin en couverture en CP des AE mises en place auprès de l’établissement public d’aménagement universitaire de la région Île-de-France (EPAURIF) pour la rénovation du campus de Jussieu.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 97 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3469,7 +3383,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Les crédits versés au titre des subventions pour charges de service public pour l’action 01 « Formation initiale et continue du baccalauréat à la licence » s’élèvent à 3 360,2 M€ en autorisations d’engagement et en crédits de paiement. Le réalisé est globalement très proche de la prévision faite en LFI 2020 et en augmentation de 135,4 M€ par rapport à l’exécution 2019.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ils comprennent notamment les moyens alloués aux établissements d’enseignement supérieur au titre :
 
@@ -3524,7 +3437,6 @@ DÉPENSES D’INTERVENTION
 0,02 M€ ont été versés au GIP ESPRIT et 0,1 M€ à l’agence universitaire de la francophonie (AUF) pour le financement du campus connecté d’urgence au Liban.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 99 -->
 
 ### ACTION
 
@@ -3570,7 +3482,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Les crédits versés au titre des subventions pour charges de service public de l’action 02 « Formation initiale et continue de niveau master » s’élèvent à 2 414,3 M€ en autorisations d’engagement et en crédits de paiement. Le réalisé est globalement très proche de la prévision faite en LFI et de l’exécution 2019.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits se décomposent en :
 
@@ -3617,7 +3528,6 @@ DÉPENSES D'INTERVENTION
 1,7 M€ ont été alloués à l’École des hautes études en santé publique (EHESP) pour sa dotation de fonctionnement.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 101 -->
 
 ### ACTION
 
@@ -3666,7 +3576,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 0,009 M€ pour les opérateurs de l’État (autre programme chef de file).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - crédits de fonctionnement récurrent (32,6 M€) mobilisés pour le financement du fonctionnement des établissements :
 
@@ -3712,7 +3621,6 @@ DEPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 103 -->
 
 DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -3745,7 +3653,6 @@ Les crédits exécutés en 2020 (81,7 M€ en AE et en CP soit le niveau de l'e
 - 68,4 M€ versés aux 64 associations non lucratives de gestion des établissements d'enseignement supérieur privé d'intérêt général (4 nouvelles associations depuis le RAP 2019 : CFJ, ESA, ELISA Aerospace, IFM), au titre des 59 établissements ayant obtenu la qualification d’EESPIG qu’elles gèrent. L’École internationale des sciences du traitement de l’information (EISTI) est sortie du périmètre des EESPIG en intégrant l’établissement public expérimental CY Cergy Paris Université. La subvention affectée (1,3 M€) est désormais imputée sur la subvention pour charges de service public relevant d’autres actions du programme ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 13,3 M€ au bénéfice de 4 associations (FORMIRIS, ADAAE, ISLRF et Campus FSJU, ex NEHER) qui assurent la formation des enseignants et la mise en place des masters destinés aux métiers de l’enseignement. En application de l’article L. 914-1 du code de l’éducation, la formation des enseignants de l’enseignement privé est ainsi financée par l’État aux mêmes niveaux et dans les mêmes limites que celle des enseignants de l’enseignement public, dans le cadre de conventions passées avec les organismes de formation. Ces conventions ont été signées en 2014, le montant de la subvention étant fixé chaque année par voie d’avenant assorti d’une annexe financière. Dans ce cadre sont pris en compte, au titre de la formation initiale, les effectifs étudiants inscrits dans les masters destinés aux métiers de l’enseignement. La subvention accordée à l’association FORMIRIS tient compte également de la rémunération des tuteurs et des stagiaires bénéficiant d’un contrat ou d’un agrément provisoire.
 
@@ -3779,7 +3686,6 @@ NB : le tableau comporte des différences par rapport aux données du RAP 2019,
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 105 -->
 
 DÉPENSE DE FONCTIONNEMENT COURANT
 
@@ -3812,7 +3718,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 8,9 M€ (8,3 %) financent le fonctionnement des « autres opérateurs d’enseignement supérieur et de recherche » dont : 2,6 M€ pour l’Institut national d’histoire de l’art (INHA), 1,9 M€ pour l’École nationale supérieur des sciences de l’information et des bibliothèques (ENSSIB), 1,5 M€ pour l’École nationale des chartes, 0,9 M€ sont versés au titre du fonctionnement des écoles normales supérieures (ENS), 0,7 M€ pour le Muséum national d’histoire naturelle (MNHN), 0,5 M€ pour les instituts d’études politiques (IEP) incluant 0,4 M€ pour la fondation nationale des sciences politiques (FNSP) et 0,5 M€ pour l’Université Paris Dauphine-PSL. Les 0,3 M€ restants sont octroyés à l’École pratique des hautes études (EPHE), la Maison des sciences de l’Homme (MSH), l’École des hautes études en sciences Sociales (EHESS), au Conservatoire national des arts et métiers (CNAM), au Collège de France et à l’École nationale supérieure des arts et techniques du théâtre (ENSATT) ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 1,5 M€ (1,4 %) participent au fonctionnement des écoles et formations d’ingénieurs.
 
@@ -3829,7 +3734,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 1,55 M€ au titre du plan « bibliothèques ouvertes + » : dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé en 2016 afin d’augmenter les plages d’ouverture des bibliothèques universitaires et d’améliorer la qualité des services à destination des étudiants. Un effort particulier a été recherché pour développer l’ouverture en semaine de 19 à 22 heures, le samedi et le dimanche après-midi, ainsi que l’accès pendant les périodes de révision des examens, en incitant la recherche de synergies entre établissements. Les moyens liés à la première vague ont été pérennisés et une deuxième vague a débuté en 2020 ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 107 -->
 
 - 1,75 M€ au titre du soutien aux bibliothèques interuniversitaires (BIU) : depuis le transfert des compétences et des moyens aux universités, les moyens des BIU, qui fédèrent d’importantes collections au profit de publics nombreux, n’ont pas évolué : les universités partenaires, dans un contexte contraint, ont surtout privilégié les établissements relevant de leur stricte compétence. Le ministère a souhaité faire un effort particulier pour mettre à niveau ces établissements afin d’améliorer les capacités et la qualité d’accueil en Île-de-France, région où les tensions sont particulièrement fortes en la matière. Sont inclus à ce titre les frais de fonctionnement liés à l’extension des nouvelles salles de la bibliothèque Sainte-Barbe ;
 
@@ -3878,7 +3782,6 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3925,7 +3828,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 0,005 M€ à Universcience au titre de l’accord France-Canada.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 109 -->
 
 Les crédits de masse salariale, de fonctionnement récurrent et d’accompagnement énoncés ci-dessus permettent notamment de contribuer au financement des musées scientifiques nationaux relevant du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI) :
 
@@ -3962,7 +3864,6 @@ DÉPENSES D’OPERATIONS FINANCIERES
 Une dotation en fonds propres de 0,26 M€ a été versée à l'établissement public du musée du quai Branly Jacques Chirac (EPMQBJC) au titre des acquisitions 2020.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -4000,7 +3901,6 @@ Une dotation en fonds propres de 0,26 M€ a été versée à l'établissement 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 111 -->
 
 <!-- tableau id=p111-t140 pages=111 -->
 - **Titre** : VENTILATION DE LA DÉPENSE IMMOBILIÈRE
@@ -4040,7 +3940,6 @@ Au cours de l’exécution de la dépense, des crédits peuvent également être
 La consommation des crédits disponibles en gestion 2020 en crédits de paiement (ouverts en LFI 2020, par reports ou par rattachements de fonds de concours) pour le financement d’opérations de construction et restructuration a été inférieure à la prévision en raison essentiellement de la crise sanitaire. En effet, celle-ci a provoqué des retards dans l’exécution des projets immobiliers en cours, notamment en raison de chantiers arrêtés pendant 2 à 3 mois ou de travaux menés à un rythme ralenti par les mesures de distanciation sociale prises dans le domaine du BTP.  Ces retards ont eu pour impact de décaler le besoin en paiement sur 2021.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La crise sanitaire a aussi pour conséquence une augmentation du volume des AE affectées non engagées à reporter sur 2021. La situation générée par la crise a conduit à différer le démarrage de plusieurs chantiers ou l’engagement de marchés travaux concernant des opérations d’ampleur inscrites dans le CPER 2015-2020 et menées en maîtrise d’ouvrage État (2ème tranche du site Hoche à Nîmes, 2ème  tranche de construction de l’institut du Littoral de l’université de La Rochelle, mise en sécurité de la Sorbonne à Paris,  regroupement de l’Ecole nationale supérieur maritime avec l’Ecole centrale de Nantes, restructuration du site Pasteur de l’université d’Avignon, réhabilitation de deux bâtiments de l’Ecole centrale de Marseille …).
 
@@ -4065,7 +3964,6 @@ Les crédits CPER, exécutés au niveau local sur des BOP académiques, ont ét�
 - sur le titre 6 : 11,50 M€ en AE et 4,50 M€ en CP : ces dépenses correspondent au financement d’opérations :
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 113 -->
 
 - sous maîtrise d’ouvrage assurée par une collectivité territoriale dans les académies de Besançon (Eco-Campus à Belfort et Grande bibliothèque à Besançon- université de Franche-Comté, Learning center - ENSMM), d’Orléans-Tours (création du campus de la Madeleine - université d’Orléans), Rennes (INSEAC à Guingamp) et Reims (nouveau siège de l’URCA) ;
 
@@ -4096,7 +3994,6 @@ Les crédits alloués pour les constructions hors CPER (hors PPP, campus budgét
 - à des frais de contentieux financés hors CPER pour Toulouse (0,42 M€ en AE et CP) ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - à des frais liés au foncier (notaires …) pour l’académie d’Amiens ;
 
@@ -4129,7 +4026,6 @@ En 2020, la consommation au titre du CHUNGP s’élève à 8,76 M€ en AE et 0
 - 8,40 M€ en AE et 0,60 M€ en CP de crédits d’investissement au titre des acquisitions foncières.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 115 -->
 
 OPÉRATIONS RÉALISÉES EN CONTRAT DE PARTENARIAT PUBLIC-PRIVÉ (PPP) ET CAMPUS FINANCEES SUR CREDITS BUDGETAIRES (PPP et MOP) : 48,64 M€ en AE et 59,76 M€ en CP (44,65 M€ en AE et 70,99 M€ en CP en 2019)
 
@@ -4170,7 +4066,6 @@ Ces crédits d’un montant de 413,12 M€ en AE et CP (soit le même niveau qu
 - 7,7 % pour des établissements « autres opérateurs d’enseignement supérieur et de recherche ».
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### III – MAINTENANCE ET LOGISTIQUE IMMOBILIERE (431,29 M€ en AE et en CP)
 
@@ -4209,7 +4104,6 @@ En 2020, l’établissement a continué à accompagner les opérations immobili�
 - la réhabilitation du site principal de l’université Paris-Dauphine dont la notification du marché a été reportée en 2021, la consultation ayant été décalée du fait de la pandémie.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 117 -->
 
 D’autres opérations ont pu se poursuivre sans remise en cause des plannings. C’est le cas notamment des opérations suivantes :
 
@@ -4238,7 +4132,6 @@ Depuis 2019, l’enveloppe destinée à la mise en sécurité permet d’accompa
 Des crédits de mise en sécurité ont également été versés en dotation en fonds propres à hauteur de 0,7  M€ en AE et CP à la Chancellerie de Toulouse – Service de gestion et d’exploitation (SGE) pour participer au financement de travaux de mise en conformité des installations techniques du campus de Rangueil dont le SGE assure l’entretien.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### V - DÉVOLUTION DU PATRIMOINE : 21,94 M€ en AE et en CP
 
@@ -4288,7 +4181,6 @@ Trois universités (Clermont 1, Poitiers et Toulouse 1) ont signé au cours de 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 119 -->
 
 DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -4341,7 +4233,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 0,4 M€ pour les opérateurs de l’État (autre programme chef de file).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### - crédits de fonctionnement (186,3 M€ en 2020 pour 193,9 M€ en 2019) dont :
 
@@ -4376,7 +4267,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 1,3 M€ de financement de la compensation apprentissage 2019 et 2020 ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 121 -->
 
 - 0,7 M€ pour l’organisation des concours destinés aux personnels ingénieurs et personnels techniques et administratifs de recherche et de formation (ITARF) au sein des opérateurs du programme, ainsi que l’organisation des concours d’agrégation (droit privé, droit public, histoire du droit, sciences économiques et sciences de gestion) ;
 
@@ -4423,7 +4313,6 @@ DÉPENSES D’INTERVENTION
 3,9 M€ concernent la participation financière de l’État au budget du Grand Équipement National de Calcul Intensif (GENCI).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Transferts aux autres collectivités
 
@@ -4465,7 +4354,6 @@ DÉPENSES D’OPERATIONS FINANCIERES
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 123 -->
 
 DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -4512,7 +4400,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 0,3 M€ à l’UT Compiègne pour le financement du GIS S.mart.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Au titre de l’institut universitaire de France, la consommation imputée en SCSP s’est ainsi élevée à 5 M€ de masse salariale pour le versement des crédits scientifiques des membres de l’IUF et 8,2 M€ de fonctionnement au titre des compensations PEDR (prime d’encadrement doctoral et de recherche) et des décharges d’enseignement, soit une consommation de 13,2 M€ en AE et en CP sur l’action 17, à laquelle s’ajoute 0,1 M€ sur l’action 15 au titre du fonctionnement courant de l’IUF.
 
@@ -4527,7 +4414,6 @@ DEPENSES D’INTERVENTION
 0,011 M€ ont été versés à l’école des hautes études en santé publique (l’EHESP) pour la prolongation des contrats doctoraux, ATER et post-doctoraux dans le cadre de la crise sanitaire 2020.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 125 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -4597,7 +4483,6 @@ DEPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p126-t502 pages=126-127 -->
 | Opérateurs financé (Programme chef de file) Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
@@ -4637,7 +4522,6 @@ DEPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 127 -->
 
 Les éléments d’exécution figurant dans le tableau ci-dessus proviennent des bases de données internes de la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP) fournissant les données individuelles par établissement qui sont regroupées par catégorie d’opérateurs. Les données figurant dans le premier tableau, « Récapitulation des crédits alloués aux opérateurs de l’État », proviennent du progiciel de l’État, Chorus, après regroupement automatisé des données individuelles de chaque établissement par catégorie d’opérateur en utilisant le numéro SIREN. Les écarts constatés entre ces deux tableaux peuvent résulter de cette automatisation qui peut conduire à ne pas prendre en compte, par exemple, les différents changements de périmètre opérés sur chaque catégorie d’opérateurs du  programme 150 (fusions d’établissements, création d’établissements expérimentaux, avec le cas échéant des établissements composantes conservant leur personnalité morale, …).
 
@@ -4648,7 +4532,6 @@ Les éléments d’exécution figurant dans le tableau ci-dessus proviennent des
 En 2020, l'ensemble des opérateurs de l’État bénéficiant de financements de la part du programme 150 (incluant les opérateurs sous tutelle du P150, ainsi que les opérateurs rattachés à un programme tiers mais recevant des subventions de la part du P150) ont reçu un montant total de crédits de 12 830 M€ en AE et 12 880 M€ en CP, dont 12 841 M€ en AE et en CP au titre des subventions pour charges de service public (SCSP), -14 M€ en AE et 36 M€ en CP au titre des dotations en fonds propres et 2,2 M€ en AE et en CP de crédits de transferts.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Pour les opérateurs rattachés au programme 150, le montant total du financement par ce programme est de 12 796 M€ en AE et 12 846 M€ en CP répartis comme suit :
 
@@ -4683,7 +4566,6 @@ Les données des comptes financiers 2020 des opérateurs du programme 150 qui fi
 Par ailleurs, des écarts peuvent apparaître entre le montant total des dotations de l’État présenté dans les tableaux de financement de l’État et le montant des dotations inscrit au compte de résultat des établissements. Ces écarts peuvent résulter des procédures et des méthodes qui sont retenues par les établissements pour l'enregistrement de certaines opérations dans leur comptabilité (rattachement définitif aux exercices comptables de certains produits et charges). Ils s'expliquent également par une origine différenciée des sources d'information avec, d'une part, les montants de SCSP, de dotations en fonds propres et de transferts des tableaux de financement de l’État qui proviennent de données automatiquement intégrées par l'outil Tango à partir d'extractions du progiciel de l'État (Chorus), d'autre part, le montant des subventions de l’État inscrit au compte de résultat des établissements qui est fourni par l'enquête PAP-RAP.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 129 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4742,7 +4624,6 @@ Le solde des transferts T2/T3 (186) correspond au solde des transferts entrants 
 Au titre des transferts entrants :
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 623 ETPT vers la catégorie des universités et assimilés au titre des dissolutions de ComUE et de l’accession de la ComUE PSL aux RCE intervenues au 1er janvier 2020, dont 115 ETPT en provenance du titre 2 ;
 
@@ -4789,7 +4670,6 @@ Plusieurs facteurs cumulatifs peuvent expliquer la sous-consommation du plafond 
 Les consommations d’emplois « hors plafond État » enregistrent en 2020 une baisse de 3 % (- 726 ETPT).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 131 -->
 
 <!-- tableau id=p131-t168 pages=131 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -4806,7 +4686,6 @@ Les consommations d’emplois « hors plafond État » enregistrent en 2020 une 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -4899,7 +4778,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 ### Précisions méthodologiques relatives au tableau des établissements RCE :
 
@@ -5073,7 +4951,6 @@ Il s'agit du total des plafonds d'emplois notifiés aux établissements RCE à l
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 Les données dans le tableau ci-dessus sont issus d’une extraction du progiciel de l’État Chorus regroupant de manière automatisée les données relative à chaque catégorie d’opérateurs en corrigeant les erreurs de regroupement.
 
@@ -5089,7 +4966,6 @@ Sur la base du suivi interne de la direction générale de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 139 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5139,7 +5015,6 @@ Il convient de rappeler que ces données sont obtenues sur la base d’enquêtes
 Au titre de l’année 2020, la catégorie Universités et assimilés présenterait un résultat positif de 285 M€, une capacité d’autofinancement de 559 M€ et une augmentation du fonds de roulement de 209 M€. L’exécution 2020 présente donc une évolution positive du résultat par rapport aux prévisions du budget initial de +255 M€. Le montant du solde positif est supérieur à la prévision notamment en raison d’une diminution des charges (-2 311  M€) supérieure à celle des produits (-2 055 M €).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 Les produits de fonctionnement  s’établissent à 13 225 M€ (soit 86 % du BI 2020). Les principaux écarts sur les produits constatés au regard des prévisions du BI portent notamment sur la SCSP (-1 069 M€) surévaluée par rapport aux sous-jacents du projet de loi de finances initiale, les autres subventions (-684 M€) et les autres produits (-314 M€).
 
@@ -5172,7 +5047,6 @@ La différence entre les ressources et les emplois permet de mettre en évidence
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 141 -->
 
 <!-- tableau id=p141-t130 pages=141 -->
 - **Unité** : (en milliers d'euros)
@@ -5243,7 +5117,6 @@ La différence entre les ressources et les emplois permet de mettre en évidence
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p142-t450 pages=142 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5283,7 +5156,6 @@ La différence entre les ressources et les emplois permet de mettre en évidence
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 143 -->
 
 Le solde budgétaire des universités et assimilés est excédentaire de 171 M€.
 
@@ -5322,7 +5194,6 @@ Cet abondement profite à la trésorerie fléchée pour 154 M€ (43 %) et la 
 L’augmentation mesurée en ETPT des consommations d’emplois sous plafond État dans les universités (+ 904 ETPT) découle principalement de la mise en œuvre des dispositifs de la loi ORE dans un contexte de fort dynamisme de la démographie étudiante et du transfert d’emplois en provenance de ComUE dissoutes.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 ### ECOLES ET FORMATIONS D'INGÉNIEURS
 
@@ -5371,7 +5242,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 145 -->
 
 <!-- tableau id=p145-t237 pages=145-146 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5445,7 +5315,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 Les données dans le tableau ci-dessus sont issus d’une extraction du progiciel de l’État Chorus regroupant de manière automatisée les données relative à chaque catégorie d’opérateurs en corrigeant les erreurs de regroupement.
 
@@ -5461,7 +5330,6 @@ Sur la base du suivi interne de la direction générale de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 147 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5513,7 +5381,6 @@ L’exécution 2020 présente une évolution positive du résultat par rapport a
 Les produits de fonctionnement s’établissent à 961 M€ (soit 82 % du budget initial 2020). La diminution constatée au regard du budget initial 2020 (-202 M€) s’explique notamment par un encaissement moindre que prévu de la SCSP
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 (-99 M€), des autres produits (‍-82 M€) et les autres subventions (-27 M€), seule la fiscalité affectée a augmenté par rapport à la prévision 2020 (+5  M€)
 
@@ -5568,7 +5435,6 @@ La différence entre les ressources et les emplois permet de mettre en évidence
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 149 -->
 
 <!-- tableau id=p149-t163 pages=149 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -5617,7 +5483,6 @@ La différence entre les ressources et les emplois permet de mettre en évidence
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p150-t163 pages=150 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5669,7 +5534,6 @@ Cette augmentation s’explique par la somme des opérations budgétaires (solde
 L’abondement de trésorerie de 36 M€ s’explique très majoritairement par un solde budgétaire excédentaire (31 M€) . Cet abondement profite à la trésorerie fléchée pour 12 M€.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 151 -->
 
 <!-- tableau id=p151-t174 pages=151 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5706,7 +5570,6 @@ Les données d'exécution budgétaire et financière pour l'année 2020, qui son
 Concernant les subventions notifiées aux établissements RCE, il convient de se référer en priorité au tableau infra (qui n'inclue toutefois pas les subventions versées aux établissements non RCE) ainsi qu'au tableau "Financement de l'État".
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 ### Subventions notifiées en 2020 pour les établissements RCE de la catégorie « Autres opérateurs d'enseignement supérieur et de recherche »
 
@@ -5854,7 +5717,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 155 -->
 
 Les données dans le tableau ci-dessus sont issus d’une extraction du progiciel de l’État Chorus regroupant de manière automatisée les données relative à chaque catégorie d’opérateurs en corrigeant les erreurs de regroupement.
 
@@ -5870,7 +5732,6 @@ Sur la base du suivi interne de la direction générale de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5922,7 +5783,6 @@ L’exécution 2020 présente une évolution positive du résultat de l’ordre 
 Le total des produits de fonctionnement s’établit à 1 258 M€. Le taux d’exécution des recettes est de 93 %. La diminution constatée par rapport au budget initial (-87 M€) s’explique principalement par une baisse des revenus d'activités et autres produits (-95 M€) et des autres subventions (-15 M€) que ne compensent pas complètement la hausse de la SCSP et de la fiscalité affectée en cours de gestion.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 157 -->
 
 Le total des charges de fonctionnement s’établit à 1 226 M€. Le taux d’exécution par rapport au budget initial est de 91 %, principalement car les dépenses de personnel et de fonctionnement se sont avérés moins élevés que prévus (respectivement -37 M€ et -85 M€ par rapport au budget initial).
 
@@ -5973,7 +5833,6 @@ Le total des dépenses d’investissement (total des emplois) s’établit à 14
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p158-t142 pages=158 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6020,7 +5879,6 @@ Le total des dépenses d’investissement (total des emplois) s’établit à 14
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 159 -->
 
 <!-- tableau id=p159-t142 pages=159 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6068,7 +5926,6 @@ Les dépenses en crédits de paiement s’élèvent à 1 240 M€ en CP, compos
 Le tableau de l’équilibre financier présente un abondement de trésorerie de 52 M€ pour la catégorie des AOESR.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p160-t161 pages=160 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6105,7 +5962,6 @@ Les données d'exécution budgétaire et financière pour l'année 2020, qui son
 Concernant les subventions notifiées aux établissements, il convient de se référer en priorité au tableau   "Financement de l'État".
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 161 -->
 
 <!-- tableau id=p161-t176 pages=161 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6146,7 +6002,6 @@ Concernant les subventions notifiées aux établissements, il convient de se ré
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6198,7 +6053,6 @@ Les produits de fonctionnement s'établissent à 426 M€. Le taux d'exécution
 Le total des charges de fonctionnement s'établit à près de 427 M€. Le taux d'exécution est de 90 % par rapport au budget initial.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 163 -->
 
 Le total des ressources permettant de financer les investissements s'élève à 74 M€, en hausse de +66 M€ par rapport au budget initial. Cette augmentation est principalement due à la hausse du financement de l’actif par l’État (+62 M€ par rapport au BI).
 
@@ -6271,7 +6125,6 @@ Les dépenses d'investissement (total des emplois), s'établissent à 84 M€. 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p164-t377 pages=164 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6313,7 +6166,6 @@ Les dépenses d'investissement (total des emplois), s'établissent à 84 M€. 
 Le solde budgétaire des opérateurs de soutien à l’enseignement supérieur et à la recherche est excédentaire de 46 M€.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 165 -->
 
 Les recettes s’élèvent à 476 M€, composées de 121 M€ de recettes globalisées (25 %) et 355 M€ de recettes fléchées (75 %), soit des recettes qui vont faire l’objet d’une justification de l’utilisation des fonds (notamment pour les conventions). Les autres financements publics (fléchés) représentent la source de recette majoritaire avec 298 M€ (62,6 %). Les recettes propres (fléchées et non fléchées) représentent 15,6 % des recettes soit 75 M€.
 
@@ -6356,7 +6208,6 @@ L’activité immobilière de l’année 2020 a notamment été impactée par
 - le lancement du plan de relance avec l’accompagnement des universités pour la candidature de projets aux programme de rénovation énergétique au plan.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p166-t150 pages=166 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6399,7 +6250,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 167 -->
 
 <!-- tableau id=p167-t142 pages=167 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6459,7 +6309,6 @@ Au titre de l'année 2020, l’EPAURIF affiche un résultat positif de près de 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p168-t142 pages=168 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6519,7 +6368,6 @@ Au terme de l’exercice 2020, la situation patrimoniale de l’établissement c
 - sur les opérations immobilières, notamment en compte de tiers, le retard pris par les opérations du fait de la crise sanitaire a réduit les besoins pour les travaux de 143 M€ (BI) à 69 M€ (CF) soit -74 M€ alors que les financements ne diminuaient parallèlement que 27 M€ en passant de 98 M€ à 71 M€.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 169 -->
 
 Le résultat de l’exercice est donc, cette année encore, en excédent (+0,32 M€), la capacité d’autofinancement est en hausse de 0,36 M€ et le fonds de roulement a progressé de 0,29 M€ pour atteindre au 31 décembre 2,9 M€. La trésorerie (pour l'essentiel gérée en comptes de tiers) s'élève à 75,67 M€ (dont 1,75 M€ pour couvrir les besoins propres de l’établissement).
 
@@ -6557,7 +6405,6 @@ Les données d'exécution budgétaire et financière pour l'année 2020, qui son
 Concernant les subventions notifiées aux établissements RCE, il convient de se référer en priorité au tableau infra (qui n'inclue toutefois pas les subventions versées aux établissements non RCE) ainsi qu'au tableau "Financement de l'État".
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 ### Subventions notifiées en 2020 pour les établissements RCE de la catégorie « Communautés d'universités et établissements »
 
@@ -6617,7 +6464,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 171 -->
 
 Les données dans le tableau ci-dessus sont issus d’une extraction du progiciel de l’État Chorus regroupant de manière automatisée les données relative à chaque catégorie d’opérateurs en corrigeant les erreurs de regroupement.
 
@@ -6633,7 +6479,6 @@ Sur la base du suivi interne de la direction générale de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6687,7 +6532,6 @@ Le total des charges de fonctionnement s'établit à 133 M€. Le taux d'exécu
 Le total des ressources permettant de financer les investissements s'élève à 92 M€.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 173 -->
 
 Les total des emplois, comprenant les dépenses d'investissements, s'établit à 72 M€. Le fonds de roulement augmente de 20 M€ alors que la prévision initiale prévoyait une diminution du fonds de roulement de 5 M€.
 
@@ -6778,10 +6622,8 @@ Les total des emplois, comprenant les dépenses d'investissements, s'établit à
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2020 -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 175 -->
 
 <!-- tableau id=p175-t152 pages=175 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6851,7 +6693,6 @@ Les consommations d’emplois ont été réduites de moitié en 2020 en raison d
 ## VIE ÉTUDIANTE
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie étudiante Programme n° 231 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6888,7 +6729,6 @@ Avant même le début de la crise sanitaire, des mesures ont constitué une prem
 - la mise en place par le MESRI et le CNOUS d’un numéro national d'appel (0 806 000 278) qui est actif depuis le 10 janvier 2020, du lundi au vendredi, de 9h à 17h. Ce numéro est principalement destiné aux étudiants qui rencontrent des difficultés financières graves et qui souhaitent s'informer sur les aides d'urgence et les démarches à effectuer pour en faire la demande.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 231 Vie étudiante 179 -->
 
 ### Mesures exceptionnelles mises en œuvre dès le début de la crise sanitaire et pendant l’année universitaire 2019-2020
 
@@ -6915,7 +6755,6 @@ Enfin, le Premier ministre a annoncé le 18 octobre 2020 le versement d’une ai
 Les bourses d'enseignement supérieur sur critères sociaux (BCS) constituent le principal soutien financier aux étudiants confrontés à des difficultés matérielles. Leur versement réduit la nécessité de travailler concurremment aux études et favorise la poursuite des études supérieures et leur réussite. Depuis 2007, plusieurs mesures réformant le dispositif des bourses sur critères sociaux ont permis d’accroître dans des proportions importantes le soutien financier apporté aux étudiants aux revenus les plus modestes et d'élargir la bourse d'enseignement supérieur à la classe moyenne. A la suite de la mise en œuvre de ces différentes mesures, le nombre de bénéficiaires d’une BCS s’est fortement accru et est passé de 481 000 étudiants en 2006-2007 à 748 000 étudiants au 31 décembre 2020 (+56 %).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie étudiante Programme n° 231 BILAN STRATÉGIQUE PLR 2020 -->
 
 L’aide à la mobilité « Parcoursup », a été créée dans le cadre du Plan « étudiants » annoncé le 30 octobre 2017, pour lever les freins à la mobilité des bacheliers boursiers, D’un montant de 500€, elle est destinée au bachelier bénéficiaire d’une bourse nationale de lycée, sous conditions, qui effectue son entrée dans l'enseignement supérieur en dehors de son académie de résidence. Depuis la rentrée 2020, elle peut être accordée aux bacheliers bénéficiaires d’une bourse nationale de lycée et suivis par une commission d’accès à l’enseignement supérieur qui acceptent une proposition d’admission dans un établissement situé dans leur académie de résidence après examen de leur situation par la commission régionale d’accès à l’enseignement supérieur lorsque l’attribution de l’aide permet, compte tenu de la situation du candidat, de faciliter cette mobilité. En 2020, 19 400 lycéens boursiers ont demandé l’aide à la mobilité Parcoursup, soit +100 % par rapport à 2019.
 
@@ -6938,7 +6777,6 @@ En juillet 2020, au titre de l’année universitaire 2019-2020, 138 millions d�
 Depuis mars 2020, début du contexte sanitaire lié à la Covid, les établissements ont mobilisé la CVEC pour lutter contre la précarité et l’isolement des étudiants. Ainsi, 80 % des actions financées par la CVEC ont été consacrés à l’accompagnement social des étudiants. Les étudiants ont pu bénéficier d’aides de première nécessité, comme des aides alimentaires, des bons d’achat, des remboursements de courses alimentaires, des livraisons de paniers repas ou colis alimentaires.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 231 Vie étudiante 181 -->
 
 Pour lutter contre l’isolement numérique, les établissements ont mis en place des prêts ou dons d’ordinateurs, de tablettes, des prises en charge de forfait internet, des forfaits téléphoniques afin de rester en lien avec sa famille, l’équipe pédagogique ou le personnel des établissements.
 
@@ -6961,7 +6799,6 @@ La publication de la circulaire relative aux services de santé universitaires e
 De même, le rôle de veille sanitaire, de conseil et de relais dans le cadre de programmes de prévention et de plans régionaux en santé publique ont conduit les services à prendre une part de plus en plus active dans la réalisation de campagnes de prévention et d’éducation à la santé en partenariat avec les acteurs institutionnels et de terrain.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie étudiante Programme n° 231 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### Le soutien à la création et à la rénovation de logements destinés aux étudiants
 
@@ -6984,7 +6821,6 @@ En complément de la production, le Plan de relance lancé en septembre 2020 par
 L’action culturelle et artistique participe à l’attractivité et au rayonnement des établissements d’enseignement supérieur en favorisant la création et la diffusion culturelle et enrichit les cursus des étudiants tout en favorisant leur réussite.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 231 Vie étudiante 183 -->
 
 La 6e édition des journées des arts et de la culture dans l’enseignement supérieures Journées JACES 2020 a été annulée en raison du confinement, mais le ministère a souhaité valoriser les initiatives autour de l’art et la culture dans les établissements à travers le #JACESChezVous.
 
@@ -7015,7 +6851,6 @@ La loi ORE garantit également à tous les lycéens en situation de handicap la 
 Ce bilan positif de la procédure 2020 a été partagé avec la commission Education du CNCPH qui réunit les associations de familles d’élèves en situation de handicap.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie étudiante Programme n° 231 BILAN STRATÉGIQUE PLR 2020 -->
 
 Au-delà de ces actions, l’accessibilité numérique est au cœur des préoccupations liées au développement du site parcoursup.fr. En 2020, le site d’information public parcoursup.fr est ainsi en conformité partielle avec le référentiel général d’amélioration de l’accessibilité (RGAA) avec un taux de conformité égal à 98 %.
 
@@ -7042,7 +6877,6 @@ Le programme 231 a pour objectif de continuer à promouvoir l’égalité des ch
 ### Les actions menées depuis 2017, et en particulier la loi orientation et réussite des étudiants (ORE) du 8 mars 2018, renouvellent les conditions d’accès à l’enseignement supérieur et d’accompagnement des jeunes dans leur parcours
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 231 Vie étudiante 185 -->
 
 académique. La mise en place de la plateforme « Parcoursup » a contribué ainsi à la démocratisation de l’enseignement supérieur grâce à une orientation renforcée des jeunes, à une procédure simplifiée et à une meilleure prise en compte des besoins particuliers des personnes en situation de handicap.
 
@@ -7061,7 +6895,6 @@ Le pourcentage de néo bacheliers boursiers admis dans Parcoursup est passé de 
 Pour la session 2020, 91,4 % des lycéens boursiers ont reçu une proposition d’admission d’une formation supérieure, 32 566 lycées boursiers supplémentaires ont reçu une proposition d’admission d’une formation supérieure soit +27,7  % par rapport à 2019, et 1 585 lycéens boursiers supplémentaires ont reçu une proposition d’admission d’une classe préparatoire, soit +19,9 % par rapport à 2019.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie étudiante Programme n° 231 BILAN STRATÉGIQUE PLR 2020 -->
 
 <!-- tableau id=p186-t182 pages=186 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
@@ -7082,7 +6915,6 @@ Pour la session 2020, 91,4 % des lycéens boursiers ont reçu une proposition d
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 187 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7137,7 +6969,6 @@ Les étudiants pour lesquels les catégories socioprofessionnelles ne sont pas r
 Le calcul s’effectue sur la France entière, incluant les collectivités d’outre-mer. Les résultats de l’année N (année scolaire N-1/N) sont ceux de l’année universitaire dont deux trimestres sur trois correspondent à l’année N.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L’indicateur est construit à partir de données administratives recueillies via le système d’information sur le suivi de l’étudiant (SISE). Il repose sur des informations données par les étudiants eux-mêmes. Sa limite tient donc à la fiabilité des renseignements et à leur effectivité.
 
@@ -7192,7 +7023,6 @@ Mode de calcul  : le calcul s’effectue sur la France métropolitaine et les d
 Les données pour 2018 et 2019 sont provisoires. Cet indicateur est calculé à partir de l’enquête emploi de l’INSEE dont les données de l'année n ne sont mises à jour qu'en avril n+1. Les pondérations actuelles de l’enquête et donc les valeurs qui en sont issues sont provisoires sur les années 2018 et 2019. L'INSEE recalcule chaque mois de juin de nouvelles pondérations afin de les caler sur les résultats définitifs du recensement de la population alors disponible. Les chiffres les plus fortement révisés sont ceux de l'année précédente.  Au final, l'enquête 2017 ne sera définitive qu'en juin 2021.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 189 -->
 
 Ces chiffres fournissent un instantané des différences sociologiques d’accès à l'enseignement supérieur et non une information sur une année universitaire déterminée (certains jeunes ont pu commencer l’enseignement supérieur 2 ou 3 ans plus tôt, et arrêter ensuite). L’entrée dans l’enseignement supérieur est mesurée à 20 et 21 ans, âges permettant un dénombrement assez complet des études entreprises dans la continuité du lycée.
 
@@ -7213,7 +7043,6 @@ La dynamique de la loi ORE a favorisé l’extension du périmètre des formatio
 Enfin, la loi a permis d’instaurer des mesures en faveur de l’accès des bacheliers boursiers à l’enseignement supérieur : quotas d’appel minimal de boursiers dans les formations sélectives et non sélectives ; aide à la mobilité ciblée sur les lycéens boursiers. Grâce à ces mesures, l’accès des lycéens boursiers a encore progressé : en 2020, 91,4  % des lycéens boursiers ont reçu une proposition d’admission d’une formation supérieure. 32 566 lycéens boursiers supplémentaires ont reçu d’une proposition d’admission d’une formation supérieure soit une augmentation de 27,7 % par rapport à 2019 et 1 585 lycéens boursiers supplémentaires ont reçu une proposition d’admission d’une classe préparatoire aux grandes écoles, soit 62 % d’entre eux et une progression de près de 20 % par rapport à 2019. Les résultats positifs des taux de boursiers sur l’accès à l’enseignement supérieur sont également décrits dans le rapport au Parlement 2021 du Comité éthique et scientifique de Parcoursup.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Pour améliorer les perspectives de poursuite d’études des bacheliers technologiques et professionnels, la loi ORE et la plateforme Parcoursup ont donné une nouvelle ambition : des pourcentages minimaux d’accès des bacheliers professionnels et des bacheliers technologiques respectivement en STS et en IUT sont fixés par les recteurs et intégrés dans l’outil de manière à renforcer l’accès de ces bacheliers aux filières courtes dans lesquelles ils réussissent le mieux ; l’expérimentation « Bac Pro-STS » (accès prioritaire en STS des bacheliers professionnels ayant un avis favorable du conseil de classe) élargie à l’ensemble de la métropole depuis Parcoursup 2019 (et étendue par la loi du 24 décembre 2020 jusqu’en 2023) et la réforme des IUT qui sera mise en œuvre en 2021 participent également de cette politique volontariste pour susciter l’ambition des élèves, par une meilleure préparation de leur projet d’orientation, quelle que soit leur origine socio-professionnelle, et leur proposer des parcours de réussite.
 
@@ -7234,7 +7063,6 @@ Une hausse de cet indicateur signifie que le taux de réussite des étudiants bo
 Le calcul du taux de réussite doit néanmoins être pris avec précaution. En effet, il n’est pas établi à partir des présents aux examens mais à partir du nombre d’inscrits. En outre, il ne prend pas en compte la durée des études nécessaire pour obtenir le diplôme. Le ratio pour 2020 n'est pas encore disponible.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 191 -->
 
 ### Indicateur 1-4 : Part des étudiants boursiers en Classes préparatoires aux Grandes Écoles :
 
@@ -7255,7 +7083,6 @@ Une nouvelle impulsion a été donnée en 2020 : le Président de la République
 Par ailleurs, l’accès aux écoles d’ingénieurs et de commerce s’est fortement diversifié depuis plusieurs années: environ la moitié des étudiants de ces écoles n’a pas été recrutée à l’issue d’une CPGE, car de nombreuses passerelles ont été développées pour accueillir les étudiants d’IUT, de licence ou directement après le baccalauréat. Par conséquent l’attractivité des CPGE tend à légèrement diminuer pour l’ensemble des candidats. En moyenne, la liste de vœux confirmés sur Parcoursup 2020 se compose à 7 % de vœux en CPGE. La hiérarchie des filières de formation dans les listes de vœux n’a pas été modifiée par l’élargissement des formations ouvertes sur Parcoursup. Les vœux en licence composent près de la moitié des listes pour les lycéens généraux, ceux en DUT 14 % et 11 % ceux en CPGE.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Par ailleurs, la politique conduite par le ministère vise à renforcer la poursuite d’études des meilleurs bacheliers, qu'ils soient boursiers ou non, vers l’ensemble des formations sélectives et non sélectives publiques. Cette politique s’est traduite par une répartition des élèves boursiers sur l’ensemble des formations, et pas uniquement sur les formations de CPGE. Ainsi, en 2019, les élèves boursiers du secondaire représentent 21 % des bacheliers 2019 et 24,95 % des candidats ayant accepté une proposition sur Parcoursup (20,5 % en 2019 et 19,8 % en 2018).
 
@@ -7299,7 +7126,6 @@ Source de données :    CNOUS/CROUS, le calendrier des enquêtes restauration et
 Mode de calcul  : Comme annoncé au PAP 2021, cet indicateur est désormais remplacé par un autre fondé sur une enquête annuelle menée par le réseau des œuvres universitaires et scolaires, d’après la base IZLY pour la restauration et la base HEBERG pour le logement. Elle est conduite en début d’année N+1 au titre de l’année N. Ce changement induit une rupture de série entre les prévisions et cible 2020 et les réalisations. Par ailleurs, la note est désormais sur 10 et plus sur 5. La réalisation de l’indicateur présenté jusqu’au PAP 2020 n’a donc pas été suivie en 2020.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 193 -->
 
 ### INDICATEUR 2.3 – Taux de couverture des dépenses d'hébergement et de restauration par des ressources propres
 
@@ -7343,7 +7169,6 @@ L’année 2020 ayant toutefois été marquée par la crise sanitaire et son imp
 L’enquête hébergement a, pour sa part, eu lieu en décembre 2020. La note attribuée sur la qualité des logements universitaires à l’occasion de la nouvelle enquête est en légère hausse 7,2 sur 10 par rapport à l’année précédente (7,1), et l’évolution est supérieure aux prévisions initiales (7). En effet, si les étudiants ont été directement concernés par le confinement dans les résidences des Crous, ce résultat s’explique par la très forte attention apportée par les
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Crous à leur situation (déploiement des référents en résidence, multiplication des initiatives pour lutter contre l’isolement, attention très forte apportée à la qualité de la connexion). Parallèlement, la poursuite de la réhabilitation du parc de logements des Crous et l’amélioration continue de la qualité de services participent à cette hausse de la satisfaction.
 
@@ -7374,7 +7199,6 @@ Il en résulte un taux de couverture de 36,5 % en 2020, en baisse de 20,1 point
 Au total, les pertes nettes réelles pour le réseau s’élèvent à 96 M€ en 2020.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 195 -->
 
 ### OBJECTIF
 
@@ -7421,7 +7245,6 @@ La fermeture des universités a conduit les services à assurer la continuité d
 Malgré le départ de nombreux étudiants vers leur résidence familiale et la réquisition de certains personnels médicaux, l’activité des services a augmenté.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La concentration de la demande des étudiants sur l’accompagnement en santé mentale et le suivi Covid ont impacté l’activité des services à la hausse (un décret, en date du 18 mars 2020, missionne les services pour assurer l’accompagnement des étudiants en résidence universitaire).
 
@@ -7430,7 +7253,6 @@ Une évolution remarquable consiste en la proportion de l’activité en santé 
 Malgré de nombreux retours en famille lors du premier confinement, et la généralisation de l’enseignement à distance, la tendance est à la hausse et les étudiants se sont tournés vers les services de santé universitaires.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 197 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7477,7 +7299,6 @@ Malgré de nombreux retours en famille lors du premier confinement, et la géné
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7516,7 +7337,6 @@ Malgré de nombreux retours en famille lors du premier confinement, et la géné
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 199 -->
 
 <!-- tableau id=p199-t226 pages=199 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7554,7 +7374,6 @@ Malgré de nombreux retours en famille lors du premier confinement, et la géné
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7599,7 +7418,6 @@ Malgré de nombreux retours en famille lors du premier confinement, et la géné
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 201 -->
 
 <!-- tableau id=p201-t136 pages=201 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -7629,7 +7447,6 @@ Malgré de nombreux retours en famille lors du premier confinement, et la géné
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7658,7 +7475,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 203 -->
 
 <!-- tableau id=p203-t150 pages=203 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -7672,7 +7488,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7717,7 +7532,6 @@ Un amendement voté dans le cadre de l'examen de la loi de finances a augmenté 
 La loi de finances initiale (LFI) du programme 231 a donc inscrit 2 765,94 M€ en AE et 2 767,39 M€ en CP.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 205 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7757,7 +7571,6 @@ Compte tenu de leurs rattachements tardifs, un montant de 55 k€ en AE et en CP
 Le calcul de la mise en réserve a été réalisé selon les directives du III de l’exposé général des motifs du PLF 2020 qui prévoyait un taux de mise en réserve à un niveau égal à 0,5 % des AE et des CP ouverts sur le titre 2 « dépenses de personnel » et à 4 % sur les AE et des CP ouverts sur les autres titres avec une modulation en fonction de la nature des dépenses.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ainsi, le programme, qui ne dispose pas de crédits de titre 2, s’est vu appliquer un taux de mise en réserve de 4  % corrigé par une modulation : un taux de mise en réserve de 0,5 % au lieu de 4 % a été appliqué à la part de la subvention (SCSP) du CNOUS correspondant à la masse salariale.
 
@@ -7766,7 +7579,6 @@ Ainsi, le programme, qui ne dispose pas de crédits de titre 2, s’est vu appli
 La réserve de précaution a fait l’objet, au 12 novembre 2020, d’un dégel intégral au titre des bourses sur critères sociaux et les aides au mérite, pour un montant de 100,11 M€ en AE et 100,17 M€ en CP.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 207 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7818,7 +7630,6 @@ Le taux d’exécution en AE fin 2020 du volet immobilier des CPER 2015-2020 est
 Sur le programme 231, le montant total de CP État mis en place de 2015 à 2020 est de 77,95 M€ (dont 12,29 M€ en 2020), soit un taux de couverture des AE ouvertes pour cette génération de CPER de 80 %.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces montants correspondent aux crédits consommés hors fonds de concours.
 
@@ -7847,7 +7658,6 @@ A l’issue de la 2e année des CCT des départements et régions d’Outre-Mer,
 Les crédits de paiement consommés en 2020 représentent un montant de 0,32 M€ sur le P231.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 209 -->
 
 <!-- tableau id=p209-t157 pages=209 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7884,7 +7694,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Depuis 2008, seuls les contrats de projet État région sont inscrits pour des montants pour lesquels les autorisations d’engagement (AE) diffèrent des crédits de paiement (CP), selon un échéancier prévisionnel étalé sur trois années : les AE sont couvertes pour 25 % par des CP de l’année n, pour 50 % par des CP n+1 et pour le solde par des CP n+2.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7927,7 +7736,6 @@ Les dépenses de fonctionnement autres que celles de personnel correspondent à 
 Un montant de 32 K€ correspondant à une dépense au titre des rentes et cotisations pour les accidents du travail complète cette consommation.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 211 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -7974,7 +7782,6 @@ Ces boursiers se répartissent entre les différents échelons comme suit :
 -échelon 1 = 103 705 boursiers (14,2 %)
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 -échelon 2 = 54 011 boursiers (7,4 %)
 
@@ -8053,7 +7860,6 @@ L’extinction progressive des aides au mérite à 1 800 € et la généralisa
 Pour mémoire, seuls les étudiants bénéficiaires de l’aide au mérite en 2014-2015, toujours éligibles à une bourse sur critères sociaux et inscrits dans le même cycle d’études, peuvent encore bénéficier de l’aide annuelle à 1 800  € dans le cadre du nombre maximum de droits ouverts.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 213 -->
 
 Le nombre d’aides enregistrées a atteint 39 644  fin juillet 2020 et 44 505 au 31 décembre 2020, dont 44 147 étudiants bénéficiant de l’aide au mérite à 900 € et 358 étudiants de l’aide à 1 800 €. Les crédits inscrits en LFI 2020, à hauteur de 34,40 M€, devaient permettre d’attribuer près de 39 000 aides.
 
@@ -8090,7 +7896,6 @@ L’aide à la mobilité Parcoursup est une aide d'accompagnement à l'entrée 
 Pour la rentrée 2020-2021 l’aide à la mobilité Parcoursup a été attribuée par les CROUS à 18 021 bénéficiaires pour un montant de 9,01 M€.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### L’aide à la mobilité master : 6,10 M€
 
@@ -8131,7 +7936,6 @@ Une attestation de niveau en anglais est rendue obligatoire pour les étudiants 
 Le marché étant conclu en décembre 2020, l’ensemble des crédits 2020 de ce dispositif, non consommés, ont fait l’objet d’un redéploiement interne au programme afin d’abonder l’enveloppe des bourses sur critères sociaux.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 215 -->
 
 ### ACTION
 
@@ -8177,7 +7981,6 @@ L'écart de 83,62 M€ entre prévision et consommation correspond à :
 - une réimputation de 3,62 M€ de subvention classées en dotation en fonds propres (Titre 7-opérations financières) en subvention pour charges de services publics du CNOUS pour la réalisation d'opérations d’investissement relevant du CNOUS et des CROUS avec la même finalité mais qui ne peuvent être budgétairement et comptablement financées en titre 7 compte tenu de leur nature (fonds de concours et équipement mobilier).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -8222,7 +8025,6 @@ L'écart constaté de 4,27 M€ en AE et -1,29 M€ en CP entre la prévision 
 - des opérations CPER exécutées sur cette action et ce titre pour un montant de 13,73 M€ en AE et de 8,17 M€ en CP.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 217 -->
 
 ### ACTION
 
@@ -8268,7 +8070,6 @@ Le montant global de la consommation des crédits relatifs aux rentes et cotisat
 Le montant des crédits prévus en « Dépenses de fonctionnement autres que celles de personnel » pour les cordées de la réussite a été augmenté de 0,5 M€ à 1,5 M€ à la suite d’un mouvement de gestion de 1 M€ en provenance de l’action 01.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’exécution s’élève à 1,42 M€ en AE et en CP. La dépense relative aux cordées de la réussite a été répartie sur l’action 03 de la façon suivante :
 
@@ -8311,7 +8112,6 @@ La consommation des crédits pour les associations étudiantes (4,821 M€) se 
 - soutien financier du ministère (0,638 M€) à des projets ponctuels d’associations comme ceux de Delta France Association, de IASTAR-Radio campus, du REFEDD ou de l’International exchange Erasmus student network France (IxESN France).
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 219 -->
 
 Un montant de 5,216 M€ est attribué à la Fédération française du sport universitaire (FFSU) qui organise avec ses comités régionaux du sport universitaire (CRSU) les compétitions sportives regroupant les associations sportives d’établissements adhérentes et 0,020 M€ à l’Union Nationale des Clubs universitaires (UNCU).
 
@@ -8355,7 +8155,6 @@ Les crédits inscrits sont destinés à l’investissement du CNOUS en titre 7.
 L'écart constaté entre la prévision LFI et la consommation de -0,17 M€ correspond à la réserve de précaution.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -8412,7 +8211,6 @@ L'écart constaté entre la prévision LFI et la consommation de -0,17 M€ cor
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 221 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -8457,7 +8255,6 @@ L'écart constaté entre la prévision LFI et la consommation de -0,17 M€ cor
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -8496,7 +8293,6 @@ En 2020, les mesures prises en faveur des étudiants ont notamment porté sur :
 - Très forte hausse des dépenses au titre des aides spécifiques (incluant l’aide à la mobilité Parcoursup). Les montants attribués au réseau des Crous au titre des aides spécifiques et visant à soutenir les étudiants en urgence ont ainsi été abondés à deux reprises. Leur montant a été porté à 79,3 M€ permettant de déployer l’aide à la perte d’emploi et de stage et aux étudiants ultramarins (APESUM) versée à partir de mai 2020 et d’augmenter les volumes d’aides versées au titre des aides ponctuelles et des aides annuelles.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 231 Vie étudiante 223 -->
 
 La crise sanitaire et les mesures prises en faveur des étudiants en 2020 ont ainsi profondément bouleversé les équilibres financiers du réseau des Crous, sans qu’il soit possible d’en mesurer immédiatement tous les effets, comme de les prévoir pour les semaines et les mois suivants, compte tenu du caractère évolutif du contexte sanitaire et des mesures prises par le Gouvernement pour y faire face.
 
@@ -8546,7 +8342,6 @@ La crise sanitaire et les mesures prises en faveur des étudiants en 2020 ont ai
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2020 -->
 
 NB : Les données financières relatives à l’exécution 2020 figurant ci-dessus sont issues de l’agrégation des comptes financiers 2020 du Cnous et des 26 Crous, qui constituent le réseau des œuvres universitaires et scolaires. Pour la parfaite information du Parlement, il convient de préciser que certains comptes financiers n’avaient pas encore été adoptés en conseil d’administration, à la date de rédaction du RAP.
 
@@ -8577,7 +8372,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 231 Vie étudiante 225 -->
 
 <!-- tableau id=p225-t142 pages=225 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8623,7 +8417,6 @@ Ces transferts se composent des dispositifs suivants :
 - Les aides spécifiques pour un montant de 79,3 M€ en AE et en CP. Ces aides sont soit annuelles, aux motifs principaux que sont la rupture familiale et l’indépendance avérée, soit ponctuelles, accordées au titre d’aide alimentaire ou de logement ou de toute autre difficulté ponctuelle ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2020 -->
 
 - L’aide accordée aux personnes inscrites dans une formation labellisée par la grande école du numérique – GEN – pour un montant de 3 M€ ;
 
@@ -8668,7 +8461,6 @@ Ces produits s’élèvent à 694,6 M€ pour 918,8 M€ prévus, soit un éca
 Ces produits sont pour l’essentiel composés des ressources propres du réseau pour 581,8 M€, dont 471,7 M€ pour l’hébergement et 110,1 M€ pour la restauration.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 231 Vie étudiante 227 -->
 
 ### LES CHARGES
 
@@ -8709,7 +8501,6 @@ Le taux de couverture de l'hébergement s’élève à 94,3 %, en net retrait p
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p228-t130 pages=228 -->
 - **Unité** : (en milliers d'euros)
@@ -8773,7 +8564,6 @@ Le taux de couverture de l'hébergement s’élève à 94,3 %, en net retrait p
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 231 Vie étudiante 229 -->
 
 <!-- tableau id=p229-t141 pages=229 -->
 - **Unité** : (en milliers d'euros)
@@ -8812,7 +8602,6 @@ Le fonds de roulement total du réseau s’établit à 303 M€ à la fin de l�
 La trésorerie cumulée du réseau est abondée de 27,6 M€ en 2020 (47,6 M€ après retraitement du décalage de SCSP de 2020 sur 2021 évoqué supra). Pour mémoire, la trésorerie du réseau intègre des sommes non mobilisables, principalement le produit de la collecte de la CVEC pour la campagne en cours et les reliquats au 31 décembre de bourses et aides destinées aux étudiants.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p230-t161 pages=230 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8842,7 +8631,6 @@ L’exercice 2020 est marqué par une forte sous-consommation du plafond d’emp
 ## RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8871,7 +8659,6 @@ Le programme s’appuie sur six éléments essentiels :
 Le premier des objectifs pour la recherche française reste celui de l’excellence scientifique, dans un contexte international de plus en plus concurrentiel. Cette excellence se mesure essentiellement par le nombre, et surtout la qualité, des publications scientifiques, ainsi que par les prix internationaux et le taux de réussite aux appels d’offre européens et internationaux.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires BILAN STRATÉGIQUE Programme n° 172 233 -->
 
 Dans le cadre de sa participation au programme Horizon 2020, la France a ainsi, avec 17,9  % en 2020, un meilleur taux de réussite qu’en 2019, devant l’Allemagne et le Royaume-Uni. Sur l’ensemble du programme (2014-2020), la France se place en troisième bénéficiaire derrière, précisément, le Royaume-Uni et l’Allemagne.
 
@@ -8918,7 +8705,6 @@ La Commission européenne envisage que l’effort pour ce nouveau programme soit
 Au niveau national, l’effort pour mener les priorités scientifiques et technologiques se concrétise par le soutien aux meilleurs projets par l’ANR (dont le taux de sélection manifeste déjà une sensible amélioration, avec 17,1 % en 2020 et 16 % en 2019 contre 10,6 % en 2014), par la démarche de contractualisation entre le ministère et les établissements d’enseignement supérieur et de recherche d’un côté (contrats de site) et les organismes de recherche d’un autre côté (contrats d’objectifs et de performance). Cette contractualisation pluriannuelle s’appuie désormais sur la définition de politiques de site renforcées et intégrées, co-construites et portées conjointement par les universités, les écoles supérieures et les organismes dans un cadre interministériel renforcé. Une rénovation de la démarche de contractualisation a été initiée depuis la fin de l’année 2018, notamment afin d’accroître à l’avenir la contribution des organismes à la dynamique d’émergence de grandes universités de recherche en France. Cette démarche vise également, à l’échelle de chaque site, à simplifier, le cas échéant mutualiser et rendre plus efficaces les dispositifs de recherche et d’innovation.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 BILAN STRATÉGIQUE PLR 2020 -->
 
 Il convient ici de mentionner l’impact de ces politiques de sites ayant induit des regroupements d’établissements pour améliorer la visibilité des établissements français au niveau mondial. Ces politiques se sont traduites par l’entrée d’une trentaine d’établissements français dans le classement de Shanghai 2020, dont 5 dans le top 100 (+ 2 par rapport à 2019), 3 dans le top 50 (+1 par rapport à 2019) et pour la première fois depuis la création de ce classement, 1 dans le top 20 (Paris Saclay Université).
 
@@ -8948,7 +8734,6 @@ Dans ce contexte, les exercices 2019 et 2020 ont constitué une phase de prépar
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 235 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9004,7 +8789,6 @@ Sous-indicateur « Part des publications »
 La base utilisée est une sélection des publications qui privilégie les publications de niveau international. Ce sous-indicateur est particulièrement utile notamment pour comparer entre eux des acteurs comparables et pour observer l'évolution de leurs performances au cours du temps.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Sous-indicateur « Reconnaissance scientifique »
 
@@ -9085,7 +8869,6 @@ Base OST, Web of Science, calculs OST (Hcérès)
 S’agissant de l'espace mondial, on observe depuis plusieurs années la montée en puissance d’acteurs très dynamiques (Chine, Inde, Corée du Sud, etc.). La Chine est ainsi depuis 2018 le premier producteur mondial de publications scientifiques, devant les États-Unis. Cette concurrence exerce une pression sur tous les opérateurs de recherche des grands pays de tradition scientifique (États-Unis, Allemagne, Royaume-Uni, Japon, etc.) dont la part de publications est, comme celle de la France, en constante diminution depuis plusieurs années. La France se positionne toutefois moins bien que ses grands partenaires scientifiques, si l’on compare la production scientifique réalisée entre 2010 et 2019. En part mondiale de publications scientifiques, elle se classe ainsi en 2019 en 9 ème position. Seul le Japon présente une baisse de sa part mondiale de publications scientifiques plus forte que la France.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 237 -->
 
 L'Italie et l'Espagne ont entrepris de profondes politiques structurelles suite à la crise de l'euro en 2012. Les réformes de l'Allemagne remontent à l'après crise de 2001. Les réformes ont été entamées avant la crise de 2001 dans les pays scandinaves et au Royaume-Uni. Un des facteurs explicatifs de la dégradation de la part française est la montée en puissance des pays émergents, visible à partir du début des années 2000 (ici Inde, Brésil, Chine). Il convient également de mentionner le phénomène de rattrapage des pays de l'est de l'Europe, tel que la Pologne. La part mondiale de l’Espagne pourrait dépasser celle de la France prochainement si les dynamiques actuelles observées devaient perdurer.
 
@@ -9104,7 +8887,6 @@ Part européenne …
 Sur la période 2012-2019, la dégradation de la situation française apparaît parmi les plus marquées au niveau européen. La construction de l’Espace européen de la recherche et son articulation avec le programme-cadre « Horizon 2020 » ont permis un rattrapage scientifique important de certains de ses États membres, favorisant la construction d’infrastructures et la co-signature de publications de travaux de recherche menés conjointement. Ces évolutions, touchant en partie des pays d’Europe de l’Est (particulièrement la Pologne) dont les productions scientifiques sont cependant quantitativement nettement moindres que celles de la France, induisent une image de moindre dynamique de la production française, et ce malgré la progression du nombre absolu de publications françaises à cette échelle. Ce rattrapage scientifique favorisé par la collaboration européenne joue également pleinement pour les pays du Sud de l’Europe, à commencer par l’Italie et l’Espagne. Compte-tenu des différences de dynamiques, la part mondiale des publications scientifiques de l’Italie a ainsi dépassé en 2017 celle de la France.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 <!-- tableau id=p238-t166 pages=238 -->
 - **Titre** : Part européenne de certains pays et évolution :
@@ -9136,7 +8918,6 @@ L'influence scientifique internationale à deux ans des publications des opérat
 Pour 2020, la cible fixée était ambitieuse dans un contexte international où les pays émergents voient le nombre ainsi que la qualité de leurs publications scientifiques croître sensiblement et dans la mesure où nous ne connaissons pas encore l’impact des restrictions sanitaires sur les activités des laboratoires. Les prévisions d’indicateurs d’impact qualitatif demeurent à ce stade fortement incertaines en raisons des évènements conjoncturels traversés en 2020.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 239 -->
 
 ### OBJECTIF
 
@@ -9184,7 +8965,6 @@ Limites et biais connus :
 - pour le 2ème sous-indicateur : le montant des contrats de recherche passés avec les entreprises est un indicateur à analyser avec prudence. En effet, de nouvelles règles comptables sont prises en compte par certains organismes et impactent la comptabilisation des ressources de ces contrats. Ainsi, l’INRIA intègre, dans sa comptabilité, les contrats passés avec les EPIC comme relevant de contrats de recherche passés avec les entreprises. Le CNRS, quant à lui, compte comme contrats passés avec les entreprises tout contrat « fonds publics » mais ayant « transité par des entreprises ».
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 <!-- tableau id=p240-t170 pages=240 -->
 - **Titre** : A titre d’information, les montants des redevances sur titre de propriété intellectuelle et des contrats de recherche passés avec des entreprises sont rappelés ci-dessous :
@@ -9237,7 +9017,6 @@ La dernière valeur de réalisation disponible est 2018. L’indice s’établit
 L’indice de rotation calculé pour le crédit d’impôt Innovation (CII) est de 31,0 % alors qu’il est de 20,7 % pour le CIR-recherche.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 241 -->
 
 Mode de calcul :
 
@@ -9268,7 +9047,6 @@ Le renforcement en cours et à venir, suite à l’adoption de la LPR, des dispo
 Les entreprises de leur côté sont symétriquement incitées à accroître leurs dépenses de R&D au profit de l’innovation. L’impact du CIR, principal instrument d’incitation à la dépense fiscale rattachée au programme 172, est mesuré par l’indicateur 2.2. Il est positif comme le démontre la synthèse des travaux d’évaluation du CIR menés par la Commission nationale d’évaluation des politiques d’innovation (CNEPI) publiée en mars 2019. Le sous-indicateur « Indice de rotation des entreprises déclarant du CIR » peut être interprété comme un indicateur de la stabilité des structures privées bénéficiant du CIR (tous dispositifs confondus). Entre 2017 et 2018, l’indice de rotation global est de 21,2  %. Il est bien plus élevé pour le crédit d’impôt innovation (31,0 %) que pour le CIR-Recherche (20,7 %).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -9312,7 +9090,6 @@ Il s’agit du dénombrement du nombre de candidats français aux projets propos
 Sous indicateur « Taux de sélection des projets des équipes françaises » : cet indicateur (en %) est le ratio, pour les projets comportant un participant français, entre le nombre de propositions acceptées et le nombre de propositions évaluées, pour les appels à propositions clos lors de l’année considérée. Il reflète la qualité et la pertinence des projets proposés en réponse aux appels d'offres.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 243 -->
 
 Source des données : Base eCORDA des projets (Grants) et des réponses aux appels à propositions (Proposals) de la Commission européenne, indicateurs OST du HCERES.
 
@@ -9364,7 +9141,6 @@ Observations méthodologiques  : l’indicateur est calculé sur les projets re
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -9391,7 +9167,6 @@ Les résultats constatés depuis 2017, relatifs aux taux de participation et de 
 Un rapport remis en février 2016 au Premier Ministre par une mission conjointe CGE, IGAENR et IGF soulignait l’importance d’augmenter le nombre des candidatures françaises pour que la communauté française de recherche et d’innovation bénéficie pleinement de ce programme, et du futur programme « Horizon Europe », et préconisait un éventail de mesures organisées autour de 3 axes : inciter, accompagner et influencer. Sur la base de ces conclusions, et suite à un travail de concertation avec la communauté française de recherche et d’innovation, le MESRI pilote depuis octobre 2018 un plan d’action interministériel pour renforcer la participation française aux dispositifs de financements européens de recherche et d’innovation.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 245 -->
 
 Associant le Secrétariat général aux affaires européennes, des ministères, les régions, organismes, établissements, agences, et pôles de compétitivité, le plan d’action vise à enclencher une dynamique vertueuse de participation au programme cadre de recherche et d’innovation et à inciter davantage d’acteurs à participer au programme cadre, en optimisant l’accompagnement proposé aux déposants pendant toutes les étapes de préparation, de dépôt et de réalisation des projets, et en établissant une stratégie d’influence efficace vis-à-vis de la programmation. Dans le cadre de ce plan d’action, et à l’occasion du passage à Horizon Europe, le dispositif national d’accompagnement national est en cours de réforme, afin de permettre une meilleure intégration entre les actions d’influence et les actions d’accompagnement, et améliorer l’offre de service du réseau des Points de Contact Nationaux (PCN) du programme.
 
@@ -9432,7 +9207,6 @@ Observations méthodologiques :  le mode de calcul porte sur le flux, mettant 
 Le périmètre de la population recrutée exclut les lauréats internes des concours des EPST : les chargés de recherche recrutés sur concours comme directeur de recherche.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Le critère de la nationalité de la personne recrutée, seul critère observable, n’est pas entièrement satisfaisant : il inclut un chercheur étranger ayant fait sa thèse en France ; il exclut un français ayant fait sa thèse à l’étranger ou ayant fait sa thèse en France et un post-doc à l’étranger.
 
@@ -9471,7 +9245,6 @@ La part des chercheurs étrangers recrutés sur poste permanent au sein des EPST
 L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du programme. Sa progression en 2019 confirme une tendance générale positive depuis 2014. Cette tendance traduit l’effort des opérateurs pour orienter leurs activités vers des travaux impliquant davantage les partenaires des pays du Sud, pour développer des programmes inter-établissements, soutenir des équipes des pays du Sud, prendre en compte le triptyque formation-recherche-innovation et structurer leurs actions par des dispositifs de partenariat stabilisés dans la durée.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 247 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9512,7 +9285,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p248-t164 pages=248 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -9549,7 +9321,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 249 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9616,7 +9387,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p250-t420 pages=250 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9644,7 +9414,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 251 -->
 
 <!-- tableau id=p251-t152 pages=251 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -9690,7 +9459,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p252-t136 pages=252 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -9729,7 +9497,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 253 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -9757,7 +9524,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9800,7 +9566,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 255 -->
 
 <!-- tableau id=p255-t136 pages=255 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -9849,7 +9614,6 @@ Des fonds de concours ont été rattachés par arrêtés en cours de gestion sur
 Des attributions de produit pour divers prestations (Prestations 2-2-00492 AE = CP) ont été rattachées au programme 172 pour 0,03 M€.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p256-t136 pages=256 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -9889,7 +9653,6 @@ Le premier, intervenu en avril 2020, a permis d’affecter 50 M€ au fonds d�
 In fine, les deux tiers de la réserve auront été dégelés, le solde étant annulé en loi de finances rectificative n°4.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 257 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -9924,7 +9687,6 @@ Les investissements réalisés par l’État, les régions, les autres collectiv
 Les engagements directement inscrits au sein de l’action 1 du programme 172, qui s’établissent à 207,81  M€ sur 2015-2020, se répartissent comme suit : 32,65 M€ pour le financement des structures labellisées de transfert et de diffusion technologique (sous-action 6) et 173,16 M€ pour le financement de programmes de recherche et de développement technologique (sous-action 3). S’y ajoutent 2 M€ pour les collectivités d’outre-mer.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, sur l’action 1, 41,59 M€ d’AE ont été engagées et 41,43 M€ de CP ont été payés à ce titre.
 
@@ -9933,7 +9695,6 @@ Les organismes de recherche se sont engagés à contribuer aux CPER 2015-2020 à
 Une nouvelle génération de CPER couvrant la période 2021-2027 est en cours de finalisation.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 259 -->
 
 <!-- tableau id=p259-t157 pages=259 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -9970,14 +9731,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Sur le programme 172, sont concernés par des restes à payer fin 2020 les transferts destinés à la programmation de l’Agence nationale de la recherche (ANR) sur l’action 02, ainsi que des dispositifs (notamment CPER) imputés sur l’action 01.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Il s’agit également de couverture en CP de marchés pluriannuels sur l’action 01 (fonctionnement du site Descartes, actions de communication et études).
 
 Concernant l’évaluation des CP à ouvrir en 2021 et au-delà pour la couverture d’AE engagées à fin 2020, le calcul s’appuie sur les décaissements prévus et estimés pour l'ANR et les dispositifs susmentionnés.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 261 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10019,7 +9778,6 @@ S’agissant des écarts constatés par titres entre prévision et exécution, i
 Plus spécifiquement, on relèvera notamment l’importance des dispositifs confiés en cours de gestion à l’ANR, financés sur titre 6 pour des actions de recherche dans le cadre du plan d’urgence mais également pour la mesure plan intelligence artificielle. S’agissant du titre 7, il est rappelé que les crédits des équipements scientifiques rattachés aux CPER (investissements) sont exécutés sur ce titre (dotation en capital) quand le bénéficiaire est un opérateur.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Par ailleurs, les consommations d’AE ont été minorées par des annulations d’engagements antérieurs au présent exercice pour un montant de 1,06 M€, les AE ainsi libérées n’étant pas pour autant rendues disponibles. Cet élément technique explique que le total des sous-actions détaillé ci-après soit supérieur d'1,06 M€ au montant consommé indiqué dans le tableau.
 
@@ -10062,7 +9820,6 @@ Les opérations financées au titre de l’action européenne et internationale 
 - pour 1,8 M€, le soutien à l’action scientifique et universitaire en faveur de la francophonie, à travers le financement de l'Agence universitaire de la francophonie (AUF) ;
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 263 -->
 
 - pour 0,26 M€, les actions européennes liées à Horizon 2020 (animation du réseau des 21 « points de contact nationaux » - PCN).
 
@@ -10115,7 +9872,6 @@ Sur les programmes incitatifs, la forte consommation constatée sur l’année 2
 - le financement de la prime exceptionnelle dans le cadre de l’urgence sanitaire instituée par le décret 2020-570 du 14 mai 2020 dans les organismes nationaux de recherche : 4,06 M€.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Outre cette mesure spécifique relevant du fonds d’urgence sanitaire, le financement des programmes incitatifs a notamment été consacré :
 
@@ -10182,7 +9938,6 @@ Les subventions récurrentes ont notamment concerné :
 - l’Association Bernard Gregory : 0,36 M€ ;
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 265 -->
 
 - le soutien à une coopération franco-allemande renforcée (Centre Marc Bloch, Centre d'information et de recherche sur l'Allemagne contemporaine - CIRAC…) : 0,12 M€ ;
 
@@ -10223,7 +9978,6 @@ Ces dépenses s’élèvent à 1,29 M€ en AE et 1,66 M€ en CP (contre 2,34
 Elles ont couvert en 2020 les besoins de fonctionnement interne de l’ensemble du ministère de l’enseignement supérieur de la recherche et de l’innovation (revue de presse, abonnements, veilles presse et documentaire, scripts…) ainsi que la nécessité, en cette année frappée par la crise sanitaire, de renforcer la communication externe, d’information et de service aux usagers, avec un effort particulier sur l'évolution des modes et des supports de communication, la poursuite du déploiement de ses stratégies numérique via les chantiers de refonte de sites, et de présence sur les réseaux sociaux.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses couvrant les besoins en matière de communication ont permis d’assurer comme l’an passé, un nombre important d’évènements et de dispositifs d’information ou d’animation, liés à l’actualité politique (valorisation des réformes en cours, réaction à l’actualité) ou à des opérations récurrentes d’ampleur nationale.
 
@@ -10268,7 +10022,6 @@ Les opérations financées au titre de l’animation scientifique concernent qua
 - les dépenses d’information scientifique et technique (IST) : le département d’IST du ministère a financé une étude socio-économique dans le cadre du PNSO, ainsi que le programme Metopes. Les autres soutiens ont concerné le fonctionnement de l’Open édition, déjà assuré par l’IST les années précédentes et le développement de la plateforme HAL (diffusion d’articles scientifiques pluridisciplinaires). A ce titre, 1 M€ en AE = CP a été versé.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 267 -->
 
 - regroupés sur l’action 1 du programme depuis le PLF 2016, les crédits attribués auparavant aux opérateurs de recherche afin de couvrir la part mutualisée du financement de la licence nationale négociée par l'Agence bibliographique de l'enseignement supérieur (ABES) avec l'éditeur académique Elsevier ont représenté
 
@@ -10309,7 +10062,6 @@ Une convention industrielle de formation par la recherche (Cifre) a pour objet d
 Le ou la doctorant(e) est recruté(e) en contrat à durée indéterminée ou en contrat à durée déterminée de 3 ans avec un salaire brut minimum annuel de 23 484 € (1 957 €/mois). La structure employeuse reçoit une subvention de l’État de  14 000 € par an durant trois années. La gestion de ce dispositif est confiée, par convention, à une association, l’Association nationale de la recherche et de la technologie (ANRT). L’année 2019 a vu la mise en place d’une convention de gestion de mandat triennale entre le MESRI et l’ANRT.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le nombre de demandes a été en progression constante de l’ordre de 7 % par an entre 2014 et 2019. La crise sanitaire s’est traduite par une baisse des demandes de 12 % en 2020 par rapport à 2019. Malgré la baisse conjoncturelle observée l’an dernier, la croissance des demandes depuis plusieurs années montre le grand intérêt, tant des entreprises que des jeunes diplômé(e)s, pour ce dispositif. En effet, les entreprises ont besoin de hauts ≪ potentiels bénéficiant de la double culture spécifique aux doctorant(e)s Cifre : académique et monde de l'entreprise. ≫ Ainsi, ce sont 25 % de doctorant(e)s Cifre de plus qu’en 2010, tous domaines confondus, dont les travaux de thèse sont financés annuellement par ce dispositif.
 
@@ -10348,7 +10100,6 @@ De par les actions nationales déployées pour amplifier la visibilité de l’�
 - Le partenariat avec ≪The Conversation . ≫
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 269 -->
 
 - de nombreuses associations contribuant au dialogue entre science et société et au partage d’une culture scientifique commune au travers de modalités de médiation très variées. En 2020, le MESRI a soutenu 41 projets portés par 37 associations pour un total de 0,33 M€.
 
@@ -10393,7 +10144,6 @@ Les crédits versés à l’ANR en 2020 au titre des dépenses d’intervention 
 L’écart constaté avec la LFI correspond à la mise en réserve.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -10446,7 +10196,6 @@ Les crédits versés aux opérateurs en 2020 au titre des dépenses de fonctionn
 Le montant des crédits votés en LFI 2020 sur l’action 12 du programme 172 était de 149,02  M€ en AE et en CP, intégralement positionnés sur du titre 3.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 271 -->
 
 L’écart constaté de l'exécution avec la LFI correspond à :
 
@@ -10506,7 +10255,6 @@ L’écart constaté entre l'exécution et  LFI (-10,93 M€) s'explique par :
 - -6,24 M€ de dépenses d’intervention budgétées sur l’action 13 en dépense d'intervention (T6) et versées en gestion et en T3 directement au CEA sans transiter par GENCI ;
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - -0,26 M€ d'autres mesures intervenues en cours et en fin de gestion.
 
@@ -10555,7 +10303,6 @@ Les crédits versés aux opérateurs en 2020 au titre des dépenses de fonctionn
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 273 -->
 
 <!-- tableau id=p273-t120 pages=273 -->
 |  | Descriptif de la TGIR l'ESRF) | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CNRS | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CNRS | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CNRS | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CEA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CEA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CEA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IPEV | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IPEV | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IPEV | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IFREMER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IFREMER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IFREMER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › INRIA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › INRIA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › INRIA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › RENATER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › RENATER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › RENATER | EN CP › TOTAL OPE | EN CP › TOTAL OPE | EN CP › TOTAL OPE |
@@ -10583,7 +10330,6 @@ Les crédits versés aux opérateurs en 2020 au titre des dépenses de fonctionn
 Les crédits d'intervention ont servi à financer la société civile GENCI (Grand Équipement National de Calcul Intensif) qui met à disposition de très gros calculateurs à destination des scientifiques français académiques et industriels afin qu’ils réalisent des travaux de pointe nécessitant l’utilisation de simulation numérique. Les moyens de calcul de GENCI sont répartis dans 3 centres, le Très Grand Centre de Calcul (TGCC) du CEA, l’Institut du Développement et des Ressources en Informatique Scientifique (IDRIS) du CNRS et le Centre Informatique National de l’Enseignement Supérieur (CINES), établissement public à caractère administratif sous tutelle du MESRI. GENCI ne prend en charge que l’investissement et la maintenance associée des supercalculateurs. La prise en charge des coûts d’exploitation pour le Tier0 (supercalculateur européen Joliot-Curie), installé au TGCC de Bruyères-le-Châtel, n’est prévue qu’en LFI, les coûts étant ensuite « débasés » en gestion pour être attribués au CEA.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des crédits votés en LFI 2020 à destination de GENCI au titre des dépenses d’intervention était de 19,11 M€ (AE=CP). Cette somme correspond à la part que détient l’État dans la société (part de 49  % du budget de la société fixée dans l
 
@@ -10645,7 +10391,6 @@ Les crédits versés aux opérateurs en 2020 au titre des dépenses de fonctionn
 - INRIA : 63,37 M€,
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 275 -->
 
 - INSERM :144,1 M€,
 
@@ -10701,7 +10446,6 @@ Les crédits versés aux opérateurs en 2020 au titre des dépenses de fonctionn
 - INSERM : 477,02 M€,
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - CEA : 99,97 M€,
 
@@ -10759,7 +10503,6 @@ L’écart constaté de l'exécution avec la LFI correspond à :
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 277 -->
 
 DEPENSES DE FONCTIONNEMENT
 
@@ -10815,7 +10558,6 @@ L’écart constaté de l'exécution avec la LFI correspond à :
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -10881,7 +10623,6 @@ L’écart constaté de l'exécution avec la LFI correspond à :
 - l’effet du taux de change £/€, la contribution française au CEPMMT étant versée en livres sterling £.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 279 -->
 
 <!-- tableau id=p279-t158 pages=279 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10932,7 +10673,6 @@ CP :
 Pour mémoire, les crédits à destination de la TGIR-I CTA sont versés au CNRS et au CEA, ceux de la TGIR-I IRAM uniquement au CNRS.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -10986,7 +10726,6 @@ DÉPENSES D’INTERVENTION
 Les crédits versés au CEPREMAP en 2020 s’élèvent à 1,15 M€ en AE et en CP.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 281 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -11087,7 +10826,6 @@ Les crédits versés au CEPREMAP en 2020 s’élèvent à 1,15 M€ en AE et en
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 283 -->
 
 Le tableau ci-dessous récapitule les crédits de SCSP versés par chaque action du P172 à chacun des opérateurs du P172.
 
@@ -11104,7 +10842,6 @@ Le tableau ci-dessous récapitule les mesures prises en cours et fin de gestion 
 Ce tableau porte exclusivement sur les versements en titre 3 (SCSP) :
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le tableau ci-dessous récapitule les crédits en titre 6 (dépenses d’intervention) versés par chaque action du P172 à chacune des OSI, TGIRI et organisme assimilé aux OSI du P172 :
 
@@ -11145,7 +10882,6 @@ Le tableau ci-dessous récapitule les crédits en titre 6 (dépenses d’interve
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 285 -->
 
 <!-- tableau id=p285-t114 pages=285 -->
 | Opérateur Réalisation 2019 Prévision 2020 Réalisation2020 | ETPT rémunérés par ce programme ou d'autres | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
@@ -11196,7 +10932,6 @@ Le schéma d’emploi exécuté est positif à +311 ETP, sur un total de 63 157 
 Ce résultat est principalement dû aux effets conjoncturels liés à la prolongation des CDD et des contrats doctoraux suite à la crise sanitaire, qui ont eu pour effet de maintenir en poste des personnels initialement censés partir en cours d'année.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -11243,7 +10978,6 @@ Les orientations stratégiques à horizon 2025 ont fixé les objectifs suivants�
 En 2020, l’Académie a organisé 20 séances plénières essentiellement en visioconférence compte tenu de la crise sanitaire (doublement par rapport à 2019). Ces séances ont été préalablement instruites par 10 séances du Conseil académique et 29 réunions de Bureau. Elles ont été précédées de 6 RENCONTRES-DEBATS.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 287 -->
 
 Le Séminaire annuel du 28 octobre 2020 a été organisé sur le thème « Quelles transitions technologiques pour quelle transition écologique ? Agir dans ce contexte incertain et controversé
 
@@ -11286,7 +11020,6 @@ Par ailleurs, le Président de l’académie des technologies a lancé deux miss
 - Développer l’impact des technologies auprès des jeunes générations, le but visé étant de contribuer à une meilleure appropriation des technologies par les jeunes, de faciliter leur participation aux débats relatifs à la relation entre technologie et société et à promouvoir auprès d’eux l’attractivité des métiers à dimension technologique.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 L’Académie a pris part aux débats organisés par l’OPECST lors des auditions publiques sur la production d'énergie par le secteur agricole, les nouvelles tendances de la recherche sur l’énergie : les énergies renouvelables et sur les apports des sciences et des technologies à la restauration de Notre-Dame de Paris. Elle a rendu un avis à la Cour des comptes dans la cadre de l’enquête sur l’adaptation des infrastructures numériques aux besoins de l’enseignement supérieur et de la recherche (réseau/calcul/stockage). Elle a été auditionnée par le CESE sur la recherche partenariale et l’innovation dans le cadre du projet de loi de programmation pluriannuelle.
 
@@ -11318,7 +11051,6 @@ L’année 2021 sera également l’occasion de célébrer en novembre 2021 les 
 [^1]: [1] L’élection des nouveaux membres 2020 a été reportée à novembre 2021 en raison de la crise sanitaire
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 289 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -11363,7 +11095,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p290-t144 pages=290 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11422,7 +11153,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 291 -->
 
 <!-- tableau id=p291-t142 pages=291 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11477,7 +11207,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### ANR - AGENCE NATIONALE DE LA RECHERCHE
 
@@ -11517,7 +11246,6 @@ En 2020, l’ANR a travaillé de concert avec ses tutelles, afin de mettre en pl
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 293 -->
 
 Sur le programme 172, le montant des crédits votés en LFI 2020 était de 766,36  M€ en AE et 738,04 M€ en CP, dont 29,64 M€ (AE=CP) positionnés sur le titre 3 (catégorie 32) et 736,71 M€ en AE et 708,40 M€ en CP sur le titre 6 (catégorie 64).
 
@@ -11552,7 +11280,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p294-t142 pages=294 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11614,7 +11341,6 @@ Un autofinancement de 67,8 M€ est dégagé sur l'exercice 2020.
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 295 -->
 
 <!-- tableau id=p295-t142 pages=295 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -11678,7 +11404,6 @@ Un autofinancement de 67,8 M€ est dégagé sur l'exercice 2020.
 Le tableau des autorisations budgétaires du compte financier fait apparaître une progression du solde budgétaire par rapport au BI passant d’un solde excédentaire de 791 k€ à 39,7 M€. Cette variation entre le BI 2020 et son exécution s’explique par :
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### En autorisations d’engagement :
 
@@ -11727,7 +11452,6 @@ L'ANR a bénéficié en 2019 d'un relèvement de +10 ETPT de ses emplois sous pl
 L'écart entre la prévision et l'exécution 2020 du nombre d'emplois s'explique par l'augmentation de 5 ETPT des emplois hors plafond.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 297 -->
 
 ### BRGM - BUREAU DE RECHERCHES GÉOLOGIQUES ET MINIÈRES
 
@@ -11764,7 +11488,6 @@ Concrètement, sa stratégie scientifique, et par conséquent ses investissement
 Afin d’asseoir cette ambition scientifique, le BRGM renforce et diversifie ses partenariats, réaffirme une stratégie européenne et internationale, et met en place une politique volontariste de transfert des résultats de la recherche en appui à l’expertise, notamment publique, et à l’innovation.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -11825,12 +11548,10 @@ En région Centre Val-de-Loire un important programme pluri annuel autour de la 
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 299 -->
 
 Outre sa subvention prévue en LFI, le BRGM a reçu en 2020 notamment un complément de SCSP de 0,8  M€ pour compenser les difficultés financières découlant de la crise sanitaire, ainsi qu'un complément de 0,05  M€ pour financer la prolongation de contrats de travail (notamment doctorants) ayant été perturbés par le confinement.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -11876,7 +11597,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 301 -->
 
 <!-- tableau id=p301-t142 pages=301 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -11926,7 +11646,6 @@ La R&D du CEA s’appuie sur un socle de connaissances de recherche fondamentale
 L’ANR a lancé, en 2020, un appel à manifestation d’intérêt sur les équipements structurants pour la recherche (ESR/Equipex+) doté de 422 M€. Cet appel vise à participer au financement de nouveaux équipements de recherche fortement mutualisés et au renforcement du leadership scientifique français dans toutes les thématiques, notamment en s’appuyant sur le numérique. Le CEA est partenaire ou coordinateur de 23 projets sélectionnés, en décembre 2020, dont 17 projets en recherche fondamentale.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 Au cours de l’année 2020, le CEA a engagé avec les services de l’État un dialogue afin de définir les lignes directrices et le contenu du prochain contrat d’objectifs et de performance pour la période 2021-2025. Un bilan du période précédente 2016-2020 a été réalisé à cette occasion. La signature du nouveau contrat est envisagée pour mi-2021.
 
@@ -11961,7 +11680,6 @@ Jouvence des expériences du LHC. Les premiers éléments ont été livrés pour
 PIP-II/Dune. Le comité directeur des TGIR a décidé, en juillet, le financement des contributions en nature de la France pour l’accélérateur, suite à l’évaluation positive du haut-conseil des TGIR.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 303 -->
 
 ### Action 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé
 
@@ -11990,7 +11708,6 @@ Un système de diagnostic sans lentille de terrain avec son électronique embarq
 Le CEA a enfin progressé vers l’obtention d’un démonstrateur de pancréas sur puce, même si la crise sanitaire a perturbé l’avancement. Les progrès concernent la réalisation d’un modèle 3D d’îlots de Langerhans simplifiés, mimant la sécrétion d’insuline, la fabrication de ces îlots et leur implantation dans des puces microfluidiques.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### Action 16 – Recherches scientifiques et technologiques en sciences et techniques de l’information
 
@@ -12029,7 +11746,6 @@ Le CEA propose à ses partenaire une plateforme open source et des outils pour l
 Dans le cadre de la plateforme logicielle CIVA, le CEA a intégré de nouvelles fonctionnalités de diagnostic automatique, basées sur l’apprentissage statistique, permettant ainsi d’augmenter la fiabilité et la productivité des inspections (contrôle non destructif).
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 305 -->
 
 En sécurité matérielle, les travaux ont porté sur le design de fonctions et d’architectures de sécurisation des circuits intégrés FDSOI, avec la spécification d’un premier véhicule de test destinée à simplifier l’intégration et l’évaluation de nouvelles fonctions de sécurité.
 
@@ -12066,7 +11782,6 @@ La crise sanitaire a entrainé un retard dans la livraison du nouveau bâtiment 
 Les chercheurs du CEA, au sein du Laboratoire des sciences du climat et de l’environnement (LSCE – unité mixte de recherche CEA, CNRS, UVSQ), contribuent aux travaux du GIEC qui ont établi et quantifié l’origine anthropique du changement climatique. La priorité est désormais à l’amélioration des prévisions des changements en cours, et de leurs impacts sur l’environnement et la société en soutien des politiques publiques  : évolution des climats passés récents, cycles biogéochimiques globaux et impacts environnementaux, suivi de la composition de l’atmosphère depuis le sol et l’espace, simulation à haute résolution sur le temps long.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 Dans le cadre de l’appel à projets ESR/Equipex+, le projet GAIA Data impliquant le LSCE a pour ambition de développer et mettre en œuvre une infrastructure distribuée de données et de services dédiée à l’observation et à la modélisation, et de disposer d’un système intégré de données du système Terre.
 
@@ -12119,7 +11834,6 @@ Une nouvelle carte de référence des retombées radioactives, en France et dans
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 307 -->
 
 Outre la subvention SCSP prévue en LFI, le CEA a reçu en 2020 notamment les compléments de SCSP suivants:
 
@@ -12151,7 +11865,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p308-t142 pages=308 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12209,7 +11922,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 309 -->
 
 <!-- tableau id=p309-t136 pages=309 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12245,7 +11957,6 @@ Enfin, tirant à chaud les conséquences de la crise sanitaire mondiale liée à
 L’établissement a par ailleurs réaffirmé sa volonté de mieux aligner sa gestion des moyens avec ses grands objectifs stratégiques. A cet égard, le schéma directeur des fonctions support a entamé sa première année d’exécution.  En sus des objectifs centrés autour de l’amélioration de l’efficience de ses services et de la satisfaction des utilisateurs, ce schéma directeur a mis en avant deux ambitions essentielles : mieux appréhender et réduire les risques, d’une part et, d’autre part, contribuer plus activement à la politique de responsabilité sociétale et environnementale du Cirad.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 La crise du Covid-19 aura fortement impact le pilotage et la gestion de projets en 2020 compte tenu de la fermeture de l’accès de nombreux terrains du sud. Cette situation aura eu un impact sur l’avancée et l’exécution des projets. Néanmoins le portefeuille de contrats aura continué sa progression comme au cours de l’année précédente. Cette situation démontre que la stratégie proactive de développement des ressources porte ses fruits, notamment vis-à-vis des bailleurs de la recherche et du développement.
 
@@ -12288,7 +11999,6 @@ La crise du Covid-19 aura fortement impact le pilotage et la gestion de projets 
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 311 -->
 
 Outre la subvention prévue en LFI, le CIRAD a reçu en 2020 notamment un complément de SCSP de 2,2  M€ pour compenser les difficultés financières découlant de la crise sanitaire, ainsi qu'un complément de 0,07  M€ pour financer la prolongation de contrats de travail (notamment doctorants) ayant été perturbés par le confinement.
 
@@ -12336,7 +12046,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p312-t136 pages=312 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12378,7 +12087,6 @@ En novembre 2019, le CNRS a lancé sa feuille de route pour la Science Ouverte a
 Dès 2019, le CNRS a rendu obligatoire pour ses scientifiques le dépôt de leur production scientifique dans HAL, ainsi que le compte rendu annuel des chercheurs et des chercheuses (CRAC). En 2020, la mesure est allée plus loin encore en demandant le dépôt du texte intégral des publications, et en étendant la mesure du CRAC au RIBAC (équivalent du CRAC pour les SHS). Chaque année, le CNRS mesure les effets sur l’ouverture de la production scientifique et constate une progression : les publications de 2018 observées en 2020 sont à 61 % en accès ouvert. Près de 90 % des publications du CNRS en accès ouvert le sont grâce aux archives ouvertes. Les archives ouvertes restent donc une des voies les plus efficaces pour l’accès ouvert des publications.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 313 -->
 
 ### La bibliodiversité et le soutien à plusieurs initiatives exemplaires
 
@@ -12409,7 +12117,6 @@ Sur le plan International, le CNRS s’est engagé comme membre de l’associati
 La crise sanitaire a eu un impact significatif sur l'activité internationale du CNRS, qui a accompagné ses chercheurs et adapté ses dispositifs pour maintenir l’intensité de sa coopération internationale. Un IRL au Japon a par exemple obtenu un financement ANR pour un projet sur le Covid-19. Les rencontres ont été dans la mesure du possible maintenues sur un format virtuel, telles que la participation du PDG du CNRS au STS Forum ou la cérémonie de signature de l’IRL (International Research Laboratory) CROSSING avec Naval Group, l’IMT et 3 universités australiennes.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### Faits marquants de l’année 2020
 
@@ -12456,7 +12163,6 @@ La pluridisciplinarité et l’interdisciplinarité de l’établissement ont pe
 Lutter contre les fake news, décrypter et expliquer au grand public, accompagner les politiques, répondre aux médias, le CNRS a, sans relâche, communiqué pour transmettre des informations scientifiques fiables. Pour faire progresser la connaissance et être utile à la société, il a donné accès aux travaux et aux données de la recherche car ils sont du patrimoine commun.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 315 -->
 
 Pendant la crise sanitaire, l’établissement a accentué ses efforts autour de sa mission d’information et de vulgarisation de la science auprès du grand public avec une série quotidienne de podcasts dédiés à l’épidémie sur les réseaux sociaux, la mise en accès libre de la revue Carnets de science pendant le confinement, la publication de contenus dédiés au Covid-19 sur le site d’information scientifique CNRSlejournal.fr et la création d’une page dédiée Coronavirus : sur le front scientifique, sur le site web cnrs.fr, pour présenter tous les articles et documents produits par l’établissement.
 
@@ -12489,7 +12195,6 @@ La qualité de vie au travail, l’accompagnement professionnel et l’articulat
 La crise sanitaire a eu un impact significatif sur l'activité internationale du CNRS. La stratégie globale n’a pas changé mais l’accompagnement des chercheurs dans les premières phases de la crise a été amplifié et les dispositifs adaptés pour remplir au mieux l’ensemble des objectifs de coopérations scientifiques dans tous les domaines d’expertise du CNRS, des sciences humaines et sociales aux sciences dites dures.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 Si au printemps, une majorité des chercheurs en mission courte ou moyenne durée ont préféré écourter leur séjour et rentrer en France face à l’incertitude du développement de la pandémie, certains ont eu recours au soutien du réseau des bureaux du CNRS à l’étranger. La fermeture progressive des frontières a rendu l’exercice de rapatriement complexe. Chaque année, ce sont plus de 55 000 chercheurs du CNRS qui partent en mission à l’étranger et en Europe pour mener des recherches en équipe, conduire des missions de terrain, participer à des congrès ou encore dispenser des enseignements. L’épidémie de Covid-19, bloquant bon nombre de missions, n’a fait que retarder les projets et ne les a pas remis en question. Pour le CNRS, il y a donc eu adaptation ou simple « glissement » des calendriers.
 
@@ -12520,7 +12225,6 @@ Le CNRS a mené plusieurs actions pour accélérer la réflexion pour une recher
 - Mission de la NASA « Mars 2020 », qui embarque sur le rover « Perseverance » l’instrument franco-américain SuperCam à destination de la planète rouge.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 317 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -12637,12 +12341,10 @@ Concernant la mise en œuvre de la LPR, le CNRS rendra possible le recrutement d
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 319 -->
 
 Outre la subvention prévue en LFI, le CNRS a reçu en 2020 notamment un complément de SCSP de 1,90 M€ pour financer la prolongation de contrats de travail (notamment doctorants) ayant été perturbés par le confinement.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -12688,7 +12390,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 321 -->
 
 <!-- tableau id=p321-t144 pages=321 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -12750,7 +12451,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p322-t128 pages=322 -->
 - **Unité** : (en milliers d'euros)
@@ -12798,7 +12498,6 @@ Selon sa convention constitutive, Genopole constitue un pôle de recherche et de
 Parc d’innovation centré sur les sciences du génome, Genopole rassemble en un même lieu 2 300 personnes, réparties au sein de 17 laboratoires académiques, de 26 plates-formes mais aussi de 83 entreprises dont Genopole a soutenu la création, le développement ou l’implantation sur le site. Ses objectifs sont multiples et visent principalement à créer et soutenir des entreprises de biotechnologie et le transfert de technologies vers le secteur industriel, favoriser le développement de la recherche en génomique, post-génomique et sciences associées et développer des enseignements de haut niveau dans ces domaines.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 323 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -12839,7 +12538,6 @@ Les efforts de Genopole porteront sur :
 - Enfin, fort de sa labellisation EU-BIC, obtenue en décembre 2020 auprès de la Commission Européenne, Genopole entend pour les prochaines années redoubler ses efforts dans le positionnement du cluster à l’échelle européenne et dans son rôle stratège sur des questions aussi importantes que les thérapies innovantes ou encore la place de la génomique numérique en santé et pour l’environnement.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p324-t150 pages=324 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -12883,7 +12581,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 325 -->
 
 <!-- tableau id=p325-t142 pages=325 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12935,7 +12632,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p326-t161 pages=326 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12967,7 +12663,6 @@ Institué par le décret n° 84-428 du 5 juin 1984, l’Institut français de re
 Le projet de l’institut à l’horizon 2030, a été présenté en conseil d’administration en juin 2018. Il est structuré autour de quatre ambitions que l’on peut résumer dans les mot- clés suivants : « être un acteur en prise avec la société », « comprendre et prévoir l’évolution de l’océan à l’horizon 2100, en consolidant le cercle vertueux entre la recherche, l’expertise en appui aux politiques publiques et l’innovation », « être un moteur de l’innovation », « être un catalyseur pour les sciences et technologies marines ». Sa déclinaison dans un contrat d’objectifs et de performances 2019-2023 a été approuvée par le conseil d’administration en 2019 et signée le 8 juin 2020.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 327 -->
 
 ### Perspectives 2021
 
@@ -12994,7 +12689,6 @@ Les éléments qui suivent exposent quelques points spécifiques de l’activit�
 - L’Ifremer se mobilise dans la perspective des événements internationaux prévus en 2020 et reportés à 2021, dont (i) le Congrès mondial de la Nature (UICN) à Marseille en janvier 2021 ; (ii) la 2e conférence des Nations Unies sur l’océan (date inconnue, Lisbonne) ; (iii) la COP15 Biodiversité (date inconnue, Kunming) ; (iv) la COP26 Climat (date inconnue, Glasgow).
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p328-t150 pages=328 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13041,7 +12735,6 @@ Outre la subvention prévue en LFI, l'IFREMER a reçu notamment en 2020:
 - un complément de 0,08 M€ pour financer la prolongation de contrats de travail (notamment doctorants) ayant été perturbés par le confinement.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 329 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -13087,7 +12780,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p330-t144 pages=330 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13148,7 +12840,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 331 -->
 
 <!-- tableau id=p331-t142 pages=331 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13205,7 +12896,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### IHEST - INSTITUT DES HAUTES ETUDES POUR LA SCIENCE ET LA TECHNOLOGIE
 
@@ -13240,7 +12930,6 @@ En 2020, l’IHEST a vu ses activités impactées. Les programmes et planning de
 Trois départs ont été enregistrés 1 agent en février et 2 agents en septembre 2020. Les profils de ces postes ont pu être retravaillés. Ils ont ainsi permis de créer un poste de directeur pédagogique et d’internaliser cette fonction essentielle au sein de l’institut mais également de revoir les périmètres d’intervention du responsable de la gestion administrative, financière et Ressources Humaines, et celle de l’attachée de direction. La masse salariale initialement prévue n’a pas été consommée dans sa totalité.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 333 -->
 
 <!-- tableau id=p333-t150 pages=333 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13279,7 +12968,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p334-t142 pages=334 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13337,7 +13025,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 335 -->
 
 <!-- tableau id=p335-t142 pages=335 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -13395,7 +13082,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p336-t136 pages=336 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13429,7 +13115,6 @@ La recherche ayant pour objet l'étude des populations sous tous leurs aspects c
 Les activités scientifiques de l’Ined s’organisent autour de dix unités thématiques de recherche, deux unités mixtes de service, trois pôles méthodologiques (approche biographique et multi-niveaux, perspectives internationales, vieillesses et vieillissements) et six services d’appui à la recherche (enquêtes et sondages, méthodes statistiques, informatique et systèmes d’information, éditions, relations internationales et partenariales, communication). Les orientations scientifiques se concrétisent par des projets de recherche collectifs (les projets phares, au nombre d’une trentaine, bénéficient de l’essentiel des moyens humains et financiers de l’institut et associent un ou plusieurs partenaires extérieurs, français ou étrangers) auxquels s'ajoutent les projets personnels des chercheurs (dits projets simples, relatifs à des recherches émergentes ou expérimentales encore non affiliées à des projets phares ou à des projets ponctuels correspondant à des contrats de courte durée).
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 337 -->
 
 Son rôle prééminent dans les enquêtes auprès des ménages comme instrument de connaissance sociologique et démographique a conduit l’Ined à se doter d'un service spécialisé, le service des enquêtes et sondages, qui pilote les opérations de collecte de données requises par les projets des chercheurs de l'Ined. Ce service travaille de plus en plus en partenariat avec d'autres institutions (INSEE, INSERM, Santé publique France …). Ces activités d'enquête conduisent également à des travaux de valorisation méthodologique et scientifique.
 
@@ -13454,7 +13139,6 @@ Le conseil d’administration de l’Ined a approuvé le 10 décembre 2020 les o
 - d’une stratégie nationale et internationale déclinée en 5 orientations : positionnement institutionnel et politique de site de l’Ined ; place et attractivité sur le plan international ; pour une science de la population partagée ; développer le lien « science et société » ; accompagner la recherche.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 L’année 2021 va être marquée par la discussion entre la direction de l’Ined et ses tutelles en vue de conclure le contrat d’objectif et de performance de l’établissement.
 
@@ -13488,7 +13172,6 @@ L’Ined a d’ores et déjà réussi son intégration au sein du Campus Condorc
 Outre sa subvention prévue en LFI, l'INED a reçu notamment un complément de 0,17 M€ pour financer la prolongation de contrats de travail (notamment doctorants) ayant été perturbés par le confinement.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 339 -->
 
 ### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -13534,7 +13217,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p340-t144 pages=340 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -13596,7 +13278,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 341 -->
 
 <!-- tableau id=p341-t128 pages=341 -->
 - **Unité** : (en milliers d'euros)
@@ -13649,7 +13330,6 @@ Les missions d’INRAE sont définies par le décret n° 2019-1046 du 10 octobr
 L'institut a pour missions de réaliser, d'organiser et de coordonner, à son initiative ou à la demande de l'État, tous travaux de recherche scientifique et technologique dans les domaines de l'agriculture, de l'alimentation, de la forêt, de l'environnement, de l'eau, de la biodiversité, de la bioéconomie, de l'économie circulaire, de la gestion durable des territoires et des risques dans les champs de compétence précités.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -13680,7 +13360,6 @@ L’ensemble de ces ambitions est décliné au sein des contrats d’objectifs e
 - Axe 3 – Soutenir une politique volontariste d’innovation, de valorisation et de transfert vers les filières économiques et la société ;
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 343 -->
 
 - Axe 4 – Promouvoir des stratégies de sites et renforcer la coopération avec l’enseignement supérieur ;
 
@@ -13731,7 +13410,6 @@ Cinq grandes orientations scientifiques articulent des priorités de recherche p
 - Mobiliser la science des données et les technologies du numérique au service des transitions.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 Trois orientations de politique générale fournissent un cadre pour la réalisation des recherches selon ces orientations scientifiques, et pour la vie collective :
 
@@ -13805,12 +13483,10 @@ Trois orientations de politique générale fournissent un cadre pour la réalisa
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 345 -->
 
 Outre la subvention prévue en LFI, l'INRAE a reçu en 2020 un complément de SCSP de 0,97  M€ pour financer la prolongation de contrats de travail (notamment doctorants) ayant été perturbés par le confinement.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -13856,7 +13532,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 347 -->
 
 <!-- tableau id=p347-t144 pages=347 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -13918,7 +13593,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p348-t128 pages=348 -->
 - **Unité** : (en milliers d'euros)
@@ -13969,7 +13643,6 @@ Régi par le décret n° 85-831 du 2 août 1985 modifié par le décret n° 2014
 Inria repose sur un modèle organisationnel agile et original, complémentaire du reste de l’enseignement supérieur et de la recherche (ESR) français : l’équipe-projet (EP). Une équipe-projet rassemble classiquement de 10 à 30 personnes autour de quelques chercheurs permanents et d’une feuille de route de recherche et d’innovation. Elle est créée pour une durée courte (4 ans, renouvelée en moyenne une fois) et évaluée tous les 4 ans dans le cadre d’une évaluation nationale de son domaine de recherche. Ce modèle ressemble à celui de laboratoire au sens anglo-saxon du terme avec l’avantage d’être plus pérenne car ne reposant pas sur un seul chercheur permanent. Ce modèle, éprouvé depuis plus de 50 ans, favorise la prise de risque scientifique, notamment à travers l’interdisciplinarité et les partenariats industriels, promeut le développement de technologies qui sont souvent au cœur de l’activité scientifique, et accompagne les démarches entrepreneuriales.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 349 -->
 
 Inria peut donc être vu comme une infrastructure de recherche et d’innovation, opérant un «  portefeuille » de 200 équipes-projets (dont 80 % sont communes avec les universités et les autres organismes de recherche), elles-mêmes rattachées à l’un des 8 centres de recherche présents sur le territoire national : Paris, Saclay, Lille, Rennes, Bordeaux, Grenoble, Nancy, et Sophia-Antipolis. Conformément au contrat d’objectifs et de performance (COP) d’Inria pour la période 2019-2023, un 9ème centre est en création à Lyon, où plus d’une centaine de scientifiques Inria sont déjà présents.
 
@@ -13998,7 +13671,6 @@ Pour 2021, au-delà de la mise en œuvre des mesures contenues dans la loi de pr
 - La politique d’attractivité, et notamment la diversification des voies de recrutement : en 2020, les actions mises en œuvre ont permis de doubler les recrutements sans dégradation du niveau scientifique ;
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 - La participation aux grands programmes scientifiques et technologiques, en particulier le Plan quantique ;
 
@@ -14046,7 +13718,6 @@ Pour 2021, au-delà de la mise en œuvre des mesures contenues dans la loi de pr
 Outre la subvention prévue en LFI, l'INRIA a reçu en 2020 un complément de SCSP de 0,25 M€ pour financer la prolongation de contrats de travail (notamment doctorants) ayant été perturbés par le confinement.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 351 -->
 
 ### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -14092,7 +13763,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p352-t144 pages=352 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -14154,7 +13824,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 353 -->
 
 <!-- tableau id=p353-t128 pages=353 -->
 - **Unité** : (en milliers d'euros)
@@ -14204,7 +13873,6 @@ L’Inserm est entièrement dédié à la recherche biologique, médicale et à 
 Dans le cadre de la crise sanitaire liée à la Covid-19, l’Inserm s’est très activement impliqué dans la lutte contre la maladie, que ce soit au travers de la cellule REACTing permettant d'apporter une réponse "recherche" aux crises sanitaires mondiales ou des laboratoires de recherche via le développement de projets de recherche financés sur ressources propres ou par des financements venant des ministères de tutelle comme Discovery (essai clinique de repositionnement de molécules thérapeutiques), Covireivac (plateforme vaccinale), French-Covid, Cov-Contact ou encore Epicov et Sapris (cohortes et analyses de santé publique).
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 L’Inserm joue également un rôle stratégique dans le progrès des connaissances sur le vivant et les maladies ainsi que leur diffusion agissant par là pour et avec la société.
 
@@ -14225,7 +13893,6 @@ L’Inserm et sa filiale Inserm-Transfert participent activement à la valorisat
 Enfin, l’Inserm inclut en son sein l’ANRS (agence nationale de recherche sur le Sida et les hépatites virales), qui structure et finance les recherches sur ces virus. Par sa connaissance des questions de santé mondiale et son savoir-faire, l’ANRS a pu apporter un appui à REACTing durant la crise Covid-19, et financer des projets de recherche dédiés au Covid-19 dans les pays du Sud.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 355 -->
 
 <!-- tableau id=p355-t150 pages=355-356 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14283,7 +13950,6 @@ Enfin, l’Inserm inclut en son sein l’ANRS (agence nationale de recherche sur
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 Outre la subvention prévue en LFI, l'INSERM a reçu en 2020 notamment les compléments suivants:
 
@@ -14320,7 +13986,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 357 -->
 
 <!-- tableau id=p357-t142 pages=357 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14382,7 +14047,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Le compte financier 2020 fait apparaître une sous-consommation des dépenses de fonctionnement et d’investissement par rapport à la prévision du budget initial. Cette situation résulte de la mobilisation des unités Inserm dans la lutte contre le Covid-19 les ayant conduit à mettre parfois en attente leurs précédents contrats au profit des nouveaux financements reçus au titre du Covid-19 et non encore totalement consommés fin 2020.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 L’Inserm a bénéficié de financements complémentaires en 2020 non prévus au budget initial, en raison de la forte mobilisation des équipes sur les recherches sur la Covid-19. A ce titre l’établissement a obtenu de nombreux financements de la part des ministères de tutelle, de l’ANR et de l’Union européenne pour financer ces recherches.
 
@@ -14441,7 +14105,6 @@ L’Inserm a bénéficié de financements complémentaires en 2020 non prévus a
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 359 -->
 
 ### IPEV - INSTITUT POLAIRE FRANÇAIS PAUL-EMILE VICTOR
 
@@ -14474,7 +14137,6 @@ Au total, 42 projets scientifiques ont ainsi été reportés, les 57 restants é
 La majeure partie des activités scientifiques et technologiques soutenues par l’Institut prennent place dans le cadre de collaborations internationales dont la station Concordia, objet d’une collaboration à parité entre la France et l’Italie . La station Concordia constitue l’une des trois seules stations permanentes présentes sur le plateau continental antarctique.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 En complément de ces missions premières, l’Institut polaire gère également la plateforme nationale des archives polaires et contribue fortement à faire connaître ces milieux auprès du grand public par un large éventail d’actions de médiation scientifique.
 
@@ -14502,7 +14164,6 @@ En parallèle, à l’initiative conjointe du directeur de l’IPEV et du Préfe
 [^1]: 1 Le 9e membre initial, les Expéditions Polaires Françaises (EPF) ont démissionné du conseil d’administration en décembre 2020.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 361 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -14548,7 +14209,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p362-t144 pages=362 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14609,7 +14269,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 363 -->
 
 <!-- tableau id=p363-t142 pages=363 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14669,7 +14328,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 ### IRD - INSTITUT DE RECHERCHE POUR LE DÉVELOPPEMENT
 
@@ -14698,7 +14356,6 @@ L’IRD est une communauté riche de plus de 2 112 agents (876 chercheurs et 1�
 Pour conduire son action, il est structuré en trois grands pôles : Science ; Développement, enjeux globaux et partenariats ; et Appui à la recherche et au rayonnement scientifique international. Son dispositif de recherche s’appuie sur 76 unités de recherche. Afin d’organiser ses collaborations, l’IRD s’appuie sur un réseau de représentations à l’étranger, en Outre-mer français, et auprès d’organisations internationales et européennes. Grâce à ce réseau, l’Institut peut mettre la coopération scientifique avec les pays en développement (PED) au cœur de la stratégie nationale et européenne de la recherche et de l’aide au développement. Ce réseau s’inscrit dans une dynamique de mutualisation avec les organismes français d’enseignement supérieur et de recherche (CIRAD, CNRS, MNHN, universités...).
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 365 -->
 
 En métropole, la politique de site de l’IRD se décline autour de différentes implantations (Montpellier, Paris et Île-de-France, Toulouse, Aix-Marseille, Grenoble, Brest, Nice, Clermont-Ferrand) organisées en quatre délégations régionales (Île-de-France, Occitanie, Sud-Est et Ouest). Au sein de chacun de ces sites, l’Institut s’est investi dans la dynamique de structuration portée par la loi ESR du 22 juillet 2013, le Programme d’investissements d’avenir (PIA), tant à l’échelle des établissements (IDEX, I-SITE) qu’à celle des structures de recherche (Labex, Equipex) et les politiques de site, et plus récemment dans les différents volets du Plan de relance.
 
@@ -14750,7 +14407,6 @@ Un nouveau contrat d’objectifs et de performance pour la période 2021 – 202
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 Outre la subvention prévue en LFI, l'IRD a reçu en 2020 un compléments de 0,16 M€ pour financer la prolongation de contrats de travail (notamment doctorants) ayant été perturbés par le confinement.
 
@@ -14781,7 +14437,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 367 -->
 
 <!-- tableau id=p367-t142 pages=367 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14841,7 +14496,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p368-t142 pages=368 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14906,7 +14560,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 ## RECHERCHE SPATIALE
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Recherche spatiale Programme n° 193 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -14925,7 +14578,6 @@ Preuve de la résilience du secteur face à la crise, dans le domaine des lanceu
 La filière des télécommunications par satellites a également résisté malgré une année complexe qui a vu la mise sous protection du chapitre 11 d’Intelsat ou la faillite de projets de mégaconstellations comme OneWeb finalement racheté en juillet par le gouvernement britannique et l'opérateur indien Bharti Global. Alors que soixante-huit satellites avaient été lancés par Arianespace en février et mars 2020, le déploiement de la constellation a repris en décembre avec le lancement de trente-six satellites supplémentaires, première mission commerciale opérée par Arianespace depuis le site de Vostochny. En 2020, le marché des satellites géostationnaires a connu un rebond avec une vingtaine de satellites commandés dans le monde dont huit auprès d’Airbus Defence & Space et de Thales Alenia Space qui conservent ainsi leur position dominante, dans un contexte ou la moitié des appels d’offres commerciaux était destinée de manière ‘privilégiée’ à l’industrie US via l'accompagnement financier donné par la Commission Fédérale des Communications américaine (FCC) pour le renouvellement anticipé des flottes de satellites en bande C d’Intelsat et de SES permettant de libérer une partie du spectre pour la future 5G. Les opérateurs sont toutefois toujours demandeurs d’innovations (flexibilité d’usage accrue, 5G, liens optiques…) et le CNES a engagé plusieurs programmes de R&D importants en 2020 en soutien à l’industrie nationale.
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Recherche spatiale Programme n° 193 371 -->
 
 Dans le domaine de l’observation de la Terre, d’importants contrats ont été remportés par l’industrie française en 2020 concernant les nouvelles Sentinels de Copernicus. Il s’agit de la maîtrise d’œuvre de la mission CHIME (mission hyperspectrale pour l’agriculture, la biodiversité, la caractérisation des propriétés des sols etc…) et des charges utiles pour les missions CO2M (mesure du CO2), LSTM (mesure de température des sols) et CRISTAL (topographie des glaces et des neiges polaires). Ce programme européen d’observation de la Terre compte désormais sept satellites en orbite dont le dernier, Sentinel 6A pour la mesure de l’élévation du niveau de la mer et l’épaisseur de la couche de glace, a été lancé en novembre 2020. Le CNES a également pu décider le développement de la mission Trishna en coopération avec l’agence spatiale indienne (ISRO), qui s’inscrit dans l’étude du cycle de l’eau. Toujours dans le domaine de l’environnement et du climat, quinze projets ont été labellisés en 2020 par le Space Climate Observatory France dans les domaines de l'agriculture, l'épidémiologie par télédétection, le climat urbain, la dynamique du littoral, les mangroves, les inondations, etc...tous portés par des consortia fédérant la communauté scientifique, les pouvoirs publics et les entreprises du secteur privé. Plus généralement, les usages du spatial au profit des autres écosystèmes sont au cœur de l’action du CNES avec l’exploitation des données des missions SWOT et MicroCarb, l’usage du positionnement par satellite (GNSS) pour les véhicules autonomes, que ce soient des navettes, des engins agricoles ou des trains (projet Loc4Rail), ou encore concernant l’imagerie 3D avec l’emploi de l’intelligence artificielle dans le cadre du projet AI4GEO avec l’aide du PIA.
 
@@ -14938,7 +14590,6 @@ Au-delà du programme 193 « Recherche Spatiale » qui finance le programme mu
 2020 a été une année de transition pour le secteur spatial, et pour le CNES en particulier, qui a vu sa tutelle principale passer, à l’été, au Ministère de l’Économie, des Finances et de la Relance. En prévision du prochain Contrat d’Objectif et de Performance 2021-2025, le rapport d’évaluation du HCERES a été publié en décembre 2020, estimant que le CNES avait « atteint de façon satisfaisante, voire brillante, la grande majorité des objectifs stratégiques opérationnels et de moyens qui lui avaient été fixés par l’État ». Cette relation de confiance entre l’État et le CNES s’illustrera en 2021 avec le plan de relance spatial annoncé en septembre 2020 pour lequel le CNES a été nommé opérateur unique. Ce plan s’articule autour de plusieurs dispositifs dont l’ambition est de répondre aux besoins identifiés de l’ensemble de la filière française, tant en termes de domaines d’activités couverts (lanceurs et systèmes orbitaux, des briques technologiques aux applications en passant par des équipements), de typologie d’entreprises éligibles (startups, PME, ETI, grands groupes) que de diffusion sur le territoire national. En 2020, le Comité de concertation État industrie sur l’Espace (COSPACE) s’est également restructuré autour d’un comité opérationnel agile et resserré composé des trois directions générales concernées (DGRI, DGE, DGA), du CNES, du GIFAS et des principaux industriels de la filière. Ce comité opérationnel se réunit tous les mois et coordonne les travaux menés par différents groupes sur des problématiques comme la structuration de la filière équipementiers, les enjeux pour la France dans le domaine des vols suborbitaux ou encore les dispositifs de soutien au secteur aval.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Recherche spatiale Programme n° 193 BILAN STRATÉGIQUE PLR 2020 -->
 
 Au niveau européen, après plus de deux ans de négociations sur le règlement Espace 2021-2027, le Conseil et le Parlement Européen sont parvenus à un accord le 15 décembre ouvrant ainsi la voie à un accord final sur le texte. Lors de cette même réunion a été approuvé le règlement pour le programme cadre de recherche Horizon Europe. Dans la lignée des années passées, la France reste par ailleurs de loin le premier pays bénéficiaire des appels à candidature ouverts du programme H2020 Espace avec un retour géographique de 20,2 % du budget global alloué en 2020. La gouvernance des grandes instances européennes du spatial a fait l’objet de votes en 2020 pour des prises de fonction en 2021. A l’ESA, Jan Wörner (allemand) sera remplacé par Josef Aschabcher (autrichien), pour Eumetsat, Alain Ratier (français) sera remplacé par Phil Evans (britannique) et la future agence spatiale de l’Union européenne (EUSPA) sera dirigée par Rodrigo da Costa (portugais).
 
@@ -14964,7 +14615,6 @@ En termes de défense spatiale, début 2020, la création du Commandement de l�
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 373 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -15010,7 +14660,6 @@ Par construction, l’indice d’impact à 2 ans des publications d’une année
 Les indicateurs fournis pour les réalisations sont construits sur 80 % de la production annuelle réelle de l’année, en raison des mises à jour de la base qui se font sur une période de un ou deux ans pour chaque année. Il s’agit donc d’indicateurs semi-définitifs.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.2 – Chiffre d'affaires à l'export de l'industrie spatiale française rapporté aux investissements des cinq dernières années
 
@@ -15045,7 +14694,6 @@ Cette année encore, l’indicateur de « reconnaissance scientifique », qui 
 Les résultats estimés pour cette année, dans l’attente de la publication des chiffres 2020 (étude EUROSPACE pour le GIFAS publiée à l’été), devraient être dans la continuité de ceux de 2019 mais probablement en légère baisse. La crise sanitaire en 2020 a en effet conduit au décalage ou à l’annulation de commandes sur les marchés commerciaux et export où la filière spatiale française réalise plus de 50 % de son chiffre d’affaires. Malgré un contexte spatial en forte mutation avec une concurrence internationale exacerbée et malgré la crise sanitaire, l’industrie nationale continue d’avoir des résultats satisfaisants et des succès à l’export.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 375 -->
 
 Sur le marché des lancements, Arianespace a pu réaliser une performance supérieure à celle de 2019 avec 10 lancements (9 en 2019), dont 7 depuis le Centre Spatial Guyanais à Kourou, malgré sa fermeture au printemps pour raisons sanitaires. Malgré la pression commerciale exercée, en particulier par l’acteur américain SpaceX, Arianespace a réussi à capter 33 % du marché ouvert des lancements en orbite géostationnaire. En 2020, 7 contrats ont ainsi été signés, dont plusieurs pour Ariane 6 dont la mise en service opérationnelle apportera une amélioration de compétitivité importante.
 
@@ -15078,7 +14726,6 @@ Mode de calcul  : le marché « ouvert » est celui accessible à Arianespace e
 Limites et biais connus  : l’indicateur ne mesure pas les lancements vers les orbites basses, pour lesquelles les satellites lancés sont extrêmement variés. Sur ce marché, Ariane 5 est moins bien positionnée que Vega ou que les lanceurs de Space-X.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.2 – Coût moyen du lancement de satellites par le lanceur Ariane 5
 
@@ -15109,7 +14756,6 @@ Sur les dix lancements réalisés par Arianespace en 2020, sept lancements ont �
 Le coût du kilogramme lancé (indicateur 2.2) diminue, du fait du fort taux de remplissage des lanceurs Ariane 5 en 2020. Les efforts industriels sur les cycles de production Ariane 5 et surtout la future arrivée d’Ariane 6 devraient permettre d’obtenir progressivement une réduction significative des coûts. L’amélioration de la compétitivité, couplée au maintien de la fiabilité lanceur, et de la disponibilité opérationnelle au niveau de la base de lancement du CSG, sont les conditions à réunir pour résister à la pression grandissante sur le marché commercial. A ce titre, les engagements pris par la France et les autres États Membres lors de la conférence ministérielle de l’ESA en 2019 sur les programmes lanceurs sont cruciaux. Ils permettront en effet d’assurer la transition entre Ariane 5 et Ariane 6, d’améliorer la compétitivité des lanceurs européens, d’assurer la modernisation du CSG et de préparer l’avenir.
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 377 -->
 
 ### OBJECTIF
 
@@ -15164,7 +14810,6 @@ Les 10 projets pris en compte dans le calcul de l’indicateur sont donc :
 - Télécoms : ARGOS / SARSAT.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Concernant la tenue des coûts et des délais en développement
 
@@ -15200,7 +14845,6 @@ Commentaires techniques
 Sources des données : décompte effectué par le CNES.
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 379 -->
 
 Mode de calcul  : le premier sous-indicateur calcule le nombre de satellites de communication (géostationnaires et orbite basse, incluant donc les constellations auxquelles l’industrie française contribue telles que Iridium, Globalstar) et de navigation. Toutefois les satellites Galileo ne sont pas développés par l’industrie française et ne sont donc pas pris en compte.
 
@@ -15225,7 +14869,6 @@ Aucune désorbitation n’a été prise en compte cette année et on peut d’ai
 La demande institutionnelle européenne, au travers en particulier du programme COPERNICUS de l’Union européenne (lancement en novembre 2020 de Sentinel 6A qui emporte un instrument fourni par l’industrie française), du programme de météorologie d’EUMETSAT et du programme national de Défense (lancement du satellite CSO 2 en décembre 2020), reste un moteur indéniable en observation de la Terre. Cette bonne dynamique s’est poursuivie en 2020 avec les commandes institutionnelles françaises (charge utile TRISHNA) et européennes dans le cadre Copernicus (maîtrise d’œuvre française sur le satellite CHIME et les instruments des missions CO2M, LSTM et CRISTAL). En matière d’exportation de systèmes d’observation de la Terre, on notera en 2020 la mise en orbite du satellite d’observation Falcon Eye pour les Emirats Arabes Unis, alors que les nouveaux projets de commandes institutionnelles à l’export sont globalement reportés du fait de l’impact économique de la crise sanitaire de la Covid-19.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -15266,14 +14909,12 @@ Il reflète un engagement constant de la France dans le développement de la coo
 Pour la même raison que celle exposée ci-dessus, la réalisation du second sous-indicateur continue à rester à une valeur haute comme en 2019 par rapport aux années passées. Cet effet est localisé dans le temps jusqu’en 2020, correspondant à la fin du remboursement de la dette susmentionnée. Il ne doit pas faire oublier la montée en puissance de l’Union européenne et d’autres États européens (Allemagne, Italie et Royaume-Uni) en termes de budgets spatiaux et de contributions à l’ESA comme le Conseil au niveau Ministériel CMIN19 / SPACE19+ de Séville l’a dernièrement montré. Cette évolution traduit un plus grand partage européen d’une activité spatiale devenue plus mature. La part française reste encore toutefois supérieure au ratio du PNB français en Europe.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 381 -->
 
 Concernant le troisième sous-indicateur, la performance de taux de retour français sur la composante Espace du programme cadre européen de recherche H2020, atteint 20,2 % en 2020. Cet excellent résultat est une moyenne lissée sur les années N-1 et N, car les thèmes d’appels à proposition sont très variables chaque année. Ce taux de retour est bien supérieur au taux de contribution de la France au budget de l’Union Européenne.
 
 Sur la période 2014-2020, la France reste le premier pays bénéficiaire du programme H2020 Espace, devant l’Allemagne, l’Italie et l’Espagne. A partir de 2021, H2020 sera remplacé par Horizon Europe, programme dans lequel il n’y aura plus de volet Espace dédié et dont les principes de mise en œuvre sont encore en cours de finalisation . Pour cette raison, il n’est à ce jour pas possible de définir la tendance pour ce 3e sous-indicateur.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -15306,7 +14947,6 @@ Sur la période 2014-2020, la France reste le premier pays bénéficiaire du pro
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 383 -->
 
 <!-- tableau id=p383-t164 pages=383 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -15360,7 +15000,6 @@ Sur la période 2014-2020, la France reste le premier pays bénéficiaire du pro
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p384-t164 pages=384 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -15402,7 +15041,6 @@ Sur la période 2014-2020, la France reste le premier pays bénéficiaire du pro
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 385 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -15424,7 +15062,6 @@ Sur la période 2014-2020, la France reste le premier pays bénéficiaire du pro
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -15471,7 +15108,6 @@ Sur la période 2014-2020, la France reste le premier pays bénéficiaire du pro
 Le montant inscrit au projet de loi de finances (PLF) 2020 du programme 193 « Recherche spatiale » était de 2 033,63 M€ en autorisations d’engagement (AE) et en crédits de paiement (CP).
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 387 -->
 
 Deux amendements de l’Assemblée nationale ont modifié le montant des crédits inscrits au PLF :
 
@@ -15515,7 +15151,6 @@ Le calcul de la réserve de précaution s’est opéré en trois étapes :
 - un déport de gel a enfin été effectué du P172 vers le P193 à hauteur de 6 M€ imputé en totalité sur le CNES.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p388-t147 pages=388 -->
 - **Titre** : Au final la réserve de précaution initiale du programme est de 83,18 M€ en AE et en CP.
@@ -15538,7 +15173,6 @@ Deux modifications introduites par loi n° 2020-1473 du 30 novembre 2020 de fina
 - l’annulation du solde des crédits mis en réserve du CNES et d’EUMETSAT, soit 27,13 M€ en AE et en CP.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 389 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -15575,7 +15209,6 @@ Deux modifications introduites par loi n° 2020-1473 du 30 novembre 2020 de fina
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -15625,7 +15258,6 @@ La contribution française à l’ESA a été budgétée à hauteur de 1 401,01
 Sur l’action n° 01, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 190,27 M€ en AE et CP. Le montant des crédits de paiement versé est identique à celui de la programmation de la loi de finances initiale.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 391 -->
 
 ### ACTION
 
@@ -15675,7 +15307,6 @@ La contribution française à l’ESA a été budgétée à hauteur de 1 401,01
 Sur l’action n° 02, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 191,44 M€ en AE et CP. Le montant des crédits versé est identique à celui de la programmation de la loi de finances initiale.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -15723,7 +15354,6 @@ Le montant des crédits finalement versés au CNES à ce titre s’élève à 22
 La contribution française à l’ESA a été budgétée à hauteur de 1 401,01 M€ en LFI 2020.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 393 -->
 
 Sur l’action n° 03, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 149,50 M€ en AE et CP. Le montant de crédits versé est identique à celui de la programmation de la loi de finances initiale.
 
@@ -15767,7 +15397,6 @@ Le montant des crédits votés en LFI était de 140,66 M€ en AE et CP sur l�
 Le montant des crédits versés au CNES à ce titre s’élève à 105,09 M€ en AE et en CP, après application de la réserve de précaution correspondante à l'action et conformément aux disponibilités de crédits consécutives à la loi de finances rectificative pour 2020 du 30 novembre 2020.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -15815,7 +15444,6 @@ Le montant des crédits votés en LFI 2020 sur l’action n° 05 du programme 19
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 395 -->
 
 Les crédits finalement versés en 2020 au titre de l'action n° 05 s’élèvent à 271,95 M€ en AE et en CP.
 
@@ -15865,7 +15493,6 @@ Le montant des crédits votés en LFI 2020 sur l’action n° 06 du programme 1
 Les crédits finalement versés en 2020 au titre de l'action n° 06 s’élèvent à 77,46 M€ en AE et en CP.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -15911,7 +15538,6 @@ Le montant des crédits votés en LFI 2020 sur l'action n° 07 du programme 193 
 Les crédits finalement versés en 2020 au titre de l'action n° 07 s’élèvent à 44,22 M€ en AE et en CP.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 397 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -15934,7 +15560,6 @@ La contribution française appelée par EUMETSAT a été couverte par :
 - un prélèvement de 21,47 M€ du compte détenu par la France auprès du fonds de roulement d’EUMETSAT, le Member States Working Capital Fund.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -15974,7 +15599,6 @@ Les crédits disponibles sont de 549,26 M€ après application de la mise en r
 L’exécution en 2020 s’est élevée à 42,93 M€ en raison de l’annulation des 25,29 M€ de crédits mis en réserve ainsi que de l’annulation de 120 M€ de crédits disponibles de SCSP du CNES dans le cadre de la loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020. Pour information, les 120 M € de crédits disponibles annulés de SCSP du CNES ont été compensés par des subventions complémentaires du ministère des Armées.
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 399 -->
 
 - Transfert du CNES à l’ESA en 2020
 
@@ -16020,7 +15644,6 @@ Suite au dégel de la réserve de précaution dans le cadre de la loi n° 2020-1
 Le schéma d’emplois exécuté est légèrement positif, l’année 2020 étant exceptionnelle sur le plan des recrutements et des départs en raison de la situation sanitaire, des départs ayant été reportés sur 2021.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -16051,7 +15674,6 @@ Le contrat d’objectifs et de performance 2016-2020 « Innovation et inspirati
 - sur le plan scientifique : réussir les projets Microscope et Taranis ; conduire ou poursuivre le développement des contributions françaises aux missions communes avec des partenaires étrangers tels que la Chine pour Space Variable Object Monitor (SVOM) ou l’ESA pour Juice et Plato ; poursuivre les développements des nouvelles filières avancées en observation de la Terre (optique active) et en télécoms (satellite électrique, charge utile THD numérique).
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Recherche spatiale Programme n° 193 401 -->
 
 Concernant spécifiquement la sécurité et la défense, le contrat d’objectifs et de performance 2016-2020 assigne pour objectif au CNES de poursuivre ses travaux pour la direction générale de l’armement dans les domaines de l’observation de la terre, l’écoute électromagnétique, les télécommunications par satellites, la navigation, l’alerte avancée, la R&T (recherche et technologie) ainsi que les démonstrateurs et de développer, dans un cadre européen, des projets destinés à la sécurité et au plein usage de la dualité des technologies. A ce titre, les programmes d’avenir sont CSO-Musis, CERES, Syracuse 4 ou encore Telemak.
 
@@ -16070,7 +15692,6 @@ Parce que les effets du changement climatique, notamment sur les ressources en e
 En 2020, le CNES a poursuivi la dynamique enclenchée avec le « Space Climate Observatory », destiné à renforcer la coordination inter-agences contre le changement climatique, via notamment une mobilisation accrue des outils spatiaux. Cela donne lieu à la labellisation de projets qui apportent des analyses prospectives d’impact du changement climatique jusqu’à des propositions de mise en œuvre de politiques adaptatives, permettant à une collectivité ou à un décideur de faire face à des enjeux cruciaux comme le retrait du trait de côte, l’élévation des températures urbaines, l’extension des épidémies, la gestion des inondations.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2020 -->
 
 En exploration et en sciences spatiales, Mars reste la nouvelle frontière même si la Lune mobilise à nouveau nombre d’agences spatiales. Le CNES contribue ainsi à la mission MARS 2020 en coopération bilatérale avec la NASA grâce à la fourniture de l’instrument Supercam ; cette mission lancée le 30 juillet 2020 s’est posée avec succès sur le sol martien le 18 février 2021. La mission de sismologie martienne INSIGHT a par ailleurs fait l’objet d’une série de 5 articles dans la revue Nature Geosciences le 24 février 2020 avec plus de 450 évènements détectés. Le CNES participe également au programme Exomars 2020 de l’ESA, et coopère avec la Chine sur la mission lunaire CHANG’E6. Le CNES poursuit enfin avec le DLR le développement d’un rover pour la mission japonaise d’exploration des lunes de Mars, MMX, pour laquelle un spectromètre infra-rouge sera également fourni.
 
@@ -16083,7 +15704,6 @@ Dans le domaine des satellites de télécommunication, le CNES porte son effort 
 Dans le domaine de la défense, les projets du CNES accompagnent les programmes du Ministère de la Défense, en particulier les missions de télécommunication (Syracuse) et d’observation optique CSO/MUSIS, laquelle est désormais constituée de deux satellites avec le lancement en décembre de CSO-2, le troisième devant compléter la constellation à l’horizon 2022. Le CNES poursuit par ailleurs le programme de R&D duale en télécommunications CASTOR, en préparation du post- Syracuse 4, ainsi que le programme de démonstration de production massive et à forte revisite de modèles numériques de surface CO3D. Enfin, le projet Yoda de démonstrateur de nanosatellite guetteur a été lancé début 2020.
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Recherche spatiale Programme n° 193 403 -->
 
 <!-- tableau id=p403-t176 pages=403 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -16123,7 +15743,6 @@ Les crédits transférés au CNES par l’État au titre du financement de l’E
 La dernière loi de finances rectificative 2020 a procédé à une annulation de crédits de respectivement 30 millions d'euros sur le P 191 et 120 millions d'euros sur le P193 compensés par des crédits MinArm en provenance du P146. Ce mouvement est neutre sur le financement du CNES.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -16177,7 +15796,6 @@ Contrairement à ce qui est indiqué dans le tableau d’évolution de la situat
 1 401 009 milliers d’euros de crédits transférés au CNES par l’État au titre du financement de l’ESA et gérés par le CNES en compte de tiers ont été inscrits, par erreur lors de la saisie, dans le compte de résultat prévisionnel du CNES.
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Recherche spatiale Programme n° 193 405 -->
 
 <!-- tableau id=p405-t144 pages=405 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16248,7 +15866,6 @@ Contrairement à ce qui est indiqué dans le tableau d’évolution de la situat
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p406-t289 pages=406 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16288,7 +15905,6 @@ Contrairement à ce qui est indiqué dans le tableau d’évolution de la situat
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Recherche spatiale Programme n° 193 407 -->
 
 <!-- tableau id=p407-t161 pages=407 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -16321,7 +15937,6 @@ Le nombre total d’emplois consommés en 2020 s’élève à 2 522 ETPT et est 
 ## RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -16350,7 +15965,6 @@ Le Commissariat à l'énergie atomique et aux énergies alternatives (CEA) se po
 - dans le domaine des piles à combustible (PEMFC), le CEA poursuit son accompagnement des industriels (Faurecia, Symbia). Une pile de 87 kW a notamment été testée dans des conditions simulant le fonctionnement de l’automobile ce qui validerait la technologie pour les applications de mobilité.
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la BILAN STRATÉGIQUE mobilité durables Programme n° 190 411 -->
 
 S’agissant du nucléaire, les principales réalisations du CEA pour l’année 2020 sont les suivantes :
 
@@ -16375,7 +15989,6 @@ Parmi les réalisations, il convient de noter la remise de l’avis de synthèse
 Dans le domaine de la radioprotection, des actions d’envergure ont également été réalisées parmi lesquelles l’engagement du développement d’un nouveau portail national pour la surveillance de l’exposition des travailleurs aux rayonnements ionisants, projet retenu par le Fonds pour la transformation de l’action publique (FTAP). Répondant aux priorités gouvernementales de modernisation et de simplification, ce projet permettra une plus grande transparence des données sur la santé au travail et une meilleure traçabilité de l’exposition des travailleurs aux rayonnements ionisants.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 BILAN STRATÉGIQUE PLR 2020 -->
 
 Dans les domaines des transports, de la construction, de l’aménagement et des réseaux , le programme finance deux établissements ayant des activités de recherche : l’Université Gustave Eiffel (établissement public expérimental créé le 1er janvier 2020, à partir de l’ancien Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR)). L’Université Gustave Eiffel reprend les missions de l’IFSTTAR et d'autres établissements qui ont intégré cet établissement public expérimental : l’ancienne Université Paris-Est Marne-la-Vallée, l’École d’Architecture de la Ville et des Territoires et trois écoles d’ingénieurs : ESIEE Paris, l’EIVP et l’ENSG (école dépendant de l’Institut national de l’information géographique et forestière).
 
@@ -16408,7 +16021,6 @@ Le CSTB participe toujours à l’Institut Efficacity, dédié à la transition 
 Le CSTB et le CNRS ont signé un accord-cadre de recherche. Les deux organismes associent leur expertise, compétences et savoir-faire autour de 3 thématiques fondamentales pour anticiper le bâtiment et la ville de demain : l’ingénierie, le numérique et les sciences humaines et sociales. Engagé pour une durée de 5 ans, ce partenariat s’inscrit dans une approche globale et transversale de la recherche, pour une vision prospective en phase avec les nouveaux enjeux techniques, économiques et sociétaux de la construction et de l’aménagement. Les travaux engagés dans le cadre de ce partenariat pourront prendre différentes formes : collaborations de recherche à objectifs partagés ; partage de savoirs et de compétences pour faire avancer le débat technique et le dialogue scientifique et promouvoir l’innovation ; organisations communes de conférences, séminaires et colloques ; lancements d’appels à projets communs de type « Projets exploratoires premier soutien » (PEPS) ; actions de recherche et de développement technologique prenant la forme d’un Groupement de recherche (GDR).
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la BILAN STRATÉGIQUE mobilité durables Programme n° 190 413 -->
 
 Le CSTB a mobilisé l’ensemble de ses compétences pour participer à l’effort de lutte contre la Covid. Les responsables de programme et les équipes de recherche ont été sollicités afin de proposer des projets de recherche ou d'application de résultats de recherche en lien avec la lutte contre la pandémie. Après examen, accompagné d’une phase d’auditions, plusieurs projets d'entre eux ont été retenus. À court terme et pour accompagner le retour au quasi normal, un projet global sur la gestion des établissements recevant du public, que ce soit pour la gestion de flux, la gestion des présences et le pilotage des systèmes de ventilation/climatisation, s’appuyant sur la maquette numérique et sur les capacités de simulation de l’organisme a été mené avec le Conseil départemental des Hauts-de-Seine. Un projet plus ponctuel, concernant l’identification de la présence/absence collective du virus dans une population occupant un bâtiment, au travers de l’analyse de ses eaux usées, a été également engagé. À moyen terme, en anticipation d’une prochaine crise sanitaire, des travaux de recherche ont été lancés sur la circulation des virus dans les espaces bâtis en fonction des usages et de la gestion/traitement de l'air ainsi que des taux d'occupation. Toujours à moyen terme, des travaux de recherche et d’expertise sur la prise en compte des enjeux sanitaires dans la conception et la réalisation des espaces publics (aménagement et agencement, choix de matériaux les plus adaptés pour être facilement nettoyés et résister aux agressions chimiques, etc.) sont en cours de réalisation.
 
@@ -16425,7 +16037,6 @@ La quasi-totalité du soutien est consacré à des subventions à la recherche, 
 Par ailleurs, la dynamique de recueil des propositions des PME et ETI de la filière par la DGAC a permis dès cette année la contractualisation de 3 projets menés exclusivement par des PME (en plus des projets de plus grands acteurs dont les PME peuvent être partenaires) et se poursuivra en 2021. In fine, ce sont donc en pratique 33  % de la valeur des travaux (près de 270 M€, financés à moitié par les grands groupes) qui reviennent à des entreprises hors grands groupes (Safran, Airbus, Thales, Dassault, ATR).
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 BILAN STRATÉGIQUE PLR 2020 -->
 
 <!-- tableau id=p414-t168 pages=414 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
@@ -16447,7 +16058,6 @@ Par ailleurs, la dynamique de recueil des propositions des PME et ETI de la fili
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 415 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -16515,7 +16125,6 @@ Limites et biais connus  :
 - La base de données utilisée, le Web of Science® de Thomson Reuters, est l’une des bases faisant référence au niveau international pour la bibliométrie. C'est une base qui recense en priorité les journaux scientifiques les plus influents au niveau international. Cependant, elle est plutôt orientée vers l'activité scientifique académique et représentative pour les disciplines bien internationalisées. Sa représentativité est moins bonne dans les disciplines appliquées, de « terrain », à forte tradition nationale, ou encore dont la taille de la communauté est faible. Elle est également limitée dans les disciplines (comme l'informatique ou l’ingénierie) où une part importante des informations passe par d'autres canaux que les journaux scientifiques internationaux, où des journaux à orientation nationale et les livres peuvent jouer un rôle important dans l'avancée des connaissances.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Disponibilité :
 
@@ -16561,7 +16170,6 @@ Numérateur : Produits totaux des contrats de recherche européens détenus par 
 Pour 2020, le nombre de publications du CSTB est à la cible. Entre 2015 et 2018 la capacité du CSTB avait été réduite à la suite d’une refonte de son modèle économique. Cette réorientation imposait aux chercheurs CSTB de valoriser davantage leurs résultats de recherche par la production d’expertises au service du secteur de la construction. Dans les premières années, cette reconversion s’est faite au détriment de la production de littérature scientifique. Un équilibre a été retrouvé avec une croissance depuis 2018 et une cible atteinte en 2020.
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 417 -->
 
 #### IFP Energies Nouvelles (IFPEN)
 
@@ -16598,7 +16206,6 @@ Au total, 26 propositions ont été soumises en 2020 dans le cadre du programme 
 Le taux de succès cumulé d’IFPEN en réponse aux appels à propositions d’Horizon 2020 pour les éditions 2014 à 2020 se monte à plus de 33 % à ce jour, un bon résultat qui démontre l’adéquation entre les axes stratégiques d’IFPEN et les priorités européennes en matière de recherche et d’innovation. Depuis le début d’H2020, IFPEN a opéré 33 projets financés par le programme.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 #### Université Gustave Eiffel (UGE)
 
@@ -16637,7 +16244,6 @@ Sources des données  : UGE, IRSN, INERIS et CSTB
 Mode de calcul : Il s’agit du montant annuel des contrats de recherche détenus (dont contrat ANR, contrats européens, contrats avec des agences), rapporté aux recettes totales de recherche de ces organismes (contrats de recherche financés par des partenaires publics et privés + subvention pour charges de service public).
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 419 -->
 
 À ce sous-indicateur est associé un autre sous-indicateur à un niveau plus fin : part des contrats de recherche avec les partenaires « économiques ». Les recettes totales des contrats de recherche, objet de l’indicateur 2.1.1, incluent les recettes issues des partenaires économiques, objet de l’indicateur 2.1.2.
 
@@ -16690,7 +16296,6 @@ La part de l’activité de recherche sur contrats du CSTB a augmenté en 2020, 
 Pour le périmètre ex-IFSTTAR de l’Université Gustave EIFFEL, la part des contrats de recherche dans le budget de l’université à chuté à 9,67 %. Il s’agit d’une année de transition où beaucoup d’aléas se sont concentrés contre le bon déroulement des recettes. Le changement d’outil comptable, des formations tardives repoussées avec le confinement lié à la Covid-19, une contractualisation moins active au premier semestre aboutissent à un bilan en net recul. C’est une année de référence où tout reste à mieux organiser entre les organismes ayant fusionné (UPEM, ESIEE et
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 IFSTTAR) et une activité contractuelle très contrastée passant d’une morosité totale au printemps à un net rebond au second semestre. La reprise en septembre n'a pas permis de compenser les 8 premiers mois trop calmes.
 
@@ -16741,7 +16346,6 @@ Mode de calcul :
 L’indicateur 3.1 mesure l’écart entre les prévisions de coûts des grands projets d’investissement du CEA validés par le comité des engagements et l’actualisation de leurs coûts. On ne retient ici que les projets relevant du programme 190.
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 421 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -16787,7 +16391,6 @@ Mode de calcul :
 - Sous-indicateur 4.1.4 : sur l’année écoulée, somme des produits de prestations et de recherche collaborative réalisés dans le domaine des NTE avec des industriels et des redevances sur procédés et logiciels dans le domaine des NTE reçues des industriels.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -16814,7 +16417,6 @@ Cependant plusieurs évènements récents laissent à penser que cette forte bai
 Les ressources propres tirées par IFPEN de la valorisation de la recherche dans le domaine des NTE sont en hausse par rapport à 2019 en raison des activités en progression dans les domaines des biocarburants (procédé Vegan™), du recyclage des plastiques et du captage et stockage de CO2.
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 423 -->
 
 ### OBJECTIF
 
@@ -16839,7 +16441,6 @@ La mesure de satisfaction est établie à l'issue des réunions des comités de 
 Ce résultat s’inscrit dans la continuité des exercices précédents marquant l’ambition de l’Institut, réaffirmée dans son nouveau contrat d’objectifs signé en 2019, d’apporter aux autorités et aux pouvoirs publics un appui technique faisant preuve de qualité, de réactivité et de pertinence en support à l’exercice de leurs missions.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -16915,7 +16516,6 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 425 -->
 
 <!-- tableau id=p425-t430 pages=425-426 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -16988,10 +16588,8 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 427 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -17044,7 +16642,6 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p428-t389 pages=428-429 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -17089,7 +16686,6 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 429 -->
 
 <!-- tableau id=p429-t570 pages=429 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -17113,7 +16709,6 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -17154,7 +16749,6 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 431 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -17234,7 +16828,6 @@ Ce résultat s’inscrit dans la continuité des exercices précédents marquant
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p432-t523 pages=432 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -17255,7 +16848,6 @@ Le programme a obtenu en loi de finances rectificative du 30 juillet 2020 165 M
 Le programme a obtenu, par arrêté du 6 février 2020, des reports de fonds de concours à hauteur de 8 724  € en AE et, par arrêté du 12 février 2020, des reports de crédits budgétaires à hauteur de 37 805 € en AE et de 820 372 € en CP.
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 433 -->
 
 <!-- tableau id=p433-t136 pages=433 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -17269,7 +16861,6 @@ Le programme a obtenu, par arrêté du 6 février 2020, des reports de fonds de 
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -17306,14 +16897,12 @@ Le programme a obtenu, par arrêté du 6 février 2020, des reports de fonds de 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 435 -->
 
 Les restes-à-payer sur le programme 190 sont quasi-intégralement composés d'engagements pris au titre de la recherche dans le domaine de l'aéronautique civile.
 
 L'année 2020 a vu l'ouverture de 165 M€ en AE et de 85 M€ en LFR, ce qui explique l'augmentation des restes à payer au programme au 31 décembre 2020.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -17357,7 +16946,6 @@ En 2020, l’INERIS a reçu une subvention de 6,3 M€ au titre du programme 19
 La recherche à l’Ineris est une composante essentielle pour le développement de l’expertise que l’Institut met à disposition des pouvoirs publics et des entreprises dans le domaine de la prévention et maîtrise des risques industriels et environnementaux. Les priorités de l’Institut se définissent par les défis scientifiques posés par la mise en œuvre du contrat d’objectifs et de performance (COP) et par la recherche de l’excellence imposée par la mission de l’Institut.
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 437 -->
 
 La recherche représente environ 20 % de l’activité de l’Ineris. Elle est financée en partie par des subventions publiques, par les succès sur des appels à projets de recherche nationaux et européens ainsi que les contrats de recherche partenariale avec des entreprises.
 
@@ -17382,7 +16970,6 @@ Dès le début de la crise sanitaire, l’Institut a mis en œuvre son plan de c
 En coordination avec les autorités publiques (ASN, DSND…) et les directions ministérielles à qui il apporte son appui technique, l’IRSN a adapté ses activités d’expertise dans l’objectif d’assurer la continuité de l’appui technique qu’il leur apporte, en utilisant, massivement, le télétravail déployé dans le cadre de son programme de transformation numérique. L’Institut a porté une attention toute particulière à la mise en place des dispositions permettant de traiter les demandes des exploitants nucléaires et des responsables d’activité qui seraient nécessitées par le maintien de la sûreté, de la sécurité et de la radioprotection des installations et activités essentielles à la nation.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Pour la seconde phase de confinement, ces différentes modalités ont été reconduites, avec un recours massif au télétravail. Toutefois les activités expérimentales, qui avaient été interrompues lors du premier confinement, ont été maintenues et conduites dans la stricte application des protocoles sanitaires en vigueur.
 
@@ -17399,7 +16986,6 @@ Dans le domaine de la recherche sur les transferts des radionucléides vers les 
 Dans le domaine des aléas naturels, l’IRSN a poursuivi les actions de caractérisation du séisme du Teil survenu le 11 novembre 2019 en Ardèche. Le programme de recherche du projet DARE, financé par l’ANR et visant à améliorer la compréhension et l’estimation des effets de site dans la vallée du Rhône, a également été lancé en 2020. Concernant l’aléa hydrométéorologique, les actions de recherche ont porté en 2020 sur l’étude des niveaux marins et vents extrêmes, ainsi que sur les méthodes permettant la caractérisation probabiliste de l’aléa inondation.
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 439 -->
 
 ### Dans le domaine de la recherche sur les effets sur l’homme des rayonnements ionisants
 
@@ -17422,7 +17008,6 @@ L’activité menée par l’IRSN en matière d’expertise de sûreté nucléai
 Parallèlement, le processus de réévaluation de sûreté s’est également poursuivi pour les réacteurs du palier de 1450 MWe, en particulier au travers de l’expertise des études relatives à la maîtrise des risques d’explosion à l’intérieur et à l’extérieur de l’îlot nucléaire.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Concernant l’EPR de Flamanville, autre priorité du programme de travail ASN/IRSN 2020, les expertises de l’IRSN ont principalement porté sur les compléments apportés par EDF à la suite de l’instruction en 2018 du rapport de sûreté et sur le traitement des écarts détectés sur les soudures de traversées des lignes vapeur. Dans le cadre de l’expertise du référentiel d’exploitation du réacteur, l’IRSN a également initié en 2020 l’examen de plusieurs chapitres des règles générales d’exploitation, dont le chapitre 6 relatif à la conduite du réacteur en situation incidentelle/accidentelle, le chapitre 10 relatif aux essais physiques du cœur et le chapitre 3 relatif aux spécifications techniques d’exploitation.
 
@@ -17456,7 +17041,6 @@ Dans le cadre de l’appui technique fourni au DSND (financé par les programmes
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 441 -->
 
 L’action 12 « Recherche dans le domaine des transports, de la construction et de l'aménagement » correspond au soutien financier de l’État aux activités de recherche appliquée de deux organismes de recherche :
 
@@ -17503,7 +17087,6 @@ La participation aux FUTURES Days (1er au 3 décembre 2020) dont la thématique 
 L’année 2020, fortement perturbée par la Covid, a vu une diminution du nombre de séminaires de transfert. Ceux qui ont pu être maintenus ont connu un bien meilleur taux de participation des tutelles (sans doute permise par la nouvelle organisation du travail et les outils à distance, visio…), alors que par le passé, il avait été observé la difficulté de déplacement des tutelles techniques.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### « Transporter efficacement et se déplacer en sécurité » :
 
@@ -17536,7 +17119,6 @@ Plusieurs expertises ont été conduites en 2020 par le département GERS : reto
 En 2020 au niveau de l’ex-Ifsttar, les relations en Europe se sont densifiées avec l’Italie par la création de deux laboratoires internationaux Associés (LIA) avec le CNR et l’université de Bologne et l’avancement significatif d’un troisième LIA avec Politechnico di Milano. Sur le plan international, des MoU (mémorandum d’entente) ont été signés avec l’école centrale de Casablanca au Maroc, l’université de Tokyo au Japon et l’université de Tongji en Chine.
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 443 -->
 
 ### Sous-action
 
@@ -17575,7 +17157,6 @@ Il convient de noter que la diminution sur la période 2015-2019 de la subventi
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’action 13 « Recherche partenariale dans le développement et l'aménagement durable » a pour but de soutenir des actions incitatives de recherche. Elle finance une part de la SCSP versée à l’Agence nationale de sécurité sanitaire de l’alimentation de l’environnement et du travail (Anses) et les restes à payer des programmes incitatifs en gestion extinctive depuis 2015.
 
@@ -17610,7 +17191,6 @@ Les consommations négatives en AE s’expliquent par des retraits d’engagemen
 ### ANSES (1,5 M€)
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 445 -->
 
 La subvention pour charges de service public versée à l’Anses en 2020 au titre du programme 190 s’est élevée à 1,5 M€.
 
@@ -17644,7 +17224,6 @@ La dotation initiale 2020 de cette action sur le programme 190 était de 135 M 
 La dotation en CP a également été abondée par la LFR3 qui l’a porté de 110 à 195 M€, dotation intégralement consommée, pour partie sur des engagements antérieurs à 2020.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p446-t145 pages=446 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17685,7 +17264,6 @@ Les crédits de paiement ont été quasi intégralement consommés pour une part
 Une nouvelle avance récupérable a été attribuée pour 22 M€, pour le développement d’une nouvelle version de l’ATR42-600. Les crédits de paiement ont été consommés sur cet engagement ainsi que sur des engagements antérieurs à 2020.
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 447 -->
 
 <!-- tableau id=p447-t145 pages=447 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -17730,7 +17308,6 @@ Les crédits versés en 2020 au titre de l'action 15 « Charges nucléaires de 
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 A la suite des constats réalisés par les autorités de sûreté nucléaire (ASN et ASND) que les programmes d’assainissement et de démantèlement (A&D) des installations nucléaires du CEA, ainsi que de reprise et conditionnement des déchets anciens (RCD) rencontraient d’importants retards, celles-ci ont demandé au CEA en juillet 2015 de procéder à un réexamen global de sa stratégie de démantèlement. En réponse à cette demande, le CEA a remis un dossier à l’ASN et l’ASND en décembre 2016.
 
@@ -17765,7 +17342,6 @@ Elles se répartissent de la façon suivante :
 - d’installations de traitement, tel que la rénovation de l’installation de surveillance des assemblages irradiés (ISAI), nécessaire au conditionnement des combustibles usés pour le transport, la rénovation de l’installation CDS, nécessaire au traitement des déchets solides de Marcoule, ou l’équipement de cimentation STEMA ;
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 449 -->
 
 - d’installations d’entreposages, comme le chantier de l’installation Diadem, impératif pour les évacuations de Fontenay-aux-Roses et du réacteur Phénix, ainsi que les études sur l’atelier de traitement des irradiants de Marcoule (ATRIM) ;
 
@@ -17809,7 +17385,6 @@ Cette situation devrait être transitoire compte-tenu :
 Cette action a pour principal objectif de financer les activités de recherche du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) dans le domaine de l’énergie nucléaire. Elles portent essentiellement sur le nucléaire civil et sur l'alerte aux tsunamis.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p450-t155 pages=450 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17845,7 +17420,6 @@ Les activités de recherches du CEA sont conduites pour le compte des industriel
 Dans le cadre des études visant à reproduire le colmatage des générateurs de vapeur et la cinétique associée, l’installation COLENTEC (COLmatage Entretoise – Étude Cinétique) est entrée en phase active, en 2019, avec le premier essai d’injection de radiotraceur. Un deuxième essai a été réalisé pour quantifier l’effet du pH sur la cinétique de colmatage et les effets des impuretés, valider l’importance de l’érosion et estimer l’influence du taux de bouchage. Il a été mis en évidence que la proportion de dépôt de fer diminue avec l’augmentation du pH, que l’érosion est un phénomène non négligeable dans la formation de dépôt et, enfin, que le débit de circulation impacte directement la quantité de fer déposée.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 451 -->
 
 Dans le cadre des études sur le combustible, Framatome avait sollicité la collaboration du CEA pour relever le défi d’irradier un concept de combustible gainé SiC dans le cadre de la deuxième phase du programme de l’US DOE sur les combustibles ATF. Le CEA a donc mobilisé ses équipes pour réaliser les fabrications adaptées dès la reprise des activités après le confinement du printemps 2020 : parties tubulaires et bouchons en matériau composite mettant en œuvre des fibres SiC et un procédé CVI de qualité nucléaire, fermeture des extrémités par liaison mécanique et brasage en four, dépôt d’un revêtement Cr par un procédé PVD Hi-PiMS, puis caractérisations et tests requis pour la mise en pile. Ces actions ont été menées avec succès dans un planning particulièrement tendu. Les échantillons ont été remis officiellement à Framatome en octobre 2020.
 
@@ -17868,7 +17442,6 @@ Le réacteur Jules-Horowitz (RJH), en cours de construction à Cadarache, sera d
 En application des décisions prises par le Comité de l’énergie atomique, le plan de mise sous contrôle a effectivement été déployé par le CEA au 1er octobre 2020. Il a permis de progresser très sensiblement dans la maîtrise du projet. Le
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 CEA dispose désormais d’une vision globale des enjeux éclairant les principaux risques et d’une approche convergée sur le calendrier de montage pour disposer d’un réacteur opérationnel et son démarrage, l’ensemble partagé avec les fournisseurs.
 
@@ -17901,7 +17474,6 @@ Le CEA a proposé de nouveaux éléments techniques afin de poursuivre l’explo
 La subvention pour charges de services public participe au financement des coûts de support nécessaires à l’activité d’assainissement-démantèlement des installations nucléaires du CEA.
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 453 -->
 
 ### Plateformes et travaux de simulation (20,3 M€)
 
@@ -17937,7 +17509,6 @@ L’action 17 Recherche dans le domaine des nouvelles technologies de l’énerg
 [^2]: [2] Haut Fonctionnaire de Défense et de Sécurité
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p454-t145 pages=454 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17978,7 +17549,6 @@ Le CEA contribue au développement de technologies de stockage d’énergie pour
 Dans le domaine des batteries lithium-ion, les efforts du CEA portent le haut niveau de fiabilité et de sûreté, et les batteries gélifiées ou tout solide. Dans le cadre de la stratégie de reconquête industrielle et des projets de construction de gigafactory en Europe, le CEA travaille en étroite collaboration avec Saft sur des batteries Li-ion de 3 e génération plus sûres et durables.
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 455 -->
 
 Le CEA a réalisé, en 2020, les premiers accumulateurs Li-ion de 3e génération avec des matériaux à haut taux de nickel à la cathode et moins de cobalt dont les performances sont conformes à la feuille de route de Saft. Il a poursuivi ses travaux sur la solution SOLGAINTM, électrolyte polymère hybride–céramique, développée avec Solvay. La réalisation d’un démonstrateur est attendue en 2021.
 
@@ -18011,7 +17581,6 @@ Une maison expérimentale de la plateforme INCAS de l’INES a été rénovée a
 Les travaux d’IFPEN dans le domaine des nouvelles technologies de l’énergie (NTE) s’articulent autour des axes du COP 2016-2020, à savoir : la recherche et l’innovation selon les priorités stratégiques « Mobilité durable » et « Énergies nouvelles », la recherche fondamentale transverse, ainsi que la formation diplômante et le soutien à la compétitivité des entreprises innovantes de taille modeste. Les travaux d'IFPEN sont menés en partenariats étroits avec les milieux industriels et académiques nationaux, européens et internationaux.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits alloués pour 2020 ont participé au financement des activités suivantes :
 
@@ -18048,7 +17617,6 @@ IFPEN contribue à la démonstration et la mise en place de filières industriel
 IFPEN investit également la chimie biosourcée, notamment la mise au point de procédés permettant la fabrication de plastiques (projet Bio-TCat) ou caoutchouc (projet BioButterfly) issus de ressources végétales. En ce qui concerne le projet BioButterfly mené avec Axens et Michelin et soutenu par l’Ademe, la construction d’un expérimentateur pré-industriel sur le site de Bassens a démarré en 2020. S’agissant du projet Bio-TCat mené avec Axens et Anellotech, pour la production d’intermédiaires chimiques entrant dans la fabrication d’objets courants (bouteilles en plastique, vêtements, etc..), le dossier de la technologie a été finalisé en vue d’une 1 ère unité commerciale. Enfin en 2020,
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 457 -->
 
 Cargill, IFPEN et Axens se sont associés pour poursuivre le développement et la mise à l’échelle industrielle d’un procédé d’acide acrylique biosourcé.
 
@@ -18075,7 +17643,6 @@ Les activités d’IFPEN consacrées aux ressources énergétiques composent l�
 L’activité est majoritairement constituée de travaux de thèse qui portent sur la résolution de questionnements scientifiques ouverts, associés aux défis de la transition énergétique, et qui visent à préparer les innovations de rupture de demain. Le programme est structuré autour de 9 verrous scientifiques transverses, déclinés en défis à relever. Les efforts de pilotage stratégique se sont poursuivis en 2020 pour disposer d’une recherche fondamentale développant les connaissances et la vision prospective nécessaires à la mise en œuvre de la transition écologique. On retiendra également pour cette année la signature de deux nouveaux accords-cadres de partenariat en recherche académique, en faveur de la transition énergétique : avec l’UNESCO, dans le domaine des géosciences, et avec l’INRIA, dans le domaine du calcul haute performance, des sciences des données et de l’intelligence artificielle. Par ailleurs, IFPEN a poursuivi sa dynamique de participation aux appels à projets nationaux et européens et est monté en puissance sur de nouvelles thématiques diversifiées. En juin 2020, IFPEN et l’Institut de relations internationales et stratégiques (IRIS) ont publié le bilan des travaux conduits dans le cadre du projet Generate (Géopolitique des énergies renouvelables et analyse prospective de la transition énergétique), financé par l’ANR.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Formation des acteurs de la transition écologique
 
@@ -18086,7 +17653,6 @@ Cette activité est assurée par IFP School, école de l’innovation énergéti
 IFPEN mène une politique de soutien à la compétitivité des PME, ETI et start-up par l’innovation dans les domaines de la mobilité, de l’énergie et des éco-industries, avec l’objectif d’accélérer les projets d’innovation et de codévelopper de nouveaux produits et services. Le soutien prend différentes formes : collaboration en matière de recherche et d’innovation, mise à disposition de compétences et de moyens techniques, aide à la valorisation industrielle, appui financier. IFPEN compte une dizaine de partenaires parmi les incubateurs et accélérateurs ayant une dimension nationale, permettant de gagner en visibilité et d’accroître les opportunités de collaborations avec des PME ou de jeunes entreprises innovantes. En 2020, malgré les difficultés de prospection dues aux contraintes de la Covid-19, plus de 200 nouvelles start-ups et PME innovantes ont pu être rencontrées.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 459 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -18142,7 +17708,6 @@ IFPEN mène une politique de soutien à la compétitivité des PME, ETI et start
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -18181,7 +17746,6 @@ IFPEN mène une politique de soutien à la compétitivité des PME, ETI et start
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 461 -->
 
 S'agissant de l'IRSN, l’exécution sous-plafond s'élève à 1 648 ETPT pour une autorisation en LFI pour 2020 de 1 645 ETPT. Ce niveau d’exécution résulte d’une politique de recrutement dynamique, donnant lieu à un niveau d’effectifs sous plafond réalisé en 2020 de 1648 (contre un niveau d’effectifs prévu au budget initial pour 2020 de 1634 ETPT). Face à cette hausse, la crise du Covid a cependant diminué les départs de l’IRSN, ce qui s’est traduit une chute du taux de turn-over (de 6,3 % en 2019 à 5,5 % en 2020) et donc par une hausse du plafond.
 
@@ -18196,7 +17760,6 @@ S'agissant de l'IRSN, l’exécution sous-plafond s'élève à 1 648 ETPT pour 
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -18231,7 +17794,6 @@ IFPEN dépose près de 200 nouveaux brevets chaque année dont près de la moiti
 Le modèle économique d’IFPEN repose sur la valorisation industrielle des technologies développées par ses chercheurs. Ce transfert technologique vers l’industrie est générateur d’emplois et d’activité en favorisant le développement économique des filières liées aux secteurs de la mobilité, de l’énergie et des éco-industries. La mise sur le marché des innovations d’IFPEN se fait au travers de partenariats étroits avec des industriels (aussi bien des grands groupes que des PME) et par les filiales de son groupe. Sur des marchés émergents ou matures, IFPEN crée des sociétés ou prend des participations dans des entreprises prometteuses, que ce soit directement ou par le biais de structures de capital investissement. Par ailleurs, IFPEN accompagne le développement de PME-PMI dans le cadre d'accords de collaboration leur permettant de bénéficier de son savoir-faire technique et juridique.
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OPÉRATEURS mobilité durables Programme n° 190 463 -->
 
 En 2020, les travaux de l'IFPEN se sont poursuivis malgré le contexte sanitaire :
 
@@ -18266,7 +17828,6 @@ Dans le PLF 2020, la subvention pour charges de service public, portée par le P
 En 2020, la dotation nette s’élevait à de 120,5 M€ après déduction de la réserve de précaution.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -18320,7 +17881,6 @@ Le compte de résultat peut être décomposé suivant les éléments suivants :
 - les autres subventions (9,5 M€) sont issues principalement de l’Union européenne (3 M€), de l’ANR (0,65 M€) et de l’ADEME (1,3 M€) ;
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OPÉRATEURS mobilité durables Programme n° 190 465 -->
 
 - les autres produits sont constitués à hauteur de 143 M€ par des ressources propres, en particulier par des redevances (48,9 M€), prestations et recherches collaboratives (39,9 M€), dividendes (40,4 M€), production immobilisée (6,4 M€), quote-part de subvention d’investissement (1,3 M€) et produits exceptionnels (5,9 M€) ;
 
@@ -18375,7 +17935,6 @@ En clôture 2020, le montant total des charges est de 343 M€ et celui des pro
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2020 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -18421,7 +17980,6 @@ Par ailleurs, l’importance du chantier Cabri fait partie des défis de taille 
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OPÉRATEURS mobilité durables Programme n° 190 467 -->
 
 La subvention pour charges de service public allouée à l’IRSN au titre du Programme 190 s’élève à 166,5  M€ en 2020, en baisse de 1,6 M€ par rapport à 2019.
 
@@ -18430,7 +17988,6 @@ La subvention pour charges de service public inscrite au P212 participe au finan
 L’IRSN bénéficie également d’une taxe affectée versée par les exploitants d’installations nucléaires de base, plafonnée à 62,5 M€.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -18476,7 +18033,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OPÉRATEURS mobilité durables Programme n° 190 469 -->
 
 <!-- tableau id=p469-t144 pages=469 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18553,7 +18109,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p470-t361 pages=470 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -18597,7 +18152,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 ### Résultat de l’exercice 2020
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2020 Recherche dans les domaines de l'énergie du développement et de la OPÉRATEURS mobilité durables Programme n° 190 471 -->
 
 Le compte de résultat présente un déficit de -15,1 M€ au compte financier 2020, pour un déficit prévu en budget initial 2020 de -15,4 M€.
 
@@ -18642,7 +18196,6 @@ La ressource totale ainsi constituée est affectée aux emplois de 13,7 M€ qu
 - du remboursement des dettes financières, pour 2,1 M€, intégrant l’amortissement de l’emprunt contracté pour l’acquisition du bâtiment Triangle (0,6 M€), et l’amortissement lié aux loyers financiers dans le cadre du contrat de PPP concernant le financement du bâtiment 01 (1,5 M€).
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2020 -->
 
 L’ensemble fait varier le fonds de roulement de +1,9 M€, contre la prévision de -3,7 M€ au BI, écart de 5,5 M€ notamment lié au report de 4,8 M€ des dépenses liées au plan de transmission et de renouvellement des compétences.
 
@@ -18677,7 +18230,6 @@ La réalisation de 1 737 ETPT est en retrait de -13 ETPT par rapport au niveau d
 ## RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -18714,7 +18266,6 @@ Au-delà de ces actions de soutien à l’innovation, le programme a porté les 
 Les écoles du groupe poursuivent le développement de leur activité de recherche en partenariat avec les entreprises, avec le maintien d’un haut niveau de financement de ces activités sur ressources propres (102 M€, soit 41 % des dépenses consacrées à la recherche) ; les effectifs en formation ont crû de 5 % en 2020 et de 12 % depuis 2017.
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle BILAN STRATÉGIQUE Programme n° 192 475 -->
 
 - le Groupe des écoles nationales d’économie et de statistique (GENES) a accédé aux responsabilités et compétences élargies (RCE) en 2020. Il a fait l’objet d’une évaluation du HCERES1 (campagne d’évaluation 2018-2019 – vague E) qui a donné lieu à la publication d’un rapport le 20 mars 2020. Il poursuit sa participation active dans le développement de l’Institut polytechnique de Paris dont il est membre au périmètre de l’ENSAE Paris et s’implique fortement dans la structuration de ses programmes (masters, PHD Track, école doctorale notamment). L’année 2020 a été marquée par un fort impact de la crise sanitaire qui a conduit l’établissement à réorganiser l’ensemble de ses activités afin d’assurer la continuité de l’enseignement, de la recherche, et des fonctions support ;
 
@@ -18733,7 +18284,6 @@ Enfin, par le biais de la subvention pour charges de service public versée au L
 [^2]: 2 Chiffre issu du Voies et Moyens, tome II (PLF 2021).
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -18756,7 +18306,6 @@ Enfin, par le biais de la subvention pour charges de service public versée au L
 ### INDICATEUR 3.3 Ratio ressources propres sur ressources totales des écoles
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 477 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -18799,7 +18348,6 @@ Sources des données : consolidation des informations apportées par les établi
 Mode de calcul : Publications scientifiques de rang "A" annuelles, rapportées au nombre de chercheurs compté en ETP (NB : un enseignant chercheur est compté comme 0,5 ETP recherche).
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -18832,7 +18380,6 @@ S'agissant de la bibliométrie, le taux de publications des enseignants-chercheu
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 479 -->
 
 Commentaires techniques
 
@@ -18881,7 +18428,6 @@ Source des données : ensemble des écoles du programme sur la base du nombre d'
 Mode de calcul : L'année 2010 est prise comme année de référence (indicateur 100).
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Le coût unitaire en euros par étudiant est établi en divisant l'ensemble des ressources consacrées par les écoles à la formation (obtenues à partir de la comptabilité analytique) par le nombre total d'étudiants en formation (ingénieur, master, mastère spécialisé, doctorat, etc., hors auditeurs libres et stagiaires en formation continue non diplômante).
 
@@ -18924,7 +18470,6 @@ Source des données : informations communiquées par les écoles sur la base d'u
 Mode de calcul : montant des ressources propres enregistrées sur l'année n par les écoles du Groupe Mines Télécom (y compris au travers d'Armines et d'Eurecom), le GENES et l'ENSCI rapporté au montant des ressources totales enregistrées par ces mêmes entités.
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 481 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -18945,7 +18490,6 @@ En termes d'efficience des formations des écoles du programme, l’augmentation
 Concernant les ressources propres des écoles, celles issues de la recherche en représentent un volume important. Du point de vue de la formation, l’accroissement des ressources propres provient de l’augmentation des effectifs et dans une moindre mesure de la réforme du financement de l’apprentissage. L'indicateur 3.3 regroupe ces deux sources de ressources propres (enseignement et recherche).
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -18988,7 +18532,6 @@ Concernant les ressources propres des écoles, celles issues de la recherche en 
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 483 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -19023,7 +18566,6 @@ Concernant les ressources propres des écoles, celles issues de la recherche en 
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p484-t226 pages=484 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -19062,7 +18604,6 @@ Concernant les ressources propres des écoles, celles issues de la recherche en 
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 485 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -19104,7 +18645,6 @@ Concernant les ressources propres des écoles, celles issues de la recherche en 
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p486-t136 pages=486 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -19125,7 +18665,6 @@ Concernant les ressources propres des écoles, celles issues de la recherche en 
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 487 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -19160,10 +18699,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 489 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -19210,7 +18747,6 @@ L’amendement parlementaire adopté par l’Assemblée nationale, n°II-108 du 
 - un complément de dotation pour les aides à l’innovation de Bpifrance à hauteur de 20 000 000 € en AE et CP.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’amendement, présenté par le gouvernement et adopté par l’Assemblée nationale, n° II-16 du 15 novembre 2019 a quant à lui :
 
@@ -19269,7 +18805,6 @@ Les crédits du fonds de concours rattaché au P192 et dédié aux plans Nano on
 - 27 313 912 € en AE et 38 761 752 € en CP au titre du plan Nano 2022.
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 491 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -19305,7 +18840,6 @@ Cette réserve de précaution s’élevait en début d’année 2020 à 16 732 
 [^1]: [1] Depuis le 1er janvier 2015, le financement du soutien accordé par l’État au volet national du programme Nano2017 est assuré à partir des crédits du programme d’investissements d’avenir (PIA – action « Nano2017 »). Dans ce cadre, la Caisse des dépôts et consignations (CDC) opérateur désigné, procède au reversement de ces crédits par tranches annuelles au programme 192, via un fonds de concours rattaché à ce programme (cf. convention signée entre l’État et la CDC le 22 décembre 2014 relative au programme d’investissement d’avenir – action : « Nano 2017 »).
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -19354,7 +18888,6 @@ L’écart de la colonne « dont extension en année pleine du SE 2019 sur 2020
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 493 -->
 
 La structure des effectifs des écoles est caractérisée par une prépondérance de la catégorie A+   correspondant aux enseignants chercheurs (professeurs et maîtres-assistants) ; le solde entrées/sorties de cette catégorie ressort en positif en cohérence avec les objectifs de développement du nombre d’ingénieurs formés  d’une part et avec la nécessité de remplacer les départs en retraite croissants liés à la pyramide des âges d’autre part. Les effectifs de catégories B et C poursuivent leur décroissance avec un solde entrées/sorties négatif résultant de la montée en professionnalisation des métiers.
 
@@ -19388,7 +18921,6 @@ Nombre d’apprentis pour l’année scolaire 2019-2020 :  0
 Le programme ne recense pas d'apprentis sur l'année scolaire 2019-2020.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p494-t167 pages=494 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -19445,7 +18977,6 @@ Le programme ne recense pas d'apprentis sur l'année scolaire 2019-2020.
 (d) Pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d'emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion.
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 495 -->
 
 <!-- tableau id=p495-t161 pages=495 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -19507,7 +19038,6 @@ Les prestations relatives aux "allocations pour perte d’emplois" ont été ver
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les mesures de transfert et de périmètre 2020/2019 de 10,5 M€ correspondent au passage en responsabilité et compétence élargie (RCE) du GENES.
 
@@ -19539,7 +19069,6 @@ L’indemnité exceptionnelle de compensation de la contribution sociale génér
 Les coûts d ‘entrée sont en règle générale inférieurs aux coûts de sortie à l’exception toutefois, mais dans une faible proportion, des agents de catégorie B recrutés plutôt en milieu de carrière.
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 497 -->
 
 <!-- tableau id=p497-t136 pages=497 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -19561,7 +19090,6 @@ Les mesures catégorielles concernent d'une part la revalorisation de l'indemnit
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours,…) est portée, pour les agents du groupe Mines Télécom rémunérés sur le titre 2, par le secrétariat général du ministère de l’économie et des finances. Les principaux dispositifs et montants sont présentés dans la partie "JPE" du programme 218 "Conduite et pilotage des politiques économiques et financières" de la mission " Gestion des finances publiques et des ressources humaines ".
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -19581,7 +19109,6 @@ Dans le cadre des CPER 2015-2020, l’Institut Mines-Telecom et ses écoles se s
 Fin 2020, restent à terminer des opérations immobilières à l’IMT Lille Douai (résidence étudiante Lavoisier) et à l’École des mines de Saint-Étienne (projet Twin notamment).
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 499 -->
 
 <!-- tableau id=p499-t157 pages=499 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -19618,7 +19145,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les engagements sur années antérieures non couverts par des paiements au 31/12/2020 s’élèvent à 702 545 213 €, soit une hausse de 8,8 % par rapport aux engagements non couverts par des paiements au 31/12/2019, qui s’élevaient à 645 998 479 €.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Après plusieurs années de diminution en lien avec la mise en extinction de plusieurs dispositifs relevant du FUI et du FCE, les restes à payer du programme sont en hausse, sous l’effet d’engagements élevés pour le dispositif Nano 2022 (168,2 M€ au total sur crédits budgétaires et fonds de concours) et d’un engagement exceptionnel de 82,6  M€ pour le plan batteries, en grande partie afin de pallier une diminution des ressources du Fonds pour l’innovation et l’industrie dans le contexte de la crise sanitaire (67,6 M€ à ce titre).
 
@@ -19635,7 +19161,6 @@ Au total, on a : 857,6 M€ = 857,3 M€ + 668 k€ - 462 k€.
 Le solde des AE non consommées au 31/12/2020 s’élève à 29,1 M€ en AE et 28,8 M€ en CP ; il a fait l’objet d’une demande de report sur 2021.
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 501 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -19687,7 +19212,6 @@ Ces écoles emploient en outre des contractuels rémunérés par les établissem
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -19722,7 +19246,6 @@ Les dépenses d’intervention de la catégorie 61 (transferts aux ménages) cor
 Les dépenses destinées aux bourses sociales du Groupe Mines-Télécom se sont élevées à 5 650 092  €. Le taux de boursiers des élèves ingénieurs en formation initiale s’établit à 34 % (2021 bénéficiaires), en stabilité par rapport à 2019.
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 503 -->
 
 S’agissant du GENES le taux d’élèves boursiers est quant à lui de 24 %, soit 205 élèves .
 
@@ -19758,7 +19281,6 @@ Les écarts constatés entre la LFI et l’exécution sont liés à :
 L’action 2 « Soutien et diffusion de l'innovation technologique » vise à accroître les capacités d’innovation et de croissance des Petites et moyennes entreprises (PME) et des Entreprises de taille intermédiaire (ETI), en accompagnant financièrement leurs projets et en facilitant la diffusion large des technologies et des process innovants dans le tissu économique. Elle repose sur la mobilisation des services de l’État (DGE, DIRECCTE) et de Bpifrance
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Financement, en liaison avec les réseaux territoriaux et organismes dédiés (centres régionaux d’innovation et de transfert de technologies, centres techniques industriels, pôles de compétitivité, instituts Carnot, etc.).
 
@@ -19794,7 +19316,6 @@ Une dotation de 114 162 292 € en AE et CP a été consacrée au dispositif de
 408 M€ ont pu être distribués en 2020 en tenant compte des coefficients multiplicateurs, dont 49 M€ pour des subventions, 80 M€ pour des avances remboursables et 279 M€ sous forme de prêts innovation et prêts adossés à des crédits FEDER.
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 505 -->
 
 L’écart entre la LFI 2020 (98 911 888 €) et l’exécution (114 162 292 €) résulte :
 
@@ -19829,7 +19350,6 @@ Ces crédits sont versés au laboratoire national de métrologie et d’essais (
 L’écart entre la LFI 2020 (4 884 052€) et l’exécution (4 354 553€) est lié à la réserve de précaution, d’une part, et à un redéploiement entre les trois enveloppes de crédits disponibles du LNE, d’autre part, les crédits d’intervention (T6) ayant été légèrement diminués au profit de la SCSP et de la dotation en fonds propres (T7).
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -19867,7 +19387,6 @@ L’écart entre la LFI 2020 (119,6 M€ en AE et 139,8 M€ en CP) et l’ex�
 - transfert de 36 000 000 € en AE et 45 000 000 € en CP au titre du dispositif RAPID, en provenance du programme 144 « Environnement et prospective de la politique de défense », suite au décret n° 2020-1015 portant transfert de crédits du 7 août 2020 ;
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 507 -->
 
 - transfert de 49 595 800 € en AE et 3 367 200 € en CP pour le financement du plan Nano 2022, en provenance du programme 144 « Environnement et prospective de la politique de défense », suite au décret n° 2020-1015 portant transfert de crédits du 7 août 2020 ;
 
@@ -19911,7 +19430,6 @@ DÉPENSES DE FONCTIONNEMENT
 L’engagement correspond à des frais juridiques (en AE et CP). Conformément à l’article 5 de la convention conclue entre l’État et la Caisse des dépôts et consignations (CDC) le 22 décembre 2014 concernant le programme d’investissements d’avenir pour l’action « Nano 2017 », le solde d’une dépense de 96 k€ (issus du fonds de concours Nano) a été couvert en CP en 2020, correspondant au marché public d’évaluation finale du programme Nano2017.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -19944,7 +19462,6 @@ Ces engagements se répartissent comme suit :
 Ce dispositif spécifiquement consacré au financement des projets de recherche industrielle ou de développement expérimental à fort potentiel technologique sur les marchés militaire et civil est mis en œuvre par la délégation générale pour l’armement (DGA) et la DGE, qui co-instruisent les projets proposés.
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 509 -->
 
 En 2020, 59 projets ont été financés sur le programme 192 sous forme de subventions, pour un montant global de 46,5 M€ en AE. Ces interventions ont été financées à partir d’un transfert de 36 M€ en AE en provenance du programme 144 « Environnement et prospective de la politique de défense », suite au décret n° 2020-1015 du 7 août 2020, et de reports de 2019 sur 2020 (11,1 M€).
 
@@ -19955,7 +19472,6 @@ En 2020 le programme a porté des dépenses relatives au plan Batteries avec un 
 [^1]: [1] « Automotive Cells Company », co-entreprise créée par PSA et Saft, filiale de Total.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -20018,7 +19534,6 @@ En 2020 le programme a porté des dépenses relatives au plan Batteries avec un 
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 511 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -20044,7 +19559,6 @@ En 2020 le programme a porté des dépenses relatives au plan Batteries avec un 
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p512-t136 pages=512 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -20076,7 +19590,6 @@ Le schéma d'emploi opérateurs, fixé à -2 ETP, a bien été réalisé.
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 513 -->
 
 ## OPÉRATEURS
 
@@ -20105,7 +19618,6 @@ L’Ensae-Ensai Formation Continue forme près de 1 200 stagiaires par an dans l
 [^1]: [1] « massive open online course » en anglais = formation en ligne ouverte à tous
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2020 -->
 
 ### Principaux axes stratégiques de développement
 
@@ -20136,7 +19648,6 @@ L’ENSAE est membre du l’établissement expérimental « Institut Polytechni
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 515 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -20186,7 +19697,6 @@ Le résultat de l'exercice est positif à 4,15 M€, supérieur à ce qui étai
 Ce résultat exceptionnel est dû à plusieurs éléments conjoncturels causés en partie par la crise sanitaire. Tout d'abord, pour les recettes, la baisse des ressources propres due à la crise sanitaire a été compensée par des recouvrements exceptionnels de créances sur les exercices antérieurs grâce au renforcement de l'agence comptable suite au passage aux responsabilités et compétences élargies. Par ailleurs, si certaines dépenses ont augmenté avec la crise sanitaire notamment pour l'achat de matériels de protection sanitaire, la crise sanitaire a eu pour effet de réduire de nombreuses dépenses de fonctionnement (notamment sur les ordres de mission, l'annulation d'évènements...) , de personnel (certains recrutements n'ayant pu être faits avec la crise sanitaire) mais aussi d'investissement.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p516-t144 pages=516 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20253,7 +19763,6 @@ Ce résultat exceptionnel est dû à plusieurs éléments conjoncturels causés 
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 517 -->
 
 <!-- tableau id=p517-t188 pages=517 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20310,7 +19819,6 @@ Ce résultat exceptionnel est dû à plusieurs éléments conjoncturels causés 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2020 -->
 
 Les emplois sont uniquement rémunérés par l'opérateur depuis 2020. Les emplois sous plafond sont légèrement inférieurs à ce qui était prévu en début d'année pour raison en partie de la crise sanitaire qui n'a pas permis les recrutements souhaités initialement.
 
@@ -20339,7 +19847,6 @@ S’appuyant sur les stratégies adoptées par ces établissements, des contrats
 Les écoles du groupe Mines Télécom contribuent au développement des pôles régionaux d’enseignement supérieur et de recherche et de soutien à l’innovation, en s’adaptant au contexte local. Ainsi l’Institut Mines-Télécom est membre de l’Institut Polytechnique de Paris, créé le 31 mai 2019, regroupant cinq écoles (École polytechnique, Ecole nationale supérieure des techniques avancées, École nationale de la statistique et de l'administration économique, Télécom Paris et Télécom SudParis). Cet établissement expérimental  est placé sous la tutelle conjointe du ministère chargé de l'économie et du ministère de la défense ; il est rattaché au programme 144. De même, Mines Paris est devenu un établissement composante de l’établissement expérimental Université Paris Sciences et Lettres créé le 6 novembre 2019. Tout en maintenant des liens étroits avec les pôles métropolitains d’enseignement supérieur, les écoles implantées hors des métropoles contribuent à la politique de site et de façon importante au développement des territoires industriels locaux, notamment par leurs partenariats avec des PME et leurs incubateurs.
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 519 -->
 
 La crise sanitaire a eu un impact fort sur le fonctionnement de toutes les écoles Mines et Télécom. Les activités d’enseignement ont dû être adaptées pour mettre en place une forte composante en distanciel. Seuls certaines activités de travaux pratiques ont pu bénéficier d’une dérogation afin d’être assurées dans le cadre de jauges strictes. Les écoles ont montré une très grande réactivité pour s’adapter à ces nouvelles configurations. En revanche, une grande partie des stages d’étudiants et de séjour à l’étranger ont dû être annulés et remplacés par des solution de télétravail ou d’interaction à distance. Sur la plan de la recherche, une adaptation des travaux a pu être mise en place. Seuls quelques développements expérimentaux ont pu donner lieu à des activités en laboratoire en effectif extrêmement réduit. Un service de soutien financier et d’encadrement a été organisé afin de suivre avec attention les étudiants en situation difficile du fait du confinement (en particulier pour des étudiants étrangers confinés en résidence universitaires). Les conséquences sur les indicateurs du RAP ne sont pas sensibles immédiatement, la plupart des actions (recrutements, suivi des études, contrats, …) étant engagées. Des phénomènes de discontinuité sont en revanche prévisibles pour l’année à venir.
 
@@ -20362,7 +19869,6 @@ Enfin, l’ouverture sociale de ces écoles est manifeste grâce à la variété
 En 2019, les écoles du groupe comptaient 14 414 élèves, dont 10 807 élèves ingénieurs et managers et 1  534 doctorants. Elles ont délivré 4 468 diplômes, dont 2 741 diplômes d’ingénieur et 324 diplômes de managers, 424 diplômes de master, 636 mastères spécialisés et 343 doctorats. Chaque école participe activement à la politique de site prônée par la stratégie nationale de l’enseignement supérieur en étant, soit membre, soit associée aux communautés d’universités et d’établissements sur son territoire.
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2020 -->
 
 Les effets de la crise sanitaire sur les recrutements sur concours, le déplacement des étudiants internationaux entrants dans les formations du groupe, l’hybridation des modalités de formation présentiel/distanciel sont des éléments entraînant une incertitude certaine sur les effectifs à venir. par ailleurs la crise a fortement impacté la formation continue en présentiel.
 
@@ -20387,7 +19893,6 @@ De nouveau, les conséquences économiques de la crise sanitaire risquent de se 
 L’engagement particulièrement fort des écoles du groupe Mines Télécom dans la promotion de l’entrepreneuriat a permis de créer 822 entreprises entre 2010 et 2020 dont 76 en 2020. Les écoles proposent un dispositif complet, comprenant la sensibilisation de tous les étudiants, des cursus spécialisés et le soutien aux projets de création d'entreprise, chaque école disposant de son propre incubateur. Enfin, l’Institut Mines-Télécom a mis en place un système de bourses à la création d'entreprises pour soutenir les meilleurs projets accueillis dans ses incubateurs.
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 521 -->
 
 Dernier évènement précédent la crise sanitaire, le CES 2020 à Las Vegas, du 7 au 10 janvier 2020 à permis à l’IMT de promouvoir et accélérer le développement sur le marché international des start-up incubées par ces écoles. Dix start-up finalistes du Prix Innovation Bercy-IMT ont exposé sur le stand IMT. Les lauréats du Prix Innovation Bercy-IMT ont été dévoilés à Las Vegas lors de la soirée Convergences, le 7 janvier 2020, en présence de Madame Agnès Pannier-Runacher, alors secrétaire d’État auprès du ministre de l’économie et des finances.
 
@@ -20454,10 +19959,8 @@ En ce qui concerne plus particulièrement Mines Paris, deux projets sont structu
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2020 -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 523 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -20505,7 +20008,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 L’exécution budgétaire 2020 a été fortement marquée par la crise sanitaire qui s’est traduite de façon contrastée avec une diminution importante des dépenses d’une part (particulièrement en fonctionnement sur les postes missions, déplacements…) et un maintien global des recettes d’autre part (à périmètre constant, hors recette de la vente des locaux parisiens de l’Institut MinesTélécom). La conjonction de ces différents éléments aboutit à une situation très positive à la clôture de l’exercice, contrairement aux prévisions initiales. L’impact de la crise sera probablement plus marqué en 2021, en raison notamment du report de certaines dépenses.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p524-t144 pages=524 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20570,7 +20072,6 @@ L’exécution budgétaire 2020 a été fortement marquée par la crise sanitair
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 525 -->
 
 <!-- tableau id=p525-t177 pages=525 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20628,7 +20129,6 @@ L’exécution budgétaire 2020 a été fortement marquée par la crise sanitair
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2020 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -20653,7 +20153,6 @@ Le schéma prévisionnel de stratégie immobilière (SPSI) du LNE pour la pério
 Le contrat d’objectifs 2021-2024 est en cours de validation. Il reprendra les quatre axes précités et inclura un objectif spécifique relatif au développement de ses capacités d’essais réglementaires sur les différentes catégories de masques et autres dispositifs médicaux, afin d’être en mesure de répondre aux appels d’offres sur ces produits ou à une demande des pouvoirs publics dans une situation d’urgence.
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 527 -->
 
 <!-- tableau id=p527-t150 pages=527 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -20704,7 +20203,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p528-t142 pages=528 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20748,7 +20246,6 @@ Les dépenses de personnel sont inférieures aux prévisions en raison du gel de
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 529 -->
 
 <!-- tableau id=p529-t136 pages=529 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -20778,7 +20275,6 @@ L’écart entre la prévision et la réalisation des emplois s’explique par l
 ## RECHERCHE DUALE (CIVILE ET MILITAIRE)
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Recherche duale (civile et militaire) Programme n° 191 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -20822,7 +20318,6 @@ Concernant le CEA en 2020, les recherches ont porté sur la photonique, les capt
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche duale (civile et militaire) Programme n° 191 533 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -20853,7 +20348,6 @@ Pour le CNES, les montants des projets labellisés « défense » sont évalu�
 L’indicateur mesurant la qualité et l’orientation des programmes de recherche civile répondant à des besoins de la défense est défini comme étant, pour l’année considérée, la proportion du montant des projets financés au titre du programme 191 pour lesquels des retombées potentielles pour la Défense ont été précisément identifiées. Pour 2020, cet indicateur s’établit à 86 %, en hausse par rapport aux années précédentes. Cette évolution, qui doit être poursuivie, traduit le recentrage des études menées par le CNES sur les projets d’intérêt Sécurité et Défense.
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -20900,7 +20394,6 @@ L’indicateur mesurant la qualité et l’orientation des programmes de recherc
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche duale (civile et militaire) Programme n° 191 535 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -20939,7 +20432,6 @@ L’indicateur mesurant la qualité et l’orientation des programmes de recherc
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p536-t226 pages=536 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -20977,7 +20469,6 @@ L’indicateur mesurant la qualité et l’orientation des programmes de recherc
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 537 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -21026,7 +20517,6 @@ L’indicateur mesurant la qualité et l’orientation des programmes de recherc
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p538-t164 pages=538 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -21062,7 +20552,6 @@ Le décret n°2020-1480 du 30 novembre 2020 portant répartition des crédits ou
 Les mesures intervenues en gestion ont annulé la totalité de la réserve.
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 539 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -21099,7 +20588,6 @@ Les mesures intervenues en gestion ont annulé la totalité de la réserve.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -21140,7 +20628,6 @@ Pour la partie hors NRBC-E, peuvent être signalés les travaux suivants :
 - dans le domaine des dispositifs de diagnostic pour la médecine de terrain, la reproduction d’une molécule anti-microbienne produite par une bactérie de l’intestin, aux caractéristiques très intéressantes dans le combat contre la résistance aux antibiotiques, ou encore l’identification d’un mécanisme important dans la transmission de résistances aux antibiotiques d’une bactérie causant des gastrites et des cancers de l’estomac.
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 541 -->
 
 Pour le volet NRBC-E, l’effort de recherche a continué à porter sur les développements de solutions technologiques pour la détection, l’identification, le diagnostic et le traitement des agents de la menace biologique. Il a été démontré que le rendement de sortie (vers l’industrie puis des équipements) du P191 CEA est intéressant.
 
@@ -21176,7 +20663,6 @@ Pour le volet NRBC-E, l’effort de recherche a continué à porter sur les dév
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -21225,7 +20711,6 @@ Concernant la thématique « photonique » :
 - les recherches en photonique quantique ont porté en particulier sur les thématiques suivantes : sources de photon uniques (avec des résultats très prometteurs : publication, dépôt de brevet), composants pour les puces photoniques quantiques.
 
 <!-- p. 543 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 543 -->
 
 Concernant la thématique « cybersécurité », deux faits marquants scientifiques illustrent les travaux conduits :
 
@@ -21265,7 +20750,6 @@ Concernant la thématique « cybersécurité », deux faits marquants scientif
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -21304,7 +20788,6 @@ En 2020, la participation de l’État dans le cadre de cette action a permis no
 - TARANIS : ce projet concerne l’étude du couplage atmosphère-ionosphère lors des épisodes orageux et utilise la plateforme de microsatellite Myriade. L’échec du lancement dans la nuit du 16 novembre 2020 a entraîné la perte du satellite. Une étude a été lancée pour proposer des solutions menant à la réalisation d’une mission TARANIS 2 ;
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 545 -->
 
 - ISIS : l’objet du projet ISIS (Initiative for Space Innovative Standards) est la production d’un référentiel d’interopérabilité reposant sur une ligne de produits segment sol de contrôle générique des satellites de nouvelle génération. En 2020, la livraison des fournitures au profit de CERES s’est poursuivie.
 
@@ -21341,7 +20824,6 @@ Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans l
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p546-t145 pages=546 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -21384,7 +20866,6 @@ Concernant la thématique « Systèmes énergétiques pour l’embarqué » :
 - dans le domaine des batteries, le CEA a amorcé le virage vers les batteries à électrolyte solide pour accompagner la feuille de route européenne dans le cadre du projet Batterie 2030. Le CEA a renforcé ses moyens pour tester la sécurité des batteries pour servir des projets de développement de batteries pour l’aéronautique et le spatial qui nécessitent un haut niveau de sécurité. Toujours dans un contexte d’augmentation forte de la densité d’énergie des cellules Li-Ion et d'amélioration de la sécurité des batteries, le CEA mène également des travaux visant à accroître sa capacité à détecter et quantifier les précurseurs de l'emballement thermique ;
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 547 -->
 
 - dans le domaine de l’hydrogène, dans le cadre du plan national de déploiement de l’hydrogène, le CEA a développé une technologie basée sur l’Électrolyse Vapeur Haute Température (EVHT) dont la réversibilité permet d’une part de produire de l’hydrogène décarboné et d’autre part de l’électricité et poursuit ses travaux sur les premiers prototypes de 50 à 300 kW. Le CEA développe également une technologie de pile à combustible de type PEM pour la mobilité hydrogène.
 
@@ -21422,7 +20903,6 @@ Pour le volet NRBC-E, les recherches ont été poursuivies sur la détection bio
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -21450,7 +20930,6 @@ Pour le volet NRBC-E, les recherches ont été poursuivies sur la détection bio
 ## RECHERCHE CULTURELLE ET CULTURE SCIENTIFIQUE
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Recherche culturelle et culture scientifique Programme n° 186 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -21483,7 +20962,6 @@ Le ministère a également piloté le Conseil national de l’enseignement supé
 En raison du contexte lié à la crise sanitaire, le ministère s’est assuré auprès de ses opérateurs des conditions de poursuite des activités d’enseignement et de recherche (maintien des financements relatifs aux programmes de recherche, contrats doctoraux, post-doc) et a réalisé une enquête sur l’impact sur la recherche.
 
 <!-- p. 551 -->
-<!-- entete-page: PLR 2020 Recherche culturelle et culture scientifique BILAN STRATÉGIQUE Programme n° 186 551 -->
 
 La coordination et la mise en cohérence transversales, tant dans les services centraux que dans les établissements publics en relation avec les instances nationales de la recherche publique, reposent sur le partenariat avec les grands acteurs de la recherche publique et de l’enseignement supérieur et notamment sur l’accord-cadre 2016-2020 avec le Centre national de la recherche scientifique (CNRS).
 
@@ -21506,7 +20984,6 @@ Le ministère de la Culture a pour mission d’assurer, en coordination avec le 
 Cette action est conduite par l’établissement public Universcience dont la mission est, d’une part, de rendre accessibles à tous les publics les savoirs scientifiques, techniques et industriels et, d’autre part, de présenter les enjeux de société liés à leurs évolutions. L’établissement a pour ambition de poursuivre le rapprochement entre la recherche, les sciences et la société, d’assurer la mise en œuvre d’actions éducatives, de contribuer à susciter de nouvelles vocations pour les métiers scientifiques et techniques, de participer à la diffusion de la culture scientifique et technique aux niveaux national et international, en prenant part à des réseaux et en mettant en œuvre des partenariats avec les autres acteurs intervenant dans ce domaine.
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Recherche culturelle et culture scientifique Programme n° 186 BILAN STRATÉGIQUE PLR 2020 -->
 
 En 2020, conformément à son projet d’établissement (2016-2020) et au contrat d’objectifs et de performance (COP) adoptés en 2017, Universcience a poursuivi ses actions permettant d’accroître sa visibilité tant sur le plan national que sur le plan européen et international grâce à une offre culturelle et scientifique particulièrement diversifiée sur site, hors les murs et dématérialisée : expositions thématiques, activités de médiation et conférences, offre événementielle accrue, activités numériques. Pour ce faire, Universcience s’attache à développer sa programmation selon des lignes thématiques embrassant, dans une logique d’universalité, toutes les sciences, y compris le champ des sciences sociales et de l’histoire des sciences. Dans ce cadre, Universcience approfondit également le modèle partenarial selon lequel est élaborée et diffusée son offre. L’établissement prête enfin une attention particulière aux relations qu’il entretient avec le monde de la recherche et de l’enseignement supérieur, notamment dans le cadre de la stratégie nationale de la culture scientifique et technologique industrielle (CSTI), ainsi qu’avec les acteurs économiques.
 
@@ -21539,7 +21016,6 @@ OBJECTIF 2 Renforcer l'autonomie financière des établissements publics diffusa
 ### INDICATEUR 2.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 553 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche culturelle et culture scientifique Programme n° 186 553 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -21590,7 +21066,6 @@ Sources des données :
 Universcience, délégation stratégie, prospective et grands événements (DSP-GE)
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Recherche culturelle et culture scientifique Programme n° 186 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -21633,7 +21108,6 @@ Universcience, direction financière et juridique (DFJ)
 La forte dynamique d'accroissement des ressources propres constatée sur la période 2017-2019 (augmentation de 23,5 à 27,9 M€) a été interrompue par la crise sanitaire de 2020. Leur montant est ainsi en réduction de près de 50  % par rapport aux prévisions du budget initial.  Outre la billetterie (diminution des deux tiers), l’ensemble des postes de ressources propres est affecté (activités locatives, concessions, activités hors les murs, partenariats et mécénats).
 
 <!-- p. 555 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 555 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -21672,7 +21146,6 @@ La forte dynamique d'accroissement des ressources propres constatée sur la pér
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -21703,7 +21176,6 @@ La forte dynamique d'accroissement des ressources propres constatée sur la pér
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 557 -->
 
 <!-- tableau id=p557-t226 pages=557 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -21741,7 +21213,6 @@ La forte dynamique d'accroissement des ressources propres constatée sur la pér
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -21782,7 +21253,6 @@ La forte dynamique d'accroissement des ressources propres constatée sur la pér
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 559 -->
 
 <!-- tableau id=p559-t136 pages=559 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -21829,7 +21299,6 @@ La forte dynamique d'accroissement des ressources propres constatée sur la pér
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -21878,7 +21347,6 @@ Par ailleurs, 1,44 M€ avaient été prévus au titre des ouvertures par voie 
 <!-- /tableau -->
 
 <!-- p. 561 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 561 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -21908,7 +21376,6 @@ En début de gestion 2020, la réserve de précaution appliquée aux crédits du
 Au titre du schéma de fin de gestion, l’intégralité des crédits constituant la réserve de précaution du programme a fait l’objet d’une annulation, soit 2,39 M€ en AE et 2,36 M€ en CP par le décret n° 2020-1480 du 30 novembre 2020 portant répartition des crédits ouverts et annulés par la loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020.
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -21945,7 +21412,6 @@ Au titre du schéma de fin de gestion, l’intégralité des crédits constituan
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 563 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 563 -->
 
 Le montant des engagements d’années antérieures non couverts par des paiements au 31 décembre 2019 (R3) s’élève à 1,64 M€ et est conforme aux prévisions du RAP 2019.
 
@@ -21954,7 +21420,6 @@ Les crédits de paiement consommés en 2020 pour couvrir des engagements antéri
 Les engagements non couverts au 31 décembre 2020 (R6) s’élèvent à 2,99 M€ et sont en augmentation par rapport aux années précédentes. Les restes à payer les plus significatifs concernent la recherche en faveur du patrimoine dont la majorité (1,89 M€) correspondent à des dépenses afférentes au Département de recherches archéologiques subaquatiques et sous-marines (DRASSM) ou au Centre de recherche et de restauration des musées de France (C2RMF).
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -21999,7 +21464,6 @@ Ces crédits de fonctionnement sont destinés aux moyens de recherche :
 - des services centraux : la direction générale des patrimoines et le service de la coordination des politiques culturelles et de l’innovation au secrétariat général.
 
 <!-- p. 565 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 565 -->
 
 <!-- tableau id=p565-t140 pages=565 -->
 - **Titre** : Leur répartition est la suivante :
@@ -22030,7 +21494,6 @@ Le C2RMF a pour mission de mettre en œuvre, en liaison avec les conservateurs r
 Les crédits de fonctionnement dédiés à la recherche transversale, d’un montant de 0,19 M€ en AE et CP, ont permis de financer des travaux de recherche et de valorisation des sciences sociales et humaines ainsi que diverses études et publications principalement initiées par le département des études, des statistiques et de la prospective (DEPS) au secrétariat général du ministère. Le ministère de la Culture a par ailleurs soutenu la diffusion des résultats de la recherche culturelle grâce à des colloques ou des publications comme la revue «  Culture et Recherche ». L’exécution 2020 est inférieure aux crédits ouverts en LFI et s’explique par le report de plusieurs opérations n’ayant pu être menées en 2020. Les crédits non consommés à ce titre ont notamment permis de verser un complément exceptionnel à Universcience dans le cadre de la fin de gestion.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p566-t180 pages=566 -->
 - **Titre** : Subvention pour charges de service public : 1,73 M€ en AE et en CP
@@ -22070,7 +21533,6 @@ En matière de recherche patrimoniale, les écoles nationales supérieures d’a
 Ces crédits d’investissement ont contribué, à hauteur de 0,19 M€ en AE et 0,16 M€ en CP, au renouvellement du matériel technique (acquisition de lasers ou d’appareils de mesure par exemple) et à l’entretien des équipements scientifiques du C2RMF.
 
 <!-- p. 567 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 567 -->
 
 Les dépenses d’investissement du DRASSM s’élèvent à 1,7 M€ en AE et 0,57 M€ en CP. Ces crédits, principalement issus de fonds concours, ont permis à la structure de faire l’acquisition des premiers équipements dans le cadre de la construction de son deuxième navire « Alfred Merlin », ainsi que d’effectuer la maintenance des matériels techniques et scientifiques à sa disposition.
 
@@ -22116,7 +21578,6 @@ Les crédits exécutés ont notamment permis le financement de la subvention de 
 Ces crédits ont par ailleurs permis de contribuer pour 0,55 M€ en AE et 0,62 M€ en CP, dont 0,37 M€ en AE=CP au titre de l’accord cadre CNRS, à la recherche pluridisciplinaire dans le domaine des musées, des archives, de l’archéologie, de l’ethnologie ou encore de l’inventaire.
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Recherche en faveur de la création artistique : 1,10 M€ en AE et en CP
 
@@ -22141,7 +21602,6 @@ Outre la subvention au CNRS, le ministère a apporté son soutien à hauteur de 
 - le prix jeunes chercheurs dans le cadre de la valorisation de la recherche (0,19 M€ en AE et 0,18 M€ CP). Le ministère a ainsi remis les prix de thèse « Valois » Jeunes chercheuses et chercheurs à trois chercheuses pour leurs travaux de recherche dont l’impact sur les politiques culturelles a été jugé remarquable : « À qui incombe la charge ? La responsabilité partagée du patrimoine culturel, une propriété revisitée. », « Archives d'architectes en France, 1968-1998. Jeux d'acteurs et enjeux historiographiques autour de l'Institut français d'architecture. », « Artistes mais femmes. Formation, carrière et réputation dans l’art contemporain. » ;
 
 <!-- p. 569 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 569 -->
 
 - le projet « Elfe » en partenariat avec l’institut national d’études démographiques (INED) qui constitue la première étude longitudinale française consacrée au suivi des enfants, de la naissance à l’âge adulte, sous l’angle des sciences sociales, de la santé et de l’environnement (0,03 M€ en AE et en CP).
 
@@ -22179,7 +21639,6 @@ Outre la subvention au CNRS, le ministère a apporté son soutien à hauteur de 
 <!-- /tableau -->
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -22196,7 +21655,6 @@ Ces crédits correspondent à la dotation en fonds propres versée à Universcie
 Par ailleurs, 0,5 M€ en AE et en CP ont été versés en fin de gestion à l’opérateur, au titre de la contribution du programme 186 au financement du schéma directeur de rénovation et d’aménagement du Grand Palais.
 
 <!-- p. 571 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 571 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -22250,7 +21708,6 @@ Par ailleurs, 0,5 M€ en AE et en CP ont été versés en fin de gestion à l�
 <!-- /tableau -->
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -22286,7 +21743,6 @@ Par ailleurs, 0,5 M€ en AE et en CP ont été versés en fin de gestion à l�
 <!-- /tableau -->
 
 <!-- p. 573 -->
-<!-- entete-page: PLR 2020 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 573 -->
 
 ## OPÉRATEURS
 
@@ -22315,7 +21771,6 @@ Le contrat d’objectifs et de performance (COP) d'Universcience portant sur la 
 Le schéma pluriannuel de stratégie immobilière (SPSI) d’Universcience pour la période 2018-2022, approuvé par le ministère de la Culture le 18 juillet 2019 porte sur trois orientations principales : la rénovation du Palais de la découverte en coordination avec la Réunion des musées nationaux-Grand Palais (Rmn-GP) dans le cadre du projet du nouveau Grand Palais, le schéma directeur de réhabilitation de la Cité des sciences et de l’industrie (CSI) et les enjeux tertiaires.
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2020 -->
 
 L’établissement dispose d’une programmation pluriannuelle des achats et d’un plan d’action achats, approuvés en fin d’année 2020 par le conseil d’administration.
 
@@ -22351,7 +21806,6 @@ En ce qui concerne l’investissement, l’écart résiduel s’explique par :
 L’établissement bénéficie par ailleurs de deux compléments de subvention du programme 224 "Transmission des savoirs et démocratisation de la culture" (pour 450 k€ au total) au titre du financement du dispositif «  Vacances culturelles et apprenantes ».
 
 <!-- p. 575 -->
-<!-- entete-page: PLR 2020 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 575 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -22403,7 +21857,6 @@ Le total des produits de l’exercice 2020 s’élève à 126,3 M€, en baisse
 Par conséquent, tandis que le BI 2020 prévoyait une capacité d’autofinancement (CAF) à 978 k€, le compte financier affiche une insuffisance d’autofinancement (IAF) s’établissant à -2,1 M€ ; de plus, le niveau de trésorerie demeure élevé mais ne s’élève plus qu’à 62 M€ contre 73 M€ fin 2019, soit une baisse de -15 %. Aussi, après un prélèvement de 14 M€ sur l’exercice 2020, le fond de roulement s’établit, après financement des investissements à 56  M€ (contre 70 M€ fin 2019).
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p576-t229 pages=576 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -22468,7 +21921,6 @@ Par conséquent, tandis que le BI 2020 prévoyait une capacité d’autofinancem
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: PLR 2020 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 577 -->
 
 <!-- tableau id=p577-t326 pages=577 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -22510,7 +21962,6 @@ Par conséquent, tandis que le BI 2020 prévoyait une capacité d’autofinancem
 L’exécution a présenté un déficit budgétaire de -11,6 M€. Le financement de l’insuffisance d’autofinancement qui en découle ainsi que des investissements non couverts par financements externes ont nécessité un prélèvement de 14 M€ sur le fond de roulement. La trésorerie reste à un niveau élevé, mais cependant inférieur à celui de fin 2019 (variation de -11 M€).
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p578-t136 pages=578 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -22540,7 +21991,6 @@ Le plafond d’emplois arrêté par la LFI 2020 est de 1035 ETPT (-1 ETPT). En e
 ## ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Enseignement supérieur et recherche agricoles Programme n° 142 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -22563,7 +22013,6 @@ L’année 2020 a été marquée par le contexte de crise sanitaire liée à la 
 Malgré le contexte de crise sanitaire, la coopération européenne et internationale demeure une priorité. Le programme d’aide à la mobilité internationale pour les étudiants de l’enseignement supérieur agricole a continué à soutenir la mobilité, particulièrement dans sa dimension professionnalisante. Par ailleurs, les dispositifs spécifiques Brafagri et Arfagri, programmes de coopération bilatérale entre la France et respectivement, le Brésil et l’Argentine, contribuent au maintien de relations de coopération durables entre les établissements supérieurs concernés. La poursuite en 2020 des échanges en distanciel dans le cadre de ces programmes, qui s’effectuent surtout avec des pays européens (près de 60 %), et plus largement dans celui des actions inter-établissements au titre de la coopération européenne et internationale. Ce qui permettra de relancer la dynamique de mobilité des personnels et étudiants lorsque les contraintes liées au contexte sanitaires seront levées.
 
 <!-- p. 581 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles BILAN STRATÉGIQUE Programme n° 142 581 -->
 
 L’année 2020 a également permis la concrétisation de la restructuration de l'enseignement supérieur agronomique en deux ensembles complémentaires :
 
@@ -22584,7 +22033,6 @@ Enfin, la modernisation du pilotage des établissements d’enseignement supéri
 L’ensemble de ces efforts se traduit, encore une fois en 2020, par des indicateurs globalement satisfaisants avec, notamment un taux d’insertion des diplômés qui se maintient à un excellent niveau, et des coûts unitaires de formation (pour le cursus de référence) conformes à la cible.
 
 <!-- p. 582 -->
-<!-- entete-page: 582 Enseignement supérieur et recherche agricoles Programme n° 142 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -22601,7 +22049,6 @@ OBJECTIF 1 Former des ingénieurs, des vétérinaires et des paysagistes répond
 ### INDICATEUR 3.1 Nombre d'expertises rendues / nombre de demandes d'appui aux politiques publiques
 
 <!-- p. 583 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement supérieur et recherche agricoles Programme n° 142 583 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -22639,7 +22086,6 @@ Les taux d’insertion des diplômés sont stables et demeurent à des niveaux �
 Outre la qualité reconnue des formations, de tels résultats s’expliquent par la politique développée par les écoles, consistant à donner une place importante aux stages en entreprises et à l’organisation de sessions de préparation à l’emploi en dernière année.
 
 <!-- p. 584 -->
-<!-- entete-page: 584 Enseignement supérieur et recherche agricoles Programme n° 142 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -22692,7 +22138,6 @@ Compte tenu de la spécificité de leurs activités, le soutien financier except
 <!-- /tableau -->
 
 <!-- p. 585 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement supérieur et recherche agricoles Programme n° 142 585 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -22701,7 +22146,6 @@ Le contexte de fusion entre l’INRA et IRSTEA pour former l’Institut national
 Cependant, en 2020, trois expertises de l’INRAE en appui aux secteurs professionnels et aux politiques publiques, objet de l'indicateur, ont été publiées : il s’agit de l’étude « Agriculture européenne 2050 », d’une expertise sur la qualité des aliments d’origine animale selon les conditions de production et de transformation et de l’ouvrage «  Quelle politique agricole commune demain ? » publié aux Editions QUAE. Ces publications ont vocation à éclairer les politiques publiques nationales, européennes et internationales.
 
 <!-- p. 586 -->
-<!-- entete-page: 586 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -22740,7 +22184,6 @@ Cependant, en 2020, trois expertises de l’INRAE en appui aux secteurs professi
 <!-- /tableau -->
 
 <!-- p. 587 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 587 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -22771,7 +22214,6 @@ Cependant, en 2020, trois expertises de l’INRAE en appui aux secteurs professi
 <!-- /tableau -->
 
 <!-- p. 588 -->
-<!-- entete-page: 588 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p588-t226 pages=588 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -22799,7 +22241,6 @@ Cependant, en 2020, trois expertises de l’INRAE en appui aux secteurs professi
 <!-- /tableau -->
 
 <!-- p. 589 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 589 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -22839,7 +22280,6 @@ Cependant, en 2020, trois expertises de l’INRAE en appui aux secteurs professi
 <!-- /tableau -->
 
 <!-- p. 590 -->
-<!-- entete-page: 590 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -22876,7 +22316,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 591 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 591 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -22921,7 +22360,6 @@ En gestion, les crédits de titre 2 ont fait l'objet des mouvements suivants :
 - la loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 a annulé 4 109 727 € en AE=CP sur le titre 2 du programme 142, dont 927 701 € de crédits HCAS pensions et 3 182 026 € de crédits CAS pensions.
 
 <!-- p. 592 -->
-<!-- entete-page: 592 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits de hors titre 2, ont fait l'objet du mouvement suivant intervenu en gestion :
 
@@ -22970,7 +22408,6 @@ Les crédits du titre 2 et hors titre 2 n'ont fait l'objet d'aucun dégel ou gel
 <!-- /tableau -->
 
 <!-- p. 593 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 593 -->
 
 Le plafond d'emplois du programme 142 « Enseignement supérieur et recherche agricoles » a été exécuté à hauteur de 99,2 %, avec une consommation de 2 779 équivalents temps plein travaillé (ETPT) pour un plafond fixé à 2 801 ETPT en LFI 2020. En gestion, le plafond est porté à 2 802 ETPT, suite au transfert de 1 ETPT depuis le programme 215 « Conduite et pilotage des politiques de l'agriculture » afin d’assurer la régularisation d’une situation administrative particulière.
 
@@ -23019,7 +22456,6 @@ Les primo-recrutements comprennent les seules entrées par concours.
 <!-- /tableau -->
 
 <!-- p. 594 -->
-<!-- entete-page: 594 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La catégorie "opérateurs" correspond aux établissements d'enseignement supérieur.
 
@@ -23067,7 +22503,6 @@ Les effectifs du programme sont gérés par des agents rattachés au programme 2
 <!-- /tableau -->
 
 <!-- p. 595 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 595 -->
 
 Les allocations de retour à l'emploi ont concerné 96 agents pour un montant de 0,516 M€.
 
@@ -23117,7 +22552,6 @@ La ligne « Autres variations » de la catégorie « Autres variations des dépe
 Le glissement vieillesse-technicité (GVT) solde sur les dépenses de masse salariale (hors CAS Pensions) est constaté à 1,76 M€, comprenant un GVT positif de +2,83 M€, en phase avec la budgétisation de la LFI. Le GVT négatif a lui sensiblement augmenté du fait de l’augmentation des flux (+54 % par rapport à la budgétisation) dans une année marquée par la crise sanitaire.
 
 <!-- p. 596 -->
-<!-- entete-page: 596 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p596-t164 pages=596 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -23158,7 +22592,6 @@ En 2020, les mesures catégorielles représentent pour le programme 142 une dép
 - l’accompagnement des parcours professionnels via deux plans de requalification (catégorie C vers catégorie B et catégorie B vers catégorie A).
 
 <!-- p. 597 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 597 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -23175,7 +22608,6 @@ En 2020, les mesures catégorielles représentent pour le programme 142 une dép
 <!-- /tableau -->
 
 <!-- p. 598 -->
-<!-- entete-page: 598 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p598-t157 pages=598 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -23212,7 +22644,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le montant de 8,2 M€ d'AE non couverts par des CP au 31 décembre 2020 correspond, pour l'essentiel, à la fin du CPER 2015-2020 (travaux de rénovation des campus de l'ENVA - 1,2 M€ et de l’ENVT - 1,2 M€), ainsi qu'à la gestion pluriannuelle des investissements de mise en sécurité et accessibilité dans les écoles.
 
 <!-- p. 599 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 599 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -23260,7 +22691,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : AE = 39 182 885€ CP = 39 18
 Ces crédits ont été versés pour le fonctionnement des onze établissements d’enseignement supérieur publics, qui ont accueilli environ 11 000 étudiants à la rentrée 2020. Parmi ces effectifs, 8 587 étudiants sont inscrits en cursus de référence en 2020 contre 8 128 en 2019, soit une augmentation de 5,6 % en un an et 12 % entre 2016 et 2020.
 
 <!-- p. 600 -->
-<!-- entete-page: 600 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Compte tenu de l’impact du contexte sanitaire sur les recettes des établissements, une enveloppe de 1,5  M€ a été dégagée par redéploiement interne au programme pour soutenir les établissements qui ont dû faire face à une baisse importante de leurs ressources propres.
 
@@ -23305,7 +22735,6 @@ Les bourses sur critères sociaux ont été gérées de l'année universitaire 2
 Le ministère chargé de l'agriculture, tout comme celui en charge de l'enseignement supérieur et de la recherche, effectue une compensation aux établissements des exonérations de frais d'inscription découlant de l'attribution de bourses sur critères sociaux.
 
 <!-- p. 601 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 601 -->
 
 Le nombre de bénéficiaires des bourses sur critères sociaux et des aides d’urgence, pour l'année universitaire 2019/2020, s'éleve à 3578 étudiants. Pour l'année 2020/2021, les prévisions des différents CROUS tablent sur un effectif boursier de 3 700 étudiants. 45 % d'entre eux seraient à l'échelon 0bis (exonération de frais d'inscription, de sécurité sociale et versement de 1 032 € de bourse) et plus de 20 % toucheraient plus de 3 900 € (échelons 4 à 7).
 
@@ -23348,7 +22777,6 @@ La consommation effective des AE s'élève à 1 569 772 € pour l'exercice 202
 Ces crédits ont principalement permis d’engager des travaux de mise en sécurité (sécurisation des campus, réhabilitation de bâtiments, électricité, alarmes incendie), de mise aux normes sanitaires (réseaux d’assainissement notamment) ou d’accessibilité dans les établissements.
 
 <!-- p. 602 -->
-<!-- entete-page: 602 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Cette exécution intègre une enveloppe de 1,6 M€ allouée en 2020 au titre de l’indispensable mise à niveau des outils numériques pour assurer la continuité pédagogique et le fonctionnement minimal des établissements.
 
@@ -23398,7 +22826,6 @@ L'écart entre la consommation des crédits et la prévision s'explique principa
 <!-- /tableau -->
 
 <!-- p. 603 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 603 -->
 
 ### L’Institut national de recherche pour l'agriculture, l'alimentation et l'environnement (INRAE) : AE = 25 115 027 € CP = 25 115 027 €
 
@@ -23433,7 +22860,6 @@ La dotation versée en 2020 a permis :
 Des éléments complémentaires figurent dans la partie « Opérateurs » (ACTA/ACTIA) de ce rapport annuel de performance.
 
 <!-- p. 604 -->
-<!-- entete-page: 604 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -23470,7 +22896,6 @@ Pour ce qui concerne l'INRAE, le ministère de l'agriculture et de l’alimentat
 S'agissant du financement des Associations de coordination technique agricole et des industries agroalimentaires, afin de stimuler l’innovation, en application de la loi n°2006-11 du 5 janvier 2006 d’orientation agricole, le ministère chargé de l’agriculture met en œuvre une procédure de qualification des instituts et centres techniques qui s’impliquent de manière pérenne dans des démarches collaboratives, en synergie avec des établissements de recherche ou d’enseignement agricole. Ces crédits ont permis de financer, entre autres, des différents dispositifs en lien avec la qualification des instituts techniques que sont les unités mixtes technologiques (UMT) relevant du réseau ACTA et du réseau ACTIA et les réseaux mixtes technologiques (RMT) relevant du réseau ACTIA et la réalisation des missions d’intérêt général assignées aux instituts techniques agro-industriels (ITAI).
 
 <!-- p. 605 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 605 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -23519,7 +22944,6 @@ S'agissant du financement des Associations de coordination technique agricole et
 <!-- /tableau -->
 
 <!-- p. 606 -->
-<!-- entete-page: 606 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -23538,7 +22962,6 @@ Les deux contrats d’objectifs – un pour chacune des deux associations – si
 Le ministère souhaite rationaliser les réseaux existants, renforcer l’excellence de la recherche effectuée dans les instituts et centres techniques et développer leurs liens avec la recherche et la formation. À cet effet, en application de la loi n°2006-11 du 5 janvier 2006 d’orientation agricole, le ministère a élaboré une procédure de qualification des instituts et centres techniques (la qualification de l’ACTA et de l’ACTIA a été renouvelée en 2018 pour une période de 5 ans) et promeut de nouvelles formes de partenariat avec les organismes de recherche et d’enseignement supérieur (unités mixtes technologiques et réseaux mixtes technologiques).
 
 <!-- p. 607 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 607 -->
 
 <!-- tableau id=p607-t150 pages=607 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -23574,7 +22997,6 @@ Pour ce qui concerne les crédits provenant du programme 776 du CASDAR, l'exécu
 Ces crédits ont permis à ACTA d'accomplir sa mission, en tant que tête de réseau, de coordination des travaux conduits sur certaines thématiques prioritaires d'intérêt commun (actions thématiques transversales, actions des instituts techniques agricoles, etc.).
 
 <!-- p. 608 -->
-<!-- entete-page: 608 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -23622,7 +23044,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Du point de vue comptable, le montant inscrit en financement de l’actif par l’État ne correspond pas nécessairement au montant des CP notifié : les subventions reçues ne sont comptabilisées qu’en fonction de la réalisation effective des opérations.
 
 <!-- p. 609 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 609 -->
 
 <!-- tableau id=p609-t136 pages=609 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -23666,7 +23087,6 @@ Les établissements d’enseignement supérieur agricole publics, énumérés à
 3° L’Institut national supérieur des sciences agronomiques, de l'alimentation et de l'environnement (Agrosup Dijon),
 
 <!-- p. 610 -->
-<!-- entete-page: 610 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2020 -->
 
 4° L’institut d’enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l’environnement (Vet Agro Sup),
 
@@ -23756,10 +23176,8 @@ Les établissements publics d’enseignement supérieur sont principalement fina
 <!-- /tableau -->
 
 <!-- p. 611 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 611 -->
 
 <!-- p. 612 -->
-<!-- entete-page: 612 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2020 -->
 
 S'agissant des crédits provenant du programme 206, ils correspondent, pour l'essentiel, aux subventions versées à l’École nationale vétérinaire de Toulouse (ENVT) au titre de la mise en œuvre de stages de tutorat d'étudiants des écoles nationales vétérinaires, afin d'assurer le maintien de la profession vétérinaire en milieu rural et pour diverses prestations (plan « Ecoantibio 2 »,  évaluation économique des mesures de contrôle de la tuberculose bovine, etc.).
 
@@ -23794,7 +23212,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 613 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 613 -->
 
 <!-- tableau id=p613-t142 pages=613 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23838,7 +23255,6 @@ Elles intègrent le portage budgétaire par AgroParisTech du financement de son 
 <!-- /tableau -->
 
 <!-- p. 614 -->
-<!-- entete-page: 614 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p614-t130 pages=614 -->
 - **Unité** : (en milliers d'euros)
@@ -23896,7 +23312,6 @@ Elles intègrent le portage budgétaire par AgroParisTech du financement de son 
 <!-- /tableau -->
 
 <!-- p. 615 -->
-<!-- entete-page: PLR 2020 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 615 -->
 
 <!-- tableau id=p615-t128 pages=615 -->
 - **Unité** : (en milliers d'euros)

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -144,7 +143,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PENSIONS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -185,7 +183,6 @@ Le programme 742 retrace :
 Le programme 743 retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -206,7 +203,6 @@ Le programme 742, « Ouvriers des établissements industriels de l’État »,
 Le programme 743, « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les dépenses et recettes consacrées aux pensions militaires d’invalidité et des victimes de guerre et à d’autres allocations viagères. En 2020, la dépense du programme représentait 2,8 % de la dépense totale du CAS « Pensions ». Ce taux est décroissant : en 2016, il était de 3,5 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### Graphique : Répartition entre programmes des dépenses du CAS « Pensions » en 2020 ( M€)
 
@@ -223,7 +219,6 @@ Sur la période 2012/2020, marquée notamment par la montée en charge du décal
 - Une augmentation moins importante que prévue des flux de départs annuels à la retraite liée à la fin de la montée en charge de l’augmentation de la durée d'assurance et de l’âge d'ouverture des droits, avec le départ progressif, depuis 2017, des affiliés qui avaient retardé leur départ du fait de l’évolution des règles de liquidation des retraites (âge et durée) et d’un effet conjoncturel lié à la crise sanitaire sur 2020 (report des départs constaté entre mars et mai 2020 pendant la période de confinement).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 11 -->
 
 ### Graphique : Répartition entre programmes des recettes du CAS « Pensions » en 2020 ( M€)
 
@@ -258,7 +253,6 @@ Le programme 741 comporte, en dépenses :
 - les dépenses de compensation démographique prévues par la loi n° 74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale obligatoire ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 - depuis 2011, une dépense de remboursement à la CNRACL des dépenses de pensions et de compensations démographiques relatives aux agents de l’État transférés aux collectivités locales et ayant opté pour le statut de fonctionnaire territorial, prévue par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, dans le cadre d’un dispositif de neutralisation financière de l’acte II de la décentralisation ;
 
@@ -287,7 +281,6 @@ Le programme 742 comporte, en dépenses, en vertu du décret n° 2004-1056 du 5 
 En 2020, les recettes de cotisations salariales et de contributions des employeurs couvrent 18,8 % de la dépense du programme contre 19,9 % en 2019. S’y ajoutent une contribution du ministère des Armées pour le financement des RATOCEM, des recettes de compensation démographique (prévues par la loi n° 74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale obligatoire) ainsi que des produits financiers, techniques et exceptionnels.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 13 -->
 
 Au-delà, l’équilibre du FSPOEIE est assuré par une subvention du budget général (BG) supportée par les ministères employeurs d’ouvriers d’État et par une subvention du budget annexe « Contrôle et exploitation aériens ». En 2020, ces subventions représentent 74,1 % des recettes, ce qui s’explique principalement par un ratio démographique brut très dégradé (0,22 cotisant pour un pensionné en moyenne annuelle).
 
@@ -304,7 +297,6 @@ En 2020, les pensions militaires d’invalidité et les retraites du combattant 
 La progression tendancielle des dépenses du CAS « Pensions » a nécessité jusqu’en 2014 un réajustement fréquent des recettes, et donc des taux de contribution employeur.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Aux termes de la LOLF, un CAS doit être équilibré à tout instant : l’article 21 dispose qu' « en cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total des recettes constatées ». La dépense est également limitée par les autorisations parlementaires. Au final, la dépense autorisée à partir d’un CAS est à la fois limitée :
 
@@ -325,7 +317,6 @@ Concernant le programme 741, les dépenses de pensions des fonctionnaires civils
 Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte d'augmentation des dépenses, les taux de contributions ont nettement progressé depuis la création du CAS « Pensions ». Les taux civils ont progressé en effet de 3,05 points de pourcentage par an en moyenne entre 2006 et 2014 et les taux militaires de 3,26  points. Ils n’ont plus évolué depuis 2014.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 15 -->
 
 <!-- tableau id=p015-t147 pages=15 -->
 - **Titre** : Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2020
@@ -358,7 +349,6 @@ La subvention de l’État au Fonds spécial des pensions des ouvriers des étab
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Outre la subvention, la participation de l’État au financement des dépenses du FSPOEIE prend la forme d’une contribution patronale lorsqu’il est juridiquement l’employeur. Le taux de cette contribution a été fixé à 35,01 % depuis le 1er janvier 2019. Malgré l’augmentation tendancielle des taux de la contribution employeur et de la cotisation salariale, la diminution massive des effectifs de cotisants (21 147 au 31 décembre 2020 contre 93 147 au 31 décembre 1990, soit -5 % par an) engendre une baisse des recettes de cotisations, ce qui explique une partie de la progression de la subvention d’équilibre.
 
@@ -377,7 +367,6 @@ Depuis 2015, les taux tiennent compte de la combinaison des augmentations prévu
 Concernant le programme 743, la spécificité de ses dépenses (pensions et allocations non soumises à cotisation) entraîne mécaniquement un ajustement des recettes provenant du budget général.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 17 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -422,7 +411,6 @@ Le montant correspondant au niveau du solde cumulé ne traduit par une immobilis
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -507,7 +495,6 @@ Le montant correspondant au niveau du solde cumulé ne traduit par une immobilis
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1
 
@@ -520,7 +507,6 @@ L’exécution des recettes, à 57 227 M€, a été inférieure de 247 M€ s
 Ces lignes correspondent à la cotisation salariale (ou retenue pour pension) versée par l’ensemble des fonctionnaires civils, hors ceux employés par Orange SA et La Poste, calculée sur le traitement indiciaire brut et les primes ouvrant droit à pension. Le taux de cotisation était de 11,10 % en 2020, après 10,83 % en 2019 et 10,56 % en 2018. Ce taux demeure plus faible que celui du secteur privé (11,31 %), les accords Agirc-Arrco de 2013 et 2015 n'ayant pas été répercutés sur la trajectoire de convergence du taux de cotisation salarial des fonctionnaires sur celui des salariés du secteur privé.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 21 -->
 
 Conformément à l’article 3 du décret n° 2019-133 du 25 février 2019 portant application aux agents publics de la réduction de cotisations salariales et de l'exonération d'impôt sur le revenu au titre des rémunérations des heures supplémentaires ou du temps de travail additionnel effectif, l’exonération de cotisations salariales sur les heures supplémentaires, cotisées au régime additionnel de la fonction publique (RAFP) est imputée sur les cotisations salariales versées au CAS Pensions. En 2020, le coût de cette exonération est estimé à 75 M€ sur le seul périmètre des agents civils propres ou détachés de l'État.
 
@@ -559,7 +545,6 @@ Les sources d’écarts entre les assiettes soumises à cotisations et contribut
 Les recettes encaissées sont supérieures de 41 M€ aux montants inscrits en LFI (+7,6 %), principalement en raison d’une augmentation du taux employeur intervenue au mois de février 2020 (passage de 47,70 % à 48,85 %). Après 10,83 %, le taux de cotisation salariale s'est établi à 11,10 % en 2020, taux identique à celui du reste des fonctionnaires.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 #### Cotisations salariales et contributions employeur de La Poste (lignes 12+32)
 
@@ -604,7 +589,6 @@ Ces versements en provenance de la CNRACL, de 512 M€ en 2020, ont été infé
 Ces lignes correspondent depuis 2011 aux versements du Fonds de solidarité vieillesse (FSV), créé par la loi n° 93-936 du 22 juillet 1993. Cet établissement public de l’État à caractère administratif, qui a pour mission de financer les avantages vieillesse à caractère non contributif relevant de la solidarité nationale, finance les dépenses des régimes liées à diverses allocations, dont l'ASPA (ex-minimum vieillesse).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 23 -->
 
 En 2020, le FSV a versé 1,3 M€ au programme 741, en ligne avec la prévision LFI. Il s'agit d'un acompte dont le solde est régularisé en N+1. En 2020, le solde arrêté pour 2019 a ainsi donné lieu à un recette complémentaire versée par le FSV de 36 K€.
 
@@ -637,7 +621,6 @@ En 2020, le taux de la contribution employeur a ainsi été de 35,01 %, comme e
 En 2020, la masse des cotisations salariales et contributions patronales s’est élevée à 361,7 M€ contre 329 M€ prévus en LFI (+9,9 %). Cette sur-exécution est principalement liée à un effet de base sur le nombre de cotisants à fin 2019 (1 066 cotisants de plus au 31/12/2019 par rapport à la prévision sous-jacente à la LFI 2020) et à des départs en retraite légèrement moins nombreux que prévus en LFI (-235 liquidations de droit direct).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 #### Contribution au FSPOEIE et au fonds RATOCEM (ligne 72)
 
@@ -676,7 +659,6 @@ Les versements de ce programme sont comptabilisés sur les lignes de recettes 81
 En exécution, les recettes visant à financer les retraites du combattant ont été supérieures de 30 M€ à la LFI , de 7 M€ pour les pensions militaires d’invalidité et des victimes de guerre et de 0,4 M€ pour les allocations de reconnaissance des anciens supplétifs.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 25 -->
 
 La sur-exécution globale s’élève donc à + 38 M€ sur l’ensemble de ces lignes de recettes, afin de financer des dépenses plus élevées que prévues en LFI. Cette sur-exécution a été correctement anticipée en LFR et couverte par une ouverture de crédits au niveau des programmes supports qui financent ces actions du programme 743.
 
@@ -727,7 +709,6 @@ Les versements de ce programme et les opérations de recettes constatées par l�
 En exécution, le montant des recettes est en phase avec la prévision LFI (-19 K€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -766,7 +747,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Pensions Mission 27 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -810,7 +790,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -866,7 +845,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D'INVALIDITÉ
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -901,7 +879,6 @@ Afin de consolider la qualité des données contenues dans les CIR, les obligati
 Les dispositifs permettant de libérer les employeurs des activités retraite sont totalement déployés  : l’offre employeur apporte l’appui nécessaire aux ministères pour conduire leurs activités RH : alimentation des comptes, radiation des cadres, gestion prévisionnelle des emplois. Les employeurs peuvent dès lors accélérer leur redéploiement d’effectifs notamment vers les activités de fiabilisation des comptes.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Pensions civiles et militaires de retraite et allocations temporaires BILAN STRATÉGIQUE Programme n° 741 d'invalidité 31 -->
 
 Afin d’offrir un service de qualité et un départ identique à l’ensemble des fonctionnaires, le SRE développe son offre de services aux employeurs (OSE), co-construite avec eux. Cette offre propose ainsi aux responsables et gestionnaires RH et pensions un accompagnement réglementaire et technique, décliné en six axes : formation, appui réglementaire, besoins informatiques, qualité des comptes, restitution de données et animation de la communauté de travail.
 
@@ -928,7 +905,6 @@ Enfin, dans le cadre du renouvellement du label « statistique publique » obt
 ### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -975,7 +951,6 @@ Source des données : Direction du budget / DGFiP - Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 33 -->
 
 Commentaires techniques
 
@@ -1018,14 +993,12 @@ Cet indicateur porte sur les dépenses de pensions civiles et militaires stricto
 Source des données  : DGFIP – service des retraites de l’État
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les dépenses de pensions du programme 741 (pensions civiles et militaires de retraite et allocations temporaires d’invalidité) sont proches de la LFI. Elles se sont élevées à 55 172,8 M€ contre 55 270,5 M€ votées en LFI, soit un écart de -97,7 M€ (-0,18 %). Si l’exécution est proche de la prévision pour les militaires (sous-exécution de -6,3 M€), l’écart est plus notable pour les civils (sous-exécution de -89,9 M€). Le report des départs à la retraite constatés entre mars et mai 2020 (période de confinement) et la surmortalité, liés à la crise sanitaire actuelle, expliquent l’essentiel de ces variations budgétaires. Les dépenses d'ATI sont en phase avec la prévision LFI (sous-exécution de -1,5 M€).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 35 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1068,7 +1041,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1103,7 +1075,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 37 -->
 
 <!-- tableau id=p037-t226 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1146,7 +1117,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1191,7 +1161,6 @@ Contrairement aux programmes du budget général de l’État et aux budgets ann
 Le montant des reports de crédits est identique en autorisations d’engagement et crédits de paiement et s’élève à 1 141 029 723 € (dont titre 2 : 1 136 416 610 €).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 39 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1228,7 +1197,6 @@ Le montant des reports de crédits est identique en autorisations d’engagement
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1266,7 +1234,6 @@ Les dépenses de pensions civiles s’élèvent à 45 287 M€ et restent en l
 Les tableaux suivants détaillent les écarts entre prévision et réalisation relatifs à la démographie (entrées et sorties de pensions), ainsi qu’au bilan financier inhérent. Ces impacts budgétaires tiennent compte à la fois des écarts de flux annuels (effet volume), des écarts de répartitions mensuelles des flux dans l'année, ainsi que des écarts sur les pensions moyennes des flux (effet prix).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 41 -->
 
 <!-- tableau id=p041-t126 pages=41 -->
 - **Titre** : Comparaison des entrées et sorties de pensions civiles entre la prévision LFI et l’exécution
@@ -1315,7 +1282,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) pour le personnel c
 Les autres dépenses s’élèvent à 6 M€ et correspondent à des remboursements de cotisations et contributions acquittées à tort, au remboursement fait auprès du Fonds de solidarité vieillesse (FSV) ou encore au versement d’intérêts moratoires et autres frais de justice.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1361,7 +1327,6 @@ Les tableaux suivants détaillent les écarts entre prévision et réalisation r
 (*) Les sorties de pensions sont estimées à ce stade de l’année.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 43 -->
 
 <!-- tableau id=p043-t126 pages=43 -->
 - **Titre** : Comparaison des dépenses de pensions civiles entre la prévision LFI et l’exécution
@@ -1395,7 +1360,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) pour le personnel m
 Les autres dépenses de l’action 2 s’élèvent à 63 K€ et correspondent à des remboursements de cotisations et contributions acquittées à tort, aux intérêts moratoires et aux frais de justice.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1434,7 +1398,6 @@ Les autres dépenses correspondent aux intérêts moratoires et frais de justice
 ## OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L'ÉTAT
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Ouvriers des établissements industriels de l'État Programme n° 742 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1467,7 +1430,6 @@ Les dépenses de pensions sur le FSPOEIE sont inférieures à la prévision (- 8
 Sur le fonds Rentes d’accident du travail des ouvriers civils des établissements militaires (RATOCEM), la dépense est conforme à la prévision indiquée par le service gestionnaire (53,5 M€ en exécuté).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Ouvriers des établissements industriels de l'État BILAN STRATÉGIQUE Programme n° 742 47 -->
 
 Par rapport à 2019, la dépense est en baisse de 3,7 %, principalement en raison de la baisse des effectifs (- 3,5 %), compensée en partie par la hausse de la rente moyenne (- 0,7 %). En raison de la nature même de ce régime, les effectifs et l’allocation moyenne peuvent évoluer sensiblement d’une année sur l’autre, les accidents survenus dans l’année pouvant être plus ou moins nombreux et graves.
 
@@ -1496,7 +1458,6 @@ Le reste de l’écart s’explique principalement par des recettes diverses sup
 ### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1549,7 +1510,6 @@ L’indicateur est établi en droit constaté et n’inclut pas les charges fina
 Note : Le tableau ci-dessus reprend une version corrigée de la présentation de l'indicateur 1.2 prévue dans le PAP 2020. En effet, la masse prévisionnelle des prestations servies en 2020 était alors estimée à 1 871 millions d'euros (contre 1 879 millions d'euros), conformément à la présentation des crédits du programme 742.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 49 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1568,7 +1528,6 @@ Le flux de demandes de contrôle de liquidations atteint 3 063 fin décembre 202
 Les nouveaux retraités sont d’abord payés sous forme d’avances : en effet, le contrôle de la liquidation et la liquidation définitive de la pension par CDC étant impossible avant la transmission des dossiers par les ministères employeurs. Fin 2020, le stock de pensions versées sous avance est de 1 139 dossiers, soit une baisse de 6 % par rapport à 2019.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La mise en œuvre du contrôle de liquidation dépend structurellement des dossiers communiqués par les ministères. Les contrôles de liquidations sont en hausse de 19 % fin 2020 par rapport à 2019. Il convient de noter la réduction du stock des demandes à traiter qui s'établit à 204 fin 2020 (contre 857 fin 2019).
 
@@ -1591,7 +1550,6 @@ Commentaires techniques
 Source des données  : Caisse des dépôts et consignations (CDC)
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 51 -->
 
 Mode de calcul  : Le taux est obtenu en rapportant le montant brut des récupérations recouvrées dans l’année à la somme du montant brut des récupérations recouvrées et du montant des abandons de créances dans l’année n. Ce taux se base sur les créances non recouvrées au-delà de deux mois de réclamation.
 
@@ -1634,7 +1592,6 @@ La prévision actualisée de l’écart entre la prévision de dépenses de pens
 Concernant les prestations, l’exécution est inférieure de 8,9 M€ par rapport à la LFI (1 862,3 M€ en exécuté contre 1 871,1 en LFI). Structurellement, les effectifs moyens de pensionnés sur l’année 2020 sont en ligne avec la prévision (en moyenne sur l’année, 41 pensionnés de droit direct en moins que prévus et 100 pensionnés de droit dérivé en plus). Les écarts des dépenses de prestations versées aux ouvriers de l’État proviennent d’un écart non anticipé de la revalorisation différenciée des pensions en 2020 et d’une légère surestimation du montant de la pension moyenne.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1681,7 +1638,6 @@ Concernant les prestations, l’exécution est inférieure de 8,9 M€ par rapp
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 53 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1720,7 +1676,6 @@ Concernant les prestations, l’exécution est inférieure de 8,9 M€ par rapp
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p054-t226 pages=54 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1760,7 +1715,6 @@ Concernant les prestations, l’exécution est inférieure de 8,9 M€ par rapp
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 55 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1799,7 +1753,6 @@ Concernant les prestations, l’exécution est inférieure de 8,9 M€ par rapp
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1808,7 +1761,6 @@ Par arrêté en date du 12 février 2020 (NOR : CPAB2002938A), le programme 742 
 Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève a 58  712 162 € (dont titre 2 : 55 555 561 €).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 57 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1845,7 +1797,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1887,7 +1838,6 @@ L’exécution est inférieure à la LFI en raison d’un écart sur l’impact 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 59 -->
 
 <!-- tableau id=p059-t145 pages=59 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1932,7 +1882,6 @@ Les dépenses de fonctionnement de cette action regroupent en 2020 les frais d�
 Les crédits consommés au titre de cette action correspondent notamment aux dépenses dévolues à la gestion administrative du FSPOEIE et engagées par la Caisse des dépôts et consignations. Ces dépenses sont pour partie corrélées aux volumétries à traiter mais recouvrent également des dépenses d’investissements notamment informatiques. Les frais de gestion du régime en 2020 s’élèvent à 6,1 M€ (contre 6,4 M€ prévus en LFI).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Pour 2020, cette action comprend également des dépenses liées aux frais financiers des placement de la trésorerie du FSPOEIE dans le contexte actuel de taux négatifs à court terme, non prévues en LFI (+ 1,4 M€).
 
@@ -1974,7 +1923,6 @@ Les dépenses du titre 3 visent les coûts de gestion du fonds RATOCEM par la Ca
 ## PENSIONS MILITAIRES D'INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2013,7 +1961,6 @@ Les dépenses 2020 se sont établies à +37,36 M€ au-dessus de la prévision 
 Cet écart provient d'une mortalité moindre que prévue des bénéficiaires des dépenses de pensions militaires d’invalidité et de retraite du combattant. Pour améliorer la qualité de la prévision, les méthodes utilisées par le SRE pour les prévisions du programme 741 seront progressivement étendues à ce programme 743.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 63 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2046,7 +1993,6 @@ Cet écart provient d'une mortalité moindre que prévue des bénéficiaires des
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p064-t192 pages=64 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -2075,7 +2021,6 @@ Cet écart provient d'une mortalité moindre que prévue des bénéficiaires des
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 65 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2126,7 +2071,6 @@ Cet écart provient d'une mortalité moindre que prévue des bénéficiaires des
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p066-t226 pages=66 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2148,7 +2092,6 @@ Cet écart provient d'une mortalité moindre que prévue des bénéficiaires des
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 67 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2179,7 +2122,6 @@ Cet écart provient d'une mortalité moindre que prévue des bénéficiaires des
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2226,7 +2168,6 @@ Les seules dépenses du programme 743 imputées en titre 2 concernent les pensio
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 69 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2239,7 +2180,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 En 2020, les dépenses du programme se sont établies à +37,36 M€ au-dessus de la prévision LFI, en raison d'une mortalité moindre que prévue des bénéficiaires des dépenses de pensions militaires d'invalidité et de retraite du combattant. Cette sur-exécution a été couverte par l'ouverture de crédits supplémentaires en loi de finances rectificative, pour 37,19 M€ et par les reports de crédits, pour 0,17 M€.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2276,7 +2216,6 @@ En 2020, les dépenses du programme se sont établies à +37,36 M€ au-dessus 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2314,7 +2253,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 - s’agissant des traitements de la Légion d’honneur et de la médaille militaire : au programme n° 129 du budget général « Coordination du travail gouvernemental », relevant de la mission « Direction de l’action du Gouvernement ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -2350,7 +2288,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 Des données statistiques détaillées sur les effectifs et les pensions versées sont désormais disponibles pour cette action sur le portail du Service des retraites de l’État, rubrique « Les professionnels / Les données statistiques / Les PMIVGAT » : https://retraitesdeletat.gouv.fr/portal/rest/jcr/repository/collaboration/sites/eppe/documents/stats/diffusion/ 09_pmivgat.html
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
 ### ACTION
 
@@ -2393,7 +2330,6 @@ Des données statistiques détaillées sur les effectifs et les pensions versée
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p074-t145 pages=74 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2437,7 +2373,6 @@ Les dépenses 2020 sont supérieures de 2,2 % au montant prévu en LFI, expliqu
 Les dépenses de fonctionnement correspondent aux frais de gestion de la Caisse des dépôts et consignations qui assure, pour le compte de l’État, la gestion du régime des pensions des anciens agents du chemin de fer franco-éthiopien.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 75 -->
 
 Les dépenses d’intervention correspondent strictement aux pensions des anciens agents du chemin de fer franco-éthiopien.
 
@@ -2473,7 +2408,6 @@ Ces dépenses d’intervention correspondent strictement aux pensions des sapeur
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 161 « Sécurité civile » relevant de la mission « Sécurités ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 

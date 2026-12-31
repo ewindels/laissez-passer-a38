@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -113,7 +112,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Avances à l’audiovisuel public 7 -->
 
 #### PRÉSENTATION DU COMPTE
 
@@ -134,7 +132,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 Cette nouvelle structuration, souhaitée par le Parlement, permet de mieux rendre compte des spécificités de chacun des opérateurs et d’harmoniser les dispositifs de performance des nouveaux programmes et les contrats d’objectifs et de moyens signés avec l’État, conformément à l’article 53 de la loi du 30 septembre 1986 modifiée, relative à la liberté de communication.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l’audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 #### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -179,7 +176,6 @@ Cette nouvelle structuration, souhaitée par le Parlement, permet de mieux rendr
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Avances à l’audiovisuel public 9 -->
 
 #### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -214,7 +210,6 @@ Le produit des encaissements bruts de redevance audiovisuelle, après retraiteme
 Enfin, les dégrèvements de redevance pour motifs sociaux pris en charge par le budget général se sont élevés à 445,54 millions €. Ils sont imputés sur le programme « Remboursements et dégrèvements d’impôts d’État » de la mission « Remboursements et dégrèvements ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l’audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -248,7 +243,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Avances à l’audiovisuel public 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -274,7 +268,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l’audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -299,7 +292,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 841
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 France Télévisions Programme n° 841 15 -->
 
 #### PROGRAMME 841
 
@@ -316,7 +308,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -349,7 +340,6 @@ L’effort en matière de nouvelles technologies se manifeste par un renouveau d
 L’année 2008 sera une année charnière pour l’avenir de France Télévisions. Suite à son annonce, le 8 janvier 2008, d’une réflexion sur la suppression de la publicité sur les chaînes publiques de télévision et de radio, le Président de la République a installé le 19 février 2008 la Commission pour la nouvelle télévision publique qui a pour mission de réfléchir aux contenus que doit proposer la télévision publique, à son modèle économique, à son développement et ses diversifications et enfin à sa gouvernance. Ses conclusions sont attendues pour le 25 juin.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 841 France Télévisions 17 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -368,7 +358,6 @@ Télévisions (hors coût de diffusion)
 - INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation - INDICATEUR 3.2 : Part de l’emploi intermittent dans l’emploi total - INDICATEUR 3.3 : Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -401,7 +390,6 @@ Télévisions (hors coût de diffusion)
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 841 France Télévisions 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -419,7 +407,6 @@ Télévisions (hors coût de diffusion)
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -445,7 +432,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 841 France Télévisions 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -459,7 +445,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -482,7 +467,6 @@ Par ailleurs, France 4, détenue à 89 % par France Télévisions et à 11 % par
 ACTION n° 01 : France Télévisions
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -516,7 +500,6 @@ Précisions méthodologiques : pour 2007, France Télévisions indique ne pas ê
 Précisions méthodologiques : pourcentage des téléspectateurs ayant regardé les chaînes publiques pendant au moins quinze minutes non consécutives dans la semaine (les données pour France 4, chaîne diffusée en numérique, ne sont pas connues). (*) Lors d’un changement de logiciel survenu début 2007, Médiamétrie a modifié certains modes de calcul dont celui de l’audience cumulée hebdomadaire. Cela entraîne des différences dans les résultats. Pour pouvoir comparer les chiffres de 2007 à ceux de 2006, ces derniers sont mentionnés selon l’ancienne et la nouvelle norme. Source des données : France Télévisions (à partir des données de Médiamétrie).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### INDICATEUR 1.3 : Part des programmes de France Télévisions adaptés au public sourd et malentendant hors publicité et habillage antenne
 
@@ -547,7 +530,6 @@ Par ailleurs, le taux de pénétration des sites internet du groupe France Tél�
 Enfin, le baromètre IFOP édition 2007 sur l’image des chaînes hertziennes montre des résultats positifs pour les chaînes de France Télévisions. Les notes de satisfaction sont, France 3 en tête, largement au-dessus de celles des chaînes privées TF1 et M6, avec comme points forts le sérieux, la crédibilité de l’information, le bon reflet des origines de la population vivant en France, et pour France 5, la capacité à innover. L’image de TF1,  déjà moins bonne que celle des chaînes publiques, chute en 2007.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 25 -->
 
 #### Part des programmes de France Télévisions adaptés au public sourd et malentendant hors publicité et habillage antenne :
 
@@ -574,7 +556,6 @@ La ressource publique affectée à France Télévisions doit être prioritaireme
 Elle dépasse légèrement l’objectif fixé ; les dépenses de programmes constituent bien la priorité du groupe par rapport aux autres charges, dont la croissance est maîtrisée. Le coût de grille augmente de 2,4 %, principalement du fait des programmes sportifs et des documentaires, tandis que le coût de grille consacré aux jeux, variétés et divertissements diminue.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 3 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -620,7 +601,6 @@ Précisions méthodologiques : l’emploi intermittent prend en compte les cache
 Précisions méthodologiques : les ressources propres sont constituées des recettes de publicité et de parrainage ; les ressources totales sont mesurées par le chiffre d’affaires du groupe ; L’indicateur a toutefois été modifié à l’occasion du PAP 2008 ; il n’y a ainsi pas eu de reprévision mi-2007 et c’est pourquoi la colonne « 2007 Prévision mi 2007» n’a pas été renseignée. Source des données : France Télévisions (rapports de gestion 2005, 2006 et 2007).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 27 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -639,7 +619,6 @@ Elle est conforme à l’objectif du PAP 2007. La part de l’emploi non permane
 Elle est en diminution, car seules sont prises en compte pour le calcul de cet indicateur les recettes de publicité et de parrainage. Celles-ci ont en effet diminué en 2007 de 10,5 M€  par rapport à 2006. Les autres recettes des diffuseurs ont très légèrement cru (+ 0,6 M€). D’autres activités, qui permettent d’apporter des ressources supplémentaires aux diffuseurs, sont néanmoins plus dynamiques (vente de droits audiovisuels, prestations techniques).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -660,7 +639,6 @@ Elle est en diminution, car seules sont prises en compte pour le calcul de cet i
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 29 -->
 
 <!-- tableau id=p029-t174 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -684,7 +662,6 @@ Elle est en diminution, car seules sont prises en compte pour le calcul de cet i
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -728,7 +705,6 @@ L’année a été marquée par :
 - l’actualisation, mi-2007, de la Charte d’organisation du groupe, établie en 2000. Cette Charte définit une organisation matricielle qui croise les structures verticales des chaînes avec des filières fonctionnelles transversales à l’ensemble des chaînes. En décembre 2007, en cohérence avec cette Charte, huit chantiers d’organisation pour le groupe ont été lancés : les achats de programmes, les programmes jeunesse et les études sont ainsi rapprochés au niveau groupe ; les chantiers finances, ressources humaines, moyens de fabrication de l’information et production font toujours l’objet de réflexions, avec des préconisations d’organisations attendues en mai 2008 ; concernant les technologies, les chaînes mènent des travaux en commun, sans changement dans l’organisation en 2007.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 31 -->
 
 Suite à son annonce, le 8 janvier 2008, d’une réflexion sur la suppression de la publicité sur les chaînes publiques de télévision et de radio, le Président de la République a installé le 19 février 2008 la Commission pour la nouvelle télévision publique qui a pour mission de réfléchir aux contenus que doit proposer la télévision publique, à son modèle économique, à son développement et ses diversifications et enfin à sa gouvernance. Ses conclusions sont attendues pour le 25 juin.
 
@@ -749,17 +725,14 @@ L’impact final sur le résultat net part du groupe est positif : celui-ci pass
 S’agissant du bilan, les capitaux propres s’établissent à 444 M€. La structure financière du groupe reste saine, avec des dettes financières maîtrisées. En revanche, la capacité d’autofinancement chute : de 141,8 M€ fin 2006, elle est de 82,6 M€ fin 2007. La trésorerie nette s’est aussi fortement dégradée : elle était, hors France 24, à 61,3 M€ le 31 décembre 2007, contre 114,2 M€ un an auparavant. Cette baisse est à mettre en relation avec la baisse des recettes publicitaires et la hausse à l’actif du stock de droits de diffusions acquis (+ 116 M€). Pour compenser la baisse des recettes, la consommation du stock de programmes a été freinée, sans impact positif sur la trésorerie.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 CHIFFRES-CLÉS :
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 33 -->
 
 COMPTE DE RÉSULTAT CONSOLIDÉ :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p034-t155 pages=34 -->
 - **Titre** : RESULTAT PAR ACTIVITÉ :
@@ -777,7 +750,6 @@ COMPTE DE RÉSULTAT CONSOLIDÉ :
 BILAN CONSOLIDÉ – ACTIF :
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 35 -->
 
 BILAN CONSOLIDÉ – PASSIF :
 
@@ -786,7 +758,6 @@ BILAN CONSOLIDÉ – PASSIF :
 # PROGRAMME 842
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Programme n° 842 ARTE-France 37 -->
 
 #### PROGRAMME 842
 
@@ -803,7 +774,6 @@ BILAN CONSOLIDÉ – PASSIF :
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 ARTE-France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -848,7 +818,6 @@ S’agissant des nouvelles technologies, ARTE continue de préparer, via la four
 - INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 842 ARTE-France 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -881,7 +850,6 @@ S’agissant des nouvelles technologies, ARTE continue de préparer, via la four
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE-France Programme n° 842 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -899,7 +867,6 @@ S’agissant des nouvelles technologies, ARTE continue de préparer, via la four
 (*) y.c. FDC et ADP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 842 ARTE-France 41 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -913,7 +880,6 @@ S’agissant des nouvelles technologies, ARTE continue de préparer, via la four
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE-France Programme n° 842 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -928,7 +894,6 @@ ARTE France fait partie d’une structure tripolaire comprenant ARTE France, la 
 ACTION n° 01 : ARTE-France
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE-France 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -971,7 +936,6 @@ Précisions méthodologiques : pourcentage des téléspectateurs ayant regardé 
 Précisions méthodologiques : la programmation étant du ressort d’ARTE GEIE, le comparatif est effectué par rapport aux heures de programmes engagées par ARTE France et non par rapport aux heures diffusées. Ne sont pas prises en compte les émissions multidiffusées, ainsi que les émissions sous-titrées pour cause de diffusion en version originale. Source des données : ARTE France.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE-France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### INDICATEUR 1.4 : Nombre de producteurs audiovisuels indépendants bénéficiant du soutien d’ARTE France
 
@@ -1004,7 +968,6 @@ La structure d’audience d’ARTE, en termes de représentation des CSP- et des
 Les réalisations 2007 sont supérieures de 4 points à la reprévision en cours d’année. En effet, le gain financier réalisé suite à une renégociation avec les prestataires en charge du sous titrage sourd et malentendant, a été affecté à une augmentation du nombres d’heures.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE-France 45 -->
 
 #### Nombre de producteurs audiovisuels indépendants bénéficiant du soutien d’ARTE France :
 
@@ -1031,7 +994,6 @@ La ressource publique affectée aux organismes du service public de l’audiovis
 La réalisation 2007 est conforme à la prévision initiale, et au phasage prévu par le COM 2007-2011. ARTE a bien donné la priorité aux dépenses de programmes.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE-France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 3 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -1054,7 +1016,6 @@ La maîtrise de coûts des organismes de l’audiovisuel public rend nécessaire
 Les charges de personnel (hors suppléments de cachets liés aux rediffusions de fictions) d’ARTE France représentent 7,3 % du total des ressources. Cette amélioration du ratio, comparativement à la prévision (7,4 %), est due aux économies enregistrées sur le budget des personnels permanents suite aux vacances d’emplois constatées en cours d’année.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE-France 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1075,7 +1036,6 @@ Les charges de personnel (hors suppléments de cachets liés aux rediffusions de
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE-France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p048-t170 pages=48 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1105,7 +1065,6 @@ Les charges de personnel (hors suppléments de cachets liés aux rediffusions de
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE-France 49 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1151,17 +1110,14 @@ Les économies générées sur les budgets hors programmes et les plus values su
 Les comptes sociaux ne seront arrêtés qu’en juin 2008. En voici les versions provisoires :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE-France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 COMPTE DE RÉSULTAT PROVISOIRE D’ARTE FRANCE :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE-France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 BILAN PROVISOIRE D’ARTE FRANCE – ACTIF :
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE-France 53 -->
 
 BILAN PROVISOIRE D’ARTE FRANCE – PASSIF :
 
@@ -1170,7 +1126,6 @@ BILAN PROVISOIRE D’ARTE FRANCE – PASSIF :
 # PROGRAMME 843
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 Programme n° 843 Radio France 55 -->
 
 #### PROGRAMME 843
 
@@ -1187,7 +1142,6 @@ BILAN PROVISOIRE D’ARTE FRANCE – PASSIF :
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1228,7 +1182,6 @@ France - INDICATEUR 1.2 : Nombre de titres musicaux différents diffusés sur le
 France-Le Mouv’
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 843 Radio France 57 -->
 
 #### OBJECTIF 2 : Gérer efficacement les fonds publics consacrés à l’audiovisuel, en donnant la priorité aux dépenses de programmes
 
@@ -1239,7 +1192,6 @@ France-Le Mouv’
 - INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation - INDICATEUR 3.2 : Part des ressources propres dans les ressources totales, concernant Radio France
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1272,7 +1224,6 @@ France-Le Mouv’
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 843 Radio France 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1290,7 +1241,6 @@ France-Le Mouv’
 (*) y.c. FDC et ADP
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1304,7 +1254,6 @@ France-Le Mouv’
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 843 Radio France 61 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1323,7 +1272,6 @@ Enfin, Radio France est un acteur culturel de premier plan, du fait de la progra
 ACTION n° 01 : Radio France
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1361,7 +1309,6 @@ Précisions méthodologiques : les chiffres de 2005 sont annuels, tandis que ceu
 Précisions méthodologiques : moyenne hebdomadaire, concernant France Inter, France Bleu, FIP et Le Mouv’. La mesure porte sur la moyenne hebdomadaire du nombre de titres différents diffusés par France Inter, France Bleu, Fip et Le Mouv’ entre le 5 janvier et le 27 décembre 2007. Source des données : Radio France (à partir des données fournies par Yacast).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 63 -->
 
 #### INDICATEUR 1.3 : Part des chansons d’expression française dans la programmation de chansons sur Radio France-Le Mouv’
 
@@ -1396,7 +1343,6 @@ Ce nombre, révélateur de la diversité musicale, est resté stable. FIP progre
 Le Mouv’, qui cible un public jeune adepte des titres musicaux anglo-saxons, a augmenté, même au-delà des prévisions, la proportion de titres francophones diffusés ; les nouveaux talents francophones y sont notamment de plus en plus représentés.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 2 : Gérer efficacement les fonds publics consacrés à l’audiovisuel, en donnant la priorité aux dépenses de programmes
 
@@ -1435,7 +1381,6 @@ Cet indicateur, qui rend compte de la productivité apparente, est en légère b
 L’augmentation atteint 2,6 % par rapport à 2006. Les volumes de diffusion étant stables entre 2006 et 2007, la hausse est imputable aux charges opérationnelles hors réhabilitation (évolution mécanique de la masse salariale, des loyers, des impôts, etc.). Hors variation des charges à payer pour congés payés, dont l’augmentation en 2007 est exceptionnellement élevée en raison de la mise en place d’une politique d’assainissement des prises de congés (traitement des reliquats, nouveau logiciel informatique de gestion des congés, etc.), les charges opérationnelles hors réhabilitation ont augmenté de 2,2 %, au même rythme que les produits opérationnels hors réhabilitation.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 65 -->
 
 #### OBJECTIF n° 3 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -1474,7 +1419,6 @@ Elle est au niveau attendu, à 57 %, en très légère hausse cependant par rapp
 Malgré la diminution des recettes de publicité par rapport à 2006 (- 1,3 %), Radio France a réussi en 2007 à maintenir la part de ses ressources propres dans le chiffre d’affaires à 11,2 % (au dessus de la prévision) grâce aux recettes commerciales (recettes de concerts, extension du service 107.7 FM, prestations techniques, etc.).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1495,7 +1439,6 @@ Malgré la diminution des recettes de publicité par rapport à 2006 (- 1,3 %), 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 67 -->
 
 <!-- tableau id=p067-t174 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1519,7 +1462,6 @@ Malgré la diminution des recettes de publicité par rapport à 2006 (- 1,3 %), 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1557,7 +1499,6 @@ Le COM liant l’État et Radio France pour la période 2006-2009 a été signé
 - enfin, en 2007, Radio France a poursuivi le travail sur le chantier de réhabilitation des locaux. Celui-ci a pris du retard et coûtera plus cher que prévu. En effet, le COM a prévu un financement à hauteur de 241 M€ sur la période 2004-2013, auxquels s’ajoutent 47 M€ de fonctionnement, soit un total de 288 M€. En février 2007, le projet définitif a révisé à la hausse ces estimations, avec un total attendu de 358 M€, dont 289 M€ en investissement. Les récents résultats d’appels d’offre montrent un nouveau dépassement, qui porterait le coût total du projet à 420 M€, dont 351 M€ d’investissement. C’est 46 % de plus que les prévisions du COM (les coûts sont donnés en euros courants).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 69 -->
 
 #### 2. La gestion de Radio France en 2007 : un résultat tout juste à l’équilibre, du fait d’une exploitation déficitaire.
 
@@ -1576,12 +1517,10 @@ En conséquence de quoi le résultat net est à l’équilibre (0,6 M€), sembl
 La consolidation de la trésorerie (à 57,8 M€ fin 2007, soit + 13,9 M€ par rapport à fin 2006) s’explique par la variation positive du besoin en fonds de roulement et par un investissement sensiblement inférieur aux prévisions, en raison du retard pris dans le chantier de réhabilitation de la Maison de la Radio.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 CHARGES DE PERSONNEL :
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 71 -->
 
 <!-- tableau id=p071-t152 pages=71 -->
 - **Titre** : COMPTE DE RESULTAT
@@ -1618,7 +1557,6 @@ CHARGES DE PERSONNEL :
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p072-t150 pages=72 -->
 - **Titre** : BILAN - ACTIF
@@ -1650,7 +1588,6 @@ CHARGES DE PERSONNEL :
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 73 -->
 
 <!-- tableau id=p073-t156 pages=73 -->
 - **Titre** : BILAN - PASSIF
@@ -1680,7 +1617,6 @@ CHARGES DE PERSONNEL :
 # PROGRAMME 844
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 Radio France Internationale Programme n° 844 75 -->
 
 #### PROGRAMME 844
 
@@ -1696,7 +1632,6 @@ CHARGES DE PERSONNEL :
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Radio France Internationale Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1725,7 +1660,6 @@ Les engagements réciproques de l’État et de RFI devaient être inscrits dans
 - INDICATEUR 2.1 : Part des charges de personnel dans les charges d’exploitation - INDICATEUR 2.2 : Part de l’emploi non permanent dans l’emploi total
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 844 Radio France Internationale 77 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1758,7 +1692,6 @@ Les engagements réciproques de l’État et de RFI devaient être inscrits dans
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Radio France Internationale Programme n° 844 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p078-t237 pages=78 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1776,7 +1709,6 @@ Les engagements réciproques de l’État et de RFI devaient être inscrits dans
 (*) y.c. FDC et ADP
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 844 Radio France Internationale 79 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1790,7 +1722,6 @@ Les engagements réciproques de l’État et de RFI devaient être inscrits dans
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Radio France Internationale Programme n° 844 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1805,7 +1736,6 @@ RFI, qui comprend 9 filiales, diffuse aujourd’hui en 19 langues, notamment en 
 ACTION n° 01 : Radio France Internationale
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 844 Radio France Internationale 81 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1830,7 +1760,6 @@ Le principal objectif de RFI, en tant que radio publique, est de proposer une pr
 RFI réalise en fait un comptage des visites, et non des visiteurs. Le chiffre de 2007 n’est pas comparable aux précédents, car la nouvelle méthodologie induit mécaniquement une augmentation. RFI indique par ailleurs avoir observé, à l’aide d’autres éléments, une stagnation du trafic sur son site internet. Cette constatation a débouché sur sa reconfiguration en fin d’année. Compte tenu de cette rénovation, la société table sur une progression du trafic de 10 % en 2008.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Radio France Internationale Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 2 : Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
@@ -1869,7 +1798,6 @@ Elle est conforme aux reprévisions de mi-2007 (PAP 2008). A cette date, en effe
 Elle diminue sur l’exercice 2007 suite au plan d’intégration signé dans le cadre des accords des 22 mai et 12 avril 2006. 57 personnes ont été intégrées au sein des effectifs permanents en 2007.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 844 Radio France Internationale 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1890,7 +1818,6 @@ Elle diminue sur l’exercice 2007 suite au plan d’intégration signé dans le
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Radio France Internationale Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p084-t170 pages=84 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1920,7 +1847,6 @@ Elle diminue sur l’exercice 2007 suite au plan d’intégration signé dans le
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 844 Radio France Internationale 85 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1954,7 +1880,6 @@ En termes de diffusion, la politique de développement des relais FM s'est pours
 Sur le plan social, les accords des 12 avril et 22 mai 2006, relatifs au recours à l'intermittence, qui ont permis l'intégration de 40 personnes en 2006 ont connu une deuxième phase en 2007 se soldant par l'intégration de 57 personnes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Radio France Internationale Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### 2. Les comptes de RFI en 2007 : une exécution budgétaire légèrement positive mais une situation comptable qui continue de se dégrader.
 
@@ -1971,7 +1896,6 @@ La dégradation des capitaux propres, qui sont négatifs, se poursuit donc. La l
 # PROGRAMME 845
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 Institut national de l’audiovisuel Programme n° 845 89 -->
 
 #### PROGRAMME 845
 
@@ -1988,7 +1912,6 @@ La dégradation des capitaux propres, qui sont négatifs, se poursuit donc. La l
 <!-- /sommaire -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2025,7 +1948,6 @@ En matière de gestion, les charges de personnel sont en diminution de sorte que
 - INDICATEUR 2.1 : Frais de personnels rapportés aux ressources - INDICATEUR 2.2 : Frais généraux rapportés aux charges d’exploitation - INDICATEUR 2.3 : Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 845 Institut national de l’audiovisuel 91 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2058,7 +1980,6 @@ En matière de gestion, les charges de personnel sont en diminution de sorte que
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Institut national de l’audiovisuel Programme n° 845 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p092-t237 pages=92 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2076,7 +1997,6 @@ En matière de gestion, les charges de personnel sont en diminution de sorte que
 (*) y.c. FDC et ADP
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 845 Institut national de l’audiovisuel 93 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2090,7 +2010,6 @@ En matière de gestion, les charges de personnel sont en diminution de sorte que
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Institut national de l’audiovisuel Programme n° 845 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2131,7 +2050,6 @@ En perpétuelle croissance, les fonds du patrimoine audiovisuel gérés par l’
 ACTION n° 01 : Institut national de l’audiovisuel
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 95 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2174,7 +2092,6 @@ Précisions méthodologiques : le chiffre d’affaires des cessions de droits es
 Précisions méthodologiques : nombre d’heures disponibles sur internet pour les particuliers. Source des données : INA (rapport d’exécution du contrat d’objectifs et de moyens pour l’année 2007).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Institut national de l’audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2209,7 +2126,6 @@ Son évolution est supérieure à la prévision initiale, sans parvenir à attei
 Précisions méthodologiques : cet indicateur est issu du COM ; pour l’indicateur du PAP 2008, les ressources totales ont été remplacées par les dépenses totales (coût de personnel + coût de fonctionnement), par souci d’homogénéité avec les autres programmes ; il n’y a donc pas eu de reprévision mi-2007. Source des données : INA (rapport d’exécution du contrat d’objectifs et de moyens pour l’année 2007).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 97 -->
 
 #### INDICATEUR 2.2 : Frais généraux rapportés aux charges d’exploitation
 
@@ -2250,7 +2166,6 @@ Même s’il diminue par rapport à 2006, l’indicateur n’atteint pas l’obj
 Elle est en nette progression par rapport à la réalisation 2006 et aux prévisions 2007. Cela s’explique par la diminution de la redevance (- 1,9 %) et, surtout, par la progression des ressources propres (+ 8,5 %). Ces recettes commerciales sont essentiellement constituées des contrats-cadres (10,9 M€), des ventes d’extraits (10,2 M€) et de la formation (8,4 M€). Les recettes des ventes d’extraits augmentent sensiblement (+ 20 %). Les recettes de la formation progressent (+ 6 %) notamment avec la création d’Ina’Sup et la valorisation des formations internes. Les recettes de la production et de l’édition, plus faibles en valeur (4,4 M€) sont elles en forte hausse (+ 85 %), avec une production importante de documentaires et le succès des éditions vidéo.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 99 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2271,7 +2186,6 @@ Elle est en nette progression par rapport à la réalisation 2006 et aux prévis
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p100-t170 pages=100 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2301,7 +2215,6 @@ Elle est en nette progression par rapport à la réalisation 2006 et aux prévis
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 101 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2337,7 +2250,6 @@ Pour ce qui est de la transmission des savoirs, l’activité de formation de l�
 Le résultat d’exploitation analytique (intégrant les reprises de subvention d’investissement normalement enregistrées en produits exceptionnels) est négatif, à - 2,3 M€. Il est en retrait de 0,5 M€ par rapport au budget, les reprises de provisions ayant été beaucoup moins élevées que prévu. Cette évolution est en partie compensée par un excédent brut d’exploitation supérieur de 4,5 M€ aux prévisions, et de 1 M€ à la réalisation 2006.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les produits d’exploitation augmentent du fait de la forte croissance des ressources propres (3,2 M€), alors même que les recettes de redevance diminuent (- 1,4 M€). Les charges hors dotations aux provisions sont en progression de 1 M€, malgré la baisse des charges de personnel (- 1,9 M€).
 
@@ -2348,7 +2260,6 @@ Les capitaux propres diminuent. La trésorerie moyenne est également en baisse 
 COMPTE DE RÉSULTAT ANALYTIQUE :
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 103 -->
 
 <!-- tableau id=p103-t150 pages=103 -->
 - **Titre** : BILAN – ACTIF :
@@ -2404,7 +2315,6 @@ COMPTE DE RÉSULTAT ANALYTIQUE :
 (3)  Dont part à plus d'un an (brut)
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p104-t146 pages=104 -->
 - **Titre** : BILAN – PASSIF :

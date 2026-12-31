@@ -48,7 +48,6 @@ Assemblée nationale (16ème législ.) : 19, 144 et T.A. 3
 Sénat : 817, 822, 825, 826 et 828 (2021-2022)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -78,7 +77,6 @@ Sénat : 817, 822, 825, 826 et 828 (2021-2022)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - • Article 2 Réduction des cotisations maladie-maternité des travailleurs indépendants — p. 39
@@ -111,7 +109,6 @@ Sénat : 817, 822, 825, 826 et 828 (2021-2022)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - • Article 11 bis Évaluation annuelle des décisions de délestage dans le cadre de la mise en œuvre de mesures de solidarité européenne — p. 120
@@ -138,7 +135,6 @@ Sénat : 817, 822, 825, 826 et 828 (2021-2022)
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 <!-- sommaire -->
 - TRAVAUX DE LA COMMISSION — p. 135
@@ -150,7 +146,6 @@ Sénat : 817, 822, 825, 826 et 828 (2021-2022)
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -173,7 +168,6 @@ L’article 5 prévoit que l’ensemble des prestations, allocations ou aides in
 Cette mesure massive concernera notamment plus de 18 millions de retraités, 1,6 million de titulaires d’une rente AT-MP, 6 millions de familles bénéficiant de prestations familiales, 1,9 million de foyers allocataires du revenu de solidarité active (RSA), 4,5 millions de foyers bénéficiaires de la prime d’activité et 1,2 million de bénéficiaires de l’allocation aux adultes handicapés (AAH). Une partie de ces publics, qui cumule plusieurs prestations, bénéficiera de la mesure à plusieurs titres.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Cette revalorisation s’imputera, lors de la prochaine revalorisation annuelle des prestations concernées, sur le coefficient qui sera alors applicable. Il ne s’agit donc que d’une avance de trois, six ou neuf mois sur la revalorisation devant intervenir au 1er octobre 2022, au 1er janvier 2023 ou au 1er avril 2023. Dans le contexte actuel d’accélération de l’inflation, il s’agit de pallier le décalage temporel entre la variation des prix et l’ajustement automatique du montant des prestations qui résulte des règles de revalorisation de droit commun afin de soutenir le niveau de vie des ménages, notamment des plus fragiles.
 
@@ -188,7 +182,6 @@ S’il est permis de s’interroger sur l’uniformité de la revalorisation pro
 La commission a adopté un amendement clarifiant la formule de calcul du coefficient des prochaines revalorisations annuelles des prestations. Elle a par ailleurs renvoyé à un décret les modalités du calcul des bourses de l’enseignement secondaire à la rentrée 2022 afin que celles-ci bénéficient bien de la revalorisation de la base mensuelle des allocations familiales.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 S’agissant du RSA, dont la revalorisation a été décidée sans concertation avec les départements, la commission estime que le surcoût lié à cette opération – quelque 365 millions d’euros à la charge des départements – devrait être compensé par l’État.
 
@@ -213,7 +206,6 @@ L’article 2 prévoit donc le renforcement des réductions de cotisations dont 
 [^1]: 1 Le montant du PASS est fixé à 41 136 euros en 2022. 2 À ce jour, le montant du SMIC correspond à 38 % du PASS.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 - pour les professionnels libéraux, le taux de cotisation maladie-maternité serait nul en-deçà de 40 % du PASS, seule la cotisation IJ au taux de 0,3 % étant due sous ce plafond, puis augmenterait jusqu’à 4 % à 60 % du PASS ; à ce niveau, le taux progresserait, comme aujourd’hui, jusqu’à 6,5 % à 110 % du PASS.
 
@@ -230,7 +222,6 @@ Estimée à 440 millions d’euros, la mesure devrait être compensée par l’�
 Regrettant notamment le fort effet de seuil qui sera subi par les travailleurs indépendants entre 40 % et 60 % du PASS, la commission a adopté, à l’initiative du rapporteur, plusieurs amendements tendant à préciser les modalités de mise en œuvre du dispositif, ainsi qu’un amendement garantissant la pérennité de la réduction pour les travailleurs indépendants « classiques ». Un dernier amendement du rapporteur permettra d’éviter une augmentation du taux de cotisation des conjoints collaborateurs de travailleurs indépendants.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 B. UN ENSEMBLE PEU COHÉRENT DE MESURES CONCERNANT LE
 
@@ -264,7 +255,6 @@ L’article 1er propose de créer une nouvelle prime, dans la lignée des préc�
 - la faculté de verser la prime aux employés rémunérés au-delà de 3 SMIC, ceux-ci étant toutefois soumis à l’impôt sur le revenu, à la CSG, à la CRDS et au forfait social dans les mêmes conditions que l’intéressement ;
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 - et la pérennisation du dispositif, avec cependant la soumission dès 2024 de l’ensemble des bénéficiaires au régime fiscal des personnes rémunérées au-delà de 3 SMIC.
 
@@ -285,7 +275,6 @@ En conséquence de ces modifications, la commission a rebaptisé la prime en « 
 L’article 3 propose d’ajuster les règles d’intéressement en entreprise pour favoriser son développement, en particulier dans les petites et moyennes entreprises. Il prévoit d’étendre de trois à cinq ans la durée maximale des accords d’intéressement, afin de donner plus de marges de manœuvre aux entreprises pour fixer une durée adaptée à leurs besoins.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Cet article entend également donner la possibilité aux employeurs des entreprises de moins de cinquante salariés d’instituer, sous conditions, un accord d’intéressement par décision unilatérale. Cette possibilité, déjà prévue pour les entreprises de moins de 11 salariés, permettrait de développer l’intéressement dans des entreprises où la négociation collective est peu structurée.
 
@@ -310,7 +299,6 @@ Il est également proposé de simplifier les procédures de contrôle sur les ac
 La commission a considéré que ces mesures paramétriques étaient bienvenues pour faciliter le déploiement de l’intéressement même si elles ne permettront pas à elle seules d’assurer son développement dans les petites entreprises et qu’elles n’auront pas d’effet immédiat sur le pouvoir d’achat des salariés. Elle a adopté un amendement du rapporteur fixant à quatre mois la durée maximale de la procédure d’agrément des accords de branche d’intéressement, de participation ou instaurant un plan d’épargne salariale. Le délai, aujourd’hui fixé par décret à six mois sans que la loi ne fixe de limite, apparait trop long. L’article 3 prévoyant de raccourcir les délais des contrôles exercés sur les accords d’entreprise relatifs à l’intéressement et à la participation, il convient de réduire également le délai d’agrément des accords de branche.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ### 3. Des réponses inadaptées à la problématique des bas salaires
 
@@ -331,14 +319,12 @@ SALARIÉS DE CENTRALES À CHARBON APPELÉES À REPRENDRE LEUR ACTIVITÉ
 L’article 15 propose que les salariés licenciés en raison de la fermeture de ces centrales puissent être de nouveau embauchés afin d’assurer la reprise temporaire de l’activité pour face aux tensions d’approvisionnement en électricité.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Seraient concernés par cette mesure des salariés ou anciens salariés embauchés pour assurer la reprise temporaire d’activité de la centrale de Saint-Avold, exploitée par Gazel Énergie. Cette entreprise ayant licencié ses salariés et conclu un plan de sauvegarde de l’emploi, le recrutement de salariés pour assurer le fonctionnement de sa centrale l’hiver prochain ne peut s’appuyer que sur un cadre dérogatoire du droit commun. À cette fin, l’article 15 prévoit que l’employeur pourra recruter ses anciens salariés actuellement en congé de reclassement dans le cadre de contrats à durée déterminée (CDD) ou de contrats de mission d’une durée maximale de trente-six mois, jusqu’au 31 décembre 2023. Il pourra également, sur la même période, conclure des CDD ou contrats de mission avec des personnes qui ne travaillaient pas dans l’entreprise.
 
 Face aux menaces d’approvisionnement en électricité dans les mois à venir, la reprise temporaire de l’activité de certaines centrales à charbon s’avère nécessaire pour assurer notre souveraineté énergétique. Si cet article crée un cadre dérogatoire au droit du commun du travail, la commission a considéré qu’il apportait des garanties suffisantes pour protéger les salariés et l’employeur concernés et qu’il prévoyait un cadre juridique sécurisé et adapté à la situation.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 ### II. UN TEXTE UTILISÉ POUR RÉMÉDIER À CERTAINES SITUATIONS
 
@@ -361,7 +347,6 @@ La commission se félicite de la reconnaissance, à travers cette mesure, de la 
 [^1]: 1 Voir le rapport n° 400 (2020-2021) de M. Philippe Mouiller, fait au nom de la commission des affaires sociales, déposé le 3 mars 2021, sur la proposition de loi portant diverses mesures de justice sociale.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Elle rappelle cependant que le chantier de la refonte de notre système de prise en charge du handicap ne se réduit pas à cette mesure et que toutes les conséquences du changement de logique de l’AAH n’ont pas encore été tirées.
 
@@ -380,7 +365,6 @@ Le Gouvernement n’ayant pas régularisé la règlementation applicable, l’As
 La situation juridique de la lettre interministérielle du 8 juillet 1996 étant tout aussi fragile, la commission a adopté un amendement du rapporteur précisant que la règle de droit commun en matière de non-constitution de droits à pension au titre d’une activité reprise après la liquidation d’une première pension ne fait pas obstacle à la constitution de tels droits auprès de l’Ircantec au titre des indemnités de fonction perçues par les élus locaux.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 ### III. LES PROPOSITIONS CONCRÈTES DE LA COMMISSION EN
 
@@ -407,7 +391,6 @@ La mesure proposée concernera les sommes issues de la participation et de l’i
 En donnant la possibilité aux salariés de liquider une partie de l’épargne acquise au titre de leur activité professionnelle, cette mesure permettra de leur apporter un soutien immédiat.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 C. ASSOUPLIR LES RÈGLES D’UTILISATION DES TITRES-RESTAURANT
 
@@ -424,7 +407,6 @@ Elle a adopté les articles 14, 16, 20 à 21 dans la rédaction proposée par la
 La commission des affaires sociales a adopté le projet de loi modifié.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -445,7 +427,6 @@ La commission a adopté cet article en lui apportant plusieurs modifications des
 La première prime exceptionnelle de pouvoir d’achat (PEPA) a été créée dans le cadre de la loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales (MUES), à la suite du mouvement dit des « Gilets jaunes ». Ce dispositif très dérogatoire, destiné à apporter une réponse d’urgence à une forte revendication sociale, avait un caractère ponctuel très affirmé puisqu’il ne concernait que des primes versées par les employeurs sur une période très réduite, du 11 décembre 2018 au 31 mars 2019.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Néanmoins, ce dispositif a été reconduit, au titre des années 2020 et 2021, successivement par :
 
@@ -464,7 +445,6 @@ Le régime de ces différentes primes a varié au fil du temps. Le présent comm
 - et, malgré cette reconduction pendant trois années consécutives, une conception de chacune de ces primes comme une réponse à un besoin urgent qui justifie un caractère provisoire. Chaque dispositif concernait donc des primes versées pendant une période de temps limitée et déterminée par la loi, sans reconduction prévue a priori. La prime de 2021 a d’ailleurs été votée dans le cadre d’un « collectif budgétaire » de mi-année tandis que la crise épidémique de covid-19 se poursuivait et aucun dispositif de ce type n’est en vigueur au moment de l’examen du présent projet de loi. D’un point de vue légistique, on relèvera qu’aucune de ces primes n’a jamais fait l’objet d’une insertion dans un code, ce qui est cohérent avec cette approche « constamment ponctuelle ».
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Les principales caractéristiques de la prime exceptionnelle
 
@@ -489,7 +469,6 @@ Si l’ensemble de ces conditions était respecté, la prime était exonérée d
 Depuis leur création en 2019, les différentes primes exceptionnelles de pouvoir d’achat ont permis à plusieurs millions de salariés de percevoir un total de 8,3 milliards d’euros répartis de la façon suivante.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 <!-- tableau id=p024-t119 pages=24 -->
 - **Titre** : Distribution des primes exceptionnelles de pouvoir d’achat entre 2019 et 2022
@@ -511,7 +490,6 @@ S’agissant plus précisément de la dernière PEPA, distribuée en 2021 et 202
 Selon les données relatives aux secteurs d’activité transmises au rapporteur, la part des établissements versant la prime est plus élevée dans une majorité du secteur industriel particulièrement dans les « Industries des plastiques et autres produits non minéraux », de la « Métallurgie et fabrication de produits métalliques », de la « Fabrication de machines et équipements » mais également du secteur des transports, pour lesquels la part dépasse 25 %. Dans le secteur tertiaire, plus de 23 % des établissements ont distribué la prime dans le secteur « Activités pour la santé humaine » et 22,1 % dans le secteur « Éducation ». Parmi les secteurs les moins enclins à distribuer la prime figurent notamment l’hébergement et la restauration (11,8 %), les activités immobilières (12,1 %) et les autres activités de services (13,1 %).
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 <!-- tableau id=p025-t138 pages=25 -->
 - **Titre** : Le tableau suivant montre la répartition de la prime en fonction de la taille des entreprises distributrices.
@@ -559,7 +537,6 @@ On peut néanmoins souligner, à partir des données qui précèdent, que :
 - seuls 5 % des bénéficiaires ont reçu un montant de prime égal à 2 000 euros, c’est-à-dire le montant maximal de prime distribuable dans la version de 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Le rapporteur souligne donc le caractère abusif d’une communication gouvernementale qui insiste sur des montants de plafonds de prime bien peu souvent atteints dans les faits. Comme cela sera développé ci-après, il est à craindre que cet écart entre la communication et les sommes réellement perçues par les bénéficiaires s’accroissent du fait du supposé « triplement » de la prime auquel procèderait le présent article.
 
@@ -582,7 +559,6 @@ Le rapporteur en tire les conclusions suivantes. D’une part, il s’agit, sans
 [^1]: 1 Étienne Frel-Cazenave, Fabien Guggemos, « Prime exceptionnelle de pouvoir d’achat en 2019 : entre hausse des salaires et aubaine pour les entreprises », Emploi, chômage, revenus du travail, édition 2020 - Insee Références, 2 juillet 2020.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 ### II – La prime de partage de la valeur proposée par le présent article
 
@@ -611,7 +587,6 @@ Le III du présent article définit, comme précédemment, de manière large les
 En outre, le II introduit une nouveauté importante par rapport aux versions précédentes de la prime s’agissant de ses bénéficiaires potentiels. Ainsi, alors qu’auparavant seuls les employés percevant une rémunération d’un montant inférieur à trois fois la valeur du SMIC annuel étaient éligibles, aucun niveau maximal de rémunération permettant de bénéficier de cette prime n’est cette fois défini par le présent article.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Une telle évolution est le corollaire de la pérennisation du dispositif (cf. infra). En effet, le Conseil d’État a souligné dès l’instauration de la première PEPA que la rupture du principe d’égalité résultant du seuil de 3 SMIC, avec pour conséquence une possible inversion de la hiérarchie des salaires de part et d’autre de ce seuil, ne pouvait se justifier qu’en raison du caractère d’urgence et du caractère ponctuel de la prime.
 
@@ -632,7 +607,6 @@ Ainsi, deux seuils coexisteraient.
 D’une part, un seuil inconditionnel ou de droit commun, d’un montant de 3 000 euros, au lieu de 1 000 euros dans l’ensemble des PEPA précédentes.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 D’autre part, un seuil de 6 000 euros trouvant à s’appliquer lorsque les employeurs :
 
@@ -653,7 +627,6 @@ En outre, le présent article ne relie plus la prime au pouvoir d’achat en la 
 Enfin, si le principe de l’existence de la prime est pérenne, le régime fiscal et social qui lui est applicable ne serait toutefois pas le même avant et après le 31 décembre 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 ### B. Un régime fiscal et social évolutif
 
@@ -680,7 +653,6 @@ Pour ces seuls versements, la prime de partage de la valeur serait également ex
 [^1]: 1 Pour mémoire, le forfait social, défini à l’article L. 137-15 du code de la sécurité sociale, est une contribution prélevée sur les rémunérations ou gains exonérés de cotisations sociales.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Il est précisé qu’en cas de cumul entre cette nouvelle prime et les versements effectués au titre de la prime exceptionnelle de pouvoir d’achat issue de la loi de finances rectificative de 2021 (qui s’éteignait le 31 mars 2022), le montant total exonéré d’impôt sur le revenu au titre des revenus de l’année 2022 ne peut excéder 6 000 euros.
 
@@ -709,7 +681,6 @@ Pour l’établissement de son texte, la commission des affaires sociales de l�
 - un amendement de Natalia Pouzyreff visant à ajouter l’ancienneté dans l’entreprise aux critères permettant de moduler la prime de partage de la valeur ;
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 - un amendement de Christine Le Nabour permettant expressément aux employeurs de fractionner le versement de la prime au long de l’année, tout en garantissant que ce versement ne se fera pas sur une base mensuelle ;
 
@@ -730,7 +701,6 @@ La commission a approuvé le principe de la création de la prime proposée par 
 Dans un souci de protection du pouvoir d’achat des salariés, la commission des affaires sociales a validé la création de la prime et son extension, par rapport aux précédentes « primes exceptionnelles de pouvoir d’achat », aux employés dont la rémunération est supérieure à 3 SMIC. Le rapporteur estime cette inclusion cohérente non seulement avec le principe de pérennisation introduit par le présent article, mais également avec le caractère répétitif de la création de telles primes pour une courte durée.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Elle a également accepté le triplement affiché par le présent article du montant du plafond de la prime, c’est-à-dire son passage à 3 000 euros sans condition et à 6 000 euros pour les entreprises ayant conclu ou appliquant un plan d’intéressement. Néanmoins, le rapporteur souligne le caractère déceptif, voire trompeur, d’un tel affichage. Ainsi, comme cela a été souligné précédemment, l’actuel plafond de 2 000 euros ne concerne que 5 % des personnes ayant perçu la prime issue de la loi de finances rectificative pour 2021, soit environ 1 % de la population active en emploi. Il est donc certain que les futurs plafonds ne concerneront presque personne et qu’ils constituent avant tout une opération de communication peu honnête du Gouvernement. Sous le bénéfice de ces observations, la commission n’a toutefois pas souhaité pénaliser les rares personnes qui bénéficieront de primes dont le montant dépassera l’ancien plafond de 2 000 euros ni les bénéficiaires encore plus rares de primes qui dépasseront 3 000 euros.
 
@@ -747,7 +717,6 @@ La commission a adopté deux amendements identiques (COM-192 et COM-308) de son 
 - d’autre part, à limiter le caractère pérenne de la prime aux entreprises de moins de cinquante salariés, dans les conditions fiscales et sociales décrites précédemment pour les années 2024 et suivantes. Pour les autres, le dispositif prendra donc fin le 31 décembre 2023.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Sur ce dernier point, le rapporteur souligne la nécessité d’apporter une réponse efficace et immédiate à la question du pouvoir d’achat des travailleurs dans une période de crise sans permettre une substitution durable de la prime avec des augmentations de salaire ou l’abondement de l’intéressement pour les employés.
 
@@ -762,7 +731,6 @@ C’est la raison pour laquelle seule une limitation dans le temps permet de rec
 Ces observations méritent cependant d’être nuancées pour ce qui concerne les entreprises de moins de cinquante salariés. En effet, comme cela sera développé dans le cadre du commentaire de l’article 3 du présent projet de loi, ces employeurs ne recourent que de manière exceptionnelle à l’intéressement, en particulier pour des raisons tenant à la rigidité réelle ou perçue de ce dispositif. Dès lors, le fait pour ces employeurs de disposer d’un outil très simple susceptible de se substituer à l’intéressement et auquel s’appliquera à partir de 2024 le régime fiscal et social de l’intéressement a réellement du sens et peut se traduire par un « plus » pour leurs salariés. C’est pourquoi les amendements adoptés ont permis la pérennisation de la prime de pouvoir d’achat aux seules entreprises de moins de cinquante salariés.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 ### C. Des versements fractionnés dans la limite de quatre versements par an
 
@@ -781,7 +749,6 @@ D’autre part et en conséquence de ce qui précède, d’accorder un peu plus 
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Article 1er bis (nouveau) Réduction des cotisations patronales sur la majoration de salaire
 
@@ -804,7 +771,6 @@ La survenue de la crise financière de 2008, aux effets lourds et durables sur l
 Néanmoins, six ans plus tard, la remise en place d’une partie du dispositif TEPA sur les heures supplémentaires a fait partie des mesures de revalorisation du travail de la loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales (MUES), adoptée en réponse à la crise des « gilets jaunes et de la loi de financement de la sécurité sociale (LFSS) pour 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Ainsi, aux termes de l’article 81 quater du code général des impôts, issu de la loi MUES, les rémunérations tirées des heures supplémentaires sont exonérés de l’impôt sur le revenu dans une limite annuelle égale à 5 000 euros. D’après le tome II de l’annexe « Voies et moyens » du projet de loi de finances pour 2022, après une pointe à 2,1 milliards d’euros en 2021, le coût de ce dispositif a été estimé à un peu moins de 1,7 milliard d’euros en 2022.
 
@@ -821,7 +787,6 @@ Si la navette doit se poursuivre sur ce texte en parallèle de la discussion du 
 [^1]: 1 Article D. 241-24 du code de la sécurité sociale.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 ### II – La réintroduction d’une réduction de cotisations patronales sur les heures supplémentaires par la commission
 
@@ -838,7 +803,6 @@ Comme pour le dispositif propre aux entreprises de moins de vingt salariés, le 
 La commission a adopté cet article additionnel ainsi rédigé.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Article 2 Réduction des cotisations maladie-maternité des travailleurs indépendants
 
@@ -863,14 +827,12 @@ Au cours des dernières années, les cotisations sociales des salariés, tant pa
 [^1]: 1 Article L. 241-13 du code de la sécurité sociale. 2 Loi n° 2014-892 du 8 août 2014 de financement rectificative de la sécurité sociale pour 2014, article 2. 3 Loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016, article 7. 4 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, article 9. 5 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, article 8 ; loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, article 54.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 ### Évolution des taux normaux des cotisations sociales des salariés
 
 Source : Acoss, 2019
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Ainsi, au niveau du SMIC, aucune cotisation sociale n’est due par l’employeur, à l’exception de la cotisation accidents du travail et maladies professionnelles (AT-MP) pour sa partie non-forfaitaire.
 
@@ -891,7 +853,6 @@ Le taux de cette cotisation, qui englobe juridiquement la cotisation due au titr
 [^1]: 1 Loi n° 2014-892 du 8 août 2014 de financement rectificative de la sécurité sociale pour 2014, article 2 et ancien article L. 242-11 du code de la sécurité sociale ; loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, article 8 et articles L. 613-1 et D. 613-1 du code de la sécurité sociale. 2 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, article 8. 3 Article L. 621-1 du code de la sécurité sociale. 4 Article D. 621-1 du code de la sécurité sociale. 5 Articles L. 621-3 et D. 621-2 du code de la sécurité sociale. 6 Article L. 131-6-4 du code de la sécurité sociale.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 - une seconde réduction décroissant également à proportion des revenus pour les travailleurs dont les revenus sont inférieurs à 40 % du PASS et qui cotisent donc sur la base de l’assiette minimale1. Pour un revenu de 0 % à 40 % du PASS, le taux de cotisation varie de 0,85 % (taux de la cotisation IJ) à 4,01 %. Le bénéfice de cette réduction s’ajoute à celui de la première, sans que la réduction totale qui en résulte puisse conduire à l’application d’un taux inférieur au taux de cotisation maladie-maternité des professions libérales et des exploitants agricoles ;
 
@@ -912,7 +873,6 @@ Le rapporteur relève que le taux minimal actuellement applicable aux profession
 [^1]: 1 Articles L. 621-3 et D. 621-2 du code de la sécurité sociale. 2 Articles L. 621-1 et D. 621-1 du code de la sécurité sociale. 3 Articles L. 621-2, L. 621-3, L. 731-35 et D. 621-3 du code de la sécurité sociale.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 S’ajoute à la cotisation maladie-maternité une cotisation IJ, calculée sur une assiette minimale de 40 % du PASS, assise sur la fraction des revenus d’activité n’excédant pas 3 fois le montant du PASS, soit 123 408 euros en 2022 et dont le taux est fixé à 0,30 %1. Les avocats n’en sont pas redevables.
 
@@ -937,7 +897,6 @@ Ainsi, au niveau du SMIC, le taux effectif global de cotisation s’établit à 
 [^1]: 1 Article L. 621-2 et D. 621-3 du code de la sécurité sociale. 2 Articles L. 731-35-1 et D. 731-98 du code de la sécurité sociale. 3 Article L. 621-1, L. 662-1 et D. 621-6 du code de la sécurité sociale.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 <!-- tableau id=p044-t119 pages=44 -->
 - **Titre** : Taux de cotisation des artisans et commerçants pour un revenu égal au SMIC
@@ -973,7 +932,6 @@ Ainsi, au niveau du SMIC, le taux effectif global de cotisation s’établit à 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 <!-- tableau id=p045-t119 pages=45 -->
 - **Titre** : Taux de cotisation des exploitants agricoles pour un revenu égal au SMIC
@@ -1022,7 +980,6 @@ Taux des cotisations au régime de retraite complémentaire
 [^1]: 1 Le taux de calcul des points s’élève à 2,48 %. La différence avec le taux d’appel (0,67 point) n’ouvre pas de droits, mais permet d’équilibrer le régime. 2 Le taux de calcul des points s’élève à 6,80 %. 3 Le taux de calcul des points s’élève à 3,72 %. 4 Le taux de calcul des points s’élève à 10,20 %.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 ### 2. Le taux global de cotisation des travailleurs indépendants demeure toutefois supérieur à celui des salariés, notamment au niveau du SMIC
 
@@ -1041,7 +998,6 @@ Le taux global de cotisation des salariés augmente alors progressivement jusqu�
 [^2]: 2 Haut Conseil du financement de la protection sociale, Rapport sur la protection sociale des travailleurs indépendants, septembre 2020. 3 Le champ des calculs du HCFiPS sont fondées sur un champ homogène de la protection sociale, à l’exclusion, notamment, des cotisations AT-MP, des contributions d’assurance chômage et des contributions de formation professionnelle.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Comparaison des taux effectifs de cotisation des salariés
 
@@ -1060,7 +1016,6 @@ Comparaison des taux effectifs de cotisation des salariés et des travailleurs i
 Source : HCFiPS, Rapport sur la protection sociale des travailleurs indépendants, septembre 2020
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Après avoir écarté une diminution du taux des cotisations d’assurance vieillesse, en raison de leur caractère contributif, le Gouvernement propose donc au Parlement de revoir le barème des cotisations maladie-maternité des indépendants, en exonérant de cotisation les travailleurs dont les revenus sont inférieurs à 40 % du PASS et en abaissant les taux forfaitaires de cotisation des micro-entrepreneurs, fixés de façon à garantir une équivalence avec le taux effectif supporté par les autres travailleurs indépendants1.
 
@@ -1089,7 +1044,6 @@ Ce taux forfaitaire est fixé à 12,80 % pour les activités de vente de marchan
 [^1]: 1 Article L. 613-7 du code de la sécurité sociale. 2 Article L. 613-7 du code de la sécurité sociale. 3 Article D. 613-4 du code de la sécurité sociale.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Aucune cotisation minimale n’est due par les micro-entrepreneurs, mais ceux-ci peuvent opter pour le paiement des cotisations minimales dues soit par les artisans et commerçants au titre des IJ, de la retraite de base, du risque invalidité-décès et, le cas échéant, de la retraite complémentaire, soit par les professions libérales au titre de la retraite de base et, le cas échéant, de la retraite complémentaire et du risque invalidité-décès.
 
@@ -1110,7 +1064,6 @@ D’après les éléments portés à la connaissance du rapporteur, l’hypothè
 [^1]: 1 Article 50-0 du code général des impôts.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Il serait donc envisagé de réduire uniformément les taux forfaitaires de cotisation des micro-entrepreneurs d’environ un point, de façon à garantir une équivalence avec les autres indépendants à un niveau de revenu net proche de 23 000 euros, montant qui, d’après la direction de la sécurité sociale, « correspond à la fois à la moyenne des revenus des artisans, à une moyenne pondérée des revenus de l’ensemble des travailleurs indépendants (micro-entrepreneurs compris) et à des chiffres d’affaires proches du milieu de barème pour les différentes catégories de micro-entrepreneurs ». Le taux de cotisation demeurant purement proportionnel au revenu, le gain individuel croîtra toutefois avec les revenus et pourrait excéder 1 000 euros dans certains cas selon Grégoire Leclercq, président de la commission de la communication et de la qualité de service du Conseil de la protection sociale des travailleurs indépendants (CPSTI)
 
@@ -1127,7 +1080,6 @@ En pratique, les artisans et commerçants, les professions libérales et les exp
 Entre 40 % et 60 % du PASS, le taux de cotisation maladie-maternité augmenterait jusqu’à 4,5 % pour les artisans et commerçants et 4 % pour les professions libérales et les exploitants agricoles. Les travailleurs dont les revenus sont supérieurs à 60 % du PASS ne bénéficieraient, pour leur part, d’aucune réduction supplémentaire par rapport à la situation actuelle.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 ### Effets du projet de loi sur les taux de cotisation des
 
@@ -1146,7 +1098,6 @@ Le 4° du I tend à modifier l’article L. 621-3 du code de la sécurité socia
 - de prévoir que les taux effectifs de cotisation après imputation de cette réduction respectent, quel que soit le niveau de revenu, la règle selon laquelle le taux applicable aux artisans et commerçants doit nécessairement dépasser celui des professions libérales de 0,3 à 0,7 point pour la fraction des revenus inférieure à un seuil fixé par décret et ces taux sont égaux au-delà dudit seuil (a) ;
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 - de préciser que le taux effectif applicable aux professionnels libéraux dont les revenus sont inférieurs au montant de l’assiette minimale, soit 40 % du PASS, est nul (a) ;
 
@@ -1173,7 +1124,6 @@ D’après l’étude d’impact, sur la base des revenus 2019, le coût de ces 
 Conformément aux dispositions de l’article L. 131-7 du code de la sécurité sociale, la mesure devrait être compensée au régime général par l’affectation d’une fraction de TVA équivalente en loi de finances. Notons que le projet de loi de finances rectificative devant tirer les conséquences budgétaires des mesures portées par le présent projet de loi ne prévoit pas de mesure de compensation.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Notons enfin que l’augmentation prévisible du PASS en 20231 devrait accroître le coût de la réduction de cotisations en en ouvrant l’accès à des travailleurs indépendants dont les revenus sont situés immédiatement au-dessus des seuils actuels et en augmentant l’ampleur de la réduction pour ceux qui en bénéficient déjà actuellement.
 
@@ -1196,7 +1146,6 @@ Au total, 48 % des travailleurs indépendants, dont 61 % des artisans, commerça
 [^1]: 1 Fixé annuellement en tenant compte de l’évolution du salaire moyen par tête (SMPT), le PASS n’a augmenté ni en 2021, ni en 2022, pour la première fois depuis sa création, compte tenu des effets de la crise sanitaire sur la masse salariale.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 ### II - Les modifications adoptées par l’Assemblée nationale : une disposition relative au taux de cotisation des conjoints collaborateurs dont la pertinence doit être questionnée
 
@@ -1219,7 +1168,6 @@ Plusieurs lacunes au sein dispositif proposé, qui pourraient entraîner des eff
 - un effet de seuil important, reconnu par le ministre du travail, du plein emploi et de l’insertion lors de son audition devant la commission, viendra frapper les travailleurs indépendants dont les revenus sont situés entre 40 % et 60 % du PASS, c’est-à-dire entre 16 455 euros et 24 682 euros. En effet, sur cette tranche de revenu de 8 000 euros, le taux de cotisation maladie-maternité augmentera brutalement de 0 % à 4 % pour les professions libérales et de 0 % à 4,5 % pour les artisans et commerçants, ce qui ne devrait certes pas favoriser la sous-déclaration compte tenu de la complexité des modalités de déclaration des revenus des indépendants, mais pénalisera sans conteste le travail. Ces seuils relevant du pouvoir réglementaire, la commission n’est pas en mesure de procéder à leur lissage ;
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 - les travailleurs indépendants « classiques » bénéficieront de la mesure à compter de janvier 2023, mais au titre de l’ensemble de l’exercice 2022. En parallèle, de façon inéquitable et en raison, d’une part, de contraintes d’ordre technique et, d’autre part, de leur mode de règlement des cotisations sociales, à un rythme mensuel ou trimestriel et de façon libératoire, il ne semble pas possible d’appliquer la réduction au taux de cotisation des micro-entrepreneurs avant le dernier trimestre 2022 ;
 
@@ -1236,7 +1184,6 @@ Au surplus, le présent article comporte deux erreurs matérielles contraires à
 Aussi la commission a-t-elle adopté deux amendements COM-187 et COM-189 du rapporteur excluant les cotisations maladie-maternité des professionnels libéraux du champ d’application de l’assiette minimale de cotisation et précisant que la mesure de réduction s’applique aux cotisations dues au titre des périodes courant à compter du 1er janvier 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Ont également été adoptés deux amendements rédactionnels COM-190 et COM-191 et un amendement COM-186 précisant que la marge de dépassement du taux de cotisation maladie-maternité des professionnels libéraux par celui des artisans et commerçants pour la fraction des revenus inférieure à 5 fois le montant du PASS s’étend de 0,5 (au lieu de 0,3) à 0,7 points. En effet, pour un revenu inférieur à 40 % du PASS, le taux de cotisation des premiers s’élèverait à 0 % (+ 0,3 % au titre des IJ) et celui des seconds à 0,5 %, soit un écart de 0,5 point ; au niveau maximal, cet écart serait porté à 0,7 point, les taux de cotisation atteignant respectivement 6,5 et 7,2 points.
 
@@ -1247,7 +1194,6 @@ En tout état de cause, la commission sera particulièrement vigilante à ce que
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Article 3 Favoriser le développement de l’intéressement
 
@@ -1270,7 +1216,6 @@ Il ne bénéficie qu’aux salariés de l’entreprise, sauf pour les entreprise
 [^1]: 1 Art. L. 3312-1 du code du travail.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Les accords d’intéressement peuvent être conclus :
 
@@ -1293,7 +1238,6 @@ Les accords d’intéressement doivent être déposés auprès de l’autorité 
 [^1]: 1 Art. L. 3312-5 du code du travail. 2 Art. L. 3312-8 du code du travail. 3 Art. L. 3313-3 et D. 3313-3 du code du travail.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 À compter du dépôt, les DDETS1 disposent d’un délai d’un mois pour délivrer le récépissé attestant du dépôt de l’accord et du contrôle de la validité de ses modalités de conclusion. L’accord est ensuite contrôlé par les organismes de recouvrement des cotisations sociales qui disposent d’un délai fixé par décret à trois mois pour demander le retrait ou la modification des clauses contraires aux dispositions légales. Les deux délais cumulés ne peuvent, sur le fondement de l’article L. 3345-2 du code du travail, excéder quatre mois.
 
@@ -1320,7 +1264,6 @@ L’accord d’intéressement doit définir3 :
 [^1]: 1 Directions départementales de l’emploi, du travail et des solidarités. 2 Art. L. 3313-3 et L. 3345-2 du code du travail. 3 Art. L 3313-2 du code du travail.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Afin d’être éligible aux exonérations fiscales et sociales prévues au titre de l’intéressement, l’accord doit avoir été conclu avant le premier jour de la deuxième moitié de la période de calcul suivant la date de sa prise d’effet1. La formule de calcul du régime d’intéressement doit permettre de satisfaire le caractère aléatoire et être liée :
 
@@ -1345,7 +1288,6 @@ Le montant des primes distribuées à un même bénéficiaire ne peut, au titre 
 [^1]: 1 Art. L 3314-4 du code du travail. 2 Art. L 3314-2 du code du travail 3 Art. L. 3314-5 du code du travail. 4 Art. L. 3314-8 du code du travail.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 ### Un régime social et fiscal avantageux
 
@@ -1368,7 +1310,6 @@ La loi dite « PACTE » du 22 mai 20198 a notamment sécurisé le régime d’ex
 [^1]: 1 Ces assiettes sont définies aux articles L. 131-6 et L. 242-1 du code de la sécurité sociale et aux articles L. 731-14, L. 731-15 et L. 741-10 du code rural et de la pêche maritime. 2 Art. L. 3312-4 du code du travail. 3 Annexe 5 du PLFSS pour 2022. 4 Art. L. 3315-1 du code du travail. 5 Art. L. 3315-1 du code du travail. 6 Art. L. 3315-2 du code de la sécurité sociale. 7 Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019. 8 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 La loi du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire1 a permis à l’employeur d’une entreprise de moins de onze salariés dépourvue de délégué syndical ou de membre élu de la délégation du personnel du CSE de mettre en place, par décision unilatérale, un régime d’intéressement pour une durée comprise entre un et trois ans, à la condition qu’aucun accord d’intéressement ne soit applicable ni n’ait été conclu dans l’entreprise depuis au moins cinq ans avant la date d’effet de sa décision.
 
@@ -1396,7 +1337,6 @@ Surtout, malgré les mesures prises très récemment qui visaient à développer
 [^1]: 1 Loi n° 2020-734 du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire, à d’autres mesures urgentes ainsi qu’au retrait du Royaume-Uni de l’Union européenne. 2 Loi n° 20-1525 du 7 décembre 2020 d’accélération et de simplification de l’action publique. 3 Selon les données transmises par l’Urssaf caisse nationale au rapporteur.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Part des salariés ayant accès à un dispositif d’intéressement
 
@@ -1436,7 +1376,6 @@ Dans ce cas, l’employeur en informe les salariés par tous moyens ;
 du personnel, aucun accord n’a été conclu. Dans ce cas, un procès-verbal de désaccord est établi et le CSE est consulté sur le projet de régime d’intéressement au moins quinze jours avant son dépôt auprès de l’autorité administrative.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Il est précisé qu’un régime institué par voie unilatérale vaut accord d’intéressement au même titre que les autres accords.1
 
@@ -1455,7 +1394,6 @@ Ainsi, seules les entreprises qui satisfont à leur obligation en matière de re
 [^1]: 1 Ne seront toutefois pas applicables à ces accords les dispositions des articles L. 3312-6 du code du travail, relatives à l’intéressement de projet, et L. 3314-7 du code du travail. 2 Art. L. 2314-9 du code du travail. 3 Art. L. 2311-2 du code du travail.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Cette disposition permettra de lever le délai, aujourd’hui fixé à trois mois1, au terme duquel les exonérations sont réputées acquises en l’absence d’observation des organismes de recouvrement pour l’exercice en cours, ce délai pouvant être allongé de deux mois supplémentaires pour que les organismes de recouvrement puissent formuler des demandes de retrait ou de modification des éventuelles clauses illégales au titre des exercices suivant celui du dépôt. La levée de ces délais serait ainsi permise à condition que l’accord puisse être authentifié comme ayant été rédigé conformément à un accord type sur une plateforme dématérialisée. À cette fin, des travaux sont actuellement conduits entre la direction générale du travail et les Urssaf afin, d’une part, de développer l’offre de services de la plateforme « mon intéressement2 » des Urssaf et, d’autre part, d’assurer l’articulation de cette plateforme avec le site Téléaccords3 du ministère du travail.
 
@@ -1480,7 +1418,6 @@ L’Assemblée nationale a adopté cet article ainsi modifié.
 [^3]: 3 https://www.teleaccords.travail-emploi.gouv.fr/ 4 Art. D. 334-5 du code du travail.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 ### III - La position de la commission
 
@@ -1501,7 +1438,6 @@ L’amendement COM-181 fixe à quatre mois la durée maximale de la procédure d
 Le délai, aujourd’hui fixé par décret à six mois sans que la loi ne fixe de limite, apparait trop long. Les accords de branche constituent un outil pertinent pour le développement de l’intéressement et de la participation dans les petites et moyennes entreprises, qui peuvent s’appuyer sur les travaux des branches. Le présent article prévoyant de raccourcir les délais des contrôles exercés sur les accords d’entreprise relatifs à l’intéressement et à la participation, il apparait pertinent de réduire également le délai d’agrément pour les accords de branche.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 L’amendement COM-178 prévoit que les périodes de congé de paternité puissent être assimilées à une présence en cas de répartition de l’intéressement selon la présence des salariés dans l’entreprise. Alors que les périodes de congé maternité, de congé d’adoption et de congé de deuil sont assimilées à des périodes de présence pour la répartition de l’intéressement, il n’est pas justifié que les congés de paternité ne soient pas également pris en compte.
 
@@ -1532,7 +1468,6 @@ Les droit ou sommes affectés aux PEE et PEI ne sont exigibles par leur bénéfi
 [^1]: 1 Article L. 3332-1 du code du travail. 2 Article L. 3333-1 du code du travail. 3 Art. L. 3334-1 du code du travail. 4 Art. L. 3332-25 et L. 3324-10 du code du travail. 5 Art. R. 3324-2 du code du travail.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 - rupture du contrat de travail, cessation d’activité de l’entrepreneur individuel, fin du mandat social, perte du statut de conjoint collaborateur ou de conjoint associé ;
 
@@ -1555,7 +1490,6 @@ Toutefois, le même I précise que le déblocage des droits et sommes issus de l
 [^1]: 1 Article R. 3324-23 du code du travail.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Le II prévoit que le salarié pourra demander le déblocage de tout ou partie des titres, parts, actions ou sommes jusqu’au 31 décembre 2022 et qu’il sera procédé à ce déblocage en une seule fois.
 
@@ -1578,7 +1512,6 @@ Le rapporteur considère que ces mesures permettront d’apporter un soutien imm
 La commission a adopté cet article additionnel ainsi rédigé.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Article 3 ter (nouveau) Extension des consommations éligibles au paiement par titre-restaurant
 
@@ -1595,7 +1528,6 @@ Pour le rapporteur, cet instrument peut être mobilisé au profit du pouvoir d�
 [^1]: 1 Art. L. 3262-3 du code du travail. 2 Arrêté du 22 décembre 1967 relatif à l’application du décret n° 67-1165 relatif aux titres-restaurant. 3 Art. 81 du code général des impôts et L. 136-1-1 du code de la sécurité sociale. 4 Art. R. 3262-7 du code du travail. 5 Art. R. 3262-4 du code du travail. 6 Art. R. 3262-10 du code du travail. 7 Art. R. 3262-8 du code du travail.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Dans cette perspective, les règles qui encadrent l’utilisation du titre-restaurant pourraient également être assouplies à titre exceptionnel. S’il n’est pas souhaitable de rendre éligibles au titre-restaurant des produits non alimentaires, ce qui remettrait en cause l’esprit et la finalité du dispositif, il serait utile d’étendre son utilisation à une plus large gamme de consommations.
 
@@ -1622,7 +1554,6 @@ Le salaire minimum interprofessionnel de croissance (SMIC) est revalorisé selon
 [^1]: 1 Art. L. 3231-4, L. 3231-8, R. 3231-2 et R. 3231-2-1 du code du travail.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 - en cours d’année, il est automatiquement revalorisé par arrêté en cas d’augmentation de l’indice des prix à la consommation d’au moins 2 % par rapport à l’indice constaté lors de l’établissement du dernier montant du SMIC1 ;
 
@@ -1651,7 +1582,6 @@ Les organisations liées par une convention de branche doivent se réunir au moi
 [^1]: 1 Art. L. 3231-5 du code du travail. 2 Art. L. 3231-10 du code du travail. 3 Décret n° 2012-828 du 28 juin 2012 portant relèvement du salaire minimum de croissance. 4 Il s’agit du 1er quintile de la distribution des niveaux de vie. 5 Source : Insee. 6 Arrêté du 27 septembre 2021 relatif au relèvement du salaire minimum de croissance. 7 Décret n° 2021-1741 du 22 décembre 2021 portant relèvement du salaire minimum de croissance. 8 Arrêté du 19 avril 2022 relatif au relèvement du salaire minimum de croissance. 9 Prévision au 13 juillet 2021. 10 Art. L. 2241-1 du code du travail. 11 Art. L. 2241-5 du code du travail.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 À défaut d’accord, les dispositions supplétives relatives à la négociation collective de branche prévoient cependant que les partenaires sociaux de la branche négocient au moins une fois par an sur les salaires1.
 
@@ -1672,7 +1602,6 @@ Il convient de rappeler que, même lorsque le salaire minimum d’une branche es
 [^1]: 1 Art. L. 2241-8 du code du travail. 2 Art. L. 2241-10 du code du travail. 3 Art. L. 3231-3 du code du travail. 4 Art. L. 2261-26 du code du travail.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Il importe également de préciser que le retard pris par les branches pour suivre les hausses du SMIC n’empêche pas les salaires de progresser au niveau des entreprises.
 
@@ -1689,7 +1618,6 @@ Le chantier de la restructuration des branches professionnelles a été engagé 
 [^1]: 1 Ibid.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 - La loi « Travail » de 20161 a défini 5 critères alternatifs permettant au ministre d’engager une procédure de fusion des champs d’application de conventions collectives présentant des conditions sociales et économiques analogues :
 
@@ -1718,7 +1646,6 @@ Lorsque les conditions sont remplies pour engager une procédure de fusion du ch
 [^1]: 1 Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. 2 Conseil constitutionnel, décision n° 2019-816 QPC du 29 novembre 2019. 3 Art. D. 2261-14 du code du travail.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Lorsque deux organisations professionnelles d’employeurs ou deux organisations syndicales représentées à la CNNCEFP proposent une autre branche de rattachement, par demande écrite et motivée transmise dans un délai de quinze jours au ministre, ce dernier consulte à nouveau la commission à l’issue d’un délai minimum d’un mois à compter de la date de la première consultation1. Le ministre peut prononcer la fusion une fois le nouvel avis rendu par la commission.
 
@@ -1737,7 +1664,6 @@ Il convient de noter que la restructuration des branches a été largement réal
 [^1]: 1 Art. D. 2261-15 du code du travail. 2 Art. L. 2261-32 – III et IV.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 En ce qui concerne les fusions administratives, le ministère du travail a principalement procédé à la fusion de branches professionnelles sur le fondement du critère relatif au seuil d’effectif (5 000 salariés). Seules deux branches professionnelles ont été fusionnées sur le fondement d’un autre critère1.
 
@@ -1756,7 +1682,6 @@ Plusieurs années peuvent donc s’écouler avant que les branches harmonisent l
 [^1]: 1 Il s’agit de la branche des Centres d’hébergement et de réadaptation sociale (CHRS, IDCC 783), pour absence de CPPNI et insuffisance de l’activité conventionnelle (6 accords conclus en cinq ans, dont trois sur les salaires), et la branche du Négoce de bois d’œuvre et produits dérivés (IDCC 1947) pour insuffisance de l’activité conventionnelle (1 seul accord conclu en cinq ans, toutes thématiques confondues). 2 Source : réponses de la DGT au questionnaire du rapporteur. 3 Art. L. 2261-33 du code du travail.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 ### C. La proposition de préciser le cadre de la restructuration des branches
 
@@ -1775,7 +1700,6 @@ En séance publique, l’Assemblée nationale a adopté cet article sans modific
 L’Assemblée nationale a adopté cet article ainsi modifié.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 ### III - La position de la commission : une mesure cosmétique qui ne répond pas aux enjeux du pouvoir d’achat
 
@@ -1794,7 +1718,6 @@ Le ministre du travail, lors son audition par la commission des affaires sociale
 [^1]: 1 Art. L. 2241-10 du code du travail.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Cette disposition ne concernerait donc que des situations marginales. Au demeurant, il n’est pas certain que les branches concernées puissent être fusionnées avec d’autres branches présentant des conditions sociales et économiques analogues. Ainsi, la branche du négoce et des prestations de services dans les domaines médico-techniques, qui n’a pas pu conclure d’avenant salarial depuis décembre 2018 et dont les minima salariaux sont passés en-dessous du SMIC en octobre 20211, paraît difficilement assimilable à une autre branche.
 
@@ -1817,7 +1740,6 @@ La commission a donc adopté deux amendements identiques de suppression de l’a
 [^1]: 1 Un accord de classification a toutefois été signé en février 2022 par l’ensemble des partenaires sociaux de la branche, et la Fedepsad, organisation d’employeurs représentative, a indiqué au rapporteur que la négociation corrélée d’une grille de salaires est en voie de finalisation.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Article 4 bis (nouveau) Simplification de la procédure d’extension des accords salariaux
 
@@ -1844,7 +1766,6 @@ La procédure d’extension est engagée à la demande d’une des organisations
 [^1]: 1 Art. L. 2232-6 du code du travail. 2 Art. L. 2261-24 du code du travail.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Dans ce cadre, le ministre du travail peut refuser, pour des motifs d’intérêt général, l’extension d’un accord collectif ; exclure de l’extension, après avis motivé de la CNNCEFP, les clauses qui seraient en contradiction avec des dispositions légales ; ou encore étendre avec réserves les clauses incomplètes au regard de ces dispositions1.
 
@@ -1867,7 +1788,6 @@ En outre, le silence gardé pendant plus de six mois par le ministre du travail 
 [^1]: 1 Art. L. 2261-25 du code du travail. 2 Ordonnance n° 2017-1388 du 22 septembre 2017 portant diverses mesures relatives au cadre de la négociation collective. 3 Art. L. 2261-27-1 du code du travail. 4 Art. D. 2261-3 du code du travail. 5 Art. L. 2261-19 du code du travail. 6 Art. D. 2261-4 du code du travail. 7 Art. L. 2261-26 du code du travail. 8 Art. R. 2261-5 du code du travail. 9 Art. R. 2261-6 du code du travail.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 ### C. La proposition de prévoir une procédure simplifiée en cas de hausses fréquentes du SMIC
 
@@ -1886,7 +1806,6 @@ Sur la proposition du rapporteur, la commission a donc adopté un amendement COM
 La commission a adopté cet article additionnel ainsi rédigé.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 ## CHAPITRE II Revalorisation anticipée de prestations sociales
 
@@ -1909,7 +1828,6 @@ Depuis 2016, les prestations sociales sont revalorisées annuellement sur la bas
 [^1]: 1 Institut national de la statistique et des études économiques.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Le mode de calcul du coefficient de revalorisation des prestations sociales
 
@@ -1932,7 +1850,6 @@ Entre 1987 et 1993, la revalorisation des pensions a été effectuée sur la bas
 [^1]: 1 Ordonnance n° 45-2454 du 19 octobre 1945 fixant le régime des assurances sociales applicable aux assurés des professions non agricoles, article 71. 2 Exposé des motifs de la loi n° 48-1306 du 23 août 1948 portant modification du régime de l’assurance vieillesse. 3 Loi n° 87-39 du 27 janvier 1987 portant diverses mesures d’ordre social, article 14 ; loi n° 88-16 du 5 janvier 1988 relative à la sécurité sociale, article 3 ; loi n° 89-18 du 13 janvier 1989 portant diverses mesures d’ordre social, article 10 ; loi n° 90-86 du 23 janvier 1990 portant diverses dispositions relatives à la sécurité sociale et à la santé, article 14 ; loi n° 91-73 du 18 janvier 1991 portant dispositions relatives à la santé publique et aux assurances sociales, article 30 ; loi n° 91-738
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Leur croissance s’étant avérée inférieure à celle des salaires comme à celle des prix et, le pouvoir d’achat des retraités en pâtissant, les pensions ont été indexées sur l’évolution de l’indice prévisionnel des prix à la consommation (hors tabac) pour une durée de cinq ans à compter de 19931. Dès lors, des arrêtés interministériels fixaient au 1er janvier de chaque année les coefficients de majoration applicables aux pensions déjà liquidées2. Si l’évolution constatée des prix à la consommation était différente de celle initialement prévue, il était procédé à un ajustement.
 
@@ -1947,7 +1864,6 @@ Enfin, depuis 2016, les pensions sont revalorisées sur la base d’un coefficie
 du 31 juillet 1991 portant diverses mesures d’ordre social, article 18 ; loi n° 91-1406 du 31 décembre 1991 portant diverses dispositions d’ordre social, article 32. 1 Loi n° 93-936 du 22 juillet 1993 relative aux pensions de retraite et à la sauvegarde de la protection sociale, article 4 ; décret n° 93-1023 du 27 août 1993 fixant les modalités de revalorisation des avantages d’invalidité et de vieillesse et modifiant le code de la sécurité sociale, article 2. 2 Ancien article L. 351-11 du code de la sécurité sociale. 3 Loi n° 98-1194 du 23 décembre 1998 de financement de la sécurité sociale pour 1999, article 37. 4 Loi n° 99-1140 du 29 décembre 1999 de financement de la sécurité sociale pour 2000, article 17 ; loi n° 2000-1257 du 23 décembre 2000 de financement de la sécurité sociale pour 2001, article 25 ; loi n° 2001-1246 du 21 décembre 2001 de financement de la sécurité sociale pour 2002, article 62 ; loi n° 2002-1487 du 20 décembre 2002 de financement de la sécurité sociale pour 2003, article 61. 5 Loi n° 2003-775 du 21 août 2003 portant réforme des retraites, article 27 ; ancien article L. 161-23-1 du code de la sécurité sociale. 6 Loi n° 2008-1330 du 17 décembre 2008 de financement de la sécurité sociale pour 2009, article 79. 7 Loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016, article 89, et article L. 161-23-1 du code de la sécurité sociale ; loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 67, et article L. 161-25 du code de la sécurité sociale. 8 Loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites, article 5. 9 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, article 41.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 L’indexation des pensions sur l’inflation a généré des économies substantielles, dans la mesure où les prix augmentent généralement moins rapidement que les salaires. Le produit des cotisations sociales dépendant de la masse salariale, une hausse des salaires entraîne une augmentation du montant des cotisations collectées, qui n’est pas répercutée intégralement sur le niveau des pensions.
 
@@ -1964,7 +1880,6 @@ Ainsi, bien que les pensions de retraite augmentent en valeur absolue, le taux d
 [^2]: 2 Conseil d’orientation des retraites, rapport annuel 2021, Évolution et perspectives des retraites en France, d’après l’Insee, 2014.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 Évolution de la pension moyenne de l’ensemble des retraités, relative
 
@@ -1975,7 +1890,6 @@ Source : Rapport d’information fait au nom de la mission d’information sur l
 De nombreuses prestations sont désormais revalorisées selon ce mécanisme, comme en témoigne le tableau ci-après.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Les montants des prestations familiales sont calculés et évoluent en fonction de la base mensuelle de calcul des allocations familiales (BMAF), revalorisée chaque année au 1er avril :
 
@@ -2008,7 +1922,6 @@ Certains dispositifs en extinction restent également revalorisés par applicati
 [^1]: 1 Articles D. 531-7 et D. 531-29 du code de l’éducation. 2 Ancien article D. 5131-20 du code du travail.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Rappelons ici que la revalorisation des pensions de retraite complémentaire relève, pour sa part, de la responsabilité des partenaires sociaux. Il en va de même de la revalorisation de l’allocation d’aide au retour à l’emploi relevant du régime d’assurance chômage. Aussi leur indexation sur l’inflation ne revêt-elle pas de caractère d’automaticité.
 
@@ -2025,7 +1938,6 @@ Source : Étude d’impact du projet de loi
 Ainsi, en 2022, les prestations revalorisées au 1er janvier l’ont été de 1,1 % et les prestations revalorisées au 1er avril l’ont été de 1,8 %. Dans le même temps, selon l’Insee, les prix à la consommation augmentaient de 2,9 % en janvier 2022 et de 4,8 % en avril 2022 en glissement annuel. Ce taux s’élevait à 5,8 % sur un an en juin 2022.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Comparaison de l’évolution de l’indice des prix à la consommation avec la
 
@@ -2050,7 +1962,6 @@ Par la suite, la loi de financement de la sécurité sociale pour 2019 a prévu 
 [^1]: 1 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, article 41. 2 Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019, article 68.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 En 2020, enfin, seules les pensions de base servies aux assurés dont le montant total des pensions était inférieur à 2 000 euros par mois ont été revalorisées à hauteur de l’inflation constatée, soit 1 %, tandis que les autres pensions n’ont été augmentées que de 0,3 %1.
 
@@ -2075,7 +1986,6 @@ Aux termes de l’accord national interprofessionnel (ANI) du 10 mai 2019, entre
 [^1]: 1 Loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020, article 81. 2 S’agissant de régimes par points, ce ne sont pas les montants des pensions qui sont revalorisés, mais la valeur de service du point.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Le niveau des réserves du régime ne permettant pas de respecter, à compter de 2029, la règle fixée par l’ANI du 17 novembre 2017, qui prévoit que les réserves techniques du régime ne doivent jamais se situer en deçà de six mois de prestations dans la période courant jusqu’à 2033, l’ANI du 10 mai 2019 a été amendé le 22 juillet 2021 de façon à permettre au conseil d’administration de porter la marge de manœuvre du conseil d’administration en matière de revalorisation de la valeur de service du point de 0,2 à 0,5 point. Celui-ci a fait usage de cette faculté à l’occasion de la revalorisation du 1er novembre 2021.
 
@@ -2088,7 +1998,6 @@ Source : Agirc-Arrco
 Au total, entre 2010 et 2021, les pensions du régime général et du régime de la fonction publique supérieures à 2 000 euros par mois ont été revalorisées de 7,9 % et les pensions inférieures à cette somme de 8,6 %, tandis que les prix augmentaient de 9,9 % sur la même période. Il en découle une perte de pouvoir d’achat de ces pensions de respectivement 2 points et 1,3 point. La revalorisation globale des pensions Agirc et Arrco s’élève, quant à elle, à respectivement 5,1 % et 7,2 %, soit une perte de pouvoir d’achat de 4,8 et 2,7 points.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Évolution comparée des prix et des pensions entre 2010 et 2021
 
@@ -2107,7 +2016,6 @@ Le I de l’article 5 prévoit que l’ensemble des prestations, allocations ou 
 Cette revalorisation ne sera pas cumulative, mais s’imputera, lors de la prochaine revalorisation annuelle des prestations concernées, sur le coefficient qui sera alors applicable. Il ne s’agit donc que d’une avance de six ou neuf mois, selon la date habituelle de revalorisation, sur la revalorisation devant intervenir au 1er janvier ou au 1er avril 2023.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Exemple de la prochaine revalorisation du RSA
 
@@ -2132,7 +2040,6 @@ D’après l’étude d’impact, cette large revalorisation représente au tota
 - au titre de l’allocation aux adultes handicapés (AAH), à 229 millions d’euros en 2022 et 142 millions d’euros en 2023, soit 371 millions d’euros au total.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 - D’après les informations fournies par la délégation générale à l’emploi et à la formation professionnelle (DGEFP), le coût supplémentaire pour Pôle emploi de la revalorisation de l’ASS, de l’AER et de l’ATA est estimé à 32,2 millions d’euros pour 2022 et 25,1 millions d’euros pour 2023, soit 57,3 millions d’euros (dont 57,2 millions d’euros pour la seule ASS).
 
@@ -2141,7 +2048,6 @@ D’après l’étude d’impact, cette large revalorisation représente au tota
 - À défaut de données plus précises, l’étude d’impact indique que la revalorisation des pensions d’invalidité, des rentes AT-MP et des plafonds de la Complémentaire santé solidaire entraînera des dépenses supplémentaires d’environ 400 millions d’euros en 2022 et 200 millions d’euros en 2023. Le surcoût lié aux prestations familiales avoisinerait 500 millions d’euros en 2022 et 300 millions d’euros en 2023 à la charge de la sécurité sociale.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 - Les conséquences financières pour les régimes de retraite sont précisées dans l’encadré ci-dessous.
 
@@ -2164,7 +2070,6 @@ Pour les retraités du régime général, l’effet de la mesure ne devrait donc
 [^1]: 1 Loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022, article 29. 2 Loi n° 2021-1679 du 17 décembre 2021 visant à assurer la revalorisation des pensions de retraite agricoles les plus faibles, article 1er.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 Selon les informations fournies par la DGCS, il est par ailleurs envisagé de revaloriser par décret de 4 % l’aide financière à l’insertion sociale et professionnelle des personnes engagées dans un parcours de sortie de la prostitution (AFIS)1.
 
@@ -2177,7 +2082,6 @@ Quant à l’assurance chômage, le conseil d’administration de l’Unédic a 
 [^1]: 1 L’AFIS, qui ne bénéficie d’aucun mécanisme de revalorisation légale et dont le montant de 330 euros par mois pour une personne seule n’a jamais été revalorisé depuis sa création en décembre 2017. Cette revalorisation n’entraînerait qu’un surcoût de 65 000 euros à la charge de l’État. 2 Article L. 732-60-1 du code rural et de la pêche maritime. 3 L’excédent du régime devrait s’élever à 47,2 millions d’euros en 2022.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 ### 2. La prise en charge par l’État de certaines conséquences de la revalorisation
 
@@ -2194,7 +2098,6 @@ Le II précise que le montant du SMIC retenu pour le calcul du complément diff�
 [^1]: 1 Loi n° 2005-5 du 5 janvier 2005 relative à la situation des maîtres des établissements d’enseignement privés sous contrat - Article 3. 2 Article R. 914-141 du code de l’éducation. 3 Ce ratio correspond au rapport entre, d’une part, la somme de la réserve de financement, de la valeur actualisée des ressources diverses affectées au régime et de la valeur actuelle probable des cotisations qui lui seront versées et, d’autre part, la valeur actuelle probable des prestations qui seront versées aux bénéficiaires du régime. 4 Décret n° 2005-1233 du 30 septembre 2005 relatif au régime additionnel de retraite des personnels enseignants et de documentation mentionnés aux articles L. 914-1 du code de l’éducation et L. 813-8 du code rural, article 19.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Cette dérogation permettrait de faire bénéficier les assurés éligibles au CDRCO liquidant leur pension entre le 1er juillet et le 31 décembre 2022 de la revalorisation du SMIC intervenue au 1er mai 2022 à hauteur de 2,65 %.
 
@@ -2213,7 +2116,6 @@ Source : Rapport fait au nom de la commission des affaires sociales sur la propo
 [^1]: 1 Loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraite, article 34. 2 Article L. 732-63 du code rural et de la pêche maritime. 3 Article D. 732-166-1 du code rural et de la pêche maritime. Les personnes ayant liquidé leurs droits avant 1997 doivent justifier de la durée d’assurance permettant l’obtention du taux plein tous régimes confondus, dont 32,5 années au régime des non-salariés agricoles et 17,5 années en qualité de chef d’exploitation ou d’entreprise agricole. 4 Le SMIC retenu est celui en vigueur le 1er janvier de l’année civile au cours de laquelle la pension de retraite prend effet. 5 Loi n° 2020-839 du 3 juillet 2020 visant à assurer la revalorisation des pensions de retraite agricoles en France continentale et dans les outre-mer, article 1er. 6 Article D. 732-166-5 du code rural et de la pêche maritime. 7 Article D. 732-166-5-1 du code rural et de la pêche maritime.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Compte tenu du plafonnement de l’ensemble des pensions de droit direct perçues incluant le CDRCO à 85 % du SMIC, la mesure devrait se traduire, pour les bénéficiaires du dispositif, par une augmentation globale de la pension perçue, mais aussi par une diminution, en son sein, du montant du CDRCO, dès lors que les pensions seraient plus fortement revalorisées que le SMIC (4 % contre 2,65 %).
 
@@ -2232,7 +2134,6 @@ L’Assemblée nationale a adopté cet article ainsi modifié.
 [^1]: 1 Le montant moyen de la pension de droits propres hors retraite complémentaire obligatoire servie en 2021 par le régime des non-salariés agricoles s’élève à 401 euros (255 pour les salariés agricoles). Ce chiffre doit toutefois être nuancé : 92,6 % des non-salariés agricoles (94,1 % des salariés agricoles) sont polypensionnés et perçoivent une pension d’un autre régime.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 ### III - La position de la commission : un effort de solidarité rendu nécessaire par l’emballement des prix
 
@@ -2255,7 +2156,6 @@ La commission a adopté cet article ainsi modifié.
 [^1]: 1 Articles D. 531-7 et D. 531-29 du code de l’éducation.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Article 5 bis Déconjugalisation de l’allocation aux adultes handicapés
 
@@ -2276,7 +2176,6 @@ En deuxième lecture, l’Assemblée nationale a renoncé à la déconjugalisati
 [^1]: 1 Pour plus de détails, le lecteur peut se reporter au rapport n° 400 (2020-2021) de M. Philippe Mouiller, fait au nom de la commission des affaires sociales, déposé le 3 mars 2021, sur la proposition de loi portant diverses mesures de justice sociale.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 La loi de finances pour 2022 a finalement inscrit dans la loi un mécanisme d’abattement forfaitaire sur les revenus du conjoint1. Le montant de cet abattement a été fixé par décret à 5 000 euros auxquels s’ajoute une majoration de 1 400 euros par enfant à charge2. Selon la DGCS, cette mesure devait permettre à 130 000 foyers de bénéficier d’une augmentation moyenne de 120 euros par mois de leur allocation, pour un coût total estimé à 185 millions d’euros par an3.
 
@@ -2295,7 +2194,6 @@ Sa recevabilité financière a été assurée par l’intention du Gouvernement 
 [^1]: 1 Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 – Article 202. 2 Décret n° 2022-42 du 19 janvier 2022 relatif à l’allocation adulte handicapé. 3 Avis n° 166 (2021-2022) de M. Jean Sol sur le projet de loi de finances pour 2022 (mission « Solidarité, insertion et égalité des chances »), fait au nom de la commission des affaires sociales, déposé le 18 novembre 2021. 4 Amendements de M. Pradié (Les Républicains), Mme Pires Beaune (Socialistes et apparentés - NUPES), M. Naegelen (Libertés, Indépendants, Outre-mer et Territoires), M. Peu (Gauche démocrate et républicaine - NUPES), M. Bayou (Écologiste - NUPES), M. Favennec-Bécot (Horizons et apparentés), Mme Guetté (La France insoumise - NUPES), M. Vigier (Démocrate), Mme Rousseau (Écologiste - NUPES), Mme Janvier (Renaissance) et de la rapporteure Charlotte Parmentier-Lecocq.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 ### B. Le défi technique de la concrétisation de la réforme
 
@@ -2318,7 +2216,6 @@ Si elle était appliquée de manière « sèche », cette réforme ferait, selon
 La nécessité de prévoir un mécanisme transitoire pour éviter ces situations avait déjà été prise en compte par le Sénat lors de l’examen de la proposition de loi portant diverses mesures de justice sociale. À l’initiative du rapporteur Philippe Mouiller, avait été adoptée une disposition prévoyant que les allocataires auraient pu choisir, pendant dix ans, de continuer à bénéficier de l’AAH « conjugalisée », tant qu’ils en auraient rempli les conditions.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Le II de l’article 5 bis prévoit une disposition similaire, sans être identique à celle qu’avait prévue le Sénat. Il dispose que toute personne bénéficiant de l’AAH à la date d’entrée en vigueur de la réforme peut continuer d’en bénéficier selon les modalités prévues par le droit actuel jusqu’à l’expiration de ses droits à l’allocation, lorsque ces modalités sont plus favorables à cette personne.
 
@@ -2335,7 +2232,6 @@ L’entrée en vigueur différée de la réforme ne lui permettra pas de répond
 La commission a adopté cet article sans modification.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Article 5 ter Accès des élus locaux aux minima de pension et majorations de réversion
 
@@ -2360,7 +2256,6 @@ Toutefois, pour les élus membres de l’exécutif d’une collectivité territo
 [^1]: 1 Loi n° 2012-1404 du 17 décembre 2012 de financement de la sécurité sociale pour 2013, article 18. 2 Article L. 382-31 du code de la sécurité sociale. 3 Article D. 382-34 du code de la sécurité sociale. 4 Maires, adjoints au maire, présidents et vice-présidents ayant délégation de l’exécutif du conseil départemental, présidents et vice-présidents ayant délégation de l’exécutif du conseil régional, président et membres du conseil exécutif de Corse, membres du conseil de la communauté de communes, membres du conseil de la communauté urbaine, membres du conseil de la communauté d’agglomération. 5 Article L. 382-31 du code de la sécurité sociale.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 l’Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec).
 
@@ -2379,7 +2274,6 @@ Bien que cette règle ait été transposée au régime complémentaire des contr
 [^1]: 1 Article R. 351-10 du code de la sécurité sociale. 2 Loi n° 2014-40 du 20 janvier 2014 garantissant l’équilibre et la justice du système de retraite, article 19. 3 Article L. 161-22-1 A du code de la sécurité sociale. 4 Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraite complémentaire des assurances sociales, institué par le décret du 23 décembre 1970, article 14.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Dans ce dernier cas, deux configurations sont envisageables :
 
@@ -2398,7 +2292,6 @@ Notons que ce dispositif est juridiquement fragile, car il repose sur une simple
 [^1]: 1 L’Ircantec distingue six catégories de mandats : communaux, intercommunaux, départementaux, régionaux, service départemental d’incendie et de secours (SDIS) et Centre national de la fonction publique territoriale (CNFPT).
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 ### 3. Ce dispositif dérogatoire fait toutefois obstacle à l’attribution de certains minima de pension et majorations de réversion aux retraités exerçant un mandat local
 
@@ -2413,7 +2306,6 @@ L’obtention des minima de pension et des majorations de réversion accordés p
 [^1]: 1 Article L. 351-10-1 du code de la sécurité sociale. 2 Article L. 351-10 du code de la sécurité sociale. 3 Articles L. 173-2 et D. 173-21-0-1-2 du code de la sécurité sociale. 4 Articles D. 351-2-1 et D. 351-2-2 du code de la sécurité sociale. 5 Article L. 353-6 du code de la sécurité sociale. 6 Article D. 353-4 du code de la sécurité sociale. 7 Article L. 732-51-1 du code rural et de la pêche maritime. 8 Article D. 732-100-1 du code rural et de la pêche maritime.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 - de la pension majorée de référence (PMR) du régime des non-salariés agricoles1, accordée aux assurés justifiant, dans un ou plusieurs régimes obligatoires, de la durée d’assurance permettant l’obtention du taux plein ou, à défaut, ayant atteint l’âge d’annulation de la décote2. Le montant de la PMR est fixé à 713,12 euros par mois en 2022. Si l’assuré ne justifie pas d’une carrière complète accomplie au régime des non-salariés agricoles, ce montant est calculé au prorata de la durée d’assurance qu’il y a accomplie par rapport à la durée d’assurance nécessaire à l’obtention d’une pension à taux plein. Lorsque le montant cumulé des pensions servies à l’assuré par l’ensemble des régimes obligatoires de base et complémentaires et de la majoration de pension excède 916,78 euros par mois3, cette dernière est réduite à due concurrence du dépassement4 ;
 
@@ -2424,7 +2316,6 @@ Or, cette condition est susceptible de faire obstacle à l’éligibilité d’u
 [^1]: 1 Article L. 732-54-1 du code rural et de la pêche maritime. 2 Article D. 732-109 du code rural et de la pêche maritime. 3 Article D. 732-113 du code rural et de la pêche maritime. 4 Articles L. 732-54-3 et D. 732-114 du code rural et de la pêche maritime. 5 Article L. 732-63 du code rural et de la pêche maritime. 6 Article D. 732-166-1 du code rural et de la pêche maritime. Les personnes ayant liquidé leurs droits avant 1997 doivent justifier de la durée d’assurance permettant l’obtention du taux plein tous régimes confondus, dont 32,5 années au régime des non-salariés agricoles et 17,5 années en qualité de chef d’exploitation ou d’entreprise agricole. 7 Article D. 732-166-5-1 du code rural et de la pêche maritime.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Dans le but de ne pas décourager l’exercice de mandats locaux par les retraités, par lettre ministérielle du 25 mars 2022, le ministre de l’agriculture et de l’alimentation, le ministre délégué chargé des comptes publics et le secrétaire d’État chargé des retraites et de la santé au travail ont donné instruction aux directeurs de l’Ircantec, de la Caisse nationale d’assurance vieillesse (Cnav) et de la CCMSA de « ne pas tenir compte durant leur mandat des droits en cours de constitution à l’Ircantec par les élus locaux bénéficiaires du dispositif dérogatoire institué par la lettre interministérielle de 1996 » pour l’attribution des minima de pension et des majorations de réversion évoqués plus avant – et donc de déroger à la loi, tout en précisant qu’ « une fois liquidés, ces droits devront être pris en compte dans le calcul des minima de pension ».
 
@@ -2441,7 +2332,6 @@ La commission salue l’initiative du président André Chassaigne, qui permet d
 Il est d’ailleurs rappelé qu’une proposition de loi tendant à améliorer l’accès des agriculteurs retraités exerçant ou ayant exercé un mandat local au CDRCO, qui visait, d’une part, à exclure les pensions servies au titre d’un mandat électif local des pensions prises en compte dans le cadre de l’écrêtement du CDRCO et, d’autre part, à mettre fin à la prise en compte des droits en cours de constitution auprès de l’Ircantec par les retraités exerçant un mandat électoral local pour l’appréciation du respect du critère de subsidiarité conditionnant l’éligibilité au CDRCO, a été déposée sur le bureau du Sénat le 22 juin dernier par le sénateur Laurent Duplomb et plusieurs de ses collègues.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 La commission regrette toutefois que le Gouvernement s’autorise à déroger aux prescriptions de la loi par simple lettre ministérielle sans même en rendre compte au Parlement ni solliciter sa sanction dans les délais les plus brefs. Il serait en effet souhaitable qu’une considération plus respectueuse soit accordée à la loi par l’autorité à qui incombe son exécution.
 
@@ -2460,7 +2350,6 @@ Lors de sa réunion, la commission des affaires économiques a adopté l’amend
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Article 6 bis Interdiction du complément de loyer dans des cas de mauvais état du logement dans les agglomérations
 
@@ -2485,7 +2374,6 @@ Lors de sa réunion, la commission des affaires économiques a adopté les amend
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Article 7 bis (nouveau) Droit de résiliation à tout moment des contrats de services de télévision
 
@@ -2514,7 +2402,6 @@ Lors de sa réunion, la commission des affaires économiques a proposé l’adop
 La commission a adopté cet article sans modification.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 ## CHAPITRE II Lutte contre les pratiques commerciales illicites
 
@@ -2541,7 +2428,6 @@ Lors de sa réunion, la commission des affaires économiques a adopté l’amend
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Article 9 bis Taux d’intérêt légaux pour non-remboursement
 
@@ -2562,7 +2448,6 @@ Lors de sa réunion, la commission des affaires économiques a adopté l’amend
 La commission a adopté cet article additionnel ainsi rédigé.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 # TITRE III SOUVERAINETÉ ÉNERGÉTIQUE
 
@@ -2585,7 +2470,6 @@ Lors de sa réunion, la commission des affaires économiques a adopté l’amend
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Article 11 bis Évaluation annuelle des décisions de délestage dans le cadre de la mise en œuvre de mesures de solidarité européenne
 
@@ -2614,7 +2498,6 @@ Lors de sa réunion, la commission des affaires économiques a adopté l’amend
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 Article 14 Régime dérogatoire applicable à la construction des infrastructures
 
@@ -2629,7 +2512,6 @@ Lors de sa réunion, la commission de l’aménagement du territoire et du déve
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 # CHAPITRE II Dispositions relatives à la sécurité d’approvisionnement
 
@@ -2654,7 +2536,6 @@ Afin que les salariés de ces centrales puissent être accompagnés dans de bonn
 [^1]: 1 Loi n° 2019-1147 du 8 novembre 2019 relative à l’énergie et au climat. 2 Art. L. 311-5-3 du code de l’énergie. 3 Ordonnance n° 2020-921 du 29 juillet 2020 portant diverses mesures d’accompagnement des salariés dans le cadre de la fermeture des centrales à charbon. 4 Art. L. 1233-61 du code du travail.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Les bénéficiaires des mesures spécifiques sont les salariés des entreprises exploitant des centrales destinées à fermer et qui font l’objet d’un licenciement pour motif économique. La mise en œuvre des mesures d’accompagnement est subordonnée à la validation ou à l’homologation d’un PSE. Ces mesures consistent principalement :
 
@@ -2669,7 +2550,6 @@ Pendant la période de congé de reclassement excédant le préavis, le salarié
 [^1]: 1 Art. L. 1233-71 du code du travail. 2 Articles 4 et 5 de l’ordonnance du 29 juillet 2020. 3 Articles 6 à 12 de l’ordonnance du 29 juillet 2020. 4 Articles L. 1233-71 à L. 1233-76 du code du travail.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 ### En l’espèce, les salariés en congé de reclassement qui ont été licenciés du fait de la fermeture des centrales à charbon bénéficient du maintien :
 
@@ -2706,7 +2586,6 @@ L’entreprise EDF n’a pas mis en œuvre de PSE et a engagé un processus de r
 [^1]: 1 Selon les informations transmises au rapporteur par la DGT, la DGEFP et la DGEC.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 L’entreprise Gazel Énergie a conclu un PSE en 2021 qui a prévu 212 suppressions d’emplois dont 98 sur le site de Gardanne, 87 sur celui de Saint-Avold et 27 au sein du siège de la société1. Ces salariés sont donc concernés par les mesures d’accompagnement prévues par l’ordonnance du 29 juillet 2020.
 
@@ -2725,7 +2604,6 @@ Selon les informations transmises par Gazel Énergie au rapporteur, 56 salariés
 [^1]: 1 Selon les informations transmises au rapporteur par Gazel Énergie. 2 Selon les informations transmises au rapporteur par la DGT, la DGEFP et la DGEC.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Salariés ou anciens salariés de Gazel Énergie qui accepteraient de venir travailler
 
@@ -2755,7 +2633,6 @@ Afin d’assurer la reprise temporaire d’activité de la centrale de Saint-Avo
 À cette fin, le présent article propose d’insérer un nouvel article dans l’ordonnance n° 2020-921 du 29 juillet 2020 portant diverses mesures d’accompagnement des salariés dans le cadre de la fermeture des centrales à charbon.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 Il prévoit, au I de ce nouvel article, qu’en cas de reprise temporaire d’activité des centrales à charbon1 sur décision de l’autorité administrative2 pour faire face à une menace pesant sur la sécurité d’approvisionnement en électricité, les entreprises ayant mis un œuvre un plan de sauvegarde de l’emploi dans le cadre de la fermeture de leurs centrales pourront, en complément de l’embauche de personnes dans le cadre de contrats à durée déterminée (CDD) ou de contrats de mission de droit commun, conclure ces contrats lorsqu’ils sont nécessaires à l’exploitation des centrales selon les conditions dérogatoires suivantes :
 
@@ -2770,7 +2647,6 @@ Le III prévoit que le délai de carence qui doit s’écouler entre l’exécut
 [^1]: 1 Sont visées, par la mention du II de l’art. L. 311-5-3 du code de l’énergie, les « installations de production d’électricité à partir de combustibles fossiles situées sur le territoire métropolitain continental ». 2 Sur le fondement de l’article 16 du présent projet de loi. 3 En vertu des articles L. 1242-5 et L. 1251-9 du code du travail. 4 En application des articles L. 1242-8-1 et L. 1251-12-1 du code du travail. 5 En application des articles L. 1244-3 et L. 1251-36 du code du travail.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 Son IV précise que les dispositions de l’article inséré dans l’ordonnance seront applicables aux CDD et contrats de mission conclus à compter du 1er juillet 2022, en vue de la reprise temporaire de l’activité des centrales, et jusqu’au 31 décembre 2023. Cette application rétroactive est rendue nécessaire par le fait que des salariés ont déjà dû reprendre leur activité pour assurer des travaux de maintenance dans la centrale de Saint-Avold afin de préparer la disponibilité de l’installation pour l’hiver prochain.1
 
@@ -2793,7 +2669,6 @@ Après avoir entendu les services des ministères concernés par cette mesure, l
 [^1]: 1 Selon les informations transmises au rapporteur par Gazel Énergie.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 À l’initiative du rapporteur, la commission a adopté les amendements rédactionnels COM-183 et COM-184.
 
@@ -2822,7 +2697,6 @@ Lors de sa réunion, la commission des affaires économiques a adopté l’amend
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 Article 16 Obligation de compensation carbone en cas de mobilisation accrue de centrales à charbon
 
@@ -2847,7 +2721,6 @@ Lors de sa réunion, la commission des affaires économiques a adopté l’amend
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 Article 18 Suppression du guichet infra-annuel dans le cadre du dispositif
 
@@ -2876,7 +2749,6 @@ Lors de sa réunion, la commission des affaires économiques a adopté un amende
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Article 19 Validation législative, au titre des consultations obligatoires,
 
@@ -2903,7 +2775,6 @@ Lors de sa réunion, la commission de l’aménagement du territoire et du déve
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 Article 20 bis (nouveau) Création d’un prêt à taux zéro pour l’acquisition de véhicules lourds
 
@@ -2932,7 +2803,6 @@ Lors de sa réunion, la commission des affaires économiques a proposé l’adop
 La commission a adopté cet article sans modification.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -2953,7 +2823,6 @@ Mme Frédérique Puissat, rapporteur. – En 2022, l’inflation devrait atteind
 Le projet de loi que nous examinons aujourd’hui a justement pour objet d’apporter une partie de la réponse des pouvoirs publics à une forte demande sociale, avec le « collectif budgétaire » examiné en parallèle par la commission des finances. Nous savons qu’il est très attendu par nos concitoyens. Or, en l’examinant en détail, il m’est apparu un peu paradoxal. En effet, à proprement parler, peu d’articles ont pour objet d’apporter une réponse concrète et immédiate à la situation de crise que nous connaissons.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 La plupart des articles sont relatifs à la consommation et à la sécurisation de l’approvisionnement énergétique de la France, dont l’examen a été délégué au fond à nos collègues de la commission des affaires économiques et de la commission de l’aménagement du territoire et du développement durable. Je leur laisserai le soin de se prononcer sur l’intérêt de ces articles, mais ces derniers auraient sans doute pu trouver place dans un autre projet de loi, n’ayant qu’un lien indirect avec le pouvoir d’achat.
 
@@ -2968,14 +2837,12 @@ S’agissant du revenu de solidarité active (RSA), dont la revalorisation a ét
 Concernant les pensions de retraite, je tiens à rappeler que les différentes mesures de décalage de la date de revalorisation, de sous-indexation et d’indexation différenciée selon le niveau de revenu mises en œuvre entre 2018 et 2020 ont permis de dégager des économies importantes, de l’ordre de 7 milliards d’euros entre 2019 et 2022 au régime général, au prix d’une réduction du pouvoir d’achat des retraités. Ainsi, entre 2010 et 2021, les pensions du régime général et du régime de la fonction publique n’ont été revalorisées que de 8,6 % pour les pensions inférieures à 2 000 euros par mois et de 7,9 % pour les pensions supérieures à ce montant, tandis que les prix ont augmenté de 9,9 % sur cette période. La revalorisation anticipée des pensions, qui représente une dépense de 2,8 milliards d’euros pour le régime général pour un gain moyen brut de 32 euros par mois pour les pensionnés, ne suffira évidemment pas à compenser l’érosion du pouvoir d’achat des retraités au cours des dernières années.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 L’article 2 s’inscrit lui aussi dans une démarche de gain rapide de pouvoir d’achat au travers d’un allégement bienvenu des cotisations sociales des travailleurs indépendants, dont les taux globaux de cotisation sont plus élevés que ceux des salariés à un niveau de revenu inférieur ou égal au SMIC. Le texte renforce la réduction des cotisations maladie et maternité dont bénéficient les travailleurs indépendants de façon à prévoir un taux nul pour les indépendants dont les revenus sont inférieurs au SMIC, ce qui correspond à un gain de l’ordre de 550 euros par an. En parallèle, les taux forfaitaires de cotisation des micro-entrepreneurs, qui dépendent de la nature de l’activité exercée, devraient être réduits de façon homogène. Contrairement aux travailleurs indépendants dits « classiques », l’ensemble des micro-entrepreneurs seront donc gagnants à l’opération, ce gain pouvant dépasser les 1 000 euros par an pour les micro-entrepreneurs aux revenus les plus élevés. La réduction des taux de cotisation, qui sera pérenne, s’appliquera aux cotisations dues au titre des périodes courant à compter du 1er janvier 2022 pour les travailleurs indépendants « classiques ». Ils n’en ressentiront toutefois les effets qu’à compter de janvier 2023, les échéanciers de paiement courant jusqu’à la fin de l’année leur ayant déjà été adressés sur la base des taux actuellement appliqués. Pour les micro-entrepreneurs, la mesure sera appliquée aux cotisations dues au titre des périodes courant à compter du 1er octobre 2022, pour des raisons liées à leur système de règlement libératoire des cotisations sociales à un rythme mensuel ou trimestriel. Je vous proposerai d’encadrer plus précisément le dispositif et d’en renforcer la sécurité juridique, mais également d’en garantir la pérennité, mise en doute par la rédaction actuelle du texte, et d’éviter l’augmentation des taux de cotisation des conjoints collaborateurs qui pourrait découler d’un amendement adopté par l’Assemblée nationale.
 
 On peut également considérer que l’objectif d’immédiateté du pouvoir d’achat est partagé par l’article 1er, qui crée une « prime de partage de la valeur », dans la lignée des « primes exceptionnelles de pouvoir d’achat » (PEPA) qui se sont succédé depuis 2019. Mais ce dispositif est plus ambigu.
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 D’un côté, il permet une distribution de primes aux salariés avant le 31 décembre 2023, quels que soient leurs revenus, dans des conditions socialement et fiscalement avantageuses, surtout pour les salariés dont la rémunération est inférieure à 3 SMIC. De l’autre, le triplement des plafonds de la prime, qui ne concernerait qu’une toute petite minorité de salariés, permet au Gouvernement de s’offrir une communication trompeuse sur le dos des entreprises, ce qui risque de créer beaucoup de déception quand les salariés découvriront le montant qui leur est distribué. Surtout, cet article propose d’instaurer, à partir de 2024, un dispositif pérenne dont le régime fiscal et social serait aligné sur celui de l’intéressement. J’estime que nous sortons de la réponse immédiate à apporter à nos concitoyens : avant d’adopter un tel dispositif, le Parlement doit disposer d’une étude précise des possibles effets pervers d’une telle pérennisation, en particulier sur le possible effet de substitution entre la prime, les salaires et l’intéressement. Je formulerai donc des propositions afin de bien recentrer la prime sur son objet.
 
@@ -2988,7 +2855,6 @@ Ces mesures paramétriques vont dans le bon sens, même si elles ne permettront 
 Je vous proposerai de compléter cet article pour fixer à quatre mois la durée maximale de la procédure d’agrément des accords de branche d’intéressement, de participation ou instaurant un plan d’épargne salariale. Le délai, aujourd’hui fixé par décret à six mois sans que la loi ne fixe de limite, apparait trop long pour faciliter le déploiement rapide de l’intéressement dans les entreprises qui s’appuient sur les travaux des branches. Je vous inviterai également à ajouter le congé de paternité parmi les congés assimilés à du temps de présence en entreprise pour le calcul de l’intéressement.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 Le projet de loi tente par ailleurs de répondre à la problématique des bas salaires. Au 1er août, le SMIC connaîtra sa quatrième revalorisation en un an et aura ainsi augmenté de près de 8 % sur cette période, soit plus de 124 euros brut mensuels. Dans ce contexte, de nombreuses branches professionnelles présentent des grilles de minima salariaux dont les plus bas échelons sont dépassés par le SMIC.
 
@@ -3005,7 +2871,6 @@ C’est pourquoi, je vous proposerai de supprimer cet article. Il serait en reva
 Par ailleurs, l’article 15, qui se rattache aux mesures relatives à l’énergie, prévoit que les salariés licenciés en raison de la fermeture des centrales à charbon puissent être de nouveau embauchés par leur entreprise, afin d’assurer la reprise temporaire de l’activité des centrales, face aux tensions d’approvisionnement en électricité.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 Seraient concernés des salariés ou anciens salariés embauchés pour assurer la reprise d’activité de la centrale de Saint-Avold, exploitée par Gazel Énergie. Cette entreprise ayant licencié ses salariés et conclu un plan de sauvegarde de l’emploi, le recrutement de salariés pour assurer le fonctionnement de sa centrale l’hiver prochain ne peut s’appuyer que sur un cadre dérogatoire du droit commun. À cette fin, l’article 15 prévoit que l’employeur pourra recruter ses anciens salariés actuellement en congé de reclassement dans le cadre de contrats à durée déterminée (CDD) ou de contrats de mission pour une durée maximale de trente-six mois, jusqu’au 31 décembre 2023. Il pourra également, sur la même période, conclure des CDD ou des contrats de mission avec des personnes qui ne travaillaient pas dans l’entreprise.
 
@@ -3020,7 +2885,6 @@ Tel est le cas de l’article 5 bis, inséré en séance publique par l’Assemb
 D’une part, une date d’entrée en vigueur la plus précoce possible : celle-ci sera fixée par décret au plus tard le 1er octobre 2023. Si cette date peut sembler éloignée, ce délai paraît nécessaire compte tenu des difficultés techniques que soulève la mise en œuvre de cette réforme.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 D’autre part, la neutralisation des effets de cette mesure pour les « perdants », qui pourraient être plus de 44 000. Un mécanisme transitoire, comparable à celui qu’avait imaginé notre commission, prévoit ainsi que toute personne bénéficiant de l’AAH à la date d’entrée en vigueur de la réforme pourra continuer à en bénéficier sous sa forme « conjugalisée » jusqu’à l’expiration de ses droits à l’allocation, si cette modalité lui est plus favorable. Ce mécanisme paraît répondre aux préoccupations du Sénat sur le sort des éventuels perdants, même si des garanties doivent encore être apportées sur ses modalités d’application qui seront précisées par décret.
 
@@ -3033,7 +2897,6 @@ Enfin, je formulerai des propositions destinées à compléter et à enrichir ce
 Je pense au régime social des heures supplémentaires, qu’il convient de réviser afin de permettre réellement aux salariés qui veulent travailler davantage de bénéficier d’un supplément de rémunération. Je pense également au déblocage exceptionnel de l’épargne salariale. L’amendement que je vous proposerai permettra aux salariés de demander, jusqu’au 31 décembre 2022, le déblocage des sommes placées sur un plan d’épargne entreprise (PEE), dans la limite de 10 000 euros, pour l’achat de biens ou la fourniture de services. Ce dispositif apportera un soutien immédiat aux salariés dont les revenus sont insuffisants face à la hausse des prix. Je pense enfin aux règles encadrant l’utilisation des titres-restaurant, que je propose d’assouplir à titre exceptionnel pour permettre l’achat de tout produit alimentaire, qu’il soit ou non directement consommable. Dans le même esprit, les propositions de rehausser le plafond journalier d’utilisation des titres-restaurant et de revaloriser le plafond d’exonération de la participation de l’employeur, si elles ne relèvent pas de ce texte, me semblent aller dans le bon sens.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 Vous l’avez compris, j’ai souhaité aborder ce texte un peu fourre-tout de façon à la fois constructive et critique. L’ensemble de mes propositions, que je vous détaillerai tout à l’heure, ont pour objet de ramener ce projet de loi à ce qui devrait être sa principale – sinon sa seule – vocation : apporter une réponse immédiate et concrète aux difficultés de nos concitoyens face à l’inflation, tout en privilégiant à cette fin la valorisation du travail.
 
@@ -3050,7 +2913,6 @@ M. Daniel Gremillet, rapporteur pour avis de la commission des affaires économi
 S’agissant du volet relatif à la consommation, pour ce qui concerne tous les contrats de consommation, nous avons veillé à ce que les petites entreprises n’aient pas l’obligation de prévoir leur résiliation par voie électronique. La résiliation par voie numérique ne sera obligatoire que dans les cas où il aura été possible de conclure le contrat par voie électronique.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 Nous avons renforcé les sanctions pour pratiques commerciales trompeuses que pourra prononcer la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF).
 
@@ -3069,7 +2931,6 @@ M. Bruno Belin, rapporteur pour avis de la commission de l’aménagement du ter
 L’article 14 vise à créer les conditions visant à mettre rapidement en place un terminal méthanier flottant dans le port du Havre. Il n’y a pas d’autre solution. Pour éviter toute pénurie ou carence en termes de distribution de gaz naturel durant l’hiver 2023-2024, il convient d’installer ce terminal dans les douze mois qui viennent. Nous avons amélioré la rédaction du texte en prévoyant des consultations publiques.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 L’article 16 encadre des compensations face à la réouverture indispensable de la centrale à charbon de Saint-Avold en Moselle et au maintien de celle de Cordemais en Loire-Atlantique. C’est un retour vers le passé, mais là encore, nous n’avons pas d’autre solution.
 
@@ -3088,7 +2949,6 @@ Je me félicite de la position du Gouvernement concernant la déconjugalisation 
 L’histoire économique le montre, la planche à billets a toujours eu un impact direct sur l’inflation. Nous verrons dans six mois comment les choses évolueront.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 Mme Victoire Jasmin. – Monsieur Belin, je voudrais revenir sur le transport routier. Vous devez le savoir, entre le lieu de fabrication d’un produit de consommation, quel qu’il soit, et l’arrivée dans nos territoires, quatorze intermédiaires interviennent, contre trois ou quatre sur le continent. Et un certain nombre de taxes sont appliquées à chaque étape, créant des surcoûts.
 
@@ -3105,7 +2965,6 @@ Ce projet de loi est un leurre et ne répond pas aux problèmes que rencontrent 
 Mme Émilienne Poumirol. – Je rejoins Mme le rapporteur, il s’agit d’un texte fourre-tout. Il ne répond pas à l’objectif de lutter contre la perte de pouvoir d’achat, notamment des plus humbles et des plus défavorisés, comme vient de le dire ma collègue Raymonde Poncet Monge. N’oublions pas non plus la frange des salariés qui se trouve juste au-dessus du SMIC, qui subit l’inflation sans bénéfices d’augmentations.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 Nous ne sommes pas favorables au mécanisme des primes, lesquelles sont désocialisées, ce qui implique une perte de recettes pour la sécurité sociale. Nous souhaitons un véritable plan de lutte contre la pauvreté et la précarité. Or je constate avec tristesse que notre premier amendement a été déclaré irrecevable au titre de l’article 40 de la Constitution. Remettons la valeur travail au cœur du débat, avec la revalorisation du SMIC et un dialogue social régulier.
 
@@ -3126,7 +2985,6 @@ Madame le rapporteur, pourriez-vous rappeler les chiffres pour ce qui concerne l
 Mme Élisabeth Doineau, rapporteure générale. – Je remercie également Mme le rapporteur, qui a fait un travail remarquable en un temps contraint.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 En tant que rapporteure générale, je préconise que les mesures soient ciblées et temporaires. Jusqu’où va l’État-providence ? Là est la question.
 
@@ -3147,7 +3005,6 @@ Une fois que les clarifications nécessaires auront été apportées, un amendem
 Madame Poncet Monge, la prime est un coup de pouce assez simple à mettre en œuvre, utile pour répondre à la question de l’intéressement dans les petites entreprises. Cependant, le dispositif a des limites, car il ne concerne pas tout le monde ; de plus, il ne faut pas le confondre avec l’intéressement, comme l’a bien rappelé le Conseil d’État. Je proposerai, dans l’un de mes amendements, une étude sur l’impact de cette prime pour les entreprises de moins de 49 salariés, au 31 août 2024.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 ### EXAMEN DES ARTICLES
 
@@ -3178,7 +3035,6 @@ Mme Frédérique Puissat, rapporteur. – Les amendements identiques COM-1, COM-
 Les amendements identiques COM-1, COM-301, COM-161 rectifié et COM-259 rectifié ne sont pas adoptés.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-43 rectifié tend à majorer la prime pour les personnes bénéficiant d’un contrat d’insertion depuis moins de cinq ans. L’objectif est louable, mais n’est pas celui du texte. De plus, cela me semble contradictoire avec la possibilité de moduler la prime en fonction de l’ancienneté. Avis défavorable.
 
@@ -3209,7 +3065,6 @@ Les amendements COM-203, COM-204, COM-291 rectifié, COM-121 et COM-261 rectifi�
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-118 tend à ouvrir la faculté de verser la prime sur des plans d’épargne d’entreprise. Avis défavorable, car nous souhaitons un effet immédiat de la prime sur le pouvoir d’achat des salariés.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 L’amendement COM-309 tend à autoriser la perception de la prime sous forme de supplément d’intéressement. Dans la même logique, avis défavorable.
 
@@ -3238,7 +3093,6 @@ Nous souhaitons que ce rapport mesure l’effet de substitution de la prime à d
 L’amendement COM-193 est adopté.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-130 compense le coût de la prime par la création d’une taxe sur les profits des grands groupes. Il est irrecevable en application de l’article 45.
 
@@ -3265,7 +3119,6 @@ Mme Frédérique Puissat, rapporteur. – L’amendement COM-59 rectifié tend �
 L’amendement COM-59 rectifié n’est pas adopté.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 ### Article 2
 
@@ -3294,7 +3147,6 @@ L’amendement COM-187 vise à maintenir en l’état actuel des choses la régl
 L’amendement COM-187 est adopté.
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-47 rectifié autorise le cumul entre l’exonération partielle de cotisations sociales des jeunes agriculteurs et la réduction du taux de cotisation maladie-maternité des exploitants agricoles.
 
@@ -3323,7 +3175,6 @@ L’amendement COM-205 n’est pas adopté.
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-284 rectifié tend à supprimer la possibilité pour l’employeur de mettre en place un accord d’intéressement par décision unilatérale.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 Mme Raymonde Poncet Monge. – Toutes les organisations syndicales sont vent debout contre cet article, même les plus réformistes. Les accords collectifs relèvent de la compétence exclusive des organisations syndicales.
 
@@ -3346,7 +3197,6 @@ L’amendement COM-132 n’est pas adopté.
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-2-rectifié offre la possibilité de déroger, par décision unilatérale de l’employeur, à un accord de branche relatif à l’intéressement pour les entreprises de moins de 50 salariés. Cet amendement pourrait entrer en contradiction avec le Préambule de la Constitution de 1946, qui dispose que « tout travailleur participe, par l’intermédiaire de ses délégués, à la détermination collective des conditions de travail, ainsi qu’à la gestion des entreprises ». Avis défavorable.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 L’amendement COM-2 rectifié n’est pas adopté.
 
@@ -3379,7 +3229,6 @@ Les amendements de coordination COM-179 et COM-180 sont adoptés.
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-181 limite à quatre mois maximum la durée de la procédure d’agrément des accords de branche relatifs à l’intéressement, à la participation et à l’épargne salariale.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 L’article L. 3345-4 du code du travail prévoit qu’un accord de branche d’intéressement, de participation ou instaurant un plan d’épargne salariale fait l’objet d’une procédure d’agrément conduite par l’autorité administrative à compter de son dépôt, selon un délai et dans des conditions déterminés par décret. Ce délai a été fixé à six mois.
 
@@ -3408,7 +3257,6 @@ Mme Frédérique Puissat, rapporteur. – L’amendement COM-18 rectifié tend �
 L’amendement COM-18 rectifié n’est pas adopté.
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-19 rectifié autorise un déblocage anticipé de l’épargne salariale d’un salarié ayant fait l’objet de deux refus de paiement. Les situations ouvrant droit à un tel déblocage sont déterminées par décret en Conseil d’État. Cet amendement ne relève donc pas du domaine de la loi. S’il était resté posé en séance, cet amendement pourrait être déclaré irrecevable au titre de l’article 41 de la Constitution. Avis défavorable.
 
@@ -3435,7 +3283,6 @@ Le salarié ne peut utiliser les titres-restaurant en sa possession que pour ré
 Cet amendement autorise exceptionnellement, jusqu’au 31 décembre 2023, l’utilisation des titres-restaurant pour l’achat de tout produit alimentaire, qu’il soit ou non directement consommable. Cette dérogation serait notamment applicable auprès des « entreprises assimilées » telles que les détaillants et les supermarchés.
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 L’amendement COM-177 est adopté et devient article additionnel.
 
@@ -3468,7 +3315,6 @@ Mme Frédérique Puissat, rapporteur. – L’amendement COM-4 autorise la moné
 L’amendement COM-4 n’est pas adopté.
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 ### Article 4
 
@@ -3493,7 +3339,6 @@ Mme Frédérique Puissat, rapporteur. – L’amendement COM-136 prévoit que ch
 L’amendement COM-136 n’est pas adopté.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-76 supprime les réductions de cotisations sociales sur les bas salaires pour les entreprises dont la branche prévoit des salaires minimaux inférieurs au SMIC. Des entreprises pourraient ainsi être sanctionnées au motif de l’absence de décision des partenaires sociaux de leur branche, ce qui serait aussi injuste qu’inefficace. Une entreprise pourrait toutefois s’en exonérer si elle justifiait être couverte par un accord collectif prévoyant des salaires au moins égaux au SMIC, mais un tel système ferait peser sur les entreprises, en particulier sur les PME, une charge administrative excessive. Avis défavorable.
 
@@ -3520,7 +3365,6 @@ Mme Frédérique Puissat, rapporteur. – L’amendement COM-152, qui étend le 
 L’amendement COM-152 est déclaré irrecevable en application de l’article 45 de la Constitution.
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-48 rectifié, qui supprime le bénéfice des allocations chômage pour les intérimaires refusant un contrat à durée indéterminée (CDI), est irrecevable au titre de l’article 45 de la Constitution.
 
@@ -3555,7 +3399,6 @@ L’amendement COM-79 n’est pas adopté.
 L’article 5 est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 ### Après l’article 5
 
@@ -3590,7 +3433,6 @@ L’amendement COM-185 est adopté.
 L’article 5 ter est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 ### Après l’article 5 ter (nouveau)
 
@@ -3621,7 +3463,6 @@ Mme Frédérique Puissat, rapporteur. – L’amendement COM-159 tend à institu
 L’amendement COM-159 n’est pas adopté.
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-195 concerne France compétences. Il s’agit d’interdire les prospections commerciales des titulaires d’un compte personnel de formation (CPF). Le sujet pertinent sur le fond, mais il est irrecevable au titre de l’article 45 de la Constitution.
 
@@ -3658,7 +3499,6 @@ L’amendement de suppression COM-221 est adopté. En conséquence, les amendeme
 L’article 6 bis est supprimé.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 ### Après l’article 6 bis (nouveau)
 
@@ -3701,7 +3541,6 @@ L’amendement COM-35 est déclaré irrecevable en application de l’article 45
 L’article 8 bis est adopté sans modification.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 ### Avant l’article 9
 
@@ -3744,7 +3583,6 @@ L’amendement COM-270 rectifié est adopté et devient article additionnel.
 Les amendements COM-153, COM-166 rectifié ter, COM-255, COM-256 rectifié, COM-257 rectifié, COM-267 rectifié, COM-271 rectifié et COM-273 rectifié sont déclarés irrecevables en application de l’article 45 de la Constitution.
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 ### Avant l’article 10
 
@@ -3791,7 +3629,6 @@ L’amendement COM-226 est adopté. L’amendement COM-38 n’est pas adopté.
 L’article 13 est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 ### Après l’article 13
 
@@ -3832,7 +3669,6 @@ L’amendement COM-124 n’est pas adopté.
 L’amendement rédactionnel COM-183 est adopté.
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 Mme Frédérique Puissat, rapporteur. – L’amendement COM-285 rectifié tend à réduire de trente-six à douze mois la durée des contrats de travail conclus avec les anciens salariés des centrales à charbon pour la reprise de leur activité. La durée de trente-six mois semble nécessaire au regard de la crise que nous allons traverser. Avis défavorable.
 
@@ -3869,7 +3705,6 @@ L’amendement COM-247 est adopté.
 L’article 16 est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 ### Après l’article 16
 
@@ -3912,7 +3747,6 @@ L’article 18 ter est adopté dans la rédaction issue des travaux de la commis
 L’article 19 est adopté sans modification.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 ### Après l’article 19
 
@@ -3947,7 +3781,6 @@ L’amendement COM-251 est adopté, de même que les amendements COM-252 et COM-
 L’article 21 est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 ### Après l’article 21 (nouveau)
 
@@ -3974,7 +3807,6 @@ L’article 22 est adopté sans modification.
 Le projet de loi est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 <!-- tableau id=p173-t141 pages=173-178 -->
 - **Titre** : TABLEAU DES SORTS
@@ -4102,7 +3934,6 @@ Le projet de loi est adopté dans la rédaction issue des travaux de la commissi
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 <!-- tableau id=p178-t464 pages=178 -->
 - **Titre** : Article 6 Règles d’indexation des loyers et des bases de calculdes aides personnelles au logement (APL)
@@ -4132,7 +3963,6 @@ DELATTRE 58 rect. Limitation à 2,5 % de la variation de l’indice des loyers c
 M. BABARY 16 rect. bis Limitation à 3,5 % de la variation de l’indice des loyers commerciaux Rejeté
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 <!-- tableau id=p179-t099 pages=179-189 -->
 | Auteur | N° | Objet | Sort de l’amendement |
@@ -4360,10 +4190,8 @@ M. BABARY 16 rect. bis Limitation à 3,5 % de la variation de l’indice des loy
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 ### II. COMPTE RENDU DE L’AUDITION DE M. OLIVIER DUSSOPT,
 
@@ -4386,7 +4214,6 @@ M. Olivier Dussopt, ministre du travail, du plein emploi et de l’insertion. �
 La question du pouvoir d’achat est centrale dans le débat politique et pour la vie quotidienne de nos concitoyens.
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - -->
 
 Au cours du premier quinquennat, nous avons pris des mesures de baisse d’impôts, à hauteur de 25 milliards d’euros pour les ménages, de revalorisation de l’AAH, du minimum vieillesse et de la prime d’activité, qui sont intervenues entre 2018 et 2022. Le pouvoir d’achat a davantage augmenté durant cette période que lors des deux quinquennats précédents, à hauteur de presque 1 % par an, ce qui représente une hausse, en moyenne et par an, de 300 euros pour chaque Français. Ces résultats sont un acquis mais ne suffisent pas.
 
@@ -4403,7 +4230,6 @@ Au titre des articles 1er à 5, nous proposons plusieurs séries de mesures favo
 L’article 1er contient en réalité deux dispositifs. Premier dispositif : la reconduction jusqu’à la fin de 2023 de la prime exceptionnelle de pouvoir d’achat (PEPA), dite « prime Macron », avec un triplement des plafonds, lesquels passent de 1 000 et 2 000 euros à 3 000 et 6 000 euros, en conservant les mêmes modalités pour le passage du premier plafond au second – par exemple, dans les entreprises de moins de 50 salariés, la nécessité d’avoir un accord d’intéressement ou de participation.
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 Une nouveauté est prévue, qui a fait l’objet d’un amendement adopté par la commission des affaires sociales de l’Assemblée nationale, avec le soutien du Gouvernement, à savoir la possibilité de verser cette prime de manière fractionnée. Je précise que le fractionnement ne peut pas prendre la forme d’une mensualisation, afin d’éviter les effets d’éviction du salaire par la prime. Il ne s’agit pas de créer plusieurs primes exceptionnelles de pouvoir d’achat par an dans la même entreprise, et la décision doit rester annuelle. Il s’agit d’aider, via ce fractionnement, les entreprises qui auraient moins de trésorerie à verser la prime.
 
@@ -4422,7 +4248,6 @@ Le présent projet de loi prévoit une diminution des cotisations maladie payée
 Les revalorisations automatiques du SMIC prévues par la loi du 3 décembre 2008 en faveur des revenus du travail ont conduit à ce que le SMIC augmente, à date, de 5,9 % sur les neuf derniers mois. Les derniers chiffres de l’inflation par l’Insee indiquent qu’une nouvelle revalorisation automatique de 2,01 % aura lieu au 1er août. Ainsi, de manière cumulée, la revalorisation du SMIC atteindra 8 % sur les douze mois glissants.
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 Il s’agit d’un dispositif protecteur du pouvoir d’achat des salariés payés au SMIC, qui a une conséquence : un certain nombre de branches professionnelles affichent des minima conventionnels inférieurs du SMIC, dès lors que celui-ci augmente dans des proportions aussi importantes que celles que nous connaissons depuis douze mois.
 
@@ -4441,7 +4266,6 @@ Nous proposons qu’il soit possible de restructurer d’office les branches pr�
 L’article 5 concerne la revalorisation des pensions et des prestations.
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 Nous avançons au 1er juillet 2022, avec un effet rétroactif, les revalorisations qui sont normalement prévues au 1er janvier ou au 1er avril. Les prestations sociales et les pensions seront ainsi revalorisées de 4 % à cette date, si le Parlement en décide ainsi. Cette revalorisation s’ajoute à celle de 1,1 % perçue au 1er janvier dernier, et à celle de 1,8 % perçue au 1er avril. Lorsque l’on additionne la revalorisation de 1,8 % du mois d’avril avec celle de 4 % que nous proposons, on parvient au pourcentage de 5,8 %, qui permet de couvrir le niveau prévisionnel d’inflation. Tous les retraités seront concernés, qu’il s’agisse de ceux du secteur privé, du secteur public ou des indépendants. Seront également concernés les bénéficiaires du revenu de solidarité active (RSA), ceux de l’AAH et ceux de l’allocation de solidarité spécifique (ASS). Nous incluons également les bénéficiaires de la prime d’activité, pour préserver le différentiel entre revenu d’activité et revenu lié à des minima sociaux. Nous intégrons aussi les prestations familiales, les allocations d’accompagnement vers l’emploi, ou encore les bourses de l’enseignement secondaire.
 
@@ -4456,7 +4280,6 @@ Mme Frédérique Puissat, rapporteur. – Nous ferons des propositions, non pas 
 Je vous poserai cinq questions.
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 Premièrement, quel est le coût de ce texte pour les finances publiques ? Ce montant a-t-il été défini en fonction du montant des pertes pour les ménages en raison de la montée de l’inflation ? Si oui, quel sera le « reste à charge » de ces pertes pour les ménages ?
 
@@ -4475,7 +4298,6 @@ Ensuite, pour ce qui concerne le partage de la valeur, nous avons prévu deux di
 Le premier est la reconduction de la PEPA. Lorsque nous avons proposé de pérenniser ce dispositif, le Conseil d’État a indiqué qu’il paraissait difficile d’envisager la pérennisation d’un tel outil, lequel est réservé aux salariés en fonction du niveau de leurs revenus. Nous avons reconduit cette prime jusqu’à la fin de 2023 parce qu’elle avait démontré son efficacité.
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 Nous avons aussi imaginé un autre dispositif, beaucoup plus souple que les accords d’intéressement, permettant de verser des primes de partage de la valeur à l’ensemble des salariés, quel que soit leur niveau de revenu. Tandis que la PEPA fait l’objet d’une exonération de cotisation et de fiscalité, la PPV, pérenne, fait l’objet d’un assujettissement fiscal et social aligné sur celui de l’intéressement. Nous avons ainsi répondu à l’observation faite par le Conseil d’État.
 
@@ -4490,7 +4312,6 @@ Les restructurations administratives des branches professionnelles pratiquant du
 D’autres méthodes ont été explorées, notamment une initiative testée en 2008 consistant à limiter l’exonération de cotisations perçue par les branches professionnelles en fonction du respect de leurs obligations légales en matière de niveau de rémunération. Ce système s’est toutefois révélé difficilement applicable, en vertu des principes d’égalité et de responsabilité. Une entreprise faisant des efforts pour rémunérer ses salariés au-dessus du SMIC pouvait en effet se trouver pénalisée si la branche à laquelle elle appartenait était défaillante en la matière.
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - -->
 
 Une autre méthode consisterait à calculer, branche par branche, le niveau des exonérations de cotisations en fonction du niveau des minima conventionnels de rémunération, mais elle nous exposerait à une difficulté analogue.
 
@@ -4511,7 +4332,6 @@ M. Xavier Iacovelli. – Je m’étonne également de l’absence, dans ce texte
 Quels sont les contours de la prime de partage de la valeur ? Comment ce nouveau dispositif se traduira-t-il pour ses bénéficiaires ?
 
 <!-- p. 199 -->
-<!-- entete-page: - 199 - -->
 
 S’agissant de l’AAH, si la question des perdants potentiels est traitée dans le texte, je serai heureux de pouvoir m’associer à la majorité sénatoriale pour soutenir l’article prévoyant la déconjugalisation. Quel impact cette déconjugalisation aura-t-elle sur le pouvoir d’achat des bénéficiaires ?
 
@@ -4532,7 +4352,6 @@ M. Olivier Dussopt, ministre. – La disposition relative à l’AAH que le Gouv
 Cette mesure sera bénéfique à un grand nombre de bénéficiaires de l’AAH. Cependant, elle ne règle pas toutes les questions de fond. La question se pose, par exemple, de savoir si l’AAH constitue un minimum social. Le fait d’individualiser ainsi le mode de calcul et les critères d’accès associés à un minimum social sans le faire pour les autres peut également poser problème. Cette déconjugalisation risque en outre d’ouvrir le débat sur la déconjugalisation des critères de calcul de la contribution à la protection sociale.
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - -->
 
 L’AAH répond néanmoins, par définition, à une situation durable, voire figée, quand le RSA, par exemple, peut correspondre à un moment de vie. Il reste toutefois qu’une telle déconjugalisation soulève des interrogations sur les modèles fiscaux et sociaux choisis par la France depuis plusieurs décennies pour la solidarité nationale, un débat passionnant mais que nous n’aurons pas le temps de le trancher ce matin.
 
@@ -4549,7 +4368,6 @@ Nous n’avons pas choisi d’inscrire la mesure relative aux dividendes salaria
 La solidarité automatique constitue quant à elle un chantier de longue haleine rendu possible tant par la mise en œuvre du prélèvement à la source que par la création du dispositif de ressources mensuelles (DRM) au sein des organismes de la sécurité sociale.
 
 <!-- p. 201 -->
-<!-- entete-page: - 201 - -->
 
 Une connexion parfaite sera en effet requise entre les différents fichiers pour que nous puissions disposer d’une connaissance simultanée, en temps réel, des revenus fiscaux et sociaux des ménages servant de base de calcul à l’éligibilité aux prestations sociales. Il faudra au moins un an et demi à deux ans pour que cette connexion puisse se faire sans risque. Dans un premier temps, les aides quérables continueront donc à être versées sur demande, mais leur actualisation sera automatique. Un deuxième développement informatique sera ensuite nécessaire pour automatiser directement les versements.
 
@@ -4566,7 +4384,6 @@ Mme Raymonde Poncet Monge. – L’AAH n’est effectivement pas un minimum soci
 L’inflation touchant tous les salariés et tous les ménages, je m’étonne de la multiplication par trois de la prime exceptionnelle de pouvoir d’achat prévue par le Gouvernement, car elle ne bénéficiera pas à tous les salariés En effet, seuls 5 % des bénéficiaires de cette prime, soit 300 000 salariés, ont atteint le plafond de 2 000 euros, et le montant moyen, par bénéficiaire, de cette prime s’élève à 542 euros. En 2021, cinq entreprises sur six n’ont pas versé de prime. De plus, elle se pratique majoritairement dans les secteurs à forte valorisation où les rémunérations sont élevées : banques, assurances, immobilier, etc. Face à une inflation qui affecte tous les Français, singulièrement ceux des premiers déciles, est-il raisonnable de multiplier ainsi par trois une prime qui accroîtra encore davantage les inégalités salariales ? Quelles sont vos estimations en la matière ?
 
 <!-- p. 202 -->
-<!-- entete-page: - 202 - -->
 
 Est-il en outre raisonnable de défiscaliser ainsi 8 milliards d’euros, qui ne rapportent, par conséquent, rien à l’État ni à la sécurité sociale et qui constituent en réalité un effet d’aubaine, et d’annoncer comme vous le faites que cette somme ne sera pas compensée au motif que rien n’aurait été versé si cette prime n’avait pas été octroyée ?
 
@@ -4585,7 +4402,6 @@ Mme Cathy Apourceau-Poly. – La proposition de loi relative à la déconjugalis
 Le président-directeur général de TotalEnergies a vu son salaire augmenter de 52 % en 2021. Les dividendes battent des records. Comment comptez-vous mettre à contribution ceux qui profitent ainsi des difficultés des autres ? Comptez-vous taxer ces dividendes et agir également sur l’impôt sur la fortune ? Une telle démarche générerait des recettes immédiates.
 
 <!-- p. 203 -->
-<!-- entete-page: - 203 - -->
 
 Les chèques qui seront distribués par le Gouvernement constituent des mesures temporaires et insuffisantes. Nous devons parler de revalorisations durables : SMIC à 1 500 euros, revalorisation des retraites. De petites mesures comme les chèques ne font en effet entrer aucune cotisation dans les caisses de la sécurité sociale. Le budget de cette dernière continuera donc à enfler, jusqu’à atteindre un point de saturation.
 
@@ -4602,7 +4418,6 @@ M. Olivier Dussopt, ministre. – S’agissant du recouvrement des prestations d
 Nous n’avons pas prévu d’augmentation du SMIC, pour plusieurs raisons qui ont été exposées hier à l’Assemblée nationale. En revanche, le mécanisme envisagé est protecteur. Au 1er août, l’augmentation du SMIC sur douze mois sera de 8 % du fait des revalorisations liées à l’inflation, soit un taux supérieur à l’inflation constatée sur cette même période, ce qui joue en faveur de la protection du pouvoir d’achat des travailleurs concernés. La question de la surreprésentation des femmes parmi les salariés au SMIC se pose indépendamment du contexte d’inflation. L’égalité salariale fait partie des sujets sur lesquels je souhaite particulièrement m’investir, de même que toutes les formes de lutte contre les discriminations. Je n’ai pas encore suffisamment avancé pour vous apporter des réponses précises. Nous y travaillons néanmoins, en lien avec ma collègue chargée de l’égalité femmes-hommes. Je ne doute pas que vous nous présenterez des propositions diverses et efficaces à ce sujet.
 
 <!-- p. 204 -->
-<!-- entete-page: - 204 - -->
 
 L’augmentation du point d’indice de la fonction publique relève du projet de loi de finances rectificative (PLFR). La situation financière des collectivités était, en moyenne, en 2021, à un meilleur niveau qu’en 2019. La capacité d’épargne des collectivités en 2021 est largement supérieure à celle de 2019 et les dépôts au Trésor le sont également. De plus, historiquement, l’État n’a jamais compensé les effets d’une revalorisation du point d’indice de la fonction publique territoriale. Aucune association d’élus n’a en outre explicitement demandé une telle compensation. Les employeurs territoriaux ont toujours souscrit, par leurs représentants, à l’unicité des trois versants de la fonction publique, celle-ci ayant pour conséquence que le versant hospitalier et le versant territorial soient arrimés aux décisions prises pour celui concernant l’État. Christophe Béchu et Caroline Cayeux travaillent néanmoins sur la question de savoir si des dispositifs spécifiques doivent être prévus, ainsi que sur la question générale des relations financières entre l’État et les collectivités. Nous devrons trouver des compromis avant l’examen du PLFR.
 
@@ -4621,7 +4436,6 @@ L’allocation de rentrée scolaire fait bien partie du train de revalorisations
 M. Laurent Burgoa. – Concernant l’influence de certaines mesures sur les budgets des collectivités, je ne suis pas d’accord avec les rapports présentés, qui ne correspondent pas à la réalité du terrain.
 
 <!-- p. 205 -->
-<!-- entete-page: - 205 - -->
 
 Si l’augmentation du point d’indice et l’augmentation de 4 % du RSA constituent de bonnes mesures, que personne ne saurait contester, elles n’en auront pas moins des conséquences sur les budgets des collectivités – via une hausse, par exemple, de 7,2 millions d’euros pour le budget du département du Gard s’agissant de la deuxième mesure.
 
@@ -4634,7 +4448,6 @@ M. Olivier Dussopt, ministre. – Les rapports prennent en compte les balances c
 Ce point de l’ordre du jour a fait l’objet d’une captation video qui est disponible en ligne sur le site du Sénat.
 
 <!-- p. 207 -->
-<!-- entete-page: - 207 - -->
 
 # RÈGLES RELATIVES À L’APPLICATION DE L’ARTICLE 45 DE LA CONSTITUTION ET DE L’ARTICLE 44 BIS, ALINÉA 3,
 
@@ -4651,7 +4464,6 @@ En application des articles 17 bis et 44 bis du Règlement du Sénat, il revient
 [^2]: 2 Cf. par exemple les décisions n° 2015-719 DC du 13 août 2015 - Loi portant adaptation de la procédure pénale au droit de l’Union européenne et n° 2016-738 DC du 10 novembre 2016 - Loi visant à renforcer la liberté, l’indépendance et le pluralisme des médias. 3 Décision n° 2007-546 DC du 25 janvier 2007 - Loi ratifiant l’ordonnance n° 2005-1040 du 26 août 2005 relative à l’organisation de certaines professions de santé et à la répression de l’usurpation de titres et de l’exercice illégal de ces professions et modifiant le code de la santé publique. 4 Décision n° 2020-802 DC du 30 juillet 2020 - Loi organique portant report de l’élection de six sénateurs représentant les Français établis hors de France et des élections partielles pour les députés et les sénateurs représentant les Français établis hors de France.
 
 <!-- p. 208 -->
-<!-- entete-page: - 208 - -->
 
 En application du vademecum sur l’application des irrecevabilités au titre de l’article 45 de la Constitution, adopté par la Conférence des Présidents, la commission des affaires sociales a arrêté, lors de sa réunion du lundi 25 juillet 2022, le périmètre indicatif du projet de loi n° 817 (2021-2022) portant mesures d’urgence pour la protection du pouvoir d’achat.
 
@@ -4680,7 +4492,6 @@ Elle a considéré que ce périmètre incluait des dispositions relatives :
 - aux échanges d’informations entre les agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes et les officiers de police judiciaire, ainsi qu’à la publicité des mesures d’injonctions prononcées par l’administration en matière de droit de la consommation et aux modalités de communication publique, par les agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes, d’éléments tirés d’enquêtes pénales ;
 
 <!-- p. 209 -->
-<!-- entete-page: - 209 - -->
 
 - aux mesures relatives à la sécurité d’approvisionnement en gaz, dont celles applicables aux producteurs, aux fournisseurs, aux gestionnaires des réseaux de transport ou de distribution, et aux opérateurs de stockage ou de terminaux méthaniers flottants ;
 
@@ -4705,7 +4516,6 @@ En revanche, la commission a estimé que ne présentaient pas de lien, même ind
 - au régime fiscal et social de la rémunération des agents publics.
 
 <!-- p. 211 -->
-<!-- entete-page: - 211 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -4756,7 +4566,6 @@ Gilbert Cette, président du groupe d’experts sur le Smic
 Olivier Maillebuau, secrétaire général
 
 <!-- p. 212 -->
-<!-- entete-page: - 212 - -->
 
 ### Fédération nationale des autoentrepreneurs et microentrepreneurs (FNAE)
 
@@ -4797,7 +4606,6 @@ Olivine Chevilliet, chargée des relations institutionnelles
 Florence Pain, responsable RH
 
 <!-- p. 213 -->
-<!-- entete-page: - 213 - -->
 
 ### Délégation générale à l’emploi et à la formation professionnelle (DGEFP)
 
@@ -4848,7 +4656,6 @@ Gwendoline Delamare-Deboutteville, responsable des affaires sociales
 Adrien Dufour, chargé de mission des affaires publiques et organisation
 
 <!-- p. 214 -->
-<!-- entete-page: - 214 - -->
 
 ### Union des entreprises de proximité (U2P)
 
@@ -4895,7 +4702,6 @@ Pierre Jardon, membre du conseil confédéral, chargé du dialogue social
 ### Syndicat des indépendants (SDI)
 
 <!-- p. 215 -->
-<!-- entete-page: - 215 - -->
 
 # LA LOI EN CONSTRUCTION
 

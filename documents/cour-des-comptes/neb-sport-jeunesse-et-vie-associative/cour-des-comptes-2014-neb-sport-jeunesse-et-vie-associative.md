@@ -30,7 +30,6 @@ ____________________________________________
 ## Note d’analyse de l’exécution budgétaire 2014
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Sport, jeunesse et vie associative
 
@@ -59,7 +58,6 @@ ____________________________________________
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 3 -->
 
 ## Sommaire
 
@@ -87,7 +85,6 @@ ____________________________________________
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -104,7 +101,6 @@ Pour le programme 219 - Sport, la gestion 2014 a été marquée par la fin des c
 De même, à la suite de son entrée en vigueur, la montée en charge du nouveau dispositif relatif à la compensation à l’ACOSS de la prise en charge de la retraite des sportifs de haut niveau a été moins rapide que prévu, ce qui a entraîné l’absence de versement des crédits initialement prévus (4,4 M€).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 5 -->
 
 Les deux lois de finances rectificatives d’août et de décembre 2014 ont fait évoluer à la baisse les crédits ouverts en LFI, annulant 15,3 M€ en AE et 15,8 M€ en CP.
 
@@ -117,7 +113,6 @@ La récente décision du Président de la République d’accélérer la montée
 La Cour recommande depuis plusieurs années que les dépenses fiscales - qui représentent 2,4 Md€ soit près de douze fois les crédits du programme 163 auquel elles sont pour leur quasi-totalité rattachées – fassent l’objet d’une évaluation. En juin 2013, un rapport de l'Inspection générale des finances (IGF) intitulé « Pour des aides simples et efficaces au service de la compétitivité » a relevé que plusieurs dépenses fiscales rattachées à la mission étaient de nature à générer des effets d’aubaine et que leur efficacité n’était pas démontrée. Cependant, aucune conséquence de ces observations n’a jusqu’à présent été tirée par le ministère, notamment dans le cadre des conférences fiscales.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t145 pages=6 -->
 |  |
@@ -147,7 +142,6 @@ La Cour formule trois recommandations au titre de l’exercice 2014 :
 2) Poursuivre l’évaluation des dépenses fiscales rattachées à la mission, notamment au regard de leur cohérence avec la politique publique en faveur de la vie associative, et tirer les conséquences des évaluations réalisées (recommandation réitérée).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 7 -->
 
 ###### Au titre de la soutenabilité :
 
@@ -156,7 +150,6 @@ La Cour formule trois recommandations au titre de l’exercice 2014 :
 4) Stabiliser la relation contractuelle du PPP pour l’INSEP en prenant compte notamment des conclusions de l’étude sur les prestations qui sera réalisée en 2015.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -171,7 +164,6 @@ Les crédits de la mission sont majoritairement constitués de dépenses d’int
 Le Centre national de développement du sport (CNDS) ne bénéficie pas de subventions pour charges de service public mais de taxes affectées à hauteur de 272 M€ en 2014 pour un montant supérieur aux CP consommés sur le programme 219 – Sport (242 M€ en 2014).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 9 -->
 
 ### I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -206,7 +198,6 @@ La loi de programmation des finances publiques (LPFP) 2012-2017 a fixé les plaf
 Le montant des autorisations d’engagement (AE) prévu en LFI 2014 a dépassé le plafond de la LPFP avec un montant de 546,08 M€ en crédit de paiement (CP). Ce dépassement de 66,08 M€ résulte de la création en 2014 du programme 411 - Investissement d’avenir en faveur de la jeunesse. Ce programme spécifique issu des investissements d’avenir (PIA) est doté initialement de 100 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les fonds de concours qui s’élèvent à 19,52 M€ en AE et à 22,02 M€ en CP pour le programme 219 – Sport complètent les crédits initiaux votés en loi de finances. En 2014, ils diminuent de 14,04 % en AE et augmentent de 7,60 % en CP par rapport à 2013. L’essentiel des fonds de concours provient du CNDS, inscrit comme mouvement attendu dès la LFI (19,5 M€ en AE=CP)1.
 
@@ -229,7 +220,6 @@ Une évolution de périmètre substantielle est introduite entre 2013 et 2014 av
 [^1]: 1 Les autres fonds de concours ouverts sur le programme 219 sont pour leur quasi-totalité des participations des collectivités territoriales à l’aménagement ou à la modernisation des équipements des CREPS.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 11 -->
 
 100 M€ (en AE=CP) et l’opérateur est l’Agence nationale pour la rénovation urbaine (ANRU).
 
@@ -248,7 +238,6 @@ La programmation budgétaire initiale du programme 219 - Sport n’a pas présen
 [^2]: 2 Il correspond à quatre contributions (d’un montant identique de 0,15 M€) en provenance des programmes 214 - Soutien à la politique de l’éducation nationale, 185 - Diplomatie culturelle et d’influence, 155 - Conception, gestion et évaluation des politiques de l’emploi et du travail et 231 - Vie étudiante. 3 L’augmentation de la participation française à hauteur de 1 M€ a été réalisée pour 0,6 M€ par transfert et pour 0,4 M€ par redéploiement de crédits en provenance de la sous-action service civique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 -un abondement de 1,73 M€ en AE=CP sur les aides personnalisées aux sportifs de haut niveau, ligne sous-budgétisée en LFI, comme lors des années précédentes ;
 
@@ -273,7 +262,6 @@ Pour le programme 163 - Jeunesse et vie associative l’avis a été favorable, 
 -la programmation intègre un dégel partiel de la réserve de précaution pour la partie imputée sur les conventions internationales (OFAJ et OFQJ) ;
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 13 -->
 
 -la subvention de l’Agence du service civique se révèle supérieure de 24 M€ du fait de la non prise en compte de l’amendement en minoration des crédits adopté le 13 décembre 2013.
 
@@ -300,7 +288,6 @@ Par ailleurs, 2,4 M€ en AE=CP ont été mis en réserve pour la mise en œuvre
 Pour le programme 163 - Jeunesse et vie associative, le montant de la réserve de précaution initiale s’est établi à 14,11 M€ en AE=CP, soit un taux de mise en réserve de 6,74 % des crédits de la LFI. L’écart à la norme de 7 % s’explique également par l’assiette de calcul de la réserve et la prise en compte de la part des subventions pour charges de service public finançant des dépenses de personnel.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le programme 411 – Projets innovants en faveur de la jeunesse, institué par la LFI 2014, est exonéré de réserve de précaution.
 
@@ -329,7 +316,6 @@ Pour le programme 219 – Sport, la réserve de précaution a intégralement fai
 Sur les 2,4 M€ de crédits « Sauvadet » gelés, 1,27 M€ ont financé le dispositif et 1,13 M€ ont été annulés en LFR du 29 décembre 2014. Au total, 10,59 M€ en AE et 11,04 M€ en CP auront été annulés en 2014, soit 4,6 % des crédits de la loi de finances initiale en AE et 4,66 % en CP.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 15 -->
 
 Pour le programme 163 - Jeunesse et vie associative les crédits mis en réserve ont été dégelés à hauteur de 13,91 M€ en AE et 13,75 M€ en CP pour abonder le dispositif du service civique. Ainsi, si la loi de finances pour 2014 prévoyait initialement d’allouer une dotation de 121,2M€ à l’Agence du service civique, en fin d’exercice, le service civique s’est vu réellement doté de crédits à hauteur de 135,4 M€.
 
@@ -354,7 +340,6 @@ Dans ce cadre, la montée en charge moins rapide que prévu du dispositif à la 
 Pour le programme 163 - Jeunesse et vie associative, un transfert budgétaire de 1 M€ a eu lieu, après rétablissement de crédit dans le cadre du fonds d’expérimentation de la jeunesse (FEJ), vers le programme 123 - Conditions de vie Outre-mer  pour favoriser la mobilité des jeunes ultra-marins conformément aux engagements prévus dans le cadre du comité interministériel de la jeunesse.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les lois de finances rectificatives n° 2014-891 du 8 août 2014 et n° 2014-1655 du 29 décembre 2014 ont en outre abondé de 0,23 M€ les lignes budgétaires consacrées aux réserves parlementaires. Les crédits du programme 411- - Investissement d’avenir en faveur de la jeunesse ont en outre été annulés à hauteur de 16 M€.
 
@@ -373,7 +358,6 @@ Pour le programme 163 – Jeunesse et vie associative, le responsable n’a pas 
 Fin 2014, les crédits non consommés s’élevaient en CP à 2,62 M€ pour le programme 219 et à 0,96 M€ pour le programme 163. En définitive, l’exécution des programmes de la mission s’élève à 531,06 M€ en AE et 534,93 M€ en CP, soit respectivement 82,84 % et 82,58 % des crédits ouverts en 2014.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 17 -->
 
 ### II - Les grandes composantes de la dépense
 
@@ -399,7 +383,6 @@ Ces dépenses4 sont peu élevées : elles représentent 17,41 M€ en 2014, soit
 Le ministère indique que les dépenses de fonctionnement considérées comme « pilotables » (telles que les dépenses de fonctionnement de la direction des sports, le recensement des équipements sportifs ou les campagnes de communication) ont été affectées par une norme de diminution de 4 % en LFI 2014. Cependant, les dépenses de fonctionnement les plus importantes en valeur sont liées à des engagements antérieurs et ne font pas l’objet de diminution. Il s’agit notamment du loyer d’exploitation du partenariat public-privé (PPP) pour la rénovation de l’INSEP, auquel s’ajoutent les charges financières liées au financement des ouvrages par le prestataire, et la redevance due à la Ville de Paris pour occupation du terrain. Ces dépenses « non pilotables » s’élevaient à 12,7 M€ en 2013, soit 71 % des dépenses de la catégorie 31 4 Les dépenses examinées ici correspondent à une partie des dépenses de fonctionnement du titre 3 : celles qui relèvent de la catégorie 31 « dépenses de fonctionnement autres que celles de personnel ». Ne sont pas abordées les subventions pour charges de service public (catégorie 32), c’est-à-dire les subventions versées aux opérateurs (cf.infra).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 (contre 65,3 % en 2012). Les services n’ont pas été en mesure de communiquer aux rapporteurs les données de 2014 dans les délais impartis.
 
@@ -431,7 +414,6 @@ Au sein du programme 219 – Sport, les économies réalisées en 2014 sont esse
 [^5]: 5 Quatre saisons : 2013/2014 ; 2014/2015 ; 2015/2016 ; 2016/2017.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 19 -->
 
 -à l’absence de versement de la compensation à l’ACOSS de la prise en charge des trimestres au titre de la retraite des sportifs de haut niveau6. Le nombre relativement faible de dossiers (1 087) déposés par les demandeurs la première année (2013, au titre de la campagne 2012) explique l’absence de versement en 2014, une provision de (5,7 M€7) ayant été versée en 2013.
 
@@ -456,7 +438,6 @@ Pour le programme 219 - Sport, ces dépenses se sont élevées à 14,30 M€ en 
 Ces crédits concernent en 2014 la rénovation de la zone sud de l’INSEP, réalisée sous maîtrise d’ouvrage de l’État et les opérations de modernisation des CREPS et des écoles nationales déjà engagées avant 2014. L’évolution des restes à payer – 13,95 M€ en 2015 contre 6 L'article 85 de la loi de financement de la sécurité sociale pour 2012 permet la prise en compte de périodes pendant lesquelles des personnes ont été inscrites sur la liste annuelle des sportifs de haut niveau établie par arrêté du ministre chargé des sports, pour l'ouverture du droit à pension dans le cadre du régime général, sous certaines conditions d'âge, de ressources et de nombre total de trimestres. 7 Estimation du coût de la compensation à l’ACOSS fondé pour une hypothèse de 2 000 sportifs validant en moyenne trois trimestres de cotisation. 8 2,5 M€ en CP du conseil régional de Guadeloupe dont 1,68 M€ ont été rattachés trop tardivement pour être consommés (le 15 janvier 2015).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 20,18 M€ en 2013 – s’inscrit dans la perspective d’une décentralisation programmée du patrimoine des CREPS.
 
@@ -482,7 +463,6 @@ Vingt-trois opérateurs sont rattachés au programme 2199. Deux opérateurs rel�
 [^9]: 9 L’Institut national du sport, de l’expertise et de la performance (INSEP), l’Ecole nationale des sports de montagne (ENSM), l’Ecole nationale de voile et des sports nautiques (ENVSN), 17 Centres de ressource, d’expertise et de performance sportive (CREPS), le Centre national pour le développement du sport (CNDS), le Musée national du sport (MNS) et l’Institut français du cheval et de l’équitation (IFCE), établissement du programme 154 de la mission Agriculture, pêche, alimentation, forêt et affaires rurales sous double tutelle avec le ministère chargé de l’agriculture.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 21 -->
 
 ##### 1 - L’évolution des subventions
 
@@ -513,7 +493,6 @@ Les subventions versées au titre du programme 219 - Sport sont en légère augm
 Les subventions aux opérateurs de l’État doivent être notifiées nettes de la réserve de précaution. Cette règle a été respectée pour les programmes de la mission, même si elle a fait l’objet de mesures d’assouplissement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Pour le programme 219 -  Sport, la subvention pour charges de service public étant en grande partie destinée à financer la masse salariale transférée aux opérateurs, le calcul de la mise en réserve a été dérogatoire en 2014 pour l’ensemble des opérateurs du programme (3,73 M€, plus favorable). Il faut relever que le CNDS n’est pas concerné par la mise en réserve.
 
@@ -534,7 +513,6 @@ b) L’évolution du plafond des emplois des opérateurs
 La LPFP 2012-2017 fixe aux opérateurs l’objectif d’une « maîtrise » de leurs effectifs, avec un taux moyen d’effort de 0,7 %.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 23 -->
 
 <!-- tableau id=p023-t191 pages=23 -->
 - **Titre** : Tableau n°8 : Emplois des opérateurs sous plafond
@@ -563,7 +541,6 @@ L’importance des dépenses fiscales de la mission Sport, jeunesse et vie assoc
 [^10]: 10 Cette augmentation est liée au transfert, en provenance du programme 124 - Conduite et soutien des politiques sanitaires, sociale de la jeunesse et des sports, des emplois des écoles (168 ETP) au PLF pour 2011, et des CREPS (726 ETP) et du musée national du sport (16 ETP) au PLF pour 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t221 pages=24 -->
 - **Titre** : Tableau n°9 : Evolution des dépenses fiscales
@@ -594,7 +571,6 @@ Dans son rapport de juin 2011, le comité d'évaluation des dépenses fiscales e
 Depuis l’exercice 2012, la Cour a recommandé de procéder à un suivi et à une évaluation des dépenses fiscales rattachées à la mission, notamment au regard de leur cohérence avec la politique publique en faveur de la vie associative, en concordance avec l’article 18 de la LPFP pour 2012-2017 qui prévoit une évaluation de l’efficience et de l’efficacité de l’ensemble des dépenses fiscales, par cinquième chaque année au cours de la programmation.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 25 -->
 
 En juin 2013, dans son rapport intitulé « Pour des aides simples et efficaces au service de la compétitivité » l'Inspection générale des finances (IGF) a passé en revue quatre dépenses fiscales rattachées à la mission dont l’une rattachée au programme 219 – Sport et les trois autres rattachées au programme 163 – Jeunesse et vie associative. S’agissant des trois dispositifs d’exonération fiscale des dons aux organismes sans but lucratif, dont le rapport a relevé que les bénéficiaires étaient nombreux11, il a été estimé qu’ils étaient de nature à générer des effets d’aubaine et que leur efficacité n’est pas démontrée. Le rapport a préconisé d’aligner les trois dispositifs sur un taux de 60 % dans un souci de simplification et pour prendre en compte l’effet peu incitatif de ces mesures, estimant que l’économie budgétaire serait de 112 M€. Cependant, la Cour a relevé lors de l’examen de l’exécution budgétaire 2013 que ces propositions n’avaient pas conduit à modifier les dépenses fiscales rattachées à la mission.
 
@@ -605,7 +581,6 @@ Le ministère a également fait référence, s’agissant des dépenses fiscales
 [^11]: 11 5,36 millions au titre de l’IR et 25 130 au titre de l’IS, pour un coût total de 2 186 M€ en 2013 (1 300 M€ pour l’IR, 800 M€ pour l’IS et 86 M€ pour l’ISF). 12 La direction de la législation fiscale a précisé que « les évaluations transmises lors du cycle 2014 des conférences fiscales à la DLF, à la demande de celle-ci, par les responsables de la mission Sport, jeunesse et vie associative se sont révélées très lacunaires et aucune proposition de suppression ou de recentrage du dispositif fiscal n’a été proposée par ces derniers ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Enfin, un rapport de décembre 2013 de parlementaires en mission auprès du Premier ministre, intitulé « Impact de la mise en œuvre du crédit d’impôt compétitivité emploi (CICE) sur la fiscalité du secteur privé non lucratif » a été mentionné.
 
@@ -624,7 +599,6 @@ Il n’y a pas eu de report de charges de l’exercice 2014 sur 2015 ; le montan
 Seuls deux rétablissements de crédits, sans lien avec les investissements d’avenir, ont été réalisés : l’un, de 16 744 € avec le ministère de la culture, s’agissant de la participation commune à l’étude sur les contenus des retransmissions sportives à la télévision ; le titre de perception a été comptabilisé en diminution de charges sur l’activité « pratiques sportive pour tous ». L’autre, de 18 204 € concernant un trop versé à la Fédération française de course landaise ; le titre de perception a été comptabilisé en diminution de charge sur l’activité « fédérations sportives : sport pour tous ».
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 27 -->
 
 S’agissant du fonds de concours versé par le centre national pour le développement du sport (CNDS) à l’Etat pour le financement d’une partie des conventions d’objectifs signées par le ministère, cette pratique, pourtant dénoncée par la Cour depuis l’exercice 2011, est toujours en cours. Son montant, inchangé depuis 2012, s’est élevé en 2014 à 19,5 M€, et le conseil d’administration du CNDS a reconduit pour 2015 ce fonds pour un montant identique.
 
@@ -641,7 +615,6 @@ Les reports de charges de 2014 sur 2015 s’élèvent à 781 648 euros (reports 
 [^13]: 13 Ces recettes fiscales sont d’une part, un prélèvement sur les sommes misées sur les jeux exploités par la Française des jeux, et d’autre part, le produit de la contribution sur la cession des droits de diffusion télévisée de manifestations ou de compétitions sportives.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 En 2014, un rétablissement de crédits d’1 M€ en provenance du fonds d’expérimentation de la jeunesse (FEJ) a été réalisé. En application d’une décision du comité interministériel de la jeunesse (CIJ), ce montant a été transféré au ministère en charge de l’outre-mer (programme 123) pour doubler les moyens du fonds d'échanges à but éducatif, culturel ou sportif (FEBECS). Le ministère a précisé que cette opération n’avait pas de lien avec les investissements d’avenir.
 
@@ -662,7 +635,6 @@ Ces évolutions entrainent des modifications substantielles dans l’organisatio
 [^14]: 14 Depuis la mise en œuvre de la LOLF, le nombre d’objectifs du programme sport a été le suivant : 8 en 2006, 6 en 2007, 7 en 2008, 8 en 2009 et 6 de 2010 à 2013.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 29 -->
 
 La Cour ayant observé en 2013 dans son rapport public thématique « Sport pour tous et sport de haut niveau, pour une réorientation de l’action de l’Etat », que l’indicateur 1.1 ne mesurait qu’imparfaitement la pratique sportive au sein des fédérations, l’indicateur 1.1.3 « taux de licences des jeunes de moins de 20 ans » a été remplacé par le « taux de licences des jeunes de 14 à 20 ans ». De plus, la proportion de licences attribuées à des personnes en situation de handicap ne faisant pas partie des indicateurs du PAP, un sous-indicateur « nombre de clubs garantissant l’accueil de personnes en situation de handicap » a été intégré au PAP 2015.
 
@@ -677,7 +649,6 @@ Depuis 2013, la montée en charge du service civique, devenu le dispositif majeu
 Au titre des changements intervenus en 2014 à propos de l’objectif n° 1 « Favoriser l’engagement des jeunes en service civique », un seul indicateur du PAP 2013 a été conservé pour le service civique, les autres étant davantage des indicateurs de gestion que de performance. Parallèlement, des indicateurs, difficilement mesurables des objectifs n° 2 relatif à la vie associative, et n° 3 sur les accueils de mineurs, comme « Qualité de service rendu pour l’information relative à la vie associative » ou de pure gestion ont disparu en 2014. Enfin, l’objectif n° 4 portant sur les expérimentations des politiques de jeunesse innovantes a disparu, le fonds d’expérimentation pour la jeunesse (FONJEP) ne faisant plus fait l’objet d’abondements budgétaires depuis 2013.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 c) Les objectifs et indicateurs du programme 411 – Projets innovants
 
@@ -696,7 +667,6 @@ Pour le programme 219 - Sport, le ministère a indiqué que les dotations obtenu
 S’agissant du CNDS, une nouvelle clé de répartition des crédits de la part territoriale a été mise en œuvre en 2014 avec un effet correcteur entre les régions visant à allouer davantage de crédits là où les freins à la pratique sportive sont  constatés ou potentiels ;
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 31 -->
 
 Enfin, s’agissant des opérateurs, les moyens octroyés sont ajustés au vu des engagements pris dans le cadre des contrats de performance. Les résultats des indicateurs ne constituent qu’un élément d’appréciation parmi d’autres. Le pilotage par la performance des opérateurs s’appuie également sur la généralisation d’un dialogue de gestion avec chacun d’entre eux.
 
@@ -711,7 +681,6 @@ Pour le programme 219 - Sport, la collecte des données nécessaires au volet pe
 Pour le programme 163 – Jeunesse et vie associative, le bureau des affaires administratives et financières de la DJEPVA est en charge de la synthèse rédactionnelle du RAP, en lien avec les bureaux métiers de la direction. Il n’existe pas de difficultés majeures pour rédiger ce document, selon le responsable de programme, et les modifications apportées par la direction du budget demeurent relativement rares dans la mesure où ce document présente un diagnostic de l’exercice écoulé.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### C - La soutenabilité budgétaire
 
@@ -726,7 +695,6 @@ En 2014, le coût du dispositif (indemnisation des volontaires et des structures
 Dans le cadre du projet de loi de finances pour 2015, l’Assemblée nationale a voté en novembre 2014 une rallonge budgétaire portant à 148 M€ (contre 125 M€ prévus au projet de loi de finances pour 2015) la subvention versée à l’ASC. En tenant compte également d’un cofinancement communautaire de 18 M€ dans le cadre de l’Initiative pour l’emploi des jeunes (IEJ), et de diverses autres ressources (telles qu’un cofinancement issu du secteur privé et de collectivités, à hauteur de 5 M€), la ressource totale pour financer le service civique en 2015 (hors frais de fonctionnement de l’ASC) devrait s’élever à 170 M€, ce qui permettrait, selon le ministère, que le nombre de jeunes présents dans le dispositif en 2015 atteigne 45 000 (contre 34 000 en 2014).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 33 -->
 
 Cependant, en janvier 2015, le Président de la République a décidé d’ouvrir davantage le service civique en fixant le nouvel objectif de « 150 000 à 170 000 dès que possible », soit, dans un premier temps, 70 000 pour 2015 selon le ministère chargé de la jeunesse, ce qui signifie que l’objectif initial progresse de 55 %. Fin février 2015, la question du financement de cette évolution n’avait pas encore trouvé de réponse.
 
@@ -741,7 +709,6 @@ L’Etat concédant verse au Consortium du Stade de France (CSDF) une indemnité
 [^15]: 15 Actuellement, les organismes d’accueil doivent verser une prestation nécessaire à la subsistance, l’équipement, l’hébergement ou au transport du jeune engagé. Elle peut être servie en nature, au travers notamment de l’allocation de titre-repas, ou en espèces. Le montant minimal mensuel de cette prestation est fixé à 106,31 € en application de l’article R.121-25 du code du service national. Toutefois, cette charge est compensée par l’attribution à ces organismes d’accueil d’une indemnité de 100 € par jeune et par mois.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 En septembre 2013 un avenant n° 4 au contrat de concession a été conclu entre l’Etat et le Consortium Stade de France au terme duquel le versement de l’indemnité compensatrice au concessionnaire était supprimé pour la période 2013-2016 et au-delà de cette période, tant qu’il existera entre le concessionnaire et la fédération française de football (FFF) d’une part et la fédération française de rugby (FFR) d’autre part des accords économiquement comparables à celui conclu le 3 septembre 2010 avec la FFF et à celui entré en vigueur le 1er juillet 2013 s’agissant de la FFR. Cet avenant a permis de mettre fin aux charges financières pesant sur l’Etat du fait de l’IACR jusqu’en 2016, ce qui conduit à une économie de l’ordre de 16 M€ par an soit 48 M€ sur la période 2014-2016.
 
@@ -752,7 +719,6 @@ Selon un rapport récent16, communiqué à la Cour par la Direction des sports, 
 [^16]: 16 Mission d’appui relative à l’analyse du projet de grand stade de la Fédération française de rugby, janvier 2014.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 35 -->
 
 ##### 3 - Les investissements à l’INSEP : de nombreux avenants aux incidences financières variables
 
@@ -763,7 +729,6 @@ En 2013, le loyer versé a été porté à 13 M€ TTC pour tenir compte de l’
 Lors de l’examen de l’exécution budgétaire 2013, la Cour avait relevé que, depuis l’entrée en vigueur du PPP, 10 avenants avaient déjà été signés, un 11ème était en cours finalisation avec le partenaire et deux étaient en projet. Ces avenants n’ont pas obligatoirement d’incidence financière lourde. Cependant, compte tenu de la rédaction initiale du contrat, les modifications ponctuelles demandées par l’Etat nécessitent 17 40 % GTM Construction, 60 % BEIL-Barclays European Infrastructure Limited.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 d’avoir recours à des avenants systématiques, ce qui est une procédure particulièrement lourde. Une réflexion devrait être engagée pour donner plus de souplesse à la relation contractuelle entre l’Etat et son partenaire privé.
 
@@ -782,7 +747,6 @@ Le CNDS ne reçoit pas de subvention pour charges de service public de la missio
 En février 2015, le montant estimé des recettes en 2014 s'établissait à 272,5 M€ (dont 200,3 M€ pour la française des jeux, 31 M€ pour les paris sportifs et 40,9 M€ de contributions de droits télévisuels), alors que les dépenses s'élevaient à 236,5 M€ en AE et 307,5 M€ en CP, soit un résultat négatif de 35 M€. En 2013, le résultat était positif de 6,1 M€, mais il s’expliquait par le report, en 2014, du versement de 34 M€ de subventions d’équipement au titre de l’Euro 2016, le CNDS ayant attendu que la Commission européenne autorise le 18 décembre 2013 les aides françaises à la construction et à la rénovation de stades en prévision de l’Euro 2016. Ce report de charge pèse donc sur l’équilibre financier du CNDS en 2014.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 37 -->
 
 L’établissement a adopté en novembre 2012 un plan pluriannuel d’économies afin d’assurer son équilibre financier. Dans sa version de novembre 2014, le plan prévoit une baisse des dépenses de 16 % en 2015, puis de 7 % en 2016, ce qui, compte tenu de la baisse attendue des recettes d’environ 11 % sur la période 2014-2016 devrait permettre de retrouver un résultat positif dès l’exercice 2015 (2,8 M€, puis 4,9 M€ en 2016).
 
@@ -795,7 +759,6 @@ Le ministère chargé des sports est créditeur vis-à-vis de l’ACOSS au titre
 Or le coût de cette mesure n’a pas été évaluée de façon suffisamment précise : le nombre de sportifs susceptibles d’être concernés a été estimé entre 2 000 et 4 600 ; le coût a été calculé entre 6,4 M€ et 9 M€. Cette évaluation a donné lieu à un premier versement à l’ACOSS de 5,73 M€ en 2013, ce qui s’est révélé par la suite « largement surestimé », selon le responsable du programme : le coût réel pour cet exercice a finalement été liquidé à hauteur d’1,7 M€. Celui pour l’exercice 2014 n’a pas encore fait l’objet d’une liquidation, mais il devrait être moindre, selon la direction des sports. En tout état de cause, aucun versement complémentaire n’a été effectué en faveur de l’ACOSS.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 b) Programme 163 – Jeunesse et vie associative
 
@@ -814,7 +777,6 @@ Cette recommandation est formulée chaque année par la Cour dans le cadre de la
 Bien que sa mise en œuvre ait été modifiée pour répondre aux préoccupations de la Cour, puisque le directeur général du CNDS contresigne désormais les conventions d’objectifs entre l’Etat et les fédérations, ce fonds de concours est maintenu. Le ministère ne donne pas droit à la recommandation. Il souligne que la suppression du fonds de concours ne pourrait être compensée par une hausse à due concurrence du plafond du programme sport, mais qu’elle conduirait à diminuer de 20 % les crédits alloués aux fédérations sportives.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 39 -->
 
 Recommandation n° 2 : Poursuivre l’évaluation des dépenses fiscales rattachées à la mission, notamment au regard de leur cohérence avec la politique publique en faveur de la vie associative, et tirer les conséquences des évaluations déjà réalisées.
 
@@ -835,7 +797,6 @@ La Cour formule cinq recommandations au titre de l’exercice 2014 :
 1) Mettre fin au recours au CNDS par la voie du fonds de concours ou à défaut le réduire à due concurrence de la réduction des subventions de l’Etat aux fédérations sportives (recommandation réitérée).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Au titre de la performance :
 

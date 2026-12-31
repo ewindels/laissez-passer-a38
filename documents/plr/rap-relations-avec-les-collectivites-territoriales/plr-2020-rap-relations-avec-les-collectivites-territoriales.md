@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -132,7 +131,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -173,7 +171,6 @@ Enfin, l’État assume une mission d’aide aux collectivités confrontées à 
 L'objectif de contribution de la dotation de soutien à l’investissement local (part classique et abondement exceptionnel) au "Grand Plan d’investissement" a été largement atteint en 2020. Au total, 200 M€ devaient être fléchés vers deux axes du GPI concernés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 9 -->
 
 La DSIL finance deux initiatives du Grand plan d’investissement (GPI) : la réduction de l’empreinte énergétique des bâtiments publics et le développement de transports durables.
 
@@ -210,7 +207,6 @@ En 2020, la proportion de projets subventionnés par la DETR ayant bénéficié 
 Ce chiffre (provisoire) de 43,45% est en hausse, par rapport à l’année précédente (37,73% en 2019, 44,89 % en 2018, 49,92 % en 2017, 50,17 % en 2016 et 51,34 % en 2015), même s’il n’atteint pas encore le niveau cible (55 %). Cette évolution traduit la volonté des préfets de département de concentrer leur soutien sur un nombre plus réduit de projets tout en subventionnant des projets de moins grande ampleur que ceux qui font l'objet du soutien de la dotation de soutien à l'investissement local (DSIL), attribuée par les préfets de région. Il convient d'indiquer que les préfets de département agissent, dans l'attribution de la DETR, dans le cadre des orientations définies par les commissions départementales composées de maires et de présidents d'EPCI éligibles à la DETR ainsi que de parlementaires (quatre au maximum). Ces commissions fixent les catégories d'opérations prioritaires, les taux de subvention minimaux et maximaux applicables à chacune de ces catégories et formulent un avis sur tous les projets de subvention supérieurs à 100 000 €.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIF 2 : Assurer la péréquation des ressources entre collectivités
 
@@ -261,7 +257,6 @@ Le sous-indicateur relatif à la péréquation horizontale départementale corre
 L’introduction d’un sous-indicateur relatif à la péréquation horizontale régionale s’explique par la création en LFI 2013 d’un fonds national de péréquation des ressources des régions et de la collectivité territoriale de Corse. Dans la mesure où il n’est pas calculé de potentiel financier pour les régions, ce sous-indicateur est calculé par rapport aux ressources post taxe professionnelle des régions (CVAE, IFER, FNGIR), qui constituent l’assiette du fonds.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 11 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -280,7 +275,6 @@ S’agissant de la péréquation horizontale (indicateur 2.2), elle correspond, 
 Au niveau départemental, la péréquation horizontale correspond au rapport entre le montant versé au titre du fonds de péréquation des droits de mutation à titre onéreux (DMTO), du fonds CVAE et du FSDRIF et la somme des potentiels financiers des départements. L’indicateur traduit un renforcement sensible de la péréquation verticale en 2020, lié à la réforme du fonds DMTO (qui renforce la péréquation entre les départements) mais également à la décision du comité des finances locales d’abonder les sommes mises en répartition en 2020 de 120 M€ qui avaient été mis en réserve en 2018.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -314,7 +308,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Relations avec les collectivités territoriales Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -350,7 +343,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -390,7 +382,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -424,7 +415,6 @@ Ainsi, le programme 119 poursuit deux objectifs principaux : d’une part, acco
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -463,7 +453,6 @@ Source des données : préfectures
 Explications sur la construction de l’indicateur  : il s'agit du pourcentage que représente le volume des subventions accordées à des projets concourant à la transition écologique sur le volume total des engagements notifiés au titre de la DSIL et de la DETR.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet
 
@@ -518,7 +507,6 @@ Source des données  : préfectures
 Explications sur la construction de l’indicateur : Les données de l’indicateur sont établies à partir d’une comptabilisation du montant annuel de l’investissement total des projets subventionnés au titre de la DPV, par l’ensemble des préfets, et du montant annuel total des subventions accordés par ceux-ci. Le premier chiffre est divisé par le second pour obtenir l’effet de levier annuel de la dotation.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 19 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -537,7 +525,6 @@ Concernant la DSIL, la part des projets fléchée vers les projets à caractère
 Sur la DETR, la catégorie de recensement « environnement » donne une part de 15,57 %. Les données n’étant pas entièrement fiabilisées, ce chiffre est susceptible d’évoluer lorsque les résultats définitifs seront connus. Il s’agit toutefois d’une mesure relativement restrictive des projets concourant à la transition écologique, des projets contribuant à la transition écologique pouvant en effet être rattachés à plusieurs catégories de remontées des projets.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L’indicateur 1.3 porte sur le délai séparant la décision de subvention de la fin de réalisation du projet subventionné au titre de la DETR. En 2020, il est de 16,94 mois contre 18,2 mois en 2019.
 
@@ -550,7 +537,6 @@ L’indicateur 1.4 mesure l’effet de levier de la DSIL, qui correspond au rapp
 L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rapport entre le coût total des opérations subventionnées et le montant total des subventions attribuées. Il atteint 2,90 en 2020, ce qui s’approche donc de la cible établie lors du PAP 2020 pour ce nouvel indicateur, correspondant à la réalisation 2018. La légère baisse de l'effet de levier de la DPV peut être liée au contexte sanitaire qui ralentit les investissements. Cela peut également traduire une volonté des préfets de légèrement augmenter les taux de subvention accordés, dans une logique de relance de l’économie.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 21 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -613,7 +599,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -637,7 +622,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 23 -->
 
 <!-- tableau id=p023-t178 pages=23 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -678,7 +662,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -710,7 +693,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -759,7 +741,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 La dotation « Natura 2000 », créée en LFI 2019, s’est transformée en LFI 2020 en « dotation de soutien aux communes pour la protection de la biodiversité ». L’amendement n°II-696, adopté par le Sénat en première lecture, abonde de 5 M€ supplémentaires cette dotation. Son montant total atteint donc, pour 2020, 10 M€ en AE = CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’amendement  n°II-757, adopté en première lecture au Sénat, a créé la dotation « protection fonctionnelle » pour un montant de 3M€ en AE = CP. Cette dotation assure, pour les communes de moins de 3 500 habitants et selon un barème fixé par décret, la compensation de l’obligation de souscrire une assurance destinée à couvrir les coûts engendrés par l'octroi de la protection fonctionnelle, prévue par la loi « engagement et proximité ».
 
@@ -798,7 +779,6 @@ Concernant le BOP n°2 :
 - 87 124 € en CP sur la DGD des départements, ciblée sur la Charente Maritime notamment du fait de la publication tardive du décret de transfert en gestion 2019 (JO du 6 décembre).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 - Aux crédits d’investissement du BOP n° 1 délégués aux préfectures mais qui n’ont pas pu être consommés en raison de contingences liées au traitement des dossiers par les plateformes Chorus au niveau local, notamment lors de la toute fin de gestion. Cela représente :
 
@@ -832,7 +812,6 @@ Au total, les crédits ouverts sur le programme 119 se sont élevés à 4 848 M�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, la réserve de précaution initiale sur le programme 119 s’élevait à 135,5 M€ en AE et 125,5 M€ en CP. Elle a été calculée sur le fondement d’un taux de 4 %, contre 3 % en 2019, appliqué sur une assiette excluant les crédits de la DSIL fléchés vers le « Grand Plan d’Investissement » (GPI), conformément à la circulaire du Premier ministre du 3 janvier 2018 :
 
@@ -853,7 +832,6 @@ Par ailleurs, pour répondre aux besoins des préfectures en CP sur les dotation
 Aucun mouvement de fongibilité n’a été effectué entre les BOP.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -890,7 +868,6 @@ Aucun mouvement de fongibilité n’a été effectué entre les BOP.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dispositifs concernés par les restes à payer au 31 décembre 2020 sont la dotation d’équipement des territoires ruraux (DETR), la dotation politique de la ville (DPV), la dotation de soutien à l'investissement local (DSIL), la part projets de la dotation de soutien à l'investissement des départements (DSID) ainsi que la DSIL exceptionnelle créée en cours de gestion 2020. Les AE engagées au titre de ces dotations pluriannuelles d’investissement génèrent des CP sur plusieurs années.
 
@@ -909,7 +886,6 @@ La DPV est passée de 100 M€ en 2014-2016 à 150 M€ en 2017, 2018, 2019 et 2
 Les estimations des CP 2021 sur les engagements non couverts au 31 décembre 2020 (1 692,7 M€, soit +262,1 M€ par rapport à 2019) sont aussi influencées par ces récentes augmentations d'AE concernant les dotations d'investissement pluriannuelles du programme 119.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -950,7 +926,6 @@ Au titre de l’action n° 1 « soutien aux projets des communes et groupements
 En ce qui concerne les AE, un certain nombre de minorations d’engagements juridiques des exercices antérieurs ont été opérés. Il s‘élèvent à 93 M€ et s’expliquent, par exemple, par l’abandon ou la diminution du coût final de certains projets, ou leur abandon. Ces minorations expliquent que la consommation apparaissent à un niveau de 1  669 M€ en AE, le niveau réel étant de 1 763 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces crédits sont répartis entre les différentes sous-actions :
 
@@ -975,7 +950,6 @@ Le reliquat de CP de DSIL disponible (64 M€) a été fongibilisé au sein du B
 Par ailleurs, comme l’an passé, la DSIL a fait partie en 2020 des vecteurs retenus pour porter les crédits du «  Grand Plan d’Investissement » (GPI), sur la base de catégories d’opérations qui rejoignent les priorités de la DSIL et qui portent sur la transition écologique (transports publics durables et rénovation thermique des bâtiments publics des collectivités locales), pour un objectif de 200 M€ en AE, soit 33 % des AE de la DSIL. Des CP (estimés à 129,1 M€ en début de gestion) sont également nécessaires pour couvrir les besoins des opérations 2018, 2019 et 2020. Le bilan 2019 de la DSIL, consolidé en cours d’année 2020, contient des informations sur la contribution de la DSIL au GPI. Il est publié sur le site du MCTRCT à l’adresse suivante : https://www.cohesion-territoires.gouv.fr/dotations-dinvestissement-consultez-la-carte-des-projets-soutenus-partout-en-france-en-2019. Les remontées d’informations relatives à l’année 2020 permettront, au cours de l’année 2021, de réaliser ce même type de bilan. S’agissant des chiffres 2020, les données indiquées supra sont incomplètes en ce qu’elles ne reflètent pas la contribution de la DSIL exceptionnelle (qui ne fait pas partie de l’action 1) à l’atteinte de ces objectifs. Pour une vision plus complète sur la contribution du programme 119 cf. le bilan de la mission.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 ### 4. Les dotations particulières du BOP n° 1 et de l’action n° 1 en AE = CP
 
@@ -996,7 +970,6 @@ La dotation forfaitaire relative à la délivrance des titres sécurisés (DTS) 
 Sur les 0,5 M€ ouverts en LFI 2020 pour les indemnités de régie de police municipale (IRPM), 0,207 M€ ont été délégués aux préfectures et la consommation a été de 0,2 M€. Cinq départements n’ont pas engagé leurs crédits pour un reliquat total de 7 511 € qui ont été obtenus en reports 2020 sur 2021. Les crédits non délégués ont permis d’abonder la ligne portant le remboursement de l’achat de masques.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1039,7 +1012,6 @@ La réserve de précaution incluant le BOP n°2 des DGD dans son périmètre, le
 S’agissant des autres sous-actions de l’action n° 2, la quasi-totalité des crédits ouverts en 2020 a été consommée au 31 décembre 2020. Toutefois, 1,3 M€ en AE et en CP du concours « documents d’urbanisme » sont restés sans emploi en 2020 en raison du report de procédures d’élaboration de documents d’urbanisme sur 2021 du fait du retard des élections municipales et du contexte sanitaire. Ils ont été obtenus en report sur l’exercice 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 35 -->
 
 ### ACTION
 
@@ -1072,7 +1044,6 @@ Diminués de la réserve de précaution, les crédits disponibles pour la part p
 Le fonds de stabilisation des départements est un dispositif de péréquation verticale de soutien aux départements de métropole et d'outre-mer connaissant une situation financière dégradée au regard des charges induites par le financement des allocations individuelles de solidarité (RSA, APA, PCH). L’article 261 de la loi de finances initiale pour 2019, tel que modifié par la loi de finances pour 2020, prévoyait une enveloppe de 115 M€ pour le fonds de stabilisation des départements sur l’exercice 2020. La loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 (LFR IV) a ouvert 200 millions d’euros en AE = CP pour le fonds de stabilisation des départements. Conformément à l’accord de méthode du 14 décembre 2020 entre l’État et les départements, 115 M€ ont été délégués en AE = CP et consommés et les 85 M€ restants ont été demandés en reports sur 2021 (le montant du fonds de stabilisation atteindra 200 M€ en 2021).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1121,7 +1092,6 @@ La consommation des crédits de ces DGD a été intégrale en AE et en CP.
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 37 -->
 
 L’action n° 5 regroupe les crédits affectés :
 
@@ -1171,7 +1141,6 @@ La consommation des crédits de la DGD des régions a été de 100 % en AE = CP.
 Les crédits en AE = CP ont été consommés en quasi-totalité au 31 décembre 2020 pour les DGD concours particuliers. Les crédits concernant la DGD « domaine public fluvial » non consommés en 2020 pour des raisons techniques, soit 30 490€ en AE = CP, ont été obtenus en report sur 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1207,7 +1176,6 @@ La LFR IV a ouvert 60 M€ en AE supplémentaires et 40 M€ en CP pour le rembo
 Au 31 décembre 2020, 134,4 M€ ont été délégués en AE = CP, 134,2 M€ en AE ont été engagées et 129,1 M€ en CP. Le dégel ainsi que l’ouverture de crédits ont été tardifs. Le remboursement des masques impliquant de nombreuses opérations à effectuer dans des délais contraints, plusieurs erreurs ont été relevées et ont engendré des reports de charges sur 2021. Le montant de crédits non engagé et non consommé a été intégralement obtenu en reports.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 39 -->
 
 ### ACTION
 
@@ -1240,7 +1208,6 @@ Afin de tenir compte du caractère pluriannuel de ces crédits, une première d�
 Aucun CP n’ayant été ouvert en 2020 au titre de la part exceptionnelle de DSIL, les avances versées aux collectivités ont été financées par fongibilité avec les crédits prévus au titre de la DSIL « classique », à hauteur de 9,5 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1278,7 +1245,6 @@ Aucun CP n’ayant été ouvert en 2020 au titre de la part exceptionnelle de DS
 ## CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1305,7 +1271,6 @@ Le programme 122 «Concours spécifiques et administration» est doté d’un un
 INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1336,7 +1301,6 @@ Une nouvelle procédure d'instruction des dossiers avait été mise en place au 
 L’année 2020 a été marquée par un dépassement des prévisions de la cible (6 mois) inscrite au PAP 2020. Cette situation s’explique par deux éléments : d’une part, un nombre important de dossiers présentant des dégâts supérieurs à 1 M €, pour lesquels la procédure d’instruction est plus longue car nécessite l’intervention d’une mission du CGEDD ou d’une mission interministérielle (lorsque le montant des dégâts est supérieur à 6M€) ; d’autre part le contexte particulier de la crise sanitaire qui a pu ralentir le déroulement des missions d’inspection nécessaires à l’évaluation du montant des dégâts éligibles. Toutefois, l’indicateur marque une amélioration par rapport à la réalisation 2019 et, si l'on exclut deux dossiers concernant des intempéries de 2018 les 21 autres délégations réalisées l'ont été dans un délai de 8,50 mois en moyenne. Ces délais d’instruction et de versement ne sont pas incompatibles avec le versement, en amont de la décision finale d’attribution, d’avances au titre de la dotation si la situation des collectivités concernées le justifie.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1379,7 +1343,6 @@ L’année 2020 a été marquée par un dépassement des prévisions de la cible
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 45 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1414,7 +1377,6 @@ L’année 2020 a été marquée par un dépassement des prévisions de la cible
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p046-t226 pages=46 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1457,7 +1419,6 @@ L’année 2020 a été marquée par un dépassement des prévisions de la cible
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 47 -->
 
 <!-- tableau id=p047-t164 pages=47 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1495,7 +1456,6 @@ L’année 2020 a été marquée par un dépassement des prévisions de la cible
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1528,7 +1488,6 @@ Ce taux de consommation peut notamment s’expliquer par la nature même de la D
 Par ailleurs, la mise en place du dispositif de compensation par l’État des frais de garde des élus locaux a eu lieu au début de l’année 2021 : les crédits nécessaires aux remboursements à effectuer au titre de l’année 2020 font donc l’objet d’un report de crédits et seront consommés en 2021.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 49 -->
 
 <!-- tableau id=p049-t136 pages=49 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1565,7 +1524,6 @@ Les crédits reportés se décomposent de la manière suivante :
 - Le reliquat des demandes de report à hauteur de 13 654 491 € en AE et 10 367 608,91 € en CP correspondant à des besoins certains sur la dotation « catastrophes naturelles ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 51 133,39 € en AE 68 881,26 € en CP correspondant aux reliquats des crédits de fonctionnement du comité des finances locales et de deux autres instances de dialogue avec les élus locaux (Conseil national d’évaluation des normes ou CNEN et commission consultative sur l’évaluation des charges ou CCEC), qui n’avaient pas été utilisés en 2019 et qui étaient nécessaires pour permettre le fonctionnement de ces instances en 2020.
 
@@ -1597,7 +1555,6 @@ Les crédits ouverts pour le financement des dépenses de fonctionnement du comi
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 51 -->
 
 En 2020, la réserve de précaution initiale s'est élevée à 57,7 M€ en AE et 8,1 M€ en CP, soit 24 % du montant des crédits ouverts en LFI en AE (mise en réserve intégrale du fonds d’urgence pour les départements, conformément au document de répartition initiale des crédits et des emplois visé pour l’année 2020, et application du taux de 4 % pour les autres lignes) et 4 % du montant des crédits ouverts en LFI en CP. Ces crédits ont fait l’objet d’un dégel intégral en fin de gestion via le tamponné n°27 du 16 novembre 2020, pour amorcer le financement, en 2020 et en 2021, des travaux de réparation des dégâts exceptionnels causés par la tempête Alex dans les Alpes-Maritimes au titre de la DSEC et pour tirer les conséquences du caractère légalement garanti des mécanismes de compensation d’une grande partie des crédits du BOP SEC.
 
@@ -1612,7 +1569,6 @@ Les principaux mouvements de fongibilité internes sont présentés comme suit :
 - 23 000 € en AE=CP ont été déplacés du BOP3 vers le BOP1 pour la mission opérationnelle transfrontalière (MOT).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1649,7 +1605,6 @@ Les principaux mouvements de fongibilité internes sont présentés comme suit :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 53 -->
 
 Les dispositifs comportant des restes à payer au 31 décembre 2020 sur le programme sont la dotation «  catastrophes naturelle » (DSEC) et les reliquats des travaux divers d’intérêt local (TDIL - ancienne réserve parlementaire dont les engagements passés sont en cours d’extinction).
 
@@ -1658,7 +1613,6 @@ Les restes à payer des TDIL sont établis par le bureau des cabinets du minist�
 Un important travail de fiabilisation des restes à payer de la DSEC a été réalisé en 2019 et poursuivi en 2020. Un recensement exhaustif de l’ensemble des événements pour lesquels des engagements non couverts subsistent a été réalisé auprès des préfectures, qui a donné lieu à la réalisation d’un échéancier plus robuste, encore en cours de finalisation.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1706,7 +1660,6 @@ Il est à noter qu’en AE comme en CP, le montant de crédits ouverts a été m
 La consommation effective des crédits s’est élevée à 43,2 M€ en AE. L’écart en AE correspond à des minorations d’AE au titre des exercices antérieurs qui viennent réduire artificiellement la consommation en AE de l’année.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 55 -->
 
 <!-- tableau id=p055-t145 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1748,7 +1701,6 @@ En 2020, les 129,9 M€ de crédits ouverts en AE sur la ligne "dotation de soli
 - 20 M€ en LFR IV 2020 ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Il faut ajouter à cette somme 56,1 M€ par mobilisation des crédits dégelés des autres actions du programme.
 
@@ -1793,7 +1745,6 @@ Cette sous-action, non dotée en LFI 2020, a bénéficié d’un mouvement de fo
 Doté de 50 M€ en AE en LFI 2020, le fonds d’urgence aux départements (Saint-Martin) n’a pas fait l’objet de demande au cours de la gestion 2020 et une partie des crédits obtenus en report 2019 vers 2020 à hauteur de 8,9 M€ en AE=CP a été redéployée en cours de gestion sur d’autres lignes du programme 122, dont des besoins avaient été identifiés à hauteur de 5,9 M€. Le dégel de cette ligne en AE à hauteur de 50 M€, ainsi que le reliquat des crédits reportés de 3 M€ en AE=CP sont demandés en report afin de financer les travaux de réparation dans les Alpes-Maritimes à la suite de la tempête Alex au titre de la DSEC.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 57 -->
 
 ### SUBVENTIONS POUR TRAVAUX D’INTÉRÊT LOCAL
 
@@ -1825,7 +1776,6 @@ Les crédits du BOP administration des relations avec les collectivités territo
 Les crédits d’investissement pour les applications de la DGCL ont été débasés en LFI 2020 du programme 122 vers le programme 216, à la suite de la création de la direction du numérique (DNUM) du ministère de l’intérieur au 1 er janvier 2020.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le budget de fonctionnement a bénéficié d’un report de crédits 2019 en 2020 de 200 000 € en AE=CP. Comme chaque année, un versement a été effectué au profit de la mission opérationnelle transfrontalière (MOT) pour 23 000 € en AE=CP, par mouvement de fongibilité vers le BOP aides exceptionnelles aux collectivités territoriales. La période de crise sanitaire a nécessité un transfert en gestion sortant à hauteur de 29  310 € en AE=CP vers d’autres programmes budgétaires du ministère de l’intérieur (P152, 176, 216, 354) afin de financer la dotation en masques et produits de protection sanitaire dévolus à la DGCL.
 
@@ -1858,7 +1808,6 @@ Pour la gestion 2020, les crédits informatiques relevant des dépenses d’inve
 87 457 € en AE et 87 419 € en CP ont été consommés au titre des petits équipements informatiques de la DGCL, notamment pour le déploiement du télétravail.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 59 -->
 
 ### ACTION
 
@@ -1894,7 +1843,6 @@ La quasi-totalité des crédits en AE et CP a été consommée en 2020. Cette ac
 ## RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
@@ -1915,7 +1863,6 @@ Elle a par ailleurs créé un fonds de solidarité des départements d’Île-de
 La loi de finances pour 2020 a procédé à un travail de rationalisation de la péréquation départementale assise sur les droits de mutation à titre onéreux en fusionnant les trois fonds préexistants (fonds de péréquation des DMTO, fonds de solidarité en faveur des départements, fonds de soutien interdépartemental). Cette réforme s’est aussi accompagnée d’un renforcement sensible de la péréquation à destination des départements les plus fragiles, les volumes prélevés passant en effet de 1,54 Md€ en 2019 à 1,68 Md€ en 2020.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 63 -->
 
 La loi organique relative aux lois de finances ne prévoit pas l’obligation de fixer aux prélèvements sur recettes au profit des collectivités locales des objectifs et des indicateurs dans des conditions identiques à celles qui s’appliquent aux crédits budgétaires. Ils disposent néanmoins d’un dispositif de mesure de la performance adapté à leur spécificité, reflétant la manière dont ils sont mis en œuvre par l’administration centrale ou leur capacité à atteindre les objectifs généraux assignés par le législateur. Le dispositif de mesure de la performance de ces concours a d’ailleurs été enrichi dans le projet annuel de performance pour 2021.
 
@@ -1955,7 +1902,6 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 Mode de calcul : Les dates indiquées correspondent à la date de mise en ligne du montant des dotations sur le site collectivites-locales.gouv.fr
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1994,7 +1940,6 @@ Au sein de la DGF des départements, la péréquation verticale est assurée par
 Des dispositifs de péréquation horizontale, comme le fonds de péréquation des droits de mutation à titre onéreux des départements (réformé en 2020 et qui regroupe l’ancien fonds DMTO, le fonds de solidarité des départements et le fonds de soutien interdépartemental, pour un montant total prélevé de 1 678 M€), le fonds de péréquation de la cotisation sur la valeur ajoutée des entreprises perçue par les départements (pour un montant de 64 M€), le fonds de solidarité des départements de la région d’Île-de-France (pour un montant de 60 M€) sont destinés à répartir les ressources de manière plus équitable.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 65 -->
 
 ### La péréquation entre les régions
 
@@ -2033,7 +1978,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLR 2020 -->
 
 Précisions méthodologiques
 
@@ -2062,7 +2006,6 @@ S’agissant de la péréquation horizontale (indicateur 2.2), elle correspond, 
 Au niveau départemental, la péréquation horizontale correspond au rapport entre le montant versé au titre du fonds de péréquation des droits de mutation à titre onéreux (DMTO), du fonds CVAE et du FSDRIF et la somme des potentiels financiers des départements. L’indicateur traduit un renforcement sensible de la péréquation verticale en 2020, lié à la réforme du fonds DMTO (qui renforce la péréquation entre les départements) mais également à la décision du comité des finances locales d’abonder les sommes mises en répartition en 2020 de 120 M€ qui avaient été mis en réserve en 2018.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 67 -->
 
 ### OBJECTIF 3 : RENFORCER ET ACHEVER LA COUVERTURE DU TERRITOIRE PAR L’INTERCOMMUNALITÉ
 
@@ -2091,7 +2034,6 @@ Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration
 Source des données : cet indicateur est renseigné annuellement par la DGCL
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Concours financiers de l'État aux collectivités territoriales Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLR 2020 -->
 
 ## CONCOURS FINANCIERS DE L'ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
@@ -2162,4 +2104,3 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Concours financiers de l'État aux collectivités territoriales Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLR 2020 -->

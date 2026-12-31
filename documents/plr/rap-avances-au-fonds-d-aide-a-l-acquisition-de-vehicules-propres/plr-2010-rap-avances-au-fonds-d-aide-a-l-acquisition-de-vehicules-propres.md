@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -95,7 +94,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -106,7 +104,6 @@ Le compte retrace :
 - en recettes : les remboursements d’avances correspondant au produit de la taxe instituée à l’article 1011 bis du code général des impôts, déduction faite des frais d’assiette et de recouvrement et du montant des intérêts sur les avances.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -137,7 +134,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -153,7 +149,6 @@ L’écart observé entre la prévision et la réalisation des recettes du malus
 Ainsi, alors que la prévision de véhicules soumis au malus était de 15,2 % au PAP 2010, la réalisation s’est établie à 9,7 %. Cette différence de structure du marché des véhicules neufs a entraîné écart à la prévision de 27 M€ sur les recettes en 2010.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -176,7 +171,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -190,7 +184,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -208,7 +201,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 871
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 15 -->
 
 ### PROGRAMME 871
 
@@ -222,7 +214,6 @@ AVANCES AU TITRE DU PAIEMENT DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRE
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -257,7 +248,6 @@ Si le versement des aides n’a pas été compensé par les paiements des malus 
 En 2010, alors que les immatriculations de voitures particulières neuves ont baissé de 5 % en Europe par rapport à 2009, de 23,4 % en Allemagne ou encore de 9,2 % en Italie, le marché français est resté relativement stable marquant une baisse de 2,2 % des immatriculations de véhicules toutes marques par rapport à 2009; les immatriculations de véhicules neufs de marques françaises ont quant à elles progressé de 1,1 %.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres RAPPORT ANNUEL DE PERFORMANCES Programme n° 871 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -268,7 +258,6 @@ En 2010, alors que les immatriculations de voitures particulières neuves ont ba
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -303,7 +292,6 @@ En 2010, alors que les immatriculations de voitures particulières neuves ont ba
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres CRÉDITS DU PROGRAMME Programme n° 871 19 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -330,7 +318,6 @@ En 2010, alors que les immatriculations de voitures particulières neuves ont ba
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -348,7 +335,6 @@ En 2010, alors que les immatriculations de voitures particulières neuves ont ba
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres CRÉDITS DU PROGRAMME Programme n° 871 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -371,7 +357,6 @@ En 2010, alors que les immatriculations de voitures particulières neuves ont ba
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -385,7 +370,6 @@ En 2010, alors que les immatriculations de voitures particulières neuves ont ba
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 871 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -396,7 +380,6 @@ Le programme 871 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -435,7 +418,6 @@ Mode de calcul : Pour l'année 2009, le ratio indiqué correspond à la part des
 Source des données : MEEDDM /CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles pour les réalisations et MEEDDM/CGDD/SEEID pour les prévisions.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 871 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -454,7 +436,6 @@ Ceci est dû également au fait que les constructeurs eux-mêmes ont abondé, po
 L’ensemble de ces effets n’étaient pas connus lors de la préparation du PLF 2010, mais ont été intégrés dans les révisions de prévisions lors de la préparation du PLF 2011 : il convient à ce titre de remarquer la qualité des prévisions actualisées pour 2010. Néanmoins, le coût budgétaire du dispositif s’est avéré plus élevé que prévu en 2010 et le dispositif, déficitaire, a été en conséquence adapté aux évolutions du marché pour les années 2011 et 2012.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -475,7 +456,6 @@ L’ensemble de ces effets n’étaient pas connus lors de la préparation du PL
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 27 -->
 
 <!-- tableau id=p027-t184 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -513,7 +493,6 @@ L’ensemble de ces effets n’étaient pas connus lors de la préparation du PL
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -551,7 +530,6 @@ Malgré ces mesures le dispositif est à nouveau déficitaire sur l'année 2010.
 - Le niveau des ventes 2010 a été également soutenu par la multiplication des offres de la part des constructeurs, proposant parfois de multiplier par 3 ou 4 les aides d’État ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 29 -->
 
 - En raison d'un décalage temporel important entre la commande d'un véhicule et le versement du bonus au consommateur, une part significative des bonus versés en 2010, correspond à des ventes de l'année 2009. Or la baisse annoncée de la prime à la casse et des bonus au 1er janvier 2010 a eu un impact très important sur les ventes de la fin 2009. La modification des conditions d'attribution du bonus, permettant aux véhicules commandés en 2009 mais livrés avant la fin du premier trimestre 2010, a entraîné une dépense supplémentaire, non anticipée par les prévisions budgétaires pour l'année 2010 ;
 
@@ -588,7 +566,6 @@ Ainsi, en 2011, le bonus débutera donc à 110gCO2/km, le malus à 151gCO2/km. E
 # PROGRAMME 872
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 31 -->
 
 ### PROGRAMME 872
 
@@ -602,7 +579,6 @@ AVANCES AU TITRE DU PAIEMENT DE LA MAJORATION DE L’AIDE À L’ACQUISITION DE 
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -635,7 +611,6 @@ La prime à la casse a été reconduite pour 2010, avec des montants d'aide dimi
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction CRÉDITS DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -672,7 +647,6 @@ La prime à la casse a été reconduite pour 2010, avec des montants d'aide dimi
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -699,7 +673,6 @@ La prime à la casse a été reconduite pour 2010, avec des montants d'aide dimi
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction CRÉDITS DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 35 -->
 
 <!-- tableau id=p035-t236 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -717,7 +690,6 @@ La prime à la casse a été reconduite pour 2010, avec des montants d'aide dimi
 (*) y.c. FDC et ADP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -744,7 +716,6 @@ La prime à la casse a été reconduite pour 2010, avec des montants d'aide dimi
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction RAPPEL DE LA PRÉSENTATION DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 37 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -758,7 +729,6 @@ La prime à la casse a été reconduite pour 2010, avec des montants d'aide dimi
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -769,7 +739,6 @@ Le programme 872 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction OBJECTIFS ET INDICATEURS DE PERFORMANCE simultanée d’un véhicule de plus de quinze ans Programme n° 872 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -802,7 +771,6 @@ Le dispositif de bonus-malus, complété par la mesure de prime à la casse, a p
 En 2011, le dispositif de prime à la casse ne sera pas reconduit. Cela entraîne la réactivation du « super bonus » à partir de 2011.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -822,7 +790,6 @@ En 2011, le dispositif de prime à la casse ne sera pas reconduit. Cela entraîn
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 41 -->
 
 <!-- tableau id=p041-t184 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -857,7 +824,6 @@ En 2011, le dispositif de prime à la casse ne sera pas reconduit. Cela entraîn
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 

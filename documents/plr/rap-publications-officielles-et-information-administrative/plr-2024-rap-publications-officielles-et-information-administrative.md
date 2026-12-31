@@ -104,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Publications officielles et information administrative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -129,7 +128,6 @@ La DILA a mené par ailleurs une activité d’édition (éditions des Journaux 
 L’ensemble des chantiers de modernisation a été mené dans le respect des plans stratégiques successifs tout en réalisant d’importantes économies budgétaires. En 10 ans (2014-2024), la DILA a supprimé 37 % de ses emplois (-269 ETP), diminué son plafond d’emplois de 46 % (plafond d’emplois de 898 ETPT en LFI 2010 à 484 ETPT en 2024) et réduit ses dépenses de titre 2 de 10 M€. La société anonyme d’impression et de composition des Journaux officiels (SACIJO) qu’elle finance a également réduit ses emplois dans des proportions analogues (-86 emplois), permettant de réduire la dotation versée par la DILA (-18 M€). Sur la même période, des économies importantes ont été réalisées par la DILA sur ses dépenses de fonctionnement (de 54 M€ en 2014, leur montant a diminué à hauteur de 41 M€ en 2024, soit 13 M€ d’économies) tout en accroissant ses investissements (passés de de 5 M€ à 14 M€ de 2014 à 2024).
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 S’appuyant sur un schéma directeur immobilier annexé au plan stratégique, la DILA a lancé d’importants travaux de rénovation des 5e et 6e étages du site Desaix afin de regrouper ses effectifs sur le site et a réalisé les études préalables nécessaires au plan de comptage de la consommation énergétique des bâtiments afin de la réduire..
 
@@ -160,7 +158,6 @@ Mode de calcul : le nombre de visites est mesuré mensuellement et extrait d’u
 Commentaires : C’est à la fois un indicateur de performance par la progression du nombre de visites et un indicateur de qualité par le taux de satisfaction. Les dernières enquêtes de satisfaction ont été réalisées entre le 20 novembre et le 17 décembre 2024 pour le site service-public.fr et entre le 20 novembre et le 30 décembre 2024 pour le site entreprendre.service-public.fr, au moyen d’un questionnaire auto-administré en ligne sur les sites. La taille de l’échantillon des internautes (3 359 répondants pour le site service-public.fr et 2 098 pour le site entreprendre.service-public.fr), garantit une bonne représentation de la variété des profils de visiteurs.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -179,7 +176,6 @@ Le nombre de visites du site entreprendre.service-public.fr est de 46,7 millions
 En janvier 2024, la première lettre d’information hebdomadaire, conjointement réalisée par Bercy Infos Entreprises et la rédaction du site Entreprendre.service-public.fr, a été diffusée à 800 000 abonnés. C’est un moyen puissant d’informer le plus grand nombre d’entreprises sur les actualités administratives, les échéances calendaires ou les obligations légales. Cette initiative permet d’optimiser les efforts respectifs de chaque partie prenante et d’articuler efficacement la production et la diffusion des contenus sur les différents canaux mis en œuvre (sites, lettres, réseaux sociaux).
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 En termes qualitatifs, le taux global de satisfaction en 2024 est de 84,1 %, soit 7,2 points de plus qu’en 2023. Cette progression est liée à la fois au travail sur la visibilité de la plateforme, aux enrichissements des contenus et aux évolutions fonctionnelles régulières.
 
@@ -211,7 +207,6 @@ Dans le même ordre d’idée, l’ajout d’un lien « Accéder à la version c
 L’accessibilité du site a continué à progresser et atteint 88,71 %. S’agissant du sommaire électronique du Journal officiel, le nombre d’abonnés en 2024 est de 135 536. Il était prévu initialement une baisse de ce volume d’abonnés notamment en lien avec la mise à disposition d’un compte utilisateurs mais compte tenu du report de ce projet et en dépit des fonctionnalités de désabonnement offertes et des purges régulières de données, le volume d’abonnés continue à progresser (126 944 à fin 2023, soit une progression de 6,77 %).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Indicateur 1.3 : Transparence du débat public
 
@@ -237,7 +232,6 @@ Le nombre de visites sur le site vie-publique.fr en 2024 est de 29,1 millions co
 Pour répondre à ces nouvelles tendances, en plus de la lettre thématique, une amélioration de la chaîne Youtube et l’ouverture en décembre d’un compte Linkedin ont été réalisées, dont les agents publics et les acteurs locaux sont la cible. Le compte Linkedin enregistre 2 000 abonnés en 3 semaines d’existence. Ces nouveaux abonnés montrent, malgré la légère baisse de l’audience du site, une notoriété certaine du site vie-publique.fr. Dans ce cadre, un partenariat entre vie-publique.fr et Datagora, agrégateur de données clés fiables et utiles au débat public, a été initié en 2024. L’objectif est de bénéficier de la communauté de Datagora afin de développer la visibilité et la notoriété du site vie-publique.fr sur les réseaux sociaux X, Facebook, Linkedin, Instagram et TikTok pour toucher les jeunes. La fréquentation des pages consacrées aux publications de la marque La Documentation française est fortement liée à la consultation globale du site. De ce fait, elle a également connu une baisse atteignant 492 300 visites et ce malgré la mise en ligne d’une nouvelle page d’accueil au mois d’octobre ainsi qu’un accès facilité grâce à un menu déroulant qui porte le nom de la marque dès la page d’accueil du site et qui permet l’accès à chacune de nos collections. La lettre d’actualité de La Documentation française a quant à elle enregistré une progression de 46,7 %.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation budgétaire
 
@@ -275,7 +269,6 @@ Pour répondre à ces nouvelles tendances, en plus de la lettre thématique, une
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 <!-- tableau id=p015-t184 pages=15 -->
 - **Titre** : Constatation des recettes
@@ -320,7 +313,6 @@ Les recettes d’annonces légales sont composées des redevances perçues pour 
 Présenté en LFI pour 2024 à hauteur de 163,9 M€, le montant des recettes encaissées au titre de la publication des annonces légales s’élève à 190,2 M€ au 31 décembre 2024 et présente un taux d’exécution supérieur de 16 % (+26,3 M€ par rapport à la prévision initiale).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans un contexte de tension générale et une conjoncture économique fragile, les encaissements des avis d’annonces légales publiés au BODACC progressent de 13 % (soit +12,8 M€) par rapport à l’exercice 2023 et s’élèvent à 113,4 M€ (contre 100,5 M€ en 2023) pour une prévision en loi de finances initiale de 91 M€ constituant le socle sûr. L’analyse des recettes facturées permet de mettre en évidence que le nombre des avis relatifs aux dépôts de comptes sociaux des sociétés au RCS (BODACC C) et aux modifications générales (BODACC B), constituant 69 % du volume total des avis publiés, continue de progresser par rapport à l’an dernier, respectivement de 23 % et de 4 %. Le niveau particulièrement élevé des encaissements du BODACC traduit aussi un rattrapage du retard dans la publication des avis de dépôt de comptes constaté en 2023 et imputable aux difficultés de fonctionnement du Guichet unique des formalités d’entreprises (GUFE).
 
@@ -339,14 +331,12 @@ Les encaissements des recettes hors annonces 2024 s’élèvent à 4,4 M€ et s
 Estimés en LFI à hauteur de 1,9 M€, les travaux d’impression et prestations diverses reculent de 7 % (soit – 0,2 M€) par rapport à 2023 pour s’élever au 31 décembre à 2 M€. Ce montant est supérieur de 0,9 M€ (+5 %) à la prévision initiale et porte principalement sur les activités d’impression pour 1,7 M€. L’activité a été perturbée en 2024 par les restrictions de circulation prévues à proximité des sites des Jeux olympiques et paralympiques (JOP) qui ont amené à fermer l’imprimerie pendant deux semaines et à réduire son activité pendant toute la période des JOP. Les recettes encaissées générées par les activités éditoriales se chiffrent quant à elles à 0,9 M€, légèrement inférieures au montant inscrit en loi de finances initiale (1 M€).
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 Les autres produits (recettes de fonctionnement divers), qui portent sur les recettes exceptionnelles, des remboursements variés, la régie de restauration, le produit des ventes de vieux papiers et vieilles matières de l’imprimerie ou encore les droits d’auteur et de reproduction, sont très supérieurs (204 % soit +1 M€) à la prévision inscrite en loi de finances initiale de 0,5 M€ et progressent par rapport à l’exécution 2023 (+24 % soit 0,3 M€).
 
 Enfin, des recettes en capital ont été réalisées pour 0,02 M€ et concernent, dans le cadre de la rénovation du 6e étage qui intègre l’espace de restauration, la vente de matériels de cuisine aux domaines.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -380,7 +370,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -404,7 +393,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -454,7 +442,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 623 : Édition et diffusion
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -491,7 +478,6 @@ Le programme relatif aux nouveaux outils de production normative (NOPN), dont l�
 S’agissant de sa mission de transparence économique et financière, la DILA a développé une nouvelle plateforme d’intégration des annonces de marchés publics (PIAMP) en remplacement de l’application BOAMPWeb. Cette application assure depuis le 15 janvier 2024 le rôle de captation des avis transmis par les plateformes de dématérialisation en amont via des formulaires de saisie en ligne et de gestion des comptes des acheteurs publics (achat d’avis, de forfaits, suivi de la publication au BOAMP et au JOUE). Cette mise en service s’inscrit dans le cadre de l’obligation européenne – règlement (UE) 2019/1780 – de mise en œuvre des nouveaux formulaires européens « eForms ».
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 La DILA continue d’améliorer les fonctionnalités du site « service public » (SP) qui s’est imposé comme un site majeur de l’administration publique avec 675 millions de visites en 2024. Les travaux ont notamment porté sur une ouverture des données de l’annuaire des services publics par API ainsi que l’ouverture d’un compte Linkedin pour renforcer la présence sur les réseaux sociaux. La DILA est également associée à la direction interministérielle de la transformation publique (DITP) dans le programme de simplification des moments de vie et a refondu les comment faire si « je pars/je vis/je reviens » de l’étranger. Le site entreprendre.service-public.fr, site de référence pour l’information et l’orientation des entreprises dans leurs démarches administratives, créé en 2022, continue à s’enrichir : personnalisation de l’information avec l’ajout d’un filtre par statut juridique ; enrichissement des contenus sur l’environnement, les entreprises en difficultés, les professions réglementées ; lettre d’information hebdomadaire conjointe avec le SIRCOM (service de communication) de Bercy ; accès à un service de renseignement administratif personnalisé par conseillers-entreprises.service-public.fr.
 
@@ -510,7 +496,6 @@ Dans le cadre de sa mission d’ouverture des citoyens au débat public, le proj
 ##### INDICATEUR 1.3 : Améliorer la productivité et réduire l'impact environnemental
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -544,7 +529,6 @@ Dans le cadre de la contribution au développement de l’accès à la commande 
 Concernant les comptes, la suppression des comptes inactifs n’a pas entrainé une réaction importante de recréation de comptes de la part des abonnés concernés, même si le nombre de 14 531 abonnés est en progression de 8,6 % par rapport à 2023 (13 381 abonnés). Un nombre bien inférieur à la cible de 40 000 comptes fixée avant la décision de la purge des comptes inactifs.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -591,14 +575,12 @@ Mode de calcul : Il s’agit du total annuel de papier gâché divisé par la co
 Commentaires : la consommation papier comprend les feuilles et les bibines utilisées sur les imprimantes industrielles.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
 Le résultat du taux de gâche à fin décembre 2024 est de 1,6 % contre 2,3 % en 2023. Ces résultats sont à mettre en relation avec la consommation de papier qui a baissé de 12,7 % (508,3 tonnes en 2024 contre 582,5 tonnes en 2023). La cible de 4 % est dépassée. Afin d’optimiser le processus de production et contribuer à la baisse de la gâche papier, le processus de production est analysé en permanence avec les imprimeurs, dans des ateliers qualité hebdomadaires qui sont l’occasion d’analyser la gâche papier constatée et de décider d’actions à mettre en place pour la réduire.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ## Présentation des crédits
 
@@ -637,7 +619,6 @@ Le résultat du taux de gâche à fin décembre 2024 est de 1,6 % contre 2,3 % e
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -687,7 +668,6 @@ Le résultat du taux de gâche à fin décembre 2024 est de 1,6 % contre 2,3 % e
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -727,7 +707,6 @@ Le résultat du taux de gâche à fin décembre 2024 est de 1,6 % contre 2,3 % e
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -774,7 +753,6 @@ Le coût du programme, affiché dans le panorama des grands projets numériques 
 - 12 M€ de coût de fonctionnement du SI sur deux ans (renseignés à la demande de la DINUM), soit un coût d’environ 5,9 M€ par an, très proche du coût actuel de fonctionnement de la chaîne applicative permettant la production quotidienne du Journal officiel (coût là encore qui aurait perduré qu’il y ait ou non le programme NOPN).
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 Dans le tableau de coût détaillé supra, il n’a été ainsi rendu compte exhaustivement que des coûts directs d’investissement qui représentent le véritable surcoût qu’entraîne le programme. Les coûts indirects (coût des personnels) et de fonctionnement du SI seraient équivalents pour le maintien de l’actuelle chaîne régalienne avec ou sans le programme NOPN. Cependant, au-delà des dépenses légitimement imputées sur la tranche fonctionnelle NOPN depuis le lancement du programme en 2021 et retracées dans le tableau ci-dessus, il est nécessaire de contextualiser l’augmentation des dépenses prévues dans la mesure où un montant de dépenses évalué à 2,3 M€ aurait été inévitablement engagé même en l’absence de la conduite du programme NOPN afin d’assurer le maintien en condition opérationnelle des applications.
 
@@ -811,7 +789,6 @@ Le programme, placé sous la direction d’un directeur de projet, a été scind
 - Trois projets propres à chaque nouvel outil à réaliser ou rénover, à savoir : l’éditeur légistique nommé « EDILE » (brique applicative d’aide à la rédaction des textes sous un format structuré et préconsolidé), le cœur de chaîne applicative nommé « SOLON » (brique applicative de gestion du flux de travail, de suivi, de validation et de génération des déclinaisons de publication) et le référentiel unique de normes nommé
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 « RUNE » (base destinée à organiser et stocker les données, permettant une consolidation validée des textes et codes et la référence des textes du Journal officiel pour alimenter Légifrance pour diffusion).
 
@@ -834,7 +811,6 @@ S’agissant de la construction d’un nouveau référentiel ou la modernisation
 Enfin, l’année 2024 a permis d’atteindre une nouvelle étape de la transformation des organisations prévue dans le programme NOPN par le transfert des équipes de la section consolidation de la DILA au sein du centre d’appui à la production normative afin de constituer un pôle des données et de l’accompagnement assurant notamment les formations à l’application EDILE et poursuivant ses activités de consolidation des textes diffusés sur Légifrance.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 Le programme respecte les exigences en matière de sécurité des systèmes d’information, de protection des données personnelles, d’ouverture des données ainsi que des codes sources.
 
@@ -869,7 +845,6 @@ L’étude de rentabilité de la MAREVA fait état de gains sur les coûts de fo
 Ainsi les investissements directs dans le cadre du programme remplaceront des coûts récurrents permettant le fonctionnement de la chaîne, ces deux postes de dépenses étant de nature à se compenser largement. En conséquence, au-delà de cet aspect compensatoire, il n’a pas été prévu de gain lié aux seules évolutions SI (application et infrastructure).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Gains sur la charge de travail :
 
@@ -882,7 +857,6 @@ L’effet cumulé des espérances de gains directs et indirects, excluant les ga
 Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de la charge de travail au sein de l’administration, le gain réel en termes d’ETP sera difficile à contrôler.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t171 pages=35 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -918,7 +892,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le programme 623 regroupe les activités métiers de la DILA. Le montant des restes à payer (RAP) au 31 décembre 2024 s’établit à 13,2 M€ en baisse de 1,5 M€ par rapport à 2023 grâce notamment à un suivi régulier des engagements vivants. Compte tenu de la nature des prestations et de la structure des marchés publics (essentiellement à bons de commande), les dépenses du programme comportent peu d’engagements forfaitaires pluriannuels. Ceux-ci concernent principalement certaines prestations informatiques.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ### Justification par action
 
@@ -953,7 +926,6 @@ En outre, la parution du décret n° 2024-124 du 21 février 2024 a prévu une a
 Programmés en loi de finances initiale (LFI) pour 2024 à hauteur de 32 771 367 € en AE et de 29 727 516 € en CP, les crédits de l’action n° 1 ont été exécutés pour un montant total s’élevant à 27 631 702 € en AE et 28 841 521 € en CP. En AE, d’importants retraits d’EJ basculés (REJB) ont minoré l’exécution réelle de la dépense. Les REJB de l’action 1 se chiffrent en effet à 3 202 934 € portant le montant des engagements passés à 30 834 636 €. Les crédits consommés se décomposent de la manière suivante :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 - la sous-action n° 1 « Diffusion légale » dont la consommation des crédits 2024 se chiffre à hauteur de 11 267 886 € en AE et 12 516 709 € en CP pour un montant prévisionnel 2024 de 12 300 000 € en AE et 13 273 597 € en CP ;
 
@@ -980,7 +952,6 @@ Les dépenses d’hébergement applicatif du domaine de l’information légale 
 Les crédits destinés à la supervision des sites ont été exécutés à hauteur de 120 368 € en AE et CP pour une prévision initiale en AE et CP de 118 976 €.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 ###### 1. Applications de production régalienne
 
@@ -1005,7 +976,6 @@ Hébergement exploitation
 L’hébergement d’exploitation avec des crédits exécutés à hauteur de 6 888 557 € en AE et 6 146 999 € en CP contre une prévision de 6 089 089 € en AE et 6 385 719 € en CP. Cette dépense intègre l’hébergement en nuages et les activités d’intégration applicative.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 Transport de données
 
@@ -1038,7 +1008,6 @@ Les coûts 2024 afférents aux services de télécommunications individuelles, d
 Alloués à l’activité domaine RH en LFI, les AE et les CP ont été respectivement consommés pour un montant s’élevant à 521 583 € et 280 808 € contre une estimation en LFI à hauteur de 524 000 € en AE et 564 775 € en CP. Le poste de dépenses le plus important expliquant le surcoût en AE concerne le renouvellement du marché de tierce maintenance applicative (TMA) Pléiades pour 416 570 € en AE. En CP, une prévision de paiement de 0,3 M€ a été inscrite en LFI 2024 dans le cadre du déploiement d’un SIRH. La DILA ayant mis fin au marché, les paiements n’ont pas été réalisés, ce qui explique l’écart entre la prévision et l’exécution sur l’activité.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ###### 1. Domaine finances
 
@@ -1071,7 +1040,6 @@ Les dépenses d’investissements relatifs à la production régalienne et ratta
 - la poursuite des développements des « Nouveaux Outils de Production Normative » (NOPN) lancés en janvier 2021 pour un coût 2024 s’élevant à 2 754 915 € en AE et 2 524 891 € en CP et une programmation initiale de 5 000 000 € en AE et 3 100 000 € en CP. Ce projet structurant est un programme d’envergure de refonte de la chaîne de production normative qui vise à dématérialiser, sécuriser et fluidifier la production des textes normatifs sur l’ensemble de la chaîne, de leur rédaction dans les ministères et institutions (Conseil d’État, Parlement…) à leur publication au Journal officiel. Cette opération fait l’objet d’une tranche fonctionnelle affectée à hauteur de 15 M€ (une affectation supplémentaire de 5 M€ sur la TF NOPN a été effectuée en 2024 pour la poursuite du projet). La couverture en CP est assurée en programmation pluriannuelle.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 - la poursuite des évolutions continues du site Légifrance afin de proposer de nouvelles fonctionnalités aux utilisateurs pour un montant programmé de 600 000 € en AE et CP et exécuté à hauteur de 508 678 € en AE et 631 071 € en CP ;
 
@@ -1094,7 +1062,6 @@ Des économies budgétaires ont été réalisées sur les investissements prévu
 Le tableau ci-dessous retrace l’ensemble des projets programmés sur l’action sous action n° 1 de l’action n° 1 « Accès au droit et diffusion légale » ainsi que leur exécution :
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 Les investissements portés par la sous-action n° 2 « Infrastructure et sécurité informatiques » de l’action n° 1 se chiffrent pour l’année 2024 à 2 330 027 € en AE et 3 099 839 € en CP contre un montant prévisionnel, quant à lui, chiffré à hauteur de 4 518 331 € en AE et 2 470 000 € en CP ; Ils répartissent entre les deux activités budgétaires suivantes :
 
@@ -1123,7 +1090,6 @@ Les dépenses d’investissement d’informatique de soutien ont été exécuté
 Le tableau ci-dessous retrace l’ensemble des projets programmés sur la sous action n° 2 de l’action n° 1 « Accès au droit et diffusion légale » ainsi que leur exécution :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Les crédits d’intervention (titre 6)
 
@@ -1141,7 +1107,6 @@ La contribution financière de la DILA aux dépenses de fonctionnement du groupe
 L’action 2 « information administrative et vie publique » du programme 623 regroupe l’ensemble des crédits budgétaires nécessaires à la conception et au fonctionnement de services d’information multicanale des citoyens et des entreprises. Elle finance également les dépenses relatives aux activités d’éditeur public de la DILA et aux frais de diffusion d’information sur l’actualité politique, économique, sociale, nationale et européenne permettant la compréhension des grands enjeux des politiques publiques et garantissant ainsi l’accès des citoyens à la vie et au débat publics qu’ils soient sur support papier ou au format numérique.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t157 pages=45 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1175,7 +1140,6 @@ Budgétés en LFI pour un montant global de 4 848 206 € en AE et 4 971 512 €
 Ces crédits portent sur les activités budgétaires suivantes :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### 1. Applications métiers
 
@@ -1202,7 +1166,6 @@ Exécutées en 2024 pour un montant total s’élevant à 910 844 € en AE et 8
 Les crédits budgétaires destinés à couvrir les dépenses liées aux actions transverses non dédiées (urbanisation, architecture, méthode et qualité, pilotage et gestion de projet, maintenance mutualisée) ont été exécutés en AE et CP à hauteur de 137 925 € pour une enveloppe prévisionnelle allouée pour 2024 de 150 000 € en AE et en CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ###### 6. Activités diverses information administrative
 
@@ -1233,7 +1196,6 @@ Cette activité budgétaire regroupe l’ensemble des dépenses liées aux publi
 Les crédits consacrés au paiement des prestations de diffusion d’ouvrages, de la gestion externalisée des abonnements ainsi qu’aux actions promotionnelles et campagnes publicitaires menées par la DILA ont été engagés et payés respectivement à hauteur de 574 282 € en AE et 650 215 € en CP contre une prévision en LFI de 760 000 € en AE et en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### 4. Autres activités transverses
 
@@ -1260,7 +1222,6 @@ En 2024, 554 579 € en AE et 465 940 € en CP ont été consacrés au financem
 - Les investissements de l’imprimerie pour un montant de 54 966 € en AE et 16 490 € en CP, contre une estimation de 1 550 000 € en AE et 850 000 € en CP. Cette sous-exécution s’explique principalement par le report de certains projets d’investissement ainsi que par l’annulation de 7 M€ intervenue en cours de gestion sur l’ensemble de la mission.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 Le tableau ci-dessous retrace l’intégralité des investissements programmés sur l’action 2 du programme 623 :
 
@@ -1269,7 +1230,6 @@ Le tableau ci-dessous retrace l’intégralité des investissements programmés 
 # PROGRAMME 624 : Pilotage et ressources humaines
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1308,7 +1268,6 @@ Les dépenses dédiées aux fonctions support se chiffrent à 6,7 M€ en 2024 p
 Fontenoy et d’amélioration de la qualité de vie au travail. Ces travaux, qui portent sur la rénovation complète des 5e et 6e étages du bâtiment des ateliers, visent également à mettre ces étages aux normes de sécurité incendie et à améliorer les performances énergétiques du complexe immobilier de Desaix. Une tranche fonctionnelle de 6,4 M€ a été ouverte pour financer l’intégralité du projet jusqu’en 2027. Ces travaux font l’objet d’un marché forfaitaire qui a généré 5,4 M€ d’engagements. Compte tenu de la notification tardive de ce marché, intervenue fin décembre, seules des avances ont été réglées pour 0,5 M€ alors que les paiements avaient été estimés à 2 M€ en LFI.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 Par ailleurs, la DILA, très soucieuse d’assurer la maîtrise de ses crédits de fonctionnement, a mis en œuvre depuis quelques années des mesures afin de réduire les dépenses de gestion immobilière (réduction des dépenses d’énergie, travaux immobiliers sur le site de Desaix pour réduire les surfaces occupées au centre de Gouvernement de Ségur) et limiter les coûts soumis à l’inflation (modernisation des installations, diminution de la période de chauffage et plus globalement plan de sobriété énergétique).
 
@@ -1319,7 +1278,6 @@ Par ailleurs, la DILA, très soucieuse d’assurer la maîtrise de ses crédits 
 ##### INDICATEUR 1.1 : Efficience de la gestion immobilière
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1350,7 +1308,6 @@ Le résultat de l’année 2024 est conforme à la cible. Des locaux pour une su
 Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adaptés aux nouveaux usages, le programme fonctionnel prévoit la création de postes de travail supplémentaires, pour achever la relocalisation sur le site de « Desaix » d’agents travaillant actuellement sur le site de « Ségur » et in fine de restituer tous les locaux actuellement loués sur le site de « Ségur ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 ## Présentation des crédits
 
@@ -1397,7 +1354,6 @@ Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adap
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1463,7 +1419,6 @@ Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adap
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -1486,7 +1441,6 @@ Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adap
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t136 pages=58 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -1515,7 +1469,6 @@ Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adap
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ## Justification au premier euro
 
@@ -1555,7 +1508,6 @@ Les flux enregistrés en ETP (121,5 sorties et 101,7 entrées) retracent l’ens
 La trajectoire initiale, telle que définie dans la loi de finances, prévoyait pour l’année 2024 une réduction de 15 ETP dans le cadre du schéma d’emplois (SE), suivie d’une programmation prévisionnelle du SE à hauteur de -5 ETP pour l’année 2025. Ces schémas d’emplois reposaient principalement sur les départs en cessation anticipée volontaire d’activité (CAVA) des agents de droit privé de la DILA. Cependant, la décision du Conseil d’État du 6 février 2024 a eu pour conséquence d’accélérer ces départs en CAVA, en particulier pour les agents éligibles dont les départs étaient initialement prévus pour 2025. Par conséquent, les départs prévus en 2025 dans le cadre du schéma d’emplois ont été anticipés et ont eu lieu dès 2024, portant ainsi la réalisation du schéma d’emplois à -19,8 ETP pour l’année 2024, soit une augmentation par rapport à la prévision initiale de -15 ETP. En contrepartie, la programmation prévisionnelle du SE pour 2025 a été fixée à zéro.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation annualisée du plafond d’emplois pour 2024 s’élève à 456,3 ETPT (hors apprentis), contre 478,7 ETPT en 2023, soit une diminution de 22,4 ETPT (-4,7 %) par rapport à l’année précédente.
 
@@ -1596,7 +1548,6 @@ Cette consommation n’inclut pas, de même que les années précédentes, les 2
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t127 pages=61 -->
 - **Unité** : (en ETP)
@@ -1648,7 +1599,6 @@ Cette consommation n’inclut pas, de même que les années précédentes, les 2
 En 2024, le montant total des dépenses sur le titre 2 s’élève à 63,3 M€ pour une ressource disponible de 66,2 M€, soit un taux de consommation de 95,6 %.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 La rémunération d’activité se chiffre à 30,3 M€ pour une prévision en LFI de 29,9 M€.
 
@@ -1692,7 +1642,6 @@ Les prestations sociales et allocations diverses recouvrent notamment les versem
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 Le coût du plan de départ CAVA, défini par la convention du 29 août 2016 et de son avenant du 12 décembre 2019 qui prolonge le dispositif aux salariés nés jusqu’au 31 décembre 1968, atteint 5,9 M€ en 2024 pour une prévision de
 
@@ -1735,7 +1684,6 @@ Cette dépense porte sur la participation aux frais de restauration des agents d
 La DILA finance l’organisation de l’arbre de Noël des enfants des agents de la DILA et diverses prestations (bons de rentrée scolaire, bons de Noël…). En 2024, les dépenses se chiffrent à 56 130 € en AE et 33 474 € en CP pour une prévision LFI inscrite à 54 000 € en AE et en CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### Associations
 
@@ -1754,7 +1702,6 @@ Autres La DILA n’a pas contribué au fonds pour l’insertion des personnes ha
 Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emploi relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA représentent un montant de 2 953 € en AE et en CP contre une prévision LFI 2024 de 3 000 € en AE et en CP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ### Dépenses pluriannuelles
 
@@ -1790,7 +1737,6 @@ Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emplo
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 Le programme 624 regroupe les activités dites « support », les dépenses de personnel ainsi que le coût des prestations assurées par la SACI-JO.
 
@@ -1799,7 +1745,6 @@ Ce programme présente peu d’engagements pluriannuels générant des restes à
 Un reste à payer portant sur un EJ de la SACI-JO d’un montant de 61 080 €, clôturé en 2018, apparaît toujours dans les montants des restes à payer issus des restitutions du progiciel CHORUS. Le besoin de couverture en CP, en 2024, des engagements antérieurs doit donc être ramené à 9 677 677 €.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ### Justification par action
 
@@ -1838,7 +1783,6 @@ La DILA a consommé 11 010 788 € en AE et 6 651 689 € en CP au titre des dé
 L’exécution des dépenses de fonctionnement de l’action 1 du programme 624 se chiffre à 5 161 562 € en AE et 5 304 095 € en CP pour une prévision de 7 716 509 € en AE et 7 706 509 € en CP au PAP 2024. Elle se répartit en six grands postes de dépenses listés ci-après :
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### 1. Les dépenses de pilotage, gestion de la logistique et de l’immobilier
 
@@ -1867,7 +1811,6 @@ Les dépenses de pilotage, gestion de la logistique et de l’immobilier ont ét
 - les dépenses d’équipement pour l’acquisition de biens mobiliers, d’équipements divers, de badges et de matériels de cuisine pour répondre aux besoins du site de Desaix, exécutés à hauteur de 60 656 € en AE et 55 666 € en CP pour une prévision de 458 000 € en AE et CP inscrite au PAP 2024 ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 - les déplacements des personnels exécutés à hauteur de 47 855 € en AE et 46 448 € en CP pour une programmation initiale de 40 000 € en AE et CP au PAP 2024 ;
 
@@ -1898,7 +1841,6 @@ Les dépenses de pilotage et de gestion des ressources humaines ont été exécu
 - des prestations de restauration assurées sur les sites de Ségur et de Desaix, qui sont de 460 954 € en AE et 404 728 € en CP pour une programmation initiale de 540 000 € en AE et en CP au PAP 2024 :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 - les dépenses relatives au paiement des prestations fournies par le restaurant inter-entreprise (RIE) implanté sur le site de Desaix pour un montant de 89 677 € en AE et 250 245 € en CP contre une prévision de 500 000 € en AE et en CP au PAP 2024. Compte tenu du lancement d’une importante opération de travaux immobiliers à l’étage du restaurant administratif (6e étage du bâtiment des ateliers), le marché n’a pas été renouvelé. Des solutions alternatives ont été mises en œuvre : elles concernent l’adhésion au RIE Carré-Suffren et le déploiement de frigos connectés.
 
@@ -1927,7 +1869,6 @@ Les autres activités de pilotage sont notamment destinées à couvrir le paieme
 Les crédits d’investissement inscrits sur le programme 624 portent sur la mise en œuvre des projets immobiliers de rénovation de locaux du site de Desaix (travaux des 5e et 6e étages principalement). Ils représentent une dépense de 5 792 417 € en AE et 1 290 786 € en CP contre une prévision de 7 296 400 € en AE et 3 480 000 € en CP au PAP 2024. La notification tardive du marché n’a pas permis à la DILA de démarrer les travaux avant la fin d’année, seules des avances réclamées par les fournisseurs ont été réglées. Cela explique le taux d’exécution particulièrement bas en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 Ces travaux structurants visent, à travers la rénovation et la restructuration des locaux, à moderniser le complexe immobilier de la rue Desaix dans un objectif de réduction des surfaces occupées sur le site de Ségur-Fontenoy, de respect de l’environnement et qualité de vie au travail. Enfin, ces travaux amélioreront la performance énergétique des bâtiments.
 
@@ -1958,7 +1899,6 @@ Les opérations financières réalisées au niveau de la DILA portent exclusivem
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t157 pages=72 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2002,7 +1942,6 @@ L’action 4 « Convention État – Société anonyme de composition et d’imp
 - et les versements dus au titre des caisses de pensions.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 En 2024, les crédits exécutés pour les dépenses de l’action 4 sont de 27 698 276 € en AE et 27 713 234 € en CP, pour une prévision initiale de 30 000 000 € au PAP 2024. Une économie supplémentaire de 1,5 M€ a été réalisée au titre des dépenses dédiées à la SACIJO, après le décret d’annulation en date du 21 février 2024 impactant à hauteur de 3,3 M€ le programme 624. Cette exécution inférieure à la prévision initiale trouve également son explication par la mise en œuvre de plans successifs de réduction des effectifs (CRAMSIPS et « 3M »). Les dépenses de l’action 4 du programme 624, sont budgétées en AE = CP. Un retard sur le paiement de la TVA, rectifié début 2025, explique l’écart de 41 € constaté au 31 décembre 2024. L’action 4 a par ailleurs fait l’objet d’un rétablissement de crédits à hauteur de 50 000 € en AE et CP.
 
@@ -2013,7 +1952,6 @@ Les dépenses de cette action se répartissent de la manière suivante :
 - Les dispositifs de retraite (caisse de pension, caisse de cadres et caisse de prévoyance et de décès de la SACI-JO) à hauteur de 9 700 429 € en AE et CP contre une prévision de 10 046 000 € en AE et en CP au PAP 2024.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

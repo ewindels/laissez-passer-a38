@@ -44,7 +44,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION PROVISIONS 3 -->
 
 ## Sommaire
 
@@ -62,7 +61,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Introduction et présentation de la mission
 
@@ -83,7 +81,6 @@ Cette procédure évite les consultations préalables prévues pour les décrets
 Dans le cadre de la procédure d'élaboration et d'examen des projets de loi de finances, les crédits de la dotation pour dépenses accidentelles et imprévisibles comprennent les crédits de « réserve parlementaire » de l'Assemblée nationale et du Sénat visant à être répartis avant le vote définitif de la loi de finances initiale. Cette utilisation est rendue nécessaire car le Parlement n’est pas en mesure d’indiquer, dans des délais compatibles avec le dépôt de la loi de Finances, ses demandes de répartition par missions des crédits de la réserve parlementaire. L’organisation interne des commissions des finances, ne permet pas d’arrêter une ventilation détaillée des crédits de la réserve avant mi-novembre voire début décembre.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION PROVISIONS 5 -->
 
 Une fois réalisé le recensement des demandes d’attribution de crédits de la réserve, celle-ci est répartie, en cours de débat parlementaire, sur les missions et programmes dont la spécialité correspond à l’emploi prévisionnel des crédits, par amendements gouvernementaux.
 
@@ -102,7 +99,6 @@ La Cour des comptes a rendu public, le 12 février 2015, un référé sur les su
 Les crédits consommés sur la dotation « Dépenses accidentelles et imprévisibles » au titre de l’année 2014 se sont élevés au total à 105 021  253 € en autorisations d’engagement et 33 000 000 € en crédits de paiement (dont 9,5M€ annulés en AE=CP en loi de finances rectificative de décembre 2014).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t234 pages=6 -->
 - **Titre** : Tableau n°1 : Crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
@@ -137,14 +133,12 @@ Comme l’indique le tableau n°2 ci-dessous, neuf mouvements réglementaires on
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION PROVISIONS 7 -->
 
 Source : Cour des comptes
 
 Par ailleurs la loi de finances rectificative du 29 décembre 2014 a annulé 9,5 M€ en AE=CP sur la dotation  « Dépenses accidentelles et imprévisibles » pour contribuer à la compensation des ouvertures de crédits indispensables sur les autres programmes du budget général et ainsi respecter la cible globale d’exécution pour les dépenses de l’Etat.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### III - Appréciation d’ensemble sur la régularité : le recours aux crédits de la mission est éloigné de l’objet de la mission tel que défini dans la LOLF
 
@@ -157,7 +151,6 @@ Cette interprétation laisse une grande liberté mais il a été fait, depuis 20
 En 2014, comme depuis six ans, aucune ouverture de crédits n’a été inscrite en LFI sur cette dotation. Les dernières utilisations de cette dotation datent des LFI 2008 et 2009 à hauteur de respectivement 146,3 M€ et 150 M€ afin de financer les surcoûts liés à l’exonération de charges sociales relatives aux heures supplémentaires effectuées dans la fonction publique de l’Etat et d’autres besoins de masse salariale constatée en fin de gestion. Pour faire à des blocages de rémunération inopinée due à des incidents informatiques imprévisibles en 2010 (Chorus) et en 2012 (« Louvois »), le Gouvernement avait utilisé l’autre dotation de la mission (calamités et dépenses imprévisibles). Cette utilisation avait alors fait l’objet d’observations de la Cour. Depuis 2010, les besoins de crédits de masse salariale qui apparaîtraient en cours d’année avec une impossibilité de redéploiement interne aux programmes ou missions concernés ne sont donc plus traités par la dotation pour mesures générales en matière de rémunération. Elles sont assurées par l’autre dotation de la mission, par décret d’avance (vecteur privilégié en fin de gestion au regard des échéances de la pré-liquidation de la paye de décembre) ou par loi de finances rectificative.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION PROVISIONS 9 -->
 
 La direction du Budget considère néanmoins plus prudent de ne pas remettre en question cette dotation prévue par la LOLF dans l’hypothèse où une mesure générale en matière de rémunération serait décidée par le Gouvernement dans des délais qui ne permettraient plus de procéder à la répartition par programme de son impact avant le dépôt du projet de loi de finances au Parlement.
 
@@ -172,7 +165,6 @@ Plutôt que dans la mission Provisions, ces autorisations d’engagement devraie
 Les CP de la dotation pour dépenses accidentelles et imprévisibles ne sont plus utilisés principalement pour couvrir les risques de calamités (agriculture, écologie, sécurité civile, santé…) auxquels ils étaient destinés selon les travaux préparatoires de la LOLF. Dans l’ensemble des programmes concernés, le risque de calamités pour l’Etat est désormais couvert au premier chef par d’autres techniques budgétaires : principe d’auto-assurance, dégel des crédits mis en réserve, décret d’avance et LFR  et enveloppe dite «réserve exécutive» placée dans le programme 122 de la mission Relations avec les collectivités locales. Aucun crédit n’avait été sollicité dans ce domaine depuis 2010 et en 2014 seuls 5 M€ en AE et CP ont été prélevés au profit du programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement »  pour permettre le financement par la France d'un plan de réponse humanitaire aux crises syriennes et irakiennes
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les CP de la dotation sont désormais utilisés pour abonder le programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du gouvernement » (fonds spéciaux). Ces fonds spéciaux ne sont pas inscrits en base ou en amendement dans le PLF (sur les programmes des missions Défense ou Pouvoirs publics par exemples) compte tenu de leur imprévisibilité. La logique d’auto-assurance ne fonctionnerait pas non plus compte tenu du caractère très largement exogène des déterminants de la dépense considérée.
 
@@ -187,7 +179,6 @@ Ce faisant, l’utilisation des crédits de la mission s’éloigne de l’exige
 Selon la direction du Budget, les dépenses imputées sur les crédits de la mission restent conformes à son objet tel que défini par la LOLF puisqu’elles rassemblent  les dépenses qui ne peuvent pas relever de la règle générale de couverture de dépenses imprévisibles par auto-assurance.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION PROVISIONS 11 -->
 
 A défaut du recours à d’autres missions pour couvrir les dépenses actuellement assurées par la mission Provisions, la Cour plaide depuis 2006 pour une clarification de la doctrine d’emploi de la mission1. Ce travail n’a pas été mené. La direction du Budget estime qu’il n’est pas utile de préciser la doctrine d’emploi des crédits de la mission, d’une part parce que « le législateur organique a ainsi entendu laisser un pouvoir d’appréciation au Gouvernement dans l'emploi de ces fonds, tout en l’encadrant, dans le but de répondre efficacement à des situations urgentes» et d’autre part parce que « le Parlement est pleinement informé de ce traitement … et n’a jamais formulé de critiques à cet égard ».
 
@@ -202,7 +193,6 @@ Pour l’exercice 2014, la Cour réitère sa recommandation que la doctrine d’
 [^1]: 1 Rapport sur les résultats et la gestion budgétaire de l’État pour l’exercice 2006, p. 135 et rapport sur les résultats et la gestion budgétaire de l’État pour l’exercice 2007, p. 153.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### B - La recommandation formulée au titre de la gestion 2014
 

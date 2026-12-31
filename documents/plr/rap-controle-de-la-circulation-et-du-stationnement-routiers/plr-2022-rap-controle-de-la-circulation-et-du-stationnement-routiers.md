@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -119,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Contrôle de la circulation et du stationnement routiers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -154,7 +152,6 @@ Loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020, arti
 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021, article 2.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Contrôle de la circulation et du stationnement routiers Bilan de la programmation pluriannuelle Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -181,7 +178,6 @@ Après avoir été généralisée dans les services de l’État, la verbalisati
 Fin 2022, 4 825 communes utilisaient ainsi une solution de verbalisation électronique, dont la totalité des villes de plus de 50 000 habitants, soit une augmentation de 9,6 % par rapport à fin 2021 (4 401). En 2022, les communes équipées du PVe ont généré 7,8 millions d’avis de contravention (ACO) initiaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Au total, 13 millions d’ACO initiaux PVe – hors délits forfaitisés – ont été envoyés en 2022 (forces de sécurité intérieure et collectivités territoriales et autres services).
 
@@ -194,7 +190,6 @@ Les recettes engendrées contribuent à l’amélioration de la prévention à t
 ##### Enfin le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Contrôle de la circulation et du stationnement routiers Équilibre du compte et recettes Mission 11 -->
 
 ## Équilibre du compte et recettes
 
@@ -238,7 +233,6 @@ Les recettes engendrées contribuent à l’amélioration de la prévention à t
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -281,7 +275,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Contrôle de la circulation et du stationnement routiers Récapitulation des crédits et des emplois Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -313,7 +306,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -364,7 +356,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 751 : Structures et dispositifs de sécurité routière
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Structures et dispositifs de sécurité routière Programme n° 751 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -403,7 +394,6 @@ En Outre-mer, 281 personnes sont décédées sur les routes en 2022 (27 personne
 Au 31 décembre 2022, le parc des radars est composé de 4 530 équipements de terrain. La composition du parc évolue vers davantage de radars déplaçables ou mobiles que de radars fixes. Les radars tourelles sont désormais majoritaires et le nombre de radars fixes continue de décroître (844 radars fixes fin 2022 contre 2 180 fin 2015).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Structures et dispositifs de sécurité routière Bilan stratégique Programme n° 751 17 -->
 
 Le taux de disponibilité des équipements de contrôle automatisé des vitesses s’est établi à 87,27 % en moyenne en 2022, soit 0,34 points de plus qu’en 2021.
 
@@ -428,7 +418,6 @@ Le code de la route prévoit l’envoi de différents types de courriers destin�
 ##### INDICATEUR 2.1 : Nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -480,7 +469,6 @@ Deux vagues d’enquêtes par an (de 4 mois chacune) permettent la rédaction d�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Structures et dispositifs de sécurité routière Programme n° 751 19 -->
 
 Commentaires techniques
 
@@ -529,7 +517,6 @@ Source des données  : Délégation à la sécurité routière (DSR).
 Mode de calcul :    il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain en état de fonctionnement et le nombre d’équipements de terrain mis en service. Ce ratio est calculé tous les jours de l’année et fait l’objet d’une moyenne arithmétique. L’objectif est de maintenir ce taux de disponibilité à 93 %, eu égard à la nécessité d’obtenir un juste équilibre entre le taux de disponibilité et les coûts de maintenance pour atteindre ce résultat.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -556,7 +543,6 @@ De manière générale, les tendances sont les suivantes pour les VT :
 - les vitesses pratiquées par les véhicules utilitaires, observées de jour et les jours ouvrés seulement, sont inférieures à celles des VT.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Structures et dispositifs de sécurité routière Programme n° 751 21 -->
 
 ##### Indicateur 1.2 « Taux de transformation des messages d’infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention »
 
@@ -600,7 +586,6 @@ Une hausse du taux de disponibilité mensuel des radars a été observée entre 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -625,7 +610,6 @@ Le nombre de lettres de restitution de points est également en hausse en 2022 (
 La ventilation en deux sous-indicateurs vise à permettre des corrélations entre les retraits et les restitutions de points, autrement dit entre le volet « sanction » et le volet « prévention » de la politique de sécurité routière, même si l’évolution du sous-indicateur relatif au nombre de lettres de retrait de points est la plus importante à suivre. L’enjeu est que le nombre de lettres de retrait de points et corrélativement (avec un décalage dans le temps) le nombre de lettres de restitution de points baissent sous l’effet d’une amélioration du comportement des titulaires du permis de conduire sur les routes.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
 ## Présentation des crédits
 
@@ -672,7 +656,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -711,7 +694,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Structures et dispositifs de sécurité routière Programme n° 751 25 -->
 
 <!-- tableau id=p025-t212 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -737,7 +719,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -777,7 +758,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 27 -->
 
 ## Justification au premier euro
 
@@ -818,7 +798,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 La dotation prévue en loi de finances initiale pour l’année 2022 est de 339,95 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -831,7 +810,6 @@ Le montant des crédits ouverts pour 2022 était de 332,97 M€ en AE et 361,96
 - 7 M€ en AE et en CP annulés par le décret n° 2022-1530 du 8 décembre 2022 portant répartition des crédits ouverts et annulés par la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 29 -->
 
 <!-- tableau id=p029-t164 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -865,12 +843,10 @@ Le montant des crédits ouverts pour 2022 était de 332,97 M€ en AE et 361,96
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2022 -->
 
 Les engagements non couverts par des paiements fin 2022 sont essentiellement des restes à payer relevant de l’action 01 « Dispositifs de contrôle ». En effet, les travaux de déploiement et de maintenance des radars s’effectuent sur plusieurs mois. Il est fréquent que la fin des prestations et le paiement interviennent au cours des années suivant celle de la commande. De plus, des commandes ont été passées en fin d’année 2022 afin d’assurer une couverture des premiers mois de l’année 2023 de manière à éviter toute rupture d’activité.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 31 -->
 
 ### Justification par action
 
@@ -921,7 +897,6 @@ Au 31 décembre 2022, 4 530 appareils étaient déployés :
 - 1 193 radars tourelles, soit 195 équipements en plus par rapport à 2021 ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p032-t160 pages=32 -->
 - **Titre** : La composition du parc de radars est détaillée ci-dessous :
@@ -965,7 +940,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 Après correction des erreurs d’imputation comptable et de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2022, les dépenses de fonctionnement relevant, en 2022, de l’action 01 s’élèvent à 181,03 M€ en AE et à 162,33 M€ en CP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 33 -->
 
 ##### Maintien en condition opérationnelle des dispositifs de contrôle : 95,55 M€ en AE et 97,15 M€ en CP
 
@@ -1020,7 +994,6 @@ Le montant total de la dépense tous titres confondus est de 47,20 M€ en AE e
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2022 -->
 
 ##### Pilotage : 46,79 M€ en AE et 41,14 M€ en CP
 
@@ -1065,7 +1038,6 @@ Après correction des erreurs d’imputation comptable et de l’impact des retr
 Ces dépenses concernent intégralement les dépenses de déploiement.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 35 -->
 
 ##### Déploiement des nouveaux dispositifs de contrôle : 8,52 M€ en AE et 24,34 M€ en CP
 
@@ -1101,7 +1073,6 @@ L’Agence nationale de traitement automatisé des infractions (ANTAI) est un op
 Le montant que le programme 751 devait verser à l’Agence avait été fixé à 89,81 M€ en LFI 2022 (74,81 M€ en dépenses de fonctionnement et 15 M€ en dépenses d’investissement). Au total, après un ajustement sur le dernier versement, le programme 751 a versé 82,81 M€ en 2022 (67,81 M€ en dépenses de fonctionnement et 15 M€ en dépenses d’investissement).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t152 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1142,7 +1113,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation et de l
 Après corrections, le montant des dépenses relevant en réalité de l’action 03 est de 10,93 M€ en AE et de 14,38 M€ en CP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 37 -->
 
 <!-- tableau id=p037-t114 pages=37 -->
 |  | Autorisations d’engagement | Crédits de paiement |
@@ -1187,7 +1157,6 @@ Au total, la communication, programmes 207 et 751 confondus, s’est élevée à
 Depuis la loi de finances initiale pour 2013, le programme 751 prend à sa charge une partie des dépenses que supporte la TCA au titre de sa mission de recouvrement des amendes générées par le contrôle automatisé.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2022 -->
 
 Ces dépenses ont concerné, en 2022 :
 
@@ -1230,7 +1199,6 @@ Les montants ci-dessus ne tiennent pas compte de l’impact des retraits d’AE 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1270,7 +1238,6 @@ Après correction, les dépenses d’investissement se sont élevées à 18,91 
 La réalisation du programme de modernisation des systèmes d’information de l’éducation routière et du permis de conduire (SI ERPC) s’est poursuivie en 2022, à la suite de son lancement opérationnel en 2020, après un avis favorable de la DINUM rendu le 25 septembre 2019.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLR 2022 -->
 
 Le programme a été poursuivi sur deux axes principaux, celui de la gestion de la formation et des examens, et celui de la gestion des droits à conduire.
 
@@ -1283,7 +1250,6 @@ Le nouveau système de réservation de places d’examens « RdvPermis » a co
 Le chantier d’investissement le plus important sur 2022 a consisté en la poursuite du développement de l’outil qui remplacera à terme le SNPC. Les développements assurés de manière incrémentale, dans le cadre d’une démarche agile, ont permis la mise en service de la première brique de ce futur système, baptisée « ODAC » pour « Outil des Droits A Conduire ». Les développements se sont poursuivi en 2022 avec un élargissement du périmètre fonctionnel d’ODAC et du nombre de ses utilisateurs.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 41 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1316,7 +1282,6 @@ Le chantier d’investissement le plus important sur 2022 a consisté en la pour
 # PROGRAMME 753 : Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1349,7 +1314,6 @@ Au total, 13 millions d’ACO initiaux PVe – hors délits forfaitisés – ont
 ##### En 2017, l’ANTAI a participé à la modernisation des équipements des forces de l’ordre en finançant la location de 12 722 appareils smartphones/tablettes dans le cadre du projet NEO (Nouvel Équipement Opérationnel) porté par les directions générales de la gendarmerie et de la police nationales. A ce titre, l’ANTAI a signé une première convention
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Contrôle et modernisation de la politique de la circulation et du Bilan stratégique stationnement routiers Programme n° 753 45 -->
 
 pluriannuelle de partenariat 2017-2020 avec les deux directions générales prévoyant le financement par l’agence de la location des nouveaux terminaux. La nouvelle convention tripartite 2021-2024 relative au financement de la location et du fonctionnement des terminaux NEO au titre du PVe tient compte de l’augmentation de l’activité PVe (en contraventionnel et en délictuel) entre 2016 et 2020 sur la base du nombre de messages d’infraction intégrés dans le système d’information (SI) de l’ANTAI. Le nombre de terminaux dont le financement de la location et du fonctionnement est assuré par l’ANTAI passe ainsi à 16 578.
 
@@ -1368,7 +1332,6 @@ Enfin, le recours aux services en ligne a continué à progresser. Le taux de co
 ##### INDICATEUR 1.1 : Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1411,14 +1374,12 @@ En 2022, les services de l’État ont relevé un peu plus de 5,5 millions d’i
 Le ratio ACO/DIF 2022 pour les services de l’État (96,9 %) est supérieur à la cible de 96 %. Ce ratio est inférieur de 1,4 point au ratio de 2021 particulièrement élevé.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Contrôle et modernisation de la politique de la circulation et du Objectifs et indicateurs de performance stationnement routiers Programme n° 753 47 -->
 
 Le taux de transformation en ACO des dossiers d’infraction relatifs au périmètre de la crise sanitaire était plus élevé que celui des dossiers relatifs aux natures d’infractions relevées sans interception du contrevenant (stationnement gênant par exemple). La volumétrie importante d’infractions relevées pour les natures d’infractions Covid -19 en 2021et 2020 a contribué au résultat élevé du ratio ACO/DIF Pve sur ces deux années.
 
 Depuis fin 2017, les outils de verbalisation ont été remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (nouvel équipement opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi-applicatifs intègrent le logiciel PVe en lieu et place des anciens PDA et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Fin décembre 2022, on comptait 120 112 terminaux NEO opérationnels et utilisant l’application PVe (ayant adressé au moins un message d’infraction en 2022).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1451,7 +1412,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Contrôle et modernisation de la politique de la circulation et du Présentation des crédits et des dépenses fiscales stationnement routiers Programme n° 753 49 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1493,7 +1453,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1528,7 +1487,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 La dotation prévue dans le projet de loi de finances initiale pour 2022 (26,2 M€) n’a pas été modifiée au cours du débat parlementaire.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 51 -->
 
 <!-- tableau id=p051-t164 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1562,12 +1520,10 @@ La dotation prévue dans le projet de loi de finances initiale pour 2022 (26,2 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLR 2022 -->
 
 La dépense correspond au versement d’une subvention pour charges de service public à l’Agence nationale de traitement automatisé des infractions, opérateur de l’État. Elle s’exécute en AE = CP. Le programme ne présente donc pas de restes à payer en fin d’année.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 53 -->
 
 ### Justification par action
 
@@ -1605,7 +1561,6 @@ Le détail de ces dépenses est présenté dans la partie « Opérateurs » du
 1 M€ ont été consommés en dotation en fonds propres afin de financer les investissements, conformément à la prévision initiale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1657,14 +1612,12 @@ Le détail de ces dépenses est présenté dans la partie « Opérateurs » du
 La loi de finances initiale pour 2022 a stabilisé les autorisations d’emplois sous plafond de l’ ANTAI à 47  ETPT. Ce plafond a été augmenté de 3 ETPT supplémentaires dans le cadre de la loi de finances rectificative pour 2022 pour permettre à l’Agence d’engager les travaux préparatoires à la production de nouvelles amendes forfaitaires délictuelles (AFD), portant ainsi son plafond législatif de 47 ETPT à 50 ETPT.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 55 -->
 
 Par ailleurs, 2 ETPT supplémentaires hors plafond d’emplois législatif ont été autorisées au budget initial 2022 afin de tenir compte d’une part d’une nouvelle prestation d’éditique pour les fourrières, financée par les recettes issues de la refacturation à la DGGN et à la DGPN ainsi qu’aux collectivités et d’autre part du recrutement d’un doctorant dans le cadre d’une convention CIFRE.
 
 Au 31 décembre 2022, la consommation du plafond d’emplois législatif de l’ANTAI s’établit à 44,7  ETPT et celle des emplois hors plafond à 8,6 ETPT. L’année 2022 s’est caractérisée par un nombre élevé de départs non anticipés et des difficultés de recrutement en particulier d’agents de la filière numérique et des systèmes d’information et communication, n’ayant pas permis la réalisation du schéma d’emplois.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -1693,7 +1646,6 @@ Concernant la modernisation de la relation avec les usagers, l’année 2022 s�
 - Bien que le recueil des adresses mails ne soit actuellement possible que dans deux cas de figures (interception par les forces de l’ordre et désignation du conducteur) le nombre d’e-ACO envoyés a augmenté de façon importante en 2022 passant de 2,5 millions en 2021 à 3,2 millions en 2022. En 2022, les e-ACO ont représenté 8,5 % des envois d’ACO CA et PVe, en hausse de 1,3 points par rapport à 2021, supérieur à l’objectif de 5 % du contrat d’objectif et de performance (COP).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 57 -->
 
 - Le service de contestation en ligne, lancé en novembre 2015 pour la chaîne du contrôle automatisé et en avril 2017 pour la chaîne du PVe, connaît une fréquentation élevée. Il a permis de traiter 64,4 % des contestations
 
@@ -1732,7 +1684,6 @@ S’agissant du schéma pluriannuel de stratégie immobilière (SPSI) de l’Age
 En 2022, l’État (programmes 751 et 753) a versé à l’ANTAI un montant total de subventions de 109,1 M€ (93,01 M€ de subventions pour charges de service public et 16 M€ de dotations en fonds propres) permettant de financer les dépenses liées au traitement du contrôle automatisé (CA) et au Procès-verbal électronique (PVe).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLR 2022 -->
 
 Le ministère de la Transition Écologique et de la Cohésion des Territoires (programmes 203 et 181) a versé à l’ANTAI dans le cadre des projets LOM, un montant total de subvention de 5,192 M€ (5 M€ au titre du dispositif des contrôles sanctions automatisés dans les zones à faible émission mobilité (ZEF-m) et 0,192 M€ au titre du dispositif de contrôle semi-automatisé durant l’expérimentation des radars sonores).
 
@@ -1782,7 +1733,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 59 -->
 
 <!-- tableau id=p059-t141 pages=59 -->
 - **Titre** : TRÉSORERIE
@@ -1842,7 +1792,6 @@ Cette augmentation est temporaire car le budget initial 2023 présente un défic
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p060-t164 pages=60 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -1906,7 +1855,6 @@ Cette augmentation est temporaire car le budget initial 2023 présente un défic
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 61 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES
 
@@ -1949,7 +1897,6 @@ Les dépenses 2022, qui s’élèvent à un total de 123,6 M€ en CP, se répa
 - Les dépenses d’équipements relatifs au procès-verbal électronique (2,4 M€ en CP) concernent la contribution de l’agence à la location et au fonctionnement de terminaux NEO (Nouvel Équipement Opérationnel) au titre du PVe afin de mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Fin décembre 2022, l’ANTAI a financé 16 578 terminaux sur les 120 112 terminaux NEO utilisant l’application PVe.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLR 2022 -->
 
 - Les dépenses de pilotage (10 M€ en CP) recouvrent les dépenses de ressources humaines, les dépenses d’assistance à maîtrise d’ouvrage ainsi que les dépenses d’immobilier et de logistique liées au bâtiment du site de Paris.
 
@@ -1987,7 +1934,6 @@ Au 31 décembre 2022, la consommation du plafond d’emplois législatif de l’
 # PROGRAMME 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2016,7 +1962,6 @@ Les sommes ainsi allouées doivent être utilisées pour financer des opération
 Les produits destinés aux conseils départementaux, aux communes de plus de 10 000 habitants et aux groupements éligibles leur sont versés directement. S’ils doivent être affectés au financement des opérations énumérées à l’article R. 2334-12 du code général des collectivités territoriales (pour les communes et groupements) ou à l’article 1 er du décret n° 2009-115 du 30 janvier 2009 (pour les départements et métropoles), leur versement direct ne permet pas d’assurer un suivi fiable et précis de leur utilisation. En revanche, les produits destinés aux communes de moins de 10 000 habitants sont attribués par les conseils départementaux qui arrêtent la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l’urgence et du coût des opérations à réaliser. L’étude des délibérations d’attribution des conseils départementaux permet donc d’avoir une vision fine de l’utilisation que ces communes ont faite du produit des amendes de la circulation routière.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Bilan stratégique Programme n° 754 routières 65 -->
 
 Les dernières données disponibles à cet égard concernent l’exercice 2018, au titre duquel plus de 7 000 opérations ont été financées par des communes et groupements de moins de 10 000 habitants. Celles-ci concernent notamment l’installation de radars pédagogiques (près de 470 opérations), l’aménagement de carrefours (435 opérations), les travaux d’aménagement en zone scolaire (465 opérations), les opérations d’installation et de développement de signaux (840 opérations) ou encore l’aménagement de cheminement piétonniers (970 opérations). 57 % de ces opérations correspondent à des travaux divers commandés par les exigences de la sécurité routière (travaux d’aménagement de routes départementales ou de voirie communale, implantation de ralentisseurs, création de pistes cyclables protégées, etc.).
 
@@ -2025,7 +1970,6 @@ S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observ
 La sécurité routière est ainsi améliorée grâce aux projets locaux en matière d’infrastructures routières et de modes de transport qui sont financés par un grand nombre de collectivités territoriales. Il s’agit de multiples opérations de sécurisation quotidienne décidées au niveau local, d’ampleur financière parfois modeste. Les niveaux communaux et départementaux sont, par la connaissance des réseaux qu’ils possèdent en tant que gestionnaires de voirie, les plus à même de prioriser les opérations à réaliser.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -2060,7 +2004,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Présentation des crédits et des dépenses fiscales Programme n° 754 routières 67 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2101,7 +2044,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2132,7 +2074,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Justification au premier euro Programme n° 754 routières 69 -->
 
 ## Justification au premier euro
 
@@ -2173,7 +2114,6 @@ La particularité du programme 754 réside dans le fait que le produit des amend
 D’une part, les sommes mises en répartition au titre des amendes de police et versées annuellement aux collectivités locales correspondent au produit effectivement recouvré au cours de chaque exercice. Aussi, un crédit d’un montant prévisionnel est-il inscrit en loi de finances initiale, calculé à partir d’une estimation du produit des amendes à recouvrer. Un premier ajustement est effectué en loi de finances rectificative de l’année n. Un ajustement définitif est réalisé dans la loi de règlement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Justification au premier euro PLR 2022 -->
 
 D’autre part, plusieurs répartitions sont effectuées au cours d’un même exercice :
 
@@ -2184,7 +2124,6 @@ D’autre part, plusieurs répartitions sont effectuées au cours d’un même e
 Les crédits non utilisés en 2022 s’élèvent à 462 350 075 € en AE et en CP. Ces crédits ont été demandés en report sur 2023 afin d’être versés aux communes et groupements de communes pour la répartition du produit des amendes de police qui aura lieu au deuxième trimestre 2023.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Justification au premier euro Programme n° 754 routières 71 -->
 
 <!-- tableau id=p071-t164 pages=71 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2220,7 +2159,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Au 31 décembre 2022, il n’y a pas de CP à payer pour des AE engagés en 2022.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2252,7 +2190,6 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en co
 - Pour la circulation routière : a) étude et mise en œuvre de plans de circulation ; b) création de parcs de stationnement ; c) installation et développement de signaux lumineux et de la signalisation horizontale ; d) aménagement de carrefours; e) différenciation du trafic; f) travaux commandés par les exigences de la sécurité routière; g) Études et mise en œuvre d’expérimentations de zones d’actions prioritaires pour l’air prévues à l’article L. 228-3 du code de l’environnement ; h) Réalisation, aménagement, rénovation et sécurisation d’itinéraires cyclables ou piétons.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Justification au premier euro Programme n° 754 routières 73 -->
 
 Selon les dispositions de l’article 1er du décret 2009-115 du 30 janvier 2009, les crédits reversés aux départements, aux métropoles, aux régions d’outre-mer et à plusieurs collectivités territoriales uniques peuvent être utilisés au financement des investissements suivants :
 
@@ -2287,7 +2224,6 @@ Le programme 754 ne contribue pas au plan de relance.
 # PROGRAMME 755 : Désendettement de l'État
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Désendettement de l'État Programme n° 755 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2310,7 +2246,6 @@ La LFI 2022 a ouvert 568 M€ sur le programme 755. Afin de tenir les conséque
 Au regard des recettes réellement encaissés, l’exécution 2022 du P755 s’établit à 612 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Désendettement de l'État Programme n° 755 77 -->
 
 ## Présentation des crédits
 
@@ -2345,7 +2280,6 @@ Au regard des recettes réellement encaissés, l’exécution 2022 du P755 s’�
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Désendettement de l'État Programme n° 755 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2386,7 +2320,6 @@ Au regard des recettes réellement encaissés, l’exécution 2022 du P755 s’�
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Désendettement de l'État Programme n° 755 79 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2408,7 +2341,6 @@ Au regard des recettes réellement encaissés, l’exécution 2022 du P755 s’�
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Désendettement de l'État Programme n° 755 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -2445,7 +2377,6 @@ Au regard des recettes réellement encaissés, l’exécution 2022 du P755 s’�
 Afin de tirer les conséquences de l’ajustement à la hausse de la prévision de recettes issues du produit des amendes, et en application des clés de répartition du CAS, la LFR n° 2 pour 2022 a porté le plafond de dépenses du programme 755 à 629 M€ pour 2022.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Désendettement de l'État Programme n° 755 81 -->
 
 <!-- tableau id=p081-t164 pages=81 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2479,7 +2410,6 @@ Afin de tirer les conséquences de l’ajustement à la hausse de la prévision 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Désendettement de l'État Programme n° 755 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 

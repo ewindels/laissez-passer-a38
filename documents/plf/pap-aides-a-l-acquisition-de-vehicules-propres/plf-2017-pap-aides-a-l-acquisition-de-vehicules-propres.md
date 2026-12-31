@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l'acquisition de véhicules propres
 
@@ -92,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l'acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLF 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -109,7 +106,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Aides à l'acquisition de véhicules propres Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -129,7 +125,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l'acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2017 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -148,7 +143,6 @@ Les prévisions de recettes pour 2017 s’inscrivent en hausse d’environ 30 % 
 Au total, 347 M€ issus de la taxe additionnelle à la taxe sur les certificats d’immatriculation des véhicules devraient être collectés sur l’ensemble de l’année 2017.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 Aides à l'acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -164,7 +158,6 @@ Au total, 347 M€ issus de la taxe additionnelle à la taxe sur les certificats
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aides à l'acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -178,7 +171,6 @@ Au total, 347 M€ issus de la taxe additionnelle à la taxe sur les certificats
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres
 
@@ -196,7 +188,6 @@ Au total, 347 M€ issus de la taxe additionnelle à la taxe sur les certificats
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -213,7 +204,6 @@ Pour la mise en œuvre du dispositif de bonus-malus, a été créé le Fonds d�
 ### INDICATEUR 1.1 Emissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 Contribution au financement de l'attribution d'aides à l'acquisition de OBJECTIFS ET INDICATEURS DE PERFORMANCE véhicules propres Programme n° 791 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -242,7 +232,6 @@ Sur l’ensemble de l’année 2015, les émissions moyennes de CO2 des véhicul
 Les adaptations continuelles du dispositif de bonus malus automobile au marché des véhicules neufs ont permis de conserver la tendance à la baisse des émissions de CO2 des véhicules neufs depuis 2008, à hauteur d’environ 4 gCO2/km par an en moyenne. La prévision actualisée pour l’année 2016, en tenant compte des immatriculations constatées sur le premier semestre, est de 110 gCO2/km : en effet, les émissions moyennes de CO2 des véhicules neufs sont stables sur le premier semestre 2016. La modification du barème du malus en 2017 devrait renforcer le caractère incitatif du dispositif et entraîner une baisse supplémentaire des émissions de CO 2.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -269,7 +258,6 @@ Les adaptations continuelles du dispositif de bonus malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 Contribution au financement de l'attribution d'aides à l'acquisition de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES véhicules propres Programme n° 791 17 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -294,7 +282,6 @@ Les adaptations continuelles du dispositif de bonus malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -307,7 +294,6 @@ Les adaptations continuelles du dispositif de bonus malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -342,7 +328,6 @@ Les adaptations continuelles du dispositif de bonus malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -375,7 +360,6 @@ Les adaptations continuelles du dispositif de bonus malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -415,7 +399,6 @@ La prévision de dépenses s’appuie par ailleurs sur des hypothèses de ventes
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l'attribution d'aides au retrait de véhicules polluants
 
@@ -432,7 +415,6 @@ La prévision de dépenses s’appuie par ailleurs sur des hypothèses de ventes
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -447,7 +429,6 @@ La gestion du programme 792 repose, comme pour le programme 791, sur l’Agence 
 Par mesure de simplification, l’indicateur du programme 792, « Nombre de véhicules bénéficiaires d’aides au retrait de véhicules polluants », très dépendant des barèmes et par conséquent soumis à de fréquentes modifications, a été supprimé pour l’année 2016 et ne sera pas rétabli en 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 Contribution au financement de l'attribution d'aides au retrait de véhicules PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 polluants 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -474,7 +455,6 @@ Par mesure de simplification, l’indicateur du programme 792, « Nombre de véh
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -499,7 +479,6 @@ Par mesure de simplification, l’indicateur du programme 792, « Nombre de véh
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 Contribution au financement de l'attribution d'aides au retrait de véhicules PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 polluants 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -512,7 +491,6 @@ Par mesure de simplification, l’indicateur du programme 792, « Nombre de véh
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -548,7 +526,6 @@ La baisse des crédits inscrits au P792 de 60 M€ en LFI 2016 à 27 M€ en PLF
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 Contribution au financement de l'attribution d'aides au retrait de véhicules JUSTIFICATION AU PREMIER EURO Programme n° 792 polluants 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -607,7 +584,6 @@ Totaux 27 000 000
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 

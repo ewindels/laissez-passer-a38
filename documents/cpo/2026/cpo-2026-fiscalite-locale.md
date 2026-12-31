@@ -40,7 +40,6 @@ Situé, comme la Cour des comptes, à équidistance du Gouvernement et du Parlem
 Le CPO peut être chargé, à la demande du Premier ministre ou des commissions de l’Assemblée nationale et du Sénat chargées des finances et des affaires sociales, de réaliser des études relatives à toute question relevant de sa compétence. Il peut également être saisi pour avis, dans les mêmes conditions, en vue d'apprécier les incidences économiques, sociales, budgétaires et financières de toute modification de la législation ou de la réglementation en matière d'impositions de toutes natures ou de cotisations sociales (article L. 411-3 du CJF).
 
 <!-- p. 4 -->
-<!-- entete-page: 2 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ##### L’organisation des travaux du Conseil des prélèvements obligatoires
 
@@ -122,7 +121,6 @@ Octobre 2009 Les prélèvements obligatoires dans une économie globalisée
 Mars 2009 Le patrimoine des ménages
 
 <!-- p. 8 -->
-<!-- entete-page: 6 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ## Les notes du Conseil des prélèvements obligatoires
 
@@ -275,7 +273,6 @@ Les études préliminaires au rapport (« rapports particuliers ») ont été ef
 -M. Abderrahmane EL ABIED, inspecteur général adjoint de l’administration ;
 
 <!-- p. 12 -->
-<!-- entete-page: 10 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 -M. Thibault de GRAMONT, docteur en droit ;
 
@@ -331,7 +328,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 3.2. Le panier de ressources des départements, fortement exposé à la volatilité des DMTO, apparaît de moins en moins adapté au
 
 <!-- p. 14 -->
-<!-- entete-page: 12 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 <!-- sommaire -->
       - financement de dépenses sociales structurellement dynamiques et largement contraintes — p. 48
@@ -368,7 +364,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 14 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 <!-- sommaire -->
     - 4.3. Les exonérations fiscales locales se sont progressivement multipliées sans que leur efficacité fasse l’objet d’une évaluation d’ensemble . — p. 110
@@ -399,7 +394,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 19 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 17 -->
 
 # Synthèse du rapport
 
@@ -412,7 +406,6 @@ Ces transformations ont eu des effets différenciés selon les strates de collec
 Les réformes ont permis de réduire le niveau des impôts locaux et de corriger certaines faiblesses du système antérieur. La suppression de la taxe d'habitation sur les résidences principales et la réduction des impôts de production ont allégé les prélèvements pesant sur les ménages et les entreprises de 15,6 Md€, soit une baisse de 13,5 % des impôts locaux à leur charge. La suppression de la THRP a notamment permis de mettre fin à un impôt complexe et dont l’assiette était mitée par la multiplication des abattements, exonérations, plafonnements et dégrèvements financés par l’État, ce qui réduisait la part effectivement acquittée par les contribuables.
 
 <!-- p. 20 -->
-<!-- entete-page: 18 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ##### Toutefois, d’autres faiblesses structurelles du système fiscal local persistent ou ont été accentuées par les réformes :
 
@@ -429,7 +422,6 @@ Les réformes ont permis de réduire le niveau des impôts locaux et de corriger
 - 18 - lesquelles les collectivités ne disposent d’aucun pouvoir de décision. Les ratios d’autonomie financière ont ainsi progressé alors même que les leviers des collectivités sur leurs recettes se sont réduits.
 
 <!-- p. 21 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 19 -->
 
 Ces fragilités entraînent une perte de cohérence, d’efficacité et de lisibilité. Dans un contexte de crise des finances publiques, elles appellent des réformes structurelles afin d’améliorer durablement le système de financement local.
 
@@ -440,7 +432,6 @@ Pour le « bloc communal », qui seul conserve la clause de compétence généra
 Pour les départements, la recherche d’un lien contributif direct entre contribuables et collectivités apparaît moins pertinente et peu efficace. Les départements financent en effet principalement des politiques de solidarité dont les principaux paramètres sont définis au niveau national, et dont le niveau dépend largement des caractéristiques démographiques et sociales des territoires. La priorité est donc de leur garantir de ressources adaptées à ces dépenses sociales largement contraintes et structurellement dynamiques : leur dépendance aux DMTO, très volatils et dont la répartition territoriale est sans lien direct avec ces charges, doit être réduite, voire supprimée. Dans cette perspective, l’affectation directe de ressources prélevées sur leur territoire est peu adaptée : la répartition géographique de leur assiette, qu’elle soit liée notamment aux niveaux de revenus et à la structure de la population (CSG) ou au marché locatif ou immobilier (taxe foncière), ne coïnciderait pas avec celle des besoins sociaux et renforcerait les écarts de ressources entre départements. À compétences inchangées, l’amélioration du modèle de financement des départements appelle donc plutôt une substitution totale ou partielle des DMTO par des ressources de l’État ou de la sécurité sociale (CNSA), réparties selon des critères reflétant les charges supportées par chaque territoire, notamment dans le champ de l’autonomie des personnes âgées et des personnes handicapées.
 
 <!-- p. 22 -->
-<!-- entete-page: 20 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Enfin, la disparition de la fiscalité directe locale des régions peut être pleinement assumée. Leur modèle de financement apparaît aujourd’hui relativement robuste : la place prise par la TVA leur assure une ressource nationale dynamique et elles ne connaissent pas, contrairement aux départements, de difficulté structurelle d’adéquation entre leurs recettes et leurs dépenses. L’enjeu porte donc moins sur la nature fiscale de leurs ressources que sur une répartition pertinente entre les territoires. La territorialisation d’un impôt comme l’IS serait à cet égard contre-productive : son assiette, très concentrée géographiquement, accentuerait les disparités entre régions sans lien avec leurs besoins. Le modèle actuel doit donc plutôt être consolidé en veillant à une répartition plus contemporaine et équitable de ressources nationales dynamiques.
 
@@ -451,12 +442,10 @@ La modernisation du financement des collectivités nécessite également de réd
 - 20 - composantes historiques de la DGF et d'adapter les modalités de répartition des fractions de TVA afin qu'elles tiennent davantage compte des évolutions démographiques et des besoins de financement des territoires appréciés sur des bases contemporaines à partir de critères simples.
 
 <!-- p. 23 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 21 -->
 
 Enfin, la place croissante des ressources nationales dans le financement des collectivités appelle à une amélioration de la gouvernance des finances locales, afin de garantir à la fois que celles-ci bénéficient d’un niveau adéquat de ressources et contribuent équitablement à l’effort de redressement des finances publiques, compte tenu de l’ampleur des transferts nationaux dont elles bénéficient. Dans cette perspective, le CPO recommande d’institutionnaliser une gouvernance pluriannuelle des recettes des collectivités territoriales à deux niveaux. Un tiers de confiance, indépendant de l’État comme des collectivités, serait chargé d’apprécier l’évolution spontanée des ressources et des charges locales et d’éclairer le Parlement sur l’adéquation des ressources aux compétences exercées, tandis qu’une structure représentative des différentes associations d’élus serait régulièrement consultée sur le niveau et la répartition entre collectivités des transferts de l’État.
 
 <!-- p. 24 -->
-<!-- entete-page: 22 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 # Synthèse des recommandations
 
@@ -477,7 +466,6 @@ Recommandation n° 5 : Assouplir les règles d’affectation obligatoire des rec
 Recommandation n° 6 : Consolider la fiscalité locale directe du « bloc communal » et moderniser l’assiette des impôts fonciers en la rapprochant des loyers de marché ou des valeurs vénales, selon une méthode permettant leur actualisation régulière.
 
 <!-- p. 25 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 23 -->
 
 Recommandation n° 7 : Réduire les exonérations de fiscalité locale décidées par l’État, notamment en rationalisant les régimes zonés.
 
@@ -498,7 +486,6 @@ Recommandation n° 12 : Renforcer la péréquation verticale en répartissant pr
 Recommandation n° 13 : Relancer la péréquation horizontale en indexant les volumes financiers qui lui sont consacrés sur la hausse constatée des produits de fonctionnement des ensembles intercommunaux (fonds de péréquation des intercommunalités), des communes franciliennes (fonds de solidarité des communes de la région Île-de-France) ou des départements franciliens (fonds de solidarité de la région Île-de-France).
 
 <!-- p. 26 -->
-<!-- entete-page: 24 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p026-t166 pages=26-27 -->
 |  | Table des acronymes |
@@ -584,7 +571,6 @@ Recommandation n° 13 : Relancer la péréquation horizontale en indexant les vo
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 28 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 # Introduction
 
@@ -601,7 +587,6 @@ Le Conseil formulait dès lors plusieurs orientations de réforme. Il proposait 
 [^1]: 1 Insee – résultats Comptes nationaux annuels base 2020 (28 août 2026)
 
 <!-- p. 31 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 29 -->
 
 Quinze ans plus tard, plusieurs de ces recommandations ont été mises en œuvre. La taxe d'habitation sur les résidences principales a été supprimée. La cotisation sur la valeur ajoutée des entreprises qui avec la contribution foncière des entreprises avait remplacé la taxe professionnelle est elle-même en cours de suppression. Ces réformes ont permis de réduire significativement la fiscalité locale acquittée directement par les ménages et les entreprises, tout en préservant globalement les ressources des collectivités territoriales.
 
@@ -612,7 +597,6 @@ Ces réformes ont également réduit le lien fiscal direct entre une partie des 
 Le présent rapport vise ainsi à réexaminer la fiscalité locale à l'aune des transformations intervenues depuis 2010. Il analyse les effets des réformes récentes sur la structure des ressources locales, sur la répartition de la charge fiscale entre contribuables et sur les inégalités entre territoires. Il examine par ailleurs les enjeux de responsabilité locale et de gouvernance des finances publiques. Enfin, il identifie les réformes qui apparaissent aujourd'hui nécessaires pour poursuivre la modernisation du système, renforcer son équité et son efficacité et pour garantir sa soutenabilité à long terme.
 
 <!-- p. 32 -->
-<!-- entete-page: 30 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 # Chapitre I - Les réformes de la fiscalité locale ont profondément recomposé le financement des collectivités territoriales
 
@@ -631,7 +615,6 @@ Depuis les débuts de la décentralisation, les dépenses des administrations pu
 [^3]: 3 Les administrations publiques locales (APUL) regroupent les collectivités locales et les organismes divers d'administration locale (ODAL), qui comprennent notamment les services départementaux d'incendie et de secours (SDIS), certains établissements publics locaux, les établissements publics fonciers locaux.
 
 <!-- p. 33 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 31 -->
 
 Graphique 1 : Évolution de la dépense publique par secteur
 
@@ -666,7 +649,6 @@ Source : Insee, comptes nationaux 2025, base 2020.
 La progression des dépenses locales depuis le début des années 1980 s’explique en partie par les transferts de compétences liés aux différentes vagues de décentralisation. Les transferts de compétence successifs (notamment en matière de formation professionnelle, de collèges et lycées, de RMI puis de RSA, d’APA et de PCH) ont accru le périmètre d’intervention des collectivités. Toutefois, sur la période 1983-2019, les transferts de compétences n’expliquent qu’environ un tiers de la hausse des dépenses locales, les deux tiers restants correspondant à une progression des dépenses à champ de compétences constant, sous l'effet conjugué de l'évolution des besoins, des coûts et des normes applicables aux services publics locaux, ainsi que des choix de gestion des collectivités4. Après la forte dynamique observée entre 1982 et 2010, tirée en partie par les transferts de compétences, les dépenses des APUL ont ralenti (+5,3 % par an en moyenne entre 1982 et 2010, contre +2,7 % depuis 2010).
 
 <!-- p. 34 -->
-<!-- entete-page: 32 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 La nature des dépenses, qui reflète les compétences exercées, diffère sensiblement selon les strates. En 2025, les dépenses de fonctionnement représentaient les trois quarts des dépenses locales hors remboursement de dette, contre un quart pour l’investissement. Cette répartition est proche de la moyenne pour le « bloc communal » (73 % de fonctionnement et 27 % d’investissement), mais s’en écarte fortement pour les départements et les régions. Les départements consacrent 86 % de leurs dépenses au fonctionnement et seulement 14 % à l’investissement, notamment en raison du poids de leurs compétences sociales. À l’inverse, les régions et CTU présentent le profil le plus orienté vers l’investissement, qui représente 35 % de leurs dépenses.
 
@@ -687,7 +669,6 @@ Source : CPO à partir des données de la DGCL, issues des comptes de l'ensemble
 [^4]: 4 Voir le jaune budgétaire « Transferts financiers de l’État aux collectivités territoriales » annexé au projet de loi de finances pour 2021, page 15, figure 6 présentant la décomposition de l’impact de la gestion locale et des mesures de décentralisation dans l’évolution des dépenses des APUL entre 1983 et 2019.
 
 <!-- p. 35 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 33 -->
 
 Enfin, la répartition des dépenses de fonctionnement entre catégories de collectivités s’est sensiblement modifiée depuis 1996. La part des communes a reculé de 56,0 % à 40,3 % en 2025, parallèlement à la montée en puissance de l’intercommunalité, dont la part est passée de 6,3 % à 16,7 %. La part des départements est restée globalement stable autour de 30 %, tandis que celle des régions et collectivités territoriales uniques a progressé de 8,8 % à 13,0 %.
 
@@ -702,7 +683,6 @@ Communes GFP Départements Régions et CTU
 Source : CPO, à partir des données de la DGCL. Note de lecture : GFP : groupements à fiscalité propre
 
 <!-- p. 36 -->
-<!-- entete-page: 34 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p036-t164 pages=36 -->
 | Encadré 1 : Des compétences et des structures de dépenses très différenciées selon les strates |
@@ -722,7 +702,6 @@ Source : CPO, à partir des données de la DGCL. Note de lecture : GFP : groupem
 La dynamique des dépenses locales dépend en partie de celle des ressources mises à la disposition des collectivités. Le CPO relevait dès 2010 que les dépenses locales, si elles répondent à des besoins et à l’exercice de compétences, peuvent également être déterminées par les ressources disponibles. Cette relation tient notamment à la règle d’équilibre des budgets locaux5, qui limite durablement la possibilité de financer une progression des dépenses par le déficit, mais aussi à un effet de disponibilité des ressources : une augmentation des recettes permet le développement de nouvelles dépenses, tandis qu’une contrainte sur les ressources conduit à les modérer. Le pilotage des concours financiers de l’État peut ainsi constituer un instrument de maîtrise de la dépense locale.
 
 <!-- p. 37 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 35 -->
 
 Graphique 4 : Évolution des dépenses et des recettes des APUL (en % du PIB) et de leur capacité ou du besoin de financement (en Md€, échelle
 
@@ -775,7 +754,6 @@ Source : Insee, comptes nationaux 2025, base 2020. Lecture : en 2025, les dépen
 [^5]: 5 L’article L. 1612-4 du code général des collectivités territoriales (CGCT) prévoit que les budgets locaux doivent être votés en équilibre réel pour chacune des sections de fonctionnement et d’investissement ; et que le remboursement en capital des annuités d’emprunt doit être couvert par des ressources propres, à l’exclusion du produit des nouveaux emprunts. Les collectivités peuvent ainsi recourir à l’emprunt pour financer leurs dépenses d’investissement, mais non leurs dépenses de fonctionnement ni le remboursement du capital de leur dette.
 
 <!-- p. 38 -->
-<!-- entete-page: 36 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Les recettes des APUL ont progressé parallèlement à leurs dépenses, permettant de maintenir leur solde relativement proche de l’équilibre. Leur poids dans le PIB est ainsi passé d’environ 7 % à la fin des années 1970 à 10,7 % en 2025, soit 319,9 Md€ et 4 664 € par habitant. Après une progression régulière jusqu’au début des années 2010, les recettes ont connu une phase de modération entre 2013 et 2017 liée à la réduction des concours financiers de l’État, notamment de la DGF, au titre de la contribution des collectivités au redressement des finances publiques. Cette inflexion s’est accompagnée d’une diminution de la dépense locale de11,7 à 10,9 % du PIB.
 
@@ -822,7 +800,6 @@ Impôt (% des recettes des APUL)
 Source : Insee, comptes nationaux 2025, base 2020. Note : La baisse des recettes fiscales des APUL observée en 2010 résulte de la suppression de la taxe professionnelle, remplacée par un nouveau panier de ressources fiscales et par des mécanismes de compensation
 
 <!-- p. 39 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 37 -->
 
 Cet accroissement de la part des impôts et taxes dans les recettes des APUL, s’explique en partie par la progression des taux des principaux impôts locaux (cf. tableau 1). Il a cependant surtout été tiré par les réformes de la fiscalité locale intervenues depuis 2010, qui ont profondément transformé la structure de financement des collectivités.
 
@@ -848,7 +825,6 @@ En 2025, selon les chiffres de la DGCL, les recettes fiscales des collectivités
 [^6]: 6 La notion de collectivités locales est plus étroite que celle d’administrations publiques locales (voir note 3 supra). Par ailleurs, les modalités de rattachement à l’exercice de certaines opérations peuvent différer entre la comptabilité générale des collectivités et la comptabilité nationale. Ces différences expliquent l’écart avec le chiffre cité plus haut (190,2 Md€). 7 177,5 Md€ selon les données Insee des comptes nationaux annuels.
 
 <!-- p. 41 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 39 -->
 
 <!-- tableau id=p041-t188 pages=41 -->
 - **Titre** : Encadré 2 : Le périmètre de la fiscalité locale
@@ -872,7 +848,6 @@ Source : CPO.
 [^8]: 8 Un impôt direct est un prélèvement dont le contribuable légal supporte lui-même la charge, sans la répercuter à un tiers.
 
 <!-- p. 42 -->
-<!-- entete-page: 40 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ### 2. La suppression de la taxe d’habitation sur les résidences principales et les réformes des impôts de production ont réduit la place de la fiscalité directe dans le financement local, au profit des impôts transférés
 
@@ -889,7 +864,6 @@ Ces réformes ont profondément transformé la composition du panier de ressourc
 [^9]: 9 En 2025, les locaux d’habitation et leurs dépendances représentaient 72,6 % des bases d’imposition taxées au titre du rôle général ; le solde correspondait aux locaux professionnels ou industriels des entreprises.
 
 <!-- p. 43 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 41 -->
 
 Graphique 6 : Évolution de la composition des recettes de fonctionnement des collectivités, par strate, en 2012 et en 2024 (en %)
 
@@ -938,7 +912,6 @@ Dans le même temps, la part des concours financiers de l’État a nettement di
 Au total, en 2025, les collectivités territoriales ont reçu 52,7 Md€ de TVA affectée, soit près d’un quart des recettes de la TVA nette (cf. graphique 7).
 
 <!-- p. 44 -->
-<!-- entete-page: 42 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Graphique 7 : Affectation des recettes de TVA (en %)
 
@@ -961,7 +934,6 @@ Etat Collectivites territoriales Sécurité sociale Audiovisuel public
 Source : CPO, à partir des données d’exécution annexées aux PLF.
 
 <!-- p. 45 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 43 -->
 
 Tableau 2 : Impôts et taxes perçus par les collectivités locales en 2014 et
 
@@ -997,7 +969,6 @@ Tableau 2 : Impôts et taxes perçus par les collectivités locales en 2014 et
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 44 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ### 3. Les réformes ont concentré les impôts locaux directs sur le « bloc communal » et fragilisé le financement des départements, fortement exposés à la volatilité des DMTO
 
@@ -1018,7 +989,6 @@ En 2024, les recettes fiscales représentaient 64 % de leurs recettes de fonctio
 [^10]: 10 Un mécanisme de coefficient correcteur a également été instauré afin de neutraliser les écarts entre le produit de taxe d'habitation perdu et le produit de taxe foncière transféré (cf. Encadré 43).
 
 <!-- p. 47 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 45 -->
 
 - les impôts locaux acquittés par les entreprises (CFE, IFER et TASCOM) occupent en revanche une place modeste (0,7 % des recettes), l’essentiel des produits étant affectés aux intercommunalités ;
 
@@ -1027,7 +997,6 @@ La fiscalité transférée occupe une place modeste dans le panier de ressources
 Les intercommunalités, dont les impôts et taxes représentaient 75 % des recettes de fonctionnement en 2024, ont en revanche enregistré une nette contraction de la part de la fiscalité directe dans leur panier de recettes. En effet, les bases sur lesquelles les établissements industriels étaient assujettis à la cotisation foncière des entreprises (CFE) et à la TFPB ont été réduites de moitié en 2021. En outre, les intercommunalités ont perdu en 2023 la part de la CVAE qui leur était jusque-là attribuée. Les pertes de recettes résultant de ces réformes ont été compensées par l’État, par des allocations compensatrices pour la réduction des bases industrielles et par des fractions de TVA pour la suppression de la CVAE, qui représentent désormais un tiers de leurs recettes de fonctionnement.
 
 <!-- p. 48 -->
-<!-- entete-page: 46 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Tableau 3 : Impôts et taxes perçus par le « bloc communal »
 
@@ -1063,7 +1032,6 @@ Tableau 3 : Impôts et taxes perçus par le « bloc communal »
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 47 -->
 
 Encadré 3 : Fiscalité locale et intégration intercommunale
 
@@ -1074,7 +1042,6 @@ Source : CPO ; « L’intégration fiscale des intercommunalités », bulletin d
 [^11]: 11 Le CIF permet de mesurer le degré d’intégration d’un EPCI à fiscalité propre et de ses communes à travers le rapport entre la fiscalité qu’il lève et la totalité de la fiscalité levée sur son territoire par les communes, l’EPCI et les syndicats éventuels. Il constitue ainsi un indicateur de la part des compétences exercées au niveau de l’EPCI.
 
 <!-- p. 50 -->
-<!-- entete-page: 48 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 #### 3.2. Le panier de ressources des départements, fortement exposé à la volatilité des DMTO, apparaît de moins en moins adapté au financement de dépenses sociales structurellement dynamiques et largement contraintes
 
@@ -1091,7 +1058,6 @@ Alors qu'ils disposaient d'un panier diversifié associant fiscalité foncière,
 Les impôts transférés occupent désormais une place centrale dans le financement des départements. En 2025 les impôts d’État transférés (TVA, accise sur les énergies et TSCA), sans pouvoir de taux ni d’assiette pour les départements, représentaient ainsi près de la moitié de leurs ressources, tandis que les DMTO constituaient 16 % de leurs recettes de fonctionnement. Les impôts locaux directs, qui s’élevaient encore à près d’un tiers de leur panier de ressources en 2014, ne représentent plus que 5 % des recettes, tandis que plus d’un quart de leurs recettes de fonctionnement (28 %) provient de la TVA.
 
 <!-- p. 51 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 49 -->
 
 Tableau 4 : Composition comparée des recettes des départements
 
@@ -1125,7 +1091,6 @@ Dans le même temps, les compétences sociales des départements ont été conso
 [^12]: 12 En 2014 puis en 2015, la loi MAPTAM puis la loi NOTRe ont recentré les départements sur leurs compétences sociales et de solidarité. Les dépenses d'allocations individuelles de solidarité (RSA, APA, PCH), peu pilotables et sensibles aux évolutions démographiques et sociales, représentent une part croissante de leurs dépenses de fonctionnement.
 
 <!-- p. 52 -->
-<!-- entete-page: 50 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Cette évolution a créé une incohérence entre, d’une part, des dépenses structurellement dynamiques et largement contraintes, et, d’autre part, un panier de recettes fortement exposé aux fluctuations du marché immobilier. Les DMTO, qui représentaient 16 % des recettes des départements en 2025, ont en effet un rendement qui résulte directement de la conjoncture immobilière. En 2024, le recul des ventes immobilières (-7,5 %) et des prix des logements anciens (-2 %) a ainsi conduit à un recul inédit de l’épargne brute13 des départements (-32 % sur une année), qui s’est établi à 6,9 % en 2024, contre 14,6 % pour les communes, 18,2 % pour les EPCI et 19,2 % pour les régions. En 2024, plus d’un département sur trois présentait un taux d’épargne brute inférieur au seuil d’alerte de 7 % et douze départements affichaient une épargne nette négative. La situation s’est ensuite nettement redressée en 2025 puisque le taux d’épargne brute moyen des départements est remonté à 8,9 %, tiré par la reprise du marché de l’immobilier et du produit des DMTO (+20,4 %)14 dont le taux maximal a par ailleurs été relevé.
 
@@ -1134,7 +1099,6 @@ Les finances des départements apparaissent ainsi particulièrement exposées au
 [^13]: 13 Le taux d’épargne brute rapporte l’épargne brute (recettes réelles de fonctionnement diminuées des dépenses réelles de fonctionnement) aux recettes réelles de fonctionnement. 14 DGCL, BIS n° 212, « Les finances des départements en 2025 ».
 
 <!-- p. 53 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 51 -->
 
 Graphique 8 : Évolution du taux d’épargne brut, des recettes et des dépenses de fonctionnement des départements entre 2015 et 2025 (Md€)
 
@@ -1183,7 +1147,6 @@ Source : CPO, à partir des données de la DGCL issues des comptes des départem
 Le panier de ressources des régions est composé de TVA transférée  pour plus de la moitié (53 %), de l’accise sur les énergies (20 %), de la taxe régionale sur les certificats d’immatriculation automobile (8 %), des concours financiers de l’État (7 %), et de subventions (7 %).
 
 <!-- p. 54 -->
-<!-- entete-page: 52 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Cette évolution du panier de recettes a été plutôt favorable aux régions.  La part croissante de la TVA dans les ressources des régions leur a permis de bénéficier d’une recette généralement dynamique, dans un contexte de stabilité de la DGF pour les autres strates de collectivités qui continuent à en percevoir (communes, intercommunalités et départements). Leur taux d'épargne brute s’est établi à 20 % en 2025, contre 15 % pour les communes, 18 % pour les EPCI et 9 % pour les départements. Ce taux d’épargne plus élevé est toutefois cohérent avec la proportion plus forte des dépenses d’investissement dans les budgets régionaux (37 % de leurs dépenses, contre 16 % pour les départements et 27 % pour le « bloc communal »)15.
 
@@ -1192,7 +1155,6 @@ En revanche, les régions ne disposent plus que d’un pouvoir de taux résiduel
 15 Leurs principaux postes de dépenses sont les transports ferroviaires régionaux (TER), les lycées, la formation professionnelle, l’apprentissage, le développement économique et les infrastructures de transport. Leur taux d’endettement est passé de 85 % des recettes de fonctionnement en 2012 à 122 % en 2024. 16 Depuis le 1er août 2025, les régions ne disposent plus de la faculté de majorer le tarif de l’accise sur les énergies perçue sur les gazoles et les essences. 17 La loi de finances pour 2025 a introduit la possibilité pour les régions d’instaurer un versement mobilité régional et rural (VMRR). Le conseil régional peut en fixer le taux, dans la limite de 0,15 % de l’assiette constituée de l’ensemble des rémunérations soumises à cotisations patronales d’assurance maladie, soit le brut sécurité sociale. Ce taux peut être modulé, voire être égal à zéro, dans certaines zones du territoire régional, notamment au niveau d’un EPCI. Le VMRR est dû par toute entreprise qui emploie au moins 11 salariés dans le ressort de la région qui l’a instauré. Cette nouvelle contribution s’ajoute aux versements éventuellement déjà dus (versement mobilité et versement mobilité additionnel). Elle est versée par l’employeur suivant les mêmes modalités. Elle s’applique en France métropolitaine et dans la collectivité de Corse ainsi que, depuis la LFI pour 2026, dans les collectivités de l’article 73 de la Constitution (Guadeloupe, Guyane, Martinique, La Réunion et Mayotte). La région Île-de-France n'est pas concernée. Les régions PACA et Occitanie l’ont instauré sur tout ou partie de leur territoire en 2025.
 
 <!-- p. 55 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 53 -->
 
 Tableau 5 : Composition comparée des recettes de fonctionnement des
 
@@ -1227,7 +1189,6 @@ Les réformes des impôts locaux conduites depuis 2018, qui visaient à soutenir
 En effet, ces suppressions de recettes, qui n’ont pas été accompagnées d’une modification des compétences locales, ont été intégralement compensées aux collectivités par l’État :
 
 <!-- p. 56 -->
-<!-- entete-page: 54 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - depuis 2021, la suppression de la THRP est compensée, pour les communes, par la réaffectation de la part départementale de la TFPB et, pour les EPCI à fiscalité propre et la Ville de Paris, par l’attribution de fractions de TVA. Les recettes de TFPB des départements et des collectivités exerçant les compétences de ces derniers ont été compensées par l’affectation d’une autre fraction de TVA18 ;
 
@@ -1242,7 +1203,6 @@ Compte tenu de l’ampleur de ces transferts, la question de la contribution des
 [^18]: 18 Entre 2018 et 2020, la suppression progressive de la THRP pour les 80 % de foyers fiscaux ayant les revenus les moins élevés a été compensée à l’euro – l’euro aux communes et aux EPCI par des dégrèvements d’impôts pris en charge par l’État. 19 Voir « L'évolution de la répartition des impôts locaux entre ménages et entreprises et la (dé)territorialisation de l'impôt », Cour des comptes, janvier 2025.
 
 <!-- p. 57 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 55 -->
 
 Tableau 6 : Pertes et gains de recettes pour le budget général de l’État
 
@@ -1273,7 +1233,6 @@ imputable aux réformes des impôts locaux en 2023 par rapport
 [^20]: 20 Voir la note d’étape remises aux ministres de l'aménagement du territoire et de la décentralisation et de l’action et des comptes publics en juillet 2026.
 
 <!-- p. 58 -->
-<!-- entete-page: 56 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 # Chapitre II - La fiscalité locale pèse moins sur les ménages et les entreprises, mais les inégalités entre territoires et entre contribuables persistent
 
@@ -1290,7 +1249,6 @@ Selon les estimations de la Cour des comptes21, les impôts locaux acquittés pa
 [^21]: 21 Voir Cour des comptes, « L’évolution de la répartition des impôts locaux entre ménages et entreprises et la (dé)territorialisation de l’impôt », janvier 2025.
 
 <!-- p. 59 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 57 -->
 
 Graphique 9 : Impôts locaux acquittés par les contribuables en 2017 et
 
@@ -1321,7 +1279,6 @@ L’Institut des politiques publiques (IPP), qui chiffre pour sa part la progres
 [^22]: 22 « Effets redistributifs des mesures socio-fiscales du quinquennat 2017-2022 à destination des ménages », Institut des politiques publiques, mars 2022. 23 En 2010, le CPO soulignait que la taxe d'habitation était mitée par la multiplication des abattements, exonérations, plafonnements et dégrèvements financés par l'État, qui réduisaient la part effectivement acquittée par les contribuables, complexifiaient l'impôt et distendaient le lien entre les contribuables, les collectivités bénéficiaires et le financeur réel de l'impôt.
 
 <!-- p. 60 -->
-<!-- entete-page: 58 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Ces évaluations ne tiennent pas compte des effets de retour liés aux autres impôts locaux. Pour les propriétaires, les gains de la réforme ont été réduits par la dynamique de la taxe foncière.
 
@@ -1342,7 +1299,6 @@ Les entreprises retirent des avantages des services publics locaux et des invest
 [^24]: 24 Richard A. Musgrave, 1959. « The Theory of Public Finance », ch. 4, “The Benefit Approach," pp. 71-89. Le principe d’équivalence considère l'impôt non pas comme une contrainte pure, mais comme le prix à payer pour les services publics consommés.
 
 <!-- p. 61 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 59 -->
 
 produit total. Les impôts locaux frappant les entreprises sont principalement des impôts fonciers, assis sur les valeurs locatives cadastrales des immeubles qu’elles détiennent (taxes foncières, CFE, TEOM), mais également sur les salaires (versement mobilité).
 
@@ -1377,7 +1333,6 @@ En 2021, deux réformes ont cherché à réduire la fiscalité locale pesant sur
 [^25]: 25 Définie aux articles 1586 quinquies et suivants du CGI, la CVAE a été instituée par la loi de finances initiale pour 2010 comme composante de la contribution économique territoriale (CET), en remplacement de la taxe professionnelle (encadré 3). La CVAE est un impôt de production assis sur la valeur ajoutée des entreprises dont le chiffre d’affaires dépasse 0,5 M€. Son assiette est plafonnée à 80 % du chiffre d'affaires pour
 
 <!-- p. 62 -->
-<!-- entete-page: 60 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - la loi de finances pour 2021 a par ailleurs divisé par deux les bases d’imposition27 des locaux industriels assujettis à la TFPB et à la CFE, permettant une baisse ciblée des impôts de production évaluée à - 4,5 Md€ en 2025. Selon les données de la DGFIP, les baisses des bases de la CFE ont bénéficié à hauteur de 83 % aux entreprises de l’industrie manufacturière et de la production et distribution d’électricité, dont les bases ont baissé de -43 % entre 2020 et 2021. S’agissant de la TFPB, la baisse des bases a principalement concerné les secteurs de l’industrie manufacturière (-48 %), de la production et de .la distribution d’eau (-45 %), et du transport et de l’entreposage (-45 %).
 
@@ -1386,7 +1341,6 @@ Au total, ces deux réformes ont réduit la charge fiscale locale des entreprise
 les entreprises dont le chiffre d'affaires est inférieur ou égal à 7,6 M€, et à 85 % au-delà de ce seuil. Le taux applicable est national et progressif, fonction du chiffre d’affaires. 26 Depuis 2023, le produit de la CVAE est affecté à l’État et les collectivités locales reçoivent en compensation une fraction de la TVA. Afin de contenir le déficit public, la suppression complète de la CVAE a été différée à plusieurs reprises. Le projet de loi de finances pour 2026 prévoit désormais sa suppression en 2028. 27 Les bases d’imposition correspondent à l’assiette fiscale sur laquelle s’applique le taux d’imposition pour calculer le montant dû par le contribuable. La réforme a modifié les règles d’évaluation des valeurs locatives des établissements industriels relevant de la méthode comptable. Les paramètres de calcul, notamment les taux appliqués aux immobilisations industrielles, ont été ajustés de manière à aboutir à une diminution de 50 % des bases taxables. Entre 2020 et 2021, les bases de CFE et de TFPB ont baissé respectivement de 18 % et de 11 %. 28 Hors CVAE. Cependant, depuis 2023, le produit résiduel de la CVAE (4,0 Md€ en 2025) est intégralement affecté à l’État, ce qui prive en droit cet impôt de tout caractère local. Il continue d’être acquitté par les entreprises dont le chiffre d’affaires annuel hors taxes dépasse 500 000 €. 29 Voir « Les impôts de production en 2024 », DGFiP Statistiques n°47, mai 2026. Les impôts de production sont des versements obligatoires sans contrepartie qui frappent la production et l’importation de biens et services, l’emploi de main d’œuvre et la propriété ou l’utilisation de terrains, de bâtiments et d’autres actifs utilisés à des fins de
 
 <!-- p. 63 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 61 -->
 
 Graphique 10 : Évolution de la fiscalité locale acquittée par les
 
@@ -1423,7 +1377,6 @@ Prévue à l’origine pour 2024, la suppression totale de la CVAE a été repor
 production. Les impôts sur la production pèsent sur les coûts de production et suscitent des distorsions quant au choix des modes de production et de la fixation des prix tout au long de la chaîne de production de la valeur ajoutée. Ils sont ainsi réputés affecter la productivité et la compétitivité des entreprises, l’activité économique et l’emploi.
 
 <!-- p. 64 -->
-<!-- entete-page: 62 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 d’autres impôts aux effets particulièrement distorsifs, tels que la C3S, devraient être réduits en priorité30.
 
@@ -1442,7 +1395,6 @@ Dans ce modèle, l’allocation efficace des ressources suppose néanmoins qu’
 [^30]: 30 « Tracer un cadre fiscal et social pluriannuel pour l’industrie française », CPO, septembre 2025. 31 Voir C. M. Tiebout, « A Pure Theory of local expenditures », Journal of Political Economy, vol. 64, n° 5, 1956 ; et Wallace E. Oates, « Fiscal federalism », 1972. 32 Rapport Woerth, rapport de la commission d’enquête du Sénat consacrée en juin 2025 à la libre administration des collectivités territoriales (I, A, 2). Rapport d'information de l'Assemblée nationale sur l'autonomie financière (Juillet 2026)-Stéphane Delautrette au nom de la délégation aux collectivités territoriales et à la décentralisation. Rapport d’information du Sénat sur la compensation des suppressions de fiscalité locale (Juillet 2026) – Rapporteurs : Bernard Delcros, Nadine Bellurot et Thierry Cozic (Délégation aux collectivités territoriales du Sénat). Rapport de la Cour
 
 <!-- p. 65 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 63 -->
 
 contribuables et les collectivités. Il est notamment fait valoir que le lien fiscal entre contribuables et collectivités est aujourd’hui trop flou pour inciter les collectivités locales à modérer spontanément la dynamique de leurs dépenses. Cette situation aurait par ailleurs réduit les incitations des collectivités du « bloc communal » à accueillir de nouvelles activités économiques et de nouveaux logements. Pour renforcer à nouveau le lien de responsabilité entre l’élu et le citoyen, le rapport Woerth recommandait ainsi de garantir à chaque niveau de collectivités une ressource fiscale assortie d’un pouvoir de taux33.
 
@@ -1457,7 +1409,6 @@ contribuables et les collectivités. Il est notamment fait valoir que le lien fi
 des comptes sur la répartition des impôts locaux (Janvier 2025) Rapport de la Commission d’enquête du Sénat sur la libre administration (Juillet 2025) 33 Pour le « bloc communal », le rapport préconise de préserver le pouvoir de taux existant sur la fiscalité foncière ; pour les départements, d’affecter une fraction territorialisée de CSG assortie d’un pouvoir de taux encadré, en cohérence avec leurs compétences sociales ; pour les régions, de leur attribuer une fraction territorialisée d’impôt sur les sociétés, également assortie d’un pouvoir de taux. Ces transferts devaient être réalisés à prélèvements obligatoires constants et accompagnés de mécanismes de péréquation, afin de rétablir un lien entre le « citoyen-électeur » et le « citoyen-contribuable ».
 
 <!-- p. 66 -->
-<!-- entete-page: 64 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - enfin, les leviers fiscaux qui restent à la main des régions ne permettent pas d’établir un lien clair et direct : la taxe sur les certificats d’immatriculation automobile, dont les régions fixent le tarif du cheval fiscal, est un impôt direct, mais acquitté de manière ponctuelle, qui ne concerne qu’une partie des contribuables et qui ne représente qu’une part modeste des recettes régionales, largement dominées par les fractions de TVA.
 
@@ -1474,7 +1425,6 @@ des comptes sur la répartition des impôts locaux (Janvier 2025) Rapport de la 
 [^34]: 34 Contrairement à la TFPB, la THRS est un impôt dû par l’occupant, et non par le propriétaire. Pour autant, le redevable n’est pas nécessairement électeur de la commune. Par ailleurs, le produit de la THRS peut atteindre des montants sans commune mesure avec les besoins de financement d’une commune de taille comparable ne bénéficiant pas d’une telle assiette fiscale, créant des écarts importants de ressources qui ne reflètent ni la population permanente ni les charges ordinaires de gestion locale.
 
 <!-- p. 67 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 65 -->
 
 - en pratique, les écarts importants de potentiel fiscal, déterminants pour le niveau de ressources d'une commune dépendent davantage de l’implantation historique que des décisions prises par l'équipe municipale.
 
@@ -1487,7 +1437,6 @@ Si le lien fiscal constitue un mécanisme utile de responsabilisation des élus 
 [^35]: 35 Voir les baromètres des prélèvements fiscaux et sociaux en France réalisées par le CPO, notamment les éditions de 2021, 2023 et 2025. Plusieurs facteurs structurels expliquent cette faible lisibilité : la prolifération des taxes affectées, qui brouille la compréhension globale du budget de l'État ; le nombre d'exonérations, de dérogations et de réductions et de crédits d'impôt, qui rend l'impôt progressif illisible et imprévisible pour les citoyens ; les nombreuses taxes à faible rendement, qui complexifient le système.
 
 <!-- p. 68 -->
-<!-- entete-page: 66 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ### 3. La fiscalité locale, qui repose désormais sur un nombre plus limité de contribuables, demeure inéquitable
 
@@ -1498,7 +1447,6 @@ La suppression de la THRP a éliminé un impôt payé par 25,3 millions de redev
 [^36]: 36 « Face à l’essoufflement démocratique, réformer les institutions », Conseil d’analyse économique, juin 2026. 37 Gonçalves S. (2014) « The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil », World Development, 53, p. 94-110. ; Sihotang A. (2024) « Does participatory budgeting improve public service performance? Evidence from New York City », Public Management Review, 26(11) ; Abbott J., McKiernan K. et McNulty S. (2024) « Technocracy for the People? The Impact of Government-Imposed Democratic Innovations on Governance and Citizen Well-Being », Comparative Political Studies, 57(2) 38 Feld L. P. et Matsusaka J. G. (2003), « Budget Referendums and Government Spending: Evidence from Swiss Cantons », Journal of Public Economics, 87(12), p. 2703-2724 ; Funk P. et Gathmann C. (2011), « Does Direct Democracy Reduce the Size of Government? New Evidence from Historical Data, 1890–2000 », The Economic Journal, 121(557), p. 1252-1280.
 
 <!-- p. 69 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 67 -->
 
 Tableau 8 : Evolution du nombre de redevables et de l’impôt net moyen
 
@@ -1521,7 +1469,6 @@ Seuls les propriétaires continuent ainsi de supporter un impôt local direct à
 [^39]: 39 Taxe additionnelle communale de 1,2 %.
 
 <!-- p. 70 -->
-<!-- entete-page: 68 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Graphique 11 : Évolution du produit de la taxe foncière acquittée par les
 
@@ -1570,7 +1517,6 @@ Au-delà des différences de taux votés, les disparités ont principalement pou
 [^40]: 40 « Pour une fiscalité du logement plus cohérente », CPO, décembre 2023, p. 50-52. Voir également « Les ménages au patrimoine immobilier le plus élevé paient relativement moins de taxe foncière que les ménages les moins dotés », Insee Analyses n° 91, décembre 2023.
 
 <!-- p. 71 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 69 -->
 
 - d’abord, les tarifs au mètre carré établis par secteur n’ont pas été réévalués depuis 1970, leur actualisation se limitant à l’application d’un coefficient annuel national fixé par la loi de finances (article 1518 bis du CGI) à l’ensemble des biens, sans tenir compte des évolutions contrastées du marché au sein du territoire ;
 
@@ -1583,7 +1529,6 @@ Ces bases cadastrales « obsolètes et inéquitables », déterminées à l’is
 [^41]: 41 La France n’est pas un cas isolé en Europe puisque d’autres pays ont assis leur fiscalité foncière sur des bases cadastrales obsolètes, comme le Luxembourg (les bases datent de 1941), l’Autriche (1973), la Belgique (1975) ou encore le Royaume-Uni (1991). 42 Les valeurs locatives cadastrales tiennent compte, outre des caractéristiques physiques du local (surface, état, situation), de ses éléments de confort. Certains équipements – notamment l’eau courante, le gaz, l’électricité, les installations sanitaires, le chauffage ou les ascenseurs – sont ainsi convertis en « équivalences superficielles » et ajoutés à la surface réelle du logement pour déterminer sa surface pondérée servant au calcul de la valeur locative cadastrale. 43 Cour des comptes, Rapport public annuel 2009, chapitre « L’assiette des impôts locaux : la détermination des bases cadastrales et leur gestion par les services de l’État ». Dans son rapport de 2010 susmentionné, le CPO pointait l'obsolescence critique des valeurs locatives cadastrales qui servent de base au calcul des impôts locaux, en dénonçait les conséquences dommageables du point de vue de l’équité fiscale, de la lisibilité pour le contribuable et de l’efficacité pour les collectivités et intercommunalités.
 
 <!-- p. 72 -->
-<!-- entete-page: 70 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - des inégalités liées à la dynamique des prix du foncier puisque les VLC, qui ne tiennent pas compte de la valeur du foncier, avantagent relativement les propriétaires de logement dans les zones où sa valeur a le plus augmenté ;
 
@@ -1596,7 +1541,6 @@ Comme le soulignait déjà le CPO en 2010, l’absence de mise à jour des VLC f
 [^44]: 44 Si la fiscalité locale n’a pas vocation à assurer une fonction de redistribution, il peut être noté que la taxe foncière est un impôt régressif : selon l’Insee, elle représente environ 2,5 % du revenu disponible pour les trois quarts des ménages propriétaires, plus de 4 % pour les 20 % les plus modestes, et moins de 2 % pour les 1 % les plus aisés. Voir « Les ménages au patrimoine immobilier le plus élevé paient relativement moins de taxe foncière que les ménages les moins dotés », Insee Analyses, n°91, Mathias André et Olivier Meslin, décembre 2023.
 
 <!-- p. 73 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 71 -->
 
 ### 4. Les disparités de ressources entre collectivités territoriales restent importantes et ne sont que partiellement corrigées par les mécanismes de péréquation
 
@@ -1613,7 +1557,6 @@ En 2010, le CPO constatait que la dispersion du potentiel fiscal entre collectiv
 [^46]: 46 Le potentiel fiscal des départements de France métropolitaine varie entre 362 euros par habitant en Lozère à 1 082 euros par habitant à Paris. 47 Écart mesuré à partir du rapport entre les potentiels financiers par habitant du premier et du 99ème centile, qui s’est établi à 4,6 entre 2025.
 
 <!-- p. 74 -->
-<!-- entete-page: 72 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p074-t164 pages=74 -->
 | Encadré 5 : Le potentiel fiscal et le potentiel financier |
@@ -1632,7 +1575,6 @@ Source : DGCL, « Guide pratique de la dotation globale de fonctionnement », ma
 Le potentiel fiscal est tout d’abord très inéquitablement réparti entre communes. En moyenne, il s’est établi à 834 euros par habitant en 2025, mais les écarts sont très importants (cf. graphique 12) : En 2025, le potentiel fiscal par habitant était supérieur ou égal à 1 217 € pour les 10 % des communes les mieux dotées, et inférieur à 520 € pour les 10 % les moins dotées.
 
 <!-- p. 75 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 73 -->
 
 Graphique 12 : Distribution du potentiel fiscal par habitant des
 
@@ -1645,7 +1587,6 @@ Les écarts s’expliquent en partie par la taille des communes : en moyenne, le
 Cette concentration est également visible pour les ressources issues de la fiscalité économique postérieure à la suppression de la taxe professionnelle : elles atteignent 377 € par habitant dans les communes de plus de 200 000 habitants, contre 182 € dans celles de moins de 500 habitants.
 
 <!-- p. 76 -->
-<!-- entete-page: 74 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Tableau 9 : Principaux indicateurs de ressources des communes de
 
@@ -1680,7 +1621,6 @@ Les écarts de potentiel fiscal peuvent aussi être élevés entre communes comp
 - les écarts sont aussi fonction des caractéristiques socio-économiques des territoires. Ces écarts de potentiel fiscal ont des conséquences directes sur les choix de gestion, et sur le niveau de sollicitation des contribuables. En effet, les communes les mieux dotées peuvent dégager davantage de recettes à taux donné ou, à niveau de recettes comparable, appliquer des taux plus faibles, tandis que les communes disposant de bases plus étroites sont davantage contraintes de solliciter leurs contribuables pour financer leurs dépenses. Les données font ainsi apparaître une relation nette entre richesse fiscale et effort fiscal48 . Entre le premier et le neuvième décile de potentiel fiscal, celui-ci est multiplié par 2,3, passant de 520 euros à 1 217 euros par habitant, tandis que l’effort fiscal moyen diminue de 104 % à 100 %. L’écart est particulièrement marqué pour les communes les plus riches : celles du dernier dixième présentent un effort fiscal moyen de 93 %, soit 11 points de moins que celles des deux premiers dixièmes.
 
 <!-- p. 77 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 75 -->
 
 Tableau 10 : Potentiel financier et effort fiscal moyen des communes par
 
@@ -1708,7 +1648,6 @@ Les écarts de potentiel fiscal, bien qu’en légère réduction depuis 2010, r
 [^48]: 48 L'effort fiscal correspond au rapport entre les recettes réellement perçues par la collectivité au titre des impôts locaux et son potentiel fiscal (la richesse théorique du territoire). Il mesure la pression qu'une collectivité fait peser sur ses contribuables locaux.
 
 <!-- p. 78 -->
-<!-- entete-page: 76 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Graphique 13 : Évolution de la distribution du potentiel fiscal par
 
@@ -1761,7 +1700,6 @@ La distribution du potentiel financier, qui intègre la dotation forfaitaire de 
 [^49]: 49 Le potentiel fiscal des départements repose désormais sur une part importante de TVA transférée, ce qui lui a fait perdre de son sens. Il comprend les DMTO (montant moyen sur les cinq derniers exercices), les fractions de TVA accordées en compensation de la TFPB et de la CVAE, et les IFER.
 
 <!-- p. 79 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 77 -->
 
 Figure 1 : Répartition du revenu fiscal de référence et du potentiel
 
@@ -1788,7 +1726,6 @@ Tableau 11 : Dispersion du potentiel fiscal et du potentiel financier des
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 78 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 #### 4.2. Les mécanismes de péréquation réduisent en partie les inégalités de ressources entre collectivités, mais leur portée demeure limitée et leurs effets sont insuffisamment évalués
 
@@ -1799,7 +1736,6 @@ Depuis l’entrée en vigueur de la loi constitutionnelle du 28 mars 2003 relati
 [^50]: 50 « Évaluation des effets péréquateurs des concours de l’État aux collectivités locales », Guy Gilbert et Alain Guengant, Commissariat général du plan, mars 2004. En 2001, les disparités de dépenses par habitant entre communes tenaient pour deux tiers aux disparités de ressources, pour un quart aux disparités de charges, le reste, soit moins d’un dixième, pouvant être interprété comme des disparités de préférences.
 
 <!-- p. 81 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 79 -->
 
 Encadré 6 : Ressources territorialisés et besoins de péréquation
 
@@ -1818,7 +1754,6 @@ Malgré un nombre important de dispositifs, le volume financier des ressources p
 La péréquation verticale (10,0 Md€ en 2025) consiste en une modulation des concours de l’État aux collectivités destinée à avantager celles qui étaient initialement les moins dotées. Elle représente plus des deux tiers de l’effort total et s’appuie principalement sur la dotation globale de fonctionnement. Elle représente désormais plus d’un tiers de la masse globale de la DGF (36 %), contre seulement 12 % en 2004. Cette part est plus élevée pour les communes (50 %) que pour les intercommunalités (30 %) et les départements (19 %). L’accroissement des volumes dédiés à la péréquation au sein de la DGF s’est accompagné de réformes des modalités de répartition d’une partie des enveloppes concernées afin d’en améliorer le ciblage51.
 
 <!-- p. 82 -->
-<!-- entete-page: 80 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 En revanche, la péréquation horizontale (3,9 Md€ en 2025) qui consiste à prélever des ressources sur certaines collectivités pour les réaffecter à d’autres a stagné, voire reculé ces dernières années, en raison des « défis d’acceptabilité de la péréquation horizontale, qui revient en effet à redistribuer les ressources des collectivités les plus aisées vers les moins aisées, suscitant des tensions entre collectivités prélevées et collectivités bénéficiaires »52.
 
@@ -1829,7 +1764,6 @@ Au sein de l'OCDE, la majorité des pays membres mettent en œuvre des dispositi
 [^51]: 51 La dotation de solidarité urbaine (DSU), la dotation d’intercommunalité et la dotation d’aménagement des communes d’Outre-mer (DACOM) ont ainsi été réformées en 2017, 2019 et en 2020. 52 Rapport d’information (2025) sur les fractures territoriales et la péréquation, la commission des finances de l’Assemblée nationale. 53 Voir le rapport annuel 2026 de la Cour des comptes, p.484 ; ainsi que son rapport relation à « La dotation globale de fonctionnement », 2024.
 
 <!-- p. 83 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 81 -->
 
 Tableau 12 : Évolution des dispositifs de péréquation des ressources du
 
@@ -1861,7 +1795,6 @@ Au-delà des volumes financiers limités, la Cour des comptes54 souligne, dans s
 [^54]: 54 Cour des comptes, Rapport public annuel 2026, p. 483.
 
 <!-- p. 84 -->
-<!-- entete-page: 82 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - une prise en compte insuffisante des charges. Certains dispositifs sont répartis essentiellement en fonction des ressources, sans mesurer correctement, voire pas du tout, les besoins auxquels les collectivités doivent faire face. La DNP ne comporte ainsi aucun critère de charges. Les trois fractions de la DSR ne prennent pas en compte le revenu des habitants, alors que celui-ci conditionne notamment la capacité des communes rurales à relever la taxe foncière. Pour les départements, la DFM (dotation de fonctionnement minimale) ne prend en compte ni le revenu ni les dépenses sociales, alors que celles-ci représentent 54 % de leurs charges de fonctionnement en 2024, et jusqu'à 69 % en intégrant les charges indirectes ; la DPU (dotation de péréquation urbaine) ne les appréhende que de manière approchée.
 
@@ -1876,7 +1809,6 @@ Au-delà des volumes financiers limités, la Cour des comptes54 souligne, dans s
 [^55]: 55 Pour le « bloc communal », il exclut notamment la taxe de séjour, dont le produit a atteint 1 Md€ en 2024 ; pour les départements, il ne prend pas en compte 5,1 Md€ de TSCA, 5,2 Md€ de droits d'accise sur les énergies et 0,4 Md€ de DGD ; les restitutions de frais de gestion de certains impôts locaux, soit 2,3 Md€ pour les départements et régions, sont également exclues. Pour les régions, l'indice de ressources utilisé pour le fonds de péréquation horizontale (FSR) omet notamment 5,2 Md€ de TVA compensant l'ancienne DGF et 10,4 Md€ de droits d'accise sur les énergies. 56 Contrairement aux médianes, les moyennes sont tirées vers le haut par les collectivités les plus riches. La Cour relève ainsi qu'en 2025 le potentiel financier moyen des départements atteint 681 € par habitant contre une médiane de 651 € ; pour les métropoles, l'écart est de 618 € contre 587 € et, pour les communes de plus de 100 000 habitants hors Paris, de 1 444 € contre 1 385 €.
 
 <!-- p. 85 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 83 -->
 
 Enfin, l’efficacité de la péréquation reste très imparfaitement évaluée. Jusqu’en 2026, les projets annuels de performances annexés aux projets de lois de finances ne présentaient que les volumes financiers consacrés à la péréquation verticale au sein de la DGF, et les volumes financiers consacrés à la péréquation horizontale. À compter de 2026, le projet de loi de finances comprend également un indicateur mesurant l’évolution de la dispersion du potentiel financier avant et après péréquation. Cet indicateur, qui reste imparfait, montre que les inégalités de ressources restent considérables malgré la péréquation :
 
@@ -1889,7 +1821,6 @@ Enfin, l’efficacité de la péréquation reste très imparfaitement évaluée.
 [^57]: 57 Ce chiffre correspond à la variation du coefficient de Gini calculé avant et après péréquation. 58 FNP DMTO, fonds de sauvegarde et concours CNSA.
 
 <!-- p. 86 -->
-<!-- entete-page: 84 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Ces inégalités de ressources ne sont pas corrélées à des disparités de niveau de charges qui pourraient également être objectivées, mais s’ajoutent souvent à celles-ci.
 
@@ -1900,7 +1831,6 @@ Depuis 2010, les suppressions et réductions d'impôts locaux ont toutes été a
 Ces mécanismes de compensation reposent sur un principe de compensation des produits historiques des impôts supprimés, qui contribue à figer les situations territoriales. Ils répondent ainsi plus à une logique de maintien de situations passées qu'à une logique de répartition en fonction des besoins réels de financement des collectivités. Les modalités de répartition de la TVA affectées aux régions sont à cet égard particulièrement illustratives (cf. encadré 7).
 
 <!-- p. 87 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 85 -->
 
 <!-- tableau id=p087-t188 pages=87 -->
 - **Titre** : Encadré 7 : La répartition des fractions de TVA entre les régions
@@ -1924,7 +1854,6 @@ Par ailleurs, la superposition progressive de dispositifs de compensation contri
 [^59]: 59 L'article 78 de la loi de finances pour 2010 a institué deux mécanismes complémentaires pour neutraliser les effets de la suppression de la taxe professionnelle : la DCRTP, financée par l'État, qui vise à compenser les pertes de ressources subsistant après la réforme ; le FNGIR, assurant une redistribution entre collectivités gagnantes et perdantes. Leurs montants ont été calculés à partir des ressources fiscales de référence de 2010, puis stabilisés en 2013. Si les prélèvements et reversements du FNGIR
 
 <!-- p. 88 -->
-<!-- entete-page: 86 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - le coefficient correcteur, instauré en 2021, repose également sur une répartition historique des ressources, mais s'applique chaque année à des bases de taxe foncière évolutives.
 
@@ -1933,7 +1862,6 @@ Ces mécanismes pérennisent ainsi des modalités de répartition définies pour
 demeurent en principe fixes, la DCRTP a fait l'objet de minorations successives dans le cadre de la construction des lois de finances annuelle (mécanisme dit des « variables d'ajustement » des concours financiers de l'État).
 
 <!-- p. 90 -->
-<!-- entete-page: 88 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 # Chapitre III - Les capacités de modulation des ressources fiscales
 
@@ -1948,7 +1876,6 @@ La fiscalité locale remplit plusieurs fonctions : elle contribue au financement
 En France, la création de l’impôt et la détermination de ses éléments essentiels relèvent du Parlement. En vertu de l'article 34 de la Constitution, il appartient au législateur de fixer les règles concernant « l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures ». Si les collectivités ne disposent pas d’une autonomie fiscale qui leur permettrait par exemple, de créer un impôt dont le régime n’a pas été préalablement fixé par la loi60, elles peuvent moduler l’assiette et fixer le taux d’impositions obligatoires61, ou instaurer certaines impositions facultatives62 dans les conditions prévues par la loi63.
 
 <!-- p. 91 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 89 -->
 
 Depuis la loi constitutionnelle du 28 mars 2003, l’autonomie financière des collectivités territoriales est protégée par la Constitution.
 
@@ -1963,7 +1890,6 @@ Le troisième alinéa de l’article 72-2 prévoit en effet que « les recettes 
 [^66]: 66 Article LO 1114-3 du CGCT.
 
 <!-- p. 92 -->
-<!-- entete-page: 90 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Ce cadre résulte d’un compromis qui visait à protéger l’autonomie financière des collectivités sans pour autant figer leurs modalités de financement (cf. encadré 8).
 
@@ -1980,14 +1906,12 @@ Source : CPO.
 - en second lieu, le Conseil constitutionnel interprète la notion de ressource propre de manière large, ce qui l’a conduit à systématiquement valider les réformes de la fiscalité locale. À chaque fois qu’il a été saisi de dispositions législatives modifiant substantiellement les ressources des collectivités territoriales, le Conseil a validé les réformes67. Il n’a prononcé aucune censure sur le terrain de l’autonomie financière, et juge par ailleurs que le législateur n’est pas tenu de compenser à l’euro près les suppressions de recettes fiscales68. Surtout, le Conseil constitutionnel considère que les fractions de TVA affectées aux collectivités entrent dans le champ des ressources propres au sens de l’article 72-269, alors même qu’il revient au législateur d’en fixer le niveau et la répartition70, et que les collectivités ne disposent d'aucun pouvoir de modulation.
 
 <!-- p. 93 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 91 -->
 
 Le cadre de l’autonomie financière défini en 2003 a ainsi laissé au législateur une marge importante pour recomposer les ressources des collectivités sans mettre en cause la garantie organique. L'affectation de fractions d'impositions nationales, d’abord pour compenser des transferts de compétences, puis pour compenser les réformes fiscales (accise sur les énergies, TSCA puis fractions de TVA), ont même conduit à une nette progression des ratios de ressources propres, si bien qu’en 2023, les ratios d’autonomie financière du « bloc communal », des départements et des régions étaient supérieurs de 11,7 points, 15,5 points et 29,9 points aux planchers fixés par la loi organique (cf. graphique 14).
 
 67 Cf. notamment les décisions n° 2009-599 DC du 29 décembre 2009 relative à la suppression de la taxe professionnelle ; n° 2017-758 DC du 28 décembre 2017 relative à l’instauration d’un dégrèvement de la taxe d'habitation sur les résidences principales ; n° 2019-796 DC du 27 décembre 2019 relative à la suppression totale de la taxe d'habitation sur les résidences principales ; n° 2025-874 DC du 13 février 2025 relative au gel des fractions de TVA et le dispositif de lissage conjoncturel. 68 Cf. décision n° 2019-796 DC du 27 décembre 2019 relative à la suppression totale de la taxe d'habitation sur les résidences principales. Dès lors que le ratio d’autonomie financière reste supérieur au seuil organique, le législateur reste libre de supprimer des recettes fiscales affectées aux collectivités territoriales, sans que celles-ci aient droit à leur maintien au même niveau. 69 Cf. décision n° 2019-796 DC du 27 décembre 2019 relative à la suppression totale de la taxe d'habitation sur les résidences principales. 70 Cf. décision n° 2025-874 DC du 13 février 2025 relative au gel des fractions de TVA et le dispositif de lissage conjoncturel. En 2025, il a ainsi validé la constitutionnalité du dispositif de gel des fractions de TVA affectées aux collectivités prévu par la loi de finances, au motif que la minoration des recettes résultant de ce gel (0,35 % des ressources propres) n’était pas d’une ampleur suffisante pour porter atteinte à l’autonomie financière.
 
 <!-- p. 94 -->
-<!-- entete-page: 92 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Graphique 14 :  Évolution des ratios d'autonomie financière, par strate
 
@@ -2020,7 +1944,6 @@ Afin d’objectiver ce recul, le CPO a appliqué la grille d’analyse proposée
 [^71]: 71 Rapport des missions sur l'expérimentation et la différenciation territoriale et l'autonomie financière des collectivités territoriales, n° 912, déposé le mercredi 9 mai 2018 par M. Jean-René Cazeneuve, M.Arnaud Viala, M. Christophe Jerretie et M. Charles de Courson.
 
 <!-- p. 95 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 93 -->
 
 - l’autonomie fiscale de niveau intermédiaire qui tient également compte des impositions dont l’assiette est territorialisée et dont le taux effectif, fixé par l’assemblée délibérante, est généralement fixé par les collectivités au taux plafond déterminé par la loi (ce qui ajoute les DMTO affectés aux départements) ;
 
@@ -2049,7 +1972,6 @@ Le cadre de l’autonomie financière issu de la révision constitutionnelle de 
 Premièrement, il ne résulte pas du principe de libre administration des collectivités locales qu’elles bénéficient d’une autonomie fiscale. La Constitution prévoit expressément que l’impôt est du domaine de la loi (article 34) et que leurs marges de manœuvre fiscales peuvent être prévues mais qu’elles doivent être encadrées par le législateur.
 
 <!-- p. 96 -->
-<!-- entete-page: 94 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Deuxièmement, les comparaisons internationales montrent que les collectivités françaises disposent de marges de modulation fiscales cohérentes, et que certains pays, tels que l’Allemagne, combinent une autonomie locale plus poussée avec un pouvoir fiscal plus limité.
 
@@ -2064,14 +1986,12 @@ Afin de mieux cerner les spécificités du modèle français, le CPO a réalisé
 [^72]: 72 Il d’agit de la Suède, l’Allemagne, l’Espagne, la Pologne, l’Italie et du Royaume¬-Uni.
 
 <!-- p. 97 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 95 -->
 
 - en Italie, les recettes fiscales locales sont relativement moins importantes (4,6 % du PIB contre 6,3 % en France), mais elles sont majoritairement constituées de prélèvements dont les collectivités peuvent moduler les taux et allègements (4,4 points), notamment à travers la fiscalité immobilière communale et les prélèvements régionaux ;
 
 - enfin, en Pologne et au Royaume-Uni, la fiscalité locale occupe une place plus limitée (respectivement 3,6 % et 1,7 % du PIB).
 
 <!-- p. 98 -->
-<!-- entete-page: 96 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Graphique 15 : Comparaison du niveau et de la nature des recettes fiscales locales d’un échantillon de six pays en 2023 (en % du PIB)
 
@@ -2106,7 +2026,6 @@ Au sein de cet échantillon, les collectivités françaises se caractérisent do
 [^73]: 73 La France se distingue se distingue de ses voisins européens par la superposition de trois niveaux de collectivités territoriales (communes, départements et régions), auxquels s’ajoute les intercommunalités, ainsi que par un émiettement communal exceptionnel (34 874 communes au 1er janvier 2025, contre environ 10 750
 
 <!-- p. 99 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 97 -->
 
 Troisièmement, les marges de manœuvre financières des collectivités ne se limitent pas aux recettes fiscales sur lesquelles elles ont un pouvoir de taux et comprennent aussi les redevances dont l’assiette est territorialisée et dont elles fixent le tarif.
 
@@ -2117,7 +2036,6 @@ Enfin, il convient de rappeler que la politique fiscale des collectivités doit 
 en Allemagne, 8 100 en Espagne, 7 900 en Italie, 2 480 en Pologne, 370 au Royaume-Uni et 290 en Suède).
 
 <!-- p. 100 -->
-<!-- entete-page: 98 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p100-t185 pages=100 -->
 - **Titre** : Encadré 9 : Pouvoir de taux et efficacité économique
@@ -2140,7 +2058,6 @@ De nombreux élus locaux nourrissent le sentiment d’une perte de pouvoir de ta
 [^74]: 74 Voir C. M. Tiebout, « A Pure Theory of local expenditures », Journal of Political Economy, vol. 64, n° 5, 1956.
 
 <!-- p. 101 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 99 -->
 
 Toutefois, l’affaiblissement du lien fiscal entre les citoyens et leur commune ne doit pas être surestimé. En effet, contrairement aux départements et aux régions, le « bloc communal » conserve plusieurs impôts directs sur lesquels il exerce un pouvoir de taux significatif. Les communes continuent ainsi de disposer d'une capacité réelle de modulation de leurs ressources, de sorte que le lien contributif avec les contribuables demeure substantiellement plus fort que pour les autres niveaux de collectivités.
 
@@ -2155,7 +2072,6 @@ Les impôts fonciers sont des ressources dynamiques, dont les communes et les EP
 [^75]: 75 OCDE, Housing Taxation in OECD Countries, OECD Tax Policy Studies, n° 29, 2022, p. 74.
 
 <!-- p. 102 -->
-<!-- entete-page: 100 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Encadré 10 : Les mécanismes de modulation des impôts locaux
 
@@ -2174,7 +2090,6 @@ Entre 2019 et 2024, les taux moyens d’imposition des principaux impôts locaux
 [^76]: 76 Les règles de liaison applicables à la THRS ont été assouplies par les lois de finances pour 2025 et 2026. Depuis 2025, les communes dont le taux de THRS est inférieur à un seuil déterminé par référence au taux moyen départemental – ou national pour Paris – peuvent relever ce taux indépendamment de ceux des autres impôts locaux ; la LFI pour 2026 a encore élargi cette faculté en portant le seuil d’éligibilité de 75 % à 100 % du taux moyen de référence et la hausse maximale de 5 % à 10 % de ce taux moyen.
 
 <!-- p. 103 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 101 -->
 
 ##### Entre 2018 et 2025, le produit de la TFPB a progressé en moyenne de +3,7 % par an (cf. graphique 16) :
 
@@ -2231,7 +2146,6 @@ Source : DGFIP. Champ : taxe foncière sur les propriétés bâties, hors taxe d
 [^77]: 77 Voir « Les taxes foncières en 2025 », DGFIP Statistiques n°46, mai 2026. Jusqu'en 2017, le coefficient annuel de revalorisation était fixé chaque année par le législateur en loi de finances. Depuis 2018, les valeurs locatives des locaux d'habitation
 
 <!-- p. 104 -->
-<!-- entete-page: 102 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - un effet volume, relativement stable (environ +1,1 % par an), lié à l'augmentation du nombre et de la qualité des locaux imposables ;
 
@@ -2246,7 +2160,6 @@ Depuis 2021, les collectivités du « bloc communal » ont donc mobilisé leur p
 et des établissements industriels sont automatiquement revalorisées en fonction de l'évolution de l'indice des prix à la consommation harmonisé (IPCH) entre novembre N-2 et novembre N-1. 78 Les communes bénéficient d’une taxe additionnelle aux DMTO au taux de 1,2 %, dont le produit est perçu directement par les communes de plus de 5 000 habitants ou classées stations de tourisme et réparti par un fonds départemental de péréquation pour les autres communes. En 2024, elles ont ainsi perçu 3,8 Md€ à ce titre. 79 Voir Laurent Bach, Antoine Bozio, Paul Dutronc-Postel, Étienne Fize, Arthur Guillouzouic et Clément Malgouyres, « Évaluation de la réforme de la taxe d'habitation », Rapport IPP n° 48, Institut des politiques publiques, décembre 2023, 165 p et « L'évolution de la répartition des impôts locaux entre ménages et entreprises et la (dé)territorialisation de l'impôt », Cour des comptes, janvier 2025, p. 103. Tant l'évaluation économétrique de l'Institut des politiques publiques (IPP) que les travaux de la Cour des comptes concluent que cette réforme n'a pas significativement modifié, en moyenne, les décisions de taux des collectivités. 80 En cas d'adoption du régime de la fiscalité professionnelle unique (FPU), l'EPCI se substitue à ses communes membres pour la perception de la CFE. Afin d'éviter des
 
 <!-- p. 105 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 103 -->
 
 - les recettes de la TEOM sont tirées par la revalorisation des valeurs locatives cadastrales qui servent d’assiette, tandis que les taux ont connu des fluctuations.
 
@@ -2271,7 +2184,6 @@ Source : CPO, à partir des données de la DGCL et de la DGFIP.
 ruptures brutales de pression fiscale entre communes, le taux de CFE n'est pas immédiatement unifié : les taux communaux historiques convergent progressivement vers un taux intercommunal unique selon des modalités fixées par l'article 1609 nonies C du CGI. Un mécanisme analogue s'applique lors de la fusion d'EPCI ou de l'adhésion de nouvelles communes. Cette intégration progressive limite les possibilités de modification rapide des taux et contribue à expliquer la stabilité observée du taux moyen de CFE au niveau national. 81 Le versement mobilité est une contribution instituée par les autorités organisatrices de la mobilité (AOM) afin de contribuer au financement des services de transport collectif et les politiques locales de mobilité. Il s’agit d’un impôt direct assis sur la 8masse salariale des employeurs et collecté par les Urssaf. Créé en 1973 sous le nom de versement transport, il constitue aujourd’hui la principale ressource fiscale affectée aux transports urbains. En comptabilité nationale, il est classé parmi les impôts sur la production.
 
 <!-- p. 106 -->
-<!-- entete-page: 104 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 nouvelle dans le financement du « bloc communal ». Comptabilisé parmi les impôts de production, il est assis sur la masse salariale des employeurs publics et privés d’au moins onze salariés situés dans le ressort de l’autorité organisatrice de la mobilité (AOM) qui l’a institué. Son rendement a presque doublé depuis 2010, passant de 6,3 Md€ à 12,8 Md€ en 2025, soit une progression moyenne de +4,4 % par an. Il constitue ainsi désormais le principal facteur de progression de la fiscalité locale pesant sur les entreprises.
 
@@ -2302,7 +2214,6 @@ Source : Cour des comptes. Note : Les autorités organisatrices de transports co
 Depuis 2014, le produit du versement mobilité a progressé nettement plus que la masse salariale des entreprises de dix salariés et plus : en base 100 en 2014, il atteint 158 en 2024, contre 141 pour la masse salariale, soit une croissance annuelle moyenne de +5,1 %, contre +3,5 %. Cet écart s’explique par la combinaison de l’extension du périmètre d’assujettissement et de la mobilisation par les AOM des marges de taux ouvertes par la loi.
 
 <!-- p. 107 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 105 -->
 
 Graphique 19 : Comparaison de l'évolution de la masse salariale du
 
@@ -2325,7 +2236,6 @@ Le levier apparaît toutefois largement saturé dans les grandes agglomérations
 La progression du versement mobilité a enfin contribué à modifier l’équilibre du financement des transports collectifs. Les hausses du versement mobilité, complétées par les contributions budgétaires des collectivités, ont compensé la baisse relative de la participation des usagers. En Île-de-France, le versement mobilité représentait ainsi 49 % des ressources allouées au financement des transports publics urbains en 2024, soit 9 points de plus qu’en 2014. Cette évolution pose la question de la soutenabilité du modèle de financement des mobilités : le versement mobilité apporte une ressource affectée, localisée et dynamique, mais accroît le coût du travail et ses marges de progression sont limitées en Ile-de France et dans les métropoles où les besoins d’investissement sont les plus élevés.
 
 <!-- p. 108 -->
-<!-- entete-page: 106 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ### 3. Les départements saturent leur pouvoir de taux sur les DMTO, tandis que les régions n’ont plus que des marges de manœuvre résiduelles
 
@@ -2336,7 +2246,6 @@ Les régions ne disposent plus quant à elles que de marges de manœuvre fiscale
 [^82]: 82 L’article 77 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a autorisé les conseils départementaux à relever, à titre temporaire (pour les actes conclus entre le 1er mars 2014 et le 29 février 2016), le taux de la taxe départementale de publicité foncière ou du droit d'enregistrement prévu à l'article 1594 D du CGI de 3,80 % à 4,50 %. Cette faculté a ensuite été pérennisée. En 2024, seuls l'Indre, le Morbihan et Mayotte appliquaient encore le taux de 3,80 %. 83 L’article 116 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 autorise les conseils départementaux à relever, par dérogation à l'article 1594 D du CGI, le taux au-delà de 4,50 % et jusqu'à 5,00 % pour les actes passés entre le 1er avril 2025 et le 31 mars 2028, tout en excluant les acquisitions de résidence principale par les primo-accédants. 84 Huit régions ont voté cette instauration : Occitanie et Provence-Alpes Côte d’Azur en 2025, Bourgogne-Franche-Comté, Bretagne, Centre Val de Loire, Nouvelle Aquitaine en 2026. L aloi prévoyait un versement mobilité régional en Ile-de-France avant 2025.
 
 <!-- p. 109 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 107 -->
 
 ### 4. Les impôts à la main des collectivités pour agir sur les incitations des contribuables sont d’une efficacité réduite
 
@@ -2351,7 +2260,6 @@ Le niveau de fiscalité locale acquitté par les entreprises varie néanmoins se
 [^85]: 85 Conseil des prélèvements obligatoires, Fiscalité locale et entreprises, 2014.
 
 <!-- p. 110 -->
-<!-- entete-page: 108 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Graphique 20 : Comparaison des impôts et taxes locaux acquittés par
 
@@ -2444,7 +2352,6 @@ Versement mobilité TFPB CFE TEOM IFER TASCOM
 Source : « Baromètre de la fiscalité locale des entreprises », édition 2025, MEDEF.
 
 <!-- p. 111 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 109 -->
 
 #### 4.2. La fiscalité visant à lutter contre la vacance des logements produit des effets limités
 
@@ -2461,7 +2368,6 @@ Les travaux disponibles ne permettent toutefois pas de conclure à une efficacit
 [^93]: 93 Cour des comptes, « La lutte contre les logements vacants dans le parc privé », mai 2025.
 
 <!-- p. 112 -->
-<!-- entete-page: 110 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Afin de simplifier les dispositifs, la loi de finances pour 2026 a fusionné la TLV et la THLV au sein d'une taxe sur la vacance des locaux d'habitation (TVLH), applicable à compter de 2027. Cette réforme répond à plusieurs recommandations antérieures du CPO : elle unifie deux dispositifs dont le partage entre zones tendues et zones non tendues était peu lisible, harmonise leur assiette et affecte désormais l'intégralité du produit au « bloc communal », tout en renforçant les marges de modulation des communes. Elle généralise également la prise en charge des dégrèvements par les communes ou EPCI bénéficiaires de la taxe, alors que celle-ci était jusqu'alors limitée, pour la THLV, à certains dégrèvements et que la TLV relevait de l'État.
 
@@ -2474,7 +2380,6 @@ Les collectivités territoriales peuvent instituer une exonération ou un abatte
 [^94]: 94 Voir « Gestion et paramètres de la taxe d'habitation », IGF, octobre 2025.
 
 <!-- p. 113 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 111 -->
 
 Les exonérations de fiscalité locale poursuivent des objectifs très divers : soutien à certaines activités économiques, revitalisation de territoires fragiles, développement de filières spécifiques, accompagnement de la transition écologique, politique du logement ou prise en compte de situations sociales particulières. Si leur utilisation peut être justifiée dans certains cas, leur multiplication réduit l’efficacité et la cohérence du système fiscal et doit être évitée. En effet :
 
@@ -2489,7 +2394,6 @@ L'absence de connaissance consolidée des exonérations constitue aujourd'hui un
 [^95]: 95 La multiplication des exonérations, abattements et dégrèvements était l’une des principales limites de la taxe d'habitation sur les résidences principales, qui ont conduit à sa suppression progressive.
 
 <!-- p. 114 -->
-<!-- entete-page: 112 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 En conséquence, une revue systématique des exonérations apparaît ainsi nécessaire. Une telle démarche devrait s'appuyer sur l'établissement, par la DGFiP, d'un inventaire exhaustif des exonérations facultatives précisant, pour chacune d'elles, son fondement juridique, les collectivités l'ayant instituée, le nombre de bénéficiaires, son coût budgétaire estimé et les objectifs poursuivis. En distinguant les dispositifs dont les effets comportementaux sont démontrés et ceux qui ne produisent qu'un effet de réduction d'assiette sans bénéfice établi, elle permettrait de supprimer les exonérations redondantes ou inefficaces et de renforcer simultanément la lisibilité, le rendement et l'efficacité de la fiscalité locale.
 
@@ -2504,7 +2408,6 @@ La fiscalité locale peut contribuer à financer ces charges nouvelles, notammen
 [^96]: 96 « Collectivités : les besoins d’investissements et d’ingénierie pour la neutralité carbone », I4CE, octobre 2022. 97 Il est rappelé que la gestion des milieux aquatiques et la prévention des inondations sont des compétences intercommunales.
 
 <!-- p. 115 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 113 -->
 
 efficacité est établie. Conformément à la règle de Tinbergen98, les principaux impôts locaux, et en particulier la taxe foncière, doivent conserver prioritairement leur fonction de rendement. Du point de vue de l’efficacité économique, il n’apparaît par ailleurs pas souhaitable de multiplier les prélèvements locaux à vocation environnementale, qui jouent un rôle secondaire dans les décisions des agents. La réglementation ou les instruments budgétaires doivent être privilégiés lorsqu’ils permettent d’atteindre plus directement l’objectif recherché.
 
@@ -2519,14 +2422,12 @@ L’IGF et l’IGEDD ont récemment souligné100 que l’atteinte du ZAN suppose
 [^98]: 98 La règle de Tinbergen invite à affecter un instrument distinct à chaque objectif de politique publique : un impôt destiné à assurer un rendement stable n’est pas nécessairement adapté pour modifier les comportements et, réciproquement, une fiscalité environnementale efficace tend à éroder l’assiette qu’elle taxe. 99 En 2022, le CPO relevait dans son rapport consacré au ZAN que l’outil fiscal avait peu évolué pour limiter l’artificialisation des sols et atteindre les objectifs fixés par la loi et qu’en particulier la fiscalité locale a comme premier objectif une finalité de rendement pour garantir le financement des collectivités territoriales. Conseil des prélèvements obligatoires, La fiscalité locale dans la perspective du ZAN, octobre 2022. 100 IGF-IGEDD, « Évaluation des conséquences de la sobriété foncière sur l’économie de l’aménagement », mai 2026.
 
 <!-- p. 116 -->
-<!-- entete-page: 114 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Il convient ainsi de distinguer clairement les deux fonctions de la fiscalité locale face au changement climatique : pour financer l’atténuation et surtout l’adaptation, mobiliser ou adapter des ressources existantes lorsque les dépenses sont clairement identifiées et territorialisées ; pour modifier les comportements, n’utiliser le levier fiscal que lorsque son efficacité est établie et principalement pour corriger les incitations produites par le système existant.
 
 Cette spécialisation des instruments conduit à écarter la création de nouvelles taxes climatiques locales et s’inscrit dans l’objectif plus général de rationalisation de la fiscalité locale.
 
 <!-- p. 118 -->
-<!-- entete-page: 116 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 # Chapitre IV - La recomposition du financement local doit être menée à son terme en adaptant la place de la fiscalité aux compétences et aux besoins de chaque strate de collectivités
 
@@ -2539,7 +2440,6 @@ Une grande partie de cette évolution a depuis lors été réalisée : la suppre
 Les enjeux d’équité, d’efficacité, de lisibilité et de responsabilité identifiés à l’époque demeurent toutefois largement d’actualité. Les valeurs locatives continuent de soulever d’importantes questions d’équité entre contribuables, tandis que les écarts de ressources entre territoires restent élevés malgré les mécanismes de péréquation. À ces difficultés anciennes se sont ajoutés des déséquilibres issus des réformes récentes ou de la conjoncture économique : la substitution d’impôts nationaux partagés aux impôts locaux a distendu le lien entre les contribuables et le financement des services publics locaux ; le panier de ressources des départements est exposé à la volatilité des DMTO, ce qui fragilise le financement de dépenses sociales structurellement dynamiques ; les mécanismes de compensation mis en place ont contribué à figer des écarts historiques de ressources.
 
 <!-- p. 119 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 117 -->
 
 Afin de remédier à ces déséquilibres, le CPO propose de faire évoluer la gouvernance des finances locales et d’adapter le financement de chaque strate à la nature de ses compétences et de ses besoins. Pour le « bloc communal », il recommande de consolider une fiscalité locale directe principalement assise sur le foncier, en modernisant ses assiettes et en rationalisant les impositions les moins efficientes ; pour les départements et les régions, il privilégie des ressources nationales plus stables et mieux adaptées à la nature de leurs compétences. Ces évolutions doivent s’accompagner d’un renforcement de la péréquation.
 
@@ -2556,7 +2456,6 @@ Pour le « bloc communal », qui conserve une fiscalité locale importante, le m
 [^101]: 101 Proposée par une commission d’enquête sénatoriale, elle viserait à garantir aux collectivités une part minimale de ressources sur lesquelles elles disposent d’un pouvoir de taux effectif. Cf. rapport de la commission d'enquête su Sénat sur la libre administration des collectivités territoriales, juillet 2025
 
 <!-- p. 120 -->
-<!-- entete-page: 118 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Pour les départements et les régions, dont le financement repose désormais de manière prépondérante sur des ressources nationales, la notion d’autonomie financière a perdu sa pertinence. Il importe davantage de garantir que ces collectivités disposent de ressources suffisantes, prévisibles et adaptées à l’évolution des charges résultant de leurs compétences. Les ratios organiques pourraient donc être supprimés pour ces deux catégories de collectivités et remplacés par une appréciation régulière de l’adéquation de leurs ressources à leurs besoins de financement dans le cadre d’une gouvernance rénovée.
 
@@ -2571,7 +2470,6 @@ Le cadre actuel de gouvernance des finances locales n’est ainsi satisfaisant n
 [^102]: 102 Jean-René Cazeneuve, Christine Pirès-Beaune et Sylvie Vermeillet, Mission temporaire ayant pour objet les ressources financières locales, note d’étape, juillet 2026. 103 Le déficit public de la France, qui était de 5,4 % du PIB en 2023 et de 5,8 % du PIB en 2024, devrait s’établir selon le projet de loi de finances de fin de gestion à 5,4 % du
 
 <!-- p. 121 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 119 -->
 
 Sur la période récente, les mécanismes destinés à assurer la contribution du secteur local au redressement des finances publiques ont alterné dans leurs modalités, hésitant entre pilotage des recettes et des dépenses :
 
@@ -2586,7 +2484,6 @@ L’amélioration de la gouvernance des finances locales pourrait dès lors pour
 PIB en 2026. La France devrait encore présenter les finances publiques les plus dégradées de la zone euro, avec un déficit public très supérieur au niveau de 2,8 % qui permettrait de stabiliser la dette. 104 Cour des comptes, Rapport sur la situation financière et la gestion des collectivités territoriales et de leurs établissements, fascicule 2, septembre 2019.
 
 <!-- p. 122 -->
-<!-- entete-page: 120 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Premièrement, la gouvernance des finances locales doit garantir une contribution effective des collectivités locales au redressement des finances publiques, celles-ci devant être solidaires d’un effort national nécessairement partagé.
 
@@ -2603,7 +2500,6 @@ L’imprévisibilité des mécanismes de régulation budgétaire décidés annue
 - la trajectoire pluriannuelle des finances locales fixée par les LPFP, gagnerait à être construite avec les collectivités et à préciser ex ante les modalités de régulation de leurs ressources. Dans cette logique, le rapport Woerth propose un « couloir de recettes », définissant une borne basse et une borne haute d’évolution des ressources : en cas de moindre dynamisme, l’État apporterait une garantie ; à l’inverse, une progression supérieure à la borne haute pourrait donner lieu à un prélèvement ou à une moindre progression des transferts. Un tel mécanisme permettrait de faire contribuer les collectivités à la maîtrise des finances publiques selon une règle connue à l’avance, tout en les protégeant contre les fluctuations excessives de leurs recettes ;
 
 <!-- p. 123 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 121 -->
 
 - des clauses de sauvegarde et de réexamen, définies de manière limitative, pourraient être prévues afin de modifier la trajectoire en cas d’écart macroéconomique important ;
 
@@ -2628,7 +2524,6 @@ Une première évolution consisterait à instituer un véritable tiers de confia
 [^105]: 105 Christine Pirès Beaune, Jean-René Cazeneuve et Sylvie Vermeillet, « Note d’étape de la mission sur les ressources financières locales », juillet 2026.
 
 <!-- p. 124 -->
-<!-- entete-page: 122 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Cette fonction de tiers de confiance pourrait être confiée au Haut Conseil des finances publiques (HCFP), dont les compétences seraient étendues aux finances locales. Ces nouvelles missions seraient exercées selon un calendrier propre, distinct de celui des avis rendus dans le cadre des procédures budgétaires, afin de nourrir le dialogue entre l’État et les collectivités territoriales en amont des décisions financières.
 
@@ -2641,7 +2536,6 @@ Recommandation n° 2 : Refonder la gouvernance des finances locales autour d’u
 [^106]: 106 Cour des comptes (2022), « Le financement des collectivités territoriales : des scénarios d’évolution », p. 107.
 
 <!-- p. 125 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 123 -->
 
 ### 2. Le renforcement du lien contributif local pourrait s’appuyer sur le développement des redevances plutôt que sur la création d’un nouvel impôt local
 
@@ -2658,7 +2552,6 @@ La territorialisation partielle de l’impôt sur le revenu (IR) est régulière
 [^107]: 107 En 2010, le CPO avait souligné que la création d’un impôt local sur le revenu serait le moyen le plus direct d’améliorer la prise en compte des capacités contributives du contribuable local, tout en écartant cette option.
 
 <!-- p. 126 -->
-<!-- entete-page: 124 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Encadré 11 : La fiscalité locale assise sur le revenu dans les États
 
@@ -2681,7 +2574,6 @@ Source : CPO.
 [^108]: 108 « Rapport sur la refonte de la fiscalité locale », Mme Dominique Bur et M. Alain Richard, mai 2018.
 
 <!-- p. 127 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 125 -->
 
 - par ailleurs, accorder aux collectivités un pouvoir de modulation de l'impôt sur le revenu apparaît difficilement conciliable avec le principe constitutionnel d’égalité devant les charges publiques109. L'impôt sur le revenu fait en effet l'objet d'un contrôle particulièrement exigeant du Conseil constitutionnel. Celui-ci pourrait censurer un dispositif autorisant l’instauration de prélèvements qui seraient fonction du lieu de résidence dès lors que les contribuables ne seraient plus placés dans une situation identique au regard de leurs revenus110. Cette difficulté est d'autant plus sensible que la progressivité de l'impôt sur le revenu est conçue à l'échelle nationale et non territoriale.
 
@@ -2692,7 +2584,6 @@ La CTU viserait à rétablir un lien entre les élus et leurs administrés en fa
 [^109]: 109 Le principe d’égalité devant les charges publiques est prévu par l’article 13 de la Déclaration des droits de l'homme et du citoyen : « Pour l'entretien de la force publique, et pour les dépenses d'administration, une contribution commune est indispensable : elle doit être également répartie entre tous les citoyens, en raison de leurs facultés ». 110 Voir l’avis du Conseil d’État en Assemblée générale n° 396589 du 31 janvier 2019 relatif aux conditions de constitutionnalité d’une réforme de la taxe d'habitation Consiliaweb. 111 Le Monde, « Budget : François Bayrou rejette l’idée de créer un nouvel impôt local », 30 avril 2025.
 
 <!-- p. 128 -->
-<!-- entete-page: 126 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Tableau 14 : Simulation du rendement d’une contribution universelle
 
@@ -2721,7 +2612,6 @@ Toutefois, la création d’une contribution territoriale universelle se heurte 
 - la neutralité de la réforme sur le niveau des prélèvements obligatoires, nécessaire à sa soutenabilité, serait en pratique difficile à garantir. La création d’une CTU devrait théoriquement s’accompagner d’une diminution équivalente d’une autre ressource du « bloc communal », dont les modalités sont difficiles à identifier. En particulier, une réduction à due concurrence des fractions de TVA affectées au « bloc communal » ne serait pas neutre pour le ratio de prélèvements obligatoires, sauf à baisser les taux définis à l’échelle nationale, hypothèse peu crédible en pratique compte tenu de la situation des finances publiques ;
 
 <!-- p. 129 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 127 -->
 
 - surtout, la création d’un nouvel impôt local soulèverait un enjeu d’acceptabilité pour les contribuables. La réintroduction d’une contribution acquittée par l’ensemble des résidents pourrait être perçue comme le rétablissement, sous une autre forme, de la THRP récemment supprimée. Ce risque ne serait pas écarté par le rendement limité de la contribution. Son intérêt en termes de responsabilisation et de lien fiscal en serait d’autant plus limité.
 
@@ -2736,14 +2626,12 @@ Le CPO ne retient pas non plus l’hypothèse consistant à autoriser les propri
 [^112]: 112 Une telle réforme supposerait de rendre explicite, par un mécanisme réglementaire, une partie de l’incidence économique de la taxe foncière, déjà susceptible d’être répercutée indirectement dans les valeurs vénales et les loyers (Cf. A. Bozio, S.Duchesne, E. Fize, B. Garbinti, L. Josseran, La taxe foncière, IPP, novembre 2026). Elle nécessiterait également de définir des modalités de protection des ménages modestes et d’articuler cette nouvelle charge avec les dispositifs existants de réglementation des loyers (logements sociaux, encadrement et plafonnement des loyers) et les aides personnelles au logement, au risque d’accroître sensiblement la complexité du système.
 
 <!-- p. 130 -->
-<!-- entete-page: 128 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Pour les services publics administratifs, la tarification est en principe facultative et peut notamment concerner les crèches, la restauration scolaire ou les équipements culturels et sportifs. À l’inverse, les services publics industriels et commerciaux doivent être financés par leurs usagers, et leur budget doit, sous réserve de dérogations étendues115, être équilibré sans contribution du budget général de la collectivité (art. L. 2224-1 et L. 2224-2 du CGCT). Relèvent notamment de cette catégorie l’eau et l’assainissement (art. L. 2224-11), les services de déchets financés par une redevance, les réseaux publics de chaleur et de froid (art. L. 2224-38), ainsi que certains services de transport et les remontées mécaniques.
 
 [^113]: 113 CE, Ass., 16 juill. 2007, n° 293229 ; CE, 28 nov. 2018, n° 413839. Le montant de la redevance peut être déterminé en fonction du coût du service mais également, selon les caractéristiques de celui-ci, de la valeur économique de la prestation pour son bénéficiaire. 114 Les redevances domaniales obéissent à un régime distinct. Elles rémunèrent l’occupation ou l’utilisation privative du domaine public, et leur montant tient compte des avantages de toute natures procurés à leur bénéficiaire, sans être soumis à une règle d’équivalence avec le coût d’un service rendu. 115 Cour des comptes, « La tarification des services publics locaux », avril 2026.
 
 <!-- p. 131 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 129 -->
 
 <!-- tableau id=p131-t188 pages=131 -->
 - **Titre** : Encadré 12 : Critères de recours aux redevances
@@ -2765,7 +2653,6 @@ Selon les estimations de la Cour des comptes116, les recettes tarifaires des ser
 [^116]: 116 Cour des comptes, « La tarification des services publics locaux », avril 2026.
 
 <!-- p. 132 -->
-<!-- entete-page: 130 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Recommandation n° 3 : Renforcer le lien entre les usagers et le financement des services publics locaux en développant le recours aux redevances lorsque leurs bénéficiaires sont identifiables et leur usage individualisable, sur la base d’une connaissance complète des coûts et sous réserve d’en préserver l’accessibilité.
 
@@ -2782,7 +2669,6 @@ Recommandation n° 4 : Privilégier l'augmentation des recettes tarifaires par r
 [^117]: 117 Le signal-prix n'est toutefois pas le déterminant principal du report modal. L'arbitrage entre voiture et transports publics dépend avant tout de la disponibilité de l'offre, du temps de parcours et de la distance à parcourir.
 
 <!-- p. 133 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 131 -->
 
 #### 2.3. En complément, les règles d’affectation de certaines recettes fiscales pourraient être supprimées afin de renforcer les marges de gestion des collectivités
 
@@ -2799,7 +2685,6 @@ Si de telles affectations peuvent se justifier lorsqu’un lien étroit existe e
 [^118]: 118 La taxe d’aménagement représente 1,4 Md€ de recettes en 2024, réparties entre le « bloc communal » (69 %), les départements (29 %) et, marginalement, les régions (3 %). Le taux de la taxe ne peut dépasser 2,5 %. 119 La taxe de séjour représente environ 1 Md€ en 2024. Son produit revient à 96 % au « bloc communal ». 120 Selon le guide pratique de la taxe de séjour produit par la direction générale des collectivités locales, il peut s’agir « par exemple, des dépenses couvrant des travaux d’amélioration qualitative de l’espace public, des dépenses liées à la politique de communication, à la politique culturelle, sportive de la commune ou du groupement, etc. » Cela permet déjà de faire entrer des dépenses très indirectement liées au tourisme dans le champ de l’affectation de la taxe de séjour. Cette affectation pourrait par conséquent être remise en cause, y compris dans une logique de simplification de la taxe.
 
 <!-- p. 134 -->
-<!-- entete-page: 132 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ### 3. Pour le « bloc communal », la fiscalité directe locale demeure justifiée au regard des larges compétences exercées et des besoins de différenciation des politiques publiques et de responsabilisation des élus
 
@@ -2816,7 +2701,6 @@ Le « bloc communal » occupe une place singulière parmi les différentes strat
 Les réformes nécessaires devront dépasser les difficultés liées à l’extrême émiettement communal français. La coexistence de près de 35 000 communes, aux situations financières et fiscales très diverses, rend très complexe toute évolution d’ampleur des assiettes fiscales et contribue à accroître les effets redistributifs et les résistances locales aux réformes.
 
 <!-- p. 135 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 133 -->
 
 #### 3.1. Ressource centrale du « bloc communal », la taxe foncière doit être modernisée pour devenir plus équitable
 
@@ -2845,7 +2729,6 @@ Alors que la nécessité de réformer les VLC est bien identifiée par les pouvo
 [^121]: 121 « En 2025, la taxe foncière progresse de 2,4 % », DGFIP Statistiques n°46, mai 2026.
 
 <!-- p. 136 -->
-<!-- entete-page: 134 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - pratique : le système d'évaluation actuel, avec la classification en catégories et le rattachement à des locaux de référence constitue un point de fragilité réel souligné par les services fonciers locaux ;
 
@@ -2854,7 +2737,6 @@ Alors que la nécessité de réformer les VLC est bien identifiée par les pouvo
 [^122]: 122 La Cour constitutionnelle fédérale (BVerfG) a jugé en 2018 que le système d’évaluation alors en vigueur méconnaissait l’égalité devant l’impôt inscrit à l'article 3, paragraphe 1, de la Loi fondamentales allemande en raison de la vétusté des valeurs cadastrales qui créait des inégalités massives et injustifiées. La Cour a jugé que ce gel des valeurs créait des inégalités massives et injustifiées. Cette décision a conduit à une réforme de grande ampleur, entrée en vigueur le 1er janvier 2025, avec un « modèle fédéral » et, dans certains Länder, des modèles alternatifs permis par une clause d’ouverture.
 
 <!-- p. 137 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 135 -->
 
 Encadré 13 : La réforme des VLC des locaux d’habitation
 
@@ -2867,7 +2749,6 @@ Source : CPO.
 Prévue par l’article 146 de la loi de finances pour 2020, la révision des VLC des locaux d’habitation devait initialement produire ses effets sur les impositions établies à compter de 2026 mais a vu son calendrier repoussé à 2031. Inspirée de la réforme appliquée aux locaux professionnels depuis 2017, elle prévoit de substituer aux références locatives de 1970 une évaluation reposant sur l’état contemporain du marché locatif, à partir d’une sectorisation géographique et de tarifs au mètre carré différenciés selon les catégories de locaux. Les tarifs doivent notamment être estimés à partir des informations collectées via le portail « Gérer mes biens immobiliers » (GMBI). Sa mise en œuvre devait être précédée d’une campagne déclarative auprès des propriétaires et de simulations destinées à mesurer les transferts entre contribuables.
 
 <!-- p. 138 -->
-<!-- entete-page: 136 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Les récents travaux conduits par l’IGF123 et la Cour des comptes124 ont souligné les difficultés importantes liées à la transposition de la méthode retenue pour les locaux professionnels aux locaux d’habitation :
 
@@ -2888,7 +2769,6 @@ Les récents travaux conduits par l’IGF123 et la Cour des comptes124 ont souli
 [^125]: 125 « Gérer mes biens immobiliers » (GMBI) est un service de la DGFiP mis en place en 2023 pour permettre aux propriétaires de déclarer la situation d’occupation de leurs locaux d’habitation, à la suite de la suppression de la taxe d’habitation sur les résidences principales. Il permet notamment de recueillir, pour les biens loués, des informations relatives à l’occupation et au montant des loyers ; ces données constituent la source mobilisée par l’IGF puis la DGFiP pour estimer des loyers contemporains dans les simulations de révision des valeurs locatives.
 
 <!-- p. 139 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 137 -->
 
 Ces difficultés conduisent à émettre des doutes sérieux sur la faisabilité de cette réforme, ce qui a conduit le CPO à examiner d’autres options.
 
@@ -2911,7 +2791,6 @@ Une option de réforme de l’assiette de la taxe foncière, déjà proposée pa
 [^126]: 126 CPO, Pour une fiscalité du logement plus cohérente, décembre 2023.
 
 <!-- p. 140 -->
-<!-- entete-page: 138 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - une transparence accrue. Les données de valeurs foncières issues des mutations sont publiques et la méthode d’estimation pourrait être rendue explicite, alors que le calcul actuel des valeurs locatives repose sur une classification et des paramètres souvent inconnus, difficilement accessibles et peu compréhensibles, pour les contribuables.
 
@@ -2924,12 +2803,10 @@ La principale question posée par cette réforme, identifiée de longue date, es
 [^127]: 127 Un IRIS (« îlot regroupé pour l’information statistique ») est une maille géographique définie par l’Insee pour la diffusion de données infra communales. Les
 
 <!-- p. 141 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 139 -->
 
 communes d’au moins 10 000 habitants et la plupart de celles comptant entre 5 000 et 10 000 habitants sont découpées en IRIS, qui regroupent généralement de l’ordre de 2 000 habitants ; les communes non découpées sont assimilées à un IRIS. 128 « Gestion et paramètres de la taxe d’habitation », IGF, octobre 2025. La base DVF, produite par la DGFiP, recense les transactions immobilières enregistrées et leurs caractéristiques, permettant d’estimer des valeurs de marché à partir des ventes observées.
 
 <!-- p. 142 -->
-<!-- entete-page: 140 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Encadré 14 : Les modèles d’estimation de la valeur vénale et des loyers
 
@@ -2948,7 +2825,6 @@ Source : « Gestion et paramètres de la taxe d’habitation », IGF, octobre 20
 [^129]: 129 IGF, Gestion et paramètres de la taxe d’habitation, octobre 2026. Le modèle proposé repose sur la prédiction des tarifs au m² par Iris à partir des données de transactions foncières (base « demande de valeur foncière », DVF) en distinguant maisons et appartements. Ces données, actualisées en continu, apparaissent en effet à la fois plus complètes, plus représentatives du parc et plus fiables que les données relatives aux valeurs locatives, qui ne peuvent être obtenues qu’en sollicitant le propriétaire dans le cadre de campagnes déclaratives. Le choix de l’Iris comme donnée
 
 <!-- p. 143 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 141 -->
 
 Afin de préciser les conséquences d’une réforme de l’assiette de la taxe foncière sur les collectivités et les contribuables, la DGFiP130 a simulé, à la demande du CPO, les effets distributifs du remplacement des valeurs locatives cadastrales par la valeur vénale des biens et par les loyers contemporains. La méthode testée est celle proposée par l’IGF, fondée sur des valeurs moyennes au m2 estimées à la maille de l’IRIS pour les loyers comme pour les valeurs vénales, sans prise en compte des caractéristiques propres à chaque local.
 
@@ -2963,7 +2839,6 @@ Les simulations réalisées tableau 16 infra) permettent de tirer plusieurs ense
 exogène et stable d’une année sur l’autre facilite les travaux d’actualisation au fil de l’eau et évite la superposition de deux cartes d’assiette et de taux. Elle est par ailleurs suffisamment fine pour tenir compte des différences au niveau infra-communal (ils regroupent entre 1 800 et 5 000 habitants) et intégrer suffisamment d’homogénéité en termes de proximité aux services publics et aux aménités, et de dynamiques locales du marché immobilier. 130 DGFiP, « Étude des effets redistributifs de la substitution de valeurs vénales ou des loyers GMBI aux valeurs locatives », septembre 2026. 131Il en résulte, pour les valeurs vénales, une baisse nette des bases d’imposition d’environ 700 M€, liée au fait que les communes dont les bases baissent ont, en moyenne, des taux plus élevés. Pour les loyers, les produits sont sensiblement équivalents.
 
 <!-- p. 144 -->
-<!-- entete-page: 142 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Tableau 16 : Simulation de l’évolution des cotisations acquittées par les contribuables dans le cadre d’une réforme avec neutralisation
 
@@ -2993,7 +2868,6 @@ Tableau 16 : Simulation de l’évolution des cotisations acquittées par les co
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 143 -->
 
 ##### En premier lieu, la réforme entrainerait une révision des cotisations de taxe foncière et donc des transferts significatifs entre contribuables :
 
@@ -3008,14 +2882,12 @@ Afin de préciser les effets de la réforme sur la progressivité de la taxe fon
 - l’utilisation des valeurs vénales des logements produirait des effets redistributifs contrastés selon le revenu des propriétaires. Les cotisations augmenteraient pour les quatre premières tranches de RFR (+26 M€), ainsi que pour la dernière tranche (+45 M€) et les propriétaires non-résidents (+26 M€), tandis que les tranches intermédiaires bénéficieraient d'une diminution comprise entre -6 M€ et -27 M€. La réforme présenterait ainsi un profil redistributif en U, plutôt qu'une progressivité continue selon le revenu ;
 
 <!-- p. 146 -->
-<!-- entete-page: 144 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - la réforme fondée sur les loyers présenterait aussi un profil en U et serait moins progressive que celle fondée sur les valeurs vénales. Les cotisations augmenteraient pour les trois premières tranches de RFR (+33 M€) et les propriétaires non-résidents (+19 M€), tandis qu’elles diminueraient pour les sept autres tranches, avec des baisses particulièrement marquées pour les tranches intermédiaires (jusqu’à -36 M€ pour la neuvième tranche). Contrairement au scénario fondé sur les valeurs vénales, les propriétaires de la dernière tranche bénéficieraient également d’une diminution de leur cotisation (−28 M€).
 
 La réforme permettrait ainsi de renforcer l’équité horizontale de la taxe foncière, en rapprochant les cotisations acquittées pour des logements dont la valeur vénale ou les loyers sont comparables, aujourd’hui susceptibles de supporter des impositions très différentes en raison de l’obsolescence des valeurs locatives cadastrales. En revanche, elle ne conduirait pas à une amélioration univoque de la progressivité de la taxe foncière au regard du revenu des propriétaires. Cette limite doit toutefois être relativisée, dès lors que l’objectif premier de la réforme est de corriger les inégalités de traitement horizontales entre biens immobiliers et contribuables, et non d'assurer une redistribution verticale en fonction des revenus.
 
 <!-- p. 147 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 145 -->
 
 Graphique 21 : Variation simulée des cotisations de taxe foncière par
 
@@ -3082,7 +2954,6 @@ En deuxième lieu, le remplacement des VLC par la valeur vénale du bien ou par 
 Dans le scénario d’une neutralisation du produit à l’échelle nationale, la masse totale de taxe foncière serait maintenue, mais les communes dont les valeurs immobilières ou les loyers ont le plus progressé relativement aux VLC bénéficieraient d’une augmentation relative de leurs bases et, à taux inchangés, de leur produit fiscal. Les communes où les marchés immobiliers se sont le plus appréciés, telles que les communes
 
 <!-- p. 148 -->
-<!-- entete-page: 146 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ##### des zones littorales, de la frontière suisse et d’Île-de-France, seraient ainsi particulièrement favorisées.
 
@@ -3099,7 +2970,6 @@ La carte de gauche représente, pour chaque commune, l’écart en % entre le ra
 [^132]: 132 Les taux ainsi ajustés s'appliqueraient, en l'état du droit, également aux locaux professionnels, dont les bases ne seraient pas révisées, entraînant des transferts de charge entre propriétaires de logements et de locaux professionnels. Éviter ces transferts supposerait de prévoir un mécanisme correcteur ou de différencier les taux applicables aux deux catégories de locaux.
 
 <!-- p. 149 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 147 -->
 
 La carte de droite s’interprète de la même manière, le ratio d’intérêt étant la valeur contemporaine estimée des loyers et rapportée aux VLC.
 
@@ -3114,7 +2984,6 @@ Parmi les options étudiées, le remplacement des VLC par la valeur vénale des 
 En outre, les valeurs vénales étant davantage sensibles aux fluctuations conjoncturelles du marché immobilier, leur utilisation pourrait accroître la volatilité des bases fiscales. Une assiette fondée sur les loyers offrirait une plus grande stabilité, sous réserve des modalités d’actualisation retenues.
 
 <!-- p. 150 -->
-<!-- entete-page: 148 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 En revanche, l’utilisation des valeurs vénales permettrait de s’affranchir des contribuables dans l’outil GMBI pour utiliser des données plus fiables transmises par des officiers ministériels. Par ailleurs, elle présenterait de meilleures propriétés redistributives.
 
@@ -3127,7 +2996,6 @@ En revanche, l’utilisation des valeurs vénales permettrait de s’affranchir 
 - les gains d’équité, qui doivent être plus précisément documentés : les transferts moyens entre contribuables sont significatifs - sans être considérables - mais, à ce stade, les travaux disponibles ne permettent pas d’identifier finement le profil des gagnants et des perdants, ni les causes des variations (obsolescence de la description de biens, obsolescence des valeurs économiques de référence, approche forfaitisée plutôt que fine par logement, valeurs vénales plutôt que locatives…). Valider une réforme supposerait de disposer d’analyses complémentaires aux simulations réalisées et de pouvoir tester des variantes ;
 
 <!-- p. 151 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 149 -->
 
 - la gestion des transferts entre contribuables. Des dispositifs transitoires de lissage sur plusieurs années des effets de la réforme pourraient être nécessaires. Ceux-ci pourraient être notamment inspirés par la réforme conduite au Danemark (cf. encadré 17) ;
 
@@ -3136,7 +3004,6 @@ En revanche, l’utilisation des valeurs vénales permettrait de s’affranchir 
 - à terme, la cohérence de l’assiette et des taux applicables aux locaux d’habitation et aux locaux professionnels devra être assurée. Le passage des premiers à une assiette fondée sur la valeur vénale conduirait à maintenir deux méthodes d’évaluation différentes selon la nature des locaux. À terme, cette coexistence pourrait soulever des difficultés pratiques, notamment pour les locaux changeant d’usage, mais aussi juridiques au regard du principe d’égalité devant l’impôt. Elle devra donc conduire à examiner l’opportunité et les modalités d’une convergence des assiettes applicables aux deux catégories de locaux.
 
 <!-- p. 152 -->
-<!-- entete-page: 150 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Encadré 15 : La réforme de l’impôt sur la propriété immobilière
 
@@ -3155,7 +3022,6 @@ Recommandation n° 6 : Consolider la fiscalité locale directe du « bloc commun
 ##### Une réforme plus profonde de la fiscalité foncière, proposée notamment par Étienne Wasmer et Alain Trannoy, consisterait à remplacer la taxe foncière actuelle par une imposition assise sur la
 
 <!-- p. 153 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 151 -->
 
 seule valeur du terrain afin de recentrer l'impôt sur la rente attachée à leur localisation, et en exonérant de fait de l'assiette le capital investi dans les constructions133. Cette assiette présenterait des propriétés économiques favorables :
 
@@ -3174,7 +3040,6 @@ seule valeur du terrain afin de recentrer l'impôt sur la rente attachée à leu
 [^133]: 133 Étienne Wasmer et Alain Trannoy, « Le grand retour de la terre dans les patrimoines » Odile Jacob, 2022
 
 <!-- p. 154 -->
-<!-- entete-page: 152 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 #### 3.2. Des exonérations de fiscalité locale décidées par l’État limitent les marges de manœuvre des collectivités sans effets probants
 
@@ -3202,7 +3067,6 @@ L’évaluation conduite en 2021 par l’IGF, l’IGAS, l’IGA et l’IGEDD a c
 [^134]: 134 DGFIP, « Panorama des dispositifs zonés d'exonération fiscale pour les entreprises », novembre 2023 135 « Les dispositifs zonés de soutien du développement économique et de l’emploi dans les territoires », rapport conjoint IGF IGAS IGA CGEDD, avril 2021.
 
 <!-- p. 155 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 153 -->
 
 La multiplication des exonérations décidées par l’État, notamment dans le cadre des dispositifs de zonage, complexifie la fiscalité locale, réduit sa lisibilité et limite la maîtrise des collectivités sur leurs ressources fiscales, alors même que l’efficacité économique de ces dispositifs n’est pas démontrée. Leur rationalisation apparaît nécessaire : elle permettrait de limiter le coût supporté par le budget de l’État et de recentrer les dispositifs dérogatoires sur ceux dont l’efficacité est établie.
 
@@ -3219,7 +3083,6 @@ En 2024, la Cour des comptes recensait 32 taxes à faible rendement bénéfician
 [^136]: 136 Cour des comptes, « Les taxes à faible rendement, une rationalisation à poursuivre », rapport public thématique, avril 2025, chapitre II, II-D, p. 83 à 91.
 
 <!-- p. 156 -->
-<!-- entete-page: 154 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 Un mouvement de rationalisation a été engagé au cours de la dernière décennie, mais demeure incomplet. La taxe de balayage a été transformée en redevance en 2019 et les taxes funéraires ont été supprimées en 2021. Comme le soulignait la Cour, un faible rendement national peut néanmoins masquer un enjeu budgétaire local, qui justifie une approche au cas par cas plutôt qu’un seuil uniforme de suppression. Certaines présentent une justification territoriale forte et procurent à quelques collectivités une ressource substantielle137, tandis que d’autres sont très concentrées géographiquement138. La Cour recommandait néanmoins de poursuivre la rationalisation dans le cadre d’une revue d’ensemble du financement des services publics et équipements locaux. Le CPO reprend à son compte cette recommandation.
 
@@ -3228,7 +3091,6 @@ Un mouvement de rationalisation a été engagé au cours de la dernière décenn
 [^137]: 137 En 2023, la surtaxe sur les eaux minérales représentait ainsi 46 % des recettes réelles de fonctionnement de Volvic et 41 % de celles de La Salvetat-sur-Agout ; la taxe sur les remontées mécaniques représentait 17 % des recettes de Montriond, 9 % de celles des Belleville et 7 % de celles d’Huez. 138 La taxe sur les remontées mécaniques n'était perçue que par 71 communes en 2023, pour 19 M€, et la taxe sur le transport maritime de passagers à destination d’espaces naturels par 20 communes, pour 2,6 M€.
 
 <!-- p. 157 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 155 -->
 
 ### 4. Les départements sont trop exposés à la volatilité des DMTO, ce qui justifie de les remplacer par des ressources de l’État et de la sécurité sociale mieux adaptées à leurs compétences
 
@@ -3249,7 +3111,6 @@ L’introduction parmi les ressources des conseils départementaux d’une fract
 [^140]: 140 Éric Woerth, Décentralisation : Le temps de la confiance, rapport au Président de la République, mai 2024, p. 64. Le rapport propose d’affecter aux départements une fraction de CSG à hauteur de 10 Md€, sans leur conférer de pouvoir de taux, ainsi que le produit de la contribution de solidarité pour l’autonomie (CSA) et de la contribution additionnelle de solidarité pour l’autonomie (CASA), pour un montant total de 3 Md€. Il préconise d’accorder aux départements un pouvoir de taux sur la CSA, dans la limite de 0,6 %, contre un taux national fixé à 0,3 % depuis sa création en 2004. Ces ressources seraient réparties selon une clé territorialisée. 141 L’article 13 du PLFSS pour 2027 prévoit l’affectation aux départements de 300 M€ de CSG, dont 225 M€ au titre de l’APA et 75 M€ au titre de la PCH, selon une clé de répartition non territorialisée, fixée au prorata des concours prévisionnels attribués à chaque département par la Caisse nationale de solidarité pour l’autonomie (CNSA) en 2025. Cette affectation vient en déduction des concours de la CNSA et ne constitue donc pas une ressource nette supplémentaire.
 
 <!-- p. 158 -->
-<!-- entete-page: 156 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - un objectif de rendement et prévisibilité, la CSG étant une ressource stable et dynamique, plus adaptée au financement de dépenses sociales structurellement croissantes sous l’effet du vieillissement démographique. Ces ressources viendraient notamment se substituer à une partie des droits de mutation à titre onéreux ;
 
@@ -3264,7 +3125,6 @@ En premier lieu, la répartition territoriale de l’assiette de la CSG est trè
 [^142]: 142 L’affectation d’une fraction de CSG aux départements pourrait soulever un risque constitutionnel dans la mesure où le Conseil constitutionnel n’a admis le caractère proportionnel de cette contribution qu’en raison de son intégration au financement de la sécurité sociale (large assiette portant sur l’ensemble des revenus, affectation au financement de prestations sociales et coexistence avec des cotisations sociales elles-mêmes non progressives) et de la cohérence d’ensemble du système de prélèvements sur les revenus. Dès lors que les dépenses départementales ne relèvent pas du champ de la protection sociale au sens constitutionnel du terme, une telle affectation pourrait conduire le juge constitutionnel à réexaminer les fondements ayant justifié la conformité de la CSG et à vérifier le respect du principe selon lequel l’imposition globale des revenus doit conserver un degré suffisant de progressivité.
 
 <!-- p. 159 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 157 -->
 
 En conséquence, la territorialisation de l’assiette de la CSG nécessiterait un tel niveau de péréquation qu’elle rendrait la réforme inopérante au regard des objectifs poursuivis : le niveau de péréquation nécessaire pour couvrir équitablement les besoins des départements serait de nature à compromettre la soutenabilité politique de cette péréquation et entraînerait en outre une décorrélation marquée entre les recettes prélevées par chaque département et le montant affecté à la disposition du département in fine, réduisant le lien entre pouvoir de taux et capacité de financement des politiques sociales.
 
@@ -3279,7 +3139,6 @@ Source : Direction de la sécurité sociale. Note : données manquantes pour la 
 En outre, l’affectation d’une part territorialisée de CSG créerait un « choc de complexité » pour les parties prenantes, notamment les entreprises. À date, à l’exception du versement mobilité (VM) et de la contribution au régime local d’assurance maladie d’Alsace-Moselle, assis sur les salaires rattachés à un établissement donné, aucun prélèvement obligatoire territorialisé ne grève les revenus d’activité des ménages : ils pèsent sur des assiettes rattachées par nature à un lieu (foncier, mutations), plus facilement rattachables à un territoire. Les modalités d’acquittement de la CSG seraient complexifiées par la mise en place d’une assiette territorialisée définie selon le lieu de résidence de l’assujetti. Les entreprises seraient amenées à liquider (en cas de pouvoir de taux) et à acquitter (dans tous les cas, pour que la CSG correspondante soit attribuée au département de résidence) la CSG en tenant compte de l’adresse de chacun de leurs salariés, générant un risque de fraude ou d’erreurs par fausse déclaration de l’adresse du salarié. Dans l’hypothèse où la territorialisation se ferait en fonction du lieu de travail et non de l’établissement, le rattachement des salariés à un établissement pourrait également donner lieu à des questions d’application (cas de salariés itinérants, par exemple transport routier, représentants de commerce, bâtiment) et à des pratiques d’optimisation. La complexité entraînée par le transfert d’une fraction territorialisée de CSG serait équivalente en cas de transfert de la CSG sur les revenus du capital ou sur ceux de remplacement, les effets opérationnels étant supportés dans ces cas principalement par les caisses de retraite, les banques ou les assurances ainsi que par la direction générale des finances publiques (DGFiP). Une affectation de CSG territorialisée ferait également de l’adresse de résidence personnelle des quatre millions de travailleurs indépendants un enjeu d’optimisation
 
 <!-- p. 160 -->
-<!-- entete-page: 158 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 ##### Enfin, le transfert d’une fraction territorialisée de CSG créerait une concurrence fiscale favorisant les départements les plus dynamiques, au détriment des plus fragiles :
 
@@ -3288,7 +3147,6 @@ En outre, l’affectation d’une part territorialisée de CSG créerait un « c
 - d’autre part, l’octroi d’un pouvoir de taux aux conseils départementaux comporte un risque de pression fiscale à la hausse pour les populations des départements faisant face aux besoins les plus importants. Ce risque serait renforcé en cas d’érosion de l’assiette due à la relocalisation des personnes assujetties, créant une situation potentielle de sélection adverse. Les mécanismes de nature à éviter une telle situation réduiraient la portée du pouvoir de taux octroyé aux départements.
 
 <!-- p. 161 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 159 -->
 
 Enfin, le principe de libre administration des collectivités locales ne permettrait pas que cette nouvelle recette des départements soit fléchée pour financer des dépenses sociales.
 
@@ -3303,7 +3161,6 @@ Les concours de la caisse nationale de solidarité pour l’autonomie (CNSA) cou
 [^143]: 143 En 2018, le rapport de Dominique Bur et Alain Richard sur la refonte de la fiscalité locale proposait de déjà de remplacer les DMTO dans les recettes des départements par une part d’impôt national et d’en transférer le produit à l’État, seul apte à réformer progressivement cet impôt porteur de distorsions. 144 Respectivement 6,6 Md€ et 3,3 Md€ selon l’OFGL.
 
 <!-- p. 162 -->
-<!-- entete-page: 160 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 À moyen terme, une recentralisation complète des DMTO pourrait aussi être envisagé, si de façon similaire, l’État venait apporter des ressources au financement du RSA. À cadre juridique inchangé, près de 96 % du produit actuel des DMTO pourrait être recentralisé avant d'atteindre le seuil organique d'autonomie financière des départements (58,6 %)145. La suppression du ratio d’autonomie financière des départements proposée par le présent rapport permettrait d’aller au bout de cette démarche en recentralisant la totalité du produit des DMTO.
 
@@ -3318,7 +3175,6 @@ Les régions ne disposent plus aujourd’hui que de pouvoirs fiscaux résiduels,
 [^145]: 145 Le ratio d’autonomie financière des départements était de 74,1 % en 2023, soit 15,5 points de pourcentage de plus que le seuil défini par l’article LO. 1114 3 du code général des collectivités territoriales, fixé à 58,6 % et correspondant à la part des ressources propres constatée au titre de l’année 2003 pour le « bloc départemental ».
 
 <!-- p. 163 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 161 -->
 
 Afin de renforcer le lien entre les régions, chargées du développement économique, et les entreprises, la territorialisation d’une partie de l’impôt sur les sociétés au profit des régions a été proposée146. Principal impôt pesant sur les bénéfices des personnes morales, l’IS représentait 59,4 Md€ en 2024, soit 2,0 % du PIB. Cette affectation, qui ne peut être envisagée que dans un cadre strictement neutre pour les finances publiques, devrait être compensée par une recentralisation équivalente de TVA ou par une autre ressource147.
 
@@ -3355,7 +3211,6 @@ Tableau 18 : Schéma simplifié des recettes des régions visées par le
 [^147]: 147 Le rapport Woerth propose d’attribuer aux régions une fraction de 10 Md€ d’IS et la moitié de la CFE, compensée par une renationalisation des accises sur les énergies.
 
 <!-- p. 164 -->
-<!-- entete-page: 162 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 - une difficulté liée à la territorialisation et à la répartition de l’assiette : à l’image de l’assiette de la CVAE149, l’assiette de l’IS n’est pas spontanément localisable, et une territorialisation fondée sur la localisation des bénéfices aurait un effet très fort de concentration au bénéfice des régions accueillant les sièges de grands groupes, sans nécessairement correspondre à la localisation effective des emplois, des immobilisations ou des externalités associées à l’activité productive.
 
@@ -3364,7 +3219,6 @@ Pour contourner cette difficulté, le rapport Woerth proposait de répartir la f
 148 Voir « Les prévisions de recettes des prélèvements obligatoires », IGF, juillet 2024. À titre d’exemple, dans les évaluations des voies et moyens annexées au PLF 2026, les recettes nettes d’IS pour 2024 étaient indiquées à 57,4 Md€, soit une moins-value de 14,6 Md€ par rapport à la prévision de la LFI 2024, principalement en raison d’une révision à la baisse des hypothèses de bénéfice fiscal. À l’inverse, la prévision pour 2025 était révisée en hausse de 5,2 Md€ par rapport à la LFI 2025. 149 Dans le cas de la CVAE, la valeur ajoutée fiscale était mesurée au niveau de l’entreprise et n’était directement territorialisée que lorsque l’entreprise ne disposait que d’un seul établissement ou lorsque ses établissements étaient situés dans une même commune. Pour les entreprises multi-établissements, le produit était réparti selon une clé mixte : deux tiers au prorata des effectifs salariés et un tiers au prorata des valeurs locatives des immobilisations. Cette clé de répartition a permis d’organiser une territorialisation administrative d’une assiette non directement localisable, mais elle a aussi montré ses limites. 150 La Cour des comptes a souligné que les données déclaratives d’effectifs de salariés utilisées pour répartir la CVAE manquaient de fiabilité, en raison de fréquentes déclarations multiples de mêmes salariés par les établissements et le siège d’entreprises
 
 <!-- p. 165 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 163 -->
 
 Les compétences exercées par les régions ne justifient pas le maintien d'une fiscalité locale de même nature que celle du « bloc communal ». Leur principal besoin est de disposer de ressources nationales dynamiques et prévisibles.
 
@@ -3383,7 +3237,6 @@ Un tel pilotage suppose de mieux mesurer les écarts que la péréquation vise �
 multi-établissements, ce qui a pu favoriser les territoires concentrant davantage de sièges sociaux.
 
 <!-- p. 166 -->
-<!-- entete-page: 164 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 à chaque territoire. Des indicateurs de charges adaptés à chaque strate devraient donc être davantage intégrés aux dispositifs de péréquation.
 
@@ -3398,7 +3251,6 @@ De manière générale, sauf exception justifiée, la totalité des concours fin
 Aujourd’hui, les modalités de répartition des fractions de TVA, qui occupent désormais une place centrale dans le financement des collectivités, reconduisent des écarts de ressources préexistants. Cette logique de compensation historique doit laisser place à une répartition fondée sur des critères contemporains, simples et représentatifs, des besoins propres à chaque strate : population et superficie pour l’ensemble des collectivités ; nombre de logements et charges de centralité pour le « bloc communal » ; structure démographique, bénéficiaires des allocations individuelles de solidarité et indicateurs de précarité pour les départements ; superficie, part des dépenses d’investissement, évolution de l’emploi salarié privé ou de la masse salariale pour les régions, afin de préserver un intéressement au développement économique. Cette nouvelle répartition pourrait être appliquée progressivement, par exemple à une part croissante de la dynamique annuelle de TVA.
 
 <!-- p. 167 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 165 -->
 
 Recommandation n° 12 : Renforcer la péréquation verticale en répartissant progressivement la DGF et es fractions de TVA selon des critères de ressources et de charges fondés sur des données contemporaines, et en concentrant les dotations de péréquation sur les collectivités qui en ont le plus besoin.
 
@@ -3407,7 +3259,6 @@ La péréquation horizontale doit être clairement relancée, en concentrant dav
 Recommandation n° 13 : Relancer la péréquation horizontale en indexant les volumes financiers qui lui sont consacrés sur la hausse constatée des produits de fonctionnement des ensembles intercommunaux (fonds de péréquation des intercommunalités), des communes franciliennes (fonds de solidarité des communes de la région Île-de-France) ou des départements franciliens (fonds de solidarité de la région Île-de-France).
 
 <!-- p. 168 -->
-<!-- entete-page: 166 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 # Conclusion
 
@@ -3422,6 +3273,5 @@ Le présent rapport montre les limites du système antérieur sans minimiser les
 - enfin, la trajectoire des finances locales ne peut plus être appréhendée et pilotée indépendamment de celle des finances de l’État et de la sécurité sociale. L’affectation croissante d’impôts nationaux au secteur local conduit en effet à une imbrication très étroite de leurs trajectoires financières car l'effort est in fine supporté par les citoyens et les contribuables (particuliers et entreprises), quelle que soit l'administration qui le porte. L’État ne peut faire évoluer les ressources des collectivités sans incidence sur ses propres finances et, inversement, la trajectoire des finances publiques ne peut être respectée sans associer les collectivités à l’effort de redressement. Cette interdépendance appelle une gouvernance permettant de concilier la participation des collectivités à l’effort national avec le respect de leur libre administration.
 
 <!-- p. 169 -->
-<!-- entete-page: LA FISCALITÉ LOCALE 167 -->
 
 Les recommandations du présent rapport visent ainsi à traduire concrètement ces trois principes, en refondant la gouvernance des finances locales, en adaptant les ressources aux compétences de chaque strate et en renforçant la péréquation des ressources des collectivités.

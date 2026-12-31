@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -104,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Agriculture, alimentation, forêt et affaires rurales
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -140,7 +137,6 @@ En ce qui concerne les dépenses de personnel, la dotation du ministère a été
 La mobilisation des services n'en a pas moins permis à la mission AAFAR de poursuivre ses principaux objectifs. A titre d'exemple, la part des superficies cultivées en agriculture biologique et la part des agriculteurs certifiés en agriculture biologique ont continué d'augmenter. Parallèlement, l’utilisation des pesticides par les exploitants agricoles poursuit son orientation à la baisse.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Agriculture, alimentation, forêt et affaires rurales Mission 9 -->
 
 ### BILAN DES RÉFORMES
 
@@ -175,7 +171,6 @@ Enfin, le Grand plan d’investissement de 50 Md€ annoncé par le Premier mini
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Agriculture, alimentation, forêt et affaires rurales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ### OBJECTIF MAC.3 (P206.1) : Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement
 
@@ -189,7 +184,6 @@ Enfin, le Grand plan d’investissement de 50 Md€ annoncé par le Premier mini
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Agriculture, alimentation, forêt et affaires rurales Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -229,7 +223,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Agriculture, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -290,10 +283,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Agriculture, alimentation, forêt et affaires rurales Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Agriculture, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -357,10 +348,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Agriculture, alimentation, forêt et affaires rurales Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Agriculture, alimentation, forêt et affaires rurales Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ## ANALYSE DES COÛTS
 
@@ -381,7 +370,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 La mission « Agriculture, alimentation, forêt et affaires rurales » (AAFAR) comprend trois programmes, notamment le programme 215 « Conduite et pilotage des politiques de l’agriculture », qui est un programme de soutien transversal à l'ensemble des programmes concourant à l'action du ministère de l'agriculture et de l'alimentation (MAA).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 Agriculture, alimentation, forêt et affaires rurales ANALYSE DES COÛTS Mission 17 -->
 
 Le programme 215 « Conduite et pilotage des politiques de l’agriculture » comporte trois actions de soutien : l'action 01, « Moyens de l’administration centrale », l'action 02, « Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt, des directions départementales de l’alimentation, de l’agriculture et de la forêt, et directions départementales des territoires (et de la mer) » et l'action 04, « Moyens communs ».
 
@@ -398,7 +386,6 @@ La mission « Agriculture, alimentation, forêt et affaires rurales » reçoit a
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Agriculture, alimentation, forêt et affaires rurales Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -437,7 +424,6 @@ La méthodologie n’a pas évolué entre la LFI et le RAP. Les règles de venti
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Agriculture, alimentation, forêt et affaires rurales ANALYSE DES COÛTS Mission 19 -->
 
 <!-- tableau id=p019-t149 pages=19 -->
 - **Unité** : (en milliers d’euros)
@@ -484,7 +470,6 @@ Par ailleurs, la fin du dispositif Klaus a permis la reprise de la provision pou
 En ce qui concerne les charges d'interventions, les reprises de provisions (29 M€ principalement liées à l'IVD), sont nettement supérieures aux dotations (0,1 M€). Il est toutefois à noter que les passifs relatifs aux dispositifs d’interventions du programme 149 sont principalement enregistrés en engagements hors bilan (EHB).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Agriculture, alimentation, forêt et affaires rurales Mission ANALYSE DES COÛTS PLR 2017 -->
 
 Si les dotations aux provisions sont en nette baisse (468 M€, dont 419 M€ au titre des refus d’apurements communautaires, contre 894 M€ en 2016), 24 M€ de dotations aux provisions pour litiges ont été enregistrés (dont 21,9 M€ au titre des plans de campagne) contre 2,6 M€ de reprises.
 
@@ -521,7 +506,6 @@ S’agissant du rattachement des charges à l’exercice, les CAP sont en légè
 [^1]: 1 Ce montant des charges à payer comprend le versement de 641 M€ au profit de la CCMSA qui a consommé les crédits 2017 du budget de l’État et donné lieu à un paiement effectif les premiers jours de janvier 2018. En 2016, le montant comprenait aussi le versement de 465 M€ au profit de la CCMSA dans les mêmes conditions.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 Agriculture, alimentation, forêt et affaires rurales ANALYSE DES COÛTS Mission 21 -->
 
 ### Programme 215 « Conduite et pilotage des politiques de l’agriculture »
 
@@ -542,7 +526,6 @@ Les charges à payer, sont en hausse en 2017 contrairement à 2016. Elles s’é
 Les CAP automatiques sont en augmentation en administration centrale (2,1 M€ contre 1,2 M€ en 2016) ce qui traduit à la fois une fiabilisation accrue du rattachement des charges à l’exercice mais aussi des difficultés rencontrées en fin de gestion.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 149 -->
 
 # Économie et développement durable des entreprises agricoles, agroalimentaires et forestières
 
@@ -559,7 +542,6 @@ Les CAP automatiques sont en augmentation en administration centrale (2,1 M€ c
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -610,7 +592,6 @@ Les objectifs de performance du programme sont globalement en cours d'atteinte.
 Les différents dispositifs d’incitation à l’agriculture biologique financés par le programme, couplés aux dispositifs de soutien communautaire, se sont traduits par une augmentation régulière de la part de surface agricole utile (SAU) cultivée en agriculture biologique. En 5 ans, celle-ci a augmenté de 69,11 % (3,82 % en 2012 contre 6,5 % en 2017, donnée provisoire) sans pour autant atteindre la cible de 8 % affichée par le programme « ambition bio 2017 ». Près de
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, RAPPORT ANNUEL DE PERFORMANCES agroalimentaires et forestières Programme n° 149 25 -->
 
 8 % des exploitations en maintien et en conversion dans le total des demandeurs PAC sont engagées dans la production en mode biologique en 2017 (contre 7,2 % en 2016). Cette évolution se traduit également par un intérêt accru des agriculteurs pour les mesures agro-environnementales et climatiques (MAEC). Ces résultats sont en augmentation constante et devaient s'approcher des cibles si les tendances du marché (estimé à près de 8 milliards d'€ de CA en 2017) et la dynamique de conversion en agriculture biologique se poursuivent. A noter également que la part des bénéficiaires de l'ICHN (indemnité compensatoire de handicap naturel) dans l'ensemble des demandeurs des aides PAC s'approche de la cible de 30,57 %. Elle a atteint 28,85 % en 2016 et affiche une stabilité en 2017. L'augmentation de 10 % attendue en raison de l’élargissement des conditions d'éligibilité aux producteurs laitiers en zones défavorisées simple et piémont s'est avérée moins importante à ce stade. Cependant, ce chiffre devrait augmenter en cours d'année du fait de la finalisation des demandes d'aides dans certaines régions (Outre-mer et Corse). Cet indicateur évoluera en 2019 car il est fortement lié aux arbitrages qui seront rendus sur la nouvelle cartographie des zones défavorisées simples.
 
@@ -629,7 +610,6 @@ La part de récolte de bois, rapportée à la production biologique de bois atte
 Deux éléments majeurs ont vocation à contribuer à une augmentation du volume de la récolte commercialisée de bois en France depuis 2015 : la loi n° 2014-1170 d’avenir pour l’agriculture, l’alimentation et la forêt de 2014 (LAAF) et le Contrat Stratégique de Filière, signé en décembre 2014. Le Programme National de la Forêt et du Bois (PNFB), élaboré en 2015 en application de la LAAF, et approuvé par le décret n° 2017-155 du 8 février 2017, œuvre également pour améliorer la compétitivité économique de la filière bois française. En 2017, les crédits du ministère chargé des forêts dédiés à la mobilisation du bois ont été augmentés, ce qui a permis le lancement d'un appel à projets « Innovation et Investissement en forêt ». Les projets qui ont été sélectionnés et financés dans ce cadre permettent de faciliter l'atteinte des objectifs du PNFB en matière de mobilisation du bois.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -662,7 +642,6 @@ Deux éléments majeurs ont vocation à contribuer à une augmentation du volume
 ### INDICATEUR 6.1 Part des surfaces forestières privées relevant d’un plan simple de gestion dans la surface théorique devant relever d’un tel plan
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, OBJECTIFS ET INDICATEURS DE PERFORMANCE agroalimentaires et forestières Programme n° 149 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -701,7 +680,6 @@ Mode de calcul : l'indicateur rapporte le nombre d'agriculteurs certifiés en ag
 Sources des données : les données du numérateur sont collectées par l’Agence Bio auprès des organismes certificateurs Les données du dénominateur sont produites par le service de la statistique et de la prospective (SSP).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -712,7 +690,6 @@ Le programme « Ambition Bio 2017 », lancé par le gouvernement en 2014, a mobi
 Par ailleurs l'indicateur « part des agriculteurs certifiés en agriculture biologique dans le nombre total des agriculteurs » permet quant à lui d'apprécier la prise en compte de l’enjeu environnemental dans l’agriculture française. Les chiffres de cet indicateur progressent de manière régulière depuis bientôt 3 années : 6,40 % en 2015, 7,14 % en 2016 et 7,74 % 2017, avec une forte dynamique observée en 2016, mais ces résultats restent inférieurs à la prévision et à la cible 2017 (10 %). Le résultat de l'indicateur en 2016 a été corrigé de 7,20 % : il est passé à 7,14 % en raison d'un nombre d’exploitations concernées moins important que prévu (32 264 exploitations contre 32 326 dans la précédente estimation) sur un total de 451 606 exploitations (chiffre définitif corrigé en février 2017). Depuis 2015, les prévisions de l'indicateur sont basées sur les déclarations du ministre faites en mars 2013 lors de la présentation du plan ambition bio 2017. Ce plan prévoyait le doublement des surfaces en bio à l’horizon 2017. Ce doublement des surfaces a été traduit pour cet indicateur par un doublement des agriculteurs certifiés bio, sur la période 2013-2017. En progression linéaire les cibles 2015, 2016 et 2017 étaient respectivement fixées à 33 927, 41 389 et 48 850 agriculteurs certifiés AB. L’assimilation d’un doublement des surfaces cultivées en agriculture biologique à un doublement des exploitations certifiées dans ce mode de culture conduit certainement à une sur-estimation du rythme de conversion des exploitations.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, OBJECTIFS ET INDICATEURS DE PERFORMANCE agroalimentaires et forestières Programme n° 149 29 -->
 
 D'après les chiffres communiqués par l’Agence Bio, il apparaît que le rythme de certification est moins important avec un nombre d’agriculteurs certifiés bio de 28 884 en 2015 (+9 %), 32 264 en 2016 (+12 %) et 35 000 en 2017 (+8 %).
 
@@ -751,7 +728,6 @@ Commentaires techniques
 2.1.3 : « taux de maintien de l'ensemble des installés (aidés et non aidés) » Mode de calcul : l'indicateur rapporte le nombre d’installations aidées de moins de 5 ans auquel il est soustrait le n ombre de cessations d'activité au cours des 5 premières années des installations aidées au nombre total d'installations de moins de 5 ans (aidées et non aidées). Construction de l'indicateur: le ratio taux de maintien des installés depuis moins de 5 ans permet de suivre la mise en place de la nouvelle politique d'accompagnement élargie à l'ensemble des porteurs de projets au nombre total d'installations de moins de 5 ans. Le numérateur correspond à la différence entre le nombre d'exploitations aidées de moins de 5 ans et le nombre de sorties de chefs d'exploitation pour des inscrits comme chefs d'exploitation (CE) depuis moins de 5 ans. Le dénominateur correspond au nombre d'inscrits comme chefs d'exploitation depuis moins de 5 ans. Les données 2016 portent sur les taux de maintien des installés entre 2011 et 2015. Les données 2017 de l'indicateur concernent les installés de 2012-2016.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Sources de données : caisse centrale de la mutualité sociale agricole (CCMSA) données MSA correspondant au :
 
@@ -792,7 +768,6 @@ L'indicateur « poids de l'installation aidée » : les résultats suivants ont 
 En parallèle, on constate une baisse des résultats entre 2016 et 2017 (99,1 %) de 0,2 point du sous-indicateur « taux de maintien des installations aidées ».  Ce résultat est à nuancer au regard de la relative stabilité du maintien des exploitations aidées à 5 ans. Son évolution est liée à une augmentation sensible du nombre de décisions de déchéances de la période concernée. Le résultat prévisionnel de l'indicateur a été établi dans le PAP 2017 sur la base d'une hypothèse haute du nombre de déchéances attendues pour l'année 2017. Cette prévision est relativement prudente et tient compte du décalage inhérent au type de contrôle qui peut être mené dans le cadre des aides à l'installation. En effet, le calcul de cet indicateur comporte des données pluriannuelles (les opérations de contrôles des dossiers s'échelonnent sur plusieurs années) et le report des conclusions définitives des suites de contrôles peut ainsi impacter le résultat de l'indicateur. Cependant, depuis 2015, près de 99 % des porteurs de projets soutenus dans le cadre des aides à l'installation sont encore en activité au cours des 5 premières années suivant la date de leur installation.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, OBJECTIFS ET INDICATEURS DE PERFORMANCE agroalimentaires et forestières Programme n° 149 31 -->
 
 Concernant le sous-indicateur « taux de maintien de l'ensemble des installés (aidés et non aidés) », le résultat présente une légère hausse de 0,7 point entre 2016 et 2017 (94,5 % en 2016 contre 95,20 % en 2017 données actualisées). Une augmentation du nombre total d'installations, combinée à un nombre de cessations d'activités plus faible, explique ce résultat. Il demeure néanmoins difficile de conclure que le maintien des exploitations aidées et, d'une manière générale, le maintien de l'ensemble des installations (aidées et non aidées), soit lié en totalité à la mise en œuvre de la nouvelle politique de l'installation et de l'accompagnement à l'installation-transmission, compte tenu du décalage temporel inhérent à ce type d'indicateurs.
 
@@ -807,7 +782,6 @@ La réalisation 2015 a été corrigée : le nombre de bénéficiaires initialeme
 La réalisation 2016 : le nombre de bénéficiaires ICHN n’est pas encore définitif (en cours d’instruction dans les DOM). Les dernières extractions donnent une valeur du ratio en baisse à 28,88 % par rapport à la précédente estimation (30 %).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### OBJECTIF N° 3
 
@@ -851,7 +825,6 @@ Les résultats 2016 de l’indicateur ont été corrigés (2,82 % pour le 1er pi
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, OBJECTIFS ET INDICATEURS DE PERFORMANCE agroalimentaires et forestières Programme n° 149 33 -->
 
 Commentaires techniques
 
@@ -870,7 +843,6 @@ Plusieurs leviers d’actions peuvent agir sur la mobilisation du bois en France
 D’autre part, au niveau financier, des aides publiques sont consacrées au secteur forestier dans le but de renouveler la forêt et donc, au préalable, de récolter du bois. Ainsi, en 2015 et 2016, des moyens financiers provenant du Fonds Stratégique de la Forêt et du Bois (FSFB) géré par le ministère chargé des forêt, du Fonds Européen pour l’Agriculture et le Développement Rural (FEADER), du Fonds Chaleur de l’Agence de l’Environnement et de la Maîtrise de l’Énergie (ADEME) ont été dédiés au secteur forestier. En 2017, les crédits du ministère chargé des forêts dédiés à la mobilisation du bois ont été augmentés, ce qui a permis le lancement d'un appel à projets « Innovation et Investissement en forêt ». Les projets sélectionnés et financés dans ce cadre permettront de faciliter l'atteinte des objectifs du PNFB en matière de mobilisation du bois.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### OBJECTIF N° 5
 
@@ -908,7 +880,6 @@ En métropole, il reste 7 forêts domaniales non aménagées depuis plus de troi
 Les forêts de collectivités de métropole non aménagées depuis plus de trois ans couvrent 5,4 % de la surface gérée. En 2017 la trajectoire prévue par le COP par rapport à la surface gérée en début du COP (2 889 800 ha au 31/12/2015), est respectée, mais le taux de surface aménagée en forêts des collectivités de 94,6 % n'atteint pas la cible de l’indicateur (95,5 %)annoncée dans le PAP. Ce résultat est notamment lié à une augmentation plus forte de la surface gérée (surface concernée) et à un afflux d'aménagements caducs à renouveler pendant la même période. Les équipes ont par ailleurs dû faire face à un afflux d'aménagements arrivant à terme et ont été moins disponibles pour aménager les nouvelles surfaces gérées. Les dispositions prises dans le cadre du contrat d’objectif et de performance de l’ONF doivent permettre d’atteindre les cibles 2018 du COP en forêt domaniale comme en forêt des collectivités. Cependant, l’augmentation de la surface à laquelle le régime forestier est appliqué vient contrarier l’atteinte de la cible du PAP en forêts des collectivités.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, OBJECTIFS ET INDICATEURS DE PERFORMANCE agroalimentaires et forestières Programme n° 149 35 -->
 
 ### OBJECTIF N° 6
 
@@ -947,7 +918,6 @@ Le résultat 2017 de l’indicateur est provisoire, les chiffres définitifs ne 
 - nombre de visites intermédiaires de DGD et surfaces supplémentaires relancées en gestion suite à ces visites.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -980,7 +950,6 @@ Le résultat 2017 de l’indicateur est provisoire, les chiffres définitifs ne 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agroalimentaires et forestières Programme n° 149 37 -->
 
 <!-- tableau id=p037-t256 pages=37 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -1009,7 +978,6 @@ Le résultat 2017 de l’indicateur est provisoire, les chiffres définitifs ne 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1033,7 +1001,6 @@ Le résultat 2017 de l’indicateur est provisoire, les chiffres définitifs ne 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agroalimentaires et forestières Programme n° 149 39 -->
 
 <!-- tableau id=p039-t256 pages=39 -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -1055,7 +1022,6 @@ Le résultat 2017 de l’indicateur est provisoire, les chiffres définitifs ne 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1093,7 +1059,6 @@ Le résultat 2017 de l’indicateur est provisoire, les chiffres définitifs ne 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agroalimentaires et forestières Programme n° 149 41 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1142,7 +1107,6 @@ Le résultat 2017 de l’indicateur est provisoire, les chiffres définitifs ne 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p042-t150 pages=42 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1161,7 +1125,6 @@ Le résultat 2017 de l’indicateur est provisoire, les chiffres définitifs ne 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agroalimentaires et forestières Programme n° 149 43 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1209,15 +1172,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agroalimentaires et forestières Programme n° 149 47 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agroalimentaires et forestières Programme n° 149 43 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agroalimentaires et forestières Programme n° 149 47 -->
 
 <!-- tableau id=p047-t411 pages=47-48 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (6)
@@ -1235,15 +1195,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agroalimentaires et forestières Programme n° 149 47 -->
 
 [^3]: 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 49 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1300,7 +1257,6 @@ Les mouvements réglementaires et législatifs ayant concerné le programme 149 
 - Décret du 30 juin 2017 portant transfert de crédits : + 799 924 € en AE et + 799 924 € en CP ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - Loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017 : + 827 926 108 € en AE et + 1 004 304 298 € en CP.
 
@@ -1360,12 +1316,10 @@ L'ouverture en LFR a notamment permis de financer les refus d'apurement communau
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 51 -->
 
 Les montants indiqués dans ce tableau de subventions aux opérateurs ne comprennent que les dépenses relatives aux entités qui, d’une part, sont des opérateurs au sens budgétaire et, d’autre part, sont sous tutelle du ministère de l’agriculture. Le tableau ne comprend donc pas les dépenses relatives aux entités contrôlées par le ministère de l’agriculture et de l’alimentation qui ne sont pas des opérateurs au sens budgétaire (ex : SAFER, APCA), ni celles des opérateurs sous tutelle d'autres ministères (ex : IGN, Météo France). Sur ce dernier point, il s’agit d’une erreur d’imputation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p052-t161 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1401,7 +1355,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 53 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1448,7 +1401,6 @@ Plusieurs dispositifs mis en œuvre par le MAA sont pluriannuels et génèrent d
 Il convient de noter que le solde des engagements non couverts par des paiements au 31 décembre 2017 pour un montant total de 1 837 M€ est légèrement inférieur à celui de 2016 (1 866 M€). Ce chiffre doit être relativisé au regard des taux de chute constatés sur certains dispositifs qui ne sont pas pris en compte dans les outils comptables. Certains dispositifs anciens ont pu faire l'objet d'un désengagement en 2017. Cette procédure doit se poursuivre en 2018.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1493,7 +1445,6 @@ Ce versement correspond :
 - 1 987€ en AE=CP payés par la DRAAF Alsace pour la mesure protection loup ; il s'agit d'une erreur d'imputation, car ces crédits relèvent de la sous-action 149-24-11.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 55 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC AE = 3 796 000 € CP = 3 904 840 €
 
@@ -1540,7 +1491,6 @@ Les crédits réellement exécutés pour cette sous-action s’élèvent à 4 19
 - dans le cadre du financement de la charte nationale de coopération pour le soutien et l’accompagnement des entreprises de production et transformation du secteur de l’agroalimentaire et de leurs salariés : 920 000 € en AE et 300 000 € en CP au titre d’une convention avec OPCALIM.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les crédits inscrits en LFI 2017 (3  855 202 € en AE et 4 245 967 € en CP) ont été sur-exécutés en AE de 338 146 € et sous-exécutés de 332 485 € en CP. La sur-exécution en AE correspond à la levée partielle de la mise en réserve de 373 044 €. La sous-réalisation en CP correspond à la levée de la réserve de précaution de 421 199 € et à un redéploiement vers d’autres dispositifs. L'exécution en AE inclut divers désengagements d'engagements juridiques anciens et inactifs à l'Agence de services et de paiement, dans le cadre du suivi de l'audit MMAI 4 n° 11042-02 sur la « fiabilité de la comptabilité et du suivi des engagements dont la gestion est confiée à l'ASP » réalisé en 2012.
 
@@ -1579,7 +1529,6 @@ Ces crédits financent la contribution annuelle du ministère chargé de l’agr
 [^4]: 4 Mission ministérielle d'audit interne
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 57 -->
 
 ### Aides aux dispositifs de promotion des produits et d’orientation des filières :
 
@@ -1620,7 +1569,6 @@ La majorité des crédits de cette sous-action relèvent de la catégorie « tra
 Aides aux industries agroalimentaires  : AE = 312 253 € CP = 1 335 800 € Ces versements correspondent aux conventions OPCALIM (505 086 € en AE et 875 086 € en CP), au versement de 15 000 € en AE=CP à la Chambre de Commerce et d'Industrie du Vaucluse au titre du projet Ecotrophélia et aux paiements effectués en services déconcentrés en faveur du réseau régional des industries agro-alimentaires et des pôles de compétitivités (FRAII). Ces crédits relèvent de la catégorie « transferts aux entreprises ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Actions internationales AE = 2 867 875 € CP = 2 867 875 € Actions internationales - promotion : AE = 900 000 € CP = 900 000 € Ces crédits correspondent à une convention de 900 000 € en AE=CP avec l’Association de développement des échanges internationaux de produits et techniques agricoles (ADEPTA) pour financer sa mission de promotion et de défense du savoir-faire français dans les domaines agricole et agro-industriel.
 
@@ -1665,7 +1613,6 @@ Politique de la qualité – Fonds avenir Bio: AE = 341 750 € CP = 340 750 €
 Autres soutiens aux filières  : AE = -163 822 € CP = 3 836 178 € Ces crédits correspondent au solde de la convention tripartite entre le MAA, l'ASP et l'IGN, engagée à hauteur de 4 M€ en 2016 au titre de l'actualisation du registre parcellaire graphique.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 59 -->
 
 <!-- tableau id=p059-t162 pages=59 -->
 - **Titre** : ACTION N° 22 Gestion des crises et des aléas de la production agricole
@@ -1712,7 +1659,6 @@ Les crédits exécutés sur cette sous-action correspondent aux aides de crises 
 - 9 000 000 € en AE=CP pour financer le fonds d'allègement des charges en faveur des exploitations agricoles rencontrant des difficultés de trésorerie (mesure du plan de consolidation et de refinancement des entreprises agricoles PCREA) ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - 100 000 000 € en AE=CP pour financer les mesures en faveur des entreprises de l'amont de la filière avicole touchées par la seconde épizootie de grippe aviaire H5N8 : maillon abattage, maillon accouveurs, première et seconde avances de trésorerie correspondant aux pertes de productions directes et pertes de production indirectes ;
 
@@ -1760,7 +1706,6 @@ Cette exécution correspond au financement de réserves parlementaires.
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 61 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT AE = 97 457 € CP = 21 735 €
 
@@ -1807,7 +1752,6 @@ En 2017, 451 nouveaux dossiers ont été engagés :
 Par ailleurs, dans le cadre de la formation des maîtres exploitants, une convention avec l’APCA a été engagée à hauteur de 20 000 € . Les crédits inscrits en LFI 2017 (1 977 027 € en AE et 1 974 868 € CP) ont été sur-exécutés à hauteur de 1 066 848 € en AE et 1 925 132 € en CP. La sur-réalisation a été permise par redéploiement à partir d'autres dispositifs.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Indemnité viagère de départ (IVD) et complément de retraite pour les chefs d’exploitation rapatriés :
 
@@ -1854,7 +1798,6 @@ En 2017, 7 316 nouveaux dossiers ont été engagés. L’exécution 2017 se déc
 Les crédits inscrits en LFI 2017 (80 814 515 € en AE et 62 480 224 € en CP) ont été sous-exécutés à hauteur de 11 394 973 € en AE et de 17 419 260 € en CP. La sous-réalisation correspond à la mise en réserve de 7 819 922 € en AE et de 6 198 029 € en CP, à des redéploiements en gestion en AE et en CP vers d'autres dispositifs (notamment stages à l'installation, lutte contre la prédation du loup et animation et développement rural en services déconcentrés) .
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 63 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS AE = 139 800 € CP = 119 800 €
 
@@ -1901,7 +1844,6 @@ L’exécution totale de cette sous-action est décrite dans la catégorie « tr
 524 000 € en AE = CP ont été exécutés dans le cadre d'un contentieux lié à des opérations de remembrement qui ont conduit l’État à être condamné en appel au versement de 524 000 € de réparations au titre du préjudice subi par les requérants. Le solde de 8 202 € en AE=CP correspond à des dépenses en faveur de la SAFER de La Réunion. L'exécution de l'intégralité de cette sous-action est détaillée dans la catégorie « transfert aux entreprises ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Indemnités compensatrices de handicap naturel : AE = 999 € CP = 143 119 €
 
@@ -1948,7 +1890,6 @@ Ces crédits correspondent aux versements effectués en faveur de la SAFER de la
 L'utilisation de ces crédits est détaillée dans la catégorie « transferts aux entreprises.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 65 -->
 
 <!-- tableau id=p065-t138 pages=65 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2006,7 +1947,6 @@ L'exécution 2017 se décompose ainsi :
 - 240 000 € en AE = CP pour financer la réfection du canal de Beauregard (Martinique).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Par ailleurs, une convention avec l'IRSTEA a été engagée en 2017 à hauteur de 54 247 € pour financer une expertise sur les économies d'eau dans les DOM-TOM.
 
@@ -2045,7 +1985,6 @@ Une enveloppe de 524 000 € en AE=CP est affectée à un contentieux relatif au
 Les crédits inscrits en LFI 2017 (494 257 € en AE et 493 717 € en CP) ont été sur-exécutés à hauteur de 735 203 € en AE et 765 743 € en CP. Cette sur-réalisation a été financée par redéploiement depuis d'autres dispositifs (DJA notamment).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 67 -->
 
 ### Indemnité compensatoire de handicap naturel : AE = 520 000 000 € CP = 520 000 000 €
 
@@ -2088,7 +2027,6 @@ La prime herbagère agro-environnementale (PHAE) est un dispositif de l'ancienne
 L'exécution en AE à hauteur - 30 000 000 € correspond au désengagement d'un engagement juridique ancien et inactif à l'Agence de services et de paiement, dans le cadre du suivi de l'audit MMAI n° 11042-02 sur la « fiabilité de la comptabilité et du suivi des engagements dont la gestion est confiée à l'ASP » réalisé en 2012. L'exécution en CP correspond à une délégation de crédits à l'Office de développement agricole et rural de Corse.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Autres actions environnementales et pastoralisme : AE = 17 136 214 € CP = 18 538 049 €
 
@@ -2139,7 +2077,6 @@ Ces crédits correspondent aux versements effectués en faveur de l'ASP au titre
 Ces crédits ont été délégués à la Direction régionale de l'alimentation, de l'agriculture et de la forêt de Corse dans le cadre du soutien financier apporté à la société d'aménagement foncier et d'établissement rural (SAFER) de Corse pour la mise en œuvre de sa mission de service public, compte tenu de la complexité du marché foncier agricole insulaire.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 69 -->
 
 L’exécution globale des crédits « Appui aux Safer » est détaillée à la catégorie « transferts aux entreprises ».
 
@@ -2184,7 +2121,6 @@ Ces crédits ont permis de financer la réalisation d'études (expertises techni
 Les résultats de ces études et leur large diffusion contribuent à concilier performance économique et environnementale des exploitations agricoles, et à favoriser l'attractivité des territoires ruraux. Ces travaux permettent de consolider les actions engagées par le ministère pour la mise en œuvre du projet agro-écologique qui constitue l'axe majeur de la politique agricole déclinée notamment par les orientations prises dans le cadre de la PAC pour la période 2014-2020 et dans le cadre de la loi d'avenir pour l'agriculture, l'alimentation et la forêt du 13 octobre 2014. Ces dépenses correspondent à des conventions passées avec les organismes prestataires de service dans ce domaine (INRA, France Nature Environnement, IRSTEA, COMIFER, COOP de France, Ademe, bureaux d'études, etc.)
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les crédits inscrits en LFI 2017 (1 368 078 € en AE et 1 366 584 € en CP) ont été sur-exécutés en AE de 17 853 € et de 461 536 € en CP grâce à un redéploiement à partir d’autres dispositifs.
 
@@ -2232,7 +2168,6 @@ Les crédits inscrits en LFI 2017 (494 257 € en AE et 493 717 € en CP) ont �
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 71 -->
 
 ### TRANSFERT AUX AUTRES COLLECTIVITÉS AE = 988 258 621 € CP = 988 473 158
 
@@ -2265,7 +2200,6 @@ D'autre part, dans le cadre du pacte gouvernemental d'octobre 2016 instaurant le
 Enfin, un versement de 940 121 € en AE=CP a été effectué au bénéfice de la MSA de la Corse au titre des dispositifs de désendettement social.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p072-t162 pages=72 -->
 - **Titre** : ACTION N° 26 Gestion durable de la forêt et développement de la filière bois
@@ -2312,7 +2246,6 @@ Ces crédits ont pour objectif de conforter le massif de Fontainebleau et relèv
 Ces dépenses financent la garantie de l'Etat apportée aux prêts bonifiés  pour la mobilisation et le stockage des bois.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 73 -->
 
 ### Etudes recherche AE = 562 624 € CP =461 405 €
 
@@ -2365,7 +2298,6 @@ Les missions d'intérêt général (MIG) regroupent les activités confiées à 
 - la gestion des pépinières continentales de l'État.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Centre national de la propriété forestière (CNPF) AE = 14 877 773 € CP = 14 877 773 €
 
@@ -2413,7 +2345,6 @@ Ces crédits relèvent de la catégorie intervention « transfert aux collectivi
 Les crédits réellement exécutés s’élèvent à  7 654 236 € en AE et  7 016 280 € en CP. Des erreurs d’imputation ont été constatées en fonctionnement courant, subventions pour charges de service public, immobilisation incorporelle de l’État, transfert aux entreprises, aux collectivités territoriales et aux autres collectivités.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 75 -->
 
 Ces crédits permettent le financement de travaux de restauration des terrains en montagne (RTM) par l’État sur les terrains domaniaux : création et entretien d’un parc de plus de 20 000 ouvrages de génie civil (pare-avalanches, filets pare-blocs, barrages pour la prévention des coulées boueuses dans le lit des torrents, etc.) ou de génie biologique répartis sur 392 000 hectares de terrains domaniaux, dont la finalité est d’assurer la sécurité des personnes et des biens face aux risques naturels en montagne (glissements de terrains, crues torrentielles, avalanches, érosion des sols, chutes de blocs rocheux, etc.).
 
@@ -2458,7 +2389,6 @@ Les crédits inscrit en LFI 2017 (18 142 698 € AE et 30 835 467 € CP) ont é
 Ce dispositif finance principalement les dessertes forestières. Les bénéficiaires finaux étant soit des propriétaires forestiers soit d'autres collectivités, la totalité des crédits a été regroupée dans la catégorie "transfert aux entreprises". Ces crédits sont exécutés par l'ASP et l'ODARC.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les crédits réellement exécutés sous cette sous action s’élèvent à 19 604 509 € en AE et à 8 412 285 € en CP, en incluant les crédits animation des filière régionales inscrits dans les rubriques « transfert aux collectivité territoriales » et « fonctionnement courant », les travaux de recherche sur l’amélioration des peuplement forestiers inscrits dans la rubrique « subvention pour charges du service publics », les projets sélectionnés dans le cadre de l’appel à projets "innovation et investissements pour l’amont forestiers" inscrits dans la rubrique « transfert aux autres collectivités », ainsi que les conventions passées avec des opérateurs de l’Etat et inscrites dans la rubrique « dotation en fonds propres ». Les crédits inscrits en LFI 2017 (27 876 500 € en AE et 20 166 555 € en CP) ont été sous-exécutés à hauteur de 8 272 081 € en AE et 11 754 270 € en CP. Cette sous-exécution correspond en AE à la mise en réserve de précaution à hauteur de 2 697 445 €, au surgel du 14 avril 2017 (1 180 000€) et à un redéploiement depuis d'autres dispositifs notamment vers Chablis Klaus. S'agissant des CP, cette sous-exécution correspond à la mise en réserve de 1 993 558 € et au surgel de 3 449 001 € du 14/04/2017.
 
@@ -2495,7 +2425,6 @@ Les crédits réellement exécutés sont de 2 595 477 € en AE et de 3 136 842 
 Ces crédits relatifs à l'animation des filières régionales permettent de financer des actions destinées à favoriser l'évolution et l'adaptation de la production forestière face aux demandes du marché.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 77 -->
 
 ### Subvention d'équilibre (ONF) AE = 664 869 € CP= 664 869 €
 
@@ -2550,7 +2479,6 @@ Il s’agit d’une erreur d’imputation. Ces crédits relèvent de la catégor
 Ce dispositif finance principalement des conventions de recherche passées entre l’État et les opérateurs de l’État suite à l’appel à projet Innovation et investissements pour l’amont forestier. Ce dispositif subventionne ces investissements à hauteur de 40 %.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p078-t175 pages=78 -->
 - **Titre** : ACTION N° 27 Moyens de mise en oeuvre des politiques publiques et gestion des interventions
@@ -2595,7 +2523,6 @@ Par ailleurs le remboursement des frais financiers relatifs à l'emprunt pour la
 Ce dispositif a été abondé de 721 101 171 € par une ouverture en loi de finances rectificative.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, JUSTIFICATION AU PREMIER EURO agroalimentaires et forestières Programme n° 149 79 -->
 
 ### Autres moyens dédiés à la mise en œuvre des politiques publiques : AE = 120 320 € CP = 80 720 €
 
@@ -2642,7 +2569,6 @@ L’écart entre la LFI 2017 (4 600 000 € en AE=CP) et l’exécution correspo
 L’écart entre la LFI 2017 (295 480 € en AE=CP) et l’exécution correspond à la mise en réserve de précaution (23 638 € en AE=CP). Cette dépense est imputée par erreur dans la catégorie transfert aux entreprises.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p080-t150 pages=80 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2682,7 +2608,6 @@ L’exécution réelle est une dotation en fonds propres octroyée à l’ASP de
 L’exécution de cette sous action est  détaillée dans la catégorie « subvention pour charges de service public
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 81 -->
 
 ## OPÉRATEURS
 
@@ -2714,7 +2639,6 @@ Les catégories 32 et 72 intégrant les subventions de fonctionnement et d'inves
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2757,7 +2681,6 @@ Prévision Réalisation
 Schéma d’emplois 2017 en ETP -121
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 83 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2814,7 +2737,6 @@ L’Agence de service et de paiement (ASP) est un établissement public intermin
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 Les données du budget initial figurant dans le compte de résultat et le tableau de financement abrégé sont reprises du PAP 2018 et correspondent au budget initial 2017 voté en novembre 2016. La colonne « Compte financier » reprend les données du compte-rendu d’exécution budgétaire de l’exercice 2017.
 
@@ -2825,7 +2747,6 @@ Les aides du 1er pilier de la PAC font l’objet d’un préfinancement national
 Le rattrapage du paiement des aides du 2e pilier des années 2015 et 2016 pendant l'année 2017 explique l'écart qui existe sur la ligne « transfert de l'ASP » entre la LFI 2017 et la réalisation budgétaire exécuté lors de cette même année.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 85 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -2868,7 +2789,6 @@ Les crédits d'intervention figurant dans le compte de résultat correspondent d
 Les montants indiqués au titre des crédits de transfert ne correspondent pas aux montants indiqués dans le tableau de financement de l’État. En effet la majorité des crédits de l'ASP sont gérés en compte de tiers et figurent donc dans le tableau d'équilibre financier ci-dessous. Le financement du budget général gérés en compte de tiers sont à hauteur de 1,382 Md€ en AE et 1,350 Md€ en CP sur la totalité des programmes du budget général. Par ailleurs, l'ASP a géré en 2017 11,101 Md€ au titre des fonds européens et 3,265 Md€ pour le compte d'autres financeurs nationaux hors État.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2917,7 +2837,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 87 -->
 
 <!-- tableau id=p087-t125 pages=87 -->
 - **Unité** : (en milliers d’euros)
@@ -2979,7 +2898,6 @@ Les dépenses décaissables, exprimées en crédits de paiement, se répartissen
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 Les opérations au nom et pour le compte de tiers concernent la gestion des crédits d’intervention des différents donneurs d’ordre de l’établissement.
 
@@ -3029,7 +2947,6 @@ Une nouvelle cartographie territoriale de l'établissement a été étudiée et 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 89 -->
 
 La subvention pour charges de service public (SCSP) au titre du programme 149 se compose d'un montant de 14,9 M€ net après mise en réserve, dont une dotation exceptionnelle de 130,6 k€ en compensation d'une diminution des recettes au titre de la TATFNB et afin de couvrir une partie des frais des élections des représentants aux conseils des centres régionaux.
 
@@ -3080,7 +2997,6 @@ L’État a maintenu ses engagements sur 2017 avec le versement d'une subvention
 Les autres financements de l’État rattachables à l'exercice 2017 représentent 2,5 M€ : 342 k€ sont issus du programme 206, au titre de la santé des forêts et 30 k€ du programme 215. Le reste est issu du programme 149, dont des conventions établies au niveau national et le fonds stratégique forêt bois reversé via les DRAAF (1,4 M€ ont été effectivement encaissés en 2017). Le décalage s'explique par le report de la mise en œuvre de certains conventions sur l'exercice suivant.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 Enfin, le CNPF a bénéficié de 9,3 M€ en 2017 au titre du reversement de la TATFNB.
 
@@ -3125,7 +3041,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 91 -->
 
 <!-- tableau id=p091-t125 pages=91 -->
 - **Unité** : (en milliers d’euros)
@@ -3173,7 +3088,6 @@ La prévision 2018 des contributions au CAS pension est en augmentation par rapp
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p092-t126 pages=92 -->
 - **Unité** : (en milliers d’euros)
@@ -3239,7 +3153,6 @@ Ses missions consistent à favoriser la concertation au sein des filières de l'
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 93 -->
 
 Concernant la subvention pour charges de service public (SCSP) au titre de l'action 27 du programme 149, l'établissement a reçu en 2017 un montant initial net après mise en réserve de 91,125 M€, auquel s'ajoute un complément au titre du financement des actions de développement de l'apprentissage de 45 K€.
 
@@ -3252,7 +3165,6 @@ Une partie de cette enveloppe d'intervention est désormais gérée en comptes d
 Pour mémoire, les crédits repris ci-dessus ont été complétés en 2014 et pour 3 ans par les 120 M€ de crédits du Plan d'Investissement d'Avenir (PIA) ; ces derniers sont gérés en « compte de tiers » et ne figurent donc pas au compte financier de l'établissement présenté ci-dessous.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -3297,7 +3209,6 @@ FAM dégage en 2017 une capacité d'autofinancement de 0,259 M€. Compte tenu d
 Sa trésorerie globale à fin 2017 s'élève à 169,142 M€, la trésorerie nationale hors PIA est de 80,406 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 95 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3352,7 +3263,6 @@ Le chiffre inscrit en AE pour la destination « moyens généraux » inclut un m
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p096-t125 pages=96 -->
 - **Unité** : (en milliers d’euros)
@@ -3404,7 +3314,6 @@ Les dépenses décaissables, exprimées en crédits de paiement (CP), se répart
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 97 -->
 
 <!-- tableau id=p097-t126 pages=97 -->
 - **Unité** : (en milliers d’euros)
@@ -3455,7 +3364,6 @@ Le plafond d'emplois exécuté en 2017 représente 98,97 % de l'autorisation d'e
 (1) Sur la base des conventions d’attribution signées du CGI. (2) Reprise des données figurant au PAP 2018. (3) Consommation de l’année 2017 (entre le 01/01/2017 et le 31/12/2017).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique
 
@@ -3501,7 +3409,6 @@ Le contrat d'objectif 2014-2017 a été prorogé d'une année afin de prendre en
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 99 -->
 
 <!-- tableau id=p099-t130 pages=99 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3534,7 +3441,6 @@ Au cours de l'année 2017, dixième année de mise en œuvre du « fonds Avenir 
 - les dépenses pour la gestion des notifications et l'observatoire national de l'agriculture biologique: 0,092 M€ en quasi totalité pour l'indemnisation des organismes certificateurs. Au total, l'exercice 2017 se solde par un résultat bénéficiaire de 0,88 M€ et un abondement du fonds de roulement de 0,78 M€. L'abondement de la trésorerie de 0,73 M€ est du même ordre. Le fonds de roulement et la trésorerie s'établissent pour la fin 2017 respectivement à 3,5 M€ et 5,2 M€.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3601,7 +3507,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 091
 Le solde budgétaire est bénéficiaire de 0,73 M€ contre un budget initial voté avec un déficit de 2,78 M€. Le budget initial a fait l’objet de deux rectificatifs. Le premier en début de période afin de prendre en compte l’augmentation des dépenses de personnel de 50 k€ lié au recrutement d’un ETP supplémentaire destiné à remplacer un titulaire dont le départ à la retraite s’est effectué dans le courant de l’été 2017. Le second en fin d’année avec une augmentation des charges de personnel de 43 k€, des charges de fonctionnement pour 117 k€ et des investissements pour 8 k€.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 101 -->
 
 <!-- tableau id=p101-t202 pages=101 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3653,7 +3558,6 @@ Le solde budgétaire est bénéficiaire de 0,73 M€ contre un budget initial vo
 L’effectif total au 31 décembre 2017 est de 15,46 ETPT exécuté sous plafond pour un plafond d’emploi de 15,5 ETPT.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### IFCE - Institut français du cheval et de l'équitation
 
@@ -3702,7 +3606,6 @@ Concernant la subvention pour charges de service public (SCSP) au titre du progr
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 103 -->
 
 <!-- tableau id=p103-t130 pages=103 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3759,7 +3662,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -3802,7 +3704,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 578
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 105 -->
 
 <!-- tableau id=p105-t150 pages=105 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3858,7 +3759,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 578
 L'IFCE a respecté son plafond d'emplois en ETPT (785) et son schéma d'emploi (-40 ETP) en 2017.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### INAO - Institut national de l'origine et de la qualité
 
@@ -3904,7 +3804,6 @@ Le montant de la subvention pour charges de service public (SCSP) inscrit en loi
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 107 -->
 
 <!-- tableau id=p107-t130 pages=107 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3966,7 +3865,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -4010,7 +3908,6 @@ Le solde budgétaire est excédentaire de 1,124 M€. Pour mémoire, le budget i
 Les dépenses décaissables, exprimées en crédits de paiement (CP), se répartissent de la manière suivante : 76,69 % au titre du personnel, 21,88 % au titre du fonctionnement, et 1,43 % au titre de l'investissement.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 109 -->
 
 <!-- tableau id=p109-t150 pages=109 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4064,7 +3961,6 @@ L'effectif total au 31 décembre 2017 est de 235,2 ETPT, dont 163,44 ETPT pour l
 Le plafond d'emplois exécuté en  2017 représente 99,24 % du plafond d'emplois notifié.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### ODEADOM - Office de développement de l'économie agricole d'Outre-mer
 
@@ -4110,7 +4006,6 @@ Les crédits de transferts intègrent les interventions classiques (6,1 M€ en 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 111 -->
 
 <!-- tableau id=p111-t130 pages=111 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4141,7 +4036,6 @@ Le niveau du fonds de roulement s'établit au 31/12/2017 à 3,131 M€, contre 3
 NB. La ligne « autres produits » inclut les produits constatés d'avance pour un montant de 2,065 M€, 97 K€ de ressources propres au titre des « 20 % sur recouvrement de créances » et les reprises de dotations pour un montant de 36 K€.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4190,7 +4084,6 @@ Les dépenses décaissables, exprimées en crédits de paiement (CP), se répart
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 113 -->
 
 <!-- tableau id=p113-t125 pages=113 -->
 - **Unité** : (en milliers d’euros)
@@ -4250,7 +4143,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 457 1 855
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p114-t148 pages=114 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4297,7 +4189,6 @@ L’année 2017 correspond à la deuxième année du contrat d’objectifs et de
 Plusieurs programmes participent au financement de l’ONF : le programme 149 « Économie et développement durable des entreprises agricoles, agroalimentaires et forestières » à titre principal et le programme 206 « Sécurité et qualité sanitaire de l’alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales », le programme 113 et le programme 181 de la mission « Écologie, développement et aménagement durable ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 115 -->
 
 S’agissant du programme 149, les crédits inscrits en 2017 sur l’action 24 « Gestion durable de la forêt et filière bois » financent le versement compensateur (140,4 M€), la subvention exceptionnelle d’équilibre (12,5 M€) et les missions d’intérêt général confiées par l’État à l’établissement (22,3 M€).
 
@@ -4346,7 +4237,6 @@ Les frais de garderie (29,1 M€) versés par les communes forestières comporte
 (1) voté
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 ### Compte de résultat
 
@@ -4385,7 +4275,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2017 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières OPÉRATEURS Programme n° 149 117 -->
 
 <!-- tableau id=p117-t149 pages=117 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4434,7 +4323,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 886 062 894 877
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p118-t126 pages=118 -->
 - **Unité** : (en milliers d’euros)
@@ -4475,7 +4363,6 @@ L'effectif total au 31 décembre 2017 est de 9 102 ETPT et se décompose en :
 L'ONF respecte en 2017 son plafond d'emplois.
 
 <!-- p. 119 -->
-<!-- entete-page: PROGRAMME 206 -->
 
 # Sécurité et qualité sanitaires de l'alimentation
 
@@ -4492,7 +4379,6 @@ L'ONF respecte en 2017 son plafond d'emplois.
 <!-- /sommaire -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4509,7 +4395,6 @@ C'est dans ce contexte où une grande partie de nos forces était mobilisée pou
 La pertinence du plan stratégique de la DGAL s'est trouvée confortée par les États généraux de l'alimentation qui se sont tenus au cours du second semestre 2017. Ces États généraux, pilotés par le ministère de l'agriculture et de l'alimentation, ont eu pour objectif de relancer la création de valeur en s'assurant de son équitable répartition, d'accompagner la transformation des modèles de production afin de répondre davantage aux attentes et aux besoins des consommateurs et enfin de promouvoir les choix de consommation privilégiant une alimentation saine, sûre et durable. Les nombreux ateliers nationaux, régionaux et locaux ont offert un temps de réflexion partagée qui a débouché sur une feuille de route gouvernementale avec la mise en place des premières mesures dès 2017. La DGAL a été directement impliquée dans la conception et le suivi des travaux sur plusieurs thèmes de son champ de compétence tels que la réponse aux attentes des consommateurs en matière de qualité nutritionnelle, le bien-être des animaux, la sécurité sanitaire dans une économie mondialisée, etc. Parmi les grands chantiers que les États généraux de l'alimentation ont ouverts pour la DGAL peuvent être cités le renforcement des plate-formes d’épidémiosurveillance, l'objectif fixé à 500 projets alimentaires territoriaux d'ici 2020 pour structurer l'approvisionnement en circuit de proximité, l'adaptation du plan Ecophyto et la précision du calendrier du plan d'action sur les produits phytopharmaceutiques et une agriculture moins dépendante aux pesticides.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 121 -->
 
 L'effectivité de la mise en transparence des résultats des contrôles officiels est intervenue en 2017 avec la mise en place du dispositif « Alim'confiance » consultable sur un site internet et une application pour mobile. A la suite de l'expérimentation réussie dans les établissements de restauration des villes pilotes, le principe de la mise en transparence des résultats a été étendu à l’ensemble des contrôles officiels réalisés sur l'intégralité du territoire dans tous les établissements du secteur alimentaire. Répondant à une demande forte des consommateurs, la mise en transparence incite par ailleurs les professionnels à améliorer le niveau d’hygiène de leurs établissements.
 
@@ -4520,7 +4405,6 @@ La mise en œuvre des politiques publiques incitatives pilotées ou co-pilotées
 Enfin, les services de la DGAL ont de nouveau été particulièrement sollicités en 2017 pour concourir activement au développement de marchés à l’exportation. Ils ont œuvré pour le maintien des partenariats existants et le développement de nouveaux marchés pour la France.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4541,7 +4425,6 @@ Enfin, les services de la DGAL ont de nouveau été particulièrement sollicité
 ### INDICATEUR 3.2 Coût d'une inspection
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 123 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4587,7 +4470,6 @@ Mode de calcul de l’indicateur :
 - Dénominateur : poids total de la population animale concernée.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### INDICATEUR 1.2 Promotion de comportements favorables à une alimentation diversifiée et équilibrée
 
@@ -4634,7 +4516,6 @@ Fin 2017, les États Généraux de l'Alimentation ont confirmé l'ambition du pl
 Conformément aux annonces du Premier ministre lors de la clôture de ces États Généraux, les ministères de l'agriculture et de l'alimentation, de la transition écologique et solidaire, de l'enseignement de la recherche et de l'innovation, et des solidarités et de la santé, ont engagé une concertation le 19 janvier 2018 en vue de proposer un plan d'actions sur les produits phytopharmaceutiques et une agriculture moins dépendante aux pesticides. Plusieurs propositions formulées à ce titre devraient contribuer, en complément des actions déjà prévues au titre du plan Ecophyto 2, à l'atteinte des objectifs du plan qui ont été réaffirmés à cette occasion.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 125 -->
 
 ### Niveau de traitement des animaux aux antibiotiques critiques (plan Ecoantibio)
 
@@ -4673,7 +4554,6 @@ Les résultats de cette fusion se feront ressentir à partir de la rentrée 2018
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Commentaires techniques
 
@@ -4726,7 +4606,6 @@ Le taux de suivi renforcé des établissements agréés ayant fait l'objet d'une
 Le déploiement du nouveau système d’information d'enregistrement des inspections (l'application RESYTAL) pour le domaine de la sécurité sanitaire des aliments a généré des difficultés techniques, notamment au niveau de la saisie des suites données aux inspections défavorables qui ont probablement eu un impact négatif sur le résultat de cet indicateur. Des évolutions applicatives du système d'information visant à une amélioration de la qualité de la saisie des suites sont régulièrement apportées.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 127 -->
 
 La Direction générale de l’alimentation a par ailleurs poursuivi son action visant à l'optimisation du suivi des établissements agréés du domaine de la sécurité sanitaire des aliments, notamment par la publication de deux nouvelles instructions en février et novembre 2017 portant sur la stratégie de programmation des contrôles, la méthodologie de réalisation des inspections et la mise en œuvre des éventuelles suites.
 
@@ -4780,7 +4659,6 @@ Mode de calcul de l’indicateur :
 - Dénominateur : nombre de départements.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### INDICATEUR 3.2 Coût d'une inspection
 
@@ -4831,7 +4709,6 @@ La publication du plan national d’intervention sanitaire d’urgence (PNISU) l
 Le coût moyen d’une inspection a connu une nouvelle hausse en 2017 (+5 %) qui se révèle sensiblement moins importante qu'en 2016 (+12 %).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 129 -->
 
 Cette hausse est en grande partie imputable aux coûts supplémentaires liés à la gestion de la crise de l'influenza aviaire dans les élevages de palmipèdes du Sud-ouest, avec une part prépondérante du coût de l'indemnisation des éleveurs lors du vide sanitaire généralisé au sein des élevages.
 
@@ -4840,7 +4717,6 @@ Dans une moindre proportion, cette hausse est également liée à la gestion des
 Au vu de ces circonstances, l'augmentation du coût moyen de l'inspection en 2017 se révèle maîtrisée.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4873,7 +4749,6 @@ Au vu de ces circonstances, l'augmentation du coût moyen de l'inspection en 201
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 131 -->
 
 <!-- tableau id=p131-t256 pages=131 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -4902,7 +4777,6 @@ Au vu de ces circonstances, l'augmentation du coût moyen de l'inspection en 201
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4953,7 +4827,6 @@ Au vu de ces circonstances, l'augmentation du coût moyen de l'inspection en 201
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 133 -->
 
 <!-- tableau id=p133-t237 pages=133 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4997,7 +4870,6 @@ Au vu de ces circonstances, l'augmentation du coût moyen de l'inspection en 201
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5046,7 +4918,6 @@ Au vu de ces circonstances, l'augmentation du coût moyen de l'inspection en 201
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 135 -->
 
 <!-- tableau id=p135-t221 pages=135 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -5092,7 +4963,6 @@ Au vu de ces circonstances, l'augmentation du coût moyen de l'inspection en 201
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5139,7 +5009,6 @@ Hors titre 2 Les crédits du programme 206 ont été diminués lors des discussi
 Par ailleurs, des crédits ont été ouverts, pour les réserves parlementaires, à hauteur de 245 800 € répartis sur plusieurs actions du programme.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 137 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5174,7 +5043,6 @@ Action 1 : prévention et gestion des risques inhérents à la production végé
 - programme de surveillance des organismes nuisibles aux végétaux (décision SANTE/PH/2016/FR/SI2.725921 du 11 février 2016) : 0,5 M€.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Action 2 : lutte contre les maladies animales et protection des animaux Sous-action 20.01 : gestion des maladies animales, hors ESST
 
@@ -5219,7 +5087,6 @@ Les crédits du titre 2 n'ont fait l'objet d'aucun dégel ou surgel avant la mis
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 139 -->
 
 <!-- tableau id=p139-t126 pages=139 -->
 - **Unité** : (en ETPT)
@@ -5267,7 +5134,6 @@ Les sorties réalisées s'établissent à 365, pour 308 prévues en LFI. Le nomb
 Le nombre d'entrées s'est élevé à 418, pour 368 prévues en LFI. Cet écart s'explique par la compensation des sorties, plus nombreuses que prévu.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5319,7 +5185,6 @@ La ligne « Autres » correspond aux apprentis.
 Des allocations d'aide au retour à l'emploi (ARE) ont été versées à hauteur de 0,78 M€ et ont concerné 176 bénéficiaires. L'écart à la LFI 2017 (0,62 M€ pour 158 bénéficiaires) s'explique notamment par le recours à des moyens exceptionnels pour assurer la gestion de la crise sanitaire liée à l'influenza aviaire.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 141 -->
 
 <!-- tableau id=p141-t141 pages=141 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5367,7 +5232,6 @@ La ligne « Autres » de la catégorie « Autres variations de dépenses de pers
 L'impact estimé du glissement vieillesse technicité (GVT) positif sur les dépenses de masse salariale hors CAS Pensions est de 3,1 M€, soit +1,49 %. L'économie générée par l'écart entre le coût des départs et le coût des arrivées (GVT négatif) est évaluée à -2,2 M€, soit -1,05 %.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p142-t136 pages=142 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5412,7 +5276,6 @@ Les autres mesures catégorielles sont gérées suivant des orientations commune
 La mise en œuvre de certaines mesures initialement prévues en 2017 est reportée en 2018.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 143 -->
 
 <!-- tableau id=p143-t150 pages=143 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -5501,14 +5364,12 @@ La ligne « Autres » comprend notamment des dépenses liées à des actions d'a
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L’écart entre la prévision et la réalisation en matière de subvention pour charges de service public résulte d’une erreur dans l’appréciation de l’objet de la catégorie 32 qui ne doit contenir que des charges pour service public. Ainsi, des montants n’avaient pas été prévus en LFI comme étant des SCSP relevant de cette catégorie.
 
 Des subventions versées à une soixantaine d’association, d’un montant moyen de 100 €, ont aussi fait l’objet d’erreurs d’imputation. La dotation en fonds propre correspond au versement de crédits engagés en 2016 et payés en 2017 au titre d’une dotation exceptionnelle d’investissement accordée à l’ANSES pour la construction d’un nouveau laboratoire au siège de Maison-Alfort.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 145 -->
 
 <!-- tableau id=p145-t161 pages=145 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5544,7 +5405,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5557,7 +5417,6 @@ Ce montant correspond, pour partie, à des engagements de 2017 et pour une autre
 - des frais d’analyse (factures arrivées tardivement) et des dépenses vétérinaires. Celles-ci sont à replacer dans le contexte sanitaire particulièrement sensible de l’année 2017 de gestion de la crise de l'influenza aviaire et de la stratégie vaccinale déployée pour la gestion des foyers du sérotype 4 de la Fièvre Catarrhale Ovine.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 147 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5587,7 +5446,6 @@ Ce montant correspond, pour partie, à des engagements de 2017 et pour une autre
 Certains organismes nuisibles aux végétaux (insectes, nématodes, champignons, bactéries, virus, etc.) sont réglementés car ils sont susceptibles de causer des pertes économiques ou des dégâts environnementaux importants. Les mesures de prévention et de lutte contre ces organismes nuisibles sont majoritairement imposées par la réglementation européenne et répondent aux exigences de la Convention internationale pour la protection des végétaux (CIPV), adoptée en 1951 et ratifiée par la France en 1958. L’essentiel des dépenses est réalisé par les services déconcentrés. Les mesures de prévention et de lutte consistent, pour partie, en des dépenses de fonctionnement visant à organiser une surveillance efficace du territoire (prospections et piégeages, analyses). Cette surveillance permet de détecter les organismes nuisibles réglementés ou émergents le plus précocement possible (plus les foyers d'organismes réglementés ou émergents seront détectés tôt, plus la lutte sera efficace) ou de déterminer avec précision le nombre et l'étendue des foyers dans lesquels une lutte collective doit être organisée. La présence de la bactérie phytopathogène Xylella fastidiosa, en Corse depuis 2015 et en Provence-Alpes-Côte d'Azur depuis 2016, induit des coûts de surveillance (prélèvements et analyses) importants pour ces deux régions en services déconcentrés (2 M€).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Une part comparable des dépenses (1,5 M€) concerne des dépenses liées aux mesures de lutte contre le capricorne asiatique. Cela correspond notamment au marché public passé dans la région Centre-Val de Loire avec l'ONF pour détecter et lutter contre le capricorne asiatique, insecte phytophage introduit dans le département du Loiret et contre lequel la lutte est obligatoire au niveau européen. Ce marché répond aux recommandations formulées par la Commission européenne à la suite d’une inspection conduite au printemps 2015.
 
@@ -5606,7 +5464,6 @@ L'écart entre la programmation et l'exécution correspond à une erreur de prog
 Les pratiques agricoles en production végétale ont potentiellement des impacts majeurs sur la santé des consommateurs et des exploitants agricoles ainsi que sur l'environnement. Le contrôle et le suivi des pratiques liées aux intrants utilisés (produits phytosanitaires, matières fertilisantes et supports de culture, principalement) revêtent donc une importance particulière pour s'assurer de la maîtrise de la sécurité sanitaire de l'ensemble de la chaîne alimentaire et de la protection de l'environnement.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 149 -->
 
 Les services en charge de la protection des végétaux conduisent des inspections auprès des distributeurs et des utilisateurs de produits phytosanitaires, de matières fertilisantes et de supports de culture pour s'assurer du respect de la réglementation en la matière. Ces inspections participent en outre à la mise en œuvre des objectifs de la politique agricole commune visant à conditionner les aides agricoles au respect de la réglementation. Dans ce cadre, des prélèvements et analyses pour rechercher des résidus de pesticides dans les végétaux au stade de la production sont conduits. Ils permettent de vérifier notamment le respect des limites maximales de résidus fixées réglementairement. En administration centrale, la dépense en AE correspond à l'engagement d'une mission d'expertise sur le confinement relatif à la directive 2008/61/CE. La dépense en CP correspond au paiement de facture dans le cadre du marché public passé avec l'Imprimerie nationale pour la délivrance de certificats phytosanitaires d'exportation sécurisés. Promotion des modes de production respectueux de la santé et de l'environnement
 
@@ -5627,7 +5484,6 @@ Le département de la santé des forêts a pour mission de surveiller la santé 
 Cette action a été sous-exécutée à hauteur de 0,4 M€, ce qui correspond au changement d'imputation d'une subvention au centre national de la propriété forestière (CNPF) en dépense d'intervention.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p150-t150 pages=150 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5658,7 +5514,6 @@ Les dépenses en administration centrale correspondent notamment à des actions 
 L'écart entre la programmation et l'exécution des crédits en services déconcentrés s'explique pour partie par des erreurs d'imputation par certaines directions régionales, des dépenses devant être imputées sur la sous-action 10.02 (FREDON) et pour le reste, par la gestion de la crise liée à Xylella fastidiosa en Corse et en Provence-Alpes-Côte d'Azur (Cf. supra fonctionnement).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 151 -->
 
 ### Gestion des risques pour la santé des végétaux, délégations aux OVS
 
@@ -5673,7 +5528,6 @@ L'écart entre la programmation et l'exécution correspond à une erreur de prog
 En administration centrale, les dépenses en AE correspondent à l'engagement de deux conventions avec le GEVES : l'une relative à la recherche d'OGM (59 000 € en AE et 30 000 € en CP) ; l'autre relative à l'examen de variétés de conservation (30 000 € en AE et 30 000 € en CP). Le restant des dépenses en CP correspond au règlement de soldes de conventions engagés antérieurement à 2017.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Promotion des modes de production respectueux de la santé et de l'environnement
 
@@ -5696,7 +5550,6 @@ Les montants exécutés en 2017 en administration centrale sont relatifs à une 
 Il s’agit d’erreurs d’imputation, par des services déconcentrés, réparties sur l’ensemble de l’action. Aucune dépense d'opération financière n’a été programmée sur cette action.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 153 -->
 
 <!-- tableau id=p153-t175 pages=153 -->
 - **Titre** : ACTION N° 02 Lutte contre les maladies animales et protection des animaux
@@ -5730,7 +5583,6 @@ L’année budgétaire 2017 a été fortement impactée par l’épizootie d’I
 Les dépenses, exécutées en services déconcentrés, concernent principalement les visites vétérinaires, les analyses de laboratoires, ainsi que les dépenses nécessaires à la gestion technique des foyers.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les dépenses liées à l'épisode d’IAHP due au virus H5N8 ont ainsi entraîné des dépenses évaluées à 62 M€ qui se répartissent ainsi :
 
@@ -5775,7 +5627,6 @@ En administration centrale, outre les dépenses liées à la lutte contre l'IAHP
 - plusieurs conventions s'inscrivant dans le cadre d'un appel à projets relatif à des études sur la tuberculose bovine.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 155 -->
 
 ### Gestion des maladies animales, délégations aux OVS
 
@@ -5792,7 +5643,6 @@ L’Union européenne participe à ces mesures de lutte contre les ESST via un c
 En administration centrale, la dépense correspond notamment au financement d'un dispositif transitoire pour la rémunération des vétérinaires mandatés pour la certification d'animaux vivants destinés aux échanges (Certivéto), assuré par FranceAgriMer.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les dépenses en services déconcentrés correspondent à des erreurs d'imputations des subventions accordées aux établissements départementaux de l’élevage, EDE (cf. infra dépenses d'intervention) qui ne sont pas des subventions pour charge de service public car ces établissements ne sont pas des opérateurs de l'État.
 
@@ -5809,7 +5659,6 @@ Conformément à l'article R.214-17 du CRPM, si, du fait de mauvais traitement o
 En administration centrale, les dépenses correspondent notamment à des conventions de subvention passées avec différents partenaires concernant l'étourdissement des bovins, ovins et porcins à l'abattoir, la castration des porcins, la réhabilitation d'animaux, l'engraissement des palmipèdes, les systèmes d’élevage en filières poulet de chair et chèvres laitières. Ces dépenses sont également consacrées à l'amélioration du bien-être des animaux pour une meilleure santé, une limitation de l’usage des antibiotiques et des facteurs de risque du cannibalisme, ainsi qu'au suivi de groupe de porcs à queue longue.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 157 -->
 
 Des conventions de subvention ont été passées avec l'INRA au sujet du centre national de référence pour le bien-être animal (225 000 € en AE et 180 000 € en CP). La direction générale de l’alimentation a également subventionné l'opérateur VetAgroSup dans le cadre de la création d'une chaire partenariale sur le bien-être animal (450 000 € en AE et 315 000 € en CP). En administration centrale, l'écart entre la programmation et la LFI s'explique notamment par des dépenses non initialement planifiées, inscrites dans le plan d’action prioritaire en faveur du bien-être animal.
 
@@ -5832,7 +5681,6 @@ Il convient de noter qu’un certain nombre de conventions de l'appel à projets
 Il s’agit d’erreurs d’imputation, réparties sur l’ensemble de l’action, qu’il convient de rattacher aux dépenses de fonctionnement.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p158-t150 pages=158 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5858,7 +5706,6 @@ En cohérence avec les dépenses de fonctionnement, le décalage extrêmement im
 En administration centrale, les dépenses sont liées notamment à des soldes de conventions ou des conventions de subvention, passées sur diverses thématiques : apiculture, FCO, santé publique vétérinaire, système informatique d’échanges de données, plate-forme nationale de surveillance épidémiologique, renforcement de l’enseignement supérieur et de la recherche dans le domaine de la gestion intégrée de la santé animale, coordination nationale de la stratégie sanitaire et zoosanitaire en conchyliculture et pêche à pied.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 159 -->
 
 ### Gestion des maladies animales, délégations aux OVS
 
@@ -5873,7 +5720,6 @@ Ces dépenses concernent le paiement des indemnisations des éleveurs dans les f
 ### Identification et traçabilité des animaux vivants
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les dépenses de l'administration centrale correspondent notamment à des conventions conclues avec plusieurs organismes :
 
@@ -5904,7 +5750,6 @@ Les dépenses en services déconcentrés correspondent à des erreurs d'imputati
 ### Protection des animaux
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 161 -->
 
 Ces dépenses, largement exécutées en centrale, correspondent en grande partie à des réserves parlementaires dédiées aux associations de recueil et de protection des animaux de rente et de compagnie. En services déconcentrés, ces dépenses relèvent de dépenses de fonctionnement et correspondent à des erreurs d’imputation.
 
@@ -5936,7 +5781,6 @@ L'écart avec la LFI s'explique par le changement d'imputation des dépenses aup
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Inspection sanitaire dans les établissements du secteur alimentaire
 
@@ -5949,7 +5793,6 @@ Les dépenses de fonctionnement couvrent des frais d’analyses officielles de d
 ### Surveillance de la contamination des denrées et gestion des alertes
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 163 -->
 
 Les dépenses de fonctionnement dans le cadre de la surveillance de la contamination des denrées et de la gestion des alertes correspondent principalement à des frais de transport et d'analyse des prélèvements réalisés dans le cadre des plans de surveillance et plans de contrôles des denrées alimentaires d'origine animale (PSPC). Les plans de surveillance ont pour objectif principal l’évaluation globale de l’exposition du consommateur à des risques chimiques (contaminants chimiques environnementaux tels les dioxines, furanes, PCB -polychlorobiphényles-, éléments-traces métalliques, etc.) ou biologiques (bactéries telles que listeria). Les dépenses identifiées en administration centrale correspondent au coût de l’analyse des prélèvements réalisés dans le cadre de plans de surveillance décidés en cours d’année par la DGAL.
 
@@ -5976,7 +5819,6 @@ Par ailleurs, une convention de subvention a été passée avec l'ANSES et l'Org
 Sont également financées en administration centrale des analyses de prélèvements réalisés par les services déconcentrés.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p164-t138 pages=164 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6006,7 +5848,6 @@ Les crédits exécutés en services déconcentrés correspondent à des erreurs 
 ### Lutte contre les zoonoses dans la chaîne alimentaire
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 165 -->
 
 Les dépenses d’intervention concernent le dispositif d’indemnisation des éleveurs de troupeaux de volailles faisant l’objet d’un abattage sanitaire et d’opérations de nettoyage et de désinfection des poulaillers avant repeuplement, sur ordre de l’administration, à la suite de la mise en évidence de la présence de salmonelles. Les années 2014 à 2016 ont été marquées par une nette augmentation du montant des coûts de gestion des foyers, de 1,7 M€ en 2014 à plus de 5 M€ en 2015 et en 2016 (essentiellement en indemnisations). Cette augmentation est liée d'une part à la hausse du nombre de foyers, mais aussi à la nature des élevages infectés. En 2016, un plus grand nombre d'élevages de reproducteurs en étage élevé, à très forte valeur marchande, ont été abattus. La hausse constatée depuis 2015 est confirmée sur l’exercice 2017, dans le contexte de la réglementation européenne qui prévoit un abattage dès le premier résultat d’analyse positif sans confirmation par un contrôle officiel.
 
@@ -6019,7 +5860,6 @@ Les crédits exécutés en services déconcentrés correspondent à des erreurs 
 Les dépenses exécutées en administration centrale correspondent entre autres à des subventions apportées à la surveillance des zoonoses par l’Entente de lutte interdépartementale contre les zoonoses (ELIZ)et à l'animation, la gestion, et la valorisation du site www.atlas-sanitaire-coquillages.fr.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p166-t162 pages=166 -->
 - **Titre** : ACTION N° 04 Actions transversales
@@ -6048,7 +5888,6 @@ L’ANSES, placée sous la tutelle des ministres chargés de l’agriculture, de
 ### Autres moyens scientifiques et techniques
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 167 -->
 
 Ces dépenses s’inscrivent dans plusieurs objectifs stratégiques, d’appui à la politique de recherche et d’innovation, d’appui à la politique de normalisation et d’accès à l’information, de maintien de la fiabilité des réseaux de laboratoires d’analyse officielle et de soutien aux organisations internationales référentes dans les domaines sanitaires, animal et végétal. Le ministère chargé de l'agriculture participe, au moyen de conventions versées à titre de SCSP, aux actions des laboratoires nationaux de référence (LNR) auxquels il confie la mission d’établir les éléments scientifiques incontestables justifiant les mesures de gestion prises par l’État. Le ministère apporte notamment son soutien financier à l'ONIRIS LABERCA pour ses activités en lien avec les substances anabolisantes et produits assimilés utilisés ou interdits en élevage, ainsi que les contaminants de l'environnement et des polluants organiques émergents (1 M € en AE et 0,8 M € en CP). Le ministère apporte également son soutien à VetAgroSup pour ses activités de laboratoire national de référence (LNR) pour les Escherichia coli dans l'aliment et l'environnement (190 000 € en AE et 152 000 € en CP), ainsi qu'à l'Institut de radioprotection et de sûreté nucléaire. Une subvention est également apportée au laboratoire central des services vétérinaires.
 
@@ -6063,7 +5902,6 @@ En 2012, une démarche de refonte du système d'information de la DGAL a été e
 ### Brigade nationale d'enquête vétérinaire et phytosanitaire
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 La brigade nationale d’enquêtes vétérinaires et phytosanitaires (BNEVP) est une unité de la direction générale de l’alimentation ayant pour mission de mener à bien des investigations dans le cadre de la lutte contre la délinquance organisée dans les domaines sanitaire et phytosanitaire et d’apporter un appui technique aux services de contrôle sanitaire sur l’ensemble du territoire national.
 
@@ -6089,7 +5927,6 @@ La dépense en administration centrale correspond à l’acquisition d’équipe
 Les crédits exécutés correspondent à des commandes dans le cadre du déploiement de RESYTAL qui sont immobilisables et donc imputées en investissement. L'écart à la LFI est dû à une erreur de programmation.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 169 -->
 
 ### Brigade nationale d'enquête vétérinaire et phytosanitaire
 
@@ -6113,7 +5950,6 @@ Ces dépenses d'investissement correspondent à des achats de véhicules (cf. su
 ### Autres moyens scientifiques et techniques
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Le ministère chargé de l'agriculture porte la participation financière de la France auprès d'un certain nombre d'institutions internationales telles que : l'Organisation mondiale de la santé animale (OIE),le fonds mondial de l'OIE pour la santé et le bien-être des animaux, la commission européenne de lutte contre la fièvre aphteuse de l'Organisation des Nations Unies pour l'alimentation et l'agriculture (FAO), l'organisation européenne et méditerranéenne de protection des plantes (OEPP), France Vétérinaire International (FVI), Bioversity international, l'International Seed Testing Association (ISTA) ainsi qu'ICP FORESTS.
 
@@ -6152,7 +5988,6 @@ En octobre 2017, la DGAL a versé à l'ANSES un montant de 1 000 000 € de CP q
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 171 -->
 
 ### Élimination des cadavres et des sous-produits animaux
 
@@ -6181,7 +6016,6 @@ Le service public de l'équarrissage (SPE) correspond aux coûts de traitement d
 ### Actions sanitaires et sociales des services de l’alimentation
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les actions sanitaires et sociales menées en faveur des agents des services chargés de l'alimentation concernent la mise en œuvre et le respect des mesures d’hygiène et de sécurité, l’insertion des personnes handicapées ainsi que l’action sociale classique.
 
@@ -6203,7 +6037,6 @@ En administration centrale, les dépenses concernent essentiellement la traducti
 Ces dépenses correspondent à des erreurs d'imputation.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 173 -->
 
 <!-- tableau id=p173-t162 pages=173 -->
 - **Titre** : ACTION N° 08 Qualité de l'alimentation et offre alimentaire
@@ -6234,7 +6067,6 @@ En administration centrale, la dépense est relative à différentes prestations
 En outre, les actions menées au niveau central concernent notamment le soutien de la section nutritionnelle de l'Observatoire de l'alimentation (225 k€ en AE et 112,5 k€ en CP), l’appui à l’expertise scientifique collective « Propriétés nutritionnelles, sensorielles, sanitaires et technologiques des produits animaux en fonction des conditions d’élevage et de transformation des produits » (100 k€ en AE et 50 k€ en CP),
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p174-t150 pages=174 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6266,14 +6098,12 @@ Les dépenses d’intervention conduites au niveau central et par les services d
 Les actions menées au niveau central concernent notamment la section nutritionnelle de l'Observatoire de l'alimentation (225 k€ en AE et 112,5 k€ en CP) et le subventionnement d'autres actions : le développement de l'alimentation bio et locale pour tous avec la FNAB (80 k€ en AE et90 k€ en CP), l’expertise scientifique collective « Propriétés nutritionnelles, sensorielles, sanitaires et technologiques des produits animaux en fonction des conditions d’élevage et de transformation des produits » (100 k€ en AE et 50 k€ en CP), l'étude de l’impact d’une augmentation en fibres des produits céréaliers sur le régime alimentaire du consommateur, la territorialisation des programmes alimentaires pour favoriser l'approvisionnement local et de qualité en restauration collective, notamment en crèches et en établissements hébergeant des personnes (10,5k€ en CP).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 175 -->
 
 Les autres dépenses se rapportent à des thématiques diverses : la mise en place d’actions de formations dédiées aux enseignants et personnels des établissements de l’Éducation Spécialisée et Adaptée (ASH) pour l’année scolaire 2016/2017 et la rédaction d’un guide ; la réédition d'une mallette pédagogique destinée aux élèves des écoles primaires permettant la connaissance des produits de la pêche et de l'aquaculture et valorisant les métiers de la filière ; l'hébergement du logiciel de cartographie interactive des associations d'aide alimentaire ; la mise en place de stages et d’un parcours de formation relatif à l’hygiène des aliments (Fédération française des banques alimentaires) ; la structuration du réseau des sites remarquables du goût.
 
 Un certain nombre de réserves parlementaires ont été payées sur cette activité.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OPÉRATEURS PLR 2017 -->
 
 ## OPÉRATEURS
 
@@ -6318,7 +6148,6 @@ Les opérateurs financés sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation OPÉRATEURS Programme n° 206 177 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -6354,7 +6183,6 @@ Prévision Réalisation
 Schéma d’emplois 2017 en ETP -7 14
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OPÉRATEURS PLR 2017 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -6392,7 +6220,6 @@ Le budget initial pour 2018 prend en compte l'augmentation prévisible du nombre
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation OPÉRATEURS Programme n° 206 179 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -6445,7 +6272,6 @@ Au sein de ces produits, les subventions pour charges de service public (SCSP) a
 - 1,7 M € versés par le ministère de l’agriculture et de l’alimentation au titre des actions Ecoantibio, des laboratoire nationaux de référence, des travaux entrepris dans le cadre de la gestion de la grippe aviaire et pour les travaux concernant la tuberculose bovine notamment ;
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OPÉRATEURS PLR 2017 -->
 
 - 1,3 M€ versés au par le ministère de la santé auxquels s’ajoutent 440 000€ correspondant à l’action Biotox et que l’agence reverse à ses partenaires sur ce projet ;
 
@@ -6480,7 +6306,6 @@ Au sein de ces produits, les subventions pour charges de service public (SCSP) a
 - les dépenses sur les appels à projet de recherche s'élèvent à 5,48 M€, en diminution de 0,35 M€ par rapport à 2016.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation OPÉRATEURS Programme n° 206 181 -->
 
 ### TABLEAU DE FINANCEMENT
 
@@ -6535,7 +6360,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p182-t125 pages=182 -->
 - **Unité** : (en milliers d’euros)
@@ -6595,7 +6419,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 3 596 198
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2017 Sécurité et qualité sanitaires de l'alimentation OPÉRATEURS Programme n° 206 183 -->
 
 <!-- tableau id=p183-t148 pages=183 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6618,7 +6441,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 3 596 198
 L’effectif total au 31 décembre 2017 est de 1279 ETPT exécuté sous plafond et de 47,74 ETPT hors plafond. En 2017, l’Anses a respecté son plafond d’emplois.
 
 <!-- p. 185 -->
-<!-- entete-page: PROGRAMME 215 -->
 
 # Conduite et pilotage des politiques de l'agriculture
 
@@ -6635,7 +6457,6 @@ L’effectif total au 31 décembre 2017 est de 1279 ETPT exécuté sous plafond 
 <!-- /sommaire -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques de l'agriculture Programme n° 215 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6668,7 +6489,6 @@ S’agissant des effectifs, le transfert vers le ministère chargé de l’envir
 L'année 2017 a également vu la poursuite du plan Handi-Cap à l'horizon 2020.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture RAPPORT ANNUEL DE PERFORMANCES Programme n° 215 187 -->
 
 ### Une mutualisation de la gestion dans les domaines de l’informatique, de l’immobilier et des achats
 
@@ -6705,7 +6525,6 @@ En matière immobilière, le programme de travaux issu du nouveau schéma immobi
 ### INDICATEUR 3.4 Respect des coûts et délais des grands projets
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6751,7 +6570,6 @@ La télédéclaration des aides animales (Telepac bovins, ovins/caprins) est ég
 Par ailleurs, l'ouverture de la téléprocédure de délivrance des agréments aux établissements embarqués par le programme Expadon 2 a subi un nouveau report mais est désormais totalement effective. Son caractère obligatoire semble bien accepté. Une dématérialisation à 100 % des demandes d'agrément est ciblée pour 2018.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 189 -->
 
 Les retards concernant la partie agrément se reportent sur la téléprocédure de délivrance des certificats. L'ouverture de ce service est attendue désormais pour fin 2018. Ce report induit un pourcentage de demandes dématérialisées supérieur aux prévisions du PAP 2017. Le taux de pénétration des télédéclarations de dossiers de calamités agricoles (Telecalam) reste en deçà des prévisions, autour de 55 %.
 
@@ -6786,7 +6604,6 @@ A noter que ne seront pas dématérialisées :
 Fort de cette expérience de dématérialisation engagée depuis 2012, un bilan du processus de matérialisation a été réalisé et une expertise sur les possibilités d'allègement de la charge de réponse aux enquêtes de branche annuelles et mensuelles menées auprès des industries agroalimentaires a été lancée, dans la perspective notamment d'une plus forte intégration à terme du dispositif de collecte auprès des entreprises agroalimentaires dans le dispositif piloté par l'Insee sur l'ensemble de l'industrie.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### OBJECTIF N° 2
 
@@ -6838,7 +6655,6 @@ Commentaires techniques
 Source des données : MAA-Service des Ressources Humaines-Bureau de l'action sociale Mode de calcul : Le mode de calcul retenu est celui utilisé dans le cadre de la déclaration faite au fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPHFP). Le taux retenu est le taux légal qui prend en compte les travailleurs handicapés déclarés et les dépenses donnant lieu à unités déductibles. Taux d'emploi légal = ((bénéficiaires de l'obligation d'emploi au 1 er janvier de l'année écoulée + nombre d'unités déductibles )/effectif total au 1 er janvier de l'année écoulée)x100.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 191 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6879,7 +6695,6 @@ Mode de calcul : Ratios d’efficience de la gestion immobilière (Indicateurs t
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Commentaires techniques
 
@@ -6938,7 +6753,6 @@ Le budget réactualisé inclut le coût de réalisation, les travaux supplément
 - la poursuite de la campagne de mise en accessibilité, de mise aux normes techniques et d’amélioration des performances énergétiques du site de Varenne (lancement du marché de maîtrise d’œuvre fin 2016) ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 193 -->
 
 - la réhabilitation énergétique du site de Lowendal dont les travaux vont se terminer en février 2018 ;
 
@@ -6987,7 +6801,6 @@ Seuls 4 projets sur 78 ont dégagé plus de 100 k€ d'économies d'achat. Ce so
 Des écarts constatés entre délais initiaux et réalisés des opérations sur 2016 et 2017 sont essentiellement dus à la rénovation du site de Barbet de Jouy. Ils ont pour origine, d'une part, des travaux de désamiantage non identifiés au démarrage de l'opération et, d'autre part, un report de l'intervention d'EDF impactant le démarrage de remplacement des cellules haute tension.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### Grands projets informatiques
 
@@ -7018,7 +6831,6 @@ Le programme, conduit sous la responsabilité technique des équipes du ministè
 Les briques applicatives ont été déployées progressivement à partir de 2015 et ont continué d'évoluer pour s'adapter aux domaines métiers, progressivement déployés également, ainsi qu’aux évolutions nécessaires. D'un point de vue des domaines métiers, le déploiement a également été progressif, avec un déploiement de la protection des végétaux en 2015, puis de la sécurité sanitaire des aliments en 2016 et enfin de toute la sphère de gestion des agréments en 2017. La santé et protection animale sera déployé en 2018. Un mécanisme de coexistence a été mis en place entre les nouvelles applications Resytal et les systèmes historiques (3 SI différents).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 195 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7065,7 +6877,6 @@ Les briques applicatives ont été déployées progressivement à partir de 2015
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7104,7 +6915,6 @@ Les briques applicatives ont été déployées progressivement à partir de 2015
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 197 -->
 
 <!-- tableau id=p197-t237 pages=197 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7147,7 +6957,6 @@ Les briques applicatives ont été déployées progressivement à partir de 2015
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7192,7 +7001,6 @@ Les briques applicatives ont été déployées progressivement à partir de 2015
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 199 -->
 
 <!-- tableau id=p199-t138 pages=199 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -7247,7 +7055,6 @@ Les briques applicatives ont été déployées progressivement à partir de 2015
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7296,7 +7103,6 @@ Le passage du projet de loi de finances (PLF) à la loi de finances initiale (LF
 S'agissant du titre 2, le passage du PLF à la LFI intègre un amendement de -147 765 € (en AE et en CP) et -3 ETPT relatif au transfert de l'autorité de gestion du Fonds européen agricole pour le développement rural (FEADER) aux conseils régionaux.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 201 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7357,7 +7163,6 @@ Les fonds de concours versés en 2017 pour un montant total de 10 268 704 €  e
 - frais de fonctionnement de services pour 3 900 €.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les attributions de produits rattachés et mis à disposition pour un montant de 951 691 € en AE et CP ont pour origine :
 
@@ -7416,7 +7221,6 @@ Un décret d'annulation de crédits n°2017-1182 du 20 juillet 2017 annulant le 
 Les crédits du titre 2 n'ont fait l'objet d'aucun dégel ou surgel avant la mise en place du schéma de fin de gestion. Un surgel de 3 950 853 € (dont 943 169 € hors CAS Pensions) en AE et en CP a été effectué en décembre 2017.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 203 -->
 
 <!-- tableau id=p203-t148 pages=203 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -7450,7 +7254,6 @@ En 2017, la consommation du plafond d'emplois liée aux apprentis représente 24
 Au niveau ministériel, le plafond d'emplois du MAA, réparti entre les programmes 142, 143, 206 et 215, a été consommé à hauteur de 99,9 % (30 844 ETPT consommés pour un plafond en LFI+LFR de 30 888 ETPT auxquels s'ajoutent 4 ETPT transférés en gestion).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p204-t150 pages=204 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -7497,7 +7300,6 @@ Le nombre d'entrées réalisées s'est élevé à 545, pour 564 prévues en LFI.
 La catégorie « Autres » comprend notamment les élèves fonctionnaires en formation au sein des écoles du ministère (Institut national de formation des personnels du ministère de l'agriculture, écoles nationales vétérinaires, écoles d'ingénieurs, etc.), les agents mis à disposition ainsi que les apprentis (24 ETPT en 2017 et 24 ETP au 31/12/2017).
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 205 -->
 
 <!-- tableau id=p205-t136 pages=205 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -7574,7 +7376,6 @@ Des allocations d'aide au retour à l'emploi (ARE) ont été versées à hauteur
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Le montant total des dépenses de personnel (hors CAS Pensions) est de 411 M€, soit une augmentation de +1,7 % par rapport à l'exécution 2016 retraitée.
 
@@ -7601,7 +7402,6 @@ L’impact estimé du glissement vieillesse technicité (GVT) positif sur les d�
 Les écarts constatés entre la prévision et la réalisation s'expliquent notamment par la faiblesse des flux d'entrée et de sortie et donc par l'impact des corps d'appartenance des agents concernés. En outre, une part importante de ces flux s'effectuant par la voie de la mobilité, les coûts moyens varient en fonction de la situation individuelle des agents concernés. Enfin, la supériorité de certains coûts d'entrée par rapport aux coûts de sortie s'explique essentiellement par l'impact des corps d'appartenance des agents concernés.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 207 -->
 
 <!-- tableau id=p207-t135 pages=207 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -7648,7 +7448,6 @@ La mise en œuvre de certaines mesures initialement prévues en 2017 est report�
 Les chiffres présentés ci-dessus concernent les agents relevant des programmes 215, 142 et 143.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L'action sociale ministérielle vise à :
 
@@ -7703,7 +7502,6 @@ L’évaluation du budget, qui correspond au coût de construction des versions,
 Le projet, au contenu et à la gestion relativement complexe, ne porte pas d'économies budgétaires substantielles mais aura un impact significatif pour le ministère et ses usagers. Les gains cibles ont été estimés sur la base du projet initial.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 209 -->
 
 ### RESYTAL CYCLE 1
 
@@ -7753,7 +7551,6 @@ SIRENA est un projet de rénovation des applications de l’enseignement agricol
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -7800,7 +7597,6 @@ Les gains cibles ont été évalués sur la base initiale du projet.
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 211 -->
 
 <!-- tableau id=p211-t161 pages=211 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7836,7 +7632,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7859,7 +7654,6 @@ Les principaux postes concernés sont :
 - les conventions RICA en services déconcentrés (3,3 M€).
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 213 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7899,7 +7693,6 @@ En complément, des crédits sont venus majorer cette ligne par fongibilité asy
 Le montant destiné au référencement des mutuelles, initialement budgétisé sur la base du référencement précédent, a été revu à la baisse lors du nouveau conventionnement. Cette baisse a induit une économie en AE de 1,9 M € et en CP de 0,27 M€. De plus, comme les mutuelles n’ont pas rempli leurs objectifs, aucun versement n’a été réalisé en 2017.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### FORMATION CONTINUE
 
@@ -7929,7 +7722,6 @@ Le loyer budgétaire correspondant au restaurant inter-administratif de l'AURI, 
 Le montant du loyer budgétaire correspondant aux bureaux situés rue Barbet de Jouy, initialement budgétisé sur la base du prorata des surfaces détenues par le MAA, s'est avéré inférieur à la programmation.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 215 -->
 
 ### AUTRES MOYENS DE FONCTIONNEMENT
 
@@ -7971,7 +7763,6 @@ Les dépenses d'intervention concernent d'une part le référencement des mutuel
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8020,7 +7811,6 @@ Les crédits sont fléchés pour la réalisation du prochain recensement décenn
 Ils ont permis en 2017 de démarrer la construction des outils informatiques qui sécuriseront le bon déroulement de cette opération majeure, dans le délai et avec la qualité exigée par l'Union européenne, mais permettront également par la suite d'améliorer la conduite de l'ensemble des opérations statistiques menées dans le domaine agricole, forestier et agro-alimentaire.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 217 -->
 
 Ils ont porté en particulier sur l'automatisation du processus d'actualisation du registre des exploitations agricoles par des données administratives, ainsi que sur la modernisation technologique et ergonomique de l'outil de collecte Capibara, développé pour le précédent recensement agricole, en lui intégrant de nouvelles fonctionnalités permettant de réduire les coûts de collecte (collecte multi modes notamment).
 
@@ -8065,7 +7855,6 @@ Ces dépenses concernent l'engagement et le paiement de subvention afin de recue
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L’action 3 « Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt, des directions de l’alimentation de l’agriculture et de la forêt et directions départementales des territoires (et de la mer)» regroupe les postes de dépenses relatifs aux actions sanitaires et sociales, à la formation continue pour l'ingénierie des formations métiers du ministère de l'agriculture et de l'alimentation, aux loyers et aux charges immobilières des DAAF et aux autres moyens de fonctionnement des services déconcentrés. Ces autres moyens de fonctionnement comprennent les frais de déplacements sur convocation de l'administration centrale et les frais de changement de résidence (pour l'enseignement agricole en métropole et pour tous les agents en Outre-mer), ainsi que les dépenses spécifiques des agents inter-régionaux ou exerçant des missions centrales. Le montant des REJB (Retraits d’engagements d’années antérieures) s'élève à 73 251 €.
 
@@ -8108,7 +7897,6 @@ L'exécution importante sur ce poste « autres moyens » s'explique par :
 - la couverture par le programme 215 de dépenses exceptionnelles de fonctionnement.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 219 -->
 
 <!-- tableau id=p219-t150 pages=219 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -8157,7 +7945,6 @@ L'action 4 « moyen communs » correspond aux moyens mis à disposition de l'ens
 Le montant des REJB (Retraits d’engagements d’années antérieures) s'élève à 219 305 €.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### AUTRES ACTIONS DE COMMUNICATION
 
@@ -8190,7 +7977,6 @@ Les dépenses engagées s’élèvent à 460 297 € en AE et 434 891 € en CP.
 Les crédits  « Réforme de l’État » alimentent le fonds de modernisation et de réforme (FMR) du ministère chargé de l’agriculture. Ce fonds constitue un outil essentiel pour accompagner les agents et les structures dans les évolutions induites par la réforme de l’État. En 2017, les projets se sont déroulés dans un contexte fortement marqué par la réforme territoriale qui a conduit à la création au 1er janvier 2016 de sept nouvelles directions régionales, par la diminution des effectifs et la gestion de crises économiques et sanitaires. Ils ont bénéficié majoritairement aux services déconcentrés et se sont inscrits dans les priorités définies par le plan d’action managérial ministériel et le plan d’accompagnement des services d’économie agricole.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 221 -->
 
 Dans ce contexte, les projets accompagnés ont porté sur les enjeux principaux suivants :
 
@@ -8221,7 +8007,6 @@ Il a été rattaché un fonds de concours du PIA (programme d’investissement d
 Le programme 215 regroupe les dépenses permettant d’assurer le fonctionnement des systèmes d’information pour l’ensemble des politiques publiques soutenues par le ministère hors modernisation du système d’information de l’alimentation (portée par le programme 206). Les dépenses 2017 portent sur des dépenses récurrentes, des dépenses liées au maintien en conditions opérationnelles des infrastructures techniques et des systèmes d’information, ainsi que les dépenses liées à leur modernisation. Elles assurent le financement de programmes et projets essentiellement pluriannuels, validés et commencés les années précédentes.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Le recours à des composants fortement mutualisés, ainsi que l’intégration des nouveaux modes de travail (nomadisme notamment) mais aussi l'amélioration des outils du quotidien, restent des préoccupations permanentes dans l’utilisation des crédits. L’analyse de la dépense a été opérée y compris avec les apports du fonds de concours de la caisse des dépôts et consignation dans le cadre des trois programmes d'investissements d'avenir (PIA) portés par le ministère chargé de l’agriculture.
 
@@ -8248,7 +8033,6 @@ Services mutualisés : cette rubrique recouvre les outils transversaux de la sou
 La dépense consacrée au cadriciel Orion qui sous-tend l’ensemble des applications développées par le MAA est de 753 k€ dont 353 k€ de maintien en conditions opérationnelles et 580 k€ incluant ARPENT, projet PIA visant à la réforme progressive du système d'échanges centré sur l'enseignement agricole
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 223 -->
 
 <!-- tableau id=p223-t150 pages=223 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -8288,7 +8072,6 @@ Les dépenses d’informatique ont été détaillées dans la rubrique relative 
 Les dépenses concernent, pour 450 000 € en AE et en CP, la subvention au gouvernement de Polynésie française et pour 18 850 € en AE et en CP les subventions versées sur le poste « Autres actions de communication ».
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OPÉRATEURS PLR 2017 -->
 
 ## OPÉRATEURS
 
@@ -8338,7 +8121,6 @@ Prévision Réalisation
 Schéma d’emplois 2017 en ETP 0 0
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture OPÉRATEURS Programme n° 215 225 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -8370,7 +8152,6 @@ Un projet d'établissement approuvé par le conseil d'administration en novembre
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OPÉRATEURS PLR 2017 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -8421,7 +8202,6 @@ Les charges de fonctionnement ont été moins importantes que prévues en raison
 La capacité d'autofinancement s'élève à 353 000 €. Le fonds de roulement,en diminution de 0,173 M€, atteint 1,5 M€ et la trésorerie 1,5 M€.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'agriculture OPÉRATEURS Programme n° 215 227 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -8485,7 +8265,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 503 282
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p228-t150 pages=228 -->
 - **Titre** : ÉQUILIBRE FINANCIER
